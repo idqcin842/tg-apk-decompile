@@ -1,39 +1,38 @@
-.class public final synthetic Lzc1;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/view/View$OnClickListener;
+.class public final Lzc1;
+.super Li82;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public W:I
 
-.field public final synthetic b:Llu0;
+.field public X:Lmp0;
 
-.field public final synthetic c:Lorg/telegram/tgnet/tl/TL_payments$starRefProgram;
+.field public final synthetic Y:Lgd1;
 
 
 # direct methods
-.method public synthetic constructor <init>(Llu0;Lorg/telegram/tgnet/tl/TL_payments$starRefProgram;B)V
+.method public constructor <init>(Lgd1;Lo59;Ls7e;)V
     .locals 0
 
     .line 1
-    iput-byte p3, p0, Lzc1;->a:B
+    iput-object p1, p0, Lzc1;->Y:Lgd1;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lzc1;->b:Llu0;
+    const/4 p1, 0x0
 
     .line 4
-    .line 5
-    iput-object p2, p0, Lzc1;->c:Lorg/telegram/tgnet/tl/TL_payments$starRefProgram;
+    invoke-direct {p0, p1, p2, p3}, Li82;-><init>(Lpr1;Lo59;Ls7e;)V
 
+    .line 5
     .line 6
     .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 p1, -0x1
 
     .line 8
+    iput p1, p0, Lzc1;->W:I
+
     .line 9
     .line 10
     return-void
@@ -41,125 +40,143 @@
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 5
+.method public final N()V
+    .locals 2
 
     .line 1
-    iget-byte p1, p0, Lzc1;->a:B
+    invoke-super {p0}, Li82;->N()V
 
     .line 2
     .line 3
-    iget-object v0, p0, Lzc1;->c:Lorg/telegram/tgnet/tl/TL_payments$starRefProgram;
-
     .line 4
+    iget-object v0, p0, Lzc1;->X:Lmp0;
+
     .line 5
-    iget-object p0, p0, Lzc1;->b:Llu0;
-
     .line 6
-    .line 7
-    packed-switch p1, :pswitch_data_0
+    if-eqz v0, :cond_0
 
+    .line 7
     .line 8
+    invoke-static {v0}, Lgm;->r(Ljava/lang/Runnable;)V
+
     .line 9
     .line 10
-    invoke-static {}, Lorg/telegram/ui/LaunchActivity;->R()Lorg/telegram/ui/ActionBar/e;
-
     .line 11
+    :cond_0
+    new-instance v0, Lmp0;
+
     .line 12
     .line 13
-    move-result-object p1
+    const/16 v1, 0x19
 
     .line 14
-    if-eqz p1, :cond_0
+    .line 15
+    invoke-direct {v0, p0, v1}, Lmp0;-><init>(Ljava/lang/Object;B)V
+
+    .line 16
+    .line 17
+    .line 18
+    iput-object v0, p0, Lzc1;->X:Lmp0;
+
+    .line 19
+    .line 20
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
+
+    .line 21
+    .line 22
+    .line 23
+    return-void
+.end method
+
+.method public final W()V
+    .locals 4
+
+    .line 1
+    iget v0, p0, Lzc1;->W:I
+
+    .line 2
+    .line 3
+    const/4 v1, -0x1
+
+    .line 4
+    if-ne v0, v1, :cond_0
+
+    .line 5
+    .line 6
+    iget-object v0, p0, Lzc1;->Y:Lgd1;
+
+    .line 7
+    .line 8
+    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getNotificationCenter()Lxm7;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v0
+
+    .line 12
+    iget v1, p0, Lzc1;->W:I
+
+    .line 13
+    .line 14
+    sget-object v2, Lgd1;->V0:[I
 
     .line 15
     .line 16
-    invoke-virtual {p0}, Llu0;->dismiss()V
+    const/4 v3, 0x0
 
     .line 17
+    invoke-virtual {v0, v2, v1, v3}, Lxm7;->p([IIZ)I
+
     .line 18
     .line 19
-    new-instance v1, Landroid/os/Bundle;
-
     .line 20
+    move-result v0
+
     .line 21
-    invoke-direct {v1}, Landroid/os/Bundle;-><init>()V
+    iput v0, p0, Lzc1;->W:I
 
     .line 22
     .line 23
+    :cond_0
+    iget-object v0, p0, Lzc1;->X:Lmp0;
+
     .line 24
-    const-string v2, "user_id"
-
     .line 25
+    if-eqz v0, :cond_1
+
     .line 26
-    iget-wide v3, v0, Lorg/telegram/tgnet/tl/TL_payments$starRefProgram;->bot_id:J
-
     .line 27
-    .line 28
-    invoke-virtual {v1, v2, v3, v4}, Landroid/os/BaseBundle;->putLong(Ljava/lang/String;J)V
+    invoke-static {v0}, Lgm;->r(Ljava/lang/Runnable;)V
 
+    .line 28
     .line 29
     .line 30
+    const/4 v0, 0x0
+
     .line 31
-    new-instance v0, Ljd1;
+    iput-object v0, p0, Lzc1;->X:Lmp0;
 
     .line 32
     .line 33
-    invoke-direct {v0, v1, p0}, Ljd1;-><init>(Landroid/os/Bundle;Llu0;)V
+    :cond_1
+    sget-boolean p0, Luy0;->a:Z
 
     .line 34
     .line 35
-    .line 36
-    invoke-virtual {p1, v0}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
+    if-eqz p0, :cond_2
 
+    .line 36
     .line 37
+    const-string p0, "admin logs chatItemAnimator disable notifications"
+
     .line 38
     .line 39
-    :cond_0
-    return-void
+    invoke-static {p0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 40
-    :pswitch_0
-    invoke-static {}, Lorg/telegram/ui/LaunchActivity;->R()Lorg/telegram/ui/ActionBar/e;
-
     .line 41
     .line 42
-    .line 43
-    move-result-object p1
-
-    .line 44
-    if-eqz p1, :cond_1
-
-    .line 45
-    .line 46
-    invoke-virtual {p0}, Llu0;->dismiss()V
-
-    .line 47
-    .line 48
-    .line 49
-    iget-wide v0, v0, Lorg/telegram/tgnet/tl/TL_payments$starRefProgram;->bot_id:J
-
-    .line 50
-    .line 51
-    invoke-static {v0, v1}, Lorg/telegram/ui/ProfileActivity;->a3(J)Lorg/telegram/ui/ProfileActivity;
-
-    .line 52
-    .line 53
-    .line 54
-    move-result-object p0
-
-    .line 55
-    invoke-virtual {p1, p0}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
-
-    .line 56
-    .line 57
-    .line 58
-    :cond_1
+    :cond_2
     return-void
-
-    .line 59
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

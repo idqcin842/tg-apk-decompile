@@ -1,14 +1,30 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.database.ContentObserver;
+import android.os.Handler;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class bb1 extends yab {
+public final class bb1 extends ContentObserver {
 
-    /* renamed from: c */
-    public za1 f5189c;
+    /* renamed from: a */
+    public final /* synthetic */ byte f4768a;
 
-    @Override // p000.k53
-    public final void release() {
-        this.f5189c.mo1512b(this);
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ bb1(Handler handler, byte b) {
+        super(handler);
+        this.f4768a = b;
+    }
+
+    @Override // android.database.ContentObserver
+    public final void onChange(boolean z) {
+        switch (this.f4768a) {
+            case 0:
+                AbstractC1027lp.m15776C(AbstractC1027lp.m15788g());
+                break;
+            default:
+                u6i.f74544e.set(true);
+                break;
+        }
     }
 }

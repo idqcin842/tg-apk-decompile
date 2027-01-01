@@ -1,44 +1,40 @@
 package p000;
 
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract /* synthetic */ class sid {
+public final class sid extends TLMethod {
+    public byte[] data;
+    private int flags;
 
-    /* renamed from: a */
-    public static final /* synthetic */ int[] f66814a;
+    /* renamed from: id */
+    public int f69545id;
+    public gub peer;
 
-    /* renamed from: b */
-    public static final /* synthetic */ int[] f66815b;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return czc.m4255a(inputSerializedData, i, z);
+    }
 
-    static {
-        int[] iArr = new int[sld.values().length];
-        f66815b = iArr;
-        try {
-            iArr[sld.BYTE_STRING.ordinal()] = 1;
-        } catch (NoSuchFieldError unused) {
-        }
-        try {
-            f66815b[sld.MESSAGE.ordinal()] = 2;
-        } catch (NoSuchFieldError unused2) {
-        }
-        try {
-            int[] iArr2 = f66815b;
-            sld sldVar = sld.VOID;
-            iArr2[6] = 3;
-        } catch (NoSuchFieldError unused3) {
-        }
-        int[] iArr3 = new int[bi8.m2811G(4).length];
-        f66814a = iArr3;
-        try {
-            iArr3[3] = 1;
-        } catch (NoSuchFieldError unused4) {
-        }
-        try {
-            f66814a[1] = 2;
-        } catch (NoSuchFieldError unused5) {
-        }
-        try {
-            f66814a[0] = 3;
-        } catch (NoSuchFieldError unused6) {
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "ephemeral.getCallbackAnswer";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1067738312);
+        int flag = TLObject.setFlag(this.flags, 2, this.data != null);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.f69545id);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeByteArray(this.data);
         }
     }
 }

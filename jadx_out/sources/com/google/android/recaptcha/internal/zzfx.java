@@ -1,42 +1,42 @@
 package com.google.android.recaptcha.internal;
 
-import p000.bse;
-import p000.cn2;
-import p000.dn2;
 import p000.fv2;
-import p000.hcb;
+import p000.gn2;
+import p000.hn2;
 import p000.ju2;
-import p000.k5c;
-import p000.tn4;
+import p000.qih;
+import p000.ucb;
+import p000.vp4;
+import p000.yse;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-final class zzfx extends hcb implements tn4 {
+final class zzfx extends ucb implements vp4 {
     Object zza;
     int zzb;
     final /* synthetic */ zzgb zzc;
     final /* synthetic */ long zzd;
-    final /* synthetic */ cn2 zze;
+    final /* synthetic */ gn2 zze;
     private /* synthetic */ Object zzf;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public zzfx(zzgb zzgbVar, long j, cn2 cn2Var, ju2 ju2Var) {
+    public zzfx(zzgb zzgbVar, long j, gn2 gn2Var, ju2 ju2Var) {
         super(2, ju2Var);
         this.zzc = zzgbVar;
         this.zzd = j;
-        this.zze = cn2Var;
+        this.zze = gn2Var;
     }
 
-    @Override // p000.cd0
+    @Override // p000.xd0
     public final ju2 create(Object obj, ju2 ju2Var) {
         zzfx zzfxVar = new zzfx(this.zzc, this.zzd, this.zze, ju2Var);
         zzfxVar.zzf = obj;
         return zzfxVar;
     }
 
-    @Override // p000.tn4
+    @Override // p000.vp4
     public final /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2) {
-        return ((zzfx) create((zzgr) obj, (ju2) obj2)).invokeSuspend(k5c.f35904a);
+        return ((zzfx) create((zzgr) obj, (ju2) obj2)).invokeSuspend(yse.f90766a);
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:16:0x0087, code lost:
@@ -47,7 +47,7 @@ final class zzfx extends hcb implements tn4 {
     
         if (r9 == r5) goto L32;
      */
-    @Override // p000.cd0
+    @Override // p000.xd0
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
@@ -59,10 +59,10 @@ final class zzfx extends hcb implements tn4 {
         zzfp zzfpVar2;
         zzds zzdsVar;
         int i = this.zzb;
-        fv2 fv2Var = fv2.f19799a;
+        fv2 fv2Var = fv2.f19384a;
         try {
             if (i == 0) {
-                bse.m3238b(obj);
+                qih.m24862b(obj);
                 zzgrVar = (zzgr) this.zzf;
                 zzfpVar = this.zzc.zza;
                 long j = this.zzd;
@@ -78,10 +78,10 @@ final class zzfx extends hcb implements tn4 {
             if (i == 1) {
                 zzgrVar = (zzgr) this.zza;
                 zzgrVar2 = (zzgr) this.zzf;
-                bse.m3238b(obj);
+                qih.m24862b(obj);
             } else if (i == 2) {
                 zzgrVar3 = (zzgr) this.zzf;
-                bse.m3238b(obj);
+                qih.m24862b(obj);
                 zzxn zzxnVar = (zzxn) obj;
                 zzgb zzgbVar = this.zzc;
                 zzgbVar.zze = zzxnVar;
@@ -92,14 +92,14 @@ final class zzfx extends hcb implements tn4 {
                 obj = zzfpVar2.zzn(zzxnVar, j2, this);
             } else {
                 if (i != 3) {
-                    bse.m3238b(obj);
+                    qih.m24862b(obj);
                     zzgb zzgbVar2 = this.zzc;
                     zzdsVar = zzdv.zzb;
                     zzgbVar2.zzf = zzdsVar;
-                    return Boolean.valueOf(((dn2) this.zze).m6896B(k5c.f35904a));
+                    return Boolean.valueOf(((hn2) this.zze).m32337B(yse.f90766a));
                 }
                 zzgrVar3 = (zzgr) this.zzf;
-                bse.m3238b(obj);
+                qih.m24862b(obj);
                 this.zzf = null;
                 this.zzb = 4;
             }

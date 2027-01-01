@@ -1,36 +1,34 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public enum nce implements ooe {
-    UNRECOGNIZED(0),
-    CODE_128(1),
-    CODE_39(2),
-    CODE_93(3),
-    CODABAR(4),
-    DATA_MATRIX(5),
-    EAN_13(6),
-    EAN_8(7),
-    ITF(8),
-    QR_CODE(9),
-    UPC_A(10),
-    UPC_E(11),
-    PDF417(12),
-    AZTEC(13),
-    DATABAR(14),
-    TEZ_CODE(16);
+public class nce {
 
+    /* renamed from: c */
+    public final String f46658c;
+
+    /* renamed from: d */
+    public int f46659d;
+
+    /* renamed from: e */
+    public final /* synthetic */ oce f46660e;
+
+    /* renamed from: b */
+    public long f46657b = -1;
 
     /* renamed from: a */
-    public final byte f45221a;
+    public final long f46656a = System.currentTimeMillis();
 
-    /* JADX WARN: Multi-variable type inference failed */
-    nce(int i) {
-        this.f45221a = i;
+    public nce(oce oceVar, String str) {
+        this.f46660e = oceVar;
+        this.f46658c = str;
+        oceVar.f50384a++;
     }
 
-    @Override // java.lang.Enum
-    public final String toString() {
-        return "<" + nce.class.getName() + '@' + Integer.toHexString(System.identityHashCode(this)) + " number=" + ((int) this.f45221a) + " name=" + name() + '>';
+    public String toString() {
+        StringBuilder sb = new StringBuilder(this.f46658c);
+        sb.append(": ");
+        sb.append(this.f46657b < 0 ? "not done" : fk6.m7177q(new StringBuilder(), this.f46657b - this.f46656a, "ms"));
+        return sb.toString();
     }
 }

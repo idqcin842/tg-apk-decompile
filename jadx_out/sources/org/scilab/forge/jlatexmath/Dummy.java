@@ -1,47 +1,47 @@
 package org.scilab.forge.jlatexmath;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class Dummy {
 
     /* renamed from: el */
-    private Atom f49767el;
+    private Atom f51628el;
     private boolean textSymbol = false;
     private int type = -1;
 
     public Dummy(Atom atom) {
-        this.f49767el = atom;
+        this.f51628el = atom;
     }
 
     public void changeAtom(FixedCharAtom fixedCharAtom) {
         this.textSymbol = false;
         this.type = -1;
-        this.f49767el = fixedCharAtom;
+        this.f51628el = fixedCharAtom;
     }
 
     public Box createBox(TeXEnvironment teXEnvironment) {
         if (this.textSymbol) {
-            ((CharSymbol) this.f49767el).markAsTextSymbol();
+            ((CharSymbol) this.f51628el).markAsTextSymbol();
         }
-        Box createBox = this.f49767el.createBox(teXEnvironment);
+        Box createBox = this.f51628el.createBox(teXEnvironment);
         if (this.textSymbol) {
-            ((CharSymbol) this.f49767el).removeMark();
+            ((CharSymbol) this.f51628el).removeMark();
         }
         return createBox;
     }
 
     public CharFont getCharFont(TeXFont teXFont) {
-        return ((CharSymbol) this.f49767el).getCharFont(teXFont);
+        return ((CharSymbol) this.f51628el).getCharFont(teXFont);
     }
 
     public int getLeftType() {
         int i = this.type;
-        return i >= 0 ? i : this.f49767el.getLeftType();
+        return i >= 0 ? i : this.f51628el.getLeftType();
     }
 
     public int getRightType() {
         int i = this.type;
-        return i >= 0 ? i : this.f49767el.getRightType();
+        return i >= 0 ? i : this.f51628el.getRightType();
     }
 
     public int getType() {
@@ -49,16 +49,16 @@ public class Dummy {
     }
 
     public boolean isCharInMathMode() {
-        Atom atom = this.f49767el;
+        Atom atom = this.f51628el;
         return (atom instanceof CharAtom) && ((CharAtom) atom).isMathMode();
     }
 
     public boolean isCharSymbol() {
-        return this.f49767el instanceof CharSymbol;
+        return this.f51628el instanceof CharSymbol;
     }
 
     public boolean isKern() {
-        return this.f49767el instanceof SpaceAtom;
+        return this.f51628el instanceof SpaceAtom;
     }
 
     public void markAsTextSymbol() {
@@ -66,7 +66,7 @@ public class Dummy {
     }
 
     public void setPreviousAtom(Dummy dummy) {
-        Cloneable cloneable = this.f49767el;
+        Cloneable cloneable = this.f51628el;
         if (cloneable instanceof Row) {
             ((Row) cloneable).setPreviousAtom(dummy);
         }

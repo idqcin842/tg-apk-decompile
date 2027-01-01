@@ -1,48 +1,77 @@
 package p000;
 
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class mr9 implements v8c {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public abstract class mr9 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f43246a;
+    public final sh7 f44779a;
 
     /* renamed from: b */
-    public final /* synthetic */ qr9 f43247b;
+    public final int f44780b;
 
-    public /* synthetic */ mr9(qr9 qr9Var, byte b) {
-        this.f43246a = b;
-        this.f43247b = qr9Var;
+    /* renamed from: c */
+    public final qd7 f44781c;
+
+    /* renamed from: d */
+    public boolean f44782d;
+
+    public mr9(nl4 nl4Var, sh7 sh7Var) {
+        this.f44779a = sh7Var;
+        this.f44781c = nl4Var.f47413m;
+        this.f44780b = xmh.m32108b(nl4Var.f47420t);
     }
 
-    @Override // p000.v8c
-    /* renamed from: a */
-    public final void mo82a(Object obj) {
-        byte b = this.f43246a;
-        qr9 qr9Var = this.f43247b;
-        switch (b) {
-            case 0:
-                pr9 pr9Var = (pr9) obj;
-                qr9Var.f60780I = null;
-                qr9Var.f60777F = pr9Var;
-                qr9Var.f60776E = pr9Var != null;
-                qr9Var.m22842a();
-                qr9Var.invalidate();
-                o6b o6bVar = qr9Var.f60786b;
-                if (o6bVar != null) {
-                    o6bVar.run();
-                    break;
-                }
-                break;
-            default:
-                AbstractC1227e abstractC1227e = (AbstractC1227e) obj;
-                pr9 pr9Var2 = qr9Var.f60777F;
-                if (pr9Var2 != null || abstractC1227e == null) {
-                    pr9Var2.mo16997c(abstractC1227e);
-                    break;
-                }
+    /* renamed from: i */
+    public static String m17057i(nl4 nl4Var, kn5 kn5Var) {
+        String str = nl4Var.f47420t;
+        oj2 oj2Var = nl4Var.f47387L;
+        str.getClass();
+        boolean m34039m = zd7.m34039m(str);
+        vn5 vn5Var = new vn5(4);
+        vn5Var.m30242f(str);
+        if (m34039m) {
+            vn5Var.m5133c("video/hevc");
+            vn5Var.m5133c("video/avc");
         }
+        vn5Var.m30243g(kn5Var);
+        kn5 mo7286c = vn5Var.m30244h().mo7286c();
+        for (int i = 0; i < mo7286c.size(); i++) {
+            String str2 = (String) mo7286c.get(i);
+            if (kn5Var.contains(str2)) {
+                if (m34039m && oj2.m18663h(oj2Var)) {
+                    if (!c04.m3043f(str2, oj2Var).isEmpty()) {
+                        return str2;
+                    }
+                } else if (!c04.m3042e(str2).isEmpty()) {
+                    return str2;
+                }
+            }
+        }
+        return null;
+    }
+
+    /* renamed from: j */
+    public abstract p55 mo7582j(qr3 qr3Var, nl4 nl4Var, int i);
+
+    /* renamed from: k */
+    public abstract n53 mo7583k();
+
+    /* renamed from: l */
+    public abstract nl4 mo7584l();
+
+    /* renamed from: m */
+    public abstract boolean mo7585m();
+
+    /* renamed from: n */
+    public boolean mo17058n() {
+        return false;
+    }
+
+    /* renamed from: p */
+    public abstract void mo7587p();
+
+    /* renamed from: o */
+    public void mo7586o() {
     }
 }

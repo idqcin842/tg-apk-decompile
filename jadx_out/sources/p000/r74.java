@@ -1,46 +1,38 @@
 package p000;
 
-import java.util.ArrayList;
-import org.telegram.messenger.Utilities;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final /* synthetic */ class r74 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f62427a;
+    public final /* synthetic */ byte f64918a;
 
     /* renamed from: b */
-    public final /* synthetic */ b84 f62428b;
+    public final /* synthetic */ String f64919b;
 
     /* renamed from: c */
-    public final /* synthetic */ String f62429c;
+    public final /* synthetic */ a84 f64920c;
 
-    public /* synthetic */ r74(b84 b84Var, String str, byte b) {
-        this.f62427a = b;
-        this.f62428b = b84Var;
-        this.f62429c = str;
+    public /* synthetic */ r74(String str, a84 a84Var, byte b) {
+        this.f64918a = b;
+        this.f64919b = str;
+        this.f64920c = a84Var;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        byte b = 7;
-        switch (this.f62427a) {
+        byte b = this.f64918a;
+        a84 a84Var = this.f64920c;
+        String str = this.f64919b;
+        switch (b) {
             case 0:
-                b84 b84Var = this.f62428b;
-                l74 l74Var = (l74) b84Var.f4891w.remove(this.f62429c);
-                if (l74Var != null && ((ArrayList) l74Var.f38626e1.f11649d).remove(l74Var)) {
-                    Utilities.f50154d.m10678b(new b74(l74Var, b));
-                    break;
-                }
+                x74.m31655h(str).m4655b(a84Var);
                 break;
             default:
-                b84 b84Var2 = this.f62428b;
-                l74 l74Var2 = (l74) b84Var2.f4891w.remove(this.f62429c);
-                if (l74Var2 != null && ((ArrayList) l74Var2.f38626e1.f11649d).remove(l74Var2)) {
-                    Utilities.f50154d.m10678b(new b74(l74Var2, b));
-                    break;
-                }
+                d84 m31655h = x74.m31655h(str);
+                m31655h.m4656c();
+                m31655h.f11399l = a84Var;
+                m31655h.m4657d();
                 break;
         }
     }

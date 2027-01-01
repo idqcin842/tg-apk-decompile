@@ -6,14 +6,14 @@ import java.util.Arrays;
 import java.util.Collections;
 import java.util.Comparator;
 import java.util.List;
-import p000.gc1;
-import p000.xub;
-import p000.zk7;
+import p000.tc1;
+import p000.wye;
+import p000.xm7;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 public class CameraEnumerationAndroid {
-    static final ArrayList<Size> COMMON_RESOLUTIONS = new ArrayList<>(Arrays.asList(new Size(zk7.f90767o2, zk7.f90520D1), new Size(zk7.f90599O3, zk7.f90767o2), new Size(zk7.f90783q5, zk7.f90599O3), new Size(400, zk7.f90599O3), new Size(480, zk7.f90783q5), new Size(640, 360), new Size(640, 480), new Size(768, 480), new Size(854, 480), new Size(800, 600), new Size(960, 540), new Size(960, 640), new Size(1024, 576), new Size(1024, 600), new Size(1280, 720), new Size(1280, 1024), new Size(1920, 1080), new Size(1920, 1440), new Size(2560, 1440), new Size(3840, 2160)));
+    static final ArrayList<Size> COMMON_RESOLUTIONS = new ArrayList<>(Arrays.asList(new Size(xm7.f86751o2, xm7.f86500D1), new Size(xm7.f86586P3, xm7.f86751o2), new Size(xm7.f86767q5, xm7.f86586P3), new Size(400, xm7.f86586P3), new Size(480, xm7.f86767q5), new Size(640, 360), new Size(640, 480), new Size(768, 480), new Size(854, 480), new Size(800, 600), new Size(960, 540), new Size(960, 640), new Size(1024, 576), new Size(1024, 600), new Size(1280, 720), new Size(1280, 1024), new Size(1920, 1080), new Size(1920, 1440), new Size(2560, 1440), new Size(3840, 2160)));
     private static final String TAG = "CameraEnumerationAndroid";
 
     public static CaptureFormat.FramerateRange getClosestSupportedFramerateRange(List<CaptureFormat.FramerateRange> list, final int i) {
@@ -31,7 +31,7 @@ public class CameraEnumerationAndroid {
             }
 
             private int progressivePenalty(int i2, int i3, int i4, int i5) {
-                return i2 < i3 ? i2 * i4 : gc1.m8869j(i2, i3, i5, i4 * i3);
+                return i2 < i3 ? i2 * i4 : tc1.m27699h(i2, i3, i5, i4 * i3);
             }
 
             @Override // org.webrtc.CameraEnumerationAndroid.ClosestComparator
@@ -59,7 +59,7 @@ public class CameraEnumerationAndroid {
         histogram.addSample(COMMON_RESOLUTIONS.indexOf(size) + 1);
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     private static abstract class ClosestComparator<T> implements Comparator<T> {
         public /* synthetic */ ClosestComparator(int i) {
             this();
@@ -76,14 +76,14 @@ public class CameraEnumerationAndroid {
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class CaptureFormat {
         public final FramerateRange framerate;
         public final int height;
         public final int imageFormat = 17;
         public final int width;
 
-        /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+        /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
         public static class FramerateRange {
             public int max;
             public int min;
@@ -120,7 +120,7 @@ public class CameraEnumerationAndroid {
             if (i3 == 17) {
                 return (ImageFormat.getBitsPerPixel(i3) * (i * i2)) / 8;
             }
-            xub.m31021i("Don't know how to calculate the frame size of non-NV21 image formats.");
+            wye.m31465e("Don't know how to calculate the frame size of non-NV21 image formats.");
             return 0;
         }
 
@@ -133,7 +133,7 @@ public class CameraEnumerationAndroid {
         }
 
         public int hashCode() {
-            return this.framerate.hashCode() + (((this.width * 65497) + this.height) * zk7.f90676Z3) + 1;
+            return this.framerate.hashCode() + (((this.width * 65497) + this.height) * xm7.f86656Z3) + 1;
         }
 
         public String toString() {

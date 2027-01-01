@@ -1,39 +1,24 @@
 package p000;
 
-import org.telegram.tgnet.RequestDelegate;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class x43 implements RequestDelegate {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+@Retention(RetentionPolicy.RUNTIME)
+/* loaded from: classes.dex */
+public @interface x43 {
+    /* renamed from: c */
+    String m31579c() default "";
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f82528a;
+    /* renamed from: f */
+    String m31580f() default "";
 
-    /* renamed from: b */
-    public final /* synthetic */ a53 f82529b;
+    /* renamed from: l */
+    int[] m31581l() default {};
 
-    public /* synthetic */ x43(a53 a53Var, byte b) {
-        this.f82528a = b;
-        this.f82529b = a53Var;
-    }
+    /* renamed from: m */
+    String m31582m() default "";
 
-    @Override // org.telegram.tgnet.RequestDelegate
-    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
-        byte b = this.f82528a;
-        byte b2 = 1;
-        a53 a53Var = this.f82529b;
-        switch (b) {
-            case 0:
-                TLRPC.TL_help_dismissSuggestion tL_help_dismissSuggestion = new TLRPC.TL_help_dismissSuggestion();
-                tL_help_dismissSuggestion.suggestion = "VALIDATE_PASSWORD";
-                tL_help_dismissSuggestion.peer = new TLRPC.TL_inputPeerEmpty();
-                a53Var.getConnectionsManager().sendRequest(tL_help_dismissSuggestion, new x43(a53Var, b2));
-                break;
-            default:
-                a53Var.getMessagesController().m5290a3(true);
-                break;
-        }
-    }
+    /* renamed from: v */
+    int m31583v() default 1;
 }

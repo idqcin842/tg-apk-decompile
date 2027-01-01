@@ -1,61 +1,49 @@
 package p000;
 
-import java.util.logging.Level;
-import java.util.logging.Logger;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class d1f {
+public final /* synthetic */ class d1f implements Runnable {
+
     /* renamed from: a */
-    public static String m4881a(String str, Object... objArr) {
-        int length;
-        int length2;
-        int indexOf;
-        String m22209l;
-        int i = 0;
-        int i2 = 0;
-        while (true) {
-            length = objArr.length;
-            if (i2 >= length) {
+    public final /* synthetic */ byte f10403a;
+
+    /* renamed from: b */
+    public final /* synthetic */ uq9 f10404b;
+
+    /* renamed from: c */
+    public final /* synthetic */ k53 f10405c;
+
+    public /* synthetic */ d1f(uq9 uq9Var, k53 k53Var, byte b) {
+        this.f10403a = b;
+        this.f10404b = uq9Var;
+        this.f10405c = k53Var;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        switch (this.f10403a) {
+            case 0:
+                uq9 uq9Var = this.f10404b;
+                k53 k53Var = this.f10405c;
+                e1f e1fVar = (e1f) uq9Var.f76258c;
+                String str = jwe.f35409a;
+                z53 z53Var = ((d34) e1fVar).f10577a.f33011s;
+                C1612uk m33760U = z53Var.m33760U();
+                z53Var.m33761V(m33760U, 1015, new w53(m33760U, k53Var, (byte) 17));
                 break;
-            }
-            Object obj = objArr[i2];
-            if (obj == null) {
-                m22209l = "null";
-            } else {
-                try {
-                    m22209l = obj.toString();
-                } catch (Exception e) {
-                    String m30593x = xf4.m30593x(obj.getClass().getName(), "@", Integer.toHexString(System.identityHashCode(obj)));
-                    Logger.getLogger("com.google.common.base.Strings").logp(Level.WARNING, "com.google.common.base.Strings", "lenientToString", "Exception during lenientFormat for ".concat(m30593x), (Throwable) e);
-                    m22209l = AbstractC1442pw.m22209l("<", m30593x, " threw ", e.getClass().getName(), ">");
+            default:
+                uq9 uq9Var2 = this.f10404b;
+                k53 k53Var2 = this.f10405c;
+                synchronized (k53Var2) {
                 }
-            }
-            objArr[i2] = m22209l;
-            i2++;
-        }
-        StringBuilder sb = new StringBuilder(str.length() + (length << 4));
-        int i3 = 0;
-        while (true) {
-            length2 = objArr.length;
-            if (i >= length2 || (indexOf = str.indexOf("%s", i3)) == -1) {
+                e1f e1fVar2 = (e1f) uq9Var2.f76258c;
+                String str2 = jwe.f35409a;
+                j34 j34Var = ((d34) e1fVar2).f10577a;
+                z53 z53Var2 = j34Var.f33011s;
+                C1612uk m33757R = z53Var2.m33757R((mx6) z53Var2.f92410d.f34944e);
+                z53Var2.m33761V(m33757R, 1020, new rj2(m33757R, k53Var2, (byte) 15));
+                j34Var.f32967S = null;
                 break;
-            }
-            sb.append((CharSequence) str, i3, indexOf);
-            sb.append(objArr[i]);
-            i++;
-            i3 = indexOf + 2;
         }
-        sb.append((CharSequence) str, i3, str.length());
-        if (i < length2) {
-            sb.append(" [");
-            sb.append(objArr[i]);
-            for (int i4 = i + 1; i4 < objArr.length; i4++) {
-                sb.append(", ");
-                sb.append(objArr[i4]);
-            }
-            sb.append(']');
-        }
-        return sb.toString();
     }
 }

@@ -1,143 +1,117 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.content.Context;
+import android.graphics.drawable.Drawable;
+import android.view.View;
+import java.util.ArrayList;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class k64 {
-
-    /* renamed from: a */
-    public final long f35947a;
+public final class k64 extends sre {
 
     /* renamed from: b */
-    public final long f35948b;
+    public static final /* synthetic */ int f36236b = 0;
 
-    /* renamed from: c */
-    public final long f35949c;
-
-    /* renamed from: d */
-    public final int f35950d;
-
-    /* renamed from: e */
-    public final String f35951e;
-
-    /* renamed from: f */
-    public final i64 f35952f;
-
-    /* renamed from: g */
-    public String f35953g;
-
-    /* renamed from: h */
-    public String f35954h;
-
-    /* renamed from: i */
-    public Integer f35955i;
-
-    /* renamed from: j */
-    public final int f35956j;
-
-    /* renamed from: k */
-    public long f35957k;
-
-    /* renamed from: l */
-    public int f35958l;
-
-    public k64(long j, long j2, int i, String str, String str2, String str3, i64 i64Var, int i2, long j3) {
-        this.f35947a = j;
-        this.f35948b = j2;
-        this.f35950d = i;
-        this.f35953g = str;
-        this.f35954h = str2;
-        this.f35951e = str3;
-        this.f35952f = i64Var;
-        this.f35956j = i2;
-        this.f35949c = j3;
+    static {
+        sre.m27314h(new k64());
     }
 
-    /* renamed from: a */
-    public static k64 m13750a(String str) {
-        i64 i64Var;
-        String[] split = str.split("\t");
-        Long valueOf = split[6].equals("null") ? null : Long.valueOf(split[6]);
-        long parseLong = Long.parseLong(split[0]);
-        long parseLong2 = Long.parseLong(split[1]);
-        int parseInt = Integer.parseInt(split[2]);
-        String str2 = split[3];
-        String str3 = split[4];
-        String str4 = str3.equals("null") ? null : str3;
-        String str5 = split[5];
-        if (valueOf == null && split[8].equals("null")) {
-            i64Var = null;
-        } else {
-            int parseInt2 = Integer.parseInt(split[7]);
-            String str6 = split[8];
-            if (str6.equals("null")) {
-                str6 = null;
+    @Override // p000.sre
+    /* renamed from: b */
+    public final void mo181b(View view, tre treVar, boolean z, dte dteVar, ite iteVar) {
+        Drawable drawable;
+        m64 m64Var = (m64) view;
+        l64 l64Var = (l64) treVar.f73107H;
+        int i = m64.f42669V;
+        ArrayList arrayList = m64Var.f58352d;
+        ArrayList arrayList2 = m64Var.f42670U;
+        if (arrayList2 != null) {
+            ArrayList arrayList3 = l64Var.f39758a;
+            if (arrayList2.equals(arrayList3)) {
+                for (int i2 = 0; i2 < arrayList3.size(); i2++) {
+                    k74 k74Var = (k74) arrayList.get(i2);
+                    int i3 = ((xwc) arrayList3.get(i2)).f87748id;
+                    k74Var.m14182a(l64Var.f39759b.contains(Integer.valueOf(i3)), true);
+                    k74Var.setOnClickListener(new ViewOnClickListenerC1629v0(l64Var, i3, (byte) 7));
+                }
+                return;
             }
-            i64Var = new i64(valueOf, parseInt2, str6);
         }
-        k64 k64Var = new k64(parseLong, parseLong2, parseInt, str2, str4, str5, i64Var, Integer.parseInt(split[10]), Long.parseLong(split[11]));
-        k64Var.f35955i = split[9].equals("null") ? null : Integer.valueOf(split[9]);
-        k64Var.f35957k = Long.parseLong(split[12]);
-        k64Var.f35958l = Integer.parseInt(split[13]);
-        return k64Var;
+        m64Var.f42670U = new ArrayList(l64Var.f39758a);
+        m64Var.m22527b();
+        ArrayList arrayList4 = l64Var.f39758a;
+        int size = arrayList4.size();
+        int i4 = 0;
+        while (i4 < size) {
+            Object obj = arrayList4.get(i4);
+            i4++;
+            xwc xwcVar = (xwc) obj;
+            k74 k74Var2 = new k74(m64Var, m64Var.getContext());
+            k74Var2.setTextSize(13.0f);
+            k74Var2.setTypeface(AbstractC0361gm.m8940o());
+            k74Var2.setIncludeFontPadding(false);
+            k74Var2.setGravity(17);
+            k74Var2.setText(xwcVar.title);
+            k74Var2.setPadding(AbstractC0361gm.m8796M(8.0f), 0, AbstractC0361gm.m8796M(11.0f), 0);
+            if (xwcVar.emoji_document_id != 0) {
+                C1577tm c1577tm = new C1577tm(AbstractC0361gm.m8796M(19.0f), k74Var2);
+                k74Var2.f36371a = c1577tm;
+                c1577tm.f72682y = Integer.valueOf(m64Var.f58350b);
+                k74Var2.f36371a.m27983j(xwcVar.emoji_document_id, false);
+                drawable = k74Var2.f36371a;
+            } else {
+                String str = xwcVar.emoji;
+                if (str != null) {
+                    drawable = ts3.m28175g(str);
+                    if (drawable == null) {
+                        drawable = ts3.m28175g(xwcVar.emoji.replace("️", ""));
+                    }
+                    if (drawable == null) {
+                        k74Var2.setText(xwcVar.emoji + " " + xwcVar.title);
+                    }
+                } else {
+                    drawable = null;
+                }
+            }
+            if (drawable != null) {
+                drawable.setBounds(0, 0, AbstractC0361gm.m8796M(19.0f), AbstractC0361gm.m8796M(19.0f));
+                k74Var2.setCompoundDrawablesRelative(drawable, null, null, null);
+                k74Var2.setCompoundDrawablePadding(AbstractC0361gm.m8796M(5.0f));
+            }
+            k74Var2.m14182a(l64Var.f39759b.contains(Integer.valueOf(xwcVar.f87748id)), false);
+            pjh.m23046a(k74Var2);
+            k74Var2.setContentDescription(xwcVar.title);
+            k74Var2.setOnClickListener(new jb3(l64Var, xwcVar, (byte) 12));
+            arrayList.add(k74Var2);
+            m64Var.addView(k74Var2);
+        }
     }
 
-    /* renamed from: b */
-    public final String m13751b() {
-        String str;
-        StringBuilder sb = new StringBuilder();
-        sb.append(this.f35947a);
-        sb.append("\t");
-        sb.append(this.f35948b);
-        sb.append("\t");
-        sb.append(this.f35950d);
-        sb.append("\t");
-        sb.append(this.f35953g);
-        sb.append("\t");
-        sb.append(this.f35954h);
-        sb.append("\t");
-        sb.append(this.f35951e);
-        sb.append("\t");
-        i64 i64Var = this.f35952f;
-        if (i64Var == null) {
-            str = "null\t0\tnull";
-        } else {
-            str = i64Var.f29160a + "\t" + i64Var.f29161b + "\t" + i64Var.f29162c;
-        }
-        sb.append(str);
-        sb.append("\t");
-        sb.append(this.f35955i);
-        sb.append("\t");
-        sb.append(this.f35956j);
-        sb.append("\t");
-        sb.append(this.f35949c);
-        sb.append("\t");
-        sb.append(this.f35957k);
-        sb.append("\t");
-        sb.append(this.f35958l);
-        return sb.toString();
+    @Override // p000.sre
+    /* renamed from: c */
+    public final boolean mo190c(tre treVar, tre treVar2) {
+        l64 l64Var = (l64) treVar.f73107H;
+        l64 l64Var2 = (l64) treVar2.f73107H;
+        return l64Var.f39758a.equals(l64Var2.f39758a) && l64Var.f39759b.equals(l64Var2.f39759b);
     }
 
-    public final String toString() {
-        StringBuilder sb = new StringBuilder();
-        sb.append(this.f35953g);
-        String str = "";
-        sb.append(this.f35954h != null ? AbstractC1442pw.m22210m(new StringBuilder("("), this.f35954h, ")") : "");
-        sb.append(" ");
-        sb.append(-this.f35947a);
-        sb.append(":");
-        sb.append(this.f35950d);
-        sb.append(" ");
-        sb.append(this.f35951e);
-        sb.append(" ");
-        Object obj = this.f35952f;
-        if (obj == null) {
-            obj = "-#0 -";
-        }
-        sb.append(obj);
-        if (this.f35955i != null) {
-            str = " " + this.f35955i + "ms";
-        }
-        sb.append(str);
-        return sb.toString();
+    @Override // p000.sre
+    /* renamed from: d */
+    public final View mo182d(Context context, o59 o59Var, int i, s7e s7eVar) {
+        m64 m64Var = new m64(i, s7eVar, context);
+        m64Var.f58351c.setText(x96.m31732M0(2131747868, null));
+        return m64Var;
+    }
+
+    @Override // p000.sre
+    /* renamed from: e */
+    public final boolean mo191e(tre treVar, tre treVar2) {
+        return true;
+    }
+
+    @Override // p000.sre
+    /* renamed from: f */
+    public final boolean mo869f() {
+        return false;
     }
 }

@@ -1,24 +1,19 @@
 package p000;
 
-import android.os.SystemClock;
+import android.widget.FrameLayout;
+import android.widget.ImageView;
+import android.widget.TextView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class d64 implements sj4 {
-    @Override // p000.sj4
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class d64 extends FrameLayout {
+
     /* renamed from: a */
-    public final void mo5050a() {
-        h64.f26134b = SystemClock.elapsedRealtime();
-    }
+    public TextView f10995a;
 
-    @Override // p000.sj4
     /* renamed from: b */
-    public final void mo5051b() {
-        long elapsedRealtime = SystemClock.elapsedRealtime();
-        long j = h64.f26134b;
-        if (j != 0 && elapsedRealtime - j > 300000) {
-            h64.f26135c = elapsedRealtime;
-        }
-        h64.f26134b = 0L;
-    }
+    public TextView f10996b;
+
+    /* renamed from: c */
+    public ImageView f10997c;
 }

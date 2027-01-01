@@ -1,16 +1,24 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.content.Context;
+import android.view.MotionEvent;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class vv3 extends vr1 {
-    @Override // p000.vr1, org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final void onTransitionAnimationEnd(boolean z, boolean z2) {
-        io1 io1Var;
-        super.onTransitionAnimationEnd(z, z2);
-        if (!z || (io1Var = this.f77100a0) == null) {
-            return;
-        }
-        io1Var.m18989g2();
-        this.f77100a0.postDelayed(new tr3(this, (byte) 4), 100L);
+public final class vv3 extends uv3 {
+
+    /* renamed from: S */
+    public final /* synthetic */ wv3 f80008S;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public vv3(wv3 wv3Var, Context context, int i) {
+        super(wv3Var.f84042s, context, i);
+        this.f80008S = wv3Var;
+    }
+
+    @Override // android.view.View
+    public final boolean onTouchEvent(MotionEvent motionEvent) {
+        this.f80008S.m31390d(motionEvent);
+        return super.onTouchEvent(motionEvent);
     }
 }

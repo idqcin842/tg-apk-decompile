@@ -1,66 +1,63 @@
 package p000;
 
-import java.lang.reflect.Field;
-import sun.misc.Unsafe;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
+import org.telegram.tgnet.p005tl.TL_iv;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class f6c extends g6c {
-    @Override // p000.g6c
-    /* renamed from: h */
-    public final boolean mo7225h() {
-        if (!super.mo7225h()) {
-            return false;
+public class f6c extends e6c {
+    public static final int constructor = -1879910928;
+    public ArrayList<TL_iv.PageBlock> blocks = new ArrayList<>();
+    public String type;
+
+    @Override // org.telegram.tgnet.TLObject
+    public String getName() {
+        return "pageListOrderedItemBlocks";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.checkbox = TLObject.hasFlag(readInt32, 1);
+        this.checked = TLObject.hasFlag(this.flags, 2);
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.num = inputSerializedData.readString(z);
         }
-        try {
-            Class<?> cls = this.f20686a.getClass();
-            Class<?> cls2 = Long.TYPE;
-            cls.getMethod("getByte", Object.class, cls2);
-            cls.getMethod("putByte", Object.class, cls2, Byte.TYPE);
-            cls.getMethod("getBoolean", Object.class, cls2);
-            cls.getMethod("putBoolean", Object.class, cls2, Boolean.TYPE);
-            cls.getMethod("getFloat", Object.class, cls2);
-            cls.getMethod("putFloat", Object.class, cls2, Float.TYPE);
-            cls.getMethod("getDouble", Object.class, cls2);
-            cls.getMethod("putDouble", Object.class, cls2, Double.TYPE);
-            return true;
-        } catch (Throwable th) {
-            h6c.m10282i(th);
-            return false;
+        this.blocks = Vector.deserialize(inputSerializedData, new r1e((byte) 13), z);
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.value = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.type = inputSerializedData.readString(z);
         }
     }
 
-    @Override // p000.g6c
-    /* renamed from: i */
-    public final boolean mo6197i() {
-        Unsafe unsafe = this.f20686a;
-        if (unsafe != null) {
-            try {
-                Class<?> cls = unsafe.getClass();
-                cls.getMethod("objectFieldOffset", Field.class);
-                Class<?> cls2 = Long.TYPE;
-                cls.getMethod("getLong", Object.class, cls2);
-                if (h6c.m10276c() != null) {
-                    try {
-                        Class<?> cls3 = unsafe.getClass();
-                        cls3.getMethod("getByte", cls2);
-                        cls3.getMethod("putByte", cls2, Byte.TYPE);
-                        cls3.getMethod("getInt", cls2);
-                        cls3.getMethod("putInt", cls2, Integer.TYPE);
-                        cls3.getMethod("getLong", cls2);
-                        cls3.getMethod("putLong", cls2, cls2);
-                        cls3.getMethod("copyMemory", cls2, cls2, cls2);
-                        cls3.getMethod("copyMemory", Object.class, cls2, Object.class, cls2, cls2);
-                        return true;
-                    } catch (Throwable th) {
-                        h6c.m10282i(th);
-                        return false;
-                    }
-                }
-            } catch (Throwable th2) {
-                h6c.m10282i(th2);
-            }
+    @Override // org.telegram.tgnet.TLObject
+    public void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(constructor);
+        int flag = TLObject.setFlag(this.flags, 1, this.checkbox);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.checked);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 4, this.num != null);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 16, this.type != null);
+        this.flags = flag4;
+        outputSerializedData.writeInt32(flag4);
+        if (TLObject.hasFlag(this.flags, 4)) {
+            outputSerializedData.writeString(this.num);
         }
-        return false;
+        Vector.serialize(outputSerializedData, this.blocks);
+        if (TLObject.hasFlag(this.flags, 8)) {
+            outputSerializedData.writeInt32(this.value);
+        }
+        if (TLObject.hasFlag(this.flags, 16)) {
+            outputSerializedData.writeString(this.type);
+        }
     }
 }

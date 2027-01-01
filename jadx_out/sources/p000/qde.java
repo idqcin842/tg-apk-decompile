@@ -1,22 +1,29 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class qde implements lo7 {
-
-    /* renamed from: a */
-    public static final qde f59573a = new qde();
-
-    static {
-        eqb.m6874x(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, new ygd(1)), 2)), 3)), 4)), 5)), 6)));
+public final class qde extends rde {
+    @Override // p000.rde
+    /* renamed from: B */
+    public final rde mo14843s() {
+        super.mo14843s();
+        this.f65920m = new b00();
+        return this;
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    @Override // p000.rde, p000.kt5
+    /* renamed from: s */
+    public final /* bridge */ /* synthetic */ kt5 mo14843s() {
+        mo14843s();
+        return this;
+    }
+
+    @Override // p000.kt5
+    public final String toString() {
+        b00 b00Var = this.f65920m;
+        if (b00Var == null || b00Var.f3692a <= 0) {
+            return "<" + m25959z() + ">";
         }
-        throw null;
+        return "<" + m25959z() + " " + this.f65920m.toString() + ">";
     }
 }

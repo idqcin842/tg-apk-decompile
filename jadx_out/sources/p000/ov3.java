@@ -1,141 +1,112 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class ov3 implements gec {
+import android.media.VolumeProvider;
+import android.os.Build;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ov3 {
 
     /* renamed from: a */
-    public final /* synthetic */ boolean f55426a;
+    public byte f57252a;
 
     /* renamed from: b */
-    public final /* synthetic */ xx3 f55427b;
+    public int f57253b;
 
-    public ov3(xx3 xx3Var, boolean z) {
-        this.f55427b = xx3Var;
-        this.f55426a = z;
-    }
-
-    @Override // p000.gec
-    /* renamed from: a */
-    public final void mo8953a(int i) {
-        xx3 xx3Var = this.f55427b;
-        lv3 lv3Var = xx3Var.f85182h;
-        boolean z = false;
-        if (lv3Var != null) {
-            int currentItem = lv3Var.getCurrentItem();
-            int i2 = currentItem == 2 ? 1 : currentItem == 1 ? 2 : 0;
-            if (xx3Var.f85068B1 != i2) {
-                xx3Var.f85068B1 = i2;
-                d97.m5110d1().edit().putInt("selected_page", i2).commit();
-            }
-        }
-        xx3Var.m31086K(i == 0, true);
-        if (i == 2 && (this.f55426a || xx3Var.f85232w0)) {
-            z = true;
-        }
-        xx3Var.m31091Q(z, true);
-        if (xx3Var.f85226u1.mo3655z()) {
-            if (i == 0) {
-                xu3 xu3Var = xx3Var.f85146W;
-                if (xu3Var != null) {
-                    xu3Var.f40655d.requestFocus();
-                    return;
-                }
-                return;
-            }
-            if (i == 1) {
-                cv3 cv3Var = xx3Var.f85208p0;
-                if (cv3Var != null) {
-                    cv3Var.f40655d.requestFocus();
-                    return;
-                }
-                return;
-            }
-            iv3 iv3Var = xx3Var.f85089H0;
-            if (iv3Var != null) {
-                iv3Var.f40655d.requestFocus();
-            }
-        }
-    }
-
-    @Override // p000.gec
-    /* renamed from: b */
-    public final void mo8954b(float f, int i, int i2) {
-        xx3 xx3Var = this.f55427b;
-        lx3 lx3Var = xx3Var.f85089H0;
-        lx3 lx3Var2 = xx3Var.f85208p0;
-        lx3 lx3Var3 = xx3Var.f85146W;
-        kv3 kv3Var = xx3Var.f85073D0;
-        fv3 fv3Var = xx3Var.f85077E0;
-        ew3 ew3Var = xx3Var.f85211q0;
-        av3 av3Var = xx3Var.f85186i0;
-        jw3 jw3Var = xx3Var.f85124Q;
-        boolean z = true;
-        if (xx3Var.f85240y0 != null && xx3Var.f85183h0 != null) {
-            if (i == 0) {
-                jw3Var.setVisibility(0);
-                av3Var.setVisibility(f == 0.0f ? 8 : 0);
-                ew3Var.setVisibility(f == 0.0f ? 8 : 0);
-                fv3Var.setVisibility(8);
-                if (kv3Var != null) {
-                    kv3Var.setVisibility(8);
-                }
-            } else if (i == 1) {
-                jw3Var.setVisibility(8);
-                av3Var.setVisibility(0);
-                ew3Var.setVisibility(0);
-                fv3Var.setVisibility(f == 0.0f ? 8 : 0);
-                if (kv3Var != null) {
-                    kv3Var.setVisibility(f != 0.0f ? 0 : 8);
-                }
-            } else if (i == 2) {
-                jw3Var.setVisibility(8);
-                av3Var.setVisibility(8);
-                ew3Var.setVisibility(8);
-                fv3Var.setVisibility(0);
-                if (kv3Var != null) {
-                    kv3Var.setVisibility(0);
-                }
-            }
-        }
-        xx3Var.getMeasuredWidth();
-        xx3Var.getPaddingLeft();
-        xx3Var.getPaddingRight();
-        yw3 yw3Var = xx3Var.f85226u1;
-        if (yw3Var != null) {
-            if (i == 1) {
-                yw3Var.mo3647r(i2 == 0 ? 0 : 2);
-            } else if (i == 2) {
-                yw3Var.mo3647r(3);
-            } else {
-                yw3Var.mo3647r(0);
-            }
-        }
-        xx3Var.m31087L(true);
-        int currentItem = xx3Var.f85182h.getCurrentItem();
-        lx3 lx3Var4 = currentItem == 0 ? lx3Var3 : currentItem == 1 ? lx3Var2 : lx3Var;
-        String obj = lx3Var4.f40655d.getText().toString();
-        int i3 = 0;
-        while (i3 < 3) {
-            lx3 lx3Var5 = i3 == 0 ? lx3Var3 : i3 == 1 ? lx3Var2 : lx3Var;
-            if (lx3Var5 != null) {
-                jx3 jx3Var = lx3Var5.f40655d;
-                if (lx3Var5 != lx3Var4 && jx3Var != null && !jx3Var.getText().toString().equals(obj)) {
-                    jx3Var.setText(obj);
-                    jx3Var.setSelection(obj.length());
-                }
-            }
-            i3++;
-        }
-        if ((i != 0 || f <= 0.0f) && i != 1) {
-            z = false;
-        }
-        xx3Var.m31092R(z);
-        xx3Var.m31100Z();
-    }
-
-    @Override // p000.gec
     /* renamed from: c */
-    public final void mo8955c(int i) {
+    public int f57254c;
+
+    /* renamed from: d */
+    public final Object f57255d;
+
+    /* renamed from: e */
+    public Object f57256e;
+
+    /* renamed from: f */
+    public Object f57257f;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public ov3(iq2 iq2Var, int i, int i2, int i3, String str) {
+        this.f57257f = iq2Var;
+        this.f57252a = i;
+        this.f57253b = i2;
+        this.f57254c = i3;
+        this.f57255d = str;
+    }
+
+    /* renamed from: a */
+    public final int m22206a(int i) {
+        wd7 wd7Var = (wd7) ((wd7) this.f57256e).f82655a.get(i);
+        int i2 = 1;
+        int i3 = 2;
+        if (this.f57252a == 2) {
+            if (wd7Var != null) {
+                this.f57256e = wd7Var;
+                this.f57254c++;
+            } else if (i == 65038) {
+                m22208c();
+            } else if (i != 65039) {
+                wd7 wd7Var2 = (wd7) this.f57256e;
+                if (wd7Var2.f82656b != null) {
+                    i3 = 3;
+                    if (this.f57254c != 1) {
+                        this.f57257f = wd7Var2;
+                        m22208c();
+                    } else if (m22209d()) {
+                        this.f57257f = (wd7) this.f57256e;
+                        m22208c();
+                    } else {
+                        m22208c();
+                    }
+                } else {
+                    m22208c();
+                }
+            }
+            i2 = i3;
+        } else if (wd7Var == null) {
+            m22208c();
+        } else {
+            this.f57252a = (byte) 2;
+            this.f57256e = wd7Var;
+            this.f57254c = 1;
+            i2 = i3;
+        }
+        this.f57253b = i;
+        return i2;
+    }
+
+    /* renamed from: b */
+    public final VolumeProvider m22207b() {
+        ov3 ov3Var;
+        if (((VolumeProvider) this.f57256e) != null) {
+            ov3Var = this;
+        } else if (Build.VERSION.SDK_INT >= 30) {
+            ov3Var = this;
+            ov3Var.f57256e = new v9f(ov3Var, this.f57252a, this.f57253b, this.f57254c, (String) this.f57255d);
+        } else {
+            ov3Var = this;
+            ov3Var.f57256e = new w9f(ov3Var, ov3Var.f57252a, ov3Var.f57253b, ov3Var.f57254c);
+        }
+        return (VolumeProvider) ov3Var.f57256e;
+    }
+
+    /* renamed from: c */
+    public final void m22208c() {
+        this.f57252a = (byte) 1;
+        this.f57256e = (wd7) this.f57255d;
+        this.f57254c = 0;
+    }
+
+    /* renamed from: d */
+    public final boolean m22209d() {
+        td7 m25079b = ((wd7) this.f57256e).f82656b.m25079b();
+        int m5695a = m25079b.m5695a(6);
+        return !(m5695a == 0 || m25079b.f14160b.get(m5695a + m25079b.f14159a) == 0) || this.f57253b == 65039;
+    }
+
+    public ov3(wd7 wd7Var) {
+        this.f57252a = (byte) 1;
+        this.f57255d = wd7Var;
+        this.f57256e = wd7Var;
     }
 }

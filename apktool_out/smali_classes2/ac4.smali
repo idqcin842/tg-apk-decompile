@@ -1,251 +1,253 @@
 .class public final Lac4;
-.super Ld16;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Landroid/text/TextWatcher;
 
 
 # instance fields
-.field public final synthetic q:Lzc2;
+.field public final synthetic a:B
+
+.field public b:Z
+
+.field public final synthetic c:Lorg/telegram/ui/Components/EditTextBoldCursor;
 
 
 # direct methods
-.method public constructor <init>(Lzc2;Landroid/content/Context;)V
+.method public synthetic constructor <init>(Lorg/telegram/ui/Components/EditTextBoldCursor;B)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lac4;->q:Lzc2;
+    iput-byte p2, p0, Lac4;->a:B
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, Ld16;-><init>(Landroid/content/Context;)V
+    iput-object p1, p0, Lac4;->c:Lorg/telegram/ui/Components/EditTextBoldCursor;
 
     .line 4
     .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method private final a(IIILjava/lang/CharSequence;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method private final b(IIILjava/lang/CharSequence;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method private final c(IIILjava/lang/CharSequence;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method private final d(IIILjava/lang/CharSequence;)V
+    .locals 0
+
+    .line 1
     return-void
 .end method
 
 
 # virtual methods
-.method public final g(Landroid/view/View;Le59;)V
-    .locals 5
+.method public final afterTextChanged(Landroid/text/Editable;)V
+    .locals 7
 
     .line 1
-    invoke-virtual {p0}, Ld16;->o()I
+    iget-byte v0, p0, Lac4;->a:B
 
     .line 2
     .line 3
+    const/4 v1, 0x0
+
     .line 4
-    move-result v0
+    const/4 v2, 0x2
 
     .line 5
-    invoke-virtual {p0, v0, p1}, Ld16;->j(ILandroid/view/View;)I
+    const/4 v3, 0x3
 
     .line 6
-    .line 7
-    .line 8
-    move-result v0
+    const/4 v4, 0x1
 
+    .line 7
+    iget-object v5, p0, Lac4;->c:Lorg/telegram/ui/Components/EditTextBoldCursor;
+
+    .line 8
     .line 9
-    const/high16 v1, 0x42700000    # 60.0f
+    packed-switch v0, :pswitch_data_0
 
     .line 10
     .line 11
-    if-gtz v0, :cond_2
-
     .line 12
-    .line 13
-    const/high16 v2, 0x41a80000    # 21.0f
+    iget-boolean v0, p0, Lac4;->b:Z
 
+    .line 13
     .line 14
-    .line 15
     if-nez v0, :cond_0
 
+    .line 15
     .line 16
-    .line 17
-    invoke-virtual {p1}, Landroid/view/View;->getLeft()I
+    invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
 
+    .line 17
     .line 18
     .line 19
+    move-result v0
+
     .line 20
-    move-result v3
+    const/16 v6, 0x28
 
     .line 21
-    invoke-static {v2}, Lnl;->M(F)I
-
     .line 22
+    if-le v0, v6, :cond_0
+
     .line 23
     .line 24
-    move-result v4
+    iput-boolean v4, p0, Lac4;->b:Z
 
     .line 25
-    sub-int/2addr v3, v4
-
     .line 26
-    if-ltz v3, :cond_2
+    invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
 
     .line 27
     .line 28
-    :cond_0
-    if-ltz v0, :cond_1
-
     .line 29
+    move-result v0
+
     .line 30
-    if-nez v0, :cond_3
+    invoke-interface {p1, v6, v0}, Landroid/text/Editable;->delete(II)Landroid/text/Editable;
 
     .line 31
     .line 32
-    invoke-virtual {p1}, Landroid/view/View;->getRight()I
-
     .line 33
+    invoke-static {v5}, Lgm;->E3(Landroid/view/View;)V
+
     .line 34
     .line 35
-    move-result v3
-
     .line 36
-    invoke-static {v2}, Lnl;->M(F)I
+    :try_start_0
+    invoke-virtual {v5, v3, v2}, Landroid/view/View;->performHapticFeedback(II)Z
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 37
     .line 38
     .line 39
-    move-result v2
+    :catch_0
+    iput-boolean v1, p0, Lac4;->b:Z
 
     .line 40
-    add-int/2addr v2, v3
-
     .line 41
-    iget-object v3, p0, Lac4;->q:Lzc2;
+    :cond_0
+    return-void
 
     .line 42
+    :pswitch_0
+    iget-boolean v0, p0, Lac4;->b:Z
+
     .line 43
-    iget-object v3, v3, Lzc2;->J:Ljava/lang/Object;
-
     .line 44
+    if-nez v0, :cond_1
+
     .line 45
-    check-cast v3, Lhc4;
-
     .line 46
-    .line 47
-    invoke-virtual {v3}, Landroid/view/View;->getMeasuredWidth()I
+    invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
 
+    .line 47
     .line 48
     .line 49
+    move-result v0
+
     .line 50
-    move-result v3
+    const/16 v6, 0x20
 
     .line 51
-    if-le v2, v3, :cond_3
-
     .line 52
-    .line 53
-    :cond_1
-    invoke-static {v1}, Lnl;->M(F)I
+    if-le v0, v6, :cond_1
 
+    .line 53
     .line 54
+    iput-boolean v4, p0, Lac4;->b:Z
+
     .line 55
     .line 56
-    move-result v1
+    invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
 
     .line 57
-    sub-int/2addr v0, v1
-
     .line 58
-    goto :goto_0
-
     .line 59
-    :cond_2
-    invoke-static {v1}, Lnl;->M(F)I
+    move-result v0
 
     .line 60
+    invoke-interface {p1, v6, v0}, Landroid/text/Editable;->delete(II)Landroid/text/Editable;
+
     .line 61
     .line 62
-    move-result v1
-
     .line 63
-    add-int/2addr v0, v1
+    invoke-static {v5}, Lgm;->E3(Landroid/view/View;)V
 
     .line 64
-    :cond_3
-    :goto_0
-    invoke-virtual {p0}, Ld16;->p()I
-
     .line 65
     .line 66
+    :try_start_1
+    invoke-virtual {v5, v3, v2}, Landroid/view/View;->performHapticFeedback(II)Z
+    :try_end_1
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
+
     .line 67
-    move-result v1
-
     .line 68
-    invoke-virtual {p0, v1, p1}, Ld16;->k(ILandroid/view/View;)I
-
     .line 69
+    :catch_1
+    iput-boolean v1, p0, Lac4;->b:Z
+
     .line 70
     .line 71
-    move-result p1
+    :cond_1
+    return-void
 
     .line 72
-    mul-int v1, v0, v0
+    nop
 
     .line 73
-    .line 74
-    mul-int v2, p1, p1
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
 
-    .line 75
-    .line 76
-    add-int/2addr v2, v1
+.method public final beforeTextChanged(Ljava/lang/CharSequence;III)V
+    .locals 0
 
-    .line 77
-    int-to-double v1, v2
+    .line 1
+    iget-byte p0, p0, Lac4;->a:B
 
-    .line 78
-    invoke-static {v1, v2}, Ljava/lang/Math;->sqrt(D)D
+    .line 2
+    .line 3
+    return-void
+.end method
 
-    .line 79
-    .line 80
-    .line 81
-    move-result-wide v1
+.method public final onTextChanged(Ljava/lang/CharSequence;III)V
+    .locals 0
 
-    .line 82
-    double-to-int v1, v1
+    .line 1
+    iget-byte p0, p0, Lac4;->a:B
 
-    .line 83
-    const/16 v2, 0xb4
-
-    .line 84
-    .line 85
-    invoke-virtual {p0, v1}, Ld16;->m(I)I
-
-    .line 86
-    .line 87
-    .line 88
-    move-result v1
-
-    .line 89
-    invoke-static {v2, v1}, Ljava/lang/Math;->max(II)I
-
-    .line 90
-    .line 91
-    .line 92
-    move-result v1
-
-    .line 93
-    if-lez v1, :cond_4
-
-    .line 94
-    .line 95
-    neg-int v0, v0
-
-    .line 96
-    neg-int p1, p1
-
-    .line 97
-    iget-object p0, p0, Ld16;->j:Landroid/view/animation/DecelerateInterpolator;
-
-    .line 98
-    .line 99
-    invoke-virtual {p2, v0, p1, v1, p0}, Le59;->b(IIILandroid/view/animation/Interpolator;)V
-
-    .line 100
-    .line 101
-    .line 102
-    :cond_4
+    .line 2
+    .line 3
     return-void
 .end method

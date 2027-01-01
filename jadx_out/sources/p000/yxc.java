@@ -1,34 +1,22 @@
 package p000;
 
-import android.content.Context;
-import org.telegram.messenger.Utilities;
-import org.telegram.utils.twidget.C1339x;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class yxc implements sj4 {
-
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public abstract class yxc extends TLObject {
     /* renamed from: a */
-    public final /* synthetic */ Context f88507a;
-
-    public yxc(Context context) {
-        this.f88507a = context;
-    }
-
-    @Override // p000.sj4
-    /* renamed from: a */
-    public final void mo5050a() {
-        C1339x c1339x = C1339x.f54977w;
-        synchronized (c1339x.f54981a) {
-            c1339x.f54992l = false;
+    public static yxc m33323a(InputSerializedData inputSerializedData, int i, boolean z) {
+        yxc yxcVar;
+        if (i != 16313608) {
+            yxcVar = i != 732034510 ? null : new ayc();
+        } else {
+            zxc zxcVar = new zxc();
+            zxcVar.colors = new ArrayList<>();
+            yxcVar = zxcVar;
         }
-        c1339x.f54982b.removeCallbacks(c1339x.f55002v);
-        c1339x.f54982b.postDelayed(c1339x.f55002v, 30000L);
-    }
-
-    @Override // p000.sj4
-    /* renamed from: b */
-    public final void mo5051b() {
-        Utilities.f50155e.m10678b(new yc1(this.f88507a, (byte) 29));
+        return (yxc) TLObject.TLdeserialize("help.PeerColors", yxcVar, inputSerializedData, i, z);
     }
 }

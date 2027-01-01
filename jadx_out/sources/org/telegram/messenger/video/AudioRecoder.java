@@ -8,20 +8,20 @@ import java.nio.ByteBuffer;
 import java.nio.ShortBuffer;
 import java.util.ArrayList;
 import org.telegram.messenger.video.MediaCodecVideoConvertor;
-import p000.f84;
-import p000.g10;
+import p000.f20;
+import p000.u94;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class AudioRecoder {
     private static final int BYTES_PER_SHORT = 2;
-    ArrayList<g10> audioInputs;
+    ArrayList<f20> audioInputs;
     private final MediaCodec encoder;
     private boolean encoderDone;
     private ByteBuffer[] encoderInputBuffers;
     private ByteBuffer[] encoderOutputBuffers;
     public final MediaFormat format;
-    g10 mainInput;
+    f20 mainInput;
     private int sampleRate;
     private long totalDurationUs;
     private final int TIMEOUT_USEC = 2500;
@@ -36,14 +36,14 @@ public class AudioRecoder {
     private int channelCount = 2;
     private long encoderInputPresentationTimeUs = 0;
 
-    public AudioRecoder(ArrayList<g10> arrayList, long j) {
+    public AudioRecoder(ArrayList<f20> arrayList, long j) {
         this.sampleRate = 44100;
         this.audioInputs = arrayList;
         this.totalDurationUs = j;
         this.mainInput = arrayList.get(0);
         for (int i = 0; i < arrayList.size(); i++) {
-            if (arrayList.get(i).mo8132b() > this.sampleRate) {
-                this.sampleRate = arrayList.get(i).mo8132b();
+            if (arrayList.get(i).mo6649b() > this.sampleRate) {
+                this.sampleRate = arrayList.get(i).mo6649b();
             }
         }
         MediaCodec createEncoderByType = MediaCodec.createEncoderByType("audio/mp4a-latm");
@@ -56,7 +56,7 @@ public class AudioRecoder {
         this.encoderInputBuffers = createEncoderByType.getInputBuffers();
         this.encoderOutputBuffers = createEncoderByType.getOutputBuffers();
         for (int i2 = 0; i2 < arrayList.size(); i2++) {
-            arrayList.get(i2).mo8135e(this.sampleRate, this.channelCount);
+            arrayList.get(i2).mo6652e(this.sampleRate, this.channelCount);
         }
     }
 
@@ -64,7 +64,7 @@ public class AudioRecoder {
         if (this.encoderInputPresentationTimeUs > this.totalDurationUs) {
             return false;
         }
-        return this.mainInput.mo8133c();
+        return this.mainInput.mo6650c();
     }
 
     private void mix(ShortBuffer shortBuffer) {
@@ -73,8 +73,8 @@ public class AudioRecoder {
             boolean z = false;
             short s = 0;
             for (int i2 = 0; i2 < this.audioInputs.size() && isInputAvailable(); i2++) {
-                if (this.audioInputs.get(i2).mo8133c()) {
-                    s = (short) ((((short) (r6.mo8131a() * r6.f20137a)) / this.audioInputs.size()) + s);
+                if (this.audioInputs.get(i2).mo6650c()) {
+                    s = (short) ((((short) (r6.mo6648a() * r6.f17003a)) / this.audioInputs.size()) + s);
                     z = true;
                 }
             }
@@ -88,10 +88,10 @@ public class AudioRecoder {
         try {
             this.encoder.stop();
             for (int i = 0; i < this.audioInputs.size(); i++) {
-                this.audioInputs.get(i).mo8134d();
+                this.audioInputs.get(i).mo6651d();
             }
         } catch (Exception e) {
-            f84.m7252g(e);
+            u94.m28732g(e);
         }
     }
 

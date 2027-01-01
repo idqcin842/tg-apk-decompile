@@ -1,36 +1,42 @@
 package p000;
 
-import android.content.Context;
-import org.telegram.messenger.web.R;
-import org.telegram.tgnet.TLRPC;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class a61 extends saa {
+public final /* synthetic */ class a61 implements View.OnClickListener {
 
-    /* renamed from: Q2 */
-    public final /* synthetic */ lu0 f434Q2;
+    /* renamed from: a */
+    public final /* synthetic */ byte f424a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public a61(Context context, String str, String str2, ckb ckbVar, lu0 lu0Var) {
-        super(context, null, str, false, str2, false, ckbVar);
-        this.f434Q2 = lu0Var;
+    /* renamed from: b */
+    public final /* synthetic */ v61 f425b;
+
+    public /* synthetic */ a61(v61 v61Var, byte b) {
+        this.f424a = b;
+        this.f425b = v61Var;
     }
 
-    @Override // p000.saa
-    /* renamed from: G0 */
-    public final void mo405G0(zd6 zd6Var, int i, TLRPC.TL_forumTopic tL_forumTopic, boolean z) {
-        String m24215a0;
-        if (z) {
-            if (zd6Var == null || zd6Var.m32284m() != 1) {
-                m24215a0 = s76.m24215a0(null, null, 2131748934, s76.m24183G(zd6Var == null ? 1 : zd6Var.m32284m(), "Chats", new Object[0]));
-            } else {
-                long j = ((TLRPC.Dialog) zd6Var.m32285n(0)).f50266id;
-                m24215a0 = (j == 0 || j == e7c.m6212h(this.f40343a).m6219e()) ? s76.m24195M0(2131748932, null) : s76.m24215a0(null, null, 2131748931, d97.m5125s1(this.f40343a).m5132A1(j, true));
-            }
-            sz0 m31Q = new a01(this.f434Q2.f40299E, this.f40306H0).m31Q(R.raw.forward, 36, AbstractC1097nl.m16688U2(m24215a0));
-            m31Q.f68770s = false;
-            m31Q.mo22340j();
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        switch (this.f424a) {
+            case 0:
+                Long l = (Long) view.getTag();
+                v61 v61Var = this.f425b;
+                ga2 m25755i1 = v61Var.getMessagesController().m25755i1(l.longValue(), false, null);
+                kjb m25636O0 = v61Var.getMessagesController().m25636O0(l);
+                v61Var.f77689P = m25636O0;
+                if (m25755i1 == null) {
+                    v61Var.f77690Q = l;
+                    v61Var.getMessagesController().m25763j3(0, l.longValue(), true);
+                    break;
+                } else {
+                    j6f.m12999k(m25636O0, null, false, null, v61Var.getParentActivity(), v61Var, v61Var.getAccountInstance());
+                    break;
+                }
+            default:
+                v61.m29794s0(this.f425b);
+                break;
         }
     }
 }

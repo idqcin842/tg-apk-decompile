@@ -1,124 +1,119 @@
 .class public final Lrrd;
-.super La4;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lrrd;",
-            ">;"
-        }
-    .end annotation
-.end field
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:I
+.field public data:Lorg/telegram/tgnet/NativeByteBuffer;
 
-.field public final b:Landroid/os/ParcelFileDescriptor;
+.field public peer:Lasb;
 
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Lypd;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x5
-
-    .line 4
-    invoke-direct {v0, v1}, Lypd;-><init>(B)V
-
-    .line 5
-    .line 6
-    .line 7
-    sput-object v0, Lrrd;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public constructor <init>(ILandroid/os/ParcelFileDescriptor;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput p1, p0, Lrrd;->a:I
-
-    .line 5
-    .line 6
-    iput-object p2, p0, Lrrd;->b:Landroid/os/ParcelFileDescriptor;
-
-    .line 7
-    .line 8
-    return-void
-.end method
+.field public random_id:J
 
 
 # virtual methods
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 3
+.method public final deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+    .locals 0
 
     .line 1
-    const/16 v0, 0x4f45
+    invoke-static {p1, p2, p3}, Lm2d;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lm2d;
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, Lwse;->r(Landroid/os/Parcel;I)I
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public final freeResources()V
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Lorg/telegram/tgnet/TLObject;->disableFree:Z
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
 
     .line 4
     .line 5
-    .line 6
-    move-result v0
+    iget-object v0, p0, Lrrd;->data:Lorg/telegram/tgnet/NativeByteBuffer;
 
+    .line 6
     .line 7
-    const/4 v1, 0x4
+    if-eqz v0, :cond_0
 
     .line 8
-    const/4 v2, 0x2
-
     .line 9
-    invoke-static {p1, v2, v1}, Lwse;->q(Landroid/os/Parcel;II)V
+    invoke-virtual {v0}, Lorg/telegram/tgnet/NativeByteBuffer;->reuse()V
 
     .line 10
     .line 11
     .line 12
-    iget v1, p0, Lrrd;->a:I
+    const/4 v0, 0x0
+
+    .line 13
+    iput-object v0, p0, Lrrd;->data:Lorg/telegram/tgnet/NativeByteBuffer;
+
+    .line 14
+    .line 15
+    :cond_0
+    return-void
+.end method
+
+.method public final getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "messages.sendEncryptedService"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 2
+
+    .line 1
+    const v0, 0x32d439a4
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object v0, p0, Lrrd;->peer:Lasb;
+
+    .line 8
+    .line 9
+    invoke-virtual {v0, p1}, Lasb;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 10
+    .line 11
+    .line 12
+    iget-wide v0, p0, Lrrd;->random_id:J
 
     .line 13
     .line 14
-    invoke-virtual {p1, v1}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
 
     .line 15
     .line 16
     .line 17
-    const/4 v1, 0x3
+    iget-object p0, p0, Lrrd;->data:Lorg/telegram/tgnet/NativeByteBuffer;
 
     .line 18
-    iget-object p0, p0, Lrrd;->b:Landroid/os/ParcelFileDescriptor;
-
     .line 19
-    .line 20
-    invoke-static {p1, v1, p0, p2}, Lwse;->k(Landroid/os/Parcel;ILandroid/os/Parcelable;I)V
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeByteBuffer(Lorg/telegram/tgnet/NativeByteBuffer;)V
 
+    .line 20
     .line 21
     .line 22
-    .line 23
-    invoke-static {p1, v0}, Lwse;->s(Landroid/os/Parcel;I)V
-
-    .line 24
-    .line 25
-    .line 26
     return-void
 .end method

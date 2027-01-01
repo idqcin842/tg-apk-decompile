@@ -8,18 +8,18 @@ import java.util.function.BiFunction;
 import java.util.function.Function;
 import p003j$.time.AbstractC0454a;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes4.dex */
 public interface Map<K, V> {
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     /* renamed from: j$.util.Map$-EL, reason: invalid class name */
     public final /* synthetic */ class EL {
         public static /* synthetic */ void forEach(java.util.Map map, BiConsumer biConsumer) {
             if (map instanceof Map) {
                 ((Map) map).forEach(biConsumer);
             } else if (map instanceof ConcurrentMap) {
-                AbstractC0454a.m12417g((ConcurrentMap) map, biConsumer);
+                AbstractC0454a.m12365g((ConcurrentMap) map, biConsumer);
             } else {
                 CC.$default$forEach(map, biConsumer);
             }
@@ -93,7 +93,7 @@ public interface Map<K, V> {
 
     void replaceAll(BiFunction<? super K, ? super V, ? extends V> biFunction);
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     /* renamed from: j$.util.Map$-CC, reason: invalid class name */
     public final /* synthetic */ class CC {
         /* JADX WARN: Multi-variable type inference failed */

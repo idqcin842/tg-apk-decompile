@@ -1,17 +1,21 @@
 package p000;
 
-import android.widget.FrameLayout;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class my0 {
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public abstract class my0 extends FrameLayout implements ry0 {
-    @Override // p000.ry0
     /* renamed from: a */
-    public final void mo16014a() {
-    }
+    public final long f45330a;
 
-    @Override // p000.ry0
     /* renamed from: b */
-    public final void mo16015b() {
+    public final int f45331b;
+
+    /* renamed from: c */
+    public final int f45332c;
+
+    public my0(long j, int i, int i2) {
+        this.f45330a = j;
+        this.f45331b = i;
+        this.f45332c = i2;
     }
 }

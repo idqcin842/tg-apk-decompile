@@ -1,71 +1,73 @@
-.class public final Lty2;
-.super Liy2;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lty2;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Lhp4;
 
 
 # instance fields
-.field public final e:Landroid/content/Context;
+.field public final synthetic a:Landroid/os/CancellationSignal;
 
-.field public f:Lzx2;
+.field public final synthetic b:Ljava/util/concurrent/Executor;
 
-.field public g:Ljava/util/concurrent/Executor;
-
-.field public h:Landroid/os/CancellationSignal;
-
-.field public final i:Ljx2;
+.field public final synthetic c:Lxx2;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;)V
-    .locals 2
+.method public synthetic constructor <init>(Landroid/os/CancellationSignal;Ljava/util/concurrent/Executor;Lxx2;)V
+    .locals 0
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lty2;->a:Landroid/os/CancellationSignal;
 
     .line 5
     .line 6
+    iput-object p2, p0, Lty2;->b:Ljava/util/concurrent/Executor;
+
     .line 7
-    iput-object p1, p0, Lty2;->e:Landroid/content/Context;
+    .line 8
+    iput-object p3, p0, Lty2;->c:Lxx2;
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lty2;->c:Lxx2;
+
+    .line 2
+    .line 3
+    check-cast p1, Ljava/lang/Void;
+
+    .line 4
+    .line 5
+    iget-object v1, p0, Lty2;->a:Landroid/os/CancellationSignal;
+
+    .line 6
+    .line 7
+    iget-object p0, p0, Lty2;->b:Ljava/util/concurrent/Executor;
 
     .line 8
     .line 9
-    new-instance p1, Landroid/os/Handler;
+    invoke-static {v1, p0, v0, p1}, Landroidx/credentials/playservices/CredentialProviderPlayServicesImpl;->$r8$lambda$McATJhcckTZ1GXTTotrMY9ugoKk(Landroid/os/CancellationSignal;Ljava/util/concurrent/Executor;Lxx2;Ljava/lang/Void;)Lyse;
 
     .line 10
     .line 11
-    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
-
     .line 12
+    move-result-object p0
+
     .line 13
-    .line 14
-    move-result-object v0
-
-    .line 15
-    invoke-direct {p1, v0}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
-
-    .line 16
-    .line 17
-    .line 18
-    new-instance v0, Ljx2;
-
-    .line 19
-    .line 20
-    const/4 v1, 0x3
-
-    .line 21
-    invoke-direct {v0, p0, p1, v1}, Ljx2;-><init>(Liy2;Landroid/os/Handler;B)V
-
-    .line 22
-    .line 23
-    .line 24
-    iput-object v0, p0, Lty2;->i:Ljx2;
-
-    .line 25
-    .line 26
-    return-void
+    return-object p0
 .end method

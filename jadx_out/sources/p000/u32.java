@@ -1,57 +1,60 @@
 package p000;
 
-import org.telegram.tgnet.p005tl.TL_stars;
+import android.content.Intent;
+import java.util.ArrayList;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class u32 implements v8c {
+public final class u32 implements j02 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f72116a;
+    public final /* synthetic */ twe f74208a;
 
     /* renamed from: b */
-    public final /* synthetic */ v8c f72117b;
+    public final /* synthetic */ t11 f74209b;
 
-    public /* synthetic */ u32(v8c v8cVar, byte b) {
-        this.f72116a = b;
-        this.f72117b = v8cVar;
+    /* renamed from: c */
+    public final /* synthetic */ AbstractC1224e f74210c;
+
+    public u32(t11 t11Var, twe tweVar, AbstractC1224e abstractC1224e) {
+        this.f74208a = tweVar;
+        this.f74209b = t11Var;
+        this.f74210c = abstractC1224e;
     }
 
-    @Override // p000.v8c
-    /* renamed from: a */
-    public final void mo82a(Object obj) {
-        byte b = this.f72116a;
-        v8c v8cVar = this.f72117b;
-        switch (b) {
-            case 0:
-                v8cVar.mo82a(new xe8((String) obj));
-                break;
-            case 1:
-                rrc rrcVar = (rrc) obj;
-                if (rrcVar != null) {
-                    v8cVar.mo82a(rrcVar);
-                    break;
-                }
-                break;
-            case 2:
-                String str = (String) obj;
-                m15.m15262m("disconnect session", str);
-                v8cVar.mo82a(str);
-                break;
-            case 3:
-                int[] iArr = (int[]) obj;
-                boolean z = false;
-                if (iArr.length >= 1 && iArr[0] == 0) {
-                    z = true;
-                }
-                v8cVar.mo82a(Boolean.valueOf(z));
-                break;
-            case 4:
-                v8cVar.mo82a((TL_stars.StarGift) obj);
-                break;
-            default:
-                v8cVar.mo82a((Boolean) obj);
-                break;
+    @Override // p000.j02
+    /* renamed from: F */
+    public final void mo1951F() {
+        try {
+            Intent intent = new Intent("android.intent.action.GET_CONTENT");
+            intent.setType("*/*");
+            this.f74210c.getParentActivity().startActivityForResult(intent, 28);
+        } catch (Exception e) {
+            u94.m28732g(e);
         }
+    }
+
+    @Override // p000.j02
+    /* renamed from: m */
+    public final void mo1953m(ArrayList arrayList, String str, ArrayList arrayList2, ArrayList arrayList3, boolean z, int i, long j, boolean z2, long j2) {
+        if (!arrayList.isEmpty()) {
+            this.f74208a.mo153a(new ng8((String) arrayList.get(0)));
+        }
+        this.f74209b.m18125V(true);
+    }
+
+    @Override // p000.j02
+    /* renamed from: o */
+    public final void mo1954o(ArrayList arrayList, boolean z, int i, long j) {
+        if (!arrayList.isEmpty()) {
+            this.f74208a.mo153a(new og8((g6a) arrayList.get(0)));
+        }
+        this.f74209b.m18125V(true);
+    }
+
+    @Override // p000.j02
+    /* renamed from: Z */
+    public final void mo1952Z() {
     }
 }

@@ -1,45 +1,47 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class doe implements oue {
+import android.graphics.Canvas;
+import android.graphics.drawable.Drawable;
+import android.view.View;
+import android.widget.ScrollView;
+import org.telegram.messenger.web.R;
 
-    /* renamed from: b */
-    public static final doe f13316b = new doe(0);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class doe extends ScrollView {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f13317a;
+    public Drawable f12804a;
 
-    public /* synthetic */ doe(byte b) {
-        this.f13317a = b;
-    }
+    /* renamed from: b */
+    public C1025ln f12805b;
 
-    @Override // p000.oue
-    public final boolean zza(Class cls) {
-        switch (this.f13317a) {
-            case 0:
-                return aoe.class.isAssignableFrom(cls);
-            default:
-                return false;
+    /* renamed from: c */
+    public boolean f12806c;
+
+    @Override // android.view.ViewGroup, android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        super.dispatchDraw(canvas);
+        float m15744f = this.f12805b.m15744f(false, canScrollVertically(-1) ? 1.0f : 0.0f) * 0.5f;
+        if (m15744f > 0.0f) {
+            Drawable drawable = this.f12804a;
+            if (drawable == null) {
+                drawable = getContext().getResources().getDrawable(R.drawable.header_shadow);
+                this.f12804a = drawable;
+            }
+            drawable.setBounds(0, getScrollY(), getWidth(), this.f12804a.getIntrinsicHeight() + getScrollY());
+            this.f12804a.setAlpha((int) (m15744f * 255.0f));
+            this.f12804a.draw(canvas);
         }
     }
 
-    @Override // p000.oue
-    public final cxe zzb(Class cls) {
-        switch (this.f13317a) {
-            case 0:
-                if (!aoe.class.isAssignableFrom(cls)) {
-                    String name = cls.getName();
-                    throw new IllegalArgumentException(name.length() != 0 ? "Unsupported message type: ".concat(name) : new String("Unsupported message type: "));
-                }
-                try {
-                    return (cxe) aoe.m1647f(cls.asSubclass(aoe.class)).mo160d(3);
-                } catch (Exception e) {
-                    String name2 = cls.getName();
-                    throw new RuntimeException(name2.length() != 0 ? "Unable to get message info for ".concat(name2) : new String("Unable to get message info for "), e);
-                }
-            default:
-                throw new IllegalStateException("This should never be called.");
+    @Override // android.widget.ScrollView, android.view.ViewGroup, android.view.ViewParent
+    public final void onNestedScroll(View view, int i, int i2, int i3, int i4) {
+        super.onNestedScroll(view, i, i2, i3, i4);
+        boolean canScrollVertically = canScrollVertically(-1);
+        if (this.f12806c != canScrollVertically) {
+            invalidate();
+            this.f12806c = canScrollVertically;
         }
     }
 }

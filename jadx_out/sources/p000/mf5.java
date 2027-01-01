@@ -1,49 +1,35 @@
 package p000;
 
-import android.os.IBinder;
-import android.os.Parcel;
+import java.util.List;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class mf5 implements of5 {
+public final class mf5 extends ze0 {
 
-    /* renamed from: a */
-    public IBinder f42205a;
+    /* renamed from: d */
+    public final List f43761d;
 
-    /* renamed from: a */
-    public final boolean m15597a(i13 i13Var) {
-        Parcel obtain = Parcel.obtain();
-        Parcel obtain2 = Parcel.obtain();
-        try {
-            obtain.writeInterfaceToken("android.support.customtabs.ICustomTabsService");
-            obtain.writeStrongBinder(i13Var);
-            this.f42205a.transact(3, obtain, obtain2, 0);
-            obtain2.readException();
-            return obtain2.readInt() != 0;
-        } finally {
-            obtain2.recycle();
-            obtain.recycle();
-        }
+    /* renamed from: e */
+    public final long f43762e;
+
+    public mf5(long j, List list) {
+        super(0L, list.size() - 1);
+        this.f43762e = j;
+        this.f43761d = list;
     }
 
-    @Override // android.os.IInterface
-    public final IBinder asBinder() {
-        return this.f42205a;
+    @Override // p000.ok6
+    /* renamed from: B */
+    public final long mo16620B() {
+        m34057a();
+        zf5 zf5Var = (zf5) this.f43761d.get((int) this.f93217c);
+        return this.f43762e + zf5Var.f93295e + zf5Var.f93293c;
     }
 
-    /* renamed from: b */
-    public final boolean m15598b() {
-        Parcel obtain = Parcel.obtain();
-        Parcel obtain2 = Parcel.obtain();
-        try {
-            obtain.writeInterfaceToken("android.support.customtabs.ICustomTabsService");
-            obtain.writeLong(0L);
-            this.f42205a.transact(2, obtain, obtain2, 0);
-            obtain2.readException();
-            return obtain2.readInt() != 0;
-        } finally {
-            obtain2.recycle();
-            obtain.recycle();
-        }
+    @Override // p000.ok6
+    /* renamed from: t */
+    public final long mo16621t() {
+        m34057a();
+        return this.f43762e + ((zf5) this.f43761d.get((int) this.f93217c)).f93295e;
     }
 }

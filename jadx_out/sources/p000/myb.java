@@ -1,60 +1,80 @@
 package p000;
 
-import java.util.ArrayList;
-import java.util.HashMap;
-import java.util.HashSet;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class myb {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public class myb extends lyb {
+    public static final int constructor = 77522308;
 
-    /* renamed from: a */
-    public final HashSet f43829a = new HashSet();
-
-    /* renamed from: b */
-    public final HashMap f43830b = new HashMap();
-
-    /* renamed from: c */
-    public static String m16019c(int i, String str) {
-        if (str.length() <= (i << 1) + 1) {
-            return str;
-        }
-        return str.substring(0, i) + "…" + str.substring(str.length() - i);
+    @Override // org.telegram.tgnet.TLObject
+    public String getName() {
+        return "invoice";
     }
 
-    /* renamed from: a */
-    public final String m16020a(String str) {
-        if (str == null) {
-            return null;
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.test = TLObject.hasFlag(readInt32, 1);
+        this.name_requested = TLObject.hasFlag(this.flags, 2);
+        this.phone_requested = TLObject.hasFlag(this.flags, 4);
+        this.email_requested = TLObject.hasFlag(this.flags, 8);
+        this.shipping_address_requested = TLObject.hasFlag(this.flags, 16);
+        this.flexible = TLObject.hasFlag(this.flags, 32);
+        this.phone_to_provider = TLObject.hasFlag(this.flags, 64);
+        this.email_to_provider = TLObject.hasFlag(this.flags, 128);
+        this.recurring = TLObject.hasFlag(this.flags, 512);
+        this.currency = inputSerializedData.readString(z);
+        this.prices = Vector.deserialize(inputSerializedData, new wod((byte) 27), z);
+        if (TLObject.hasFlag(this.flags, 256)) {
+            this.max_tip_amount = inputSerializedData.readInt64(z);
+            this.suggested_tip_amounts = Vector.deserializeLong(inputSerializedData, z);
         }
-        String str2 = (String) this.f43830b.get(str);
-        return str2 == null ? str : str2;
+        if (TLObject.hasFlag(this.flags, 1024)) {
+            this.terms_url = inputSerializedData.readString(z);
+        }
+        if (TLObject.hasFlag(this.flags, 2048)) {
+            this.subscription_period = inputSerializedData.readInt32(z);
+        }
     }
 
-    /* renamed from: b */
-    public final void m16021b(int i, ArrayList arrayList) {
-        HashMap hashMap = new HashMap();
-        int size = arrayList.size();
-        int i2 = 0;
-        while (i2 < size) {
-            Object obj = arrayList.get(i2);
-            i2++;
-            String str = (String) obj;
-            String m16019c = m16019c(i, str);
-            ArrayList arrayList2 = (ArrayList) hashMap.get(m16019c);
-            if (arrayList2 == null) {
-                arrayList2 = new ArrayList();
-                hashMap.put(m16019c, arrayList2);
-            }
-            arrayList2.add(str);
+    @Override // org.telegram.tgnet.TLObject
+    public void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(constructor);
+        int flag = TLObject.setFlag(this.flags, 1, this.test);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.name_requested);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 4, this.phone_requested);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 8, this.email_requested);
+        this.flags = flag4;
+        int flag5 = TLObject.setFlag(flag4, 16, this.shipping_address_requested);
+        this.flags = flag5;
+        int flag6 = TLObject.setFlag(flag5, 32, this.flexible);
+        this.flags = flag6;
+        int flag7 = TLObject.setFlag(flag6, 64, this.phone_to_provider);
+        this.flags = flag7;
+        int flag8 = TLObject.setFlag(flag7, 128, this.email_to_provider);
+        this.flags = flag8;
+        int flag9 = TLObject.setFlag(flag8, 512, this.recurring);
+        this.flags = flag9;
+        outputSerializedData.writeInt32(flag9);
+        outputSerializedData.writeString(this.currency);
+        Vector.serialize(outputSerializedData, this.prices);
+        if (TLObject.hasFlag(this.flags, 256)) {
+            outputSerializedData.writeInt64(this.max_tip_amount);
+            Vector.serializeLong(outputSerializedData, this.suggested_tip_amounts);
         }
-        for (ArrayList arrayList3 : hashMap.values()) {
-            if (arrayList3.size() == 1) {
-                String str2 = (String) arrayList3.get(0);
-                this.f43830b.put(str2, m16019c(i, str2));
-            } else {
-                m16021b(i + 1, arrayList3);
-            }
+        if (TLObject.hasFlag(this.flags, 1024)) {
+            outputSerializedData.writeString(this.terms_url);
+        }
+        if (TLObject.hasFlag(this.flags, 2048)) {
+            outputSerializedData.writeInt32(this.subscription_period);
         }
     }
 }

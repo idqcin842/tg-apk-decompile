@@ -1,106 +1,22 @@
 package p000;
 
-import org.telegram.messenger.web.R;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.p006ui.LaunchActivity;
-import org.telegram.tgnet.p005tl.TL_stories;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class aw5 implements v8c {
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class aw5 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f3818a;
+    public static final /* synthetic */ aw5[] f3405a = {new aw5("PUBLIC", 0), new aw5("PROTECTED", 1), new aw5("INTERNAL", 2), new aw5("PRIVATE", 3)};
 
-    /* renamed from: b */
-    public final /* synthetic */ LaunchActivity f3819b;
+    /* JADX INFO: Fake field, exist only in values array */
+    aw5 EF5;
 
-    /* renamed from: c */
-    public final /* synthetic */ gd5 f3820c;
-
-    /* renamed from: d */
-    public final /* synthetic */ Long f3821d;
-
-    public /* synthetic */ aw5(LaunchActivity launchActivity, gd5 gd5Var, Long l, byte b) {
-        this.f3818a = b;
-        this.f3819b = launchActivity;
-        this.f3820c = gd5Var;
-        this.f3821d = l;
+    public static aw5 valueOf(String str) {
+        return (aw5) Enum.valueOf(aw5.class, str);
     }
 
-    @Override // p000.v8c
-    /* renamed from: a */
-    public final void mo82a(Object obj) {
-        byte b = this.f3818a;
-        Long l = this.f3821d;
-        gd5 gd5Var = this.f3820c;
-        LaunchActivity launchActivity = this.f3819b;
-        TL_stories.StoryItem storyItem = (TL_stories.StoryItem) obj;
-        switch (b) {
-            case 0:
-                String str = LaunchActivity.f52606A1;
-                try {
-                    gd5Var.run();
-                } catch (Exception e) {
-                    f84.m7252g(e);
-                }
-                AbstractC1227e m19483P = LaunchActivity.m19483P();
-                if (storyItem != null) {
-                    if (!(storyItem instanceof TL_stories.TL_storyItemDeleted)) {
-                        if (m19483P != null) {
-                            storyItem.dialogId = l.longValue();
-                            z8b createOverlayStoryViewer = m19483P.createOverlayStoryViewer();
-                            createOverlayStoryViewer.m32193z();
-                            createOverlayStoryViewer.m32169J(launchActivity, storyItem, null);
-                            break;
-                        }
-                    } else {
-                        a01 m7Y = a01.m7Y();
-                        if (m7Y != null) {
-                            op2.m17888u(null, 2131744135, m7Y, R.raw.story_bomb1, 36);
-                            break;
-                        }
-                    }
-                } else {
-                    a01 m7Y2 = a01.m7Y();
-                    if (m7Y2 != null) {
-                        op2.m17888u(null, 2131744135, m7Y2, R.raw.story_bomb2, 36);
-                        break;
-                    }
-                }
-                break;
-            default:
-                String str2 = LaunchActivity.f52606A1;
-                try {
-                    gd5Var.run();
-                } catch (Exception e2) {
-                    f84.m7252g(e2);
-                }
-                AbstractC1227e m19483P2 = LaunchActivity.m19483P();
-                if (storyItem != null) {
-                    if (!(storyItem instanceof TL_stories.TL_storyItemDeleted)) {
-                        if (m19483P2 != null) {
-                            storyItem.dialogId = l.longValue();
-                            z8b createOverlayStoryViewer2 = m19483P2.createOverlayStoryViewer();
-                            createOverlayStoryViewer2.m32193z();
-                            createOverlayStoryViewer2.m32169J(launchActivity, storyItem, null);
-                            break;
-                        }
-                    } else {
-                        a01 m7Y3 = a01.m7Y();
-                        if (m7Y3 != null) {
-                            op2.m17888u(null, 2131744135, m7Y3, R.raw.story_bomb1, 36);
-                            break;
-                        }
-                    }
-                } else {
-                    a01 m7Y4 = a01.m7Y();
-                    if (m7Y4 != null) {
-                        op2.m17888u(null, 2131744135, m7Y4, R.raw.story_bomb2, 36);
-                        break;
-                    }
-                }
-                break;
-        }
+    public static aw5[] values() {
+        return (aw5[]) f3405a.clone();
     }
 }

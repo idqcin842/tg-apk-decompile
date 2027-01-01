@@ -3,247 +3,381 @@ package p000;
 import android.content.Context;
 import android.graphics.Canvas;
 import android.graphics.Paint;
-import android.graphics.Path;
 import android.graphics.RectF;
-import android.view.GestureDetector;
-import android.view.MotionEvent;
 import android.view.View;
+import android.widget.FrameLayout;
+import android.widget.HorizontalScrollView;
+import android.widget.LinearLayout;
+import java.util.HashSet;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class tu7 extends View {
-
-    /* renamed from: E */
-    public final C1545sm f71543E;
-
-    /* renamed from: F */
-    public q79 f71544F;
-
-    /* renamed from: G */
-    public float f71545G;
+public final class tu7 extends HorizontalScrollView implements p7e {
 
     /* renamed from: H */
-    public float f71546H;
+    public int f73469H;
 
     /* renamed from: I */
-    public rcb f71547I;
+    public int f73470I;
 
     /* renamed from: J */
-    public Runnable f71548J;
+    public int f73471J;
 
     /* renamed from: K */
-    public boolean f71549K;
+    public int f73472K;
 
     /* renamed from: L */
-    public su7 f71550L;
+    public final s7e f73473L;
+
+    /* renamed from: M */
+    public int f73474M;
+
+    /* renamed from: N */
+    public final C1025ln f73475N;
+
+    /* renamed from: O */
+    public final C1025ln f73476O;
 
     /* renamed from: a */
-    public final Paint f71551a;
+    public final LinearLayout.LayoutParams f73477a;
 
     /* renamed from: b */
-    public final Paint f71552b;
+    public final C1437pw f73478b;
 
     /* renamed from: c */
-    private Path f71553c;
+    public o3f f73479c;
 
     /* renamed from: d */
-    public final bj4 f71554d;
+    public final LinearLayout f73480d;
 
     /* renamed from: e */
-    public final RectF f71555e;
+    public q3f f73481e;
 
     /* renamed from: f */
-    public boolean f71556f;
+    public int f73482f;
 
     /* renamed from: h */
-    public boolean f71557h;
+    public int f73483h;
 
     /* renamed from: n */
-    public float f71558n;
+    public float f73484n;
 
     /* renamed from: r */
-    public float f71559r;
+    public final Paint f73485r;
 
     /* renamed from: s */
-    public long f71560s;
+    public int f73486s;
 
     /* renamed from: w */
-    public boolean f71561w;
+    public int f73487w;
 
     /* renamed from: x */
-    public final C1545sm f71562x;
+    public boolean f73488x;
 
     /* renamed from: y */
-    public final C1545sm f71563y;
+    public int f73489y;
 
-    public tu7(Context context) {
+    public tu7(Context context, s7e s7eVar) {
         super(context);
-        Paint paint = new Paint(1);
-        this.f71551a = paint;
-        Paint paint2 = new Paint(1);
-        this.f71552b = paint2;
-        this.f71553c = new Path();
-        this.f71555e = new RectF();
-        this.f71561w = true;
-        this.f71562x = new C1545sm(this);
-        this.f71563y = new C1545sm(this);
-        this.f71543E = new C1545sm(this);
-        this.f71547I = new rcb(1.0f, 0.016773745f, -1);
-        this.f71549K = true;
-        this.f71554d = new bj4(context, new ru7(this));
-        paint2.setColor(-1);
-        paint2.setShadowLayer(AbstractC1097nl.m16645M(4.0f), 0.0f, AbstractC1097nl.m16645M(2.0f), 1342177280);
-        paint.setColor(1090519039);
-        paint.setShadowLayer(AbstractC1097nl.m16645M(3.0f), 0.0f, AbstractC1097nl.m16645M(1.0f), 637534208);
+        this.f73478b = new C1437pw(this, (byte) 4);
+        this.f73483h = 0;
+        this.f73484n = 0.0f;
+        this.f73486s = -10066330;
+        this.f73487w = 436207616;
+        this.f73488x = false;
+        this.f73489y = AbstractC0361gm.m8796M(52.0f);
+        this.f73469H = AbstractC0361gm.m8796M(8.0f);
+        this.f73470I = AbstractC0361gm.m8796M(2.0f);
+        this.f73471J = AbstractC0361gm.m8796M(12.0f);
+        this.f73472K = AbstractC0361gm.m8796M(24.0f);
+        this.f73474M = 0;
+        b03 b03Var = b03.f3708h;
+        this.f73475N = new C1025ln(350L, this, b03Var);
+        this.f73476O = new C1025ln(350L, this, b03Var);
+        this.f73473L = s7eVar;
+        setFillViewport(true);
+        setWillNotDraw(false);
+        LinearLayout linearLayout = new LinearLayout(context);
+        this.f73480d = linearLayout;
+        linearLayout.setOrientation(0);
+        linearLayout.setLayoutParams(new FrameLayout.LayoutParams(-1, -1));
+        addView(linearLayout);
+        Paint paint = new Paint();
+        this.f73485r = paint;
+        paint.setAntiAlias(true);
+        paint.setStyle(Paint.Style.FILL);
+        this.f73477a = new LinearLayout.LayoutParams(-2, -1);
     }
 
     /* renamed from: a */
-    public final void m26156a(float f, float f2, float f3, Canvas canvas, boolean z) {
-        if (z) {
-            RectF rectF = AbstractC1097nl.f46076P;
-            rectF.set((f - f3) - AbstractC1097nl.m16645M(6.0f), (f2 - f3) - AbstractC1097nl.m16645M(6.0f), f + f3 + AbstractC1097nl.m16645M(6.0f), f2 + f3 + AbstractC1097nl.m16645M(6.0f));
-            canvas.saveLayerAlpha(rectF, (int) (this.f71559r * 255.0f), 31);
-        }
-        canvas.drawCircle(f, f2, f3, this.f71552b);
-        if (z) {
-            canvas.restore();
-        }
+    public final void m28253a(int i, CharSequence charSequence) {
+        su7 su7Var = new su7(this, getContext(), i);
+        su7Var.setTextSize(1, 14.0f);
+        su7Var.setTypeface(AbstractC0361gm.m8940o());
+        su7Var.setTextColor(m28254b(0.6f));
+        su7Var.setFocusable(true);
+        su7Var.setGravity(17);
+        su7Var.setText(charSequence);
+        pjh.m23047b(su7Var, 0.025f, 1.2f);
+        su7Var.setOnClickListener(new ViewOnClickListenerC1629v0(this, i, (byte) 15));
+        su7Var.setPadding(AbstractC0361gm.m8796M(16.0f), 0, AbstractC0361gm.m8796M(16.0f), 0);
+        this.f73480d.addView(su7Var, zch.m33995k(10.0f, 0.0f, 10.0f, 0.0f, -2, -2));
+        su7Var.setSelected(i == this.f73483h);
     }
 
     /* renamed from: b */
-    public final void m26157b(float f, float f2) {
-        this.f71545G = f;
-        this.f71546H = f2;
-        invalidate();
+    public final int m28254b(float f) {
+        return jk2.m13444p(w7e.m30895u0(w7e.f81069Fl, this.f73473L), (int) (f * 255.0f));
+    }
+
+    /* renamed from: c */
+    public final void m28255c() {
+        this.f73480d.removeAllViews();
+        this.f73482f = this.f73481e.getAdapter().mo6384b();
+        for (int i = 0; i < this.f73482f; i++) {
+            boolean z = this.f73481e.getAdapter() instanceof wx3;
+            q3f q3fVar = this.f73481e;
+            if (z) {
+                ((wx3) q3fVar.getAdapter()).getClass();
+                m28253a(i, this.f73481e.getAdapter().mo6386d(i));
+            } else {
+                m28253a(i, q3fVar.getAdapter().mo6386d(i));
+            }
+        }
+        m28257e();
+        getViewTreeObserver().addOnGlobalLayoutListener(new ViewTreeObserverOnGlobalLayoutListenerC1804zq(this, (byte) 5));
+    }
+
+    /* renamed from: d */
+    public final void m28256d(int i, int i2) {
+        View childAt;
+        if (this.f73482f == 0 || (childAt = this.f73480d.getChildAt(i)) == null) {
+            return;
+        }
+        int left = childAt.getLeft() + i2;
+        if (i > 0 || i2 > 0) {
+            left -= this.f73489y;
+        }
+        if (left != this.f73474M) {
+            this.f73474M = left;
+            scrollTo(left, 0);
+        }
+    }
+
+    /* renamed from: e */
+    public final void m28257e() {
+        int i = 0;
+        while (i < this.f73482f) {
+            View childAt = this.f73480d.getChildAt(i);
+            childAt.setLayoutParams(this.f73477a);
+            if (this.f73488x) {
+                childAt.setPadding(0, 0, 0, 0);
+                childAt.setLayoutParams(new LinearLayout.LayoutParams(-1, -1, 1.0f));
+            } else if (this.f73481e.getAdapter() instanceof wx3) {
+                ((wx3) this.f73481e.getAdapter()).getClass();
+                int m8796M = AbstractC0361gm.m8796M(i == 1 ? 12.0f : 18.0f);
+                childAt.setPadding(m8796M, 0, m8796M, 0);
+            } else {
+                int i2 = this.f73472K;
+                childAt.setPadding(i2, 0, i2, 0);
+            }
+            i++;
+        }
+    }
+
+    public int getDividerPadding() {
+        return this.f73471J;
+    }
+
+    public int getIndicatorColor() {
+        return this.f73486s;
+    }
+
+    public int getIndicatorHeight() {
+        return this.f73469H;
+    }
+
+    public int getScrollOffset() {
+        return this.f73489y;
+    }
+
+    public boolean getShouldExpand() {
+        return this.f73488x;
+    }
+
+    public int getTabPaddingLeftRight() {
+        return this.f73472K;
+    }
+
+    public int getUnderlineColor() {
+        return this.f73487w;
+    }
+
+    public int getUnderlineHeight() {
+        return this.f73470I;
     }
 
     @Override // android.view.View
     public final void onDraw(Canvas canvas) {
+        float m15744f;
+        float m15744f2;
+        int i;
+        if (isInEditMode() || this.f73482f == 0) {
+            super.onDraw(canvas);
+            return;
+        }
+        int height = getHeight();
+        int i2 = this.f73470I;
+        LinearLayout linearLayout = this.f73480d;
+        Paint paint = this.f73485r;
+        if (i2 != 0) {
+            paint.setColor(this.f73487w);
+            RectF rectF = AbstractC0361gm.f23037P;
+            rectF.set(0.0f, height - this.f73470I, linearLayout.getWidth(), height);
+            float f = this.f73470I / 2.0f;
+            canvas.drawRoundRect(rectF, f, f, paint);
+        }
+        View childAt = linearLayout.getChildAt(this.f73483h);
+        if (childAt != null) {
+            float paddingLeft = childAt.getPaddingLeft() + childAt.getLeft();
+            float right = childAt.getRight() - childAt.getPaddingRight();
+            float f2 = this.f73484n;
+            C1025ln c1025ln = this.f73476O;
+            C1025ln c1025ln2 = this.f73475N;
+            if (f2 <= 0.0f || (i = this.f73483h) >= this.f73482f - 1) {
+                m15744f = c1025ln2.m15744f(false, paddingLeft);
+                m15744f2 = c1025ln.m15744f(false, right);
+            } else {
+                View childAt2 = linearLayout.getChildAt(i + 1);
+                float paddingLeft2 = childAt2.getPaddingLeft() + childAt2.getLeft();
+                float right2 = childAt2.getRight() - childAt2.getPaddingRight();
+                float f3 = this.f73484n;
+                float f4 = 1.0f - f3;
+                m15744f = (paddingLeft * f4) + (paddingLeft2 * f3);
+                m15744f2 = (f4 * right) + (f3 * right2);
+                c1025ln2.m15744f(true, m15744f);
+                c1025ln.m15744f(true, m15744f2);
+                if (childAt instanceof su7) {
+                    su7 su7Var = (su7) childAt;
+                    su7Var.setTextColor(su7Var.f70468a.m28254b(AbstractC0361gm.m8848W1(0.6f, 0.8f, 1.0f - this.f73484n)));
+                }
+                if (childAt2 instanceof su7) {
+                    su7 su7Var2 = (su7) childAt2;
+                    su7Var2.setTextColor(su7Var2.f70468a.m28254b(AbstractC0361gm.m8848W1(0.6f, 0.8f, this.f73484n)));
+                }
+            }
+            if (this.f73469H != 0) {
+                paint.setColor(this.f73486s);
+                RectF rectF2 = AbstractC0361gm.f23037P;
+                rectF2.set(m15744f - AbstractC0361gm.m8796M(11.0f), getPaddingTop(), m15744f2 + AbstractC0361gm.m8796M(11.0f), height - getPaddingBottom());
+                rectF2.offset(getPaddingLeft(), 0.0f);
+                canvas.drawRoundRect(rectF2, rectF2.height() / 2.0f, rectF2.height() / 2.0f, paint);
+            }
+        }
         super.onDraw(canvas);
-        long min = Math.min(16L, System.currentTimeMillis() - this.f71560s);
-        this.f71560s = System.currentTimeMillis();
-        su7 su7Var = this.f71550L;
-        float m24800e = this.f71562x.m24800e(false, su7Var != null ? su7Var.get() : this.f71547I.f62847c);
-        float m24800e2 = this.f71563y.m24800e(false, this.f71545G);
-        float m24800e3 = this.f71543E.m24800e(false, this.f71546H);
-        boolean z = this.f71557h;
-        float f = this.f71558n;
-        if (z) {
-            if (f != 1.0f) {
-                this.f71558n = ws6.m29765w(min, 200.0f, f, 1.0f);
-                invalidate();
-            }
-        } else if (f != 0.0f) {
-            this.f71558n = gc1.m8882w(min, 200.0f, f, 0.0f);
-            invalidate();
-        }
-        boolean z2 = this.f71556f;
-        float f2 = this.f71559r;
-        if (z2) {
-            if (f2 != 1.0f) {
-                this.f71559r = ws6.m29765w(min, 200.0f, f2, 1.0f);
-                invalidate();
-            }
-        } else if (f2 != 0.0f) {
-            this.f71559r = gc1.m8882w(min, 200.0f, f2, 0.0f);
-            invalidate();
-        }
-        RectF rectF = this.f71555e;
-        float height = rectF.height();
-        int m16645M = AbstractC1097nl.m16645M(16.0f);
-        int m16645M2 = AbstractC1097nl.m16645M(3.0f);
-        int m16645M3 = AbstractC1097nl.m16645M(3.0f);
-        this.f71553c.rewind();
-        this.f71553c.moveTo(0.0f, 0.0f);
-        RectF rectF2 = AbstractC1097nl.f46076P;
-        int i = -m16645M3;
-        int i2 = -m16645M;
-        rectF2.set(AbstractC1097nl.m16702X1(this.f71559r, i, i2), 0.0f, AbstractC1097nl.m16702X1(this.f71559r, m16645M3, m16645M), AbstractC1097nl.m16702X1(this.f71559r, m16645M3, m16645M) << 1);
-        this.f71553c.arcTo(rectF2, -90.0f, 90.0f);
-        this.f71553c.lineTo(AbstractC1097nl.m16702X1(this.f71559r, m16645M3, m16645M2), height);
-        rectF2.set(AbstractC1097nl.m16702X1(this.f71559r, i, -m16645M2), height - (m16645M2 << 1), AbstractC1097nl.m16702X1(this.f71559r, m16645M3, m16645M2), height);
-        this.f71553c.arcTo(rectF2, 0.0f, 180.0f);
-        float f3 = m16645M;
-        this.f71553c.lineTo(AbstractC1097nl.m16702X1(this.f71559r, i, i2), f3);
-        rectF2.set(AbstractC1097nl.m16702X1(this.f71559r, i, i2), 0.0f, AbstractC1097nl.m16702X1(this.f71559r, m16645M3, m16645M), m16645M << 1);
-        this.f71553c.arcTo(rectF2, -180.0f, 90.0f);
-        this.f71553c.close();
-        if (this.f71558n != 0.0f) {
-            rectF2.set(0.0f, 0.0f, getWidth(), getHeight());
-            canvas.saveLayerAlpha(rectF2, (int) ((1.0f - this.f71558n) * 255.0f), 31);
-        }
-        canvas.save();
-        float m16645M4 = AbstractC1097nl.m16645M(32.0f);
-        d03 d03Var = d03.f10808f;
-        canvas.translate(d03Var.getInterpolation(this.f71559r) * m16645M4, rectF.top);
-        canvas.drawPath(this.f71553c, this.f71551a);
-        canvas.restore();
-        float f4 = (m24800e - m24800e2) / (m24800e3 - m24800e2);
-        float f5 = m16645M2 * 1.5f;
-        m26156a(d03Var.getInterpolation(this.f71559r) * AbstractC1097nl.m16645M(32.0f), foe.m7753a(xf4.m30595z(1.0f, f4, rectF.height(), rectF.top), rectF.top + f3, rectF.bottom - Math.min(f5, f3)), AbstractC1097nl.m16687U1(AbstractC1097nl.m16645M(12.0f), AbstractC1097nl.m16687U1(Math.min(f5, f3), f3, f4), this.f71559r), canvas, false);
-        if (this.f71549K && this.f71559r != 0.0f && this.f71561w && this.f71544F != null) {
-            q79 q79Var = this.f71544F;
-            float f6 = q79Var.f59145c.f3739g.f2179a;
-            m26156a(getWidth() / 2.0f, getHeight() / 2.0f, q79Var.getCurrentBrush().mo21302g() * AbstractC1442pw.m22222y(f6, 0.043945312f, m24800e, 0.00390625f * f6) * this.f71544F.getCurrentBrush().mo17099f(), canvas, true);
-        }
-        if (this.f71558n != 0.0f) {
-            canvas.restore();
-        }
     }
 
-    @Override // android.view.View
+    @Override // android.widget.HorizontalScrollView, android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        super.onMeasure(i, i2);
+        if (!this.f73488x || View.MeasureSpec.getMode(i) == 0) {
+            return;
+        }
+        this.f73480d.measure(getMeasuredWidth() | TLObject.FLAG_30, i2);
+    }
+
+    @Override // android.widget.HorizontalScrollView, android.view.View
     public final void onSizeChanged(int i, int i2, int i3, int i4) {
-        super.onSizeChanged(i, i2, i3, i4);
-        int height = (int) (getHeight() * 0.3f);
-        this.f71555e.set(0.0f, (getHeight() - height) / 2.0f, AbstractC1097nl.m16645M(32.0f), (getHeight() + height) / 2.0f);
-    }
-
-    @Override // android.view.View
-    public final boolean onTouchEvent(MotionEvent motionEvent) {
-        boolean onTouchEvent = ((GestureDetector) this.f71554d.f5939b).onTouchEvent(motionEvent);
-        if (motionEvent.getActionMasked() != 1 && motionEvent.getActionMasked() != 3) {
-            return onTouchEvent;
+        if (this.f73488x) {
+            return;
         }
-        this.f71556f = false;
-        invalidate();
-        return onTouchEvent;
+        post(new qq7(this, (byte) 5));
     }
 
-    public void setBrushWeight(float f) {
-        this.f71547I.f62847c = f;
+    public void setDividerPadding(int i) {
+        this.f73471J = i;
         invalidate();
     }
 
-    public void setColorSwatch(rcb rcbVar) {
-        this.f71547I = rcbVar;
+    public void setIndicatorColor(int i) {
+        this.f73486s = i;
         invalidate();
     }
 
-    public void setDrawCenter(boolean z) {
-        this.f71549K = z;
+    public void setIndicatorColorResource(int i) {
+        this.f73486s = getResources().getColor(i);
         invalidate();
     }
 
-    public void setOnUpdate(Runnable runnable) {
-        this.f71548J = runnable;
-    }
-
-    public void setRenderView(q79 q79Var) {
-        this.f71544F = q79Var;
-    }
-
-    public void setShowPreview(boolean z) {
-        this.f71561w = z;
+    public void setIndicatorHeight(int i) {
+        this.f73469H = i;
         invalidate();
     }
 
-    public void setValueOverride(su7 su7Var) {
-        this.f71550L = su7Var;
+    public void setOnPageChangeListener(o3f o3fVar) {
+        this.f73479c = o3fVar;
+    }
+
+    public void setScrollOffset(int i) {
+        this.f73489y = i;
         invalidate();
     }
 
-    public void setViewHidden(boolean z) {
-        this.f71557h = z;
+    public void setShouldExpand(boolean z) {
+        this.f73488x = z;
+        this.f73480d.setLayoutParams(new FrameLayout.LayoutParams(-1, -1));
+        m28257e();
+        requestLayout();
+    }
+
+    public void setTabPaddingLeftRight(int i) {
+        this.f73472K = i;
+        m28257e();
+    }
+
+    public void setUnderlineColor(int i) {
+        this.f73487w = i;
         invalidate();
+    }
+
+    public void setUnderlineColorResource(int i) {
+        this.f73487w = getResources().getColor(i);
+        invalidate();
+    }
+
+    public void setUnderlineHeight(int i) {
+        this.f73470I = i;
+        invalidate();
+    }
+
+    public void setViewPager(q3f q3fVar) {
+        this.f73481e = q3fVar;
+        if (q3fVar.getAdapter() == null) {
+            t1e.m27432h("ViewPager does not have adapter instance.");
+        } else {
+            q3fVar.setOnPageChangeListener(this.f73478b);
+            m28255c();
+        }
+    }
+
+    @Override // p000.p7e
+    public final void updateColors() {
+        LinearLayout linearLayout = this.f73480d;
+        if (linearLayout != null) {
+            for (int i = 0; i < linearLayout.getChildCount(); i++) {
+                try {
+                    View childAt = linearLayout.getChildAt(i);
+                    childAt.setSelected(childAt.isSelected());
+                } catch (Exception e) {
+                    u94.m28732g(e);
+                    return;
+                }
+            }
+        }
+    }
+
+    @Override // p000.p7e
+    public final void addColorKeys(HashSet hashSet) {
     }
 }

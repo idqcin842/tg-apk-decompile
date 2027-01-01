@@ -1,72 +1,62 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.LinearGradient;
-import android.graphics.Paint;
-import android.graphics.Shader;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class r68 {
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class r68 extends h49 {
+    /* renamed from: a */
+    public final float f64865a;
 
-    /* renamed from: g3 */
-    public final Paint f62329g3;
+    /* renamed from: b */
+    public final float f64866b;
 
-    /* renamed from: h3 */
-    public final Paint f62330h3;
+    /* renamed from: c */
+    public final float f64867c;
 
-    /* renamed from: i3 */
-    public boolean f62331i3;
+    /* renamed from: d */
+    public final float f64868d;
 
-    /* renamed from: j3 */
-    public boolean f62332j3;
+    /* renamed from: e */
+    public final float f64869e;
 
-    /* renamed from: k3 */
-    public final C1545sm f62333k3;
+    /* renamed from: f */
+    public final float f64870f;
 
-    /* renamed from: l3 */
-    public final C1545sm f62334l3;
+    /* renamed from: g */
+    public final float f64871g;
 
-    public r68(Context context) {
-        super(context, null);
-        Paint paint = new Paint(1);
-        this.f62329g3 = paint;
-        Paint paint2 = new Paint(1);
-        this.f62330h3 = paint2;
-        this.f62333k3 = new C1545sm(this);
-        this.f62334l3 = new C1545sm(this);
-        Shader.TileMode tileMode = Shader.TileMode.CLAMP;
-        paint.setShader(new LinearGradient(0.0f, 0.0f, 0.0f, AbstractC1097nl.m16645M(8.0f), new int[]{-16777216, 0}, new float[]{0.0f, 1.0f}, tileMode));
-        paint2.setShader(new LinearGradient(0.0f, 0.0f, 0.0f, AbstractC1097nl.m16645M(8.0f), new int[]{0, -16777216}, new float[]{0.0f, 1.0f}, tileMode));
+    /* renamed from: h */
+    public final float f64872h;
+
+    /* renamed from: i */
+    public final float f64873i;
+
+    public r68(float f, float f2, float f3, float f4, float f5, float f6, float f7, float f8, float f9) {
+        this.f64865a = f;
+        this.f64866b = f4;
+        this.f64867c = f7;
+        this.f64868d = f2;
+        this.f64869e = f5;
+        this.f64870f = f8;
+        this.f64871g = f3;
+        this.f64872h = f6;
+        this.f64873i = f9;
     }
 
-    @Override // p000.h49, android.view.ViewGroup, android.view.View
-    public final void dispatchDraw(Canvas canvas) {
-        super.dispatchDraw(canvas);
-        int m24800e = (int) (this.f62333k3.m24800e(false, this.f62331i3 ? 1.0f : 0.0f) * 255.0f);
-        Paint paint = this.f62329g3;
-        paint.setAlpha(m24800e);
-        canvas.drawRect(0.0f, 0.0f, getWidth(), AbstractC1097nl.m16645M(8.0f), paint);
-        int m24800e2 = (int) (this.f62334l3.m24800e(false, this.f62332j3 ? 1.0f : 0.0f) * 255.0f);
-        Paint paint2 = this.f62330h3;
-        paint2.setAlpha(m24800e2);
-        canvas.save();
-        canvas.translate(0.0f, getHeight() - AbstractC1097nl.m16645M(8.0f));
-        canvas.drawRect(0.0f, 0.0f, getWidth(), AbstractC1097nl.m16645M(8.0f), paint2);
-        canvas.restore();
-    }
-
-    @Override // androidx.recyclerview.widget.RecyclerView
-    /* renamed from: o0 */
-    public final void mo1588o0(int i) {
-        boolean canScrollVertically = canScrollVertically(-1);
-        boolean canScrollVertically2 = canScrollVertically(1);
-        if (canScrollVertically == this.f62331i3 && canScrollVertically2 == this.f62332j3) {
-            return;
+    /* renamed from: a */
+    public static r68 m25390a(float f, float f2, float f3, float f4, float f5, float f6, float f7, float f8) {
+        float f9 = ((f - f3) + f5) - f7;
+        float f10 = ((f2 - f4) + f6) - f8;
+        if (f9 == 0.0f && f10 == 0.0f) {
+            return new r68(f3 - f, f5 - f3, f, f4 - f2, f6 - f4, f2, 0.0f, 0.0f, 1.0f);
         }
-        this.f62331i3 = canScrollVertically;
-        this.f62332j3 = canScrollVertically2;
-        invalidate();
+        float f11 = f3 - f5;
+        float f12 = f7 - f5;
+        float f13 = f4 - f6;
+        float f14 = f8 - f6;
+        float f15 = (f11 * f14) - (f12 * f13);
+        float m11223d = AbstractC0409hx.m11223d(f12, f10, f14 * f9, f15);
+        float m11223d2 = AbstractC0409hx.m11223d(f9, f13, f11 * f10, f15);
+        return new r68((m11223d * f3) + (f3 - f), (m11223d2 * f7) + (f7 - f), f, (m11223d * f4) + (f4 - f2), (m11223d2 * f8) + (f8 - f2), f2, m11223d, m11223d2, 1.0f);
     }
 }

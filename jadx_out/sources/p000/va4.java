@@ -1,27 +1,39 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffColorFilter;
-import android.graphics.drawable.Drawable;
-import android.text.style.ImageSpan;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class va4 extends ImageSpan {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class va4 extends ku2 {
 
     /* renamed from: a */
-    public int f75566a;
+    public xa4 f78282a;
 
-    @Override // android.text.style.DynamicDrawableSpan, android.text.style.ReplacementSpan
-    public final void draw(Canvas canvas, CharSequence charSequence, int i, int i2, float f, int i3, int i4, int i5, Paint paint) {
-        if (paint.getColor() != this.f75566a && getDrawable() != null) {
-            Drawable drawable = getDrawable();
-            int color = paint.getColor();
-            this.f75566a = color;
-            drawable.setColorFilter(new PorterDuffColorFilter(color, PorterDuff.Mode.MULTIPLY));
-        }
-        super.draw(canvas, charSequence, i, i2, f, i3, i4, i5, paint);
+    /* renamed from: b */
+    public ea4 f78283b;
+
+    /* renamed from: c */
+    public boolean f78284c;
+
+    /* renamed from: d */
+    public /* synthetic */ Object f78285d;
+
+    /* renamed from: e */
+    public final /* synthetic */ xa4 f78286e;
+
+    /* renamed from: f */
+    public int f78287f;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public va4(xa4 xa4Var, ku2 ku2Var) {
+        super(ku2Var);
+        this.f78286e = xa4Var;
+    }
+
+    @Override // p000.xd0
+    public final Object invokeSuspend(Object obj) {
+        this.f78285d = obj;
+        this.f78287f |= TLObject.FLAG_31;
+        return this.f78286e.m31828a(null, this);
     }
 }

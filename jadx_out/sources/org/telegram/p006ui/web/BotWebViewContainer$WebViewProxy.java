@@ -1,37 +1,37 @@
 package org.telegram.p006ui.web;
 
 import android.webkit.JavascriptInterface;
-import p000.AbstractC1097nl;
-import p000.ks0;
-import p000.ns0;
-import p000.o67;
-import p000.ps0;
+import p000.AbstractC0361gm;
+import p000.at0;
+import p000.c87;
+import p000.et0;
+import p000.up6;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 public class BotWebViewContainer$WebViewProxy {
 
     /* renamed from: a */
-    public ps0 f54808a;
+    public et0 f56683a;
 
     /* renamed from: b */
-    public final ks0 f54809b;
+    public final at0 f56684b;
 
-    public BotWebViewContainer$WebViewProxy(ks0 ks0Var, ps0 ps0Var) {
-        this.f54809b = ks0Var;
-        this.f54808a = ps0Var;
+    public BotWebViewContainer$WebViewProxy(at0 at0Var, et0 et0Var) {
+        this.f56684b = at0Var;
+        this.f56683a = et0Var;
     }
 
     @JavascriptInterface
     public void postEvent(String str, String str2) {
-        if (this.f54808a == null) {
+        if (this.f56683a == null) {
             return;
         }
-        AbstractC1097nl.m16739e3(new ns0(this, str, str2, (byte) 0));
+        AbstractC0361gm.m8909h3(new up6(this, str, str2, (byte) 29));
     }
 
     @JavascriptInterface
     public void resolveShare(String str, byte[] bArr, String str2, String str3) {
-        AbstractC1097nl.m16739e3(new o67((Object) this, (Object) str, (Object) bArr, (Object) str2, (Object) str3, (byte) 11));
+        AbstractC0361gm.m8909h3(new c87((Object) this, (Object) str, (Object) bArr, (Object) str2, (Object) str3, (byte) 11));
     }
 }

@@ -20,95 +20,95 @@ import p003j$.util.InterfaceC0641p0;
 import p003j$.util.Objects;
 import p003j$.util.Spliterator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.stream.l1 */
 /* loaded from: classes4.dex */
 public abstract class AbstractC0764l1 extends AbstractC0652a implements LongStream {
     /* renamed from: T */
-    public static InterfaceC0565a1 m12769T(Spliterator spliterator) {
+    public static InterfaceC0565a1 m12717T(Spliterator spliterator) {
         if (spliterator instanceof InterfaceC0565a1) {
             return (InterfaceC0565a1) spliterator;
         }
-        if (!AbstractC0751j8.f32420a) {
+        if (!AbstractC0751j8.f32442a) {
             throw new UnsupportedOperationException("LongStream.adapt(Spliterator<Long> s)");
         }
-        AbstractC0751j8.m12762a(AbstractC0652a.class, "using LongStream.adapt(Spliterator<Long> s)");
+        AbstractC0751j8.m12710a(AbstractC0652a.class, "using LongStream.adapt(Spliterator<Long> s)");
         throw null;
     }
 
     @Override // p003j$.util.stream.AbstractC0652a
     /* renamed from: E */
-    public final InterfaceC0725h2 mo12677E(AbstractC0652a abstractC0652a, Spliterator spliterator, boolean z, IntFunction intFunction) {
-        return AbstractC0876w3.m12805D(abstractC0652a, spliterator, z);
+    public final InterfaceC0725h2 mo12625E(AbstractC0652a abstractC0652a, Spliterator spliterator, boolean z, IntFunction intFunction) {
+        return AbstractC0876w3.m12753D(abstractC0652a, spliterator, z);
     }
 
     @Override // p003j$.util.stream.AbstractC0652a
     /* renamed from: G */
-    public final boolean mo12679G(Spliterator spliterator, InterfaceC0788n5 interfaceC0788n5) {
+    public final boolean mo12627G(Spliterator spliterator, InterfaceC0788n5 interfaceC0788n5) {
         LongConsumer c0632m0;
-        boolean mo12702q;
-        InterfaceC0565a1 m12769T = m12769T(spliterator);
+        boolean mo12650q;
+        InterfaceC0565a1 m12717T = m12717T(spliterator);
         if (interfaceC0788n5 instanceof LongConsumer) {
             c0632m0 = (LongConsumer) interfaceC0788n5;
         } else {
-            if (AbstractC0751j8.f32420a) {
-                AbstractC0751j8.m12762a(AbstractC0652a.class, "using LongStream.adapt(Sink<Long> s)");
+            if (AbstractC0751j8.f32442a) {
+                AbstractC0751j8.m12710a(AbstractC0652a.class, "using LongStream.adapt(Sink<Long> s)");
                 throw null;
             }
             Objects.requireNonNull(interfaceC0788n5);
             c0632m0 = new C0632m0(interfaceC0788n5, (byte) 1);
         }
         do {
-            mo12702q = interfaceC0788n5.mo12702q();
-            if (mo12702q) {
+            mo12650q = interfaceC0788n5.mo12650q();
+            if (mo12650q) {
                 break;
             }
-        } while (m12769T.tryAdvance(c0632m0));
-        return mo12702q;
+        } while (m12717T.tryAdvance(c0632m0));
+        return mo12650q;
     }
 
     @Override // p003j$.util.stream.AbstractC0652a
     /* renamed from: H */
-    public final EnumC0680c7 mo12680H() {
+    public final EnumC0680c7 mo12628H() {
         return EnumC0680c7.LONG_VALUE;
     }
 
     @Override // p003j$.util.stream.AbstractC0652a
     /* renamed from: I */
-    public final InterfaceC0904z1 mo12681I(long j, IntFunction intFunction) {
-        return AbstractC0876w3.m12817P(j);
+    public final InterfaceC0904z1 mo12629I(long j, IntFunction intFunction) {
+        return AbstractC0876w3.m12765P(j);
     }
 
     @Override // p003j$.util.stream.AbstractC0652a
     /* renamed from: P */
-    public final Spliterator mo12688P(AbstractC0652a abstractC0652a, Supplier supplier, boolean z) {
+    public final Spliterator mo12636P(AbstractC0652a abstractC0652a, Supplier supplier, boolean z) {
         return new C0820q7(abstractC0652a, supplier, z);
     }
 
     @Override // p003j$.util.stream.LongStream
     /* renamed from: a */
-    public final LongStream mo12659a() {
-        int i = AbstractC0911z8.f32670a;
+    public final LongStream mo12607a() {
+        int i = AbstractC0911z8.f32692a;
         Objects.requireNonNull(null);
-        return new C0729h6(this, AbstractC0911z8.f32670a, (byte) 1);
+        return new C0729h6(this, AbstractC0911z8.f32692a, (byte) 1);
     }
 
     @Override // p003j$.util.stream.LongStream
     public final InterfaceC0703f0 asDoubleStream() {
-        return new C0852u(this, EnumC0670b7.f32299n, (byte) 5);
+        return new C0852u(this, EnumC0670b7.f32321n, (byte) 5);
     }
 
     @Override // p003j$.util.stream.LongStream
     public final C0567b0 average() {
         long j = ((long[]) collect(new C0684d1((byte) 4), new C0684d1((byte) 5), new C0684d1((byte) 6)))[0];
-        return j > 0 ? new C0567b0(r4[1] / j) : C0567b0.f32074c;
+        return j > 0 ? new C0567b0(r4[1] / j) : C0567b0.f32096c;
     }
 
     @Override // p003j$.util.stream.LongStream
     /* renamed from: b */
-    public final LongStream mo12660b() {
+    public final LongStream mo12608b() {
         Objects.requireNonNull(null);
-        return new C0872w(this, EnumC0670b7.f32305t, (byte) 5);
+        return new C0872w(this, EnumC0670b7.f32327t, (byte) 5);
     }
 
     @Override // p003j$.util.stream.LongStream
@@ -118,10 +118,10 @@ public abstract class AbstractC0764l1 extends AbstractC0652a implements LongStre
 
     @Override // p003j$.util.stream.LongStream
     /* renamed from: c */
-    public final LongStream mo12661c() {
-        int i = AbstractC0911z8.f32670a;
+    public final LongStream mo12609c() {
+        int i = AbstractC0911z8.f32692a;
         Objects.requireNonNull(null);
-        return new C0729h6(this, AbstractC0911z8.f32671b, (byte) 2);
+        return new C0729h6(this, AbstractC0911z8.f32693b, (byte) 2);
     }
 
     @Override // p003j$.util.stream.LongStream
@@ -131,19 +131,19 @@ public abstract class AbstractC0764l1 extends AbstractC0652a implements LongStre
         Objects.requireNonNull(supplier);
         Objects.requireNonNull(objLongConsumer);
         Objects.requireNonNull(c0822r);
-        return m12675C(new C0667b4(EnumC0680c7.LONG_VALUE, c0822r, objLongConsumer, supplier, (byte) 0));
+        return m12623C(new C0667b4(EnumC0680c7.LONG_VALUE, c0822r, objLongConsumer, supplier, (byte) 0));
     }
 
     @Override // p003j$.util.stream.LongStream
     public final long count() {
-        return ((Long) m12675C(new C0687d4((byte) 0))).longValue();
+        return ((Long) m12623C(new C0687d4((byte) 0))).longValue();
     }
 
     @Override // p003j$.util.stream.LongStream
     /* renamed from: d */
-    public final LongStream mo12662d(C0552v c0552v) {
+    public final LongStream mo12610d(C0552v c0552v) {
         Objects.requireNonNull(c0552v);
-        return new C0724h1(this, EnumC0670b7.f32301p | EnumC0670b7.f32299n | EnumC0670b7.f32305t, c0552v, (byte) 0);
+        return new C0724h1(this, EnumC0670b7.f32323p | EnumC0670b7.f32321n | EnumC0670b7.f32327t, c0552v, (byte) 0);
     }
 
     @Override // p003j$.util.stream.LongStream
@@ -153,36 +153,36 @@ public abstract class AbstractC0764l1 extends AbstractC0652a implements LongStre
 
     @Override // p003j$.util.stream.LongStream
     /* renamed from: e */
-    public final LongStream mo12663e() {
+    public final LongStream mo12611e() {
         Objects.requireNonNull(null);
-        return new C0872w(this, EnumC0670b7.f32301p | EnumC0670b7.f32299n, (byte) 3);
+        return new C0872w(this, EnumC0670b7.f32323p | EnumC0670b7.f32321n, (byte) 3);
     }
 
     @Override // p003j$.util.stream.LongStream
     public final C0597d0 findAny() {
-        return (C0597d0) m12675C(C0743j0.f32410d);
+        return (C0597d0) m12623C(C0743j0.f32432d);
     }
 
     @Override // p003j$.util.stream.LongStream
     public final C0597d0 findFirst() {
-        return (C0597d0) m12675C(C0743j0.f32409c);
+        return (C0597d0) m12623C(C0743j0.f32431c);
     }
 
     public void forEach(LongConsumer longConsumer) {
         Objects.requireNonNull(longConsumer);
-        m12675C(new C0813q0(longConsumer, false));
+        m12623C(new C0813q0(longConsumer, false));
     }
 
     public void forEachOrdered(LongConsumer longConsumer) {
         Objects.requireNonNull(longConsumer);
-        m12675C(new C0813q0(longConsumer, true));
+        m12623C(new C0813q0(longConsumer, true));
     }
 
     @Override // p003j$.util.stream.LongStream
     /* renamed from: h */
-    public final InterfaceC0703f0 mo12664h() {
+    public final InterfaceC0703f0 mo12612h() {
         Objects.requireNonNull(null);
-        return new C0852u(this, EnumC0670b7.f32301p | EnumC0670b7.f32299n, (byte) 6);
+        return new C0852u(this, EnumC0670b7.f32323p | EnumC0670b7.f32321n, (byte) 6);
     }
 
     @Override // p003j$.util.stream.BaseStream
@@ -194,29 +194,29 @@ public abstract class AbstractC0764l1 extends AbstractC0652a implements LongStre
 
     @Override // p003j$.util.stream.LongStream
     /* renamed from: j */
-    public final boolean mo12665j() {
-        return ((Boolean) m12675C(AbstractC0876w3.m12822U(EnumC0854u1.NONE))).booleanValue();
+    public final boolean mo12613j() {
+        return ((Boolean) m12623C(AbstractC0876w3.m12770U(EnumC0854u1.NONE))).booleanValue();
     }
 
     @Override // p003j$.util.stream.LongStream
     public final LongStream limit(long j) {
         if (j >= 0) {
-            return AbstractC0876w3.m12823V(this, 0L, j);
+            return AbstractC0876w3.m12771V(this, 0L, j);
         }
-        C0518g.m12514c(Long.toString(j));
+        C0518g.m12462c(Long.toString(j));
         return null;
     }
 
     @Override // p003j$.util.stream.LongStream
     /* renamed from: m */
-    public final boolean mo12666m() {
-        return ((Boolean) m12675C(AbstractC0876w3.m12822U(EnumC0854u1.ANY))).booleanValue();
+    public final boolean mo12614m() {
+        return ((Boolean) m12623C(AbstractC0876w3.m12770U(EnumC0854u1.ANY))).booleanValue();
     }
 
     @Override // p003j$.util.stream.LongStream
     public final Stream mapToObj(LongFunction longFunction) {
         Objects.requireNonNull(longFunction);
-        return new C0832s(this, EnumC0670b7.f32301p | EnumC0670b7.f32299n, longFunction, (byte) 2);
+        return new C0832s(this, EnumC0670b7.f32323p | EnumC0670b7.f32321n, longFunction, (byte) 2);
     }
 
     @Override // p003j$.util.stream.LongStream
@@ -238,26 +238,26 @@ public abstract class AbstractC0764l1 extends AbstractC0652a implements LongStre
     @Override // p003j$.util.stream.LongStream
     public final long reduce(long j, LongBinaryOperator longBinaryOperator) {
         Objects.requireNonNull(longBinaryOperator);
-        return ((Long) m12675C(new C0886x3(EnumC0680c7.LONG_VALUE, longBinaryOperator, j))).longValue();
+        return ((Long) m12623C(new C0886x3(EnumC0680c7.LONG_VALUE, longBinaryOperator, j))).longValue();
     }
 
     @Override // p003j$.util.stream.LongStream
     public final LongStream skip(long j) {
         if (j >= 0) {
-            return j == 0 ? this : AbstractC0876w3.m12823V(this, j, -1L);
+            return j == 0 ? this : AbstractC0876w3.m12771V(this, j, -1L);
         }
-        C0518g.m12514c(Long.toString(j));
+        C0518g.m12462c(Long.toString(j));
         return null;
     }
 
     @Override // p003j$.util.stream.LongStream
     public final LongStream sorted() {
-        return new C0729h6(this, EnumC0670b7.f32302q | EnumC0670b7.f32300o, (byte) 0);
+        return new C0729h6(this, EnumC0670b7.f32324q | EnumC0670b7.f32322o, (byte) 0);
     }
 
     @Override // p003j$.util.stream.AbstractC0652a, p003j$.util.stream.BaseStream
     public final InterfaceC0565a1 spliterator() {
-        return m12769T(super.spliterator());
+        return m12717T(super.spliterator());
     }
 
     @Override // p003j$.util.stream.LongStream
@@ -272,25 +272,25 @@ public abstract class AbstractC0764l1 extends AbstractC0652a implements LongStre
 
     @Override // p003j$.util.stream.LongStream
     /* renamed from: t */
-    public final boolean mo12667t() {
-        return ((Boolean) m12675C(AbstractC0876w3.m12822U(EnumC0854u1.ALL))).booleanValue();
+    public final boolean mo12615t() {
+        return ((Boolean) m12623C(AbstractC0876w3.m12770U(EnumC0854u1.ALL))).booleanValue();
     }
 
     @Override // p003j$.util.stream.LongStream
     public final long[] toArray() {
-        return (long[]) AbstractC0876w3.m12813L((InterfaceC0705f2) m12676D(new C0684d1((byte) 2))).mo12731b();
+        return (long[]) AbstractC0876w3.m12761L((InterfaceC0705f2) m12624D(new C0684d1((byte) 2))).mo12679b();
     }
 
     @Override // p003j$.util.stream.LongStream
     /* renamed from: x */
-    public final IntStream mo12668x() {
+    public final IntStream mo12616x() {
         Objects.requireNonNull(null);
-        return new C0862v(this, EnumC0670b7.f32301p | EnumC0670b7.f32299n, (byte) 3);
+        return new C0862v(this, EnumC0670b7.f32323p | EnumC0670b7.f32321n, (byte) 3);
     }
 
     @Override // p003j$.util.stream.LongStream
     public final C0597d0 reduce(LongBinaryOperator longBinaryOperator) {
         Objects.requireNonNull(longBinaryOperator);
-        return (C0597d0) m12675C(new C0906z3(EnumC0680c7.LONG_VALUE, longBinaryOperator, (byte) 0));
+        return (C0597d0) m12623C(new C0906z3(EnumC0680c7.LONG_VALUE, longBinaryOperator, (byte) 0));
     }
 }

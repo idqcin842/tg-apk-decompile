@@ -1,68 +1,15 @@
 package p000;
 
-import com.google.android.gms.cast.MediaError;
-import java.util.ArrayList;
+import java.io.Serializable;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class y69 {
+public final class y69 implements Serializable {
+
     /* renamed from: a */
-    public void mo13119a() {
-    }
+    public Object f88595a;
 
-    /* renamed from: c */
-    public void mo13120c() {
-    }
-
-    /* renamed from: d */
-    public void mo13121d() {
-    }
-
-    /* renamed from: e */
-    public void mo13122e() {
-    }
-
-    /* renamed from: f */
-    public void mo26515f() {
-    }
-
-    /* renamed from: g */
-    public void mo13123g() {
-    }
-
-    /* renamed from: o */
-    public void mo13131o() {
-    }
-
-    /* renamed from: b */
-    public void mo16193b(MediaError mediaError) {
-    }
-
-    /* renamed from: i */
-    public void mo13125i(int[] iArr) {
-    }
-
-    /* renamed from: k */
-    public void mo13127k(cq6[] cq6VarArr) {
-    }
-
-    /* renamed from: l */
-    public void mo13128l(int[] iArr) {
-    }
-
-    /* renamed from: n */
-    public void mo13130n(int[] iArr) {
-    }
-
-    /* renamed from: j */
-    public void mo13126j(int[] iArr, int i) {
-    }
-
-    /* renamed from: m */
-    public void mo13129m(ArrayList arrayList, ArrayList arrayList2, int i) {
-    }
-
-    /* renamed from: h */
-    public void mo13124h(String str, long j, int i, long j2, long j3) {
+    public final String toString() {
+        return String.valueOf(this.f88595a);
     }
 }

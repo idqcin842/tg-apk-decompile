@@ -1,290 +1,181 @@
 .class public final Ln5d;
-.super Lfw4;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lorg/telegram/tgnet/TLObject;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final F:Lm5d;
+.field public phone_call:Lo7c;
+
+.field public users:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Lioc;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Landroid/os/Looper;Ldo2;Lm5d;Llw4;Lmw4;)V
-    .locals 7
+.method public static a(Lorg/telegram/tgnet/InputSerializedData;IZ)Ln5d;
+    .locals 2
 
     .line 1
-    const/16 v1, 0x44
+    const v0, -0x137d1ec0
 
     .line 2
     .line 3
-    move-object v0, p0
-
     .line 4
-    move-object v5, p1
+    if-eq v0, p1, :cond_0
 
     .line 5
-    move-object v6, p2
-
     .line 6
-    move-object v2, p3
+    const/4 v0, 0x0
 
     .line 7
-    move-object v3, p5
+    goto :goto_0
 
     .line 8
-    move-object v4, p6
+    :cond_0
+    new-instance v0, Ln5d;
 
     .line 9
-    invoke-direct/range {v0 .. v6}, Lfw4;-><init>(ILdo2;Llw4;Lmw4;Landroid/content/Context;Landroid/os/Looper;)V
-
     .line 10
+    invoke-direct {v0}, Lorg/telegram/tgnet/TLObject;-><init>()V
+
     .line 11
     .line 12
-    new-instance p0, Lylc;
-
     .line 13
+    new-instance v1, Ljava/util/ArrayList;
+
     .line 14
-    if-nez p4, :cond_0
-
     .line 15
-    .line 16
-    sget-object p4, Lm5d;->c:Lm5d;
+    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
 
+    .line 16
     .line 17
     .line 18
-    :cond_0
-    const/4 p1, 0x6
+    iput-object v1, v0, Ln5d;->users:Ljava/util/ArrayList;
 
     .line 19
-    const/4 p2, 0x0
-
     .line 20
-    invoke-direct {p0, p1, p2}, Lylc;-><init>(BZ)V
+    :goto_0
+    const-string v1, "phone.phoneCall"
 
     .line 21
     .line 22
-    .line 23
-    sget-object p1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+    invoke-static {v1, v0, p0, p1, p2}, Lorg/telegram/tgnet/TLObject;->TLdeserialize(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
 
+    .line 23
     .line 24
     .line 25
-    iput-object p1, p0, Lylc;->b:Ljava/lang/Object;
+    move-result-object p0
 
     .line 26
+    check-cast p0, Ln5d;
+
     .line 27
-    sget-object p1, Lm5d;->c:Lm5d;
-
     .line 28
-    .line 29
-    invoke-virtual {p4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 30
-    .line 31
-    .line 32
-    iget-boolean p1, p4, Lm5d;->a:Z
-
-    .line 33
-    .line 34
-    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    .line 35
-    .line 36
-    .line 37
-    move-result-object p1
-
-    .line 38
-    iput-object p1, p0, Lylc;->b:Ljava/lang/Object;
-
-    .line 39
-    .line 40
-    iget-object p1, p4, Lm5d;->b:Ljava/lang/String;
-
-    .line 41
-    .line 42
-    iput-object p1, p0, Lylc;->c:Ljava/lang/Object;
-
-    .line 43
-    .line 44
-    invoke-static {}, Lh5d;->a()Ljava/lang/String;
-
-    .line 45
-    .line 46
-    .line 47
-    move-result-object p1
-
-    .line 48
-    iput-object p1, p0, Lylc;->c:Ljava/lang/Object;
-
-    .line 49
-    .line 50
-    new-instance p1, Lm5d;
-
-    .line 51
-    .line 52
-    invoke-direct {p1, p0}, Lm5d;-><init>(Lylc;)V
-
-    .line 53
-    .line 54
-    .line 55
-    iput-object p1, v0, Ln5d;->F:Lm5d;
-
-    .line 56
-    .line 57
-    return-void
+    return-object p0
 .end method
 
 
 # virtual methods
-.method public final b(Landroid/os/IBinder;)Landroid/os/IInterface;
+.method public final getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "phone.phoneCall"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
     .locals 2
 
     .line 1
-    if-nez p1, :cond_0
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 2
     .line 3
-    const/4 p0, 0x0
-
     .line 4
-    return-object p0
+    move-result v0
 
     .line 5
-    :cond_0
-    const-string p0, "com.google.android.gms.auth.api.credentials.internal.ICredentialsService"
+    invoke-static {p1, v0, p2}, Lo7c;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lo7c;
 
     .line 6
     .line 7
-    invoke-interface {p1, p0}, Landroid/os/IBinder;->queryLocalInterface(Ljava/lang/String;)Landroid/os/IInterface;
-
     .line 8
-    .line 9
-    .line 10
     move-result-object v0
 
-    .line 11
-    instance-of v1, v0, Lp5d;
-
-    .line 12
-    .line 13
-    if-eqz v1, :cond_1
-
-    .line 14
-    .line 15
-    check-cast v0, Lp5d;
-
-    .line 16
-    .line 17
-    return-object v0
-
-    .line 18
-    :cond_1
-    new-instance v0, Lp5d;
-
-    .line 19
-    .line 20
-    const/4 v1, 0x2
-
-    .line 21
-    invoke-direct {v0, p1, p0, v1}, Ls0d;-><init>(Landroid/os/IBinder;Ljava/lang/String;B)V
-
-    .line 22
-    .line 23
-    .line 24
-    return-object v0
-.end method
-
-.method public final h()Landroid/os/Bundle;
-    .locals 3
-
-    .line 1
-    iget-object p0, p0, Ln5d;->F:Lm5d;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 4
-    .line 5
-    .line 6
-    new-instance v0, Landroid/os/Bundle;
-
-    .line 7
-    .line 8
-    invoke-direct {v0}, Landroid/os/Bundle;-><init>()V
-
     .line 9
+    iput-object v0, p0, Ln5d;->phone_call:Lo7c;
+
     .line 10
     .line 11
-    const-string v1, "consumer_package"
+    new-instance v0, Lwod;
 
     .line 12
     .line 13
-    const/4 v2, 0x0
+    const/16 v1, 0x11
 
     .line 14
-    invoke-virtual {v0, v1, v2}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
-
     .line 15
+    invoke-direct {v0, v1}, Lwod;-><init>(B)V
+
     .line 16
     .line 17
-    const-string v1, "force_save_dialog"
-
     .line 18
-    .line 19
-    iget-boolean v2, p0, Lm5d;->a:Z
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
 
+    .line 19
     .line 20
     .line 21
-    invoke-virtual {v0, v1, v2}, Landroid/os/BaseBundle;->putBoolean(Ljava/lang/String;Z)V
+    move-result-object p1
 
     .line 22
+    iput-object p1, p0, Ln5d;->users:Ljava/util/ArrayList;
+
     .line 23
     .line 24
-    const-string v1, "log_session_id"
-
-    .line 25
-    .line 26
-    iget-object p0, p0, Lm5d;->b:Ljava/lang/String;
-
-    .line 27
-    .line 28
-    invoke-virtual {v0, v1, p0}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 29
-    .line 30
-    .line 31
-    return-object v0
+    return-void
 .end method
 
-.method public final i()I
-    .locals 0
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
 
     .line 1
-    const p0, 0xc35000
+    const v0, -0x137d1ec0
 
     .line 2
     .line 3
     .line 4
-    return p0
-.end method
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
-.method public final l()Ljava/lang/String;
-    .locals 0
+    .line 5
+    .line 6
+    .line 7
+    iget-object v0, p0, Ln5d;->phone_call:Lo7c;
 
-    .line 1
-    const-string p0, "com.google.android.gms.auth.api.credentials.internal.ICredentialsService"
+    .line 8
+    .line 9
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
-    .line 2
-    .line 3
-    return-object p0
-.end method
+    .line 10
+    .line 11
+    .line 12
+    iget-object p0, p0, Ln5d;->users:Ljava/util/ArrayList;
 
-.method public final n()Ljava/lang/String;
-    .locals 0
+    .line 13
+    .line 14
+    invoke-static {p1, p0}, Lorg/telegram/tgnet/Vector;->serialize(Lorg/telegram/tgnet/OutputSerializedData;Ljava/util/ArrayList;)V
 
-    .line 1
-    const-string p0, "com.google.android.gms.auth.api.credentials.service.START"
-
-    .line 2
-    .line 3
-    return-object p0
+    .line 15
+    .line 16
+    .line 17
+    return-void
 .end method

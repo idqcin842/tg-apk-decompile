@@ -6,35 +6,35 @@ import java.util.List;
 import java.util.function.Consumer;
 import p003j$.time.AbstractC0454a;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.a */
 /* loaded from: classes4.dex */
 public final class C0563a implements Spliterator {
 
     /* renamed from: a */
-    public final List f32071a;
+    public final List f32093a;
 
     /* renamed from: b */
-    public int f32072b;
+    public int f32094b;
 
     /* renamed from: c */
-    public int f32073c;
+    public int f32095c;
 
     public C0563a(List list) {
-        this.f32071a = list;
-        this.f32072b = 0;
-        this.f32073c = -1;
+        this.f32093a = list;
+        this.f32094b = 0;
+        this.f32095c = -1;
     }
 
     /* renamed from: a */
-    public final int m12599a() {
-        List list = this.f32071a;
-        int i = this.f32073c;
+    public final int m12547a() {
+        List list = this.f32093a;
+        int i = this.f32095c;
         if (i >= 0) {
             return i;
         }
         int size = list.size();
-        this.f32073c = size;
+        this.f32095c = size;
         return size;
     }
 
@@ -45,18 +45,18 @@ public final class C0563a implements Spliterator {
 
     @Override // p003j$.util.Spliterator
     public final long estimateSize() {
-        return m12599a() - this.f32072b;
+        return m12547a() - this.f32094b;
     }
 
     @Override // p003j$.util.Spliterator
     public final void forEachRemaining(Consumer consumer) {
         Objects.requireNonNull(consumer);
-        List list = this.f32071a;
-        int m12599a = m12599a();
-        this.f32072b = m12599a;
-        for (int i = this.f32072b; i < m12599a; i++) {
+        List list = this.f32093a;
+        int m12547a = m12547a();
+        this.f32094b = m12547a;
+        for (int i = this.f32094b; i < m12547a; i++) {
             try {
-                consumer.m12768x(list.get(i));
+                consumer.m12716x(list.get(i));
             } catch (IndexOutOfBoundsException unused) {
                 throw new ConcurrentModificationException();
             }
@@ -70,25 +70,25 @@ public final class C0563a implements Spliterator {
 
     @Override // p003j$.util.Spliterator
     public final /* synthetic */ long getExactSizeIfKnown() {
-        return AbstractC0454a.m12423m(this);
+        return AbstractC0454a.m12371m(this);
     }
 
     @Override // p003j$.util.Spliterator
     public final /* synthetic */ boolean hasCharacteristics(int i) {
-        return AbstractC0454a.m12425o(this, i);
+        return AbstractC0454a.m12373o(this, i);
     }
 
     @Override // p003j$.util.Spliterator
     public final boolean tryAdvance(Consumer consumer) {
         consumer.getClass();
-        int m12599a = m12599a();
-        int i = this.f32072b;
-        if (i >= m12599a) {
+        int m12547a = m12547a();
+        int i = this.f32094b;
+        if (i >= m12547a) {
             return false;
         }
-        this.f32072b = i + 1;
+        this.f32094b = i + 1;
         try {
-            consumer.m12768x(this.f32071a.get(i));
+            consumer.m12716x(this.f32093a.get(i));
             return true;
         } catch (IndexOutOfBoundsException unused) {
             throw new ConcurrentModificationException();
@@ -97,19 +97,19 @@ public final class C0563a implements Spliterator {
 
     @Override // p003j$.util.Spliterator
     public final Spliterator trySplit() {
-        int m12599a = m12599a();
-        int i = this.f32072b;
-        int i2 = (m12599a + i) >>> 1;
+        int m12547a = m12547a();
+        int i = this.f32094b;
+        int i2 = (m12547a + i) >>> 1;
         if (i >= i2) {
             return null;
         }
-        this.f32072b = i2;
+        this.f32094b = i2;
         return new C0563a(this, i, i2);
     }
 
     public C0563a(C0563a c0563a, int i, int i2) {
-        this.f32071a = c0563a.f32071a;
-        this.f32072b = i;
-        this.f32073c = i2;
+        this.f32093a = c0563a.f32093a;
+        this.f32094b = i;
+        this.f32095c = i2;
     }
 }

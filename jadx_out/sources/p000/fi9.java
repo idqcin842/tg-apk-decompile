@@ -1,73 +1,52 @@
 package p000;
 
-import android.view.View;
-import java.util.ArrayList;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Rect;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class fi9 implements Runnable {
+public final class fi9 extends yh9 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f18734a = 0;
+    /* renamed from: c0 */
+    public final Paint f18413c0;
 
-    /* renamed from: b */
-    public final /* synthetic */ gi9 f18735b;
-
-    /* renamed from: c */
-    public final /* synthetic */ hi9 f18736c;
-
-    /* renamed from: d */
-    public final /* synthetic */ View f18737d;
-
-    public /* synthetic */ fi9(gi9 gi9Var, hi9 hi9Var, View view) {
-        this.f18735b = gi9Var;
-        this.f18736c = hi9Var;
-        this.f18737d = view;
+    public fi9(cj9 cj9Var, Rect rect, int i) {
+        super(cj9Var, rect, i);
+        this.f18413c0 = new Paint(1);
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f18734a;
-        View view = this.f18737d;
-        hi9 hi9Var = this.f18736c;
-        gi9 gi9Var = this.f18735b;
-        switch (b) {
-            case 0:
-                gi9Var.getClass();
-                if (view != null) {
-                    view.post(new fi9(gi9Var, hi9Var, view));
-                    break;
-                }
-                break;
-            default:
-                if (hi9Var != null) {
-                    gi9Var.getClass();
-                    w07 w07Var = hi9Var.f27160b;
-                    if (w07Var != null) {
-                        w07Var.f78663N0 = true;
-                    }
-                    ArrayList arrayList = hi9Var.f27172n;
-                    int size = arrayList.size();
-                    int i = 0;
-                    while (i < size) {
-                        Object obj = arrayList.get(i);
-                        i++;
-                        tib tibVar = (tib) obj;
-                        if (tibVar instanceof gi9) {
-                            ((gi9) tibVar).f22910x.clear();
-                        }
-                    }
-                } else {
-                    gi9Var.f22910x.clear();
-                }
-                view.invalidate();
-                break;
+    @Override // p000.yh9
+    /* renamed from: J */
+    public final int mo838J() {
+        Rect rect = this.f89843b;
+        return kx8.m14965w(6.0f, rect.top, 1) + rect.bottom;
+    }
+
+    @Override // p000.yh9
+    /* renamed from: L */
+    public final int mo839L() {
+        Rect rect = this.f89843b;
+        return AbstractC0361gm.m8796M(32.0f) + rect.left + rect.right;
+    }
+
+    @Override // p000.yh9
+    /* renamed from: X */
+    public final void mo3707X(Canvas canvas) {
+        cj9 cj9Var = this.f89841a;
+        int m30895u0 = w7e.m30895u0(cj9Var.m3740D() ? w7e.f81911pl : w7e.f81887ol, cj9Var.f8635D);
+        Paint paint = this.f18413c0;
+        paint.setColor(m30895u0);
+        float f = -cj9Var.f8650S;
+        int i = cj9Var.f8634C + cj9Var.f8651T;
+        Rect rect = this.f89843b;
+        float f2 = (i - rect.left) - rect.right;
+        if (cj9Var.f8675s) {
+            r2 = AbstractC0361gm.m8848W1(this.f89838X ? 1.0f : 0.0f, this.f89837W ? 1.0f : 0.0f, cj9Var.f8676t);
+        } else if (this.f89837W) {
+            r2 = 1.0f;
         }
-    }
-
-    public /* synthetic */ fi9(gi9 gi9Var, View view, hi9 hi9Var) {
-        this.f18735b = gi9Var;
-        this.f18737d = view;
-        this.f18736c = hi9Var;
+        float m8848W1 = AbstractC0361gm.m8848W1((-1.0f) - (this.f89832R != null ? r8.f89843b.bottom : 0), AbstractC0361gm.m8796M(6.0f), r2);
+        canvas.drawRect(f, m8848W1, f2, m8848W1 + 1.0f, paint);
     }
 }

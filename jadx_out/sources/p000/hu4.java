@@ -1,10 +1,42 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class hu4 extends Exception {
-    public hu4(String str, n69 n69Var) {
-        super(str);
-        bl5.m2953q(n69Var);
-    }
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.p005tl.TL_stars;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class hu4 {
+
+    /* renamed from: a */
+    public long f28188a;
+
+    /* renamed from: b */
+    public String f28189b;
+
+    /* renamed from: d */
+    public TL_stars.StarGift f28191d;
+
+    /* renamed from: e */
+    public TLRPC.Document f28192e;
+
+    /* renamed from: f */
+    public kec f28193f;
+
+    /* renamed from: g */
+    public String f28194g;
+
+    /* renamed from: h */
+    public Integer f28195h;
+
+    /* renamed from: j */
+    public int f28197j;
+
+    /* renamed from: k */
+    public boolean f28198k;
+
+    /* renamed from: c */
+    public int f28190c = -1;
+
+    /* renamed from: i */
+    public double f28196i = -1.0d;
 }

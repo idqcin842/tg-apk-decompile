@@ -1,78 +1,135 @@
-.class public final Lf94;
-.super Lku2;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lf94;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ltm7;
 
 
 # instance fields
-.field public a:Lh94;
+.field public final synthetic a:Ljava/lang/String;
 
-.field public b:Lo84;
+.field public final synthetic b:Ltwe;
 
-.field public c:Z
-
-.field public synthetic d:Ljava/lang/Object;
-
-.field public final synthetic e:Lh94;
-
-.field public f:I
+.field public final synthetic c:Lvw3;
 
 
 # direct methods
-.method public constructor <init>(Lh94;Lku2;)V
+.method public synthetic constructor <init>(Ljava/lang/String;Ltwe;Lvw3;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lf94;->e:Lh94;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, Lku2;-><init>(Lju2;)V
-
     .line 4
+    iput-object p1, p0, Lf94;->a:Ljava/lang/String;
+
     .line 5
     .line 6
+    iput-object p2, p0, Lf94;->b:Ltwe;
+
+    .line 7
+    .line 8
+    iput-object p3, p0, Lf94;->c:Lvw3;
+
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+.method public final didReceivedNotification(II[Ljava/lang/Object;)V
+    .locals 3
 
     .line 1
-    iput-object p1, p0, Lf94;->d:Ljava/lang/Object;
+    sget p2, Lxm7;->V1:I
 
     .line 2
     .line 3
-    iget p1, p0, Lf94;->f:I
+    iget-object v0, p0, Lf94;->a:Ljava/lang/String;
 
     .line 4
     .line 5
-    const/high16 v0, -0x80000000
+    iget-object v1, p0, Lf94;->b:Ltwe;
 
     .line 6
     .line 7
-    or-int/2addr p1, v0
+    iget-object p0, p0, Lf94;->c:Lvw3;
 
     .line 8
-    iput p1, p0, Lf94;->f:I
-
     .line 9
+    const/4 v2, 0x0
+
     .line 10
-    iget-object p1, p0, Lf94;->e:Lh94;
+    if-ne p1, p2, :cond_0
 
     .line 11
     .line 12
-    const/4 v0, 0x0
+    aget-object p1, p3, v2
 
     .line 13
-    invoke-virtual {p1, v0, p0}, Lh94;->a(Lo33;Lku2;)Ljava/lang/Object;
-
     .line 14
+    if-ne p1, v0, :cond_1
+
     .line 15
     .line 16
-    move-result-object p0
+    const/4 p1, 0x1
 
     .line 17
-    return-object p0
+    aget-object p1, p3, p1
+
+    .line 18
+    .line 19
+    check-cast p1, Lgsb;
+
+    .line 20
+    .line 21
+    invoke-interface {v1, p1}, Ltwe;->a(Ljava/lang/Object;)V
+
+    .line 22
+    .line 23
+    .line 24
+    invoke-virtual {p0}, Lvw3;->run()V
+
+    .line 25
+    .line 26
+    .line 27
+    return-void
+
+    .line 28
+    :cond_0
+    sget p2, Lxm7;->W1:I
+
+    .line 29
+    .line 30
+    if-ne p1, p2, :cond_1
+
+    .line 31
+    .line 32
+    aget-object p1, p3, v2
+
+    .line 33
+    .line 34
+    if-ne p1, v0, :cond_1
+
+    .line 35
+    .line 36
+    const/4 p1, 0x0
+
+    .line 37
+    invoke-interface {v1, p1}, Ltwe;->a(Ljava/lang/Object;)V
+
+    .line 38
+    .line 39
+    .line 40
+    invoke-virtual {p0}, Lvw3;->run()V
+
+    .line 41
+    .line 42
+    .line 43
+    :cond_1
+    return-void
 .end method

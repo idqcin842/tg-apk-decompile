@@ -1,118 +1,152 @@
 package p000;
 
-import android.content.Context;
-import android.text.SpannableStringBuilder;
+import android.graphics.Canvas;
+import android.graphics.ColorFilter;
+import android.graphics.Paint;
+import android.graphics.Rect;
+import android.graphics.drawable.Drawable;
+import android.text.Layout;
+import android.text.StaticLayout;
+import android.text.TextPaint;
 import android.text.TextUtils;
-import android.view.View;
-import android.widget.FrameLayout;
-import android.widget.TextView;
-import java.util.ArrayList;
-import org.telegram.tgnet.TLObject;
+import org.telegram.p006ui.Components.RadialProgress2;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public abstract class mg8 extends FrameLayout {
+public final class mg8 extends Drawable {
 
     /* renamed from: a */
-    public final C1061mm f42273a;
+    public final TextPaint f43812a;
 
     /* renamed from: b */
-    public final TextView f42274b;
+    public final TextPaint f43813b;
 
     /* renamed from: c */
-    public final be2 f42275c;
+    public RadialProgress2 f43814c;
 
     /* renamed from: d */
-    public final /* synthetic */ og8 f42276d;
+    public boolean f43815d;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public mg8(og8 og8Var, Context context) {
-        super(context);
-        this.f42276d = og8Var;
-        elb.m6707h(gkb.f23860i5, null, this);
-        C1061mm c1061mm = new C1061mm(getContext());
-        this.f42273a = c1061mm;
-        c1061mm.setTextSize(1, 14.0f);
-        c1061mm.setTypeface(AbstractC1097nl.m16785o());
-        int i = gkb.f23790f7;
-        elb.m6694W(c1061mm, i, null);
-        c1061mm.setSingleLine(true);
-        c1061mm.setEllipsize(TextUtils.TruncateAt.END);
-        c1061mm.setGravity((s76.f65639a0 ? 5 : 3) | 16);
-        TextView textView = new TextView(getContext());
-        this.f42274b = textView;
-        textView.setTextSize(1, 14.0f);
-        elb.m6694W(textView, i, null);
-        textView.setGravity((s76.f65639a0 ? 5 : 3) | 16);
-        be2 be2Var = new be2(this, getContext(), r7);
-        this.f42275c = be2Var;
-        be2Var.setTextSize(AbstractC1097nl.m16645M(14.0f));
-        elb.m6691T(be2Var, i, null);
-        be2Var.setGravity(s76.f65639a0 ? 3 : 5);
-        be2Var.setOnClickListener(new g37(this, (byte) 25));
-        boolean z = s76.f65639a0;
-        addView(c1061mm, ame.m1237d(-2, -1.0f, (z ? 5 : 3) | 48, z ? 0 : 16, 0.0f, z ? 16 : 0, 0.0f));
-        addView(textView, ame.m1237d(-2, -1.0f, (s76.f65639a0 ? 5 : 3) | 48, 0.0f, 0.0f, 0.0f, 0.0f));
-        addView(be2Var, ame.m1237d(-2, -1.0f, (s76.f65639a0 ? (byte) 3 : (byte) 5) | 48, 16.0f, 0.0f, 16.0f, 0.0f));
+    /* renamed from: g */
+    public StaticLayout f43818g;
+
+    /* renamed from: h */
+    public StaticLayout f43819h;
+
+    /* renamed from: e */
+    public String f43816e = "";
+
+    /* renamed from: f */
+    public CharSequence f43817f = "";
+
+    /* renamed from: m */
+    public int f43824m = -1;
+
+    /* renamed from: i */
+    public final int f43820i = AbstractC0361gm.m8796M(64.0f);
+
+    /* renamed from: j */
+    public final int f43821j = AbstractC0361gm.m8796M(10.66f);
+
+    /* renamed from: k */
+    public final int f43822k = AbstractC0361gm.m8796M(12.0f);
+
+    /* renamed from: l */
+    public final int f43823l = AbstractC0361gm.m8796M(4.0f);
+
+    public mg8() {
+        TextPaint textPaint = new TextPaint(1);
+        this.f43812a = textPaint;
+        textPaint.setTextSize(AbstractC0361gm.m8796M(15.0f));
+        textPaint.setTypeface(AbstractC0361gm.m8940o());
+        TextPaint textPaint2 = new TextPaint(1);
+        this.f43813b = textPaint2;
+        textPaint2.setTextSize(AbstractC0361gm.m8796M(13.0f));
     }
 
-    /* renamed from: a */
-    public final void m15623a(String str, ArrayList arrayList, int i, int i2, int i3, boolean z) {
-        C1061mm c1061mm = this.f42273a;
-        if (arrayList != null) {
-            zk7.m32465i(c1061mm);
-            SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder(str);
-            ho6.m10862h(arrayList, str, spannableStringBuilder, -1);
-            CharSequence m30930m = xq3.m30930m(spannableStringBuilder, c1061mm.getPaint().getFontMetricsInt(), false, null, 0);
-            w07.m28787C5(m30930m, arrayList, c1061mm.getPaint().getFontMetricsInt(), false);
-            c1061mm.setText(m30930m);
-        } else {
-            c1061mm.setText(xq3.m30930m(str, c1061mm.getPaint().getFontMetricsInt(), false, null, 0));
+    @Override // android.graphics.drawable.Drawable
+    public final void draw(Canvas canvas) {
+        boolean z = this.f43815d;
+        TextPaint textPaint = this.f43813b;
+        TextPaint textPaint2 = this.f43812a;
+        if (z) {
+            int alpha = textPaint2.getAlpha();
+            int alpha2 = textPaint.getAlpha();
+            textPaint2.setColor(w7e.m30898v0(null, w7e.f80937A6, false));
+            textPaint2.setAlpha(alpha);
+            textPaint.setColor(w7e.m30898v0(null, w7e.f81968s6, false));
+            textPaint.setAlpha(alpha2);
         }
-        String format = String.format("%d", Integer.valueOf(i));
-        SpannableStringBuilder spannableStringBuilder2 = s76.f65639a0 ? new SpannableStringBuilder(gc1.m8875p(i, "% – ")) : new SpannableStringBuilder(xf4.m30583n(i, " – ", "%"));
-        spannableStringBuilder2.setSpan(new d4c(AbstractC1097nl.m16785o()), 3, format.length() + 3, 33);
-        this.f42274b.setText(spannableStringBuilder2);
-        be2 be2Var = this.f42275c;
-        if (i3 == 0) {
-            if (this.f42276d.f48940o1.quiz) {
-                be2Var.m25975c(s76.m24183G(i2, "Answer", new Object[0]), z, true);
-                return;
+        int width = getBounds().width();
+        int i = this.f43820i;
+        if (width > 0 && (width != this.f43824m || this.f43818g == null || this.f43819h == null)) {
+            this.f43824m = width;
+            int i2 = (width - i) - this.f43822k;
+            if (i2 <= 0) {
+                this.f43818g = null;
+                this.f43819h = null;
             } else {
-                be2Var.m25975c(s76.m24183G(i2, "Vote", new Object[0]), z, true);
-                return;
+                float f = i2;
+                CharSequence ellipsize = TextUtils.ellipsize(this.f43816e, textPaint2, f, TextUtils.TruncateAt.MIDDLE);
+                CharSequence ellipsize2 = TextUtils.ellipsize(this.f43817f, textPaint, f, TextUtils.TruncateAt.END);
+                Layout.Alignment alignment = Layout.Alignment.ALIGN_NORMAL;
+                this.f43818g = new StaticLayout(ellipsize, textPaint2, i2, alignment, 1.0f, 0.0f, false);
+                this.f43819h = new StaticLayout(ellipsize2, textPaint, i2, alignment, 1.0f, 0.0f, false);
             }
         }
-        if (i3 == 1) {
-            be2Var.m25975c(s76.m24195M0(2131746846, null), z, true);
-        } else {
-            be2Var.m25975c(s76.m24195M0(2131746850, null), z, true);
+        if (this.f43818g == null || this.f43819h == null) {
+            return;
         }
+        Rect bounds = getBounds();
+        float f2 = bounds.left + i;
+        float f3 = bounds.top + this.f43821j;
+        this.f43814c.m20172o(AbstractC0361gm.m8796M(10.0f) + bounds.left, AbstractC0361gm.m8796M(9.0f) + bounds.top, AbstractC0361gm.m8796M(42.0f) + AbstractC0361gm.m8796M(10.0f) + bounds.left, AbstractC0361gm.m8796M(42.0f) + AbstractC0361gm.m8796M(9.0f) + bounds.top);
+        canvas.save();
+        canvas.translate(f2, f3);
+        this.f43818g.draw(canvas);
+        canvas.restore();
+        canvas.save();
+        canvas.translate(f2, this.f43818g.getHeight() + f3 + this.f43823l);
+        this.f43819h.draw(canvas);
+        canvas.restore();
+        this.f43814c.draw(canvas);
     }
 
-    @Override // android.widget.FrameLayout, android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
-        super.onLayout(z, i, i2, i3, i4);
-        boolean z2 = s76.f65639a0;
-        TextView textView = this.f42274b;
-        C1061mm c1061mm = this.f42273a;
-        if (z2) {
-            int left = c1061mm.getLeft() - textView.getMeasuredWidth();
-            textView.layout(left, textView.getTop(), textView.getMeasuredWidth() + left, textView.getBottom());
-        } else {
-            int right = c1061mm.getRight();
-            textView.layout(right, textView.getTop(), textView.getMeasuredWidth() + right, textView.getBottom());
-        }
+    @Override // android.graphics.drawable.Drawable
+    public final int getIntrinsicHeight() {
+        Paint.FontMetricsInt fontMetricsInt = this.f43812a.getFontMetricsInt();
+        int i = fontMetricsInt.descent - fontMetricsInt.ascent;
+        int i2 = this.f43821j;
+        int i3 = i + i2 + this.f43823l;
+        Paint.FontMetricsInt fontMetricsInt2 = this.f43813b.getFontMetricsInt();
+        return (fontMetricsInt2.descent - fontMetricsInt2.ascent) + i3 + i2;
     }
 
-    @Override // android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        int makeMeasureSpec = View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(32.0f), TLObject.FLAG_30);
-        TextView textView = this.f42274b;
-        measureChildWithMargins(textView, i, 0, makeMeasureSpec, 0);
-        be2 be2Var = this.f42275c;
-        measureChildWithMargins(be2Var, i, 0, makeMeasureSpec, 0);
-        measureChildWithMargins(this.f42273a, i, AbstractC1097nl.m16645M(32.0f) + be2Var.getMeasuredWidth() + textView.getMeasuredWidth(), makeMeasureSpec, 0);
-        setMeasuredDimension(View.MeasureSpec.getSize(i), AbstractC1097nl.m16645M(32.0f));
+    @Override // android.graphics.drawable.Drawable
+    public final int getOpacity() {
+        return -3;
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void onBoundsChange(Rect rect) {
+        super.onBoundsChange(rect);
+        this.f43824m = -1;
+        this.f43818g = null;
+        this.f43819h = null;
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void setAlpha(int i) {
+        this.f43814c.f53675E = i / 255.0f;
+        this.f43812a.setAlpha(i);
+        this.f43813b.setAlpha(i);
+        invalidateSelf();
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void setColorFilter(ColorFilter colorFilter) {
+        this.f43812a.setColorFilter(colorFilter);
+        this.f43813b.setColorFilter(colorFilter);
+        invalidateSelf();
     }
 }

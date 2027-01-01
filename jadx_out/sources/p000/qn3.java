@@ -1,25 +1,28 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.os.SystemClock;
+import org.telegram.messenger.AbstractApplicationC1159a;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class qn3 {
+public abstract class qn3 {
 
     /* renamed from: a */
-    public final int f60250a;
+    public static double f63482a;
 
     /* renamed from: b */
-    public final int[] f60251b;
+    public static long f63483b;
 
     /* renamed from: c */
-    public final int[] f60252c;
+    public static final ah1 f63484c = new ah1();
 
-    /* renamed from: d */
-    public final int[] f60253d;
-
-    public qn3(int i, int[] iArr, int[] iArr2, int[] iArr3) {
-        this.f60250a = i;
-        this.f60251b = iArr;
-        this.f60252c = iArr2;
-        this.f60253d = iArr3;
+    /* renamed from: a */
+    public static synchronized long m24974a() {
+        synchronized (qn3.class) {
+            if (f63483b == 0 || SystemClock.elapsedRealtime() - f63483b > 60000) {
+                return k63.m14114d(AbstractApplicationC1159a.f52044b).m14116b();
+            }
+            return (long) f63482a;
+        }
     }
 }

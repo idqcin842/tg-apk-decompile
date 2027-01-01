@@ -1,77 +1,46 @@
 package p000;
 
-import android.webkit.JavascriptInterface;
+import org.telegram.p006ui.PhotoViewer;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class jb8 {
+public final class jb8 extends bi4 {
 
-    /* renamed from: a */
-    public final /* synthetic */ ha8 f33650a;
+    /* renamed from: e */
+    public final /* synthetic */ ld4 f33808e;
 
-    public jb8(ha8 ha8Var) {
-        this.f33650a = ha8Var;
+    /* renamed from: f */
+    public final /* synthetic */ PhotoViewer f33809f;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public jb8(PhotoViewer photoViewer, ld4 ld4Var) {
+        super(false);
+        this.f33809f = photoViewer;
+        this.f33808e = ld4Var;
     }
 
-    @JavascriptInterface
-    public void onPlayerError(String str) {
-        AbstractC1097nl.m16739e3(new qa7(this, Integer.parseInt(str), (byte) 10));
+    @Override // p000.kx9
+    /* renamed from: d */
+    public final CharSequence mo13049d() {
+        PhotoViewer photoViewer = this.f33809f;
+        int[] iArr = photoViewer.f55086p3;
+        String str = x96.m31720G(iArr[0], "Minutes", new Object[0]) + ' ' + x96.m31720G(iArr[1], "Seconds", new Object[0]);
+        int[] iArr2 = photoViewer.f55095q3;
+        return x96.m31752a0("AccDescrPlayerDuration", null, 2131754801, str, x96.m31720G(iArr2[0], "Minutes", new Object[0]) + ' ' + x96.m31720G(iArr2[1], "Seconds", new Object[0]));
     }
 
-    @JavascriptInterface
-    public void onPlayerLoaded() {
-        AbstractC1097nl.m16739e3(new hb8(this, (byte) 0));
+    @Override // p000.bi4
+    /* renamed from: k */
+    public final float mo2413k() {
+        return this.f33809f.f55124t3.m1865c();
     }
 
-    @JavascriptInterface
-    public void onPlayerNotifyBufferedPosition(float f) {
-        this.f33650a.f36439K = f;
-    }
-
-    @JavascriptInterface
-    public void onPlayerNotifyCurrentPosition(int i) {
-        this.f33650a.f36438J = i * 1000;
-    }
-
-    @JavascriptInterface
-    public void onPlayerNotifyDuration(int i) {
-        ha8 ha8Var = this.f33650a;
-        ha8Var.f36437I = i * 1000;
-        String str = ha8Var.f36451s;
-        if (str != null) {
-            ha8Var.m13864g(str);
-            ha8Var.f36451s = null;
-        }
-    }
-
-    @JavascriptInterface
-    public void onPlayerStateChange(String str) {
-        int i;
-        int parseInt = Integer.parseInt(str);
-        ha8 ha8Var = this.f33650a;
-        boolean z = ha8Var.f36436H;
-        boolean z2 = false;
-        byte b = 1;
-        ha8Var.f36436H = parseInt == 1 || parseInt == 3;
-        ha8Var.m13858a(z);
-        if (parseInt != 0) {
-            if (parseInt != 1) {
-                i = 2;
-                if (parseInt == 2) {
-                    i = 3;
-                } else if (parseInt != 3) {
-                    i = 1;
-                }
-            } else {
-                i = 3;
-            }
-            z2 = true;
-        } else {
-            i = 4;
-        }
-        if (i == 3 && ha8Var.f36448h.getVisibility() != 4) {
-            AbstractC1097nl.m16744f3(new hb8(this, b), 300L);
-        }
-        AbstractC1097nl.m16739e3(new sn6(this, z2, i, b));
+    @Override // p000.bi4
+    /* renamed from: l */
+    public final void mo2414l(float f) {
+        this.f33808e.mo139g(f);
+        PhotoViewer photoViewer = this.f33809f;
+        photoViewer.f55124t3.m1869h(false, f);
+        photoViewer.f55133u3.invalidate();
     }
 }

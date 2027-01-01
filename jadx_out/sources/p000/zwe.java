@@ -1,53 +1,50 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.os.Parcel;
+import android.os.Parcelable;
+import java.util.Arrays;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class zwe {
+public final class zwe extends AbstractC0005a4 {
+    public static final Parcelable.Creator<zwe> CREATOR = new tzf((byte) 23);
 
     /* renamed from: a */
-    public final String f91602a;
+    public final int f94497a;
 
     /* renamed from: b */
-    public final String f91603b;
+    public final short f94498b;
 
     /* renamed from: c */
-    public final String f91604c;
+    public final short f94499c;
 
-    /* renamed from: d */
-    public final String f91605d;
+    public zwe(int i, short s, short s2) {
+        this.f94497a = i;
+        this.f94498b = s;
+        this.f94499c = s2;
+    }
 
-    /* renamed from: e */
-    public final off f91606e;
+    public final boolean equals(Object obj) {
+        if (!(obj instanceof zwe)) {
+            return false;
+        }
+        zwe zweVar = (zwe) obj;
+        return this.f94497a == zweVar.f94497a && this.f94498b == zweVar.f94498b && this.f94499c == zweVar.f94499c;
+    }
 
-    /* renamed from: f */
-    public final String f91607f;
+    public final int hashCode() {
+        return Arrays.hashCode(new Object[]{Integer.valueOf(this.f94497a), Short.valueOf(this.f94498b), Short.valueOf(this.f94499c)});
+    }
 
-    /* renamed from: g */
-    public final Boolean f91608g;
-
-    /* renamed from: h */
-    public final Boolean f91609h;
-
-    /* renamed from: i */
-    public final Boolean f91610i;
-
-    /* renamed from: j */
-    public final Integer f91611j;
-
-    /* renamed from: k */
-    public final Integer f91612k;
-
-    public /* synthetic */ zwe(bte bteVar) {
-        this.f91602a = bteVar.f6747a;
-        this.f91603b = bteVar.f6748b;
-        this.f91604c = bteVar.f6749c;
-        this.f91605d = bteVar.f6750d;
-        this.f91606e = (off) bteVar.f6757k;
-        this.f91607f = bteVar.f6751e;
-        this.f91608g = bteVar.f6752f;
-        this.f91609h = bteVar.f6753g;
-        this.f91610i = bteVar.f6754h;
-        this.f91611j = bteVar.f6755i;
-        this.f91612k = bteVar.f6756j;
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14529q(parcel, 1, 4);
+        parcel.writeInt(this.f94497a);
+        kjh.m14529q(parcel, 2, 4);
+        parcel.writeInt(this.f94498b);
+        kjh.m14529q(parcel, 3, 4);
+        parcel.writeInt(this.f94499c);
+        kjh.m14531s(parcel, m14530r);
     }
 }

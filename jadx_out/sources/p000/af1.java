@@ -1,43 +1,41 @@
 package p000;
 
-import org.telegram.tgnet.RequestDelegate;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class af1 implements RequestDelegate {
+public final /* synthetic */ class af1 implements twe {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f1726a;
+    public final /* synthetic */ byte f1469a;
 
     /* renamed from: b */
-    public final /* synthetic */ hf1 f1727b;
+    public final /* synthetic */ ef1 f1470b;
 
-    public /* synthetic */ af1(hf1 hf1Var, byte b) {
-        this.f1726a = b;
-        this.f1727b = hf1Var;
+    public /* synthetic */ af1(ef1 ef1Var, byte b) {
+        this.f1469a = b;
+        this.f1470b = ef1Var;
     }
 
-    @Override // org.telegram.tgnet.RequestDelegate
-    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
-        byte b = this.f1726a;
-        hf1 hf1Var = this.f1727b;
+    @Override // p000.twe
+    /* renamed from: a */
+    public final void mo153a(Object obj) {
+        byte b = this.f1469a;
+        ef1 ef1Var = this.f1470b;
+        View view = (View) obj;
         switch (b) {
             case 0:
-                AbstractC1097nl.m16739e3(new wz0(hf1Var, tLObject, (byte) 26));
-                break;
-            case 1:
-                AbstractC1097nl.m16739e3(new wz0(hf1Var, tL_error, (byte) 25));
-                break;
-            case 2:
-                if (tLObject instanceof TLRPC.TL_boolTrue) {
-                    AbstractC1097nl.m16739e3(new ye1(hf1Var, (byte) 3));
+                if (view instanceof yae) {
+                    view.setBackgroundColor(w7e.m30895u0(w7e.f81584c5, ef1Var.f15322b));
                     break;
                 }
                 break;
             default:
-                AbstractC1097nl.m16739e3(new ns0(hf1Var, tL_error, tLObject, (byte) 19));
+                if (view instanceof yae) {
+                    yae yaeVar = (yae) view;
+                    yaeVar.setFallbackWallpaper(yaeVar.f89157K.f92961a.f16518b ? null : ef1Var.f15331w);
+                    break;
+                }
                 break;
         }
     }

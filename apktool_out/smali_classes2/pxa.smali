@@ -1,158 +1,155 @@
-.class public final Lpxa;
+.class public final synthetic Lpxa;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public a:Z
+.field public final synthetic a:B
 
-.field public b:Ljava/lang/String;
+.field public final synthetic b:Lrya;
 
-.field public c:J
-
-.field public d:Llh1;
-
-.field public e:Llh1;
-
-.field public f:Ljava/lang/String;
-
-.field public g:Ljava/lang/String;
-
-.field public h:Z
-
-.field public final i:B
-
-.field public final j:Ljava/lang/String;
-
-.field public k:Z
-
-.field public l:Z
-
-.field public m:Z
-
-.field public n:Z
-
-.field public o:Z
+.field public final synthetic c:Lh27;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;I)V
+.method public synthetic constructor <init>(Lrya;Lh27;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p3, p0, Lpxa;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lpxa;->b:Lrya;
+
     .line 4
-    iput-object p1, p0, Lpxa;->j:Ljava/lang/String;
-
     .line 5
-    .line 6
-    iput-byte p2, p0, Lpxa;->i:B
+    iput-object p2, p0, Lpxa;->c:Lh27;
 
+    .line 6
     .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(IIILn8c;)V
-    .locals 10
+.method public final run()V
+    .locals 5
 
     .line 1
-    iget-boolean v0, p0, Lpxa;->k:Z
+    iget-byte v0, p0, Lpxa;->a:B
 
     .line 2
     .line 3
-    if-nez v0, :cond_0
+    iget-object v1, p0, Lpxa;->c:Lh27;
 
     .line 4
     .line 5
-    const/4 v0, 0x1
+    iget-object p0, p0, Lpxa;->b:Lrya;
 
     .line 6
-    iput-boolean v0, p0, Lpxa;->k:Z
-
     .line 7
-    .line 8
-    new-instance v2, Lorg/telegram/tgnet/tl/TL_stats$TL_loadAsyncGraph;
+    packed-switch v0, :pswitch_data_0
 
+    .line 8
     .line 9
     .line 10
-    invoke-direct {v2}, Lorg/telegram/tgnet/tl/TL_stats$TL_loadAsyncGraph;-><init>()V
+    new-instance v0, Landroid/os/Bundle;
 
     .line 11
     .line 12
-    .line 13
-    iget-object v0, p0, Lpxa;->f:Ljava/lang/String;
+    invoke-direct {v0}, Landroid/os/Bundle;-><init>()V
 
+    .line 13
     .line 14
     .line 15
-    iput-object v0, v2, Lorg/telegram/tgnet/tl/TL_stats$TL_loadAsyncGraph;->token:Ljava/lang/String;
+    const-string v2, "chat_id"
 
     .line 16
     .line 17
-    invoke-static {p1}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
+    iget-wide v3, p0, Lrya;->b:J
 
     .line 18
     .line 19
+    invoke-virtual {v0, v2, v3, v4}, Landroid/os/BaseBundle;->putLong(Ljava/lang/String;J)V
+
     .line 20
-    move-result-object v1
-
     .line 21
-    new-instance v3, Lrna;
-
     .line 22
-    .line 23
-    const/4 v0, 0x6
+    const-string v2, "message_id"
 
+    .line 23
     .line 24
-    invoke-direct {v3, p0, p4, v0}, Lrna;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-virtual {v1}, Lh27;->j1()I
 
     .line 25
     .line 26
     .line 27
-    const/4 v8, 0x1
+    move-result v1
 
     .line 28
-    const/4 v9, 0x1
+    invoke-virtual {v0, v2, v1}, Landroid/os/BaseBundle;->putInt(Ljava/lang/String;I)V
 
     .line 29
-    const/4 v4, 0x0
-
     .line 30
-    const/4 v5, 0x0
-
     .line 31
-    const/4 v6, 0x0
+    const-string v1, "need_remove_previous_same_chat_activity"
 
     .line 32
-    move v7, p3
-
     .line 33
-    invoke-virtual/range {v1 .. v9}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/RequestDelegate;Lorg/telegram/tgnet/QuickAckDelegate;Lorg/telegram/tgnet/WriteToSocketDelegate;IIIZ)I
+    const/4 v2, 0x0
 
     .line 34
+    invoke-virtual {v0, v1, v2}, Landroid/os/BaseBundle;->putBoolean(Ljava/lang/String;Z)V
+
     .line 35
     .line 36
-    move-result p0
-
     .line 37
-    invoke-static {p1}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
+    new-instance v1, Lpr1;
 
     .line 38
     .line 39
+    invoke-direct {v1, v0}, Lpr1;-><init>(Landroid/os/Bundle;)V
+
     .line 40
-    move-result-object p1
-
     .line 41
-    invoke-virtual {p1, p0, p2}, Lorg/telegram/tgnet/ConnectionsManager;->bindRequestToGuid(II)V
-
     .line 42
+    invoke-virtual {p0, v1, v2}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;Z)Z
+
     .line 43
     .line 44
-    :cond_0
+    .line 45
     return-void
+
+    .line 46
+    :pswitch_0
+    new-instance v0, Ln47;
+
+    .line 47
+    .line 48
+    invoke-direct {v0, v1}, Ln47;-><init>(Lh27;)V
+
+    .line 49
+    .line 50
+    .line 51
+    invoke-virtual {p0, v0}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
+
+    .line 52
+    .line 53
+    .line 54
+    return-void
+
+    .line 55
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -1,32 +1,38 @@
 package p000;
 
-import com.google.android.gms.tasks.TaskCompletionSource;
+import androidx.recyclerview.widget.RecyclerView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class er4 implements twa {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class er4 extends e69 {
 
     /* renamed from: a */
-    public final TaskCompletionSource f16192a;
+    public final /* synthetic */ byte f16076a;
 
-    public er4(TaskCompletionSource taskCompletionSource) {
-        this.f16192a = taskCompletionSource;
-    }
-
-    @Override // p000.twa
-    /* renamed from: a */
-    public final boolean mo6883a(Exception exc) {
-        return false;
-    }
-
-    @Override // p000.twa
     /* renamed from: b */
-    public final boolean mo6884b(a80 a80Var) {
-        int i = a80Var.f705b;
-        if (i != 3 && i != 4 && i != 5) {
-            return false;
+    public final /* synthetic */ nr4 f16077b;
+
+    public /* synthetic */ er4(nr4 nr4Var, byte b) {
+        this.f16076a = b;
+        this.f16077b = nr4Var;
+    }
+
+    @Override // p000.e69
+    /* renamed from: b */
+    public final void mo909b(RecyclerView recyclerView, int i, int i2) {
+        byte b = this.f16076a;
+        nr4 nr4Var = this.f16077b;
+        switch (b) {
+            case 0:
+                nr4Var.invalidate();
+                break;
+            default:
+                C1412p7 c1412p7 = nr4Var.f47918K;
+                if (nr4Var.f47951n.f49414M1 && c1412p7 != null && c1412p7.getSearchField() != null) {
+                    AbstractC0361gm.m8987x1(c1412p7.getSearchContainer());
+                    break;
+                }
+                break;
         }
-        this.f16192a.trySetResult(a80Var.f704a);
-        return true;
     }
 }

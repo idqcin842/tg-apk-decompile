@@ -19,84 +19,84 @@ import org.telegram.messenger.web.R;
 import org.telegram.p006ui.Components.RadialProgress2;
 import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 public final class j92 {
 
     /* renamed from: a */
-    public final g92 f33525a;
+    public final g92 f33624a;
 
     /* renamed from: b */
-    public GradientDrawable f33526b;
+    public GradientDrawable f33625b;
 
     /* renamed from: c */
-    public int f33527c;
+    public int f33626c;
 
     /* renamed from: d */
-    public int f33528d;
+    public int f33627d;
 
     /* renamed from: e */
-    public int f33529e;
+    public int f33628e;
 
     /* renamed from: f */
-    public int f33530f;
+    public int f33629f;
 
     /* renamed from: g */
-    public int f33531g;
+    public int f33630g;
 
     /* renamed from: h */
-    public StaticLayout f33532h;
+    public StaticLayout f33631h;
 
     /* renamed from: i */
-    public StaticLayout f33533i;
+    public StaticLayout f33632i;
 
     /* renamed from: j */
-    public int f33534j;
+    public int f33633j;
 
     /* renamed from: k */
-    public float f33535k;
+    public float f33634k;
 
     /* renamed from: l */
-    public int f33536l;
+    public int f33635l;
 
     /* renamed from: m */
-    public int f33537m;
+    public int f33636m;
 
     /* renamed from: n */
-    public int f33538n;
+    public int f33637n;
 
     /* renamed from: o */
-    public int f33539o = 45;
+    public int f33638o = 45;
 
     /* renamed from: p */
-    public LinearGradient f33540p;
+    public LinearGradient f33639p;
 
     /* renamed from: q */
-    public nd7 f33541q;
+    public cf7 f33640q;
 
     /* renamed from: r */
-    public int f33542r;
+    public int f33641r;
 
     /* renamed from: s */
-    public a76 f33543s;
+    public f96 f33642s;
 
     /* renamed from: t */
-    private Path f33544t;
+    private Path f33643t;
 
     /* renamed from: u */
-    public Paint f33545u;
+    public Paint f33644u;
 
     /* renamed from: v */
-    public boolean f33546v;
+    public boolean f33645v;
 
     /* renamed from: w */
-    public t11 f33547w;
+    public i21 f33646w;
 
     /* renamed from: x */
-    public tc0 f33548x;
+    public uk9 f33647x;
 
     public j92(g92 g92Var) {
-        this.f33525a = g92Var;
+        this.f33624a = g92Var;
     }
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -117,13 +117,13 @@ public final class j92 {
     /* JADX WARN: Removed duplicated region for block: B:451:0x0fd3  */
     /* JADX WARN: Removed duplicated region for block: B:454:0x1039  */
     /* JADX WARN: Removed duplicated region for block: B:483:0x126c  */
-    /* JADX WARN: Removed duplicated region for block: B:512:0x130a  */
-    /* JADX WARN: Removed duplicated region for block: B:514:0x130f  */
-    /* JADX WARN: Removed duplicated region for block: B:522:0x136f  */
-    /* JADX WARN: Removed duplicated region for block: B:528:0x1458  */
-    /* JADX WARN: Removed duplicated region for block: B:530:0x1474  */
-    /* JADX WARN: Removed duplicated region for block: B:531:0x139b  */
-    /* JADX WARN: Removed duplicated region for block: B:541:0x130c  */
+    /* JADX WARN: Removed duplicated region for block: B:512:0x130b  */
+    /* JADX WARN: Removed duplicated region for block: B:514:0x1310  */
+    /* JADX WARN: Removed duplicated region for block: B:522:0x1370  */
+    /* JADX WARN: Removed duplicated region for block: B:528:0x1459  */
+    /* JADX WARN: Removed duplicated region for block: B:530:0x1475  */
+    /* JADX WARN: Removed duplicated region for block: B:531:0x139c  */
+    /* JADX WARN: Removed duplicated region for block: B:541:0x130d  */
     /* JADX WARN: Removed duplicated region for block: B:613:0x0cda  */
     /* JADX WARN: Removed duplicated region for block: B:614:0x0aa0  */
     /* JADX WARN: Removed duplicated region for block: B:673:0x063d  */
@@ -131,19 +131,19 @@ public final class j92 {
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
-    public final void m13088a(Canvas canvas, float f) {
+    public final void m13032a(Canvas canvas, float f) {
         float f2;
-        int m16645M;
+        int m8796M;
         int extraTextX;
         int i;
-        int m16645M2;
-        int m16702X1;
+        int m8796M2;
+        int m8863Z1;
         int i2;
-        int m16645M3;
+        int m8796M3;
         float f3;
         int i3;
         int i4;
-        b89 b89Var;
+        i99 i99Var;
         byte b;
         boolean z;
         float f4;
@@ -177,7 +177,7 @@ public final class j92 {
         int i15;
         RectF rectF2;
         int i16;
-        C1581tl c1581tl;
+        u82 u82Var;
         float f15;
         float f16;
         byte b3;
@@ -191,31 +191,31 @@ public final class j92 {
         Drawable mutate;
         float f22;
         boolean z4;
-        a76 a76Var;
+        f96 f96Var;
         float f23;
         byte b4;
-        int m16645M4;
-        Drawable m8665a2;
+        int m8796M4;
+        Drawable m7981g2;
         boolean z5;
         int i17;
         byte b5;
         float f24;
-        C1704wx c1704wx;
-        w07 w07Var;
-        b89 b89Var2;
+        C1110ny c1110ny;
+        h27 h27Var;
+        i99 i99Var2;
         float f25;
         ImageReceiver imageReceiver3;
         int i18;
         float f26;
         int i19;
         float f27;
-        float m26561u;
+        float m15362g;
         float f28;
         float f29;
         int i20;
         float f30;
         byte b6;
-        C1704wx c1704wx2;
+        C1110ny c1110ny2;
         float f31;
         float f32;
         float f33;
@@ -223,76 +223,76 @@ public final class j92 {
         float f35;
         int i21;
         Canvas canvas2 = canvas;
-        g92 g92Var = this.f33525a;
-        RadialProgress2 radialProgress2 = g92Var.f21235P0;
-        ImageReceiver imageReceiver4 = g92Var.f21305U0;
-        RectF rectF4 = g92Var.f21181L2;
-        RectF rectF5 = g92Var.f21446e4;
-        n92 n92Var2 = g92Var.f21726xb;
-        C1581tl c1581tl2 = g92Var.f21291T0;
-        if (g92Var.f21282S5.m29110r4() || g92Var.f21282S5.m28946G4() || g92Var.f21250Q1 || g92Var.f21278S1 || g92Var.f21292T1) {
+        g92 g92Var = this.f33624a;
+        RadialProgress2 radialProgress2 = g92Var.f20971T0;
+        ImageReceiver imageReceiver4 = g92Var.f21044Y0;
+        RectF rectF4 = g92Var.f20913P2;
+        RectF rectF5 = g92Var.f21199i4;
+        n92 n92Var2 = g92Var.f20802Hb;
+        u82 u82Var2 = g92Var.f21030X0;
+        if (g92Var.f21021W5.m9788D4() || g92Var.f21021W5.m9858T4() || g92Var.f20987U1 || g92Var.f21017W1 || g92Var.f21031X1) {
             int saveCount = canvas2.getSaveCount();
-            float backgroundDrawableRight = ((g92Var.getBackgroundDrawableRight() + (n92Var2 != null ? n92Var2.f44866i0 : 0.0f)) - AbstractC1097nl.m16645M(10 + ((!g92Var.f21282S5.mo1851P3() || g92Var.f21081E6 || g92Var.f21149J) ? 0 : 6))) - g92Var.getExtraTextX();
-            if (g92Var.f21278S1) {
-                m16702X1 = AbstractC1097nl.m16645M(14.0f) + g92Var.f21525jb;
-                m16645M2 = g92Var.f21585o0 - AbstractC1097nl.m16645M(10.0f);
+            float backgroundDrawableRight = ((g92Var.getBackgroundDrawableRight() + (n92Var2 != null ? n92Var2.f46320i0 : 0.0f)) - AbstractC0361gm.m8796M(10 + ((!g92Var.f21021W5.mo1467b4() || g92Var.f20812I6 || g92Var.f20865M) ? 0 : 6))) - g92Var.getExtraTextX();
+            if (g92Var.f21017W1) {
+                m8863Z1 = AbstractC0361gm.m8796M(14.0f) + g92Var.f21374tb;
+                m8796M2 = g92Var.f21348s0 - AbstractC0361gm.m8796M(10.0f);
             } else {
-                if (g92Var.f21292T1) {
-                    m16702X1 = g92Var.f21525jb + AbstractC1097nl.m16645M(14.0f);
-                    i2 = g92Var.f21585o0;
-                    m16645M3 = AbstractC1097nl.m16645M(1.0f);
+                if (g92Var.f21031X1) {
+                    m8863Z1 = g92Var.f21374tb + AbstractC0361gm.m8796M(14.0f);
+                    i2 = g92Var.f21348s0;
+                    m8796M3 = AbstractC0361gm.m8796M(1.0f);
                 } else {
-                    if (!g92Var.f21282S5.m29110r4()) {
-                        if (g92Var.f21282S5.mo1851P3()) {
-                            i = g92Var.getExtraTextX() + AbstractC1097nl.m16645M(12.0f) + g92Var.f21241P6;
+                    if (!g92Var.f21021W5.m9788D4()) {
+                        if (g92Var.f21021W5.mo1467b4()) {
+                            i = g92Var.getExtraTextX() + AbstractC0361gm.m8796M(12.0f) + g92Var.f21007V6;
                             f2 = 1.0f;
-                            if (g92Var.f21282S5.f78622D == 19) {
-                                i -= Math.max(0, (AbstractC1097nl.m16645M(14.0f) + (Math.max(g92Var.f21379Z7, g92Var.f21407b8) + i)) - AbstractC1097nl.f46119q.x);
+                            if (g92Var.f21021W5.f25203D == 19) {
+                                i -= Math.max(0, (AbstractC0361gm.m8796M(14.0f) + (Math.max(g92Var.f21157f8, g92Var.f21188h8) + i)) - AbstractC0361gm.f23080q.x);
                             }
                         } else {
                             f2 = 1.0f;
-                            boolean z6 = g92Var.f21081E6;
-                            int i22 = g92Var.f21241P6;
+                            boolean z6 = g92Var.f20812I6;
+                            int i22 = g92Var.f21007V6;
                             if (z6) {
-                                m16645M = AbstractC1097nl.m16645M(12.0f) + i22;
+                                m8796M = AbstractC0361gm.m8796M(12.0f) + i22;
                                 extraTextX = g92Var.getExtraTextX();
                             } else {
-                                m16645M = AbstractC1097nl.m16645M(g92Var.f21149J ? 12.0f : 18.0f) + i22;
+                                m8796M = AbstractC0361gm.m8796M(g92Var.f20865M ? 12.0f : 18.0f) + i22;
                                 extraTextX = g92Var.getExtraTextX();
                             }
-                            i = m16645M + extraTextX;
+                            i = m8796M + extraTextX;
                         }
-                        m16645M2 = ((int) (i + n92Var2.f44861h0)) - AbstractC1097nl.m16645M(1.33f);
-                        int i23 = g92Var.f21599p0;
-                        m16702X1 = n92Var2.f44913s2 ? AbstractC1097nl.m16702X1(n92Var2.f44767L1, n92Var2.f44909r2, i23) : i23;
-                        f3 = m16645M2;
+                        m8796M2 = ((int) (i + n92Var2.f46315h0)) - AbstractC0361gm.m8796M(1.33f);
+                        int i23 = g92Var.f21363t0;
+                        m8863Z1 = n92Var2.f46377u2 ? AbstractC0361gm.m8863Z1(n92Var2.f46229N1, n92Var2.f46373t2, i23) : i23;
+                        f3 = m8796M2;
                         i3 = (int) (backgroundDrawableRight - f3);
-                        int i24 = g92Var.f21320V1;
-                        if (n92Var2 == null && n92Var2.f44759J1) {
-                            i4 = m16645M2;
-                            i24 = AbstractC1097nl.m16702X1(n92Var2.f44767L1, n92Var2.f44755I1, i24);
+                        int i24 = g92Var.f21059Z1;
+                        if (n92Var2 == null && n92Var2.f46221L1) {
+                            i4 = m8796M2;
+                            i24 = AbstractC0361gm.m8863Z1(n92Var2.f46229N1, n92Var2.f46217K1, i24);
                         } else {
-                            i4 = m16645M2;
+                            i4 = m8796M2;
                         }
                         int i25 = i24;
-                        b89Var = g92Var.f21621q8;
-                        if (b89Var == null) {
-                            b89Var = new b89(g92Var);
-                            g92Var.f21621q8 = b89Var;
+                        i99Var = g92Var.f21417w8;
+                        if (i99Var == null) {
+                            i99Var = new i99(g92Var);
+                            g92Var.f21417w8 = i99Var;
                         }
-                        gkb.f23619Y2.setColor(b89Var.m2506a(g92Var.f21282S5, g92Var.f21740ya, g92Var.f21754za, g92Var.f21469fc, 3));
-                        b89 b89Var3 = g92Var.f21621q8;
-                        byte b7 = g92Var.f21717x2;
-                        b89Var3.f4954r = (b7 != 23 || b7 == 24 || b7 == 28) ? 0.5f : f2;
-                        boolean z7 = (g92Var.f21282S5.m29110r4() || g92Var.f21701w1) ? false : true;
-                        boolean z8 = !(!z7 || !g92Var.f21659t2 || (b = g92Var.f21717x2) == 26 || b == 9 || b == 2 || b == 13 || b == 11 || b == 25 || b == 1 || b == 29 || b == 18 || b == 22) || ((b = g92Var.f21717x2) == 6 && this.f33534j != 0);
-                        boolean z9 = z7 && (!g92Var.f21659t2 || b == 9 || b == 2 || b == 11 || b == 25 || b == 13 || b == 1 || b == 29 || b == 18 || b == 22 || b == 32 || g92Var.f21701w1 || b == 26);
-                        a92 a92Var = g92Var.f21497hb;
-                        z = a92Var == null && a92Var.mo576u1(g92Var, 2);
-                        if (!g92Var.f21292T1 || g92Var.f21282S5.m29130w3() || g92Var.f21282S5.m28946G4()) {
+                        w7e.f81349S2.setColor(i99Var.m11581a(g92Var.f21021W5, g92Var.f20816Ia, g92Var.f20831Ja, g92Var.f21313pc, 3));
+                        i99 i99Var3 = g92Var.f21417w8;
+                        byte b7 = g92Var.f20705B2;
+                        i99Var3.f29687r = (b7 != 23 || b7 == 24 || b7 == 28) ? 0.5f : f2;
+                        boolean z7 = (g92Var.f21021W5.m9788D4() || g92Var.f20689A1) ? false : true;
+                        boolean z8 = !(!z7 || !g92Var.f21427x2 || (b = g92Var.f20705B2) == 26 || b == 9 || b == 2 || b == 13 || b == 11 || b == 25 || b == 1 || b == 29 || b == 18 || b == 22) || ((b = g92Var.f20705B2) == 6 && this.f33633j != 0);
+                        boolean z9 = z7 && (!g92Var.f21427x2 || b == 9 || b == 2 || b == 11 || b == 25 || b == 13 || b == 1 || b == 29 || b == 18 || b == 22 || b == 32 || g92Var.f20689A1 || b == 26);
+                        z82 z82Var = g92Var.f21343rb;
+                        z = z82Var == null && z82Var.mo583r1(g92Var, 2);
+                        if (!g92Var.f21031X1 || g92Var.f21021W5.m9809I3() || g92Var.f21021W5.m9858T4()) {
                             f4 = f;
                             i5 = i3;
-                            i6 = m16702X1;
+                            i6 = m8863Z1;
                             f5 = f3;
                             z2 = z;
                             rectF = rectF4;
@@ -302,26 +302,26 @@ public final class j92 {
                             f6 = 10.0f;
                             z3 = false;
                         } else {
-                            if (this.f33547w == null) {
+                            if (this.f33646w == null) {
                                 f31 = 2.0f;
-                                this.f33547w = new t11(g92Var, 2.0f, 2.0f);
+                                this.f33646w = new i21(g92Var, 2.0f, 2.0f);
                             } else {
                                 f31 = 2.0f;
                             }
                             canvas2.save();
                             float f36 = f31;
-                            float m25399a = this.f33547w.m25399a(0.01f);
-                            canvas2.scale(m25399a, m25399a, (i3 / f36) + f3, ((i25 + (g92Var.f21659t2 ? AbstractC1097nl.m16645M(42.0f) : 0)) / f36) + m16702X1);
-                            RectF rectF6 = AbstractC1097nl.f46076P;
-                            rectF6.set(f3, m16702X1 - AbstractC1097nl.m16645M(6.0f), i4 + i3, m16702X1 + i25 + (g92Var.f21659t2 ? AbstractC1097nl.m16645M(42.0f) : 0));
-                            g92Var.f21621q8.m2520o(z);
-                            float floor = (float) Math.floor(gba.f21962T0 / (g92Var.f21282S5.m29110r4() ? f36 : 3.0f));
-                            b89 b89Var4 = g92Var.f21621q8;
+                            float m11357a = this.f33646w.m11357a(0.01f);
+                            canvas2.scale(m11357a, m11357a, (i3 / f36) + f3, ((i25 + (g92Var.f21427x2 ? AbstractC0361gm.m8796M(42.0f) : 0)) / f36) + m8863Z1);
+                            RectF rectF6 = AbstractC0361gm.f23037P;
+                            rectF6.set(f3, m8863Z1 - AbstractC0361gm.m8796M(6.0f), i4 + i3, m8863Z1 + i25 + (g92Var.f21427x2 ? AbstractC0361gm.m8796M(42.0f) : 0));
+                            g92Var.f21417w8.m11595o(z);
+                            float floor = (float) Math.floor(gca.f21814U0 / (g92Var.f21021W5.m9788D4() ? f36 : 3.0f));
+                            i99 i99Var4 = g92Var.f21417w8;
                             if (z8) {
-                                boolean z10 = n92Var2.f44916t1;
-                                boolean z11 = g92Var.f21701w1;
+                                boolean z10 = n92Var2.f46380v1;
+                                boolean z11 = g92Var.f20689A1;
                                 if (z10) {
-                                    f34 = n92Var2.f44767L1;
+                                    f34 = n92Var2.f46229N1;
                                     if (!z11) {
                                         f34 = f2 - f34;
                                     }
@@ -330,8 +330,8 @@ public final class j92 {
                                 }
                                 float f37 = f2 - f34;
                                 f32 = floor;
-                                float m16645M5 = AbstractC1097nl.m16645M(18.0f) + c1581tl2.f49884O0;
-                                StaticLayout staticLayout = g92Var.f21459f2;
+                                float m8796M5 = AbstractC0361gm.m8796M(18.0f) + u82Var2.f51754R0;
+                                StaticLayout staticLayout = g92Var.f21212j2;
                                 if (staticLayout != null) {
                                     f35 = f37;
                                     i21 = staticLayout.getLineBottom(staticLayout.getLineCount() - 1);
@@ -339,13 +339,13 @@ public final class j92 {
                                     f35 = f37;
                                     i21 = 0;
                                 }
-                                f33 = (m16645M5 + i21) * f35;
+                                f33 = (m8796M5 + i21) * f35;
                             } else {
                                 f32 = floor;
                                 f33 = 0.0f;
                             }
-                            b89Var4.m2515j(f33);
-                            i6 = m16702X1;
+                            i99Var4.m11590j(f33);
+                            i6 = m8863Z1;
                             f5 = f3;
                             z2 = z;
                             rectF = rectF4;
@@ -353,155 +353,155 @@ public final class j92 {
                             i5 = i3;
                             float f38 = f32;
                             f6 = 10.0f;
-                            b89Var4.m2508c(f38, f32, f32, f, canvas, rectF6);
-                            int i26 = g92Var.f21621q8.f4960x;
-                            tc0 tc0Var = this.f33548x;
-                            if (tc0Var == null) {
-                                g92Var.f21482gb = i26;
-                                tc0 m9582Y = gkb.m9582Y(i26, 0, 0);
-                                this.f33548x = m9582Y;
-                                m9582Y.setCallback(g92Var);
-                                gkb.m9536F1(this.f33548x, 3.0f, 6.0f, 6.0f, 3.0f);
-                                this.f33548x.setCallback(g92Var);
-                            } else if (g92Var.f21482gb != i26) {
-                                g92Var.f21482gb = i26;
-                                gkb.m9542H1(tc0Var, i26, true);
+                            i99Var4.m11583c(f38, f32, f32, f, canvas, rectF6);
+                            int i26 = g92Var.f21417w8.f29693x;
+                            uk9 uk9Var = this.f33647x;
+                            if (uk9Var == null) {
+                                g92Var.f21327qb = i26;
+                                uk9 m30826W = w7e.m30826W(i26, 0, 0);
+                                this.f33647x = m30826W;
+                                m30826W.setCallback(g92Var);
+                                w7e.m30781E1(this.f33647x, 3.0f, 6.0f, 6.0f, 3.0f);
+                                this.f33647x.setCallback(g92Var);
+                            } else if (g92Var.f21327qb != i26) {
+                                g92Var.f21327qb = i26;
+                                w7e.m30787G1(uk9Var, i26, true);
                             }
                             i8 = 0;
-                            this.f33548x.setBounds((int) rectF6.left, (int) rectF6.top, (int) rectF6.right, (int) rectF6.bottom);
-                            this.f33548x.draw(canvas);
-                            g92Var.f21621q8.m2511f(canvas, rectF6, f);
+                            this.f33647x.setBounds((int) rectF6.left, (int) rectF6.top, (int) rectF6.right, (int) rectF6.bottom);
+                            this.f33647x.draw(canvas);
+                            g92Var.f21417w8.m11586f(canvas, rectF6, f);
                             b2 = 1;
-                            g92Var.f21621q8.m2512g(f38, f38, f38, f, canvas, rectF6);
+                            g92Var.f21417w8.m11587g(f38, f38, f38, f, canvas, rectF6);
                             f4 = f;
                             canvas2 = canvas;
                             z3 = true;
                         }
-                        if (g92Var.f21208N1 || !z7) {
+                        if (g92Var.f20942R1 || !z7) {
                             i9 = i6;
                             f7 = 1.0f;
                             i10 = i9;
                         } else {
-                            int m16645M6 = i5 - AbstractC1097nl.m16645M(17.0f);
-                            if (g92Var.f21701w1) {
-                                c1581tl2.f49878L0 = ((i7 + i5) - c1581tl2.f49882N0) - AbstractC1097nl.m16645M(6.0f);
-                                c1581tl2.f49880M0 = 0.0f;
+                            int m8796M6 = i5 - AbstractC0361gm.m8796M(17.0f);
+                            if (g92Var.f20689A1) {
+                                u82Var2.f51748O0 = ((i7 + i5) - u82Var2.f51752Q0) - AbstractC0361gm.m8796M(6.0f);
+                                u82Var2.f51750P0 = 0.0f;
                                 i9 = i6;
                             } else {
-                                c1581tl2.f49878L0 = (g92Var.f21292T1 ? -AbstractC1097nl.m16645M(6.3f) : AbstractC1097nl.m16645M(f6)) + i7;
+                                u82Var2.f51748O0 = (g92Var.f21031X1 ? -AbstractC0361gm.m8796M(6.3f) : AbstractC0361gm.m8796M(f6)) + i7;
                                 i9 = i6;
-                                c1581tl2.f49880M0 = i9;
+                                u82Var2.f51750P0 = i9;
                             }
-                            if (n92Var2 == null || !n92Var2.f44916t1) {
+                            if (n92Var2 == null || !n92Var2.f46380v1) {
                                 f30 = 2.0f;
-                                if (!g92Var.f21701w1 && (b6 = g92Var.f21180L1) != 7 && b6 != b2) {
-                                    c1581tl2.m17987l0(m16645M6);
+                                if (!g92Var.f20689A1 && (b6 = g92Var.f20912P1) != 7 && b6 != b2) {
+                                    u82Var2.m18918j0(m8796M6);
                                 }
                             } else {
-                                if (!g92Var.f21701w1 && g92Var.f21180L1 != b2) {
-                                    c1581tl2.m17987l0((int) AbstractC1097nl.m16687U1(n92Var2.f44900p1, m16645M6, n92Var2.f44767L1));
+                                if (!g92Var.f20689A1 && g92Var.f20912P1 != b2) {
+                                    u82Var2.m18918j0((int) AbstractC0361gm.m8848W1(n92Var2.f46364r1, m8796M6, n92Var2.f46229N1));
                                 }
-                                c1581tl2.f49878L0 = AbstractC1097nl.m16687U1(n92Var2.f44908r1, c1581tl2.m17998r(), n92Var2.f44767L1) - (c1581tl2.f49882N0 / 2.0f);
+                                u82Var2.f51748O0 = AbstractC0361gm.m8848W1(n92Var2.f46372t1, u82Var2.m18931q(), n92Var2.f46229N1) - (u82Var2.f51752Q0 / 2.0f);
                                 f30 = 2.0f;
-                                c1581tl2.f49880M0 = AbstractC1097nl.m16687U1(n92Var2.f44912s1, c1581tl2.m18000s(), n92Var2.f44767L1) - (c1581tl2.f49884O0 / 2.0f);
+                                u82Var2.f51750P0 = AbstractC0361gm.m8848W1(n92Var2.f46376u1, u82Var2.m18933r(), n92Var2.f46229N1) - (u82Var2.f51754R0 / 2.0f);
                             }
-                            if (!g92Var.f21701w1 && g92Var.f21716x1) {
-                                int m16645M7 = AbstractC1097nl.m16645M(48.0f);
-                                float f39 = m16645M7;
+                            if (!g92Var.f20689A1 && g92Var.f20704B1) {
+                                int m8796M7 = AbstractC0361gm.m8796M(48.0f);
+                                float f39 = m8796M7;
                                 float f40 = f30;
-                                int m8884y = (int) gc1.m8884y(c1581tl2.f49882N0, f39, f40, c1581tl2.f49878L0);
-                                g92Var.f21196M3 = m8884y;
-                                int m8884y2 = (int) gc1.m8884y(c1581tl2.f49884O0, f39, f40, c1581tl2.f49880M0);
-                                g92Var.f21210N3 = m8884y2;
-                                radialProgress2.m19208p(m8884y, m8884y2, m8884y + m16645M7, m8884y2 + m16645M7);
+                                int m27715x = (int) tc1.m27715x(u82Var2.f51752Q0, f39, f40, u82Var2.f51748O0);
+                                g92Var.f20929Q3 = m27715x;
+                                int m27715x2 = (int) tc1.m27715x(u82Var2.f51754R0, f39, f40, u82Var2.f51750P0);
+                                g92Var.f20944R3 = m27715x2;
+                                radialProgress2.m20172o(m27715x, m27715x2, m27715x + m8796M7, m27715x2 + m8796M7);
                             }
-                            if (g92Var.f21218Nb && MediaController.m18040z().m18053H(g92Var.f21282S5) && (c1704wx2 = MediaController.m18040z().f50018M0) != null && c1704wx2.f81940d && canvas2.isHardwareAccelerated()) {
-                                g92Var.f21755zb = true;
-                                g92Var.f21314U9 = true;
+                            if (g92Var.f21041Xb && MediaController.m18971x().m18983H(g92Var.f21021W5) && (c1110ny2 = MediaController.m18971x().f51886P0) != null && c1110ny2.f48540d && canvas2.isHardwareAccelerated()) {
+                                g92Var.f20832Jb = true;
+                                g92Var.f21082aa = true;
                             } else {
-                                a92 a92Var2 = g92Var.f21497hb;
-                                if (a92Var2 == null || a92Var2.mo528Y1() == null || !g92Var.f21497hb.mo528Y1().m31460g(g92Var)) {
+                                z82 z82Var2 = g92Var.f21343rb;
+                                if (z82Var2 == null || z82Var2.mo547Y1() == null || !g92Var.f21343rb.mo547Y1().m24672g(g92Var)) {
                                     f7 = 1.0f;
                                     if (f4 != 1.0f) {
-                                        c1581tl2.setAlpha(f4);
-                                        if (g92Var.m8745u()) {
-                                            g92Var.f21755zb = c1581tl2.m17977g(canvas2);
+                                        u82Var2.setAlpha(f4);
+                                        if (g92Var.m8040t()) {
+                                            g92Var.f20832Jb = u82Var2.m18911g(canvas2);
                                         } else {
-                                            g92Var.f21755zb = true;
+                                            g92Var.f20832Jb = true;
                                         }
-                                        if (g92Var.f21282S5.m29123u2()) {
+                                        if (g92Var.f21021W5.m9786D2()) {
                                             imageReceiver4.setAlpha(f4);
-                                            g92Var.mo8605M0(canvas2);
+                                            g92Var.mo7900O0(canvas2);
                                             imageReceiver4.setAlpha(1.0f);
                                         }
-                                        c1581tl2.setAlpha(1.0f);
+                                        u82Var2.setAlpha(1.0f);
                                     } else {
-                                        if (g92Var.m8745u()) {
-                                            g92Var.f21755zb = c1581tl2.m17977g(canvas2);
+                                        if (g92Var.m8040t()) {
+                                            g92Var.f20832Jb = u82Var2.m18911g(canvas2);
                                         } else {
-                                            g92Var.f21755zb = true;
+                                            g92Var.f20832Jb = true;
                                         }
-                                        if (g92Var.f21282S5.m29123u2()) {
-                                            g92Var.mo8605M0(canvas2);
+                                        if (g92Var.f21021W5.m9786D2()) {
+                                            g92Var.mo7900O0(canvas2);
                                         }
                                     }
-                                    i10 = (int) (c1581tl2.f49884O0 + AbstractC1097nl.m16645M(6.0f) + i9);
+                                    i10 = (int) (u82Var2.f51754R0 + AbstractC0361gm.m8796M(6.0f) + i9);
                                 }
                             }
                             f7 = 1.0f;
-                            i10 = (int) (c1581tl2.f49884O0 + AbstractC1097nl.m16645M(6.0f) + i9);
+                            i10 = (int) (u82Var2.f51754R0 + AbstractC0361gm.m8796M(6.0f) + i9);
                         }
-                        if (g92Var.f21459f2 == null) {
-                            if (g92Var.f21473g2 != null) {
-                                i10 += AbstractC1097nl.m16645M(f7);
+                        if (g92Var.f21212j2 == null) {
+                            if (g92Var.f21227k2 != null) {
+                                i10 += AbstractC0361gm.m8796M(f7);
                             }
-                            int m16645M8 = i10 - AbstractC1097nl.m16645M(f7);
-                            int alpha = gkb.f23619Y2.getAlpha();
+                            int m8796M8 = i10 - AbstractC0361gm.m8796M(f7);
+                            int alpha = w7e.f81349S2.getAlpha();
                             f8 = f7;
                             if (f4 != f7) {
-                                gkb.f23619Y2.setAlpha((int) (alpha * f4));
+                                w7e.f81349S2.setAlpha((int) (alpha * f4));
                             }
                             canvas2.save();
-                            if (Math.abs(g92Var.f21415c2) > f8) {
-                                f29 = ((i5 - AbstractC1097nl.m16645M(g92Var.f21292T1 ? 0.0f : 20.0f)) - g92Var.f21444e2) - g92Var.f21415c2;
+                            if (Math.abs(g92Var.f21166g2) > f8) {
+                                f29 = ((i5 - AbstractC0361gm.m8796M(g92Var.f21031X1 ? 0.0f : 20.0f)) - g92Var.f21197i2) - g92Var.f21166g2;
                             } else {
                                 f29 = 0.0f;
                             }
                             float f41 = f5;
-                            float m16645M9 = f29 + (g92Var.f21292T1 ? i8 : AbstractC1097nl.m16645M(f6)) + f41;
-                            i11 = m16645M8;
-                            canvas2.translate(m16645M9, i10 - AbstractC1097nl.m16645M(f8));
-                            g92Var.f21459f2.draw(canvas2);
+                            float m8796M9 = f29 + (g92Var.f21031X1 ? i8 : AbstractC0361gm.m8796M(f6)) + f41;
+                            i11 = m8796M8;
+                            canvas2.translate(m8796M9, i10 - AbstractC0361gm.m8796M(f8));
+                            g92Var.f21212j2.draw(canvas2);
                             canvas2.restore();
-                            if (g92Var.f21473g2 != null) {
-                                float m16645M10 = m16645M9 + g92Var.f21429d2 + AbstractC1097nl.m16645M(12.0f);
-                                g92Var.f21516j2 = m16645M10;
-                                g92Var.f21530k2 = i10;
+                            if (g92Var.f21227k2 != null) {
+                                float m8796M10 = m8796M9 + g92Var.f21182h2 + AbstractC0361gm.m8796M(12.0f);
+                                g92Var.f21273n2 = m8796M10;
+                                g92Var.f21288o2 = i10;
                                 i20 = i10;
                                 f5 = f41;
-                                rectF5.set(m16645M10 - AbstractC1097nl.m16645M(6.0f), g92Var.f21530k2 - AbstractC1097nl.m16645M(2.0f), g92Var.f21516j2 + g92Var.f21488h2 + AbstractC1097nl.m16645M(6.0f), g92Var.f21530k2 + g92Var.f21502i2 + AbstractC1097nl.m16645M(2.0f));
-                                t11 t11Var = g92Var.f21558m2;
-                                if (t11Var == null) {
-                                    t11Var = new t11(g92Var);
-                                    g92Var.f21558m2 = t11Var;
+                                rectF5.set(m8796M10 - AbstractC0361gm.m8796M(6.0f), g92Var.f21288o2 - AbstractC0361gm.m8796M(2.0f), g92Var.f21273n2 + g92Var.f21242l2 + AbstractC0361gm.m8796M(6.0f), g92Var.f21288o2 + g92Var.f21257m2 + AbstractC0361gm.m8796M(2.0f));
+                                i21 i21Var = g92Var.f21318q2;
+                                if (i21Var == null) {
+                                    i21Var = new i21(g92Var);
+                                    g92Var.f21318q2 = i21Var;
                                 }
-                                float m25399a2 = t11Var.m25399a(0.1f);
-                                int i27 = m25399a2 != f8 ? 1 : i8;
+                                float m11357a2 = i21Var.m11357a(0.1f);
+                                int i27 = m11357a2 != f8 ? 1 : i8;
                                 if (i27 != 0) {
                                     canvas2.save();
-                                    canvas2.scale(m25399a2, m25399a2, rectF5.centerX(), rectF5.centerY());
+                                    canvas2.scale(m11357a2, m11357a2, rectF5.centerX(), rectF5.centerY());
                                 }
-                                gkb.f23343M2.setColor(gkb.f23619Y2.getColor());
-                                int alpha2 = gkb.f23343M2.getAlpha();
-                                gkb.f23343M2.setAlpha((int) (alpha * 0.11f));
+                                w7e.f81073G2.setColor(w7e.f81349S2.getColor());
+                                int alpha2 = w7e.f81073G2.getAlpha();
+                                w7e.f81073G2.setAlpha((int) (alpha * 0.11f));
                                 int i28 = i27;
-                                canvas2.drawRoundRect(rectF5, rectF5.height(), rectF5.height(), gkb.f23343M2);
-                                gkb.f23343M2.setAlpha(alpha2);
-                                gkb.f23714c3.setColor(gkb.f23619Y2.getColor());
-                                gkb.f23714c3.setAlpha(gkb.f23619Y2.getAlpha());
+                                canvas2.drawRoundRect(rectF5, rectF5.height(), rectF5.height(), w7e.f81073G2);
+                                w7e.f81073G2.setAlpha(alpha2);
+                                w7e.f81441W2.setColor(w7e.f81349S2.getColor());
+                                w7e.f81441W2.setAlpha(w7e.f81349S2.getAlpha());
                                 canvas2.save();
-                                canvas2.translate(g92Var.f21516j2, g92Var.f21530k2);
-                                g92Var.f21473g2.draw(canvas2);
+                                canvas2.translate(g92Var.f21273n2, g92Var.f21288o2);
+                                g92Var.f21227k2.draw(canvas2);
                                 canvas2.restore();
                                 if (i28 != 0) {
                                     canvas2.restore();
@@ -510,26 +510,26 @@ public final class j92 {
                                 i20 = i10;
                                 f5 = f41;
                             }
-                            i10 = g92Var.f21459f2.getLineBottom(r2.getLineCount() - 1) + i20;
-                            gkb.f23619Y2.setAlpha(alpha);
+                            i10 = g92Var.f21212j2.getLineBottom(r2.getLineCount() - 1) + i20;
+                            w7e.f81349S2.setAlpha(alpha);
                         } else {
                             f8 = f7;
                             i11 = i8;
                         }
-                        if ((!g92Var.f21278S1 || g92Var.f21292T1) && g92Var.f21282S5.m29019X5(n92Var2) != 0) {
-                            i9 = ug9.m26562v(4.0f, g92Var.f21282S5.m29019X5(n92Var2), i9);
-                            i10 = ug9.m26562v(4.0f, g92Var.f21282S5.m29019X5(n92Var2), i10);
+                        if ((!g92Var.f21017W1 || g92Var.f21031X1) && g92Var.f21021W5.m9935l6(n92Var2) != 0) {
+                            i9 = kx8.m14965w(4.0f, g92Var.f21021W5.m9935l6(n92Var2), i9);
+                            i10 = kx8.m14965w(4.0f, g92Var.f21021W5.m9935l6(n92Var2), i10);
                         }
                         int i29 = i9;
-                        if (g92Var.f21208N1 && z8) {
-                            if (g92Var.f21701w1) {
-                                float f42 = (n92Var2 == null || !n92Var2.f44916t1) ? 1.0f : n92Var2.f44767L1;
+                        if (g92Var.f20942R1 && z8) {
+                            if (g92Var.f20689A1) {
+                                float f42 = (n92Var2 == null || !n92Var2.f46380v1) ? 1.0f : n92Var2.f46229N1;
                                 if (i10 != i29) {
-                                    i10 = (int) ((AbstractC1097nl.m16645M(2.0f) * f42) + i10);
+                                    i10 = (int) ((AbstractC0361gm.m8796M(2.0f) * f42) + i10);
                                 }
-                                int m16645M11 = i5 - AbstractC1097nl.m16645M(17.0f);
+                                int m8796M11 = i5 - AbstractC0361gm.m8796M(17.0f);
                                 f9 = 4.0f;
-                                if (g92Var.f21701w1 || g92Var.f21717x2 != 17) {
+                                if (g92Var.f20689A1 || g92Var.f20705B2 != 17) {
                                     f25 = f42;
                                     i12 = i7;
                                     imageReceiver3 = imageReceiver4;
@@ -537,138 +537,138 @@ public final class j92 {
                                     i18 = i29;
                                     f26 = 0.0f;
                                 } else {
-                                    Rect rect = AbstractC1097nl.f46077Q;
-                                    int m16645M12 = AbstractC1097nl.m16645M(f6) + i7;
+                                    Rect rect = AbstractC0361gm.f23038Q;
+                                    int m8796M12 = AbstractC0361gm.m8796M(f6) + i7;
                                     imageReceiver3 = imageReceiver4;
                                     float f43 = f6;
                                     i18 = i29;
                                     f10 = f43;
-                                    rect.set(m16645M12, i10, ug9.m26562v(f43, i7, m16645M11), ((int) c1581tl2.f49884O0) + i10);
-                                    RectF rectF7 = AbstractC1097nl.f46076P;
+                                    rect.set(m8796M12, i10, kx8.m14965w(f43, i7, m8796M11), ((int) u82Var2.f51754R0) + i10);
+                                    RectF rectF7 = AbstractC0361gm.f23037P;
                                     rectF7.set(rect);
-                                    if (this.f33526b == null) {
-                                        TLRPC.PhotoSize photoSize = g92Var.f21475g4;
+                                    if (this.f33625b == null) {
+                                        TLRPC.PhotoSize photoSize = g92Var.f21229k4;
                                         if (photoSize == null || photoSize.gradientTopColor == 0 || photoSize.gradientBottomColor == 0) {
                                             f25 = f42;
                                             i12 = i7;
-                                            if (c1581tl2.m17990n() != null) {
-                                                int[] m32288b = zde.m32288b(c1581tl2.m17990n(), gkb.m9615j1());
-                                                this.f33526b = new GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM, m32288b);
-                                                TLRPC.PhotoSize photoSize2 = g92Var.f21475g4;
+                                            if (u82Var2.m18923m() != null) {
+                                                int[] m15227b = l4h.m15227b(u82Var2.m18923m(), w7e.m30860i1());
+                                                this.f33625b = new GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM, m15227b);
+                                                TLRPC.PhotoSize photoSize2 = g92Var.f21229k4;
                                                 if (photoSize2 != null) {
-                                                    photoSize2.gradientTopColor = m32288b[i8];
-                                                    photoSize2.gradientBottomColor = m32288b[1];
+                                                    photoSize2.gradientTopColor = m15227b[i8];
+                                                    photoSize2.gradientBottomColor = m15227b[1];
                                                 }
                                             }
                                         } else {
                                             GradientDrawable.Orientation orientation = GradientDrawable.Orientation.TOP_BOTTOM;
                                             f25 = f42;
-                                            TLRPC.PhotoSize photoSize3 = g92Var.f21475g4;
+                                            TLRPC.PhotoSize photoSize3 = g92Var.f21229k4;
                                             i12 = i7;
-                                            this.f33526b = new GradientDrawable(orientation, new int[]{photoSize3.gradientTopColor, photoSize3.gradientBottomColor});
+                                            this.f33625b = new GradientDrawable(orientation, new int[]{photoSize3.gradientTopColor, photoSize3.gradientBottomColor});
                                         }
                                     } else {
                                         f25 = f42;
                                         i12 = i7;
                                     }
-                                    if (this.f33526b != null) {
+                                    if (this.f33625b != null) {
                                         canvas2.save();
-                                        Path path = g92Var.f21355X9;
+                                        Path path = g92Var.f21127da;
                                         if (path != null) {
                                             path.rewind();
                                         } else {
-                                            g92Var.f21355X9 = new Path();
+                                            g92Var.f21127da = new Path();
                                         }
-                                        g92Var.f21355X9.addRoundRect(rectF7, AbstractC1097nl.m16645M(4.0f), AbstractC1097nl.m16645M(4.0f), Path.Direction.CW);
-                                        canvas2.clipPath(g92Var.f21355X9);
-                                        this.f33526b.setBounds(rect);
-                                        this.f33526b.draw(canvas2);
+                                        g92Var.f21127da.addRoundRect(rectF7, AbstractC0361gm.m8796M(4.0f), AbstractC0361gm.m8796M(4.0f), Path.Direction.CW);
+                                        canvas2.clipPath(g92Var.f21127da);
+                                        this.f33625b.setBounds(rect);
+                                        this.f33625b.draw(canvas2);
                                         canvas2.restore();
                                     }
-                                    f26 = (((g92Var.f21048C2 - c1581tl2.f49882N0) - AbstractC1097nl.m16645M(f10)) - (n92Var2 == null ? 0.0f : g92Var.f21282S5.mo1851P3() ? n92Var2.f44861h0 : -n92Var2.f44866i0)) / 2.0f;
+                                    f26 = (((g92Var.f20778G2 - u82Var2.f51752Q0) - AbstractC0361gm.m8796M(f10)) - (n92Var2 == null ? 0.0f : g92Var.f21021W5.mo1467b4() ? n92Var2.f46315h0 : -n92Var2.f46320i0)) / 2.0f;
                                 }
-                                if (g92Var.f21746z2 != 0) {
-                                    float m16645M13 = AbstractC1097nl.m16645M(f10) + i12;
-                                    c1581tl2.f49878L0 = gc1.m8884y(this.f33542r, c1581tl2.f49882N0, 2.0f, f26 + m16645M13);
+                                if (g92Var.f20735D2 != 0) {
+                                    float m8796M13 = AbstractC0361gm.m8796M(f10) + i12;
+                                    u82Var2.f51748O0 = tc1.m27715x(this.f33641r, u82Var2.f51752Q0, 2.0f, f26 + m8796M13);
                                     float f44 = i10;
-                                    c1581tl2.f49880M0 = f44;
-                                    rectF5.set(m16645M13, f44, r5 + r10, c1581tl2.m18010x());
-                                    gkb.f23343M2.setColor(fk2.m7638o(g92Var.f21746z2, (int) (f4 * 255.0f)));
-                                    canvas2.drawRoundRect(rectF5, AbstractC1097nl.m16645M(4.0f), AbstractC1097nl.m16645M(4.0f), gkb.f23343M2);
+                                    u82Var2.f51750P0 = f44;
+                                    rectF5.set(m8796M13, f44, r5 + r10, u82Var2.m18943w());
+                                    w7e.f81073G2.setColor(jk2.m13444p(g92Var.f20735D2, (int) (f4 * 255.0f)));
+                                    canvas2.drawRoundRect(rectF5, AbstractC0361gm.m8796M(4.0f), AbstractC0361gm.m8796M(4.0f), w7e.f81073G2);
                                 } else {
-                                    c1581tl2.f49878L0 = f26 + f5 + AbstractC1097nl.m16645M(f10);
-                                    c1581tl2.f49880M0 = i10;
+                                    u82Var2.f51748O0 = f26 + f5 + AbstractC0361gm.m8796M(f10);
+                                    u82Var2.f51750P0 = i10;
                                 }
-                                if (g92Var.f21717x2 != 17) {
-                                    if (n92Var2 != null && n92Var2.f44916t1) {
-                                        if (!g92Var.f21701w1 && g92Var.f21180L1 != 1) {
-                                            c1581tl2.m17987l0((int) AbstractC1097nl.m16687U1(n92Var2.f44900p1, m16645M11, n92Var2.f44767L1));
+                                if (g92Var.f20705B2 != 17) {
+                                    if (n92Var2 != null && n92Var2.f46380v1) {
+                                        if (!g92Var.f20689A1 && g92Var.f20912P1 != 1) {
+                                            u82Var2.m18918j0((int) AbstractC0361gm.m8848W1(n92Var2.f46364r1, m8796M11, n92Var2.f46229N1));
                                         }
-                                        c1581tl2.f49878L0 = AbstractC1097nl.m16687U1(n92Var2.f44908r1, c1581tl2.m17998r(), n92Var2.f44767L1) - (c1581tl2.f49882N0 / 2.0f);
-                                        c1581tl2.f49880M0 = AbstractC1097nl.m16687U1(n92Var2.f44912s1, c1581tl2.m18000s(), n92Var2.f44767L1) - (c1581tl2.f49884O0 / 2.0f);
-                                    } else if (!g92Var.f21701w1 && g92Var.f21180L1 != 1) {
-                                        c1581tl2.m17987l0(m16645M11);
+                                        u82Var2.f51748O0 = AbstractC0361gm.m8848W1(n92Var2.f46372t1, u82Var2.m18931q(), n92Var2.f46229N1) - (u82Var2.f51752Q0 / 2.0f);
+                                        u82Var2.f51750P0 = AbstractC0361gm.m8848W1(n92Var2.f46376u1, u82Var2.m18933r(), n92Var2.f46229N1) - (u82Var2.f51754R0 / 2.0f);
+                                    } else if (!g92Var.f20689A1 && g92Var.f20912P1 != 1) {
+                                        u82Var2.m18918j0(m8796M11);
                                     }
                                 }
-                                if (this.f33534j != 0) {
-                                    rectF5.set(c1581tl2.f49878L0, c1581tl2.f49880M0, c1581tl2.m18008w(), c1581tl2.m18010x());
-                                    if (this.f33536l == 0) {
+                                if (this.f33633j != 0) {
+                                    rectF5.set(u82Var2.f51748O0, u82Var2.f51750P0, u82Var2.m18941v(), u82Var2.m18943w());
+                                    if (this.f33635l == 0) {
                                         f12 = 0.0f;
-                                        gkb.f23343M2.setShader(null);
-                                        gkb.f23343M2.setColor(this.f33534j);
+                                        w7e.f81073G2.setShader(null);
+                                        w7e.f81073G2.setColor(this.f33633j);
                                         if (f4 != 1.0f) {
-                                            gkb.f23343M2.setAlpha((int) (f4 * 255.0f));
+                                            w7e.f81073G2.setAlpha((int) (f4 * 255.0f));
                                         }
-                                    } else if (this.f33537m == 0) {
+                                    } else if (this.f33636m == 0) {
                                         f12 = 0.0f;
-                                        LinearGradient linearGradient = this.f33540p;
+                                        LinearGradient linearGradient = this.f33639p;
                                         if (linearGradient == null) {
-                                            Rect m14725d = lb0.m14725d(lb0.m14724c(AbstractC1097nl.m16807s1(this.f33539o, i8)), (int) rectF5.width(), (int) rectF5.height());
-                                            linearGradient = new LinearGradient(m14725d.left, m14725d.top, m14725d.right, m14725d.bottom, new int[]{this.f33534j, this.f33536l}, (float[]) null, Shader.TileMode.CLAMP);
-                                            this.f33540p = linearGradient;
+                                            Rect m8182d = gc0.m8182d(gc0.m8181c(AbstractC0361gm.m8972u1(this.f33638o, i8)), (int) rectF5.width(), (int) rectF5.height());
+                                            linearGradient = new LinearGradient(m8182d.left, m8182d.top, m8182d.right, m8182d.bottom, new int[]{this.f33633j, this.f33635l}, (float[]) null, Shader.TileMode.CLAMP);
+                                            this.f33639p = linearGradient;
                                         }
-                                        gkb.f23343M2.setShader(linearGradient);
+                                        w7e.f81073G2.setShader(linearGradient);
                                         if (f4 != 1.0f) {
-                                            gkb.f23343M2.setAlpha((int) (f4 * 255.0f));
+                                            w7e.f81073G2.setAlpha((int) (f4 * 255.0f));
                                         }
-                                    } else if (this.f33541q == null) {
-                                        nd7 nd7Var = new nd7(this.f33534j, this.f33536l, this.f33537m, this.f33538n);
-                                        this.f33541q = nd7Var;
+                                    } else if (this.f33640q == null) {
+                                        cf7 cf7Var = new cf7(this.f33633j, this.f33635l, this.f33636m, this.f33637n);
+                                        this.f33640q = cf7Var;
                                         f12 = 0.0f;
-                                        if (this.f33535k < 0.0f) {
-                                            c1581tl2.m17961W(nd7Var.f45283h);
+                                        if (this.f33634k < 0.0f) {
+                                            u82Var2.m18894U(cf7Var.f8310h);
                                         }
-                                        if (!c1581tl2.m17942D()) {
-                                            nd7 nd7Var2 = this.f33541q;
-                                            nd7Var2.f45263U = AbstractC1097nl.m16645M(4.0f);
-                                            nd7Var2.m16282h();
+                                        if (!u82Var2.m18876C()) {
+                                            cf7 cf7Var2 = this.f33640q;
+                                            cf7Var2.f8290U = AbstractC0361gm.m8796M(4.0f);
+                                            cf7Var2.m3434i();
                                         }
                                     } else {
                                         f12 = 0.0f;
                                     }
-                                    nd7 nd7Var3 = this.f33541q;
-                                    if (nd7Var3 != null) {
-                                        nd7Var3.setBounds((int) rectF5.left, (int) rectF5.top, (int) rectF5.right, (int) rectF5.bottom);
-                                        this.f33541q.draw(canvas2);
+                                    cf7 cf7Var3 = this.f33640q;
+                                    if (cf7Var3 != null) {
+                                        cf7Var3.setBounds((int) rectF5.left, (int) rectF5.top, (int) rectF5.right, (int) rectF5.bottom);
+                                        this.f33640q.draw(canvas2);
                                         i19 = i10;
                                         i13 = i18;
                                         i14 = i5;
                                         f27 = f25;
-                                    } else if (g92Var.f21746z2 != 0) {
+                                    } else if (g92Var.f20735D2 != 0) {
                                         i19 = i10;
                                         i13 = i18;
                                         i14 = i5;
                                         f27 = f25;
-                                        canvas2.drawRect(c1581tl2.f49878L0, c1581tl2.f49880M0, c1581tl2.m18008w(), c1581tl2.m18010x(), gkb.f23343M2);
+                                        canvas2.drawRect(u82Var2.f51748O0, u82Var2.f51750P0, u82Var2.m18941v(), u82Var2.m18943w(), w7e.f81073G2);
                                     } else {
                                         i19 = i10;
                                         i13 = i18;
                                         i14 = i5;
                                         f27 = f25;
-                                        canvas2.drawRoundRect(rectF5, AbstractC1097nl.m16645M(4.0f), AbstractC1097nl.m16645M(4.0f), gkb.f23343M2);
+                                        canvas2.drawRoundRect(rectF5, AbstractC0361gm.m8796M(4.0f), AbstractC0361gm.m8796M(4.0f), w7e.f81073G2);
                                     }
-                                    gkb.f23343M2.setShader(null);
-                                    gkb.f23343M2.setAlpha(zk7.f90703d4);
+                                    w7e.f81073G2.setShader(null);
+                                    w7e.f81073G2.setAlpha(xm7.f86684d4);
                                 } else {
                                     i19 = i10;
                                     i13 = i18;
@@ -676,262 +676,262 @@ public final class j92 {
                                     f27 = f25;
                                     f12 = 0.0f;
                                 }
-                                if (g92Var.f21208N1 && g92Var.f21659t2 && g92Var.f21717x2 != 9) {
-                                    if (g92Var.f21716x1) {
-                                        int m16645M14 = AbstractC1097nl.m16645M(48.0f);
-                                        float f45 = m16645M14;
+                                if (g92Var.f20942R1 && g92Var.f21427x2 && g92Var.f20705B2 != 9) {
+                                    if (g92Var.f20704B1) {
+                                        int m8796M14 = AbstractC0361gm.m8796M(48.0f);
+                                        float f45 = m8796M14;
                                         f11 = 2.0f;
-                                        int m8884y3 = (int) gc1.m8884y(c1581tl2.f49882N0, f45, 2.0f, c1581tl2.f49878L0);
-                                        g92Var.f21196M3 = m8884y3;
-                                        int m8884y4 = (int) gc1.m8884y(c1581tl2.f49884O0, f45, 2.0f, c1581tl2.f49880M0);
-                                        g92Var.f21210N3 = m8884y4;
-                                        radialProgress2.m19208p(m8884y3, m8884y4, m8884y3 + m16645M14, m16645M14 + m8884y4);
+                                        int m27715x3 = (int) tc1.m27715x(u82Var2.f51752Q0, f45, 2.0f, u82Var2.f51748O0);
+                                        g92Var.f20929Q3 = m27715x3;
+                                        int m27715x4 = (int) tc1.m27715x(u82Var2.f51754R0, f45, 2.0f, u82Var2.f51750P0);
+                                        g92Var.f20944R3 = m27715x4;
+                                        radialProgress2.m20172o(m27715x3, m27715x4, m27715x3 + m8796M14, m8796M14 + m27715x4);
                                     } else {
                                         f11 = 2.0f;
                                     }
-                                    a92 a92Var3 = g92Var.f21497hb;
-                                    if (a92Var3 != null && a92Var3.mo528Y1() != null && g92Var.f21497hb.mo528Y1().m31460g(g92Var)) {
+                                    z82 z82Var3 = g92Var.f21343rb;
+                                    if (z82Var3 != null && z82Var3.mo547Y1() != null && g92Var.f21343rb.mo547Y1().m24672g(g92Var)) {
                                         imageReceiver = imageReceiver3;
                                     } else if (f4 != 1.0f) {
-                                        c1581tl2.setAlpha(f4);
-                                        if (g92Var.m8745u()) {
-                                            g92Var.f21755zb = c1581tl2.m17977g(canvas2);
+                                        u82Var2.setAlpha(f4);
+                                        if (g92Var.m8040t()) {
+                                            g92Var.f20832Jb = u82Var2.m18911g(canvas2);
                                         } else {
-                                            g92Var.f21755zb = true;
+                                            g92Var.f20832Jb = true;
                                         }
                                         imageReceiver = imageReceiver3;
-                                        if (g92Var.f21282S5.m29123u2()) {
+                                        if (g92Var.f21021W5.m9786D2()) {
                                             imageReceiver.setAlpha(f4);
-                                            g92Var.mo8605M0(canvas2);
+                                            g92Var.mo7900O0(canvas2);
                                             f28 = 1.0f;
                                             imageReceiver.setAlpha(1.0f);
                                         } else {
                                             f28 = 1.0f;
                                         }
-                                        c1581tl2.setAlpha(f28);
+                                        u82Var2.setAlpha(f28);
                                     } else {
                                         imageReceiver = imageReceiver3;
-                                        if (g92Var.m8745u()) {
-                                            g92Var.f21755zb = c1581tl2.m17977g(canvas2);
+                                        if (g92Var.m8040t()) {
+                                            g92Var.f20832Jb = u82Var2.m18911g(canvas2);
                                         } else {
-                                            g92Var.f21755zb = true;
+                                            g92Var.f20832Jb = true;
                                         }
-                                        if (g92Var.f21282S5.m29123u2()) {
-                                            g92Var.mo8605M0(canvas2);
+                                        if (g92Var.f21021W5.m9786D2()) {
+                                            g92Var.mo7900O0(canvas2);
                                         }
                                     }
                                 } else {
                                     imageReceiver = imageReceiver3;
                                     f11 = 2.0f;
                                 }
-                                if (n92Var2 == null || !n92Var2.f44860h) {
+                                if (n92Var2 == null || !n92Var2.f46314h) {
                                     f13 = 6.0f;
-                                    m26561u = ug9.m26561u(c1581tl2.f49884O0, AbstractC1097nl.m16645M(6.0f), f27, i19);
+                                    m15362g = lbb.m15362g(u82Var2.f51754R0, AbstractC0361gm.m8796M(6.0f), f27, i19);
                                 } else {
                                     f13 = 6.0f;
-                                    m26561u = ug9.m26561u(n92Var2.f44903q0, AbstractC1097nl.m16645M(6.0f), f27, i19);
+                                    m15362g = lbb.m15362g(n92Var2.f46359q0, AbstractC0361gm.m8796M(6.0f), f27, i19);
                                 }
-                                i10 = (int) m26561u;
-                                if (g92Var.f21282S5.mo1851P3()) {
-                                    TextPaint textPaint = gkb.f23619Y2;
-                                    int i30 = gkb.f23583Wc;
+                                i10 = (int) m15362g;
+                                if (g92Var.f21021W5.mo1467b4()) {
+                                    TextPaint textPaint = w7e.f81349S2;
+                                    int i30 = w7e.f81313Qc;
                                     f14 = f11;
                                     int i31 = (int) (f4 * 255.0f);
-                                    textPaint.setColor(fk2.m7638o(g92Var.m8660Z1(i30), i31));
-                                    gkb.f23642Z2.setColor(fk2.m7638o(g92Var.m8660Z1(i30), i31));
+                                    textPaint.setColor(jk2.m13444p(g92Var.m7977f2(i30), i31));
+                                    w7e.f81372T2.setColor(jk2.m13444p(g92Var.m7977f2(i30), i31));
                                 } else {
                                     f14 = f11;
-                                    TextPaint textPaint2 = gkb.f23619Y2;
-                                    int i32 = gkb.f23560Vc;
+                                    TextPaint textPaint2 = w7e.f81349S2;
+                                    int i32 = w7e.f81290Pc;
                                     int i33 = (int) (f4 * 255.0f);
-                                    textPaint2.setColor(fk2.m7638o(g92Var.m8660Z1(i32), i33));
-                                    gkb.f23642Z2.setColor(fk2.m7638o(g92Var.m8660Z1(i32), i33));
+                                    textPaint2.setColor(jk2.m13444p(g92Var.m7977f2(i32), i33));
+                                    w7e.f81372T2.setColor(jk2.m13444p(g92Var.m7977f2(i32), i33));
                                 }
-                                if (g92Var.f21573n2 != null) {
+                                if (g92Var.f21334r2 != null) {
                                     if (i10 != i13) {
-                                        i10 += AbstractC1097nl.m16645M(f9);
+                                        i10 += AbstractC0361gm.m8796M(f9);
                                     }
                                     if (i11 == 0) {
-                                        i11 = i10 - AbstractC1097nl.m16645M(1.0f);
+                                        i11 = i10 - AbstractC0361gm.m8796M(1.0f);
                                     }
                                     canvas2.save();
-                                    canvas2.translate(AbstractC1097nl.m16645M(f10) + i12 + (Math.abs(this.f33531g) > 1 ? ((i14 - AbstractC1097nl.m16645M(20.0f)) - this.f33530f) - this.f33531g : 0), (i10 - AbstractC1097nl.m16645M(3.0f)) + (!n92Var2.f44913s2 ? (-n92Var2.f44876k0) + n92Var2.f44871j0 : f12));
-                                    TextPaint paint = g92Var.f21573n2.getPaint();
+                                    canvas2.translate(AbstractC0361gm.m8796M(f10) + i12 + (Math.abs(this.f33630g) > 1 ? ((i14 - AbstractC0361gm.m8796M(20.0f)) - this.f33629f) - this.f33630g : 0), (i10 - AbstractC0361gm.m8796M(3.0f)) + (!n92Var2.f46377u2 ? (-n92Var2.f46330k0) + n92Var2.f46325j0 : f12));
+                                    TextPaint paint = g92Var.f21334r2.getPaint();
                                     int alpha3 = paint.getAlpha();
                                     paint.setAlpha((int) (alpha3 * f4));
-                                    g92Var.f21573n2.draw(canvas2);
+                                    g92Var.f21334r2.draw(canvas2);
                                     paint.setAlpha(alpha3);
                                     canvas2.restore();
-                                    i10 += g92Var.f21573n2.getLineBottom(r4.getLineCount() - 1);
+                                    i10 += g92Var.f21334r2.getLineBottom(r4.getLineCount() - 1);
                                 }
-                                if (this.f33533i != null) {
+                                if (this.f33632i != null) {
                                     if (i10 != i13) {
-                                        i10 += AbstractC1097nl.m16645M(f14);
+                                        i10 += AbstractC0361gm.m8796M(f14);
                                     }
                                     if (i11 == 0) {
-                                        i11 = i10 - AbstractC1097nl.m16645M(1.0f);
+                                        i11 = i10 - AbstractC0361gm.m8796M(1.0f);
                                     }
                                     canvas2.save();
-                                    canvas2.translate(AbstractC1097nl.m16645M(f10) + i12 + (Math.abs(this.f33529e) > 1 ? ((i14 - AbstractC1097nl.m16645M(20.0f)) - this.f33528d) - this.f33529e : 0), (i10 - AbstractC1097nl.m16645M(3.0f)) + (!n92Var2.f44913s2 ? (-n92Var2.f44876k0) + n92Var2.f44871j0 : f12));
-                                    TextPaint paint2 = this.f33533i.getPaint();
+                                    canvas2.translate(AbstractC0361gm.m8796M(f10) + i12 + (Math.abs(this.f33628e) > 1 ? ((i14 - AbstractC0361gm.m8796M(20.0f)) - this.f33627d) - this.f33628e : 0), (i10 - AbstractC0361gm.m8796M(3.0f)) + (!n92Var2.f46377u2 ? (-n92Var2.f46330k0) + n92Var2.f46325j0 : f12));
+                                    TextPaint paint2 = this.f33632i.getPaint();
                                     int alpha4 = paint2.getAlpha();
                                     paint2.setAlpha((int) (alpha4 * f4));
-                                    this.f33533i.draw(canvas2);
+                                    this.f33632i.draw(canvas2);
                                     paint2.setAlpha(alpha4);
                                     canvas2.restore();
-                                    i10 += this.f33533i.getLineBottom(r4.getLineCount() - 1);
+                                    i10 += this.f33632i.getLineBottom(r4.getLineCount() - 1);
                                 }
-                                if (g92Var.f21587o2 != null) {
+                                if (g92Var.f21350s2 != null) {
                                     if (i10 != i13) {
-                                        i10 += AbstractC1097nl.m16645M(f14);
+                                        i10 += AbstractC0361gm.m8796M(f14);
                                     }
                                     int i34 = i10;
                                     if (i11 == 0) {
-                                        i11 = i34 - AbstractC1097nl.m16645M(1.0f);
+                                        i11 = i34 - AbstractC0361gm.m8796M(1.0f);
                                     }
-                                    g92Var.f21347X1 = i34 - AbstractC1097nl.m16645M(3.0f);
+                                    g92Var.f21089b2 = i34 - AbstractC0361gm.m8796M(3.0f);
                                     canvas2.save();
-                                    canvas2.translate(AbstractC1097nl.m16645M(f10) + i12 + (Math.abs(g92Var.f21401b2) > 1 ? ((i14 - AbstractC1097nl.m16645M(20.0f)) - g92Var.f21387a2) - g92Var.f21401b2 : 0), g92Var.f21347X1 + (!n92Var2.f44913s2 ? (-n92Var2.f44876k0) + n92Var2.f44871j0 : f12));
-                                    if (g92Var.f21715x0 == -10 && g92Var.f21704w4.m23227g(canvas2)) {
+                                    canvas2.translate(AbstractC0361gm.m8796M(f10) + i12 + (Math.abs(g92Var.f21151f2) > 1 ? ((i14 - AbstractC0361gm.m8796M(20.0f)) - g92Var.f21135e2) - g92Var.f21151f2 : 0), g92Var.f21089b2 + (!n92Var2.f46377u2 ? (-n92Var2.f46330k0) + n92Var2.f46325j0 : f12));
+                                    if (g92Var.f20703B0 == -10 && g92Var.f20692A4.m33713g(canvas2)) {
                                         g92Var.invalidate();
                                     }
-                                    g92Var.m8719n1(canvas2, -2);
-                                    a92 a92Var4 = g92Var.f21497hb;
-                                    if (a92Var4 != null && a92Var4.mo580v2() != null && g92Var.getDelegate().mo580v2().mo15284y(g92Var.f21282S5)) {
-                                        g92Var.f21497hb.mo580v2().m14092X(g92Var.f21282S5.mo1851P3(), g92Var.f21587o2, canvas2);
+                                    g92Var.m8027q1(canvas2, -2);
+                                    z82 z82Var4 = g92Var.f21343rb;
+                                    if (z82Var4 != null && z82Var4.mo510C2() != null && g92Var.getDelegate().mo510C2().mo14160y(g92Var.f21021W5)) {
+                                        g92Var.f21343rb.mo510C2().m33805X(g92Var.f21021W5.mo1467b4(), g92Var.f21350s2, canvas2);
                                     }
-                                    TextPaint paint3 = g92Var.f21587o2.getPaint();
-                                    if (z3 && (w07Var = g92Var.f21282S5) != null && !w07Var.mo1851P3() && (b89Var2 = g92Var.f21621q8) != null) {
-                                        paint3.linkColor = b89Var2.m2513h();
+                                    TextPaint paint3 = g92Var.f21350s2.getPaint();
+                                    if (z3 && (h27Var = g92Var.f21021W5) != null && !h27Var.mo1467b4() && (i99Var2 = g92Var.f21417w8) != null) {
+                                        paint3.linkColor = i99Var2.m11588h();
                                     }
                                     int alpha5 = paint3.getAlpha();
                                     paint3.setAlpha((int) (alpha5 * f4));
-                                    g92Var.f21587o2.draw(canvas2);
+                                    g92Var.f21350s2.draw(canvas2);
                                     paint3.setAlpha(alpha5);
-                                    StaticLayout staticLayout2 = g92Var.f21587o2;
+                                    StaticLayout staticLayout2 = g92Var.f21350s2;
                                     imageReceiver2 = imageReceiver;
                                     i15 = i14;
                                     rectF2 = rectF5;
                                     i16 = saveCount;
                                     n92Var = n92Var2;
-                                    c1581tl = c1581tl2;
-                                    C1098nm.drawAnimatedEmojis(canvas2, staticLayout2, g92Var.f21273Ra, 0.0f, null, 0.0f, 0.0f, 0.0f, 1.0f, g92Var.m8598K1(1, staticLayout2.getPaint().getColor()));
+                                    u82Var = u82Var2;
+                                    C0362gn.drawAnimatedEmojis(canvas2, staticLayout2, g92Var.f21098bb, 0.0f, null, 0.0f, 0.0f, 0.0f, 1.0f, g92Var.m7905P1(1, staticLayout2.getPaint().getColor()));
                                     canvas2.restore();
-                                    paint3.linkColor = g92Var.m8660Z1(g92Var.f21282S5.mo1851P3() ? gkb.f23629Yc : gkb.f23606Xc);
-                                    i10 = g92Var.f21587o2.getLineBottom(r2.getLineCount() - 1) + i34;
+                                    paint3.linkColor = g92Var.m7977f2(g92Var.f21021W5.mo1467b4() ? w7e.f81359Sc : w7e.f81336Rc);
+                                    i10 = g92Var.f21350s2.getLineBottom(r2.getLineCount() - 1) + i34;
                                 } else {
                                     imageReceiver2 = imageReceiver;
                                     n92Var = n92Var2;
                                     i15 = i14;
                                     rectF2 = rectF5;
                                     i16 = saveCount;
-                                    c1581tl = c1581tl2;
+                                    u82Var = u82Var2;
                                 }
                                 int i35 = i11;
-                                if (g92Var.f21208N1 || !z9) {
+                                if (g92Var.f20942R1 || !z9) {
                                     f15 = f;
                                     f16 = f14;
                                 } else {
                                     if (i10 != i13) {
-                                        i10 += AbstractC1097nl.m16645M(f14);
+                                        i10 += AbstractC0361gm.m8796M(f14);
                                     }
-                                    int m16645M15 = i15 - AbstractC1097nl.m16645M(17.0f);
-                                    if (g92Var.f21701w1) {
-                                        c1581tl.f49878L0 = ((i12 + i15) - c1581tl.f49882N0) - AbstractC1097nl.m16645M(f13);
-                                        c1581tl.f49880M0 = i35;
+                                    int m8796M15 = i15 - AbstractC0361gm.m8796M(17.0f);
+                                    if (g92Var.f20689A1) {
+                                        u82Var.f51748O0 = ((i12 + i15) - u82Var.f51752Q0) - AbstractC0361gm.m8796M(f13);
+                                        u82Var.f51750P0 = i35;
                                     } else {
-                                        c1581tl.f49878L0 = i12 + (g92Var.f21292T1 ? -AbstractC1097nl.m16645M(6.3f) : AbstractC1097nl.m16645M(f10));
-                                        c1581tl.f49880M0 = i10;
+                                        u82Var.f51748O0 = i12 + (g92Var.f21031X1 ? -AbstractC0361gm.m8796M(6.3f) : AbstractC0361gm.m8796M(f10));
+                                        u82Var.f51750P0 = i10;
                                     }
-                                    if (n92Var != null && n92Var.f44916t1) {
-                                        if (!g92Var.f21701w1 && g92Var.f21180L1 != 1) {
-                                            c1581tl.m17987l0((int) AbstractC1097nl.m16687U1(n92Var.f44900p1, m16645M15, n92Var.f44767L1));
+                                    if (n92Var != null && n92Var.f46380v1) {
+                                        if (!g92Var.f20689A1 && g92Var.f20912P1 != 1) {
+                                            u82Var.m18918j0((int) AbstractC0361gm.m8848W1(n92Var.f46364r1, m8796M15, n92Var.f46229N1));
                                         }
-                                        c1581tl.f49878L0 = AbstractC1097nl.m16687U1(n92Var.f44908r1, c1581tl.m17998r(), n92Var.f44767L1) - (c1581tl.f49882N0 / f14);
-                                        c1581tl.f49880M0 = AbstractC1097nl.m16687U1(n92Var.f44912s1, c1581tl.m18000s(), n92Var.f44767L1) - (c1581tl.f49884O0 / f14);
-                                    } else if (!g92Var.f21701w1 && (b5 = g92Var.f21180L1) != 7 && b5 != 1) {
-                                        c1581tl.m17987l0(m16645M15);
+                                        u82Var.f51748O0 = AbstractC0361gm.m8848W1(n92Var.f46372t1, u82Var.m18931q(), n92Var.f46229N1) - (u82Var.f51752Q0 / f14);
+                                        u82Var.f51750P0 = AbstractC0361gm.m8848W1(n92Var.f46376u1, u82Var.m18933r(), n92Var.f46229N1) - (u82Var.f51754R0 / f14);
+                                    } else if (!g92Var.f20689A1 && (b5 = g92Var.f20912P1) != 7 && b5 != 1) {
+                                        u82Var.m18918j0(m8796M15);
                                     }
-                                    if (g92Var.f21701w1 || !g92Var.f21716x1) {
+                                    if (g92Var.f20689A1 || !g92Var.f20704B1) {
                                         f16 = f14;
                                     } else {
-                                        int m16645M16 = AbstractC1097nl.m16645M(48.0f);
-                                        float f46 = m16645M16;
+                                        int m8796M16 = AbstractC0361gm.m8796M(48.0f);
+                                        float f46 = m8796M16;
                                         f16 = f14;
-                                        int m8884y5 = (int) gc1.m8884y(c1581tl.f49882N0, f46, f16, c1581tl.f49878L0);
-                                        g92Var.f21196M3 = m8884y5;
-                                        int m8884y6 = (int) gc1.m8884y(c1581tl.f49884O0, f46, f16, c1581tl.f49880M0);
-                                        g92Var.f21210N3 = m8884y6;
-                                        radialProgress2.m19208p(m8884y5, m8884y6, m8884y5 + m16645M16, m16645M16 + m8884y6);
+                                        int m27715x5 = (int) tc1.m27715x(u82Var.f51752Q0, f46, f16, u82Var.f51748O0);
+                                        g92Var.f20929Q3 = m27715x5;
+                                        int m27715x6 = (int) tc1.m27715x(u82Var.f51754R0, f46, f16, u82Var.f51750P0);
+                                        g92Var.f20944R3 = m27715x6;
+                                        radialProgress2.m20172o(m27715x5, m27715x6, m27715x5 + m8796M16, m8796M16 + m27715x6);
                                     }
-                                    if (g92Var.f21218Nb && MediaController.m18040z().m18053H(g92Var.f21282S5) && (c1704wx = MediaController.m18040z().f50018M0) != null && c1704wx.f81940d && canvas2.isHardwareAccelerated()) {
-                                        g92Var.f21755zb = true;
-                                        g92Var.f21314U9 = true;
+                                    if (g92Var.f21041Xb && MediaController.m18971x().m18983H(g92Var.f21021W5) && (c1110ny = MediaController.m18971x().f51886P0) != null && c1110ny.f48540d && canvas2.isHardwareAccelerated()) {
+                                        g92Var.f20832Jb = true;
+                                        g92Var.f21082aa = true;
                                     } else {
-                                        a92 a92Var5 = g92Var.f21497hb;
-                                        if (a92Var5 == null || a92Var5.mo528Y1() == null || !g92Var.f21497hb.mo528Y1().m31460g(g92Var)) {
+                                        z82 z82Var5 = g92Var.f21343rb;
+                                        if (z82Var5 == null || z82Var5.mo547Y1() == null || !g92Var.f21343rb.mo547Y1().m24672g(g92Var)) {
                                             f15 = f;
                                             if (f != 1.0f) {
-                                                c1581tl.setAlpha(f15);
-                                                if (g92Var.m8745u()) {
-                                                    g92Var.f21755zb = c1581tl.m17977g(canvas2);
+                                                u82Var.setAlpha(f15);
+                                                if (g92Var.m8040t()) {
+                                                    g92Var.f20832Jb = u82Var.m18911g(canvas2);
                                                 } else {
-                                                    g92Var.f21755zb = true;
+                                                    g92Var.f20832Jb = true;
                                                 }
-                                                if (g92Var.f21282S5.m29123u2()) {
+                                                if (g92Var.f21021W5.m9786D2()) {
                                                     ImageReceiver imageReceiver5 = imageReceiver2;
                                                     imageReceiver5.setAlpha(f15);
-                                                    g92Var.mo8605M0(canvas2);
+                                                    g92Var.mo7900O0(canvas2);
                                                     f24 = 1.0f;
                                                     imageReceiver5.setAlpha(1.0f);
                                                 } else {
                                                     f24 = 1.0f;
                                                 }
-                                                c1581tl.setAlpha(f24);
+                                                u82Var.setAlpha(f24);
                                             } else {
-                                                if (g92Var.m8745u()) {
-                                                    g92Var.f21755zb = c1581tl.m17977g(canvas2);
+                                                if (g92Var.m8040t()) {
+                                                    g92Var.f20832Jb = u82Var.m18911g(canvas2);
                                                 } else {
-                                                    g92Var.f21755zb = true;
+                                                    g92Var.f20832Jb = true;
                                                 }
-                                                if (g92Var.f21282S5.m29123u2()) {
-                                                    g92Var.mo8605M0(canvas2);
+                                                if (g92Var.f21021W5.m9786D2()) {
+                                                    g92Var.mo7900O0(canvas2);
                                                 }
                                             }
                                         }
                                     }
                                     f15 = f;
                                 }
-                                b3 = g92Var.f21180L1;
+                                b3 = g92Var.f20912P1;
                                 if (b3 != 4 || b3 == 2) {
-                                    g92Var.f21224O3 = (int) (c1581tl.f49878L0 + AbstractC1097nl.m16645M(8.0f));
-                                    int m16645M17 = (int) (c1581tl.f49880M0 + AbstractC1097nl.m16645M(8.0f));
-                                    g92Var.f21238P3 = m16645M17;
-                                    RadialProgress2 radialProgress22 = g92Var.f21249Q0;
-                                    int i36 = g92Var.f21224O3;
-                                    radialProgress22.m19208p(i36, m16645M17, AbstractC1097nl.m16645M(24.0f) + i36, AbstractC1097nl.m16645M(24.0f) + g92Var.f21238P3);
+                                    g92Var.f20959S3 = (int) (u82Var.f51748O0 + AbstractC0361gm.m8796M(8.0f));
+                                    int m8796M17 = (int) (u82Var.f51750P0 + AbstractC0361gm.m8796M(8.0f));
+                                    g92Var.f20974T3 = m8796M17;
+                                    RadialProgress2 radialProgress22 = g92Var.f20986U0;
+                                    int i36 = g92Var.f20959S3;
+                                    radialProgress22.m20172o(i36, m8796M17, AbstractC0361gm.m8796M(24.0f) + i36, AbstractC0361gm.m8796M(24.0f) + g92Var.f20974T3);
                                 }
-                                Paint mo2065b2 = g92Var.mo2065b2("paintChatTimeBackground");
-                                if (this.f33532h == null && c1581tl.f49890R0) {
-                                    int m16645M18 = (int) (((c1581tl.f49878L0 + c1581tl.f49882N0) - AbstractC1097nl.m16645M(8.0f)) - this.f33527c);
+                                Paint m7986h2 = g92Var.m7986h2("paintChatTimeBackground");
+                                if (this.f33631h == null && u82Var.f51760U0) {
+                                    int m8796M18 = (int) (((u82Var.f51748O0 + u82Var.f51752Q0) - AbstractC0361gm.m8796M(8.0f)) - this.f33626c);
                                     f17 = 8.0f;
-                                    int m16645M19 = (int) ((c1581tl.f49880M0 + c1581tl.f49884O0) - AbstractC1097nl.m16645M(19.0f));
+                                    int m8796M19 = (int) ((u82Var.f51750P0 + u82Var.f51754R0) - AbstractC0361gm.m8796M(19.0f));
                                     f19 = 19.0f;
                                     f21 = 14.5f;
                                     f20 = 1.5f;
                                     f18 = f16;
                                     rectF3 = rectF2;
-                                    rectF3.set(m16645M18 - AbstractC1097nl.m16645M(f9), m16645M19 - AbstractC1097nl.m16645M(1.5f), AbstractC1097nl.m16645M(f9) + this.f33527c + m16645M18, AbstractC1097nl.m16645M(14.5f) + m16645M19);
-                                    int alpha6 = mo2065b2.getAlpha();
-                                    mo2065b2.setAlpha((int) (alpha6 * g92Var.f21575n4));
-                                    gkb.f23274J2.setAlpha((int) (g92Var.f21575n4 * 255.0f));
-                                    canvas2.drawRoundRect(rectF3, AbstractC1097nl.m16645M(f9), AbstractC1097nl.m16645M(f9), mo2065b2);
-                                    mo2065b2.setAlpha(alpha6);
+                                    rectF3.set(m8796M18 - AbstractC0361gm.m8796M(f9), m8796M19 - AbstractC0361gm.m8796M(1.5f), AbstractC0361gm.m8796M(f9) + this.f33626c + m8796M18, AbstractC0361gm.m8796M(14.5f) + m8796M19);
+                                    int alpha6 = m7986h2.getAlpha();
+                                    m7986h2.setAlpha((int) (alpha6 * g92Var.f21336r4));
+                                    w7e.f81004D2.setAlpha((int) (g92Var.f21336r4 * 255.0f));
+                                    canvas2.drawRoundRect(rectF3, AbstractC0361gm.m8796M(f9), AbstractC0361gm.m8796M(f9), m7986h2);
+                                    m7986h2.setAlpha(alpha6);
                                     canvas2.save();
-                                    canvas2.translate(m16645M18, m16645M19);
-                                    this.f33532h.draw(canvas2);
+                                    canvas2.translate(m8796M18, m8796M19);
+                                    this.f33631h.draw(canvas2);
                                     canvas2.restore();
-                                    gkb.f23274J2.setAlpha(zk7.f90703d4);
+                                    w7e.f81004D2.setAlpha(xm7.f86684d4);
                                 } else {
                                     f17 = 8.0f;
                                     f18 = f16;
@@ -940,239 +940,239 @@ public final class j92 {
                                     rectF3 = rectF2;
                                     f21 = 14.5f;
                                 }
-                                if (g92Var.f21601p2 != null && ((!(z5 = g92Var.f21208N1) || c1581tl.f49890R0) && g92Var.f21746z2 == 0)) {
-                                    if (g92Var.f21278S1 && !g92Var.f21292T1 && g92Var.f21180L1 != 8) {
-                                        i17 = (int) (((c1581tl.f49878L0 + c1581tl.f49882N0) - AbstractC1097nl.m16645M(f17)) - g92Var.f21360Y1);
-                                        i10 = (int) ((c1581tl.f49880M0 + c1581tl.f49884O0) - AbstractC1097nl.m16645M(f19));
-                                        rectF3.set(i17 - AbstractC1097nl.m16645M(f9), i10 - AbstractC1097nl.m16645M(f20), AbstractC1097nl.m16645M(f9) + g92Var.f21360Y1 + i17, AbstractC1097nl.m16645M(f21) + i10);
-                                        canvas2.drawRoundRect(rectF3, AbstractC1097nl.m16645M(f9), AbstractC1097nl.m16645M(f9), g92Var.mo2065b2("paintChatTimeBackground"));
+                                if (g92Var.f21365t2 != null && ((!(z5 = g92Var.f20942R1) || u82Var.f51760U0) && g92Var.f20735D2 == 0)) {
+                                    if (g92Var.f21017W1 && !g92Var.f21031X1 && g92Var.f20912P1 != 8) {
+                                        i17 = (int) (((u82Var.f51748O0 + u82Var.f51752Q0) - AbstractC0361gm.m8796M(f17)) - g92Var.f21104c2);
+                                        i10 = (int) ((u82Var.f51750P0 + u82Var.f51754R0) - AbstractC0361gm.m8796M(f19));
+                                        rectF3.set(i17 - AbstractC0361gm.m8796M(f9), i10 - AbstractC0361gm.m8796M(f20), AbstractC0361gm.m8796M(f9) + g92Var.f21104c2 + i17, AbstractC0361gm.m8796M(f21) + i10);
+                                        canvas2.drawRoundRect(rectF3, AbstractC0361gm.m8796M(f9), AbstractC0361gm.m8796M(f9), g92Var.m7986h2("paintChatTimeBackground"));
                                     } else if (z5) {
                                         i17 = i12;
                                     } else {
-                                        int m16645M20 = (int) (c1581tl.f49878L0 + AbstractC1097nl.m16645M(8.5f));
-                                        i10 = (int) (c1581tl.f49880M0 + AbstractC1097nl.m16645M(f13));
-                                        rectF3.set(m16645M20 - AbstractC1097nl.m16645M(f9), i10 - AbstractC1097nl.m16645M(f20), AbstractC1097nl.m16645M(f9) + g92Var.f21360Y1 + m16645M20, AbstractC1097nl.m16645M(g92Var.f21180L1 == 8 ? f21 : 16.5f) + i10);
-                                        canvas2.drawRoundRect(rectF3, AbstractC1097nl.m16645M(f9), AbstractC1097nl.m16645M(f9), mo2065b2);
-                                        i17 = m16645M20;
+                                        int m8796M20 = (int) (u82Var.f51748O0 + AbstractC0361gm.m8796M(8.5f));
+                                        i10 = (int) (u82Var.f51750P0 + AbstractC0361gm.m8796M(f13));
+                                        rectF3.set(m8796M20 - AbstractC0361gm.m8796M(f9), i10 - AbstractC0361gm.m8796M(f20), AbstractC0361gm.m8796M(f9) + g92Var.f21104c2 + m8796M20, AbstractC0361gm.m8796M(g92Var.f20912P1 == 8 ? f21 : 16.5f) + i10);
+                                        canvas2.drawRoundRect(rectF3, AbstractC0361gm.m8796M(f9), AbstractC0361gm.m8796M(f9), m7986h2);
+                                        i17 = m8796M20;
                                     }
                                     canvas2.save();
                                     canvas2.translate(i17, i10);
-                                    if (g92Var.f21292T1) {
-                                        if (g92Var.f21208N1) {
-                                            gkb.f23320L2.setColor(g92Var.m8660Z1(gkb.f23070Ad));
-                                        } else if (g92Var.f21282S5.mo1851P3()) {
-                                            gkb.f23320L2.setColor(g92Var.m8660Z1(gkb.f23583Wc));
+                                    if (g92Var.f21031X1) {
+                                        if (g92Var.f20942R1) {
+                                            w7e.f81050F2.setColor(g92Var.m7977f2(w7e.f82023ud));
+                                        } else if (g92Var.f21021W5.mo1467b4()) {
+                                            w7e.f81050F2.setColor(g92Var.m7977f2(w7e.f81313Qc));
                                         } else {
-                                            gkb.f23320L2.setColor(g92Var.m8660Z1(gkb.f23560Vc));
+                                            w7e.f81050F2.setColor(g92Var.m7977f2(w7e.f81290Pc));
                                         }
                                     }
-                                    g92Var.f21601p2.draw(canvas2);
+                                    g92Var.f21365t2.draw(canvas2);
                                     canvas2.restore();
                                 }
-                                g92Var.m8557B1(canvas2, g92Var.f21621q8.m2513h());
+                                g92Var.m7858F1(canvas2, g92Var.f21417w8.m11588h());
                                 int i37 = i12;
-                                g92Var.f21220O.m6956b(canvas2, g92Var.f21525jb, i37, g92Var.f21469fc);
-                                g92Var.f21234P.m9856b(canvas2, g92Var.f21525jb, i37, g92Var.f21469fc);
-                                if (g92Var.f21659t2) {
-                                    if (g92Var.f21282S5.mo1851P3()) {
-                                        int m8660Z1 = g92Var.m8660Z1(gkb.f23398Ob);
-                                        if (g92Var.f21593o8 == null) {
-                                            if (g92Var.f21717x2 == 27) {
-                                                m8665a2 = g92Var.getContext().getResources().getDrawable(R.drawable.mini_call_join).mutate();
-                                                g92Var.f21593o8 = m8665a2;
+                                g92Var.f20955S.m12163b(canvas2, g92Var.f21374tb, i37, g92Var.f21313pc);
+                                g92Var.f20970T.m14938b(canvas2, g92Var.f21374tb, i37, g92Var.f21313pc);
+                                if (g92Var.f21427x2) {
+                                    if (g92Var.f21021W5.mo1467b4()) {
+                                        int m7977f2 = g92Var.m7977f2(w7e.f81128Ib);
+                                        if (g92Var.f21386u8 == null) {
+                                            if (g92Var.f20705B2 == 27) {
+                                                m7981g2 = g92Var.getContext().getResources().getDrawable(R.drawable.mini_call_join).mutate();
+                                                g92Var.f21386u8 = m7981g2;
                                             } else {
-                                                m8665a2 = g92Var.m8665a2("drawableMsgOutInstant");
-                                                g92Var.f21593o8 = m8665a2;
+                                                m7981g2 = g92Var.m7981g2("drawableMsgOutInstant");
+                                                g92Var.f21386u8 = m7981g2;
                                             }
-                                            g92Var.f21579n8 = m8660Z1;
-                                            m8665a2.setColorFilter(new PorterDuffColorFilter(m8660Z1, PorterDuff.Mode.SRC_IN));
+                                            g92Var.f21371t8 = m7977f2;
+                                            m7981g2.setColorFilter(new PorterDuffColorFilter(m7977f2, PorterDuff.Mode.SRC_IN));
                                         }
-                                        if (g92Var.f21579n8 != m8660Z1) {
-                                            Drawable drawable2 = g92Var.f21593o8;
-                                            g92Var.f21579n8 = m8660Z1;
-                                            drawable2.setColorFilter(new PorterDuffColorFilter(m8660Z1, PorterDuff.Mode.SRC_IN));
+                                        if (g92Var.f21371t8 != m7977f2) {
+                                            Drawable drawable2 = g92Var.f21386u8;
+                                            g92Var.f21371t8 = m7977f2;
+                                            drawable2.setColorFilter(new PorterDuffColorFilter(m7977f2, PorterDuff.Mode.SRC_IN));
                                         }
-                                        drawable = g92Var.f21593o8;
-                                        gkb.f23343M2.setColor(m8660Z1);
-                                        gkb.f23618Y1.setColor(gkb.m9639r1(0.1f, m8660Z1));
-                                        a76 a76Var2 = this.f33543s;
-                                        if (a76Var2 != null) {
-                                            a76Var2.m428g(gkb.m9639r1(0.1f, m8660Z1), gkb.m9639r1(0.3f, m8660Z1), gkb.m9639r1(0.3f, m8660Z1), gkb.m9639r1(1.2f, m8660Z1));
+                                        drawable = g92Var.f21386u8;
+                                        w7e.f81073G2.setColor(m7977f2);
+                                        w7e.f81440W1.setColor(w7e.m30884q1(0.1f, m7977f2));
+                                        f96 f96Var2 = this.f33642s;
+                                        if (f96Var2 != null) {
+                                            f96Var2.m6833h(w7e.m30884q1(0.1f, m7977f2), w7e.m30884q1(0.3f, m7977f2), w7e.m30884q1(0.3f, m7977f2), w7e.m30884q1(1.2f, m7977f2));
                                         }
                                     } else {
-                                        int m8660Z12 = g92Var.m8660Z1(gkb.f23094Bd);
-                                        if (g92Var.f21621q8 != null && !g92Var.f21282S5.m28946G4()) {
-                                            m8660Z12 = g92Var.f21621q8.m2513h();
+                                        int m7977f22 = g92Var.m7977f2(w7e.f82047vd);
+                                        if (g92Var.f21417w8 != null && !g92Var.f21021W5.m9858T4()) {
+                                            m7977f22 = g92Var.f21417w8.m11588h();
                                         }
-                                        if (g92Var.f21593o8 == null) {
-                                            byte b8 = g92Var.f21717x2;
+                                        if (g92Var.f21386u8 == null) {
+                                            byte b8 = g92Var.f20705B2;
                                             if (b8 == 16) {
                                                 mutate = g92Var.getContext().getResources().getDrawable(R.drawable.mini_external_link).mutate();
-                                                g92Var.f21593o8 = mutate;
+                                                g92Var.f21386u8 = mutate;
                                             } else if (b8 == 27) {
                                                 mutate = g92Var.getContext().getResources().getDrawable(R.drawable.mini_call_join).mutate();
-                                                g92Var.f21593o8 = mutate;
+                                                g92Var.f21386u8 = mutate;
                                             } else {
                                                 mutate = g92Var.getContext().getResources().getDrawable(R.drawable.msg_instant).mutate();
-                                                g92Var.f21593o8 = mutate;
+                                                g92Var.f21386u8 = mutate;
                                             }
-                                            g92Var.f21579n8 = m8660Z12;
-                                            mutate.setColorFilter(new PorterDuffColorFilter(m8660Z12, PorterDuff.Mode.SRC_IN));
+                                            g92Var.f21371t8 = m7977f22;
+                                            mutate.setColorFilter(new PorterDuffColorFilter(m7977f22, PorterDuff.Mode.SRC_IN));
                                         }
-                                        if (g92Var.f21579n8 != m8660Z12) {
-                                            Drawable drawable3 = g92Var.f21593o8;
-                                            g92Var.f21579n8 = m8660Z12;
-                                            drawable3.setColorFilter(new PorterDuffColorFilter(m8660Z12, PorterDuff.Mode.SRC_IN));
+                                        if (g92Var.f21371t8 != m7977f22) {
+                                            Drawable drawable3 = g92Var.f21386u8;
+                                            g92Var.f21371t8 = m7977f22;
+                                            drawable3.setColorFilter(new PorterDuffColorFilter(m7977f22, PorterDuff.Mode.SRC_IN));
                                         }
-                                        drawable = g92Var.f21593o8;
-                                        gkb.f23343M2.setColor(m8660Z12);
-                                        gkb.f23618Y1.setColor(gkb.m9639r1(0.1f, m8660Z12));
-                                        a76 a76Var3 = this.f33543s;
-                                        if (a76Var3 != null) {
-                                            a76Var3.m428g(gkb.m9639r1(0.1f, m8660Z12), gkb.m9639r1(0.3f, m8660Z12), gkb.m9639r1(0.3f, m8660Z12), gkb.m9639r1(1.2f, m8660Z12));
+                                        drawable = g92Var.f21386u8;
+                                        w7e.f81073G2.setColor(m7977f22);
+                                        w7e.f81440W1.setColor(w7e.m30884q1(0.1f, m7977f22));
+                                        f96 f96Var3 = this.f33642s;
+                                        if (f96Var3 != null) {
+                                            f96Var3.m6833h(w7e.m30884q1(0.1f, m7977f22), w7e.m30884q1(0.3f, m7977f22), w7e.m30884q1(0.3f, m7977f22), w7e.m30884q1(1.2f, m7977f22));
                                         }
                                     }
                                     Drawable drawable4 = drawable;
                                     if (z3) {
-                                        int m16645M21 = AbstractC1097nl.m16645M(14.0f) + i13 + i25;
-                                        int alpha7 = gkb.f23343M2.getAlpha();
-                                        gkb.f23343M2.setAlpha((int) (alpha7 * 0.18f));
-                                        canvas.drawRect(AbstractC1097nl.m16645M(f10) + i37, AbstractC1097nl.m16645M(f18) + r3, (i37 + i15) - AbstractC1097nl.m16645M(7.0f), Math.max(1, AbstractC1097nl.m16645M(0.66f)) + AbstractC1097nl.m16645M(f18) + r3, gkb.f23343M2);
+                                        int m8796M21 = AbstractC0361gm.m8796M(14.0f) + i13 + i25;
+                                        int alpha7 = w7e.f81073G2.getAlpha();
+                                        w7e.f81073G2.setAlpha((int) (alpha7 * 0.18f));
+                                        canvas.drawRect(AbstractC0361gm.m8796M(f10) + i37, AbstractC0361gm.m8796M(f18) + r3, (i37 + i15) - AbstractC0361gm.m8796M(7.0f), Math.max(1, AbstractC0361gm.m8796M(0.66f)) + AbstractC0361gm.m8796M(f18) + r3, w7e.f81073G2);
                                         canvas2 = canvas;
-                                        gkb.f23343M2.setAlpha(alpha7);
-                                        byte b9 = g92Var.f21717x2;
-                                        float m16645M22 = AbstractC1097nl.m16645M(b9 == 27 ? 20.0f : b9 == 0 ? 15.0f : f12) + g92Var.f21630r2;
-                                        float m8884y7 = gc1.m8884y(i15, m16645M22, f18, f5);
-                                        byte b10 = g92Var.f21717x2;
+                                        w7e.f81073G2.setAlpha(alpha7);
+                                        byte b9 = g92Var.f20705B2;
+                                        float m8796M22 = AbstractC0361gm.m8796M(b9 == 27 ? 20.0f : b9 == 0 ? 15.0f : f12) + g92Var.f21395v2;
+                                        float m27715x7 = tc1.m27715x(i15, m8796M22, f18, f5);
+                                        byte b10 = g92Var.f20705B2;
                                         if (b10 == 0) {
-                                            float m16645M23 = AbstractC1097nl.m16645M(1.0f) + m16645M21;
-                                            int m16645M24 = AbstractC1097nl.m16645M(9.0f);
-                                            int m16645M25 = AbstractC1097nl.m16645M(13.0f);
+                                            float m8796M23 = AbstractC0361gm.m8796M(1.0f) + m8796M21;
+                                            int m8796M24 = AbstractC0361gm.m8796M(9.0f);
+                                            int m8796M25 = AbstractC0361gm.m8796M(13.0f);
                                             if (drawable4 != null) {
-                                                int i38 = (int) m8884y7;
-                                                int i39 = (int) m16645M23;
-                                                drawable4.setBounds(i38, i39, m16645M24 + i38, m16645M25 + i39);
+                                                int i38 = (int) m27715x7;
+                                                int i39 = (int) m8796M23;
+                                                drawable4.setBounds(i38, i39, m8796M24 + i38, m8796M25 + i39);
                                             }
                                             drawable4.setAlpha((int) (f15 * 255.0f));
                                             drawable4.draw(canvas2);
-                                            m16645M4 = AbstractC1097nl.m16645M(15.0f);
+                                            m8796M4 = AbstractC0361gm.m8796M(15.0f);
                                         } else if (b10 == 27) {
-                                            int i40 = (int) m8884y7;
-                                            int i41 = m16645M21;
+                                            int i40 = (int) m27715x7;
+                                            int i41 = m8796M21;
                                             drawable4.setBounds(i40, i41, drawable4.getIntrinsicWidth() + i40, drawable4.getIntrinsicHeight() + i41);
                                             drawable4.setAlpha((int) (f15 * 255.0f));
                                             drawable4.draw(canvas2);
-                                            m16645M4 = AbstractC1097nl.m16645M(20.0f);
+                                            m8796M4 = AbstractC0361gm.m8796M(20.0f);
                                         } else {
                                             if (b10 == 16) {
-                                                m8884y7 -= AbstractC1097nl.m16645M(11.0f);
-                                                float m16645M26 = m16645M22 + m8884y7 + AbstractC1097nl.m16645M(f9);
-                                                float m16645M27 = m16645M21 - AbstractC1097nl.m16645M(2.0f);
-                                                int m16645M28 = AbstractC1097nl.m16645M(18.0f);
-                                                int m16645M29 = AbstractC1097nl.m16645M(18.0f);
+                                                m27715x7 -= AbstractC0361gm.m8796M(11.0f);
+                                                float m8796M26 = m8796M22 + m27715x7 + AbstractC0361gm.m8796M(f9);
+                                                float m8796M27 = m8796M21 - AbstractC0361gm.m8796M(2.0f);
+                                                int m8796M28 = AbstractC0361gm.m8796M(18.0f);
+                                                int m8796M29 = AbstractC0361gm.m8796M(18.0f);
                                                 if (drawable4 != null) {
-                                                    int i42 = (int) m16645M26;
-                                                    int i43 = (int) m16645M27;
-                                                    drawable4.setBounds(i42, i43, m16645M28 + i42, m16645M29 + i43);
+                                                    int i42 = (int) m8796M26;
+                                                    int i43 = (int) m8796M27;
+                                                    drawable4.setBounds(i42, i43, m8796M28 + i42, m8796M29 + i43);
                                                 }
                                                 drawable4.setAlpha((int) (f15 * 255.0f));
                                                 drawable4.draw(canvas2);
                                             }
-                                            if (g92Var.f21615q2 != null) {
+                                            if (g92Var.f21380u2 != null) {
                                                 canvas2.save();
-                                                canvas2.translate(m8884y7 - g92Var.f21645s2, m16645M21);
-                                                g92Var.f21615q2.draw(canvas2);
+                                                canvas2.translate(m27715x7 - g92Var.f21411w2, m8796M21);
+                                                g92Var.f21380u2.draw(canvas2);
                                                 canvas2.restore();
                                             }
                                         }
-                                        m8884y7 += m16645M4;
-                                        if (g92Var.f21615q2 != null) {
+                                        m27715x7 += m8796M4;
+                                        if (g92Var.f21380u2 != null) {
                                         }
                                     } else {
                                         float f47 = f5;
                                         int i44 = i13 + i25;
-                                        if (g92Var.f21282S5.m28946G4()) {
+                                        if (g92Var.f21021W5.m9858T4()) {
                                             f10 = -5.0f;
                                         }
-                                        int m16645M30 = AbstractC1097nl.m16645M(f10) + i44;
-                                        a76 a76Var4 = this.f33543s;
-                                        if (a76Var4 != null && !z2 && !a76Var4.m424c() && !this.f33543s.m425d()) {
-                                            this.f33543s.m422a();
+                                        int m8796M30 = AbstractC0361gm.m8796M(f10) + i44;
+                                        f96 f96Var4 = this.f33642s;
+                                        if (f96Var4 != null && !z2 && !f96Var4.m6828c() && !this.f33642s.m6829d()) {
+                                            this.f33642s.m6826a();
                                         }
-                                        a76 a76Var5 = this.f33543s;
-                                        if (a76Var5 == null) {
+                                        f96 f96Var5 = this.f33642s;
+                                        if (f96Var5 == null) {
                                             if (z2) {
-                                                a76 a76Var6 = new a76();
-                                                this.f33543s = a76Var6;
-                                                a76Var6.f568x.setStrokeWidth(AbstractC1097nl.m16645M(1.25f));
-                                                this.f33543s.f536D = true;
+                                                f96 f96Var6 = new f96();
+                                                this.f33642s = f96Var6;
+                                                f96Var6.f17835x.setStrokeWidth(AbstractC0361gm.m8796M(1.25f));
+                                                this.f33642s.f17803D = true;
                                             }
-                                        } else if (z2 && (a76Var5.m424c() || this.f33543s.m425d())) {
-                                            a76 a76Var7 = this.f33543s;
+                                        } else if (z2 && (f96Var5.m6828c() || this.f33642s.m6829d())) {
+                                            f96 f96Var7 = this.f33642s;
                                             f22 = 9.0f;
-                                            a76Var7.f546b = -1L;
-                                            a76Var7.f547c = -1L;
+                                            f96Var7.f17813b = -1L;
+                                            f96Var7.m6830e();
                                             RectF rectF8 = rectF;
-                                            rectF8.set(f47, m16645M30, g92Var.f21048C2 + i37, AbstractC1097nl.m16645M(36.0f) + m16645M30);
-                                            float m25399a3 = g92Var.f21107G2.m25399a(0.02f);
-                                            z4 = m25399a3 == 1.0f;
+                                            rectF8.set(f47, m8796M30, g92Var.f20778G2 + i37, AbstractC0361gm.m8796M(36.0f) + m8796M30);
+                                            float m11357a3 = g92Var.f20838K2.m11357a(0.02f);
+                                            z4 = m11357a3 == 1.0f;
                                             if (z4) {
                                                 canvas2.save();
-                                                canvas2.scale(m25399a3, m25399a3, rectF8.centerX(), rectF8.centerY());
+                                                canvas2.scale(m11357a3, m11357a3, rectF8.centerX(), rectF8.centerY());
                                             }
-                                            g92Var.f21167K2[0] = 0;
-                                            g92Var.m8768z0(0);
-                                            g92Var.f21137I2[0].setBounds(i37, m16645M30, g92Var.f21048C2 + i37, AbstractC1097nl.m16645M(36.0f) + m16645M30);
-                                            g92Var.f21137I2[0].draw(canvas2);
-                                            a76Var = this.f33543s;
-                                            if (a76Var != null || a76Var.m424c()) {
+                                            g92Var.f20898O2[0] = 0;
+                                            g92Var.m7842C0(0);
+                                            g92Var.f20868M2[0].setBounds(i37, m8796M30, g92Var.f20778G2 + i37, AbstractC0361gm.m8796M(36.0f) + m8796M30);
+                                            g92Var.f20868M2[0].draw(canvas2);
+                                            f96Var = this.f33642s;
+                                            if (f96Var != null || f96Var.m6828c()) {
                                                 f23 = f13;
                                             } else {
-                                                this.f33543s.m426e(rectF8);
+                                                this.f33642s.m6831f(rectF8);
                                                 f23 = f13;
-                                                this.f33543s.m431j(f23);
-                                                this.f33543s.draw(canvas2);
+                                                this.f33642s.m6836k(f23);
+                                                this.f33642s.draw(canvas2);
                                                 g92Var.invalidate();
                                             }
-                                            canvas2.drawRoundRect(rectF8, AbstractC1097nl.m16645M(f23), AbstractC1097nl.m16645M(f23), gkb.f23618Y1);
-                                            b4 = g92Var.f21717x2;
+                                            canvas2.drawRoundRect(rectF8, AbstractC0361gm.m8796M(f23), AbstractC0361gm.m8796M(f23), w7e.f81440W1);
+                                            b4 = g92Var.f20705B2;
                                             if (b4 != 0) {
-                                                int m16645M31 = ((g92Var.f21034B2 + g92Var.f21020A2) + i37) - AbstractC1097nl.m16645M(15.0f);
-                                                int m16645M32 = AbstractC1097nl.m16645M(11.5f) + m16645M30;
-                                                int m16645M33 = AbstractC1097nl.m16645M(f22);
-                                                int m16645M34 = AbstractC1097nl.m16645M(13.0f);
+                                                int m8796M31 = ((g92Var.f20764F2 + g92Var.f20750E2) + i37) - AbstractC0361gm.m8796M(15.0f);
+                                                int m8796M32 = AbstractC0361gm.m8796M(11.5f) + m8796M30;
+                                                int m8796M33 = AbstractC0361gm.m8796M(f22);
+                                                int m8796M34 = AbstractC0361gm.m8796M(13.0f);
                                                 if (drawable4 != null) {
-                                                    drawable4.setBounds(m16645M31, m16645M32, m16645M33 + m16645M31, m16645M34 + m16645M32);
+                                                    drawable4.setBounds(m8796M31, m8796M32, m8796M33 + m8796M31, m8796M34 + m8796M32);
                                                 }
                                                 drawable4.setAlpha((int) (f15 * 255.0f));
                                                 drawable4.draw(canvas2);
                                             } else if (b4 == 16) {
-                                                if (this.f33545u == null) {
+                                                if (this.f33644u == null) {
                                                     Paint paint4 = new Paint(1);
-                                                    this.f33545u = paint4;
+                                                    this.f33644u = paint4;
                                                     paint4.setStyle(Paint.Style.STROKE);
-                                                    this.f33545u.setStrokeCap(Paint.Cap.ROUND);
-                                                    this.f33545u.setStrokeJoin(Paint.Join.ROUND);
+                                                    this.f33644u.setStrokeCap(Paint.Cap.ROUND);
+                                                    this.f33644u.setStrokeJoin(Paint.Join.ROUND);
                                                 }
-                                                this.f33545u.setColor(gkb.f23343M2.getColor());
-                                                this.f33545u.setStrokeWidth(AbstractC1097nl.m16655O(1.333f));
-                                                Path path2 = this.f33544t;
+                                                this.f33644u.setColor(w7e.f81073G2.getColor());
+                                                this.f33644u.setStrokeWidth(AbstractC0361gm.m8806O(1.333f));
+                                                Path path2 = this.f33643t;
                                                 if (path2 == null) {
-                                                    this.f33544t = new Path();
+                                                    this.f33643t = new Path();
                                                 } else {
                                                     path2.rewind();
                                                 }
-                                                this.f33544t.moveTo(rectF8.right - AbstractC1097nl.m16645M(11.0f), rectF8.top + AbstractC1097nl.m16645M(f23));
-                                                this.f33544t.lineTo(rectF8.right - AbstractC1097nl.m16645M(f23), rectF8.top + AbstractC1097nl.m16645M(f23));
-                                                this.f33544t.lineTo(rectF8.right - AbstractC1097nl.m16645M(f23), rectF8.top + AbstractC1097nl.m16645M(11.0f));
-                                                this.f33544t.moveTo(rectF8.right - AbstractC1097nl.m16655O(11.66f), rectF8.top + AbstractC1097nl.m16645M(11.66f));
-                                                this.f33544t.lineTo(rectF8.right - AbstractC1097nl.m16645M(f23), rectF8.top + AbstractC1097nl.m16645M(f23));
-                                                canvas2.drawPath(this.f33544t, this.f33545u);
+                                                this.f33643t.moveTo(rectF8.right - AbstractC0361gm.m8796M(11.0f), rectF8.top + AbstractC0361gm.m8796M(f23));
+                                                this.f33643t.lineTo(rectF8.right - AbstractC0361gm.m8796M(f23), rectF8.top + AbstractC0361gm.m8796M(f23));
+                                                this.f33643t.lineTo(rectF8.right - AbstractC0361gm.m8796M(f23), rectF8.top + AbstractC0361gm.m8796M(11.0f));
+                                                this.f33643t.moveTo(rectF8.right - AbstractC0361gm.m8806O(11.66f), rectF8.top + AbstractC0361gm.m8796M(11.66f));
+                                                this.f33643t.lineTo(rectF8.right - AbstractC0361gm.m8796M(f23), rectF8.top + AbstractC0361gm.m8796M(f23));
+                                                canvas2.drawPath(this.f33643t, this.f33644u);
                                             }
-                                            if (g92Var.f21615q2 != null) {
+                                            if (g92Var.f21380u2 != null) {
                                                 canvas2.save();
-                                                canvas2.translate(g92Var.f21020A2 + i37, AbstractC1097nl.m16645M(10.5f) + m16645M30);
-                                                g92Var.f21615q2.draw(canvas2);
+                                                canvas2.translate(g92Var.f20750E2 + i37, AbstractC0361gm.m8796M(10.5f) + m8796M30);
+                                                g92Var.f21380u2.draw(canvas2);
                                                 canvas2.restore();
                                             }
                                             if (z4) {
@@ -1181,25 +1181,25 @@ public final class j92 {
                                         }
                                         f22 = 9.0f;
                                         RectF rectF82 = rectF;
-                                        rectF82.set(f47, m16645M30, g92Var.f21048C2 + i37, AbstractC1097nl.m16645M(36.0f) + m16645M30);
-                                        float m25399a32 = g92Var.f21107G2.m25399a(0.02f);
-                                        if (m25399a32 == 1.0f) {
+                                        rectF82.set(f47, m8796M30, g92Var.f20778G2 + i37, AbstractC0361gm.m8796M(36.0f) + m8796M30);
+                                        float m11357a32 = g92Var.f20838K2.m11357a(0.02f);
+                                        if (m11357a32 == 1.0f) {
                                         }
                                         if (z4) {
                                         }
-                                        g92Var.f21167K2[0] = 0;
-                                        g92Var.m8768z0(0);
-                                        g92Var.f21137I2[0].setBounds(i37, m16645M30, g92Var.f21048C2 + i37, AbstractC1097nl.m16645M(36.0f) + m16645M30);
-                                        g92Var.f21137I2[0].draw(canvas2);
-                                        a76Var = this.f33543s;
-                                        if (a76Var != null) {
+                                        g92Var.f20898O2[0] = 0;
+                                        g92Var.m7842C0(0);
+                                        g92Var.f20868M2[0].setBounds(i37, m8796M30, g92Var.f20778G2 + i37, AbstractC0361gm.m8796M(36.0f) + m8796M30);
+                                        g92Var.f20868M2[0].draw(canvas2);
+                                        f96Var = this.f33642s;
+                                        if (f96Var != null) {
                                         }
                                         f23 = f13;
-                                        canvas2.drawRoundRect(rectF82, AbstractC1097nl.m16645M(f23), AbstractC1097nl.m16645M(f23), gkb.f23618Y1);
-                                        b4 = g92Var.f21717x2;
+                                        canvas2.drawRoundRect(rectF82, AbstractC0361gm.m8796M(f23), AbstractC0361gm.m8796M(f23), w7e.f81440W1);
+                                        b4 = g92Var.f20705B2;
                                         if (b4 != 0) {
                                         }
-                                        if (g92Var.f21615q2 != null) {
+                                        if (g92Var.f21380u2 != null) {
                                         }
                                         if (z4) {
                                         }
@@ -1207,8 +1207,8 @@ public final class j92 {
                                 }
                                 canvas2.restoreToCount(i16);
                             }
-                            if (n92Var2 != null && n92Var2.f44916t1) {
-                                i10 = (int) xf4.m30595z(f8, n92Var2.f44767L1, (i10 != i29 ? AbstractC1097nl.m16645M(2.0f) : i8) + n92Var2.f44904q1 + AbstractC1097nl.m16645M(6.0f), i10);
+                            if (n92Var2 != null && n92Var2.f46380v1) {
+                                i10 = (int) hb4.m10316A(f8, n92Var2.f46229N1, (i10 != i29 ? AbstractC0361gm.m8796M(2.0f) : i8) + n92Var2.f46368s1 + AbstractC0361gm.m8796M(6.0f), i10);
                             }
                         }
                         i12 = i7;
@@ -1220,30 +1220,30 @@ public final class j92 {
                         i13 = i29;
                         imageReceiver = imageReceiver4;
                         i14 = i5;
-                        if (g92Var.f21282S5.mo1851P3()) {
+                        if (g92Var.f21021W5.mo1467b4()) {
                         }
-                        if (g92Var.f21573n2 != null) {
+                        if (g92Var.f21334r2 != null) {
                         }
-                        if (this.f33533i != null) {
+                        if (this.f33632i != null) {
                         }
-                        if (g92Var.f21587o2 != null) {
+                        if (g92Var.f21350s2 != null) {
                         }
                         int i352 = i11;
-                        if (g92Var.f21208N1) {
+                        if (g92Var.f20942R1) {
                         }
                         f15 = f;
                         f16 = f14;
-                        b3 = g92Var.f21180L1;
+                        b3 = g92Var.f20912P1;
                         if (b3 != 4) {
                         }
-                        g92Var.f21224O3 = (int) (c1581tl.f49878L0 + AbstractC1097nl.m16645M(8.0f));
-                        int m16645M172 = (int) (c1581tl.f49880M0 + AbstractC1097nl.m16645M(8.0f));
-                        g92Var.f21238P3 = m16645M172;
-                        RadialProgress2 radialProgress222 = g92Var.f21249Q0;
-                        int i362 = g92Var.f21224O3;
-                        radialProgress222.m19208p(i362, m16645M172, AbstractC1097nl.m16645M(24.0f) + i362, AbstractC1097nl.m16645M(24.0f) + g92Var.f21238P3);
-                        Paint mo2065b22 = g92Var.mo2065b2("paintChatTimeBackground");
-                        if (this.f33532h == null) {
+                        g92Var.f20959S3 = (int) (u82Var.f51748O0 + AbstractC0361gm.m8796M(8.0f));
+                        int m8796M172 = (int) (u82Var.f51750P0 + AbstractC0361gm.m8796M(8.0f));
+                        g92Var.f20974T3 = m8796M172;
+                        RadialProgress2 radialProgress222 = g92Var.f20986U0;
+                        int i362 = g92Var.f20959S3;
+                        radialProgress222.m20172o(i362, m8796M172, AbstractC0361gm.m8796M(24.0f) + i362, AbstractC0361gm.m8796M(24.0f) + g92Var.f20974T3);
+                        Paint m7986h22 = g92Var.m7986h2("paintChatTimeBackground");
+                        if (this.f33631h == null) {
                         }
                         f17 = 8.0f;
                         f18 = f16;
@@ -1251,61 +1251,61 @@ public final class j92 {
                         f20 = 1.5f;
                         rectF3 = rectF2;
                         f21 = 14.5f;
-                        if (g92Var.f21601p2 != null) {
-                            if (g92Var.f21278S1) {
+                        if (g92Var.f21365t2 != null) {
+                            if (g92Var.f21017W1) {
                             }
                             if (z5) {
                             }
                             canvas2.save();
                             canvas2.translate(i17, i10);
-                            if (g92Var.f21292T1) {
+                            if (g92Var.f21031X1) {
                             }
-                            g92Var.f21601p2.draw(canvas2);
+                            g92Var.f21365t2.draw(canvas2);
                             canvas2.restore();
                         }
-                        g92Var.m8557B1(canvas2, g92Var.f21621q8.m2513h());
+                        g92Var.m7858F1(canvas2, g92Var.f21417w8.m11588h());
                         int i372 = i12;
-                        g92Var.f21220O.m6956b(canvas2, g92Var.f21525jb, i372, g92Var.f21469fc);
-                        g92Var.f21234P.m9856b(canvas2, g92Var.f21525jb, i372, g92Var.f21469fc);
-                        if (g92Var.f21659t2) {
+                        g92Var.f20955S.m12163b(canvas2, g92Var.f21374tb, i372, g92Var.f21313pc);
+                        g92Var.f20970T.m14938b(canvas2, g92Var.f21374tb, i372, g92Var.f21313pc);
+                        if (g92Var.f21427x2) {
                         }
                         canvas2.restoreToCount(i16);
                     }
-                    m16702X1 = g92Var.f21599p0 - AbstractC1097nl.m16645M(2.0f);
-                    i2 = g92Var.f21585o0;
-                    m16645M3 = AbstractC1097nl.m16645M(1.0f);
+                    m8863Z1 = g92Var.f21363t0 - AbstractC0361gm.m8796M(2.0f);
+                    i2 = g92Var.f21348s0;
+                    m8796M3 = AbstractC0361gm.m8796M(1.0f);
                 }
-                m16645M2 = m16645M3 + i2;
+                m8796M2 = m8796M3 + i2;
             }
             f2 = 1.0f;
-            f3 = m16645M2;
+            f3 = m8796M2;
             i3 = (int) (backgroundDrawableRight - f3);
-            int i242 = g92Var.f21320V1;
+            int i242 = g92Var.f21059Z1;
             if (n92Var2 == null) {
             }
-            i4 = m16645M2;
+            i4 = m8796M2;
             int i252 = i242;
-            b89Var = g92Var.f21621q8;
-            if (b89Var == null) {
+            i99Var = g92Var.f21417w8;
+            if (i99Var == null) {
             }
-            gkb.f23619Y2.setColor(b89Var.m2506a(g92Var.f21282S5, g92Var.f21740ya, g92Var.f21754za, g92Var.f21469fc, 3));
-            b89 b89Var32 = g92Var.f21621q8;
-            byte b72 = g92Var.f21717x2;
-            b89Var32.f4954r = (b72 != 23 || b72 == 24 || b72 == 28) ? 0.5f : f2;
-            if (g92Var.f21282S5.m29110r4()) {
+            w7e.f81349S2.setColor(i99Var.m11581a(g92Var.f21021W5, g92Var.f20816Ia, g92Var.f20831Ja, g92Var.f21313pc, 3));
+            i99 i99Var32 = g92Var.f21417w8;
+            byte b72 = g92Var.f20705B2;
+            i99Var32.f29687r = (b72 != 23 || b72 == 24 || b72 == 28) ? 0.5f : f2;
+            if (g92Var.f21021W5.m9788D4()) {
             }
             if (!z7) {
             }
             if (z7) {
             }
-            a92 a92Var6 = g92Var.f21497hb;
-            if (a92Var6 == null) {
+            z82 z82Var6 = g92Var.f21343rb;
+            if (z82Var6 == null) {
             }
-            if (g92Var.f21292T1) {
+            if (g92Var.f21031X1) {
             }
             f4 = f;
             i5 = i3;
-            i6 = m16702X1;
+            i6 = m8863Z1;
             f5 = f3;
             z2 = z;
             rectF = rectF4;
@@ -1314,20 +1314,20 @@ public final class j92 {
             i8 = 0;
             f6 = 10.0f;
             z3 = false;
-            if (g92Var.f21208N1) {
+            if (g92Var.f20942R1) {
             }
             i9 = i6;
             f7 = 1.0f;
             i10 = i9;
-            if (g92Var.f21459f2 == null) {
+            if (g92Var.f21212j2 == null) {
             }
-            if (!g92Var.f21278S1) {
+            if (!g92Var.f21017W1) {
             }
-            i9 = ug9.m26562v(4.0f, g92Var.f21282S5.m29019X5(n92Var2), i9);
-            i10 = ug9.m26562v(4.0f, g92Var.f21282S5.m29019X5(n92Var2), i10);
+            i9 = kx8.m14965w(4.0f, g92Var.f21021W5.m9935l6(n92Var2), i9);
+            i10 = kx8.m14965w(4.0f, g92Var.f21021W5.m9935l6(n92Var2), i10);
             int i292 = i9;
-            if (g92Var.f21208N1) {
-                if (g92Var.f21701w1) {
+            if (g92Var.f20942R1) {
+                if (g92Var.f20689A1) {
                 }
             }
             i12 = i7;
@@ -1339,30 +1339,30 @@ public final class j92 {
             i13 = i292;
             imageReceiver = imageReceiver4;
             i14 = i5;
-            if (g92Var.f21282S5.mo1851P3()) {
+            if (g92Var.f21021W5.mo1467b4()) {
             }
-            if (g92Var.f21573n2 != null) {
+            if (g92Var.f21334r2 != null) {
             }
-            if (this.f33533i != null) {
+            if (this.f33632i != null) {
             }
-            if (g92Var.f21587o2 != null) {
+            if (g92Var.f21350s2 != null) {
             }
             int i3522 = i11;
-            if (g92Var.f21208N1) {
+            if (g92Var.f20942R1) {
             }
             f15 = f;
             f16 = f14;
-            b3 = g92Var.f21180L1;
+            b3 = g92Var.f20912P1;
             if (b3 != 4) {
             }
-            g92Var.f21224O3 = (int) (c1581tl.f49878L0 + AbstractC1097nl.m16645M(8.0f));
-            int m16645M1722 = (int) (c1581tl.f49880M0 + AbstractC1097nl.m16645M(8.0f));
-            g92Var.f21238P3 = m16645M1722;
-            RadialProgress2 radialProgress2222 = g92Var.f21249Q0;
-            int i3622 = g92Var.f21224O3;
-            radialProgress2222.m19208p(i3622, m16645M1722, AbstractC1097nl.m16645M(24.0f) + i3622, AbstractC1097nl.m16645M(24.0f) + g92Var.f21238P3);
-            Paint mo2065b222 = g92Var.mo2065b2("paintChatTimeBackground");
-            if (this.f33532h == null) {
+            g92Var.f20959S3 = (int) (u82Var.f51748O0 + AbstractC0361gm.m8796M(8.0f));
+            int m8796M1722 = (int) (u82Var.f51750P0 + AbstractC0361gm.m8796M(8.0f));
+            g92Var.f20974T3 = m8796M1722;
+            RadialProgress2 radialProgress2222 = g92Var.f20986U0;
+            int i3622 = g92Var.f20959S3;
+            radialProgress2222.m20172o(i3622, m8796M1722, AbstractC0361gm.m8796M(24.0f) + i3622, AbstractC0361gm.m8796M(24.0f) + g92Var.f20974T3);
+            Paint m7986h222 = g92Var.m7986h2("paintChatTimeBackground");
+            if (this.f33631h == null) {
             }
             f17 = 8.0f;
             f18 = f16;
@@ -1370,13 +1370,13 @@ public final class j92 {
             f20 = 1.5f;
             rectF3 = rectF2;
             f21 = 14.5f;
-            if (g92Var.f21601p2 != null) {
+            if (g92Var.f21365t2 != null) {
             }
-            g92Var.m8557B1(canvas2, g92Var.f21621q8.m2513h());
+            g92Var.m7858F1(canvas2, g92Var.f21417w8.m11588h());
             int i3722 = i12;
-            g92Var.f21220O.m6956b(canvas2, g92Var.f21525jb, i3722, g92Var.f21469fc);
-            g92Var.f21234P.m9856b(canvas2, g92Var.f21525jb, i3722, g92Var.f21469fc);
-            if (g92Var.f21659t2) {
+            g92Var.f20955S.m12163b(canvas2, g92Var.f21374tb, i3722, g92Var.f21313pc);
+            g92Var.f20970T.m14938b(canvas2, g92Var.f21374tb, i3722, g92Var.f21313pc);
+            if (g92Var.f21427x2) {
             }
             canvas2.restoreToCount(i16);
         }

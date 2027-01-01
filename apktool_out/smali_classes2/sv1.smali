@@ -1,143 +1,125 @@
-.class public interface abstract Lsv1;
+.class public final synthetic Lsv1;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic a:B
+
+.field public final synthetic b:Lorg/telegram/ui/Components/l;
+
+.field public final synthetic c:Lhf5;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lorg/telegram/ui/Components/l;Lhf5;B)V
+    .locals 0
+
+    .line 1
+    iput-byte p3, p0, Lsv1;->a:B
+
+    .line 2
+    .line 3
+    iput-object p1, p0, Lsv1;->b:Lorg/telegram/ui/Components/l;
+
+    .line 4
+    .line 5
+    iput-object p2, p0, Lsv1;->c:Lhf5;
+
+    .line 6
+    .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method
 
 
 # virtual methods
-.method public abstract C(Z)V
-.end method
+.method public final run()V
+    .locals 3
 
-.method public abstract C0()V
-.end method
+    .line 1
+    iget-byte v0, p0, Lsv1;->a:B
 
-.method public abstract D()V
-.end method
+    .line 2
+    .line 3
+    const/4 v1, 0x0
 
-.method public abstract D0()V
-.end method
+    .line 4
+    iget-object v2, p0, Lsv1;->c:Lhf5;
 
-.method public abstract E0(Landroid/view/View;Ljava/lang/CharSequence;Z)V
-.end method
+    .line 5
+    .line 6
+    iget-object p0, p0, Lsv1;->b:Lorg/telegram/ui/Components/l;
 
-.method public abstract G0(Ljava/lang/CharSequence;)V
-.end method
+    .line 7
+    .line 8
+    packed-switch v0, :pswitch_data_0
 
-.method public abstract H0()Z
-.end method
+    .line 9
+    .line 10
+    .line 11
+    invoke-virtual {p0, v2}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
 
-.method public abstract I()Lkr1;
-.end method
+    .line 12
+    .line 13
+    .line 14
+    return-void
 
-.method public abstract J0()V
-.end method
+    .line 15
+    :pswitch_0
+    invoke-virtual {p0, v2}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
 
-.method public abstract K()V
-.end method
+    .line 16
+    .line 17
+    .line 18
+    iget-object v0, p0, Lorg/telegram/ui/Components/l;->b:Lhf5;
 
-.method public abstract L()Z
-.end method
+    .line 19
+    .line 20
+    if-ne v0, v2, :cond_0
 
-.method public abstract L0()V
-.end method
+    .line 21
+    .line 22
+    iput-object v1, p0, Lorg/telegram/ui/Components/l;->b:Lhf5;
 
-.method public abstract N()V
-.end method
+    .line 23
+    .line 24
+    :cond_0
+    return-void
 
-.method public abstract P0()V
-.end method
+    .line 25
+    :pswitch_1
+    invoke-virtual {p0, v2}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
 
-.method public abstract Q()V
-.end method
+    .line 26
+    .line 27
+    .line 28
+    iget-object v0, p0, Lorg/telegram/ui/Components/l;->b:Lhf5;
 
-.method public abstract Q0(I)V
-.end method
+    .line 29
+    .line 30
+    if-ne v0, v2, :cond_1
 
-.method public abstract V0()V
-.end method
+    .line 31
+    .line 32
+    iput-object v1, p0, Lorg/telegram/ui/Components/l;->b:Lhf5;
 
-.method public abstract W()V
-.end method
+    .line 33
+    .line 34
+    :cond_1
+    return-void
 
-.method public abstract Y0(Z)V
-.end method
-
-.method public abstract Z0()V
-.end method
-
-.method public abstract a()V
-.end method
-
-.method public abstract a0(I)V
-.end method
-
-.method public abstract c()V
-.end method
-
-.method public abstract c0()I
-.end method
-
-.method public abstract d()Z
-.end method
-
-.method public abstract f1()V
-.end method
-
-.method public abstract g0()Lorg/telegram/tgnet/tl/TL_stories$StoryItem;
-.end method
-
-.method public abstract h()I
-.end method
-
-.method public abstract i1()V
-.end method
-
-.method public abstract j()Lorg/telegram/tgnet/TLRPC$Peer;
-.end method
-
-.method public abstract k()V
-.end method
-
-.method public abstract l(F)V
-.end method
-
-.method public abstract m0(J)Z
-.end method
-
-.method public abstract n(Z)V
-.end method
-
-.method public abstract o(IZIIJJ)V
-.end method
-
-.method public abstract p0()Z
-.end method
-
-.method public abstract q()V
-.end method
-
-.method public abstract s()V
-.end method
-
-.method public abstract t0(Ljava/lang/CharSequence;ZZ)V
-.end method
-
-.method public abstract u(Ljava/lang/CharSequence;ZIIJ)V
-.end method
-
-.method public abstract u0()V
-.end method
-
-.method public abstract v()Lorg/telegram/tgnet/TLRPC$TL_channels_sendAsPeers;
-.end method
-
-.method public abstract x(FI)V
-.end method
-
-.method public abstract x0()Z
-.end method
-
-.method public abstract z()V
-.end method
-
-.method public abstract z0()V
+    .line 35
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

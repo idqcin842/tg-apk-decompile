@@ -1,81 +1,64 @@
 package p000;
 
-import android.content.Context;
-import com.google.mlkit.p002nl.languageid.IdentifiedLanguage;
-import com.google.mlkit.p002nl.languageid.bundled.internal.ThickLanguageIdentifier;
-import java.util.ArrayList;
-import java.util.concurrent.atomic.AtomicReference;
+import android.text.TextPaint;
+import android.text.style.MetricAffectingSpan;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class p6e extends fo2 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class p6e extends MetricAffectingSpan {
 
-    /* renamed from: d */
-    public ThickLanguageIdentifier f56357d;
+    /* renamed from: a */
+    public final int f58225a;
 
-    /* renamed from: e */
-    public final Context f56358e;
+    /* renamed from: b */
+    public final o6e f58226b;
 
-    /* renamed from: f */
-    public final j5d f56359f;
-
-    public p6e(Context context, j5d j5dVar) {
-        super((byte) 1);
-        this.f56358e = context;
-        this.f56359f = j5dVar;
-        j5dVar.getClass();
-    }
-
-    @Override // p000.fo2
-    /* renamed from: d */
-    public final void mo7733d() {
-        vqe.m27777k(Thread.currentThread().equals(((AtomicReference) ((wd4) this.f19234a).f80321d).get()));
-        if (this.f56357d == null) {
-            this.f56359f.getClass();
-            ThickLanguageIdentifier thickLanguageIdentifier = new ThickLanguageIdentifier(this.f56358e);
-            this.f56357d = thickLanguageIdentifier;
-            thickLanguageIdentifier.m4513b();
+    public p6e(o6e o6eVar, int i) {
+        this.f58226b = o6eVar;
+        if (i > 0) {
+            this.f58225a = i;
         }
     }
 
-    @Override // p000.fo2
-    /* renamed from: e */
-    public final void mo7734e() {
-        vqe.m27777k(Thread.currentThread().equals(((AtomicReference) ((wd4) this.f19234a).f80321d).get()));
-        ThickLanguageIdentifier thickLanguageIdentifier = this.f56357d;
-        if (thickLanguageIdentifier != null) {
-            thickLanguageIdentifier.m4514c();
-            this.f56357d = null;
-        }
-    }
-
-    /* renamed from: h */
-    public final String m21552h(String str) {
-        String str2;
-        if (this.f56357d == null) {
-            mo7733d();
-        }
-        if (str.isEmpty()) {
-            return "und";
-        }
-        ThickLanguageIdentifier thickLanguageIdentifier = this.f56357d;
-        vqe.m27774h(thickLanguageIdentifier);
-        ArrayList m4512a = thickLanguageIdentifier.m4512a(str);
-        int size = m4512a.size();
-        int i = 0;
-        while (true) {
-            if (i >= size) {
-                str2 = "";
-                break;
-            }
-            Object obj = m4512a.get(i);
-            i++;
-            IdentifiedLanguage identifiedLanguage = (IdentifiedLanguage) obj;
-            if (!"unknown".equals(identifiedLanguage.f9851a)) {
-                str2 = identifiedLanguage.f9851a;
-                break;
+    /* renamed from: a */
+    public final void m22477a(TextPaint textPaint) {
+        o6e o6eVar = this.f58226b;
+        if (dfg.m4862a(o6eVar.f49609a, 49152)) {
+            float textSize = textPaint.getTextSize();
+            textPaint.setTextSize(0.75f * textSize);
+            if (dfg.m4862a(o6eVar.f49609a, 32768)) {
+                textPaint.baselineShift -= (int) (textSize * 0.35f);
+            } else if (dfg.m4862a(o6eVar.f49609a, TLObject.FLAG_14)) {
+                textPaint.baselineShift += (int) (textSize * 0.12f);
             }
         }
-        return str2.isEmpty() ? "und" : "iw".equals(str2) ? "he" : str2;
+    }
+
+    /* renamed from: b */
+    public final boolean m22478b() {
+        return (this.f58226b.f49609a & 256) > 0;
+    }
+
+    @Override // android.text.style.CharacterStyle
+    public final void updateDrawState(TextPaint textPaint) {
+        int i = this.f58225a;
+        if (i != 0) {
+            textPaint.setTextSize(i);
+        }
+        m22477a(textPaint);
+        textPaint.setFlags(textPaint.getFlags() | 128);
+        this.f58226b.m18343a(textPaint);
+    }
+
+    @Override // android.text.style.MetricAffectingSpan
+    public final void updateMeasureState(TextPaint textPaint) {
+        int i = this.f58225a;
+        if (i != 0) {
+            textPaint.setTextSize(i);
+        }
+        m22477a(textPaint);
+        textPaint.setFlags(textPaint.getFlags() | 128);
+        this.f58226b.m18343a(textPaint);
     }
 }

@@ -1,35 +1,23 @@
 package p000;
 
-import java.io.Serializable;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class wk5 extends AbstractC1005l3 implements Serializable {
-
-    /* renamed from: b */
-    public final Object f80757b;
-
-    /* renamed from: c */
-    public final Object f80758c;
-
-    public wk5(Object obj, Object obj2) {
-        super((byte) 0, false);
-        this.f80757b = obj;
-        this.f80758c = obj2;
+public final class wk5 extends xz4 {
+    @Override // p000.qe0
+    /* renamed from: f */
+    public final v54[] mo2646f() {
+        return w4g.f80724c;
     }
 
-    @Override // java.util.Map.Entry
-    public final Object getKey() {
-        return this.f80757b;
+    @Override // p000.qe0
+    /* renamed from: p */
+    public final boolean mo2651p() {
+        return true;
     }
 
-    @Override // java.util.Map.Entry
-    public final Object getValue() {
-        return this.f80758c;
-    }
-
-    @Override // p000.AbstractC1005l3, java.util.Map.Entry
-    public final Object setValue(Object obj) {
-        throw new UnsupportedOperationException();
+    @Override // p000.qe0
+    /* renamed from: x */
+    public final boolean mo2652x() {
+        return true;
     }
 }

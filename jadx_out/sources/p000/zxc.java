@@ -1,57 +1,31 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class zxc {
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.Vector;
 
-    /* renamed from: a */
-    public final axc f91670a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class zxc extends yxc {
+    public ArrayList<uxc> colors;
+    public int hash;
 
-    /* renamed from: b */
-    public final ayc[] f91671b;
-
-    /* renamed from: c */
-    public final double f91672c;
-
-    /* renamed from: d */
-    public final int f91673d;
-
-    /* renamed from: e */
-    public final int f91674e;
-
-    /* renamed from: f */
-    public final int f91675f;
-
-    /* renamed from: g */
-    public final gyc f91676g;
-
-    /* renamed from: h */
-    public final boolean f91677h;
-
-    /* renamed from: i */
-    public final boolean f91678i;
-
-    public zxc(axc axcVar, ayc[] aycVarArr, double d, int i, int i2, float f, float f2, int i3, int i4, int i5, gyc gycVar, boolean z, boolean z2) {
-        this.f91676g = gycVar;
-        this.f91677h = z;
-        this.f91678i = z2;
-        this.f91670a = axcVar;
-        this.f91671b = aycVarArr;
-        this.f91672c = d;
-        this.f91673d = i;
-        this.f91674e = i2;
-        this.f91675f = i5;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "help.peerColors";
     }
 
-    /* renamed from: a */
-    public final boolean m32670a() {
-        if (this.f91670a.mo1993e()) {
-            for (ayc aycVar : this.f91671b) {
-                if (aycVar.f3951a.mo1993e()) {
-                }
-            }
-            return true;
-        }
-        return false;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.hash = inputSerializedData.readInt32(z);
+        this.colors = Vector.deserialize(inputSerializedData, new ltc((byte) 25), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(16313608);
+        outputSerializedData.writeInt32(this.hash);
+        Vector.serialize(outputSerializedData, this.colors);
     }
 }

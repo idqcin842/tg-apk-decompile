@@ -1,55 +1,112 @@
 package p000;
 
-import android.os.Bundle;
-import p003j$.util.Objects;
+import android.app.Activity;
+import org.telegram.p006ui.PremiumPreviewFragment;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class j48 extends yz8 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class j48 implements Runnable {
 
-    /* renamed from: c */
-    public static final String f33081c;
+    /* renamed from: a */
+    public final /* synthetic */ byte f33093a;
 
     /* renamed from: b */
-    public final float f33082b;
+    public final /* synthetic */ d68 f33094b;
 
-    static {
-        String str = m8c.f41573a;
-        f33081c = "1";
+    public /* synthetic */ j48(d68 d68Var, byte b) {
+        this.f33093a = b;
+        this.f33094b = d68Var;
     }
 
-    public j48(float f) {
-        yqe.m31863e("percent must be in the range of [0, 100]", f >= 0.0f && f <= 100.0f);
-        this.f33082b = f;
-    }
-
-    @Override // p000.yz8
-    /* renamed from: b */
-    public final boolean mo10441b() {
-        return this.f33082b != -1.0f;
-    }
-
-    @Override // p000.yz8
-    /* renamed from: c */
-    public final Bundle mo10442c() {
-        Bundle bundle = new Bundle();
-        bundle.putInt(yz8.f88604a, 1);
-        bundle.putFloat(f33081c, this.f33082b);
-        return bundle;
-    }
-
-    public final boolean equals(Object obj) {
-        if (obj instanceof j48) {
-            return this.f33082b == ((j48) obj).f33082b;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f33093a;
+        boolean z = false;
+        d68 d68Var = this.f33094b;
+        switch (b) {
+            case 0:
+                d68Var.m4592b0(true);
+                break;
+            case 1:
+                d68Var.m4575R0(false);
+                ra7.m25522g1().edit().putInt("taptostorysoundhint", ra7.m25522g1().getInt("taptostorysoundhint", 0) + 1).apply();
+                break;
+            case 2:
+                d68Var.f11113N1.setVisibility(8);
+                break;
+            case 3:
+                if (!d68Var.f11203n0.f36624K0) {
+                    d68Var.f11166d3 = null;
+                    if (d68Var.f11195l0 == null) {
+                        hf5 hf5Var = new hf5(d68Var.getContext(), 3);
+                        hf5Var.m10597p(1.0f, -22.0f);
+                        d68Var.f11195l0 = hf5Var;
+                        hf5Var.m10590i(jk2.m13444p(jk2.m13434f(0.13f, -16777216, -1), xm7.f86586P3));
+                        hf5 hf5Var2 = d68Var.f11195l0;
+                        hf5Var2.f26816b0 = false;
+                        hf5Var2.m10603v(x96.m31732M0(2131745963, null));
+                        d68Var.f11195l0.setPadding(AbstractC0361gm.m8796M(8.0f), 0, AbstractC0361gm.m8796M(8.0f), AbstractC0361gm.m8796M(1.0f));
+                        d68Var.f11089G0.addView(d68Var.f11195l0, zch.m33988d(-1, -2.0f, 85, 0.0f, 0.0f, 0.0f, d68Var.f11157b2 ? 0.0f : 56.0f));
+                    }
+                    d68Var.f11195l0.m10606y();
+                    gca.m8207J(true);
+                    break;
+                }
+                break;
+            case 4:
+                d68Var.m4563E0();
+                break;
+            case 5:
+                ((b9b) d68Var.f11232u1).m2042b(true);
+                break;
+            case 6:
+                d68Var.m4560B0();
+                break;
+            case 7:
+                d68Var.f11210o3 = 0L;
+                w48 w48Var = d68Var.f11086F1;
+                if (w48Var != null) {
+                    w48Var.m19870Q(true);
+                    d68Var.f11086F1.m19873Q2();
+                    d68Var.m4592b0(true);
+                    break;
+                }
+                break;
+            case 8:
+                Activity m8851X = AbstractC0361gm.m8851X(d68Var.getContext());
+                if (m8851X != null) {
+                    mm7 mm7Var = new mm7(d68Var, m8851X, (byte) 28);
+                    k9b k9bVar = ((b9b) d68Var.f11232u1).f4629d;
+                    j9b j9bVar = k9bVar.f36613D0;
+                    if (j9bVar != null) {
+                        z = j9bVar.release(mm7Var);
+                        k9bVar.f36613D0 = null;
+                    }
+                    if (!z) {
+                        AbstractC0361gm.m8914i3(mm7Var, 80L);
+                        break;
+                    }
+                }
+                break;
+            case 9:
+                k9b k9bVar2 = ((b9b) d68Var.f11232u1).f4629d;
+                k9bVar2.f36685l1 = false;
+                k9bVar2.m14253U();
+                break;
+            case 10:
+                d68Var.m4618y0(null);
+                break;
+            case 11:
+                k9b k9bVar3 = d68Var.f11203n0;
+                if (k9bVar3 != null) {
+                    k9bVar3.m14245L(new PremiumPreviewFragment(0, "noncontacts"));
+                    break;
+                }
+                break;
+            default:
+                d68Var.f11246x3 = true;
+                d68Var.setActive(false);
+                break;
         }
-        return false;
-    }
-
-    public final int hashCode() {
-        return Objects.hash(Float.valueOf(this.f33082b));
-    }
-
-    public j48() {
-        this.f33082b = -1.0f;
     }
 }

@@ -1,34 +1,55 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.os.Bundle;
+import android.os.Parcel;
+import android.os.Parcelable;
+import android.os.ResultReceiver;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class sw2 {
+public final class sw2 extends AbstractC0005a4 {
+    public static final Parcelable.Creator<sw2> CREATOR = new t01((byte) 11);
 
     /* renamed from: a */
-    public final String f67817a;
+    public final String f70579a;
 
     /* renamed from: b */
-    public final String f67818b;
+    public final Bundle f70580b;
 
-    public sw2(String str, String str2, byte b) {
-        switch (b) {
-            case 1:
-                vqe.m27769c(str.length() <= 23, "tag \"%s\" is longer than the %d character maximum", str, 23);
-                this.f67817a = str;
-                this.f67818b = (str2 == null || str2.length() <= 0) ? null : str2;
-                return;
-            case 2:
-                this.f67817a = str;
-                this.f67818b = str2;
-                return;
-            default:
-                this.f67817a = str;
-                this.f67818b = str2;
-                if (str.length() > 0) {
-                    return;
-                }
-                ix5.m12226k("userId should not be empty");
-                throw null;
-        }
+    /* renamed from: c */
+    public final Bundle f70581c;
+
+    /* renamed from: d */
+    public final String f70582d;
+
+    /* renamed from: e */
+    public final String f70583e;
+
+    /* renamed from: f */
+    public final ResultReceiver f70584f;
+
+    public sw2(String str, Bundle bundle, Bundle bundle2, String str2, String str3, ResultReceiver resultReceiver) {
+        str.getClass();
+        bundle.getClass();
+        bundle2.getClass();
+        this.f70579a = str;
+        this.f70580b = bundle;
+        this.f70581c = bundle2;
+        this.f70582d = str2;
+        this.f70583e = str3;
+        this.f70584f = resultReceiver;
+    }
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        parcel.getClass();
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14524l(parcel, 1, this.f70579a);
+        kjh.m14514b(parcel, 2, this.f70580b);
+        kjh.m14514b(parcel, 3, this.f70581c);
+        kjh.m14524l(parcel, 4, this.f70582d);
+        kjh.m14524l(parcel, 5, this.f70583e);
+        kjh.m14523k(parcel, 6, this.f70584f, i);
+        kjh.m14531s(parcel, m14530r);
     }
 }

@@ -1,22 +1,41 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class ngd implements lo7 {
+public final class ngd extends TLMethod {
+    public boolean apply_to_invites;
+    public yqb channel;
+    public boolean enabled;
+    private int flags;
+    public sxb guard_bot;
 
-    /* renamed from: a */
-    public static final ngd f45683a = new ngd();
-
-    static {
-        eqb.m6874x(eqb.m6864n(r8d.class, eqb.m6868r(eqb.m6864n(r8d.class, eqb.m6868r(eqb.m6864n(r8d.class, new q7d(1)), 2)), 3)));
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return wnc.m31181a(inputSerializedData, i, z);
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "channels.toggleJoinRequest";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(248260120);
+        int flag = TLObject.setFlag(this.flags, 2, this.apply_to_invites);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 1, this.guard_bot != null);
+        this.flags = flag2;
+        outputSerializedData.writeInt32(flag2);
+        this.channel.serializeToStream(outputSerializedData);
+        outputSerializedData.writeBool(this.enabled);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.guard_bot.serializeToStream(outputSerializedData);
         }
-        throw null;
     }
 }

@@ -4,36 +4,36 @@ import android.media.session.MediaSession;
 import android.os.Parcel;
 import android.os.Parcelable;
 import android.support.v4.media.MediaDescriptionCompat;
-import p000.ix5;
-import p000.jt6;
-import p000.ws6;
+import p000.dv6;
+import p000.fk6;
+import p000.kp5;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class MediaSessionCompat$QueueItem implements Parcelable {
-    public static final Parcelable.Creator<MediaSessionCompat$QueueItem> CREATOR = new jt6((byte) 1);
+    public static final Parcelable.Creator<MediaSessionCompat$QueueItem> CREATOR = new dv6((byte) 1);
 
     /* renamed from: a */
-    public final MediaDescriptionCompat f2472a;
+    public final MediaDescriptionCompat f2148a;
 
     /* renamed from: b */
-    public final long f2473b;
+    public final long f2149b;
 
     /* renamed from: c */
-    public MediaSession.QueueItem f2474c;
+    public MediaSession.QueueItem f2150c;
 
     public MediaSessionCompat$QueueItem(MediaSession.QueueItem queueItem, MediaDescriptionCompat mediaDescriptionCompat, long j) {
         if (mediaDescriptionCompat == null) {
-            ix5.m12226k("Description cannot be null");
+            kp5.m14729j("Description cannot be null");
             throw null;
         }
         if (j == -1) {
-            ix5.m12226k("Id cannot be QueueItem.UNKNOWN_ID");
+            kp5.m14729j("Id cannot be QueueItem.UNKNOWN_ID");
             throw null;
         }
-        this.f2472a = mediaDescriptionCompat;
-        this.f2473b = j;
-        this.f2474c = queueItem;
+        this.f2148a = mediaDescriptionCompat;
+        this.f2149b = j;
+        this.f2150c = queueItem;
     }
 
     @Override // android.os.Parcelable
@@ -43,19 +43,19 @@ public final class MediaSessionCompat$QueueItem implements Parcelable {
 
     public final String toString() {
         StringBuilder sb = new StringBuilder("MediaSession.QueueItem {Description=");
-        sb.append(this.f2472a);
+        sb.append(this.f2148a);
         sb.append(", Id=");
-        return ws6.m29758p(sb, this.f2473b, " }");
+        return fk6.m7177q(sb, this.f2149b, " }");
     }
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
-        this.f2472a.writeToParcel(parcel, i);
-        parcel.writeLong(this.f2473b);
+        this.f2148a.writeToParcel(parcel, i);
+        parcel.writeLong(this.f2149b);
     }
 
     public MediaSessionCompat$QueueItem(Parcel parcel) {
-        this.f2472a = MediaDescriptionCompat.CREATOR.createFromParcel(parcel);
-        this.f2473b = parcel.readLong();
+        this.f2148a = MediaDescriptionCompat.CREATOR.createFromParcel(parcel);
+        this.f2149b = parcel.readLong();
     }
 }

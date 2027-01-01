@@ -1,187 +1,131 @@
 .class public final synthetic Ll;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Ltwe;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lorg/telegram/ui/Components/EditTextBoldCursor;
+.field public final synthetic b:La1;
+
+.field public final synthetic c:Lz0;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lorg/telegram/ui/Components/EditTextBoldCursor;B)V
+.method public synthetic constructor <init>(La1;Lz0;B)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Ll;->a:B
+    iput-byte p3, p0, Ll;->a:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Ll;->b:Lorg/telegram/ui/Components/EditTextBoldCursor;
+    iput-object p1, p0, Ll;->b:La1;
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p2, p0, Ll;->c:Lz0;
 
     .line 6
     .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 2
+.method public final a(Ljava/lang/Object;)V
+    .locals 3
 
     .line 1
     iget-byte v0, p0, Ll;->a:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Ll;->b:Lorg/telegram/ui/Components/EditTextBoldCursor;
+    const/4 v1, 0x1
 
     .line 4
-    .line 5
-    packed-switch v0, :pswitch_data_0
+    iget-object v2, p0, Ll;->c:Lz0;
 
+    .line 5
     .line 6
+    iget-object p0, p0, Ll;->b:La1;
+
     .line 7
     .line 8
-    invoke-virtual {p0}, Landroid/view/View;->requestFocus()Z
+    packed-switch v0, :pswitch_data_0
 
     .line 9
     .line 10
     .line 11
-    const/4 v0, 0x0
+    check-cast p1, Lceb;
 
     .line 12
-    invoke-virtual {p0}, Landroid/widget/TextView;->length()I
-
     .line 13
+    iget-object v0, p0, La1;->o2:Lceb;
+
     .line 14
     .line 15
-    move-result v1
+    if-eq v0, p1, :cond_0
 
     .line 16
-    invoke-virtual {p0, v0, v1}, Lorg/telegram/ui/Components/EditTextBoldCursor;->setSelection(II)V
-
     .line 17
+    invoke-virtual {v2, p1, v1}, Lz0;->d(Lceb;Z)V
+
     .line 18
     .line 19
-    invoke-static {p0}, Lnl;->G3(Landroid/view/View;)Z
-
     .line 20
+    invoke-virtual {p0, p1}, La1;->m1(Lceb;)V
+
     .line 21
     .line 22
+    .line 23
+    :cond_0
     return-void
 
-    .line 23
-    :pswitch_0
-    invoke-virtual {p0}, Landroid/view/View;->requestFocus()Z
-
     .line 24
+    :pswitch_0
+    check-cast p1, Ljava/lang/Integer;
+
     .line 25
     .line 26
-    invoke-static {p0}, Lnl;->G3(Landroid/view/View;)Z
+    iget-object p1, p0, La1;->o2:Lceb;
 
     .line 27
     .line 28
-    .line 29
-    return-void
+    if-eqz p1, :cond_1
 
+    .line 29
     .line 30
-    :pswitch_1
-    invoke-static {p0}, Lnl;->G3(Landroid/view/View;)Z
+    const/4 p1, 0x0
 
     .line 31
+    invoke-virtual {v2, p1, v1}, Lz0;->c(IZ)V
+
     .line 32
     .line 33
-    return-void
-
     .line 34
-    :pswitch_2
-    invoke-virtual {p0}, Landroid/view/View;->requestFocus()Z
+    const/4 p1, 0x0
 
     .line 35
+    invoke-virtual {p0, p1}, La1;->m1(Lceb;)V
+
     .line 36
     .line 37
-    invoke-static {p0}, Lnl;->G3(Landroid/view/View;)Z
-
     .line 38
+    :cond_1
+    return-void
+
     .line 39
-    .line 40
-    return-void
-
-    .line 41
-    :pswitch_3
-    invoke-static {p0}, Lnl;->G3(Landroid/view/View;)Z
-
-    .line 42
-    .line 43
-    .line 44
-    return-void
-
-    .line 45
-    :pswitch_4
-    invoke-static {p0}, Lnl;->G3(Landroid/view/View;)Z
-
-    .line 46
-    .line 47
-    .line 48
-    return-void
-
-    .line 49
-    :pswitch_5
-    invoke-virtual {p0}, Landroid/view/View;->requestFocus()Z
-
-    .line 50
-    .line 51
-    .line 52
-    invoke-static {p0}, Lnl;->G3(Landroid/view/View;)Z
-
-    .line 53
-    .line 54
-    .line 55
-    return-void
-
-    .line 56
-    :pswitch_6
-    invoke-virtual {p0}, Landroid/view/View;->requestFocus()Z
-
-    .line 57
-    .line 58
-    .line 59
-    invoke-static {p0}, Lnl;->G3(Landroid/view/View;)Z
-
-    .line 60
-    .line 61
-    .line 62
-    return-void
-
-    .line 63
-    :pswitch_7
-    invoke-static {p0}, Lnl;->v1(Landroid/view/View;)V
-
-    .line 64
-    .line 65
-    .line 66
-    return-void
-
-    .line 67
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

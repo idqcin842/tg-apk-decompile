@@ -1,91 +1,55 @@
 package p000;
 
-import android.text.SpannableStringBuilder;
-import android.text.TextUtils;
-import java.util.ArrayList;
-import org.telegram.tgnet.TLRPC;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public abstract class gg8 {
+public final class gg8 {
+
     /* renamed from: a */
-    public static int m9413a(w07 w07Var) {
-        if (w07Var.f78622D == 17) {
-            TLRPC.Message message = w07Var.f78764k;
-            int i = w07Var.f78652K1;
-            TLRPC.MessageMedia m28893o1 = w07.m28893o1(message);
-            TLRPC.TL_messageMediaPoll tL_messageMediaPoll = (TLRPC.TL_messageMediaPoll) (TLRPC.TL_messageMediaPoll.class.isInstance(m28893o1) ? (TLRPC.MessageMedia) TLRPC.TL_messageMediaPoll.class.cast(m28893o1) : null);
-            if (tL_messageMediaPoll != null) {
-                TLRPC.Poll poll = tL_messageMediaPoll.poll;
-                int i2 = poll.closed ? 8 : 0;
-                if (poll.subscribers_only) {
-                    TLRPC.MessageFwdHeader messageFwdHeader = message.fwd_from;
-                    TLRPC.Chat m5212M0 = d97.m5125s1(i).m5212M0(Long.valueOf(-(messageFwdHeader != null ? ib3.m11606n(messageFwdHeader.from_id) : w07.m28783B0(w07Var.f78764k))));
-                    if (m5212M0 != null) {
-                        if (m5212M0.left || m5212M0.kicked) {
-                            i2 |= 1;
-                        }
-                        TLRPC.MessageFwdHeader messageFwdHeader2 = message.fwd_from;
-                        if ((messageFwdHeader2 != null ? messageFwdHeader2.date : message.date) - m5212M0.date < 86400) {
-                            i2 |= 2;
-                        }
-                    }
-                }
-                ArrayList<String> arrayList = tL_messageMediaPoll.poll.countries_iso2;
-                if (arrayList == null || arrayList.isEmpty()) {
-                    return i2;
-                }
-                return !tL_messageMediaPoll.poll.countries_iso2.contains(d97.m5125s1(i).f11979n4.f60630b0.f76570f) ? i2 | 4 : i2;
-            }
-        }
-        return 0;
+    public final double f22370a;
+
+    /* renamed from: b */
+    public final double f22371b;
+
+    /* renamed from: c */
+    public final double f22372c;
+
+    /* renamed from: d */
+    public boolean f22373d;
+
+    public gg8(double d, double d2, double d3, int i) {
+        this.f22370a = d;
+        this.f22371b = d2;
+        this.f22372c = d3;
+        this.f22373d = true;
+    }
+
+    /* renamed from: a */
+    public final float m8467a(gg8 gg8Var) {
+        return (float) Math.sqrt(Math.pow(this.f22372c - gg8Var.f22372c, 2.0d) + Math.pow(this.f22371b - gg8Var.f22371b, 2.0d) + Math.pow(this.f22370a - gg8Var.f22370a, 2.0d));
     }
 
     /* renamed from: b */
-    public static SpannableStringBuilder m9414b(int i, w07 w07Var) {
-        if (w07Var.f78622D == 17) {
-            TLRPC.Message message = w07Var.f78764k;
-            int i2 = w07Var.f78652K1;
-            TLRPC.MessageMedia m28893o1 = w07.m28893o1(message);
-            TLRPC.TL_messageMediaPoll tL_messageMediaPoll = (TLRPC.TL_messageMediaPoll) (TLRPC.TL_messageMediaPoll.class.isInstance(m28893o1) ? (TLRPC.MessageMedia) TLRPC.TL_messageMediaPoll.class.cast(m28893o1) : null);
-            if (tL_messageMediaPoll != null) {
-                if (lod.m15046a(i, 4)) {
-                    ArrayList arrayList = new ArrayList(tL_messageMediaPoll.poll.countries_iso2.size());
-                    ArrayList<String> arrayList2 = tL_messageMediaPoll.poll.countries_iso2;
-                    int size = arrayList2.size();
-                    int i3 = 0;
-                    while (i3 < size) {
-                        String str = arrayList2.get(i3);
-                        i3++;
-                        String str2 = str;
-                        String m24225i0 = s76.m24225i0(2131750474, str2);
-                        if (!TextUtils.isEmpty(m24225i0)) {
-                            str2 = m24225i0;
-                        }
-                        arrayList.add(str2);
-                    }
-                    boolean z = tL_messageMediaPoll.poll.subscribers_only;
-                    if (arrayList.size() == 1) {
-                        return AbstractC1097nl.m16688U2(s76.m24215a0(null, null, z ? 2131746792 : 2131746789, arrayList.get(0)));
-                    }
-                    StringBuffer stringBuffer = new StringBuffer();
-                    for (int i4 = 0; i4 < arrayList.size() - 1; i4++) {
-                        if (stringBuffer.length() > 0) {
-                            stringBuffer.append(", ");
-                        }
-                        stringBuffer.append((String) arrayList.get(i4));
-                    }
-                    return AbstractC1097nl.m16688U2(s76.m24215a0(null, null, z ? 2131746791 : 2131746788, stringBuffer, AbstractC1442pw.m22206i(1, arrayList)));
-                }
-                if (lod.m15046a(i, 1)) {
-                    TLRPC.MessageFwdHeader messageFwdHeader = message.fwd_from;
-                    return AbstractC1097nl.m16688U2(s76.m24215a0(null, null, 2131746793, ib3.m11612t(d97.m5125s1(i2).m5212M0(Long.valueOf(-(messageFwdHeader != null ? ib3.m11606n(messageFwdHeader.from_id) : w07.m28783B0(w07Var.f78764k)))))));
-                }
-                if (lod.m15046a(i, 2)) {
-                    return AbstractC1097nl.m16688U2(s76.m24195M0(2131746790, null));
-                }
-            }
+    public final gg8 m8468b(gg8 gg8Var) {
+        return new gg8((this.f22370a + gg8Var.f22370a) * 0.5d, (this.f22371b + gg8Var.f22371b) * 0.5d, (this.f22372c + gg8Var.f22372c) * 0.5d);
+    }
+
+    public final boolean equals(Object obj) {
+        if (obj == null) {
+            return false;
         }
-        return null;
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof gg8)) {
+            return false;
+        }
+        gg8 gg8Var = (gg8) obj;
+        return this.f22370a == gg8Var.f22370a && this.f22371b == gg8Var.f22371b && this.f22372c == gg8Var.f22372c;
+    }
+
+    public gg8(double d, double d2, double d3) {
+        this.f22370a = d;
+        this.f22371b = d2;
+        this.f22372c = d3;
     }
 }

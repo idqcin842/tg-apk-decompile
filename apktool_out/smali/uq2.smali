@@ -1,324 +1,129 @@
-.class public final Luq2;
-.super Ltq2;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Luq2;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ltw9;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final i:J
+.field public final synthetic a:B
 
-.field public final j:J
+.field public final synthetic b:Lorg/telegram/tgnet/ConnectionsManager;
+
+.field public final synthetic c:I
 
 
 # direct methods
-.method public constructor <init>(JJIIZZJ)V
+.method public synthetic constructor <init>(Lorg/telegram/tgnet/ConnectionsManager;IB)V
     .locals 0
 
     .line 1
-    invoke-direct/range {p0 .. p8}, Ltq2;-><init>(JJIIZZ)V
+    iput-byte p3, p0, Luq2;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Luq2;->b:Lorg/telegram/tgnet/ConnectionsManager;
+
     .line 4
-    iput-wide p9, p0, Luq2;->i:J
-
     .line 5
+    iput p2, p0, Luq2;->c:I
+
     .line 6
-    const-wide/16 p3, -0x1
-
     .line 7
-    .line 8
-    cmp-long p5, p1, p3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 8
     .line 9
     .line 10
-    if-nez p5, :cond_0
-
-    .line 11
-    .line 12
-    move-wide p1, p3
-
-    .line 13
-    :cond_0
-    iput-wide p1, p0, Luq2;->j:J
-
-    .line 14
-    .line 15
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()J
-    .locals 2
+.method public final run()V
+    .locals 3
 
     .line 1
-    iget-wide v0, p0, Luq2;->j:J
+    iget-byte v0, p0, Luq2;->a:B
 
     .line 2
     .line 3
-    return-wide v0
-.end method
-
-.method public final b(J)J
-    .locals 4
-
-    .line 1
-    const-wide/16 v0, 0x0
-
-    .line 2
-    .line 3
-    iget-wide v2, p0, Ltq2;->b:J
+    const/4 v1, 0x1
 
     .line 4
-    .line 5
-    sub-long/2addr p1, v2
+    iget v2, p0, Luq2;->c:I
 
+    .line 5
     .line 6
-    invoke-static {v0, v1, p1, p2}, Ljava/lang/Math;->max(JJ)J
+    iget-object p0, p0, Luq2;->b:Lorg/telegram/tgnet/ConnectionsManager;
 
     .line 7
     .line 8
-    .line 9
-    move-result-wide p1
-
-    .line 10
-    const/4 v0, 0x3
-
-    .line 11
-    shl-long/2addr p1, v0
-
-    .line 12
-    const-wide/32 v0, 0xf4240
-
-    .line 13
-    .line 14
-    .line 15
-    mul-long/2addr p1, v0
-
-    .line 16
-    iget p0, p0, Ltq2;->e:I
-
-    .line 17
-    .line 18
-    int-to-long v0, p0
-
-    .line 19
-    div-long/2addr p1, v0
-
-    .line 20
-    return-wide p1
-.end method
-
-.method public final c()J
-    .locals 2
-
-    .line 1
-    iget-wide v0, p0, Ltq2;->b:J
-
-    .line 2
-    .line 3
-    return-wide v0
-.end method
-
-.method public final f(J)Lnw9;
-    .locals 8
-
-    .line 1
-    const-wide v0, -0x7fffffffffffffffL    # -4.9E-324
-
-    .line 2
-    .line 3
-    .line 4
-    .line 5
-    .line 6
-    iget-wide v2, p0, Luq2;->i:J
-
-    .line 7
-    .line 8
-    cmp-long v0, v2, v0
+    packed-switch v0, :pswitch_data_0
 
     .line 9
     .line 10
-    if-eqz v0, :cond_0
-
     .line 11
-    .line 12
-    cmp-long v0, p1, v2
+    invoke-virtual {p0, v2, v1}, Lorg/telegram/tgnet/ConnectionsManager;->cancelRequest(IZ)V
 
+    .line 12
     .line 13
     .line 14
-    if-ltz v0, :cond_0
+    return-void
 
     .line 15
-    .line 16
-    const-wide/16 v0, -0x1
+    :pswitch_0
+    invoke-virtual {p0, v2, v1}, Lorg/telegram/tgnet/ConnectionsManager;->cancelRequest(IZ)V
 
+    .line 16
     .line 17
     .line 18
-    iget-wide v4, p0, Luq2;->j:J
+    return-void
 
     .line 19
-    .line 20
-    cmp-long v0, v4, v0
+    :pswitch_1
+    invoke-virtual {p0, v2, v1}, Lorg/telegram/tgnet/ConnectionsManager;->cancelRequest(IZ)V
 
+    .line 20
     .line 21
     .line 22
-    if-eqz v0, :cond_0
+    return-void
 
     .line 23
-    .line 24
-    iget p1, p0, Ltq2;->c:I
+    :pswitch_2
+    invoke-virtual {p0, v2, v1}, Lorg/telegram/tgnet/ConnectionsManager;->cancelRequest(IZ)V
 
+    .line 24
     .line 25
     .line 26
-    int-to-long p1, p1
+    return-void
 
     .line 27
-    sub-long/2addr v4, p1
+    :pswitch_3
+    invoke-static {p0, v2}, Lorg/telegram/tgnet/ConnectionsManager;->o(Lorg/telegram/tgnet/ConnectionsManager;I)V
 
     .line 28
-    iget-wide v0, p0, Ltq2;->b:J
-
     .line 29
     .line 30
-    invoke-static {v0, v1, v4, v5}, Ljava/lang/Math;->max(JJ)J
+    return-void
 
     .line 31
+    :pswitch_4
+    invoke-static {p0, v2}, Lorg/telegram/tgnet/ConnectionsManager;->r(Lorg/telegram/tgnet/ConnectionsManager;I)V
+
     .line 32
     .line 33
-    move-result-wide v4
-
     .line 34
-    add-long/2addr p1, v0
+    return-void
 
     .line 35
-    sub-long/2addr p1, v0
-
-    .line 36
-    const-wide/16 v0, 0x0
-
-    .line 37
-    .line 38
-    invoke-static {v0, v1, p1, p2}, Ljava/lang/Math;->max(JJ)J
-
-    .line 39
-    .line 40
-    .line 41
-    move-result-wide p1
-
-    .line 42
-    const/4 v6, 0x3
-
-    .line 43
-    shl-long/2addr p1, v6
-
-    .line 44
-    const-wide/32 v6, 0xf4240
-
-    .line 45
-    .line 46
-    .line 47
-    mul-long/2addr p1, v6
-
-    .line 48
-    iget p0, p0, Ltq2;->e:I
-
-    .line 49
-    .line 50
-    int-to-long v6, p0
-
-    .line 51
-    div-long/2addr p1, v6
-
-    .line 52
-    new-instance p0, Lnw9;
-
-    .line 53
-    .line 54
-    new-instance v6, Lqw9;
-
-    .line 55
-    .line 56
-    sub-long/2addr v2, p1
-
-    .line 57
-    invoke-static {v0, v1, v2, v3}, Ljava/lang/Math;->max(JJ)J
-
-    .line 58
-    .line 59
-    .line 60
-    move-result-wide p1
-
-    .line 61
-    invoke-direct {v6, p1, p2, v4, v5}, Lqw9;-><init>(JJ)V
-
-    .line 62
-    .line 63
-    .line 64
-    invoke-direct {p0, v6, v6}, Lnw9;-><init>(Lqw9;Lqw9;)V
-
-    .line 65
-    .line 66
-    .line 67
-    return-object p0
-
-    .line 68
-    :cond_0
-    invoke-super {p0, p1, p2}, Ltq2;->f(J)Lnw9;
-
-    .line 69
-    .line 70
-    .line 71
-    move-result-object p0
-
-    .line 72
-    return-object p0
-.end method
-
-.method public final g()I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Ltq2;->e:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public final h()J
-    .locals 4
-
-    .line 1
-    const-wide v0, -0x7fffffffffffffffL    # -4.9E-324
-
-    .line 2
-    .line 3
-    .line 4
-    .line 5
-    .line 6
-    iget-wide v2, p0, Luq2;->i:J
-
-    .line 7
-    .line 8
-    cmp-long v0, v2, v0
-
-    .line 9
-    .line 10
-    if-eqz v0, :cond_0
-
-    .line 11
-    .line 12
-    return-wide v2
-
-    .line 13
-    :cond_0
-    iget-wide v0, p0, Ltq2;->f:J
-
-    .line 14
-    .line 15
-    return-wide v0
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

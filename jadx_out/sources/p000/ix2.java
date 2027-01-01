@@ -1,37 +1,33 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.content.Context;
+import android.os.CancellationSignal;
+import android.os.Handler;
+import android.os.Looper;
+import java.util.concurrent.Executor;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class ix2 extends fo4 implements tn4 {
+public final class ix2 extends gy2 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f31556a;
+    /* renamed from: e */
+    public final Context f31439e;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ ix2(int i, Object obj, Class cls, String str, String str2, int i2, byte b) {
-        super(i, obj, cls, str, str2, i2);
-        this.f31556a = b;
-    }
+    /* renamed from: f */
+    public xx2 f31440f;
 
-    @Override // p000.tn4
-    public final Object invoke(Object obj, Object obj2) {
-        switch (this.f31556a) {
-            case 0:
-                ((dy2) this.receiver).getClass();
-                break;
-            case 1:
-                ((dy2) this.receiver).getClass();
-                break;
-            case 2:
-                ((dy2) this.receiver).getClass();
-                break;
-            case 3:
-                ((dy2) this.receiver).getClass();
-                break;
-            default:
-                ((dy2) this.receiver).getClass();
-                break;
-        }
-        return dy2.m5988b((String) obj, (String) obj2);
+    /* renamed from: g */
+    public Executor f31441g;
+
+    /* renamed from: h */
+    public CancellationSignal f31442h;
+
+    /* renamed from: i */
+    public final hx2 f31443i;
+
+    public ix2(Context context) {
+        context.getClass();
+        this.f31439e = context;
+        this.f31443i = new hx2(this, new Handler(Looper.getMainLooper()), (byte) 0);
     }
 }

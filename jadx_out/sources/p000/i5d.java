@@ -1,49 +1,39 @@
 package p000;
 
-import android.util.Log;
-import com.google.android.gms.common.api.Status;
-import java.io.IOException;
-import java.net.HttpURLConnection;
-import java.net.URL;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
+import org.telegram.tgnet.p005tl.TL_phone;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class i5d implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class i5d extends TLObject {
+    public ArrayList<kjb> chats;
+    public ArrayList<TL_phone.groupCallDonor> top_donors;
+    public long total_stars;
+    public ArrayList<ioc> users;
 
-    /* renamed from: c */
-    public static final ye4 f29136c = new ye4("RevokeAccessOperation", new String[0]);
-
-    /* renamed from: a */
-    public final String f29137a;
-
-    /* renamed from: b */
-    public final mya f29138b;
-
-    public i5d(String str) {
-        vqe.m27772f(str);
-        this.f29137a = str;
-        this.f29138b = new mya(null, (byte) 0);
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "phone.groupCallStars";
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        ye4 ye4Var = f29136c;
-        Status status = Status.f9530h;
-        try {
-            HttpURLConnection httpURLConnection = (HttpURLConnection) new URL("https://accounts.google.com/o/oauth2/revoke?token=".concat(this.f29137a)).openConnection();
-            httpURLConnection.setRequestProperty("Content-Type", "application/x-www-form-urlencoded");
-            int responseCode = httpURLConnection.getResponseCode();
-            if (responseCode == 200) {
-                status = Status.f9528e;
-            } else {
-                Log.e(ye4Var.f86911a, ye4Var.m31542b("Unable to revoke access!", new Object[0]));
-            }
-            ye4Var.m31541a("Response Code: " + responseCode, new Object[0]);
-        } catch (IOException e) {
-            Log.e(ye4Var.f86911a, ye4Var.m31542b("IOException when revoking access: ".concat(String.valueOf(e.toString())), new Object[0]));
-        } catch (Exception e2) {
-            Log.e(ye4Var.f86911a, ye4Var.m31542b("Exception when revoking access: ".concat(String.valueOf(e2.toString())), new Object[0]));
-        }
-        this.f29138b.mo4413a(status);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.total_stars = inputSerializedData.readInt64(z);
+        this.top_donors = Vector.deserialize(inputSerializedData, new q4d((byte) 3), z);
+        this.chats = Vector.deserialize(inputSerializedData, new wod((byte) 24), z);
+        this.users = Vector.deserialize(inputSerializedData, new wod((byte) 17), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1658995418);
+        outputSerializedData.writeInt64(this.total_stars);
+        Vector.serialize(outputSerializedData, this.top_donors);
+        Vector.serialize(outputSerializedData, this.chats);
+        Vector.serialize(outputSerializedData, this.users);
     }
 }

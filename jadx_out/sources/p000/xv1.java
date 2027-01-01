@@ -1,182 +1,191 @@
 package p000;
 
-import android.content.Context;
+import android.app.Activity;
 import android.graphics.Canvas;
-import android.graphics.Color;
+import android.graphics.LinearGradient;
 import android.graphics.Paint;
-import android.graphics.Path;
 import android.graphics.RectF;
-import org.telegram.messenger.Utilities;
+import android.graphics.Shader;
+import android.graphics.drawable.Drawable;
+import android.view.View;
+import android.view.accessibility.AccessibilityNodeInfo;
+import android.widget.FrameLayout;
+import android.widget.ImageView;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import org.telegram.messenger.web.R;
+import org.telegram.p006ui.Components.Switch;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class xv1 extends xc5 {
+public final class xv1 extends FrameLayout {
 
-    /* renamed from: l1 */
-    public final RectF f84883l1;
+    /* renamed from: a */
+    public final /* synthetic */ byte f87589a = 0;
 
-    /* renamed from: m1 */
-    private final Path f84884m1;
+    /* renamed from: b */
+    public boolean f87590b;
 
-    /* renamed from: n1 */
-    private final Path f84885n1;
-
-    /* renamed from: o1 */
-    public float f84886o1;
-
-    /* renamed from: p1 */
-    public float f84887p1;
-
-    /* renamed from: q1 */
-    public float f84888q1;
-
-    /* renamed from: r1 */
-    public float f84889r1;
-
-    /* renamed from: s1 */
-    public int f84890s1;
-
-    /* renamed from: t1 */
-    public float f84891t1;
-
-    /* renamed from: u1 */
-    public final Paint f84892u1;
-
-    public xv1(Context context) {
-        super(context, 2);
-        this.f84883l1 = new RectF();
-        this.f84884m1 = new Path();
-        this.f84885n1 = new Path();
-        this.f84886o1 = -1.0f;
-        this.f84887p1 = -1.0f;
-        this.f84888q1 = -1.0f;
-        this.f84890s1 = -1;
-        this.f84891t1 = AbstractC1097nl.m16655O(7.0f);
-        this.f84892u1 = new Paint(1);
-        this.f83284E = AbstractC1097nl.m16655O(8.0f);
-        this.f83286F = AbstractC1097nl.m16655O(7.0f);
-    }
-
-    /* renamed from: A */
-    public static void m31030A(Path path, float f, float f2, float f3, float f4, float f5, float f6, float f7) {
-        double acos = Math.acos(Utilities.m18154i((f4 * f6) + (f3 * f5), 1.0f, -1.0f));
-        float tan = (float) (Math.tan(acos / 2.0d) * f7);
-        float tan2 = ((float) (Math.tan(acos / 4.0d) * 1.3333333333333333d)) * f7;
-        float f8 = f - (f3 * tan);
-        float f9 = f2 - (f4 * tan);
-        float f10 = (f5 * tan) + f;
-        float f11 = (tan * f6) + f2;
-        path.lineTo(f8, f9);
-        path.cubicTo((f3 * tan2) + f8, (f4 * tan2) + f9, f10 - (f5 * tan2), f11 - (f6 * tan2), f10, f11);
-    }
-
-    @Override // p000.xc5
     /* renamed from: c */
-    public final void mo5740c(Canvas canvas, float f) {
-        if (-1 != this.f84890s1) {
-            this.f84890s1 = -1;
-            this.f83292I.m24840u(-1);
-            this.f83296K.setColor(-1);
+    public final View f87591c;
+
+    /* renamed from: d */
+    public final Object f87592d;
+
+    /* renamed from: e */
+    public final Object f87593e;
+
+    /* renamed from: f */
+    public final Object f87594f;
+
+    public xv1(Activity activity, boolean z) {
+        super(activity);
+        this.f87590b = false;
+        ImageView imageView = new ImageView(activity);
+        this.f87591c = imageView;
+        imageView.setScaleType(ImageView.ScaleType.CENTER);
+        addView(imageView, zch.m33988d(32, 32.0f, 0, 12.0f, 4.0f, 0.0f, 0.0f));
+        LinearLayout linearLayout = new LinearLayout(activity);
+        linearLayout.setOrientation(1);
+        addView(linearLayout, zch.m33988d(-1, -2.0f, 0, 64.0f, 4.0f, 0.0f, 4.0f));
+        TextView textView = new TextView(activity);
+        this.f87592d = textView;
+        textView.setTextSize(2, 16.0f);
+        textView.setGravity(3);
+        z8e.m33887W(textView, w7e.f80937A6, null);
+        linearLayout.addView(textView, zch.m34004t(-1, -2, 0, 0, 0, z ? 64 : 0, 0));
+        TextView textView2 = new TextView(activity);
+        this.f87593e = textView2;
+        textView2.setTextSize(2, 13.0f);
+        textView2.setGravity(3);
+        z8e.m33887W(textView2, w7e.f81968s6, null);
+        linearLayout.addView(textView2, zch.m34004t(-1, -2, 0, 0, 4, z ? 64 : 0, 0));
+        setPadding(0, AbstractC0361gm.m8796M(4.0f), 0, AbstractC0361gm.m8796M(4.0f));
+        if (z) {
+            Switch r3 = new Switch(activity, null);
+            this.f87594f = r3;
+            r3.setDrawIconType(1);
+            addView(r3, zch.m33988d(37, 40.0f, 21, 21.0f, 0.0f, 21.0f, 0.0f));
         }
-        Path path = this.f83287F0;
-        RectF rectF = this.f84883l1;
-        path.computeBounds(rectF, true);
-        rectF.right -= this.f84891t1;
-        float round = rectF.height() < AbstractC1097nl.m16655O(44.0f) ? Math.round(rectF.height() * 0.36f) : AbstractC1097nl.m16655O(7.0f);
-        if (Math.abs(round - this.f84891t1) > 0.5f) {
-            this.f84891t1 = round;
-            float f2 = round / AbstractC1097nl.f46117p;
-            this.f83284E = AbstractC1097nl.m16655O(8.0f);
-            this.f83286F = AbstractC1097nl.m16655O(f2);
-            mo30437p(0.0f, this.f84889r1 + 0.01f);
-            this.f84886o1 = -1.0f;
-            invalidate();
-            return;
-        }
-        float m18154i = Utilities.m18154i(this.f84889r1, rectF.bottom - AbstractC1097nl.m16655O(8.0f), AbstractC1097nl.m16655O(8.0f) + rectF.top) - rectF.top;
-        if (Math.abs(rectF.width() - this.f84886o1) > 0.5f || Math.abs(rectF.height() - this.f84887p1) > 0.5f || Math.abs(m18154i - this.f84888q1) > 0.5f) {
-            float width = rectF.width();
-            float height = rectF.height();
-            this.f84886o1 = width;
-            this.f84887p1 = height;
-            this.f84888q1 = m18154i;
-            if (height < AbstractC1097nl.m16655O(44.0f)) {
-                float f3 = height / 2.0f;
-                float f4 = this.f84891t1;
-                float m16655O = AbstractC1097nl.m16655O(7.0f);
-                float m16655O2 = AbstractC1097nl.m16655O(4.0f);
-                double d = f3;
-                double d2 = m16655O2;
-                float m16655O3 = ((f4 + width) - AbstractC1097nl.m16655O(2.0f)) + ((float) ((d2 / Math.sin(Math.atan2(f4, d))) - d2));
-                float f5 = m16655O3 - width;
-                float hypot = (float) Math.hypot(f5, d);
-                float f6 = f5 / hypot;
-                float f7 = f3 / hypot;
-                Path path2 = this.f84884m1;
-                path2.rewind();
-                path2.moveTo(f3, 0.0f);
-                m31030A(path2, width, 0.0f, 1.0f, 0.0f, f6, f7, m16655O);
-                float f8 = -f6;
-                m31030A(path2, m16655O3, f3, f6, f7, f8, f7, m16655O2);
-                m31030A(path2, width, height, f8, f7, -1.0f, 0.0f, m16655O);
-                path2.lineTo(f3, height);
-                path2.arcTo(0.0f, 0.0f, f3 * 2.0f, height, 90.0f, 180.0f, false);
-                path2.close();
-            } else {
-                float m16655O4 = AbstractC1097nl.m16655O(8.0f);
-                float m16655O5 = AbstractC1097nl.m16655O(7.0f);
-                float min = Math.min(height / 2.0f, AbstractC1097nl.m16655O(18.0f));
-                float f9 = m18154i - m16655O4;
-                float max = Math.max(AbstractC1097nl.m16655O(4.0f), Math.min(min, Math.min(f9, (height - m18154i) - m16655O4)));
-                Path path3 = this.f84884m1;
-                path3.rewind();
-                path3.moveTo(min, 0.0f);
-                float f10 = width - max;
-                path3.lineTo(f10, 0.0f);
-                path3.quadTo(width, 0.0f, width, max);
-                float max2 = Math.max(max, f9);
-                float f11 = height - max;
-                float min2 = Math.min(f11, m18154i + m16655O4);
-                path3.lineTo(width, max2);
-                float m16655O6 = AbstractC1097nl.m16655O(2.0f);
-                float m16655O7 = AbstractC1097nl.m16655O(1.5f);
-                double d3 = m16655O6;
-                float m16655O8 = ((m16655O5 + width) - AbstractC1097nl.m16655O(2.0f)) + ((float) ((d3 / Math.sin(Math.atan2(m16655O4, m16655O5))) - d3));
-                float f12 = m16655O8 - width;
-                double d4 = f12;
-                float f13 = m18154i - max2;
-                float hypot2 = (float) Math.hypot(d4, f13);
-                float f14 = f12 / hypot2;
-                float f15 = f13 / hypot2;
-                float f16 = min2 - m18154i;
-                float hypot3 = (float) Math.hypot(d4, f16);
-                float f17 = (-f12) / hypot3;
-                float f18 = f16 / hypot3;
-                m31030A(path3, width, max2, 0.0f, 1.0f, f14, f15, m16655O7);
-                m31030A(path3, m16655O8, m18154i, f14, f15, f17, f18, m16655O6);
-                m31030A(path3, width, min2, f17, f18, 0.0f, 1.0f, m16655O7);
-                path3.lineTo(width, f11);
-                path3.quadTo(width, height, f10, height);
-                path3.lineTo(min, height);
-                float f19 = min * 2.0f;
-                path3.arcTo(0.0f, height - f19, f19, height, 90.0f, 90.0f, false);
-                path3.lineTo(0.0f, min);
-                path3.arcTo(0.0f, 0.0f, f19, f19, 180.0f, 90.0f, false);
-                path3.close();
-            }
-        }
-        this.f84884m1.offset(rectF.left, rectF.top, this.f84885n1);
-        int color = this.f83288G.getColor();
-        Paint paint = this.f84892u1;
-        paint.setColor(color);
-        paint.setAlpha((int) (Color.alpha(r1.getColor()) * f));
-        canvas.drawPath(this.f84885n1, paint);
     }
 
-    @Override // p000.xc5
-    /* renamed from: p */
-    public final void mo30437p(float f, float f2) {
-        this.f84889r1 = f2;
-        super.mo30437p(f, f2);
+    @Override // android.view.ViewGroup, android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        switch (this.f87589a) {
+            case 1:
+                super.dispatchDraw(canvas);
+                if (this.f87590b) {
+                    canvas.drawRect(AbstractC0361gm.m8796M(64.0f), getMeasuredHeight() - 1, getMeasuredWidth(), getMeasuredHeight(), w7e.f81699h0);
+                    break;
+                }
+                break;
+            default:
+                super.dispatchDraw(canvas);
+                break;
+        }
+    }
+
+    @Override // android.view.ViewGroup
+    public final boolean drawChild(Canvas canvas, View view, long j) {
+        switch (this.f87589a) {
+            case 0:
+                if (!(view instanceof dja) || !this.f87590b) {
+                    return super.drawChild(canvas, view, j);
+                }
+                dja djaVar = (dja) view;
+                canvas.save();
+                canvas.scale(0.8f, 0.8f);
+                canvas.translate(-AbstractC0361gm.m8796M(12.0f), AbstractC0361gm.m8796M(6.0f));
+                int color = djaVar.getTextPaint().getColor();
+                djaVar.getTextPaint().setColor(-1);
+                boolean drawChild = super.drawChild(canvas, view, j);
+                djaVar.getTextPaint().setColor(color);
+                canvas.restore();
+                return drawChild;
+            default:
+                return super.drawChild(canvas, view, j);
+        }
+    }
+
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        switch (this.f87589a) {
+            case 0:
+                Drawable drawable = (Drawable) this.f87594f;
+                RectF rectF = (RectF) this.f87592d;
+                if (this.f87590b) {
+                    canvas.save();
+                    int m8796M = AbstractC0361gm.m8796M(26.0f);
+                    canvas.translate(AbstractC0361gm.m8796M(5.0f), (getMeasuredHeight() - m8796M) / 2.0f);
+                    float f = m8796M;
+                    rectF.set(-AbstractC0361gm.m8796M(5.0f), 0.0f, getMeasuredWidth() - getPaddingEnd(), f);
+                    float f2 = f / 2.0f;
+                    canvas.drawRoundRect(rectF, f2, f2, (Paint) this.f87593e);
+                    canvas.translate(((getMeasuredWidth() - getPaddingEnd()) - AbstractC0361gm.m8796M(6.0f)) - drawable.getIntrinsicWidth(), AbstractC0361gm.m8796M(5.0f));
+                    drawable.draw(canvas);
+                    canvas.restore();
+                    break;
+                }
+                break;
+            default:
+                super.onDraw(canvas);
+                break;
+        }
+    }
+
+    @Override // android.view.View
+    public final void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo accessibilityNodeInfo) {
+        switch (this.f87589a) {
+            case 1:
+                super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
+                Switch r0 = (Switch) this.f87594f;
+                if (r0 != null) {
+                    accessibilityNodeInfo.setClassName("android.widget.Switch");
+                    accessibilityNodeInfo.setCheckable(true);
+                    accessibilityNodeInfo.setChecked(r0.f53828h);
+                    StringBuilder sb = new StringBuilder();
+                    sb.append((Object) ((TextView) this.f87592d).getText());
+                    sb.append("\n");
+                    sb.append((Object) ((TextView) this.f87593e).getText());
+                    sb.append("\n");
+                    sb.append(x96.m31732M0(r0.f53828h ? 2131747457 : 2131747459, null));
+                    accessibilityNodeInfo.setText(sb.toString());
+                    break;
+                }
+                break;
+            default:
+                super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
+                break;
+        }
+    }
+
+    @Override // android.widget.FrameLayout, android.view.ViewGroup, android.view.View
+    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
+        switch (this.f87589a) {
+            case 0:
+                super.onLayout(z, i, i2, i3, i4);
+                ((Paint) this.f87593e).setShader(new LinearGradient(0.0f, 0.0f, getMeasuredWidth(), 0.0f, new int[]{-9071617, -5999873}, new float[]{0.0f, 1.0f}, Shader.TileMode.CLAMP));
+                break;
+            default:
+                super.onLayout(z, i, i2, i3, i4);
+                break;
+        }
+    }
+
+    public xv1(Activity activity) {
+        super(activity);
+        this.f87592d = new RectF();
+        this.f87593e = new Paint(1);
+        this.f87590b = false;
+        dja djaVar = new dja(activity);
+        this.f87591c = djaVar;
+        addView(djaVar, zch.m33987c(-1.0f, -1));
+        setWillNotDraw(false);
+        Drawable drawable = activity.getDrawable(R.drawable.msg_mini_close_tooltip);
+        this.f87594f = drawable;
+        drawable.setBounds(0, 0, drawable.getIntrinsicWidth(), drawable.getIntrinsicHeight());
+        setClipToPadding(false);
+        setClipChildren(false);
+        pjh.m23046a(this);
     }
 }

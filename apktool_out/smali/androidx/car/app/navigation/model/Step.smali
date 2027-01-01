@@ -1,6 +1,6 @@
 .class public final Landroidx/car/app/navigation/model/Step;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
@@ -78,7 +78,7 @@
 
     .line 5
     .line 6
-    invoke-static {p2}, Lerd;->a(Ljava/util/List;)Ljava/util/List;
+    invoke-static {p2}, Lmjg;->a(Ljava/util/List;)Ljava/util/List;
 
     .line 7
     .line 8
@@ -90,11 +90,11 @@
 
     .line 11
     .line 12
-    sget-object p1, Ls91;->b:Ls91;
+    sget-object p1, Lfa1;->b:Lfa1;
 
     .line 13
     .line 14
-    invoke-virtual {p1, p3}, Ls91;->b(Landroidx/car/app/model/CarIcon;)V
+    invoke-virtual {p1, p3}, Lfa1;->b(Landroidx/car/app/model/CarIcon;)V
 
     .line 15
     .line 16

@@ -1,236 +1,134 @@
-.class public final Lwfb;
-.super Landroid/text/style/ReplacementSpan;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public abstract Lwfb;
+.super Lorg/telegram/tgnet/TLObject;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public a:F
+.field public content:Lxqc;
 
-.field public final synthetic b:Ljava/lang/String;
+.field public description:Ljava/lang/String;
 
-.field public final synthetic c:I
+.field public document:Lorg/telegram/tgnet/TLRPC$Document;
 
-.field public final synthetic d:Landroid/graphics/Paint;
+.field public id:Ljava/lang/String;
+
+.field public photo:Lorg/telegram/tgnet/TLRPC$Photo;
+
+.field public query_id:J
+
+.field public send_message:Lkfb;
+
+.field public thumb:Lxqc;
+
+.field public title:Ljava/lang/String;
+
+.field public transcribed:Z
+
+.field public transcription_timestamps:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Lqhc;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public type:Ljava/lang/String;
+
+.field public url:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(ILandroid/graphics/Paint;Ljava/lang/String;)V
-    .locals 0
+.method public static a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lwfb;
+    .locals 2
 
     .line 1
-    iput-object p3, p0, Lwfb;->b:Ljava/lang/String;
+    const v0, -0x6d37930d
 
     .line 2
     .line 3
-    iput p1, p0, Lwfb;->c:I
-
     .line 4
+    if-eq p1, v0, :cond_2
+
     .line 5
-    iput-object p2, p0, Lwfb;->d:Landroid/graphics/Paint;
-
     .line 6
-    .line 7
-    invoke-direct {p0}, Landroid/text/style/ReplacementSpan;-><init>()V
-
-    .line 8
-    .line 9
-    .line 10
-    return-void
-.end method
-
-
-# virtual methods
-.method public final draw(Landroid/graphics/Canvas;Ljava/lang/CharSequence;IIFIIILandroid/graphics/Paint;)V
-    .locals 13
-
-    .line 1
-    move-object/from16 v0, p9
-
-    .line 2
-    .line 3
-    add-int v1, p6, p8
-
-    .line 4
-    .line 5
-    int-to-float v1, v1
-
-    .line 6
-    const/high16 v2, 0x40000000    # 2.0f
+    const v0, 0x11965f3a
 
     .line 7
     .line 8
-    div-float/2addr v1, v2
-
     .line 9
-    const/high16 v3, 0x41980000    # 19.0f
+    if-eq p1, v0, :cond_1
 
     .line 10
     .line 11
-    invoke-static {v3}, Lnl;->M(F)I
+    const v0, 0x17db940b
 
     .line 12
     .line 13
     .line 14
-    move-result v3
+    if-eq p1, v0, :cond_0
 
     .line 15
-    int-to-float v3, v3
-
     .line 16
-    iget v4, p0, Lwfb;->c:I
+    const/4 v0, 0x0
 
     .line 17
+    goto :goto_0
+
     .line 18
-    invoke-virtual {v0, v4}, Landroid/graphics/Paint;->setColor(I)V
+    :cond_0
+    new-instance v0, Lyfb;
 
     .line 19
     .line 20
-    .line 21
-    div-float v10, v3, v2
+    invoke-direct {v0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
+    .line 21
     .line 22
     .line 23
-    sub-float v7, v1, v10
+    goto :goto_0
 
     .line 24
+    :cond_1
+    new-instance v0, Lzfb;
+
     .line 25
-    iget v2, p0, Lwfb;->a:F
-
     .line 26
-    .line 27
-    add-float v2, p5, v2
+    invoke-direct {v0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
+    .line 27
     .line 28
     .line 29
-    const v3, 0x413547ae    # 11.33f
+    goto :goto_0
 
     .line 30
+    :cond_2
+    new-instance v0, Lxfb;
+
     .line 31
     .line 32
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-direct {v0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 33
     .line 34
     .line 35
-    move-result v3
+    :goto_0
+    const-string v1, "BotInlineResult"
 
     .line 36
-    int-to-float v3, v3
-
     .line 37
-    add-float v8, v2, v3
+    invoke-static {v1, v0, p0, p1, p2}, Lorg/telegram/tgnet/TLObject;->TLdeserialize(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
 
     .line 38
     .line 39
-    add-float v9, v1, v10
-
     .line 40
+    move-result-object p0
+
     .line 41
-    iget-object v12, p0, Lwfb;->d:Landroid/graphics/Paint;
+    check-cast p0, Lwfb;
 
     .line 42
     .line 43
-    move v11, v10
-
-    .line 44
-    move-object v5, p1
-
-    .line 45
-    move/from16 v6, p5
-
-    .line 46
-    .line 47
-    invoke-virtual/range {v5 .. v12}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
-
-    .line 48
-    .line 49
-    .line 50
-    const v1, 0x40b51eb8    # 5.66f
-
-    .line 51
-    .line 52
-    .line 53
-    invoke-static {v1}, Lnl;->O(F)F
-
-    .line 54
-    .line 55
-    .line 56
-    move-result v1
-
-    .line 57
-    add-float v1, v1, p5
-
-    .line 58
-    .line 59
-    const/high16 v2, 0x40c00000    # 6.0f
-
-    .line 60
-    .line 61
-    invoke-static {v2}, Lnl;->M(F)I
-
-    .line 62
-    .line 63
-    .line 64
-    move-result v2
-
-    .line 65
-    sub-int v2, p8, v2
-
-    .line 66
-    .line 67
-    int-to-float v2, v2
-
-    .line 68
-    iget-object p0, p0, Lwfb;->b:Ljava/lang/String;
-
-    .line 69
-    .line 70
-    invoke-virtual {p1, p0, v1, v2, v0}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    .line 71
-    .line 72
-    .line 73
-    return-void
-.end method
-
-.method public final getSize(Landroid/graphics/Paint;Ljava/lang/CharSequence;IILandroid/graphics/Paint$FontMetricsInt;)I
-    .locals 0
-
-    .line 1
-    const p2, 0x413547ae    # 11.33f
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-static {p2}, Lnl;->O(F)F
-
-    .line 5
-    .line 6
-    .line 7
-    move-result p2
-
-    .line 8
-    iget-object p3, p0, Lwfb;->b:Ljava/lang/String;
-
-    .line 9
-    .line 10
-    invoke-virtual {p1, p3}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
-
-    .line 11
-    .line 12
-    .line 13
-    move-result p1
-
-    .line 14
-    iput p1, p0, Lwfb;->a:F
-
-    .line 15
-    .line 16
-    add-float/2addr p2, p1
-
-    .line 17
-    float-to-int p0, p2
-
-    .line 18
-    return p0
+    return-object p0
 .end method

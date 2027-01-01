@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/tl/TL_iv$inputPageBlockMap;
 .super Lorg/telegram/tgnet/tl/TL_iv$PageBlock;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -19,7 +19,7 @@
 
 
 # instance fields
-.field public geo:Lorg/telegram/tgnet/TLRPC$InputGeoPoint;
+.field public geo:Lwsb;
 
 .field public h:I
 
@@ -55,7 +55,7 @@
     move-result v0
 
     .line 5
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$InputGeoPoint;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$InputGeoPoint;
+    invoke-static {p1, v0, p2}, Lwsb;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lwsb;
 
     .line 6
     .line 7
@@ -63,7 +63,7 @@
     move-result-object v0
 
     .line 9
-    iput-object v0, p0, Lorg/telegram/tgnet/tl/TL_iv$inputPageBlockMap;->geo:Lorg/telegram/tgnet/TLRPC$InputGeoPoint;
+    iput-object v0, p0, Lorg/telegram/tgnet/tl/TL_iv$inputPageBlockMap;->geo:Lwsb;
 
     .line 10
     .line 11
@@ -111,7 +111,7 @@
     move-result v0
 
     .line 33
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/tl/TL_iv$PageCaption;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/tl/TL_iv$PageCaption;
+    invoke-static {p1, v0, p2}, Ly5c;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Ly5c;
 
     .line 34
     .line 35
@@ -119,7 +119,7 @@
     move-result-object p1
 
     .line 37
-    iput-object p1, p0, Lorg/telegram/tgnet/tl/TL_iv$PageBlock;->caption:Lorg/telegram/tgnet/tl/TL_iv$PageCaption;
+    iput-object p1, p0, Lorg/telegram/tgnet/tl/TL_iv$PageBlock;->caption:Ly5c;
 
     .line 38
     .line 39
@@ -140,7 +140,7 @@
     .line 5
     .line 6
     .line 7
-    iget-object v0, p0, Lorg/telegram/tgnet/tl/TL_iv$inputPageBlockMap;->geo:Lorg/telegram/tgnet/TLRPC$InputGeoPoint;
+    iget-object v0, p0, Lorg/telegram/tgnet/tl/TL_iv$inputPageBlockMap;->geo:Lwsb;
 
     .line 8
     .line 9
@@ -176,11 +176,11 @@
     .line 25
     .line 26
     .line 27
-    iget-object p0, p0, Lorg/telegram/tgnet/tl/TL_iv$PageBlock;->caption:Lorg/telegram/tgnet/tl/TL_iv$PageCaption;
+    iget-object p0, p0, Lorg/telegram/tgnet/tl/TL_iv$PageBlock;->caption:Ly5c;
 
     .line 28
     .line 29
-    invoke-virtual {p0, p1}, Lorg/telegram/tgnet/tl/TL_iv$PageCaption;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    invoke-virtual {p0, p1}, Ly5c;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
     .line 30
     .line 31

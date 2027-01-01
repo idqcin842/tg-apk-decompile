@@ -1,176 +1,164 @@
 .class public final Ly75;
-.super Landroid/animation/AnimatorListenerAdapter;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ltm7;
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final synthetic a:J
 
-.field public final synthetic b:Lz75;
+.field public final synthetic b:Lorg/telegram/ui/LaunchActivity;
+
+.field public final synthetic c:Lh5;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lz75;B)V
+.method public constructor <init>(JLorg/telegram/ui/LaunchActivity;Lh5;)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Ly75;->a:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Ly75;->b:Lz75;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+    iput-wide p1, p0, Ly75;->a:J
 
+    .line 5
     .line 6
+    iput-object p3, p0, Ly75;->b:Lorg/telegram/ui/LaunchActivity;
+
     .line 7
     .line 8
+    iput-object p4, p0, Ly75;->c:Lh5;
+
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final onAnimationEnd(Landroid/animation/Animator;)V
-    .locals 4
+.method public final varargs didReceivedNotification(II[Ljava/lang/Object;)V
+    .locals 6
 
     .line 1
-    iget-byte v0, p0, Ly75;->a:B
+    invoke-static {}, Lorg/telegram/messenger/voip/VoIPService;->getSharedInstance()Lorg/telegram/messenger/voip/VoIPService;
 
     .line 2
     .line 3
-    const/4 v1, 0x0
-
     .line 4
-    const/4 v2, 0x0
+    move-result-object p1
 
     .line 5
-    iget-object v3, p0, Ly75;->b:Lz75;
+    if-eqz p1, :cond_0
 
     .line 6
     .line 7
-    packed-switch v0, :pswitch_data_0
+    invoke-static {}, Lxm7;->e()Lxm7;
 
     .line 8
     .line 9
     .line 10
-    iput-object v2, v3, Lz75;->C0:Landroid/animation/ValueAnimator;
+    move-result-object p1
 
     .line 11
+    sget p2, Lxm7;->v2:I
+
     .line 12
-    const/high16 p0, 0x3f800000    # 1.0f
-
     .line 13
-    .line 14
-    iput p0, v3, Lz75;->z0:F
+    invoke-virtual {p1, p0, p2}, Lxm7;->n(Ltm7;I)V
 
+    .line 14
     .line 15
     .line 16
-    iput v1, v3, Lz75;->s0:F
+    invoke-static {}, Lorg/telegram/messenger/voip/VoIPService;->getSharedInstance()Lorg/telegram/messenger/voip/VoIPService;
 
     .line 17
     .line 18
-    iput v1, v3, Lz75;->t0:F
-
     .line 19
+    move-result-object p1
+
     .line 20
-    invoke-virtual {v3}, Landroid/view/View;->invalidate()V
+    if-eqz p1, :cond_0
 
     .line 21
     .line 22
-    .line 23
-    return-void
+    iget-object p1, p1, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lga2;
 
+    .line 23
     .line 24
-    :pswitch_0
-    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationEnd(Landroid/animation/Animator;)V
+    if-eqz p1, :cond_0
 
     .line 25
     .line 26
+    iget-object p1, p1, Lga2;->b:Lrpb;
+
     .line 27
-    iput-object v2, v3, Lz75;->K0:Landroid/animation/ValueAnimator;
-
     .line 28
+    if-eqz p1, :cond_0
+
     .line 29
-    iput v1, v3, Lz75;->J0:F
-
     .line 30
-    .line 31
-    invoke-virtual {v3}, Landroid/view/View;->invalidate()V
+    iget-wide p1, p1, Lrpb;->id:J
 
+    .line 31
     .line 32
+    iget-wide v0, p0, Ly75;->a:J
+
     .line 33
     .line 34
-    return-void
+    cmp-long p1, p1, v0
 
     .line 35
-    :pswitch_1
-    iput-object v2, v3, Lz75;->O0:Landroid/animation/ValueAnimator;
-
     .line 36
+    if-nez p1, :cond_0
+
     .line 37
-    iget-object p0, v3, Lz75;->E:Lx65;
-
     .line 38
-    .line 39
-    const/4 p1, 0x0
+    iget-object p1, p0, Ly75;->b:Lorg/telegram/ui/LaunchActivity;
 
+    .line 39
     .line 40
-    iput-boolean p1, p0, Lx65;->F:Z
+    invoke-virtual {p1}, Landroid/app/Activity;->isFinishing()Z
 
     .line 41
     .line 42
-    iget-object p0, v3, Lz75;->F:Lx65;
-
     .line 43
+    move-result p1
+
     .line 44
-    if-eqz p0, :cond_1
+    if-nez p1, :cond_0
 
     .line 45
     .line 46
-    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    const/4 v4, 0x0
 
     .line 47
-    .line 48
-    .line 49
-    move-result-object p0
+    const/4 v5, 0x0
 
+    .line 48
+    iget-object v0, p0, Ly75;->b:Lorg/telegram/ui/LaunchActivity;
+
+    .line 49
     .line 50
-    if-eqz p0, :cond_0
+    iget-object v1, p0, Ly75;->c:Lh5;
 
     .line 51
     .line 52
-    iget-object p0, v3, Lz75;->F:Lx65;
+    const/4 v2, 0x0
 
     .line 53
+    const/4 v3, 0x0
+
     .line 54
-    invoke-virtual {v3, p0}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+    invoke-static/range {v0 .. v5}, Lv85;->O0(Lorg/telegram/ui/LaunchActivity;Lh5;Lkjb;Lgub;ZLjava/lang/String;)V
 
     .line 55
     .line 56
     .line 57
-    iget-object p0, v3, Lz75;->F:Lx65;
-
-    .line 58
-    .line 59
-    invoke-virtual {p0}, Lx65;->e()V
-
-    .line 60
-    .line 61
-    .line 62
     :cond_0
-    iput-object v2, v3, Lz75;->F:Lx65;
-
-    .line 63
-    .line 64
-    :cond_1
     return-void
-
-    .line 65
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

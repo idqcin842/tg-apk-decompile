@@ -1,55 +1,39 @@
 package p000;
 
-import android.graphics.Paint;
-import android.view.View;
-import org.telegram.messenger.ImageReceiver;
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class w8b {
+public final class w8b extends AnimatorListenerAdapter {
 
     /* renamed from: a */
-    public View f79883a;
+    public final /* synthetic */ byte f82190a;
 
     /* renamed from: b */
-    public ImageReceiver f79884b;
+    public final /* synthetic */ y8b f82191b;
 
-    /* renamed from: c */
-    public ImageReceiver f79885c;
+    public /* synthetic */ w8b(y8b y8bVar, byte b) {
+        this.f82190a = b;
+        this.f82191b = y8bVar;
+    }
 
-    /* renamed from: d */
-    public mz8 f79886d;
-
-    /* renamed from: e */
-    public u8b f79887e;
-
-    /* renamed from: f */
-    public t8b f79888f;
-
-    /* renamed from: g */
-    public View f79889g;
-
-    /* renamed from: h */
-    public float f79890h;
-
-    /* renamed from: i */
-    public float f79891i;
-
-    /* renamed from: j */
-    public Paint f79892j;
-
-    /* renamed from: k */
-    public float f79893k;
-
-    /* renamed from: l */
-    public ImageReceiver f79894l;
-
-    /* renamed from: m */
-    public d3b f79895m;
-
-    /* renamed from: n */
-    public boolean f79896n;
-
-    /* renamed from: o */
-    public int f79897o;
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        byte b = this.f82190a;
+        y8b y8bVar = this.f82191b;
+        switch (b) {
+            case 0:
+                k9b k9bVar = y8bVar.f88757m0;
+                k9bVar.f36659b0 = 0.0f;
+                k9bVar.m14254V();
+                break;
+            default:
+                k9b k9bVar2 = y8bVar.f88757m0;
+                k9bVar2.f36656a0 = 0.0f;
+                k9bVar2.f36665d0 = 0.0f;
+                k9bVar2.m14254V();
+                break;
+        }
+    }
 }

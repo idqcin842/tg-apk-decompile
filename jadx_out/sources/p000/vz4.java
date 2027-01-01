@@ -1,23 +1,13 @@
 package p000;
 
-import java.util.LinkedHashMap;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
 public final class vz4 {
 
     /* renamed from: a */
-    public int f78460a;
+    public final v1b f80333a;
 
-    /* renamed from: b */
-    public boolean f78461b;
-
-    /* renamed from: c */
-    public boolean f78462c;
-
-    /* renamed from: d */
-    public long f78463d;
-
-    /* renamed from: e */
-    public Object f78464e = new LinkedHashMap();
+    public vz4(v1b v1bVar) {
+        this.f80333a = v1bVar;
+    }
 }

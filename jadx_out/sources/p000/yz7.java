@@ -1,41 +1,104 @@
 package p000;
 
-import org.telegram.p006ui.C1299p;
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_account;
+import android.text.Editable;
+import android.text.TextWatcher;
+import org.telegram.p006ui.Components.EditTextBoldCursor;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class yz7 implements q08 {
+public final class yz7 implements TextWatcher {
 
     /* renamed from: a */
-    public final /* synthetic */ C1299p f88603a;
+    public final /* synthetic */ byte f91653a;
 
-    public yz7(C1299p c1299p) {
-        this.f88603a = c1299p;
-    }
-
-    @Override // p000.q08
-    /* renamed from: c */
-    public final boolean mo76c(String str, String str2, boolean z, TLRPC.TL_inputPaymentCredentialsGooglePay tL_inputPaymentCredentialsGooglePay, TLRPC.TL_paymentSavedCredentialsCard tL_paymentSavedCredentialsCard) {
-        return false;
-    }
-
-    @Override // p000.q08
-    /* renamed from: d */
-    public final void mo77d(TLRPC.TL_payments_validateRequestedInfo tL_payments_validateRequestedInfo) {
-        C1299p c1299p = this.f88603a;
-        c1299p.f54704J0 = tL_payments_validateRequestedInfo;
-        c1299p.m20625H0(tL_payments_validateRequestedInfo.info);
-    }
-
-    @Override // p000.q08
-    /* renamed from: a */
-    public final void mo74a(TL_account.Password password) {
-    }
-
-    @Override // p000.q08
     /* renamed from: b */
-    public final void mo75b() {
+    public final /* synthetic */ EditTextBoldCursor f91654b;
+
+    /* renamed from: c */
+    public final /* synthetic */ String f91655c;
+
+    /* renamed from: d */
+    public final /* synthetic */ v08 f91656d;
+
+    public /* synthetic */ yz7(v08 v08Var, EditTextBoldCursor editTextBoldCursor, String str, byte b) {
+        this.f91653a = b;
+        this.f91656d = v08Var;
+        this.f91654b = editTextBoldCursor;
+        this.f91655c = str;
+    }
+
+    @Override // android.text.TextWatcher
+    public final void afterTextChanged(Editable editable) {
+        boolean z;
+        byte b = this.f91653a;
+        String str = this.f91655c;
+        EditTextBoldCursor editTextBoldCursor = this.f91654b;
+        v08 v08Var = this.f91656d;
+        switch (b) {
+            case 0:
+                v08Var.m29617X0(editTextBoldCursor, str, editable, false);
+                break;
+            case 1:
+                int intValue = ((Integer) editTextBoldCursor.getTag()).intValue();
+                int i = 0;
+                while (true) {
+                    if (i < editable.length()) {
+                        char charAt = editable.charAt(i);
+                        if ((charAt < '0' || charAt > '9') && ((charAt < 'a' || charAt > 'z') && !((charAt >= 'A' && charAt <= 'Z') || charAt == ' ' || charAt == '\'' || charAt == ',' || charAt == '.' || charAt == '&' || charAt == '-' || charAt == '/'))) {
+                            z = true;
+                        } else {
+                            i++;
+                        }
+                    } else {
+                        z = false;
+                    }
+                }
+                if (z && !v08Var.f77266y0) {
+                    editTextBoldCursor.setErrorText(x96.m31732M0(2131747014, null));
+                    break;
+                } else {
+                    v08Var.f77263x0[intValue] = z;
+                    v08Var.m29617X0(editTextBoldCursor, str, editable, false);
+                    break;
+                }
+                break;
+            default:
+                v08Var.m29617X0(editTextBoldCursor, str, editable, false);
+                break;
+        }
+    }
+
+    @Override // android.text.TextWatcher
+    public final void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+        byte b = this.f91653a;
+    }
+
+    @Override // android.text.TextWatcher
+    public final void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+        byte b = this.f91653a;
+    }
+
+    /* renamed from: a */
+    private final void m33355a(int i, int i2, int i3, CharSequence charSequence) {
+    }
+
+    /* renamed from: b */
+    private final void m33356b(int i, int i2, int i3, CharSequence charSequence) {
+    }
+
+    /* renamed from: c */
+    private final void m33357c(int i, int i2, int i3, CharSequence charSequence) {
+    }
+
+    /* renamed from: d */
+    private final void m33358d(int i, int i2, int i3, CharSequence charSequence) {
+    }
+
+    /* renamed from: e */
+    private final void m33359e(int i, int i2, int i3, CharSequence charSequence) {
+    }
+
+    /* renamed from: f */
+    private final void m33360f(int i, int i2, int i3, CharSequence charSequence) {
     }
 }

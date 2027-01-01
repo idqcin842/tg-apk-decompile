@@ -1,202 +1,433 @@
-.class public abstract Lxv4;
-.super Landroid/widget/FrameLayout;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Lxv4;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Landroid/widget/LinearLayout;
+.field public final a:Lorg/telegram/tgnet/TLRPC$TL_premiumGiftOption;
 
-.field public b:F
+.field public final b:Lu8c;
 
-.field public final c:Landroid/graphics/Rect;
+.field public final c:Lu8c;
 
-.field public final d:Landroid/graphics/Rect;
+.field public d:I
 
-.field public final e:Landroid/graphics/Paint;
+.field public e:J
+
+.field public f:J
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;)V
-    .locals 4
+.method public constructor <init>(Lorg/telegram/tgnet/TLRPC$TL_premiumGiftOption;)V
+    .locals 0
+
+    .line 19
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 20
+    iput-object p1, p0, Lxv4;->a:Lorg/telegram/tgnet/TLRPC$TL_premiumGiftOption;
+
+    const/4 p1, 0x0
+
+    .line 21
+    iput-object p1, p0, Lxv4;->b:Lu8c;
+
+    .line 22
+    iput-object p1, p0, Lxv4;->c:Lu8c;
+
+    return-void
+.end method
+
+.method public constructor <init>(Lu8c;Lu8c;)V
+    .locals 1
 
     .line 1
-    invoke-direct {p0, p1}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    new-instance v0, Landroid/graphics/Rect;
+    const/4 v0, 0x0
 
     .line 5
-    .line 6
-    invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
+    iput-object v0, p0, Lxv4;->a:Lorg/telegram/tgnet/TLRPC$TL_premiumGiftOption;
 
+    .line 6
     .line 7
+    iput-object p1, p0, Lxv4;->b:Lu8c;
+
     .line 8
     .line 9
-    iput-object v0, p0, Lxv4;->c:Landroid/graphics/Rect;
+    invoke-static {p2}, Ltj8;->A(Ljava/lang/Object;)Z
 
     .line 10
     .line 11
-    new-instance v0, Landroid/graphics/Rect;
-
     .line 12
+    move-result p1
+
     .line 13
-    invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
+    if-nez p1, :cond_0
 
     .line 14
     .line 15
+    move-object p2, v0
+
     .line 16
-    iput-object v0, p0, Lxv4;->d:Landroid/graphics/Rect;
+    :cond_0
+    iput-object p2, p0, Lxv4;->c:Lu8c;
 
     .line 17
     .line 18
-    new-instance v0, Landroid/graphics/Paint;
-
-    .line 19
-    .line 20
-    const/4 v1, 0x1
-
-    .line 21
-    invoke-direct {v0, v1}, Landroid/graphics/Paint;-><init>(I)V
-
-    .line 22
-    .line 23
-    .line 24
-    iput-object v0, p0, Lxv4;->e:Landroid/graphics/Paint;
-
-    .line 25
-    .line 26
-    const/high16 v0, 0x41000000    # 8.0f
-
-    .line 27
-    .line 28
-    invoke-static {v0}, Lnl;->M(F)I
-
-    .line 29
-    .line 30
-    .line 31
-    move-result v1
-
-    .line 32
-    invoke-static {v0}, Lnl;->M(F)I
-
-    .line 33
-    .line 34
-    .line 35
-    move-result v2
-
-    .line 36
-    invoke-static {v0}, Lnl;->M(F)I
-
-    .line 37
-    .line 38
-    .line 39
-    move-result v3
-
-    .line 40
-    invoke-static {v0}, Lnl;->M(F)I
-
-    .line 41
-    .line 42
-    .line 43
-    move-result v0
-
-    .line 44
-    invoke-virtual {p0, v1, v2, v3, v0}, Landroid/view/View;->setPadding(IIII)V
-
-    .line 45
-    .line 46
-    .line 47
-    new-instance v0, Landroid/widget/LinearLayout;
-
-    .line 48
-    .line 49
-    invoke-direct {v0, p1}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
-
-    .line 50
-    .line 51
-    .line 52
-    iput-object v0, p0, Lxv4;->a:Landroid/widget/LinearLayout;
-
-    .line 53
-    .line 54
-    const/4 p1, 0x0
-
-    .line 55
-    invoke-virtual {v0, p1}, Landroid/widget/LinearLayout;->setOrientation(I)V
-
-    .line 56
-    .line 57
-    .line 58
-    const/4 p1, -0x1
-
-    .line 59
-    const/high16 v1, -0x40800000    # -1.0f
-
-    .line 60
-    .line 61
-    invoke-static {v1, p1}, Lame;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
-
-    .line 62
-    .line 63
-    .line 64
-    move-result-object p1
-
-    .line 65
-    invoke-virtual {p0, v0, p1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
-
-    .line 66
-    .line 67
-    .line 68
     return-void
 .end method
 
 
 # virtual methods
-.method public setLensVisibility(F)V
+.method public final a()Ljava/lang/String;
     .locals 1
 
     .line 1
-    iput p1, p0, Lxv4;->b:F
+    iget-object v0, p0, Lxv4;->a:Lorg/telegram/tgnet/TLRPC$TL_premiumGiftOption;
 
     .line 2
     .line 3
-    const/high16 v0, 0x40e00000    # 7.0f
+    if-eqz v0, :cond_0
 
     .line 4
     .line 5
-    mul-float/2addr p1, v0
+    invoke-static {}, Luy0;->b()V
 
     .line 6
-    invoke-static {p1}, Lnl;->M(F)I
-
     .line 7
     .line 8
-    .line 9
-    move-result p1
+    iget-object p0, v0, Lorg/telegram/tgnet/TLRPC$TL_premiumGiftOption;->currency:Ljava/lang/String;
 
+    .line 9
     .line 10
-    iget-object v0, p0, Lxv4;->c:Landroid/graphics/Rect;
+    return-object p0
 
     .line 11
+    :cond_0
+    iget-object p0, p0, Lxv4;->b:Lu8c;
+
     .line 12
-    iget-object p0, p0, Lxv4;->d:Landroid/graphics/Rect;
-
     .line 13
-    .line 14
-    invoke-virtual {p0, v0}, Landroid/graphics/Rect;->set(Landroid/graphics/Rect;)V
+    if-eqz p0, :cond_1
 
+    .line 14
     .line 15
+    invoke-static {}, Luy0;->b()V
+
     .line 16
     .line 17
-    neg-int p1, p1
-
     .line 18
-    invoke-virtual {p0, p1, p1}, Landroid/graphics/Rect;->inset(II)V
+    iget-object p0, p0, Lu8c;->currency:Ljava/lang/String;
 
     .line 19
     .line 20
+    return-object p0
+
     .line 21
-    return-void
+    :cond_1
+    const-string p0, ""
+
+    .line 22
+    .line 23
+    return-object p0
+.end method
+
+.method public final b()I
+    .locals 4
+
+    .line 1
+    iget v0, p0, Lxv4;->d:I
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_1
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Lxv4;->e()J
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-wide v0
+
+    .line 9
+    const-wide/16 v2, 0x0
+
+    .line 10
+    .line 11
+    cmp-long v0, v0, v2
+
+    .line 12
+    .line 13
+    if-nez v0, :cond_0
+
+    .line 14
+    .line 15
+    const/4 p0, 0x0
+
+    .line 16
+    return p0
+
+    .line 17
+    :cond_0
+    iget-wide v0, p0, Lxv4;->f:J
+
+    .line 18
+    .line 19
+    cmp-long v0, v0, v2
+
+    .line 20
+    .line 21
+    if-eqz v0, :cond_1
+
+    .line 22
+    .line 23
+    invoke-virtual {p0}, Lxv4;->e()J
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-wide v0
+
+    .line 27
+    long-to-double v0, v0
+
+    .line 28
+    iget-wide v2, p0, Lxv4;->f:J
+
+    .line 29
+    .line 30
+    long-to-double v2, v2
+
+    .line 31
+    div-double/2addr v0, v2
+
+    .line 32
+    const-wide/high16 v2, 0x3ff0000000000000L    # 1.0
+
+    .line 33
+    .line 34
+    sub-double/2addr v2, v0
+
+    .line 35
+    const-wide/high16 v0, 0x4059000000000000L    # 100.0
+
+    .line 36
+    .line 37
+    mul-double/2addr v2, v0
+
+    .line 38
+    double-to-int v0, v2
+
+    .line 39
+    iput v0, p0, Lxv4;->d:I
+
+    .line 40
+    .line 41
+    if-nez v0, :cond_1
+
+    .line 42
+    .line 43
+    const/4 v0, -0x1
+
+    .line 44
+    iput v0, p0, Lxv4;->d:I
+
+    .line 45
+    .line 46
+    :cond_1
+    iget p0, p0, Lxv4;->d:I
+
+    .line 47
+    .line 48
+    return p0
+.end method
+
+.method public final c()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lxv4;->a:Lorg/telegram/tgnet/TLRPC$TL_premiumGiftOption;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    iget p0, v0, Lorg/telegram/tgnet/TLRPC$TL_premiumGiftOption;->months:I
+
+    .line 6
+    .line 7
+    return p0
+
+    .line 8
+    :cond_0
+    iget-object p0, p0, Lxv4;->b:Lu8c;
+
+    .line 9
+    .line 10
+    if-eqz p0, :cond_1
+
+    .line 11
+    .line 12
+    iget p0, p0, Lu8c;->months:I
+
+    .line 13
+    .line 14
+    return p0
+
+    .line 15
+    :cond_1
+    const/4 p0, 0x1
+
+    .line 16
+    return p0
+.end method
+
+.method public final d()J
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lxv4;->a:Lorg/telegram/tgnet/TLRPC$TL_premiumGiftOption;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-static {}, Luy0;->b()V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-wide v0, v0, Lorg/telegram/tgnet/TLRPC$TL_premiumGiftOption;->amount:J
+
+    .line 9
+    .line 10
+    return-wide v0
+
+    .line 11
+    :cond_0
+    iget-object p0, p0, Lxv4;->b:Lu8c;
+
+    .line 12
+    .line 13
+    if-eqz p0, :cond_1
+
+    .line 14
+    .line 15
+    invoke-static {}, Luy0;->b()V
+
+    .line 16
+    .line 17
+    .line 18
+    iget-wide v0, p0, Lu8c;->amount:J
+
+    .line 19
+    .line 20
+    return-wide v0
+
+    .line 21
+    :cond_1
+    const-wide/16 v0, 0x0
+
+    .line 22
+    .line 23
+    return-wide v0
+.end method
+
+.method public final e()J
+    .locals 4
+
+    .line 1
+    iget-wide v0, p0, Lxv4;->e:J
+
+    .line 2
+    .line 3
+    const-wide/16 v2, 0x0
+
+    .line 4
+    .line 5
+    cmp-long v0, v0, v2
+
+    .line 6
+    .line 7
+    if-nez v0, :cond_0
+
+    .line 8
+    .line 9
+    invoke-virtual {p0}, Lxv4;->d()J
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-wide v0
+
+    .line 13
+    cmp-long v2, v0, v2
+
+    .line 14
+    .line 15
+    if-eqz v2, :cond_0
+
+    .line 16
+    .line 17
+    invoke-virtual {p0}, Lxv4;->c()I
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v2
+
+    .line 21
+    int-to-long v2, v2
+
+    .line 22
+    div-long/2addr v0, v2
+
+    .line 23
+    iput-wide v0, p0, Lxv4;->e:J
+
+    .line 24
+    .line 25
+    :cond_0
+    iget-wide v0, p0, Lxv4;->e:J
+
+    .line 26
+    .line 27
+    return-wide v0
+.end method
+
+.method public final f()J
+    .locals 2
+
+    .line 1
+    iget-object p0, p0, Lxv4;->c:Lu8c;
+
+    .line 2
+    .line 3
+    if-eqz p0, :cond_0
+
+    .line 4
+    .line 5
+    iget-wide v0, p0, Lu8c;->amount:J
+
+    .line 6
+    .line 7
+    return-wide v0
+
+    .line 8
+    :cond_0
+    const-wide/16 v0, 0x0
+
+    .line 9
+    .line 10
+    return-wide v0
 .end method

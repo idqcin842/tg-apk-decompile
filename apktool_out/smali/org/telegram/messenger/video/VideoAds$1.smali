@@ -1,6 +1,6 @@
 .class Lorg/telegram/messenger/video/VideoAds$1;
 .super Lorg/telegram/messenger/video/VideoAds$AdLayout;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -19,7 +19,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lorg/telegram/messenger/video/VideoAds;Landroid/content/Context;Lckb;)V
+.method public constructor <init>(Lorg/telegram/messenger/video/VideoAds;Landroid/content/Context;Ls7e;)V
     .locals 0
 
     .line 1
@@ -27,7 +27,7 @@
 
     .line 2
     .line 3
-    invoke-direct {p0, p2, p3}, Lorg/telegram/messenger/video/VideoAds$AdLayout;-><init>(Landroid/content/Context;Lckb;)V
+    invoke-direct {p0, p2, p3}, Lorg/telegram/messenger/video/VideoAds$AdLayout;-><init>(Landroid/content/Context;Ls7e;)V
 
     .line 4
     .line 5
@@ -48,7 +48,7 @@
     .locals 2
 
     .line 1
-    invoke-super {p0}, Lwy0;->updatePosition()V
+    invoke-super {p0}, Loz0;->updatePosition()V
 
     .line 2
     .line 3
@@ -57,7 +57,7 @@
 
     .line 5
     .line 6
-    invoke-static {v0}, Lorg/telegram/messenger/video/VideoAds;->x(Lorg/telegram/messenger/video/VideoAds;)Lrq5;
+    invoke-static {v0}, Lorg/telegram/messenger/video/VideoAds;->x(Lorg/telegram/messenger/video/VideoAds;)Lht5;
 
     .line 7
     .line 8
@@ -73,7 +73,7 @@
 
     .line 13
     .line 14
-    invoke-static {v0}, Lorg/telegram/messenger/video/VideoAds;->x(Lorg/telegram/messenger/video/VideoAds;)Lrq5;
+    invoke-static {v0}, Lorg/telegram/messenger/video/VideoAds;->x(Lorg/telegram/messenger/video/VideoAds;)Lht5;
 
     .line 15
     .line 16
@@ -104,7 +104,7 @@
     sub-float/2addr v1, p0
 
     .line 29
-    invoke-virtual {v0, v1}, Lrq5;->a0(F)V
+    invoke-virtual {v0, v1}, Lht5;->a0(F)V
 
     .line 30
     .line 31

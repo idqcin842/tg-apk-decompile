@@ -6,11 +6,11 @@ import java.util.Map;
 import javax.xml.parsers.DocumentBuilderFactory;
 import org.w3c.dom.Element;
 import org.w3c.dom.NodeList;
-import p000.t53;
-import p000.xf4;
+import p000.fk6;
+import p000.y53;
 import ru.noties.jlatexmath.JLatexMathAndroid;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class TeXSymbolParser {
     public static final String DELIMITER_ATTR = "del";
@@ -36,7 +36,7 @@ public class TeXSymbolParser {
         if (!attribute.equals("")) {
             return attribute;
         }
-        t53.m25528f(RESOURCE_NAME, element.getTagName(), str, null);
+        y53.m32613e(RESOURCE_NAME, element.getTagName(), str, null);
         return null;
     }
 
@@ -62,7 +62,7 @@ public class TeXSymbolParser {
             boolean z = attribute != null && attribute.equals("true");
             Integer num = typeMappings.get(attrValueAndCheckIfNotNull2);
             if (num == null) {
-                t53.m25528f(RESOURCE_NAME, "Symbol", TYPE_ATTR, xf4.m30593x("has an unknown value '", attrValueAndCheckIfNotNull2, "'!"));
+                y53.m32613e(RESOURCE_NAME, "Symbol", TYPE_ATTR, fk6.m7175o("has an unknown value '", attrValueAndCheckIfNotNull2, "'!"));
                 return null;
             }
             hashMap.put(attrValueAndCheckIfNotNull, new SymbolAtom(attrValueAndCheckIfNotNull, num.intValue(), z));

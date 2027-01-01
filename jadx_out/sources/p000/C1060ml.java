@@ -1,143 +1,185 @@
 package p000;
 
-import android.text.TextUtils;
-import java.util.ArrayList;
-import java.util.Calendar;
-import org.telegram.messenger.Utilities;
+import android.animation.ValueAnimator;
+import android.graphics.drawable.Drawable;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.ImageView;
+import java.util.concurrent.atomic.AtomicBoolean;
+import org.telegram.p006ui.PremiumPreviewFragment;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: ml */
 /* loaded from: classes2.dex */
-public final class C1060ml {
-
-    /* renamed from: c */
-    public int f42671c;
+public final /* synthetic */ class C1060ml implements ValueAnimator.AnimatorUpdateListener {
 
     /* renamed from: a */
-    public final ArrayList f42669a = new ArrayList();
+    public final /* synthetic */ byte f44324a;
 
     /* renamed from: b */
-    public String f42670b = "";
+    public final /* synthetic */ Object f44325b;
+
+    /* renamed from: c */
+    public final /* synthetic */ Object f44326c;
 
     /* renamed from: d */
-    public boolean f42672d = true;
+    public final /* synthetic */ Object f44327d;
 
-    /* renamed from: a */
-    public final String m15725a(boolean z) {
-        int indexOf = this.f42670b.indexOf(58);
-        if (indexOf < 0) {
-            return "";
-        }
-        String substring = this.f42670b.substring(0, indexOf);
-        if (this.f42671c == 20) {
-            String[] split = substring.substring(2).split(";");
-            return z ? split[0] : split.length > 1 ? split[split.length - 1] : "";
-        }
-        String[] split2 = substring.split(";");
-        for (int i = 0; i < split2.length; i++) {
-            if (split2[i].indexOf(61) < 0) {
-                substring = split2[i];
-            }
-        }
-        return substring;
+    public /* synthetic */ C1060ml(Object obj, Object obj2, Object obj3, byte b) {
+        this.f44324a = b;
+        this.f44325b = obj;
+        this.f44326c = obj2;
+        this.f44327d = obj3;
     }
 
-    /* renamed from: b */
-    public final String[] m15726b() {
-        byte[] m16625I;
-        int indexOf = this.f42670b.indexOf(58);
-        if (indexOf < 0) {
-            return new String[0];
-        }
-        String substring = this.f42670b.substring(0, indexOf);
-        String substring2 = this.f42670b.substring(indexOf + 1);
-        String str = null;
-        String str2 = "UTF-8";
-        for (String str3 : substring.split(";")) {
-            String[] split = str3.split("=");
-            if (split.length == 2) {
-                if (split[0].equals("CHARSET")) {
-                    str2 = split[1];
-                } else if (split[0].equals("ENCODING")) {
-                    str = split[1];
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+        byte b = this.f44324a;
+        int i = 0;
+        Object obj = this.f44327d;
+        Object obj2 = this.f44326c;
+        Object obj3 = this.f44325b;
+        switch (b) {
+            case 0:
+                ImageView imageView = (ImageView) obj3;
+                AtomicBoolean atomicBoolean = (AtomicBoolean) obj2;
+                Drawable drawable = (Drawable) obj;
+                float floatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                float abs = Math.abs(floatValue - 0.5f) + 0.5f;
+                imageView.setScaleX(abs);
+                imageView.setScaleY(abs);
+                if (floatValue >= 0.5f && !atomicBoolean.get()) {
+                    atomicBoolean.set(true);
+                    imageView.setImageDrawable(drawable);
+                    break;
                 }
-            }
-        }
-        String[] split2 = substring2.split(";");
-        for (int i = 0; i < split2.length; i++) {
-            if (!TextUtils.isEmpty(split2[i]) && str != null && str.equalsIgnoreCase("QUOTED-PRINTABLE") && (m16625I = AbstractC1097nl.m16625I(AbstractC1097nl.m16757i1(split2[i]))) != null && m16625I.length != 0) {
-                try {
-                    split2[i] = new String(m16625I, str2);
-                } catch (Exception unused) {
+                break;
+            case 1:
+                h82 h82Var = (h82) obj3;
+                n92 n92Var = (n92) obj2;
+                g92 g92Var = (g92) obj;
+                float floatValue2 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                boolean z = h82Var.f26137l;
+                int i2 = h82Var.f26144s;
+                if (z) {
+                    n92Var.f46315h0 = (-i2) * floatValue2;
+                    n92Var.f46320i0 = (-h82Var.f26145t) * floatValue2;
+                    n92Var.f46330k0 = (-h82Var.f26146u) * floatValue2;
+                    n92Var.f46325j0 = (-h82Var.f26147v) * floatValue2;
+                } else {
+                    n92Var.f46315h0 = ((-i2) * floatValue2) - g92Var.getAnimationOffsetX();
+                    n92Var.f46320i0 = ((-h82Var.f26145t) * floatValue2) - g92Var.getAnimationOffsetX();
+                    n92Var.f46330k0 = ((-h82Var.f26146u) * floatValue2) - g92Var.getTranslationY();
+                    n92Var.f46325j0 = ((-h82Var.f26147v) * floatValue2) - g92Var.getTranslationY();
                 }
-            }
-        }
-        return split2;
-    }
-
-    /* renamed from: c */
-    public final String m15727c(boolean z) {
-        byte[] m16625I;
-        StringBuilder sb = new StringBuilder();
-        int indexOf = this.f42670b.indexOf(58);
-        if (indexOf < 0) {
-            return "";
-        }
-        if (sb.length() > 0) {
-            sb.append(", ");
-        }
-        String substring = this.f42670b.substring(0, indexOf);
-        String substring2 = this.f42670b.substring(indexOf + 1);
-        String str = null;
-        String str2 = "UTF-8";
-        for (String str3 : substring.split(";")) {
-            String[] split = str3.split("=");
-            if (split.length == 2) {
-                if (split[0].equals("CHARSET")) {
-                    str2 = split[1];
-                } else if (split[0].equals("ENCODING")) {
-                    str = split[1];
+                g92Var.invalidate();
+                break;
+            case 2:
+                nx5 nx5Var = (nx5) obj3;
+                ViewGroup viewGroup = (ViewGroup) obj2;
+                ViewGroup viewGroup2 = (ViewGroup) obj;
+                nx5Var.f48429M0 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                nx5Var.f48423J0.invalidate();
+                nx5Var.f48417G0.invalidate();
+                nx5Var.f48419H0.invalidate();
+                while (i < nx5Var.f48423J0.getChildCount()) {
+                    nx5Var.f48423J0.getChildAt(i).setAlpha(((i == nx5Var.f48427L0 ? nx5Var.f48429M0 : i == nx5Var.f48425K0 ? 1.0f - nx5Var.f48429M0 : 0.0f) * 0.4f) + 0.6f);
+                    i++;
                 }
-            }
-        }
-        String[] split2 = substring2.split(";");
-        boolean z2 = false;
-        for (int i = 0; i < split2.length; i++) {
-            if (!TextUtils.isEmpty(split2[i])) {
-                if (str != null && str.equalsIgnoreCase("QUOTED-PRINTABLE") && (m16625I = AbstractC1097nl.m16625I(AbstractC1097nl.m16757i1(split2[i]))) != null && m16625I.length != 0) {
+                float interpolation = b03.f3706f.getInterpolation(nx5Var.f48429M0);
+                if (viewGroup != null && viewGroup2 != null) {
+                    float f = 1.0f - interpolation;
+                    float f2 = (f * 0.4f) + 0.6f;
+                    viewGroup.setScaleX(f2);
+                    viewGroup.setScaleY(f2);
+                    viewGroup.setTranslationY((Math.min(interpolation, 0.25f) * AbstractC0361gm.m8796M(16.0f)) / 0.25f);
+                    viewGroup.setAlpha(1.0f - (Math.min(interpolation, 0.25f) / 0.25f));
+                    float f3 = (interpolation * 0.4f) + 0.6f;
+                    viewGroup2.setScaleX(f3);
+                    viewGroup2.setScaleY(f3);
+                    viewGroup2.setTranslationY((Math.min(f, 0.25f) * (-AbstractC0361gm.m8796M(16.0f))) / 0.25f);
+                    viewGroup2.setAlpha(1.0f - (Math.min(f, 0.25f) / 0.25f));
+                    break;
+                }
+                break;
+            case 3:
+                yw7 yw7Var = (yw7) obj3;
+                ViewGroup viewGroup3 = (ViewGroup) obj2;
+                ViewGroup viewGroup4 = (ViewGroup) obj;
+                yw7Var.f91292E0 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                yw7Var.f91284A0.invalidate();
+                yw7Var.f91387x0.invalidate();
+                yw7Var.f91389y0.invalidate();
+                while (i < yw7Var.f91284A0.getChildCount()) {
+                    yw7Var.f91284A0.getChildAt(i).setAlpha(((i == yw7Var.f91290D0 ? yw7Var.f91292E0 : i == yw7Var.f91288C0 ? 1.0f - yw7Var.f91292E0 : 0.0f) * 0.4f) + 0.6f);
+                    i++;
+                }
+                float interpolation2 = b03.f3706f.getInterpolation(yw7Var.f91292E0);
+                if (viewGroup3 != null && viewGroup4 != null) {
+                    float f4 = 1.0f - interpolation2;
+                    float f5 = (f4 * 0.4f) + 0.6f;
+                    viewGroup3.setScaleX(f5);
+                    viewGroup3.setScaleY(f5);
+                    viewGroup3.setTranslationY((Math.min(interpolation2, 0.25f) * AbstractC0361gm.m8796M(16.0f)) / 0.25f);
+                    viewGroup3.setAlpha(1.0f - (Math.min(interpolation2, 0.25f) / 0.25f));
+                    float f6 = (interpolation2 * 0.4f) + 0.6f;
+                    viewGroup4.setScaleX(f6);
+                    viewGroup4.setScaleY(f6);
+                    viewGroup4.setTranslationY((Math.min(f4, 0.25f) * (-AbstractC0361gm.m8796M(16.0f))) / 0.25f);
+                    viewGroup4.setAlpha(1.0f - (Math.min(f4, 0.25f) / 0.25f));
+                    break;
+                }
+                break;
+            case 4:
+                boolean[] zArr = (boolean[]) obj;
+                d68 d68Var = ((i58) obj3).f29246a;
+                d68Var.f11150Z2 = ((Float) ((ValueAnimator) obj2).getAnimatedValue()).floatValue();
+                d68Var.invalidate();
+                if (d68Var.f11150Z2 > 0.8f && !zArr[0]) {
+                    zArr[0] = true;
+                    d68Var.f11135U2 = true;
                     try {
-                        split2[i] = new String(m16625I, str2);
+                        d68Var.performHapticFeedback(3);
+                        break;
                     } catch (Exception unused) {
+                        return;
                     }
                 }
-                if (z2 && sb.length() > 0) {
-                    sb.append(" ");
-                }
-                sb.append(split2[i]);
-                if (!z2) {
-                    z2 = split2[i].length() > 0;
-                }
-            }
-        }
-        if (z) {
-            int i2 = this.f42671c;
-            if (i2 == 0) {
-                return v48.m27310g().m27318f(sb.toString());
-            }
-            if (i2 == 5) {
-                String[] split3 = sb.toString().split("T");
-                if (split3.length > 0) {
-                    String[] split4 = split3[0].split("-");
-                    if (split4.length == 3) {
-                        Calendar calendar = Calendar.getInstance();
-                        calendar.set(1, Utilities.m18171z(split4[0]).intValue());
-                        calendar.set(2, Utilities.m18171z(split4[1]).intValue() - 1);
-                        calendar.set(5, Utilities.m18171z(split4[2]).intValue());
-                        return s76.m24179D0().m24244C0().format(calendar.getTime());
+                break;
+            case 5:
+                dl8 dl8Var = (dl8) obj3;
+                bl8 bl8Var = (bl8) obj2;
+                PremiumPreviewFragment premiumPreviewFragment = dl8Var.f12511n;
+                float floatValue3 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                bl8Var.setAlpha(floatValue3);
+                bl8Var.setScaleX(floatValue3);
+                bl8Var.setScaleY(floatValue3);
+                float animatedFraction = ((ValueAnimator) obj).getAnimatedFraction();
+                while (i < premiumPreviewFragment.f55265Y.getChildCount()) {
+                    View childAt = premiumPreviewFragment.f55265Y.getChildAt(i);
+                    if (childAt != dl8Var.f12508e) {
+                        childAt.setTranslationY((bl8Var.getMeasuredHeight() * animatedFraction) + (childAt == dl8Var.f12506c ? 0.0f - (AbstractC0361gm.m8796M(15.0f) * animatedFraction) : (AbstractC0361gm.m8796M(8.0f) * animatedFraction) + 0.0f));
                     }
+                    i++;
                 }
-            }
+                break;
+            case 6:
+                h5e h5eVar = (h5e) obj3;
+                h5eVar.f25914a = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                ((jo1) obj2).getEditField().setAlpha(h5eVar.f25914a);
+                ((k17) obj).invalidate();
+                break;
+            default:
+                ide ideVar = (ide) obj3;
+                AtomicBoolean atomicBoolean2 = (AtomicBoolean) obj2;
+                ni2 ni2Var = (ni2) obj;
+                ideVar.getClass();
+                if (((Float) valueAnimator.getAnimatedValue()).floatValue() >= 0.5f && !atomicBoolean2.get()) {
+                    atomicBoolean2.set(true);
+                    ideVar.setDrawable(ni2Var);
+                    break;
+                }
+                break;
         }
-        return sb.toString();
     }
 }

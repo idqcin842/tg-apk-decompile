@@ -1,40 +1,35 @@
 package p000;
 
-import org.webrtc.AudioTrack;
-import org.webrtc.NativeLifecycleLock;
-import org.webrtc.PeerConnectionFactory;
-import org.webrtc.VideoTrack;
+import org.json.JSONObject;
+import org.scilab.forge.jlatexmath.TeXSymbolParser;
+import org.telegram.p006ui.C1291m;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class h28 implements NativeLifecycleLock.NativePointerCallable {
-
-    /* renamed from: a */
-    public final /* synthetic */ byte f25600a;
-
-    /* renamed from: b */
-    public final /* synthetic */ long f25601b;
-
-    /* renamed from: c */
-    public final /* synthetic */ String f25602c;
-
-    public /* synthetic */ h28(long j, String str, byte b) {
-        this.f25600a = b;
-        this.f25601b = j;
-        this.f25602c = str;
-    }
-
-    @Override // org.webrtc.NativeLifecycleLock.NativePointerCallable
-    public final Object call(long j) {
-        AudioTrack lambda$createAudioTrack$6;
-        VideoTrack lambda$createVideoTrack$3;
-        switch (this.f25600a) {
-            case 0:
-                lambda$createAudioTrack$6 = PeerConnectionFactory.lambda$createAudioTrack$6(this.f25601b, this.f25602c, j);
-                return lambda$createAudioTrack$6;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class h28 extends JSONObject {
+    public h28(C1291m c1291m, byte b) {
+        switch (b) {
+            case 3:
+                put(TeXSymbolParser.TYPE_ATTR, "PAYMENT_GATEWAY");
+                Object obj = c1291m.f56585Q0;
+                if (obj == null) {
+                    h28 h28Var = new h28();
+                    h28Var.put("gateway", "stripe");
+                    h28Var.put("stripe:publishableKey", c1291m.f56635n0);
+                    h28Var.put("stripe:version", "3.5.0");
+                    put("parameters", h28Var);
+                    break;
+                } else {
+                    put("parameters", obj);
+                    break;
+                }
             default:
-                lambda$createVideoTrack$3 = PeerConnectionFactory.lambda$createVideoTrack$3(this.f25601b, this.f25602c, j);
-                return lambda$createVideoTrack$3;
+                put(TeXSymbolParser.TYPE_ATTR, "DIRECT");
+                h28 h28Var2 = new h28();
+                h28Var2.put("protocolVersion", "ECv2");
+                h28Var2.put("publicKey", c1291m.f56581O0);
+                put("parameters", h28Var2);
+                break;
         }
     }
 }

@@ -1,35 +1,42 @@
 package p000;
 
-import java.util.concurrent.Executor;
-import java.util.logging.Logger;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class h83 {
-
-    /* renamed from: f */
-    public static final Logger f26252f = Logger.getLogger(k1c.class.getName());
+public abstract /* synthetic */ class h83 {
 
     /* renamed from: a */
-    public final ce4 f26253a;
+    public static final /* synthetic */ int[] f26149a;
 
-    /* renamed from: b */
-    public final Executor f26254b;
-
-    /* renamed from: c */
-    public final cc7 f26255c;
-
-    /* renamed from: d */
-    public final qp9 f26256d;
-
-    /* renamed from: e */
-    public final qp9 f26257e;
-
-    public h83(Executor executor, cc7 cc7Var, ce4 ce4Var, qp9 qp9Var, qp9 qp9Var2) {
-        this.f26254b = executor;
-        this.f26255c = cc7Var;
-        this.f26253a = ce4Var;
-        this.f26256d = qp9Var;
-        this.f26257e = qp9Var2;
+    static {
+        int[] iArr = new int[n16.values().length];
+        try {
+            iArr[n16.ON_CREATE.ordinal()] = 1;
+        } catch (NoSuchFieldError unused) {
+        }
+        try {
+            iArr[n16.ON_START.ordinal()] = 2;
+        } catch (NoSuchFieldError unused2) {
+        }
+        try {
+            iArr[n16.ON_RESUME.ordinal()] = 3;
+        } catch (NoSuchFieldError unused3) {
+        }
+        try {
+            iArr[n16.ON_PAUSE.ordinal()] = 4;
+        } catch (NoSuchFieldError unused4) {
+        }
+        try {
+            iArr[n16.ON_STOP.ordinal()] = 5;
+        } catch (NoSuchFieldError unused5) {
+        }
+        try {
+            iArr[n16.ON_DESTROY.ordinal()] = 6;
+        } catch (NoSuchFieldError unused6) {
+        }
+        try {
+            iArr[n16.ON_ANY.ordinal()] = 7;
+        } catch (NoSuchFieldError unused7) {
+        }
+        f26149a = iArr;
     }
 }

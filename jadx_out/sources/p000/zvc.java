@@ -1,34 +1,29 @@
 package p000;
 
-import java.lang.reflect.InvocationTargetException;
-import org.chromium.support_lib_boundary.WebViewProviderFactoryBoundaryInterface;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class zvc {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class zvc extends yvc {
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "contacts.contacts";
+    }
 
-    /* renamed from: a */
-    public static final bwc f91552a;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.contacts = Vector.deserialize(inputSerializedData, new ltc((byte) 15), z);
+        this.saved_count = inputSerializedData.readInt32(z);
+        this.users = Vector.deserialize(inputSerializedData, new wod((byte) 17), z);
+    }
 
-    static {
-        bwc ah2Var;
-        try {
-            ah2Var = new yb9(ov0.m21280a(WebViewProviderFactoryBoundaryInterface.class, nxe.m17125a()), (byte) 17);
-        } catch (ClassNotFoundException unused) {
-            ah2Var = new ah2((byte) 2);
-        } catch (IllegalAccessException e) {
-            e = e;
-            xub.m31024m(e);
-            return;
-        } catch (NoSuchMethodException e2) {
-            e = e2;
-            xub.m31024m(e);
-            return;
-        } catch (InvocationTargetException e3) {
-            e = e3;
-            xub.m31024m(e);
-            return;
-        }
-        f91552a = ah2Var;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-353862078);
+        Vector.serialize(outputSerializedData, this.contacts);
+        outputSerializedData.writeInt32(this.saved_count);
+        Vector.serialize(outputSerializedData, this.users);
     }
 }

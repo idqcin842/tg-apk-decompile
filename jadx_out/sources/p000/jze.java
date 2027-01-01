@@ -1,15 +1,23 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class jze {
-    /* renamed from: a */
-    public static void m13660a(int i, Object[] objArr) {
-        for (int i2 = 0; i2 < i; i2++) {
-            if (objArr[i2] == null) {
-                rwc.m23952c(ug9.m26550j(i2, "at index "));
-                return;
-            }
-        }
-    }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public interface jze {
+    /* renamed from: C0 */
+    void mo13078C0();
+
+    /* renamed from: V */
+    void mo13089V();
+
+    /* renamed from: d */
+    void mo13094d(aze azeVar);
+
+    /* renamed from: f */
+    void mo13095f(int i, int i2);
+
+    /* renamed from: h */
+    void mo13096h(long j, boolean z);
+
+    /* renamed from: l */
+    void mo13098l(float f);
 }

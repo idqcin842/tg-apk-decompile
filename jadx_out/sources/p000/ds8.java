@@ -1,13 +1,8 @@
 package p000;
 
-import android.os.Handler;
-import android.os.Looper;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public abstract class ds8 {
-    /* renamed from: a */
-    public static Handler m5922a(Looper looper) {
-        return Handler.createAsync(looper);
-    }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ds8 extends View {
 }

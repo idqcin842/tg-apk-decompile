@@ -1,56 +1,100 @@
 .class public final Lbvb;
-.super Lxq5;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lyub;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic T:Lwvb;
+.field public chats:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Ljava/lang/Long;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # direct methods
-.method public constructor <init>(Lwvb;Lvvb;)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 1
 
     .line 1
-    iput-object p1, p0, Lbvb;->T:Lwvb;
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, Lxq5;-><init>(Luq5;)V
-
     .line 4
+    new-instance v0, Ljava/util/ArrayList;
+
     .line 5
     .line 6
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 7
+    .line 8
+    .line 9
+    iput-object v0, p0, Lbvb;->chats:Ljava/util/ArrayList;
+
+    .line 10
+    .line 11
     return-void
 .end method
 
 
 # virtual methods
-.method public final r()Z
+.method public final getName()Ljava/lang/String;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lbvb;->T:Lwvb;
+    const-string p0, "inputPrivacyValueAllowChatParticipants"
 
     .line 2
     .line 3
-    iget p0, p0, Lwvb;->y:I
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 0
+
+    .line 1
+    invoke-static {p1, p2}, Lorg/telegram/tgnet/Vector;->deserializeLong(Lorg/telegram/tgnet/InputSerializedData;Z)Ljava/util/ArrayList;
+
+    .line 2
+    .line 3
     .line 4
+    move-result-object p1
+
     .line 5
-    if-lez p0, :cond_0
+    iput-object p1, p0, Lbvb;->chats:Ljava/util/ArrayList;
 
     .line 6
     .line 7
-    const/4 p0, 0x1
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, -0x7bf9b631
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object p0, p0, Lbvb;->chats:Ljava/util/ArrayList;
 
     .line 8
-    return p0
-
     .line 9
-    :cond_0
-    const/4 p0, 0x0
+    invoke-static {p1, p0}, Lorg/telegram/tgnet/Vector;->serializeLong(Lorg/telegram/tgnet/OutputSerializedData;Ljava/util/ArrayList;)V
 
     .line 10
-    return p0
+    .line 11
+    .line 12
+    return-void
 .end method

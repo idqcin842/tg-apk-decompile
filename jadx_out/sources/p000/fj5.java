@@ -1,31 +1,17 @@
 package p000;
 
-import android.graphics.Bitmap;
+import android.os.IInterface;
+import android.support.v4.media.session.PlaybackStateCompat;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract /* synthetic */ class fj5 {
+public interface fj5 extends IInterface {
+    /* renamed from: N */
+    void mo4972N(PlaybackStateCompat playbackStateCompat);
 
-    /* renamed from: a */
-    public static final /* synthetic */ int[] f18837a;
+    /* renamed from: g */
+    void mo4973g(int i);
 
-    static {
-        Bitmap.CompressFormat compressFormat;
-        int[] iArr = new int[Bitmap.CompressFormat.values().length];
-        f18837a = iArr;
-        try {
-            iArr[Bitmap.CompressFormat.WEBP.ordinal()] = 1;
-        } catch (NoSuchFieldError unused) {
-        }
-        try {
-            int[] iArr2 = f18837a;
-            compressFormat = Bitmap.CompressFormat.WEBP_LOSSY;
-            iArr2[compressFormat.ordinal()] = 2;
-        } catch (NoSuchFieldError unused2) {
-        }
-        try {
-            f18837a[Bitmap.CompressFormat.WEBP_LOSSLESS.ordinal()] = 3;
-        } catch (NoSuchFieldError unused3) {
-        }
-    }
+    /* renamed from: i */
+    void mo4974i(int i);
 }

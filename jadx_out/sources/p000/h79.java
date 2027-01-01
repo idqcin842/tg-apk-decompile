@@ -1,92 +1,43 @@
 package p000;
 
-import android.graphics.PointF;
-import java.nio.ByteBuffer;
-import java.nio.ByteOrder;
+import android.util.SparseArray;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class h79 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class h79 implements Runnable {
 
     /* renamed from: a */
-    public float f26221a;
+    public final /* synthetic */ byte f26086a;
 
     /* renamed from: b */
-    public float f26222b;
+    public final /* synthetic */ i79 f26087b;
 
-    /* renamed from: c */
-    public float f26223c;
-
-    /* renamed from: d */
-    public float f26224d;
-
-    /* renamed from: e */
-    public float f26225e;
-
-    /* renamed from: f */
-    public float f26226f;
-
-    /* renamed from: g */
-    public double f26227g;
-
-    /* renamed from: h */
-    public int f26228h;
-
-    /* renamed from: i */
-    public int f26229i;
-
-    /* renamed from: j */
-    public ByteBuffer f26230j;
-
-    /* renamed from: a */
-    public final boolean m10292a(PointF pointF, float f, float f2, float f3, int i) {
-        if ((i != -1 && i >= this.f26229i) || this.f26230j.position() == this.f26230j.limit()) {
-            m10295d();
-            return false;
-        }
-        if (i != -1) {
-            this.f26230j.position(i * 20);
-        }
-        this.f26230j.putFloat(pointF.x);
-        this.f26230j.putFloat(pointF.y);
-        this.f26230j.putFloat(f);
-        this.f26230j.putFloat(f2);
-        this.f26230j.putFloat(f3);
-        return true;
+    public /* synthetic */ h79(i79 i79Var, byte b) {
+        this.f26086a = b;
+        this.f26087b = i79Var;
     }
 
-    /* renamed from: b */
-    public final void m10293b(int i) {
-        int i2 = this.f26228h + i;
-        if (i2 > this.f26229i || this.f26230j == null) {
-            m10295d();
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f26086a;
+        i79 i79Var = this.f26087b;
+        switch (b) {
+            case 0:
+                SparseArray sparseArray = i79Var.f29469n;
+                int size = sparseArray.size();
+                for (int i = 0; i < size; i++) {
+                    ((l79) sparseArray.valueAt(i)).getClass();
+                    l79.m15282a(null, null);
+                }
+                sparseArray.clear();
+                break;
+            default:
+                o79 o79Var = i79Var.f29470r;
+                if (o79Var.f49682H == i79Var) {
+                    o79Var.m18381p();
+                    break;
+                }
+                break;
         }
-        this.f26228h = i2;
-    }
-
-    /* renamed from: c */
-    public final void m10294c() {
-        this.f26228h = 0;
-        if (this.f26230j != null) {
-            return;
-        }
-        this.f26229i = 256;
-        ByteBuffer allocateDirect = ByteBuffer.allocateDirect((5 << 8) << 2);
-        this.f26230j = allocateDirect;
-        allocateDirect.order(ByteOrder.nativeOrder());
-        this.f26230j.position(0);
-    }
-
-    /* renamed from: d */
-    public final void m10295d() {
-        if (this.f26230j != null) {
-            this.f26230j = null;
-        }
-        int max = Math.max(this.f26229i << 1, 256);
-        this.f26229i = max;
-        ByteBuffer allocateDirect = ByteBuffer.allocateDirect(max * 20);
-        this.f26230j = allocateDirect;
-        allocateDirect.order(ByteOrder.nativeOrder());
-        this.f26230j.position(0);
     }
 }

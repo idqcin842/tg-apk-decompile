@@ -1,46 +1,33 @@
 package p000;
 
-import org.telegram.messenger.web.R;
-import org.telegram.p006ui.LaunchActivity;
+import android.content.Context;
+import android.graphics.PointF;
+import org.telegram.p006ui.PhotoViewer;
 import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class dx5 implements Runnable {
+public final class dx5 extends p0b {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f13851a;
+    /* renamed from: D0 */
+    public final /* synthetic */ nx5 f13633D0;
 
-    /* renamed from: b */
-    public final /* synthetic */ vr1 f13852b;
-
-    /* renamed from: c */
-    public final /* synthetic */ long f13853c;
-
-    /* renamed from: d */
-    public final /* synthetic */ TLRPC.Chat f13854d;
-
-    public /* synthetic */ dx5(vr1 vr1Var, long j, TLRPC.Chat chat, byte b) {
-        this.f13851a = b;
-        this.f13852b = vr1Var;
-        this.f13853c = j;
-        this.f13854d = chat;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public dx5(nx5 nx5Var, Context context, PointF pointF, float f, float f2, qja qjaVar, TLRPC.Document document, Object obj) {
+        super(context, pointF, f, f2, qjaVar, document, obj);
+        this.f13633D0 = nx5Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f13851a;
-        TLRPC.Chat chat = this.f13854d;
-        long j = this.f13853c;
-        vr1 vr1Var = this.f13852b;
-        switch (b) {
-            case 0:
-                String str = LaunchActivity.f52606A1;
-                a01.m10b0(vr1Var).m23I(R.raw.stars_send, s76.m24195M0(2131744526, null), AbstractC1097nl.m16688U2(s76.m24183G((int) j, "StarsSubscriptionCompletedText", chat.title))).m25314k(true);
-                break;
-            default:
-                a01.m10b0(vr1Var).m23I(R.raw.stars_send, s76.m24195M0(2131744526, null), AbstractC1097nl.m16688U2(s76.m24183G((int) j, "StarsSubscriptionCompletedText", chat.title))).m25314k(true);
-                break;
+    @Override // p000.p0b
+    /* renamed from: q */
+    public final void mo5549q(u09 u09Var) {
+        PhotoViewer photoViewer = ((tb8) this.f13633D0).f71753Y1;
+        s0f s0fVar = photoViewer.f54765J2;
+        if (s0fVar == null) {
+            return;
         }
+        long m26499S = s0fVar.m26499S();
+        long j = photoViewer.f55157w8;
+        u09Var.m28428Q(m26499S - (j > 0 ? j / 1000 : 0L));
     }
 }

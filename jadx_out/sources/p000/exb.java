@@ -1,40 +1,47 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.ColorFilter;
-import android.graphics.Paint;
-import android.graphics.RectF;
-import android.graphics.drawable.Drawable;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class exb extends Drawable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class exb extends dxb {
+    public long amount;
+    public String currency;
+    private int flags;
+    public String phone_code_hash;
+    public String phone_number;
+    public int premium_days;
+    public boolean restore;
 
-    /* renamed from: a */
-    public Paint f16797a;
-
-    /* renamed from: b */
-    public RectF f16798b;
-
-    @Override // android.graphics.drawable.Drawable
-    public final void draw(Canvas canvas) {
-        RectF rectF = this.f16798b;
-        rectF.set(getBounds());
-        rectF.inset(AbstractC1097nl.m16645M(1.0f), (rectF.height() - AbstractC1097nl.m16645M(28.0f)) / 2.0f);
-        canvas.drawRoundRect(rectF, AbstractC1097nl.m16645M(14.0f), AbstractC1097nl.m16645M(14.0f), this.f16797a);
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputStorePaymentAuthCode";
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final int getOpacity() {
-        return -2;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.restore = TLObject.hasFlag(readInt32, 1);
+        this.phone_number = inputSerializedData.readString(z);
+        this.phone_code_hash = inputSerializedData.readString(z);
+        this.premium_days = inputSerializedData.readInt32(z);
+        this.currency = inputSerializedData.readString(z);
+        this.amount = inputSerializedData.readInt64(z);
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void setAlpha(int i) {
-        this.f16797a.setAlpha(i);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setColorFilter(ColorFilter colorFilter) {
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1069645911);
+        int flag = TLObject.setFlag(this.flags, 1, this.restore);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeString(this.phone_number);
+        outputSerializedData.writeString(this.phone_code_hash);
+        outputSerializedData.writeInt32(this.premium_days);
+        outputSerializedData.writeString(this.currency);
+        outputSerializedData.writeInt64(this.amount);
     }
 }

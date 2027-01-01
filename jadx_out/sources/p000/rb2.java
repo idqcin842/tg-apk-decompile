@@ -1,37 +1,38 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class rb2 implements vmb {
+public final /* synthetic */ class rb2 implements nae {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f62748a;
+    public final /* synthetic */ byte f65675a;
 
     /* renamed from: b */
-    public final /* synthetic */ sb2 f62749b;
+    public final /* synthetic */ ny1 f65676b;
 
-    public /* synthetic */ rb2(sb2 sb2Var, byte b) {
-        this.f62748a = b;
-        this.f62749b = sb2Var;
+    /* renamed from: c */
+    public final /* synthetic */ je1 f65677c;
+
+    public /* synthetic */ rb2(ny1 ny1Var, je1 je1Var, byte b) {
+        this.f65675a = b;
+        this.f65676b = ny1Var;
+        this.f65677c = je1Var;
     }
 
-    @Override // p000.vmb
+    @Override // p000.nae
     /* renamed from: a */
-    public final void mo17344a(TLRPC.WallPaper wallPaper) {
-        byte b = this.f62748a;
-        sb2 sb2Var = this.f62749b;
+    public final void mo17508a(kqc kqcVar) {
+        byte b = this.f65675a;
+        je1 je1Var = this.f65677c;
+        ny1 ny1Var = this.f65676b;
         switch (b) {
             case 0:
-                zb2 zb2Var = sb2Var.f66053a;
-                zb2Var.f89769N1.mo4825d();
-                zb2Var.dismiss();
+                ny1Var.mo18142d();
+                je1Var.mo153a(kqcVar);
                 break;
             default:
-                zb2 zb2Var2 = sb2Var.f66053a;
-                zb2Var2.f89769N1.mo4825d();
-                zb2Var2.dismiss();
+                ny1Var.mo18142d();
+                je1Var.mo153a(kqcVar);
                 break;
         }
     }

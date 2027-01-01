@@ -1,6 +1,6 @@
 .class public Lcom/google/mlkit/nl/languageid/bundled/internal/ThickLanguageIdentifier;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -75,7 +75,7 @@
 
     .line 13
     :goto_0
-    invoke-static {v0}, Lvqe;->k(Z)V
+    invoke-static {v0}, Lchh;->k(Z)V
 
     .line 14
     .line 15
@@ -196,7 +196,7 @@
 
     .line 13
     :goto_0
-    invoke-static {v0}, Lvqe;->k(Z)V
+    invoke-static {v0}, Lchh;->k(Z)V
 
     .line 14
     .line 15
@@ -385,7 +385,7 @@
     .line 93
     :cond_2
     :try_start_8
-    new-instance p0, Lqc7;
+    new-instance p0, Lfe7;
 
     .line 94
     .line 95
@@ -397,7 +397,7 @@
 
     .line 98
     .line 99
-    invoke-direct {p0, v0, v2}, Lqc7;-><init>(Ljava/lang/String;I)V
+    invoke-direct {p0, v0, v2}, Lfe7;-><init>(Ljava/lang/String;I)V
 
     .line 100
     .line 101
@@ -492,7 +492,7 @@
     move-object p0, v0
 
     .line 131
-    new-instance v0, Lqc7;
+    new-instance v0, Lfe7;
 
     .line 132
     .line 133
@@ -500,7 +500,7 @@
 
     .line 134
     .line 135
-    invoke-direct {v0, v1, p0}, Lqc7;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-direct {v0, v1, p0}, Lfe7;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 136
     .line 137
@@ -516,7 +516,7 @@
 
     .line 141
     :try_start_d
-    new-instance v0, Lqc7;
+    new-instance v0, Lfe7;
 
     .line 142
     .line 143
@@ -524,7 +524,7 @@
 
     .line 144
     .line 145
-    invoke-direct {v0, v1, p0}, Lqc7;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-direct {v0, v1, p0}, Lfe7;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 146
     .line 147

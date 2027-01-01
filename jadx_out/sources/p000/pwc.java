@@ -1,56 +1,69 @@
 package p000;
 
-import java.nio.charset.StandardCharsets;
-import java.util.regex.Pattern;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class pwc {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class pwc extends owc {
+    public ArrayList<kjb> chats;
+    private int flags;
+    public cpb max_position;
+    public ArrayList<TLRPC.Message> messages;
+    public cpb min_position;
+    public cpb read_max_position;
+    public dpb settings;
+    public ArrayList<ioc> users;
 
-    /* renamed from: a */
-    public static final Pattern f58250a = Pattern.compile("^NOTE([ \t].*)?$");
-
-    /* renamed from: a */
-    public static boolean m22255a(rv7 rv7Var) {
-        String m23924n = rv7Var.m23924n(StandardCharsets.UTF_8);
-        return m23924n != null && m23924n.startsWith("WEBVTT");
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "feed.feedMessages";
     }
 
-    /* renamed from: b */
-    public static float m22256b(String str) {
-        if (str.endsWith("%")) {
-            return Float.parseFloat(str.substring(0, str.length() - 1)) / 100.0f;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.settings = dpb.m5175a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.max_position = cpb.m4038a(inputSerializedData, inputSerializedData.readInt32(z), z);
         }
-        throw new NumberFormatException("Percentages must end with %");
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.min_position = cpb.m4038a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.read_max_position = cpb.m4038a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        this.messages = Vector.deserialize(inputSerializedData, new r1e((byte) 4), z);
+        this.chats = Vector.deserialize(inputSerializedData, new wod((byte) 24), z);
+        this.users = Vector.deserialize(inputSerializedData, new wod((byte) 17), z);
     }
 
-    /* renamed from: c */
-    public static long m22257c(String str) {
-        String str2 = m8c.f41573a;
-        String[] split = str.split("\\.", 2);
-        long j = 0;
-        for (String str3 : split[0].split(":", -1)) {
-            j = (j * 60) + Long.parseLong(str3);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1250931436);
+        int flag = TLObject.setFlag(this.flags, 1, this.max_position != null);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.min_position != null);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 4, this.read_max_position != null);
+        this.flags = flag3;
+        outputSerializedData.writeInt32(flag3);
+        this.settings.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.max_position.serializeToStream(outputSerializedData);
         }
-        long j2 = j * 1000;
-        if (split.length == 2) {
-            String trim = split[1].trim();
-            if (trim.length() != 3) {
-                ix5.m12226k("Expected 3 decimal places, got: ".concat(trim));
-                return 0L;
-            }
-            j2 += Long.parseLong(trim);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.min_position.serializeToStream(outputSerializedData);
         }
-        return j2 * 1000;
-    }
-
-    /* renamed from: d */
-    public static void m22258d(rv7 rv7Var) {
-        int i = rv7Var.f64610b;
-        if (m22255a(rv7Var)) {
-            return;
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.read_max_position.serializeToStream(outputSerializedData);
         }
-        rv7Var.m23912N(i);
-        throw vv7.m28624a("Expected WEBVTT. Got " + rv7Var.m23924n(StandardCharsets.UTF_8), null);
+        Vector.serialize(outputSerializedData, this.messages);
+        Vector.serialize(outputSerializedData, this.chats);
+        Vector.serialize(outputSerializedData, this.users);
     }
 }

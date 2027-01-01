@@ -1,44 +1,60 @@
 package p000;
 
-import android.graphics.RectF;
-import android.text.SpannableStringBuilder;
-import android.view.View;
-import java.util.ArrayList;
-import java.util.HashMap;
-import java.util.IdentityHashMap;
-import java.util.function.ToIntFunction;
-import org.telegram.p006ui.ProfileActivity;
-import org.telegram.tgnet.p005tl.TL_iv;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class qk1 implements ToIntFunction {
+public final /* synthetic */ class qk1 implements mwe {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f60069a;
+    public final /* synthetic */ byte f63224a;
 
     /* renamed from: b */
-    public final /* synthetic */ Object f60070b;
+    public final /* synthetic */ pr1 f63225b;
 
-    public /* synthetic */ qk1(Object obj, byte b) {
-        this.f60069a = b;
-        this.f60070b = obj;
+    /* renamed from: c */
+    public final /* synthetic */ String f63226c;
+
+    /* renamed from: d */
+    public final /* synthetic */ eu0 f63227d;
+
+    public /* synthetic */ qk1(byte b, eu0 eu0Var, pr1 pr1Var, String str) {
+        this.f63224a = b;
+        this.f63225b = pr1Var;
+        this.f63226c = str;
+        this.f63227d = eu0Var;
     }
 
-    @Override // java.util.function.ToIntFunction
-    public final int applyAsInt(Object obj) {
-        byte b = this.f60069a;
-        Object obj2 = this.f60070b;
+    @Override // p000.mwe
+    /* renamed from: a */
+    public final void mo80a(Object obj, Object obj2) {
+        byte b = this.f63224a;
+        eu0 eu0Var = this.f63227d;
+        String str = this.f63226c;
+        pr1 pr1Var = this.f63225b;
+        Boolean bool = (Boolean) obj;
+        Boolean bool2 = (Boolean) obj2;
+        pr1Var.getClass();
         switch (b) {
             case 0:
-                return ((Integer) ((HashMap) obj2).get((View) obj)).intValue();
-            case 1:
-                RectF rectF = ProfileActivity.f53542s7;
-                return ((Integer) ((ArrayList) obj2).get(((Integer) obj).intValue())).intValue();
-            case 2:
-                return ((SpannableStringBuilder) obj2).getSpanStart((ei9) obj);
+                if (bool.booleanValue()) {
+                    if (bool2.booleanValue()) {
+                        pr1Var.getMessagesController().m25777m(str, false);
+                    }
+                    eu0Var.run();
+                    pr1Var.getParentActivity();
+                    by0.m2899p(str);
+                    break;
+                }
+                break;
             default:
-                return ((int[]) ((IdentityHashMap) obj2).get((TL_iv.pageTableCell) obj))[1];
+                if (bool.booleanValue()) {
+                    if (bool2.booleanValue()) {
+                        pr1Var.getMessagesController().m25777m(str, true);
+                    }
+                    eu0Var.run();
+                    by0.m2898o(pr1Var.getParentActivity(), str, false, null);
+                    break;
+                }
+                break;
         }
     }
 }

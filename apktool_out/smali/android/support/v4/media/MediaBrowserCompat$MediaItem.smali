@@ -1,6 +1,6 @@
 .class public Landroid/support/v4/media/MediaBrowserCompat$MediaItem;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Landroid/os/Parcelable;
@@ -29,7 +29,7 @@
     .locals 2
 
     .line 1
-    new-instance v0, Ld01;
+    new-instance v0, Lt01;
 
     .line 2
     .line 3
@@ -37,7 +37,7 @@
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Ld01;-><init>(B)V
+    invoke-direct {v0, v1}, Lt01;-><init>(B)V
 
     .line 6
     .line 7

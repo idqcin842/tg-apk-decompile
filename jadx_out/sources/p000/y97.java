@@ -1,157 +1,139 @@
 package p000;
 
-import android.util.Pair;
 import java.util.ArrayList;
-import java.util.Locale;
-import org.telegram.SQLite.SQLiteCursor;
-import org.telegram.SQLite.SQLiteDatabase;
-import org.telegram.SQLite.SQLitePreparedStatement;
-import org.telegram.tgnet.NativeByteBuffer;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import org.telegram.messenger.support.LongSparseIntArray;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class y97 implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class y97 {
+
+    /* renamed from: q */
+    public static int f89055q = 10;
 
     /* renamed from: a */
-    public final /* synthetic */ byte f86490a;
+    public int f89056a;
 
     /* renamed from: b */
-    public final /* synthetic */ sb7 f86491b;
-
-    /* renamed from: c */
-    public final /* synthetic */ long f86492c;
+    public String f89057b;
 
     /* renamed from: d */
-    public final /* synthetic */ long f86493d;
+    public int f89059d;
 
     /* renamed from: e */
-    public final /* synthetic */ String f86494e;
+    public volatile int f89060e;
 
-    public /* synthetic */ y97(sb7 sb7Var, long j, long j2, String str, byte b) {
-        this.f86490a = b;
-        this.f86491b = sb7Var;
-        this.f86492c = j;
-        this.f86493d = j2;
-        this.f86494e = str;
+    /* renamed from: f */
+    public int f89061f;
+
+    /* renamed from: g */
+    public int f89062g;
+
+    /* renamed from: m */
+    public int f89068m;
+
+    /* renamed from: n */
+    public boolean f89069n;
+
+    /* renamed from: o */
+    public final int f89070o;
+
+    /* renamed from: p */
+    public boolean f89071p;
+
+    /* renamed from: c */
+    public ArrayList f89058c = new ArrayList();
+
+    /* renamed from: h */
+    public ArrayList f89063h = new ArrayList();
+
+    /* renamed from: i */
+    public ArrayList f89064i = new ArrayList();
+
+    /* renamed from: j */
+    public final LongSparseIntArray f89065j = new LongSparseIntArray();
+
+    /* renamed from: k */
+    public final ArrayList f89066k = new ArrayList();
+
+    /* renamed from: l */
+    public final ArrayList f89067l = new ArrayList();
+
+    public y97() {
+        int i = f89055q;
+        f89055q = i + 1;
+        this.f89070o = i;
     }
 
-    /* JADX WARN: Code restructure failed: missing block: B:27:0x0122, code lost:
+    /* renamed from: a */
+    public final boolean m32770a(C0381h5 c0381h5, long j) {
+        pmb pmbVar = (pmb) ra7.m25539w1(c0381h5.f25818a).f65442W.m13134f(j);
+        if (pmbVar == null) {
+            return false;
+        }
+        return m32771b(c0381h5, j, pmbVar, false);
+    }
+
+    /* JADX WARN: Code restructure failed: missing block: B:29:0x0070, code lost:
     
-        if (r12 != 0) goto L33;
+        if ((r13 instanceof p000.anb ? r3.m25690X0(r13) == 0 && !r13.unread_mark && r13.unread_mentions_count == 0 : !r3.m25839w2(r13)) == false) goto L33;
      */
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r5v0 */
-    /* JADX WARN: Type inference failed for: r5v2, types: [boolean, int] */
-    /* JADX WARN: Type inference failed for: r5v9 */
-    @Override // java.lang.Runnable
+    /* renamed from: b */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
-    public final void run() {
-        long j;
-        SQLiteCursor sQLiteCursor;
-        long j2;
-        ?? r5 = 0;
-        switch (this.f86490a) {
-            case 0:
-                sb7 sb7Var = this.f86491b;
-                long j3 = this.f86492c;
-                long j4 = this.f86493d;
-                String str = this.f86494e;
-                ArrayList arrayList = new ArrayList();
-                SQLiteCursor sQLiteCursor2 = 0;
-                sQLiteCursor2 = 0;
-                try {
-                    try {
-                        SQLiteDatabase sQLiteDatabase = sb7Var.f66100b;
-                        Locale locale = Locale.US;
-                        sQLiteCursor2 = sQLiteDatabase.queryFinalized("SELECT mid, data FROM messages_v2 WHERE uid = " + j3 + " ORDER BY date DESC LIMIT 20", new Object[0]);
-                        while (sQLiteCursor2.next()) {
-                            try {
-                                int intValue = sQLiteCursor2.intValue(r5);
-                                NativeByteBuffer byteBufferValue = sQLiteCursor2.byteBufferValue(1);
-                                TLRPC.Message TLdeserialize = TLRPC.Message.TLdeserialize(byteBufferValue, byteBufferValue.readInt32(r5), r5);
-                                if (TLdeserialize != null) {
-                                    j2 = j3;
-                                    try {
-                                        TLdeserialize.readAttachPath(byteBufferValue, e7c.m6212h(sb7Var.currentAccount).f14773n);
-                                    } catch (Exception e) {
-                                        e = e;
-                                        j = j2;
-                                        f84.m7252g(e);
-                                        sQLiteCursor = sQLiteCursor2;
-                                        break;
-                                    }
-                                } else {
-                                    j2 = j3;
+    public final boolean m32771b(C0381h5 c0381h5, long j, pmb pmbVar, boolean z) {
+        kjb m25636O0;
+        int i = c0381h5.f25818a;
+        if (!ra7.m25539w1(i).m25591H2(j) && !this.f89064i.contains(Long.valueOf(j))) {
+            if (!this.f89063h.contains(Long.valueOf(j))) {
+                if (pmbVar.folder_id == 0 || (this.f89062g & 128) == 0) {
+                    ra7 m25539w1 = ra7.m25539w1(i);
+                    ws2 m31308r = ws2.m31308r(i);
+                    if ((this.f89062g & 32) == 0 || !m25539w1.m25822t2(pmbVar.f59693id, 0L, null) || pmbVar.unread_mentions_count != 0) {
+                        if (!z && (this.f89062g & 64) != 0) {
+                        }
+                        if (j > 0) {
+                            ioc m25713b2 = m25539w1.m25713b2(Long.valueOf(j));
+                            if (m25713b2 != null) {
+                                if (!m25713b2.bot) {
                                 }
-                                if (ib3.m11606n(TLdeserialize.from_id) == j4) {
-                                    TLdeserialize.flags2 |= TLObject.FLAG_12;
-                                    TLdeserialize.from_rank = str;
-                                    arrayList.add(new Pair(Integer.valueOf(intValue), TLdeserialize));
+                            }
+                        } else if (j < 0 && (m25636O0 = m25539w1.m25636O0(Long.valueOf(-j))) != null) {
+                            if (ia2.m11624Y(m25636O0)) {
+                                int i2 = this.f89062g;
+                                int i3 = ra7.f65312B5;
+                                if ((i2 & i3) == i3) {
                                 }
-                                j3 = j2;
-                                r5 = 0;
-                            } catch (Exception e2) {
-                                e = e2;
-                                j2 = j3;
-                                j = j2;
-                                f84.m7252g(e);
-                                sQLiteCursor = sQLiteCursor2;
+                            } else if (ia2.m11623X(i, m25636O0) || (!ia2.m11619T(m25636O0) || m25636O0.megagroup ? (this.f89062g & 4) == 0 : (this.f89062g & 8) == 0)) {
                             }
                         }
-                        j2 = j3;
-                        sQLiteCursor2.dispose();
-                        int i = 0;
-                        while (i < arrayList.size()) {
-                            int intValue2 = ((Integer) ((Pair) arrayList.get(i)).first).intValue();
-                            TLRPC.Message message = (TLRPC.Message) ((Pair) arrayList.get(i)).second;
-                            SQLitePreparedStatement executeFast = sb7Var.f66100b.executeFast("UPDATE messages_v2 SET data = ? WHERE mid = ? AND uid = ?");
-                            executeFast.requery();
-                            NativeByteBuffer nativeByteBuffer = new NativeByteBuffer(message.getObjectSize());
-                            w07.m28897r5(message);
-                            message.serializeToStream(nativeByteBuffer);
-                            executeFast.bindByteBuffer(1, nativeByteBuffer);
-                            executeFast.bindInteger(2, intValue2);
-                            j = j2;
-                            try {
-                                executeFast.bindLong(3, j);
-                                executeFast.step();
-                                executeFast.dispose();
-                                nativeByteBuffer.reuse();
-                                i++;
-                                j2 = j;
-                            } catch (Exception e3) {
-                                e = e3;
-                                f84.m7252g(e);
-                                sQLiteCursor = sQLiteCursor2;
-                            }
-                        }
-                        j = j2;
-                        sQLiteCursor = sQLiteCursor2;
-                    } catch (Exception e4) {
-                        e = e4;
-                        j = j3;
                     }
-                    sQLiteCursor.dispose();
-                    if (arrayList.size() > 0) {
-                        AbstractC1097nl.m16739e3(new y97(sb7Var, j, j4, str, (byte) 1));
-                        return;
-                    }
-                    return;
-                } catch (Throwable th) {
-                    if (sQLiteCursor2 != 0) {
-                        sQLiteCursor2.dispose();
-                    }
-                    throw th;
                 }
-            default:
-                sb7 sb7Var2 = this.f86491b;
-                zk7.m32464f(sb7Var2.currentAccount).m32473k(2, 0);
-                zk7.m32464f(sb7Var2.currentAccount).m32473k(zk7.f90683a4, Long.valueOf(-this.f86492c), Long.valueOf(this.f86493d), this.f86494e);
-                return;
+            }
+            return true;
         }
+        return false;
+    }
+
+    /* renamed from: c */
+    public final boolean m32772c() {
+        int i = this.f89062g;
+        int i2 = ra7.f65311A5;
+        return (i & 512) > 0;
+    }
+
+    /* renamed from: d */
+    public final boolean m32773d() {
+        return this.f89056a == 0;
+    }
+
+    /* renamed from: e */
+    public final boolean m32774e() {
+        if (!m32772c()) {
+            return false;
+        }
+        int i = this.f89062g;
+        int i2 = ra7.f65311A5;
+        return (i & 1024) > 0;
     }
 }

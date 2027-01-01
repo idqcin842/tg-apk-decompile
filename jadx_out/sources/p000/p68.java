@@ -1,131 +1,279 @@
 package p000;
 
+import android.content.SharedPreferences;
 import java.util.ArrayList;
-import org.telegram.tgnet.NativeByteBuffer;
+import java.util.Arrays;
+import java.util.Collection;
+import java.util.HashMap;
+import java.util.List;
+import org.telegram.messenger.AbstractApplicationC1159a;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
 public final class p68 {
 
+    /* renamed from: m */
+    public static final List f58186m;
+
+    /* renamed from: n */
+    public static final List f58187n;
+
+    /* renamed from: o */
+    public static final int f58188o;
+
+    /* renamed from: p */
+    public static final int f58189p;
+
+    /* renamed from: q */
+    public static final int f58190q;
+
+    /* renamed from: r */
+    public static final p68[] f58191r;
+
     /* renamed from: a */
-    public float f56333a = 0.0f;
+    public final SharedPreferences f58192a;
 
     /* renamed from: b */
-    public float f56334b = 25.0f;
+    public final ArrayList f58193b;
 
     /* renamed from: c */
-    public float f56335c = 50.0f;
+    public final HashMap f58194c;
 
     /* renamed from: d */
-    public float f56336d = 75.0f;
+    public List f58195d;
 
     /* renamed from: e */
-    public float f56337e = 100.0f;
+    public boolean f58196e;
 
     /* renamed from: f */
-    public float[] f56338f;
+    public int f58197f;
+
+    /* renamed from: g */
+    public int f58198g;
+
+    /* renamed from: h */
+    public int f58199h;
+
+    /* renamed from: i */
+    public float f58200i;
+
+    /* renamed from: j */
+    public String f58201j;
+
+    /* renamed from: k */
+    public boolean f58202k;
+
+    /* renamed from: l */
+    public boolean f58203l;
+
+    static {
+        List asList = Arrays.asList(-2645892, -8409090, -5926949, -2386514, -4531041);
+        f58186m = asList;
+        List asList2 = Arrays.asList(-47814, -30208, -10742, -13318311, -10230046, -16087809, -4236558, -16777216, -1);
+        f58187n = asList2;
+        int size = asList.size();
+        f58188o = size;
+        int size2 = asList2.size();
+        f58189p = size2;
+        f58190q = size + size2;
+        f58191r = new p68[4];
+    }
+
+    public p68(int i) {
+        int i2 = f58190q;
+        this.f58193b = new ArrayList(i2);
+        HashMap hashMap = new HashMap(ky0.f39131a.size());
+        this.f58194c = hashMap;
+        this.f58195d = new ArrayList(i2);
+        int i3 = 0;
+        SharedPreferences sharedPreferences = AbstractApplicationC1159a.f52044b.getSharedPreferences("photo_color_palette_" + i, 0);
+        this.f58192a = sharedPreferences;
+        this.f58197f = sharedPreferences.getInt("brush", 0);
+        this.f58200i = sharedPreferences.getFloat("weight", 0.5f);
+        this.f58201j = sharedPreferences.getString("typeface", "roboto");
+        this.f58198g = sharedPreferences.getInt("text_alignment", 0);
+        this.f58199h = sharedPreferences.getInt("text_type", 0);
+        this.f58202k = sharedPreferences.getBoolean("fill_shapes", false);
+        int i4 = 0;
+        while (i4 < f58188o) {
+            i4 = fk6.m7167g((int) sharedPreferences.getLong(kx8.m14955m(i4, "color_"), ((Integer) f58186m.get(i4)).intValue()), i4, 1, this.f58193b);
+        }
+        while (true) {
+            if (i3 >= ky0.f39131a.size()) {
+                hashMap.put(-1, Integer.valueOf((int) sharedPreferences.getLong("brush_color_-1", -1L)));
+                return;
+            } else {
+                hashMap.put(Integer.valueOf(i3), Integer.valueOf((int) sharedPreferences.getLong(kx8.m14955m(i3, "brush_color_"), ((ky0) r7.get(i3)).mo5561b())));
+                i3++;
+            }
+        }
+    }
+
+    /* renamed from: e */
+    public static p68 m22464e(int i) {
+        p68[] p68VarArr = f58191r;
+        if (p68VarArr[i] == null) {
+            p68VarArr[i] = new p68(i);
+        }
+        return p68VarArr[i];
+    }
 
     /* renamed from: a */
-    public final float[] m21545a() {
-        float f = this.f56333a;
-        float f2 = this.f56334b / 100.0f;
-        float f3 = this.f56335c / 100.0f;
-        float f4 = this.f56336d / 100.0f;
-        float f5 = this.f56337e;
-        char c = 2;
-        int i = 5;
-        char c2 = '\f';
-        char c3 = '\r';
-        float[] fArr = {-0.001f, f / 100.0f, 0.0f, f / 100.0f, 0.25f, f2, 0.5f, f3, 0.75f, f4, 1.0f, f5 / 100.0f, 1.001f, f5 / 100.0f};
-        int i2 = 100;
-        ArrayList arrayList = new ArrayList(100);
-        ArrayList arrayList2 = new ArrayList(100);
-        arrayList2.add(Float.valueOf(fArr[0]));
-        arrayList2.add(Float.valueOf(fArr[1]));
-        int i3 = 1;
-        while (i3 < i) {
-            int i4 = (i3 - 1) << 1;
-            float f6 = fArr[i4];
-            float f7 = fArr[i4 + 1];
-            int i5 = i3 << 1;
-            float f8 = fArr[i5];
-            float f9 = fArr[i5 + 1];
-            int i6 = i3 + 1;
-            int i7 = i6 << 1;
-            char c4 = c;
-            float f10 = fArr[i7];
-            char c5 = c2;
-            float f11 = fArr[i7 + 1];
-            int i8 = (i3 + 2) << 1;
-            float f12 = fArr[i8];
-            float f13 = fArr[i8 + 1];
-            char c6 = c3;
-            int i9 = 1;
-            while (i9 < i2) {
-                float f14 = i9 * 0.01f;
-                float f15 = f14 * f14;
-                float f16 = f15 * f14;
-                float m30595z = ((((((f8 * 3.0f) - f6) - (f10 * 3.0f)) + f12) * f16) + ((((f10 * 4.0f) + ((f6 * 2.0f) - (f8 * 5.0f))) - f12) * f15) + xf4.m30595z(f10, f6, f14, f8 * 2.0f)) * 0.5f;
-                float max = Math.max(0.0f, Math.min(1.0f, ((((((f9 * 3.0f) - f7) - (f11 * 3.0f)) + f13) * f16) + ((((4.0f * f11) + ((2.0f * f7) - (5.0f * f9))) - f13) * f15) + xf4.m30595z(f11, f7, f14, f9 * 2.0f)) * 0.5f));
-                if (m30595z > f6) {
-                    arrayList2.add(Float.valueOf(m30595z));
-                    arrayList2.add(Float.valueOf(max));
-                }
-                if ((i9 - 1) % 2 == 0) {
-                    arrayList.add(Float.valueOf(max));
-                }
-                i9++;
-                i2 = 100;
-            }
-            arrayList2.add(Float.valueOf(f10));
-            arrayList2.add(Float.valueOf(f11));
-            i3 = i6;
-            c = c4;
-            c2 = c5;
-            c3 = c6;
-            i = 5;
-            i2 = 100;
+    public final void m22465a() {
+        this.f58195d.clear();
+        this.f58195d.addAll(f58186m);
+        SharedPreferences.Editor edit = this.f58192a.edit();
+        for (int i = 0; i < ky0.f39131a.size(); i++) {
+            edit.remove("brush_color_" + i);
         }
-        arrayList2.add(Float.valueOf(fArr[c2]));
-        arrayList2.add(Float.valueOf(fArr[c3]));
-        this.f56338f = new float[arrayList.size()];
-        int i10 = 0;
-        while (true) {
-            float[] fArr2 = this.f56338f;
-            if (i10 >= fArr2.length) {
-                break;
-            }
-            fArr2[i10] = ((Float) arrayList.get(i10)).floatValue();
-            i10++;
-        }
-        int size = arrayList2.size();
-        float[] fArr3 = new float[size];
-        for (int i11 = 0; i11 < size; i11++) {
-            fArr3[i11] = ((Float) arrayList2.get(i11)).floatValue();
-        }
-        return fArr3;
+        edit.remove("brush_color_-1");
+        this.f58194c.clear();
+        edit.apply();
+        m22470g();
     }
 
     /* renamed from: b */
-    public final boolean m21546b() {
-        return ((double) Math.abs(this.f56333a - 0.0f)) < 1.0E-5d && ((double) Math.abs(this.f56334b - 25.0f)) < 1.0E-5d && ((double) Math.abs(this.f56335c - 50.0f)) < 1.0E-5d && ((double) Math.abs(this.f56336d - 75.0f)) < 1.0E-5d && ((double) Math.abs(this.f56337e - 100.0f)) < 1.0E-5d;
+    public final int m22466b(int i) {
+        int i2 = f58190q;
+        if (i < 0 || i >= i2) {
+            ru3.m26347i(kx8.m14955m(i2, "Color palette index should be in range 0 ... "));
+            return 0;
+        }
+        List list = f58187n;
+        ArrayList arrayList = new ArrayList(list);
+        arrayList.addAll(this.f58193b);
+        if (i < arrayList.size()) {
+            return ((Integer) arrayList.get(i)).intValue();
+        }
+        int i3 = f58189p;
+        return i < i3 ? ((Integer) list.get(i)).intValue() : ((Integer) f58186m.get(i - i3)).intValue();
     }
 
     /* renamed from: c */
-    public final void m21547c(NativeByteBuffer nativeByteBuffer) {
-        this.f56333a = nativeByteBuffer.readFloat(true);
-        this.f56334b = nativeByteBuffer.readFloat(true);
-        this.f56335c = nativeByteBuffer.readFloat(true);
-        this.f56336d = nativeByteBuffer.readFloat(true);
-        this.f56337e = nativeByteBuffer.readFloat(true);
+    public final int m22467c() {
+        Integer valueOf = Integer.valueOf(this.f58197f);
+        HashMap hashMap = this.f58194c;
+        Integer num = (Integer) hashMap.get(valueOf);
+        if (num == null) {
+            num = Integer.valueOf((int) this.f58192a.getLong("brush_color_" + this.f58197f, this.f58197f == -1 ? -1L : ((ky0) ky0.f39131a.get(r2)).mo5561b()));
+            hashMap.put(Integer.valueOf(this.f58197f), num);
+        }
+        return num.intValue();
     }
 
     /* renamed from: d */
-    public final void m21548d(NativeByteBuffer nativeByteBuffer) {
-        nativeByteBuffer.writeFloat(this.f56333a);
-        nativeByteBuffer.writeFloat(this.f56334b);
-        nativeByteBuffer.writeFloat(this.f56335c);
-        nativeByteBuffer.writeFloat(this.f56336d);
-        nativeByteBuffer.writeFloat(this.f56337e);
+    public final int m22468d() {
+        int m22467c = m22467c();
+        ArrayList arrayList = new ArrayList(f58187n);
+        arrayList.addAll(this.f58193b);
+        for (int i = 0; i < arrayList.size(); i++) {
+            if (((Integer) arrayList.get(i)).intValue() == m22467c) {
+                return i;
+            }
+        }
+        return 0;
+    }
+
+    /* renamed from: f */
+    public final float m22469f(String str, float f) {
+        return this.f58192a.getFloat("weight_" + str, f);
+    }
+
+    /* renamed from: g */
+    public final void m22470g() {
+        if (!this.f58195d.isEmpty() || this.f58196e) {
+            SharedPreferences.Editor edit = this.f58192a.edit();
+            if (!this.f58195d.isEmpty()) {
+                int i = 0;
+                while (i < f58188o) {
+                    edit.putLong(kx8.m14955m(i, "color_"), ((Integer) (i < this.f58195d.size() ? this.f58195d : f58186m).get(i)).intValue());
+                    i++;
+                }
+                ArrayList arrayList = this.f58193b;
+                arrayList.clear();
+                arrayList.addAll(this.f58195d);
+                this.f58195d.clear();
+            }
+            if (this.f58196e) {
+                if (((Integer) this.f58194c.get(Integer.valueOf(this.f58197f))) != null) {
+                    edit.putLong("brush_color_" + this.f58197f, r1.intValue());
+                }
+                this.f58196e = false;
+            }
+            edit.apply();
+        }
+    }
+
+    /* renamed from: h */
+    public final void m22471h(int i, boolean z) {
+        List list;
+        ArrayList arrayList = new ArrayList(f58187n);
+        Collection collection = this.f58193b;
+        arrayList.addAll(collection);
+        int indexOf = arrayList.indexOf(Integer.valueOf(i));
+        HashMap hashMap = this.f58194c;
+        if (indexOf != -1) {
+            if (z) {
+                hashMap.put(Integer.valueOf(this.f58197f), Integer.valueOf(m22466b(indexOf)));
+                this.f58196e = true;
+                return;
+            }
+            return;
+        }
+        if (!this.f58195d.isEmpty()) {
+            collection = this.f58195d;
+        }
+        ArrayList arrayList2 = new ArrayList(collection);
+        this.f58195d.clear();
+        this.f58195d.add(Integer.valueOf(i));
+        int i2 = 0;
+        while (true) {
+            int size = arrayList2.size() - 1;
+            list = this.f58195d;
+            if (i2 >= size) {
+                break;
+            }
+            list.add((Integer) arrayList2.get(i2));
+            i2++;
+        }
+        int size2 = list.size();
+        List list2 = f58186m;
+        int size3 = list2.size();
+        List list3 = this.f58195d;
+        if (size2 < size3) {
+            for (int size4 = list3.size(); size4 < list2.size(); size4++) {
+                this.f58195d.add((Integer) list2.get(size4));
+            }
+        } else if (list3.size() > list2.size()) {
+            this.f58195d = this.f58195d.subList(0, list2.size());
+        }
+        if (z) {
+            hashMap.put(Integer.valueOf(this.f58197f), Integer.valueOf(i));
+            this.f58196e = true;
+        }
+    }
+
+    /* renamed from: i */
+    public final void m22472i(int i, boolean z) {
+        this.f58197f = i;
+        if (z) {
+            this.f58192a.edit().putInt("brush", i).apply();
+        }
+        Integer num = (Integer) this.f58194c.get(Integer.valueOf(i));
+        if (num != null) {
+            m22471h(num.intValue(), false);
+            m22470g();
+        }
+    }
+
+    /* renamed from: j */
+    public final void m22473j(float f) {
+        this.f58200i = f;
+        this.f58192a.edit().putFloat("weight", f).apply();
+    }
+
+    /* renamed from: k */
+    public final void m22474k(String str, float f) {
+        this.f58192a.edit().putFloat("weight_" + str, f).apply();
     }
 }

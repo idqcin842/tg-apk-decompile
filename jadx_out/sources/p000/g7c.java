@@ -1,54 +1,38 @@
 package p000;
 
-import org.telegram.messenger.web.R;
-import org.telegram.p006ui.UserInfoActivity;
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_account;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class g7c implements v8c {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public class g7c extends f7c {
+    public static final int constructor = -1707742823;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f20742a;
-
-    /* renamed from: b */
-    public final /* synthetic */ UserInfoActivity f20743b;
-
-    public /* synthetic */ g7c(UserInfoActivity userInfoActivity, byte b) {
-        this.f20742a = b;
-        this.f20743b = userInfoActivity;
+    @Override // org.telegram.tgnet.TLObject
+    public String getName() {
+        return "peerStories";
     }
 
-    @Override // p000.v8c
-    /* renamed from: a */
-    public final void mo82a(Object obj) {
-        byte b = this.f20742a;
-        UserInfoActivity userInfoActivity = this.f20743b;
-        switch (b) {
-            case 0:
-                userInfoActivity.f54341K = (TL_account.TL_birthday) obj;
-                C1607ua c1607ua = userInfoActivity.f54357y;
-                if (c1607ua != null) {
-                    c1607ua.f72326h3.mo21494O(true);
-                }
-                userInfoActivity.m20341f0(true);
-                break;
-            default:
-                TLRPC.Chat chat = (TLRPC.Chat) obj;
-                if (userInfoActivity.f54342L != chat) {
-                    userInfoActivity.f54342L = chat;
-                    if (chat != null) {
-                        op2.m17888u(null, 2131751191, a01.m10b0(userInfoActivity), R.raw.contact_check, 36);
-                    }
-                    userInfoActivity.m20341f0(true);
-                    C1607ua c1607ua2 = userInfoActivity.f54357y;
-                    if (c1607ua2 != null) {
-                        c1607ua2.f72326h3.mo21494O(true);
-                        break;
-                    }
-                }
-                break;
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.peer = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.max_read_id = inputSerializedData.readInt32(z);
         }
+        this.stories = Vector.deserialize(inputSerializedData, new t1e((byte) 0), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(constructor);
+        outputSerializedData.writeInt32(this.flags);
+        this.peer.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeInt32(this.max_read_id);
+        }
+        Vector.serialize(outputSerializedData, this.stories);
     }
 }

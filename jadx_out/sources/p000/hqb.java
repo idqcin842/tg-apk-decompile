@@ -1,40 +1,59 @@
 package p000;
 
-import java.util.Locale;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public enum hqb extends vsb {
-    public hqb() {
-        super("RcdataLessthanSign", 10);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class hqb extends TLObject {
+    public boolean emojify;
+    private int flags;
+    public boolean proofread;
+    public String to_lang;
+    public iqb tone;
+
+    /* renamed from: a */
+    public static hqb m10925a(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (hqb) TLObject.TLdeserialize("inputAiComposeStyle", -1474231824 != i ? null : new hqb(), inputSerializedData, i, z);
     }
 
-    @Override // p000.vsb
-    /* renamed from: c */
-    public final void mo1735c(fqb fqbVar, fh1 fh1Var) {
-        if (fh1Var.m7548m('/')) {
-            fqbVar.m7771e();
-            fqbVar.m7767a(vsb.f77751w);
-            return;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputAiComposeStyle";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.emojify = TLObject.hasFlag(readInt32, 4);
+        this.proofread = TLObject.hasFlag(this.flags, 8);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.tone = iqb.m12041a(inputSerializedData, inputSerializedData.readInt32(z), z);
         }
-        if (fh1Var.m7550o() && fqbVar.f19386o != null) {
-            String str = "</" + fqbVar.f19386o;
-            Locale locale = Locale.ENGLISH;
-            String lowerCase = str.toLowerCase(locale);
-            String upperCase = str.toUpperCase(locale);
-            if (fh1Var.m7551p(lowerCase) <= -1 && fh1Var.m7551p(upperCase) <= -1) {
-                zpb m7770d = fqbVar.m7770d(false);
-                String str2 = fqbVar.f19386o;
-                m7770d.f91152e = str2;
-                m7770d.f91153f = str2 != null ? str2.toLowerCase(locale) : "";
-                fqbVar.f19380i = m7770d;
-                fqbVar.m7777k();
-                fh1Var.m7552q();
-                fqbVar.f19374c = vsb.f77719a;
-                return;
-            }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.to_lang = inputSerializedData.readString(z);
         }
-        fqbVar.m7774h("<");
-        fqbVar.f19374c = vsb.f77723c;
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1474231824);
+        int flag = TLObject.setFlag(this.flags, 4, this.emojify);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 8, this.proofread);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 1, this.tone != null);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 2, this.to_lang != null);
+        this.flags = flag4;
+        outputSerializedData.writeInt32(flag4);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.tone.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeString(this.to_lang);
+        }
     }
 }

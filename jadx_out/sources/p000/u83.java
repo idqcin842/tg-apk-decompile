@@ -1,87 +1,105 @@
 package p000;
 
-import android.util.SparseArray;
-import android.util.SparseBooleanArray;
-import java.util.HashMap;
-import java.util.Map;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class u83 extends dyb {
+public final class u83 {
 
-    /* renamed from: J */
-    public final boolean f72474J;
-
-    /* renamed from: K */
-    public final boolean f72475K;
-
-    /* renamed from: L */
-    public final boolean f72476L;
-
-    /* renamed from: M */
-    public final boolean f72477M;
-
-    /* renamed from: N */
-    public final boolean f72478N;
-
-    /* renamed from: O */
-    public final boolean f72479O;
-
-    /* renamed from: P */
-    public final boolean f72480P;
-
-    /* renamed from: Q */
-    public final SparseArray f72481Q;
-
-    /* renamed from: R */
-    public final SparseBooleanArray f72482R;
-
-    public u83(v83 v83Var) {
-        m6047d(v83Var);
-        this.f72474J = v83Var.f75445w0;
-        this.f72475K = v83Var.f75446x0;
-        this.f72476L = v83Var.f75447y0;
-        this.f72477M = v83Var.f75448z0;
-        this.f72478N = v83Var.f75440A0;
-        this.f72479O = v83Var.f75441B0;
-        this.f72480P = v83Var.f75442C0;
-        SparseArray sparseArray = v83Var.f75443D0;
-        SparseArray sparseArray2 = new SparseArray();
-        for (int i = 0; i < sparseArray.size(); i++) {
-            sparseArray2.put(sparseArray.keyAt(i), new HashMap((Map) sparseArray.valueAt(i)));
-        }
-        this.f72481Q = sparseArray2;
-        this.f72482R = v83Var.f75444E0.clone();
-    }
-
-    @Override // p000.dyb
     /* renamed from: a */
-    public final void mo6044a(byb bybVar) {
-        this.f13990H.put(bybVar.f7188a, bybVar);
-    }
+    public final String f74765a;
 
-    @Override // p000.dyb
     /* renamed from: b */
-    public final eyb mo6045b() {
-        return new v83(this);
-    }
+    public int f74766b;
 
-    @Override // p000.dyb
     /* renamed from: c */
-    public final dyb mo6046c() {
-        super.mo6046c();
-        return this;
+    public long f74767c;
+
+    /* renamed from: d */
+    public final mx6 f74768d;
+
+    /* renamed from: e */
+    public boolean f74769e;
+
+    /* renamed from: f */
+    public boolean f74770f;
+
+    /* renamed from: g */
+    public final /* synthetic */ v83 f74771g;
+
+    public u83(v83 v83Var, String str, int i, mx6 mx6Var) {
+        this.f74771g = v83Var;
+        this.f74765a = str;
+        this.f74766b = i;
+        this.f74767c = mx6Var == null ? -1L : mx6Var.f45257d;
+        if (mx6Var == null || !mx6Var.m17188c()) {
+            return;
+        }
+        this.f74768d = mx6Var;
     }
 
-    public u83() {
-        this.f72481Q = new SparseArray();
-        this.f72482R = new SparseBooleanArray();
-        this.f72474J = true;
-        this.f72475K = true;
-        this.f72476L = true;
-        this.f72477M = true;
-        this.f72478N = true;
-        this.f72479O = true;
-        this.f72480P = true;
+    /* renamed from: a */
+    public final boolean m28711a(C1612uk c1612uk) {
+        mx6 mx6Var = c1612uk.f75756d;
+        ube ubeVar = c1612uk.f75754b;
+        if (mx6Var == null) {
+            return this.f74766b != c1612uk.f75755c;
+        }
+        long j = this.f74767c;
+        if (j == -1) {
+            return false;
+        }
+        if (mx6Var.f45257d > j) {
+            return true;
+        }
+        mx6 mx6Var2 = this.f74768d;
+        if (mx6Var2 == null) {
+            return false;
+        }
+        int i = mx6Var2.f45255b;
+        int mo142b = ubeVar.mo142b(mx6Var.f45254a);
+        int mo142b2 = ubeVar.mo142b(mx6Var2.f45254a);
+        if (mx6Var.f45257d < mx6Var2.f45257d || mo142b < mo142b2) {
+            return false;
+        }
+        if (mo142b > mo142b2) {
+            return true;
+        }
+        if (!mx6Var.m17188c()) {
+            int i2 = mx6Var.f45258e;
+            return i2 == -1 || i2 > i;
+        }
+        int i3 = mx6Var.f45255b;
+        int i4 = mx6Var.f45256c;
+        if (i3 <= i) {
+            return i3 == i && i4 > mx6Var2.f45256c;
+        }
+        return true;
+    }
+
+    /* JADX WARN: Code restructure failed: missing block: B:4:0x000e, code lost:
+    
+        if (r0 < r8.mo970o()) goto L15;
+     */
+    /* renamed from: b */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final boolean m28712b(ube ubeVar, ube ubeVar2) {
+        mx6 mx6Var;
+        int i = this.f74766b;
+        if (i < ubeVar.mo970o()) {
+            v83 v83Var = this.f74771g;
+            tbe tbeVar = v83Var.f77930a;
+            ubeVar.m28823n(i, tbeVar);
+            for (int i2 = tbeVar.f71870m; i2 <= tbeVar.f71871n; i2++) {
+                int mo142b = ubeVar2.mo142b(ubeVar.mo145l(i2));
+                if (mo142b != -1) {
+                    i = ubeVar2.mo143f(mo142b, v83Var.f77931b, false).f65748c;
+                    break;
+                }
+            }
+            i = -1;
+        }
+        this.f74766b = i;
+        return i != -1 && ((mx6Var = this.f74768d) == null || ubeVar2.mo142b(mx6Var.f45254a) != -1);
     }
 }

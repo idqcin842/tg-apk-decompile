@@ -1,12 +1,12 @@
 package androidx.car.app.model;
 
-import p000.mv7;
-import p000.sgb;
+import p000.f4e;
+import p000.ux7;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class PaneTemplate implements sgb {
+public final class PaneTemplate implements f4e {
     private final ActionStrip mActionStrip;
     private final Action mHeaderAction;
     private final Pane mPane;
@@ -56,7 +56,7 @@ public final class PaneTemplate implements sgb {
         return "PaneTemplate";
     }
 
-    public PaneTemplate(mv7 mv7Var) {
+    public PaneTemplate(ux7 ux7Var) {
         throw null;
     }
 }

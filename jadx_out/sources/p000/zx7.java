@@ -1,169 +1,654 @@
 package p000;
 
-import android.text.TextUtils;
-import java.io.File;
-import java.util.ArrayList;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.tgnet.ConnectionsManager;
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_account;
+import java.nio.ByteOrder;
+import java.nio.charset.Charset;
+import java.nio.charset.StandardCharsets;
+import java.util.Arrays;
+import java.util.concurrent.atomic.AtomicReference;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class zx7 {
 
+    /* renamed from: d */
+    public static final char[] f94559d = {'\r', '\n'};
+
+    /* renamed from: e */
+    public static final char[] f94560e = {'\n'};
+
+    /* renamed from: f */
+    public static final wn5 f94561f = wn5.m31172p(5, StandardCharsets.US_ASCII, StandardCharsets.UTF_8, StandardCharsets.UTF_16, StandardCharsets.UTF_16BE, StandardCharsets.UTF_16LE);
+
+    /* renamed from: g */
+    public static final AtomicReference f94562g = new AtomicReference();
+
     /* renamed from: a */
-    public final /* synthetic */ TLRPC.SecureValueType f91646a;
+    public byte[] f94563a;
 
     /* renamed from: b */
-    public final /* synthetic */ boolean f91647b;
+    public int f94564b;
 
     /* renamed from: c */
-    public final /* synthetic */ int f91648c;
+    public int f94565c;
+
+    public zx7(int i) {
+        this.f94563a = new byte[i];
+        this.f94565c = i;
+    }
+
+    /* renamed from: b */
+    public static int m34356b(int i, int i2, int i3, int i4) {
+        byte b = (byte) i3;
+        return cbh.m3341d((byte) 0, nnh.m17814a(((i & 7) << 2) | ((i2 & 48) >> 4)), nnh.m17814a(((((byte) i2) & 15) << 4) | ((b & 60) >> 2)), nnh.m17814a(((b & 3) << 6) | (((byte) i4) & 63)));
+    }
 
     /* renamed from: d */
-    public final /* synthetic */ sy7 f91649d;
+    public static int m34357d(Charset charset) {
+        fhh.m7048h(f94561f.contains(charset), "Unsupported charset: %s", charset);
+        return (charset.equals(StandardCharsets.UTF_8) || charset.equals(StandardCharsets.US_ASCII)) ? 1 : 2;
+    }
 
-    public zx7(sy7 sy7Var, TLRPC.SecureValueType secureValueType, boolean z, int i) {
-        this.f91649d = sy7Var;
-        this.f91646a = secureValueType;
-        this.f91647b = z;
-        this.f91648c = i;
+    /* renamed from: e */
+    public static boolean m34358e(byte b) {
+        return (b & 192) == 128;
+    }
+
+    /* renamed from: A */
+    public final int m34359A() {
+        m34376f(1);
+        byte[] bArr = this.f94563a;
+        int i = this.f94564b;
+        this.f94564b = i + 1;
+        return bArr[i] & 255;
+    }
+
+    /* renamed from: B */
+    public final int m34360B() {
+        m34376f(4);
+        byte[] bArr = this.f94563a;
+        int i = this.f94564b;
+        int i2 = i + 1;
+        this.f94564b = i2;
+        int i3 = (bArr[i] & 255) << 8;
+        this.f94564b = i + 2;
+        int i4 = i3 | (bArr[i2] & 255);
+        this.f94564b = i + 4;
+        return i4;
+    }
+
+    /* renamed from: C */
+    public final long m34361C() {
+        m34376f(4);
+        byte[] bArr = this.f94563a;
+        int i = this.f94564b;
+        this.f94564b = i + 1;
+        this.f94564b = i + 2;
+        long j = ((bArr[i] & 255) << 24) | ((bArr[r3] & 255) << 16);
+        this.f94564b = i + 3;
+        long j2 = j | ((bArr[r8] & 255) << 8);
+        this.f94564b = i + 4;
+        return j2 | (bArr[r3] & 255);
+    }
+
+    /* renamed from: D */
+    public final int m34362D() {
+        m34376f(3);
+        byte[] bArr = this.f94563a;
+        int i = this.f94564b;
+        int i2 = i + 1;
+        this.f94564b = i2;
+        int i3 = (bArr[i] & 255) << 16;
+        int i4 = i + 2;
+        this.f94564b = i4;
+        int i5 = i3 | ((bArr[i2] & 255) << 8);
+        this.f94564b = i + 3;
+        return i5 | (bArr[i4] & 255);
+    }
+
+    /* renamed from: E */
+    public final int m34363E() {
+        int m34383m = m34383m();
+        if (m34383m >= 0) {
+            return m34383m;
+        }
+        t1e.m27432h(kx8.m14955m(m34383m, "Top bit not zero: "));
+        return 0;
+    }
+
+    /* renamed from: F */
+    public final int m34364F() {
+        long j = 0;
+        for (int i = 0; i < 9; i++) {
+            if (this.f94564b == this.f94565c) {
+                t1e.m27432h("Attempting to read a byte over the limit.");
+                return 0;
+            }
+            long m34359A = m34359A();
+            j |= (127 & m34359A) << (i * 7);
+            if ((m34359A & 128) == 0) {
+                break;
+            }
+        }
+        return cbh.m3339b(j);
+    }
+
+    /* renamed from: G */
+    public final long m34365G() {
+        long m34391u = m34391u();
+        if (m34391u >= 0) {
+            return m34391u;
+        }
+        t1e.m27432h(fk6.m7174n(m34391u, "Top bit not zero: "));
+        return 0L;
+    }
+
+    /* renamed from: H */
+    public final int m34366H() {
+        m34376f(2);
+        byte[] bArr = this.f94563a;
+        int i = this.f94564b;
+        int i2 = i + 1;
+        this.f94564b = i2;
+        int i3 = (bArr[i] & 255) << 8;
+        this.f94564b = i + 2;
+        return i3 | (bArr[i2] & 255);
+    }
+
+    /* renamed from: I */
+    public final long m34367I() {
+        int i;
+        m34376f(1);
+        long j = this.f94563a[this.f94564b];
+        int i2 = 7;
+        while (true) {
+            if (i2 < 0) {
+                break;
+            }
+            if (((1 << i2) & j) != 0) {
+                i2--;
+            } else if (i2 < 6) {
+                j &= r6 - 1;
+                i = 7 - i2;
+            } else if (i2 == 7) {
+                i = 1;
+            }
+        }
+        i = 0;
+        if (i == 0) {
+            throw new NumberFormatException(fk6.m7174n(j, "Invalid UTF-8 sequence first byte: "));
+        }
+        m34376f(i);
+        for (int i3 = 1; i3 < i; i3++) {
+            if ((this.f94563a[this.f94564b + i3] & 192) != 128) {
+                throw new NumberFormatException(fk6.m7174n(j, "Invalid UTF-8 sequence continuation byte: "));
+            }
+            j = (j << 6) | (r4 & 63);
+        }
+        this.f94564b += i;
+        return j;
+    }
+
+    /* renamed from: J */
+    public final Charset m34368J() {
+        if (m34374a() >= 3) {
+            byte[] bArr = this.f94563a;
+            int i = this.f94564b;
+            if (bArr[i] == -17 && bArr[i + 1] == -69 && bArr[i + 2] == -65) {
+                this.f94564b = i + 3;
+                return StandardCharsets.UTF_8;
+            }
+        }
+        if (m34374a() < 2) {
+            return null;
+        }
+        byte[] bArr2 = this.f94563a;
+        int i2 = this.f94564b;
+        byte b = bArr2[i2];
+        if (b == -2 && bArr2[i2 + 1] == -1) {
+            this.f94564b = i2 + 2;
+            return StandardCharsets.UTF_16BE;
+        }
+        if (b != -1 || bArr2[i2 + 1] != -2) {
+            return null;
+        }
+        this.f94564b = i2 + 2;
+        return StandardCharsets.UTF_16LE;
+    }
+
+    /* renamed from: K */
+    public final void m34369K(int i) {
+        byte[] bArr = this.f94563a;
+        if (bArr.length < i) {
+            bArr = new byte[i];
+        }
+        m34370L(i, bArr);
+    }
+
+    /* renamed from: L */
+    public final void m34370L(int i, byte[] bArr) {
+        this.f94563a = bArr;
+        this.f94565c = i;
+        this.f94564b = 0;
+    }
+
+    /* renamed from: M */
+    public final void m34371M(int i) {
+        fhh.m7046f(i >= 0 && i <= this.f94563a.length);
+        this.f94565c = i;
+    }
+
+    /* renamed from: N */
+    public final void m34372N(int i) {
+        fhh.m7046f(i >= 0 && i <= this.f94565c);
+        this.f94564b = i;
+    }
+
+    /* renamed from: O */
+    public final void m34373O(int i) {
+        m34372N(this.f94564b + i);
     }
 
     /* renamed from: a */
-    public static TLRPC.InputSecureFile m32667a(dw9 dw9Var) {
-        if (dw9Var.f13810d == null) {
-            TLRPC.TL_inputSecureFile tL_inputSecureFile = new TLRPC.TL_inputSecureFile();
-            TLRPC.TL_secureFile tL_secureFile = dw9Var.f13808b;
-            tL_inputSecureFile.f50339id = tL_secureFile.f50412id;
-            tL_inputSecureFile.access_hash = tL_secureFile.access_hash;
-            return tL_inputSecureFile;
-        }
-        TLRPC.TL_inputSecureFileUploaded tL_inputSecureFileUploaded = new TLRPC.TL_inputSecureFileUploaded();
-        TLRPC.TL_inputFile tL_inputFile = dw9Var.f13810d;
-        tL_inputSecureFileUploaded.f50340id = tL_inputFile.f50279id;
-        tL_inputSecureFileUploaded.parts = tL_inputFile.parts;
-        tL_inputSecureFileUploaded.md5_checksum = tL_inputFile.md5_checksum;
-        tL_inputSecureFileUploaded.file_hash = dw9Var.f13812f;
-        tL_inputSecureFileUploaded.secret = dw9Var.f13811e;
-        return tL_inputSecureFileUploaded;
+    public final int m34374a() {
+        return Math.max(this.f94565c - this.f94564b, 0);
     }
 
-    /* renamed from: b */
-    public static void m32668b(dw9 dw9Var, TLRPC.TL_secureFile tL_secureFile) {
-        b84.m2447H(e7c.f14729t0);
-        File m2450K = b84.m2450K(dw9Var);
-        String str = dw9Var.f13808b.dc_id + "_" + dw9Var.f13808b.f50412id;
-        b84.m2447H(e7c.f14729t0);
-        File m2450K2 = b84.m2450K(tL_secureFile);
-        String str2 = tL_secureFile.dc_id + "_" + tL_secureFile.f50412id;
-        m2450K.renameTo(m2450K2);
-        uj5.m26779z().m26789P(str, str2, null);
-    }
-
-    /* JADX WARN: Multi-variable type inference failed */
     /* renamed from: c */
-    public final void m32669c(TLRPC.TL_secureRequiredType tL_secureRequiredType, String str, String str2, TLRPC.TL_secureRequiredType tL_secureRequiredType2, String str3, ArrayList arrayList, dw9 dw9Var, ArrayList arrayList2, dw9 dw9Var2, dw9 dw9Var3, Runnable runnable, mx4 mx4Var) {
-        TLRPC.TL_inputSecureValue tL_inputSecureValue;
-        TLRPC.TL_securePlainPhone tL_securePlainPhone;
-        TLRPC.TL_inputSecureValue tL_inputSecureValue2;
-        int i;
-        boolean isEmpty = TextUtils.isEmpty(str2);
-        sy7 sy7Var = this.f91649d;
-        if (!isEmpty) {
-            tL_inputSecureValue = new TLRPC.TL_inputSecureValue();
-            tL_inputSecureValue.type = tL_secureRequiredType.type;
-            tL_inputSecureValue.flags |= 1;
-            kj2 m25240d1 = sy7Var.m25240d1(AbstractC1097nl.m16757i1(str2));
-            TLRPC.TL_secureData tL_secureData = new TLRPC.TL_secureData();
-            tL_inputSecureValue.data = tL_secureData;
-            tL_secureData.data = (byte[]) m25240d1.f36952c;
-            tL_secureData.data_hash = (byte[]) m25240d1.f36953d;
-            tL_secureData.secret = (byte[]) m25240d1.f36950a;
-        } else if (TextUtils.isEmpty(str)) {
-            tL_inputSecureValue = null;
-        } else {
-            TLRPC.SecureValueType secureValueType = this.f91646a;
-            if (secureValueType instanceof TLRPC.TL_secureValueTypeEmail) {
-                TLRPC.TL_securePlainEmail tL_securePlainEmail = new TLRPC.TL_securePlainEmail();
-                tL_securePlainEmail.email = str;
-                tL_securePlainPhone = tL_securePlainEmail;
-            } else {
-                if (!(secureValueType instanceof TLRPC.TL_secureValueTypePhone)) {
-                    return;
-                }
-                TLRPC.TL_securePlainPhone tL_securePlainPhone2 = new TLRPC.TL_securePlainPhone();
-                tL_securePlainPhone2.phone = str;
-                tL_securePlainPhone = tL_securePlainPhone2;
-            }
-            TLRPC.TL_inputSecureValue tL_inputSecureValue3 = new TLRPC.TL_inputSecureValue();
-            tL_inputSecureValue3.type = tL_secureRequiredType.type;
-            tL_inputSecureValue3.flags |= 32;
-            tL_inputSecureValue3.plain_data = tL_securePlainPhone;
-            tL_inputSecureValue = tL_inputSecureValue3;
+    public final void m34375c(int i) {
+        byte[] bArr = this.f94563a;
+        if (i > bArr.length) {
+            this.f94563a = Arrays.copyOf(bArr, i);
         }
-        boolean z = this.f91647b;
-        if (!z && tL_inputSecureValue == null) {
-            if (mx4Var != null) {
-                mx4Var.m15993P0(null, null);
-                return;
-            }
+    }
+
+    /* renamed from: f */
+    public final void m34376f(int i) {
+        Boolean bool = (Boolean) f94562g.get();
+        if (!(bool != null ? bool.booleanValue() : yx7.f91486a) || m34374a() >= i) {
             return;
         }
-        if (tL_secureRequiredType2 != null) {
-            TLRPC.TL_inputSecureValue tL_inputSecureValue4 = new TLRPC.TL_inputSecureValue();
-            tL_inputSecureValue4.type = tL_secureRequiredType2.type;
-            if (!TextUtils.isEmpty(str3)) {
-                tL_inputSecureValue4.flags |= 1;
-                kj2 m25240d12 = sy7Var.m25240d1(AbstractC1097nl.m16757i1(str3));
-                TLRPC.TL_secureData tL_secureData2 = new TLRPC.TL_secureData();
-                tL_inputSecureValue4.data = tL_secureData2;
-                tL_secureData2.data = (byte[]) m25240d12.f36952c;
-                tL_secureData2.data_hash = (byte[]) m25240d12.f36953d;
-                tL_secureData2.secret = (byte[]) m25240d12.f36950a;
-            }
-            if (dw9Var2 != null) {
-                tL_inputSecureValue4.front_side = m32667a(dw9Var2);
-                tL_inputSecureValue4.flags |= 2;
-            }
-            if (dw9Var3 != null) {
-                tL_inputSecureValue4.reverse_side = m32667a(dw9Var3);
-                tL_inputSecureValue4.flags |= 4;
-            }
-            if (dw9Var != null) {
-                tL_inputSecureValue4.selfie = m32667a(dw9Var);
-                tL_inputSecureValue4.flags |= 8;
-            }
-            if (arrayList2 != null && !arrayList2.isEmpty()) {
-                tL_inputSecureValue4.flags |= 64;
-                int size = arrayList2.size();
-                for (int i2 = 0; i2 < size; i2++) {
-                    tL_inputSecureValue4.translation.add(m32667a((dw9) arrayList2.get(i2)));
-                }
-            }
-            if (arrayList != null && !arrayList.isEmpty()) {
-                tL_inputSecureValue4.flags |= 16;
-                int size2 = arrayList.size();
-                for (int i3 = 0; i3 < size2; i3++) {
-                    tL_inputSecureValue4.files.add(m32667a((dw9) arrayList.get(i3)));
-                }
-            }
-            if (!z) {
-                tL_inputSecureValue2 = tL_inputSecureValue4;
-                TL_account.saveSecureValue savesecurevalue = new TL_account.saveSecureValue();
-                savesecurevalue.value = tL_inputSecureValue;
-                savesecurevalue.secure_secret_id = sy7Var.f68656c1;
-                i = ((AbstractC1227e) sy7Var).currentAccount;
-                ConnectionsManager.getInstance(i).sendRequest(savesecurevalue, new yx7(this, mx4Var, str, savesecurevalue, tL_secureRequiredType2, tL_secureRequiredType, arrayList, dw9Var, dw9Var2, dw9Var3, arrayList2, str2, str3, runnable, this, tL_inputSecureValue2));
-            }
-            tL_inputSecureValue = tL_inputSecureValue4;
+        kp5.m14727h(m34374a(), lbb.m15367l(i, "bytesNeeded= ", ", bytesLeft="));
+    }
+
+    /* renamed from: g */
+    public final char m34377g(int i, ByteOrder byteOrder) {
+        byte b;
+        byte b2;
+        m34376f(2);
+        ByteOrder byteOrder2 = ByteOrder.BIG_ENDIAN;
+        byte[] bArr = this.f94563a;
+        int i2 = this.f94564b + i;
+        if (byteOrder == byteOrder2) {
+            b = bArr[i2];
+            b2 = bArr[i2 + 1];
+        } else {
+            b = bArr[i2 + 1];
+            b2 = bArr[i2];
         }
-        tL_inputSecureValue2 = null;
-        TL_account.saveSecureValue savesecurevalue2 = new TL_account.saveSecureValue();
-        savesecurevalue2.value = tL_inputSecureValue;
-        savesecurevalue2.secure_secret_id = sy7Var.f68656c1;
-        i = ((AbstractC1227e) sy7Var).currentAccount;
-        ConnectionsManager.getInstance(i).sendRequest(savesecurevalue2, new yx7(this, mx4Var, str, savesecurevalue2, tL_secureRequiredType2, tL_secureRequiredType, arrayList, dw9Var, dw9Var2, dw9Var3, arrayList2, str2, str3, runnable, this, tL_inputSecureValue2));
+        return (char) ((b << 8) | (b2 & 255));
+    }
+
+    /* renamed from: h */
+    public final int m34378h(Charset charset) {
+        int i;
+        fhh.m7048h(f94561f.contains(charset), "Unsupported charset: %s", charset);
+        if (m34374a() < m34357d(charset)) {
+            ui4.m29128o("position=", this.f94564b, ", limit=", this.f94565c);
+            return 0;
+        }
+        int i2 = 1;
+        if (charset.equals(StandardCharsets.US_ASCII)) {
+            byte b = this.f94563a[this.f94564b];
+            if ((b & 128) == 0) {
+                i = b & 255;
+                return (i << 8) | i2;
+            }
+            return 0;
+        }
+        if (charset.equals(StandardCharsets.UTF_8)) {
+            byte b2 = this.f94563a[this.f94564b];
+            int i3 = (b2 & 128) == 0 ? 1 : ((b2 & 224) == 192 && m34374a() >= 2 && m34358e(this.f94563a[this.f94564b + 1])) ? 2 : ((this.f94563a[this.f94564b] & 240) == 224 && m34374a() >= 3 && m34358e(this.f94563a[this.f94564b + 1]) && m34358e(this.f94563a[this.f94564b + 2])) ? 3 : ((this.f94563a[this.f94564b] & 248) == 240 && m34374a() >= 4 && m34358e(this.f94563a[this.f94564b + 1]) && m34358e(this.f94563a[this.f94564b + 2]) && m34358e(this.f94563a[this.f94564b + 3])) ? 4 : 0;
+            if (i3 == 1) {
+                i = this.f94563a[this.f94564b] & 255;
+            } else if (i3 == 2) {
+                byte[] bArr = this.f94563a;
+                int i4 = this.f94564b;
+                i = m34356b(0, 0, bArr[i4], bArr[i4 + 1]);
+            } else {
+                if (i3 != 3) {
+                    if (i3 == 4) {
+                        byte[] bArr2 = this.f94563a;
+                        int i5 = this.f94564b;
+                        i = m34356b(bArr2[i5], bArr2[i5 + 1], bArr2[i5 + 2], bArr2[i5 + 3]);
+                    }
+                    return 0;
+                }
+                byte[] bArr3 = this.f94563a;
+                int i6 = this.f94564b;
+                i = m34356b(0, bArr3[i6] & 15, bArr3[i6 + 1], bArr3[i6 + 2]);
+            }
+            i2 = i3;
+        } else {
+            ByteOrder byteOrder = charset.equals(StandardCharsets.UTF_16LE) ? ByteOrder.LITTLE_ENDIAN : ByteOrder.BIG_ENDIAN;
+            char m34377g = m34377g(0, byteOrder);
+            if (!Character.isHighSurrogate(m34377g) || m34374a() < 4) {
+                i = m34377g;
+                i2 = 2;
+            } else {
+                i = Character.toCodePoint(m34377g, m34377g(2, byteOrder));
+                i2 = 4;
+            }
+        }
+        return (i << 8) | i2;
+    }
+
+    /* renamed from: i */
+    public final int m34379i() {
+        if (m34374a() < 4) {
+            ui4.m29128o("position=", this.f94564b, ", limit=", this.f94565c);
+            return 0;
+        }
+        int m34383m = m34383m();
+        this.f94564b -= 4;
+        return m34383m;
+    }
+
+    /* renamed from: j */
+    public final int m34380j() {
+        m34376f(1);
+        return this.f94563a[this.f94564b] & 255;
+    }
+
+    /* renamed from: k */
+    public final void m34381k(int i, int i2, byte[] bArr) {
+        m34376f(i2);
+        System.arraycopy(this.f94563a, this.f94564b, bArr, i, i2);
+        this.f94564b += i2;
+    }
+
+    /* renamed from: l */
+    public final char m34382l(Charset charset, char[] cArr) {
+        int m34378h;
+        if (m34374a() >= m34357d(charset) && (m34378h = m34378h(charset)) != 0) {
+            long j = m34378h >>> 8;
+            fhh.m7044d(j, "out of range: %s", (j >> 32) == 0);
+            int i = (int) j;
+            if (!Character.isSupplementaryCodePoint(i)) {
+                long j2 = i;
+                char c = (char) j2;
+                fhh.m7044d(j2, "Out of range: %s", ((long) c) == j2);
+                for (char c2 : cArr) {
+                    if (c2 == c) {
+                        this.f94564b = cbh.m3339b(m34378h & xm7.f86684d4) + this.f94564b;
+                        return c;
+                    }
+                }
+            }
+        }
+        return (char) 0;
+    }
+
+    /* renamed from: m */
+    public final int m34383m() {
+        m34376f(4);
+        byte[] bArr = this.f94563a;
+        int i = this.f94564b;
+        int i2 = i + 1;
+        this.f94564b = i2;
+        int i3 = (bArr[i] & 255) << 24;
+        int i4 = i + 2;
+        this.f94564b = i4;
+        int i5 = i3 | ((bArr[i2] & 255) << 16);
+        int i6 = i + 3;
+        this.f94564b = i6;
+        int i7 = i5 | ((bArr[i4] & 255) << 8);
+        this.f94564b = i + 4;
+        return i7 | (bArr[i6] & 255);
+    }
+
+    /* renamed from: n */
+    public final String m34384n(Charset charset) {
+        int i;
+        fhh.m7048h(f94561f.contains(charset), "Unsupported charset: %s", charset);
+        if (m34374a() == 0) {
+            return null;
+        }
+        Charset charset2 = StandardCharsets.US_ASCII;
+        if (!charset.equals(charset2)) {
+            m34368J();
+        }
+        if (charset.equals(StandardCharsets.UTF_8) || charset.equals(charset2)) {
+            i = 1;
+        } else {
+            if (!charset.equals(StandardCharsets.UTF_16) && !charset.equals(StandardCharsets.UTF_16LE) && !charset.equals(StandardCharsets.UTF_16BE)) {
+                kp5.m14735p(charset, "Unsupported charset: ");
+                return null;
+            }
+            i = 2;
+        }
+        int i2 = this.f94564b;
+        while (true) {
+            int i3 = this.f94565c;
+            if (i2 >= i3 - (i - 1)) {
+                i2 = i3;
+                break;
+            }
+            if ((charset.equals(StandardCharsets.UTF_8) || charset.equals(StandardCharsets.US_ASCII)) && jwe.m13817R(this.f94563a[i2])) {
+                break;
+            }
+            if (charset.equals(StandardCharsets.UTF_16) || charset.equals(StandardCharsets.UTF_16BE)) {
+                byte[] bArr = this.f94563a;
+                if (bArr[i2] == 0 && jwe.m13817R(bArr[i2 + 1])) {
+                    break;
+                }
+            }
+            if (charset.equals(StandardCharsets.UTF_16LE)) {
+                byte[] bArr2 = this.f94563a;
+                if (bArr2[i2 + 1] == 0 && jwe.m13817R(bArr2[i2])) {
+                    break;
+                }
+            }
+            i2 += i;
+        }
+        String m34395y = m34395y(i2 - this.f94564b, charset);
+        if (this.f94564b != this.f94565c && m34382l(charset, f94559d) == '\r') {
+            m34382l(charset, f94560e);
+        }
+        return m34395y;
+    }
+
+    /* renamed from: o */
+    public final int m34385o() {
+        m34376f(4);
+        byte[] bArr = this.f94563a;
+        int i = this.f94564b;
+        int i2 = i + 1;
+        this.f94564b = i2;
+        int i3 = bArr[i] & 255;
+        int i4 = i + 2;
+        this.f94564b = i4;
+        int i5 = i3 | ((bArr[i2] & 255) << 8);
+        int i6 = i + 3;
+        this.f94564b = i6;
+        int i7 = i5 | ((bArr[i4] & 255) << 16);
+        this.f94564b = i + 4;
+        return i7 | ((bArr[i6] & 255) << 24);
+    }
+
+    /* renamed from: p */
+    public final long m34386p() {
+        m34376f(8);
+        byte[] bArr = this.f94563a;
+        int i = this.f94564b;
+        this.f94564b = i + 1;
+        this.f94564b = i + 2;
+        long j = (bArr[i] & 255) | ((bArr[r3] & 255) << 8);
+        this.f94564b = i + 3;
+        long j2 = j | ((bArr[r8] & 255) << 16);
+        this.f94564b = i + 4;
+        long j3 = j2 | ((bArr[r3] & 255) << 24);
+        this.f94564b = i + 5;
+        long j4 = j3 | ((bArr[r8] & 255) << 32);
+        this.f94564b = i + 6;
+        long j5 = j4 | ((bArr[r3] & 255) << 40);
+        this.f94564b = i + 7;
+        long j6 = j5 | ((bArr[r8] & 255) << 48);
+        this.f94564b = i + 8;
+        return j6 | ((bArr[r3] & 255) << 56);
+    }
+
+    /* renamed from: q */
+    public final short m34387q() {
+        m34376f(2);
+        byte[] bArr = this.f94563a;
+        int i = this.f94564b;
+        int i2 = i + 1;
+        this.f94564b = i2;
+        int i3 = bArr[i] & 255;
+        this.f94564b = i + 2;
+        return (short) (i3 | ((bArr[i2] & 255) << 8));
+    }
+
+    /* renamed from: r */
+    public final long m34388r() {
+        m34376f(4);
+        byte[] bArr = this.f94563a;
+        int i = this.f94564b;
+        this.f94564b = i + 1;
+        this.f94564b = i + 2;
+        long j = (bArr[i] & 255) | ((bArr[r3] & 255) << 8);
+        this.f94564b = i + 3;
+        long j2 = j | ((bArr[r8] & 255) << 16);
+        this.f94564b = i + 4;
+        return j2 | ((bArr[r3] & 255) << 24);
+    }
+
+    /* renamed from: s */
+    public final int m34389s() {
+        int m34385o = m34385o();
+        if (m34385o >= 0) {
+            return m34385o;
+        }
+        t1e.m27432h(kx8.m14955m(m34385o, "Top bit not zero: "));
+        return 0;
+    }
+
+    /* renamed from: t */
+    public final int m34390t() {
+        m34376f(2);
+        byte[] bArr = this.f94563a;
+        int i = this.f94564b;
+        int i2 = i + 1;
+        this.f94564b = i2;
+        int i3 = bArr[i] & 255;
+        this.f94564b = i + 2;
+        return i3 | ((bArr[i2] & 255) << 8);
+    }
+
+    /* renamed from: u */
+    public final long m34391u() {
+        m34376f(8);
+        byte[] bArr = this.f94563a;
+        int i = this.f94564b;
+        this.f94564b = i + 1;
+        this.f94564b = i + 2;
+        long j = ((bArr[i] & 255) << 56) | ((bArr[r3] & 255) << 48);
+        this.f94564b = i + 3;
+        long j2 = j | ((bArr[r8] & 255) << 40);
+        this.f94564b = i + 4;
+        long j3 = j2 | ((bArr[r3] & 255) << 32);
+        this.f94564b = i + 5;
+        long j4 = j3 | ((bArr[r8] & 255) << 24);
+        this.f94564b = i + 6;
+        long j5 = j4 | ((bArr[r3] & 255) << 16);
+        this.f94564b = i + 7;
+        long j6 = j5 | ((bArr[r8] & 255) << 8);
+        this.f94564b = i + 8;
+        return j6 | (bArr[r3] & 255);
+    }
+
+    /* renamed from: v */
+    public final String m34392v() {
+        if (m34374a() == 0) {
+            return null;
+        }
+        int i = this.f94564b;
+        while (i < this.f94565c && this.f94563a[i] != 0) {
+            i++;
+        }
+        byte[] bArr = this.f94563a;
+        int i2 = this.f94564b;
+        String str = jwe.f35409a;
+        String str2 = new String(bArr, i2, i - i2, StandardCharsets.UTF_8);
+        this.f94564b = i;
+        if (i < this.f94565c) {
+            this.f94564b = i + 1;
+        }
+        return str2;
+    }
+
+    /* renamed from: w */
+    public final String m34393w(int i) {
+        Boolean bool = (Boolean) f94562g.get();
+        if ((bool != null ? bool.booleanValue() : yx7.f91486a) && m34374a() < i) {
+            StringBuilder m15367l = lbb.m15367l(i, "bytesNeeded= ", ", bytesLeft=");
+            m15367l.append(m34374a());
+            throw new StringIndexOutOfBoundsException(m15367l.toString());
+        }
+        if (i == 0) {
+            return "";
+        }
+        int i2 = this.f94564b;
+        int i3 = (i2 + i) - 1;
+        int i4 = (i3 >= this.f94565c || this.f94563a[i3] != 0) ? i : i - 1;
+        byte[] bArr = this.f94563a;
+        String str = jwe.f35409a;
+        String str2 = new String(bArr, i2, i4, StandardCharsets.UTF_8);
+        this.f94564b += i;
+        return str2;
+    }
+
+    /* renamed from: x */
+    public final short m34394x() {
+        m34376f(2);
+        byte[] bArr = this.f94563a;
+        int i = this.f94564b;
+        int i2 = i + 1;
+        this.f94564b = i2;
+        int i3 = (bArr[i] & 255) << 8;
+        this.f94564b = i + 2;
+        return (short) (i3 | (bArr[i2] & 255));
+    }
+
+    /* renamed from: y */
+    public final String m34395y(int i, Charset charset) {
+        Boolean bool = (Boolean) f94562g.get();
+        if (!(bool != null ? bool.booleanValue() : yx7.f91486a) || m34374a() >= i) {
+            String str = new String(this.f94563a, this.f94564b, i, charset);
+            this.f94564b += i;
+            return str;
+        }
+        StringBuilder m15367l = lbb.m15367l(i, "bytesNeeded= ", ", bytesLeft=");
+        m15367l.append(m34374a());
+        throw new StringIndexOutOfBoundsException(m15367l.toString());
+    }
+
+    /* renamed from: z */
+    public final int m34396z() {
+        return (m34359A() << 21) | (m34359A() << 14) | (m34359A() << 7) | m34359A();
+    }
+
+    public zx7() {
+        this.f94563a = jwe.f35410b;
+    }
+
+    public zx7(byte[] bArr) {
+        this.f94563a = bArr;
+        this.f94565c = bArr.length;
+    }
+
+    public zx7(int i, byte[] bArr) {
+        this.f94563a = bArr;
+        this.f94565c = i;
     }
 }

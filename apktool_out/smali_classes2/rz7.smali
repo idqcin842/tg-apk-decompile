@@ -1,19 +1,19 @@
 .class public final synthetic Lrz7;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Landroid/view/View$OnTouchListener;
+.implements Lorg/telegram/tgnet/RequestDelegate;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lorg/telegram/ui/p;
+.field public final synthetic b:Lv08;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lorg/telegram/ui/p;B)V
+.method public synthetic constructor <init>(Lv08;B)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lrz7;->b:Lorg/telegram/ui/p;
+    iput-object p1, p0, Lrz7;->b:Lv08;
 
     .line 4
     .line 5
@@ -35,175 +35,131 @@
 
 
 # virtual methods
-.method public final onTouch(Landroid/view/View;Landroid/view/MotionEvent;)Z
-    .locals 3
+.method public final run(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
+    .locals 2
 
     .line 1
-    iget-byte p1, p0, Lrz7;->a:B
+    iget-byte v0, p0, Lrz7;->a:B
 
     .line 2
     .line 3
-    const/4 v0, 0x0
+    iget-object p0, p0, Lrz7;->b:Lv08;
 
     .line 4
-    const/4 v1, 0x1
-
     .line 5
-    const/4 v2, 0x0
+    packed-switch v0, :pswitch_data_0
 
     .line 6
-    iget-object p0, p0, Lrz7;->b:Lorg/telegram/ui/p;
-
     .line 7
     .line 8
-    packed-switch p1, :pswitch_data_0
+    new-instance p2, Lmm7;
 
     .line 9
     .line 10
-    .line 11
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getParentActivity()Landroid/app/Activity;
+    const/16 v0, 0x12
 
+    .line 11
     .line 12
+    invoke-direct {p2, p0, p1, v0}, Lmm7;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+
     .line 13
     .line 14
-    move-result-object p1
-
     .line 15
-    if-nez p1, :cond_0
+    invoke-static {p2}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 16
     .line 17
-    move v1, v2
-
     .line 18
-    goto :goto_0
+    return-void
 
     .line 19
-    :cond_0
-    invoke-virtual {p2}, Landroid/view/MotionEvent;->getAction()I
+    :pswitch_0
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 20
     .line 21
     .line 22
-    move-result p1
+    new-instance p1, Lnz7;
 
     .line 23
-    if-ne p1, v1, :cond_1
-
     .line 24
+    const/4 p2, 0x4
+
     .line 25
-    new-instance p1, Luv2;
+    invoke-direct {p1, p0, p2}, Lnz7;-><init>(Lv08;B)V
 
     .line 26
     .line 27
-    invoke-direct {p1, v0, v2}, Luv2;-><init>(Ljava/util/ArrayList;Z)V
-
     .line 28
+    invoke-static {p1}, Lgm;->h3(Ljava/lang/Runnable;)V
+
     .line 29
     .line 30
-    iput-boolean v1, p1, Luv2;->n:Z
-
     .line 31
+    return-void
+
     .line 32
-    new-instance p2, Lsz7;
+    :pswitch_1
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 33
     .line 34
-    const/4 v0, 0x2
-
     .line 35
-    invoke-direct {p2, p0, v0}, Lsz7;-><init>(Lorg/telegram/ui/p;B)V
+    new-instance p1, Lmm7;
 
     .line 36
     .line 37
+    const/16 v0, 0x13
+
     .line 38
-    iput-object p2, p1, Luv2;->r:Ltv2;
-
     .line 39
-    .line 40
-    invoke-virtual {p0, p1}, Lorg/telegram/ui/p;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
+    invoke-direct {p1, p0, p2, v0}, Lmm7;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
+    .line 40
     .line 41
     .line 42
+    invoke-static {p1}, Lgm;->h3(Ljava/lang/Runnable;)V
+
     .line 43
-    :cond_1
-    :goto_0
-    return v1
-
     .line 44
-    :pswitch_0
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getParentActivity()Landroid/app/Activity;
-
     .line 45
+    return-void
+
     .line 46
+    :pswitch_2
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 47
-    move-result-object p1
-
     .line 48
-    if-nez p1, :cond_2
-
     .line 49
-    .line 50
-    move v1, v2
+    new-instance v0, Lu87;
 
+    .line 50
     .line 51
-    goto :goto_1
+    const/16 v1, 0x1c
 
     .line 52
-    :cond_2
-    invoke-virtual {p2}, Landroid/view/MotionEvent;->getAction()I
-
     .line 53
+    invoke-direct {v0, p0, p2, p1, v1}, Lu87;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+
     .line 54
     .line 55
-    move-result p1
-
     .line 56
-    if-ne p1, v1, :cond_3
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 57
     .line 58
-    new-instance p1, Luv2;
-
     .line 59
+    return-void
+
     .line 60
-    invoke-direct {p1, v0, v2}, Luv2;-><init>(Ljava/util/ArrayList;Z)V
+    nop
 
     .line 61
-    .line 62
-    .line 63
-    iput-boolean v1, p1, Luv2;->n:Z
-
-    .line 64
-    .line 65
-    new-instance p2, Lsz7;
-
-    .line 66
-    .line 67
-    const/4 v0, 0x4
-
-    .line 68
-    invoke-direct {p2, p0, v0}, Lsz7;-><init>(Lorg/telegram/ui/p;B)V
-
-    .line 69
-    .line 70
-    .line 71
-    iput-object p2, p1, Luv2;->r:Ltv2;
-
-    .line 72
-    .line 73
-    invoke-virtual {p0, p1}, Lorg/telegram/ui/p;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
-
-    .line 74
-    .line 75
-    .line 76
-    :cond_3
-    :goto_1
-    return v1
-
-    .line 77
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

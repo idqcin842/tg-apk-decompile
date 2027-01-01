@@ -1,140 +1,61 @@
 .class public final Lv34;
-.super Ljava/lang/ThreadLocal;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final a:Lole;
+
+.field public final b:[I
 
 
 # direct methods
-.method public synthetic constructor <init>(B)V
-    .locals 0
+.method public varargs constructor <init>(Lole;[I)V
+    .locals 3
 
     .line 1
-    iput-byte p1, p0, Lv34;->a:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/ThreadLocal;-><init>()V
-
     .line 4
+    array-length v0, p2
+
     .line 5
+    if-nez v0, :cond_0
+
     .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public final initialValue()Ljava/lang/Object;
-    .locals 4
-
-    .line 1
-    iget-byte p0, p0, Lv34;->a:B
-
-    .line 2
-    .line 3
-    packed-switch p0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    const-wide/16 v0, 0x0
-
     .line 7
-    .line 8
-    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    new-instance v0, Ljava/lang/IllegalArgumentException;
 
+    .line 8
     .line 9
+    invoke-direct {v0}, Ljava/lang/IllegalArgumentException;-><init>()V
+
     .line 10
     .line 11
-    move-result-object p0
-
     .line 12
-    return-object p0
+    const-string v1, "ETSDefinition"
 
     .line 13
-    :pswitch_0
-    sget-object p0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
-
     .line 14
-    .line 15
-    return-object p0
+    const-string v2, "Empty tracks are not allowed"
 
+    .line 15
     .line 16
-    :pswitch_1
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    invoke-static {v1, v2, v0}, Ly0g;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 17
     .line 18
     .line 19
-    move-result-wide v0
+    :cond_0
+    iput-object p1, p0, Lv34;->a:Lole;
 
     .line 20
-    const-wide/16 v2, 0x3e8
-
     .line 21
+    iput-object p2, p0, Lv34;->b:[I
+
     .line 22
-    sub-long/2addr v0, v2
-
     .line 23
-    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    .line 24
-    .line 25
-    .line 26
-    move-result-object p0
-
-    .line 27
-    return-object p0
-
-    .line 28
-    :pswitch_2
-    new-instance p0, Lsf5;
-
-    .line 29
-    .line 30
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 31
-    .line 32
-    .line 33
-    const/16 v0, 0x1000
-
-    .line 34
-    .line 35
-    new-array v0, v0, [B
-
-    .line 36
-    .line 37
-    iput-object v0, p0, Lsf5;->a:[B
-
-    .line 38
-    .line 39
-    return-object p0
-
-    .line 40
-    :pswitch_3
-    new-instance p0, Ljava/util/Random;
-
-    .line 41
-    .line 42
-    invoke-direct {p0}, Ljava/util/Random;-><init>()V
-
-    .line 43
-    .line 44
-    .line 45
-    return-object p0
-
-    .line 46
-    nop
-
-    .line 47
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    return-void
 .end method

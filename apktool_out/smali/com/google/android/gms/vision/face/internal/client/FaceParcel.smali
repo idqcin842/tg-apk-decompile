@@ -1,6 +1,6 @@
 .class public Lcom/google/android/gms/vision/face/internal/client/FaceParcel;
 .super La4;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -16,9 +16,9 @@
 
 
 # instance fields
-.field public final E:[Lj6d;
+.field public final H:[Lmvf;
 
-.field public final F:F
+.field public final I:F
 
 .field public final a:I
 
@@ -52,7 +52,7 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lfhd;
+    new-instance v0, Ln6g;
 
     .line 2
     .line 3
@@ -60,7 +60,7 @@
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Lfhd;-><init>(B)V
+    invoke-direct {v0, v1}, Ln6g;-><init>(B)V
 
     .line 6
     .line 7
@@ -72,7 +72,7 @@
     return-void
 .end method
 
-.method public constructor <init>(IIFFFFFFF[Lcom/google/android/gms/vision/face/internal/client/LandmarkParcel;FFF[Lj6d;F)V
+.method public constructor <init>(IIFFFFFFF[Lcom/google/android/gms/vision/face/internal/client/LandmarkParcel;FFF[Lmvf;F)V
     .locals 0
 
     .line 37
@@ -118,10 +118,10 @@
     iput p13, p0, Lcom/google/android/gms/vision/face/internal/client/FaceParcel;->y:F
 
     .line 51
-    iput-object p14, p0, Lcom/google/android/gms/vision/face/internal/client/FaceParcel;->E:[Lj6d;
+    iput-object p14, p0, Lcom/google/android/gms/vision/face/internal/client/FaceParcel;->H:[Lmvf;
 
     .line 52
-    iput p15, p0, Lcom/google/android/gms/vision/face/internal/client/FaceParcel;->F:F
+    iput p15, p0, Lcom/google/android/gms/vision/face/internal/client/FaceParcel;->I:F
 
     return-void
 .end method
@@ -133,7 +133,7 @@
     const/4 v0, 0x0
 
     .line 2
-    new-array v15, v0, [Lj6d;
+    new-array v15, v0, [Lmvf;
 
     .line 3
     .line 4
@@ -196,7 +196,7 @@
 
     .line 32
     .line 33
-    invoke-direct/range {v1 .. v16}, Lcom/google/android/gms/vision/face/internal/client/FaceParcel;-><init>(IIFFFFFFF[Lcom/google/android/gms/vision/face/internal/client/LandmarkParcel;FFF[Lj6d;F)V
+    invoke-direct/range {v1 .. v16}, Lcom/google/android/gms/vision/face/internal/client/FaceParcel;-><init>(IIFFFFFFF[Lcom/google/android/gms/vision/face/internal/client/LandmarkParcel;FFF[Lmvf;F)V
 
     .line 34
     .line 35
@@ -214,7 +214,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, Lwse;->r(Landroid/os/Parcel;I)I
+    invoke-static {p1, v0}, Lkjh;->r(Landroid/os/Parcel;I)I
 
     .line 4
     .line 5
@@ -228,7 +228,7 @@
     const/4 v2, 0x4
 
     .line 9
-    invoke-static {p1, v1, v2}, Lwse;->q(Landroid/os/Parcel;II)V
+    invoke-static {p1, v1, v2}, Lkjh;->q(Landroid/os/Parcel;II)V
 
     .line 10
     .line 11
@@ -245,7 +245,7 @@
     const/4 v1, 0x2
 
     .line 18
-    invoke-static {p1, v1, v2}, Lwse;->q(Landroid/os/Parcel;II)V
+    invoke-static {p1, v1, v2}, Lkjh;->q(Landroid/os/Parcel;II)V
 
     .line 19
     .line 20
@@ -262,7 +262,7 @@
     const/4 v1, 0x3
 
     .line 27
-    invoke-static {p1, v1, v2}, Lwse;->q(Landroid/os/Parcel;II)V
+    invoke-static {p1, v1, v2}, Lkjh;->q(Landroid/os/Parcel;II)V
 
     .line 28
     .line 29
@@ -276,7 +276,7 @@
     .line 33
     .line 34
     .line 35
-    invoke-static {p1, v2, v2}, Lwse;->q(Landroid/os/Parcel;II)V
+    invoke-static {p1, v2, v2}, Lkjh;->q(Landroid/os/Parcel;II)V
 
     .line 36
     .line 37
@@ -293,7 +293,7 @@
     const/4 v1, 0x5
 
     .line 44
-    invoke-static {p1, v1, v2}, Lwse;->q(Landroid/os/Parcel;II)V
+    invoke-static {p1, v1, v2}, Lkjh;->q(Landroid/os/Parcel;II)V
 
     .line 45
     .line 46
@@ -310,7 +310,7 @@
     const/4 v1, 0x6
 
     .line 53
-    invoke-static {p1, v1, v2}, Lwse;->q(Landroid/os/Parcel;II)V
+    invoke-static {p1, v1, v2}, Lkjh;->q(Landroid/os/Parcel;II)V
 
     .line 54
     .line 55
@@ -327,7 +327,7 @@
     const/4 v1, 0x7
 
     .line 62
-    invoke-static {p1, v1, v2}, Lwse;->q(Landroid/os/Parcel;II)V
+    invoke-static {p1, v1, v2}, Lkjh;->q(Landroid/os/Parcel;II)V
 
     .line 63
     .line 64
@@ -345,7 +345,7 @@
 
     .line 71
     .line 72
-    invoke-static {p1, v1, v2}, Lwse;->q(Landroid/os/Parcel;II)V
+    invoke-static {p1, v1, v2}, Lkjh;->q(Landroid/os/Parcel;II)V
 
     .line 73
     .line 74
@@ -367,7 +367,7 @@
 
     .line 83
     .line 84
-    invoke-static {p1, v1, v3, p2}, Lwse;->o(Landroid/os/Parcel;I[Landroid/os/Parcelable;I)V
+    invoke-static {p1, v1, v3, p2}, Lkjh;->o(Landroid/os/Parcel;I[Landroid/os/Parcelable;I)V
 
     .line 85
     .line 86
@@ -376,7 +376,7 @@
 
     .line 88
     .line 89
-    invoke-static {p1, v1, v2}, Lwse;->q(Landroid/os/Parcel;II)V
+    invoke-static {p1, v1, v2}, Lkjh;->q(Landroid/os/Parcel;II)V
 
     .line 90
     .line 91
@@ -394,7 +394,7 @@
 
     .line 98
     .line 99
-    invoke-static {p1, v1, v2}, Lwse;->q(Landroid/os/Parcel;II)V
+    invoke-static {p1, v1, v2}, Lkjh;->q(Landroid/os/Parcel;II)V
 
     .line 100
     .line 101
@@ -412,7 +412,7 @@
 
     .line 108
     .line 109
-    invoke-static {p1, v1, v2}, Lwse;->q(Landroid/os/Parcel;II)V
+    invoke-static {p1, v1, v2}, Lkjh;->q(Landroid/os/Parcel;II)V
 
     .line 110
     .line 111
@@ -430,11 +430,11 @@
 
     .line 118
     .line 119
-    iget-object v3, p0, Lcom/google/android/gms/vision/face/internal/client/FaceParcel;->E:[Lj6d;
+    iget-object v3, p0, Lcom/google/android/gms/vision/face/internal/client/FaceParcel;->H:[Lmvf;
 
     .line 120
     .line 121
-    invoke-static {p1, v1, v3, p2}, Lwse;->o(Landroid/os/Parcel;I[Landroid/os/Parcelable;I)V
+    invoke-static {p1, v1, v3, p2}, Lkjh;->o(Landroid/os/Parcel;I[Landroid/os/Parcelable;I)V
 
     .line 122
     .line 123
@@ -443,7 +443,7 @@
 
     .line 125
     .line 126
-    invoke-static {p1, p2, v2}, Lwse;->q(Landroid/os/Parcel;II)V
+    invoke-static {p1, p2, v2}, Lkjh;->q(Landroid/os/Parcel;II)V
 
     .line 127
     .line 128
@@ -461,12 +461,12 @@
 
     .line 135
     .line 136
-    invoke-static {p1, p2, v2}, Lwse;->q(Landroid/os/Parcel;II)V
+    invoke-static {p1, p2, v2}, Lkjh;->q(Landroid/os/Parcel;II)V
 
     .line 137
     .line 138
     .line 139
-    iget p0, p0, Lcom/google/android/gms/vision/face/internal/client/FaceParcel;->F:F
+    iget p0, p0, Lcom/google/android/gms/vision/face/internal/client/FaceParcel;->I:F
 
     .line 140
     .line 141
@@ -475,7 +475,7 @@
     .line 142
     .line 143
     .line 144
-    invoke-static {p1, v0}, Lwse;->s(Landroid/os/Parcel;I)V
+    invoke-static {p1, v0}, Lkjh;->s(Landroid/os/Parcel;I)V
 
     .line 145
     .line 146

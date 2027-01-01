@@ -1,22 +1,27 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class nje implements lo7 {
+import java.util.Iterator;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class nje implements InterfaceC1090ne {
 
     /* renamed from: a */
-    public static final nje f46011a = new nje();
+    public final /* synthetic */ pje f47247a;
 
-    static {
-        eqb.m6874x(eqb.m6866p(cjd.class, new ygd(1)));
+    public /* synthetic */ nje(pje pjeVar) {
+        this.f47247a = pjeVar;
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    @Override // p000.InterfaceC1090ne
+    /* renamed from: u */
+    public final void mo188u(DialogC1643ve dialogC1643ve, int i) {
+        sje sjeVar = this.f47247a.f59500a;
+        Iterator it = sjeVar.f69618e.iterator();
+        while (it.hasNext()) {
+            sjeVar.m27044g0(((Integer) it.next()).intValue());
         }
-        throw null;
+        sjeVar.f69618e.clear();
+        sjeVar.m27045h0();
     }
 }

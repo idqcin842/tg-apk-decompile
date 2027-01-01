@@ -1,203 +1,61 @@
 .class public final Lho3;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/util/Comparator;
+.implements Landroid/os/Parcelable;
 
 
 # static fields
-.field public static final c:Ljava/util/ArrayList;
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lho3;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # instance fields
-.field public final a:[Ljava/nio/charset/CharsetEncoder;
+.field public final a:[Lgo3;
 
-.field public final b:I
+.field public b:I
+
+.field public final c:Ljava/lang/String;
+
+.field public final d:I
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 21
+    .locals 2
 
     .line 1
-    new-instance v0, Ljava/util/ArrayList;
+    new-instance v0, Lt01;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    const/16 v1, 0xf
 
     .line 4
     .line 5
-    .line 6
-    sput-object v0, Lho3;->c:Ljava/util/ArrayList;
+    invoke-direct {v0, v1}, Lt01;-><init>(B)V
 
+    .line 6
     .line 7
     .line 8
-    const-string v19, "windows-1256"
+    sput-object v0, Lho3;->CREATOR:Landroid/os/Parcelable$Creator;
 
     .line 9
     .line 10
-    const-string v20, "Shift_JIS"
-
-    .line 11
-    .line 12
-    const-string v1, "IBM437"
-
-    .line 13
-    .line 14
-    const-string v2, "ISO-8859-2"
-
-    .line 15
-    .line 16
-    const-string v3, "ISO-8859-3"
-
-    .line 17
-    .line 18
-    const-string v4, "ISO-8859-4"
-
-    .line 19
-    .line 20
-    const-string v5, "ISO-8859-5"
-
-    .line 21
-    .line 22
-    const-string v6, "ISO-8859-6"
-
-    .line 23
-    .line 24
-    const-string v7, "ISO-8859-7"
-
-    .line 25
-    .line 26
-    const-string v8, "ISO-8859-8"
-
-    .line 27
-    .line 28
-    const-string v9, "ISO-8859-9"
-
-    .line 29
-    .line 30
-    const-string v10, "ISO-8859-10"
-
-    .line 31
-    .line 32
-    const-string v11, "ISO-8859-11"
-
-    .line 33
-    .line 34
-    const-string v12, "ISO-8859-13"
-
-    .line 35
-    .line 36
-    const-string v13, "ISO-8859-14"
-
-    .line 37
-    .line 38
-    const-string v14, "ISO-8859-15"
-
-    .line 39
-    .line 40
-    const-string v15, "ISO-8859-16"
-
-    .line 41
-    .line 42
-    const-string v16, "windows-1250"
-
-    .line 43
-    .line 44
-    const-string v17, "windows-1251"
-
-    .line 45
-    .line 46
-    const-string v18, "windows-1252"
-
-    .line 47
-    .line 48
-    filled-new-array/range {v1 .. v20}, [Ljava/lang/String;
-
-    .line 49
-    .line 50
-    .line 51
-    move-result-object v0
-
-    .line 52
-    const/4 v1, 0x0
-
-    .line 53
-    :goto_0
-    const/16 v2, 0x14
-
-    .line 54
-    .line 55
-    if-ge v1, v2, :cond_1
-
-    .line 56
-    .line 57
-    aget-object v2, v0, v1
-
-    .line 58
-    .line 59
-    sget-object v3, Lgh1;->d:Ljava/util/HashMap;
-
-    .line 60
-    .line 61
-    invoke-virtual {v3, v2}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 62
-    .line 63
-    .line 64
-    move-result-object v3
-
-    .line 65
-    check-cast v3, Lgh1;
-
-    .line 66
-    .line 67
-    if-eqz v3, :cond_0
-
-    .line 68
-    .line 69
-    :try_start_0
-    sget-object v3, Lho3;->c:Ljava/util/ArrayList;
-
-    .line 70
-    .line 71
-    invoke-static {v2}, Ljava/nio/charset/Charset;->forName(Ljava/lang/String;)Ljava/nio/charset/Charset;
-
-    .line 72
-    .line 73
-    .line 74
-    move-result-object v2
-
-    .line 75
-    invoke-virtual {v2}, Ljava/nio/charset/Charset;->newEncoder()Ljava/nio/charset/CharsetEncoder;
-
-    .line 76
-    .line 77
-    .line 78
-    move-result-object v2
-
-    .line 79
-    invoke-virtual {v3, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-    :try_end_0
-    .catch Ljava/nio/charset/UnsupportedCharsetException; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 80
-    .line 81
-    .line 82
-    :catch_0
-    :cond_0
-    add-int/lit8 v1, v1, 0x1
-
-    .line 83
-    .line 84
-    goto :goto_0
-
-    .line 85
-    :cond_1
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/String;Ljava/nio/charset/Charset;)V
-    .locals 11
+.method public constructor <init>(Landroid/os/Parcel;)V
+    .locals 1
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -205,498 +63,418 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Ljava/util/ArrayList;
+    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     .line 5
     .line 6
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
-
     .line 7
+    move-result-object v0
+
     .line 8
+    iput-object v0, p0, Lho3;->c:Ljava/lang/String;
+
     .line 9
-    sget-object v1, Ljava/nio/charset/StandardCharsets;->ISO_8859_1:Ljava/nio/charset/Charset;
-
     .line 10
-    .line 11
-    invoke-virtual {v1}, Ljava/nio/charset/Charset;->newEncoder()Ljava/nio/charset/CharsetEncoder;
+    sget-object v0, Lgo3;->CREATOR:Landroid/os/Parcelable$Creator;
 
+    .line 11
     .line 12
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->createTypedArray(Landroid/os/Parcelable$Creator;)[Ljava/lang/Object;
+
     .line 13
     .line 14
-    move-result-object v1
-
     .line 15
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    move-result-object p1
+
+    .line 16
+    check-cast p1, [Lgo3;
+
+    .line 17
+    .line 18
+    sget-object v0, Ljwe;->a:Ljava/lang/String;
+
+    .line 19
+    .line 20
+    iput-object p1, p0, Lho3;->a:[Lgo3;
+
+    .line 21
+    .line 22
+    array-length p1, p1
+
+    .line 23
+    iput p1, p0, Lho3;->d:I
+
+    .line 24
+    .line 25
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;Ljava/util/ArrayList;)V
+    .locals 2
+
+    const/4 v0, 0x0
+
+    .line 32
+    new-array v1, v0, [Lgo3;
+
+    invoke-virtual {p2, v1}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    move-result-object p2
+
+    check-cast p2, [Lgo3;
+
+    invoke-direct {p0, p1, v0, p2}, Lho3;-><init>(Ljava/lang/String;Z[Lgo3;)V
+
+    return-void
+.end method
+
+.method public varargs constructor <init>(Ljava/lang/String;Z[Lgo3;)V
+    .locals 0
+
+    .line 26
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 27
+    iput-object p1, p0, Lho3;->c:Ljava/lang/String;
+
+    if-eqz p2, :cond_0
+
+    .line 28
+    invoke-virtual {p3}, [Lgo3;->clone()Ljava/lang/Object;
+
+    move-result-object p1
+
+    move-object p3, p1
+
+    check-cast p3, [Lgo3;
+
+    .line 29
+    :cond_0
+    iput-object p3, p0, Lho3;->a:[Lgo3;
+
+    .line 30
+    array-length p1, p3
+
+    iput p1, p0, Lho3;->d:I
+
+    .line 31
+    invoke-static {p3, p0}, Ljava/util/Arrays;->sort([Ljava/lang/Object;Ljava/util/Comparator;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Ljava/lang/String;)Lho3;
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lho3;->c:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p1}, Lj$/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    if-eqz v0, :cond_0
+
+    .line 8
+    .line 9
+    return-object p0
+
+    .line 10
+    :cond_0
+    new-instance v0, Lho3;
+
+    .line 11
+    .line 12
+    const/4 v1, 0x0
+
+    .line 13
+    iget-object p0, p0, Lho3;->a:[Lgo3;
+
+    .line 14
+    .line 15
+    invoke-direct {v0, p1, v1, p0}, Lho3;-><init>(Ljava/lang/String;Z[Lgo3;)V
 
     .line 16
     .line 17
     .line 18
+    return-object v0
+.end method
+
+.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
+    .locals 1
+
+    .line 1
+    check-cast p1, Lgo3;
+
+    .line 2
+    .line 3
+    check-cast p2, Lgo3;
+
+    .line 4
+    .line 5
+    sget-object p0, Le31;->b:Ljava/util/UUID;
+
+    .line 6
+    .line 7
+    iget-object v0, p1, Lgo3;->b:Ljava/util/UUID;
+
+    .line 8
+    .line 9
+    invoke-virtual {p0, v0}, Ljava/util/UUID;->equals(Ljava/lang/Object;)Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v0
+
+    .line 13
+    if-eqz v0, :cond_1
+
+    .line 14
+    .line 15
+    iget-object p1, p2, Lgo3;->b:Ljava/util/UUID;
+
+    .line 16
+    .line 17
+    invoke-virtual {p0, p1}, Ljava/util/UUID;->equals(Ljava/lang/Object;)Z
+
+    .line 18
+    .line 19
+    .line 20
+    move-result p0
+
+    .line 21
+    if-eqz p0, :cond_0
+
+    .line 22
+    .line 23
+    const/4 p0, 0x0
+
+    .line 24
+    return p0
+
+    .line 25
+    :cond_0
+    const/4 p0, 0x1
+
+    .line 26
+    return p0
+
+    .line 27
+    :cond_1
+    iget-object p0, p1, Lgo3;->b:Ljava/util/UUID;
+
+    .line 28
+    .line 29
+    iget-object p1, p2, Lgo3;->b:Ljava/util/UUID;
+
+    .line 30
+    .line 31
+    invoke-virtual {p0, p1}, Ljava/util/UUID;->compareTo(Ljava/util/UUID;)I
+
+    .line 32
+    .line 33
+    .line 34
+    move-result p0
+
+    .line 35
+    return p0
+.end method
+
+.method public final describeContents()I
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    if-ne p0, p1, :cond_0
+
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
+    :cond_0
     const/4 v1, 0x0
 
-    .line 19
-    const/4 v2, 0x1
+    .line 6
+    if-eqz p1, :cond_1
 
+    .line 7
+    .line 8
+    const-class v2, Lho3;
+
+    .line 9
+    .line 10
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object v3
+
+    .line 14
+    if-ne v2, v3, :cond_1
+
+    .line 15
+    .line 16
+    check-cast p1, Lho3;
+
+    .line 17
+    .line 18
+    iget-object v2, p0, Lho3;->c:Ljava/lang/String;
+
+    .line 19
     .line 20
-    if-eqz p2, :cond_0
+    iget-object v3, p1, Lho3;->c:Ljava/lang/String;
 
     .line 21
     .line 22
-    invoke-virtual {p2}, Ljava/nio/charset/Charset;->name()Ljava/lang/String;
+    invoke-static {v2, v3}, Lj$/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 23
     .line 24
     .line 25
-    move-result-object v3
+    move-result v2
 
     .line 26
-    const-string v4, "UTF"
+    if-eqz v2, :cond_1
 
     .line 27
     .line 28
-    invoke-virtual {v3, v4}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+    iget-object p0, p0, Lho3;->a:[Lgo3;
 
     .line 29
     .line 30
-    .line 31
-    move-result v3
+    iget-object p1, p1, Lho3;->a:[Lgo3;
 
+    .line 31
     .line 32
-    if-eqz v3, :cond_0
+    invoke-static {p0, p1}, Ljava/util/Arrays;->equals([Ljava/lang/Object;[Ljava/lang/Object;)Z
 
     .line 33
     .line 34
-    move v3, v2
-
     .line 35
-    goto :goto_0
+    move-result p0
 
     .line 36
-    :cond_0
-    move v3, v1
+    if-eqz p0, :cond_1
 
     .line 37
-    :goto_0
-    move v4, v1
-
     .line 38
-    :goto_1
-    invoke-virtual {p1}, Ljava/lang/String;->length()I
+    return v0
 
     .line 39
-    .line 40
-    .line 41
-    move-result v5
-
-    .line 42
-    const/4 v6, -0x1
-
-    .line 43
-    if-ge v4, v5, :cond_7
-
-    .line 44
-    .line 45
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
-    .line 46
-    .line 47
-    .line 48
-    move-result v5
-
-    .line 49
-    move v7, v1
-
-    .line 50
     :cond_1
-    if-ge v7, v5, :cond_3
-
-    .line 51
-    .line 52
-    invoke-virtual {v0, v7}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 53
-    .line 54
-    .line 55
-    move-result-object v8
-
-    .line 56
-    add-int/lit8 v7, v7, 0x1
-
-    .line 57
-    .line 58
-    check-cast v8, Ljava/nio/charset/CharsetEncoder;
-
-    .line 59
-    .line 60
-    invoke-virtual {p1, v4}, Ljava/lang/String;->charAt(I)C
-
-    .line 61
-    .line 62
-    .line 63
-    move-result v9
-
-    .line 64
-    if-eq v9, v6, :cond_2
-
-    .line 65
-    .line 66
-    invoke-virtual {v8, v9}, Ljava/nio/charset/CharsetEncoder;->canEncode(C)Z
-
-    .line 67
-    .line 68
-    .line 69
-    move-result v8
-
-    .line 70
-    if-eqz v8, :cond_1
-
-    .line 71
-    .line 72
-    :cond_2
-    move v5, v2
-
-    .line 73
-    goto :goto_2
-
-    .line 74
-    :cond_3
-    move v5, v1
-
-    .line 75
-    :goto_2
-    if-nez v5, :cond_5
-
-    .line 76
-    .line 77
-    sget-object v6, Lho3;->c:Ljava/util/ArrayList;
-
-    .line 78
-    .line 79
-    invoke-virtual {v6}, Ljava/util/ArrayList;->size()I
-
-    .line 80
-    .line 81
-    .line 82
-    move-result v7
-
-    .line 83
-    move v8, v1
-
-    .line 84
-    :cond_4
-    if-ge v8, v7, :cond_5
-
-    .line 85
-    .line 86
-    invoke-virtual {v6, v8}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 87
-    .line 88
-    .line 89
-    move-result-object v9
-
-    .line 90
-    add-int/lit8 v8, v8, 0x1
-
-    .line 91
-    .line 92
-    check-cast v9, Ljava/nio/charset/CharsetEncoder;
-
-    .line 93
-    .line 94
-    invoke-virtual {p1, v4}, Ljava/lang/String;->charAt(I)C
-
-    .line 95
-    .line 96
-    .line 97
-    move-result v10
-
-    .line 98
-    invoke-virtual {v9, v10}, Ljava/nio/charset/CharsetEncoder;->canEncode(C)Z
-
-    .line 99
-    .line 100
-    .line 101
-    move-result v10
-
-    .line 102
-    if-eqz v10, :cond_4
-
-    .line 103
-    .line 104
-    invoke-virtual {v0, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 105
-    .line 106
-    .line 107
-    move v5, v2
+    return v1
+.end method
 
-    .line 108
-    :cond_5
-    if-nez v5, :cond_6
+.method public final hashCode()I
+    .locals 2
 
-    .line 109
-    .line 110
-    move v3, v2
-
-    .line 111
-    :cond_6
-    add-int/lit8 v4, v4, 0x1
+    .line 1
+    iget v0, p0, Lho3;->b:I
 
-    .line 112
-    .line 113
-    goto :goto_1
+    .line 2
+    .line 3
+    if-nez v0, :cond_1
 
-    .line 114
-    :cond_7
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+    .line 4
+    .line 5
+    iget-object v0, p0, Lho3;->c:Ljava/lang/String;
 
-    .line 115
-    .line 116
-    .line 117
-    move-result p1
+    .line 6
+    .line 7
+    if-nez v0, :cond_0
 
-    .line 118
-    if-ne p1, v2, :cond_8
+    .line 8
+    .line 9
+    const/4 v0, 0x0
 
-    .line 119
-    .line 120
-    if-nez v3, :cond_8
+    .line 10
+    goto :goto_0
 
-    .line 121
-    .line 122
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    .line 11
+    :cond_0
+    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
 
-    .line 123
-    .line 124
-    .line 125
-    move-result-object p1
+    .line 12
+    .line 13
+    .line 14
+    move-result v0
 
-    .line 126
-    check-cast p1, Ljava/nio/charset/CharsetEncoder;
+    .line 15
+    :goto_0
+    mul-int/lit8 v0, v0, 0x1f
 
-    .line 127
-    .line 128
-    new-array v0, v2, [Ljava/nio/charset/CharsetEncoder;
+    .line 16
+    .line 17
+    iget-object v1, p0, Lho3;->a:[Lgo3;
 
-    .line 129
-    .line 130
-    aput-object p1, v0, v1
+    .line 18
+    .line 19
+    invoke-static {v1}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
 
-    .line 131
-    .line 132
-    iput-object v0, p0, Lho3;->a:[Ljava/nio/charset/CharsetEncoder;
+    .line 20
+    .line 21
+    .line 22
+    move-result v1
 
-    .line 133
-    .line 134
-    goto :goto_4
+    .line 23
+    add-int/2addr v0, v1
 
-    .line 135
-    :cond_8
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+    .line 24
+    iput v0, p0, Lho3;->b:I
 
-    .line 136
-    .line 137
-    .line 138
-    move-result p1
+    .line 25
+    .line 26
+    :cond_1
+    return v0
+.end method
 
-    .line 139
-    add-int/lit8 p1, p1, 0x2
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 0
 
-    .line 140
-    .line 141
-    new-array p1, p1, [Ljava/nio/charset/CharsetEncoder;
+    .line 1
+    iget-object p2, p0, Lho3;->c:Ljava/lang/String;
 
-    .line 142
-    .line 143
-    iput-object p1, p0, Lho3;->a:[Ljava/nio/charset/CharsetEncoder;
+    .line 2
+    .line 3
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
-    .line 144
-    .line 145
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+    .line 4
+    .line 5
+    .line 6
+    iget-object p0, p0, Lho3;->a:[Lgo3;
 
-    .line 146
-    .line 147
-    .line 148
-    move-result p1
+    .line 7
+    .line 8
+    const/4 p2, 0x0
 
-    .line 149
-    move v3, v1
+    .line 9
+    invoke-virtual {p1, p0, p2}, Landroid/os/Parcel;->writeTypedArray([Landroid/os/Parcelable;I)V
 
-    .line 150
-    move v4, v3
-
-    .line 151
-    :goto_3
-    if-ge v4, p1, :cond_9
-
-    .line 152
-    .line 153
-    invoke-virtual {v0, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 154
-    .line 155
-    .line 156
-    move-result-object v5
-
-    .line 157
-    add-int/lit8 v4, v4, 0x1
-
-    .line 158
-    .line 159
-    check-cast v5, Ljava/nio/charset/CharsetEncoder;
-
-    .line 160
-    .line 161
-    iget-object v7, p0, Lho3;->a:[Ljava/nio/charset/CharsetEncoder;
-
-    .line 162
-    .line 163
-    add-int/lit8 v8, v3, 0x1
-
-    .line 164
-    .line 165
-    aput-object v5, v7, v3
-
-    .line 166
-    .line 167
-    move v3, v8
-
-    .line 168
-    goto :goto_3
-
-    .line 169
-    :cond_9
-    iget-object p1, p0, Lho3;->a:[Ljava/nio/charset/CharsetEncoder;
-
-    .line 170
-    .line 171
-    sget-object v0, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
-
-    .line 172
-    .line 173
-    invoke-virtual {v0}, Ljava/nio/charset/Charset;->newEncoder()Ljava/nio/charset/CharsetEncoder;
-
-    .line 174
-    .line 175
-    .line 176
-    move-result-object v0
-
-    .line 177
-    aput-object v0, p1, v3
-
-    .line 178
-    .line 179
-    iget-object p1, p0, Lho3;->a:[Ljava/nio/charset/CharsetEncoder;
-
-    .line 180
-    .line 181
-    add-int/2addr v3, v2
-
-    .line 182
-    sget-object v0, Ljava/nio/charset/StandardCharsets;->UTF_16BE:Ljava/nio/charset/Charset;
-
-    .line 183
-    .line 184
-    invoke-virtual {v0}, Ljava/nio/charset/Charset;->newEncoder()Ljava/nio/charset/CharsetEncoder;
-
-    .line 185
-    .line 186
-    .line 187
-    move-result-object v0
-
-    .line 188
-    aput-object v0, p1, v3
-
-    .line 189
-    .line 190
-    :goto_4
-    if-eqz p2, :cond_b
-
-    .line 191
-    .line 192
-    :goto_5
-    iget-object p1, p0, Lho3;->a:[Ljava/nio/charset/CharsetEncoder;
-
-    .line 193
-    .line 194
-    array-length v0, p1
-
-    .line 195
-    if-ge v1, v0, :cond_b
-
-    .line 196
-    .line 197
-    aget-object p1, p1, v1
-
-    .line 198
-    .line 199
-    if-eqz p1, :cond_a
-
-    .line 200
-    .line 201
-    invoke-virtual {p2}, Ljava/nio/charset/Charset;->name()Ljava/lang/String;
-
-    .line 202
-    .line 203
-    .line 204
-    move-result-object p1
-
-    .line 205
-    iget-object v0, p0, Lho3;->a:[Ljava/nio/charset/CharsetEncoder;
-
-    .line 206
-    .line 207
-    aget-object v0, v0, v1
-
-    .line 208
-    .line 209
-    invoke-virtual {v0}, Ljava/nio/charset/CharsetEncoder;->charset()Ljava/nio/charset/Charset;
-
-    .line 210
-    .line 211
-    .line 212
-    move-result-object v0
-
-    .line 213
-    invoke-virtual {v0}, Ljava/nio/charset/Charset;->name()Ljava/lang/String;
-
-    .line 214
-    .line 215
-    .line 216
-    move-result-object v0
-
-    .line 217
-    invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    .line 218
-    .line 219
-    .line 220
-    move-result p1
-
-    .line 221
-    if-eqz p1, :cond_a
-
-    .line 222
-    .line 223
-    move v6, v1
-
-    .line 224
-    goto :goto_6
-
-    .line 225
-    :cond_a
-    add-int/lit8 v1, v1, 0x1
-
-    .line 226
-    .line 227
-    goto :goto_5
-
-    .line 228
-    :cond_b
-    :goto_6
-    iput v6, p0, Lho3;->b:I
-
-    .line 229
-    .line 230
+    .line 10
+    .line 11
+    .line 12
     return-void
 .end method

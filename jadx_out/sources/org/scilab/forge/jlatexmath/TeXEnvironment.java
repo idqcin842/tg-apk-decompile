@@ -2,7 +2,7 @@ package org.scilab.forge.jlatexmath;
 
 import ru.noties.jlatexmath.awt.Color;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class TeXEnvironment {
     private static final int MAX_DEPTH = 64;
@@ -20,7 +20,7 @@ public class TeXEnvironment {
     private float textwidth;
 
     /* renamed from: tf */
-    private TeXFont f49812tf;
+    private TeXFont f51673tf;
 
     private TeXEnvironment(int i, float f, TeXFont teXFont, Color color, Color color2, String str, boolean z, int i2) {
         this.lastFontId = -1;
@@ -28,7 +28,7 @@ public class TeXEnvironment {
         this.isColored = false;
         this.style = i;
         this.scaleFactor = f;
-        this.f49812tf = teXFont;
+        this.f51673tf = teXFont;
         this.textStyle = str;
         this.smallCap = z;
         this.depth = i2;
@@ -80,7 +80,7 @@ public class TeXEnvironment {
 
     public int getLastFontId() {
         int i = this.lastFontId;
-        return i == -1 ? this.f49812tf.getMuFontId() : i;
+        return i == -1 ? this.f51673tf.getMuFontId() : i;
     }
 
     public float getScaleFactor() {
@@ -88,7 +88,7 @@ public class TeXEnvironment {
     }
 
     public float getSize() {
-        return this.f49812tf.getSize();
+        return this.f51673tf.getSize();
     }
 
     public boolean getSmallCap() {
@@ -96,7 +96,7 @@ public class TeXEnvironment {
     }
 
     public float getSpace() {
-        return this.f49812tf.getScaleFactor() * this.f49812tf.getSpace(this.style);
+        return this.f51673tf.getScaleFactor() * this.f51673tf.getSpace(this.style);
     }
 
     public int getStyle() {
@@ -104,7 +104,7 @@ public class TeXEnvironment {
     }
 
     public TeXFont getTeXFont() {
-        return this.f49812tf;
+        return this.f51673tf;
     }
 
     public String getTextStyle() {
@@ -194,7 +194,7 @@ public class TeXEnvironment {
         this.scaleFactor = 1.0f;
         this.isColored = false;
         this.style = i;
-        this.f49812tf = teXFont;
+        this.f51673tf = teXFont;
         this.background = color;
         this.color = color2;
         setInterline(1, 1.0f);
@@ -203,7 +203,7 @@ public class TeXEnvironment {
     public TeXEnvironment copy() {
         int i = this.depth;
         if (i <= 64) {
-            return new TeXEnvironment(this.style, this.scaleFactor, this.f49812tf, this.background, this.color, this.textStyle, this.smallCap, i + 1);
+            return new TeXEnvironment(this.style, this.scaleFactor, this.f51673tf, this.background, this.color, this.textStyle, this.smallCap, i + 1);
         }
         throw new DepthLimitExceededException();
     }

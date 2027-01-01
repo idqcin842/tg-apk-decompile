@@ -1,28 +1,17 @@
 package p000;
 
-import java.util.concurrent.locks.AbstractOwnableSynchronizer;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class bo5 extends AbstractOwnableSynchronizer implements Runnable {
-
+public final class bo5 {
     /* renamed from: a */
-    public final i2c f6267a;
-
-    public bo5(i2c i2cVar) {
-        this.f6267a = i2cVar;
-    }
-
-    /* renamed from: a */
-    public final void m3100a(Thread thread) {
-        setExclusiveOwnerThread(thread);
-    }
-
-    public final String toString() {
-        return this.f6267a.toString();
-    }
-
-    @Override // java.lang.Runnable
-    public final void run() {
+    public final s79 m2576a(int i) {
+        if (i == 2) {
+            return sf7.f69308h;
+        }
+        if (i == 1) {
+            return sf7.f69309n;
+        }
+        hk4 hk4Var = kn5.f38170b;
+        return s79.f68631e;
     }
 }

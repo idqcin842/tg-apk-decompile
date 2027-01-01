@@ -1,111 +1,75 @@
 package p000;
 
-import android.graphics.drawable.Drawable;
+import java.io.Serializable;
 import java.util.ArrayList;
-import java.util.concurrent.CountDownLatch;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.p006ui.ActionBar.ActionBarLayout;
-import org.telegram.p006ui.ActionBar.ActionBarPopupWindow$ActionBarPopupWindowLayout;
-import org.telegram.p006ui.TwoStepVerificationActivity;
+import org.telegram.tgnet.RequestDelegate;
 import org.telegram.tgnet.TLObject;
 import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class c77 implements Runnable {
+public final /* synthetic */ class c77 implements RequestDelegate {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f7812a;
+    public final /* synthetic */ byte f7700a;
 
     /* renamed from: b */
-    public final /* synthetic */ boolean f7813b;
+    public final /* synthetic */ int f7701b;
 
     /* renamed from: c */
-    public final /* synthetic */ boolean f7814c;
+    public final /* synthetic */ int f7702c;
 
     /* renamed from: d */
-    public final /* synthetic */ Object f7815d;
+    public final /* synthetic */ Object f7703d;
 
     /* renamed from: e */
-    public final /* synthetic */ Object f7816e;
+    public final /* synthetic */ Object f7704e;
 
-    /* renamed from: f */
-    public final /* synthetic */ Object f7817f;
-
-    /* renamed from: h */
-    public final /* synthetic */ Object f7818h;
-
-    public /* synthetic */ c77(d97 d97Var, TLRPC.TL_error tL_error, AbstractC1227e abstractC1227e, TLRPC.TL_channels_editAdmin tL_channels_editAdmin, boolean z, boolean z2) {
-        this.f7812a = (byte) 0;
-        this.f7816e = d97Var;
-        this.f7817f = tL_error;
-        this.f7815d = abstractC1227e;
-        this.f7818h = tL_channels_editAdmin;
-        this.f7813b = z;
-        this.f7814c = z2;
+    public /* synthetic */ c77(Object obj, int i, int i2, Object obj2, byte b) {
+        this.f7700a = b;
+        this.f7703d = obj;
+        this.f7701b = i;
+        this.f7702c = i2;
+        this.f7704e = obj2;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f7812a;
-        boolean z = this.f7814c;
-        boolean z2 = this.f7813b;
-        Object obj = this.f7818h;
-        Object obj2 = this.f7815d;
-        Object obj3 = this.f7817f;
-        Object obj4 = this.f7816e;
+    @Override // org.telegram.tgnet.RequestDelegate
+    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
+        byte b = this.f7700a;
+        Object obj = this.f7704e;
+        Object obj2 = this.f7703d;
         switch (b) {
             case 0:
-                AbstractC1579tj.m25867c0(((d97) obj4).currentAccount, (TLRPC.TL_error) obj3, (AbstractC1227e) obj2, (TLRPC.TL_channels_editAdmin) obj, Boolean.valueOf(z2), Boolean.valueOf(z));
+                ra7 ra7Var = (ra7) obj2;
+                p57 p57Var = (p57) obj;
+                if (tL_error == null) {
+                    xzc xzcVar = (xzc) tLObject;
+                    ra7Var.m25708a4(xzcVar, null, null, this.f7701b, 0, this.f7702c, 0, false, false, false);
+                    if (p57Var != null && xzcVar.dialogs.isEmpty()) {
+                        AbstractC0361gm.m8909h3(p57Var);
+                        break;
+                    }
+                }
                 break;
             case 1:
-                ActionBarLayout actionBarLayout = (ActionBarLayout) obj4;
-                ActionBarPopupWindow$ActionBarPopupWindowLayout actionBarPopupWindow$ActionBarPopupWindowLayout = (ActionBarPopupWindow$ActionBarPopupWindowLayout) obj3;
-                AbstractC1227e abstractC1227e = (AbstractC1227e) obj2;
-                AbstractC1227e abstractC1227e2 = (AbstractC1227e) obj;
-                Drawable drawable = ActionBarLayout.f50512v1;
-                if (z2) {
-                    actionBarLayout.f50580h = true;
-                    actionBarLayout.f50531K = actionBarPopupWindow$ActionBarPopupWindowLayout;
-                    actionBarLayout.f50564b0 = false;
-                    actionBarLayout.f50605s.setScaleX(1.0f);
-                    actionBarLayout.f50605s.setScaleY(1.0f);
-                } else {
-                    actionBarLayout.m18748U(abstractC1227e, z);
-                    actionBarLayout.f50605s.setTranslationX(0.0f);
+                tea teaVar = (tea) obj2;
+                String str = (String) obj;
+                ArrayList arrayList = new ArrayList();
+                if (tL_error == null) {
+                    h1d h1dVar = (h1d) tLObject;
+                    for (int i = 0; i < h1dVar.messages.size(); i++) {
+                        TLRPC.Message message = h1dVar.messages.get(i);
+                        int i2 = this.f7701b;
+                        if (i2 == 0 || message.f52123id <= i2) {
+                            arrayList.add(new h27(teaVar.f72136w.f75511k1.getCurrentAccount(), message, false, true));
+                        }
+                    }
                 }
-                if (abstractC1227e != null) {
-                    abstractC1227e.onTransitionAnimationEnd(false, false);
-                }
-                abstractC1227e2.onTransitionAnimationEnd(true, false);
-                abstractC1227e2.onBecomeFullyVisible();
-                break;
-            case 2:
-                ((xm7) obj4).m30798D((ArrayList) obj3, (ArrayList) obj2, this.f7813b, this.f7814c, (CountDownLatch) obj);
+                AbstractC0361gm.m8909h3(new caa((n59) teaVar, this.f7702c, arrayList, (Serializable) str, (byte) 5));
                 break;
             default:
-                ((TwoStepVerificationActivity) obj4).m20324l0((TLRPC.TL_error) obj3, (TLObject) obj2, this.f7813b, this.f7814c, (Runnable) obj);
+                AbstractC0361gm.m8909h3(new ww0(tLObject, (dc9) obj2, this.f7701b, this.f7702c, (String) obj));
                 break;
         }
-    }
-
-    public /* synthetic */ c77(vk7 vk7Var, Object obj, Object obj2, boolean z, boolean z2, Object obj3, byte b) {
-        this.f7812a = b;
-        this.f7816e = vk7Var;
-        this.f7817f = obj;
-        this.f7815d = obj2;
-        this.f7813b = z;
-        this.f7814c = z2;
-        this.f7818h = obj3;
-    }
-
-    public /* synthetic */ c77(ActionBarLayout actionBarLayout, boolean z, ActionBarPopupWindow$ActionBarPopupWindowLayout actionBarPopupWindow$ActionBarPopupWindowLayout, boolean z2, AbstractC1227e abstractC1227e, AbstractC1227e abstractC1227e2) {
-        this.f7812a = (byte) 1;
-        this.f7816e = actionBarLayout;
-        this.f7813b = z;
-        this.f7817f = actionBarPopupWindow$ActionBarPopupWindowLayout;
-        this.f7814c = z2;
-        this.f7815d = abstractC1227e;
-        this.f7818h = abstractC1227e2;
     }
 }

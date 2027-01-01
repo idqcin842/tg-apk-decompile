@@ -1,38 +1,35 @@
 package p000;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class jxb {
+public final class jxb extends dxb {
+    public long amount;
+    public String currency;
+    public long stars;
+    public sxb user_id;
 
-    /* renamed from: a */
-    public static final jxb f35389a;
-
-    /* renamed from: b */
-    public static final jxb f35390b;
-
-    /* renamed from: c */
-    public static final jxb f35391c;
-
-    /* renamed from: d */
-    public static final /* synthetic */ jxb[] f35392d;
-
-    static {
-        jxb jxbVar = new jxb("TOP", 0);
-        f35389a = jxbVar;
-        jxb jxbVar2 = new jxb("LEFT", 1);
-        f35390b = jxbVar2;
-        jxb jxbVar3 = new jxb("BOTTOM", 2);
-        f35391c = jxbVar3;
-        f35392d = new jxb[]{jxbVar, jxbVar2, jxbVar3};
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputStorePaymentStarsGift";
     }
 
-    public static jxb valueOf(String str) {
-        return (jxb) Enum.valueOf(jxb.class, str);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.user_id = sxb.m27372a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.stars = inputSerializedData.readInt64(z);
+        this.currency = inputSerializedData.readString(z);
+        this.amount = inputSerializedData.readInt64(z);
     }
 
-    public static jxb[] values() {
-        return (jxb[]) f35392d.clone();
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(494149367);
+        this.user_id.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt64(this.stars);
+        outputSerializedData.writeString(this.currency);
+        outputSerializedData.writeInt64(this.amount);
     }
 }

@@ -1,39 +1,27 @@
 package p000;
 
-import android.os.Build;
-import android.view.View;
-import android.view.ViewTreeObserver;
-import java.util.Map;
-import java.util.WeakHashMap;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class bdc implements ViewTreeObserver.OnGlobalLayoutListener, View.OnAttachStateChangeListener {
+public class bdc extends lcc {
+    public static final int constructor = -212740181;
+    public int progress;
 
-    /* renamed from: a */
-    public final WeakHashMap f5526a = new WeakHashMap();
-
-    @Override // android.view.ViewTreeObserver.OnGlobalLayoutListener
-    public final void onGlobalLayout() {
-        if (Build.VERSION.SDK_INT < 28) {
-            for (Map.Entry entry : this.f5526a.entrySet()) {
-                View view = (View) entry.getKey();
-                boolean booleanValue = ((Boolean) entry.getValue()).booleanValue();
-                boolean z = view.isShown() && view.getWindowVisibility() == 0;
-                if (booleanValue != z) {
-                    mdc.m15540h(z ? 16 : 32, view);
-                    entry.setValue(Boolean.valueOf(z));
-                }
-            }
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public String getName() {
+        return "sendMessageUploadAudioAction";
     }
 
-    @Override // android.view.View.OnAttachStateChangeListener
-    public final void onViewAttachedToWindow(View view) {
-        view.getViewTreeObserver().addOnGlobalLayoutListener(this);
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.progress = inputSerializedData.readInt32(z);
     }
 
-    @Override // android.view.View.OnAttachStateChangeListener
-    public final void onViewDetachedFromWindow(View view) {
+    @Override // org.telegram.tgnet.TLObject
+    public void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(constructor);
+        outputSerializedData.writeInt32(this.progress);
     }
 }

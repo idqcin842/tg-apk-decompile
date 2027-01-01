@@ -1,44 +1,28 @@
 package p000;
 
-import android.content.Context;
-import java.util.HashSet;
-import org.telegram.p006ui.C1288f0;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class tkb extends bw0 implements zjb {
-
-    /* renamed from: e */
-    public int f70735e;
-
-    /* renamed from: f */
-    public final /* synthetic */ C1288f0 f70736f;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public tkb(C1288f0 c1288f0, Context context) {
-        super(context);
-        this.f70736f = c1288f0;
-    }
-
-    @Override // p000.zjb
-    public final void addColorKeys(HashSet hashSet) {
-        hashSet.add(Integer.valueOf(gkb.f23314Kj));
-    }
-
-    @Override // p000.zjb
-    public final void updateColors() {
-        aw0 aw0Var = this.f6947d;
-        if (aw0Var != null) {
-            try {
-                int m9656x0 = gkb.m9656x0(null, gkb.f23314Kj, false);
-                if (m9656x0 != this.f70735e) {
-                    this.f70735e = m9656x0;
-                    aw0Var.setOuterColor(m9656x0);
-                    aw0Var.invalidate();
-                }
-            } catch (Exception e) {
-                f84.m7252g(e);
-            }
+public final class tkb extends skb {
+    @Override // p000.skb, org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z) & (-9);
+        this.f44121id = inputSerializedData.readInt64(z);
+        this.about = inputSerializedData.readString(z);
+        this.chat_photo = TLRPC.Photo.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.linked_peers = Vector.deserialize(inputSerializedData, new vpa((byte) 15), z);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.admins_count = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.kicked_count = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.requests_pending = inputSerializedData.readInt32(z);
         }
     }
 }

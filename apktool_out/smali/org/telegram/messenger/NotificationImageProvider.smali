@@ -1,9 +1,9 @@
 .class public Lorg/telegram/messenger/NotificationImageProvider;
 .super Landroid/content/ContentProvider;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lvk7;
+.implements Ltm7;
 
 
 # static fields
@@ -88,7 +88,7 @@
     .locals 0
 
     .line 1
-    sget p2, Lzk7;->Z1:I
+    sget p2, Lxm7;->Z1:I
 
     .line 2
     .line 3
@@ -270,7 +270,7 @@
 
     .line 2
     :goto_0
-    invoke-static {}, Le7c;->c()I
+    invoke-static {}, Lsue;->c()I
 
     .line 3
     .line 4
@@ -282,7 +282,7 @@
 
     .line 7
     .line 8
-    invoke-static {v0}, Lzk7;->f(I)Lzk7;
+    invoke-static {v0}, Lxm7;->f(I)Lxm7;
 
     .line 9
     .line 10
@@ -290,11 +290,11 @@
     move-result-object v1
 
     .line 12
-    sget v2, Lzk7;->Z1:I
+    sget v2, Lxm7;->Z1:I
 
     .line 13
     .line 14
-    invoke-virtual {v1, p0, v2}, Lzk7;->a(Lvk7;I)V
+    invoke-virtual {v1, p0, v2}, Lxm7;->a(Ltm7;I)V
 
     .line 15
     .line 16
@@ -497,7 +497,7 @@
     const/4 v2, 0x0
 
     .line 91
-    invoke-static {v0, v2}, Lnl;->J1(Landroid/net/Uri;I)Z
+    invoke-static {v0, v2}, Lgm;->L1(Landroid/net/Uri;I)Z
 
     .line 92
     .line 93
@@ -624,7 +624,7 @@
 
     .line 151
     .line 152
-    sget-boolean p0, Lcy0;->a:Z
+    sget-boolean p0, Luy0;->a:Z
 
     .line 153
     .line 154
@@ -667,7 +667,7 @@
     move-result-object p0
 
     .line 175
-    invoke-static {p0}, Lf84;->l(Ljava/lang/String;)V
+    invoke-static {p0}, Lu94;->l(Ljava/lang/String;)V
 
     .line 176
     .line 177
@@ -702,7 +702,7 @@
     move-result-object p1
 
     .line 193
-    invoke-static {p1, v2}, Lnl;->J1(Landroid/net/Uri;I)Z
+    invoke-static {p1, v2}, Lgm;->L1(Landroid/net/Uri;I)Z
 
     .line 194
     .line 195
@@ -829,7 +829,7 @@
     move-result-object p0
 
     .line 245
-    invoke-static {p0, v2}, Lnl;->J1(Landroid/net/Uri;I)Z
+    invoke-static {p0, v2}, Lgm;->L1(Landroid/net/Uri;I)Z
 
     .line 246
     .line 247
@@ -938,7 +938,7 @@
 
     .line 2
     :goto_0
-    invoke-static {}, Le7c;->c()I
+    invoke-static {}, Lsue;->c()I
 
     .line 3
     .line 4
@@ -950,7 +950,7 @@
 
     .line 7
     .line 8
-    invoke-static {v0}, Lzk7;->f(I)Lzk7;
+    invoke-static {v0}, Lxm7;->f(I)Lxm7;
 
     .line 9
     .line 10
@@ -958,11 +958,11 @@
     move-result-object v1
 
     .line 12
-    sget v2, Lzk7;->Z1:I
+    sget v2, Lxm7;->Z1:I
 
     .line 13
     .line 14
-    invoke-virtual {v1, p0, v2}, Lzk7;->n(Lvk7;I)V
+    invoke-virtual {v1, p0, v2}, Lxm7;->n(Ltm7;I)V
 
     .line 15
     .line 16

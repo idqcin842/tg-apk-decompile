@@ -1,42 +1,57 @@
 package p000;
 
-import java.io.Serializable;
+import org.telegram.tgnet.p005tl.TL_stars;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ib9 implements Serializable {
-
-    /* renamed from: a */
-    public final Object f29626a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class ib9 implements Runnable {
 
     /* renamed from: a */
-    public static final Throwable m11624a(Object obj) {
-        if (obj instanceof hb9) {
-            return ((hb9) obj).f26481a;
-        }
-        return null;
+    public final /* synthetic */ byte f29811a = 1;
+
+    /* renamed from: b */
+    public final /* synthetic */ lb9 f29812b;
+
+    /* renamed from: c */
+    public final /* synthetic */ TL_stars.TL_starGiftUnique f29813c;
+
+    /* renamed from: d */
+    public final /* synthetic */ twe[] f29814d;
+
+    public /* synthetic */ ib9(lb9 lb9Var, TL_stars.TL_starGiftUnique tL_starGiftUnique, twe[] tweVarArr) {
+        this.f29812b = lb9Var;
+        this.f29813c = tL_starGiftUnique;
+        this.f29814d = tweVarArr;
     }
 
-    public final boolean equals(Object obj) {
-        if (obj instanceof ib9) {
-            return co5.m4355a(this.f29626a, ((ib9) obj).f29626a);
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f29811a;
+        twe[] tweVarArr = this.f29814d;
+        TL_stars.TL_starGiftUnique tL_starGiftUnique = this.f29813c;
+        lb9 lb9Var = this.f29812b;
+        switch (b) {
+            case 0:
+                jl1 jl1Var = lb9Var.f40228d2;
+                if (jl1Var != null) {
+                    tweVarArr[0] = (twe) jl1Var.mo5010a(tL_starGiftUnique);
+                }
+                lb9Var.dismiss();
+                break;
+            default:
+                lb9Var.f40217S1.f36989d.m3326s(tL_starGiftUnique);
+                twe tweVar = tweVarArr[0];
+                if (tweVar != null) {
+                    tweVar.mo153a(Boolean.TRUE);
+                    break;
+                }
+                break;
         }
-        return false;
     }
 
-    public final int hashCode() {
-        Object obj = this.f29626a;
-        if (obj == null) {
-            return 0;
-        }
-        return obj.hashCode();
-    }
-
-    public final String toString() {
-        Object obj = this.f29626a;
-        if (obj instanceof hb9) {
-            return ((hb9) obj).toString();
-        }
-        return "Success(" + obj + ')';
+    public /* synthetic */ ib9(lb9 lb9Var, twe[] tweVarArr, TL_stars.TL_starGiftUnique tL_starGiftUnique) {
+        this.f29812b = lb9Var;
+        this.f29814d = tweVarArr;
+        this.f29813c = tL_starGiftUnique;
     }
 }

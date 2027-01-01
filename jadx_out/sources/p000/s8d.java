@@ -1,57 +1,44 @@
 package p000;
 
-import java.util.Map;
-import java.util.Set;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class s8d implements pfd {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class s8d extends TLMethod {
+    private int flags;
+    public String phone_code;
+    public String phone_code_hash;
+    public hwb sim;
+    public jwb status;
 
-    /* renamed from: a */
-    public transient r6d f65783a;
-
-    /* renamed from: b */
-    public transient C0116c3 f65784b;
-
-    /* renamed from: a */
-    public final Map m24312a() {
-        C0116c3 c0116c3 = this.f65784b;
-        if (c0116c3 != null) {
-            return c0116c3;
-        }
-        u8d u8dVar = (u8d) this;
-        C0116c3 c0116c32 = new C0116c3(u8dVar, u8dVar.f72497c, (byte) 2);
-        this.f65784b = c0116c32;
-        return c0116c32;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return wnc.m31181a(inputSerializedData, i, z);
     }
 
-    /* renamed from: b */
-    public final Set m24313b() {
-        r6d r6dVar = this.f65783a;
-        if (r6dVar != null) {
-            return r6dVar;
-        }
-        u8d u8dVar = (u8d) this;
-        r6d r6dVar2 = new r6d(u8dVar, u8dVar.f72497c);
-        this.f65783a = r6dVar2;
-        return r6dVar2;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "account.confirmSimBind";
     }
 
-    public final boolean equals(Object obj) {
-        if (obj == this) {
-            return true;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1515530308);
+        int flag = TLObject.setFlag(this.flags, 1, this.sim != null);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.status != null);
+        this.flags = flag2;
+        outputSerializedData.writeInt32(flag2);
+        outputSerializedData.writeString(this.phone_code_hash);
+        outputSerializedData.writeString(this.phone_code);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.sim.serializeToStream(outputSerializedData);
         }
-        if (obj instanceof pfd) {
-            return m24312a().equals(((s8d) ((pfd) obj)).m24312a());
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.status.serializeToStream(outputSerializedData);
         }
-        return false;
-    }
-
-    public final int hashCode() {
-        return ((tm2) ((C0116c3) m24312a()).f7556d).hashCode();
-    }
-
-    public final String toString() {
-        return ((tm2) ((C0116c3) m24312a()).f7556d).toString();
     }
 }

@@ -1,44 +1,44 @@
 package p000;
 
-import org.telegram.messenger.web.R;
 import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class rq1 implements Runnable {
+public final /* synthetic */ class rq1 implements ad7 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f64176a;
+    public final /* synthetic */ byte f67034a;
 
     /* renamed from: b */
-    public final /* synthetic */ fr1 f64177b;
+    public final /* synthetic */ Object f67035b;
 
     /* renamed from: c */
-    public final /* synthetic */ TLRPC.Chat f64178c;
+    public final /* synthetic */ Object f67036c;
 
-    public /* synthetic */ rq1(fr1 fr1Var, TLRPC.Chat chat, byte b) {
-        this.f64176a = b;
-        this.f64177b = fr1Var;
-        this.f64178c = chat;
+    public /* synthetic */ rq1(Object obj, Object obj2, byte b) {
+        this.f67034a = b;
+        this.f67035b = obj;
+        this.f67036c = obj2;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f64176a;
-        TLRPC.Chat chat = this.f64178c;
-        fr1 fr1Var = this.f64177b;
+    @Override // p000.ad7
+    /* renamed from: a */
+    public final void mo610a(int i) {
+        byte b = this.f67034a;
+        Object obj = this.f67036c;
+        Object obj2 = this.f67035b;
         switch (b) {
             case 0:
-                a01.m10b0(fr1Var.f19399a).m31Q(R.raw.contact_check, 36, s76.m24215a0(null, null, 2131742269, chat.title)).m25314k(true);
-                break;
-            case 1:
-                fr1Var.m7792k(chat);
-                break;
-            case 2:
-                fr1Var.m7785a(chat);
+                TLRPC.Document document = (TLRPC.Document) obj;
+                pr1 pr1Var = ((br1) obj2).f5994a;
+                if (i > 0 && pr1Var.getParentActivity() != null && pr1Var.fragmentView != null) {
+                    q01.m24279b0(pr1Var).m24318m(h27.m9677W3(document) ? p01.f57617K : p01.f57619M, i, 0, 0, pr1Var.f60298Na).mo11281j();
+                    break;
+                }
                 break;
             default:
-                fr1Var.f19399a.m28026Aa(chat);
+                ((int[]) obj2)[0] = i;
+                ((t92) obj).run();
                 break;
         }
     }

@@ -1,67 +1,36 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class yb6 implements Runnable {
+import android.os.Parcel;
+import android.os.Parcelable;
+import com.google.android.gms.common.api.Status;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class yb6 extends AbstractC0005a4 implements ic9 {
+    public static final Parcelable.Creator<yb6> CREATOR = new lvf((byte) 3);
 
     /* renamed from: a */
-    public final /* synthetic */ byte f86609a;
+    public final Status f89248a;
 
     /* renamed from: b */
-    public final /* synthetic */ ac6 f86610b;
+    public final zb6 f89249b;
 
-    public /* synthetic */ yb6(ac6 ac6Var, byte b) {
-        this.f86609a = b;
-        this.f86610b = ac6Var;
+    public yb6(Status status, zb6 zb6Var) {
+        this.f89248a = status;
+        this.f89249b = zb6Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f86609a;
-        int i = 0;
-        ac6 ac6Var = this.f86610b;
-        switch (b) {
-            case 0:
-                kz8 kz8Var = ac6Var.f1407e;
-                kz8Var.getAnimatedDrawable().m11201J(0, false, false);
-                kz8Var.m14529d();
-                fb6 fb6Var = ac6Var.f1403a;
-                if (fb6Var != null) {
-                    fb6Var.f36845f[0].requestFocus();
-                    break;
-                }
-                break;
-            case 1:
-                ac6Var.f1414x = false;
-                while (true) {
-                    yh2[] yh2VarArr = ac6Var.f1403a.f36845f;
-                    if (i >= yh2VarArr.length) {
-                        break;
-                    } else {
-                        yh2VarArr[i].m31594B(0.0f);
-                        i++;
-                    }
-                }
-            case 2:
-                ac6Var.postDelayed(new yb6(ac6Var, (byte) 3), 150L);
-                yb6 yb6Var = ac6Var.f1415y;
-                ac6Var.removeCallbacks(yb6Var);
-                ac6Var.postDelayed(yb6Var, 3000L);
-                ac6Var.f1414x = true;
-                break;
-            default:
-                fb6 fb6Var2 = ac6Var.f1403a;
-                fb6Var2.f36844e = false;
-                fb6Var2.f36845f[0].requestFocus();
-                while (true) {
-                    yh2[] yh2VarArr2 = fb6Var2.f36845f;
-                    if (i >= yh2VarArr2.length) {
-                        break;
-                    } else {
-                        yh2VarArr2[i].m31594B(0.0f);
-                        i++;
-                    }
-                }
-        }
+    @Override // p000.ic9
+    /* renamed from: a */
+    public final Status mo3143a() {
+        return this.f89248a;
+    }
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14523k(parcel, 1, this.f89248a, i);
+        kjh.m14523k(parcel, 2, this.f89249b, i);
+        kjh.m14531s(parcel, m14530r);
     }
 }

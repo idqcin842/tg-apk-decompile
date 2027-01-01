@@ -1,42 +1,54 @@
 package p000;
 
-import android.os.Bundle;
-import org.telegram.tgnet.p005tl.TL_stars;
+import android.content.Context;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class o99 extends vr1 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class o99 implements Runnable {
 
-    /* renamed from: Vd */
-    public boolean f48318Vd;
+    /* renamed from: a */
+    public final /* synthetic */ byte f49840a;
 
-    /* renamed from: Wd */
-    public final /* synthetic */ TL_stars.TL_starGiftUnique f48319Wd;
+    /* renamed from: b */
+    public final /* synthetic */ Runnable f49841b;
 
-    /* renamed from: Xd */
-    public final /* synthetic */ long f48320Xd;
+    /* renamed from: c */
+    public final /* synthetic */ q01 f49842c;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public o99(Bundle bundle, TL_stars.TL_starGiftUnique tL_starGiftUnique, long j) {
-        super(bundle);
-        this.f48319Wd = tL_starGiftUnique;
-        this.f48320Xd = j;
-        this.f48318Vd = false;
+    /* renamed from: d */
+    public final /* synthetic */ Context f49843d;
+
+    /* renamed from: e */
+    public final /* synthetic */ s7e f49844e;
+
+    public /* synthetic */ o99(Runnable runnable, q01 q01Var, Context context, s7e s7eVar, byte b) {
+        this.f49840a = b;
+        this.f49841b = runnable;
+        this.f49842c = q01Var;
+        this.f49843d = context;
+        this.f49844e = s7eVar;
     }
 
-    @Override // p000.vr1, org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final void onBecomeFullyVisible() {
-        super.onBecomeFullyVisible();
-        if (this.f48318Vd) {
-            return;
-        }
-        this.f48318Vd = true;
-        sz0 m29O = a01.m10b0(this).m29O(this.f48319Wd.getDocument(), s76.m24195M0(2131752859, null), s76.m24215a0(null, null, 2131752860, ib3.m11610r(this.currentAccount, this.f48320Xd)));
-        m29O.f68770s = false;
-        m29O.mo22340j();
-        ef4 ef4Var = this.f76898L9;
-        if (ef4Var != null) {
-            ef4Var.mo6513c(true);
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f49840a;
+        s7e s7eVar = this.f49844e;
+        Context context = this.f49843d;
+        q01 q01Var = this.f49842c;
+        Runnable runnable = this.f49841b;
+        switch (b) {
+            case 0:
+                runnable.run();
+                q01Var.m24308c(AbstractC0361gm.m8829S2(x96.m31732M0(2131754480, null), -1, 2, new nd1(context, (byte) 10), s7eVar)).mo11281j();
+                break;
+            case 1:
+                runnable.run();
+                q01Var.m24308c(AbstractC0361gm.m8829S2(x96.m31732M0(2131754480, null), -1, 2, new nd1(context, (byte) 12), s7eVar)).mo11281j();
+                break;
+            default:
+                runnable.run();
+                q01Var.m24308c(AbstractC0361gm.m8829S2(x96.m31732M0(2131754480, null), -1, 2, new nd1(context, (byte) 13), s7eVar)).mo11281j();
+                break;
         }
     }
 }

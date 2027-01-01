@@ -1,27 +1,23 @@
 package p000;
 
-import java.util.regex.Pattern;
+import java.util.Map;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class iz3 extends im5 {
+public final class iz3 extends ln5 {
 
-    /* renamed from: e */
-    public static final Pattern f31738e = Pattern.compile("^&(?:#x[a-f0-9]{1,6}|#[0-9]{1,7}|[a-z][a-z0-9]{1,31});", 2);
+    /* renamed from: h */
+    public static final iz3 f31649h = new iz3(x79.f85135h, 0);
 
-    @Override // p000.im5
-    /* renamed from: b */
-    public final ye6 mo11072b() {
-        String m11839a = m11839a(f31738e);
-        if (m11839a != null) {
-            return m11841e(re5.m23458a(m11839a));
-        }
-        return null;
+    @Override // p000.ln5, p000.AbstractC1408p3
+    /* renamed from: a */
+    public final Map mo12199a() {
+        return this.f41074e;
     }
 
-    @Override // p000.im5
-    /* renamed from: c */
-    public final char mo11073c() {
-        return '&';
+    @Override // p000.ln5
+    /* renamed from: m */
+    public final on5 mo12199a() {
+        return this.f41074e;
     }
 }

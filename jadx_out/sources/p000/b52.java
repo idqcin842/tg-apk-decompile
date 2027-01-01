@@ -1,61 +1,37 @@
 package p000;
 
-import android.content.Intent;
-import java.util.ArrayList;
-import org.telegram.tgnet.TLRPC;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class b52 implements m02 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class b52 {
 
     /* renamed from: a */
-    public final /* synthetic */ qy1 f4560a;
+    public final /* synthetic */ byte f4178a;
 
     /* renamed from: b */
-    public final /* synthetic */ d52 f4561b;
+    public final /* synthetic */ int f4179b;
 
-    public b52(d52 d52Var, qy1 qy1Var) {
-        this.f4561b = d52Var;
-        this.f4560a = qy1Var;
+    /* renamed from: c */
+    public final /* synthetic */ h27 f4180c;
+
+    /* renamed from: d */
+    public final /* synthetic */ long f4181d;
+
+    public /* synthetic */ b52(int i, h27 h27Var, long j, byte b) {
+        this.f4178a = b;
+        this.f4179b = i;
+        this.f4180c = h27Var;
+        this.f4181d = j;
     }
 
-    @Override // p000.m02
-    /* renamed from: A */
-    public final void mo2213A() {
-        try {
-            Intent intent = new Intent("android.intent.action.GET_CONTENT");
-            intent.setType("*/*");
-            this.f4561b.f16819d.f61603k1.startActivityForResult(intent, 21);
-        } catch (Exception e) {
-            f84.m7252g(e);
+    /* renamed from: a */
+    public final void m1931a(String str) {
+        switch (this.f4178a) {
+            case 0:
+                u0f.m28451e(this.f4179b, this.f4180c, this.f4181d, str);
+                break;
+            default:
+                u0f.m28451e(this.f4179b, this.f4180c, this.f4181d, str);
+                break;
         }
-    }
-
-    @Override // p000.m02
-    /* renamed from: l */
-    public final void mo2215l(ArrayList arrayList, String str, ArrayList arrayList2, ArrayList arrayList3, boolean z, int i, long j, boolean z2, long j2) {
-        of9 of9Var = this.f4561b.f11420K;
-        if (!arrayList.isEmpty()) {
-            of9Var.m17578e2((String) arrayList.get(0));
-        } else if (!arrayList3.isEmpty()) {
-            w07 w07Var = (w07) arrayList3.get(0);
-            of9Var.getClass();
-            if (w07Var != null && w07Var.m28940F0() != null) {
-                TLRPC.Document m28940F0 = w07Var.m28940F0();
-                TLRPC.Message message = w07Var.f78764k;
-                of9Var.m17582f2(m28940F0, message != null ? message.attachPath : null);
-            }
-        }
-        this.f4560a.m23040W(true);
-    }
-
-    @Override // p000.m02
-    /* renamed from: T */
-    public final void mo2214T() {
-    }
-
-    @Override // p000.m02
-    /* renamed from: n */
-    public final void mo2216n(ArrayList arrayList, boolean z, int i, long j) {
     }
 }

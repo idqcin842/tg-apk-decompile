@@ -1,13 +1,38 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.util.concurrent.CountDownLatch;
+import java.util.concurrent.TimeUnit;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class pk3 {
+public final /* synthetic */ class pk3 implements Runnable {
 
     /* renamed from: a */
-    public static final g83 f57358a = g83.f20761d;
+    public final /* synthetic */ byte f59538a;
 
-    static {
-        int i = u4c.f72225c;
+    /* renamed from: b */
+    public final /* synthetic */ CountDownLatch f59539b;
+
+    public /* synthetic */ pk3(CountDownLatch countDownLatch, byte b) {
+        this.f59538a = b;
+        this.f59539b = countDownLatch;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f59538a;
+        CountDownLatch countDownLatch = this.f59539b;
+        switch (b) {
+            case 0:
+                try {
+                    countDownLatch.await(20000L, TimeUnit.MILLISECONDS);
+                    break;
+                } catch (InterruptedException unused) {
+                    return;
+                }
+            default:
+                countDownLatch.countDown();
+                break;
+        }
     }
 }

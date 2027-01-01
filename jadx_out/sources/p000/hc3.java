@@ -1,36 +1,39 @@
 package p000;
 
-import android.animation.ValueAnimator;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class hc3 implements ValueAnimator.AnimatorUpdateListener {
+public final class hc3 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f26531a;
+    public String f26450a;
 
     /* renamed from: b */
-    public final /* synthetic */ gf3 f26532b;
+    public String f26451b;
 
-    public /* synthetic */ hc3(gf3 gf3Var, byte b) {
-        this.f26531a = b;
-        this.f26532b = gf3Var;
-    }
+    /* renamed from: c */
+    public byte f26452c;
 
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        byte b = this.f26531a;
-        gf3 gf3Var = this.f26532b;
-        switch (b) {
-            case 0:
-                gf3Var.m9182U4(((Float) valueAnimator.getAnimatedValue()).floatValue());
-                break;
-            case 1:
-                gf3Var.m9200a5(((Float) valueAnimator.getAnimatedValue()).floatValue());
-                break;
-            default:
-                gf3Var.m9194Y4(((Float) valueAnimator.getAnimatedValue()).floatValue());
-                break;
-        }
-    }
+    /* renamed from: d */
+    public byte f26453d;
+
+    /* renamed from: e */
+    public boolean f26454e;
+
+    /* renamed from: f */
+    public boolean f26455f;
+
+    /* renamed from: g */
+    public byte f26456g;
+
+    /* renamed from: h */
+    public int f26457h;
+
+    /* renamed from: i */
+    public boolean f26458i;
+
+    /* renamed from: j */
+    public boolean f26459j;
+
+    /* renamed from: k */
+    public int f26460k = -1;
 }

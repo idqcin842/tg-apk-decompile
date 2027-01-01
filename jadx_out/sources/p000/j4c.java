@@ -1,70 +1,52 @@
 package p000;
 
-import android.graphics.Typeface;
-import android.text.TextPaint;
-import android.text.style.MetricAffectingSpan;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class j4c extends MetricAffectingSpan {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public class j4c extends i4c {
+    public static final int constructor = 171155211;
 
-    /* renamed from: a */
-    public final CharSequence f33099a;
-
-    /* renamed from: b */
-    public final int f33100b;
-
-    /* renamed from: c */
-    public final int f33101c;
-
-    /* renamed from: d */
-    public final byte f33102d;
-
-    /* renamed from: e */
-    public final zib f33103e;
-
-    public j4c(CharSequence charSequence, int i, int i2, byte b, zib zibVar) {
-        this.f33099a = charSequence;
-        this.f33100b = i;
-        this.f33101c = i2;
-        this.f33102d = b;
-        this.f33103e = zibVar;
+    @Override // org.telegram.tgnet.TLObject
+    public String getName() {
+        return "messageReactions";
     }
 
-    /* renamed from: a */
-    public final void m12983a() {
-        AbstractC1097nl.m16745g(this.f33099a.subSequence(this.f33100b, this.f33101c).toString());
-    }
-
-    @Override // android.text.style.CharacterStyle
-    public final void updateDrawState(TextPaint textPaint) {
-        textPaint.setTextSize(AbstractC1097nl.m16645M(gba.f21958R0 - 1));
-        byte b = this.f33102d;
-        if (b == 2) {
-            textPaint.setColor(-1);
-        } else if (b == 1) {
-            textPaint.setColor(gkb.m9656x0(null, gkb.f23583Wc, false));
-        } else {
-            textPaint.setColor(gkb.m9656x0(null, gkb.f23560Vc, false));
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.min = TLObject.hasFlag(readInt32, 1);
+        this.can_see_list = TLObject.hasFlag(this.flags, 4);
+        this.reactions_as_tags = TLObject.hasFlag(this.flags, 8);
+        this.results = Vector.deserialize(inputSerializedData, new r1e((byte) 1), z);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.recent_reactions = Vector.deserialize(inputSerializedData, new r1e((byte) 2), z);
         }
-        zib zibVar = this.f33103e;
-        if (zibVar != null) {
-            zibVar.m32407a(textPaint);
-        } else {
-            textPaint.setTypeface(Typeface.MONOSPACE);
-            textPaint.setUnderlineText(false);
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.top_reactors = Vector.deserialize(inputSerializedData, new n3c((byte) 1), z);
         }
     }
 
-    @Override // android.text.style.MetricAffectingSpan
-    public final void updateMeasureState(TextPaint textPaint) {
-        textPaint.setTextSize(AbstractC1097nl.m16645M(gba.f21958R0 - 1));
-        textPaint.setFlags(textPaint.getFlags() | 128);
-        zib zibVar = this.f33103e;
-        if (zibVar != null) {
-            zibVar.m32407a(textPaint);
-        } else {
-            textPaint.setTypeface(Typeface.MONOSPACE);
+    @Override // org.telegram.tgnet.TLObject
+    public void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(constructor);
+        int flag = TLObject.setFlag(this.flags, 1, this.min);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 4, this.can_see_list);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 8, this.reactions_as_tags);
+        this.flags = flag3;
+        outputSerializedData.writeInt32(flag3);
+        Vector.serialize(outputSerializedData, this.results);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            Vector.serialize(outputSerializedData, this.recent_reactions);
+        }
+        if (TLObject.hasFlag(this.flags, 16)) {
+            Vector.serialize(outputSerializedData, this.top_reactors);
         }
     }
 }

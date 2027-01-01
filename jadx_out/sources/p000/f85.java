@@ -1,177 +1,170 @@
 package p000;
 
-import android.view.View;
-import android.view.ViewGroup;
-import java.util.ArrayList;
-import org.telegram.tgnet.TLRPC;
+import android.graphics.Canvas;
+import android.graphics.LinearGradient;
+import android.graphics.Matrix;
+import android.graphics.Shader;
+import android.os.SystemClock;
+import java.security.SecureRandom;
+import org.telegram.messenger.Utilities;
+import org.telegram.p006ui.LaunchActivity;
+import org.telegram.tgnet.ConnectionsManager;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class f85 extends g49 {
+public final class f85 extends dja {
 
-    /* renamed from: c */
-    public fa2 f17653c;
+    /* renamed from: R0 */
+    public LinearGradient f17747R0;
 
+    /* renamed from: S0 */
+    public int f17748S0;
+
+    /* renamed from: T0 */
+    public final Matrix f17749T0;
+
+    /* renamed from: U0 */
+    public float f17750U0;
+
+    /* renamed from: V0 */
+    public float f17751V0;
+
+    /* renamed from: W0 */
+    public float f17752W0;
+
+    /* renamed from: X0 */
+    public float f17753X0;
+
+    /* renamed from: Y0 */
+    public float f17754Y0;
+
+    /* renamed from: Z0 */
+    public long f17755Z0;
+
+    /* renamed from: a1 */
+    public final /* synthetic */ v85 f17756a1;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public f85(v85 v85Var, LaunchActivity launchActivity) {
+        super(launchActivity);
+        this.f17756a1 = v85Var;
+        this.f17749T0 = new Matrix();
+        this.f17750U0 = -1.0f;
+    }
+
+    @Override // p000.dja
     /* renamed from: d */
-    public final int f17654d;
-
-    /* renamed from: f */
-    public ArrayList f17656f;
-
-    /* renamed from: h */
-    public s35 f17657h;
-
-    /* renamed from: n */
-    public final w55 f17658n;
-
-    /* renamed from: e */
-    public final ArrayList f17655e = new ArrayList();
-
-    /* renamed from: r */
-    public boolean f17659r = false;
-
-    public f85(fa2 fa2Var, int i, w55 w55Var) {
-        this.f17653c = fa2Var;
-        this.f17654d = i;
-        this.f17658n = w55Var;
-    }
-
-    @Override // p000.g49
-    /* renamed from: D */
-    public final boolean mo407D(j59 j59Var) {
-        return false;
-    }
-
-    /* renamed from: E */
-    public final void m7258E(d65 d65Var, boolean z) {
-        if (z) {
-            if (d65Var.getRenderer() == null) {
-                d65Var.setRenderer(x65.m30254c(this.f17656f, this.f17657h, null, null, d65Var, d65Var.getParticipant(), this.f17653c, this.f17658n));
-            }
-        } else if (d65Var.getRenderer() != null) {
-            d65Var.getRenderer().setTabletGridView(null);
-            d65Var.setRenderer(null);
+    public final void mo4979d(int i) {
+        super.mo4979d(i);
+        int textWidth = getTextWidth();
+        if (textWidth != this.f17748S0) {
+            float f = textWidth;
+            this.f17754Y0 = 1.3f * f;
+            float textHeight = getTextHeight();
+            float f2 = f * 2.0f;
+            int m30898v0 = w7e.m30898v0(null, w7e.f81341Rh, false);
+            int m30898v02 = w7e.m30898v0(null, w7e.f81387Th, false);
+            int i2 = w7e.f81364Sh;
+            this.f17747R0 = new LinearGradient(0.0f, textHeight, f2, 0.0f, new int[]{m30898v0, m30898v02, w7e.m30898v0(null, i2, false), w7e.m30898v0(null, i2, false)}, new float[]{0.0f, 0.38f, 0.76f, 1.0f}, Shader.TileMode.CLAMP);
+            getPaint().setShader(this.f17747R0);
+            this.f17748S0 = textWidth;
         }
     }
 
-    /* renamed from: F */
-    public final int m7259F() {
-        h49 h49Var = this.f17658n.f79538b4;
-        int size = this.f17655e.size();
-        return size <= 1 ? h49Var.getMeasuredHeight() : size <= 4 ? h49Var.getMeasuredHeight() / 2 : (int) (h49Var.getMeasuredHeight() / 2.5f);
-    }
-
-    /* renamed from: G */
-    public final void m7260G(ArrayList arrayList, s35 s35Var) {
-        this.f17656f = arrayList;
-        this.f17657h = s35Var;
-    }
-
-    /* renamed from: H */
-    public final void m7261H(h49 h49Var, boolean z, boolean z2) {
-        this.f17659r = z;
-        if (z2) {
-            for (int i = 0; i < h49Var.getChildCount(); i++) {
-                View childAt = h49Var.getChildAt(i);
-                if (childAt instanceof d65) {
-                    d65 d65Var = (d65) childAt;
-                    if (d65Var.getParticipant() != null) {
-                        m7258E(d65Var, z);
-                    }
-                }
-            }
-        }
-    }
-
-    /* renamed from: I */
-    public final void m7262I(h49 h49Var, boolean z) {
-        if (this.f17653c == null) {
-            return;
-        }
-        ArrayList arrayList = this.f17655e;
-        if (!z) {
-            arrayList.clear();
-            arrayList.addAll(this.f17653c.f17842f);
-            mo2207f();
-        } else {
-            ArrayList arrayList2 = new ArrayList();
-            arrayList2.addAll(arrayList);
-            arrayList.clear();
-            arrayList.addAll(this.f17653c.f17842f);
-            o0d.m17161a(new o22(this, arrayList2, (byte) 3), true).m14194c(this);
-            AbstractC1097nl.m16704X3(h49Var);
-        }
-    }
-
-    @Override // p000.m49
-    /* renamed from: b */
-    public final int mo408b() {
-        return this.f17655e.size();
-    }
-
-    /* JADX WARN: Code restructure failed: missing block: B:8:0x0027, code lost:
-    
-        if (r7 != 1) goto L10;
-     */
-    /* JADX WARN: Removed duplicated region for block: B:11:0x0038  */
-    /* JADX WARN: Removed duplicated region for block: B:25:0x0066  */
-    /* JADX WARN: Removed duplicated region for block: B:27:? A[RETURN, SYNTHETIC] */
-    @Override // p000.m49
-    /* renamed from: t */
+    /* JADX WARN: Removed duplicated region for block: B:12:0x0060  */
+    /* JADX WARN: Removed duplicated region for block: B:19:0x00bc  */
+    /* JADX WARN: Removed duplicated region for block: B:23:0x008e  */
+    @Override // p000.dja, android.view.View
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
-    public final void mo410t(j59 j59Var, int i) {
-        int i2;
-        d65 d65Var = (d65) j59Var.f33188a;
-        ga2 participant = d65Var.getParticipant();
-        ArrayList arrayList = this.f17655e;
-        ga2 ga2Var = (ga2) arrayList.get(i);
-        TLRPC.GroupCallParticipant groupCallParticipant = ((ga2) arrayList.get(i)).f21799a;
-        int size = arrayList.size();
-        if (size > 1 && size != 2) {
-            i2 = 3;
-            if (size == 3) {
-                if (i != 0) {
+    public final void onDraw(Canvas canvas) {
+        float f;
+        long j;
+        float f2;
+        float f3;
+        float m23203i;
+        float f4;
+        if (this.f17747R0 != null) {
+            v85 v85Var = this.f17756a1;
+            ga2 ga2Var = v85Var.f78017S2;
+            if (ga2Var != null && ga2Var.m8120k()) {
+                long currentTimeMillis = (v85Var.f78017S2.f21593b.schedule_date * 1000) - ConnectionsManager.getInstance(v85Var.f78098m1.f25818a).getCurrentTimeMillis();
+                if (currentTimeMillis < 0) {
+                    f = 1.0f;
+                } else if (currentTimeMillis < 5000) {
+                    f = 1.0f - (currentTimeMillis / 5000.0f);
                 }
-            }
-            d65Var.f11499a = i2;
-            d65Var.f11500b = this;
-            if (d65Var.getMeasuredHeight() != m7259F()) {
-                d65Var.requestLayout();
-            }
-            C0418i5.m11387a(this.f17654d);
-            TLRPC.Peer peer = this.f17653c.f17829J;
-            d65Var.f11502d = ga2Var;
-            if (participant == null && !participant.equals(ga2Var) && d65Var.f11503e && d65Var.getRenderer() != null) {
-                m7258E(d65Var, false);
-                m7258E(d65Var, true);
-                return;
-            } else {
-                if (d65Var.getRenderer() == null) {
-                    d65Var.getRenderer().m30262j(true);
-                    return;
+                Matrix matrix = this.f17749T0;
+                matrix.reset();
+                matrix.postTranslate((-this.f17748S0) * 0.7f * f, 0.0f);
+                long elapsedRealtime = SystemClock.elapsedRealtime();
+                j = elapsedRealtime - this.f17755Z0;
+                if (j > 20) {
+                    j = 17;
                 }
-                return;
+                this.f17755Z0 = elapsedRealtime;
+                f2 = this.f17752W0;
+                if (f2 != 0.0f || this.f17753X0 >= f2) {
+                    SecureRandom secureRandom = Utilities.f52008b;
+                    this.f17752W0 = secureRandom.nextInt(xm7.f86676c3) + 1500;
+                    this.f17753X0 = 0.0f;
+                    f3 = this.f17750U0;
+                    if (f3 == -1.0f) {
+                        f3 = ((secureRandom.nextInt(100) - 50) * 0.2f) / 50.0f;
+                        this.f17750U0 = f3;
+                    }
+                    this.f17751V0 = f3;
+                    this.f17750U0 = ((secureRandom.nextInt(100) - 50) * 0.2f) / 50.0f;
+                }
+                float f5 = j;
+                m23203i = pp2.m23203i(f5 * 0.02f, v85Var.f77973H2, 1.0f * f5, this.f17753X0);
+                this.f17753X0 = m23203i;
+                f4 = this.f17752W0;
+                if (m23203i > f4) {
+                    this.f17753X0 = f4;
+                    m23203i = f4;
+                }
+                float interpolation = b03.f3707g.getInterpolation(m23203i / f4);
+                float f6 = this.f17754Y0;
+                float f7 = this.f17751V0;
+                matrix.postTranslate(((((this.f17750U0 - f7) * interpolation) + f7) * f6) - (f6 / 2.0f), 0.0f);
+                this.f17747R0.setLocalMatrix(matrix);
+                invalidate();
             }
+            f = 0.0f;
+            Matrix matrix2 = this.f17749T0;
+            matrix2.reset();
+            matrix2.postTranslate((-this.f17748S0) * 0.7f * f, 0.0f);
+            long elapsedRealtime2 = SystemClock.elapsedRealtime();
+            j = elapsedRealtime2 - this.f17755Z0;
+            if (j > 20) {
+            }
+            this.f17755Z0 = elapsedRealtime2;
+            f2 = this.f17752W0;
+            if (f2 != 0.0f) {
+            }
+            SecureRandom secureRandom2 = Utilities.f52008b;
+            this.f17752W0 = secureRandom2.nextInt(xm7.f86676c3) + 1500;
+            this.f17753X0 = 0.0f;
+            f3 = this.f17750U0;
+            if (f3 == -1.0f) {
+            }
+            this.f17751V0 = f3;
+            this.f17750U0 = ((secureRandom2.nextInt(100) - 50) * 0.2f) / 50.0f;
+            float f52 = j;
+            m23203i = pp2.m23203i(f52 * 0.02f, v85Var.f77973H2, 1.0f * f52, this.f17753X0);
+            this.f17753X0 = m23203i;
+            f4 = this.f17752W0;
+            if (m23203i > f4) {
+            }
+            float interpolation2 = b03.f3707g.getInterpolation(m23203i / f4);
+            float f62 = this.f17754Y0;
+            float f72 = this.f17751V0;
+            matrix2.postTranslate(((((this.f17750U0 - f72) * interpolation2) + f72) * f62) - (f62 / 2.0f), 0.0f);
+            this.f17747R0.setLocalMatrix(matrix2);
+            invalidate();
         }
-        i2 = 6;
-        d65Var.f11499a = i2;
-        d65Var.f11500b = this;
-        if (d65Var.getMeasuredHeight() != m7259F()) {
-        }
-        C0418i5.m11387a(this.f17654d);
-        TLRPC.Peer peer2 = this.f17653c.f17829J;
-        d65Var.f11502d = ga2Var;
-        if (participant == null) {
-        }
-        if (d65Var.getRenderer() == null) {
-        }
-    }
-
-    @Override // p000.m49
-    /* renamed from: x */
-    public final j59 mo411x(ViewGroup viewGroup, int i) {
-        return new r39(new q55(this, viewGroup.getContext()));
+        super.onDraw(canvas);
     }
 }

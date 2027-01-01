@@ -1,102 +1,80 @@
 package p000;
 
+import android.text.SpannableStringBuilder;
 import android.view.View;
-import android.widget.Toast;
-import org.telegram.p006ui.PhotoViewer;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class m9a implements View.OnClickListener {
+public abstract class m9a extends LinearLayout {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f41696a;
+    public TextView f42927a;
 
     /* renamed from: b */
-    public final /* synthetic */ saa f41697b;
+    public c56 f42928b;
 
-    public /* synthetic */ m9a(saa saaVar, byte b) {
-        this.f41696a = b;
-        this.f41697b = saaVar;
+    /* renamed from: c */
+    public TextView f42929c;
+
+    /* renamed from: d */
+    public TextView f42930d;
+
+    /* renamed from: e */
+    public int f42931e;
+
+    /* renamed from: f */
+    public int f42932f;
+
+    @Override // android.widget.LinearLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), i2);
     }
 
-    @Override // android.view.View.OnClickListener
-    public final void onClick(View view) {
-        byte b = this.f41696a;
-        saa saaVar = this.f41697b;
-        switch (b) {
-            case 0:
-                saaVar.m24335K0(true);
-                break;
-            case 1:
-                saaVar.f65934V1.m31487a(!r6.f86775a.f51565q, true);
-                saaVar.m24340Q0();
-                break;
-            case 2:
-                C1047m8 c1047m8 = saaVar.f65899A2;
-                if (c1047m8 != null && c1047m8.isShowing()) {
-                    saaVar.f65899A2.mo15361d(true);
-                }
-                saaVar.m24335K0(false);
-                break;
-            case 3:
-                C1047m8 c1047m82 = saaVar.f65899A2;
-                if (c1047m82 != null && c1047m82.isShowing()) {
-                    saaVar.f65899A2.mo15361d(true);
-                }
-                saaVar.m24335K0(true);
-                break;
-            case 4:
-                String[] strArr = saaVar.f65944f2;
-                if (saaVar.f65920L1.m32284m() == 0) {
-                    if (saaVar.f65943e2 || strArr[0] != null) {
-                        saaVar.dismiss();
-                        PhotoViewer.m19647r0().m19650A(true, false);
-                        if (strArr[0] != null || !saaVar.f65941c2) {
-                            saaVar.getContext();
-                            saaVar.m24328A0();
-                            break;
-                        } else {
-                            saaVar.f65942d2 = true;
-                            Toast.makeText(saaVar.getContext(), s76.m24195M0(2131748523, null), 0).show();
-                            break;
-                        }
-                    }
-                }
-                break;
-            case 5:
-                String[] strArr2 = saaVar.f65944f2;
-                if (saaVar.f65920L1.m32284m() == 0) {
-                    if (saaVar.f65943e2 || strArr2[0] != null) {
-                        saaVar.dismiss();
-                        if (strArr2[0] != null || !saaVar.f65941c2) {
-                            saaVar.getContext();
-                            saaVar.m24328A0();
-                            break;
-                        } else {
-                            saaVar.f65942d2 = true;
-                            Toast.makeText(saaVar.getContext(), s76.m24195M0(2131748523, null), 0).show();
-                            break;
-                        }
-                    }
-                }
-                break;
-            default:
-                String[] strArr3 = saaVar.f65944f2;
-                if (saaVar.f65920L1.m32284m() == 0) {
-                    if (saaVar.f65943e2 || strArr3[0] != null) {
-                        saaVar.dismiss();
-                        if (strArr3[0] != null || !saaVar.f65941c2) {
-                            saaVar.getContext();
-                            saaVar.m24328A0();
-                            break;
-                        } else {
-                            saaVar.f65942d2 = true;
-                            Toast.makeText(saaVar.getContext(), s76.m24195M0(2131748523, null), 0).show();
-                            break;
-                        }
-                    }
-                }
-                break;
+    public void setType(int i) {
+        int i2 = this.f42932f;
+        TextView textView = this.f42929c;
+        c56 c56Var = this.f42928b;
+        TextView textView2 = this.f42927a;
+        TextView textView3 = this.f42930d;
+        this.f42931e = i;
+        if (i != 0) {
+            if (i == 1) {
+                textView2.setText(x96.m31732M0(2131742082, null));
+                c56Var.setText(x96.m31732M0(2131742081, null));
+                textView.setText(x96.m31732M0(2131742079, null));
+                textView3.setVisibility(0);
+                textView3.setText(x96.m31732M0(2131742080, null));
+                return;
+            }
+            if (i == 2) {
+                textView2.setText(x96.m31732M0(2131749185, null));
+                c56Var.setText(x96.m31732M0(2131749186, null));
+                textView.setText(x96.m31732M0(2131749187, null));
+                textView3.setVisibility(8);
+                return;
+            }
+            return;
         }
+        textView2.setText(x96.m31752a0(null, null, 2131752079, lbb.m15366k(new StringBuilder("+"), ra7.m25539w1(i2).m25713b2(Long.valueOf(sue.m27337h(i2).f70520n)).phone, u68.m28640g())));
+        String m31732M0 = x96.m31732M0(2131752078, null);
+        SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder(m31732M0);
+        int indexOf = m31732M0.indexOf("**");
+        int lastIndexOf = m31732M0.lastIndexOf("**");
+        if (indexOf >= 0 && lastIndexOf >= 0 && indexOf != lastIndexOf) {
+            spannableStringBuilder.replace(lastIndexOf, lastIndexOf + 2, (CharSequence) "");
+            spannableStringBuilder.replace(indexOf, indexOf + 2, (CharSequence) "");
+            try {
+                spannableStringBuilder.setSpan(new xre(x96.m31732M0(2131752077, null), (o6e) null), indexOf, lastIndexOf - 2, 33);
+            } catch (Exception e) {
+                u94.m28732g(e);
+            }
+        }
+        c56Var.setText(spannableStringBuilder);
+        textView.setText(x96.m31732M0(2131752075, null));
+        textView3.setVisibility(0);
+        textView3.setText(x96.m31732M0(2131752076, null));
     }
 }

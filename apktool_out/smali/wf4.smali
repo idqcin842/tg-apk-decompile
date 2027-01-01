@@ -1,24 +1,24 @@
 .class public final Lwf4;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Landroid/hardware/fingerprint/FingerprintManager$AuthenticationCallback;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Landroid/util/SparseBooleanArray;
+.field public final synthetic a:Lvk9;
 
 
 # direct methods
-.method public constructor <init>(Landroid/util/SparseBooleanArray;)V
+.method public constructor <init>(Lvk9;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lwf4;->a:Lvk9;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lwf4;->a:Landroid/util/SparseBooleanArray;
+    invoke-direct {p0}, Landroid/hardware/fingerprint/FingerprintManager$AuthenticationCallback;-><init>()V
 
+    .line 4
     .line 5
     .line 6
     return-void
@@ -26,246 +26,353 @@
 
 
 # virtual methods
-.method public final a(I)I
+.method public final onAuthenticationError(ILjava/lang/CharSequence;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lwf4;->a:Lvk9;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lvk9;->b:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    check-cast p0, Lt60;
+
+    .line 6
+    .line 7
+    iget-object p0, p0, Lt60;->c:Lmh0;
+
+    .line 8
+    .line 9
+    invoke-virtual {p0, p1, p2}, Lmh0;->a(ILjava/lang/CharSequence;)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
+.end method
+
+.method public final onAuthenticationFailed()V
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lwf4;->a:Landroid/util/SparseBooleanArray;
+    iget-object p0, p0, Lwf4;->a:Lvk9;
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Landroid/util/SparseBooleanArray;->size()I
+    iget-object p0, p0, Lvk9;->b:Ljava/lang/Object;
 
     .line 4
     .line 5
-    .line 6
-    move-result v0
+    check-cast p0, Lt60;
 
+    .line 6
     .line 7
-    invoke-static {p1, v0}, Lyqe;->j(II)V
+    iget-object p0, p0, Lt60;->c:Lmh0;
 
     .line 8
     .line 9
-    .line 10
-    invoke-virtual {p0, p1}, Landroid/util/SparseBooleanArray;->keyAt(I)I
+    iget-object p0, p0, Lmh0;->a:Ljava/lang/ref/WeakReference;
 
+    .line 10
     .line 11
+    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
     .line 12
     .line 13
-    move-result p0
-
     .line 14
-    return p0
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 5
-
-    .line 1
-    if-eq p0, p1, :cond_2
-
-    .line 2
-    .line 3
-    instance-of v0, p1, Lwf4;
-
-    .line 4
-    .line 5
-    const/4 v1, 0x0
-
-    .line 6
-    if-eqz v0, :cond_0
-
-    .line 7
-    .line 8
-    check-cast p1, Lwf4;
-
-    .line 9
-    .line 10
-    iget-object v0, p1, Lwf4;->a:Landroid/util/SparseBooleanArray;
-
-    .line 11
-    .line 12
-    sget v2, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    .line 13
-    .line 14
-    const/16 v3, 0x18
+    move-result-object v0
 
     .line 15
+    if-eqz v0, :cond_1
+
     .line 16
-    iget-object v4, p0, Lwf4;->a:Landroid/util/SparseBooleanArray;
-
     .line 17
-    .line 18
-    if-ge v2, v3, :cond_3
+    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
 
+    .line 18
     .line 19
     .line 20
-    invoke-virtual {v4}, Landroid/util/SparseBooleanArray;->size()I
+    move-result-object v0
 
     .line 21
+    check-cast v0, Loh0;
+
     .line 22
     .line 23
-    move-result v2
+    iget-boolean v0, v0, Loh0;->l:Z
 
     .line 24
-    invoke-virtual {v0}, Landroid/util/SparseBooleanArray;->size()I
-
     .line 25
+    if-eqz v0, :cond_1
+
     .line 26
     .line 27
-    move-result v0
+    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
 
     .line 28
-    if-ne v2, v0, :cond_0
-
     .line 29
     .line 30
-    move v0, v1
+    move-result-object p0
 
     .line 31
-    :goto_0
-    invoke-virtual {v4}, Landroid/util/SparseBooleanArray;->size()I
+    check-cast p0, Loh0;
 
     .line 32
     .line 33
-    .line 34
-    move-result v2
+    iget-object v0, p0, Loh0;->s:Lgh7;
 
+    .line 34
     .line 35
-    if-ge v0, v2, :cond_2
+    if-nez v0, :cond_0
 
     .line 36
     .line 37
-    invoke-virtual {p0, v0}, Lwf4;->a(I)I
+    new-instance v0, Lgh7;
+
+    .line 38
+    .line 39
+    invoke-direct {v0}, Lgh7;-><init>()V
+
+    .line 40
+    .line 41
+    .line 42
+    iput-object v0, p0, Loh0;->s:Lgh7;
+
+    .line 43
+    .line 44
+    :cond_0
+    sget-object p0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    .line 45
+    .line 46
+    invoke-static {v0, p0}, Loh0;->f(Lgh7;Ljava/lang/Object;)V
+
+    .line 47
+    .line 48
+    .line 49
+    :cond_1
+    return-void
+.end method
+
+.method public final onAuthenticationHelp(ILjava/lang/CharSequence;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lwf4;->a:Lvk9;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lvk9;->b:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    check-cast p0, Lt60;
+
+    .line 6
+    .line 7
+    iget-object p0, p0, Lt60;->c:Lmh0;
+
+    .line 8
+    .line 9
+    iget-object p0, p0, Lmh0;->a:Ljava/lang/ref/WeakReference;
+
+    .line 10
+    .line 11
+    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p1
+
+    .line 15
+    if-eqz p1, :cond_1
+
+    .line 16
+    .line 17
+    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object p0
+
+    .line 21
+    check-cast p0, Loh0;
+
+    .line 22
+    .line 23
+    iget-object p1, p0, Loh0;->r:Lgh7;
+
+    .line 24
+    .line 25
+    if-nez p1, :cond_0
+
+    .line 26
+    .line 27
+    new-instance p1, Lgh7;
+
+    .line 28
+    .line 29
+    invoke-direct {p1}, Lgh7;-><init>()V
+
+    .line 30
+    .line 31
+    .line 32
+    iput-object p1, p0, Loh0;->r:Lgh7;
+
+    .line 33
+    .line 34
+    :cond_0
+    invoke-static {p1, p2}, Loh0;->f(Lgh7;Ljava/lang/Object;)V
+
+    .line 35
+    .line 36
+    .line 37
+    :cond_1
+    return-void
+.end method
+
+.method public final onAuthenticationSucceeded(Landroid/hardware/fingerprint/FingerprintManager$AuthenticationResult;)V
+    .locals 2
+
+    .line 1
+    iget-object p0, p0, Lwf4;->a:Lvk9;
+
+    .line 2
+    .line 3
+    invoke-static {p1}, Lxf4;->b(Ljava/lang/Object;)Landroid/hardware/fingerprint/FingerprintManager$CryptoObject;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    invoke-static {p1}, Lxf4;->f(Ljava/lang/Object;)Liq2;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p1
+
+    .line 11
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 12
+    .line 13
+    .line 14
+    const/4 v0, 0x0
+
+    .line 15
+    if-eqz p1, :cond_2
+
+    .line 16
+    .line 17
+    iget-object v1, p1, Liq2;->c:Ljava/lang/Object;
+
+    .line 18
+    .line 19
+    check-cast v1, Ljavax/crypto/Cipher;
+
+    .line 20
+    .line 21
+    if-eqz v1, :cond_0
+
+    .line 22
+    .line 23
+    new-instance v0, Ljh0;
+
+    .line 24
+    .line 25
+    invoke-direct {v0, v1}, Ljh0;-><init>(Ljavax/crypto/Cipher;)V
+
+    .line 26
+    .line 27
+    .line 28
+    goto :goto_0
+
+    .line 29
+    :cond_0
+    iget-object v1, p1, Liq2;->b:Ljava/lang/Object;
+
+    .line 30
+    .line 31
+    check-cast v1, Ljava/security/Signature;
+
+    .line 32
+    .line 33
+    if-eqz v1, :cond_1
+
+    .line 34
+    .line 35
+    new-instance v0, Ljh0;
+
+    .line 36
+    .line 37
+    invoke-direct {v0, v1}, Ljh0;-><init>(Ljava/security/Signature;)V
 
     .line 38
     .line 39
     .line 40
-    move-result v2
+    goto :goto_0
 
     .line 41
-    invoke-virtual {p1, v0}, Lwf4;->a(I)I
+    :cond_1
+    iget-object p1, p1, Liq2;->d:Ljava/lang/Object;
 
     .line 42
     .line 43
-    .line 44
-    move-result v3
+    check-cast p1, Ljavax/crypto/Mac;
 
+    .line 44
     .line 45
-    if-eq v2, v3, :cond_1
+    if-eqz p1, :cond_2
 
     .line 46
     .line 47
-    :cond_0
-    return v1
+    new-instance v0, Ljh0;
 
     .line 48
-    :cond_1
-    add-int/lit8 v0, v0, 0x1
-
     .line 49
+    invoke-direct {v0, p1}, Ljh0;-><init>(Ljavax/crypto/Mac;)V
+
     .line 50
-    goto :goto_0
-
     .line 51
-    :cond_2
-    const/4 p0, 0x1
-
     .line 52
-    return p0
+    :cond_2
+    :goto_0
+    new-instance p1, Lih0;
 
     .line 53
-    :cond_3
-    invoke-virtual {v4, v0}, Landroid/util/SparseBooleanArray;->equals(Ljava/lang/Object;)Z
-
     .line 54
+    const/4 v1, 0x2
+
     .line 55
+    invoke-direct {p1, v0, v1}, Lih0;-><init>(Ljh0;I)V
+
     .line 56
-    move-result p0
-
     .line 57
-    return p0
-.end method
+    .line 58
+    iget-object p0, p0, Lvk9;->b:Ljava/lang/Object;
 
-.method public final hashCode()I
-    .locals 4
+    .line 59
+    .line 60
+    check-cast p0, Lt60;
 
-    .line 1
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+    .line 61
+    .line 62
+    iget-object p0, p0, Lt60;->c:Lmh0;
 
-    .line 2
-    .line 3
-    const/16 v1, 0x18
+    .line 63
+    .line 64
+    invoke-virtual {p0, p1}, Lmh0;->b(Lih0;)V
 
-    .line 4
-    .line 5
-    iget-object v2, p0, Lwf4;->a:Landroid/util/SparseBooleanArray;
-
-    .line 6
-    .line 7
-    if-ge v0, v1, :cond_1
-
-    .line 8
-    .line 9
-    invoke-virtual {v2}, Landroid/util/SparseBooleanArray;->size()I
-
-    .line 10
-    .line 11
-    .line 12
-    move-result v0
-
-    .line 13
-    const/4 v1, 0x0
-
-    .line 14
-    :goto_0
-    invoke-virtual {v2}, Landroid/util/SparseBooleanArray;->size()I
-
-    .line 15
-    .line 16
-    .line 17
-    move-result v3
-
-    .line 18
-    if-ge v1, v3, :cond_0
-
-    .line 19
-    .line 20
-    mul-int/lit8 v0, v0, 0x1f
-
-    .line 21
-    .line 22
-    invoke-virtual {p0, v1}, Lwf4;->a(I)I
-
-    .line 23
-    .line 24
-    .line 25
-    move-result v3
-
-    .line 26
-    add-int/2addr v0, v3
-
-    .line 27
-    add-int/lit8 v1, v1, 0x1
-
-    .line 28
-    .line 29
-    goto :goto_0
-
-    .line 30
-    :cond_0
-    return v0
-
-    .line 31
-    :cond_1
-    invoke-virtual {v2}, Landroid/util/SparseBooleanArray;->hashCode()I
-
-    .line 32
-    .line 33
-    .line 34
-    move-result p0
-
-    .line 35
-    return p0
+    .line 65
+    .line 66
+    .line 67
+    return-void
 .end method

@@ -1,63 +1,28 @@
 package p000;
 
-import p003j$.util.Objects;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class m9d extends c8d {
+public final class m9d extends TLMethod {
+    public long hash;
 
-    /* renamed from: w */
-    public static final m9d f41715w = new m9d(0, new Object[0]);
-
-    /* renamed from: r */
-    public final transient Object[] f41716r;
-
-    /* renamed from: s */
-    public final transient int f41717s;
-
-    public m9d(int i, Object[] objArr) {
-        super((byte) 2);
-        this.f41716r = objArr;
-        this.f41717s = i;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return znb.m34226a(inputSerializedData, i, z);
     }
 
-    @Override // java.util.List
-    public final Object get(int i) {
-        s2f.m24103a(i, this.f41717s);
-        Object obj = this.f41716r[i];
-        Objects.requireNonNull(obj);
-        return obj;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "account.getDefaultProfilePhotoEmojis";
     }
 
-    @Override // p000.c8d, p000.y0d
-    /* renamed from: p */
-    public final int mo3703p(Object[] objArr) {
-        Object[] objArr2 = this.f41716r;
-        int i = this.f41717s;
-        System.arraycopy(objArr2, 0, objArr, 0, i);
-        return i;
-    }
-
-    @Override // p000.y0d
-    /* renamed from: q */
-    public final int mo6749q() {
-        return this.f41717s;
-    }
-
-    @Override // p000.y0d
-    /* renamed from: s */
-    public final int mo2557s() {
-        return 0;
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
-    public final int size() {
-        return this.f41717s;
-    }
-
-    @Override // p000.y0d
-    /* renamed from: v */
-    public final Object[] mo6750v() {
-        return this.f41716r;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-495647960);
+        outputSerializedData.writeInt64(this.hash);
     }
 }

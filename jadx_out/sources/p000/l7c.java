@@ -1,26 +1,24 @@
 package p000;
 
-import android.graphics.RectF;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class l7c {
+public class l7c extends u6c {
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "peerUser";
+    }
 
-    /* renamed from: a */
-    public final xgb f38695a;
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.user_id = inputSerializedData.readInt64(z);
+    }
 
-    /* renamed from: b */
-    public xgb f38696b;
-
-    /* renamed from: c */
-    public final boolean f38697c;
-
-    /* renamed from: d */
-    public final RectF f38698d = new RectF();
-
-    public l7c(CharSequence charSequence, String str, boolean z) {
-        this.f38695a = new xgb(str, 12.0f, null);
-        this.f38696b = new xgb(charSequence, 12.0f, AbstractC1097nl.m16785o());
-        this.f38697c = z;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1498486562);
+        outputSerializedData.writeInt64(this.user_id);
     }
 }

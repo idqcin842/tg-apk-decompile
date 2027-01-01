@@ -1,37 +1,26 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class iub implements Runnable {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f31293a;
-
-    /* renamed from: b */
-    public final /* synthetic */ uub f31294b;
-
-    /* renamed from: c */
-    public final /* synthetic */ long f31295c;
-
-    public /* synthetic */ iub(uub uubVar, long j, byte b) {
-        this.f31293a = b;
-        this.f31294b = uubVar;
-        this.f31295c = j;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public class iub extends gub {
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputPeerChannel";
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f31293a;
-        long j = this.f31295c;
-        uub uubVar = this.f31294b;
-        switch (b) {
-            case 0:
-                uubVar.f74349c.put(j, 0);
-                uubVar.getNotificationCenter().m32473k(zk7.f90818v5, Long.valueOf(j), Boolean.FALSE);
-                break;
-            default:
-                uubVar.m27066n(0, j, false);
-                break;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.channel_id = inputSerializedData.readInt64(z);
+        this.access_hash = inputSerializedData.readInt64(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(666680316);
+        outputSerializedData.writeInt64(this.channel_id);
+        outputSerializedData.writeInt64(this.access_hash);
     }
 }

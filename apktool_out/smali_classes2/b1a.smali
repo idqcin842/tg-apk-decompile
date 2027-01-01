@@ -1,28 +1,31 @@
-.class public final Lb1a;
-.super Lqt9;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lb1a;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public f:Lrv9;
+.field public final synthetic a:B
 
-.field public final synthetic h:Lo1a;
+.field public final synthetic b:Lh1a;
 
 
 # direct methods
-.method public constructor <init>(Lo1a;Landroid/content/Context;Lq13;)V
+.method public synthetic constructor <init>(Lh1a;B)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lb1a;->h:Lo1a;
+    iput-byte p2, p0, Lb1a;->a:B
 
     .line 2
     .line 3
-    const/high16 p1, 0x41500000    # 13.0f
+    iput-object p1, p0, Lb1a;->b:Lh1a;
 
     .line 4
     .line 5
-    invoke-direct {p0, p2, p1, p3}, Lqt9;-><init>(Landroid/content/Context;FLckb;)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
     .line 7
@@ -32,138 +35,129 @@
 
 
 # virtual methods
-.method public final a(Ljava/lang/String;)V
+.method public final run()V
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lb1a;->f:Lrv9;
+    iget-byte v0, p0, Lb1a;->a:B
 
     .line 2
     .line 3
-    if-eqz v0, :cond_0
+    const/4 v1, 0x0
 
     .line 4
+    const/4 v2, 0x1
+
     .line 5
-    invoke-static {v0}, Lnl;->r(Ljava/lang/Runnable;)V
+    iget-object p0, p0, Lb1a;->b:Lh1a;
 
     .line 6
     .line 7
-    .line 8
-    :cond_0
-    new-instance v0, Lrv9;
+    packed-switch v0, :pswitch_data_0
 
+    .line 8
     .line 9
     .line 10
-    const/4 v1, 0x5
+    invoke-virtual {p0}, Lh1a;->dismiss()V
 
     .line 11
-    invoke-direct {v0, p0, p1, v1}, Lrv9;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
-
     .line 12
     .line 13
+    return-void
+
     .line 14
-    iput-object v0, p0, Lb1a;->f:Lrv9;
+    :pswitch_0
+    iget-object v0, p0, Lh1a;->Y1:Ljava/util/HashSet;
 
     .line 15
     .line 16
-    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+    invoke-virtual {v0}, Ljava/util/HashSet;->clear()V
 
     .line 17
     .line 18
     .line 19
-    move-result p1
+    iget-object v0, p0, Lh1a;->Z1:Ljava/util/HashSet;
 
     .line 20
-    iget-object v0, p0, Lb1a;->f:Lrv9;
-
     .line 21
-    .line 22
-    if-nez p1, :cond_1
+    invoke-virtual {v0}, Ljava/util/HashSet;->clear()V
 
+    .line 22
     .line 23
     .line 24
-    const-wide/16 v1, 0x12c
+    invoke-virtual {p0}, Lh1a;->dismiss()V
 
     .line 25
     .line 26
-    invoke-static {v0, v1, v2}, Lnl;->f3(Ljava/lang/Runnable;J)V
-
     .line 27
+    return-void
+
     .line 28
+    :pswitch_1
+    invoke-virtual {p0, v2, v1}, Lh1a;->e1(ZZ)V
+
     .line 29
-    goto :goto_0
-
     .line 30
-    :cond_1
-    invoke-virtual {v0}, Lrv9;->run()V
-
     .line 31
-    .line 32
-    .line 33
-    :goto_0
-    iget-object p1, p0, Lb1a;->f:Lrv9;
+    return-void
 
+    .line 32
+    :pswitch_2
+    invoke-virtual {p0, v2, v1}, Lh1a;->e1(ZZ)V
+
+    .line 33
     .line 34
     .line 35
-    if-eqz p1, :cond_2
+    return-void
 
     .line 36
-    .line 37
-    iget-object p0, p0, Lb1a;->h:Lo1a;
+    :pswitch_3
+    invoke-virtual {p0, v2, v1}, Lh1a;->e1(ZZ)V
 
+    .line 37
     .line 38
     .line 39
-    iget-boolean p1, p0, Lo1a;->R:Z
+    return-void
 
     .line 40
-    .line 41
-    if-nez p1, :cond_2
+    :pswitch_4
+    invoke-virtual {p0}, Lh1a;->U0()V
 
+    .line 41
     .line 42
     .line 43
-    const/4 p1, 0x1
+    return-void
 
     .line 44
-    iput-boolean p1, p0, Lo1a;->R:Z
+    :pswitch_5
+    invoke-virtual {p0, v2, v1}, Lh1a;->e1(ZZ)V
 
     .line 45
     .line 46
-    iget-object p1, p0, Lo1a;->x:Lk1a;
-
     .line 47
+    return-void
+
     .line 48
-    invoke-virtual {p1}, Lk1a;->E()V
+    :pswitch_6
+    invoke-virtual {p0, v2}, Lh1a;->Z0(Z)V
 
     .line 49
     .line 50
     .line 51
-    iget-object p1, p0, Lo1a;->y:Lu94;
+    return-void
 
     .line 52
+    nop
+
     .line 53
-    iget-object p0, p0, Lo1a;->r:Lx0a;
-
-    .line 54
-    .line 55
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
-
-    .line 56
-    .line 57
-    .line 58
-    move-result p0
-
-    .line 59
-    neg-int p0, p0
-
-    .line 60
-    const/4 v0, 0x0
-
-    .line 61
-    invoke-virtual {p1, v0, p0}, Lc16;->g1(II)V
-
-    .line 62
-    .line 63
-    .line 64
-    :cond_2
-    return-void
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

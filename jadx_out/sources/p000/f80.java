@@ -1,67 +1,63 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.app.Activity;
+import android.app.FragmentTransaction;
+import android.app.PendingIntent;
+import android.content.Intent;
+import android.os.Bundle;
+import android.os.SystemClock;
+import android.util.Log;
+import com.google.android.gms.tasks.Task;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class f80 {
+public abstract class f80 {
 
     /* renamed from: a */
-    public final String f17627a;
+    public static final long f17728a = SystemClock.elapsedRealtime();
 
     /* renamed from: b */
-    public final long f17628b;
+    public static final /* synthetic */ int f17729b = 0;
 
-    /* renamed from: c */
-    public final int f17629c;
-
-    public f80(String str, long j, int i) {
-        this.f17627a = str;
-        this.f17628b = j;
-        this.f17629c = i;
+    /* renamed from: a */
+    public static void m6813a(Task task, Activity activity) {
+        j7g j7gVar = new j7g();
+        int incrementAndGet = j7g.f33470f.incrementAndGet();
+        j7gVar.f33471a = incrementAndGet;
+        j7g.f33469e.put(incrementAndGet, j7gVar);
+        j7g.f33468d.postDelayed(j7gVar, 600000L);
+        task.addOnCompleteListener(j7gVar);
+        FragmentTransaction beginTransaction = activity.getFragmentManager().beginTransaction();
+        int i = j7gVar.f33471a;
+        Bundle bundle = new Bundle();
+        bundle.putInt("resolveCallId", i);
+        bundle.putInt("requestCode", 991);
+        bundle.putLong("initializationElapsedRealtime", f17728a);
+        fdg fdgVar = new fdg();
+        fdgVar.setArguments(bundle);
+        int i2 = j7gVar.f33471a;
+        StringBuilder sb = new StringBuilder(58);
+        sb.append("com.google.android.gms.wallet.AutoResolveHelper");
+        sb.append(i2);
+        beginTransaction.add(fdgVar, sb.toString()).commit();
     }
 
-    public final boolean equals(Object obj) {
-        if (obj == this) {
-            return true;
-        }
-        if (!(obj instanceof f80)) {
-            return false;
-        }
-        f80 f80Var = (f80) obj;
-        String str = f80Var.f17627a;
-        String str2 = this.f17627a;
-        if (str2 == null) {
-            if (str != null) {
-                return false;
+    /* renamed from: b */
+    public static void m6814b(Activity activity, int i, int i2, Intent intent) {
+        PendingIntent createPendingResult = activity.createPendingResult(i, intent, TLObject.FLAG_30);
+        if (createPendingResult == null) {
+            if (Log.isLoggable("AutoResolveHelper", 5)) {
+                Log.w("AutoResolveHelper", "Null pending result returned when trying to deliver task result!");
             }
-        } else if (!str2.equals(str)) {
-            return false;
+        } else {
+            try {
+                createPendingResult.send(i2);
+            } catch (PendingIntent.CanceledException e) {
+                if (Log.isLoggable("AutoResolveHelper", 6)) {
+                    Log.e("AutoResolveHelper", "Exception sending pending result", e);
+                }
+            }
         }
-        if (this.f17628b != f80Var.f17628b) {
-            return false;
-        }
-        int i = f80Var.f17629c;
-        int i2 = this.f17629c;
-        return i2 == 0 ? i == 0 : bi8.m2813b(i2, i);
-    }
-
-    public final int hashCode() {
-        String str = this.f17627a;
-        int hashCode = str == null ? 0 : str.hashCode();
-        long j = this.f17628b;
-        int i = (((hashCode ^ 1000003) * 1000003) ^ ((int) ((j >>> 32) ^ j))) * 1000003;
-        int i2 = this.f17629c;
-        return i ^ (i2 != 0 ? bi8.m2810F(i2) : 0);
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("TokenResult{token=");
-        sb.append(this.f17627a);
-        sb.append(", tokenExpirationTimestamp=");
-        sb.append(this.f17628b);
-        sb.append(", responseCode=");
-        int i = this.f17629c;
-        sb.append(i != 1 ? i != 2 ? i != 3 ? "null" : "AUTH_ERROR" : "BAD_CONFIG" : "OK");
-        sb.append("}");
-        return sb.toString();
     }
 }

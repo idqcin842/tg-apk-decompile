@@ -1,129 +1,48 @@
 package p000;
 
-import android.media.session.PlaybackState;
-import android.os.Bundle;
-import java.util.List;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class ld8 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class ld8 implements View.OnClickListener {
+
     /* renamed from: a */
-    public static void m14784a(PlaybackState.Builder builder, PlaybackState.CustomAction customAction) {
-        builder.addCustomAction(customAction);
-    }
+    public final /* synthetic */ byte f40344a;
 
     /* renamed from: b */
-    public static PlaybackState.CustomAction m14785b(PlaybackState.CustomAction.Builder builder) {
-        return builder.build();
-    }
+    public final /* synthetic */ md8 f40345b;
 
     /* renamed from: c */
-    public static PlaybackState m14786c(PlaybackState.Builder builder) {
-        return builder.build();
+    public final /* synthetic */ Runnable f40346c;
+
+    public /* synthetic */ ld8(md8 md8Var, Runnable runnable, byte b) {
+        this.f40344a = b;
+        this.f40345b = md8Var;
+        this.f40346c = runnable;
     }
 
-    /* renamed from: d */
-    public static PlaybackState.Builder m14787d() {
-        return new PlaybackState.Builder();
-    }
-
-    /* renamed from: e */
-    public static PlaybackState.CustomAction.Builder m14788e(String str, CharSequence charSequence, int i) {
-        return new PlaybackState.CustomAction.Builder(str, charSequence, i);
-    }
-
-    /* renamed from: f */
-    public static String m14789f(PlaybackState.CustomAction customAction) {
-        return customAction.getAction();
-    }
-
-    /* renamed from: g */
-    public static long m14790g(PlaybackState playbackState) {
-        return playbackState.getActions();
-    }
-
-    /* renamed from: h */
-    public static long m14791h(PlaybackState playbackState) {
-        return playbackState.getActiveQueueItemId();
-    }
-
-    /* renamed from: i */
-    public static long m14792i(PlaybackState playbackState) {
-        return playbackState.getBufferedPosition();
-    }
-
-    /* renamed from: j */
-    public static List<PlaybackState.CustomAction> m14793j(PlaybackState playbackState) {
-        return playbackState.getCustomActions();
-    }
-
-    /* renamed from: k */
-    public static CharSequence m14794k(PlaybackState playbackState) {
-        return playbackState.getErrorMessage();
-    }
-
-    /* renamed from: l */
-    public static Bundle m14795l(PlaybackState.CustomAction customAction) {
-        return customAction.getExtras();
-    }
-
-    /* renamed from: m */
-    public static int m14796m(PlaybackState.CustomAction customAction) {
-        return customAction.getIcon();
-    }
-
-    /* renamed from: n */
-    public static long m14797n(PlaybackState playbackState) {
-        return playbackState.getLastPositionUpdateTime();
-    }
-
-    /* renamed from: o */
-    public static CharSequence m14798o(PlaybackState.CustomAction customAction) {
-        return customAction.getName();
-    }
-
-    /* renamed from: p */
-    public static float m14799p(PlaybackState playbackState) {
-        return playbackState.getPlaybackSpeed();
-    }
-
-    /* renamed from: q */
-    public static long m14800q(PlaybackState playbackState) {
-        return playbackState.getPosition();
-    }
-
-    /* renamed from: r */
-    public static int m14801r(PlaybackState playbackState) {
-        return playbackState.getState();
-    }
-
-    /* renamed from: s */
-    public static void m14802s(PlaybackState.Builder builder, long j) {
-        builder.setActions(j);
-    }
-
-    /* renamed from: t */
-    public static void m14803t(PlaybackState.Builder builder, long j) {
-        builder.setActiveQueueItemId(j);
-    }
-
-    /* renamed from: u */
-    public static void m14804u(PlaybackState.Builder builder, long j) {
-        builder.setBufferedPosition(j);
-    }
-
-    /* renamed from: v */
-    public static void m14805v(PlaybackState.Builder builder, CharSequence charSequence) {
-        builder.setErrorMessage(charSequence);
-    }
-
-    /* renamed from: w */
-    public static void m14806w(PlaybackState.CustomAction.Builder builder, Bundle bundle) {
-        builder.setExtras(bundle);
-    }
-
-    /* renamed from: x */
-    public static void m14807x(PlaybackState.Builder builder, int i, long j, float f, long j2) {
-        builder.setState(i, j, f, j2);
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        byte b = this.f40344a;
+        Runnable runnable = this.f40346c;
+        md8 md8Var = this.f40345b;
+        switch (b) {
+            case 0:
+                pia piaVar = md8Var.f43619d;
+                if (piaVar.f59396L) {
+                    md8Var.f43613L = runnable;
+                    piaVar.m23017a(true);
+                    break;
+                }
+                break;
+            default:
+                pia piaVar2 = md8Var.f43619d;
+                if (piaVar2.f59396L) {
+                    md8Var.f43613L = runnable;
+                    piaVar2.m23017a(true);
+                    break;
+                }
+                break;
+        }
     }
 }

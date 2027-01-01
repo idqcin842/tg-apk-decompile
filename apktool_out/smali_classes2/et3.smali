@@ -1,25 +1,219 @@
 .class public final Let3;
-.super Lrt3;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ln36;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic h:Ltt3;
+.field public final synthetic q:B
+
+.field public final synthetic r:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Ltt3;ILjava/util/ArrayList;)V
+.method public synthetic constructor <init>(BLandroid/content/Context;Ljava/lang/Object;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Let3;->h:Ltt3;
+    iput-byte p1, p0, Let3;->q:B
 
     .line 2
     .line 3
-    invoke-direct {p0, p1, p2, p3}, Lrt3;-><init>(Ltt3;ILjava/util/ArrayList;)V
+    iput-object p3, p0, Let3;->r:Ljava/lang/Object;
 
     .line 4
     .line 5
+    const/4 p1, 0x2
+
     .line 6
+    invoke-direct {p0, p2, p1}, Ln36;-><init>(Landroid/content/Context;I)V
+
+    .line 7
+    .line 8
+    .line 9
     return-void
+.end method
+
+
+# virtual methods
+.method public final e()V
+    .locals 2
+
+    .line 1
+    iget-byte v0, p0, Let3;->q:B
+
+    .line 2
+    .line 3
+    const/4 v1, 0x1
+
+    .line 4
+    iget-object p0, p0, Let3;->r:Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    packed-switch v0, :pswitch_data_0
+
+    .line 7
+    .line 8
+    .line 9
+    :pswitch_0
+    return-void
+
+    .line 10
+    :pswitch_1
+    check-cast p0, Lf0a;
+
+    .line 11
+    .line 12
+    iput-boolean v1, p0, Lf0a;->B1:Z
+
+    .line 13
+    .line 14
+    return-void
+
+    .line 15
+    :pswitch_2
+    check-cast p0, Lbz3;
+
+    .line 16
+    .line 17
+    iput-boolean v1, p0, Lbz3;->j0:Z
+
+    .line 18
+    .line 19
+    return-void
+
+    .line 20
+    :pswitch_3
+    check-cast p0, Lgt3;
+
+    .line 21
+    .line 22
+    iput-boolean v1, p0, Lgt3;->m3:Z
+
+    .line 23
+    .line 24
+    return-void
+
+    .line 25
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_3
+        :pswitch_2
+        :pswitch_0
+        :pswitch_0
+        :pswitch_1
+    .end packed-switch
+.end method
+
+.method public final i()V
+    .locals 2
+
+    .line 1
+    iget-byte v0, p0, Let3;->q:B
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    iget-object p0, p0, Let3;->r:Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    packed-switch v0, :pswitch_data_0
+
+    .line 7
+    .line 8
+    .line 9
+    check-cast p0, Luy9;
+
+    .line 10
+    .line 11
+    iget-object p0, p0, Luy9;->R:Lf0a;
+
+    .line 12
+    .line 13
+    iput-boolean v1, p0, Lf0a;->B1:Z
+
+    .line 14
+    .line 15
+    return-void
+
+    .line 16
+    :pswitch_0
+    check-cast p0, Lf0a;
+
+    .line 17
+    .line 18
+    iput-boolean v1, p0, Lf0a;->B1:Z
+
+    .line 19
+    .line 20
+    return-void
+
+    .line 21
+    :pswitch_1
+    check-cast p0, Luy9;
+
+    .line 22
+    .line 23
+    iget-object p0, p0, Luy9;->R:Lf0a;
+
+    .line 24
+    .line 25
+    iput-boolean v1, p0, Lf0a;->B1:Z
+
+    .line 26
+    .line 27
+    return-void
+
+    .line 28
+    :pswitch_2
+    check-cast p0, Ltw3;
+
+    .line 29
+    .line 30
+    iget-object p0, p0, Ltw3;->R:Lbz3;
+
+    .line 31
+    .line 32
+    iput-boolean v1, p0, Lbz3;->j0:Z
+
+    .line 33
+    .line 34
+    return-void
+
+    .line 35
+    :pswitch_3
+    check-cast p0, Lbz3;
+
+    .line 36
+    .line 37
+    iput-boolean v1, p0, Lbz3;->j0:Z
+
+    .line 38
+    .line 39
+    return-void
+
+    .line 40
+    :pswitch_4
+    check-cast p0, Lgt3;
+
+    .line 41
+    .line 42
+    iput-boolean v1, p0, Lgt3;->m3:Z
+
+    .line 43
+    .line 44
+    return-void
+
+    .line 45
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

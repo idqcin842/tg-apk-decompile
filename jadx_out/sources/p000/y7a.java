@@ -1,23 +1,32 @@
 package p000;
 
-import android.content.Context;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public interface y7a {
+    /* renamed from: c */
+    void mo1596c(n7a n7aVar, int i);
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class y7a extends sp8 {
+    /* renamed from: e */
+    void mo1598e(n7a n7aVar);
 
-    /* renamed from: H */
-    public final /* synthetic */ g8a f86241H;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public y7a(g8a g8aVar, g8a g8aVar2, Context context) {
-        super(g8aVar2, context);
-        this.f86241H = g8aVar;
-    }
-
-    @Override // p000.m49
     /* renamed from: f */
-    public final void mo2207f() {
-        this.f86241H.f20816c.f72326h3.mo21494O(true);
-    }
+    void mo1599f(n7a n7aVar, int i);
+
+    /* renamed from: i */
+    void mo1603i(n7a n7aVar);
+
+    /* renamed from: j */
+    void mo1604j(n7a n7aVar, boolean z);
+
+    /* renamed from: m */
+    void mo1607m(n7a n7aVar, int i);
+
+    /* renamed from: r */
+    void mo1610r(n7a n7aVar, int i);
+
+    /* renamed from: x */
+    void mo1614x(n7a n7aVar, String str);
+
+    /* renamed from: y */
+    void mo1615y(n7a n7aVar, String str);
 }

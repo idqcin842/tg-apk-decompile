@@ -1,18 +1,28 @@
 .class public final Ls41;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Ljava/lang/String;
+.field public final a:Ljava/io/File;
 
-.field public final b:B
+.field public b:J
 
-.field public final c:Lg41;
+.field public c:J
+
+.field public d:B
+
+.field public e:Lgo5;
+
+.field public f:Lh27;
+
+.field public g:I
+
+.field public h:I
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;ILg41;)V
+.method public constructor <init>(Ljava/io/File;)V
     .locals 0
 
     .line 1
@@ -21,17 +31,9 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Ls41;->a:Ljava/lang/String;
+    iput-object p1, p0, Ls41;->a:Ljava/io/File;
 
     .line 5
     .line 6
-    iput-byte p2, p0, Ls41;->b:B
-
-    .line 7
-    .line 8
-    iput-object p3, p0, Ls41;->c:Lg41;
-
-    .line 9
-    .line 10
     return-void
 .end method

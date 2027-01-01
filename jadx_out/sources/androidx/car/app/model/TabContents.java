@@ -1,14 +1,14 @@
 package androidx.car.app.model;
 
-import p000.eeb;
-import p000.sgb;
+import p000.b2e;
+import p000.f4e;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class TabContents {
     public static final String CONTENT_ID = "TAB_CONTENTS_CONTENT_ID";
-    private final sgb mTemplate;
+    private final f4e mTemplate;
 
     private TabContents() {
         this.mTemplate = null;
@@ -28,10 +28,10 @@ public class TabContents {
         return CONTENT_ID;
     }
 
-    public sgb getTemplate() {
-        sgb sgbVar = this.mTemplate;
-        Objects.requireNonNull(sgbVar);
-        return sgbVar;
+    public f4e getTemplate() {
+        f4e f4eVar = this.mTemplate;
+        Objects.requireNonNull(f4eVar);
+        return f4eVar;
     }
 
     public int hashCode() {
@@ -42,7 +42,7 @@ public class TabContents {
         return "[template: " + this.mTemplate + "]";
     }
 
-    public TabContents(eeb eebVar) {
+    public TabContents(b2e b2eVar) {
         throw null;
     }
 }

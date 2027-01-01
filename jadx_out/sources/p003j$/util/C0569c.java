@@ -7,26 +7,26 @@ import java.util.function.ToDoubleFunction;
 import java.util.function.ToIntFunction;
 import java.util.function.ToLongFunction;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.c */
 /* loaded from: classes4.dex */
 public final /* synthetic */ class C0569c implements Comparator, Serializable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f32078a;
+    public final /* synthetic */ byte f32100a;
 
     /* renamed from: b */
-    public final /* synthetic */ Object f32079b;
+    public final /* synthetic */ Object f32101b;
 
     public /* synthetic */ C0569c(byte b, Object obj) {
-        this.f32078a = b;
-        this.f32079b = obj;
+        this.f32100a = b;
+        this.f32101b = obj;
     }
 
     @Override // java.util.Comparator
     public final int compare(Object obj, Object obj2) {
-        byte b = this.f32078a;
-        Object obj3 = this.f32079b;
+        byte b = this.f32100a;
+        Object obj3 = this.f32101b;
         switch (b) {
             case 0:
                 ToIntFunction toIntFunction = (ToIntFunction) obj3;

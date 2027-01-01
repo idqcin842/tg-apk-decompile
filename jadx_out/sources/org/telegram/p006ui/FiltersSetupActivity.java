@@ -9,423 +9,419 @@ import android.widget.FrameLayout;
 import java.util.ArrayList;
 import java.util.HashSet;
 import org.telegram.messenger.web.R;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
 import org.telegram.p006ui.ActionBar.ActionBarLayout;
 import org.telegram.p006ui.Components.UndoView;
-import org.telegram.tgnet.TLRPC;
-import p000.AbstractC1097nl;
-import p000.C1553su;
-import p000.ame;
-import p000.c16;
-import p000.d03;
-import p000.d97;
-import p000.dd4;
-import p000.dxc;
-import p000.ehb;
-import p000.fd4;
-import p000.flb;
-import p000.gc4;
-import p000.gkb;
-import p000.glb;
-import p000.h49;
-import p000.hd4;
-import p000.j87;
-import p000.jd4;
-import p000.jh5;
-import p000.kd4;
-import p000.ld4;
-import p000.ob4;
-import p000.p73;
-import p000.q06;
-import p000.qi8;
-import p000.s76;
-import p000.ur3;
-import p000.vk7;
-import p000.wk2;
-import p000.xf4;
-import p000.xq5;
-import p000.y54;
-import p000.yb5;
-import p000.zk7;
+import p000.AbstractC0361gm;
+import p000.C0093bg;
+import p000.C0959jv;
+import p000.a9e;
+import p000.b03;
+import p000.b9e;
+import p000.bf4;
+import p000.btd;
+import p000.df4;
+import p000.ef4;
+import p000.ff4;
+import p000.fk6;
+import p000.g83;
+import p000.gd4;
+import p000.ie5;
+import p000.jk8;
+import p000.l36;
+import p000.nsd;
+import p000.nt3;
+import p000.nt5;
+import p000.o59;
+import p000.ra7;
+import p000.rj5;
+import p000.rmb;
+import p000.t4e;
+import p000.tm7;
+import p000.vu3;
+import p000.w7e;
+import p000.x96;
+import p000.xe4;
+import p000.xm7;
+import p000.y97;
+import p000.yd2;
+import p000.yd4;
+import p000.z26;
+import p000.zch;
+import p000.ze4;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public class FiltersSetupActivity extends AbstractC1227e implements vk7 {
+public class FiltersSetupActivity extends AbstractC1224e implements tm7 {
 
     /* renamed from: a */
-    public C1553su f52584a;
+    public C0959jv f54461a;
 
     /* renamed from: b */
-    public jd4 f52585b;
+    public df4 f54462b;
 
     /* renamed from: c */
-    public xq5 f52586c;
+    public nt5 f54463c;
 
     /* renamed from: d */
-    public UndoView f52587d;
+    public UndoView f54464d;
 
     /* renamed from: e */
-    public boolean f52588e;
+    public boolean f54465e;
 
     /* renamed from: f */
-    public boolean f52589f;
+    public boolean f54466f;
 
     /* renamed from: h */
-    public final ArrayList f52590h;
+    public final ArrayList f54467h;
 
     /* renamed from: n */
-    public final ArrayList f52591n;
+    public final ArrayList f54468n;
 
     /* renamed from: r */
-    public int f52592r;
+    public int f54469r;
 
     /* renamed from: s */
-    public int f52593s;
+    public int f54470s;
     private int showTagsRow;
 
     /* renamed from: w */
-    public int f52594w;
+    public int f54471w;
 
     /* renamed from: x */
-    public int f52595x;
+    public int f54472x;
 
     /* renamed from: y */
-    public boolean f52596y;
+    public boolean f54473y;
 
     public FiltersSetupActivity() {
         super(null);
-        this.f52590h = new ArrayList();
-        this.f52591n = new ArrayList();
-        this.f52593s = -1;
-        this.f52594w = -1;
+        this.f54467h = new ArrayList();
+        this.f54468n = new ArrayList();
+        this.f54470s = -1;
+        this.f54471w = -1;
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
     public final void addThemeColorKeys(HashSet hashSet) {
         super.addThemeColorKeys(hashSet);
-        hashSet.add(Integer.valueOf(gkb.f23909k7));
-        hashSet.add(Integer.valueOf(gkb.f23370N6));
-        hashSet.add(Integer.valueOf(gkb.f24004o6));
-        hashSet.add(Integer.valueOf(gkb.f23290Ji));
-        hashSet.add(Integer.valueOf(gkb.f24268z6));
-        hashSet.add(Integer.valueOf(gkb.f23207G6));
-        hashSet.add(Integer.valueOf(gkb.f23324L6));
-        hashSet.add(Integer.valueOf(gkb.f23742d7));
-        hashSet.add(Integer.valueOf(gkb.f23861i6));
-        hashSet.add(Integer.valueOf(gkb.f24126t8));
-        hashSet.add(Integer.valueOf(gkb.f23065A8));
-        hashSet.add(Integer.valueOf(gkb.f24174v8));
-        hashSet.add(Integer.valueOf(gkb.f24102s8));
+        hashSet.add(Integer.valueOf(w7e.f81634e7));
+        hashSet.add(Integer.valueOf(w7e.f81100H6));
+        hashSet.add(Integer.valueOf(w7e.f81729i6));
+        hashSet.add(Integer.valueOf(w7e.f81020Di));
+        hashSet.add(Integer.valueOf(w7e.f81992t6));
+        hashSet.add(Integer.valueOf(w7e.f80937A6));
+        hashSet.add(Integer.valueOf(w7e.f81054F6));
+        hashSet.add(Integer.valueOf(w7e.f81468X6));
+        hashSet.add(Integer.valueOf(w7e.f81585c6));
+        hashSet.add(Integer.valueOf(w7e.f81850n8));
+        hashSet.add(Integer.valueOf(w7e.f82018u8));
+        hashSet.add(Integer.valueOf(w7e.f81898p8));
+        hashSet.add(Integer.valueOf(w7e.f81826m8));
     }
 
-    /* renamed from: c0 */
-    public final void m19459c0(jh5 jh5Var) {
-        int size = getMessagesController().m5251T0().size();
-        if ((size - 1 >= getMessagesController().f11979n4.f60676k1.m16924f() && !getUserConfig().m6227p()) || size >= getMessagesController().f11979n4.f60681l1.m16924f()) {
-            showDialog(new q06(3, this.currentAccount, null, getParentActivity(), this));
-        } else if (jh5Var != null) {
-            ((ActionBarLayout) jh5Var).m18745R(new ob4(null, null));
-        }
-    }
-
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
     public final View createView(Context context) {
         byte b = 1;
         setHasOwnBackground(true);
         this.simpleActionBar.setBackButtonImage(R.drawable.ic_ab_back);
-        this.simpleActionBar.setTitle(s76.m24195M0(2131750649, null));
-        this.simpleActionBar.setActionBarMenuOnItemClick(new wk2(this, (byte) 17));
-        jh5 jh5Var = this.parentLayout;
-        if (jh5Var != null && ((ActionBarLayout) jh5Var).f50552U0) {
+        this.simpleActionBar.setTitle(x96.m31732M0(2131750614, null));
+        this.simpleActionBar.setActionBarMenuOnItemClick(new yd2(this, (byte) 18));
+        rj5 rj5Var = this.parentLayout;
+        if (rj5Var != null && ((ActionBarLayout) rj5Var).f52207X0) {
             this.simpleActionBar.setBackButtonImage(R.drawable.ic_ab_close);
         }
         FrameLayout frameLayout = new FrameLayout(context);
         this.fragmentView = frameLayout;
-        C1553su c1553su = new C1553su((byte) 21, context, (Object) this);
-        this.f52584a = c1553su;
-        c1553su.m10133y1();
-        this.f52584a.setClipChildren(false);
-        p73 p73Var = new p73();
-        p73Var.m23308n(350L);
-        p73Var.m23309o(d03.f10810h);
-        p73Var.f56389C = false;
-        p73Var.f42473m = false;
-        this.f52584a.setItemAnimator(p73Var);
-        this.f52584a.setSectionsDrawBackground(true);
-        ((p73) this.f52584a.getItemAnimator()).f56389C = false;
-        this.f52584a.setLayoutManager(new c16(1, false));
-        this.f52584a.setVerticalScrollBarEnabled(false);
-        xq5 xq5Var = new xq5(new gc4(this));
-        this.f52586c = xq5Var;
-        xq5Var.m30938h(this.f52584a);
-        frameLayout.addView(this.f52584a, ame.m1236c(-1.0f, -1));
-        C1553su c1553su2 = this.f52584a;
-        jd4 jd4Var = new jd4(this, context);
-        this.f52585b = jd4Var;
-        c1553su2.setAdapter(jd4Var);
-        this.f52584a.setOnItemClickListener(new y54(this, context, b));
-        if (this.f52589f) {
-            m19463g0(false);
-            this.f52589f = false;
-            this.f52584a.m1610z0(this.f52585b.mo408b() - 1);
-            AbstractC1097nl.m16744f3(new dd4(this, b), 200L);
+        C0959jv c0959jv = new C0959jv((byte) 21, context, (Object) this);
+        this.f54461a = c0959jv;
+        c0959jv.m18302z1();
+        this.f54461a.setClipChildren(false);
+        g83 g83Var = new g83();
+        g83Var.m31606n(350L);
+        g83Var.m31607o(b03.f3708h);
+        g83Var.f20609C = false;
+        g83Var.f5481m = false;
+        this.f54461a.setItemAnimator(g83Var);
+        this.f54461a.setSectionsDrawBackground(true);
+        ((g83) this.f54461a.getItemAnimator()).f20609C = false;
+        this.f54461a.setLayoutManager(new l36(1, false));
+        this.f54461a.setVerticalScrollBarEnabled(false);
+        nt5 nt5Var = new nt5(new yd4(this));
+        this.f54463c = nt5Var;
+        nt5Var.m17942h(this.f54461a);
+        frameLayout.addView(this.f54461a, zch.m33987c(-1.0f, -1));
+        C0959jv c0959jv2 = this.f54461a;
+        df4 df4Var = new df4(this, context);
+        this.f54462b = df4Var;
+        c0959jv2.setAdapter(df4Var);
+        this.f54461a.setOnItemClickListener(new vu3(this, context, (byte) 3));
+        if (this.f54466f) {
+            m20483o0(false);
+            this.f54466f = false;
+            this.f54461a.m1279B0(this.f54462b.mo91b() - 1);
+            AbstractC0361gm.m8914i3(new xe4(this, b), 200L);
         }
         return this.fragmentView;
     }
 
-    /* renamed from: d0 */
-    public final UndoView m19460d0() {
+    @Override // p000.tm7
+    public final void didReceivedNotification(int i, int i2, Object... objArr) {
+        if (i == xm7.f86578O2) {
+            m20483o0(true);
+        } else if (i == xm7.f86606S2) {
+            m20483o0(true);
+        }
+    }
+
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final o59 getListViewForSimpleGlass() {
+        return this.f54461a;
+    }
+
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final ArrayList getThemeDescriptions() {
+        ArrayList arrayList = new ArrayList();
+        arrayList.add(new b9e(this.f54461a, 16, new Class[]{ie5.class, ff4.class, ef4.class}, (Paint) null, (Drawable[]) null, (a9e) null, w7e.f81467X5));
+        arrayList.add(new b9e(this.f54461a, 196608, new Class[]{ze4.class}, new String[]{"optionsImageView"}, (Drawable[]) null, (a9e) null, w7e.f81043Ei));
+        return arrayList;
+    }
+
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final boolean isSupportEdgeToEdge() {
+        return true;
+    }
+
+    /* renamed from: j0 */
+    public final void m20479j0(rj5 rj5Var) {
+        int size = getMessagesController().m25679V0().size();
+        if ((size - 1 >= getMessagesController().f65581r4.f38713q1.m28055f() && !getUserConfig().m27352p()) || size >= getMessagesController().f65581r4.f38718r1.m28055f()) {
+            showDialog(new z26(3, this.currentAccount, null, getParentActivity(), this));
+        } else if (rj5Var != null) {
+            ((ActionBarLayout) rj5Var).m19675R(new gd4(null, null));
+        }
+    }
+
+    /* renamed from: k0 */
+    public final UndoView m20480k0() {
         if (getParentActivity() == null) {
             return null;
         }
-        if (this.f52587d == null) {
+        if (this.f54464d == null) {
             FrameLayout frameLayout = (FrameLayout) this.fragmentView;
             UndoView undoView = new UndoView(getParentActivity());
-            this.f52587d = undoView;
-            frameLayout.addView(undoView, ame.m1237d(-1, -2.0f, 83, 8.0f, 0.0f, 8.0f, 8.0f));
-            this.f52587d.setTranslationY(-getBottomInset());
+            this.f54464d = undoView;
+            frameLayout.addView(undoView, zch.m33988d(-1, -2.0f, 83, 8.0f, 0.0f, 8.0f, 8.0f));
+            this.f54464d.setTranslationY(-getBottomInset());
         }
-        return this.f52587d;
+        return this.f54464d;
     }
 
-    @Override // p000.vk7
-    public final void didReceivedNotification(int i, int i2, Object... objArr) {
-        if (i == zk7.f90598O2) {
-            m19463g0(true);
-        } else if (i == zk7.f90626S2) {
-            m19463g0(true);
-        }
-    }
-
-    /* renamed from: e0 */
-    public final void m19461e0(Context context, View view, int i) {
-        hd4 hd4Var;
+    /* renamed from: m0 */
+    public final void m20481m0(Context context, View view, int i) {
+        bf4 bf4Var;
         if (i >= 0) {
-            ArrayList arrayList = this.f52591n;
-            if (i >= arrayList.size() || (hd4Var = (hd4) arrayList.get(i)) == null) {
+            ArrayList arrayList = this.f54468n;
+            if (i >= arrayList.size() || (bf4Var = (bf4) arrayList.get(i)) == null) {
                 return;
             }
-            int i2 = hd4Var.f29495a;
-            byte b = 4;
+            int i2 = bf4Var.f26322a;
             if (i2 != 6) {
                 if (i2 != 2) {
                     if (i2 == 4) {
-                        m19459c0(getParentLayout());
+                        m20479j0(getParentLayout());
                         return;
                     }
                     return;
                 }
-                j87 j87Var = hd4Var.f26702d;
-                if (j87Var == null || j87Var.m13076d()) {
+                y97 y97Var = bf4Var.f5145d;
+                if (y97Var == null || y97Var.m32773d()) {
                     return;
                 }
-                if (j87Var.f33489p) {
-                    showDialog(new q06(3, this.currentAccount, null, context, this));
+                if (y97Var.f89071p) {
+                    showDialog(new z26(3, this.currentAccount, null, context, this));
                     return;
                 } else {
-                    presentFragment(new ob4(j87Var, null));
+                    presentFragment(new gd4(y97Var, null));
                     return;
                 }
             }
-            if (!getUserConfig().m6227p()) {
-                showDialog(new qi8((AbstractC1227e) this, 35, true));
+            if (!getUserConfig().m27352p()) {
+                showDialog(new jk8((AbstractC1224e) this, 35, true));
                 return;
             }
-            TLRPC.TL_messages_toggleDialogFilterTags tL_messages_toggleDialogFilterTags = new TLRPC.TL_messages_toggleDialogFilterTags();
-            tL_messages_toggleDialogFilterTags.enabled = !getMessagesController().f11985o4;
-            d97 messagesController = getMessagesController();
-            boolean z = tL_messages_toggleDialogFilterTags.enabled;
-            SharedPreferences.Editor edit = messagesController.f11894a4.edit();
-            messagesController.f11985o4 = z;
+            nsd nsdVar = new nsd();
+            nsdVar.enabled = !getMessagesController().f65588s4;
+            ra7 messagesController = getMessagesController();
+            boolean z = nsdVar.enabled;
+            SharedPreferences.Editor edit = messagesController.f65492d4.edit();
+            messagesController.f65588s4 = z;
             edit.putBoolean("folderTags", z).apply();
-            getConnectionsManager().sendRequest(tL_messages_toggleDialogFilterTags, new ur3(this, tL_messages_toggleDialogFilterTags, b));
-            ((ehb) view).setChecked(getMessagesController().f11985o4);
-            jd4 jd4Var = this.f52585b;
-            int i3 = this.f52593s;
-            jd4Var.mo6831m(i3, this.f52594w - i3);
+            getConnectionsManager().sendRequest(nsdVar, new nt3(this, nsdVar, (byte) 5));
+            ((t4e) view).setChecked(getMessagesController().f65588s4);
+            df4 df4Var = this.f54462b;
+            int i3 = this.f54470s;
+            df4Var.mo4056m(i3, this.f54471w - i3);
         }
     }
 
-    /* renamed from: f0 */
-    public final void m19462f0(dd4 dd4Var) {
-        if (!this.f52588e) {
-            if (dd4Var != null) {
-                dd4Var.run();
+    /* renamed from: n0 */
+    public final void m20482n0(xe4 xe4Var) {
+        if (!this.f54465e) {
+            if (xe4Var != null) {
+                xe4Var.run();
                 return;
             }
             return;
         }
         int i = 0;
-        this.f52588e = false;
-        getNotificationCenter().m32473k(zk7.f90598O2, new Object[0]);
-        getMessagesStorage().m24364A1();
-        TLRPC.TL_messages_updateDialogFiltersOrder tL_messages_updateDialogFiltersOrder = new TLRPC.TL_messages_updateDialogFiltersOrder();
-        ArrayList m5251T0 = getMessagesController().m5251T0();
-        int size = m5251T0.size();
-        while (true) {
-            byte b = 1;
-            if (i >= size) {
-                getConnectionsManager().sendRequest(tL_messages_updateDialogFiltersOrder, new dxc(dd4Var, b));
-                return;
-            } else {
-                j87 j87Var = (j87) m5251T0.get(i);
-                i = xf4.m30576g(j87Var.f33474a, i, 1, tL_messages_updateDialogFiltersOrder.order);
-            }
+        this.f54465e = false;
+        getNotificationCenter().m32101k(xm7.f86578O2, new Object[0]);
+        getMessagesStorage().m10401D1();
+        btd btdVar = new btd();
+        ArrayList m25679V0 = getMessagesController().m25679V0();
+        int size = m25679V0.size();
+        while (i < size) {
+            y97 y97Var = (y97) m25679V0.get(i);
+            i = fk6.m7167g(y97Var.f89056a, i, 1, btdVar.order);
         }
+        getConnectionsManager().sendRequest(btdVar, new C0093bg(xe4Var, (byte) 27));
     }
 
-    /* renamed from: g0 */
-    public final void m19463g0(boolean z) {
+    /* renamed from: o0 */
+    public final void m20483o0(boolean z) {
         this.showTagsRow = -1;
-        C1553su c1553su = this.f52584a;
-        if (c1553su != null) {
-            ArrayList arrayList = c1553su.f25879L2;
+        C0959jv c0959jv = this.f54461a;
+        if (c0959jv != null) {
+            ArrayList arrayList = c0959jv.f49419O2;
             if (arrayList == null) {
-                c1553su.f25879L2 = new ArrayList();
+                c0959jv.f49419O2 = new ArrayList();
             } else {
                 arrayList.clear();
             }
         }
-        ArrayList arrayList2 = this.f52590h;
+        ArrayList arrayList2 = this.f54467h;
         arrayList2.clear();
-        ArrayList arrayList3 = this.f52591n;
+        ArrayList arrayList3 = this.f54468n;
         arrayList2.addAll(arrayList3);
         arrayList3.clear();
-        ArrayList arrayList4 = getMessagesController().f11818O0;
-        ArrayList m5251T0 = getMessagesController().m5251T0();
+        ArrayList arrayList4 = getMessagesController().f65413R0;
+        ArrayList m25679V0 = getMessagesController().m25679V0();
         byte b = 0;
-        arrayList3.add(new hd4(1, false));
-        if (!arrayList4.isEmpty() && m5251T0.size() < 10) {
+        arrayList3.add(new bf4(1, false));
+        if (!arrayList4.isEmpty() && m25679V0.size() < 10) {
             int size = arrayList3.size();
-            String m24195M0 = s76.m24195M0(2131750674, null);
-            hd4 hd4Var = new hd4(0, false);
-            hd4Var.f26701c = m24195M0;
-            arrayList3.add(hd4Var);
+            String m31732M0 = x96.m31732M0(2131750639, null);
+            bf4 bf4Var = new bf4(0, false);
+            bf4Var.f5144c = m31732M0;
+            arrayList3.add(bf4Var);
             for (int i = 0; i < arrayList4.size(); i++) {
-                TLRPC.TL_dialogFilterSuggested tL_dialogFilterSuggested = (TLRPC.TL_dialogFilterSuggested) arrayList4.get(i);
-                hd4 hd4Var2 = new hd4(5, false);
-                hd4Var2.f26703e = tL_dialogFilterSuggested;
-                arrayList3.add(hd4Var2);
+                rmb rmbVar = (rmb) arrayList4.get(i);
+                bf4 bf4Var2 = new bf4(5, false);
+                bf4Var2.f5146e = rmbVar;
+                arrayList3.add(bf4Var2);
             }
-            C1553su c1553su2 = this.f52584a;
-            if (c1553su2 != null) {
-                c1553su2.f25879L2.add(Long.valueOf(AbstractC1097nl.m16828w2(size, arrayList3.size() - 1)));
+            C0959jv c0959jv2 = this.f54461a;
+            if (c0959jv2 != null) {
+                c0959jv2.f49419O2.add(Long.valueOf(AbstractC0361gm.m8993y2(size, arrayList3.size() - 1)));
             }
-            hd4 hd4Var3 = new hd4(3, false);
-            hd4Var3.f26701c = null;
-            arrayList3.add(hd4Var3);
+            bf4 bf4Var3 = new bf4(3, false);
+            bf4Var3.f5144c = null;
+            arrayList3.add(bf4Var3);
         }
-        if (m5251T0.isEmpty()) {
-            this.f52594w = -1;
-            this.f52593s = -1;
+        if (m25679V0.isEmpty()) {
+            this.f54471w = -1;
+            this.f54470s = -1;
         } else {
-            this.f52593s = arrayList3.size();
-            String m24195M02 = s76.m24195M0(2131750649, null);
-            hd4 hd4Var4 = new hd4(0, false);
-            hd4Var4.f26701c = m24195M02;
-            arrayList3.add(hd4Var4);
-            this.f52592r = arrayList3.size();
-            for (int i2 = 0; i2 < m5251T0.size(); i2++) {
-                j87 j87Var = (j87) m5251T0.get(i2);
-                hd4 hd4Var5 = new hd4(2, false);
-                hd4Var5.f26702d = j87Var;
-                arrayList3.add(hd4Var5);
-                if (d97.m5125s1(this.currentAccount).f11985o4 && ((j87) m5251T0.get(i2)).f33486m >= 0) {
-                    this.f52596y = true;
+            this.f54470s = arrayList3.size();
+            String m31732M02 = x96.m31732M0(2131750614, null);
+            bf4 bf4Var4 = new bf4(0, false);
+            bf4Var4.f5144c = m31732M02;
+            arrayList3.add(bf4Var4);
+            this.f54469r = arrayList3.size();
+            for (int i2 = 0; i2 < m25679V0.size(); i2++) {
+                y97 y97Var = (y97) m25679V0.get(i2);
+                bf4 bf4Var5 = new bf4(2, false);
+                bf4Var5.f5145d = y97Var;
+                arrayList3.add(bf4Var5);
+                if (ra7.m25539w1(this.currentAccount).f65588s4 && ((y97) m25679V0.get(i2)).f89068m >= 0) {
+                    this.f54473y = true;
                 }
             }
             int size2 = arrayList3.size();
-            this.f52594w = size2;
-            C1553su c1553su3 = this.f52584a;
-            if (c1553su3 != null) {
-                c1553su3.f25879L2.add(Long.valueOf(AbstractC1097nl.m16828w2(this.f52593s, (size2 - 1) + (m5251T0.size() >= getMessagesController().f11979n4.f60681l1.m16924f() ? 0 : 1))));
+            this.f54471w = size2;
+            C0959jv c0959jv3 = this.f54461a;
+            if (c0959jv3 != null) {
+                c0959jv3.f49419O2.add(Long.valueOf(AbstractC0361gm.m8993y2(this.f54470s, (size2 - 1) + (m25679V0.size() >= getMessagesController().f65581r4.f38718r1.m28055f() ? 0 : 1))));
             }
         }
-        if (m5251T0.size() < getMessagesController().f11979n4.f60681l1.m16924f()) {
-            String m24195M03 = s76.m24195M0(2131751674, null);
-            hd4 hd4Var6 = new hd4(4, false);
-            hd4Var6.f26701c = m24195M03;
-            arrayList3.add(hd4Var6);
+        if (m25679V0.size() < getMessagesController().f65581r4.f38718r1.m28055f()) {
+            String m31732M03 = x96.m31732M0(2131751639, null);
+            bf4 bf4Var6 = new bf4(4, false);
+            bf4Var6.f5144c = m31732M03;
+            arrayList3.add(bf4Var6);
         }
-        hd4 hd4Var7 = new hd4(3, false);
-        hd4Var7.f26701c = null;
-        arrayList3.add(hd4Var7);
-        this.f52595x = arrayList3.size();
+        bf4 bf4Var7 = new bf4(3, false);
+        bf4Var7.f5144c = null;
+        arrayList3.add(bf4Var7);
+        this.f54472x = arrayList3.size();
         this.showTagsRow = arrayList3.size();
-        String m24195M04 = s76.m24195M0(2131750578, null);
-        hd4 hd4Var8 = new hd4(6, false);
-        hd4Var8.f26701c = m24195M04;
-        arrayList3.add(hd4Var8);
-        CharSequence m16663P2 = !getUserConfig().m6227p() ? AbstractC1097nl.m16663P2(s76.m24195M0(2131750576, null), gkb.f23324L6, 2, new dd4(this, b), null) : s76.m24195M0(2131750577, null);
-        hd4 hd4Var9 = new hd4(3, false);
-        hd4Var9.f26701c = m16663P2;
-        arrayList3.add(hd4Var9);
-        jd4 jd4Var = this.f52585b;
-        if (jd4Var != null) {
+        String m31732M04 = x96.m31732M0(2131750543, null);
+        bf4 bf4Var8 = new bf4(6, false);
+        bf4Var8.f5144c = m31732M04;
+        arrayList3.add(bf4Var8);
+        CharSequence m8829S2 = !getUserConfig().m27352p() ? AbstractC0361gm.m8829S2(x96.m31732M0(2131750541, null), w7e.f81054F6, 2, new xe4(this, b), null) : x96.m31732M0(2131750542, null);
+        bf4 bf4Var9 = new bf4(3, false);
+        bf4Var9.f5144c = m8829S2;
+        arrayList3.add(bf4Var9);
+        df4 df4Var = this.f54462b;
+        if (df4Var != null) {
             if (z) {
-                jd4Var.m13097E(arrayList2, arrayList3);
+                df4Var.m11599E(arrayList2, arrayList3);
             } else {
-                jd4Var.mo2207f();
+                df4Var.mo801f();
             }
         }
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final h49 getListViewForSimpleGlass() {
-        return this.f52584a;
-    }
-
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final ArrayList getThemeDescriptions() {
-        ArrayList arrayList = new ArrayList();
-        arrayList.add(new glb(this.f52584a, 16, new Class[]{yb5.class, ld4.class, kd4.class}, (Paint) null, (Drawable[]) null, (flb) null, gkb.f23741d6));
-        arrayList.add(new glb(this.f52584a, 196608, new Class[]{fd4.class}, new String[]{"optionsImageView"}, (Drawable[]) null, (flb) null, gkb.f23313Ki));
-        return arrayList;
-    }
-
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final boolean isSupportEdgeToEdge() {
-        return true;
-    }
-
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
     public final boolean onFragmentCreate() {
-        m19463g0(false);
-        getMessagesController().m5351k3(true, null);
-        getNotificationCenter().m32467b(this, zk7.f90598O2);
-        getNotificationCenter().m32467b(this, zk7.f90626S2);
-        if (getMessagesController().f11818O0.isEmpty()) {
-            getMessagesController().m5357l3();
+        m20483o0(false);
+        getMessagesController().m25799p3(true, null);
+        getNotificationCenter().m32095b(this, xm7.f86578O2);
+        getNotificationCenter().m32095b(this, xm7.f86606S2);
+        if (getMessagesController().f65413R0.isEmpty()) {
+            getMessagesController().m25804q3();
         }
         return super.onFragmentCreate();
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
     public final void onFragmentDestroy() {
-        getNotificationCenter().m32476n(this, zk7.f90598O2);
-        getNotificationCenter().m32476n(this, zk7.f90626S2);
-        m19462f0(null);
+        getNotificationCenter().m32104n(this, xm7.f86578O2);
+        getNotificationCenter().m32104n(this, xm7.f86606S2);
+        m20482n0(null);
         super.onFragmentDestroy();
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
     public final void onInsets(int i, int i2, int i3, int i4) {
-        UndoView undoView = this.f52587d;
+        UndoView undoView = this.f54464d;
         if (undoView != null) {
             undoView.setTranslationY(-i4);
         }
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
     public final void onResume() {
         super.onResume();
-        jd4 jd4Var = this.f52585b;
-        if (jd4Var != null) {
-            jd4Var.mo2207f();
+        df4 df4Var = this.f54462b;
+        if (df4Var != null) {
+            df4Var.mo801f();
         }
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
     public final boolean useSimpleActionBar() {
         return true;
     }

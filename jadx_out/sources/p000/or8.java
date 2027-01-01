@@ -1,31 +1,62 @@
 package p000;
 
-import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.RectF;
+import android.os.Build;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class or8 extends fra {
+public final class or8 implements cz4, ly4 {
 
-    /* renamed from: u3 */
-    public final /* synthetic */ byte f49748u3;
+    /* renamed from: a */
+    public final pj0 f51609a;
 
-    /* renamed from: v3 */
-    public final /* synthetic */ pr8 f49749v3;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ or8(pr8 pr8Var, Context context, int i, long j, ckb ckbVar, byte b) {
-        super(context, i, j, ckbVar, null);
-        this.f49748u3 = b;
-        this.f49749v3 = pr8Var;
+    public or8(pj0 pj0Var) {
+        this.f51609a = pj0Var;
     }
 
-    @Override // p000.fra, p000.lu0, p000.md0
-    /* renamed from: j */
-    public final a01 mo7852j() {
-        byte b = this.f49748u3;
-        pr8 pr8Var = this.f49749v3;
-        switch (b) {
-        }
-        return a01.m10b0(pr8Var.f57779a.f71330a);
+    @Override // p000.ly4
+    /* renamed from: a */
+    public final int mo12202a() {
+        return ((ly4) m18841b()).mo12202a();
+    }
+
+    /* renamed from: b */
+    public final cz4 m18841b() {
+        bz4 m14975f = ky4.m14975f();
+        boolean z = m14975f.f7054a;
+        pj0 pj0Var = this.f51609a;
+        return !z ? pj0Var.f59453c : (!m14975f.f7055b || Build.VERSION.SDK_INT < 33) ? pj0Var.f59452b : pj0Var.f59451a;
+    }
+
+    @Override // p000.ly4
+    /* renamed from: d */
+    public final void mo12203d(float f, float f2, int i, Canvas canvas, RectF rectF) {
+        ((ly4) m18841b()).mo12203d(f, f2, i, canvas, rectF);
+    }
+
+    @Override // p000.ly4
+    /* renamed from: e */
+    public final int mo12204e() {
+        return ((ly4) m18841b()).mo12204e();
+    }
+
+    @Override // p000.ly4
+    /* renamed from: f */
+    public final int mo12205f() {
+        return ((ly4) m18841b()).mo12205f();
+    }
+
+    @Override // p000.ly4
+    /* renamed from: g */
+    public final boolean mo12206g() {
+        cz4 m18841b = m18841b();
+        return (m18841b instanceof ly4) && ((ly4) m18841b).mo12206g();
+    }
+
+    @Override // p000.cz4
+    /* renamed from: i */
+    public final void mo4250i(float f, float f2, float f3, float f4, Canvas canvas) {
+        m18841b().mo4250i(f, f2, f3, f4, canvas);
     }
 }

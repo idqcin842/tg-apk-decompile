@@ -1,37 +1,72 @@
 package p000;
 
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class ueb extends yeb {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ueb extends TLObject {
 
-    /* renamed from: d */
-    public int f72878d;
-
-    @Override // p000.yeb
     /* renamed from: a */
-    public final int mo26523a(ifb ifbVar, afb afbVar, teb tebVar, int i, boolean z) {
-        return Math.max(0, this.f86937a - tebVar.m25692a(afbVar, i));
+    public static final /* synthetic */ int f75349a = 0;
+    public TLRPC.Document activate_animation;
+    public TLRPC.Document appear_animation;
+    public TLRPC.Document around_animation;
+    public TLRPC.Document center_icon;
+    public TLRPC.Document effect_animation;
+    private int flags;
+    public boolean inactive;
+    public int positionInList;
+    public boolean premium;
+    public String reaction;
+    public TLRPC.Document select_animation;
+    public TLRPC.Document static_icon;
+    public String title;
+
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "availableReaction";
     }
 
-    @Override // p000.yeb
-    /* renamed from: b */
-    public final void mo26524b(int i, int i2) {
-        super.mo26524b(i, i2);
-        this.f72878d = Math.max(this.f72878d, i + i2);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.inactive = TLObject.hasFlag(readInt32, 1);
+        this.premium = TLObject.hasFlag(this.flags, 4);
+        this.reaction = inputSerializedData.readString(z);
+        this.title = inputSerializedData.readString(z);
+        this.static_icon = TLRPC.Document.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.appear_animation = TLRPC.Document.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.select_animation = TLRPC.Document.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.activate_animation = TLRPC.Document.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.effect_animation = TLRPC.Document.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.around_animation = TLRPC.Document.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.center_icon = TLRPC.Document.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
     }
 
-    @Override // p000.yeb
-    /* renamed from: c */
-    public final void mo26525c() {
-        super.mo26525c();
-        this.f72878d = TLObject.FLAG_31;
-    }
-
-    @Override // p000.yeb
-    /* renamed from: d */
-    public final int mo26526d(boolean z) {
-        return Math.max(super.mo26526d(z), this.f72878d);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1065882623);
+        int flag = TLObject.setFlag(this.flags, 1, this.inactive);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 4, this.premium);
+        this.flags = flag2;
+        outputSerializedData.writeInt32(flag2);
+        outputSerializedData.writeString(this.reaction);
+        outputSerializedData.writeString(this.title);
+        this.static_icon.serializeToStream(outputSerializedData);
+        this.appear_animation.serializeToStream(outputSerializedData);
+        this.select_animation.serializeToStream(outputSerializedData);
+        this.activate_animation.serializeToStream(outputSerializedData);
+        this.effect_animation.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.around_animation.serializeToStream(outputSerializedData);
+            this.center_icon.serializeToStream(outputSerializedData);
+        }
     }
 }

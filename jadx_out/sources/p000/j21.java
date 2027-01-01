@@ -1,55 +1,41 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class j21 extends l21 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class j21 implements Runnable {
 
-    /* renamed from: e */
-    public final int f32938e;
+    /* renamed from: a */
+    public final /* synthetic */ byte f32865a;
 
-    /* renamed from: f */
-    public final int f32939f;
+    /* renamed from: b */
+    public final /* synthetic */ l21 f32866b;
 
-    public j21(byte[] bArr, int i, int i2) {
-        super(bArr);
-        l21.m14575i(i, i + i2, bArr.length);
-        this.f32938e = i;
-        this.f32939f = i2;
+    /* renamed from: c */
+    public final /* synthetic */ k21 f32867c;
+
+    public /* synthetic */ j21(l21 l21Var, k21 k21Var, byte b) {
+        this.f32865a = b;
+        this.f32866b = l21Var;
+        this.f32867c = k21Var;
     }
 
-    @Override // p000.l21
-    /* renamed from: h */
-    public final byte mo12926h(int i) {
-        int i2 = this.f32939f;
-        if (((i2 - (i + 1)) | i) >= 0) {
-            return this.f38272b[this.f32938e + i];
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f32865a;
+        byte b2 = 1;
+        k21 k21Var = this.f32867c;
+        l21 l21Var = this.f32866b;
+        switch (b) {
+            case 0:
+                l21Var.f39453a.post(new j21(l21Var, k21Var, b2));
+                break;
+            default:
+                l21Var.f39464f0 = false;
+                q52 q52Var = l21Var.f39453a;
+                q52Var.getMessageObject().f25244N0 = true;
+                k21Var.f35878f.clear();
+                q52Var.invalidate();
+                break;
         }
-        if (i < 0) {
-            throw new ArrayIndexOutOfBoundsException(ug9.m26550j(i, "Index < 0: "));
-        }
-        throw new ArrayIndexOutOfBoundsException(AbstractC1442pw.m22207j(i, i2, "Index > length: ", ", "));
-    }
-
-    @Override // p000.l21
-    /* renamed from: k */
-    public final void mo12927k(int i, byte[] bArr) {
-        System.arraycopy(this.f38272b, this.f32938e, bArr, 0, i);
-    }
-
-    @Override // p000.l21
-    /* renamed from: l */
-    public final int mo12928l() {
-        return this.f32938e;
-    }
-
-    @Override // p000.l21
-    /* renamed from: m */
-    public final byte mo12929m(int i) {
-        return this.f38272b[this.f32938e + i];
-    }
-
-    @Override // p000.l21
-    public final int size() {
-        return this.f32939f;
     }
 }

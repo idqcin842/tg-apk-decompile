@@ -1,40 +1,51 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class qbf extends zef {
-    private static final qbf zzb;
-    private int zzd;
-    private String zze = "";
-    private long zzf;
-    private long zzg;
-    private rbf zzh;
+import android.text.Editable;
+import android.text.TextWatcher;
 
-    static {
-        qbf qbfVar = new qbf();
-        zzb = qbfVar;
-        zef.m32316e(qbf.class, qbfVar);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class qbf implements TextWatcher {
+
+    /* renamed from: a */
+    public final /* synthetic */ String[] f62559a;
+
+    /* renamed from: b */
+    public final /* synthetic */ r9f f62560b;
+
+    /* renamed from: c */
+    public final /* synthetic */ Runnable[] f62561c;
+
+    /* renamed from: d */
+    public final /* synthetic */ fi0 f62562d;
+
+    public qbf(String[] strArr, r9f r9fVar, Runnable[] runnableArr, fi0 fi0Var) {
+        this.f62559a = strArr;
+        this.f62560b = r9fVar;
+        this.f62561c = runnableArr;
+        this.f62562d = fi0Var;
     }
 
-    @Override // p000.zef
-    /* renamed from: h */
-    public final Object mo451h(int i, zef zefVar) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
+    @Override // android.text.TextWatcher
+    public final void afterTextChanged(Editable editable) {
+        this.f62559a[0] = editable.toString();
+        this.f62560b.run();
+        Runnable[] runnableArr = this.f62561c;
+        Runnable runnable = runnableArr[0];
+        if (runnable != null) {
+            runnable.run();
+            runnableArr[0] = null;
         }
-        if (i2 == 2) {
-            return new vgf(zzb, "\u0001\u0004\u0000\u0001\u0001\u0004\u0004\u0000\u0000\u0000\u0001ဈ\u0000\u0002ဂ\u0001\u0003ဂ\u0002\u0004ဉ\u0003", new Object[]{"zzd", "zze", "zzf", "zzg", "zzh"});
-        }
-        if (i2 == 3) {
-            return new qbf();
-        }
-        if (i2 == 4) {
-            return new d9f(zzb);
-        }
-        if (i2 != 5) {
-            return null;
-        }
-        return zzb;
+        fi0 fi0Var = this.f62562d;
+        AbstractC0361gm.m8955r(fi0Var);
+        AbstractC0361gm.m8914i3(fi0Var, 1000L);
+    }
+
+    @Override // android.text.TextWatcher
+    public final void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+    }
+
+    @Override // android.text.TextWatcher
+    public final void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
     }
 }

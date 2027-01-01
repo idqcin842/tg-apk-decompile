@@ -1,257 +1,179 @@
-.class public final synthetic Lja2;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
-
-
-# instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Lka2;
-
-.field public final synthetic c:Lrn1;
-
-
-# direct methods
-.method public synthetic constructor <init>(Lka2;Lrn1;B)V
-    .locals 0
-
-    .line 1
-    iput-byte p3, p0, Lja2;->a:B
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lja2;->b:Lka2;
-
-    .line 4
-    .line 5
-    iput-object p2, p0, Lja2;->c:Lrn1;
-
-    .line 6
-    .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 8
-    .line 9
-    .line 10
-    return-void
-.end method
+.class public final Lja2;
+.super Lq52;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 2
+.method public getAvatarImage()Lorg/telegram/messenger/ImageReceiver;
+    .locals 0
 
     .line 1
-    iget-byte v0, p0, Lja2;->a:B
+    const/4 p0, 0x0
+
+    .line 2
+    return-object p0
+.end method
+
+.method public getCheckBoxTranslation()F
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public getCurrentPosition()Lz17;
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return-object p0
+.end method
+
+.method public getItemType()Lm72;
+    .locals 0
+
+    .line 1
+    sget-object p0, Lm72;->I:Lm72;
 
     .line 2
     .line 3
-    iget-object v1, p0, Lja2;->c:Lrn1;
+    return-object p0
+.end method
 
+.method public getLayoutHeight()I
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/View;->getMeasuredHeight()I
+
+    .line 2
+    .line 3
     .line 4
+    move-result p0
+
     .line 5
-    iget-object p0, p0, Lja2;->b:Lka2;
+    return p0
+.end method
+
+.method public getSlidingOffsetX()F
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public getTextLayoutPaint()Landroid/text/TextPaint;
+    .locals 2
+
+    .line 1
+    invoke-virtual {p0}, Lhi1;->getMessageObject()Lh27;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    iget-boolean v1, p0, Lhi1;->i0:Z
 
     .line 6
     .line 7
-    packed-switch v0, :pswitch_data_0
+    if-eqz v1, :cond_1
+
+    .line 8
+    .line 9
+    if-eqz v0, :cond_1
+
+    .line 10
+    .line 11
+    iget v0, v0, Lh27;->D:I
+
+    .line 12
+    .line 13
+    const/16 v1, 0x22
+
+    .line 14
+    .line 15
+    if-eq v0, v1, :cond_0
+
+    .line 16
+    .line 17
+    const/16 v1, 0x23
+
+    .line 18
+    .line 19
+    if-ne v0, v1, :cond_1
+
+    .line 20
+    .line 21
+    :cond_0
+    const-string v0, "paintChatActionText3"
+
+    .line 22
+    .line 23
+    invoke-virtual {p0, v0}, Lhi1;->Q(Ljava/lang/String;)Landroid/graphics/Paint;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object p0
+
+    .line 27
+    check-cast p0, Landroid/text/TextPaint;
+
+    .line 28
+    .line 29
+    return-object p0
+
+    .line 30
+    :cond_1
+    invoke-super {p0}, Lhi1;->getTextLayoutPaint()Landroid/text/TextPaint;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object p0
+
+    .line 34
+    return-object p0
+.end method
+
+.method public final m0()Ll21;
+    .locals 3
+
+    .line 1
+    new-instance v0, Lsq7;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lhi1;->getCurrentAccount()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v1
+
+    .line 7
+    invoke-virtual {p0}, Lhi1;->getResourcesProvider()Ls7e;
 
     .line 8
     .line 9
     .line 10
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    move-result-object v2
 
     .line 11
+    invoke-direct {v0, p0, v1, v2}, Lsq7;-><init>(Lja2;ILs7e;)V
+
     .line 12
     .line 13
-    move-result-object p1
-
     .line 14
-    check-cast p1, Ljava/lang/Float;
-
-    .line 15
-    .line 16
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
-
-    .line 17
-    .line 18
-    .line 19
-    move-result p1
-
-    .line 20
-    iput p1, p0, Lka2;->L:F
-
-    .line 21
-    .line 22
-    iget-object p0, p0, Lka2;->U:Landroid/view/View;
-
-    .line 23
-    .line 24
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
-    .line 25
-    .line 26
-    .line 27
-    invoke-virtual {v1}, Landroid/view/View;->invalidate()V
-
-    .line 28
-    .line 29
-    .line 30
-    return-void
-
-    .line 31
-    :pswitch_0
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
-
-    .line 32
-    .line 33
-    .line 34
-    move-result-object p1
-
-    .line 35
-    check-cast p1, Ljava/lang/Float;
-
-    .line 36
-    .line 37
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
-
-    .line 38
-    .line 39
-    .line 40
-    move-result p1
-
-    .line 41
-    iput p1, p0, Lka2;->M:F
-
-    .line 42
-    .line 43
-    invoke-virtual {v1}, Landroid/view/View;->invalidate()V
-
-    .line 44
-    .line 45
-    .line 46
-    return-void
-
-    .line 47
-    :pswitch_1
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
-
-    .line 48
-    .line 49
-    .line 50
-    move-result-object p1
-
-    .line 51
-    check-cast p1, Ljava/lang/Float;
-
-    .line 52
-    .line 53
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
-
-    .line 54
-    .line 55
-    .line 56
-    move-result p1
-
-    .line 57
-    iput p1, p0, Lka2;->M:F
-
-    .line 58
-    .line 59
-    invoke-virtual {v1}, Landroid/view/View;->invalidate()V
-
-    .line 60
-    .line 61
-    .line 62
-    return-void
-
-    .line 63
-    :pswitch_2
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
-
-    .line 64
-    .line 65
-    .line 66
-    move-result-object p1
-
-    .line 67
-    check-cast p1, Ljava/lang/Float;
-
-    .line 68
-    .line 69
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
-
-    .line 70
-    .line 71
-    .line 72
-    move-result p1
-
-    .line 73
-    iput p1, p0, Lka2;->M:F
-
-    .line 74
-    .line 75
-    invoke-virtual {v1}, Landroid/view/View;->invalidate()V
-
-    .line 76
-    .line 77
-    .line 78
-    return-void
-
-    .line 79
-    :pswitch_3
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
-
-    .line 80
-    .line 81
-    .line 82
-    move-result-object p1
-
-    .line 83
-    check-cast p1, Ljava/lang/Float;
-
-    .line 84
-    .line 85
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
-
-    .line 86
-    .line 87
-    .line 88
-    move-result p1
-
-    .line 89
-    iput p1, p0, Lka2;->L:F
-
-    .line 90
-    .line 91
-    invoke-virtual {v1}, Landroid/view/View;->invalidate()V
-
-    .line 92
-    .line 93
-    .line 94
-    iget-object p0, p0, Lka2;->U:Landroid/view/View;
-
-    .line 95
-    .line 96
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
-    .line 97
-    .line 98
-    .line 99
-    return-void
-
-    .line 100
-    nop
-
-    .line 101
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    return-object v0
 .end method

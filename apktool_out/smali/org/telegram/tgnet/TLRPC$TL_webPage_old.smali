@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_webPage_old;
-.super Lorg/telegram/tgnet/TLRPC$TL_webPage;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lcrc;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -23,7 +23,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_webPage;-><init>()V
+    invoke-direct {p0}, Lbrc;-><init>()V
 
     .line 2
     .line 3
@@ -45,7 +45,7 @@
     move-result v0
 
     .line 5
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->flags:I
+    iput v0, p0, Lbrc;->flags:I
 
     .line 6
     .line 7
@@ -57,7 +57,7 @@
     move-result-wide v0
 
     .line 11
-    iput-wide v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->id:J
+    iput-wide v0, p0, Lbrc;->id:J
 
     .line 12
     .line 13
@@ -69,7 +69,7 @@
     move-result-object v0
 
     .line 17
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->url:Ljava/lang/String;
+    iput-object v0, p0, Lbrc;->url:Ljava/lang/String;
 
     .line 18
     .line 19
@@ -81,11 +81,11 @@
     move-result-object v0
 
     .line 23
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->display_url:Ljava/lang/String;
+    iput-object v0, p0, Lbrc;->display_url:Ljava/lang/String;
 
     .line 24
     .line 25
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->flags:I
+    iget v0, p0, Lbrc;->flags:I
 
     .line 26
     .line 27
@@ -112,12 +112,12 @@
     move-result-object v0
 
     .line 38
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->type:Ljava/lang/String;
+    iput-object v0, p0, Lbrc;->type:Ljava/lang/String;
 
     .line 39
     .line 40
     :cond_0
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->flags:I
+    iget v0, p0, Lbrc;->flags:I
 
     .line 41
     .line 42
@@ -144,12 +144,12 @@
     move-result-object v0
 
     .line 53
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->site_name:Ljava/lang/String;
+    iput-object v0, p0, Lbrc;->site_name:Ljava/lang/String;
 
     .line 54
     .line 55
     :cond_1
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->flags:I
+    iget v0, p0, Lbrc;->flags:I
 
     .line 56
     .line 57
@@ -176,12 +176,12 @@
     move-result-object v0
 
     .line 68
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->title:Ljava/lang/String;
+    iput-object v0, p0, Lbrc;->title:Ljava/lang/String;
 
     .line 69
     .line 70
     :cond_2
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->flags:I
+    iget v0, p0, Lbrc;->flags:I
 
     .line 71
     .line 72
@@ -209,12 +209,12 @@
     move-result-object v0
 
     .line 84
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->description:Ljava/lang/String;
+    iput-object v0, p0, Lbrc;->description:Ljava/lang/String;
 
     .line 85
     .line 86
     :cond_3
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->flags:I
+    iget v0, p0, Lbrc;->flags:I
 
     .line 87
     .line 88
@@ -250,12 +250,12 @@
     move-result-object v0
 
     .line 104
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->photo:Lorg/telegram/tgnet/TLRPC$Photo;
+    iput-object v0, p0, Lbrc;->photo:Lorg/telegram/tgnet/TLRPC$Photo;
 
     .line 105
     .line 106
     :cond_4
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->flags:I
+    iget v0, p0, Lbrc;->flags:I
 
     .line 107
     .line 108
@@ -283,12 +283,12 @@
     move-result-object v0
 
     .line 120
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->embed_url:Ljava/lang/String;
+    iput-object v0, p0, Lbrc;->embed_url:Ljava/lang/String;
 
     .line 121
     .line 122
     :cond_5
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->flags:I
+    iget v0, p0, Lbrc;->flags:I
 
     .line 123
     .line 124
@@ -312,12 +312,12 @@
     move-result-object v0
 
     .line 134
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->embed_type:Ljava/lang/String;
+    iput-object v0, p0, Lcrc;->embed_type:Ljava/lang/String;
 
     .line 135
     .line 136
     :cond_6
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->flags:I
+    iget v0, p0, Lbrc;->flags:I
 
     .line 137
     .line 138
@@ -345,12 +345,12 @@
     move-result v0
 
     .line 150
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->embed_width:I
+    iput v0, p0, Lbrc;->embed_width:I
 
     .line 151
     .line 152
     :cond_7
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->flags:I
+    iget v0, p0, Lbrc;->flags:I
 
     .line 153
     .line 154
@@ -374,12 +374,12 @@
     move-result v0
 
     .line 164
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->embed_height:I
+    iput v0, p0, Lbrc;->embed_height:I
 
     .line 165
     .line 166
     :cond_8
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->flags:I
+    iget v0, p0, Lbrc;->flags:I
 
     .line 167
     .line 168
@@ -407,12 +407,12 @@
     move-result v0
 
     .line 180
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->duration:I
+    iput v0, p0, Lcrc;->duration:I
 
     .line 181
     .line 182
     :cond_9
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->flags:I
+    iget v0, p0, Lbrc;->flags:I
 
     .line 183
     .line 184
@@ -440,7 +440,7 @@
     move-result-object p1
 
     .line 196
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->author:Ljava/lang/String;
+    iput-object p1, p0, Lbrc;->author:Ljava/lang/String;
 
     .line 197
     .line 198
@@ -462,7 +462,7 @@
     .line 5
     .line 6
     .line 7
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->flags:I
+    iget v0, p0, Lbrc;->flags:I
 
     .line 8
     .line 9
@@ -471,7 +471,7 @@
     .line 10
     .line 11
     .line 12
-    iget-wide v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->id:J
+    iget-wide v0, p0, Lbrc;->id:J
 
     .line 13
     .line 14
@@ -480,7 +480,7 @@
     .line 15
     .line 16
     .line 17
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->url:Ljava/lang/String;
+    iget-object v0, p0, Lbrc;->url:Ljava/lang/String;
 
     .line 18
     .line 19
@@ -489,7 +489,7 @@
     .line 20
     .line 21
     .line 22
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->display_url:Ljava/lang/String;
+    iget-object v0, p0, Lbrc;->display_url:Ljava/lang/String;
 
     .line 23
     .line 24
@@ -498,7 +498,7 @@
     .line 25
     .line 26
     .line 27
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->flags:I
+    iget v0, p0, Lbrc;->flags:I
 
     .line 28
     .line 29
@@ -517,7 +517,7 @@
 
     .line 35
     .line 36
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->type:Ljava/lang/String;
+    iget-object v0, p0, Lbrc;->type:Ljava/lang/String;
 
     .line 37
     .line 38
@@ -527,7 +527,7 @@
     .line 40
     .line 41
     :cond_0
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->flags:I
+    iget v0, p0, Lbrc;->flags:I
 
     .line 42
     .line 43
@@ -546,7 +546,7 @@
 
     .line 49
     .line 50
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->site_name:Ljava/lang/String;
+    iget-object v0, p0, Lbrc;->site_name:Ljava/lang/String;
 
     .line 51
     .line 52
@@ -556,7 +556,7 @@
     .line 54
     .line 55
     :cond_1
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->flags:I
+    iget v0, p0, Lbrc;->flags:I
 
     .line 56
     .line 57
@@ -575,7 +575,7 @@
 
     .line 63
     .line 64
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->title:Ljava/lang/String;
+    iget-object v0, p0, Lbrc;->title:Ljava/lang/String;
 
     .line 65
     .line 66
@@ -585,7 +585,7 @@
     .line 68
     .line 69
     :cond_2
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->flags:I
+    iget v0, p0, Lbrc;->flags:I
 
     .line 70
     .line 71
@@ -605,7 +605,7 @@
 
     .line 78
     .line 79
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->description:Ljava/lang/String;
+    iget-object v0, p0, Lbrc;->description:Ljava/lang/String;
 
     .line 80
     .line 81
@@ -615,7 +615,7 @@
     .line 83
     .line 84
     :cond_3
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->flags:I
+    iget v0, p0, Lbrc;->flags:I
 
     .line 85
     .line 86
@@ -635,7 +635,7 @@
 
     .line 93
     .line 94
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->photo:Lorg/telegram/tgnet/TLRPC$Photo;
+    iget-object v0, p0, Lbrc;->photo:Lorg/telegram/tgnet/TLRPC$Photo;
 
     .line 95
     .line 96
@@ -645,7 +645,7 @@
     .line 98
     .line 99
     :cond_4
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->flags:I
+    iget v0, p0, Lbrc;->flags:I
 
     .line 100
     .line 101
@@ -665,7 +665,7 @@
 
     .line 108
     .line 109
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->embed_url:Ljava/lang/String;
+    iget-object v0, p0, Lbrc;->embed_url:Ljava/lang/String;
 
     .line 110
     .line 111
@@ -675,7 +675,7 @@
     .line 113
     .line 114
     :cond_5
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->flags:I
+    iget v0, p0, Lbrc;->flags:I
 
     .line 115
     .line 116
@@ -691,7 +691,7 @@
 
     .line 121
     .line 122
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->embed_type:Ljava/lang/String;
+    iget-object v0, p0, Lcrc;->embed_type:Ljava/lang/String;
 
     .line 123
     .line 124
@@ -701,7 +701,7 @@
     .line 126
     .line 127
     :cond_6
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->flags:I
+    iget v0, p0, Lbrc;->flags:I
 
     .line 128
     .line 129
@@ -721,7 +721,7 @@
 
     .line 136
     .line 137
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->embed_width:I
+    iget v0, p0, Lbrc;->embed_width:I
 
     .line 138
     .line 139
@@ -731,7 +731,7 @@
     .line 141
     .line 142
     :cond_7
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->flags:I
+    iget v0, p0, Lbrc;->flags:I
 
     .line 143
     .line 144
@@ -747,7 +747,7 @@
 
     .line 149
     .line 150
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->embed_height:I
+    iget v0, p0, Lbrc;->embed_height:I
 
     .line 151
     .line 152
@@ -757,7 +757,7 @@
     .line 154
     .line 155
     :cond_8
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->flags:I
+    iget v0, p0, Lbrc;->flags:I
 
     .line 156
     .line 157
@@ -777,7 +777,7 @@
 
     .line 164
     .line 165
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->duration:I
+    iget v0, p0, Lcrc;->duration:I
 
     .line 166
     .line 167
@@ -787,7 +787,7 @@
     .line 169
     .line 170
     :cond_9
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->flags:I
+    iget v0, p0, Lbrc;->flags:I
 
     .line 171
     .line 172
@@ -807,7 +807,7 @@
 
     .line 179
     .line 180
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$WebPage;->author:Ljava/lang/String;
+    iget-object p0, p0, Lbrc;->author:Ljava/lang/String;
 
     .line 181
     .line 182

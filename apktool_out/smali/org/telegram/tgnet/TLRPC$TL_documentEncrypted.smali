@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_documentEncrypted;
 .super Lorg/telegram/tgnet/TLRPC$Document;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -137,54 +137,55 @@
 
     .line 50
     .line 51
-    new-instance v0, Lodb;
+    new-instance v0, Lwod;
 
     .line 52
     .line 53
-    const/4 v1, 0x0
+    const/16 v1, 0x13
 
     .line 54
-    invoke-direct {v0, v1}, Lodb;-><init>(B)V
-
     .line 55
+    invoke-direct {v0, v1}, Lwod;-><init>(B)V
+
     .line 56
     .line 57
+    .line 58
     invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
 
-    .line 58
     .line 59
     .line 60
-    move-result-object v0
-
     .line 61
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$Document;->attributes:Ljava/util/ArrayList;
+    move-result-object v0
 
     .line 62
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$Document;->attributes:Ljava/util/ArrayList;
+
     .line 63
+    .line 64
     invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readByteArray(Z)[B
 
-    .line 64
     .line 65
     .line 66
+    .line 67
     move-result-object v0
 
-    .line 67
+    .line 68
     iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$Document;->key:[B
 
-    .line 68
     .line 69
+    .line 70
     invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readByteArray(Z)[B
 
-    .line 70
     .line 71
     .line 72
+    .line 73
     move-result-object p1
 
-    .line 73
+    .line 74
     iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$Document;->iv:[B
 
-    .line 74
     .line 75
+    .line 76
     return-void
 .end method
 

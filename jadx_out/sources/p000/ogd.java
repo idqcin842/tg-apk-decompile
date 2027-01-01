@@ -1,64 +1,30 @@
 package p000;
 
-import java.util.Iterator;
-import java.util.Map;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ogd extends aed {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ogd extends TLMethod {
+    public yqb channel;
+    public boolean enabled;
 
-    /* renamed from: h */
-    public final transient q8d f48967h;
-
-    /* renamed from: n */
-    public final transient Object[] f48968n;
-
-    /* renamed from: r */
-    public final transient boolean f48969r;
-
-    public ogd(q8d q8dVar, Object[] objArr) {
-        super((byte) 1);
-        this.f48967h = q8dVar;
-        this.f48968n = objArr;
-        this.f48969r = true;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return wnc.m31181a(inputSerializedData, i, z);
     }
 
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final boolean contains(Object obj) {
-        if (obj instanceof Map.Entry) {
-            Map.Entry entry = (Map.Entry) obj;
-            Object key = entry.getKey();
-            Object value = entry.getValue();
-            if (value != null && value.equals(this.f48967h.get(key))) {
-                return true;
-            }
-        }
-        return false;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "channels.toggleJoinToSend";
     }
 
-    @Override // p000.fad
-    /* renamed from: h */
-    public final int mo863h(Object[] objArr) {
-        odd oddVar = this.f1712f;
-        if (oddVar == null) {
-            oddVar = new jgd(this);
-            this.f1712f = oddVar;
-        }
-        return oddVar.mo863h(objArr);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.Set
-    public final Iterator iterator() {
-        odd oddVar = this.f1712f;
-        if (oddVar == null) {
-            oddVar = new jgd(this);
-            this.f1712f = oddVar;
-        }
-        return oddVar.listIterator(0);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final int size() {
-        return this.f48969r ? 1 : 0;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-456419968);
+        this.channel.serializeToStream(outputSerializedData);
+        outputSerializedData.writeBool(this.enabled);
     }
 }

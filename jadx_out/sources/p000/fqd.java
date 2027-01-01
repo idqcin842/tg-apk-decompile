@@ -1,26 +1,40 @@
 package p000;
 
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class fqd {
-    /* renamed from: a */
-    public static spd m7781a(Object obj, Object obj2) {
-        spd spdVar = (spd) obj;
-        spd spdVar2 = (spd) obj2;
-        if (!spdVar2.isEmpty()) {
-            if (!spdVar.f67323a) {
-                if (spdVar.isEmpty()) {
-                    spdVar = new spd();
-                } else {
-                    spd spdVar3 = new spd(spdVar);
-                    spdVar3.f67323a = true;
-                    spdVar = spdVar3;
-                }
-            }
-            spdVar.m24889a();
-            if (!spdVar2.isEmpty()) {
-                spdVar.putAll(spdVar2);
-            }
+public final class fqd extends TLMethod {
+    public int flags;
+    public gub peer;
+    public gub saved_peer_id;
+    public int top_msg_id;
+
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return oyc.m22255a(inputSerializedData, i, z);
+    }
+
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.readReactions";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1631301741);
+        int flag = TLObject.setFlag(this.flags, 2, this.saved_peer_id != null);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        this.peer.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeInt32(this.top_msg_id);
         }
-        return spdVar;
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.saved_peer_id.serializeToStream(outputSerializedData);
+        }
     }
 }

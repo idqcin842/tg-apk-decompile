@@ -1,59 +1,107 @@
 package p000;
 
-import android.app.Activity;
-import android.graphics.Canvas;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffColorFilter;
-import android.graphics.Rect;
-import android.graphics.drawable.Drawable;
-import org.telegram.messenger.web.R;
+import android.animation.AnimatorSet;
+import android.os.SystemClock;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
 import org.telegram.p006ui.Components.ChatActivityEnterView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class vt1 extends cw1 {
+public final class vt1 implements Runnable {
 
-    /* renamed from: G */
-    public final Rect f77858G;
+    /* renamed from: a */
+    public final /* synthetic */ byte f79808a;
 
-    /* renamed from: H */
-    public final /* synthetic */ ChatActivityEnterView f77859H;
+    /* renamed from: b */
+    public final /* synthetic */ ChatActivityEnterView f79809b;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public vt1(ChatActivityEnterView chatActivityEnterView, Activity activity) {
-        super(activity, 24);
-        this.f77859H = chatActivityEnterView;
-        this.f77858G = new Rect();
+    public /* synthetic */ vt1(ChatActivityEnterView chatActivityEnterView, byte b) {
+        this.f79808a = b;
+        this.f79809b = chatActivityEnterView;
     }
 
-    @Override // android.view.View
-    public final void draw(Canvas canvas) {
-        int i = ChatActivityEnterView.f50903W7;
-        ChatActivityEnterView chatActivityEnterView = this.f77859H;
-        if (chatActivityEnterView.m19002k0()) {
-            if (chatActivityEnterView.f51255p1 == null) {
-                Drawable mutate = getResources().getDrawable(R.drawable.input_dictation).mutate();
-                chatActivityEnterView.f51255p1 = mutate;
-                mutate.setColorFilter(new PorterDuffColorFilter(-1, PorterDuff.Mode.SRC_IN));
-            }
-            int measuredWidth = getMeasuredWidth() / 2;
-            int measuredHeight = getMeasuredHeight() / 2;
-            int m16645M = AbstractC1097nl.m16645M(12.0f);
-            chatActivityEnterView.f51255p1.setBounds(measuredWidth - m16645M, measuredHeight - m16645M, measuredWidth + m16645M, measuredHeight + m16645M);
-            chatActivityEnterView.f51255p1.draw(canvas);
-            return;
+    @Override // java.lang.Runnable
+    public final void run() {
+        long j;
+        long j2;
+        byte b = this.f79808a;
+        ChatActivityEnterView chatActivityEnterView = this.f79809b;
+        switch (b) {
+            case 0:
+                vt1 vt1Var = chatActivityEnterView.f52916j4;
+                if ((chatActivityEnterView.m19860N0() && chatActivityEnterView.m19816C()) || AbstractC1224e.hasSheets(chatActivityEnterView.f52632H3) || chatActivityEnterView.f52721Q2 || chatActivityEnterView.f52639I0 == null || !chatActivityEnterView.f52842c4 || chatActivityEnterView.f52997r3 || AbstractC0361gm.f23025D || AbstractC0361gm.f23026E) {
+                    return;
+                }
+                pv1 pv1Var = chatActivityEnterView.f52732R3;
+                if (pv1Var != null) {
+                    pv1Var.mo688M();
+                }
+                chatActivityEnterView.f52639I0.requestFocus();
+                AbstractC0361gm.m8785J3(chatActivityEnterView.f52639I0);
+                AbstractC0361gm.m8955r(vt1Var);
+                AbstractC0361gm.m8914i3(vt1Var, 100L);
+                return;
+            case 1:
+                uk3 uk3Var = chatActivityEnterView.f52580B6;
+                if (uk3Var == null || !uk3Var.f75783d) {
+                    j = 0;
+                } else {
+                    long j3 = uk3Var.f75784e;
+                    if (j3 == 0) {
+                        j2 = 0;
+                    } else {
+                        j2 = j3 + uk3Var.f75780a + (uk3Var.f75773C ? 180L : 0L);
+                    }
+                    j = j2 - SystemClock.uptimeMillis();
+                }
+                if (j > 0) {
+                    AbstractC0361gm.m8914i3(this, j + 16);
+                    return;
+                }
+                chatActivityEnterView.f52616F6 = null;
+                chatActivityEnterView.f52598D6 = false;
+                chatActivityEnterView.f52607E6 = true;
+                chatActivityEnterView.f52625G6 = SystemClock.uptimeMillis();
+                uk3 uk3Var2 = chatActivityEnterView.f52580B6;
+                if (uk3Var2 != null) {
+                    uk3Var2.m29175c();
+                }
+                try {
+                    chatActivityEnterView.mo19849K1();
+                    return;
+                } finally {
+                    chatActivityEnterView.f52607E6 = false;
+                    AbstractC0361gm.m8914i3(new ys1(chatActivityEnterView, (byte) 28), 450L);
+                }
+            case 2:
+                tt1 tt1Var = chatActivityEnterView.f52689N0;
+                if (chatActivityEnterView.f52721Q2 || chatActivityEnterView.f53054x3 || chatActivityEnterView.f52639I0 == null || tt1Var == null) {
+                    return;
+                }
+                ck3 ck3Var = chatActivityEnterView.f52943m1;
+                if (ck3Var == null || !ck3Var.m3821r()) {
+                    if (chatActivityEnterView.f52639I0.length() == 0) {
+                        return;
+                    }
+                    if (tt1Var.getVisibility() == 0 && tt1Var.getAlpha() >= 0.99f && chatActivityEnterView.f53006s2.getVisibility() == 0 && chatActivityEnterView.f52915j3 == null) {
+                        chatActivityEnterView.m19975q1(tt1Var);
+                        return;
+                    }
+                }
+                int i = chatActivityEnterView.f52803Y6 + 1;
+                chatActivityEnterView.f52803Y6 = i;
+                if (i < 40) {
+                    AbstractC0361gm.m8914i3(this, 50L);
+                    return;
+                }
+                return;
+            default:
+                AnimatorSet animatorSet = chatActivityEnterView.f52806Z0;
+                if (animatorSet == null || animatorSet.isRunning()) {
+                    return;
+                }
+                chatActivityEnterView.f52806Z0.start();
+                return;
         }
-        if (!chatActivityEnterView.f51137b1) {
-            super.draw(canvas);
-            return;
-        }
-        int measuredWidth2 = getMeasuredWidth();
-        int measuredHeight2 = getMeasuredHeight();
-        Rect rect = this.f77858G;
-        rect.set(0, 0, measuredWidth2, measuredHeight2);
-        rect.inset(AbstractC1097nl.m16645M(7.5f), AbstractC1097nl.m16645M(7.5f));
-        Drawable drawable = getCurrentState() == aw1.f3807b ? chatActivityEnterView.f50924C4 : chatActivityEnterView.f50916B4;
-        drawable.setBounds(rect);
-        drawable.draw(canvas);
     }
 }

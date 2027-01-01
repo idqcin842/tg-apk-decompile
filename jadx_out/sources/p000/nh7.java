@@ -1,82 +1,121 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Rect;
-import android.view.KeyEvent;
-import org.telegram.p006ui.Components.AnimatedPhoneNumberEditText;
+import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
+import sun.misc.Unsafe;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class nh7 extends AnimatedPhoneNumberEditText {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class nh7 extends z2a implements lh7 {
 
-    /* renamed from: d2 */
-    public final /* synthetic */ byte f45734d2;
+    /* renamed from: h */
+    public static final /* synthetic */ AtomicReferenceFieldUpdater f47029h = AtomicReferenceFieldUpdater.newUpdater(nh7.class, Object.class, "owner$volatile");
 
-    /* renamed from: e2 */
-    public final /* synthetic */ oh7 f45735e2;
+    /* renamed from: i */
+    public static final /* synthetic */ long f47030i = AbstractC0962jy.f35513a.objectFieldOffset(nh7.class.getDeclaredField("owner$volatile"));
+    private volatile /* synthetic */ Object owner$volatile = j1g.f32854c;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ nh7(oh7 oh7Var, Context context, byte b) {
-        super(context);
-        this.f45734d2 = b;
-        this.f45735e2 = oh7Var;
-    }
-
-    @Override // p000.sc5, org.telegram.p006ui.Components.EditTextBoldCursor, p000.kp3, android.widget.TextView, android.view.View
-    public final void onDraw(Canvas canvas) {
-        switch (this.f45734d2) {
-            case 1:
-                this.f66163N1.setColor(gkb.m9656x0(null, gkb.f23231H6, false));
-                super.onDraw(canvas);
-                break;
-            default:
-                super.onDraw(canvas);
-                break;
-        }
-    }
-
-    @Override // org.telegram.p006ui.Components.EditTextBoldCursor, android.widget.TextView, android.view.View
-    public final void onFocusChanged(boolean z, int i, Rect rect) {
-        byte b = this.f45734d2;
-        float f = 1.0f;
-        oh7 oh7Var = this.f45735e2;
-        switch (b) {
-            case 0:
-                super.onFocusChanged(z, i, rect);
-                wr7 wr7Var = oh7Var.f49032o1;
-                if (!z && !oh7Var.f49010F1.isFocused()) {
-                    f = 0.0f;
+    /* renamed from: c */
+    public final Object m17629c(ju2 ju2Var) {
+        boolean m17630d = m17630d();
+        yse yseVar = yse.f90766a;
+        if (!m17630d) {
+            h81 m32946a = ygg.m32946a(zah.m33933a(ju2Var));
+            try {
+                m33473a(new mh7(this, m32946a));
+                Object m10211q = m32946a.m10211q();
+                fv2 fv2Var = fv2.f19384a;
+                if (m10211q != fv2Var) {
+                    m10211q = yseVar;
                 }
-                wr7Var.m29727b(f, f, true);
-                break;
-            default:
-                super.onFocusChanged(z, i, rect);
-                wr7 wr7Var2 = oh7Var.f49032o1;
-                if (!z && !oh7Var.f49008D1.isFocused()) {
-                    f = 0.0f;
+                if (m10211q == fv2Var) {
+                    return m10211q;
                 }
-                wr7Var2.m29727b(f, f, true);
-                break;
+            } catch (Throwable th) {
+                m32946a.m10219z();
+                throw th;
+            }
         }
+        return yseVar;
     }
 
-    @Override // android.widget.TextView, android.view.View, android.view.KeyEvent.Callback
-    public final boolean onKeyDown(int i, KeyEvent keyEvent) {
-        switch (this.f45734d2) {
-            case 1:
-                if (i == 67) {
-                    oh7 oh7Var = this.f45735e2;
-                    if (oh7Var.f49010F1.length() == 0) {
-                        oh7Var.f49008D1.requestFocus();
-                        nh7 nh7Var = oh7Var.f49008D1;
-                        nh7Var.setSelection(nh7Var.length());
-                        oh7Var.f49008D1.dispatchKeyEvent(keyEvent);
+    /* renamed from: d */
+    public final boolean m17630d() {
+        nh7 nh7Var;
+        while (true) {
+            Unsafe unsafe = AbstractC0962jy.f35513a;
+            long j = z2a.f92164e;
+            int intVolatile = unsafe.getIntVolatile(this, j);
+            if (intVolatile > 1) {
+                while (true) {
+                    Unsafe unsafe2 = AbstractC0962jy.f35513a;
+                    long j2 = z2a.f92164e;
+                    int intVolatile2 = unsafe2.getIntVolatile(this, j2);
+                    if (intVolatile2 <= 1) {
+                        nh7Var = this;
+                        break;
+                    }
+                    nh7 nh7Var2 = this;
+                    nh7Var = nh7Var2;
+                    if (!unsafe2.compareAndSwapInt(nh7Var2, j2, intVolatile2, 1)) {
+                        this = nh7Var;
                     }
                 }
-                return super.onKeyDown(i, keyEvent);
-            default:
-                return super.onKeyDown(i, keyEvent);
+            } else {
+                nh7Var = this;
+                if (intVolatile <= 0) {
+                    return false;
+                }
+                if (unsafe.compareAndSwapInt(nh7Var, j, intVolatile, intVolatile - 1)) {
+                    unsafe.putObjectVolatile(nh7Var, f47030i, (Object) null);
+                    return true;
+                }
+            }
+            this = nh7Var;
         }
+    }
+
+    /* renamed from: e */
+    public final void m17631e(Object obj) {
+        while (true) {
+            Unsafe unsafe = AbstractC0962jy.f35513a;
+            if (Math.max(unsafe.getIntVolatile(this, z2a.f92164e), 0) != 0) {
+                t1e.m27432h("This mutex is not locked");
+                return;
+            }
+            long j = f47030i;
+            Object objectVolatile = unsafe.getObjectVolatile(this, j);
+            ldb ldbVar = j1g.f32854c;
+            if (objectVolatile != ldbVar) {
+                if (objectVolatile != obj && obj != null) {
+                    throw new IllegalStateException(("This mutex is locked by " + objectVolatile + ", but " + obj + " is expected").toString());
+                }
+                while (true) {
+                    Unsafe unsafe2 = AbstractC0962jy.f35513a;
+                    nh7 nh7Var = this;
+                    if (unsafe2.compareAndSwapObject(nh7Var, f47030i, objectVolatile, ldbVar)) {
+                        nh7Var.m33474b();
+                        return;
+                    } else {
+                        if (unsafe2.getObjectVolatile(nh7Var, j) != objectVolatile) {
+                            this = nh7Var;
+                            break;
+                        }
+                        this = nh7Var;
+                    }
+                }
+            }
+        }
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("Mutex@");
+        sb.append(c53.m3159a(this));
+        sb.append("[isLocked=");
+        Unsafe unsafe = AbstractC0962jy.f35513a;
+        sb.append(Math.max(unsafe.getIntVolatile(this, z2a.f92164e), 0) == 0);
+        sb.append(",owner=");
+        sb.append(unsafe.getObjectVolatile(this, f47030i));
+        sb.append(']');
+        return sb.toString();
     }
 }

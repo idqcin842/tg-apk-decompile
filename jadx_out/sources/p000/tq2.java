@@ -1,92 +1,85 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.os.SystemClock;
+import com.google.android.gms.tasks.OnFailureListener;
+import com.google.android.gms.tasks.OnSuccessListener;
+import com.google.android.play.core.integrity.IntegrityTokenResponse;
+import org.telegram.p006ui.Dictation.DictationAsr;
+import org.telegram.tgnet.ConnectionsManager;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public class tq2 implements ow9 {
+public final /* synthetic */ class tq2 implements OnSuccessListener, OnFailureListener {
 
     /* renamed from: a */
-    public final long f71138a;
+    public final /* synthetic */ int f72942a;
 
     /* renamed from: b */
-    public final long f71139b;
+    public final /* synthetic */ long f72943b;
 
     /* renamed from: c */
-    public final int f71140c;
+    public final /* synthetic */ int f72944c;
 
     /* renamed from: d */
-    public final long f71141d;
+    public final /* synthetic */ Object f72945d;
 
-    /* renamed from: e */
-    public final int f71142e;
-
-    /* renamed from: f */
-    public final long f71143f;
-
-    /* renamed from: g */
-    public final boolean f71144g;
-
-    /* renamed from: h */
-    public final boolean f71145h;
-
-    public tq2(long j, long j2, int i, int i2, boolean z, boolean z2) {
-        this.f71138a = j;
-        this.f71139b = j2;
-        this.f71140c = i2 == -1 ? 1 : i2;
-        this.f71142e = i;
-        this.f71144g = z;
-        this.f71145h = z2;
-        if (j == -1) {
-            this.f71141d = -1L;
-            this.f71143f = -9223372036854775807L;
-        } else {
-            long j3 = j - j2;
-            this.f71141d = j3;
-            this.f71143f = ((Math.max(0L, j3) << 3) * 1000000) / i;
-        }
+    public /* synthetic */ tq2(int i, long j, String str, int i2) {
+        this.f72942a = i;
+        this.f72943b = j;
+        this.f72944c = i2;
+        this.f72945d = str;
     }
 
-    @Override // p000.ow9
-    /* renamed from: d */
-    public final boolean mo472d() {
-        return this.f71141d != -1 || this.f71144g;
-    }
-
-    @Override // p000.ow9
-    /* renamed from: e */
-    public final boolean mo473e() {
-        return this.f71145h;
-    }
-
-    @Override // p000.ow9
-    /* renamed from: f */
-    public nw9 mo474f(long j) {
-        long j2 = this.f71141d;
-        long j3 = this.f71139b;
-        if (j2 == -1 && !this.f71144g) {
-            qw9 qw9Var = new qw9(0L, j3);
-            return new nw9(qw9Var, qw9Var);
-        }
-        int i = this.f71142e;
-        long j4 = this.f71140c;
-        long j5 = (((i * j) / 8000000) / j4) * j4;
-        if (j2 != -1) {
-            j5 = Math.min(j5, j2 - j4);
-        }
-        long max = Math.max(j5, 0L) + j3;
-        long max2 = ((Math.max(0L, max - j3) << 3) * 1000000) / i;
-        qw9 qw9Var2 = new qw9(max2, max);
-        if (j2 != -1 && max2 < j) {
-            long j6 = max + j4;
-            if (j6 < this.f71138a) {
-                return new nw9(qw9Var2, new qw9(((Math.max(0L, j6 - j3) << 3) * 1000000) / i, j6));
+    /* renamed from: a */
+    public final void m28082a(k4b k4bVar, boolean z) {
+        String str;
+        r4b r4bVar = (r4b) this.f72945d;
+        String[] strArr = new String[1];
+        boolean[] zArr = new boolean[1];
+        int i = this.f72942a;
+        iq2 iq2Var = null;
+        if (!z && k4bVar != null && k4bVar.f36131a != null) {
+            long elapsedRealtime = SystemClock.elapsedRealtime();
+            try {
+                iq2Var = DictationAsr.m20369C(k4bVar.f36131a, strArr, zArr);
+            } catch (Throwable th) {
+                u94.m28730e("Dictation: captions: can't hear the video", th);
             }
+            StringBuilder m15367l = lbb.m15367l(i, "Dictation: captions: chunk ", " heard in ");
+            m15367l.append(SystemClock.elapsedRealtime() - elapsedRealtime);
+            m15367l.append(" ms (decoded in ");
+            m15367l.append(elapsedRealtime - this.f72943b);
+            m15367l.append(" ms): ");
+            if (iq2Var != null) {
+                StringBuilder sb = new StringBuilder();
+                sb.append(iq2Var);
+                sb.append(zArr[0] ? "" : ", unsure");
+                str = sb.toString();
+            } else {
+                str = strArr[0];
+                if (str == null) {
+                    str = "no verdict";
+                }
+            }
+            kx8.m14961s(str, m15367l);
         }
-        return new nw9(qw9Var2, qw9Var2);
+        AbstractC0361gm.m8909h3(new vc7(r4bVar, i, z, this.f72944c, iq2Var, zArr, k4bVar, strArr));
     }
 
-    @Override // p000.ow9
-    /* renamed from: h */
-    public long mo475h() {
-        return this.f71143f;
+    @Override // com.google.android.gms.tasks.OnFailureListener
+    public final void onFailure(Exception exc) {
+        ConnectionsManager.lambda$onIntegrityCheckClassic$23(this.f72942a, this.f72943b, this.f72944c, (String) this.f72945d, exc);
+    }
+
+    @Override // com.google.android.gms.tasks.OnSuccessListener
+    public final void onSuccess(Object obj) {
+        ConnectionsManager.lambda$onIntegrityCheckClassic$22(this.f72942a, this.f72943b, this.f72944c, (String) this.f72945d, (IntegrityTokenResponse) obj);
+    }
+
+    public /* synthetic */ tq2(r4b r4bVar, int i, long j, int i2) {
+        this.f72945d = r4bVar;
+        this.f72942a = i;
+        this.f72943b = j;
+        this.f72944c = i2;
     }
 }

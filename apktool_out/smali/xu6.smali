@@ -1,125 +1,261 @@
-.class public final synthetic Lxu6;
+.class public Lxu6;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final a:Landroid/media/session/MediaSession;
 
-.field public final synthetic b:Lrv6;
+.field public final b:Lwu6;
 
-.field public final synthetic c:Landroid/os/IBinder;
+.field public final c:Lgv6;
+
+.field public final d:Ljava/lang/Object;
+
+.field public final e:Landroid/os/Bundle;
+
+.field public final f:Landroid/os/RemoteCallbackList;
+
+.field public g:Lff8;
+
+.field public h:Ljava/util/ArrayList;
+
+.field public i:Lir6;
+
+.field public j:B
+
+.field public k:I
+
+.field public l:Luu6;
+
+.field public m:Lhw6;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lrv6;Landroid/os/IBinder;B)V
-    .locals 0
+.method public constructor <init>(Landroid/content/Context;Ljava/lang/String;Landroid/os/Bundle;)V
+    .locals 2
 
     .line 1
-    iput-byte p3, p0, Lxu6;->a:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lxu6;->b:Lrv6;
-
     .line 4
+    new-instance v0, Ljava/lang/Object;
+
     .line 5
-    iput-object p2, p0, Lxu6;->c:Landroid/os/IBinder;
-
     .line 6
-    .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
+    .line 7
     .line 8
     .line 9
+    iput-object v0, p0, Lxu6;->d:Ljava/lang/Object;
+
     .line 10
+    .line 11
+    new-instance v0, Landroid/os/RemoteCallbackList;
+
+    .line 12
+    .line 13
+    invoke-direct {v0}, Landroid/os/RemoteCallbackList;-><init>()V
+
+    .line 14
+    .line 15
+    .line 16
+    iput-object v0, p0, Lxu6;->f:Landroid/os/RemoteCallbackList;
+
+    .line 17
+    .line 18
+    invoke-virtual {p0, p1, p2, p3}, Lxu6;->a(Landroid/content/Context;Ljava/lang/String;Landroid/os/Bundle;)Landroid/media/session/MediaSession;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object p1
+
+    .line 22
+    iput-object p1, p0, Lxu6;->a:Landroid/media/session/MediaSession;
+
+    .line 23
+    .line 24
+    new-instance p2, Lwu6;
+
+    .line 25
+    .line 26
+    invoke-direct {p2, p0}, Lwu6;-><init>(Lxu6;)V
+
+    .line 27
+    .line 28
+    .line 29
+    iput-object p2, p0, Lxu6;->b:Lwu6;
+
+    .line 30
+    .line 31
+    new-instance v0, Lgv6;
+
+    .line 32
+    .line 33
+    invoke-virtual {p1}, Landroid/media/session/MediaSession;->getSessionToken()Landroid/media/session/MediaSession$Token;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object v1
+
+    .line 37
+    invoke-direct {v0, v1, p2}, Lgv6;-><init>(Landroid/media/session/MediaSession$Token;Lwu6;)V
+
+    .line 38
+    .line 39
+    .line 40
+    iput-object v0, p0, Lxu6;->c:Lgv6;
+
+    .line 41
+    .line 42
+    iput-object p3, p0, Lxu6;->e:Landroid/os/Bundle;
+
+    .line 43
+    .line 44
+    const/4 p0, 0x3
+
+    .line 45
+    invoke-virtual {p1, p0}, Landroid/media/session/MediaSession;->setFlags(I)V
+
+    .line 46
+    .line 47
+    .line 48
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 2
+.method public a(Landroid/content/Context;Ljava/lang/String;Landroid/os/Bundle;)Landroid/media/session/MediaSession;
+    .locals 0
 
     .line 1
-    iget-byte v0, p0, Lxu6;->a:B
+    new-instance p0, Landroid/media/session/MediaSession;
 
     .line 2
     .line 3
-    iget-object v1, p0, Lxu6;->c:Landroid/os/IBinder;
+    invoke-direct {p0, p1, p2}, Landroid/media/session/MediaSession;-><init>(Landroid/content/Context;Ljava/lang/String;)V
 
     .line 4
     .line 5
-    iget-object p0, p0, Lxu6;->b:Lrv6;
-
     .line 6
+    return-object p0
+.end method
+
+.method public final b()Luu6;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lxu6;->d:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    monitor-enter v0
+
+    .line 4
+    :try_start_0
+    iget-object p0, p0, Lxu6;->l:Luu6;
+
+    .line 5
+    .line 6
+    monitor-exit v0
+
     .line 7
-    packed-switch v0, :pswitch_data_0
+    return-object p0
 
     .line 8
+    :goto_0
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
     .line 9
+    throw p0
+
     .line 10
-    iget-object p0, p0, Lrv6;->b:Lot6;
+    :catchall_0
+    move-exception p0
 
     .line 11
-    .line 12
-    invoke-virtual {p0, v1}, Lot6;->P(Ljava/lang/Object;)Lts6;
+    goto :goto_0
+.end method
 
-    .line 13
-    .line 14
-    .line 15
-    move-result-object v0
+.method public c()Lhw6;
+    .locals 1
 
-    .line 16
-    if-eqz v0, :cond_0
+    .line 1
+    iget-object v0, p0, Lxu6;->d:Ljava/lang/Object;
 
-    .line 17
-    .line 18
-    invoke-virtual {p0, v0}, Lot6;->w(Lts6;)V
+    .line 2
+    .line 3
+    monitor-enter v0
 
-    .line 19
-    .line 20
-    .line 21
-    :cond_0
+    .line 4
+    :try_start_0
+    iget-object p0, p0, Lxu6;->m:Lhw6;
+
+    .line 5
+    .line 6
+    monitor-exit v0
+
+    .line 7
+    return-object p0
+
+    .line 8
+    :goto_0
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 9
+    throw p0
+
+    .line 10
+    :catchall_0
+    move-exception p0
+
+    .line 11
+    goto :goto_0
+.end method
+
+.method public d(Lhw6;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lxu6;->d:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    monitor-enter v0
+
+    .line 4
+    :try_start_0
+    iput-object p1, p0, Lxu6;->m:Lhw6;
+
+    .line 5
+    .line 6
+    monitor-exit v0
+
+    .line 7
     return-void
 
-    .line 22
-    :pswitch_0
-    iget-object p0, p0, Lrv6;->b:Lot6;
+    .line 8
+    :goto_0
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 23
-    .line 24
-    invoke-virtual {p0}, Lot6;->E0()V
+    .line 9
+    throw p0
 
-    .line 25
-    .line 26
-    .line 27
-    invoke-virtual {p0, v1}, Lot6;->P(Ljava/lang/Object;)Lts6;
+    .line 10
+    :catchall_0
+    move-exception p0
 
-    .line 28
-    .line 29
-    .line 30
-    move-result-object v0
-
-    .line 31
-    if-eqz v0, :cond_1
-
-    .line 32
-    .line 33
-    invoke-virtual {p0, v0}, Lot6;->k0(Lts6;)V
-
-    .line 34
-    .line 35
-    .line 36
-    :cond_1
-    return-void
-
-    .line 37
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 11
+    goto :goto_0
 .end method

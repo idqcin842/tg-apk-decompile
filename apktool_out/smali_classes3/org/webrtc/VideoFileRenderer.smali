@@ -1,6 +1,6 @@
 .class public Lorg/webrtc/VideoFileRenderer;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Lorg/webrtc/VideoSink;
@@ -302,7 +302,7 @@
 
     .line 136
     .line 137
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 138
     .line 139
@@ -583,7 +583,7 @@
 
     .line 70
     .line 71
-    invoke-static {v0, p0}, Lxub;->k(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v0, p0}, Lwye;->f(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 72
     .line 73
@@ -780,7 +780,7 @@
 
     .line 91
     .line 92
-    invoke-static {p1, p0}, Lxub;->k(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {p1, p0}, Lwye;->f(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 93
     .line 94
@@ -1019,15 +1019,15 @@
 
     .line 99
     .line 100
-    new-instance v2, Lzob;
+    new-instance v2, Lz4b;
 
     .line 101
     .line 102
-    const/16 v3, 0xd
+    const/16 v3, 0x1a
 
     .line 103
     .line 104
-    invoke-direct {v2, p0, v1, p1, v3}, Lzob;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v2, p0, v1, p1, v3}, Lz4b;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 105
     .line 106
@@ -1055,24 +1055,23 @@
 
     .line 5
     .line 6
-    new-instance v1, Lpvb;
+    new-instance v1, Leye;
 
     .line 7
     .line 8
-    const/16 v2, 0x19
+    const/4 v2, 0x4
 
     .line 9
-    .line 10
-    invoke-direct {v1, p0, p1, v2}, Lpvb;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v1, p0, p1, v2}, Leye;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
+    .line 10
     .line 11
     .line 12
-    .line 13
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
+    .line 13
     .line 14
     .line 15
-    .line 16
     return-void
 .end method
 
@@ -1096,95 +1095,94 @@
 
     .line 8
     .line 9
-    new-instance v2, Lpvb;
+    new-instance v2, Leye;
 
     .line 10
     .line 11
-    const/16 v3, 0x1a
+    const/4 v3, 0x5
 
     .line 12
-    .line 13
-    invoke-direct {v2, p0, v0, v3}, Lpvb;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v2, p0, v0, v3}, Leye;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
+    .line 13
     .line 14
     .line 15
-    .line 16
     invoke-virtual {v1, v2}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
+    .line 16
     .line 17
     .line 18
-    .line 19
     invoke-static {v0}, Lorg/webrtc/ThreadUtils;->awaitUninterruptibly(Ljava/util/concurrent/CountDownLatch;)V
 
+    .line 19
     .line 20
     .line 21
-    .line 22
     iget-object v0, p0, Lorg/webrtc/VideoFileRenderer;->fileThreadHandler:Landroid/os/Handler;
 
+    .line 22
     .line 23
+    new-instance v1, Laoe;
+
     .line 24
-    new-instance v1, Lgnb;
-
     .line 25
+    const/16 v2, 0x9
+
     .line 26
-    const/16 v2, 0x13
-
     .line 27
-    .line 28
-    invoke-direct {v1, p0, v2}, Lgnb;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v1, p0, v2}, Laoe;-><init>(Ljava/lang/Object;B)V
 
+    .line 28
     .line 29
     .line 30
-    .line 31
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
+    .line 31
     .line 32
     .line 33
-    .line 34
     :try_start_0
     iget-object p0, p0, Lorg/webrtc/VideoFileRenderer;->fileThread:Landroid/os/HandlerThread;
 
+    .line 34
     .line 35
-    .line 36
     invoke-virtual {p0}, Ljava/lang/Thread;->join()V
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
 
+    .line 36
     .line 37
     .line 38
-    .line 39
     return-void
 
-    .line 40
+    .line 39
     :catch_0
     move-exception p0
 
-    .line 41
+    .line 40
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
+    .line 41
     .line 42
     .line 43
-    .line 44
     move-result-object v0
 
-    .line 45
+    .line 44
     invoke-virtual {v0}, Ljava/lang/Thread;->interrupt()V
 
+    .line 45
     .line 46
     .line 47
-    .line 48
     const-string v0, "VideoFileRenderer"
 
+    .line 48
     .line 49
-    .line 50
     const-string v1, "Interrupted while waiting for the write to disk to complete."
 
+    .line 50
     .line 51
-    .line 52
     invoke-static {v0, v1, p0}, Lorg/webrtc/Logging;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
+    .line 52
     .line 53
     .line 54
-    .line 55
     return-void
 .end method

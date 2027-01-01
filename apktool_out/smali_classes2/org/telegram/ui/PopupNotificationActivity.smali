@@ -1,79 +1,79 @@
 .class public Lorg/telegram/ui/PopupNotificationActivity;
 .super Landroid/app/Activity;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lvk7;
+.implements Ltm7;
 
 
 # static fields
-.field public static final synthetic c0:I
+.field public static final synthetic f0:I
 
 
 # instance fields
-.field public E:Landroid/widget/LinearLayout;
+.field public H:Landroid/widget/LinearLayout;
 
-.field public F:Lsg8;
+.field public I:Lli8;
 
-.field public final G:Ljava/util/ArrayList;
+.field public final J:Ljava/util/ArrayList;
 
-.field public final H:Ljava/util/ArrayList;
+.field public final K:Ljava/util/ArrayList;
 
-.field public final I:Ljava/util/ArrayList;
+.field public final L:Ljava/util/ArrayList;
 
-.field public J:Landroid/view/VelocityTracker;
+.field public M:Landroid/view/VelocityTracker;
 
-.field public final K:[Lkya;
+.field public final N:[Lwya;
 
-.field public L:I
+.field public O:I
 
-.field public M:I
+.field public P:I
 
-.field public N:Lorg/telegram/tgnet/TLRPC$User;
+.field public Q:Lioc;
 
-.field public O:Lorg/telegram/tgnet/TLRPC$Chat;
+.field public R:Lkjb;
 
-.field public P:Z
+.field public S:Z
 
-.field public Q:Ljava/lang/CharSequence;
+.field public T:Ljava/lang/CharSequence;
 
-.field public R:Lw07;
+.field public U:Lh27;
 
-.field public final S:[Lw07;
+.field public final V:[Lh27;
 
-.field public T:I
+.field public W:I
 
-.field public U:Landroid/os/PowerManager$WakeLock;
-
-.field public V:Z
-
-.field public W:J
-
-.field public X:F
+.field public X:Landroid/os/PowerManager$WakeLock;
 
 .field public Y:Z
 
-.field public Z:Ljava/lang/Runnable;
+.field public Z:J
 
 .field public a:Lorg/telegram/ui/ActionBar/a;
 
-.field public a0:Z
+.field public a0:F
 
 .field public b:Lorg/telegram/ui/Components/ChatActivityEnterView;
 
-.field public final b0:Ljava/util/ArrayList;
+.field public b0:Z
 
-.field public c:Lqb0;
+.field public c:Lmc0;
+
+.field public c0:Ljava/lang/Runnable;
 
 .field public d:Landroid/widget/TextView;
 
+.field public d0:Z
+
 .field public e:Landroid/widget/TextView;
+
+.field public final e0:Ljava/util/ArrayList;
 
 .field public f:Landroid/widget/FrameLayout;
 
 .field public h:Landroid/widget/TextView;
 
-.field public n:Ljy5;
+.field public n:Lxp5;
 
 .field public r:Landroid/view/ViewGroup;
 
@@ -105,7 +105,7 @@
     .line 7
     .line 8
     .line 9
-    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->G:Ljava/util/ArrayList;
+    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->J:Ljava/util/ArrayList;
 
     .line 10
     .line 11
@@ -118,7 +118,7 @@
     .line 14
     .line 15
     .line 16
-    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->H:Ljava/util/ArrayList;
+    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->K:Ljava/util/ArrayList;
 
     .line 17
     .line 18
@@ -131,66 +131,66 @@
     .line 21
     .line 22
     .line 23
-    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->I:Ljava/util/ArrayList;
+    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->L:Ljava/util/ArrayList;
 
     .line 24
     .line 25
     const/4 v0, 0x0
 
     .line 26
-    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->J:Landroid/view/VelocityTracker;
+    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->M:Landroid/view/VelocityTracker;
 
     .line 27
     .line 28
     const/4 v1, 0x5
 
     .line 29
-    new-array v1, v1, [Lkya;
+    new-array v1, v1, [Lwya;
 
     .line 30
     .line 31
-    iput-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->K:[Lkya;
+    iput-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->N:[Lwya;
 
     .line 32
     .line 33
     const/4 v1, -0x1
 
     .line 34
-    iput v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->M:I
+    iput v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->P:I
 
     .line 35
     .line 36
     const/4 v1, 0x0
 
     .line 37
-    iput-boolean v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->P:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->S:Z
 
     .line 38
     .line 39
-    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 40
     .line 41
     const/4 v2, 0x3
 
     .line 42
-    new-array v2, v2, [Lw07;
+    new-array v2, v2, [Lh27;
 
     .line 43
     .line 44
-    iput-object v2, p0, Lorg/telegram/ui/PopupNotificationActivity;->S:[Lw07;
+    iput-object v2, p0, Lorg/telegram/ui/PopupNotificationActivity;->V:[Lh27;
 
     .line 45
     .line 46
-    iput v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->T:I
+    iput v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->W:I
 
     .line 47
     .line 48
-    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Landroid/os/PowerManager$WakeLock;
+    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->X:Landroid/os/PowerManager$WakeLock;
 
     .line 49
     .line 50
-    iput-boolean v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->V:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->Y:Z
 
     .line 51
     .line 52
@@ -198,7 +198,7 @@
 
     .line 53
     .line 54
-    iput-wide v2, p0, Lorg/telegram/ui/PopupNotificationActivity;->W:J
+    iput-wide v2, p0, Lorg/telegram/ui/PopupNotificationActivity;->Z:J
 
     .line 55
     .line 56
@@ -206,15 +206,15 @@
 
     .line 57
     .line 58
-    iput v2, p0, Lorg/telegram/ui/PopupNotificationActivity;->X:F
+    iput v2, p0, Lorg/telegram/ui/PopupNotificationActivity;->a0:F
 
     .line 59
     .line 60
-    iput-boolean v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->Y:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->b0:Z
 
     .line 61
     .line 62
-    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->Z:Ljava/lang/Runnable;
+    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->c0:Ljava/lang/Runnable;
 
     .line 63
     .line 64
@@ -227,7 +227,7 @@
     .line 67
     .line 68
     .line 69
-    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->b0:Ljava/util/ArrayList;
+    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->e0:Ljava/util/ArrayList;
 
     .line 70
     .line 71
@@ -240,7 +240,7 @@
     .locals 3
 
     .line 1
-    sget-object v0, Lnl;->q:Landroid/graphics/Point;
+    sget-object v0, Lgm;->q:Landroid/graphics/Point;
 
     .line 2
     .line 3
@@ -252,7 +252,7 @@
 
     .line 6
     .line 7
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 8
     .line 9
@@ -478,7 +478,7 @@
     .line 114
     .line 115
     :cond_7
-    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->E:Landroid/widget/LinearLayout;
+    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->H:Landroid/widget/LinearLayout;
 
     .line 116
     .line 117
@@ -498,7 +498,7 @@
     .line 123
     .line 124
     :cond_8
-    iget-object p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->n:Ljy5;
+    iget-object p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->n:Lxp5;
 
     .line 125
     .line 126
@@ -514,7 +514,7 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 2
     .line 3
@@ -522,11 +522,11 @@
 
     .line 4
     .line 5
-    iget v0, v0, Lw07;->K1:I
+    iget v0, v0, Lh27;->K1:I
 
     .line 6
     .line 7
-    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->O:Lorg/telegram/tgnet/TLRPC$Chat;
+    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lkjb;
 
     .line 8
     .line 9
@@ -534,7 +534,7 @@
 
     .line 10
     .line 11
-    invoke-static {v0}, Ld97;->s1(I)Ld97;
+    invoke-static {v0}, Lra7;->w1(I)Lra7;
 
     .line 12
     .line 13
@@ -542,11 +542,11 @@
     move-result-object v0
 
     .line 15
-    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->O:Lorg/telegram/tgnet/TLRPC$Chat;
+    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lkjb;
 
     .line 16
     .line 17
-    iget-wide v1, v1, Lorg/telegram/tgnet/TLRPC$Chat;->id:J
+    iget-wide v1, v1, Lkjb;->id:J
 
     .line 18
     .line 19
@@ -558,7 +558,7 @@
     move-result-object v1
 
     .line 23
-    invoke-virtual {v0, v1}, Ld97;->M0(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$Chat;
+    invoke-virtual {v0, v1}, Lra7;->O0(Ljava/lang/Long;)Lkjb;
 
     .line 24
     .line 25
@@ -570,11 +570,11 @@
 
     .line 28
     .line 29
-    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->O:Lorg/telegram/tgnet/TLRPC$Chat;
+    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lkjb;
 
     .line 30
     .line 31
-    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->c:Lqb0;
+    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->c:Lmc0;
 
     .line 32
     .line 33
@@ -582,24 +582,24 @@
 
     .line 34
     .line 35
-    new-instance v1, Le90;
+    new-instance v1, Lca0;
 
     .line 36
     .line 37
-    iget-object v2, p0, Lorg/telegram/ui/PopupNotificationActivity;->O:Lorg/telegram/tgnet/TLRPC$Chat;
+    iget-object v2, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lkjb;
 
     .line 38
     .line 39
-    invoke-direct {v1, v2}, Le90;-><init>(Lorg/telegram/tgnet/TLRPC$Chat;)V
+    invoke-direct {v1, v2}, Lca0;-><init>(Lkjb;)V
 
     .line 40
     .line 41
     .line 42
-    iget-object p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->c:Lqb0;
+    iget-object p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->c:Lmc0;
 
     .line 43
     .line 44
-    invoke-virtual {p0, v0, v1}, Lqb0;->g(Lorg/telegram/tgnet/TLObject;Le90;)V
+    invoke-virtual {p0, v0, v1}, Lmc0;->g(Lorg/telegram/tgnet/TLObject;Lca0;)V
 
     .line 45
     .line 46
@@ -608,7 +608,7 @@
 
     .line 48
     :cond_0
-    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->N:Lorg/telegram/tgnet/TLRPC$User;
+    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->Q:Lioc;
 
     .line 49
     .line 50
@@ -616,7 +616,7 @@
 
     .line 51
     .line 52
-    invoke-static {v0}, Ld97;->s1(I)Ld97;
+    invoke-static {v0}, Lra7;->w1(I)Lra7;
 
     .line 53
     .line 54
@@ -624,11 +624,11 @@
     move-result-object v0
 
     .line 56
-    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->N:Lorg/telegram/tgnet/TLRPC$User;
+    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->Q:Lioc;
 
     .line 57
     .line 58
-    iget-wide v1, v1, Lorg/telegram/tgnet/TLRPC$User;->id:J
+    iget-wide v1, v1, Lioc;->id:J
 
     .line 59
     .line 60
@@ -640,7 +640,7 @@
     move-result-object v1
 
     .line 64
-    invoke-virtual {v0, v1}, Ld97;->X1(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$User;
+    invoke-virtual {v0, v1}, Lra7;->b2(Ljava/lang/Long;)Lioc;
 
     .line 65
     .line 66
@@ -652,11 +652,11 @@
 
     .line 69
     .line 70
-    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->N:Lorg/telegram/tgnet/TLRPC$User;
+    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->Q:Lioc;
 
     .line 71
     .line 72
-    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->c:Lqb0;
+    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->c:Lmc0;
 
     .line 73
     .line 74
@@ -664,27 +664,27 @@
 
     .line 75
     .line 76
-    new-instance v1, Le90;
+    new-instance v1, Lca0;
 
     .line 77
     .line 78
-    iget-object v2, p0, Lorg/telegram/ui/PopupNotificationActivity;->N:Lorg/telegram/tgnet/TLRPC$User;
+    iget-object v2, p0, Lorg/telegram/ui/PopupNotificationActivity;->Q:Lioc;
 
     .line 79
     .line 80
     const/4 v3, 0x0
 
     .line 81
-    invoke-direct {v1, v3, v2}, Le90;-><init>(ILorg/telegram/tgnet/TLRPC$User;)V
+    invoke-direct {v1, v3, v2}, Lca0;-><init>(ILioc;)V
 
     .line 82
     .line 83
     .line 84
-    iget-object p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->c:Lqb0;
+    iget-object p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->c:Lmc0;
 
     .line 85
     .line 86
-    invoke-virtual {p0, v0, v1}, Lqb0;->g(Lorg/telegram/tgnet/TLObject;Le90;)V
+    invoke-virtual {p0, v0, v1}, Lmc0;->g(Lorg/telegram/tgnet/TLObject;Lca0;)V
 
     .line 87
     .line 88
@@ -697,7 +697,7 @@
     .locals 6
 
     .line 1
-    iget-boolean v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->V:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->Y:Z
 
     .line 2
     .line 3
@@ -705,7 +705,7 @@
 
     .line 4
     .line 5
-    iget-wide v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->W:J
+    iget-wide v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->Z:J
 
     .line 6
     .line 7
@@ -735,11 +735,11 @@
     const/4 v0, 0x0
 
     .line 19
-    iput-boolean v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->V:Z
+    iput-boolean v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->Y:Z
 
     .line 20
     .line 21
-    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->Z:Ljava/lang/Runnable;
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->c0:Ljava/lang/Runnable;
 
     .line 22
     .line 23
@@ -755,12 +755,12 @@
     const/4 v0, 0x0
 
     .line 29
-    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->Z:Ljava/lang/Runnable;
+    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->c0:Ljava/lang/Runnable;
 
     .line 30
     .line 31
     :cond_0
-    iget-boolean p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->V:Z
+    iget-boolean p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->Y:Z
 
     .line 32
     .line 33
@@ -787,14 +787,14 @@
     move-result-object v0
 
     .line 9
-    new-instance v1, Lug8;
+    new-instance v1, Lni8;
 
     .line 10
     .line 11
     const/4 v2, 0x0
 
     .line 12
-    invoke-direct {v1, p0, v2}, Lug8;-><init>(Lorg/telegram/ui/PopupNotificationActivity;B)V
+    invoke-direct {v1, p0, v2}, Lni8;-><init>(Lorg/telegram/ui/PopupNotificationActivity;B)V
 
     .line 13
     .line 14
@@ -805,7 +805,7 @@
     .line 17
     .line 18
     :cond_0
-    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->n:Ljy5;
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->n:Lxp5;
 
     .line 19
     .line 20
@@ -821,14 +821,14 @@
     move-result-object v0
 
     .line 26
-    new-instance v1, Lug8;
+    new-instance v1, Lni8;
 
     .line 27
     .line 28
     const/4 v2, 0x1
 
     .line 29
-    invoke-direct {v1, p0, v2}, Lug8;-><init>(Lorg/telegram/ui/PopupNotificationActivity;B)V
+    invoke-direct {v1, p0, v2}, Lni8;-><init>(Lorg/telegram/ui/PopupNotificationActivity;B)V
 
     .line 30
     .line 31
@@ -858,7 +858,7 @@
     move-result-object v0
 
     .line 7
-    sget v1, Lzk7;->I2:I
+    sget v1, Lxm7;->I2:I
 
     .line 8
     .line 9
@@ -866,7 +866,7 @@
 
     .line 10
     .line 11
-    iget p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->M:I
+    iget p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->P:I
 
     .line 12
     .line 13
@@ -888,7 +888,7 @@
 
     .line 22
     :cond_0
-    sget v1, Lzk7;->i4:I
+    sget v1, Lxm7;->m4:I
 
     .line 23
     .line 24
@@ -905,7 +905,7 @@
 
     .line 28
     .line 29
-    iget-boolean p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->a0:Z
+    iget-boolean p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->d0:Z
 
     .line 30
     .line 31
@@ -913,7 +913,7 @@
 
     .line 32
     .line 33
-    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->b0:Ljava/util/ArrayList;
+    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->e0:Ljava/util/ArrayList;
 
     .line 34
     .line 35
@@ -933,7 +933,7 @@
 
     .line 41
     .line 42
-    invoke-static {p2}, Le7c;->h(I)Le7c;
+    invoke-static {p2}, Lsue;->h(I)Lsue;
 
     .line 43
     .line 44
@@ -941,7 +941,7 @@
     move-result-object p3
 
     .line 46
-    invoke-virtual {p3}, Le7c;->o()Z
+    invoke-virtual {p3}, Lsue;->o()Z
 
     .line 47
     .line 48
@@ -953,7 +953,7 @@
 
     .line 51
     .line 52
-    invoke-static {p2}, Lxm7;->n(I)Lxm7;
+    invoke-static {p2}, Lwo7;->n(I)Lwo7;
 
     .line 53
     .line 54
@@ -961,7 +961,7 @@
     move-result-object p3
 
     .line 56
-    iget-object p3, p3, Lxm7;->w:Ljava/util/ArrayList;
+    iget-object p3, p3, Lwo7;->w:Ljava/util/ArrayList;
 
     .line 57
     .line 58
@@ -1004,7 +1004,7 @@
 
     .line 75
     .line 76
-    iget p3, p0, Lorg/telegram/ui/PopupNotificationActivity;->T:I
+    iget p3, p0, Lorg/telegram/ui/PopupNotificationActivity;->W:I
 
     .line 77
     .line 78
@@ -1097,12 +1097,12 @@
     move-result-object p3
 
     .line 116
-    check-cast p3, Lw07;
+    check-cast p3, Lh27;
 
     .line 117
     .line 118
     :goto_3
-    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->S:[Lw07;
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->V:[Lh27;
 
     .line 119
     .line 120
@@ -1135,7 +1135,7 @@
 
     .line 132
     .line 133
-    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 134
     .line 135
@@ -1143,7 +1143,7 @@
 
     .line 136
     .line 137
-    iget p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->M:I
+    iget p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->P:I
 
     .line 138
     .line 139
@@ -1167,7 +1167,7 @@
     move-result p1
 
     .line 149
-    sget p2, Ld97;->w5:I
+    sget p2, Lra7;->A5:I
 
     .line 150
     .line 151
@@ -1241,15 +1241,15 @@
 
     .line 184
     .line 185
-    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 186
     .line 187
-    iget p1, p1, Lw07;->K1:I
+    iget p1, p1, Lh27;->K1:I
 
     .line 188
     .line 189
-    invoke-static {p1}, Ld97;->s1(I)Ld97;
+    invoke-static {p1}, Lra7;->w1(I)Lra7;
 
     .line 190
     .line 191
@@ -1257,15 +1257,15 @@
     move-result-object v0
 
     .line 193
-    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 194
     .line 195
-    iget-object p1, p1, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object p1, p1, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 196
     .line 197
-    invoke-static {p1}, Lw07;->B0(Lorg/telegram/tgnet/TLRPC$Message;)J
+    invoke-static {p1}, Lh27;->E0(Lorg/telegram/tgnet/TLRPC$Message;)J
 
     .line 198
     .line 199
@@ -1280,7 +1280,7 @@
     const/4 v5, 0x0
 
     .line 204
-    invoke-virtual/range {v0 .. v5}, Ld97;->C1(JJZ)Ljava/lang/CharSequence;
+    invoke-virtual/range {v0 .. v5}, Lra7;->G1(JJZ)Ljava/lang/CharSequence;
 
     .line 205
     .line 206
@@ -1288,7 +1288,7 @@
     move-result-object p1
 
     .line 208
-    iget-object p2, p0, Lorg/telegram/ui/PopupNotificationActivity;->Q:Ljava/lang/CharSequence;
+    iget-object p2, p0, Lorg/telegram/ui/PopupNotificationActivity;->T:Ljava/lang/CharSequence;
 
     .line 209
     .line 210
@@ -1331,7 +1331,7 @@
 
     .line 227
     :cond_f
-    sget v1, Lzk7;->g2:I
+    sget v1, Lxm7;->g2:I
 
     .line 228
     .line 229
@@ -1347,7 +1347,7 @@
 
     .line 234
     .line 235
-    iget-object p3, p0, Lorg/telegram/ui/PopupNotificationActivity;->n:Ljy5;
+    iget-object p3, p0, Lorg/telegram/ui/PopupNotificationActivity;->n:Lxp5;
 
     .line 236
     .line 237
@@ -1368,7 +1368,7 @@
 
     .line 244
     .line 245
-    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->n:Ljy5;
+    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->n:Lxp5;
 
     .line 246
     .line 247
@@ -1412,11 +1412,11 @@
     move-result-object v1
 
     .line 267
-    check-cast v1, Lpg8;
+    check-cast v1, Lii8;
 
     .line 268
     .line 269
-    invoke-virtual {v1}, Lpg8;->getMessageObject()Lw07;
+    invoke-virtual {v1}, Lii8;->getMessageObject()Lh27;
 
     .line 270
     .line 271
@@ -1428,7 +1428,7 @@
 
     .line 274
     .line 275
-    iget v5, v3, Lw07;->K1:I
+    iget v5, v3, Lh27;->K1:I
 
     .line 276
     .line 277
@@ -1436,7 +1436,7 @@
 
     .line 278
     .line 279
-    invoke-virtual {v3}, Lw07;->f1()I
+    invoke-virtual {v3}, Lh27;->j1()I
 
     .line 280
     .line 281
@@ -1456,7 +1456,7 @@
 
     .line 288
     .line 289
-    invoke-virtual {v1}, Lpg8;->u()V
+    invoke-virtual {v1}, Lii8;->t()V
 
     .line 290
     .line 291
@@ -1473,7 +1473,7 @@
 
     .line 296
     :cond_11
-    sget v1, Lzk7;->f2:I
+    sget v1, Lxm7;->f2:I
 
     .line 297
     .line 298
@@ -1489,7 +1489,7 @@
 
     .line 303
     .line 304
-    iget-object p3, p0, Lorg/telegram/ui/PopupNotificationActivity;->n:Ljy5;
+    iget-object p3, p0, Lorg/telegram/ui/PopupNotificationActivity;->n:Lxp5;
 
     .line 305
     .line 306
@@ -1510,7 +1510,7 @@
 
     .line 313
     .line 314
-    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->n:Ljy5;
+    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->n:Lxp5;
 
     .line 315
     .line 316
@@ -1554,11 +1554,11 @@
     move-result-object v1
 
     .line 336
-    check-cast v1, Lpg8;
+    check-cast v1, Lii8;
 
     .line 337
     .line 338
-    invoke-virtual {v1}, Lpg8;->getMessageObject()Lw07;
+    invoke-virtual {v1}, Lii8;->getMessageObject()Lh27;
 
     .line 339
     .line 340
@@ -1570,7 +1570,7 @@
 
     .line 343
     .line 344
-    iget v5, v3, Lw07;->K1:I
+    iget v5, v3, Lh27;->K1:I
 
     .line 345
     .line 346
@@ -1578,7 +1578,7 @@
 
     .line 347
     .line 348
-    invoke-virtual {v3}, Lw07;->f1()I
+    invoke-virtual {v3}, Lh27;->j1()I
 
     .line 349
     .line 350
@@ -1598,7 +1598,7 @@
 
     .line 357
     .line 358
-    invoke-virtual {v1}, Lpg8;->v()V
+    invoke-virtual {v1}, Lii8;->u()V
 
     .line 359
     .line 360
@@ -1615,7 +1615,7 @@
 
     .line 365
     :cond_13
-    sget p3, Lzk7;->n4:I
+    sget p3, Lxm7;->r4:I
 
     .line 366
     .line 367
@@ -1623,7 +1623,7 @@
 
     .line 368
     .line 369
-    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->n:Ljy5;
+    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->n:Lxp5;
 
     .line 370
     .line 371
@@ -1644,7 +1644,7 @@
 
     .line 378
     .line 379
-    iget-object p2, p0, Lorg/telegram/ui/PopupNotificationActivity;->n:Ljy5;
+    iget-object p2, p0, Lorg/telegram/ui/PopupNotificationActivity;->n:Lxp5;
 
     .line 380
     .line 381
@@ -1722,7 +1722,7 @@
 
     .line 417
     :cond_15
-    sget p3, Lzk7;->M:I
+    sget p3, Lxm7;->M:I
 
     .line 418
     .line 419
@@ -1730,7 +1730,7 @@
 
     .line 420
     .line 421
-    iget p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->M:I
+    iget p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->P:I
 
     .line 422
     .line 423
@@ -1748,7 +1748,7 @@
 .end method
 
 .method public final e(IZ)Landroid/widget/LinearLayout;
-    .locals 19
+    .locals 20
 
     .line 1
     move-object/from16 v0, p0
@@ -1759,7 +1759,7 @@
 
     .line 4
     .line 5
-    iget-object v2, v0, Lorg/telegram/ui/PopupNotificationActivity;->b0:Ljava/util/ArrayList;
+    iget-object v2, v0, Lorg/telegram/ui/PopupNotificationActivity;->e0:Ljava/util/ArrayList;
 
     .line 6
     .line 7
@@ -1852,11 +1852,11 @@
     move-result-object v2
 
     .line 45
-    check-cast v2, Lw07;
+    check-cast v2, Lh27;
 
     .line 46
     .line 47
-    iget-object v7, v2, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v7, v2, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 48
     .line 49
@@ -1864,7 +1864,7 @@
 
     .line 50
     .line 51
-    invoke-static {v7}, Lw07;->B0(Lorg/telegram/tgnet/TLRPC$Message;)J
+    invoke-static {v7}, Lh27;->E0(Lorg/telegram/tgnet/TLRPC$Message;)J
 
     .line 52
     .line 53
@@ -1975,7 +1975,7 @@
 
     .line 103
     .line 104
-    invoke-static {v3, v9}, Lndb;->c(Lorg/telegram/tgnet/tl/TL_keyboard$KeyboardButtonProto;Ljava/lang/Class;)Z
+    invoke-static {v3, v9}, Lh8d;->c(Lorg/telegram/tgnet/tl/TL_keyboard$KeyboardButtonProto;Ljava/lang/Class;)Z
 
     .line 105
     .line 106
@@ -2012,7 +2012,7 @@
 
     .line 119
     :cond_7
-    iget v3, v2, Lw07;->K1:I
+    iget v3, v2, Lh27;->K1:I
 
     .line 120
     .line 121
@@ -2103,7 +2103,7 @@
 
     .line 161
     .line 162
-    invoke-static {v5, v9}, Lndb;->c(Lorg/telegram/tgnet/tl/TL_keyboard$KeyboardButtonProto;Ljava/lang/Class;)Z
+    invoke-static {v5, v9}, Lh8d;->c(Lorg/telegram/tgnet/tl/TL_keyboard$KeyboardButtonProto;Ljava/lang/Class;)Z
 
     .line 163
     .line 164
@@ -2137,18 +2137,18 @@
     .line 178
     .line 179
     .line 180
-    sget v6, Lgkb;->d6:I
+    sget v6, Lw7e;->X5:I
 
     .line 181
     .line 182
-    move-object/from16 p1, v7
+    move-object/from16 v18, v7
 
     .line 183
     .line 184
     const/4 v7, 0x0
 
     .line 185
-    invoke-static {v6, v7, v11}, Lelb;->h(ILckb;Landroid/view/View;)V
+    invoke-static {v6, v7, v11}, Lz8e;->h(ILs7e;Landroid/view/View;)V
 
     .line 186
     .line 187
@@ -2167,15 +2167,15 @@
     .line 194
     .line 195
     .line 196
-    new-instance v6, Lww1;
+    new-instance v6, Li12;
 
     .line 197
     .line 198
-    const/16 v7, 0x15
+    const/16 v7, 0x11
 
     .line 199
     .line 200
-    invoke-direct {v6, v7}, Lww1;-><init>(B)V
+    invoke-direct {v6, v7}, Li12;-><init>(B)V
 
     .line 201
     .line 202
@@ -2189,7 +2189,7 @@
 
     .line 207
     :cond_8
-    move-object/from16 p1, v7
+    move-object/from16 v18, v7
 
     .line 208
     .line 209
@@ -2207,7 +2207,7 @@
 
     .line 215
     .line 216
-    move/from16 v18, v4
+    move/from16 v19, v4
 
     .line 217
     .line 218
@@ -2219,7 +2219,7 @@
     .line 220
     .line 221
     .line 222
-    sget v7, Lgkb;->n6:I
+    sget v7, Lw7e;->h6:I
 
     .line 223
     .line 224
@@ -2230,12 +2230,12 @@
     const/4 v4, 0x0
 
     .line 227
-    invoke-static {v6, v7, v4}, Lelb;->W(Landroid/widget/TextView;ILckb;)V
+    invoke-static {v6, v7, v4}, Lz8e;->W(Landroid/widget/TextView;ILs7e;)V
 
     .line 228
     .line 229
     .line 230
-    invoke-static {}, Lnl;->o()Landroid/graphics/Typeface;
+    invoke-static {}, Lgm;->o()Landroid/graphics/Typeface;
 
     .line 231
     .line 232
@@ -2270,16 +2270,16 @@
     .line 247
     .line 248
     .line 249
-    const/16 v5, 0x11
+    const/16 v7, 0x11
 
     .line 250
     .line 251
-    invoke-virtual {v6, v5}, Landroid/widget/TextView;->setGravity(I)V
+    invoke-virtual {v6, v7}, Landroid/widget/TextView;->setGravity(I)V
 
     .line 252
     .line 253
     .line 254
-    invoke-static/range {v16 .. v16}, Lgkb;->M0(Z)Ltc0;
+    invoke-static/range {v16 .. v16}, Lw7e;->L0(Z)Luk9;
 
     .line 255
     .line 256
@@ -2295,14 +2295,14 @@
     int-to-float v5, v12
 
     .line 262
-    div-float v5, v18, v5
+    div-float v5, v19, v5
 
     .line 263
     .line 264
     const/4 v7, -0x1
 
     .line 265
-    invoke-static {v5, v7, v7}, Lame;->l(FII)Landroid/widget/LinearLayout$LayoutParams;
+    invoke-static {v5, v7, v7}, Lzch;->l(FII)Landroid/widget/LinearLayout$LayoutParams;
 
     .line 266
     .line 267
@@ -2315,11 +2315,11 @@
     .line 270
     .line 271
     .line 272
-    new-instance v5, Lw0;
+    new-instance v5, Lv0;
 
     .line 273
     .line 274
-    invoke-direct {v5, v3, v2}, Lw0;-><init>(ILw07;)V
+    invoke-direct {v5, v3, v2}, Lv0;-><init>(ILh27;)V
 
     .line 275
     .line 276
@@ -2333,7 +2333,7 @@
 
     .line 281
     :cond_9
-    move-object/from16 p1, v7
+    move-object/from16 v18, v7
 
     .line 282
     .line 283
@@ -2342,7 +2342,7 @@
 
     .line 284
     .line 285
-    move-object/from16 v7, p1
+    move-object/from16 v7, v18
 
     .line 286
     .line 287
@@ -2374,7 +2374,7 @@
 
     .line 297
     .line 298
-    sget-object v2, Lnl;->q:Landroid/graphics/Point;
+    sget-object v2, Lgm;->q:Landroid/graphics/Point;
 
     .line 299
     .line 300
@@ -2386,7 +2386,7 @@
 
     .line 303
     .line 304
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 305
     .line 306
@@ -2425,7 +2425,7 @@
 
     .line 322
     .line 323
-    iget v5, v0, Lorg/telegram/ui/PopupNotificationActivity;->T:I
+    iget v5, v0, Lorg/telegram/ui/PopupNotificationActivity;->W:I
 
     .line 324
     .line 325
@@ -2490,7 +2490,7 @@
     .line 352
     :cond_f
     :goto_7
-    iget-object v0, v0, Lorg/telegram/ui/PopupNotificationActivity;->F:Lsg8;
+    iget-object v0, v0, Lorg/telegram/ui/PopupNotificationActivity;->I:Lli8;
 
     .line 353
     .line 354
@@ -2507,7 +2507,7 @@
     .locals 10
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->b0:Ljava/util/ArrayList;
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->e0:Ljava/util/ArrayList;
 
     .line 2
     .line 3
@@ -2537,7 +2537,7 @@
 
     .line 16
     :cond_0
-    iget v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->T:I
+    iget v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->W:I
 
     .line 17
     .line 18
@@ -2555,7 +2555,7 @@
 
     .line 23
     .line 24
-    invoke-virtual {v1}, Lorg/telegram/ui/Components/ChatActivityEnterView;->K0()Z
+    invoke-virtual {v1}, Lorg/telegram/ui/Components/ChatActivityEnterView;->O0()Z
 
     .line 25
     .line 26
@@ -2567,7 +2567,7 @@
 
     .line 29
     .line 30
-    iget-boolean v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->Y:Z
+    iget-boolean v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->b0:Z
 
     .line 31
     .line 32
@@ -2576,7 +2576,7 @@
     .line 33
     .line 34
     :cond_1
-    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 35
     .line 36
@@ -2608,19 +2608,19 @@
     move-result-object v5
 
     .line 49
-    check-cast v5, Lw07;
+    check-cast v5, Lh27;
 
     .line 50
     .line 51
-    iget v6, v5, Lw07;->K1:I
+    iget v6, v5, Lh27;->K1:I
 
     .line 52
     .line 53
-    iget-object v7, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object v7, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 54
     .line 55
-    iget v7, v7, Lw07;->K1:I
+    iget v7, v7, Lh27;->K1:I
 
     .line 56
     .line 57
@@ -2628,11 +2628,11 @@
 
     .line 58
     .line 59
-    iget-object v6, v5, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v6, v5, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 60
     .line 61
-    invoke-static {v6}, Lw07;->B0(Lorg/telegram/tgnet/TLRPC$Message;)J
+    invoke-static {v6}, Lh27;->E0(Lorg/telegram/tgnet/TLRPC$Message;)J
 
     .line 62
     .line 63
@@ -2640,15 +2640,15 @@
     move-result-wide v6
 
     .line 65
-    iget-object v8, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object v8, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 66
     .line 67
-    iget-object v8, v8, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v8, v8, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 68
     .line 69
-    invoke-static {v8}, Lw07;->B0(Lorg/telegram/tgnet/TLRPC$Message;)J
+    invoke-static {v8}, Lh27;->E0(Lorg/telegram/tgnet/TLRPC$Message;)J
 
     .line 70
     .line 71
@@ -2664,7 +2664,7 @@
 
     .line 76
     .line 77
-    invoke-virtual {v5}, Lw07;->f1()I
+    invoke-virtual {v5}, Lh27;->j1()I
 
     .line 78
     .line 79
@@ -2672,11 +2672,11 @@
     move-result v5
 
     .line 81
-    iget-object v6, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object v6, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 82
     .line 83
-    invoke-virtual {v6}, Lw07;->f1()I
+    invoke-virtual {v6}, Lh27;->j1()I
 
     .line 84
     .line 85
@@ -2688,11 +2688,11 @@
 
     .line 88
     .line 89
-    iput v4, p0, Lorg/telegram/ui/PopupNotificationActivity;->T:I
+    iput v4, p0, Lorg/telegram/ui/PopupNotificationActivity;->W:I
 
     .line 90
     .line 91
-    iget-boolean v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->Y:Z
+    iget-boolean v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->b0:Z
 
     .line 92
     .line 93
@@ -2727,7 +2727,7 @@
 
     .line 107
     :cond_2
-    iget v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->T:I
+    iget v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->W:I
 
     .line 108
     .line 109
@@ -2755,7 +2755,7 @@
 
     .line 119
     :cond_4
-    iput v3, p0, Lorg/telegram/ui/PopupNotificationActivity;->T:I
+    iput v3, p0, Lorg/telegram/ui/PopupNotificationActivity;->W:I
 
     .line 120
     .line 121
@@ -2767,11 +2767,11 @@
     move-result-object v1
 
     .line 125
-    check-cast v1, Lw07;
+    check-cast v1, Lh27;
 
     .line 126
     .line 127
-    iput-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iput-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 128
     .line 129
@@ -2786,7 +2786,7 @@
 
     .line 133
     .line 134
-    iget p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->T:I
+    iget p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->W:I
 
     .line 135
     .line 136
@@ -2912,7 +2912,7 @@
     move-result-object v5
 
     .line 29
-    iget-object v6, v0, Lorg/telegram/ui/PopupNotificationActivity;->b0:Ljava/util/ArrayList;
+    iget-object v6, v0, Lorg/telegram/ui/PopupNotificationActivity;->e0:Ljava/util/ArrayList;
 
     .line 30
     .line 31
@@ -3005,15 +3005,15 @@
     move-result-object v6
 
     .line 69
-    check-cast v6, Lw07;
+    check-cast v6, Lh27;
 
     .line 70
     .line 71
-    iget v11, v6, Lw07;->D:I
+    iget v11, v6, Lh27;->D:I
 
     .line 72
     .line 73
-    iget v12, v6, Lw07;->K1:I
+    iget v12, v6, Lh27;->K1:I
 
     .line 74
     .line 75
@@ -3037,7 +3037,7 @@
     .line 83
     .line 84
     :cond_4
-    invoke-virtual {v6}, Lw07;->l4()Z
+    invoke-virtual {v6}, Lh27;->x4()Z
 
     .line 85
     .line 86
@@ -3049,7 +3049,7 @@
 
     .line 89
     .line 90
-    iget-object v2, v0, Lorg/telegram/ui/PopupNotificationActivity;->H:Ljava/util/ArrayList;
+    iget-object v2, v0, Lorg/telegram/ui/PopupNotificationActivity;->K:Ljava/util/ArrayList;
 
     .line 91
     .line 92
@@ -3108,7 +3108,7 @@
     .line 118
     .line 119
     .line 120
-    invoke-static/range {v19 .. v19}, Lnl;->M(F)I
+    invoke-static/range {v19 .. v19}, Lgm;->M(F)I
 
     .line 121
     .line 122
@@ -3116,7 +3116,7 @@
     move-result v11
 
     .line 124
-    invoke-static/range {v19 .. v19}, Lnl;->M(F)I
+    invoke-static/range {v19 .. v19}, Lgm;->M(F)I
 
     .line 125
     .line 126
@@ -3128,7 +3128,7 @@
 
     .line 129
     .line 130
-    invoke-static/range {v19 .. v19}, Lnl;->M(F)I
+    invoke-static/range {v19 .. v19}, Lgm;->M(F)I
 
     .line 131
     .line 132
@@ -3140,7 +3140,7 @@
 
     .line 135
     .line 136
-    invoke-static/range {v19 .. v19}, Lnl;->M(F)I
+    invoke-static/range {v19 .. v19}, Lgm;->M(F)I
 
     .line 137
     .line 138
@@ -3153,7 +3153,7 @@
     .line 141
     .line 142
     .line 143
-    invoke-static/range {v22 .. v22}, Lgkb;->M0(Z)Ltc0;
+    invoke-static/range {v22 .. v22}, Lw7e;->L0(Z)Luk9;
 
     .line 144
     .line 145
@@ -3166,7 +3166,7 @@
     .line 148
     .line 149
     .line 150
-    invoke-static {v15, v7}, Lame;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static {v15, v7}, Lzch;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 151
     .line 152
@@ -3179,11 +3179,11 @@
     .line 155
     .line 156
     .line 157
-    new-instance v10, Lqb0;
+    new-instance v10, Lmc0;
 
     .line 158
     .line 159
-    invoke-direct {v10, v0}, Lqb0;-><init>(Landroid/content/Context;)V
+    invoke-direct {v10, v0}, Lmc0;-><init>(Landroid/content/Context;)V
 
     .line 160
     .line 161
@@ -3193,7 +3193,7 @@
     .line 163
     .line 164
     .line 165
-    invoke-static {v15, v7}, Lame;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static {v15, v7}, Lzch;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 166
     .line 167
@@ -3215,11 +3215,11 @@
     .line 175
     .line 176
     .line 177
-    sget v11, Lgkb;->G6:I
+    sget v11, Lw7e;->A6:I
 
     .line 178
     .line 179
-    invoke-static {v10, v11, v8}, Lelb;->W(Landroid/widget/TextView;ILckb;)V
+    invoke-static {v10, v11, v8}, Lz8e;->W(Landroid/widget/TextView;ILs7e;)V
 
     .line 180
     .line 181
@@ -3250,7 +3250,7 @@
     const/4 v13, -0x2
 
     .line 196
-    invoke-static {v7, v13, v11}, Lame;->e(III)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static {v7, v13, v11}, Lzch;->e(III)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 197
     .line 198
@@ -3276,7 +3276,7 @@
     .line 208
     .line 209
     .line 210
-    new-instance v2, Lrg8;
+    new-instance v2, Lki8;
 
     .line 211
     .line 212
@@ -3284,7 +3284,7 @@
 
     .line 213
     .line 214
-    invoke-direct {v2, v0, v10}, Lrg8;-><init>(Lorg/telegram/ui/PopupNotificationActivity;B)V
+    invoke-direct {v2, v0, v10}, Lki8;-><init>(Lorg/telegram/ui/PopupNotificationActivity;B)V
 
     .line 215
     .line 216
@@ -3318,16 +3318,16 @@
     move-object v11, v4
 
     .line 231
-    check-cast v11, Lqb0;
+    check-cast v11, Lmc0;
 
     .line 232
     .line 233
-    invoke-virtual {v11, v9}, Lqb0;->setAspectFit(Z)V
+    invoke-virtual {v11, v9}, Lmc0;->setAspectFit(Z)V
 
     .line 234
     .line 235
     .line 236
-    iget v4, v6, Lw07;->D:I
+    iget v4, v6, Lh27;->D:I
 
     .line 237
     .line 238
@@ -3339,14 +3339,14 @@
 
     .line 241
     .line 242
-    iget-object v4, v6, Lw07;->p0:Ljava/util/ArrayList;
+    iget-object v4, v6, Lh27;->p0:Ljava/util/ArrayList;
 
     .line 243
     .line 244
     const/4 v10, 0x0
 
     .line 245
-    invoke-static {v10}, Lnl;->Z0(Z)I
+    invoke-static {v10}, Lgm;->b1(Z)I
 
     .line 246
     .line 247
@@ -3354,7 +3354,7 @@
     move-result v13
 
     .line 249
-    invoke-static {v4, v13, v10, v8, v10}, Lb84;->x(Ljava/util/ArrayList;IZLorg/telegram/tgnet/TLRPC$PhotoSize;Z)Lorg/telegram/tgnet/TLRPC$PhotoSize;
+    invoke-static {v4, v13, v10, v8, v10}, Lq94;->y(Ljava/util/ArrayList;IZLorg/telegram/tgnet/TLRPC$PhotoSize;Z)Lorg/telegram/tgnet/TLRPC$PhotoSize;
 
     .line 250
     .line 251
@@ -3362,7 +3362,7 @@
     move-result-object v4
 
     .line 253
-    iget-object v13, v6, Lw07;->p0:Ljava/util/ArrayList;
+    iget-object v13, v6, Lh27;->p0:Ljava/util/ArrayList;
 
     .line 254
     .line 255
@@ -3370,7 +3370,7 @@
 
     .line 256
     .line 257
-    invoke-static {v13, v14, v10, v8, v10}, Lb84;->x(Ljava/util/ArrayList;IZLorg/telegram/tgnet/TLRPC$PhotoSize;Z)Lorg/telegram/tgnet/TLRPC$PhotoSize;
+    invoke-static {v13, v14, v10, v8, v10}, Lq94;->y(Ljava/util/ArrayList;IZLorg/telegram/tgnet/TLRPC$PhotoSize;Z)Lorg/telegram/tgnet/TLRPC$PhotoSize;
 
     .line 258
     .line 259
@@ -3382,7 +3382,7 @@
 
     .line 262
     .line 263
-    iget v13, v6, Lw07;->D:I
+    iget v13, v6, Lh27;->D:I
 
     .line 264
     .line 265
@@ -3390,20 +3390,20 @@
 
     .line 266
     .line 267
-    sget v13, Le7c;->t0:I
+    sget v13, Lsue;->w0:I
 
     .line 268
     .line 269
-    invoke-static {v13}, Lb84;->H(I)Lb84;
+    invoke-static {v13}, Lq94;->I(I)Lq94;
 
     .line 270
     .line 271
     .line 272
-    iget-object v13, v6, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v13, v6, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 273
     .line 274
-    invoke-static {v13, v10, v9}, Lb84;->O(Lorg/telegram/tgnet/TLRPC$Message;ZZ)Ljava/io/File;
+    invoke-static {v13, v10, v9}, Lq94;->P(Lorg/telegram/tgnet/TLRPC$Message;ZZ)Ljava/io/File;
 
     .line 275
     .line 276
@@ -3434,7 +3434,7 @@
 
     .line 287
     :goto_2
-    invoke-virtual {v6}, Lw07;->n5()Z
+    invoke-virtual {v6}, Lh27;->B5()Z
 
     .line 288
     .line 289
@@ -3450,7 +3450,7 @@
 
     .line 294
     .line 295
-    invoke-static {v12}, Lyl3;->q(I)Lyl3;
+    invoke-static {v12}, Lmn3;->q(I)Lmn3;
 
     .line 296
     .line 297
@@ -3458,7 +3458,7 @@
     move-result-object v10
 
     .line 299
-    invoke-virtual {v10, v6}, Lyl3;->d(Lw07;)Z
+    invoke-virtual {v10, v6}, Lmn3;->d(Lh27;)Z
 
     .line 300
     .line 301
@@ -3474,11 +3474,11 @@
 
     .line 306
     .line 307
-    iget-object v4, v6, Lw07;->n0:Lorg/telegram/tgnet/TLObject;
+    iget-object v4, v6, Lh27;->n0:Lorg/telegram/tgnet/TLObject;
 
     .line 308
     .line 309
-    invoke-static {v8, v4}, Lvj5;->f(Lorg/telegram/tgnet/TLRPC$PhotoSize;Lorg/telegram/tgnet/TLObject;)Lvj5;
+    invoke-static {v8, v4}, Lfm5;->f(Lorg/telegram/tgnet/TLRPC$PhotoSize;Lorg/telegram/tgnet/TLObject;)Lfm5;
 
     .line 310
     .line 311
@@ -3503,7 +3503,7 @@
     const/4 v6, 0x0
 
     .line 320
-    invoke-virtual/range {v11 .. v16}, Lqb0;->o(Lvj5;Ljava/lang/String;Ljava/lang/String;Landroid/graphics/drawable/Drawable;Ljava/lang/Object;)V
+    invoke-virtual/range {v11 .. v16}, Lmc0;->o(Lfm5;Ljava/lang/String;Ljava/lang/String;Landroid/graphics/drawable/Drawable;Ljava/lang/Object;)V
 
     .line 321
     .line 322
@@ -3539,11 +3539,11 @@
     const/4 v6, 0x0
 
     .line 332
-    iget-object v12, v10, Lw07;->n0:Lorg/telegram/tgnet/TLObject;
+    iget-object v12, v10, Lh27;->n0:Lorg/telegram/tgnet/TLObject;
 
     .line 333
     .line 334
-    invoke-static {v4, v12}, Lvj5;->f(Lorg/telegram/tgnet/TLRPC$PhotoSize;Lorg/telegram/tgnet/TLObject;)Lvj5;
+    invoke-static {v4, v12}, Lfm5;->f(Lorg/telegram/tgnet/TLRPC$PhotoSize;Lorg/telegram/tgnet/TLObject;)Lfm5;
 
     .line 335
     .line 336
@@ -3551,11 +3551,11 @@
     move-result-object v12
 
     .line 338
-    iget-object v13, v10, Lw07;->n0:Lorg/telegram/tgnet/TLObject;
+    iget-object v13, v10, Lh27;->n0:Lorg/telegram/tgnet/TLObject;
 
     .line 339
     .line 340
-    invoke-static {v8, v13}, Lvj5;->f(Lorg/telegram/tgnet/TLRPC$PhotoSize;Lorg/telegram/tgnet/TLObject;)Lvj5;
+    invoke-static {v8, v13}, Lfm5;->f(Lorg/telegram/tgnet/TLRPC$PhotoSize;Lorg/telegram/tgnet/TLObject;)Lfm5;
 
     .line 341
     .line 342
@@ -3583,7 +3583,7 @@
 
     .line 353
     .line 354
-    invoke-virtual/range {v11 .. v17}, Lqb0;->j(Lvj5;Ljava/lang/String;Lvj5;Ljava/lang/String;ILjava/lang/Object;)V
+    invoke-virtual/range {v11 .. v17}, Lmc0;->i(Lfm5;Ljava/lang/String;Lfm5;Ljava/lang/String;ILjava/lang/Object;)V
 
     .line 355
     .line 356
@@ -3634,7 +3634,7 @@
     .line 375
     .line 376
     .line 377
-    sget v4, Lgba;->R0:I
+    sget v4, Lgca;->S0:I
 
     .line 378
     .line 379
@@ -3650,7 +3650,7 @@
     .line 383
     .line 384
     .line 385
-    iget-object v4, v13, Lw07;->v:Ljava/lang/CharSequence;
+    iget-object v4, v13, Lh27;->v:Ljava/lang/CharSequence;
 
     .line 386
     .line 387
@@ -3682,7 +3682,7 @@
     .line 398
     .line 399
     .line 400
-    iget-object v4, v13, Lw07;->v:Ljava/lang/CharSequence;
+    iget-object v4, v13, Lh27;->v:Ljava/lang/CharSequence;
 
     .line 401
     .line 402
@@ -3699,7 +3699,7 @@
     .line 407
     .line 408
     .line 409
-    iget-object v2, v13, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v2, v13, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 410
     .line 411
@@ -3707,19 +3707,19 @@
 
     .line 412
     .line 413
-    iget-object v2, v2, Lorg/telegram/tgnet/TLRPC$MessageMedia;->geo:Lorg/telegram/tgnet/TLRPC$GeoPoint;
+    iget-object v2, v2, Lorg/telegram/tgnet/TLRPC$MessageMedia;->geo:Lkpb;
 
     .line 414
     .line 415
-    iget-wide v4, v2, Lorg/telegram/tgnet/TLRPC$GeoPoint;->lat:D
+    iget-wide v4, v2, Lkpb;->lat:D
 
     .line 416
     .line 417
-    iget-wide v14, v2, Lorg/telegram/tgnet/TLRPC$GeoPoint;->_long:D
+    iget-wide v14, v2, Lkpb;->_long:D
 
     .line 418
     .line 419
-    invoke-static {v12}, Ld97;->s1(I)Ld97;
+    invoke-static {v12}, Lra7;->w1(I)Lra7;
 
     .line 420
     .line 421
@@ -3727,7 +3727,7 @@
     move-result-object v10
 
     .line 423
-    iget v10, v10, Ld97;->h3:I
+    iget v10, v10, Lra7;->k3:I
 
     .line 424
     .line 425
@@ -3738,7 +3738,7 @@
 
     .line 427
     .line 428
-    sget v4, Lnl;->p:F
+    sget v4, Lgm;->p:F
 
     .line 429
     .line 430
@@ -3764,19 +3764,19 @@
     move-result v32
 
     .line 440
-    sget v4, Lguc;->i:I
+    sget v4, Ljjf;->i:I
 
     .line 441
     .line 442
-    iget-wide v4, v2, Lorg/telegram/tgnet/TLRPC$GeoPoint;->lat:D
+    iget-wide v4, v2, Lkpb;->lat:D
 
     .line 443
     .line 444
-    iget-wide v14, v2, Lorg/telegram/tgnet/TLRPC$GeoPoint;->_long:D
+    iget-wide v14, v2, Lkpb;->_long:D
 
     .line 445
     .line 446
-    iget-wide v9, v2, Lorg/telegram/tgnet/TLRPC$GeoPoint;->access_hash:J
+    iget-wide v9, v2, Lkpb;->access_hash:J
 
     .line 447
     .line 448
@@ -3804,7 +3804,7 @@
 
     .line 459
     .line 460
-    invoke-static/range {v23 .. v32}, Lguc;->a(DDJIIII)Lguc;
+    invoke-static/range {v23 .. v32}, Ljjf;->a(DDJIIII)Ljjf;
 
     .line 461
     .line 462
@@ -3812,7 +3812,7 @@
     move-result-object v2
 
     .line 464
-    invoke-static {v2}, Lvj5;->p(Lguc;)Lvj5;
+    invoke-static {v2}, Lfm5;->p(Ljjf;)Lfm5;
 
     .line 465
     .line 466
@@ -3833,7 +3833,7 @@
     const/4 v13, 0x0
 
     .line 473
-    invoke-virtual/range {v11 .. v16}, Lqb0;->o(Lvj5;Ljava/lang/String;Ljava/lang/String;Landroid/graphics/drawable/Drawable;Ljava/lang/Object;)V
+    invoke-virtual/range {v11 .. v16}, Lmc0;->o(Lfm5;Ljava/lang/String;Ljava/lang/String;Landroid/graphics/drawable/Drawable;Ljava/lang/Object;)V
 
     .line 474
     .line 475
@@ -3843,7 +3843,7 @@
     .line 477
     .line 478
     :cond_c
-    iget v2, v13, Lw07;->K1:I
+    iget v2, v13, Lh27;->K1:I
 
     .line 479
     .line 480
@@ -3879,7 +3879,7 @@
 
     .line 495
     .line 496
-    invoke-static/range {v23 .. v32}, Lnl;->f0(IDDIIZII)Ljava/lang/String;
+    invoke-static/range {v23 .. v32}, Lgm;->f0(IDDIIZII)Ljava/lang/String;
 
     .line 497
     .line 498
@@ -3887,7 +3887,7 @@
     move-result-object v2
 
     .line 500
-    invoke-virtual {v11, v2, v8, v8}, Lqb0;->p(Ljava/lang/String;Ljava/lang/String;Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {v11, v2, v8, v8}, Lmc0;->p(Ljava/lang/String;Ljava/lang/String;Landroid/graphics/drawable/Drawable;)V
 
     .line 501
     .line 502
@@ -3903,7 +3903,7 @@
     const/4 v6, 0x0
 
     .line 507
-    iget v4, v13, Lw07;->D:I
+    iget v4, v13, Lh27;->D:I
 
     .line 508
     .line 509
@@ -3914,7 +3914,7 @@
 
     .line 511
     .line 512
-    iget-object v2, v0, Lorg/telegram/ui/PopupNotificationActivity;->I:Ljava/util/ArrayList;
+    iget-object v2, v0, Lorg/telegram/ui/PopupNotificationActivity;->L:Ljava/util/ArrayList;
 
     .line 513
     .line 514
@@ -3961,7 +3961,7 @@
     move-result-object v2
 
     .line 535
-    check-cast v2, Lpg8;
+    check-cast v2, Lii8;
 
     .line 536
     .line 537
@@ -3991,7 +3991,7 @@
     .line 548
     .line 549
     .line 550
-    invoke-static/range {v19 .. v19}, Lnl;->M(F)I
+    invoke-static/range {v19 .. v19}, Lgm;->M(F)I
 
     .line 551
     .line 552
@@ -3999,7 +3999,7 @@
     move-result v8
 
     .line 554
-    invoke-static/range {v19 .. v19}, Lnl;->M(F)I
+    invoke-static/range {v19 .. v19}, Lgm;->M(F)I
 
     .line 555
     .line 556
@@ -4007,7 +4007,7 @@
     move-result v9
 
     .line 558
-    invoke-static/range {v19 .. v19}, Lnl;->M(F)I
+    invoke-static/range {v19 .. v19}, Lgm;->M(F)I
 
     .line 559
     .line 560
@@ -4015,7 +4015,7 @@
     move-result v10
 
     .line 562
-    invoke-static/range {v19 .. v19}, Lnl;->M(F)I
+    invoke-static/range {v19 .. v19}, Lgm;->M(F)I
 
     .line 563
     .line 564
@@ -4032,7 +4032,7 @@
 
     .line 570
     .line 571
-    invoke-static/range {v22 .. v22}, Lgkb;->M0(Z)Ltc0;
+    invoke-static/range {v22 .. v22}, Lw7e;->L0(Z)Luk9;
 
     .line 572
     .line 573
@@ -4045,7 +4045,7 @@
     .line 576
     .line 577
     .line 578
-    invoke-static {v15, v7}, Lame;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static {v15, v7}, Lzch;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 579
     .line 580
@@ -4095,7 +4095,7 @@
 
     .line 603
     .line 604
-    invoke-static/range {v23 .. v29}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static/range {v23 .. v29}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 605
     .line 606
@@ -4108,11 +4108,11 @@
     .line 609
     .line 610
     .line 611
-    new-instance v4, Lpg8;
+    new-instance v4, Lii8;
 
     .line 612
     .line 613
-    invoke-direct {v4, v0}, Lvc0;-><init>(Landroid/content/Context;)V
+    invoke-direct {v4, v0}, Lqd0;-><init>(Landroid/content/Context;)V
 
     .line 614
     .line 615
@@ -4120,19 +4120,19 @@
     const/4 v10, 0x0
 
     .line 617
-    iput-boolean v10, v4, Lpg8;->e:Z
+    iput-boolean v10, v4, Lii8;->e:Z
 
     .line 618
     .line 619
-    iput-byte v10, v4, Lpg8;->y:B
+    iput-byte v10, v4, Lii8;->y:B
 
     .line 620
     .line 621
-    iput-boolean v10, v4, Lpg8;->G:Z
+    iput-boolean v10, v4, Lii8;->J:Z
 
     .line 622
     .line 623
-    iput v10, v4, Lpg8;->J:I
+    iput v10, v4, Lii8;->M:I
 
     .line 624
     .line 625
@@ -4148,7 +4148,7 @@
     .line 629
     .line 630
     .line 631
-    iput-object v9, v4, Lpg8;->n:Landroid/text/TextPaint;
+    iput-object v9, v4, Lii8;->n:Landroid/text/TextPaint;
 
     .line 632
     .line 633
@@ -4156,7 +4156,7 @@
 
     .line 634
     .line 635
-    invoke-static/range {v18 .. v18}, Lnl;->M(F)I
+    invoke-static/range {v18 .. v18}, Lgm;->M(F)I
 
     .line 636
     .line 637
@@ -4172,11 +4172,11 @@
     .line 641
     .line 642
     .line 643
-    iget v9, v4, Lpg8;->h:I
+    iget v9, v4, Lii8;->h:I
 
     .line 644
     .line 645
-    invoke-static {v9}, Lyl3;->q(I)Lyl3;
+    invoke-static {v9}, Lmn3;->q(I)Lmn3;
 
     .line 646
     .line 647
@@ -4184,7 +4184,7 @@
     move-result-object v9
 
     .line 649
-    invoke-virtual {v9}, Lyl3;->k()I
+    invoke-virtual {v9}, Lmn3;->k()I
 
     .line 650
     .line 651
@@ -4192,28 +4192,28 @@
     move-result v9
 
     .line 653
-    iput v9, v4, Lpg8;->K:I
+    iput v9, v4, Lii8;->N:I
 
     .line 654
     .line 655
-    new-instance v9, Lgw9;
+    new-instance v9, Ljx9;
 
     .line 656
     .line 657
-    invoke-direct {v9, v4}, Lgw9;-><init>(Landroid/view/View;)V
+    invoke-direct {v9, v4}, Ljx9;-><init>(Landroid/view/View;)V
 
     .line 658
     .line 659
     .line 660
-    iput-object v9, v4, Lpg8;->r:Lgw9;
+    iput-object v9, v4, Lii8;->r:Ljx9;
 
     .line 661
     .line 662
-    iput-object v4, v9, Lgw9;->h:Lfw9;
+    iput-object v4, v9, Ljx9;->h:Lix9;
 
     .line 663
     .line 664
-    new-instance v9, Ljt8;
+    new-instance v9, Lzu8;
 
     .line 665
     .line 666
@@ -4222,7 +4222,7 @@
     .line 667
     .line 668
     .line 669
-    iput v6, v9, Ljt8;->c:F
+    iput v6, v9, Lzu8;->c:F
 
     .line 670
     .line 671
@@ -4230,7 +4230,7 @@
 
     .line 672
     .line 673
-    invoke-static {v10}, Lnl;->M(F)I
+    invoke-static {v10}, Lgm;->M(F)I
 
     .line 674
     .line 675
@@ -4241,7 +4241,7 @@
     int-to-float v10, v10
 
     .line 678
-    iput v10, v9, Ljt8;->f:F
+    iput v10, v9, Lzu8;->f:F
 
     .line 679
     .line 680
@@ -4254,7 +4254,7 @@
     .line 683
     .line 684
     .line 685
-    iput-object v10, v9, Ljt8;->a:Landroid/graphics/Paint;
+    iput-object v10, v9, Lzu8;->a:Landroid/graphics/Paint;
 
     .line 686
     .line 687
@@ -4267,11 +4267,11 @@
     .line 690
     .line 691
     .line 692
-    iput-object v10, v9, Ljt8;->b:Landroid/graphics/Paint;
+    iput-object v10, v9, Lzu8;->b:Landroid/graphics/Paint;
 
     .line 693
     .line 694
-    iput-object v9, v4, Lpg8;->s:Ljt8;
+    iput-object v9, v4, Lii8;->s:Lzu8;
 
     .line 695
     .line 696
@@ -4298,14 +4298,14 @@
     .line 707
     .line 708
     .line 709
-    new-instance v3, Lrg8;
+    new-instance v3, Lki8;
 
     .line 710
     .line 711
     const/4 v10, 0x1
 
     .line 712
-    invoke-direct {v3, v0, v10}, Lrg8;-><init>(Lorg/telegram/ui/PopupNotificationActivity;B)V
+    invoke-direct {v3, v0, v10}, Lki8;-><init>(Lorg/telegram/ui/PopupNotificationActivity;B)V
 
     .line 713
     .line 714
@@ -4322,12 +4322,12 @@
 
     .line 720
     :goto_7
-    invoke-virtual {v2, v13}, Lpg8;->setMessageObject(Lw07;)V
+    invoke-virtual {v2, v13}, Lii8;->setMessageObject(Lh27;)V
 
     .line 721
     .line 722
     .line 723
-    invoke-static {v12}, Lyl3;->q(I)Lyl3;
+    invoke-static {v12}, Lmn3;->q(I)Lmn3;
 
     .line 724
     .line 725
@@ -4335,7 +4335,7 @@
     move-result-object v4
 
     .line 727
-    invoke-virtual {v4, v13}, Lyl3;->d(Lw07;)Z
+    invoke-virtual {v4, v13}, Lmn3;->d(Lh27;)Z
 
     .line 728
     .line 729
@@ -4347,7 +4347,7 @@
 
     .line 732
     .line 733
-    iget-byte v4, v2, Lpg8;->y:B
+    iget-byte v4, v2, Lii8;->y:B
 
     .line 734
     .line 735
@@ -4358,11 +4358,11 @@
 
     .line 737
     .line 738
-    iget v4, v2, Lpg8;->h:I
+    iget v4, v2, Lii8;->h:I
 
     .line 739
     .line 740
-    invoke-static {v4}, Lb84;->H(I)Lb84;
+    invoke-static {v4}, Lq94;->I(I)Lq94;
 
     .line 741
     .line 742
@@ -4370,11 +4370,11 @@
     move-result-object v4
 
     .line 744
-    iget-object v8, v2, Lpg8;->f:Lw07;
+    iget-object v8, v2, Lii8;->f:Lh27;
 
     .line 745
     .line 746
-    invoke-virtual {v8}, Lw07;->F0()Lorg/telegram/tgnet/TLRPC$Document;
+    invoke-virtual {v8}, Lh27;->I0()Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 747
     .line 748
@@ -4382,7 +4382,7 @@
     move-result-object v8
 
     .line 750
-    iget-object v9, v2, Lpg8;->f:Lw07;
+    iget-object v9, v2, Lii8;->f:Lh27;
 
     .line 751
     .line 752
@@ -4392,12 +4392,12 @@
     const/4 v11, 0x1
 
     .line 754
-    invoke-virtual {v4, v8, v9, v11, v10}, Lb84;->Z(Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/Object;II)V
+    invoke-virtual {v4, v8, v9, v11, v10}, Lq94;->a0(Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/Object;II)V
 
     .line 755
     .line 756
     .line 757
-    iput-byte v5, v2, Lpg8;->y:B
+    iput-byte v5, v2, Lii8;->y:B
 
     .line 758
     .line 759
@@ -4414,7 +4414,7 @@
     const/4 v10, 0x0
 
     .line 765
-    iget-object v3, v0, Lorg/telegram/ui/PopupNotificationActivity;->G:Ljava/util/ArrayList;
+    iget-object v3, v0, Lorg/telegram/ui/PopupNotificationActivity;->J:Ljava/util/ArrayList;
 
     .line 766
     .line 767
@@ -4480,7 +4480,7 @@
     .line 796
     .line 797
     .line 798
-    invoke-static {v15, v7}, Lame;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static {v15, v7}, Lzch;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 799
     .line 800
@@ -4507,7 +4507,7 @@
     .line 811
     .line 812
     .line 813
-    invoke-static {v10}, Lgkb;->M0(Z)Ltc0;
+    invoke-static {v10}, Lw7e;->L0(Z)Luk9;
 
     .line 814
     .line 815
@@ -4523,7 +4523,7 @@
     const/4 v9, -0x2
 
     .line 821
-    invoke-static {v7, v9, v11}, Lame;->x(III)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static {v7, v9, v11}, Lzch;->x(III)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 822
     .line 823
@@ -4536,7 +4536,7 @@
     .line 826
     .line 827
     .line 828
-    invoke-static/range {v19 .. v19}, Lnl;->M(F)I
+    invoke-static/range {v19 .. v19}, Lgm;->M(F)I
 
     .line 829
     .line 830
@@ -4544,7 +4544,7 @@
     move-result v4
 
     .line 832
-    invoke-static/range {v19 .. v19}, Lnl;->M(F)I
+    invoke-static/range {v19 .. v19}, Lgm;->M(F)I
 
     .line 833
     .line 834
@@ -4552,7 +4552,7 @@
     move-result v9
 
     .line 836
-    invoke-static/range {v19 .. v19}, Lnl;->M(F)I
+    invoke-static/range {v19 .. v19}, Lgm;->M(F)I
 
     .line 837
     .line 838
@@ -4560,7 +4560,7 @@
     move-result v10
 
     .line 840
-    invoke-static/range {v19 .. v19}, Lnl;->M(F)I
+    invoke-static/range {v19 .. v19}, Lgm;->M(F)I
 
     .line 841
     .line 842
@@ -4573,14 +4573,14 @@
     .line 845
     .line 846
     .line 847
-    new-instance v4, Lrg8;
+    new-instance v4, Lki8;
 
     .line 848
     .line 849
     const/4 v12, 0x2
 
     .line 850
-    invoke-direct {v4, v0, v12}, Lrg8;-><init>(Lorg/telegram/ui/PopupNotificationActivity;B)V
+    invoke-direct {v4, v0, v12}, Lki8;-><init>(Lorg/telegram/ui/PopupNotificationActivity;B)V
 
     .line 851
     .line 852
@@ -4616,16 +4616,16 @@
     .line 868
     .line 869
     .line 870
-    sget v9, Lgkb;->G6:I
+    sget v9, Lw7e;->A6:I
 
     .line 871
     .line 872
-    invoke-static {v4, v9, v8}, Lelb;->W(Landroid/widget/TextView;ILckb;)V
+    invoke-static {v4, v9, v8}, Lz8e;->W(Landroid/widget/TextView;ILs7e;)V
 
     .line 873
     .line 874
     .line 875
-    invoke-static {v4, v9, v8}, Lelb;->F(Landroid/widget/TextView;ILckb;)V
+    invoke-static {v4, v9, v8}, Lz8e;->F(Landroid/widget/TextView;ILs7e;)V
 
     .line 876
     .line 877
@@ -4642,7 +4642,7 @@
     const/4 v9, -0x2
 
     .line 884
-    invoke-static {v7, v9, v11}, Lame;->r(III)Landroid/widget/LinearLayout$LayoutParams;
+    invoke-static {v7, v9, v11}, Lzch;->r(III)Landroid/widget/LinearLayout$LayoutParams;
 
     .line 885
     .line 886
@@ -4681,7 +4681,7 @@
 
     .line 903
     .line 904
-    sget v4, Lgba;->R0:I
+    sget v4, Lgca;->S0:I
 
     .line 905
     .line 906
@@ -4696,7 +4696,7 @@
     .line 909
     .line 910
     .line 911
-    iget-object v4, v13, Lw07;->v:Ljava/lang/CharSequence;
+    iget-object v4, v13, Lh27;->v:Ljava/lang/CharSequence;
 
     .line 912
     .line 913
@@ -4719,7 +4719,7 @@
 
     .line 921
     .line 922
-    iget-object v2, v0, Lorg/telegram/ui/PopupNotificationActivity;->n:Ljy5;
+    iget-object v2, v0, Lorg/telegram/ui/PopupNotificationActivity;->n:Lxp5;
 
     .line 923
     .line 924
@@ -4741,7 +4741,7 @@
 
     .line 932
     .line 933
-    sget-object v2, Lnl;->q:Landroid/graphics/Point;
+    sget-object v2, Lgm;->q:Landroid/graphics/Point;
 
     .line 934
     .line 935
@@ -4753,7 +4753,7 @@
 
     .line 938
     .line 939
-    invoke-static {v4}, Lnl;->M(F)I
+    invoke-static {v4}, Lgm;->M(F)I
 
     .line 940
     .line 941
@@ -4792,7 +4792,7 @@
 
     .line 957
     .line 958
-    iget v0, v0, Lorg/telegram/ui/PopupNotificationActivity;->T:I
+    iget v0, v0, Lorg/telegram/ui/PopupNotificationActivity;->W:I
 
     .line 959
     .line 960
@@ -4906,11 +4906,11 @@
 
     .line 15
     :goto_0
-    iput-boolean v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->a0:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->d0:Z
 
     .line 16
     .line 17
-    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->b0:Ljava/util/ArrayList;
+    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->e0:Ljava/util/ArrayList;
 
     .line 18
     .line 19
@@ -4919,7 +4919,7 @@
     .line 20
     .line 21
     .line 22
-    iget-boolean v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->a0:Z
+    iget-boolean v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->d0:Z
 
     .line 23
     .line 24
@@ -4927,7 +4927,7 @@
 
     .line 25
     .line 26
-    sget v1, Le7c;->t0:I
+    sget v1, Lsue;->w0:I
 
     .line 27
     .line 28
@@ -4948,7 +4948,7 @@
 
     .line 36
     :cond_1
-    invoke-static {v1}, Le7c;->q(I)Z
+    invoke-static {v1}, Lsue;->q(I)Z
 
     .line 37
     .line 38
@@ -4964,11 +4964,11 @@
 
     .line 43
     :cond_2
-    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->b0:Ljava/util/ArrayList;
+    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->e0:Ljava/util/ArrayList;
 
     .line 44
     .line 45
-    invoke-static {v1}, Lxm7;->n(I)Lxm7;
+    invoke-static {v1}, Lwo7;->n(I)Lwo7;
 
     .line 46
     .line 47
@@ -4976,7 +4976,7 @@
     move-result-object v1
 
     .line 49
-    iget-object v1, v1, Lxm7;->x:Ljava/util/ArrayList;
+    iget-object v1, v1, Lwo7;->x:Ljava/util/ArrayList;
 
     .line 50
     .line 51
@@ -5000,7 +5000,7 @@
 
     .line 58
     .line 59
-    invoke-static {p1}, Le7c;->h(I)Le7c;
+    invoke-static {p1}, Lsue;->h(I)Lsue;
 
     .line 60
     .line 61
@@ -5008,7 +5008,7 @@
     move-result-object v1
 
     .line 63
-    invoke-virtual {v1}, Le7c;->o()Z
+    invoke-virtual {v1}, Lsue;->o()Z
 
     .line 64
     .line 65
@@ -5020,11 +5020,11 @@
 
     .line 68
     .line 69
-    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->b0:Ljava/util/ArrayList;
+    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->e0:Ljava/util/ArrayList;
 
     .line 70
     .line 71
-    invoke-static {p1}, Lxm7;->n(I)Lxm7;
+    invoke-static {p1}, Lwo7;->n(I)Lwo7;
 
     .line 72
     .line 73
@@ -5032,7 +5032,7 @@
     move-result-object v2
 
     .line 75
-    iget-object v2, v2, Lxm7;->w:Ljava/util/ArrayList;
+    iget-object v2, v2, Lwo7;->w:Ljava/util/ArrayList;
 
     .line 76
     .line 77
@@ -5144,7 +5144,7 @@
     .line 129
     .line 130
     :goto_3
-    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 131
     .line 132
@@ -5152,7 +5152,7 @@
 
     .line 133
     .line 134
-    iput v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->T:I
+    iput v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->W:I
 
     .line 135
     .line 136
@@ -5169,7 +5169,7 @@
     .locals 3
 
     .line 1
-    iget-boolean v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->P:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->S:Z
 
     .line 2
     .line 3
@@ -5180,11 +5180,11 @@
     const/4 v0, 0x1
 
     .line 6
-    iput-boolean v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->P:Z
+    iput-boolean v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->S:Z
 
     .line 7
     .line 8
-    iget-boolean v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->a0:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->d0:Z
 
     .line 9
     .line 10
@@ -5192,7 +5192,7 @@
 
     .line 11
     .line 12
-    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->b0:Ljava/util/ArrayList;
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->e0:Ljava/util/ArrayList;
 
     .line 13
     .line 14
@@ -5213,7 +5213,7 @@
 
     .line 20
     .line 21
-    invoke-static {v0}, Lzk7;->f(I)Lzk7;
+    invoke-static {v0}, Lxm7;->f(I)Lxm7;
 
     .line 22
     .line 23
@@ -5221,16 +5221,16 @@
     move-result-object v1
 
     .line 25
-    sget v2, Lzk7;->I2:I
+    sget v2, Lxm7;->I2:I
 
     .line 26
     .line 27
-    invoke-virtual {v1, p0, v2}, Lzk7;->n(Lvk7;I)V
+    invoke-virtual {v1, p0, v2}, Lxm7;->n(Ltm7;I)V
 
     .line 28
     .line 29
     .line 30
-    invoke-static {v0}, Lzk7;->f(I)Lzk7;
+    invoke-static {v0}, Lxm7;->f(I)Lxm7;
 
     .line 31
     .line 32
@@ -5241,12 +5241,12 @@
     const/4 v2, 0x2
 
     .line 35
-    invoke-virtual {v1, p0, v2}, Lzk7;->n(Lvk7;I)V
+    invoke-virtual {v1, p0, v2}, Lxm7;->n(Ltm7;I)V
 
     .line 36
     .line 37
     .line 38
-    invoke-static {v0}, Lzk7;->f(I)Lzk7;
+    invoke-static {v0}, Lxm7;->f(I)Lxm7;
 
     .line 39
     .line 40
@@ -5254,16 +5254,16 @@
     move-result-object v1
 
     .line 42
-    sget v2, Lzk7;->f2:I
+    sget v2, Lxm7;->f2:I
 
     .line 43
     .line 44
-    invoke-virtual {v1, p0, v2}, Lzk7;->n(Lvk7;I)V
+    invoke-virtual {v1, p0, v2}, Lxm7;->n(Ltm7;I)V
 
     .line 45
     .line 46
     .line 47
-    invoke-static {v0}, Lzk7;->f(I)Lzk7;
+    invoke-static {v0}, Lxm7;->f(I)Lxm7;
 
     .line 48
     .line 49
@@ -5271,16 +5271,16 @@
     move-result-object v1
 
     .line 51
-    sget v2, Lzk7;->g2:I
+    sget v2, Lxm7;->g2:I
 
     .line 52
     .line 53
-    invoke-virtual {v1, p0, v2}, Lzk7;->n(Lvk7;I)V
+    invoke-virtual {v1, p0, v2}, Lxm7;->n(Ltm7;I)V
 
     .line 54
     .line 55
     .line 56
-    invoke-static {v0}, Lzk7;->f(I)Lzk7;
+    invoke-static {v0}, Lxm7;->f(I)Lxm7;
 
     .line 57
     .line 58
@@ -5288,11 +5288,11 @@
     move-result-object v1
 
     .line 60
-    sget v2, Lzk7;->M:I
+    sget v2, Lxm7;->M:I
 
     .line 61
     .line 62
-    invoke-virtual {v1, p0, v2}, Lzk7;->n(Lvk7;I)V
+    invoke-virtual {v1, p0, v2}, Lxm7;->n(Ltm7;I)V
 
     .line 63
     .line 64
@@ -5305,7 +5305,7 @@
 
     .line 68
     :cond_1
-    invoke-static {}, Lzk7;->e()Lzk7;
+    invoke-static {}, Lxm7;->e()Lxm7;
 
     .line 69
     .line 70
@@ -5313,16 +5313,16 @@
     move-result-object v0
 
     .line 72
-    sget v1, Lzk7;->i4:I
+    sget v1, Lxm7;->m4:I
 
     .line 73
     .line 74
-    invoke-virtual {v0, p0, v1}, Lzk7;->n(Lvk7;I)V
+    invoke-virtual {v0, p0, v1}, Lxm7;->n(Ltm7;I)V
 
     .line 75
     .line 76
     .line 77
-    invoke-static {}, Lzk7;->e()Lzk7;
+    invoke-static {}, Lxm7;->e()Lxm7;
 
     .line 78
     .line 79
@@ -5330,11 +5330,11 @@
     move-result-object v0
 
     .line 81
-    sget v1, Lzk7;->n4:I
+    sget v1, Lxm7;->r4:I
 
     .line 82
     .line 83
-    invoke-virtual {v0, p0, v1}, Lzk7;->n(Lvk7;I)V
+    invoke-virtual {v0, p0, v1}, Lxm7;->n(Ltm7;I)V
 
     .line 84
     .line 85
@@ -5347,13 +5347,13 @@
 
     .line 89
     .line 90
-    invoke-virtual {v0}, Lorg/telegram/ui/Components/ChatActivityEnterView;->f1()V
+    invoke-virtual {v0}, Lorg/telegram/ui/Components/ChatActivityEnterView;->m1()V
 
     .line 91
     .line 92
     .line 93
     :cond_2
-    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Landroid/os/PowerManager$WakeLock;
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->X:Landroid/os/PowerManager$WakeLock;
 
     .line 94
     .line 95
@@ -5369,7 +5369,7 @@
 
     .line 100
     .line 101
-    iget-object p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Landroid/os/PowerManager$WakeLock;
+    iget-object p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->X:Landroid/os/PowerManager$WakeLock;
 
     .line 102
     .line 103
@@ -5442,7 +5442,7 @@
     move-result p1
 
     .line 26
-    iput p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->X:F
+    iput p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->a0:F
 
     .line 27
     .line 28
@@ -5471,7 +5471,7 @@
     move-result v2
 
     .line 40
-    iget v3, p0, Lorg/telegram/ui/PopupNotificationActivity;->X:F
+    iget v3, p0, Lorg/telegram/ui/PopupNotificationActivity;->a0:F
 
     .line 41
     .line 42
@@ -5490,7 +5490,7 @@
 
     .line 48
     .line 49
-    iget-boolean v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->Y:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->b0:Z
 
     .line 50
     .line 51
@@ -5510,7 +5510,7 @@
 
     .line 58
     .line 59
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 60
     .line 61
@@ -5522,20 +5522,20 @@
 
     .line 64
     .line 65
-    iput-boolean v4, p0, Lorg/telegram/ui/PopupNotificationActivity;->Y:Z
+    iput-boolean v4, p0, Lorg/telegram/ui/PopupNotificationActivity;->b0:Z
 
     .line 66
     .line 67
-    iput v2, p0, Lorg/telegram/ui/PopupNotificationActivity;->X:F
+    iput v2, p0, Lorg/telegram/ui/PopupNotificationActivity;->a0:F
 
     .line 68
     .line 69
-    invoke-static {p0}, Lnl;->g2(Landroid/app/Activity;)V
+    invoke-static {p0}, Lgm;->i2(Landroid/app/Activity;)V
 
     .line 70
     .line 71
     .line 72
-    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->J:Landroid/view/VelocityTracker;
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->M:Landroid/view/VelocityTracker;
 
     .line 73
     .line 74
@@ -5551,7 +5551,7 @@
     move-result-object v0
 
     .line 80
-    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->J:Landroid/view/VelocityTracker;
+    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->M:Landroid/view/VelocityTracker;
 
     .line 81
     .line 82
@@ -5569,7 +5569,7 @@
 
     .line 87
     :cond_3
-    iget-boolean v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->Y:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->b0:Z
 
     .line 88
     .line 89
@@ -5610,7 +5610,7 @@
 
     .line 105
     :cond_6
-    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->J:Landroid/view/VelocityTracker;
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->M:Landroid/view/VelocityTracker;
 
     .line 106
     .line 107
@@ -5666,7 +5666,7 @@
 
     .line 131
     .line 132
-    iget-boolean v6, p0, Lorg/telegram/ui/PopupNotificationActivity;->Y:Z
+    iget-boolean v6, p0, Lorg/telegram/ui/PopupNotificationActivity;->b0:Z
 
     .line 133
     .line 134
@@ -5682,7 +5682,7 @@
     move-result p1
 
     .line 140
-    iget v6, p0, Lorg/telegram/ui/PopupNotificationActivity;->X:F
+    iget v6, p0, Lorg/telegram/ui/PopupNotificationActivity;->a0:F
 
     .line 141
     .line 142
@@ -5692,7 +5692,7 @@
     float-to-int p1, p1
 
     .line 144
-    sget-object v6, Lnl;->q:Landroid/graphics/Point;
+    sget-object v6, Lgm;->q:Landroid/graphics/Point;
 
     .line 145
     .line 146
@@ -5704,7 +5704,7 @@
 
     .line 149
     .line 150
-    invoke-static {v7}, Lnl;->M(F)I
+    invoke-static {v7}, Lgm;->M(F)I
 
     .line 151
     .line 152
@@ -5715,7 +5715,7 @@
     sub-int/2addr v6, v7
 
     .line 155
-    iget-object v7, p0, Lorg/telegram/ui/PopupNotificationActivity;->J:Landroid/view/VelocityTracker;
+    iget-object v7, p0, Lorg/telegram/ui/PopupNotificationActivity;->M:Landroid/view/VelocityTracker;
 
     .line 156
     .line 157
@@ -5732,7 +5732,7 @@
     .line 162
     .line 163
     .line 164
-    iget-object v7, p0, Lorg/telegram/ui/PopupNotificationActivity;->J:Landroid/view/VelocityTracker;
+    iget-object v7, p0, Lorg/telegram/ui/PopupNotificationActivity;->M:Landroid/view/VelocityTracker;
 
     .line 165
     .line 166
@@ -5764,7 +5764,7 @@
 
     .line 179
     :cond_a
-    iget-object v7, p0, Lorg/telegram/ui/PopupNotificationActivity;->J:Landroid/view/VelocityTracker;
+    iget-object v7, p0, Lorg/telegram/ui/PopupNotificationActivity;->M:Landroid/view/VelocityTracker;
 
     .line 180
     .line 181
@@ -5850,16 +5850,16 @@
 
     .line 217
     .line 218
-    new-instance v7, Lqg8;
+    new-instance v7, Lji8;
 
     .line 219
     .line 220
-    invoke-direct {v7, p0, v1}, Lqg8;-><init>(Lorg/telegram/ui/PopupNotificationActivity;B)V
+    invoke-direct {v7, p0, v1}, Lji8;-><init>(Lorg/telegram/ui/PopupNotificationActivity;B)V
 
     .line 221
     .line 222
     .line 223
-    iput-object v7, p0, Lorg/telegram/ui/PopupNotificationActivity;->Z:Ljava/lang/Runnable;
+    iput-object v7, p0, Lorg/telegram/ui/PopupNotificationActivity;->c0:Ljava/lang/Runnable;
 
     .line 224
     .line 225
@@ -5915,20 +5915,20 @@
 
     .line 246
     .line 247
-    iget-object v3, p0, Lorg/telegram/ui/PopupNotificationActivity;->E:Landroid/widget/LinearLayout;
+    iget-object v3, p0, Lorg/telegram/ui/PopupNotificationActivity;->H:Landroid/widget/LinearLayout;
 
     .line 248
     .line 249
-    new-instance v7, Lqg8;
+    new-instance v7, Lji8;
 
     .line 250
     .line 251
-    invoke-direct {v7, p0, v4}, Lqg8;-><init>(Lorg/telegram/ui/PopupNotificationActivity;B)V
+    invoke-direct {v7, p0, v4}, Lji8;-><init>(Lorg/telegram/ui/PopupNotificationActivity;B)V
 
     .line 252
     .line 253
     .line 254
-    iput-object v7, p0, Lorg/telegram/ui/PopupNotificationActivity;->Z:Ljava/lang/Runnable;
+    iput-object v7, p0, Lorg/telegram/ui/PopupNotificationActivity;->c0:Ljava/lang/Runnable;
 
     .line 255
     .line 256
@@ -5991,21 +5991,21 @@
 
     .line 282
     .line 283
-    iget-object v7, p0, Lorg/telegram/ui/PopupNotificationActivity;->E:Landroid/widget/LinearLayout;
+    iget-object v7, p0, Lorg/telegram/ui/PopupNotificationActivity;->H:Landroid/widget/LinearLayout;
 
     .line 284
     .line 285
     :goto_2
-    new-instance v9, Lqg8;
+    new-instance v9, Lji8;
 
     .line 286
     .line 287
-    invoke-direct {v9, p0, v3}, Lqg8;-><init>(Lorg/telegram/ui/PopupNotificationActivity;B)V
+    invoke-direct {v9, p0, v3}, Lji8;-><init>(Lorg/telegram/ui/PopupNotificationActivity;B)V
 
     .line 288
     .line 289
     .line 290
-    iput-object v9, p0, Lorg/telegram/ui/PopupNotificationActivity;->Z:Ljava/lang/Runnable;
+    iput-object v9, p0, Lorg/telegram/ui/PopupNotificationActivity;->c0:Ljava/lang/Runnable;
 
     .line 291
     .line 292
@@ -6254,15 +6254,15 @@
     .line 406
     .line 407
     .line 408
-    new-instance v2, Lmw7;
+    new-instance v2, Lfo7;
 
     .line 409
     .line 410
-    const/16 v3, 0x14
+    const/16 v3, 0x1a
 
     .line 411
     .line 412
-    invoke-direct {v2, p0, v3}, Lmw7;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v2, p0, v3}, Lfo7;-><init>(Ljava/lang/Object;B)V
 
     .line 413
     .line 414
@@ -6277,7 +6277,7 @@
     .line 419
     .line 420
     .line 421
-    iput-boolean v4, p0, Lorg/telegram/ui/PopupNotificationActivity;->V:Z
+    iput-boolean v4, p0, Lorg/telegram/ui/PopupNotificationActivity;->Y:Z
 
     .line 422
     .line 423
@@ -6289,7 +6289,7 @@
     move-result-wide v2
 
     .line 427
-    iput-wide v2, p0, Lorg/telegram/ui/PopupNotificationActivity;->W:J
+    iput-wide v2, p0, Lorg/telegram/ui/PopupNotificationActivity;->Z:J
 
     .line 428
     .line 429
@@ -6304,7 +6304,7 @@
     .line 433
     :cond_16
     :goto_4
-    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->J:Landroid/view/VelocityTracker;
+    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->M:Landroid/view/VelocityTracker;
 
     .line 434
     .line 435
@@ -6317,22 +6317,22 @@
     .line 438
     .line 439
     .line 440
-    iput-object v5, p0, Lorg/telegram/ui/PopupNotificationActivity;->J:Landroid/view/VelocityTracker;
+    iput-object v5, p0, Lorg/telegram/ui/PopupNotificationActivity;->M:Landroid/view/VelocityTracker;
 
     .line 441
     .line 442
     :cond_17
-    iput-boolean v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->Y:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->b0:Z
 
     .line 443
     .line 444
-    iput v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->X:F
+    iput v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->a0:F
 
     .line 445
     .line 446
     :cond_18
     :goto_5
-    iget-boolean p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->Y:Z
+    iget-boolean p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->b0:Z
 
     .line 447
     .line 448
@@ -6343,7 +6343,7 @@
     .locals 5
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 2
     .line 3
@@ -6372,15 +6372,15 @@
     .line 13
     .line 14
     .line 15
-    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 16
     .line 17
-    iget-object v1, v1, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v1, v1, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 18
     .line 19
-    invoke-static {v1}, Lw07;->B0(Lorg/telegram/tgnet/TLRPC$Message;)J
+    invoke-static {v1}, Lh27;->E0(Lorg/telegram/tgnet/TLRPC$Message;)J
 
     .line 20
     .line 21
@@ -6388,7 +6388,7 @@
     move-result-wide v1
 
     .line 23
-    invoke-static {v1, v2}, Lib3;->B(J)Z
+    invoke-static {v1, v2}, Luc3;->B(J)Z
 
     .line 24
     .line 25
@@ -6426,7 +6426,7 @@
 
     .line 42
     :cond_1
-    invoke-static {v1, v2}, Lib3;->D(J)Z
+    invoke-static {v1, v2}, Luc3;->D(J)Z
 
     .line 43
     .line 44
@@ -6451,7 +6451,7 @@
 
     .line 54
     :cond_2
-    invoke-static {v1, v2}, Lib3;->y(J)Z
+    invoke-static {v1, v2}, Luc3;->y(J)Z
 
     .line 55
     .line 56
@@ -6477,11 +6477,11 @@
     .line 66
     :cond_3
     :goto_0
-    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 67
     .line 68
-    iget v1, v1, Lw07;->K1:I
+    iget v1, v1, Lh27;->K1:I
 
     .line 69
     .line 70
@@ -6575,7 +6575,7 @@
     .locals 6
 
     .line 1
-    sget-object v0, Lnl;->q:Landroid/graphics/Point;
+    sget-object v0, Lgm;->q:Landroid/graphics/Point;
 
     .line 2
     .line 3
@@ -6587,7 +6587,7 @@
 
     .line 6
     .line 7
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 8
     .line 9
@@ -6656,7 +6656,7 @@
     .line 40
     .line 41
     .line 42
-    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->E:Landroid/widget/LinearLayout;
+    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->H:Landroid/widget/LinearLayout;
 
     .line 43
     .line 44
@@ -6665,7 +6665,7 @@
     .line 45
     .line 46
     .line 47
-    iget p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->T:I
+    iget p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->W:I
 
     .line 48
     .line 49
@@ -6673,7 +6673,7 @@
 
     .line 50
     :goto_0
-    iget v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->T:I
+    iget v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->W:I
 
     .line 51
     .line 52
@@ -6781,7 +6781,7 @@
     move-result-object v0
 
     .line 102
-    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->E:Landroid/widget/LinearLayout;
+    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->H:Landroid/widget/LinearLayout;
 
     .line 103
     .line 104
@@ -6808,7 +6808,7 @@
     .line 112
     .line 113
     .line 114
-    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->E:Landroid/widget/LinearLayout;
+    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->H:Landroid/widget/LinearLayout;
 
     .line 115
     .line 116
@@ -6833,7 +6833,7 @@
 
     .line 126
     .line 127
-    iget p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->T:I
+    iget p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->W:I
 
     .line 128
     .line 129
@@ -6856,7 +6856,7 @@
 
     .line 137
     .line 138
-    iput-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->E:Landroid/widget/LinearLayout;
+    iput-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->H:Landroid/widget/LinearLayout;
 
     .line 139
     .line 140
@@ -6868,7 +6868,7 @@
 
     .line 143
     .line 144
-    iget p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->T:I
+    iget p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->W:I
 
     .line 145
     .line 146
@@ -6933,7 +6933,7 @@
 
     .line 175
     .line 176
-    iget p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->T:I
+    iget p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->W:I
 
     .line 177
     .line 178
@@ -6960,7 +6960,7 @@
 
     .line 188
     .line 189
-    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->E:Landroid/widget/LinearLayout;
+    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->H:Landroid/widget/LinearLayout;
 
     .line 190
     .line 191
@@ -6968,7 +6968,7 @@
 
     .line 192
     .line 193
-    iget p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->T:I
+    iget p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->W:I
 
     .line 194
     .line 195
@@ -6983,7 +6983,7 @@
     move-result-object p1
 
     .line 200
-    iput-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->E:Landroid/widget/LinearLayout;
+    iput-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->H:Landroid/widget/LinearLayout;
 
     .line 201
     .line 202
@@ -7021,7 +7021,7 @@
     .line 217
     .line 218
     .line 219
-    iget v4, p0, Lorg/telegram/ui/PopupNotificationActivity;->T:I
+    iget v4, p0, Lorg/telegram/ui/PopupNotificationActivity;->W:I
 
     .line 220
     .line 221
@@ -7088,7 +7088,7 @@
     .line 252
     .line 253
     :cond_6
-    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->E:Landroid/widget/LinearLayout;
+    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->H:Landroid/widget/LinearLayout;
 
     .line 254
     .line 255
@@ -7104,7 +7104,7 @@
     move-result p1
 
     .line 261
-    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->E:Landroid/widget/LinearLayout;
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->H:Landroid/widget/LinearLayout;
 
     .line 262
     .line 263
@@ -7113,7 +7113,7 @@
     .line 264
     .line 265
     .line 266
-    iget v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->T:I
+    iget v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->W:I
 
     .line 267
     .line 268
@@ -7128,7 +7128,7 @@
     move-result-object v0
 
     .line 273
-    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->E:Landroid/widget/LinearLayout;
+    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->H:Landroid/widget/LinearLayout;
 
     .line 274
     .line 275
@@ -7293,7 +7293,7 @@
 
     .line 354
     .line 355
-    iget v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->T:I
+    iget v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->W:I
 
     .line 356
     .line 357
@@ -7303,7 +7303,7 @@
     add-int/2addr v0, p1
 
     .line 359
-    iget-object v4, p0, Lorg/telegram/ui/PopupNotificationActivity;->b0:Ljava/util/ArrayList;
+    iget-object v4, p0, Lorg/telegram/ui/PopupNotificationActivity;->e0:Ljava/util/ArrayList;
 
     .line 360
     .line 361
@@ -7390,12 +7390,12 @@
     move-result-object v0
 
     .line 397
-    check-cast v0, Lw07;
+    check-cast v0, Lh27;
 
     .line 398
     .line 399
     :goto_5
-    iget-object v4, p0, Lorg/telegram/ui/PopupNotificationActivity;->S:[Lw07;
+    iget-object v4, p0, Lorg/telegram/ui/PopupNotificationActivity;->V:[Lh27;
 
     .line 400
     .line 401
@@ -7426,7 +7426,7 @@
 
     .line 4
     :cond_0
-    iget-object p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->F:Lsg8;
+    iget-object p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->I:Lli8;
 
     .line 5
     .line 6
@@ -7482,7 +7482,7 @@
 
     .line 20
     .line 21
-    iget-object p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->G:Ljava/util/ArrayList;
+    iget-object p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->J:Ljava/util/ArrayList;
 
     .line 22
     .line 23
@@ -7502,7 +7502,7 @@
 
     .line 29
     .line 30
-    iget-object p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->H:Ljava/util/ArrayList;
+    iget-object p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->K:Ljava/util/ArrayList;
 
     .line 31
     .line 32
@@ -7522,7 +7522,7 @@
 
     .line 38
     .line 39
-    iget-object p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->I:Ljava/util/ArrayList;
+    iget-object p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->L:Ljava/util/ArrayList;
 
     .line 40
     .line 41
@@ -7550,7 +7550,7 @@
     const/4 v0, 0x0
 
     .line 6
-    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->K:[Lkya;
+    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->N:[Lwya;
 
     .line 7
     .line 8
@@ -7562,15 +7562,15 @@
     .line 10
     .line 11
     :try_start_0
-    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 12
     .line 13
-    iget p1, p1, Lw07;->K1:I
+    iget p1, p1, Lh27;->K1:I
 
     .line 14
     .line 15
-    invoke-static {p1}, Ld97;->s1(I)Ld97;
+    invoke-static {p1}, Lra7;->w1(I)Lra7;
 
     .line 16
     .line 17
@@ -7578,15 +7578,15 @@
     move-result-object p1
 
     .line 19
-    iget-object v3, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object v3, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 20
     .line 21
-    iget-object v3, v3, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v3, v3, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 22
     .line 23
-    invoke-static {v3}, Lw07;->B0(Lorg/telegram/tgnet/TLRPC$Message;)J
+    invoke-static {v3}, Lh27;->E0(Lorg/telegram/tgnet/TLRPC$Message;)J
 
     .line 24
     .line 25
@@ -7598,7 +7598,7 @@
 
     .line 28
     .line 29
-    invoke-virtual {p1, v3, v4, v5, v6}, Ld97;->D1(JJ)Ljava/lang/Integer;
+    invoke-virtual {p1, v3, v4, v5, v6}, Lra7;->H1(JJ)Ljava/lang/Integer;
 
     .line 30
     .line 31
@@ -7635,7 +7635,7 @@
 
     .line 47
     .line 48
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 49
     .line 50
@@ -7672,7 +7672,7 @@
 
     .line 65
     .line 66
-    invoke-virtual {p0}, Lkya;->d()V
+    invoke-virtual {p0}, Lwya;->d()V
 
     .line 67
     .line 68
@@ -7685,7 +7685,7 @@
 
     .line 71
     .line 72
-    invoke-virtual {p0}, Lkya;->e()V
+    invoke-virtual {p0}, Lwya;->e()V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -7704,7 +7704,7 @@
     move-exception p0
 
     .line 79
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 80
     .line 81
@@ -7743,7 +7743,7 @@
 
     .line 97
     .line 98
-    invoke-virtual {p0}, Lkya;->e()V
+    invoke-virtual {p0}, Lwya;->e()V
 
     .line 99
     .line 100
@@ -7767,7 +7767,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lorg/telegram/ui/Components/ChatActivityEnterView;->T0()Z
+    invoke-virtual {v0}, Lorg/telegram/ui/Components/ChatActivityEnterView;->Z0()Z
 
     .line 4
     .line 5
@@ -7786,7 +7786,7 @@
     const/4 v0, 0x1
 
     .line 12
-    invoke-virtual {p0, v0}, Lorg/telegram/ui/Components/ChatActivityEnterView;->M0(Z)V
+    invoke-virtual {p0, v0}, Lorg/telegram/ui/Components/ChatActivityEnterView;->Q0(Z)V
 
     .line 13
     .line 14
@@ -7812,7 +7812,7 @@
     .line 2
     .line 3
     .line 4
-    invoke-static {p0, p1}, Lnl;->v(Landroid/content/Context;Landroid/content/res/Configuration;)V
+    invoke-static {p0, p1}, Lgm;->v(Landroid/content/Context;Landroid/content/res/Configuration;)V
 
     .line 5
     .line 6
@@ -7825,7 +7825,7 @@
     move-result-object p1
 
     .line 11
-    invoke-static {p1}, Lnl;->t3(Landroid/view/Window;)V
+    invoke-static {p1}, Lgm;->w3(Landroid/view/Window;)V
 
     .line 12
     .line 13
@@ -7847,7 +7847,7 @@
     .line 2
     .line 3
     .line 4
-    invoke-static {p0}, Lgkb;->S(Landroid/content/Context;)V
+    invoke-static {p0}, Lw7e;->Q(Landroid/content/Context;)V
 
     .line 5
     .line 6
@@ -7855,12 +7855,12 @@
     const/4 p1, 0x0
 
     .line 8
-    invoke-static {p0, p1}, Lgkb;->J(Landroid/content/Context;Z)V
+    invoke-static {p0, p1}, Lw7e;->H(Landroid/content/Context;Z)V
 
     .line 9
     .line 10
     .line 11
-    sget-object v0, Lnl;->a:Landroid/graphics/Typeface;
+    sget-object v0, Lgm;->a:Landroid/graphics/Typeface;
 
     .line 12
     .line 13
@@ -7878,7 +7878,7 @@
 
     .line 17
     .line 18
-    invoke-static {v0}, Lzk7;->f(I)Lzk7;
+    invoke-static {v0}, Lxm7;->f(I)Lxm7;
 
     .line 19
     .line 20
@@ -7886,16 +7886,16 @@
     move-result-object v1
 
     .line 22
-    sget v3, Lzk7;->I2:I
+    sget v3, Lxm7;->I2:I
 
     .line 23
     .line 24
-    invoke-virtual {v1, p0, v3}, Lzk7;->b(Lvk7;I)V
+    invoke-virtual {v1, p0, v3}, Lxm7;->b(Ltm7;I)V
 
     .line 25
     .line 26
     .line 27
-    invoke-static {v0}, Lzk7;->f(I)Lzk7;
+    invoke-static {v0}, Lxm7;->f(I)Lxm7;
 
     .line 28
     .line 29
@@ -7903,12 +7903,12 @@
     move-result-object v1
 
     .line 31
-    invoke-virtual {v1, p0, v2}, Lzk7;->b(Lvk7;I)V
+    invoke-virtual {v1, p0, v2}, Lxm7;->b(Ltm7;I)V
 
     .line 32
     .line 33
     .line 34
-    invoke-static {v0}, Lzk7;->f(I)Lzk7;
+    invoke-static {v0}, Lxm7;->f(I)Lxm7;
 
     .line 35
     .line 36
@@ -7916,16 +7916,16 @@
     move-result-object v1
 
     .line 38
-    sget v2, Lzk7;->f2:I
+    sget v2, Lxm7;->f2:I
 
     .line 39
     .line 40
-    invoke-virtual {v1, p0, v2}, Lzk7;->b(Lvk7;I)V
+    invoke-virtual {v1, p0, v2}, Lxm7;->b(Ltm7;I)V
 
     .line 41
     .line 42
     .line 43
-    invoke-static {v0}, Lzk7;->f(I)Lzk7;
+    invoke-static {v0}, Lxm7;->f(I)Lxm7;
 
     .line 44
     .line 45
@@ -7933,16 +7933,16 @@
     move-result-object v1
 
     .line 47
-    sget v2, Lzk7;->g2:I
+    sget v2, Lxm7;->g2:I
 
     .line 48
     .line 49
-    invoke-virtual {v1, p0, v2}, Lzk7;->b(Lvk7;I)V
+    invoke-virtual {v1, p0, v2}, Lxm7;->b(Ltm7;I)V
 
     .line 50
     .line 51
     .line 52
-    invoke-static {v0}, Lzk7;->f(I)Lzk7;
+    invoke-static {v0}, Lxm7;->f(I)Lxm7;
 
     .line 53
     .line 54
@@ -7950,11 +7950,11 @@
     move-result-object v1
 
     .line 56
-    sget v2, Lzk7;->M:I
+    sget v2, Lxm7;->M:I
 
     .line 57
     .line 58
-    invoke-virtual {v1, p0, v2}, Lzk7;->b(Lvk7;I)V
+    invoke-virtual {v1, p0, v2}, Lxm7;->b(Ltm7;I)V
 
     .line 59
     .line 60
@@ -7967,7 +7967,7 @@
 
     .line 64
     :cond_0
-    invoke-static {}, Lzk7;->e()Lzk7;
+    invoke-static {}, Lxm7;->e()Lxm7;
 
     .line 65
     .line 66
@@ -7975,16 +7975,16 @@
     move-result-object v0
 
     .line 68
-    sget v3, Lzk7;->i4:I
+    sget v3, Lxm7;->m4:I
 
     .line 69
     .line 70
-    invoke-virtual {v0, p0, v3}, Lzk7;->b(Lvk7;I)V
+    invoke-virtual {v0, p0, v3}, Lxm7;->b(Ltm7;I)V
 
     .line 71
     .line 72
     .line 73
-    invoke-static {}, Lzk7;->e()Lzk7;
+    invoke-static {}, Lxm7;->e()Lxm7;
 
     .line 74
     .line 75
@@ -7992,11 +7992,11 @@
     move-result-object v0
 
     .line 77
-    sget v3, Lzk7;->n4:I
+    sget v3, Lxm7;->r4:I
 
     .line 78
     .line 79
-    invoke-virtual {v0, p0, v3}, Lzk7;->b(Lvk7;I)V
+    invoke-virtual {v0, p0, v3}, Lxm7;->b(Ltm7;I)V
 
     .line 80
     .line 81
@@ -8009,19 +8009,19 @@
     move-result v0
 
     .line 86
-    iput v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->L:I
+    iput v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->O:I
 
     .line 87
     .line 88
-    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->K:[Lkya;
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->N:[Lwya;
 
     .line 89
     .line 90
-    new-instance v3, Le4c;
+    new-instance v3, Lrre;
 
     .line 91
     .line 92
-    invoke-direct {v3, p1}, Le4c;-><init>(Z)V
+    invoke-direct {v3, p1}, Lrre;-><init>(Z)V
 
     .line 93
     .line 94
@@ -8030,15 +8030,15 @@
 
     .line 96
     .line 97
-    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->K:[Lkya;
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->N:[Lwya;
 
     .line 98
     .line 99
-    new-instance v3, Lre2;
+    new-instance v3, Lue2;
 
     .line 100
     .line 101
-    invoke-direct {v3, p1}, Lre2;-><init>(Z)V
+    invoke-direct {v3, p1}, Lue2;-><init>(Z)V
 
     .line 102
     .line 103
@@ -8050,15 +8050,15 @@
 
     .line 106
     .line 107
-    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->K:[Lkya;
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->N:[Lwya;
 
     .line 108
     .line 109
-    new-instance v3, Lv5a;
+    new-instance v3, Lt6a;
 
     .line 110
     .line 111
-    invoke-direct {v3, p1}, Lv5a;-><init>(Z)V
+    invoke-direct {v3, p1}, Lt6a;-><init>(Z)V
 
     .line 112
     .line 113
@@ -8067,18 +8067,18 @@
 
     .line 115
     .line 116
-    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->K:[Lkya;
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->N:[Lwya;
 
     .line 117
     .line 118
-    new-instance v3, Lle8;
+    new-instance v3, Ldg8;
 
     .line 119
     .line 120
     const/4 v5, 0x0
 
     .line 121
-    invoke-direct {v3, v5, p1}, Lle8;-><init>(Lckb;Z)V
+    invoke-direct {v3, v5, p1}, Ldg8;-><init>(Ls7e;Z)V
 
     .line 122
     .line 123
@@ -8090,15 +8090,15 @@
 
     .line 126
     .line 127
-    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->K:[Lkya;
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->N:[Lwya;
 
     .line 128
     .line 129
-    new-instance v3, Ldk9;
+    new-instance v3, Lyk9;
 
     .line 130
     .line 131
-    invoke-direct {v3, p1}, Ldk9;-><init>(Z)V
+    invoke-direct {v3, p1}, Lyk9;-><init>(Z)V
 
     .line 132
     .line 133
@@ -8107,14 +8107,14 @@
 
     .line 135
     .line 136
-    new-instance v9, Lv51;
+    new-instance v9, Ll61;
 
     .line 137
     .line 138
     const/4 v0, 0x7
 
     .line 139
-    invoke-direct {v9, v0, p0, p0}, Lv51;-><init>(BLandroid/content/Context;Ljava/lang/Object;)V
+    invoke-direct {v9, v0, p0, p0}, Ll61;-><init>(BLandroid/content/Context;Ljava/lang/Object;)V
 
     .line 140
     .line 141
@@ -8149,7 +8149,7 @@
     const/4 v3, -0x1
 
     .line 158
-    invoke-static {v1, v3}, Lame;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static {v1, v3}, Lzch;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 159
     .line 160
@@ -8162,29 +8162,29 @@
     .line 163
     .line 164
     .line 165
-    new-instance v7, Lsg8;
+    new-instance v7, Lli8;
 
     .line 166
     .line 167
-    invoke-direct {v7, p0, p0}, Lsg8;-><init>(Lorg/telegram/ui/PopupNotificationActivity;Lorg/telegram/ui/PopupNotificationActivity;)V
+    invoke-direct {v7, p0, p0}, Lli8;-><init>(Lorg/telegram/ui/PopupNotificationActivity;Lorg/telegram/ui/PopupNotificationActivity;)V
 
     .line 168
     .line 169
     .line 170
-    iput-object v7, p0, Lorg/telegram/ui/PopupNotificationActivity;->F:Lsg8;
+    iput-object v7, p0, Lorg/telegram/ui/PopupNotificationActivity;->I:Lli8;
 
     .line 171
     .line 172
-    sget v8, Lgkb;->d6:I
+    sget v8, Lw7e;->X5:I
 
     .line 173
     .line 174
-    invoke-static {v8, v5, v7}, Lelb;->h(ILckb;Landroid/view/View;)V
+    invoke-static {v8, v5, v7}, Lz8e;->h(ILs7e;Landroid/view/View;)V
 
     .line 175
     .line 176
     .line 177
-    iget-object v7, p0, Lorg/telegram/ui/PopupNotificationActivity;->F:Lsg8;
+    iget-object v7, p0, Lorg/telegram/ui/PopupNotificationActivity;->I:Lli8;
 
     .line 178
     .line 179
@@ -8200,7 +8200,7 @@
 
     .line 184
     .line 185
-    invoke-static {v13, v1, v13, v10, v8}, Lame;->v(IFIFI)Landroid/widget/RelativeLayout$LayoutParams;
+    invoke-static {v13, v1, v13, v10, v8}, Lzch;->v(IFIFI)Landroid/widget/RelativeLayout$LayoutParams;
 
     .line 186
     .line 187
@@ -8221,7 +8221,7 @@
 
     .line 195
     .line 196
-    invoke-virtual {v0}, Lorg/telegram/ui/Components/ChatActivityEnterView;->f1()V
+    invoke-virtual {v0}, Lorg/telegram/ui/Components/ChatActivityEnterView;->m1()V
 
     .line 197
     .line 198
@@ -8243,7 +8243,7 @@
     move-object v8, p0
 
     .line 205
-    invoke-direct/range {v7 .. v12}, Lorg/telegram/ui/Components/ChatActivityEnterView;-><init>(Landroid/app/Activity;Lfja;Lvr1;ZLckb;)V
+    invoke-direct/range {v7 .. v12}, Lorg/telegram/ui/Components/ChatActivityEnterView;-><init>(Landroid/app/Activity;Lvja;Lpr1;ZLs7e;)V
 
     .line 206
     .line 207
@@ -8261,7 +8261,7 @@
     .line 213
     .line 214
     .line 215
-    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->F:Lsg8;
+    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->I:Lli8;
 
     .line 216
     .line 217
@@ -8273,7 +8273,7 @@
 
     .line 220
     .line 221
-    invoke-static {p1, v1, p1, v7, v13}, Lame;->v(IFIFI)Landroid/widget/RelativeLayout$LayoutParams;
+    invoke-static {p1, v1, p1, v7, v13}, Lzch;->v(IFIFI)Landroid/widget/RelativeLayout$LayoutParams;
 
     .line 222
     .line 223
@@ -8290,905 +8290,909 @@
 
     .line 229
     .line 230
-    new-instance v0, Ltg8;
+    new-instance v0, Lmi8;
 
     .line 231
     .line 232
-    invoke-direct {v0, v8}, Ltg8;-><init>(Lorg/telegram/ui/PopupNotificationActivity;)V
+    invoke-direct {v0, v8}, Lmi8;-><init>(Lorg/telegram/ui/PopupNotificationActivity;)V
 
     .line 233
     .line 234
     .line 235
-    invoke-virtual {p0, v0}, Lorg/telegram/ui/Components/ChatActivityEnterView;->setDelegate(Lsv1;)V
+    invoke-virtual {p0, v0}, Lorg/telegram/ui/Components/ChatActivityEnterView;->setDelegate(Lpv1;)V
 
     .line 236
     .line 237
     .line 238
-    new-instance p0, Ljy5;
+    new-instance p0, Lxp5;
 
     .line 239
     .line 240
-    invoke-direct {p0, v13, v8, v8}, Ljy5;-><init>(BLandroid/content/Context;Ljava/lang/Object;)V
+    const/16 v0, 0xf
 
     .line 241
     .line 242
-    .line 243
-    iput-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->n:Ljy5;
+    invoke-direct {p0, v0, v8, v8}, Lxp5;-><init>(BLandroid/content/Context;Ljava/lang/Object;)V
 
+    .line 243
     .line 244
     .line 245
-    iget-object v0, v8, Lorg/telegram/ui/PopupNotificationActivity;->F:Lsg8;
+    iput-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->n:Lxp5;
 
     .line 246
     .line 247
-    invoke-virtual {v0, p0, p1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;I)V
+    iget-object v0, v8, Lorg/telegram/ui/PopupNotificationActivity;->I:Lli8;
 
     .line 248
     .line 249
-    .line 250
-    new-instance p0, Lorg/telegram/ui/ActionBar/a;
+    invoke-virtual {v0, p0, p1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;I)V
 
+    .line 250
     .line 251
     .line 252
-    invoke-direct {p0, v8, v5}, Lorg/telegram/ui/ActionBar/a;-><init>(Landroid/content/Context;Lckb;)V
+    new-instance p0, Lorg/telegram/ui/ActionBar/a;
 
     .line 253
     .line 254
-    .line 255
-    iput-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->a:Lorg/telegram/ui/ActionBar/a;
+    invoke-direct {p0, v8, v5}, Lorg/telegram/ui/ActionBar/a;-><init>(Landroid/content/Context;Ls7e;)V
 
+    .line 255
     .line 256
     .line 257
-    invoke-virtual {p0, p1}, Lorg/telegram/ui/ActionBar/a;->setOccupyStatusBar(Z)V
+    iput-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->a:Lorg/telegram/ui/ActionBar/a;
 
     .line 258
     .line 259
-    .line 260
-    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->a:Lorg/telegram/ui/ActionBar/a;
+    invoke-virtual {p0, p1}, Lorg/telegram/ui/ActionBar/a;->setOccupyStatusBar(Z)V
 
+    .line 260
     .line 261
     .line 262
-    const v0, 0x7f08022b
+    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->a:Lorg/telegram/ui/ActionBar/a;
 
     .line 263
     .line 264
-    .line 265
-    invoke-virtual {p0, v0}, Lorg/telegram/ui/ActionBar/a;->setBackButtonImage(I)V
+    const v0, 0x7f08022e
 
+    .line 265
     .line 266
     .line 267
-    .line 268
-    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->a:Lorg/telegram/ui/ActionBar/a;
+    invoke-virtual {p0, v0}, Lorg/telegram/ui/ActionBar/a;->setBackButtonImage(I)V
 
+    .line 268
     .line 269
     .line 270
-    sget v0, Lgkb;->s8:I
+    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->a:Lorg/telegram/ui/ActionBar/a;
 
     .line 271
     .line 272
-    invoke-static {v0, v5, p0}, Lelb;->h(ILckb;Landroid/view/View;)V
+    sget v0, Lw7e;->m8:I
 
     .line 273
     .line 274
-    .line 275
-    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->a:Lorg/telegram/ui/ActionBar/a;
+    invoke-static {v0, v5, p0}, Lz8e;->h(ILs7e;Landroid/view/View;)V
 
+    .line 275
     .line 276
     .line 277
-    sget v0, Lgkb;->t8:I
+    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->a:Lorg/telegram/ui/ActionBar/a;
 
     .line 278
     .line 279
-    invoke-static {p0, v6, v0, v5}, Lelb;->l(Landroid/view/View;IILckb;)V
+    sget v0, Lw7e;->n8:I
 
     .line 280
     .line 281
-    .line 282
-    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->a:Lorg/telegram/ui/ActionBar/a;
+    invoke-static {p0, v6, v0, v5}, Lz8e;->l(Landroid/view/View;IILs7e;)V
 
+    .line 282
     .line 283
     .line 284
-    sget v0, Lgkb;->v8:I
+    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->a:Lorg/telegram/ui/ActionBar/a;
 
     .line 285
     .line 286
-    invoke-static {p0, v4, v0, v5}, Lelb;->l(Landroid/view/View;IILckb;)V
+    sget v0, Lw7e;->p8:I
 
     .line 287
     .line 288
-    .line 289
-    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->F:Lsg8;
+    invoke-static {p0, v4, v0, v5}, Lz8e;->l(Landroid/view/View;IILs7e;)V
 
+    .line 289
     .line 290
     .line 291
-    iget-object v0, v8, Lorg/telegram/ui/PopupNotificationActivity;->a:Lorg/telegram/ui/ActionBar/a;
+    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->I:Lli8;
 
     .line 292
     .line 293
-    invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+    iget-object v0, v8, Lorg/telegram/ui/PopupNotificationActivity;->a:Lorg/telegram/ui/ActionBar/a;
 
     .line 294
     .line 295
-    .line 296
-    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->a:Lorg/telegram/ui/ActionBar/a;
+    invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
+    .line 296
     .line 297
     .line 298
-    invoke-virtual {p0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->a:Lorg/telegram/ui/ActionBar/a;
 
     .line 299
     .line 300
+    invoke-virtual {p0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
     .line 301
+    .line 302
+    .line 303
     move-result-object p0
 
-    .line 302
-    iput v3, p0, Landroid/view/ViewGroup$LayoutParams;->width:I
-
-    .line 303
     .line 304
-    iget-object v0, v8, Lorg/telegram/ui/PopupNotificationActivity;->a:Lorg/telegram/ui/ActionBar/a;
+    iput v3, p0, Landroid/view/ViewGroup$LayoutParams;->width:I
 
     .line 305
     .line 306
-    invoke-virtual {v0, p0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+    iget-object v0, v8, Lorg/telegram/ui/PopupNotificationActivity;->a:Lorg/telegram/ui/ActionBar/a;
 
     .line 307
     .line 308
-    .line 309
-    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->a:Lorg/telegram/ui/ActionBar/a;
+    invoke-virtual {v0, p0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
+    .line 309
     .line 310
     .line 311
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/a;->w()Lq6;
+    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->a:Lorg/telegram/ui/ActionBar/a;
 
     .line 312
     .line 313
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/a;->y()Lp6;
+
     .line 314
+    .line 315
+    .line 316
     move-result-object p0
 
-    .line 315
-    const/high16 v0, 0x42600000    # 56.0f
-
-    .line 316
     .line 317
-    invoke-static {v0}, Lnl;->M(F)I
+    const/high16 v0, 0x42600000    # 56.0f
 
     .line 318
     .line 319
+    invoke-static {v0}, Lgm;->M(F)I
+
     .line 320
+    .line 321
+    .line 322
     move-result v0
 
-    .line 321
-    invoke-virtual {p0, v2, p1, v0}, Lq6;->g(III)Lr7;
-
-    .line 322
     .line 323
+    invoke-virtual {p0, v2, p1, v0}, Lp6;->f(III)Lp7;
+
     .line 324
+    .line 325
+    .line 326
     move-result-object p0
 
-    .line 325
-    new-instance v0, Landroid/widget/TextView;
-
-    .line 326
     .line 327
-    invoke-direct {v0, v8}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
+    new-instance v0, Landroid/widget/TextView;
 
     .line 328
     .line 329
-    .line 330
-    iput-object v0, v8, Lorg/telegram/ui/PopupNotificationActivity;->h:Landroid/widget/TextView;
+    invoke-direct {v0, v8}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
+    .line 330
     .line 331
     .line 332
-    sget v2, Lgkb;->B8:I
+    iput-object v0, v8, Lorg/telegram/ui/PopupNotificationActivity;->h:Landroid/widget/TextView;
 
     .line 333
     .line 334
-    invoke-static {v0, v2, v5}, Lelb;->W(Landroid/widget/TextView;ILckb;)V
+    sget v2, Lw7e;->v8:I
 
     .line 335
     .line 336
-    .line 337
-    iget-object v0, v8, Lorg/telegram/ui/PopupNotificationActivity;->h:Landroid/widget/TextView;
+    invoke-static {v0, v2, v5}, Lz8e;->W(Landroid/widget/TextView;ILs7e;)V
 
+    .line 337
     .line 338
     .line 339
-    const/high16 v7, 0x41600000    # 14.0f
+    iget-object v0, v8, Lorg/telegram/ui/PopupNotificationActivity;->h:Landroid/widget/TextView;
 
     .line 340
     .line 341
-    invoke-virtual {v0, v4, v7}, Landroid/widget/TextView;->setTextSize(IF)V
+    const/high16 v7, 0x41600000    # 14.0f
 
     .line 342
     .line 343
-    .line 344
-    iget-object v0, v8, Lorg/telegram/ui/PopupNotificationActivity;->h:Landroid/widget/TextView;
+    invoke-virtual {v0, v4, v7}, Landroid/widget/TextView;->setTextSize(IF)V
 
+    .line 344
     .line 345
     .line 346
-    const/16 v9, 0x11
+    iget-object v0, v8, Lorg/telegram/ui/PopupNotificationActivity;->h:Landroid/widget/TextView;
 
     .line 347
     .line 348
-    invoke-virtual {v0, v9}, Landroid/widget/TextView;->setGravity(I)V
+    const/16 v9, 0x11
 
     .line 349
     .line 350
-    .line 351
-    iget-object v0, v8, Lorg/telegram/ui/PopupNotificationActivity;->h:Landroid/widget/TextView;
+    invoke-virtual {v0, v9}, Landroid/widget/TextView;->setGravity(I)V
 
+    .line 351
     .line 352
     .line 353
-    const/16 v9, 0x38
+    iget-object v0, v8, Lorg/telegram/ui/PopupNotificationActivity;->h:Landroid/widget/TextView;
 
     .line 354
     .line 355
-    invoke-static {v1, v9}, Lame;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
+    const/16 v9, 0x38
 
     .line 356
     .line 357
+    invoke-static {v1, v9}, Lzch;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
+
     .line 358
+    .line 359
+    .line 360
     move-result-object v1
 
-    .line 359
+    .line 361
     invoke-virtual {p0, v0, v1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 360
-    .line 361
     .line 362
-    new-instance p0, Landroid/widget/FrameLayout;
-
     .line 363
     .line 364
-    invoke-direct {p0, v8}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
+    new-instance p0, Landroid/widget/FrameLayout;
 
     .line 365
     .line 366
-    .line 367
-    iput-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->f:Landroid/widget/FrameLayout;
+    invoke-direct {p0, v8}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
 
+    .line 367
     .line 368
     .line 369
-    const/high16 v0, 0x40800000    # 4.0f
+    iput-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->f:Landroid/widget/FrameLayout;
 
     .line 370
     .line 371
-    invoke-static {v0}, Lnl;->M(F)I
+    const/high16 v0, 0x40800000    # 4.0f
 
     .line 372
     .line 373
+    invoke-static {v0}, Lgm;->M(F)I
+
     .line 374
+    .line 375
+    .line 376
     move-result v1
 
-    .line 375
-    invoke-static {v0}, Lnl;->M(F)I
-
-    .line 376
     .line 377
+    invoke-static {v0}, Lgm;->M(F)I
+
     .line 378
+    .line 379
+    .line 380
     move-result v9
 
-    .line 379
+    .line 381
     invoke-virtual {p0, v1, p1, v9, p1}, Landroid/view/View;->setPadding(IIII)V
 
-    .line 380
-    .line 381
     .line 382
-    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->a:Lorg/telegram/ui/ActionBar/a;
-
     .line 383
     .line 384
-    iget-object v1, v8, Lorg/telegram/ui/PopupNotificationActivity;->f:Landroid/widget/FrameLayout;
+    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->a:Lorg/telegram/ui/ActionBar/a;
 
     .line 385
     .line 386
-    invoke-virtual {p0, v1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+    iget-object v1, v8, Lorg/telegram/ui/PopupNotificationActivity;->f:Landroid/widget/FrameLayout;
 
     .line 387
     .line 388
-    .line 389
-    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->f:Landroid/widget/FrameLayout;
+    invoke-virtual {p0, v1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
+    .line 389
     .line 390
     .line 391
-    invoke-virtual {p0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->f:Landroid/widget/FrameLayout;
 
     .line 392
     .line 393
+    invoke-virtual {p0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
     .line 394
+    .line 395
+    .line 396
     move-result-object p0
 
-    .line 395
-    check-cast p0, Landroid/widget/FrameLayout$LayoutParams;
-
-    .line 396
     .line 397
-    iput v3, p0, Landroid/widget/FrameLayout$LayoutParams;->height:I
+    check-cast p0, Landroid/widget/FrameLayout$LayoutParams;
 
     .line 398
     .line 399
-    const/4 v1, -0x2
+    iput v3, p0, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
     .line 400
-    iput v1, p0, Landroid/widget/FrameLayout$LayoutParams;->width:I
-
     .line 401
+    const/4 v1, -0x2
+
     .line 402
-    const/high16 v3, 0x42400000    # 48.0f
+    iput v1, p0, Landroid/widget/FrameLayout$LayoutParams;->width:I
 
     .line 403
     .line 404
-    invoke-static {v3}, Lnl;->M(F)I
+    const/high16 v3, 0x42400000    # 48.0f
 
     .line 405
     .line 406
+    invoke-static {v3}, Lgm;->M(F)I
+
     .line 407
+    .line 408
+    .line 409
     move-result v3
 
-    .line 408
-    iput v3, p0, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
-
-    .line 409
     .line 410
-    const/high16 v3, 0x42700000    # 60.0f
+    iput v3, p0, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
 
     .line 411
     .line 412
-    invoke-static {v3}, Lnl;->M(F)I
+    const/high16 v3, 0x42700000    # 60.0f
 
     .line 413
     .line 414
+    invoke-static {v3}, Lgm;->M(F)I
+
     .line 415
+    .line 416
+    .line 417
     move-result v3
 
-    .line 416
-    iput v3, p0, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
-
-    .line 417
     .line 418
-    const/16 v3, 0x33
+    iput v3, p0, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
 
     .line 419
     .line 420
-    iput v3, p0, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
+    const/16 v3, 0x33
 
     .line 421
     .line 422
-    iget-object v3, v8, Lorg/telegram/ui/PopupNotificationActivity;->f:Landroid/widget/FrameLayout;
+    iput v3, p0, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
 
     .line 423
     .line 424
-    invoke-virtual {v3, p0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+    iget-object v3, v8, Lorg/telegram/ui/PopupNotificationActivity;->f:Landroid/widget/FrameLayout;
 
     .line 425
     .line 426
-    .line 427
-    new-instance p0, Lqb0;
+    invoke-virtual {v3, p0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
+    .line 427
     .line 428
     .line 429
-    invoke-direct {p0, v8}, Lqb0;-><init>(Landroid/content/Context;)V
+    new-instance p0, Lmc0;
 
     .line 430
     .line 431
-    .line 432
-    iput-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->c:Lqb0;
+    invoke-direct {p0, v8}, Lmc0;-><init>(Landroid/content/Context;)V
 
+    .line 432
     .line 433
     .line 434
-    const/high16 v3, 0x41a80000    # 21.0f
+    iput-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->c:Lmc0;
 
     .line 435
     .line 436
-    invoke-static {v3}, Lnl;->M(F)I
+    const/high16 v3, 0x41a80000    # 21.0f
 
     .line 437
     .line 438
+    invoke-static {v3}, Lgm;->M(F)I
+
     .line 439
+    .line 440
+    .line 441
     move-result v3
 
-    .line 440
-    invoke-virtual {p0, v3}, Lqb0;->setRoundRadius(I)V
-
-    .line 441
     .line 442
-    .line 443
-    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->f:Landroid/widget/FrameLayout;
+    invoke-virtual {p0, v3}, Lmc0;->setRoundRadius(I)V
 
+    .line 443
     .line 444
     .line 445
-    iget-object v3, v8, Lorg/telegram/ui/PopupNotificationActivity;->c:Lqb0;
+    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->f:Landroid/widget/FrameLayout;
 
     .line 446
     .line 447
-    invoke-virtual {p0, v3}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+    iget-object v3, v8, Lorg/telegram/ui/PopupNotificationActivity;->c:Lmc0;
 
     .line 448
     .line 449
-    .line 450
-    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->c:Lqb0;
+    invoke-virtual {p0, v3}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
+    .line 450
     .line 451
     .line 452
-    invoke-virtual {p0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->c:Lmc0;
 
     .line 453
     .line 454
+    invoke-virtual {p0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
     .line 455
+    .line 456
+    .line 457
     move-result-object p0
 
-    .line 456
-    check-cast p0, Landroid/widget/FrameLayout$LayoutParams;
-
-    .line 457
     .line 458
-    const/high16 v3, 0x42280000    # 42.0f
+    check-cast p0, Landroid/widget/FrameLayout$LayoutParams;
 
     .line 459
     .line 460
-    invoke-static {v3}, Lnl;->M(F)I
+    const/high16 v3, 0x42280000    # 42.0f
 
     .line 461
     .line 462
+    invoke-static {v3}, Lgm;->M(F)I
+
     .line 463
+    .line 464
+    .line 465
     move-result v9
 
-    .line 464
-    iput v9, p0, Landroid/widget/FrameLayout$LayoutParams;->width:I
-
-    .line 465
     .line 466
-    invoke-static {v3}, Lnl;->M(F)I
+    iput v9, p0, Landroid/widget/FrameLayout$LayoutParams;->width:I
 
     .line 467
     .line 468
+    invoke-static {v3}, Lgm;->M(F)I
+
     .line 469
+    .line 470
+    .line 471
     move-result v3
 
-    .line 470
-    iput v3, p0, Landroid/widget/FrameLayout$LayoutParams;->height:I
-
-    .line 471
     .line 472
-    const/high16 v3, 0x40400000    # 3.0f
+    iput v3, p0, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
     .line 473
     .line 474
-    invoke-static {v3}, Lnl;->M(F)I
+    const/high16 v3, 0x40400000    # 3.0f
 
     .line 475
     .line 476
+    invoke-static {v3}, Lgm;->M(F)I
+
     .line 477
+    .line 478
+    .line 479
     move-result v3
 
-    .line 478
-    iput v3, p0, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
-
-    .line 479
     .line 480
-    iget-object v3, v8, Lorg/telegram/ui/PopupNotificationActivity;->c:Lqb0;
+    iput v3, p0, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
     .line 481
     .line 482
-    invoke-virtual {v3, p0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+    iget-object v3, v8, Lorg/telegram/ui/PopupNotificationActivity;->c:Lmc0;
 
     .line 483
     .line 484
-    .line 485
-    new-instance p0, Landroid/widget/TextView;
+    invoke-virtual {v3, p0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
+    .line 485
     .line 486
     .line 487
-    invoke-direct {p0, v8}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
+    new-instance p0, Landroid/widget/TextView;
 
     .line 488
     .line 489
-    .line 490
-    iput-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->d:Landroid/widget/TextView;
+    invoke-direct {p0, v8}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
+    .line 490
     .line 491
     .line 492
-    sget v3, Lgkb;->A8:I
+    iput-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->d:Landroid/widget/TextView;
 
     .line 493
     .line 494
-    invoke-static {p0, v3, v5}, Lelb;->W(Landroid/widget/TextView;ILckb;)V
+    sget v3, Lw7e;->u8:I
 
     .line 495
     .line 496
-    .line 497
-    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->d:Landroid/widget/TextView;
+    invoke-static {p0, v3, v5}, Lz8e;->W(Landroid/widget/TextView;ILs7e;)V
 
+    .line 497
     .line 498
     .line 499
-    const/high16 v3, 0x41900000    # 18.0f
+    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->d:Landroid/widget/TextView;
 
     .line 500
     .line 501
-    invoke-virtual {p0, v4, v3}, Landroid/widget/TextView;->setTextSize(IF)V
+    const/high16 v3, 0x41900000    # 18.0f
 
     .line 502
     .line 503
-    .line 504
-    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->d:Landroid/widget/TextView;
+    invoke-virtual {p0, v4, v3}, Landroid/widget/TextView;->setTextSize(IF)V
 
+    .line 504
     .line 505
     .line 506
-    invoke-virtual {p0, v4}, Landroid/widget/TextView;->setLines(I)V
+    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->d:Landroid/widget/TextView;
 
     .line 507
     .line 508
-    .line 509
-    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->d:Landroid/widget/TextView;
+    invoke-virtual {p0, v4}, Landroid/widget/TextView;->setLines(I)V
 
+    .line 509
     .line 510
     .line 511
-    invoke-virtual {p0, v4}, Landroid/widget/TextView;->setMaxLines(I)V
+    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->d:Landroid/widget/TextView;
 
     .line 512
     .line 513
-    .line 514
-    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->d:Landroid/widget/TextView;
+    invoke-virtual {p0, v4}, Landroid/widget/TextView;->setMaxLines(I)V
 
+    .line 514
     .line 515
     .line 516
-    invoke-virtual {p0, v4}, Landroid/widget/TextView;->setSingleLine(Z)V
+    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->d:Landroid/widget/TextView;
 
     .line 517
     .line 518
-    .line 519
-    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->d:Landroid/widget/TextView;
+    invoke-virtual {p0, v4}, Landroid/widget/TextView;->setSingleLine(Z)V
 
+    .line 519
     .line 520
     .line 521
-    sget-object v3, Landroid/text/TextUtils$TruncateAt;->END:Landroid/text/TextUtils$TruncateAt;
+    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->d:Landroid/widget/TextView;
 
     .line 522
     .line 523
-    invoke-virtual {p0, v3}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
+    sget-object v3, Landroid/text/TextUtils$TruncateAt;->END:Landroid/text/TextUtils$TruncateAt;
 
     .line 524
     .line 525
-    .line 526
-    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->d:Landroid/widget/TextView;
+    invoke-virtual {p0, v3}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
 
+    .line 526
     .line 527
     .line 528
-    invoke-virtual {p0, v6}, Landroid/widget/TextView;->setGravity(I)V
+    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->d:Landroid/widget/TextView;
 
     .line 529
     .line 530
-    .line 531
-    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->d:Landroid/widget/TextView;
+    invoke-virtual {p0, v6}, Landroid/widget/TextView;->setGravity(I)V
 
+    .line 531
     .line 532
     .line 533
-    invoke-static {}, Lnl;->o()Landroid/graphics/Typeface;
+    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->d:Landroid/widget/TextView;
 
     .line 534
     .line 535
+    invoke-static {}, Lgm;->o()Landroid/graphics/Typeface;
+
     .line 536
+    .line 537
+    .line 538
     move-result-object v9
 
-    .line 537
+    .line 539
     invoke-virtual {p0, v9}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
 
-    .line 538
-    .line 539
     .line 540
-    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->f:Landroid/widget/FrameLayout;
-
     .line 541
     .line 542
-    iget-object v9, v8, Lorg/telegram/ui/PopupNotificationActivity;->d:Landroid/widget/TextView;
+    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->f:Landroid/widget/FrameLayout;
 
     .line 543
     .line 544
-    invoke-virtual {p0, v9}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+    iget-object v9, v8, Lorg/telegram/ui/PopupNotificationActivity;->d:Landroid/widget/TextView;
 
     .line 545
     .line 546
-    .line 547
-    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->d:Landroid/widget/TextView;
+    invoke-virtual {p0, v9}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
+    .line 547
     .line 548
     .line 549
-    invoke-virtual {p0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->d:Landroid/widget/TextView;
 
     .line 550
     .line 551
+    invoke-virtual {p0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
     .line 552
+    .line 553
+    .line 554
     move-result-object p0
 
-    .line 553
-    check-cast p0, Landroid/widget/FrameLayout$LayoutParams;
-
-    .line 554
     .line 555
-    iput v1, p0, Landroid/widget/FrameLayout$LayoutParams;->width:I
+    check-cast p0, Landroid/widget/FrameLayout$LayoutParams;
 
     .line 556
     .line 557
-    iput v1, p0, Landroid/widget/FrameLayout$LayoutParams;->height:I
+    iput v1, p0, Landroid/widget/FrameLayout$LayoutParams;->width:I
 
     .line 558
     .line 559
-    const/high16 v9, 0x42580000    # 54.0f
+    iput v1, p0, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
     .line 560
     .line 561
-    invoke-static {v9}, Lnl;->M(F)I
+    const/high16 v9, 0x42580000    # 54.0f
 
     .line 562
     .line 563
+    invoke-static {v9}, Lgm;->M(F)I
+
     .line 564
+    .line 565
+    .line 566
     move-result v10
 
-    .line 565
-    iput v10, p0, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
-
-    .line 566
     .line 567
-    const/high16 v10, 0x41b00000    # 22.0f
+    iput v10, p0, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
 
     .line 568
     .line 569
-    invoke-static {v10}, Lnl;->M(F)I
+    const/high16 v10, 0x41b00000    # 22.0f
 
     .line 570
     .line 571
+    invoke-static {v10}, Lgm;->M(F)I
+
     .line 572
+    .line 573
+    .line 574
     move-result v10
 
-    .line 573
-    iput v10, p0, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
-
-    .line 574
     .line 575
-    const/16 v10, 0x50
+    iput v10, p0, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
 
     .line 576
     .line 577
-    iput v10, p0, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
+    const/16 v10, 0x50
 
     .line 578
     .line 579
-    iget-object v11, v8, Lorg/telegram/ui/PopupNotificationActivity;->d:Landroid/widget/TextView;
+    iput v10, p0, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
 
     .line 580
     .line 581
-    invoke-virtual {v11, p0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+    iget-object v11, v8, Lorg/telegram/ui/PopupNotificationActivity;->d:Landroid/widget/TextView;
 
     .line 582
     .line 583
-    .line 584
-    new-instance p0, Landroid/widget/TextView;
+    invoke-virtual {v11, p0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
+    .line 584
     .line 585
     .line 586
-    invoke-direct {p0, v8}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
+    new-instance p0, Landroid/widget/TextView;
 
     .line 587
     .line 588
-    .line 589
-    iput-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->e:Landroid/widget/TextView;
+    invoke-direct {p0, v8}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
+    .line 589
     .line 590
     .line 591
-    invoke-static {p0, v2, v5}, Lelb;->W(Landroid/widget/TextView;ILckb;)V
+    iput-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->e:Landroid/widget/TextView;
 
     .line 592
     .line 593
-    .line 594
-    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->e:Landroid/widget/TextView;
+    invoke-static {p0, v2, v5}, Lz8e;->W(Landroid/widget/TextView;ILs7e;)V
 
+    .line 594
     .line 595
     .line 596
-    invoke-virtual {p0, v4, v7}, Landroid/widget/TextView;->setTextSize(IF)V
+    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->e:Landroid/widget/TextView;
 
     .line 597
     .line 598
-    .line 599
-    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->e:Landroid/widget/TextView;
+    invoke-virtual {p0, v4, v7}, Landroid/widget/TextView;->setTextSize(IF)V
 
+    .line 599
     .line 600
     .line 601
-    invoke-virtual {p0, v4}, Landroid/widget/TextView;->setLines(I)V
+    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->e:Landroid/widget/TextView;
 
     .line 602
     .line 603
-    .line 604
-    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->e:Landroid/widget/TextView;
+    invoke-virtual {p0, v4}, Landroid/widget/TextView;->setLines(I)V
 
+    .line 604
     .line 605
     .line 606
-    invoke-virtual {p0, v4}, Landroid/widget/TextView;->setMaxLines(I)V
+    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->e:Landroid/widget/TextView;
 
     .line 607
     .line 608
-    .line 609
-    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->e:Landroid/widget/TextView;
+    invoke-virtual {p0, v4}, Landroid/widget/TextView;->setMaxLines(I)V
 
+    .line 609
     .line 610
     .line 611
-    invoke-virtual {p0, v4}, Landroid/widget/TextView;->setSingleLine(Z)V
+    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->e:Landroid/widget/TextView;
 
     .line 612
     .line 613
-    .line 614
-    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->e:Landroid/widget/TextView;
+    invoke-virtual {p0, v4}, Landroid/widget/TextView;->setSingleLine(Z)V
 
+    .line 614
     .line 615
     .line 616
-    invoke-virtual {p0, v3}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
+    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->e:Landroid/widget/TextView;
 
     .line 617
     .line 618
-    .line 619
-    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->e:Landroid/widget/TextView;
+    invoke-virtual {p0, v3}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
 
+    .line 619
     .line 620
     .line 621
-    invoke-virtual {p0, v6}, Landroid/widget/TextView;->setGravity(I)V
+    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->e:Landroid/widget/TextView;
 
     .line 622
     .line 623
-    .line 624
-    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->f:Landroid/widget/FrameLayout;
+    invoke-virtual {p0, v6}, Landroid/widget/TextView;->setGravity(I)V
 
+    .line 624
     .line 625
     .line 626
-    iget-object v2, v8, Lorg/telegram/ui/PopupNotificationActivity;->e:Landroid/widget/TextView;
+    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->f:Landroid/widget/FrameLayout;
 
     .line 627
     .line 628
-    invoke-virtual {p0, v2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+    iget-object v2, v8, Lorg/telegram/ui/PopupNotificationActivity;->e:Landroid/widget/TextView;
 
     .line 629
     .line 630
-    .line 631
-    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->e:Landroid/widget/TextView;
+    invoke-virtual {p0, v2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
+    .line 631
     .line 632
     .line 633
-    invoke-virtual {p0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->e:Landroid/widget/TextView;
 
     .line 634
     .line 635
+    invoke-virtual {p0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
     .line 636
+    .line 637
+    .line 638
     move-result-object p0
 
-    .line 637
-    check-cast p0, Landroid/widget/FrameLayout$LayoutParams;
-
-    .line 638
     .line 639
-    iput v1, p0, Landroid/widget/FrameLayout$LayoutParams;->width:I
+    check-cast p0, Landroid/widget/FrameLayout$LayoutParams;
 
     .line 640
     .line 641
-    iput v1, p0, Landroid/widget/FrameLayout$LayoutParams;->height:I
+    iput v1, p0, Landroid/widget/FrameLayout$LayoutParams;->width:I
 
     .line 642
     .line 643
-    invoke-static {v9}, Lnl;->M(F)I
+    iput v1, p0, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
     .line 644
     .line 645
+    invoke-static {v9}, Lgm;->M(F)I
+
     .line 646
+    .line 647
+    .line 648
     move-result v1
 
-    .line 647
-    iput v1, p0, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
-
-    .line 648
     .line 649
-    invoke-static {v0}, Lnl;->M(F)I
+    iput v1, p0, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
 
     .line 650
     .line 651
+    invoke-static {v0}, Lgm;->M(F)I
+
     .line 652
+    .line 653
+    .line 654
     move-result v0
 
-    .line 653
-    iput v0, p0, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
-
-    .line 654
     .line 655
-    iput v10, p0, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
+    iput v0, p0, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
 
     .line 656
     .line 657
-    iget-object v0, v8, Lorg/telegram/ui/PopupNotificationActivity;->e:Landroid/widget/TextView;
+    iput v10, p0, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
 
     .line 658
     .line 659
-    invoke-virtual {v0, p0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+    iget-object v0, v8, Lorg/telegram/ui/PopupNotificationActivity;->e:Landroid/widget/TextView;
 
     .line 660
     .line 661
-    .line 662
-    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->a:Lorg/telegram/ui/ActionBar/a;
+    invoke-virtual {v0, p0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
+    .line 662
     .line 663
     .line 664
-    new-instance v0, Llo5;
+    iget-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->a:Lorg/telegram/ui/ActionBar/a;
 
     .line 665
     .line 666
-    const/16 v1, 0x18
+    new-instance v0, Lgr5;
 
     .line 667
     .line 668
-    invoke-direct {v0, v8, v1}, Llo5;-><init>(Ljava/lang/Object;B)V
+    const/16 v1, 0x1a
 
     .line 669
     .line 670
-    .line 671
-    invoke-virtual {p0, v0}, Lorg/telegram/ui/ActionBar/a;->setActionBarMenuOnItemClick(Lb6;)V
+    invoke-direct {v0, v8, v1}, Lgr5;-><init>(Ljava/lang/Object;B)V
 
+    .line 671
     .line 672
     .line 673
-    .line 674
-    sget-object p0, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
+    invoke-virtual {p0, v0}, Lorg/telegram/ui/ActionBar/a;->setActionBarMenuOnItemClick(La6;)V
 
+    .line 674
     .line 675
     .line 676
-    const-string v0, "power"
+    sget-object p0, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
 
     .line 677
     .line 678
-    invoke-virtual {p0, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+    const-string v0, "power"
 
     .line 679
     .line 680
+    invoke-virtual {p0, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
     .line 681
+    .line 682
+    .line 683
     move-result-object p0
 
-    .line 682
-    check-cast p0, Landroid/os/PowerManager;
-
-    .line 683
     .line 684
-    const v0, 0x10000006
+    check-cast p0, Landroid/os/PowerManager;
 
     .line 685
     .line 686
-    .line 687
-    const-string v1, "screen"
+    const v0, 0x10000006
 
+    .line 687
     .line 688
     .line 689
-    invoke-virtual {p0, v0, v1}, Landroid/os/PowerManager;->newWakeLock(ILjava/lang/String;)Landroid/os/PowerManager$WakeLock;
+    const-string v1, "screen"
 
     .line 690
     .line 691
+    invoke-virtual {p0, v0, v1}, Landroid/os/PowerManager;->newWakeLock(ILjava/lang/String;)Landroid/os/PowerManager$WakeLock;
+
     .line 692
+    .line 693
+    .line 694
     move-result-object p0
 
-    .line 693
-    iput-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->U:Landroid/os/PowerManager$WakeLock;
-
-    .line 694
     .line 695
-    invoke-virtual {p0, p1}, Landroid/os/PowerManager$WakeLock;->setReferenceCounted(Z)V
+    iput-object p0, v8, Lorg/telegram/ui/PopupNotificationActivity;->X:Landroid/os/PowerManager$WakeLock;
 
     .line 696
     .line 697
-    .line 698
-    invoke-virtual {v8}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
+    invoke-virtual {p0, p1}, Landroid/os/PowerManager$WakeLock;->setReferenceCounted(Z)V
 
+    .line 698
     .line 699
     .line 700
+    invoke-virtual {v8}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
+
     .line 701
+    .line 702
+    .line 703
     move-result-object p0
 
-    .line 702
+    .line 704
     invoke-virtual {v8, p0}, Lorg/telegram/ui/PopupNotificationActivity;->h(Landroid/content/Intent;)V
 
-    .line 703
-    .line 704
     .line 705
+    .line 706
+    .line 707
     return-void
 .end method
 
@@ -9206,7 +9210,7 @@
     .line 5
     .line 6
     .line 7
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 8
     .line 9
@@ -9218,7 +9222,7 @@
 
     .line 12
     .line 13
-    iget-object v2, v0, Lorg/telegram/messenger/MediaController;->L0:Landroid/view/ViewGroup;
+    iget-object v2, v0, Lorg/telegram/messenger/MediaController;->O0:Landroid/view/ViewGroup;
 
     .line 14
     .line 15
@@ -9229,12 +9233,12 @@
 
     .line 17
     .line 18
-    iput-object v3, v0, Lorg/telegram/messenger/MediaController;->L0:Landroid/view/ViewGroup;
+    iput-object v3, v0, Lorg/telegram/messenger/MediaController;->O0:Landroid/view/ViewGroup;
 
     .line 19
     .line 20
     :cond_0
-    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Landroid/os/PowerManager$WakeLock;
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->X:Landroid/os/PowerManager$WakeLock;
 
     .line 21
     .line 22
@@ -9250,7 +9254,7 @@
 
     .line 27
     .line 28
-    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Landroid/os/PowerManager$WakeLock;
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->X:Landroid/os/PowerManager$WakeLock;
 
     .line 29
     .line 30
@@ -9260,7 +9264,7 @@
     .line 32
     .line 33
     :cond_1
-    iget-object p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->c:Lqb0;
+    iget-object p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->c:Lmc0;
 
     .line 34
     .line 35
@@ -9268,7 +9272,7 @@
 
     .line 36
     .line 37
-    invoke-virtual {p0, v3}, Lqb0;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {p0, v3}, Lmc0;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
     .line 38
     .line 39
@@ -9319,7 +9323,7 @@
 
     .line 11
     .line 12
-    invoke-virtual {v1, v0}, Lorg/telegram/ui/Components/ChatActivityEnterView;->M0(Z)V
+    invoke-virtual {v1, v0}, Lorg/telegram/ui/Components/ChatActivityEnterView;->Q0(Z)V
 
     .line 13
     .line 14
@@ -9334,7 +9338,7 @@
     .line 19
     .line 20
     :cond_0
-    iget p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->M:I
+    iget p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->P:I
 
     .line 21
     .line 22
@@ -9405,7 +9409,7 @@
     const/4 p3, 0x0
 
     .line 20
-    invoke-static {p2, p3}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p3}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 21
     .line 22
@@ -9413,20 +9417,20 @@
     move-result-object p2
 
     .line 24
-    iget-object v0, p1, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;->a:Lsd;
+    iget-object v0, p1, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;->a:Lve;
 
     .line 25
     .line 26
-    iput-object p2, v0, Lsd;->S:Ljava/lang/CharSequence;
+    iput-object p2, v0, Lve;->V:Ljava/lang/CharSequence;
 
     .line 27
     .line 28
-    const p2, 0x7f0fe0aa
+    const p2, 0x7f0fe03c
 
     .line 29
     .line 30
     .line 31
-    invoke-static {p2, p3}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p3}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 32
     .line 33
@@ -9434,16 +9438,16 @@
     move-result-object p2
 
     .line 35
-    iput-object p2, v0, Lsd;->U:Ljava/lang/CharSequence;
+    iput-object p2, v0, Lve;->X:Ljava/lang/CharSequence;
 
     .line 36
     .line 37
-    const p2, 0x7f0fe09f
+    const p2, 0x7f0fe031
 
     .line 38
     .line 39
     .line 40
-    invoke-static {p2, p3}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p3}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 41
     .line 42
@@ -9451,30 +9455,30 @@
     move-result-object p2
 
     .line 44
-    new-instance v0, Ll58;
+    new-instance v0, Lpy7;
 
     .line 45
     .line 46
-    const/16 v1, 0x9
+    const/16 v1, 0xd
 
     .line 47
     .line 48
-    invoke-direct {v0, p0, v1}, Ll58;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, v1}, Lpy7;-><init>(Ljava/lang/Object;B)V
 
     .line 49
     .line 50
     .line 51
-    invoke-virtual {p1, p2, v0}, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;->g(Ljava/lang/String;Lpd;)V
+    invoke-virtual {p1, p2, v0}, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;->g(Ljava/lang/String;Lne;)V
 
     .line 52
     .line 53
     .line 54
-    const p0, 0x7f0fe2b2
+    const p0, 0x7f0fe244
 
     .line 55
     .line 56
     .line 57
-    invoke-static {p0, p3}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p3}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 58
     .line 59
@@ -9482,12 +9486,12 @@
     move-result-object p0
 
     .line 61
-    invoke-virtual {p1, p0, p3}, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;->j(Ljava/lang/CharSequence;Lpd;)V
+    invoke-virtual {p1, p0, p3}, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;->j(Ljava/lang/CharSequence;Lne;)V
 
     .line 62
     .line 63
     .line 64
-    invoke-virtual {p1}, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;->o()Lsd;
+    invoke-virtual {p1}, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;->o()Lve;
 
     .line 65
     .line 66
@@ -9505,7 +9509,7 @@
     .line 2
     .line 3
     .line 4
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 5
     .line 6
@@ -9517,7 +9521,7 @@
 
     .line 9
     .line 10
-    iput-object v1, v0, Lorg/telegram/messenger/MediaController;->L0:Landroid/view/ViewGroup;
+    iput-object v1, v0, Lorg/telegram/messenger/MediaController;->O0:Landroid/view/ViewGroup;
 
     .line 11
     .line 12
@@ -9544,7 +9548,7 @@
     .line 22
     .line 23
     .line 24
-    iget-object p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Landroid/os/PowerManager$WakeLock;
+    iget-object p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->X:Landroid/os/PowerManager$WakeLock;
 
     .line 25
     .line 26
@@ -9564,7 +9568,7 @@
     .locals 5
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->b0:Ljava/util/ArrayList;
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->e0:Ljava/util/ArrayList;
 
     .line 2
     .line 3
@@ -9583,7 +9587,7 @@
 
     .line 9
     .line 10
-    iget v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->T:I
+    iget v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->W:I
 
     .line 11
     .line 12
@@ -9605,14 +9609,14 @@
 
     .line 19
     .line 20
-    iget v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->T:I
+    iget v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->W:I
 
     .line 21
     .line 22
     add-int/2addr v1, v2
 
     .line 23
-    iput v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->T:I
+    iput v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->W:I
 
     .line 24
     .line 25
@@ -9620,7 +9624,7 @@
 
     .line 26
     :cond_0
-    iput v4, p0, Lorg/telegram/ui/PopupNotificationActivity;->T:I
+    iput v4, p0, Lorg/telegram/ui/PopupNotificationActivity;->W:I
 
     .line 27
     .line 28
@@ -9636,11 +9640,11 @@
     move-result-object v1
 
     .line 33
-    check-cast v1, Lw07;
+    check-cast v1, Lh27;
 
     .line 34
     .line 35
-    iput-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iput-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 36
     .line 37
@@ -9656,7 +9660,7 @@
 
     .line 42
     .line 43
-    iget p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->T:I
+    iget p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->W:I
 
     .line 44
     .line 45
@@ -9736,15 +9740,15 @@
 
     .line 6
     :cond_0
-    iget v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->M:I
+    iget v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->P:I
 
     .line 7
     .line 8
-    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 9
     .line 10
-    iget v1, v1, Lw07;->K1:I
+    iget v1, v1, Lh27;->K1:I
 
     .line 11
     .line 12
@@ -9776,15 +9780,15 @@
     .line 24
     .line 25
     :cond_1
-    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 26
     .line 27
-    iget v0, v0, Lw07;->K1:I
+    iget v0, v0, Lh27;->K1:I
 
     .line 28
     .line 29
-    iput v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->M:I
+    iput v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->P:I
 
     .line 30
     .line 31
@@ -9805,23 +9809,23 @@
     const/4 v0, 0x0
 
     .line 39
-    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->O:Lorg/telegram/tgnet/TLRPC$Chat;
+    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lkjb;
 
     .line 40
     .line 41
-    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->N:Lorg/telegram/tgnet/TLRPC$User;
+    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->Q:Lioc;
 
     .line 42
     .line 43
-    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 44
     .line 45
-    iget-object v1, v1, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v1, v1, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 46
     .line 47
-    invoke-static {v1}, Lw07;->B0(Lorg/telegram/tgnet/TLRPC$Message;)J
+    invoke-static {v1}, Lh27;->E0(Lorg/telegram/tgnet/TLRPC$Message;)J
 
     .line 48
     .line 49
@@ -9833,20 +9837,20 @@
 
     .line 52
     .line 53
-    iget-object v5, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object v5, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 54
     .line 55
-    iget v5, v5, Lw07;->K1:I
+    iget v5, v5, Lh27;->K1:I
 
     .line 56
     .line 57
-    invoke-virtual {v1, v5, v3, v4}, Lorg/telegram/ui/Components/ChatActivityEnterView;->L1(IJ)V
+    invoke-virtual {v1, v5, v3, v4}, Lorg/telegram/ui/Components/ChatActivityEnterView;->S1(IJ)V
 
     .line 58
     .line 59
     .line 60
-    invoke-static {v3, v4}, Lib3;->B(J)Z
+    invoke-static {v3, v4}, Luc3;->B(J)Z
 
     .line 61
     .line 62
@@ -9858,15 +9862,15 @@
 
     .line 65
     .line 66
-    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 67
     .line 68
-    iget v1, v1, Lw07;->K1:I
+    iget v1, v1, Lh27;->K1:I
 
     .line 69
     .line 70
-    invoke-static {v1}, Ld97;->s1(I)Ld97;
+    invoke-static {v1}, Lra7;->w1(I)Lra7;
 
     .line 71
     .line 72
@@ -9895,7 +9899,7 @@
     move-result-object v5
 
     .line 85
-    invoke-virtual {v1, v5}, Ld97;->a1(Ljava/lang/Integer;)Lorg/telegram/tgnet/TLRPC$EncryptedChat;
+    invoke-virtual {v1, v5}, Lra7;->c1(Ljava/lang/Integer;)Lorg/telegram/tgnet/TLRPC$EncryptedChat;
 
     .line 86
     .line 87
@@ -9903,15 +9907,15 @@
     move-result-object v1
 
     .line 89
-    iget-object v5, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object v5, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 90
     .line 91
-    iget v5, v5, Lw07;->K1:I
+    iget v5, v5, Lh27;->K1:I
 
     .line 92
     .line 93
-    invoke-static {v5}, Ld97;->s1(I)Ld97;
+    invoke-static {v5}, Lra7;->w1(I)Lra7;
 
     .line 94
     .line 95
@@ -9931,7 +9935,7 @@
     move-result-object v1
 
     .line 103
-    invoke-virtual {v5, v1}, Ld97;->X1(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$User;
+    invoke-virtual {v5, v1}, Lra7;->b2(Ljava/lang/Long;)Lioc;
 
     .line 104
     .line 105
@@ -9939,7 +9943,7 @@
     move-result-object v1
 
     .line 107
-    iput-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->N:Lorg/telegram/tgnet/TLRPC$User;
+    iput-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->Q:Lioc;
 
     .line 108
     .line 109
@@ -9947,7 +9951,7 @@
 
     .line 110
     :cond_3
-    invoke-static {v3, v4}, Lib3;->D(J)Z
+    invoke-static {v3, v4}, Luc3;->D(J)Z
 
     .line 111
     .line 112
@@ -9959,15 +9963,15 @@
 
     .line 115
     .line 116
-    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 117
     .line 118
-    iget v1, v1, Lw07;->K1:I
+    iget v1, v1, Lh27;->K1:I
 
     .line 119
     .line 120
-    invoke-static {v1}, Ld97;->s1(I)Ld97;
+    invoke-static {v1}, Lra7;->w1(I)Lra7;
 
     .line 121
     .line 122
@@ -9983,7 +9987,7 @@
     move-result-object v5
 
     .line 128
-    invoke-virtual {v1, v5}, Ld97;->X1(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$User;
+    invoke-virtual {v1, v5}, Lra7;->b2(Ljava/lang/Long;)Lioc;
 
     .line 129
     .line 130
@@ -9991,7 +9995,7 @@
     move-result-object v1
 
     .line 132
-    iput-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->N:Lorg/telegram/tgnet/TLRPC$User;
+    iput-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->Q:Lioc;
 
     .line 133
     .line 134
@@ -9999,7 +10003,7 @@
 
     .line 135
     :cond_4
-    invoke-static {v3, v4}, Lib3;->y(J)Z
+    invoke-static {v3, v4}, Luc3;->y(J)Z
 
     .line 136
     .line 137
@@ -10011,15 +10015,15 @@
 
     .line 140
     .line 141
-    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 142
     .line 143
-    iget v1, v1, Lw07;->K1:I
+    iget v1, v1, Lh27;->K1:I
 
     .line 144
     .line 145
-    invoke-static {v1}, Ld97;->s1(I)Ld97;
+    invoke-static {v1}, Lra7;->w1(I)Lra7;
 
     .line 146
     .line 147
@@ -10038,7 +10042,7 @@
     move-result-object v5
 
     .line 154
-    invoke-virtual {v1, v5}, Ld97;->M0(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$Chat;
+    invoke-virtual {v1, v5}, Lra7;->O0(Ljava/lang/Long;)Lkjb;
 
     .line 155
     .line 156
@@ -10046,15 +10050,15 @@
     move-result-object v1
 
     .line 158
-    iput-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->O:Lorg/telegram/tgnet/TLRPC$Chat;
+    iput-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lkjb;
 
     .line 159
     .line 160
-    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 161
     .line 162
-    invoke-virtual {v1}, Lw07;->q3()Z
+    invoke-virtual {v1}, Lh27;->C3()Z
 
     .line 163
     .line 164
@@ -10066,15 +10070,15 @@
 
     .line 167
     .line 168
-    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 169
     .line 170
-    iget v1, v1, Lw07;->K1:I
+    iget v1, v1, Lh27;->K1:I
 
     .line 171
     .line 172
-    invoke-static {v1}, Ld97;->s1(I)Ld97;
+    invoke-static {v1}, Lra7;->w1(I)Lra7;
 
     .line 173
     .line 174
@@ -10082,19 +10086,19 @@
     move-result-object v1
 
     .line 176
-    iget-object v5, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object v5, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 177
     .line 178
-    iget-object v5, v5, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v5, v5, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 179
     .line 180
-    iget-object v5, v5, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object v5, v5, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lu6c;
 
     .line 181
     .line 182
-    iget-wide v5, v5, Lorg/telegram/tgnet/TLRPC$Peer;->user_id:J
+    iget-wide v5, v5, Lu6c;->user_id:J
 
     .line 183
     .line 184
@@ -10106,7 +10110,7 @@
     move-result-object v5
 
     .line 188
-    invoke-virtual {v1, v5}, Ld97;->X1(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$User;
+    invoke-virtual {v1, v5}, Lra7;->b2(Ljava/lang/Long;)Lioc;
 
     .line 189
     .line 190
@@ -10114,13 +10118,13 @@
     move-result-object v1
 
     .line 192
-    iput-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->N:Lorg/telegram/tgnet/TLRPC$User;
+    iput-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->Q:Lioc;
 
     .line 193
     .line 194
     :cond_5
     :goto_0
-    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->O:Lorg/telegram/tgnet/TLRPC$Chat;
+    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lkjb;
 
     .line 195
     .line 196
@@ -10132,7 +10136,7 @@
 
     .line 199
     .line 200
-    iget-object v1, v1, Lorg/telegram/tgnet/TLRPC$Chat;->title:Ljava/lang/String;
+    iget-object v1, v1, Lkjb;->title:Ljava/lang/String;
 
     .line 201
     .line 202
@@ -10141,7 +10145,7 @@
     .line 203
     .line 204
     .line 205
-    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->N:Lorg/telegram/tgnet/TLRPC$User;
+    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->Q:Lioc;
 
     .line 206
     .line 207
@@ -10153,7 +10157,7 @@
 
     .line 210
     .line 211
-    invoke-static {v1}, Lr7c;->r(Lorg/telegram/tgnet/TLRPC$User;)Ljava/lang/String;
+    invoke-static {v1}, Leve;->r(Lioc;)Ljava/lang/String;
 
     .line 212
     .line 213
@@ -10198,7 +10202,7 @@
 
     .line 233
     :cond_7
-    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->N:Lorg/telegram/tgnet/TLRPC$User;
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->Q:Lioc;
 
     .line 234
     .line 235
@@ -10210,7 +10214,7 @@
 
     .line 238
     .line 239
-    invoke-static {v0}, Lr7c;->r(Lorg/telegram/tgnet/TLRPC$User;)Ljava/lang/String;
+    invoke-static {v0}, Leve;->r(Lioc;)Ljava/lang/String;
 
     .line 240
     .line 241
@@ -10223,7 +10227,7 @@
     .line 244
     .line 245
     .line 246
-    invoke-static {v3, v4}, Lib3;->B(J)Z
+    invoke-static {v3, v4}, Luc3;->B(J)Z
 
     .line 247
     .line 248
@@ -10239,7 +10243,7 @@
 
     .line 253
     .line 254
-    const v0, 0x7f080255
+    const v0, 0x7f080258
 
     .line 255
     .line 256
@@ -10257,7 +10261,7 @@
 
     .line 263
     .line 264
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 265
     .line 266
@@ -10325,7 +10329,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 6
     .line 7
@@ -10333,7 +10337,7 @@
 
     .line 8
     .line 9
-    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->O:Lorg/telegram/tgnet/TLRPC$Chat;
+    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lkjb;
 
     .line 10
     .line 11
@@ -10341,7 +10345,7 @@
 
     .line 12
     .line 13
-    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->N:Lorg/telegram/tgnet/TLRPC$User;
+    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->Q:Lioc;
 
     .line 14
     .line 15
@@ -10349,7 +10353,7 @@
 
     .line 16
     .line 17
-    iget-wide v1, v1, Lorg/telegram/tgnet/TLRPC$User;->id:J
+    iget-wide v1, v1, Lioc;->id:J
 
     .line 18
     .line 19
@@ -10384,11 +10388,11 @@
 
     .line 33
     .line 34
-    iget v0, v0, Lw07;->K1:I
+    iget v0, v0, Lh27;->K1:I
 
     .line 35
     .line 36
-    invoke-static {v0}, Lvs2;->r(I)Lvs2;
+    invoke-static {v0}, Lws2;->r(I)Lws2;
 
     .line 37
     .line 38
@@ -10396,15 +10400,15 @@
     move-result-object v0
 
     .line 40
-    iget-object v0, v0, Lvs2;->g0:Lj$/util/concurrent/ConcurrentHashMap;
+    iget-object v0, v0, Lws2;->j0:Lj$/util/concurrent/ConcurrentHashMap;
 
     .line 41
     .line 42
-    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->N:Lorg/telegram/tgnet/TLRPC$User;
+    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->Q:Lioc;
 
     .line 43
     .line 44
-    iget-wide v1, v1, Lorg/telegram/tgnet/TLRPC$User;->id:J
+    iget-wide v1, v1, Lioc;->id:J
 
     .line 45
     .line 46
@@ -10428,15 +10432,15 @@
 
     .line 55
     .line 56
-    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 57
     .line 58
-    iget v0, v0, Lw07;->K1:I
+    iget v0, v0, Lh27;->K1:I
 
     .line 59
     .line 60
-    invoke-static {v0}, Lvs2;->r(I)Lvs2;
+    invoke-static {v0}, Lws2;->r(I)Lws2;
 
     .line 61
     .line 62
@@ -10444,7 +10448,7 @@
     move-result-object v0
 
     .line 64
-    iget-object v0, v0, Lvs2;->g0:Lj$/util/concurrent/ConcurrentHashMap;
+    iget-object v0, v0, Lws2;->j0:Lj$/util/concurrent/ConcurrentHashMap;
 
     .line 65
     .line 66
@@ -10460,15 +10464,15 @@
 
     .line 71
     .line 72
-    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 73
     .line 74
-    iget v0, v0, Lw07;->K1:I
+    iget v0, v0, Lh27;->K1:I
 
     .line 75
     .line 76
-    invoke-static {v0}, Lvs2;->r(I)Lvs2;
+    invoke-static {v0}, Lws2;->r(I)Lws2;
 
     .line 77
     .line 78
@@ -10476,7 +10480,7 @@
     move-result-object v0
 
     .line 80
-    invoke-virtual {v0}, Lvs2;->y()Z
+    invoke-virtual {v0}, Lws2;->y()Z
 
     .line 81
     .line 82
@@ -10489,11 +10493,11 @@
     .line 85
     .line 86
     :cond_0
-    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->N:Lorg/telegram/tgnet/TLRPC$User;
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->Q:Lioc;
 
     .line 87
     .line 88
-    iget-object v0, v0, Lorg/telegram/tgnet/TLRPC$User;->phone:Ljava/lang/String;
+    iget-object v0, v0, Lioc;->phone:Ljava/lang/String;
 
     .line 89
     .line 90
@@ -10517,7 +10521,7 @@
 
     .line 99
     .line 100
-    invoke-static {}, Lv48;->g()Lv48;
+    invoke-static {}, Lu68;->g()Lu68;
 
     .line 101
     .line 102
@@ -10538,11 +10542,11 @@
     .line 109
     .line 110
     .line 111
-    iget-object v3, p0, Lorg/telegram/ui/PopupNotificationActivity;->N:Lorg/telegram/tgnet/TLRPC$User;
+    iget-object v3, p0, Lorg/telegram/ui/PopupNotificationActivity;->Q:Lioc;
 
     .line 112
     .line 113
-    iget-object v3, v3, Lorg/telegram/tgnet/TLRPC$User;->phone:Ljava/lang/String;
+    iget-object v3, v3, Lioc;->phone:Ljava/lang/String;
 
     .line 114
     .line 115
@@ -10559,7 +10563,7 @@
     move-result-object v2
 
     .line 122
-    invoke-virtual {v1, v2}, Lv48;->f(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v1, v2}, Lu68;->f(Ljava/lang/String;)Ljava/lang/String;
 
     .line 123
     .line 124
@@ -10580,11 +10584,11 @@
 
     .line 131
     .line 132
-    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->N:Lorg/telegram/tgnet/TLRPC$User;
+    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->Q:Lioc;
 
     .line 133
     .line 134
-    invoke-static {v1}, Lr7c;->r(Lorg/telegram/tgnet/TLRPC$User;)Ljava/lang/String;
+    invoke-static {v1}, Leve;->r(Lioc;)Ljava/lang/String;
 
     .line 135
     .line 136
@@ -10605,11 +10609,11 @@
 
     .line 143
     .line 144
-    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->N:Lorg/telegram/tgnet/TLRPC$User;
+    iget-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->Q:Lioc;
 
     .line 145
     .line 146
-    invoke-static {v1}, Lr7c;->r(Lorg/telegram/tgnet/TLRPC$User;)Ljava/lang/String;
+    invoke-static {v1}, Leve;->r(Lioc;)Ljava/lang/String;
 
     .line 147
     .line 148
@@ -10623,7 +10627,7 @@
     .line 152
     .line 153
     :goto_0
-    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->N:Lorg/telegram/tgnet/TLRPC$User;
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->Q:Lioc;
 
     .line 154
     .line 155
@@ -10634,7 +10638,7 @@
 
     .line 157
     .line 158
-    iget-wide v2, v0, Lorg/telegram/tgnet/TLRPC$User;->id:J
+    iget-wide v2, v0, Lioc;->id:J
 
     .line 159
     .line 160
@@ -10655,12 +10659,12 @@
 
     .line 168
     .line 169
-    const v0, 0x7f0fd1aa
+    const v0, 0x7f0fd116
 
     .line 170
     .line 171
     .line 172
-    invoke-static {v0, v1}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 173
     .line 174
@@ -10694,12 +10698,12 @@
 
     .line 188
     .line 189
-    const v0, 0x7f0fd9d2
+    const v0, 0x7f0fd95d
 
     .line 190
     .line 191
     .line 192
-    invoke-static {v0, v1}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 193
     .line 194
@@ -10716,15 +10720,15 @@
 
     .line 200
     :cond_4
-    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 201
     .line 202
-    iget v0, v0, Lw07;->K1:I
+    iget v0, v0, Lh27;->K1:I
 
     .line 203
     .line 204
-    invoke-static {v0}, Ld97;->s1(I)Ld97;
+    invoke-static {v0}, Lra7;->w1(I)Lra7;
 
     .line 205
     .line 206
@@ -10732,15 +10736,15 @@
     move-result-object v2
 
     .line 208
-    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 209
     .line 210
-    iget-object v0, v0, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v0, v0, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 211
     .line 212
-    invoke-static {v0}, Lw07;->B0(Lorg/telegram/tgnet/TLRPC$Message;)J
+    invoke-static {v0}, Lh27;->E0(Lorg/telegram/tgnet/TLRPC$Message;)J
 
     .line 213
     .line 214
@@ -10755,7 +10759,7 @@
     const/4 v7, 0x0
 
     .line 219
-    invoke-virtual/range {v2 .. v7}, Ld97;->C1(JJZ)Ljava/lang/CharSequence;
+    invoke-virtual/range {v2 .. v7}, Lra7;->G1(JJZ)Ljava/lang/CharSequence;
 
     .line 220
     .line 221
@@ -10779,7 +10783,7 @@
 
     .line 230
     .line 231
-    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->Q:Ljava/lang/CharSequence;
+    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->T:Ljava/lang/CharSequence;
 
     .line 232
     .line 233
@@ -10804,7 +10808,7 @@
 
     .line 243
     :cond_5
-    iput-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->Q:Ljava/lang/CharSequence;
+    iput-object v1, p0, Lorg/telegram/ui/PopupNotificationActivity;->T:Ljava/lang/CharSequence;
 
     .line 244
     .line 245
@@ -10816,15 +10820,15 @@
     .line 247
     .line 248
     .line 249
-    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 250
     .line 251
-    iget v0, v0, Lw07;->K1:I
+    iget v0, v0, Lh27;->K1:I
 
     .line 252
     .line 253
-    invoke-static {v0}, Ld97;->s1(I)Ld97;
+    invoke-static {v0}, Lra7;->w1(I)Lra7;
 
     .line 254
     .line 255
@@ -10832,11 +10836,11 @@
     move-result-object v0
 
     .line 257
-    iget-object v2, p0, Lorg/telegram/ui/PopupNotificationActivity;->N:Lorg/telegram/tgnet/TLRPC$User;
+    iget-object v2, p0, Lorg/telegram/ui/PopupNotificationActivity;->Q:Lioc;
 
     .line 258
     .line 259
-    iget-wide v2, v2, Lorg/telegram/tgnet/TLRPC$User;->id:J
+    iget-wide v2, v2, Lioc;->id:J
 
     .line 260
     .line 261
@@ -10848,7 +10852,7 @@
     move-result-object v2
 
     .line 265
-    invoke-virtual {v0, v2}, Ld97;->X1(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$User;
+    invoke-virtual {v0, v2}, Lra7;->b2(Ljava/lang/Long;)Lioc;
 
     .line 266
     .line 267
@@ -10860,7 +10864,7 @@
 
     .line 270
     .line 271
-    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->N:Lorg/telegram/tgnet/TLRPC$User;
+    iput-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->Q:Lioc;
 
     .line 272
     .line 273
@@ -10869,19 +10873,19 @@
 
     .line 274
     .line 275
-    iget-object v2, p0, Lorg/telegram/ui/PopupNotificationActivity;->R:Lw07;
+    iget-object v2, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 276
     .line 277
-    iget v2, v2, Lw07;->K1:I
+    iget v2, v2, Lh27;->K1:I
 
     .line 278
     .line 279
-    iget-object p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->N:Lorg/telegram/tgnet/TLRPC$User;
+    iget-object p0, p0, Lorg/telegram/ui/PopupNotificationActivity;->Q:Lioc;
 
     .line 280
     .line 281
-    invoke-static {v2, p0, v1, v1}, Ls76;->d0(ILorg/telegram/tgnet/TLRPC$User;[Z[Z)Ljava/lang/String;
+    invoke-static {v2, p0, v1, v1}, Lx96;->d0(ILioc;[Z[Z)Ljava/lang/String;
 
     .line 282
     .line 283

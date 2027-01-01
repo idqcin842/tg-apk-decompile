@@ -3,31 +3,31 @@ package org.telegram.messenger;
 import android.content.Intent;
 import java.util.Arrays;
 import java.util.List;
-import p000.AbstractC1097nl;
-import p000.mh7;
-import p000.nk7;
-import p000.pk7;
+import p000.AbstractC0361gm;
+import p000.km7;
+import p000.nm7;
+import p000.qb7;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public class NotificationBadge$NewHtcHomeBadger implements nk7 {
-    @Override // p000.nk7
+public class NotificationBadge$NewHtcHomeBadger implements km7 {
+    @Override // p000.km7
     /* renamed from: a */
-    public final void mo16576a(int i) {
+    public final void mo14579a(int i) {
         Intent intent = new Intent("com.htc.launcher.action.SET_NOTIFICATION");
-        intent.putExtra("com.htc.launcher.extra.COMPONENT", pk7.f57378d.flattenToShortString());
+        intent.putExtra("com.htc.launcher.extra.COMPONENT", nm7.f47556d.flattenToShortString());
         intent.putExtra("com.htc.launcher.extra.COUNT", i);
         Intent intent2 = new Intent("com.htc.launcher.action.UPDATE_SHORTCUT");
-        intent2.putExtra("packagename", pk7.f57378d.getPackageName());
+        intent2.putExtra("packagename", nm7.f47556d.getPackageName());
         intent2.putExtra("count", i);
-        if (pk7.m21892a(intent) || pk7.m21892a(intent2)) {
-            AbstractC1097nl.m16739e3(new mh7(intent, intent2, (byte) 14));
+        if (nm7.m17765a(intent) || nm7.m17765a(intent2)) {
+            AbstractC0361gm.m8909h3(new qb7(intent, intent2, (byte) 29));
         }
     }
 
-    @Override // p000.nk7
+    @Override // p000.km7
     /* renamed from: b */
-    public final List mo16577b() {
+    public final List mo14580b() {
         return Arrays.asList("com.htc.launcher");
     }
 }

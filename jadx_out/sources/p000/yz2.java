@@ -1,24 +1,33 @@
 package p000;
 
-import android.media.MediaCodec;
+import android.security.keystore.KeyGenParameterSpec;
+import javax.crypto.KeyGenerator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class yz2 {
-
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public abstract class yz2 {
     /* renamed from: a */
-    public final MediaCodec.CryptoInfo f88589a;
-
-    /* renamed from: b */
-    public final MediaCodec.CryptoInfo.Pattern f88590b = AbstractC1747y2.m31278b();
-
-    public yz2(MediaCodec.CryptoInfo cryptoInfo) {
-        this.f88589a = cryptoInfo;
+    public static KeyGenParameterSpec m33342a(KeyGenParameterSpec.Builder builder) {
+        return builder.build();
     }
 
-    /* renamed from: a */
-    public final void m31978a(int i, int i2) {
-        this.f88590b.set(i, i2);
-        this.f88589a.setPattern(this.f88590b);
+    /* renamed from: b */
+    public static KeyGenParameterSpec.Builder m33343b(String str, int i) {
+        return new KeyGenParameterSpec.Builder(str, i);
+    }
+
+    /* renamed from: c */
+    public static void m33344c(KeyGenerator keyGenerator, KeyGenParameterSpec keyGenParameterSpec) {
+        keyGenerator.init(keyGenParameterSpec);
+    }
+
+    /* renamed from: d */
+    public static void m33345d(KeyGenParameterSpec.Builder builder) {
+        builder.setBlockModes("CBC");
+    }
+
+    /* renamed from: e */
+    public static void m33346e(KeyGenParameterSpec.Builder builder) {
+        builder.setEncryptionPaddings("PKCS7Padding");
     }
 }

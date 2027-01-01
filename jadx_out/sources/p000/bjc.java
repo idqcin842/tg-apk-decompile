@@ -1,31 +1,34 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.ColorFilter;
-import android.graphics.drawable.Drawable;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class bjc extends Drawable {
+public final class bjc extends rhc {
+    public ArrayList<Integer> messages = new ArrayList<>();
+    public int pts;
+    public int pts_count;
 
-    /* renamed from: a */
-    public final int f5985a = -15130842;
-
-    @Override // android.graphics.drawable.Drawable
-    public final void draw(Canvas canvas) {
-        canvas.drawColor(this.f5985a);
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateDeleteMessages";
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final int getOpacity() {
-        return -2;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.messages = Vector.deserializeInt(inputSerializedData, z);
+        this.pts = inputSerializedData.readInt32(z);
+        this.pts_count = inputSerializedData.readInt32(z);
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void setAlpha(int i) {
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setColorFilter(ColorFilter colorFilter) {
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1576161051);
+        Vector.serializeInt(outputSerializedData, this.messages);
+        outputSerializedData.writeInt32(this.pts);
+        outputSerializedData.writeInt32(this.pts_count);
     }
 }

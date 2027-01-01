@@ -1,14 +1,14 @@
 .class public Lorg/telegram/ui/Components/WebPlayerView$JavaScriptInterface;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Lo3c;
+.field public final a:Lg8e;
 
 
 # direct methods
-.method public constructor <init>(Lo3c;)V
+.method public constructor <init>(Lg8e;)V
     .locals 0
 
     .line 1
@@ -17,7 +17,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lorg/telegram/ui/Components/WebPlayerView$JavaScriptInterface;->a:Lo3c;
+    iput-object p1, p0, Lorg/telegram/ui/Components/WebPlayerView$JavaScriptInterface;->a:Lg8e;
 
     .line 5
     .line 6
@@ -32,19 +32,19 @@
     .end annotation
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/Components/WebPlayerView$JavaScriptInterface;->a:Lo3c;
+    iget-object p0, p0, Lorg/telegram/ui/Components/WebPlayerView$JavaScriptInterface;->a:Lg8e;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lo3c;->b:Ljava/lang/Object;
+    iget-object p0, p0, Lg8e;->b:Ljava/lang/Object;
 
     .line 4
     .line 5
-    check-cast p0, Levc;
+    check-cast p0, Lhkf;
 
     .line 6
     .line 7
-    iget-object v0, p0, Levc;->S:Landroid/os/AsyncTask;
+    iget-object v0, p0, Lhkf;->V:Landroid/os/AsyncTask;
 
     .line 8
     .line 9
@@ -64,11 +64,11 @@
 
     .line 16
     .line 17
-    iget-object p0, p0, Levc;->S:Landroid/os/AsyncTask;
+    iget-object p0, p0, Lhkf;->V:Landroid/os/AsyncTask;
 
     .line 18
     .line 19
-    instance-of v0, p0, Ldvc;
+    instance-of v0, p0, Lgkf;
 
     .line 20
     .line 21
@@ -76,15 +76,15 @@
 
     .line 22
     .line 23
-    check-cast p0, Ldvc;
+    check-cast p0, Lgkf;
 
     .line 24
     .line 25
-    sget v0, Ldvc;->f:I
+    sget v0, Lgkf;->f:I
 
     .line 26
     .line 27
-    iget-object v0, p0, Ldvc;->c:[Ljava/lang/String;
+    iget-object v0, p0, Lgkf;->c:[Ljava/lang/String;
 
     .line 28
     .line 29
@@ -95,7 +95,7 @@
 
     .line 31
     .line 32
-    iget-object v3, p0, Ldvc;->d:Ljava/lang/String;
+    iget-object v3, p0, Lgkf;->d:Ljava/lang/String;
 
     .line 33
     .line 34
@@ -137,7 +137,7 @@
 
     .line 53
     .line 54
-    iget-object p0, p0, Ldvc;->b:Ljava/util/concurrent/CountDownLatch;
+    iget-object p0, p0, Lgkf;->b:Ljava/util/concurrent/CountDownLatch;
 
     .line 55
     .line 56

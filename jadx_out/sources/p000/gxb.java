@@ -1,37 +1,53 @@
 package p000;
 
-import android.animation.ValueAnimator;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class gxb implements ValueAnimator.AnimatorUpdateListener {
+public final class gxb extends dxb {
+    public long amount;
+    public gub boost_peer;
+    public String currency;
+    public int flags;
+    public TLRPC.TL_textWithEntities message;
+    public ArrayList<sxb> users = new ArrayList<>();
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f25257a;
-
-    /* renamed from: b */
-    public final /* synthetic */ ixb f25258b;
-
-    public /* synthetic */ gxb(ixb ixbVar, byte b) {
-        this.f25257a = b;
-        this.f25258b = ixbVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputStorePaymentPremiumGiftCode";
     }
 
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        byte b = this.f25257a;
-        ixb ixbVar = this.f25258b;
-        switch (b) {
-            case 0:
-                jh4 jh4Var = ixbVar.f31646f;
-                jh4Var.setScaleX(Math.max(1.0f, ((Float) valueAnimator.getAnimatedValue()).floatValue()));
-                jh4Var.setScaleY(Math.max(1.0f, ((Float) valueAnimator.getAnimatedValue()).floatValue()));
-                jh4Var.invalidate();
-                break;
-            default:
-                ixbVar.f31634G = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                ixbVar.m12262h();
-                break;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.users = Vector.deserialize(inputSerializedData, new vpa((byte) 20), z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.boost_peer = gub.m9282a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        this.currency = inputSerializedData.readString(z);
+        this.amount = inputSerializedData.readInt64(z);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.message = TLRPC.TL_textWithEntities.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-75955309);
+        outputSerializedData.writeInt32(this.flags);
+        Vector.serialize(outputSerializedData, this.users);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.boost_peer.serializeToStream(outputSerializedData);
+        }
+        outputSerializedData.writeString(this.currency);
+        outputSerializedData.writeInt64(this.amount);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.message.serializeToStream(outputSerializedData);
         }
     }
 }

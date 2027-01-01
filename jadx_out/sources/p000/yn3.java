@@ -1,64 +1,40 @@
 package p000;
 
-import android.view.View;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class yn3 extends hg4 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class yn3 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f87756a;
+    public final /* synthetic */ byte f90374a;
 
-    @Override // p000.hg4
-    /* renamed from: a */
-    public final float mo6752a(Object obj) {
-        switch (this.f87756a) {
-            case 0:
-                return ((View) obj).getAlpha();
-            case 1:
-                return ((View) obj).getTranslationX();
-            case 2:
-                return ((View) obj).getTranslationY();
-            case 3:
-                return ((View) obj).getScaleX();
-            case 4:
-                return ((View) obj).getScaleY();
-            case 5:
-                return ((View) obj).getRotation();
-            case 6:
-                return ((View) obj).getRotationX();
-            default:
-                return ((View) obj).getRotationY();
-        }
+    /* renamed from: b */
+    public final /* synthetic */ twe f90375b;
+
+    /* renamed from: c */
+    public final /* synthetic */ ArrayList f90376c;
+
+    public /* synthetic */ yn3(twe tweVar, ArrayList arrayList, byte b) {
+        this.f90374a = b;
+        this.f90375b = tweVar;
+        this.f90376c = arrayList;
     }
 
-    @Override // p000.hg4
-    /* renamed from: b */
-    public final void mo6753b(Object obj, float f) {
-        switch (this.f87756a) {
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f90374a;
+        ArrayList arrayList = this.f90376c;
+        twe tweVar = this.f90375b;
+        switch (b) {
             case 0:
-                ((View) obj).setAlpha(f);
-                break;
-            case 1:
-                ((View) obj).setTranslationX(f);
-                break;
-            case 2:
-                ((View) obj).setTranslationY(f);
-                break;
-            case 3:
-                ((View) obj).setScaleX(f);
-                break;
-            case 4:
-                ((View) obj).setScaleY(f);
-                break;
-            case 5:
-                ((View) obj).setRotation(f);
-                break;
-            case 6:
-                ((View) obj).setRotationX(f);
+                tweVar.mo153a(arrayList);
                 break;
             default:
-                ((View) obj).setRotationY(f);
+                if (tweVar != null) {
+                    tweVar.mo153a(arrayList);
+                    break;
+                }
                 break;
         }
     }

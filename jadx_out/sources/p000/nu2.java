@@ -6,42 +6,42 @@ import androidx.car.app.model.CarText;
 import java.util.ArrayList;
 import java.util.List;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class nu2 {
 
     /* renamed from: a */
-    public final String f46958a;
+    public final String f48189a;
 
     /* renamed from: b */
-    public final CarText f46959b;
+    public final CarText f48190b;
 
     /* renamed from: c */
-    public final r48 f46960c;
+    public final q68 f48191c;
 
     /* renamed from: d */
-    public final CarIcon f46961d;
+    public final CarIcon f48192d;
 
     /* renamed from: e */
-    public final boolean f46962e;
+    public final boolean f48193e;
 
     /* renamed from: f */
-    public List f46963f;
+    public List f48194f;
 
     /* renamed from: g */
-    public final mu2 f46964g;
+    public final mu2 f48195g;
 
     /* renamed from: h */
-    public final ArrayList f46965h;
+    public final ArrayList f48196h;
 
     public nu2(ConversationItem conversationItem) {
-        this.f46958a = conversationItem.getId();
-        this.f46959b = conversationItem.getTitle();
-        this.f46960c = conversationItem.getSelf();
-        this.f46961d = conversationItem.getIcon();
-        this.f46962e = conversationItem.isGroupConversation();
-        this.f46964g = conversationItem.getConversationCallbackDelegate();
-        this.f46963f = conversationItem.getMessages();
-        this.f46965h = new ArrayList(conversationItem.getActions());
+        this.f48189a = conversationItem.getId();
+        this.f48190b = conversationItem.getTitle();
+        this.f48191c = conversationItem.getSelf();
+        this.f48192d = conversationItem.getIcon();
+        this.f48193e = conversationItem.isGroupConversation();
+        this.f48195g = conversationItem.getConversationCallbackDelegate();
+        this.f48194f = conversationItem.getMessages();
+        this.f48196h = new ArrayList(conversationItem.getActions());
     }
 }

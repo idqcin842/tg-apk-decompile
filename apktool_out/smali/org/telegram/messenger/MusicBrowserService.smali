@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/MusicBrowserService;
 .super Landroid/service/media/MediaBrowserService;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # direct methods
@@ -32,7 +32,7 @@
     .line 5
     .line 6
     .line 7
-    invoke-static {p0}, Llgb;->a(Lorg/telegram/messenger/MusicBrowserService;)Llgb;
+    invoke-static {p0}, Lz3e;->a(Lorg/telegram/messenger/MusicBrowserService;)Lz3e;
 
     .line 8
     .line 9
@@ -40,19 +40,19 @@
     move-result-object v0
 
     .line 11
-    iget-object v0, v0, Llgb;->b:Lot6;
+    iget-object v0, v0, Lz3e;->b:Liv6;
 
     .line 12
     .line 13
-    iget-object v0, v0, Lot6;->b:Ljava/lang/Object;
+    iget-object v0, v0, Liv6;->b:Ljava/lang/Object;
 
     .line 14
     .line 15
-    check-cast v0, Lbt6;
+    check-cast v0, Lvu6;
 
     .line 16
     .line 17
-    iget-object v0, v0, Lbt6;->c:Landroid/support/v4/media/session/MediaSessionCompat$Token;
+    iget-object v0, v0, Lvu6;->c:Landroid/support/v4/media/session/MediaSessionCompat$Token;
 
     .line 18
     .line 19
@@ -100,7 +100,7 @@
 
     .line 12
     .line 13
-    sget-object v0, Lcs7;->a:Ljava/util/HashSet;
+    sget-object v0, Lnu7;->a:Ljava/util/HashSet;
 
     .line 14
     .line 15
@@ -120,7 +120,7 @@
 
     .line 22
     .line 23
-    sget-object p2, Lcs7;->a:Ljava/util/HashSet;
+    sget-object p2, Lnu7;->a:Ljava/util/HashSet;
 
     .line 24
     .line 25
@@ -180,7 +180,7 @@
     .line 50
     .line 51
     :cond_0
-    invoke-static {p0}, Llgb;->a(Lorg/telegram/messenger/MusicBrowserService;)Llgb;
+    invoke-static {p0}, Lz3e;->a(Lorg/telegram/messenger/MusicBrowserService;)Lz3e;
 
     .line 52
     .line 53
@@ -193,7 +193,7 @@
     .line 56
     .line 57
     .line 58
-    invoke-static {}, Llgb;->b()Z
+    invoke-static {}, Lz3e;->b()Z
 
     .line 59
     .line 60
@@ -218,7 +218,7 @@
 
     .line 67
     .line 68
-    invoke-static {p0}, Llgb;->a(Lorg/telegram/messenger/MusicBrowserService;)Llgb;
+    invoke-static {p0}, Lz3e;->a(Lorg/telegram/messenger/MusicBrowserService;)Lz3e;
 
     .line 69
     .line 70
@@ -289,7 +289,7 @@
     .locals 2
 
     .line 1
-    invoke-static {p0}, Llgb;->a(Lorg/telegram/messenger/MusicBrowserService;)Llgb;
+    invoke-static {p0}, Lz3e;->a(Lorg/telegram/messenger/MusicBrowserService;)Lz3e;
 
     .line 2
     .line 3
@@ -302,7 +302,7 @@
     .line 6
     .line 7
     .line 8
-    invoke-static {}, Llgb;->b()Z
+    invoke-static {}, Lz3e;->b()Z
 
     .line 9
     .line 10
@@ -322,7 +322,7 @@
     move-result-object p1
 
     .line 18
-    const v0, 0x7f0ff09c
+    const v0, 0x7f0ff079
 
     .line 19
     .line 20
@@ -330,7 +330,7 @@
     const/4 v1, 0x0
 
     .line 22
-    invoke-static {v0, v1}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 23
     .line 24
@@ -373,20 +373,20 @@
     .line 42
     .line 43
     .line 44
-    new-instance p0, Lpt6;
+    new-instance p0, Lrh6;
 
     .line 45
     .line 46
-    const/16 v1, 0xd
+    const/16 v1, 0x11
 
     .line 47
     .line 48
-    invoke-direct {p0, p2, v1}, Lpt6;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {p0, p2, v1}, Lrh6;-><init>(Ljava/lang/Object;B)V
 
     .line 49
     .line 50
     .line 51
-    invoke-virtual {v0, p1, p0}, Llgb;->c(Ljava/lang/String;Lpt6;)V
+    invoke-virtual {v0, p1, p0}, Lz3e;->c(Ljava/lang/String;Lrh6;)V
 
     .line 52
     .line 53

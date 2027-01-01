@@ -1,19 +1,34 @@
 package p000;
 
-import org.telegram.tgnet.p005tl.TL_iv;
+import android.content.Context;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class bh9 {
-
-    /* renamed from: a */
-    public final TL_iv.RichText f5755a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class bh9 extends sre {
 
     /* renamed from: b */
-    public final int f5756b;
+    public static final /* synthetic */ int f5341b = 0;
 
-    public bh9(TL_iv.RichText richText, int i) {
-        this.f5755a = richText;
-        this.f5756b = i;
+    static {
+        sre.m27314h(new bh9());
+    }
+
+    @Override // p000.sre
+    /* renamed from: b */
+    public final void mo181b(View view, tre treVar, boolean z, dte dteVar, ite iteVar) {
+        ((ch9) view).m3687g((si0) treVar.f73107H, (pf9) treVar.f73108I);
+    }
+
+    @Override // p000.sre
+    /* renamed from: d */
+    public final View mo182d(Context context, o59 o59Var, int i, s7e s7eVar) {
+        return new ch9(context, s7eVar);
+    }
+
+    @Override // p000.sre
+    /* renamed from: f */
+    public final boolean mo869f() {
+        return false;
     }
 }

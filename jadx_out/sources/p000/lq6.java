@@ -1,135 +1,239 @@
 package p000;
 
-import android.view.View;
-import androidx.recyclerview.widget.RecyclerView;
-import com.google.android.gms.common.api.Scope;
-import java.net.Inet6Address;
-import java.net.InetAddress;
-import java.util.Comparator;
-import java.util.Map;
-import p003j$.util.Objects;
+import android.net.Uri;
+import android.util.SparseIntArray;
+import com.google.android.gms.cast.MediaInfo;
+import com.google.android.gms.common.api.internal.BasePendingResult;
+import java.io.Serializable;
+import java.util.ArrayDeque;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.Iterator;
+import java.util.List;
+import java.util.Set;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class lq6 implements Comparator {
-
-    /* renamed from: b */
-    public static final lq6 f40019b = new lq6(0);
-
-    /* renamed from: c */
-    public static final lq6 f40020c = new lq6(1);
-
-    /* renamed from: d */
-    public static final lq6 f40021d = new lq6(2);
-
-    /* renamed from: e */
-    public static final /* synthetic */ lq6 f40022e = new lq6(3);
-
-    /* renamed from: f */
-    public static final /* synthetic */ lq6 f40023f = new lq6(12);
-
-    /* renamed from: h */
-    public static final /* synthetic */ lq6 f40024h = new lq6(13);
+public final class lq6 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f40025a;
+    public long f41320a;
 
-    public /* synthetic */ lq6(byte b) {
-        this.f40025a = b;
+    /* renamed from: b */
+    public Object f41321b;
+
+    /* renamed from: c */
+    public Object f41322c;
+
+    /* renamed from: d */
+    public Serializable f41323d;
+
+    /* renamed from: e */
+    public Object f41324e;
+
+    /* renamed from: f */
+    public Object f41325f = new mq6();
+
+    /* renamed from: g */
+    public Object f41326g = new pq6();
+
+    /* renamed from: h */
+    public Object f41327h = Collections.EMPTY_LIST;
+
+    /* renamed from: i */
+    public Object f41328i;
+
+    /* renamed from: j */
+    public Object f41329j;
+
+    /* renamed from: k */
+    public Object f41330k;
+
+    /* renamed from: l */
+    public Object f41331l;
+
+    /* renamed from: m */
+    public Object f41332m;
+
+    public lq6() {
+        hk4 hk4Var = kn5.f38170b;
+        this.f41328i = s79.f68631e;
+        this.f41331l = new rq6();
+        this.f41332m = uq6.f76243d;
+        this.f41320a = -9223372036854775807L;
     }
 
-    /* JADX WARN: Code restructure failed: missing block: B:44:0x00c6, code lost:
-    
-        if (r5 == null) goto L47;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:46:?, code lost:
-    
-        return -1;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:48:?, code lost:
-    
-        return 1;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:51:0x00cf, code lost:
-    
-        if (r5 != false) goto L46;
-     */
-    /* JADX WARN: Multi-variable type inference failed */
-    @Override // java.util.Comparator
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final int compare(Object obj, Object obj2) {
-        switch (this.f40025a) {
-            case 0:
-                return ((fs6) obj).f19545d.compareToIgnoreCase(((fs6) obj2).f19545d);
-            case 1:
-                return ((fs6) obj).f19545d.compareToIgnoreCase(((fs6) obj2).f19545d);
-            case 2:
-                return ((fs6) obj).f19545d.compareToIgnoreCase(((fs6) obj2).f19545d);
-            case 3:
-                ((j5d) obj2).getClass();
-                ((j5d) obj).getClass();
-                return 0;
-            case 4:
-                return ((jj2) obj2).m13370b() - ((jj2) obj).m13370b();
-            case 5:
-                ak3 ak3Var = (ak3) obj;
-                ak3 ak3Var2 = (ak3) obj2;
-                int i = ak3Var.f2219a - ak3Var2.f2219a;
-                return i == 0 ? ak3Var.f2220b - ak3Var2.f2220b : i;
-            case 6:
-                Runnable runnable = (Runnable) obj;
-                Runnable runnable2 = (Runnable) obj2;
-                return (runnable2 instanceof lk3 ? ((lk3) runnable2).f39631a : 1) - (runnable instanceof lk3 ? ((lk3) runnable).f39631a : 1);
-            case 7:
-                dq4 dq4Var = (dq4) obj;
-                dq4 dq4Var2 = (dq4) obj2;
-                RecyclerView recyclerView = dq4Var.f13366d;
-                if ((recyclerView == null) == (dq4Var2.f13366d == null)) {
-                    boolean z = dq4Var.f13363a;
-                    if (z == dq4Var2.f13363a) {
-                        int i2 = dq4Var2.f13364b - dq4Var.f13364b;
-                        if (i2 == 0 && (i2 = dq4Var.f13365c - dq4Var2.f13365c) == 0) {
-                            return 0;
-                        }
-                        return i2;
+    /* renamed from: b */
+    public static /* bridge */ /* synthetic */ void m15838b(lq6 lq6Var) {
+        SparseIntArray sparseIntArray = (SparseIntArray) lq6Var.f41324e;
+        sparseIntArray.clear();
+        for (int i = 0; i < ((ArrayList) lq6Var.f41323d).size(); i++) {
+            sparseIntArray.put(((Integer) ((ArrayList) lq6Var.f41323d).get(i)).intValue(), i);
+        }
+    }
+
+    /* renamed from: a */
+    public final yq6 m15839a() {
+        tq6 tq6Var;
+        pq6 pq6Var = (pq6) this.f41326g;
+        fhh.m7057q(pq6Var.f60029b == null || pq6Var.f60028a != null);
+        Uri uri = (Uri) this.f41324e;
+        if (uri != null) {
+            String str = (String) this.f41322c;
+            pq6 pq6Var2 = (pq6) this.f41326g;
+            tq6Var = new tq6(uri, str, pq6Var2.f60028a != null ? new qq6(pq6Var2) : null, (kq6) this.f41329j, (List) this.f41327h, (String) this.f41323d, (kn5) this.f41328i, this.f41320a);
+        } else {
+            tq6Var = null;
+        }
+        String str2 = (String) this.f41321b;
+        if (str2 == null) {
+            str2 = "";
+        }
+        String str3 = str2;
+        mq6 mq6Var = (mq6) this.f41325f;
+        mq6Var.getClass();
+        oq6 oq6Var = new oq6(mq6Var);
+        rq6 rq6Var = (rq6) this.f41331l;
+        rq6Var.getClass();
+        sq6 sq6Var = new sq6(rq6Var);
+        gr6 gr6Var = (gr6) this.f41330k;
+        if (gr6Var == null) {
+            gr6Var = gr6.f23620M;
+        }
+        return new yq6(str3, oq6Var, tq6Var, sq6Var, gr6Var, (uq6) this.f41332m);
+    }
+
+    /* renamed from: c */
+    public final void m15840c() {
+        m15846i();
+        ((ArrayList) this.f41323d).clear();
+        ((SparseIntArray) this.f41324e).clear();
+        ((l0i) this.f41325f).evictAll();
+        ((ArrayList) this.f41326g).clear();
+        ((k79) this.f41328i).removeCallbacks((wt3) this.f41329j);
+        ((ArrayDeque) this.f41327h).clear();
+        BasePendingResult basePendingResult = (BasePendingResult) this.f41331l;
+        if (basePendingResult != null) {
+            basePendingResult.m3918c();
+            this.f41331l = null;
+        }
+        BasePendingResult basePendingResult2 = (BasePendingResult) this.f41330k;
+        if (basePendingResult2 != null) {
+            basePendingResult2.m3918c();
+            this.f41330k = null;
+        }
+        m15844g();
+        m15843f();
+    }
+
+    /* renamed from: d */
+    public final void m15841d() {
+        BasePendingResult basePendingResult;
+        BasePendingResult basePendingResult2;
+        chh.m3694e("Must be called from the main thread.");
+        if (this.f41320a == 0 || (basePendingResult = (BasePendingResult) this.f41331l) != null) {
+            return;
+        }
+        if (basePendingResult != null) {
+            basePendingResult.m3918c();
+            this.f41331l = null;
+        }
+        BasePendingResult basePendingResult3 = (BasePendingResult) this.f41330k;
+        if (basePendingResult3 != null) {
+            basePendingResult3.m3918c();
+            this.f41330k = null;
+        }
+        e89 e89Var = (e89) this.f41322c;
+        e89Var.getClass();
+        chh.m3694e("Must be called from the main thread.");
+        if (e89Var.m5836w()) {
+            owf owfVar = new owf(e89Var);
+            e89.m5814x(owfVar);
+            basePendingResult2 = owfVar;
+        } else {
+            basePendingResult2 = e89.m5813t();
+        }
+        this.f41331l = basePendingResult2;
+        basePendingResult2.m3924i(new tuh(this, (byte) 0));
+    }
+
+    /* renamed from: e */
+    public final long m15842e() {
+        ay6 m5819e = ((e89) this.f41322c).m5819e();
+        if (m5819e == null) {
+            return 0L;
+        }
+        MediaInfo mediaInfo = m5819e.f3531a;
+        int i = mediaInfo == null ? -1 : mediaInfo.f9178b;
+        int i2 = m5819e.f3535e;
+        int i3 = m5819e.f3536f;
+        int i4 = m5819e.f3542x;
+        if (i2 == 1) {
+            if (i3 != 1) {
+                if (i3 != 2) {
+                    if (i3 != 3) {
+                        return 0L;
                     }
+                } else if (i != 2) {
+                    return 0L;
                 }
-                break;
-            case 8:
-                return ((owa) obj).f55530d - ((owa) obj2).f55530d;
-            case 9:
-                InetAddress inetAddress = (InetAddress) obj;
-                if (inetAddress.getClass() != ((InetAddress) obj2).getClass()) {
-                    return inetAddress instanceof Inet6Address ? -1 : 1;
+            }
+            if (i4 == 0) {
+                return 0L;
+            }
+        }
+        return m5819e.f3532b;
+    }
+
+    /* renamed from: f */
+    public final void m15843f() {
+        synchronized (((Set) this.f41332m)) {
+            Iterator it = ((Set) this.f41332m).iterator();
+            if (it.hasNext()) {
+                if (it.next() != null) {
+                    throw new ClassCastException();
                 }
-                return 0;
-            case 10:
-                return ((eec) obj).f15320b - ((eec) obj2).f15320b;
-            case 11:
-                fec fecVar = (fec) ((View) obj).getLayoutParams();
-                fec fecVar2 = (fec) ((View) obj2).getLayoutParams();
-                boolean z2 = fecVar.f18254a;
-                return z2 != fecVar2.f18254a ? z2 ? 1 : -1 : fecVar.f18258e - fecVar2.f18258e;
-            case 12:
-                return ((Scope) obj).f9527b.compareTo(((Scope) obj2).f9527b);
-            case 13:
-                a44 a44Var = (a44) obj2;
-                a44 a44Var2 = (a44) obj;
-                return !a44Var2.f307a.equals(a44Var.f307a) ? a44Var2.f307a.compareTo(a44Var.f307a) : Long.compare(a44Var2.m380b(), a44Var.m380b());
-            case 14:
-                return ((Scope) obj).f9527b.compareTo(((Scope) obj2).f9527b);
-            default:
-                Map.Entry entry = (Map.Entry) obj;
-                Map.Entry entry2 = (Map.Entry) obj2;
-                Objects.requireNonNull(entry);
-                Objects.requireNonNull(entry2);
-                Comparable comparable = (Comparable) entry.getKey();
-                Comparable comparable2 = (Comparable) entry2.getKey();
-                comparable.getClass();
-                comparable2.getClass();
-                return comparable.compareTo(comparable2);
+                throw null;
+            }
+        }
+    }
+
+    /* renamed from: g */
+    public final void m15844g() {
+        synchronized (((Set) this.f41332m)) {
+            Iterator it = ((Set) this.f41332m).iterator();
+            if (it.hasNext()) {
+                if (it.next() != null) {
+                    throw new ClassCastException();
+                }
+                throw null;
+            }
+        }
+    }
+
+    /* renamed from: h */
+    public final void m15845h() {
+        synchronized (((Set) this.f41332m)) {
+            Iterator it = ((Set) this.f41332m).iterator();
+            if (it.hasNext()) {
+                if (it.next() != null) {
+                    throw new ClassCastException();
+                }
+                throw null;
+            }
+        }
+    }
+
+    /* renamed from: i */
+    public final void m15846i() {
+        synchronized (((Set) this.f41332m)) {
+            Iterator it = ((Set) this.f41332m).iterator();
+            if (it.hasNext()) {
+                if (it.next() != null) {
+                    throw new ClassCastException();
+                }
+                throw null;
+            }
         }
     }
 }

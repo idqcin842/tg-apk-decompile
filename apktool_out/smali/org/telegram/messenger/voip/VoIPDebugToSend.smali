@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/voip/VoIPDebugToSend;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -56,11 +56,11 @@
     return-void
 .end method
 
-.method public static synthetic a(Lorg/telegram/messenger/voip/VoIPDebugToSend;Lorg/telegram/tgnet/tl/TL_phone$saveCallDebug;Lorg/telegram/tgnet/TLRPC$InputFile;)V
+.method public static synthetic a(Lorg/telegram/messenger/voip/VoIPDebugToSend;Ljava/io/File;Lhxd;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2}, Lorg/telegram/messenger/voip/VoIPDebugToSend;->lambda$done$0(Lorg/telegram/tgnet/tl/TL_phone$saveCallDebug;Lorg/telegram/tgnet/TLRPC$InputFile;)V
+    invoke-direct {p0, p1, p2}, Lorg/telegram/messenger/voip/VoIPDebugToSend;->lambda$done$1(Ljava/io/File;Lhxd;)V
 
     .line 2
     .line 3
@@ -68,11 +68,11 @@
     return-void
 .end method
 
-.method public static synthetic b(Lorg/telegram/messenger/voip/VoIPDebugToSend;Lorg/telegram/messenger/voip/VoIPDebugToSend$Data;Ljava/io/File;Lorg/telegram/tgnet/tl/TL_phone$saveCallDebug;)V
+.method public static synthetic b(Lorg/telegram/messenger/voip/VoIPDebugToSend;Lorg/telegram/messenger/voip/VoIPDebugToSend$Data;Lhxd;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2, p3}, Lorg/telegram/messenger/voip/VoIPDebugToSend;->lambda$done$2(Lorg/telegram/messenger/voip/VoIPDebugToSend$Data;Ljava/io/File;Lorg/telegram/tgnet/tl/TL_phone$saveCallDebug;)V
+    invoke-direct {p0, p1, p2, p3, p4}, Lorg/telegram/messenger/voip/VoIPDebugToSend;->lambda$done$3(Lorg/telegram/messenger/voip/VoIPDebugToSend$Data;Lhxd;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
 
     .line 2
     .line 3
@@ -80,11 +80,11 @@
     return-void
 .end method
 
-.method public static synthetic c(Lorg/telegram/messenger/voip/VoIPDebugToSend;Ljava/io/File;Lorg/telegram/tgnet/tl/TL_phone$saveCallDebug;)V
+.method public static synthetic c(Lorg/telegram/messenger/voip/VoIPDebugToSend;Lhxd;Lgsb;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2}, Lorg/telegram/messenger/voip/VoIPDebugToSend;->lambda$done$1(Ljava/io/File;Lorg/telegram/tgnet/tl/TL_phone$saveCallDebug;)V
+    invoke-direct {p0, p1, p2}, Lorg/telegram/messenger/voip/VoIPDebugToSend;->lambda$done$0(Lhxd;Lgsb;)V
 
     .line 2
     .line 3
@@ -92,11 +92,11 @@
     return-void
 .end method
 
-.method public static synthetic d(Lorg/telegram/messenger/voip/VoIPDebugToSend;Lorg/telegram/messenger/voip/VoIPDebugToSend$Data;Lorg/telegram/tgnet/tl/TL_phone$saveCallDebug;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
+.method public static synthetic d(Lorg/telegram/messenger/voip/VoIPDebugToSend;Lorg/telegram/messenger/voip/VoIPDebugToSend$Data;Ljava/io/File;Lhxd;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2, p3, p4}, Lorg/telegram/messenger/voip/VoIPDebugToSend;->lambda$done$3(Lorg/telegram/messenger/voip/VoIPDebugToSend$Data;Lorg/telegram/tgnet/tl/TL_phone$saveCallDebug;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
+    invoke-direct {p0, p1, p2, p3}, Lorg/telegram/messenger/voip/VoIPDebugToSend;->lambda$done$2(Lorg/telegram/messenger/voip/VoIPDebugToSend$Data;Ljava/io/File;Lhxd;)V
 
     .line 2
     .line 3
@@ -104,7 +104,7 @@
     return-void
 .end method
 
-.method private synthetic lambda$done$0(Lorg/telegram/tgnet/tl/TL_phone$saveCallDebug;Lorg/telegram/tgnet/TLRPC$InputFile;)V
+.method private lambda$done$0(Lhxd;Lgsb;)V
     .locals 1
 
     .line 1
@@ -116,24 +116,24 @@
 
     .line 4
     :cond_0
-    new-instance v0, Lorg/telegram/tgnet/tl/TL_phone$saveCallLog;
+    new-instance v0, Lixd;
 
     .line 5
     .line 6
-    invoke-direct {v0}, Lorg/telegram/tgnet/tl/TL_phone$saveCallLog;-><init>()V
+    invoke-direct {v0}, Lorg/telegram/tgnet/TLMethod;-><init>()V
 
     .line 7
     .line 8
     .line 9
-    iget-object p1, p1, Lorg/telegram/tgnet/tl/TL_phone$saveCallDebug;->peer:Lorg/telegram/tgnet/TLRPC$TL_inputPhoneCall;
+    iget-object p1, p1, Lhxd;->peer:Luub;
 
     .line 10
     .line 11
-    iput-object p1, v0, Lorg/telegram/tgnet/tl/TL_phone$saveCallLog;->peer:Lorg/telegram/tgnet/TLRPC$TL_inputPhoneCall;
+    iput-object p1, v0, Lixd;->peer:Luub;
 
     .line 12
     .line 13
-    iput-object p2, v0, Lorg/telegram/tgnet/tl/TL_phone$saveCallLog;->file:Lorg/telegram/tgnet/TLRPC$InputFile;
+    iput-object p2, v0, Lixd;->file:Lgsb;
 
     .line 14
     .line 15
@@ -152,7 +152,7 @@
     const/4 p1, 0x0
 
     .line 22
-    invoke-virtual {p0, v0, p1}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/RequestDelegate;)I
+    invoke-virtual {p0, v0, p1}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLMethod;Lorg/telegram/tgnet/RequestDelegate;)I
 
     .line 23
     .line 24
@@ -160,7 +160,7 @@
     return-void
 .end method
 
-.method private synthetic lambda$done$1(Ljava/io/File;Lorg/telegram/tgnet/tl/TL_phone$saveCallDebug;)V
+.method private synthetic lambda$done$1(Ljava/io/File;Lhxd;)V
     .locals 3
 
     .line 1
@@ -168,7 +168,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Lb84;->H(I)Lb84;
+    invoke-static {v0}, Lq94;->I(I)Lq94;
 
     .line 4
     .line 5
@@ -184,20 +184,20 @@
     move-result-object p1
 
     .line 11
-    new-instance v1, Llp9;
+    new-instance v1, Ldc9;
 
     .line 12
     .line 13
-    const/16 v2, 0x14
+    const/16 v2, 0x1c
 
     .line 14
     .line 15
-    invoke-direct {v1, p0, p2, v2}, Llp9;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v1, p0, p2, v2}, Ldc9;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 16
     .line 17
     .line 18
-    invoke-virtual {v0, v1, p1}, Lb84;->h0(Lv8c;Ljava/lang/String;)V
+    invoke-virtual {v0, v1, p1}, Lq94;->i0(Ltwe;Ljava/lang/String;)V
 
     .line 19
     .line 20
@@ -205,7 +205,7 @@
     return-void
 .end method
 
-.method private lambda$done$2(Lorg/telegram/messenger/voip/VoIPDebugToSend$Data;Ljava/io/File;Lorg/telegram/tgnet/tl/TL_phone$saveCallDebug;)V
+.method private lambda$done$2(Lorg/telegram/messenger/voip/VoIPDebugToSend$Data;Ljava/io/File;Lhxd;)V
     .locals 4
 
     .line 1
@@ -222,7 +222,7 @@
     .line 6
     .line 7
     .line 8
-    sget-object p1, Lnl;->a:Landroid/graphics/Typeface;
+    sget-object p1, Lgm;->a:Landroid/graphics/Typeface;
 
     .line 9
     .line 10
@@ -334,120 +334,119 @@
     .line 55
     .line 56
     .line 57
-    new-instance p1, Lzob;
+    new-instance p1, Lk1f;
 
     .line 58
     .line 59
-    const/16 v0, 0x13
+    const/4 v0, 0x2
 
     .line 60
-    .line 61
-    invoke-direct {p1, p0, p2, p3, v0}, Lzob;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {p1, p0, p2, p3, v0}, Lk1f;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
+    .line 61
     .line 62
     .line 63
-    .line 64
-    invoke-static {p1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p1}, Lgm;->h3(Ljava/lang/Runnable;)V
 
+    .line 64
     .line 65
     .line 66
-    .line 67
     return-void
 
-    .line 68
+    .line 67
     :catchall_0
     move-exception p0
 
-    .line 69
+    .line 68
     :try_start_5
     invoke-virtual {v0}, Ljava/io/OutputStream;->close()V
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_1
 
+    .line 69
     .line 70
     .line 71
-    .line 72
     goto :goto_1
 
-    .line 73
+    .line 72
     :catchall_1
     move-exception p2
 
-    .line 74
+    .line 73
     :try_start_6
     invoke-virtual {p0, p2}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
 
+    .line 74
     .line 75
     .line 76
-    .line 77
     :goto_1
     throw p0
     :try_end_6
     .catchall {:try_start_6 .. :try_end_6} :catchall_2
 
-    .line 78
+    .line 77
     :catchall_2
     move-exception p0
 
-    .line 79
+    .line 78
     :try_start_7
     invoke-virtual {p1}, Ljava/io/BufferedInputStream;->close()V
     :try_end_7
     .catchall {:try_start_7 .. :try_end_7} :catchall_3
 
+    .line 79
     .line 80
     .line 81
-    .line 82
     goto :goto_2
 
-    .line 83
+    .line 82
     :catchall_3
     move-exception p1
 
-    .line 84
+    .line 83
     :try_start_8
     invoke-virtual {p0, p1}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
 
+    .line 84
     .line 85
     .line 86
-    .line 87
     :goto_2
     throw p0
     :try_end_8
     .catch Ljava/io/FileNotFoundException; {:try_start_8 .. :try_end_8} :catch_1
     .catch Ljava/io/IOException; {:try_start_8 .. :try_end_8} :catch_0
 
-    .line 88
+    .line 87
     :catch_0
     move-exception p0
 
-    .line 89
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    .line 88
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
+    .line 89
     .line 90
     .line 91
-    .line 92
     goto :goto_3
 
-    .line 93
+    .line 92
     :catch_1
     move-exception p0
 
-    .line 94
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    .line 93
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
+    .line 94
     .line 95
     .line 96
-    .line 97
     :goto_3
     return-void
 .end method
 
-.method private synthetic lambda$done$3(Lorg/telegram/messenger/voip/VoIPDebugToSend$Data;Lorg/telegram/tgnet/tl/TL_phone$saveCallDebug;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
+.method private synthetic lambda$done$3(Lorg/telegram/messenger/voip/VoIPDebugToSend$Data;Lhxd;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
     .locals 2
 
     .line 1
-    sget-boolean p4, Lcy0;->a:Z
+    sget-boolean p4, Luy0;->a:Z
 
     .line 2
     .line 3
@@ -481,88 +480,96 @@
     move-result-object p4
 
     .line 19
-    invoke-static {p4}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p4}, Lu94;->b(Ljava/lang/String;)V
 
     .line 20
     .line 21
     .line 22
     :cond_0
-    instance-of p3, p3, Lorg/telegram/tgnet/TLRPC$TL_boolFalse;
+    sget-object p4, Lyeb;->a:Lyeb;
 
     .line 23
     .line 24
-    if-eqz p3, :cond_1
+    invoke-static {p4, p3}, Llbb;->d(Lorg/telegram/tgnet/TLEnum;Lorg/telegram/tgnet/TLObject;)Z
 
     .line 25
     .line 26
-    iget-object p3, p1, Lorg/telegram/messenger/voip/VoIPDebugToSend$Data;->logPath:Ljava/lang/String;
-
     .line 27
+    move-result p3
+
     .line 28
-    invoke-static {p3}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+    if-eqz p3, :cond_1
 
     .line 29
     .line 30
-    .line 31
-    move-result p3
+    iget-object p3, p1, Lorg/telegram/messenger/voip/VoIPDebugToSend$Data;->logPath:Ljava/lang/String;
 
+    .line 31
     .line 32
-    if-nez p3, :cond_1
+    invoke-static {p3}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     .line 33
     .line 34
-    new-instance p3, Ljava/io/File;
-
     .line 35
+    move-result p3
+
     .line 36
-    new-instance p4, Ljava/lang/StringBuilder;
+    if-nez p3, :cond_1
 
     .line 37
     .line 38
-    invoke-direct {p4}, Ljava/lang/StringBuilder;-><init>()V
+    new-instance p3, Ljava/io/File;
 
     .line 39
     .line 40
+    new-instance p4, Ljava/lang/StringBuilder;
+
     .line 41
-    iget-object v0, p1, Lorg/telegram/messenger/voip/VoIPDebugToSend$Data;->logPath:Ljava/lang/String;
-
     .line 42
-    .line 43
-    const-string v1, ".gzip"
+    invoke-direct {p4}, Ljava/lang/StringBuilder;-><init>()V
 
+    .line 43
     .line 44
     .line 45
-    invoke-static {p4, v0, v1}, Lpw;->m(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    iget-object v0, p1, Lorg/telegram/messenger/voip/VoIPDebugToSend$Data;->logPath:Ljava/lang/String;
 
     .line 46
     .line 47
-    .line 48
-    move-result-object p4
+    const-string v1, ".gzip"
 
+    .line 48
     .line 49
-    invoke-direct {p3, p4}, Ljava/io/File;-><init>(Ljava/lang/String;)V
+    invoke-static {p4, v0, v1}, Lhx;->l(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 50
     .line 51
     .line 52
-    sget-object p4, Lorg/telegram/messenger/Utilities;->g:Lhk3;
+    move-result-object p4
 
     .line 53
-    .line 54
-    new-instance v0, Lorg/telegram/messenger/voip/c;
+    invoke-direct {p3, p4}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
+    .line 54
     .line 55
     .line 56
-    invoke-direct {v0, p0, p1, p3, p2}, Lorg/telegram/messenger/voip/c;-><init>(Lorg/telegram/messenger/voip/VoIPDebugToSend;Lorg/telegram/messenger/voip/VoIPDebugToSend$Data;Ljava/io/File;Lorg/telegram/tgnet/tl/TL_phone$saveCallDebug;)V
+    sget-object p4, Lorg/telegram/messenger/Utilities;->g:Lwl3;
 
     .line 57
     .line 58
-    .line 59
-    invoke-virtual {p4, v0}, Lhk3;->b(Ljava/lang/Runnable;)V
+    new-instance v0, Lorg/telegram/messenger/voip/d;
 
+    .line 59
     .line 60
+    invoke-direct {v0, p0, p1, p3, p2}, Lorg/telegram/messenger/voip/d;-><init>(Lorg/telegram/messenger/voip/VoIPDebugToSend;Lorg/telegram/messenger/voip/VoIPDebugToSend$Data;Ljava/io/File;Lhxd;)V
+
     .line 61
     .line 62
+    .line 63
+    invoke-virtual {p4, v0}, Lwl3;->b(Ljava/lang/Runnable;)V
+
+    .line 64
+    .line 65
+    .line 66
     :cond_1
     return-void
 .end method
@@ -605,25 +612,25 @@
 
     .line 16
     .line 17
-    new-instance p2, Lorg/telegram/tgnet/tl/TL_phone$saveCallDebug;
+    new-instance p2, Lhxd;
 
     .line 18
     .line 19
-    invoke-direct {p2}, Lorg/telegram/tgnet/tl/TL_phone$saveCallDebug;-><init>()V
+    invoke-direct {p2}, Lorg/telegram/tgnet/TLMethod;-><init>()V
 
     .line 20
     .line 21
     .line 22
-    new-instance p3, Lorg/telegram/tgnet/TLRPC$TL_dataJSON;
+    new-instance p3, Lmmb;
 
     .line 23
     .line 24
-    invoke-direct {p3}, Lorg/telegram/tgnet/TLRPC$TL_dataJSON;-><init>()V
+    invoke-direct {p3}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 25
     .line 26
     .line 27
-    iput-object p3, p2, Lorg/telegram/tgnet/tl/TL_phone$saveCallDebug;->debug:Lorg/telegram/tgnet/TLRPC$TL_dataJSON;
+    iput-object p3, p2, Lhxd;->debug:Lmmb;
 
     .line 28
     .line 29
@@ -635,20 +642,20 @@
 
     .line 32
     .line 33
-    iput-object v0, p3, Lorg/telegram/tgnet/TLRPC$TL_dataJSON;->data:Ljava/lang/String;
+    iput-object v0, p3, Lmmb;->data:Ljava/lang/String;
 
     .line 34
     .line 35
-    new-instance p3, Lorg/telegram/tgnet/TLRPC$TL_inputPhoneCall;
+    new-instance p3, Luub;
 
     .line 36
     .line 37
-    invoke-direct {p3}, Lorg/telegram/tgnet/TLRPC$TL_inputPhoneCall;-><init>()V
+    invoke-direct {p3}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 38
     .line 39
     .line 40
-    iput-object p3, p2, Lorg/telegram/tgnet/tl/TL_phone$saveCallDebug;->peer:Lorg/telegram/tgnet/TLRPC$TL_inputPhoneCall;
+    iput-object p3, p2, Lhxd;->peer:Luub;
 
     .line 41
     .line 42
@@ -656,7 +663,7 @@
 
     .line 43
     .line 44
-    iput-wide v0, p3, Lorg/telegram/tgnet/TLRPC$TL_inputPhoneCall;->access_hash:J
+    iput-wide v0, p3, Luub;->access_hash:J
 
     .line 45
     .line 46
@@ -664,7 +671,7 @@
 
     .line 47
     .line 48
-    iput-wide v0, p3, Lorg/telegram/tgnet/TLRPC$TL_inputPhoneCall;->id:J
+    iput-wide v0, p3, Luub;->id:J
 
     .line 49
     .line 50
@@ -680,16 +687,16 @@
     move-result-object p3
 
     .line 56
-    new-instance v0, Lorg/telegram/messenger/voip/d;
+    new-instance v0, Lorg/telegram/messenger/voip/c;
 
     .line 57
     .line 58
-    invoke-direct {v0, p0, p1, p2}, Lorg/telegram/messenger/voip/d;-><init>(Lorg/telegram/messenger/voip/VoIPDebugToSend;Lorg/telegram/messenger/voip/VoIPDebugToSend$Data;Lorg/telegram/tgnet/tl/TL_phone$saveCallDebug;)V
+    invoke-direct {v0, p0, p1, p2}, Lorg/telegram/messenger/voip/c;-><init>(Lorg/telegram/messenger/voip/VoIPDebugToSend;Lorg/telegram/messenger/voip/VoIPDebugToSend$Data;Lhxd;)V
 
     .line 59
     .line 60
     .line 61
-    invoke-virtual {p3, p2, v0}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/RequestDelegate;)I
+    invoke-virtual {p3, p2, v0}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLMethod;Lorg/telegram/tgnet/RequestDelegate;)I
 
     .line 62
     .line 63
@@ -730,7 +737,7 @@
     const/4 v1, 0x1
 
     .line 14
-    invoke-static {v0, v1}, Ldhc;->d(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v0, v1}, Lj6f;->d(Ljava/lang/String;Z)Ljava/lang/String;
 
     .line 15
     .line 16

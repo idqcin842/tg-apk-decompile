@@ -1,22 +1,40 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.util.regex.Pattern;
+import org.telegram.messenger.voip.CallAudioDevice;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class c5e implements lo7 {
+public final class c5e {
+
+    /* renamed from: d */
+    public static final Pattern f7563d = Pattern.compile("\\s+");
+
+    /* renamed from: e */
+    public static final wn5 f7564e = wn5.m31172p(2, CallAudioDevice.NAME_AUTO, "none");
+
+    /* renamed from: f */
+    public static final wn5 f7565f = wn5.m31172p(3, "dot", "sesame", "circle");
+
+    /* renamed from: g */
+    public static final wn5 f7566g = wn5.m31172p(2, "filled", "open");
+
+    /* renamed from: h */
+    public static final wn5 f7567h = wn5.m31172p(3, "after", "before", "outside");
 
     /* renamed from: a */
-    public static final c5e f7678a = new c5e();
+    public final int f7568a;
 
-    static {
-        eqb.m6874x(eqb.m6865o(r9d.class, eqb.m6869s(eqb.m6865o(r9d.class, new m8d(1)), 2)));
-    }
+    /* renamed from: b */
+    public final byte f7569b;
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
-        }
-        throw null;
+    /* renamed from: c */
+    public final int f7570c;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public c5e(int i, int i2, int i3) {
+        this.f7568a = i;
+        this.f7569b = i2;
+        this.f7570c = i3;
     }
 }

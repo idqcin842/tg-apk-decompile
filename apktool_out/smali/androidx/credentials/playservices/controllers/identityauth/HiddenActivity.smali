@@ -1,6 +1,6 @@
 .class public Landroidx/credentials/playservices/controllers/identityauth/HiddenActivity;
 .super Landroid/app/Activity;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
@@ -28,11 +28,11 @@
     .locals 1
 
     .line 1
-    sget-object v0, Liy2;->a:Ldy2;
+    sget v0, Lgy2;->d:I
 
     .line 2
     .line 3
-    invoke-static {p1, p2, p3}, Ldy2;->c(Landroid/os/ResultReceiver;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, p2, p3}, Lby2;->c(Landroid/os/ResultReceiver;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -65,7 +65,7 @@
 
     .line 8
     .line 9
-    sget-object v2, Liy2;->a:Ldy2;
+    sget v2, Lgy2;->d:I
 
     .line 10
     .line 11
@@ -77,7 +77,7 @@
 
     .line 14
     .line 15
-    invoke-static {p1, v2, v3, v1}, Lxf4;->j(ILjava/lang/String;Ljava/lang/String;Z)Landroid/os/Bundle;
+    invoke-static {p1, v2, v3, v1}, Lhb4;->k(ILjava/lang/String;Ljava/lang/String;Z)Landroid/os/Bundle;
 
     .line 16
     .line 17
@@ -826,6 +826,7 @@
     .line 356
     .line 357
     .line 358
+    .line 359
     :sswitch_data_1
     .sparse-switch
         -0x1a4a0ecf -> :sswitch_7

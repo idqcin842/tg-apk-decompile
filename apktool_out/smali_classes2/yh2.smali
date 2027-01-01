@@ -1,52 +1,52 @@
 .class public abstract Lyh2;
 .super Lorg/telegram/ui/Components/EditTextBoldCursor;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
-.field public static final e2:Llia;
+.field public static final h2:Laja;
 
-.field public static final f2:Llia;
+.field public static final i2:Laja;
 
-.field public static final g2:Llia;
+.field public static final j2:Laja;
 
-.field public static final h2:Llia;
+.field public static final k2:Laja;
 
 
 # instance fields
-.field public N1:F
-
-.field public O1:F
-
-.field public P1:F
-
 .field public Q1:F
 
-.field public R1:Ldma;
+.field public R1:F
 
-.field public S1:Ldma;
+.field public S1:F
 
-.field public T1:Ldma;
+.field public T1:F
 
-.field public U1:Ldma;
+.field public U1:Ltma;
 
-.field public V1:Z
+.field public V1:Ltma;
 
-.field public W1:F
+.field public W1:Ltma;
 
-.field public X1:F
+.field public X1:Ltma;
 
 .field public Y1:Z
 
-.field public Z1:Landroid/graphics/Bitmap;
+.field public Z1:F
 
-.field public a2:Landroid/graphics/Canvas;
+.field public a2:F
 
-.field public b2:Landroid/animation/ValueAnimator;
+.field public b2:Z
 
-.field public c2:Landroid/animation/ValueAnimator;
+.field public c2:Landroid/graphics/Bitmap;
 
-.field public d2:Z
+.field public d2:Landroid/graphics/Canvas;
+
+.field public e2:Landroid/animation/ValueAnimator;
+
+.field public f2:Landroid/animation/ValueAnimator;
+
+.field public g2:Z
 
 
 # direct methods
@@ -54,37 +54,37 @@
     .locals 5
 
     .line 1
-    new-instance v0, Llia;
+    new-instance v0, Laja;
 
     .line 2
     .line 3
-    new-instance v1, Lez1;
+    new-instance v1, Ltv1;
 
     .line 4
     .line 5
-    const/16 v2, 0x10
+    const/16 v2, 0x13
 
     .line 6
     .line 7
-    invoke-direct {v1, v2}, Lez1;-><init>(B)V
+    invoke-direct {v1, v2}, Ltv1;-><init>(B)V
 
     .line 8
     .line 9
     .line 10
-    new-instance v2, Lez1;
+    new-instance v2, Ltv1;
 
     .line 11
     .line 12
-    const/16 v3, 0x11
+    const/16 v3, 0x14
 
     .line 13
     .line 14
-    invoke-direct {v2, v3}, Lez1;-><init>(B)V
+    invoke-direct {v2, v3}, Ltv1;-><init>(B)V
 
     .line 15
     .line 16
     .line 17
-    invoke-direct {v0, v1, v2}, Llia;-><init>(Ljia;Lkia;)V
+    invoke-direct {v0, v1, v2}, Laja;-><init>(Lyia;Lzia;)V
 
     .line 18
     .line 19
@@ -93,151 +93,151 @@
 
     .line 21
     .line 22
-    iput v1, v0, Llia;->c:F
+    iput v1, v0, Laja;->c:F
 
     .line 23
     .line 24
-    sput-object v0, Lyh2;->e2:Llia;
+    sput-object v0, Lyh2;->h2:Laja;
 
     .line 25
     .line 26
-    new-instance v0, Llia;
+    new-instance v0, Laja;
 
     .line 27
     .line 28
-    new-instance v2, Lez1;
+    new-instance v2, Ltv1;
 
     .line 29
     .line 30
-    const/16 v3, 0x12
+    const/16 v3, 0x15
 
     .line 31
     .line 32
-    invoke-direct {v2, v3}, Lez1;-><init>(B)V
+    invoke-direct {v2, v3}, Ltv1;-><init>(B)V
 
     .line 33
     .line 34
     .line 35
-    new-instance v3, Lez1;
+    new-instance v3, Ltv1;
 
     .line 36
     .line 37
-    const/16 v4, 0x13
+    const/16 v4, 0x16
 
     .line 38
     .line 39
-    invoke-direct {v3, v4}, Lez1;-><init>(B)V
+    invoke-direct {v3, v4}, Ltv1;-><init>(B)V
 
     .line 40
     .line 41
     .line 42
-    invoke-direct {v0, v2, v3}, Llia;-><init>(Ljia;Lkia;)V
+    invoke-direct {v0, v2, v3}, Laja;-><init>(Lyia;Lzia;)V
 
     .line 43
     .line 44
     .line 45
-    iput v1, v0, Llia;->c:F
+    iput v1, v0, Laja;->c:F
 
     .line 46
     .line 47
-    sput-object v0, Lyh2;->f2:Llia;
+    sput-object v0, Lyh2;->i2:Laja;
 
     .line 48
     .line 49
-    new-instance v0, Llia;
+    new-instance v0, Laja;
 
     .line 50
     .line 51
-    new-instance v2, Lez1;
+    new-instance v2, Ltv1;
 
     .line 52
     .line 53
-    const/16 v3, 0x14
+    const/16 v3, 0x17
 
     .line 54
     .line 55
-    invoke-direct {v2, v3}, Lez1;-><init>(B)V
+    invoke-direct {v2, v3}, Ltv1;-><init>(B)V
 
     .line 56
     .line 57
     .line 58
-    new-instance v3, Lez1;
+    new-instance v3, Ltv1;
 
     .line 59
     .line 60
-    const/16 v4, 0x15
+    const/16 v4, 0x18
 
     .line 61
     .line 62
-    invoke-direct {v3, v4}, Lez1;-><init>(B)V
+    invoke-direct {v3, v4}, Ltv1;-><init>(B)V
 
     .line 63
     .line 64
     .line 65
-    invoke-direct {v0, v2, v3}, Llia;-><init>(Ljia;Lkia;)V
+    invoke-direct {v0, v2, v3}, Laja;-><init>(Lyia;Lzia;)V
 
     .line 66
     .line 67
     .line 68
-    iput v1, v0, Llia;->c:F
+    iput v1, v0, Laja;->c:F
 
     .line 69
     .line 70
-    sput-object v0, Lyh2;->g2:Llia;
+    sput-object v0, Lyh2;->j2:Laja;
 
     .line 71
     .line 72
-    new-instance v0, Llia;
+    new-instance v0, Laja;
 
     .line 73
     .line 74
-    new-instance v2, Lez1;
+    new-instance v2, Ltv1;
 
     .line 75
     .line 76
-    const/16 v3, 0x16
+    const/16 v3, 0x19
 
     .line 77
     .line 78
-    invoke-direct {v2, v3}, Lez1;-><init>(B)V
+    invoke-direct {v2, v3}, Ltv1;-><init>(B)V
 
     .line 79
     .line 80
     .line 81
-    new-instance v3, Lez1;
+    new-instance v3, Ltv1;
 
     .line 82
     .line 83
-    const/16 v4, 0x17
+    const/16 v4, 0x1a
 
     .line 84
     .line 85
-    invoke-direct {v3, v4}, Lez1;-><init>(B)V
+    invoke-direct {v3, v4}, Ltv1;-><init>(B)V
 
     .line 86
     .line 87
     .line 88
-    invoke-direct {v0, v2, v3}, Llia;-><init>(Ljia;Lkia;)V
+    invoke-direct {v0, v2, v3}, Laja;-><init>(Lyia;Lzia;)V
 
     .line 89
     .line 90
     .line 91
-    iput v1, v0, Llia;->c:F
+    iput v1, v0, Laja;->c:F
 
     .line 92
     .line 93
-    sput-object v0, Lyh2;->h2:Llia;
+    sput-object v0, Lyh2;->k2:Laja;
 
     .line 94
     .line 95
     return-void
 .end method
 
-.method public static D(Ldma;F)V
+.method public static D(Ltma;F)V
     .locals 3
 
     .line 1
-    iget-object v0, p0, Ldma;->m:Lema;
+    iget-object v0, p0, Ltma;->m:Luma;
 
     .line 2
     .line 3
@@ -245,7 +245,7 @@
 
     .line 4
     .line 5
-    iget-wide v0, v0, Lema;->i:D
+    iget-wide v0, v0, Luma;->i:D
 
     .line 6
     .line 7
@@ -264,16 +264,16 @@
 
     .line 13
     :cond_0
-    invoke-virtual {p0}, Ldma;->d()V
+    invoke-virtual {p0}, Ltma;->d()V
 
     .line 14
     .line 15
     .line 16
-    new-instance v0, Lema;
+    new-instance v0, Luma;
 
     .line 17
     .line 18
-    invoke-direct {v0, p1}, Lema;-><init>(F)V
+    invoke-direct {v0, p1}, Luma;-><init>(F)V
 
     .line 19
     .line 20
@@ -282,7 +282,7 @@
 
     .line 22
     .line 23
-    invoke-virtual {v0, v1}, Lema;->b(F)V
+    invoke-virtual {v0, v1}, Luma;->b(F)V
 
     .line 24
     .line 25
@@ -291,7 +291,7 @@
 
     .line 27
     .line 28
-    invoke-virtual {v0, v1}, Lema;->a(F)V
+    invoke-virtual {v0, v1}, Luma;->a(F)V
 
     .line 29
     .line 30
@@ -299,15 +299,15 @@
     float-to-double v1, p1
 
     .line 32
-    iput-wide v1, v0, Lema;->i:D
+    iput-wide v1, v0, Luma;->i:D
 
     .line 33
     .line 34
-    iput-object v0, p0, Ldma;->m:Lema;
+    iput-object v0, p0, Ltma;->m:Luma;
 
     .line 35
     .line 36
-    invoke-virtual {p0}, Ldma;->h()V
+    invoke-virtual {p0}, Ltma;->h()V
 
     .line 37
     .line 38
@@ -321,7 +321,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lyh2;->S1:Ldma;
+    iget-object p0, p0, Lyh2;->V1:Ltma;
 
     .line 2
     .line 3
@@ -332,7 +332,7 @@
     mul-float/2addr p1, v0
 
     .line 6
-    invoke-static {p0, p1}, Lyh2;->D(Ldma;F)V
+    invoke-static {p0, p1}, Lyh2;->D(Ltma;F)V
 
     .line 7
     .line 8
@@ -344,7 +344,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lyh2;->R1:Ldma;
+    iget-object p0, p0, Lyh2;->U1:Ltma;
 
     .line 2
     .line 3
@@ -355,7 +355,7 @@
     mul-float/2addr p1, v0
 
     .line 6
-    invoke-static {p0, p1}, Lyh2;->D(Ldma;F)V
+    invoke-static {p0, p1}, Lyh2;->D(Ltma;F)V
 
     .line 7
     .line 8
@@ -367,7 +367,7 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lyh2;->T1:Ldma;
+    iget-object v0, p0, Lyh2;->W1:Ltma;
 
     .line 2
     .line 3
@@ -379,16 +379,16 @@
 
     .line 6
     .line 7
-    invoke-static {v0, v2}, Lyh2;->D(Ldma;F)V
+    invoke-static {v0, v2}, Lyh2;->D(Ltma;F)V
 
     .line 8
     .line 9
     .line 10
-    iget-object v0, p0, Lyh2;->U1:Ldma;
+    iget-object v0, p0, Lyh2;->X1:Ltma;
 
     .line 11
     .line 12
-    invoke-virtual {v0}, Ldma;->d()V
+    invoke-virtual {v0}, Ltma;->d()V
 
     .line 13
     .line 14
@@ -416,7 +416,7 @@
 
     .line 25
     .line 26
-    invoke-static {v2, p0, p1}, Lgc1;->l(FFF)Lema;
+    invoke-static {v2, p0, p1}, Ltc1;->j(FFF)Luma;
 
     .line 27
     .line 28
@@ -428,22 +428,22 @@
 
     .line 31
     .line 32
-    iput-wide v2, p0, Lema;->i:D
+    iput-wide v2, p0, Luma;->i:D
 
     .line 33
     .line 34
-    iput-object p0, v0, Ldma;->m:Lema;
+    iput-object p0, v0, Ltma;->m:Luma;
 
     .line 35
     .line 36
-    iput v1, v0, Ldma;->b:F
+    iput v1, v0, Ltma;->b:F
 
     .line 37
     .line 38
     const/4 p0, 0x1
 
     .line 39
-    iput-boolean p0, v0, Ldma;->c:Z
+    iput-boolean p0, v0, Ltma;->c:Z
 
     .line 40
     .line 41
@@ -451,11 +451,11 @@
 
     .line 42
     .line 43
-    iput p0, v0, Ldma;->a:F
+    iput p0, v0, Ltma;->a:F
 
     .line 44
     .line 45
-    invoke-virtual {v0}, Ldma;->h()V
+    invoke-virtual {v0}, Ltma;->h()V
 
     .line 46
     .line 47
@@ -464,7 +464,7 @@
 
     .line 49
     :cond_0
-    iput v2, p0, Lyh2;->Q1:F
+    iput v2, p0, Lyh2;->T1:F
 
     .line 50
     .line 51
@@ -511,7 +511,7 @@
 
     .line 18
     .line 19
-    iget-object v0, p0, Lyh2;->Z1:Landroid/graphics/Bitmap;
+    iget-object v0, p0, Lyh2;->c2:Landroid/graphics/Bitmap;
 
     .line 20
     .line 21
@@ -539,7 +539,7 @@
 
     .line 32
     .line 33
-    iget-object v0, p0, Lyh2;->Z1:Landroid/graphics/Bitmap;
+    iget-object v0, p0, Lyh2;->c2:Landroid/graphics/Bitmap;
 
     .line 34
     .line 35
@@ -564,7 +564,7 @@
     .line 44
     .line 45
     :cond_0
-    iget-object v0, p0, Lyh2;->Z1:Landroid/graphics/Bitmap;
+    iget-object v0, p0, Lyh2;->c2:Landroid/graphics/Bitmap;
 
     .line 46
     .line 47
@@ -606,7 +606,7 @@
     move-result-object v0
 
     .line 66
-    iput-object v0, p0, Lyh2;->Z1:Landroid/graphics/Bitmap;
+    iput-object v0, p0, Lyh2;->c2:Landroid/graphics/Bitmap;
 
     .line 67
     .line 68
@@ -614,7 +614,7 @@
 
     .line 69
     .line 70
-    iget-object v1, p0, Lyh2;->Z1:Landroid/graphics/Bitmap;
+    iget-object v1, p0, Lyh2;->c2:Landroid/graphics/Bitmap;
 
     .line 71
     .line 72
@@ -623,12 +623,12 @@
     .line 73
     .line 74
     .line 75
-    iput-object v0, p0, Lyh2;->a2:Landroid/graphics/Canvas;
+    iput-object v0, p0, Lyh2;->d2:Landroid/graphics/Canvas;
 
     .line 76
     .line 77
     :cond_2
-    iget-object v0, p0, Lyh2;->Z1:Landroid/graphics/Bitmap;
+    iget-object v0, p0, Lyh2;->c2:Landroid/graphics/Bitmap;
 
     .line 78
     .line 79
@@ -763,7 +763,7 @@
     .line 142
     .line 143
     .line 144
-    iget-object v0, p0, Lyh2;->a2:Landroid/graphics/Canvas;
+    iget-object v0, p0, Lyh2;->d2:Landroid/graphics/Canvas;
 
     .line 145
     .line 146
@@ -772,7 +772,7 @@
     .line 147
     .line 148
     .line 149
-    iget-object v0, p0, Lyh2;->a2:Landroid/graphics/Canvas;
+    iget-object v0, p0, Lyh2;->d2:Landroid/graphics/Canvas;
 
     .line 150
     .line 151
@@ -835,7 +835,7 @@
     .line 176
     .line 177
     .line 178
-    iget-object v0, p0, Lyh2;->a2:Landroid/graphics/Canvas;
+    iget-object v0, p0, Lyh2;->d2:Landroid/graphics/Canvas;
 
     .line 179
     .line 180
@@ -844,7 +844,7 @@
     .line 181
     .line 182
     .line 183
-    iget-object v0, p0, Lyh2;->a2:Landroid/graphics/Canvas;
+    iget-object v0, p0, Lyh2;->d2:Landroid/graphics/Canvas;
 
     .line 184
     .line 185
@@ -856,7 +856,7 @@
     const/4 v0, 0x0
 
     .line 189
-    iput v0, p0, Lyh2;->X1:F
+    iput v0, p0, Lyh2;->a2:F
 
     .line 190
     .line 191
@@ -880,19 +880,19 @@
     move-result-object v0
 
     .line 201
-    iput-object v0, p0, Lyh2;->c2:Landroid/animation/ValueAnimator;
+    iput-object v0, p0, Lyh2;->f2:Landroid/animation/ValueAnimator;
 
     .line 202
     .line 203
-    new-instance v1, Lap1;
+    new-instance v1, Lzo1;
 
     .line 204
     .line 205
-    const/16 v2, 0xe
+    const/16 v2, 0xf
 
     .line 206
     .line 207
-    invoke-direct {v1, p0, v2}, Lap1;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v1, p0, v2}, Lzo1;-><init>(Ljava/lang/Object;B)V
 
     .line 208
     .line 209
@@ -902,7 +902,7 @@
     .line 211
     .line 212
     .line 213
-    iget-object v0, p0, Lyh2;->c2:Landroid/animation/ValueAnimator;
+    iget-object v0, p0, Lyh2;->f2:Landroid/animation/ValueAnimator;
 
     .line 214
     .line 215
@@ -915,7 +915,7 @@
     .line 218
     .line 219
     .line 220
-    iget-object p0, p0, Lyh2;->c2:Landroid/animation/ValueAnimator;
+    iget-object p0, p0, Lyh2;->f2:Landroid/animation/ValueAnimator;
 
     .line 221
     .line 222
@@ -942,7 +942,7 @@
     .locals 0
 
     .line 1
-    iget p0, p0, Lyh2;->O1:F
+    iget p0, p0, Lyh2;->R1:F
 
     .line 2
     .line 3
@@ -953,7 +953,7 @@
     .locals 0
 
     .line 1
-    iget p0, p0, Lyh2;->N1:F
+    iget p0, p0, Lyh2;->Q1:F
 
     .line 2
     .line 3
@@ -964,7 +964,7 @@
     .locals 0
 
     .line 1
-    iget p0, p0, Lyh2;->P1:F
+    iget p0, p0, Lyh2;->S1:F
 
     .line 2
     .line 3
@@ -975,7 +975,7 @@
     .locals 0
 
     .line 1
-    iget p0, p0, Lyh2;->Q1:F
+    iget p0, p0, Lyh2;->T1:F
 
     .line 2
     .line 3
@@ -991,20 +991,20 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Lyh2;->R1:Ldma;
+    iget-object v0, p0, Lyh2;->U1:Ltma;
 
     .line 5
     .line 6
-    invoke-virtual {v0}, Ldma;->d()V
+    invoke-virtual {v0}, Ltma;->d()V
 
     .line 7
     .line 8
     .line 9
-    iget-object p0, p0, Lyh2;->S1:Ldma;
+    iget-object p0, p0, Lyh2;->V1:Ltma;
 
     .line 10
     .line 11
-    invoke-virtual {p0}, Ldma;->d()V
+    invoke-virtual {p0}, Ltma;->d()V
 
     .line 12
     .line 13
@@ -1061,7 +1061,7 @@
 
     .line 7
     .line 8
-    iput-boolean v1, p0, Lyh2;->d2:Z
+    iput-boolean v1, p0, Lyh2;->g2:Z
 
     .line 9
     .line 10
@@ -1112,7 +1112,7 @@
     move-result-object v0
 
     .line 33
-    instance-of v0, v0, Lkh2;
+    instance-of v0, v0, Llh2;
 
     .line 34
     .line 35
@@ -1128,7 +1128,7 @@
     move-result-object v0
 
     .line 41
-    check-cast v0, Lkh2;
+    check-cast v0, Llh2;
 
     .line 42
     .line 43
@@ -1155,7 +1155,7 @@
 
     .line 51
     .line 52
-    iget-boolean p1, p0, Lyh2;->d2:Z
+    iget-boolean p1, p0, Lyh2;->g2:Z
 
     .line 53
     .line 54
@@ -1354,7 +1354,7 @@
     .line 144
     .line 145
     .line 146
-    iget-boolean p1, p0, Lyh2;->V1:Z
+    iget-boolean p1, p0, Lyh2;->Y1:Z
 
     .line 147
     .line 148
@@ -1362,18 +1362,18 @@
 
     .line 149
     .line 150
-    invoke-static {p0}, Lnl;->G3(Landroid/view/View;)Z
+    invoke-static {p0}, Lgm;->J3(Landroid/view/View;)Z
 
     .line 151
     .line 152
     .line 153
     :cond_7
-    iput-boolean v2, p0, Lyh2;->d2:Z
+    iput-boolean v2, p0, Lyh2;->g2:Z
 
     .line 154
     .line 155
     :cond_8
-    iget-boolean p0, p0, Lyh2;->d2:Z
+    iget-boolean p0, p0, Lyh2;->g2:Z
 
     .line 156
     .line 157
@@ -1416,7 +1416,7 @@
     .locals 0
 
     .line 1
-    iput-boolean p1, p0, Lyh2;->V1:Z
+    iput-boolean p1, p0, Lyh2;->Y1:Z
 
     .line 2
     .line 3

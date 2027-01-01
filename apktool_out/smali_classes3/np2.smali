@@ -1,64 +1,66 @@
 .class public final Lnp2;
-.super Ljp2;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lop2;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final d:Ljava/util/function/IntSupplier;
+.field public final d:D
 
-.field public final e:I
+.field public final e:D
 
-.field public final f:I
+.field public final f:D
 
-.field public final g:Ljava/lang/Integer;
+.field public final g:D
 
 .field public final h:I
 
-.field public volatile i:Z
-
-.field public volatile j:I
+.field public volatile i:D
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Ljava/util/function/IntSupplier;IILjava/lang/Integer;I)V
+.method public constructor <init>(Ljava/lang/String;DDDDI)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1}, Ljp2;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lop2;-><init>(Ljava/lang/String;)V
 
     .line 2
     .line 3
     .line 4
-    iput-object p2, p0, Lnp2;->d:Ljava/util/function/IntSupplier;
+    iput-wide p2, p0, Lnp2;->d:D
 
     .line 5
     .line 6
-    iput p3, p0, Lnp2;->e:I
+    iput-wide p4, p0, Lnp2;->e:D
 
     .line 7
     .line 8
-    iput p4, p0, Lnp2;->f:I
+    iput-wide p6, p0, Lnp2;->f:D
 
     .line 9
     .line 10
-    iput-object p5, p0, Lnp2;->g:Ljava/lang/Integer;
+    iput-wide p8, p0, Lnp2;->g:D
 
     .line 11
     .line 12
-    iput p6, p0, Lnp2;->h:I
+    iput p10, p0, Lnp2;->h:I
 
     .line 13
     .line 14
+    iput-wide p2, p0, Lnp2;->i:D
+
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final b(Landroid/content/SharedPreferences$Editor;Lorg/telegram/tgnet/TLRPC$JSONValue;)Z
-    .locals 4
+.method public final b(Landroid/content/SharedPreferences$Editor;Lpyb;)Z
+    .locals 6
 
     .line 1
-    instance-of v0, p2, Lorg/telegram/tgnet/TLRPC$TL_jsonNumber;
+    instance-of v0, p2, Ltyb;
 
     .line 2
     .line 3
@@ -66,196 +68,142 @@
 
     .line 4
     .line 5
-    check-cast p2, Lorg/telegram/tgnet/TLRPC$TL_jsonNumber;
+    check-cast p2, Ltyb;
 
     .line 6
     .line 7
-    iget-wide v0, p2, Lorg/telegram/tgnet/TLRPC$TL_jsonNumber;->value:D
+    iget-wide v0, p2, Ltyb;->value:D
 
     .line 8
     .line 9
-    goto :goto_0
+    invoke-static {v0, v1}, Ljava/lang/Double;->isNaN(D)Z
 
     .line 10
-    :cond_0
-    iget-object v0, p0, Lnp2;->g:Ljava/lang/Integer;
-
     .line 11
     .line 12
-    if-eqz v0, :cond_3
-
-    .line 13
-    .line 14
-    instance-of v1, p2, Lorg/telegram/tgnet/TLRPC$TL_jsonBool;
-
-    .line 15
-    .line 16
-    if-eqz v1, :cond_2
-
-    .line 17
-    .line 18
-    check-cast p2, Lorg/telegram/tgnet/TLRPC$TL_jsonBool;
-
-    .line 19
-    .line 20
-    iget-boolean p2, p2, Lorg/telegram/tgnet/TLRPC$TL_jsonBool;->value:Z
-
-    .line 21
-    .line 22
-    if-eqz p2, :cond_1
-
-    .line 23
-    .line 24
-    invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
-
-    .line 25
-    .line 26
-    .line 27
     move-result p2
 
+    .line 13
+    if-nez p2, :cond_0
+
+    .line 14
+    .line 15
+    invoke-static {v0, v1}, Ljava/lang/Double;->isInfinite(D)Z
+
+    .line 16
+    .line 17
+    .line 18
+    move-result p2
+
+    .line 19
+    if-nez p2, :cond_0
+
+    .line 20
+    .line 21
+    iget-wide v2, p0, Lnp2;->e:D
+
+    .line 22
+    .line 23
+    iget-wide v4, p0, Lnp2;->f:D
+
+    .line 24
+    .line 25
+    invoke-static {v4, v5, v0, v1}, Ljava/lang/Math;->min(DD)D
+
+    .line 26
+    .line 27
     .line 28
-    int-to-double v0, p2
+    move-result-wide v0
 
     .line 29
-    goto :goto_0
+    invoke-static {v2, v3, v0, v1}, Ljava/lang/Math;->max(DD)D
 
     .line 30
-    :cond_1
-    const-wide/16 v0, 0x0
-
     .line 31
     .line 32
-    :goto_0
-    invoke-static {v0, v1}, Ljava/lang/Math;->rint(D)D
+    move-result-wide v0
 
     .line 33
+    iget-wide v2, p0, Lnp2;->i:D
+
     .line 34
     .line 35
-    move-result-wide v2
+    cmpl-double p2, v0, v2
 
     .line 36
-    cmpl-double p2, v0, v2
-
     .line 37
+    if-eqz p2, :cond_0
+
     .line 38
-    if-nez p2, :cond_3
-
     .line 39
+    iget-wide v2, p0, Lnp2;->i:D
+
     .line 40
-    const-wide/high16 v2, -0x3e20000000000000L    # -2.147483648E9
-
     .line 41
+    sub-double v2, v0, v2
+
     .line 42
-    cmpg-double p2, v0, v2
-
     .line 43
-    .line 44
-    if-ltz p2, :cond_3
+    invoke-static {v2, v3}, Ljava/lang/Math;->abs(D)D
 
+    .line 44
     .line 45
     .line 46
-    const-wide v2, 0x41dfffffffc00000L    # 2.147483647E9
+    move-result-wide v2
 
     .line 47
+    iget-wide v4, p0, Lnp2;->g:D
+
     .line 48
     .line 49
+    cmpg-double p2, v2, v4
+
     .line 50
     .line 51
-    cmpl-double p2, v0, v2
+    if-ltz p2, :cond_0
 
     .line 52
     .line 53
-    if-gtz p2, :cond_3
+    iput-wide v0, p0, Lnp2;->i:D
 
     .line 54
     .line 55
-    double-to-int p2, v0
+    invoke-virtual {p0}, Lop2;->e()Ljava/lang/String;
 
     .line 56
-    iget v0, p0, Lnp2;->e:I
-
     .line 57
     .line 58
-    iget v1, p0, Lnp2;->f:I
-
-    .line 59
-    .line 60
-    invoke-static {v1, p2}, Ljava/lang/Math;->min(II)I
-
-    .line 61
-    .line 62
-    .line 63
-    move-result p2
-
-    .line 64
-    invoke-static {v0, p2}, Ljava/lang/Math;->max(II)I
-
-    .line 65
-    .line 66
-    .line 67
-    move-result p2
-
-    .line 68
-    invoke-virtual {p0}, Lnp2;->f()I
-
-    .line 69
-    .line 70
-    .line 71
-    move-result v0
-
-    .line 72
-    if-eq p2, v0, :cond_3
-
-    .line 73
-    .line 74
-    iput p2, p0, Lnp2;->j:I
-
-    .line 75
-    .line 76
-    const/4 v0, 0x1
-
-    .line 77
-    iput-boolean v0, p0, Lnp2;->i:Z
-
-    .line 78
-    .line 79
-    invoke-virtual {p0}, Ljp2;->e()Ljava/lang/String;
-
-    .line 80
-    .line 81
-    .line 82
     move-result-object p0
 
-    .line 83
-    invoke-interface {p1, p0, p2}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+    .line 59
+    invoke-static {v0, v1}, Ljava/lang/Double;->doubleToRawLongBits(D)J
 
-    .line 84
-    .line 85
-    .line 86
-    return v0
+    .line 60
+    .line 61
+    .line 62
+    move-result-wide v0
 
-    .line 87
-    :cond_2
-    invoke-virtual {p0, p1}, Lnp2;->c(Landroid/content/SharedPreferences$Editor;)Z
+    .line 63
+    invoke-interface {p1, p0, v0, v1}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
 
-    .line 88
-    .line 89
-    .line 90
-    move-result p0
+    .line 64
+    .line 65
+    .line 66
+    const/4 p0, 0x1
 
-    .line 91
+    .line 67
     return p0
 
-    .line 92
-    :cond_3
+    .line 68
+    :cond_0
     const/4 p0, 0x0
 
-    .line 93
+    .line 69
     return p0
 .end method
 
 .method public final c(Landroid/content/SharedPreferences$Editor;)Z
-    .locals 3
+    .locals 4
 
     .line 1
     iget v0, p0, Lnp2;->h:I
@@ -265,233 +213,238 @@
     const/4 v1, 0x2
 
     .line 4
-    const/4 v2, 0x0
-
-    .line 5
     if-ne v0, v1, :cond_0
 
+    .line 5
     .line 6
-    .line 7
-    iget-boolean v0, p0, Lnp2;->i:Z
+    iget-wide v0, p0, Lnp2;->i:D
 
+    .line 7
     .line 8
+    iget-wide v2, p0, Lnp2;->d:D
+
     .line 9
+    .line 10
+    cmpl-double v0, v0, v2
+
+    .line 11
+    .line 12
     if-eqz v0, :cond_0
 
-    .line 10
-    .line 11
-    iget v0, p0, Lnp2;->j:I
-
-    .line 12
     .line 13
-    iput-boolean v2, p0, Lnp2;->i:Z
-
     .line 14
-    .line 15
-    invoke-virtual {p0}, Ljp2;->e()Ljava/lang/String;
+    iput-wide v2, p0, Lnp2;->i:D
 
+    .line 15
     .line 16
+    invoke-virtual {p0}, Lop2;->e()Ljava/lang/String;
+
     .line 17
     .line 18
-    move-result-object v1
-
     .line 19
-    invoke-interface {p1, v1}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+    move-result-object p0
 
     .line 20
+    invoke-interface {p1, p0}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
     .line 21
     .line 22
-    invoke-virtual {p0}, Lnp2;->f()I
-
     .line 23
-    .line 24
-    .line 25
-    move-result p0
-
-    .line 26
-    if-eq v0, p0, :cond_0
-
-    .line 27
-    .line 28
     const/4 p0, 0x1
 
-    .line 29
+    .line 24
     return p0
 
-    .line 30
+    .line 25
     :cond_0
-    return v2
+    const/4 p0, 0x0
+
+    .line 26
+    return p0
 .end method
 
 .method public final d(Landroid/content/SharedPreferences;)V
-    .locals 3
+    .locals 6
 
     .line 1
-    const/4 v0, 0x0
+    invoke-virtual {p0}, Lop2;->e()Ljava/lang/String;
 
     .line 2
-    :try_start_0
-    invoke-virtual {p0}, Ljp2;->e()Ljava/lang/String;
-
     .line 3
     .line 4
+    move-result-object v0
+
     .line 5
-    move-result-object v1
+    invoke-interface {p1, v0}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
 
     .line 6
-    invoke-interface {p1, v1}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
-
     .line 7
     .line 8
+    move-result v0
+
     .line 9
-    move-result v1
+    if-nez v0, :cond_0
 
     .line 10
-    if-eqz v1, :cond_0
-
     .line 11
-    .line 12
-    invoke-virtual {p0}, Ljp2;->e()Ljava/lang/String;
+    iget-wide v0, p0, Lnp2;->d:D
 
+    .line 12
     .line 13
+    iput-wide v0, p0, Lnp2;->i:D
+
     .line 14
     .line 15
-    move-result-object v1
+    return-void
 
     .line 16
-    invoke-interface {p1, v1, v0}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
+    :cond_0
+    :try_start_0
+    invoke-virtual {p0}, Lop2;->e()Ljava/lang/String;
 
     .line 17
     .line 18
     .line 19
-    move-result p1
+    move-result-object v0
 
     .line 20
-    iget v1, p0, Lnp2;->e:I
+    const-wide/16 v1, 0x0
 
     .line 21
     .line 22
-    iget v2, p0, Lnp2;->f:I
+    invoke-interface {p1, v0, v1, v2}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
 
     .line 23
     .line 24
-    invoke-static {v2, p1}, Ljava/lang/Math;->min(II)I
-
     .line 25
+    move-result-wide v0
+
     .line 26
+    invoke-static {v0, v1}, Ljava/lang/Double;->longBitsToDouble(J)D
+
     .line 27
-    move-result p1
-
     .line 28
-    invoke-static {v1, p1}, Ljava/lang/Math;->max(II)I
-
     .line 29
-    .line 30
-    .line 31
-    move-result p1
+    move-result-wide v0
 
+    .line 30
+    iget-wide v2, p0, Lnp2;->e:D
+
+    .line 31
     .line 32
-    iput p1, p0, Lnp2;->j:I
+    iget-wide v4, p0, Lnp2;->f:D
 
     .line 33
     .line 34
-    const/4 p1, 0x1
+    invoke-static {v4, v5, v0, v1}, Ljava/lang/Math;->min(DD)D
 
     .line 35
-    iput-boolean p1, p0, Lnp2;->i:Z
-
     .line 36
     .line 37
-    return-void
+    move-result-wide v0
 
     .line 38
-    :cond_0
-    iput-boolean v0, p0, Lnp2;->i:Z
-    :try_end_0
-    .catch Ljava/lang/ClassCastException; {:try_start_0 .. :try_end_0} :catch_0
+    invoke-static {v2, v3, v0, v1}, Ljava/lang/Math;->max(DD)D
 
     .line 39
     .line 40
-    return-void
-
     .line 41
-    :catch_0
-    move-exception p1
+    move-result-wide v0
 
     .line 42
-    invoke-static {p1}, Lf84;->g(Ljava/lang/Throwable;)V
+    iput-wide v0, p0, Lnp2;->i:D
+    :try_end_0
+    .catch Ljava/lang/ClassCastException; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 43
     .line 44
+    return-void
+
     .line 45
-    iput-boolean v0, p0, Lnp2;->i:Z
+    :catch_0
+    :try_start_1
+    invoke-virtual {p0}, Lop2;->e()Ljava/lang/String;
 
     .line 46
     .line 47
+    .line 48
+    move-result-object v0
+
+    .line 49
+    iget-wide v1, p0, Lnp2;->d:D
+
+    .line 50
+    .line 51
+    double-to-float v1, v1
+
+    .line 52
+    invoke-interface {p1, v0, v1}, Landroid/content/SharedPreferences;->getFloat(Ljava/lang/String;F)F
+
+    .line 53
+    .line 54
+    .line 55
+    move-result p1
+
+    .line 56
+    float-to-double v0, p1
+
+    .line 57
+    iget-wide v2, p0, Lnp2;->e:D
+
+    .line 58
+    .line 59
+    iget-wide v4, p0, Lnp2;->f:D
+
+    .line 60
+    .line 61
+    invoke-static {v4, v5, v0, v1}, Ljava/lang/Math;->min(DD)D
+
+    .line 62
+    .line 63
+    .line 64
+    move-result-wide v0
+
+    .line 65
+    invoke-static {v2, v3, v0, v1}, Ljava/lang/Math;->max(DD)D
+
+    .line 66
+    .line 67
+    .line 68
+    move-result-wide v0
+
+    .line 69
+    iput-wide v0, p0, Lnp2;->i:D
+    :try_end_1
+    .catch Ljava/lang/ClassCastException; {:try_start_1 .. :try_end_1} :catch_1
+
+    .line 70
+    .line 71
+    goto :goto_0
+
+    .line 72
+    :catch_1
+    move-exception p1
+
+    .line 73
+    invoke-static {p1}, Lu94;->g(Ljava/lang/Throwable;)V
+
+    .line 74
+    .line 75
+    .line 76
+    iget-wide v0, p0, Lnp2;->d:D
+
+    .line 77
+    .line 78
+    iput-wide v0, p0, Lnp2;->i:D
+
+    .line 79
+    .line 80
+    :goto_0
     return-void
 .end method
 
-.method public final f()I
-    .locals 2
-
-    .line 1
-    iget-boolean v0, p0, Lnp2;->i:Z
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    iget p0, p0, Lnp2;->j:I
-
-    .line 6
-    .line 7
-    return p0
-
-    .line 8
-    :cond_0
-    iget-object v0, p0, Lnp2;->d:Ljava/util/function/IntSupplier;
-
-    .line 9
-    .line 10
-    invoke-interface {v0}, Ljava/util/function/IntSupplier;->getAsInt()I
-
-    .line 11
-    .line 12
-    .line 13
-    move-result v0
-
-    .line 14
-    iget v1, p0, Lnp2;->e:I
-
-    .line 15
-    .line 16
-    iget p0, p0, Lnp2;->f:I
-
-    .line 17
-    .line 18
-    invoke-static {p0, v0}, Ljava/lang/Math;->min(II)I
-
-    .line 19
-    .line 20
-    .line 21
-    move-result p0
-
-    .line 22
-    invoke-static {v1, p0}, Ljava/lang/Math;->max(II)I
-
-    .line 23
-    .line 24
-    .line 25
-    move-result p0
-
-    .line 26
-    return p0
-.end method
-
 .method public final toString()Ljava/lang/String;
-    .locals 2
+    .locals 3
 
     .line 1
     new-instance v0, Ljava/lang/StringBuilder;
@@ -503,7 +456,7 @@
     .line 4
     .line 5
     .line 6
-    iget-object v1, p0, Ljp2;->a:Ljava/lang/String;
+    iget-object v1, p0, Lop2;->a:Ljava/lang/String;
 
     .line 7
     .line 8
@@ -521,26 +474,22 @@
     .line 14
     .line 15
     .line 16
-    invoke-virtual {p0}, Lnp2;->f()I
+    iget-wide v1, p0, Lnp2;->i:D
 
     .line 17
     .line 18
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
+
     .line 19
-    move-result p0
-
     .line 20
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
     .line 21
-    .line 22
-    .line 23
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
+    .line 22
+    .line 23
     .line 24
-    .line 25
-    .line 26
     move-result-object p0
 
-    .line 27
+    .line 25
     return-object p0
 .end method

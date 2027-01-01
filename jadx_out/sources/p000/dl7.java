@@ -1,16 +1,56 @@
 package p000;
 
-import android.app.Notification;
-import android.app.PendingIntent;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class dl7 implements Runnable {
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class dl7 {
     /* renamed from: a */
-    public static Notification.MediaStyle m5780a(Notification.MediaStyle mediaStyle, CharSequence charSequence, int i, PendingIntent pendingIntent, Boolean bool) {
-        if (bool.booleanValue()) {
-            mediaStyle.setRemotePlaybackInfo(charSequence, i, pendingIntent);
+    public final /* synthetic */ byte f12500a;
+
+    /* renamed from: b */
+    public final /* synthetic */ gl7 f12501b;
+
+    /* renamed from: c */
+    public final /* synthetic */ ct9 f12502c;
+
+    /* renamed from: d */
+    public final /* synthetic */ String f12503d;
+
+    public /* synthetic */ dl7(gl7 gl7Var, ct9 ct9Var, String str, byte b) {
+        this.f12500a = b;
+        this.f12501b = gl7Var;
+        this.f12502c = ct9Var;
+        this.f12503d = str;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f12500a;
+        String str = this.f12503d;
+        ct9 ct9Var = this.f12502c;
+        gl7 gl7Var = this.f12501b;
+        switch (b) {
+            case 0:
+                ct9Var.dismiss();
+                AbstractC0361gm.m8900g(str);
+                q01.m24279b0(gl7Var.f23004a).m24316i(x96.m31732M0(2131742578, null)).mo11281j();
+                break;
+            case 1:
+                gl7Var.getClass();
+                ct9Var.dismiss();
+                AbstractC0361gm.m8900g("@".concat(str));
+                q01.m24279b0(gl7Var.f23004a).m24316i(x96.m31732M0(2131743047, null)).mo11281j();
+                break;
+            case 2:
+                ct9Var.dismiss();
+                AbstractC0361gm.m8900g(str);
+                q01.m24279b0(gl7Var.f23004a).m24316i(x96.m31732M0(2131752496, null)).mo11281j();
+                break;
+            default:
+                ct9Var.dismiss();
+                AbstractC0361gm.m8900g(str);
+                q01.m24279b0(gl7Var.f23004a).m24316i(x96.m31732M0(2131745899, null)).mo11281j();
+                break;
         }
-        return mediaStyle;
     }
 }

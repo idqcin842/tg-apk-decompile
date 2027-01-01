@@ -1,113 +1,89 @@
-.class public final Lyge;
+.class public abstract Lyge;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Llo7;
-
-
-# static fields
-.field public static final a:Lyge;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
-
-    .line 1
-    new-instance v0, Lyge;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    sput-object v0, Lyge;->a:Lyge;
-
-    .line 7
-    .line 8
-    new-instance v0, Lygd;
-
-    .line 9
-    .line 10
-    const/4 v1, 0x1
-
-    .line 11
-    invoke-direct {v0, v1}, Lygd;-><init>(I)V
-
-    .line 12
-    .line 13
-    .line 14
-    const-class v1, Lcjd;
-
-    .line 15
-    .line 16
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object v0
-
-    .line 20
-    const/4 v2, 0x2
-
-    .line 21
-    invoke-static {v0, v2}, Leqb;->t(Ljava/util/HashMap;I)Lygd;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object v0
-
-    .line 25
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
-
-    .line 26
-    .line 27
-    .line 28
-    move-result-object v0
-
-    .line 29
-    invoke-static {v0}, Leqb;->x(Ljava/util/HashMap;)V
-
-    .line 30
-    .line 31
-    .line 32
-    return-void
-.end method
-
-
-# virtual methods
-.method public final synthetic a(Ljava/lang/Object;Ljava/lang/Object;)V
+.method public static a(Landroid/view/View;)Landroid/window/OnBackInvokedDispatcher;
     .locals 0
 
     .line 1
-    if-nez p1, :cond_0
+    invoke-virtual {p0}, Landroid/view/View;->findOnBackInvokedDispatcher()Landroid/window/OnBackInvokedDispatcher;
 
     .line 2
     .line 3
-    check-cast p2, Lmo7;
-
     .line 4
-    .line 5
-    const/4 p0, 0x0
+    move-result-object p0
 
+    .line 5
+    return-object p0
+.end method
+
+.method public static b(Ljava/lang/Runnable;)Landroid/window/OnBackInvokedCallback;
+    .locals 2
+
+    .line 1
+    invoke-static {p0}, Lj$/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    .line 4
+    new-instance v0, Lzp;
+
+    .line 5
     .line 6
-    throw p0
+    const/4 v1, 0x5
 
     .line 7
-    :cond_0
-    new-instance p0, Ljava/lang/ClassCastException;
+    invoke-direct {v0, p0, v1}, Lzp;-><init>(Ljava/lang/Object;B)V
 
     .line 8
     .line 9
-    invoke-direct {p0}, Ljava/lang/ClassCastException;-><init>()V
+    .line 10
+    return-object v0
+.end method
 
+.method public static c(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 1
+
+    .line 1
+    check-cast p0, Landroid/window/OnBackInvokedDispatcher;
+
+    .line 2
+    .line 3
+    const v0, 0xf4240
+
+    .line 4
+    .line 5
+    .line 6
+    check-cast p1, Landroid/window/OnBackInvokedCallback;
+
+    .line 7
+    .line 8
+    invoke-interface {p0, v0, p1}, Landroid/window/OnBackInvokedDispatcher;->registerOnBackInvokedCallback(ILandroid/window/OnBackInvokedCallback;)V
+
+    .line 9
     .line 10
     .line 11
-    .line 12
-    throw p0
+    return-void
+.end method
+
+.method public static d(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    check-cast p0, Landroid/window/OnBackInvokedDispatcher;
+
+    .line 2
+    .line 3
+    check-cast p1, Landroid/window/OnBackInvokedCallback;
+
+    .line 4
+    .line 5
+    invoke-interface {p0, p1}, Landroid/window/OnBackInvokedDispatcher;->unregisterOnBackInvokedCallback(Landroid/window/OnBackInvokedCallback;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
 .end method

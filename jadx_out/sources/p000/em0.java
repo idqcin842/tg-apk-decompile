@@ -1,67 +1,63 @@
 package p000;
 
-import android.os.AsyncTask;
-import android.os.Build;
-import android.util.Pair;
-import java.net.HttpURLConnection;
-import java.net.URL;
+import org.telegram.tgnet.p005tl.TL_stories;
+import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class em0 extends AsyncTask {
-
-    /* renamed from: a */
-    public String f15810a;
-
-    /* renamed from: b */
-    public long f15811b;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class em0 extends AbstractC0386ha {
 
     /* renamed from: c */
-    public final /* synthetic */ String f15812c;
+    public final String f15807c;
 
     /* renamed from: d */
-    public final /* synthetic */ C0112c f15813d;
+    public final TL_stories.Boost f15808d;
 
-    public em0(String str, C0112c c0112c) {
-        this.f15812c = str;
-        this.f15813d = c0112c;
+    /* renamed from: e */
+    public y8c f15809e;
+
+    /* renamed from: f */
+    public boolean f15810f;
+
+    /* renamed from: g */
+    public final int f15811g;
+
+    public em0(TL_stories.Boost boost, boolean z, int i) {
+        super(5, true);
+        this.f15808d = boost;
+        this.f15810f = z;
+        this.f15811g = i;
     }
 
-    @Override // android.os.AsyncTask
-    public final Object doInBackground(Object[] objArr) {
-        try {
-            HttpURLConnection httpURLConnection = (HttpURLConnection) new URL(this.f15812c).openConnection();
-            httpURLConnection.setRequestMethod("GET");
-            httpURLConnection.setRequestProperty("Accept-Encoding", "identity");
-            httpURLConnection.setConnectTimeout(1000);
-            httpURLConnection.setReadTimeout(1000);
-            httpURLConnection.setUseCaches(false);
-            httpURLConnection.setDefaultUseCaches(false);
-            httpURLConnection.setDoOutput(false);
-            httpURLConnection.setDoInput(false);
-            httpURLConnection.getResponseCode();
-            if (Build.VERSION.SDK_INT >= 24) {
-                this.f15811b = httpURLConnection.getContentLengthLong();
-            } else {
-                this.f15811b = httpURLConnection.getContentLength();
-            }
-            String contentType = httpURLConnection.getContentType();
-            this.f15810a = contentType;
-            if (contentType.contains("; ")) {
-                String str = this.f15810a;
-                this.f15810a = str.substring(0, str.indexOf("; "));
-            }
-            httpURLConnection.getInputStream().close();
-            return null;
-        } catch (Exception e) {
-            f84.m7252g(e);
-            return null;
+    public final boolean equals(Object obj) {
+        y8c y8cVar;
+        boolean z = this.f15810f;
+        if (this == obj) {
+            return true;
         }
+        if (obj == null || em0.class != obj.getClass()) {
+            return false;
+        }
+        em0 em0Var = (em0) obj;
+        TL_stories.Boost boost = em0Var.f15808d;
+        boolean z2 = em0Var.f15810f;
+        y8c y8cVar2 = this.f15809e;
+        if (y8cVar2 != null && (y8cVar = em0Var.f15809e) != null) {
+            return y8cVar2.f88759id == y8cVar.f88759id && z == z2;
+        }
+        TL_stories.Boost boost2 = this.f15808d;
+        if (boost2 == null || boost == null) {
+            return true;
+        }
+        return boost2.f52162id.hashCode() == boost.f52162id.hashCode() && z == z2 && this.f15811g == em0Var.f15811g;
     }
 
-    @Override // android.os.AsyncTask
-    public final void onPostExecute(Object obj) {
-        km0.f37148h.put(this.f15812c, new Pair(this.f15810a, Long.valueOf(this.f15811b)));
-        this.f15813d.mo1633a(this.f15810a, Long.valueOf(this.f15811b));
+    public final int hashCode() {
+        return Objects.hash(this.f15807c, this.f15808d, this.f15809e, Boolean.valueOf(this.f15810f), Integer.valueOf(this.f15811g));
+    }
+
+    public em0(int i, String str) {
+        super(i, false);
+        this.f15807c = str;
     }
 }

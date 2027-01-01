@@ -1,38 +1,75 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class bl3 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class bl3 {
 
     /* renamed from: a */
-    public String f6058a;
+    public final /* synthetic */ byte f5569a;
 
-    public /* synthetic */ bl3(String str) {
-        this.f6058a = str;
+    /* renamed from: b */
+    public final /* synthetic */ gl3 f5570b;
+
+    public /* synthetic */ bl3(gl3 gl3Var, byte b) {
+        this.f5569a = b;
+        this.f5570b = gl3Var;
     }
 
     /* renamed from: a */
-    public static bl3 m2950a(rv7 rv7Var) {
-        String str;
-        rv7Var.m23913O(2);
-        int m23899A = rv7Var.m23899A();
-        int i = m23899A >> 1;
-        int m23899A2 = ((m23899A & 1) << 5) | ((rv7Var.m23899A() >> 3) & 31);
-        if (i == 4 || i == 5 || i == 7 || i == 8) {
-            str = "dvhe";
-        } else if (i == 9) {
-            str = "dvav";
-        } else {
-            if (i != 10) {
-                return null;
-            }
-            str = "dav1";
+    public final void m2490a(final float f) {
+        byte b = this.f5569a;
+        final gl3 gl3Var = this.f5570b;
+        switch (b) {
+            case 0:
+                final byte b2 = 0;
+                gl3Var.f22974f.post(new Runnable() { // from class: al3
+                    @Override // java.lang.Runnable
+                    public final void run() {
+                        byte b3 = b2;
+                        float f2 = f;
+                        gl3 gl3Var2 = gl3Var;
+                        switch (b3) {
+                            case 0:
+                                if (!gl3Var2.f22977i) {
+                                    gl3Var2.f22972d.mo3811h(f2);
+                                    break;
+                                }
+                                break;
+                            default:
+                                if (!gl3Var2.f22977i) {
+                                    gl3Var2.f22972d.mo3811h(f2);
+                                    break;
+                                }
+                                break;
+                        }
+                    }
+                });
+                break;
+            default:
+                final byte b3 = 1;
+                gl3Var.f22974f.post(new Runnable() { // from class: al3
+                    @Override // java.lang.Runnable
+                    public final void run() {
+                        byte b32 = b3;
+                        float f2 = f;
+                        gl3 gl3Var2 = gl3Var;
+                        switch (b32) {
+                            case 0:
+                                if (!gl3Var2.f22977i) {
+                                    gl3Var2.f22972d.mo3811h(f2);
+                                    break;
+                                }
+                                break;
+                            default:
+                                if (!gl3Var2.f22977i) {
+                                    gl3Var2.f22972d.mo3811h(f2);
+                                    break;
+                                }
+                                break;
+                        }
+                    }
+                });
+                break;
         }
-        StringBuilder sb = new StringBuilder(str);
-        sb.append(i < 10 ? ".0" : ".");
-        sb.append(i);
-        sb.append(m23899A2 < 10 ? ".0" : ".");
-        sb.append(m23899A2);
-        return new bl3(sb.toString());
     }
 }

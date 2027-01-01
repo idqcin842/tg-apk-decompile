@@ -1,37 +1,30 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ohb {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLRPC;
 
-    /* renamed from: d */
-    public static final String f49064d;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ohb extends vgb {
+    public TLRPC.TL_chatBannedRights new_banned_rights;
+    public TLRPC.TL_chatBannedRights prev_banned_rights;
 
-    /* renamed from: e */
-    public static final String f49065e;
-
-    /* renamed from: f */
-    public static final String f49066f;
-
-    /* renamed from: a */
-    public final int f49067a;
-
-    /* renamed from: b */
-    public final int f49068b;
-
-    /* renamed from: c */
-    public final int f49069c;
-
-    static {
-        String str = m8c.f41573a;
-        f49064d = "0";
-        f49065e = "1";
-        f49066f = "2";
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "channelAdminLogEventActionDefaultBannedRights";
     }
 
-    public ohb(int i, int i2, int i3) {
-        this.f49067a = i;
-        this.f49068b = i2;
-        this.f49069c = i3;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.prev_banned_rights = TLRPC.TL_chatBannedRights.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.new_banned_rights = TLRPC.TL_chatBannedRights.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(771095562);
+        this.prev_banned_rights.serializeToStream(outputSerializedData);
+        this.new_banned_rights.serializeToStream(outputSerializedData);
     }
 }

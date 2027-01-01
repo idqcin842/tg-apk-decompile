@@ -1,35 +1,77 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.view.View;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class ws5 implements Runnable {
+public final /* synthetic */ class ws5 implements View.OnClickListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f81353a;
+    public final /* synthetic */ byte f83829a;
 
     /* renamed from: b */
-    public final /* synthetic */ ys5 f81354b;
+    public final /* synthetic */ ht5 f83830b;
 
     /* renamed from: c */
-    public final /* synthetic */ boolean f81355c;
+    public final /* synthetic */ Runnable f83831c;
 
-    public /* synthetic */ ws5(ys5 ys5Var, boolean z, byte b) {
-        this.f81353a = b;
-        this.f81354b = ys5Var;
-        this.f81355c = z;
+    public /* synthetic */ ws5(ht5 ht5Var, Runnable runnable, byte b) {
+        this.f83829a = b;
+        this.f83830b = ht5Var;
+        this.f83831c = runnable;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f81353a;
-        boolean z = this.f81355c;
-        ys5 ys5Var = this.f81354b;
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        byte b = this.f83829a;
+        Runnable runnable = this.f83831c;
+        ht5 ht5Var = this.f83830b;
         switch (b) {
             case 0:
-                AbstractC1097nl.m16739e3(new ws5(ys5Var, z, (byte) 1));
+                runnable.run();
+                if (ht5Var.f28046Q) {
+                    ht5Var.m11045v();
+                    break;
+                }
+                break;
+            case 1:
+                ht5Var.m11045v();
+                runnable.run();
+                break;
+            case 2:
+                if (runnable != null) {
+                    int i = -ht5Var.f28047R;
+                    ht5Var.f28047R = i;
+                    AbstractC0361gm.m8765F3(i, view, null);
+                    mu0.APP_ERROR.m17124a();
+                    runnable.run();
+                    break;
+                }
+                break;
+            case 3:
+                if (runnable != null) {
+                    runnable.run();
+                }
+                if (ht5Var.f28046Q) {
+                    ht5Var.m11045v();
+                    break;
+                }
+                break;
+            case 4:
+                runnable.run();
+                if (ht5Var.f28046Q) {
+                    ht5Var.m11045v();
+                    break;
+                }
                 break;
             default:
-                ys5Var.setJoinRequest(z);
+                if (runnable != null) {
+                    runnable.run();
+                }
+                if (ht5Var.f28046Q) {
+                    ht5Var.m11045v();
+                    break;
+                }
                 break;
         }
     }

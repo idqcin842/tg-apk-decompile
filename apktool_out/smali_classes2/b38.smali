@@ -1,314 +1,268 @@
 .class public final Lb38;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lm02;
+.super Lsre;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# instance fields
-.field public final synthetic a:Ld48;
+# static fields
+.field public static final synthetic b:I
 
 
 # direct methods
-.method public constructor <init>(Ld48;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lb38;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lb38;->a:Ld48;
+    invoke-direct {v0}, Lsre;-><init>()V
 
+    .line 4
     .line 5
     .line 6
+    invoke-static {v0}, Lsre;->h(Lsre;)V
+
+    .line 7
+    .line 8
+    .line 9
     return-void
 .end method
 
 
 # virtual methods
-.method public final A()V
-    .locals 3
+.method public final b(Landroid/view/View;Ltre;ZLdte;Lite;)V
+    .locals 2
 
     .line 1
-    :try_start_0
-    new-instance v0, Landroid/content/Intent;
+    check-cast p1, Lc38;
 
     .line 2
     .line 3
-    const-string v1, "android.intent.action.GET_CONTENT"
+    iget-object p0, p2, Ltre;->H:Ljava/lang/Object;
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+    check-cast p0, Lvac;
 
     .line 6
     .line 7
+    iget-object p3, p1, Lc38;->h:Lyw4;
+
     .line 8
-    const-string v1, "android.intent.extra.ALLOW_MULTIPLE"
-
     .line 9
-    .line 10
-    const/4 v2, 0x1
+    iget-object p4, p1, Lc38;->e:Luw4;
 
+    .line 10
     .line 11
-    invoke-virtual {v0, v1, v2}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Z)Landroid/content/Intent;
+    iget-object p5, p0, Lvac;->gift:Lorg/telegram/tgnet/tl/TL_stars$StarGift;
 
     .line 12
     .line 13
+    iget-wide v0, p5, Lorg/telegram/tgnet/tl/TL_stars$StarGift;->id:J
+
     .line 14
-    const-string v1, "*/*"
-
     .line 15
+    iput-wide v0, p1, Lc38;->a:J
+
     .line 16
-    invoke-virtual {v0, v1}, Landroid/content/Intent;->setType(Ljava/lang/String;)Landroid/content/Intent;
-
     .line 17
-    .line 18
-    .line 19
-    iget-object p0, p0, Lb38;->a:Ld48;
+    const/4 p5, 0x0
 
+    .line 18
+    invoke-virtual {p1, p5, p5, p5, p5}, Landroid/view/View;->setPadding(IIII)V
+
+    .line 19
     .line 20
     .line 21
-    iget-object p0, p0, Ld48;->j0:Lz8b;
+    iget-object v0, p0, Lvac;->gift:Lorg/telegram/tgnet/tl/TL_stars$StarGift;
 
     .line 22
     .line 23
-    iget-object p0, p0, Lz8b;->f:Lorg/telegram/ui/ActionBar/e;
+    invoke-virtual {v0}, Lorg/telegram/tgnet/tl/TL_stars$StarGift;->getDocument()Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 24
     .line 25
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getParentActivity()Landroid/app/Activity;
-
     .line 26
-    .line 27
-    .line 28
-    move-result-object v1
+    move-result-object v0
 
+    .line 27
+    iget-object v1, p0, Lvac;->gift:Lorg/telegram/tgnet/tl/TL_stars$StarGift;
+
+    .line 28
     .line 29
-    if-nez v1, :cond_0
+    invoke-virtual {p1, v0, v1}, Lc38;->c(Lorg/telegram/tgnet/TLRPC$Document;Lorg/telegram/tgnet/tl/TL_stars$StarGift;)V
 
     .line 30
     .line 31
-    return-void
-
     .line 32
-    :cond_0
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getParentActivity()Landroid/app/Activity;
+    iget-object v0, p0, Lvac;->gift:Lorg/telegram/tgnet/tl/TL_stars$StarGift;
 
     .line 33
     .line 34
-    .line 35
-    move-result-object p0
+    iget-object v0, v0, Lorg/telegram/tgnet/tl/TL_stars$StarGift;->attributes:Ljava/util/ArrayList;
 
+    .line 35
     .line 36
-    const/16 v1, 0x15
+    const-class v1, Lkec;
 
     .line 37
     .line 38
-    invoke-virtual {p0, v0, v1}, Landroid/app/Activity;->startActivityForResult(Landroid/content/Intent;I)V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    invoke-static {v0, v1}, Lhua;->i(Ljava/util/ArrayList;Ljava/lang/Class;)Lydc;
 
     .line 39
     .line 40
     .line 41
-    return-void
+    move-result-object v0
 
     .line 42
-    :catch_0
-    move-exception p0
+    check-cast v0, Lkec;
 
     .line 43
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
-
     .line 44
+    iput-object v0, p1, Lc38;->b:Lkec;
+
     .line 45
     .line 46
-    return-void
-.end method
+    iget-object v0, p0, Lvac;->gift:Lorg/telegram/tgnet/tl/TL_stars$StarGift;
 
-.method public final T()V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public final l(Ljava/util/ArrayList;Ljava/lang/String;Ljava/util/ArrayList;Ljava/util/ArrayList;ZIJZJ)V
-    .locals 31
-
-    .line 1
-    move-object/from16 v0, p0
-
-    .line 2
-    .line 3
-    iget-object v0, v0, Lb38;->a:Ld48;
-
-    .line 4
-    .line 5
-    iget-object v1, v0, Ld48;->o1:Lc48;
-
-    .line 6
-    .line 7
-    iget-object v1, v1, Lc48;->a:Lorg/telegram/tgnet/tl/TL_stories$StoryItem;
-
-    .line 8
-    .line 9
-    if-eqz v1, :cond_1
-
-    .line 10
-    .line 11
-    instance-of v2, v1, Lorg/telegram/tgnet/tl/TL_stories$TL_storyItemSkipped;
-
-    .line 12
-    .line 13
-    if-nez v2, :cond_1
-
-    .line 14
-    .line 15
-    invoke-static {v0}, Ld48;->R(Ld48;)Li5;
-
-    .line 16
-    .line 17
-    .line 18
-    move-result-object v11
-
-    .line 19
-    iget-wide v3, v0, Ld48;->b1:J
-
-    .line 20
-    .line 21
-    const/16 v26, 0x0
-
-    .line 22
-    .line 23
-    const/16 v27, 0x0
-
-    .line 24
-    .line 25
-    const-wide/16 v5, 0x0
-
-    .line 26
-    .line 27
-    const-wide/16 v9, 0x0
-
-    .line 28
-    .line 29
-    const/4 v12, 0x0
-
-    .line 30
-    const/4 v13, 0x0
-
-    .line 31
-    const/4 v14, 0x0
-
-    .line 32
-    const/4 v15, 0x0
-
-    .line 33
-    const/16 v16, 0x0
-
-    .line 34
-    .line 35
-    const/16 v17, 0x0
-
-    .line 36
-    .line 37
-    const/16 v18, 0x0
-
-    .line 38
-    .line 39
-    const/16 v19, 0x0
-
-    .line 40
-    .line 41
-    const/16 v21, 0x0
-
-    .line 42
-    .line 43
-    const/16 v24, 0x0
-
-    .line 44
-    .line 45
-    const/16 v25, 0x0
-
-    .line 46
     .line 47
-    const/16 v30, 0x0
-
     .line 48
+    iget-object v0, v0, Lorg/telegram/tgnet/tl/TL_stars$StarGift;->attributes:Ljava/util/ArrayList;
+
     .line 49
-    move-object/from16 v23, p1
-
     .line 50
+    const-class v1, Lqec;
+
     .line 51
-    move-object/from16 v22, p1
-
     .line 52
-    .line 53
-    move-object/from16 v20, p2
+    invoke-static {v0, v1}, Lhua;->i(Ljava/util/ArrayList;Ljava/lang/Class;)Lydc;
 
+    .line 53
     .line 54
     .line 55
-    move/from16 v29, p5
+    move-result-object v0
 
     .line 56
+    check-cast v0, Lqec;
+
     .line 57
-    move/from16 v2, p6
-
     .line 58
+    iput-object v0, p1, Lc38;->c:Lqec;
+
     .line 59
-    move-wide/from16 v7, p10
-
     .line 60
+    iget-object v0, p1, Lc38;->b:Lkec;
+
     .line 61
-    move-object/from16 v28, v1
-
     .line 62
-    .line 63
-    invoke-static/range {v2 .. v30}, Lh5a;->U(IJJJJLi5;Lkr1;Lwg4;Lw07;Lw07;Lw07;Li37;Ldg8;Ls2a;Ljava/lang/String;Ljava/lang/String;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Lorg/telegram/tgnet/tl/TL_stories$StoryItem;ZZ)V
+    invoke-virtual {p4, v0}, Luw4;->d(Lkec;)V
 
+    .line 63
     .line 64
     .line 65
+    iget-object v0, p1, Lc38;->c:Lqec;
+
     .line 66
-    const-wide/16 v1, 0x0
-
     .line 67
-    .line 68
-    cmp-long v1, p10, v1
+    invoke-virtual {p4, v0}, Luw4;->e(Lqec;)V
 
+    .line 68
     .line 69
     .line 70
-    if-gtz v1, :cond_0
+    if-eqz p3, :cond_0
 
     .line 71
     .line 72
-    const/4 v1, 0x1
+    iget-object p4, p1, Lc38;->b:Lkec;
 
     .line 73
-    goto :goto_0
-
     .line 74
-    :cond_0
-    const/4 v1, 0x0
+    invoke-virtual {p3, p4}, Lyw4;->setBackdrop(Lkec;)V
 
     .line 75
-    :goto_0
-    invoke-virtual {v0, v1}, Ld48;->U(Z)V
-
     .line 76
     .line 77
+    iget-object p0, p0, Lvac;->gift:Lorg/telegram/tgnet/tl/TL_stars$StarGift;
+
     .line 78
-    :cond_1
+    .line 79
+    iget p0, p0, Lorg/telegram/tgnet/tl/TL_stars$StarGift;->num:I
+
+    .line 80
+    .line 81
+    int-to-long v0, p0
+
+    .line 82
+    const/16 p0, 0x2c
+
+    .line 83
+    .line 84
+    invoke-static {v0, v1, p0}, Lx96;->E(JC)Ljava/lang/String;
+
+    .line 85
+    .line 86
+    .line 87
+    move-result-object p0
+
+    .line 88
+    const-string p4, "#"
+
+    .line 89
+    .line 90
+    invoke-virtual {p4, p0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 91
+    .line 92
+    .line 93
+    move-result-object p0
+
+    .line 94
+    iput-object p0, p3, Lyw4;->b:Ljava/lang/String;
+
+    .line 95
+    .line 96
+    iget-object p3, p3, Lyw4;->a:Lax4;
+
+    .line 97
+    .line 98
+    const/16 p4, 0x9
+
+    .line 99
+    .line 100
+    invoke-virtual {p3, p4, p0, p5}, Lax4;->h(ILjava/lang/String;Z)V
+
+    .line 101
+    .line 102
+    .line 103
+    :cond_0
+    iget-boolean p0, p2, Ltre;->e:Z
+
+    .line 104
+    .line 105
+    invoke-virtual {p1, p0, p5}, Lc38;->b(ZZ)V
+
+    .line 106
+    .line 107
+    .line 108
     return-void
 .end method
 
-.method public final n(Ljava/util/ArrayList;ZIJ)V
+.method public final d(Landroid/content/Context;Lo59;ILs7e;)Landroid/view/View;
     .locals 0
 
     .line 1
-    return-void
+    new-instance p0, Lc38;
+
+    .line 2
+    .line 3
+    const/4 p2, 0x1
+
+    .line 4
+    invoke-direct {p0, p4, p1, p2}, Lc38;-><init>(Ls7e;Landroid/content/Context;Z)V
+
+    .line 5
+    .line 6
+    .line 7
+    return-object p0
 .end method

@@ -1,21 +1,31 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public enum kqb extends vsb {
-    public kqb() {
-        super("RawtextLessthanSign", 13);
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class kqb extends iqb {
+    public long access_hash;
+
+    /* renamed from: id */
+    public long f38428id;
+
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputAiComposeToneID";
     }
 
-    @Override // p000.vsb
-    /* renamed from: c */
-    public final void mo1735c(fqb fqbVar, fh1 fh1Var) {
-        if (fh1Var.m7548m('/')) {
-            fqbVar.m7771e();
-            fqbVar.m7767a(vsb.f77690E);
-        } else {
-            fqbVar.m7772f('<');
-            fqbVar.f19374c = vsb.f77727e;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.f38428id = inputSerializedData.readInt64(z);
+        this.access_hash = inputSerializedData.readInt64(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(125026432);
+        outputSerializedData.writeInt64(this.f38428id);
+        outputSerializedData.writeInt64(this.access_hash);
     }
 }

@@ -3,24 +3,24 @@ package com.google.android.recaptcha.internal;
 import com.google.android.recaptcha.RecaptchaAction;
 import java.util.concurrent.TimeUnit;
 import org.telegram.tgnet.TLObject;
-import p000.bme;
-import p000.bse;
-import p000.cdb;
-import p000.cn2;
-import p000.co5;
-import p000.fn4;
+import p000.adh;
 import p000.fv2;
+import p000.gn2;
+import p000.hp4;
 import p000.ju2;
-import p000.ny5;
-import p000.wdb;
-import p000.wrd;
+import p000.nyg;
+import p000.qdb;
+import p000.qih;
+import p000.t1e;
+import p000.x06;
+import p000.xq5;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class zzgb implements zzdw {
     private final zzfp zza;
-    private cn2 zzb = wrd.m29737a();
-    private final ny5 zzc;
+    private gn2 zzb = nyg.m18190a();
+    private final x06 zzc;
     private zzcg zzd;
     private zzxn zze;
     private zzdv zzf;
@@ -29,13 +29,13 @@ public final class zzgb implements zzdw {
         zzdu zzduVar;
         this.zza = zzfpVar;
         int i = zzby.zza;
-        this.zzc = bme.m3023a(zzfv.zza);
+        this.zzc = adh.m619a(zzfv.zza);
         zzduVar = zzdv.zza;
         this.zzf = zzduVar;
     }
 
     public static final /* synthetic */ zzcr zzd(zzgb zzgbVar) {
-        return (zzcr) ((cdb) zzgbVar.zzc).m3964a();
+        return (zzcr) ((qdb) zzgbVar.zzc).m24675a();
     }
 
     public static final /* synthetic */ boolean zzo(zzgb zzgbVar, Exception exc) {
@@ -43,7 +43,7 @@ public final class zzgb implements zzdw {
             return true;
         }
         zzcg zzcgVar = (zzcg) exc;
-        return (co5.m4355a(zzcgVar.zzb(), zzce.zzd) || co5.m4355a(zzcgVar.zzb(), zzce.zze) || co5.m4355a(zzcgVar.zzb(), zzce.zzf)) ? false : true;
+        return (xq5.m32173a(zzcgVar.zzb(), zzce.zzd) || xq5.m32173a(zzcgVar.zzb(), zzce.zze) || xq5.m32173a(zzcgVar.zzb(), zzce.zzf)) ? false : true;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -52,7 +52,7 @@ public final class zzgb implements zzdw {
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
-    public final Object zzp(fn4 fn4Var, ju2 ju2Var) {
+    public final Object zzp(hp4 hp4Var, ju2 ju2Var) {
         zzfr zzfrVar;
         int i;
         zzcs zzcsVar;
@@ -64,23 +64,23 @@ public final class zzgb implements zzdw {
                 Object obj = zzfrVar.zza;
                 i = zzfrVar.zzc;
                 if (i != 0) {
-                    bse.m3238b(obj);
+                    qih.m24862b(obj);
                     zzcs zzcsVar2 = new zzcs();
                     zzfrVar.zzd = zzcsVar2;
                     zzfrVar.zzc = 1;
-                    Object invoke = fn4Var.invoke(zzfrVar);
-                    Object obj2 = fv2.f19799a;
+                    Object invoke = hp4Var.invoke(zzfrVar);
+                    Object obj2 = fv2.f19384a;
                     if (invoke == obj2) {
                         return obj2;
                     }
                     zzcsVar = zzcsVar2;
                 } else {
                     if (i != 1) {
-                        wdb.m29485b("call to 'resume' before 'invoke' with coroutine");
+                        t1e.m27432h("call to 'resume' before 'invoke' with coroutine");
                         return null;
                     }
                     zzcsVar = zzfrVar.zzd;
-                    bse.m3238b(obj);
+                    qih.m24862b(obj);
                 }
                 zzcsVar.zzc();
                 return new Long(zzcsVar.zza(TimeUnit.MILLISECONDS));

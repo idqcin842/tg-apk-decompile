@@ -1,35 +1,32 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class egf implements hgf {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class egf implements Runnable {
 
     /* renamed from: a */
-    public final hgf[] f15471a;
+    public final /* synthetic */ byte f15410a;
 
-    public egf(hgf... hgfVarArr) {
-        this.f15471a = hgfVarArr;
+    /* renamed from: b */
+    public final /* synthetic */ ggf f15411b;
+
+    public /* synthetic */ egf(ggf ggfVar, byte b) {
+        this.f15410a = b;
+        this.f15411b = ggfVar;
     }
 
-    @Override // p000.hgf
-    public final vgf zzb(Class cls) {
-        for (int i = 0; i < 2; i++) {
-            hgf hgfVar = this.f15471a[i];
-            if (hgfVar.zzc(cls)) {
-                return hgfVar.zzb(cls);
-            }
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f15410a;
+        ggf ggfVar = this.f15411b;
+        switch (b) {
+            case 0:
+                ggfVar.f22408h0 = null;
+                break;
+            default:
+                ggfVar.getClass();
+                q01.m24279b0(ggfVar).m24297N(x96.m31732M0(2131745423, null), x96.m31732M0(2131751028, null)).mo11281j();
+                break;
         }
-        xub.m31021i("No factory is available for message type: ".concat(cls.getName()));
-        return null;
-    }
-
-    @Override // p000.hgf
-    public final boolean zzc(Class cls) {
-        for (int i = 0; i < 2; i++) {
-            if (this.f15471a[i].zzc(cls)) {
-                return true;
-            }
-        }
-        return false;
     }
 }

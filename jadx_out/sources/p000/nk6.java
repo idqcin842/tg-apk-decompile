@@ -1,25 +1,29 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class nk6 {
+public abstract class nk6 extends ef2 {
 
-    /* renamed from: a */
-    public final w07 f46027a;
+    /* renamed from: s */
+    public final long f47283s;
+
+    public nk6(z23 z23Var, f33 f33Var, nl4 nl4Var, int i, Object obj, long j, long j2, long j3, String str) {
+        super(z23Var, f33Var, 1, nl4Var, i, obj, j, j2, str);
+        nl4Var.getClass();
+        this.f47283s = j3;
+    }
 
     /* renamed from: b */
-    public final float f46028b;
-
-    /* renamed from: c */
-    public final int f46029c;
+    public long mo4107b() {
+        long j = this.f47283s;
+        if (j != -1) {
+            return j + 1;
+        }
+        return -1L;
+    }
 
     /* renamed from: d */
-    public final int f46030d;
-
-    public nk6(w07 w07Var) {
-        this.f46027a = w07Var;
-        this.f46028b = w07Var.f78720b0;
-        this.f46029c = w07Var.f78730d0;
-        this.f46030d = w07Var.f78755i0;
+    public boolean mo4109d() {
+        throw null;
     }
 }

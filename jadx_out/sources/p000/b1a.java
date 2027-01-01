@@ -1,47 +1,51 @@
 package p000;
 
-import android.content.Context;
-import android.text.TextUtils;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class b1a extends qt9 {
+public final /* synthetic */ class b1a implements Runnable {
 
-    /* renamed from: f */
-    public rv9 f4228f;
+    /* renamed from: a */
+    public final /* synthetic */ byte f3936a;
 
-    /* renamed from: h */
-    public final /* synthetic */ o1a f4229h;
+    /* renamed from: b */
+    public final /* synthetic */ h1a f3937b;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public b1a(o1a o1aVar, Context context, q13 q13Var) {
-        super(context, 13.0f, q13Var);
-        this.f4229h = o1aVar;
+    public /* synthetic */ b1a(h1a h1aVar, byte b) {
+        this.f3936a = b;
+        this.f3937b = h1aVar;
     }
 
-    @Override // p000.qt9
-    /* renamed from: a */
-    public final void mo2114a(String str) {
-        rv9 rv9Var = this.f4228f;
-        if (rv9Var != null) {
-            AbstractC1097nl.m16800r(rv9Var);
-        }
-        this.f4228f = new rv9(this, str, (byte) 5);
-        boolean isEmpty = TextUtils.isEmpty(str);
-        rv9 rv9Var2 = this.f4228f;
-        if (isEmpty) {
-            rv9Var2.run();
-        } else {
-            AbstractC1097nl.m16744f3(rv9Var2, 300L);
-        }
-        if (this.f4228f != null) {
-            o1a o1aVar = this.f4229h;
-            if (o1aVar.f47517R) {
-                return;
-            }
-            o1aVar.f47517R = true;
-            o1aVar.f47536x.m13684E();
-            o1aVar.f47537y.mo3493g1(0, -o1aVar.f47533r.getPaddingTop());
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f3936a;
+        h1a h1aVar = this.f3937b;
+        switch (b) {
+            case 0:
+                h1aVar.m9590Z0(true);
+                break;
+            case 1:
+                h1aVar.m9595e1(true, false);
+                break;
+            case 2:
+                h1aVar.m9586U0();
+                break;
+            case 3:
+                h1aVar.m9595e1(true, false);
+                break;
+            case 4:
+                h1aVar.m9595e1(true, false);
+                break;
+            case 5:
+                h1aVar.m9595e1(true, false);
+                break;
+            case 6:
+                h1aVar.f25115Y1.clear();
+                h1aVar.f25116Z1.clear();
+                h1aVar.dismiss();
+                break;
+            default:
+                h1aVar.dismiss();
+                break;
         }
     }
 }

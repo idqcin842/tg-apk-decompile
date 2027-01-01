@@ -1,6 +1,6 @@
 .class public final synthetic Lax1;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -9,13 +9,13 @@
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lqy1;
+.field public final synthetic b:Lny1;
 
 .field public final synthetic c:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(Lqy1;ZB)V
+.method public synthetic constructor <init>(Lny1;ZB)V
     .locals 0
 
     .line 1
@@ -23,7 +23,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lax1;->b:Lqy1;
+    iput-object p1, p0, Lax1;->b:Lny1;
 
     .line 4
     .line 5
@@ -57,7 +57,7 @@
 
     .line 6
     .line 7
-    iget-object p0, p0, Lax1;->b:Lqy1;
+    iget-object p0, p0, Lax1;->b:Lny1;
 
     .line 8
     .line 9
@@ -70,7 +70,7 @@
 
     .line 13
     .line 14
-    iget-object p0, p0, Lqy1;->B2:Lkx1;
+    iget-object p0, p0, Lny1;->E2:Lkx1;
 
     .line 15
     .line 16
@@ -100,7 +100,7 @@
 
     .line 26
     .line 27
-    iget-object p0, p0, Lqy1;->E0:Landroid/widget/ImageView;
+    iget-object p0, p0, Lny1;->H0:Landroid/widget/ImageView;
 
     .line 28
     .line 29
@@ -118,7 +118,7 @@
 
     .line 34
     .line 35
-    iget-object p0, p0, Lqy1;->C0:Landroid/widget/ImageView;
+    iget-object p0, p0, Lny1;->F0:Landroid/widget/ImageView;
 
     .line 36
     .line 37

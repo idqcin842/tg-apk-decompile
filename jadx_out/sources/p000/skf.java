@@ -1,0 +1,19 @@
+package p000;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public class skf extends Exception {
+
+    /* renamed from: a */
+    public final int f69795a;
+
+    public skf(int i, String str) {
+        super(str);
+        this.f69795a = i;
+    }
+
+    public skf(int i, String str, Throwable th) {
+        super(str, th);
+        this.f69795a = i;
+    }
+}

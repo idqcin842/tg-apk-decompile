@@ -1,198 +1,226 @@
-.class public final enum Ljsb;
-.super Lvsb;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Ljsb;
+.super Lhsb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+
+# instance fields
+.field public final synthetic a:B
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 2
+.method public synthetic constructor <init>(B)V
+    .locals 0
 
     .line 1
-    const-string v0, "BetweenDoctypePublicAndSystemIdentifiers"
+    iput-byte p1, p0, Ljsb;->a:B
 
     .line 2
     .line 3
-    const/16 v1, 0x3b
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 4
     .line 5
-    invoke-direct {p0, v0, v1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 6
-    .line 7
-    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final c(Lfqb;Lfh1;)V
-    .locals 2
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    invoke-virtual {p2}, Lfh1;->d()C
+    iget-byte p0, p0, Ljsb;->a:B
 
     .line 2
     .line 3
+    packed-switch p0, :pswitch_data_0
+
     .line 4
-    move-result p2
-
     .line 5
-    const/16 v0, 0x9
-
     .line 6
-    .line 7
-    if-eq p2, v0, :cond_4
+    const-string p0, "inputSecureFileLocation"
 
+    .line 7
     .line 8
+    return-object p0
+
     .line 9
-    const/16 v0, 0xa
+    :pswitch_0
+    const-string p0, "inputEncryptedFileLocation"
 
     .line 10
     .line 11
-    if-eq p2, v0, :cond_4
+    return-object p0
 
     .line 12
-    .line 13
-    const/16 v0, 0xc
+    nop
 
+    .line 13
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 2
+
+    .line 1
+    iget-byte v0, p0, Ljsb;->a:B
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-wide v0
+
+    .line 10
+    iput-wide v0, p0, Lhsb;->id:J
+
+    .line 11
+    .line 12
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
+
+    .line 13
     .line 14
     .line 15
-    if-eq p2, v0, :cond_4
+    move-result-wide p1
 
     .line 16
-    .line 17
-    const/16 v0, 0xd
+    iput-wide p1, p0, Lhsb;->access_hash:J
 
+    .line 17
     .line 18
+    return-void
+
     .line 19
-    if-eq p2, v0, :cond_4
+    :pswitch_0
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
 
     .line 20
     .line 21
-    const/16 v0, 0x20
-
     .line 22
+    move-result-wide v0
+
     .line 23
-    if-eq p2, v0, :cond_4
+    iput-wide v0, p0, Lhsb;->id:J
 
     .line 24
     .line 25
-    const/16 v0, 0x22
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
 
     .line 26
     .line 27
-    if-eq p2, v0, :cond_3
-
     .line 28
+    move-result-wide p1
+
     .line 29
-    const/16 v0, 0x27
+    iput-wide p1, p0, Lhsb;->access_hash:J
 
     .line 30
     .line 31
-    if-eq p2, v0, :cond_2
+    return-void
+
+    .line 32
+    nop
+
+    .line 33
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 2
+
+    .line 1
+    iget-byte v0, p0, Ljsb;->a:B
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    const v0, -0x343811d8    # -2.6205264E7f
+
+    .line 7
+    .line 8
+    .line 9
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 10
+    .line 11
+    .line 12
+    iget-wide v0, p0, Lhsb;->id:J
+
+    .line 13
+    .line 14
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
+
+    .line 15
+    .line 16
+    .line 17
+    iget-wide v0, p0, Lhsb;->access_hash:J
+
+    .line 18
+    .line 19
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
+
+    .line 20
+    .line 21
+    .line 22
+    return-void
+
+    .line 23
+    :pswitch_0
+    const v0, -0xadca2ab
+
+    .line 24
+    .line 25
+    .line 26
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 27
+    .line 28
+    .line 29
+    iget-wide v0, p0, Lhsb;->id:J
+
+    .line 30
+    .line 31
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
 
     .line 32
     .line 33
-    const/16 v0, 0x3e
-
     .line 34
+    iget-wide v0, p0, Lhsb;->access_hash:J
+
     .line 35
-    sget-object v1, Lvsb;->a:Lqqb;
-
     .line 36
-    .line 37
-    if-eq p2, v0, :cond_1
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
 
+    .line 37
     .line 38
     .line 39
-    const v0, 0xffff
+    return-void
 
     .line 40
+    nop
+
     .line 41
-    .line 42
-    if-eq p2, v0, :cond_0
-
-    .line 43
-    .line 44
-    invoke-virtual {p1, p0}, Lfqb;->m(Lvsb;)V
-
-    .line 45
-    .line 46
-    .line 47
-    sget-object p0, Lvsb;->D0:Lpsb;
-
-    .line 48
-    .line 49
-    iput-object p0, p1, Lfqb;->c:Lvsb;
-
-    .line 50
-    .line 51
-    return-void
-
-    .line 52
-    :cond_0
-    invoke-virtual {p1, p0}, Lfqb;->l(Lvsb;)V
-
-    .line 53
-    .line 54
-    .line 55
-    invoke-virtual {p1}, Lfqb;->j()V
-
-    .line 56
-    .line 57
-    .line 58
-    iput-object v1, p1, Lfqb;->c:Lvsb;
-
-    .line 59
-    .line 60
-    return-void
-
-    .line 61
-    :cond_1
-    invoke-virtual {p1}, Lfqb;->j()V
-
-    .line 62
-    .line 63
-    .line 64
-    iput-object v1, p1, Lfqb;->c:Lvsb;
-
-    .line 65
-    .line 66
-    return-void
-
-    .line 67
-    :cond_2
-    invoke-virtual {p1, p0}, Lfqb;->m(Lvsb;)V
-
-    .line 68
-    .line 69
-    .line 70
-    sget-object p0, Lvsb;->B0:Lnsb;
-
-    .line 71
-    .line 72
-    iput-object p0, p1, Lfqb;->c:Lvsb;
-
-    .line 73
-    .line 74
-    return-void
-
-    .line 75
-    :cond_3
-    invoke-virtual {p1, p0}, Lfqb;->m(Lvsb;)V
-
-    .line 76
-    .line 77
-    .line 78
-    sget-object p0, Lvsb;->A0:Lmsb;
-
-    .line 79
-    .line 80
-    iput-object p0, p1, Lfqb;->c:Lvsb;
-
-    .line 81
-    .line 82
-    :cond_4
-    return-void
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

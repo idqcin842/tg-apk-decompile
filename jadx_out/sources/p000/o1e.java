@@ -1,24 +1,33 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public enum o1e implements ooe {
-    RESULT_UNKNOWN(0),
-    RESULT_SUCCESS(1),
-    RESULT_FAIL(2),
-    RESULT_SKIPPED(3);
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class o1e extends TLMethod {
+    public long amount;
+    private int flags;
+    public boolean withdraw_all;
 
-    /* renamed from: a */
-    public final byte f47548a;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    o1e(int i) {
-        this.f47548a = i;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (b8d) TLObject.TLdeserialize("walletStakingPrepared", 1050820527 != i ? null : new b8d(), inputSerializedData, i, z);
     }
 
-    @Override // java.lang.Enum
-    public final String toString() {
-        return "<" + o1e.class.getName() + '@' + Integer.toHexString(System.identityHashCode(this)) + " number=" + ((int) this.f47548a) + " name=" + name() + '>';
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "wallet.unstake";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-194034900);
+        int flag = TLObject.setFlag(this.flags, 1, this.withdraw_all);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeInt64(this.amount);
     }
 }

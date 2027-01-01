@@ -1,77 +1,99 @@
 package p000;
 
-import org.telegram.tgnet.ConnectionsManager;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.view.View;
+import java.util.HashSet;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class bz1 implements Runnable {
+public class bz1 extends View implements p7e {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f7200a;
+    public final aja f6857a;
 
     /* renamed from: b */
-    public final /* synthetic */ lz1 f7201b;
+    public final Paint f6858b;
 
-    public /* synthetic */ bz1(lz1 lz1Var, byte b) {
-        this.f7200a = b;
-        this.f7201b = lz1Var;
+    /* renamed from: c */
+    public float f6859c;
+
+    /* renamed from: d */
+    public tma f6860d;
+
+    /* renamed from: e */
+    public final s7e f6861e;
+
+    public bz1(Context context, s7e s7eVar) {
+        super(context);
+        aja ajaVar = new aja(new tv1((byte) 2), new tv1((byte) 3));
+        ajaVar.f1780c = 100.0f;
+        this.f6857a = ajaVar;
+        Paint paint = new Paint(1);
+        this.f6858b = paint;
+        this.f6861e = s7eVar;
+        paint.setColor(w7e.m30895u0(w7e.f82100xi, s7eVar));
+        paint.setStyle(Paint.Style.STROKE);
+        paint.setStrokeWidth(AbstractC0361gm.m8796M(2.0f));
+        paint.setStrokeCap(Paint.Cap.ROUND);
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        TLRPC.ChatFull m5218N0;
-        TLRPC.Peer peer;
-        byte b = this.f7200a;
-        lz1 lz1Var = this.f7201b;
-        switch (b) {
-            case 0:
-                lz1Var.f40803J.m22073O();
-                break;
-            case 1:
-                lz1Var.m15232d0();
-                break;
-            case 2:
-                if (!lz1Var.f40823g0) {
-                    TLRPC.TL_messages_prolongWebView tL_messages_prolongWebView = new TLRPC.TL_messages_prolongWebView();
-                    tL_messages_prolongWebView.bot = d97.m5125s1(lz1Var.f40810Q).m5375o1(lz1Var.f40805L);
-                    tL_messages_prolongWebView.peer = d97.m5125s1(lz1Var.f40810Q).m5344j1(lz1Var.f40806M);
-                    tL_messages_prolongWebView.query_id = lz1Var.f40807N;
-                    tL_messages_prolongWebView.silent = false;
-                    if (lz1Var.f40808O != 0) {
-                        h5a.m10147B(lz1Var.f40810Q);
-                        int i = lz1Var.f40808O;
-                        TLRPC.TL_inputReplyToMessage tL_inputReplyToMessage = new TLRPC.TL_inputReplyToMessage();
-                        tL_inputReplyToMessage.reply_to_msg_id = i;
-                        tL_messages_prolongWebView.reply_to = tL_inputReplyToMessage;
-                        if (lz1Var.f40809P != 0) {
-                            tL_inputReplyToMessage.monoforum_peer_id = d97.m5125s1(lz1Var.f40810Q).m5344j1(lz1Var.f40809P);
-                            tL_messages_prolongWebView.reply_to.flags |= 32;
-                        }
-                        tL_messages_prolongWebView.flags |= 1;
-                    } else if (lz1Var.f40809P != 0) {
-                        TLRPC.TL_inputReplyToMonoForum tL_inputReplyToMonoForum = new TLRPC.TL_inputReplyToMonoForum();
-                        tL_messages_prolongWebView.reply_to = tL_inputReplyToMonoForum;
-                        tL_inputReplyToMonoForum.monoforum_peer_id = d97.m5125s1(lz1Var.f40810Q).m5344j1(lz1Var.f40809P);
-                        tL_messages_prolongWebView.flags |= 1;
-                    }
-                    if (lz1Var.f40806M < 0 && (m5218N0 = d97.m5125s1(lz1Var.f40810Q).m5218N0(-lz1Var.f40806M)) != null && (peer = m5218N0.default_send_as) != null) {
-                        tL_messages_prolongWebView.send_as = d97.m5125s1(lz1Var.f40810Q).m5362m1(peer);
-                        tL_messages_prolongWebView.flags |= TLObject.FLAG_13;
-                    }
-                    ConnectionsManager.getInstance(lz1Var.f40810Q).sendRequest(tL_messages_prolongWebView, new C0943jf(lz1Var, (byte) 12));
-                    break;
-                }
-                break;
-            case 3:
-                lz1Var.f16819d.m23084q1(lz1Var, 0);
-                lz1Var.f40803J.m22091l(false, false);
-                System.currentTimeMillis();
-                break;
-            default:
-                lz1Var.f40803J.m22091l(true, false);
-                break;
+    @Override // android.view.View
+    public final void draw(Canvas canvas) {
+        super.draw(canvas);
+        if (this.f6859c > 0.0f) {
+            float height = getHeight();
+            Paint paint = this.f6858b;
+            float strokeWidth = height - (paint.getStrokeWidth() / 2.0f);
+            canvas.drawLine(0.0f, strokeWidth, getWidth() * this.f6859c, strokeWidth, paint);
         }
+    }
+
+    @Override // android.view.View
+    public final void onAttachedToWindow() {
+        super.onAttachedToWindow();
+        tma tmaVar = new tma(this, this.f6857a);
+        uma umaVar = new uma();
+        umaVar.m29221b(400.0f);
+        umaVar.m29220a(1.0f);
+        tmaVar.f72728m = umaVar;
+        this.f6860d = tmaVar;
+    }
+
+    @Override // android.view.View
+    public final void onDetachedFromWindow() {
+        super.onDetachedFromWindow();
+        this.f6860d.m27994d();
+        this.f6860d = null;
+    }
+
+    public void setLoadProgress(float f) {
+        this.f6859c = f;
+        invalidate();
+    }
+
+    public void setLoadProgressAnimated(float f) {
+        tma tmaVar = this.f6860d;
+        if (tmaVar == null) {
+            setLoadProgress(f);
+            return;
+        }
+        tmaVar.f72728m.f75927i = f * 100.0f;
+        tmaVar.m27998h();
+    }
+
+    @Override // p000.p7e
+    public final void updateColors() {
+        try {
+            this.f6858b.setColor(w7e.m30895u0(w7e.f82100xi, this.f6861e));
+            invalidate();
+        } catch (Exception e) {
+            u94.m28732g(e);
+        }
+    }
+
+    @Override // p000.p7e
+    public final void addColorKeys(HashSet hashSet) {
     }
 }

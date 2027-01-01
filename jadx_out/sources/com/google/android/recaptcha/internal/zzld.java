@@ -3,11 +3,11 @@ package com.google.android.recaptcha.internal;
 import android.webkit.JavascriptInterface;
 import java.util.Map;
 import java.util.concurrent.TimeUnit;
-import p000.cn2;
-import p000.dn2;
-import p000.k5c;
+import p000.gn2;
+import p000.hn2;
+import p000.yse;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class zzld {
     final /* synthetic */ zzly zza;
@@ -60,12 +60,12 @@ public final class zzld {
             zzcg zza = zzcf.zza(zzg.zzi());
             zzly zzlyVar = this.zza;
             zzlyVar.zzz().hashCode();
-            ((dn2) zzlyVar.zzz()).m5809P(zza);
+            ((hn2) zzlyVar.zzz()).m10871P(zza);
             return;
         }
         zzly zzlyVar2 = this.zza;
         zzlyVar2.zzz().hashCode();
-        if (((dn2) zzlyVar2.zzz()).m6896B(k5c.f35904a)) {
+        if (((hn2) zzlyVar2.zzz()).m32337B(yse.f90766a)) {
             return;
         }
         zzlyVar2.zzz().hashCode();
@@ -88,9 +88,9 @@ public final class zzld {
         zzxx zzi = zzxx.zzi(zzdb.zza(str));
         zzi.toString();
         map = this.zza.zzd;
-        cn2 cn2Var = (cn2) map.remove(zzi.zzk());
-        if (cn2Var != null) {
-            ((dn2) cn2Var).m6896B(zzi);
+        gn2 gn2Var = (gn2) map.remove(zzi.zzk());
+        if (gn2Var != null) {
+            ((hn2) gn2Var).m32337B(zzi);
         }
     }
 }

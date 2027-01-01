@@ -1,23 +1,34 @@
 package p000;
 
-import com.google.android.gms.common.api.Scope;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class c4d {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class c4d extends b4d {
+    public ArrayList<xdc> auctions;
+    public ArrayList<kjb> chats;
+    public ArrayList<ioc> users;
 
-    /* renamed from: a */
-    public static final zn5 f7641a;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "payments.starGiftActiveAuctions";
+    }
 
-    /* renamed from: b */
-    public static final C1026lo f7642b;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.auctions = Vector.deserialize(inputSerializedData, new vyc((byte) 26), z);
+        this.users = Vector.deserialize(inputSerializedData, new wod((byte) 17), z);
+        this.chats = Vector.deserialize(inputSerializedData, new wod((byte) 24), z);
+    }
 
-    static {
-        C0952jo c0952jo = new C0952jo();
-        zn5 zn5Var = new zn5((byte) 2);
-        f7641a = zn5Var;
-        new Scope(1, "profile");
-        new Scope(1, "email");
-        f7642b = new C1026lo("SignIn.API", zn5Var, c0952jo);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1359565892);
+        Vector.serialize(outputSerializedData, this.auctions);
+        Vector.serialize(outputSerializedData, this.users);
+        Vector.serialize(outputSerializedData, this.chats);
     }
 }

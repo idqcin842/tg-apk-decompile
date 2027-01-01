@@ -1,102 +1,315 @@
-.class public final Lsdc;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final enum Lsdc;
+.super Ljava/lang/Enum;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Lorg/telegram/tgnet/TLEnum;
+
+
+# static fields
+.field public static final enum a:Lsdc;
+
+.field public static final enum b:Lsdc;
+
+.field public static final enum c:Lsdc;
+
+.field public static final enum d:Lsdc;
+
+.field public static final enum e:Lsdc;
+
+.field public static final enum f:Lsdc;
+
+.field public static final synthetic h:[Lsdc;
 
 
 # instance fields
-.field public final a:Lr2f;
-
-.field public final b:Ljava/util/LinkedHashMap;
-
-.field public final c:Ljava/util/LinkedHashSet;
-
-.field public volatile d:Z
+.field private final constructor:I
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 2
+.method static constructor <clinit>()V
+    .locals 14
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lsdc;
 
     .line 2
     .line 3
-    .line 4
-    new-instance v0, Lr2f;
+    const v1, 0x52a9fe38
 
+    .line 4
     .line 5
     .line 6
-    const/16 v1, 0x19
+    const-string v2, "simMatchStatusMatched"
 
     .line 7
     .line 8
-    invoke-direct {v0, v1}, Lr2f;-><init>(B)V
+    const/4 v3, 0x0
 
     .line 9
+    invoke-direct {v0, v2, v3, v1}, Lsdc;-><init>(Ljava/lang/String;II)V
+
     .line 10
     .line 11
-    iput-object v0, p0, Lsdc;->a:Lr2f;
-
     .line 12
+    sput-object v0, Lsdc;->a:Lsdc;
+
     .line 13
-    new-instance v0, Ljava/util/LinkedHashMap;
-
     .line 14
-    .line 15
-    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
+    new-instance v1, Lsdc;
 
+    .line 15
     .line 16
+    const v2, 0x2f20488
+
     .line 17
     .line 18
-    iput-object v0, p0, Lsdc;->b:Ljava/util/LinkedHashMap;
-
     .line 19
-    .line 20
-    new-instance v0, Ljava/util/LinkedHashSet;
+    const-string v4, "simMatchStatusNoNumberOnSim"
 
+    .line 20
     .line 21
+    const/4 v5, 0x1
+
     .line 22
-    invoke-direct {v0}, Ljava/util/LinkedHashSet;-><init>()V
+    invoke-direct {v1, v4, v5, v2}, Lsdc;-><init>(Ljava/lang/String;II)V
 
     .line 23
     .line 24
     .line 25
-    iput-object v0, p0, Lsdc;->c:Ljava/util/LinkedHashSet;
+    sput-object v1, Lsdc;->b:Lsdc;
 
     .line 26
     .line 27
+    new-instance v2, Lsdc;
+
+    .line 28
+    .line 29
+    const v4, 0xbdca781
+
+    .line 30
+    .line 31
+    .line 32
+    const-string v6, "simMatchStatusNoPermission"
+
+    .line 33
+    .line 34
+    const/4 v7, 0x2
+
+    .line 35
+    invoke-direct {v2, v6, v7, v4}, Lsdc;-><init>(Ljava/lang/String;II)V
+
+    .line 36
+    .line 37
+    .line 38
+    sput-object v2, Lsdc;->c:Lsdc;
+
+    .line 39
+    .line 40
+    new-instance v4, Lsdc;
+
+    .line 41
+    .line 42
+    const v6, 0x6441a024
+
+    .line 43
+    .line 44
+    .line 45
+    const-string v8, "simMatchStatusNumberMismatch"
+
+    .line 46
+    .line 47
+    const/4 v9, 0x3
+
+    .line 48
+    invoke-direct {v4, v8, v9, v6}, Lsdc;-><init>(Ljava/lang/String;II)V
+
+    .line 49
+    .line 50
+    .line 51
+    sput-object v4, Lsdc;->d:Lsdc;
+
+    .line 52
+    .line 53
+    new-instance v6, Lsdc;
+
+    .line 54
+    .line 55
+    const v8, -0x7d4d724a
+
+    .line 56
+    .line 57
+    .line 58
+    const-string v10, "simMatchStatusSimMissing"
+
+    .line 59
+    .line 60
+    const/4 v11, 0x4
+
+    .line 61
+    invoke-direct {v6, v10, v11, v8}, Lsdc;-><init>(Ljava/lang/String;II)V
+
+    .line 62
+    .line 63
+    .line 64
+    sput-object v6, Lsdc;->e:Lsdc;
+
+    .line 65
+    .line 66
+    new-instance v8, Lsdc;
+
+    .line 67
+    .line 68
+    const v10, 0x371baa0c
+
+    .line 69
+    .line 70
+    .line 71
+    const-string v12, "simMatchStatusUnsupported"
+
+    .line 72
+    .line 73
+    const/4 v13, 0x5
+
+    .line 74
+    invoke-direct {v8, v12, v13, v10}, Lsdc;-><init>(Ljava/lang/String;II)V
+
+    .line 75
+    .line 76
+    .line 77
+    sput-object v8, Lsdc;->f:Lsdc;
+
+    .line 78
+    .line 79
+    const/4 v10, 0x6
+
+    .line 80
+    new-array v10, v10, [Lsdc;
+
+    .line 81
+    .line 82
+    aput-object v0, v10, v3
+
+    .line 83
+    .line 84
+    aput-object v1, v10, v5
+
+    .line 85
+    .line 86
+    aput-object v2, v10, v7
+
+    .line 87
+    .line 88
+    aput-object v4, v10, v9
+
+    .line 89
+    .line 90
+    aput-object v6, v10, v11
+
+    .line 91
+    .line 92
+    aput-object v8, v10, v13
+
+    .line 93
+    .line 94
+    sput-object v10, Lsdc;->h:[Lsdc;
+
+    .line 95
+    .line 96
     return-void
 .end method
 
-.method public static a(Ljava/lang/AutoCloseable;)V
+.method public constructor <init>(Ljava/lang/String;II)V
     .locals 0
 
     .line 1
-    if-eqz p0, :cond_0
+    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 2
     .line 3
-    :try_start_0
-    invoke-static {p0}, Leqb;->w(Ljava/lang/AutoCloseable;)V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    .line 4
+    iput p3, p0, Lsdc;->constructor:I
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lsdc;
+    .locals 1
+
+    .line 1
+    const-class v0, Lsdc;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
     .line 4
     .line 5
     .line 6
-    return-void
+    move-result-object p0
 
     .line 7
-    :catch_0
-    move-exception p0
+    check-cast p0, Lsdc;
 
     .line 8
-    invoke-static {p0}, Lxub;->m(Ljava/lang/Throwable;)V
-
     .line 9
-    .line 10
-    .line 11
-    :cond_0
+    return-object p0
+.end method
+
+.method public static values()[Lsdc;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lsdc;->h:[Lsdc;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, [Lsdc;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lsdc;
+
+    .line 8
+    .line 9
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final synthetic is(Lorg/telegram/tgnet/TLObject;)Z
+    .locals 0
+
+    .line 1
+    invoke-static {p0, p1}, Llbb;->d(Lorg/telegram/tgnet/TLEnum;Lorg/telegram/tgnet/TLObject;)Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lsdc;->constructor:I
+
+    .line 2
+    .line 3
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 4
+    .line 5
+    .line 6
     return-void
 .end method

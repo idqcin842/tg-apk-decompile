@@ -5,7 +5,7 @@ import java.util.Timer;
 import java.util.TimerTask;
 import org.webrtc.Logging;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 class VolumeLogger {
     private static final String TAG = "VolumeLogger";
@@ -14,7 +14,7 @@ class VolumeLogger {
     private final AudioManager audioManager;
     private Timer timer;
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     private class LogVolumeTask extends TimerTask {
         private final int maxRingVolume;
         private final int maxVoiceCallVolume;
@@ -28,11 +28,11 @@ class VolumeLogger {
         public void run() {
             int mode = VolumeLogger.this.audioManager.getMode();
             if (mode == 1) {
-                Logging.m20926d(VolumeLogger.TAG, "STREAM_RING stream volume: " + VolumeLogger.this.audioManager.getStreamVolume(2) + " (max=" + this.maxRingVolume + ")");
+                Logging.m21928d(VolumeLogger.TAG, "STREAM_RING stream volume: " + VolumeLogger.this.audioManager.getStreamVolume(2) + " (max=" + this.maxRingVolume + ")");
                 return;
             }
             if (mode == 3) {
-                Logging.m20926d(VolumeLogger.TAG, "VOICE_CALL stream volume: " + VolumeLogger.this.audioManager.getStreamVolume(0) + " (max=" + this.maxVoiceCallVolume + ")");
+                Logging.m21928d(VolumeLogger.TAG, "VOICE_CALL stream volume: " + VolumeLogger.this.audioManager.getStreamVolume(0) + " (max=" + this.maxVoiceCallVolume + ")");
             }
         }
     }
@@ -42,18 +42,18 @@ class VolumeLogger {
     }
 
     public void start() {
-        Logging.m20926d(TAG, "start" + WebRtcAudioUtils.getThreadInfo());
+        Logging.m21928d(TAG, "start" + WebRtcAudioUtils.getThreadInfo());
         if (this.timer != null) {
             return;
         }
-        Logging.m20926d(TAG, "audio mode is: " + WebRtcAudioUtils.modeToString(this.audioManager.getMode()));
+        Logging.m21928d(TAG, "audio mode is: " + WebRtcAudioUtils.modeToString(this.audioManager.getMode()));
         Timer timer = new Timer(THREAD_NAME);
         this.timer = timer;
         timer.schedule(new LogVolumeTask(this.audioManager.getStreamMaxVolume(2), this.audioManager.getStreamMaxVolume(0)), 0L, 30000L);
     }
 
     public void stop() {
-        Logging.m20926d(TAG, "stop" + WebRtcAudioUtils.getThreadInfo());
+        Logging.m21928d(TAG, "stop" + WebRtcAudioUtils.getThreadInfo());
         Timer timer = this.timer;
         if (timer != null) {
             timer.cancel();

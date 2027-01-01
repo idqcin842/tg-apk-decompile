@@ -1,39 +1,38 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public enum msb extends vsb {
-    public msb() {
-        super("DoctypeSystemIdentifier_doubleQuoted", 62);
+public final class msb extends hsb {
+    public boolean big;
+    private int flags;
+    public gub peer;
+    public long photo_id;
+
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputPeerPhotoFileLocation";
     }
 
-    @Override // p000.vsb
-    /* renamed from: c */
-    public final void mo1735c(fqb fqbVar, fh1 fh1Var) {
-        vpb vpbVar = fqbVar.f19384m;
-        char m7539d = fh1Var.m7539d();
-        if (m7539d == 0) {
-            fqbVar.m7779m(this);
-            vpbVar.f76627g.append((char) 65533);
-            return;
-        }
-        if (m7539d == '\"') {
-            fqbVar.f19374c = vsb.f77688C0;
-            return;
-        }
-        qqb qqbVar = vsb.f77719a;
-        if (m7539d == '>') {
-            fqbVar.m7779m(this);
-            fqbVar.m7776j();
-            fqbVar.f19374c = qqbVar;
-        } else {
-            if (m7539d != 65535) {
-                vpbVar.f76627g.append(m7539d);
-                return;
-            }
-            fqbVar.m7778l(this);
-            fqbVar.m7776j();
-            fqbVar.f19374c = qqbVar;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.big = TLObject.hasFlag(readInt32, 1);
+        this.peer = gub.m9282a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.photo_id = inputSerializedData.readInt64(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(925204121);
+        int flag = TLObject.setFlag(this.flags, 1, this.big);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt64(this.photo_id);
     }
 }

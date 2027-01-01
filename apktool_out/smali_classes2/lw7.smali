@@ -1,33 +1,30 @@
-.class public final synthetic Llw7;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+.class public final Llw7;
+.super Landroid/animation/AnimatorListenerAdapter;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Low7;
+.field public final synthetic a:B
 
-.field public final synthetic b:D
+.field public final synthetic b:Lz29;
 
 
 # direct methods
-.method public synthetic constructor <init>(Low7;D)V
+.method public synthetic constructor <init>(Lz29;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p2, p0, Llw7;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Llw7;->b:Lz29;
+
     .line 4
-    iput-object p1, p0, Llw7;->a:Low7;
-
     .line 5
-    .line 6
-    iput-wide p2, p0, Llw7;->b:D
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
 
+    .line 6
     .line 7
     .line 8
     return-void
@@ -35,109 +32,87 @@
 
 
 # virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 6
+.method public final onAnimationEnd(Landroid/animation/Animator;)V
+    .locals 2
 
     .line 1
-    iget-object v0, p0, Llw7;->a:Low7;
+    iget-byte v0, p0, Llw7;->a:B
 
     .line 2
     .line 3
-    iget-object v0, v0, Low7;->d:Lvw7;
+    iget-object v1, p0, Llw7;->b:Lz29;
 
     .line 4
     .line 5
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedFraction()F
+    packed-switch v0, :pswitch_data_0
 
     .line 6
     .line 7
     .line 8
-    move-result p1
+    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationEnd(Landroid/animation/Animator;)V
 
     .line 9
-    float-to-double v1, p1
-
     .line 10
-    iget-wide p0, p0, Llw7;->b:D
-
     .line 11
+    const/4 p0, 0x0
+
     .line 12
-    mul-double/2addr p0, v1
+    iput-object p0, v1, Lz29;->U:Landroid/animation/ValueAnimator;
 
     .line 13
-    const/4 v1, 0x0
-
     .line 14
-    :goto_0
-    iget-object v2, v0, Lvw7;->a0:Ljava/util/ArrayList;
+    const/4 p1, 0x0
 
     .line 15
-    .line 16
-    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
+    iput p1, v1, Lz29;->r0:F
 
+    .line 16
     .line 17
+    iput-object p0, v1, Lz29;->p0:Lm39;
+
     .line 18
     .line 19
-    move-result v3
+    invoke-virtual {v1}, Landroid/view/View;->invalidate()V
 
     .line 20
-    if-ge v1, v3, :cond_1
-
     .line 21
     .line 22
-    invoke-virtual {v2, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    return-void
 
     .line 23
+    :pswitch_0
+    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationEnd(Landroid/animation/Animator;)V
+
     .line 24
     .line 25
-    move-result-object v3
-
     .line 26
-    check-cast v3, Lrw7;
+    iget-object p0, v1, Lz29;->P0:Lvo;
 
     .line 27
     .line 28
-    iget v4, v3, Lrw7;->b:F
+    invoke-virtual {p0}, Lvo;->e()V
 
     .line 29
     .line 30
-    float-to-double v4, v4
-
     .line 31
-    cmpl-double v4, v4, p0
+    return-void
 
     .line 32
-    .line 33
-    if-gtz v4, :cond_0
+    :pswitch_1
+    invoke-static {v1}, Lgm;->F2(Landroid/view/View;)V
 
+    .line 33
     .line 34
     .line 35
-    iget-object v3, v3, Lrw7;->a:Landroid/animation/AnimatorSet;
+    return-void
 
     .line 36
+    nop
+
     .line 37
-    invoke-virtual {v3}, Landroid/animation/AnimatorSet;->start()V
-
-    .line 38
-    .line 39
-    .line 40
-    invoke-virtual {v2, v1}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
-
-    .line 41
-    .line 42
-    .line 43
-    add-int/lit8 v1, v1, -0x1
-
-    .line 44
-    .line 45
-    :cond_0
-    add-int/lit8 v1, v1, 0x1
-
-    .line 46
-    .line 47
-    goto :goto_0
-
-    .line 48
-    :cond_1
-    return-void
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

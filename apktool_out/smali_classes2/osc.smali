@@ -1,63 +1,65 @@
-.class public final synthetic Losc;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lpd;
-.implements Lvmb;
+.class public final Losc;
+.super Lnsc;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Lorg/telegram/ui/WallpapersListActivity;
-
-
-# direct methods
-.method public synthetic constructor <init>(Lorg/telegram/ui/WallpapersListActivity;)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Losc;->a:Lorg/telegram/ui/WallpapersListActivity;
-
-    .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
+.field public retry_date:I
 
 
 # virtual methods
-.method public final a(Lorg/telegram/tgnet/TLRPC$WallPaper;)V
+.method public final getName()Ljava/lang/String;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Losc;->a:Lorg/telegram/ui/WallpapersListActivity;
+    const-string p0, "account.resetPasswordFailedWait"
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->removeSelfFromStack()V
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 0
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 2
+    .line 3
     .line 4
+    move-result p1
+
     .line 5
+    iput p1, p0, Losc;->retry_date:I
+
     .line 6
+    .line 7
     return-void
 .end method
 
-.method public final p(Lsd;I)V
-    .locals 0
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
 
     .line 1
-    iget-object p0, p0, Losc;->a:Lorg/telegram/ui/WallpapersListActivity;
+    const v0, -0x1c88679f
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lorg/telegram/ui/WallpapersListActivity;->C0()V
-
     .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
     .line 5
     .line 6
+    .line 7
+    iget p0, p0, Losc;->retry_date:I
+
+    .line 8
+    .line 9
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 10
+    .line 11
+    .line 12
     return-void
 .end method

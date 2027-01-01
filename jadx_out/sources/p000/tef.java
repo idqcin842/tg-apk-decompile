@@ -1,21 +1,35 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class tef {
+import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class tef implements Runnable {
 
     /* renamed from: a */
-    public static final sef f70111a = new sef();
+    public final /* synthetic */ byte f72140a;
 
     /* renamed from: b */
-    public static final sef f70112b;
+    public final /* synthetic */ vef f72141b;
 
-    static {
-        sef sefVar = null;
-        try {
-            sefVar = (sef) Class.forName("com.google.protobuf.ExtensionSchemaFull").getDeclaredConstructor(null).newInstance(null);
-        } catch (Exception unused) {
+    public /* synthetic */ tef(vef vefVar, byte b) {
+        this.f72140a = b;
+        this.f72141b = vefVar;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f72140a;
+        vef vefVar = this.f72141b;
+        switch (b) {
+            case 0:
+                AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(0, vefVar.getResourceProvider(), vefVar.getParentActivity());
+                alertDialog$Builder.f52302a.f78616X = x96.m31732M0(2131742500, null);
+                tj8.m27881D(null, 2131747396, alertDialog$Builder, null);
+                break;
+            default:
+                vefVar.m30077k0();
+                break;
         }
-        f70112b = sefVar;
     }
 }

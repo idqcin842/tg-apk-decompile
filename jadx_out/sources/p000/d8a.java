@@ -1,108 +1,97 @@
 package p000;
 
-import android.content.Context;
+import android.media.session.MediaSession;
+import android.os.Bundle;
 import android.text.TextUtils;
-import android.view.View;
-import android.widget.FrameLayout;
-import android.widget.ImageView;
-import android.widget.LinearLayout;
-import android.widget.TextView;
-import java.util.HashSet;
-import org.telegram.tgnet.TLObject;
+import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class d8a extends LinearLayout implements zjb {
-
-    /* renamed from: a */
-    public final ckb f11662a;
-
-    /* renamed from: b */
-    public final t17 f11663b;
-
-    /* renamed from: c */
-    public final FrameLayout f11664c;
-
-    /* renamed from: d */
-    public final ImageView f11665d;
-
-    /* renamed from: e */
-    public final TextView f11666e;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class d8a {
 
     /* renamed from: f */
-    public final TextView f11667f;
+    public static final String f11424f;
+
+    /* renamed from: g */
+    public static final String f11425g;
 
     /* renamed from: h */
-    public final TextView f11668h;
+    public static final String f11426h;
+
+    /* renamed from: i */
+    public static final String f11427i;
+
+    /* renamed from: j */
+    public static final String f11428j;
+
+    /* renamed from: k */
+    public static final String f11429k;
+
+    /* renamed from: l */
+    public static final String f11430l;
+
+    /* renamed from: m */
+    public static final String f11431m;
 
     /* renamed from: n */
-    public boolean f11669n;
+    public static final String f11432n;
 
-    /* renamed from: r */
-    public boolean f11670r;
+    /* renamed from: o */
+    public static final String f11433o;
 
-    public d8a(Context context, ckb ckbVar) {
-        super(context);
-        this.f11669n = true;
-        this.f11662a = ckbVar;
-        setOrientation(0);
-        FrameLayout frameLayout = new FrameLayout(context);
-        this.f11664c = frameLayout;
-        t17 t17Var = new t17((byte) 1);
-        this.f11663b = t17Var;
-        frameLayout.setBackground(t17Var);
-        ImageView imageView = new ImageView(context);
-        this.f11665d = imageView;
-        imageView.setScaleType(ImageView.ScaleType.FIT_CENTER);
-        frameLayout.addView(imageView, ame.m1238e(24, 24, 17));
-        LinearLayout m26549i = ug9.m26549i(context, 1);
-        TextView textView = new TextView(context);
-        this.f11666e = textView;
-        textView.setTextSize(1, 16.0f);
-        TextView m22204g = AbstractC1442pw.m22204g(m26549i, textView, ame.m1244k(0.0f, 0.0f, 0.0f, 0.0f, -1, -2), context);
-        this.f11667f = m22204g;
-        m22204g.setTextSize(1, 13.0f);
-        TextView m22204g2 = AbstractC1442pw.m22204g(m26549i, m22204g, ame.m1244k(0.0f, 4.0f, 0.0f, 0.0f, -1, -2), context);
-        this.f11668h = m22204g2;
-        m22204g2.setTextSize(1, 16.0f);
-        if (s76.f65639a0) {
-            addView(m22204g2, ame.m1253t(-2, -2, 16, 20, 0, 0, 0));
-            addView(m26549i, ame.m1250q(0, -2, 1.0f, 23, 20, 0, 18, 0));
-            addView(frameLayout, ame.m1253t(28, 28, 21, 0, 0, 18, 0));
-        } else {
-            addView(frameLayout, ame.m1253t(28, 28, 19, 18, 0, 0, 0));
-            addView(m26549i, ame.m1250q(0, -2, 1.0f, 23, 18, 0, 20, 0));
-            addView(m22204g2, ame.m1253t(-2, -2, 16, 0, 0, 20, 0));
+    /* renamed from: a */
+    public final int f11434a;
+
+    /* renamed from: b */
+    public final String f11435b;
+
+    /* renamed from: c */
+    public final jx6 f11436c;
+
+    /* renamed from: d */
+    public final Bundle f11437d;
+
+    /* renamed from: e */
+    public final MediaSession.Token f11438e;
+
+    static {
+        String str = jwe.f35409a;
+        f11424f = "0";
+        f11425g = "1";
+        f11426h = "2";
+        f11427i = "3";
+        f11428j = "4";
+        f11429k = "5";
+        f11430l = "6";
+        f11431m = "7";
+        f11432n = "8";
+        f11433o = "9";
+    }
+
+    public d8a(int i, String str, jx6 jx6Var, Bundle bundle, MediaSession.Token token) {
+        str.getClass();
+        this.f11434a = i;
+        this.f11435b = str;
+        this.f11436c = jx6Var;
+        this.f11437d = bundle;
+        this.f11438e = token;
+    }
+
+    public final boolean equals(Object obj) {
+        if (obj instanceof d8a) {
+            d8a d8aVar = (d8a) obj;
+            if (this.f11434a == d8aVar.f11434a && TextUtils.equals(this.f11435b, d8aVar.f11435b) && this.f11436c == d8aVar.f11436c && Objects.equals(this.f11438e, d8aVar.f11438e)) {
+                return true;
+            }
         }
-        updateColors();
+        return false;
     }
 
-    @Override // p000.zjb
-    public final void addColorKeys(HashSet hashSet) {
-        hashSet.add(Integer.valueOf(gkb.f23207G6));
-        hashSet.add(Integer.valueOf(gkb.f24244y6));
-        hashSet.add(Integer.valueOf(gkb.f23980n6));
+    public final int hashCode() {
+        return Objects.hash(Integer.valueOf(this.f11434a), 0, 1011001300, 10, this.f11435b, "", null, this.f11436c, this.f11438e, null);
     }
 
-    @Override // android.widget.LinearLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(this.f11670r ? 60.0f : 50.0f), TLObject.FLAG_30));
-    }
-
-    public void setValue(CharSequence charSequence) {
-        int i = !TextUtils.isEmpty(charSequence) ? 0 : 8;
-        TextView textView = this.f11668h;
-        textView.setVisibility(i);
-        textView.setText(charSequence);
-    }
-
-    @Override // p000.zjb
-    public final void updateColors() {
-        int i = gkb.f23207G6;
-        ckb ckbVar = this.f11662a;
-        this.f11666e.setTextColor(gkb.m9653w0(i, ckbVar));
-        this.f11667f.setTextColor(gkb.m9653w0(gkb.f24244y6, ckbVar));
-        this.f11668h.setTextColor(gkb.m9653w0(gkb.f23980n6, ckbVar));
-        this.f11663b.f69019b = this.f11669n && (ckbVar == null ? gkb.f23248I.m7660o() : ckbVar.mo2985b());
+    public final String toString() {
+        return "SessionToken {pkg=" + this.f11435b + " type=0 libraryVersion=1011001300 interfaceVersion=10 service= IMediaSession=" + this.f11436c + " extras=" + this.f11437d + "}";
     }
 }

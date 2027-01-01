@@ -1,48 +1,42 @@
 package p000;
 
-import android.content.Context;
-import android.view.View;
-import android.widget.FrameLayout;
-import org.telegram.tgnet.p005tl.TL_stories;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class g5b extends FrameLayout {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class g5b implements Runnable {
 
     /* renamed from: a */
-    public final TL_stories.MediaArea f20589a;
+    public final /* synthetic */ byte f20378a;
 
     /* renamed from: b */
-    public final p96 f20590b;
+    public final /* synthetic */ m5b f20379b;
 
-    public g5b(Context context, p96 p96Var, TL_stories.MediaArea mediaArea) {
-        super(context);
-        this.f20589a = mediaArea;
-        this.f20590b = p96Var;
-        addView(p96Var);
+    public /* synthetic */ g5b(m5b m5bVar, byte b) {
+        this.f20378a = b;
+        this.f20379b = m5bVar;
     }
 
-    @Override // android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        p96 p96Var = this.f20590b;
-        p96Var.measure(i, i2);
-        int measuredWidth = (p96Var.getMeasuredWidth() - p96Var.getPaddingLeft()) - p96Var.getPaddingRight();
-        int measuredHeight = (p96Var.getMeasuredHeight() - p96Var.getPaddingTop()) - p96Var.getPaddingBottom();
-        float f = measuredWidth;
-        float f2 = f / 2.0f;
-        p96Var.setPivotX(p96Var.getPaddingLeft() + f2);
-        float f3 = measuredHeight;
-        float f4 = f3 / 2.0f;
-        p96Var.setPivotY(p96Var.getPaddingTop() + f4);
-        int size = View.MeasureSpec.getSize(i);
-        int size2 = View.MeasureSpec.getSize(i2);
-        setMeasuredDimension(size, size2);
-        float f5 = size;
-        float f6 = size2;
-        float min = Math.min(f5 / f, f6 / f3);
-        p96Var.setTranslationX((f5 / 2.0f) - (f2 + p96Var.getPaddingLeft()));
-        p96Var.setTranslationY((f6 / 2.0f) - (f4 + p96Var.getPaddingTop()));
-        p96Var.setScaleX(min);
-        p96Var.setScaleY(min);
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f20378a;
+        m5b m5bVar = this.f20379b;
+        switch (b) {
+            case 0:
+                m5bVar.m16159b();
+                break;
+            case 1:
+                AbstractC0361gm.m8909h3(new g5b(m5bVar, (byte) 0));
+                break;
+            case 2:
+                m5bVar.dismiss();
+                break;
+            default:
+                nf9 nf9Var = m5bVar.f42604L;
+                if (nf9Var != null) {
+                    nf9Var.mo153a(null);
+                    m5bVar.f42604L = null;
+                }
+                m5bVar.dismiss();
+                break;
+        }
     }
 }

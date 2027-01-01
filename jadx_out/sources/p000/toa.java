@@ -1,47 +1,43 @@
 package p000;
 
-import org.telegram.tgnet.p005tl.TL_stars;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
 public final /* synthetic */ class toa implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f71006a;
+    public final /* synthetic */ byte f72861a;
 
     /* renamed from: b */
-    public final /* synthetic */ C1409p f71007b;
+    public final /* synthetic */ xra f72862b;
 
     /* renamed from: c */
-    public final /* synthetic */ w11[] f71008c;
+    public final /* synthetic */ ov4 f72863c;
 
-    /* renamed from: d */
-    public final /* synthetic */ TL_stars.UniqueStarGiftValueInfo f71009d;
-
-    /* renamed from: e */
-    public final /* synthetic */ String f71010e;
-
-    public /* synthetic */ toa(C1409p c1409p, w11[] w11VarArr, TL_stars.UniqueStarGiftValueInfo uniqueStarGiftValueInfo, String str, byte b) {
-        this.f71006a = b;
-        this.f71007b = c1409p;
-        this.f71008c = w11VarArr;
-        this.f71009d = uniqueStarGiftValueInfo;
-        this.f71010e = str;
+    public /* synthetic */ toa(xra xraVar, ov4 ov4Var, byte b) {
+        this.f72861a = b;
+        this.f72862b = xraVar;
+        this.f72863c = ov4Var;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        byte b = this.f71006a;
-        String str = this.f71010e;
-        TL_stars.UniqueStarGiftValueInfo uniqueStarGiftValueInfo = this.f71009d;
-        w11[] w11VarArr = this.f71008c;
-        C1409p c1409p = this.f71007b;
+        byte b = this.f72861a;
+        ov4 ov4Var = this.f72863c;
+        xra xraVar = this.f72862b;
         switch (b) {
             case 0:
-                c1409p.mo1633a(w11VarArr[0], s76.m24215a0(null, null, 2131749343, jf0.m13219e().m13222b(uniqueStarGiftValueInfo.floor_price, uniqueStarGiftValueInfo.currency), str));
+                if (ov4Var != null) {
+                    ov4Var.dismiss();
+                    xraVar.f6368P0 = true;
+                }
+                xraVar.dismiss();
                 break;
             default:
-                c1409p.mo1633a(w11VarArr[0], s76.m24215a0(null, null, 2131749351, jf0.m13219e().m13222b(uniqueStarGiftValueInfo.average_price, uniqueStarGiftValueInfo.currency), str));
+                if (ov4Var != null) {
+                    ov4Var.dismiss();
+                    xraVar.f6368P0 = true;
+                }
+                xraVar.dismiss();
                 break;
         }
     }

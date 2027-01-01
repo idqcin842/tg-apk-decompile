@@ -1,6 +1,6 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: a */
 /* loaded from: classes2.dex */
 public final /* synthetic */ class RunnableC0000a implements Runnable {
@@ -9,69 +9,69 @@ public final /* synthetic */ class RunnableC0000a implements Runnable {
     public final /* synthetic */ byte f0a;
 
     /* renamed from: b */
-    public final /* synthetic */ DialogC0078b1 f1b;
+    public final /* synthetic */ DialogC0002a1 f1b;
 
-    public /* synthetic */ RunnableC0000a(DialogC0078b1 dialogC0078b1, byte b) {
+    public /* synthetic */ RunnableC0000a(DialogC0002a1 dialogC0002a1, byte b) {
         this.f0a = b;
-        this.f1b = dialogC0078b1;
+        this.f1b = dialogC0002a1;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
         byte b = this.f0a;
         byte b2 = 0;
-        DialogC0078b1 dialogC0078b1 = this.f1b;
+        DialogC0002a1 dialogC0002a1 = this.f1b;
         switch (b) {
             case 0:
-                C0002a1 c0002a1 = dialogC0078b1.f4176q2;
-                if (c0002a1 == null || c0002a1.getSelectedTone() == null) {
-                    xc5 xc5Var = dialogC0078b1.f4180u2;
-                    if (xc5Var != null) {
-                        xc5Var.m30428f(true);
-                        dialogC0078b1.f4180u2 = null;
+                C1778z0 c1778z0 = dialogC0002a1.f130t2;
+                if (c1778z0 == null || c1778z0.getSelectedTone() == null) {
+                    hf5 hf5Var = dialogC0002a1.f134x2;
+                    if (hf5Var != null) {
+                        hf5Var.m10588f(true);
+                        dialogC0002a1.f134x2 = null;
                     }
-                    xc5 xc5Var2 = new xc5(dialogC0078b1.getContext(), 1);
-                    dialogC0078b1.f4180u2 = xc5Var2;
-                    xc5Var2.m30440s();
-                    dialogC0078b1.f4180u2.setPadding(AbstractC1097nl.m16645M(8.0f), 0, AbstractC1097nl.m16645M(8.0f), 0);
-                    dialogC0078b1.f4180u2.m30439r(20.0f);
-                    dialogC0078b1.f4180u2.m30441t(AbstractC1097nl.m16645M(12.0f), AbstractC1097nl.m16645M(4.0f), gkb.m9639r1(0.25f, -16777216));
-                    dialogC0078b1.f4180u2.m30442u(s76.m24195M0(2131754997, null));
-                    if (fk2.m7631h(gkb.m9653w0(gkb.f23741d6, dialogC0078b1.f40306H0)) < 0.5d) {
-                        dialogC0078b1.f4180u2.m30430i(956301311);
-                        xc5 xc5Var3 = dialogC0078b1.f4180u2;
-                        xc5Var3.f83292I.m24840u(-1);
-                        xc5Var3.f83296K.setColor(-1);
-                        dialogC0078b1.f4180u2.m30441t(AbstractC1097nl.m16645M(12.0f), AbstractC1097nl.m16645M(4.0f), gkb.m9639r1(0.12f, -16777216));
+                    hf5 hf5Var2 = new hf5(dialogC0002a1.getContext(), 1);
+                    dialogC0002a1.f134x2 = hf5Var2;
+                    hf5Var2.m10601t();
+                    dialogC0002a1.f134x2.setPadding(AbstractC0361gm.m8796M(8.0f), 0, AbstractC0361gm.m8796M(8.0f), 0);
+                    dialogC0002a1.f134x2.m10600s(20.0f);
+                    dialogC0002a1.f134x2.m10602u(AbstractC0361gm.m8796M(12.0f), AbstractC0361gm.m8796M(4.0f), w7e.m30884q1(0.25f, -16777216));
+                    dialogC0002a1.f134x2.m10603v(x96.m31732M0(2131754997, null));
+                    if (jk2.m13436h(w7e.m30895u0(w7e.f81467X5, dialogC0002a1.f6358K0)) < 0.5d) {
+                        dialogC0002a1.f134x2.m10590i(956301311);
+                        hf5 hf5Var3 = dialogC0002a1.f134x2;
+                        hf5Var3.f26785L.m17835u(-1);
+                        hf5Var3.f26789N.setColor(-1);
+                        dialogC0002a1.f134x2.m10602u(AbstractC0361gm.m8796M(12.0f), AbstractC0361gm.m8796M(4.0f), w7e.m30884q1(0.12f, -16777216));
                     }
-                    dialogC0078b1.f4180u2.m30436o(0.5f, 0.0f);
-                    xc5 xc5Var4 = dialogC0078b1.f4180u2;
-                    xc5Var4.f83334d = 8000L;
-                    dialogC0078b1.f40346b.addView(xc5Var4, ame.m1237d(-1, 200.0f, 55, 0.0f, 0.0f, 0.0f, 0.0f));
-                    dialogC0078b1.f4180u2.m30444w();
-                    dialogC0078b1.m2098e1(true);
-                    dialogC0078b1.f43465j1.getViewTreeObserver().addOnPreDrawListener(new ViewTreeObserverOnPreDrawListenerC1781z(dialogC0078b1, dialogC0078b1.f4180u2, b2));
+                    dialogC0002a1.f134x2.m10597p(0.5f, 0.0f);
+                    hf5 hf5Var4 = dialogC0002a1.f134x2;
+                    hf5Var4.f26821d = 8000L;
+                    dialogC0002a1.f6392b.addView(hf5Var4, zch.m33988d(-1, 200.0f, 55, 0.0f, 0.0f, 0.0f, 0.0f));
+                    dialogC0002a1.f134x2.m10606y();
+                    dialogC0002a1.m39f1(true);
+                    dialogC0002a1.f6540m1.getViewTreeObserver().addOnPreDrawListener(new ViewTreeObserverOnPreDrawListenerC1739y(dialogC0002a1, dialogC0002a1.f134x2, b2));
                     break;
                 }
                 break;
             case 1:
-                if (!dialogC0078b1.f4128D2) {
-                    dialogC0078b1.f4182w2.setVisibility(8);
+                if (!dialogC0002a1.f82G2) {
+                    dialogC0002a1.f136z2.setVisibility(8);
                     break;
                 }
                 break;
             case 2:
-                if (dialogC0078b1.f4128D2) {
-                    dialogC0078b1.f4181v2.setVisibility(8);
+                if (dialogC0002a1.f82G2) {
+                    dialogC0002a1.f135y2.setVisibility(8);
                     break;
                 }
                 break;
             case 3:
-                AbstractC1097nl.m16619G3(dialogC0078b1.f4179t2.f30740d);
+                AbstractC0361gm.m8785J3(dialogC0002a1.f133w2.f83573d);
                 break;
             default:
-                dialogC0078b1.m2101h1(0, 0, false);
-                dialogC0078b1.dismiss();
+                dialogC0002a1.m42i1(0, 0, false);
+                dialogC0002a1.dismiss();
                 break;
         }
     }

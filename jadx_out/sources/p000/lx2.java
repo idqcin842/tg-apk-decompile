@@ -1,26 +1,21 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.os.Bundle;
+import org.json.JSONObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class lx2 extends ow2 {
-
-    /* renamed from: b */
-    public static final /* synthetic */ int f40646b = 0;
-
-    /* renamed from: c */
-    public static final /* synthetic */ int f40647c = 0;
-
-    /* JADX WARN: Illegal instructions before constructor call */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public lx2(C0303f1 c0303f1, String str) {
-        super(str, r2);
-        String concat = "androidx.credentials.TYPE_CREATE_PUBLIC_KEY_CREDENTIAL_DOM_EXCEPTION/".concat(c0303f1.f17101a);
-        if (concat.length() > 0) {
-            return;
+public final class lx2 extends vw2 {
+    public lx2(String str, Bundle bundle) {
+        super("androidx.credentials.TYPE_PUBLIC_KEY_CREDENTIAL", bundle);
+        if (str.length() != 0) {
+            try {
+                new JSONObject(str);
+                return;
+            } catch (Exception unused) {
+            }
         }
-        ix5.m12226k("type must not be empty");
+        kp5.m14729j("registrationResponseJson must not be empty, and must be a valid JSON");
         throw null;
     }
 }

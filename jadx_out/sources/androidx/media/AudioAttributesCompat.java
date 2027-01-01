@@ -1,17 +1,17 @@
 package androidx.media;
 
 import android.util.SparseIntArray;
-import p000.eac;
+import p000.cye;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public class AudioAttributesCompat implements eac {
+public class AudioAttributesCompat implements cye {
 
     /* renamed from: b */
-    public static final /* synthetic */ int f2835b = 0;
+    public static final /* synthetic */ int f2511b = 0;
 
     /* renamed from: a */
-    public AudioAttributesImpl f2836a;
+    public AudioAttributesImpl f2512a;
 
     static {
         SparseIntArray sparseIntArray = new SparseIntArray();
@@ -27,16 +27,16 @@ public class AudioAttributesCompat implements eac {
         if (!(obj instanceof AudioAttributesCompat)) {
             return false;
         }
-        AudioAttributesImpl audioAttributesImpl = this.f2836a;
-        AudioAttributesImpl audioAttributesImpl2 = ((AudioAttributesCompat) obj).f2836a;
+        AudioAttributesImpl audioAttributesImpl = this.f2512a;
+        AudioAttributesImpl audioAttributesImpl2 = ((AudioAttributesCompat) obj).f2512a;
         return audioAttributesImpl == null ? audioAttributesImpl2 == null : audioAttributesImpl.equals(audioAttributesImpl2);
     }
 
     public final int hashCode() {
-        return this.f2836a.hashCode();
+        return this.f2512a.hashCode();
     }
 
     public final String toString() {
-        return this.f2836a.toString();
+        return this.f2512a.toString();
     }
 }

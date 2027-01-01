@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/voip/NativeInstance;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -295,7 +295,7 @@
     .locals 16
 
     .line 1
-    sget-boolean v0, Lcy0;->a:Z
+    sget-boolean v0, Luy0;->a:Z
 
     .line 2
     .line 3
@@ -333,7 +333,7 @@
     move-result-object v0
 
     .line 21
-    invoke-static {v0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 22
     .line 23
@@ -372,7 +372,7 @@
 
     .line 39
     .line 40
-    sget-object v0, Lnl;->q:Landroid/graphics/Point;
+    sget-object v0, Lgm;->q:Landroid/graphics/Point;
 
     .line 41
     .line 42
@@ -526,7 +526,7 @@
 
     .line 27
     .line 28
-    sget-boolean v4, Lgba;->U:Z
+    sget-boolean v4, Lgca;->T:Z
 
     .line 29
     .line 30
@@ -746,7 +746,7 @@
 
     .line 11
     :cond_0
-    new-instance v1, Lcv6;
+    new-instance v1, Ltw6;
 
     .line 12
     .line 13
@@ -766,12 +766,12 @@
     move-object v5, p3
 
     .line 19
-    invoke-direct/range {v1 .. v6}, Lcv6;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct/range {v1 .. v6}, Ltw6;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 20
     .line 21
     .line 22
-    invoke-static {v1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v1}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 23
     .line 24
@@ -805,20 +805,20 @@
 
     .line 1
     :try_start_0
-    new-instance v0, Lx25;
+    new-instance v0, Ls35;
 
     .line 2
     .line 3
-    const/16 v1, 0x11
+    const/16 v1, 0x13
 
     .line 4
     .line 5
-    invoke-direct {v0, p0, p2, p1, v1}, Lx25;-><init>(Ljava/lang/Object;ILjava/lang/Object;B)V
+    invoke-direct {v0, p0, p2, p1, v1}, Ls35;-><init>(Ljava/lang/Object;ILjava/lang/Object;B)V
 
     .line 6
     .line 7
     .line 8
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -832,7 +832,7 @@
     move-exception p0
 
     .line 13
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 14
     .line 15
@@ -852,19 +852,19 @@
 
     .line 4
     .line 5
-    new-instance v0, Lvu3;
+    new-instance v0, Lmw3;
 
     .line 6
     .line 7
     const/4 v1, 0x1
 
     .line 8
-    invoke-direct {v0, p0, p1, p2, v1}, Lvu3;-><init>(Ljava/lang/Object;ZZB)V
+    invoke-direct {v0, p0, p1, p2, v1}, Lmw3;-><init>(Ljava/lang/Object;ZZB)V
 
     .line 9
     .line 10
     .line 11
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 12
     .line 13
@@ -889,11 +889,11 @@
 
     .line 6
     :cond_0
-    new-instance v1, Lzl6;
+    new-instance v1, Lga6;
 
     .line 7
     .line 8
-    const/16 v6, 0x15
+    const/16 v6, 0x17
 
     .line 9
     .line 10
@@ -906,12 +906,12 @@
     move-object v5, p3
 
     .line 13
-    invoke-direct/range {v1 .. v6}, Lzl6;-><init>(Ljava/lang/Object;JLjava/lang/Object;B)V
+    invoke-direct/range {v1 .. v6}, Lga6;-><init>(Ljava/lang/Object;JLjava/lang/Object;B)V
 
     .line 14
     .line 15
     .line 16
-    invoke-static {v1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v1}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 17
     .line 18
@@ -1188,15 +1188,15 @@
 
     .line 14
     :cond_0
-    new-instance v1, Lnw6;
+    new-instance v1, Lax6;
 
     .line 15
     .line 16
-    const/16 v2, 0xa
+    const/16 v2, 0x10
 
     .line 17
     .line 18
-    invoke-direct {v1, v2}, Lnw6;-><init>(B)V
+    invoke-direct {v1, v2}, Lax6;-><init>(B)V
 
     .line 19
     .line 20
@@ -1686,7 +1686,7 @@
     move-exception v0
 
     .line 19
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 20
     .line 21

@@ -1,6 +1,6 @@
 .class final Lcom/google/android/gms/tasks/zzv;
-.super Lhz5;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lr16;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
@@ -8,11 +8,11 @@
 
 
 # direct methods
-.method private constructor <init>(Llz5;)V
+.method private constructor <init>(Lv16;)V
     .locals 1
 
     .line 1
-    invoke-direct {p0, p1}, Lhz5;-><init>(Llz5;)V
+    invoke-direct {p0, p1}, Lr16;-><init>(Lv16;)V
 
     .line 2
     .line 3
@@ -30,7 +30,7 @@
 
     .line 10
     .line 11
-    iget-object p1, p0, Lhz5;->mLifecycleFragment:Llz5;
+    iget-object p1, p0, Lr16;->mLifecycleFragment:Lv16;
 
     .line 12
     .line 13
@@ -38,7 +38,7 @@
 
     .line 14
     .line 15
-    invoke-interface {p1, v0, p0}, Llz5;->a(Ljava/lang/String;Lhz5;)V
+    invoke-interface {p1, v0, p0}, Lv16;->a(Ljava/lang/String;Lr16;)V
 
     .line 16
     .line 17
@@ -50,7 +50,7 @@
     .locals 2
 
     .line 1
-    invoke-static {p0}, Lhz5;->getFragment(Landroid/app/Activity;)Llz5;
+    invoke-static {p0}, Lr16;->getFragment(Landroid/app/Activity;)Lv16;
 
     .line 2
     .line 3
@@ -70,7 +70,7 @@
 
     .line 9
     .line 10
-    invoke-interface {p0, v1, v0}, Llz5;->b(Ljava/lang/Class;Ljava/lang/String;)Lhz5;
+    invoke-interface {p0, v1, v0}, Lv16;->b(Ljava/lang/Class;Ljava/lang/String;)Lr16;
 
     .line 11
     .line 12
@@ -90,7 +90,7 @@
 
     .line 19
     .line 20
-    invoke-direct {v0, p0}, Lcom/google/android/gms/tasks/zzv;-><init>(Llz5;)V
+    invoke-direct {v0, p0}, Lcom/google/android/gms/tasks/zzv;-><init>(Lv16;)V
 
     .line 21
     .line 22

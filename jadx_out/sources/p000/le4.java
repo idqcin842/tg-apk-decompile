@@ -1,93 +1,71 @@
 package p000;
 
-import java.io.IOException;
+import android.app.Activity;
+import android.graphics.Canvas;
+import android.graphics.drawable.Drawable;
+import android.view.View;
+import java.util.HashSet;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class le4 implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class le4 extends View implements p7e {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f39157a;
+    public final C1100no f40381a;
 
     /* renamed from: b */
-    public final /* synthetic */ me4 f39158b;
+    public nj0 f40382b;
 
-    public /* synthetic */ le4(me4 me4Var, byte b) {
-        this.f39157a = b;
-        this.f39158b = me4Var;
+    /* renamed from: c */
+    public String f40383c;
+
+    public le4(Activity activity) {
+        super(activity);
+        C1100no c1100no = new C1100no(true, false, false);
+        this.f40381a = c1100no;
+        c1100no.m17835u(-1);
+        c1100no.f47692b = 17;
+        c1100no.m17838x(AbstractC0361gm.m8940o());
+        c1100no.m17837w(AbstractC0361gm.m8796M(14.0f));
+        c1100no.setCallback(this);
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:29:0x0053  */
-    /* JADX WARN: Removed duplicated region for block: B:32:0x005c  */
-    /* JADX WARN: Removed duplicated region for block: B:34:0x0065  */
-    @Override // java.lang.Runnable
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final void run() {
-        a80 m26487J;
-        a80 m15557j;
-        int i;
-        byte b = this.f39157a;
-        me4 me4Var = this.f39158b;
-        switch (b) {
-            case 0:
-                me4Var.m15550c();
-                return;
-            case 1:
-                synchronized (me4.f42141l) {
-                    ie4 ie4Var = me4Var.f42142a;
-                    ie4Var.m11656a();
-                    ve2 m27447b = ve2.m27447b(ie4Var.f29783a);
-                    try {
-                        m26487J = me4Var.f42144c.m26487J();
-                    } finally {
-                        if (m27447b != null) {
-                            m27447b.m27459P();
-                        }
-                    }
-                }
-                try {
-                    int i2 = m26487J.f705b;
-                    if (!(i2 == 5)) {
-                        if (!(i2 == 3)) {
-                            if (me4Var.f42145d.m32194a(m26487J)) {
-                                m15557j = me4Var.m15551d(m26487J);
-                                me4Var.m15554g(m15557j);
-                                me4Var.m15549b(m26487J, m15557j);
-                                if (m15557j.f705b == 4) {
-                                    me4Var.m15560m(m15557j.f704a);
-                                }
-                                i = m15557j.f705b;
-                                if (i != 5) {
-                                    me4Var.m15558k(new oe4());
-                                    return;
-                                } else if (i == 2 || i == 1) {
-                                    me4Var.m15558k(new IOException("Installation ID could not be validated with the Firebase servers (maybe it was deleted). Firebase Installations will need to create a new Installation ID and auth token. Please retry your last request."));
-                                    return;
-                                } else {
-                                    me4Var.m15559l(m15557j);
-                                    return;
-                                }
-                            }
-                            return;
-                        }
-                    }
-                    m15557j = me4Var.m15557j(m26487J);
-                    me4Var.m15554g(m15557j);
-                    me4Var.m15549b(m26487J, m15557j);
-                    if (m15557j.f705b == 4) {
-                    }
-                    i = m15557j.f705b;
-                    if (i != 5) {
-                    }
-                } catch (oe4 e) {
-                    me4Var.m15558k(e);
-                    return;
-                }
-            default:
-                me4Var.m15550c();
-                return;
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        super.onDraw(canvas);
+        C1100no c1100no = this.f40381a;
+        int m8806O = (int) (AbstractC0361gm.m8806O(30.0f) + c1100no.m17818c());
+        int width = (getWidth() - m8806O) / 2;
+        int i = m8806O + width;
+        nj0 nj0Var = this.f40382b;
+        if (nj0Var != null) {
+            nj0Var.setBounds(width, 0, i, getHeight());
+            this.f40382b.draw(canvas);
         }
+        c1100no.draw(canvas);
+    }
+
+    @Override // android.view.View
+    public final void onSizeChanged(int i, int i2, int i3, int i4) {
+        super.onSizeChanged(i, i2, i3, i4);
+        this.f40381a.setBounds(0, 0, i, i2);
+    }
+
+    @Override // p000.p7e
+    public final void updateColors() {
+        nj0 nj0Var = this.f40382b;
+        if (nj0Var != null) {
+            nj0Var.updateColors();
+            invalidate();
+        }
+    }
+
+    @Override // android.view.View
+    public final boolean verifyDrawable(Drawable drawable) {
+        return super.verifyDrawable(drawable) || drawable == this.f40381a;
+    }
+
+    @Override // p000.p7e
+    public final void addColorKeys(HashSet hashSet) {
     }
 }

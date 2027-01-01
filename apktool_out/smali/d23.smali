@@ -1,31 +1,35 @@
-.class public final Ld23;
-.super Lpwa;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public interface abstract Ld23;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# instance fields
-.field public final b:Ljava/lang/Object;
+# virtual methods
+.method public abstract A(JJ)J
+.end method
 
-.field public final c:I
+.method public abstract D(JJ)J
+.end method
 
+.method public abstract E(J)Lh19;
+.end method
 
-# direct methods
-.method public constructor <init>(IILjava/lang/Object;)V
-    .locals 0
+.method public abstract I0()Z
+.end method
 
-    .line 1
-    invoke-direct {p0, p2}, Lpwa;-><init>(I)V
+.method public abstract b1()J
+.end method
 
-    .line 2
-    .line 3
-    .line 4
-    iput-object p3, p0, Ld23;->b:Ljava/lang/Object;
+.method public abstract e(J)J
+.end method
 
-    .line 5
-    .line 6
-    iput p1, p0, Ld23;->c:I
+.method public abstract l1(J)J
+.end method
 
-    .line 7
-    .line 8
-    return-void
+.method public abstract q0(JJ)J
+.end method
+
+.method public abstract w(JJ)J
+.end method
+
+.method public abstract y1(JJ)J
 .end method

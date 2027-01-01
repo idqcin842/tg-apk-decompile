@@ -1,42 +1,74 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class u81 implements v8c {
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f72470a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class u81 extends gj0 {
 
-    /* renamed from: b */
-    public final /* synthetic */ w7b f72471b;
+    /* renamed from: s */
+    public final /* synthetic */ byte f74762s;
 
-    public /* synthetic */ u81(w7b w7bVar, byte b) {
-        this.f72470a = b;
-        this.f72471b = w7bVar;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ u81(int i, s7e s7eVar) {
+        super(i, s7eVar);
+        this.f74762s = (byte) 2;
     }
 
-    @Override // p000.v8c
-    /* renamed from: a */
-    public final void mo82a(Object obj) {
-        byte b = this.f72470a;
-        w7b w7bVar = this.f72471b;
-        Integer num = (Integer) obj;
-        switch (b) {
-            case 0:
-                w7bVar.setPeriod(num.intValue());
-                v8c v8cVar = w7bVar.f82835B1;
-                if (v8cVar != null) {
-                    v8cVar.mo82a(num);
-                    break;
+    @Override // p000.gj0, p000.fj0
+    /* renamed from: H0 */
+    public final int mo1700H0() {
+        switch (this.f74762s) {
+            case 2:
+                if (mo8613c()) {
+                    return 301989887;
                 }
-                break;
+                return TLObject.FLAG_29;
             default:
-                v8c v8cVar2 = w7bVar.f82836C1;
-                if (v8cVar2 != null) {
-                    v8cVar2.mo82a(num);
-                    break;
-                }
-                break;
+                return super.mo1700H0();
         }
+    }
+
+    @Override // p000.gj0, p000.fj0
+    /* renamed from: R1 */
+    public final int mo1703R1() {
+        switch (this.f74762s) {
+            case 2:
+                if (mo8613c()) {
+                    return 83886079;
+                }
+                return TLObject.FLAG_29;
+            default:
+                return super.mo1703R1();
+        }
+    }
+
+    @Override // p000.gj0
+    /* renamed from: c */
+    public final boolean mo8613c() {
+        switch (this.f74762s) {
+            case 0:
+            case 1:
+                return true;
+            default:
+                return super.mo8613c();
+        }
+    }
+
+    @Override // p000.gj0, p000.fj0
+    /* renamed from: k0 */
+    public final int mo1705k0() {
+        switch (this.f74762s) {
+            case 2:
+                return mo8613c() ? 117440511 : 285212672;
+            default:
+                return super.mo1705k0();
+        }
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ u81(s7e s7eVar, int i, float f, byte b) {
+        super(f, i, s7eVar);
+        this.f74762s = b;
     }
 }

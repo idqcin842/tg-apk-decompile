@@ -1,21 +1,37 @@
 package p000;
 
-import android.os.SystemClock;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class qbd {
+public final class qbd extends TLMethod {
+    public boolean delete;
+    public int flags;
+    public boolean open_external_browser;
+    public String url;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f59473a;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return wnc.m31181a(inputSerializedData, i, z);
+    }
 
-    /* renamed from: a */
-    public final long m22600a() {
-        switch (this.f59473a) {
-            case 0:
-                return SystemClock.elapsedRealtimeNanos();
-            default:
-                return SystemClock.elapsedRealtime() * 1000000;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "account.toggleWebBrowserSettingsException";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1626161705);
+        int flag = TLObject.setFlag(this.flags, 2, this.delete);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeBool(this.open_external_browser);
         }
+        outputSerializedData.writeString(this.url);
     }
 }

@@ -1,343 +1,237 @@
 package p000;
 
 import android.content.Context;
-import android.os.Build;
-import android.os.Looper;
-import android.os.Trace;
-import android.util.Pair;
-import android.view.Surface;
-import java.util.List;
-import java.util.Locale;
-import java.util.concurrent.Executor;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Path;
+import android.graphics.RectF;
+import android.view.TextureView;
+import android.widget.FrameLayout;
+import org.telegram.messenger.ImageReceiver;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class pd8 implements kcc {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class pd8 extends FrameLayout {
 
     /* renamed from: a */
-    public bl5 f56850a;
+    public final FrameLayout f58777a;
 
     /* renamed from: b */
-    public uj4 f56851b;
+    public final TextureView f58778b;
 
     /* renamed from: c */
-    public long f56852c;
+    public final C1110ny f58779c;
 
     /* renamed from: d */
-    public int f56853d;
+    public final mc0 f58780d;
 
     /* renamed from: e */
-    public Executor f56854e;
+    private Path f58781e;
 
     /* renamed from: f */
-    public final /* synthetic */ td8 f56855f;
+    public final /* synthetic */ qd8 f58782f;
 
-    public pd8(td8 td8Var, Context context) {
-        this.f56855f = td8Var;
-        m8c.m15399O(context);
-        zk5 zk5Var = bl5.f6061b;
-        this.f56850a = n69.f44575e;
-        this.f56854e = td8.f70032q;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public pd8(qd8 qd8Var, Context context) {
+        super(context);
+        this.f58782f = qd8Var;
+        this.f58781e = new Path();
+        new Paint(1);
+        FrameLayout frameLayout = new FrameLayout(context);
+        this.f58777a = frameLayout;
+        frameLayout.setOutlineProvider(new C0249dk((byte) 9));
+        frameLayout.setClipToOutline(true);
+        mc0 mc0Var = new mc0(context);
+        this.f58780d = mc0Var;
+        frameLayout.addView(mc0Var);
+        frameLayout.setWillNotDraw(false);
+        C1110ny c1110ny = new C1110ny(context);
+        this.f58779c = c1110ny;
+        c1110ny.setBackgroundColor(0);
+        frameLayout.addView(c1110ny, zch.m33989e(-1, -1, 17));
+        TextureView textureView = new TextureView(context);
+        this.f58778b = textureView;
+        textureView.setOpaque(false);
+        c1110ny.addView(textureView, zch.m33987c(-1.0f, -1));
+        addView(frameLayout, zch.m33987c(-2.0f, -2));
+        setWillNotDraw(false);
     }
 
-    @Override // p000.kcc
     /* renamed from: a */
-    public final boolean mo6277a() {
-        return false;
-    }
-
-    @Override // p000.kcc
-    /* renamed from: b */
-    public final void mo6278b(float f) {
-        td8 td8Var = this.f56855f;
-        td8Var.f70041i.m32241c(f);
-        td8Var.f70037e.mo6278b(f);
-    }
-
-    @Override // p000.kcc
-    /* renamed from: c */
-    public final Surface mo6279c() {
-        yqe.m31874p(false);
-        throw null;
-    }
-
-    @Override // p000.kcc
-    /* renamed from: d */
-    public final void mo6280d(Surface surface, bja bjaVar) {
-        td8 td8Var = this.f56855f;
-        Pair pair = td8Var.f70044l;
-        if (pair != null && ((Surface) pair.first).equals(surface) && ((bja) td8Var.f70044l.second).equals(bjaVar)) {
+    public final void m22629a(Canvas canvas) {
+        float f;
+        Path path;
+        Path path2;
+        Path path3;
+        qd8 qd8Var = this.f58782f;
+        float[] fArr = qd8Var.f62677m;
+        lma lmaVar = qd8Var.f62674j;
+        if (!qd8Var.f62678n || qd8Var.f62669e == null || qd8Var.f62665a == null) {
             return;
         }
-        td8Var.f70044l = Pair.create(surface, bjaVar);
-        int i = bjaVar.f5970a;
-    }
-
-    @Override // p000.kcc
-    /* renamed from: e */
-    public final void mo6281e() {
-        td8 td8Var = this.f56855f;
-        if (td8Var.f70036d) {
-            td8Var.f70037e.mo6281e();
+        qd8Var.m24674i();
+        float left = qd8Var.f62679o - getLeft();
+        float top = qd8Var.f62680p - getTop();
+        canvas.save();
+        float f2 = qd8Var.f62660O;
+        float f3 = qd8Var.f62646A;
+        float f4 = ((f2 * f3) + 1.0f) - f3;
+        canvas.scale(f4, f4, qd8Var.f62683s + left, qd8Var.f62684t + top);
+        float f5 = qd8Var.f62655J;
+        float f6 = qd8Var.f62646A;
+        canvas.translate((f5 * f6) + left, (qd8Var.f62656K * f6) + top);
+        ImageReceiver imageReceiver = qd8Var.f62671g;
+        if (imageReceiver != null && imageReceiver.m18877D()) {
+            float f7 = qd8Var.f62647B;
+            if (f7 != 1.0f) {
+                float f8 = f7 + 0.10666667f;
+                qd8Var.f62647B = f8;
+                if (f8 > 1.0f) {
+                    qd8Var.f62647B = 1.0f;
+                } else {
+                    qd8Var.mo24503f();
+                }
+            }
+            qd8Var.f62671g.setAlpha(qd8Var.f62647B);
         }
-    }
-
-    @Override // p000.kcc
-    /* renamed from: f */
-    public final void mo6282f() {
-        td8 td8Var = this.f56855f;
-        if (td8Var.f70036d) {
-            td8Var.f70037e.mo6282f();
-        }
-    }
-
-    @Override // p000.kcc
-    /* renamed from: g */
-    public final void mo6283g(uj4 uj4Var, long j, int i, List list) {
-        yqe.m31874p(false);
-        this.f56850a = bl5.m2953q(list);
-        this.f56851b = uj4Var;
-        tj4 m26749a = uj4Var.m26749a();
-        lj2 lj2Var = uj4Var.f73424L;
-        if (lj2Var == null || !lj2Var.m14960d()) {
-            lj2Var = lj2.f39537h;
-        }
-        m26749a.f70642K = lj2Var;
-        new uj4(m26749a);
-        throw null;
-    }
-
-    @Override // p000.kcc
-    /* renamed from: h */
-    public final void mo6284h(wg4 wg4Var) {
-        this.f56854e = bk3.f5995a;
-    }
-
-    @Override // p000.kcc
-    /* renamed from: i */
-    public final void mo6285i(long j) {
-        this.f56852c = j;
-    }
-
-    @Override // p000.kcc
-    /* renamed from: j */
-    public final void mo6286j() {
-        td8 td8Var = this.f56855f;
-        if (td8Var.f70047o >= -9223372036854775807L) {
-            td8Var.f70037e.mo6286j();
-        }
-    }
-
-    @Override // p000.kcc
-    /* renamed from: k */
-    public final void mo6287k(int i) {
-        this.f56855f.f70037e.mo6287k(i);
-    }
-
-    @Override // p000.kcc
-    /* renamed from: l */
-    public final void mo6288l() {
-        int i = bja.f5969c.f5970a;
-        this.f56855f.f70044l = null;
-    }
-
-    @Override // p000.kcc
-    /* renamed from: m */
-    public final boolean mo6289m(long j, vi6 vi6Var) {
-        int i;
-        yqe.m31874p(false);
-        long j2 = j + this.f56852c;
-        td8 td8Var = this.f56855f;
-        zac zacVar = td8Var.f70041i;
-        long j3 = zacVar.f89739a == -9223372036854775807L ? -9223372036854775807L : (long) (((j2 - r3) * zacVar.f89741c) + zacVar.f89740b);
-        if (j3 != -9223372036854775807L) {
-            long j4 = td8Var.f70040h;
-            if (j4 != -9223372036854775807L && j3 < j4 && (i = this.f56853d) < 2) {
-                this.f56853d = i + 1;
-                yi6 yi6Var = vi6Var.f76061c;
-                hi6 hi6Var = vi6Var.f76059a;
-                int i2 = vi6Var.f76060b;
-                Trace.beginSection("dropVideoBuffer");
-                hi6Var.mo5529f(i2);
-                Trace.endSection();
-                yi6Var.m31643Y0(0, 1);
-                return true;
+        float f9 = qd8Var.f62685u;
+        float f10 = qd8Var.f62686v;
+        float f11 = qd8Var.f62687w;
+        float f12 = qd8Var.f62689y;
+        if (f11 == f12 && qd8Var.f62688x == qd8Var.f62690z) {
+            f = 1.0f;
+        } else {
+            float f13 = f4 < 1.0f ? 0.0f : f4 < 1.4f ? (f4 - 1.0f) / 0.4f : 1.0f;
+            float f14 = qd8Var.f62690z;
+            f = 1.0f;
+            float f15 = qd8Var.f62688x;
+            float f16 = ((f14 - f15) / 2.0f) * f13;
+            f9 -= f16;
+            float f17 = ((f12 - f11) / 2.0f) * f13;
+            f10 -= f17;
+            ImageReceiver imageReceiver2 = qd8Var.f62670f;
+            if (imageReceiver2 != null) {
+                imageReceiver2.m18912g0(f9, f10, (f16 * 2.0f) + f15, (f17 * 2.0f) + f11);
             }
         }
-        int i3 = td8Var.f70048p;
-        if (i3 == -1 || i3 != 0) {
-            return false;
-        }
-        throw null;
-    }
-
-    @Override // p000.kcc
-    /* renamed from: n */
-    public final boolean mo6290n(uj4 uj4Var) {
-        td8 td8Var = this.f56855f;
-        boolean z = true;
-        yqe.m31874p(td8Var.f70046n == 0);
-        lj2 lj2Var = uj4Var.f73424L;
-        if (lj2Var == null || !lj2Var.m14960d()) {
-            lj2Var = lj2.f39537h;
-        }
-        int i = lj2Var.f39546c;
-        if (i == 7) {
-            try {
-                int i2 = Build.VERSION.SDK_INT;
-                if (i2 < 34) {
-                    if (i2 >= 33 && uhe.m26594b("EGL_EXT_gl_colorspace_bt2020_pq")) {
-                        edb edbVar = td8Var.f70038f;
-                        Looper myLooper = Looper.myLooper();
-                        myLooper.getClass();
-                        td8Var.f70043k = edbVar.m6445a(myLooper, null);
-                        td8Var.f70034b.m23451a();
-                        throw null;
+        if (qd8Var.f62663R) {
+            float f18 = qd8Var.f62683s - qd8Var.f62685u;
+            FrameLayout frameLayout = this.f58777a;
+            frameLayout.setPivotX(f18);
+            frameLayout.setPivotY(qd8Var.f62684t - qd8Var.f62686v);
+            frameLayout.setScaleY(f4);
+            frameLayout.setScaleX(f4);
+            frameLayout.setTranslationX((qd8Var.f62655J * f4 * qd8Var.f62646A) + f9 + left);
+            frameLayout.setTranslationY((qd8Var.f62656K * f4 * qd8Var.f62646A) + f10 + top);
+        } else {
+            ImageReceiver imageReceiver3 = qd8Var.f62670f;
+            if (imageReceiver3 != null) {
+                if (qd8Var.f62647B != f) {
+                    if (imageReceiver3.m18945x() != null || qd8Var.f62670f.m18921l() != null || qd8Var.f62671g.m18945x() != null || qd8Var.f62671g.m18921l() != null) {
+                        invalidate();
+                    }
+                    qd8Var.f62670f.m18911g(canvas);
+                    ImageReceiver imageReceiver4 = qd8Var.f62671g;
+                    ImageReceiver imageReceiver5 = qd8Var.f62670f;
+                    imageReceiver4.m18912g0(imageReceiver5.f51748O0, imageReceiver5.f51750P0, imageReceiver5.f51752Q0, imageReceiver5.f51754R0);
+                    qd8Var.f62671g.m18911g(canvas);
+                } else {
+                    qd8Var.f62671g.m18912g0(imageReceiver3.f51748O0, imageReceiver3.f51750P0, imageReceiver3.f51752Q0, imageReceiver3.f51754R0);
+                    qd8Var.f62671g.m18911g(canvas);
+                    if (qd8Var.f62671g.m18945x() != null || qd8Var.f62671g.m18921l() != null) {
+                        invalidate();
                     }
                 }
-            } catch (hu4 e) {
-                throw new jcc(e, uj4Var);
             }
         }
-        if (i == 6) {
-            if (Build.VERSION.SDK_INT < 33 || !uhe.m26594b("EGL_EXT_gl_colorspace_bt2020_pq")) {
-                z = false;
+        if (qd8Var.f62673i) {
+            qd8Var.f62672h.setAlpha(qd8Var.f62670f.getAlpha());
+            qd8Var.f62672h.mo18932q0(qd8Var.f62670f.m18946y());
+            ImageReceiver imageReceiver6 = qd8Var.f62672h;
+            ImageReceiver imageReceiver7 = qd8Var.f62670f;
+            imageReceiver6.m18912g0(imageReceiver7.f51748O0, imageReceiver7.f51750P0, imageReceiver7.f51752Q0, imageReceiver7.f51754R0);
+            qd8Var.f62672h.m18911g(canvas);
+            int[] m18946y = qd8Var.f62670f.m18946y();
+            float f19 = m18946y[0];
+            fArr[1] = f19;
+            fArr[0] = f19;
+            float f20 = m18946y[1];
+            fArr[3] = f20;
+            fArr[2] = f20;
+            float f21 = m18946y[2];
+            fArr[5] = f21;
+            fArr[4] = f21;
+            float f22 = m18946y[3];
+            fArr[7] = f22;
+            fArr[6] = f22;
+            RectF rectF = AbstractC0361gm.f23037P;
+            ImageReceiver imageReceiver8 = qd8Var.f62670f;
+            rectF.set(imageReceiver8.f51748O0, imageReceiver8.f51750P0, imageReceiver8.m18941v(), qd8Var.f62670f.m18943w());
+            path = qd8Var.f62676l;
+            path.rewind();
+            path2 = qd8Var.f62676l;
+            path2.addRoundRect(rectF, fArr, Path.Direction.CW);
+            canvas.save();
+            path3 = qd8Var.f62676l;
+            canvas.clipPath(path3);
+            if (qd8Var.f62675k != null) {
+                ImageReceiver imageReceiver9 = qd8Var.f62670f;
+                canvas.translate(imageReceiver9.f51748O0, imageReceiver9.f51750P0);
+                kma kmaVar = qd8Var.f62675k;
+                pd8 pd8Var = qd8Var.f62668d;
+                ImageReceiver imageReceiver10 = qd8Var.f62670f;
+                kmaVar.m14616c(canvas, pd8Var, (int) imageReceiver10.f51752Q0, (int) imageReceiver10.f51754R0, 1.0f, false);
+            } else {
+                lmaVar.m15731h(jk2.m13444p(-1, (int) (qd8Var.f62670f.getAlpha() * 82.875f)));
+                ImageReceiver imageReceiver11 = qd8Var.f62670f;
+                lmaVar.setBounds((int) imageReceiver11.f51748O0, (int) imageReceiver11.f51750P0, (int) imageReceiver11.m18941v(), (int) qd8Var.f62670f.m18943w());
+                lmaVar.draw(canvas);
             }
-        } else if (i == 7) {
-            z = uhe.m26594b("EGL_EXT_gl_colorspace_bt2020_hlg");
+            canvas.restore();
+            invalidate();
         }
-        if (!z && Build.VERSION.SDK_INT >= 29) {
-            Locale locale = Locale.US;
-            pbd.m21635f("PlaybackVidGraphWrapper", "Color transfer " + i + " is not supported. Falling back to OpenGl tone mapping.");
-            lj2 lj2Var2 = lj2.f39537h;
-        } else if (i == 2 || i == 10) {
-            lj2 lj2Var3 = lj2.f39537h;
-        }
-        edb edbVar2 = td8Var.f70038f;
-        Looper myLooper2 = Looper.myLooper();
-        myLooper2.getClass();
-        td8Var.f70043k = edbVar2.m6445a(myLooper2, null);
-        td8Var.f70034b.m23451a();
-        throw null;
+        canvas.restore();
     }
 
-    @Override // p000.kcc
-    /* renamed from: o */
-    public final void mo6291o(boolean z) {
-        C1586tq c1586tq;
-        td8 td8Var = this.f56855f;
-        e93 e93Var = td8Var.f70037e;
-        byte b = 1;
-        if (td8Var.f70046n == 1) {
-            td8Var.f70045m++;
-            e93Var.mo6291o(z);
-            while (true) {
-                int m26066s = td8Var.f70042j.m26066s();
-                c1586tq = td8Var.f70042j;
-                if (m26066s <= 1) {
-                    break;
+    @Override // android.view.ViewGroup, android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        float f;
+        float f2;
+        od8 od8Var;
+        qd8 qd8Var = this.f58782f;
+        float[] fArr = qd8Var.f62662Q;
+        if (qd8Var.f62648C == null) {
+            float f3 = qd8Var.f62661P;
+            if (f3 != 1.0f) {
+                float f4 = f3 + 0.07272727f;
+                qd8Var.f62661P = f4;
+                if (f4 > 1.0f) {
+                    qd8Var.f62661P = 1.0f;
                 } else {
-                    c1586tq.m26060l();
+                    qd8Var.mo24503f();
                 }
             }
-            if (c1586tq.m26066s() == 1) {
-                ((sd8) td8Var.f70042j.m26060l()).getClass();
-                throw null;
-            }
-            td8Var.f70047o = -9223372036854775807L;
-            gdb gdbVar = td8Var.f70043k;
-            gdbVar.getClass();
-            gdbVar.m8933e(new hc8(td8Var, b));
         }
-    }
-
-    @Override // p000.kcc
-    /* renamed from: p */
-    public final void mo6292p(List list) {
-        if (this.f56850a.equals(list)) {
-            return;
-        }
-        this.f56850a = bl5.m2953q(list);
-        uj4 uj4Var = this.f56851b;
-        if (uj4Var == null) {
-            return;
-        }
-        tj4 m26749a = uj4Var.m26749a();
-        lj2 lj2Var = uj4Var.f73424L;
-        if (lj2Var == null || !lj2Var.m14960d()) {
-            lj2Var = lj2.f39537h;
-        }
-        m26749a.f70642K = lj2Var;
-        new uj4(m26749a);
-        throw null;
-    }
-
-    @Override // p000.kcc
-    /* renamed from: q */
-    public final void mo6293q(long j, long j2) {
-        this.f56855f.f70037e.mo6293q(j + this.f56852c, j2);
-    }
-
-    @Override // p000.kcc
-    /* renamed from: r */
-    public final void mo6294r(boolean z) {
-        td8 td8Var = this.f56855f;
-        if (td8Var.f70036d) {
-            td8Var.f70037e.mo6294r(z);
-        }
-    }
-
-    @Override // p000.kcc
-    public final void release() {
-        td8 td8Var = this.f56855f;
-        if (td8Var.f70046n == 2) {
-            return;
-        }
-        gdb gdbVar = td8Var.f70043k;
-        if (gdbVar != null) {
-            gdbVar.m8934f();
-        }
-        td8Var.f70044l = null;
-        td8Var.f70046n = (byte) 2;
-    }
-
-    @Override // p000.kcc
-    /* renamed from: s */
-    public final boolean mo6295s(boolean z) {
-        return this.f56855f.f70037e.f14889a.m31438b(false);
-    }
-
-    @Override // p000.kcc
-    /* renamed from: t */
-    public final void mo6296t(wac wacVar) {
-        this.f56855f.f70037e.f14899k = wacVar;
-    }
-
-    @Override // p000.kcc
-    /* renamed from: v */
-    public final boolean mo6298v() {
-        return false;
-    }
-
-    @Override // p000.kcc
-    /* renamed from: w */
-    public final void mo6299w() {
-        td8 td8Var = this.f56855f;
-        if (td8Var.f70042j.m26066s() == 0) {
-            td8Var.f70037e.mo6299w();
-            return;
-        }
-        C1586tq c1586tq = new C1586tq();
-        if (td8Var.f70042j.m26066s() <= 0) {
-            td8Var.f70042j = c1586tq;
+        float interpolation = b03.f3706f.getInterpolation(qd8Var.f62661P) * qd8Var.f62646A;
+        float measuredHeight = getMeasuredHeight();
+        if (interpolation == 1.0f || (od8Var = qd8Var.f62651F) == null) {
+            m22629a(canvas);
+            super.dispatchDraw(canvas);
+            f = 0.0f;
+            f2 = measuredHeight;
         } else {
-            ((sd8) td8Var.f70042j.m26060l()).getClass();
-            throw null;
+            od8Var.mo5507b(fArr);
+            canvas.save();
+            float f5 = 1.0f - interpolation;
+            float f6 = fArr[0] * f5;
+            float measuredHeight2 = (fArr[1] * f5) + (getMeasuredHeight() * interpolation);
+            canvas.clipRect(0.0f, f6, getMeasuredWidth(), measuredHeight2);
+            m22629a(canvas);
+            super.dispatchDraw(canvas);
+            canvas.restore();
+            f2 = measuredHeight2;
+            f = f6;
         }
-    }
-
-    @Override // p000.kcc
-    /* renamed from: u */
-    public final void mo6297u() {
+        qd8Var.mo24502d(canvas, 1.0f - interpolation, qd8Var.f62679o - getLeft(), qd8Var.f62680p - getTop(), f, f2);
     }
 }

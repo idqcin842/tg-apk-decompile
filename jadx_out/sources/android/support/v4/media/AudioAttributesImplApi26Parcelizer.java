@@ -1,16 +1,16 @@
 package android.support.v4.media;
 
 import androidx.media.AudioAttributesImplApi26;
-import p000.cac;
+import p000.aye;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class AudioAttributesImplApi26Parcelizer extends androidx.media.AudioAttributesImplApi26Parcelizer {
-    public static AudioAttributesImplApi26 read(cac cacVar) {
-        return androidx.media.AudioAttributesImplApi26Parcelizer.read(cacVar);
+    public static AudioAttributesImplApi26 read(aye ayeVar) {
+        return androidx.media.AudioAttributesImplApi26Parcelizer.read(ayeVar);
     }
 
-    public static void write(AudioAttributesImplApi26 audioAttributesImplApi26, cac cacVar) {
-        androidx.media.AudioAttributesImplApi26Parcelizer.write(audioAttributesImplApi26, cacVar);
+    public static void write(AudioAttributesImplApi26 audioAttributesImplApi26, aye ayeVar) {
+        androidx.media.AudioAttributesImplApi26Parcelizer.write(audioAttributesImplApi26, ayeVar);
     }
 }

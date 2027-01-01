@@ -1,6 +1,6 @@
 .class public final Lorg/telegram/messenger/voip/OpusDred;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -122,11 +122,11 @@
     return-void
 .end method
 
-.method public static synthetic d(Ljava/lang/String;Lzk7;[Lvk7;ILorg/telegram/tgnet/TLRPC$Document;II[Ljava/lang/Object;)V
+.method public static synthetic d(Ljava/lang/String;Lxm7;[Ltm7;ILorg/telegram/tgnet/TLRPC$Document;II[Ljava/lang/Object;)V
     .locals 0
 
     .line 1
-    invoke-static/range {p0 .. p7}, Lorg/telegram/messenger/voip/OpusDred;->lambda$loadDocument$11(Ljava/lang/String;Lzk7;[Lvk7;ILorg/telegram/tgnet/TLRPC$Document;II[Ljava/lang/Object;)V
+    invoke-static/range {p0 .. p7}, Lorg/telegram/messenger/voip/OpusDred;->lambda$loadDocument$11(Ljava/lang/String;Lxm7;[Ltm7;ILorg/telegram/tgnet/TLRPC$Document;II[Ljava/lang/Object;)V
 
     .line 2
     .line 3
@@ -138,7 +138,7 @@
     .locals 4
 
     .line 1
-    invoke-static {p0}, Le7c;->h(I)Le7c;
+    invoke-static {p0}, Lsue;->h(I)Lsue;
 
     .line 2
     .line 3
@@ -146,7 +146,7 @@
     move-result-object v0
 
     .line 5
-    invoke-virtual {v0}, Le7c;->o()Z
+    invoke-virtual {v0}, Lsue;->o()Z
 
     .line 6
     .line 7
@@ -166,7 +166,7 @@
 
     .line 14
     .line 15
-    invoke-static {p0, v0, v1}, Lxf4;->n(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0, v1}, Lhb4;->p(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 16
     .line 17
@@ -183,11 +183,11 @@
 
     .line 23
     :cond_0
-    new-instance v0, Lorg/telegram/tgnet/TLRPC$TL_messages_getVoipModels;
+    new-instance v0, Lkpd;
 
     .line 24
     .line 25
-    invoke-direct {v0}, Lorg/telegram/tgnet/TLRPC$TL_messages_getVoipModels;-><init>()V
+    invoke-direct {v0}, Lorg/telegram/tgnet/TLMethod;-><init>()V
 
     .line 26
     .line 27
@@ -195,7 +195,7 @@
     const/4 v1, 0x1
 
     .line 29
-    iput v1, v0, Lorg/telegram/tgnet/TLRPC$TL_messages_getVoipModels;->version:I
+    iput v1, v0, Lkpd;->version:I
 
     .line 30
     .line 31
@@ -207,19 +207,19 @@
     move-result-object v1
 
     .line 35
-    new-instance v2, Ldt0;
+    new-instance v2, Lst0;
 
     .line 36
     .line 37
     const/4 v3, 0x5
 
     .line 38
-    invoke-direct {v2, p0, v3}, Ldt0;-><init>(IB)V
+    invoke-direct {v2, p0, v3}, Lst0;-><init>(IB)V
 
     .line 39
     .line 40
     .line 41
-    invoke-virtual {v1, v0, v2}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/RequestDelegate;)I
+    invoke-virtual {v1, v0, v2}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLMethod;Lorg/telegram/tgnet/RequestDelegate;)I
 
     .line 42
     .line 43
@@ -384,7 +384,7 @@
     move-result-object p0
 
     .line 15
-    invoke-static {p0}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {p0}, Lu94;->d(Ljava/lang/String;)V
 
     .line 16
     .line 17
@@ -509,11 +509,11 @@
     return-object v1
 .end method
 
-.method public static synthetic g(Lzk7;[Lvk7;)V
+.method public static synthetic g(Lxm7;[Ltm7;)V
     .locals 0
 
     .line 1
-    invoke-static {p0, p1}, Lorg/telegram/messenger/voip/OpusDred;->lambda$loadDocument$12(Lzk7;[Lvk7;)V
+    invoke-static {p0, p1}, Lorg/telegram/messenger/voip/OpusDred;->lambda$loadDocument$12(Lxm7;[Ltm7;)V
 
     .line 2
     .line 3
@@ -525,7 +525,7 @@
     .locals 0
 
     .line 1
-    invoke-static {p0}, Ld97;->s1(I)Ld97;
+    invoke-static {p0}, Lra7;->w1(I)Lra7;
 
     .line 2
     .line 3
@@ -533,15 +533,15 @@
     move-result-object p0
 
     .line 5
-    iget-object p0, p0, Ld97;->n4:Lqr;
+    iget-object p0, p0, Lra7;->r4:Lks;
 
     .line 6
     .line 7
-    iget-object p0, p0, Lqr;->L:Lnp2;
+    iget-object p0, p0, Lks;->P:Ltp2;
 
     .line 8
     .line 9
-    invoke-virtual {p0}, Lnp2;->f()I
+    invoke-virtual {p0}, Ltp2;->f()I
 
     .line 10
     .line 11
@@ -580,7 +580,7 @@
     .locals 0
 
     .line 1
-    invoke-static {p0}, Ld97;->s1(I)Ld97;
+    invoke-static {p0}, Lra7;->w1(I)Lra7;
 
     .line 2
     .line 3
@@ -588,15 +588,15 @@
     move-result-object p0
 
     .line 5
-    iget-object p0, p0, Ld97;->n4:Lqr;
+    iget-object p0, p0, Lra7;->r4:Lks;
 
     .line 6
     .line 7
-    iget-object p0, p0, Lqr;->M:Lfp2;
+    iget-object p0, p0, Lks;->Q:Lkp2;
 
     .line 8
     .line 9
-    iget-boolean p0, p0, Lfp2;->f:Z
+    iget-boolean p0, p0, Lkp2;->f:Z
 
     .line 10
     .line 11
@@ -607,7 +607,7 @@
     .locals 0
 
     .line 1
-    invoke-static {p0}, Ld97;->s1(I)Ld97;
+    invoke-static {p0}, Lra7;->w1(I)Lra7;
 
     .line 2
     .line 3
@@ -615,15 +615,15 @@
     move-result-object p0
 
     .line 5
-    iget-object p0, p0, Ld97;->n4:Lqr;
+    iget-object p0, p0, Lra7;->r4:Lks;
 
     .line 6
     .line 7
-    iget-object p0, p0, Lqr;->N:Lfp2;
+    iget-object p0, p0, Lks;->R:Lkp2;
 
     .line 8
     .line 9
-    iget-boolean p0, p0, Lfp2;->f:Z
+    iget-boolean p0, p0, Lkp2;->f:Z
 
     .line 10
     .line 11
@@ -634,7 +634,7 @@
     .locals 1
 
     .line 1
-    invoke-static {}, Lgba;->o()I
+    invoke-static {}, Lgca;->o()I
 
     .line 2
     .line 3
@@ -948,7 +948,7 @@
     move-exception p0
 
     .line 69
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 70
     .line 71
@@ -1040,7 +1040,7 @@
     move-result-object v0
 
     .line 22
-    instance-of v0, v0, Lorg/telegram/tgnet/TLRPC$TL_voipModel;
+    instance-of v0, v0, Ljqc;
 
     .line 23
     .line 24
@@ -1060,11 +1060,11 @@
     move-result-object p0
 
     .line 32
-    check-cast p0, Lorg/telegram/tgnet/TLRPC$TL_voipModel;
+    check-cast p0, Ljqc;
 
     .line 33
     .line 34
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_voipModel;->document:Lorg/telegram/tgnet/TLRPC$Document;
+    iget-object p0, p0, Ljqc;->document:Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 35
     .line 36
@@ -1173,20 +1173,20 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lx25;
+    new-instance v0, Ls35;
 
     .line 2
     .line 3
-    const/16 v1, 0x15
+    const/16 v1, 0x17
 
     .line 4
     .line 5
-    invoke-direct {v0, p1, p2, p0, v1}, Lx25;-><init>(Ljava/lang/Object;Ljava/lang/Object;IB)V
+    invoke-direct {v0, p1, p2, p0, v1}, Ls35;-><init>(Ljava/lang/Object;Ljava/lang/Object;IB)V
 
     .line 6
     .line 7
     .line 8
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 9
     .line 10
@@ -1206,19 +1206,19 @@
     move-result p0
 
     .line 5
-    new-instance v0, Lyh3;
+    new-instance v0, Lyi3;
 
     .line 6
     .line 7
     const/4 v1, 0x4
 
     .line 8
-    invoke-direct {v0, v1, p0}, Lyh3;-><init>(BZ)V
+    invoke-direct {v0, v1, p0}, Lyi3;-><init>(BZ)V
 
     .line 9
     .line 10
     .line 11
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 12
     .line 13
@@ -1226,7 +1226,7 @@
     return-void
 .end method
 
-.method private static lambda$loadDocument$11(Ljava/lang/String;Lzk7;[Lvk7;ILorg/telegram/tgnet/TLRPC$Document;II[Ljava/lang/Object;)V
+.method private static lambda$loadDocument$11(Ljava/lang/String;Lxm7;[Ltm7;ILorg/telegram/tgnet/TLRPC$Document;II[Ljava/lang/Object;)V
     .locals 2
 
     .line 1
@@ -1263,11 +1263,11 @@
 
     .line 15
     .line 16
-    sget v1, Lzk7;->Z1:I
+    sget v1, Lxm7;->Z1:I
 
     .line 17
     .line 18
-    invoke-virtual {p1, p0, v1}, Lzk7;->n(Lvk7;I)V
+    invoke-virtual {p1, p0, v1}, Lxm7;->n(Ltm7;I)V
 
     .line 19
     .line 20
@@ -1276,11 +1276,11 @@
 
     .line 22
     .line 23
-    sget p2, Lzk7;->a2:I
+    sget p2, Lxm7;->a2:I
 
     .line 24
     .line 25
-    invoke-virtual {p1, p0, p2}, Lzk7;->n(Lvk7;I)V
+    invoke-virtual {p1, p0, p2}, Lxm7;->n(Ltm7;I)V
 
     .line 26
     .line 27
@@ -1329,7 +1329,7 @@
 
     .line 48
     :cond_1
-    invoke-static {p3}, Lb84;->H(I)Lb84;
+    invoke-static {p3}, Lq94;->I(I)Lq94;
 
     .line 49
     .line 50
@@ -1337,7 +1337,7 @@
     const/4 p0, 0x0
 
     .line 52
-    invoke-static {p4, p0, v0, v0}, Lb84;->L(Lorg/telegram/tgnet/TLObject;Ljava/lang/String;ZZ)Ljava/io/File;
+    invoke-static {p4, p0, v0, v0}, Lq94;->M(Lorg/telegram/tgnet/TLObject;Ljava/lang/String;ZZ)Ljava/io/File;
 
     .line 53
     .line 54
@@ -1346,23 +1346,23 @@
 
     .line 56
     :goto_0
-    sget-object p1, Lorg/telegram/messenger/Utilities;->e:Lhk3;
+    sget-object p1, Lorg/telegram/messenger/Utilities;->e:Lwl3;
 
     .line 57
     .line 58
-    new-instance p2, Lxi3;
+    new-instance p2, Ljk3;
 
     .line 59
     .line 60
     const/4 p3, 0x3
 
     .line 61
-    invoke-direct {p2, p0, p3}, Lxi3;-><init>(Ljava/io/File;B)V
+    invoke-direct {p2, p0, p3}, Ljk3;-><init>(Ljava/io/File;B)V
 
     .line 62
     .line 63
     .line 64
-    invoke-virtual {p1, p2}, Lhk3;->b(Ljava/lang/Runnable;)V
+    invoke-virtual {p1, p2}, Lwl3;->b(Ljava/lang/Runnable;)V
 
     .line 65
     .line 66
@@ -1371,7 +1371,7 @@
     return-void
 .end method
 
-.method private static lambda$loadDocument$12(Lzk7;[Lvk7;)V
+.method private static lambda$loadDocument$12(Lxm7;[Ltm7;)V
     .locals 3
 
     .line 1
@@ -1382,11 +1382,11 @@
 
     .line 3
     .line 4
-    sget v2, Lzk7;->Z1:I
+    sget v2, Lxm7;->Z1:I
 
     .line 5
     .line 6
-    invoke-virtual {p0, v1, v2}, Lzk7;->n(Lvk7;I)V
+    invoke-virtual {p0, v1, v2}, Lxm7;->n(Ltm7;I)V
 
     .line 7
     .line 8
@@ -1395,11 +1395,11 @@
 
     .line 10
     .line 11
-    sget v0, Lzk7;->a2:I
+    sget v0, Lxm7;->a2:I
 
     .line 12
     .line 13
-    invoke-virtual {p0, p1, v0}, Lzk7;->n(Lvk7;I)V
+    invoke-virtual {p0, p1, v0}, Lxm7;->n(Ltm7;I)V
 
     .line 14
     .line 15
@@ -1439,7 +1439,7 @@
 
     .line 14
     .line 15
-    invoke-static {p0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 16
     .line 17
@@ -1511,107 +1511,107 @@
 .end method
 
 .method private static synthetic lambda$prefetch$5(I)V
-    .locals 2
+    .locals 3
 
     .line 1
     sget-boolean v0, Lorg/telegram/messenger/voip/OpusDred;->checkedOnDisk:Z
 
     .line 2
     .line 3
-    if-nez v0, :cond_1
+    const/16 v1, 0xa
 
     .line 4
     .line 5
-    const/4 v0, 0x1
+    if-nez v0, :cond_1
 
     .line 6
-    sput-boolean v0, Lorg/telegram/messenger/voip/OpusDred;->checkedOnDisk:Z
-
     .line 7
+    const/4 v0, 0x1
+
     .line 8
-    invoke-static {}, Lorg/telegram/messenger/voip/OpusDred;->weightsFile()Ljava/io/File;
+    sput-boolean v0, Lorg/telegram/messenger/voip/OpusDred;->checkedOnDisk:Z
 
     .line 9
     .line 10
+    invoke-static {}, Lorg/telegram/messenger/voip/OpusDred;->weightsFile()Ljava/io/File;
+
     .line 11
+    .line 12
+    .line 13
     move-result-object v0
 
-    .line 12
+    .line 14
     invoke-static {v0}, Lorg/telegram/messenger/voip/OpusDred;->isSavedBlob(Ljava/io/File;)Z
 
-    .line 13
-    .line 14
     .line 15
-    move-result v1
-
     .line 16
-    if-nez v1, :cond_0
-
     .line 17
+    move-result v2
+
     .line 18
-    invoke-virtual {v0}, Ljava/io/File;->exists()Z
+    if-nez v2, :cond_0
 
     .line 19
     .line 20
+    invoke-virtual {v0}, Ljava/io/File;->exists()Z
+
     .line 21
-    move-result v1
-
     .line 22
-    if-eqz v1, :cond_1
-
     .line 23
+    move-result v2
+
     .line 24
-    invoke-static {v0}, Lorg/telegram/messenger/voip/OpusDred;->isTheBlob(Ljava/io/File;)Z
+    if-eqz v2, :cond_1
 
     .line 25
     .line 26
+    invoke-static {v0}, Lorg/telegram/messenger/voip/OpusDred;->isTheBlob(Ljava/io/File;)Z
+
     .line 27
-    move-result v1
-
     .line 28
-    if-eqz v1, :cond_1
-
     .line 29
+    move-result v2
+
     .line 30
-    invoke-static {v0}, Lorg/telegram/messenger/voip/OpusDred;->markSaved(Ljava/io/File;)Z
+    if-eqz v2, :cond_1
 
     .line 31
     .line 32
+    invoke-static {v0}, Lorg/telegram/messenger/voip/OpusDred;->markSaved(Ljava/io/File;)Z
+
     .line 33
-    move-result v1
-
     .line 34
-    if-eqz v1, :cond_1
-
     .line 35
+    move-result v2
+
     .line 36
-    :cond_0
-    invoke-virtual {v0}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
+    if-eqz v2, :cond_1
 
     .line 37
     .line 38
+    :cond_0
+    invoke-virtual {v0}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
+
     .line 39
+    .line 40
+    .line 41
     move-result-object p0
 
-    .line 40
-    sput-object p0, Lorg/telegram/messenger/voip/OpusDred;->verifiedPath:Ljava/lang/String;
-
-    .line 41
     .line 42
-    new-instance p0, Lwb6;
+    sput-object p0, Lorg/telegram/messenger/voip/OpusDred;->verifiedPath:Ljava/lang/String;
 
     .line 43
     .line 44
-    const/16 v0, 0xc
+    new-instance p0, Lcf6;
 
     .line 45
     .line 46
-    invoke-direct {p0, v0}, Lwb6;-><init>(B)V
+    invoke-direct {p0, v1}, Lcf6;-><init>(B)V
 
     .line 47
     .line 48
     .line 49
-    invoke-static {p0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 50
     .line 51
@@ -1620,24 +1620,20 @@
 
     .line 53
     :cond_1
-    new-instance v0, Let0;
+    new-instance v0, Ltt0;
 
     .line 54
     .line 55
-    const/16 v1, 0xa
+    invoke-direct {v0, p0, v1}, Ltt0;-><init>(IB)V
 
     .line 56
     .line 57
-    invoke-direct {v0, p0, v1}, Let0;-><init>(IB)V
-
     .line 58
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
+
     .line 59
     .line 60
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
-
     .line 61
-    .line 62
-    .line 63
     return-void
 .end method
 
@@ -1724,7 +1720,7 @@
 
     .line 38
     .line 39
-    new-instance v0, Let0;
+    new-instance v0, Ltt0;
 
     .line 40
     .line 41
@@ -1732,7 +1728,7 @@
 
     .line 42
     .line 43
-    invoke-direct {v0, v1, v2}, Let0;-><init>(IB)V
+    invoke-direct {v0, v1, v2}, Ltt0;-><init>(IB)V
 
     .line 44
     .line 45
@@ -1742,16 +1738,16 @@
     .line 47
     .line 48
     .line 49
-    invoke-static {v0, v1, v2}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    invoke-static {v0, v1, v2}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 50
     .line 51
     .line 52
-    sget-object v0, Lorg/telegram/messenger/Utilities;->e:Lhk3;
+    sget-object v0, Lorg/telegram/messenger/Utilities;->e:Lwl3;
 
     .line 53
     .line 54
-    new-instance v1, Let0;
+    new-instance v1, Ltt0;
 
     .line 55
     .line 56
@@ -1759,12 +1755,12 @@
 
     .line 57
     .line 58
-    invoke-direct {v1, p0, v2}, Let0;-><init>(IB)V
+    invoke-direct {v1, p0, v2}, Ltt0;-><init>(IB)V
 
     .line 59
     .line 60
     .line 61
-    invoke-virtual {v0, v1}, Lhk3;->b(Ljava/lang/Runnable;)V
+    invoke-virtual {v0, v1}, Lwl3;->b(Ljava/lang/Runnable;)V
 
     .line 62
     .line 63
@@ -1816,7 +1812,7 @@
 
     .line 18
     .line 19
-    invoke-static {p0}, Lnl;->r(Ljava/lang/Runnable;)V
+    invoke-static {p0}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 20
     .line 21
@@ -1859,7 +1855,7 @@
 
     .line 11
     .line 12
-    invoke-static {p0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 13
     .line 14
@@ -1911,7 +1907,7 @@
 
     .line 15
     .line 16
-    new-instance v1, Lcv6;
+    new-instance v1, Ltw6;
 
     .line 17
     .line 18
@@ -1922,7 +1918,7 @@
     move-object v5, p0
 
     .line 21
-    invoke-direct/range {v1 .. v6}, Lcv6;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct/range {v1 .. v6}, Ltw6;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 22
     .line 23
@@ -1934,14 +1930,14 @@
 
     .line 26
     .line 27
-    new-instance v0, Lf47;
+    new-instance v0, Lo57;
 
     .line 28
     .line 29
     const/4 v1, 0x1
 
     .line 30
-    invoke-direct {v0, v2, v3, v1}, Lf47;-><init>([Z[Ljava/lang/Runnable;B)V
+    invoke-direct {v0, v2, v3, v1}, Lo57;-><init>([Z[Ljava/lang/Runnable;B)V
 
     .line 31
     .line 32
@@ -1971,7 +1967,7 @@
 
     .line 45
     .line 46
-    invoke-static {p0, v0, v1}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    invoke-static {p0, v0, v1}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 47
     .line 48
@@ -1998,7 +1994,7 @@
     const/4 v0, 0x0
 
     .line 2
-    invoke-static {v0, p1}, Lb84;->s(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;)Ljava/lang/String;
+    invoke-static {v0, p1}, Lq94;->t(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;)Ljava/lang/String;
 
     .line 3
     .line 4
@@ -2006,7 +2002,7 @@
     move-result-object v2
 
     .line 6
-    invoke-static {p0}, Lzk7;->f(I)Lzk7;
+    invoke-static {p0}, Lxm7;->f(I)Lxm7;
 
     .line 7
     .line 8
@@ -2017,11 +2013,11 @@
     const/4 v7, 0x1
 
     .line 11
-    new-array v4, v7, [Lvk7;
+    new-array v4, v7, [Ltm7;
 
     .line 12
     .line 13
-    new-instance v1, Lnr7;
+    new-instance v1, Lut7;
 
     .line 14
     .line 15
@@ -2031,7 +2027,7 @@
     move-object v6, p1
 
     .line 17
-    invoke-direct/range {v1 .. v6}, Lnr7;-><init>(Ljava/lang/String;Lzk7;[Lvk7;ILorg/telegram/tgnet/TLRPC$Document;)V
+    invoke-direct/range {v1 .. v6}, Lut7;-><init>(Ljava/lang/String;Lxm7;[Ltm7;ILorg/telegram/tgnet/TLRPC$Document;)V
 
     .line 18
     .line 19
@@ -2043,11 +2039,11 @@
 
     .line 22
     .line 23
-    sget p1, Lzk7;->Z1:I
+    sget p1, Lxm7;->Z1:I
 
     .line 24
     .line 25
-    invoke-virtual {v3, v1, p1}, Lzk7;->a(Lvk7;I)V
+    invoke-virtual {v3, v1, p1}, Lxm7;->a(Ltm7;I)V
 
     .line 26
     .line 27
@@ -2056,20 +2052,20 @@
 
     .line 29
     .line 30
-    sget p1, Lzk7;->a2:I
+    sget p1, Lxm7;->a2:I
 
     .line 31
     .line 32
-    invoke-virtual {v3, p0, p1}, Lzk7;->a(Lvk7;I)V
+    invoke-virtual {v3, p0, p1}, Lxm7;->a(Ltm7;I)V
 
     .line 33
     .line 34
     .line 35
-    new-instance p0, Lnq7;
+    new-instance p0, Lys7;
 
     .line 36
     .line 37
-    invoke-direct {p0, v3, v4}, Lnq7;-><init>(Lzk7;[Lvk7;)V
+    invoke-direct {p0, v3, v4}, Lys7;-><init>(Lxm7;[Ltm7;)V
 
     .line 38
     .line 39
@@ -2078,7 +2074,7 @@
 
     .line 41
     .line 42
-    invoke-static {v5}, Lb84;->H(I)Lb84;
+    invoke-static {v5}, Lq94;->I(I)Lq94;
 
     .line 43
     .line 44
@@ -2089,7 +2085,7 @@
     const/4 p1, 0x3
 
     .line 47
-    invoke-virtual {p0, v6, v0, p1, v7}, Lb84;->Z(Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/Object;II)V
+    invoke-virtual {p0, v6, v0, p1, v7}, Lq94;->a0(Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/Object;II)V
 
     .line 48
     .line 49
@@ -2216,7 +2212,7 @@
 
     .line 10
     .line 11
-    new-instance v0, Let0;
+    new-instance v0, Ltt0;
 
     .line 12
     .line 13
@@ -2224,12 +2220,12 @@
 
     .line 14
     .line 15
-    invoke-direct {v0, p0, v1}, Let0;-><init>(IB)V
+    invoke-direct {v0, p0, v1}, Ltt0;-><init>(IB)V
 
     .line 16
     .line 17
     .line 18
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 19
     .line 20
@@ -2242,7 +2238,7 @@
     .locals 1
 
     .line 1
-    invoke-static {}, Ld97;->e1()Landroid/content/SharedPreferences;
+    invoke-static {}, Lra7;->g1()Landroid/content/SharedPreferences;
 
     .line 2
     .line 3
@@ -2566,7 +2562,7 @@
     move-exception p0
 
     .line 137
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 138
     .line 139
@@ -2707,19 +2703,19 @@
     .line 16
     .line 17
     .line 18
-    new-instance p0, Loq2;
+    new-instance p0, Lpq2;
 
     .line 19
     .line 20
     const/4 v0, 0x3
 
     .line 21
-    invoke-direct {p0, p1, v0}, Loq2;-><init>(Ljava/lang/Runnable;B)V
+    invoke-direct {p0, p1, v0}, Lpq2;-><init>(Ljava/lang/Runnable;B)V
 
     .line 22
     .line 23
     .line 24
-    invoke-static {p0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 25
     .line 26

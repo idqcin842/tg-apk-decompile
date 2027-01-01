@@ -1,246 +1,294 @@
 .class public final synthetic Lrn6;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lorg/telegram/tgnet/RequestDelegate;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Lho6;
+.field public final synthetic a:B
 
-.field public final synthetic b:J
+.field public final synthetic b:Ldq6;
 
-.field public final synthetic c:I
+.field public final synthetic c:Lgd7;
 
-.field public final synthetic d:B
-
-.field public final synthetic e:I
-
-.field public final synthetic f:I
-
-.field public final synthetic g:J
-
-.field public final synthetic h:I
-
-.field public final synthetic i:I
+.field public final synthetic d:Lorg/telegram/tgnet/TLRPC$Message;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lho6;JIIIIJIZI)V
-    .locals 0
+.method public synthetic constructor <init>(Ldq6;Lgd7;Lorg/telegram/tgnet/TLRPC$Message;)V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v0, 0x1
 
     .line 2
+    iput-byte v0, p0, Lrn6;->a:B
+
     .line 3
     .line 4
-    iput-object p1, p0, Lrn6;->a:Lho6;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
     .line 6
-    iput-wide p2, p0, Lrn6;->b:J
-
     .line 7
+    iput-object p1, p0, Lrn6;->b:Ldq6;
+
     .line 8
-    iput p4, p0, Lrn6;->c:I
-
     .line 9
+    iput-object p2, p0, Lrn6;->c:Lgd7;
+
     .line 10
-    iput-byte p5, p0, Lrn6;->d:B
-
     .line 11
+    iput-object p3, p0, Lrn6;->d:Lorg/telegram/tgnet/TLRPC$Message;
+
     .line 12
-    iput p6, p0, Lrn6;->e:I
-
     .line 13
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Ldq6;Lorg/telegram/tgnet/TLRPC$Message;Lgd7;)V
+    .locals 1
+
     .line 14
-    iput p7, p0, Lrn6;->f:I
+    const/4 v0, 0x0
 
-    .line 15
-    .line 16
-    iput-wide p8, p0, Lrn6;->g:J
+    iput-byte v0, p0, Lrn6;->a:B
 
-    .line 17
-    .line 18
-    iput p10, p0, Lrn6;->h:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 19
-    .line 20
-    iput p12, p0, Lrn6;->i:I
+    iput-object p1, p0, Lrn6;->b:Ldq6;
 
-    .line 21
-    .line 22
+    iput-object p2, p0, Lrn6;->d:Lorg/telegram/tgnet/TLRPC$Message;
+
+    iput-object p3, p0, Lrn6;->c:Lgd7;
+
     return-void
 .end method
 
 
 # virtual methods
-.method public final run(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
-    .locals 16
+.method public final run()V
+    .locals 13
 
     .line 1
-    move-object/from16 v0, p0
+    iget-byte v0, p0, Lrn6;->a:B
 
     .line 2
     .line 3
-    if-nez p2, :cond_2
+    const/4 v1, 0x1
 
     .line 4
+    const/4 v2, 0x0
+
     .line 5
-    move-object/from16 v1, p1
+    const/4 v3, 0x2
 
     .line 6
+    const/16 v4, 0x48
+
     .line 7
-    check-cast v1, Lorg/telegram/tgnet/TLRPC$messages_Messages;
-
     .line 8
+    iget-object v5, p0, Lrn6;->d:Lorg/telegram/tgnet/TLRPC$Message;
+
     .line 9
-    iget-object v2, v0, Lrn6;->a:Lho6;
-
     .line 10
-    .line 11
-    invoke-virtual {v2}, Ldd0;->getMessagesController()Ld97;
+    iget-object v6, p0, Lrn6;->c:Lgd7;
 
+    .line 11
     .line 12
+    iget-object p0, p0, Lrn6;->b:Ldq6;
+
     .line 13
     .line 14
-    move-result-object v3
+    packed-switch v0, :pswitch_data_0
 
     .line 15
-    iget-object v4, v1, Lorg/telegram/tgnet/TLRPC$messages_Messages;->messages:Ljava/util/ArrayList;
-
     .line 16
     .line 17
-    iget-wide v5, v0, Lrn6;->b:J
+    iget-object v0, p0, Ldq6;->E1:Ljg6;
 
     .line 18
     .line 19
-    invoke-virtual {v3, v4, v5, v6}, Ld97;->q4(Ljava/util/ArrayList;J)V
+    iget-object v7, p0, Ldq6;->D1:Ljava/util/HashMap;
 
     .line 20
     .line 21
-    .line 22
-    iget-object v3, v1, Lorg/telegram/tgnet/TLRPC$messages_Messages;->messages:Ljava/util/ArrayList;
+    invoke-virtual {v7, v6}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 22
     .line 23
     .line 24
-    move-object v4, v3
+    move-result-object v8
 
     .line 25
-    move-wide v14, v5
+    check-cast v8, Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 26
-    move-object v5, v2
-
     .line 27
-    move-wide v2, v14
+    invoke-virtual {v7, v6, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 28
-    iget v6, v0, Lrn6;->c:I
-
     .line 29
     .line 30
-    const/4 v7, 0x0
+    iget-object v7, p0, Ldq6;->C1:Ljg6;
 
     .line 31
-    const/4 v8, 0x1
-
     .line 32
-    if-eqz v6, :cond_0
+    iget-wide v9, v6, Lgd7;->a:J
 
     .line 33
     .line 34
-    invoke-virtual {v4}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {v7, v9, v10}, Ljg6;->f(J)Ljava/lang/Object;
 
     .line 35
     .line 36
     .line 37
-    move-result v4
+    move-result-object v9
 
     .line 38
-    if-gt v4, v8, :cond_1
+    check-cast v9, Ljava/util/ArrayList;
 
     .line 39
     .line 40
-    goto :goto_0
+    if-nez v9, :cond_0
 
     .line 41
-    :cond_0
-    invoke-virtual {v4}, Ljava/util/ArrayList;->size()I
-
     .line 42
+    new-instance v9, Ljava/util/ArrayList;
+
     .line 43
     .line 44
-    move-result v4
+    invoke-direct {v9}, Ljava/util/ArrayList;-><init>()V
 
     .line 45
-    if-nez v4, :cond_1
-
     .line 46
     .line 47
-    :goto_0
-    move v7, v8
+    :cond_0
+    invoke-virtual {v9, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 48
-    :cond_1
-    move v12, v7
-
     .line 49
-    const/4 v10, 0x0
-
     .line 50
-    iget-byte v4, v0, Lrn6;->d:B
+    iget-wide v10, v6, Lgd7;->a:J
 
     .line 51
     .line 52
-    move-object v7, v5
+    invoke-virtual {v7, v10, v11, v9}, Ljg6;->k(JLjava/lang/Object;)V
 
     .line 53
-    iget v5, v0, Lrn6;->e:I
-
     .line 54
     .line 55
-    move-object v8, v7
+    invoke-static {v5}, Lh27;->w0(Lorg/telegram/tgnet/TLRPC$Message;)J
 
     .line 56
-    iget v7, v0, Lrn6;->f:I
-
     .line 57
     .line 58
-    move-object v11, v8
+    move-result-wide v9
 
     .line 59
-    iget-wide v8, v0, Lrn6;->g:J
+    const-wide/16 v11, 0x0
 
     .line 60
     .line 61
-    move-object v13, v11
+    cmp-long v7, v9, v11
 
     .line 62
-    iget v11, v0, Lrn6;->h:I
-
     .line 63
+    if-nez v7, :cond_2
+
     .line 64
-    iget v0, v0, Lrn6;->i:I
-
     .line 65
-    .line 66
-    move-object v14, v13
+    if-eqz v8, :cond_1
 
+    .line 66
     .line 67
-    move v13, v0
+    iget v7, v8, Lorg/telegram/tgnet/TLRPC$Message;->id:I
 
     .line 68
-    move-object v0, v14
-
     .line 69
-    invoke-virtual/range {v0 .. v13}, Lho6;->w1(Lorg/telegram/tgnet/TLRPC$messages_Messages;JIIIIJIIZI)V
+    int-to-long v7, v7
 
     .line 70
+    invoke-virtual {v0, v7, v8}, Ljg6;->e(J)V
+
     .line 71
     .line 72
+    .line 73
+    :cond_1
+    iget v7, v5, Lorg/telegram/tgnet/TLRPC$Message;->id:I
+
+    .line 74
+    .line 75
+    int-to-long v7, v7
+
+    .line 76
+    invoke-virtual {v0, v7, v8, v6}, Ljg6;->k(JLjava/lang/Object;)V
+
+    .line 77
+    .line 78
+    .line 79
     :cond_2
+    invoke-virtual {p0}, Lyd0;->getNotificationCenter()Lxm7;
+
+    .line 80
+    .line 81
+    .line 82
+    move-result-object p0
+
+    .line 83
+    new-array v0, v3, [Ljava/lang/Object;
+
+    .line 84
+    .line 85
+    aput-object v5, v0, v2
+
+    .line 86
+    .line 87
+    aput-object v6, v0, v1
+
+    .line 88
+    .line 89
+    invoke-virtual {p0, v4, v0}, Lxm7;->k(I[Ljava/lang/Object;)V
+
+    .line 90
+    .line 91
+    .line 92
     return-void
+
+    .line 93
+    :pswitch_0
+    invoke-virtual {p0}, Lyd0;->getNotificationCenter()Lxm7;
+
+    .line 94
+    .line 95
+    .line 96
+    move-result-object p0
+
+    .line 97
+    new-array v0, v3, [Ljava/lang/Object;
+
+    .line 98
+    .line 99
+    aput-object v5, v0, v2
+
+    .line 100
+    .line 101
+    aput-object v6, v0, v1
+
+    .line 102
+    .line 103
+    invoke-virtual {p0, v4, v0}, Lxm7;->k(I[Ljava/lang/Object;)V
+
+    .line 104
+    .line 105
+    .line 106
+    return-void
+
+    .line 107
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

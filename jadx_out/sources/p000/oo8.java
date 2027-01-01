@@ -1,37 +1,42 @@
 package p000;
 
+import android.graphics.RectF;
+import android.view.View;
 import org.telegram.p006ui.ProfileActivity;
-import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class oo8 implements xa2 {
+public final /* synthetic */ class oo8 implements View.OnClickListener {
 
     /* renamed from: a */
-    public final /* synthetic */ gf3 f49630a;
+    public final /* synthetic */ byte f51401a;
 
     /* renamed from: b */
-    public final /* synthetic */ po8 f49631b;
+    public final /* synthetic */ ProfileActivity f51402b;
 
-    public oo8(po8 po8Var, gf3 gf3Var) {
-        this.f49631b = po8Var;
-        this.f49630a = gf3Var;
+    /* renamed from: c */
+    public final /* synthetic */ String f51403c;
+
+    public /* synthetic */ oo8(ProfileActivity profileActivity, String str, byte b) {
+        this.f51401a = b;
+        this.f51402b = profileActivity;
+        this.f51403c = str;
     }
 
-    @Override // p000.xa2
-    /* renamed from: b */
-    public final void mo11022b(int i, TLRPC.TL_chatAdminRights tL_chatAdminRights, TLRPC.TL_chatBannedRights tL_chatBannedRights, String str) {
-        ProfileActivity profileActivity = this.f49631b.f57637b;
-        profileActivity.f53646N1 = true;
-        this.f49630a.removeSelfFromStack();
-        zk7 notificationCenter = profileActivity.getNotificationCenter();
-        int i2 = zk7.f90784r;
-        notificationCenter.m32476n(profileActivity, i2);
-        profileActivity.getNotificationCenter().m32473k(i2, new Object[0]);
-    }
-
-    @Override // p000.xa2
-    /* renamed from: a */
-    public final void mo11021a(TLRPC.User user) {
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        byte b = this.f51401a;
+        String str = this.f51403c;
+        ProfileActivity profileActivity = this.f51402b;
+        switch (b) {
+            case 0:
+                RectF rectF = ProfileActivity.f55423o7;
+                by0.m2904u(profileActivity.getParentActivity(), "https://" + profileActivity.getMessagesController().f65421S2 + "/nft/" + str);
+                break;
+            default:
+                RectF rectF2 = ProfileActivity.f55423o7;
+                by0.m2904u(profileActivity.getParentActivity(), "https://" + profileActivity.getMessagesController().f65421S2 + "/nft/" + str);
+                break;
+        }
     }
 }

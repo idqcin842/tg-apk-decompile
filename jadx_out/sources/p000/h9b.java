@@ -1,18 +1,55 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class h9b implements ca0 {
+import android.graphics.Paint;
+import android.view.View;
+import org.telegram.messenger.ImageReceiver;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class h9b {
 
     /* renamed from: a */
-    public final String f26341a;
+    public View f26249a;
 
-    public h9b(String str) {
-        this.f26341a = str;
-    }
+    /* renamed from: b */
+    public ImageReceiver f26250b;
 
-    @Override // p000.ca0
-    public final int getType() {
-        return 1852994675;
-    }
+    /* renamed from: c */
+    public ImageReceiver f26251c;
+
+    /* renamed from: d */
+    public z09 f26252d;
+
+    /* renamed from: e */
+    public f9b f26253e;
+
+    /* renamed from: f */
+    public e9b f26254f;
+
+    /* renamed from: g */
+    public View f26255g;
+
+    /* renamed from: h */
+    public float f26256h;
+
+    /* renamed from: i */
+    public float f26257i;
+
+    /* renamed from: j */
+    public Paint f26258j;
+
+    /* renamed from: k */
+    public float f26259k;
+
+    /* renamed from: l */
+    public ImageReceiver f26260l;
+
+    /* renamed from: m */
+    public h3b f26261m;
+
+    /* renamed from: n */
+    public boolean f26262n;
+
+    /* renamed from: o */
+    public int f26263o;
 }

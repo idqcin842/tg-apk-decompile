@@ -1,55 +1,38 @@
 package p000;
 
-import android.net.ConnectivityManager;
-import android.net.LinkProperties;
-import android.net.Network;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class qod extends ConnectivityManager.NetworkCallback {
+public final class qod extends TLMethod {
+    private int flags;
+    public ArrayList<gub> ids = new ArrayList<>();
+    public gub parent_peer;
 
-    /* renamed from: a */
-    public final /* synthetic */ xod f60352a;
-
-    public qod(xod xodVar) {
-        this.f60352a = xodVar;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return z1d.m33392a(inputSerializedData, i, z);
     }
 
-    @Override // android.net.ConnectivityManager.NetworkCallback
-    public final void onLinkPropertiesChanged(Network network, LinkProperties linkProperties) {
-        this.f60352a.m30895a(network, linkProperties);
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.getSavedDialogsByID";
     }
 
-    @Override // android.net.ConnectivityManager.NetworkCallback
-    public final void onLost(Network network) {
-        xod xodVar = this.f60352a;
-        synchronized (xodVar.f84518h) {
-            if (xodVar.f84514d == null || xodVar.f84515e == null) {
-                return;
-            }
-            xod.f84510j.m14717b("the network is lost", new Object[0]);
-            if (xodVar.f84515e.remove(network)) {
-                xodVar.f84514d.remove(network);
-            }
-            xodVar.m30896b();
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1869585558);
+        int flag = TLObject.setFlag(this.flags, 2, this.parent_peer != null);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.parent_peer.serializeToStream(outputSerializedData);
         }
-    }
-
-    @Override // android.net.ConnectivityManager.NetworkCallback
-    public final void onUnavailable() {
-        xod xodVar = this.f60352a;
-        synchronized (xodVar.f84518h) {
-            if (xodVar.f84514d == null || xodVar.f84515e == null) {
-                return;
-            }
-            xod.f84510j.m14717b("all networks are unavailable.", new Object[0]);
-            xodVar.f84514d.clear();
-            xodVar.f84515e.clear();
-            xodVar.m30896b();
-        }
-    }
-
-    @Override // android.net.ConnectivityManager.NetworkCallback
-    public final void onAvailable(Network network) {
+        Vector.serialize(outputSerializedData, this.ids);
     }
 }

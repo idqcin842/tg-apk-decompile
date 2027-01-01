@@ -1,22 +1,33 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class tee implements lo7 {
-
-    /* renamed from: a */
-    public static final tee f70110a = new tee();
-
-    static {
-        eqb.m6874x(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, new yjd(1)), 2)), 3)), 4)), 5)), 6)));
+public enum tee extends mge {
+    public tee() {
+        super("ScriptDataDoubleEscapedDash", 29);
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    @Override // p000.mge
+    /* renamed from: c */
+    public final void mo649c(wde wdeVar, qh1 qh1Var) {
+        char m24817d = qh1Var.m24817d();
+        ree reeVar = mge.f43856V;
+        if (m24817d == 0) {
+            wdeVar.m31005m(this);
+            wdeVar.m30998f((char) 65533);
+            wdeVar.f82666c = reeVar;
+        } else if (m24817d == '-') {
+            wdeVar.m30998f(m24817d);
+            wdeVar.f82666c = mge.f43858X;
+        } else if (m24817d == '<') {
+            wdeVar.m30998f(m24817d);
+            wdeVar.f82666c = mge.f43859Y;
+        } else if (m24817d != 65535) {
+            wdeVar.m30998f(m24817d);
+            wdeVar.f82666c = reeVar;
+        } else {
+            wdeVar.m31004l(this);
+            wdeVar.f82666c = mge.f43861a;
         }
-        throw null;
     }
 }

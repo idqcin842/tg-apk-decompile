@@ -1,33 +1,47 @@
 package p000;
 
-import java.util.concurrent.ThreadFactory;
+import java.nio.ByteBuffer;
+import java.util.ArrayList;
+import java.util.List;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class wo2 implements ThreadFactory {
+public final class wo2 extends AbstractC0267e2 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f81095a;
+    /* renamed from: f */
+    public static final /* synthetic */ ld4 f83395f;
 
-    /* renamed from: b */
-    public final /* synthetic */ String f81096b;
+    /* renamed from: e */
+    public List f83396e;
 
-    public /* synthetic */ wo2(String str, byte b) {
-        this.f81095a = b;
-        this.f81096b = str;
+    static {
+        p54 p54Var = new p54(wo2.class, "CompositionTimeToSample.java");
+        p54Var.m22410e(p54Var.m22409d("getEntries", "com.coremedia.iso.boxes.CompositionTimeToSample", "", "", "java.util.List"));
+        f83395f = p54Var.m22410e(p54Var.m22409d("setEntries", "com.coremedia.iso.boxes.CompositionTimeToSample", "java.util.List", "entries", "void"));
     }
 
-    @Override // java.util.concurrent.ThreadFactory
-    public final Thread newThread(Runnable runnable) {
-        byte b = this.f81095a;
-        String str = this.f81096b;
-        switch (b) {
-            case 0:
-                Thread thread = new Thread(runnable, str);
-                thread.setPriority(10);
-                return thread;
-            default:
-                return new Thread(runnable, str);
+    @Override // p000.AbstractC0267e2, p000.AbstractC1667w1
+    public final void _parseDetails(ByteBuffer byteBuffer) {
+        m5664f(byteBuffer);
+        int m6038a = ehg.m6038a(dbh.m4760g(byteBuffer));
+        this.f83396e = new ArrayList(m6038a);
+        for (int i = 0; i < m6038a; i++) {
+            this.f83396e.add(new vo2(ehg.m6038a(dbh.m4760g(byteBuffer)), byteBuffer.getInt()));
         }
+    }
+
+    @Override // p000.AbstractC0267e2, p000.AbstractC1667w1
+    public final void getContent(ByteBuffer byteBuffer) {
+        m5667i(byteBuffer);
+        byteBuffer.putInt(this.f83396e.size());
+        for (vo2 vo2Var : this.f83396e) {
+            byteBuffer.putInt(vo2Var.f79514a);
+            byteBuffer.putInt(vo2Var.f79515b);
+        }
+    }
+
+    @Override // p000.AbstractC1667w1
+    public final long getContentSize() {
+        return (this.f83396e.size() << 3) + 8;
     }
 }

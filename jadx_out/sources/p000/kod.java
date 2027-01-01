@@ -1,49 +1,32 @@
 package p000;
 
-import android.graphics.Bitmap;
-import android.os.Parcel;
-import android.os.RemoteException;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class kod {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class kod extends TLMethod {
+    public long hash;
+    public int limit;
+    public gub peer;
 
-    /* renamed from: a */
-    public static die f37311a;
-
-    /* renamed from: a */
-    public static ak9 m14263a(Bitmap bitmap) {
-        try {
-            die dieVar = f37311a;
-            vqe.m27775i(dieVar, "IBitmapDescriptorFactory is not initialized");
-            j6e j6eVar = (j6e) dieVar;
-            Parcel m24014R = j6eVar.m24014R();
-            phd.m21848b(m24014R, bitmap);
-            Parcel m24013Q = j6eVar.m24013Q(m24014R, 6);
-            nh5 m16903T = no7.m16903T(m24013Q.readStrongBinder());
-            m24013Q.recycle();
-            return new ak9(m16903T);
-        } catch (RemoteException e) {
-            p0d.m21371i(e);
-            return null;
-        }
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return h1d.TLdeserialize(inputSerializedData, i, z);
     }
 
-    /* renamed from: b */
-    public static ak9 m14264b(int i) {
-        try {
-            die dieVar = f37311a;
-            vqe.m27775i(dieVar, "IBitmapDescriptorFactory is not initialized");
-            j6e j6eVar = (j6e) dieVar;
-            Parcel m24014R = j6eVar.m24014R();
-            m24014R.writeInt(i);
-            Parcel m24013Q = j6eVar.m24013Q(m24014R, 1);
-            nh5 m16903T = no7.m16903T(m24013Q.readStrongBinder());
-            m24013Q.recycle();
-            return new ak9(m16903T);
-        } catch (RemoteException e) {
-            p0d.m21371i(e);
-            return null;
-        }
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.getRecentLocations";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1881817312);
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.limit);
+        outputSerializedData.writeInt64(this.hash);
     }
 }

@@ -11,7 +11,7 @@ import p003j$.util.Collection;
 import p003j$.util.stream.AbstractC0876w3;
 import p003j$.util.stream.Stream;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.s */
 /* loaded from: classes4.dex */
 public final class C0649s extends C0918v {
@@ -20,7 +20,7 @@ public final class C0649s extends C0918v {
     @Override // p003j$.util.C0634n, java.util.Collection
     public final boolean contains(Object obj) {
         if (obj instanceof Map.Entry) {
-            return this.f32228a.contains(new C0643q((Map.Entry) obj));
+            return this.f32250a.contains(new C0643q((Map.Entry) obj));
         }
         return false;
     }
@@ -45,7 +45,7 @@ public final class C0649s extends C0918v {
             return false;
         }
         Set set = (Set) obj;
-        if (set.size() != this.f32228a.size()) {
+        if (set.size() != this.f32250a.size()) {
             return false;
         }
         return containsAll(set);
@@ -54,7 +54,7 @@ public final class C0649s extends C0918v {
     @Override // p003j$.util.C0634n, java.lang.Iterable, p003j$.util.Collection
     public final void forEach(Consumer consumer) {
         Objects.requireNonNull(consumer);
-        Collection.EL.m12590a(this.f32228a, new C0552v((byte) 1, consumer));
+        Collection.EL.m12538a(this.f32250a, new C0552v((byte) 1, consumer));
     }
 
     @Override // p003j$.util.C0634n, java.util.Collection, java.lang.Iterable
@@ -64,22 +64,22 @@ public final class C0649s extends C0918v {
 
     @Override // p003j$.util.C0634n, java.util.Collection, p003j$.util.Collection
     public final Stream parallelStream() {
-        return AbstractC0876w3.m12827a0(spliterator(), true);
+        return AbstractC0876w3.m12775a0(spliterator(), true);
     }
 
-    @Override // p003j$.util.C0634n, java.util.Collection, java.lang.Iterable, p003j$.util.Collection, java.util.Set
+    @Override // p003j$.util.C0634n, java.util.Collection, java.lang.Iterable, p003j$.util.Collection
     public final Spliterator spliterator() {
-        return new C0646r(Collection.EL.m12592c(this.f32228a));
+        return new C0646r(Collection.EL.m12540c(this.f32250a));
     }
 
     @Override // p003j$.util.C0634n, java.util.Collection, p003j$.util.Collection
     public final Stream stream() {
-        return AbstractC0876w3.m12827a0(spliterator(), false);
+        return AbstractC0876w3.m12775a0(spliterator(), false);
     }
 
     @Override // p003j$.util.C0634n, java.util.Collection
     public final Object[] toArray(Object[] objArr) {
-        Object[] array = this.f32228a.toArray(objArr.length == 0 ? objArr : Arrays.copyOf(objArr, 0));
+        Object[] array = this.f32250a.toArray(objArr.length == 0 ? objArr : Arrays.copyOf(objArr, 0));
         for (int i = 0; i < array.length; i++) {
             array[i] = new C0643q((Map.Entry) array[i]);
         }
@@ -95,7 +95,7 @@ public final class C0649s extends C0918v {
 
     @Override // p003j$.util.C0634n, java.util.Collection
     public final Object[] toArray() {
-        Object[] array = this.f32228a.toArray();
+        Object[] array = this.f32250a.toArray();
         for (int i = 0; i < array.length; i++) {
             array[i] = new C0643q((Map.Entry) array[i]);
         }

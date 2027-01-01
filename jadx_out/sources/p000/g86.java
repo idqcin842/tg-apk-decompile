@@ -1,178 +1,134 @@
 package p000;
 
-import android.animation.AnimatorSet;
-import android.animation.ObjectAnimator;
-import android.content.Intent;
-import android.graphics.PorterDuff;
-import android.location.Location;
-import android.net.Uri;
-import android.util.Property;
-import android.view.MotionEvent;
-import android.view.View;
-import android.widget.ImageView;
-import org.telegram.messenger.AbstractApplicationC1159a;
+import java.util.ArrayList;
+import org.telegram.tgnet.ConnectionsManager;
+import org.telegram.tgnet.RequestDelegate;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class g86 implements mg5, cg5, InterfaceC1423pd, og5, zd0 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class g86 implements RequestDelegate {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f20778a;
+    public final /* synthetic */ byte f20631a;
 
     /* renamed from: b */
-    public final /* synthetic */ y86 f20779b;
+    public final /* synthetic */ h86 f20632b;
 
-    public /* synthetic */ g86(y86 y86Var, byte b) {
-        this.f20778a = b;
-        this.f20779b = y86Var;
-    }
-
-    @Override // p000.mg5
-    /* renamed from: a */
-    public final boolean mo8443a(MotionEvent motionEvent, dx4 dx4Var) {
-        MotionEvent motionEvent2;
-        Location location;
-        byte b = this.f20778a;
-        y86 y86Var = this.f20779b;
-        switch (b) {
-            case 0:
-                y86Var.m31341D0();
-                if (y86Var.f86329K != 0.0f) {
-                    motionEvent = MotionEvent.obtain(motionEvent);
-                    motionEvent.offsetLocation(0.0f, (-y86Var.f86329K) / 2.0f);
-                    motionEvent2 = motionEvent;
-                } else {
-                    motionEvent2 = null;
-                }
-                boolean booleanValue = dx4Var.m5983a(motionEvent).booleanValue();
-                if (motionEvent2 != null) {
-                    motionEvent2.recycle();
-                }
-                return booleanValue;
-            default:
-                if (y86Var.f86328J0 == null && y86Var.f86324H0 == null) {
-                    if (motionEvent.getAction() == 0) {
-                        AnimatorSet animatorSet = y86Var.f86386s0;
-                        if (animatorSet != null) {
-                            animatorSet.cancel();
-                        }
-                        AnimatorSet animatorSet2 = new AnimatorSet();
-                        y86Var.f86386s0 = animatorSet2;
-                        animatorSet2.setDuration(200L);
-                        y86Var.f86386s0.playTogether(ObjectAnimator.ofFloat(y86Var.f86349U, (Property<View, Float>) View.TRANSLATION_Y, y86Var.f86314B0 - AbstractC1097nl.m16645M(10.0f)));
-                        y86Var.f86386s0.start();
-                    } else if (motionEvent.getAction() == 1) {
-                        AnimatorSet animatorSet3 = y86Var.f86386s0;
-                        if (animatorSet3 != null) {
-                            animatorSet3.cancel();
-                        }
-                        y86Var.f86329K = 0.0f;
-                        AnimatorSet animatorSet4 = new AnimatorSet();
-                        y86Var.f86386s0 = animatorSet4;
-                        animatorSet4.setDuration(200L);
-                        y86Var.f86386s0.playTogether(ObjectAnimator.ofFloat(y86Var.f86349U, (Property<View, Float>) View.TRANSLATION_Y, y86Var.f86314B0));
-                        y86Var.f86386s0.start();
-                        y86Var.f86341Q.m32146H();
-                    }
-                    if (motionEvent.getAction() == 2) {
-                        if (!y86Var.f86330K0) {
-                            ImageView imageView = y86Var.f86358a;
-                            int i = gkb.f23897jj;
-                            elb.m6717r(imageView, i, y86Var.getResourceProvider(), PorterDuff.Mode.MULTIPLY);
-                            y86Var.f86358a.setTag(Integer.valueOf(i));
-                            y86Var.f86330K0 = true;
-                        }
-                        ax4 ax4Var = y86Var.f86319F;
-                        if (ax4Var != null && (location = y86Var.f86313A0) != null) {
-                            location.setLatitude(((ng5) ax4Var.m1977d().f46976b).f45646a);
-                            y86Var.f86313A0.setLongitude(((ng5) y86Var.f86319F.m1977d().f46976b).f45647b);
-                        }
-                        y86Var.f86341Q.m32149L(y86Var.f86313A0);
-                    }
-                }
-                return dx4Var.m5983a(motionEvent).booleanValue();
-        }
-    }
-
-    @Override // p000.zd0
-    /* renamed from: b */
-    public final void mo8444b() {
-        y86 y86Var = this.f20779b;
-        y86Var.f86391w0 = false;
-        y86Var.m31352O0();
-    }
-
-    @Override // p000.og5
     /* renamed from: c */
-    public final void mo8445c(int i) {
-        View childAt;
-        y86 y86Var = this.f20779b;
-        byte b = y86Var.f86336N0;
-        if (i == 1) {
-            y86Var.f86382q0 = -1L;
-            if (y86Var.f86384r0) {
-                y86Var.f86384r0 = false;
-                y86Var.m31355R0();
-            }
-            if (y86Var.f86335N) {
-                return;
-            }
-            if ((b == 0 || b == 1) && y86Var.f86343R.getChildCount() > 0 && (childAt = y86Var.f86343R.getChildAt(0)) != null) {
-                C1553su c1553su = y86Var.f86343R;
-                View m1551G = c1553su.m1551G(childAt);
-                j59 m1563U = m1551G == null ? null : c1553su.m1563U(m1551G);
-                if (m1563U == null || m1563U.m13006b() != 0) {
-                    return;
-                }
-                int m16645M = b == 0 ? 0 : AbstractC1097nl.m16645M(66.0f);
-                int top = childAt.getTop();
-                if (top < (-m16645M)) {
-                    nu5 m1977d = y86Var.f86319F.m1977d();
-                    y86Var.f86325I = ((sze) AbstractApplicationC1159a.m18181i()).newCameraUpdateLatLngZoom((ng5) m1977d.f46976b, m1977d.f46977c);
-                    y86Var.f86343R.m1540A0(0, top + m16645M, null);
-                }
-            }
-        }
+    public final /* synthetic */ int f20633c;
+
+    public /* synthetic */ g86(h86 h86Var, int i, byte b) {
+        this.f20631a = b;
+        this.f20632b = h86Var;
+        this.f20633c = i;
     }
 
-    @Override // p000.cg5
-    public final void onLocationChanged(Location location) {
-        if (location == null) {
-            return;
-        }
-        y86 y86Var = this.f20779b;
-        y86Var.m31342E0(location);
-        y86Var.getLocationController().m15474n(location, y86Var.f86376l0);
-        y86Var.f86376l0 = false;
-    }
-
-    @Override // p000.InterfaceC1423pd
-    /* renamed from: p */
-    public final void mo879p(DialogC1536sd dialogC1536sd, int i) {
-        byte b = this.f20778a;
-        y86 y86Var = this.f20779b;
-        switch (b) {
-            case 4:
-                if (y86Var.getParentActivity() != null) {
-                    try {
-                        Intent intent = new Intent("android.settings.APPLICATION_DETAILS_SETTINGS");
-                        intent.setData(Uri.parse("package:" + AbstractApplicationC1159a.f50188b.getPackageName()));
-                        y86Var.getParentActivity().startActivity(intent);
-                        break;
-                    } catch (Exception e) {
-                        f84.m7252g(e);
-                        return;
-                    }
-                }
+    /* JADX WARN: Removed duplicated region for block: B:36:0x00cd A[LOOP:3: B:35:0x00cb->B:36:0x00cd, LOOP_END] */
+    @Override // org.telegram.tgnet.RequestDelegate
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
+        int size;
+        int i;
+        rpb rpbVar;
+        switch (this.f20631a) {
+            case 0:
+                h86 h86Var = this.f20632b;
+                int i2 = this.f20633c;
+                h86Var.getClass();
+                AbstractC0361gm.m8909h3(new qz5((Object) h86Var, i2, (Object) tLObject, (Object) tL_error, (byte) 2));
                 break;
             default:
-                if (y86Var.getParentActivity() != null) {
-                    try {
-                        y86Var.getParentActivity().startActivity(new Intent("android.settings.LOCATION_SOURCE_SETTINGS"));
-                        break;
-                    } catch (Exception unused) {
-                        return;
+                h86 h86Var2 = this.f20632b;
+                int i3 = this.f20633c;
+                byte b = 0;
+                h86Var2.f26161I = false;
+                if (!(tLObject instanceof wnc)) {
+                    if (tL_error != null) {
+                        if (!"GROUPCALL_INVALID".equalsIgnoreCase(tL_error.text)) {
+                            h86Var2.mo10254w(tL_error);
+                            break;
+                        } else {
+                            AbstractC0361gm.m8909h3(new f86(h86Var2, (byte) 4));
+                            break;
+                        }
                     }
+                } else {
+                    wnc wncVar = (wnc) tLObject;
+                    ra7.m25539w1(h86Var2.f26173e).m25805q4(wncVar.users, false);
+                    ra7.m25539w1(h86Var2.f26173e).m25764j4(wncVar.chats, false);
+                    ArrayList m25540z0 = ra7.m25540z0(wncVar, zjc.class);
+                    int size2 = m25540z0.size();
+                    int i4 = 0;
+                    while (i4 < size2) {
+                        Object obj = m25540z0.get(i4);
+                        i4++;
+                        h86Var2.f26178s = ((zjc) obj).call;
+                    }
+                    AbstractC0361gm.m8909h3(new ty5(h86Var2, ra7.m25507A0(wncVar, dkc.class), (byte) 20));
+                    ra7.m25539w1(h86Var2.f26173e).m25740f4(wncVar, false);
+                    boolean z = h86Var2.mo10248q() || ((rpbVar = h86Var2.f26178s) != null && rpbVar.rtmp_stream);
+                    ArrayList m25540z02 = ra7.m25540z0(wncVar, ekc.class);
+                    int size3 = m25540z02.size();
+                    int i5 = 0;
+                    while (i5 < size3) {
+                        Object obj2 = m25540z02.get(i5);
+                        i5++;
+                        ekc ekcVar = (ekc) obj2;
+                        if (ekcVar.call.f90765id == h86Var2.m10241j() && !z) {
+                            int i6 = 0;
+                            while (true) {
+                                if (i6 < ekcVar.participants.size()) {
+                                    if (uc3.m28846n(ekcVar.participants.get(i6).peer) == h86Var2.f26170b) {
+                                        h86Var2.f26181y = ekcVar.participants.get(i6);
+                                    } else {
+                                        i6++;
+                                    }
+                                }
+                            }
+                            if (h86Var2.f26181y != null) {
+                                ArrayList m25540z03 = ra7.m25540z0(wncVar, bkc.class);
+                                size = m25540z03.size();
+                                mmb mmbVar = null;
+                                i = 0;
+                                while (i < size) {
+                                    Object obj3 = m25540z03.get(i);
+                                    i++;
+                                    mmbVar = ((bkc) obj3).params;
+                                }
+                                tj8.m27900p(h86Var2.f26174f.f90765id, new StringBuilder("[LivePlayer] joined call "));
+                                h86Var2.f26180x = true;
+                                if (!h86Var2.f26179w || !h86Var2.mo10235c()) {
+                                    dxd dxdVar = new dxd();
+                                    dxdVar.call = h86Var2.f26174f;
+                                    dxdVar.source = i3;
+                                    ConnectionsManager.getInstance(h86Var2.f26173e).sendRequest(dxdVar, new e86(h86Var2, b));
+                                    break;
+                                } else {
+                                    h86Var2.mo10256y(mmbVar, z);
+                                    AbstractC0361gm.m8909h3(new f86(h86Var2, (byte) 0));
+                                    break;
+                                }
+                            }
+                        }
+                    }
+                    ArrayList m25540z032 = ra7.m25540z0(wncVar, bkc.class);
+                    size = m25540z032.size();
+                    mmb mmbVar2 = null;
+                    i = 0;
+                    while (i < size) {
+                    }
+                    tj8.m27900p(h86Var2.f26174f.f90765id, new StringBuilder("[LivePlayer] joined call "));
+                    h86Var2.f26180x = true;
+                    if (!h86Var2.f26179w) {
+                    }
+                    dxd dxdVar2 = new dxd();
+                    dxdVar2.call = h86Var2.f26174f;
+                    dxdVar2.source = i3;
+                    ConnectionsManager.getInstance(h86Var2.f26173e).sendRequest(dxdVar2, new e86(h86Var2, b));
                 }
                 break;
         }

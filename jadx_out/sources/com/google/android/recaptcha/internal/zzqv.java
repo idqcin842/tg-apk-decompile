@@ -2,9 +2,9 @@ package com.google.android.recaptcha.internal;
 
 import java.util.logging.Level;
 import java.util.logging.Logger;
-import p000.wdb;
+import p000.t1e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public abstract class zzqv extends zzqe {
     public static final /* synthetic */ int zzb = 0;
@@ -52,7 +52,7 @@ public abstract class zzqv extends zzqe {
         if (zza() == 0) {
             return;
         }
-        wdb.m29485b("Did not write as much data as expected.");
+        t1e.m27432h("Did not write as much data as expected.");
     }
 
     public final void zzD(String str, zzve zzveVar) {

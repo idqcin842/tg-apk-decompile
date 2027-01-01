@@ -1,42 +1,33 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class en9 implements Runnable {
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class en9 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f15919a;
+    public static final en9 f15917a;
 
     /* renamed from: b */
-    public final /* synthetic */ int[] f15920b;
+    public static final en9 f15918b;
 
     /* renamed from: c */
-    public final /* synthetic */ Runnable f15921c;
+    public static final /* synthetic */ en9[] f15919c;
 
-    public /* synthetic */ en9(int[] iArr, Runnable runnable, byte b) {
-        this.f15919a = b;
-        this.f15920b = iArr;
-        this.f15921c = runnable;
+    static {
+        en9 en9Var = new en9("FRONT", 0);
+        f15917a = en9Var;
+        en9 en9Var2 = new en9("BACK", 1);
+        f15918b = en9Var2;
+        f15919c = new en9[]{en9Var, en9Var2};
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f15919a;
-        byte b2 = 1;
-        Runnable runnable = this.f15921c;
-        int[] iArr = this.f15920b;
-        switch (b) {
-            case 0:
-                AbstractC1097nl.m16739e3(new en9(iArr, runnable, b2));
-                break;
-            default:
-                int i = iArr[0] - 1;
-                iArr[0] = i;
-                if (i == 0 && runnable != null) {
-                    runnable.run();
-                    break;
-                }
-                break;
-        }
+    public static en9 valueOf(String str) {
+        return (en9) Enum.valueOf(en9.class, str);
+    }
+
+    public static en9[] values() {
+        return (en9[]) f15919c.clone();
     }
 }

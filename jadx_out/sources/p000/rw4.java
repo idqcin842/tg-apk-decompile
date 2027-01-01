@@ -1,53 +1,50 @@
 package p000;
 
-import android.location.Location;
-import com.google.android.gms.tasks.OnCompleteListener;
-import com.google.android.gms.tasks.Task;
+import android.content.Context;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class rw4 implements OnCompleteListener {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class rw4 extends xra {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f64655a;
+    /* renamed from: F3 */
+    public final /* synthetic */ byte f67308F3 = 0;
 
-    /* renamed from: b */
-    public final /* synthetic */ zq2 f64656b;
+    /* renamed from: G3 */
+    public final /* synthetic */ bw0 f67309G3;
 
-    public /* synthetic */ rw4(zq2 zq2Var, byte b) {
-        this.f64655a = b;
-        this.f64656b = zq2Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public rw4(dx4 dx4Var, Context context, int i, long j, s7e s7eVar) {
+        super(context, i, j, s7eVar, null);
+        this.f67309G3 = dx4Var;
     }
 
-    @Override // com.google.android.gms.tasks.OnCompleteListener
-    public final void onComplete(Task task) {
-        byte b = this.f64655a;
-        zq2 zq2Var = this.f64656b;
-        switch (b) {
-            case 0:
-                if (task.getException() == null) {
-                    zq2Var.accept((Location) task.getResult());
-                    break;
-                }
-                break;
+    @Override // p000.bv0
+    /* renamed from: J */
+    public final int mo2737J() {
+        switch (this.f67308F3) {
+            case 1:
+                return ((xra) this.f67309G3).mo2737J();
             default:
-                try {
-                    task.getResult(C1063mo.class);
-                    zq2Var.accept(0);
-                    break;
-                } catch (C1063mo e) {
-                    int statusCode = e.getStatusCode();
-                    if (statusCode == 6) {
-                        zq2Var.accept(1);
-                        return;
-                    } else {
-                        if (statusCode == 8502) {
-                            zq2Var.accept(2);
-                            return;
-                        }
-                        return;
-                    }
-                }
+                return super.mo2737J();
         }
+    }
+
+    @Override // p000.xra, p000.bv0, p000.ie0
+    /* renamed from: i */
+    public final q01 mo2686i() {
+        switch (this.f67308F3) {
+            case 0:
+                dx4 dx4Var = (dx4) this.f67309G3;
+                return new q01(dx4Var.f6395c, dx4Var.f6358K0);
+            default:
+                return super.mo2686i();
+        }
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public rw4(xra xraVar, Context context, int i, long j, s7e s7eVar, View view) {
+        super(context, i, j, s7eVar, view);
+        this.f67309G3 = xraVar;
     }
 }

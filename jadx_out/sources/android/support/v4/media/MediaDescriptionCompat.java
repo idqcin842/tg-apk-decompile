@@ -6,52 +6,52 @@ import android.net.Uri;
 import android.os.Bundle;
 import android.os.Parcel;
 import android.os.Parcelable;
-import p000.d01;
-import p000.io6;
-import p000.jo6;
-import p000.ot6;
+import p000.eq6;
+import p000.fq6;
+import p000.iv6;
+import p000.t01;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class MediaDescriptionCompat implements Parcelable {
-    public static final Parcelable.Creator<MediaDescriptionCompat> CREATOR = new d01((byte) 27);
+    public static final Parcelable.Creator<MediaDescriptionCompat> CREATOR = new t01((byte) 27);
 
     /* renamed from: a */
-    public final String f2453a;
+    public final String f2129a;
 
     /* renamed from: b */
-    public final CharSequence f2454b;
+    public final CharSequence f2130b;
 
     /* renamed from: c */
-    public final CharSequence f2455c;
+    public final CharSequence f2131c;
 
     /* renamed from: d */
-    public final CharSequence f2456d;
+    public final CharSequence f2132d;
 
     /* renamed from: e */
-    public final Bitmap f2457e;
+    public final Bitmap f2133e;
 
     /* renamed from: f */
-    public final Uri f2458f;
+    public final Uri f2134f;
 
     /* renamed from: h */
-    public final Bundle f2459h;
+    public final Bundle f2135h;
 
     /* renamed from: n */
-    public final Uri f2460n;
+    public final Uri f2136n;
 
     /* renamed from: r */
-    public MediaDescription f2461r;
+    public MediaDescription f2137r;
 
     public MediaDescriptionCompat(String str, CharSequence charSequence, CharSequence charSequence2, CharSequence charSequence3, Bitmap bitmap, Uri uri, Bundle bundle, Uri uri2) {
-        this.f2453a = str;
-        this.f2454b = charSequence;
-        this.f2455c = charSequence2;
-        this.f2456d = charSequence3;
-        this.f2457e = bitmap;
-        this.f2458f = uri;
-        this.f2459h = bundle;
-        this.f2460n = uri2;
+        this.f2129a = str;
+        this.f2130b = charSequence;
+        this.f2131c = charSequence2;
+        this.f2132d = charSequence3;
+        this.f2133e = bitmap;
+        this.f2134f = uri;
+        this.f2135h = bundle;
+        this.f2136n = uri2;
     }
 
     /* JADX WARN: Removed duplicated region for block: B:16:0x004f  */
@@ -59,62 +59,62 @@ public final class MediaDescriptionCompat implements Parcelable {
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
-    public static MediaDescriptionCompat m1293a(Object obj) {
+    public static MediaDescriptionCompat m1026a(Object obj) {
         Bundle bundle;
         if (obj == null) {
             return null;
         }
         MediaDescription mediaDescription = (MediaDescription) obj;
-        String m11945g = io6.m11945g(mediaDescription);
-        CharSequence m11947i = io6.m11947i(mediaDescription);
-        CharSequence m11946h = io6.m11946h(mediaDescription);
-        CharSequence m11941c = io6.m11941c(mediaDescription);
-        Bitmap m11943e = io6.m11943e(mediaDescription);
-        Uri m11944f = io6.m11944f(mediaDescription);
-        Bundle m11942d = io6.m11942d(mediaDescription);
-        if (m11942d != null) {
-            m11942d = ot6.m21168C0(m11942d);
+        String m6322g = eq6.m6322g(mediaDescription);
+        CharSequence m6324i = eq6.m6324i(mediaDescription);
+        CharSequence m6323h = eq6.m6323h(mediaDescription);
+        CharSequence m6318c = eq6.m6318c(mediaDescription);
+        Bitmap m6320e = eq6.m6320e(mediaDescription);
+        Uri m6321f = eq6.m6321f(mediaDescription);
+        Bundle m6319d = eq6.m6319d(mediaDescription);
+        if (m6319d != null) {
+            m6319d = iv6.m12106v0(m6319d);
         }
-        Uri uri = m11942d != null ? (Uri) m11942d.getParcelable("android.support.v4.media.description.MEDIA_URI") : null;
+        Uri uri = m6319d != null ? (Uri) m6319d.getParcelable("android.support.v4.media.description.MEDIA_URI") : null;
         if (uri != null) {
-            if (m11942d.containsKey("android.support.v4.media.description.NULL_BUNDLE_FLAG") && m11942d.size() == 2) {
+            if (m6319d.containsKey("android.support.v4.media.description.NULL_BUNDLE_FLAG") && m6319d.size() == 2) {
                 bundle = null;
                 if (uri == null) {
-                    uri = jo6.m13457a(mediaDescription);
+                    uri = fq6.m7357a(mediaDescription);
                 }
-                MediaDescriptionCompat mediaDescriptionCompat = new MediaDescriptionCompat(m11945g, m11947i, m11946h, m11941c, m11943e, m11944f, bundle, uri);
-                mediaDescriptionCompat.f2461r = mediaDescription;
+                MediaDescriptionCompat mediaDescriptionCompat = new MediaDescriptionCompat(m6322g, m6324i, m6323h, m6318c, m6320e, m6321f, bundle, uri);
+                mediaDescriptionCompat.f2137r = mediaDescription;
                 return mediaDescriptionCompat;
             }
-            m11942d.remove("android.support.v4.media.description.MEDIA_URI");
-            m11942d.remove("android.support.v4.media.description.NULL_BUNDLE_FLAG");
+            m6319d.remove("android.support.v4.media.description.MEDIA_URI");
+            m6319d.remove("android.support.v4.media.description.NULL_BUNDLE_FLAG");
         }
-        bundle = m11942d;
+        bundle = m6319d;
         if (uri == null) {
         }
-        MediaDescriptionCompat mediaDescriptionCompat2 = new MediaDescriptionCompat(m11945g, m11947i, m11946h, m11941c, m11943e, m11944f, bundle, uri);
-        mediaDescriptionCompat2.f2461r = mediaDescription;
+        MediaDescriptionCompat mediaDescriptionCompat2 = new MediaDescriptionCompat(m6322g, m6324i, m6323h, m6318c, m6320e, m6321f, bundle, uri);
+        mediaDescriptionCompat2.f2137r = mediaDescription;
         return mediaDescriptionCompat2;
     }
 
     /* renamed from: b */
-    public final MediaDescription m1294b() {
-        MediaDescription mediaDescription = this.f2461r;
+    public final MediaDescription m1027b() {
+        MediaDescription mediaDescription = this.f2137r;
         if (mediaDescription != null) {
             return mediaDescription;
         }
-        MediaDescription.Builder m11940b = io6.m11940b();
-        io6.m11952n(m11940b, this.f2453a);
-        io6.m11954p(m11940b, this.f2454b);
-        io6.m11953o(m11940b, this.f2455c);
-        io6.m11948j(m11940b, this.f2456d);
-        io6.m11950l(m11940b, this.f2457e);
-        io6.m11951m(m11940b, this.f2458f);
-        io6.m11949k(m11940b, this.f2459h);
-        jo6.m13458b(m11940b, this.f2460n);
-        MediaDescription m11939a = io6.m11939a(m11940b);
-        this.f2461r = m11939a;
-        return m11939a;
+        MediaDescription.Builder m6317b = eq6.m6317b();
+        eq6.m6329n(m6317b, this.f2129a);
+        eq6.m6331p(m6317b, this.f2130b);
+        eq6.m6330o(m6317b, this.f2131c);
+        eq6.m6325j(m6317b, this.f2132d);
+        eq6.m6327l(m6317b, this.f2133e);
+        eq6.m6328m(m6317b, this.f2134f);
+        eq6.m6326k(m6317b, this.f2135h);
+        fq6.m7358b(m6317b, this.f2136n);
+        MediaDescription m6316a = eq6.m6316a(m6317b);
+        this.f2137r = m6316a;
+        return m6316a;
     }
 
     @Override // android.os.Parcelable
@@ -123,11 +123,11 @@ public final class MediaDescriptionCompat implements Parcelable {
     }
 
     public final String toString() {
-        return ((Object) this.f2454b) + ", " + ((Object) this.f2455c) + ", " + ((Object) this.f2456d);
+        return ((Object) this.f2130b) + ", " + ((Object) this.f2131c) + ", " + ((Object) this.f2132d);
     }
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
-        m1294b().writeToParcel(parcel, i);
+        m1027b().writeToParcel(parcel, i);
     }
 }

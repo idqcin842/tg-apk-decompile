@@ -1,45 +1,41 @@
 package p000;
 
-import org.telegram.tgnet.RequestDelegate;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import java.io.Serializable;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class mx7 implements RequestDelegate {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class mx7 implements Serializable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f43723a;
+    public final Object f45259a;
 
     /* renamed from: b */
-    public final /* synthetic */ sy7 f43724b;
+    public final Object f45260b;
 
-    public /* synthetic */ mx7(sy7 sy7Var, byte b) {
-        this.f43723a = b;
-        this.f43724b = sy7Var;
+    public mx7(Object obj, Object obj2) {
+        this.f45259a = obj;
+        this.f45260b = obj2;
     }
 
-    @Override // org.telegram.tgnet.RequestDelegate
-    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
-        byte b = this.f43723a;
-        sy7 sy7Var = this.f43724b;
-        switch (b) {
-            case 0:
-                sy7 sy7Var2 = this.f43724b;
-                sy7Var2.getClass();
-                AbstractC1097nl.m16739e3(new ra7(sy7Var2, tL_error, tLObject, false, (byte) 20));
-                break;
-            case 1:
-                sy7Var.getClass();
-                AbstractC1097nl.m16739e3(new cx7(sy7Var, tL_error, (byte) 3));
-                break;
-            case 2:
-                sy7Var.getClass();
-                AbstractC1097nl.m16739e3(new ix7(sy7Var, (byte) 5));
-                break;
-            default:
-                AbstractC1097nl.m16739e3(new cx7(sy7Var, tLObject, (byte) 2));
-                break;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (!(obj instanceof mx7)) {
+            return false;
+        }
+        mx7 mx7Var = (mx7) obj;
+        return xq5.m32173a(this.f45259a, mx7Var.f45259a) && xq5.m32173a(this.f45260b, mx7Var.f45260b);
+    }
+
+    public final int hashCode() {
+        Object obj = this.f45259a;
+        int hashCode = (obj == null ? 0 : obj.hashCode()) * 31;
+        Object obj2 = this.f45260b;
+        return hashCode + (obj2 != null ? obj2.hashCode() : 0);
+    }
+
+    public final String toString() {
+        return "(" + this.f45259a + ", " + this.f45260b + ')';
     }
 }

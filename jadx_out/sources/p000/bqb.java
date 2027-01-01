@@ -1,49 +1,30 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public enum bqb implements Parcelable {
-    /* JADX INFO: Fake field, exist only in values array */
-    PRESENT("present"),
-    /* JADX INFO: Fake field, exist only in values array */
-    SUPPORTED("supported"),
-    /* JADX INFO: Fake field, exist only in values array */
-    NOT_SUPPORTED("not-supported");
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class bqb extends rpb {
+    public int duration;
 
-    public static final Parcelable.Creator<bqb> CREATOR = new pad((byte) 8);
-
-    /* renamed from: a */
-    public final String f6466a;
-
-    bqb(String str) {
-        this.f6466a = str;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "groupCallDiscarded";
     }
 
-    /* renamed from: a */
-    public static bqb m3154a(String str) {
-        for (bqb bqbVar : values()) {
-            if (str.equals(bqbVar.f6466a)) {
-                return bqbVar;
-            }
-        }
-        throw new cqb(xf4.m30593x("TokenBindingStatus ", str, " not supported"));
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.f67000id = inputSerializedData.readInt64(z);
+        this.access_hash = inputSerializedData.readInt64(z);
+        this.duration = inputSerializedData.readInt32(z);
     }
 
-    @Override // android.os.Parcelable
-    public final int describeContents() {
-        return 0;
-    }
-
-    @Override // java.lang.Enum
-    public final String toString() {
-        return this.f6466a;
-    }
-
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        parcel.writeString(this.f6466a);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(2004925620);
+        outputSerializedData.writeInt64(this.f67000id);
+        outputSerializedData.writeInt64(this.access_hash);
+        outputSerializedData.writeInt32(this.duration);
     }
 }

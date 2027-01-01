@@ -1,6 +1,6 @@
 .class public Lorg/webrtc/MediaStreamTrack;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -70,7 +70,7 @@
 
     .line 21
     .line 22
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 23
     .line 24
@@ -397,15 +397,15 @@
 
     .line 2
     .line 3
-    new-instance v0, Lt53;
+    new-instance v0, Ly53;
 
     .line 4
     .line 5
-    const/16 v1, 0x13
+    const/16 v1, 0x18
 
     .line 6
     .line 7
-    invoke-direct {v0, v1}, Lt53;-><init>(B)V
+    invoke-direct {v0, v1}, Ly53;-><init>(B)V
 
     .line 8
     .line 9
@@ -426,14 +426,14 @@
 
     .line 2
     .line 3
-    new-instance v0, Lnw6;
+    new-instance v0, Lax6;
 
     .line 4
     .line 5
-    const/4 v1, 0x0
+    const/4 v1, 0x5
 
     .line 6
-    invoke-direct {v0, v1}, Lnw6;-><init>(B)V
+    invoke-direct {v0, v1}, Lax6;-><init>(B)V
 
     .line 7
     .line 8
@@ -488,30 +488,31 @@
 
     .line 2
     .line 3
-    new-instance v0, Lnw6;
+    new-instance v0, Lax6;
 
     .line 4
     .line 5
-    const/4 v1, 0x3
+    const/16 v1, 0x8
 
     .line 6
-    invoke-direct {v0, v1}, Lnw6;-><init>(B)V
-
     .line 7
+    invoke-direct {v0, v1}, Lax6;-><init>(B)V
+
     .line 8
     .line 9
+    .line 10
     invoke-virtual {p0, v0}, Lorg/webrtc/NativeLifecycleLock;->call(Lorg/webrtc/NativeLifecycleLock$NativePointerCallable;)Ljava/lang/Object;
 
-    .line 10
     .line 11
     .line 12
+    .line 13
     move-result-object p0
 
-    .line 13
+    .line 14
     check-cast p0, Ljava/lang/String;
 
-    .line 14
     .line 15
+    .line 16
     return-object p0
 .end method
 
@@ -523,14 +524,14 @@
 
     .line 2
     .line 3
-    new-instance v0, Lnw6;
+    new-instance v0, Lax6;
 
     .line 4
     .line 5
-    const/4 v1, 0x2
+    const/4 v1, 0x7
 
     .line 6
-    invoke-direct {v0, v1}, Lnw6;-><init>(B)V
+    invoke-direct {v0, v1}, Lax6;-><init>(B)V
 
     .line 7
     .line 8
@@ -558,14 +559,14 @@
 
     .line 2
     .line 3
-    new-instance v0, Lo14;
+    new-instance v0, La34;
 
     .line 4
     .line 5
     const/4 v1, 0x6
 
     .line 6
-    invoke-direct {v0, v1, p1}, Lo14;-><init>(BZ)V
+    invoke-direct {v0, v1, p1}, La34;-><init>(BZ)V
 
     .line 7
     .line 8
@@ -601,14 +602,14 @@
 
     .line 2
     .line 3
-    new-instance v0, Lnw6;
+    new-instance v0, Lax6;
 
     .line 4
     .line 5
-    const/4 v1, 0x1
+    const/4 v1, 0x6
 
     .line 6
-    invoke-direct {v0, v1}, Lnw6;-><init>(B)V
+    invoke-direct {v0, v1}, Lax6;-><init>(B)V
 
     .line 7
     .line 8

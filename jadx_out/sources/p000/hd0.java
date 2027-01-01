@@ -1,33 +1,30 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.os.Parcel;
+import android.os.Parcelable;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class hd0 extends jd0 {
+public final class hd0 extends AbstractC0005a4 {
+    public static final Parcelable.Creator<hd0> CREATOR = new h7h((byte) 27);
 
-    /* renamed from: e */
-    public final char[] f26691e;
+    /* renamed from: a */
+    public String f26545a;
 
-    public hd0(gd0 gd0Var) {
-        super(gd0Var, (Character) null);
-        this.f26691e = new char[512];
-        char[] cArr = gd0Var.f22102b;
-        yqe.m31864f(cArr.length == 16);
-        for (int i = 0; i < 256; i++) {
-            char[] cArr2 = this.f26691e;
-            cArr2[i] = cArr[i >>> 4];
-            cArr2[i | 256] = cArr[i & 15];
-        }
-    }
-
-    @Override // p000.jd0
     /* renamed from: b */
-    public final void mo10457b(StringBuilder sb, byte[] bArr, int i) {
-        yqe.m31872n(0, i, bArr.length);
-        for (int i2 = 0; i2 < i; i2++) {
-            int i3 = bArr[i2] & 255;
-            char[] cArr = this.f26691e;
-            sb.append(cArr[i3]);
-            sb.append(cArr[i3 | 256]);
-        }
+    public String f26546b;
+
+    /* renamed from: c */
+    public int f26547c;
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14524l(parcel, 2, this.f26545a);
+        kjh.m14524l(parcel, 3, this.f26546b);
+        int i2 = this.f26547c;
+        kjh.m14529q(parcel, 4, 4);
+        parcel.writeInt(i2);
+        kjh.m14531s(parcel, m14530r);
     }
 }

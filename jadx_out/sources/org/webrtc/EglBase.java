@@ -3,10 +3,10 @@ package org.webrtc;
 import android.graphics.SurfaceTexture;
 import android.view.Surface;
 import java.util.ArrayList;
-import p000.ix5;
-import p000.xf4;
+import p000.hb4;
+import p000.kp5;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 public interface EglBase {
     public static final int[] CONFIG_PIXEL_BUFFER;
@@ -19,7 +19,7 @@ public interface EglBase {
     public static final int EGL_RECORDABLE_ANDROID = 12610;
     public static final Object lock = new Object();
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class ConfigBuilder {
         private boolean hasAlphaChannel;
         private boolean isRecordable;
@@ -71,7 +71,7 @@ public interface EglBase {
 
         public ConfigBuilder setOpenGlesVersion(int i) {
             if (i < 1 || i > 3) {
-                ix5.m12226k(xf4.m30583n(i, "OpenGL ES version ", " not supported"));
+                kp5.m14729j(hb4.m10333p(i, "OpenGL ES version ", " not supported"));
                 return null;
             }
             this.openGlesVersion = i;
@@ -84,19 +84,19 @@ public interface EglBase {
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public interface Context {
         public static final long NO_CONTEXT = 0;
 
         long getNativeEglContext();
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public interface EglConnection extends RefCounted {
     }
 
     static {
-        int i = AbstractC1392c.f55112a;
+        int i = AbstractC1387c.f56988a;
         CONFIG_PLAIN = new ConfigBuilder().createConfigAttributes();
         CONFIG_RGBA = new ConfigBuilder().setHasAlphaChannel(true).createConfigAttributes();
         CONFIG_PIXEL_BUFFER = new ConfigBuilder().setSupportsPixelBuffer(true).createConfigAttributes();

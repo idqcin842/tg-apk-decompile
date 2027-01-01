@@ -1,21 +1,26 @@
 package p000;
 
-import java.nio.ByteBuffer;
-import java.nio.charset.Charset;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class mde {
+public final class mde extends kt5 {
 
-    /* renamed from: a */
-    public static final byte[] f42115a;
+    /* renamed from: e */
+    public final StringBuilder f43639e;
 
-    static {
-        Charset.forName("US-ASCII");
-        Charset.forName("UTF-8");
-        Charset.forName("ISO-8859-1");
-        byte[] bArr = new byte[0];
-        f42115a = bArr;
-        ByteBuffer.wrap(bArr);
+    public mde() {
+        super(4, (byte) 2);
+        this.f43639e = new StringBuilder();
+    }
+
+    @Override // p000.kt5
+    /* renamed from: s */
+    public final kt5 mo14843s() {
+        kt5.m14831t(this.f43639e);
+        return this;
+    }
+
+    @Override // p000.kt5
+    public final String toString() {
+        return "<!--" + this.f43639e.toString() + "-->";
     }
 }

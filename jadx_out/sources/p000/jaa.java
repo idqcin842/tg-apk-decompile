@@ -1,23 +1,40 @@
 package p000;
 
-import android.content.Context;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class jaa extends vaa {
+public abstract class jaa {
 
-    /* renamed from: O */
-    public final /* synthetic */ laa f33620O;
+    /* renamed from: a */
+    public final boolean f33727a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public jaa(laa laaVar, Context context, ckb ckbVar) {
-        super(0, ckbVar, context);
-        this.f33620O = laaVar;
+    /* renamed from: b */
+    public boolean f33728b;
+
+    /* renamed from: c */
+    public boolean f33729c;
+
+    /* renamed from: d */
+    public float f33730d;
+
+    /* renamed from: e */
+    public float f33731e;
+
+    public jaa(int i) {
+        this.f33728b = true;
+        this.f33729c = true;
+        this.f33727a = true;
+        mo8154a();
     }
 
-    @Override // p000.vaa
     /* renamed from: a */
-    public final String mo13105a() {
-        return this.f33620O.f38930f.f65930R1 ? s76.m24195M0(2131745857, null) : s76.m24195M0(2131750442, null);
+    public abstract void mo8154a();
+
+    /* renamed from: b */
+    public abstract void mo8155b(float f, float f2);
+
+    public jaa() {
+        this.f33728b = true;
+        this.f33729c = true;
+        mo8154a();
     }
 }

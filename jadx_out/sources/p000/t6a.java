@@ -1,90 +1,136 @@
 package p000;
 
-import android.os.Bundle;
-import android.text.TextUtils;
-import p003j$.util.Objects;
+import android.graphics.Canvas;
+import android.graphics.ColorFilter;
+import android.graphics.Paint;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class t6a {
-
-    /* renamed from: d */
-    public static final n69 f69535d;
-
-    /* renamed from: e */
-    public static final n69 f69536e;
-
-    /* renamed from: f */
-    public static final n69 f69537f;
-
-    /* renamed from: g */
-    public static final n69 f69538g;
-
-    /* renamed from: h */
-    public static final String f69539h;
-
-    /* renamed from: i */
-    public static final String f69540i;
-
-    /* renamed from: j */
-    public static final String f69541j;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class t6a extends wya {
 
     /* renamed from: a */
-    public final int f69542a;
+    public boolean f71355a = false;
 
     /* renamed from: b */
-    public final String f69543b;
+    public long f71356b = 0;
 
     /* renamed from: c */
-    public final Bundle f69544c;
+    public boolean f71357c = false;
 
-    static {
-        zk5 zk5Var = bl5.f6061b;
-        n69 n69Var = n69.f44575e;
-        f69535d = n69Var;
-        f69536e = bl5.m2956u(40010);
-        Object[] objArr = {50000, 50001, 50002, 50003, 50004, 50005, 50006};
-        rpe.m23759a(7, objArr);
-        f69537f = bl5.m2951o(7, objArr);
-        f69538g = n69Var;
-        String str = m8c.f41573a;
-        f69539h = "0";
-        f69540i = "1";
-        f69541j = "2";
-    }
+    /* renamed from: d */
+    public float f71358d;
 
-    public t6a(int i) {
-        yqe.m31863e("commandCode shouldn't be COMMAND_CODE_CUSTOM", i != 0);
-        this.f69542a = i;
-        this.f69543b = "";
-        this.f69544c = Bundle.EMPTY;
-    }
+    /* renamed from: e */
+    public final Paint f71359e;
 
-    /* renamed from: a */
-    public final Bundle m25569a() {
-        Bundle bundle = new Bundle();
-        bundle.putInt(f69539h, this.f69542a);
-        bundle.putString(f69540i, this.f69543b);
-        bundle.putBundle(f69541j, this.f69544c);
-        return bundle;
-    }
-
-    public final boolean equals(Object obj) {
-        if (!(obj instanceof t6a)) {
-            return false;
+    public t6a(boolean z) {
+        if (z) {
+            Paint paint = new Paint(1);
+            this.f71359e = paint;
+            paint.setStyle(Paint.Style.STROKE);
+            paint.setStrokeCap(Paint.Cap.ROUND);
+            paint.setStrokeWidth(AbstractC0361gm.m8796M(2.0f));
         }
-        t6a t6aVar = (t6a) obj;
-        return this.f69542a == t6aVar.f69542a && TextUtils.equals(this.f69543b, t6aVar.f69543b);
     }
 
-    public final int hashCode() {
-        return Objects.hash(this.f69543b, Integer.valueOf(this.f69542a));
+    @Override // p000.wya
+    /* renamed from: b */
+    public final void mo26313b(int i) {
+        Paint paint = this.f71359e;
+        if (paint != null) {
+            paint.setColor(i);
+        }
     }
 
-    public t6a(String str, Bundle bundle) {
-        this.f69542a = 0;
-        this.f69543b = str;
-        bundle.getClass();
-        this.f69544c = new Bundle(bundle);
+    @Override // p000.wya
+    /* renamed from: c */
+    public final void mo4873c(boolean z) {
+        this.f71355a = z;
+    }
+
+    @Override // p000.wya
+    /* renamed from: d */
+    public final void mo4874d() {
+        this.f71356b = System.currentTimeMillis();
+        this.f71357c = true;
+        invalidateSelf();
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void draw(Canvas canvas) {
+        Paint paint = this.f71359e;
+        if (paint == null) {
+            paint = w7e.f81557b2;
+        }
+        Paint paint2 = paint;
+        int i = 0;
+        while (i < 3) {
+            if (i == 0) {
+                paint2.setAlpha((int) (this.f71358d * 255.0f));
+            } else if (i == 2) {
+                paint2.setAlpha((int) ((1.0f - this.f71358d) * 255.0f));
+            } else {
+                paint2.setAlpha(xm7.f86684d4);
+            }
+            float m8796M = (AbstractC0361gm.m8796M(5.0f) * i) + (AbstractC0361gm.m8796M(5.0f) * this.f71358d);
+            float f = 8.0f;
+            Canvas canvas2 = canvas;
+            canvas2.drawLine(m8796M, AbstractC0361gm.m8796M(this.f71355a ? 3.0f : 4.0f), m8796M + AbstractC0361gm.m8796M(4.0f), AbstractC0361gm.m8796M(this.f71355a ? 7.0f : 8.0f), paint2);
+            float m8796M2 = AbstractC0361gm.m8796M(this.f71355a ? 11.0f : 12.0f);
+            float m8796M3 = m8796M + AbstractC0361gm.m8796M(4.0f);
+            if (this.f71355a) {
+                f = 7.0f;
+            }
+            canvas2.drawLine(m8796M, m8796M2, m8796M3, AbstractC0361gm.m8796M(f), paint2);
+            i++;
+            canvas = canvas2;
+        }
+        if (!this.f71357c) {
+            return;
+        }
+        long currentTimeMillis = System.currentTimeMillis();
+        long j = currentTimeMillis - this.f71356b;
+        this.f71356b = currentTimeMillis;
+        if (j > 50) {
+            j = 50;
+        }
+        this.f71358d = (j / 500.0f) + this.f71358d;
+        while (true) {
+            float f2 = this.f71358d;
+            if (f2 <= 1.0f) {
+                m31461a();
+                return;
+            }
+            this.f71358d = f2 - 1.0f;
+        }
+    }
+
+    @Override // p000.wya
+    /* renamed from: e */
+    public final void mo4875e() {
+        this.f71357c = false;
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final int getIntrinsicHeight() {
+        return AbstractC0361gm.m8796M(14.0f);
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final int getIntrinsicWidth() {
+        return AbstractC0361gm.m8796M(18.0f);
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final int getOpacity() {
+        return 0;
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void setAlpha(int i) {
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void setColorFilter(ColorFilter colorFilter) {
     }
 }

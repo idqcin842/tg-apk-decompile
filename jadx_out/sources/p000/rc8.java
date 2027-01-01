@@ -1,121 +1,139 @@
 package p000;
 
-import android.graphics.Bitmap;
-import android.text.TextUtils;
-import java.io.File;
-import java.util.ArrayList;
-import java.util.HashMap;
-import java.util.HashSet;
-import org.telegram.messenger.Utilities;
-import org.telegram.tgnet.TLRPC;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.text.TextPaint;
+import android.view.MotionEvent;
+import android.view.View;
+import org.telegram.p006ui.PhotoViewer;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class rc8 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class rc8 extends View {
 
     /* renamed from: a */
-    public static ik3 f62834a;
+    public final Paint f65805a;
 
     /* renamed from: b */
-    public static final hp4 f62835b = new hp4(25165824, (byte) 2);
+    public final TextPaint f65806b;
 
     /* renamed from: c */
-    public static final cn4 f62836c = new cn4(16, 0.75f, true, (byte) 3);
+    public int f65807c;
 
     /* renamed from: d */
-    public static final HashMap f62837d = new HashMap();
+    public int f65808d;
 
     /* renamed from: e */
-    public static final HashSet f62838e = new HashSet();
+    public int f65809e;
 
-    /* renamed from: a */
-    public static int m23437a(Bitmap bitmap) {
-        if (bitmap == null) {
-            return 0;
-        }
-        return bitmap.getAllocationByteCount();
+    /* renamed from: f */
+    public int f65810f;
+
+    /* renamed from: h */
+    public final String f65811h;
+
+    /* renamed from: n */
+    public final String f65812n;
+
+    /* renamed from: r */
+    public int f65813r;
+
+    /* renamed from: s */
+    public final /* synthetic */ PhotoViewer f65814s;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public rc8(Context context, PhotoViewer photoViewer) {
+        super(context);
+        this.f65814s = photoViewer;
+        this.f65805a = new Paint(1);
+        TextPaint textPaint = new TextPaint(1);
+        this.f65806b = textPaint;
+        textPaint.setTextSize(AbstractC0361gm.m8796M(14.0f));
+        textPaint.setColor(-3289651);
+        this.f65811h = x96.m31732M0(2131754732, "AccDescrVideoCompressLow");
+        this.f65812n = x96.m31732M0(2131754733, "AccDescrVideoCompressHigh");
+        setImportantForAccessibility(1);
+        setFocusable(true);
+        setAccessibilityDelegate(new w66(this, (byte) 1));
     }
 
-    /* renamed from: b */
-    public static void m23438b(final int i, final w07 w07Var, Runnable runnable) {
-        TLRPC.Document m28940F0 = w07Var.m28940F0();
-        if (m28940F0 != null) {
-            final long j = m28940F0.f50268id;
-            if (d97.m5125s1(i).f11979n4.f60533G0.f19289f || f62835b.get(Long.valueOf(j)) != null || f62836c.containsKey(Long.valueOf(j))) {
-                return;
-            }
-            HashMap hashMap = f62837d;
-            ArrayList arrayList = (ArrayList) hashMap.get(Long.valueOf(j));
-            if (arrayList != null) {
-                if (runnable != null) {
-                    arrayList.add(runnable);
-                }
-                f62838e.add(Long.valueOf(j));
-                return;
-            }
-            ArrayList arrayList2 = new ArrayList();
-            if (runnable != null) {
-                arrayList2.add(runnable);
-            }
-            hashMap.put(Long.valueOf(j), arrayList2);
-            final TLRPC.Message message = w07Var.f78764k;
-            final String language = s76.m24179D0().f65696y.getLanguage();
-            final float f = AbstractC1097nl.f46117p;
-            ik3 ik3Var = f62834a;
-            if (ik3Var == null) {
-                ik3Var = new ik3("pkpass", true);
-                f62834a = ik3Var;
-            }
-            ik3Var.postRunnable(new Runnable() { // from class: qc8
-                /* JADX WARN: Code restructure failed: missing block: B:6:0x001c, code lost:
-                
-                    if (r4.exists() == false) goto L8;
-                 */
-                @Override // java.lang.Runnable
-                /*
-                    Code decompiled incorrectly, please refer to instructions dump.
-                */
-                public final void run() {
-                    File file;
-                    Bitmap copy;
-                    String str = language;
-                    float f2 = f;
-                    TLRPC.Message message2 = TLRPC.Message.this;
-                    mc8 mc8Var = null;
-                    if (message2 != null && !TextUtils.isEmpty(message2.attachPath)) {
-                        file = new File(message2.attachPath);
-                    }
-                    file = null;
-                    int i2 = i;
-                    if (file == null) {
-                        b84.m2447H(i2);
-                        File m2454O = b84.m2454O(message2, false, true);
-                        if (m2454O != null && m2454O.exists()) {
-                            file = m2454O;
-                        }
-                    }
-                    long j2 = j;
-                    if (file == null) {
-                        AbstractC1097nl.m16739e3(new t82(j2, i2, w07Var));
-                        return;
-                    }
-                    try {
-                        mc8 m25652e = tc8.m25652e(file, str, f2);
-                        Bitmap bitmap = m25652e.f41903n;
-                        if (bitmap != null && (copy = bitmap.copy(Bitmap.Config.ARGB_8888, true)) != null) {
-                            Utilities.stackBlurBitmap(copy, Math.max(4, Math.max(copy.getWidth(), copy.getHeight()) / 24));
-                            m25652e.f41903n.recycle();
-                            m25652e.f41903n = copy;
-                        }
-                        mc8Var = m25652e;
-                    } catch (sc8 e) {
-                        f84.m7247b("pkpass: " + e.getMessage());
-                    } catch (Throwable th) {
-                        f84.m7252g(th);
-                    }
-                    AbstractC1097nl.m16739e3(new RunnableC1700wt(mc8Var, j2, (byte) 26));
-                }
-            });
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        if (this.f65814s.f55036j8 != 1) {
+            this.f65810f = (((getMeasuredWidth() - (this.f65807c * this.f65814s.f55036j8)) - (((this.f65814s.f55036j8 << 1) - 2) * this.f65808d)) - (this.f65809e << 1)) / (this.f65814s.f55036j8 - 1);
+        } else {
+            this.f65810f = ((getMeasuredWidth() - (this.f65807c * this.f65814s.f55036j8)) - (this.f65808d << 1)) - (this.f65809e << 1);
         }
+        int m8796M = AbstractC0361gm.m8796M(6.0f) + (getMeasuredHeight() / 2);
+        int i = 0;
+        while (i < this.f65814s.f55036j8) {
+            int i2 = this.f65809e;
+            int i3 = this.f65810f + (this.f65808d << 1);
+            int i4 = this.f65807c;
+            int i5 = (i4 / 2) + ((i3 + i4) * i) + i2;
+            int i6 = this.f65814s.f55027i8;
+            Paint paint = this.f65805a;
+            if (i <= i6) {
+                paint.setColor(-11292945);
+            } else {
+                paint.setColor(1728053247);
+            }
+            canvas.drawCircle(i5, m8796M, i == this.f65814s.f55027i8 ? AbstractC0361gm.m8796M(6.0f) : this.f65807c / 2, this.f65805a);
+            if (i != 0) {
+                canvas.drawRect((i == this.f65814s.f55027i8 + 1 ? AbstractC0361gm.m8806O(2.0f) : 0.0f) + (((i5 - (this.f65807c / 2)) - this.f65808d) - this.f65810f), m8796M - AbstractC0361gm.m8796M(1.0f), (r4 + this.f65810f) - (i == this.f65814s.f55027i8 ? AbstractC0361gm.m8806O(2.0f) : 0.0f), AbstractC0361gm.m8796M(2.0f) + m8796M, this.f65805a);
+            }
+            i++;
+        }
+        canvas.drawText(this.f65811h, this.f65809e, m8796M - AbstractC0361gm.m8796M(16.0f), this.f65806b);
+        canvas.drawText(this.f65812n, (getMeasuredWidth() - this.f65809e) - this.f65806b.measureText(this.f65812n), m8796M - AbstractC0361gm.m8796M(16.0f), this.f65806b);
+    }
+
+    @Override // android.view.View
+    public final void onMeasure(int i, int i2) {
+        super.onMeasure(i, i2);
+        this.f65807c = AbstractC0361gm.m8796M(8.0f);
+        this.f65808d = AbstractC0361gm.m8796M(2.0f);
+        this.f65809e = AbstractC0361gm.m8796M(18.0f);
+    }
+
+    @Override // android.view.View
+    public final boolean onTouchEvent(MotionEvent motionEvent) {
+        float x = motionEvent.getX();
+        if (motionEvent.getAction() == 0) {
+            this.f65813r = this.f65814s.f55027i8;
+            getParent().requestDisallowInterceptTouchEvent(true);
+        }
+        int i = 0;
+        if (motionEvent.getAction() == 0 || motionEvent.getAction() == 2) {
+            while (true) {
+                if (i >= this.f65814s.f55036j8) {
+                    break;
+                }
+                int i2 = this.f65809e;
+                int i3 = this.f65810f;
+                int i4 = this.f65808d;
+                int i5 = this.f65807c;
+                int i6 = (((i4 << 1) + i3 + i5) * i) + i2;
+                int i7 = i5 / 2;
+                int i8 = i6 + i7;
+                int i9 = (i3 / 2) + i7 + i4;
+                if (x <= i8 - i9 || x >= i8 + i9) {
+                    i++;
+                } else if (this.f65814s.f55027i8 != i) {
+                    this.f65814s.f55027i8 = i;
+                    this.f65814s.m20721N();
+                    invalidate();
+                    return true;
+                }
+            }
+        } else if (motionEvent.getAction() == 1 || motionEvent.getAction() == 3) {
+            if (this.f65814s.f55027i8 != this.f65813r) {
+                this.f65814s.m20849y1(1);
+            }
+            this.f65814s.f54809N6 = false;
+            return true;
+        }
+        return true;
     }
 }

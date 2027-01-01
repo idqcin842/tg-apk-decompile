@@ -1,47 +1,80 @@
 package p000;
 
-import android.os.Parcel;
-import android.util.Log;
-import com.google.android.gms.common.api.Status;
+import java.util.ArrayList;
 
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class oce extends vd0 {
+public final class oce {
 
-    /* renamed from: q */
-    public final std f48656q;
+    /* renamed from: b */
+    public final String f50385b;
 
-    public oce(std stdVar, l3d l3dVar) {
-        super(kg2.f36753j, l3dVar);
-        this.f48656q = stdVar;
+    /* renamed from: a */
+    public int f50384a = 0;
+
+    /* renamed from: d */
+    public final ArrayList f50387d = new ArrayList();
+
+    /* renamed from: c */
+    public final long f50386c = System.currentTimeMillis();
+
+    public oce(String str) {
+        this.f50385b = str;
     }
 
-    @Override // p000.vd0
-    /* renamed from: n */
-    public final void mo17428n(fw4 fw4Var) {
-        std stdVar = this.f48656q;
-        nne nneVar = (nne) fw4Var;
-        iie iieVar = new iie(this);
-        try {
-            gde gdeVar = stdVar.f67624r;
-            int m29267c = gdeVar.m29267c();
-            byte[] bArr = new byte[m29267c];
-            w4e.m29266b(gdeVar, bArr, m29267c);
-            stdVar.f67617b = bArr;
-            s5f s5fVar = (s5f) nneVar.m25669k();
-            Parcel obtain = Parcel.obtain();
-            obtain.writeInterfaceToken("com.google.android.gms.clearcut.internal.IClearcutLoggerService");
-            int i = hhd.f27072a;
-            obtain.writeStrongBinder(iieVar);
-            obtain.writeInt(1);
-            stdVar.writeToParcel(obtain, 0);
-            try {
-                s5fVar.f65465a.transact(1, obtain, null, 1);
-            } finally {
-                obtain.recycle();
+    /* renamed from: a */
+    public static void m18541a(nce nceVar) {
+        if (nceVar != null) {
+            if (nceVar.f46657b < 0) {
+                oce oceVar = nceVar.f46660e;
+                int i = oceVar.f50384a;
+                oceVar.f50384a = i - 1;
+                nceVar.f46659d = i;
             }
-        } catch (RuntimeException e) {
-            Log.e("ClearcutLoggerApiImpl", "derived ClearcutLogger.MessageProducer ", e);
-            m27436o(new Status(10, "MessageProducer", null, null));
+            nceVar.f46657b = System.currentTimeMillis();
         }
+    }
+
+    /* renamed from: b */
+    public static void m18542b(oce oceVar) {
+        if (oceVar != null) {
+            ArrayList arrayList = oceVar.f50387d;
+            long currentTimeMillis = System.currentTimeMillis() - oceVar.f50386c;
+            StringBuilder sb = new StringBuilder(oceVar.f50385b);
+            sb.append(" total=");
+            sb.append(currentTimeMillis);
+            sb.append("ms\n");
+            for (int i = 0; i < arrayList.size(); i++) {
+                if (arrayList.get(i) != null) {
+                    sb.append("#");
+                    sb.append(i);
+                    int i2 = ((nce) arrayList.get(i)).f46659d;
+                    for (int i3 = 0; i3 < i2; i3++) {
+                        sb.append(" ");
+                    }
+                    sb.append(" ");
+                    sb.append(arrayList.get(i));
+                    sb.append("\n");
+                }
+            }
+            u94.m28727b(sb.toString());
+        }
+    }
+
+    /* renamed from: c */
+    public static void m18543c(oce oceVar, String str) {
+        if (oceVar != null) {
+            oceVar.f50387d.add(new mce(oceVar, str));
+        }
+    }
+
+    /* renamed from: d */
+    public static nce m18544d(oce oceVar, String str) {
+        if (oceVar == null) {
+            return null;
+        }
+        nce nceVar = new nce(oceVar, str);
+        oceVar.f50387d.add(nceVar);
+        return nceVar;
     }
 }

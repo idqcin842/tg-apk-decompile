@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/video/VideoFramesRewinder;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -186,15 +186,15 @@
 
     .line 58
     .line 59
-    new-instance v0, Lgnb;
+    new-instance v0, Laoe;
 
     .line 60
     .line 61
-    const/16 v2, 0x15
+    const/16 v2, 0xb
 
     .line 62
     .line 63
-    invoke-direct {v0, p0, v2}, Lgnb;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, v2}, Laoe;-><init>(Ljava/lang/Object;B)V
 
     .line 64
     .line 65
@@ -203,7 +203,7 @@
 
     .line 67
     .line 68
-    invoke-static {}, Lgba;->o()I
+    invoke-static {}, Lgca;->o()I
 
     .line 69
     .line 70
@@ -434,7 +434,7 @@
     move-result-object p2
 
     .line 37
-    invoke-static {p2}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p2}, Lu94;->b(Ljava/lang/String;)V
 
     .line 38
     .line 39
@@ -567,7 +567,7 @@
     move-result-object p2
 
     .line 106
-    invoke-static {p2}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p2}, Lu94;->b(Ljava/lang/String;)V
 
     .line 107
     .line 108
@@ -663,7 +663,7 @@
 
     .line 152
     .line 153
-    invoke-static {v1}, Lnl;->y2(Landroid/graphics/Bitmap;)V
+    invoke-static {v1}, Lgm;->A2(Landroid/graphics/Bitmap;)V
 
     .line 154
     .line 155
@@ -728,7 +728,7 @@
 
     .line 183
     .line 184
-    invoke-static {p3, p1}, Lxf4;->l(ILjava/util/ArrayList;)Ljava/lang/Object;
+    invoke-static {p3, p1}, Lhb4;->n(ILjava/util/ArrayList;)Ljava/lang/Object;
 
     .line 185
     .line 186
@@ -804,7 +804,7 @@
     move-result-object p1
 
     .line 223
-    invoke-static {p1}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->b(Ljava/lang/String;)V
 
     .line 224
     .line 225
@@ -1199,7 +1199,7 @@
 
     .line 163
     .line 164
-    invoke-static {v15}, Lnl;->y2(Landroid/graphics/Bitmap;)V
+    invoke-static {v15}, Lgm;->A2(Landroid/graphics/Bitmap;)V
 
     .line 165
     .line 166
@@ -1455,26 +1455,26 @@
 
     .line 282
     .line 283
-    invoke-static {v0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 284
     .line 285
     .line 286
     :cond_7
-    new-instance v0, Lv1b;
+    new-instance v0, Ldda;
 
     .line 287
     .line 288
-    const/16 v5, 0xd
+    const/16 v5, 0x12
 
     .line 289
     .line 290
-    invoke-direct/range {v0 .. v5}, Lv1b;-><init>(Ljava/lang/Object;Ljava/lang/Object;JB)V
+    invoke-direct/range {v0 .. v5}, Ldda;-><init>(Ljava/lang/Object;Ljava/lang/Object;JB)V
 
     .line 291
     .line 292
     .line 293
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 294
     .line 295
@@ -1533,7 +1533,7 @@
     move-result-object v0
 
     .line 25
-    invoke-static {v0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 26
     .line 27
@@ -1557,7 +1557,7 @@
 
     .line 36
     .line 37
-    sget-object p1, Lorg/telegram/messenger/Utilities;->i:Lhk3;
+    sget-object p1, Lorg/telegram/messenger/Utilities;->i:Lwl3;
 
     .line 38
     .line 39
@@ -1565,7 +1565,7 @@
 
     .line 40
     .line 41
-    invoke-virtual {p1, p0}, Lhk3;->b(Ljava/lang/Runnable;)V
+    invoke-virtual {p1, p0}, Lwl3;->b(Ljava/lang/Runnable;)V
 
     .line 42
     .line 43
@@ -1864,7 +1864,7 @@
 
     .line 56
     .line 57
-    invoke-static {v2}, Lnl;->y2(Landroid/graphics/Bitmap;)V
+    invoke-static {v2}, Lgm;->A2(Landroid/graphics/Bitmap;)V
 
     .line 58
     .line 59
@@ -1919,7 +1919,7 @@
 
     .line 83
     .line 84
-    invoke-static {v3}, Lnl;->y2(Landroid/graphics/Bitmap;)V
+    invoke-static {v3}, Lgm;->A2(Landroid/graphics/Bitmap;)V
 
     .line 85
     .line 86
@@ -2160,7 +2160,7 @@
     move-result-object p1
 
     .line 111
-    invoke-static {p1}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->b(Ljava/lang/String;)V
 
     .line 112
     .line 113
@@ -2247,7 +2247,7 @@
     move-result-object p1
 
     .line 156
-    invoke-static {p1}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->b(Ljava/lang/String;)V
 
     .line 157
     .line 158
@@ -2432,7 +2432,7 @@
     move-result-object p3
 
     .line 246
-    invoke-static {p3}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p3}, Lu94;->b(Ljava/lang/String;)V
 
     .line 247
     .line 248
@@ -2505,7 +2505,7 @@
 
     .line 18
     .line 19
-    sget v4, Le7c;->t0:I
+    sget v4, Lsue;->w0:I
 
     .line 20
     .line 21

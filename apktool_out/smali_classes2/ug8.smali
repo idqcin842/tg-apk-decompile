@@ -1,82 +1,57 @@
 .class public final Lug8;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/view/ViewTreeObserver$OnPreDrawListener;
+.super Lkg8;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final b:Lorg/telegram/tgnet/TLRPC$Document;
 
-.field public final synthetic b:Lorg/telegram/ui/PopupNotificationActivity;
+.field public final c:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lorg/telegram/ui/PopupNotificationActivity;B)V
-    .locals 0
+.method public constructor <init>(Ljava/lang/Object;Lorg/telegram/tgnet/TLRPC$Document;)V
+    .locals 9
 
     .line 1
-    iput-byte p2, p0, Lug8;->a:B
+    invoke-direct {p0}, Lkg8;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lug8;->b:Lorg/telegram/ui/PopupNotificationActivity;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final onPreDraw()Z
-    .locals 4
-
-    .line 1
-    iget-byte v0, p0, Lug8;->a:B
-
-    .line 2
-    .line 3
-    const/4 v1, 0x1
-
-    .line 4
-    const/high16 v2, 0x42400000    # 48.0f
+    iput-object p2, p0, Lug8;->b:Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 5
     .line 6
-    iget-object v3, p0, Lug8;->b:Lorg/telegram/ui/PopupNotificationActivity;
+    iput-object p1, p0, Lug8;->c:Ljava/lang/Object;
 
     .line 7
     .line 8
-    packed-switch v0, :pswitch_data_0
+    invoke-static {p2}, Lh27;->S2(Lorg/telegram/tgnet/TLRPC$Document;)Z
 
     .line 9
     .line 10
     .line 11
-    iget-object v0, v3, Lorg/telegram/ui/PopupNotificationActivity;->n:Ljy5;
+    iget-object v0, p0, Lkg8;->a:Lorg/telegram/messenger/ImageReceiver;
 
     .line 12
     .line 13
-    invoke-virtual {v0}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+    invoke-static {p2}, Lh27;->G4(Lorg/telegram/tgnet/TLRPC$Document;)Z
 
     .line 14
     .line 15
     .line 16
-    move-result-object v0
+    move-result p0
 
     .line 17
-    invoke-virtual {v0, p0}, Landroid/view/ViewTreeObserver;->removeOnPreDrawListener(Landroid/view/ViewTreeObserver$OnPreDrawListener;)V
+    const/4 v1, 0x1
 
     .line 18
+    if-nez p0, :cond_0
+
     .line 19
     .line 20
-    invoke-virtual {v3}, Lorg/telegram/ui/PopupNotificationActivity;->c()Z
+    invoke-static {p2}, Lh27;->a5(Lorg/telegram/tgnet/TLRPC$Document;)Z
 
     .line 21
     .line 22
@@ -88,162 +63,124 @@
 
     .line 25
     .line 26
-    iget-boolean p0, v3, Lorg/telegram/ui/PopupNotificationActivity;->Y:Z
+    const/4 p0, 0x0
 
     .line 27
+    goto :goto_0
+
     .line 28
-    if-nez p0, :cond_0
+    :cond_0
+    move p0, v1
 
     .line 29
-    .line 30
-    iget-object p0, v3, Lorg/telegram/ui/PopupNotificationActivity;->n:Ljy5;
+    :goto_0
+    invoke-static {p2, v1}, Lh27;->V2(Lorg/telegram/tgnet/TLRPC$Document;Z)Z
 
+    .line 30
     .line 31
     .line 32
-    invoke-virtual {p0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    sget v1, Lw7e;->Wc:I
 
     .line 33
     .line 34
-    .line 35
-    move-result-object p0
+    const/high16 v2, 0x3f800000    # 1.0f
 
+    .line 35
     .line 36
-    check-cast p0, Landroid/view/ViewGroup$MarginLayoutParams;
+    const/4 v3, 0x0
 
     .line 37
-    .line 38
-    invoke-static {}, Lorg/telegram/ui/ActionBar/a;->getCurrentActionBarHeight()I
+    invoke-static {p2, v1, v2, v3}, Lom3;->f(Lorg/telegram/tgnet/TLRPC$Document;IFLs7e;)Lcdb;
 
+    .line 38
     .line 39
     .line 40
+    move-result-object v1
+
     .line 41
-    move-result v0
+    move-object v2, v3
 
     .line 42
-    iput v0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
+    move-object v3, v1
 
     .line 43
-    .line 44
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {p2}, Lfm5;->b(Lorg/telegram/tgnet/TLRPC$Document;)Lfm5;
 
+    .line 44
     .line 45
     .line 46
+    move-result-object v1
+
     .line 47
-    move-result v0
+    iget-wide v4, p2, Lorg/telegram/tgnet/TLRPC$Document;->size:J
 
     .line 48
-    iput v0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
-
     .line 49
-    .line 50
-    const/4 v0, -0x1
+    if-eqz p0, :cond_1
 
+    .line 50
     .line 51
-    iput v0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->width:I
+    const-string p0, "webp"
 
     .line 52
     .line 53
-    iput v0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
+    move-object v6, p0
 
     .line 54
+    goto :goto_1
+
     .line 55
-    iget-object v0, v3, Lorg/telegram/ui/PopupNotificationActivity;->n:Ljy5;
+    :cond_1
+    move-object v6, v2
 
     .line 56
+    :goto_1
+    const/4 v8, 0x0
+
     .line 57
-    invoke-virtual {v0, p0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+    const-string v2, "38_38"
 
     .line 58
     .line 59
+    move-object v7, p1
+
     .line 60
-    const/4 p0, 0x0
+    invoke-virtual/range {v0 .. v8}, Lorg/telegram/messenger/ImageReceiver;->a0(Lfm5;Ljava/lang/String;Landroid/graphics/drawable/Drawable;JLjava/lang/String;Ljava/lang/Object;I)V
 
     .line 61
-    invoke-virtual {v3, p0}, Lorg/telegram/ui/PopupNotificationActivity;->a(I)V
-
     .line 62
     .line 63
-    .line 64
-    :cond_0
-    return v1
+    return-void
+.end method
 
-    .line 65
-    :pswitch_0
-    iget-object v0, v3, Lorg/telegram/ui/PopupNotificationActivity;->f:Landroid/widget/FrameLayout;
 
-    .line 66
-    .line 67
-    if-eqz v0, :cond_1
+# virtual methods
+.method public final c(Landroid/graphics/Canvas;II)V
+    .locals 1
 
-    .line 68
-    .line 69
-    invoke-virtual {v0}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+    .line 1
+    int-to-float p2, p2
 
-    .line 70
-    .line 71
-    .line 72
-    move-result-object v0
+    .line 2
+    int-to-float p3, p3
 
-    .line 73
-    invoke-virtual {v0, p0}, Landroid/view/ViewTreeObserver;->removeOnPreDrawListener(Landroid/view/ViewTreeObserver$OnPreDrawListener;)V
+    .line 3
+    iget-object p0, p0, Lkg8;->a:Lorg/telegram/messenger/ImageReceiver;
 
-    .line 74
-    .line 75
-    .line 76
-    :cond_1
-    invoke-static {}, Lorg/telegram/ui/ActionBar/a;->getCurrentActionBarHeight()I
+    .line 4
+    .line 5
+    const/4 v0, 0x0
 
-    .line 77
-    .line 78
-    .line 79
-    move-result p0
+    .line 6
+    invoke-virtual {p0, v0, v0, p2, p3}, Lorg/telegram/messenger/ImageReceiver;->g0(FFFF)V
 
-    .line 80
-    const/4 v0, 0x2
+    .line 7
+    .line 8
+    .line 9
+    invoke-virtual {p0, p1}, Lorg/telegram/messenger/ImageReceiver;->g(Landroid/graphics/Canvas;)Z
 
-    .line 81
-    invoke-static {v2, p0, v0}, Lbi8;->E(FII)I
-
-    .line 82
-    .line 83
-    .line 84
-    move-result p0
-
-    .line 85
-    iget-object v0, v3, Lorg/telegram/ui/PopupNotificationActivity;->f:Landroid/widget/FrameLayout;
-
-    .line 86
-    .line 87
-    invoke-virtual {v0}, Landroid/view/View;->getPaddingLeft()I
-
-    .line 88
-    .line 89
-    .line 90
-    move-result v2
-
-    .line 91
-    iget-object v3, v3, Lorg/telegram/ui/PopupNotificationActivity;->f:Landroid/widget/FrameLayout;
-
-    .line 92
-    .line 93
-    invoke-virtual {v3}, Landroid/view/View;->getPaddingRight()I
-
-    .line 94
-    .line 95
-    .line 96
-    move-result v3
-
-    .line 97
-    invoke-virtual {v0, v2, p0, v3, p0}, Landroid/view/View;->setPadding(IIII)V
-
-    .line 98
-    .line 99
-    .line 100
-    return v1
-
-    .line 101
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 10
+    .line 11
+    .line 12
+    return-void
 .end method

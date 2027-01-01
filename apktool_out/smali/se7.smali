@@ -1,15 +1,19 @@
 .class public final Lse7;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Ljava/util/HashMap;
+.field public a:Ljava/lang/reflect/Method;
+
+.field public b:Ljava/lang/reflect/Method;
+
+.field public c:Ljava/lang/reflect/Method;
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/Set;)V
-    .locals 4
+.method public constructor <init>(Ljava/lang/reflect/Method;Ljava/lang/reflect/Method;Ljava/lang/reflect/Method;)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -17,149 +21,53 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Ljava/util/HashMap;
+    iput-object p1, p0, Lse7;->a:Ljava/lang/reflect/Method;
 
     .line 5
     .line 6
-    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+    iput-object p2, p0, Lse7;->b:Ljava/lang/reflect/Method;
 
     .line 7
     .line 8
+    iput-object p3, p0, Lse7;->c:Ljava/lang/reflect/Method;
+
     .line 9
-    iput-object v0, p0, Lse7;->a:Ljava/util/HashMap;
-
     .line 10
+    return-void
+.end method
+
+.method public static a()V
+    .locals 2
+
+    .line 1
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    .line 2
+    .line 3
+    const/16 v1, 0x1d
+
+    .line 4
+    .line 5
+    if-ge v0, v1, :cond_0
+
+    .line 6
+    .line 7
+    return-void
+
+    .line 8
+    :cond_0
+    new-instance v0, Ljava/lang/UnsupportedClassVersionError;
+
+    .line 9
+    .line 10
+    const-string v1, "This function can only be used for API Level < 29."
+
     .line 11
-    new-instance v0, Ljava/util/HashMap;
-
     .line 12
-    .line 13
-    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+    invoke-direct {v0, v1}, Ljava/lang/UnsupportedClassVersionError;-><init>(Ljava/lang/String;)V
 
+    .line 13
     .line 14
     .line 15
-    .line 16
-    invoke-interface {p1}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object p1
-
-    .line 20
-    :cond_0
-    :goto_0
-    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 21
-    .line 22
-    .line 23
-    move-result v1
-
-    .line 24
-    if-eqz v1, :cond_2
-
-    .line 25
-    .line 26
-    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-object v1
-
-    .line 30
-    check-cast v1, Lre7;
-
-    .line 31
-    .line 32
-    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 33
-    .line 34
-    .line 35
-    iget-object v2, p0, Lse7;->a:Ljava/util/HashMap;
-
-    .line 36
-    .line 37
-    const-class v3, Lxi5;
-
-    .line 38
-    .line 39
-    invoke-virtual {v2, v3}, Ljava/util/HashMap;->containsKey(Ljava/lang/Object;)Z
-
-    .line 40
-    .line 41
-    .line 42
-    move-result v2
-
-    .line 43
-    if-eqz v2, :cond_1
-
-    .line 44
-    .line 45
-    invoke-virtual {v0, v3}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 46
-    .line 47
-    .line 48
-    move-result-object v2
-
-    .line 49
-    check-cast v2, Ljava/lang/Integer;
-
-    .line 50
-    .line 51
-    invoke-static {v2}, Lvqe;->h(Ljava/lang/Object;)V
-
-    .line 52
-    .line 53
-    .line 54
-    invoke-virtual {v2}, Ljava/lang/Integer;->intValue()I
-
-    .line 55
-    .line 56
-    .line 57
-    move-result v2
-
-    .line 58
-    if-gtz v2, :cond_0
-
-    .line 59
-    .line 60
-    :cond_1
-    iget-object v2, p0, Lse7;->a:Ljava/util/HashMap;
-
-    .line 61
-    .line 62
-    iget-object v1, v1, Lre7;->a:Liu8;
-
-    .line 63
-    .line 64
-    invoke-virtual {v2, v3, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 65
-    .line 66
-    .line 67
-    const/4 v1, 0x0
-
-    .line 68
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 69
-    .line 70
-    .line 71
-    move-result-object v1
-
-    .line 72
-    invoke-virtual {v0, v3, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 73
-    .line 74
-    .line 75
-    goto :goto_0
-
-    .line 76
-    :cond_2
-    return-void
+    throw v0
 .end method

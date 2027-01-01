@@ -1,24 +1,24 @@
 .class public final Lmx1;
 .super Landroid/widget/FrameLayout;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
 .field private final a:Landroid/graphics/Path;
 
-.field public final b:Lce4;
+.field public final b:Liq2;
 
 .field public c:I
 
-.field public final synthetic d:Lqy1;
+.field public final synthetic d:Lny1;
 
 
 # direct methods
-.method public constructor <init>(Lqy1;Landroid/content/Context;)V
+.method public constructor <init>(Lny1;Landroid/content/Context;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lmx1;->d:Lqy1;
+    iput-object p1, p0, Lmx1;->d:Lny1;
 
     .line 2
     .line 3
@@ -40,22 +40,23 @@
 
     .line 12
     .line 13
-    new-instance p1, Lce4;
+    new-instance p1, Liq2;
 
     .line 14
     .line 15
-    const/4 p2, 0x5
+    const/16 p2, 0xe
 
     .line 16
-    invoke-direct {p1, p2}, Lce4;-><init>(B)V
-
     .line 17
+    invoke-direct {p1, p2}, Liq2;-><init>(B)V
+
     .line 18
     .line 19
-    iput-object p1, p0, Lmx1;->b:Lce4;
-
     .line 20
+    iput-object p1, p0, Lmx1;->b:Liq2;
+
     .line 21
+    .line 22
     return-void
 .end method
 
@@ -65,11 +66,11 @@
     .locals 8
 
     .line 1
-    iget-object v0, p0, Lmx1;->d:Lqy1;
+    iget-object v0, p0, Lmx1;->d:Lny1;
 
     .line 2
     .line 3
-    iget-object v1, v0, Lqy1;->K1:Lni0;
+    iget-object v1, v0, Lny1;->N1:Lnj0;
 
     .line 4
     .line 5
@@ -77,7 +78,7 @@
 
     .line 6
     .line 7
-    iget v0, v0, Lqy1;->Z2:F
+    iget v0, v0, Lny1;->c3:F
 
     .line 8
     .line 9
@@ -108,7 +109,7 @@
     .line 20
     .line 21
     .line 22
-    invoke-virtual {v1, p1}, Lni0;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {v1, p1}, Lnj0;->draw(Landroid/graphics/Canvas;)V
 
     .line 23
     .line 24
@@ -118,7 +119,7 @@
 
     .line 26
     .line 27
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 28
     .line 29
@@ -133,7 +134,7 @@
 
     .line 33
     .line 34
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 35
     .line 36
@@ -141,7 +142,7 @@
     move-result v2
 
     .line 38
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 39
     .line 40
@@ -149,7 +150,7 @@
     move-result v1
 
     .line 42
-    sget-object v3, Lnl;->P:Landroid/graphics/RectF;
+    sget-object v3, Lgm;->P:Landroid/graphics/RectF;
 
     .line 43
     .line 44
@@ -299,7 +300,7 @@
 
     .line 115
     .line 116
-    invoke-static {v6}, Lnl;->M(F)I
+    invoke-static {v6}, Lgm;->M(F)I
 
     .line 117
     .line 118
@@ -321,7 +322,7 @@
     const/4 v0, 0x1
 
     .line 126
-    iget-object v2, p0, Lmx1;->b:Lce4;
+    iget-object v2, p0, Lmx1;->b:Liq2;
 
     .line 127
     .line 128
@@ -329,7 +330,7 @@
 
     .line 129
     .line 130
-    invoke-virtual {v2, p1, v3, v0, v4}, Lce4;->t(Landroid/graphics/Canvas;Landroid/graphics/RectF;IF)V
+    invoke-virtual {v2, p1, v3, v0, v4}, Liq2;->o(Landroid/graphics/Canvas;Landroid/graphics/RectF;IF)V
 
     .line 131
     .line 132
@@ -356,7 +357,7 @@
     sub-int/2addr v5, v1
 
     .line 143
-    invoke-static {v6}, Lnl;->M(F)I
+    invoke-static {v6}, Lgm;->M(F)I
 
     .line 144
     .line 145
@@ -414,7 +415,7 @@
     const/4 p0, 0x3
 
     .line 169
-    invoke-virtual {v2, p1, v3, p0, v4}, Lce4;->t(Landroid/graphics/Canvas;Landroid/graphics/RectF;IF)V
+    invoke-virtual {v2, p1, v3, p0, v4}, Liq2;->o(Landroid/graphics/Canvas;Landroid/graphics/RectF;IF)V
 
     .line 170
     .line 171
@@ -440,11 +441,11 @@
 
     .line 2
     .line 3
-    iget-object v1, p0, Lmx1;->d:Lqy1;
+    iget-object v1, p0, Lmx1;->d:Lny1;
 
     .line 4
     .line 5
-    iget-object v1, v1, Lqy1;->C0:Landroid/widget/ImageView;
+    iget-object v1, v1, Lny1;->F0:Landroid/widget/ImageView;
 
     .line 6
     .line 7
@@ -583,7 +584,7 @@
     move-result-object p0
 
     .line 72
-    sget-object p1, Ld03;->h:Ld03;
+    sget-object p1, Lb03;->h:Lb03;
 
     .line 73
     .line 74

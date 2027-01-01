@@ -1,137 +1,44 @@
 package p000;
 
-import android.content.DialogInterface;
+import java.util.concurrent.atomic.AtomicBoolean;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class pk0 implements Runnable {
+public final /* synthetic */ class pk0 implements twe {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f57346a;
+    public final /* synthetic */ byte f59517a;
 
     /* renamed from: b */
-    public final /* synthetic */ yk0 f57347b;
+    public final /* synthetic */ AtomicBoolean f59518b;
 
-    public /* synthetic */ pk0(yk0 yk0Var, byte b) {
-        this.f57346a = b;
-        this.f57347b = yk0Var;
+    /* renamed from: c */
+    public final /* synthetic */ ay0 f59519c;
+
+    public /* synthetic */ pk0(AtomicBoolean atomicBoolean, ay0 ay0Var, byte b) {
+        this.f59517a = b;
+        this.f59518b = atomicBoolean;
+        this.f59519c = ay0Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f57346a;
-        final byte b2 = 1;
-        final byte b3 = 0;
-        final yk0 yk0Var = this.f57347b;
+    @Override // p000.twe
+    /* renamed from: a */
+    public final void mo153a(Object obj) {
+        byte b = this.f59517a;
+        ay0 ay0Var = this.f59519c;
+        AtomicBoolean atomicBoolean = this.f59518b;
         switch (b) {
             case 0:
-                AbstractC1097nl.m16822v1(yk0Var.f43465j1);
-                break;
-            case 1:
-                zk7.m32464f(e7c.f14729t0).m32473k(zk7.f90661X2, yk0Var.f87503S1, Boolean.TRUE);
-                break;
-            case 2:
-                zk7.m32464f(e7c.f14729t0).m32473k(zk7.f90661X2, yk0Var.f87503S1, Boolean.FALSE);
-                break;
-            case 3:
-                dj8 dj8Var = new dj8(yk0Var.f43469n1, yk0Var.f40343a, null, yk0Var.f40306H0);
-                dj8Var.setOnDismissListener(new DialogInterface.OnDismissListener() { // from class: sk0
-                    @Override // android.content.DialogInterface.OnDismissListener
-                    public final void onDismiss(DialogInterface dialogInterface) {
-                        byte b4 = b2;
-                        yk0 yk0Var2 = yk0Var;
-                        switch (b4) {
-                            case 0:
-                                xb5 xb5Var = yk0Var2.f87508X1.f45877r;
-                                if (xb5Var != null) {
-                                    xb5Var.setPaused(false);
-                                    break;
-                                }
-                                break;
-                            default:
-                                xb5 xb5Var2 = yk0Var2.f87508X1.f45877r;
-                                if (xb5Var2 != null) {
-                                    xb5Var2.setPaused(false);
-                                    break;
-                                }
-                                break;
-                        }
-                    }
-                });
-                dj8Var.setOnShowListener(new DialogInterface.OnShowListener() { // from class: tk0
-                    @Override // android.content.DialogInterface.OnShowListener
-                    public final void onShow(DialogInterface dialogInterface) {
-                        byte b4 = b2;
-                        yk0 yk0Var2 = yk0Var;
-                        switch (b4) {
-                            case 0:
-                                xb5 xb5Var = yk0Var2.f87508X1.f45877r;
-                                if (xb5Var != null) {
-                                    xb5Var.setPaused(true);
-                                    break;
-                                }
-                                break;
-                            default:
-                                xb5 xb5Var2 = yk0Var2.f87508X1.f45877r;
-                                if (xb5Var2 != null) {
-                                    xb5Var2.setPaused(true);
-                                    break;
-                                }
-                                break;
-                        }
-                    }
-                });
-                dj8Var.show();
+                if (!atomicBoolean.get()) {
+                    ay0Var.mo1743b();
+                    break;
+                }
                 break;
             default:
-                dj8 dj8Var2 = new dj8(yk0Var.f43469n1, yk0Var.f40343a, null, yk0Var.f40306H0);
-                dj8Var2.setOnDismissListener(new DialogInterface.OnDismissListener() { // from class: sk0
-                    @Override // android.content.DialogInterface.OnDismissListener
-                    public final void onDismiss(DialogInterface dialogInterface) {
-                        byte b4 = b3;
-                        yk0 yk0Var2 = yk0Var;
-                        switch (b4) {
-                            case 0:
-                                xb5 xb5Var = yk0Var2.f87508X1.f45877r;
-                                if (xb5Var != null) {
-                                    xb5Var.setPaused(false);
-                                    break;
-                                }
-                                break;
-                            default:
-                                xb5 xb5Var2 = yk0Var2.f87508X1.f45877r;
-                                if (xb5Var2 != null) {
-                                    xb5Var2.setPaused(false);
-                                    break;
-                                }
-                                break;
-                        }
-                    }
-                });
-                dj8Var2.setOnShowListener(new DialogInterface.OnShowListener() { // from class: tk0
-                    @Override // android.content.DialogInterface.OnShowListener
-                    public final void onShow(DialogInterface dialogInterface) {
-                        byte b4 = b3;
-                        yk0 yk0Var2 = yk0Var;
-                        switch (b4) {
-                            case 0:
-                                xb5 xb5Var = yk0Var2.f87508X1.f45877r;
-                                if (xb5Var != null) {
-                                    xb5Var.setPaused(true);
-                                    break;
-                                }
-                                break;
-                            default:
-                                xb5 xb5Var2 = yk0Var2.f87508X1.f45877r;
-                                if (xb5Var2 != null) {
-                                    xb5Var2.setPaused(true);
-                                    break;
-                                }
-                                break;
-                        }
-                    }
-                });
-                dj8Var2.show();
+                if (!atomicBoolean.get() && ay0Var != null) {
+                    ay0Var.mo1743b();
+                    break;
+                }
                 break;
         }
     }

@@ -1,59 +1,48 @@
 package p000;
 
-import android.graphics.RectF;
-import android.view.View;
-import org.telegram.p006ui.ProfileActivity;
+import android.animation.ValueAnimator;
+import android.view.GestureDetector;
+import android.view.MotionEvent;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class mn8 extends c16 {
+public final class mn8 extends GestureDetector.SimpleOnGestureListener {
 
-    /* renamed from: I */
-    public final /* synthetic */ ProfileActivity f42903I;
+    /* renamed from: a */
+    public boolean f44594a;
 
-    public mn8(ProfileActivity profileActivity) {
-        this.f42903I = profileActivity;
+    /* renamed from: b */
+    public boolean f44595b;
+
+    /* renamed from: c */
+    public final /* synthetic */ u5f f44596c;
+
+    public mn8(u5f u5fVar) {
+        this.f44596c = u5fVar;
     }
 
-    @Override // p000.c16, p000.u49
-    /* renamed from: n0 */
-    public final int mo3507n0(int i, ye2 ye2Var, g59 g59Var) {
-        ProfileActivity profileActivity = this.f42903I;
-        View m26333m = profileActivity.f53766c.m26333m(0);
-        if (m26333m != null && !profileActivity.f53589G0) {
-            int top = m26333m.getTop() - profileActivity.m20159n2();
-            if (profileActivity.f53878p2) {
-                if (i >= top) {
-                    profileActivity.f53878p2 = false;
-                    i = top;
-                } else if (profileActivity.f53748a.getScrollState() == 1 && !profileActivity.f53886q2) {
-                    i /= 2;
-                }
-            } else if (top > i) {
-                if (!profileActivity.f53868o0.f67411Y0.isEmpty() && profileActivity.f53794f0.getImageReceiver().m17943E() && !AbstractC1097nl.m16597C1() && ((!profileActivity.f53870o2 && !AbstractC1097nl.m16672R1()) || profileActivity.f53613J0)) {
-                    profileActivity.f53878p2 = profileActivity.f53623K2 == null;
-                }
-                i = top;
+    @Override // android.view.GestureDetector.SimpleOnGestureListener, android.view.GestureDetector.OnGestureListener
+    public final boolean onDown(MotionEvent motionEvent) {
+        this.f44594a = true;
+        return super.onDown(motionEvent);
+    }
+
+    @Override // android.view.GestureDetector.SimpleOnGestureListener, android.view.GestureDetector.OnGestureListener
+    public final boolean onScroll(MotionEvent motionEvent, MotionEvent motionEvent2, float f, float f2) {
+        float x = motionEvent.getX() - motionEvent2.getX();
+        float y = motionEvent.getY() - motionEvent2.getY();
+        if (Math.abs(x) > AbstractC0361gm.m8886d1(true, 0.4f) && Math.abs(x) / 3.0f > y && this.f44594a && !this.f44595b) {
+            this.f44594a = false;
+            RunnableC1106nu runnableC1106nu = new RunnableC1106nu(this, x, (byte) 4);
+            u5f u5fVar = this.f44596c;
+            ValueAnimator valueAnimator = u5fVar.f59810b0;
+            if (valueAnimator != null) {
+                this.f44595b = true;
+                AbstractC0361gm.m8914i3(runnableC1106nu, (valueAnimator.getDuration() - u5fVar.f59810b0.getCurrentPlayTime()) + 50);
+            } else {
+                runnableC1106nu.run();
             }
         }
-        if (!profileActivity.f53654O1 || profileActivity.f53748a.f3005Q0) {
-            return super.mo3507n0(i, ye2Var, g59Var);
-        }
-        return 0;
-    }
-
-    @Override // p000.c16, p000.u49
-    /* renamed from: x0 */
-    public final boolean mo3509x0() {
-        return this.f42903I.f53893r0 != null;
-    }
-
-    @Override // p000.c16
-    /* renamed from: y0 */
-    public final void mo3510y0(g59 g59Var, int[] iArr) {
-        super.mo3510y0(g59Var, iArr);
-        int i = iArr[0];
-        RectF rectF = ProfileActivity.f53542s7;
-        iArr[0] = Math.max(i, this.f42903I.m20153l2());
+        return super.onScroll(motionEvent, motionEvent2, f, f2);
     }
 }

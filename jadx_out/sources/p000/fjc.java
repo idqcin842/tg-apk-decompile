@@ -1,42 +1,42 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class fjc implements Runnable {
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f18881a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class fjc extends rhc {
+    private int flags;
+    public u6c peer;
+    public ArrayList<Integer> messages = new ArrayList<>();
+    public ArrayList<Integer> sent_messages = new ArrayList<>();
 
-    /* renamed from: b */
-    public final /* synthetic */ kjc f18882b;
-
-    /* renamed from: c */
-    public final /* synthetic */ int f18883c;
-
-    public /* synthetic */ fjc(kjc kjcVar, int i, byte b) {
-        this.f18881a = b;
-        this.f18882b = kjcVar;
-        this.f18883c = i;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateDeleteScheduledMessages";
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f18881a;
-        int i = this.f18883c;
-        kjc kjcVar = this.f18882b;
-        switch (b) {
-            case 0:
-                AbstractC1097nl.m16739e3(new fjc(kjcVar, i, (byte) 2));
-                break;
-            case 1:
-                AbstractC1097nl.m16739e3(new fjc(kjcVar, i, (byte) 3));
-                break;
-            case 2:
-                kjcVar.m14187c(i);
-                break;
-            default:
-                kjcVar.m14185a(i);
-                break;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.peer = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.messages = Vector.deserializeInt(inputSerializedData, z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.sent_messages = Vector.deserializeInt(inputSerializedData, z);
+        }
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-223929981);
+        outputSerializedData.writeInt32(this.flags);
+        this.peer.serializeToStream(outputSerializedData);
+        Vector.serializeInt(outputSerializedData, this.messages);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            Vector.serializeInt(outputSerializedData, this.sent_messages);
         }
     }
 }

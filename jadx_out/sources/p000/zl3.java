@@ -1,26 +1,37 @@
 package p000;
 
-import org.telegram.tgnet.TLObject;
+import java.util.concurrent.CountDownLatch;
+import java.util.concurrent.PriorityBlockingQueue;
+import java.util.concurrent.ThreadPoolExecutor;
+import java.util.concurrent.TimeUnit;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class zl3 {
+public final class zl3 extends ThreadPoolExecutor implements AutoCloseable {
 
     /* renamed from: a */
-    public TLObject f90894a;
+    public final /* synthetic */ cu2 f93605a;
 
-    /* renamed from: b */
-    public int f90895b;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public zl3(cu2 cu2Var, PriorityBlockingQueue priorityBlockingQueue) {
+        super(1, 1, 60L, TimeUnit.SECONDS, priorityBlockingQueue);
+        this.f93605a = cu2Var;
+    }
 
-    /* renamed from: c */
-    public long f90896c;
+    @Override // java.util.concurrent.ThreadPoolExecutor
+    public final void beforeExecute(Thread thread, Runnable runnable) {
+        CountDownLatch countDownLatch = (CountDownLatch) this.f93605a.f9917c;
+        if (countDownLatch != null) {
+            try {
+                countDownLatch.await();
+            } catch (InterruptedException e) {
+                u94.m28732g(e);
+            }
+        }
+    }
 
-    /* renamed from: d */
-    public boolean f90897d;
-
-    /* renamed from: e */
-    public boolean f90898e;
-
-    /* renamed from: f */
-    public String f90899f;
+    @Override // java.lang.AutoCloseable
+    public final /* synthetic */ void close() {
+        AbstractC1742y2.m32580d(this);
+    }
 }

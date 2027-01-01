@@ -5,24 +5,24 @@ import androidx.car.app.IOnDoneCallback;
 import androidx.car.app.model.IOnCheckedChangeListener;
 import androidx.car.app.model.OnCheckedChangeDelegateImpl;
 import androidx.car.app.utils.AbstractC0060e;
-import p000.d79;
-import p000.kp7;
-import p000.pp7;
-import p000.ppb;
-import p000.xub;
+import p000.hde;
+import p000.j89;
+import p000.lr7;
+import p000.qr7;
+import p000.t1e;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public class OnCheckedChangeDelegateImpl implements kp7 {
+public class OnCheckedChangeDelegateImpl implements lr7 {
     private final IOnCheckedChangeListener mStub;
 
     /* JADX INFO: Access modifiers changed from: private */
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     static class OnCheckedChangeListenerStub extends IOnCheckedChangeListener.Stub {
-        private final ppb mListener;
+        private final hde mListener;
 
-        public OnCheckedChangeListenerStub(ppb ppbVar) {
+        public OnCheckedChangeListenerStub(hde hdeVar) {
         }
 
         /* JADX INFO: Access modifiers changed from: private */
@@ -32,10 +32,10 @@ public class OnCheckedChangeDelegateImpl implements kp7 {
 
         @Override // androidx.car.app.model.IOnCheckedChangeListener
         public void onCheckedChange(final boolean z, IOnDoneCallback iOnDoneCallback) {
-            AbstractC0060e.m1417c(iOnDoneCallback, "onCheckedChange", new d79() { // from class: androidx.car.app.model.d
-                @Override // p000.d79
+            AbstractC0060e.m1152c(iOnDoneCallback, "onCheckedChange", new j89() { // from class: androidx.car.app.model.d
+                @Override // p000.j89
                 /* renamed from: a */
-                public final Object mo1388a() {
+                public final Object mo1123a() {
                     Object lambda$onCheckedChange$0;
                     lambda$onCheckedChange$0 = OnCheckedChangeDelegateImpl.OnCheckedChangeListenerStub.this.lambda$onCheckedChange$0(z);
                     return lambda$onCheckedChange$0;
@@ -44,21 +44,21 @@ public class OnCheckedChangeDelegateImpl implements kp7 {
         }
     }
 
-    private OnCheckedChangeDelegateImpl(ppb ppbVar) {
-        this.mStub = new OnCheckedChangeListenerStub(ppbVar);
+    private OnCheckedChangeDelegateImpl(hde hdeVar) {
+        this.mStub = new OnCheckedChangeListenerStub(hdeVar);
     }
 
-    public static kp7 create(ppb ppbVar) {
-        return new OnCheckedChangeDelegateImpl(ppbVar);
+    public static lr7 create(hde hdeVar) {
+        return new OnCheckedChangeDelegateImpl(hdeVar);
     }
 
-    public void sendCheckedChange(boolean z, pp7 pp7Var) {
+    public void sendCheckedChange(boolean z, qr7 qr7Var) {
         try {
             IOnCheckedChangeListener iOnCheckedChangeListener = this.mStub;
             Objects.requireNonNull(iOnCheckedChangeListener);
-            iOnCheckedChangeListener.onCheckedChange(z, AbstractC0060e.m1415a());
+            iOnCheckedChangeListener.onCheckedChange(z, AbstractC0060e.m1150a());
         } catch (RemoteException e) {
-            xub.m31024m(e);
+            t1e.m27433i(e);
         }
     }
 

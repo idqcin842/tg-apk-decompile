@@ -1,294 +1,205 @@
-.class public final Lvca;
-.super Ls49;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lvca;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Loca;
+.field public final synthetic a:B
 
-.field public final synthetic b:Lnfa;
+.field public final synthetic b:Lsfa;
+
+.field public final synthetic c:Ly7;
+
+.field public final synthetic d:Ly7;
 
 
 # direct methods
-.method public constructor <init>(Lnfa;Loca;)V
+.method public synthetic constructor <init>(Lsfa;Ly7;Ly7;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p4, p0, Lvca;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lvca;->b:Lsfa;
+
     .line 4
-    iput-object p1, p0, Lvca;->b:Lnfa;
-
     .line 5
-    .line 6
-    iput-object p2, p0, Lvca;->a:Loca;
+    iput-object p2, p0, Lvca;->c:Ly7;
 
+    .line 6
     .line 7
+    iput-object p3, p0, Lvca;->d:Ly7;
+
     .line 8
+    .line 9
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 10
+    .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final d(Landroid/graphics/Rect;Landroid/view/View;Landroidx/recyclerview/widget/RecyclerView;Lg59;)V
-    .locals 2
+.method public final run()V
+    .locals 4
 
     .line 1
-    iget-object p3, p0, Lvca;->a:Loca;
+    iget-byte v0, p0, Lvca;->a:B
 
     .line 2
     .line 3
-    iget-object p4, p3, Liea;->h:Lrca;
+    const/4 v1, 0x1
 
     .line 4
-    .line 5
-    invoke-virtual {p4}, Landroidx/recyclerview/widget/RecyclerView;->getAdapter()Lm49;
+    iget-object v2, p0, Lvca;->d:Ly7;
 
+    .line 5
     .line 6
+    iget-object v3, p0, Lvca;->c:Ly7;
+
     .line 7
     .line 8
-    move-result-object p4
+    iget-object p0, p0, Lvca;->b:Lsfa;
 
     .line 9
-    iget-object p0, p0, Lvca;->b:Lnfa;
-
     .line 10
-    .line 11
-    iget-object p0, p0, Lnfa;->R:Ldea;
+    packed-switch v0, :pswitch_data_0
 
+    .line 11
     .line 12
     .line 13
-    const/4 v0, 0x0
+    if-eqz p0, :cond_0
 
     .line 14
-    if-ne p4, p0, :cond_2
-
     .line 15
-    .line 16
-    invoke-static {p2}, Landroidx/recyclerview/widget/RecyclerView;->S(Landroid/view/View;)I
+    iget-object p0, p0, Lsfa;->s:Ln2b;
 
+    .line 16
     .line 17
+    if-eqz p0, :cond_0
+
     .line 18
     .line 19
-    move-result p0
+    invoke-virtual {v3}, Ly7;->getCheckView()Lce2;
 
     .line 20
-    iput v0, p1, Landroid/graphics/Rect;->left:I
-
     .line 21
     .line 22
-    iput v0, p1, Landroid/graphics/Rect;->bottom:I
+    move-result-object v0
 
     .line 23
+    iget-object v0, v0, Lce2;->a:Lorg/telegram/ui/Components/CheckBoxBase;
+
     .line 24
-    iget-object p2, p3, Liea;->x:Lpca;
-
     .line 25
-    .line 26
-    invoke-virtual {p2}, Lt24;->z1()V
+    iget-boolean v0, v0, Lorg/telegram/ui/Components/CheckBoxBase;->q:Z
 
+    .line 26
     .line 27
+    invoke-virtual {v2}, Ly7;->getCheckView()Lce2;
+
     .line 28
     .line 29
-    iget p2, p2, Lt24;->U:I
-
     .line 30
+    move-result-object v2
+
     .line 31
-    const/high16 p4, 0x40000000    # 2.0f
+    iget-object v2, v2, Lce2;->a:Lorg/telegram/ui/Components/CheckBoxBase;
 
     .line 32
     .line 33
-    if-gt p0, p2, :cond_0
+    iget-boolean v2, v2, Lorg/telegram/ui/Components/CheckBoxBase;->q:Z
 
     .line 34
     .line 35
-    iput v0, p1, Landroid/graphics/Rect;->top:I
+    iput-boolean v0, p0, Ln2b;->n:Z
 
     .line 36
     .line 37
-    goto :goto_0
+    iput-boolean v2, p0, Ln2b;->o:Z
 
     .line 38
-    :cond_0
-    invoke-static {p4}, Lnl;->M(F)I
-
     .line 39
+    invoke-virtual {p0, v1}, Ln2b;->d(Z)V
+
     .line 40
     .line 41
-    move-result p2
-
     .line 42
-    iput p2, p1, Landroid/graphics/Rect;->top:I
-
-    .line 43
-    .line 44
-    :goto_0
-    iget-object p2, p3, Liea;->x:Lpca;
-
-    .line 45
-    .line 46
-    invoke-virtual {p2, p0}, Lt24;->C1(I)Z
-
-    .line 47
-    .line 48
-    .line 49
-    move-result p0
-
-    .line 50
-    if-nez p0, :cond_1
-
-    .line 51
-    .line 52
-    invoke-static {p4}, Lnl;->M(F)I
-
-    .line 53
-    .line 54
-    .line 55
-    move-result v0
-
-    .line 56
-    :cond_1
-    iput v0, p1, Landroid/graphics/Rect;->right:I
-
-    .line 57
-    .line 58
+    :cond_0
     return-void
 
-    .line 59
-    :cond_2
-    instance-of p0, p2, Lrfa;
+    .line 43
+    :pswitch_0
+    if-eqz p0, :cond_1
 
+    .line 44
+    .line 45
+    iget-object p0, p0, Lsfa;->s:Ln2b;
+
+    .line 46
+    .line 47
+    if-eqz p0, :cond_1
+
+    .line 48
+    .line 49
+    invoke-virtual {v3}, Ly7;->getCheckView()Lce2;
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object v0
+
+    .line 53
+    iget-object v0, v0, Lce2;->a:Lorg/telegram/ui/Components/CheckBoxBase;
+
+    .line 54
+    .line 55
+    iget-boolean v0, v0, Lorg/telegram/ui/Components/CheckBoxBase;->q:Z
+
+    .line 56
+    .line 57
+    invoke-virtual {v2}, Ly7;->getCheckView()Lce2;
+
+    .line 58
+    .line 59
     .line 60
+    move-result-object v2
+
     .line 61
-    if-eqz p0, :cond_6
+    iget-object v2, v2, Lce2;->a:Lorg/telegram/ui/Components/CheckBoxBase;
 
     .line 62
     .line 63
-    check-cast p2, Lrfa;
+    iget-boolean v2, v2, Lorg/telegram/ui/Components/CheckBoxBase;->q:Z
 
     .line 64
     .line 65
-    iget-object p0, p3, Liea;->h:Lrca;
+    iput-boolean v0, p0, Ln2b;->n:Z
 
     .line 66
     .line 67
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iput-boolean v2, p0, Ln2b;->o:Z
 
     .line 68
     .line 69
-    .line 70
-    invoke-static {p2}, Landroidx/recyclerview/widget/RecyclerView;->S(Landroid/view/View;)I
+    invoke-virtual {p0, v1}, Ln2b;->d(Z)V
 
+    .line 70
     .line 71
     .line 72
+    :cond_1
+    return-void
+
     .line 73
-    move-result p0
-
-    .line 74
-    iget-object p3, p3, Liea;->x:Lpca;
-
-    .line 75
-    .line 76
-    iget p3, p3, Lg25;->J:I
-
-    .line 77
-    .line 78
-    const/4 p4, 0x1
-
-    .line 79
-    if-ge p0, p3, :cond_3
-
-    .line 80
-    .line 81
-    move v1, p4
-
-    .line 82
-    goto :goto_1
-
-    .line 83
-    :cond_3
-    move v1, v0
-
-    .line 84
-    :goto_1
-    iput-boolean v1, p2, Lrfa;->b0:Z
-
-    .line 85
-    .line 86
-    rem-int/2addr p0, p3
-
-    .line 87
-    if-nez p0, :cond_4
-
-    .line 88
-    .line 89
-    move v1, p4
-
-    .line 90
-    goto :goto_2
-
-    .line 91
-    :cond_4
-    move v1, v0
-
-    .line 92
-    :goto_2
-    iput-boolean v1, p2, Lrfa;->W:Z
-
-    .line 93
-    .line 94
-    sub-int/2addr p3, p4
-
-    .line 95
-    if-eq p0, p3, :cond_5
-
-    .line 96
-    .line 97
-    move p4, v0
-
-    .line 98
-    :cond_5
-    iput-boolean p4, p2, Lrfa;->a0:Z
-
-    .line 99
-    .line 100
-    iput v0, p1, Landroid/graphics/Rect;->left:I
-
-    .line 101
-    .line 102
-    iput v0, p1, Landroid/graphics/Rect;->top:I
-
-    .line 103
-    .line 104
-    iput v0, p1, Landroid/graphics/Rect;->bottom:I
-
-    .line 105
-    .line 106
-    iput v0, p1, Landroid/graphics/Rect;->right:I
-
-    .line 107
-    .line 108
-    return-void
-
-    .line 109
-    :cond_6
-    iput v0, p1, Landroid/graphics/Rect;->left:I
-
-    .line 110
-    .line 111
-    iput v0, p1, Landroid/graphics/Rect;->top:I
-
-    .line 112
-    .line 113
-    iput v0, p1, Landroid/graphics/Rect;->bottom:I
-
-    .line 114
-    .line 115
-    iput v0, p1, Landroid/graphics/Rect;->right:I
-
-    .line 116
-    .line 117
-    return-void
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

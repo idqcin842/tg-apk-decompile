@@ -1,39 +1,93 @@
 package p000;
 
-import java.util.Comparator;
-import org.telegram.p006ui.Dictation.DictationAsr;
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+import android.view.View;
+import android.view.ViewPropertyAnimator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class sh3 implements Comparator {
+public final class sh3 extends AnimatorListenerAdapter {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f66708a;
+    public final /* synthetic */ byte f69421a = 1;
 
     /* renamed from: b */
-    public final /* synthetic */ float[] f66709b;
+    public final /* synthetic */ o69 f69422b;
 
-    public /* synthetic */ sh3(float[] fArr, byte b) {
-        this.f66708a = b;
-        this.f66709b = fArr;
+    /* renamed from: c */
+    public final /* synthetic */ View f69423c;
+
+    /* renamed from: d */
+    public final /* synthetic */ ViewPropertyAnimator f69424d;
+
+    /* renamed from: e */
+    public final /* synthetic */ qe3 f69425e;
+
+    public sh3(qe3 qe3Var, o69 o69Var, ViewPropertyAnimator viewPropertyAnimator, View view) {
+        this.f69425e = qe3Var;
+        this.f69422b = o69Var;
+        this.f69424d = viewPropertyAnimator;
+        this.f69423c = view;
     }
 
-    @Override // java.util.Comparator
-    public final int compare(Object obj, Object obj2) {
-        byte b = this.f66708a;
-        float[] fArr = this.f66709b;
-        Integer num = (Integer) obj;
-        Integer num2 = (Integer) obj2;
-        switch (b) {
-            case 0:
-                bi3[] bi3VarArr = DictationAsr.f52550a;
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationCancel(Animator animator) {
+        switch (this.f69421a) {
+            case 1:
+                this.f69423c.setAlpha(1.0f);
                 break;
-            case 3:
-                float f = fArr[num.intValue()];
-                float log = f > 0.0f ? (float) Math.log(f) : 0.0f;
-                float f2 = fArr[num2.intValue()];
+            default:
+                super.onAnimationCancel(animator);
                 break;
         }
-        return Float.compare(fArr[(num.intValue() * 3) + 2], fArr[(num2.intValue() * 3) + 2]);
+    }
+
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        byte b = this.f69421a;
+        o69 o69Var = this.f69422b;
+        qe3 qe3Var = this.f69425e;
+        ViewPropertyAnimator viewPropertyAnimator = this.f69424d;
+        switch (b) {
+            case 0:
+                viewPropertyAnimator.setListener(null);
+                this.f69423c.setAlpha(1.0f);
+                qe3Var.m31604d(o69Var);
+                qe3Var.f62768x.remove(o69Var);
+                qe3Var.m24691A();
+                break;
+            default:
+                viewPropertyAnimator.setListener(null);
+                qe3Var.m2456u(o69Var);
+                qe3Var.f62766v.remove(o69Var);
+                qe3Var.m24691A();
+                View view = o69Var.f49577a;
+                if (view instanceof mc3) {
+                    ((mc3) view).setMoving(false);
+                    break;
+                }
+                break;
+        }
+    }
+
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationStart(Animator animator) {
+        switch (this.f69421a) {
+            case 0:
+                this.f69425e.mo2460y();
+                break;
+        }
+    }
+
+    public sh3(qe3 qe3Var, o69 o69Var, View view, ViewPropertyAnimator viewPropertyAnimator) {
+        this.f69425e = qe3Var;
+        this.f69422b = o69Var;
+        this.f69423c = view;
+        this.f69424d = viewPropertyAnimator;
+    }
+
+    /* renamed from: a */
+    private final void m26971a(Animator animator) {
     }
 }

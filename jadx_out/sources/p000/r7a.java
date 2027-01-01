@@ -1,215 +1,88 @@
 package p000;
 
-import java.util.AbstractCollection;
-import java.util.ArrayList;
-import java.util.Collection;
-import java.util.Iterator;
-import java.util.List;
-import java.util.RandomAccess;
-import java.util.Set;
+import android.app.Activity;
+import android.view.KeyEvent;
+import android.view.View;
+import android.widget.ImageView;
+import org.telegram.messenger.web.R;
+import org.telegram.p006ui.Components.ChatActivityEnterView;
+import org.telegram.p006ui.Components.Switch;
+import org.telegram.p006ui.Components.UndoView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public class r7a extends AbstractCollection implements Set {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class r7a implements View.OnClickListener {
 
     /* renamed from: a */
-    public final Set f62443a;
+    public final /* synthetic */ byte f64937a;
 
     /* renamed from: b */
-    public final jh8 f62444b;
+    public final /* synthetic */ Object f64938b;
 
-    public r7a(Set set, jh8 jh8Var) {
-        this.f62443a = set;
-        this.f62444b = jh8Var;
+    /* renamed from: c */
+    public final /* synthetic */ Object f64939c;
+
+    /* renamed from: d */
+    public final /* synthetic */ KeyEvent.Callback f64940d;
+
+    public /* synthetic */ r7a(KeyEvent.Callback callback, Object obj, Object obj2, byte b) {
+        this.f64937a = b;
+        this.f64940d = callback;
+        this.f64938b = obj;
+        this.f64939c = obj2;
     }
 
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final boolean add(Object obj) {
-        yqe.m31864f(this.f62444b.apply(obj));
-        return this.f62443a.add(obj);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final boolean addAll(Collection collection) {
-        Iterator it = collection.iterator();
-        while (it.hasNext()) {
-            yqe.m31864f(this.f62444b.apply(it.next()));
-        }
-        return this.f62443a.addAll(collection);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final void clear() {
-        Set set = this.f62443a;
-        boolean z = set instanceof RandomAccess;
-        jh8 jh8Var = this.f62444b;
-        if (!z || !(set instanceof List)) {
-            Iterator it = set.iterator();
-            jh8Var.getClass();
-            while (it.hasNext()) {
-                if (jh8Var.apply(it.next())) {
-                    it.remove();
-                }
-            }
-            return;
-        }
-        List list = (List) set;
-        jh8Var.getClass();
-        int i = 0;
-        for (int i2 = 0; i2 < list.size(); i2++) {
-            Object obj = list.get(i2);
-            if (!jh8Var.apply(obj)) {
-                if (i2 > i) {
-                    try {
-                        list.set(i, obj);
-                    } catch (IllegalArgumentException unused) {
-                        gle.m9685c(list, jh8Var, i, i2);
-                        return;
-                    } catch (UnsupportedOperationException unused2) {
-                        gle.m9685c(list, jh8Var, i, i2);
-                        return;
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        String str;
+        int i;
+        byte b = this.f64937a;
+        Object obj = this.f64939c;
+        Object obj2 = this.f64938b;
+        KeyEvent.Callback callback = this.f64940d;
+        switch (b) {
+            case 0:
+                ((Switch) ((xv1) obj2).f87594f).m20190c(!r10.f53828h, true);
+                ((reb) obj).encrypted_requests_disabled = !r10.f53828h;
+                ((s7a) callback).m26768A0();
+                break;
+            case 1:
+                ((Switch) ((xv1) obj2).f87594f).m20190c(!r10.f53828h, true);
+                ((reb) obj).call_requests_disabled = !r10.f53828h;
+                ((s7a) callback).m26768A0();
+                break;
+            default:
+                ChatActivityEnterView chatActivityEnterView = (ChatActivityEnterView) callback;
+                ImageView imageView = chatActivityEnterView.f52567A2;
+                pr1 pr1Var = (pr1) obj2;
+                if (pr1Var != null) {
+                    chatActivityEnterView.f52799Y2 = !chatActivityEnterView.f52799Y2;
+                    tz2 tz2Var = chatActivityEnterView.f52902i0;
+                    if (tz2Var == null) {
+                        tz2Var = new tz2((Activity) obj, R.drawable.input_notify_on);
+                        chatActivityEnterView.f52902i0 = tz2Var;
                     }
+                    tz2Var.m28341a(chatActivityEnterView.f52799Y2, true);
+                    imageView.setImageDrawable(chatActivityEnterView.f52902i0);
+                    ra7.m25539w1(chatActivityEnterView.f52758U).f65485c4.edit().putBoolean("silent_" + chatActivityEnterView.f52642I3, chatActivityEnterView.f52799Y2).commit();
+                    wo7.m31194n(chatActivityEnterView.f52758U).m31223c0(chatActivityEnterView.f52642I3, pr1Var.mo9327d(), true);
+                    pr1Var.m23909o6();
+                    UndoView undoView = pr1Var.f60351R3;
+                    if (undoView != null) {
+                        undoView.m20206j(!chatActivityEnterView.f52799Y2 ? 54 : 55, 0L, null);
+                    }
+                    if (chatActivityEnterView.f52799Y2) {
+                        str = "AccDescrChanSilentOn";
+                        i = 2131754902;
+                    } else {
+                        str = "AccDescrChanSilentOff";
+                        i = 2131754903;
+                    }
+                    imageView.setContentDescription(x96.m31732M0(i, str));
+                    chatActivityEnterView.m19831F2(true);
+                    break;
                 }
-                i++;
-            }
-        }
-        list.subList(i, list.size()).clear();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final boolean contains(Object obj) {
-        boolean z;
-        Set set = this.f62443a;
-        set.getClass();
-        try {
-            z = set.contains(obj);
-        } catch (ClassCastException | NullPointerException unused) {
-            z = false;
-        }
-        if (z) {
-            return this.f62444b.apply(obj);
-        }
-        return false;
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final boolean containsAll(Collection collection) {
-        Iterator it = collection.iterator();
-        while (it.hasNext()) {
-            if (!contains(it.next())) {
-                return false;
-            }
-        }
-        return true;
-    }
-
-    @Override // java.util.Collection, java.util.Set
-    public final boolean equals(Object obj) {
-        return ote.m21237a(this, obj);
-    }
-
-    @Override // java.util.Collection, java.util.Set
-    public final int hashCode() {
-        return ote.m21239c(this);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final boolean isEmpty() {
-        Iterator it = this.f62443a.iterator();
-        jh8 jh8Var = this.f62444b;
-        yqe.m31870l(jh8Var, "predicate");
-        int i = 0;
-        while (true) {
-            if (!it.hasNext()) {
-                i = -1;
                 break;
-            }
-            if (jh8Var.apply(it.next())) {
-                break;
-            }
-            i++;
-        }
-        return !(i != -1);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.Set
-    public final Iterator iterator() {
-        Iterator it = this.f62443a.iterator();
-        it.getClass();
-        jh8 jh8Var = this.f62444b;
-        jh8Var.getClass();
-        return new yq5(it, jh8Var);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final boolean remove(Object obj) {
-        return contains(obj) && this.f62443a.remove(obj);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final boolean removeAll(Collection collection) {
-        Iterator it = this.f62443a.iterator();
-        boolean z = false;
-        while (it.hasNext()) {
-            Object next = it.next();
-            if (this.f62444b.apply(next) && collection.contains(next)) {
-                it.remove();
-                z = true;
-            }
-        }
-        return z;
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final boolean retainAll(Collection collection) {
-        Iterator it = this.f62443a.iterator();
-        boolean z = false;
-        while (it.hasNext()) {
-            Object next = it.next();
-            if (this.f62444b.apply(next) && !collection.contains(next)) {
-                it.remove();
-                z = true;
-            }
-        }
-        return z;
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final int size() {
-        Iterator it = this.f62443a.iterator();
-        int i = 0;
-        while (it.hasNext()) {
-            if (this.f62444b.apply(it.next())) {
-                i++;
-            }
-        }
-        return i;
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final Object[] toArray() {
-        Iterator it = iterator();
-        ArrayList arrayList = new ArrayList();
-        while (true) {
-            yq5 yq5Var = (yq5) it;
-            if (!yq5Var.hasNext()) {
-                return arrayList.toArray();
-            }
-            arrayList.add(yq5Var.next());
-        }
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final Object[] toArray(Object[] objArr) {
-        Iterator it = iterator();
-        ArrayList arrayList = new ArrayList();
-        while (true) {
-            yq5 yq5Var = (yq5) it;
-            if (yq5Var.hasNext()) {
-                arrayList.add(yq5Var.next());
-            } else {
-                return arrayList.toArray(objArr);
-            }
         }
     }
 }

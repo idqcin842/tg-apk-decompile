@@ -1,18 +1,30 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.media.AudioDeviceCallback;
+import android.media.AudioDeviceInfo;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class o10 {
+public final class o10 extends AudioDeviceCallback {
 
     /* renamed from: a */
-    public boolean f47479a;
+    public final /* synthetic */ q10 f49013a;
 
-    /* renamed from: b */
-    public boolean f47480b;
+    public o10(q10 q10Var) {
+        this.f49013a = q10Var;
+    }
 
-    /* renamed from: c */
-    public boolean f47481c;
+    @Override // android.media.AudioDeviceCallback
+    public final void onAudioDevicesAdded(AudioDeviceInfo[] audioDeviceInfoArr) {
+        this.f49013a.m24347q();
+    }
 
-    /* renamed from: d */
-    public byte f47482d;
+    @Override // android.media.AudioDeviceCallback
+    public final void onAudioDevicesRemoved(AudioDeviceInfo[] audioDeviceInfoArr) {
+        q10 q10Var = this.f49013a;
+        if (jwe.m13850m(audioDeviceInfoArr, (AudioDeviceInfo) q10Var.f61646s)) {
+            q10Var.f61646s = null;
+        }
+        q10Var.m24347q();
+    }
 }

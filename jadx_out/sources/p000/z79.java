@@ -1,221 +1,118 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.ValueAnimator;
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.ColorFilter;
-import android.graphics.Rect;
-import android.graphics.drawable.Drawable;
-import android.view.View;
-import java.util.ArrayList;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class z79 extends Drawable implements Animator.AnimatorListener {
-
-    /* renamed from: a */
-    public final Context f89346a;
-
-    /* renamed from: b */
-    public ColorFilter f89347b;
-
-    /* renamed from: d */
-    public Drawable f89349d;
-
-    /* renamed from: e */
-    public Drawable f89350e;
-
-    /* renamed from: f */
-    public ValueAnimator f89351f;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class z79 extends wn5 {
 
     /* renamed from: r */
-    public boolean f89354r;
+    public static final Object[] f92676r;
 
-    /* renamed from: c */
-    public int f89348c = 0;
+    /* renamed from: s */
+    public static final z79 f92677s;
+
+    /* renamed from: d */
+    public final transient Object[] f92678d;
+
+    /* renamed from: e */
+    public final transient int f92679e;
+
+    /* renamed from: f */
+    public final transient Object[] f92680f;
 
     /* renamed from: h */
-    public float f89352h = 1.0f;
+    public final transient int f92681h;
 
     /* renamed from: n */
-    public final ArrayList f89353n = new ArrayList();
+    public final transient int f92682n;
 
-    public z79(Context context) {
-        this.f89346a = context;
+    static {
+        Object[] objArr = new Object[0];
+        f92676r = objArr;
+        f92677s = new z79(0, 0, 0, objArr, objArr);
     }
 
-    /* renamed from: a */
-    public final void m32135a(int i, boolean z) {
-        if (this.f89348c == i) {
-            return;
-        }
-        m32136b(this.f89346a.getDrawable(i).mutate(), z);
-        this.f89348c = i;
+    public z79(int i, int i2, int i3, Object[] objArr, Object[] objArr2) {
+        this.f92678d = objArr;
+        this.f92679e = i;
+        this.f92680f = objArr2;
+        this.f92681h = i2;
+        this.f92682n = i3;
     }
 
-    /* renamed from: b */
-    public final void m32136b(Drawable drawable, boolean z) {
-        if (drawable == null) {
-            this.f89349d = null;
-            this.f89350e = null;
-            invalidateSelf();
-            return;
-        }
-        if (getBounds() == null || getBounds().isEmpty()) {
-            z = false;
-        }
-        Drawable drawable2 = this.f89349d;
-        if (drawable == drawable2) {
-            drawable2.setColorFilter(this.f89347b);
-            return;
-        }
-        this.f89348c = 0;
-        this.f89350e = drawable2;
-        this.f89349d = drawable;
-        drawable.setColorFilter(this.f89347b);
-        m32137c(this.f89349d, getBounds());
-        m32137c(this.f89350e, getBounds());
-        ValueAnimator valueAnimator = this.f89351f;
-        if (valueAnimator != null) {
-            valueAnimator.removeAllListeners();
-            this.f89351f.cancel();
-        }
-        if (!z) {
-            this.f89352h = 1.0f;
-            this.f89350e = null;
-            return;
-        }
-        ValueAnimator ofFloat = ValueAnimator.ofFloat(0.0f, 1.0f);
-        this.f89351f = ofFloat;
-        ofFloat.addUpdateListener(new zu8(this, (byte) 9));
-        this.f89351f.addListener(this);
-        this.f89351f.setDuration(150L);
-        this.f89351f.start();
-    }
-
-    /* renamed from: c */
-    public final void m32137c(Drawable drawable, Rect rect) {
-        int height;
-        int intrinsicHeight;
-        int width;
-        int intrinsicWidth;
-        if (drawable == null) {
-            return;
-        }
-        if (this.f89354r) {
-            drawable.setBounds(rect);
-            return;
-        }
-        if (drawable.getIntrinsicHeight() < 0) {
-            height = rect.top;
-            intrinsicHeight = rect.bottom;
-        } else {
-            height = ((rect.height() - drawable.getIntrinsicHeight()) / 2) + rect.top;
-            intrinsicHeight = drawable.getIntrinsicHeight() + height;
-        }
-        if (drawable.getIntrinsicWidth() < 0) {
-            width = rect.left;
-            intrinsicWidth = rect.right;
-        } else {
-            width = ((rect.width() - drawable.getIntrinsicWidth()) / 2) + rect.left;
-            intrinsicWidth = drawable.getIntrinsicWidth() + width;
-        }
-        drawable.setBounds(width, height, intrinsicWidth, intrinsicHeight);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void draw(Canvas canvas) {
-        int centerX = getBounds().centerX();
-        int centerY = getBounds().centerY();
-        if (this.f89352h == 1.0f || this.f89349d == null) {
-            Drawable drawable = this.f89349d;
-            if (drawable != null) {
-                drawable.setAlpha(zk7.f90703d4);
-                this.f89349d.draw(canvas);
-            }
-        } else {
-            canvas.save();
-            float f = this.f89352h;
-            canvas.scale(f, f, centerX, centerY);
-            this.f89349d.setAlpha((int) (this.f89352h * 255.0f));
-            this.f89349d.draw(canvas);
-            canvas.restore();
-        }
-        float f2 = this.f89352h;
-        if (f2 == 1.0f || this.f89350e == null) {
-            Drawable drawable2 = this.f89350e;
-            if (drawable2 != null) {
-                drawable2.setAlpha(zk7.f90703d4);
-                this.f89350e.draw(canvas);
-                return;
-            }
-            return;
-        }
-        float f3 = 1.0f - f2;
-        canvas.save();
-        canvas.scale(f3, f3, centerX, centerY);
-        this.f89350e.setAlpha((int) (f3 * 255.0f));
-        this.f89350e.draw(canvas);
-        canvas.restore();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getOpacity() {
-        return -2;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void invalidateSelf() {
-        super.invalidateSelf();
-        ArrayList arrayList = this.f89353n;
-        if (arrayList != null) {
-            for (int i = 0; i < arrayList.size(); i++) {
-                ((View) arrayList.get(i)).invalidate();
+    @Override // p000.fn5, java.util.AbstractCollection, java.util.Collection
+    public final boolean contains(Object obj) {
+        if (obj != null) {
+            Object[] objArr = this.f92680f;
+            if (objArr.length != 0) {
+                int m10292b = h9h.m10292b(obj);
+                while (true) {
+                    int i = m10292b & this.f92681h;
+                    Object obj2 = objArr[i];
+                    if (obj2 == null) {
+                        return false;
+                    }
+                    if (obj2.equals(obj)) {
+                        return true;
+                    }
+                    m10292b = i + 1;
+                }
             }
         }
+        return false;
     }
 
-    @Override // android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        this.f89350e = null;
-        invalidateSelf();
+    @Override // p000.fn5
+    /* renamed from: g */
+    public final int mo7287g(int i, Object[] objArr) {
+        Object[] objArr2 = this.f92678d;
+        int i2 = this.f92682n;
+        System.arraycopy(objArr2, 0, objArr, i, i2);
+        return i + i2;
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void onBoundsChange(Rect rect) {
-        super.onBoundsChange(rect);
-        m32137c(this.f89349d, rect);
-        m32137c(this.f89350e, rect);
+    @Override // p000.fn5
+    /* renamed from: h */
+    public final Object[] mo7288h() {
+        return this.f92678d;
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void setColorFilter(ColorFilter colorFilter) {
-        this.f89347b = colorFilter;
-        Drawable drawable = this.f89349d;
-        if (drawable != null) {
-            drawable.setColorFilter(colorFilter);
-        }
-        Drawable drawable2 = this.f89350e;
-        if (drawable2 != null) {
-            drawable2.setColorFilter(colorFilter);
-        }
-        invalidateSelf();
+    @Override // p000.wn5, java.util.Collection, java.util.Set
+    public final int hashCode() {
+        return this.f92679e;
     }
 
-    @Override // android.animation.Animator.AnimatorListener
-    public final void onAnimationCancel(Animator animator) {
+    @Override // p000.fn5
+    /* renamed from: k */
+    public final int mo7289k() {
+        return this.f92682n;
     }
 
-    @Override // android.animation.Animator.AnimatorListener
-    public final void onAnimationRepeat(Animator animator) {
+    @Override // p000.fn5
+    /* renamed from: l */
+    public final int mo7290l() {
+        return 0;
     }
 
-    @Override // android.animation.Animator.AnimatorListener
-    public final void onAnimationStart(Animator animator) {
+    @Override // p000.fn5
+    /* renamed from: m */
+    public final boolean mo7291m() {
+        return false;
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void setAlpha(int i) {
+    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.Set
+    /* renamed from: n */
+    public final qte iterator() {
+        return mo7286c().listIterator(0);
+    }
+
+    @Override // p000.wn5
+    /* renamed from: r */
+    public final kn5 mo28018r() {
+        return kn5.m14647o(this.f92682n, this.f92678d);
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final int size() {
+        return this.f92682n;
     }
 }

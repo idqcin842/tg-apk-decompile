@@ -1,82 +1,72 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.RectF;
-import android.text.style.ReplacementSpan;
+import android.widget.FrameLayout;
+import com.google.android.gms.tasks.OnCompleteListener;
+import com.google.android.gms.tasks.Task;
+import org.telegram.p006ui.C1291m;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class v18 extends ReplacementSpan {
+public final /* synthetic */ class v18 implements OnCompleteListener, InterfaceC1090ne, tv2 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f74985a;
+    public final /* synthetic */ byte f77305a;
 
     /* renamed from: b */
-    public int f74986b;
+    public final /* synthetic */ C1291m f77306b;
 
-    /* renamed from: c */
-    public final Object f74987c;
-
-    public v18(int i) {
-        this.f74985a = (byte) 1;
-        Paint paint = new Paint(1);
-        this.f74987c = paint;
-        this.f74986b = i;
-        paint.setColor(gkb.m9639r1(0.3f, gkb.m9656x0(null, gkb.f23773ee, false)));
+    public /* synthetic */ v18(C1291m c1291m, byte b) {
+        this.f77305a = b;
+        this.f77306b = c1291m;
     }
 
-    /* renamed from: a */
-    public final void m27256a(int i) {
-        s18 s18Var = (s18) this.f74987c;
-        if (s18Var != null) {
-            s18Var.f65179a = i / 2.0f;
-            s18Var.m24072d();
-            this.f74986b = i;
+    @Override // com.google.android.gms.tasks.OnCompleteListener
+    public final void onComplete(Task task) {
+        if (!task.isSuccessful()) {
+            u94.m28730e("isReadyToPay failed", task.getException());
+            return;
+        }
+        FrameLayout frameLayout = this.f77306b.f56588S;
+        if (frameLayout != null) {
+            frameLayout.setVisibility(0);
         }
     }
 
-    @Override // android.text.style.ReplacementSpan
-    public final void draw(Canvas canvas, CharSequence charSequence, int i, int i2, float f, int i3, int i4, int i5, Paint paint) {
-        byte b = this.f74985a;
-        Object obj = this.f74987c;
+    @Override // p000.InterfaceC1090ne
+    /* renamed from: u */
+    public final void mo188u(DialogC1643ve dialogC1643ve, int i) {
+        byte b = this.f77305a;
+        C1291m c1291m = this.f77306b;
         switch (b) {
-            case 0:
-                s18 s18Var = (s18) obj;
-                if (s18Var != null) {
-                    int i6 = (i3 + i5) / 2;
-                    int i7 = this.f74986b;
-                    s18Var.setBounds((int) (AbstractC1097nl.m16645M(3.0f) + f), i6 - this.f74986b, (int) (f + AbstractC1097nl.m16645M(5.0f) + i7), i6 + i7);
-                    s18Var.draw(canvas);
-                    break;
-                }
+            case 1:
+                c1291m.m21670W0(c1291m.f56595V0[0]);
                 break;
+            case 2:
             default:
-                float m16645M = ((i3 + i5) / 2.0f) + AbstractC1097nl.m16645M(1.33f);
-                float m16645M2 = AbstractC1097nl.m16645M(6.66f);
-                RectF rectF = AbstractC1097nl.f46076P;
-                float f2 = m16645M2 / 2.0f;
-                rectF.set(f, m16645M - f2, this.f74986b + f, m16645M + f2);
-                Paint paint2 = (Paint) obj;
-                paint2.setColor(gkb.m9639r1(0.3f, gkb.m9656x0(null, gkb.f23773ee, false)));
-                canvas.drawRoundRect(rectF, f2, f2, paint2);
+                c1291m.m21665R0(true);
+                c1291m.m21660M0();
+                break;
+            case 3:
+                c1291m.m21662O0(true);
                 break;
         }
     }
 
-    @Override // android.text.style.ReplacementSpan
-    public final int getSize(Paint paint, CharSequence charSequence, int i, int i2, Paint.FontMetricsInt fontMetricsInt) {
-        switch (this.f74985a) {
-            case 0:
-                return AbstractC1097nl.m16645M(3.0f) + AbstractC1097nl.m16645M(3.0f) + this.f74986b;
+    @Override // p000.tv2
+    /* renamed from: u0 */
+    public final void mo15458u0(qv2 qv2Var) {
+        byte b = this.f77305a;
+        C1291m c1291m = this.f77306b;
+        switch (b) {
+            case 2:
+                c1291m.f56563E0 = qv2Var;
+                c1291m.f56619f[4].setText(qv2Var.f64007a);
+                break;
             default:
-                return this.f74986b;
+                c1291m.f56563E0 = qv2Var;
+                c1291m.f56619f[4].setText(qv2Var.f64007a);
+                c1291m.f56564F0 = qv2Var.f64010d;
+                break;
         }
-    }
-
-    public v18(boolean z, int i, int i2) {
-        this.f74985a = (byte) 0;
-        this.f74986b = AbstractC1097nl.m16645M(21.0f);
-        this.f74987c = z ? s18.m24071c(i, i2) : s18.m24069a(i, i2);
     }
 }

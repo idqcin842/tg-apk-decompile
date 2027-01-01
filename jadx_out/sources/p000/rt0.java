@@ -1,29 +1,35 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Point;
 import android.view.View;
-import org.telegram.tgnet.TLObject;
+import android.view.WindowInsets;
+import org.telegram.p006ui.SecretMediaViewer;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class rt0 extends xl0 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class rt0 implements View.OnApplyWindowInsetsListener {
 
-    /* renamed from: s */
-    public final /* synthetic */ vt0 f64430s;
+    /* renamed from: a */
+    public final /* synthetic */ byte f67174a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public rt0(vt0 vt0Var, Context context, ckb ckbVar) {
-        super(context, ckbVar);
-        this.f64430s = vt0Var;
+    /* renamed from: b */
+    public final /* synthetic */ Object f67175b;
+
+    public /* synthetic */ rt0(Object obj, byte b) {
+        this.f67174a = b;
+        this.f67175b = obj;
     }
 
-    @Override // p000.xl0, android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        if (!this.f64430s.f77830f0 && AbstractC1097nl.m16672R1() && !AbstractC1097nl.f46065E && !AbstractC1097nl.m16667Q1()) {
-            Point point = AbstractC1097nl.f46119q;
-            i = View.MeasureSpec.makeMeasureSpec((int) (Math.min(point.x, point.y) * 0.8f), TLObject.FLAG_30);
+    @Override // android.view.View.OnApplyWindowInsetsListener
+    public final WindowInsets onApplyWindowInsets(View view, WindowInsets windowInsets) {
+        byte b = this.f67174a;
+        Object obj = this.f67175b;
+        switch (b) {
+            case 0:
+                return ((lu0) obj).m15936r(view, windowInsets);
+            case 1:
+                return ((bv0) obj).m2742R(windowInsets);
+            default:
+                return ((SecretMediaViewer) obj).m21241f(windowInsets);
         }
-        super.onMeasure(i, i2);
     }
 }

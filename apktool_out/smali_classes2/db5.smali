@@ -1,163 +1,115 @@
 .class public final Ldb5;
-.super Lnfa;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;
 
 
 # instance fields
-.field public final synthetic C2:Lgb5;
+.field public final synthetic a:Landroid/widget/FrameLayout;
+
+.field public final synthetic b:Lfb5;
 
 
 # direct methods
-.method public constructor <init>(Lgb5;Landroid/content/Context;Lffa;Lgb5;Lcb5;Lckb;)V
-    .locals 16
+.method public constructor <init>(Lfb5;Landroid/widget/FrameLayout;)V
+    .locals 0
 
     .line 1
-    move-object/from16 v0, p0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    move-object/from16 v1, p1
-
     .line 4
+    iput-object p1, p0, Ldb5;->b:Lfb5;
+
     .line 5
-    iput-object v1, v0, Ldb5;->C2:Lgb5;
-
     .line 6
+    iput-object p2, p0, Ldb5;->a:Landroid/widget/FrameLayout;
+
     .line 7
-    const/4 v15, 0x0
-
     .line 8
-    const-wide/16 v2, 0x0
-
-    .line 9
-    .line 10
-    const/4 v5, 0x0
-
-    .line 11
-    const/4 v6, 0x0
-
-    .line 12
-    const/4 v7, 0x0
-
-    .line 13
-    const/4 v8, 0x0
-
-    .line 14
-    const/16 v9, 0x8
-
-    .line 15
-    .line 16
-    const/4 v10, 0x0
-
-    .line 17
-    const/4 v13, 0x0
-
-    .line 18
-    move-object/from16 v1, p2
-
-    .line 19
-    .line 20
-    move-object/from16 v4, p3
-
-    .line 21
-    .line 22
-    move-object/from16 v11, p4
-
-    .line 23
-    .line 24
-    move-object/from16 v12, p5
-
-    .line 25
-    .line 26
-    move-object/from16 v14, p6
-
-    .line 27
-    .line 28
-    invoke-direct/range {v0 .. v15}, Lnfa;-><init>(Landroid/content/Context;JLffa;ILjava/util/ArrayList;Lorg/telegram/tgnet/TLRPC$ChatFull;Lorg/telegram/tgnet/TLRPC$UserFull;IILorg/telegram/ui/ActionBar/e;Lcea;ILckb;Lpi0;)V
-
-    .line 29
-    .line 30
-    .line 31
     return-void
 .end method
 
 
 # virtual methods
-.method public final N0(Landroid/util/SparseArray;)V
-    .locals 0
+.method public final onGlobalLayout()V
+    .locals 3
 
     .line 1
-    return-void
-.end method
-
-.method public final V0(Z)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public final X0(F)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public final getInitialTab()I
-    .locals 0
-
-    .line 1
-    const/16 p0, 0x8
+    iget-object v0, p0, Ldb5;->a:Landroid/widget/FrameLayout;
 
     .line 2
     .line 3
-    return p0
-.end method
-
-.method public final getStoriesHashtag()Ljava/lang/String;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ldb5;->C2:Lgb5;
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lgb5;->b:Ljava/lang/String;
+    invoke-virtual {v0}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
 
     .line 4
     .line 5
-    return-object p0
-.end method
+    .line 6
+    move-result-object v0
 
-.method public final getStoriesHashtagUsername()Ljava/lang/String;
-    .locals 0
+    .line 7
+    invoke-virtual {v0, p0}, Landroid/view/ViewTreeObserver;->removeOnGlobalLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
 
-    .line 1
-    iget-object p0, p0, Ldb5;->C2:Lgb5;
+    .line 8
+    .line 9
+    .line 10
+    iget-object v0, p0, Ldb5;->b:Lfb5;
 
-    .line 2
-    .line 3
-    iget-object p0, p0, Lgb5;->c:Ljava/lang/String;
+    .line 11
+    .line 12
+    iget-object v1, v0, Lfb5;->D0:Lze1;
 
-    .line 4
-    .line 5
-    return-object p0
-.end method
+    .line 13
+    .line 14
+    if-nez v1, :cond_0
 
-.method public final p1(Z)V
-    .locals 0
+    .line 15
+    .line 16
+    iget v1, v0, Lgf1;->d0:I
 
-    .line 1
+    .line 17
+    .line 18
+    invoke-virtual {v0, v1}, Lgf1;->K0(I)Landroid/view/View;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object v1
+
+    .line 22
+    check-cast v1, Lze1;
+
+    .line 23
+    .line 24
+    iput-object v1, v0, Lfb5;->D0:Lze1;
+
+    .line 25
+    .line 26
+    :cond_0
+    iget-object v0, v1, Lze1;->f:Landroid/widget/LinearLayout;
+
+    .line 27
+    .line 28
+    new-instance v1, Lrv4;
+
+    .line 29
+    .line 30
+    const/16 v2, 0xa
+
+    .line 31
+    .line 32
+    invoke-direct {v1, p0, v2}, Lrv4;-><init>(Ljava/lang/Object;B)V
+
+    .line 33
+    .line 34
+    .line 35
+    invoke-virtual {v0, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    .line 36
+    .line 37
+    .line 38
     return-void
-.end method
-
-.method public final u0()Z
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x1
-
-    .line 2
-    return p0
 .end method

@@ -1,43 +1,68 @@
 package p000;
 
-import org.telegram.p006ui.TwoStepVerificationActivity;
-import org.telegram.tgnet.TLRPC;
+import android.text.Editable;
+import android.text.TextWatcher;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class qf1 implements e3c {
+public final class qf1 implements TextWatcher {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f59675a;
+    public final /* synthetic */ byte f62872a;
 
     /* renamed from: b */
-    public final /* synthetic */ jg1 f59676b;
+    public final /* synthetic */ rf1 f62873b;
 
-    /* renamed from: c */
-    public final /* synthetic */ TwoStepVerificationActivity f59677c;
-
-    public /* synthetic */ qf1(jg1 jg1Var, TwoStepVerificationActivity twoStepVerificationActivity, byte b) {
-        this.f59675a = b;
-        this.f59676b = jg1Var;
-        this.f59677c = twoStepVerificationActivity;
+    public /* synthetic */ qf1(rf1 rf1Var, byte b) {
+        this.f62872a = b;
+        this.f62873b = rf1Var;
     }
 
-    @Override // p000.e3c
-    /* renamed from: i */
-    public final void mo1996i(TLRPC.TL_inputCheckPasswordSRP tL_inputCheckPasswordSRP) {
-        byte b = this.f59675a;
-        TwoStepVerificationActivity twoStepVerificationActivity = this.f59677c;
-        jg1 jg1Var = this.f59676b;
-        switch (b) {
+    @Override // android.text.TextWatcher
+    public final void afterTextChanged(Editable editable) {
+        pf1 pf1Var;
+        switch (this.f62872a) {
             case 0:
-                jg1Var.m13259G(false, tL_inputCheckPasswordSRP, twoStepVerificationActivity);
-                break;
-            case 1:
-                jg1Var.m13259G(true, tL_inputCheckPasswordSRP, twoStepVerificationActivity);
-                break;
-            default:
-                jg1Var.m13259G(true, tL_inputCheckPasswordSRP, twoStepVerificationActivity);
+                rf1 rf1Var = this.f62873b;
+                jia jiaVar = rf1Var.f66175a;
+                if (jiaVar != null && rf1Var.f66193l0 == 0 && (pf1Var = rf1Var.f66179c) != null) {
+                    jiaVar.m13387a(pf1Var.f23596a.length() > 0, true);
+                    break;
+                }
                 break;
         }
+    }
+
+    @Override // android.text.TextWatcher
+    public final void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+        byte b = this.f62872a;
+    }
+
+    @Override // android.text.TextWatcher
+    public final void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+        switch (this.f62872a) {
+            case 0:
+                break;
+            default:
+                rf1 rf1Var = this.f62873b;
+                rf1Var.m26061j0(rf1Var.f66209x.getText().toString());
+                break;
+        }
+    }
+
+    /* renamed from: a */
+    private final void m24717a(Editable editable) {
+    }
+
+    /* renamed from: b */
+    private final void m24718b(int i, int i2, int i3, CharSequence charSequence) {
+    }
+
+    /* renamed from: c */
+    private final void m24719c(int i, int i2, int i3, CharSequence charSequence) {
+    }
+
+    /* renamed from: d */
+    private final void m24720d(int i, int i2, int i3, CharSequence charSequence) {
     }
 }

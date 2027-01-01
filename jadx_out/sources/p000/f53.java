@@ -1,71 +1,115 @@
 package p000;
 
+import java.util.Calendar;
 import java.util.Locale;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class f53 {
-
-    /* renamed from: a */
-    public int f17351a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class f53 implements ux5, qp7, InterfaceC1090ne {
 
     /* renamed from: b */
-    public int f17352b;
+    public static final f53 f17322b = new f53(0);
 
-    /* renamed from: c */
-    public int f17353c;
+    /* renamed from: a */
+    public final /* synthetic */ byte f17323a;
 
+    public /* synthetic */ f53(byte b) {
+        this.f17323a = b;
+    }
+
+    @Override // p000.qp7
     /* renamed from: d */
-    public int f17354d;
+    public final String mo4920d(int i) {
+        switch (this.f17323a) {
+            case 17:
+                return String.valueOf(i);
+            case 18:
+                switch (i) {
+                    case 0:
+                        return x96.m31732M0(2131748728, null);
+                    case 1:
+                        return x96.m31732M0(2131750752, null);
+                    case 2:
+                        return x96.m31732M0(2131748322, null);
+                    case 3:
+                        return x96.m31732M0(2131754126, null);
+                    case 4:
+                        return x96.m31732M0(2131748301, null);
+                    case 5:
+                        return x96.m31732M0(2131748706, null);
+                    case 6:
+                        return x96.m31732M0(2131748708, null);
+                    case 7:
+                        return x96.m31732M0(2131753849, null);
+                    case 8:
+                        return x96.m31732M0(2131745121, null);
+                    case 9:
+                        return x96.m31732M0(2131747395, null);
+                    case 10:
+                        return x96.m31732M0(2131747400, null);
+                    default:
+                        return x96.m31732M0(2131751528, null);
+                }
+            case 19:
+                if (i == 0) {
+                    return x96.m31732M0(2131748170, null);
+                }
+                Calendar calendar = Calendar.getInstance();
+                int i2 = calendar.get(1);
+                calendar.add(6, i);
+                long timeInMillis = calendar.getTimeInMillis();
+                if (calendar.get(1) != i2) {
+                    return x96.m31716D0().m31819x0().format(timeInMillis);
+                }
+                return x96.m31716D0().m31821z0().format(timeInMillis) + ", " + x96.m31716D0().m31817v0().format(timeInMillis);
+            case 20:
+            default:
+                return x96.m31720G(i + 1, "Times", new Object[0]);
+            case 21:
+                return String.format("%02d", Integer.valueOf(i));
+            case 22:
+                return String.format("%02d", Integer.valueOf(i));
+            case 23:
+                Calendar calendar2 = Calendar.getInstance();
+                calendar2.set(5, 1);
+                calendar2.set(2, i);
+                return calendar2.getDisplayName(2, 1, Locale.getDefault());
+            case 24:
+                return String.format("%02d", Integer.valueOf(i));
+            case 25:
+                return String.format("%02d", Integer.valueOf(i));
+            case 26:
+                if (i == 0) {
+                    return x96.m31732M0(2131748170, null);
+                }
+                Calendar calendar3 = Calendar.getInstance();
+                int i3 = calendar3.get(1);
+                calendar3.add(6, i);
+                long timeInMillis2 = calendar3.getTimeInMillis();
+                return calendar3.get(1) == i3 ? x96.m31716D0().m31817v0().format(timeInMillis2) : x96.m31716D0().m31819x0().format(timeInMillis2);
+            case 27:
+                return String.format("%02d", Integer.valueOf(i));
+            case 28:
+                return String.format("%02d", Integer.valueOf(i));
+        }
+    }
 
-    /* renamed from: e */
-    public int f17355e;
-
-    /* renamed from: f */
-    public int f17356f;
-
-    /* renamed from: g */
-    public int f17357g;
-
-    /* renamed from: h */
-    public int f17358h;
-
-    /* renamed from: i */
-    public int f17359i;
-
-    /* renamed from: j */
-    public int f17360j;
-
-    /* renamed from: k */
-    public long f17361k;
-
+    @Override // p000.ux5
     /* renamed from: l */
-    public int f17362l;
+    public final void mo3861l(Exception exc) {
+        switch (this.f17323a) {
+            case 1:
+                u94.m28732g(exc);
+                break;
+            default:
+                u94.m28732g(exc);
+                break;
+        }
+    }
 
-    public final String toString() {
-        int i = this.f17351a;
-        int i2 = this.f17352b;
-        int i3 = this.f17353c;
-        int i4 = this.f17354d;
-        int i5 = this.f17355e;
-        int i6 = this.f17356f;
-        int i7 = this.f17357g;
-        int i8 = this.f17358h;
-        int i9 = this.f17359i;
-        int i10 = this.f17360j;
-        long j = this.f17361k;
-        int i11 = this.f17362l;
-        String str = m8c.f41573a;
-        Locale locale = Locale.US;
-        StringBuilder m17881n = op2.m17881n("DecoderCounters {\n decoderInits=", i, ",\n decoderReleases=", i2, "\n queuedInputBuffers=");
-        op2.m17889v(m17881n, i3, "\n skippedInputBuffers=", i4, "\n renderedOutputBuffers=");
-        op2.m17889v(m17881n, i5, "\n skippedOutputBuffers=", i6, "\n droppedBuffers=");
-        op2.m17889v(m17881n, i7, "\n droppedInputBuffers=", i8, "\n maxConsecutiveDroppedBuffers=");
-        op2.m17889v(m17881n, i9, "\n droppedToKeyframeEvents=", i10, "\n totalVideoFrameProcessingOffsetUs=");
-        m17881n.append(j);
-        m17881n.append("\n videoFrameProcessingOffsetCount=");
-        m17881n.append(i11);
-        m17881n.append("\n}");
-        return m17881n.toString();
+    @Override // p000.InterfaceC1090ne
+    /* renamed from: u */
+    public final void mo188u(DialogC1643ve dialogC1643ve, int i) {
+        dialogC1643ve.dismiss();
     }
 }

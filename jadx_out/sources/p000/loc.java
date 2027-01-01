@@ -1,53 +1,49 @@
 package p000;
 
-import org.telegram.p006ui.Wallet.WalletEngine2;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class loc implements Runnable {
-
-    /* renamed from: a */
-    public final /* synthetic */ byte f39926a;
-
-    /* renamed from: b */
-    public final /* synthetic */ WalletEngine2 f39927b;
-
-    /* renamed from: c */
-    public final /* synthetic */ byte[] f39928c;
-
-    /* renamed from: d */
-    public final /* synthetic */ l15 f39929d;
-
-    /* renamed from: e */
-    public final /* synthetic */ String f39930e;
-
-    /* renamed from: f */
-    public final /* synthetic */ o8c f39931f;
-
-    public /* synthetic */ loc(WalletEngine2 walletEngine2, byte[] bArr, l15 l15Var, String str, o8c o8cVar, byte b) {
-        this.f39926a = b;
-        this.f39927b = walletEngine2;
-        this.f39928c = bArr;
-        this.f39929d = l15Var;
-        this.f39930e = str;
-        this.f39931f = o8cVar;
-    }
-
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f39926a;
-        o8c o8cVar = this.f39931f;
-        String str = this.f39930e;
-        l15 l15Var = this.f39929d;
-        byte[] bArr = this.f39928c;
-        WalletEngine2 walletEngine2 = this.f39927b;
-        switch (b) {
-            case 0:
-                walletEngine2.lambda$signMessage$14(bArr, l15Var, str, o8cVar);
-                break;
-            default:
-                walletEngine2.lambda$prepareTonConnectTransfer$5(bArr, l15Var, str, o8cVar);
-                break;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class loc extends koc {
+    @Override // p000.koc, org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z) & (-2146828289);
+        this.flags = readInt32;
+        this.blocked = TLObject.hasFlag(readInt32, 1);
+        this.phone_calls_available = TLObject.hasFlag(this.flags, 16);
+        this.phone_calls_private = TLObject.hasFlag(this.flags, 32);
+        this.can_pin_message = TLObject.hasFlag(this.flags, 128);
+        this.has_scheduled = TLObject.hasFlag(this.flags, TLObject.FLAG_12);
+        this.video_calls_available = TLObject.hasFlag(this.flags, TLObject.FLAG_13);
+        this.f34859id = inputSerializedData.readInt64(z);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.about = inputSerializedData.readString(z);
+        }
+        this.settings = c7c.m3215a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.profile_photo = TLRPC.Photo.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        this.notify_settings = z6c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.bot_info = ffb.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 64)) {
+            this.pinned_msg_id = inputSerializedData.readInt32(z);
+        }
+        this.common_chats_count = inputSerializedData.readInt32(z);
+        if (TLObject.hasFlag(this.flags, 2048)) {
+            this.folder_id = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_14)) {
+            this.ttl_period = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 32768)) {
+            this.theme = vkh.m30168a(inputSerializedData.readString(z));
+        }
+        if (TLObject.hasFlag(this.flags, 65536)) {
+            this.private_forward_name = inputSerializedData.readString(z);
         }
     }
 }

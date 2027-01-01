@@ -1,18 +1,23 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class qt5 {
+import java.util.Iterator;
 
-    /* renamed from: a */
-    public final C0009a8 f61023a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class qt5 extends tme {
 
     /* renamed from: b */
-    public final byte f61024b;
+    public final /* synthetic */ rp4 f63881b;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    public qt5(C0009a8 c0009a8, int i) {
-        this.f61023a = c0009a8;
-        this.f61024b = i;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public qt5(Iterator it, rp4 rp4Var) {
+        super(it);
+        this.f63881b = rp4Var;
+    }
+
+    @Override // p000.tme
+    /* renamed from: a */
+    public final Object mo24452a(Object obj) {
+        return this.f63881b.apply(obj);
     }
 }

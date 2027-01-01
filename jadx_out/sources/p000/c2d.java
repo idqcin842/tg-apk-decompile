@@ -1,27 +1,41 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-import java.util.List;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class c2d extends AbstractC0005a4 {
-    public static final Parcelable.Creator<c2d> CREATOR = new jt6((byte) 26);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class c2d extends z1d {
+    public ArrayList<kjb> chats;
+    public int count;
+    public ArrayList<rac> dialogs;
+    public ArrayList<TLRPC.Message> messages;
+    public ArrayList<ioc> users;
 
-    /* renamed from: a */
-    public final List f7550a;
-
-    public c2d(List list) {
-        list.getClass();
-        this.f7550a = list;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.savedDialogsSlice";
     }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        parcel.getClass();
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29778h(parcel, 1, this.f7550a);
-        wse.m29789s(parcel, m29788r);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.count = inputSerializedData.readInt32(z);
+        this.dialogs = Vector.deserialize(inputSerializedData, new vyc((byte) 12), z);
+        this.messages = Vector.deserialize(inputSerializedData, new r1e((byte) 4), z);
+        this.chats = Vector.deserialize(inputSerializedData, new wod((byte) 24), z);
+        this.users = Vector.deserialize(inputSerializedData, new wod((byte) 17), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1153080793);
+        outputSerializedData.writeInt32(this.count);
+        Vector.serialize(outputSerializedData, this.dialogs);
+        Vector.serialize(outputSerializedData, this.messages);
+        Vector.serialize(outputSerializedData, this.chats);
+        Vector.serialize(outputSerializedData, this.users);
     }
 }

@@ -1,38 +1,63 @@
 package p000;
 
-import java.util.List;
+import android.app.Dialog;
+import android.content.res.Configuration;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class us6 {
+public class us6 extends rc3 {
 
-    /* renamed from: a */
-    public final bl5 f74206a;
+    /* renamed from: E0 */
+    public boolean f76437E0 = false;
 
-    /* renamed from: b */
-    public final int f74207b;
+    /* renamed from: F0 */
+    public AbstractDialogC0438iq f76438F0;
 
-    /* renamed from: c */
-    public final long f74208c;
+    /* renamed from: G0 */
+    public ut6 f76439G0;
 
-    public us6(List list, int i, long j) {
-        this.f74206a = bl5.m2953q(list);
-        this.f74207b = i;
-        this.f74208c = j;
+    public us6() {
+        this.f65790u0 = true;
+        Dialog dialog = this.f65795z0;
+        if (dialog != null) {
+            dialog.setCancelable(true);
+        }
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // p000.rc3, p000.jm4
+    /* renamed from: I */
+    public final void mo4884I() {
+        super.mo4884I();
+        AbstractDialogC0438iq abstractDialogC0438iq = this.f76438F0;
+        if (abstractDialogC0438iq == null || this.f76437E0) {
+            return;
         }
-        if (!(obj instanceof us6)) {
-            return false;
-        }
-        us6 us6Var = (us6) obj;
-        return this.f74206a.equals(us6Var.f74206a) && this.f74207b == us6Var.f74207b && this.f74208c == us6Var.f74208c;
+        ((ts6) abstractDialogC0438iq).m28193i(false);
     }
 
-    public final int hashCode() {
-        return qne.m22788b(this.f74208c) + (((this.f74206a.hashCode() * 31) + this.f74207b) * 31);
+    @Override // p000.rc3
+    /* renamed from: P */
+    public final Dialog mo13700P() {
+        if (this.f76437E0) {
+            ot6 ot6Var = new ot6(m13553n());
+            this.f76438F0 = ot6Var;
+            ot6Var.m22163i(this.f76439G0);
+        } else {
+            this.f76438F0 = new ts6(m13553n());
+        }
+        return this.f76438F0;
+    }
+
+    @Override // p000.jm4, android.content.ComponentCallbacks
+    public final void onConfigurationChanged(Configuration configuration) {
+        this.f34682Y = true;
+        AbstractDialogC0438iq abstractDialogC0438iq = this.f76438F0;
+        if (abstractDialogC0438iq != null) {
+            if (this.f76437E0) {
+                ((ot6) abstractDialogC0438iq).m22164j();
+            } else {
+                ((ts6) abstractDialogC0438iq).m28201s();
+            }
+        }
     }
 }

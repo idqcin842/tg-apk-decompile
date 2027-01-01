@@ -1,6 +1,6 @@
 .class public final Lcom/google/mlkit/nl/languageid/IdentifiedLanguage;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
@@ -170,7 +170,7 @@
     .locals 4
 
     .line 1
-    new-instance v0, Lefb;
+    new-instance v0, Ld3g;
 
     .line 2
     .line 3
@@ -178,116 +178,115 @@
 
     .line 4
     .line 5
-    const/16 v2, 0x1d
+    const/16 v2, 0xa
 
     .line 6
     .line 7
-    invoke-direct {v0, v1, v2}, Lefb;-><init>(Ljava/lang/String;B)V
+    invoke-direct {v0, v1, v2}, Ld3g;-><init>(Ljava/lang/String;B)V
 
     .line 8
     .line 9
     .line 10
-    new-instance v1, Lefb;
+    new-instance v1, Ld3g;
 
     .line 11
     .line 12
-    const/16 v2, 0x17
+    const/4 v2, 0x4
 
     .line 13
-    .line 14
-    invoke-direct {v1, v2}, Lefb;-><init>(B)V
+    invoke-direct {v1, v2}, Ld3g;-><init>(B)V
 
+    .line 14
     .line 15
     .line 16
+    iget-object v3, v0, Ld3g;->c:Ljava/lang/Object;
+
     .line 17
-    iget-object v3, v0, Lefb;->d:Ljava/lang/Object;
-
     .line 18
+    check-cast v3, Ld3g;
+
     .line 19
-    check-cast v3, Lefb;
-
     .line 20
+    iput-object v1, v3, Ld3g;->c:Ljava/lang/Object;
+
     .line 21
-    iput-object v1, v3, Lefb;->d:Ljava/lang/Object;
-
     .line 22
-    .line 23
-    iput-object v1, v0, Lefb;->d:Ljava/lang/Object;
+    iput-object v1, v0, Ld3g;->c:Ljava/lang/Object;
 
+    .line 23
     .line 24
-    .line 25
     iget-object v3, p0, Lcom/google/mlkit/nl/languageid/IdentifiedLanguage;->a:Ljava/lang/String;
 
+    .line 25
     .line 26
-    .line 27
-    iput-object v3, v1, Lefb;->c:Ljava/lang/Object;
+    iput-object v3, v1, Ld3g;->d:Ljava/lang/Object;
 
+    .line 27
     .line 28
-    .line 29
     const-string v3, "languageTag"
 
+    .line 29
     .line 30
-    .line 31
-    iput-object v3, v1, Lefb;->b:Ljava/lang/Object;
+    iput-object v3, v1, Ld3g;->b:Ljava/lang/Object;
 
+    .line 31
     .line 32
-    .line 33
     iget p0, p0, Lcom/google/mlkit/nl/languageid/IdentifiedLanguage;->b:F
 
+    .line 33
     .line 34
-    .line 35
     invoke-static {p0}, Ljava/lang/String;->valueOf(F)Ljava/lang/String;
 
+    .line 35
     .line 36
     .line 37
-    .line 38
     move-result-object p0
+
+    .line 38
+    new-instance v1, Lz6g;
 
     .line 39
-    new-instance v1, Lrhd;
-
     .line 40
-    .line 41
-    invoke-direct {v1, v2}, Lefb;-><init>(B)V
+    invoke-direct {v1, v2}, Ld3g;-><init>(B)V
 
+    .line 41
     .line 42
     .line 43
+    iget-object v2, v0, Ld3g;->c:Ljava/lang/Object;
+
     .line 44
-    iget-object v2, v0, Lefb;->d:Ljava/lang/Object;
-
     .line 45
+    check-cast v2, Ld3g;
+
     .line 46
-    check-cast v2, Lefb;
-
     .line 47
+    iput-object v1, v2, Ld3g;->c:Ljava/lang/Object;
+
     .line 48
-    iput-object v1, v2, Lefb;->d:Ljava/lang/Object;
-
     .line 49
+    iput-object v1, v0, Ld3g;->c:Ljava/lang/Object;
+
     .line 50
-    iput-object v1, v0, Lefb;->d:Ljava/lang/Object;
-
     .line 51
-    .line 52
-    iput-object p0, v1, Lefb;->c:Ljava/lang/Object;
+    iput-object p0, v1, Ld3g;->d:Ljava/lang/Object;
 
+    .line 52
     .line 53
-    .line 54
     const-string p0, "confidence"
 
+    .line 54
     .line 55
+    iput-object p0, v1, Ld3g;->b:Ljava/lang/Object;
+
     .line 56
-    iput-object p0, v1, Lefb;->b:Ljava/lang/Object;
-
     .line 57
-    .line 58
-    invoke-virtual {v0}, Lefb;->toString()Ljava/lang/String;
+    invoke-virtual {v0}, Ld3g;->toString()Ljava/lang/String;
 
+    .line 58
     .line 59
     .line 60
-    .line 61
     move-result-object p0
 
-    .line 62
+    .line 61
     return-object p0
 .end method

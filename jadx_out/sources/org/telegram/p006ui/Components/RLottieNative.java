@@ -4,28 +4,28 @@ import android.graphics.Bitmap;
 import android.os.Trace;
 import java.util.HashMap;
 import java.util.concurrent.atomic.AtomicBoolean;
-import p000.wdb;
+import p000.t1e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 public final class RLottieNative {
 
     /* renamed from: a */
-    public final int[] f51923a;
+    public final int[] f53668a;
 
     /* renamed from: b */
-    public long f51924b;
+    public long f53669b;
 
     /* renamed from: c */
-    public final AtomicBoolean f51925c = new AtomicBoolean(false);
+    public final AtomicBoolean f53670c = new AtomicBoolean(false);
 
     public RLottieNative(long j, int[] iArr) {
-        this.f51924b = j;
-        this.f51923a = iArr;
+        this.f53669b = j;
+        this.f53668a = iArr;
     }
 
     /* renamed from: a */
-    public static RLottieNative m19189a(String str, String str2, int[] iArr, int[] iArr2, int i, HashMap hashMap) {
+    public static RLottieNative m20154a(String str, String str2, int[] iArr, int[] iArr2, int i, HashMap hashMap) {
         String[] strArr;
         int[] iArr3;
         String str3;
@@ -73,7 +73,7 @@ public final class RLottieNative {
     }
 
     /* renamed from: b */
-    public static RLottieNative m19190b(String str, int[] iArr, int[] iArr2, HashMap hashMap) {
+    public static RLottieNative m20155b(String str, int[] iArr, int[] iArr2, HashMap hashMap) {
         String[] strArr;
         int[] iArr3;
         if (str != null && !str.isEmpty()) {
@@ -115,12 +115,12 @@ public final class RLottieNative {
     private static native int nGetFrame(long j, int i, Bitmap bitmap, boolean z);
 
     /* renamed from: c */
-    public final int m19191c(int i, Bitmap bitmap, boolean z) {
-        if (this.f51925c.get()) {
-            wdb.m29485b("Called method on a recycled RLottie instance");
+    public final int m20156c(int i, Bitmap bitmap, boolean z) {
+        if (this.f53670c.get()) {
+            t1e.m27432h("Called method on a recycled RLottie instance");
             return 0;
         }
-        long j = this.f51924b;
+        long j = this.f53669b;
         Trace.beginSection("RLottieNative#getFrame");
         try {
             return nGetFrame(j, i, bitmap, z);
@@ -130,10 +130,10 @@ public final class RLottieNative {
     }
 
     /* renamed from: d */
-    public final void m19192d() {
-        if (this.f51925c.compareAndSet(false, true)) {
-            long j = this.f51924b;
-            this.f51924b = 0L;
+    public final void m20157d() {
+        if (this.f53670c.compareAndSet(false, true)) {
+            long j = this.f53669b;
+            this.f53669b = 0L;
             if (j != 0) {
                 Trace.beginSection("RLottieNative#destroy");
                 try {
@@ -147,8 +147,8 @@ public final class RLottieNative {
 
     public final void finalize() {
         try {
-            if (!this.f51925c.get()) {
-                m19192d();
+            if (!this.f53670c.get()) {
+                m20157d();
             }
         } finally {
             super.finalize();

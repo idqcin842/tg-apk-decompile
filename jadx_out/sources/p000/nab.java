@@ -1,54 +1,97 @@
 package p000;
 
+import java.net.InetAddress;
+import java.net.Socket;
+import java.security.NoSuchAlgorithmException;
 import java.util.Arrays;
+import java.util.HashSet;
+import javax.net.ssl.HttpsURLConnection;
+import javax.net.ssl.SSLContext;
+import javax.net.ssl.SSLSocket;
+import javax.net.ssl.SSLSocketFactory;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class nab {
+public final class nab extends SSLSocketFactory {
 
     /* renamed from: a */
-    public final boolean f45065a;
+    public final SSLSocketFactory f46519a = HttpsURLConnection.getDefaultSSLSocketFactory();
 
     /* renamed from: b */
-    public final boolean f45066b;
+    public final boolean f46520b;
 
     /* renamed from: c */
-    public final boolean f45067c;
+    public final boolean f46521c;
 
-    public /* synthetic */ nab(j10 j10Var) {
-        this.f45065a = j10Var.f32761a;
-        this.f45066b = j10Var.f32762b;
-        this.f45067c = j10Var.f32763c;
+    public nab() {
+        String[] strArr;
+        try {
+            strArr = SSLContext.getDefault().getSupportedSSLParameters().getProtocols();
+        } catch (NoSuchAlgorithmException unused) {
+            strArr = new String[0];
+        }
+        boolean z = false;
+        boolean z2 = false;
+        for (String str : strArr) {
+            if (str.equals("TLSv1.1")) {
+                z = true;
+            } else if (str.equals("TLSv1.2")) {
+                z2 = true;
+            }
+        }
+        this.f46520b = z;
+        this.f46521c = z2;
     }
 
     /* renamed from: a */
-    public final ucf m16198a() {
-        kj2 kj2Var = new kj2();
-        Boolean bool = Boolean.FALSE;
-        kj2Var.f36950a = bool;
-        kj2Var.f36951b = Boolean.valueOf(this.f45065a);
-        kj2Var.f36952c = Boolean.valueOf(this.f45066b);
-        kj2Var.f36953d = bool;
-        kj2Var.f36954e = Boolean.valueOf(this.f45067c);
-        return new ucf(kj2Var);
+    public final Socket m17507a(Socket socket) {
+        if (!(socket instanceof SSLSocket)) {
+            return socket;
+        }
+        SSLSocket sSLSocket = (SSLSocket) socket;
+        HashSet hashSet = new HashSet(Arrays.asList(sSLSocket.getEnabledProtocols()));
+        if (this.f46520b) {
+            hashSet.add("TLSv1.1");
+        }
+        if (this.f46521c) {
+            hashSet.add("TLSv1.2");
+        }
+        sSLSocket.setEnabledProtocols((String[]) hashSet.toArray(new String[0]));
+        return sSLSocket;
     }
 
-    public final boolean equals(Object obj) {
-        if (obj == this) {
-            return true;
-        }
-        if (!(obj instanceof nab)) {
-            return false;
-        }
-        nab nabVar = (nab) obj;
-        return this.f45065a == nabVar.f45065a && this.f45066b == nabVar.f45066b && this.f45067c == nabVar.f45067c && aqe.m1694a(null, null);
+    @Override // javax.net.ssl.SSLSocketFactory
+    public final Socket createSocket(Socket socket, String str, int i, boolean z) {
+        return m17507a(this.f46519a.createSocket(socket, str, i, z));
     }
 
-    public final int hashCode() {
-        Boolean valueOf = Boolean.valueOf(this.f45065a);
-        Boolean valueOf2 = Boolean.valueOf(this.f45066b);
-        Boolean valueOf3 = Boolean.valueOf(this.f45067c);
-        Boolean bool = Boolean.FALSE;
-        return Arrays.hashCode(new Object[]{bool, valueOf, valueOf2, bool, valueOf3, null});
+    @Override // javax.net.ssl.SSLSocketFactory
+    public final String[] getDefaultCipherSuites() {
+        return this.f46519a.getDefaultCipherSuites();
+    }
+
+    @Override // javax.net.ssl.SSLSocketFactory
+    public final String[] getSupportedCipherSuites() {
+        return this.f46519a.getSupportedCipherSuites();
+    }
+
+    @Override // javax.net.SocketFactory
+    public final Socket createSocket(String str, int i) {
+        return m17507a(this.f46519a.createSocket(str, i));
+    }
+
+    @Override // javax.net.SocketFactory
+    public final Socket createSocket(String str, int i, InetAddress inetAddress, int i2) {
+        return m17507a(this.f46519a.createSocket(str, i, inetAddress, i2));
+    }
+
+    @Override // javax.net.SocketFactory
+    public final Socket createSocket(InetAddress inetAddress, int i) {
+        return m17507a(this.f46519a.createSocket(inetAddress, i));
+    }
+
+    @Override // javax.net.SocketFactory
+    public final Socket createSocket(InetAddress inetAddress, int i, InetAddress inetAddress2, int i2) {
+        return m17507a(this.f46519a.createSocket(inetAddress, i, inetAddress2, i2));
     }
 }

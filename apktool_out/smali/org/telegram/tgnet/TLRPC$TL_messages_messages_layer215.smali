@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_messages_messages_layer215;
-.super Lorg/telegram/tgnet/TLRPC$messages_Messages;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lj1d;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -23,7 +23,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$messages_Messages;-><init>()V
+    invoke-direct {p0}, Lj1d;-><init>()V
 
     .line 2
     .line 3
@@ -37,14 +37,14 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lrdb;
+    new-instance v0, Lr1e;
 
     .line 2
     .line 3
     const/4 v1, 0x4
 
     .line 4
-    invoke-direct {v0, v1}, Lrdb;-><init>(B)V
+    invoke-direct {v0, v1}, Lr1e;-><init>(B)V
 
     .line 5
     .line 6
@@ -57,19 +57,19 @@
     move-result-object v0
 
     .line 11
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->messages:Ljava/util/ArrayList;
+    iput-object v0, p0, Lh1d;->messages:Ljava/util/ArrayList;
 
     .line 12
     .line 13
-    new-instance v0, Ly6b;
+    new-instance v0, Lwod;
 
     .line 14
     .line 15
-    const/16 v1, 0xe
+    const/16 v1, 0x18
 
     .line 16
     .line 17
-    invoke-direct {v0, v1}, Ly6b;-><init>(B)V
+    invoke-direct {v0, v1}, Lwod;-><init>(B)V
 
     .line 18
     .line 19
@@ -82,19 +82,19 @@
     move-result-object v0
 
     .line 24
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->chats:Ljava/util/ArrayList;
+    iput-object v0, p0, Lh1d;->chats:Ljava/util/ArrayList;
 
     .line 25
     .line 26
-    new-instance v0, Ly6b;
+    new-instance v0, Lwod;
 
     .line 27
     .line 28
-    const/16 v1, 0x8
+    const/16 v1, 0x11
 
     .line 29
     .line 30
-    invoke-direct {v0, v1}, Ly6b;-><init>(B)V
+    invoke-direct {v0, v1}, Lwod;-><init>(B)V
 
     .line 31
     .line 32
@@ -107,7 +107,7 @@
     move-result-object p1
 
     .line 37
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->users:Ljava/util/ArrayList;
+    iput-object p1, p0, Lh1d;->users:Ljava/util/ArrayList;
 
     .line 38
     .line 39
@@ -128,7 +128,7 @@
     .line 5
     .line 6
     .line 7
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->messages:Ljava/util/ArrayList;
+    iget-object v0, p0, Lh1d;->messages:Ljava/util/ArrayList;
 
     .line 8
     .line 9
@@ -137,7 +137,7 @@
     .line 10
     .line 11
     .line 12
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->chats:Ljava/util/ArrayList;
+    iget-object v0, p0, Lh1d;->chats:Ljava/util/ArrayList;
 
     .line 13
     .line 14
@@ -146,7 +146,7 @@
     .line 15
     .line 16
     .line 17
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->users:Ljava/util/ArrayList;
+    iget-object p0, p0, Lh1d;->users:Ljava/util/ArrayList;
 
     .line 18
     .line 19

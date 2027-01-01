@@ -2,27 +2,27 @@ package android.support.v4.media.session;
 
 import android.os.Parcel;
 import android.os.Parcelable;
-import p000.jt6;
+import p000.dv6;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class ParcelableVolumeInfo implements Parcelable {
-    public static final Parcelable.Creator<ParcelableVolumeInfo> CREATOR = new jt6((byte) 6);
+    public static final Parcelable.Creator<ParcelableVolumeInfo> CREATOR = new dv6((byte) 6);
 
     /* renamed from: a */
-    public int f2480a;
+    public int f2156a;
 
     /* renamed from: b */
-    public int f2481b;
+    public int f2157b;
 
     /* renamed from: c */
-    public int f2482c;
+    public int f2158c;
 
     /* renamed from: d */
-    public int f2483d;
+    public int f2159d;
 
     /* renamed from: e */
-    public int f2484e;
+    public int f2160e;
 
     @Override // android.os.Parcelable
     public final int describeContents() {
@@ -31,10 +31,10 @@ public class ParcelableVolumeInfo implements Parcelable {
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
-        parcel.writeInt(this.f2480a);
-        parcel.writeInt(this.f2482c);
-        parcel.writeInt(this.f2483d);
-        parcel.writeInt(this.f2484e);
-        parcel.writeInt(this.f2481b);
+        parcel.writeInt(this.f2156a);
+        parcel.writeInt(this.f2158c);
+        parcel.writeInt(this.f2159d);
+        parcel.writeInt(this.f2160e);
+        parcel.writeInt(this.f2157b);
     }
 }

@@ -1,27 +1,36 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.p005tl.TL_iv;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class y5c extends zu2 {
+public final class y5c extends TLObject {
+    public TL_iv.RichText credit;
+    public TL_iv.RichText text;
 
-    /* renamed from: c */
-    public static final y5c f85854c = new y5c();
-
-    @Override // p000.zu2
-    /* renamed from: c */
-    public final void mo8440c(wu2 wu2Var, Runnable runnable) {
-        g83.f20761d.f20762c.m5955b(runnable, true);
+    /* renamed from: a */
+    public static y5c m32620a(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (y5c) TLObject.TLdeserialize("pageCaption", 1869903447 != i ? null : new y5c(), inputSerializedData, i, z);
     }
 
-    @Override // p000.zu2
-    /* renamed from: e */
-    public final zu2 mo31303e(int i) {
-        ome.m17850a(i);
-        return i >= hgb.f27013d ? this : super.mo31303e(i);
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "pageCaption";
     }
 
-    @Override // p000.zu2
-    public final String toString() {
-        return "Dispatchers.IO";
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.text = TL_iv.RichText.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.credit = TL_iv.RichText.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1869903447);
+        this.text.serializeToStream(outputSerializedData);
+        this.credit.serializeToStream(outputSerializedData);
     }
 }

@@ -1,49 +1,69 @@
 package p000;
 
 import android.content.Context;
-import org.telegram.p006ui.PasscodeActivity;
+import android.view.View;
+import android.view.ViewGroup;
+import java.util.ArrayList;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class fb6 extends kh2 {
+public abstract class fb6 extends xe0 {
 
-    /* renamed from: h */
-    public final /* synthetic */ byte f17993h;
+    /* renamed from: x */
+    public final Context f17978x;
 
-    /* renamed from: n */
-    public final /* synthetic */ Object f17994n;
+    /* renamed from: y */
+    public final s7e f17979y;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ fb6(byte b, Context context, Object obj) {
-        super(context);
-        this.f17993h = b;
-        this.f17994n = obj;
+    public fb6(s7e s7eVar, Context context, boolean z, boolean z2) {
+        super(z, z2);
+        this.f17978x = context;
+        this.f17979y = s7eVar;
+        new yh4(context, null).setIsSingleCell(true);
     }
 
-    @Override // p000.kh2
-    /* renamed from: a */
-    public final void mo7367a() {
-        byte b = this.f17993h;
-        Object obj = this.f17994n;
-        switch (b) {
-            case 0:
-                ((hb6) obj).mo756h(null);
-                break;
-            case 1:
-                ((ac6) obj).mo756h(null);
-                break;
-            case 2:
-                PasscodeActivity passcodeActivity = (PasscodeActivity) obj;
-                if (!passcodeActivity.f52757F) {
-                    postDelayed(new af7(this, (byte) 24), 260L);
-                    break;
-                } else {
-                    passcodeActivity.m19620u0();
-                    break;
-                }
-            default:
-                ((t3c) obj).m25464H0();
-                break;
+    /* renamed from: H */
+    public final TLRPC.TL_messageMediaVenue m6898H(int i) {
+        int i2;
+        ArrayList arrayList = this.f85724f;
+        if (arrayList.isEmpty() || i - 1 < 0 || i2 >= arrayList.size()) {
+            return null;
         }
+        return (TLRPC.TL_messageMediaVenue) arrayList.get(i2);
+    }
+
+    @Override // p000.s59
+    /* renamed from: b */
+    public final int mo91b() {
+        ArrayList arrayList = this.f85724f;
+        return arrayList.isEmpty() ? this.f85729w ? 3 : 0 : arrayList.size() + 1;
+    }
+
+    @Override // p000.s59
+    /* renamed from: d */
+    public final int mo92d(int i) {
+        return (i != 0 || this.f85724f.isEmpty()) ? 0 : 1;
+    }
+
+    @Override // p000.s59
+    /* renamed from: t */
+    public final void mo93t(o69 o69Var, int i) {
+        int i2 = o69Var.f49582f;
+        View view = o69Var.f49577a;
+        if (i2 == 0) {
+            TLRPC.TL_messageMediaVenue m6898H = m6898H(i);
+            ((hb6) view).m10344a(m6898H, m6898H != null ? 2 : i, i != mo91b() - 1, false);
+        } else if (i2 == 1) {
+            ((q55) view).setText(x96.m31732M0(2131748391, null));
+        }
+    }
+
+    @Override // p000.s59
+    /* renamed from: x */
+    public final o69 mo94x(ViewGroup viewGroup, int i) {
+        s7e s7eVar = this.f17979y;
+        Context context = this.f17978x;
+        return new y49(i == 0 ? new hb6(context, s7eVar) : new q55(context, s7eVar));
     }
 }

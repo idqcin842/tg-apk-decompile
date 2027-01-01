@@ -1,38 +1,35 @@
 package p000;
 
-import android.view.WindowInsets;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class jzc {
-    /* renamed from: a */
-    public static int m13659a(int i) {
-        int statusBars;
-        int i2 = 0;
-        for (int i3 = 1; i3 <= 512; i3 <<= 1) {
-            if ((i & i3) != 0) {
-                if (i3 == 1) {
-                    statusBars = WindowInsets.Type.statusBars();
-                } else if (i3 == 2) {
-                    statusBars = WindowInsets.Type.navigationBars();
-                } else if (i3 == 4) {
-                    statusBars = WindowInsets.Type.captionBar();
-                } else if (i3 == 8) {
-                    statusBars = WindowInsets.Type.ime();
-                } else if (i3 == 16) {
-                    statusBars = WindowInsets.Type.systemGestures();
-                } else if (i3 == 32) {
-                    statusBars = WindowInsets.Type.mandatorySystemGestures();
-                } else if (i3 == 64) {
-                    statusBars = WindowInsets.Type.tappableElement();
-                } else if (i3 == 128) {
-                    statusBars = WindowInsets.Type.displayCutout();
-                } else if (i3 == 512) {
-                    statusBars = WindowInsets.Type.systemOverlays();
-                }
-                i2 |= statusBars;
-            }
-        }
-        return i2;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class jzc extends TLObject {
+    public int count;
+    public ArrayList<vkb> importers;
+    public ArrayList<ioc> users;
+
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.chatInviteImporters";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.count = inputSerializedData.readInt32(z);
+        this.importers = Vector.deserialize(inputSerializedData, new vyc((byte) 3), z);
+        this.users = Vector.deserialize(inputSerializedData, new wod((byte) 17), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-2118733814);
+        outputSerializedData.writeInt32(this.count);
+        Vector.serialize(outputSerializedData, this.importers);
+        Vector.serialize(outputSerializedData, this.users);
     }
 }

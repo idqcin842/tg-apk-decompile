@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/json/TLJsonParser;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -32,7 +32,7 @@
     return-void
 .end method
 
-.method private static parse(Lorg/telegram/tgnet/json/TLJsonParser;Lw8c;)Lorg/telegram/tgnet/json/TLJsonParser$Deserializable;
+.method private static parse(Lorg/telegram/tgnet/json/TLJsonParser;Luwe;)Lorg/telegram/tgnet/json/TLJsonParser$Deserializable;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -40,14 +40,14 @@
             "Lorg/telegram/tgnet/json/TLJsonParser$Deserializable;",
             ">(",
             "Lorg/telegram/tgnet/json/TLJsonParser;",
-            "Lw8c;",
+            "Luwe;",
             ")TT;"
         }
     .end annotation
 
     .line 1
     :try_start_0
-    invoke-interface {p1, p0}, Lw8c;->a(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, p0}, Luwe;->a(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 2
     .line 3
@@ -68,7 +68,7 @@
     move-exception p0
 
     .line 9
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 10
     .line 11
@@ -141,7 +141,7 @@
     move-exception p0
 
     .line 25
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 26
     .line 27
@@ -215,7 +215,7 @@
     move-exception p0
 
     .line 27
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 28
     .line 29
@@ -292,7 +292,7 @@
     move-exception p0
 
     .line 28
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 29
     .line 30
@@ -409,7 +409,7 @@
     return-wide p0
 .end method
 
-.method public readObject(Ljava/lang/String;Lw8c;)Lorg/telegram/tgnet/json/TLJsonParser$Deserializable;
+.method public readObject(Ljava/lang/String;Luwe;)Lorg/telegram/tgnet/json/TLJsonParser$Deserializable;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -417,7 +417,7 @@
             "Lorg/telegram/tgnet/json/TLJsonParser$Deserializable;",
             ">(",
             "Ljava/lang/String;",
-            "Lw8c;",
+            "Luwe;",
             ")TT;"
         }
     .end annotation
@@ -448,7 +448,7 @@
     .line 12
     .line 13
     .line 14
-    invoke-static {p1, p2}, Lorg/telegram/tgnet/json/TLJsonParser;->parse(Lorg/telegram/tgnet/json/TLJsonParser;Lw8c;)Lorg/telegram/tgnet/json/TLJsonParser$Deserializable;
+    invoke-static {p1, p2}, Lorg/telegram/tgnet/json/TLJsonParser;->parse(Lorg/telegram/tgnet/json/TLJsonParser;Luwe;)Lorg/telegram/tgnet/json/TLJsonParser$Deserializable;
 
     .line 15
     .line 16
@@ -506,7 +506,7 @@
     return-object p0
 .end method
 
-.method public readVector(Ljava/lang/String;Lw8c;)Ljava/util/ArrayList;
+.method public readVector(Ljava/lang/String;Luwe;)Ljava/util/ArrayList;
     .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -514,7 +514,7 @@
             "Lorg/telegram/tgnet/json/TLJsonParser$Deserializable;",
             ">(",
             "Ljava/lang/String;",
-            "Lw8c;",
+            "Luwe;",
             ")",
             "Ljava/util/ArrayList<",
             "TT;>;"
@@ -581,7 +581,7 @@
     .line 28
     .line 29
     .line 30
-    invoke-static {v3, p2}, Lorg/telegram/tgnet/json/TLJsonParser;->parse(Lorg/telegram/tgnet/json/TLJsonParser;Lw8c;)Lorg/telegram/tgnet/json/TLJsonParser$Deserializable;
+    invoke-static {v3, p2}, Lorg/telegram/tgnet/json/TLJsonParser;->parse(Lorg/telegram/tgnet/json/TLJsonParser;Luwe;)Lorg/telegram/tgnet/json/TLJsonParser$Deserializable;
 
     .line 31
     .line 32
@@ -607,7 +607,7 @@
     move-exception v2
 
     .line 41
-    invoke-static {v2}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v2}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 42
     .line 43

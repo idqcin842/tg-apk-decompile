@@ -1,22 +1,60 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class gkd implements lo7 {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: a */
-    public static final gkd f24309a = new gkd();
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class gkd extends TLMethod {
+    public int button_id;
+    public int flags;
+    public String match_code;
+    public int msg_id;
+    public gub peer;
+    public boolean share_phone_number;
+    public rxb tonconnect_session;
+    public String url;
+    public boolean write_allowed;
 
-    static {
-        eqb.m6874x(eqb.m6864n(r8d.class, eqb.m6868r(eqb.m6864n(r8d.class, eqb.m6868r(eqb.m6864n(r8d.class, eqb.m6868r(eqb.m6864n(r8d.class, new q7d(1)), 2)), 3)), 4)));
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return eoc.m6285a(inputSerializedData, i, z);
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.acceptUrlAuth";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(417156754);
+        int flag = TLObject.setFlag(this.flags, 1, this.write_allowed);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 8, this.share_phone_number);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 4, this.url != null);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 16, this.match_code != null);
+        this.flags = flag4;
+        int flag5 = TLObject.setFlag(flag4, 32, this.tonconnect_session != null);
+        this.flags = flag5;
+        outputSerializedData.writeInt32(flag5);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.peer.serializeToStream(outputSerializedData);
+            outputSerializedData.writeInt32(this.msg_id);
+            outputSerializedData.writeInt32(this.button_id);
         }
-        throw null;
+        if (TLObject.hasFlag(this.flags, 4)) {
+            outputSerializedData.writeString(this.url);
+        }
+        if (TLObject.hasFlag(this.flags, 16)) {
+            outputSerializedData.writeString(this.match_code);
+        }
+        if (TLObject.hasFlag(this.flags, 32)) {
+            this.tonconnect_session.serializeToStream(outputSerializedData);
+        }
     }
 }

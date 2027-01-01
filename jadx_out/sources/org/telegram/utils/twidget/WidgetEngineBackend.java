@@ -9,25 +9,25 @@ import java.nio.ByteBuffer;
 import java.nio.charset.StandardCharsets;
 import java.util.LinkedHashMap;
 import org.telegram.tgnet.TLObject;
-import p000.cn4;
-import p000.i10;
-import p000.im4;
-import p000.wdb;
-import p000.wwc;
-import p000.xwc;
-import p000.zh5;
+import p000.amf;
+import p000.bmf;
+import p000.ep4;
+import p000.h20;
+import p000.hk5;
+import p000.t1e;
+import p000.ui4;
 import p003j$.util.concurrent.ConcurrentHashMap;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 final class WidgetEngineBackend {
     private static final int MAX_CACHED_TEXT = 1024;
     private static final int MAX_CACHED_WIDTHS = 8192;
     private static final int PART = 262144;
     private static final int TEXT_PIECE = 65536;
-    private static final LinkedHashMap<String, Float> WIDTHS = new cn4(TLObject.FLAG_12, 0.75f, true, (byte) 5);
+    private static final LinkedHashMap<String, Float> WIDTHS = new ep4(TLObject.FLAG_12, 0.75f, true, (byte) 5);
     private static volatile boolean localFonts = true;
-    private final zh5 client;
+    private final hk5 client;
     private final float density;
     private long imageBytes;
     private int nextFont;
@@ -35,72 +35,72 @@ final class WidgetEngineBackend {
     private final ConcurrentHashMap<Integer, String> fontKeys = new ConcurrentHashMap<>();
     private final Object largeLock = new Object();
 
-    public WidgetEngineBackend(zh5 zh5Var, float f) {
-        this.client = zh5Var;
+    public WidgetEngineBackend(hk5 hk5Var, float f) {
+        this.client = hk5Var;
         this.density = f;
     }
 
-    private static void call(wwc wwcVar) {
+    private static void call(amf amfVar) {
         try {
-            wwcVar.mo32742run();
+            amfVar.mo34441run();
         } catch (RemoteException e) {
-            im4.m11830k(e, "Widget client: ");
+            ui4.m29126m(e, "Widget client: ");
         }
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void lambda$canvasRead$9(byte[][] bArr, int i, int i2, int i3, int i4, int i5) {
-        bArr[0] = this.client.mo20749n(i, i2, i3, i4, i5);
+        bArr[0] = this.client.mo8656n(i, i2, i3, i4, i5);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void lambda$canvasRun$8(int i, int i2, int i3, int[] iArr) {
-        this.client.mo20755z(i, i2, i3, iArr);
+        this.client.mo8662z(i, i2, i3, iArr);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void lambda$createFont$0(float[][] fArr, int i, byte[] bArr, float f, int i2, boolean z, byte[] bArr2) {
-        fArr[0] = this.client.mo20752q(i, bArr, f, i2, z, bArr2);
+        fArr[0] = this.client.mo8659q(i, bArr, f, i2, z, bArr2);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void lambda$loadImage$2(int i, int i2, int i3, byte[] bArr) {
-        this.client.mo20748m(i, i2, i3, bArr);
+        this.client.mo8655m(i, i2, i3, bArr);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void lambda$record$7(byte[] bArr, double d, int i, int i2, float f, float f2, int i3, int i4, byte[] bArr2) {
-        this.client.mo20751p(bArr2, bArr, d, i, i2, f, f2, i3, i4);
+        this.client.mo8658p(bArr2, bArr, d, i, i2, f, f2, i3, i4);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void lambda$recordLayer$6(int i, int i2, byte[] bArr) {
-        this.client.mo20742E(i, i2, bArr);
+        this.client.mo8651E(i, i2, bArr);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void lambda$remoteWidth$1(float[] fArr, int i, byte[] bArr) {
-        fArr[0] = this.client.mo20754y(i, bArr);
+        fArr[0] = this.client.mo8661y(i, bArr);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void lambda$selectableText$5(byte[] bArr) {
-        this.client.mo20753w(bArr);
+        this.client.mo8660w(bArr);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void lambda$send$11(byte[] bArr) {
-        this.client.mo20743I(bArr);
+        this.client.mo8652I(bArr);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void lambda$signal$3(int i, byte[] bArr) {
-        this.client.mo20741B(i, bArr);
+        this.client.mo8650B(i, bArr);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void lambda$state$4(int i, float f) {
-        this.client.mo20744J(i, f);
+        this.client.mo8653J(i, f);
     }
 
     private Paint localFont(byte[] bArr, float f, int i, boolean z, byte[] bArr2) {
@@ -115,20 +115,20 @@ final class WidgetEngineBackend {
 
     private float remoteWidth(final int i, final byte[] bArr) {
         final float[] fArr = new float[1];
-        call(new wwc() { // from class: org.telegram.utils.twidget.j
-            @Override // p000.wwc
+        call(new amf() { // from class: org.telegram.utils.twidget.j
+            @Override // p000.amf
             /* renamed from: run */
-            public final void mo32742run() {
+            public final void mo34441run() {
                 WidgetEngineBackend.this.lambda$remoteWidth$1(fArr, i, bArr);
             }
         });
         return fArr[0];
     }
 
-    private void send(byte[] bArr, xwc xwcVar) {
+    private void send(byte[] bArr, bmf bmfVar) {
         byte b = 0;
         if (bArr == null || bArr.length <= 262144) {
-            call(new C1327l(xwcVar, bArr, b));
+            call(new C1322l(bmfVar, bArr, b));
             return;
         }
         synchronized (this.largeLock) {
@@ -136,9 +136,9 @@ final class WidgetEngineBackend {
                 int min = Math.min(262144, bArr.length - i);
                 byte[] bArr2 = new byte[min];
                 System.arraycopy(bArr, i, bArr2, 0, min);
-                call(new C1327l(this, bArr2, (byte) 1));
+                call(new C1322l(this, bArr2, (byte) 1));
             }
-            call(new C1322g(xwcVar));
+            call(new C1317g(bmfVar));
         }
     }
 
@@ -162,10 +162,10 @@ final class WidgetEngineBackend {
 
     public byte[] canvasRead(final int i, final int i2, final int i3, final int i4, final int i5) {
         final byte[][] bArr = new byte[1][];
-        call(new wwc() { // from class: org.telegram.utils.twidget.e
-            @Override // p000.wwc
+        call(new amf() { // from class: org.telegram.utils.twidget.e
+            @Override // p000.amf
             /* renamed from: run */
-            public final void mo32742run() {
+            public final void mo34441run() {
                 WidgetEngineBackend.this.lambda$canvasRead$9(bArr, i, i2, i3, i4, i5);
             }
         });
@@ -174,29 +174,29 @@ final class WidgetEngineBackend {
 
     public void canvasRelease(int i) {
         try {
-            this.client.mo20750o(i);
+            this.client.mo8657o(i);
         } catch (RemoteException unused) {
         }
     }
 
     public void canvasRun(int i, int i2, int i3, int[] iArr) {
-        call(new C1324i(this, i, i2, i3, iArr, (byte) 0));
+        call(new C1319i(this, i, i2, i3, iArr, (byte) 0));
     }
 
     public float[] createFont(final byte[] bArr, final float f, final int i, final boolean z, final byte[] bArr2) {
         final int i2 = this.nextFont + 1;
         this.nextFont = i2;
         final float[][] fArr = new float[1][];
-        call(new wwc() { // from class: org.telegram.utils.twidget.d
-            @Override // p000.wwc
+        call(new amf() { // from class: org.telegram.utils.twidget.d
+            @Override // p000.amf
             /* renamed from: run */
-            public final void mo32742run() {
+            public final void mo34441run() {
                 WidgetEngineBackend.this.lambda$createFont$0(fArr, i2, bArr, f, i, z, bArr2);
             }
         });
         float[] fArr2 = fArr[0];
         if (fArr2 == null || fArr2.length != 6) {
-            wdb.m29485b("Widget client: font");
+            t1e.m27432h("Widget client: font");
             return null;
         }
         Paint localFont = localFonts ? localFont(bArr, f, i, z, bArr2) : null;
@@ -212,13 +212,13 @@ final class WidgetEngineBackend {
         this.deviceFonts.remove(Integer.valueOf(i));
         this.fontKeys.remove(Integer.valueOf(i));
         try {
-            this.client.mo20745O(i);
+            this.client.mo8654O(i);
         } catch (RemoteException unused) {
         }
     }
 
     public byte[] formatIntl(byte[] bArr) {
-        return i10.m11254d(WidgetSandboxBackend.text(bArr)).getBytes(StandardCharsets.UTF_8);
+        return h20.m9601d(WidgetSandboxBackend.text(bArr)).getBytes(StandardCharsets.UTF_8);
     }
 
     public float[] loadImage(final int i, byte[] bArr) {
@@ -239,10 +239,10 @@ final class WidgetEngineBackend {
         decodeImage.copyPixelsToBuffer(allocate);
         final int width = decodeImage.getWidth();
         final int height = decodeImage.getHeight();
-        send(allocate.array(), new xwc() { // from class: org.telegram.utils.twidget.c
-            @Override // p000.xwc
+        send(allocate.array(), new bmf() { // from class: org.telegram.utils.twidget.c
+            @Override // p000.bmf
             /* renamed from: a */
-            public final void mo20716a(byte[] bArr2) {
+            public final void mo2544a(byte[] bArr2) {
                 WidgetEngineBackend.this.lambda$loadImage$2(i, width, height, bArr2);
             }
         });
@@ -250,38 +250,38 @@ final class WidgetEngineBackend {
     }
 
     public void record(byte[] bArr, final byte[] bArr2, final double d, final int i, final int i2, final float f, final float f2, final int i3, final int i4) {
-        send(bArr, new xwc() { // from class: org.telegram.utils.twidget.k
-            @Override // p000.xwc
+        send(bArr, new bmf() { // from class: org.telegram.utils.twidget.k
+            @Override // p000.bmf
             /* renamed from: a */
-            public final void mo20716a(byte[] bArr3) {
+            public final void mo2544a(byte[] bArr3) {
                 WidgetEngineBackend.this.lambda$record$7(bArr2, d, i, i2, f, f2, i3, i4, bArr3);
             }
         });
     }
 
     public void recordLayer(final int i, final int i2, byte[] bArr) {
-        send(bArr, new xwc() { // from class: org.telegram.utils.twidget.f
-            @Override // p000.xwc
+        send(bArr, new bmf() { // from class: org.telegram.utils.twidget.f
+            @Override // p000.bmf
             /* renamed from: a */
-            public final void mo20716a(byte[] bArr2) {
+            public final void mo2544a(byte[] bArr2) {
                 WidgetEngineBackend.this.lambda$recordLayer$6(i, i2, bArr2);
             }
         });
     }
 
     public void selectableText(byte[] bArr) {
-        send(bArr, new C1322g(this));
+        send(bArr, new C1317g(this));
     }
 
     public void signal(int i, byte[] bArr) {
-        send(bArr, new C1332q(this, i, (byte) 2));
+        send(bArr, new C1327q(this, i, (byte) 2));
     }
 
     public void state(final int i, final float f) {
-        call(new wwc() { // from class: org.telegram.utils.twidget.h
-            @Override // p000.wwc
+        call(new amf() { // from class: org.telegram.utils.twidget.h
+            @Override // p000.amf
             /* renamed from: run */
-            public final void mo32742run() {
+            public final void mo34441run() {
                 WidgetEngineBackend.this.lambda$state$4(i, f);
             }
         });

@@ -1,34 +1,55 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.drawable.Drawable;
-import android.text.style.ImageSpan;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class p7b extends ImageSpan {
+public final /* synthetic */ class p7b implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ Drawable f56427a;
+    public final /* synthetic */ byte f58399a = 1;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public p7b(Drawable drawable, Drawable drawable2) {
-        super(drawable);
-        this.f56427a = drawable2;
+    /* renamed from: b */
+    public final /* synthetic */ q7b f58400b;
+
+    /* renamed from: c */
+    public final /* synthetic */ Runnable f58401c;
+
+    /* renamed from: d */
+    public final /* synthetic */ boolean f58402d;
+
+    public /* synthetic */ p7b(q7b q7bVar, Runnable runnable, boolean z) {
+        this.f58400b = q7bVar;
+        this.f58401c = runnable;
+        this.f58402d = z;
     }
 
-    @Override // android.text.style.DynamicDrawableSpan, android.text.style.ReplacementSpan
-    public final void draw(Canvas canvas, CharSequence charSequence, int i, int i2, float f, int i3, int i4, int i5, Paint paint) {
-        canvas.save();
-        canvas.translate(0.0f, AbstractC1097nl.m16645M(1.0f) + ((i5 - i3) / 2));
-        this.f56427a.setAlpha(paint.getAlpha());
-        super.draw(canvas, charSequence, i, i2, f, i3, i4, i5, paint);
-        canvas.restore();
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f58399a;
+        boolean z = this.f58402d;
+        Runnable runnable = this.f58401c;
+        q7b q7bVar = this.f58400b;
+        switch (b) {
+            case 0:
+                q7bVar.m24511g(runnable, z);
+                break;
+            default:
+                runnable.run();
+                r8b r8bVar = q7bVar.f62185a;
+                df5 df5Var = r8bVar.f65082X0;
+                df5Var.f11997a.m17834t(x96.m31732M0(z ? 2131744043 : 2131744044, null), false, true);
+                df5Var.invalidate();
+                r8bVar.m25442f(true, true);
+                r8bVar.m25439d0(true);
+                r8bVar.f65049M0.m24856a(false, true);
+                r8bVar.f65052N0.m5697b(true, true);
+                r8bVar.m25449i0(true, true);
+                break;
+        }
     }
 
-    @Override // android.text.style.DynamicDrawableSpan, android.text.style.ReplacementSpan
-    public final int getSize(Paint paint, CharSequence charSequence, int i, int i2, Paint.FontMetricsInt fontMetricsInt) {
-        return (super.getSize(paint, charSequence, i, i2, fontMetricsInt) / 3) << 1;
+    public /* synthetic */ p7b(q7b q7bVar, boolean z, Runnable runnable) {
+        this.f58400b = q7bVar;
+        this.f58402d = z;
+        this.f58401c = runnable;
     }
 }

@@ -1,84 +1,39 @@
 package p000;
 
-import java.util.AbstractSet;
-import java.util.Collection;
-import java.util.Collections;
-import java.util.Iterator;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class q7a extends AbstractSet {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class q7a implements View.OnLongClickListener {
 
     /* renamed from: a */
-    public final /* synthetic */ nl5 f59156a;
+    public final /* synthetic */ byte f62182a;
 
     /* renamed from: b */
-    public final /* synthetic */ nl5 f59157b;
+    public final /* synthetic */ reb f62183b;
 
-    public q7a(nl5 nl5Var, nl5 nl5Var2) {
-        this.f59156a = nl5Var;
-        this.f59157b = nl5Var2;
+    /* renamed from: c */
+    public final /* synthetic */ s7a f62184c;
+
+    public /* synthetic */ q7a(s7a s7aVar, reb rebVar, byte b) {
+        this.f62182a = b;
+        this.f62184c = s7aVar;
+        this.f62183b = rebVar;
     }
 
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final boolean add(Object obj) {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final boolean addAll(Collection collection) {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final void clear() {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final boolean contains(Object obj) {
-        return this.f59156a.contains(obj) && this.f59157b.contains(obj);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final boolean containsAll(Collection collection) {
-        return this.f59156a.containsAll(collection) && this.f59157b.containsAll(collection);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final boolean isEmpty() {
-        return Collections.disjoint(this.f59157b, this.f59156a);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.Set
-    public final Iterator iterator() {
-        return new yq5(this);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final boolean remove(Object obj) {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.AbstractSet, java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final boolean removeAll(Collection collection) {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final boolean retainAll(Collection collection) {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final int size() {
-        Iterator it = this.f59156a.iterator();
-        int i = 0;
-        while (it.hasNext()) {
-            if (this.f59157b.contains(it.next())) {
-                i++;
-            }
+    @Override // android.view.View.OnLongClickListener
+    public final boolean onLongClick(View view) {
+        byte b = this.f62182a;
+        reb rebVar = this.f62183b;
+        s7a s7aVar = this.f62184c;
+        switch (b) {
+            case 0:
+                s7aVar.m26769z0(rebVar.country);
+                break;
+            default:
+                s7aVar.m26769z0(rebVar.country);
+                break;
         }
-        return i;
+        return true;
     }
 }

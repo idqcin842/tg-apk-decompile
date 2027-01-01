@@ -1,9 +1,9 @@
 .class public final Landroidx/car/app/navigation/model/PlaceListNavigationTemplate;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lsgb;
+.implements Lf4e;
 
 
 # instance fields
@@ -22,9 +22,9 @@
 
 .field private final mMapActionStrip:Landroidx/car/app/model/ActionStrip;
 
-.field private final mOnContentRefreshDelegate:Lnp7;
+.field private final mOnContentRefreshDelegate:Lor7;
 
-.field private final mPanModeDelegate:Ljv7;
+.field private final mPanModeDelegate:Lrx7;
 
 .field private final mTitle:Landroidx/car/app/model/CarText;
     .annotation runtime Ljava/lang/Deprecated;
@@ -76,18 +76,18 @@
 
     .line 19
     .line 20
-    iput-object v0, p0, Landroidx/car/app/navigation/model/PlaceListNavigationTemplate;->mPanModeDelegate:Ljv7;
+    iput-object v0, p0, Landroidx/car/app/navigation/model/PlaceListNavigationTemplate;->mPanModeDelegate:Lrx7;
 
     .line 21
     .line 22
-    iput-object v0, p0, Landroidx/car/app/navigation/model/PlaceListNavigationTemplate;->mOnContentRefreshDelegate:Lnp7;
+    iput-object v0, p0, Landroidx/car/app/navigation/model/PlaceListNavigationTemplate;->mOnContentRefreshDelegate:Lor7;
 
     .line 23
     .line 24
     return-void
 .end method
 
-.method public constructor <init>(Lwc8;)V
+.method public constructor <init>(Lne8;)V
     .locals 0
 
     .line 25
@@ -247,7 +247,7 @@
 
     .line 68
     .line 69
-    iget-object v1, p0, Landroidx/car/app/navigation/model/PlaceListNavigationTemplate;->mPanModeDelegate:Ljv7;
+    iget-object v1, p0, Landroidx/car/app/navigation/model/PlaceListNavigationTemplate;->mPanModeDelegate:Lrx7;
 
     .line 70
     .line 71
@@ -274,7 +274,7 @@
     move-result-object v1
 
     .line 80
-    iget-object v3, p1, Landroidx/car/app/navigation/model/PlaceListNavigationTemplate;->mPanModeDelegate:Ljv7;
+    iget-object v3, p1, Landroidx/car/app/navigation/model/PlaceListNavigationTemplate;->mPanModeDelegate:Lrx7;
 
     .line 81
     .line 82
@@ -313,7 +313,7 @@
 
     .line 96
     .line 97
-    iget-object v1, p0, Landroidx/car/app/navigation/model/PlaceListNavigationTemplate;->mOnContentRefreshDelegate:Lnp7;
+    iget-object v1, p0, Landroidx/car/app/navigation/model/PlaceListNavigationTemplate;->mOnContentRefreshDelegate:Lor7;
 
     .line 98
     .line 99
@@ -340,7 +340,7 @@
     move-result-object v1
 
     .line 108
-    iget-object v3, p1, Landroidx/car/app/navigation/model/PlaceListNavigationTemplate;->mOnContentRefreshDelegate:Lnp7;
+    iget-object v3, p1, Landroidx/car/app/navigation/model/PlaceListNavigationTemplate;->mOnContentRefreshDelegate:Lor7;
 
     .line 109
     .line 110
@@ -463,22 +463,22 @@
     return-object p0
 .end method
 
-.method public getOnContentRefreshDelegate()Lnp7;
+.method public getOnContentRefreshDelegate()Lor7;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Landroidx/car/app/navigation/model/PlaceListNavigationTemplate;->mOnContentRefreshDelegate:Lnp7;
+    iget-object p0, p0, Landroidx/car/app/navigation/model/PlaceListNavigationTemplate;->mOnContentRefreshDelegate:Lor7;
 
     .line 2
     .line 3
     return-object p0
 .end method
 
-.method public getPanModeDelegate()Ljv7;
+.method public getPanModeDelegate()Lrx7;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Landroidx/car/app/navigation/model/PlaceListNavigationTemplate;->mPanModeDelegate:Ljv7;
+    iget-object p0, p0, Landroidx/car/app/navigation/model/PlaceListNavigationTemplate;->mPanModeDelegate:Lrx7;
 
     .line 2
     .line 3
@@ -534,7 +534,7 @@
 
     .line 16
     .line 17
-    iget-object v6, p0, Landroidx/car/app/navigation/model/PlaceListNavigationTemplate;->mPanModeDelegate:Ljv7;
+    iget-object v6, p0, Landroidx/car/app/navigation/model/PlaceListNavigationTemplate;->mPanModeDelegate:Lrx7;
 
     .line 18
     .line 19
@@ -567,7 +567,7 @@
     move-result-object v6
 
     .line 30
-    iget-object v9, p0, Landroidx/car/app/navigation/model/PlaceListNavigationTemplate;->mOnContentRefreshDelegate:Lnp7;
+    iget-object v9, p0, Landroidx/car/app/navigation/model/PlaceListNavigationTemplate;->mOnContentRefreshDelegate:Lor7;
 
     .line 31
     .line 32

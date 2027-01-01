@@ -1,288 +1,123 @@
-.class public final Ldy2;
+.class public final synthetic Ldy2;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic a:B
+
+.field public final synthetic b:Ley2;
+
+.field public final synthetic c:Lat4;
 
 
 # direct methods
-.method public static a(Ljava/lang/String;Ljava/lang/String;)Low2;
-    .locals 1
+.method public synthetic constructor <init>(Ley2;Lat4;B)V
+    .locals 0
 
     .line 1
-    const-string v0, "CREATE_CANCELED"
+    iput-byte p3, p0, Ldy2;->a:B
 
     .line 2
     .line 3
-    invoke-static {p0, v0}, Lco5;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    iput-object p1, p0, Ldy2;->b:Ley2;
 
     .line 4
     .line 5
-    .line 6
-    move-result v0
+    iput-object p2, p0, Ldy2;->c:Lat4;
 
+    .line 6
     .line 7
-    if-eqz v0, :cond_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 8
     .line 9
-    new-instance p0, Lmw2;
-
     .line 10
-    .line 11
-    invoke-direct {p0, p1}, Lmw2;-><init>(Ljava/lang/CharSequence;)V
-
-    .line 12
-    .line 13
-    .line 14
-    return-object p0
-
-    .line 15
-    :cond_0
-    const-string v0, "CREATE_INTERRUPTED"
-
-    .line 16
-    .line 17
-    invoke-static {p0, v0}, Lco5;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 18
-    .line 19
-    .line 20
-    move-result p0
-
-    .line 21
-    if-eqz p0, :cond_1
-
-    .line 22
-    .line 23
-    new-instance p0, Lqw2;
-
-    .line 24
-    .line 25
-    invoke-direct {p0, p1}, Lqw2;-><init>(Ljava/lang/CharSequence;)V
-
-    .line 26
-    .line 27
-    .line 28
-    return-object p0
-
-    .line 29
-    :cond_1
-    new-instance p0, Lnw2;
-
-    .line 30
-    .line 31
-    const/4 v0, 0x2
-
-    .line 32
-    invoke-direct {p0, p1, v0}, Lnw2;-><init>(Ljava/lang/CharSequence;B)V
-
-    .line 33
-    .line 34
-    .line 35
-    return-object p0
+    return-void
 .end method
 
-.method public static b(Ljava/lang/String;Ljava/lang/String;)Lzq4;
+
+# virtual methods
+.method public final run()V
     .locals 2
 
     .line 1
-    if-eqz p0, :cond_2
+    iget-byte v0, p0, Ldy2;->a:B
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
+    iget-object v1, p0, Ldy2;->c:Lat4;
 
     .line 4
     .line 5
-    .line 6
-    move-result v0
+    iget-object p0, p0, Ldy2;->b:Ley2;
 
+    .line 6
     .line 7
-    const v1, -0x5d754ec3
+    packed-switch v0, :pswitch_data_0
 
     .line 8
     .line 9
     .line 10
-    if-eq v0, v1, :cond_1
+    invoke-virtual {p0}, Ley2;->e()Lxx2;
 
     .line 11
     .line 12
-    const v1, -0x936ed67
-
     .line 13
-    .line 14
-    .line 15
-    if-eq v0, v1, :cond_0
+    move-result-object p0
 
+    .line 14
+    invoke-interface {p0, v1}, Lxx2;->w(Ljava/lang/Object;)V
+
+    .line 15
     .line 16
     .line 17
-    const v1, 0x77034d87
+    return-void
 
     .line 18
+    :pswitch_0
+    invoke-virtual {p0}, Ley2;->e()Lxx2;
+
     .line 19
     .line 20
-    if-ne v0, v1, :cond_2
-
     .line 21
+    move-result-object p0
+
     .line 22
-    const-string v0, "GET_NO_CREDENTIALS"
+    invoke-interface {p0, v1}, Lxx2;->w(Ljava/lang/Object;)V
 
     .line 23
     .line 24
-    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
     .line 25
+    return-void
+
     .line 26
+    :pswitch_1
+    invoke-virtual {p0}, Ley2;->e()Lxx2;
+
     .line 27
-    move-result p0
-
     .line 28
-    if-eqz p0, :cond_2
-
     .line 29
+    move-result-object p0
+
     .line 30
-    new-instance p0, Lek7;
+    invoke-interface {p0, v1}, Lxx2;->w(Ljava/lang/Object;)V
 
     .line 31
     .line 32
-    invoke-direct {p0, p1}, Lek7;-><init>(Ljava/lang/CharSequence;)V
-
     .line 33
-    .line 34
-    .line 35
-    return-object p0
-
-    .line 36
-    :cond_0
-    const-string v0, "GET_INTERRUPTED"
-
-    .line 37
-    .line 38
-    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    .line 39
-    .line 40
-    .line 41
-    move-result p0
-
-    .line 42
-    if-eqz p0, :cond_2
-
-    .line 43
-    .line 44
-    new-instance p0, Lar4;
-
-    .line 45
-    .line 46
-    invoke-direct {p0, p1}, Lar4;-><init>(Ljava/lang/CharSequence;)V
-
-    .line 47
-    .line 48
-    .line 49
-    return-object p0
-
-    .line 50
-    :cond_1
-    const-string v0, "GET_CANCELED_TAG"
-
-    .line 51
-    .line 52
-    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    .line 53
-    .line 54
-    .line 55
-    move-result p0
-
-    .line 56
-    if-eqz p0, :cond_2
-
-    .line 57
-    .line 58
-    new-instance p0, Lwq4;
-
-    .line 59
-    .line 60
-    invoke-direct {p0, p1}, Lwq4;-><init>(Ljava/lang/CharSequence;)V
-
-    .line 61
-    .line 62
-    .line 63
-    return-object p0
-
-    .line 64
-    :cond_2
-    new-instance p0, Lyq4;
-
-    .line 65
-    .line 66
-    const/4 v0, 0x2
-
-    .line 67
-    invoke-direct {p0, p1, v0}, Lyq4;-><init>(Ljava/lang/CharSequence;B)V
-
-    .line 68
-    .line 69
-    .line 70
-    return-object p0
-.end method
-
-.method public static c(Landroid/os/ResultReceiver;Ljava/lang/String;Ljava/lang/String;)V
-    .locals 3
-
-    .line 1
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    new-instance v0, Landroid/os/Bundle;
-
-    .line 5
-    .line 6
-    invoke-direct {v0}, Landroid/os/Bundle;-><init>()V
-
-    .line 7
-    .line 8
-    .line 9
-    const-string v1, "FAILURE_RESPONSE"
-
-    .line 10
-    .line 11
-    const/4 v2, 0x1
-
-    .line 12
-    invoke-virtual {v0, v1, v2}, Landroid/os/BaseBundle;->putBoolean(Ljava/lang/String;Z)V
-
-    .line 13
-    .line 14
-    .line 15
-    const-string v1, "EXCEPTION_TYPE"
-
-    .line 16
-    .line 17
-    invoke-virtual {v0, v1, p1}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 18
-    .line 19
-    .line 20
-    const-string p1, "EXCEPTION_MESSAGE"
-
-    .line 21
-    .line 22
-    invoke-virtual {v0, p1, p2}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 23
-    .line 24
-    .line 25
-    const p1, 0x7fffffff
-
-    .line 26
-    .line 27
-    .line 28
-    invoke-virtual {p0, p1, v0}, Landroid/os/ResultReceiver;->send(ILandroid/os/Bundle;)V
-
-    .line 29
-    .line 30
-    .line 31
     return-void
+
+    .line 34
+    nop
+
+    .line 35
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -1,16 +1,16 @@
 .class public final Lkx1;
 .super Landroid/widget/FrameLayout;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lqy1;
+.field public final synthetic b:Lny1;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lqy1;Landroid/content/Context;B)V
+.method public synthetic constructor <init>(Lny1;Landroid/content/Context;B)V
     .locals 0
 
     .line 1
@@ -18,7 +18,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lkx1;->b:Lqy1;
+    iput-object p1, p0, Lkx1;->b:Lny1;
 
     .line 4
     .line 5
@@ -59,11 +59,11 @@
     .line 11
     .line 12
     .line 13
-    iget-object v0, p0, Lkx1;->b:Lqy1;
+    iget-object v0, p0, Lkx1;->b:Lny1;
 
     .line 14
     .line 15
-    iget v0, v0, Lqy1;->Z2:F
+    iget v0, v0, Lny1;->c3:F
 
     .line 16
     .line 17
@@ -141,11 +141,11 @@
 
     .line 10
     :pswitch_0
-    iget-object p1, p0, Lkx1;->b:Lqy1;
+    iget-object p1, p0, Lkx1;->b:Lny1;
 
     .line 11
     .line 12
-    iget-object v0, p1, Lqy1;->L1:Lmx1;
+    iget-object v0, p1, Lny1;->O1:Lmx1;
 
     .line 13
     .line 14
@@ -168,7 +168,7 @@
 
     .line 22
     .line 23
-    iget-object v0, p1, Lqy1;->M1:Lkx1;
+    iget-object v0, p1, Lny1;->P1:Lkx1;
 
     .line 24
     .line 25
@@ -180,18 +180,18 @@
     move-result v0
 
     .line 29
-    iget-object v2, p1, Lqy1;->o3:Lmy1;
+    iget-object v2, p1, Lny1;->r3:Ljy1;
 
     .line 30
     .line 31
-    iget v2, v2, Lmy1;->a:I
+    iget v2, v2, Ljy1;->a:I
 
     .line 32
     .line 33
     add-int/2addr v0, v2
 
     .line 34
-    iget v2, p1, Lqy1;->a3:F
+    iget v2, p1, Lny1;->d3:F
 
     .line 35
     .line 36
@@ -218,7 +218,7 @@
 
     .line 46
     .line 47
-    iget-object v2, p1, Lqy1;->b3:Landroid/animation/ValueAnimator;
+    iget-object v2, p1, Lny1;->e3:Landroid/animation/ValueAnimator;
 
     .line 48
     .line 49
@@ -232,11 +232,11 @@
     .line 53
     .line 54
     :cond_0
-    iget v2, p1, Lqy1;->a3:F
+    iget v2, p1, Lny1;->d3:F
 
     .line 55
     .line 56
-    iget v3, p1, Lqy1;->Z2:F
+    iget v3, p1, Lny1;->c3:F
 
     .line 57
     .line 58
@@ -246,7 +246,7 @@
     sub-float/2addr v2, v0
 
     .line 60
-    iput v2, p1, Lqy1;->Z2:F
+    iput v2, p1, Lny1;->c3:F
 
     .line 61
     .line 62
@@ -279,18 +279,18 @@
     move-result-object v0
 
     .line 75
-    iput-object v0, p1, Lqy1;->b3:Landroid/animation/ValueAnimator;
+    iput-object v0, p1, Lny1;->e3:Landroid/animation/ValueAnimator;
 
     .line 76
     .line 77
-    new-instance v2, Lap1;
+    new-instance v2, Lzo1;
 
     .line 78
     .line 79
-    const/4 v3, 0x3
+    const/4 v3, 0x4
 
     .line 80
-    invoke-direct {v2, p0, v3}, Lap1;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v2, p0, v3}, Lzo1;-><init>(Ljava/lang/Object;B)V
 
     .line 81
     .line 82
@@ -300,11 +300,11 @@
     .line 84
     .line 85
     .line 86
-    iget-object p0, p1, Lqy1;->b3:Landroid/animation/ValueAnimator;
+    iget-object p0, p1, Lny1;->e3:Landroid/animation/ValueAnimator;
 
     .line 87
     .line 88
-    sget-object v0, Ld03;->f:Ld03;
+    sget-object v0, Lb03;->f:Lb03;
 
     .line 89
     .line 90
@@ -313,7 +313,7 @@
     .line 91
     .line 92
     .line 93
-    iget-object p0, p1, Lqy1;->b3:Landroid/animation/ValueAnimator;
+    iget-object p0, p1, Lny1;->e3:Landroid/animation/ValueAnimator;
 
     .line 94
     .line 95
@@ -326,7 +326,7 @@
     .line 98
     .line 99
     .line 100
-    iget-object p0, p1, Lqy1;->b3:Landroid/animation/ValueAnimator;
+    iget-object p0, p1, Lny1;->e3:Landroid/animation/ValueAnimator;
 
     .line 101
     .line 102
@@ -335,7 +335,7 @@
     .line 103
     .line 104
     .line 105
-    iput v1, p1, Lqy1;->a3:F
+    iput v1, p1, Lny1;->d3:F
 
     .line 106
     .line 107
@@ -379,15 +379,15 @@
     .line 11
     .line 12
     .line 13
-    iget-object p0, p0, Lkx1;->b:Lqy1;
+    iget-object p0, p0, Lkx1;->b:Lny1;
 
     .line 14
     .line 15
-    iget-object v0, p0, Lqy1;->H1:Ley1;
+    iget-object v0, p0, Lny1;->K1:Lby1;
 
     .line 16
     .line 17
-    iget-object v1, p0, Lqy1;->p1:Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;
+    iget-object v1, p0, Lny1;->s1:Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;
 
     .line 18
     .line 19
@@ -414,7 +414,7 @@
 
     .line 29
     .line 30
-    invoke-static {p0, v1, v0}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {p0, v1, v0}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 31
     .line 32
@@ -431,7 +431,7 @@
 
     .line 38
     :cond_0
-    iget-object v1, p0, Lqy1;->v1:Lw02;
+    iget-object v1, p0, Lny1;->y1:Lt02;
 
     .line 39
     .line 40
@@ -439,7 +439,7 @@
 
     .line 41
     .line 42
-    invoke-virtual {v1}, Lw02;->getSelectedItemsCount()I
+    invoke-virtual {v1}, Lt02;->getSelectedItemsCount()I
 
     .line 43
     .line 44
@@ -455,7 +455,7 @@
 
     .line 49
     .line 50
-    invoke-static {p0, v1, v0}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {p0, v1, v0}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 51
     .line 52
@@ -472,7 +472,7 @@
 
     .line 58
     :cond_1
-    iget-object p0, p0, Lqy1;->r1:Laz1;
+    iget-object p0, p0, Lny1;->u1:Lxy1;
 
     .line 59
     .line 60
@@ -480,7 +480,7 @@
 
     .line 61
     .line 62
-    invoke-virtual {p0}, Laz1;->getSelectedItemsCount()I
+    invoke-virtual {p0}, Lxy1;->getSelectedItemsCount()I
 
     .line 63
     .line 64
@@ -496,7 +496,7 @@
 
     .line 69
     .line 70
-    invoke-static {p0, v1, v0}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {p0, v1, v0}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 71
     .line 72
@@ -575,11 +575,11 @@
 
     .line 10
     :pswitch_0
-    iget-object v0, p0, Lkx1;->b:Lqy1;
+    iget-object v0, p0, Lkx1;->b:Lny1;
 
     .line 11
     .line 12
-    iget-boolean v1, v0, Lqy1;->I0:Z
+    iget-boolean v1, v0, Lny1;->L0:Z
 
     .line 13
     .line 14
@@ -587,7 +587,7 @@
 
     .line 15
     .line 16
-    iget v1, v0, Lqy1;->J0:I
+    iget v1, v0, Lny1;->M0:I
 
     .line 17
     .line 18
@@ -603,7 +603,7 @@
     move-result p1
 
     .line 24
-    iget v0, v0, Lqy1;->J0:I
+    iget v0, v0, Lny1;->M0:I
 
     .line 25
     .line 26
@@ -619,7 +619,7 @@
 
     .line 31
     .line 32
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 33
     .line 34
@@ -634,7 +634,7 @@
 
     .line 38
     .line 39
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 40
     .line 41
@@ -760,15 +760,15 @@
     .line 11
     .line 12
     .line 13
-    iget-object p0, p0, Lkx1;->b:Lqy1;
+    iget-object p0, p0, Lkx1;->b:Lny1;
 
     .line 14
     .line 15
-    iget-object p0, p0, Lqy1;->H1:Ley1;
+    iget-object p0, p0, Lny1;->K1:Lby1;
 
     .line 16
     .line 17
-    invoke-virtual {p0}, Ley1;->s()V
+    invoke-virtual {p0}, Lby1;->t()V
 
     .line 18
     .line 19

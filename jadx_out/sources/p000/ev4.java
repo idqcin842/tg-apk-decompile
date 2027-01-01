@@ -1,85 +1,187 @@
 package p000;
 
+import android.content.Context;
 import android.graphics.Canvas;
-import android.graphics.ColorFilter;
-import android.graphics.LinearGradient;
-import android.graphics.Matrix;
 import android.graphics.Paint;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffColorFilter;
-import android.graphics.RectF;
-import android.graphics.Shader;
-import android.os.SystemClock;
-import java.lang.reflect.Array;
+import android.view.View;
+import android.view.ViewGroup;
+import java.util.HashMap;
+import java.util.WeakHashMap;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public abstract class ev4 {
+public final class ev4 extends ViewGroup {
 
     /* renamed from: a */
-    public static final Paint f16438a;
+    public final /* synthetic */ byte f16462a;
 
     /* renamed from: b */
-    public static final LinearGradient f16439b;
+    public boolean f16463b;
 
     /* renamed from: c */
-    public static final Matrix f16440c;
+    public final Object f16464c;
 
     /* renamed from: d */
-    public static final RectF f16441d;
+    public Object f16465d;
 
-    /* renamed from: e */
-    public static int f16442e;
-
-    /* renamed from: f */
-    public static int f16443f;
-
-    /* renamed from: g */
-    public static final ColorFilter[][] f16444g;
-
-    static {
-        Paint paint = new Paint(1);
-        f16438a = paint;
-        Paint paint2 = new Paint(1);
-        Shader.TileMode tileMode = Shader.TileMode.CLAMP;
-        LinearGradient linearGradient = new LinearGradient(0.0f, 0.0f, 0.0f, 1.0f, 16777215, -1, tileMode);
-        f16439b = linearGradient;
-        LinearGradient linearGradient2 = new LinearGradient(0.0f, 0.0f, 0.0f, 1.0f, new int[]{-637534209, 872415231, 234881023, 654311423}, new float[]{0.0f, 0.4f, 0.75f, 1.0f}, tileMode);
-        f16440c = new Matrix();
-        f16441d = new RectF();
-        paint.setShader(linearGradient);
-        paint2.setShader(linearGradient2);
-        paint2.setStyle(Paint.Style.STROKE);
-        f16442e = -16733772;
-        f16443f = -14774554;
-        f16444g = (ColorFilter[][]) Array.newInstance((Class<?>) ColorFilter.class, 2, 49);
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public ev4(Context context, byte b) {
+        super(context);
+        this.f16462a = b;
+        switch (b) {
+            case 1:
+                super(context);
+                this.f16464c = new Paint(1);
+                setClipToPadding(false);
+                break;
+            default:
+                this.f16464c = new HashMap();
+                this.f16465d = b03.f3708h;
+                break;
+        }
     }
 
     /* renamed from: a */
-    public static void m6971a(Canvas canvas, float f, float f2, float f3, float f4, float f5, boolean z, float f6, float f7) {
-        if (f6 <= 0.01f) {
-            return;
+    public final boolean m6497a() {
+        View view = (View) this.f16465d;
+        return view != null && view.getVisibility() == 0;
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        switch (this.f16462a) {
+            case 1:
+                float m8848W1 = AbstractC0361gm.m8848W1(0.1f, 0.75f, AbstractC0361gm.m8832T0(getPaddingBottom()));
+                int m30898v0 = w7e.m30898v0(null, w7e.f82100xi, false);
+                int m13440l = jk2.m13440l(w7e.m30884q1(m8848W1, w7e.m30898v0(null, w7e.f81467X5, false)), m30898v0);
+                Paint paint = (Paint) this.f16464c;
+                paint.setColor(m30898v0);
+                canvas.drawRect(0.0f, 0.0f, getMeasuredWidth(), getMeasuredHeight() - r0, paint);
+                paint.setColor(m13440l);
+                canvas.drawRect(0.0f, getMeasuredHeight() - r0, getMeasuredWidth(), getMeasuredHeight(), paint);
+                super.dispatchDraw(canvas);
+                break;
+            default:
+                super.dispatchDraw(canvas);
+                break;
         }
-        int round = Math.round(((((float) Math.sin(((SystemClock.uptimeMillis() / 1000.0d) * 0.9d) + 1.3d)) * 0.5f) + 0.5f) * 48.0f);
-        ColorFilter[][] colorFilterArr = f16444g;
-        ColorFilter colorFilter = colorFilterArr[z ? 1 : 0][round];
-        if (colorFilter == null) {
-            float f8 = round / 48.0f;
-            int m26612e = z ? ui3.m26612e(fk2.m7629f(f8, -14717953, -7447553)) : fk2.m7629f(f8, f16442e, f16443f);
-            ColorFilter[] colorFilterArr2 = colorFilterArr[z ? 1 : 0];
-            colorFilter = new PorterDuffColorFilter(m26612e, PorterDuff.Mode.SRC_IN);
-            colorFilterArr2[round] = colorFilter;
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
+        int i5;
+        switch (this.f16462a) {
+            case 0:
+                HashMap hashMap = (HashMap) this.f16464c;
+                int i6 = i3 - i;
+                int m8796M = AbstractC0361gm.m8796M(6.0f);
+                int m8796M2 = AbstractC0361gm.m8796M(28.0f);
+                boolean z2 = this.f16463b;
+                this.f16463b = false;
+                int i7 = 0;
+                int i8 = 0;
+                for (int i9 = 0; i9 < getChildCount(); i9++) {
+                    View childAt = getChildAt(i9);
+                    int measuredWidth = childAt.getMeasuredWidth();
+                    if (i7 > 0 && i7 + measuredWidth > i6) {
+                        i8 += m8796M2 + m8796M;
+                        i7 = 0;
+                    }
+                    if (childAt.getVisibility() != 8) {
+                        int[] iArr = (int[]) hashMap.get(childAt);
+                        childAt.layout(i7, i8, i7 + measuredWidth, i8 + m8796M2);
+                        if (z2 && iArr != null && ((i5 = iArr[0]) != i7 || iArr[1] != i8)) {
+                            childAt.setTranslationX(childAt.getTranslationX() + (i5 - i7));
+                            childAt.setTranslationY(childAt.getTranslationY() + (iArr[1] - i8));
+                            childAt.animate().translationX(0.0f).translationY(0.0f).setStartDelay(0L).setDuration(240L).setInterpolator((b03) this.f16465d).start();
+                        }
+                        hashMap.put(childAt, new int[]{i7, i8});
+                    }
+                    i7 += measuredWidth + m8796M;
+                }
+                break;
+            default:
+                int childCount = getChildCount();
+                for (int i10 = 0; i10 < childCount; i10++) {
+                    View childAt2 = getChildAt(i10);
+                    childAt2.layout(0, 0, childAt2.getMeasuredWidth(), childAt2.getMeasuredHeight());
+                }
+                break;
         }
-        Paint paint = f16438a;
-        paint.setColorFilter(colorFilter);
-        float f9 = f4 - f2;
-        Matrix matrix = f16440c;
-        matrix.setScale(1.0f, 0.65f * f9);
-        matrix.postTranslate(0.0f, (f9 * 0.35f) + f2);
-        f16439b.setLocalMatrix(matrix);
-        paint.setAlpha((int) (Math.min(1.0f, (f7 * 0.11f) + (z ? 0.26f : 0.2f)) * f6 * 255.0f));
-        RectF rectF = f16441d;
-        rectF.set(f, f2, f3, f4);
-        canvas.drawRoundRect(rectF, f5, f5, paint);
+    }
+
+    @Override // android.view.View
+    public final void onMeasure(int i, int i2) {
+        switch (this.f16462a) {
+            case 0:
+                int size = View.MeasureSpec.getSize(i);
+                int m8796M = AbstractC0361gm.m8796M(6.0f);
+                int m8796M2 = AbstractC0361gm.m8796M(28.0f);
+                int i3 = 0;
+                int i4 = 0;
+                for (int i5 = 0; i5 < getChildCount(); i5++) {
+                    View childAt = getChildAt(i5);
+                    childAt.measure(View.MeasureSpec.makeMeasureSpec(size, TLObject.FLAG_31), View.MeasureSpec.makeMeasureSpec(m8796M2, TLObject.FLAG_30));
+                    int measuredWidth = childAt.getMeasuredWidth();
+                    if (i3 > 0 && i3 + measuredWidth > size) {
+                        i4++;
+                        i3 = 0;
+                    }
+                    childAt.setVisibility(i4 < 3 ? 0 : 8);
+                    i3 += measuredWidth + m8796M;
+                }
+                int min = Math.min(3, getChildCount() == 0 ? 0 : i4 + 1);
+                setMeasuredDimension(size, min != 0 ? tc1.m27699h(min, 1, m8796M, m8796M2 * min) : 0);
+                break;
+            default:
+                boolean m6497a = m6497a();
+                int size2 = View.MeasureSpec.getSize(i);
+                int paddingBottom = m6497a ? getPaddingBottom() + AbstractC0361gm.m8796M(44.0f) : 0;
+                setMeasuredDimension(size2, paddingBottom);
+                int makeMeasureSpec = View.MeasureSpec.makeMeasureSpec(size2, TLObject.FLAG_30);
+                int makeMeasureSpec2 = View.MeasureSpec.makeMeasureSpec(paddingBottom, TLObject.FLAG_30);
+                int childCount = getChildCount();
+                while (r0 < childCount) {
+                    getChildAt(r0).measure(makeMeasureSpec, makeMeasureSpec2);
+                    r0++;
+                }
+                if (this.f16463b != m6497a) {
+                    this.f16463b = m6497a;
+                    WeakHashMap weakHashMap = u2f.f74178a;
+                    k2f.m13969c(this);
+                    break;
+                }
+                break;
+        }
+    }
+
+    @Override // android.view.ViewGroup
+    public final void onViewAdded(View view) {
+        switch (this.f16462a) {
+            case 1:
+                super.onViewAdded(view);
+                this.f16465d = view;
+                break;
+            default:
+                super.onViewAdded(view);
+                break;
+        }
+    }
+
+    @Override // android.view.View
+    public final void setPadding(int i, int i2, int i3, int i4) {
+        switch (this.f16462a) {
+            case 1:
+                super.setPadding(i, i2, i3, i4);
+                int childCount = getChildCount();
+                for (int i5 = 0; i5 < childCount; i5++) {
+                    getChildAt(i5).setPadding(i, i2, i3, i4);
+                }
+                break;
+            default:
+                super.setPadding(i, i2, i3, i4);
+                break;
+        }
     }
 }

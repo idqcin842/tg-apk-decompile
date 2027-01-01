@@ -1,397 +1,368 @@
 .class public final synthetic Lhe;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Landroid/view/ViewTreeObserver$OnScrollChangedListener;
 
 
 # instance fields
-.field public final synthetic a:Lvn7;
+.field public final synthetic a:B
 
-.field public final synthetic b:I
-
-.field public final synthetic c:Lvn7;
-
-.field public final synthetic d:Lvn7;
-
-.field public final synthetic e:I
-
-.field public final synthetic f:I
-
-.field public final synthetic h:I
+.field public final synthetic b:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lvn7;ILvn7;Lvn7;III)V
+.method public synthetic constructor <init>(Ljava/lang/Object;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p2, p0, Lhe;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lhe;->b:Ljava/lang/Object;
+
     .line 4
-    iput-object p1, p0, Lhe;->a:Lvn7;
-
     .line 5
-    .line 6
-    iput p2, p0, Lhe;->b:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    iput-object p3, p0, Lhe;->c:Lvn7;
-
-    .line 9
-    .line 10
-    iput-object p4, p0, Lhe;->d:Lvn7;
-
-    .line 11
-    .line 12
-    iput p5, p0, Lhe;->e:I
-
-    .line 13
-    .line 14
-    iput p6, p0, Lhe;->f:I
-
-    .line 15
-    .line 16
-    iput p7, p0, Lhe;->h:I
-
-    .line 17
-    .line 18
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 9
+.method public final onScrollChanged()V
+    .locals 7
 
     .line 1
-    iget-object v0, p0, Lhe;->a:Lvn7;
+    iget-byte v0, p0, Lhe;->a:B
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lvn7;->getValue()I
+    const/4 v1, 0x1
 
     .line 4
-    .line 5
-    .line 6
-    move-result v1
+    const/4 v2, 0x0
 
+    .line 5
+    iget-object p0, p0, Lhe;->b:Ljava/lang/Object;
+
+    .line 6
     .line 7
-    iget v2, p0, Lhe;->b:I
+    packed-switch v0, :pswitch_data_0
 
     .line 8
     .line 9
-    iget-object v3, p0, Lhe;->c:Lvn7;
-
     .line 10
+    check-cast p0, Lzgf;
+
     .line 11
-    iget-object v4, p0, Lhe;->d:Lvn7;
-
     .line 12
+    iget-object v0, p0, Lzgf;->s:Landroid/widget/PopupWindow;
+
     .line 13
-    const/16 v5, 0xb
-
     .line 14
-    .line 15
-    const/4 v6, 0x0
+    if-eqz v0, :cond_0
 
+    .line 15
     .line 16
-    const/16 v7, 0x1f
+    invoke-virtual {v0}, Landroid/widget/PopupWindow;->isShowing()Z
 
     .line 17
     .line 18
-    const/4 v8, 0x1
-
     .line 19
-    if-ne v1, v2, :cond_0
+    move-result v0
 
     .line 20
-    .line 21
-    invoke-virtual {v3, v8}, Lvn7;->setMinValue(I)V
+    if-eqz v0, :cond_0
 
+    .line 21
     .line 22
+    invoke-virtual {p0}, Lzgf;->c()V
+
     .line 23
     .line 24
-    :try_start_0
-    invoke-virtual {v4}, Lvn7;->getValue()I
-
     .line 25
-    .line 26
-    .line 27
-    move-result p0
+    :cond_0
+    return-void
 
+    .line 26
+    :pswitch_0
+    check-cast p0, Lref;
+
+    .line 27
     .line 28
-    add-int/2addr p0, v8
+    iget-boolean v0, p0, Lref;->l1:Z
 
     .line 29
-    const/16 v0, 0x7e8
-
     .line 30
-    .line 31
-    invoke-static {v0, p0}, Lj$/time/YearMonth;->of(II)Lj$/time/YearMonth;
+    if-eqz v0, :cond_1
 
+    .line 31
     .line 32
+    invoke-virtual {p0}, Lref;->h0()V
+
     .line 33
     .line 34
-    move-result-object p0
-
     .line 35
-    invoke-virtual {p0}, Lj$/time/YearMonth;->lengthOfMonth()I
+    :cond_1
+    return-void
 
     .line 36
+    :pswitch_1
+    check-cast p0, Lht5;
+
     .line 37
     .line 38
-    move-result p0
+    iget-object v0, p0, Lht5;->x0:Landroid/view/View;
 
     .line 39
-    invoke-virtual {v3, p0}, Lvn7;->setMaxValue(I)V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
     .line 40
+    if-eqz v0, :cond_3
+
     .line 41
     .line 42
-    goto :goto_0
+    iget-object v0, p0, Lht5;->m:Lat5;
 
     .line 43
-    :catch_0
-    move-exception p0
-
     .line 44
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    if-eqz v0, :cond_3
 
     .line 45
     .line 46
-    .line 47
-    invoke-virtual {v3, v7}, Lvn7;->setMaxValue(I)V
+    invoke-virtual {v0}, Landroid/widget/PopupWindow;->isShowing()Z
 
+    .line 47
     .line 48
     .line 49
+    move-result v0
+
     .line 50
-    :goto_0
-    invoke-virtual {v4, v6}, Lvn7;->setMinValue(I)V
+    if-eqz v0, :cond_3
 
     .line 51
     .line 52
+    const/4 v0, 0x2
+
     .line 53
-    invoke-virtual {v4, v5}, Lvn7;->setMaxValue(I)V
+    new-array v0, v0, [I
 
     .line 54
     .line 55
-    .line 56
-    goto :goto_2
+    iget-object v3, p0, Lht5;->x0:Landroid/view/View;
 
+    .line 56
     .line 57
-    :cond_0
-    invoke-virtual {v0}, Lvn7;->getValue()I
+    invoke-virtual {v3, v0}, Landroid/view/View;->getLocationOnScreen([I)V
 
     .line 58
     .line 59
     .line 60
-    move-result v1
+    aget v3, v0, v2
 
     .line 61
-    iget v2, p0, Lhe;->e:I
-
     .line 62
+    iget-object v4, p0, Lht5;->A0:[I
+
     .line 63
-    if-ne v1, v2, :cond_2
-
     .line 64
-    .line 65
-    invoke-virtual {v4, v6}, Lvn7;->setMinValue(I)V
+    aget v5, v4, v2
 
+    .line 65
     .line 66
+    if-ne v3, v5, :cond_2
+
     .line 67
     .line 68
-    iget v1, p0, Lhe;->f:I
+    aget v5, v0, v1
 
     .line 69
     .line 70
-    invoke-virtual {v4, v1}, Lvn7;->setMaxValue(I)V
+    aget v6, v4, v1
 
     .line 71
     .line 72
-    .line 73
-    invoke-virtual {v4}, Lvn7;->getValue()I
+    if-eq v5, v6, :cond_3
 
+    .line 73
     .line 74
+    :cond_2
+    aput v3, v4, v2
+
     .line 75
     .line 76
-    move-result v2
+    aget v0, v0, v1
 
     .line 77
-    if-ne v2, v1, :cond_1
-
     .line 78
-    .line 79
-    invoke-virtual {v3, v8}, Lvn7;->setMinValue(I)V
+    aput v0, v4, v1
 
+    .line 79
     .line 80
+    invoke-virtual {p0}, Lht5;->R()V
+
     .line 81
     .line 82
-    iget p0, p0, Lhe;->h:I
-
     .line 83
+    :cond_3
+    return-void
+
     .line 84
-    invoke-virtual {v3, p0}, Lvn7;->setMaxValue(I)V
+    :pswitch_2
+    check-cast p0, Lzc4;
 
     .line 85
     .line 86
+    invoke-virtual {p0}, Lzc4;->run()V
+
     .line 87
+    .line 88
+    .line 89
     return-void
 
-    .line 88
-    :cond_1
-    invoke-virtual {v3, v8}, Lvn7;->setMinValue(I)V
-
-    .line 89
     .line 90
-    .line 91
-    :try_start_1
-    invoke-virtual {v0}, Lvn7;->getValue()I
+    :pswitch_3
+    check-cast p0, Lie;
 
+    .line 91
     .line 92
+    iget-object p0, p0, Lie;->w:Lve;
+
     .line 93
     .line 94
-    move-result p0
+    iget-object v0, p0, Lve;->f:Lrma;
 
     .line 95
-    invoke-virtual {v4}, Lvn7;->getValue()I
-
     .line 96
+    if-eqz v0, :cond_4
+
     .line 97
     .line 98
-    move-result v0
+    iget-object v0, p0, Lve;->w:Lde;
 
     .line 99
-    add-int/2addr v0, v8
-
     .line 100
-    invoke-static {p0, v0}, Lj$/time/YearMonth;->of(II)Lj$/time/YearMonth;
+    invoke-virtual {v0}, Landroid/view/View;->getScrollY()I
 
     .line 101
     .line 102
     .line 103
-    move-result-object p0
+    move-result v0
 
     .line 104
-    invoke-virtual {p0}, Lj$/time/YearMonth;->lengthOfMonth()I
+    iget-object v3, p0, Lve;->x:Landroid/widget/LinearLayout;
 
     .line 105
     .line 106
+    invoke-virtual {v3}, Landroid/view/View;->getTop()I
+
     .line 107
-    move-result p0
-
     .line 108
-    invoke-virtual {v3, p0}, Lvn7;->setMaxValue(I)V
-    :try_end_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
-
     .line 109
-    .line 110
-    .line 111
-    return-void
+    move-result v3
 
+    .line 110
+    if-le v0, v3, :cond_4
+
+    .line 111
     .line 112
-    :catch_1
-    move-exception p0
+    move v0, v1
 
     .line 113
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    goto :goto_0
 
     .line 114
-    .line 115
-    .line 116
-    invoke-virtual {v3, v7}, Lvn7;->setMaxValue(I)V
+    :cond_4
+    move v0, v2
 
+    .line 115
+    :goto_0
+    invoke-virtual {p0, v2, v0}, Lve;->j(IZ)V
+
+    .line 116
     .line 117
     .line 118
-    .line 119
-    goto :goto_2
+    iget-object v0, p0, Lve;->x0:Landroid/view/ViewGroup;
 
+    .line 119
     .line 120
-    :cond_2
-    invoke-virtual {v3, v8}, Lvn7;->setMinValue(I)V
+    if-eqz v0, :cond_5
 
     .line 121
     .line 122
-    .line 123
-    :try_start_2
-    invoke-virtual {v0}, Lvn7;->getValue()I
+    iget-object v0, p0, Lve;->w:Lde;
 
+    .line 123
     .line 124
+    invoke-virtual {v0}, Landroid/view/View;->getScrollY()I
+
     .line 125
     .line 126
-    move-result p0
-
     .line 127
-    invoke-virtual {v4}, Lvn7;->getValue()I
-
-    .line 128
-    .line 129
-    .line 130
     move-result v0
 
+    .line 128
+    iget-object v3, p0, Lve;->w:Lde;
+
+    .line 129
+    .line 130
+    invoke-virtual {v3}, Landroid/view/View;->getHeight()I
+
     .line 131
-    add-int/2addr v0, v8
-
     .line 132
-    invoke-static {p0, v0}, Lj$/time/YearMonth;->of(II)Lj$/time/YearMonth;
-
     .line 133
+    move-result v3
+
     .line 134
+    add-int/2addr v3, v0
+
     .line 135
-    move-result-object p0
+    iget-object v0, p0, Lve;->x:Landroid/widget/LinearLayout;
 
     .line 136
-    invoke-virtual {p0}, Lj$/time/YearMonth;->lengthOfMonth()I
-
     .line 137
+    invoke-virtual {v0}, Landroid/view/View;->getBottom()I
+
     .line 138
     .line 139
-    move-result p0
-
     .line 140
-    invoke-virtual {v3, p0}, Lvn7;->setMaxValue(I)V
-    :try_end_2
-    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_2
+    move-result v0
 
     .line 141
+    if-ge v3, v0, :cond_5
+
     .line 142
     .line 143
-    goto :goto_1
+    move v2, v1
 
     .line 144
-    :catch_2
-    move-exception p0
+    :cond_5
+    invoke-virtual {p0, v1, v2}, Lve;->j(IZ)V
 
     .line 145
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
-
     .line 146
     .line 147
-    .line 148
-    invoke-virtual {v3, v7}, Lvn7;->setMaxValue(I)V
+    iget-object p0, p0, Lve;->w:Lde;
 
+    .line 148
     .line 149
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
     .line 150
     .line 151
-    :goto_1
-    invoke-virtual {v4, v6}, Lvn7;->setMinValue(I)V
-
     .line 152
-    .line 153
-    .line 154
-    invoke-virtual {v4, v5}, Lvn7;->setMaxValue(I)V
-
-    .line 155
-    .line 156
-    .line 157
-    :goto_2
     return-void
+
+    .line 153
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

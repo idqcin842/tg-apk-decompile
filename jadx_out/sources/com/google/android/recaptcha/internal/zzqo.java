@@ -5,11 +5,11 @@ import java.util.ArrayList;
 import java.util.List;
 import org.telegram.tgnet.ConnectionsManager;
 import org.telegram.tgnet.TLObject;
-import p000.p0d;
-import p000.wdb;
-import p000.xf4;
+import p000.hb4;
+import p000.omf;
+import p000.t1e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 final class zzqo extends zzqq {
     private final InputStream zzf;
@@ -41,7 +41,7 @@ final class zzqo extends zzqq {
             while (i2 < min) {
                 int read = this.zzf.read(bArr, i2, min - i2);
                 if (read == -1) {
-                    p0d.m21374l("While parsing a protocol message, the input ended unexpectedly in the middle of a field.  This could mean either that the input has been truncated or that an embedded message misreported its own length.");
+                    omf.m18732o("While parsing a protocol message, the input ended unexpectedly in the middle of a field.  This could mean either that the input has been truncated or that an embedded message misreported its own length.");
                     return null;
                 }
                 this.zzl += read;
@@ -72,9 +72,9 @@ final class zzqo extends zzqq {
             return;
         }
         if (i > (ConnectionsManager.DEFAULT_DATACENTER_ID - this.zzl) - this.zzj) {
-            p0d.m21374l("Protocol message was too large.  May be malicious.  Use CodedInputStream.setSizeLimit() to increase the size limit. If reading multiple messages, consider resetting the counter between each message using CodedInputStream.resetSizeCounter().");
+            omf.m18732o("Protocol message was too large.  May be malicious.  Use CodedInputStream.setSizeLimit() to increase the size limit. If reading multiple messages, consider resetting the counter between each message using CodedInputStream.resetSizeCounter().");
         } else {
-            p0d.m21374l("While parsing a protocol message, the input ended unexpectedly in the middle of a field.  This could mean either that the input has been truncated or that an embedded message misreported its own length.");
+            omf.m18732o("While parsing a protocol message, the input ended unexpectedly in the middle of a field.  This could mean either that the input has been truncated or that an embedded message misreported its own length.");
         }
     }
 
@@ -83,7 +83,7 @@ final class zzqo extends zzqq {
         int i3 = i2 + i;
         int i4 = this.zzh;
         if (i3 <= i4) {
-            wdb.m29485b(xf4.m30583n(i, "refillBuffer() called when ", " bytes were already available in buffer"));
+            t1e.m27432h(hb4.m10333p(i, "refillBuffer() called when ", " bytes were already available in buffer"));
             return false;
         }
         int i5 = this.zzl;
@@ -151,13 +151,13 @@ final class zzqo extends zzqq {
         int i3 = this.zzj;
         int i4 = i2 + i3 + i;
         if ((-2147483647) + i4 > 0) {
-            p0d.m21374l("Protocol message was too large.  May be malicious.  Use CodedInputStream.setSizeLimit() to increase the size limit. If reading multiple messages, consider resetting the counter between each message using CodedInputStream.resetSizeCounter().");
+            omf.m18732o("Protocol message was too large.  May be malicious.  Use CodedInputStream.setSizeLimit() to increase the size limit. If reading multiple messages, consider resetting the counter between each message using CodedInputStream.resetSizeCounter().");
             return null;
         }
         int i5 = this.zzm;
         if (i4 > i5) {
             zzB((i5 - i2) - i3);
-            p0d.m21374l("While parsing a protocol message, the input ended unexpectedly in the middle of a field.  This could mean either that the input has been truncated or that an embedded message misreported its own length.");
+            omf.m18732o("While parsing a protocol message, the input ended unexpectedly in the middle of a field.  This could mean either that the input has been truncated or that an embedded message misreported its own length.");
             return null;
         }
         int i6 = this.zzh - i3;
@@ -181,7 +181,7 @@ final class zzqo extends zzqq {
             try {
                 int read = this.zzf.read(bArr, i6, i - i6);
                 if (read == -1) {
-                    p0d.m21374l("While parsing a protocol message, the input ended unexpectedly in the middle of a field.  This could mean either that the input has been truncated or that an embedded message misreported its own length.");
+                    omf.m18732o("While parsing a protocol message, the input ended unexpectedly in the middle of a field.  This could mean either that the input has been truncated or that an embedded message misreported its own length.");
                     return null;
                 }
                 this.zzl += read;
@@ -209,7 +209,7 @@ final class zzqo extends zzqq {
             return;
         }
         if (i < 0) {
-            p0d.m21374l("CodedInputStream encountered an embedded string or message which claimed to have negative size.");
+            omf.m18732o("CodedInputStream encountered an embedded string or message which claimed to have negative size.");
             return;
         }
         int i5 = this.zzl;
@@ -217,7 +217,7 @@ final class zzqo extends zzqq {
         int i7 = this.zzm;
         if (i6 + i > i7) {
             zzB((i7 - i5) - i3);
-            p0d.m21374l("While parsing a protocol message, the input ended unexpectedly in the middle of a field.  This could mean either that the input has been truncated or that an embedded message misreported its own length.");
+            omf.m18732o("While parsing a protocol message, the input ended unexpectedly in the middle of a field.  This could mean either that the input has been truncated or that an embedded message misreported its own length.");
             return;
         }
         this.zzl = i6;
@@ -286,7 +286,7 @@ final class zzqo extends zzqq {
                     if (zza() < 0) {
                     }
                 }
-                p0d.m21374l("CodedInputStream encountered a malformed varint.");
+                omf.m18732o("CodedInputStream encountered a malformed varint.");
                 return false;
             }
             for (int i4 = 0; i4 < 10; i4++) {
@@ -296,7 +296,7 @@ final class zzqo extends zzqq {
                 if (bArr[i5] < 0) {
                 }
             }
-            p0d.m21374l("CodedInputStream encountered a malformed varint.");
+            omf.m18732o("CodedInputStream encountered a malformed varint.");
             return false;
             return true;
         }
@@ -321,7 +321,7 @@ final class zzqo extends zzqq {
             zzB(4);
             return true;
         }
-        p0d.m21372j();
+        omf.m18729l();
         return false;
     }
 
@@ -353,17 +353,17 @@ final class zzqo extends zzqq {
     @Override // com.google.android.recaptcha.internal.zzqq
     public final int zze(int i) {
         if (i < 0) {
-            p0d.m21374l("CodedInputStream encountered an embedded string or message which claimed to have negative size.");
+            omf.m18732o("CodedInputStream encountered an embedded string or message which claimed to have negative size.");
             return 0;
         }
         int i2 = this.zzl + this.zzj + i;
         if (i2 < 0) {
-            p0d.m21374l("Protocol message was too large.  May be malicious.  Use CodedInputStream.setSizeLimit() to increase the size limit. If reading multiple messages, consider resetting the counter between each message using CodedInputStream.resetSizeCounter().");
+            omf.m18732o("Protocol message was too large.  May be malicious.  Use CodedInputStream.setSizeLimit() to increase the size limit. If reading multiple messages, consider resetting the counter between each message using CodedInputStream.resetSizeCounter().");
             return 0;
         }
         int i3 = this.zzm;
         if (i2 > i3) {
-            p0d.m21374l("While parsing a protocol message, the input ended unexpectedly in the middle of a field.  This could mean either that the input has been truncated or that an embedded message misreported its own length.");
+            omf.m18732o("While parsing a protocol message, the input ended unexpectedly in the middle of a field.  This could mean either that the input has been truncated or that an embedded message misreported its own length.");
             return 0;
         }
         this.zzm = i2;
@@ -482,7 +482,7 @@ final class zzqo extends zzqq {
         if ((zzj >>> 3) != 0) {
             return zzj;
         }
-        p0d.m21374l("Protocol message contained an invalid tag (zero).");
+        omf.m18732o("Protocol message contained an invalid tag (zero).");
         return 0;
     }
 
@@ -604,7 +604,7 @@ final class zzqo extends zzqq {
                 return j;
             }
         }
-        p0d.m21374l("CodedInputStream encountered a malformed varint.");
+        omf.m18732o("CodedInputStream encountered a malformed varint.");
         return 0L;
     }
 
@@ -637,7 +637,7 @@ final class zzqo extends zzqq {
             return zzqm.zzb;
         }
         if (zzj < 0) {
-            p0d.m21374l("CodedInputStream encountered an embedded string or message which claimed to have negative size.");
+            omf.m18732o("CodedInputStream encountered an embedded string or message which claimed to have negative size.");
             return null;
         }
         byte[] zzQ = zzQ(zzj);
@@ -678,7 +678,7 @@ final class zzqo extends zzqq {
             return "";
         }
         if (zzj < 0) {
-            p0d.m21374l("CodedInputStream encountered an embedded string or message which claimed to have negative size.");
+            omf.m18732o("CodedInputStream encountered an embedded string or message which claimed to have negative size.");
             return null;
         }
         if (zzj > this.zzh) {
@@ -704,7 +704,7 @@ final class zzqo extends zzqq {
                 return "";
             }
             if (zzj < 0) {
-                p0d.m21374l("CodedInputStream encountered an embedded string or message which claimed to have negative size.");
+                omf.m18732o("CodedInputStream encountered an embedded string or message which claimed to have negative size.");
                 return null;
             }
             i = 0;
@@ -724,6 +724,6 @@ final class zzqo extends zzqq {
         if (this.zzk == i) {
             return;
         }
-        p0d.m21374l("Protocol message end-group tag did not match expected tag.");
+        omf.m18732o("Protocol message end-group tag did not match expected tag.");
     }
 }

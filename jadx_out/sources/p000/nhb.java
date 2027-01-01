@@ -1,40 +1,27 @@
 package p000;
 
-import java.util.regex.Pattern;
-import org.telegram.messenger.voip.CallAudioDevice;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class nhb {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class nhb extends vgb {
+    public TLRPC.ForumTopic topic;
 
-    /* renamed from: d */
-    public static final Pattern f45744d = Pattern.compile("\\s+");
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "channelAdminLogEventActionCreateTopic";
+    }
 
-    /* renamed from: e */
-    public static final nl5 f45745e = nl5.m16846p(2, CallAudioDevice.NAME_AUTO, "none");
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.topic = TLRPC.ForumTopic.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
 
-    /* renamed from: f */
-    public static final nl5 f45746f = nl5.m16846p(3, "dot", "sesame", "circle");
-
-    /* renamed from: g */
-    public static final nl5 f45747g = nl5.m16846p(2, "filled", "open");
-
-    /* renamed from: h */
-    public static final nl5 f45748h = nl5.m16846p(3, "after", "before", "outside");
-
-    /* renamed from: a */
-    public final int f45749a;
-
-    /* renamed from: b */
-    public final byte f45750b;
-
-    /* renamed from: c */
-    public final int f45751c;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public nhb(int i, int i2, int i3) {
-        this.f45749a = i;
-        this.f45750b = i2;
-        this.f45751c = i3;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1483767080);
+        this.topic.serializeToStream(outputSerializedData);
     }
 }

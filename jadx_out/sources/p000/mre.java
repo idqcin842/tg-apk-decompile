@@ -1,23 +1,275 @@
 package p000;
 
-import android.util.Base64;
-import java.util.LinkedHashMap;
-import org.json.JSONException;
-import org.json.JSONObject;
+import android.content.Context;
+import android.content.res.AssetManager;
+import android.content.res.Resources;
+import android.graphics.Typeface;
+import android.graphics.fonts.FontVariationAxis;
+import android.net.Uri;
+import android.os.ParcelFileDescriptor;
+import android.util.Log;
+import java.io.IOException;
+import java.lang.reflect.Array;
+import java.lang.reflect.Constructor;
+import java.lang.reflect.InvocationTargetException;
+import java.lang.reflect.Method;
+import java.nio.ByteBuffer;
+import java.util.HashMap;
+import java.util.Map;
+import p003j$.util.DesugarCollections;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class mre {
-    /* renamed from: a */
-    public static byte[] m15890a(JSONObject jSONObject) {
-        LinkedHashMap linkedHashMap = iv8.f31336a;
-        String optString = jSONObject.optString("challenge", "");
-        optString.getClass();
-        if (optString.length() == 0) {
-            throw new JSONException("Challenge not found in request or is unexpectedly empty");
+public class mre extends kre {
+
+    /* renamed from: f */
+    public final Class f44802f;
+
+    /* renamed from: g */
+    public final Constructor f44803g;
+
+    /* renamed from: h */
+    public final Method f44804h;
+
+    /* renamed from: i */
+    public final Method f44805i;
+
+    /* renamed from: j */
+    public final Method f44806j;
+
+    /* renamed from: k */
+    public final Method f44807k;
+
+    /* renamed from: l */
+    public final Method f44808l;
+
+    public mre() {
+        Method method;
+        Constructor<?> constructor;
+        Method method2;
+        Method method3;
+        Method method4;
+        Method method5;
+        Class<?> cls = null;
+        try {
+            Class<?> cls2 = Class.forName("android.graphics.FontFamily");
+            constructor = cls2.getConstructor(null);
+            method2 = m17062k(cls2);
+            Class<?> cls3 = Integer.TYPE;
+            method3 = cls2.getMethod("addFontFromBuffer", ByteBuffer.class, cls3, FontVariationAxis[].class, cls3, cls3);
+            method4 = cls2.getMethod("freeze", null);
+            method5 = cls2.getMethod("abortCreation", null);
+            method = mo17066l(cls2);
+            cls = cls2;
+        } catch (ClassNotFoundException | NoSuchMethodException e) {
+            Log.e("TypefaceCompatApi26Impl", "Unable to collect necessary methods for class ".concat(e.getClass().getName()), e);
+            method = null;
+            constructor = null;
+            method2 = null;
+            method3 = null;
+            method4 = null;
+            method5 = null;
         }
-        byte[] decode = Base64.decode(optString, 11);
-        decode.getClass();
-        return decode;
+        this.f44802f = cls;
+        this.f44803g = constructor;
+        this.f44804h = method2;
+        this.f44805i = method3;
+        this.f44806j = method4;
+        this.f44807k = method5;
+        this.f44808l = method;
+    }
+
+    /* renamed from: k */
+    public static Method m17062k(Class cls) {
+        Class<?> cls2 = Integer.TYPE;
+        return cls.getMethod("addFontFromAssetManager", AssetManager.class, String.class, cls2, Boolean.TYPE, cls2, cls2, cls2, FontVariationAxis[].class);
+    }
+
+    @Override // p000.kre, p000.fnh
+    /* renamed from: a */
+    public final Typeface mo7304a(Context context, fl4 fl4Var, Resources resources, int i) {
+        Object obj;
+        if (this.f44804h == null) {
+            Log.w("TypefaceCompatApi26Impl", "Unable to collect necessary private methods. Fallback to legacy implementation.");
+            return super.mo7304a(context, fl4Var, resources, i);
+        }
+        try {
+            obj = this.f44803g.newInstance(null);
+        } catch (IllegalAccessException | InstantiationException | InvocationTargetException unused) {
+            obj = null;
+        }
+        if (obj != null) {
+            gl4[] gl4VarArr = fl4Var.f18628a;
+            int length = gl4VarArr.length;
+            int i2 = 0;
+            while (true) {
+                if (i2 < length) {
+                    gl4 gl4Var = gl4VarArr[i2];
+                    String str = gl4Var.f22995a;
+                    int i3 = gl4Var.f22999e;
+                    int i4 = gl4Var.f22996b;
+                    boolean z = gl4Var.f22997c;
+                    FontVariationAxis[] fromFontVariationSettings = FontVariationAxis.fromFontVariationSettings(gl4Var.f22998d);
+                    mre mreVar = this;
+                    Context context2 = context;
+                    if (mreVar.m17063h(context2, obj, str, i3, i4, z ? 1 : 0, fromFontVariationSettings)) {
+                        i2++;
+                        this = mreVar;
+                        context = context2;
+                    } else {
+                        try {
+                            mreVar.f44807k.invoke(obj, null);
+                            break;
+                        } catch (IllegalAccessException | InvocationTargetException unused2) {
+                        }
+                    }
+                } else {
+                    mre mreVar2 = this;
+                    if (mreVar2.m17065j(obj)) {
+                        return mreVar2.mo17064i(obj);
+                    }
+                }
+            }
+        }
+        return null;
+    }
+
+    @Override // p000.kre, p000.fnh
+    /* renamed from: b */
+    public final Typeface mo7305b(Context context, jl4[] jl4VarArr, int i) {
+        Object obj;
+        Typeface mo17064i;
+        boolean z;
+        if (jl4VarArr.length >= 1) {
+            if (this.f44804h == null) {
+                Log.w("TypefaceCompatApi26Impl", "Unable to collect necessary private methods. Fallback to legacy implementation.");
+                jl4 m7303e = fnh.m7303e(jl4VarArr, i);
+                try {
+                    ParcelFileDescriptor openFileDescriptor = context.getContentResolver().openFileDescriptor(m7303e.f34506a, "r", null);
+                    if (openFileDescriptor != null) {
+                        try {
+                            Typeface build = new Typeface.Builder(openFileDescriptor.getFileDescriptor()).setWeight(m7303e.f34508c).setItalic(m7303e.f34509d).build();
+                            openFileDescriptor.close();
+                            return build;
+                        } finally {
+                        }
+                    } else if (openFileDescriptor != null) {
+                        openFileDescriptor.close();
+                        return null;
+                    }
+                } catch (IOException | IllegalAccessException | InvocationTargetException unused) {
+                }
+            } else {
+                HashMap hashMap = new HashMap();
+                for (jl4 jl4Var : jl4VarArr) {
+                    if (jl4Var.f34510e == 0) {
+                        Uri uri = jl4Var.f34506a;
+                        if (!hashMap.containsKey(uri)) {
+                            hashMap.put(uri, gnh.m9052d(context, uri));
+                        }
+                    }
+                }
+                Map unmodifiableMap = DesugarCollections.unmodifiableMap(hashMap);
+                try {
+                    obj = this.f44803g.newInstance(null);
+                } catch (IllegalAccessException | InstantiationException | InvocationTargetException unused2) {
+                    obj = null;
+                }
+                if (obj != null) {
+                    int length = jl4VarArr.length;
+                    int i2 = 0;
+                    boolean z2 = false;
+                    while (true) {
+                        Method method = this.f44807k;
+                        if (i2 < length) {
+                            jl4 jl4Var2 = jl4VarArr[i2];
+                            ByteBuffer byteBuffer = (ByteBuffer) unmodifiableMap.get(jl4Var2.f34506a);
+                            if (byteBuffer != null) {
+                                try {
+                                    z = ((Boolean) this.f44805i.invoke(obj, byteBuffer, Integer.valueOf(jl4Var2.f34507b), null, Integer.valueOf(jl4Var2.f34508c), Integer.valueOf(jl4Var2.f34509d ? 1 : 0))).booleanValue();
+                                } catch (IllegalAccessException | InvocationTargetException unused3) {
+                                    z = false;
+                                }
+                                if (!z) {
+                                    method.invoke(obj, null);
+                                    break;
+                                }
+                                z2 = true;
+                            }
+                            i2++;
+                            z2 = z2;
+                        } else if (!z2) {
+                            method.invoke(obj, null);
+                        } else if (m17065j(obj) && (mo17064i = mo17064i(obj)) != null) {
+                            return Typeface.create(mo17064i, i);
+                        }
+                    }
+                }
+            }
+        }
+        return null;
+    }
+
+    @Override // p000.fnh
+    /* renamed from: d */
+    public final Typeface mo7307d(Context context, Resources resources, int i, String str, int i2) {
+        Object obj;
+        if (this.f44804h == null) {
+            Log.w("TypefaceCompatApi26Impl", "Unable to collect necessary private methods. Fallback to legacy implementation.");
+            return super.mo7307d(context, resources, i, str, i2);
+        }
+        try {
+            obj = this.f44803g.newInstance(null);
+        } catch (IllegalAccessException | InstantiationException | InvocationTargetException unused) {
+            obj = null;
+        }
+        if (obj != null) {
+            if (!m17063h(context, obj, str, 0, -1, -1, null)) {
+                try {
+                    this.f44807k.invoke(obj, null);
+                } catch (IllegalAccessException | InvocationTargetException unused2) {
+                }
+            } else if (m17065j(obj)) {
+                return mo17064i(obj);
+            }
+        }
+        return null;
+    }
+
+    /* renamed from: h */
+    public final boolean m17063h(Context context, Object obj, String str, int i, int i2, int i3, FontVariationAxis[] fontVariationAxisArr) {
+        try {
+            return ((Boolean) this.f44804h.invoke(obj, context.getAssets(), str, 0, Boolean.FALSE, Integer.valueOf(i), Integer.valueOf(i2), Integer.valueOf(i3), fontVariationAxisArr)).booleanValue();
+        } catch (IllegalAccessException | InvocationTargetException unused) {
+            return false;
+        }
+    }
+
+    /* renamed from: i */
+    public Typeface mo17064i(Object obj) {
+        try {
+            Object newInstance = Array.newInstance((Class<?>) this.f44802f, 1);
+            Array.set(newInstance, 0, obj);
+            return (Typeface) this.f44808l.invoke(null, newInstance, -1, -1);
+        } catch (IllegalAccessException | InvocationTargetException unused) {
+            return null;
+        }
+    }
+
+    /* renamed from: j */
+    public final boolean m17065j(Object obj) {
+        try {
+            return ((Boolean) this.f44806j.invoke(obj, null)).booleanValue();
+        } catch (IllegalAccessException | InvocationTargetException unused) {
+            return false;
+        }
+    }
+
+    /* renamed from: l */
+    public Method mo17066l(Class cls) {
+        Class cls2 = Integer.TYPE;
+        Method declaredMethod = Typeface.class.getDeclaredMethod("createFromFamiliesWithDefault", Array.newInstance((Class<?>) cls, 1).getClass(), cls2, cls2);
+        declaredMethod.setAccessible(true);
+        return declaredMethod;
     }
 }

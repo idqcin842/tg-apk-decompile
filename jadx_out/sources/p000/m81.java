@@ -1,33 +1,21 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.animation.TimeInterpolator;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class m81 extends C1546sn {
+public final /* synthetic */ class m81 implements TimeInterpolator {
 
-    /* renamed from: e0 */
-    public final /* synthetic */ byte f41505e0;
+    /* renamed from: a */
+    public final /* synthetic */ byte f42780a;
 
-    /* renamed from: f0 */
-    public final /* synthetic */ n81 f41506f0;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ m81(n81 n81Var, byte b) {
-        super(true, false, false);
-        this.f41505e0 = b;
-        this.f41506f0 = n81Var;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void invalidateSelf() {
-        byte b = this.f41505e0;
-        n81 n81Var = this.f41506f0;
-        switch (b) {
+    @Override // android.animation.TimeInterpolator
+    public final float getInterpolation(float f) {
+        switch (this.f42780a) {
             case 0:
-                n81Var.invalidateSelf();
-                break;
+                return ((((6.0f * f) - 15.0f) * f) + 10.0f) * f * f * f;
             default:
-                n81Var.invalidateSelf();
-                break;
+                return f;
         }
     }
 }

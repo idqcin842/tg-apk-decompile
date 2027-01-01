@@ -1,35 +1,46 @@
 package p000;
 
-import android.app.Activity;
-import android.app.FragmentManager;
-import android.os.Build;
-import p000.s89;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class q89 implements Runnable {
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class q89 {
-    /* JADX WARN: Multi-variable type inference failed */
     /* renamed from: a */
-    public static void m22541a(Activity activity, dz5 dz5Var) {
-        dz5Var.getClass();
-        if (activity instanceof nz5) {
-            pz5 mo3014m = ((nz5) activity).mo3014m();
-            if (bi8.m2837z(mo3014m)) {
-                mo3014m.m22352e(dz5Var);
-            }
-        }
-    }
+    public final /* synthetic */ byte f62256a;
 
     /* renamed from: b */
-    public static void m22542b(Activity activity) {
-        if (Build.VERSION.SDK_INT >= 29) {
-            s89.C1531a.Companion.getClass();
-            r89.m23409a(activity);
-        }
-        FragmentManager fragmentManager = activity.getFragmentManager();
-        if (fragmentManager.findFragmentByTag("androidx.lifecycle.LifecycleDispatcher.report_fragment_tag") == null) {
-            fragmentManager.beginTransaction().add(new s89(), "androidx.lifecycle.LifecycleDispatcher.report_fragment_tag").commit();
-            fragmentManager.executePendingTransactions();
+    public final /* synthetic */ r89 f62257b;
+
+    public /* synthetic */ q89(r89 r89Var, byte b) {
+        this.f62256a = b;
+        this.f62257b = r89Var;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f62256a;
+        r89 r89Var = this.f62257b;
+        switch (b) {
+            case 0:
+                t89 t89Var = r89Var.f65005b.f78171d;
+                if (t89Var != null) {
+                    t89Var.postRunnable(t89Var.f71526x);
+                    break;
+                }
+                break;
+            case 1:
+                t89 t89Var2 = r89Var.f65005b.f78171d;
+                if (t89Var2 != null) {
+                    t89Var2.postRunnable(t89Var2.f71526x);
+                    break;
+                }
+                break;
+            default:
+                v89 v89Var = r89Var.f65005b;
+                t89 t89Var3 = v89Var.f78171d;
+                t89Var3.getClass();
+                t89Var3.postRunnable(new s89(t89Var3, (byte) 1));
+                v89Var.f78171d = null;
+                break;
         }
     }
 }

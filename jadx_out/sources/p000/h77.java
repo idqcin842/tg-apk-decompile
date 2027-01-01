@@ -1,64 +1,37 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
+import android.content.DialogInterface;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class h77 implements Runnable {
+public final /* synthetic */ class h77 implements DialogInterface.OnCancelListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f26212a;
+    public final /* synthetic */ byte f26082a;
 
     /* renamed from: b */
-    public final /* synthetic */ d97 f26213b;
+    public final /* synthetic */ ra7 f26083b;
 
     /* renamed from: c */
-    public final /* synthetic */ TLRPC.Dialog f26214c;
+    public final /* synthetic */ int f26084c;
 
-    public /* synthetic */ h77(d97 d97Var, TLRPC.Dialog dialog, byte b) {
-        this.f26212a = b;
-        this.f26213b = d97Var;
-        this.f26214c = dialog;
+    public /* synthetic */ h77(ra7 ra7Var, int i, byte b) {
+        this.f26082a = b;
+        this.f26083b = ra7Var;
+        this.f26084c = i;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f26212a;
-        TLRPC.Dialog dialog = this.f26214c;
-        d97 d97Var = this.f26213b;
+    @Override // android.content.DialogInterface.OnCancelListener
+    public final void onCancel(DialogInterface dialogInterface) {
+        byte b = this.f26082a;
+        int i = this.f26084c;
+        ra7 ra7Var = this.f26083b;
         switch (b) {
             case 0:
-                if (cy0.f10488a) {
-                    f84.m7247b("checkLastDialogMessage for " + dialog.f50266id + " has not message");
-                }
-                if (d97Var.getMediaDataController().m10928T(dialog.f50266id, 0L) == null) {
-                    TLRPC.Dialog dialog2 = (TLRPC.Dialog) d97Var.f11847T.m32277f(dialog.f50266id);
-                    if (dialog2 != null) {
-                        if (cy0.f10488a) {
-                            StringBuilder sb = new StringBuilder("checkLastDialogMessage for ");
-                            sb.append(dialog.f50266id);
-                            sb.append(" current dialog top message ");
-                            AbstractC1442pw.m22216s(dialog2.top_message, sb);
-                        }
-                        if (dialog2.top_message == 0) {
-                            d97Var.m5260V(3, dialog.f50266id, false);
-                            break;
-                        }
-                    } else {
-                        if (cy0.f10488a) {
-                            f84.m7247b("checkLastDialogMessage for " + dialog.f50266id + " current dialog not found");
-                        }
-                        sb7 messagesStorage = d97Var.getMessagesStorage();
-                        messagesStorage.f66098a.m10678b(new zl6((Object) messagesStorage, dialog.f50266id, (Object) new h77(d97Var, dialog, (byte) 2), (byte) 19));
-                        break;
-                    }
-                }
-                break;
-            case 1:
-                d97Var.f11866W0.m32276e(dialog.f50266id);
+                ra7Var.getConnectionsManager().cancelRequest(i, true);
                 break;
             default:
-                d97Var.m5260V(3, dialog.f50266id, false);
+                ra7Var.getConnectionsManager().cancelRequest(i, true);
                 break;
         }
     }

@@ -1,44 +1,46 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.text.Layout;
-import android.text.Spanned;
-import android.text.style.LeadingMarginSpan;
+import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class ey0 implements LeadingMarginSpan {
-
+public final class ey0 extends ky0 {
+    @Override // p000.ky0
     /* renamed from: a */
-    public final int f16809a;
-
-    /* renamed from: b */
-    public final int f16810b;
-
-    public ey0(int i, int i2) {
-        this.f16809a = i;
-        this.f16810b = i2;
+    public final float mo6578a() {
+        return 1.0f;
     }
 
-    @Override // android.text.style.LeadingMarginSpan
-    public final void drawLeadingMargin(Canvas canvas, Paint paint, int i, int i2, int i3, int i4, int i5, CharSequence charSequence, int i6, int i7, boolean z, Layout layout) {
-        if (((Spanned) charSequence).getSpanStart(this) == i6) {
-            Paint.Style style = paint.getStyle();
-            int color = paint.getColor();
-            paint.setColor(-11491093);
-            paint.setStyle(Paint.Style.FILL);
-            if (layout != null) {
-                i5 -= layout.getLineForOffset(i6) != layout.getLineCount() + (-1) ? (int) layout.getSpacingAdd() : 0;
-            }
-            canvas.drawCircle((i2 * r0) + i, (i3 + i5) / 2.0f, this.f16810b, paint);
-            paint.setColor(color);
-            paint.setStyle(style);
+    @Override // p000.ky0
+    /* renamed from: c */
+    public final float mo5562c() {
+        return 1.0f;
+    }
+
+    @Override // p000.ky0
+    /* renamed from: d */
+    public final int mo6579d() {
+        return R.raw.photo_blur;
+    }
+
+    @Override // p000.ky0
+    /* renamed from: f */
+    public final float mo6580f() {
+        return 0.35f;
+    }
+
+    @Override // p000.ky0
+    /* renamed from: h */
+    public final String mo6581h(int i) {
+        if (i == 0) {
+            return "blitWithMaskBlurer";
         }
-    }
-
-    @Override // android.text.style.LeadingMarginSpan
-    public final int getLeadingMargin(boolean z) {
-        return (this.f16810b << 1) + this.f16809a;
+        if (i == 1) {
+            return "compositeWithMaskBlurer";
+        }
+        if (i != 2) {
+            return null;
+        }
+        return "brush";
     }
 }

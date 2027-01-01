@@ -1,23 +1,37 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class krd {
-    /* renamed from: a */
-    public static int m14376a(int i) {
-        if (i == 0) {
-            return 0;
-        }
-        if (i == 90) {
-            return 1;
-        }
-        if (i == 180) {
-            return 2;
-        }
-        if (i == 270) {
-            return 3;
-        }
-        ix5.m12226k(ug9.m26550j(i, "Invalid rotation: "));
-        return 0;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class krd extends TLMethod {
+    public boolean exclude_featured;
+    private int flags;
+    public long hash;
+
+    /* renamed from: q */
+    public String f38494q;
+
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return u0d.m28446a(inputSerializedData, i, z);
+    }
+
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.searchEmojiStickerSets";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1833678516);
+        int flag = TLObject.setFlag(this.flags, 1, this.exclude_featured);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeString(this.f38494q);
+        outputSerializedData.writeInt64(this.hash);
     }
 }

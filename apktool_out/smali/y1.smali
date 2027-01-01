@@ -1,320 +1,436 @@
-.class public final synthetic Ly1;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public abstract Ly1;
+.super Lhf0;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lfn4;
+.implements Lew0;
 
 
 # instance fields
-.field public final synthetic a:B
+.field public d:Lhf0;
 
-.field public final synthetic b:Ljava/lang/Object;
+.field public final e:Ljava/lang/String;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lgc5;Ljava/lang/String;)V
-    .locals 0
+.method public constructor <init>(Ljava/lang/String;)V
+    .locals 1
 
     .line 1
-    const/4 p1, 0x4
-
-    .line 2
-    iput-byte p1, p0, Ly1;->a:B
-
-    .line 3
-    .line 4
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 2
+    .line 3
+    .line 4
+    const/4 v0, 0x0
+
     .line 5
+    iput-object v0, p0, Lhf0;->a:Lew0;
+
     .line 6
     .line 7
-    iput-object p2, p0, Ly1;->b:Ljava/lang/Object;
+    new-instance v0, Ljava/util/ArrayList;
 
     .line 8
     .line 9
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Ljava/lang/Object;B)V
-    .locals 0
-
-    .line 11
-    iput-byte p2, p0, Ly1;->a:B
-
-    iput-object p1, p0, Ly1;->b:Ljava/lang/Object;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Lsf7;Lrf7;)V
-    .locals 0
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
     .line 10
-    const/4 p2, 0x5
+    .line 11
+    .line 12
+    iput-object v0, p0, Lhf0;->b:Ljava/util/ArrayList;
 
-    iput-byte p2, p0, Ly1;->a:B
+    .line 13
+    .line 14
+    iput-object p1, p0, Ly1;->e:Ljava/lang/String;
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Ly1;->b:Ljava/lang/Object;
-
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 5
+.method public final e()Ljava/nio/ByteBuffer;
+    .locals 12
 
     .line 1
-    iget-byte v0, p0, Ly1;->a:B
+    invoke-virtual {p0}, Ly1;->getSize()J
 
     .line 2
     .line 3
-    const-string v1, "executor"
-
     .line 4
+    move-result-wide v0
+
     .line 5
-    const/4 v2, 0x2
+    const-wide v2, 0x100000000L
 
     .line 6
-    sget-object v3, Lk5c;->a:Lk5c;
-
     .line 7
     .line 8
-    const/4 v4, 0x0
-
     .line 9
-    iget-object p0, p0, Ly1;->b:Ljava/lang/Object;
-
     .line 10
-    .line 11
-    packed-switch v0, :pswitch_data_0
+    cmp-long v0, v0, v2
 
+    .line 11
     .line 12
+    const/16 v1, 0x8
+
     .line 13
     .line 14
-    check-cast p0, Lsf7;
+    const/4 v2, 0x7
 
     .line 15
+    const/4 v3, 0x2
+
     .line 16
-    check-cast p1, Ljava/lang/Throwable;
+    const/4 v4, 0x6
 
     .line 17
+    const/4 v5, 0x5
+
     .line 18
-    invoke-virtual {p0, v4}, Lsf7;->e(Ljava/lang/Object;)V
+    const/4 v6, 0x0
 
     .line 19
+    const/4 v7, 0x4
+
     .line 20
+    const/4 v8, 0x1
+
     .line 21
-    return-object v3
+    const/4 v9, 0x3
 
     .line 22
-    :pswitch_0
-    check-cast p0, Ljava/lang/String;
+    iget-object v10, p0, Ly1;->e:Ljava/lang/String;
 
     .line 23
     .line 24
-    check-cast p1, Lmf7;
+    if-ltz v0, :cond_0
 
     .line 25
     .line 26
-    sget-object v0, Lgc5;->d:Lsh8;
+    const/16 v0, 0x10
 
     .line 27
     .line 28
-    invoke-virtual {p1, v0, p0}, Lmf7;->c(Lsh8;Ljava/lang/Object;)V
+    new-array v0, v0, [B
 
     .line 29
     .line 30
-    .line 31
-    invoke-static {p1, p0}, Lgc5;->f(Lmf7;Ljava/lang/String;)V
+    aput-byte v8, v0, v9
 
+    .line 31
     .line 32
+    invoke-virtual {v10}, Ljava/lang/String;->getBytes()[B
+
     .line 33
     .line 34
-    return-object v4
-
     .line 35
-    :pswitch_1
-    check-cast p0, Lny2;
+    move-result-object v11
 
     .line 36
+    aget-byte v6, v11, v6
+
     .line 37
-    check-cast p1, Low2;
-
     .line 38
-    .line 39
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    aput-byte v6, v0, v7
 
+    .line 39
     .line 40
+    invoke-virtual {v10}, Ljava/lang/String;->getBytes()[B
+
     .line 41
     .line 42
-    iget-object v0, p0, Lny2;->g:Ljava/util/concurrent/Executor;
-
     .line 43
+    move-result-object v6
+
     .line 44
-    if-eqz v0, :cond_0
+    aget-byte v6, v6, v8
 
     .line 45
     .line 46
-    new-instance v1, Lmy2;
+    aput-byte v6, v0, v5
 
     .line 47
     .line 48
-    invoke-direct {v1, p0, p1, v2}, Lmy2;-><init>(Lny2;Low2;B)V
+    invoke-virtual {v10}, Ljava/lang/String;->getBytes()[B
 
     .line 49
     .line 50
     .line 51
-    invoke-interface {v0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+    move-result-object v5
 
     .line 52
+    aget-byte v3, v5, v3
+
     .line 53
     .line 54
-    return-object v3
+    aput-byte v3, v0, v4
 
     .line 55
-    :cond_0
-    invoke-static {v1}, Lco5;->c(Ljava/lang/String;)V
-
     .line 56
+    invoke-virtual {v10}, Ljava/lang/String;->getBytes()[B
+
     .line 57
     .line 58
-    throw v4
-
     .line 59
-    :pswitch_2
-    check-cast p0, Lgy2;
+    move-result-object v3
 
     .line 60
+    aget-byte v3, v3, v9
+
     .line 61
-    check-cast p1, Lzq4;
-
     .line 62
-    .line 63
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    aput-byte v3, v0, v2
 
+    .line 63
     .line 64
+    invoke-static {v0}, Ljava/nio/ByteBuffer;->wrap([B)Ljava/nio/ByteBuffer;
+
     .line 65
     .line 66
-    invoke-virtual {p0}, Lgy2;->f()Ljava/util/concurrent/Executor;
-
     .line 67
-    .line 68
-    .line 69
     move-result-object v0
 
+    .line 68
+    invoke-virtual {v0, v1}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
+
+    .line 69
     .line 70
-    new-instance v1, Lfy2;
-
     .line 71
-    .line 72
-    invoke-direct {v1, p0, p1, v2}, Lfy2;-><init>(Lgy2;Lzq4;B)V
+    invoke-virtual {p0}, Ly1;->getSize()J
 
+    .line 72
     .line 73
     .line 74
+    move-result-wide v1
+
     .line 75
-    invoke-interface {v0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+    invoke-virtual {v0, v1, v2}, Ljava/nio/ByteBuffer;->putLong(J)Ljava/nio/ByteBuffer;
 
     .line 76
     .line 77
     .line 78
-    return-object v3
+    goto :goto_0
 
     .line 79
-    :pswitch_3
-    check-cast p0, Lkx2;
+    :cond_0
+    new-array v0, v1, [B
 
     .line 80
     .line 81
-    check-cast p1, Low2;
+    invoke-virtual {v10}, Ljava/lang/String;->getBytes()[B
 
     .line 82
     .line 83
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 84
+    move-result-object v1
+
     .line 85
+    aget-byte v1, v1, v6
+
     .line 86
-    iget-object v0, p0, Lkx2;->g:Ljava/util/concurrent/Executor;
-
     .line 87
+    aput-byte v1, v0, v7
+
     .line 88
-    if-eqz v0, :cond_1
-
     .line 89
-    .line 90
-    new-instance v1, Lgx2;
+    invoke-virtual {v10}, Ljava/lang/String;->getBytes()[B
 
+    .line 90
     .line 91
     .line 92
-    const/4 v2, 0x0
+    move-result-object v1
 
     .line 93
-    invoke-direct {v1, p0, p1, v2}, Lgx2;-><init>(Lkx2;Low2;B)V
+    aget-byte v1, v1, v8
 
     .line 94
     .line 95
-    .line 96
-    invoke-interface {v0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+    aput-byte v1, v0, v5
 
+    .line 96
     .line 97
+    invoke-virtual {v10}, Ljava/lang/String;->getBytes()[B
+
     .line 98
     .line 99
-    return-object v3
-
     .line 100
-    :cond_1
-    invoke-static {v1}, Lco5;->c(Ljava/lang/String;)V
+    move-result-object v1
 
     .line 101
+    aget-byte v1, v1, v3
+
     .line 102
     .line 103
-    throw v4
+    aput-byte v1, v0, v4
 
     .line 104
-    :pswitch_4
-    check-cast p0, Lx2;
-
     .line 105
-    .line 106
-    if-ne p1, p0, :cond_2
+    invoke-virtual {v10}, Ljava/lang/String;->getBytes()[B
 
+    .line 106
     .line 107
     .line 108
-    const-string p0, "(this Collection)"
+    move-result-object v1
 
     .line 109
-    .line 110
-    goto :goto_0
+    aget-byte v1, v1, v9
 
+    .line 110
     .line 111
-    :cond_2
-    invoke-static {p1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    aput-byte v1, v0, v2
 
     .line 112
     .line 113
+    invoke-static {v0}, Ljava/nio/ByteBuffer;->wrap([B)Ljava/nio/ByteBuffer;
+
     .line 114
-    move-result-object p0
-
     .line 115
-    :goto_0
-    return-object p0
-
     .line 116
-    nop
+    move-result-object v0
 
     .line 117
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    invoke-virtual {p0}, Ly1;->getSize()J
+
+    .line 118
+    .line 119
+    .line 120
+    move-result-wide v1
+
+    .line 121
+    long-to-int p0, v1
+
+    .line 122
+    invoke-virtual {v0, p0}, Ljava/nio/ByteBuffer;->putInt(I)Ljava/nio/ByteBuffer;
+
+    .line 123
+    .line 124
+    .line 125
+    :goto_0
+    invoke-virtual {v0}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
+
+    .line 126
+    .line 127
+    .line 128
+    return-object v0
+.end method
+
+.method public getBox(Ljava/nio/channels/WritableByteChannel;)V
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Ly1;->e()Ljava/nio/ByteBuffer;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-interface {p1, v0}, Ljava/nio/channels/WritableByteChannel;->write(Ljava/nio/ByteBuffer;)I
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-virtual {p0, p1}, Lhf0;->d(Ljava/nio/channels/WritableByteChannel;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
+.end method
+
+.method public final getParent()Lbt2;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Ly1;->d:Lhf0;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public getSize()J
+    .locals 6
+
+    .line 1
+    invoke-virtual {p0}, Lhf0;->b()J
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-wide v0
+
+    .line 5
+    const-wide/16 v2, 0x8
+
+    .line 6
+    .line 7
+    add-long/2addr v2, v0
+
+    .line 8
+    const-wide v4, 0x100000000L
+
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    cmp-long p0, v2, v4
+
+    .line 14
+    .line 15
+    if-ltz p0, :cond_0
+
+    .line 16
+    .line 17
+    const/16 p0, 0x10
+
+    .line 18
+    .line 19
+    goto :goto_0
+
+    .line 20
+    :cond_0
+    const/16 p0, 0x8
+
+    .line 21
+    .line 22
+    :goto_0
+    int-to-long v2, p0
+
+    .line 23
+    add-long/2addr v0, v2
+
+    .line 24
+    return-wide v0
+.end method
+
+.method public final getType()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Ly1;->e:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final setParent(Lbt2;)V
+    .locals 0
+
+    .line 1
+    check-cast p1, Lhf0;
+
+    .line 2
+    .line 3
+    iput-object p1, p0, Ly1;->d:Lhf0;
+
+    .line 4
+    .line 5
+    return-void
 .end method

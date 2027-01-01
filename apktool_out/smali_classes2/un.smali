@@ -1,456 +1,559 @@
 .class public final Lun;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/graphics/drawable/Drawable$Callback;
+.super Lxo;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
-
-.field public b:Ljava/lang/Object;
+.field public final synthetic b:B
 
 
 # direct methods
-.method public synthetic constructor <init>()V
-    .locals 1
-
-    .line 9
-    const/4 v0, 0x4
-
-    iput-byte v0, p0, Lun;->a:B
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Ljava/lang/Object;B)V
+.method public synthetic constructor <init>(Ljava/lang/String;B)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lun;->a:B
+    iput-byte p2, p0, Lun;->b:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Lun;->b:Ljava/lang/Object;
+    const/4 p2, 0x0
 
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p1, p2}, Lxo;-><init>(Ljava/lang/String;B)V
 
+    .line 5
     .line 6
     .line 7
-    .line 8
-    return-void
-.end method
-
-.method private final a(Landroid/graphics/drawable/Drawable;)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method private final b(Landroid/graphics/drawable/Drawable;Ljava/lang/Runnable;J)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method private final c(Landroid/graphics/drawable/Drawable;Ljava/lang/Runnable;J)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method private final d(Landroid/graphics/drawable/Drawable;Ljava/lang/Runnable;J)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method private final e(Landroid/graphics/drawable/Drawable;Ljava/lang/Runnable;J)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method private final f(Landroid/graphics/drawable/Drawable;Ljava/lang/Runnable;J)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method private final g(Landroid/graphics/drawable/Drawable;Ljava/lang/Runnable;)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method private final h(Landroid/graphics/drawable/Drawable;Ljava/lang/Runnable;)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method private final i(Landroid/graphics/drawable/Drawable;Ljava/lang/Runnable;)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method private final j(Landroid/graphics/drawable/Drawable;Ljava/lang/Runnable;)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method private final k(Landroid/graphics/drawable/Drawable;Ljava/lang/Runnable;)V
-    .locals 0
-
-    .line 1
     return-void
 .end method
 
 
 # virtual methods
-.method public final invalidateDrawable(Landroid/graphics/drawable/Drawable;)V
-    .locals 0
+.method public final c(Ljava/lang/Object;F)V
+    .locals 2
 
     .line 1
-    iget-byte p1, p0, Lun;->a:B
+    iget-byte p0, p0, Lun;->b:B
 
     .line 2
     .line 3
-    packed-switch p1, :pswitch_data_0
+    packed-switch p0, :pswitch_data_0
 
     .line 4
     .line 5
     .line 6
-    iget-object p0, p0, Lun;->b:Ljava/lang/Object;
+    check-cast p1, Lawe;
 
     .line 7
     .line 8
-    check-cast p0, Lwyb;
+    invoke-virtual {p1, p2}, Lawe;->D0(F)V
 
     .line 9
     .line 10
-    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
-
     .line 11
-    .line 12
-    .line 13
     return-void
 
-    .line 14
+    .line 12
     :pswitch_0
-    iget-object p0, p0, Lun;->b:Ljava/lang/Object;
+    check-cast p1, Ls5e;
+
+    .line 13
+    .line 14
+    invoke-static {p1, p2}, Ls5e;->a(Ls5e;F)V
 
     .line 15
     .line 16
-    check-cast p0, Lsqa;
-
     .line 17
-    .line 18
-    iget-object p0, p0, Lsqa;->h:Landroid/view/View;
+    invoke-virtual {p1}, Landroid/view/View;->invalidate()V
 
+    .line 18
     .line 19
     .line 20
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
-    .line 21
-    .line 22
-    .line 23
     return-void
 
-    .line 24
+    .line 21
     :pswitch_1
-    iget-object p0, p0, Lun;->b:Ljava/lang/Object;
+    check-cast p1, Lu4e;
 
+    .line 22
+    .line 23
+    invoke-static {p1, p2}, Lu4e;->a(Lu4e;F)V
+
+    .line 24
     .line 25
     .line 26
-    check-cast p0, Lrw9;
+    invoke-virtual {p1}, Landroid/view/View;->invalidate()V
 
     .line 27
     .line 28
-    iget-object p0, p0, Lrw9;->b:Ljava/lang/Runnable;
-
     .line 29
+    return-void
+
     .line 30
-    invoke-interface {p0}, Ljava/lang/Runnable;->run()V
+    :pswitch_2
+    check-cast p1, Lt4e;
 
     .line 31
     .line 32
+    invoke-static {p1, p2}, Lt4e;->a(Lt4e;F)V
+
     .line 33
-    return-void
-
     .line 34
-    :pswitch_2
-    iget-object p0, p0, Lun;->b:Ljava/lang/Object;
-
     .line 35
-    .line 36
-    check-cast p0, Lsc9;
-
-    .line 37
-    .line 38
-    iget-object p0, p0, Lsc9;->b:Lbo8;
-
-    .line 39
-    .line 40
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
-    .line 41
-    .line 42
-    .line 43
-    return-void
-
-    .line 44
-    :pswitch_3
-    iget-object p0, p0, Lun;->b:Ljava/lang/Object;
-
-    .line 45
-    .line 46
-    check-cast p0, Lz19;
-
-    .line 47
-    .line 48
-    iget-object p1, p0, Lz19;->V:Landroid/view/View;
-
-    .line 49
-    .line 50
-    if-eqz p1, :cond_0
-
-    .line 51
-    .line 52
     invoke-virtual {p1}, Landroid/view/View;->invalidate()V
 
+    .line 36
+    .line 37
+    .line 38
+    return-void
+
+    .line 39
+    :pswitch_3
+    check-cast p1, Lsw9;
+
+    .line 40
+    .line 41
+    iget p0, p1, Lsw9;->a:F
+
+    .line 42
+    .line 43
+    cmpl-float p0, p0, p2
+
+    .line 44
+    .line 45
+    if-eqz p0, :cond_2
+
+    .line 46
+    .line 47
+    iput p2, p1, Lsw9;->a:F
+
+    .line 48
+    .line 49
+    iget-object p0, p1, Lsw9;->r:Lorg/telegram/ui/SecretMediaViewer;
+
+    .line 50
+    .line 51
+    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->U:Ldja;
+
+    .line 52
     .line 53
+    invoke-virtual {v0, p2}, Landroid/view/View;->setAlpha(F)V
+
     .line 54
     .line 55
-    iget-boolean p0, p0, Lz19;->Q:Z
-
     .line 56
+    iget-boolean v0, p1, Lsw9;->b:Z
+
     .line 57
-    if-eqz p0, :cond_0
-
     .line 58
-    .line 59
-    invoke-virtual {p1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    const/high16 v1, 0x3f800000    # 1.0f
 
+    .line 59
     .line 60
+    if-eqz v0, :cond_0
+
     .line 61
     .line 62
-    move-result-object p0
+    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->U:Ldja;
 
     .line 63
-    if-eqz p0, :cond_0
-
     .line 64
-    .line 65
-    invoke-virtual {p1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
 
+    .line 65
     .line 66
     .line 67
+    move-result v0
+
     .line 68
-    move-result-object p0
+    int-to-float v0, v0
 
     .line 69
-    invoke-interface {p0}, Landroid/view/ViewParent;->getParent()Landroid/view/ViewParent;
+    invoke-virtual {p1, v0}, Landroid/view/View;->setPivotX(F)V
 
     .line 70
     .line 71
     .line 72
-    move-result-object p0
+    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->U:Ldja;
 
     .line 73
-    instance-of p0, p0, Landroid/view/View;
-
     .line 74
-    .line 75
-    if-eqz p0, :cond_0
+    invoke-virtual {p1}, Landroid/view/View;->getHeight()I
 
+    .line 75
     .line 76
     .line 77
-    invoke-virtual {p1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    move-result v0
 
     .line 78
+    int-to-float v0, v0
+
     .line 79
+    invoke-virtual {p1, v0}, Landroid/view/View;->setPivotY(F)V
+
     .line 80
-    move-result-object p0
-
     .line 81
-    invoke-interface {p0}, Landroid/view/ViewParent;->getParent()Landroid/view/ViewParent;
-
     .line 82
+    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->U:Ldja;
+
     .line 83
     .line 84
-    move-result-object p0
+    sub-float p2, v1, p2
 
     .line 85
-    check-cast p0, Landroid/view/View;
-
     .line 86
-    .line 87
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+    const v0, 0x3dcccccd    # 0.1f
 
+    .line 87
     .line 88
     .line 89
+    mul-float/2addr v0, p2
+
     .line 90
-    :cond_0
-    return-void
+    sub-float/2addr v1, v0
 
     .line 91
-    :pswitch_4
-    iget-object p0, p0, Lun;->b:Ljava/lang/Object;
+    invoke-virtual {p1, v1}, Landroid/view/View;->setScaleX(F)V
 
     .line 92
     .line 93
-    check-cast p0, Ltp8;
-
     .line 94
+    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->U:Ldja;
+
     .line 95
-    iget-object p0, p0, Ltp8;->g:Lai1;
-
     .line 96
-    .line 97
-    if-eqz p0, :cond_1
+    invoke-virtual {p1, v1}, Landroid/view/View;->setScaleY(F)V
 
+    .line 97
     .line 98
     .line 99
-    invoke-virtual {p0}, Lai1;->invalidate()V
+    iget-object p0, p0, Lorg/telegram/ui/SecretMediaViewer;->S:Lb1f;
 
     .line 100
     .line 101
-    .line 102
-    :cond_1
-    return-void
+    iget p1, p0, Lb1f;->y:F
 
+    .line 102
     .line 103
-    :pswitch_5
-    iget-object p0, p0, Lun;->b:Ljava/lang/Object;
+    cmpl-float p1, p1, p2
 
     .line 104
     .line 105
-    check-cast p0, Lgu4;
+    if-eqz p1, :cond_2
 
     .line 106
     .line 107
-    iget-object p0, p0, Lgu4;->c:Lg92;
+    iput p2, p0, Lb1f;->y:F
 
     .line 108
     .line 109
-    invoke-virtual {p0}, Lg92;->invalidate()V
+    iget-object p0, p0, Lb1f;->v:Landroid/view/View;
 
     .line 110
     .line 111
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
     .line 112
-    return-void
-
     .line 113
-    :pswitch_6
-    iget-object p0, p0, Lun;->b:Ljava/lang/Object;
-
     .line 114
+    goto :goto_0
+
     .line 115
-    check-cast p0, Leu4;
+    :cond_0
+    iget-boolean v0, p1, Lsw9;->c:Z
 
     .line 116
     .line 117
-    iget-object p0, p0, Leu4;->c:Lg92;
+    if-eqz v0, :cond_1
 
     .line 118
     .line 119
-    invoke-virtual {p0}, Lg92;->invalidate()V
+    const/high16 v0, 0x41c00000    # 24.0f
 
     .line 120
     .line 121
+    invoke-static {v0}, Lgm;->O(F)F
+
     .line 122
-    :pswitch_7
-    return-void
-
     .line 123
-    :pswitch_8
-    iget-object p0, p0, Lun;->b:Ljava/lang/Object;
-
     .line 124
+    move-result v0
+
     .line 125
-    check-cast p0, Lsg2;
+    sub-float/2addr v1, p2
 
     .line 126
+    mul-float/2addr v1, v0
+
     .line 127
-    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
+    invoke-virtual {p1, v1}, Landroid/view/View;->setTranslationY(F)V
 
     .line 128
     .line 129
     .line 130
-    return-void
+    :cond_1
+    iget-object p0, p0, Lorg/telegram/ui/SecretMediaViewer;->T:Lal8;
 
     .line 131
-    :pswitch_9
-    iget-object p0, p0, Lun;->b:Ljava/lang/Object;
-
     .line 132
-    .line 133
-    check-cast p0, Loe2;
+    invoke-virtual {p0, p2}, Landroid/view/View;->setAlpha(F)V
 
+    .line 133
     .line 134
     .line 135
-    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
+    :cond_2
+    :goto_0
+    return-void
 
     .line 136
+    :pswitch_4
+    check-cast p1, Lorg/telegram/ui/SecretMediaViewer;
+
     .line 137
     .line 138
-    return-void
+    invoke-virtual {p1, p2}, Lorg/telegram/ui/SecretMediaViewer;->setAnimationValue(F)V
 
     .line 139
-    :pswitch_a
-    iget-object p0, p0, Lun;->b:Ljava/lang/Object;
-
     .line 140
     .line 141
-    check-cast p0, Lwi0;
+    return-void
 
     .line 142
-    .line 143
-    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
+    :pswitch_5
+    check-cast p1, Lorg/telegram/ui/SecretMediaViewer;
 
+    .line 143
     .line 144
+    invoke-virtual {p1, p2}, Lorg/telegram/ui/SecretMediaViewer;->setVideoCrossfadeAlpha(F)V
+
     .line 145
     .line 146
-    return-void
-
     .line 147
-    :pswitch_b
-    iget-object p0, p0, Lun;->b:Ljava/lang/Object;
+    return-void
 
     .line 148
+    :pswitch_6
+    check-cast p1, Lb09;
+
     .line 149
-    check-cast p0, Lxn;
-
     .line 150
-    .line 151
-    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
+    iput p2, p1, Lb09;->L:F
 
+    .line 151
     .line 152
+    invoke-virtual {p1}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
+
     .line 153
     .line 154
+    .line 155
     return-void
 
-    .line 155
+    .line 156
+    :pswitch_7
+    check-cast p1, Lb09;
+
+    .line 157
+    .line 158
+    iput p2, p1, Lb09;->K:F
+
+    .line 159
+    .line 160
+    invoke-virtual {p1}, Lb09;->c()V
+
+    .line 161
+    .line 162
+    .line 163
+    invoke-virtual {p1}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
+
+    .line 164
+    .line 165
+    .line 166
+    return-void
+
+    .line 167
+    :pswitch_8
+    check-cast p1, Lgq8;
+
+    .line 168
+    .line 169
+    invoke-virtual {p1, p2}, Lgq8;->setCrossfadeProgress(F)V
+
+    .line 170
+    .line 171
+    .line 172
+    return-void
+
+    .line 173
+    :pswitch_9
+    check-cast p1, Lorg/telegram/ui/Components/PollVotesAlert$UserCell;
+
+    .line 174
+    .line 175
+    invoke-virtual {p1, p2}, Lorg/telegram/ui/Components/PollVotesAlert$UserCell;->setPlaceholderAlpha(F)V
+
+    .line 176
+    .line 177
+    .line 178
+    return-void
+
+    .line 179
+    :pswitch_a
+    check-cast p1, Lf12;
+
+    .line 180
+    .line 181
+    invoke-virtual {p1, p2}, Lf12;->b(F)V
+
+    .line 182
+    .line 183
+    .line 184
+    return-void
+
+    .line 185
+    :pswitch_b
+    check-cast p1, Ld27;
+
+    .line 186
+    .line 187
+    iput p2, p1, Ld27;->d:F
+
+    .line 188
+    .line 189
+    return-void
+
+    .line 190
+    :pswitch_c
+    check-cast p1, Lg92;
+
+    .line 191
+    .line 192
+    invoke-virtual {p1, p2}, Lg92;->setTimeAlpha(F)V
+
+    .line 193
+    .line 194
+    .line 195
+    return-void
+
+    .line 196
+    :pswitch_d
+    float-to-int p0, p2
+
+    .line 197
+    sput p0, Lpr1;->Yd:I
+
+    .line 198
+    .line 199
+    return-void
+
+    .line 200
+    :pswitch_e
+    check-cast p1, Loz0;
+
+    .line 201
+    .line 202
+    invoke-static {p1, p2}, Loz0;->b(Loz0;F)V
+
+    .line 203
+    .line 204
+    .line 205
+    return-void
+
+    .line 206
+    :pswitch_f
+    check-cast p1, Lmc3;
+
+    .line 207
+    .line 208
+    invoke-virtual {p1, p2}, Lmc3;->setClipProgress(F)V
+
+    .line 209
+    .line 210
+    .line 211
+    return-void
+
+    .line 212
+    :pswitch_10
+    check-cast p1, Lorg/telegram/ui/PhotoViewer;
+
+    .line 213
+    .line 214
+    invoke-virtual {p1, p2}, Lorg/telegram/ui/PhotoViewer;->setAnimationValue(F)V
+
+    .line 215
+    .line 216
+    .line 217
+    return-void
+
+    .line 218
+    :pswitch_11
+    check-cast p1, Lorg/telegram/ui/Components/ClippingImageView;
+
+    .line 219
+    .line 220
+    invoke-virtual {p1, p2}, Lorg/telegram/ui/Components/ClippingImageView;->setAnimationProgress(F)V
+
+    .line 221
+    .line 222
+    .line 223
+    return-void
+
+    .line 224
+    :pswitch_12
+    check-cast p1, Lorg/telegram/messenger/ImageReceiver;
+
+    .line 225
+    .line 226
+    iput p2, p1, Lorg/telegram/messenger/ImageReceiver;->l1:F
+
+    .line 227
+    .line 228
+    return-void
+
+    .line 229
+    :pswitch_13
+    check-cast p1, Lvn;
+
+    .line 230
+    .line 231
+    iget p0, p1, Lvn;->e:F
+
+    .line 232
+    .line 233
+    cmpl-float p0, p0, p2
+
+    .line 234
+    .line 235
+    if-eqz p0, :cond_3
+
+    .line 236
+    .line 237
+    iput p2, p1, Lvn;->e:F
+
+    .line 238
+    .line 239
+    iget-object p0, p1, Lvn;->g:Lg92;
+
+    .line 240
+    .line 241
+    invoke-virtual {p0}, Lg92;->invalidate()V
+
+    .line 242
+    .line 243
+    .line 244
+    :cond_3
+    return-void
+
+    .line 245
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_13
+        :pswitch_12
+        :pswitch_11
+        :pswitch_10
+        :pswitch_f
+        :pswitch_e
+        :pswitch_d
+        :pswitch_c
         :pswitch_b
         :pswitch_a
         :pswitch_9
@@ -466,376 +569,480 @@
     .end packed-switch
 .end method
 
-.method public final scheduleDrawable(Landroid/graphics/drawable/Drawable;Ljava/lang/Runnable;J)V
-    .locals 1
+.method public final get(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
 
     .line 1
-    iget-byte v0, p0, Lun;->a:B
+    iget-byte p0, p0, Lun;->b:B
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    packed-switch p0, :pswitch_data_0
 
     .line 4
     .line 5
     .line 6
-    :pswitch_0
-    return-void
+    check-cast p1, Lawe;
 
     .line 7
-    :pswitch_1
-    iget-object p0, p0, Lun;->b:Ljava/lang/Object;
-
     .line 8
+    iget p0, p1, Lawe;->x1:F
+
     .line 9
-    check-cast p0, Lz19;
-
     .line 10
-    .line 11
-    iget-object p0, p0, Lz19;->V:Landroid/view/View;
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
+    .line 11
     .line 12
     .line 13
-    if-eqz p0, :cond_0
+    move-result-object p0
 
     .line 14
+    return-object p0
+
     .line 15
-    invoke-virtual {p0, p1, p2, p3, p4}, Landroid/view/View;->scheduleDrawable(Landroid/graphics/drawable/Drawable;Ljava/lang/Runnable;J)V
+    :pswitch_0
+    check-cast p1, Ls5e;
 
     .line 16
     .line 17
-    .line 18
-    :cond_0
-    :pswitch_2
-    return-void
+    iget p0, p1, Ls5e;->f:F
 
+    .line 18
     .line 19
-    :pswitch_3
-    iget-object p0, p0, Lun;->b:Ljava/lang/Object;
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
     .line 20
     .line 21
-    check-cast p0, Lgu4;
-
     .line 22
+    move-result-object p0
+
     .line 23
-    iget-object p0, p0, Lgu4;->c:Lg92;
+    return-object p0
 
     .line 24
-    .line 25
-    invoke-virtual {p0}, Lg92;->invalidate()V
+    :pswitch_1
+    check-cast p1, Lu4e;
 
+    .line 25
     .line 26
+    iget p0, p1, Lu4e;->h:F
+
     .line 27
     .line 28
-    return-void
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
     .line 29
-    :pswitch_4
-    iget-object p0, p0, Lun;->b:Ljava/lang/Object;
-
     .line 30
     .line 31
-    check-cast p0, Leu4;
+    move-result-object p0
 
     .line 32
+    return-object p0
+
     .line 33
-    iget-object p0, p0, Leu4;->c:Lg92;
+    :pswitch_2
+    check-cast p1, Lt4e;
 
     .line 34
     .line 35
-    invoke-virtual {p0}, Lg92;->invalidate()V
+    iget p0, p1, Lt4e;->s:F
 
     .line 36
     .line 37
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
     .line 38
-    return-void
-
     .line 39
-    :pswitch_5
-    iget-object p0, p0, Lun;->b:Ljava/lang/Object;
-
     .line 40
+    move-result-object p0
+
     .line 41
-    check-cast p0, Landroid/graphics/drawable/Drawable$Callback;
+    return-object p0
 
     .line 42
+    :pswitch_3
+    check-cast p1, Lsw9;
+
     .line 43
-    if-eqz p0, :cond_1
-
     .line 44
-    .line 45
-    invoke-interface {p0, p1, p2, p3, p4}, Landroid/graphics/drawable/Drawable$Callback;->scheduleDrawable(Landroid/graphics/drawable/Drawable;Ljava/lang/Runnable;J)V
+    iget p0, p1, Lsw9;->a:F
 
+    .line 45
     .line 46
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
     .line 47
     .line 48
-    :cond_1
-    return-void
-
     .line 49
-    :pswitch_6
-    iget-object p0, p0, Lun;->b:Ljava/lang/Object;
+    move-result-object p0
 
     .line 50
+    return-object p0
+
     .line 51
-    check-cast p0, Lsg2;
+    :pswitch_4
+    check-cast p1, Lorg/telegram/ui/SecretMediaViewer;
 
     .line 52
     .line 53
-    invoke-virtual {p0, p2, p3, p4}, Landroid/graphics/drawable/Drawable;->scheduleSelf(Ljava/lang/Runnable;J)V
+    invoke-virtual {p1}, Lorg/telegram/ui/SecretMediaViewer;->getAnimationValue()F
 
     .line 54
     .line 55
     .line 56
-    return-void
+    move-result p0
 
     .line 57
-    :pswitch_7
-    iget-object p0, p0, Lun;->b:Ljava/lang/Object;
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
     .line 58
     .line 59
-    check-cast p0, Loe2;
-
     .line 60
+    move-result-object p0
+
     .line 61
-    invoke-virtual {p0, p2, p3, p4}, Landroid/graphics/drawable/Drawable;->scheduleSelf(Ljava/lang/Runnable;J)V
+    return-object p0
 
     .line 62
-    .line 63
-    .line 64
-    return-void
-
-    .line 65
-    :pswitch_8
-    iget-object p0, p0, Lun;->b:Ljava/lang/Object;
-
-    .line 66
-    .line 67
-    check-cast p0, Lwi0;
-
-    .line 68
-    .line 69
-    invoke-virtual {p0, p2, p3, p4}, Landroid/graphics/drawable/Drawable;->scheduleSelf(Ljava/lang/Runnable;J)V
-
-    .line 70
-    .line 71
-    .line 72
-    return-void
-
-    .line 73
-    :pswitch_9
-    iget-object p0, p0, Lun;->b:Ljava/lang/Object;
-
-    .line 74
-    .line 75
-    check-cast p0, Lxn;
-
-    .line 76
-    .line 77
-    invoke-virtual {p0, p2, p3, p4}, Landroid/graphics/drawable/Drawable;->scheduleSelf(Ljava/lang/Runnable;J)V
-
-    .line 78
-    .line 79
-    .line 80
-    return-void
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_9
-        :pswitch_8
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final unscheduleDrawable(Landroid/graphics/drawable/Drawable;Ljava/lang/Runnable;)V
-    .locals 1
-
-    .line 1
-    iget-byte v0, p0, Lun;->a:B
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    :pswitch_0
-    return-void
-
-    .line 7
-    :pswitch_1
-    iget-object p0, p0, Lun;->b:Ljava/lang/Object;
-
-    .line 8
-    .line 9
-    check-cast p0, Lz19;
-
-    .line 10
-    .line 11
-    iget-object p0, p0, Lz19;->V:Landroid/view/View;
-
-    .line 12
-    .line 13
-    if-eqz p0, :cond_0
-
-    .line 14
-    .line 15
-    invoke-virtual {p0, p1, p2}, Landroid/view/View;->unscheduleDrawable(Landroid/graphics/drawable/Drawable;Ljava/lang/Runnable;)V
-
-    .line 16
-    .line 17
-    .line 18
-    :cond_0
-    :pswitch_2
-    return-void
-
-    .line 19
-    :pswitch_3
-    iget-object p0, p0, Lun;->b:Ljava/lang/Object;
-
-    .line 20
-    .line 21
-    check-cast p0, Lgu4;
-
-    .line 22
-    .line 23
-    iget-object p0, p0, Lgu4;->c:Lg92;
-
-    .line 24
-    .line 25
-    invoke-virtual {p0}, Lg92;->invalidate()V
-
-    .line 26
-    .line 27
-    .line 28
-    return-void
-
-    .line 29
-    :pswitch_4
-    iget-object p0, p0, Lun;->b:Ljava/lang/Object;
-
-    .line 30
-    .line 31
-    check-cast p0, Leu4;
-
-    .line 32
-    .line 33
-    iget-object p0, p0, Leu4;->c:Lg92;
-
-    .line 34
-    .line 35
-    invoke-virtual {p0}, Lg92;->invalidate()V
-
-    .line 36
-    .line 37
-    .line 38
-    return-void
-
-    .line 39
     :pswitch_5
-    iget-object p0, p0, Lun;->b:Ljava/lang/Object;
+    check-cast p1, Lorg/telegram/ui/SecretMediaViewer;
 
-    .line 40
-    .line 41
-    check-cast p0, Landroid/graphics/drawable/Drawable$Callback;
-
-    .line 42
-    .line 43
-    if-eqz p0, :cond_1
-
-    .line 44
-    .line 45
-    invoke-interface {p0, p1, p2}, Landroid/graphics/drawable/Drawable$Callback;->unscheduleDrawable(Landroid/graphics/drawable/Drawable;Ljava/lang/Runnable;)V
-
-    .line 46
-    .line 47
-    .line 48
-    :cond_1
-    return-void
-
-    .line 49
-    :pswitch_6
-    iget-object p0, p0, Lun;->b:Ljava/lang/Object;
-
-    .line 50
-    .line 51
-    check-cast p0, Lsg2;
-
-    .line 52
-    .line 53
-    invoke-virtual {p0, p2}, Landroid/graphics/drawable/Drawable;->unscheduleSelf(Ljava/lang/Runnable;)V
-
-    .line 54
-    .line 55
-    .line 56
-    return-void
-
-    .line 57
-    :pswitch_7
-    iget-object p0, p0, Lun;->b:Ljava/lang/Object;
-
-    .line 58
-    .line 59
-    check-cast p0, Loe2;
-
-    .line 60
-    .line 61
-    invoke-virtual {p0, p2}, Landroid/graphics/drawable/Drawable;->unscheduleSelf(Ljava/lang/Runnable;)V
-
-    .line 62
     .line 63
     .line 64
-    return-void
+    invoke-virtual {p1}, Lorg/telegram/ui/SecretMediaViewer;->getVideoCrossfadeAlpha()F
 
     .line 65
-    :pswitch_8
-    iget-object p0, p0, Lun;->b:Ljava/lang/Object;
-
     .line 66
     .line 67
-    check-cast p0, Lwi0;
+    move-result p0
 
     .line 68
-    .line 69
-    invoke-virtual {p0, p2}, Landroid/graphics/drawable/Drawable;->unscheduleSelf(Ljava/lang/Runnable;)V
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
+    .line 69
     .line 70
     .line 71
+    move-result-object p0
+
     .line 72
-    return-void
+    return-object p0
 
     .line 73
-    :pswitch_9
-    iget-object p0, p0, Lun;->b:Ljava/lang/Object;
+    :pswitch_6
+    check-cast p1, Lb09;
 
     .line 74
     .line 75
-    check-cast p0, Lxn;
+    iget p0, p1, Lb09;->L:F
 
     .line 76
     .line 77
-    invoke-virtual {p0, p2}, Landroid/graphics/drawable/Drawable;->unscheduleSelf(Ljava/lang/Runnable;)V
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
     .line 78
     .line 79
     .line 80
-    return-void
+    move-result-object p0
 
     .line 81
+    return-object p0
+
+    .line 82
+    :pswitch_7
+    check-cast p1, Lb09;
+
+    .line 83
+    .line 84
+    iget p0, p1, Lb09;->K:F
+
+    .line 85
+    .line 86
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    .line 87
+    .line 88
+    .line 89
+    move-result-object p0
+
+    .line 90
+    return-object p0
+
+    .line 91
+    :pswitch_8
+    check-cast p1, Lgq8;
+
+    .line 92
+    .line 93
+    iget p0, p1, Lgq8;->W:F
+
+    .line 94
+    .line 95
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    .line 96
+    .line 97
+    .line 98
+    move-result-object p0
+
+    .line 99
+    return-object p0
+
+    .line 100
+    :pswitch_9
+    check-cast p1, Lorg/telegram/ui/Components/PollVotesAlert$UserCell;
+
+    .line 101
+    .line 102
+    invoke-virtual {p1}, Lorg/telegram/ui/Components/PollVotesAlert$UserCell;->getPlaceholderAlpha()F
+
+    .line 103
+    .line 104
+    .line 105
+    move-result p0
+
+    .line 106
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    .line 107
+    .line 108
+    .line 109
+    move-result-object p0
+
+    .line 110
+    return-object p0
+
+    .line 111
+    :pswitch_a
+    check-cast p1, Lf12;
+
+    .line 112
+    .line 113
+    iget p0, p1, Lf12;->d:F
+
+    .line 114
+    .line 115
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    .line 116
+    .line 117
+    .line 118
+    move-result-object p0
+
+    .line 119
+    return-object p0
+
+    .line 120
+    :pswitch_b
+    check-cast p1, Ld27;
+
+    .line 121
+    .line 122
+    iget p0, p1, Ld27;->d:F
+
+    .line 123
+    .line 124
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    .line 125
+    .line 126
+    .line 127
+    move-result-object p0
+
+    .line 128
+    return-object p0
+
+    .line 129
+    :pswitch_c
+    check-cast p1, Lg92;
+
+    .line 130
+    .line 131
+    invoke-virtual {p1}, Lg92;->getTimeAlpha()F
+
+    .line 132
+    .line 133
+    .line 134
+    move-result p0
+
+    .line 135
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    .line 136
+    .line 137
+    .line 138
+    move-result-object p0
+
+    .line 139
+    return-object p0
+
+    .line 140
+    :pswitch_d
+    sget p0, Lpr1;->Yd:I
+
+    .line 141
+    .line 142
+    int-to-float p0, p0
+
+    .line 143
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    .line 144
+    .line 145
+    .line 146
+    move-result-object p0
+
+    .line 147
+    return-object p0
+
+    .line 148
+    :pswitch_e
+    check-cast p1, Loz0;
+
+    .line 149
+    .line 150
+    iget p0, p1, Loz0;->inOutOffset:F
+
+    .line 151
+    .line 152
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    .line 153
+    .line 154
+    .line 155
+    move-result-object p0
+
+    .line 156
+    return-object p0
+
+    .line 157
+    :pswitch_f
+    check-cast p1, Lmc3;
+
+    .line 158
+    .line 159
+    invoke-virtual {p1}, Lmc3;->getClipProgress()F
+
+    .line 160
+    .line 161
+    .line 162
+    move-result p0
+
+    .line 163
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    .line 164
+    .line 165
+    .line 166
+    move-result-object p0
+
+    .line 167
+    return-object p0
+
+    .line 168
+    :pswitch_10
+    check-cast p1, Lorg/telegram/ui/PhotoViewer;
+
+    .line 169
+    .line 170
+    invoke-virtual {p1}, Lorg/telegram/ui/PhotoViewer;->getAnimationValue()F
+
+    .line 171
+    .line 172
+    .line 173
+    move-result p0
+
+    .line 174
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    .line 175
+    .line 176
+    .line 177
+    move-result-object p0
+
+    .line 178
+    return-object p0
+
+    .line 179
+    :pswitch_11
+    check-cast p1, Lorg/telegram/ui/Components/ClippingImageView;
+
+    .line 180
+    .line 181
+    invoke-virtual {p1}, Lorg/telegram/ui/Components/ClippingImageView;->getAnimationProgress()F
+
+    .line 182
+    .line 183
+    .line 184
+    move-result p0
+
+    .line 185
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    .line 186
+    .line 187
+    .line 188
+    move-result-object p0
+
+    .line 189
+    return-object p0
+
+    .line 190
+    :pswitch_12
+    check-cast p1, Lorg/telegram/messenger/ImageReceiver;
+
+    .line 191
+    .line 192
+    iget p0, p1, Lorg/telegram/messenger/ImageReceiver;->l1:F
+
+    .line 193
+    .line 194
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    .line 195
+    .line 196
+    .line 197
+    move-result-object p0
+
+    .line 198
+    return-object p0
+
+    .line 199
+    :pswitch_13
+    check-cast p1, Lvn;
+
+    .line 200
+    .line 201
+    iget p0, p1, Lvn;->e:F
+
+    .line 202
+    .line 203
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    .line 204
+    .line 205
+    .line 206
+    move-result-object p0
+
+    .line 207
+    return-object p0
+
+    .line 208
+    nop
+
+    .line 209
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_13
+        :pswitch_12
+        :pswitch_11
+        :pswitch_10
+        :pswitch_f
+        :pswitch_e
+        :pswitch_d
+        :pswitch_c
+        :pswitch_b
+        :pswitch_a
         :pswitch_9
         :pswitch_8
         :pswitch_7
@@ -845,8 +1052,6 @@
         :pswitch_3
         :pswitch_2
         :pswitch_1
-        :pswitch_0
-        :pswitch_0
         :pswitch_0
     .end packed-switch
 .end method

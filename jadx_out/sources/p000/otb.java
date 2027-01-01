@@ -1,45 +1,29 @@
 package p000;
 
-import android.view.View;
-import android.view.ViewPropertyAnimator;
-import android.widget.TextView;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class otb extends TextView {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class otb extends ctb {
+    public wvb stargift;
+    public gub to_id;
 
-    /* renamed from: a */
-    public View f55284a;
-
-    /* renamed from: b */
-    public ViewPropertyAnimator f55285b;
-
-    /* renamed from: c */
-    public boolean f55286c;
-
-    /* renamed from: d */
-    public gnb f55287d;
-
-    /* renamed from: a */
-    public final void m21233a() {
-        if (this.f55284a == null) {
-            return;
-        }
-        View view = (View) getParent();
-        int i = 0;
-        int i2 = 0;
-        for (View view2 = this.f55284a; view2 != view; view2 = (View) view2.getParent()) {
-            i2 += view2.getTop();
-            i += view2.getLeft();
-        }
-        int width = ((this.f55284a.getWidth() / 2) + i) - (getMeasuredWidth() / 2);
-        setTranslationX(width >= 0 ? getMeasuredWidth() + width > view.getMeasuredWidth() ? (view.getMeasuredWidth() - getMeasuredWidth()) - AbstractC1097nl.m16645M(16.0f) : width : 0);
-        setTranslationY(i2 - getMeasuredHeight());
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputInvoiceStarGiftTransfer";
     }
 
-    @Override // android.widget.TextView, android.view.View
-    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
-        super.onLayout(z, i, i2, i3, i4);
-        m21233a();
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.stargift = wvb.m31395a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.to_id = gub.m9282a(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1247763417);
+        this.stargift.serializeToStream(outputSerializedData);
+        this.to_id.serializeToStream(outputSerializedData);
     }
 }

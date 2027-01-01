@@ -1,137 +1,63 @@
 package p000;
 
-import java.nio.ByteBuffer;
-import java.nio.ByteOrder;
+import android.content.Context;
+import android.text.SpannableStringBuilder;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class qc0 implements o30 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class qc0 implements Runnable {
 
-    /* renamed from: b */
-    public k30 f59475b;
-
-    /* renamed from: c */
-    public k30 f59476c;
-
-    /* renamed from: d */
-    public k30 f59477d;
-
-    /* renamed from: e */
-    public k30 f59478e;
-
-    /* renamed from: f */
-    public ByteBuffer f59479f;
-
-    /* renamed from: g */
-    public ByteBuffer f59480g;
-
-    /* renamed from: h */
-    public boolean f59481h;
-
-    public qc0() {
-        ByteBuffer byteBuffer = o30.f47640a;
-        this.f59479f = byteBuffer;
-        this.f59480g = byteBuffer;
-        k30 k30Var = k30.f35712e;
-        this.f59477d = k30Var;
-        this.f59478e = k30Var;
-        this.f59475b = k30Var;
-        this.f59476c = k30Var;
-    }
-
-    @Override // p000.o30
     /* renamed from: a */
-    public boolean mo7140a() {
-        return this.f59481h && this.f59480g == o30.f47640a;
-    }
+    public final /* synthetic */ byte f62571a;
 
-    @Override // p000.o30
     /* renamed from: b */
-    public ByteBuffer mo7141b() {
-        ByteBuffer byteBuffer = this.f59480g;
-        this.f59480g = o30.f47640a;
-        return byteBuffer;
-    }
+    public final /* synthetic */ s7e f62572b;
 
-    @Override // p000.o30
     /* renamed from: c */
-    public final void mo17192c(m30 m30Var) {
-        this.f59480g = o30.f47640a;
-        this.f59481h = false;
-        this.f59475b = this.f59477d;
-        this.f59476c = this.f59478e;
-        mo7145i();
+    public final /* synthetic */ Context f62573c;
+
+    public /* synthetic */ qc0(hh3 hh3Var, s7e s7eVar, Context context) {
+        this.f62571a = (byte) 1;
+        this.f62572b = s7eVar;
+        this.f62573c = context;
     }
 
-    @Override // p000.o30
-    /* renamed from: e */
-    public final k30 mo17193e(k30 k30Var) {
-        this.f59477d = k30Var;
-        this.f59478e = mo7144h(k30Var);
-        return isActive() ? this.f59478e : k30.f35712e;
-    }
-
-    @Override // p000.o30
-    /* renamed from: f */
-    public final void mo17194f() {
-        this.f59481h = true;
-        mo7146j();
-    }
-
-    /* renamed from: h */
-    public k30 mo7144h(k30 k30Var) {
-        if (k30Var.f35715c == 2) {
-            return k30Var.f35713a == -1 ? k30.f35712e : k30Var;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f62571a;
+        s7e s7eVar = this.f62572b;
+        Context context = this.f62573c;
+        switch (b) {
+            case 0:
+                new awa(context, s7eVar).show();
+                break;
+            case 1:
+                DialogC1643ve[] dialogC1643veArr = new DialogC1643ve[1];
+                SpannableStringBuilder m8844V2 = AbstractC0361gm.m8844V2(AbstractC0361gm.m8799M2(x96.m31732M0(2131754128, null), s7eVar, new bg0(dialogC1643veArr, (byte) 8)));
+                Matcher matcher = Pattern.compile("@([a-zA-Z0-9_-]+)").matcher(m8844V2);
+                while (matcher.find()) {
+                    m8844V2.setSpan(new C1576tl(dialogC1643veArr, context, matcher.group(1)), matcher.start(), matcher.end(), 33);
+                }
+                AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(0, s7eVar, context);
+                String m31732M0 = x96.m31732M0(2131754127, null);
+                DialogC1643ve dialogC1643ve = alertDialog$Builder.f52302a;
+                dialogC1643ve.f78612V = m31732M0;
+                dialogC1643ve.f78616X = m8844V2;
+                alertDialog$Builder.m19728j(x96.m31732M0(2131754129, null), null);
+                dialogC1643veArr[0] = alertDialog$Builder.m19733o();
+                break;
+            default:
+                mcf.m16367X0(context, s7eVar);
+                break;
         }
-        throw new n30(k30Var);
     }
 
-    @Override // p000.o30
-    public boolean isActive() {
-        return this.f59478e != k30.f35712e;
-    }
-
-    /* renamed from: l */
-    public final ByteBuffer m22604l(int i) {
-        if (this.f59479f.capacity() < i) {
-            this.f59479f = ByteBuffer.allocateDirect(i).order(ByteOrder.nativeOrder());
-        } else {
-            this.f59479f.clear();
-        }
-        ByteBuffer byteBuffer = this.f59479f;
-        this.f59480g = byteBuffer;
-        return byteBuffer;
-    }
-
-    @Override // p000.o30
-    public final void reset() {
-        ByteBuffer byteBuffer = o30.f47640a;
-        this.f59480g = byteBuffer;
-        this.f59481h = false;
-        this.f59479f = byteBuffer;
-        k30 k30Var = k30.f35712e;
-        this.f59477d = k30Var;
-        this.f59478e = k30Var;
-        this.f59475b = k30Var;
-        this.f59476c = k30Var;
-        mo7147k();
-    }
-
-    /* renamed from: i */
-    public void mo7145i() {
-    }
-
-    /* renamed from: j */
-    public void mo7146j() {
-    }
-
-    /* renamed from: k */
-    public void mo7147k() {
-    }
-
-    @Override // p000.o30
-    /* renamed from: g */
-    public long mo7143g(long j) {
-        return j;
+    public /* synthetic */ qc0(Context context, s7e s7eVar, byte b) {
+        this.f62571a = b;
+        this.f62573c = context;
+        this.f62572b = s7eVar;
     }
 }

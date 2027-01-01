@@ -1,60 +1,68 @@
 package p000;
 
-import java.nio.ByteBuffer;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public interface lka {
+public final class lka implements od7 {
+
     /* renamed from: a */
-    void mo14205a(int i, ByteBuffer byteBuffer);
+    public final ArrayList f40774a;
 
-    /* renamed from: b */
-    void mo14206b(int i, ByteBuffer byteBuffer);
+    public lka(ArrayList arrayList) {
+        this.f40774a = arrayList;
+        boolean z = false;
+        if (!arrayList.isEmpty()) {
+            long j = ((kka) arrayList.get(0)).f37826b;
+            int i = 1;
+            while (true) {
+                if (i >= arrayList.size()) {
+                    break;
+                }
+                if (((kka) arrayList.get(i)).f37825a < j) {
+                    z = true;
+                    break;
+                } else {
+                    j = ((kka) arrayList.get(i)).f37826b;
+                    i++;
+                }
+            }
+        }
+        fhh.m7046f(!z);
+    }
 
+    @Override // p000.od7
+    /* renamed from: a */
+    public final nl4 mo4792a() {
+        return null;
+    }
+
+    @Override // p000.od7
     /* renamed from: c */
-    void mo14207c(int i, int i2);
+    public final byte[] mo4794c() {
+        return null;
+    }
 
-    /* renamed from: d */
-    void mo14208d(int i, int i2);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj == null || lka.class != obj.getClass()) {
+            return false;
+        }
+        return this.f40774a.equals(((lka) obj).f40774a);
+    }
 
-    /* renamed from: e */
-    int mo14209e(int i, int i2, int i3);
+    public final int hashCode() {
+        return this.f40774a.hashCode();
+    }
 
-    /* renamed from: f */
-    void mo14210f();
+    public final String toString() {
+        return "SlowMotion: segments=" + this.f40774a;
+    }
 
-    void flush();
-
-    /* renamed from: g */
-    Object mo14211g();
-
-    /* renamed from: h */
-    Object mo14212h();
-
-    /* renamed from: i */
-    void mo14213i(int i);
-
-    /* renamed from: j */
-    boolean mo14214j();
-
-    /* renamed from: k */
-    void mo14215k(long j, int i, long j2);
-
-    /* renamed from: l */
-    Object mo14216l();
-
-    /* renamed from: m */
-    void mo14217m(int i, int i2, int i3, int i4, int i5);
-
-    /* renamed from: n */
-    void mo14218n(int i);
-
-    /* renamed from: o */
-    int mo14219o();
-
-    /* renamed from: p */
-    void mo14220p(int i);
-
-    /* renamed from: q */
-    int mo14221q(int i, int i2);
+    @Override // p000.od7
+    /* renamed from: b */
+    public final void mo4793b(er6 er6Var) {
+    }
 }

@@ -1,34 +1,11 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class ax9 {
-
-    /* renamed from: a */
-    public final long f3892a;
-
+public interface ax9 {
     /* renamed from: b */
-    public final long f3893b;
+    void mo1740b(zx7 zx7Var);
 
-    public ax9(long j, long j2) {
-        this.f3892a = j;
-        this.f3893b = j2;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (obj != null && ax9.class == obj.getClass()) {
-            ax9 ax9Var = (ax9) obj;
-            if (this.f3892a == ax9Var.f3892a && this.f3893b == ax9Var.f3893b) {
-                return true;
-            }
-        }
-        return false;
-    }
-
-    public final int hashCode() {
-        return (((int) this.f3892a) * 31) + ((int) this.f3893b);
-    }
+    /* renamed from: d */
+    void mo1741d(sce sceVar, a54 a54Var, fqe fqeVar);
 }

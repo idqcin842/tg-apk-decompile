@@ -4,23 +4,23 @@ import android.os.RemoteException;
 import androidx.car.app.IOnDoneCallback;
 import androidx.car.app.model.ISearchCallback;
 import androidx.car.app.utils.AbstractC0060e;
-import p000.fu9;
-import p000.ht9;
-import p000.pp7;
-import p000.xub;
+import p000.fv9;
+import p000.iu9;
+import p000.qr7;
+import p000.t1e;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public class SearchCallbackDelegateImpl implements ht9 {
+public class SearchCallbackDelegateImpl implements iu9 {
     private final ISearchCallback mStubCallback;
 
     /* JADX INFO: Access modifiers changed from: private */
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     static class SearchCallbackStub extends ISearchCallback.Stub {
-        private final fu9 mCallback;
+        private final fv9 mCallback;
 
-        public SearchCallbackStub(fu9 fu9Var) {
+        public SearchCallbackStub(fv9 fv9Var) {
         }
 
         /* JADX INFO: Access modifiers changed from: private */
@@ -35,40 +35,40 @@ public class SearchCallbackDelegateImpl implements ht9 {
 
         @Override // androidx.car.app.model.ISearchCallback
         public void onSearchSubmitted(String str, IOnDoneCallback iOnDoneCallback) {
-            AbstractC0060e.m1417c(iOnDoneCallback, "onSearchSubmitted", new C0052f(this, str, (byte) 0));
+            AbstractC0060e.m1152c(iOnDoneCallback, "onSearchSubmitted", new C0052f(this, str, (byte) 0));
         }
 
         @Override // androidx.car.app.model.ISearchCallback
         public void onSearchTextChanged(String str, IOnDoneCallback iOnDoneCallback) {
-            AbstractC0060e.m1417c(iOnDoneCallback, "onSearchTextChanged", new C0052f(this, str, (byte) 1));
+            AbstractC0060e.m1152c(iOnDoneCallback, "onSearchTextChanged", new C0052f(this, str, (byte) 1));
         }
     }
 
-    private SearchCallbackDelegateImpl(fu9 fu9Var) {
-        this.mStubCallback = new SearchCallbackStub(fu9Var);
+    private SearchCallbackDelegateImpl(fv9 fv9Var) {
+        this.mStubCallback = new SearchCallbackStub(fv9Var);
     }
 
-    public static ht9 create(fu9 fu9Var) {
-        return new SearchCallbackDelegateImpl(fu9Var);
+    public static iu9 create(fv9 fv9Var) {
+        return new SearchCallbackDelegateImpl(fv9Var);
     }
 
-    public void sendSearchSubmitted(String str, pp7 pp7Var) {
+    public void sendSearchSubmitted(String str, qr7 qr7Var) {
         try {
             ISearchCallback iSearchCallback = this.mStubCallback;
             Objects.requireNonNull(iSearchCallback);
-            iSearchCallback.onSearchSubmitted(str, AbstractC0060e.m1415a());
+            iSearchCallback.onSearchSubmitted(str, AbstractC0060e.m1150a());
         } catch (RemoteException e) {
-            xub.m31024m(e);
+            t1e.m27433i(e);
         }
     }
 
-    public void sendSearchTextChanged(String str, pp7 pp7Var) {
+    public void sendSearchTextChanged(String str, qr7 qr7Var) {
         try {
             ISearchCallback iSearchCallback = this.mStubCallback;
             Objects.requireNonNull(iSearchCallback);
-            iSearchCallback.onSearchTextChanged(str, AbstractC0060e.m1415a());
+            iSearchCallback.onSearchTextChanged(str, AbstractC0060e.m1150a());
         } catch (RemoteException e) {
-            xub.m31024m(e);
+            t1e.m27433i(e);
         }
     }
 

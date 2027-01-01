@@ -1,113 +1,149 @@
 .class public final Ljod;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Llo7;
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# static fields
-.field public static final a:Ljod;
+# instance fields
+.field public flags:I
+
+.field public hash:J
+
+.field public id:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Ljava/lang/Integer;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public shortcut_id:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public constructor <init>()V
+    .locals 1
 
     .line 1
-    new-instance v0, Ljod;
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLMethod;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    new-instance v0, Ljava/util/ArrayList;
+
     .line 5
     .line 6
-    sput-object v0, Ljod;->a:Ljod;
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
     .line 7
     .line 8
-    new-instance v0, Lq7d;
-
     .line 9
+    iput-object v0, p0, Ljod;->id:Ljava/util/ArrayList;
+
     .line 10
-    const/4 v1, 0x1
-
     .line 11
-    invoke-direct {v0, v1}, Lq7d;-><init>(I)V
-
-    .line 12
-    .line 13
-    .line 14
-    const-class v1, Lr8d;
-
-    .line 15
-    .line 16
-    invoke-static {v1, v0}, Leqb;->n(Ljava/lang/Class;Lq7d;)Ljava/util/HashMap;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object v0
-
-    .line 20
-    const/4 v2, 0x2
-
-    .line 21
-    invoke-static {v0, v2}, Leqb;->r(Ljava/util/HashMap;I)Lq7d;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object v0
-
-    .line 25
-    invoke-static {v1, v0}, Leqb;->n(Ljava/lang/Class;Lq7d;)Ljava/util/HashMap;
-
-    .line 26
-    .line 27
-    .line 28
-    move-result-object v0
-
-    .line 29
-    invoke-static {v0}, Leqb;->x(Ljava/util/HashMap;)V
-
-    .line 30
-    .line 31
-    .line 32
     return-void
 .end method
 
 
 # virtual methods
-.method public final synthetic a(Ljava/lang/Object;Ljava/lang/Object;)V
+.method public final deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
     .locals 0
 
     .line 1
-    if-nez p1, :cond_0
+    invoke-static {p1, p2, p3}, Lh1d;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lh1d;
 
     .line 2
     .line 3
-    check-cast p2, Lmo7;
-
     .line 4
+    move-result-object p0
+
     .line 5
-    const/4 p0, 0x0
+    return-object p0
+.end method
 
+.method public final getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "messages.getQuickReplyMessages"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 2
+
+    .line 1
+    const v0, -0x6b5b6a3d
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
     .line 6
-    throw p0
-
     .line 7
-    :cond_0
-    new-instance p0, Ljava/lang/ClassCastException;
+    iget v0, p0, Ljod;->flags:I
 
     .line 8
     .line 9
-    invoke-direct {p0}, Ljava/lang/ClassCastException;-><init>()V
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
     .line 10
     .line 11
     .line 12
-    throw p0
+    iget v0, p0, Ljod;->shortcut_id:I
+
+    .line 13
+    .line 14
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 15
+    .line 16
+    .line 17
+    iget v0, p0, Ljod;->flags:I
+
+    .line 18
+    .line 19
+    const/4 v1, 0x1
+
+    .line 20
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 21
+    .line 22
+    .line 23
+    move-result v0
+
+    .line 24
+    if-eqz v0, :cond_0
+
+    .line 25
+    .line 26
+    iget-object v0, p0, Ljod;->id:Ljava/util/ArrayList;
+
+    .line 27
+    .line 28
+    invoke-static {p1, v0}, Lorg/telegram/tgnet/Vector;->serializeInt(Lorg/telegram/tgnet/OutputSerializedData;Ljava/util/ArrayList;)V
+
+    .line 29
+    .line 30
+    .line 31
+    :cond_0
+    iget-wide v0, p0, Ljod;->hash:J
+
+    .line 32
+    .line 33
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
+
+    .line 34
+    .line 35
+    .line 36
+    return-void
 .end method

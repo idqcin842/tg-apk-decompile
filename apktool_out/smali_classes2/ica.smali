@@ -1,28 +1,31 @@
-.class public final Lica;
-.super Lkfa;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lica;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic H:Lnfa;
+.field public final synthetic a:B
+
+.field public final synthetic b:Lkca;
 
 
 # direct methods
-.method public constructor <init>(Lnfa;Landroid/content/Context;)V
-    .locals 2
+.method public synthetic constructor <init>(Lkca;B)V
+    .locals 0
 
     .line 1
-    iput-object p1, p0, Lica;->H:Lnfa;
+    iput-byte p2, p0, Lica;->a:B
 
     .line 2
     .line 3
-    const/4 v0, 0x0
+    iput-object p1, p0, Lica;->b:Lkca;
 
     .line 4
-    const/4 v1, 0x1
-
     .line 5
-    invoke-direct {p0, p1, p2, v0, v1}, Lkfa;-><init>(Lnfa;Landroid/content/Context;IZ)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
     .line 7
@@ -32,137 +35,89 @@
 
 
 # virtual methods
-.method public final f()V
-    .locals 4
+.method public final run()V
+    .locals 2
 
     .line 1
-    invoke-super {p0}, Lkfa;->f()V
+    iget-byte v0, p0, Lica;->a:B
 
     .line 2
     .line 3
+    const/4 v1, 0x1
+
     .line 4
-    const/16 v0, 0x9
+    iget-object p0, p0, Lica;->b:Lkca;
 
     .line 5
     .line 6
-    iget-object v1, p0, Lica;->H:Lnfa;
+    packed-switch v0, :pswitch_data_0
 
     .line 7
     .line 8
-    invoke-virtual {v1, v0}, Lnfa;->R(I)Liea;
-
     .line 9
+    iget-object v0, p0, Lkca;->f0:Lh27;
+
     .line 10
     .line 11
-    move-result-object v0
+    iput-boolean v1, v0, Lh27;->N0:Z
 
     .line 12
-    if-eqz v0, :cond_0
-
     .line 13
+    iget-object v0, p0, Lkca;->L:Landroid/util/SparseArray;
+
     .line 14
-    iget-object v2, v0, Liea;->n:Lhea;
-
     .line 15
-    .line 16
-    invoke-virtual {v2}, Landroid/view/View;->getVisibility()I
+    invoke-virtual {v0}, Landroid/util/SparseArray;->clear()V
 
+    .line 16
     .line 17
     .line 18
-    .line 19
-    move-result v2
+    iget-object v0, p0, Lkca;->M:Ljava/util/ArrayList;
 
+    .line 19
     .line 20
-    if-nez v2, :cond_0
+    invoke-virtual {v0}, Ljava/util/ArrayList;->clear()V
 
     .line 21
     .line 22
-    iget-object v2, v1, Lnfa;->i0:Lkfa;
-
     .line 23
-    .line 24
-    invoke-virtual {v2}, Lkfa;->f()V
+    iget-object v0, p0, Lkca;->N:Ljava/util/ArrayList;
 
+    .line 24
     .line 25
+    invoke-virtual {v0}, Ljava/util/ArrayList;->clear()V
+
     .line 26
     .line 27
-    :cond_0
-    if-eqz v0, :cond_3
-
     .line 28
-    .line 29
-    iget-object v0, v0, Liea;->w:Ldda;
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
+    .line 29
     .line 30
     .line 31
-    iget-object v2, p0, Lkfa;->s:Li2b;
+    return-void
 
     .line 32
-    .line 33
-    const/4 v3, 0x1
+    :pswitch_0
+    new-instance v0, Lica;
 
+    .line 33
     .line 34
-    if-eqz v2, :cond_2
+    invoke-direct {v0, p0, v1}, Lica;-><init>(Lkca;B)V
 
     .line 35
     .line 36
-    invoke-virtual {v2}, Li2b;->k()Z
-
     .line 37
+    invoke-virtual {p0, v0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+
     .line 38
     .line 39
-    move-result v2
-
     .line 40
-    if-nez v2, :cond_1
+    return-void
 
     .line 41
-    .line 42
-    invoke-virtual {v1}, Lnfa;->f0()Z
-
-    .line 43
-    .line 44
-    .line 45
-    move-result v1
-
-    .line 46
-    if-eqz v1, :cond_2
-
-    .line 47
-    .line 48
-    iget-object p0, p0, Lkfa;->s:Li2b;
-
-    .line 49
-    .line 50
-    invoke-virtual {p0}, Li2b;->g()I
-
-    .line 51
-    .line 52
-    .line 53
-    move-result p0
-
-    .line 54
-    if-lez p0, :cond_2
-
-    .line 55
-    .line 56
-    :cond_1
-    move p0, v3
-
-    .line 57
-    goto :goto_0
-
-    .line 58
-    :cond_2
-    const/4 p0, 0x0
-
-    .line 59
-    :goto_0
-    invoke-virtual {v0, p0, v3}, Liza;->e(ZZ)V
-
-    .line 60
-    .line 61
-    .line 62
-    :cond_3
-    return-void
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

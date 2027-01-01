@@ -1,72 +1,112 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class dz8 extends ke6 {
+import android.graphics.Bitmap;
+import android.graphics.Paint;
+import android.graphics.PorterDuffColorFilter;
+import android.graphics.drawable.Drawable;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.p005tl.TL_stars;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class dz8 {
+
+    /* renamed from: A */
+    public TLRPC.Document f13757A;
+
+    /* renamed from: B */
+    public TL_stars.TL_starGiftUnique f13758B;
+
+    /* renamed from: C */
+    public long f13759C;
+
+    /* renamed from: D */
+    public Bitmap f13760D;
+
+    /* renamed from: E */
+    public long f13761E;
+
+    /* renamed from: F */
+    public ey8 f13762F;
+
+    /* renamed from: G */
+    public boolean f13763G;
+
+    /* renamed from: a */
+    public byte f13764a;
+
+    /* renamed from: b */
+    public Drawable[] f13765b;
 
     /* renamed from: c */
-    public final byte[] f14061c;
+    public C1651vm f13766c;
 
     /* renamed from: d */
-    public final int f14062d;
+    public C1651vm f13767d;
 
     /* renamed from: e */
-    public final int f14063e;
+    public Bitmap f13768e;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public dz8(int i, int i2, int[] iArr) {
-        super(i, i2);
-        int i3 = i * i2;
-        if (iArr.length < i3) {
-            ix5.m12226k("Pixel array length is less than width * height");
-            throw null;
-        }
-        byte[] bArr = new byte[i3];
-        for (int i4 = 0; i4 < i3; i4++) {
-            int i5 = iArr[i4];
-            bArr[i4] = (byte) (((((i5 >> 16) & zk7.f90703d4) + ((i5 >> 7) & 510)) + (i5 & zk7.f90703d4)) / 4);
-        }
-        this.f14061c = bArr;
-        this.f14062d = i;
-        this.f14063e = i2;
-    }
+    /* renamed from: f */
+    public Bitmap f13769f;
 
-    @Override // p000.ke6
-    /* renamed from: a */
-    public final byte[] mo804a() {
-        byte[] bArr = this.f14061c;
-        int i = this.f36655a;
-        int i2 = this.f36656b;
-        int i3 = this.f14062d;
-        if (i == i3 && i2 == this.f14063e) {
-            return bArr;
-        }
-        int i4 = i * i2;
-        byte[] bArr2 = new byte[i4];
-        if (i == i3) {
-            System.arraycopy(bArr, 0, bArr2, 0, i4);
-            return bArr2;
-        }
-        int i5 = 0;
-        for (int i6 = 0; i6 < i2; i6++) {
-            System.arraycopy(bArr, i5, bArr2, i6 * i, i);
-            i5 += i3;
-        }
-        return bArr2;
-    }
+    /* renamed from: g */
+    public long f13770g;
 
-    @Override // p000.ke6
-    /* renamed from: b */
-    public final byte[] mo805b(int i, byte[] bArr) {
-        if (i < 0 || i >= this.f36656b) {
-            ix5.m12226k(ug9.m26550j(i, "Requested row is outside the image: "));
-            return null;
-        }
-        int i2 = this.f36655a;
-        if (bArr == null || bArr.length < i2) {
-            bArr = new byte[i2];
-        }
-        System.arraycopy(this.f14061c, i * this.f14062d, bArr, 0, i2);
-        return bArr;
-    }
+    /* renamed from: h */
+    public boolean f13771h;
+
+    /* renamed from: j */
+    public int f13773j;
+
+    /* renamed from: k */
+    public Bitmap f13774k;
+
+    /* renamed from: l */
+    public Bitmap f13775l;
+
+    /* renamed from: m */
+    public Bitmap f13776m;
+
+    /* renamed from: n */
+    public Bitmap f13777n;
+
+    /* renamed from: o */
+    public int f13778o;
+
+    /* renamed from: p */
+    public int f13779p;
+
+    /* renamed from: r */
+    public int f13781r;
+
+    /* renamed from: u */
+    public PorterDuffColorFilter f13784u;
+
+    /* renamed from: w */
+    public long[] f13786w;
+
+    /* renamed from: x */
+    public boolean[] f13787x;
+
+    /* renamed from: y */
+    public long[] f13788y;
+
+    /* renamed from: z */
+    public TLRPC.Document f13789z;
+
+    /* renamed from: i */
+    public final Paint f13772i = new Paint(2);
+
+    /* renamed from: q */
+    public int f13780q = -1;
+
+    /* renamed from: s */
+    public int f13782s = -1;
+
+    /* renamed from: t */
+    public int f13783t = -1;
+
+    /* renamed from: v */
+    public final Paint f13785v = new Paint(2);
 }

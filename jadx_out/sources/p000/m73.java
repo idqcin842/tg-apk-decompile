@@ -1,87 +1,76 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
-import android.view.View;
-import android.view.ViewPropertyAnimator;
+import android.util.Base64OutputStream;
+import java.io.ByteArrayOutputStream;
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.concurrent.Callable;
+import java.util.zip.GZIPOutputStream;
+import org.json.JSONArray;
+import org.json.JSONObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class m73 extends AnimatorListenerAdapter {
+public final /* synthetic */ class m73 implements Callable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f41387a;
+    public final /* synthetic */ byte f42739a;
 
     /* renamed from: b */
-    public final /* synthetic */ n73 f41388b;
+    public final /* synthetic */ n73 f42740b;
 
-    /* renamed from: c */
-    public final /* synthetic */ ViewPropertyAnimator f41389c;
-
-    /* renamed from: d */
-    public final /* synthetic */ View f41390d;
-
-    /* renamed from: e */
-    public final /* synthetic */ p73 f41391e;
-
-    public /* synthetic */ m73(p73 p73Var, n73 n73Var, ViewPropertyAnimator viewPropertyAnimator, View view, byte b) {
-        this.f41387a = b;
-        this.f41391e = p73Var;
-        this.f41388b = n73Var;
-        this.f41389c = viewPropertyAnimator;
-        this.f41390d = view;
+    public /* synthetic */ m73(n73 n73Var, byte b) {
+        this.f42739a = b;
+        this.f42740b = n73Var;
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        byte b = this.f41387a;
-        p73 p73Var = this.f41391e;
-        View view = this.f41390d;
-        ViewPropertyAnimator viewPropertyAnimator = this.f41389c;
-        n73 n73Var = this.f41388b;
-        switch (b) {
-            case 0:
-                viewPropertyAnimator.setListener(null);
-                view.setAlpha(1.0f);
-                if (p73Var.mo1997A(view) > 0.0f) {
-                    view.setScaleX(1.0f);
-                    view.setScaleY(1.0f);
+    /* renamed from: a */
+    private final Object m16182a() {
+        String byteArrayOutputStream;
+        n73 n73Var = this.f42740b;
+        synchronized (n73Var) {
+            qe5 qe5Var = (qe5) n73Var.f46008a.get();
+            ArrayList m24701b = qe5Var.m24701b();
+            qe5Var.m24700a();
+            JSONArray jSONArray = new JSONArray();
+            for (int i = 0; i < m24701b.size(); i++) {
+                p80 p80Var = (p80) m24701b.get(i);
+                JSONObject jSONObject = new JSONObject();
+                jSONObject.put("agent", p80Var.f58409a);
+                jSONObject.put("dates", new JSONArray((Collection) p80Var.f58410b));
+                jSONArray.put(jSONObject);
+            }
+            JSONObject jSONObject2 = new JSONObject();
+            jSONObject2.put("heartbeats", jSONArray);
+            jSONObject2.put("version", "2");
+            ByteArrayOutputStream byteArrayOutputStream2 = new ByteArrayOutputStream();
+            Base64OutputStream base64OutputStream = new Base64OutputStream(byteArrayOutputStream2, 11);
+            try {
+                GZIPOutputStream gZIPOutputStream = new GZIPOutputStream(base64OutputStream);
+                try {
+                    gZIPOutputStream.write(jSONObject2.toString().getBytes("UTF-8"));
+                    gZIPOutputStream.close();
+                    base64OutputStream.close();
+                    byteArrayOutputStream = byteArrayOutputStream2.toString("UTF-8");
+                } finally {
                 }
-                view.setTranslationX(0.0f);
-                view.setTranslationY(0.0f);
-                j59 j59Var = n73Var.f44597a;
-                p73Var.mo786O();
-                p73Var.m23306d(n73Var.f44597a);
-                p73Var.f56388B.remove(n73Var.f44597a);
-                p73Var.m21560G();
-                break;
-            default:
-                viewPropertyAnimator.setListener(null);
-                view.setAlpha(1.0f);
-                if (p73Var.mo1997A(view) > 0.0f) {
-                    view.setScaleX(1.0f);
-                    view.setScaleY(1.0f);
-                }
-                view.setTranslationX(0.0f);
-                view.setTranslationY(0.0f);
-                j59 j59Var2 = n73Var.f44598b;
-                p73Var.mo786O();
-                p73Var.m23306d(n73Var.f44598b);
-                p73Var.f56388B.remove(n73Var.f44598b);
-                p73Var.m21560G();
-                break;
+            } finally {
+            }
         }
+        return byteArrayOutputStream;
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationStart(Animator animator) {
-        switch (this.f41387a) {
+    @Override // java.util.concurrent.Callable
+    public final Object call() {
+        switch (this.f42739a) {
             case 0:
-                j59 j59Var = this.f41388b.f44597a;
-                break;
+                return m16182a();
             default:
-                j59 j59Var2 = this.f41388b.f44598b;
-                break;
+                n73 n73Var = this.f42740b;
+                synchronized (n73Var) {
+                    ((qe5) n73Var.f46008a.get()).m24705i(System.currentTimeMillis(), ((y93) n73Var.f46010c.get()).m32769a());
+                }
+                return null;
         }
     }
 }

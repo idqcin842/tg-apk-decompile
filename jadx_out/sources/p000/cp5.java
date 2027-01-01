@@ -1,50 +1,71 @@
 package p000;
 
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import android.content.ClipDescription;
+import android.net.Uri;
+import android.os.Bundle;
+import android.os.ResultReceiver;
+import android.text.TextUtils;
+import android.view.inputmethod.InputConnection;
+import android.view.inputmethod.InputConnectionWrapper;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class cp5 implements z16 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class cp5 extends InputConnectionWrapper {
 
     /* renamed from: a */
-    public final /* synthetic */ dp5 f9873a;
+    public final /* synthetic */ dp5 f9549a;
 
-    public cp5(dp5 dp5Var) {
-        this.f9873a = dp5Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public cp5(InputConnection inputConnection, dp5 dp5Var) {
+        super(inputConnection, false);
+        this.f9549a = dp5Var;
     }
 
-    @Override // p000.z16
-    /* renamed from: b */
-    public final void mo4518b(TLRPC.TL_chatInviteExported tL_chatInviteExported, TLObject tLObject) {
-        int i;
-        mc1 mc1Var = this.f9873a.f13327a.f16082c.f34766Z1;
-        if (mc1Var != null) {
-            TLRPC.TL_channelAdminLogEvent tL_channelAdminLogEvent = new TLRPC.TL_channelAdminLogEvent();
-            TLRPC.TL_channelAdminLogEventActionExportedInviteEdit tL_channelAdminLogEventActionExportedInviteEdit = new TLRPC.TL_channelAdminLogEventActionExportedInviteEdit();
-            tL_channelAdminLogEventActionExportedInviteEdit.new_invite = tL_chatInviteExported;
-            tL_channelAdminLogEventActionExportedInviteEdit.prev_invite = tL_chatInviteExported;
-            tL_channelAdminLogEvent.action = tL_channelAdminLogEventActionExportedInviteEdit;
-            tL_channelAdminLogEvent.date = (int) (System.currentTimeMillis() / 1000);
-            xc1 xc1Var = mc1Var.f41857a;
-            tL_channelAdminLogEvent.user_id = e7c.m6212h(xc1Var.getAccountInstance().f28967a).f14773n;
-            i = ((AbstractC1227e) xc1Var).currentAccount;
-            if (new w07(i, tL_channelAdminLogEvent, xc1Var.f83255p0, xc1Var.f83254o0, xc1Var.f83242f, xc1Var.f83226U, true).f78690U >= 0) {
-                xc1Var.m30405O0();
-                xc1Var.f83199F.mo2207f();
-                xc1Var.m30414Y0();
+    /* JADX WARN: Multi-variable type inference failed */
+    @Override // android.view.inputmethod.InputConnectionWrapper, android.view.inputmethod.InputConnection
+    public final boolean performPrivateCommand(String str, Bundle bundle) {
+        Object[] objArr;
+        ResultReceiver resultReceiver;
+        dp5 dp5Var = this.f9549a;
+        boolean z = false;
+        z = false;
+        z = false;
+        z = false;
+        if (bundle != null) {
+            if (TextUtils.equals("androidx.core.view.inputmethod.InputConnectionCompat.COMMIT_CONTENT", str)) {
+                objArr = false;
+            } else if (TextUtils.equals("android.support.v13.view.inputmethod.InputConnectionCompat.COMMIT_CONTENT", str)) {
+                objArr = true;
+            }
+            try {
+                resultReceiver = (ResultReceiver) bundle.getParcelable(objArr != false ? "android.support.v13.view.inputmethod.InputConnectionCompat.CONTENT_RESULT_RECEIVER" : "androidx.core.view.inputmethod.InputConnectionCompat.CONTENT_RESULT_RECEIVER");
+                try {
+                    Uri uri = (Uri) bundle.getParcelable(objArr != false ? "android.support.v13.view.inputmethod.InputConnectionCompat.CONTENT_URI" : "androidx.core.view.inputmethod.InputConnectionCompat.CONTENT_URI");
+                    ClipDescription clipDescription = (ClipDescription) bundle.getParcelable(objArr != false ? "android.support.v13.view.inputmethod.InputConnectionCompat.CONTENT_DESCRIPTION" : "androidx.core.view.inputmethod.InputConnectionCompat.CONTENT_DESCRIPTION");
+                    Uri uri2 = (Uri) bundle.getParcelable(objArr != false ? "android.support.v13.view.inputmethod.InputConnectionCompat.CONTENT_LINK_URI" : "androidx.core.view.inputmethod.InputConnectionCompat.CONTENT_LINK_URI");
+                    int i = bundle.getInt(objArr != false ? "android.support.v13.view.inputmethod.InputConnectionCompat.CONTENT_FLAGS" : "androidx.core.view.inputmethod.InputConnectionCompat.CONTENT_FLAGS");
+                    Bundle bundle2 = (Bundle) bundle.getParcelable(objArr != false ? "android.support.v13.view.inputmethod.InputConnectionCompat.CONTENT_OPTS" : "androidx.core.view.inputmethod.InputConnectionCompat.CONTENT_OPTS");
+                    if (uri != null && clipDescription != null) {
+                        z = dp5Var.mo5171b(new dn4(uri, clipDescription, uri2), i, bundle2);
+                    }
+                    if (resultReceiver != null) {
+                        resultReceiver.send(z ? 1 : 0, null);
+                    }
+                } catch (Throwable th) {
+                    th = th;
+                    if (resultReceiver != null) {
+                        resultReceiver.send(0, null);
+                    }
+                    throw th;
+                }
+            } catch (Throwable th2) {
+                th = th2;
+                resultReceiver = null;
             }
         }
-    }
-
-    @Override // p000.z16
-    /* renamed from: a */
-    public final void mo4517a(TLRPC.TL_chatInviteExported tL_chatInviteExported) {
-    }
-
-    @Override // p000.z16
-    /* renamed from: c */
-    public final void mo4519c(TLObject tLObject) {
+        if (z) {
+            return true;
+        }
+        return super.performPrivateCommand(str, bundle);
     }
 }

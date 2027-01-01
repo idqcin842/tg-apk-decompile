@@ -4,23 +4,23 @@ import android.os.RemoteException;
 import androidx.car.app.IOnDoneCallback;
 import androidx.car.app.model.IInputCallback;
 import androidx.car.app.utils.AbstractC0060e;
-import p000.om5;
-import p000.pm5;
-import p000.pp7;
-import p000.xub;
+import p000.ap5;
+import p000.qr7;
+import p000.t1e;
+import p000.zo5;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public class InputCallbackDelegateImpl implements pm5 {
+public class InputCallbackDelegateImpl implements ap5 {
     private final IInputCallback mCallback;
 
     /* JADX INFO: Access modifiers changed from: private */
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     static class OnInputCallbackStub extends IInputCallback.Stub {
-        private final om5 mCallback;
+        private final zo5 mCallback;
 
-        public OnInputCallbackStub(om5 om5Var) {
+        public OnInputCallbackStub(zo5 zo5Var) {
         }
 
         /* JADX INFO: Access modifiers changed from: private */
@@ -35,41 +35,41 @@ public class InputCallbackDelegateImpl implements pm5 {
 
         @Override // androidx.car.app.model.IInputCallback
         public void onInputSubmitted(String str, IOnDoneCallback iOnDoneCallback) {
-            AbstractC0060e.m1417c(iOnDoneCallback, "onInputSubmitted", new C0049c(this, str, (byte) 1));
+            AbstractC0060e.m1152c(iOnDoneCallback, "onInputSubmitted", new C0049c(this, str, (byte) 1));
         }
 
         @Override // androidx.car.app.model.IInputCallback
         public void onInputTextChanged(String str, IOnDoneCallback iOnDoneCallback) {
-            AbstractC0060e.m1417c(iOnDoneCallback, "onInputTextChanged", new C0049c(this, str, (byte) 0));
+            AbstractC0060e.m1152c(iOnDoneCallback, "onInputTextChanged", new C0049c(this, str, (byte) 0));
         }
     }
 
-    private InputCallbackDelegateImpl(om5 om5Var) {
-        this.mCallback = new OnInputCallbackStub(om5Var);
+    private InputCallbackDelegateImpl(zo5 zo5Var) {
+        this.mCallback = new OnInputCallbackStub(zo5Var);
     }
 
-    public static pm5 create(om5 om5Var) {
-        Objects.requireNonNull(om5Var);
+    public static ap5 create(zo5 zo5Var) {
+        Objects.requireNonNull(zo5Var);
         throw new ClassCastException();
     }
 
-    public void sendInputSubmitted(String str, pp7 pp7Var) {
+    public void sendInputSubmitted(String str, qr7 qr7Var) {
         try {
             IInputCallback iInputCallback = this.mCallback;
             Objects.requireNonNull(iInputCallback);
-            iInputCallback.onInputSubmitted(str, AbstractC0060e.m1415a());
+            iInputCallback.onInputSubmitted(str, AbstractC0060e.m1150a());
         } catch (RemoteException e) {
-            xub.m31024m(e);
+            t1e.m27433i(e);
         }
     }
 
-    public void sendInputTextChanged(String str, pp7 pp7Var) {
+    public void sendInputTextChanged(String str, qr7 qr7Var) {
         try {
             IInputCallback iInputCallback = this.mCallback;
             Objects.requireNonNull(iInputCallback);
-            iInputCallback.onInputTextChanged(str, AbstractC0060e.m1415a());
+            iInputCallback.onInputTextChanged(str, AbstractC0060e.m1150a());
         } catch (RemoteException e) {
-            xub.m31024m(e);
+            t1e.m27433i(e);
         }
     }
 

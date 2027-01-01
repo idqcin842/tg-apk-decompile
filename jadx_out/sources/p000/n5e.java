@@ -1,22 +1,39 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class n5e implements lo7 {
+import android.content.Context;
+import android.view.MotionEvent;
 
-    /* renamed from: a */
-    public static final n5e f44522a = new n5e();
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class n5e extends hr3 {
 
-    static {
-        eqb.m6874x(eqb.m6865o(r9d.class, eqb.m6869s(eqb.m6865o(r9d.class, eqb.m6869s(eqb.m6865o(r9d.class, eqb.m6869s(eqb.m6865o(r9d.class, eqb.m6869s(eqb.m6865o(r9d.class, eqb.m6869s(eqb.m6865o(r9d.class, new m8d(1)), 2)), 3)), 4)), 5)), 6)));
+    /* renamed from: l2 */
+    public final /* synthetic */ p5e f45894l2;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public n5e(p5e p5eVar, Context context) {
+        super(context);
+        this.f45894l2 = p5eVar;
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    @Override // p000.yq3, android.view.View
+    public final boolean dispatchTouchEvent(MotionEvent motionEvent) {
+        u04 u04Var = this.f45894l2.f77082M;
+        if (u04Var == null || u04Var.getVisibility() != 0) {
+            return false;
         }
-        throw null;
+        return super.dispatchTouchEvent(motionEvent);
+    }
+
+    @Override // p000.yq3, android.widget.TextView, android.view.View
+    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
+        super.onLayout(z, i, i2, i3, i4);
+        this.f45894l2.m29538m();
+    }
+
+    @Override // org.telegram.p006ui.Components.EditTextBoldCursor, android.widget.TextView, android.view.View
+    public final void onMeasure(int i, int i2) {
+        super.onMeasure(i, i2);
+        this.f45894l2.m29538m();
     }
 }

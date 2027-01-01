@@ -1,53 +1,67 @@
 package p000;
 
-import org.telegram.p006ui.Components.EditTextBoldCursor;
+import android.view.View;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class va6 implements Runnable {
+public final class va6 implements mea {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f75579a;
+    public final /* synthetic */ db6 f78297a;
 
-    /* renamed from: b */
-    public final /* synthetic */ hc6 f75580b;
-
-    public /* synthetic */ va6(hc6 hc6Var, byte b) {
-        this.f75579a = b;
-        this.f75580b = hc6Var;
+    public va6(db6 db6Var) {
+        this.f78297a = db6Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f75579a;
-        hc6 hc6Var = this.f75580b;
-        switch (b) {
-            case 0:
-                hc6Var.f26612N.m15003m();
-                break;
-            case 1:
-                hc6Var.f26613O = null;
-                hc6Var.f26614P = null;
-                hc6Var.m10444o(true);
-                hc6Var.f26620e.m22584n(null, null, hc6Var.f26621f, null);
-                ef1 ef1Var = hc6Var.f26623n;
-                hz8 hz8Var = hc6Var.f26609K;
-                ef1Var.setAnimation(hz8Var);
-                hz8Var.m11200I(0);
-                hc6Var.f26611M = true;
-                break;
-            case 2:
-                hc6Var.f26611M = true;
-                break;
-            default:
-                EditTextBoldCursor editTextBoldCursor = hc6Var.f26618c;
-                if (editTextBoldCursor != null) {
-                    editTextBoldCursor.requestFocus();
-                    editTextBoldCursor.setSelection(editTextBoldCursor.length());
-                    AbstractC1097nl.m16619G3(editTextBoldCursor);
-                    break;
-                }
-                break;
+    @Override // p000.mea
+    /* renamed from: c0 */
+    public final void mo14539c0() {
+        db6 db6Var = this.f78297a;
+        wa6 wa6Var = db6Var.f11644U0;
+        int m29025Y = wa6Var == null ? 0 : wa6Var.m29025Y(8);
+        db6Var.f11646V0.setText(x96.m31720G(m29025Y, "LocationStories", new Object[0]));
+        ua6 ua6Var = db6Var.f11641T;
+        boolean z = m29025Y > 0;
+        if (ua6Var.f15006d0 != z) {
+            ua6Var.f15006d0 = z;
+            ua6Var.mo801f();
+            db6Var.f11643U.m1281C0(0, AbstractC0361gm.m8796M(200.0f), null);
         }
+    }
+
+    @Override // p000.mea
+    /* renamed from: e */
+    public final kjb mo14540e() {
+        return null;
+    }
+
+    @Override // p000.mea
+    /* renamed from: e0 */
+    public final boolean mo14541e0() {
+        return false;
+    }
+
+    @Override // p000.mea
+    /* renamed from: f */
+    public final o59 mo14542f() {
+        return this.f78297a.f11643U;
+    }
+
+    @Override // p000.mea
+    /* renamed from: h */
+    public final boolean mo14543h(TLRPC.ChatParticipant chatParticipant, boolean z, boolean z2, View view) {
+        return false;
+    }
+
+    @Override // p000.mea
+    /* renamed from: w */
+    public final boolean mo14544w() {
+        return true;
+    }
+
+    @Override // p000.mea
+    /* renamed from: O */
+    public final void mo14538O() {
     }
 }

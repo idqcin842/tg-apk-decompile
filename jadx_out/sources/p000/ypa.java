@@ -1,59 +1,69 @@
 package p000;
 
 import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.RectF;
+import android.text.TextPaint;
+import android.text.style.ClickableSpan;
 import android.view.View;
+import org.telegram.tgnet.ConnectionsManager;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class ypa extends View {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ypa extends ClickableSpan {
 
     /* renamed from: a */
-    public final Paint f87963a;
+    public final /* synthetic */ boolean[] f90574a;
 
     /* renamed from: b */
-    public final C1545sm f87964b;
+    public final /* synthetic */ int f90575b;
 
     /* renamed from: c */
-    public final C1545sm f87965c;
+    public final /* synthetic */ Context f90576c;
 
     /* renamed from: d */
-    public float f87966d;
+    public final /* synthetic */ s7e f90577d;
 
     /* renamed from: e */
-    public float f87967e;
+    public final /* synthetic */ long f90578e;
 
-    public ypa(Context context) {
-        super(context);
-        Paint paint = new Paint(1);
-        this.f87963a = paint;
-        yda ydaVar = new yda(this, (byte) 15);
-        d03 d03Var = d03.f10810h;
-        this.f87964b = new C1545sm(ydaVar, 420L, d03Var, 0);
-        this.f87965c = new C1545sm(new yda(this, (byte) 15), 420L, d03Var, 0);
-        paint.setStyle(Paint.Style.STROKE);
-        paint.setStrokeCap(Paint.Cap.ROUND);
-        paint.setStrokeJoin(Paint.Join.ROUND);
+    /* renamed from: f */
+    public final /* synthetic */ String f90579f;
+
+    /* renamed from: h */
+    public final /* synthetic */ String f90580h;
+
+    public ypa(boolean[] zArr, int i, Context context, s7e s7eVar, long j, String str, String str2) {
+        this.f90574a = zArr;
+        this.f90575b = i;
+        this.f90576c = context;
+        this.f90577d = s7eVar;
+        this.f90578e = j;
+        this.f90579f = str;
+        this.f90580h = str2;
     }
 
-    @Override // android.view.View
-    public final void dispatchDraw(Canvas canvas) {
-        float m24800e = this.f87964b.m24800e(false, this.f87966d);
-        float m24799d = this.f87965c.m24799d(this.f87966d > 0.0f);
-        float width = getWidth() / 2.0f;
-        float height = getHeight() / 2.0f;
-        float f = this.f87967e;
-        RectF rectF = AbstractC1097nl.f46076P;
-        rectF.set(width - f, height - f, width + f, height + f);
-        int m9639r1 = gkb.m9639r1(0.25f, -1);
-        Paint paint = this.f87963a;
-        paint.setColor(m9639r1);
-        canvas.drawArc(rectF, 135.0f, 270.0f, false, paint);
-        if (m24799d > 0.0f) {
-            paint.setColor(gkb.m9639r1(m24799d, -1));
-            canvas.drawArc(rectF, 135.0f, m24800e * 270.0f, false, paint);
+    @Override // android.text.style.ClickableSpan
+    public final void onClick(View view) {
+        boolean[] zArr = this.f90574a;
+        if (zArr[0]) {
+            return;
         }
+        zArr[0] = true;
+        int i = this.f90575b;
+        C0264e c0264e = new C0264e(zArr, i, this.f90576c, this.f90577d, (byte) 9);
+        long j = this.f90578e;
+        String str = this.f90579f;
+        if (j != 0) {
+            c0264e.mo80a(Long.valueOf(j), str);
+            return;
+        }
+        jvd jvdVar = new jvd();
+        jvdVar.slug = this.f90580h.concat("-1");
+        ConnectionsManager.getInstance(i).sendRequest(jvdVar, new naa(c0264e, str, (byte) 6));
+    }
+
+    @Override // android.text.style.ClickableSpan, android.text.style.CharacterStyle
+    public final void updateDrawState(TextPaint textPaint) {
+        textPaint.setColor(textPaint.linkColor);
+        textPaint.setUnderlineText(false);
     }
 }

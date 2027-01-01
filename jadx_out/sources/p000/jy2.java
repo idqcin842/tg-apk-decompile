@@ -1,50 +1,43 @@
 package p000;
 
-import org.json.JSONException;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final /* synthetic */ class jy2 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f35442a;
+    public final /* synthetic */ byte f35521a;
 
     /* renamed from: b */
-    public final /* synthetic */ ny2 f35443b;
+    public final /* synthetic */ ly2 f35522b;
 
-    /* renamed from: c */
-    public final /* synthetic */ JSONException f35444c;
-
-    public /* synthetic */ jy2(ny2 ny2Var, JSONException jSONException, byte b) {
-        this.f35442a = b;
-        this.f35443b = ny2Var;
-        this.f35444c = jSONException;
+    public /* synthetic */ jy2(ly2 ly2Var, byte b) {
+        this.f35521a = b;
+        this.f35522b = ly2Var;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        byte b = this.f35442a;
-        JSONException jSONException = this.f35444c;
-        ny2 ny2Var = this.f35443b;
+        byte b = this.f35521a;
+        ly2 ly2Var = this.f35522b;
         switch (b) {
             case 0:
-                zx2 zx2Var = ny2Var.f47247f;
-                if (zx2Var != null) {
-                    zx2Var.mo1126n(new lx2(new C0303f1((byte) 4), jSONException.getMessage()));
+                xx2 xx2Var = ly2Var.f41942f;
+                if (xx2Var != null) {
+                    xx2Var.mo1694w(new nw2("Failed to launch the selector UI. Hint: ensure the `context` parameter is an Activity-based context.", (byte) 2));
                     return;
                 } else {
-                    co5.m4357c("callback");
+                    xq5.m32175c("callback");
                     throw null;
                 }
             default:
-                zx2 zx2Var2 = ny2Var.f47247f;
-                if (zx2Var2 == null) {
-                    co5.m4357c("callback");
+                xx2 xx2Var2 = ly2Var.f41942f;
+                if (xx2Var2 != null) {
+                    xx2Var2.mo1694w(new jx2(new C0266e1((byte) 26), "Upon handling create public key credential response, fido module giving null bytes indicating internal error"));
+                    return;
+                } else {
+                    xq5.m32175c("callback");
                     throw null;
                 }
-                String message = jSONException.getMessage();
-                zx2Var2.mo1126n((message == null || message.length() <= 0) ? new lx2(new C0303f1((byte) 4), "Unknown error") : new lx2(new C0303f1((byte) 4), message));
-                return;
         }
     }
 }

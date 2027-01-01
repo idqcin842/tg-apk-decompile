@@ -1,122 +1,71 @@
 package p000;
 
-import android.app.Dialog;
-import android.graphics.Paint;
-import android.os.Build;
-import android.os.Bundle;
-import android.view.View;
-import android.view.ViewGroup;
-import android.view.Window;
-import android.view.WindowInsets;
-import android.view.WindowManager;
-import org.telegram.messenger.web.R;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.p006ui.LaunchActivity;
+import android.animation.ValueAnimator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class ru0 extends Dialog {
+public final /* synthetic */ class ru0 implements ValueAnimator.AnimatorUpdateListener {
 
     /* renamed from: a */
-    public final cv0 f64526a;
+    public final /* synthetic */ byte f67216a;
 
     /* renamed from: b */
-    public final qu0 f64527b;
+    public final /* synthetic */ int f67217b;
 
     /* renamed from: c */
-    public final pu0 f64528c;
+    public final /* synthetic */ Object f67218c;
 
-    /* renamed from: d */
-    public final Paint f64529d;
-
-    /* renamed from: e */
-    public boolean f64530e;
-
-    public ru0(cv0 cv0Var) {
-        super(cv0Var.mo4624d().getContext(), R.style.TransparentDialog);
-        Paint paint = new Paint(1);
-        this.f64529d = paint;
-        this.f64526a = cv0Var;
-        dv0 mo4624d = cv0Var.mo4624d();
-        pu0 pu0Var = new pu0(this, getContext());
-        this.f64528c = pu0Var;
-        paint.setColor(gkb.m9656x0(null, gkb.f23670a7, false));
-        qu0 qu0Var = new qu0(mo4624d);
-        this.f64527b = qu0Var;
-        setContentView(qu0Var, new ViewGroup.LayoutParams(-1, -1));
-        qu0Var.addView(pu0Var, ame.m1238e(-1, -2, 80));
-        qu0Var.setClipToPadding(false);
+    public /* synthetic */ ru0(Object obj, int i, byte b) {
+        this.f67216a = b;
+        this.f67218c = obj;
+        this.f67217b = i;
     }
 
-    /* renamed from: a */
-    public static void m23860a(cv0 cv0Var) {
-        AbstractC1227e m19484R = LaunchActivity.m19484R();
-        if (m19484R != null) {
-            if (AbstractC1097nl.m16672R1() || cv0Var.mo4626h() || AbstractC1097nl.m16817u1(m19484R)) {
-                ru0 ru0Var = new ru0(cv0Var);
-                if (cv0Var.mo4627k(ru0Var)) {
-                    qu0 qu0Var = ru0Var.f64527b;
-                    View view = (View) qu0Var.f61099a;
-                    AbstractC1097nl.m16603D2(view);
-                    qu0Var.addView(view, ame.m1238e(-1, -1, zk7.f90513C1));
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+        int i;
+        byte b = this.f67216a;
+        int i2 = this.f67217b;
+        Object obj = this.f67218c;
+        switch (b) {
+            case 0:
+                int intValue = ((Integer) valueAnimator.getAnimatedValue()).intValue();
+                ((bv0) obj).m2773t0(i2, intValue, intValue);
+                break;
+            case 1:
+                gr3 gr3Var = (gr3) obj;
+                float floatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                gr3Var.f23602d.setTranslationY(floatValue);
+                float f = 1.0f - (floatValue / i2);
+                gr3Var.f23599b0 = f;
+                if (i2 > 0 && ((i = gr3Var.f23587O) == 2 || i == 3)) {
+                    gr3Var.f23602d.setAlpha(f);
                 }
-            }
+                gr3Var.mo9138c();
+                break;
+            case 2:
+                Float f2 = (Float) valueAnimator.getAnimatedValue();
+                t49 t49Var = (t49) ((q02) obj).f61578d;
+                t49Var.f71178b.put(i2, f2);
+                t49Var.f71180d = true;
+                t49Var.f71177a.invalidate();
+                break;
+            case 3:
+                lma lmaVar = (lma) obj;
+                float floatValue2 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                lmaVar.f41025n = floatValue2;
+                lmaVar.setAlpha((int) ((1.0f - floatValue2) * i2));
+                lmaVar.f41027p = true;
+                lmaVar.invalidateSelf();
+                break;
+            default:
+                g92 g92Var = (g92) obj;
+                float floatValue3 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                if (g92Var.getMessageObject() != null && g92Var.getMessageObject().m9922j1() == i2) {
+                    g92Var.setSelectedBackgroundProgress(floatValue3);
+                    break;
+                }
+                break;
         }
-    }
-
-    /* renamed from: c */
-    public static /* synthetic */ WindowInsets m23861c(View view, WindowInsets windowInsets) {
-        WindowInsets windowInsets2;
-        view.setPadding(0, 0, 0, windowInsets.getSystemWindowInsetBottom());
-        if (Build.VERSION.SDK_INT < 30) {
-            return windowInsets.consumeSystemWindowInsets();
-        }
-        windowInsets2 = WindowInsets.CONSUMED;
-        return windowInsets2;
-    }
-
-    /* renamed from: b */
-    public final void m23862b() {
-        this.f64526a.mo4627k(null);
-        if (this.f64530e) {
-            this.f64530e = false;
-            try {
-                super.dismiss();
-            } catch (Exception e) {
-                f84.m7252g(e);
-            }
-        }
-    }
-
-    @Override // android.app.Dialog, android.content.DialogInterface
-    public final void dismiss() {
-        this.f64526a.mo4621a(false);
-    }
-
-    @Override // android.app.Dialog
-    public final void onCreate(Bundle bundle) {
-        super.onCreate(bundle);
-        Window window = getWindow();
-        if (Build.VERSION.SDK_INT >= 30) {
-            window.addFlags(-2147483392);
-        } else {
-            window.addFlags(-2147417856);
-        }
-        window.setWindowAnimations(R.style.DialogNoAnimation);
-        WindowManager.LayoutParams attributes = window.getAttributes();
-        attributes.width = -1;
-        attributes.gravity = 51;
-        attributes.dimAmount = 0.0f;
-        attributes.flags &= -3;
-        attributes.softInputMode = 16;
-        attributes.height = -1;
-        AbstractC1097nl.m16775m(attributes);
-        window.setAttributes(attributes);
-        window.setStatusBarColor(0);
-        qu0 qu0Var = this.f64527b;
-        qu0Var.setFitsSystemWindows(true);
-        qu0Var.setSystemUiVisibility(1792);
-        qu0Var.setPadding(0, 0, 0, 0);
-        qu0Var.setOnApplyWindowInsetsListener(new ViewOnApplyWindowInsetsListenerC0368gt((byte) 1));
     }
 }

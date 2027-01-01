@@ -1,496 +1,738 @@
 package p000;
 
-import android.graphics.Bitmap;
-import android.graphics.BitmapFactory;
-import java.io.BufferedInputStream;
-import java.io.DataInputStream;
-import java.io.FilterInputStream;
-import java.math.BigDecimal;
-import java.util.logging.Level;
-import java.util.logging.Logger;
+import android.animation.AnimatorSet;
+import android.animation.ObjectAnimator;
+import android.content.Context;
+import android.graphics.Paint;
+import android.os.Bundle;
+import android.text.SpannableStringBuilder;
+import android.util.Base64;
+import android.util.Property;
+import android.view.KeyEvent;
+import android.view.View;
+import android.widget.FrameLayout;
+import android.widget.ImageView;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import org.telegram.messenger.web.R;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
+import org.telegram.p006ui.Components.EditTextBoldCursor;
+import org.telegram.tgnet.ConnectionsManager;
+import org.telegram.tgnet.SerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class le6 extends f10 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class le6 extends bka implements um5 {
 
-    /* renamed from: s */
-    public static final Logger f39162s = Logger.getLogger(le6.class.getName());
+    /* renamed from: H */
+    public final TextView f40387H;
+
+    /* renamed from: I */
+    public String f40388I;
+
+    /* renamed from: J */
+    public String f40389J;
+
+    /* renamed from: K */
+    public boolean f40390K;
+
+    /* renamed from: L */
+    public boolean f40391L;
+
+    /* renamed from: M */
+    public Bundle f40392M;
+
+    /* renamed from: N */
+    public boolean f40393N;
+
+    /* renamed from: O */
+    public final u09 f40394O;
+
+    /* renamed from: P */
+    public final u09 f40395P;
+
+    /* renamed from: Q */
+    public boolean f40396Q;
+
+    /* renamed from: R */
+    public final vm5 f40397R;
+
+    /* renamed from: S */
+    public TLRPC.FileLocation f40398S;
+
+    /* renamed from: T */
+    public TLRPC.FileLocation f40399T;
+
+    /* renamed from: U */
+    public final /* synthetic */ cg6 f40400U;
+
+    /* renamed from: a */
+    public final eu7 f40401a;
+
+    /* renamed from: b */
+    public final eu7 f40402b;
+
+    /* renamed from: c */
+    public final EditTextBoldCursor f40403c;
+
+    /* renamed from: d */
+    public final EditTextBoldCursor f40404d;
+
+    /* renamed from: e */
+    public final y90 f40405e;
+
+    /* renamed from: f */
+    public final ca0 f40406f;
+
+    /* renamed from: h */
+    public final p51 f40407h;
+
+    /* renamed from: n */
+    public final nf1 f40408n;
 
     /* renamed from: r */
-    public final Level f39163r;
+    public final of1 f40409r;
 
-    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
-    /* JADX WARN: Type inference failed for: r6v0 */
-    /* JADX WARN: Type inference failed for: r6v1, types: [boolean, int] */
-    /* JADX WARN: Type inference failed for: r6v8 */
-    public le6(BufferedInputStream bufferedInputStream) {
-        xe6 m31544c;
-        char c;
-        DataInputStream dataInputStream;
+    /* renamed from: s */
+    public AnimatorSet f40410s;
+
+    /* renamed from: w */
+    public final TextView f40411w;
+
+    /* renamed from: x */
+    public final TextView f40412x;
+
+    /* renamed from: y */
+    public final TextView f40413y;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public le6(cg6 cg6Var, Context context) {
+        super(context);
+        this.f40400U = cg6Var;
+        final byte b = 0;
+        this.f40393N = false;
+        final byte b2 = 1;
+        this.f40396Q = true;
+        setOrientation(1);
+        vm5 vm5Var = new vm5(0, false, false);
+        this.f40397R = vm5Var;
+        vm5Var.f79397L = true;
+        vm5Var.f79399N = false;
+        vm5Var.f79396K = false;
+        vm5Var.f79400O = false;
+        vm5Var.f79412a = cg6Var;
+        vm5Var.f79414b = this;
+        FrameLayout frameLayout = new FrameLayout(context);
+        addView(frameLayout, zch.m34002r(78, 78, 1));
+        ca0 ca0Var = new ca0((s7e) null);
+        this.f40406f = ca0Var;
+        y90 y90Var = new y90((byte) 7, context, this);
+        this.f40405e = y90Var;
+        y90Var.setRoundRadius(AbstractC0361gm.m8796M(64.0f));
+        ca0Var.m3271f(13);
+        ca0Var.m3275j(5L, null, null, null);
+        y90Var.setImageDrawable(ca0Var);
+        frameLayout.addView(y90Var, zch.m33987c(-1.0f, -1));
+        Paint paint = new Paint(1);
+        paint.setColor(1426063360);
+        p51 p51Var = new p51((Object) this, context, (Object) paint, (byte) 14);
+        this.f40407h = p51Var;
+        frameLayout.addView(p51Var, zch.m33987c(-1.0f, -1));
+        p51Var.setOnClickListener(new View.OnClickListener(this) { // from class: ge6
+
+            /* renamed from: b */
+            public final /* synthetic */ le6 f22148b;
+
+            {
+                this.f22148b = this;
+            }
+
+            @Override // android.view.View.OnClickListener
+            public final void onClick(View view) {
+                byte b3 = b;
+                le6 le6Var = this.f22148b;
+                switch (b3) {
+                    case 0:
+                        nf1 nf1Var = le6Var.f40408n;
+                        u09 u09Var = le6Var.f40394O;
+                        le6Var.f40397R.m30220n(le6Var.f40398S != null, new ad6(le6Var, (byte) 1), new DialogInterfaceOnDismissListenerC0966k1(le6Var, (byte) 26), 0);
+                        le6Var.f40396Q = false;
+                        nf1Var.setAnimation(u09Var);
+                        u09Var.m28420I(0);
+                        u09Var.m28423L(43);
+                        nf1Var.m31481d();
+                        break;
+                    default:
+                        if (le6Var.f40400U.f8403Z.getTag() == null) {
+                            le6Var.mo2213d(false);
+                            break;
+                        }
+                        break;
+                }
+            }
+        });
+        u09 u09Var = new u09(R.raw.camera, AbstractC0361gm.m8796M(70.0f), AbstractC0361gm.m8796M(70.0f), false, null);
+        this.f40394O = u09Var;
+        this.f40395P = new u09(R.raw.camera_wait, AbstractC0361gm.m8796M(70.0f), AbstractC0361gm.m8796M(70.0f), false, null);
+        nf1 nf1Var = new nf1((byte) 5, context, this);
+        this.f40408n = nf1Var;
+        nf1Var.setScaleType(ImageView.ScaleType.CENTER);
+        nf1Var.setAnimation(u09Var);
+        nf1Var.setEnabled(false);
+        nf1Var.setClickable(false);
+        frameLayout.addView(nf1Var, zch.m33987c(-1.0f, -1));
+        nf1Var.addOnAttachStateChangeListener(new ke6(this));
+        of1 of1Var = new of1((um5) this, context, (byte) 2);
+        this.f40409r = of1Var;
+        of1Var.setSize(AbstractC0361gm.m8796M(30.0f));
+        of1Var.setProgressColor(-1);
+        frameLayout.addView(of1Var, zch.m33987c(-1.0f, -1));
+        m15495o(false);
+        TextView textView = new TextView(context);
+        this.f40387H = textView;
+        textView.setText(x96.m31732M0(2131745902, null));
+        textView.setTextSize(1, 18.0f);
+        textView.setTypeface(AbstractC0361gm.m8940o());
+        textView.setLineSpacing(AbstractC0361gm.m8796M(2.0f), 1.0f);
+        textView.setGravity(1);
+        addView(textView, zch.m34004t(-2, -2, 1, 8, 12, 8, 0));
+        TextView textView2 = new TextView(context);
+        this.f40411w = textView2;
+        textView2.setText(x96.m31732M0(2131745903, "RegisterText2"));
+        textView2.setGravity(1);
+        textView2.setTextSize(1, 14.0f);
+        textView2.setLineSpacing(AbstractC0361gm.m8796M(2.0f), 1.0f);
+        addView(textView2, zch.m34004t(-2, -2, 1, 8, 6, 8, 0));
+        FrameLayout frameLayout2 = new FrameLayout(context);
+        addView(frameLayout2, zch.m33995k(8.0f, 21.0f, 8.0f, 0.0f, -1, -2));
+        eu7 eu7Var = new eu7(context, null);
+        this.f40401a = eu7Var;
+        eu7Var.setText(x96.m31732M0(2131750612, null));
+        EditTextBoldCursor editTextBoldCursor = new EditTextBoldCursor(context);
+        this.f40403c = editTextBoldCursor;
+        editTextBoldCursor.setCursorSize(AbstractC0361gm.m8796M(20.0f));
+        editTextBoldCursor.setCursorWidth(1.5f);
+        editTextBoldCursor.setImeOptions(268435461);
+        editTextBoldCursor.setTextSize(1, 17.0f);
+        editTextBoldCursor.setMaxLines(1);
+        editTextBoldCursor.setInputType(TLObject.FLAG_13);
+        editTextBoldCursor.setOnFocusChangeListener(new View.OnFocusChangeListener(this) { // from class: he6
+
+            /* renamed from: b */
+            public final /* synthetic */ le6 f26712b;
+
+            {
+                this.f26712b = this;
+            }
+
+            @Override // android.view.View.OnFocusChangeListener
+            public final void onFocusChange(View view, boolean z) {
+                float f;
+                byte b3 = b;
+                le6 le6Var = this.f26712b;
+                switch (b3) {
+                    case 0:
+                        eu7 eu7Var2 = le6Var.f40401a;
+                        f = z ? 1.0f : 0.0f;
+                        eu7Var2.m6470b(f, f, true);
+                        break;
+                    default:
+                        eu7 eu7Var3 = le6Var.f40402b;
+                        f = z ? 1.0f : 0.0f;
+                        eu7Var3.m6470b(f, f, true);
+                        break;
+                }
+            }
+        });
+        editTextBoldCursor.setBackground(null);
+        editTextBoldCursor.setPadding(AbstractC0361gm.m8796M(16.0f), AbstractC0361gm.m8796M(16.0f), AbstractC0361gm.m8796M(16.0f), AbstractC0361gm.m8796M(16.0f));
+        eu7Var.m6472e(editTextBoldCursor);
+        eu7Var.addView(editTextBoldCursor, zch.m33989e(-1, -2, 48));
+        editTextBoldCursor.setOnEditorActionListener(new TextView.OnEditorActionListener(this) { // from class: ie6
+
+            /* renamed from: b */
+            public final /* synthetic */ le6 f30161b;
+
+            {
+                this.f30161b = this;
+            }
+
+            @Override // android.widget.TextView.OnEditorActionListener
+            public final boolean onEditorAction(TextView textView3, int i, KeyEvent keyEvent) {
+                byte b3 = b;
+                le6 le6Var = this.f30161b;
+                switch (b3) {
+                    case 0:
+                        if (i != 5) {
+                            return false;
+                        }
+                        le6Var.f40404d.requestFocus();
+                        return true;
+                    default:
+                        if (i != 6 && i != 5) {
+                            return false;
+                        }
+                        le6Var.mo2216h(null);
+                        return true;
+                }
+            }
+        });
+        eu7 eu7Var2 = new eu7(context, null);
+        this.f40402b = eu7Var2;
+        eu7Var2.setText(x96.m31732M0(2131748671, null));
+        EditTextBoldCursor editTextBoldCursor2 = new EditTextBoldCursor(context);
+        this.f40404d = editTextBoldCursor2;
+        editTextBoldCursor2.setCursorSize(AbstractC0361gm.m8796M(20.0f));
+        editTextBoldCursor2.setCursorWidth(1.5f);
+        editTextBoldCursor2.setImeOptions(268435462);
+        editTextBoldCursor2.setTextSize(1, 17.0f);
+        editTextBoldCursor2.setMaxLines(1);
+        editTextBoldCursor2.setInputType(TLObject.FLAG_13);
+        editTextBoldCursor2.setOnFocusChangeListener(new View.OnFocusChangeListener(this) { // from class: he6
+
+            /* renamed from: b */
+            public final /* synthetic */ le6 f26712b;
+
+            {
+                this.f26712b = this;
+            }
+
+            @Override // android.view.View.OnFocusChangeListener
+            public final void onFocusChange(View view, boolean z) {
+                float f;
+                byte b3 = b2;
+                le6 le6Var = this.f26712b;
+                switch (b3) {
+                    case 0:
+                        eu7 eu7Var22 = le6Var.f40401a;
+                        f = z ? 1.0f : 0.0f;
+                        eu7Var22.m6470b(f, f, true);
+                        break;
+                    default:
+                        eu7 eu7Var3 = le6Var.f40402b;
+                        f = z ? 1.0f : 0.0f;
+                        eu7Var3.m6470b(f, f, true);
+                        break;
+                }
+            }
+        });
+        editTextBoldCursor2.setBackground(null);
+        editTextBoldCursor2.setPadding(AbstractC0361gm.m8796M(16.0f), AbstractC0361gm.m8796M(16.0f), AbstractC0361gm.m8796M(16.0f), AbstractC0361gm.m8796M(16.0f));
+        eu7Var2.m6472e(editTextBoldCursor2);
+        eu7Var2.addView(editTextBoldCursor2, zch.m33989e(-1, -2, 48));
+        editTextBoldCursor2.setOnEditorActionListener(new TextView.OnEditorActionListener(this) { // from class: ie6
+
+            /* renamed from: b */
+            public final /* synthetic */ le6 f30161b;
+
+            {
+                this.f30161b = this;
+            }
+
+            @Override // android.widget.TextView.OnEditorActionListener
+            public final boolean onEditorAction(TextView textView3, int i, KeyEvent keyEvent) {
+                byte b3 = b2;
+                le6 le6Var = this.f30161b;
+                switch (b3) {
+                    case 0:
+                        if (i != 5) {
+                            return false;
+                        }
+                        le6Var.f40404d.requestFocus();
+                        return true;
+                    default:
+                        if (i != 6 && i != 5) {
+                            return false;
+                        }
+                        le6Var.mo2216h(null);
+                        return true;
+                }
+            }
+        });
+        boolean m8823R1 = AbstractC0361gm.m8823R1();
+        boolean hasFocus = editTextBoldCursor.hasFocus();
+        boolean hasFocus2 = editTextBoldCursor2.hasFocus();
+        frameLayout2.removeAllViews();
+        if (m8823R1) {
+            LinearLayout linearLayout = new LinearLayout(cg6Var.getParentActivity());
+            linearLayout.setOrientation(0);
+            eu7Var.setText(x96.m31732M0(2131750611, null));
+            eu7Var2.setText(x96.m31732M0(2131748670, null));
+            linearLayout.addView(eu7Var, zch.m33997m(1.0f, 0, -2, 0, 8, 0));
+            linearLayout.addView(eu7Var2, zch.m33997m(1.0f, 0, -2, 8, 0, 0));
+            frameLayout2.addView(linearLayout);
+            if (hasFocus) {
+                editTextBoldCursor.requestFocus();
+                AbstractC0361gm.m8785J3(editTextBoldCursor);
+            } else if (hasFocus2) {
+                editTextBoldCursor2.requestFocus();
+                AbstractC0361gm.m8785J3(editTextBoldCursor2);
+            }
+        } else {
+            eu7Var.setText(x96.m31732M0(2131750612, null));
+            eu7Var2.setText(x96.m31732M0(2131748671, null));
+            frameLayout2.addView(eu7Var, zch.m33988d(-1, -2.0f, 48, 8.0f, 0.0f, 8.0f, 0.0f));
+            frameLayout2.addView(eu7Var2, zch.m33988d(-1, -2.0f, 48, 8.0f, 82.0f, 8.0f, 0.0f));
+        }
+        TextView textView3 = new TextView(context);
+        this.f40412x = textView3;
+        textView3.setText(x96.m31732M0(2131752515, "CancelRegistration"));
+        textView3.setGravity((x96.f85302a0 ? 5 : 3) | 1);
+        textView3.setTextSize(1, 14.0f);
+        textView3.setLineSpacing(AbstractC0361gm.m8796M(2.0f), 1.0f);
+        textView3.setPadding(0, AbstractC0361gm.m8796M(24.0f), 0, 0);
+        textView3.setVisibility(8);
+        addView(textView3, zch.m34004t(-2, -2, (x96.f85302a0 ? 5 : 3) | 48, 0, 20, 0, 0));
+        textView3.setOnClickListener(new View.OnClickListener(this) { // from class: ge6
+
+            /* renamed from: b */
+            public final /* synthetic */ le6 f22148b;
+
+            {
+                this.f22148b = this;
+            }
+
+            @Override // android.view.View.OnClickListener
+            public final void onClick(View view) {
+                byte b3 = b2;
+                le6 le6Var = this.f22148b;
+                switch (b3) {
+                    case 0:
+                        nf1 nf1Var2 = le6Var.f40408n;
+                        u09 u09Var2 = le6Var.f40394O;
+                        le6Var.f40397R.m30220n(le6Var.f40398S != null, new ad6(le6Var, (byte) 1), new DialogInterfaceOnDismissListenerC0966k1(le6Var, (byte) 26), 0);
+                        le6Var.f40396Q = false;
+                        nf1Var2.setAnimation(u09Var2);
+                        u09Var2.m28420I(0);
+                        u09Var2.m28423L(43);
+                        nf1Var2.m31481d();
+                        break;
+                    default:
+                        if (le6Var.f40400U.f8403Z.getTag() == null) {
+                            le6Var.mo2213d(false);
+                            break;
+                        }
+                        break;
+                }
+            }
+        });
+        FrameLayout frameLayout3 = new FrameLayout(context);
+        addView(frameLayout3, zch.m34002r(-1, -1, 83));
+        TextView textView4 = new TextView(context);
+        this.f40413y = textView4;
+        textView4.setMovementMethod(new C0135cm((byte) 0));
+        textView4.setTextSize(1, AbstractC0361gm.m8823R1() ? 13.0f : 14.0f);
+        textView4.setLineSpacing(AbstractC0361gm.m8796M(2.0f), 1.0f);
+        textView4.setGravity(16);
+        frameLayout3.addView(textView4, zch.m33988d(-2, 56.0f, 83, 14.0f, 0.0f, 70.0f, 32.0f));
+        zl8.m34130c(textView4);
+        String m31732M0 = x96.m31732M0(2131743579, "TermsOfServiceLogin");
+        SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder(m31732M0);
+        int indexOf = m31732M0.indexOf(42);
+        int lastIndexOf = m31732M0.lastIndexOf(42);
+        if (indexOf != -1 && lastIndexOf != -1 && indexOf != lastIndexOf) {
+            spannableStringBuilder.replace(lastIndexOf, lastIndexOf + 1, (CharSequence) "");
+            spannableStringBuilder.replace(indexOf, indexOf + 1, (CharSequence) "");
+            spannableStringBuilder.setSpan(new n01(this, (byte) 9), indexOf, lastIndexOf - 1, 33);
+        }
+        textView4.setText(spannableStringBuilder);
+    }
+
+    @Override // p000.um5
+    /* renamed from: C */
+    public final boolean mo764C() {
+        return false;
+    }
+
+    @Override // p000.bka
+    /* renamed from: b */
+    public final boolean mo2212b() {
+        return true;
+    }
+
+    @Override // p000.um5
+    /* renamed from: c */
+    public final boolean mo768c() {
+        return true;
+    }
+
+    @Override // p000.bka
+    /* renamed from: d */
+    public final boolean mo2213d(boolean z) {
+        byte b = 0;
+        cg6 cg6Var = this.f40400U;
+        if (z) {
+            cg6Var.m3564L1(true, true);
+            this.f40393N = false;
+            this.f40392M = null;
+            return true;
+        }
+        AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(cg6Var.getParentActivity());
+        String m31732M0 = x96.m31732M0(2131742227, null);
+        DialogC1643ve dialogC1643ve = alertDialog$Builder.f52302a;
+        dialogC1643ve.f78612V = m31732M0;
+        dialogC1643ve.f78616X = x96.m31732M0(2131754033, "AreYouSureRegistration");
+        alertDialog$Builder.m19725g(x96.m31732M0(2131744227, "Stop"), new fe6(this, b));
+        alertDialog$Builder.m19728j(x96.m31732M0(2131751694, "Continue"), null);
+        cg6Var.showDialog(dialogC1643ve);
+        return false;
+    }
+
+    @Override // p000.bka
+    /* renamed from: e */
+    public final void mo2214e() {
+        this.f40393N = false;
+    }
+
+    @Override // p000.um5
+    public qc8 getCloseIntoObject() {
+        return null;
+    }
+
+    @Override // p000.bka
+    public String getHeaderName() {
+        return x96.m31732M0(2131742089, "YourName");
+    }
+
+    @Override // p000.um5
+    public String getInitialSearchString() {
+        return null;
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    @Override // p000.bka
+    /* renamed from: h */
+    public final void mo2216h(String str) {
+        vdd vddVar;
         int i;
-        Level level = Level.FINEST;
-        this.f39163r = level;
-        ?? r6 = 1;
-        xe6 xe6Var = new xe6(new g21((FilterInputStream) bufferedInputStream), null, "", 1 == true ? 1 : 0);
-        Logger logger = f39162s;
-        if (logger.isLoggable(level)) {
-            logger.log(level, xe6Var.toString());
+        if (this.f40393N) {
+            return;
         }
-        xe6 m31545d = xe6Var.m31545d("ftyp");
-        DataInputStream dataInputStream2 = (DataInputStream) m31545d.f86918e;
-        if (logger.isLoggable(level)) {
-            logger.log(level, m31545d.toString());
+        cg6 cg6Var = this.f40400U;
+        gyc gycVar = cg6Var.f8441y0;
+        if (gycVar != null && gycVar.popup) {
+            m15496q(true);
+            return;
         }
-        int i2 = 4;
-        byte[] bArr = new byte[4];
-        dataInputStream2.readFully(bArr);
-        String str = new String(bArr, "ISO8859_1");
-        int indexOf = str.indexOf(0);
-        String trim = (indexOf >= 0 ? str.substring(0, indexOf) : str).trim();
-        this.f17102a = trim;
-        if (trim.matches("M4V|MP4|mp42|isom")) {
-            StringBuilder sb = new StringBuilder();
-            StringBuffer stringBuffer = new StringBuffer();
-            xe6.m30542h(stringBuffer, m31545d);
-            sb.append(stringBuffer.toString());
-            sb.append(": brand=");
-            sb.append(this.f17102a);
-            sb.append(" (experimental)");
-            logger.warning(sb.toString());
-        } else if (!this.f17102a.matches("M4A|M4P")) {
-            StringBuilder sb2 = new StringBuilder();
-            StringBuffer stringBuffer2 = new StringBuffer();
-            xe6.m30542h(stringBuffer2, m31545d);
-            sb2.append(stringBuffer2.toString());
-            sb2.append(": brand=");
-            sb2.append(this.f17102a);
-            sb2.append(" (expected M4A or M4P)");
-            logger.warning(sb2.toString());
+        EditTextBoldCursor editTextBoldCursor = this.f40403c;
+        if (editTextBoldCursor.length() == 0) {
+            cg6.m3500R1(this.f40401a, true);
+            return;
         }
-        String.valueOf(dataInputStream2.readInt());
-        do {
-            m31544c = xe6Var.m31544c();
-        } while (!((String) m31544c.f86917d).matches("moov"));
-        Level level2 = this.f39163r;
-        if (logger.isLoggable(level2)) {
-            logger.log(level2, m31544c.toString());
+        this.f40393N = true;
+        boolean z = this.f40390K;
+        EditTextBoldCursor editTextBoldCursor2 = this.f40404d;
+        if (z) {
+            kdd kddVar = new kdd();
+            kddVar.first_name = editTextBoldCursor.getText().toString();
+            kddVar.last_name = editTextBoldCursor2.getText().toString();
+            vddVar = kddVar;
+        } else {
+            vdd vddVar2 = new vdd();
+            vddVar2.auto_code_entry = this.f40391L;
+            vddVar2.phone_code_hash = this.f40389J;
+            vddVar2.phone_number = this.f40388I;
+            vddVar2.first_name = editTextBoldCursor.getText().toString();
+            vddVar2.last_name = editTextBoldCursor2.getText().toString();
+            vddVar = vddVar2;
         }
-        while (m31544c.m30544j()) {
-            xe6 m31544c2 = m31544c.m31544c();
-            DataInputStream dataInputStream3 = (DataInputStream) m31544c2.f86918e;
-            String str2 = (String) m31544c2.f86917d;
-            int i3 = 2;
-            switch (str2.hashCode()) {
-                case 3363941:
-                    if (str2.equals("mvhd")) {
-                        c = 0;
-                        break;
-                    }
-                    c = 65535;
-                    break;
-                case 3568424:
-                    if (str2.equals("trak")) {
-                        c = r6;
-                        break;
-                    }
-                    c = 65535;
-                    break;
-                case 3585340:
-                    if (str2.equals("udta")) {
-                        c = 2;
-                        break;
-                    }
-                    c = 65535;
-                    break;
-                default:
-                    c = 65535;
-                    break;
+        cg6Var.m3566O1(0, true);
+        i = ((AbstractC1224e) cg6Var).currentAccount;
+        ConnectionsManager.getInstance(i).sendRequestTyped(vddVar, new ExecutorC0388hc((byte) 0), new tr4((Object) this, (byte) 16), 10);
+    }
+
+    @Override // p000.bka
+    /* renamed from: j */
+    public final void mo2218j() {
+        TextView textView = this.f40413y;
+        if (textView != null) {
+            if (this.f40400U.f8414f) {
+                textView.setAlpha(1.0f);
+            } else {
+                textView.setAlpha(0.0f);
+                textView.animate().alpha(1.0f).setDuration(200L).setStartDelay(300L).setInterpolator(AbstractC0361gm.f23027F).start();
             }
-            switch (c) {
-                case 0:
-                    if (logger.isLoggable(level2)) {
-                        logger.log(level2, m31544c2.toString());
-                    }
-                    byte readByte = dataInputStream3.readByte();
-                    m31544c2.m30548n(3);
-                    m31544c2.m30548n(readByte == r6 ? 16 : 8);
-                    int readInt = dataInputStream3.readInt();
-                    long readLong = readByte == r6 ? dataInputStream3.readLong() : dataInputStream3.readInt();
-                    if (this.f17103b == 0) {
-                        this.f17103b = (readLong * 1000) / readInt;
-                    } else if (logger.isLoggable(level2)) {
-                        dataInputStream = dataInputStream3;
-                        long j = (readLong * 1000) / readInt;
-                        if (Math.abs(this.f17103b - j) > 2) {
-                            logger.log(level2, "mvhd: duration " + this.f17103b + " -> " + j);
-                        }
-                        new BigDecimal(String.valueOf((int) dataInputStream.readShort()) + "" + String.valueOf(dataInputStream.readUnsignedShort()));
-                        new BigDecimal(String.valueOf((int) dataInputStream.readByte()) + "" + String.valueOf(dataInputStream.readUnsignedByte()));
-                        break;
-                    }
-                    dataInputStream = dataInputStream3;
-                    new BigDecimal(String.valueOf((int) dataInputStream.readShort()) + "" + String.valueOf(dataInputStream.readUnsignedShort()));
-                    new BigDecimal(String.valueOf((int) dataInputStream.readByte()) + "" + String.valueOf(dataInputStream.readUnsignedByte()));
-                case 1:
-                    if (logger.isLoggable(level2)) {
-                        logger.log(level2, m31544c2.toString());
-                    }
-                    xe6 m30545k = m31544c2.m30545k("mdia");
-                    if (logger.isLoggable(level2)) {
-                        logger.log(level2, m30545k.toString());
-                    }
-                    xe6 m31545d2 = m30545k.m31545d("mdhd");
-                    DataInputStream dataInputStream4 = (DataInputStream) m31545d2.f86918e;
-                    if (logger.isLoggable(level2)) {
-                        logger.log(level2, m31545d2.toString());
-                    }
-                    byte readByte2 = dataInputStream4.readByte();
-                    m31545d2.m30548n(3);
-                    m31545d2.m30548n(readByte2 == r6 ? 16 : 8);
-                    int readInt2 = dataInputStream4.readInt();
-                    long readLong2 = readByte2 == r6 ? dataInputStream4.readLong() : dataInputStream4.readInt();
-                    if (this.f17103b == 0) {
-                        this.f17103b = (readLong2 * 1000) / readInt2;
-                        break;
-                    } else if (logger.isLoggable(level2)) {
-                        long j2 = (readLong2 * 1000) / readInt2;
-                        if (Math.abs(this.f17103b - j2) > 2) {
-                            logger.log(level2, "mdhd: duration " + this.f17103b + " -> " + j2);
-                            break;
-                        } else {
-                            break;
-                        }
-                    } else {
-                        break;
-                    }
-                case 2:
-                    if (logger.isLoggable(level2)) {
-                        logger.log(level2, m31544c2.toString());
-                    }
-                    while (true) {
-                        if (m31544c2.m30544j()) {
-                            xe6 m31544c3 = m31544c2.m31544c();
-                            if ("meta".equals((String) m31544c3.f86917d)) {
-                                if (logger.isLoggable(level2)) {
-                                    logger.log(level2, m31544c3.toString());
-                                }
-                                m31544c3.m30548n(i2);
-                                while (true) {
-                                    if (m31544c3.m30544j()) {
-                                        xe6 m31544c4 = m31544c3.m31544c();
-                                        if ("ilst".equals((String) m31544c4.f86917d)) {
-                                            if (logger.isLoggable(level2)) {
-                                                logger.log(level2, m31544c4.toString());
-                                            }
-                                            while (m31544c4.m30544j()) {
-                                                xe6 m31544c5 = m31544c4.m31544c();
-                                                if (logger.isLoggable(level2)) {
-                                                    logger.log(level2, m31544c5.toString());
-                                                }
-                                                if (m31544c5.m30543i() != 0) {
-                                                    xe6 m30545k2 = m31544c5.m30545k("data");
-                                                    DataInputStream dataInputStream5 = (DataInputStream) m30545k2.f86918e;
-                                                    if (logger.isLoggable(level2)) {
-                                                        logger.log(level2, m30545k2.toString());
-                                                    }
-                                                    m30545k2.m30548n(i2);
-                                                    m30545k2.m30548n(i2);
-                                                    String str3 = (String) ((ye6) m30545k2.f86916c).f86917d;
-                                                    switch (str3.hashCode()) {
-                                                        case 2954818:
-                                                            if (str3.equals("aART")) {
-                                                                i = 0;
-                                                                break;
-                                                            }
-                                                            i = -1;
-                                                            break;
-                                                        case 3059752:
-                                                            if (str3.equals("covr")) {
-                                                                i = r6;
-                                                                break;
-                                                            }
-                                                            i = -1;
-                                                            break;
-                                                        case 3060304:
-                                                            if (str3.equals("cpil")) {
-                                                                i = i3;
-                                                                break;
-                                                            }
-                                                            i = -1;
-                                                            break;
-                                                        case 3060591:
-                                                            if (str3.equals("cprt")) {
-                                                                i = 3;
-                                                                break;
-                                                            }
-                                                            i = -1;
-                                                            break;
-                                                        case 3083677:
-                                                            if (str3.equals("disk")) {
-                                                                i = i2;
-                                                                break;
-                                                            }
-                                                            i = -1;
-                                                            break;
-                                                        case 3177818:
-                                                            if (str3.equals("gnre")) {
-                                                                i = 5;
-                                                                break;
-                                                            }
-                                                            i = -1;
-                                                            break;
-                                                        case 3511163:
-                                                            if (str3.equals("rtng")) {
-                                                                i = 6;
-                                                                break;
-                                                            }
-                                                            i = -1;
-                                                            break;
-                                                        case 3564088:
-                                                            if (str3.equals("tmpo")) {
-                                                                i = 7;
-                                                                break;
-                                                            }
-                                                            i = -1;
-                                                            break;
-                                                        case 3568737:
-                                                            if (str3.equals("trkn")) {
-                                                                i = 8;
-                                                                break;
-                                                            }
-                                                            i = -1;
-                                                            break;
-                                                        case 5099770:
-                                                            if (str3.equals("©ART")) {
-                                                                i = 9;
-                                                                break;
-                                                            }
-                                                            i = -1;
-                                                            break;
-                                                        case 5131342:
-                                                            if (str3.equals("©alb")) {
-                                                                i = 10;
-                                                                break;
-                                                            }
-                                                            i = -1;
-                                                            break;
-                                                        case 5133313:
-                                                            if (str3.equals("©cmt")) {
-                                                                i = 11;
-                                                                break;
-                                                            }
-                                                            i = -1;
-                                                            break;
-                                                        case 5133368:
-                                                            if (str3.equals("©com")) {
-                                                                i = 12;
-                                                                break;
-                                                            }
-                                                            i = -1;
-                                                            break;
-                                                        case 5133411:
-                                                            if (str3.equals("©cpy")) {
-                                                                i = 13;
-                                                                break;
-                                                            }
-                                                            i = -1;
-                                                            break;
-                                                        case 5133907:
-                                                            if (str3.equals("©day")) {
-                                                                i = 14;
-                                                                break;
-                                                            }
-                                                            i = -1;
-                                                            break;
-                                                        case 5136903:
-                                                            if (str3.equals("©gen")) {
-                                                                i = 15;
-                                                                break;
-                                                            }
-                                                            i = -1;
-                                                            break;
-                                                        case 5137308:
-                                                            if (str3.equals("©grp")) {
-                                                                i = 16;
-                                                                break;
-                                                            }
-                                                            i = -1;
-                                                            break;
-                                                        case 5142332:
-                                                            if (str3.equals("©lyr")) {
-                                                                i = 17;
-                                                                break;
-                                                            }
-                                                            i = -1;
-                                                            break;
-                                                        case 5143505:
-                                                            if (str3.equals("©nam")) {
-                                                                i = 18;
-                                                                break;
-                                                            }
-                                                            i = -1;
-                                                            break;
-                                                        case 5152688:
-                                                            if (str3.equals("©wrt")) {
-                                                                i = 19;
-                                                                break;
-                                                            }
-                                                            i = -1;
-                                                            break;
-                                                        default:
-                                                            i = -1;
-                                                            break;
-                                                    }
-                                                    switch (i) {
-                                                        case 0:
-                                                            this.f17106e = m30545k2.m30547m();
-                                                            break;
-                                                        case 1:
-                                                            try {
-                                                                int m30543i = (int) m30545k2.m30543i();
-                                                                byte[] bArr2 = new byte[m30543i];
-                                                                dataInputStream5.readFully(bArr2);
-                                                                BitmapFactory.Options options = new BitmapFactory.Options();
-                                                                options.inJustDecodeBounds = r6;
-                                                                options.inSampleSize = r6;
-                                                                BitmapFactory.decodeByteArray(bArr2, 0, m30543i, options);
-                                                                int i4 = options.outWidth;
-                                                                if (i4 > 800 || options.outHeight > 800) {
-                                                                    for (int max = Math.max(i4, options.outHeight); max > 800; max /= 2) {
-                                                                        options.inSampleSize <<= r6;
-                                                                    }
-                                                                }
-                                                                options.inJustDecodeBounds = false;
-                                                                Bitmap decodeByteArray = BitmapFactory.decodeByteArray(bArr2, 0, m30543i, options);
-                                                                this.f17116o = decodeByteArray;
-                                                                if (decodeByteArray != null) {
-                                                                    float max2 = Math.max(decodeByteArray.getWidth(), this.f17116o.getHeight()) / 120.0f;
-                                                                    Bitmap bitmap = this.f17116o;
-                                                                    if (max2 > 0.0f) {
-                                                                        bitmap = Bitmap.createScaledBitmap(bitmap, (int) (bitmap.getWidth() / max2), (int) (this.f17116o.getHeight() / max2), r6);
-                                                                        this.f17117p = bitmap;
-                                                                    } else {
-                                                                        this.f17117p = bitmap;
-                                                                    }
-                                                                    if (bitmap == null) {
-                                                                        this.f17117p = this.f17116o;
-                                                                        break;
-                                                                    }
-                                                                }
-                                                            } catch (Exception e) {
-                                                                e.printStackTrace();
-                                                                break;
-                                                            }
-                                                            break;
-                                                        case 2:
-                                                            dataInputStream5.readBoolean();
-                                                            break;
-                                                        case 3:
-                                                        case 13:
-                                                            String str4 = this.f17113l;
-                                                            if (str4 == null || str4.trim().length() == 0) {
-                                                                this.f17113l = m30545k2.m30547m();
-                                                                break;
-                                                            }
-                                                            break;
-                                                        case 4:
-                                                            m30545k2.m30548n(i3);
-                                                            this.f17112k = dataInputStream5.readShort();
-                                                            m30545k2.m30546l();
-                                                            break;
-                                                        case 5:
-                                                            String str5 = this.f17109h;
-                                                            if (str5 == null || str5.trim().length() == 0) {
-                                                                if (m30545k2.m30543i() == 2) {
-                                                                    int m30571b = xf4.m30571b(dataInputStream5.readShort() - r6);
-                                                                    if (m30571b != 0) {
-                                                                        this.f17109h = xf4.m30573d(m30571b);
-                                                                        break;
-                                                                    }
-                                                                } else {
-                                                                    this.f17109h = m30545k2.m30547m();
-                                                                    break;
-                                                                }
-                                                            }
-                                                            break;
-                                                        case 6:
-                                                            dataInputStream5.readByte();
-                                                            break;
-                                                        case 7:
-                                                            m30545k2.m30546l();
-                                                            break;
-                                                        case 8:
-                                                            m30545k2.m30548n(i3);
-                                                            this.f17111j = dataInputStream5.readShort();
-                                                            m30545k2.m30546l();
-                                                            break;
-                                                        case 9:
-                                                            this.f17105d = m30545k2.m30547m();
-                                                            break;
-                                                        case 10:
-                                                            this.f17107f = m30545k2.m30547m();
-                                                            break;
-                                                        case 11:
-                                                            this.f17110i = m30545k2.m30547m();
-                                                            break;
-                                                        case 12:
-                                                        case 19:
-                                                            String str6 = this.f17114m;
-                                                            if (str6 == null || str6.trim().length() == 0) {
-                                                                this.f17114m = m30545k2.m30547m();
-                                                                break;
-                                                            }
-                                                            break;
-                                                        case 14:
-                                                            String trim2 = m30545k2.m30547m().trim();
-                                                            if (trim2.length() >= i2) {
-                                                                try {
-                                                                    this.f17108g = Short.valueOf(trim2.substring(0, i2)).shortValue();
-                                                                    break;
-                                                                } catch (NumberFormatException unused) {
-                                                                    break;
-                                                                }
-                                                            }
-                                                            break;
-                                                        case 15:
-                                                            String str7 = this.f17109h;
-                                                            if (str7 == null || str7.trim().length() == 0) {
-                                                                this.f17109h = m30545k2.m30547m();
-                                                                break;
-                                                            }
-                                                            break;
-                                                        case 16:
-                                                            m30545k2.m30547m();
-                                                            break;
-                                                        case 17:
-                                                            this.f17115n = m30545k2.m30547m();
-                                                            break;
-                                                        case 18:
-                                                            this.f17104c = m30545k2.m30547m();
-                                                            break;
-                                                    }
-                                                    i2 = 4;
-                                                    i3 = 2;
-                                                } else if (logger.isLoggable(level2)) {
-                                                    StringBuilder sb3 = new StringBuilder();
-                                                    StringBuffer stringBuffer3 = new StringBuffer();
-                                                    xe6.m30542h(stringBuffer3, m31544c5);
-                                                    sb3.append(stringBuffer3.toString());
-                                                    sb3.append(": contains no value");
-                                                    logger.log(level2, sb3.toString());
-                                                }
-                                            }
-                                            break;
-                                        }
-                                    }
-                                }
-                            }
-                        }
-                    }
-                    break;
-            }
-            r6 = 1;
-            i2 = 4;
         }
+        EditTextBoldCursor editTextBoldCursor = this.f40403c;
+        if (editTextBoldCursor != null) {
+            editTextBoldCursor.requestFocus();
+            editTextBoldCursor.setSelection(editTextBoldCursor.length());
+            AbstractC0361gm.m8785J3(editTextBoldCursor);
+        }
+        AbstractC0361gm.m8914i3(new ad6(this, (byte) 3), cg6.f8378G0);
+    }
+
+    @Override // p000.bka
+    /* renamed from: k */
+    public final void mo2219k(Bundle bundle) {
+        byte[] decode;
+        Bundle bundle2 = bundle.getBundle("registerview_params");
+        this.f40392M = bundle2;
+        if (bundle2 != null) {
+            mo2221m(bundle2, true);
+        }
+        try {
+            String string = bundle.getString("terms");
+            if (string != null && (decode = Base64.decode(string, 0)) != null) {
+                SerializedData serializedData = new SerializedData(decode);
+                this.f40400U.f8441y0 = gyc.m9383a(serializedData, serializedData.readInt32(false), false);
+                serializedData.cleanup();
+            }
+        } catch (Exception e) {
+            u94.m28732g(e);
+        }
+        String string2 = bundle.getString("registerview_first");
+        if (string2 != null) {
+            this.f40403c.setText(string2);
+        }
+        String string3 = bundle.getString("registerview_last");
+        if (string3 != null) {
+            this.f40404d.setText(string3);
+        }
+    }
+
+    @Override // p000.bka
+    /* renamed from: l */
+    public final void mo2220l(Bundle bundle) {
+        String obj = this.f40403c.getText().toString();
+        if (obj.length() != 0) {
+            bundle.putString("registerview_first", obj);
+        }
+        String obj2 = this.f40404d.getText().toString();
+        if (obj2.length() != 0) {
+            bundle.putString("registerview_last", obj2);
+        }
+        cg6 cg6Var = this.f40400U;
+        gyc gycVar = cg6Var.f8441y0;
+        if (gycVar != null) {
+            SerializedData serializedData = new SerializedData(gycVar.getObjectSize());
+            cg6Var.f8441y0.serializeToStream(serializedData);
+            bundle.putString("terms", Base64.encodeToString(serializedData.toByteArray(), 0));
+            serializedData.cleanup();
+        }
+        Bundle bundle2 = this.f40392M;
+        if (bundle2 != null) {
+            bundle.putBundle("registerview_params", bundle2);
+        }
+    }
+
+    @Override // p000.bka
+    /* renamed from: m */
+    public final void mo2221m(Bundle bundle, boolean z) {
+        if (bundle == null) {
+            return;
+        }
+        this.f40403c.setText("");
+        this.f40404d.setText("");
+        this.f40388I = bundle.getString("phoneFormated");
+        this.f40389J = bundle.getString("phoneHash");
+        this.f40390K = bundle.getBoolean("fromFirebasePhoneNumberVerification");
+        this.f40391L = bundle.getBoolean("autoCodeEntry");
+        this.f40392M = bundle;
+    }
+
+    /* renamed from: n */
+    public final void m15494n() {
+        this.f40413y.animate().alpha(0.0f).setDuration(150L).setStartDelay(0L).setInterpolator(AbstractC0361gm.f23028G).start();
+    }
+
+    /* renamed from: o */
+    public final void m15495o(boolean z) {
+        nf1 nf1Var = this.f40408n;
+        if (nf1Var == null) {
+            return;
+        }
+        AnimatorSet animatorSet = this.f40410s;
+        if (animatorSet != null) {
+            animatorSet.cancel();
+            this.f40410s = null;
+        }
+        of1 of1Var = this.f40409r;
+        if (!z) {
+            nf1Var.setAlpha(1.0f);
+            nf1Var.setVisibility(0);
+            of1Var.setAlpha(0.0f);
+            of1Var.setVisibility(4);
+            return;
+        }
+        this.f40410s = new AnimatorSet();
+        nf1Var.setVisibility(0);
+        AnimatorSet animatorSet2 = this.f40410s;
+        Property property = View.ALPHA;
+        animatorSet2.playTogether(ObjectAnimator.ofFloat(nf1Var, (Property<nf1, Float>) property, 1.0f), ObjectAnimator.ofFloat(of1Var, (Property<of1, Float>) property, 0.0f));
+        this.f40410s.setDuration(180L);
+        this.f40410s.addListener(new sb4((Object) this, (byte) 25));
+        this.f40410s.start();
+    }
+
+    @Override // p000.um5
+    /* renamed from: p */
+    public final void mo769p(gsb gsbVar, gsb gsbVar2, double d, String str, TLRPC.PhotoSize photoSize, TLRPC.PhotoSize photoSize2, boolean z, TLRPC.VideoSize videoSize) {
+        AbstractC0361gm.m8909h3(new vr5(this, photoSize2, photoSize, (byte) 27));
+    }
+
+    /* renamed from: q */
+    public final void m15496q(boolean z) {
+        cg6 cg6Var = this.f40400U;
+        if (cg6Var.f8441y0 == null) {
+            return;
+        }
+        AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(cg6Var.getParentActivity());
+        String m31732M0 = x96.m31732M0(2131743580, "TermsOfService");
+        DialogC1643ve dialogC1643ve = alertDialog$Builder.f52302a;
+        dialogC1643ve.f78612V = m31732M0;
+        if (z) {
+            alertDialog$Builder.m19728j(x96.m31732M0(2131754712, "Accept"), new fe6(this, (byte) 1));
+            alertDialog$Builder.m19725g(x96.m31732M0(2131751527, "Decline"), new fe6(this, (byte) 2));
+        } else {
+            alertDialog$Builder.m19728j(x96.m31732M0(2131747396, "OK"), null);
+        }
+        SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder(cg6Var.f8441y0.text);
+        h27.m9693b(spannableStringBuilder, cg6Var.f8441y0.entities, false, false, false, false, 0);
+        dialogC1643ve.f78616X = spannableStringBuilder;
+        cg6Var.showDialog(dialogC1643ve);
+    }
+
+    @Override // p000.bka
+    public final void updateColors() {
+        this.f40406f.invalidateSelf();
+        int i = w7e.f80937A6;
+        this.f40387H.setTextColor(w7e.m30898v0(null, i, false));
+        int i2 = w7e.f82088x6;
+        this.f40411w.setTextColor(w7e.m30898v0(null, i2, false));
+        int m30898v0 = w7e.m30898v0(null, i, false);
+        EditTextBoldCursor editTextBoldCursor = this.f40403c;
+        editTextBoldCursor.setTextColor(m30898v0);
+        int i3 = w7e.f81657f6;
+        editTextBoldCursor.setCursorColor(w7e.m30898v0(null, i3, false));
+        int m30898v02 = w7e.m30898v0(null, i, false);
+        EditTextBoldCursor editTextBoldCursor2 = this.f40404d;
+        editTextBoldCursor2.setTextColor(m30898v02);
+        editTextBoldCursor2.setCursorColor(w7e.m30898v0(null, i3, false));
+        this.f40412x.setTextColor(w7e.m30898v0(null, w7e.f81776k6, false));
+        int m30898v03 = w7e.m30898v0(null, i2, false);
+        TextView textView = this.f40413y;
+        textView.setTextColor(m30898v03);
+        textView.setLinkTextColor(w7e.m30898v0(null, w7e.f81008D6, false));
+        this.f40401a.m6473f();
+        this.f40402b.m6473f();
+    }
+
+    @Override // p000.um5
+    /* renamed from: b0 */
+    public final void mo767b0() {
+    }
+
+    @Override // p000.um5
+    /* renamed from: N */
+    public final void mo765N(float f) {
+    }
+
+    @Override // p000.um5
+    /* renamed from: V */
+    public final void mo766V(boolean z, boolean z2) {
     }
 }

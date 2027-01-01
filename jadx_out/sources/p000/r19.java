@@ -1,86 +1,256 @@
 package p000;
 
 import android.content.Context;
-import android.graphics.Canvas;
-import android.view.View;
-import android.widget.FrameLayout;
-import android.widget.TextView;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import android.content.pm.PackageManager;
+import android.content.res.AssetFileDescriptor;
+import android.content.res.Resources;
+import android.net.Uri;
+import android.text.TextUtils;
+import java.io.EOFException;
+import java.io.FileInputStream;
+import java.io.IOException;
+import java.nio.channels.FileChannel;
+import java.util.List;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class r19 extends FrameLayout {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class r19 extends zd0 {
 
     /* renamed from: a */
-    public final C0023am f61949a;
+    public final Context f64489a;
 
     /* renamed from: b */
-    public final /* synthetic */ s19 f61950b;
+    public f33 f64490b;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public r19(s19 s19Var, Context context) {
-        super(context);
-        this.f61950b = s19Var;
-        TextView textView = new TextView(context);
-        textView.setTextSize(1, 16.0f);
-        elb.m6694W(textView, gkb.f23207G6, s19Var.getResourceProvider());
-        textView.setText(s76.m24195M0(2131751308, null));
-        addView(textView, ame.m1237d(-1, -2.0f, 23, 20.0f, 0.0f, 48.0f, 0.0f));
-        this.f61949a = new C0023am(AbstractC1097nl.m16645M(24.0f), this);
+    /* renamed from: c */
+    public AssetFileDescriptor f64491c;
+
+    /* renamed from: d */
+    public FileInputStream f64492d;
+
+    /* renamed from: e */
+    public long f64493e;
+
+    /* renamed from: f */
+    public boolean f64494f;
+
+    public r19(Context context) {
+        super(false);
+        this.f64489a = context.getApplicationContext();
     }
 
-    /* renamed from: a */
-    public final void m23199a(boolean z) {
-        int i;
-        int i2;
-        s19 s19Var = this.f61950b;
-        i = ((AbstractC1227e) s19Var).currentAccount;
-        String m10925S = ho6.m10857d0(i).m10925S();
-        C0023am c0023am = this.f61949a;
-        if (m10925S != null && m10925S.startsWith("animated_")) {
+    @Deprecated
+    public static Uri buildRawResourceUri(int i) {
+        return Uri.parse("rawresource:///" + i);
+    }
+
+    @Override // p000.z23
+    public final void close() {
+        this.f64490b = null;
+        try {
             try {
-                c0023am.m1188j(Long.parseLong(m10925S.substring(9)), z);
-                return;
-            } catch (Exception unused) {
+                FileInputStream fileInputStream = this.f64492d;
+                if (fileInputStream != null) {
+                    fileInputStream.close();
+                }
+                this.f64492d = null;
+                try {
+                    try {
+                        AssetFileDescriptor assetFileDescriptor = this.f64491c;
+                        if (assetFileDescriptor != null) {
+                            assetFileDescriptor.close();
+                        }
+                    } catch (IOException e) {
+                        throw new q19(null, e, 2000);
+                    }
+                } finally {
+                    this.f64491c = null;
+                    if (this.f64494f) {
+                        this.f64494f = false;
+                        transferEnded();
+                    }
+                }
+            } catch (IOException e2) {
+                throw new q19(null, e2, 2000);
+            }
+        } catch (Throwable th) {
+            this.f64492d = null;
+            try {
+                try {
+                    AssetFileDescriptor assetFileDescriptor2 = this.f64491c;
+                    if (assetFileDescriptor2 != null) {
+                        assetFileDescriptor2.close();
+                    }
+                    this.f64491c = null;
+                    if (this.f64494f) {
+                        this.f64494f = false;
+                        transferEnded();
+                    }
+                    throw th;
+                } catch (IOException e3) {
+                    throw new q19(null, e3, 2000);
+                }
+            } finally {
+                this.f64491c = null;
+                if (this.f64494f) {
+                    this.f64494f = false;
+                    transferEnded();
+                }
             }
         }
-        i2 = ((AbstractC1227e) s19Var).currentAccount;
-        TLRPC.TL_availableReaction tL_availableReaction = (TLRPC.TL_availableReaction) ho6.m10857d0(i2).f27776r.get(m10925S);
-        if (tL_availableReaction != null) {
-            c0023am.m1187i(tL_availableReaction.static_icon, z);
+    }
+
+    @Override // p000.z23
+    public final Uri getUri() {
+        f33 f33Var = this.f64490b;
+        if (f33Var != null) {
+            return f33Var.f17104a;
+        }
+        return null;
+    }
+
+    @Override // p000.z23
+    public final long open(f33 f33Var) {
+        Resources resourcesForApplication;
+        int parseInt;
+        int i;
+        Resources resources;
+        long j;
+        this.f64490b = f33Var;
+        transferInitializing(f33Var);
+        Uri uri = f33Var.f17104a;
+        long j2 = f33Var.f17109f;
+        long j3 = f33Var.f17108e;
+        Uri normalizeScheme = uri.normalizeScheme();
+        boolean equals = TextUtils.equals("rawresource", normalizeScheme.getScheme());
+        Context context = this.f64489a;
+        if (equals) {
+            resources = context.getResources();
+            List<String> pathSegments = normalizeScheme.getPathSegments();
+            if (pathSegments.size() != 1) {
+                throw new q19("rawresource:// URI must have exactly one path element, found " + pathSegments.size(), null, 2000);
+            }
+            try {
+                i = Integer.parseInt(pathSegments.get(0));
+            } catch (NumberFormatException unused) {
+                throw new q19("Resource identifier must be an integer.", null, 1004);
+            }
+        } else {
+            if (!TextUtils.equals("android.resource", normalizeScheme.getScheme())) {
+                throw new q19("Unsupported URI scheme (" + normalizeScheme.getScheme() + "). Only android.resource is supported.", null, 1004);
+            }
+            String path = normalizeScheme.getPath();
+            path.getClass();
+            if (path.startsWith("/")) {
+                path = path.substring(1);
+            }
+            String packageName = TextUtils.isEmpty(normalizeScheme.getHost()) ? context.getPackageName() : normalizeScheme.getHost();
+            if (packageName.equals(context.getPackageName())) {
+                resourcesForApplication = context.getResources();
+            } else {
+                try {
+                    resourcesForApplication = context.getPackageManager().getResourcesForApplication(packageName);
+                } catch (PackageManager.NameNotFoundException e) {
+                    throw new q19("Package in android.resource:// URI not found. Check http://g.co/dev/packagevisibility.", e, 2005);
+                }
+            }
+            if (path.matches("\\d+")) {
+                try {
+                    parseInt = Integer.parseInt(path);
+                } catch (NumberFormatException unused2) {
+                    throw new q19("Resource identifier must be an integer.", null, 1004);
+                }
+            } else {
+                parseInt = resourcesForApplication.getIdentifier(fk6.m7175o(packageName, ":", path), "raw", null);
+                if (parseInt == 0) {
+                    throw new q19("Resource not found.", null, 2005);
+                }
+            }
+            i = parseInt;
+            resources = resourcesForApplication;
+        }
+        try {
+            AssetFileDescriptor openRawResourceFd = resources.openRawResourceFd(i);
+            if (openRawResourceFd == null) {
+                throw new q19("Resource is compressed: " + normalizeScheme, null, 2000);
+            }
+            this.f64491c = openRawResourceFd;
+            long length = openRawResourceFd.getLength();
+            FileInputStream fileInputStream = new FileInputStream(this.f64491c.getFileDescriptor());
+            this.f64492d = fileInputStream;
+            try {
+                if (length != -1 && j3 > length) {
+                    throw new q19(null, null, 2008);
+                }
+                long startOffset = this.f64491c.getStartOffset();
+                long skip = fileInputStream.skip(startOffset + j3) - startOffset;
+                if (skip != j3) {
+                    throw new q19(null, null, 2008);
+                }
+                if (length == -1) {
+                    FileChannel channel = fileInputStream.getChannel();
+                    if (channel.size() == 0) {
+                        this.f64493e = -1L;
+                        j = -1;
+                    } else {
+                        j = channel.size() - channel.position();
+                        this.f64493e = j;
+                        if (j < 0) {
+                            throw new q19(null, null, 2008);
+                        }
+                    }
+                } else {
+                    j = length - skip;
+                    this.f64493e = j;
+                    if (j < 0) {
+                        throw new c33(2008);
+                    }
+                }
+                if (j2 != -1) {
+                    this.f64493e = j == -1 ? j2 : Math.min(j, j2);
+                }
+                this.f64494f = true;
+                transferStarted(f33Var);
+                return j2 != -1 ? j2 : this.f64493e;
+            } catch (q19 e2) {
+                throw e2;
+            } catch (IOException e3) {
+                throw new q19(null, e3, 2000);
+            }
+        } catch (Resources.NotFoundException e4) {
+            throw new q19(null, e4, 2005);
         }
     }
 
-    /* renamed from: b */
-    public final void m23200b() {
-        int width = getWidth();
-        C0023am c0023am = this.f61949a;
-        c0023am.setBounds((width - c0023am.f2334s) - AbstractC1097nl.m16645M(21.0f), (getHeight() - c0023am.f2334s) / 2, getWidth() - AbstractC1097nl.m16645M(21.0f), (getHeight() + c0023am.f2334s) / 2);
-    }
-
-    @Override // android.view.ViewGroup, android.view.View
-    public final void dispatchDraw(Canvas canvas) {
-        super.dispatchDraw(canvas);
-        m23200b();
-        this.f61949a.draw(canvas);
-    }
-
-    @Override // android.view.ViewGroup, android.view.View
-    public final void onAttachedToWindow() {
-        super.onAttachedToWindow();
-        this.f61949a.m1179a();
-    }
-
-    @Override // android.view.ViewGroup, android.view.View
-    public final void onDetachedFromWindow() {
-        super.onDetachedFromWindow();
-        this.f61949a.m1180b();
-    }
-
-    @Override // android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(50.0f), TLObject.FLAG_30));
+    @Override // p000.r23
+    public final int read(byte[] bArr, int i, int i2) {
+        if (i2 == 0) {
+            return 0;
+        }
+        long j = this.f64493e;
+        if (j != 0) {
+            if (j != -1) {
+                try {
+                    i2 = (int) Math.min(j, i2);
+                } catch (IOException e) {
+                    throw new q19(null, e, 2000);
+                }
+            }
+            FileInputStream fileInputStream = this.f64492d;
+            String str = jwe.f35409a;
+            int read = fileInputStream.read(bArr, i, i2);
+            long j2 = this.f64493e;
+            if (read != -1) {
+                if (j2 != -1) {
+                    this.f64493e = j2 - read;
+                }
+                bytesTransferred(read);
+                return read;
+            }
+            if (j2 != -1) {
+                throw new q19("End of stream reached having not read sufficient data.", new EOFException(), 2000);
+            }
+        }
+        return -1;
     }
 }

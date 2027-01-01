@@ -1,27 +1,50 @@
 package p000;
 
-import android.os.Bundle;
-import android.os.Parcel;
-import android.os.Parcelable;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class q24 extends AbstractC0005a4 {
-    public static final Parcelable.Creator<q24> CREATOR = new d01((byte) 17);
+public interface q24 {
+    /* renamed from: A */
+    boolean mo4023A(String str, byte[] bArr);
 
-    /* renamed from: a */
-    public final Bundle f58770a;
+    /* renamed from: b */
+    Map mo4024b(byte[] bArr);
 
-    public q24(Bundle bundle) {
-        bundle.getClass();
-        this.f58770a = bundle;
-    }
+    /* renamed from: d */
+    p24 mo4025d();
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        parcel.getClass();
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29772b(parcel, 1, this.f58770a);
-        wse.m29789s(parcel, m29788r);
-    }
+    /* renamed from: e */
+    ap4 mo4026e(byte[] bArr);
+
+    /* renamed from: g */
+    byte[] mo4027g();
+
+    /* renamed from: h */
+    void mo4028h(byte[] bArr, byte[] bArr2);
+
+    /* renamed from: i */
+    void mo4029i(byte[] bArr);
+
+    /* renamed from: k */
+    byte[] mo4030k(byte[] bArr, byte[] bArr2);
+
+    /* renamed from: l */
+    void mo4031l(qz4 qz4Var);
+
+    /* renamed from: n */
+    void mo4032n(byte[] bArr);
+
+    void release();
+
+    /* renamed from: u */
+    o24 mo4033u(byte[] bArr, List list, int i, HashMap hashMap);
+
+    /* renamed from: w */
+    int mo4034w();
+
+    /* renamed from: y */
+    void mo4035y(byte[] bArr, wf8 wf8Var);
 }

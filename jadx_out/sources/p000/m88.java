@@ -1,64 +1,75 @@
 package p000;
 
-import android.graphics.drawable.Drawable;
-import org.telegram.p006ui.PhotoViewer;
+import android.view.KeyEvent;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class m88 implements a68 {
+public final /* synthetic */ class m88 implements InterfaceC1090ne, InterfaceC0985kk, e59, InterfaceC0421i8 {
 
     /* renamed from: a */
-    public final /* synthetic */ PhotoViewer f41562a;
-
-    public /* synthetic */ m88(PhotoViewer photoViewer) {
-        this.f41562a = photoViewer;
-    }
-
-    /* renamed from: a */
-    public final void m15382a() {
-        d4b d4bVar;
-        Drawable[] drawableArr = PhotoViewer.f52791e9;
-        PhotoViewer photoViewer = this.f41562a;
-        if (photoViewer.f53209p7 == null) {
-            return;
-        }
-        qbc qbcVar = photoViewer.f53172l7;
-        boolean z = false;
-        boolean z2 = (qbcVar == null || (d4bVar = qbcVar.f59464b) == null || d4bVar.f11385f == null) ? false : true;
-        if (z2 && qbcVar.f59466d) {
-            z = true;
-        }
-        photoViewer.f53202p0.m23344Q(zk7.f90555I1, z2);
-        photoViewer.f53218q7.m31296a(z, true);
-        photoViewer.f53209p7.setSubtext(s76.m24195M0(z ? 2131743116 : 2131743117, null));
-    }
+    public final /* synthetic */ byte f42808a;
 
     /* renamed from: b */
-    public final void m15383b(boolean z) {
-        boolean z2 = !z;
-        Drawable[] drawableArr = PhotoViewer.f52791e9;
-        PhotoViewer photoViewer = this.f41562a;
-        if (photoViewer.f53016W0.isClickable() != z2) {
-            photoViewer.f53016W0.setClickable(z2);
-            photoViewer.f53016W0.setVisibility(0);
-            photoViewer.f53016W0.clearAnimation();
-            photoViewer.f53016W0.animate().alpha(!z ? 1.0f : 0.0f).setInterpolator(d03.f10808f).setDuration(150L).withEndAction(new i18((byte) 1, (Object) photoViewer, z2));
+    public final /* synthetic */ s88 f42809b;
+
+    public /* synthetic */ m88(s88 s88Var, byte b) {
+        this.f42808a = b;
+        this.f42809b = s88Var;
+    }
+
+    @Override // p000.e59
+    /* renamed from: f */
+    public final boolean mo152f(int i, View view) {
+        s88 s88Var = this.f42809b;
+        if (s88Var.f68705c0) {
+            s88Var.m26779n0(view, s88Var.f68687N.f86316e.get(i));
+            return true;
+        }
+        if (!(view instanceof n78)) {
+            return false;
+        }
+        s69 s69Var = s88Var.f68699Z;
+        boolean z = !((n78) view).m17439d();
+        s88Var.f68703b0 = z;
+        s69Var.m26740d(i, view, z);
+        return false;
+    }
+
+    @Override // p000.InterfaceC0421i8
+    /* renamed from: q */
+    public final void mo3212q(KeyEvent keyEvent) {
+        s88 s88Var;
+        C0973k8 c0973k8;
+        if (keyEvent.getKeyCode() == 4 && keyEvent.getRepeatCount() == 0 && (c0973k8 = (s88Var = this.f42809b).f68724q0) != null && c0973k8.isShowing()) {
+            s88Var.f68724q0.mo14191d(true);
         }
     }
 
-    /* renamed from: c */
-    public final void m15384c() {
-        PhotoViewer photoViewer = this.f41562a;
-        obc obcVar = photoViewer.f52858G2;
-        if (obcVar == null) {
-            return;
+    @Override // p000.InterfaceC1090ne
+    /* renamed from: u */
+    public final void mo188u(DialogC1643ve dialogC1643ve, int i) {
+        s88 s88Var = this.f42809b;
+        r88 r88Var = s88Var.f68735x0;
+        if (r88Var != null) {
+            r88Var.mo5123k();
+        } else {
+            s88Var.m26776j0();
         }
-        obcVar.mo17411o0((long) (obcVar.m17396U() * photoViewer.f52825C8));
-        photoViewer.f52858G2.mo17404f0();
-        photoViewer.f53043Y7.setProgress(photoViewer.f52825C8);
-        photoViewer.m19781m();
-        my7 my7Var = new my7(this, (byte) 19);
-        photoViewer.f52878I2 = my7Var;
-        AbstractC1097nl.m16744f3(my7Var, 860L);
+    }
+
+    @Override // p000.InterfaceC0985kk
+    /* renamed from: v */
+    public final void mo189v(int i, int i2, boolean z) {
+        byte b = this.f42808a;
+        s88 s88Var = this.f42809b;
+        switch (b) {
+            case 1:
+                s88Var.m26783r0(i, z);
+                break;
+            default:
+                s88Var.m26783r0(i, z);
+                break;
+        }
     }
 }

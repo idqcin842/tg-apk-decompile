@@ -1,64 +1,67 @@
 package p000;
 
-import android.app.Activity;
-import android.view.View;
-import org.telegram.tgnet.p005tl.TL_stories;
+import android.content.Context;
+import android.graphics.Canvas;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class f38 implements in5 {
+public final class f38 extends o59 {
 
-    /* renamed from: a */
-    public final /* synthetic */ d48 f17255a;
+    /* renamed from: i3 */
+    public final /* synthetic */ boolean f17132i3;
 
-    public f38(d48 d48Var) {
-        this.f17255a = d48Var;
+    /* renamed from: j3 */
+    public final /* synthetic */ p38 f17133j3;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    /* JADX WARN: Multi-variable type inference failed */
+    public f38(p38 p38Var, Context context, s7e s7eVar, int i) {
+        super(context, s7eVar);
+        this.f17133j3 = p38Var;
+        this.f17132i3 = i;
     }
 
-    @Override // p000.in5
-    /* renamed from: H */
-    public final void mo7182H(kk6 kk6Var, sac sacVar, boolean z, int i, boolean z2, long j) {
-        C0418i5 accountInstance;
-        C0418i5 accountInstance2;
-        C0418i5 accountInstance3;
-        d48 d48Var = this.f17255a;
-        TL_stories.StoryItem storyItem = d48Var.f11315o1.f7607a;
-        if (storyItem == null || (storyItem instanceof TL_stories.TL_storyItemSkipped)) {
+    @Override // p000.o59
+    /* renamed from: d1 */
+    public final Integer mo6690d1(int i) {
+        p38 p38Var = this.f17133j3;
+        if ((i < p38Var.f57851f0 || i >= p38Var.f57852g0) && (i < p38Var.f57854h0 || i >= p38Var.f57855i0)) {
+            return super.mo6690d1(i);
+        }
+        return 0;
+    }
+
+    @Override // p000.o59, android.view.ViewGroup, android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        super.dispatchDraw(canvas);
+        p38 p38Var = this.f17133j3;
+        w38 w38Var = p38Var.f57825I;
+        if (!p38Var.f57827K || w38Var == null || p38Var.f57826J == null) {
             return;
         }
-        storyItem.dialogId = d48Var.f11263b1;
-        if (kk6Var.f12990b) {
-            accountInstance3 = d48Var.getAccountInstance();
-            String str = kk6Var.f37064I;
-            h5a.m10163a0(kk6Var.f13012x, i, d48Var.f11263b1, 0L, j, 0L, accountInstance3, null, null, null, null, null, null, sacVar, kk6Var.f12989a, str, null, kk6Var.f13002n, null, storyItem, z, false, kk6Var.f37068M);
-        } else if (kk6Var.f12996h != null) {
-            accountInstance2 = d48Var.getAccountInstance();
-            h5a.m10161Y(accountInstance2, kk6Var.f12996h, kk6Var.f12991c, null, d48Var.f11263b1, null, null, null, kk6Var.f13002n, kk6Var.f13006r, null, kk6Var.f13012x, null, sacVar, z, i, false, kk6Var.f12989a, null, 0L, j, 0L, null);
-        } else if (kk6Var.f37064I != null) {
-            accountInstance = d48Var.getAccountInstance();
-            h5a.m10161Y(accountInstance, kk6Var.f37064I, kk6Var.f12991c, null, d48Var.f11263b1, null, null, null, kk6Var.f13002n, kk6Var.f13006r, null, kk6Var.f13012x, null, sacVar, z, i, false, kk6Var.f12989a, null, 0L, j, 0L, null);
+        int save = canvas.save();
+        canvas.translate(w38Var.getLeft() + p38Var.f57826J.getLeft(), p38Var.f57826J.getTop());
+        w38Var.draw(canvas);
+        canvas.restoreToCount(save);
+    }
+
+    @Override // p000.o59, androidx.recyclerview.widget.RecyclerView, android.view.ViewGroup, android.view.View
+    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
+        super.onLayout(z, i, i2, i3, i4);
+        p38 p38Var = this.f17133j3;
+        p38Var.m22324h();
+        if (p38Var.f57831O != null) {
+            if (p38Var.f57830N == null || !p38Var.m22318b()) {
+                return;
+            }
+            p38Var.f57830N.m3324q(false);
+            return;
         }
-        d48Var.m4947U(j <= 0);
-    }
-
-    @Override // p000.in5
-    public final int getClassGuid() {
-        return this.f17255a.f11256Z1;
-    }
-
-    @Override // p000.in5
-    public final View getFragmentView() {
-        return this.f17255a;
-    }
-
-    @Override // p000.in5
-    public final Activity getParentActivity() {
-        return AbstractC1097nl.m16700X(this.f17255a.getContext());
-    }
-
-    @Override // p000.in5
-    /* renamed from: z */
-    public final boolean mo7183z() {
-        return false;
+        x38 x38Var = p38Var.f57869t0;
+        yta ytaVar = this.f17132i3 ? x38Var.f84665c : x38Var.f84663b;
+        if (ytaVar == null || !p38Var.m22318b()) {
+            return;
+        }
+        ytaVar.mo3308a();
     }
 }

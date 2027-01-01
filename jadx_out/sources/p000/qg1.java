@@ -1,125 +1,89 @@
 package p000;
 
-import java.util.concurrent.atomic.AtomicReferenceArray;
+import android.app.Activity;
+import android.view.View;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class qg1 extends ww9 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class qg1 extends z3f {
 
+    /* renamed from: a */
+    public final Activity f62961a;
+
+    /* renamed from: b */
+    public final int f62962b;
+
+    /* renamed from: c */
+    public final int f62963c;
+
+    /* renamed from: d */
+    public final s7e f62964d;
+
+    /* renamed from: e */
+    public final ArrayList f62965e = new ArrayList();
+
+    /* renamed from: f */
+    public final /* synthetic */ rg1 f62966f;
+
+    public qg1(rg1 rg1Var, Activity activity, int i, long j, int i2, s7e s7eVar) {
+        this.f62966f = rg1Var;
+        this.f62961a = activity;
+        this.f62962b = i;
+        this.f62963c = i2;
+        this.f62964d = s7eVar;
+        m24755i();
+    }
+
+    @Override // p000.z3f
+    /* renamed from: b */
+    public final void mo272b(View view, int i, int i2) {
+        this.f62966f.f66269b.m24441J(view);
+    }
+
+    @Override // p000.z3f
+    /* renamed from: d */
+    public final View mo273d(int i) {
+        return new pg1(this.f62966f, this.f62961a, i, this.f62962b, this.f62963c, new RunnableC1569te((Object) this, i, (byte) 14), this.f62964d);
+    }
+
+    @Override // p000.z3f
+    /* renamed from: e */
+    public final int mo274e() {
+        return this.f62965e.size();
+    }
+
+    @Override // p000.z3f
     /* renamed from: g */
-    public final xx0 f59730g;
+    public final CharSequence mo886g(int i) {
+        int mo275h = mo275h(i);
+        return mo275h != 0 ? mo275h != 1 ? "" : x96.m31732M0(2131747986, null) : x96.m31732M0(2131747987, null);
+    }
 
+    @Override // p000.z3f
     /* renamed from: h */
-    public final /* synthetic */ AtomicReferenceArray f59731h;
-
-    public qg1(long j, qg1 qg1Var, xx0 xx0Var, int i) {
-        super(j, qg1Var, i);
-        this.f59730g = xx0Var;
-        this.f59731h = new AtomicReferenceArray(zx0.f91615b << 1);
-    }
-
-    @Override // p000.ww9
-    /* renamed from: g */
-    public final int mo3568g() {
-        return zx0.f91615b;
-    }
-
-    /* JADX WARN: Code restructure failed: missing block: B:51:0x0042, code lost:
-    
-        m22671n(r5, null);
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:52:0x0045, code lost:
-    
-        if (r0 == false) goto L57;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:53:0x0047, code lost:
-    
-        r2.getClass();
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:54:0x004a, code lost:
-    
-        return;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:55:?, code lost:
-    
-        return;
-     */
-    @Override // p000.ww9
-    /* renamed from: h */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final void mo3569h(int i, wu2 wu2Var) {
-        int i2 = zx0.f91615b;
-        boolean z = i >= i2;
-        if (z) {
-            i -= i2;
+    public final int mo275h(int i) {
+        if (i < 0) {
+            return 1;
         }
-        this.f59731h.get(i << 1);
-        while (true) {
-            Object m22669l = m22669l(i);
-            boolean z2 = m22669l instanceof ukc;
-            xx0 xx0Var = this.f59730g;
-            if (z2 || (m22669l instanceof vkc)) {
-                if (m22668k(i, m22669l, z ? zx0.f91623j : zx0.f91624k)) {
-                    m22671n(i, null);
-                    m22670m(i, !z);
-                    if (z) {
-                        xx0Var.getClass();
-                        return;
-                    }
-                    return;
-                }
-            } else {
-                if (m22669l == zx0.f91623j || m22669l == zx0.f91624k) {
-                    break;
-                }
-                if (m22669l != zx0.f91620g && m22669l != zx0.f91619f) {
-                    if (m22669l == zx0.f91622i || m22669l == zx0.f91617d || m22669l == zx0.f91625l) {
-                        return;
-                    }
-                    im4.m11834o(m22669l, "unexpected state: ");
-                    return;
-                }
-            }
+        ArrayList arrayList = this.f62965e;
+        if (i < arrayList.size()) {
+            return ((tre) arrayList.get(i)).f73100A;
         }
+        return 1;
     }
 
-    /* renamed from: k */
-    public final boolean m22668k(int i, Object obj, Object obj2) {
-        AtomicReferenceArray atomicReferenceArray;
-        int i2 = (i << 1) + 1;
-        do {
-            atomicReferenceArray = this.f59731h;
-            if (atomicReferenceArray.compareAndSet(i2, obj, obj2)) {
-                return true;
-            }
-        } while (atomicReferenceArray.get(i2) == obj);
-        return false;
-    }
-
-    /* renamed from: l */
-    public final Object m22669l(int i) {
-        return this.f59731h.get((i << 1) + 1);
-    }
-
-    /* renamed from: m */
-    public final void m22670m(int i, boolean z) {
-        if (z) {
-            xx0 xx0Var = this.f59730g;
-            xx0Var.getClass();
-            xx0Var.m31051F((this.f81918d * zx0.f91615b) + i);
+    /* renamed from: i */
+    public final void m24755i() {
+        ArrayList arrayList = this.f62965e;
+        arrayList.clear();
+        rg1 rg1Var = this.f62966f;
+        if (!rg1Var.f66276r.isEmpty()) {
+            arrayList.add(tre.m28132F(1));
         }
-        m29934i();
-    }
-
-    /* renamed from: n */
-    public final void m22671n(int i, Object obj) {
-        this.f59731h.set(i << 1, obj);
-    }
-
-    /* renamed from: o */
-    public final void m22672o(int i, zs5 zs5Var) {
-        this.f59731h.set((i << 1) + 1, zs5Var);
+        if (rg1Var.f66277s.isEmpty()) {
+            return;
+        }
+        arrayList.add(tre.m28132F(0));
     }
 }

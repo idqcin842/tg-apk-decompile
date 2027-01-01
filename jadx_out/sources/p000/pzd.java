@@ -1,18 +1,55 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class pzd implements lo7 {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: a */
-    public static final pzd f58570a = new pzd();
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class pzd extends TLMethod {
+    private int flags;
+    public boolean forwards_first;
 
-    /* renamed from: b */
-    public static final w64 f58571b = new w64("identifiedLanguage", AbstractC1442pw.m22213p(eqb.m6865o(r9d.class, new m8d(1))));
+    /* renamed from: id */
+    public int f61535id;
+    public boolean just_contacts;
+    public int limit;
+    public String offset;
+    public gub peer;
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final void mo111a(Object obj, Object obj2) {
-        ((mo7) obj2).mo6960a(f58571b, ((vne) obj).f76499a);
+    /* renamed from: q */
+    public String f61536q;
+    public boolean reactions_first;
+
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return r6d.TLdeserialize(inputSerializedData, i, z);
+    }
+
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "stories.getStoryViewsList";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(2127707223);
+        int flag = TLObject.setFlag(this.flags, 1, this.just_contacts);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 4, this.reactions_first);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 8, this.forwards_first);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 2, this.f61536q != null);
+        this.flags = flag4;
+        outputSerializedData.writeInt32(flag4);
+        this.peer.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeString(this.f61536q);
+        }
+        outputSerializedData.writeInt32(this.f61535id);
+        outputSerializedData.writeString(this.offset);
+        outputSerializedData.writeInt32(this.limit);
     }
 }

@@ -1,61 +1,28 @@
 package p000;
 
-/* loaded from: classes.dex */
-public abstract class pjd implements Cloneable {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: a */
-    public final rjd f57343a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class pjd extends TLMethod {
+    public String source;
 
-    /* renamed from: b */
-    public rjd f57344b;
-
-    /* renamed from: c */
-    public boolean f57345c = false;
-
-    public pjd(rjd rjdVar) {
-        this.f57343a = rjdVar;
-        this.f57344b = (rjd) rjdVar.mo23605a(4);
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return fxc.m7517a(inputSerializedData, i, z);
     }
 
-    /* renamed from: a */
-    public final void m21886a(rjd rjdVar) {
-        m21887b();
-        rjd rjdVar2 = this.f57344b;
-        ztd ztdVar = ztd.f91429c;
-        ztdVar.getClass();
-        ztdVar.m32650a(rjdVar2.getClass()).mo3319d(rjdVar2, rjdVar);
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "help.getAppUpdate";
     }
 
-    /* renamed from: b */
-    public final void m21887b() {
-        if (this.f57345c) {
-            rjd rjdVar = (rjd) this.f57344b.mo23605a(4);
-            rjd rjdVar2 = this.f57344b;
-            ztd ztdVar = ztd.f91429c;
-            ztdVar.getClass();
-            ztdVar.m32650a(rjdVar.getClass()).mo3319d(rjdVar, rjdVar2);
-            this.f57344b = rjdVar;
-            this.f57345c = false;
-        }
-    }
-
-    /* renamed from: c */
-    public final rjd m21888c() {
-        boolean z = this.f57345c;
-        rjd rjdVar = this.f57344b;
-        if (z) {
-            return rjdVar;
-        }
-        ztd ztdVar = ztd.f91429c;
-        ztdVar.getClass();
-        ztdVar.m32650a(rjdVar.getClass()).mo3317b(rjdVar);
-        this.f57345c = true;
-        return this.f57344b;
-    }
-
-    public final /* synthetic */ Object clone() {
-        pjd pjdVar = (pjd) this.f57343a.mo23605a(5);
-        pjdVar.m21886a(m21888c());
-        return pjdVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1378703997);
+        outputSerializedData.writeString(this.source);
     }
 }

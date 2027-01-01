@@ -1,0 +1,18 @@
+package p000;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class oa4 {
+
+    /* renamed from: a */
+    public hsb f49951a;
+
+    /* renamed from: b */
+    public Object[] f49952b;
+
+    /* renamed from: c */
+    public String f49953c;
+
+    /* renamed from: d */
+    public boolean f49954d;
+}

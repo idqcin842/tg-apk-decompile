@@ -1,9 +1,9 @@
 .class public Lorg/telegram/messenger/NotificationBadge$ZukHomeBadger;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lnk7;
+.implements Lkm7;
 
 
 # instance fields
@@ -49,7 +49,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, Lws6;->j(ILjava/lang/String;)Landroid/os/Bundle;
+    invoke-static {p1, v0}, Lkx8;->i(ILjava/lang/String;)Landroid/os/Bundle;
 
     .line 4
     .line 5
@@ -57,24 +57,23 @@
     move-result-object p1
 
     .line 7
-    new-instance v0, Lmh7;
+    new-instance v0, Lmm7;
 
     .line 8
     .line 9
-    const/16 v1, 0xf
+    const/4 v1, 0x0
 
     .line 10
-    .line 11
-    invoke-direct {v0, p0, p1, v1}, Lmh7;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, p1, v1}, Lmm7;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
+    .line 11
     .line 12
     .line 13
-    .line 14
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
+    .line 14
     .line 15
     .line 16
-    .line 17
     return-void
 .end method
 

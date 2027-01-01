@@ -1,64 +1,49 @@
 package p000;
 
-import android.content.Context;
-import android.view.MotionEvent;
+import java.util.ArrayList;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class av3 extends h49 {
+public final class av3 extends AbstractC0254dq {
 
-    /* renamed from: g3 */
-    public boolean f3609g3;
+    /* renamed from: c */
+    public final /* synthetic */ lv3 f3301c;
 
-    /* renamed from: h3 */
-    public boolean f3610h3;
-
-    /* renamed from: i3 */
-    public final /* synthetic */ xx3 f3611i3;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public av3(xx3 xx3Var, Context context) {
-        super(context, null);
-        this.f3611i3 = xx3Var;
+    public av3(lv3 lv3Var) {
+        this.f3301c = lv3Var;
     }
 
-    @Override // p000.h49, androidx.recyclerview.widget.RecyclerView, android.view.ViewGroup
-    public final boolean onInterceptTouchEvent(MotionEvent motionEvent) {
-        bu2 m3254e = bu2.m3254e();
-        xx3 xx3Var = this.f3611i3;
-        return super.onInterceptTouchEvent(motionEvent) || m3254e.m3261h(motionEvent, xx3Var.f85186i0, xx3Var.f85185h2, this.f25944o2);
-    }
-
-    @Override // p000.h49, androidx.recyclerview.widget.RecyclerView, android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
-        xx3 xx3Var = this.f3611i3;
-        if (xx3Var.f85215r0 && xx3Var.f85205o0.f10417H > 1) {
-            this.f3609g3 = true;
-            xx3Var.f85189j0.mo3493g1(0, 0);
-            xx3Var.f85208p0.setVisibility(0);
-            xx3Var.f85211q0.m15133k(0, 0);
-            xx3Var.f85215r0 = false;
-            this.f3609g3 = false;
+    @Override // p000.AbstractC0254dq
+    /* renamed from: i */
+    public final int mo1621i(int i) {
+        TLRPC.StickerSet stickerSet;
+        lv3 lv3Var = this.f3301c;
+        v55 v55Var = lv3Var.f41794w1;
+        zu3 zu3Var = lv3Var.f41785n1;
+        C1072mx c1072mx = lv3Var.f41787p1;
+        if (c1072mx.getAdapter() == null || c1072mx.getAdapter().mo92d(i) != 1) {
+            return v55Var.f77632J;
         }
-        super.onLayout(z, i, i2, i3, i4);
-        xx3Var.m31108k(true);
-    }
-
-    @Override // p000.h49, androidx.recyclerview.widget.RecyclerView, android.view.View
-    public final void onMeasure(int i, int i2) {
-        super.onMeasure(i, i2);
-        if (this.f3610h3) {
-            return;
+        int i2 = 0;
+        int i3 = 0;
+        while (true) {
+            ArrayList[] arrayListArr = zu3Var.f35335c;
+            if (i2 >= arrayListArr.length) {
+                break;
+            }
+            int size = arrayListArr[i2].size();
+            if (zu3Var.f35335c.length > 1) {
+                size = Math.min(v55Var.f77632J << 1, size);
+            }
+            i3 += size + 2;
+            if (i < i3) {
+                break;
+            }
+            i2++;
         }
-        this.f3611i3.f85205o0.mo2207f();
-        this.f3610h3 = true;
-    }
-
-    @Override // p000.h49, androidx.recyclerview.widget.RecyclerView, android.view.View, android.view.ViewParent
-    public final void requestLayout() {
-        if (this.f3609g3) {
-            return;
-        }
-        super.requestLayout();
+        ArrayList arrayList = zu3Var.f35334b;
+        TLRPC.TL_messages_stickerSet tL_messages_stickerSet = (arrayList == null || i2 >= arrayList.size()) ? null : (TLRPC.TL_messages_stickerSet) zu3Var.f35334b.get(i2);
+        return (tL_messages_stickerSet == null || (stickerSet = tL_messages_stickerSet.set) == null || stickerSet.emojis) ? 5 : 8;
     }
 }

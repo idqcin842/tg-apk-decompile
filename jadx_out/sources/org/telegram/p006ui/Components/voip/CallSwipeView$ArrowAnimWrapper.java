@@ -1,17 +1,17 @@
 package org.telegram.p006ui.Components.voip;
 
-import p000.o61;
+import p000.b71;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
 class CallSwipeView$ArrowAnimWrapper {
     public int getArrowAlpha() {
-        int i = o61.f47955a;
+        int i = b71.f4301b;
         throw null;
     }
 
     public void setArrowAlpha(int i) {
-        int i2 = o61.f47955a;
+        int i2 = b71.f4301b;
         throw null;
     }
 }

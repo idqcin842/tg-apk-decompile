@@ -1,100 +1,60 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.RectF;
+import android.app.Activity;
 import android.view.View;
-import android.view.ViewGroup;
+import org.telegram.messenger.AbstractApplicationC1159a;
+import org.telegram.p006ui.LaunchActivity;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public abstract class xi0 extends h49 {
+public final /* synthetic */ class xi0 implements View.OnClickListener {
 
-    /* renamed from: g3 */
-    public int f83861g3;
+    /* renamed from: a */
+    public final /* synthetic */ byte f86114a = 0;
 
-    /* renamed from: h3 */
-    public int f83862h3;
+    /* renamed from: b */
+    public final /* synthetic */ yi0 f86115b;
 
-    /* renamed from: i3 */
-    public boolean f83863i3;
-
-    /* renamed from: j3 */
-    public int f83864j3;
-
-    /* renamed from: k3 */
-    public boolean f83865k3;
-
-    /* renamed from: G1 */
-    public int mo4021G1() {
-        return AbstractC1097nl.m16645M(203.0f);
+    public /* synthetic */ xi0(yi0 yi0Var) {
+        this.f86115b = yi0Var;
     }
 
-    /* renamed from: H1 */
-    public final void m30680H1() {
-        if (getLayoutParams() == null) {
-            return;
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        byte b = this.f86114a;
+        yi0 yi0Var = this.f86115b;
+        switch (b) {
+            case 0:
+                int i = yi0Var.f89921w + 1;
+                yi0Var.f89921w = i;
+                if (i >= 10) {
+                    yi0Var.setVisibility(8);
+                    gca.f21842f1 = null;
+                    gca.m8198A();
+                    break;
+                }
+                break;
+            default:
+                AbstractApplicationC1159a.m19119r();
+                if (AbstractApplicationC1159a.f52043a.m19122a(yi0Var.getContext())) {
+                    gxc gxcVar = yi0Var.f89918n;
+                    if (!(gxcVar.document instanceof TLRPC.TL_document)) {
+                        if (gxcVar.url != null) {
+                            by0.m2904u(yi0Var.getContext(), yi0Var.f89918n.url);
+                            break;
+                        }
+                    } else if (!AbstractApplicationC1159a.f52043a.mo18866t((Activity) yi0Var.getContext(), yi0Var.f89918n.document)) {
+                        q94.m24547I(yi0Var.f89920s).m24579a0(yi0Var.f89918n.document, "update", 3, 1);
+                        yi0Var.m33017a(true);
+                        break;
+                    }
+                }
+                break;
         }
-        if (!gba.m8838f()) {
-            this.f83861g3 = 0;
-            ((ViewGroup.MarginLayoutParams) getLayoutParams()).topMargin = 0;
-        } else {
-            this.f83861g3 = mo4021G1();
-            ((ViewGroup.MarginLayoutParams) getLayoutParams()).topMargin = -this.f83861g3;
-        }
     }
 
-    @Override // p000.h49, android.view.ViewGroup, android.view.View
-    public void dispatchDraw(Canvas canvas) {
-        if (this.f83861g3 == 0 || m10114e1()) {
-            super.dispatchDraw(canvas);
-        } else {
-            canvas.clipRect(0, this.f83861g3, getMeasuredWidth(), getMeasuredHeight() + this.f83864j3);
-            super.dispatchDraw(canvas);
-        }
-    }
-
-    @Override // p000.h49, androidx.recyclerview.widget.RecyclerView, android.view.ViewGroup
-    public boolean drawChild(Canvas canvas, View view, long j) {
-        if (view.getY() + view.getMeasuredHeight() >= this.f83861g3 || this.f83865k3 || m10114e1()) {
-            return super.drawChild(canvas, view, j);
-        }
-        return true;
-    }
-
-    @Override // p000.h49, p000.lf5
-    /* renamed from: e */
-    public final void mo3303e(Canvas canvas, RectF rectF) {
-        this.f83865k3 = true;
-        super.mo3303e(canvas, rectF);
-        this.f83865k3 = false;
-    }
-
-    @Override // p000.h49, androidx.recyclerview.widget.RecyclerView, android.view.ViewGroup, android.view.View
-    public final void onAttachedToWindow() {
-        super.onAttachedToWindow();
-        m30680H1();
-    }
-
-    @Override // p000.h49, androidx.recyclerview.widget.RecyclerView, android.view.View
-    public void onMeasure(int i, int i2) {
-        this.f83863i3 = true;
-        m30680H1();
-        super.setPadding(getPaddingLeft(), this.f83862h3 + this.f83861g3, getPaddingRight(), getPaddingBottom());
-        this.f83863i3 = false;
-        super.onMeasure(i, i2);
-    }
-
-    @Override // p000.h49, androidx.recyclerview.widget.RecyclerView, android.view.View, android.view.ViewParent
-    public void requestLayout() {
-        if (this.f83863i3) {
-            return;
-        }
-        super.requestLayout();
-    }
-
-    @Override // android.view.View
-    public final void setPadding(int i, int i2, int i3, int i4) {
-        this.f83862h3 = i2;
-        super.setPadding(i, i2 + this.f83861g3, i3, i4);
+    public /* synthetic */ xi0(yi0 yi0Var, LaunchActivity launchActivity) {
+        this.f86115b = yi0Var;
     }
 }

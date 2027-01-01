@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/voip/GroupCallMessage;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -36,7 +36,7 @@
 
 .field public final reactionAnimatedEmojiId:J
 
-.field public final visibleReaction:Lb29;
+.field public final visibleReaction:Lm39;
 
 
 # direct methods
@@ -156,7 +156,7 @@
 
     .line 54
     .line 55
-    new-instance p1, Lb29;
+    new-instance p1, Lm39;
 
     .line 56
     .line 57
@@ -165,11 +165,11 @@
     .line 58
     .line 59
     .line 60
-    iput-wide v0, p1, Lb29;->g:J
+    iput-wide v0, p1, Lm39;->g:J
 
     .line 61
     .line 62
-    iput-wide v0, p1, Lb29;->h:J
+    iput-wide v0, p1, Lm39;->h:J
 
     .line 63
     .line 64
@@ -198,7 +198,7 @@
     .line 74
     .line 75
     :cond_2
-    invoke-static {p1}, Lho6;->d0(I)Lho6;
+    invoke-static {p1}, Ldq6;->e0(I)Ldq6;
 
     .line 76
     .line 77
@@ -206,7 +206,7 @@
     move-result-object p1
 
     .line 79
-    iget-object p1, p1, Lho6;->r:Ljava/util/HashMap;
+    iget-object p1, p1, Ldq6;->r:Ljava/util/HashMap;
 
     .line 80
     .line 81
@@ -222,7 +222,7 @@
     move-result-object p1
 
     .line 87
-    check-cast p1, Lorg/telegram/tgnet/TLRPC$TL_availableReaction;
+    check-cast p1, Lueb;
 
     .line 88
     .line 89
@@ -230,7 +230,7 @@
 
     .line 90
     .line 91
-    invoke-static {p1}, Lb29;->c(Lorg/telegram/tgnet/TLRPC$TL_availableReaction;)Lb29;
+    invoke-static {p1}, Lm39;->b(Lueb;)Lm39;
 
     .line 92
     .line 93
@@ -250,7 +250,7 @@
 
     .line 98
     .line 99
-    iput-object p1, p0, Lorg/telegram/messenger/voip/GroupCallMessage;->visibleReaction:Lb29;
+    iput-object p1, p0, Lorg/telegram/messenger/voip/GroupCallMessage;->visibleReaction:Lm39;
 
     .line 100
     .line 101
@@ -270,7 +270,7 @@
     const/4 v0, 0x1
 
     .line 4
-    invoke-static {p0, v0}, Llod;->a(II)Z
+    invoke-static {p0, v0}, Ldfg;->a(II)Z
 
     .line 5
     .line 6
@@ -293,7 +293,7 @@
 
     .line 4
     .line 5
-    invoke-static {p0, v0}, Llod;->a(II)Z
+    invoke-static {p0, v0}, Ldfg;->a(II)Z
 
     .line 6
     .line 7
@@ -315,7 +315,7 @@
     const/4 v0, 0x2
 
     .line 4
-    invoke-static {p0, v0}, Llod;->a(II)Z
+    invoke-static {p0, v0}, Ldfg;->a(II)Z
 
     .line 5
     .line 6
@@ -337,7 +337,7 @@
     const/4 v0, 0x4
 
     .line 4
-    invoke-static {p0, v0}, Llod;->a(II)Z
+    invoke-static {p0, v0}, Ldfg;->a(II)Z
 
     .line 5
     .line 6
@@ -411,7 +411,7 @@
     const/4 v1, 0x1
 
     .line 4
-    invoke-static {v0, v1, p1}, Llod;->b(IIZ)I
+    invoke-static {v0, v1, p1}, Ldfg;->b(IIZ)I
 
     .line 5
     .line 6
@@ -438,7 +438,7 @@
 
     .line 4
     .line 5
-    invoke-static {v0, v1, p1}, Llod;->b(IIZ)I
+    invoke-static {v0, v1, p1}, Ldfg;->b(IIZ)I
 
     .line 6
     .line 7
@@ -464,7 +464,7 @@
     const/4 v1, 0x2
 
     .line 4
-    invoke-static {v0, v1, p1}, Llod;->b(IIZ)I
+    invoke-static {v0, v1, p1}, Ldfg;->b(IIZ)I
 
     .line 5
     .line 6
@@ -490,7 +490,7 @@
     const/4 v1, 0x4
 
     .line 4
-    invoke-static {v0, v1, p1}, Llod;->b(IIZ)I
+    invoke-static {v0, v1, p1}, Ldfg;->b(IIZ)I
 
     .line 5
     .line 6

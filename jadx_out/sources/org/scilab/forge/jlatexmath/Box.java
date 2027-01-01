@@ -1,14 +1,14 @@
 package org.scilab.forge.jlatexmath;
 
 import java.util.LinkedList;
-import p000.uj0;
+import p000.tk0;
 import ru.noties.jlatexmath.awt.BasicStroke;
 import ru.noties.jlatexmath.awt.Color;
 import ru.noties.jlatexmath.awt.Graphics2D;
 import ru.noties.jlatexmath.awt.Stroke;
 import ru.noties.jlatexmath.awt.geom.Rectangle2D;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public abstract class Box {
     public static boolean DEBUG = false;
@@ -45,7 +45,7 @@ public abstract class Box {
         if (i <= MAX_BOX_BUDGET) {
             return;
         }
-        uj0.m26745i("Formula is too large to lay out!");
+        tk0.m27940k("Formula is too large to lay out!");
     }
 
     public static void resetBoxBudget() {

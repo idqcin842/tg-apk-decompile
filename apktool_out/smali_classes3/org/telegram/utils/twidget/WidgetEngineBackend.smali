@@ -1,6 +1,6 @@
 .class final Lorg/telegram/utils/twidget/WidgetEngineBackend;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -27,7 +27,7 @@
 
 
 # instance fields
-.field private final client:Lzh5;
+.field private final client:Lhk5;
 
 .field private final density:F
 
@@ -65,7 +65,7 @@
     .locals 5
 
     .line 1
-    new-instance v0, Lcn4;
+    new-instance v0, Lep4;
 
     .line 2
     .line 3
@@ -83,7 +83,7 @@
     const/4 v4, 0x1
 
     .line 9
-    invoke-direct {v0, v2, v3, v4, v1}, Lcn4;-><init>(IFZB)V
+    invoke-direct {v0, v2, v3, v4, v1}, Lep4;-><init>(IFZB)V
 
     .line 10
     .line 11
@@ -99,7 +99,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lzh5;F)V
+.method public constructor <init>(Lhk5;F)V
     .locals 1
 
     .line 1
@@ -147,7 +147,7 @@
 
     .line 24
     .line 25
-    iput-object p1, p0, Lorg/telegram/utils/twidget/WidgetEngineBackend;->client:Lzh5;
+    iput-object p1, p0, Lorg/telegram/utils/twidget/WidgetEngineBackend;->client:Lhk5;
 
     .line 26
     .line 27
@@ -194,12 +194,12 @@
     return-void
 .end method
 
-.method private static call(Lwwc;)V
+.method private static call(Lamf;)V
     .locals 1
 
     .line 1
     :try_start_0
-    invoke-interface {p0}, Lwwc;->run()V
+    invoke-interface {p0}, Lamf;->run()V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -217,7 +217,7 @@
 
     .line 7
     .line 8
-    invoke-static {p0, v0}, Lim4;->k(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, v0}, Lui4;->m(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -285,11 +285,11 @@
     return-void
 .end method
 
-.method public static synthetic i(Lxwc;[B)V
+.method public static synthetic i(Lbmf;[B)V
     .locals 0
 
     .line 1
-    invoke-static {p0, p1}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->lambda$send$10(Lxwc;[B)V
+    invoke-static {p0, p1}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->lambda$send$10(Lbmf;[B)V
 
     .line 2
     .line 3
@@ -337,7 +337,7 @@
     .locals 6
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/utils/twidget/WidgetEngineBackend;->client:Lzh5;
+    iget-object v0, p0, Lorg/telegram/utils/twidget/WidgetEngineBackend;->client:Lhk5;
 
     .line 2
     .line 3
@@ -356,7 +356,7 @@
     move v5, p6
 
     .line 8
-    invoke-interface/range {v0 .. v5}, Lzh5;->n(IIIII)[B
+    invoke-interface/range {v0 .. v5}, Lhk5;->n(IIIII)[B
 
     .line 9
     .line 10
@@ -378,11 +378,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/utils/twidget/WidgetEngineBackend;->client:Lzh5;
+    iget-object p0, p0, Lorg/telegram/utils/twidget/WidgetEngineBackend;->client:Lhk5;
 
     .line 2
     .line 3
-    invoke-interface {p0, p1, p2, p3, p4}, Lzh5;->z(III[I)V
+    invoke-interface {p0, p1, p2, p3, p4}, Lhk5;->z(III[I)V
 
     .line 4
     .line 5
@@ -394,7 +394,7 @@
     .locals 7
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/utils/twidget/WidgetEngineBackend;->client:Lzh5;
+    iget-object v0, p0, Lorg/telegram/utils/twidget/WidgetEngineBackend;->client:Lhk5;
 
     .line 2
     .line 3
@@ -416,7 +416,7 @@
     move-object v6, p7
 
     .line 9
-    invoke-interface/range {v0 .. v6}, Lzh5;->q(I[BFIZ[B)[F
+    invoke-interface/range {v0 .. v6}, Lhk5;->q(I[BFIZ[B)[F
 
     .line 10
     .line 11
@@ -438,11 +438,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/utils/twidget/WidgetEngineBackend;->client:Lzh5;
+    iget-object p0, p0, Lorg/telegram/utils/twidget/WidgetEngineBackend;->client:Lhk5;
 
     .line 2
     .line 3
-    invoke-interface {p0, p1, p2, p3, p4}, Lzh5;->m(III[B)V
+    invoke-interface {p0, p1, p2, p3, p4}, Lhk5;->m(III[B)V
 
     .line 4
     .line 5
@@ -454,7 +454,7 @@
     .locals 2
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/utils/twidget/WidgetEngineBackend;->client:Lzh5;
+    iget-object p0, p0, Lorg/telegram/utils/twidget/WidgetEngineBackend;->client:Lhk5;
 
     .line 2
     .line 3
@@ -488,7 +488,7 @@
     move-wide p3, v0
 
     .line 13
-    invoke-interface/range {p0 .. p10}, Lzh5;->p([B[BDIIFFII)V
+    invoke-interface/range {p0 .. p10}, Lhk5;->p([B[BDIIFFII)V
 
     .line 14
     .line 15
@@ -500,11 +500,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/utils/twidget/WidgetEngineBackend;->client:Lzh5;
+    iget-object p0, p0, Lorg/telegram/utils/twidget/WidgetEngineBackend;->client:Lhk5;
 
     .line 2
     .line 3
-    invoke-interface {p0, p1, p2, p3}, Lzh5;->E(II[B)V
+    invoke-interface {p0, p1, p2, p3}, Lhk5;->E(II[B)V
 
     .line 4
     .line 5
@@ -516,11 +516,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/utils/twidget/WidgetEngineBackend;->client:Lzh5;
+    iget-object p0, p0, Lorg/telegram/utils/twidget/WidgetEngineBackend;->client:Lhk5;
 
     .line 2
     .line 3
-    invoke-interface {p0, p2, p3}, Lzh5;->y(I[B)F
+    invoke-interface {p0, p2, p3}, Lhk5;->y(I[B)F
 
     .line 4
     .line 5
@@ -542,11 +542,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/utils/twidget/WidgetEngineBackend;->client:Lzh5;
+    iget-object p0, p0, Lorg/telegram/utils/twidget/WidgetEngineBackend;->client:Lhk5;
 
     .line 2
     .line 3
-    invoke-interface {p0, p1}, Lzh5;->w([B)V
+    invoke-interface {p0, p1}, Lhk5;->w([B)V
 
     .line 4
     .line 5
@@ -554,11 +554,11 @@
     return-void
 .end method
 
-.method private static synthetic lambda$send$10(Lxwc;[B)V
+.method private static synthetic lambda$send$10(Lbmf;[B)V
     .locals 0
 
     .line 1
-    invoke-interface {p0, p1}, Lxwc;->a([B)V
+    invoke-interface {p0, p1}, Lbmf;->a([B)V
 
     .line 2
     .line 3
@@ -570,11 +570,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/utils/twidget/WidgetEngineBackend;->client:Lzh5;
+    iget-object p0, p0, Lorg/telegram/utils/twidget/WidgetEngineBackend;->client:Lhk5;
 
     .line 2
     .line 3
-    invoke-interface {p0, p1}, Lzh5;->I([B)V
+    invoke-interface {p0, p1}, Lhk5;->I([B)V
 
     .line 4
     .line 5
@@ -582,14 +582,14 @@
     return-void
 .end method
 
-.method private static synthetic lambda$send$12(Lxwc;)V
+.method private static synthetic lambda$send$12(Lbmf;)V
     .locals 1
 
     .line 1
     const/4 v0, 0x0
 
     .line 2
-    invoke-interface {p0, v0}, Lxwc;->a([B)V
+    invoke-interface {p0, v0}, Lbmf;->a([B)V
 
     .line 3
     .line 4
@@ -601,11 +601,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/utils/twidget/WidgetEngineBackend;->client:Lzh5;
+    iget-object p0, p0, Lorg/telegram/utils/twidget/WidgetEngineBackend;->client:Lhk5;
 
     .line 2
     .line 3
-    invoke-interface {p0, p1, p2}, Lzh5;->B(I[B)V
+    invoke-interface {p0, p1, p2}, Lhk5;->B(I[B)V
 
     .line 4
     .line 5
@@ -617,11 +617,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/utils/twidget/WidgetEngineBackend;->client:Lzh5;
+    iget-object p0, p0, Lorg/telegram/utils/twidget/WidgetEngineBackend;->client:Lhk5;
 
     .line 2
     .line 3
-    invoke-interface {p0, p1, p2}, Lzh5;->J(IF)V
+    invoke-interface {p0, p1, p2}, Lhk5;->J(IF)V
 
     .line 4
     .line 5
@@ -775,11 +775,11 @@
     return-object p0
 .end method
 
-.method public static synthetic m(Lxwc;)V
+.method public static synthetic m(Lbmf;)V
     .locals 0
 
     .line 1
-    invoke-static {p0}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->lambda$send$12(Lxwc;)V
+    invoke-static {p0}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->lambda$send$12(Lbmf;)V
 
     .line 2
     .line 3
@@ -807,7 +807,7 @@
     .line 7
     .line 8
     .line 9
-    invoke-static {v1}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->call(Lwwc;)V
+    invoke-static {v1}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->call(Lamf;)V
 
     .line 10
     .line 11
@@ -822,7 +822,7 @@
     return p0
 .end method
 
-.method private send([BLxwc;)V
+.method private send([BLbmf;)V
     .locals 7
 
     .line 1
@@ -898,7 +898,7 @@
     .line 31
     .line 32
     .line 33
-    invoke-static {v4}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->call(Lwwc;)V
+    invoke-static {v4}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->call(Lamf;)V
 
     .line 34
     .line 35
@@ -919,7 +919,7 @@
     .line 41
     .line 42
     .line 43
-    invoke-static {p0}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->call(Lwwc;)V
+    invoke-static {p0}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->call(Lamf;)V
 
     .line 44
     .line 45
@@ -956,7 +956,7 @@
     .line 55
     .line 56
     .line 57
-    invoke-static {p0}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->call(Lwwc;)V
+    invoke-static {p0}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->call(Lamf;)V
 
     .line 58
     .line 59
@@ -1123,7 +1123,7 @@
     .line 13
     .line 14
     .line 15
-    invoke-static {v1}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->call(Lwwc;)V
+    invoke-static {v1}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->call(Lamf;)V
 
     .line 16
     .line 17
@@ -1143,11 +1143,11 @@
 
     .line 1
     :try_start_0
-    iget-object p0, p0, Lorg/telegram/utils/twidget/WidgetEngineBackend;->client:Lzh5;
+    iget-object p0, p0, Lorg/telegram/utils/twidget/WidgetEngineBackend;->client:Lhk5;
 
     .line 2
     .line 3
-    invoke-interface {p0, p1}, Lzh5;->o(I)V
+    invoke-interface {p0, p1}, Lhk5;->o(I)V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -1189,7 +1189,7 @@
     .line 10
     .line 11
     .line 12
-    invoke-static {v0}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->call(Lwwc;)V
+    invoke-static {v0}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->call(Lamf;)V
 
     .line 13
     .line 14
@@ -1247,7 +1247,7 @@
     .line 19
     .line 20
     .line 21
-    invoke-static {v0}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->call(Lwwc;)V
+    invoke-static {v0}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->call(Lamf;)V
 
     .line 22
     .line 23
@@ -1431,7 +1431,7 @@
 
     .line 114
     .line 115
-    invoke-static {v0}, Lwdb;->b(Ljava/lang/String;)V
+    invoke-static {v0}, Lt1e;->h(Ljava/lang/String;)V
 
     .line 116
     .line 117
@@ -1478,11 +1478,11 @@
     .line 18
     .line 19
     :try_start_0
-    iget-object p0, p0, Lorg/telegram/utils/twidget/WidgetEngineBackend;->client:Lzh5;
+    iget-object p0, p0, Lorg/telegram/utils/twidget/WidgetEngineBackend;->client:Lhk5;
 
     .line 20
     .line 21
-    invoke-interface {p0, p1}, Lzh5;->O(I)V
+    invoke-interface {p0, p1}, Lhk5;->O(I)V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -1505,7 +1505,7 @@
     move-result-object p0
 
     .line 5
-    invoke-static {p0}, Li10;->d(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0}, Lh20;->d(Ljava/lang/String;)Ljava/lang/String;
 
     .line 6
     .line 7
@@ -1689,7 +1689,7 @@
     .line 73
     .line 74
     .line 75
-    invoke-direct {p0, v1, v4}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->send([BLxwc;)V
+    invoke-direct {p0, v1, v4}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->send([BLbmf;)V
 
     .line 76
     .line 77
@@ -1764,7 +1764,7 @@
     .line 19
     .line 20
     .line 21
-    invoke-direct {p0, p1, v0}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->send([BLxwc;)V
+    invoke-direct {p0, p1, v0}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->send([BLbmf;)V
 
     .line 22
     .line 23
@@ -1785,7 +1785,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-direct {p0, p3, v0}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->send([BLxwc;)V
+    invoke-direct {p0, p3, v0}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->send([BLbmf;)V
 
     .line 7
     .line 8
@@ -1806,7 +1806,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-direct {p0, p1, v0}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->send([BLxwc;)V
+    invoke-direct {p0, p1, v0}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->send([BLbmf;)V
 
     .line 7
     .line 8
@@ -1830,7 +1830,7 @@
     .line 5
     .line 6
     .line 7
-    invoke-direct {p0, p2, v0}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->send([BLxwc;)V
+    invoke-direct {p0, p2, v0}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->send([BLbmf;)V
 
     .line 8
     .line 9
@@ -1851,7 +1851,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-static {v0}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->call(Lwwc;)V
+    invoke-static {v0}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->call(Lamf;)V
 
     .line 7
     .line 8

@@ -1,45 +1,32 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.os.Handler;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class i60 implements lo7 {
+public final class i60 {
 
     /* renamed from: a */
-    public static final i60 f29142a = new i60();
+    public final Handler f29307a;
 
     /* renamed from: b */
-    public static final w64 f29143b = w64.m29346c("eventTimeMs");
+    public final h60 f29308b;
 
     /* renamed from: c */
-    public static final w64 f29144c = w64.m29346c("eventCode");
+    public final /* synthetic */ j60 f29309c;
 
-    /* renamed from: d */
-    public static final w64 f29145d = w64.m29346c("eventUptimeMs");
+    public i60(j60 j60Var) {
+        this.f29309c = j60Var;
+        Handler m13857r = jwe.m13857r(null);
+        this.f29307a = m13857r;
+        h60 h60Var = new h60(this);
+        this.f29308b = h60Var;
+        j60Var.f33330a.registerStreamEventCallback(new g60(m13857r, (byte) 0), h60Var);
+    }
 
-    /* renamed from: e */
-    public static final w64 f29146e = w64.m29346c("sourceExtension");
-
-    /* renamed from: f */
-    public static final w64 f29147f = w64.m29346c("sourceExtensionJsonProto3");
-
-    /* renamed from: g */
-    public static final w64 f29148g = w64.m29346c("timezoneOffsetSeconds");
-
-    /* renamed from: h */
-    public static final w64 f29149h = w64.m29346c("networkConnectionInfo");
-
-    @Override // p000.uy3
     /* renamed from: a */
-    public final void mo111a(Object obj, Object obj2) {
-        ea6 ea6Var = (ea6) obj;
-        mo7 mo7Var = (mo7) obj2;
-        mo7Var.mo6964e(f29143b, ((u70) ea6Var).f72388a);
-        u70 u70Var = (u70) ea6Var;
-        mo7Var.mo6960a(f29144c, u70Var.f72389b);
-        mo7Var.mo6964e(f29145d, u70Var.f72390c);
-        mo7Var.mo6960a(f29146e, u70Var.f72391d);
-        mo7Var.mo6960a(f29147f, u70Var.f72392e);
-        mo7Var.mo6964e(f29148g, u70Var.f72393f);
-        mo7Var.mo6960a(f29149h, u70Var.f72394g);
+    public final void m11473a() {
+        this.f29309c.f33330a.unregisterStreamEventCallback(this.f29308b);
+        this.f29307a.removeCallbacksAndMessages(null);
     }
 }

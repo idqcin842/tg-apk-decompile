@@ -1,68 +1,70 @@
 package p000;
 
-import android.os.Bundle;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.p006ui.ActionBar.ActionBarLayout;
-import org.telegram.p006ui.LaunchActivity;
-import org.telegram.tgnet.TLRPC;
+import java.util.Comparator;
+import java.util.List;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class by5 implements s87 {
+public final /* synthetic */ class by5 implements Comparator {
 
     /* renamed from: a */
-    public final /* synthetic */ gd5 f7161a;
+    public final /* synthetic */ byte f6822a;
 
     /* renamed from: b */
-    public final /* synthetic */ boolean[] f7162b;
+    public final /* synthetic */ v96 f6823b;
 
-    /* renamed from: c */
-    public final /* synthetic */ Bundle f7163c;
-
-    /* renamed from: d */
-    public final /* synthetic */ TLRPC.ChatInvite f7164d;
-
-    /* renamed from: e */
-    public final /* synthetic */ LaunchActivity f7165e;
-
-    public by5(LaunchActivity launchActivity, gd5 gd5Var, boolean[] zArr, Bundle bundle, TLRPC.ChatInvite chatInvite) {
-        this.f7165e = launchActivity;
-        this.f7161a = gd5Var;
-        this.f7162b = zArr;
-        this.f7163c = bundle;
-        this.f7164d = chatInvite;
+    public /* synthetic */ by5(v96 v96Var, byte b) {
+        this.f6822a = b;
+        this.f6823b = v96Var;
     }
 
-    @Override // p000.s87
-    /* renamed from: a */
-    public final void mo1709a() {
-        LaunchActivity launchActivity = this.f7165e;
-        if (!launchActivity.isFinishing()) {
-            AbstractC1579tj.m25897r0((AbstractC1227e) AbstractC1442pw.m22206i(1, launchActivity.f52659e0), null, s76.m24195M0(2131748822, null), null);
+    @Override // java.util.Comparator
+    public final int compare(Object obj, Object obj2) {
+        byte b = this.f6822a;
+        v96 v96Var = this.f6823b;
+        v96 v96Var2 = (v96) obj;
+        v96 v96Var3 = (v96) obj2;
+        switch (b) {
+            case 0:
+                if (v96Var2 != v96Var) {
+                    if (v96Var3 != v96Var) {
+                        int i = v96Var2.f78228k;
+                        int i2 = v96Var3.f78228k;
+                        if (i == i2) {
+                            break;
+                        } else if (i <= i2) {
+                            if (i >= i2) {
+                            }
+                        }
+                    }
+                    break;
+                }
+                break;
+            default:
+                if (v96Var2 != v96Var) {
+                    if (v96Var3 != v96Var) {
+                        List list = ape.f2951S;
+                        int indexOf = list.indexOf(v96Var2.f78223f);
+                        int indexOf2 = list.indexOf(v96Var3.f78223f);
+                        if (indexOf >= 0) {
+                            if (indexOf2 >= 0) {
+                                break;
+                            }
+                        } else if (indexOf2 < 0) {
+                            int i3 = v96Var2.f78228k;
+                            int i4 = v96Var3.f78228k;
+                            if (i3 == i4) {
+                                break;
+                            } else if (i3 <= i4) {
+                                if (i3 >= i4) {
+                                }
+                            }
+                        }
+                    }
+                    break;
+                }
+                break;
         }
-        try {
-            this.f7161a.run();
-        } catch (Exception e) {
-            f84.m7252g(e);
-        }
-    }
-
-    @Override // p000.s87
-    /* renamed from: m */
-    public final void mo1710m(boolean z) {
-        try {
-            this.f7161a.run();
-        } catch (Exception e) {
-            f84.m7252g(e);
-        }
-        if (this.f7162b[0]) {
-            return;
-        }
-        vr1 vr1Var = new vr1(this.f7163c);
-        TLRPC.ChatInvite chatInvite = this.f7164d;
-        if (chatInvite instanceof TLRPC.TL_chatInvitePeek) {
-            vr1Var.f77136c6 = chatInvite;
-        }
-        ((ActionBarLayout) this.f7165e.m19509M()).m18745R(vr1Var);
+        return -1;
     }
 }

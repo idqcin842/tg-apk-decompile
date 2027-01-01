@@ -1,111 +1,174 @@
-.class public final synthetic Lz62;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lpd;
+.class public final Lz62;
+.super Lcx9;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:La72;
-
-.field public final synthetic c:Z
+.field public final synthetic R:Lf72;
 
 
 # direct methods
-.method public synthetic constructor <init>(La72;ZB)V
+.method public constructor <init>(Lf72;Landroid/content/Context;Lr1;Ls7e;)V
     .locals 0
 
     .line 1
-    iput-byte p3, p0, Lz62;->a:B
+    iput-object p1, p0, Lz62;->R:Lf72;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lz62;->b:La72;
+    const/4 p1, 0x0
 
     .line 4
-    .line 5
-    iput-boolean p2, p0, Lz62;->c:Z
+    invoke-direct {p0, p2, p3, p4, p1}, Lcx9;-><init>(Landroid/content/Context;Lr1;Ls7e;Z)V
 
+    .line 5
     .line 6
     .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 8
-    .line 9
-    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final p(Lsd;I)V
-    .locals 0
+.method public final onInterceptTouchEvent(Landroid/view/MotionEvent;)Z
+    .locals 1
 
     .line 1
-    iget-byte p1, p0, Lz62;->a:B
+    iget-object v0, p0, Lz62;->R:Lf72;
 
     .line 2
     .line 3
-    iget-boolean p2, p0, Lz62;->c:Z
+    iget-boolean v0, v0, Lf72;->P:Z
 
     .line 4
     .line 5
-    iget-object p0, p0, Lz62;->b:La72;
+    if-nez v0, :cond_0
 
     .line 6
     .line 7
-    packed-switch p1, :pswitch_data_0
+    invoke-super {p0, p1}, Landroid/widget/ScrollView;->onInterceptTouchEvent(Landroid/view/MotionEvent;)Z
 
     .line 8
     .line 9
     .line 10
-    invoke-virtual {p0, p2}, Lys5;->setJoinRequest(Z)V
+    move-result p0
 
     .line 11
+    if-eqz p0, :cond_0
+
     .line 12
     .line 13
-    iget-object p0, p0, La72;->y:Le72;
+    const/4 p0, 0x1
 
     .line 14
+    return p0
+
     .line 15
-    const/4 p1, 0x0
+    :cond_0
+    const/4 p0, 0x0
 
     .line 16
-    iput-boolean p1, p0, Le72;->X:Z
+    return p0
+.end method
+
+.method public final onTouchEvent(Landroid/view/MotionEvent;)Z
+    .locals 1
+
+    .line 1
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getAction()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    invoke-super {p0, p1}, Landroid/widget/ScrollView;->onTouchEvent(Landroid/view/MotionEvent;)Z
+
+    .line 8
+    .line 9
+    .line 10
+    move-result p0
+
+    .line 11
+    return p0
+
+    .line 12
+    :cond_0
+    iget-object v0, p0, Lz62;->R:Lf72;
+
+    .line 13
+    .line 14
+    iget-boolean v0, v0, Lf72;->P:Z
+
+    .line 15
+    .line 16
+    if-nez v0, :cond_1
 
     .line 17
     .line 18
-    return-void
+    invoke-super {p0, p1}, Landroid/widget/ScrollView;->onTouchEvent(Landroid/view/MotionEvent;)Z
 
     .line 19
-    :pswitch_0
-    invoke-virtual {p0, p2}, Lys5;->setJoinRequest(Z)V
-
     .line 20
     .line 21
+    move-result p0
+
     .line 22
-    iget-object p0, p0, La72;->y:Le72;
+    if-eqz p0, :cond_1
 
     .line 23
     .line 24
-    const/4 p1, 0x1
+    const/4 p0, 0x1
 
     .line 25
-    iput-boolean p1, p0, Le72;->X:Z
+    return p0
 
     .line 26
+    :cond_1
+    const/4 p0, 0x0
+
     .line 27
-    return-void
+    return p0
+.end method
 
-    .line 28
-    nop
+.method public final requestChildRectangleOnScreen(Landroid/view/View;Landroid/graphics/Rect;Z)Z
+    .locals 2
 
-    .line 29
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 1
+    iget v0, p2, Landroid/graphics/Rect;->bottom:I
+
+    .line 2
+    .line 3
+    const/high16 v1, 0x42700000    # 60.0f
+
+    .line 4
+    .line 5
+    invoke-static {v1}, Lgm;->M(F)I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v1
+
+    .line 9
+    add-int/2addr v1, v0
+
+    .line 10
+    iput v1, p2, Landroid/graphics/Rect;->bottom:I
+
+    .line 11
+    .line 12
+    invoke-super {p0, p1, p2, p3}, Landroid/widget/ScrollView;->requestChildRectangleOnScreen(Landroid/view/View;Landroid/graphics/Rect;Z)Z
+
+    .line 13
+    .line 14
+    .line 15
+    move-result p0
+
+    .line 16
+    return p0
 .end method

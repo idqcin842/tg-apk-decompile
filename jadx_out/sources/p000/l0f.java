@@ -1,1245 +1,577 @@
 package p000;
 
-import android.accounts.Account;
-import android.app.PendingIntent;
-import android.graphics.Bitmap;
-import android.os.Bundle;
-import android.os.IBinder;
-import android.os.Parcel;
-import android.os.Parcelable;
-import android.widget.RemoteViews;
-import com.google.android.gms.cast.CastDevice;
-import com.google.android.gms.common.api.Scope;
-import com.google.android.gms.common.api.Status;
-import com.google.android.gms.identity.intents.model.UserAddress;
-import com.google.android.gms.maps.model.LatLng;
-import com.google.android.gms.wallet.MaskedWallet;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Path;
+import android.graphics.Typeface;
+import android.os.SystemClock;
+import android.text.TextPaint;
+import android.view.MotionEvent;
+import android.view.View;
 import java.util.ArrayList;
+import java.util.Locale;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class l0f implements Parcelable.Creator {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class l0f extends View {
+
+    /* renamed from: H */
+    public float f39284H;
+
+    /* renamed from: I */
+    public float f39285I;
+
+    /* renamed from: J */
+    public float f39286J;
+
+    /* renamed from: K */
+    public boolean f39287K;
+
+    /* renamed from: L */
+    public boolean f39288L;
+
+    /* renamed from: M */
+    public final j0f f39289M;
+
+    /* renamed from: N */
+    public final j0f f39290N;
+
+    /* renamed from: O */
+    public float[] f39291O;
+
+    /* renamed from: P */
+    private final Path f39292P;
 
     /* renamed from: a */
-    public final /* synthetic */ byte f38206a;
+    public final Paint f39293a;
 
-    public /* synthetic */ l0f(byte b) {
-        this.f38206a = b;
+    /* renamed from: b */
+    public final Paint f39294b;
+
+    /* renamed from: c */
+    public final TextPaint f39295c;
+
+    /* renamed from: d */
+    private final Path f39296d;
+
+    /* renamed from: e */
+    public final ArrayList f39297e;
+
+    /* renamed from: f */
+    public k0f f39298f;
+
+    /* renamed from: h */
+    public float f39299h;
+
+    /* renamed from: n */
+    public float f39300n;
+
+    /* renamed from: r */
+    public float f39301r;
+
+    /* renamed from: s */
+    public float f39302s;
+
+    /* renamed from: w */
+    public boolean f39303w;
+
+    /* renamed from: x */
+    public boolean f39304x;
+
+    /* renamed from: y */
+    public long f39305y;
+
+    /* JADX WARN: Type inference failed for: r0v5, types: [j0f] */
+    /* JADX WARN: Type inference failed for: r0v6, types: [j0f] */
+    public l0f(Context context) {
+        super(context);
+        Paint paint = new Paint(1);
+        this.f39293a = paint;
+        Paint paint2 = new Paint(1);
+        this.f39294b = paint2;
+        new Paint(1);
+        TextPaint textPaint = new TextPaint(1);
+        this.f39295c = textPaint;
+        this.f39296d = new Path();
+        this.f39297e = new ArrayList();
+        this.f39299h = 1.0f;
+        this.f39300n = 1.0f;
+        this.f39286J = Float.NaN;
+        final byte b = 0;
+        this.f39289M = new Runnable(this) { // from class: j0f
+
+            /* renamed from: b */
+            public final /* synthetic */ l0f f32772b;
+
+            {
+                this.f32772b = this;
+            }
+
+            @Override // java.lang.Runnable
+            public final void run() {
+                byte b2 = b;
+                l0f l0fVar = this.f32772b;
+                switch (b2) {
+                    case 0:
+                        l0fVar.setShown(false);
+                        break;
+                    default:
+                        l0fVar.f39304x = false;
+                        l0fVar.invalidate();
+                        break;
+                }
+            }
+        };
+        final byte b2 = 1;
+        this.f39290N = new Runnable(this) { // from class: j0f
+
+            /* renamed from: b */
+            public final /* synthetic */ l0f f32772b;
+
+            {
+                this.f32772b = this;
+            }
+
+            @Override // java.lang.Runnable
+            public final void run() {
+                byte b22 = b2;
+                l0f l0fVar = this.f32772b;
+                switch (b22) {
+                    case 0:
+                        l0fVar.setShown(false);
+                        break;
+                    default:
+                        l0fVar.f39304x = false;
+                        l0fVar.invalidate();
+                        break;
+                }
+            }
+        };
+        this.f39292P = new Path();
+        textPaint.setTypeface(Typeface.create("sans-serif", 0));
+        textPaint.setTextAlign(Paint.Align.CENTER);
+        paint.setStrokeCap(Paint.Cap.ROUND);
+        paint2.setColor(1795162112);
+    }
+
+    /* renamed from: c */
+    public static String m15075c(float f) {
+        if (Math.abs(f - Math.round(f)) >= 0.05f) {
+            return String.format(Locale.US, "%.1f×", Float.valueOf(f));
+        }
+        Locale locale = Locale.US;
+        return tc1.m27705n(Math.round(f), "×");
+    }
+
+    /* renamed from: e */
+    public static float m15076e(float f) {
+        return (float) (Math.log(f) / 0.6931471805599453d);
+    }
+
+    /* renamed from: f */
+    public static String m15077f(float f) {
+        if (Math.abs(f - Math.round(f)) < 0.05f) {
+            return String.valueOf(Math.round(f));
+        }
+        Locale locale = Locale.US;
+        return kx8.m14955m(Math.round(f * 10.0f) % 10, ".");
     }
 
     /* renamed from: a */
-    public static void m14562a(hr4 hr4Var, Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        int i2 = hr4Var.f27980a;
-        wse.m29787q(parcel, 1, 4);
-        parcel.writeInt(i2);
-        int i3 = hr4Var.f27981b;
-        wse.m29787q(parcel, 2, 4);
-        parcel.writeInt(i3);
-        int i4 = hr4Var.f27982c;
-        wse.m29787q(parcel, 3, 4);
-        parcel.writeInt(i4);
-        wse.m29782l(parcel, 4, hr4Var.f27983d);
-        wse.m29776f(parcel, 5, hr4Var.f27984e);
-        wse.m29785o(parcel, 6, hr4Var.f27985f, i);
-        wse.m29772b(parcel, 7, hr4Var.f27986h);
-        wse.m29781k(parcel, 8, hr4Var.f27987n, i);
-        wse.m29785o(parcel, 10, hr4Var.f27988r, i);
-        wse.m29785o(parcel, 11, hr4Var.f27989s, i);
-        boolean z = hr4Var.f27990w;
-        wse.m29787q(parcel, 12, 4);
-        parcel.writeInt(z ? 1 : 0);
-        int i5 = hr4Var.f27991x;
-        wse.m29787q(parcel, 13, 4);
-        parcel.writeInt(i5);
-        boolean z2 = hr4Var.f27992y;
-        wse.m29787q(parcel, 14, 4);
-        parcel.writeInt(z2 ? 1 : 0);
-        wse.m29782l(parcel, 15, hr4Var.f27979E);
-        wse.m29789s(parcel, m29788r);
+    public final float m15078a(float f) {
+        float[] fArr = this.f39291O;
+        if (fArr == null) {
+            return 1.0f;
+        }
+        int length = fArr.length;
+        float f2 = ((float) ((((f / 6.283185307179586d) % 1.0d) + 1.0d) % 1.0d)) * length;
+        int i = (int) f2;
+        int i2 = i % length;
+        int i3 = (i2 + 1) % length;
+        float f3 = f2 - i;
+        float f4 = fArr[i2];
+        return hb4.m10316A(fArr[i3], f4, f3, f4);
     }
 
-    @Override // android.os.Parcelable.Creator
-    public final Object createFromParcel(Parcel parcel) {
-        float f = 0.0f;
-        String str = null;
-        ArrayList arrayList = null;
-        ArrayList arrayList2 = null;
-        String str2 = null;
-        String str3 = null;
-        ArrayList arrayList3 = null;
-        String[] strArr = null;
-        ArrayList arrayList4 = null;
-        PendingIntent pendingIntent = null;
-        Status status = null;
-        String str4 = null;
-        String str5 = null;
-        String str6 = null;
-        Bundle bundle = null;
-        String str7 = null;
-        byte[] bArr = null;
-        switch (this.f38206a) {
-            case 0:
-                int m27036z = use.m27036z(parcel);
-                String str8 = null;
-                String str9 = null;
-                String str10 = null;
-                String str11 = null;
-                String str12 = null;
-                String str13 = null;
-                String str14 = null;
-                int i = 0;
-                byte b = 0;
-                byte b2 = 0;
-                byte b3 = 0;
-                byte b4 = 0;
-                while (parcel.dataPosition() < m27036z) {
-                    int readInt = parcel.readInt();
-                    switch ((char) readInt) {
-                        case 2:
-                            i = use.m27031u(parcel, readInt);
-                            break;
-                        case 3:
-                            str8 = use.m27018h(parcel, readInt);
-                            break;
-                        case 4:
-                            str9 = use.m27018h(parcel, readInt);
-                            break;
-                        case 5:
-                            str10 = use.m27018h(parcel, readInt);
-                            break;
-                        case 6:
-                            str11 = use.m27018h(parcel, readInt);
-                            break;
-                        case 7:
-                            str12 = use.m27018h(parcel, readInt);
-                            break;
-                        case '\b':
-                            str13 = use.m27018h(parcel, readInt);
-                            break;
-                        case '\t':
-                            b = use.m27026p(parcel, readInt);
-                            break;
-                        case '\n':
-                            b2 = use.m27026p(parcel, readInt);
-                            break;
-                        case 11:
-                            b3 = use.m27026p(parcel, readInt);
-                            break;
-                        case '\f':
-                            b4 = use.m27026p(parcel, readInt);
-                            break;
-                        case '\r':
-                            str14 = use.m27018h(parcel, readInt);
-                            break;
-                        default:
-                            use.m27035y(parcel, readInt);
-                            break;
-                    }
-                }
-                use.m27023m(parcel, m27036z);
-                return new wwe(i, str8, str9, str10, str11, str12, str13, b, b2, b3, b4, str14);
-            case 1:
-                int m27036z2 = use.m27036z(parcel);
-                Bundle bundle2 = new Bundle();
-                Scope[] scopeArr = hr4.f27977F;
-                a44[] a44VarArr = hr4.f27978G;
-                a44[] a44VarArr2 = a44VarArr;
-                String str15 = null;
-                IBinder iBinder = null;
-                Account account = null;
-                String str16 = null;
-                int i2 = 0;
-                int i3 = 0;
-                int i4 = 0;
-                boolean z = false;
-                int i5 = 0;
-                boolean z2 = false;
-                while (parcel.dataPosition() < m27036z2) {
-                    int readInt2 = parcel.readInt();
-                    switch ((char) readInt2) {
-                        case 1:
-                            i2 = use.m27031u(parcel, readInt2);
-                            break;
-                        case 2:
-                            i3 = use.m27031u(parcel, readInt2);
-                            break;
-                        case 3:
-                            i4 = use.m27031u(parcel, readInt2);
-                            break;
-                        case 4:
-                            str15 = use.m27018h(parcel, readInt2);
-                            break;
-                        case 5:
-                            iBinder = use.m27030t(parcel, readInt2);
-                            break;
-                        case 6:
-                            scopeArr = (Scope[]) use.m27021k(parcel, readInt2, Scope.CREATOR);
-                            break;
-                        case 7:
-                            bundle2 = use.m27011a(parcel, readInt2);
-                            break;
-                        case '\b':
-                            account = (Account) use.m27017g(parcel, readInt2, Account.CREATOR);
-                            break;
-                        case '\t':
-                        default:
-                            use.m27035y(parcel, readInt2);
-                            break;
-                        case '\n':
-                            a44VarArr = (a44[]) use.m27021k(parcel, readInt2, a44.CREATOR);
-                            break;
-                        case 11:
-                            a44VarArr2 = (a44[]) use.m27021k(parcel, readInt2, a44.CREATOR);
-                            break;
-                        case '\f':
-                            z = use.m27024n(parcel, readInt2);
-                            break;
-                        case '\r':
-                            i5 = use.m27031u(parcel, readInt2);
-                            break;
-                        case 14:
-                            z2 = use.m27024n(parcel, readInt2);
-                            break;
-                        case 15:
-                            str16 = use.m27018h(parcel, readInt2);
-                            break;
-                    }
-                }
-                use.m27023m(parcel, m27036z2);
-                return new hr4(i2, i3, i4, str15, iBinder, scopeArr, bundle2, account, a44VarArr, a44VarArr2, z, i5, z2, str16);
-            case 2:
-                int m27036z3 = use.m27036z(parcel);
-                Boolean bool = null;
-                String str17 = null;
-                String str18 = null;
-                while (parcel.dataPosition() < m27036z3) {
-                    int readInt3 = parcel.readInt();
-                    char c = (char) readInt3;
-                    if (c == 2) {
-                        str = use.m27018h(parcel, readInt3);
-                    } else if (c == 3) {
-                        bool = use.m27025o(parcel, readInt3);
-                    } else if (c == 4) {
-                        str17 = use.m27018h(parcel, readInt3);
-                    } else if (c != 5) {
-                        use.m27035y(parcel, readInt3);
-                    } else {
-                        str18 = use.m27018h(parcel, readInt3);
-                    }
-                }
-                use.m27023m(parcel, m27036z3);
-                return new d60(str, bool, str17, str18);
-            case 3:
-                int m27036z4 = use.m27036z(parcel);
-                int i6 = 0;
-                while (parcel.dataPosition() < m27036z4) {
-                    int readInt4 = parcel.readInt();
-                    if (((char) readInt4) != 2) {
-                        use.m27035y(parcel, readInt4);
-                    } else {
-                        i6 = use.m27031u(parcel, readInt4);
-                    }
-                }
-                use.m27023m(parcel, m27036z4);
-                return new ywe(i6);
-            case 4:
-                int m27036z5 = use.m27036z(parcel);
-                while (parcel.dataPosition() < m27036z5) {
-                    int readInt5 = parcel.readInt();
-                    if (((char) readInt5) != 1) {
-                        use.m27035y(parcel, readInt5);
-                    } else {
-                        bArr = use.m27012b(parcel, readInt5);
-                    }
-                }
-                use.m27023m(parcel, m27036z5);
-                return new j0f(bArr);
-            case 5:
-                int m27036z6 = use.m27036z(parcel);
-                String str19 = null;
-                while (parcel.dataPosition() < m27036z6) {
-                    int readInt6 = parcel.readInt();
-                    char c2 = (char) readInt6;
-                    if (c2 == 2) {
-                        str7 = use.m27018h(parcel, readInt6);
-                    } else if (c2 != 3) {
-                        use.m27035y(parcel, readInt6);
-                    } else {
-                        str19 = use.m27018h(parcel, readInt6);
-                    }
-                }
-                use.m27023m(parcel, m27036z6);
-                kc0 kc0Var = new kc0();
-                kc0Var.f36520a = str7;
-                kc0Var.f36521b = str19;
-                return kc0Var;
-            case 6:
-                int m27036z7 = use.m27036z(parcel);
-                int i7 = 0;
-                while (parcel.dataPosition() < m27036z7) {
-                    int readInt7 = parcel.readInt();
-                    char c3 = (char) readInt7;
-                    if (c3 == 1) {
-                        i7 = use.m27031u(parcel, readInt7);
-                    } else if (c3 != 2) {
-                        use.m27035y(parcel, readInt7);
-                    } else {
-                        bundle = use.m27011a(parcel, readInt7);
-                    }
-                }
-                use.m27023m(parcel, m27036z7);
-                return new g0f(i7, bundle);
-            case 7:
-                int m27036z8 = use.m27036z(parcel);
-                double d = 0.0d;
-                String str20 = null;
-                ArrayList arrayList5 = null;
-                ly5 ly5Var = null;
-                ia1 ia1Var = null;
-                ArrayList arrayList6 = null;
-                pne pneVar = null;
-                ywe yweVar = null;
-                boolean z3 = false;
-                boolean z4 = false;
-                boolean z5 = false;
-                boolean z6 = false;
-                boolean z7 = false;
-                boolean z8 = false;
-                boolean z9 = false;
-                boolean z10 = false;
-                while (parcel.dataPosition() < m27036z8) {
-                    int readInt8 = parcel.readInt();
-                    switch ((char) readInt8) {
-                        case 2:
-                            str20 = use.m27018h(parcel, readInt8);
-                            break;
-                        case 3:
-                            arrayList5 = use.m27020j(parcel, readInt8);
-                            break;
-                        case 4:
-                            z3 = use.m27024n(parcel, readInt8);
-                            break;
-                        case 5:
-                            ly5Var = (ly5) use.m27017g(parcel, readInt8, ly5.CREATOR);
-                            break;
-                        case 6:
-                            z4 = use.m27024n(parcel, readInt8);
-                            break;
-                        case 7:
-                            ia1Var = (ia1) use.m27017g(parcel, readInt8, ia1.CREATOR);
-                            break;
-                        case '\b':
-                            z5 = use.m27024n(parcel, readInt8);
-                            break;
-                        case '\t':
-                            d = use.m27027q(parcel, readInt8);
-                            break;
-                        case '\n':
-                            z6 = use.m27024n(parcel, readInt8);
-                            break;
-                        case 11:
-                            z7 = use.m27024n(parcel, readInt8);
-                            break;
-                        case '\f':
-                            z8 = use.m27024n(parcel, readInt8);
-                            break;
-                        case '\r':
-                            arrayList6 = use.m27020j(parcel, readInt8);
-                            break;
-                        case 14:
-                            z9 = use.m27024n(parcel, readInt8);
-                            break;
-                        case 15:
-                            use.m27031u(parcel, readInt8);
-                            break;
-                        case 16:
-                            z10 = use.m27024n(parcel, readInt8);
-                            break;
-                        case 17:
-                            pneVar = (pne) use.m27017g(parcel, readInt8, pne.CREATOR);
-                            break;
-                        case 18:
-                            yweVar = (ywe) use.m27017g(parcel, readInt8, ywe.CREATOR);
-                            break;
-                        default:
-                            use.m27035y(parcel, readInt8);
-                            break;
-                    }
-                }
-                use.m27023m(parcel, m27036z8);
-                return new ka1(str20, arrayList5, z3, ly5Var, z4, ia1Var, z5, d, z6, z7, z8, arrayList6, z9, z10, pneVar, yweVar);
-            case 8:
-                int m27036z9 = use.m27036z(parcel);
-                String str21 = null;
-                int i8 = 0;
-                while (parcel.dataPosition() < m27036z9) {
-                    int readInt9 = parcel.readInt();
-                    char c4 = (char) readInt9;
-                    if (c4 == 2) {
-                        str6 = use.m27018h(parcel, readInt9);
-                    } else if (c4 == 3) {
-                        str21 = use.m27018h(parcel, readInt9);
-                    } else if (c4 != 4) {
-                        use.m27035y(parcel, readInt9);
-                    } else {
-                        i8 = use.m27031u(parcel, readInt9);
-                    }
-                }
-                use.m27023m(parcel, m27036z9);
-                nn5 nn5Var = new nn5();
-                nn5Var.f46340a = str6;
-                nn5Var.f46341b = str21;
-                nn5Var.f46342c = i8;
-                return nn5Var;
-            case 9:
-                int m27036z10 = use.m27036z(parcel);
-                String str22 = null;
-                tnb tnbVar = null;
-                x6c x6cVar = null;
-                x6c x6cVar2 = null;
-                while (parcel.dataPosition() < m27036z10) {
-                    int readInt10 = parcel.readInt();
-                    char c5 = (char) readInt10;
-                    if (c5 == 2) {
-                        str5 = use.m27018h(parcel, readInt10);
-                    } else if (c5 == 3) {
-                        str22 = use.m27018h(parcel, readInt10);
-                    } else if (c5 == 4) {
-                        tnbVar = (tnb) use.m27017g(parcel, readInt10, tnb.CREATOR);
-                    } else if (c5 == 5) {
-                        x6cVar = (x6c) use.m27017g(parcel, readInt10, x6c.CREATOR);
-                    } else if (c5 != 6) {
-                        use.m27035y(parcel, readInt10);
-                    } else {
-                        x6cVar2 = (x6c) use.m27017g(parcel, readInt10, x6c.CREATOR);
-                    }
-                }
-                use.m27023m(parcel, m27036z10);
-                spc spcVar = new spc();
-                spcVar.f67317a = str5;
-                spcVar.f67318b = str22;
-                spcVar.f67319c = tnbVar;
-                spcVar.f67320d = x6cVar;
-                spcVar.f67321e = x6cVar2;
-                return spcVar;
-            case 10:
-                int m27036z11 = use.m27036z(parcel);
-                String str23 = null;
-                int i9 = 0;
-                while (parcel.dataPosition() < m27036z11) {
-                    int readInt11 = parcel.readInt();
-                    char c6 = (char) readInt11;
-                    if (c6 == 1) {
-                        str4 = use.m27018h(parcel, readInt11);
-                    } else if (c6 == 2) {
-                        f = use.m27028r(parcel, readInt11);
-                    } else if (c6 == 3) {
-                        str23 = use.m27018h(parcel, readInt11);
-                    } else if (c6 != 4) {
-                        use.m27035y(parcel, readInt11);
-                    } else {
-                        i9 = use.m27031u(parcel, readInt11);
-                    }
-                }
-                use.m27023m(parcel, m27036z11);
-                return new m6f(f, i9, str4, str23);
-            case 11:
-                int m27036z12 = use.m27036z(parcel);
-                int i10 = 0;
-                while (parcel.dataPosition() < m27036z12) {
-                    int readInt12 = parcel.readInt();
-                    char c7 = (char) readInt12;
-                    if (c7 == 1) {
-                        f = use.m27028r(parcel, readInt12);
-                    } else if (c7 != 2) {
-                        use.m27035y(parcel, readInt12);
-                    } else {
-                        i10 = use.m27031u(parcel, readInt12);
-                    }
-                }
-                use.m27023m(parcel, m27036z12);
-                return new r6f(f, i10);
-            case 12:
-                int m27036z13 = use.m27036z(parcel);
-                ArrayList arrayList7 = null;
-                String[] strArr2 = null;
-                while (parcel.dataPosition() < m27036z13) {
-                    int readInt13 = parcel.readInt();
-                    char c8 = (char) readInt13;
-                    if (c8 == 1) {
-                        status = (Status) use.m27017g(parcel, readInt13, Status.CREATOR);
-                    } else if (c8 == 2) {
-                        arrayList7 = use.m27022l(parcel, readInt13, qhf.CREATOR);
-                    } else if (c8 != 3) {
-                        use.m27035y(parcel, readInt13);
-                    } else {
-                        strArr2 = use.m27019i(parcel, readInt13);
-                    }
-                }
-                use.m27023m(parcel, m27036z13);
-                g5f g5fVar = new g5f();
-                g5fVar.f20596a = status;
-                g5fVar.f20597b = arrayList7;
-                g5fVar.f20598c = strArr2;
-                return g5fVar;
-            case 13:
-                int m27036z14 = use.m27036z(parcel);
-                while (parcel.dataPosition() < m27036z14) {
-                    int readInt14 = parcel.readInt();
-                    if (((char) readInt14) != 1) {
-                        use.m27035y(parcel, readInt14);
-                    } else {
-                        pendingIntent = (PendingIntent) use.m27017g(parcel, readInt14, PendingIntent.CREATOR);
-                    }
-                }
-                use.m27023m(parcel, m27036z14);
-                return new j5f(pendingIntent);
-            case 14:
-                int m27036z15 = use.m27036z(parcel);
-                String str24 = null;
-                String str25 = null;
-                nme nmeVar = null;
-                String str26 = null;
-                String str27 = null;
-                Float f2 = null;
-                cdf cdfVar = null;
-                while (parcel.dataPosition() < m27036z15) {
-                    int readInt15 = parcel.readInt();
-                    switch ((char) readInt15) {
-                        case 1:
-                            str24 = use.m27018h(parcel, readInt15);
-                            break;
-                        case 2:
-                            str25 = use.m27018h(parcel, readInt15);
-                            break;
-                        case 3:
-                            nmeVar = (nme) use.m27017g(parcel, readInt15, nme.CREATOR);
-                            break;
-                        case 4:
-                            str26 = use.m27018h(parcel, readInt15);
-                            break;
-                        case 5:
-                            str27 = use.m27018h(parcel, readInt15);
-                            break;
-                        case 6:
-                            f2 = use.m27029s(parcel, readInt15);
-                            break;
-                        case 7:
-                            cdfVar = (cdf) use.m27017g(parcel, readInt15, cdf.CREATOR);
-                            break;
-                        default:
-                            use.m27035y(parcel, readInt15);
-                            break;
-                    }
-                }
-                use.m27023m(parcel, m27036z15);
-                return new k5f(str24, str25, nmeVar, str26, str27, f2, cdfVar);
-            case 15:
-                try {
-                    return q21.m22406a(parcel.readInt());
-                } catch (p21 e) {
-                    xub.m31024m(e);
-                    return null;
-                }
-            case 16:
-                int m27036z16 = use.m27036z(parcel);
-                String str28 = null;
-                String str29 = null;
-                ArrayList arrayList8 = null;
-                String str30 = null;
-                boolean z11 = false;
-                while (parcel.dataPosition() < m27036z16) {
-                    int readInt16 = parcel.readInt();
-                    switch ((char) readInt16) {
-                        case 2:
-                            arrayList4 = use.m27015e(parcel, readInt16);
-                            break;
-                        case 3:
-                        default:
-                            use.m27035y(parcel, readInt16);
-                            break;
-                        case 4:
-                            str28 = use.m27018h(parcel, readInt16);
-                            break;
-                        case 5:
-                            str29 = use.m27018h(parcel, readInt16);
-                            break;
-                        case 6:
-                            arrayList8 = use.m27015e(parcel, readInt16);
-                            break;
-                        case 7:
-                            z11 = use.m27024n(parcel, readInt16);
-                            break;
-                        case '\b':
-                            str30 = use.m27018h(parcel, readInt16);
-                            break;
-                    }
-                }
-                use.m27023m(parcel, m27036z16);
-                yp5 yp5Var = new yp5();
-                yp5Var.f87926a = arrayList4;
-                yp5Var.f87927b = str28;
-                yp5Var.f87928c = str29;
-                yp5Var.f87929d = arrayList8;
-                yp5Var.f87930e = z11;
-                yp5Var.f87931f = str30;
-                return yp5Var;
-            case 17:
-                int m27036z17 = use.m27036z(parcel);
-                int[] iArr = null;
-                RemoteViews remoteViews = null;
-                byte[] bArr2 = null;
-                while (parcel.dataPosition() < m27036z17) {
-                    int readInt17 = parcel.readInt();
-                    char c9 = (char) readInt17;
-                    if (c9 == 1) {
-                        strArr = use.m27019i(parcel, readInt17);
-                    } else if (c9 == 2) {
-                        iArr = use.m27014d(parcel, readInt17);
-                    } else if (c9 == 3) {
-                        remoteViews = (RemoteViews) use.m27017g(parcel, readInt17, RemoteViews.CREATOR);
-                    } else if (c9 != 4) {
-                        use.m27035y(parcel, readInt17);
-                    } else {
-                        bArr2 = use.m27012b(parcel, readInt17);
-                    }
-                }
-                use.m27023m(parcel, m27036z17);
-                n9f n9fVar = new n9f();
-                n9fVar.f45005a = strArr;
-                n9fVar.f45006b = iArr;
-                n9fVar.f45007c = remoteViews;
-                n9fVar.f45008d = bArr2;
-                return n9fVar;
-            case 18:
-                int m27036z18 = use.m27036z(parcel);
-                nme nmeVar2 = null;
-                int i11 = 0;
-                while (parcel.dataPosition() < m27036z18) {
-                    int readInt18 = parcel.readInt();
-                    char c10 = (char) readInt18;
-                    if (c10 == 1) {
-                        i11 = use.m27031u(parcel, readInt18);
-                    } else if (c10 == 2) {
-                        arrayList3 = use.m27022l(parcel, readInt18, k5f.CREATOR);
-                    } else if (c10 != 3) {
-                        use.m27035y(parcel, readInt18);
-                    } else {
-                        nmeVar2 = (nme) use.m27017g(parcel, readInt18, nme.CREATOR);
-                    }
-                }
-                use.m27023m(parcel, m27036z18);
-                return new o9f(i11, arrayList3, nmeVar2);
-            case 19:
-                int m27036z19 = use.m27036z(parcel);
-                long j = 0;
-                byte[] bArr3 = null;
-                byte[] bArr4 = null;
-                byte[] bArr5 = null;
-                while (parcel.dataPosition() < m27036z19) {
-                    int readInt19 = parcel.readInt();
-                    char c11 = (char) readInt19;
-                    if (c11 == 1) {
-                        j = use.m27033w(parcel, readInt19);
-                    } else if (c11 == 2) {
-                        bArr3 = use.m27012b(parcel, readInt19);
-                    } else if (c11 == 3) {
-                        bArr4 = use.m27012b(parcel, readInt19);
-                    } else if (c11 != 4) {
-                        use.m27035y(parcel, readInt19);
-                    } else {
-                        bArr5 = use.m27012b(parcel, readInt19);
-                    }
-                }
-                use.m27023m(parcel, m27036z19);
-                return new t9f(j, bArr3, bArr4, bArr5);
-            case 20:
-                int m27036z20 = use.m27036z(parcel);
-                ArrayList arrayList9 = new ArrayList();
-                ArrayList arrayList10 = new ArrayList();
-                ArrayList arrayList11 = new ArrayList();
-                ArrayList arrayList12 = arrayList10;
-                ArrayList arrayList13 = arrayList11;
-                ArrayList arrayList14 = new ArrayList();
-                ArrayList arrayList15 = new ArrayList();
-                ArrayList arrayList16 = new ArrayList();
-                tnb tnbVar2 = null;
-                String str31 = null;
-                String str32 = null;
-                String str33 = null;
-                String str34 = null;
-                String str35 = null;
-                String str36 = null;
-                String str37 = null;
-                String str38 = null;
-                String str39 = null;
-                String str40 = null;
-                String str41 = null;
-                ge6 ge6Var = null;
-                int i12 = 0;
-                boolean z12 = false;
-                while (parcel.dataPosition() < m27036z20) {
-                    int readInt20 = parcel.readInt();
-                    tnb tnbVar3 = tnbVar2;
-                    switch ((char) readInt20) {
-                        case 2:
-                            str3 = use.m27018h(parcel, readInt20);
-                            break;
-                        case 3:
-                            str35 = use.m27018h(parcel, readInt20);
-                            break;
-                        case 4:
-                            str36 = use.m27018h(parcel, readInt20);
-                            break;
-                        case 5:
-                            str37 = use.m27018h(parcel, readInt20);
-                            break;
-                        case 6:
-                            str38 = use.m27018h(parcel, readInt20);
-                            break;
-                        case 7:
-                            str39 = use.m27018h(parcel, readInt20);
-                            break;
-                        case '\b':
-                            str33 = use.m27018h(parcel, readInt20);
-                            break;
-                        case '\t':
-                            str32 = use.m27018h(parcel, readInt20);
-                            break;
-                        case '\n':
-                            str31 = use.m27018h(parcel, readInt20);
-                            break;
-                        case 11:
-                            str34 = use.m27018h(parcel, readInt20);
-                            break;
-                        case '\f':
-                            i12 = use.m27031u(parcel, readInt20);
-                            break;
-                        case '\r':
-                            arrayList9 = use.m27022l(parcel, readInt20, spc.CREATOR);
-                            break;
-                        case 14:
-                            tnbVar2 = (tnb) use.m27017g(parcel, readInt20, tnb.CREATOR);
-                            continue;
-                        case 15:
-                            arrayList12 = use.m27022l(parcel, readInt20, LatLng.CREATOR);
-                            break;
-                        case 16:
-                            str40 = use.m27018h(parcel, readInt20);
-                            break;
-                        case 17:
-                            str41 = use.m27018h(parcel, readInt20);
-                            break;
-                        case 18:
-                            arrayList13 = use.m27022l(parcel, readInt20, dv5.CREATOR);
-                            break;
-                        case 19:
-                            z12 = use.m27024n(parcel, readInt20);
-                            break;
-                        case 20:
-                            arrayList14 = use.m27022l(parcel, readInt20, x6c.CREATOR);
-                            break;
-                        case 21:
-                            arrayList15 = use.m27022l(parcel, readInt20, thb.CREATOR);
-                            break;
-                        case 22:
-                            arrayList16 = use.m27022l(parcel, readInt20, x6c.CREATOR);
-                            break;
-                        case 23:
-                            ge6Var = (ge6) use.m27017g(parcel, readInt20, ge6.CREATOR);
-                            break;
-                        default:
-                            use.m27035y(parcel, readInt20);
-                            break;
-                    }
-                    tnbVar2 = tnbVar3;
-                }
-                use.m27023m(parcel, m27036z20);
-                ie6 ie6Var = new ie6();
-                ie6Var.f29803a = str3;
-                ie6Var.f29804b = str35;
-                ie6Var.f29805c = str36;
-                ie6Var.f29806d = str37;
-                ie6Var.f29807e = str38;
-                ie6Var.f29808f = str39;
-                ie6Var.f29809h = str33;
-                ie6Var.f29810n = str32;
-                ie6Var.f29811r = str31;
-                ie6Var.f29812s = str34;
-                ie6Var.f29813w = i12;
-                ie6Var.f29814x = arrayList9;
-                ie6Var.f29815y = tnbVar2;
-                ie6Var.f29794E = arrayList12;
-                ie6Var.f29795F = str40;
-                ie6Var.f29796G = str41;
-                ie6Var.f29797H = arrayList13;
-                ie6Var.f29798I = z12;
-                ie6Var.f29799J = arrayList14;
-                ie6Var.f29800K = arrayList15;
-                ie6Var.f29801L = arrayList16;
-                ie6Var.f29802M = ge6Var;
-                return ie6Var;
-            case 21:
-                int m27036z21 = use.m27036z(parcel);
-                int i13 = -1;
-                String str42 = null;
-                String str43 = null;
-                String str44 = null;
-                String str45 = null;
-                String str46 = null;
-                ArrayList arrayList17 = null;
-                String str47 = null;
-                String str48 = null;
-                String str49 = null;
-                byte[] bArr6 = null;
-                String str50 = null;
-                eif eifVar = null;
-                Integer num = null;
-                int i14 = 0;
-                int i15 = 0;
-                int i16 = 0;
-                boolean z13 = false;
-                while (parcel.dataPosition() < m27036z21) {
-                    int readInt21 = parcel.readInt();
-                    switch ((char) readInt21) {
-                        case 2:
-                            str42 = use.m27018h(parcel, readInt21);
-                            break;
-                        case 3:
-                            str43 = use.m27018h(parcel, readInt21);
-                            break;
-                        case 4:
-                            str44 = use.m27018h(parcel, readInt21);
-                            break;
-                        case 5:
-                            str45 = use.m27018h(parcel, readInt21);
-                            break;
-                        case 6:
-                            str46 = use.m27018h(parcel, readInt21);
-                            break;
-                        case 7:
-                            i14 = use.m27031u(parcel, readInt21);
-                            break;
-                        case '\b':
-                            arrayList17 = use.m27022l(parcel, readInt21, huc.CREATOR);
-                            break;
-                        case '\t':
-                            i15 = use.m27031u(parcel, readInt21);
-                            break;
-                        case '\n':
-                            i13 = use.m27031u(parcel, readInt21);
-                            break;
-                        case 11:
-                            str47 = use.m27018h(parcel, readInt21);
-                            break;
-                        case '\f':
-                            str48 = use.m27018h(parcel, readInt21);
-                            break;
-                        case '\r':
-                            i16 = use.m27031u(parcel, readInt21);
-                            break;
-                        case 14:
-                            str49 = use.m27018h(parcel, readInt21);
-                            break;
-                        case 15:
-                            bArr6 = use.m27012b(parcel, readInt21);
-                            break;
-                        case 16:
-                            str50 = use.m27018h(parcel, readInt21);
-                            break;
-                        case 17:
-                            z13 = use.m27024n(parcel, readInt21);
-                            break;
-                        case 18:
-                            eifVar = (eif) use.m27017g(parcel, readInt21, eif.CREATOR);
-                            break;
-                        case 19:
-                            num = use.m27032v(parcel, readInt21);
-                            break;
-                        default:
-                            use.m27035y(parcel, readInt21);
-                            break;
-                    }
-                }
-                use.m27023m(parcel, m27036z21);
-                return new CastDevice(str42, str43, str44, str45, str46, i14, arrayList17, i15, i13, str47, str48, i16, str49, bArr6, str50, z13, eifVar, num);
-            case 22:
-                int m27036z22 = use.m27036z(parcel);
-                boolean z14 = true;
-                String str51 = null;
-                String str52 = null;
-                String str53 = null;
-                String str54 = null;
-                int i17 = 0;
-                int i18 = 0;
-                boolean z15 = false;
-                int i19 = 0;
-                while (parcel.dataPosition() < m27036z22) {
-                    int readInt22 = parcel.readInt();
-                    switch ((char) readInt22) {
-                        case 2:
-                            str51 = use.m27018h(parcel, readInt22);
-                            break;
-                        case 3:
-                            i17 = use.m27031u(parcel, readInt22);
-                            break;
-                        case 4:
-                            i18 = use.m27031u(parcel, readInt22);
-                            break;
-                        case 5:
-                            str52 = use.m27018h(parcel, readInt22);
-                            break;
-                        case 6:
-                            str53 = use.m27018h(parcel, readInt22);
-                            break;
-                        case 7:
-                            z14 = use.m27024n(parcel, readInt22);
-                            break;
-                        case '\b':
-                            str54 = use.m27018h(parcel, readInt22);
-                            break;
-                        case '\t':
-                            z15 = use.m27024n(parcel, readInt22);
-                            break;
-                        case '\n':
-                            i19 = use.m27031u(parcel, readInt22);
-                            break;
-                        default:
-                            use.m27035y(parcel, readInt22);
-                            break;
-                    }
-                }
-                use.m27023m(parcel, m27036z22);
-                return new mbf(str51, i17, i18, str52, str53, z14, str54, z15, i19);
-            case 23:
-                int m27036z23 = use.m27036z(parcel);
-                String str55 = null;
-                String[] strArr3 = null;
-                String str56 = null;
-                k6d k6dVar = null;
-                k6d k6dVar2 = null;
-                ie6[] ie6VarArr = null;
-                so7[] so7VarArr = null;
-                UserAddress userAddress = null;
-                UserAddress userAddress2 = null;
-                nn5[] nn5VarArr = null;
-                while (parcel.dataPosition() < m27036z23) {
-                    int readInt23 = parcel.readInt();
-                    switch ((char) readInt23) {
-                        case 2:
-                            str2 = use.m27018h(parcel, readInt23);
-                            break;
-                        case 3:
-                            str55 = use.m27018h(parcel, readInt23);
-                            break;
-                        case 4:
-                            strArr3 = use.m27019i(parcel, readInt23);
-                            break;
-                        case 5:
-                            str56 = use.m27018h(parcel, readInt23);
-                            break;
-                        case 6:
-                            k6dVar = (k6d) use.m27017g(parcel, readInt23, k6d.CREATOR);
-                            break;
-                        case 7:
-                            k6dVar2 = (k6d) use.m27017g(parcel, readInt23, k6d.CREATOR);
-                            break;
-                        case '\b':
-                            ie6VarArr = (ie6[]) use.m27021k(parcel, readInt23, ie6.CREATOR);
-                            break;
-                        case '\t':
-                            so7VarArr = (so7[]) use.m27021k(parcel, readInt23, so7.CREATOR);
-                            break;
-                        case '\n':
-                            userAddress = (UserAddress) use.m27017g(parcel, readInt23, UserAddress.CREATOR);
-                            break;
-                        case 11:
-                            userAddress2 = (UserAddress) use.m27017g(parcel, readInt23, UserAddress.CREATOR);
-                            break;
-                        case '\f':
-                            nn5VarArr = (nn5[]) use.m27021k(parcel, readInt23, nn5.CREATOR);
-                            break;
-                        default:
-                            use.m27035y(parcel, readInt23);
-                            break;
-                    }
-                }
-                use.m27023m(parcel, m27036z23);
-                MaskedWallet maskedWallet = new MaskedWallet();
-                maskedWallet.f9644a = str2;
-                maskedWallet.f9645b = str55;
-                maskedWallet.f9646c = strArr3;
-                maskedWallet.f9647d = str56;
-                maskedWallet.f9648e = k6dVar;
-                maskedWallet.f9649f = k6dVar2;
-                maskedWallet.f9650h = ie6VarArr;
-                maskedWallet.f9651n = so7VarArr;
-                maskedWallet.f9652r = userAddress;
-                maskedWallet.f9653s = userAddress2;
-                maskedWallet.f9654w = nn5VarArr;
-                return maskedWallet;
-            case 24:
-                int m27036z24 = use.m27036z(parcel);
-                boolean z16 = false;
-                while (parcel.dataPosition() < m27036z24) {
-                    int readInt24 = parcel.readInt();
-                    char c12 = (char) readInt24;
-                    if (c12 == 1) {
-                        z16 = use.m27024n(parcel, readInt24);
-                    } else if (c12 != 2) {
-                        use.m27035y(parcel, readInt24);
-                    } else {
-                        arrayList2 = use.m27020j(parcel, readInt24);
-                    }
-                }
-                use.m27023m(parcel, m27036z24);
-                return new cdf(arrayList2, z16);
-            case 25:
-                int m27036z25 = use.m27036z(parcel);
-                while (parcel.dataPosition() < m27036z25) {
-                    int readInt25 = parcel.readInt();
-                    if (((char) readInt25) != 1) {
-                        use.m27035y(parcel, readInt25);
-                    } else {
-                        arrayList = use.m27022l(parcel, readInt25, t9f.CREATOR);
-                    }
-                }
-                use.m27023m(parcel, m27036z25);
-                return new ddf(arrayList);
-            case 26:
-                int m27036z26 = use.m27036z(parcel);
-                int i20 = 1;
-                String str57 = null;
-                String str58 = null;
-                String str59 = null;
-                g0f[] g0fVarArr = null;
-                String str60 = null;
-                mff mffVar = null;
-                boolean z17 = false;
-                boolean z18 = false;
-                while (parcel.dataPosition() < m27036z26) {
-                    int readInt26 = parcel.readInt();
-                    char c13 = (char) readInt26;
-                    if (c13 == 11) {
-                        str60 = use.m27018h(parcel, readInt26);
-                    } else if (c13 != '\f') {
-                        switch (c13) {
-                            case 1:
-                                str57 = use.m27018h(parcel, readInt26);
-                                break;
-                            case 2:
-                                str58 = use.m27018h(parcel, readInt26);
-                                break;
-                            case 3:
-                                z17 = use.m27024n(parcel, readInt26);
-                                break;
-                            case 4:
-                                i20 = use.m27031u(parcel, readInt26);
-                                break;
-                            case 5:
-                                z18 = use.m27024n(parcel, readInt26);
-                                break;
-                            case 6:
-                                str59 = use.m27018h(parcel, readInt26);
-                                break;
-                            case 7:
-                                g0fVarArr = (g0f[]) use.m27021k(parcel, readInt26, g0f.CREATOR);
-                                break;
-                            default:
-                                use.m27035y(parcel, readInt26);
-                                break;
-                        }
-                    } else {
-                        mffVar = (mff) use.m27017g(parcel, readInt26, mff.CREATOR);
-                    }
-                }
-                use.m27023m(parcel, m27036z26);
-                return new xcf(str57, str58, z17, i20, z18, str59, g0fVarArr, str60, mffVar);
-            case 27:
-                int m27036z27 = use.m27036z(parcel);
-                long j2 = 0;
-                int i21 = 0;
-                int i22 = 0;
-                int i23 = 0;
-                int i24 = 0;
-                while (parcel.dataPosition() < m27036z27) {
-                    int readInt27 = parcel.readInt();
-                    char c14 = (char) readInt27;
-                    if (c14 == 1) {
-                        i21 = use.m27031u(parcel, readInt27);
-                    } else if (c14 == 2) {
-                        i22 = use.m27031u(parcel, readInt27);
-                    } else if (c14 == 3) {
-                        i23 = use.m27031u(parcel, readInt27);
-                    } else if (c14 == 4) {
-                        i24 = use.m27031u(parcel, readInt27);
-                    } else if (c14 != 5) {
-                        use.m27035y(parcel, readInt27);
-                    } else {
-                        j2 = use.m27033w(parcel, readInt27);
-                    }
-                }
-                use.m27023m(parcel, m27036z27);
-                return new jff(i21, i22, i23, j2, i24);
-            case 28:
-                int m27036z28 = use.m27036z(parcel);
-                float[] fArr = null;
-                Bitmap bitmap = null;
-                int i25 = 0;
-                int i26 = 0;
-                int i27 = 0;
-                int i28 = 0;
-                int i29 = 0;
-                while (parcel.dataPosition() < m27036z28) {
-                    int readInt28 = parcel.readInt();
-                    switch ((char) readInt28) {
-                        case 1:
-                            int m27034x = use.m27034x(parcel, readInt28);
-                            int dataPosition = parcel.dataPosition();
-                            if (m27034x == 0) {
-                                fArr = null;
-                                break;
-                            } else {
-                                float[] createFloatArray = parcel.createFloatArray();
-                                parcel.setDataPosition(dataPosition + m27034x);
-                                fArr = createFloatArray;
-                                break;
+    /* renamed from: b */
+    public final float m15079b(float f, float f2, float f3) {
+        if (this.f39291O == null) {
+            return 1.0f;
+        }
+        float max = f2 / Math.max(1.0f, f3);
+        return Math.min(m15078a(f), Math.min(m15078a(f - max), m15078a(f + max)));
+    }
+
+    /* JADX WARN: Code restructure failed: missing block: B:9:0x0024, code lost:
+    
+        if (r3 != 3) goto L37;
+     */
+    /* renamed from: d */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final boolean m15080d(MotionEvent motionEvent) {
+        int i = 0;
+        if (this.f39299h > 1.01f) {
+            float m8796M = AbstractC0361gm.m8796M(1.0f);
+            int actionMasked = motionEvent.getActionMasked();
+            j0f j0fVar = this.f39290N;
+            boolean z = true;
+            if (actionMasked == 0) {
+                removeCallbacks(j0fVar);
+                this.f39287K = true;
+                this.f39288L = false;
+                this.f39284H = motionEvent.getX();
+                motionEvent.getY();
+                this.f39285I = this.f39300n;
+                SystemClock.uptimeMillis();
+                return true;
+            }
+            j0f j0fVar2 = this.f39289M;
+            if (actionMasked != 1) {
+                if (actionMasked == 2) {
+                    if (this.f39287K) {
+                        if (!this.f39288L && Math.abs(motionEvent.getX() - this.f39284H) > m8796M * 10.0f) {
+                            this.f39288L = true;
+                            if (!this.f39303w) {
+                                setShown(true);
                             }
-                        case 2:
-                            bitmap = (Bitmap) use.m27017g(parcel, readInt28, Bitmap.CREATOR);
-                            break;
-                        case 3:
-                            i25 = use.m27031u(parcel, readInt28);
-                            break;
-                        case 4:
-                            i26 = use.m27031u(parcel, readInt28);
-                            break;
-                        case 5:
-                            i27 = use.m27031u(parcel, readInt28);
-                            break;
-                        case 6:
-                            i28 = use.m27031u(parcel, readInt28);
-                            break;
-                        case 7:
-                            i29 = use.m27031u(parcel, readInt28);
-                            break;
-                        default:
-                            use.m27035y(parcel, readInt28);
-                            break;
-                    }
-                }
-                use.m27023m(parcel, m27036z28);
-                return new vff(fArr, bitmap, i25, i26, i27, i28, i29);
-            default:
-                int m27036z29 = use.m27036z(parcel);
-                ArrayList arrayList18 = null;
-                float[] fArr2 = null;
-                Bitmap bitmap2 = null;
-                ArrayList arrayList19 = null;
-                while (parcel.dataPosition() < m27036z29) {
-                    int readInt29 = parcel.readInt();
-                    char c15 = (char) readInt29;
-                    if (c15 == 1) {
-                        arrayList18 = use.m27022l(parcel, readInt29, vff.CREATOR);
-                    } else if (c15 == 2) {
-                        int m27034x2 = use.m27034x(parcel, readInt29);
-                        int dataPosition2 = parcel.dataPosition();
-                        if (m27034x2 == 0) {
-                            fArr2 = null;
-                        } else {
-                            float[] createFloatArray2 = parcel.createFloatArray();
-                            parcel.setDataPosition(dataPosition2 + m27034x2);
-                            fArr2 = createFloatArray2;
+                            this.f39304x = true;
+                            invalidate();
                         }
-                    } else if (c15 == 3) {
-                        bitmap2 = (Bitmap) use.m27017g(parcel, readInt29, Bitmap.CREATOR);
-                    } else if (c15 != 4) {
-                        use.m27035y(parcel, readInt29);
-                    } else {
-                        int m27034x3 = use.m27034x(parcel, readInt29);
-                        int dataPosition3 = parcel.dataPosition();
-                        if (m27034x3 == 0) {
-                            arrayList19 = null;
-                        } else {
-                            ArrayList arrayList20 = new ArrayList();
-                            int readInt30 = parcel.readInt();
-                            for (int i30 = 0; i30 < readInt30; i30++) {
-                                arrayList20.add(Float.valueOf(parcel.readFloat()));
+                        if (this.f39288L) {
+                            float pow = (float) Math.pow(2.0d, Math.max(0.0f, Math.min(m15076e(this.f39299h), m15076e(this.f39285I) - ((motionEvent.getX() - this.f39284H) / (m8796M * 30.0f)))));
+                            float floor = (float) Math.floor(m15076e(pow) * 10.0f);
+                            if (floor != this.f39286J) {
+                                this.f39286J = floor;
+                                try {
+                                    performHapticFeedback(floor % 10.0f != 0.0f ? 4 : 3);
+                                } catch (Exception unused) {
+                                }
                             }
-                            parcel.setDataPosition(dataPosition3 + m27034x3);
-                            arrayList19 = arrayList20;
+                            this.f39300n = pow;
+                            k0f k0fVar = this.f39298f;
+                            if (k0fVar != null) {
+                                ((qp5) k0fVar).m24989a(pow);
+                            }
+                            removeCallbacks(j0fVar2);
+                            invalidate();
+                            return true;
                         }
+                        return true;
                     }
                 }
-                use.m27023m(parcel, m27036z29);
-                return new xff(arrayList18, fArr2, bitmap2, arrayList19);
+            }
+            if (this.f39287K) {
+                this.f39287K = false;
+                boolean z2 = this.f39288L;
+                ArrayList arrayList = this.f39297e;
+                if (z2) {
+                    int size = arrayList.size();
+                    while (true) {
+                        if (i >= size) {
+                            break;
+                        }
+                        Object obj = arrayList.get(i);
+                        i++;
+                        float floatValue = ((Float) obj).floatValue();
+                        if (Math.abs(m15076e(floatValue) - m15076e(this.f39300n)) < 0.075f) {
+                            this.f39300n = floatValue;
+                            k0f k0fVar2 = this.f39298f;
+                            if (k0fVar2 != null) {
+                                ((qp5) k0fVar2).m24989a(floatValue);
+                            }
+                        }
+                    }
+                    removeCallbacks(j0fVar);
+                    postDelayed(j0fVar, 1000L);
+                    postDelayed(j0fVar2, 5000L);
+                    return true;
+                }
+                if (motionEvent.getActionMasked() == 1) {
+                    if (!this.f39303w) {
+                        setShown(true);
+                        return true;
+                    }
+                    float width = getWidth();
+                    float min = Math.min(width, getHeight()) / 2.0f;
+                    float f = 20.0f * m8796M;
+                    float f2 = min - f;
+                    int size2 = arrayList.size();
+                    Float f3 = null;
+                    int i2 = 0;
+                    while (i2 < size2) {
+                        Object obj2 = arrayList.get(i2);
+                        i2++;
+                        Float f4 = (Float) obj2;
+                        boolean z3 = z;
+                        float f5 = width;
+                        float m15076e = (float) (1.5707963267948966d - ((((m15076e(f4.floatValue()) - m15076e(this.f39300n)) * 34.0f) * m8796M) / f2));
+                        float m15079b = (m15079b(m15076e, 19.0f * m8796M, f2) * min) - f;
+                        double d = m15076e;
+                        j0f j0fVar3 = j0fVar2;
+                        if (Math.hypot(motionEvent.getX() - ((((float) Math.cos(d)) * m15079b) + (f5 / 2.0f)), motionEvent.getY() - ((((float) Math.sin(d)) * m15079b) + (r4 / 2.0f))) < 24.0f * m8796M) {
+                            f3 = f4;
+                        }
+                        j0fVar2 = j0fVar3;
+                        z = z3;
+                        width = f5;
+                    }
+                    boolean z4 = z;
+                    j0f j0fVar4 = j0fVar2;
+                    if (f3 == null) {
+                        setShown(false);
+                        return z4;
+                    }
+                    this.f39300n = f3.floatValue();
+                    k0f k0fVar3 = this.f39298f;
+                    if (k0fVar3 != null) {
+                        ((qp5) k0fVar3).m24989a(f3.floatValue());
+                    }
+                    try {
+                        performHapticFeedback(3);
+                    } catch (Exception unused2) {
+                    }
+                    removeCallbacks(j0fVar4);
+                    postDelayed(j0fVar4, 5000L);
+                    invalidate();
+                    return z4;
+                }
+                return true;
+            }
+        }
+        return false;
+    }
+
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        Paint paint;
+        float f;
+        float f2;
+        float f3;
+        float f4;
+        float f5;
+        Canvas canvas2 = canvas;
+        long uptimeMillis = SystemClock.uptimeMillis();
+        float min = this.f39305y == 0 ? 0.016666668f : Math.min(0.033f, (uptimeMillis - r4) / 1000.0f);
+        this.f39305y = uptimeMillis;
+        float f6 = this.f39303w ? 1.0f : 0.0f;
+        float f7 = this.f39304x ? 1.0f : 0.0f;
+        float f8 = this.f39301r;
+        this.f39301r = (Math.min(1.0f, min * 14.0f) * (f6 - f8)) + f8;
+        float f9 = this.f39302s;
+        this.f39302s = (Math.min(1.0f, min * 16.0f) * (f7 - f9)) + f9;
+        boolean z = Math.abs(this.f39301r - f6) > 0.004f || Math.abs(this.f39302s - f7) > 0.004f;
+        if (!z) {
+            this.f39301r = f6;
+            this.f39302s = f7;
+        }
+        if (this.f39301r <= 0.004f || this.f39299h <= 1.01f) {
+            if (z) {
+                invalidate();
+                return;
+            }
+            return;
+        }
+        float width = getWidth();
+        float height = getHeight();
+        float min2 = Math.min(width, height) / 2.0f;
+        float f10 = width / 2.0f;
+        float f11 = height / 2.0f;
+        float m8796M = AbstractC0361gm.m8796M(1.0f);
+        float m15076e = m15076e(this.f39300n);
+        float f12 = 20.0f * m8796M;
+        float f13 = min2 - f12;
+        float f14 = (1.0f - this.f39302s) * this.f39301r;
+        TextPaint textPaint = this.f39295c;
+        if (f14 > 0.01f) {
+            int i = 0;
+            while (true) {
+                ArrayList arrayList = this.f39297e;
+                if (i >= arrayList.size()) {
+                    break;
+                }
+                float floatValue = ((Float) arrayList.get(i)).floatValue();
+                float m15076e2 = (m15076e(floatValue) - m15076e) * 34.0f * m8796M;
+                float f15 = (float) (1.5707963267948966d - (m15076e2 / f13));
+                float f16 = 19.0f * m8796M;
+                float m15079b = (m15079b(f15, f16, f13) * min2) - f12;
+                float f17 = f12;
+                float f18 = f13;
+                double d = f15;
+                float cos = (((float) Math.cos(d)) * m15079b) + f10;
+                float sin = (((float) Math.sin(d)) * m15079b) + f11;
+                float max = Math.max(0.0f, 1.0f - (Math.abs(m15076e2) / (0.9f * f18)));
+                if (max <= 0.0f) {
+                    f4 = f10;
+                    f5 = f14;
+                } else {
+                    float f19 = Float.MAX_VALUE;
+                    f4 = f10;
+                    f5 = f14;
+                    int i2 = 0;
+                    int i3 = 0;
+                    while (i2 < arrayList.size()) {
+                        int i4 = i2;
+                        float abs = Math.abs(m15076e(((Float) arrayList.get(i2)).floatValue()) - m15076e(this.f39300n));
+                        if (abs < f19) {
+                            f19 = abs;
+                            i3 = i4;
+                        }
+                        i2 = i4 + 1;
+                    }
+                    boolean z2 = i == i3 && Math.abs(m15076e2) < 17.0f * m8796M;
+                    canvas2.save();
+                    canvas2.rotate((float) Math.toDegrees(1.5707963267948966d - d), cos, sin);
+                    float f20 = (0.15f * max) + 0.85f;
+                    canvas2.scale(f20, f20, cos, sin);
+                    if (z2) {
+                        Paint paint2 = this.f39294b;
+                        paint2.setAlpha((int) (f5 * 107.0f));
+                        canvas2.drawCircle(cos, sin, f16, paint2);
+                        textPaint.setTextSize(m8796M * 16.0f);
+                        textPaint.setColor(-9390);
+                        textPaint.setAlpha((int) (f5 * 255.0f * max));
+                        canvas2.drawText(m15075c(this.f39300n), cos, (5.5f * m8796M) + sin, textPaint);
+                    } else {
+                        textPaint.setTextSize(15.0f * m8796M);
+                        textPaint.setColor(-1);
+                        textPaint.setAlpha((int) (f5 * 230.0f * max));
+                        textPaint.setShadowLayer(3.0f * m8796M, 0.0f, m8796M, 1711276032);
+                        canvas2.drawText(m15077f(floatValue), cos, (m8796M * 5.0f) + sin, textPaint);
+                        textPaint.clearShadowLayer();
+                    }
+                    canvas2.restore();
+                }
+                i++;
+                f12 = f17;
+                f13 = f18;
+                f10 = f4;
+                f14 = f5;
+            }
+        }
+        float f21 = f10;
+        float f22 = this.f39302s;
+        if (f22 > 0.01f) {
+            float f23 = 5.0f * m8796M;
+            float f24 = min2 - f23;
+            float f25 = f22 * this.f39301r;
+            float m15076e3 = m15076e(this.f39299h);
+            int i5 = 0;
+            while (true) {
+                int round = Math.round(m15076e3 * 10.0f);
+                paint = this.f39293a;
+                if (i5 > round) {
+                    break;
+                }
+                float f26 = i5 / 10.0f;
+                float m10325h = hb4.m10325h(f26, m15076e, 30.0f, m8796M);
+                float f27 = min2;
+                float f28 = (float) (1.5707963267948966d - (m10325h / f24));
+                float max2 = Math.max(0.0f, 1.0f - (Math.abs(m10325h) / (f24 * 1.1f)));
+                if (max2 <= 0.0f) {
+                    f = m8796M;
+                    f2 = m15076e;
+                    f3 = f21;
+                } else {
+                    boolean z3 = i5 % 10 == 0;
+                    float f29 = (z3 ? 12 : 7) * m8796M * max2;
+                    paint.setStrokeWidth((z3 ? 1.6f : 1.1f) * m8796M);
+                    paint.setColor(-1);
+                    paint.setAlpha((int) ((z3 ? xm7.f86684d4 : xm7.f86820y2) * f25 * max2));
+                    double d2 = f28;
+                    float cos2 = (float) Math.cos(d2);
+                    float sin2 = (float) Math.sin(d2);
+                    float m15078a = (m15078a(f28) * f27) - f23;
+                    float f30 = (cos2 * m15078a) + f21;
+                    float f31 = (sin2 * m15078a) + f11;
+                    float f32 = m15078a - f29;
+                    float f33 = (cos2 * f32) + f21;
+                    float f34 = (f32 * sin2) + f11;
+                    f = m8796M;
+                    f2 = m15076e;
+                    f3 = f21;
+                    canvas2 = canvas;
+                    canvas2.drawLine(f30, f31, f33, f34, paint);
+                    if (z3 && Math.abs(m10325h) > f * 30.0f) {
+                        textPaint.setTextSize(f * 11.0f);
+                        textPaint.setColor(-1);
+                        textPaint.setAlpha((int) (220.0f * f25 * max2));
+                        float m15079b2 = ((m15079b(f28, 8.0f * f, f24) * f27) - f23) - (24.0f * f);
+                        canvas2.drawText(m15077f((float) Math.pow(2.0d, f26)), (cos2 * m15079b2) + f3, (4.0f * f) + (sin2 * m15079b2) + f11, textPaint);
+                    }
+                }
+                i5++;
+                f21 = f3;
+                min2 = f27;
+                m8796M = f;
+                m15076e = f2;
+            }
+            float f35 = m8796M;
+            float f36 = min2;
+            float f37 = f21;
+            this.f39296d.rewind();
+            float m15079b3 = ((m15079b(1.5707964f, f35 * 12.0f, f24) * f36) + f11) - f23;
+            float f38 = (f35 * 2.0f) + m15079b3;
+            this.f39296d.moveTo(f37 - f23, f38);
+            this.f39296d.lineTo(f37 + f23, f38);
+            this.f39296d.lineTo(f37, m15079b3 - f23);
+            this.f39296d.close();
+            paint.setStyle(Paint.Style.FILL);
+            paint.setColor(-9390);
+            int i6 = (int) (f25 * 255.0f);
+            paint.setAlpha(i6);
+            canvas2.drawPath(this.f39296d, paint);
+            paint.setStyle(Paint.Style.STROKE);
+            textPaint.setTextSize(f35 * 14.0f);
+            textPaint.setColor(-9390);
+            textPaint.setAlpha(i6);
+            canvas2.drawText(m15075c(this.f39300n), f37, m15079b3 - (22.0f * f35), textPaint);
+        }
+        if (z) {
+            invalidate();
         }
     }
 
-    @Override // android.os.Parcelable.Creator
-    public final /* synthetic */ Object[] newArray(int i) {
-        switch (this.f38206a) {
-            case 0:
-                return new wwe[i];
-            case 1:
-                return new hr4[i];
-            case 2:
-                return new d60[i];
-            case 3:
-                return new ywe[i];
-            case 4:
-                return new j0f[i];
-            case 5:
-                return new kc0[i];
-            case 6:
-                return new g0f[i];
-            case 7:
-                return new ka1[i];
-            case 8:
-                return new nn5[i];
-            case 9:
-                return new spc[i];
-            case 10:
-                return new m6f[i];
-            case 11:
-                return new r6f[i];
-            case 12:
-                return new g5f[i];
-            case 13:
-                return new j5f[i];
-            case 14:
-                return new k5f[i];
-            case 15:
-                return new q21[i];
-            case 16:
-                return new yp5[i];
-            case 17:
-                return new n9f[i];
-            case 18:
-                return new o9f[i];
-            case 19:
-                return new t9f[i];
-            case 20:
-                return new ie6[i];
-            case 21:
-                return new CastDevice[i];
-            case 22:
-                return new mbf[i];
-            case 23:
-                return new MaskedWallet[i];
-            case 24:
-                return new cdf[i];
-            case 25:
-                return new ddf[i];
-            case 26:
-                return new xcf[i];
-            case 27:
-                return new jff[i];
-            case 28:
-                return new vff[i];
-            default:
-                return new xff[i];
+    public void setListener(k0f k0fVar) {
+        this.f39298f = k0fVar;
+    }
+
+    public void setMaxRatio(float f) {
+        this.f39299h = Math.max(1.0f, f);
+        ArrayList arrayList = this.f39297e;
+        arrayList.clear();
+        for (float f2 = 1.0f; f2 <= this.f39299h + 0.01f; f2 *= 2.0f) {
+            arrayList.add(Float.valueOf(f2));
         }
+        invalidate();
+    }
+
+    public void setRatio(float f) {
+        this.f39300n = f;
+        invalidate();
+    }
+
+    public void setShape(float[] fArr) {
+        this.f39291O = fArr;
+        invalidate();
+    }
+
+    public void setShown(boolean z) {
+        if (this.f39303w == z) {
+            return;
+        }
+        this.f39303w = z;
+        if (!z) {
+            this.f39304x = false;
+        }
+        j0f j0fVar = this.f39289M;
+        removeCallbacks(j0fVar);
+        if (z) {
+            postDelayed(j0fVar, 5000L);
+        }
+        this.f39305y = 0L;
+        invalidate();
     }
 }

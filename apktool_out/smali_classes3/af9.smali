@@ -1,306 +1,296 @@
-.class public final Laf9;
+.class public final synthetic Laf9;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lqg9;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Lqw6;
+.field public final synthetic a:B
 
-.field public final synthetic b:Lsh0;
-
-.field public final synthetic c:Lof9;
+.field public final synthetic b:Lek9;
 
 
 # direct methods
-.method public constructor <init>(Lof9;Lqw6;Lsh0;)V
+.method public synthetic constructor <init>(Lek9;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p2, p0, Laf9;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Laf9;->b:Lek9;
+
     .line 4
-    iput-object p1, p0, Laf9;->c:Lof9;
-
     .line 5
-    .line 6
-    iput-object p2, p0, Laf9;->a:Lqw6;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    iput-object p3, p0, Laf9;->b:Lsh0;
-
-    .line 9
-    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()V
-    .locals 3
+.method public final run()V
+    .locals 7
 
     .line 1
-    const/4 v0, 0x3
-
-    .line 2
-    iget-object v1, p0, Laf9;->a:Lqw6;
-
-    .line 3
-    .line 4
-    iput-byte v0, v1, Lqw6;->a:B
-
-    .line 5
-    .line 6
-    iget-object v0, p0, Laf9;->c:Lof9;
-
-    .line 7
-    .line 8
-    iget-object v2, v0, Lof9;->i4:Ljava/util/IdentityHashMap;
-
-    .line 9
-    .line 10
-    invoke-virtual {v2, v1}, Ljava/util/IdentityHashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 11
-    .line 12
-    .line 13
-    iget-object v1, v0, Lof9;->u3:Ljava/util/ArrayList;
-
-    .line 14
-    .line 15
-    iget-object p0, p0, Laf9;->b:Lsh0;
-
-    .line 16
-    .line 17
-    invoke-virtual {v1, p0}, Ljava/util/ArrayList;->indexOf(Ljava/lang/Object;)I
-
-    .line 18
-    .line 19
-    .line 20
-    move-result p0
-
-    .line 21
-    if-ltz p0, :cond_0
-
-    .line 22
-    .line 23
-    invoke-virtual {v1, p0}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
-
-    .line 24
-    .line 25
-    .line 26
-    iget-object p0, v0, Lu5c;->h3:Lp5c;
-
-    .line 27
-    .line 28
-    const/4 v1, 0x1
-
-    .line 29
-    invoke-virtual {p0, v1}, Lp5c;->O(Z)V
-
-    .line 30
-    .line 31
-    .line 32
-    :cond_0
-    iget-object p0, v0, Lof9;->q3:Lmf9;
-
-    .line 33
-    .line 34
-    invoke-interface {p0}, Lmf9;->onContentChanged()V
-
-    .line 35
-    .line 36
-    .line 37
-    return-void
-.end method
-
-.method public final b(II)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public final c(Lorg/telegram/tgnet/TLRPC$Photo;)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public final d(Lorg/telegram/tgnet/TLRPC$Document;)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public final e(Lorg/telegram/tgnet/TLRPC$Document;)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public final f(Lorg/telegram/tgnet/TLRPC$Document;)V
-    .locals 4
-
-    .line 1
-    iget-object v0, p0, Laf9;->a:Lqw6;
+    iget-byte v0, p0, Laf9;->a:B
 
     .line 2
     .line 3
-    iput-object p1, v0, Lqw6;->h:Lorg/telegram/tgnet/TLRPC$Document;
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    iput-object p1, v0, Lqw6;->i:Lorg/telegram/tgnet/TLRPC$Document;
-
     .line 6
-    .line 7
-    const/4 v1, 0x2
-
-    .line 8
-    iput-byte v1, v0, Lqw6;->a:B
-
-    .line 9
-    .line 10
-    iget-object v1, p0, Laf9;->b:Lsh0;
-
-    .line 11
-    .line 12
-    iget-object v1, v1, Lsh0;->b:Lorg/telegram/tgnet/tl/TL_iv$PageBlock;
-
-    .line 13
-    .line 14
-    instance-of v2, v1, Lorg/telegram/tgnet/tl/TL_iv$pageBlockAudio;
-
-    .line 15
-    .line 16
-    if-eqz v2, :cond_0
-
-    .line 17
-    .line 18
-    check-cast v1, Lorg/telegram/tgnet/tl/TL_iv$pageBlockAudio;
-
-    .line 19
-    .line 20
-    iget-wide v2, p1, Lorg/telegram/tgnet/TLRPC$Document;->id:J
-
-    .line 21
-    .line 22
-    iput-wide v2, v1, Lorg/telegram/tgnet/tl/TL_iv$pageBlockAudio;->audio_id:J
-
-    .line 23
-    .line 24
-    :cond_0
-    iget-object p0, p0, Laf9;->c:Lof9;
-
-    .line 25
-    .line 26
-    iget-object p1, p0, Lof9;->i4:Ljava/util/IdentityHashMap;
-
-    .line 27
-    .line 28
-    invoke-virtual {p1, v0}, Ljava/util/IdentityHashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 29
-    .line 30
-    .line 31
-    iget-object p1, p0, Lu5c;->h3:Lp5c;
-
-    .line 32
-    .line 33
     const/4 v0, 0x0
 
-    .line 34
-    invoke-virtual {p1, v0}, Lp5c;->O(Z)V
+    .line 7
+    iget-object v2, p0, Laf9;->b:Lek9;
 
+    .line 8
+    .line 9
+    iput-object v0, v2, Lek9;->K:Laf9;
+
+    .line 10
+    .line 11
+    iget-object p0, v2, Lek9;->y:Lsi0;
+
+    .line 12
+    .line 13
+    if-eqz p0, :cond_1
+
+    .line 14
+    .line 15
+    iget-object p0, p0, Lsi0;->b:Lorg/telegram/tgnet/tl/TL_iv$PageBlock;
+
+    .line 16
+    .line 17
+    instance-of v0, p0, Lorg/telegram/tgnet/tl/TL_iv$pageBlockPreformatted;
+
+    .line 18
+    .line 19
+    if-eqz v0, :cond_1
+
+    .line 20
+    .line 21
+    check-cast p0, Lorg/telegram/tgnet/tl/TL_iv$pageBlockPreformatted;
+
+    .line 22
+    .line 23
+    iget-object p0, p0, Lorg/telegram/tgnet/tl/TL_iv$pageBlockPreformatted;->language:Ljava/lang/String;
+
+    .line 24
+    .line 25
+    invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    .line 26
+    .line 27
+    .line 28
+    move-result p0
+
+    .line 29
+    if-nez p0, :cond_1
+
+    .line 30
+    .line 31
+    iget-object p0, v2, Lek9;->f:Lae9;
+
+    .line 32
+    .line 33
+    invoke-virtual {p0}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
+
+    .line 34
     .line 35
     .line 36
+    move-result-object p0
+
     .line 37
-    iget-object p0, p0, Lof9;->q3:Lmf9;
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     .line 38
     .line 39
-    invoke-interface {p0}, Lmf9;->onContentChanged()V
-
     .line 40
+    move-result-object v5
+
     .line 41
+    iget-object p0, v2, Lek9;->L:Ljava/lang/String;
+
     .line 42
-    return-void
-.end method
+    .line 43
+    invoke-virtual {v5, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-.method public final g(F)V
-    .locals 2
+    .line 44
+    .line 45
+    .line 46
+    move-result p0
 
-    .line 1
-    iget-object v0, p0, Laf9;->a:Lqw6;
+    .line 47
+    if-nez p0, :cond_1
 
-    .line 2
-    .line 3
-    iput p1, v0, Lqw6;->f:F
+    .line 48
+    .line 49
+    iget-object v4, v2, Lek9;->y:Lsi0;
 
-    .line 4
-    .line 5
-    iget-object p1, p0, Laf9;->b:Lsh0;
+    .line 50
+    .line 51
+    iget-object p0, v4, Lsi0;->b:Lorg/telegram/tgnet/tl/TL_iv$PageBlock;
 
-    .line 6
-    .line 7
-    iget-object p0, p0, Laf9;->c:Lof9;
+    .line 52
+    .line 53
+    check-cast p0, Lorg/telegram/tgnet/tl/TL_iv$pageBlockPreformatted;
 
-    .line 8
-    .line 9
-    invoke-virtual {p0, p1}, Lu5c;->J1(Ljava/lang/Object;)Landroid/view/View;
+    .line 54
+    .line 55
+    iget-object p0, p0, Lorg/telegram/tgnet/tl/TL_iv$pageBlockPreformatted;->language:Ljava/lang/String;
 
-    .line 10
-    .line 11
-    .line 12
-    move-result-object p1
+    .line 56
+    .line 57
+    iget v0, v2, Lek9;->M:I
 
-    .line 13
-    instance-of v0, p1, Lac9;
+    .line 58
+    .line 59
+    add-int/lit8 v3, v0, 0x1
 
-    .line 14
-    .line 15
-    if-eqz v0, :cond_0
+    .line 60
+    .line 61
+    iput v3, v2, Lek9;->M:I
 
-    .line 16
-    .line 17
-    move-object v0, p1
+    .line 62
+    .line 63
+    new-instance v1, Llm2;
 
-    .line 18
-    check-cast v0, Lac9;
+    .line 64
+    .line 65
+    const/4 v6, 0x6
 
-    .line 19
-    .line 20
-    const/4 v1, 0x0
+    .line 66
+    invoke-direct/range {v1 .. v6}, Llm2;-><init>(Ljava/lang/Object;ILjava/lang/Object;Ljava/lang/Object;B)V
 
-    .line 21
-    invoke-virtual {v0, v1}, Lac9;->o(Z)V
+    .line 67
+    .line 68
+    .line 69
+    sget-object v0, Lwh2;->a:Lim8;
 
-    .line 22
-    .line 23
-    .line 24
-    invoke-virtual {p1}, Landroid/view/View;->invalidate()V
+    .line 70
+    .line 71
+    new-instance v0, Landroid/text/SpannableString;
 
-    .line 25
-    .line 26
-    .line 27
+    .line 72
+    .line 73
+    invoke-direct {v0, v5}, Landroid/text/SpannableString;-><init>(Ljava/lang/CharSequence;)V
+
+    .line 74
+    .line 75
+    .line 76
+    invoke-static {p0}, Lim8;->b(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 77
+    .line 78
+    .line 79
+    move-result-object p0
+
+    .line 80
+    invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
+
+    .line 81
+    .line 82
+    .line 83
+    move-result v2
+
+    .line 84
+    if-nez v2, :cond_0
+
+    .line 85
+    .line 86
+    invoke-virtual {v0}, Landroid/text/SpannableString;->length()I
+
+    .line 87
+    .line 88
+    .line 89
+    move-result v2
+
+    .line 90
+    if-eqz v2, :cond_0
+
+    .line 91
+    .line 92
+    sget-object v2, Lwh2;->a:Lim8;
+
+    .line 93
+    .line 94
+    invoke-virtual {v0}, Landroid/text/SpannableString;->toString()Ljava/lang/String;
+
+    .line 95
+    .line 96
+    .line 97
+    move-result-object v3
+
+    .line 98
+    new-instance v4, Ln62;
+
+    .line 99
+    .line 100
+    const/4 v5, 0x7
+
+    .line 101
+    invoke-direct {v4, v0, v1, v5}, Ln62;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+
+    .line 102
+    .line 103
+    .line 104
+    invoke-virtual {v2, v3, p0, v4}, Lim8;->e(Ljava/lang/String;Ljava/lang/String;Lfm8;)Lhm8;
+
+    .line 105
+    .line 106
+    .line 107
+    goto :goto_0
+
+    .line 108
     :cond_0
-    iget-object p0, p0, Lof9;->q3:Lmf9;
+    new-instance p0, Lr72;
 
-    .line 28
-    .line 29
-    invoke-interface {p0}, Lmf9;->onContentChanged()V
+    .line 109
+    .line 110
+    const/16 v2, 0x14
 
-    .line 30
-    .line 31
-    .line 32
+    .line 111
+    .line 112
+    invoke-direct {p0, v1, v0, v2}, Lr72;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+
+    .line 113
+    .line 114
+    .line 115
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
+
+    .line 116
+    .line 117
+    .line 118
+    :cond_1
+    :goto_0
     return-void
+
+    .line 119
+    :pswitch_0
+    iget-object p0, p0, Laf9;->b:Lek9;
+
+    .line 120
+    .line 121
+    invoke-virtual {p0}, Lek9;->w()V
+
+    .line 122
+    .line 123
+    .line 124
+    return-void
+
+    .line 125
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -1,112 +1,83 @@
 package p000;
 
 import android.content.Context;
-import android.text.TextUtils;
-import android.widget.FrameLayout;
-import org.telegram.p006ui.Wallet.C1270c;
+import android.graphics.Canvas;
+import android.graphics.Path;
+import android.graphics.RectF;
+import android.graphics.drawable.Drawable;
+import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class rva extends FrameLayout implements vk7 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class rva extends mc0 {
 
-    /* renamed from: a */
-    public final u5c f64617a;
+    /* renamed from: K */
+    public kma f67279K;
 
-    /* renamed from: b */
-    public final ckb f64618b;
+    /* renamed from: L */
+    private Path f67280L;
 
-    /* renamed from: c */
-    public final int f64619c;
+    /* renamed from: M */
+    public final RectF f67281M;
 
-    /* renamed from: d */
-    public final int f64620d;
+    /* renamed from: N */
+    public final Drawable f67282N;
 
-    /* renamed from: e */
-    public final boolean f64621e;
-
-    /* renamed from: f */
-    public final long f64622f;
-
-    /* renamed from: h */
-    public final ova f64623h;
-
-    /* renamed from: n */
-    public myb f64624n;
-
-    /* renamed from: r */
-    public String f64625r;
-
-    public rva(Context context, boolean z, long j, int i, int i2, int i3, ckb ckbVar) {
+    public rva(Context context, Context context2) {
         super(context);
-        this.f64620d = i;
-        this.f64621e = z;
-        this.f64619c = i2;
-        this.f64622f = j;
-        this.f64618b = ckbVar;
-        this.f64623h = new ova(i2, i, j, z);
-        byte b = 0;
-        u5c u5cVar = new u5c(context, i2, i3, true, new pva(this, b), new ala(this, (byte) 7), null, ckbVar);
-        this.f64617a = u5cVar;
-        addView(u5cVar, ame.m1236c(-1.0f, -1));
-        u5cVar.setOnScrollListener(new qva(this, b));
+        this.f67280L = new Path();
+        this.f67281M = new RectF();
+        this.f67282N = AbstractC0409hx.m11225f(context2, R.drawable.large_locked_post);
     }
 
-    @Override // p000.vk7
-    public final void didReceivedNotification(int i, int i2, Object... objArr) {
-        int i3 = zk7.f90515C3;
-        u5c u5cVar = this.f64617a;
-        if (i == i3) {
-            u5cVar.f72326h3.mo21494O(true);
-            if (u5cVar.canScrollVertically(1)) {
-                for (int i4 = 0; i4 < u5cVar.getChildCount(); i4++) {
-                    if (!(u5cVar.getChildAt(i4) instanceof fg4)) {
-                    }
-                }
-                return;
-            }
-            this.f64623h.run();
-            return;
+    @Override // android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        rva rvaVar;
+        Canvas canvas2;
+        super.dispatchDraw(canvas);
+        kma kmaVar = this.f67279K;
+        if (kmaVar == null) {
+            kmaVar = kma.m14612e(this);
+            this.f67279K = kmaVar;
         }
-        if (i == zk7.f90543G3) {
-            if (((Long) objArr[0]).longValue() == this.f64622f) {
-                u5cVar.f72326h3.mo21494O(true);
-            }
+        if (kmaVar != null) {
+            float width = getWidth();
+            float height = getHeight();
+            RectF rectF = this.f67281M;
+            rectF.set(0.0f, 0.0f, width, height);
+            this.f67280L.rewind();
+            this.f67280L.addRoundRect(rectF, AbstractC0361gm.m8796M(24.0f), AbstractC0361gm.m8796M(24.0f), Path.Direction.CW);
+            canvas.save();
+            canvas.clipPath(this.f67280L);
+            rvaVar = this;
+            canvas2 = canvas;
+            this.f67279K.m14616c(canvas2, rvaVar, getWidth(), getHeight(), 1.0f, false);
+            canvas2.restore();
         } else {
-            if (i != zk7.f90709e4 || this.f64624n == null || TextUtils.equals(this.f64625r, C1270c.m20430D(this.f64619c).m20508y())) {
-                return;
-            }
-            u5cVar.f72326h3.mo21494O(true);
+            rvaVar = this;
+            canvas2 = canvas;
         }
+        int width2 = rvaVar.getWidth();
+        Drawable drawable = rvaVar.f67282N;
+        drawable.setBounds((width2 - drawable.getIntrinsicWidth()) / 2, (rvaVar.getHeight() - drawable.getIntrinsicHeight()) / 2, (drawable.getIntrinsicWidth() + rvaVar.getWidth()) / 2, (drawable.getIntrinsicHeight() + rvaVar.getHeight()) / 2);
+        drawable.draw(canvas2);
     }
 
-    @Override // android.view.ViewGroup, android.view.View
+    @Override // p000.mc0, android.view.View
     public final void onAttachedToWindow() {
-        super.onAttachedToWindow();
-        long j = this.f64622f;
-        int i = this.f64619c;
-        if (j != 0) {
-            zk7.m32464f(i).m32467b(this, zk7.f90543G3);
-        } else {
-            zk7.m32464f(i).m32467b(this, zk7.f90515C3);
-            if (this.f64621e) {
-                zk7.m32464f(i).m32467b(this, zk7.f90709e4);
-            }
+        kma kmaVar = this.f67279K;
+        if (kmaVar != null) {
+            kmaVar.m14614a(this);
         }
-        this.f64617a.f72326h3.mo21494O(false);
+        super.onAttachedToWindow();
     }
 
-    @Override // android.view.ViewGroup, android.view.View
+    @Override // p000.mc0, android.view.View
     public final void onDetachedFromWindow() {
+        kma kmaVar = this.f67279K;
+        if (kmaVar != null) {
+            kmaVar.m14615b(this);
+        }
         super.onDetachedFromWindow();
-        long j = this.f64622f;
-        int i = this.f64619c;
-        if (j != 0) {
-            zk7.m32464f(i).m32476n(this, zk7.f90543G3);
-            return;
-        }
-        zk7.m32464f(i).m32476n(this, zk7.f90515C3);
-        if (this.f64621e) {
-            zk7.m32464f(i).m32476n(this, zk7.f90709e4);
-        }
     }
 }

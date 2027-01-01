@@ -1,58 +1,86 @@
 package p000;
 
-import java.util.ArrayList;
+import android.view.animation.Animation;
+import android.view.animation.Transformation;
+import android.widget.RelativeLayout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ij4 implements zq2 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ij4 extends Animation {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f30164a;
+    public final /* synthetic */ byte f30607a;
 
     /* renamed from: b */
-    public final /* synthetic */ Object f30165b;
+    public final /* synthetic */ int f30608b;
 
-    public /* synthetic */ ij4(wq2 wq2Var, xq2 xq2Var) {
-        this.f30164a = (byte) 3;
-        this.f30165b = xq2Var;
+    /* renamed from: c */
+    public final /* synthetic */ int f30609c;
+
+    /* renamed from: d */
+    public final /* synthetic */ float f30610d;
+
+    /* renamed from: e */
+    public final /* synthetic */ qj4 f30611e;
+
+    public /* synthetic */ ij4(qj4 qj4Var, int i, int i2, float f, byte b) {
+        this.f30607a = b;
+        this.f30611e = qj4Var;
+        this.f30608b = i;
+        this.f30609c = i2;
+        this.f30610d = f;
     }
 
-    @Override // p000.zq2
-    public final void accept(Object obj) {
-        switch (this.f30164a) {
+    @Override // android.view.animation.Animation
+    public final void applyTransformation(float f, Transformation transformation) {
+        byte b = this.f30607a;
+        float f2 = this.f30610d;
+        qj4 qj4Var = this.f30611e;
+        int i = this.f30609c;
+        int i2 = this.f30608b;
+        switch (b) {
             case 0:
-                jj4 jj4Var = (jj4) obj;
-                if (jj4Var == null) {
-                    jj4Var = new jj4(-3);
+                int i3 = (int) (f * (i2 - i));
+                RelativeLayout relativeLayout = qj4Var.f63167f;
+                qj4.m24863l(relativeLayout, relativeLayout.getLayoutParams().width, i + i3);
+                if (qj4Var.f63157M) {
+                    qj4Var.f63167f.setY(f2 - r4.getHeight());
+                    qj4Var.m24871g();
+                    break;
                 }
-                ((ve2) this.f30165b).m27458O(jj4Var);
-                return;
+                break;
             case 1:
-                jj4 jj4Var2 = (jj4) obj;
-                synchronized (kj4.f36962c) {
-                    fia fiaVar = kj4.f36963d;
-                    ArrayList arrayList = (ArrayList) fiaVar.get((String) this.f30165b);
-                    if (arrayList == null) {
-                        return;
-                    }
-                    fiaVar.remove((String) this.f30165b);
-                    for (int i = 0; i < arrayList.size(); i++) {
-                        ((zq2) arrayList.get(i)).accept(jj4Var2);
-                    }
-                    return;
-                }
+                RelativeLayout relativeLayout2 = qj4Var.f63167f;
+                qj4.m24863l(relativeLayout2, ((int) (f * (i2 - i))) + i, relativeLayout2.getLayoutParams().height);
+                qj4Var.f63167f.setX(f2 - r5.getWidth());
+                qj4Var.f63168g.setX(r5.getWidth() - i);
+                qj4Var.f63169h.setX(r5.getWidth() - i2);
+                break;
             case 2:
-                ArrayList arrayList2 = new ArrayList();
-                ((if0) ((fe0) this.f30165b).f18229b).mo3249a((nf0) obj, arrayList2);
-                return;
+                int i4 = (int) (f * (i2 - i));
+                RelativeLayout relativeLayout3 = qj4Var.f63167f;
+                qj4.m24863l(relativeLayout3, relativeLayout3.getLayoutParams().width, i4 + i);
+                if (qj4Var.f63157M) {
+                    qj4Var.f63167f.setY(f2 - (r4.getHeight() - i));
+                    qj4Var.m24871g();
+                    break;
+                }
+                break;
             default:
-                ((xq2) this.f30165b).mo10544d((nf0) obj);
-                return;
+                RelativeLayout relativeLayout4 = qj4Var.f63167f;
+                qj4.m24863l(relativeLayout4, ((int) (f * (i2 - i))) + i, relativeLayout4.getLayoutParams().height);
+                qj4Var.f63167f.setX(f2 - r5.getWidth());
+                qj4Var.f63168g.setX(r5.getWidth() - i2);
+                qj4Var.f63169h.setX(r5.getWidth() - i);
+                break;
         }
     }
 
-    public /* synthetic */ ij4(Object obj, byte b) {
-        this.f30164a = b;
-        this.f30165b = obj;
+    public /* synthetic */ ij4(qj4 qj4Var, int i, int i2, float f, float f2, byte b) {
+        this.f30607a = b;
+        this.f30611e = qj4Var;
+        this.f30608b = i;
+        this.f30609c = i2;
+        this.f30610d = f2;
     }
 }

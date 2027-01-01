@@ -1,50 +1,61 @@
 package p000;
 
-import java.util.HashMap;
-import java.util.List;
-import java.util.Map;
+import java.util.UUID;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public interface h14 {
-    /* renamed from: C */
-    int mo3030C();
-
-    /* renamed from: D */
-    void mo3031D(byte[] bArr, ee8 ee8Var);
-
-    /* renamed from: L */
-    boolean mo3032L(String str, byte[] bArr);
+public final class h14 implements jo3 {
 
     /* renamed from: a */
-    Map mo3033a(byte[] bArr);
+    public final io3 f25074a;
 
+    public h14(io3 io3Var) {
+        this.f25074a = io3Var;
+    }
+
+    @Override // p000.jo3
+    /* renamed from: a */
+    public final UUID mo9571a() {
+        return e31.f14176b;
+    }
+
+    @Override // p000.jo3
+    /* renamed from: b */
+    public final boolean mo9572b() {
+        return false;
+    }
+
+    @Override // p000.jo3
+    /* renamed from: e */
+    public final int mo9575e() {
+        return 1;
+    }
+
+    @Override // p000.jo3
+    /* renamed from: f */
+    public final boolean mo9576f(String str) {
+        return false;
+    }
+
+    @Override // p000.jo3
+    /* renamed from: g */
+    public final io3 mo9577g() {
+        return this.f25074a;
+    }
+
+    @Override // p000.jo3
+    /* renamed from: h */
+    public final ap4 mo9578h() {
+        return null;
+    }
+
+    @Override // p000.jo3
     /* renamed from: c */
-    g14 mo3034c();
+    public final void mo9573c(mo3 mo3Var) {
+    }
 
-    /* renamed from: i */
-    zm4 mo3035i(byte[] bArr);
-
-    /* renamed from: j */
-    byte[] mo3036j();
-
-    /* renamed from: k */
-    void mo3037k(byte[] bArr, byte[] bArr2);
-
-    /* renamed from: l */
-    void mo3038l(byte[] bArr);
-
-    void release();
-
-    /* renamed from: s */
-    byte[] mo3039s(byte[] bArr, byte[] bArr2);
-
-    /* renamed from: u */
-    void mo3040u(yv4 yv4Var);
-
-    /* renamed from: v */
-    void mo3041v(byte[] bArr);
-
-    /* renamed from: x */
-    f14 mo3042x(byte[] bArr, List list, int i, HashMap hashMap);
+    @Override // p000.jo3
+    /* renamed from: d */
+    public final void mo9574d(mo3 mo3Var) {
+    }
 }

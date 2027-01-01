@@ -1,111 +1,209 @@
-.class public final Loo8;
+.class public final synthetic Loo8;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lxa2;
+.implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
-.field public final synthetic a:Lgf3;
+.field public final synthetic a:B
 
-.field public final synthetic b:Lpo8;
+.field public final synthetic b:Lorg/telegram/ui/ProfileActivity;
+
+.field public final synthetic c:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(Lpo8;Lgf3;)V
+.method public synthetic constructor <init>(Lorg/telegram/ui/ProfileActivity;Ljava/lang/String;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p3, p0, Loo8;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Loo8;->b:Lorg/telegram/ui/ProfileActivity;
+
     .line 4
-    iput-object p1, p0, Loo8;->b:Lpo8;
-
     .line 5
-    .line 6
-    iput-object p2, p0, Loo8;->a:Lgf3;
+    iput-object p2, p0, Loo8;->c:Ljava/lang/String;
 
+    .line 6
     .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Lorg/telegram/tgnet/TLRPC$User;)V
-    .locals 0
+.method public final onClick(Landroid/view/View;)V
+    .locals 4
 
     .line 1
-    return-void
-.end method
-
-.method public final b(ILorg/telegram/tgnet/TLRPC$TL_chatAdminRights;Lorg/telegram/tgnet/TLRPC$TL_chatBannedRights;Ljava/lang/String;)V
-    .locals 0
-
-    .line 1
-    iget-object p1, p0, Loo8;->b:Lpo8;
+    iget-byte p1, p0, Loo8;->a:B
 
     .line 2
     .line 3
-    iget-object p1, p1, Lpo8;->b:Lorg/telegram/ui/ProfileActivity;
+    const-string v0, "/nft/"
 
     .line 4
     .line 5
-    const/4 p2, 0x1
+    const-string v1, "https://"
 
     .line 6
-    iput-boolean p2, p1, Lorg/telegram/ui/ProfileActivity;->N1:Z
-
     .line 7
+    iget-object v2, p0, Loo8;->c:Ljava/lang/String;
+
     .line 8
-    iget-object p0, p0, Loo8;->a:Lgf3;
-
     .line 9
-    .line 10
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->removeSelfFromStack()V
+    iget-object p0, p0, Loo8;->b:Lorg/telegram/ui/ProfileActivity;
 
+    .line 10
     .line 11
+    packed-switch p1, :pswitch_data_0
+
     .line 12
     .line 13
-    invoke-virtual {p1}, Lorg/telegram/ui/ActionBar/e;->getNotificationCenter()Lzk7;
-
     .line 14
+    sget-object p1, Lorg/telegram/ui/ProfileActivity;->o7:Landroid/graphics/RectF;
+
     .line 15
     .line 16
-    move-result-object p0
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getParentActivity()Landroid/app/Activity;
 
     .line 17
-    sget p2, Lzk7;->r:I
-
     .line 18
     .line 19
-    invoke-virtual {p0, p1, p2}, Lzk7;->n(Lvk7;I)V
+    move-result-object p1
 
     .line 20
+    new-instance v3, Ljava/lang/StringBuilder;
+
     .line 21
     .line 22
-    invoke-virtual {p1}, Lorg/telegram/ui/ActionBar/e;->getNotificationCenter()Lzk7;
+    invoke-direct {v3, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 23
     .line 24
     .line 25
-    move-result-object p0
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getMessagesController()Lra7;
 
     .line 26
-    const/4 p1, 0x0
-
     .line 27
-    new-array p1, p1, [Ljava/lang/Object;
-
     .line 28
+    move-result-object p0
+
     .line 29
-    invoke-virtual {p0, p2, p1}, Lzk7;->k(I[Ljava/lang/Object;)V
+    iget-object p0, p0, Lra7;->S2:Ljava/lang/String;
 
     .line 30
     .line 31
+    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 32
+    .line 33
+    .line 34
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 35
+    .line 36
+    .line 37
+    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 38
+    .line 39
+    .line 40
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 41
+    .line 42
+    .line 43
+    move-result-object p0
+
+    .line 44
+    invoke-static {p1, p0}, Lby0;->u(Landroid/content/Context;Ljava/lang/String;)V
+
+    .line 45
+    .line 46
+    .line 47
     return-void
+
+    .line 48
+    :pswitch_0
+    sget-object p1, Lorg/telegram/ui/ProfileActivity;->o7:Landroid/graphics/RectF;
+
+    .line 49
+    .line 50
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getParentActivity()Landroid/app/Activity;
+
+    .line 51
+    .line 52
+    .line 53
+    move-result-object p1
+
+    .line 54
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    .line 55
+    .line 56
+    invoke-direct {v3, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 57
+    .line 58
+    .line 59
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getMessagesController()Lra7;
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-object p0
+
+    .line 63
+    iget-object p0, p0, Lra7;->S2:Ljava/lang/String;
+
+    .line 64
+    .line 65
+    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 66
+    .line 67
+    .line 68
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 69
+    .line 70
+    .line 71
+    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 72
+    .line 73
+    .line 74
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 75
+    .line 76
+    .line 77
+    move-result-object p0
+
+    .line 78
+    invoke-static {p1, p0}, Lby0;->u(Landroid/content/Context;Ljava/lang/String;)V
+
+    .line 79
+    .line 80
+    .line 81
+    return-void
+
+    .line 82
+    nop
+
+    .line 83
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

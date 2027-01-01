@@ -1,50 +1,32 @@
 package p000;
 
-import android.os.LocaleList;
-import java.util.Locale;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class x76 implements w76 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class x76 {
 
     /* renamed from: a */
-    public final LocaleList f82816a;
+    public int f85121a;
 
-    public x76(Object obj) {
-        this.f82816a = (LocaleList) obj;
-    }
-
-    @Override // p000.w76
-    /* renamed from: a */
-    public final String mo27360a() {
-        return this.f82816a.toLanguageTags();
-    }
-
-    @Override // p000.w76
     /* renamed from: b */
-    public final Object mo27361b() {
-        return this.f82816a;
-    }
+    public boolean f85122b;
 
-    public final boolean equals(Object obj) {
-        return this.f82816a.equals(((w76) obj).mo27361b());
-    }
+    /* renamed from: c */
+    public long f85123c;
 
-    @Override // p000.w76
-    public final Locale get(int i) {
-        return this.f82816a.get(i);
-    }
+    /* renamed from: d */
+    public int f85124d;
 
-    public final int hashCode() {
-        return this.f82816a.hashCode();
-    }
+    /* renamed from: e */
+    public boolean f85125e;
 
-    @Override // p000.w76
-    public final int size() {
-        return this.f82816a.size();
-    }
+    /* renamed from: f */
+    public TLRPC.TL_textWithEntities f85126f;
 
-    public final String toString() {
-        return this.f82816a.toString();
-    }
+    /* renamed from: g */
+    public long f85127g;
+
+    /* renamed from: h */
+    public int f85128h;
 }

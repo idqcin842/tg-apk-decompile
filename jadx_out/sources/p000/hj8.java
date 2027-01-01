@@ -1,23 +1,58 @@
 package p000;
 
-import org.telegram.p006ui.PremiumPreviewFragment;
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public abstract class hj8 implements bj8 {
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class hj8 extends sy9 {
+    /* renamed from: a */
+    public static final dj8 f27290a;
 
-    /* renamed from: e */
-    public final /* synthetic */ PremiumPreviewFragment f27236e;
+    /* renamed from: b */
+    public static final /* synthetic */ hj8[] f27291b;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public hj8(PremiumPreviewFragment premiumPreviewFragment, gj8 gj8Var) {
-        super(gj8Var);
-        this.f27236e = premiumPreviewFragment;
+    static {
+        dj8 dj8Var = new dj8();
+        f27290a = dj8Var;
+        f27291b = new hj8[]{dj8Var, new hj8() { // from class: ej8
+            @Override // p000.bj8
+            public final boolean apply(Object obj) {
+                return false;
+            }
+
+            @Override // java.lang.Enum
+            public final String toString() {
+                return "Predicates.alwaysFalse()";
+            }
+        }, new hj8() { // from class: fj8
+            @Override // p000.bj8
+            public final boolean apply(Object obj) {
+                return obj == null;
+            }
+
+            @Override // java.lang.Enum
+            public final String toString() {
+                return "Predicates.isNull()";
+            }
+        }, new hj8() { // from class: gj8
+            @Override // p000.bj8
+            public final boolean apply(Object obj) {
+                return obj != null;
+            }
+
+            @Override // java.lang.Enum
+            public final String toString() {
+                return "Predicates.notNull()";
+            }
+        }};
     }
 
-    @Override // p000.sy9, android.widget.PopupWindow
-    public final void dismiss() {
-        super.dismiss();
-        this.f27236e.f53417v0 = null;
+    public static hj8 valueOf(String str) {
+        return (hj8) Enum.valueOf(hj8.class, str);
+    }
+
+    public static hj8[] values() {
+        return (hj8[]) f27291b.clone();
     }
 }

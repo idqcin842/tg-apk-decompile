@@ -1,17 +1,19 @@
 .class public final Lq93;
-.super Lz3;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljava/util/concurrent/ScheduledFuture;
+.implements Ljava/lang/Comparable;
 
 
 # instance fields
-.field public final n:Ljava/util/concurrent/ScheduledFuture;
+.field public final a:Z
+
+.field public final b:Z
 
 
 # direct methods
-.method public constructor <init>(Lp93;)V
+.method public constructor <init>(ILnl4;)V
     .locals 2
 
     .line 1
@@ -20,125 +22,99 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lre6;
+    iget p2, p2, Lnl4;->e:I
 
     .line 5
     .line 6
-    const/16 v1, 0x19
+    const/4 v0, 0x1
 
     .line 7
+    and-int/2addr p2, v0
+
     .line 8
-    invoke-direct {v0, p0, v1}, Lre6;-><init>(Ljava/lang/Object;B)V
+    const/4 v1, 0x0
 
     .line 9
+    if-nez p2, :cond_0
+
     .line 10
     .line 11
-    invoke-interface {p1, v0}, Lp93;->b(Lre6;)Ljava/util/concurrent/ScheduledFuture;
+    move v0, v1
 
     .line 12
+    :cond_0
+    iput-boolean v0, p0, Lq93;->a:Z
+
     .line 13
     .line 14
-    move-result-object p1
+    invoke-static {p1, v1}, Lkx8;->c(IZ)Z
 
     .line 15
-    iput-object p1, p0, Lq93;->n:Ljava/util/concurrent/ScheduledFuture;
-
     .line 16
     .line 17
+    move-result p1
+
+    .line 18
+    iput-boolean p1, p0, Lq93;->b:Z
+
+    .line 19
+    .line 20
     return-void
 .end method
 
 
 # virtual methods
 .method public final compareTo(Ljava/lang/Object;)I
-    .locals 0
+    .locals 3
 
     .line 1
-    check-cast p1, Ljava/util/concurrent/Delayed;
+    check-cast p1, Lq93;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lq93;->n:Ljava/util/concurrent/ScheduledFuture;
+    iget-boolean v0, p0, Lq93;->b:Z
 
     .line 4
     .line 5
-    invoke-interface {p0, p1}, Ljava/lang/Comparable;->compareTo(Ljava/lang/Object;)I
+    iget-boolean v1, p1, Lq93;->b:Z
 
     .line 6
     .line 7
-    .line 8
-    move-result p0
-
-    .line 9
-    return p0
-.end method
-
-.method public final d()V
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lq93;->n:Ljava/util/concurrent/ScheduledFuture;
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lz3;->a:Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    instance-of v1, p0, Ls3;
-
-    .line 6
-    .line 7
-    if-eqz v1, :cond_0
+    sget-object v2, Lbn2;->a:Lzm2;
 
     .line 8
     .line 9
-    check-cast p0, Ls3;
+    invoke-virtual {v2, v0, v1}, Lbn2;->d(ZZ)Lbn2;
 
     .line 10
     .line 11
-    iget-boolean p0, p0, Ls3;->a:Z
-
     .line 12
+    move-result-object v0
+
     .line 13
-    if-eqz p0, :cond_0
+    iget-boolean p0, p0, Lq93;->a:Z
 
     .line 14
     .line 15
-    const/4 p0, 0x1
+    iget-boolean p1, p1, Lq93;->a:Z
 
     .line 16
-    goto :goto_0
-
     .line 17
-    :cond_0
-    const/4 p0, 0x0
+    invoke-virtual {v0, p0, p1}, Lbn2;->d(ZZ)Lbn2;
 
     .line 18
-    :goto_0
-    invoke-interface {v0, p0}, Ljava/util/concurrent/Future;->cancel(Z)Z
-
     .line 19
     .line 20
+    move-result-object p0
+
     .line 21
-    return-void
-.end method
+    invoke-virtual {p0}, Lbn2;->f()I
 
-.method public final getDelay(Ljava/util/concurrent/TimeUnit;)J
-    .locals 0
+    .line 22
+    .line 23
+    .line 24
+    move-result p0
 
-    .line 1
-    iget-object p0, p0, Lq93;->n:Ljava/util/concurrent/ScheduledFuture;
-
-    .line 2
-    .line 3
-    invoke-interface {p0, p1}, Ljava/util/concurrent/Delayed;->getDelay(Ljava/util/concurrent/TimeUnit;)J
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-wide p0
-
-    .line 7
-    return-wide p0
+    .line 25
+    return p0
 .end method

@@ -1,37 +1,20 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-import java.util.ArrayList;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class jee extends AbstractC0005a4 {
-    public static final Parcelable.Creator<jee> CREATOR = new xyd((byte) 28);
-
-    /* renamed from: a */
-    public final int f33978a;
-
-    /* renamed from: b */
-    public final long f33979b;
-
-    /* renamed from: c */
-    public final ArrayList f33980c;
-
-    public jee(int i, long j, ArrayList arrayList) {
-        this.f33978a = i;
-        this.f33979b = j;
-        this.f33980c = arrayList;
+public enum jee extends mge {
+    public jee() {
+        super("ScriptDataEscapeStartDash", 20);
     }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29787q(parcel, 2, 4);
-        parcel.writeInt(this.f33978a);
-        wse.m29787q(parcel, 3, 8);
-        parcel.writeLong(this.f33979b);
-        wse.m29786p(parcel, 4, this.f33980c);
-        wse.m29789s(parcel, m29788r);
+    @Override // p000.mge
+    /* renamed from: c */
+    public final void mo649c(wde wdeVar, qh1 qh1Var) {
+        if (!qh1Var.m24826m('-')) {
+            wdeVar.f82666c = mge.f43871f;
+        } else {
+            wdeVar.m30998f('-');
+            wdeVar.m30993a(mge.f43851Q);
+        }
     }
 }

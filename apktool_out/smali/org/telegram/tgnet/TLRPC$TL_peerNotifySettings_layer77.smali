@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_peerNotifySettings_layer77;
-.super Lorg/telegram/tgnet/TLRPC$TL_peerNotifySettings;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super La7c;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -18,12 +18,16 @@
 .field public static final constructor:I = -0x65325b40
 
 
+# instance fields
+.field private sound:Ljava/lang/String;
+
+
 # direct methods
 .method public constructor <init>()V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_peerNotifySettings;-><init>()V
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 2
     .line 3
@@ -45,7 +49,7 @@
     move-result v0
 
     .line 5
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$PeerNotifySettings;->flags:I
+    iput v0, p0, Lz6c;->flags:I
 
     .line 6
     .line 7
@@ -60,11 +64,11 @@
     move-result v0
 
     .line 12
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$PeerNotifySettings;->show_previews:Z
+    iput-boolean v0, p0, Lz6c;->show_previews:Z
 
     .line 13
     .line 14
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$PeerNotifySettings;->flags:I
+    iget v0, p0, Lz6c;->flags:I
 
     .line 15
     .line 16
@@ -79,7 +83,7 @@
     move-result v0
 
     .line 21
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$PeerNotifySettings;->silent:Z
+    iput-boolean v0, p0, Lz6c;->silent:Z
 
     .line 22
     .line 23
@@ -91,7 +95,7 @@
     move-result v0
 
     .line 27
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$PeerNotifySettings;->mute_until:I
+    iput v0, p0, Lz6c;->mute_until:I
 
     .line 28
     .line 29
@@ -103,7 +107,7 @@
     move-result-object p1
 
     .line 33
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$PeerNotifySettings;->sound:Ljava/lang/String;
+    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$TL_peerNotifySettings_layer77;->sound:Ljava/lang/String;
 
     .line 34
     .line 35
@@ -124,14 +128,14 @@
     .line 5
     .line 6
     .line 7
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$PeerNotifySettings;->flags:I
+    iget v0, p0, Lz6c;->flags:I
 
     .line 8
     .line 9
     const/4 v1, 0x1
 
     .line 10
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$PeerNotifySettings;->show_previews:Z
+    iget-boolean v2, p0, Lz6c;->show_previews:Z
 
     .line 11
     .line 12
@@ -143,14 +147,14 @@
     move-result v0
 
     .line 16
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$PeerNotifySettings;->flags:I
+    iput v0, p0, Lz6c;->flags:I
 
     .line 17
     .line 18
     const/4 v1, 0x2
 
     .line 19
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$PeerNotifySettings;->silent:Z
+    iget-boolean v2, p0, Lz6c;->silent:Z
 
     .line 20
     .line 21
@@ -162,7 +166,7 @@
     move-result v0
 
     .line 25
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$PeerNotifySettings;->flags:I
+    iput v0, p0, Lz6c;->flags:I
 
     .line 26
     .line 27
@@ -171,7 +175,7 @@
     .line 28
     .line 29
     .line 30
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$PeerNotifySettings;->mute_until:I
+    iget v0, p0, Lz6c;->mute_until:I
 
     .line 31
     .line 32
@@ -180,7 +184,7 @@
     .line 33
     .line 34
     .line 35
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$PeerNotifySettings;->sound:Ljava/lang/String;
+    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_peerNotifySettings_layer77;->sound:Ljava/lang/String;
 
     .line 36
     .line 37

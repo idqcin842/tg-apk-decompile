@@ -1,17 +1,30 @@
 package p000;
 
-import android.content.Context;
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class r7b extends ez2 {
+public final class r7b extends AnimatorListenerAdapter {
 
-    /* renamed from: F */
-    public final /* synthetic */ g8b f62445F;
+    /* renamed from: a */
+    public final /* synthetic */ byte f64941a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public r7b(g8b g8bVar, Context context, v7b v7bVar) {
-        super(context, v7bVar);
-        this.f62445F = g8bVar;
+    /* renamed from: b */
+    public final /* synthetic */ byte f64942b;
+
+    /* renamed from: c */
+    public final /* synthetic */ r8b f64943c;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public r7b(r8b r8bVar, int i, int i2) {
+        this.f64943c = r8bVar;
+        this.f64941a = i;
+        this.f64942b = i2;
+    }
+
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        this.f64943c.m25419M(this.f64941a, this.f64942b);
     }
 }

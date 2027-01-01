@@ -1,57 +1,22 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class vi7 {
-
-    /* renamed from: a */
-    public final long f76062a;
-
-    /* renamed from: b */
-    public final TLRPC.TL_sponsoredMessage f76063b;
-
-    /* renamed from: c */
-    public final String f76064c;
-
-    /* renamed from: d */
-    public final String f76065d;
-
-    /* renamed from: e */
-    public final String f76066e;
-
-    /* renamed from: f */
-    public final String f76067f;
-
-    /* renamed from: g */
-    public final String f76068g;
-
-    /* renamed from: h */
-    public final String f76069h;
-
-    /* renamed from: i */
-    public String f76070i;
-
-    /* renamed from: j */
-    public boolean f76071j;
-
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public interface vi7 {
     /* renamed from: k */
-    public boolean f76072k;
+    void mo1063k(int i, View view);
 
-    public vi7(TLRPC.TL_sponsoredMessage tL_sponsoredMessage) {
-        long j = dcd.f12356b;
-        dcd.f12356b = 1 + j;
-        this.f76062a = j;
-        this.f76063b = tL_sponsoredMessage;
-        String str = tL_sponsoredMessage.title;
-        this.f76064c = str == null ? "" : str;
-        String str2 = tL_sponsoredMessage.message;
-        this.f76065d = str2 == null ? "" : str2;
-        String str3 = tL_sponsoredMessage.button_text;
-        this.f76066e = str3 != null ? str3 : "";
-        this.f76067f = tL_sponsoredMessage.url;
-        this.f76068g = tL_sponsoredMessage.sponsor_info;
-        this.f76069h = tL_sponsoredMessage.additional_info;
-    }
+    /* renamed from: m */
+    void mo1065m(View view, int i, int i2, int i3, int i4, int i5);
+
+    /* renamed from: n */
+    boolean mo1066n(View view, View view2, int i, int i2);
+
+    /* renamed from: q */
+    void mo1067q(View view, View view2, int i, int i2);
+
+    /* renamed from: r */
+    void mo1068r(View view, int i, int i2, int[] iArr, int i3);
 }

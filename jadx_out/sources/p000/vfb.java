@@ -1,14 +1,88 @@
 package p000;
 
-import android.graphics.Outline;
-import android.view.View;
-import android.view.ViewOutlineProvider;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class vfb extends ViewOutlineProvider {
-    @Override // android.view.ViewOutlineProvider
-    public final void getOutline(View view, Outline outline) {
-        outline.setRoundRect(0, 0, view.getWidth(), view.getHeight(), AbstractC1097nl.m16645M(16.0f));
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class vfb extends kfb {
+    public String chat_data;
+    private int flags;
+    public int height;
+    public byte[] payload;
+    public String public_data;
+    public long public_data_hash;
+    public long widget_id;
+    public int width;
+
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "botInlineMessageWidget";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.invert_media = TLObject.hasFlag(readInt32, 32);
+        this.width = inputSerializedData.readInt32(z);
+        this.height = inputSerializedData.readInt32(z);
+        this.payload = inputSerializedData.readByteArray(z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.public_data = inputSerializedData.readString(z);
+            this.public_data_hash = inputSerializedData.readInt64(z);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.chat_data = inputSerializedData.readString(z);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.reply_markup = TLRPC.ReplyMarkup.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.widget_id = inputSerializedData.readInt64(z);
+        }
+        this.message = inputSerializedData.readString(z);
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.entities = Vector.deserialize(inputSerializedData, new ax6((byte) 11), z);
+        }
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1163823052);
+        int flag = TLObject.setFlag(this.flags, 32, this.invert_media);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 1, this.public_data != null);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 2, this.chat_data != null);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 4, this.reply_markup != null);
+        this.flags = flag4;
+        int flag5 = TLObject.setFlag(flag4, 8, this.widget_id != 0);
+        this.flags = flag5;
+        outputSerializedData.writeInt32(flag5);
+        outputSerializedData.writeInt32(this.width);
+        outputSerializedData.writeInt32(this.height);
+        outputSerializedData.writeByteArray(this.payload);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeString(this.public_data);
+            outputSerializedData.writeInt64(this.public_data_hash);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeString(this.chat_data);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.reply_markup.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            outputSerializedData.writeInt64(this.widget_id);
+        }
+        outputSerializedData.writeString(this.message);
+        if (TLObject.hasFlag(this.flags, 16)) {
+            Vector.serialize(outputSerializedData, this.entities);
+        }
     }
 }

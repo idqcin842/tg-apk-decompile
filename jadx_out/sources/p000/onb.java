@@ -1,21 +1,8 @@
 package p000;
 
-import android.os.Handler;
-import android.os.Looper;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class onb {
-
-    /* renamed from: a */
-    public static final Handler f49604a = new Handler(Looper.getMainLooper());
-
-    /* renamed from: a */
-    public static void m17852a(Runnable runnable) {
-        if (Looper.getMainLooper() == Looper.myLooper()) {
-            runnable.run();
-        } else {
-            f49604a.post(runnable);
-        }
-    }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public abstract class onb extends TLObject {
 }

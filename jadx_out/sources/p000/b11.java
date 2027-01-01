@@ -1,114 +1,141 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Matrix;
-import android.view.View;
-import android.view.accessibility.AccessibilityNodeInfo;
-import android.widget.ImageView;
-import android.widget.ToggleButton;
-import org.telegram.messenger.voip.VoIPService;
-import org.telegram.p006ui.ActionBar.C1223a;
-import org.telegram.tgnet.TLObject;
+import android.util.SparseArray;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class b11 extends ImageView {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class b11 implements a54 {
+
+    /* renamed from: s */
+    public static final kz0 f3890s = new kz0();
 
     /* renamed from: a */
-    public final /* synthetic */ byte f4194a;
+    public final y44 f3891a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public b11(tp3 tp3Var, Context context) {
-        super(context);
-        this.f4194a = (byte) 1;
+    /* renamed from: b */
+    public final int f3892b;
+
+    /* renamed from: c */
+    public final nl4 f3893c;
+
+    /* renamed from: d */
+    public final SparseArray f3894d = new SparseArray();
+
+    /* renamed from: e */
+    public boolean f3895e;
+
+    /* renamed from: f */
+    public ye2 f3896f;
+
+    /* renamed from: h */
+    public long f3897h;
+
+    /* renamed from: n */
+    public rx9 f3898n;
+
+    /* renamed from: r */
+    public nl4[] f3899r;
+
+    public b11(y44 y44Var, int i, nl4 nl4Var) {
+        this.f3891a = y44Var;
+        this.f3892b = i;
+        this.f3893c = nl4Var;
     }
 
-    @Override // android.view.View
-    public final void dispatchDraw(Canvas canvas) {
-        switch (this.f4194a) {
-            case 1:
-                super.dispatchDraw(canvas);
-                break;
-            default:
-                super.dispatchDraw(canvas);
-                break;
-        }
-    }
-
-    @Override // android.widget.ImageView, android.view.View
-    public final void onDraw(Canvas canvas) {
-        switch (this.f4194a) {
-            case 3:
-                super.onDraw(canvas);
-                invalidate();
-                break;
-            default:
-                super.onDraw(canvas);
-                break;
-        }
-    }
-
-    @Override // android.view.View
-    public final void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo accessibilityNodeInfo) {
-        switch (this.f4194a) {
-            case 5:
-                super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
-                accessibilityNodeInfo.setClassName(ToggleButton.class.getName());
-                accessibilityNodeInfo.setCheckable(true);
-                VoIPService sharedInstance = VoIPService.getSharedInstance();
-                if (sharedInstance != null) {
-                    accessibilityNodeInfo.setChecked(sharedInstance.isSpeakerphoneOn());
-                    break;
+    @Override // p000.a54
+    /* renamed from: V0 */
+    public final sle mo219V0(int i, int i2) {
+        SparseArray sparseArray = this.f3894d;
+        z01 z01Var = (z01) sparseArray.get(i);
+        if (z01Var == null) {
+            fhh.m7057q(this.f3899r == null);
+            z01Var = new z01(i, i2, i2 == this.f3892b ? this.f3893c : null);
+            ye2 ye2Var = this.f3896f;
+            long j = this.f3897h;
+            if (ye2Var == null) {
+                z01Var.f91730e = z01Var.f91728c;
+            } else {
+                z01Var.f91731f = j;
+                sle m32873d0 = ye2Var.m32873d0(i2);
+                z01Var.f91730e = m32873d0;
+                nl4 nl4Var = z01Var.f91729d;
+                if (nl4Var != null) {
+                    m32873d0.mo2503g(nl4Var);
                 }
-                break;
-            default:
-                super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
-                break;
+            }
+            sparseArray.put(i, z01Var);
         }
+        return z01Var;
     }
 
-    @Override // android.widget.ImageView, android.view.View
-    public final void onMeasure(int i, int i2) {
-        float f;
-        float f2;
-        switch (this.f4194a) {
-            case 0:
-                super.onMeasure(i, i2);
-                Matrix imageMatrix = getImageMatrix();
-                int measuredWidth = (getMeasuredWidth() - getPaddingLeft()) - getPaddingRight();
-                int measuredHeight = (getMeasuredHeight() - getPaddingTop()) - getPaddingBottom();
-                int intrinsicWidth = getDrawable().getIntrinsicWidth();
-                int intrinsicHeight = getDrawable().getIntrinsicHeight();
-                if (intrinsicWidth * measuredHeight > intrinsicHeight * measuredWidth) {
-                    f = measuredHeight;
-                    f2 = intrinsicHeight;
-                } else {
-                    f = measuredWidth;
-                    f2 = intrinsicWidth;
+    /* renamed from: a */
+    public final ff2 m1850a() {
+        rx9 rx9Var = this.f3898n;
+        if (rx9Var instanceof ff2) {
+            return (ff2) rx9Var;
+        }
+        if (rx9Var instanceof bk6) {
+            return ((bk6) rx9Var).f5532a;
+        }
+        return null;
+    }
+
+    /* renamed from: b */
+    public final void m1851b(ye2 ye2Var, long j, long j2) {
+        this.f3896f = ye2Var;
+        this.f3897h = j2;
+        boolean z = this.f3895e;
+        y44 y44Var = this.f3891a;
+        if (!z) {
+            y44Var.mo2107f(this);
+            if (j != -9223372036854775807L) {
+                y44Var.mo2105d(0L, j);
+            }
+            this.f3895e = true;
+            return;
+        }
+        if (j == -9223372036854775807L) {
+            j = 0;
+        }
+        y44Var.mo2105d(0L, j);
+        int i = 0;
+        while (true) {
+            SparseArray sparseArray = this.f3894d;
+            if (i >= sparseArray.size()) {
+                return;
+            }
+            z01 z01Var = (z01) sparseArray.valueAt(i);
+            if (ye2Var == null) {
+                z01Var.f91730e = z01Var.f91728c;
+            } else {
+                z01Var.f91731f = j2;
+                sle m32873d0 = ye2Var.m32873d0(z01Var.f91726a);
+                z01Var.f91730e = m32873d0;
+                nl4 nl4Var = z01Var.f91729d;
+                if (nl4Var != null) {
+                    m32873d0.mo2503g(nl4Var);
                 }
-                float f3 = f / f2;
-                imageMatrix.setScale(f3, f3);
-                setImageMatrix(imageMatrix);
-                break;
-            case 1:
-            case 3:
-            default:
-                super.onMeasure(i, i2);
-                break;
-            case 2:
-                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(C1223a.getCurrentActionBarHeight(), TLObject.FLAG_30));
-                break;
-            case 4:
-                int size = View.MeasureSpec.getSize(i);
-                super.onMeasure(View.MeasureSpec.makeMeasureSpec(size, TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(size, TLObject.FLAG_30));
-                break;
+            }
+            i++;
         }
     }
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ b11(Context context, byte b) {
-        super(context);
-        this.f4194a = b;
+    @Override // p000.a54
+    /* renamed from: f1 */
+    public final void mo220f1(rx9 rx9Var) {
+        this.f3898n = rx9Var;
+    }
+
+    @Override // p000.a54
+    /* renamed from: u0 */
+    public final void mo221u0() {
+        SparseArray sparseArray = this.f3894d;
+        nl4[] nl4VarArr = new nl4[sparseArray.size()];
+        for (int i = 0; i < sparseArray.size(); i++) {
+            nl4 nl4Var = ((z01) sparseArray.valueAt(i)).f91729d;
+            nl4Var.getClass();
+            nl4VarArr[i] = nl4Var;
+        }
+        this.f3899r = nl4VarArr;
     }
 }

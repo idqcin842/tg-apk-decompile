@@ -1,39 +1,71 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.view.View;
+import androidx.recyclerview.widget.RecyclerView;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class o12 implements Runnable {
+public final class o12 extends e69 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f47486a;
+    public final /* synthetic */ byte f49016a;
 
     /* renamed from: b */
-    public final /* synthetic */ w12 f47487b;
+    public final /* synthetic */ s12 f49017b;
 
-    /* renamed from: c */
-    public final /* synthetic */ kg5 f47488c;
-
-    public /* synthetic */ o12(w12 w12Var, kg5 kg5Var, byte b) {
-        this.f47486a = b;
-        this.f47487b = w12Var;
-        this.f47488c = kg5Var;
+    public /* synthetic */ o12(s12 s12Var, byte b) {
+        this.f49016a = b;
+        this.f49017b = s12Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f47486a;
-        kg5 kg5Var = this.f47488c;
-        w12 w12Var = this.f47487b;
+    @Override // p000.e69
+    /* renamed from: a */
+    public final void mo908a(RecyclerView recyclerView, int i) {
+        y49 y49Var;
+        byte b = this.f49016a;
+        s12 s12Var = this.f49017b;
         switch (b) {
             case 0:
-                try {
-                    ((kj2) kg5Var).m14120p();
-                } catch (Exception unused) {
+                C0959jv c0959jv = s12Var.f67913j0;
+                ny1 ny1Var = s12Var.f6810d;
+                boolean z = i != 0;
+                s12Var.f67909f0 = z;
+                if (!z && s12Var.f67906d0 != null) {
+                    s12Var.f67906d0 = null;
                 }
-                AbstractC1097nl.m16739e3(new o12(w12Var, kg5Var, (byte) 1));
+                if (i == 0) {
+                    int m18170q0 = ny1Var.m18170q0();
+                    int i2 = ny1Var.f73782s;
+                    if (((ny1Var.f48701i3.f76902b[0] - i2) - m18170q0) + i2 < ny1Var.m18111N0() && (y49Var = (y49) c0959jv.m1297N(0)) != null) {
+                        View view = y49Var.f49577a;
+                        if (view.getTop() > 0) {
+                            c0959jv.m1281C0(0, view.getTop(), null);
+                            break;
+                        }
+                    }
+                }
                 break;
             default:
-                w12Var.m29157i0(kg5Var);
+                if (i == 1 && s12Var.f67927x0 && s12Var.f67928y0) {
+                    ny1 ny1Var2 = s12Var.f6810d;
+                    ny1Var2.m28328j(ny1Var2.getCurrentFocus());
+                    break;
+                }
+                break;
+        }
+    }
+
+    @Override // p000.e69
+    /* renamed from: b */
+    public final void mo909b(RecyclerView recyclerView, int i, int i2) {
+        switch (this.f49016a) {
+            case 0:
+                s12 s12Var = this.f49017b;
+                s12Var.m26545x0();
+                if (s12Var.f67906d0 != null) {
+                    s12Var.f67908e0 += i2;
+                }
+                s12Var.f6810d.m18171q1(s12Var, i2);
                 break;
         }
     }

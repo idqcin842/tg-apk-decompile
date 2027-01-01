@@ -1,46 +1,18 @@
 .class public final Lubf;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Ljava/lang/Throwable;
+.field public final synthetic a:Lorg/telegram/tgnet/tl/TL_stars$TL_starGiftUnique;
+
+.field public final synthetic b:Lorg/telegram/tgnet/tl/TL_wallet$nftItem;
+
+.field public final synthetic c:Lmcf;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 4
-
-    .line 1
-    new-instance v0, Lubf;
-
-    .line 2
-    .line 3
-    new-instance v1, Lh2;
-
-    .line 4
-    .line 5
-    const-string v2, "Failure occurred while trying to finish a future."
-
-    .line 6
-    .line 7
-    const/4 v3, 0x3
-
-    .line 8
-    invoke-direct {v1, v2, v3}, Lh2;-><init>(Ljava/lang/String;B)V
-
-    .line 9
-    .line 10
-    .line 11
-    invoke-direct {v0, v1}, Lubf;-><init>(Ljava/lang/Throwable;)V
-
-    .line 12
-    .line 13
-    .line 14
-    return-void
-.end method
-
-.method public constructor <init>(Ljava/lang/Throwable;)V
+.method public constructor <init>(Lmcf;Lorg/telegram/tgnet/tl/TL_stars$TL_starGiftUnique;Lorg/telegram/tgnet/tl/TL_wallet$nftItem;)V
     .locals 0
 
     .line 1
@@ -49,14 +21,17 @@
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iput-object p1, p0, Lubf;->c:Lmcf;
 
     .line 5
     .line 6
-    .line 7
-    iput-object p1, p0, Lubf;->a:Ljava/lang/Throwable;
+    iput-object p2, p0, Lubf;->a:Lorg/telegram/tgnet/tl/TL_stars$TL_starGiftUnique;
 
+    .line 7
     .line 8
+    iput-object p3, p0, Lubf;->b:Lorg/telegram/tgnet/tl/TL_wallet$nftItem;
+
     .line 9
+    .line 10
     return-void
 .end method

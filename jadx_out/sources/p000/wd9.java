@@ -1,113 +1,72 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.ColorFilter;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffColorFilter;
-import android.graphics.Rect;
-import android.graphics.drawable.Drawable;
-import org.telegram.messenger.web.R;
+import android.os.SystemClock;
+import android.text.Editable;
+import android.text.TextWatcher;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class wd9 extends Drawable {
+public final class wd9 implements TextWatcher {
 
     /* renamed from: a */
-    public final Context f80332a;
+    public final /* synthetic */ ae9 f82657a;
 
-    /* renamed from: b */
-    public final Drawable f80333b;
-
-    /* renamed from: c */
-    public Drawable f80334c;
-
-    /* renamed from: d */
-    public int f80335d;
-
-    /* renamed from: e */
-    public int f80336e;
-
-    /* renamed from: f */
-    public Drawable f80337f;
-
-    /* renamed from: g */
-    public boolean f80338g;
-
-    public wd9(Context context, int i) {
-        Drawable m22203f = AbstractC1442pw.m22203f(context, i);
-        this.f80335d = gkb.f23741d6;
-        this.f80338g = true;
-        this.f80332a = context;
-        this.f80333b = m22203f;
+    public wd9(ae9 ae9Var) {
+        this.f82657a = ae9Var;
     }
 
-    /* renamed from: a */
-    public final void m29483a(boolean z) {
-        if (this.f80338g == z) {
+    @Override // android.text.TextWatcher
+    public final void afterTextChanged(Editable editable) {
+        Editable editable2;
+        ae9 ae9Var = this.f82657a;
+        if (ae9Var.f1439m2 || ae9Var.f1435i2 == null) {
             return;
         }
-        this.f80338g = z;
-        invalidateSelf();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void draw(Canvas canvas) {
-        Rect bounds = getBounds();
-        int centerX = bounds.centerX();
-        int centerY = bounds.centerY();
-        Drawable drawable = this.f80333b;
-        drawable.setBounds(gc1.m8859A(2, centerX, drawable), gc1.m8885z(2, centerY, drawable), gc1.m8883x(2, centerX, drawable), gc1.m8870k(2, centerY, drawable));
-        drawable.draw(canvas);
-        if (this.f80338g) {
-            int m16645M = AbstractC1097nl.m16645M(9.0f) + centerX;
-            int m16645M2 = AbstractC1097nl.m16645M(9.0f) + centerY;
-            int m9656x0 = gkb.m9656x0(null, this.f80335d, false);
-            Drawable drawable2 = this.f80334c;
-            Context context = this.f80332a;
-            if (drawable2 == null) {
-                Drawable m22203f = AbstractC1442pw.m22203f(context, R.drawable.star_premium_cutout);
-                this.f80334c = m22203f;
-                this.f80336e = m9656x0;
-                m22203f.setColorFilter(new PorterDuffColorFilter(m9656x0, PorterDuff.Mode.SRC_IN));
+        if (!ae9Var.f1447u2 || editable.length() <= 0) {
+            editable2 = editable;
+        } else {
+            editable2 = editable;
+            gk9.m8680o(editable2, 0, editable.length(), 1, true, ae9Var.f1418B2);
+        }
+        if (ae9Var.f1444r2 || ae9Var.f1440n2 || ae9Var.f1441o2) {
+            ae9Var.f1435i2.mo893J1(editable2);
+            return;
+        }
+        ae9Var.f1439m2 = true;
+        boolean z = false;
+        for (int length = editable2.length() - 1; length >= 0; length--) {
+            if (editable2.charAt(length) == '\n') {
+                editable2.delete(length, length + 1);
+                z = true;
             }
-            if (m9656x0 != this.f80336e) {
-                Drawable drawable3 = this.f80334c;
-                this.f80336e = m9656x0;
-                drawable3.setColorFilter(new PorterDuffColorFilter(m9656x0, PorterDuff.Mode.SRC_IN));
-            }
-            if (this.f80337f == null) {
-                this.f80337f = AbstractC1442pw.m22203f(context, R.drawable.star_premium);
-            }
-            this.f80334c.setBounds(m16645M - AbstractC1097nl.m16645M(9.0f), m16645M2 - AbstractC1097nl.m16645M(9.0f), AbstractC1097nl.m16645M(9.0f) + m16645M, AbstractC1097nl.m16645M(9.0f) + m16645M2);
-            this.f80334c.draw(canvas);
-            this.f80337f.setBounds(m16645M - AbstractC1097nl.m16645M(9.0f), m16645M2 - AbstractC1097nl.m16645M(9.0f), AbstractC1097nl.m16645M(9.0f) + m16645M, AbstractC1097nl.m16645M(9.0f) + m16645M2);
-            this.f80337f.draw(canvas);
+        }
+        ae9Var.f1439m2 = false;
+        zd9 zd9Var = ae9Var.f1435i2;
+        if (z) {
+            zd9Var.mo895W1(ae9Var);
+        } else {
+            zd9Var.mo893J1(editable2);
         }
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final int getIntrinsicHeight() {
-        return Math.max(AbstractC1097nl.m16645M(38.0f), this.f80333b.getIntrinsicHeight());
+    @Override // android.text.TextWatcher
+    public final void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+        zd9 zd9Var;
+        ae9 ae9Var = this.f82657a;
+        if (ae9Var.f1439m2 || (zd9Var = ae9Var.f1435i2) == null) {
+            return;
+        }
+        zd9Var.mo900u(i2, i3);
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final int getIntrinsicWidth() {
-        return Math.max(AbstractC1097nl.m16645M(38.0f), this.f80333b.getIntrinsicWidth());
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getOpacity() {
-        return this.f80333b.getOpacity();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setAlpha(int i) {
-        this.f80333b.setAlpha(i);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setColorFilter(ColorFilter colorFilter) {
-        this.f80333b.setColorFilter(colorFilter);
+    @Override // android.text.TextWatcher
+    public final void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+        ae9 ae9Var = this.f82657a;
+        if (i2 > 0 && i3 == 0) {
+            ae9Var.f1419C2 = SystemClock.uptimeMillis();
+        }
+        ae9Var.f1452z2 = true;
+        ae9Var.m641O();
+        ae9Var.setLongClickable(ae9Var.length() == 0);
     }
 }

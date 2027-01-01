@@ -1,13 +1,48 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class thd {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-    /* renamed from: a */
-    public static final /* synthetic */ int f70431a = 0;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class thd extends TLMethod {
+    public boolean add_phone_privacy_exception;
+    public String first_name;
+    private int flags;
 
-    static {
-        thd.class.getClassLoader();
+    /* renamed from: id */
+    public sxb f72309id;
+    public String last_name;
+    public TLRPC.TL_textWithEntities note;
+    public String phone;
+
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return wnc.m31181a(inputSerializedData, i, z);
+    }
+
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "contacts.addContact";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-642109868);
+        int flag = TLObject.setFlag(this.flags, 1, this.add_phone_privacy_exception);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.note != null);
+        this.flags = flag2;
+        outputSerializedData.writeInt32(flag2);
+        this.f72309id.serializeToStream(outputSerializedData);
+        outputSerializedData.writeString(this.first_name);
+        outputSerializedData.writeString(this.last_name);
+        outputSerializedData.writeString(this.phone);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.note.serializeToStream(outputSerializedData);
+        }
     }
 }

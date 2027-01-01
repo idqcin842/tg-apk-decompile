@@ -1,145 +1,61 @@
-.class public final Lh7c;
-.super Lip3;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-
-# instance fields
-.field public final synthetic F:B
-
-.field public final synthetic G:Lorg/telegram/ui/UserInfoActivity;
-
-
-# direct methods
-.method public constructor <init>(Lorg/telegram/ui/UserInfoActivity;Landroid/content/Context;Ljava/lang/String;ILckb;)V
-    .locals 8
-
-    .line 1
-    const/4 v0, 0x2
-
-    .line 2
-    iput-byte v0, p0, Lh7c;->F:B
-
-    .line 3
-    .line 4
-    iput-object p1, p0, Lh7c;->G:Lorg/telegram/ui/UserInfoActivity;
-
-    .line 5
-    .line 6
-    const/4 v4, 0x1
-
-    .line 7
-    const/4 v5, 0x0
-
-    .line 8
-    move-object v1, p0
-
-    .line 9
-    move-object v2, p2
-
-    .line 10
-    move-object v3, p3
-
-    .line 11
-    move v6, p4
-
-    .line 12
-    move-object v7, p5
-
-    .line 13
-    invoke-direct/range {v1 .. v7}, Lip3;-><init>(Landroid/content/Context;Ljava/lang/String;ZZILckb;)V
-
-    .line 14
-    .line 15
-    .line 16
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Lorg/telegram/ui/UserInfoActivity;Landroid/content/Context;Ljava/lang/String;Lckb;B)V
-    .locals 7
-
-    .line 17
-    iput-byte p5, p0, Lh7c;->F:B
-
-    iput-object p1, p0, Lh7c;->G:Lorg/telegram/ui/UserInfoActivity;
-
-    const/4 v4, 0x0
-
-    const/4 v5, -0x1
-
-    const/4 v3, 0x0
-
-    move-object v0, p0
-
-    move-object v1, p2
-
-    move-object v2, p3
-
-    move-object v6, p4
-
-    invoke-direct/range {v0 .. v6}, Lip3;-><init>(Landroid/content/Context;Ljava/lang/String;ZZILckb;)V
-
-    return-void
-.end method
+.class public Lh7c;
+.super Lu6c;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # virtual methods
-.method public final b(Landroid/text/Editable;)V
-    .locals 1
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    iget-byte p1, p0, Lh7c;->F:B
+    const-string p0, "peerChannel"
 
     .line 2
     .line 3
-    const/4 v0, 0x1
+    return-object p0
+.end method
 
+.method public readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 0
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
+
+    .line 2
+    .line 3
     .line 4
-    iget-object p0, p0, Lh7c;->G:Lorg/telegram/ui/UserInfoActivity;
+    move-result-wide p1
+
+    .line 5
+    iput-wide p1, p0, Lu6c;->channel_id:J
+
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 2
+
+    .line 1
+    const v0, -0x5d5ac8e2
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
     .line 5
     .line 6
-    packed-switch p1, :pswitch_data_0
-
     .line 7
+    iget-wide v0, p0, Lu6c;->channel_id:J
+
     .line 8
     .line 9
-    invoke-virtual {p0, v0}, Lorg/telegram/ui/UserInfoActivity;->f0(Z)V
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
 
     .line 10
     .line 11
     .line 12
-    invoke-virtual {p0}, Lorg/telegram/ui/UserInfoActivity;->j0()V
-
-    .line 13
-    .line 14
-    .line 15
     return-void
-
-    .line 16
-    :pswitch_0
-    invoke-virtual {p0, v0}, Lorg/telegram/ui/UserInfoActivity;->f0(Z)V
-
-    .line 17
-    .line 18
-    .line 19
-    return-void
-
-    .line 20
-    :pswitch_1
-    invoke-virtual {p0, v0}, Lorg/telegram/ui/UserInfoActivity;->f0(Z)V
-
-    .line 21
-    .line 22
-    .line 23
-    return-void
-
-    .line 24
-    nop
-
-    .line 25
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

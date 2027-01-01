@@ -1,46 +1,96 @@
-.class public final synthetic Lwhc;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/media/MediaPlayer$OnPreparedListener;
+.class public final Lwhc;
+.super Lrhc;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Lorg/telegram/messenger/voip/VoIPService;
+.field public bot_id:J
 
-
-# direct methods
-.method public synthetic constructor <init>(Lorg/telegram/messenger/voip/VoIPService;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lwhc;->a:Lorg/telegram/messenger/voip/VoIPService;
-
-    .line 5
-    .line 6
-    return-void
-.end method
+.field public button:Lagb;
 
 
 # virtual methods
-.method public final onPrepared(Landroid/media/MediaPlayer;)V
+.method public final getName()Ljava/lang/String;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lwhc;->a:Lorg/telegram/messenger/voip/VoIPService;
+    const-string p0, "updateBotMenuButton"
 
     .line 2
     .line 3
-    invoke-static {p0, p1}, Lorg/telegram/messenger/voip/VoIPService;->k1(Lorg/telegram/messenger/voip/VoIPService;Landroid/media/MediaPlayer;)V
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 2
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
+
+    .line 2
+    .line 3
     .line 4
+    move-result-wide v0
+
+    .line 5
+    iput-wide v0, p0, Lwhc;->bot_id:J
+
+    .line 6
+    .line 7
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 8
+    .line 9
+    .line 10
+    move-result v0
+
+    .line 11
+    invoke-static {p1, v0, p2}, Lagb;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lagb;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p1
+
+    .line 15
+    iput-object p1, p0, Lwhc;->button:Lagb;
+
+    .line 16
+    .line 17
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 2
+
+    .line 1
+    const v0, 0x14b85813
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
     .line 5
     .line 6
+    .line 7
+    iget-wide v0, p0, Lwhc;->bot_id:J
+
+    .line 8
+    .line 9
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
+
+    .line 10
+    .line 11
+    .line 12
+    iget-object p0, p0, Lwhc;->button:Lagb;
+
+    .line 13
+    .line 14
+    invoke-virtual {p0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 15
+    .line 16
+    .line 17
     return-void
 .end method

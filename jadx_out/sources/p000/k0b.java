@@ -1,32 +1,37 @@
 package p000;
 
 import android.view.View;
-import java.io.Serializable;
-import org.telegram.p006ui.StickersActivity;
-import org.telegram.tgnet.TLRPC;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class k0b implements t8c, u8c {
+public final class k0b extends LinearLayout {
 
     /* renamed from: a */
-    public final /* synthetic */ StickersActivity f35568a;
+    public TextView f35795a;
 
-    @Override // p000.u8c
-    /* renamed from: d */
-    public final Boolean mo4207d(g4c g4cVar, View view, Integer num, Float f, Float f2) {
-        StickersActivity stickersActivity = this.f35568a;
-        boolean z = false;
-        if (stickersActivity.f54149x.isEmpty() && (g4cVar.f20489H instanceof TLRPC.TL_messages_stickerSet)) {
-            stickersActivity.m20260r0((zza) view);
-            z = true;
+    /* renamed from: b */
+    public boolean f35796b;
+
+    @Override // android.widget.LinearLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        View view;
+        int measuredHeight;
+        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), i2);
+        if (!this.f35796b || (view = (View) getParent()) == null || getMeasuredHeight() >= (measuredHeight = ((view.getMeasuredHeight() - view.getPaddingBottom()) - view.getPaddingTop()) - AbstractC0361gm.m8796M(24.0f))) {
+            return;
         }
-        return Boolean.valueOf(z);
+        setMeasuredDimension(getMeasuredWidth(), measuredHeight);
     }
 
-    @Override // p000.t8c
-    /* renamed from: k */
-    public final void mo1175k(Object obj, Object obj2, Number number, Serializable serializable, Serializable serializable2) {
-        this.f35568a.m20254l0((g4c) obj, (View) obj2);
+    public void setAddOnClickListener(View.OnClickListener onClickListener) {
+        this.f35795a.setOnClickListener(onClickListener);
+    }
+
+    public void setIsLast(boolean z) {
+        this.f35796b = z;
+        requestLayout();
     }
 }

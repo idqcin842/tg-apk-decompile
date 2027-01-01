@@ -1,36 +1,53 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-import com.google.android.gms.common.api.Status;
-import java.util.ArrayList;
+import android.animation.ValueAnimator;
+import android.view.ViewTreeObserver;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class g5f extends AbstractC0005a4 implements jb9 {
-    public static final Parcelable.Creator<g5f> CREATOR = new l0f(12);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class g5f implements ViewTreeObserver.OnPreDrawListener {
 
     /* renamed from: a */
-    public Status f20596a;
+    public final /* synthetic */ float f20382a;
 
     /* renamed from: b */
-    public ArrayList f20597b;
+    public final /* synthetic */ float f20383b;
 
     /* renamed from: c */
-    public String[] f20598c;
+    public final /* synthetic */ i5f f20384c;
 
-    @Override // p000.jb9
-    /* renamed from: a */
-    public final Status mo4409a() {
-        return this.f20596a;
+    public g5f(i5f i5fVar, float f, float f2) {
+        this.f20384c = i5fVar;
+        this.f20382a = f;
+        this.f20383b = f2;
     }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29781k(parcel, 1, this.f20596a, i);
-        wse.m29786p(parcel, 2, this.f20597b);
-        wse.m29783m(parcel, 3, this.f20598c);
-        wse.m29789s(parcel, m29788r);
+    @Override // android.view.ViewTreeObserver.OnPreDrawListener
+    public final boolean onPreDraw() {
+        i5f i5fVar = this.f20384c;
+        if (i5fVar.f29274T) {
+            i5fVar.f29271Q = false;
+            i5fVar.requestLayout();
+            return false;
+        }
+        ValueAnimator valueAnimator = i5fVar.f29292h0;
+        if (valueAnimator != null) {
+            valueAnimator.cancel();
+        }
+        ValueAnimator ofFloat = ValueAnimator.ofFloat(i5fVar.f29268N, 0.0f);
+        i5fVar.f29292h0 = ofFloat;
+        ofFloat.addUpdateListener(i5fVar.f29293i0);
+        i5fVar.f29292h0.setDuration(300L);
+        i5fVar.f29292h0.start();
+        float measuredWidth = this.f20382a - ((i5fVar.getMeasuredWidth() - (i5fVar.getMeasuredWidth() * 0.23f)) / 2.0f);
+        float measuredHeight = this.f20383b - ((i5fVar.getMeasuredHeight() - (i5fVar.getMeasuredHeight() * 0.23f)) / 2.0f);
+        i5fVar.getViewTreeObserver().removeOnPreDrawListener(this);
+        i5fVar.setTranslationX(measuredWidth);
+        i5fVar.setTranslationY(measuredHeight);
+        i5fVar.setScaleX(0.23f);
+        i5fVar.setScaleY(0.23f);
+        i5fVar.animate().setListener(null).cancel();
+        i5fVar.animate().setListener(new w4f(this, (byte) 1)).scaleX(1.0f).scaleY(1.0f).translationX(0.0f).translationY(0.0f).alpha(1.0f).setDuration(300L).setStartDelay(0L).setInterpolator(b03.f3706f).start();
+        return false;
     }
 }

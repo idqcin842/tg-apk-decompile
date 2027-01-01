@@ -1,77 +1,27 @@
 .class public final Lu83;
-.super Ldyb;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final J:Z
+.field public final a:Ljava/lang/String;
 
-.field public final K:Z
+.field public b:I
 
-.field public final L:Z
+.field public c:J
 
-.field public final M:Z
+.field public final d:Lmx6;
 
-.field public final N:Z
+.field public e:Z
 
-.field public final O:Z
+.field public f:Z
 
-.field public final P:Z
-
-.field public final Q:Landroid/util/SparseArray;
-
-.field public final R:Landroid/util/SparseBooleanArray;
+.field public final synthetic g:Lv83;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 1
-
-    .line 81
-    invoke-direct {p0}, Ldyb;-><init>()V
-
-    .line 82
-    new-instance v0, Landroid/util/SparseArray;
-
-    invoke-direct {v0}, Landroid/util/SparseArray;-><init>()V
-
-    iput-object v0, p0, Lu83;->Q:Landroid/util/SparseArray;
-
-    .line 83
-    new-instance v0, Landroid/util/SparseBooleanArray;
-
-    invoke-direct {v0}, Landroid/util/SparseBooleanArray;-><init>()V
-
-    iput-object v0, p0, Lu83;->R:Landroid/util/SparseBooleanArray;
-
-    const/4 v0, 0x1
-
-    .line 84
-    iput-boolean v0, p0, Lu83;->J:Z
-
-    .line 85
-    iput-boolean v0, p0, Lu83;->K:Z
-
-    .line 86
-    iput-boolean v0, p0, Lu83;->L:Z
-
-    .line 87
-    iput-boolean v0, p0, Lu83;->M:Z
-
-    .line 88
-    iput-boolean v0, p0, Lu83;->N:Z
-
-    .line 89
-    iput-boolean v0, p0, Lu83;->O:Z
-
-    .line 90
-    iput-boolean v0, p0, Lu83;->P:Z
-
-    return-void
-.end method
-
-.method public constructor <init>(Lv83;)V
-    .locals 6
+.method public constructor <init>(Lv83;Ljava/lang/String;ILmx6;)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -79,207 +29,414 @@
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p0, p1}, Ldyb;->d(Leyb;)V
+    iput-object p1, p0, Lu83;->g:Lv83;
 
     .line 5
     .line 6
+    iput-object p2, p0, Lu83;->a:Ljava/lang/String;
+
     .line 7
-    iget-boolean v0, p1, Lv83;->w0:Z
-
     .line 8
+    iput p3, p0, Lu83;->b:I
+
     .line 9
-    iput-boolean v0, p0, Lu83;->J:Z
-
     .line 10
+    if-nez p4, :cond_0
+
     .line 11
-    iget-boolean v0, p1, Lv83;->x0:Z
-
     .line 12
-    .line 13
-    iput-boolean v0, p0, Lu83;->K:Z
+    const-wide/16 p1, -0x1
 
+    .line 13
     .line 14
+    goto :goto_0
+
     .line 15
-    iget-boolean v0, p1, Lv83;->y0:Z
+    :cond_0
+    iget-wide p1, p4, Lmx6;->d:J
 
     .line 16
     .line 17
-    iput-boolean v0, p0, Lu83;->L:Z
+    :goto_0
+    iput-wide p1, p0, Lu83;->c:J
 
     .line 18
     .line 19
-    iget-boolean v0, p1, Lv83;->z0:Z
+    if-eqz p4, :cond_1
 
     .line 20
     .line 21
-    iput-boolean v0, p0, Lu83;->M:Z
+    invoke-virtual {p4}, Lmx6;->c()Z
 
     .line 22
     .line 23
-    iget-boolean v0, p1, Lv83;->A0:Z
-
     .line 24
+    move-result p1
+
     .line 25
-    iput-boolean v0, p0, Lu83;->N:Z
+    if-eqz p1, :cond_1
 
     .line 26
     .line 27
-    iget-boolean v0, p1, Lv83;->B0:Z
+    iput-object p4, p0, Lu83;->d:Lmx6;
 
     .line 28
     .line 29
-    iput-boolean v0, p0, Lu83;->O:Z
-
-    .line 30
-    .line 31
-    iget-boolean v0, p1, Lv83;->C0:Z
-
-    .line 32
-    .line 33
-    iput-boolean v0, p0, Lu83;->P:Z
-
-    .line 34
-    .line 35
-    iget-object v0, p1, Lv83;->D0:Landroid/util/SparseArray;
-
-    .line 36
-    .line 37
-    new-instance v1, Landroid/util/SparseArray;
-
-    .line 38
-    .line 39
-    invoke-direct {v1}, Landroid/util/SparseArray;-><init>()V
-
-    .line 40
-    .line 41
-    .line 42
-    const/4 v2, 0x0
-
-    .line 43
-    :goto_0
-    invoke-virtual {v0}, Landroid/util/SparseArray;->size()I
-
-    .line 44
-    .line 45
-    .line 46
-    move-result v3
-
-    .line 47
-    if-ge v2, v3, :cond_0
-
-    .line 48
-    .line 49
-    invoke-virtual {v0, v2}, Landroid/util/SparseArray;->keyAt(I)I
-
-    .line 50
-    .line 51
-    .line 52
-    move-result v3
-
-    .line 53
-    new-instance v4, Ljava/util/HashMap;
-
-    .line 54
-    .line 55
-    invoke-virtual {v0, v2}, Landroid/util/SparseArray;->valueAt(I)Ljava/lang/Object;
-
-    .line 56
-    .line 57
-    .line 58
-    move-result-object v5
-
-    .line 59
-    check-cast v5, Ljava/util/Map;
-
-    .line 60
-    .line 61
-    invoke-direct {v4, v5}, Ljava/util/HashMap;-><init>(Ljava/util/Map;)V
-
-    .line 62
-    .line 63
-    .line 64
-    invoke-virtual {v1, v3, v4}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
-
-    .line 65
-    .line 66
-    .line 67
-    add-int/lit8 v2, v2, 0x1
-
-    .line 68
-    .line 69
-    goto :goto_0
-
-    .line 70
-    :cond_0
-    iput-object v1, p0, Lu83;->Q:Landroid/util/SparseArray;
-
-    .line 71
-    .line 72
-    iget-object p1, p1, Lv83;->E0:Landroid/util/SparseBooleanArray;
-
-    .line 73
-    .line 74
-    invoke-virtual {p1}, Landroid/util/SparseBooleanArray;->clone()Landroid/util/SparseBooleanArray;
-
-    .line 75
-    .line 76
-    .line 77
-    move-result-object p1
-
-    .line 78
-    iput-object p1, p0, Lu83;->R:Landroid/util/SparseBooleanArray;
-
-    .line 79
-    .line 80
+    :cond_1
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Lbyb;)V
-    .locals 1
+.method public final a(Luk;)Z
+    .locals 7
 
     .line 1
-    iget-object p0, p0, Ldyb;->H:Ljava/util/HashMap;
+    iget-object v0, p1, Luk;->d:Lmx6;
 
     .line 2
     .line 3
-    iget-object v0, p1, Lbyb;->a:Lvxb;
+    iget-object v1, p1, Luk;->b:Lube;
 
     .line 4
     .line 5
-    invoke-virtual {p0, v0, p1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    if-nez v0, :cond_0
 
     .line 6
     .line 7
+    iget p0, p0, Lu83;->b:I
+
     .line 8
-    return-void
+    .line 9
+    iget p1, p1, Luk;->c:I
+
+    .line 10
+    .line 11
+    if-eq p0, p1, :cond_3
+
+    .line 12
+    .line 13
+    goto :goto_0
+
+    .line 14
+    :cond_0
+    iget-wide v2, p0, Lu83;->c:J
+
+    .line 15
+    .line 16
+    const-wide/16 v4, -0x1
+
+    .line 17
+    .line 18
+    cmp-long p1, v2, v4
+
+    .line 19
+    .line 20
+    if-eqz p1, :cond_3
+
+    .line 21
+    .line 22
+    iget-wide v4, v0, Lmx6;->d:J
+
+    .line 23
+    .line 24
+    cmp-long p1, v4, v2
+
+    .line 25
+    .line 26
+    if-gtz p1, :cond_2
+
+    .line 27
+    .line 28
+    iget-object p0, p0, Lu83;->d:Lmx6;
+
+    .line 29
+    .line 30
+    if-eqz p0, :cond_3
+
+    .line 31
+    .line 32
+    iget p1, p0, Lmx6;->b:I
+
+    .line 33
+    .line 34
+    iget-object v2, v0, Lmx6;->a:Ljava/lang/Object;
+
+    .line 35
+    .line 36
+    invoke-virtual {v1, v2}, Lube;->b(Ljava/lang/Object;)I
+
+    .line 37
+    .line 38
+    .line 39
+    move-result v2
+
+    .line 40
+    iget-object v3, p0, Lmx6;->a:Ljava/lang/Object;
+
+    .line 41
+    .line 42
+    invoke-virtual {v1, v3}, Lube;->b(Ljava/lang/Object;)I
+
+    .line 43
+    .line 44
+    .line 45
+    move-result v1
+
+    .line 46
+    iget-wide v3, v0, Lmx6;->d:J
+
+    .line 47
+    .line 48
+    iget-wide v5, p0, Lmx6;->d:J
+
+    .line 49
+    .line 50
+    cmp-long v3, v3, v5
+
+    .line 51
+    .line 52
+    if-ltz v3, :cond_3
+
+    .line 53
+    .line 54
+    if-lt v2, v1, :cond_3
+
+    .line 55
+    .line 56
+    if-gt v2, v1, :cond_2
+
+    .line 57
+    .line 58
+    invoke-virtual {v0}, Lmx6;->c()Z
+
+    .line 59
+    .line 60
+    .line 61
+    move-result v1
+
+    .line 62
+    if-eqz v1, :cond_1
+
+    .line 63
+    .line 64
+    iget v1, v0, Lmx6;->b:I
+
+    .line 65
+    .line 66
+    iget v0, v0, Lmx6;->c:I
+
+    .line 67
+    .line 68
+    if-gt v1, p1, :cond_2
+
+    .line 69
+    .line 70
+    if-ne v1, p1, :cond_3
+
+    .line 71
+    .line 72
+    iget p0, p0, Lmx6;->c:I
+
+    .line 73
+    .line 74
+    if-le v0, p0, :cond_3
+
+    .line 75
+    .line 76
+    goto :goto_0
+
+    .line 77
+    :cond_1
+    iget p0, v0, Lmx6;->e:I
+
+    .line 78
+    .line 79
+    const/4 v0, -0x1
+
+    .line 80
+    if-eq p0, v0, :cond_2
+
+    .line 81
+    .line 82
+    if-le p0, p1, :cond_3
+
+    .line 83
+    .line 84
+    :cond_2
+    :goto_0
+    const/4 p0, 0x1
+
+    .line 85
+    return p0
+
+    .line 86
+    :cond_3
+    const/4 p0, 0x0
+
+    .line 87
+    return p0
 .end method
 
-.method public final b()Leyb;
-    .locals 1
+.method public final b(Lube;Lube;)Z
+    .locals 6
 
     .line 1
-    new-instance v0, Lv83;
+    iget v0, p0, Lu83;->b:I
 
     .line 2
     .line 3
-    invoke-direct {v0, p0}, Lv83;-><init>(Lu83;)V
+    invoke-virtual {p1}, Lube;->o()I
 
     .line 4
     .line 5
     .line 6
-    return-object v0
-.end method
+    move-result v1
 
-.method public final c()Ldyb;
-    .locals 0
+    .line 7
+    const/4 v2, 0x0
 
-    .line 1
-    invoke-super {p0}, Ldyb;->c()Ldyb;
+    .line 8
+    const/4 v3, -0x1
 
-    .line 2
-    .line 3
-    .line 4
-    return-object p0
+    .line 9
+    if-lt v0, v1, :cond_0
+
+    .line 10
+    .line 11
+    invoke-virtual {p2}, Lube;->o()I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result p1
+
+    .line 15
+    if-ge v0, p1, :cond_2
+
+    .line 16
+    .line 17
+    goto :goto_1
+
+    .line 18
+    :cond_0
+    iget-object v1, p0, Lu83;->g:Lv83;
+
+    .line 19
+    .line 20
+    iget-object v4, v1, Lv83;->a:Ltbe;
+
+    .line 21
+    .line 22
+    invoke-virtual {p1, v0, v4}, Lube;->n(ILtbe;)V
+
+    .line 23
+    .line 24
+    .line 25
+    iget v0, v4, Ltbe;->m:I
+
+    .line 26
+    .line 27
+    :goto_0
+    iget v5, v4, Ltbe;->n:I
+
+    .line 28
+    .line 29
+    if-gt v0, v5, :cond_2
+
+    .line 30
+    .line 31
+    invoke-virtual {p1, v0}, Lube;->l(I)Ljava/lang/Object;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object v5
+
+    .line 35
+    invoke-virtual {p2, v5}, Lube;->b(Ljava/lang/Object;)I
+
+    .line 36
+    .line 37
+    .line 38
+    move-result v5
+
+    .line 39
+    if-eq v5, v3, :cond_1
+
+    .line 40
+    .line 41
+    iget-object p1, v1, Lv83;->b:Lrbe;
+
+    .line 42
+    .line 43
+    invoke-virtual {p2, v5, p1, v2}, Lube;->f(ILrbe;Z)Lrbe;
+
+    .line 44
+    .line 45
+    .line 46
+    move-result-object p1
+
+    .line 47
+    iget v0, p1, Lrbe;->c:I
+
+    .line 48
+    .line 49
+    goto :goto_1
+
+    .line 50
+    :cond_1
+    add-int/lit8 v0, v0, 0x1
+
+    .line 51
+    .line 52
+    goto :goto_0
+
+    .line 53
+    :cond_2
+    move v0, v3
+
+    .line 54
+    :goto_1
+    iput v0, p0, Lu83;->b:I
+
+    .line 55
+    .line 56
+    if-eq v0, v3, :cond_4
+
+    .line 57
+    .line 58
+    iget-object p0, p0, Lu83;->d:Lmx6;
+
+    .line 59
+    .line 60
+    if-eqz p0, :cond_3
+
+    .line 61
+    .line 62
+    iget-object p0, p0, Lmx6;->a:Ljava/lang/Object;
+
+    .line 63
+    .line 64
+    invoke-virtual {p2, p0}, Lube;->b(Ljava/lang/Object;)I
+
+    .line 65
+    .line 66
+    .line 67
+    move-result p0
+
+    .line 68
+    if-eq p0, v3, :cond_4
+
+    .line 69
+    .line 70
+    :cond_3
+    const/4 p0, 0x1
+
+    .line 71
+    return p0
+
+    .line 72
+    :cond_4
+    return v2
 .end method

@@ -1,21 +1,29 @@
 package p000;
 
-import android.app.PendingIntent;
-import android.os.Parcel;
-import android.os.Parcelable;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class kz7 extends AbstractC0005a4 {
-    public static final Parcelable.Creator<kz7> CREATOR = new bgf((byte) 16);
+public final class kz7 implements ju2 {
 
     /* renamed from: a */
-    public PendingIntent f38123a;
+    public final /* synthetic */ pk1 f39214a;
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29781k(parcel, 1, this.f38123a, i);
-        wse.m29789s(parcel, m29788r);
+    public kz7(pk1 pk1Var) {
+        this.f39214a = pk1Var;
+    }
+
+    @Override // p000.ju2
+    public final wu2 getContext() {
+        return hz3.f28604a;
+    }
+
+    @Override // p000.ju2
+    public final void resumeWith(Object obj) {
+        boolean z = obj instanceof gc9;
+        pk1 pk1Var = this.f39214a;
+        if (z) {
+            pk1Var.mo80a(null, ((gc9) obj).f21772a);
+        } else {
+            pk1Var.mo80a(obj, null);
+        }
     }
 }

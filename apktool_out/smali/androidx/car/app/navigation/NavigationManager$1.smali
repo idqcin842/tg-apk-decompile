@@ -1,20 +1,20 @@
 .class Landroidx/car/app/navigation/NavigationManager$1;
 .super Landroidx/car/app/navigation/INavigationManager$Stub;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
 .field final synthetic this$0:Landroidx/car/app/navigation/b;
 
-.field final synthetic val$lifecycle:Lfz5;
+.field final synthetic val$lifecycle:Lp16;
 
 
 # direct methods
-.method public constructor <init>(Landroidx/car/app/navigation/b;Lfz5;)V
+.method public constructor <init>(Landroidx/car/app/navigation/b;Lp16;)V
     .locals 0
 
     .line 1
-    iput-object p2, p0, Landroidx/car/app/navigation/NavigationManager$1;->val$lifecycle:Lfz5;
+    iput-object p2, p0, Landroidx/car/app/navigation/NavigationManager$1;->val$lifecycle:Lp16;
 
     .line 2
     .line 3
@@ -57,7 +57,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Landroidx/car/app/navigation/NavigationManager$1;->val$lifecycle:Lfz5;
+    iget-object v0, p0, Landroidx/car/app/navigation/NavigationManager$1;->val$lifecycle:Lp16;
 
     .line 2
     .line 3
@@ -74,7 +74,7 @@
 
     .line 9
     .line 10
-    invoke-static {v0, p1, p0, v1}, Landroidx/car/app/utils/e;->b(Lfz5;Landroidx/car/app/IOnDoneCallback;Ljava/lang/String;Ld79;)V
+    invoke-static {v0, p1, p0, v1}, Landroidx/car/app/utils/e;->b(Lp16;Landroidx/car/app/IOnDoneCallback;Ljava/lang/String;Lj89;)V
 
     .line 11
     .line 12

@@ -1,105 +1,38 @@
 package p000;
 
-import android.window.BackEvent;
-import android.window.OnBackAnimationCallback;
-import org.telegram.p006ui.ActionBar.ActionBarLayout;
-import org.telegram.p006ui.LaunchActivity;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class gy5 implements OnBackAnimationCallback {
-
-    /* renamed from: b */
-    public boolean f25322b;
-
-    /* renamed from: e */
-    public boolean f25325e;
-
-    /* renamed from: f */
-    public final /* synthetic */ LaunchActivity f25326f;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class gy5 {
 
     /* renamed from: a */
-    public final C0064ao f25321a = new C0064ao((int[]) null);
+    public final /* synthetic */ byte f24296a;
+
+    /* renamed from: b */
+    public double f24297b;
 
     /* renamed from: c */
-    public boolean f25323c = false;
+    public double f24298c;
 
     /* renamed from: d */
-    public boolean f25324d = false;
+    public double f24299d;
 
-    public gy5(LaunchActivity launchActivity) {
-        this.f25326f = launchActivity;
+    /* renamed from: e */
+    public double f24300e;
+
+    public gy5(double d, double d2, double d3, double d4) {
+        this.f24296a = (byte) 1;
+        this.f24297b = d;
+        this.f24298c = Math.toRadians(d2);
+        this.f24299d = Math.toRadians(d3);
+        this.f24300e = d4;
     }
 
-    public final void onBackCancelled() {
-        ActionBarLayout actionBarLayout;
-        this.f25323c = false;
-        this.f25324d = false;
-        if (this.f25322b) {
-            this.f25321a.m1624e();
-            this.f25322b = false;
+    public final String toString() {
+        switch (this.f24296a) {
+            case 2:
+                return "RectD{left=" + this.f24297b + ", top=" + this.f24298c + ", right=" + this.f24299d + ", bottom=" + this.f24300e + '}';
+            default:
+                return super.toString();
         }
-        if (AbstractC1097nl.m16672R1() || (actionBarLayout = this.f25326f.f52681p0) == null || !actionBarLayout.f50586j1) {
-            return;
-        }
-        actionBarLayout.f50586j1 = false;
-        actionBarLayout.m18760d(true);
-    }
-
-    public final void onBackInvoked() {
-        this.f25324d = true;
-        if (this.f25322b) {
-            this.f25321a.m1624e();
-            this.f25322b = false;
-        }
-        boolean m16672R1 = AbstractC1097nl.m16672R1();
-        LaunchActivity launchActivity = this.f25326f;
-        if (m16672R1) {
-            launchActivity.onBackPressed();
-            return;
-        }
-        if (launchActivity.m19522c0(true)) {
-            ActionBarLayout actionBarLayout = launchActivity.f52681p0;
-            if (actionBarLayout == null) {
-                launchActivity.onBackPressed();
-            } else if (!actionBarLayout.f50586j1) {
-                actionBarLayout.m18733F();
-            } else {
-                actionBarLayout.f50586j1 = false;
-                actionBarLayout.m18760d(false);
-            }
-        }
-    }
-
-    public final void onBackProgressed(BackEvent backEvent) {
-        ActionBarLayout actionBarLayout;
-        ActionBarLayout actionBarLayout2;
-        if (this.f25323c && this.f25324d) {
-            return;
-        }
-        float progress = backEvent.getProgress();
-        boolean z = this.f25325e;
-        LaunchActivity launchActivity = this.f25326f;
-        if (!z && progress > 0.015f) {
-            this.f25325e = true;
-            if (!AbstractC1097nl.m16672R1() && launchActivity.m19522c0(false) && (actionBarLayout2 = launchActivity.f52681p0) != null && actionBarLayout2.m18734G(backEvent.getTouchX(), backEvent.getTouchY()) && !this.f25322b) {
-                this.f25321a.m1623d();
-                this.f25322b = true;
-            }
-        }
-        float max = Math.max(0.0f, progress - 0.015f) / 0.985f;
-        if (AbstractC1097nl.m16672R1() || (actionBarLayout = launchActivity.f52681p0) == null || !actionBarLayout.f50586j1) {
-            return;
-        }
-        float interpolation = d03.f10814l.getInterpolation(max) * AbstractC1097nl.m16645M(56.0f);
-        actionBarLayout.f50590l1 = max > 0.0f;
-        actionBarLayout.f50605s.setTranslationX(interpolation);
-        actionBarLayout.setInnerTranslationX(interpolation);
-    }
-
-    public final void onBackStarted(BackEvent backEvent) {
-        this.f25323c = true;
-        this.f25324d = false;
-        this.f25325e = false;
     }
 }

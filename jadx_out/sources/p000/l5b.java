@@ -1,73 +1,49 @@
 package p000;
 
-import android.content.Context;
+import android.graphics.Insets;
+import android.graphics.Rect;
+import android.os.Build;
 import android.view.View;
+import android.view.WindowInsets;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class l5b extends qec {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class l5b implements View.OnApplyWindowInsetsListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f38500a;
+    public final /* synthetic */ m5b f39714a;
 
-    /* renamed from: b */
-    public final /* synthetic */ Context f38501b;
-
-    /* renamed from: c */
-    public final /* synthetic */ j6b f38502c;
-
-    public /* synthetic */ l5b(j6b j6bVar, Context context, byte b) {
-        this.f38500a = b;
-        this.f38502c = j6bVar;
-        this.f38501b = context;
+    public l5b(m5b m5bVar) {
+        this.f39714a = m5bVar;
     }
 
-    @Override // p000.qec
-    /* renamed from: b */
-    public final void mo3182b(View view, int i, int i2) {
-        switch (this.f38500a) {
-            case 0:
-                ((e6b) view).m6181b(i2);
-                break;
-            default:
-                ((e6b) view).m6181b(i2);
-                break;
+    @Override // android.view.View.OnApplyWindowInsetsListener
+    public final WindowInsets onApplyWindowInsets(View view, WindowInsets windowInsets) {
+        WindowInsets windowInsets2;
+        int i;
+        int i2;
+        int i3;
+        int i4;
+        m5b m5bVar = this.f39714a;
+        dqa dqaVar = m5bVar.f42606b;
+        Rect rect = m5bVar.f42611h;
+        int i5 = Build.VERSION.SDK_INT;
+        if (i5 >= 30) {
+            Insets insets = windowInsets.getInsets(647);
+            i = insets.left;
+            i2 = insets.top;
+            i3 = insets.right;
+            i4 = insets.bottom;
+            rect.set(i, i2, i3, i4);
+        } else {
+            rect.set(windowInsets.getStableInsetLeft(), windowInsets.getStableInsetTop(), windowInsets.getStableInsetRight(), windowInsets.getStableInsetBottom());
         }
-    }
-
-    @Override // p000.qec
-    /* renamed from: d */
-    public final View mo3184d(int i) {
-        byte b = this.f38500a;
-        Context context = this.f38501b;
-        j6b j6bVar = this.f38502c;
-        switch (b) {
+        dqaVar.setPadding(rect.left, rect.top, rect.right, rect.bottom);
+        dqaVar.requestLayout();
+        if (i5 < 30) {
+            return windowInsets.consumeSystemWindowInsets();
         }
-        return new e6b(j6bVar, context);
-    }
-
-    @Override // p000.qec
-    /* renamed from: e */
-    public final int mo3185e() {
-        switch (this.f38500a) {
-            case 0:
-                return 2;
-            default:
-                return 1;
-        }
-    }
-
-    @Override // p000.qec
-    /* renamed from: h */
-    public final int mo3188h(int i) {
-        switch (this.f38500a) {
-            case 0:
-                if (i == 0) {
-                    return 0;
-                }
-                return this.f38502c.f33292C1;
-            default:
-                return 5;
-        }
+        windowInsets2 = WindowInsets.CONSUMED;
+        return windowInsets2;
     }
 }

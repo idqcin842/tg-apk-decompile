@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_inputReplyToStory_layer173;
-.super Lorg/telegram/tgnet/TLRPC$TL_inputReplyToStory;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ltvb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -23,7 +23,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_inputReplyToStory;-><init>()V
+    invoke-direct {p0}, Lkvb;-><init>()V
 
     .line 2
     .line 3
@@ -45,7 +45,7 @@
     move-result v0
 
     .line 5
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$InputUser;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$InputUser;
+    invoke-static {p1, v0, p2}, Lsxb;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lsxb;
 
     .line 6
     .line 7
@@ -53,32 +53,32 @@
     move-result-object v0
 
     .line 9
-    new-instance v1, Lorg/telegram/tgnet/TLRPC$TL_inputPeerUser;
+    new-instance v1, Lqub;
 
     .line 10
     .line 11
-    invoke-direct {v1}, Lorg/telegram/tgnet/TLRPC$TL_inputPeerUser;-><init>()V
+    invoke-direct {v1}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 12
     .line 13
     .line 14
-    iput-object v1, p0, Lorg/telegram/tgnet/TLRPC$InputReplyTo;->peer:Lorg/telegram/tgnet/TLRPC$InputPeer;
+    iput-object v1, p0, Lkvb;->peer:Lgub;
 
     .line 15
     .line 16
-    iget-wide v2, v0, Lorg/telegram/tgnet/TLRPC$InputUser;->user_id:J
+    iget-wide v2, v0, Lsxb;->user_id:J
 
     .line 17
     .line 18
-    iput-wide v2, v1, Lorg/telegram/tgnet/TLRPC$InputPeer;->user_id:J
+    iput-wide v2, v1, Lgub;->user_id:J
 
     .line 19
     .line 20
-    iget-wide v2, v0, Lorg/telegram/tgnet/TLRPC$InputUser;->access_hash:J
+    iget-wide v2, v0, Lsxb;->access_hash:J
 
     .line 21
     .line 22
-    iput-wide v2, v1, Lorg/telegram/tgnet/TLRPC$InputPeer;->access_hash:J
+    iput-wide v2, v1, Lgub;->access_hash:J
 
     .line 23
     .line 24
@@ -90,7 +90,7 @@
     move-result p1
 
     .line 28
-    iput p1, p0, Lorg/telegram/tgnet/TLRPC$InputReplyTo;->story_id:I
+    iput p1, p0, Lkvb;->story_id:I
 
     .line 29
     .line 30
@@ -111,41 +111,41 @@
     .line 5
     .line 6
     .line 7
-    new-instance v0, Lorg/telegram/tgnet/TLRPC$TL_inputPeerUser;
+    new-instance v0, Lqub;
 
     .line 8
     .line 9
-    invoke-direct {v0}, Lorg/telegram/tgnet/TLRPC$TL_inputPeerUser;-><init>()V
+    invoke-direct {v0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 10
     .line 11
     .line 12
-    iget-object v1, p0, Lorg/telegram/tgnet/TLRPC$InputReplyTo;->peer:Lorg/telegram/tgnet/TLRPC$InputPeer;
+    iget-object v1, p0, Lkvb;->peer:Lgub;
 
     .line 13
     .line 14
-    iget-wide v2, v1, Lorg/telegram/tgnet/TLRPC$InputPeer;->user_id:J
+    iget-wide v2, v1, Lgub;->user_id:J
 
     .line 15
     .line 16
-    iput-wide v2, v0, Lorg/telegram/tgnet/TLRPC$InputPeer;->user_id:J
+    iput-wide v2, v0, Lgub;->user_id:J
 
     .line 17
     .line 18
-    iget-wide v1, v1, Lorg/telegram/tgnet/TLRPC$InputPeer;->access_hash:J
+    iget-wide v1, v1, Lgub;->access_hash:J
 
     .line 19
     .line 20
-    iput-wide v1, v0, Lorg/telegram/tgnet/TLRPC$InputPeer;->access_hash:J
+    iput-wide v1, v0, Lgub;->access_hash:J
 
     .line 21
     .line 22
-    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLRPC$TL_inputPeerUser;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    invoke-virtual {v0, p1}, Lqub;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
     .line 23
     .line 24
     .line 25
-    iget p0, p0, Lorg/telegram/tgnet/TLRPC$InputReplyTo;->story_id:I
+    iget p0, p0, Lkvb;->story_id:I
 
     .line 26
     .line 27

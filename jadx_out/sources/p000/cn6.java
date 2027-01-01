@@ -1,39 +1,119 @@
 package p000;
 
-import java.util.Locale;
-import org.telegram.SQLite.SQLiteDatabase;
+import android.content.SharedPreferences;
+import org.telegram.messenger.Utilities;
+import org.telegram.tgnet.RequestDelegate;
+import org.telegram.tgnet.SerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class cn6 implements Runnable {
+public final /* synthetic */ class cn6 implements RequestDelegate {
 
     /* renamed from: a */
-    public final /* synthetic */ ho6 f9125a;
+    public final /* synthetic */ byte f8997a;
 
     /* renamed from: b */
-    public final /* synthetic */ long f9126b;
+    public final /* synthetic */ dq6 f8998b;
 
     /* renamed from: c */
-    public final /* synthetic */ byte f9127c;
+    public final /* synthetic */ SharedPreferences f8999c;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    public /* synthetic */ cn6(ho6 ho6Var, long j, int i) {
-        this.f9125a = ho6Var;
-        this.f9126b = j;
-        this.f9127c = i;
+    public /* synthetic */ cn6(dq6 dq6Var, SharedPreferences sharedPreferences, byte b) {
+        this.f8997a = b;
+        this.f8998b = dq6Var;
+        this.f8999c = sharedPreferences;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        ho6 ho6Var = this.f9125a;
-        long j = this.f9126b;
-        byte b = this.f9127c;
-        try {
-            SQLiteDatabase sQLiteDatabase = ho6Var.getMessagesStorage().f66100b;
-            Locale locale = Locale.US;
-            sQLiteDatabase.executeFast("DELETE FROM chat_hints WHERE did = " + j + " AND type = " + ((int) b)).stepThis().dispose();
-        } catch (Exception e) {
-            f84.m7252g(e);
+    @Override // org.telegram.tgnet.RequestDelegate
+    public final void run(final TLObject tLObject, TLRPC.TL_error tL_error) {
+        byte b = this.f8997a;
+        final SharedPreferences sharedPreferences = this.f8999c;
+        final dq6 dq6Var = this.f8998b;
+        switch (b) {
+            case 0:
+                AbstractC0361gm.m8909h3(new u65((byte) 23, (Object) this.f8998b, (Object) tL_error, (Object) this.f8999c, tLObject));
+                break;
+            case 1:
+                final byte b2 = 1;
+                AbstractC0361gm.m8909h3(new Runnable() { // from class: do6
+                    @Override // java.lang.Runnable
+                    public final void run() {
+                        byte b3 = b2;
+                        SharedPreferences sharedPreferences2 = sharedPreferences;
+                        TLObject tLObject2 = tLObject;
+                        dq6 dq6Var2 = dq6Var;
+                        switch (b3) {
+                            case 0:
+                                dq6Var2.getClass();
+                                if (tLObject2 instanceof aob) {
+                                    SerializedData serializedData = new SerializedData(tLObject2.getObjectSize());
+                                    tLObject2.serializeToStream(serializedData);
+                                    SharedPreferences.Editor edit = sharedPreferences2.edit();
+                                    dq6Var2.f12925R1 = (aob) tLObject2;
+                                    edit.putString("replyicons", Utilities.m19080f(serializedData.toByteArray()));
+                                    edit.putLong("replyicons_last_check", System.currentTimeMillis());
+                                    edit.apply();
+                                    break;
+                                }
+                                break;
+                            default:
+                                if (tLObject2 instanceof aob) {
+                                    SerializedData serializedData2 = new SerializedData(tLObject2.getObjectSize());
+                                    tLObject2.serializeToStream(serializedData2);
+                                    SharedPreferences.Editor edit2 = sharedPreferences2.edit();
+                                    dq6Var2.f12928S1 = (aob) tLObject2;
+                                    edit2.putString("restrictedstatuses", Utilities.m19080f(serializedData2.toByteArray()));
+                                    edit2.putLong("restrictedstatuses_last_check", System.currentTimeMillis());
+                                    edit2.apply();
+                                    break;
+                                }
+                                break;
+                        }
+                    }
+                });
+                break;
+            default:
+                dq6Var.getClass();
+                final byte b3 = 0;
+                AbstractC0361gm.m8909h3(new Runnable() { // from class: do6
+                    @Override // java.lang.Runnable
+                    public final void run() {
+                        byte b32 = b3;
+                        SharedPreferences sharedPreferences2 = sharedPreferences;
+                        TLObject tLObject2 = tLObject;
+                        dq6 dq6Var2 = dq6Var;
+                        switch (b32) {
+                            case 0:
+                                dq6Var2.getClass();
+                                if (tLObject2 instanceof aob) {
+                                    SerializedData serializedData = new SerializedData(tLObject2.getObjectSize());
+                                    tLObject2.serializeToStream(serializedData);
+                                    SharedPreferences.Editor edit = sharedPreferences2.edit();
+                                    dq6Var2.f12925R1 = (aob) tLObject2;
+                                    edit.putString("replyicons", Utilities.m19080f(serializedData.toByteArray()));
+                                    edit.putLong("replyicons_last_check", System.currentTimeMillis());
+                                    edit.apply();
+                                    break;
+                                }
+                                break;
+                            default:
+                                if (tLObject2 instanceof aob) {
+                                    SerializedData serializedData2 = new SerializedData(tLObject2.getObjectSize());
+                                    tLObject2.serializeToStream(serializedData2);
+                                    SharedPreferences.Editor edit2 = sharedPreferences2.edit();
+                                    dq6Var2.f12928S1 = (aob) tLObject2;
+                                    edit2.putString("restrictedstatuses", Utilities.m19080f(serializedData2.toByteArray()));
+                                    edit2.putLong("restrictedstatuses_last_check", System.currentTimeMillis());
+                                    edit2.apply();
+                                    break;
+                                }
+                                break;
+                        }
+                    }
+                });
+                break;
         }
     }
 }

@@ -1,328 +1,131 @@
-.class public final Le7f;
-.super Lzef;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Le7f;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
-
-# static fields
-.field private static final zzb:Ldff;
-
-.field private static final zzd:Le7f;
+# interfaces
+.implements Lorg/telegram/messenger/voip/NativeInstance$AudioLevelsCallback;
+.implements Lorg/telegram/messenger/voip/Instance$OnStateUpdatedListener;
+.implements Lorg/telegram/messenger/voip/Instance$OnSignalBarsUpdatedListener;
+.implements Lorg/telegram/messenger/voip/Instance$OnSignalingDataListener;
+.implements Lorg/telegram/messenger/voip/Instance$OnRemoteMediaStateUpdatedListener;
+.implements Lorg/telegram/messenger/voip/NativeInstance$BroadcastStateCallback;
 
 
 # instance fields
-.field private zze:I
-
-.field private zzf:Ljava/lang/String;
-
-.field private zzg:Z
-
-.field private zzh:Z
-
-.field private zzi:Lobf;
-
-.field private zzj:Z
-
-.field private zzk:Lcff;
-
-.field private zzl:J
-
-.field private zzm:J
+.field public final synthetic a:Lorg/telegram/messenger/voip/VoIPService;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public synthetic constructor <init>(Lorg/telegram/messenger/voip/VoIPService;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Ldzd;
+    iput-object p1, p0, Le7f;->a:Lorg/telegram/messenger/voip/VoIPService;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
     .line 6
-    sput-object v0, Le7f;->zzb:Ldff;
-
-    .line 7
-    .line 8
-    new-instance v0, Le7f;
-
-    .line 9
-    .line 10
-    invoke-direct {v0}, Le7f;-><init>()V
-
-    .line 11
-    .line 12
-    .line 13
-    sput-object v0, Le7f;->zzd:Le7f;
-
-    .line 14
-    .line 15
-    const-class v1, Le7f;
-
-    .line 16
-    .line 17
-    invoke-static {v1, v0}, Lzef;->e(Ljava/lang/Class;Lzef;)V
-
-    .line 18
-    .line 19
-    .line 20
-    return-void
-.end method
-
-.method public constructor <init>()V
-    .locals 1
-
-    .line 1
-    invoke-direct {p0}, Lzef;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    const-string v0, ""
-
-    .line 5
-    .line 6
-    iput-object v0, p0, Le7f;->zzf:Ljava/lang/String;
-
-    .line 7
-    .line 8
-    sget-object v0, Laff;->d:Laff;
-
-    .line 9
-    .line 10
-    iput-object v0, p0, Le7f;->zzk:Lcff;
-
-    .line 11
-    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final h(ILzef;)Ljava/lang/Object;
-    .locals 5
+.method public final onBroadcastStateChanged(ZZ)V
+    .locals 0
 
     .line 1
-    add-int/lit8 p1, p1, -0x1
+    iget-object p0, p0, Le7f;->a:Lorg/telegram/messenger/voip/VoIPService;
 
     .line 2
     .line 3
-    const/4 p0, 0x1
+    invoke-static {p0, p1, p2}, Lorg/telegram/messenger/voip/VoIPService;->I(Lorg/telegram/messenger/voip/VoIPService;ZZ)V
 
     .line 4
-    if-eqz p1, :cond_4
-
     .line 5
     .line 6
-    const/4 p2, 0x5
+    return-void
+.end method
 
-    .line 7
-    const/4 v0, 0x4
+.method public final onMediaStateUpdated(II)V
+    .locals 0
 
-    .line 8
-    const/4 v1, 0x3
+    .line 1
+    iget-object p0, p0, Le7f;->a:Lorg/telegram/messenger/voip/VoIPService;
 
-    .line 9
-    const/4 v2, 0x2
+    .line 2
+    .line 3
+    invoke-static {p0, p1, p2}, Lorg/telegram/messenger/voip/VoIPService;->a1(Lorg/telegram/messenger/voip/VoIPService;II)V
 
-    .line 10
-    if-eq p1, v2, :cond_3
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
 
-    .line 11
-    .line 12
-    if-eq p1, v1, :cond_2
+.method public final onSignalBarsUpdated(I)V
+    .locals 0
 
-    .line 13
-    .line 14
-    if-eq p1, v0, :cond_1
+    .line 1
+    iget-object p0, p0, Le7f;->a:Lorg/telegram/messenger/voip/VoIPService;
 
-    .line 15
-    .line 16
-    if-eq p1, p2, :cond_0
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Lorg/telegram/messenger/voip/VoIPService;->onSignalBarCountChanged(I)V
 
-    .line 17
-    .line 18
-    const/4 p0, 0x0
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
 
-    .line 19
-    return-object p0
+.method public final onSignalingData([B)V
+    .locals 0
 
-    .line 20
-    :cond_0
-    sget-object p0, Le7f;->zzd:Le7f;
+    .line 1
+    iget-object p0, p0, Le7f;->a:Lorg/telegram/messenger/voip/VoIPService;
 
-    .line 21
-    .line 22
-    return-object p0
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Lorg/telegram/messenger/voip/VoIPService;->onSignalingData([B)V
 
-    .line 23
-    :cond_1
-    new-instance p0, Li9e;
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
 
-    .line 24
-    .line 25
-    sget-object p1, Le7f;->zzd:Le7f;
+.method public final onStateUpdated(IZ)V
+    .locals 0
 
-    .line 26
-    .line 27
-    invoke-direct {p0, p1}, Lyef;-><init>(Lzef;)V
+    .line 1
+    iget-object p0, p0, Le7f;->a:Lorg/telegram/messenger/voip/VoIPService;
 
-    .line 28
-    .line 29
-    .line 30
-    return-object p0
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1, p2}, Lorg/telegram/messenger/voip/VoIPService;->onConnectionStateChanged(IZ)V
 
-    .line 31
-    :cond_2
-    new-instance p0, Le7f;
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
 
-    .line 32
-    .line 33
-    invoke-direct {p0}, Le7f;-><init>()V
+.method public final run([I[F[Z)V
+    .locals 0
 
-    .line 34
-    .line 35
-    .line 36
-    return-object p0
+    .line 1
+    iget-object p0, p0, Le7f;->a:Lorg/telegram/messenger/voip/VoIPService;
 
-    .line 37
-    :cond_3
-    const/16 p1, 0xa
+    .line 2
+    .line 3
+    invoke-static {p0, p1, p2, p3}, Lorg/telegram/messenger/voip/VoIPService;->Q0(Lorg/telegram/messenger/voip/VoIPService;[I[F[Z)V
 
-    .line 38
-    .line 39
-    new-array p1, p1, [Ljava/lang/Object;
-
-    .line 40
-    .line 41
-    const-string v3, "zze"
-
-    .line 42
-    .line 43
-    const/4 v4, 0x0
-
-    .line 44
-    aput-object v3, p1, v4
-
-    .line 45
-    .line 46
-    const-string v3, "zzf"
-
-    .line 47
-    .line 48
-    aput-object v3, p1, p0
-
-    .line 49
-    .line 50
-    const-string p0, "zzg"
-
-    .line 51
-    .line 52
-    aput-object p0, p1, v2
-
-    .line 53
-    .line 54
-    const-string p0, "zzi"
-
-    .line 55
-    .line 56
-    aput-object p0, p1, v1
-
-    .line 57
-    .line 58
-    const-string p0, "zzj"
-
-    .line 59
-    .line 60
-    aput-object p0, p1, v0
-
-    .line 61
-    .line 62
-    const-string p0, "zzk"
-
-    .line 63
-    .line 64
-    aput-object p0, p1, p2
-
-    .line 65
-    .line 66
-    sget-object p0, Lgff;->y:Lgff;
-
-    .line 67
-    .line 68
-    const/4 p2, 0x6
-
-    .line 69
-    aput-object p0, p1, p2
-
-    .line 70
-    .line 71
-    const-string p0, "zzh"
-
-    .line 72
-    .line 73
-    const/4 p2, 0x7
-
-    .line 74
-    aput-object p0, p1, p2
-
-    .line 75
-    .line 76
-    const-string p0, "zzl"
-
-    .line 77
-    .line 78
-    const/16 p2, 0x8
-
-    .line 79
-    .line 80
-    aput-object p0, p1, p2
-
-    .line 81
-    .line 82
-    const-string p0, "zzm"
-
-    .line 83
-    .line 84
-    const/16 p2, 0x9
-
-    .line 85
-    .line 86
-    aput-object p0, p1, p2
-
-    .line 87
-    .line 88
-    sget-object p0, Le7f;->zzd:Le7f;
-
-    .line 89
-    .line 90
-    new-instance p2, Lvgf;
-
-    .line 91
-    .line 92
-    const-string v0, "\u0001\u0008\u0000\u0001\u0001\u0008\u0008\u0000\u0001\u0000\u0001\u1008\u0000\u0002\u1007\u0001\u0003\u1009\u0003\u0004\u1007\u0004\u0005\u082c\u0006\u1007\u0002\u0007\u1002\u0005\u0008\u1002\u0006"
-
-    .line 93
-    .line 94
-    invoke-direct {p2, p0, v0, p1}, Lvgf;-><init>(Lodf;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    .line 95
-    .line 96
-    .line 97
-    return-object p2
-
-    .line 98
-    :cond_4
-    invoke-static {p0}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
-
-    .line 99
-    .line 100
-    .line 101
-    move-result-object p0
-
-    .line 102
-    return-object p0
+    .line 4
+    .line 5
+    .line 6
+    return-void
 .end method

@@ -1,227 +1,219 @@
-.class public final Lioe;
-.super Ll2e;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lioe;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
-
-# static fields
-.field private static final zzb:Lioe;
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field private zzd:I
+.field public final synthetic a:B
 
-.field private zze:I
+.field public final synthetic b:Lape;
 
-.field private zzf:Ljava/lang/String;
+.field public final synthetic c:Lorg/telegram/tgnet/tl/TL_stories$StoryItem;
+
+.field public final synthetic d:Ljava/lang/String;
+
+.field public final synthetic e:Lyoe;
+
+.field public final synthetic f:Lou;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public synthetic constructor <init>(Lape;Lorg/telegram/tgnet/tl/TL_stories$StoryItem;Ljava/lang/String;Lyoe;Lou;B)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lioe;
+    iput-byte p6, p0, Lioe;->a:B
 
     .line 2
     .line 3
-    invoke-direct {v0}, Lioe;-><init>()V
+    iput-object p1, p0, Lioe;->b:Lape;
 
     .line 4
     .line 5
+    iput-object p2, p0, Lioe;->c:Lorg/telegram/tgnet/tl/TL_stories$StoryItem;
+
     .line 6
-    sput-object v0, Lioe;->zzb:Lioe;
-
     .line 7
+    iput-object p3, p0, Lioe;->d:Ljava/lang/String;
+
     .line 8
-    const-class v1, Lioe;
-
     .line 9
-    .line 10
-    invoke-static {v1, v0}, Ll2e;->k(Ljava/lang/Class;Ll2e;)V
+    iput-object p4, p0, Lioe;->e:Lyoe;
 
+    .line 10
     .line 11
+    iput-object p5, p0, Lioe;->f:Lou;
+
     .line 12
     .line 13
-    return-void
-.end method
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-.method public constructor <init>()V
-    .locals 1
-
-    .line 1
-    invoke-direct {p0}, Ll2e;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    const-string v0, ""
-
-    .line 5
-    .line 6
-    iput-object v0, p0, Lioe;->zzf:Ljava/lang/String;
-
-    .line 7
-    .line 8
+    .line 14
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final d(I)Ljava/lang/Object;
-    .locals 4
+.method public final run()V
+    .locals 8
 
     .line 1
-    add-int/lit8 p1, p1, -0x1
+    iget-byte v0, p0, Lioe;->a:B
 
     .line 2
     .line 3
-    const/4 p0, 0x1
+    const/4 v1, 0x0
 
     .line 4
-    if-eqz p1, :cond_4
+    iget-object v2, p0, Lioe;->f:Lou;
 
     .line 5
     .line 6
-    const/4 v0, 0x4
+    iget-object v3, p0, Lioe;->e:Lyoe;
 
     .line 7
-    const/4 v1, 0x3
-
     .line 8
-    const/4 v2, 0x2
+    iget-object v4, p0, Lioe;->d:Ljava/lang/String;
 
     .line 9
-    if-eq p1, v2, :cond_3
-
     .line 10
+    iget-object v5, p0, Lioe;->c:Lorg/telegram/tgnet/tl/TL_stories$StoryItem;
+
     .line 11
-    if-eq p1, v1, :cond_2
-
     .line 12
+    iget-object p0, p0, Lioe;->b:Lape;
+
     .line 13
-    if-eq p1, v0, :cond_1
-
     .line 14
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 15
-    const/4 p0, 0x5
-
     .line 16
-    if-ne p1, p0, :cond_0
-
     .line 17
-    .line 18
-    sget-object p0, Lioe;->zzb:Lioe;
+    packed-switch v0, :pswitch_data_0
 
+    .line 18
     .line 19
     .line 20
-    return-object p0
+    iput-object v4, v5, Lorg/telegram/tgnet/tl/TL_stories$StoryItem;->translatedLng:Ljava/lang/String;
 
     .line 21
-    :cond_0
-    const/4 p0, 0x0
-
     .line 22
-    throw p0
+    iput-object v1, v5, Lorg/telegram/tgnet/tl/TL_stories$StoryItem;->translatedText:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
 
     .line 23
-    :cond_1
-    new-instance p0, Llpd;
-
     .line 24
-    .line 25
-    sget-object p1, Lioe;->zzb:Lioe;
+    invoke-virtual {p0}, Lyd0;->getMessagesController()Lra7;
 
+    .line 25
     .line 26
     .line 27
-    invoke-direct {p0, p1}, Ln0e;-><init>(Ll2e;)V
+    move-result-object v0
 
     .line 28
+    invoke-virtual {v0}, Lra7;->S1()Lu2b;
+
     .line 29
     .line 30
-    return-object p0
-
     .line 31
-    :cond_2
-    new-instance p0, Lioe;
+    move-result-object v0
 
     .line 32
-    .line 33
-    invoke-direct {p0}, Lioe;-><init>()V
+    iget-object v0, v0, Lu2b;->k:Lg3b;
 
+    .line 33
     .line 34
+    iget-wide v6, v5, Lorg/telegram/tgnet/tl/TL_stories$StoryItem;->dialogId:J
+
     .line 35
     .line 36
-    return-object p0
+    invoke-virtual {v0, v6, v7, v5}, Lg3b;->h(JLorg/telegram/tgnet/tl/TL_stories$StoryItem;)V
 
     .line 37
-    :cond_3
-    new-array p1, v0, [Ljava/lang/Object;
-
     .line 38
     .line 39
-    const-string v0, "zzd"
+    iget-object p0, p0, Lape;->P:Ljava/util/HashSet;
 
     .line 40
     .line 41
-    const/4 v3, 0x0
+    invoke-virtual {p0, v3}, Ljava/util/HashSet;->remove(Ljava/lang/Object;)Z
 
     .line 42
-    aput-object v0, p1, v3
-
     .line 43
     .line 44
-    const-string v0, "zze"
+    invoke-virtual {v2}, Lou;->run()V
 
     .line 45
     .line 46
-    aput-object v0, p1, p0
-
     .line 47
+    return-void
+
     .line 48
-    sget-object p0, Lfrd;->h:Lfrd;
+    :pswitch_0
+    iput-object v4, v5, Lorg/telegram/tgnet/tl/TL_stories$StoryItem;->translatedLng:Ljava/lang/String;
 
     .line 49
     .line 50
-    aput-object p0, p1, v2
+    iput-object v1, v5, Lorg/telegram/tgnet/tl/TL_stories$StoryItem;->translatedText:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
 
     .line 51
     .line 52
-    const-string p0, "zzf"
+    invoke-virtual {p0}, Lyd0;->getMessagesController()Lra7;
 
     .line 53
     .line 54
-    aput-object p0, p1, v1
-
     .line 55
+    move-result-object v0
+
     .line 56
-    sget-object p0, Lioe;->zzb:Lioe;
+    invoke-virtual {v0}, Lra7;->S1()Lu2b;
 
     .line 57
     .line 58
-    new-instance v0, Libe;
-
     .line 59
+    move-result-object v0
+
     .line 60
-    const-string v1, "\u0004\u0002\u0000\u0001\u0001\u0002\u0002\u0000\u0000\u0000\u0001\u180c\u0000\u0002\u1008\u0001"
+    iget-object v0, v0, Lu2b;->k:Lg3b;
 
     .line 61
     .line 62
-    invoke-direct {v0, p0, v1, p1}, Libe;-><init>(Lyrd;Ljava/lang/String;[Ljava/lang/Object;)V
+    iget-wide v6, v5, Lorg/telegram/tgnet/tl/TL_stories$StoryItem;->dialogId:J
 
     .line 63
     .line 64
+    invoke-virtual {v0, v6, v7, v5}, Lg3b;->h(JLorg/telegram/tgnet/tl/TL_stories$StoryItem;)V
+
     .line 65
-    return-object v0
-
     .line 66
-    :cond_4
-    invoke-static {p0}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
-
     .line 67
+    iget-object p0, p0, Lape;->P:Ljava/util/HashSet;
+
     .line 68
     .line 69
-    move-result-object p0
+    invoke-virtual {p0, v3}, Ljava/util/HashSet;->remove(Ljava/lang/Object;)Z
 
     .line 70
-    return-object p0
+    .line 71
+    .line 72
+    invoke-virtual {v2}, Lou;->run()V
+
+    .line 73
+    .line 74
+    .line 75
+    return-void
+
+    .line 76
+    nop
+
+    .line 77
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

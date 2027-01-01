@@ -1,6 +1,6 @@
 .class public final Lcom/google/android/recaptcha/RecaptchaAction$Companion;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -27,7 +27,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(Lc63;)V
+.method public synthetic constructor <init>(Lm63;)V
     .locals 0
 
     .line 5
@@ -49,7 +49,7 @@
     const/4 v0, 0x0
 
     .line 4
-    invoke-direct {p0, p1, v0}, Lcom/google/android/recaptcha/RecaptchaAction;-><init>(Ljava/lang/String;Lc63;)V
+    invoke-direct {p0, p1, v0}, Lcom/google/android/recaptcha/RecaptchaAction;-><init>(Ljava/lang/String;Lm63;)V
 
     .line 5
     .line 6

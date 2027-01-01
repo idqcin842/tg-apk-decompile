@@ -1,29 +1,14 @@
 package p000;
 
-import java.util.regex.Pattern;
+import java.util.HashMap;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class yg6 extends im5 {
+public final class yg6 {
 
-    /* renamed from: e */
-    public static final Pattern f87114e = Pattern.compile("\\$([^\\s\\$][^\\$]*?)(?<!\\s)\\$(?![0-9])");
+    /* renamed from: a */
+    public String f89707a;
 
-    @Override // p000.im5
     /* renamed from: b */
-    public final ye6 mo11072b() {
-        String m11839a = m11839a(f87114e);
-        if (m11839a == null) {
-            return null;
-        }
-        ir5 ir5Var = new ir5();
-        ir5Var.f31065g = op2.m17880m(1, 1, m11839a);
-        return ir5Var;
-    }
-
-    @Override // p000.im5
-    /* renamed from: c */
-    public final char mo11073c() {
-        return '$';
-    }
+    public final HashMap f89708b = new HashMap();
 }

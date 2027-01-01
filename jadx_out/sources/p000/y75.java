@@ -1,54 +1,38 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
+import org.telegram.messenger.voip.VoIPService;
+import org.telegram.p006ui.LaunchActivity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class y75 extends AnimatorListenerAdapter {
+public final class y75 implements tm7 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f86233a;
+    public final /* synthetic */ long f88670a;
 
     /* renamed from: b */
-    public final /* synthetic */ z75 f86234b;
+    public final /* synthetic */ LaunchActivity f88671b;
 
-    public /* synthetic */ y75(z75 z75Var, byte b) {
-        this.f86233a = b;
-        this.f86234b = z75Var;
+    /* renamed from: c */
+    public final /* synthetic */ C0381h5 f88672c;
+
+    public y75(long j, LaunchActivity launchActivity, C0381h5 c0381h5) {
+        this.f88670a = j;
+        this.f88671b = launchActivity;
+        this.f88672c = c0381h5;
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        byte b = this.f86233a;
-        z75 z75Var = this.f86234b;
-        switch (b) {
-            case 0:
-                z75Var.f89287O0 = null;
-                z75Var.f89266E.f82680F = false;
-                x65 x65Var = z75Var.f89268F;
-                if (x65Var != null) {
-                    if (x65Var.getParent() != null) {
-                        z75Var.removeView(z75Var.f89268F);
-                        z75Var.f89268F.m30257e();
-                    }
-                    z75Var.f89268F = null;
-                    break;
-                }
-                break;
-            case 1:
-                super.onAnimationEnd(animator);
-                z75Var.f89279K0 = null;
-                z75Var.f89277J0 = 0.0f;
-                z75Var.invalidate();
-                break;
-            default:
-                z75Var.f89264C0 = null;
-                z75Var.f89336z0 = 1.0f;
-                z75Var.f89326s0 = 0.0f;
-                z75Var.f89327t0 = 0.0f;
-                z75Var.invalidate();
-                break;
+    @Override // p000.tm7
+    public final void didReceivedNotification(int i, int i2, Object... objArr) {
+        ga2 ga2Var;
+        rpb rpbVar;
+        if (VoIPService.getSharedInstance() != null) {
+            xm7.m32091e().m32104n(this, xm7.f86799v2);
+            VoIPService sharedInstance = VoIPService.getSharedInstance();
+            if (sharedInstance == null || (ga2Var = sharedInstance.groupCall) == null || (rpbVar = ga2Var.f21593b) == null || rpbVar.f67000id != this.f88670a || this.f88671b.isFinishing()) {
+                return;
+            }
+            v85.m29892O0(this.f88671b, this.f88672c, null, null, false, null);
         }
     }
 }

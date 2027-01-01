@@ -1,223 +1,204 @@
 .class public final Lmp2;
-.super Lgp2;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Llp2;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public d:I
+.field public d:D
 
-.field public e:Ljava/util/function/IntSupplier;
+.field public e:D
 
-.field public f:I
+.field public f:D
 
-.field public g:I
-
-.field public h:Ljava/lang/Integer;
+.field public g:D
 
 
 # virtual methods
-.method public final u()V
-    .locals 1
+.method public final u(Liv6;)Lnp2;
+    .locals 14
 
     .line 1
-    const/16 v0, 0x19
+    iget-wide v0, p0, Lmp2;->d:D
 
     .line 2
     .line 3
-    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    iget-wide v2, p0, Lmp2;->e:D
 
     .line 4
     .line 5
-    .line 6
-    move-result-object v0
+    cmpl-double v2, v0, v2
 
+    .line 6
     .line 7
-    iput-object v0, p0, Lmp2;->h:Ljava/lang/Integer;
+    if-ltz v2, :cond_0
 
     .line 8
     .line 9
-    return-void
-.end method
-
-.method public final v(Lup2;)Lnp2;
-    .locals 9
-
-    .line 1
-    iget-object v0, p0, Lmp2;->e:Ljava/util/function/IntSupplier;
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    move-object v4, v0
-
-    .line 6
-    goto :goto_1
-
-    .line 7
-    :cond_0
-    iget v0, p0, Lmp2;->d:I
-
-    .line 8
-    .line 9
-    iget v1, p0, Lmp2;->f:I
+    iget-wide v2, p0, Lmp2;->f:D
 
     .line 10
     .line 11
-    if-lt v0, v1, :cond_1
+    cmpg-double v2, v0, v2
 
     .line 12
     .line 13
-    iget v1, p0, Lmp2;->g:I
+    if-gtz v2, :cond_0
 
     .line 14
     .line 15
-    if-gt v0, v1, :cond_1
+    const/4 v2, 0x1
 
     .line 16
-    .line 17
-    const/4 v1, 0x1
-
-    .line 18
     goto :goto_0
 
-    .line 19
-    :cond_1
-    const/4 v1, 0x0
+    .line 17
+    :cond_0
+    const/4 v2, 0x0
 
-    .line 20
+    .line 18
     :goto_0
-    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v0, v1}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
 
+    .line 19
+    .line 20
     .line 21
-    .line 22
-    .line 23
     move-result-object v0
 
-    .line 24
-    invoke-virtual {p0, v1, v0}, Lgp2;->r(ZLjava/lang/Number;)V
+    .line 22
+    invoke-virtual {p0, v2, v0}, Llp2;->r(ZLjava/lang/Number;)V
 
+    .line 23
+    .line 24
     .line 25
+    new-instance v3, Lnp2;
+
     .line 26
     .line 27
-    iget v0, p0, Lmp2;->d:I
+    invoke-virtual {p0}, Llp2;->s()Ljava/lang/String;
 
     .line 28
     .line 29
-    new-instance v1, Lmn9;
-
     .line 30
+    move-result-object v4
+
     .line 31
-    invoke-direct {v1, v0}, Lmn9;-><init>(I)V
+    iget-wide v5, p0, Lmp2;->d:D
 
     .line 32
     .line 33
-    .line 34
-    move-object v4, v1
+    iget-wide v7, p0, Lmp2;->e:D
 
+    .line 34
     .line 35
-    :goto_1
-    new-instance v2, Lnp2;
+    iget-wide v9, p0, Lmp2;->f:D
 
     .line 36
     .line 37
-    invoke-virtual {p0}, Lgp2;->s()Ljava/lang/String;
+    iget-wide v11, p0, Lmp2;->g:D
 
     .line 38
     .line 39
-    .line 40
-    move-result-object v3
+    iget v13, p0, Llp2;->a:I
 
+    .line 40
     .line 41
-    iget v5, p0, Lmp2;->f:I
+    invoke-direct/range {v3 .. v13}, Lnp2;-><init>(Ljava/lang/String;DDDDI)V
 
     .line 42
     .line 43
-    iget v6, p0, Lmp2;->g:I
-
     .line 44
-    .line 45
-    iget-object v7, p0, Lmp2;->h:Ljava/lang/Integer;
+    invoke-virtual {p0, p1, v3}, Llp2;->q(Liv6;Lop2;)V
 
+    .line 45
     .line 46
     .line 47
-    iget v8, p0, Lgp2;->a:I
-
-    .line 48
-    .line 49
-    invoke-direct/range {v2 .. v8}, Lnp2;-><init>(Ljava/lang/String;Ljava/util/function/IntSupplier;IILjava/lang/Integer;I)V
-
-    .line 50
-    .line 51
-    .line 52
-    invoke-virtual {p0, p1, v2}, Lgp2;->q(Lup2;Ljp2;)V
-
-    .line 53
-    .line 54
-    .line 55
-    return-object v2
+    return-object v3
 .end method
 
-.method public final w(I)V
-    .locals 0
+.method public final v(D)V
+    .locals 2
 
     .line 1
-    iput p1, p0, Lmp2;->d:I
+    const-wide/16 v0, 0x0
 
     .line 2
     .line 3
-    const/4 p1, 0x0
-
-    .line 4
-    iput-object p1, p0, Lmp2;->e:Ljava/util/function/IntSupplier;
-
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final x(II)V
-    .locals 1
-
-    .line 1
-    if-gt p1, p2, :cond_0
-
-    .line 2
-    .line 3
-    iput p1, p0, Lmp2;->f:I
+    cmpl-double v0, p1, v0
 
     .line 4
     .line 5
-    iput p2, p0, Lmp2;->g:I
+    if-ltz v0, :cond_0
 
     .line 6
     .line 7
-    return-void
+    iput-wide p1, p0, Lmp2;->g:D
 
     .line 8
-    :cond_0
-    const-string p0, "range "
-
     .line 9
+    return-void
+
     .line 10
-    const-string v0, ".."
+    :cond_0
+    new-instance p0, Ljava/lang/IllegalArgumentException;
 
     .line 11
     .line 12
-    invoke-static {p1, p2, p0, v0}, Lpw;->j(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 13
     .line 14
-    .line 15
-    move-result-object p0
+    const-string v1, "precision "
 
+    .line 15
     .line 16
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 17
     .line 18
     .line 19
+    invoke-virtual {v0, p1, p2}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
+
+    .line 20
+    .line 21
+    .line 22
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object p1
+
+    .line 26
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    .line 27
+    .line 28
+    .line 29
+    throw p0
+.end method
+
+.method public final w()V
+    .locals 2
+
+    .line 1
+    const-wide/16 v0, 0x0
+
+    .line 2
+    .line 3
+    iput-wide v0, p0, Lmp2;->e:D
+
+    .line 4
+    .line 5
+    const-wide v0, 0x7fefffffffffffffL    # Double.MAX_VALUE
+
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    iput-wide v0, p0, Lmp2;->f:D
+
+    .line 11
+    .line 12
     return-void
 .end method

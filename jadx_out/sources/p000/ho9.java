@@ -1,54 +1,24 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.messenger.voip.VoIPService;
+import org.webrtc.VideoFrame;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class ho9 implements Runnable {
+public final class ho9 extends VoIPService.ProxyVideoSink {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f27807a;
+    public final /* synthetic */ jo9 f27658a;
 
-    /* renamed from: b */
-    public final /* synthetic */ oo9 f27808b;
-
-    /* renamed from: c */
-    public final /* synthetic */ Runnable f27809c;
-
-    public /* synthetic */ ho9(oo9 oo9Var, Runnable runnable, byte b) {
-        this.f27807a = b;
-        this.f27808b = oo9Var;
-        this.f27809c = runnable;
+    public ho9(jo9 jo9Var) {
+        this.f27658a = jo9Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f27807a;
-        Runnable runnable = this.f27809c;
-        oo9 oo9Var = this.f27808b;
-        switch (b) {
-            case 0:
-                if (!oo9Var.f49639h) {
-                    runnable.run();
-                    break;
-                }
-                break;
-            default:
-                if (!oo9Var.f49639h) {
-                    oo9Var.f49639h = true;
-                    oo9Var.f49636e.m29889C();
-                    oo9Var.f49633b.removeCallbacks(oo9Var.f49645n);
-                    w14 w14Var = oo9Var.f49637f;
-                    if (w14Var != null) {
-                        w14Var.m29196g1();
-                        oo9Var.f49637f = null;
-                    }
-                    oo9Var.f49638g = null;
-                    oo9Var.f49632a.quitSafely();
-                }
-                if (runnable != null) {
-                    runnable.run();
-                    break;
-                }
-                break;
+    @Override // org.telegram.messenger.voip.VoIPService.ProxyVideoSink, org.webrtc.VideoSink
+    public final synchronized void onFrame(VideoFrame videoFrame) {
+        super.onFrame(videoFrame);
+        if (this.f27658a.f26177r) {
+            AbstractC0361gm.m8909h3(new sh9(this, (byte) 9));
         }
     }
 }

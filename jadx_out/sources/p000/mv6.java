@@ -1,10 +1,21 @@
 package p000;
 
-import java.util.List;
+import android.os.Handler;
+import android.os.Looper;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public interface mv6 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class mv6 extends Handler {
+
     /* renamed from: a */
-    void mo15946a(ke8 ke8Var, ts6 ts6Var, List list);
+    public ze6 f45125a;
+
+    /* renamed from: b */
+    public final /* synthetic */ pv6 f45126b;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public mv6(pv6 pv6Var, Looper looper) {
+        super(looper);
+        this.f45126b = pv6Var;
+    }
 }

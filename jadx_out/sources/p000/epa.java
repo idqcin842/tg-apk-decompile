@@ -1,117 +1,47 @@
 package p000;
 
-import org.telegram.tgnet.RequestDelegate;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import android.view.View;
+import android.widget.TextView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class epa implements RequestDelegate {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class epa implements View.OnLayoutChangeListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f16090a;
+    public final /* synthetic */ byte f16032a;
 
     /* renamed from: b */
-    public final /* synthetic */ fra f16091b;
+    public final /* synthetic */ TextView f16033b;
 
-    public /* synthetic */ epa(fra fraVar, byte b) {
-        this.f16090a = b;
-        this.f16091b = fraVar;
+    /* renamed from: c */
+    public final /* synthetic */ Object f16034c;
+
+    public /* synthetic */ epa(TextView textView, Object obj, byte b) {
+        this.f16032a = b;
+        this.f16033b = textView;
+        this.f16034c = obj;
     }
 
-    @Override // org.telegram.tgnet.RequestDelegate
-    public final void run(final TLObject tLObject, final TLRPC.TL_error tL_error) {
-        byte b = this.f16090a;
-        final fra fraVar = this.f16091b;
+    @Override // android.view.View.OnLayoutChangeListener
+    public final void onLayoutChange(View view, int i, int i2, int i3, int i4, int i5, int i6, int i7, int i8) {
+        byte b = this.f16032a;
+        Object obj = this.f16034c;
+        TextView textView = this.f16033b;
         switch (b) {
             case 0:
-                fraVar.getClass();
-                final byte b2 = 1;
-                AbstractC1097nl.m16739e3(new Runnable() { // from class: yna
-                    @Override // java.lang.Runnable
-                    public final void run() {
-                        byte b3 = b2;
-                        TLRPC.TL_error tL_error2 = tL_error;
-                        TLObject tLObject2 = tLObject;
-                        fra fraVar2 = fraVar;
-                        switch (b3) {
-                            case 0:
-                                qna qnaVar = fraVar2.f19482o3;
-                                fraVar2.f19476l3 = false;
-                                if (!(tLObject2 instanceof TLRPC.PaymentForm)) {
-                                    sz0 m37Z = fraVar2.mo7852j().m37Z(tL_error2);
-                                    m37Z.f68772u = true;
-                                    m37Z.mo22340j();
-                                    break;
-                                } else {
-                                    TLRPC.PaymentForm paymentForm = (TLRPC.PaymentForm) tLObject2;
-                                    d97.m5125s1(fraVar2.f40343a).m5352k4(paymentForm.users, false);
-                                    fraVar2.f19478m3 = paymentForm;
-                                    AbstractC1097nl.m16800r(qnaVar);
-                                    AbstractC1097nl.m16739e3(qnaVar);
-                                    break;
-                                }
-                            default:
-                                fraVar2.f19476l3 = false;
-                                if (!(tLObject2 instanceof TLRPC.PaymentForm)) {
-                                    sz0 m37Z2 = fraVar2.mo7852j().m37Z(tL_error2);
-                                    m37Z2.f68772u = true;
-                                    m37Z2.mo22340j();
-                                    break;
-                                } else {
-                                    TLRPC.PaymentForm paymentForm2 = (TLRPC.PaymentForm) tLObject2;
-                                    d97.m5125s1(fraVar2.f40343a).m5352k4(paymentForm2.users, false);
-                                    fraVar2.f19478m3 = paymentForm2;
-                                    fraVar2.m7838Z1();
-                                    break;
-                                }
-                        }
-                    }
-                });
+                CharSequence charSequence = (CharSequence) obj;
+                if (i3 - i != i7 - i5) {
+                    AbstractC0361gm.m8909h3(new a6a((Object) textView, (Object) charSequence, (byte) 26));
+                    break;
+                }
                 break;
             default:
-                final byte b3 = 0;
-                AbstractC1097nl.m16739e3(new Runnable() { // from class: yna
-                    @Override // java.lang.Runnable
-                    public final void run() {
-                        byte b32 = b3;
-                        TLRPC.TL_error tL_error2 = tL_error;
-                        TLObject tLObject2 = tLObject;
-                        fra fraVar2 = fraVar;
-                        switch (b32) {
-                            case 0:
-                                qna qnaVar = fraVar2.f19482o3;
-                                fraVar2.f19476l3 = false;
-                                if (!(tLObject2 instanceof TLRPC.PaymentForm)) {
-                                    sz0 m37Z = fraVar2.mo7852j().m37Z(tL_error2);
-                                    m37Z.f68772u = true;
-                                    m37Z.mo22340j();
-                                    break;
-                                } else {
-                                    TLRPC.PaymentForm paymentForm = (TLRPC.PaymentForm) tLObject2;
-                                    d97.m5125s1(fraVar2.f40343a).m5352k4(paymentForm.users, false);
-                                    fraVar2.f19478m3 = paymentForm;
-                                    AbstractC1097nl.m16800r(qnaVar);
-                                    AbstractC1097nl.m16739e3(qnaVar);
-                                    break;
-                                }
-                            default:
-                                fraVar2.f19476l3 = false;
-                                if (!(tLObject2 instanceof TLRPC.PaymentForm)) {
-                                    sz0 m37Z2 = fraVar2.mo7852j().m37Z(tL_error2);
-                                    m37Z2.f68772u = true;
-                                    m37Z2.mo22340j();
-                                    break;
-                                } else {
-                                    TLRPC.PaymentForm paymentForm2 = (TLRPC.PaymentForm) tLObject2;
-                                    d97.m5125s1(fraVar2.f40343a).m5352k4(paymentForm2.users, false);
-                                    fraVar2.f19478m3 = paymentForm2;
-                                    fraVar2.m7838Z1();
-                                    break;
-                                }
-                        }
-                    }
-                });
+                c56 c56Var = (c56) textView;
+                o21 o21Var = (o21) obj;
+                if (c56Var.getLayout() != null && c56Var.getLayout().getLineCount() > 0) {
+                    o21Var.setTranslationX(Math.min(0.0f, ((c56Var.getLayout().getLineRight(0) + (c56Var.getPaddingLeft() + c56Var.getLeft())) + AbstractC0361gm.m8796M(6.0f)) - o21Var.getLeft()));
+                    break;
+                }
                 break;
         }
     }

@@ -1,44 +1,49 @@
 package p000;
 
-import java.util.regex.Matcher;
-import java.util.regex.Pattern;
+import android.view.View;
+import java.util.ArrayList;
+import java.util.HashSet;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class dg7 {
-
-    /* renamed from: c */
-    public static final Pattern f12563c = Pattern.compile("[ |\t]*([^/^ ^;^,]+/[^ ^;^,]+)", 2);
-
-    /* renamed from: d */
-    public static final Pattern f12564d = Pattern.compile("[ |\t]*(charset)[ |\t]*=[ |\t]*['|\"]?([^\"^'^;^,]*)['|\"]?", 2);
-
-    /* renamed from: e */
-    public static final Pattern f12565e = Pattern.compile("[ |\t]*(boundary)[ |\t]*=[ |\t]*['|\"]?([^\"^'^;^,]*)['|\"]?", 2);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class dg7 implements View.OnClickListener {
 
     /* renamed from: a */
-    public final String f12566a;
+    public final /* synthetic */ byte f12058a;
 
     /* renamed from: b */
-    public final String f12567b;
+    public final /* synthetic */ ig7 f12059b;
 
-    public dg7(String str) {
-        String str2;
-        this.f12566a = str;
-        str2 = "";
-        if (str != null) {
-            Matcher matcher = f12563c.matcher(str);
-            str2 = matcher.find() ? matcher.group(1) : "";
-            Matcher matcher2 = f12564d.matcher(str);
-            this.f12567b = matcher2.find() ? matcher2.group(2) : null;
-        } else {
-            this.f12567b = "UTF-8";
-        }
-        if ("multipart/form-data".equalsIgnoreCase(str2)) {
-            Matcher matcher3 = f12565e.matcher(str);
-            if (matcher3.find()) {
-                matcher3.group(2);
-            }
+    public /* synthetic */ dg7(ig7 ig7Var, byte b) {
+        this.f12058a = b;
+        this.f12059b = ig7Var;
+    }
+
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        byte b = this.f12058a;
+        ig7 ig7Var = this.f12059b;
+        switch (b) {
+            case 0:
+                hg7 hg7Var = ig7Var.f30413k2;
+                HashSet hashSet = ig7Var.f30400X1;
+                if (hashSet.size() != 0 && hg7Var != null) {
+                    ArrayList arrayList = new ArrayList();
+                    for (ioc iocVar : ig7Var.f30405c2.values()) {
+                        if (hashSet.contains(Long.valueOf(iocVar.f30950id))) {
+                            arrayList.add(Long.valueOf(iocVar.f30950id));
+                        }
+                    }
+                    hg7Var.mo1493a(arrayList);
+                    ig7Var.dismiss();
+                    break;
+                }
+                break;
+            default:
+                ig7Var.f30400X1.clear();
+                ig7Var.f30395S1.f61683d.m22287b(true);
+                ig7Var.m11846X0(true, false);
+                break;
         }
     }
 }

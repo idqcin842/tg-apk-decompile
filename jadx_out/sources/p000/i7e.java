@@ -1,22 +1,44 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class i7e implements lo7 {
+import android.graphics.Canvas;
+import android.graphics.ColorFilter;
+import android.graphics.Rect;
+import android.graphics.drawable.Drawable;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class i7e extends Drawable {
 
     /* renamed from: a */
-    public static final i7e f29344a = new i7e();
+    public final /* synthetic */ int f29487a;
 
-    static {
-        eqb.m6874x(eqb.m6865o(r9d.class, eqb.m6869s(eqb.m6865o(r9d.class, new m8d(1)), 2)));
+    /* renamed from: b */
+    public final /* synthetic */ int f29488b;
+
+    public i7e(int i, int i2) {
+        this.f29487a = i;
+        this.f29488b = i2;
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
-        }
-        throw null;
+    @Override // android.graphics.drawable.Drawable
+    public final void draw(Canvas canvas) {
+        Rect bounds = getBounds();
+        int max = Math.max(bounds.width(), bounds.height()) / 2;
+        int i = this.f29487a;
+        int i2 = this.f29488b;
+        canvas.drawCircle((bounds.centerX() - i) + i2, bounds.centerY(), max + i + i2, w7e.f82129z);
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final int getOpacity() {
+        return 0;
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void setAlpha(int i) {
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void setColorFilter(ColorFilter colorFilter) {
     }
 }

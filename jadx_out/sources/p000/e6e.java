@@ -1,22 +1,60 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class e6e implements lo7 {
+import android.graphics.Path;
+import android.graphics.RectF;
+import java.util.ArrayList;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public class e6e extends Path {
+
+    /* renamed from: d */
+    public static ArrayList f14496d;
 
     /* renamed from: a */
-    public static final e6e f14629a = new e6e();
+    public float f14497a;
 
-    static {
-        eqb.m6874x(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, new ygd(1)), 2)), 3)));
+    /* renamed from: b */
+    public final ArrayList f14498b;
+
+    /* renamed from: c */
+    public int f14499c;
+
+    private e6e() {
+        this.f14497a = 0.0f;
+        this.f14498b = new ArrayList(1);
+        this.f14499c = 0;
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    @Override // android.graphics.Path
+    public final void addRect(float f, float f2, float f3, float f4, Path.Direction direction) {
+        ArrayList arrayList = f14496d;
+        RectF rectF = (arrayList == null || arrayList.size() <= 0) ? new RectF() : (RectF) f14496d.remove(0);
+        rectF.set(f, f2, f3, f4);
+        this.f14498b.add(rectF);
+        this.f14499c++;
+        super.addRect(f, f2, f3, f4, direction);
+        if (f4 > this.f14497a) {
+            this.f14497a = f4;
         }
-        throw null;
+    }
+
+    @Override // android.graphics.Path
+    public final void reset() {
+        super.reset();
+        ArrayList arrayList = f14496d;
+        ArrayList arrayList2 = this.f14498b;
+        if (arrayList == null) {
+            arrayList = new ArrayList(arrayList2.size());
+            f14496d = arrayList;
+        }
+        arrayList.addAll(arrayList2);
+        arrayList2.clear();
+        this.f14499c = 0;
+        this.f14497a = 0.0f;
+    }
+
+    public /* synthetic */ e6e(int i) {
+        this();
     }
 }

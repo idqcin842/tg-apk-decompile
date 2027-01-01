@@ -1,286 +1,112 @@
-.class public final Lfb2;
-.super Ln19;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lfb2;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Lqi8;
 
 
 # instance fields
-.field public n1:F
+.field public final synthetic a:B
 
-.field public o1:J
+.field public final synthetic b:Landroid/view/ViewGroup;
 
 
-# virtual methods
-.method public final draw(Landroid/graphics/Canvas;)V
-    .locals 6
+# direct methods
+.method public synthetic constructor <init>(Landroid/view/ViewGroup;B)V
+    .locals 0
 
     .line 1
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    iput-byte p2, p0, Lfb2;->a:B
 
     .line 2
     .line 3
-    .line 4
-    move-result-wide v0
+    iput-object p1, p0, Lfb2;->b:Landroid/view/ViewGroup;
 
+    .line 4
     .line 5
-    iget-wide v2, p0, Lfb2;->o1:J
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
     .line 7
-    sub-long/2addr v0, v2
-
     .line 8
-    const-wide/16 v2, 0x10
-
-    .line 9
-    .line 10
-    invoke-static {v2, v3, v0, v1}, Ljava/lang/Math;->min(JJ)J
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-wide v0
-
-    .line 14
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
-
-    .line 15
-    .line 16
-    .line 17
-    move-result-wide v2
-
-    .line 18
-    iput-wide v2, p0, Lfb2;->o1:J
-
-    .line 19
-    .line 20
-    sget-object v2, Lnl;->P:Landroid/graphics/RectF;
-
-    .line 21
-    .line 22
-    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
-
-    .line 23
-    .line 24
-    .line 25
-    move-result v3
-
-    .line 26
-    int-to-float v3, v3
-
-    .line 27
-    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
-
-    .line 28
-    .line 29
-    .line 30
-    move-result v4
-
-    .line 31
-    int-to-float v4, v4
-
-    .line 32
-    const/4 v5, 0x0
-
-    .line 33
-    invoke-virtual {v2, v5, v5, v3, v4}, Landroid/graphics/RectF;->set(FFFF)V
-
-    .line 34
-    .line 35
-    .line 36
-    const/high16 v3, 0x437f0000    # 255.0f
-
-    .line 37
-    .line 38
-    iget v4, p0, Lfb2;->n1:F
-
-    .line 39
-    .line 40
-    mul-float/2addr v4, v3
-
-    .line 41
-    float-to-int v3, v4
-
-    .line 42
-    const/16 v4, 0x1f
-
-    .line 43
-    .line 44
-    invoke-virtual {p1, v2, v3, v4}, Landroid/graphics/Canvas;->saveLayerAlpha(Landroid/graphics/RectF;II)I
-
-    .line 45
-    .line 46
-    .line 47
-    invoke-super {p0, p1}, Landroid/widget/FrameLayout;->draw(Landroid/graphics/Canvas;)V
-
-    .line 48
-    .line 49
-    .line 50
-    invoke-virtual {p1}, Landroid/graphics/Canvas;->restore()V
-
-    .line 51
-    .line 52
-    .line 53
-    invoke-virtual {p0}, Landroid/view/View;->isEnabled()Z
-
-    .line 54
-    .line 55
-    .line 56
-    move-result p1
-
-    .line 57
-    const/high16 v2, 0x43160000    # 150.0f
-
-    .line 58
-    .line 59
-    if-nez p1, :cond_0
-
-    .line 60
-    .line 61
-    iget p1, p0, Lfb2;->n1:F
-
-    .line 62
-    .line 63
-    cmpl-float v3, p1, v5
-
-    .line 64
-    .line 65
-    if-eqz v3, :cond_0
-
-    .line 66
-    .line 67
-    long-to-float v0, v0
-
-    .line 68
-    invoke-static {v0, v2, p1, v5}, Lgc1;->w(FFFF)F
-
-    .line 69
-    .line 70
-    .line 71
-    move-result p1
-
-    .line 72
-    iput p1, p0, Lfb2;->n1:F
-
-    .line 73
-    .line 74
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
-    .line 75
-    .line 76
-    .line 77
-    iget p1, p0, Lfb2;->n1:F
-
-    .line 78
-    .line 79
-    cmpl-float p1, p1, v5
-
-    .line 80
-    .line 81
-    if-nez p1, :cond_1
-
-    .line 82
-    .line 83
-    const/16 p1, 0x8
-
-    .line 84
-    .line 85
-    invoke-virtual {p0, p1}, Lfb2;->setVisibility(I)V
-
-    .line 86
-    .line 87
-    .line 88
-    return-void
-
-    .line 89
-    :cond_0
-    invoke-virtual {p0}, Landroid/view/View;->isEnabled()Z
-
-    .line 90
-    .line 91
-    .line 92
-    move-result p1
-
-    .line 93
-    if-eqz p1, :cond_1
-
-    .line 94
-    .line 95
-    iget p1, p0, Lfb2;->n1:F
-
-    .line 96
-    .line 97
-    const/high16 v3, 0x3f800000    # 1.0f
-
-    .line 98
-    .line 99
-    cmpl-float v4, p1, v3
-
-    .line 100
-    .line 101
-    if-eqz v4, :cond_1
-
-    .line 102
-    .line 103
-    long-to-float v0, v0
-
-    .line 104
-    invoke-static {v0, v2, p1, v3}, Lws6;->w(FFFF)F
-
-    .line 105
-    .line 106
-    .line 107
-    move-result p1
-
-    .line 108
-    iput p1, p0, Lfb2;->n1:F
-
-    .line 109
-    .line 110
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
-    .line 111
-    .line 112
-    .line 113
-    :cond_1
     return-void
 .end method
 
-.method public final setVisibility(I)V
+
+# virtual methods
+.method public final a(FF)V
     .locals 1
 
     .line 1
-    invoke-super {p0, p1}, Landroid/widget/FrameLayout;->setVisibility(I)V
+    iget-byte p1, p0, Lfb2;->a:B
 
     .line 2
     .line 3
+    iget-object p0, p0, Lfb2;->b:Landroid/view/ViewGroup;
+
     .line 4
-    const/16 v0, 0x8
-
     .line 5
-    .line 6
-    if-ne p1, v0, :cond_0
+    packed-switch p1, :pswitch_data_0
 
+    .line 6
     .line 7
     .line 8
-    iget p1, p0, Lfb2;->n1:F
+    check-cast p0, Lpia;
 
     .line 9
     .line 10
-    const/4 v0, 0x0
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
     .line 11
-    cmpl-float p1, p1, v0
-
     .line 12
     .line 13
-    if-eqz p1, :cond_0
+    return-void
 
     .line 14
-    .line 15
-    iput v0, p0, Lfb2;->n1:F
+    :pswitch_0
+    check-cast p0, Lgb2;
 
+    .line 15
     .line 16
+    iget-object p1, p0, Lgb2;->c:Landroid/widget/FrameLayout;
+
     .line 17
+    .line 18
+    if-eqz p1, :cond_0
+
+    .line 19
+    .line 20
+    const/high16 v0, 0x3f800000    # 1.0f
+
+    .line 21
+    .line 22
+    sub-float/2addr v0, p2
+
+    .line 23
+    invoke-virtual {p1, v0}, Landroid/view/View;->setAlpha(F)V
+
+    .line 24
+    .line 25
+    .line 26
     :cond_0
+    iput p2, p0, Lgb2;->f:F
+
+    .line 27
+    .line 28
+    invoke-virtual {p0}, Lgb2;->b()V
+
+    .line 29
+    .line 30
+    .line 31
     return-void
+
+    .line 32
+    nop
+
+    .line 33
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

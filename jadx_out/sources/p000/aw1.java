@@ -1,53 +1,78 @@
 package p000;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.p006ui.Components.ChatActivityEnterView;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class aw1 {
+public final class aw1 implements fj0 {
 
     /* renamed from: a */
-    public static final aw1 f3806a;
+    public final fj0 f3398a;
 
     /* renamed from: b */
-    public static final aw1 f3807b;
+    public final boolean f3399b;
 
-    /* renamed from: c */
-    public static final aw1 f3808c;
-
-    /* renamed from: d */
-    public static final aw1 f3809d;
-
-    /* renamed from: e */
-    public static final aw1 f3810e;
-
-    /* renamed from: f */
-    public static final aw1 f3811f;
-
-    /* renamed from: h */
-    public static final /* synthetic */ aw1[] f3812h;
-
-    static {
-        aw1 aw1Var = new aw1("VOICE", 0);
-        f3806a = aw1Var;
-        aw1 aw1Var2 = new aw1("VIDEO", 1);
-        f3807b = aw1Var2;
-        aw1 aw1Var3 = new aw1("STICKER", 2);
-        f3808c = aw1Var3;
-        aw1 aw1Var4 = new aw1("KEYBOARD", 3);
-        f3809d = aw1Var4;
-        aw1 aw1Var5 = new aw1("SMILE", 4);
-        f3810e = aw1Var5;
-        aw1 aw1Var6 = new aw1("GIF", 5);
-        f3811f = aw1Var6;
-        f3812h = new aw1[]{aw1Var, aw1Var2, aw1Var3, aw1Var4, aw1Var5, aw1Var6};
+    public aw1(fj0 fj0Var, boolean z) {
+        this.f3398a = fj0Var;
+        this.f3399b = z;
     }
 
-    public static aw1 valueOf(String str) {
-        return (aw1) Enum.valueOf(aw1.class, str);
+    @Override // p000.fj0
+    /* renamed from: A0 */
+    public final int mo1699A0() {
+        return this.f3398a.mo1699A0();
     }
 
-    public static aw1[] values() {
-        return (aw1[]) f3812h.clone();
+    @Override // p000.fj0
+    /* renamed from: H0 */
+    public final int mo1700H0() {
+        return this.f3398a.mo1700H0();
+    }
+
+    @Override // p000.fj0
+    /* renamed from: L0 */
+    public final float mo1701L0() {
+        return -1.0f;
+    }
+
+    @Override // p000.fj0
+    /* renamed from: M0 */
+    public final float mo1702M0() {
+        return -1.0f;
+    }
+
+    @Override // p000.fj0
+    /* renamed from: R1 */
+    public final int mo1703R1() {
+        return this.f3398a.mo1703R1();
+    }
+
+    @Override // p000.fj0
+    /* renamed from: k */
+    public final int mo1704k() {
+        int mo1704k = this.f3398a.mo1704k();
+        float f = ChatActivityEnterView.f52557s9;
+        if (f <= 0.0f) {
+            return mo1704k;
+        }
+        return jk2.m13434f(Math.min(1.0f, f), mo1704k, this.f3399b ? -394624370 : -253104912);
+    }
+
+    @Override // p000.fj0
+    /* renamed from: k0 */
+    public final int mo1705k0() {
+        return this.f3398a.mo1705k0();
+    }
+
+    @Override // p000.fj0
+    /* renamed from: w1 */
+    public final float mo1706w1() {
+        return this.f3398a.mo1706w1();
+    }
+
+    @Override // p000.fj0
+    /* renamed from: x1 */
+    public final int mo1707x1() {
+        return this.f3398a.mo1707x1();
     }
 }

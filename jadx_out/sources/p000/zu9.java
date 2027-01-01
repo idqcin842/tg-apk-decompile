@@ -1,34 +1,61 @@
 package p000;
 
-import androidx.recyclerview.widget.RecyclerView;
+import android.view.KeyEvent;
+import android.view.View;
+import android.widget.TextView;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class zu9 extends z49 {
+public final class zu9 implements TextView.OnEditorActionListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f91465a;
+    public final /* synthetic */ yu9 f94321a;
 
     /* renamed from: b */
-    public final /* synthetic */ ek0 f91466b;
+    public final /* synthetic */ int f94322b;
 
-    public /* synthetic */ zu9(ek0 ek0Var, byte b) {
-        this.f91465a = b;
-        this.f91466b = ek0Var;
+    /* renamed from: c */
+    public final /* synthetic */ TLRPC.Reaction f94323c;
+
+    /* renamed from: d */
+    public final /* synthetic */ DialogC1643ve[] f94324d;
+
+    /* renamed from: e */
+    public final /* synthetic */ View f94325e;
+
+    public zu9(yu9 yu9Var, int i, TLRPC.Reaction reaction, DialogC1643ve[] dialogC1643veArr, View view) {
+        this.f94321a = yu9Var;
+        this.f94322b = i;
+        this.f94323c = reaction;
+        this.f94324d = dialogC1643veArr;
+        this.f94325e = view;
     }
 
-    @Override // p000.z49
-    /* renamed from: b */
-    public final void mo1931b(RecyclerView recyclerView, int i, int i2) {
-        byte b = this.f91465a;
-        ek0 ek0Var = this.f91466b;
-        switch (b) {
-            case 0:
-                ((ne3) ek0Var.f15667c).m16308T();
-                break;
-            default:
-                ((ne3) ek0Var.f15667c).m16308T();
-                break;
+    @Override // android.widget.TextView.OnEditorActionListener
+    public final boolean onEditorAction(TextView textView, int i, KeyEvent keyEvent) {
+        if (i != 6) {
+            return false;
         }
+        yu9 yu9Var = this.f94321a;
+        String obj = yu9Var.getText().toString();
+        if (obj.length() > 12) {
+            AbstractC0361gm.m8760E3(yu9Var);
+            return true;
+        }
+        ra7.m25539w1(this.f94322b).m25565D4(m39.m16104e(this.f94323c), obj);
+        DialogC1643ve[] dialogC1643veArr = this.f94324d;
+        DialogC1643ve dialogC1643ve = dialogC1643veArr[0];
+        if (dialogC1643ve != null) {
+            dialogC1643ve.dismiss();
+        }
+        if (dialogC1643veArr[0] == dv9.f13467L) {
+            dv9.f13467L = null;
+        }
+        View view = this.f94325e;
+        if (view != null) {
+            view.requestFocus();
+        }
+        return true;
     }
 }

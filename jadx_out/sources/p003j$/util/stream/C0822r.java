@@ -6,32 +6,32 @@ import java.util.function.BinaryOperator;
 import java.util.function.Function;
 import p003j$.util.function.BiFunction$CC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.stream.r */
 /* loaded from: classes4.dex */
 public final /* synthetic */ class C0822r implements BinaryOperator {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f32529a;
+    public final /* synthetic */ byte f32551a;
 
     /* renamed from: b */
-    public final /* synthetic */ BiConsumer f32530b;
+    public final /* synthetic */ BiConsumer f32552b;
 
     public /* synthetic */ C0822r(BiConsumer biConsumer, byte b) {
-        this.f32529a = b;
-        this.f32530b = biConsumer;
+        this.f32551a = b;
+        this.f32552b = biConsumer;
     }
 
     public final /* synthetic */ BiFunction andThen(Function function) {
-        switch (this.f32529a) {
+        switch (this.f32551a) {
         }
         return BiFunction$CC.$default$andThen(this, function);
     }
 
     @Override // java.util.function.BiFunction
     public final Object apply(Object obj, Object obj2) {
-        byte b = this.f32529a;
-        BiConsumer biConsumer = this.f32530b;
+        byte b = this.f32551a;
+        BiConsumer biConsumer = this.f32552b;
         switch (b) {
             case 0:
                 biConsumer.accept(obj, obj2);

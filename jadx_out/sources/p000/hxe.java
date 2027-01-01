@@ -1,30 +1,37 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public interface hxe {
+public final /* synthetic */ class hxe implements uwe {
+
     /* renamed from: a */
-    boolean mo1942a(Object obj);
+    public final /* synthetic */ byte f28485a;
 
     /* renamed from: b */
-    void mo1943b(Object obj);
+    public final /* synthetic */ InputSerializedData f28486b;
 
-    /* renamed from: c */
-    void mo1944c(Object obj, t49 t49Var);
+    public /* synthetic */ hxe(InputSerializedData inputSerializedData, byte b) {
+        this.f28485a = b;
+        this.f28486b = inputSerializedData;
+    }
 
-    /* renamed from: d */
-    void mo1945d(Object obj, byte[] bArr, int i, int i2, wbd wbdVar);
-
-    /* renamed from: e */
-    void mo1946e(aoe aoeVar, aoe aoeVar2);
-
-    /* renamed from: f */
-    boolean mo1947f(aoe aoeVar, aoe aoeVar2);
-
-    /* renamed from: g */
-    int mo1948g(aoe aoeVar);
-
-    Object zza();
-
-    int zzb(Object obj);
+    @Override // p000.uwe
+    /* renamed from: a */
+    public final Object mo5010a(Object obj) {
+        byte b = this.f28485a;
+        InputSerializedData inputSerializedData = this.f28486b;
+        boolean booleanValue = ((Boolean) obj).booleanValue();
+        switch (b) {
+            case 0:
+                return Long.valueOf(inputSerializedData.readInt64(booleanValue));
+            case 1:
+                return Integer.valueOf(inputSerializedData.readInt32(booleanValue));
+            case 2:
+                return inputSerializedData.readString(booleanValue);
+            default:
+                return inputSerializedData.readByteArray(booleanValue);
+        }
+    }
 }

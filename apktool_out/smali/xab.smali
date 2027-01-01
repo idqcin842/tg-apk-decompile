@@ -1,27 +1,16 @@
-.class public Lxab;
-.super Li53;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public interface abstract Lxab;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/io/Closeable;
+.implements Lw16;
+.implements Lrt7;
 
 
-# instance fields
-.field public r:J
-
-
-# direct methods
-.method public constructor <init>()V
-    .locals 2
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    const/4 v1, 0x0
-
-    .line 3
-    invoke-direct {p0, v0, v1}, Li53;-><init>(II)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
+# virtual methods
+.method public abstract close()V
+    .annotation runtime Lsr7;
+        value = .enum Ln16;->ON_DESTROY:Ln16;
+    .end annotation
 .end method

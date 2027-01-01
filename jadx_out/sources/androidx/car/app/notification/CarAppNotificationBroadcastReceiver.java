@@ -9,15 +9,15 @@ import android.os.IBinder;
 import android.util.Log;
 import androidx.car.app.IStartCarApp;
 import androidx.car.app.utils.AbstractC0060e;
-import p000.w01;
+import p000.m11;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class CarAppNotificationBroadcastReceiver extends BroadcastReceiver {
 
     /* renamed from: a */
-    public static final /* synthetic */ int f2760a = 0;
+    public static final /* synthetic */ int f2436a = 0;
 
     @Override // android.content.BroadcastReceiver
     public final void onReceive(Context context, Intent intent) {
@@ -37,7 +37,7 @@ public class CarAppNotificationBroadcastReceiver extends BroadcastReceiver {
         } else {
             IStartCarApp asInterface = IStartCarApp.Stub.asInterface(iBinder);
             Objects.requireNonNull(asInterface);
-            AbstractC0060e.m1418d("startCarApp from notification", new w01(asInterface, intent, (byte) 3));
+            AbstractC0060e.m1153d("startCarApp from notification", new m11(asInterface, intent, (byte) 3));
         }
     }
 }

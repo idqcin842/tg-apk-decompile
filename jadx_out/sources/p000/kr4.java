@@ -1,48 +1,48 @@
 package p000;
 
+import android.content.Context;
+import android.view.View;
 import java.util.ArrayList;
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_stars;
+import java.util.List;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class kr4 implements o8c {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class kr4 extends View {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f37592a;
+    public int f38465a;
 
     /* renamed from: b */
-    public final /* synthetic */ v8c f37593b;
+    public final /* synthetic */ nr4 f38466b;
 
-    public /* synthetic */ kr4(v8c v8cVar, byte b) {
-        this.f37592a = b;
-        this.f37593b = v8cVar;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public kr4(nr4 nr4Var, Context context) {
+        super(context);
+        this.f38466b = nr4Var;
     }
 
-    @Override // p000.o8c
-    /* renamed from: a */
-    public final void mo1633a(Object obj, Object obj2) {
-        byte b = this.f37592a;
-        v8c v8cVar = this.f37593b;
-        switch (b) {
-            case 0:
-                TL_stars.starGiftUpgradeAttributes stargiftupgradeattributes = (TL_stars.starGiftUpgradeAttributes) obj;
-                if (stargiftupgradeattributes == null) {
-                    v8cVar.mo82a(null);
-                    break;
-                } else {
-                    v8cVar.mo82a(stargiftupgradeattributes.attributes);
-                    break;
-                }
-            default:
-                TLRPC.messages_FoundStickerSets messages_foundstickersets = (TLRPC.messages_FoundStickerSets) obj;
-                if (!(messages_foundstickersets instanceof TLRPC.TL_messages_foundStickerSets)) {
-                    v8cVar.mo82a(new ArrayList());
-                    break;
-                } else {
-                    v8cVar.mo82a(((TLRPC.TL_messages_foundStickerSets) messages_foundstickersets).sets);
-                    break;
-                }
+    @Override // android.view.View
+    public final void onMeasure(int i, int i2) {
+        int i3;
+        nr4 nr4Var = this.f38466b;
+        jz1 jz1Var = nr4Var.f47939e;
+        ArrayList arrayList = nr4Var.f47942f0;
+        int size = View.MeasureSpec.getSize(i);
+        int i4 = this.f38465a;
+        if (i4 != -1) {
+            setMeasuredDimension(size, i4);
+            return;
         }
+        if (nr4Var.f47946i0 == nr4.f47914p0) {
+            i3 = arrayList.size();
+        } else {
+            List list = nr4Var.f47947j0;
+            if (list != null) {
+                i3 = (nr4Var.f47945h0 ? arrayList.size() : 0) + list.size() + (nr4Var.f47943g0 ? 1 : 0);
+            } else {
+                i3 = 0;
+            }
+        }
+        setMeasuredDimension(size, Math.max(0, (AbstractC0361gm.f23080q.y - AbstractC0361gm.m8796M(62.0f)) - (((int) (((int) (size / jz1Var.f77632J)) * nr4Var.f47926S)) * ((int) Math.ceil(i3 / jz1Var.f77632J)))));
     }
 }

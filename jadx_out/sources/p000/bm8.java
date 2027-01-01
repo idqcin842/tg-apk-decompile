@@ -1,57 +1,38 @@
 package p000;
 
-import android.os.Handler;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class bm8 implements nz5 {
-
-    /* renamed from: r */
-    public static final bm8 f6162r = new bm8();
+public final class bm8 {
 
     /* renamed from: a */
-    public int f6163a;
+    public static final bm8 f5624a;
 
     /* renamed from: b */
-    public int f6164b;
-
-    /* renamed from: e */
-    public Handler f6167e;
+    public static final bm8 f5625b;
 
     /* renamed from: c */
-    public boolean f6165c = true;
+    public static final bm8 f5626c;
 
     /* renamed from: d */
-    public boolean f6166d = true;
+    public static final /* synthetic */ bm8[] f5627d;
 
-    /* renamed from: f */
-    public final pz5 f6168f = new pz5(this);
-
-    /* renamed from: h */
-    public final hc8 f6169h = new hc8(this, 9);
-
-    /* renamed from: n */
-    public final am8 f6170n = new am8(this, 0);
-
-    /* renamed from: a */
-    public final void m3013a() {
-        int i = this.f6164b + 1;
-        this.f6164b = i;
-        if (i == 1) {
-            if (this.f6165c) {
-                this.f6168f.m22352e(dz5.ON_RESUME);
-                this.f6165c = false;
-            } else {
-                Handler handler = this.f6167e;
-                handler.getClass();
-                handler.removeCallbacks(this.f6169h);
-            }
-        }
+    static {
+        bm8 bm8Var = new bm8("DEFAULT", 0);
+        f5624a = bm8Var;
+        bm8 bm8Var2 = new bm8("VERY_LOW", 1);
+        f5625b = bm8Var2;
+        bm8 bm8Var3 = new bm8("HIGHEST", 2);
+        f5626c = bm8Var3;
+        f5627d = new bm8[]{bm8Var, bm8Var2, bm8Var3};
     }
 
-    @Override // p000.nz5
-    /* renamed from: m */
-    public final pz5 mo3014m() {
-        return this.f6168f;
+    public static bm8 valueOf(String str) {
+        return (bm8) Enum.valueOf(bm8.class, str);
+    }
+
+    public static bm8[] values() {
+        return (bm8[]) f5627d.clone();
     }
 }

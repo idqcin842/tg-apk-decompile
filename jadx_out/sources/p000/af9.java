@@ -1,93 +1,58 @@
 package p000;
 
-import android.view.View;
-import java.util.ArrayList;
-import org.telegram.tgnet.TLRPC;
+import android.text.SpannableString;
+import android.text.TextUtils;
 import org.telegram.tgnet.p005tl.TL_iv;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class af9 implements qg9 {
+public final /* synthetic */ class af9 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ qw6 f1746a;
+    public final /* synthetic */ byte f1507a;
 
     /* renamed from: b */
-    public final /* synthetic */ sh0 f1747b;
+    public final /* synthetic */ ek9 f1508b;
 
-    /* renamed from: c */
-    public final /* synthetic */ of9 f1748c;
-
-    public af9(of9 of9Var, qw6 qw6Var, sh0 sh0Var) {
-        this.f1748c = of9Var;
-        this.f1746a = qw6Var;
-        this.f1747b = sh0Var;
+    public /* synthetic */ af9(ek9 ek9Var, byte b) {
+        this.f1507a = b;
+        this.f1508b = ek9Var;
     }
 
-    @Override // p000.qg9
-    /* renamed from: a */
-    public final void mo843a() {
-        qw6 qw6Var = this.f1746a;
-        qw6Var.f61286a = (byte) 3;
-        of9 of9Var = this.f1748c;
-        of9Var.f48829i4.remove(qw6Var);
-        ArrayList arrayList = of9Var.f48847u3;
-        int indexOf = arrayList.indexOf(this.f1747b);
-        if (indexOf >= 0) {
-            arrayList.remove(indexOf);
-            of9Var.f72326h3.mo21494O(true);
+    @Override // java.lang.Runnable
+    public final void run() {
+        switch (this.f1507a) {
+            case 0:
+                this.f1508b.m6154w();
+                break;
+            default:
+                ek9 ek9Var = this.f1508b;
+                ek9Var.f15680K = null;
+                si0 si0Var = ek9Var.f15709y;
+                if (si0Var != null) {
+                    TL_iv.PageBlock pageBlock = si0Var.f69504b;
+                    if ((pageBlock instanceof TL_iv.pageBlockPreformatted) && !TextUtils.isEmpty(((TL_iv.pageBlockPreformatted) pageBlock).language)) {
+                        String obj = ek9Var.f15702f.getText().toString();
+                        if (!obj.equals(ek9Var.f15681L)) {
+                            si0 si0Var2 = ek9Var.f15709y;
+                            String str = ((TL_iv.pageBlockPreformatted) si0Var2.f69504b).language;
+                            int i = ek9Var.f15682M + 1;
+                            ek9Var.f15682M = i;
+                            lm2 lm2Var = new lm2(ek9Var, i, si0Var2, obj, (byte) 6);
+                            im8 im8Var = wh2.f82885a;
+                            SpannableString spannableString = new SpannableString(obj);
+                            String m11945b = im8.m11945b(str);
+                            if (!m11945b.isEmpty() && spannableString.length() != 0) {
+                                wh2.f82885a.m11948e(spannableString.toString(), m11945b, new n62((Object) spannableString, (Object) lm2Var, (byte) 7));
+                                break;
+                            } else {
+                                AbstractC0361gm.m8909h3(new r72(lm2Var, spannableString, (byte) 20));
+                                break;
+                            }
+                        }
+                    }
+                }
+                break;
         }
-        of9Var.f48839q3.onContentChanged();
-    }
-
-    @Override // p000.qg9
-    /* renamed from: f */
-    public final void mo848f(TLRPC.Document document) {
-        qw6 qw6Var = this.f1746a;
-        qw6Var.f61293h = document;
-        qw6Var.f61294i = document;
-        qw6Var.f61286a = (byte) 2;
-        TL_iv.PageBlock pageBlock = this.f1747b.f66687b;
-        if (pageBlock instanceof TL_iv.pageBlockAudio) {
-            ((TL_iv.pageBlockAudio) pageBlock).audio_id = document.f50268id;
-        }
-        of9 of9Var = this.f1748c;
-        of9Var.f48829i4.remove(qw6Var);
-        of9Var.f72326h3.mo21494O(false);
-        of9Var.f48839q3.onContentChanged();
-    }
-
-    @Override // p000.qg9
-    /* renamed from: g */
-    public final void mo849g(float f) {
-        this.f1746a.f61291f = f;
-        sh0 sh0Var = this.f1747b;
-        of9 of9Var = this.f1748c;
-        View m26376J1 = of9Var.m26376J1(sh0Var);
-        if (m26376J1 instanceof ac9) {
-            ((ac9) m26376J1).m781o(false);
-            m26376J1.invalidate();
-        }
-        of9Var.f48839q3.onContentChanged();
-    }
-
-    @Override // p000.qg9
-    /* renamed from: c */
-    public final void mo845c(TLRPC.Photo photo) {
-    }
-
-    @Override // p000.qg9
-    /* renamed from: d */
-    public final void mo846d(TLRPC.Document document) {
-    }
-
-    @Override // p000.qg9
-    /* renamed from: e */
-    public final void mo847e(TLRPC.Document document) {
-    }
-
-    @Override // p000.qg9
-    /* renamed from: b */
-    public final void mo844b(int i, int i2) {
     }
 }

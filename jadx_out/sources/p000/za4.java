@@ -1,141 +1,76 @@
 package p000;
 
-import android.view.View;
-import android.view.ViewGroup;
-import java.util.ArrayList;
+import java.nio.ByteBuffer;
+import java.util.Iterator;
+import java.util.LinkedList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class za4 extends AbstractC0938ja {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class za4 extends AbstractC1667w1 {
 
     /* renamed from: d */
-    public final /* synthetic */ ab4 f89702d;
+    public static final /* synthetic */ ld4 f92907d;
 
-    public za4(ab4 ab4Var) {
-        this.f89702d = ab4Var;
-    }
+    /* renamed from: e */
+    public static final /* synthetic */ ld4 f92908e;
 
-    @Override // p000.g49
-    /* renamed from: D */
-    public final boolean mo407D(j59 j59Var) {
-        int i = j59Var.f33193f;
-        return i == 8 || i == 7;
-    }
+    /* renamed from: a */
+    public String f92909a;
 
-    /* renamed from: F */
-    public final m49 m32237F() {
-        return this.f89702d.f43465j1.getAdapter();
-    }
-
-    @Override // p000.m49
     /* renamed from: b */
-    public final int mo408b() {
-        return this.f89702d.f1295V1.size();
+    public long f92910b;
+
+    /* renamed from: c */
+    public LinkedList f92911c;
+
+    static {
+        p54 p54Var = new p54(za4.class, "FileTypeBox.java");
+        f92907d = p54Var.m22410e(p54Var.m22409d("getMajorBrand", "com.coremedia.iso.boxes.FileTypeBox", "", "", "java.lang.String"));
+        p54Var.m22410e(p54Var.m22409d("setMajorBrand", "com.coremedia.iso.boxes.FileTypeBox", "java.lang.String", "majorBrand", "void"));
+        p54Var.m22410e(p54Var.m22409d("setMinorVersion", "com.coremedia.iso.boxes.FileTypeBox", "long", "minorVersion", "void"));
+        f92908e = p54Var.m22410e(p54Var.m22409d("getMinorVersion", "com.coremedia.iso.boxes.FileTypeBox", "", "", "long"));
+        p54Var.m22410e(p54Var.m22409d("getCompatibleBrands", "com.coremedia.iso.boxes.FileTypeBox", "", "", "java.util.List"));
+        p54Var.m22410e(p54Var.m22409d("setCompatibleBrands", "com.coremedia.iso.boxes.FileTypeBox", "java.util.List", "compatibleBrands", "void"));
     }
 
-    @Override // p000.m49
-    /* renamed from: d */
-    public final int mo409d(int i) {
-        return ((eb4) this.f89702d.f1295V1.get(i)).f29495a;
-    }
-
-    @Override // p000.m49
-    /* renamed from: f */
-    public final void mo2207f() {
-        m32237F().mo2207f();
-    }
-
-    @Override // p000.m49
-    /* renamed from: g */
-    public final void mo6828g(int i) {
-        m32237F().mo6828g(i + 1);
-    }
-
-    @Override // p000.m49
-    /* renamed from: j */
-    public final void mo6830j(int i, int i2) {
-        m32237F().mo6830j(i + 1, i2);
-    }
-
-    @Override // p000.m49
-    /* renamed from: m */
-    public final void mo6831m(int i, int i2) {
-        m32237F().mo6831m(i + 1, i2);
-    }
-
-    @Override // p000.m49
-    /* renamed from: n */
-    public final void mo15306n(int i, int i2, Object obj) {
-        m32237F().mo15306n(i + 1, i2, obj);
-    }
-
-    @Override // p000.m49
-    /* renamed from: p */
-    public final void mo6832p(int i, int i2) {
-        m32237F().mo6832p(i + 1, i2);
-    }
-
-    @Override // p000.m49
-    /* renamed from: q */
-    public final void mo6833q(int i, int i2) {
-        m32237F().mo6833q(i + 1, i2);
-    }
-
-    @Override // p000.m49
-    /* renamed from: t */
-    public final void mo410t(j59 j59Var, int i) {
-        int i2;
-        int i3 = j59Var.f33193f;
-        View view = j59Var.f33188a;
-        ArrayList arrayList = this.f89702d.f1295V1;
-        eb4 eb4Var = (eb4) arrayList.get(i);
-        int i4 = i + 1;
-        boolean z = (i4 >= arrayList.size() || (i2 = ((eb4) arrayList.get(i4)).f29495a) == 3 || i2 == 6) ? false : true;
-        if (i3 == 7) {
-            ((ib4) view).m11623e(eb4Var.f15109m, z);
-            return;
-        }
-        if (i3 == 6 || i3 == 3) {
-            qhb qhbVar = (qhb) view;
-            if (i3 == 6) {
-                qhbVar.setFixedSize(0);
-                qhbVar.setText(eb4Var.f15100d);
-                return;
-            } else {
-                qhbVar.setFixedSize(12);
-                qhbVar.setText("");
-                return;
-            }
-        }
-        if (i3 == 0 || i3 != 8) {
-            return;
-        }
-        wa4 wa4Var = (wa4) view;
-        wa4Var.f79983a.setText(s76.m24195M0(2131751672, null));
-        if (wa4Var.f79985c != z) {
-            wa4Var.f79985c = z;
-            wa4Var.setWillNotDraw(!z);
+    @Override // p000.AbstractC1667w1
+    public final void _parseDetails(ByteBuffer byteBuffer) {
+        this.f92909a = dbh.m4755b(byteBuffer);
+        this.f92910b = dbh.m4760g(byteBuffer);
+        int remaining = byteBuffer.remaining() / 4;
+        this.f92911c = new LinkedList();
+        for (int i = 0; i < remaining; i++) {
+            this.f92911c.add(dbh.m4755b(byteBuffer));
         }
     }
 
-    @Override // p000.m49
-    /* renamed from: x */
-    public final j59 mo411x(ViewGroup viewGroup, int i) {
-        View qhbVar;
-        ab4 ab4Var = this.f89702d;
-        if (i == 8) {
-            qhbVar = new wa4(ab4Var.getContext());
-            elb.m6707h(gkb.f23836h5, null, qhbVar);
-        } else if (i == 7) {
-            ya4 ya4Var = new ya4(this, ab4Var.getContext(), ab4Var.f40343a, ab4Var.f1289P1.f33474a);
-            elb.m6707h(gkb.f23836h5, null, ya4Var);
-            qhbVar = ya4Var;
-        } else if (i == 6 || i == 3) {
-            qhbVar = new qhb(ab4Var.getContext());
-            elb.m6707h(gkb.f23670a7, null, qhbVar);
-        } else {
-            qhbVar = new C0389hd(ab4Var, ab4Var.getContext());
+    @Override // p000.AbstractC1667w1
+    public final void getContent(ByteBuffer byteBuffer) {
+        byteBuffer.put(qs5.m25050e(this.f92909a));
+        byteBuffer.putInt((int) this.f92910b);
+        Iterator it = this.f92911c.iterator();
+        while (it.hasNext()) {
+            byteBuffer.put(qs5.m25050e((String) it.next()));
         }
-        return new r39(qhbVar);
+    }
+
+    @Override // p000.AbstractC1667w1
+    public final long getContentSize() {
+        return (this.f92911c.size() << 2) + 8;
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("FileTypeBox[majorBrand=");
+        tc1.m27708q(p54.m22407b(f92907d, this, this));
+        sb.append(this.f92909a);
+        sb.append(";minorVersion=");
+        tc1.m27708q(p54.m22407b(f92908e, this, this));
+        sb.append(this.f92910b);
+        for (String str : this.f92911c) {
+            sb.append(";compatibleBrand=");
+            sb.append(str);
+        }
+        sb.append("]");
+        return sb.toString();
     }
 }

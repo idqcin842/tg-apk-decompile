@@ -1,1288 +1,1511 @@
 .class public final Leb8;
-.super Landroid/widget/FrameLayout;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Lzt2;
 
 
 # instance fields
-.field public a:F
+.field public final synthetic a:Ljava/lang/String;
 
-.field public b:Z
+.field public final synthetic b:Lrye;
 
-.field public c:Z
+.field public final synthetic c:Lgm6;
 
-.field public d:Z
+.field public final synthetic d:Z
 
-.field public e:I
+.field public final synthetic e:I
 
-.field public f:I
+.field public final synthetic f:I
 
-.field public h:I
+.field public final synthetic h:Z
 
-.field public final n:Ljg4;
-
-.field public final r:Ldma;
-
-.field public final synthetic s:Lorg/telegram/ui/PhotoViewer;
+.field public final synthetic n:Lorg/telegram/ui/PhotoViewer;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Lorg/telegram/ui/PhotoViewer;)V
-    .locals 2
+.method public constructor <init>(Lorg/telegram/ui/PhotoViewer;Ljava/lang/String;Lrye;Lgm6;ZIIZ)V
+    .locals 0
 
     .line 1
-    iput-object p2, p0, Leb8;->s:Lorg/telegram/ui/PhotoViewer;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0, p1}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
-
     .line 4
+    iput-object p1, p0, Leb8;->n:Lorg/telegram/ui/PhotoViewer;
+
     .line 5
     .line 6
-    const/high16 p1, 0x3f800000    # 1.0f
+    iput-object p2, p0, Leb8;->a:Ljava/lang/String;
 
     .line 7
     .line 8
-    iput p1, p0, Leb8;->a:F
+    iput-object p3, p0, Leb8;->b:Lrye;
 
     .line 9
     .line 10
-    const/4 p2, 0x1
+    iput-object p4, p0, Leb8;->c:Lgm6;
 
     .line 11
-    iput-boolean p2, p0, Leb8;->c:Z
-
     .line 12
+    iput-boolean p5, p0, Leb8;->d:Z
+
     .line 13
-    new-instance p2, Ljg4;
-
     .line 14
-    .line 15
-    const/4 v0, 0x0
+    iput p6, p0, Leb8;->e:I
 
+    .line 15
     .line 16
-    invoke-direct {p2, v0}, Ljg4;-><init>(F)V
+    iput p7, p0, Leb8;->f:I
 
     .line 17
     .line 18
+    iput-boolean p8, p0, Leb8;->h:Z
+
     .line 19
-    iput-object p2, p0, Leb8;->n:Ljg4;
-
     .line 20
-    .line 21
-    new-instance v1, Ldma;
-
-    .line 22
-    .line 23
-    invoke-direct {v1, p2}, Ldma;-><init>(Ljg4;)V
-
-    .line 24
-    .line 25
-    .line 26
-    const p2, 0x443b8000    # 750.0f
-
-    .line 27
-    .line 28
-    .line 29
-    invoke-static {v0, p2, p1}, Lgc1;->l(FFF)Lema;
-
-    .line 30
-    .line 31
-    .line 32
-    move-result-object p1
-
-    .line 33
-    iput-object p1, v1, Ldma;->m:Lema;
-
-    .line 34
-    .line 35
-    new-instance p1, Lh20;
-
-    .line 36
-    .line 37
-    const/16 p2, 0xc
-
-    .line 38
-    .line 39
-    invoke-direct {p1, p0, p2}, Lh20;-><init>(Ljava/lang/Object;B)V
-
-    .line 40
-    .line 41
-    .line 42
-    invoke-virtual {v1, p1}, Ldma;->b(Lao3;)V
-
-    .line 43
-    .line 44
-    .line 45
-    iput-object v1, p0, Leb8;->r:Ldma;
-
-    .line 46
-    .line 47
-    const/4 p1, 0x0
-
-    .line 48
-    invoke-virtual {p0, p1}, Landroid/view/View;->setWillNotDraw(Z)V
-
-    .line 49
-    .line 50
-    .line 51
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(F)V
-    .locals 3
+.method public final A(Ljava/lang/String;)V
+    .locals 17
 
     .line 1
-    iget-object v0, p0, Leb8;->s:Lorg/telegram/ui/PhotoViewer;
+    move-object/from16 v0, p0
 
     .line 2
     .line 3
-    iget-object v1, v0, Lorg/telegram/ui/PhotoViewer;->o3:Loia;
+    const/4 v1, 0x1
 
     .line 4
-    .line 5
-    invoke-virtual {v1, p1}, Landroid/view/View;->setAlpha(F)V
+    iget-object v2, v0, Leb8;->n:Lorg/telegram/ui/PhotoViewer;
 
+    .line 5
     .line 6
+    iput-boolean v1, v2, Lorg/telegram/ui/PhotoViewer;->G7:Z
+
     .line 7
     .line 8
-    iget-object v1, v0, Lorg/telegram/ui/PhotoViewer;->p3:Landroid/widget/ImageView;
+    invoke-virtual {v0}, Leb8;->c()V
 
     .line 9
     .line 10
-    invoke-virtual {v1, p1}, Landroid/view/View;->setAlpha(F)V
-
     .line 11
+    iget-object v3, v2, Lorg/telegram/ui/PhotoViewer;->r5:Le0b;
+
     .line 12
     .line 13
-    iget-boolean v1, p0, Leb8;->b:Z
+    invoke-virtual {v2}, Lorg/telegram/ui/PhotoViewer;->u0()Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 14
     .line 15
-    const/high16 v2, 0x3f800000    # 1.0f
-
     .line 16
+    move-result-object v13
+
     .line 17
-    if-eqz v1, :cond_1
+    iget-object v1, v0, Leb8;->c:Lgm6;
 
     .line 18
     .line 19
-    iget-object p0, v0, Lorg/telegram/ui/PhotoViewer;->o3:Loia;
+    iget-object v14, v1, Lam6;->c:Ljava/lang/String;
 
     .line 20
     .line 21
-    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
+    const/4 v15, 0x0
 
     .line 22
+    iget-object v1, v2, Lorg/telegram/ui/PhotoViewer;->H7:Ld;
+
     .line 23
     .line 24
-    move-result v1
+    iget-object v4, v0, Leb8;->a:Ljava/lang/String;
 
     .line 25
-    int-to-float v1, v1
-
     .line 26
-    invoke-virtual {p0, v1}, Landroid/view/View;->setPivotX(F)V
+    iget-object v5, v0, Leb8;->b:Lrye;
 
     .line 27
     .line 28
-    .line 29
-    iget-object p0, v0, Lorg/telegram/ui/PhotoViewer;->o3:Loia;
-
-    .line 30
-    .line 31
-    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
-
-    .line 32
-    .line 33
-    .line 34
-    move-result v1
-
-    .line 35
-    int-to-float v1, v1
-
-    .line 36
-    invoke-virtual {p0, v1}, Landroid/view/View;->setPivotY(F)V
-
-    .line 37
-    .line 38
-    .line 39
-    iget-object p0, v0, Lorg/telegram/ui/PhotoViewer;->o3:Loia;
-
-    .line 40
-    .line 41
-    sub-float p1, v2, p1
-
-    .line 42
-    .line 43
-    const v1, 0x3dcccccd    # 0.1f
-
-    .line 44
-    .line 45
-    .line 46
-    mul-float/2addr v1, p1
-
-    .line 47
-    sub-float/2addr v2, v1
-
-    .line 48
-    invoke-virtual {p0, v2}, Landroid/view/View;->setScaleX(F)V
-
-    .line 49
-    .line 50
-    .line 51
-    iget-object p0, v0, Lorg/telegram/ui/PhotoViewer;->o3:Loia;
-
-    .line 52
-    .line 53
-    invoke-virtual {p0, v2}, Landroid/view/View;->setScaleY(F)V
-
-    .line 54
-    .line 55
-    .line 56
-    iget-object p0, v0, Lorg/telegram/ui/PhotoViewer;->q3:Lxbc;
-
-    .line 57
-    .line 58
-    iget v0, p0, Lxbc;->y:F
-
-    .line 59
-    .line 60
-    cmpl-float v0, v0, p1
-
-    .line 61
-    .line 62
-    if-eqz v0, :cond_0
-
-    .line 63
-    .line 64
-    iput p1, p0, Lxbc;->y:F
-
-    .line 65
-    .line 66
-    iget-object p0, p0, Lxbc;->v:Landroid/view/View;
-
-    .line 67
-    .line 68
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
-    .line 69
-    .line 70
-    .line 71
-    :cond_0
-    return-void
-
-    .line 72
-    :cond_1
-    iget-boolean v1, p0, Leb8;->c:Z
-
-    .line 73
-    .line 74
-    if-eqz v1, :cond_2
-
-    .line 75
-    .line 76
-    const/high16 v1, 0x41c00000    # 24.0f
-
-    .line 77
-    .line 78
-    invoke-static {v1}, Lnl;->O(F)F
-
-    .line 79
-    .line 80
-    .line 81
-    move-result v1
-
-    .line 82
-    sub-float/2addr v2, p1
-
-    .line 83
-    mul-float/2addr v2, v1
-
-    .line 84
-    invoke-virtual {p0, v2}, Landroid/view/View;->setTranslationY(F)V
-
-    .line 85
-    .line 86
-    .line 87
-    :cond_2
-    iget-object p0, v0, Lorg/telegram/ui/PhotoViewer;->r3:Lrb;
-
-    .line 88
-    .line 89
-    invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
-
-    .line 90
-    .line 91
-    .line 92
-    return-void
-.end method
-
-.method public final b(F)V
-    .locals 1
-
-    .line 1
-    iget v0, p0, Leb8;->a:F
-
-    .line 2
-    .line 3
-    cmpl-float v0, v0, p1
-
-    .line 4
-    .line 5
-    if-eqz v0, :cond_0
-
-    .line 6
-    .line 7
-    iput p1, p0, Leb8;->a:F
-
-    .line 8
-    .line 9
-    invoke-virtual {p0, p1}, Leb8;->a(F)V
-
-    .line 10
-    .line 11
-    .line 12
-    :cond_0
-    return-void
-.end method
-
-.method public final c(Z)V
-    .locals 3
-
-    .line 1
-    iget-boolean v0, p0, Leb8;->b:Z
-
-    .line 2
-    .line 3
-    if-eq v0, p1, :cond_2
-
-    .line 4
-    .line 5
-    iput-boolean p1, p0, Leb8;->b:Z
-
-    .line 6
-    .line 7
-    const/4 v0, 0x0
-
-    .line 8
-    const/high16 v1, 0x3f800000    # 1.0f
-
-    .line 9
-    .line 10
-    iget-object v2, p0, Leb8;->s:Lorg/telegram/ui/PhotoViewer;
-
-    .line 11
-    .line 12
-    if-eqz p1, :cond_0
-
-    .line 13
-    .line 14
-    invoke-virtual {p0, v0}, Landroid/view/View;->setTranslationY(F)V
-
-    .line 15
-    .line 16
-    .line 17
-    iget-object p1, v2, Lorg/telegram/ui/PhotoViewer;->r3:Lrb;
-
-    .line 18
-    .line 19
-    invoke-virtual {p1, v1}, Landroid/view/View;->setAlpha(F)V
-
-    .line 20
-    .line 21
-    .line 22
-    goto :goto_0
-
-    .line 23
-    :cond_0
-    iget-object p1, v2, Lorg/telegram/ui/PhotoViewer;->o3:Loia;
-
-    .line 24
-    .line 25
-    invoke-virtual {p1, v1}, Landroid/view/View;->setScaleX(F)V
-
-    .line 26
-    .line 27
-    .line 28
-    iget-object p1, v2, Lorg/telegram/ui/PhotoViewer;->o3:Loia;
+    const/4 v7, 0x0
 
     .line 29
+    const/4 v8, 0x0
+
     .line 30
-    invoke-virtual {p1, v1}, Landroid/view/View;->setScaleY(F)V
+    const-wide/16 v9, 0x0
 
     .line 31
     .line 32
+    const/4 v11, 0x0
+
     .line 33
-    iget-object p1, v2, Lorg/telegram/ui/PhotoViewer;->q3:Lxbc;
+    const/4 v12, 0x0
 
     .line 34
+    move-object/from16 v6, p1
+
     .line 35
-    iget v1, p1, Lxbc;->y:F
-
     .line 36
+    move-object/from16 v16, v1
+
     .line 37
-    cmpl-float v1, v1, v0
-
     .line 38
-    .line 39
-    if-eqz v1, :cond_1
+    invoke-virtual/range {v3 .. v16}, Le0b;->p(Ljava/lang/String;Lrye;Ljava/lang/String;Ljava/lang/CharSequence;ZJLorg/telegram/tgnet/TLRPC$StickerSet;Lorg/telegram/tgnet/TLRPC$Document;Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/String;Lft1;Ld;)V
 
+    .line 39
     .line 40
     .line 41
-    iput v0, p1, Lxbc;->y:F
-
-    .line 42
-    .line 43
-    iget-object p1, p1, Lxbc;->v:Landroid/view/View;
-
-    .line 44
-    .line 45
-    invoke-virtual {p1}, Landroid/view/View;->invalidate()V
-
-    .line 46
-    .line 47
-    .line 48
-    :cond_1
-    :goto_0
-    iget p1, p0, Leb8;->a:F
-
-    .line 49
-    .line 50
-    invoke-virtual {p0, p1}, Leb8;->a(F)V
-
-    .line 51
-    .line 52
-    .line 53
-    :cond_2
     return-void
 .end method
 
-.method public final onDetachedFromWindow()V
-    .locals 2
-
-    .line 1
-    invoke-super {p0}, Landroid/widget/FrameLayout;->onDetachedFromWindow()V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object v0, p0, Leb8;->n:Ljg4;
-
-    .line 5
-    .line 6
-    const/4 v1, 0x0
-
-    .line 7
-    iput v1, v0, Ljg4;->a:F
-
-    .line 8
-    .line 9
-    const/4 v0, 0x0
-
-    .line 10
-    iput v0, p0, Leb8;->h:I
-
-    .line 11
-    .line 12
-    return-void
-.end method
-
-.method public final onLayout(ZIIII)V
+.method public final A0(Lorg/telegram/tgnet/TLRPC$Document;)Z
     .locals 0
 
     .line 1
-    invoke-super/range {p0 .. p5}, Landroid/widget/FrameLayout;->onLayout(ZIIII)V
+    const/4 p0, 0x0
 
     .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Leb8;->s:Lorg/telegram/ui/PhotoViewer;
+    return p0
+.end method
 
-    .line 5
-    .line 6
-    iget-object p1, p0, Lorg/telegram/ui/PhotoViewer;->G2:Lobc;
+.method public final D0(Lorg/telegram/tgnet/TLRPC$Document;)V
+    .locals 0
 
-    .line 7
-    .line 8
-    if-eqz p1, :cond_0
-
-    .line 9
-    .line 10
-    invoke-virtual {p1}, Lobc;->S()J
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-wide p1
-
-    .line 14
-    long-to-float p1, p1
-
-    .line 15
-    iget-object p2, p0, Lorg/telegram/ui/PhotoViewer;->G2:Lobc;
-
-    .line 16
-    .line 17
-    invoke-virtual {p2}, Lobc;->U()J
-
-    .line 18
-    .line 19
-    .line 20
-    move-result-wide p2
-
-    .line 21
-    long-to-float p2, p2
-
-    .line 22
-    div-float/2addr p1, p2
-
-    .line 23
-    goto :goto_0
-
-    .line 24
-    :cond_0
-    const/4 p1, 0x0
-
-    .line 25
-    :goto_0
-    iget-boolean p2, p0, Lorg/telegram/ui/PhotoViewer;->W2:Z
-
-    .line 26
-    .line 27
-    if-eqz p2, :cond_1
-
-    .line 28
-    .line 29
-    iget-object p2, p0, Lorg/telegram/ui/PhotoViewer;->q3:Lxbc;
-
-    .line 30
-    .line 31
-    const/4 p3, 0x0
-
-    .line 32
-    invoke-virtual {p2, p3, p1}, Lxbc;->h(ZF)V
-
-    .line 33
-    .line 34
-    .line 35
-    :cond_1
-    iget-object p0, p0, Lorg/telegram/ui/PhotoViewer;->Y7:Le98;
-
-    .line 36
-    .line 37
-    invoke-virtual {p0, p1}, Lrcc;->setProgress(F)V
-
-    .line 38
-    .line 39
-    .line 40
+    .line 1
     return-void
 .end method
 
-.method public final onMeasure(II)V
-    .locals 12
+.method public final E1(Lorg/telegram/tgnet/TLRPC$Document;)Ljava/lang/Boolean;
+    .locals 0
 
     .line 1
-    const/4 v0, 0x1
+    const/4 p0, 0x0
 
     .line 2
-    iput-boolean v0, p0, Leb8;->d:Z
+    return-object p0
+.end method
 
+.method public final G(Lorg/telegram/tgnet/TLRPC$Document;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final G0(Z)Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return-object p0
+.end method
+
+.method public final I()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x1
+
+    .line 2
+    return p0
+.end method
+
+.method public final J0(Lorg/telegram/tgnet/TLRPC$Document;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final J1()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x1
+
+    .line 2
+    return p0
+.end method
+
+.method public final L0()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final M(Lorg/telegram/tgnet/TLRPC$Document;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final M0(Landroid/view/ViewGroup;)Lht5;
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return-object p0
+.end method
+
+.method public final S()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final U()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final a()J
+    .locals 2
+
+    .line 1
+    iget-object p0, p0, Leb8;->n:Lorg/telegram/ui/PhotoViewer;
+
+    .line 2
+    .line 3
+    iget-wide v0, p0, Lorg/telegram/ui/PhotoViewer;->G5:J
+
+    .line 4
+    .line 5
+    return-wide v0
+.end method
+
+.method public final a1(Lz5a;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final b()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final b1(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final c()V
+    .locals 10
+
+    .line 1
+    invoke-static {}, Lbu2;->e()Lbu2;
+
+    .line 2
     .line 3
     .line 4
-    iget-object v1, p0, Leb8;->s:Lorg/telegram/ui/PhotoViewer;
+    move-result-object v0
 
     .line 5
+    iget-object v1, v0, Lbu2;->A:Lorg/telegram/messenger/ImageReceiver;
+
     .line 6
-    iget-object v2, v1, Lorg/telegram/ui/PhotoViewer;->o3:Loia;
-
     .line 7
-    .line 8
-    invoke-virtual {v2}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    iget-object v2, p0, Leb8;->c:Lgm6;
 
+    .line 8
     .line 9
+    iget-object v3, v2, Lam6;->c:Ljava/lang/String;
+
     .line 10
     .line 11
-    move-result-object v2
+    const/4 v4, 0x0
 
     .line 12
-    check-cast v2, Landroid/widget/FrameLayout$LayoutParams;
+    if-eqz v3, :cond_0
 
     .line 13
     .line 14
-    iget v3, p0, Leb8;->e:I
+    :try_start_0
+    new-instance v3, Ljava/io/File;
 
     .line 15
     .line 16
-    iget v4, p0, Leb8;->f:I
+    iget-object v5, v2, Lam6;->c:Ljava/lang/String;
 
     .line 17
     .line 18
-    iget-object v5, v1, Lorg/telegram/ui/PhotoViewer;->p3:Landroid/widget/ImageView;
+    invoke-direct {v3, v5}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
     .line 19
     .line 20
-    const/4 v6, 0x0
-
     .line 21
-    if-le v3, v4, :cond_1
+    invoke-virtual {v3}, Ljava/io/File;->delete()Z
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 22
     .line 23
-    invoke-virtual {v5}, Landroid/view/View;->getVisibility()I
-
     .line 24
+    goto :goto_0
+
     .line 25
+    :catch_0
+    move-exception v3
+
     .line 26
-    move-result v3
+    invoke-static {v3}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 27
-    if-eqz v3, :cond_0
-
     .line 28
     .line 29
-    iget-object v3, v1, Lorg/telegram/ui/PhotoViewer;->p3:Landroid/widget/ImageView;
+    :goto_0
+    iput-object v4, v2, Lam6;->c:Ljava/lang/String;
 
     .line 30
     .line 31
-    invoke-virtual {v3, v6}, Landroid/widget/ImageView;->setVisibility(I)V
+    :cond_0
+    sget-object v3, Landroid/graphics/Bitmap$Config;->ARGB_8888:Landroid/graphics/Bitmap$Config;
 
     .line 32
     .line 33
+    const/16 v5, 0x200
+
     .line 34
-    :cond_0
-    const/high16 v3, 0x42400000    # 48.0f
-
     .line 35
-    .line 36
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {v5, v5, v3}, Landroid/graphics/Bitmap;->createBitmap(IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
 
+    .line 36
     .line 37
     .line 38
+    move-result-object v3
+
     .line 39
-    move-result v3
+    new-instance v5, Landroid/graphics/Canvas;
 
     .line 40
-    const/high16 v4, 0x423c0000    # 47.0f
-
     .line 41
-    .line 42
-    invoke-static {v4}, Lnl;->M(F)I
+    invoke-direct {v5, v3}, Landroid/graphics/Canvas;-><init>(Landroid/graphics/Bitmap;)V
 
+    .line 42
     .line 43
     .line 44
-    .line 45
-    move-result v4
+    const/high16 v6, 0x3f800000    # 1.0f
 
+    .line 45
     .line 46
-    iput v4, v2, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
+    invoke-virtual {v1, v6}, Lorg/telegram/messenger/ImageReceiver;->setAlpha(F)V
 
     .line 47
     .line 48
-    goto :goto_0
-
     .line 49
-    :cond_1
-    invoke-virtual {v5}, Landroid/view/View;->getVisibility()I
+    invoke-virtual {v3}, Landroid/graphics/Bitmap;->getWidth()I
 
     .line 50
     .line 51
     .line 52
-    move-result v3
+    move-result v7
 
     .line 53
-    const/4 v4, 0x4
+    int-to-float v7, v7
 
     .line 54
-    if-eq v3, v4, :cond_2
+    invoke-virtual {v3}, Landroid/graphics/Bitmap;->getHeight()I
 
     .line 55
     .line 56
-    iget-object v3, v1, Lorg/telegram/ui/PhotoViewer;->p3:Landroid/widget/ImageView;
-
     .line 57
+    move-result v8
+
     .line 58
-    invoke-virtual {v3, v4}, Landroid/widget/ImageView;->setVisibility(I)V
+    int-to-float v8, v8
 
     .line 59
-    .line 60
-    .line 61
-    :cond_2
-    const/high16 v3, 0x41400000    # 12.0f
+    const/4 v9, 0x0
 
+    .line 60
+    invoke-virtual {v1, v9, v9, v7, v8}, Lorg/telegram/messenger/ImageReceiver;->g0(FFFF)V
+
+    .line 61
     .line 62
     .line 63
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-virtual {v1, v5}, Lorg/telegram/messenger/ImageReceiver;->g(Landroid/graphics/Canvas;)Z
 
     .line 64
     .line 65
     .line 66
-    move-result v3
+    iget-object v1, v0, Lbu2;->C:Llx7;
 
     .line 67
-    iput v3, v2, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
-
     .line 68
-    .line 69
-    move v3, v6
+    if-eqz v1, :cond_1
 
+    .line 69
     .line 70
-    :goto_0
-    iput-boolean v6, p0, Leb8;->d:Z
+    invoke-virtual {v5}, Landroid/graphics/Canvas;->save()I
 
     .line 71
     .line 72
-    invoke-super {p0, p1, p2}, Landroid/widget/FrameLayout;->onMeasure(II)V
-
     .line 73
+    invoke-virtual {v3}, Landroid/graphics/Bitmap;->getWidth()I
+
     .line 74
     .line 75
-    iget-object p1, v1, Lorg/telegram/ui/PhotoViewer;->G2:Lobc;
-
     .line 76
+    move-result v1
+
     .line 77
-    const-wide/16 v4, 0x0
+    int-to-float v1, v1
 
     .line 78
+    iget-object v7, v0, Lbu2;->C:Llx7;
+
     .line 79
-    if-eqz p1, :cond_3
-
     .line 80
-    .line 81
-    invoke-virtual {p1}, Lobc;->U()J
+    invoke-virtual {v7}, Landroid/view/View;->getWidth()I
 
+    .line 81
     .line 82
     .line 83
+    move-result v7
+
     .line 84
-    move-result-wide p1
+    int-to-float v7, v7
 
     .line 85
-    const-wide v7, -0x7fffffffffffffffL    # -4.9E-324
+    div-float/2addr v1, v7
 
     .line 86
+    invoke-virtual {v3}, Landroid/graphics/Bitmap;->getHeight()I
+
     .line 87
     .line 88
     .line 89
+    move-result v7
+
     .line 90
-    cmp-long v2, p1, v7
+    int-to-float v7, v7
 
     .line 91
+    iget-object v8, v0, Lbu2;->C:Llx7;
+
     .line 92
-    if-eqz v2, :cond_4
-
     .line 93
+    invoke-virtual {v8}, Landroid/view/View;->getHeight()I
+
     .line 94
-    move-wide v4, p1
-
     .line 95
-    goto :goto_1
-
     .line 96
-    :cond_3
-    iget-object p1, v1, Lorg/telegram/ui/PhotoViewer;->g0:Lha8;
+    move-result v8
 
     .line 97
+    int-to-float v8, v8
+
     .line 98
-    if-eqz p1, :cond_4
+    div-float/2addr v7, v8
 
     .line 99
-    .line 100
-    iget-boolean p2, p1, Lkb8;->y:Z
+    invoke-virtual {v5, v1, v7}, Landroid/graphics/Canvas;->scale(FF)V
 
+    .line 100
     .line 101
     .line 102
-    if-eqz p2, :cond_4
+    iget-object v1, v0, Lbu2;->C:Llx7;
 
     .line 103
     .line 104
-    invoke-virtual {p1}, Lkb8;->getVideoDuration()I
+    invoke-virtual {v1, v6}, Llx7;->setAlpha(F)V
 
     .line 105
     .line 106
     .line 107
-    move-result p1
+    new-instance v1, Landroid/graphics/Path;
 
     .line 108
-    int-to-long v4, p1
-
     .line 109
-    :cond_4
-    :goto_1
-    const-wide/16 p1, 0x3e8
+    invoke-direct {v1}, Landroid/graphics/Path;-><init>()V
 
     .line 110
     .line 111
-    div-long/2addr v4, p1
-
     .line 112
-    const-wide/16 p1, 0x3c
+    invoke-virtual {v1}, Landroid/graphics/Path;->rewind()V
 
     .line 113
     .line 114
-    div-long v7, v4, p1
-
     .line 115
+    sget-object v6, Lgm;->P:Landroid/graphics/RectF;
+
     .line 116
-    cmp-long v2, v7, p1
-
     .line 117
-    .line 118
-    const/4 v9, 0x2
+    iget-object v7, v0, Lbu2;->C:Llx7;
 
+    .line 118
     .line 119
-    if-lez v2, :cond_5
+    invoke-virtual {v7}, Landroid/view/View;->getWidth()I
 
     .line 120
     .line 121
-    sget-object v2, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
-
     .line 122
+    move-result v7
+
     .line 123
-    div-long v10, v7, p1
+    int-to-float v7, v7
 
     .line 124
-    .line 125
-    invoke-static {v10, v11}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    iget-object v8, v0, Lbu2;->C:Llx7;
 
+    .line 125
     .line 126
+    invoke-virtual {v8}, Landroid/view/View;->getHeight()I
+
     .line 127
     .line 128
-    move-result-object v10
-
     .line 129
-    rem-long/2addr v7, p1
+    move-result v8
 
     .line 130
-    invoke-static {v7, v8}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    int-to-float v8, v8
 
     .line 131
+    invoke-virtual {v6, v9, v9, v7, v8}, Landroid/graphics/RectF;->set(FFFF)V
+
     .line 132
     .line 133
-    move-result-object v7
-
     .line 134
-    rem-long/2addr v4, p1
+    iget-object v7, v0, Lbu2;->C:Llx7;
 
     .line 135
-    invoke-static {v4, v5}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
     .line 136
+    invoke-virtual {v7}, Landroid/view/View;->getWidth()I
+
     .line 137
     .line 138
-    move-result-object p1
-
     .line 139
-    const/4 p2, 0x3
+    move-result v7
 
     .line 140
-    new-array p2, p2, [Ljava/lang/Object;
+    int-to-float v7, v7
 
     .line 141
-    .line 142
-    aput-object v10, p2, v6
+    const/high16 v8, 0x41000000    # 8.0f
 
+    .line 142
     .line 143
+    div-float/2addr v7, v8
+
     .line 144
-    aput-object v7, p2, v0
+    iget-object v9, v0, Lbu2;->C:Llx7;
 
     .line 145
     .line 146
-    aput-object p1, p2, v9
+    invoke-virtual {v9}, Landroid/view/View;->getHeight()I
 
     .line 147
     .line 148
-    const-string p1, "%02d:%02d:%02d"
-
     .line 149
+    move-result v9
+
     .line 150
-    invoke-static {v2, p1, p2}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    int-to-float v9, v9
 
     .line 151
-    .line 152
-    .line 153
-    move-result-object p1
+    div-float/2addr v9, v8
 
+    .line 152
+    sget-object v8, Landroid/graphics/Path$Direction;->CW:Landroid/graphics/Path$Direction;
+
+    .line 153
     .line 154
-    goto :goto_2
+    invoke-virtual {v1, v6, v7, v9, v8}, Landroid/graphics/Path;->addRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Path$Direction;)V
 
     .line 155
-    :cond_5
-    sget-object v2, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
-
     .line 156
     .line 157
-    invoke-static {v7, v8}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-virtual {v5, v1}, Landroid/graphics/Canvas;->clipPath(Landroid/graphics/Path;)Z
 
     .line 158
     .line 159
     .line 160
-    move-result-object v7
+    iget-object v0, v0, Lbu2;->C:Llx7;
 
     .line 161
-    rem-long/2addr v4, p1
-
     .line 162
-    invoke-static {v4, v5}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-virtual {v0, v5}, Landroid/view/View;->draw(Landroid/graphics/Canvas;)V
 
     .line 163
     .line 164
     .line 165
-    move-result-object p1
+    invoke-virtual {v5}, Landroid/graphics/Canvas;->restore()V
 
     .line 166
-    new-array p2, v9, [Ljava/lang/Object;
-
     .line 167
     .line 168
-    aput-object v7, p2, v6
+    :cond_1
+    sget-object v0, Lorg/telegram/ui/PhotoViewer;->i9:[Landroid/graphics/drawable/Drawable;
 
     .line 169
     .line 170
-    aput-object p1, p2, v0
+    iget-object p0, p0, Leb8;->n:Lorg/telegram/ui/PhotoViewer;
 
     .line 171
     .line 172
-    const-string p1, "%02d:%02d"
+    invoke-virtual {p0}, Lorg/telegram/ui/PhotoViewer;->d0()Landroid/graphics/Bitmap$CompressFormat;
 
     .line 173
     .line 174
-    invoke-static {v2, p1, p2}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
     .line 175
-    .line 176
-    .line 177
-    move-result-object p1
+    move-result-object v0
 
+    .line 176
+    const/16 v1, 0x53
+
+    .line 177
     .line 178
-    :goto_2
-    iget-object p2, v1, Lorg/telegram/ui/PhotoViewer;->o3:Loia;
+    const/high16 v5, 0x44000000    # 512.0f
 
     .line 179
     .line 180
-    invoke-virtual {p2}, Loia;->getPaint()Landroid/text/TextPaint;
+    invoke-static {v3, v0, v5, v5, v1}, Lem5;->W(Landroid/graphics/Bitmap;Landroid/graphics/Bitmap$CompressFormat;FFI)Lorg/telegram/tgnet/TLRPC$PhotoSize;
 
     .line 181
     .line 182
     .line 183
-    move-result-object p2
+    move-result-object v0
 
     .line 184
-    new-array v0, v0, [Ljava/lang/Object;
+    iget p0, p0, Lorg/telegram/ui/PhotoViewer;->X:I
 
     .line 185
     .line 186
-    aput-object p1, v0, v6
+    invoke-static {p0}, Lq94;->I(I)Lq94;
 
     .line 187
     .line 188
-    const-string p1, "%1$s / %1$s"
-
     .line 189
+    const/4 p0, 0x1
+
     .line 190
-    invoke-static {v2, p1, v0}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v4, p0, p0}, Lq94;->M(Lorg/telegram/tgnet/TLObject;Ljava/lang/String;ZZ)Ljava/io/File;
 
     .line 191
     .line 192
     .line 193
-    move-result-object p1
+    move-result-object p0
 
     .line 194
-    invoke-virtual {p2, p1}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
+    invoke-virtual {p0}, Ljava/io/File;->toString()Ljava/lang/String;
 
     .line 195
     .line 196
     .line 197
-    move-result p1
+    move-result-object p0
 
     .line 198
-    float-to-double p1, p1
+    iput-object p0, v2, Lam6;->c:Ljava/lang/String;
 
     .line 199
-    invoke-static {p1, p2}, Ljava/lang/Math;->ceil(D)D
-
     .line 200
-    .line 201
-    .line 202
-    move-result-wide p1
-
-    .line 203
-    double-to-int p1, p1
-
-    .line 204
-    iget-object p2, p0, Leb8;->r:Ldma;
-
-    .line 205
-    .line 206
-    invoke-virtual {p2}, Ldma;->d()V
-
-    .line 207
-    .line 208
-    .line 209
-    iget v0, p0, Leb8;->h:I
-
-    .line 210
-    .line 211
-    iget-object v2, p0, Leb8;->n:Ljg4;
-
-    .line 212
-    .line 213
-    if-eqz v0, :cond_6
-
-    .line 214
-    .line 215
-    iget v0, v2, Ljg4;->a:F
-
-    .line 216
-    .line 217
-    int-to-float v4, p1
-
-    .line 218
-    cmpl-float v0, v0, v4
-
-    .line 219
-    .line 220
-    if-eqz v0, :cond_6
-
-    .line 221
-    .line 222
-    iget-object v0, p2, Ldma;->m:Lema;
-
-    .line 223
-    .line 224
-    float-to-double v1, v4
-
-    .line 225
-    iput-wide v1, v0, Lema;->i:D
-
-    .line 226
-    .line 227
-    invoke-virtual {p2}, Ldma;->h()V
-
-    .line 228
-    .line 229
-    .line 230
-    goto :goto_3
-
-    .line 231
-    :cond_6
-    iget-object p2, v1, Lorg/telegram/ui/PhotoViewer;->q3:Lxbc;
-
-    .line 232
-    .line 233
-    invoke-virtual {p0}, Landroid/view/View;->getMeasuredWidth()I
-
-    .line 234
-    .line 235
-    .line 236
-    move-result v0
-
-    .line 237
-    const/high16 v1, 0x41800000    # 16.0f
-
-    .line 238
-    .line 239
-    invoke-static {v1}, Lnl;->M(F)I
-
-    .line 240
-    .line 241
-    .line 242
-    move-result v1
-
-    .line 243
-    sub-int/2addr v0, v1
-
-    .line 244
-    sub-int/2addr v0, p1
-
-    .line 245
-    sub-int/2addr v0, v3
-
-    .line 246
-    invoke-virtual {p0}, Landroid/view/View;->getMeasuredHeight()I
-
-    .line 247
-    .line 248
-    .line 249
-    move-result v1
-
-    .line 250
-    iput v0, p2, Lxbc;->h:I
-
-    .line 251
-    .line 252
-    iput v1, p2, Lxbc;->i:I
-
-    .line 253
-    .line 254
-    iget-object p2, p2, Lxbc;->v:Landroid/view/View;
-
-    .line 255
-    .line 256
-    if-eqz p2, :cond_7
-
-    .line 257
-    .line 258
-    invoke-virtual {p2}, Landroid/view/View;->invalidate()V
-
-    .line 259
-    .line 260
-    .line 261
-    :cond_7
-    int-to-float p2, p1
-
-    .line 262
-    iput p2, v2, Ljg4;->a:F
-
-    .line 263
-    .line 264
-    :goto_3
-    iput p1, p0, Leb8;->h:I
-
-    .line 265
-    .line 266
     return-void
 .end method
 
-.method public final onTouchEvent(Landroid/view/MotionEvent;)Z
-    .locals 5
+.method public final c0(Lorg/telegram/tgnet/TLRPC$Document;)V
+    .locals 0
 
     .line 1
-    iget v0, p0, Leb8;->a:F
+    return-void
+.end method
+
+.method public final e()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final f0(Lorg/telegram/tgnet/TLRPC$StickerSet;Ljava/lang/String;)V
+    .locals 17
+
+    .line 1
+    move-object/from16 v0, p0
 
     .line 2
     .line 3
-    const/high16 v1, 0x3f800000    # 1.0f
+    const/4 v1, 0x1
 
     .line 4
+    iget-object v2, v0, Leb8;->n:Lorg/telegram/ui/PhotoViewer;
+
     .line 5
-    cmpg-float v0, v0, v1
-
     .line 6
+    iput-boolean v1, v2, Lorg/telegram/ui/PhotoViewer;->G7:Z
+
     .line 7
-    if-gez v0, :cond_0
-
     .line 8
+    invoke-virtual {v0}, Leb8;->c()V
+
     .line 9
-    const/4 p0, 0x0
-
     .line 10
-    return p0
-
     .line 11
-    :cond_0
-    iget-object v0, p0, Leb8;->s:Lorg/telegram/ui/PhotoViewer;
+    iget-object v3, v2, Lorg/telegram/ui/PhotoViewer;->r5:Le0b;
 
     .line 12
     .line 13
-    iget-object v1, v0, Lorg/telegram/ui/PhotoViewer;->q3:Lxbc;
+    iget-object v12, v2, Lorg/telegram/ui/PhotoViewer;->D7:Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 14
     .line 15
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getAction()I
+    invoke-virtual {v2}, Lorg/telegram/ui/PhotoViewer;->u0()Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 16
     .line 17
     .line 18
-    move-result v2
+    move-result-object v13
 
     .line 19
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getX()F
+    iget-object v1, v0, Leb8;->c:Lgm6;
 
     .line 20
     .line 21
-    .line 22
-    move-result v3
+    iget-object v14, v1, Lam6;->c:Ljava/lang/String;
 
+    .line 22
     .line 23
-    const/high16 v4, 0x40000000    # 2.0f
+    const/4 v15, 0x0
+
+    .line 24
+    const/16 v16, 0x0
+
+    .line 25
+    .line 26
+    iget-object v4, v0, Leb8;->a:Ljava/lang/String;
+
+    .line 27
+    .line 28
+    iget-object v5, v0, Leb8;->b:Lrye;
+
+    .line 29
+    .line 30
+    const/4 v7, 0x0
+
+    .line 31
+    const/4 v8, 0x0
+
+    .line 32
+    const-wide/16 v9, 0x0
+
+    .line 33
+    .line 34
+    move-object/from16 v11, p1
+
+    .line 35
+    .line 36
+    move-object/from16 v6, p2
+
+    .line 37
+    .line 38
+    invoke-virtual/range {v3 .. v16}, Le0b;->p(Ljava/lang/String;Lrye;Ljava/lang/String;Ljava/lang/CharSequence;ZJLorg/telegram/tgnet/TLRPC$StickerSet;Lorg/telegram/tgnet/TLRPC$Document;Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/String;Lft1;Ld;)V
+
+    .line 39
+    .line 40
+    .line 41
+    return-void
+.end method
+
+.method public final f1()Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Leb8;->n:Lorg/telegram/ui/PhotoViewer;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lorg/telegram/ui/PhotoViewer;->D7:Lorg/telegram/tgnet/TLRPC$Document;
+
+    .line 4
+    .line 5
+    if-eqz p0, :cond_0
+
+    .line 6
+    .line 7
+    const/4 p0, 0x1
+
+    .line 8
+    return p0
+
+    .line 9
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 10
+    return p0
+.end method
+
+.method public final g()Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return-object p0
+.end method
+
+.method public final h0()Z
+    .locals 1
+
+    .line 1
+    iget-object p0, p0, Leb8;->n:Lorg/telegram/ui/PhotoViewer;
+
+    .line 2
+    .line 3
+    iget-object v0, p0, Lorg/telegram/ui/PhotoViewer;->n4:Lpr1;
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    iget-object v0, v0, Lpr1;->e:Lkjb;
+
+    .line 8
+    .line 9
+    if-eqz v0, :cond_0
+
+    .line 10
+    .line 11
+    invoke-static {v0}, Lia2;->t(Lkjb;)Z
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v0
+
+    .line 15
+    if-eqz v0, :cond_2
+
+    .line 16
+    .line 17
+    :cond_0
+    iget-object v0, p0, Lorg/telegram/ui/PhotoViewer;->d:Lpc8;
+
+    .line 18
+    .line 19
+    if-eqz v0, :cond_2
+
+    .line 20
+    .line 21
+    invoke-interface {v0}, Lpc8;->Q()Z
+
+    .line 22
+    .line 23
+    .line 24
+    move-result v0
+
+    .line 25
+    if-eqz v0, :cond_1
+
+    .line 26
+    .line 27
+    iget-object p0, p0, Lorg/telegram/ui/PhotoViewer;->n4:Lpr1;
+
+    .line 28
+    .line 29
+    if-eqz p0, :cond_2
+
+    .line 30
+    .line 31
+    :cond_1
+    const/4 p0, 0x1
+
+    .line 32
+    return p0
+
+    .line 33
+    :cond_2
+    const/4 p0, 0x0
+
+    .line 34
+    return p0
+.end method
+
+.method public final h1(Ljava/lang/CharSequence;Ljava/lang/String;Lft1;)V
+    .locals 17
+
+    .line 1
+    move-object/from16 v0, p0
+
+    .line 2
+    .line 3
+    const/4 v1, 0x1
+
+    .line 4
+    iget-object v2, v0, Leb8;->n:Lorg/telegram/ui/PhotoViewer;
+
+    .line 5
+    .line 6
+    iput-boolean v1, v2, Lorg/telegram/ui/PhotoViewer;->G7:Z
+
+    .line 7
+    .line 8
+    invoke-virtual {v0}, Leb8;->c()V
+
+    .line 9
+    .line 10
+    .line 11
+    iget-object v3, v2, Lorg/telegram/ui/PhotoViewer;->r5:Le0b;
+
+    .line 12
+    .line 13
+    invoke-virtual {v2}, Lorg/telegram/ui/PhotoViewer;->u0()Lorg/telegram/tgnet/TLRPC$Document;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v13
+
+    .line 17
+    iget-object v1, v0, Leb8;->c:Lgm6;
+
+    .line 18
+    .line 19
+    iget-object v14, v1, Lam6;->c:Ljava/lang/String;
+
+    .line 20
+    .line 21
+    const/16 v16, 0x0
+
+    .line 22
+    .line 23
+    iget-object v4, v0, Leb8;->a:Ljava/lang/String;
 
     .line 24
     .line 25
-    invoke-static {v4}, Lnl;->M(F)I
+    iget-object v5, v0, Leb8;->b:Lrye;
+
+    .line 26
+    .line 27
+    const/4 v8, 0x0
+
+    .line 28
+    const-wide/16 v9, 0x0
+
+    .line 29
+    .line 30
+    const/4 v11, 0x0
+
+    .line 31
+    const/4 v12, 0x0
+
+    .line 32
+    move-object/from16 v7, p1
+
+    .line 33
+    .line 34
+    move-object/from16 v6, p2
+
+    .line 35
+    .line 36
+    move-object/from16 v15, p3
+
+    .line 37
+    .line 38
+    invoke-virtual/range {v3 .. v16}, Le0b;->p(Ljava/lang/String;Lrye;Ljava/lang/String;Ljava/lang/CharSequence;ZJLorg/telegram/tgnet/TLRPC$StickerSet;Lorg/telegram/tgnet/TLRPC$Document;Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/String;Lft1;Ld;)V
+
+    .line 39
+    .line 40
+    .line 41
+    return-void
+.end method
+
+.method public final i(Lorg/telegram/tgnet/TLRPC$Document;)Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final i1()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final k()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final k0(Ljava/lang/Object;Ljava/lang/Object;ZII)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final n()Lorg/telegram/tgnet/TLRPC$PollAnswer;
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return-object p0
+.end method
+
+.method public final n0(Ljava/lang/String;)V
+    .locals 19
+
+    .line 1
+    move-object/from16 v0, p0
+
+    .line 2
+    .line 3
+    iget-object v1, v0, Leb8;->n:Lorg/telegram/ui/PhotoViewer;
+
+    .line 4
+    .line 5
+    iget-object v2, v1, Lorg/telegram/ui/PhotoViewer;->d:Lpc8;
+
+    .line 6
+    .line 7
+    if-eqz v2, :cond_0
+
+    .line 8
+    .line 9
+    invoke-interface {v2}, Lpc8;->Q()Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v2
+
+    .line 13
+    iget-object v3, v0, Leb8;->c:Lgm6;
+
+    .line 14
+    .line 15
+    const/4 v4, 0x1
+
+    .line 16
+    if-eqz v2, :cond_2
+
+    .line 17
+    .line 18
+    iget-object v2, v1, Lorg/telegram/ui/PhotoViewer;->n4:Lpr1;
+
+    .line 19
+    .line 20
+    if-nez v2, :cond_1
+
+    .line 21
+    .line 22
+    :cond_0
+    return-void
+
+    .line 23
+    :cond_1
+    iput-boolean v4, v1, Lorg/telegram/ui/PhotoViewer;->G7:Z
+
+    .line 24
+    .line 25
+    invoke-virtual {v0}, Leb8;->c()V
 
     .line 26
     .line 27
     .line 28
-    move-result v4
+    iget-object v5, v1, Lorg/telegram/ui/PhotoViewer;->r5:Le0b;
 
     .line 29
-    int-to-float v4, v4
-
     .line 30
-    sub-float/2addr v3, v4
+    iget-object v2, v1, Lorg/telegram/ui/PhotoViewer;->n4:Lpr1;
 
     .line 31
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getY()F
-
     .line 32
+    invoke-virtual {v2}, Lpr1;->a()J
+
     .line 33
     .line 34
-    move-result p1
-
     .line 35
-    invoke-virtual {v1, v3, p1, v2}, Lxbc;->e(FFI)Z
+    move-result-wide v11
 
     .line 36
+    invoke-virtual {v1}, Lorg/telegram/ui/PhotoViewer;->u0()Lorg/telegram/tgnet/TLRPC$Document;
+
     .line 37
     .line 38
-    move-result p1
-
     .line 39
-    const/4 v1, 0x1
+    move-result-object v15
 
     .line 40
-    if-eqz p1, :cond_1
+    iget-object v1, v3, Lam6;->c:Ljava/lang/String;
 
     .line 41
     .line 42
-    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    const/16 v17, 0x0
 
     .line 43
     .line 44
-    .line 45
-    move-result-object p0
+    const/16 v18, 0x0
 
+    .line 45
     .line 46
-    invoke-interface {p0, v1}, Landroid/view/ViewParent;->requestDisallowInterceptTouchEvent(Z)V
+    iget-object v6, v0, Leb8;->a:Ljava/lang/String;
 
     .line 47
     .line 48
-    .line 49
-    iget-object p0, v0, Lorg/telegram/ui/PhotoViewer;->r3:Lrb;
+    iget-object v7, v0, Leb8;->b:Lrye;
 
+    .line 49
     .line 50
+    const/4 v9, 0x0
+
     .line 51
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+    const/4 v10, 0x0
 
     .line 52
+    const/4 v13, 0x0
+
     .line 53
+    const/4 v14, 0x0
+
     .line 54
-    :cond_1
-    return v1
+    move-object/from16 v8, p1
+
+    .line 55
+    .line 56
+    move-object/from16 v16, v1
+
+    .line 57
+    .line 58
+    invoke-virtual/range {v5 .. v18}, Le0b;->p(Ljava/lang/String;Lrye;Ljava/lang/String;Ljava/lang/CharSequence;ZJLorg/telegram/tgnet/TLRPC$StickerSet;Lorg/telegram/tgnet/TLRPC$Document;Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/String;Lft1;Ld;)V
+
+    .line 59
+    .line 60
+    .line 61
+    return-void
+
+    .line 62
+    :cond_2
+    iput-boolean v4, v1, Lorg/telegram/ui/PhotoViewer;->G7:Z
+
+    .line 63
+    .line 64
+    invoke-virtual {v0}, Leb8;->c()V
+
+    .line 65
+    .line 66
+    .line 67
+    iget-object v2, v0, Leb8;->a:Ljava/lang/String;
+
+    .line 68
+    .line 69
+    iput-object v2, v3, Lam6;->h:Ljava/lang/String;
+
+    .line 70
+    .line 71
+    iget-object v5, v1, Lorg/telegram/ui/PhotoViewer;->d:Lpc8;
+
+    .line 72
+    .line 73
+    iget v6, v1, Lorg/telegram/ui/PhotoViewer;->R4:I
+
+    .line 74
+    .line 75
+    iget v10, v0, Leb8;->f:I
+
+    .line 76
+    .line 77
+    iget-boolean v11, v0, Leb8;->h:Z
+
+    .line 78
+    .line 79
+    iget-object v7, v0, Leb8;->b:Lrye;
+
+    .line 80
+    .line 81
+    iget-boolean v8, v0, Leb8;->d:Z
+
+    .line 82
+    .line 83
+    iget v9, v0, Leb8;->e:I
+
+    .line 84
+    .line 85
+    invoke-interface/range {v5 .. v11}, Lpc8;->L(ILrye;ZIIZ)V
+
+    .line 86
+    .line 87
+    .line 88
+    sget v0, Lsue;->w0:I
+
+    .line 89
+    .line 90
+    invoke-static {v0}, Lxm7;->f(I)Lxm7;
+
+    .line 91
+    .line 92
+    .line 93
+    move-result-object v0
+
+    .line 94
+    new-array v1, v4, [Ljava/lang/Object;
+
+    .line 95
+    .line 96
+    sget-object v2, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    .line 97
+    .line 98
+    const/4 v3, 0x0
+
+    .line 99
+    aput-object v2, v1, v3
+
+    .line 100
+    .line 101
+    sget v2, Lxm7;->y3:I
+
+    .line 102
+    .line 103
+    invoke-virtual {v0, v2, v1}, Lxm7;->m(I[Ljava/lang/Object;)V
+
+    .line 104
+    .line 105
+    .line 106
+    return-void
 .end method
 
-.method public final requestLayout()V
-    .locals 1
+.method public final p()Z
+    .locals 0
 
     .line 1
-    iget-boolean v0, p0, Leb8;->d:Z
+    const/4 p0, 0x1
+
+    .line 2
+    return p0
+.end method
+
+.method public final q0()Lh27;
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return-object p0
+.end method
+
+.method public final r()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final s0()Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Leb8;->n:Lorg/telegram/ui/PhotoViewer;
 
     .line 2
     .line 3
-    if-eqz v0, :cond_0
+    iget-object p0, p0, Lorg/telegram/ui/PhotoViewer;->H7:Ld;
 
     .line 4
     .line 5
-    return-void
+    if-eqz p0, :cond_0
 
     .line 6
+    .line 7
+    const/4 p0, 0x1
+
+    .line 8
+    return p0
+
+    .line 9
     :cond_0
-    invoke-super {p0}, Landroid/widget/FrameLayout;->requestLayout()V
+    const/4 p0, 0x0
+
+    .line 10
+    return p0
+.end method
+
+.method public final t1()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final u(I)Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final u0(Lorg/telegram/tgnet/TLRPC$Document;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final w(Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/String;Ljava/lang/Object;ZII)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final w1(Lorg/telegram/tgnet/TLRPC$Document;)Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final x1(Ljava/lang/String;)V
+    .locals 17
+
+    .line 1
+    move-object/from16 v0, p0
+
+    .line 2
+    .line 3
+    const/4 v1, 0x1
+
+    .line 4
+    iget-object v2, v0, Leb8;->n:Lorg/telegram/ui/PhotoViewer;
+
+    .line 5
+    .line 6
+    iput-boolean v1, v2, Lorg/telegram/ui/PhotoViewer;->G7:Z
 
     .line 7
     .line 8
+    invoke-virtual {v0}, Leb8;->c()V
+
     .line 9
+    .line 10
+    .line 11
+    iget-object v3, v2, Lorg/telegram/ui/PhotoViewer;->r5:Le0b;
+
+    .line 12
+    .line 13
+    invoke-virtual {v2}, Lorg/telegram/ui/PhotoViewer;->u0()Lorg/telegram/tgnet/TLRPC$Document;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v13
+
+    .line 17
+    iget-object v1, v0, Leb8;->c:Lgm6;
+
+    .line 18
+    .line 19
+    iget-object v14, v1, Lam6;->c:Ljava/lang/String;
+
+    .line 20
+    .line 21
+    const/4 v15, 0x0
+
+    .line 22
+    const/16 v16, 0x0
+
+    .line 23
+    .line 24
+    iget-object v4, v0, Leb8;->a:Ljava/lang/String;
+
+    .line 25
+    .line 26
+    iget-object v5, v0, Leb8;->b:Lrye;
+
+    .line 27
+    .line 28
+    const/4 v7, 0x0
+
+    .line 29
+    const/4 v8, 0x1
+
+    .line 30
+    const-wide/16 v9, 0x0
+
+    .line 31
+    .line 32
+    const/4 v11, 0x0
+
+    .line 33
+    const/4 v12, 0x0
+
+    .line 34
+    move-object/from16 v6, p1
+
+    .line 35
+    .line 36
+    invoke-virtual/range {v3 .. v16}, Le0b;->p(Ljava/lang/String;Lrye;Ljava/lang/String;Ljava/lang/CharSequence;ZJLorg/telegram/tgnet/TLRPC$StickerSet;Lorg/telegram/tgnet/TLRPC$Document;Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/String;Lft1;Ld;)V
+
+    .line 37
+    .line 38
+    .line 39
     return-void
+.end method
+
+.method public final y(Lowb;Z)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final y0()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
 .end method

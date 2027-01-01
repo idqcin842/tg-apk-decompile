@@ -1,113 +1,311 @@
-.class public final Liwe;
+.class public abstract Liwe;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Llo7;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
-.field public static final a:Liwe;
+.field public static final a:Lgwe;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 3
+    .locals 2
 
     .line 1
-    new-instance v0, Liwe;
+    sget-boolean v0, Lyte;->e:Z
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    if-eqz v0, :cond_0
 
     .line 4
     .line 5
+    sget-boolean v0, Lyte;->d:Z
+
     .line 6
-    sput-object v0, Liwe;->a:Liwe;
-
     .line 7
-    .line 8
-    new-instance v0, Lygd;
+    if-eqz v0, :cond_0
 
+    .line 8
     .line 9
+    invoke-static {}, Lxk;->a()Z
+
     .line 10
+    .line 11
+    .line 12
+    move-result v0
+
+    .line 13
+    if-nez v0, :cond_0
+
+    .line 14
+    .line 15
+    new-instance v0, Lgwe;
+
+    .line 16
+    .line 17
     const/4 v1, 0x1
 
-    .line 11
-    invoke-direct {v0, v1}, Lygd;-><init>(I)V
-
-    .line 12
-    .line 13
-    .line 14
-    const-class v1, Lcjd;
-
-    .line 15
-    .line 16
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
-
-    .line 17
     .line 18
+    invoke-direct {v0, v1}, Lgwe;-><init>(B)V
+
     .line 19
-    move-result-object v0
-
     .line 20
-    const/4 v2, 0x2
-
     .line 21
-    invoke-static {v0, v2}, Leqb;->t(Ljava/util/HashMap;I)Lygd;
+    goto :goto_0
 
     .line 22
+    :cond_0
+    new-instance v0, Lgwe;
+
     .line 23
     .line 24
-    move-result-object v0
+    const/4 v1, 0x0
 
     .line 25
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
+    invoke-direct {v0, v1}, Lgwe;-><init>(B)V
 
     .line 26
     .line 27
     .line 28
-    move-result-object v0
+    :goto_0
+    sput-object v0, Liwe;->a:Lgwe;
 
     .line 29
-    invoke-static {v0}, Leqb;->x(Ljava/util/HashMap;)V
-
     .line 30
-    .line 31
-    .line 32
     return-void
 .end method
 
-
-# virtual methods
-.method public final synthetic a(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 0
+.method public static a(Ljava/lang/String;)I
+    .locals 9
 
     .line 1
-    if-nez p1, :cond_0
+    invoke-virtual {p0}, Ljava/lang/String;->length()I
 
     .line 2
     .line 3
-    check-cast p2, Lmo7;
-
     .line 4
+    move-result v0
+
     .line 5
-    const/4 p0, 0x0
+    const/4 v1, 0x0
 
     .line 6
-    throw p0
+    move v2, v1
 
     .line 7
-    :cond_0
-    new-instance p0, Ljava/lang/ClassCastException;
+    :goto_0
+    if-ge v2, v0, :cond_0
 
     .line 8
     .line 9
-    invoke-direct {p0}, Ljava/lang/ClassCastException;-><init>()V
+    invoke-virtual {p0, v2}, Ljava/lang/String;->charAt(I)C
 
     .line 10
     .line 11
     .line 12
+    move-result v3
+
+    .line 13
+    const/16 v4, 0x80
+
+    .line 14
+    .line 15
+    if-ge v3, v4, :cond_0
+
+    .line 16
+    .line 17
+    add-int/lit8 v2, v2, 0x1
+
+    .line 18
+    .line 19
+    goto :goto_0
+
+    .line 20
+    :cond_0
+    move v3, v0
+
+    .line 21
+    :goto_1
+    if-ge v2, v0, :cond_6
+
+    .line 22
+    .line 23
+    invoke-virtual {p0, v2}, Ljava/lang/String;->charAt(I)C
+
+    .line 24
+    .line 25
+    .line 26
+    move-result v4
+
+    .line 27
+    const/16 v5, 0x800
+
+    .line 28
+    .line 29
+    if-ge v4, v5, :cond_1
+
+    .line 30
+    .line 31
+    rsub-int/lit8 v4, v4, 0x7f
+
+    .line 32
+    .line 33
+    ushr-int/lit8 v4, v4, 0x1f
+
+    .line 34
+    .line 35
+    add-int/2addr v3, v4
+
+    .line 36
+    add-int/lit8 v2, v2, 0x1
+
+    .line 37
+    .line 38
+    goto :goto_1
+
+    .line 39
+    :cond_1
+    invoke-virtual {p0}, Ljava/lang/String;->length()I
+
+    .line 40
+    .line 41
+    .line 42
+    move-result v4
+
+    .line 43
+    move v6, v1
+
+    .line 44
+    :goto_2
+    if-ge v2, v4, :cond_5
+
+    .line 45
+    .line 46
+    invoke-virtual {p0, v2}, Ljava/lang/String;->charAt(I)C
+
+    .line 47
+    .line 48
+    .line 49
+    move-result v7
+
+    .line 50
+    if-ge v7, v5, :cond_2
+
+    .line 51
+    .line 52
+    rsub-int/lit8 v7, v7, 0x7f
+
+    .line 53
+    .line 54
+    ushr-int/lit8 v7, v7, 0x1f
+
+    .line 55
+    .line 56
+    add-int/2addr v6, v7
+
+    .line 57
+    goto :goto_3
+
+    .line 58
+    :cond_2
+    add-int/lit8 v6, v6, 0x2
+
+    .line 59
+    .line 60
+    const v8, 0xd800
+
+    .line 61
+    .line 62
+    .line 63
+    if-gt v8, v7, :cond_4
+
+    .line 64
+    .line 65
+    const v8, 0xdfff
+
+    .line 66
+    .line 67
+    .line 68
+    if-gt v7, v8, :cond_4
+
+    .line 69
+    .line 70
+    invoke-static {p0, v2}, Ljava/lang/Character;->codePointAt(Ljava/lang/CharSequence;I)I
+
+    .line 71
+    .line 72
+    .line 73
+    move-result v7
+
+    .line 74
+    const/high16 v8, 0x10000
+
+    .line 75
+    .line 76
+    if-lt v7, v8, :cond_3
+
+    .line 77
+    .line 78
+    add-int/lit8 v2, v2, 0x1
+
+    .line 79
+    .line 80
+    goto :goto_3
+
+    .line 81
+    :cond_3
+    new-instance p0, Lhwe;
+
+    .line 82
+    .line 83
+    invoke-direct {p0, v2, v4}, Lhwe;-><init>(II)V
+
+    .line 84
+    .line 85
+    .line 86
     throw p0
+
+    .line 87
+    :cond_4
+    :goto_3
+    add-int/lit8 v2, v2, 0x1
+
+    .line 88
+    .line 89
+    goto :goto_2
+
+    .line 90
+    :cond_5
+    add-int/2addr v3, v6
+
+    .line 91
+    :cond_6
+    if-lt v3, v0, :cond_7
+
+    .line 92
+    .line 93
+    return v3
+
+    .line 94
+    :cond_7
+    int-to-long v2, v3
+
+    .line 95
+    const-wide v4, 0x100000000L
+
+    .line 96
+    .line 97
+    .line 98
+    .line 99
+    .line 100
+    add-long/2addr v2, v4
+
+    .line 101
+    invoke-static {v2, v3}, Lomf;->i(J)V
+
+    .line 102
+    .line 103
+    .line 104
+    return v1
 .end method

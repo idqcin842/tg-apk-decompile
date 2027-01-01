@@ -1,96 +1,135 @@
 package p000;
 
-import android.view.View;
-import android.view.accessibility.AccessibilityNodeInfo;
+import android.os.Bundle;
+import android.util.SparseArray;
 import java.util.ArrayList;
-import org.telegram.tgnet.TLRPC;
+import java.util.Collections;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.Components.UndoView;
+import org.telegram.p006ui.ProfileActivity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class pca extends t24 {
+public final /* synthetic */ class pca implements ym4, fd7, jg3 {
 
-    /* renamed from: X */
-    public final aja f56793X;
+    /* renamed from: a */
+    public final /* synthetic */ ufa f58710a;
 
-    /* renamed from: Y */
-    public final /* synthetic */ oca f56794Y;
-
-    /* renamed from: Z */
-    public final /* synthetic */ nfa f56795Z;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public pca(nfa nfaVar, oca ocaVar) {
-        super(100, false);
-        this.f56795Z = nfaVar;
-        this.f56794Y = ocaVar;
-        this.f56793X = new aja();
+    public /* synthetic */ pca(ufa ufaVar) {
+        this.f58710a = ufaVar;
     }
 
-    @Override // p000.t24
-    /* renamed from: B1 */
-    public final aja mo5980B1(int i) {
-        int i2;
-        int i3;
-        m49 adapter = this.f56794Y.f29845h.getAdapter();
-        nfa nfaVar = this.f56795Z;
-        cfa[] cfaVarArr = nfaVar.f45573w1;
-        TLRPC.Document m28940F0 = (adapter != nfaVar.f45471R || cfaVarArr[5].f8270a.isEmpty()) ? null : ((w07) cfaVarArr[5].f8270a.get(i)).m28940F0();
-        aja ajaVar = this.f56793X;
-        ajaVar.f2180b = 100.0f;
-        ajaVar.f2179a = 100.0f;
-        if (m28940F0 != null) {
-            TLRPC.PhotoSize m2469x = b84.m2469x(m28940F0.thumbs, 90, false, null, false);
-            if (m2469x != null && (i2 = m2469x.f50293w) != 0 && (i3 = m2469x.f50292h) != 0) {
-                ajaVar.f2179a = i2;
-                ajaVar.f2180b = i3;
+    @Override // p000.jg3
+    /* renamed from: K */
+    public final boolean mo1492K() {
+        return false;
+    }
+
+    @Override // p000.fd7
+    /* renamed from: a */
+    public final void mo2861a(String str) {
+        this.f58710a.m28973D0(str);
+    }
+
+    /* renamed from: b */
+    public final void m22615b(boolean z) {
+        ufa ufaVar = this.f58710a;
+        if (!z) {
+            ufaVar.requestLayout();
+        }
+        ufaVar.setVisibleHeight(ufaVar.f75414D1);
+    }
+
+    @Override // p000.jg3
+    /* renamed from: t */
+    public final boolean mo1494t(pg3 pg3Var, ArrayList arrayList, CharSequence charSequence, boolean z, boolean z2, int i, int i2, mje mjeVar) {
+        ufa ufaVar = this.f58710a;
+        SparseArray[] sparseArrayArr = ufaVar.f75455S0;
+        AbstractC1224e abstractC1224e = ufaVar.f75511k1;
+        ArrayList arrayList2 = new ArrayList();
+        boolean z3 = true;
+        int i3 = 1;
+        while (true) {
+            int i4 = 0;
+            if (i3 < 0) {
+                break;
             }
-            ArrayList<TLRPC.DocumentAttribute> arrayList = m28940F0.attributes;
-            for (int i4 = 0; i4 < arrayList.size(); i4++) {
-                TLRPC.DocumentAttribute documentAttribute = arrayList.get(i4);
-                if ((documentAttribute instanceof TLRPC.TL_documentAttributeImageSize) || (documentAttribute instanceof TLRPC.TL_documentAttributeVideo)) {
-                    ajaVar.f2179a = documentAttribute.f50271w;
-                    ajaVar.f2180b = documentAttribute.f50270h;
-                    break;
+            ArrayList arrayList3 = new ArrayList();
+            for (int i5 = 0; i5 < sparseArrayArr[i3].size(); i5++) {
+                arrayList3.add(Integer.valueOf(sparseArrayArr[i3].keyAt(i5)));
+            }
+            Collections.sort(arrayList3);
+            int size = arrayList3.size();
+            while (i4 < size) {
+                Object obj = arrayList3.get(i4);
+                i4++;
+                Integer num = (Integer) obj;
+                if (num.intValue() > 0) {
+                    arrayList2.add((h27) sparseArrayArr[i3].get(num.intValue()));
                 }
             }
+            sparseArrayArr[i3].clear();
+            i3--;
         }
-        return ajaVar;
-    }
-
-    @Override // p000.g25, p000.u49
-    /* renamed from: S */
-    public final void mo8224S(ye2 ye2Var, g59 g59Var, View view, C1564t4 c1564t4) {
-        super.mo8224S(ye2Var, g59Var, view, c1564t4);
-        AccessibilityNodeInfo accessibilityNodeInfo = c1564t4.f69308a;
-        AccessibilityNodeInfo.CollectionItemInfo collectionItemInfo = accessibilityNodeInfo.getCollectionItemInfo();
-        yv4 yv4Var = collectionItemInfo != null ? new yv4(collectionItemInfo, (byte) 3) : null;
-        if (yv4Var != null) {
-            AccessibilityNodeInfo.CollectionItemInfo collectionItemInfo2 = (AccessibilityNodeInfo.CollectionItemInfo) yv4Var.f88364b;
-            if (collectionItemInfo2.isHeading()) {
-                accessibilityNodeInfo.setCollectionItemInfo(AccessibilityNodeInfo.CollectionItemInfo.obtain(collectionItemInfo2.getRowIndex(), collectionItemInfo2.getRowSpan(), collectionItemInfo2.getColumnIndex(), collectionItemInfo2.getColumnSpan(), false));
+        ufaVar.f75458T0 = 0;
+        ufaVar.mo1415s1(false);
+        gfa gfaVar = ufaVar.f75430K;
+        if (gfaVar != null) {
+            gfaVar.f22334x.clear();
+        }
+        UndoView undoView = null;
+        if (arrayList.size() <= 1 && ((gd7) arrayList.get(0)).f22063a != abstractC1224e.getUserConfig().m27344e() && charSequence == null) {
+            long j = ((gd7) arrayList.get(0)).f22063a;
+            Bundle m23207m = pp2.m23207m("scrollToTopOnResume", true);
+            if (uc3.m28826B(j)) {
+                m23207m.putInt("enc_id", (int) (j & 4294967295L));
+            } else {
+                if (uc3.m28828D(j)) {
+                    m23207m.putLong("user_id", j);
+                } else {
+                    m23207m.putLong("chat_id", -j);
+                }
+                if (!abstractC1224e.getMessagesController().m25553C(m23207m, pg3Var, null, null)) {
+                    return true;
+                }
             }
+            abstractC1224e.getNotificationCenter().m32101k(xm7.f86768r, new Object[0]);
+            pr1 pr1Var = new pr1(m23207m);
+            ul4.m29187a(pr1Var, (gd7) arrayList.get(0));
+            pg3Var.presentFragment(pr1Var, true);
+            pr1Var.m23940rc(arrayList2);
+            return true;
         }
+        ufaVar.m29007P1(true);
+        int i6 = 0;
+        while (i6 < arrayList.size()) {
+            long j2 = ((gd7) arrayList.get(i6)).f22063a;
+            if (charSequence != null) {
+                abstractC1224e.getSendMessagesHelper().m10172q0(f6a.m6786c(charSequence.toString(), j2, null, null, null, true, null, null, null, true, 0, 0, null, false));
+            }
+            abstractC1224e.getSendMessagesHelper().m10171p0(arrayList2, j2, false, false, true, 0, 0, null, -1, 0L, 0L, null);
+            i6++;
+            z3 = z3;
+            undoView = undoView;
+        }
+        boolean z4 = z3;
+        UndoView undoView2 = undoView;
+        pg3Var.finishFragment();
+        UndoView undoView3 = abstractC1224e instanceof ProfileActivity ? ((ProfileActivity) abstractC1224e).f55538P : undoView2;
+        if (undoView3 == null) {
+            return z4;
+        }
+        if (arrayList.size() == z4) {
+            undoView3.m20208m(((gd7) arrayList.get(0)).f22063a, Integer.valueOf(arrayList2.size()), 53);
+            return z4;
+        }
+        undoView3.mo7336k(0L, 53, Integer.valueOf(arrayList2.size()), Integer.valueOf(arrayList.size()), null, null);
+        return z4;
     }
 
-    @Override // p000.c16
-    /* renamed from: y0 */
-    public final void mo3510y0(g59 g59Var, int[] iArr) {
-        super.mo3510y0(g59Var, iArr);
-        oca ocaVar = this.f56794Y;
-        int i = ocaVar.f29828F;
-        if (i == 0 || nfa.m16338m0(i)) {
-            iArr[1] = Math.max(iArr[1], sfa.m24690a(1) << 1);
-        } else if (ocaVar.f29828F == 1) {
-            iArr[1] = Math.max(iArr[1], AbstractC1097nl.m16645M(56.0f) << 1);
-        }
-    }
-
-    @Override // p000.u49
-    /* renamed from: z */
-    public final int mo5982z() {
-        if (this.f56794Y.f29845h.getAdapter() != this.f56795Z.f45471R) {
-            return 0;
-        }
-        return m26312A();
+    @Override // p000.jg3
+    /* renamed from: x */
+    public final boolean mo1495x(pg3 pg3Var) {
+        return false;
     }
 }

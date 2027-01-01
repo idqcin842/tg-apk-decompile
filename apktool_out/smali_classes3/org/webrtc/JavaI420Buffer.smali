@@ -1,6 +1,6 @@
 .class public Lorg/webrtc/JavaI420Buffer;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Lorg/webrtc/VideoFrame$I420Buffer;
@@ -218,11 +218,11 @@
 
     .line 56
     .line 57
-    new-instance v11, Lnr5;
+    new-instance v11, Lgu5;
 
     .line 58
     .line 59
-    invoke-direct {v11, v0, v4}, Lnr5;-><init>(Ljava/nio/ByteBuffer;B)V
+    invoke-direct {v11, v0, v4}, Lgu5;-><init>(Ljava/nio/ByteBuffer;B)V
 
     .line 60
     .line 61
@@ -254,7 +254,7 @@
     const/4 v0, 0x1
 
     .line 2
-    invoke-static {p2, v0, p3, p1}, Lgc1;->j(IIII)I
+    invoke-static {p2, v0, p3, p1}, Ltc1;->h(IIII)I
 
     .line 3
     .line 4
@@ -286,7 +286,7 @@
 
     .line 16
     .line 17
-    invoke-static {p1, p2, p3}, Lug9;->l(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, p3}, Llbb;->l(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 18
     .line 19
@@ -302,7 +302,7 @@
     move-result p0
 
     .line 25
-    invoke-static {p0, p1}, Lrwc;->b(ILjava/lang/StringBuilder;)V
+    invoke-static {p0, p1}, Lomf;->h(ILjava/lang/StringBuilder;)V
 
     .line 26
     .line 27
@@ -491,172 +491,171 @@
     move-result v7
 
     .line 88
-    new-instance v8, Lr65;
+    new-instance v8, Lfu5;
 
     .line 89
     .line 90
-    const/16 v9, 0x13
+    const/4 v9, 0x0
 
     .line 91
-    .line 92
     move-object/from16 v11, p0
 
+    .line 92
     .line 93
-    .line 94
-    invoke-direct {v8, v11, v9}, Lr65;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v8, v11, v9}, Lfu5;-><init>(Ljava/lang/Object;B)V
 
+    .line 94
     .line 95
     .line 96
-    .line 97
     invoke-static/range {v0 .. v8}, Lorg/webrtc/JavaI420Buffer;->wrap(IILjava/nio/ByteBuffer;ILjava/nio/ByteBuffer;ILjava/nio/ByteBuffer;ILjava/lang/Runnable;)Lorg/webrtc/JavaI420Buffer;
 
+    .line 97
     .line 98
     .line 99
-    .line 100
     move-result-object v0
 
-    .line 101
+    .line 100
     return-object v0
 
-    .line 102
+    .line 101
     :cond_0
     move-object/from16 v11, p0
 
+    .line 102
     .line 103
-    .line 104
     invoke-static/range {p5 .. p6}, Lorg/webrtc/JavaI420Buffer;->allocate(II)Lorg/webrtc/JavaI420Buffer;
 
+    .line 104
     .line 105
     .line 106
-    .line 107
     move-result-object v19
 
-    .line 108
+    .line 107
     invoke-static {}, Lorg/webrtc/JavaI420BufferJni;->get()Lorg/webrtc/JavaI420Buffer$Natives;
 
+    .line 108
     .line 109
     .line 110
-    .line 111
     move-result-object v0
 
-    .line 112
+    .line 111
     invoke-interface {v11}, Lorg/webrtc/VideoFrame$I420Buffer;->getDataY()Ljava/nio/ByteBuffer;
 
+    .line 112
     .line 113
     .line 114
-    .line 115
     move-result-object v1
 
-    .line 116
+    .line 115
     invoke-interface {v11}, Lorg/webrtc/VideoFrame$I420Buffer;->getStrideY()I
 
+    .line 116
     .line 117
     .line 118
-    .line 119
     move-result v2
 
-    .line 120
+    .line 119
     invoke-interface {v11}, Lorg/webrtc/VideoFrame$I420Buffer;->getDataU()Ljava/nio/ByteBuffer;
 
+    .line 120
     .line 121
     .line 122
-    .line 123
     move-result-object v3
 
-    .line 124
+    .line 123
     invoke-interface {v11}, Lorg/webrtc/VideoFrame$I420Buffer;->getStrideU()I
 
+    .line 124
     .line 125
     .line 126
-    .line 127
     move-result v4
 
-    .line 128
+    .line 127
     invoke-interface {v11}, Lorg/webrtc/VideoFrame$I420Buffer;->getDataV()Ljava/nio/ByteBuffer;
 
+    .line 128
     .line 129
     .line 130
-    .line 131
     move-result-object v5
 
-    .line 132
+    .line 131
     invoke-interface {v11}, Lorg/webrtc/VideoFrame$I420Buffer;->getStrideV()I
 
+    .line 132
     .line 133
     .line 134
-    .line 135
     move-result v6
 
-    .line 136
+    .line 135
     invoke-virtual/range {v19 .. v19}, Lorg/webrtc/JavaI420Buffer;->getDataY()Ljava/nio/ByteBuffer;
 
+    .line 136
     .line 137
     .line 138
-    .line 139
     move-result-object v11
 
-    .line 140
+    .line 139
     invoke-virtual/range {v19 .. v19}, Lorg/webrtc/JavaI420Buffer;->getStrideY()I
 
+    .line 140
     .line 141
     .line 142
-    .line 143
     move-result v12
 
-    .line 144
+    .line 143
     invoke-virtual/range {v19 .. v19}, Lorg/webrtc/JavaI420Buffer;->getDataU()Ljava/nio/ByteBuffer;
 
+    .line 144
     .line 145
     .line 146
-    .line 147
     move-result-object v13
 
-    .line 148
+    .line 147
     invoke-virtual/range {v19 .. v19}, Lorg/webrtc/JavaI420Buffer;->getStrideU()I
 
+    .line 148
     .line 149
     .line 150
-    .line 151
     move-result v14
 
-    .line 152
+    .line 151
     invoke-virtual/range {v19 .. v19}, Lorg/webrtc/JavaI420Buffer;->getDataV()Ljava/nio/ByteBuffer;
 
+    .line 152
     .line 153
     .line 154
-    .line 155
     move-result-object v15
 
-    .line 156
+    .line 155
     invoke-virtual/range {v19 .. v19}, Lorg/webrtc/JavaI420Buffer;->getStrideV()I
 
+    .line 156
     .line 157
     .line 158
-    .line 159
     move-result v16
 
-    .line 160
+    .line 159
     move/from16 v7, p1
 
+    .line 160
     .line 161
-    .line 162
     move/from16 v8, p2
 
+    .line 162
     .line 163
-    .line 164
     move/from16 v17, p5
 
+    .line 164
     .line 165
-    .line 166
     move/from16 v18, p6
 
+    .line 166
     .line 167
-    .line 168
     invoke-interface/range {v0 .. v18}, Lorg/webrtc/JavaI420Buffer$Natives;->cropAndScaleI420(Ljava/nio/ByteBuffer;ILjava/nio/ByteBuffer;ILjava/nio/ByteBuffer;IIIIILjava/nio/ByteBuffer;ILjava/nio/ByteBuffer;ILjava/nio/ByteBuffer;III)V
 
+    .line 168
     .line 169
     .line 170
-    .line 171
     return-object v19
 .end method
 
@@ -822,7 +821,7 @@
 
     .line 71
     .line 72
-    invoke-static {v1}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {v1}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 73
     .line 74
@@ -835,7 +834,7 @@
 
     .line 77
     .line 78
-    invoke-static {v1}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {v1}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 79
     .line 80

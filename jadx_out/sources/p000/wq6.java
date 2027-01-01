@@ -1,41 +1,29 @@
 package p000;
 
-import android.widget.SeekBar;
+import android.net.Uri;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class wq6 implements SeekBar.OnSeekBarChangeListener {
+public final class wq6 {
 
     /* renamed from: a */
-    public final mp3 f81231a = new mp3(this, 29);
+    public Uri f83589a;
 
     /* renamed from: b */
-    public final /* synthetic */ yq6 f81232b;
+    public String f83590b;
 
-    public wq6(yq6 yq6Var) {
-        this.f81232b = yq6Var;
-    }
+    /* renamed from: c */
+    public String f83591c;
 
-    @Override // android.widget.SeekBar.OnSeekBarChangeListener
-    public final void onProgressChanged(SeekBar seekBar, int i, boolean z) {
-        if (z) {
-            fs6 fs6Var = (fs6) seekBar.getTag();
-            short s = yq6.f87987G0;
-            fs6Var.m7942j(i);
-        }
-    }
+    /* renamed from: d */
+    public int f83592d;
 
-    @Override // android.widget.SeekBar.OnSeekBarChangeListener
-    public final void onStartTrackingTouch(SeekBar seekBar) {
-        yq6 yq6Var = this.f81232b;
-        if (yq6Var.f88019d0 != null) {
-            yq6Var.f88017b0.removeCallbacks(this.f81231a);
-        }
-        yq6Var.f88019d0 = (fs6) seekBar.getTag();
-    }
+    /* renamed from: e */
+    public int f83593e;
 
-    @Override // android.widget.SeekBar.OnSeekBarChangeListener
-    public final void onStopTrackingTouch(SeekBar seekBar) {
-        this.f81232b.f88017b0.postDelayed(this.f81231a, 500L);
-    }
+    /* renamed from: f */
+    public String f83594f;
+
+    /* renamed from: g */
+    public String f83595g;
 }

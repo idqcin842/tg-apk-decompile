@@ -1,50 +1,24 @@
 package p000;
 
-import android.os.Bundle;
-import java.util.ArrayList;
-import java.util.HashMap;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class nn2 implements hr9 {
+public final /* synthetic */ class nn2 implements do2 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f46304a;
+    public final /* synthetic */ byte f47617a;
 
     /* renamed from: b */
-    public final /* synthetic */ Object f46305b;
+    public final /* synthetic */ Object f47618b;
 
     public /* synthetic */ nn2(Object obj, byte b) {
-        this.f46304a = b;
-        this.f46305b = obj;
+        this.f47617a = b;
+        this.f47618b = obj;
     }
 
-    @Override // p000.hr9
-    /* renamed from: c */
-    public final Bundle mo3597c() {
-        byte b = this.f46304a;
-        Object obj = this.f46305b;
-        switch (b) {
-            case 0:
-                Bundle bundle = new Bundle();
-                pn2 pn2Var = ((vn2) obj).f76415x;
-                pn2Var.getClass();
-                HashMap hashMap = pn2Var.f57501b;
-                bundle.putIntegerArrayList("KEY_COMPONENT_ACTIVITY_REGISTERED_RCS", new ArrayList<>(hashMap.values()));
-                bundle.putStringArrayList("KEY_COMPONENT_ACTIVITY_REGISTERED_KEYS", new ArrayList<>(hashMap.keySet()));
-                bundle.putStringArrayList("KEY_COMPONENT_ACTIVITY_LAUNCHED_KEYS", new ArrayList<>(pn2Var.f57503d));
-                bundle.putBundle("KEY_COMPONENT_ACTIVITY_PENDING_RESULT", (Bundle) pn2Var.f57506g.clone());
-                return bundle;
-            case 1:
-                tk4 tk4Var = (tk4) obj;
-                while (tk4.m25922v(tk4Var.m25923u())) {
-                }
-                tk4Var.f70719L.m22352e(dz5.ON_STOP);
-                return new Bundle();
-            case 2:
-                return ((ul4) obj).m26871Y();
-            default:
-                return br9.m3189a((br9) obj);
-        }
+    @Override // p000.do2
+    /* renamed from: g */
+    public final Object mo5148g(m7a m7aVar) {
+        byte b = this.f47617a;
+        return this.f47618b;
     }
 }

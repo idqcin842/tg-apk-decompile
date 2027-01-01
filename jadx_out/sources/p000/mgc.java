@@ -1,25 +1,38 @@
 package p000;
 
-import android.content.Context;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class mgc extends xl8 {
+public class mgc extends kgc {
+    public static final int constructor = 1087454222;
+    public ArrayList<jgc> packs = new ArrayList<>();
+    public ArrayList<igc> keywords = new ArrayList<>();
+    public ArrayList<TLRPC.Document> documents = new ArrayList<>();
 
-    /* renamed from: W */
-    public final /* synthetic */ sgc f42286W;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public mgc(sgc sgcVar, Context context, float f, float f2) {
-        super(context, f, f2);
-        this.f42286W = sgcVar;
+    @Override // org.telegram.tgnet.TLObject
+    public String getName() {
+        return "stickerSetFullCovered";
     }
 
-    @Override // p000.xl8
-    public final int[] getFloatingViewLocation() {
-        int[] iArr = new int[2];
-        sgc sgcVar = this.f42286W;
-        sgcVar.f66611Z.getLocationOnScreen(iArr);
-        return new int[]{iArr[0], iArr[1], sgcVar.f66611Z.getMeasuredWidth()};
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.set = TLRPC.StickerSet.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.packs = Vector.deserialize(inputSerializedData, new r1e((byte) 5), z);
+        this.keywords = Vector.deserialize(inputSerializedData, new r1e((byte) 6), z);
+        this.documents = Vector.deserialize(inputSerializedData, new wod((byte) 22), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(constructor);
+        this.set.serializeToStream(outputSerializedData);
+        Vector.serialize(outputSerializedData, this.packs);
+        Vector.serialize(outputSerializedData, this.keywords);
+        Vector.serialize(outputSerializedData, this.documents);
     }
 }

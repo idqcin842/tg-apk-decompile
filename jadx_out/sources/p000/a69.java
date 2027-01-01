@@ -1,16 +1,67 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
+import android.content.Context;
+import android.graphics.Rect;
+import android.util.AttributeSet;
+import android.view.ViewGroup;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class a69 extends AbstractC0005a4 {
-    public static final Parcelable.Creator<a69> CREATOR = new jt6((byte) 15);
+public class a69 extends ViewGroup.MarginLayoutParams {
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        parcel.getClass();
-        wse.m29789s(parcel, wse.m29788r(parcel, 20293));
+    /* renamed from: a */
+    public o69 f476a;
+
+    /* renamed from: b */
+    public final Rect f477b;
+
+    /* renamed from: c */
+    public boolean f478c;
+
+    /* renamed from: d */
+    public boolean f479d;
+
+    public a69(Context context, AttributeSet attributeSet) {
+        super(context, attributeSet);
+        this.f477b = new Rect();
+        this.f478c = true;
+        this.f479d = false;
+    }
+
+    /* renamed from: a */
+    public final int m271a() {
+        o69 o69Var = this.f476a;
+        if (o69Var == null) {
+            return -1;
+        }
+        return o69Var.m18323c();
+    }
+
+    public a69(int i, int i2) {
+        super(i, i2);
+        this.f477b = new Rect();
+        this.f478c = true;
+        this.f479d = false;
+    }
+
+    public a69(ViewGroup.MarginLayoutParams marginLayoutParams) {
+        super(marginLayoutParams);
+        this.f477b = new Rect();
+        this.f478c = true;
+        this.f479d = false;
+    }
+
+    public a69(ViewGroup.LayoutParams layoutParams) {
+        super(layoutParams);
+        this.f477b = new Rect();
+        this.f478c = true;
+        this.f479d = false;
+    }
+
+    public a69(a69 a69Var) {
+        super((ViewGroup.LayoutParams) a69Var);
+        this.f477b = new Rect();
+        this.f478c = true;
+        this.f479d = false;
     }
 }

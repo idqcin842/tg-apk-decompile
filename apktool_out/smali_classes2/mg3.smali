@@ -1,19 +1,19 @@
 .class public final synthetic Lmg3;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Landroid/view/View$OnClickListener;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lmf3;
+.field public final synthetic b:Lng3;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lmf3;B)V
+.method public synthetic constructor <init>(Lng3;B)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lmg3;->b:Lmf3;
+    iput-object p1, p0, Lmg3;->b:Lng3;
 
     .line 4
     .line 5
@@ -35,59 +35,57 @@
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 0
+.method public final run()V
+    .locals 3
 
     .line 1
-    iget-byte p1, p0, Lmg3;->a:B
+    iget-byte v0, p0, Lmg3;->a:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Lmg3;->b:Lmf3;
+    const/4 v1, 0x1
 
     .line 4
+    const/4 v2, 0x0
+
     .line 5
-    packed-switch p1, :pswitch_data_0
+    iget-object p0, p0, Lmg3;->b:Lng3;
 
     .line 6
     .line 7
-    .line 8
-    iget-object p0, p0, Lmf3;->f:Lrf3;
+    packed-switch v0, :pswitch_data_0
 
+    .line 8
     .line 9
     .line 10
-    invoke-virtual {p0}, Lrf3;->L()V
+    iget-object p0, p0, Lng3;->i:Lpg3;
 
     .line 11
     .line 12
+    invoke-virtual {p0, v2, v1}, Lpg3;->d5(ZZ)V
+
     .line 13
+    .line 14
+    .line 15
     return-void
 
-    .line 14
-    :pswitch_0
-    iget-object p0, p0, Log3;->b:Lqb0;
-
-    .line 15
     .line 16
-    invoke-virtual {p0}, Lqb0;->getImageReceiver()Lorg/telegram/messenger/ImageReceiver;
+    :pswitch_0
+    iget-object p0, p0, Lng3;->i:Lpg3;
 
     .line 17
     .line 18
+    invoke-virtual {p0, v2, v1}, Lpg3;->d5(ZZ)V
+
     .line 19
-    move-result-object p0
-
     .line 20
-    const/4 p1, 0x0
-
     .line 21
-    invoke-virtual {p0, p1}, Lorg/telegram/messenger/ImageReceiver;->w0(Z)V
-
-    .line 22
-    .line 23
-    .line 24
     return-void
 
-    .line 25
+    .line 22
+    nop
+
+    .line 23
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

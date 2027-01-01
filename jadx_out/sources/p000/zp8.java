@@ -1,46 +1,22 @@
 package p000;
 
-import android.graphics.drawable.Drawable;
-import org.telegram.messenger.ImageReceiver;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class zp8 implements ak5 {
+public final class zp8 extends db6 {
 
-    /* renamed from: a */
-    public final /* synthetic */ Runnable[] f91138a;
+    /* renamed from: a1 */
+    public final /* synthetic */ byte f94037a1;
 
-    public zp8(Runnable[] runnableArr) {
-        this.f91138a = runnableArr;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ zp8(int i, byte b) {
+        super(i);
+        this.f94037a1 = b;
     }
 
-    @Override // p000.ak5
-    /* renamed from: g0 */
-    public final void mo1093g0(ImageReceiver imageReceiver, boolean z, boolean z2, boolean z3) {
-        if (imageReceiver.m17940B()) {
-            Runnable[] runnableArr = this.f91138a;
-            if (runnableArr[0] != null) {
-                hz8 m18012y = imageReceiver.m18012y();
-                if (m18012y == null) {
-                    runnableArr[0].run();
-                    runnableArr[0] = null;
-                } else if (m18012y.m11225u()) {
-                    m18012y.f28459B0 = new hc8(runnableArr, (byte) 18);
-                } else {
-                    runnableArr[0].run();
-                    runnableArr[0] = null;
-                }
-            }
-        }
-    }
-
-    @Override // p000.ak5
-    /* renamed from: N */
-    public final void mo1092N(ImageReceiver imageReceiver) {
-    }
-
-    @Override // p000.ak5
-    /* renamed from: G0 */
-    public final void mo1091G0(int i, Drawable drawable) {
+    @Override // p000.db6
+    /* renamed from: r0 */
+    public final boolean mo4745r0() {
+        byte b = this.f94037a1;
+        return true;
     }
 }

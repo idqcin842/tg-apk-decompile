@@ -1,9 +1,9 @@
 .class public final Lorg/telegram/utils/twidget/n;
 .super Landroid/os/Binder;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lxh5;
+.implements Lfk5;
 
 
 # static fields
@@ -66,8 +66,8 @@
     return-void
 .end method
 
-.method public final G([B[BFFI[B[B[B[BZLzh5;)J
-    .locals 13
+.method public final G([B[BFFI[B[B[B[BZLhk5;)J
+    .locals 14
 
     .line 1
     invoke-static {}, Lorg/telegram/utils/twidget/WidgetSandboxNative;->available()Z
@@ -111,180 +111,176 @@
     move-result-object p0
 
     .line 22
-    new-instance v0, Lo3c;
+    new-instance v0, Lcmf;
 
     .line 23
     .line 24
-    const/16 v1, 0x12
+    const/4 v1, 0x1
 
     .line 25
-    .line 26
-    invoke-direct {v0, p0, v1}, Lo3c;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, v1}, Lcmf;-><init>(Ljava/lang/Object;B)V
 
+    .line 26
     .line 27
     .line 28
-    .line 29
-    invoke-static {v0}, Lorg/telegram/utils/twidget/WidgetEngineService;->g(Lo3c;)Ljava/lang/String;
+    invoke-static {v0}, Lorg/telegram/utils/twidget/WidgetEngineService;->g(Lcmf;)Ljava/lang/String;
 
+    .line 29
     .line 30
     .line 31
-    .line 32
     move-result-object p0
 
-    .line 33
+    .line 32
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
 
+    .line 33
     .line 34
     .line 35
-    .line 36
     sget-object v0, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
 
+    .line 36
     .line 37
-    .line 38
     invoke-virtual {p0, v0}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
 
+    .line 38
     .line 39
     .line 40
+    move-result-object v2
+
     .line 41
-    move-result-object v1
+    new-instance v13, Lorg/telegram/utils/twidget/WidgetEngineBackend;
 
     .line 42
-    new-instance v12, Lorg/telegram/utils/twidget/WidgetEngineBackend;
-
     .line 43
-    .line 44
-    move/from16 v5, p4
+    move/from16 v6, p4
 
+    .line 44
     .line 45
-    .line 46
     move-object/from16 p0, p11
 
+    .line 46
     .line 47
-    .line 48
-    invoke-direct {v12, p0, v5}, Lorg/telegram/utils/twidget/WidgetEngineBackend;-><init>(Lzh5;F)V
+    invoke-direct {v13, p0, v6}, Lorg/telegram/utils/twidget/WidgetEngineBackend;-><init>(Lhk5;F)V
 
+    .line 48
     .line 49
     .line 50
+    move-object v3, p1
+
     .line 51
-    move-object v2, p1
+    move-object/from16 v4, p2
 
     .line 52
-    move-object v3, p2
-
     .line 53
-    move/from16 v4, p3
+    move/from16 v5, p3
 
     .line 54
     .line 55
-    move/from16 v6, p5
+    move/from16 v7, p5
 
     .line 56
     .line 57
-    move-object/from16 v7, p6
+    move-object/from16 v8, p6
 
     .line 58
     .line 59
-    move-object/from16 v8, p7
+    move-object/from16 v9, p7
 
     .line 60
     .line 61
-    move-object/from16 v9, p8
+    move-object/from16 v10, p8
 
     .line 62
     .line 63
-    move-object/from16 v10, p9
+    move-object/from16 v11, p9
 
     .line 64
     .line 65
-    move/from16 v11, p10
+    move/from16 v12, p10
 
     .line 66
     .line 67
-    invoke-static/range {v1 .. v12}, Lorg/telegram/utils/twidget/WidgetSandboxNative;->create([B[B[BFFI[B[B[B[BZLjava/lang/Object;)J
+    invoke-static/range {v2 .. v13}, Lorg/telegram/utils/twidget/WidgetSandboxNative;->create([B[B[BFFI[B[B[B[BZLjava/lang/Object;)J
 
     .line 68
     .line 69
     .line 70
-    move-result-wide p0
+    move-result-wide v2
 
     .line 71
-    sget-object v3, Lied;->a:Ljava/lang/Object;
+    sget-object p0, Ly3g;->a:Ljava/lang/Object;
 
     .line 72
     .line 73
-    monitor-enter v3
+    monitor-enter p0
 
     .line 74
     :try_start_0
-    sget v0, Lied;->b:I
+    sget v0, Ly3g;->b:I
 
     .line 75
     .line 76
-    add-int/lit8 v0, v0, 0x1
+    add-int/2addr v0, v1
 
     .line 77
+    sput v0, Ly3g;->b:I
+
     .line 78
-    sput v0, Lied;->b:I
-
     .line 79
-    .line 80
-    invoke-virtual {v3}, Ljava/lang/Object;->notifyAll()V
+    invoke-virtual {p0}, Ljava/lang/Object;->notifyAll()V
 
+    .line 80
     .line 81
     .line 82
+    monitor-exit p0
+
     .line 83
-    monitor-exit v3
+    return-wide v2
 
     .line 84
-    return-wide p0
-
-    .line 85
     :goto_0
-    monitor-exit v3
+    monitor-exit p0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 86
-    throw p0
+    .line 85
+    throw v0
 
-    .line 87
+    .line 86
     :catchall_0
     move-exception v0
 
-    .line 88
-    move-object p0, v0
-
-    .line 89
+    .line 87
     goto :goto_0
 
-    .line 90
+    .line 88
     :cond_0
     const-string p0, "Widget engine: no seccomp filter on this device"
 
+    .line 89
+    .line 90
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
+
     .line 91
     .line 92
-    invoke-static {p0}, Lwdb;->b(Ljava/lang/String;)V
-
     .line 93
-    .line 94
-    .line 95
     return-wide v1
 
-    .line 96
+    .line 94
     :cond_1
     invoke-static {}, Lorg/telegram/utils/twidget/WidgetEngineService;->e()Ljava/lang/String;
 
+    .line 95
+    .line 96
     .line 97
-    .line 98
-    .line 99
     move-result-object p0
 
-    .line 100
-    invoke-static {p0}, Lwdb;->b(Ljava/lang/String;)V
+    .line 98
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
 
+    .line 99
+    .line 100
     .line 101
-    .line 102
-    .line 103
     return-wide v1
 .end method
 
@@ -354,105 +350,104 @@
     move-result-object v0
 
     .line 20
-    new-instance v1, Lo3c;
+    new-instance v1, Lcmf;
 
     .line 21
     .line 22
-    const/16 v2, 0x12
+    const/4 v2, 0x1
 
     .line 23
-    .line 24
-    invoke-direct {v1, v0, v2}, Lo3c;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v1, v0, v2}, Lcmf;-><init>(Ljava/lang/Object;B)V
 
+    .line 24
     .line 25
     .line 26
-    .line 27
-    invoke-static {v1}, Lorg/telegram/utils/twidget/WidgetEngineService;->g(Lo3c;)Ljava/lang/String;
+    invoke-static {v1}, Lorg/telegram/utils/twidget/WidgetEngineService;->g(Lcmf;)Ljava/lang/String;
 
+    .line 27
     .line 28
     .line 29
-    .line 30
     move-result-object v0
 
-    .line 31
+    .line 30
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
 
+    .line 31
     .line 32
     .line 33
-    .line 34
     iget-object p0, p0, Lorg/telegram/utils/twidget/n;->a:Lorg/telegram/utils/twidget/WidgetEngineService;
 
+    .line 34
     .line 35
-    .line 36
     invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
+    .line 36
     .line 37
     .line 38
-    .line 39
     move-result-object p0
 
-    .line 40
+    .line 39
     invoke-virtual {p0}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
 
+    .line 40
     .line 41
     .line 42
-    .line 43
     move-result-object p0
 
-    .line 44
+    .line 43
     iget p0, p0, Landroid/util/DisplayMetrics;->density:F
 
+    .line 44
     .line 45
-    .line 46
     invoke-static {p0}, Lorg/telegram/utils/twidget/WidgetEngineBackend;->warmFonts(F)V
 
+    .line 46
     .line 47
     .line 48
-    .line 49
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
 
+    .line 49
     .line 50
     .line 51
-    .line 52
     sget-object p0, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
 
+    .line 52
     .line 53
-    .line 54
     invoke-virtual {v0, p0}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
 
+    .line 54
     .line 55
     .line 56
-    .line 57
     move-result-object p0
 
-    .line 58
+    .line 57
     invoke-static {p0}, Lorg/telegram/utils/twidget/WidgetSandboxNative;->prepare([B)V
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
+    .line 58
     .line 59
     .line 60
-    .line 61
     return-void
 
-    .line 62
+    .line 61
     :catch_0
     move-exception p0
 
-    .line 63
+    .line 62
     const-string v0, "WidgetEngine"
 
+    .line 63
     .line 64
-    .line 65
     const-string v1, "warmup failed"
 
+    .line 65
     .line 66
-    .line 67
     invoke-static {v0, v1, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
+    .line 67
     .line 68
     .line 69
-    .line 70
     :cond_0
     return-void
 .end method
@@ -1279,7 +1274,7 @@
 
     .line 368
     .line 369
-    instance-of v15, v14, Lzh5;
+    instance-of v15, v14, Lhk5;
 
     .line 370
     .line 371
@@ -1290,7 +1285,7 @@
     move-object v11, v14
 
     .line 374
-    check-cast v11, Lzh5;
+    check-cast v11, Lhk5;
 
     .line 375
     .line 376
@@ -1298,7 +1293,7 @@
 
     .line 377
     :cond_a
-    new-instance v14, Lyh5;
+    new-instance v14, Lgk5;
 
     .line 378
     .line 379
@@ -1307,7 +1302,7 @@
     .line 380
     .line 381
     .line 382
-    iput-object v11, v14, Lyh5;->a:Landroid/os/IBinder;
+    iput-object v11, v14, Lgk5;->a:Landroid/os/IBinder;
 
     .line 383
     .line 384
@@ -1315,7 +1310,7 @@
 
     .line 385
     :goto_6
-    invoke-virtual/range {v0 .. v11}, Lorg/telegram/utils/twidget/n;->G([B[BFFI[B[B[B[BZLzh5;)J
+    invoke-virtual/range {v0 .. v11}, Lorg/telegram/utils/twidget/n;->G([B[BFFI[B[B[B[BZLhk5;)J
 
     .line 386
     .line 387
@@ -1463,7 +1458,7 @@
     move-result-object p0
 
     .line 25
-    invoke-static {p0}, Lwdb;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
 
     .line 26
     .line 27

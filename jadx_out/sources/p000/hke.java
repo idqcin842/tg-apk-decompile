@@ -1,22 +1,54 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.content.SharedPreferences;
+import android.text.TextUtils;
+import java.lang.ref.WeakReference;
+import java.util.concurrent.ScheduledThreadPoolExecutor;
+import java.util.regex.Pattern;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class hke implements lo7 {
+public final class hke {
+
+    /* renamed from: d */
+    public static WeakReference f27406d;
 
     /* renamed from: a */
-    public static final hke f27354a = new hke();
+    public final SharedPreferences f27407a;
 
-    static {
-        eqb.m6874x(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, new yjd(1)), 2)));
+    /* renamed from: b */
+    public zl8 f27408b;
+
+    /* renamed from: c */
+    public final ScheduledThreadPoolExecutor f27409c;
+
+    public hke(SharedPreferences sharedPreferences, ScheduledThreadPoolExecutor scheduledThreadPoolExecutor) {
+        this.f27409c = scheduledThreadPoolExecutor;
+        this.f27407a = sharedPreferences;
     }
 
-    @Override // p000.uy3
     /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    public final synchronized the m10809a() {
+        the theVar;
+        String m34137I = this.f27408b.m34137I();
+        Pattern pattern = the.f72310d;
+        theVar = null;
+        if (!TextUtils.isEmpty(m34137I)) {
+            String[] split = m34137I.split("!", -1);
+            if (split.length == 2) {
+                theVar = new the(split[0], split[1]);
+            }
         }
-        throw null;
+        return theVar;
+    }
+
+    /* renamed from: b */
+    public final synchronized void m10810b() {
+        this.f27408b = zl8.m34133u(this.f27407a, this.f27409c);
+    }
+
+    /* renamed from: c */
+    public final synchronized void m10811c(the theVar) {
+        this.f27408b.m34141N(theVar.f72313c);
     }
 }

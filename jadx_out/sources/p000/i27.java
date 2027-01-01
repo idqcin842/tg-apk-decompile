@@ -1,58 +1,40 @@
 package p000;
 
-import android.view.Window;
-import android.view.WindowManager;
-import android.widget.EditText;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class i27 implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class i27 extends h27 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f28702a;
+    /* renamed from: C3 */
+    public final /* synthetic */ byte f29010C3;
 
-    /* renamed from: b */
-    public final /* synthetic */ w27 f28703b;
+    /* renamed from: D3 */
+    public final /* synthetic */ l27 f29011D3;
 
-    /* renamed from: c */
-    public final /* synthetic */ EditText f28704c;
-
-    public /* synthetic */ i27(w27 w27Var, EditText editText, byte b) {
-        this.f28702a = b;
-        this.f28703b = w27Var;
-        this.f28704c = editText;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    /* JADX WARN: Multi-variable type inference failed */
+    public i27(l27 l27Var, int i, TLRPC.TL_message tL_message, int i2) {
+        super(i, tL_message, true, false);
+        this.f29011D3 = l27Var;
+        this.f29010C3 = i2;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f28702a;
-        EditText editText = this.f28704c;
-        w27 w27Var = this.f28703b;
-        switch (b) {
-            case 0:
-                byte b2 = 1;
-                if (!w27Var.f79216t0) {
-                    try {
-                        Window window = w27Var.getWindow();
-                        WindowManager.LayoutParams attributes = window.getAttributes();
-                        attributes.flags &= -131073;
-                        window.setAttributes(attributes);
-                        w27Var.f79216t0 = true;
-                    } catch (Exception e) {
-                        f84.m7252g(e);
-                    }
-                }
-                AbstractC1097nl.m16744f3(new i27(w27Var, editText, b2), 100L);
-                break;
-            default:
-                AbstractC1097nl.m16619G3(editText);
-                if (w27Var.f79183W != null) {
-                    w27Var.m29232b(w27Var.f79213r0);
-                    w27Var.f79184X.setScaleX(w27Var.f79183W.getScaleX());
-                    w27Var.f79184X.setScaleY(w27Var.f79183W.getScaleY());
-                    break;
-                }
-                break;
+    @Override // p000.h27
+    /* renamed from: C5 */
+    public final boolean mo9782C5() {
+        if (this.f29011D3.f39509k) {
+            return false;
+        }
+        return super.mo9782C5();
+    }
+
+    @Override // p000.h27
+    /* renamed from: o0 */
+    public final void mo9949o0(ioc iocVar) {
+        super.mo9949o0(iocVar);
+        if (this.f29010C3 == 2) {
+            this.f29011D3.m15142b(this);
         }
     }
 }

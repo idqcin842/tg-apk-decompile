@@ -1,9 +1,9 @@
 .class public Lorg/telegram/ui/Components/UndoView;
 .super Landroid/widget/FrameLayout;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lzjb;
+.implements Lp7e;
 
 
 # annotations
@@ -12,79 +12,79 @@
 
 
 # static fields
-.field public static final synthetic j0:I
+.field public static final synthetic m0:I
 
 
 # instance fields
-.field public final E:Landroid/text/TextPaint;
+.field public final H:Landroid/text/TextPaint;
 
-.field public final F:Landroid/graphics/Paint;
+.field public final I:Landroid/graphics/Paint;
 
-.field public final G:Landroid/graphics/RectF;
+.field public final J:Landroid/graphics/RectF;
 
-.field public H:J
-
-.field public I:I
-
-.field public J:Ljava/lang/String;
-
-.field public K:I
+.field public K:J
 
 .field public L:I
 
-.field public M:Ljava/util/ArrayList;
+.field public M:Ljava/lang/String;
 
-.field public N:Ljava/lang/Runnable;
+.field public N:I
 
-.field public O:Ljava/lang/Runnable;
+.field public O:I
 
-.field public P:J
+.field public P:Ljava/util/ArrayList;
 
-.field public Q:F
+.field public Q:Ljava/lang/Runnable;
 
-.field public R:Z
+.field public R:Ljava/lang/Runnable;
 
-.field public final S:Z
+.field public S:J
 
-.field public T:Ljava/lang/CharSequence;
+.field public T:F
 
-.field public U:I
+.field public U:Z
 
-.field public final V:Landroid/graphics/drawable/ShapeDrawable;
+.field public final V:Z
 
-.field public final W:Lckb;
+.field public W:Ljava/lang/CharSequence;
 
 .field public a:B
 
-.field public a0:Z
+.field public a0:I
 
-.field public final b:Ltb1;
+.field public final b:Lgc1;
 
-.field public final b0:Ljava/util/ArrayList;
+.field public final b0:Landroid/graphics/drawable/ShapeDrawable;
 
 .field public final c:Landroid/widget/TextView;
 
-.field public final c0:Ljava/util/ArrayList;
+.field public final c0:Ls7e;
 
 .field public final d:Landroid/widget/TextView;
 
-.field public final d0:Ljava/util/ArrayList;
+.field public d0:Z
 
 .field public final e:Landroid/widget/ImageView;
 
-.field public e0:I
+.field public final e0:Ljava/util/ArrayList;
 
-.field public final f:Lkz8;
+.field public final f:Lx09;
 
-.field public f0:Landroid/text/StaticLayout;
+.field public final f0:Ljava/util/ArrayList;
 
-.field public g0:Landroid/text/StaticLayout;
+.field public final g0:Ljava/util/ArrayList;
 
-.field public final h:Lqb0;
+.field public final h:Lmc0;
 
-.field public h0:F
+.field public h0:I
 
-.field public i0:F
+.field public i0:Landroid/text/StaticLayout;
+
+.field public j0:Landroid/text/StaticLayout;
+
+.field public k0:F
+
+.field public l0:F
 
 .field public final n:Landroid/widget/LinearLayout;
 
@@ -107,13 +107,13 @@
 
     const/4 v1, 0x0
 
-    .line 550
-    invoke-direct {p0, p1, v0, v1, v0}, Lorg/telegram/ui/Components/UndoView;-><init>(Landroid/content/Context;Lorg/telegram/ui/ActionBar/e;ZLckb;)V
+    .line 552
+    invoke-direct {p0, p1, v0, v1, v0}, Lorg/telegram/ui/Components/UndoView;-><init>(Landroid/content/Context;Lorg/telegram/ui/ActionBar/e;ZLs7e;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Landroid/content/Context;Lorg/telegram/ui/ActionBar/e;ZLckb;)V
+.method public constructor <init>(Landroid/content/Context;Lorg/telegram/ui/ActionBar/e;ZLs7e;)V
     .locals 20
 
     .line 1
@@ -141,7 +141,7 @@
 
     .line 12
     .line 13
-    sget v4, Le7c;->t0:I
+    sget v4, Lsue;->w0:I
 
     .line 14
     .line 15
@@ -152,14 +152,14 @@
     const/4 v4, -0x1
 
     .line 18
-    iput v4, v0, Lorg/telegram/ui/Components/UndoView;->L:I
+    iput v4, v0, Lorg/telegram/ui/Components/UndoView;->O:I
 
     .line 19
     .line 20
     const/4 v4, 0x1
 
     .line 21
-    iput v4, v0, Lorg/telegram/ui/Components/UndoView;->U:I
+    iput v4, v0, Lorg/telegram/ui/Components/UndoView;->a0:I
 
     .line 22
     .line 23
@@ -172,7 +172,7 @@
     .line 26
     .line 27
     .line 28
-    iput-object v5, v0, Lorg/telegram/ui/Components/UndoView;->b0:Ljava/util/ArrayList;
+    iput-object v5, v0, Lorg/telegram/ui/Components/UndoView;->e0:Ljava/util/ArrayList;
 
     .line 29
     .line 30
@@ -185,7 +185,7 @@
     .line 33
     .line 34
     .line 35
-    iput-object v5, v0, Lorg/telegram/ui/Components/UndoView;->c0:Ljava/util/ArrayList;
+    iput-object v5, v0, Lorg/telegram/ui/Components/UndoView;->f0:Ljava/util/ArrayList;
 
     .line 36
     .line 37
@@ -198,7 +198,7 @@
     .line 40
     .line 41
     .line 42
-    iput-object v5, v0, Lorg/telegram/ui/Components/UndoView;->d0:Ljava/util/ArrayList;
+    iput-object v5, v0, Lorg/telegram/ui/Components/UndoView;->g0:Ljava/util/ArrayList;
 
     .line 43
     .line 44
@@ -206,7 +206,7 @@
 
     .line 45
     .line 46
-    invoke-static {v5}, Lnl;->M(F)I
+    invoke-static {v5}, Lgm;->M(F)I
 
     .line 47
     .line 48
@@ -214,7 +214,7 @@
     move-result v5
 
     .line 50
-    iput v5, v0, Lorg/telegram/ui/Components/UndoView;->e0:I
+    iput v5, v0, Lorg/telegram/ui/Components/UndoView;->h0:I
 
     .line 51
     .line 52
@@ -222,11 +222,11 @@
 
     .line 53
     .line 54
-    iput v5, v0, Lorg/telegram/ui/Components/UndoView;->h0:F
+    iput v5, v0, Lorg/telegram/ui/Components/UndoView;->k0:F
 
     .line 55
     .line 56
-    iput-object v2, v0, Lorg/telegram/ui/Components/UndoView;->W:Lckb;
+    iput-object v2, v0, Lorg/telegram/ui/Components/UndoView;->c0:Ls7e;
 
     .line 57
     .line 58
@@ -242,20 +242,20 @@
 
     .line 63
     .line 64
-    iput-boolean v5, v0, Lorg/telegram/ui/Components/UndoView;->S:Z
+    iput-boolean v5, v0, Lorg/telegram/ui/Components/UndoView;->V:Z
 
     .line 65
     .line 66
-    new-instance v5, Ltb1;
+    new-instance v5, Lgc1;
 
     .line 67
     .line 68
-    invoke-direct {v5, v0, v1, v2}, Ltb1;-><init>(Lorg/telegram/ui/Components/UndoView;Landroid/content/Context;Lckb;)V
+    invoke-direct {v5, v0, v1, v2}, Lgc1;-><init>(Lorg/telegram/ui/Components/UndoView;Landroid/content/Context;Ls7e;)V
 
     .line 69
     .line 70
     .line 71
-    iput-object v5, v0, Lorg/telegram/ui/Components/UndoView;->b:Ltb1;
+    iput-object v5, v0, Lorg/telegram/ui/Components/UndoView;->b:Lgc1;
 
     .line 72
     .line 73
@@ -268,29 +268,29 @@
     .line 76
     .line 77
     .line 78
-    sget v7, Lgkb;->wj:I
+    sget v7, Lw7e;->qj:I
 
     .line 79
     .line 80
-    invoke-static {v5, v7, v2}, Lelb;->W(Landroid/widget/TextView;ILckb;)V
+    invoke-static {v5, v7, v2}, Lz8e;->W(Landroid/widget/TextView;ILs7e;)V
 
     .line 81
     .line 82
     .line 83
-    sget v8, Lgkb;->vj:I
+    sget v8, Lw7e;->pj:I
 
     .line 84
     .line 85
-    invoke-static {v5, v8, v2}, Lelb;->F(Landroid/widget/TextView;ILckb;)V
+    invoke-static {v5, v8, v2}, Lz8e;->F(Landroid/widget/TextView;ILs7e;)V
 
     .line 86
     .line 87
     .line 88
-    new-instance v9, Lh5c;
+    new-instance v9, Lvse;
 
     .line 89
     .line 90
-    invoke-direct {v9, v0}, Lh5c;-><init>(Lorg/telegram/ui/Components/UndoView;)V
+    invoke-direct {v9, v0}, Lvse;-><init>(Lorg/telegram/ui/Components/UndoView;)V
 
     .line 91
     .line 92
@@ -326,7 +326,7 @@
 
     .line 107
     .line 108
-    invoke-static/range {v10 .. v16}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static/range {v10 .. v16}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 109
     .line 110
@@ -361,12 +361,12 @@
     .line 125
     .line 126
     .line 127
-    invoke-static {v5, v7, v2}, Lelb;->W(Landroid/widget/TextView;ILckb;)V
+    invoke-static {v5, v7, v2}, Lz8e;->W(Landroid/widget/TextView;ILs7e;)V
 
     .line 128
     .line 129
     .line 130
-    invoke-static {v5, v8, v2}, Lelb;->F(Landroid/widget/TextView;ILckb;)V
+    invoke-static {v5, v8, v2}, Lz8e;->F(Landroid/widget/TextView;ILs7e;)V
 
     .line 131
     .line 132
@@ -390,11 +390,11 @@
     .line 142
     .line 143
     .line 144
-    new-instance v9, Ljl;
+    new-instance v9, Lcm;
 
     .line 145
     .line 146
-    invoke-direct {v9, v3}, Ljl;-><init>(B)V
+    invoke-direct {v9, v3}, Lcm;-><init>(B)V
 
     .line 147
     .line 148
@@ -416,7 +416,7 @@
 
     .line 157
     .line 158
-    invoke-static/range {v10 .. v16}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static/range {v10 .. v16}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 159
     .line 160
@@ -429,7 +429,7 @@
     .line 163
     .line 164
     .line 165
-    new-instance v5, Lkz8;
+    new-instance v5, Lx09;
 
     .line 166
     .line 167
@@ -438,7 +438,7 @@
     .line 168
     .line 169
     .line 170
-    iput-object v5, v0, Lorg/telegram/ui/Components/UndoView;->f:Lkz8;
+    iput-object v5, v0, Lorg/telegram/ui/Components/UndoView;->f:Lx09;
 
     .line 171
     .line 172
@@ -451,7 +451,7 @@
     .line 175
     .line 176
     .line 177
-    sget v9, Lgkb;->uj:I
+    sget v9, Lw7e;->oj:I
 
     .line 178
     .line 179
@@ -613,7 +613,7 @@
     const/4 v15, 0x0
 
     .line 265
-    invoke-static/range {v11 .. v17}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static/range {v11 .. v17}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 266
     .line 267
@@ -626,20 +626,20 @@
     .line 270
     .line 271
     .line 272
-    new-instance v5, Lqb0;
+    new-instance v5, Lmc0;
 
     .line 273
     .line 274
-    invoke-direct {v5, v1}, Lqb0;-><init>(Landroid/content/Context;)V
+    invoke-direct {v5, v1}, Lmc0;-><init>(Landroid/content/Context;)V
 
     .line 275
     .line 276
     .line 277
-    iput-object v5, v0, Lorg/telegram/ui/Components/UndoView;->h:Lqb0;
+    iput-object v5, v0, Lorg/telegram/ui/Components/UndoView;->h:Lmc0;
 
     .line 278
     .line 279
-    invoke-static {v6}, Lnl;->M(F)I
+    invoke-static {v6}, Lgm;->M(F)I
 
     .line 280
     .line 281
@@ -647,7 +647,7 @@
     move-result v10
 
     .line 283
-    invoke-virtual {v5, v10}, Lqb0;->setRoundRadius(I)V
+    invoke-virtual {v5, v10}, Lmc0;->setRoundRadius(I)V
 
     .line 284
     .line 285
@@ -664,7 +664,7 @@
 
     .line 291
     .line 292
-    invoke-static/range {v11 .. v17}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static/range {v11 .. v17}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 293
     .line 294
@@ -695,7 +695,7 @@
     .line 307
     .line 308
     .line 309
-    invoke-static {v8, v2}, Lgkb;->w0(ILckb;)I
+    invoke-static {v8, v2}, Lw7e;->u0(ILs7e;)I
 
     .line 310
     .line 311
@@ -715,7 +715,7 @@
 
     .line 318
     .line 319
-    invoke-static {v11}, Lnl;->M(F)I
+    invoke-static {v11}, Lgm;->M(F)I
 
     .line 320
     .line 321
@@ -723,7 +723,7 @@
     move-result v12
 
     .line 323
-    invoke-static {v11}, Lnl;->M(F)I
+    invoke-static {v11}, Lgm;->M(F)I
 
     .line 324
     .line 325
@@ -731,7 +731,7 @@
     move-result v13
 
     .line 327
-    invoke-static {v10, v12, v13}, Lgkb;->Y(III)Ltc0;
+    invoke-static {v10, v12, v13}, Lw7e;->W(III)Luk9;
 
     .line 328
     .line 329
@@ -763,7 +763,7 @@
 
     .line 342
     .line 343
-    invoke-static/range {v12 .. v18}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static/range {v12 .. v18}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 344
     .line 345
@@ -776,11 +776,11 @@
     .line 348
     .line 349
     .line 350
-    new-instance v10, Lg5c;
+    new-instance v10, Ltse;
 
     .line 351
     .line 352
-    invoke-direct {v10, v0, v3}, Lg5c;-><init>(Lorg/telegram/ui/Components/UndoView;B)V
+    invoke-direct {v10, v0, v3}, Ltse;-><init>(Lorg/telegram/ui/Components/UndoView;B)V
 
     .line 353
     .line 354
@@ -803,7 +803,7 @@
 
     .line 364
     .line 365
-    const v12, 0x7f08011e
+    const v12, 0x7f08011f
 
     .line 366
     .line 367
@@ -817,7 +817,7 @@
 
     .line 372
     .line 373
-    invoke-static {v10, v8, v2, v12}, Lelb;->r(Landroid/widget/ImageView;ILckb;Landroid/graphics/PorterDuff$Mode;)V
+    invoke-static {v10, v8, v2, v12}, Lz8e;->r(Landroid/widget/ImageView;ILs7e;Landroid/graphics/PorterDuff$Mode;)V
 
     .line 374
     .line 375
@@ -848,7 +848,7 @@
 
     .line 387
     .line 388
-    invoke-static/range {v13 .. v19}, Lame;->t(IIIIIII)Landroid/widget/LinearLayout$LayoutParams;
+    invoke-static/range {v13 .. v19}, Lzch;->t(IIIIIII)Landroid/widget/LinearLayout$LayoutParams;
 
     .line 389
     .line 390
@@ -878,12 +878,12 @@
 
     .line 403
     .line 404
-    invoke-static {v10, v4, v1}, Lop2;->r(Landroid/widget/TextView;IF)V
+    invoke-static {v10, v4, v1}, Lpp2;->s(Landroid/widget/TextView;IF)V
 
     .line 405
     .line 406
     .line 407
-    const v1, 0x7f0fd2b7
+    const v1, 0x7f0fd223
 
     .line 408
     .line 409
@@ -891,7 +891,7 @@
     const/4 v12, 0x0
 
     .line 411
-    invoke-static {v10, v8, v2, v12, v1}, Lbi8;->v(Landroid/widget/TextView;ILckb;Ljava/lang/String;I)V
+    invoke-static {v10, v8, v2, v12, v1}, Ltj8;->w(Landroid/widget/TextView;ILs7e;Ljava/lang/String;I)V
 
     .line 412
     .line 413
@@ -904,7 +904,7 @@
 
     .line 417
     .line 418
-    invoke-static/range {v13 .. v19}, Lame;->t(IIIIIII)Landroid/widget/LinearLayout$LayoutParams;
+    invoke-static/range {v13 .. v19}, Lzch;->t(IIIIIII)Landroid/widget/LinearLayout$LayoutParams;
 
     .line 419
     .line 420
@@ -921,7 +921,7 @@
 
     .line 426
     .line 427
-    invoke-static {v6}, Lnl;->M(F)I
+    invoke-static {v6}, Lgm;->M(F)I
 
     .line 428
     .line 429
@@ -932,7 +932,7 @@
     int-to-float v5, v5
 
     .line 432
-    invoke-static {v6}, Lnl;->M(F)I
+    invoke-static {v6}, Lgm;->M(F)I
 
     .line 433
     .line 434
@@ -947,7 +947,7 @@
 
     .line 438
     .line 439
-    invoke-static {v8}, Lnl;->M(F)I
+    invoke-static {v8}, Lgm;->M(F)I
 
     .line 440
     .line 441
@@ -958,7 +958,7 @@
     int-to-float v10, v10
 
     .line 444
-    invoke-static {v8}, Lnl;->M(F)I
+    invoke-static {v8}, Lgm;->M(F)I
 
     .line 445
     .line 446
@@ -974,7 +974,7 @@
     .line 450
     .line 451
     .line 452
-    iput-object v1, v0, Lorg/telegram/ui/Components/UndoView;->G:Landroid/graphics/RectF;
+    iput-object v1, v0, Lorg/telegram/ui/Components/UndoView;->J:Landroid/graphics/RectF;
 
     .line 453
     .line 454
@@ -987,7 +987,7 @@
     .line 457
     .line 458
     .line 459
-    iput-object v1, v0, Lorg/telegram/ui/Components/UndoView;->F:Landroid/graphics/Paint;
+    iput-object v1, v0, Lorg/telegram/ui/Components/UndoView;->I:Landroid/graphics/Paint;
 
     .line 460
     .line 461
@@ -1000,7 +1000,7 @@
     .line 464
     .line 465
     .line 466
-    invoke-static {v11}, Lnl;->M(F)I
+    invoke-static {v11}, Lgm;->M(F)I
 
     .line 467
     .line 468
@@ -1025,7 +1025,7 @@
     .line 477
     .line 478
     .line 479
-    invoke-static {v7, v2}, Lgkb;->w0(ILckb;)I
+    invoke-static {v7, v2}, Lw7e;->u0(ILs7e;)I
 
     .line 480
     .line 481
@@ -1047,7 +1047,7 @@
     .line 489
     .line 490
     .line 491
-    iput-object v1, v0, Lorg/telegram/ui/Components/UndoView;->E:Landroid/text/TextPaint;
+    iput-object v1, v0, Lorg/telegram/ui/Components/UndoView;->H:Landroid/text/TextPaint;
 
     .line 492
     .line 493
@@ -1055,7 +1055,7 @@
 
     .line 494
     .line 495
-    invoke-static {v4}, Lnl;->M(F)I
+    invoke-static {v4}, Lgm;->M(F)I
 
     .line 496
     .line 497
@@ -1071,7 +1071,7 @@
     .line 501
     .line 502
     .line 503
-    invoke-static {}, Lnl;->o()Landroid/graphics/Typeface;
+    invoke-static {}, Lgm;->o()Landroid/graphics/Typeface;
 
     .line 504
     .line 505
@@ -1084,7 +1084,7 @@
     .line 508
     .line 509
     .line 510
-    invoke-static {v7, v2}, Lgkb;->w0(ILckb;)I
+    invoke-static {v7, v2}, Lw7e;->u0(ILs7e;)I
 
     .line 511
     .line 512
@@ -1106,7 +1106,7 @@
 
     .line 521
     .line 522
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 523
     .line 524
@@ -1114,7 +1114,7 @@
     move-result v1
 
     .line 526
-    invoke-static {v9, v2}, Lgkb;->w0(ILckb;)I
+    invoke-static {v9, v2}, Lw7e;->u0(ILs7e;)I
 
     .line 527
     .line 528
@@ -1122,7 +1122,7 @@
     move-result v2
 
     .line 530
-    invoke-static {v1, v2}, Lgkb;->b0(II)Landroid/graphics/drawable/ShapeDrawable;
+    invoke-static {v1, v2}, Lw7e;->Z(II)Landroid/graphics/drawable/ShapeDrawable;
 
     .line 531
     .line 532
@@ -1130,44 +1130,48 @@
     move-result-object v1
 
     .line 534
-    iput-object v1, v0, Lorg/telegram/ui/Components/UndoView;->V:Landroid/graphics/drawable/ShapeDrawable;
+    iput-object v1, v0, Lorg/telegram/ui/Components/UndoView;->b0:Landroid/graphics/drawable/ShapeDrawable;
 
     .line 535
     .line 536
-    new-instance v1, Lcnb;
+    new-instance v1, Li12;
 
     .line 537
     .line 538
-    const/4 v2, 0x4
+    const/16 v2, 0x1d
 
     .line 539
-    invoke-direct {v1, v2}, Lcnb;-><init>(B)V
-
     .line 540
+    invoke-direct {v1, v2}, Li12;-><init>(B)V
+
     .line 541
     .line 542
+    .line 543
     invoke-virtual {v0, v1}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
 
-    .line 543
     .line 544
     .line 545
-    invoke-virtual {v0, v2}, Landroid/view/View;->setVisibility(I)V
-
     .line 546
+    const/4 v1, 0x4
+
     .line 547
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+
     .line 548
+    .line 549
+    .line 550
     return-void
 .end method
 
-.method public constructor <init>(Lwmb;Landroid/content/Context;)V
+.method public constructor <init>(Loae;Landroid/content/Context;)V
     .locals 2
 
     const/4 v0, 0x0
 
     const/4 v1, 0x0
 
-    .line 549
-    invoke-direct {p0, p2, p1, v0, v1}, Lorg/telegram/ui/Components/UndoView;-><init>(Landroid/content/Context;Lorg/telegram/ui/ActionBar/e;ZLckb;)V
+    .line 551
+    invoke-direct {p0, p2, p1, v0, v1}, Lorg/telegram/ui/Components/UndoView;-><init>(Landroid/content/Context;Lorg/telegram/ui/ActionBar/e;ZLs7e;)V
 
     return-void
 .end method
@@ -1188,7 +1192,7 @@
     .locals 0
 
     .line 1
-    sget p0, Lgkb;->uj:I
+    sget p0, Lw7e;->oj:I
 
     .line 2
     .line 3
@@ -1219,7 +1223,7 @@
     .locals 2
 
     .line 1
-    iget v0, p0, Lorg/telegram/ui/Components/UndoView;->L:I
+    iget v0, p0, Lorg/telegram/ui/Components/UndoView;->O:I
 
     .line 2
     .line 3
@@ -1295,7 +1299,7 @@
 
     .line 36
     .line 37
-    invoke-static {v0}, Ld97;->s1(I)Ld97;
+    invoke-static {v0}, Lra7;->w1(I)Lra7;
 
     .line 38
     .line 39
@@ -1303,7 +1307,7 @@
     move-result-object v0
 
     .line 41
-    iget-object v0, v0, Ld97;->I0:Ljava/util/ArrayList;
+    iget-object v0, v0, Lra7;->L0:Ljava/util/ArrayList;
 
     .line 42
     .line 43
@@ -1320,7 +1324,7 @@
     .line 48
     .line 49
     :cond_0
-    iget v0, p0, Lorg/telegram/ui/Components/UndoView;->L:I
+    iget v0, p0, Lorg/telegram/ui/Components/UndoView;->O:I
 
     .line 50
     .line 51
@@ -1402,7 +1406,7 @@
 
     .line 6
     .line 7
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/UndoView;->R:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/UndoView;->U:Z
 
     .line 8
     .line 9
@@ -1424,11 +1428,11 @@
     const/4 v1, 0x0
 
     .line 17
-    iput-boolean v1, p0, Lorg/telegram/ui/Components/UndoView;->R:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/Components/UndoView;->U:Z
 
     .line 18
     .line 19
-    iget-object v2, p0, Lorg/telegram/ui/Components/UndoView;->N:Ljava/lang/Runnable;
+    iget-object v2, p0, Lorg/telegram/ui/Components/UndoView;->Q:Ljava/lang/Runnable;
 
     .line 20
     .line 21
@@ -1446,12 +1450,12 @@
     .line 27
     .line 28
     :cond_0
-    iput-object v0, p0, Lorg/telegram/ui/Components/UndoView;->N:Ljava/lang/Runnable;
+    iput-object v0, p0, Lorg/telegram/ui/Components/UndoView;->Q:Ljava/lang/Runnable;
 
     .line 29
     .line 30
     :cond_1
-    iget-object v2, p0, Lorg/telegram/ui/Components/UndoView;->O:Ljava/lang/Runnable;
+    iget-object v2, p0, Lorg/telegram/ui/Components/UndoView;->R:Ljava/lang/Runnable;
 
     .line 31
     .line 32
@@ -1469,12 +1473,12 @@
     .line 38
     .line 39
     :cond_2
-    iput-object v0, p0, Lorg/telegram/ui/Components/UndoView;->O:Ljava/lang/Runnable;
+    iput-object v0, p0, Lorg/telegram/ui/Components/UndoView;->R:Ljava/lang/Runnable;
 
     .line 40
     .line 41
     :cond_3
-    iget v2, p0, Lorg/telegram/ui/Components/UndoView;->L:I
+    iget v2, p0, Lorg/telegram/ui/Components/UndoView;->O:I
 
     .line 42
     .line 43
@@ -1518,7 +1522,7 @@
 
     .line 61
     :goto_0
-    iget-object v5, p0, Lorg/telegram/ui/Components/UndoView;->M:Ljava/util/ArrayList;
+    iget-object v5, p0, Lorg/telegram/ui/Components/UndoView;->P:Ljava/util/ArrayList;
 
     .line 62
     .line 63
@@ -1534,7 +1538,7 @@
 
     .line 68
     .line 69
-    iget-object v5, p0, Lorg/telegram/ui/Components/UndoView;->M:Ljava/util/ArrayList;
+    iget-object v5, p0, Lorg/telegram/ui/Components/UndoView;->P:Ljava/util/ArrayList;
 
     .line 70
     .line 71
@@ -1562,7 +1566,7 @@
 
     .line 82
     .line 83
-    invoke-static {v7}, Ld97;->s1(I)Ld97;
+    invoke-static {v7}, Lra7;->w1(I)Lra7;
 
     .line 84
     .line 85
@@ -1570,7 +1574,7 @@
     move-result-object v7
 
     .line 87
-    iget v8, p0, Lorg/telegram/ui/Components/UndoView;->L:I
+    iget v8, p0, Lorg/telegram/ui/Components/UndoView;->O:I
 
     .line 88
     .line 89
@@ -1593,11 +1597,11 @@
 
     .line 96
     :goto_1
-    iget-object v9, v7, Ld97;->T:Lzd6;
+    iget-object v9, v7, Lra7;->W:Ljg6;
 
     .line 97
     .line 98
-    invoke-virtual {v9, v5, v6}, Lzd6;->f(J)Ljava/lang/Object;
+    invoke-virtual {v9, v5, v6}, Ljg6;->f(J)Ljava/lang/Object;
 
     .line 99
     .line 100
@@ -1605,7 +1609,7 @@
     move-result-object v9
 
     .line 102
-    check-cast v9, Lorg/telegram/tgnet/TLRPC$Dialog;
+    check-cast v9, Lpmb;
 
     .line 103
     .line 104
@@ -1617,11 +1621,11 @@
 
     .line 107
     .line 108
-    iget-object v8, v7, Ld97;->x0:Lzd6;
+    iget-object v8, v7, Lra7;->A0:Ljg6;
 
     .line 109
     .line 110
-    invoke-virtual {v8, v5, v6}, Lzd6;->l(J)V
+    invoke-virtual {v8, v5, v6}, Ljg6;->l(J)V
 
     .line 111
     .line 112
@@ -1630,11 +1634,11 @@
 
     .line 114
     :cond_6
-    iget-object v8, v7, Ld97;->w0:Lzd6;
+    iget-object v8, v7, Lra7;->z0:Ljg6;
 
     .line 115
     .line 116
-    invoke-virtual {v8, v5, v6}, Lzd6;->l(J)V
+    invoke-virtual {v8, v5, v6}, Ljg6;->l(J)V
 
     .line 117
     .line 118
@@ -1643,7 +1647,7 @@
 
     .line 120
     .line 121
-    iget-object v8, v7, Ld97;->y:Ljava/util/ArrayList;
+    iget-object v8, v7, Lra7;->y:Ljava/util/ArrayList;
 
     .line 122
     .line 123
@@ -1652,7 +1656,7 @@
     .line 124
     .line 125
     .line 126
-    invoke-virtual {v7, v0}, Ld97;->j5(Lzd6;)V
+    invoke-virtual {v7, v0}, Lra7;->p5(Ljg6;)V
 
     .line 127
     .line 128
@@ -1663,7 +1667,7 @@
 
     .line 130
     .line 131
-    invoke-virtual {v7}, Ldd0;->getNotificationCenter()Lzk7;
+    invoke-virtual {v7}, Lyd0;->getNotificationCenter()Lxm7;
 
     .line 132
     .line 133
@@ -1683,21 +1687,21 @@
 
     .line 140
     .line 141
-    sget v9, Lzk7;->q:I
+    sget v9, Lxm7;->q:I
 
     .line 142
     .line 143
-    invoke-virtual {v7, v9, v8}, Lzk7;->k(I[Ljava/lang/Object;)V
+    invoke-virtual {v7, v9, v8}, Lxm7;->k(I[Ljava/lang/Object;)V
 
     .line 144
     .line 145
     .line 146
     :cond_8
-    iget v7, p0, Lorg/telegram/ui/Components/UndoView;->L:I
+    iget v7, p0, Lorg/telegram/ui/Components/UndoView;->O:I
 
     .line 147
     .line 148
-    invoke-virtual {p0, v7, v5, v6}, Lorg/telegram/ui/Components/UndoView;->g(IJ)V
+    invoke-virtual {p0, v5, v6, v7}, Lorg/telegram/ui/Components/UndoView;->g(JI)V
 
     .line 149
     .line 150
@@ -1718,7 +1722,7 @@
 
     .line 157
     .line 158
-    iget-boolean v2, p0, Lorg/telegram/ui/Components/UndoView;->S:Z
+    iget-boolean v2, p0, Lorg/telegram/ui/Components/UndoView;->V:Z
 
     .line 159
     .line 160
@@ -1747,7 +1751,7 @@
 
     .line 172
     :cond_a
-    iget p1, p0, Lorg/telegram/ui/Components/UndoView;->e0:I
+    iget p1, p0, Lorg/telegram/ui/Components/UndoView;->h0:I
 
     .line 173
     .line 174
@@ -1929,15 +1933,15 @@
     .line 260
     .line 261
     .line 262
-    new-instance p1, Lm1b;
+    new-instance p1, Lfma;
 
     .line 263
     .line 264
-    const/16 p2, 0x11
+    const/16 p2, 0x18
 
     .line 265
     .line 266
-    invoke-direct {p1, p0, p2}, Lm1b;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {p1, p0, p2}, Lfma;-><init>(Ljava/lang/Object;B)V
 
     .line 267
     .line 268
@@ -1964,7 +1968,7 @@
 
     .line 279
     :cond_d
-    iget p1, p0, Lorg/telegram/ui/Components/UndoView;->e0:I
+    iget p1, p0, Lorg/telegram/ui/Components/UndoView;->h0:I
 
     .line 280
     .line 281
@@ -2002,7 +2006,7 @@
     .locals 3
 
     .line 1
-    iget v0, p0, Lorg/telegram/ui/Components/UndoView;->Q:F
+    iget v0, p0, Lorg/telegram/ui/Components/UndoView;->T:F
 
     .line 2
     .line 3
@@ -2033,7 +2037,7 @@
     int-to-float v0, v0
 
     .line 16
-    iget v2, p0, Lorg/telegram/ui/Components/UndoView;->i0:F
+    iget v2, p0, Lorg/telegram/ui/Components/UndoView;->l0:F
 
     .line 17
     .line 18
@@ -2044,7 +2048,7 @@
 
     .line 20
     .line 21
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 22
     .line 23
@@ -2109,7 +2113,7 @@
     .locals 1
 
     .line 1
-    iget p0, p0, Lorg/telegram/ui/Components/UndoView;->L:I
+    iget p0, p0, Lorg/telegram/ui/Components/UndoView;->O:I
 
     .line 2
     .line 3
@@ -2170,7 +2174,7 @@
     .locals 1
 
     .line 1
-    iget p0, p0, Lorg/telegram/ui/Components/UndoView;->L:I
+    iget p0, p0, Lorg/telegram/ui/Components/UndoView;->O:I
 
     .line 2
     .line 3
@@ -2479,7 +2483,7 @@
     return p0
 .end method
 
-.method public g(IJ)V
+.method public g(JI)V
     .locals 0
 
     .line 1
@@ -2490,7 +2494,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/Components/UndoView;->V:Landroid/graphics/drawable/ShapeDrawable;
+    iget-object p0, p0, Lorg/telegram/ui/Components/UndoView;->b0:Landroid/graphics/drawable/ShapeDrawable;
 
     .line 2
     .line 3
@@ -2512,7 +2516,7 @@
     .locals 0
 
     .line 1
-    iget p0, p0, Lorg/telegram/ui/Components/UndoView;->i0:F
+    iget p0, p0, Lorg/telegram/ui/Components/UndoView;->l0:F
 
     .line 2
     .line 3
@@ -2537,11 +2541,11 @@
     const/4 p1, 0x1
 
     .line 2
-    iput-boolean p1, p0, Lorg/telegram/ui/Components/UndoView;->a0:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/Components/UndoView;->d0:Z
 
     .line 3
     .line 4
-    iget-object p1, p0, Lorg/telegram/ui/Components/UndoView;->V:Landroid/graphics/drawable/ShapeDrawable;
+    iget-object p1, p0, Lorg/telegram/ui/Components/UndoView;->b0:Landroid/graphics/drawable/ShapeDrawable;
 
     .line 5
     .line 6
@@ -2550,29 +2554,29 @@
     .line 7
     .line 8
     .line 9
-    invoke-static {p2, p1}, Lgkb;->C1(ILandroid/graphics/drawable/Drawable;)V
+    invoke-static {p2, p1}, Lw7e;->B1(ILandroid/graphics/drawable/Drawable;)V
 
     .line 10
     .line 11
     .line 12
-    iget-object p1, p0, Lorg/telegram/ui/Components/UndoView;->b:Ltb1;
+    iget-object p1, p0, Lorg/telegram/ui/Components/UndoView;->b:Lgc1;
 
     .line 13
     .line 14
-    invoke-static {p1}, Lelb;->q(Landroid/view/View;)V
+    invoke-static {p1}, Lz8e;->q(Landroid/view/View;)V
 
     .line 15
     .line 16
     .line 17
-    sget p2, Lgkb;->vj:I
+    sget p2, Lw7e;->pj:I
 
     .line 18
     .line 19
-    iget-object v0, p0, Lorg/telegram/ui/Components/UndoView;->W:Lckb;
+    iget-object v0, p0, Lorg/telegram/ui/Components/UndoView;->c0:Ls7e;
 
     .line 20
     .line 21
-    invoke-static {p1, p2, v0}, Lelb;->F(Landroid/widget/TextView;ILckb;)V
+    invoke-static {p1, p2, v0}, Lz8e;->F(Landroid/widget/TextView;ILs7e;)V
 
     .line 22
     .line 23
@@ -2581,12 +2585,12 @@
 
     .line 25
     .line 26
-    invoke-static {v1}, Lelb;->q(Landroid/view/View;)V
+    invoke-static {v1}, Lz8e;->q(Landroid/view/View;)V
 
     .line 27
     .line 28
     .line 29
-    invoke-static {v1, p2, v0}, Lelb;->F(Landroid/widget/TextView;ILckb;)V
+    invoke-static {v1, p2, v0}, Lz8e;->F(Landroid/widget/TextView;ILs7e;)V
 
     .line 30
     .line 31
@@ -2604,7 +2608,7 @@
     .line 37
     .line 38
     .line 39
-    iget-object p1, p0, Lorg/telegram/ui/Components/UndoView;->b0:Ljava/util/ArrayList;
+    iget-object p1, p0, Lorg/telegram/ui/Components/UndoView;->e0:Ljava/util/ArrayList;
 
     .line 40
     .line 41
@@ -2620,11 +2624,11 @@
     move-result v0
 
     .line 47
-    iget-object v1, p0, Lorg/telegram/ui/Components/UndoView;->d0:Ljava/util/ArrayList;
+    iget-object v1, p0, Lorg/telegram/ui/Components/UndoView;->g0:Ljava/util/ArrayList;
 
     .line 48
     .line 49
-    iget-object v2, p0, Lorg/telegram/ui/Components/UndoView;->c0:Ljava/util/ArrayList;
+    iget-object v2, p0, Lorg/telegram/ui/Components/UndoView;->f0:Ljava/util/ArrayList;
 
     .line 50
     .line 51
@@ -2680,7 +2684,7 @@
     .line 78
     .line 79
     :cond_1
-    iget-object p0, p0, Lorg/telegram/ui/Components/UndoView;->f:Lkz8;
+    iget-object p0, p0, Lorg/telegram/ui/Components/UndoView;->f:Lx09;
 
     .line 80
     .line 81
@@ -2689,12 +2693,12 @@
     .line 82
     .line 83
     .line 84
-    invoke-virtual {p0, p1, p2}, Lkz8;->h(ILjava/lang/String;)V
+    invoke-virtual {p0, p1, p2}, Lx09;->h(ILjava/lang/String;)V
 
     .line 85
     .line 86
     .line 87
-    invoke-virtual {p0, p1, v0}, Lkz8;->h(ILjava/lang/String;)V
+    invoke-virtual {p0, p1, v0}, Lx09;->h(ILjava/lang/String;)V
 
     .line 88
     .line 89
@@ -2706,7 +2710,7 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/UndoView;->b0:Ljava/util/ArrayList;
+    iget-object v0, p0, Lorg/telegram/ui/Components/UndoView;->e0:Ljava/util/ArrayList;
 
     .line 2
     .line 3
@@ -2718,11 +2722,11 @@
     move-result v1
 
     .line 7
-    iget-object v2, p0, Lorg/telegram/ui/Components/UndoView;->d0:Ljava/util/ArrayList;
+    iget-object v2, p0, Lorg/telegram/ui/Components/UndoView;->g0:Ljava/util/ArrayList;
 
     .line 8
     .line 9
-    iget-object v3, p0, Lorg/telegram/ui/Components/UndoView;->c0:Ljava/util/ArrayList;
+    iget-object v3, p0, Lorg/telegram/ui/Components/UndoView;->f0:Ljava/util/ArrayList;
 
     .line 10
     .line 11
@@ -2792,11 +2796,11 @@
     .line 44
     .line 45
     :goto_0
-    iget-object v0, p0, Lorg/telegram/ui/Components/UndoView;->W:Lckb;
+    iget-object v0, p0, Lorg/telegram/ui/Components/UndoView;->c0:Ls7e;
 
     .line 46
     .line 47
-    invoke-static {p1, v0}, Lgkb;->w0(ILckb;)I
+    invoke-static {p1, v0}, Lw7e;->u0(ILs7e;)I
 
     .line 48
     .line 49
@@ -2816,11 +2820,11 @@
 
     .line 56
     :cond_1
-    iget-object p0, p0, Lorg/telegram/ui/Components/UndoView;->f:Lkz8;
+    iget-object p0, p0, Lorg/telegram/ui/Components/UndoView;->f:Lx09;
 
     .line 57
     .line 58
-    invoke-virtual {p0, p1, p2}, Lkz8;->h(ILjava/lang/String;)V
+    invoke-virtual {p0, p1, p2}, Lx09;->h(ILjava/lang/String;)V
 
     .line 59
     .line 60
@@ -2837,16 +2841,16 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Lorg/telegram/ui/Components/UndoView;->b:Ltb1;
+    iget-object v0, p0, Lorg/telegram/ui/Components/UndoView;->b:Lgc1;
 
     .line 5
     .line 6
-    invoke-virtual {v0}, Lu26;->invalidate()V
+    invoke-virtual {v0}, Lc56;->invalidate()V
 
     .line 7
     .line 8
     .line 9
-    iget-object p0, p0, Lorg/telegram/ui/Components/UndoView;->f:Lkz8;
+    iget-object p0, p0, Lorg/telegram/ui/Components/UndoView;->f:Lx09;
 
     .line 10
     .line 11
@@ -3010,7 +3014,7 @@
 .end method
 
 .method public final n(Ljava/util/ArrayList;ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Runnable;Ljava/lang/Runnable;)V
-    .locals 38
+    .locals 37
 
     move-object/from16 v1, p0
 
@@ -3029,7 +3033,7 @@
     .line 1
     const-string v7, "tg://openmessage?user_id="
 
-    invoke-static {}, Lnl;->E3()Z
+    invoke-static {}, Lgm;->H3()Z
 
     move-result v8
 
@@ -3049,7 +3053,7 @@
 
     if-nez v8, :cond_0
 
-    iget v8, v1, Lorg/telegram/ui/Components/UndoView;->L:I
+    iget v8, v1, Lorg/telegram/ui/Components/UndoView;->O:I
 
     if-eq v8, v15, :cond_ab
 
@@ -3071,7 +3075,7 @@
 
     .line 2
     :cond_0
-    iget-object v8, v1, Lorg/telegram/ui/Components/UndoView;->N:Ljava/lang/Runnable;
+    iget-object v8, v1, Lorg/telegram/ui/Components/UndoView;->Q:Ljava/lang/Runnable;
 
     if-eqz v8, :cond_1
 
@@ -3082,25 +3086,25 @@
     const/4 v8, 0x1
 
     .line 4
-    iput-boolean v8, v1, Lorg/telegram/ui/Components/UndoView;->R:Z
+    iput-boolean v8, v1, Lorg/telegram/ui/Components/UndoView;->U:Z
 
     .line 5
-    iput-object v5, v1, Lorg/telegram/ui/Components/UndoView;->N:Ljava/lang/Runnable;
+    iput-object v5, v1, Lorg/telegram/ui/Components/UndoView;->Q:Ljava/lang/Runnable;
 
     .line 6
-    iput-object v6, v1, Lorg/telegram/ui/Components/UndoView;->O:Ljava/lang/Runnable;
+    iput-object v6, v1, Lorg/telegram/ui/Components/UndoView;->R:Ljava/lang/Runnable;
 
     .line 7
-    iput-object v0, v1, Lorg/telegram/ui/Components/UndoView;->M:Ljava/util/ArrayList;
+    iput-object v0, v1, Lorg/telegram/ui/Components/UndoView;->P:Ljava/util/ArrayList;
 
     const/4 v11, 0x0
 
     .line 8
     invoke-virtual {v0, v11}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
-    move-result-object v18
+    move-result-object v17
 
-    move-object/from16 v12, v18
+    move-object/from16 v12, v17
 
     check-cast v12, Ljava/lang/Long;
 
@@ -3109,12 +3113,12 @@
     move-result-wide v13
 
     .line 9
-    iput v2, v1, Lorg/telegram/ui/Components/UndoView;->L:I
+    iput v2, v1, Lorg/telegram/ui/Components/UndoView;->O:I
 
     const-wide/16 v9, 0x1388
 
     .line 10
-    iput-wide v9, v1, Lorg/telegram/ui/Components/UndoView;->H:J
+    iput-wide v9, v1, Lorg/telegram/ui/Components/UndoView;->K:J
 
     .line 11
     iput-object v3, v1, Lorg/telegram/ui/Components/UndoView;->w:Ljava/lang/Object;
@@ -3127,12 +3131,12 @@
 
     move-result-wide v9
 
-    iput-wide v9, v1, Lorg/telegram/ui/Components/UndoView;->P:J
+    iput-wide v9, v1, Lorg/telegram/ui/Components/UndoView;->S:J
 
-    const v9, 0x7f0fd2b7
+    const v9, 0x7f0fd223
 
     .line 14
-    invoke-static {v9}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static {v9}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v9
 
@@ -3146,7 +3150,7 @@
     invoke-virtual {v9, v11}, Landroid/widget/ImageView;->setVisibility(I)V
 
     .line 16
-    iget-object v15, v1, Lorg/telegram/ui/Components/UndoView;->f:Lkz8;
+    iget-object v15, v1, Lorg/telegram/ui/Components/UndoView;->f:Lx09;
 
     invoke-virtual {v15, v11, v11, v11, v11}, Landroid/view/View;->setPadding(IIII)V
 
@@ -3159,14 +3163,14 @@
     invoke-virtual {v15, v11}, Landroid/view/View;->setScaleY(F)V
 
     .line 19
-    iget-object v11, v1, Lorg/telegram/ui/Components/UndoView;->b:Ltb1;
+    iget-object v11, v1, Lorg/telegram/ui/Components/UndoView;->b:Lgc1;
 
     const/high16 v6, 0x41700000    # 15.0f
 
     invoke-virtual {v11, v8, v6}, Landroid/widget/TextView;->setTextSize(IF)V
 
     .line 20
-    iget-object v6, v1, Lorg/telegram/ui/Components/UndoView;->h:Lqb0;
+    iget-object v6, v1, Lorg/telegram/ui/Components/UndoView;->h:Lmc0;
 
     const/16 v8, 0x8
 
@@ -3182,18 +3186,18 @@
 
     invoke-virtual {v8}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    move-result-object v21
+    move-result-object v20
 
-    move-object/from16 v22, v12
+    move-object/from16 v21, v12
 
-    move-object/from16 v12, v21
+    move-object/from16 v12, v20
 
     check-cast v12, Landroid/widget/FrameLayout$LayoutParams;
 
-    const/high16 v21, 0x42680000    # 58.0f
+    const/high16 v20, 0x42680000    # 58.0f
 
     .line 23
-    invoke-static/range {v21 .. v21}, Lnl;->M(F)I
+    invoke-static/range {v20 .. v20}, Lgm;->M(F)I
 
     move-result v0
 
@@ -3213,10 +3217,10 @@
     .line 25
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
-    const/high16 v23, 0x41500000    # 13.0f
+    const/high16 v22, 0x41500000    # 13.0f
 
     .line 26
-    invoke-static/range {v23 .. v23}, Lnl;->M(F)I
+    invoke-static/range {v22 .. v22}, Lgm;->M(F)I
 
     move-result v0
 
@@ -3241,14 +3245,14 @@
 
     check-cast v9, Landroid/widget/FrameLayout$LayoutParams;
 
-    move-object/from16 v25, v0
+    move-object/from16 v24, v0
 
     const/16 v0, 0x13
 
     .line 30
     iput v0, v9, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
 
-    move-object/from16 v26, v10
+    move-object/from16 v25, v10
 
     const/4 v10, 0x0
 
@@ -3257,10 +3261,10 @@
 
     iput v10, v9, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
-    const/high16 v27, 0x40400000    # 3.0f
+    const/high16 v26, 0x40400000    # 3.0f
 
     .line 32
-    invoke-static/range {v27 .. v27}, Lnl;->M(F)I
+    invoke-static/range {v26 .. v26}, Lgm;->M(F)I
 
     move-result v0
 
@@ -3269,7 +3273,7 @@
     const/high16 v0, 0x42580000    # 54.0f
 
     .line 33
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     move-result v0
 
@@ -3294,11 +3298,11 @@
 
     .line 36
     :cond_3
-    new-instance v0, Lg5c;
+    new-instance v0, Ltse;
 
     const/4 v10, 0x1
 
-    invoke-direct {v0, v1, v10}, Lg5c;-><init>(Lorg/telegram/ui/Components/UndoView;B)V
+    invoke-direct {v0, v1, v10}, Ltse;-><init>(Lorg/telegram/ui/Components/UndoView;B)V
 
     invoke-virtual {v1, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -3316,11 +3320,11 @@
     invoke-virtual {v1, v10}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 39
-    new-instance v0, Lcnb;
+    new-instance v0, Luse;
 
-    const/4 v10, 0x5
+    const/4 v10, 0x0
 
-    invoke-direct {v0, v10}, Lcnb;-><init>(B)V
+    invoke-direct {v0, v10}, Luse;-><init>(B)V
 
     invoke-virtual {v1, v0}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
 
@@ -3335,25 +3339,25 @@
 
     move-result v0
 
-    const v29, 0x7f0e0197
+    const v28, 0x7f0e01a8
 
-    move-object/from16 v30, v11
+    move-object/from16 v29, v11
 
-    const/high16 v31, 0x41000000    # 8.0f
+    const/high16 v30, 0x41000000    # 8.0f
 
-    const/high16 v32, 0x40c00000    # 6.0f
+    const/high16 v31, 0x40c00000    # 6.0f
 
     const-string v11, ""
 
     iget-object v10, v1, Lorg/telegram/ui/Components/UndoView;->n:Landroid/widget/LinearLayout;
 
-    move-object/from16 v34, v9
+    move-object/from16 v33, v9
 
     iget v9, v1, Lorg/telegram/ui/Components/UndoView;->y:I
 
-    move/from16 v37, v9
+    move/from16 v36, v9
 
-    move-object/from16 v36, v10
+    move-object/from16 v35, v10
 
     const/16 v9, 0x24
 
@@ -3368,44 +3372,44 @@
     .line 42
     invoke-virtual {v8, v10}, Landroid/widget/TextView;->setSingleLine(Z)V
 
-    const v0, 0x7f0fd878
+    const v0, 0x7f0fd7e6
 
     .line 43
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
-    const v2, 0x7f0fd877
+    const v2, 0x7f0fd7e5
 
     .line 44
-    invoke-static {v2}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static {v2}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-static {v2, v5}, Lnl;->R2(Ljava/lang/String;Ljava/lang/Runnable;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v2, v5}, Lgm;->U2(Ljava/lang/String;Ljava/lang/Runnable;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v2
 
     const/4 v10, 0x0
 
     .line 45
-    iput-object v10, v1, Lorg/telegram/ui/Components/UndoView;->N:Ljava/lang/Runnable;
+    iput-object v10, v1, Lorg/telegram/ui/Components/UndoView;->Q:Ljava/lang/Runnable;
 
     const-wide/16 v3, 0xfa0
 
     .line 46
-    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->H:J
+    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->K:J
 
-    const v3, 0x7f0e0104
+    const v3, 0x7f0e0112
 
     move-object v10, v2
 
     move v2, v3
 
     :goto_1
-    move-object/from16 v5, v30
+    move-object/from16 v5, v29
 
-    goto/16 :goto_2e
+    goto/16 :goto_30
 
     :cond_5
     const/16 v0, 0x4a
@@ -3417,30 +3421,30 @@
     .line 47
     invoke-virtual {v8, v10}, Landroid/widget/TextView;->setSingleLine(Z)V
 
-    const v0, 0x7f0fdc67
+    const v0, 0x7f0fdbf8
 
     .line 48
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
-    const v2, 0x7f0fdc58
+    const v2, 0x7f0fdbe9
 
     .line 49
     new-array v3, v10, [Ljava/lang/Object;
 
     const-string v4, "ReportSentInfo"
 
-    invoke-static {v2, v4, v3}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v2, v4, v3}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
     const-wide/16 v3, 0xfa0
 
     .line 50
-    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->H:J
+    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->K:J
 
-    const v2, 0x7f0e0071
+    const v2, 0x7f0e0080
 
     goto :goto_1
 
@@ -3454,22 +3458,22 @@
     .line 51
     move-object v0, v3
 
-    check-cast v0, Lorg/telegram/tgnet/TLRPC$User;
+    check-cast v0, Lioc;
 
     .line 52
     move-object v2, v4
 
-    check-cast v2, Lorg/telegram/tgnet/TLRPC$Chat;
+    check-cast v2, Lkjb;
 
     .line 53
-    invoke-static {v2}, Lha2;->W(Lorg/telegram/tgnet/TLRPC$Chat;)Z
+    invoke-static {v2}, Lia2;->W(Lkjb;)Z
 
     move-result v2
 
     if-eqz v2, :cond_7
 
     .line 54
-    invoke-static {v0}, Lr7c;->j(Lorg/telegram/tgnet/TLRPC$User;)Ljava/lang/String;
+    invoke-static {v0}, Leve;->j(Lioc;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -3477,19 +3481,19 @@
 
     new-array v3, v10, [Ljava/lang/Object;
 
-    const/16 v19, 0x0
+    const/16 v18, 0x0
 
-    aput-object v2, v3, v19
+    aput-object v2, v3, v18
 
-    const v2, 0x7f0fd11e
+    const v2, 0x7f0fd089
 
     const-string v4, "VoipChannelInvitedUser"
 
-    invoke-static {v2, v4, v3}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v2, v4, v3}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-static {v2}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v2}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v2
 
@@ -3498,47 +3502,47 @@
     :cond_7
     const/4 v10, 0x1
 
-    const/16 v19, 0x0
+    const/16 v18, 0x0
 
     .line 55
-    invoke-static {v0}, Lr7c;->j(Lorg/telegram/tgnet/TLRPC$User;)Ljava/lang/String;
+    invoke-static {v0}, Leve;->j(Lioc;)Ljava/lang/String;
 
     move-result-object v2
 
     new-array v3, v10, [Ljava/lang/Object;
 
-    aput-object v2, v3, v19
+    aput-object v2, v3, v18
 
-    const v2, 0x7f0fd0b2
+    const v2, 0x7f0fd01d
 
     const-string v4, "VoipGroupInvitedUser"
 
-    invoke-static {v2, v4, v3}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v2, v4, v3}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-static {v2}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v2}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v2
 
     .line 56
     :goto_2
-    new-instance v3, Le90;
+    new-instance v3, Lca0;
 
-    invoke-direct {v3}, Le90;-><init>()V
+    invoke-direct {v3}, Lca0;-><init>()V
 
     .line 57
-    invoke-static {v5}, Lnl;->M(F)I
+    invoke-static {v5}, Lgm;->M(F)I
 
     move-result v4
 
-    invoke-virtual {v3, v4}, Le90;->s(I)V
+    invoke-virtual {v3, v4}, Lca0;->s(I)V
 
     .line 58
-    invoke-virtual {v3, v0}, Le90;->q(Lorg/telegram/tgnet/TLRPC$User;)V
+    invoke-virtual {v3, v0}, Lca0;->p(Lioc;)V
 
     .line 59
-    invoke-virtual {v6, v0, v3}, Lqb0;->g(Lorg/telegram/tgnet/TLObject;Le90;)V
+    invoke-virtual {v6, v0, v3}, Lmc0;->g(Lorg/telegram/tgnet/TLObject;Lca0;)V
 
     const/4 v10, 0x0
 
@@ -3548,12 +3552,12 @@
     const-wide/16 v3, 0xbb8
 
     .line 61
-    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->H:J
+    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->K:J
 
     move-object v0, v2
 
     :goto_3
-    move-object/from16 v5, v30
+    move-object/from16 v5, v29
 
     :goto_4
     const/4 v2, 0x0
@@ -3562,7 +3566,7 @@
     :goto_5
     const/4 v10, 0x0
 
-    goto/16 :goto_2e
+    goto/16 :goto_30
 
     :cond_9
     const/16 v0, 0x2c
@@ -3572,27 +3576,27 @@
     .line 62
     move-object v0, v4
 
-    check-cast v0, Lorg/telegram/tgnet/TLRPC$Chat;
+    check-cast v0, Lkjb;
 
     .line 63
-    instance-of v2, v3, Lorg/telegram/tgnet/TLRPC$User;
+    instance-of v2, v3, Lioc;
 
     if-eqz v2, :cond_b
 
     .line 64
     move-object v2, v3
 
-    check-cast v2, Lorg/telegram/tgnet/TLRPC$User;
+    check-cast v2, Lioc;
 
     .line 65
-    invoke-static {v0}, Lha2;->W(Lorg/telegram/tgnet/TLRPC$Chat;)Z
+    invoke-static {v0}, Lia2;->W(Lkjb;)Z
 
     move-result v0
 
     if-eqz v0, :cond_a
 
     .line 66
-    invoke-static {v2}, Lr7c;->j(Lorg/telegram/tgnet/TLRPC$User;)Ljava/lang/String;
+    invoke-static {v2}, Leve;->j(Lioc;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -3600,17 +3604,17 @@
 
     new-array v2, v10, [Ljava/lang/Object;
 
-    const/16 v19, 0x0
+    const/16 v18, 0x0
 
-    aput-object v0, v2, v19
+    aput-object v0, v2, v18
 
-    const v0, 0x7f0fd101
+    const v0, 0x7f0fd06c
 
-    invoke-static {v0, v2}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v2}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
@@ -3619,24 +3623,24 @@
     :cond_a
     const/4 v10, 0x1
 
-    const/16 v19, 0x0
+    const/16 v18, 0x0
 
     .line 67
-    invoke-static {v2}, Lr7c;->j(Lorg/telegram/tgnet/TLRPC$User;)Ljava/lang/String;
+    invoke-static {v2}, Leve;->j(Lioc;)Ljava/lang/String;
 
     move-result-object v0
 
     new-array v2, v10, [Ljava/lang/Object;
 
-    aput-object v0, v2, v19
+    aput-object v0, v2, v18
 
-    const v0, 0x7f0fd0ea
+    const v0, 0x7f0fd055
 
-    invoke-static {v0, v2}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v2}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
@@ -3644,22 +3648,22 @@
 
     .line 68
     :cond_b
-    instance-of v2, v3, Lorg/telegram/tgnet/TLRPC$Chat;
+    instance-of v2, v3, Lkjb;
 
     if-eqz v2, :cond_d
 
     .line 69
     move-object v2, v3
 
-    check-cast v2, Lorg/telegram/tgnet/TLRPC$Chat;
+    check-cast v2, Lkjb;
 
     .line 70
-    invoke-static {v0}, Lha2;->W(Lorg/telegram/tgnet/TLRPC$Chat;)Z
+    invoke-static {v0}, Lia2;->W(Lkjb;)Z
 
     move-result v0
 
     .line 71
-    iget-object v2, v2, Lorg/telegram/tgnet/TLRPC$Chat;->title:Ljava/lang/String;
+    iget-object v2, v2, Lkjb;->title:Ljava/lang/String;
 
     const/4 v10, 0x1
 
@@ -3668,37 +3672,37 @@
     .line 72
     new-array v0, v10, [Ljava/lang/Object;
 
-    const/16 v19, 0x0
+    const/16 v18, 0x0
 
-    aput-object v2, v0, v19
+    aput-object v2, v0, v18
 
-    const v2, 0x7f0fd126
+    const v2, 0x7f0fd091
 
-    invoke-static {v2, v0}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v2, v0}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
     goto :goto_6
 
     :cond_c
-    const/16 v19, 0x0
+    const/16 v18, 0x0
 
     .line 73
     new-array v0, v10, [Ljava/lang/Object;
 
-    aput-object v2, v0, v19
+    aput-object v2, v0, v18
 
-    const v2, 0x7f0fd0fb
+    const v2, 0x7f0fd066
 
-    invoke-static {v2, v0}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v2, v0}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
@@ -3709,24 +3713,24 @@
 
     .line 74
     :goto_6
-    new-instance v2, Le90;
+    new-instance v2, Lca0;
 
-    invoke-direct {v2}, Le90;-><init>()V
+    invoke-direct {v2}, Lca0;-><init>()V
 
     .line 75
-    invoke-static {v5}, Lnl;->M(F)I
+    invoke-static {v5}, Lgm;->M(F)I
 
     move-result v4
 
-    invoke-virtual {v2, v4}, Le90;->s(I)V
+    invoke-virtual {v2, v4}, Lca0;->s(I)V
 
     .line 76
     check-cast v3, Lorg/telegram/tgnet/TLObject;
 
-    invoke-virtual {v2, v3}, Le90;->o(Lorg/telegram/tgnet/TLObject;)V
+    invoke-virtual {v2, v3}, Lca0;->q(Lorg/telegram/tgnet/TLObject;)V
 
     .line 77
-    invoke-virtual {v6, v3, v2}, Lqb0;->g(Lorg/telegram/tgnet/TLObject;Le90;)V
+    invoke-virtual {v6, v3, v2}, Lmc0;->g(Lorg/telegram/tgnet/TLObject;Lca0;)V
 
     const/4 v10, 0x0
 
@@ -3736,7 +3740,7 @@
     const-wide/16 v3, 0xbb8
 
     .line 79
-    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->H:J
+    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->K:J
 
     goto/16 :goto_3
 
@@ -3746,39 +3750,39 @@
     if-ne v2, v10, :cond_11
 
     .line 80
-    new-instance v0, Le90;
+    new-instance v0, Lca0;
 
-    invoke-direct {v0}, Le90;-><init>()V
+    invoke-direct {v0}, Lca0;-><init>()V
 
     .line 81
-    invoke-static {v5}, Lnl;->M(F)I
+    invoke-static {v5}, Lgm;->M(F)I
 
     move-result v2
 
-    invoke-virtual {v0, v2}, Le90;->s(I)V
+    invoke-virtual {v0, v2}, Lca0;->s(I)V
 
     .line 82
-    instance-of v2, v3, Lorg/telegram/tgnet/TLRPC$User;
+    instance-of v2, v3, Lioc;
 
     if-eqz v2, :cond_f
 
     .line 83
     move-object v2, v3
 
-    check-cast v2, Lorg/telegram/tgnet/TLRPC$User;
+    check-cast v2, Lioc;
 
     .line 84
-    invoke-virtual {v0, v2}, Le90;->q(Lorg/telegram/tgnet/TLRPC$User;)V
+    invoke-virtual {v0, v2}, Lca0;->p(Lioc;)V
 
     .line 85
-    invoke-virtual {v6, v2, v0}, Lqb0;->g(Lorg/telegram/tgnet/TLObject;Le90;)V
+    invoke-virtual {v6, v2, v0}, Lmc0;->g(Lorg/telegram/tgnet/TLObject;Lca0;)V
 
     .line 86
-    iget-object v0, v2, Lorg/telegram/tgnet/TLRPC$User;->first_name:Ljava/lang/String;
+    iget-object v0, v2, Lioc;->first_name:Ljava/lang/String;
 
-    iget-object v2, v2, Lorg/telegram/tgnet/TLRPC$User;->last_name:Ljava/lang/String;
+    iget-object v2, v2, Lioc;->last_name:Ljava/lang/String;
 
-    invoke-static {v0, v2}, Lvs2;->n(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v2}, Lws2;->o(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -3788,25 +3792,25 @@
     :cond_f
     move-object v2, v3
 
-    check-cast v2, Lorg/telegram/tgnet/TLRPC$Chat;
+    check-cast v2, Lkjb;
 
     .line 88
-    invoke-virtual {v0, v2}, Le90;->p(Lorg/telegram/tgnet/TLRPC$Chat;)V
+    invoke-virtual {v0, v2}, Lca0;->o(Lkjb;)V
 
     .line 89
-    invoke-virtual {v6, v2, v0}, Lqb0;->g(Lorg/telegram/tgnet/TLObject;Le90;)V
+    invoke-virtual {v6, v2, v0}, Lmc0;->g(Lorg/telegram/tgnet/TLObject;Lca0;)V
 
     .line 90
-    iget-object v0, v2, Lorg/telegram/tgnet/TLRPC$Chat;->title:Ljava/lang/String;
+    iget-object v0, v2, Lkjb;->title:Ljava/lang/String;
 
     .line 91
     :goto_7
     move-object v2, v4
 
-    check-cast v2, Lorg/telegram/tgnet/TLRPC$Chat;
+    check-cast v2, Lkjb;
 
     .line 92
-    invoke-static {v2}, Lha2;->W(Lorg/telegram/tgnet/TLRPC$Chat;)Z
+    invoke-static {v2}, Lia2;->W(Lkjb;)Z
 
     move-result v2
 
@@ -3821,15 +3825,15 @@
 
     aput-object v0, v2, v3
 
-    const v0, 0x7f0fd102
+    const v0, 0x7f0fd06d
 
     const-string v4, "VoipChannelUserChanged"
 
-    invoke-static {v0, v4, v2}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v4, v2}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
@@ -3845,15 +3849,15 @@
 
     aput-object v0, v2, v3
 
-    const v0, 0x7f0fd077
+    const v0, 0x7f0fcfe2
 
     const-string v4, "VoipGroupUserChanged"
 
-    invoke-static {v0, v4, v2}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v4, v2}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
@@ -3864,7 +3868,7 @@
     const-wide/16 v5, 0xbb8
 
     .line 96
-    iput-wide v5, v1, Lorg/telegram/ui/Components/UndoView;->H:J
+    iput-wide v5, v1, Lorg/telegram/ui/Components/UndoView;->K:J
 
     goto/16 :goto_3
 
@@ -3875,19 +3879,19 @@
 
     if-ne v2, v10, :cond_12
 
-    const v0, 0x7f0fd0c4
+    const v0, 0x7f0fd02f
 
     .line 97
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     .line 98
-    iput-wide v5, v1, Lorg/telegram/ui/Components/UndoView;->H:J
+    iput-wide v5, v1, Lorg/telegram/ui/Components/UndoView;->K:J
 
-    move/from16 v2, v29
+    move/from16 v2, v28
 
-    move-object/from16 v5, v30
+    move-object/from16 v5, v29
 
     goto/16 :goto_5
 
@@ -3904,7 +3908,7 @@
     const-wide/16 v2, 0x1388
 
     .line 100
-    iput-wide v2, v1, Lorg/telegram/ui/Components/UndoView;->H:J
+    iput-wide v2, v1, Lorg/telegram/ui/Components/UndoView;->K:J
 
     .line 101
     iget-object v2, v1, Lorg/telegram/ui/Components/UndoView;->s:Lorg/telegram/ui/ActionBar/e;
@@ -3925,51 +3929,51 @@
     .line 103
     invoke-virtual {v1, v10}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
 
-    move-object/from16 v5, v30
+    move-object/from16 v5, v29
 
     .line 104
     invoke-virtual {v5, v10}, Landroid/widget/TextView;->setMovementMethod(Landroid/text/method/MovementMethod;)V
 
     .line 105
-    new-instance v3, La5b;
+    new-instance v3, Lp5b;
 
     const/16 v4, 0xc
 
-    invoke-direct {v3, v1, v2, v4}, La5b;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v3, v1, v2, v4}, Lp5b;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     invoke-virtual {v1, v3}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     goto :goto_9
 
     :cond_13
-    move-object/from16 v5, v30
+    move-object/from16 v5, v29
 
     :goto_9
-    const v2, 0x7f0e00b5
+    const v2, 0x7f0e00c6
 
     goto/16 :goto_5
 
     :cond_14
-    move-object/from16 v5, v30
+    move-object/from16 v5, v29
 
-    const v6, 0x7f0e0198
+    const v6, 0x7f0e01a9
 
     const/16 v10, 0x1e
 
     if-ne v2, v10, :cond_16
 
     .line 106
-    instance-of v0, v3, Lorg/telegram/tgnet/TLRPC$User;
+    instance-of v0, v3, Lioc;
 
     if-eqz v0, :cond_15
 
     .line 107
     move-object v0, v3
 
-    check-cast v0, Lorg/telegram/tgnet/TLRPC$User;
+    check-cast v0, Lioc;
 
     .line 108
-    invoke-static {v0}, Lr7c;->j(Lorg/telegram/tgnet/TLRPC$User;)Ljava/lang/String;
+    invoke-static {v0}, Leve;->j(Lioc;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -3982,10 +3986,10 @@
     :cond_15
     move-object v0, v3
 
-    check-cast v0, Lorg/telegram/tgnet/TLRPC$Chat;
+    check-cast v0, Lkjb;
 
     .line 110
-    iget-object v0, v0, Lorg/telegram/tgnet/TLRPC$Chat;->title:Ljava/lang/String;
+    iget-object v0, v0, Lkjb;->title:Ljava/lang/String;
 
     goto :goto_a
 
@@ -3993,26 +3997,26 @@
     :goto_b
     new-array v2, v10, [Ljava/lang/Object;
 
-    const/16 v19, 0x0
+    const/16 v18, 0x0
 
-    aput-object v0, v2, v19
+    aput-object v0, v2, v18
 
-    const v0, 0x7f0fd079
+    const v0, 0x7f0fcfe4
 
     const-string v3, "VoipGroupUserCantNowSpeak"
 
-    invoke-static {v0, v3, v2}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v3, v2}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
     const-wide/16 v3, 0xbb8
 
     .line 112
-    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->H:J
+    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->K:J
 
     :goto_c
     move v2, v6
@@ -4025,17 +4029,17 @@
     if-ne v2, v10, :cond_19
 
     .line 113
-    instance-of v0, v3, Lorg/telegram/tgnet/TLRPC$User;
+    instance-of v0, v3, Lioc;
 
     if-eqz v0, :cond_17
 
     .line 114
     move-object v0, v3
 
-    check-cast v0, Lorg/telegram/tgnet/TLRPC$User;
+    check-cast v0, Lioc;
 
     .line 115
-    invoke-static {v0}, Lr7c;->j(Lorg/telegram/tgnet/TLRPC$User;)Ljava/lang/String;
+    invoke-static {v0}, Leve;->j(Lioc;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -4046,17 +4050,17 @@
 
     .line 116
     :cond_17
-    instance-of v0, v3, Lorg/telegram/tgnet/TLRPC$Chat;
+    instance-of v0, v3, Lkjb;
 
     if-eqz v0, :cond_18
 
     .line 117
     move-object v0, v3
 
-    check-cast v0, Lorg/telegram/tgnet/TLRPC$Chat;
+    check-cast v0, Lkjb;
 
     .line 118
-    iget-object v0, v0, Lorg/telegram/tgnet/TLRPC$Chat;->title:Ljava/lang/String;
+    iget-object v0, v0, Lkjb;->title:Ljava/lang/String;
 
     goto :goto_d
 
@@ -4069,51 +4073,53 @@
     :goto_e
     new-array v2, v10, [Ljava/lang/Object;
 
-    const/16 v19, 0x0
+    const/16 v18, 0x0
 
-    aput-object v0, v2, v19
+    aput-object v0, v2, v18
 
-    const v0, 0x7f0fd078
+    const v0, 0x7f0fcfe3
 
     const-string v3, "VoipGroupUserCantNowSpeakForYou"
 
-    invoke-static {v0, v3, v2}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v3, v2}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
     const-wide/16 v3, 0xbb8
 
     .line 120
-    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->H:J
+    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->K:J
 
     goto :goto_c
 
     :cond_19
     const/16 v6, 0x1f
 
+    const v10, 0x7f0e01af
+
     if-ne v2, v6, :cond_1b
 
     .line 121
-    instance-of v0, v3, Lorg/telegram/tgnet/TLRPC$User;
+    instance-of v0, v3, Lioc;
 
     if-eqz v0, :cond_1a
 
     .line 122
     move-object v0, v3
 
-    check-cast v0, Lorg/telegram/tgnet/TLRPC$User;
+    check-cast v0, Lioc;
 
     .line 123
-    invoke-static {v0}, Lr7c;->j(Lorg/telegram/tgnet/TLRPC$User;)Ljava/lang/String;
+    invoke-static {v0}, Leve;->j(Lioc;)Ljava/lang/String;
 
     move-result-object v0
 
     :goto_f
-    const/4 v10, 0x1
+    const/4 v2, 0x1
 
     goto :goto_10
 
@@ -4121,40 +4127,40 @@
     :cond_1a
     move-object v0, v3
 
-    check-cast v0, Lorg/telegram/tgnet/TLRPC$Chat;
+    check-cast v0, Lkjb;
 
     .line 125
-    iget-object v0, v0, Lorg/telegram/tgnet/TLRPC$Chat;->title:Ljava/lang/String;
+    iget-object v0, v0, Lkjb;->title:Ljava/lang/String;
 
     goto :goto_f
 
     .line 126
     :goto_10
-    new-array v2, v10, [Ljava/lang/Object;
+    new-array v3, v2, [Ljava/lang/Object;
 
-    const/16 v19, 0x0
+    const/16 v18, 0x0
 
-    aput-object v0, v2, v19
+    aput-object v0, v3, v18
 
-    const v0, 0x7f0fd07b
+    const v0, 0x7f0fcfe6
 
-    const-string v3, "VoipGroupUserCanNowSpeak"
+    const-string v2, "VoipGroupUserCanNowSpeak"
 
-    invoke-static {v0, v3, v2}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v2, v3}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
     const-wide/16 v3, 0xbb8
 
     .line 127
-    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->H:J
+    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->K:J
 
     :goto_11
-    const v2, 0x7f0e019e
+    move v2, v10
 
     goto/16 :goto_5
 
@@ -4164,35 +4170,35 @@
     if-ne v2, v6, :cond_1d
 
     .line 128
-    instance-of v0, v3, Lorg/telegram/tgnet/TLRPC$Chat;
+    instance-of v0, v3, Lkjb;
 
     if-eqz v0, :cond_1c
 
     .line 129
     move-object v0, v3
 
-    check-cast v0, Lorg/telegram/tgnet/TLRPC$Chat;
+    check-cast v0, Lkjb;
 
     .line 130
-    iget-object v0, v0, Lorg/telegram/tgnet/TLRPC$Chat;->title:Ljava/lang/String;
+    iget-object v0, v0, Lkjb;->title:Ljava/lang/String;
 
     const/4 v10, 0x1
 
     new-array v2, v10, [Ljava/lang/Object;
 
-    const/16 v19, 0x0
+    const/16 v18, 0x0
 
-    aput-object v0, v2, v19
+    aput-object v0, v2, v18
 
-    const v0, 0x7f0fd06f
+    const v0, 0x7f0fcfda
 
     const-string v3, "VoipGroupYouCanNowSpeakIn"
 
-    invoke-static {v0, v3, v2}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v3, v2}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
@@ -4202,14 +4208,14 @@
     goto :goto_13
 
     :cond_1c
-    const v0, 0x7f0fd070
+    const v0, 0x7f0fcfdb
 
     .line 131
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
@@ -4217,9 +4223,9 @@
 
     .line 132
     :goto_13
-    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->H:J
+    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->K:J
 
-    const v2, 0x7f0e0191
+    const v2, 0x7f0e01a2
 
     goto/16 :goto_5
 
@@ -4231,23 +4237,23 @@
     .line 133
     move-object v0, v3
 
-    check-cast v0, Lorg/telegram/tgnet/TLRPC$Chat;
+    check-cast v0, Lkjb;
 
     .line 134
-    invoke-static {v0}, Lha2;->W(Lorg/telegram/tgnet/TLRPC$Chat;)Z
+    invoke-static {v0}, Lia2;->W(Lkjb;)Z
 
     move-result v0
 
     if-eqz v0, :cond_1e
 
-    const v0, 0x7f0fd10b
+    const v0, 0x7f0fd076
 
     .line 135
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
@@ -4257,14 +4263,14 @@
     goto :goto_15
 
     :cond_1e
-    const v0, 0x7f0fd08e
+    const v0, 0x7f0fcff9
 
     .line 136
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
@@ -4272,9 +4278,9 @@
 
     .line 137
     :goto_15
-    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->H:J
+    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->K:J
 
-    const v2, 0x7f0e0076
+    const v2, 0x7f0e0085
 
     goto/16 :goto_5
 
@@ -4286,23 +4292,23 @@
     .line 138
     move-object v0, v3
 
-    check-cast v0, Lorg/telegram/tgnet/TLRPC$Chat;
+    check-cast v0, Lkjb;
 
     .line 139
-    invoke-static {v0}, Lha2;->W(Lorg/telegram/tgnet/TLRPC$Chat;)Z
+    invoke-static {v0}, Lia2;->W(Lkjb;)Z
 
     move-result v0
 
     if-eqz v0, :cond_20
 
-    const v0, 0x7f0fd10a
+    const v0, 0x7f0fd075
 
     .line 140
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
@@ -4312,14 +4318,14 @@
     goto :goto_17
 
     :cond_20
-    const v0, 0x7f0fd08d
+    const v0, 0x7f0fcff8
 
     .line 141
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
@@ -4327,51 +4333,51 @@
 
     .line 142
     :goto_17
-    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->H:J
+    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->K:J
 
-    const v2, 0x7f0e007c
+    const v2, 0x7f0e008b
 
     goto/16 :goto_5
 
     .line 143
     :cond_21
-    iget v6, v1, Lorg/telegram/ui/Components/UndoView;->L:I
+    iget v6, v1, Lorg/telegram/ui/Components/UndoView;->O:I
 
-    const/16 v10, 0x27
+    const/16 v0, 0x27
 
-    if-eq v6, v10, :cond_4c
+    if-eq v6, v0, :cond_4c
 
-    const/16 v10, 0x64
+    const/16 v0, 0x64
 
-    if-eq v6, v10, :cond_4c
+    if-eq v6, v0, :cond_4c
 
-    const/16 v10, 0x28
+    const/16 v0, 0x28
 
-    if-eq v6, v10, :cond_49
+    if-eq v6, v0, :cond_49
 
-    const/16 v10, 0x65
+    const/16 v0, 0x65
 
-    if-eq v6, v10, :cond_49
+    if-eq v6, v0, :cond_49
 
     if-ne v2, v9, :cond_23
 
     .line 144
-    instance-of v0, v3, Lorg/telegram/tgnet/TLRPC$User;
+    instance-of v0, v3, Lioc;
 
     if-eqz v0, :cond_22
 
     .line 145
     move-object v0, v3
 
-    check-cast v0, Lorg/telegram/tgnet/TLRPC$User;
+    check-cast v0, Lioc;
 
     .line 146
-    invoke-static {v0}, Lr7c;->j(Lorg/telegram/tgnet/TLRPC$User;)Ljava/lang/String;
+    invoke-static {v0}, Leve;->j(Lioc;)Ljava/lang/String;
 
     move-result-object v0
 
     :goto_18
-    const/4 v10, 0x1
+    const/4 v2, 0x1
 
     goto :goto_19
 
@@ -4379,56 +4385,56 @@
     :cond_22
     move-object v0, v3
 
-    check-cast v0, Lorg/telegram/tgnet/TLRPC$Chat;
+    check-cast v0, Lkjb;
 
     .line 148
-    iget-object v0, v0, Lorg/telegram/tgnet/TLRPC$Chat;->title:Ljava/lang/String;
+    iget-object v0, v0, Lkjb;->title:Ljava/lang/String;
 
     goto :goto_18
 
     .line 149
     :goto_19
-    new-array v2, v10, [Ljava/lang/Object;
+    new-array v3, v2, [Ljava/lang/Object;
 
-    const/16 v19, 0x0
+    const/16 v18, 0x0
 
-    aput-object v0, v2, v19
+    aput-object v0, v3, v18
 
-    const v0, 0x7f0fd07a
+    const v0, 0x7f0fcfe5
 
-    const-string v3, "VoipGroupUserCanNowSpeakForYou"
+    const-string v2, "VoipGroupUserCanNowSpeakForYou"
 
-    invoke-static {v0, v3, v2}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v2, v3}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
     const-wide/16 v3, 0xbb8
 
     .line 150
-    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->H:J
+    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->K:J
 
     goto/16 :goto_11
 
     :cond_23
-    const/16 v7, 0x20
+    const/16 v0, 0x20
 
-    if-eq v2, v7, :cond_46
+    if-eq v2, v0, :cond_46
 
-    const/16 v7, 0x66
+    const/16 v0, 0x66
 
-    if-eq v2, v7, :cond_46
+    if-eq v2, v0, :cond_46
 
-    const/16 v7, 0x9
+    const/16 v0, 0x9
 
-    if-eq v2, v7, :cond_44
+    if-eq v2, v0, :cond_44
 
-    const/16 v7, 0xa
+    const/16 v0, 0xa
 
-    if-eq v2, v7, :cond_44
+    if-eq v2, v0, :cond_44
 
     const/16 v7, 0x8
 
@@ -4437,10 +4443,10 @@
     .line 151
     move-object v0, v3
 
-    check-cast v0, Lorg/telegram/tgnet/TLRPC$User;
+    check-cast v0, Lioc;
 
     .line 152
-    invoke-static {v0}, Lr7c;->j(Lorg/telegram/tgnet/TLRPC$User;)Ljava/lang/String;
+    invoke-static {v0}, Leve;->j(Lioc;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -4452,11 +4458,11 @@
 
     aput-object v0, v2, v10
 
-    const v0, 0x7f0fe2b5
+    const v0, 0x7f0fe247
 
     const-string v3, "NowInContacts"
 
-    invoke-static {v0, v3, v2}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v3, v2}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -4468,28 +4474,28 @@
     :cond_24
     const/4 v10, 0x0
 
-    const/16 v7, 0x57
+    const/16 v0, 0x57
 
-    if-ne v2, v7, :cond_25
+    if-ne v2, v0, :cond_25
 
-    const v0, 0x7f0fdded
+    const v0, 0x7f0fdd7e
 
     .line 153
     new-array v2, v10, [Ljava/lang/Object;
 
-    invoke-static {v0, v2}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v2}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
     goto :goto_1a
 
     :cond_25
-    const/16 v7, 0x16
+    const/16 v0, 0x16
 
-    if-ne v2, v7, :cond_2b
+    if-ne v2, v0, :cond_2b
 
     .line 154
-    invoke-static {v13, v14}, Lib3;->D(J)Z
+    invoke-static {v13, v14}, Luc3;->D(J)Z
 
     move-result v0
 
@@ -4497,20 +4503,20 @@
 
     if-nez v3, :cond_26
 
-    const v0, 0x7f0fe666
+    const v0, 0x7f0fe5fd
 
     .line 155
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     goto :goto_1a
 
     :cond_26
-    const v0, 0x7f0fe665
+    const v0, 0x7f0fe5fc
 
     .line 156
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -4518,9 +4524,9 @@
 
     .line 157
     :cond_27
-    sget v0, Le7c;->t0:I
+    sget v0, Lsue;->w0:I
 
-    invoke-static {v0}, Ld97;->s1(I)Ld97;
+    invoke-static {v0}, Lra7;->w1(I)Lra7;
 
     move-result-object v0
 
@@ -4530,37 +4536,37 @@
 
     move-result-object v2
 
-    invoke-virtual {v0, v2}, Ld97;->M0(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$Chat;
+    invoke-virtual {v0, v2}, Lra7;->O0(Ljava/lang/Long;)Lkjb;
 
     move-result-object v0
 
     .line 158
-    invoke-static {v0}, Lha2;->T(Lorg/telegram/tgnet/TLRPC$Chat;)Z
+    invoke-static {v0}, Lia2;->T(Lkjb;)Z
 
     move-result v2
 
     if-eqz v2, :cond_29
 
-    iget-boolean v0, v0, Lorg/telegram/tgnet/TLRPC$Chat;->megagroup:Z
+    iget-boolean v0, v0, Lkjb;->megagroup:Z
 
     if-nez v0, :cond_29
 
     if-nez v3, :cond_28
 
-    const v0, 0x7f0fe66a
+    const v0, 0x7f0fe601
 
     .line 159
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     goto :goto_1a
 
     :cond_28
-    const v0, 0x7f0fe669
+    const v0, 0x7f0fe600
 
     .line 160
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -4569,55 +4575,55 @@
     :cond_29
     if-nez v3, :cond_2a
 
-    const v0, 0x7f0fe668
+    const v0, 0x7f0fe5ff
 
     .line 161
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     goto :goto_1a
 
     :cond_2a
-    const v0, 0x7f0fe667
+    const v0, 0x7f0fe5fe
 
     .line 162
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     goto :goto_1a
 
     :cond_2b
-    const/16 v7, 0x17
+    const/16 v0, 0x17
 
-    if-ne v2, v7, :cond_2c
+    if-ne v2, v0, :cond_2c
 
-    const v0, 0x7f0ff4d9
+    const v0, 0x7f0ff4b6
 
     .line 163
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     goto :goto_1a
 
     :cond_2c
-    const/4 v7, 0x6
+    const/4 v0, 0x6
 
-    if-ne v2, v7, :cond_2d
+    if-ne v2, v0, :cond_2d
 
-    const v0, 0x7f0ffcaa
+    const v0, 0x7f0ffc8a
 
     .line 164
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
-    const v2, 0x7f0ffca9
+    const v2, 0x7f0ffc89
 
     .line 165
-    invoke-static {v2}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static {v2}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v10
 
@@ -4625,58 +4631,54 @@
 
     const/16 v9, 0x30
 
-    goto/16 :goto_2e
+    goto/16 :goto_30
 
     :cond_2d
-    const/16 v7, 0xd
+    const/16 v0, 0xd
 
-    if-ne v6, v7, :cond_2e
+    if-ne v6, v0, :cond_2e
 
-    const v2, 0x7f0fdd47
+    const v0, 0x7f0fdcd8
 
     .line 166
-    invoke-static {v2}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v0
 
-    const v3, 0x7f0fdd46
+    const v2, 0x7f0fdcd7
 
     .line 167
-    invoke-static {v3}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static {v2}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v10
 
-    const v3, 0x7f0e01a0
+    const v2, 0x7f0e01b1
 
     :goto_1b
-    move v9, v0
+    const/16 v9, 0x2c
 
-    move-object v0, v2
-
-    move v2, v3
-
-    goto/16 :goto_2e
+    goto/16 :goto_30
 
     :cond_2e
-    const/16 v7, 0xe
+    const/16 v0, 0xe
 
-    if-ne v6, v7, :cond_2f
+    if-ne v6, v0, :cond_2f
 
-    const v2, 0x7f0fdd45
+    const v0, 0x7f0fdcd6
 
     .line 168
-    invoke-static {v2}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v0
 
-    const v3, 0x7f0fdd44
+    const v2, 0x7f0fdcd5
 
     .line 169
-    invoke-static {v3}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static {v2}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v10
 
-    const v3, 0x7f0e01a5
+    const v2, 0x7f0e01b6
 
     goto :goto_1b
 
@@ -4685,19 +4687,19 @@
 
     if-ne v2, v0, :cond_30
 
-    const v0, 0x7f0ffc99
+    const v0, 0x7f0ffc79
 
     .line 170
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     .line 171
-    invoke-static/range {v37 .. v37}, Ld97;->s1(I)Ld97;
+    invoke-static/range {v36 .. v36}, Lra7;->w1(I)Lra7;
 
     move-result-object v2
 
-    iget-object v2, v2, Ld97;->I0:Ljava/util/ArrayList;
+    iget-object v2, v2, Lra7;->L0:Ljava/util/ArrayList;
 
     invoke-virtual {v2}, Ljava/util/ArrayList;->isEmpty()Z
 
@@ -4705,10 +4707,10 @@
 
     if-eqz v2, :cond_35
 
-    const v2, 0x7f0ffc98
+    const v2, 0x7f0ffc78
 
     .line 172
-    invoke-static {v2}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static {v2}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v10
 
@@ -4728,9 +4730,9 @@
     if-ne v2, v6, :cond_31
 
     .line 173
-    iget-object v0, v1, Lorg/telegram/ui/Components/UndoView;->T:Ljava/lang/CharSequence;
+    iget-object v0, v1, Lorg/telegram/ui/Components/UndoView;->W:Ljava/lang/CharSequence;
 
-    const v2, 0x7f0e0074
+    const v2, 0x7f0e0083
 
     goto/16 :goto_5
 
@@ -4742,24 +4744,24 @@
     .line 174
     move-object v0, v3
 
-    check-cast v0, Lkk6;
+    check-cast v0, Lgm6;
 
     .line 175
-    iget-boolean v0, v0, Ldk6;->b:Z
+    iget-boolean v0, v0, Lam6;->b:Z
 
     if-eqz v0, :cond_32
 
-    const v0, 0x7f0ffbd3
+    const v0, 0x7f0ffbb3
 
     :goto_1c
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     goto/16 :goto_4
 
     :cond_32
-    const v0, 0x7f0ffbd8
+    const v0, 0x7f0ffbb8
 
     goto :goto_1c
 
@@ -4776,30 +4778,30 @@
 
     if-ne v2, v0, :cond_34
 
-    const v0, 0x7f0ff50c
+    const v0, 0x7f0ff4ea
 
     .line 176
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     goto :goto_1d
 
     :cond_34
-    const v0, 0x7f0ff4cb
+    const v0, 0x7f0ff4a8
 
     .line 177
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     .line 178
     :goto_1d
-    invoke-static/range {v37 .. v37}, Ld97;->s1(I)Ld97;
+    invoke-static/range {v36 .. v36}, Lra7;->w1(I)Lra7;
 
     move-result-object v2
 
-    iget-object v2, v2, Ld97;->I0:Ljava/util/ArrayList;
+    iget-object v2, v2, Lra7;->L0:Ljava/util/ArrayList;
 
     invoke-virtual {v2}, Ljava/util/ArrayList;->isEmpty()Z
 
@@ -4807,10 +4809,10 @@
 
     if-eqz v2, :cond_35
 
-    const v2, 0x7f0ff50b
+    const v2, 0x7f0ff4e9
 
     .line 179
-    invoke-static {v2}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static {v2}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v10
 
@@ -4822,7 +4824,7 @@
     :goto_1e
     const v2, 0x7f0e002e
 
-    goto/16 :goto_2e
+    goto/16 :goto_30
 
     .line 180
     :cond_36
@@ -4845,7 +4847,7 @@
 
     new-array v6, v10, [Ljava/lang/Object;
 
-    invoke-static {v0, v2, v6}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v2, v6}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -4859,22 +4861,22 @@
 
     new-array v6, v10, [Ljava/lang/Object;
 
-    invoke-static {v0, v2, v6}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v2, v6}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
     .line 183
     :goto_1f
-    iget v2, v1, Lorg/telegram/ui/Components/UndoView;->L:I
+    iget v2, v1, Lorg/telegram/ui/Components/UndoView;->O:I
 
     if-ne v2, v3, :cond_38
 
-    const v2, 0x7f0e0077
+    const v2, 0x7f0e0086
 
     goto :goto_20
 
     :cond_38
-    const v2, 0x7f0e007d
+    const v2, 0x7f0e008c
 
     .line 184
     :goto_20
@@ -4893,16 +4895,16 @@
 
     int-to-long v3, v3
 
-    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->H:J
+    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->K:J
 
     goto/16 :goto_5
 
     .line 186
     :cond_39
-    check-cast v4, Lj87;
+    check-cast v4, Ly97;
 
     .line 187
-    iget-object v6, v4, Lj87;->b:Ljava/lang/String;
+    iget-object v6, v4, Ly97;->b:Ljava/lang/String;
 
     .line 188
     invoke-virtual {v5}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
@@ -4915,27 +4917,28 @@
 
     const/4 v10, 0x0
 
-    invoke-static {v6, v7, v10}, Lxq3;->l(Ljava/lang/CharSequence;Landroid/graphics/Paint$FontMetricsInt;Z)Ljava/lang/CharSequence;
+    invoke-static {v6, v7, v10}, Lts3;->l(Ljava/lang/CharSequence;Landroid/graphics/Paint$FontMetricsInt;Z)Ljava/lang/CharSequence;
 
     move-result-object v6
 
     .line 189
-    iget-object v7, v4, Lj87;->c:Ljava/util/ArrayList;
+    iget-object v7, v4, Ly97;->c:Ljava/util/ArrayList;
 
     invoke-virtual {v5}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
 
-    move-result-object v10
+    move-result-object v16
 
-    invoke-virtual {v10}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
+    invoke-virtual/range {v16 .. v16}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
 
-    move-result-object v10
+    move-result-object v9
 
-    invoke-static {v10, v6, v7}, Lw07;->A5(Landroid/graphics/Paint$FontMetricsInt;Ljava/lang/CharSequence;Ljava/util/ArrayList;)Landroid/text/Spannable;
+    .line 190
+    invoke-static {v6, v7, v9, v10}, Lh27;->P5(Ljava/lang/CharSequence;Ljava/util/ArrayList;Landroid/graphics/Paint$FontMetricsInt;Z)Landroid/text/Spannable;
 
     move-result-object v6
 
-    .line 190
-    iget-boolean v4, v4, Lj87;->n:Z
+    .line 191
+    iget-boolean v4, v4, Ly97;->n:Z
 
     if-eqz v4, :cond_3a
 
@@ -4949,25 +4952,25 @@
     :goto_21
     iput-byte v4, v1, Lorg/telegram/ui/Components/UndoView;->a:B
 
-    const-wide/16 v16, 0x0
+    const-wide/16 v9, 0x0
 
-    cmp-long v4, v13, v16
+    cmp-long v4, v13, v9
 
     if-eqz v4, :cond_41
 
-    .line 191
-    invoke-static {v13, v14}, Lib3;->B(J)Z
+    .line 192
+    invoke-static {v13, v14}, Luc3;->B(J)Z
 
     move-result v3
 
     if-eqz v3, :cond_3b
 
-    .line 192
-    invoke-static/range {v37 .. v37}, Ld97;->s1(I)Ld97;
+    .line 193
+    invoke-static/range {v36 .. v36}, Lra7;->w1(I)Lra7;
 
     move-result-object v3
 
-    invoke-static {v13, v14}, Lib3;->h(J)I
+    invoke-static {v13, v14}, Luc3;->h(J)I
 
     move-result v4
 
@@ -4975,23 +4978,23 @@
 
     move-result-object v4
 
-    invoke-virtual {v3, v4}, Ld97;->a1(Ljava/lang/Integer;)Lorg/telegram/tgnet/TLRPC$EncryptedChat;
+    invoke-virtual {v3, v4}, Lra7;->c1(Ljava/lang/Integer;)Lorg/telegram/tgnet/TLRPC$EncryptedChat;
 
     move-result-object v3
 
-    .line 193
+    .line 194
     iget-wide v13, v3, Lorg/telegram/tgnet/TLRPC$EncryptedChat;->user_id:J
 
-    .line 194
+    .line 195
     :cond_3b
-    invoke-static {v13, v14}, Lib3;->D(J)Z
+    invoke-static {v13, v14}, Luc3;->D(J)Z
 
     move-result v3
 
     if-eqz v3, :cond_3f
 
-    .line 195
-    invoke-static/range {v37 .. v37}, Ld97;->s1(I)Ld97;
+    .line 196
+    invoke-static/range {v36 .. v36}, Lra7;->w1(I)Lra7;
 
     move-result-object v3
 
@@ -4999,43 +5002,43 @@
 
     move-result-object v4
 
-    invoke-virtual {v3, v4}, Ld97;->X1(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$User;
+    invoke-virtual {v3, v4}, Lra7;->b2(Ljava/lang/Long;)Lioc;
 
     move-result-object v3
 
-    .line 196
-    invoke-static {v3}, Lr7c;->j(Lorg/telegram/tgnet/TLRPC$User;)Ljava/lang/String;
+    .line 197
+    invoke-static {v3}, Leve;->j(Lioc;)Ljava/lang/String;
 
     move-result-object v4
 
-    .line 197
-    invoke-static {v3}, Lr7c;->D(Lorg/telegram/tgnet/TLRPC$User;)Z
+    .line 198
+    invoke-static {v3}, Leve;->D(Lioc;)Z
 
     move-result v7
 
     if-eqz v7, :cond_3c
 
-    const v3, 0x7f0fdb26
+    const v3, 0x7f0fdab7
 
-    .line 198
-    invoke-static {v3}, Ls76;->L0(I)Ljava/lang/String;
+    .line 199
+    invoke-static {v3}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v4
 
     goto :goto_22
 
-    .line 199
+    .line 200
     :cond_3c
-    invoke-static {v3}, Lr7c;->B(Lorg/telegram/tgnet/TLRPC$User;)Z
+    invoke-static {v3}, Leve;->B(Lioc;)Z
 
     move-result v3
 
     if-eqz v3, :cond_3d
 
-    const v3, 0x7f0fdc93
+    const v3, 0x7f0fdc24
 
-    .line 200
-    invoke-static {v3}, Ls76;->L0(I)Ljava/lang/String;
+    .line 201
+    invoke-static {v3}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v4
 
@@ -5045,73 +5048,73 @@
 
     if-ne v2, v0, :cond_3e
 
-    .line 201
+    .line 202
     new-array v7, v3, [Ljava/lang/Object;
 
-    const/16 v19, 0x0
+    const/16 v18, 0x0
 
-    aput-object v4, v7, v19
+    aput-object v4, v7, v18
 
-    const/16 v20, 0x1
+    const/16 v19, 0x1
 
-    aput-object v6, v7, v20
+    aput-object v6, v7, v19
 
-    const v4, 0x7f0feefb
+    const v4, 0x7f0feed8
 
-    invoke-static {v4, v7}, Ls76;->U(I[Ljava/lang/Object;)Ljava/lang/CharSequence;
+    invoke-static {v4, v7}, Lx96;->U(I[Ljava/lang/Object;)Ljava/lang/CharSequence;
 
     move-result-object v4
 
-    invoke-static {v4}, Lnl;->T2(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v4}, Lgm;->W2(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v4
 
     goto :goto_23
 
     :cond_3e
-    const/16 v19, 0x0
+    const/16 v18, 0x0
 
-    const/16 v20, 0x1
+    const/16 v19, 0x1
 
-    .line 202
+    .line 203
     new-array v7, v3, [Ljava/lang/Object;
 
-    aput-object v4, v7, v19
+    aput-object v4, v7, v18
 
-    aput-object v6, v7, v20
+    aput-object v6, v7, v19
 
-    const v3, 0x7f0feefa
+    const v3, 0x7f0feed7
 
-    invoke-static {v3, v7}, Ls76;->U(I[Ljava/lang/Object;)Ljava/lang/CharSequence;
+    invoke-static {v3, v7}, Lx96;->U(I[Ljava/lang/Object;)Ljava/lang/CharSequence;
 
     move-result-object v3
 
-    invoke-static {v3}, Lnl;->T2(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v3}, Lgm;->W2(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v4
 
     goto :goto_23
 
-    .line 203
+    .line 204
     :cond_3f
-    invoke-static/range {v37 .. v37}, Ld97;->s1(I)Ld97;
+    invoke-static/range {v36 .. v36}, Lra7;->w1(I)Lra7;
 
     move-result-object v3
 
-    neg-long v13, v13
+    neg-long v9, v13
 
-    invoke-static {v13, v14}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-static {v9, v10}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
     move-result-object v4
 
-    invoke-virtual {v3, v4}, Ld97;->M0(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$Chat;
+    invoke-virtual {v3, v4}, Lra7;->O0(Ljava/lang/Long;)Lkjb;
 
     move-result-object v3
 
     if-ne v2, v0, :cond_40
 
-    .line 204
-    iget-object v3, v3, Lorg/telegram/tgnet/TLRPC$Chat;->title:Ljava/lang/String;
+    .line 205
+    iget-object v3, v3, Lkjb;->title:Ljava/lang/String;
 
     const/4 v4, 0x2
 
@@ -5121,17 +5124,17 @@
 
     aput-object v3, v7, v10
 
-    const/16 v20, 0x1
+    const/16 v19, 0x1
 
-    aput-object v6, v7, v20
+    aput-object v6, v7, v19
 
-    const v3, 0x7f0fef65
+    const v3, 0x7f0fef42
 
-    invoke-static {v3, v7}, Ls76;->U(I[Ljava/lang/Object;)Ljava/lang/CharSequence;
+    invoke-static {v3, v7}, Lx96;->U(I[Ljava/lang/Object;)Ljava/lang/CharSequence;
 
     move-result-object v3
 
-    invoke-static {v3}, Lnl;->T2(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v3}, Lgm;->W2(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v3
 
@@ -5144,24 +5147,24 @@
 
     const/4 v10, 0x0
 
-    const/16 v20, 0x1
+    const/16 v19, 0x1
 
-    .line 205
-    iget-object v3, v3, Lorg/telegram/tgnet/TLRPC$Chat;->title:Ljava/lang/String;
+    .line 206
+    iget-object v3, v3, Lkjb;->title:Ljava/lang/String;
 
     new-array v7, v4, [Ljava/lang/Object;
 
     aput-object v3, v7, v10
 
-    aput-object v6, v7, v20
+    aput-object v6, v7, v19
 
-    const v3, 0x7f0fef64
+    const v3, 0x7f0fef41
 
-    invoke-static {v3, v7}, Ls76;->U(I[Ljava/lang/Object;)Ljava/lang/CharSequence;
+    invoke-static {v3, v7}, Lx96;->U(I[Ljava/lang/Object;)Ljava/lang/CharSequence;
 
     move-result-object v3
 
-    invoke-static {v3}, Lnl;->T2(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v3}, Lgm;->W2(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v4
 
@@ -5175,7 +5178,7 @@
 
     if-ne v2, v0, :cond_42
 
-    .line 206
+    .line 207
     check-cast v3, Ljava/lang/Integer;
 
     invoke-virtual {v3}, Ljava/lang/Integer;->intValue()I
@@ -5186,7 +5189,7 @@
 
     const-string v7, "ChatsSelected"
 
-    invoke-static {v3, v7, v4}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v7, v4}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -5196,23 +5199,23 @@
 
     aput-object v3, v7, v10
 
-    const/16 v20, 0x1
+    const/16 v19, 0x1
 
-    aput-object v6, v7, v20
+    aput-object v6, v7, v19
 
-    const v3, 0x7f0fef61
+    const v3, 0x7f0fef3e
 
-    invoke-static {v3, v7}, Ls76;->U(I[Ljava/lang/Object;)Ljava/lang/CharSequence;
+    invoke-static {v3, v7}, Lx96;->U(I[Ljava/lang/Object;)Ljava/lang/CharSequence;
 
     move-result-object v3
 
-    invoke-static {v3}, Lnl;->T2(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v3}, Lgm;->W2(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v3
 
     goto :goto_24
 
-    .line 207
+    .line 208
     :cond_42
     check-cast v3, Ljava/lang/Integer;
 
@@ -5224,7 +5227,7 @@
 
     const-string v7, "ChatsSelected"
 
-    invoke-static {v3, v7, v4}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v7, v4}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -5234,17 +5237,17 @@
 
     aput-object v3, v7, v10
 
-    const/16 v20, 0x1
+    const/16 v19, 0x1
 
-    aput-object v6, v7, v20
+    aput-object v6, v7, v19
 
-    const v3, 0x7f0fef60
+    const v3, 0x7f0fef3d
 
-    invoke-static {v3, v7}, Ls76;->U(I[Ljava/lang/Object;)Ljava/lang/CharSequence;
+    invoke-static {v3, v7}, Lx96;->U(I[Ljava/lang/Object;)Ljava/lang/CharSequence;
 
     move-result-object v3
 
-    invoke-static {v3}, Lnl;->T2(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v3}, Lgm;->W2(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v3
 
@@ -5263,20 +5266,23 @@
 
     move-object v0, v3
 
+    :goto_26
+    const/16 v9, 0x24
+
     goto/16 :goto_5
 
-    .line 208
+    .line 209
     :cond_44
     move-object v0, v3
 
-    check-cast v0, Lorg/telegram/tgnet/TLRPC$User;
+    check-cast v0, Lioc;
 
     const/16 v3, 0x9
 
     if-ne v2, v3, :cond_45
 
-    .line 209
-    invoke-static {v0}, Lr7c;->j(Lorg/telegram/tgnet/TLRPC$User;)Ljava/lang/String;
+    .line 210
+    invoke-static {v0}, Leve;->j(Lioc;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -5284,186 +5290,189 @@
 
     new-array v2, v10, [Ljava/lang/Object;
 
-    const/16 v19, 0x0
+    const/16 v18, 0x0
 
-    aput-object v0, v2, v19
+    aput-object v0, v2, v18
 
-    const v0, 0x7f0ff155
+    const v0, 0x7f0ff132
 
     const-string v3, "EditAdminTransferChannelToast"
 
-    invoke-static {v0, v3, v2}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v3, v2}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
-    goto/16 :goto_1a
+    goto :goto_27
 
     :cond_45
     const/4 v10, 0x1
 
-    const/16 v19, 0x0
+    const/16 v18, 0x0
 
-    .line 210
-    invoke-static {v0}, Lr7c;->j(Lorg/telegram/tgnet/TLRPC$User;)Ljava/lang/String;
+    .line 211
+    invoke-static {v0}, Leve;->j(Lioc;)Ljava/lang/String;
 
     move-result-object v0
 
     new-array v2, v10, [Ljava/lang/Object;
 
-    aput-object v0, v2, v19
+    aput-object v0, v2, v18
 
-    const v0, 0x7f0ff154
+    const v0, 0x7f0ff131
 
     const-string v3, "EditAdminTransferGroupToast"
 
-    invoke-static {v0, v3, v2}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v3, v2}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
-    goto/16 :goto_1a
-
-    .line 211
-    :cond_46
-    instance-of v0, v3, Lorg/telegram/tgnet/TLRPC$User;
-
-    if-eqz v0, :cond_47
-
-    .line 212
-    move-object v0, v3
-
-    check-cast v0, Lorg/telegram/tgnet/TLRPC$User;
-
-    .line 213
-    invoke-static {v0}, Lr7c;->j(Lorg/telegram/tgnet/TLRPC$User;)Ljava/lang/String;
-
-    move-result-object v0
+    :goto_27
+    const v2, 0x7f0e0036
 
     goto :goto_26
 
+    .line 212
+    :cond_46
+    instance-of v0, v3, Lioc;
+
+    if-eqz v0, :cond_47
+
+    .line 213
+    move-object v0, v3
+
+    check-cast v0, Lioc;
+
     .line 214
+    invoke-static {v0}, Leve;->j(Lioc;)Ljava/lang/String;
+
+    move-result-object v0
+
+    goto :goto_28
+
+    .line 215
     :cond_47
     move-object v0, v3
 
-    check-cast v0, Lorg/telegram/tgnet/TLRPC$Chat;
+    check-cast v0, Lkjb;
 
-    .line 215
-    iget-object v0, v0, Lorg/telegram/tgnet/TLRPC$Chat;->title:Ljava/lang/String;
+    .line 216
+    iget-object v0, v0, Lkjb;->title:Ljava/lang/String;
 
-    :goto_26
+    :goto_28
     const/16 v3, 0x66
 
     const/4 v10, 0x1
 
     if-ne v2, v3, :cond_48
 
-    .line 216
-    new-array v2, v10, [Ljava/lang/Object;
-
-    const/16 v19, 0x0
-
-    aput-object v0, v2, v19
-
-    const v0, 0x7f0fd0e7
-
-    invoke-static {v0, v2}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
-
-    move-result-object v0
-
-    :goto_27
-    const-wide/16 v3, 0xbb8
-
-    goto :goto_28
-
-    :cond_48
-    const/16 v19, 0x0
-
     .line 217
     new-array v2, v10, [Ljava/lang/Object;
 
-    aput-object v0, v2, v19
+    const/16 v18, 0x0
 
-    const v0, 0x7f0fd097
+    aput-object v0, v2, v18
 
-    invoke-static {v0, v2}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    const v0, 0x7f0fd052
 
-    move-result-object v0
-
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0, v2}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
-    goto :goto_27
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+
+    move-result-object v0
+
+    :goto_29
+    const-wide/16 v3, 0xbb8
+
+    goto :goto_2a
+
+    :cond_48
+    const/16 v18, 0x0
 
     .line 218
-    :goto_28
-    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->H:J
+    new-array v2, v10, [Ljava/lang/Object;
 
-    const v2, 0x7f0e0072
+    aput-object v0, v2, v18
 
-    goto/16 :goto_5
+    const v0, 0x7f0fd002
+
+    invoke-static {v0, v2}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+
+    move-result-object v0
+
+    goto :goto_29
+
+    .line 219
+    :goto_2a
+    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->K:J
+
+    const v2, 0x7f0e0081
+
+    goto/16 :goto_26
 
     :cond_49
     const/16 v0, 0x28
 
     if-ne v6, v0, :cond_4a
 
-    const v0, 0x7f0fd0cd
+    const v0, 0x7f0fd038
 
-    .line 219
-    :goto_29
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 220
+    :goto_2b
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     const-wide/16 v3, 0xfa0
 
-    goto :goto_2a
+    goto :goto_2c
 
     :cond_4a
-    const v0, 0x7f0fd074
+    const v0, 0x7f0fcfdf
 
-    goto :goto_29
-
-    .line 220
-    :goto_2a
-    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->H:J
+    goto :goto_2b
 
     .line 221
-    new-instance v2, Ljl;
+    :goto_2c
+    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->K:J
+
+    .line 222
+    new-instance v2, Lcm;
 
     const/4 v10, 0x0
 
-    .line 222
-    invoke-direct {v2, v10}, Ljl;-><init>(B)V
-
     .line 223
-    invoke-virtual {v5, v2}, Landroid/widget/TextView;->setMovementMethod(Landroid/text/method/MovementMethod;)V
+    invoke-direct {v2, v10}, Lcm;-><init>(B)V
 
     .line 224
+    invoke-virtual {v5, v2}, Landroid/widget/TextView;->setMovementMethod(Landroid/text/method/MovementMethod;)V
+
+    .line 225
     new-instance v2, Landroid/text/SpannableStringBuilder;
 
     invoke-direct {v2, v0}, Landroid/text/SpannableStringBuilder;-><init>(Ljava/lang/CharSequence;)V
 
-    .line 225
+    .line 226
     const-string v3, "**"
 
     invoke-virtual {v0, v3}, Ljava/lang/String;->indexOf(Ljava/lang/String;)I
 
     move-result v3
 
-    .line 226
+    .line 227
     const-string v4, "**"
 
     invoke-virtual {v0, v4}, Ljava/lang/String;->lastIndexOf(Ljava/lang/String;)I
@@ -5478,39 +5487,39 @@
 
     add-int/lit8 v4, v0, 0x2
 
-    .line 227
+    .line 228
     invoke-virtual {v2, v0, v4, v11}, Landroid/text/SpannableStringBuilder;->replace(IILjava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
 
     add-int/lit8 v4, v3, 0x2
 
-    .line 228
+    .line 229
     invoke-virtual {v2, v3, v4, v11}, Landroid/text/SpannableStringBuilder;->replace(IILjava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
 
-    .line 229
+    .line 230
     :try_start_0
-    new-instance v4, Lk4c;
+    new-instance v4, Lxre;
 
     new-instance v6, Ljava/lang/StringBuilder;
 
     invoke-direct {v6, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static/range {v37 .. v37}, Le7c;->h(I)Le7c;
+    invoke-static/range {v36 .. v36}, Lsue;->h(I)Lsue;
 
     move-result-object v7
 
-    invoke-virtual {v7}, Le7c;->e()J
+    invoke-virtual {v7}, Lsue;->e()J
 
-    move-result-wide v13
+    move-result-wide v9
 
-    invoke-virtual {v6, v13, v14}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v6, v9, v10}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
     invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v6
 
-    invoke-direct {v4, v6}, Lk4c;-><init>(Ljava/lang/String;)V
+    invoke-direct {v4, v6}, Lxre;-><init>(Ljava/lang/String;)V
 
-    const/16 v33, 0x2
+    const/16 v32, 0x2
 
     add-int/lit8 v0, v0, -0x2
 
@@ -5520,160 +5529,160 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2b
+    goto :goto_2d
 
     :catch_0
     move-exception v0
 
-    .line 230
-    invoke-static {v0}, Lf84;->f(Ljava/lang/Throwable;)V
+    .line 231
+    invoke-static {v0}, Lu94;->f(Ljava/lang/Throwable;)V
 
     :cond_4b
-    :goto_2b
-    const v0, 0x7f0e019a
+    :goto_2d
+    const v0, 0x7f0e01ab
 
-    move-object v10, v2
+    move-object v9, v2
 
     move v2, v0
 
-    move-object v0, v10
+    move-object v0, v9
 
-    goto/16 :goto_5
+    goto/16 :goto_26
 
     :cond_4c
     const/16 v0, 0x27
 
     if-ne v6, v0, :cond_4d
 
-    const v0, 0x7f0fd0cc
+    const v0, 0x7f0fd037
 
-    .line 231
-    :goto_2c
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 232
+    :goto_2e
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
-    goto :goto_2d
+    goto :goto_2f
 
     :cond_4d
-    const v0, 0x7f0fd073
+    const v0, 0x7f0fcfde
 
-    goto :goto_2c
+    goto :goto_2e
 
-    :goto_2d
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    :goto_2f
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
     const-wide/16 v3, 0xbb8
 
-    .line 232
-    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->H:J
-
-    const v2, 0x7f0e019b
-
-    goto/16 :goto_5
-
     .line 233
-    :goto_2e
+    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->K:J
+
+    const v2, 0x7f0e01ac
+
+    goto/16 :goto_26
+
+    .line 234
+    :goto_30
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     if-eqz v2, :cond_4e
 
-    .line 234
-    invoke-virtual {v15, v2, v9, v9}, Lkz8;->e(III)V
-
     .line 235
-    invoke-virtual {v15}, Lkz8;->getAnimatedDrawable()Lhz8;
+    invoke-virtual {v15, v2, v9, v9}, Lx09;->e(III)V
+
+    .line 236
+    invoke-virtual {v15}, Lx09;->getAnimatedDrawable()Lu09;
 
     move-result-object v0
 
     const/4 v9, 0x0
 
-    .line 236
-    iput-boolean v9, v0, Lhz8;->h:Z
-
     .line 237
-    invoke-virtual {v0}, Lhz8;->o()I
+    iput-boolean v9, v0, Lu09;->h:Z
+
+    .line 238
+    invoke-virtual {v0}, Lu09;->o()I
 
     move-result v2
 
-    invoke-virtual {v0, v2}, Lhz8;->L(I)Z
+    invoke-virtual {v0, v2}, Lu09;->L(I)Z
 
-    .line 238
+    .line 239
     invoke-virtual {v15, v9}, Landroid/view/View;->setVisibility(I)V
 
     const/4 v2, 0x0
 
-    .line 239
-    invoke-virtual {v15, v2}, Lkz8;->setProgress(F)V
-
     .line 240
-    invoke-virtual {v15}, Lkz8;->d()V
+    invoke-virtual {v15, v2}, Lx09;->setProgress(F)V
 
-    goto :goto_2f
+    .line 241
+    invoke-virtual {v15}, Lx09;->d()V
+
+    goto :goto_31
 
     :cond_4e
     const/16 v7, 0x8
 
-    .line 241
+    .line 242
     invoke-virtual {v15, v7}, Landroid/view/View;->setVisibility(I)V
 
-    :goto_2f
+    :goto_31
     if-eqz v10, :cond_4f
 
-    .line 242
-    invoke-static/range {v21 .. v21}, Lnl;->M(F)I
+    .line 243
+    invoke-static/range {v20 .. v20}, Lgm;->M(F)I
 
     move-result v0
 
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
 
-    .line 243
-    invoke-static/range {v32 .. v32}, Lnl;->M(F)I
+    .line 244
+    invoke-static/range {v31 .. v31}, Lgm;->M(F)I
 
     move-result v0
 
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
-    .line 244
-    invoke-static/range {v31 .. v31}, Lnl;->M(F)I
+    .line 245
+    invoke-static/range {v30 .. v30}, Lgm;->M(F)I
 
     move-result v0
 
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
 
-    .line 245
+    .line 246
     invoke-virtual {v8}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     move-result-object v0
 
     check-cast v0, Landroid/widget/FrameLayout$LayoutParams;
 
-    .line 246
-    invoke-static/range {v31 .. v31}, Lnl;->M(F)I
+    .line 247
+    invoke-static/range {v30 .. v30}, Lgm;->M(F)I
 
     move-result v2
 
     iput v2, v0, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
 
-    .line 247
+    .line 248
     invoke-virtual {v8, v10}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     const/4 v10, 0x0
 
-    .line 248
+    .line 249
     invoke-virtual {v8, v10}, Landroid/view/View;->setVisibility(I)V
 
     const/high16 v2, 0x41600000    # 14.0f
 
     const/4 v10, 0x1
 
-    .line 249
+    .line 250
     invoke-virtual {v5, v10, v2}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    .line 250
-    invoke-static {}, Lnl;->o()Landroid/graphics/Typeface;
+    .line 251
+    invoke-static {}, Lgm;->o()Landroid/graphics/Typeface;
 
     move-result-object v0
 
@@ -5681,30 +5690,30 @@
 
     const/16 v7, 0x8
 
-    :goto_30
-    move-object/from16 v10, v36
+    :goto_32
+    move-object/from16 v9, v35
 
-    goto :goto_31
+    goto :goto_33
 
     :cond_4f
     const/4 v10, 0x1
 
-    .line 251
-    invoke-static/range {v21 .. v21}, Lnl;->M(F)I
+    .line 252
+    invoke-static/range {v20 .. v20}, Lgm;->M(F)I
 
     move-result v0
 
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
 
-    .line 252
-    invoke-static/range {v23 .. v23}, Lnl;->M(F)I
+    .line 253
+    invoke-static/range {v22 .. v22}, Lgm;->M(F)I
 
     move-result v0
 
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
-    .line 253
-    invoke-static/range {v31 .. v31}, Lnl;->M(F)I
+    .line 254
+    invoke-static/range {v30 .. v30}, Lgm;->M(F)I
 
     move-result v0
 
@@ -5712,38 +5721,38 @@
 
     const/16 v7, 0x8
 
-    .line 254
+    .line 255
     invoke-virtual {v8, v7}, Landroid/view/View;->setVisibility(I)V
 
     const/high16 v2, 0x41700000    # 15.0f
 
-    .line 255
+    .line 256
     invoke-virtual {v5, v10, v2}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    .line 256
+    .line 257
     sget-object v0, Landroid/graphics/Typeface;->DEFAULT:Landroid/graphics/Typeface;
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
 
-    goto :goto_30
-
-    .line 257
-    :goto_31
-    invoke-virtual {v10, v7}, Landroid/view/View;->setVisibility(I)V
-
-    goto/16 :goto_40
-
-    :cond_50
-    move-object/from16 v5, v30
-
-    move-object/from16 v10, v36
+    goto :goto_32
 
     .line 258
-    iget v0, v1, Lorg/telegram/ui/Components/UndoView;->L:I
+    :goto_33
+    invoke-virtual {v9, v7}, Landroid/view/View;->setVisibility(I)V
+
+    goto/16 :goto_42
+
+    :cond_50
+    move-object/from16 v5, v29
+
+    move-object/from16 v9, v35
+
+    .line 259
+    iget v0, v1, Lorg/telegram/ui/Components/UndoView;->O:I
 
     const/16 v7, 0x2d
 
-    iget-object v9, v1, Lorg/telegram/ui/Components/UndoView;->W:Lckb;
+    iget-object v10, v1, Lorg/telegram/ui/Components/UndoView;->c0:Ls7e;
 
     if-eq v0, v7, :cond_78
 
@@ -5839,15 +5848,15 @@
 
     if-ne v0, v7, :cond_51
 
-    .line 259
+    .line 260
     move-object v0, v3
 
-    check-cast v0, Lorg/telegram/tgnet/TLRPC$TL_authorization;
+    check-cast v0, Lreb;
 
-    const v2, 0x7f0ffb8f
+    const v2, 0x7f0ffb70
 
-    .line 260
-    invoke-static {v2}, Ls76;->L0(I)Ljava/lang/String;
+    .line 261
+    invoke-static {v2}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v2
 
@@ -5857,81 +5866,81 @@
 
     const/16 v3, 0x24
 
-    .line 261
-    invoke-virtual {v15, v2, v3, v3}, Lkz8;->e(III)V
-
     .line 262
-    invoke-static/range {v21 .. v21}, Lnl;->M(F)I
+    invoke-virtual {v15, v2, v3, v3}, Lx09;->e(III)V
+
+    .line 263
+    invoke-static/range {v20 .. v20}, Lgm;->M(F)I
 
     move-result v2
 
     iput v2, v12, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
 
-    .line 263
-    invoke-static/range {v32 .. v32}, Lnl;->M(F)I
+    .line 264
+    invoke-static/range {v31 .. v31}, Lgm;->M(F)I
 
     move-result v2
 
     iput v2, v12, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
-    .line 264
-    iget-object v0, v0, Lorg/telegram/tgnet/TLRPC$TL_authorization;->app_name:Ljava/lang/String;
+    .line 265
+    iget-object v0, v0, Lreb;->app_name:Ljava/lang/String;
 
     invoke-virtual {v8, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     const/4 v3, 0x0
 
-    .line 265
+    .line 266
     invoke-virtual {v8, v3}, Landroid/view/View;->setVisibility(I)V
 
     const/high16 v2, 0x41600000    # 14.0f
 
     const/4 v4, 0x1
 
-    .line 266
+    .line 267
     invoke-virtual {v5, v4, v2}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    .line 267
-    invoke-static {}, Lnl;->o()Landroid/graphics/Typeface;
+    .line 268
+    invoke-static {}, Lgm;->o()Landroid/graphics/Typeface;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
 
-    .line 268
-    sget v0, Lgkb;->p7:I
+    .line 269
+    sget v0, Lw7e;->j7:I
 
-    move-object/from16 v7, v26
+    move-object/from16 v7, v25
 
-    invoke-static {v7, v0, v9}, Lelb;->W(Landroid/widget/TextView;ILckb;)V
+    invoke-static {v7, v0, v10}, Lz8e;->W(Landroid/widget/TextView;ILs7e;)V
 
-    move-object/from16 v0, v25
+    move-object/from16 v0, v24
 
     const/16 v7, 0x8
 
-    .line 269
+    .line 270
     invoke-virtual {v0, v7}, Landroid/widget/ImageView;->setVisibility(I)V
 
-    .line 270
-    invoke-virtual {v10, v3}, Landroid/view/View;->setVisibility(I)V
-
     .line 271
+    invoke-virtual {v9, v3}, Landroid/view/View;->setVisibility(I)V
+
+    .line 272
     invoke-virtual {v15, v3}, Landroid/view/View;->setVisibility(I)V
 
     const/4 v2, 0x0
 
-    .line 272
-    invoke-virtual {v15, v2}, Lkz8;->setProgress(F)V
-
     .line 273
-    invoke-virtual {v15}, Lkz8;->d()V
+    invoke-virtual {v15, v2}, Lx09;->setProgress(F)V
 
-    goto/16 :goto_40
+    .line 274
+    invoke-virtual {v15}, Lx09;->d()V
+
+    goto/16 :goto_42
 
     :cond_51
-    move-object/from16 v3, v25
+    move-object/from16 v3, v24
 
-    move-object/from16 v7, v26
+    move-object/from16 v7, v25
 
     const/high16 v16, 0x41d00000    # 26.0f
 
@@ -5941,22 +5950,22 @@
 
     const-wide/16 v13, 0x2710
 
-    .line 274
-    iput-wide v13, v1, Lorg/telegram/ui/Components/UndoView;->H:J
-
-    const v0, 0x7f0fe2a4
-
     .line 275
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    iput-wide v13, v1, Lorg/telegram/ui/Components/UndoView;->K:J
+
+    const v0, 0x7f0fe236
+
+    .line 276
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v7, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    const v0, 0x7f0fef68
+    const v0, 0x7f0fef45
 
-    .line 276
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 277
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -5966,87 +5975,81 @@
 
     const/16 v2, 0x24
 
-    .line 277
-    invoke-virtual {v15, v0, v2, v2}, Lkz8;->e(III)V
-
     .line 278
+    invoke-virtual {v15, v0, v2, v2}, Lx09;->e(III)V
+
+    .line 279
     invoke-virtual {v7}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
 
     move-result-object v0
 
-    invoke-virtual {v7}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
-
-    move-result-object v2
-
-    invoke-interface {v2}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-virtual {v0, v2}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
+    .line 280
+    invoke-static {v7, v0}, Ltj8;->d(Landroid/widget/TextView;Landroid/text/TextPaint;)F
 
     move-result v0
 
     float-to-double v6, v0
 
+    .line 281
     invoke-static {v6, v7}, Ljava/lang/Math;->ceil(D)D
 
     move-result-wide v6
 
     double-to-int v0, v6
 
-    invoke-static/range {v16 .. v16}, Lnl;->M(F)I
+    invoke-static/range {v16 .. v16}, Lgm;->M(F)I
 
     move-result v2
 
     add-int/2addr v2, v0
 
-    .line 279
-    invoke-static/range {v21 .. v21}, Lnl;->M(F)I
+    .line 282
+    invoke-static/range {v20 .. v20}, Lgm;->M(F)I
 
     move-result v0
 
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
 
-    .line 280
+    .line 283
     iput v2, v12, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
 
-    .line 281
-    invoke-static/range {v32 .. v32}, Lnl;->M(F)I
+    .line 284
+    invoke-static/range {v31 .. v31}, Lgm;->M(F)I
 
     move-result v0
 
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
-    .line 282
+    .line 285
     invoke-virtual {v8}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     move-result-object v0
 
     check-cast v0, Landroid/widget/FrameLayout$LayoutParams;
 
-    .line 283
+    .line 286
     iput v2, v0, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
 
-    const v0, 0x7f0fef69
+    const v0, 0x7f0fef46
 
-    .line 284
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 287
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
-    .line 285
+    .line 288
     new-instance v2, Landroid/text/SpannableStringBuilder;
 
     invoke-direct {v2, v0}, Landroid/text/SpannableStringBuilder;-><init>(Ljava/lang/CharSequence;)V
 
     const/16 v6, 0x2a
 
-    .line 286
+    .line 289
     invoke-virtual {v0, v6}, Ljava/lang/String;->indexOf(I)I
 
     move-result v4
 
-    .line 287
+    .line 290
     invoke-virtual {v0, v6}, Ljava/lang/String;->lastIndexOf(I)I
 
     move-result v0
@@ -6059,66 +6062,66 @@
 
     add-int/lit8 v6, v0, 0x1
 
-    .line 288
+    .line 291
     invoke-virtual {v2, v0, v6, v11}, Landroid/text/SpannableStringBuilder;->replace(IILjava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
 
     add-int/lit8 v6, v4, 0x1
 
-    .line 289
+    .line 292
     invoke-virtual {v2, v4, v6, v11}, Landroid/text/SpannableStringBuilder;->replace(IILjava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
 
-    .line 290
-    new-instance v6, Lk4c;
+    .line 293
+    new-instance v6, Lxre;
 
     const-string v7, "tg://settings/folders"
 
-    invoke-direct {v6, v7}, Lk4c;-><init>(Ljava/lang/String;)V
+    invoke-direct {v6, v7}, Lxre;-><init>(Ljava/lang/String;)V
 
-    const/16 v20, 0x1
+    const/16 v19, 0x1
 
     add-int/lit8 v0, v0, -0x1
 
-    const/16 v7, 0x21
+    const/16 v10, 0x21
 
-    invoke-virtual {v2, v6, v4, v0, v7}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+    invoke-virtual {v2, v6, v4, v0, v10}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
 
-    .line 291
+    .line 294
     :cond_52
     invoke-virtual {v8, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    const/4 v9, 0x0
+    const/4 v10, 0x0
 
-    .line 292
-    invoke-virtual {v8, v9}, Landroid/view/View;->setVisibility(I)V
+    .line 295
+    invoke-virtual {v8, v10}, Landroid/view/View;->setVisibility(I)V
 
-    .line 293
-    invoke-virtual {v8, v9}, Landroid/widget/TextView;->setSingleLine(Z)V
+    .line 296
+    invoke-virtual {v8, v10}, Landroid/widget/TextView;->setSingleLine(Z)V
 
     const/4 v4, 0x2
 
-    .line 294
+    .line 297
     invoke-virtual {v8, v4}, Landroid/widget/TextView;->setMaxLines(I)V
 
-    .line 295
-    invoke-virtual {v10, v9}, Landroid/view/View;->setVisibility(I)V
+    .line 298
+    invoke-virtual {v9, v10}, Landroid/view/View;->setVisibility(I)V
 
     const/16 v7, 0x8
 
-    .line 296
+    .line 299
     invoke-virtual {v3, v7}, Landroid/widget/ImageView;->setVisibility(I)V
 
-    .line 297
-    invoke-virtual {v15, v9}, Landroid/view/View;->setVisibility(I)V
+    .line 300
+    invoke-virtual {v15, v10}, Landroid/view/View;->setVisibility(I)V
 
     const/4 v2, 0x0
 
-    .line 298
-    invoke-virtual {v15, v2}, Lkz8;->setProgress(F)V
+    .line 301
+    invoke-virtual {v15, v2}, Lx09;->setProgress(F)V
 
-    .line 299
-    invoke-virtual {v15}, Lkz8;->d()V
+    .line 302
+    invoke-virtual {v15}, Lx09;->d()V
 
-    goto/16 :goto_40
+    goto/16 :goto_42
 
     :cond_53
     const/16 v4, 0x10
@@ -6133,12 +6136,12 @@
 
     if-ne v0, v4, :cond_54
 
-    .line 300
+    .line 303
     move-object/from16 v0, p3
 
     check-cast v0, Ljava/lang/CharSequence;
 
-    .line 301
+    .line 304
     invoke-interface {v0}, Ljava/lang/CharSequence;->length()I
 
     move-result v2
@@ -6161,47 +6164,47 @@
 
     int-to-long v2, v2
 
-    iput-wide v2, v1, Lorg/telegram/ui/Components/UndoView;->H:J
+    iput-wide v2, v1, Lorg/telegram/ui/Components/UndoView;->K:J
 
     const/high16 v2, 0x41600000    # 14.0f
 
-    const/4 v4, 0x1
+    const/4 v10, 0x1
 
-    .line 302
-    invoke-virtual {v5, v4, v2}, Landroid/widget/TextView;->setTextSize(IF)V
+    .line 305
+    invoke-virtual {v5, v10, v2}, Landroid/widget/TextView;->setTextSize(IF)V
 
     const/16 v4, 0x10
 
-    .line 303
+    .line 306
     invoke-virtual {v5, v4}, Landroid/widget/TextView;->setGravity(I)V
 
-    .line 304
+    .line 307
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     const/16 v2, 0x8
 
-    .line 305
+    .line 308
     invoke-virtual {v7, v2}, Landroid/view/View;->setVisibility(I)V
 
-    .line 306
-    invoke-virtual {v10, v2}, Landroid/view/View;->setVisibility(I)V
+    .line 309
+    invoke-virtual {v9, v2}, Landroid/view/View;->setVisibility(I)V
 
-    .line 307
-    invoke-static/range {v21 .. v21}, Lnl;->M(F)I
+    .line 310
+    invoke-static/range {v20 .. v20}, Lgm;->M(F)I
 
     move-result v0
 
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
 
-    .line 308
-    invoke-static/range {v31 .. v31}, Lnl;->M(F)I
+    .line 311
+    invoke-static/range {v30 .. v30}, Lgm;->M(F)I
 
     move-result v0
 
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
 
-    .line 309
-    invoke-static/range {v32 .. v32}, Lnl;->M(F)I
+    .line 312
+    invoke-static/range {v31 .. v31}, Lgm;->M(F)I
 
     move-result v0
 
@@ -6209,8 +6212,8 @@
 
     const/high16 v0, 0x40e00000    # 7.0f
 
-    .line 310
-    invoke-static {v0}, Lnl;->M(F)I
+    .line 313
+    invoke-static {v0}, Lgm;->M(F)I
 
     move-result v0
 
@@ -6218,18 +6221,18 @@
 
     const/4 v0, -0x1
 
-    .line 311
+    .line 314
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
-    move-object/from16 v0, v34
+    move-object/from16 v0, v33
 
     const/16 v2, 0x33
 
-    .line 312
+    .line 315
     iput v2, v0, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
 
-    .line 313
-    invoke-static/range {v31 .. v31}, Lnl;->M(F)I
+    .line 316
+    invoke-static/range {v30 .. v30}, Lgm;->M(F)I
 
     move-result v2
 
@@ -6239,111 +6242,111 @@
 
     const/4 v10, 0x0
 
-    .line 314
+    .line 317
     invoke-virtual {v15, v10}, Landroid/view/View;->setVisibility(I)V
 
     const v0, 0x7f0e002e
 
     const/16 v2, 0x24
 
-    .line 315
-    invoke-virtual {v15, v0, v2, v2}, Lkz8;->e(III)V
+    .line 318
+    invoke-virtual {v15, v0, v2, v2}, Lx09;->e(III)V
 
     const/4 v2, 0x0
 
-    .line 316
-    invoke-virtual {v15, v2}, Lkz8;->setProgress(F)V
-
-    .line 317
-    invoke-virtual {v15}, Lkz8;->d()V
-
-    .line 318
-    new-instance v0, Ljl;
-
     .line 319
-    invoke-direct {v0, v10}, Ljl;-><init>(B)V
+    invoke-virtual {v15, v2}, Lx09;->setProgress(F)V
 
     .line 320
+    invoke-virtual {v15}, Lx09;->d()V
+
+    .line 321
+    new-instance v0, Lcm;
+
+    .line 322
+    invoke-direct {v0, v10}, Lcm;-><init>(B)V
+
+    .line 323
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setMovementMethod(Landroid/text/method/MovementMethod;)V
 
-    goto/16 :goto_40
+    goto/16 :goto_42
 
     :cond_54
     const/high16 v4, 0x42400000    # 48.0f
 
-    const/16 v9, 0xc
+    const/16 v10, 0xc
 
-    if-ne v0, v9, :cond_56
+    if-ne v0, v10, :cond_56
 
-    const v0, 0x7f0ff420
+    const v0, 0x7f0ff3fd
 
-    .line 321
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 324
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    const v0, 0x7f080833
+    const v0, 0x7f08083b
 
-    .line 322
-    invoke-virtual {v15, v0}, Lkz8;->setImageResource(I)V
+    .line 325
+    invoke-virtual {v15, v0}, Lx09;->setImageResource(I)V
 
-    .line 323
-    invoke-static/range {v21 .. v21}, Lnl;->M(F)I
+    .line 326
+    invoke-static/range {v20 .. v20}, Lgm;->M(F)I
 
     move-result v0
 
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
 
-    .line 324
-    invoke-static {v4}, Lnl;->M(F)I
+    .line 327
+    invoke-static {v4}, Lgm;->M(F)I
 
     move-result v0
 
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
 
-    .line 325
-    invoke-static/range {v32 .. v32}, Lnl;->M(F)I
+    .line 328
+    invoke-static/range {v31 .. v31}, Lgm;->M(F)I
 
     move-result v0
 
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
-    .line 326
+    .line 329
     invoke-virtual {v8}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     move-result-object v0
 
     check-cast v0, Landroid/widget/FrameLayout$LayoutParams;
 
-    .line 327
-    invoke-static {v4}, Lnl;->M(F)I
+    .line 330
+    invoke-static {v4}, Lgm;->M(F)I
 
     move-result v2
 
     iput v2, v0, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
 
-    const v0, 0x7f0ff41f
+    const v0, 0x7f0ff3fc
 
-    .line 328
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 331
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
-    .line 329
+    .line 332
     new-instance v2, Landroid/text/SpannableStringBuilder;
 
     invoke-direct {v2, v0}, Landroid/text/SpannableStringBuilder;-><init>(Ljava/lang/CharSequence;)V
 
     const/16 v6, 0x2a
 
-    .line 330
+    .line 333
     invoke-virtual {v0, v6}, Ljava/lang/String;->indexOf(I)I
 
     move-result v3
 
-    .line 331
+    .line 334
     invoke-virtual {v0, v6}, Ljava/lang/String;->lastIndexOf(I)I
 
     move-result v0
@@ -6356,156 +6359,150 @@
 
     add-int/lit8 v4, v0, 0x1
 
-    .line 332
+    .line 335
     invoke-virtual {v2, v0, v4, v11}, Landroid/text/SpannableStringBuilder;->replace(IILjava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
 
     add-int/lit8 v4, v3, 0x1
 
-    .line 333
+    .line 336
     invoke-virtual {v2, v3, v4, v11}, Landroid/text/SpannableStringBuilder;->replace(IILjava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
 
-    .line 334
-    new-instance v4, Lk4c;
+    .line 337
+    new-instance v4, Lxre;
 
     const-string v6, "tg://settings/themes"
 
-    invoke-direct {v4, v6}, Lk4c;-><init>(Ljava/lang/String;)V
+    invoke-direct {v4, v6}, Lxre;-><init>(Ljava/lang/String;)V
 
-    const/16 v20, 0x1
+    const/16 v19, 0x1
 
     add-int/lit8 v0, v0, -0x1
 
-    const/16 v6, 0x21
+    const/16 v10, 0x21
 
-    invoke-virtual {v2, v4, v3, v0, v6}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+    invoke-virtual {v2, v4, v3, v0, v10}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
 
-    .line 335
+    .line 338
     :cond_55
     invoke-virtual {v8, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    const/4 v9, 0x0
+    const/4 v10, 0x0
 
-    .line 336
-    invoke-virtual {v8, v9}, Landroid/view/View;->setVisibility(I)V
+    .line 339
+    invoke-virtual {v8, v10}, Landroid/view/View;->setVisibility(I)V
 
-    .line 337
-    invoke-virtual {v8, v9}, Landroid/widget/TextView;->setSingleLine(Z)V
+    .line 340
+    invoke-virtual {v8, v10}, Landroid/widget/TextView;->setSingleLine(Z)V
 
     const/4 v4, 0x2
 
-    .line 338
+    .line 341
     invoke-virtual {v8, v4}, Landroid/widget/TextView;->setMaxLines(I)V
 
     const/16 v2, 0x8
 
-    .line 339
+    .line 342
     invoke-virtual {v7, v2}, Landroid/view/View;->setVisibility(I)V
 
-    .line 340
-    invoke-virtual {v10, v9}, Landroid/view/View;->setVisibility(I)V
+    .line 343
+    invoke-virtual {v9, v10}, Landroid/view/View;->setVisibility(I)V
 
-    .line 341
-    invoke-virtual {v15, v9}, Landroid/view/View;->setVisibility(I)V
+    .line 344
+    invoke-virtual {v15, v10}, Landroid/view/View;->setVisibility(I)V
 
-    goto/16 :goto_40
+    goto/16 :goto_42
 
     :cond_56
     move/from16 p5, v4
 
-    const/4 v9, 0x0
+    const/4 v10, 0x0
 
     const/16 v4, 0x54
 
     if-ne v0, v4, :cond_57
 
-    .line 342
-    invoke-virtual {v5, v9}, Landroid/view/View;->setVisibility(I)V
+    .line 345
+    invoke-virtual {v5, v10}, Landroid/view/View;->setVisibility(I)V
 
     const/high16 v2, 0x41700000    # 15.0f
 
     const/4 v4, 0x1
 
-    .line 343
+    .line 346
     invoke-virtual {v5, v4, v2}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    .line 344
+    .line 347
     sget-object v0, Landroid/graphics/Typeface;->DEFAULT:Landroid/graphics/Typeface;
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
 
-    const v0, 0x7f0fd299
+    const v0, 0x7f0fd205
 
-    .line 345
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 348
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 346
-    invoke-virtual {v15, v9}, Landroid/view/View;->setVisibility(I)V
+    .line 349
+    invoke-virtual {v15, v10}, Landroid/view/View;->setVisibility(I)V
 
-    const v0, 0x7f0e018d
+    const v0, 0x7f0e019e
 
     const/16 v2, 0x24
 
-    .line 347
-    invoke-virtual {v15, v0, v2, v2}, Lkz8;->e(III)V
+    .line 350
+    invoke-virtual {v15, v0, v2, v2}, Lx09;->e(III)V
 
     const/4 v2, 0x0
 
-    .line 348
-    invoke-virtual {v15, v2}, Lkz8;->setProgress(F)V
+    .line 351
+    invoke-virtual {v15, v2}, Lx09;->setProgress(F)V
 
-    .line 349
-    invoke-virtual {v15}, Lkz8;->d()V
+    .line 352
+    invoke-virtual {v15}, Lx09;->d()V
 
-    const v0, 0x7f0fdf96
+    const v0, 0x7f0fdf27
 
-    .line 350
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 353
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v7, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 351
-    invoke-static/range {v21 .. v21}, Lnl;->M(F)I
+    .line 354
+    invoke-static/range {v20 .. v20}, Lgm;->M(F)I
 
     move-result v0
 
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
 
-    .line 352
+    .line 355
     invoke-virtual {v7}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
 
     move-result-object v0
 
-    invoke-virtual {v7}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
-
-    move-result-object v2
-
-    invoke-interface {v2}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-virtual {v0, v2}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
+    .line 356
+    invoke-static {v7, v0}, Ltj8;->d(Landroid/widget/TextView;Landroid/text/TextPaint;)F
 
     move-result v0
 
     float-to-double v13, v0
 
+    .line 357
     invoke-static {v13, v14}, Ljava/lang/Math;->ceil(D)D
 
     move-result-wide v13
 
     double-to-int v0, v13
 
-    invoke-static/range {v16 .. v16}, Lnl;->M(F)I
+    invoke-static/range {v16 .. v16}, Lgm;->M(F)I
 
     move-result v2
 
@@ -6513,8 +6510,8 @@
 
     iput v2, v12, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
 
-    .line 353
-    invoke-static/range {v32 .. v32}, Lnl;->M(F)I
+    .line 358
+    invoke-static/range {v31 .. v31}, Lgm;->M(F)I
 
     move-result v0
 
@@ -6524,126 +6521,120 @@
 
     const/4 v0, -0x2
 
-    .line 354
+    .line 359
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
     const/16 v2, 0x8
 
-    .line 355
+    .line 360
     invoke-virtual {v6, v2}, Landroid/view/View;->setVisibility(I)V
 
-    .line 356
+    .line 361
     invoke-virtual {v8, v2}, Landroid/view/View;->setVisibility(I)V
 
-    const/4 v9, 0x0
+    const/4 v10, 0x0
 
-    .line 357
-    invoke-virtual {v7, v9}, Landroid/view/View;->setVisibility(I)V
+    .line 362
+    invoke-virtual {v7, v10}, Landroid/view/View;->setVisibility(I)V
 
-    .line 358
-    invoke-virtual {v10, v9}, Landroid/view/View;->setVisibility(I)V
+    .line 363
+    invoke-virtual {v9, v10}, Landroid/view/View;->setVisibility(I)V
 
-    .line 359
+    .line 364
     invoke-virtual {v3, v2}, Landroid/widget/ImageView;->setVisibility(I)V
 
-    goto/16 :goto_40
+    goto/16 :goto_42
 
     :cond_57
     const/16 v3, 0x55
 
     if-ne v0, v3, :cond_58
 
-    .line 360
-    invoke-virtual {v5, v9}, Landroid/view/View;->setVisibility(I)V
+    .line 365
+    invoke-virtual {v5, v10}, Landroid/view/View;->setVisibility(I)V
 
     const/high16 v2, 0x41700000    # 15.0f
 
     const/4 v4, 0x1
 
-    .line 361
+    .line 366
     invoke-virtual {v5, v4, v2}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    .line 362
-    invoke-static {}, Lnl;->o()Landroid/graphics/Typeface;
+    .line 367
+    invoke-static {}, Lgm;->o()Landroid/graphics/Typeface;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
 
-    const v0, 0x7f0fd45a
+    const v0, 0x7f0fd3c8
 
-    .line 363
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 368
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 364
-    invoke-virtual {v15, v9}, Landroid/view/View;->setVisibility(I)V
+    .line 369
+    invoke-virtual {v15, v10}, Landroid/view/View;->setVisibility(I)V
 
     const/16 v0, 0x40
 
     const/16 v2, 0x40
 
-    const v3, 0x7f0e0070
+    const v3, 0x7f0e007f
 
-    .line 365
-    invoke-virtual {v15, v3, v0, v2}, Lkz8;->e(III)V
+    .line 370
+    invoke-virtual {v15, v3, v0, v2}, Lx09;->e(III)V
 
     const/4 v2, 0x0
 
-    .line 366
-    invoke-virtual {v15, v2}, Lkz8;->setProgress(F)V
+    .line 371
+    invoke-virtual {v15, v2}, Lx09;->setProgress(F)V
 
-    .line 367
-    invoke-virtual {v15}, Lkz8;->d()V
+    .line 372
+    invoke-virtual {v15}, Lx09;->d()V
 
-    .line 368
-    invoke-virtual {v8, v9}, Landroid/view/View;->setVisibility(I)V
+    .line 373
+    invoke-virtual {v8, v10}, Landroid/view/View;->setVisibility(I)V
 
-    const v0, 0x7f0fd459
+    const v0, 0x7f0fd3c7
 
-    .line 369
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 374
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v8, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 370
-    invoke-static/range {v21 .. v21}, Lnl;->M(F)I
+    .line 375
+    invoke-static/range {v20 .. v20}, Lgm;->M(F)I
 
     move-result v0
 
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
 
-    .line 371
+    .line 376
     invoke-virtual {v7}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
 
     move-result-object v0
 
-    invoke-virtual {v7}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
-
-    move-result-object v2
-
-    invoke-interface {v2}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-virtual {v0, v2}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
+    .line 377
+    invoke-static {v7, v0}, Ltj8;->d(Landroid/widget/TextView;Landroid/text/TextPaint;)F
 
     move-result v0
 
     float-to-double v2, v0
 
+    .line 378
     invoke-static {v2, v3}, Ljava/lang/Math;->ceil(D)D
 
     move-result-wide v2
 
     double-to-int v0, v2
 
-    invoke-static/range {v16 .. v16}, Lnl;->M(F)I
+    invoke-static/range {v16 .. v16}, Lgm;->M(F)I
 
     move-result v2
 
@@ -6651,8 +6642,8 @@
 
     iput v2, v12, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
 
-    .line 372
-    invoke-static/range {v32 .. v32}, Lnl;->M(F)I
+    .line 379
+    invoke-static/range {v31 .. v31}, Lgm;->M(F)I
 
     move-result v0
 
@@ -6660,18 +6651,18 @@
 
     const/4 v0, -0x2
 
-    .line 373
+    .line 380
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
     const/16 v7, 0x8
 
-    .line 374
+    .line 381
     invoke-virtual {v6, v7}, Landroid/view/View;->setVisibility(I)V
 
-    .line 375
-    invoke-virtual {v10, v7}, Landroid/view/View;->setVisibility(I)V
+    .line 382
+    invoke-virtual {v9, v7}, Landroid/view/View;->setVisibility(I)V
 
-    goto/16 :goto_40
+    goto/16 :goto_42
 
     :cond_58
     const/16 v3, 0x5a
@@ -6704,130 +6695,130 @@
 
     const/4 v4, 0x2
 
-    goto/16 :goto_37
+    goto/16 :goto_39
 
     :cond_59
     const/16 v0, 0x52
 
     if-ne v2, v0, :cond_5e
 
-    .line 376
-    invoke-static/range {v21 .. v21}, Lnl;->M(F)I
+    .line 383
+    invoke-static/range {v20 .. v20}, Lgm;->M(F)I
 
     move-result v0
 
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
 
-    .line 377
+    .line 384
     move-object/from16 v0, p3
 
-    check-cast v0, Lkk6;
+    check-cast v0, Lgm6;
 
-    .line 378
-    iget-boolean v2, v0, Ldk6;->b:Z
+    .line 385
+    iget-boolean v2, v0, Lam6;->b:Z
 
     if-eqz v2, :cond_5a
 
-    const v2, 0x7f0ffbd3
+    const v2, 0x7f0ffbb3
 
-    :goto_32
-    invoke-static {v2}, Ls76;->L0(I)Ljava/lang/String;
+    :goto_34
+    invoke-static {v2}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v2
 
-    goto :goto_33
+    goto :goto_35
 
     :cond_5a
-    const v2, 0x7f0ffbd8
+    const v2, 0x7f0ffbb8
 
-    goto :goto_32
+    goto :goto_34
 
-    :goto_33
+    :goto_35
     invoke-virtual {v5, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    const/4 v9, 0x0
+    const/4 v10, 0x0
 
-    .line 379
-    invoke-virtual {v10, v9}, Landroid/view/View;->setVisibility(I)V
+    .line 386
+    invoke-virtual {v9, v10}, Landroid/view/View;->setVisibility(I)V
 
     const/high16 v2, 0x41700000    # 15.0f
 
-    const/4 v10, 0x1
+    const/4 v4, 0x1
 
-    .line 380
-    invoke-virtual {v5, v10, v2}, Landroid/widget/TextView;->setTextSize(IF)V
+    .line 387
+    invoke-virtual {v5, v4, v2}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    .line 381
+    .line 388
     sget-object v2, Landroid/graphics/Typeface;->DEFAULT:Landroid/graphics/Typeface;
 
     invoke-virtual {v5, v2}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
 
     const/16 v7, 0x8
 
-    .line 382
+    .line 389
     invoke-virtual {v8, v7}, Landroid/view/View;->setVisibility(I)V
 
-    .line 383
-    invoke-virtual {v6, v9}, Landroid/view/View;->setVisibility(I)V
+    .line 390
+    invoke-virtual {v6, v10}, Landroid/view/View;->setVisibility(I)V
 
     const/high16 v2, 0x40000000    # 2.0f
 
-    .line 384
-    invoke-static {v2}, Lnl;->M(F)I
+    .line 391
+    invoke-static {v2}, Lgm;->M(F)I
 
     move-result v2
 
-    invoke-virtual {v6, v2}, Lqb0;->setRoundRadius(I)V
+    invoke-virtual {v6, v2}, Lmc0;->setRoundRadius(I)V
 
-    .line 385
-    iget-object v2, v0, Ldk6;->c:Ljava/lang/String;
+    .line 392
+    iget-object v2, v0, Lam6;->c:Ljava/lang/String;
 
     if-eqz v2, :cond_5b
 
-    .line 386
-    sget-object v0, Lgkb;->R4:Landroid/graphics/drawable/Drawable;
+    .line 393
+    sget-object v0, Lw7e;->L4:Landroid/graphics/drawable/Drawable;
 
     const/4 v10, 0x0
 
-    invoke-virtual {v6, v2, v10, v0}, Lqb0;->p(Ljava/lang/String;Ljava/lang/String;Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {v6, v2, v10, v0}, Lmc0;->p(Ljava/lang/String;Ljava/lang/String;Landroid/graphics/drawable/Drawable;)V
 
-    goto/16 :goto_40
+    goto/16 :goto_42
 
-    .line 387
+    .line 394
     :cond_5b
-    iget-object v2, v0, Lkk6;->I:Ljava/lang/String;
+    iget-object v2, v0, Lgm6;->I:Ljava/lang/String;
 
     if-eqz v2, :cond_5d
 
-    .line 388
-    iget v2, v0, Lkk6;->J:I
+    .line 395
+    iget v2, v0, Lgm6;->J:I
 
-    iget v3, v0, Lkk6;->K:I
+    iget v3, v0, Lgm6;->K:I
 
     const/4 v10, 0x1
 
-    invoke-virtual {v6, v2, v3, v10}, Lqb0;->s(IIZ)V
+    invoke-virtual {v6, v2, v3, v10}, Lmc0;->s(IIZ)V
 
-    .line 389
-    iget-boolean v2, v0, Ldk6;->b:Z
+    .line 396
+    iget-boolean v2, v0, Lam6;->b:Z
 
-    .line 390
-    iget v3, v0, Lkk6;->C:I
+    .line 397
+    iget v3, v0, Lgm6;->C:I
 
     if-eqz v2, :cond_5c
 
-    .line 391
+    .line 398
     const-string v2, "vthumb://"
 
     const-string v4, ":"
 
-    .line 392
-    invoke-static {v3, v2, v4}, Lug9;->l(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 399
+    invoke-static {v3, v2, v4}, Llbb;->l(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
 
-    .line 393
-    iget-object v0, v0, Lkk6;->I:Ljava/lang/String;
+    .line 400
+    iget-object v0, v0, Lgm6;->I:Ljava/lang/String;
 
     invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -6835,29 +6826,29 @@
 
     move-result-object v0
 
-    sget-object v2, Lgkb;->R4:Landroid/graphics/drawable/Drawable;
+    sget-object v2, Lw7e;->L4:Landroid/graphics/drawable/Drawable;
 
     const/4 v10, 0x0
 
-    invoke-virtual {v6, v0, v10, v2}, Lqb0;->p(Ljava/lang/String;Ljava/lang/String;Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {v6, v0, v10, v2}, Lmc0;->p(Ljava/lang/String;Ljava/lang/String;Landroid/graphics/drawable/Drawable;)V
 
-    goto/16 :goto_40
+    goto/16 :goto_42
 
     :cond_5c
     const/4 v10, 0x0
 
-    .line 394
+    .line 401
     const-string v2, "thumb://"
 
     const-string v4, ":"
 
-    .line 395
-    invoke-static {v3, v2, v4}, Lug9;->l(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 402
+    invoke-static {v3, v2, v4}, Llbb;->l(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
 
-    .line 396
-    iget-object v0, v0, Lkk6;->I:Ljava/lang/String;
+    .line 403
+    iget-object v0, v0, Lgm6;->I:Ljava/lang/String;
 
     invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -6865,78 +6856,78 @@
 
     move-result-object v0
 
-    sget-object v2, Lgkb;->R4:Landroid/graphics/drawable/Drawable;
+    sget-object v2, Lw7e;->L4:Landroid/graphics/drawable/Drawable;
 
-    invoke-virtual {v6, v0, v10, v2}, Lqb0;->p(Ljava/lang/String;Ljava/lang/String;Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {v6, v0, v10, v2}, Lmc0;->p(Ljava/lang/String;Ljava/lang/String;Landroid/graphics/drawable/Drawable;)V
 
-    goto/16 :goto_40
+    goto/16 :goto_42
 
-    .line 397
+    .line 404
     :cond_5d
-    sget-object v0, Lgkb;->R4:Landroid/graphics/drawable/Drawable;
+    sget-object v0, Lw7e;->L4:Landroid/graphics/drawable/Drawable;
 
-    invoke-virtual {v6, v0}, Lqb0;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {v6, v0}, Lmc0;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    goto/16 :goto_40
+    goto/16 :goto_42
 
     :cond_5e
     const/high16 v0, 0x42340000    # 45.0f
 
-    .line 398
-    invoke-static {v0}, Lnl;->M(F)I
+    .line 405
+    invoke-static {v0}, Lgm;->M(F)I
 
     move-result v0
 
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
 
-    .line 399
-    invoke-static/range {v23 .. v23}, Lnl;->M(F)I
+    .line 406
+    invoke-static/range {v22 .. v22}, Lgm;->M(F)I
 
     move-result v0
 
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
-    const/4 v9, 0x0
+    const/4 v10, 0x0
 
-    .line 400
-    iput v9, v12, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
+    .line 407
+    iput v10, v12, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
 
     const/high16 v2, 0x41700000    # 15.0f
 
     const/4 v4, 0x1
 
-    .line 401
+    .line 408
     invoke-virtual {v5, v4, v2}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    .line 402
-    invoke-virtual {v10, v9}, Landroid/view/View;->setVisibility(I)V
+    .line 409
+    invoke-virtual {v9, v10}, Landroid/view/View;->setVisibility(I)V
 
-    .line 403
+    .line 410
     sget-object v0, Landroid/graphics/Typeface;->DEFAULT:Landroid/graphics/Typeface;
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
 
     const/16 v2, 0x8
 
-    .line 404
+    .line 411
     invoke-virtual {v8, v2}, Landroid/view/View;->setVisibility(I)V
 
-    .line 405
+    .line 412
     invoke-virtual {v15, v2}, Landroid/view/View;->setVisibility(I)V
 
-    .line 406
-    iget v2, v1, Lorg/telegram/ui/Components/UndoView;->L:I
+    .line 413
+    iget v2, v1, Lorg/telegram/ui/Components/UndoView;->O:I
 
     const/16 v3, 0x58
 
     if-ne v2, v3, :cond_61
 
-    .line 407
+    .line 414
     move-object/from16 v2, p3
 
     check-cast v2, Ljava/lang/String;
 
-    .line 408
+    .line 415
     move-object/from16 v3, p4
 
     check-cast v3, Ljava/lang/Integer;
@@ -6947,117 +6938,111 @@
 
     if-lez v3, :cond_5f
 
-    .line 409
+    .line 416
     invoke-virtual {v7}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
 
     move-result-object v0
 
-    invoke-virtual {v7}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
-
-    move-result-object v4
-
-    invoke-interface {v4}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
-
-    move-result-object v4
-
-    invoke-virtual {v0, v4}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
+    .line 417
+    invoke-static {v7, v0}, Ltj8;->d(Landroid/widget/TextView;Landroid/text/TextPaint;)F
 
     move-result v0
 
     float-to-double v6, v0
 
+    .line 418
     invoke-static {v6, v7}, Ljava/lang/Math;->ceil(D)D
 
     move-result-wide v6
 
     double-to-int v0, v6
 
-    invoke-static/range {v16 .. v16}, Lnl;->M(F)I
+    invoke-static/range {v16 .. v16}, Lgm;->M(F)I
 
     move-result v4
 
     add-int/2addr v4, v0
 
-    .line 410
-    invoke-static/range {p5 .. p5}, Lnl;->M(F)I
+    .line 419
+    invoke-static/range {p5 .. p5}, Lgm;->M(F)I
 
     move-result v0
 
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
 
-    .line 411
+    .line 420
     iput v4, v12, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
 
-    .line 412
-    invoke-static/range {v32 .. v32}, Lnl;->M(F)I
+    .line 421
+    invoke-static/range {v31 .. v31}, Lgm;->M(F)I
 
     move-result v0
 
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
-    .line 413
+    .line 422
     invoke-virtual {v8}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     move-result-object v0
 
     check-cast v0, Landroid/widget/FrameLayout$LayoutParams;
 
-    .line 414
-    invoke-static/range {p5 .. p5}, Lnl;->M(F)I
+    .line 423
+    invoke-static/range {p5 .. p5}, Lgm;->M(F)I
 
     move-result v6
 
     iput v6, v0, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
 
-    .line 415
+    .line 424
     iput v4, v0, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
 
     const/4 v10, 0x1
 
-    .line 416
+    .line 425
     new-array v0, v10, [Ljava/lang/Object;
 
     const/4 v10, 0x0
 
     aput-object v2, v0, v10
 
-    const v2, 0x7f0feed8
+    const v2, 0x7f0feeb5
 
     const-string v4, "FolderLinkDeletedTitle"
 
-    invoke-static {v2, v4, v0}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v2, v4, v0}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 417
-    invoke-static {}, Lnl;->o()Landroid/graphics/Typeface;
+    .line 426
+    invoke-static {}, Lgm;->o()Landroid/graphics/Typeface;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
 
-    .line 418
+    .line 427
     invoke-virtual {v8, v10}, Landroid/view/View;->setVisibility(I)V
 
-    .line 419
+    .line 428
     const-string v0, "FolderLinkDeletedSubtitle"
 
     new-array v2, v10, [Ljava/lang/Object;
 
-    invoke-static {v3, v0, v2}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v0, v2}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v8, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto/16 :goto_34
+    goto/16 :goto_36
 
     :cond_5f
     const/4 v10, 0x0
 
-    .line 420
+    .line 429
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
 
     if-nez v2, :cond_60
@@ -7069,7 +7054,7 @@
 
     const/16 v6, 0x2a
 
-    .line 421
+    .line 430
     invoke-virtual {v2, v6, v0}, Ljava/lang/String;->replace(CC)Ljava/lang/String;
 
     move-result-object v0
@@ -7080,21 +7065,21 @@
 
     aput-object v0, v2, v10
 
-    const v0, 0x7f0feedc
+    const v0, 0x7f0feeb9
 
     const-string v3, "FolderLinkDeleted"
 
-    invoke-static {v0, v3, v2}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v3, v2}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto/16 :goto_34
+    goto/16 :goto_36
 
     :cond_61
     const/16 v0, 0x51
@@ -7111,31 +7096,31 @@
 
     if-ne v2, v0, :cond_62
 
-    const v0, 0x7f0ff4ca
+    const v0, 0x7f0ff4a7
 
-    .line 422
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 431
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto/16 :goto_34
+    goto/16 :goto_36
 
     :cond_62
     const/16 v0, 0x5f
 
     if-ne v2, v0, :cond_66
 
-    .line 423
-    invoke-static {v13, v14}, Lib3;->y(J)Z
+    .line 432
+    invoke-static {v13, v14}, Luc3;->y(J)Z
 
     move-result v0
 
     if-eqz v0, :cond_65
 
-    .line 424
-    invoke-static/range {v37 .. v37}, Ld97;->s1(I)Ld97;
+    .line 433
+    invoke-static/range {v36 .. v36}, Lra7;->w1(I)Lra7;
 
     move-result-object v0
 
@@ -7145,85 +7130,85 @@
 
     move-result-object v2
 
-    invoke-virtual {v0, v2}, Ld97;->M0(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$Chat;
+    invoke-virtual {v0, v2}, Lra7;->O0(Ljava/lang/Long;)Lkjb;
 
     move-result-object v0
 
-    .line 425
-    invoke-static {v0}, Lha2;->p0(Lorg/telegram/tgnet/TLRPC$Chat;)Z
+    .line 434
+    invoke-static {v0}, Lia2;->p0(Lkjb;)Z
 
     move-result v2
 
     if-eqz v2, :cond_63
 
-    const v0, 0x7f0fe4fd
+    const v0, 0x7f0fe48f
 
-    .line 426
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 435
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto/16 :goto_34
+    goto/16 :goto_36
 
-    .line 427
+    .line 436
     :cond_63
-    invoke-static {v0}, Lha2;->T(Lorg/telegram/tgnet/TLRPC$Chat;)Z
+    invoke-static {v0}, Lia2;->T(Lkjb;)Z
 
     move-result v2
 
     if-eqz v2, :cond_64
 
-    iget-boolean v0, v0, Lorg/telegram/tgnet/TLRPC$Chat;->megagroup:Z
+    iget-boolean v0, v0, Lkjb;->megagroup:Z
 
     if-nez v0, :cond_64
 
-    const v0, 0x7f0ff5a1
+    const v0, 0x7f0ff57f
 
-    .line 428
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 437
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto/16 :goto_34
+    goto/16 :goto_36
 
     :cond_64
-    const v0, 0x7f0fe939
+    const v0, 0x7f0fe8d0
 
-    .line 429
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 438
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_34
+    goto :goto_36
 
     :cond_65
-    const v0, 0x7f0ff508
+    const v0, 0x7f0ff4e6
 
-    .line 430
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 439
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_34
+    goto :goto_36
 
-    .line 431
+    .line 440
     :cond_66
-    invoke-static {v13, v14}, Lib3;->y(J)Z
+    invoke-static {v13, v14}, Luc3;->y(J)Z
 
     move-result v0
 
     if-eqz v0, :cond_69
 
-    .line 432
-    invoke-static/range {v37 .. v37}, Ld97;->s1(I)Ld97;
+    .line 441
+    invoke-static/range {v36 .. v36}, Lra7;->w1(I)Lra7;
 
     move-result-object v0
 
@@ -7233,88 +7218,88 @@
 
     move-result-object v2
 
-    invoke-virtual {v0, v2}, Ld97;->M0(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$Chat;
+    invoke-virtual {v0, v2}, Lra7;->O0(Ljava/lang/Long;)Lkjb;
 
     move-result-object v0
 
-    .line 433
-    invoke-static {v0}, Lha2;->p0(Lorg/telegram/tgnet/TLRPC$Chat;)Z
+    .line 442
+    invoke-static {v0}, Lia2;->p0(Lkjb;)Z
 
     move-result v2
 
     if-eqz v2, :cond_67
 
-    const v0, 0x7f0fe4fd
+    const v0, 0x7f0fe48f
 
-    .line 434
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 443
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_34
+    goto :goto_36
 
-    .line 435
+    .line 444
     :cond_67
-    invoke-static {v0}, Lha2;->T(Lorg/telegram/tgnet/TLRPC$Chat;)Z
+    invoke-static {v0}, Lia2;->T(Lkjb;)Z
 
     move-result v2
 
     if-eqz v2, :cond_68
 
-    iget-boolean v0, v0, Lorg/telegram/tgnet/TLRPC$Chat;->megagroup:Z
+    iget-boolean v0, v0, Lkjb;->megagroup:Z
 
     if-nez v0, :cond_68
 
-    const v0, 0x7f0ff5c0
+    const v0, 0x7f0ff59e
 
-    .line 436
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 445
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_34
+    goto :goto_36
 
     :cond_68
-    const v0, 0x7f0fe94c
+    const v0, 0x7f0fe8e3
 
-    .line 437
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 446
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_34
+    goto :goto_36
 
     :cond_69
-    const v0, 0x7f0ff508
+    const v0, 0x7f0ff4e6
 
-    .line 438
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 447
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_34
+    goto :goto_36
 
     :cond_6a
-    const v0, 0x7f0fe8b0
+    const v0, 0x7f0fe847
 
-    .line 439
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 448
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 440
-    :goto_34
-    iget v0, v1, Lorg/telegram/ui/Components/UndoView;->L:I
+    .line 449
+    :goto_36
+    iget v0, v1, Lorg/telegram/ui/Components/UndoView;->O:I
 
     const/16 v2, 0x51
 
@@ -7322,16 +7307,16 @@
 
     const/4 v0, 0x0
 
-    .line 441
-    :goto_35
+    .line 450
+    :goto_37
     invoke-virtual/range {p1 .. p1}, Ljava/util/ArrayList;->size()I
 
     move-result v2
 
     if-ge v0, v2, :cond_77
 
-    .line 442
-    invoke-static/range {v37 .. v37}, Ld97;->s1(I)Ld97;
+    .line 451
+    invoke-static/range {v36 .. v36}, Lra7;->w1(I)Lra7;
 
     move-result-object v2
 
@@ -7347,7 +7332,7 @@
 
     move-result-wide v6
 
-    iget v4, v1, Lorg/telegram/ui/Components/UndoView;->L:I
+    iget v4, v1, Lorg/telegram/ui/Components/UndoView;->O:I
 
     if-eqz v4, :cond_6b
 
@@ -7357,208 +7342,208 @@
 
     const/4 v4, 0x0
 
-    goto :goto_36
+    goto :goto_38
 
     :cond_6b
     const/4 v4, 0x1
 
-    :goto_36
-    invoke-virtual {v2, v6, v7, v4}, Ld97;->a(JZ)V
+    :goto_38
+    invoke-virtual {v2, v6, v7, v4}, Lra7;->a(JZ)V
 
     add-int/lit8 v0, v0, 0x1
 
-    goto :goto_35
+    goto :goto_37
 
     :cond_6c
-    :goto_37
+    :goto_39
     if-ne v2, v4, :cond_6d
 
-    const v0, 0x7f0ff50c
+    const v0, 0x7f0ff4ea
 
-    .line 443
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 452
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_38
+    goto :goto_3a
 
     :cond_6d
-    const v0, 0x7f0ff4cb
+    const v0, 0x7f0ff4a8
 
-    .line 444
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 453
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 445
-    :goto_38
-    invoke-static/range {v21 .. v21}, Lnl;->M(F)I
+    .line 454
+    :goto_3a
+    invoke-static/range {v20 .. v20}, Lgm;->M(F)I
 
     move-result v0
 
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
 
-    .line 446
-    invoke-static/range {v23 .. v23}, Lnl;->M(F)I
+    .line 455
+    invoke-static/range {v22 .. v22}, Lgm;->M(F)I
 
     move-result v0
 
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
-    const/4 v9, 0x0
+    const/4 v10, 0x0
 
-    .line 447
-    iput v9, v12, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
+    .line 456
+    iput v10, v12, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
 
     const/high16 v2, 0x41700000    # 15.0f
 
     const/4 v4, 0x1
 
-    .line 448
+    .line 457
     invoke-virtual {v5, v4, v2}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    .line 449
-    invoke-virtual {v10, v9}, Landroid/view/View;->setVisibility(I)V
+    .line 458
+    invoke-virtual {v9, v10}, Landroid/view/View;->setVisibility(I)V
 
-    .line 450
+    .line 459
     sget-object v0, Landroid/graphics/Typeface;->DEFAULT:Landroid/graphics/Typeface;
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
 
     const/16 v7, 0x8
 
-    .line 451
+    .line 460
     invoke-virtual {v8, v7}, Landroid/view/View;->setVisibility(I)V
 
-    .line 452
-    invoke-virtual {v15, v9}, Landroid/view/View;->setVisibility(I)V
+    .line 461
+    invoke-virtual {v15, v10}, Landroid/view/View;->setVisibility(I)V
 
     const v0, 0x7f0e002c
 
     const/16 v2, 0x24
 
-    .line 453
-    invoke-virtual {v15, v0, v2, v2}, Lkz8;->e(III)V
+    .line 462
+    invoke-virtual {v15, v0, v2, v2}, Lx09;->e(III)V
 
     const/4 v2, 0x0
 
-    .line 454
-    invoke-virtual {v15, v2}, Lkz8;->setProgress(F)V
+    .line 463
+    invoke-virtual {v15, v2}, Lx09;->setProgress(F)V
 
-    .line 455
-    invoke-virtual {v15}, Lkz8;->d()V
+    .line 464
+    invoke-virtual {v15}, Lx09;->d()V
 
-    goto/16 :goto_40
+    goto/16 :goto_42
 
     :cond_6e
     packed-switch v0, :pswitch_data_0
 
-    goto :goto_39
+    goto :goto_3b
 
     :pswitch_0
-    const v0, 0x7f0ff967
+    const v0, 0x7f0ff948
 
-    .line 456
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 465
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_39
+    goto :goto_3b
 
-    .line 457
+    .line 466
     :pswitch_1
-    invoke-static {}, Lmk0;->b()I
+    invoke-static {}, Lkl0;->b()I
 
     move-result v0
 
-    const/4 v9, 0x0
+    const/4 v10, 0x0
 
-    new-array v2, v9, [Ljava/lang/Object;
+    new-array v2, v10, [Ljava/lang/Object;
 
     const-string v3, "BoostingWaitWarningPlural"
 
-    invoke-static {v0, v3, v2}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v3, v2}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_39
+    goto :goto_3b
 
     :pswitch_2
-    const/4 v9, 0x0
+    const/4 v10, 0x0
 
-    .line 458
-    invoke-static {}, Lmk0;->h()J
+    .line 467
+    invoke-static {}, Lkl0;->h()J
 
     move-result-wide v2
 
     long-to-int v0, v2
 
-    new-array v2, v9, [Ljava/lang/Object;
+    new-array v2, v10, [Ljava/lang/Object;
 
     const-string v3, "BoostingSelectUpToWarningCountriesPlural"
 
-    invoke-static {v0, v3, v2}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v3, v2}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_39
+    goto :goto_3b
 
     :pswitch_3
-    const v0, 0x7f0ff92a
+    const v0, 0x7f0ff90b
 
-    .line 459
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 468
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_39
+    goto :goto_3b
 
     :pswitch_4
-    const/4 v9, 0x0
+    const/4 v10, 0x0
 
-    .line 460
-    invoke-static {}, Lmk0;->f()J
+    .line 469
+    invoke-static {}, Lkl0;->f()J
 
     move-result-wide v2
 
     long-to-int v0, v2
 
-    new-array v2, v9, [Ljava/lang/Object;
+    new-array v2, v10, [Ljava/lang/Object;
 
     const-string v3, "BoostingSelectUpToWarningChannelsGroupsPlural"
 
-    invoke-static {v0, v3, v2}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v3, v2}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 461
-    :goto_39
-    invoke-static/range {v21 .. v21}, Lnl;->M(F)I
+    .line 470
+    :goto_3b
+    invoke-static/range {v20 .. v20}, Lgm;->M(F)I
 
     move-result v0
 
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
 
-    .line 462
-    invoke-static/range {v31 .. v31}, Lnl;->M(F)I
+    .line 471
+    invoke-static/range {v30 .. v30}, Lgm;->M(F)I
 
     move-result v0
 
@@ -7566,81 +7551,81 @@
 
     const/high16 v2, 0x41700000    # 15.0f
 
-    const/4 v4, 0x1
+    const/4 v10, 0x1
 
-    .line 463
-    invoke-virtual {v5, v4, v2}, Landroid/widget/TextView;->setTextSize(IF)V
+    .line 472
+    invoke-virtual {v5, v10, v2}, Landroid/widget/TextView;->setTextSize(IF)V
 
     const/16 v7, 0x8
 
-    .line 464
-    invoke-virtual {v10, v7}, Landroid/view/View;->setVisibility(I)V
+    .line 473
+    invoke-virtual {v9, v7}, Landroid/view/View;->setVisibility(I)V
 
-    .line 465
+    .line 474
     sget-object v0, Landroid/graphics/Typeface;->DEFAULT:Landroid/graphics/Typeface;
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
 
-    .line 466
+    .line 475
     invoke-virtual {v8, v7}, Landroid/view/View;->setVisibility(I)V
 
     const/4 v10, 0x0
 
-    .line 467
+    .line 476
     invoke-virtual {v15, v10}, Landroid/view/View;->setVisibility(I)V
 
     const v0, 0x7f0e002e
 
     const/16 v2, 0x24
 
-    .line 468
-    invoke-virtual {v15, v0, v2, v2}, Lkz8;->e(III)V
+    .line 477
+    invoke-virtual {v15, v0, v2, v2}, Lx09;->e(III)V
 
     const/4 v2, 0x0
 
-    .line 469
-    invoke-virtual {v15, v2}, Lkz8;->setProgress(F)V
+    .line 478
+    invoke-virtual {v15, v2}, Lx09;->setProgress(F)V
 
-    .line 470
-    invoke-virtual {v15}, Lkz8;->d()V
+    .line 479
+    invoke-virtual {v15}, Lx09;->d()V
 
-    goto/16 :goto_40
+    goto/16 :goto_42
 
     :cond_6f
-    move-object/from16 v0, v34
+    move-object/from16 v0, v33
 
     const-wide/16 v13, 0xfa0
 
-    .line 471
-    iput-wide v13, v1, Lorg/telegram/ui/Components/UndoView;->H:J
+    .line 480
+    iput-wide v13, v1, Lorg/telegram/ui/Components/UndoView;->K:J
 
     const/high16 v2, 0x41600000    # 14.0f
 
     const/4 v4, 0x1
 
-    .line 472
+    .line 481
     invoke-virtual {v5, v4, v2}, Landroid/widget/TextView;->setTextSize(IF)V
 
     const/16 v4, 0x10
 
-    .line 473
+    .line 482
     invoke-virtual {v5, v4}, Landroid/widget/TextView;->setGravity(I)V
 
     const/high16 v2, 0x41f00000    # 30.0f
 
-    .line 474
-    invoke-static {v2}, Lnl;->M(F)I
+    .line 483
+    invoke-static {v2}, Lgm;->M(F)I
 
     move-result v2
 
     invoke-virtual {v5, v2}, Landroid/widget/TextView;->setMinHeight(I)V
 
-    .line 475
+    .line 484
     move-object/from16 v2, p3
 
     check-cast v2, Ljava/lang/String;
 
-    .line 476
+    .line 485
     const-string v4, "\ud83c\udfb2"
 
     invoke-virtual {v4, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -7649,27 +7634,27 @@
 
     if-eqz v4, :cond_70
 
-    const v0, 0x7f0ff1f0
+    const v0, 0x7f0ff1cd
 
-    .line 477
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 486
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    const v0, 0x7f080154
+    const v0, 0x7f080155
 
-    .line 478
-    invoke-virtual {v15, v0}, Lkz8;->setImageResource(I)V
+    .line 487
+    invoke-virtual {v15, v0}, Lx09;->setImageResource(I)V
 
-    goto/16 :goto_3b
+    goto/16 :goto_3d
 
-    .line 479
+    .line 488
     :cond_70
     const-string v4, "\ud83c\udfaf"
 
@@ -7679,22 +7664,22 @@
 
     if-eqz v4, :cond_71
 
-    const v4, 0x7f0ff2d4
+    const v4, 0x7f0ff2b1
 
-    .line 480
-    invoke-static {v4}, Ls76;->L0(I)Ljava/lang/String;
+    .line 489
+    invoke-static {v4}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v4
 
-    invoke-static {v4}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v4}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v4
 
     invoke-virtual {v5, v4}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_3a
+    goto :goto_3c
 
-    .line 481
+    .line 490
     :cond_71
     new-instance v4, Ljava/lang/StringBuilder;
 
@@ -7708,18 +7693,18 @@
 
     move-result-object v4
 
-    invoke-static {v4}, Ls76;->K0(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v4}, Lx96;->K0(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v4
 
-    .line 482
+    .line 491
     invoke-static {v4}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     move-result v6
 
     if-nez v6, :cond_72
 
-    .line 483
+    .line 492
     invoke-virtual {v5}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
 
     move-result-object v6
@@ -7730,29 +7715,29 @@
 
     const/4 v13, 0x0
 
-    invoke-static {v4, v6, v13}, Lxq3;->l(Ljava/lang/CharSequence;Landroid/graphics/Paint$FontMetricsInt;Z)Ljava/lang/CharSequence;
+    invoke-static {v4, v6, v13}, Lts3;->l(Ljava/lang/CharSequence;Landroid/graphics/Paint$FontMetricsInt;Z)Ljava/lang/CharSequence;
 
     move-result-object v4
 
     invoke-virtual {v5, v4}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_3a
+    goto :goto_3c
 
     :cond_72
     const/4 v4, 0x1
 
     const/4 v13, 0x0
 
-    .line 484
+    .line 493
     new-array v6, v4, [Ljava/lang/Object;
 
     aput-object v2, v6, v13
 
-    const v4, 0x7f0ff1f1
+    const v4, 0x7f0ff1ce
 
     const-string v14, "DiceEmojiInfo"
 
-    invoke-static {v4, v14, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v14, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -7764,105 +7749,99 @@
 
     move-result-object v6
 
-    invoke-static {v4, v6, v13}, Lxq3;->l(Ljava/lang/CharSequence;Landroid/graphics/Paint$FontMetricsInt;Z)Ljava/lang/CharSequence;
+    invoke-static {v4, v6, v13}, Lts3;->l(Ljava/lang/CharSequence;Landroid/graphics/Paint$FontMetricsInt;Z)Ljava/lang/CharSequence;
 
     move-result-object v4
 
     invoke-virtual {v5, v4}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 485
-    :goto_3a
-    invoke-static {v2}, Lxq3;->g(Ljava/lang/CharSequence;)Ltq3;
+    .line 494
+    :goto_3c
+    invoke-static {v2}, Lts3;->g(Ljava/lang/CharSequence;)Lps3;
 
     move-result-object v2
 
     invoke-virtual {v15, v2}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    .line 486
+    .line 495
     sget-object v2, Landroid/widget/ImageView$ScaleType;->FIT_XY:Landroid/widget/ImageView$ScaleType;
 
     invoke-virtual {v15, v2}, Landroid/widget/ImageView;->setScaleType(Landroid/widget/ImageView$ScaleType;)V
 
-    const/high16 v35, 0x41600000    # 14.0f
+    const/high16 v34, 0x41600000    # 14.0f
 
-    .line 487
-    invoke-static/range {v35 .. v35}, Lnl;->M(F)I
+    .line 496
+    invoke-static/range {v34 .. v34}, Lgm;->M(F)I
 
     move-result v2
 
     iput v2, v12, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
-    .line 488
-    invoke-static/range {v35 .. v35}, Lnl;->M(F)I
+    .line 497
+    invoke-static/range {v34 .. v34}, Lgm;->M(F)I
 
     move-result v2
 
     iput v2, v12, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
 
-    .line 489
-    invoke-static/range {v35 .. v35}, Lnl;->M(F)I
+    .line 498
+    invoke-static/range {v34 .. v34}, Lgm;->M(F)I
 
     move-result v2
 
     iput v2, v0, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
 
-    .line 490
-    invoke-static/range {v16 .. v16}, Lnl;->M(F)I
+    .line 499
+    invoke-static/range {v16 .. v16}, Lgm;->M(F)I
 
     move-result v2
 
     iput v2, v0, Landroid/widget/FrameLayout$LayoutParams;->width:I
 
-    .line 491
-    invoke-static/range {v16 .. v16}, Lnl;->M(F)I
+    .line 500
+    invoke-static/range {v16 .. v16}, Lgm;->M(F)I
 
     move-result v2
 
     iput v2, v0, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
-    :goto_3b
-    const v0, 0x7f0fda14
+    :goto_3d
+    const v0, 0x7f0fd99f
 
-    .line 492
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 501
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v7, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 493
-    iget v0, v1, Lorg/telegram/ui/Components/UndoView;->L:I
+    .line 502
+    iget v0, v1, Lorg/telegram/ui/Components/UndoView;->O:I
 
     const/16 v4, 0x10
 
     if-ne v0, v4, :cond_73
 
-    .line 494
+    .line 503
     invoke-virtual {v7}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
 
     move-result-object v0
 
-    invoke-virtual {v7}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
-
-    move-result-object v2
-
-    invoke-interface {v2}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-virtual {v0, v2}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
+    .line 504
+    invoke-static {v7, v0}, Ltj8;->d(Landroid/widget/TextView;Landroid/text/TextPaint;)F
 
     move-result v0
 
     float-to-double v13, v0
 
+    .line 505
     invoke-static {v13, v14}, Ljava/lang/Math;->ceil(D)D
 
     move-result-wide v13
 
     double-to-int v0, v13
 
-    invoke-static/range {v16 .. v16}, Lnl;->M(F)I
+    invoke-static/range {v16 .. v16}, Lgm;->M(F)I
 
     move-result v2
 
@@ -7870,51 +7849,51 @@
 
     const/4 v13, 0x0
 
-    .line 495
+    .line 506
     invoke-virtual {v7, v13}, Landroid/view/View;->setVisibility(I)V
 
-    .line 496
-    sget v0, Lgkb;->vj:I
+    .line 507
+    sget v0, Lw7e;->pj:I
 
-    invoke-static {v7, v0, v9}, Lelb;->W(Landroid/widget/TextView;ILckb;)V
+    invoke-static {v7, v0, v10}, Lz8e;->W(Landroid/widget/TextView;ILs7e;)V
 
     const/16 v4, 0x8
 
-    .line 497
+    .line 508
     invoke-virtual {v3, v4}, Landroid/widget/ImageView;->setVisibility(I)V
 
-    .line 498
-    invoke-virtual {v10, v13}, Landroid/view/View;->setVisibility(I)V
+    .line 509
+    invoke-virtual {v9, v13}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_3c
+    goto :goto_3e
 
     :cond_73
     const/16 v4, 0x8
 
-    .line 499
-    invoke-static/range {v31 .. v31}, Lnl;->M(F)I
+    .line 510
+    invoke-static/range {v30 .. v30}, Lgm;->M(F)I
 
     move-result v2
 
-    .line 500
+    .line 511
     invoke-virtual {v7, v4}, Landroid/view/View;->setVisibility(I)V
 
-    .line 501
-    invoke-virtual {v10, v4}, Landroid/view/View;->setVisibility(I)V
+    .line 512
+    invoke-virtual {v9, v4}, Landroid/view/View;->setVisibility(I)V
 
-    .line 502
-    :goto_3c
-    invoke-static/range {v21 .. v21}, Lnl;->M(F)I
+    .line 513
+    :goto_3e
+    invoke-static/range {v20 .. v20}, Lgm;->M(F)I
 
     move-result v0
 
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
 
-    .line 503
+    .line 514
     iput v2, v12, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
 
-    .line 504
-    invoke-static/range {v32 .. v32}, Lnl;->M(F)I
+    .line 515
+    invoke-static/range {v31 .. v31}, Lgm;->M(F)I
 
     move-result v0
 
@@ -7922,8 +7901,8 @@
 
     const/high16 v0, 0x40e00000    # 7.0f
 
-    .line 505
-    invoke-static {v0}, Lnl;->M(F)I
+    .line 516
+    invoke-static {v0}, Lgm;->M(F)I
 
     move-result v0
 
@@ -7931,31 +7910,31 @@
 
     const/4 v0, -0x1
 
-    .line 506
+    .line 517
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
     const/16 v2, 0x8
 
-    .line 507
+    .line 518
     invoke-virtual {v8, v2}, Landroid/view/View;->setVisibility(I)V
 
     const/4 v13, 0x0
 
-    .line 508
+    .line 519
     invoke-virtual {v15, v13}, Landroid/view/View;->setVisibility(I)V
 
-    goto/16 :goto_40
+    goto/16 :goto_42
 
     :cond_74
-    move-object/from16 v3, v25
+    move-object/from16 v3, v24
 
-    move-object/from16 v7, v26
+    move-object/from16 v7, v25
 
     const/16 v2, 0x8
 
     const/4 v13, 0x0
 
-    .line 509
+    .line 520
     move-object/from16 v0, p3
 
     check-cast v0, Ljava/lang/Integer;
@@ -7964,23 +7943,23 @@
 
     move-result v0
 
-    .line 510
+    .line 521
     move-object/from16 v4, p4
 
-    check-cast v4, Lorg/telegram/tgnet/TLRPC$User;
+    check-cast v4, Lioc;
 
-    .line 511
+    .line 522
     invoke-virtual {v3, v2}, Landroid/widget/ImageView;->setVisibility(I)V
 
-    .line 512
+    .line 523
     invoke-virtual {v15, v13}, Landroid/view/View;->setVisibility(I)V
 
     const/16 v2, 0x1c
 
     if-eqz v0, :cond_76
 
-    .line 513
-    invoke-static {}, Lnl;->o()Landroid/graphics/Typeface;
+    .line 524
+    invoke-static {}, Lgm;->o()Landroid/graphics/Typeface;
 
     move-result-object v3
 
@@ -7988,67 +7967,67 @@
 
     const/high16 v3, 0x41600000    # 14.0f
 
-    const/4 v6, 0x1
+    const/4 v10, 0x1
 
-    .line 514
-    invoke-virtual {v5, v6, v3}, Landroid/widget/TextView;->setTextSize(IF)V
+    .line 525
+    invoke-virtual {v5, v10, v3}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    .line 515
-    iget-object v3, v15, Lkz8;->a:Ljava/util/HashMap;
+    .line 526
+    iget-object v3, v15, Lx09;->a:Ljava/util/HashMap;
 
     invoke-virtual {v3}, Ljava/util/HashMap;->clear()V
 
-    .line 516
-    sget v3, Lgkb;->wj:I
+    .line 527
+    sget v3, Lw7e;->qj:I
 
     const-string v6, "BODY"
 
     invoke-virtual {v1, v3, v6, v13}, Lorg/telegram/ui/Components/UndoView;->i(ILjava/lang/String;Z)V
 
-    .line 517
+    .line 528
     const-string v6, "Wibe Big"
 
     invoke-virtual {v1, v3, v6, v13}, Lorg/telegram/ui/Components/UndoView;->i(ILjava/lang/String;Z)V
 
-    .line 518
+    .line 529
     const-string v6, "Wibe Big 3"
 
     invoke-virtual {v1, v3, v6, v13}, Lorg/telegram/ui/Components/UndoView;->i(ILjava/lang/String;Z)V
 
-    .line 519
+    .line 530
     const-string v6, "Wibe Small"
 
     invoke-virtual {v1, v3, v6, v13}, Lorg/telegram/ui/Components/UndoView;->i(ILjava/lang/String;Z)V
 
-    const v3, 0x7f0fddf3
+    const v3, 0x7f0fdd84
 
-    .line 520
-    invoke-static {v3}, Ls76;->L0(I)Ljava/lang/String;
+    .line 531
+    invoke-static {v3}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
     invoke-virtual {v5, v3}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    const v3, 0x7f0e007c
+    const v3, 0x7f0e008b
 
-    .line 521
-    invoke-virtual {v15, v3, v2, v2}, Lkz8;->e(III)V
+    .line 532
+    invoke-virtual {v15, v3, v2, v2}, Lx09;->e(III)V
 
-    .line 522
+    .line 533
     invoke-virtual {v8, v13}, Landroid/view/View;->setVisibility(I)V
 
-    .line 523
+    .line 534
     invoke-virtual {v8, v13}, Landroid/widget/TextView;->setSingleLine(Z)V
 
     const/4 v2, 0x3
 
-    .line 524
+    .line 535
     invoke-virtual {v8, v2}, Landroid/widget/TextView;->setMaxLines(I)V
 
     if-eqz v4, :cond_75
 
-    .line 525
-    invoke-static {v4}, Lr7c;->j(Lorg/telegram/tgnet/TLRPC$User;)Ljava/lang/String;
+    .line 536
+    invoke-static {v4}, Leve;->j(Lioc;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -8058,80 +8037,80 @@
 
     const/4 v6, 0x0
 
-    .line 526
-    invoke-static {v0, v4, v6}, Ls76;->y(FILjava/lang/Boolean;)Ljava/lang/String;
+    .line 537
+    invoke-static {v0, v4, v6}, Lx96;->y(FILjava/lang/Boolean;)Ljava/lang/String;
 
     move-result-object v0
 
-    .line 527
+    .line 538
     new-array v3, v4, [Ljava/lang/Object;
 
     aput-object v2, v3, v13
 
-    const/4 v2, 0x1
+    const/4 v10, 0x1
 
-    aput-object v0, v3, v2
+    aput-object v0, v3, v10
 
-    const v0, 0x7f0fddf1
+    const v0, 0x7f0fdd82
 
-    const-string v6, "ProximityAlertSetInfoUser"
+    const-string v2, "ProximityAlertSetInfoUser"
 
-    invoke-static {v0, v6, v3}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v2, v3}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v8, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    :goto_3d
+    :goto_3f
     const/16 v7, 0x8
 
-    goto :goto_3e
+    goto :goto_40
 
     :cond_75
-    const/4 v2, 0x1
-
     const/4 v4, 0x2
 
     const/4 v6, 0x0
 
+    const/4 v10, 0x1
+
     int-to-float v0, v0
 
-    .line 528
-    invoke-static {v0, v4, v6}, Ls76;->y(FILjava/lang/Boolean;)Ljava/lang/String;
+    .line 539
+    invoke-static {v0, v4, v6}, Lx96;->y(FILjava/lang/Boolean;)Ljava/lang/String;
 
     move-result-object v0
 
-    .line 529
-    new-array v3, v2, [Ljava/lang/Object;
+    .line 540
+    new-array v2, v10, [Ljava/lang/Object;
 
-    aput-object v0, v3, v13
+    aput-object v0, v2, v13
 
-    const v0, 0x7f0fddf2
+    const v0, 0x7f0fdd83
 
-    const-string v2, "ProximityAlertSetInfoGroup2"
+    const-string v3, "ProximityAlertSetInfoGroup2"
 
-    invoke-static {v0, v2, v3}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v3, v2}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v8, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_3d
+    goto :goto_3f
 
-    .line 530
-    :goto_3e
-    invoke-virtual {v10, v7}, Landroid/view/View;->setVisibility(I)V
+    .line 541
+    :goto_40
+    invoke-virtual {v9, v7}, Landroid/view/View;->setVisibility(I)V
 
-    .line 531
-    invoke-static/range {v32 .. v32}, Lnl;->M(F)I
+    .line 542
+    invoke-static/range {v31 .. v31}, Lgm;->M(F)I
 
     move-result v0
 
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
-    goto :goto_3f
+    goto :goto_41
 
-    .line 532
+    .line 543
     :cond_76
     sget-object v0, Landroid/graphics/Typeface;->DEFAULT:Landroid/graphics/Typeface;
 
@@ -8141,16 +8120,16 @@
 
     const/4 v4, 0x1
 
-    .line 533
+    .line 544
     invoke-virtual {v5, v4, v3}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    .line 534
-    iget-object v0, v15, Lkz8;->a:Ljava/util/HashMap;
+    .line 545
+    iget-object v0, v15, Lx09;->a:Ljava/util/HashMap;
 
     invoke-virtual {v0}, Ljava/util/HashMap;->clear()V
 
-    .line 535
-    sget v0, Lgkb;->wj:I
+    .line 546
+    sget v0, Lw7e;->qj:I
 
     const-string v3, "Body Main"
 
@@ -8158,65 +8137,65 @@
 
     invoke-virtual {v1, v0, v3, v13}, Lorg/telegram/ui/Components/UndoView;->i(ILjava/lang/String;Z)V
 
-    .line 536
+    .line 547
     const-string v3, "Body Top"
 
     invoke-virtual {v1, v0, v3, v13}, Lorg/telegram/ui/Components/UndoView;->i(ILjava/lang/String;Z)V
 
-    .line 537
+    .line 548
     const-string v3, "Line"
 
     invoke-virtual {v1, v0, v3, v13}, Lorg/telegram/ui/Components/UndoView;->i(ILjava/lang/String;Z)V
 
-    .line 538
+    .line 549
     const-string v3, "Curve Big"
 
     invoke-virtual {v1, v0, v3, v13}, Lorg/telegram/ui/Components/UndoView;->i(ILjava/lang/String;Z)V
 
-    .line 539
+    .line 550
     const-string v3, "Curve Small"
 
     invoke-virtual {v1, v0, v3, v13}, Lorg/telegram/ui/Components/UndoView;->i(ILjava/lang/String;Z)V
 
-    const/high16 v35, 0x41600000    # 14.0f
+    const/high16 v34, 0x41600000    # 14.0f
 
-    .line 540
-    invoke-static/range {v35 .. v35}, Lnl;->M(F)I
+    .line 551
+    invoke-static/range {v34 .. v34}, Lgm;->M(F)I
 
     move-result v0
 
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
-    const v0, 0x7f0fddf4
+    const v0, 0x7f0fdd85
 
-    .line 541
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 552
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    const v0, 0x7f0e0076
+    const v0, 0x7f0e0085
 
-    .line 542
-    invoke-virtual {v15, v0, v2, v2}, Lkz8;->e(III)V
+    .line 553
+    invoke-virtual {v15, v0, v2, v2}, Lx09;->e(III)V
 
     const/16 v2, 0x8
 
-    .line 543
+    .line 554
     invoke-virtual {v8, v2}, Landroid/view/View;->setVisibility(I)V
 
-    .line 544
-    sget v0, Lgkb;->vj:I
+    .line 555
+    sget v0, Lw7e;->pj:I
 
-    invoke-static {v7, v0, v9}, Lelb;->W(Landroid/widget/TextView;ILckb;)V
+    invoke-static {v7, v0, v10}, Lz8e;->W(Landroid/widget/TextView;ILs7e;)V
 
-    .line 545
-    invoke-virtual {v10, v13}, Landroid/view/View;->setVisibility(I)V
+    .line 556
+    invoke-virtual {v9, v13}, Landroid/view/View;->setVisibility(I)V
 
-    .line 546
-    :goto_3f
-    invoke-static/range {v21 .. v21}, Lnl;->M(F)I
+    .line 557
+    :goto_41
+    invoke-static/range {v20 .. v20}, Lgm;->M(F)I
 
     move-result v0
 
@@ -8224,67 +8203,67 @@
 
     const/4 v2, 0x0
 
-    .line 547
-    invoke-virtual {v15, v2}, Lkz8;->setProgress(F)V
+    .line 558
+    invoke-virtual {v15, v2}, Lx09;->setProgress(F)V
 
-    .line 548
-    invoke-virtual {v15}, Lkz8;->d()V
+    .line 559
+    invoke-virtual {v15}, Lx09;->d()V
 
     :cond_77
-    :goto_40
+    :goto_42
     const/4 v3, 0x0
 
-    goto/16 :goto_5d
+    goto/16 :goto_5f
 
     :cond_78
-    move-object/from16 v3, v25
+    move-object/from16 v3, v24
 
-    move-object/from16 v7, v26
+    move-object/from16 v7, v25
 
     const/16 v4, 0x8
 
-    .line 549
+    .line 560
     invoke-virtual {v3, v4}, Landroid/widget/ImageView;->setVisibility(I)V
 
     const/4 v3, 0x0
 
-    .line 550
+    .line 561
     invoke-virtual {v15, v3}, Landroid/view/View;->setVisibility(I)V
 
-    .line 551
+    .line 562
     sget-object v0, Landroid/graphics/Typeface;->DEFAULT:Landroid/graphics/Typeface;
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
 
-    .line 552
-    iget v0, v1, Lorg/telegram/ui/Components/UndoView;->L:I
+    .line 563
+    iget v0, v1, Lorg/telegram/ui/Components/UndoView;->O:I
 
     const/16 v3, 0x4c
 
     const/high16 v4, 0x41100000    # 9.0f
 
-    const-wide/16 v23, -0x1
+    const-wide/16 v22, -0x1
 
     if-ne v0, v3, :cond_79
 
-    const v0, 0x7f0ff797
+    const v0, 0x7f0ff778
 
-    .line 553
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 564
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    const v0, 0x7f0e0067
+    const v0, 0x7f0e0076
 
     const/16 v3, 0x24
 
-    .line 554
-    invoke-virtual {v15, v0, v3, v3}, Lkz8;->e(III)V
+    .line 565
+    invoke-virtual {v15, v0, v3, v3}, Lx09;->e(III)V
 
-    .line 555
-    invoke-static {v4}, Lnl;->M(F)I
+    .line 566
+    invoke-static {v4}, Lgm;->M(F)I
 
     move-result v0
 
@@ -8294,17 +8273,17 @@
 
     const/4 v3, 0x1
 
-    .line 556
+    .line 567
     invoke-virtual {v5, v3, v2}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    :goto_41
-    move-object/from16 v26, v7
+    :goto_43
+    move-object/from16 v25, v7
 
-    move-wide/from16 v6, v23
+    move-wide/from16 v6, v22
 
     const/16 v2, 0x8
 
-    goto/16 :goto_5c
+    goto/16 :goto_5e
 
     :cond_79
     move/from16 p1, v4
@@ -8317,10 +8296,10 @@
 
     if-ne v0, v4, :cond_7a
 
-    const v0, 0x7f0fe9cb
+    const v0, 0x7f0fe962
 
-    .line 557
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 568
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -8328,11 +8307,11 @@
 
     const v0, 0x7f0e002e
 
-    .line 558
-    invoke-virtual {v15, v0, v3, v3}, Lkz8;->e(III)V
+    .line 569
+    invoke-virtual {v15, v0, v3, v3}, Lx09;->e(III)V
 
-    .line 559
-    invoke-static/range {p1 .. p1}, Lnl;->M(F)I
+    .line 570
+    invoke-static/range {p1 .. p1}, Lgm;->M(F)I
 
     move-result v0
 
@@ -8340,24 +8319,24 @@
 
     const/high16 v2, 0x41600000    # 14.0f
 
-    .line 560
+    .line 571
     invoke-virtual {v5, v6, v2}, Landroid/widget/TextView;->setTextSize(IF)V
 
     move v3, v6
 
-    goto :goto_41
+    goto :goto_43
 
     :cond_7a
     const/16 v3, 0x46
 
     if-ne v2, v3, :cond_7b
 
-    .line 561
+    .line 572
     move-object/from16 v0, p3
 
-    check-cast v0, Lorg/telegram/tgnet/TLRPC$User;
+    check-cast v0, Lioc;
 
-    .line 562
+    .line 573
     move-object/from16 v0, p4
 
     check-cast v0, Ljava/lang/Integer;
@@ -8368,24 +8347,24 @@
 
     const/4 v13, 0x0
 
-    .line 563
+    .line 574
     invoke-virtual {v8, v13}, Landroid/widget/TextView;->setSingleLine(Z)V
 
-    .line 564
-    invoke-static {v0}, Ls76;->c0(I)Ljava/lang/String;
+    .line 575
+    invoke-static {v0}, Lx96;->c0(I)Ljava/lang/String;
 
     move-result-object v0
 
-    .line 565
+    .line 576
     new-array v2, v6, [Ljava/lang/Object;
 
     aput-object v0, v2, v13
 
-    const v0, 0x7f0ffb6f
+    const v0, 0x7f0ffb50
 
     const-string v3, "AutoDeleteHintOnText"
 
-    invoke-static {v0, v3, v2}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v3, v2}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -8395,11 +8374,11 @@
 
     const/16 v2, 0x24
 
-    .line 566
-    invoke-virtual {v15, v0, v2, v2}, Lkz8;->e(III)V
+    .line 577
+    invoke-virtual {v15, v0, v2, v2}, Lx09;->e(III)V
 
-    .line 567
-    invoke-static/range {p1 .. p1}, Lnl;->M(F)I
+    .line 578
+    invoke-static/range {p1 .. p1}, Lgm;->M(F)I
 
     move-result v0
 
@@ -8407,36 +8386,36 @@
 
     const-wide/16 v3, 0xfa0
 
-    .line 568
-    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->H:J
+    .line 579
+    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->K:J
 
-    .line 569
-    invoke-static/range {v27 .. v27}, Lnl;->M(F)I
+    .line 580
+    invoke-static/range {v26 .. v26}, Lgm;->M(F)I
 
     move-result v0
 
     invoke-virtual {v15, v13, v13, v13, v0}, Landroid/view/View;->setPadding(IIII)V
 
-    :goto_42
-    move-object/from16 v26, v7
+    :goto_44
+    move-object/from16 v25, v7
 
-    move-wide/from16 v6, v23
+    move-wide/from16 v6, v22
 
     const/16 v2, 0x8
 
     const/4 v3, 0x1
 
-    goto/16 :goto_5c
+    goto/16 :goto_5e
 
     :cond_7b
     const/16 v2, 0x47
 
     if-ne v0, v2, :cond_7c
 
-    const v0, 0x7f0ffb70
+    const v0, 0x7f0ffb51
 
-    .line 570
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 581
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -8446,25 +8425,25 @@
 
     const/16 v2, 0x24
 
-    .line 571
-    invoke-virtual {v15, v0, v2, v2}, Lkz8;->e(III)V
+    .line 582
+    invoke-virtual {v15, v0, v2, v2}, Lx09;->e(III)V
 
     const/high16 v2, 0x41600000    # 14.0f
 
     const/4 v4, 0x1
 
-    .line 572
+    .line 583
     invoke-virtual {v5, v4, v2}, Landroid/widget/TextView;->setTextSize(IF)V
 
     const-wide/16 v3, 0xbb8
 
-    .line 573
-    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->H:J
+    .line 584
+    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->K:J
 
     const/high16 v0, 0x40800000    # 4.0f
 
-    .line 574
-    invoke-static {v0}, Lnl;->M(F)I
+    .line 585
+    invoke-static {v0}, Lgm;->M(F)I
 
     move-result v0
 
@@ -8472,20 +8451,20 @@
 
     invoke-virtual {v15, v13, v13, v13, v0}, Landroid/view/View;->setPadding(IIII)V
 
-    :goto_43
-    move-object/from16 v26, v7
+    :goto_45
+    move-object/from16 v25, v7
 
-    goto/16 :goto_54
+    goto/16 :goto_56
 
     :cond_7c
     const/16 v2, 0x2d
 
     if-ne v0, v2, :cond_7d
 
-    const v0, 0x7f0fe87f
+    const v0, 0x7f0fe816
 
-    .line 575
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 586
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -8495,11 +8474,11 @@
 
     const/16 v2, 0x24
 
-    .line 576
-    invoke-virtual {v15, v0, v2, v2}, Lkz8;->e(III)V
+    .line 587
+    invoke-virtual {v15, v0, v2, v2}, Lx09;->e(III)V
 
-    .line 577
-    invoke-static/range {p1 .. p1}, Lnl;->M(F)I
+    .line 588
+    invoke-static/range {p1 .. p1}, Lgm;->M(F)I
 
     move-result v0
 
@@ -8509,12 +8488,12 @@
 
     const/4 v4, 0x1
 
-    .line 578
+    .line 589
     invoke-virtual {v5, v4, v3}, Landroid/widget/TextView;->setTextSize(IF)V
 
     move v3, v4
 
-    goto/16 :goto_41
+    goto/16 :goto_43
 
     :cond_7d
     const/16 v2, 0x24
@@ -8527,10 +8506,10 @@
 
     if-ne v0, v6, :cond_7e
 
-    const v0, 0x7f0fe87e
+    const v0, 0x7f0fe815
 
-    .line 579
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 590
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -8538,44 +8517,44 @@
 
     const v0, 0x7f0e004c
 
-    .line 580
-    invoke-virtual {v15, v0, v2, v2}, Lkz8;->e(III)V
+    .line 591
+    invoke-virtual {v15, v0, v2, v2}, Lx09;->e(III)V
 
-    .line 581
-    invoke-static/range {p1 .. p1}, Lnl;->M(F)I
+    .line 592
+    invoke-static/range {p1 .. p1}, Lgm;->M(F)I
 
     move-result v0
 
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
-    .line 582
+    .line 593
     invoke-virtual {v5, v4, v3}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    goto :goto_42
+    goto :goto_44
 
     :cond_7e
     const/16 v3, 0x2f
 
     if-ne v0, v3, :cond_7f
 
-    const v0, 0x7f0fe868
+    const v0, 0x7f0fe7ff
 
-    .line 583
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 594
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    const v0, 0x7f0e0082
+    const v0, 0x7f0e0091
 
-    .line 584
-    invoke-virtual {v15, v0, v2, v2}, Lkz8;->e(III)V
+    .line 595
+    invoke-virtual {v15, v0, v2, v2}, Lx09;->e(III)V
 
     const/high16 v0, 0x40a00000    # 5.0f
 
-    .line 585
-    invoke-static {v0}, Lnl;->M(F)I
+    .line 596
+    invoke-static {v0}, Lgm;->M(F)I
 
     move-result v0
 
@@ -8583,8 +8562,8 @@
 
     invoke-virtual {v15, v13, v13, v13, v0}, Landroid/view/View;->setPadding(IIII)V
 
-    .line 586
-    invoke-static/range {p1 .. p1}, Lnl;->M(F)I
+    .line 597
+    invoke-static/range {p1 .. p1}, Lgm;->M(F)I
 
     move-result v0
 
@@ -8594,10 +8573,10 @@
 
     const/4 v4, 0x1
 
-    .line 587
+    .line 598
     invoke-virtual {v5, v4, v2}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    goto/16 :goto_42
+    goto/16 :goto_44
 
     :cond_7f
     const/16 v3, 0x34
@@ -8632,38 +8611,38 @@
 
     if-ne v0, v3, :cond_80
 
-    const v0, 0x7f0ff56d
+    const v0, 0x7f0ff54b
 
-    .line 588
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 599
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    const v0, 0x7f0e00ff
+    const v0, 0x7f0e010d
 
     const/16 v3, 0x1e
 
-    .line 589
-    invoke-virtual {v15, v0, v3, v3}, Lkz8;->e(III)V
+    .line 600
+    invoke-virtual {v15, v0, v3, v3}, Lx09;->e(III)V
 
     const-wide/16 v3, 0xbb8
 
-    .line 590
-    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->H:J
+    .line 601
+    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->K:J
 
     const/high16 v4, 0x41700000    # 15.0f
 
     const/4 v6, 0x1
 
-    .line 591
+    .line 602
     invoke-virtual {v5, v6, v4}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    goto/16 :goto_43
+    goto/16 :goto_45
 
     :cond_80
-    move-object/from16 v26, v7
+    move-object/from16 v25, v7
 
     const/16 v3, 0x1e
 
@@ -8675,29 +8654,29 @@
 
     if-ne v0, v2, :cond_81
 
-    const v0, 0x7f0ff56e
+    const v0, 0x7f0ff54c
 
-    .line 592
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 603
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    const v0, 0x7f0e00fe
+    const v0, 0x7f0e010c
 
-    .line 593
-    invoke-virtual {v15, v0, v3, v3}, Lkz8;->e(III)V
+    .line 604
+    invoke-virtual {v15, v0, v3, v3}, Lx09;->e(III)V
 
-    .line 594
-    iput-wide v6, v1, Lorg/telegram/ui/Components/UndoView;->H:J
+    .line 605
+    iput-wide v6, v1, Lorg/telegram/ui/Components/UndoView;->K:J
 
-    const/4 v6, 0x1
+    const/4 v2, 0x1
 
-    .line 595
-    invoke-virtual {v5, v6, v4}, Landroid/widget/TextView;->setTextSize(IF)V
+    .line 606
+    invoke-virtual {v5, v2, v4}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    goto/16 :goto_54
+    goto/16 :goto_56
 
     :cond_81
     const/16 v2, 0x29
@@ -8706,47 +8685,47 @@
 
     if-nez p4, :cond_84
 
-    .line 596
-    invoke-static/range {v37 .. v37}, Le7c;->h(I)Le7c;
+    .line 607
+    invoke-static/range {v36 .. v36}, Lsue;->h(I)Lsue;
 
     move-result-object v0
 
-    iget-wide v2, v0, Le7c;->n:J
+    iget-wide v2, v0, Lsue;->n:J
 
     cmp-long v0, v13, v2
 
     if-nez v0, :cond_82
 
-    const v0, 0x7f0fe844
+    const v0, 0x7f0fe7db
 
-    .line 597
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 608
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    :goto_44
+    :goto_46
     const v2, 0x7f0e0036
 
     const/16 v3, 0x24
 
-    goto/16 :goto_45
+    goto/16 :goto_47
 
-    .line 598
+    .line 609
     :cond_82
-    invoke-static {v13, v14}, Lib3;->y(J)Z
+    invoke-static {v13, v14}, Luc3;->y(J)Z
 
     move-result v0
 
     if-eqz v0, :cond_83
 
-    .line 599
-    invoke-static/range {v37 .. v37}, Ld97;->s1(I)Ld97;
+    .line 610
+    invoke-static/range {v36 .. v36}, Lra7;->w1(I)Lra7;
 
     move-result-object v0
 
@@ -8756,12 +8735,12 @@
 
     move-result-object v2
 
-    invoke-virtual {v0, v2}, Ld97;->M0(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$Chat;
+    invoke-virtual {v0, v2}, Lra7;->O0(Ljava/lang/Long;)Lkjb;
 
     move-result-object v0
 
-    .line 600
-    iget-object v0, v0, Lorg/telegram/tgnet/TLRPC$Chat;->title:Ljava/lang/String;
+    .line 611
+    iget-object v0, v0, Lkjb;->title:Ljava/lang/String;
 
     const/4 v4, 0x1
 
@@ -8771,40 +8750,40 @@
 
     aput-object v0, v2, v13
 
-    const v0, 0x7f0fe845
+    const v0, 0x7f0fe7dc
 
     const-string v3, "InvLinkToGroup"
 
-    invoke-static {v0, v3, v2}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v3, v2}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_44
+    goto :goto_46
 
     :cond_83
     const/4 v4, 0x1
 
     const/4 v13, 0x0
 
-    .line 601
-    invoke-static/range {v37 .. v37}, Ld97;->s1(I)Ld97;
+    .line 612
+    invoke-static/range {v36 .. v36}, Lra7;->w1(I)Lra7;
 
     move-result-object v0
 
-    move-object/from16 v2, v22
+    move-object/from16 v2, v21
 
-    invoke-virtual {v0, v2}, Ld97;->X1(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$User;
+    invoke-virtual {v0, v2}, Lra7;->b2(Ljava/lang/Long;)Lioc;
 
     move-result-object v0
 
-    .line 602
-    invoke-static {v0}, Lr7c;->j(Lorg/telegram/tgnet/TLRPC$User;)Ljava/lang/String;
+    .line 613
+    invoke-static {v0}, Leve;->j(Lioc;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -8812,26 +8791,26 @@
 
     aput-object v0, v2, v13
 
-    const v0, 0x7f0fe843
+    const v0, 0x7f0fe7da
 
     const-string v3, "InvLinkToUser"
 
-    invoke-static {v0, v3, v2}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v3, v2}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_44
+    goto :goto_46
 
     :cond_84
     const/4 v13, 0x0
 
-    .line 603
+    .line 614
     move-object/from16 v0, p4
 
     check-cast v0, Ljava/lang/Integer;
@@ -8840,12 +8819,12 @@
 
     move-result v0
 
-    .line 604
+    .line 615
     const-string v2, "Chats"
 
     new-array v3, v13, [Ljava/lang/Object;
 
-    invoke-static {v0, v2, v3}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v2, v3}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -8855,35 +8834,35 @@
 
     aput-object v0, v2, v13
 
-    const v0, 0x7f0fe846
+    const v0, 0x7f0fe7dd
 
     const-string v3, "InvLinkToChats"
 
-    invoke-static {v0, v3, v2}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v3, v2}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_44
+    goto :goto_46
 
-    .line 605
-    :goto_45
-    invoke-virtual {v15, v2, v3, v3}, Lkz8;->e(III)V
+    .line 616
+    :goto_47
+    invoke-virtual {v15, v2, v3, v3}, Lx09;->e(III)V
 
     const-wide/16 v3, 0xbb8
 
-    .line 606
-    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->H:J
+    .line 617
+    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->K:J
 
-    goto/16 :goto_54
+    goto/16 :goto_56
 
     :cond_85
-    move-object/from16 v2, v22
+    move-object/from16 v2, v21
 
     const/16 v3, 0x35
 
@@ -8891,7 +8870,7 @@
 
     if-ne v0, v3, :cond_93
 
-    .line 607
+    .line 618
     move-object/from16 v0, p3
 
     check-cast v0, Ljava/lang/Integer;
@@ -8900,12 +8879,12 @@
 
     if-eqz p4, :cond_87
 
-    .line 608
+    .line 619
     instance-of v6, v3, Lorg/telegram/tgnet/TLRPC$TL_forumTopic;
 
     if-nez v6, :cond_87
 
-    .line 609
+    .line 620
     move-object v2, v3
 
     check-cast v2, Ljava/lang/Integer;
@@ -8914,7 +8893,7 @@
 
     move-result v2
 
-    .line 610
+    .line 621
     invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
 
     move-result v0
@@ -8923,73 +8902,73 @@
 
     if-ne v0, v6, :cond_86
 
-    .line 611
+    .line 622
     const-string v0, "FwdMessageToManyChats"
 
     const/4 v13, 0x0
 
     new-array v3, v13, [Ljava/lang/Object;
 
-    invoke-static {v2, v0, v3}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v2, v0, v3}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    :goto_46
+    :goto_48
     const/16 v3, 0x1e
 
-    goto :goto_47
+    goto :goto_49
 
     :cond_86
     const/4 v13, 0x0
 
-    .line 612
+    .line 623
     const-string v0, "FwdMessagesToManyChats"
 
     new-array v3, v13, [Ljava/lang/Object;
 
-    invoke-static {v2, v0, v3}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v2, v0, v3}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_46
+    goto :goto_48
 
-    .line 613
-    :goto_47
-    invoke-virtual {v15, v4, v3, v3}, Lkz8;->e(III)V
-
-    :goto_48
-    const-wide/16 v23, 0x12c
-
+    .line 624
     :goto_49
+    invoke-virtual {v15, v4, v3, v3}, Lx09;->e(III)V
+
+    :goto_4a
+    const-wide/16 v22, 0x12c
+
+    :goto_4b
     const-wide/16 v3, 0xbb8
 
-    goto/16 :goto_53
+    goto/16 :goto_55
 
-    .line 614
+    .line 625
     :cond_87
-    invoke-static/range {v37 .. v37}, Le7c;->h(I)Le7c;
+    invoke-static/range {v36 .. v36}, Lsue;->h(I)Lsue;
 
     move-result-object v6
 
-    iget-wide v6, v6, Le7c;->n:J
+    iget-wide v6, v6, Lsue;->n:J
 
     cmp-long v6, v13, v6
 
     if-nez v6, :cond_89
 
-    .line 615
+    .line 626
     invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
 
     move-result v0
@@ -8998,67 +8977,67 @@
 
     if-ne v0, v4, :cond_88
 
-    const v0, 0x7f0fee34
+    const v0, 0x7f0fedea
 
-    .line 616
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 627
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
-    new-instance v2, Lqc;
+    new-instance v2, Lod;
 
     const/16 v4, 0xf
 
-    invoke-direct {v2, v4}, Lqc;-><init>(B)V
+    invoke-direct {v2, v4}, Lod;-><init>(B)V
 
-    invoke-static {v0, v2}, Lnl;->R2(Ljava/lang/String;Ljava/lang/Runnable;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0, v2}, Lgm;->U2(Ljava/lang/String;Ljava/lang/Runnable;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_4a
+    goto :goto_4c
 
     :cond_88
     const/16 v4, 0xf
 
-    const v0, 0x7f0fee2d
+    const v0, 0x7f0fede3
 
-    .line 617
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 628
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
-    new-instance v2, Lqc;
+    new-instance v2, Lod;
 
-    invoke-direct {v2, v4}, Lqc;-><init>(B)V
+    invoke-direct {v2, v4}, Lod;-><init>(B)V
 
-    invoke-static {v0, v2}, Lnl;->R2(Ljava/lang/String;Ljava/lang/Runnable;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0, v2}, Lgm;->U2(Ljava/lang/String;Ljava/lang/Runnable;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    :goto_4a
-    const v0, 0x7f0e00fb
+    :goto_4c
+    const v0, 0x7f0e0109
 
     const/16 v3, 0x1e
 
-    .line 618
-    invoke-virtual {v15, v0, v3, v3}, Lkz8;->e(III)V
+    .line 629
+    invoke-virtual {v15, v0, v3, v3}, Lx09;->e(III)V
 
-    goto :goto_49
+    goto :goto_4b
 
-    .line 619
+    .line 630
     :cond_89
-    invoke-static {v13, v14}, Lib3;->y(J)Z
+    invoke-static {v13, v14}, Luc3;->y(J)Z
 
     move-result v6
 
     if-eqz v6, :cond_90
 
-    .line 620
-    invoke-static/range {v37 .. v37}, Ld97;->s1(I)Ld97;
+    .line 631
+    invoke-static/range {v36 .. v36}, Lra7;->w1(I)Lra7;
 
     move-result-object v2
 
@@ -9068,38 +9047,38 @@
 
     move-result-object v6
 
-    invoke-virtual {v2, v6}, Ld97;->M0(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$Chat;
+    invoke-virtual {v2, v6}, Lra7;->O0(Ljava/lang/Long;)Lkjb;
 
     move-result-object v2
 
-    .line 621
+    .line 632
     check-cast v3, Lorg/telegram/tgnet/TLRPC$TL_forumTopic;
 
-    .line 622
-    invoke-static {v2}, Lha2;->p0(Lorg/telegram/tgnet/TLRPC$Chat;)Z
+    .line 633
+    invoke-static {v2}, Lia2;->p0(Lkjb;)Z
 
     move-result v6
 
     if-eqz v6, :cond_8a
 
-    move/from16 v6, v37
+    move/from16 v6, v36
 
     const/4 v13, 0x0
 
-    .line 623
-    invoke-static {v6, v2, v13}, Lbk4;->j(ILorg/telegram/tgnet/TLRPC$Chat;Z)Ljava/lang/String;
+    .line 634
+    invoke-static {v6, v2, v13}, Lul4;->i(ILkjb;Z)Ljava/lang/String;
 
     move-result-object v6
 
-    move-object/from16 v28, v6
+    move-object/from16 v27, v6
 
-    goto :goto_4b
+    goto :goto_4d
 
     :cond_8a
-    const/16 v28, 0x0
+    const/16 v27, 0x0
 
-    .line 624
-    :goto_4b
+    .line 635
+    :goto_4d
     invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
 
     move-result v0
@@ -9108,110 +9087,110 @@
 
     if-ne v0, v6, :cond_8d
 
-    if-nez v28, :cond_8c
+    if-nez v27, :cond_8c
 
     if-eqz v3, :cond_8b
 
-    .line 625
+    .line 636
     iget-object v0, v3, Lorg/telegram/tgnet/TLRPC$TL_forumTopic;->title:Ljava/lang/String;
 
-    :goto_4c
-    move-object/from16 v28, v0
+    :goto_4e
+    move-object/from16 v27, v0
 
-    goto :goto_4d
+    goto :goto_4f
 
     :cond_8b
-    iget-object v0, v2, Lorg/telegram/tgnet/TLRPC$Chat;->title:Ljava/lang/String;
+    iget-object v0, v2, Lkjb;->title:Ljava/lang/String;
 
-    goto :goto_4c
+    goto :goto_4e
 
     :cond_8c
-    :goto_4d
+    :goto_4f
     new-array v0, v6, [Ljava/lang/Object;
 
-    const/16 v19, 0x0
+    const/16 v18, 0x0
 
-    aput-object v28, v0, v19
+    aput-object v27, v0, v18
 
-    const v2, 0x7f0fee38
+    const v2, 0x7f0fedee
 
     const-string v3, "FwdMessageToGroup"
 
-    invoke-static {v2, v3, v0}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v2, v3, v0}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_51
+    goto :goto_53
 
     :cond_8d
-    if-eqz v28, :cond_8e
+    if-eqz v27, :cond_8e
 
-    :goto_4e
+    :goto_50
     const/4 v6, 0x1
 
-    goto :goto_50
+    goto :goto_52
 
     :cond_8e
     if-eqz v3, :cond_8f
 
-    .line 626
+    .line 637
     iget-object v0, v3, Lorg/telegram/tgnet/TLRPC$TL_forumTopic;->title:Ljava/lang/String;
 
-    :goto_4f
-    move-object/from16 v28, v0
+    :goto_51
+    move-object/from16 v27, v0
 
-    goto :goto_4e
+    goto :goto_50
 
     :cond_8f
-    iget-object v0, v2, Lorg/telegram/tgnet/TLRPC$Chat;->title:Ljava/lang/String;
+    iget-object v0, v2, Lkjb;->title:Ljava/lang/String;
 
-    goto :goto_4f
+    goto :goto_51
 
-    :goto_50
+    :goto_52
     new-array v0, v6, [Ljava/lang/Object;
 
-    const/16 v19, 0x0
+    const/16 v18, 0x0
 
-    aput-object v28, v0, v19
+    aput-object v27, v0, v18
 
-    const v2, 0x7f0fee31
+    const v2, 0x7f0fede7
 
     const-string v3, "FwdMessagesToGroup"
 
-    invoke-static {v2, v3, v0}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v2, v3, v0}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    :goto_51
+    :goto_53
     const/16 v3, 0x1e
 
-    goto :goto_52
+    goto :goto_54
 
     :cond_90
-    move/from16 v6, v37
+    move/from16 v6, v36
 
-    .line 627
-    invoke-static {v6}, Ld97;->s1(I)Ld97;
+    .line 638
+    invoke-static {v6}, Lra7;->w1(I)Lra7;
 
     move-result-object v3
 
-    invoke-virtual {v3, v2}, Ld97;->X1(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$User;
+    invoke-virtual {v3, v2}, Lra7;->b2(Ljava/lang/Long;)Lioc;
 
     move-result-object v2
 
-    .line 628
+    .line 639
     invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
 
     move-result v0
@@ -9220,149 +9199,149 @@
 
     if-ne v0, v6, :cond_91
 
-    .line 629
-    invoke-static {v2}, Lr7c;->j(Lorg/telegram/tgnet/TLRPC$User;)Ljava/lang/String;
+    .line 640
+    invoke-static {v2}, Leve;->j(Lioc;)Ljava/lang/String;
 
     move-result-object v0
 
     new-array v2, v6, [Ljava/lang/Object;
 
-    const/16 v19, 0x0
+    const/16 v18, 0x0
 
-    aput-object v0, v2, v19
+    aput-object v0, v2, v18
 
-    const v0, 0x7f0fee33
+    const v0, 0x7f0fede9
 
     const-string v3, "FwdMessageToUser"
 
-    invoke-static {v0, v3, v2}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v3, v2}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_51
+    goto :goto_53
 
     :cond_91
-    const/16 v19, 0x0
+    const/16 v18, 0x0
 
-    .line 630
-    invoke-static {v2}, Lr7c;->j(Lorg/telegram/tgnet/TLRPC$User;)Ljava/lang/String;
+    .line 641
+    invoke-static {v2}, Leve;->j(Lioc;)Ljava/lang/String;
 
     move-result-object v0
 
     new-array v2, v6, [Ljava/lang/Object;
 
-    aput-object v0, v2, v19
+    aput-object v0, v2, v18
 
-    const v0, 0x7f0fee2c
+    const v0, 0x7f0fede2
 
     const-string v3, "FwdMessagesToUser"
 
-    invoke-static {v0, v3, v2}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v3, v2}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_51
+    goto :goto_53
 
-    .line 631
-    :goto_52
-    invoke-virtual {v15, v4, v3, v3}, Lkz8;->e(III)V
+    .line 642
+    :goto_54
+    invoke-virtual {v15, v4, v3, v3}, Lx09;->e(III)V
 
-    goto/16 :goto_48
+    goto/16 :goto_4a
 
-    .line 632
-    :goto_53
-    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->H:J
+    .line 643
+    :goto_55
+    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->K:J
 
     :cond_92
-    :goto_54
-    move-wide/from16 v6, v23
+    :goto_56
+    move-wide/from16 v6, v22
 
     const/16 v2, 0x8
 
     const/4 v3, 0x0
 
-    goto/16 :goto_5c
+    goto/16 :goto_5e
 
     :cond_93
     move-object/from16 v3, p4
 
-    move/from16 v6, v37
+    move/from16 v6, v36
 
     const/16 v7, 0x3d
 
     if-ne v0, v7, :cond_92
 
-    .line 633
+    .line 644
     move-object/from16 v0, p3
 
     check-cast v0, Ljava/lang/Integer;
 
     if-nez v3, :cond_96
 
-    .line 634
-    invoke-static {v6}, Le7c;->h(I)Le7c;
+    .line 645
+    invoke-static {v6}, Lsue;->h(I)Lsue;
 
     move-result-object v0
 
-    move-object/from16 v30, v5
+    move-object/from16 v29, v5
 
-    iget-wide v4, v0, Le7c;->n:J
+    iget-wide v4, v0, Lsue;->n:J
 
     cmp-long v0, v13, v4
 
     if-nez v0, :cond_94
 
-    const v0, 0x7f0ffaf8
+    const v0, 0x7f0ffad9
 
-    .line 635
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    .line 646
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
-    move-object/from16 v5, v30
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+
+    move-result-object v0
+
+    move-object/from16 v5, v29
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    const v0, 0x7f0e00fb
+    const v0, 0x7f0e0109
 
     const/16 v3, 0x1e
 
-    .line 636
-    invoke-virtual {v15, v0, v3, v3}, Lkz8;->e(III)V
+    .line 647
+    invoke-virtual {v15, v0, v3, v3}, Lx09;->e(III)V
 
-    :goto_55
+    :goto_57
     const-wide/16 v3, 0xbb8
 
-    goto/16 :goto_58
+    goto/16 :goto_5a
 
     :cond_94
-    move-object/from16 v5, v30
+    move-object/from16 v5, v29
 
-    .line 637
-    invoke-static {v13, v14}, Lib3;->y(J)Z
+    .line 648
+    invoke-static {v13, v14}, Luc3;->y(J)Z
 
     move-result v0
 
     if-eqz v0, :cond_95
 
-    .line 638
-    invoke-static {v6}, Ld97;->s1(I)Ld97;
+    .line 649
+    invoke-static {v6}, Lra7;->w1(I)Lra7;
 
     move-result-object v0
 
@@ -9372,88 +9351,88 @@
 
     move-result-object v2
 
-    invoke-virtual {v0, v2}, Ld97;->M0(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$Chat;
+    invoke-virtual {v0, v2}, Lra7;->O0(Ljava/lang/Long;)Lkjb;
 
     move-result-object v0
 
-    .line 639
-    iget-object v0, v0, Lorg/telegram/tgnet/TLRPC$Chat;->title:Ljava/lang/String;
+    .line 650
+    iget-object v0, v0, Lkjb;->title:Ljava/lang/String;
 
     const/4 v4, 0x1
 
     new-array v2, v4, [Ljava/lang/Object;
 
-    const/16 v19, 0x0
+    const/16 v18, 0x0
 
-    aput-object v0, v2, v19
+    aput-object v0, v2, v18
 
-    const v0, 0x7f0ffaf9
+    const v0, 0x7f0ffada
 
     const-string v3, "BackgroundToGroup"
 
-    invoke-static {v0, v3, v2}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v3, v2}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    :goto_56
+    :goto_58
     const v0, 0x7f0e005c
 
     const/16 v3, 0x1e
 
-    goto :goto_57
+    goto :goto_59
 
     :cond_95
     const/4 v4, 0x1
 
-    const/16 v19, 0x0
+    const/16 v18, 0x0
 
-    .line 640
-    invoke-static {v6}, Ld97;->s1(I)Ld97;
-
-    move-result-object v0
-
-    invoke-virtual {v0, v2}, Ld97;->X1(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$User;
+    .line 651
+    invoke-static {v6}, Lra7;->w1(I)Lra7;
 
     move-result-object v0
 
-    .line 641
-    invoke-static {v0}, Lr7c;->j(Lorg/telegram/tgnet/TLRPC$User;)Ljava/lang/String;
+    invoke-virtual {v0, v2}, Lra7;->b2(Ljava/lang/Long;)Lioc;
+
+    move-result-object v0
+
+    .line 652
+    invoke-static {v0}, Leve;->j(Lioc;)Ljava/lang/String;
 
     move-result-object v0
 
     new-array v2, v4, [Ljava/lang/Object;
 
-    aput-object v0, v2, v19
+    aput-object v0, v2, v18
 
-    const v0, 0x7f0ffaf7
+    const v0, 0x7f0ffad8
 
     const-string v3, "BackgroundToUser"
 
-    invoke-static {v0, v3, v2}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v3, v2}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_56
+    goto :goto_58
 
-    .line 642
-    :goto_57
-    invoke-virtual {v15, v0, v3, v3}, Lkz8;->e(III)V
+    .line 653
+    :goto_59
+    invoke-virtual {v15, v0, v3, v3}, Lx09;->e(III)V
 
-    goto :goto_55
+    goto :goto_57
 
-    .line 643
+    .line 654
     :cond_96
     move-object v0, v3
 
@@ -9463,14 +9442,14 @@
 
     move-result v0
 
-    .line 644
+    .line 655
     const-string v2, "Chats"
 
     const/4 v13, 0x0
 
     new-array v3, v13, [Ljava/lang/Object;
 
-    invoke-static {v0, v2, v3}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v2, v3}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -9480,15 +9459,15 @@
 
     aput-object v0, v2, v13
 
-    const v0, 0x7f0ffafa
+    const v0, 0x7f0ffadb
 
     const-string v3, "BackgroundToChats"
 
-    invoke-static {v0, v3, v2}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v3, v2}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v0}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     move-result-object v0
 
@@ -9498,186 +9477,186 @@
 
     const/16 v3, 0x1e
 
-    .line 645
-    invoke-virtual {v15, v0, v3, v3}, Lkz8;->e(III)V
+    .line 656
+    invoke-virtual {v15, v0, v3, v3}, Lx09;->e(III)V
 
-    goto/16 :goto_55
+    goto/16 :goto_57
 
-    .line 646
-    :goto_58
-    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->H:J
+    .line 657
+    :goto_5a
+    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->K:J
 
-    goto/16 :goto_54
+    goto/16 :goto_56
 
     :cond_97
-    move-object/from16 v26, v7
+    move-object/from16 v25, v7
 
-    .line 647
-    invoke-static {}, Lnl;->E3()Z
+    .line 658
+    invoke-static {}, Lgm;->H3()Z
 
     move-result v0
 
     if-eqz v0, :cond_ab
 
-    .line 648
-    iget v0, v1, Lorg/telegram/ui/Components/UndoView;->L:I
+    .line 659
+    iget v0, v1, Lorg/telegram/ui/Components/UndoView;->O:I
 
     const/16 v3, 0x50
 
     if-ne v0, v3, :cond_98
 
-    const v0, 0x7f0ff0f9
+    const v0, 0x7f0ff0d6
 
-    .line 649
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 660
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_5a
+    goto :goto_5c
 
     :cond_98
     const/16 v3, 0x3c
 
     if-ne v0, v3, :cond_99
 
-    const v0, 0x7f0fe09a
+    const v0, 0x7f0fe02c
 
-    .line 650
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 661
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_5a
+    goto :goto_5c
 
     :cond_99
     const/16 v3, 0x38
 
     if-ne v0, v3, :cond_9a
 
-    const v0, 0x7f0fd1db
+    const v0, 0x7f0fd147
 
-    .line 651
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 662
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_5a
+    goto :goto_5c
 
     :cond_9a
     const/16 v3, 0x39
 
     if-ne v0, v3, :cond_9b
 
-    const v0, 0x7f0fe8f5
+    const v0, 0x7f0fe88c
 
-    .line 652
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 663
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_5a
+    goto :goto_5c
 
     :cond_9b
     const/16 v3, 0x34
 
     if-ne v0, v3, :cond_9c
 
-    const v0, 0x7f0fe5ed
+    const v0, 0x7f0fe584
 
-    .line 653
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 664
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_5a
+    goto :goto_5c
 
     :cond_9c
     const/16 v3, 0x3b
 
     if-ne v0, v3, :cond_9d
 
-    const v0, 0x7f0fe739
+    const v0, 0x7f0fe6d0
 
-    .line 654
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 665
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    :goto_59
-    move/from16 v0, v29
+    :goto_5b
+    move/from16 v0, v28
 
     const/16 v3, 0x1e
 
-    goto :goto_5b
+    goto :goto_5d
 
     :cond_9d
-    const v0, 0x7f0fd3ea
+    const v0, 0x7f0fd358
 
-    .line 655
-    invoke-static {v0}, Ls76;->L0(I)Ljava/lang/String;
+    .line 666
+    invoke-static {v0}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    :goto_5a
-    const v29, 0x7f0e003a
+    :goto_5c
+    const v28, 0x7f0e003a
 
-    goto :goto_59
+    goto :goto_5b
 
-    .line 656
-    :goto_5b
-    invoke-virtual {v15, v0, v3, v3}, Lkz8;->e(III)V
+    .line 667
+    :goto_5d
+    invoke-virtual {v15, v0, v3, v3}, Lx09;->e(III)V
 
     const-wide/16 v3, 0xbb8
 
-    .line 657
-    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->H:J
+    .line 668
+    iput-wide v3, v1, Lorg/telegram/ui/Components/UndoView;->K:J
 
     const/high16 v2, 0x41700000    # 15.0f
 
     const/4 v4, 0x1
 
-    .line 658
+    .line 669
     invoke-virtual {v5, v4, v2}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    goto/16 :goto_54
+    goto/16 :goto_56
 
-    .line 659
-    :goto_5c
+    .line 670
+    :goto_5e
     invoke-virtual {v8, v2}, Landroid/view/View;->setVisibility(I)V
 
-    .line 660
-    sget v0, Lgkb;->vj:I
+    .line 671
+    sget v0, Lw7e;->pj:I
 
-    move-object/from16 v4, v26
+    move-object/from16 v4, v25
 
-    invoke-static {v4, v0, v9}, Lelb;->W(Landroid/widget/TextView;ILckb;)V
+    invoke-static {v4, v0, v10}, Lz8e;->W(Landroid/widget/TextView;ILs7e;)V
 
-    .line 661
-    invoke-virtual {v10, v2}, Landroid/view/View;->setVisibility(I)V
+    .line 672
+    invoke-virtual {v9, v2}, Landroid/view/View;->setVisibility(I)V
 
-    .line 662
-    invoke-static/range {v21 .. v21}, Lnl;->M(F)I
+    .line 673
+    invoke-static/range {v20 .. v20}, Lgm;->M(F)I
 
     move-result v0
 
     iput v0, v12, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
 
-    .line 663
-    invoke-static/range {v31 .. v31}, Lnl;->M(F)I
+    .line 674
+    invoke-static/range {v30 .. v30}, Lgm;->M(F)I
 
     move-result v0
 
@@ -9685,11 +9664,11 @@
 
     const/4 v2, 0x0
 
-    .line 664
-    invoke-virtual {v15, v2}, Lkz8;->setProgress(F)V
+    .line 675
+    invoke-virtual {v15, v2}, Lx09;->setProgress(F)V
 
-    .line 665
-    invoke-virtual {v15}, Lkz8;->d()V
+    .line 676
+    invoke-virtual {v15}, Lx09;->d()V
 
     const-wide/16 v9, 0x0
 
@@ -9697,18 +9676,18 @@
 
     if-lez v0, :cond_9e
 
-    .line 666
-    new-instance v0, Lgnb;
+    .line 677
+    new-instance v0, Laoe;
 
-    const/16 v4, 0x10
+    const/4 v2, 0x5
 
-    invoke-direct {v0, v1, v4}, Lgnb;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v0, v1, v2}, Laoe;-><init>(Ljava/lang/Object;B)V
 
     invoke-virtual {v15, v0, v6, v7}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    .line 667
+    .line 678
     :cond_9e
-    :goto_5d
+    :goto_5f
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -9748,31 +9727,31 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lnl;->i2(Ljava/lang/CharSequence;)V
+    invoke-static {v0}, Lgm;->k2(Ljava/lang/CharSequence;)V
 
-    .line 668
+    .line 679
     invoke-virtual {v1}, Lorg/telegram/ui/Components/UndoView;->e()Z
 
     move-result v0
 
     if-eqz v0, :cond_a1
 
-    .line 669
+    .line 680
     invoke-virtual {v1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     move-result-object v0
 
     check-cast v0, Landroid/view/ViewGroup;
 
-    .line 670
+    .line 681
     invoke-virtual {v0}, Landroid/view/View;->getMeasuredWidth()I
 
     move-result v0
 
     if-nez v0, :cond_a0
 
-    .line 671
-    sget-object v0, Lnl;->q:Landroid/graphics/Point;
+    .line 682
+    sget-object v0, Lgm;->q:Landroid/graphics/Point;
 
     iget v0, v0, Landroid/graphics/Point;->x:I
 
@@ -9781,8 +9760,8 @@
 
     const/high16 v3, 0x40000000    # 2.0f
 
-    .line 672
-    invoke-static {v2, v0, v3}, Lbi8;->e(FII)I
+    .line 683
+    invoke-static {v2, v0, v3}, Ltj8;->f(FII)I
 
     move-result v0
 
@@ -9804,19 +9783,19 @@
 
     move-object/from16 p2, v8
 
-    .line 673
+    .line 684
     invoke-virtual/range {p1 .. p6}, Landroid/view/ViewGroup;->measureChildWithMargins(Landroid/view/View;IIII)V
 
     move-object/from16 v2, p2
 
-    .line 674
+    .line 685
     invoke-virtual {v2}, Landroid/view/View;->getMeasuredHeight()I
 
     move-result v0
 
     const/high16 v2, 0x42140000    # 37.0f
 
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     move-result v2
 
@@ -9824,9 +9803,9 @@
 
     iput v2, v1, Lorg/telegram/ui/Components/UndoView;->r:I
 
-    goto/16 :goto_5f
+    goto/16 :goto_61
 
-    .line 675
+    .line 686
     :cond_a1
     invoke-virtual {v1}, Lorg/telegram/ui/Components/UndoView;->c()Z
 
@@ -9836,16 +9815,16 @@
 
     const/high16 v0, 0x42500000    # 52.0f
 
-    .line 676
-    invoke-static {v0}, Lnl;->M(F)I
+    .line 687
+    invoke-static {v0}, Lgm;->M(F)I
 
     move-result v0
 
     iput v0, v1, Lorg/telegram/ui/Components/UndoView;->r:I
 
-    goto/16 :goto_5f
+    goto/16 :goto_61
 
-    .line 677
+    .line 688
     :cond_a2
     invoke-virtual {v1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
@@ -9855,14 +9834,14 @@
 
     if-eqz v0, :cond_a7
 
-    .line 678
+    .line 689
     invoke-virtual {v1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     move-result-object v0
 
     check-cast v0, Landroid/view/ViewGroup;
 
-    .line 679
+    .line 690
     invoke-virtual {v0}, Landroid/view/View;->getMeasuredWidth()I
 
     move-result v2
@@ -9881,8 +9860,8 @@
 
     if-gtz v2, :cond_a3
 
-    .line 680
-    sget-object v0, Lnl;->q:Landroid/graphics/Point;
+    .line 691
+    sget-object v0, Lgm;->q:Landroid/graphics/Point;
 
     iget v2, v0, Landroid/graphics/Point;->x:I
 
@@ -9891,8 +9870,8 @@
 
     const/high16 v4, 0x40000000    # 2.0f
 
-    .line 681
-    invoke-static {v0, v2, v4}, Lbi8;->e(FII)I
+    .line 692
+    invoke-static {v0, v2, v4}, Ltj8;->f(FII)I
 
     move-result v0
 
@@ -9914,17 +9893,17 @@
 
     move/from16 p4, v6
 
-    .line 682
+    .line 693
     invoke-virtual/range {p1 .. p6}, Landroid/view/ViewGroup;->measureChildWithMargins(Landroid/view/View;IIII)V
 
-    move-object/from16 v30, p2
+    move-object/from16 v29, p2
 
-    .line 683
-    invoke-virtual/range {v30 .. v30}, Landroid/view/View;->getMeasuredHeight()I
+    .line 694
+    invoke-virtual/range {v29 .. v29}, Landroid/view/View;->getMeasuredHeight()I
 
     move-result v0
 
-    iget v2, v1, Lorg/telegram/ui/Components/UndoView;->L:I
+    iget v2, v1, Lorg/telegram/ui/Components/UndoView;->O:I
 
     const/16 v4, 0x10
 
@@ -9948,13 +9927,13 @@
 
     const/high16 v9, 0x41e00000    # 28.0f
 
-    goto :goto_5e
+    goto :goto_60
 
     :cond_a4
     const/high16 v9, 0x41600000    # 14.0f
 
-    :goto_5e
-    invoke-static {v9}, Lnl;->M(F)I
+    :goto_60
+    invoke-static {v9}, Lgm;->M(F)I
 
     move-result v2
 
@@ -9962,8 +9941,8 @@
 
     iput v2, v1, Lorg/telegram/ui/Components/UndoView;->r:I
 
-    .line 684
-    iget v0, v1, Lorg/telegram/ui/Components/UndoView;->L:I
+    .line 695
+    iget v0, v1, Lorg/telegram/ui/Components/UndoView;->O:I
 
     const/16 v4, 0x12
 
@@ -9971,8 +9950,8 @@
 
     const/high16 v0, 0x42500000    # 52.0f
 
-    .line 685
-    invoke-static {v0}, Lnl;->M(F)I
+    .line 696
+    invoke-static {v0}, Lgm;->M(F)I
 
     move-result v0
 
@@ -9982,7 +9961,7 @@
 
     iput v0, v1, Lorg/telegram/ui/Components/UndoView;->r:I
 
-    goto :goto_5f
+    goto :goto_61
 
     :cond_a5
     const/16 v4, 0x19
@@ -9991,8 +9970,8 @@
 
     const/high16 v0, 0x42480000    # 50.0f
 
-    .line 686
-    invoke-static {v0}, Lnl;->M(F)I
+    .line 697
+    invoke-static {v0}, Lgm;->M(F)I
 
     move-result v0
 
@@ -10002,13 +9981,13 @@
 
     iput v0, v1, Lorg/telegram/ui/Components/UndoView;->r:I
 
-    goto :goto_5f
+    goto :goto_61
 
     :cond_a6
     if-eqz v3, :cond_a7
 
-    .line 687
-    invoke-static/range {v31 .. v31}, Lnl;->M(F)I
+    .line 698
+    invoke-static/range {v30 .. v30}, Lgm;->M(F)I
 
     move-result v0
 
@@ -10016,9 +9995,9 @@
 
     iput v2, v1, Lorg/telegram/ui/Components/UndoView;->r:I
 
-    .line 688
+    .line 699
     :cond_a7
-    :goto_5f
+    :goto_61
     invoke-virtual {v1}, Landroid/view/View;->getVisibility()I
 
     move-result v0
@@ -10027,11 +10006,11 @@
 
     const/4 v10, 0x0
 
-    .line 689
+    .line 700
     invoke-virtual {v1, v10}, Landroid/view/View;->setVisibility(I)V
 
-    .line 690
-    iget-boolean v0, v1, Lorg/telegram/ui/Components/UndoView;->S:Z
+    .line 701
+    iget-boolean v0, v1, Lorg/telegram/ui/Components/UndoView;->V:Z
 
     const/high16 v2, -0x40800000    # -1.0f
 
@@ -10039,13 +10018,13 @@
 
     move v0, v2
 
-    goto :goto_60
+    goto :goto_62
 
     :cond_a8
     const/high16 v0, 0x3f800000    # 1.0f
 
-    :goto_60
-    iget v3, v1, Lorg/telegram/ui/Components/UndoView;->e0:I
+    :goto_62
+    iget v3, v1, Lorg/telegram/ui/Components/UndoView;->h0:I
 
     iget v4, v1, Lorg/telegram/ui/Components/UndoView;->r:I
 
@@ -10057,25 +10036,25 @@
 
     invoke-virtual {v1, v0}, Lorg/telegram/ui/Components/UndoView;->setEnterOffset(F)V
 
-    .line 691
+    .line 702
     new-instance v0, Landroid/animation/AnimatorSet;
 
     invoke-direct {v0}, Landroid/animation/AnimatorSet;-><init>()V
 
-    .line 692
-    iget-boolean v3, v1, Lorg/telegram/ui/Components/UndoView;->S:Z
+    .line 703
+    iget-boolean v3, v1, Lorg/telegram/ui/Components/UndoView;->V:Z
 
     if-eqz v3, :cond_a9
 
     move v4, v2
 
-    goto :goto_61
+    goto :goto_63
 
     :cond_a9
     const/high16 v4, 0x3f800000    # 1.0f
 
-    :goto_61
-    iget v5, v1, Lorg/telegram/ui/Components/UndoView;->e0:I
+    :goto_63
+    iget v5, v1, Lorg/telegram/ui/Components/UndoView;->h0:I
 
     iget v6, v1, Lorg/telegram/ui/Components/UndoView;->r:I
 
@@ -10089,22 +10068,22 @@
 
     const/high16 v11, 0x3f800000    # 1.0f
 
-    :goto_62
+    :goto_64
     const/4 v3, 0x2
 
-    goto :goto_63
+    goto :goto_65
 
     :cond_aa
     move v11, v2
 
-    goto :goto_62
+    goto :goto_64
 
-    :goto_63
+    :goto_65
     new-array v2, v3, [F
 
-    const/16 v19, 0x0
+    const/16 v18, 0x0
 
-    aput v4, v2, v19
+    aput v4, v2, v18
 
     const/4 v4, 0x1
 
@@ -10118,11 +10097,11 @@
 
     new-array v2, v4, [Landroid/animation/Animator;
 
-    aput-object v1, v2, v19
+    aput-object v1, v2, v18
 
     invoke-virtual {v0, v2}, Landroid/animation/AnimatorSet;->playTogether([Landroid/animation/Animator;)V
 
-    .line 693
+    .line 704
     new-instance v1, Landroid/view/animation/DecelerateInterpolator;
 
     invoke-direct {v1}, Landroid/view/animation/DecelerateInterpolator;-><init>()V
@@ -10131,10 +10110,10 @@
 
     const-wide/16 v1, 0xb4
 
-    .line 694
+    .line 705
     invoke-virtual {v0, v1, v2}, Landroid/animation/AnimatorSet;->setDuration(J)Landroid/animation/AnimatorSet;
 
-    .line 695
+    .line 706
     invoke-virtual {v0}, Landroid/animation/AnimatorSet;->start()V
 
     :cond_ab
@@ -10164,7 +10143,7 @@
 
     .line 4
     .line 5
-    iget v2, v0, Lorg/telegram/ui/Components/UndoView;->Q:F
+    iget v2, v0, Lorg/telegram/ui/Components/UndoView;->T:F
 
     .line 6
     .line 7
@@ -10175,7 +10154,7 @@
 
     .line 9
     .line 10
-    iget-object v4, v0, Lorg/telegram/ui/Components/UndoView;->V:Landroid/graphics/drawable/ShapeDrawable;
+    iget-object v4, v0, Lorg/telegram/ui/Components/UndoView;->b0:Landroid/graphics/drawable/ShapeDrawable;
 
     .line 11
     .line 12
@@ -10203,14 +10182,14 @@
     int-to-float v2, v2
 
     .line 24
-    iget v6, v0, Lorg/telegram/ui/Components/UndoView;->i0:F
+    iget v6, v0, Lorg/telegram/ui/Components/UndoView;->l0:F
 
     .line 25
     .line 26
     sub-float/2addr v2, v6
 
     .line 27
-    iget v6, v0, Lorg/telegram/ui/Components/UndoView;->e0:I
+    iget v6, v0, Lorg/telegram/ui/Components/UndoView;->h0:I
 
     .line 28
     .line 29
@@ -10220,7 +10199,7 @@
     add-float/2addr v2, v6
 
     .line 31
-    invoke-static {v5}, Lnl;->M(F)I
+    invoke-static {v5}, Lgm;->M(F)I
 
     .line 32
     .line 33
@@ -10284,7 +10263,7 @@
     .line 61
     .line 62
     :goto_0
-    iget v2, v0, Lorg/telegram/ui/Components/UndoView;->L:I
+    iget v2, v0, Lorg/telegram/ui/Components/UndoView;->O:I
 
     .line 63
     .line 64
@@ -10344,7 +10323,7 @@
     .line 90
     .line 91
     :cond_2
-    iget-wide v10, v0, Lorg/telegram/ui/Components/UndoView;->H:J
+    iget-wide v10, v0, Lorg/telegram/ui/Components/UndoView;->K:J
 
     .line 92
     .line 93
@@ -10391,11 +10370,11 @@
 
     .line 110
     :goto_1
-    iget v6, v0, Lorg/telegram/ui/Components/UndoView;->I:I
+    iget v6, v0, Lorg/telegram/ui/Components/UndoView;->L:I
 
     .line 111
     .line 112
-    iget-object v12, v0, Lorg/telegram/ui/Components/UndoView;->E:Landroid/text/TextPaint;
+    iget-object v12, v0, Lorg/telegram/ui/Components/UndoView;->H:Landroid/text/TextPaint;
 
     .line 113
     .line 114
@@ -10403,7 +10382,7 @@
 
     .line 115
     .line 116
-    iput v2, v0, Lorg/telegram/ui/Components/UndoView;->I:I
+    iput v2, v0, Lorg/telegram/ui/Components/UndoView;->L:I
 
     .line 117
     .line 118
@@ -10443,11 +10422,11 @@
     move-result-object v2
 
     .line 136
-    iput-object v2, v0, Lorg/telegram/ui/Components/UndoView;->J:Ljava/lang/String;
+    iput-object v2, v0, Lorg/telegram/ui/Components/UndoView;->M:Ljava/lang/String;
 
     .line 137
     .line 138
-    iget-object v4, v0, Lorg/telegram/ui/Components/UndoView;->f0:Landroid/text/StaticLayout;
+    iget-object v4, v0, Lorg/telegram/ui/Components/UndoView;->i0:Landroid/text/StaticLayout;
 
     .line 139
     .line 140
@@ -10455,11 +10434,11 @@
 
     .line 141
     .line 142
-    iput-object v4, v0, Lorg/telegram/ui/Components/UndoView;->g0:Landroid/text/StaticLayout;
+    iput-object v4, v0, Lorg/telegram/ui/Components/UndoView;->j0:Landroid/text/StaticLayout;
 
     .line 143
     .line 144
-    iput v3, v0, Lorg/telegram/ui/Components/UndoView;->h0:F
+    iput v3, v0, Lorg/telegram/ui/Components/UndoView;->k0:F
 
     .line 145
     .line 146
@@ -10486,7 +10465,7 @@
     double-to-int v2, v2
 
     .line 156
-    iput v2, v0, Lorg/telegram/ui/Components/UndoView;->K:I
+    iput v2, v0, Lorg/telegram/ui/Components/UndoView;->N:I
 
     .line 157
     .line 158
@@ -10494,7 +10473,7 @@
 
     .line 159
     .line 160
-    iget-object v11, v0, Lorg/telegram/ui/Components/UndoView;->J:Ljava/lang/String;
+    iget-object v11, v0, Lorg/telegram/ui/Components/UndoView;->M:Ljava/lang/String;
 
     .line 161
     .line 162
@@ -10524,12 +10503,12 @@
     .line 174
     .line 175
     .line 176
-    iput-object v10, v0, Lorg/telegram/ui/Components/UndoView;->f0:Landroid/text/StaticLayout;
+    iput-object v10, v0, Lorg/telegram/ui/Components/UndoView;->i0:Landroid/text/StaticLayout;
 
     .line 177
     .line 178
     :cond_5
-    iget v2, v0, Lorg/telegram/ui/Components/UndoView;->h0:F
+    iget v2, v0, Lorg/telegram/ui/Components/UndoView;->k0:F
 
     .line 179
     .line 180
@@ -10549,7 +10528,7 @@
     add-float/2addr v2, v3
 
     .line 188
-    iput v2, v0, Lorg/telegram/ui/Components/UndoView;->h0:F
+    iput v2, v0, Lorg/telegram/ui/Components/UndoView;->k0:F
 
     .line 189
     .line 190
@@ -10561,7 +10540,7 @@
 
     .line 193
     .line 194
-    iput v5, v0, Lorg/telegram/ui/Components/UndoView;->h0:F
+    iput v5, v0, Lorg/telegram/ui/Components/UndoView;->k0:F
 
     .line 195
     .line 196
@@ -10584,7 +10563,7 @@
     move-result v2
 
     .line 204
-    iget-object v3, v0, Lorg/telegram/ui/Components/UndoView;->g0:Landroid/text/StaticLayout;
+    iget-object v3, v0, Lorg/telegram/ui/Components/UndoView;->j0:Landroid/text/StaticLayout;
 
     .line 205
     .line 206
@@ -10597,7 +10576,7 @@
     .line 209
     .line 210
     .line 211
-    iget-object v10, v0, Lorg/telegram/ui/Components/UndoView;->G:Landroid/graphics/RectF;
+    iget-object v10, v0, Lorg/telegram/ui/Components/UndoView;->J:Landroid/graphics/RectF;
 
     .line 212
     .line 213
@@ -10605,7 +10584,7 @@
 
     .line 214
     .line 215
-    iget v3, v0, Lorg/telegram/ui/Components/UndoView;->h0:F
+    iget v3, v0, Lorg/telegram/ui/Components/UndoView;->k0:F
 
     .line 216
     .line 217
@@ -10648,7 +10627,7 @@
     move-result v3
 
     .line 236
-    iget v11, v0, Lorg/telegram/ui/Components/UndoView;->K:I
+    iget v11, v0, Lorg/telegram/ui/Components/UndoView;->N:I
 
     .line 237
     .line 238
@@ -10662,7 +10641,7 @@
     sub-float/2addr v3, v11
 
     .line 242
-    invoke-static {v6}, Lnl;->M(F)I
+    invoke-static {v6}, Lgm;->M(F)I
 
     .line 243
     .line 244
@@ -10673,7 +10652,7 @@
     int-to-float v11, v11
 
     .line 247
-    invoke-static {v4}, Lnl;->M(F)I
+    invoke-static {v4}, Lgm;->M(F)I
 
     .line 248
     .line 249
@@ -10684,7 +10663,7 @@
     int-to-float v13, v13
 
     .line 252
-    iget v14, v0, Lorg/telegram/ui/Components/UndoView;->h0:F
+    iget v14, v0, Lorg/telegram/ui/Components/UndoView;->k0:F
 
     .line 253
     .line 254
@@ -10699,7 +10678,7 @@
     .line 257
     .line 258
     .line 259
-    iget-object v3, v0, Lorg/telegram/ui/Components/UndoView;->g0:Landroid/text/StaticLayout;
+    iget-object v3, v0, Lorg/telegram/ui/Components/UndoView;->j0:Landroid/text/StaticLayout;
 
     .line 260
     .line 261
@@ -10719,7 +10698,7 @@
     .line 269
     .line 270
     :cond_8
-    iget-object v3, v0, Lorg/telegram/ui/Components/UndoView;->f0:Landroid/text/StaticLayout;
+    iget-object v3, v0, Lorg/telegram/ui/Components/UndoView;->i0:Landroid/text/StaticLayout;
 
     .line 271
     .line 272
@@ -10727,7 +10706,7 @@
 
     .line 273
     .line 274
-    iget v3, v0, Lorg/telegram/ui/Components/UndoView;->h0:F
+    iget v3, v0, Lorg/telegram/ui/Components/UndoView;->k0:F
 
     .line 275
     .line 276
@@ -10767,7 +10746,7 @@
     move-result v3
 
     .line 293
-    iget v11, v0, Lorg/telegram/ui/Components/UndoView;->K:I
+    iget v11, v0, Lorg/telegram/ui/Components/UndoView;->N:I
 
     .line 294
     .line 295
@@ -10781,7 +10760,7 @@
     sub-float/2addr v3, v11
 
     .line 299
-    invoke-static {v6}, Lnl;->M(F)I
+    invoke-static {v6}, Lgm;->M(F)I
 
     .line 300
     .line 301
@@ -10792,7 +10771,7 @@
     int-to-float v6, v6
 
     .line 304
-    invoke-static {v4}, Lnl;->M(F)I
+    invoke-static {v4}, Lgm;->M(F)I
 
     .line 305
     .line 306
@@ -10803,11 +10782,11 @@
     int-to-float v4, v4
 
     .line 309
-    iget v11, v0, Lorg/telegram/ui/Components/UndoView;->h0:F
+    iget v11, v0, Lorg/telegram/ui/Components/UndoView;->k0:F
 
     .line 310
     .line 311
-    invoke-static {v5, v11, v4, v6}, Lws6;->z(FFFF)F
+    invoke-static {v5, v11, v4, v6}, Lkx8;->d(FFFF)F
 
     .line 312
     .line 313
@@ -10820,7 +10799,7 @@
     .line 316
     .line 317
     .line 318
-    iget-object v3, v0, Lorg/telegram/ui/Components/UndoView;->f0:Landroid/text/StaticLayout;
+    iget-object v3, v0, Lorg/telegram/ui/Components/UndoView;->i0:Landroid/text/StaticLayout;
 
     .line 319
     .line 320
@@ -10829,7 +10808,7 @@
     .line 321
     .line 322
     .line 323
-    iget v3, v0, Lorg/telegram/ui/Components/UndoView;->h0:F
+    iget v3, v0, Lorg/telegram/ui/Components/UndoView;->k0:F
 
     .line 324
     .line 325
@@ -10853,7 +10832,7 @@
     .line 334
     .line 335
     :cond_b
-    iget-wide v2, v0, Lorg/telegram/ui/Components/UndoView;->H:J
+    iget-wide v2, v0, Lorg/telegram/ui/Components/UndoView;->K:J
 
     .line 336
     .line 337
@@ -10879,7 +10858,7 @@
     const/4 v5, 0x0
 
     .line 347
-    iget-object v6, v0, Lorg/telegram/ui/Components/UndoView;->F:Landroid/graphics/Paint;
+    iget-object v6, v0, Lorg/telegram/ui/Components/UndoView;->I:Landroid/graphics/Paint;
 
     .line 348
     .line 349
@@ -10904,7 +10883,7 @@
     move-result-wide v1
 
     .line 359
-    iget-wide v3, v0, Lorg/telegram/ui/Components/UndoView;->P:J
+    iget-wide v3, v0, Lorg/telegram/ui/Components/UndoView;->S:J
 
     .line 360
     .line 361
@@ -10912,18 +10891,18 @@
 
     .line 362
     .line 363
-    iget-wide v5, v0, Lorg/telegram/ui/Components/UndoView;->H:J
+    iget-wide v5, v0, Lorg/telegram/ui/Components/UndoView;->K:J
 
     .line 364
     .line 365
     sub-long/2addr v5, v3
 
     .line 366
-    iput-wide v5, v0, Lorg/telegram/ui/Components/UndoView;->H:J
+    iput-wide v5, v0, Lorg/telegram/ui/Components/UndoView;->K:J
 
     .line 367
     .line 368
-    iput-wide v1, v0, Lorg/telegram/ui/Components/UndoView;->P:J
+    iput-wide v1, v0, Lorg/telegram/ui/Components/UndoView;->S:J
 
     .line 369
     .line 370
@@ -10935,7 +10914,7 @@
 
     .line 373
     .line 374
-    iget v1, v0, Lorg/telegram/ui/Components/UndoView;->U:I
+    iget v1, v0, Lorg/telegram/ui/Components/UndoView;->a0:I
 
     .line 375
     .line 376
@@ -10945,7 +10924,7 @@
     .line 378
     .line 379
     :cond_d
-    iget v1, v0, Lorg/telegram/ui/Components/UndoView;->L:I
+    iget v1, v0, Lorg/telegram/ui/Components/UndoView;->O:I
 
     .line 380
     .line 381
@@ -11023,7 +11002,7 @@
     move-result p2
 
     .line 28
-    iget-object p0, p0, Lorg/telegram/ui/Components/UndoView;->V:Landroid/graphics/drawable/ShapeDrawable;
+    iget-object p0, p0, Lorg/telegram/ui/Components/UndoView;->b0:Landroid/graphics/drawable/ShapeDrawable;
 
     .line 29
     .line 30
@@ -11042,7 +11021,7 @@
     .locals 1
 
     .line 1
-    iget v0, p0, Lorg/telegram/ui/Components/UndoView;->Q:F
+    iget v0, p0, Lorg/telegram/ui/Components/UndoView;->T:F
 
     .line 2
     .line 3
@@ -11054,15 +11033,15 @@
 
     .line 6
     .line 7
-    iput p1, p0, Lorg/telegram/ui/Components/UndoView;->Q:F
+    iput p1, p0, Lorg/telegram/ui/Components/UndoView;->T:F
 
     .line 8
     .line 9
-    iget p1, p0, Lorg/telegram/ui/Components/UndoView;->i0:F
+    iget p1, p0, Lorg/telegram/ui/Components/UndoView;->l0:F
 
     .line 10
     .line 11
-    iget v0, p0, Lorg/telegram/ui/Components/UndoView;->e0:I
+    iget v0, p0, Lorg/telegram/ui/Components/UndoView;->h0:I
 
     .line 12
     .line 13
@@ -11076,7 +11055,7 @@
 
     .line 16
     .line 17
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 18
     .line 19
@@ -11090,7 +11069,7 @@
     add-float/2addr p1, v0
 
     .line 23
-    iget v0, p0, Lorg/telegram/ui/Components/UndoView;->Q:F
+    iget v0, p0, Lorg/telegram/ui/Components/UndoView;->T:F
 
     .line 24
     .line 25
@@ -11115,7 +11094,7 @@
     .locals 1
 
     .line 1
-    iget v0, p0, Lorg/telegram/ui/Components/UndoView;->i0:F
+    iget v0, p0, Lorg/telegram/ui/Components/UndoView;->l0:F
 
     .line 2
     .line 3
@@ -11127,11 +11106,11 @@
 
     .line 6
     .line 7
-    iput p1, p0, Lorg/telegram/ui/Components/UndoView;->i0:F
+    iput p1, p0, Lorg/telegram/ui/Components/UndoView;->l0:F
 
     .line 8
     .line 9
-    iget v0, p0, Lorg/telegram/ui/Components/UndoView;->e0:I
+    iget v0, p0, Lorg/telegram/ui/Components/UndoView;->h0:I
 
     .line 10
     .line 11
@@ -11145,7 +11124,7 @@
 
     .line 14
     .line 15
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 16
     .line 17
@@ -11159,7 +11138,7 @@
     add-float/2addr p1, v0
 
     .line 21
-    iget v0, p0, Lorg/telegram/ui/Components/UndoView;->Q:F
+    iget v0, p0, Lorg/telegram/ui/Components/UndoView;->T:F
 
     .line 22
     .line 23
@@ -11184,7 +11163,7 @@
     .locals 0
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/Components/UndoView;->e0:I
+    iput p1, p0, Lorg/telegram/ui/Components/UndoView;->h0:I
 
     .line 2
     .line 3
@@ -11195,7 +11174,7 @@
     .locals 0
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/Components/UndoView;->U:I
+    iput p1, p0, Lorg/telegram/ui/Components/UndoView;->a0:I
 
     .line 2
     .line 3
@@ -11206,7 +11185,7 @@
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lorg/telegram/ui/Components/UndoView;->T:Ljava/lang/CharSequence;
+    iput-object p1, p0, Lorg/telegram/ui/Components/UndoView;->W:Ljava/lang/CharSequence;
 
     .line 2
     .line 3
@@ -11217,12 +11196,12 @@
     .locals 6
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/UndoView;->b0:Ljava/util/ArrayList;
+    iget-object v0, p0, Lorg/telegram/ui/Components/UndoView;->e0:Ljava/util/ArrayList;
 
     .line 2
     .line 3
     :try_start_0
-    iget-boolean v1, p0, Lorg/telegram/ui/Components/UndoView;->a0:Z
+    iget-boolean v1, p0, Lorg/telegram/ui/Components/UndoView;->d0:Z
 
     .line 4
     .line 5
@@ -11244,7 +11223,7 @@
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 12
-    iget-object v3, p0, Lorg/telegram/ui/Components/UndoView;->W:Lckb;
+    iget-object v3, p0, Lorg/telegram/ui/Components/UndoView;->c0:Ls7e;
 
     .line 13
     .line 14
@@ -11253,7 +11232,7 @@
     .line 15
     .line 16
     :try_start_1
-    iget-object v2, p0, Lorg/telegram/ui/Components/UndoView;->c0:Ljava/util/ArrayList;
+    iget-object v2, p0, Lorg/telegram/ui/Components/UndoView;->f0:Ljava/util/ArrayList;
 
     .line 17
     .line 18
@@ -11277,7 +11256,7 @@
     move-result v2
 
     .line 28
-    invoke-static {v2, v3}, Lgkb;->w0(ILckb;)I
+    invoke-static {v2, v3}, Lw7e;->u0(ILs7e;)I
 
     .line 29
     .line 30
@@ -11285,7 +11264,7 @@
     move-result v2
 
     .line 32
-    iget-object v3, p0, Lorg/telegram/ui/Components/UndoView;->f:Lkz8;
+    iget-object v3, p0, Lorg/telegram/ui/Components/UndoView;->f:Lx09;
 
     .line 33
     .line 34
@@ -11301,7 +11280,7 @@
 
     .line 39
     .line 40
-    iget-object v5, p0, Lorg/telegram/ui/Components/UndoView;->d0:Ljava/util/ArrayList;
+    iget-object v5, p0, Lorg/telegram/ui/Components/UndoView;->g0:Ljava/util/ArrayList;
 
     .line 41
     .line 42
@@ -11337,7 +11316,7 @@
 
     .line 57
     :cond_0
-    invoke-virtual {v3, v2, v4}, Lkz8;->h(ILjava/lang/String;)V
+    invoke-virtual {v3, v2, v4}, Lx09;->h(ILjava/lang/String;)V
 
     .line 58
     .line 59
@@ -11350,15 +11329,15 @@
 
     .line 63
     :cond_1
-    iget-object v0, p0, Lorg/telegram/ui/Components/UndoView;->F:Landroid/graphics/Paint;
+    iget-object v0, p0, Lorg/telegram/ui/Components/UndoView;->I:Landroid/graphics/Paint;
 
     .line 64
     .line 65
-    sget v1, Lgkb;->wj:I
+    sget v1, Lw7e;->qj:I
 
     .line 66
     .line 67
-    invoke-static {v1, v3}, Lgkb;->w0(ILckb;)I
+    invoke-static {v1, v3}, Lw7e;->u0(ILs7e;)I
 
     .line 68
     .line 69
@@ -11371,11 +11350,11 @@
     .line 72
     .line 73
     .line 74
-    iget-object v0, p0, Lorg/telegram/ui/Components/UndoView;->E:Landroid/text/TextPaint;
+    iget-object v0, p0, Lorg/telegram/ui/Components/UndoView;->H:Landroid/text/TextPaint;
 
     .line 75
     .line 76
-    invoke-static {v1, v3}, Lgkb;->w0(ILckb;)I
+    invoke-static {v1, v3}, Lw7e;->u0(ILs7e;)I
 
     .line 77
     .line 78
@@ -11388,15 +11367,15 @@
     .line 81
     .line 82
     .line 83
-    iget-object v0, p0, Lorg/telegram/ui/Components/UndoView;->V:Landroid/graphics/drawable/ShapeDrawable;
+    iget-object v0, p0, Lorg/telegram/ui/Components/UndoView;->b0:Landroid/graphics/drawable/ShapeDrawable;
 
     .line 84
     .line 85
-    sget v1, Lgkb;->uj:I
+    sget v1, Lw7e;->oj:I
 
     .line 86
     .line 87
-    invoke-static {v1, v3}, Lgkb;->w0(ILckb;)I
+    invoke-static {v1, v3}, Lw7e;->u0(ILs7e;)I
 
     .line 88
     .line 89
@@ -11404,7 +11383,7 @@
     move-result v1
 
     .line 91
-    invoke-static {v1, v0}, Lgkb;->C1(ILandroid/graphics/drawable/Drawable;)V
+    invoke-static {v1, v0}, Lw7e;->B1(ILandroid/graphics/drawable/Drawable;)V
 
     .line 92
     .line 93
@@ -11430,11 +11409,11 @@
     move-result-object p0
 
     .line 105
-    sget v0, Lgkb;->vj:I
+    sget v0, Lw7e;->pj:I
 
     .line 106
     .line 107
-    invoke-static {v0, v3}, Lgkb;->w0(ILckb;)I
+    invoke-static {v0, v3}, Lw7e;->u0(ILs7e;)I
 
     .line 108
     .line 109
@@ -11453,7 +11432,7 @@
     const/4 v1, 0x1
 
     .line 116
-    invoke-static {p0, v0, v1}, Lgkb;->H1(Landroid/graphics/drawable/Drawable;IZ)Z
+    invoke-static {p0, v0, v1}, Lw7e;->G1(Landroid/graphics/drawable/Drawable;IZ)Z
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
 
@@ -11468,7 +11447,7 @@
     move-exception p0
 
     .line 121
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 122
     .line 123

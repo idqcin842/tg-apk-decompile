@@ -1,23 +1,30 @@
 package p000;
 
-import android.os.Looper;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ycd {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ycd extends TLMethod {
+    public int num;
+    public iqb tone;
 
-    /* renamed from: c */
-    public static final la6 f86752c = new la6("MediaRouterOPTListener", null);
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (deb) TLObject.TLdeserialize("aiComposeToneExample", -237623060 != i ? null : new deb(), inputSerializedData, i, z);
+    }
 
-    /* renamed from: a */
-    public final wed f86753a;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "aicompose.getToneExample";
+    }
 
-    /* renamed from: b */
-    public final f69 f86754b;
-
-    public ycd(wed wedVar) {
-        vqe.m27774h(wedVar);
-        this.f86753a = wedVar;
-        this.f86754b = new f69(Looper.getMainLooper(), (byte) 3);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-776688876);
+        this.tone.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.num);
     }
 }

@@ -1,120 +1,40 @@
 package p000;
 
-import java.util.ArrayList;
-import java.util.List;
-import org.telegram.tgnet.p005tl.TL_stories;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class k2b extends i2b {
+public final /* synthetic */ class k2b implements Runnable {
 
-    /* renamed from: C */
-    public final ArrayList f35680C;
+    /* renamed from: a */
+    public final /* synthetic */ byte f35899a;
 
-    public k2b(int i, ArrayList arrayList) {
-        super(i, 0L, 3, -1, null);
-        this.f35680C = new ArrayList();
-        m13711F(arrayList);
+    /* renamed from: b */
+    public final /* synthetic */ n2b f35900b;
+
+    public /* synthetic */ k2b(n2b n2bVar, byte b) {
+        this.f35899a = b;
+        this.f35900b = n2bVar;
     }
 
-    /* renamed from: F */
-    public final void m13711F(ArrayList arrayList) {
-        int i;
-        ArrayList arrayList2 = this.f28722i;
-        arrayList2.size();
-        int i2 = 0;
-        int i3 = 0;
-        while (true) {
-            int size = arrayList.size();
-            i = this.f28716c;
-            if (i2 >= size) {
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f35899a;
+        n2b n2bVar = this.f35900b;
+        switch (b) {
+            case 0:
+                n2bVar.f45618u = false;
+                n2bVar.f45620w = true;
+                xm7.m32092f(n2bVar.f45600c).m32101k(xm7.f86525G5, n2bVar, Boolean.FALSE);
                 break;
-            }
-            TL_stories.StoryItem storyItem = (TL_stories.StoryItem) arrayList.get(i2);
-            if (storyItem != null) {
-                storyItem.messageId = arrayList2.size();
-                w07 w07Var = new w07(i, storyItem);
-                w07Var.m29106r0(false);
-                ArrayList arrayList3 = new ArrayList();
-                arrayList3.add(Integer.valueOf(arrayList2.size()));
-                this.f35680C.add(arrayList3);
-                arrayList2.add(w07Var);
-                i3++;
-            }
-            i2++;
+            case 1:
+                n2bVar.f45623z = false;
+                break;
+            case 2:
+                n2bVar.f45608k.clear();
+                n2bVar.m17319d(true);
+                break;
+            default:
+                xm7.m32092f(n2bVar.f45600c).m32101k(xm7.f86525G5, n2bVar);
+                break;
         }
-        if (i3 > 0) {
-            zk7.m32464f(i).m32473k(zk7.f90517C5, this);
-        }
-    }
-
-    @Override // p000.i2b
-    /* renamed from: f */
-    public final w07 mo3575f(int i) {
-        if (i < 0) {
-            return null;
-        }
-        ArrayList arrayList = this.f28722i;
-        if (i < arrayList.size()) {
-            return (w07) arrayList.get(i);
-        }
-        return null;
-    }
-
-    @Override // p000.i2b
-    /* renamed from: g */
-    public final int mo3576g() {
-        return this.f28722i.size();
-    }
-
-    @Override // p000.i2b
-    /* renamed from: h */
-    public final ArrayList mo3577h() {
-        return new ArrayList(this.f35680C);
-    }
-
-    @Override // p000.i2b
-    /* renamed from: i */
-    public final int mo3578i() {
-        return this.f28722i.size();
-    }
-
-    @Override // p000.i2b
-    /* renamed from: k */
-    public final boolean mo3580k() {
-        return false;
-    }
-
-    @Override // p000.i2b
-    /* renamed from: l */
-    public final boolean mo3581l() {
-        return false;
-    }
-
-    @Override // p000.i2b
-    /* renamed from: q */
-    public final boolean mo3582q(int i, List list, boolean z) {
-        return false;
-    }
-
-    @Override // p000.i2b
-    /* renamed from: r */
-    public final boolean mo3583r(int i) {
-        return false;
-    }
-
-    @Override // p000.i2b
-    /* renamed from: j */
-    public final void mo3579j() {
-    }
-
-    @Override // p000.i2b
-    /* renamed from: s */
-    public final void mo3584s() {
-    }
-
-    @Override // p000.i2b
-    /* renamed from: x */
-    public final void mo3585x() {
     }
 }

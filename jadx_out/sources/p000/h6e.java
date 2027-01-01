@@ -1,56 +1,79 @@
 package p000;
 
-import android.accounts.Account;
-import android.os.Parcel;
-import android.os.Parcelable;
-import java.util.Arrays;
+import android.graphics.Canvas;
+import android.text.Layout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class h6e extends AbstractC0005a4 {
-    public static final Parcelable.Creator<h6e> CREATOR = new xyd(19);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public class h6e extends k6e {
 
-    /* renamed from: a */
-    public final rse[] f26182a;
+    /* renamed from: p0 */
+    public final w3b f26007p0;
 
-    /* renamed from: b */
-    public final String f26183b;
-
-    /* renamed from: c */
-    public final boolean f26184c;
-
-    /* renamed from: d */
-    public final Account f26185d;
-
-    public h6e(rse[] rseVarArr, String str, boolean z, Account account) {
-        this.f26182a = rseVarArr;
-        this.f26183b = str;
-        this.f26184c = z;
-        this.f26185d = account;
+    public h6e(w3b w3bVar, r13 r13Var) {
+        this.f26007p0 = w3bVar;
+        this.f36302g0 = r13Var;
     }
 
-    public final boolean equals(Object obj) {
-        if (obj instanceof h6e) {
-            h6e h6eVar = (h6e) obj;
-            if (aqe.m1694a(this.f26183b, h6eVar.f26183b) && aqe.m1694a(Boolean.valueOf(this.f26184c), Boolean.valueOf(h6eVar.f26184c)) && aqe.m1694a(this.f26185d, h6eVar.f26185d) && Arrays.equals(this.f26182a, h6eVar.f26182a)) {
-                return true;
+    /* renamed from: V */
+    public final void m10185V(Canvas canvas) {
+        Layout staticTextLayout = this.f26007p0.getStaticTextLayout();
+        int m30895u0 = w7e.m30895u0(w7e.f82096xe, this.f36302g0);
+        this.f36317o.setColor(m30895u0);
+        this.f36319p.setColor(m30895u0);
+        m14150g(canvas, staticTextLayout, this.f36324u, this.f36325v, true, true, 0.0f);
+    }
+
+    @Override // p000.k6e
+    /* renamed from: h */
+    public final void mo10186h(int i, ng2 ng2Var, boolean z) {
+        ng2Var.f46939d = this.f26007p0.getStaticTextLayout();
+        ng2Var.f46937b = 0.0f;
+        ng2Var.f46938c = 0.0f;
+        ng2Var.f46936a = 0;
+    }
+
+    @Override // p000.k6e
+    /* renamed from: j */
+    public final int mo10187j(int i, int i2, int i3, int i4, f6e f6eVar, boolean z) {
+        g6e g6eVar = (g6e) f6eVar;
+        if (i2 < 0) {
+            i2 = 1;
+        }
+        Layout staticTextLayout = g6eVar.getStaticTextLayout();
+        if (i2 > staticTextLayout.getLineBottom(staticTextLayout.getLineCount() - 1) + 0.0f) {
+            i2 = (int) ((staticTextLayout.getLineBottom(staticTextLayout.getLineCount() - 1) + 0.0f) - 1.0f);
+        }
+        ng2 ng2Var = this.f36290a0;
+        Layout layout = (Layout) ng2Var.f46939d;
+        if (layout != null) {
+            int i5 = (int) (i - ng2Var.f46938c);
+            int i6 = 0;
+            while (true) {
+                if (i6 >= layout.getLineCount()) {
+                    i6 = -1;
+                    break;
+                }
+                if (i2 > layout.getLineTop(i6) + i4 && i2 < layout.getLineBottom(i6) + i4) {
+                    break;
+                }
+                i6++;
+            }
+            if (i6 >= 0) {
+                try {
+                    return ng2Var.f46936a + layout.getOffsetForHorizontal(i6, i5);
+                } catch (Exception e) {
+                    u94.m28732g(e);
+                }
             }
         }
-        return false;
+        return -1;
     }
 
-    public final int hashCode() {
-        return Arrays.hashCode(new Object[]{this.f26183b, Boolean.valueOf(this.f26184c), this.f26185d, Integer.valueOf(Arrays.hashCode(this.f26182a))});
-    }
-
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29785o(parcel, 1, this.f26182a, i);
-        wse.m29782l(parcel, 2, this.f26183b);
-        wse.m29787q(parcel, 3, 4);
-        parcel.writeInt(this.f26184c ? 1 : 0);
-        wse.m29781k(parcel, 4, this.f26185d, i);
-        wse.m29789s(parcel, m29788r);
+    @Override // p000.k6e
+    /* renamed from: l */
+    public final int mo10188l() {
+        Layout staticTextLayout = this.f26007p0.getStaticTextLayout();
+        return staticTextLayout.getLineBottom(0) - staticTextLayout.getLineTop(0);
     }
 }

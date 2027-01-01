@@ -1,146 +1,300 @@
 .class public final Lteb;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lorg/telegram/tgnet/TLObject;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+
+# static fields
+.field public static final synthetic a:I
 
 
 # instance fields
-.field public final synthetic a:B
+.field public effect_animation_id:J
 
+.field public effect_sticker_id:J
 
-# direct methods
-.method public synthetic constructor <init>(B)V
-    .locals 0
+.field public emoticon:Ljava/lang/String;
 
-    .line 1
-    iput-byte p1, p0, Lteb;->a:B
+.field public flags:I
 
-    .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+.field public id:J
 
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
+.field public premium_required:Z
+
+.field public static_icon_id:J
 
 
 # virtual methods
-.method public final a(Lafb;I)I
+.method public final getName()Ljava/lang/String;
     .locals 0
 
     .line 1
-    iget-byte p0, p0, Lteb;->a:B
+    const-string p0, "availableEffect"
 
     .line 2
     .line 3
-    packed-switch p0, :pswitch_data_0
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 2
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 2
+    .line 3
     .line 4
-    .line 5
-    .line 6
-    goto :goto_0
+    move-result v0
 
+    .line 5
+    iput v0, p0, Lteb;->flags:I
+
+    .line 6
     .line 7
-    :pswitch_0
-    return p2
+    const/4 v1, 0x4
 
     .line 8
-    :pswitch_1
-    const/4 p0, 0x0
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 9
-    return p0
+    .line 10
+    .line 11
+    move-result v0
+
+    .line 12
+    iput-boolean v0, p0, Lteb;->premium_required:Z
+
+    .line 13
+    .line 14
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-wide v0
+
+    .line 18
+    iput-wide v0, p0, Lteb;->id:J
+
+    .line 19
+    .line 20
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object v0
+
+    .line 24
+    iput-object v0, p0, Lteb;->emoticon:Ljava/lang/String;
+
+    .line 25
+    .line 26
+    iget v0, p0, Lteb;->flags:I
+
+    .line 27
+    .line 28
+    const/4 v1, 0x1
+
+    .line 29
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 30
+    .line 31
+    .line 32
+    move-result v0
+
+    .line 33
+    if-eqz v0, :cond_0
+
+    .line 34
+    .line 35
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
+
+    .line 36
+    .line 37
+    .line 38
+    move-result-wide v0
+
+    .line 39
+    iput-wide v0, p0, Lteb;->static_icon_id:J
+
+    .line 40
+    .line 41
+    :cond_0
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-wide v0
+
+    .line 45
+    iput-wide v0, p0, Lteb;->effect_sticker_id:J
+
+    .line 46
+    .line 47
+    iget v0, p0, Lteb;->flags:I
+
+    .line 48
+    .line 49
+    const/4 v1, 0x2
+
+    .line 50
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 51
+    .line 52
+    .line 53
+    move-result v0
+
+    .line 54
+    if-eqz v0, :cond_1
+
+    .line 55
+    .line 56
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
+
+    .line 57
+    .line 58
+    .line 59
+    move-result-wide p1
+
+    .line 60
+    iput-wide p1, p0, Lteb;->effect_animation_id:J
+
+    .line 61
+    .line 62
+    :cond_1
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 3
+
+    .line 1
+    const v0, -0x6c3c1d82
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget v0, p0, Lteb;->flags:I
+
+    .line 8
+    .line 9
+    const/4 v1, 0x4
 
     .line 10
-    :goto_0
-    :pswitch_2
-    const/high16 p0, -0x80000000
+    iget-boolean v2, p0, Lteb;->premium_required:Z
 
     .line 11
     .line 12
-    return p0
+    invoke-static {v0, v1, v2}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
 
     .line 13
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-        :pswitch_2
-    .end packed-switch
-.end method
+    .line 14
+    .line 15
+    move-result v0
 
-.method public final b(Lafb;I)I
-    .locals 0
+    .line 16
+    iput v0, p0, Lteb;->flags:I
 
-    .line 1
-    iget-byte p0, p0, Lteb;->a:B
+    .line 17
+    .line 18
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
-    .line 2
-    .line 3
-    packed-switch p0, :pswitch_data_0
+    .line 19
+    .line 20
+    .line 21
+    iget-wide v0, p0, Lteb;->id:J
 
-    .line 4
-    .line 5
-    .line 6
-    goto :goto_0
+    .line 22
+    .line 23
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
 
-    .line 7
-    :pswitch_0
-    return p2
+    .line 24
+    .line 25
+    .line 26
+    iget-object v0, p0, Lteb;->emoticon:Ljava/lang/String;
 
-    .line 8
-    :goto_0
-    :pswitch_1
-    const/4 p0, 0x0
+    .line 27
+    .line 28
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
 
-    .line 9
-    return p0
+    .line 29
+    .line 30
+    .line 31
+    iget v0, p0, Lteb;->flags:I
 
-    .line 10
-    :pswitch_2
-    const/high16 p0, -0x80000000
+    .line 32
+    .line 33
+    const/4 v1, 0x1
 
-    .line 11
-    .line 12
-    return p0
+    .line 34
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
-    .line 13
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-        :pswitch_1
-    .end packed-switch
-.end method
+    .line 35
+    .line 36
+    .line 37
+    move-result v0
 
-.method public final c(II)I
-    .locals 0
+    .line 38
+    if-eqz v0, :cond_0
 
-    .line 1
-    iget-byte p0, p0, Lteb;->a:B
+    .line 39
+    .line 40
+    iget-wide v0, p0, Lteb;->static_icon_id:J
 
-    .line 2
-    .line 3
-    packed-switch p0, :pswitch_data_0
+    .line 41
+    .line 42
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
 
-    .line 4
-    .line 5
-    .line 6
-    return p1
+    .line 43
+    .line 44
+    .line 45
+    :cond_0
+    iget-wide v0, p0, Lteb;->effect_sticker_id:J
 
-    .line 7
-    :pswitch_0
-    return p2
+    .line 46
+    .line 47
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
 
-    .line 8
-    nop
+    .line 48
+    .line 49
+    .line 50
+    iget v0, p0, Lteb;->flags:I
 
-    .line 9
-    :pswitch_data_0
-    .packed-switch 0x4
-        :pswitch_0
-    .end packed-switch
+    .line 51
+    .line 52
+    const/4 v1, 0x2
+
+    .line 53
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 54
+    .line 55
+    .line 56
+    move-result v0
+
+    .line 57
+    if-eqz v0, :cond_1
+
+    .line 58
+    .line 59
+    iget-wide v0, p0, Lteb;->effect_animation_id:J
+
+    .line 60
+    .line 61
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
+
+    .line 62
+    .line 63
+    .line 64
+    :cond_1
+    return-void
 .end method

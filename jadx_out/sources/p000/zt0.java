@@ -1,58 +1,70 @@
 package p000;
 
-import android.animation.ValueAnimator;
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+import android.graphics.PorterDuff;
+import android.graphics.PorterDuffColorFilter;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class zt0 implements ValueAnimator.AnimatorUpdateListener {
+public final class zt0 extends AnimatorListenerAdapter {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f91367a;
+    public final /* synthetic */ byte f94218a;
 
     /* renamed from: b */
-    public final /* synthetic */ lu0 f91368b;
+    public final /* synthetic */ int f94219b;
 
-    public /* synthetic */ zt0(lu0 lu0Var, byte b) {
-        this.f91367a = b;
-        this.f91368b = lu0Var;
+    /* renamed from: c */
+    public final /* synthetic */ int f94220c;
+
+    /* renamed from: d */
+    public final /* synthetic */ Object f94221d;
+
+    public /* synthetic */ zt0(Object obj, int i, int i2, byte b) {
+        this.f94218a = b;
+        this.f94221d = obj;
+        this.f94219b = i;
+        this.f94220c = i2;
     }
 
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        byte b = this.f91367a;
-        lu0 lu0Var = this.f91368b;
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        byte b = this.f94218a;
+        Object obj = this.f94221d;
+        int i = this.f94220c;
+        int i2 = this.f94219b;
         switch (b) {
             case 0:
-                lu0Var.f40296B0 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                cu0 cu0Var = lu0Var.f40349c;
-                if (cu0Var != null) {
-                    cu0Var.invalidate();
-                    break;
-                }
+                lu0 lu0Var = (lu0) obj;
+                lu0Var.f41635W = jk2.m13434f(1.0f, i2, i);
+                lu0Var.m15927h();
                 break;
             case 1:
-                lu0Var.mo2094b0();
+                z85 z85Var = (z85) obj;
+                z85Var.f92756P = i2;
+                z85Var.f92757Q = i;
+                z85Var.f92750J.setColorFilter(new PorterDuffColorFilter(z85Var.f92756P, PorterDuff.Mode.MULTIPLY));
+                z85Var.f92749I.setColor(z85Var.f92756P);
+                z85Var.f92769r.setColor(z85Var.f92757Q);
+                z85Var.f92754N.m450d(jk2.m13444p(z85Var.f92757Q, 38));
                 break;
             case 2:
-                lu0Var.f40296B0 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                cu0 cu0Var2 = lu0Var.f40349c;
-                if (cu0Var2 != null) {
-                    cu0Var2.invalidate();
+                u95 u95Var = (u95) obj;
+                u95Var.f74836E0 = i2;
+                u95Var.f74837F0 = i2;
+                u95Var.f74838G0 = i;
+                u95Var.f74859W.setColor(i);
+                if (u95Var.f74858V > 0.0f) {
+                    u95Var.invalidate();
                     break;
                 }
                 break;
-            case 3:
-                lu0Var.mo2094b0();
-                break;
-            case 4:
-                lu0Var.mo2094b0();
-                break;
-            case 5:
-                lu0Var.mo2094b0();
-                break;
             default:
-                int intValue = ((Integer) valueAnimator.getAnimatedValue()).intValue();
-                lu0Var.m15164s0(lu0Var.f40337X.intValue(), intValue, intValue);
+                if (i2 != i) {
+                    ((r8b) obj).m25423Q(i2, i);
+                    break;
+                }
                 break;
         }
     }

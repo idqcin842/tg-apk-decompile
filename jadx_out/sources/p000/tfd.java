@@ -1,31 +1,36 @@
 package p000;
 
-import java.io.Serializable;
-import java.util.Arrays;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class tfd implements Serializable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class tfd extends TLMethod {
+    public yqb channel;
+    public ejb filter;
+    public long hash;
+    public int limit;
+    public int offset;
 
-    /* renamed from: a */
-    public final Object f70200a;
-
-    public tfd(Object obj) {
-        this.f70200a = obj;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (evc) TLObject.TLdeserialize("channels.ChannelParticipants", i != -1699676497 ? i != -266911767 ? null : new gvc() : new fvc(), inputSerializedData, i, z);
     }
 
-    public final boolean equals(Object obj) {
-        if (obj instanceof tfd) {
-            return hze.m11237a(this.f70200a, ((tfd) obj).f70200a);
-        }
-        return false;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "channels.getParticipants";
     }
 
-    public final int hashCode() {
-        return Arrays.hashCode(new Object[]{this.f70200a});
-    }
-
-    public final String toString() {
-        return xf4.m30593x("Suppliers.ofInstance(", this.f70200a.toString(), ")");
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(2010044880);
+        this.channel.serializeToStream(outputSerializedData);
+        this.filter.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.offset);
+        outputSerializedData.writeInt32(this.limit);
+        outputSerializedData.writeInt64(this.hash);
     }
 }

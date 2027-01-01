@@ -1,163 +1,150 @@
 .class public final synthetic Luk0;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lv8c;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Lyk0;
+.field public final synthetic a:B
 
-.field public final synthetic b:Lorg/telegram/tgnet/tl/TL_stories$TL_prepaidStarsGiveaway;
-
-.field public final synthetic c:J
-
-.field public final synthetic d:J
-
-.field public final synthetic e:Lorg/telegram/tgnet/tl/TL_stories$PrepaidGiveaway;
+.field public final synthetic b:Lkjb;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lyk0;Lorg/telegram/tgnet/tl/TL_stories$TL_prepaidStarsGiveaway;JJLorg/telegram/tgnet/tl/TL_stories$PrepaidGiveaway;)V
+.method public synthetic constructor <init>(Lkjb;)V
+    .locals 1
+
+    .line 10
+    const/4 v0, 0x0
+
+    iput-byte v0, p0, Luk0;->a:B
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Luk0;->b:Lkjb;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lxra;Lkjb;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 p1, 0x1
 
     .line 2
+    iput-byte p1, p0, Luk0;->a:B
+
     .line 3
     .line 4
-    iput-object p1, p0, Luk0;->a:Lyk0;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
     .line 6
-    iput-object p2, p0, Luk0;->b:Lorg/telegram/tgnet/tl/TL_stories$TL_prepaidStarsGiveaway;
-
     .line 7
+    iput-object p2, p0, Luk0;->b:Lkjb;
+
     .line 8
-    iput-wide p3, p0, Luk0;->c:J
-
     .line 9
-    .line 10
-    iput-wide p5, p0, Luk0;->d:J
-
-    .line 11
-    .line 12
-    iput-object p7, p0, Luk0;->e:Lorg/telegram/tgnet/tl/TL_stories$PrepaidGiveaway;
-
-    .line 13
-    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/Object;)V
+.method public final run()V
     .locals 5
 
     .line 1
-    check-cast p1, Ljava/lang/Void;
+    iget-byte v0, p0, Luk0;->a:B
 
     .line 2
     .line 3
-    iget-object p1, p0, Luk0;->a:Lyk0;
+    const/4 v1, 0x1
 
     .line 4
-    .line 5
-    invoke-virtual {p1}, Lyk0;->dismiss()V
+    iget-object p0, p0, Luk0;->b:Lkjb;
 
+    .line 5
     .line 6
+    packed-switch v0, :pswitch_data_0
+
     .line 7
     .line 8
-    iget-object v0, p0, Luk0;->b:Lorg/telegram/tgnet/tl/TL_stories$TL_prepaidStarsGiveaway;
-
     .line 9
-    .line 10
-    if-eqz v0, :cond_1
+    invoke-static {p0, v1}, Lrya;->m0(Lkjb;Z)Lorg/telegram/ui/ActionBar/e;
 
+    .line 10
     .line 11
     .line 12
-    invoke-static {}, Lorg/telegram/ui/LaunchActivity;->R()Lorg/telegram/ui/ActionBar/e;
+    move-result-object p0
 
     .line 13
+    invoke-static {p0}, Lxra;->h2(Lorg/telegram/ui/ActionBar/e;)V
+
     .line 14
     .line 15
-    move-result-object p1
-
     .line 16
-    if-eqz p1, :cond_0
+    return-void
 
     .line 17
+    :pswitch_0
+    if-eqz p0, :cond_0
+
     .line 18
-    iget-wide v0, p0, Luk0;->c:J
-
     .line 19
-    .line 20
-    invoke-static {v0, v1}, Lvr1;->ga(J)Lvr1;
+    new-instance v0, Lje0;
 
+    .line 20
     .line 21
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
     .line 22
     .line 23
-    move-result-object v0
-
     .line 24
-    new-instance v1, Lvk0;
+    iput-boolean v1, v0, Lje0;->a:Z
 
     .line 25
     .line 26
-    const/4 v2, 0x0
+    invoke-static {}, Lorg/telegram/ui/LaunchActivity;->Q()Lorg/telegram/ui/ActionBar/e;
 
     .line 27
-    iget-wide v3, p0, Luk0;->d:J
-
     .line 28
     .line 29
-    invoke-direct {v1, v0, v3, v4, v2}, Lvk0;-><init>(Lvr1;JB)V
+    move-result-object v1
 
     .line 30
+    new-instance v2, Lfm0;
+
     .line 31
     .line 32
-    invoke-virtual {v0, v1}, Lorg/telegram/ui/ActionBar/e;->whenFullyVisible(Ljava/lang/Runnable;)V
+    iget-wide v3, p0, Lkjb;->id:J
 
     .line 33
     .line 34
+    neg-long v3, v3
+
     .line 35
-    invoke-virtual {p1, v0}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
+    invoke-direct {v2, v3, v4}, Lfm0;-><init>(J)V
 
     .line 36
     .line 37
     .line 38
+    invoke-virtual {v1, v2, v0}, Lorg/telegram/ui/ActionBar/e;->showAsSheet(Lorg/telegram/ui/ActionBar/e;Lje0;)[Lrj5;
+
+    .line 39
+    .line 40
+    .line 41
     :cond_0
     return-void
 
-    .line 39
-    :cond_1
-    new-instance v0, Ly30;
-
-    .line 40
-    .line 41
-    const/16 v1, 0xd
-
     .line 42
+    nop
+
     .line 43
-    iget-object p0, p0, Luk0;->e:Lorg/telegram/tgnet/tl/TL_stories$PrepaidGiveaway;
-
-    .line 44
-    .line 45
-    invoke-direct {v0, p1, p0, v1}, Ly30;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
-
-    .line 46
-    .line 47
-    .line 48
-    const-wide/16 p0, 0xdc
-
-    .line 49
-    .line 50
-    invoke-static {v0, p0, p1}, Lnl;->f3(Ljava/lang/Runnable;J)V
-
-    .line 51
-    .line 52
-    .line 53
-    return-void
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

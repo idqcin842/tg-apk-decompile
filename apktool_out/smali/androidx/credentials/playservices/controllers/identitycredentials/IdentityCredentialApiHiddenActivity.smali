@@ -1,6 +1,6 @@
 .class public Landroidx/credentials/playservices/controllers/identitycredentials/IdentityCredentialApiHiddenActivity;
 .super Landroid/app/Activity;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
@@ -44,7 +44,7 @@
 
     .line 8
     .line 9
-    sget-object v2, Liy2;->a:Ldy2;
+    sget v2, Lgy2;->d:I
 
     .line 10
     .line 11
@@ -56,7 +56,7 @@
 
     .line 14
     .line 15
-    invoke-static {p1, v2, v3, v1}, Lxf4;->j(ILjava/lang/String;Ljava/lang/String;Z)Landroid/os/Bundle;
+    invoke-static {p1, v2, v3, v1}, Lhb4;->k(ILjava/lang/String;Ljava/lang/String;Z)Landroid/os/Bundle;
 
     .line 16
     .line 17
@@ -255,7 +255,7 @@
     move-result-object v2
 
     .line 79
-    sget-boolean v3, Liy2;->c:Z
+    sget-boolean v3, Lgy2;->c:Z
 
     .line 80
     .line 81
@@ -294,7 +294,7 @@
 
     .line 94
     .line 95
-    sget-object v0, Liy2;->a:Ldy2;
+    sget v0, Lgy2;->d:I
 
     .line 96
     .line 97
@@ -302,7 +302,7 @@
 
     .line 98
     .line 99
-    invoke-static {p1, v1, v0}, Ldy2;->c(Landroid/os/ResultReceiver;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v1, v0}, Lby2;->c(Landroid/os/ResultReceiver;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 100
     .line 101

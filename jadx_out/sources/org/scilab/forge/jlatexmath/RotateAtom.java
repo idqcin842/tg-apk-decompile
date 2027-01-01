@@ -2,7 +2,7 @@ package org.scilab.forge.jlatexmath;
 
 import java.util.Map;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class RotateAtom extends Atom {
     private double angle;
@@ -10,11 +10,11 @@ public class RotateAtom extends Atom {
     private int option;
 
     /* renamed from: x */
-    private float f49793x;
+    private float f51654x;
     private int xunit;
 
     /* renamed from: y */
-    private float f49794y;
+    private float f51655y;
     private int yunit;
 
     public RotateAtom(Atom atom, double d, String str) {
@@ -30,18 +30,18 @@ public class RotateAtom extends Atom {
         if (parseMap.containsKey("x")) {
             float[] length = SpaceAtom.getLength(parseMap.get("x"));
             this.xunit = (int) length[0];
-            this.f49793x = length[1];
+            this.f51654x = length[1];
         } else {
             this.xunit = 3;
-            this.f49793x = 0.0f;
+            this.f51654x = 0.0f;
         }
         if (!parseMap.containsKey("y")) {
             this.yunit = 3;
-            this.f49794y = 0.0f;
+            this.f51655y = 0.0f;
         } else {
             float[] length2 = SpaceAtom.getLength(parseMap.get("y"));
             this.yunit = (int) length2[0];
-            this.f49794y = length2[1];
+            this.f51655y = length2[1];
         }
     }
 
@@ -52,7 +52,7 @@ public class RotateAtom extends Atom {
         if (i != -1) {
             return new RotateBox(atom.createBox(teXEnvironment), this.angle, this.option);
         }
-        return new RotateBox(atom.createBox(teXEnvironment), this.angle, SpaceAtom.getFactor(this.xunit, teXEnvironment) * this.f49793x, SpaceAtom.getFactor(this.yunit, teXEnvironment) * this.f49794y);
+        return new RotateBox(atom.createBox(teXEnvironment), this.angle, SpaceAtom.getFactor(this.xunit, teXEnvironment) * this.f51654x, SpaceAtom.getFactor(this.yunit, teXEnvironment) * this.f51655y);
     }
 
     public RotateAtom(Atom atom, String str, String str2) {

@@ -1,54 +1,43 @@
 package p000;
 
-import android.view.View;
+import android.app.Activity;
+import android.text.TextUtils;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class wv9 implements zo7, InterfaceC1423pd {
+public final class wv9 extends jh3 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f81630a;
+    /* renamed from: j0 */
+    public final /* synthetic */ pg3 f84076j0;
 
-    /* renamed from: b */
-    public final /* synthetic */ zv9 f81631b;
+    /* renamed from: k0 */
+    public final /* synthetic */ xf3 f84077k0;
 
-    public /* synthetic */ wv9(zv9 zv9Var, byte b) {
-        this.f81630a = b;
-        this.f81631b = zv9Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public wv9(xf3 xf3Var, o59 o59Var, Activity activity, int i, int i2, pg3 pg3Var) {
+        super(o59Var, activity, i, i2);
+        this.f84077k0 = xf3Var;
+        this.f84076j0 = pg3Var;
     }
 
-    @Override // p000.zo7
-    /* renamed from: H0 */
-    public final kzc mo1165H0(View view, kzc kzcVar) {
-        xm5 m16626I0 = AbstractC1097nl.m16626I0(kzcVar, false);
-        zv9 zv9Var = this.f81631b;
-        zv9Var.f91535e = m16626I0;
-        zv9Var.f91531c.setPadding(m16626I0.f84284a, m16626I0.f84285b, m16626I0.f84286c, m16626I0.f84287d);
-        zv9Var.f91529b.requestLayout();
-        return kzc.f38137b;
-    }
-
-    @Override // p000.InterfaceC1423pd
-    /* renamed from: p */
-    public final void mo879p(DialogC1536sd dialogC1536sd, int i) {
-        byte b = this.f81630a;
-        zv9 zv9Var = this.f81631b;
-        switch (b) {
-            case 1:
-                DialogC1536sd dialogC1536sd2 = zv9Var.f91534d0;
-                if (dialogC1536sd2 != null) {
-                    dialogC1536sd2.dismiss();
-                    break;
-                }
-                break;
-            default:
-                DialogC1536sd dialogC1536sd3 = zv9Var.f91534d0;
-                if (dialogC1536sd3 != null) {
-                    dialogC1536sd3.dismiss();
-                    zv9Var.f91534d0 = null;
-                }
-                zv9Var.dismiss();
-                break;
+    @Override // p000.dte
+    /* renamed from: O */
+    public final void mo5498O(boolean z) {
+        ArrayList arrayList;
+        ArrayList arrayList2;
+        ArrayList arrayList3;
+        ArrayList arrayList4;
+        super.mo5498O(z);
+        ov9 ov9Var = this.f84077k0.f6656m0;
+        ov9Var.mo7539e(this.f34187c0 || this.f34188d0 || (arrayList = this.f34180V) == null || !arrayList.isEmpty() || (arrayList2 = this.f34181W) == null || !arrayList2.isEmpty() || (arrayList3 = this.f34183Y) == null || !arrayList3.isEmpty() || (arrayList4 = this.f34182X) == null || !arrayList4.isEmpty(), z);
+        if (!TextUtils.isEmpty(this.f34192h0)) {
+            ov9Var.f70796d.setText(x96.m31732M0(2131747736, null));
+            ov9Var.f70797e.setVisibility(8);
+        } else {
+            ov9Var.f70796d.setText(x96.m31732M0(2131747800, null));
+            ov9Var.f70797e.setVisibility(0);
+            ov9Var.f70797e.setText(x96.m31732M0(2131747801, null));
         }
     }
 }

@@ -1,39 +1,28 @@
 package p000;
 
-import android.os.Build;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public abstract class cnd {
-    /* renamed from: a */
-    public static int m4349a(pg0 pg0Var, og0 og0Var) {
-        byte b = pg0Var.f57082d;
-        if (b != 0) {
-            return b;
-        }
-        if (og0Var != null) {
-            return 15;
-        }
-        return zk7.f90703d4;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class cnd extends TLMethod {
+    public long hash;
+
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return qyc.m25165a(inputSerializedData, i, z);
     }
 
-    /* renamed from: b */
-    public static boolean m4350b(int i) {
-        return (i & 32768) != 0;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.getEmojiStickers";
     }
 
-    /* renamed from: c */
-    public static boolean m4351c(int i) {
-        if (i == 15 || i == 255) {
-            return true;
-        }
-        if (i == 32768) {
-            return Build.VERSION.SDK_INT >= 30;
-        }
-        if (i != 32783) {
-            return i == 33023 || i == 0;
-        }
-        int i2 = Build.VERSION.SDK_INT;
-        return i2 < 28 || i2 > 29;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-67329649);
+        outputSerializedData.writeInt64(this.hash);
     }
 }

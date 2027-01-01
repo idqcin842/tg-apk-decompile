@@ -1,77 +1,89 @@
 package p000;
 
-import android.animation.ValueAnimator;
-import android.graphics.PorterDuff;
-import android.view.View;
+import android.content.Context;
+import android.graphics.Point;
 import android.widget.FrameLayout;
-import android.widget.ImageView;
-import java.util.concurrent.atomic.AtomicBoolean;
-import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class o51 implements ValueAnimator.AnimatorUpdateListener {
+public final class o51 extends FrameLayout {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f47914a;
+    public final /* synthetic */ byte f49360a;
 
     /* renamed from: b */
-    public final /* synthetic */ AtomicBoolean f47915b;
+    public int f49361b;
 
     /* renamed from: c */
-    public final /* synthetic */ View f47916c;
+    public final /* synthetic */ tm7 f49362c;
 
-    /* renamed from: d */
-    public final /* synthetic */ Object f47917d;
-
-    /* renamed from: e */
-    public final /* synthetic */ Object f47918e;
-
-    public /* synthetic */ o51(View view, AtomicBoolean atomicBoolean, Object obj, Object obj2, byte b) {
-        this.f47914a = b;
-        this.f47916c = view;
-        this.f47915b = atomicBoolean;
-        this.f47917d = obj;
-        this.f47918e = obj2;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ o51(tm7 tm7Var, Context context, byte b) {
+        super(context);
+        this.f49360a = b;
+        this.f49362c = tm7Var;
+        this.f49361b = -1;
     }
 
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        byte b = this.f47914a;
-        Object obj = this.f47918e;
-        Object obj2 = this.f47917d;
-        AtomicBoolean atomicBoolean = this.f47915b;
-        View view = this.f47916c;
+    @Override // android.widget.FrameLayout, android.view.ViewGroup, android.view.View
+    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
+        byte b = this.f49360a;
+        tm7 tm7Var = this.f49362c;
         switch (b) {
             case 0:
-                FrameLayout frameLayout = (FrameLayout) view;
-                u26 u26Var = (u26) obj2;
-                String str = (String) obj;
-                float floatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                float abs = (Math.abs(floatValue - 0.5f) / 5.0f) + 0.9f;
-                frameLayout.setScaleX(abs);
-                frameLayout.setScaleY(abs);
-                if (floatValue >= 0.5f && !atomicBoolean.get()) {
-                    atomicBoolean.set(true);
-                    u26Var.setText(str);
+                super.onLayout(z, i, i2, i3, i4);
+                int measuredWidth = (getMeasuredWidth() + getMeasuredHeight()) << 16;
+                if (this.f49361b != measuredWidth) {
+                    this.f49361b = measuredWidth;
+                    ((z51) tm7Var).f92360P.mo801f();
+                    break;
+                }
+                break;
+            case 1:
+                super.onLayout(z, i, i2, i3, i4);
+                int i5 = i4 - i2;
+                int i6 = this.f49361b;
+                if (i6 != -1 && Math.abs(i6 - i5) > AbstractC0361gm.m8796M(20.0f)) {
+                    ((eb2) tm7Var).f14892b.m1285E0(r1.f14887Z - 1);
+                }
+                this.f49361b = i5;
+                break;
+            default:
+                super.onLayout(z, i, i2, i3, i4);
+                Point point = AbstractC0361gm.f23080q;
+                int i7 = point.x + point.y;
+                int i8 = this.f49361b;
+                if (i8 > 0 && i8 != i7) {
+                    setVisibility(8);
+                    aa5 aa5Var = (aa5) tm7Var;
+                    aa5Var.f1038y = false;
+                    aa5Var.m426a();
+                }
+                this.f49361b = i7;
+                break;
+        }
+    }
+
+    @Override // android.view.View
+    public final void setVisibility(int i) {
+        switch (this.f49360a) {
+            case 2:
+                super.setVisibility(i);
+                if (i == 8) {
+                    this.f49361b = -1;
                     break;
                 }
                 break;
             default:
-                ImageView imageView = (ImageView) view;
-                boolean[] zArr = (boolean[]) obj2;
-                ckb ckbVar = (ckb) obj;
-                float floatValue2 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                float abs2 = ((Math.abs(floatValue2 - 0.5f) / 0.5f) * 0.25f) + 0.75f;
-                imageView.setScaleX(abs2);
-                imageView.setScaleY(abs2);
-                if (floatValue2 >= 0.5f && !atomicBoolean.get()) {
-                    atomicBoolean.set(true);
-                    elb.m6717r(imageView, zArr[0] ? gkb.f23147Di : gkb.f24268z6, ckbVar, PorterDuff.Mode.SRC_IN);
-                    imageView.setImageResource(zArr[0] ? R.drawable.wallet_comment_locked : R.drawable.wallet_comment_unlocked);
-                    break;
-                }
+                super.setVisibility(i);
                 break;
         }
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public o51(z51 z51Var, Context context) {
+        super(context);
+        this.f49360a = (byte) 0;
+        this.f49362c = z51Var;
     }
 }

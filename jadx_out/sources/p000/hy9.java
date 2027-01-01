@@ -1,93 +1,105 @@
 package p000;
 
-import android.animation.ValueAnimator;
-import android.content.Context;
-import android.graphics.PorterDuff;
-import android.text.TextUtils;
-import android.view.View;
-import android.widget.FrameLayout;
-import android.widget.ImageView;
-import android.widget.LinearLayout;
-import android.widget.TextView;
-import org.telegram.messenger.web.R;
-import org.telegram.tgnet.TLObject;
+import java.util.List;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class hy9 extends FrameLayout {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class hy9 {
 
     /* renamed from: a */
-    public final TextView f28398a;
+    public final /* synthetic */ byte f28537a;
 
     /* renamed from: b */
-    public final kz8 f28399b;
+    public final List f28538b;
 
     /* renamed from: c */
-    public final ImageView f28400c;
+    public final sle[] f28539c;
 
     /* renamed from: d */
-    public float f28401d;
+    public final ds4 f28540d;
 
-    /* renamed from: e */
-    public ValueAnimator f28402e;
-
-    /* renamed from: f */
-    public final /* synthetic */ cz9 f28403f;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public hy9(cz9 cz9Var, Context context, boolean z) {
-        super(context);
-        this.f28403f = cz9Var;
-        LinearLayout m26549i = ug9.m26549i(context, 0);
-        addView(m26549i, ame.m1238e(-2, -2, z ? 3 : 17));
-        kz8 kz8Var = new kz8(context);
-        this.f28399b = kz8Var;
-        kz8Var.m14531f(R.raw.unlock_icon, 20, 20, null);
-        int i = gkb.f23333Lf;
-        ckb ckbVar = cz9Var.f10681a1;
-        elb.m6717r(kz8Var, i, ckbVar, PorterDuff.Mode.SRC_ATOP);
-        m26549i.addView(kz8Var, ame.m1248o(20, 20));
-        TextView textView = new TextView(context);
-        this.f28398a = textView;
-        elb.m6694W(textView, i, ckbVar);
-        textView.setTypeface(AbstractC1097nl.m16785o());
-        textView.setTextSize(1, 14.0f);
-        textView.setEllipsize(TextUtils.TruncateAt.END);
-        textView.setLines(1);
-        textView.setMaxLines(1);
-        textView.setSingleLine(true);
-        m26549i.addView(textView, ame.m1251r(-2, -2, 17));
-        ImageView imageView = new ImageView(context);
-        this.f28400c = imageView;
-        imageView.setImageResource(R.drawable.msg_close);
-        imageView.setScaleType(ImageView.ScaleType.CENTER);
-        elb.m6717r(imageView, gkb.f23379Nf, ckbVar, PorterDuff.Mode.MULTIPLY);
-        addView(imageView, ame.m1238e(24, 24, 21));
+    public hy9(List list, byte b) {
+        this.f28537a = b;
+        switch (b) {
+            case 1:
+                this.f28538b = list;
+                this.f28539c = new sle[list.size()];
+                ds4 ds4Var = new ds4(new g8e((Object) this, (byte) 14));
+                this.f28540d = ds4Var;
+                ds4Var.m5442z(3);
+                break;
+            default:
+                this.f28538b = list;
+                this.f28539c = new sle[list.size()];
+                this.f28540d = new ds4(new t99(this, (byte) 25));
+                break;
+        }
     }
 
     /* renamed from: a */
-    public final void m11172a(String str, boolean z) {
-        this.f28398a.setText(str);
-        m11173b(z);
+    public final void m11268a(long j, zx7 zx7Var) {
+        if (zx7Var.m34374a() >= 9) {
+            int m34383m = zx7Var.m34383m();
+            int m34383m2 = zx7Var.m34383m();
+            int m34359A = zx7Var.m34359A();
+            if (m34383m == 434 && m34383m2 == 1195456820 && m34359A == 3) {
+                this.f28540d.m5417a(j, zx7Var);
+            }
+        }
     }
 
     /* renamed from: b */
-    public final void m11173b(boolean z) {
-        ValueAnimator valueAnimator = this.f28402e;
-        if (valueAnimator != null) {
-            valueAnimator.cancel();
-            this.f28402e = null;
+    public final void m11269b(a54 a54Var, fqe fqeVar) {
+        byte b = this.f28537a;
+        List list = this.f28538b;
+        sle[] sleVarArr = this.f28539c;
+        switch (b) {
+            case 0:
+                for (int i = 0; i < sleVarArr.length; i++) {
+                    fqeVar.m7377a();
+                    fqeVar.m7378b();
+                    sle mo219V0 = a54Var.mo219V0(fqeVar.f19069d, 3);
+                    nl4 nl4Var = (nl4) list.get(i);
+                    String str = nl4Var.f47420t;
+                    fhh.m7048h("application/cea-608".equals(str) || "application/cea-708".equals(str), "Invalid closed caption MIME type provided: %s", str);
+                    String str2 = nl4Var.f47401a;
+                    if (str2 == null) {
+                        fqeVar.m7378b();
+                        str2 = fqeVar.f19070e;
+                    }
+                    ml4 ml4Var = new ml4();
+                    ml4Var.f44366a = str2;
+                    ml4Var.f44383r = zd7.m34040n("video/mp2t");
+                    ml4Var.f44384s = zd7.m34040n(str);
+                    ml4Var.f44370e = nl4Var.f47405e;
+                    ml4Var.f44369d = nl4Var.f47404d;
+                    ml4Var.f44361S = nl4Var.f47395T;
+                    ml4Var.f44387v = nl4Var.f47423w;
+                    lbb.m15376u(ml4Var, mo219V0);
+                    sleVarArr[i] = mo219V0;
+                }
+                break;
+            default:
+                for (int i2 = 0; i2 < sleVarArr.length; i2++) {
+                    fqeVar.m7377a();
+                    fqeVar.m7378b();
+                    sle mo219V02 = a54Var.mo219V0(fqeVar.f19069d, 3);
+                    nl4 nl4Var2 = (nl4) list.get(i2);
+                    String str3 = nl4Var2.f47420t;
+                    fhh.m7048h("application/cea-608".equals(str3) || "application/cea-708".equals(str3), "Invalid closed caption MIME type provided: %s", str3);
+                    ml4 ml4Var2 = new ml4();
+                    fqeVar.m7378b();
+                    ml4Var2.f44366a = fqeVar.f19070e;
+                    ml4Var2.f44383r = zd7.m34040n("video/mp2t");
+                    ml4Var2.f44384s = zd7.m34040n(str3);
+                    ml4Var2.f44370e = nl4Var2.f47405e;
+                    ml4Var2.f44369d = nl4Var2.f47404d;
+                    ml4Var2.f44361S = nl4Var2.f47395T;
+                    ml4Var2.f44387v = nl4Var2.f47423w;
+                    lbb.m15376u(ml4Var2, mo219V02);
+                    sleVarArr[i2] = mo219V02;
+                }
+                break;
         }
-        this.f28401d = z ? 1.0f : 0.0f;
-        float m16645M = (1.0f - this.f28401d) * AbstractC1097nl.m16645M(-8.0f);
-        kz8 kz8Var = this.f28399b;
-        kz8Var.setTranslationX(m16645M);
-        this.f28398a.setTranslationX((1.0f - this.f28401d) * AbstractC1097nl.m16645M(-8.0f));
-        kz8Var.setAlpha(this.f28401d);
-    }
-
-    @Override // android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(30.0f), TLObject.FLAG_30));
     }
 }

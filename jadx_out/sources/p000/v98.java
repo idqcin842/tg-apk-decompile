@@ -1,89 +1,70 @@
 package p000;
 
-import android.R;
-import android.net.Uri;
-import org.telegram.messenger.Utilities;
+import android.graphics.Bitmap;
+import android.graphics.drawable.Drawable;
 import org.telegram.p006ui.PhotoViewer;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
 public final /* synthetic */ class v98 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f75533a;
+    public final /* synthetic */ byte f78234a;
 
     /* renamed from: b */
-    public final /* synthetic */ k01 f75534b;
+    public final /* synthetic */ PhotoViewer f78235b;
 
-    public /* synthetic */ v98(k01 k01Var, byte b) {
-        this.f75533a = b;
-        this.f75534b = k01Var;
+    /* renamed from: c */
+    public final /* synthetic */ Bitmap f78236c;
+
+    public /* synthetic */ v98(PhotoViewer photoViewer, Bitmap bitmap, byte b) {
+        this.f78234a = b;
+        this.f78235b = photoViewer;
+        this.f78236c = bitmap;
     }
 
-    /* JADX WARN: Code restructure failed: missing block: B:37:0x005b, code lost:
-    
-        if (r1 != 7) goto L28;
-     */
     @Override // java.lang.Runnable
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
     public final void run() {
-        lj2 lj2Var;
-        byte b = this.f75533a;
-        k01 k01Var = this.f75534b;
+        byte b = this.f78234a;
+        Bitmap bitmap = this.f78236c;
+        PhotoViewer photoViewer = this.f78235b;
         switch (b) {
             case 0:
-                PhotoViewer photoViewer = (PhotoViewer) k01Var.f35534c;
-                ta8 ta8Var = photoViewer.f52848F2;
-                if (ta8Var != null) {
-                    obc obcVar = photoViewer.f52858G2;
-                    if (ta8Var.f69806e != obcVar) {
-                        ta8Var.f69804c = false;
-                        ta8Var.f69805d = false;
-                        if (ta8Var.f69803b) {
-                            ta8Var.f69802a++;
-                            ta8Var.f69803b = false;
-                        }
-                        ta8Var.setImageResource(R.color.transparent);
-                    }
-                    if (obcVar != null) {
-                        w14 w14Var = obcVar.f48583d;
-                        if (w14Var != null) {
-                            try {
-                                w14Var.m29214y1();
-                                uj4 uj4Var = w14Var.f78986S;
-                                if (uj4Var != null && (lj2Var = uj4Var.f73424L) != null) {
-                                    int i = lj2Var.f39546c;
-                                    if (i != 6) {
-                                        break;
-                                    }
-                                }
-                            } catch (Exception unused) {
-                            }
-                        }
-                        long m17396U = obcVar.m17396U() - obcVar.m17394S();
-                        if (!ta8Var.f69804c && !ta8Var.f69805d && !ta8Var.f69803b && m17396U < 5250.0f) {
-                            Uri uri = obcVar.f48557G;
-                            int i2 = ta8Var.f69802a + 1;
-                            ta8Var.f69802a = i2;
-                            Utilities.f50155e.m10678b(new x25((Object) ta8Var, (Object) uri, i2, (byte) 25));
-                            ta8Var.f69803b = true;
-                        }
-                    }
-                    ta8Var.f69806e = obcVar;
-                    break;
-                }
+                Drawable[] drawableArr = PhotoViewer.f54671i9;
+                photoViewer.m20777f(bitmap);
+                AbstractC0361gm.m8909h3(new v98(photoViewer, bitmap, (byte) 5));
                 break;
             case 1:
-                ta8 ta8Var2 = ((PhotoViewer) k01Var.f35534c).f52848F2;
-                int i3 = ta8.f69801r;
-                ta8Var2.m25634a();
+                Drawable[] drawableArr2 = PhotoViewer.f54671i9;
+                photoViewer.m20777f(bitmap);
+                AbstractC0361gm.m8909h3(new v98(photoViewer, bitmap, (byte) 4));
+                break;
+            case 2:
+                Drawable[] drawableArr3 = PhotoViewer.f54671i9;
+                photoViewer.m20777f(bitmap);
+                AbstractC0361gm.m8909h3(new v98(photoViewer, bitmap, (byte) 6));
+                break;
+            case 3:
+                Drawable[] drawableArr4 = PhotoViewer.f54671i9;
+                photoViewer.m20777f(bitmap);
+                break;
+            case 4:
+                Drawable[] drawableArr5 = PhotoViewer.f54671i9;
+                photoViewer.f54719E4.m18907d0(bitmap);
+                photoViewer.f55144v5.setUndoCutState(true);
+                photoViewer.m20802l2(true, true);
+                break;
+            case 5:
+                Drawable[] drawableArr6 = PhotoViewer.f54671i9;
+                photoViewer.f54719E4.m18907d0(bitmap);
+                photoViewer.f55144v5.setUndoCutState(true);
+                photoViewer.m20802l2(true, true);
                 break;
             default:
-                ta8 ta8Var3 = ((PhotoViewer) k01Var.f35534c).f52848F2;
-                int i4 = ta8.f69801r;
-                ta8Var3.m25634a();
+                Drawable[] drawableArr7 = PhotoViewer.f54671i9;
+                photoViewer.f54719E4.m18907d0(bitmap);
+                photoViewer.f55144v5.setUndoCutState(true);
+                photoViewer.m20802l2(true, true);
                 break;
         }
     }

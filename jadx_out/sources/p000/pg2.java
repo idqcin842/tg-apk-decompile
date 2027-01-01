@@ -1,32 +1,56 @@
 package p000;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.os.Parcel;
+import android.os.Parcelable;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class pg2 {
+public final class pg2 extends AbstractC0005a4 {
+    public static final Parcelable.Creator<pg2> CREATOR = new dv6((byte) 28);
 
     /* renamed from: a */
-    public static final pg2 f57083a;
+    public final int f58987a;
 
     /* renamed from: b */
-    public static final /* synthetic */ pg2[] f57084b;
+    public final String f58988b;
 
-    /* JADX INFO: Fake field, exist only in values array */
-    pg2 EF0;
-
-    static {
-        pg2 pg2Var = new pg2("UNKNOWN", 0);
-        pg2 pg2Var2 = new pg2("ANDROID_FIREBASE", 1);
-        f57083a = pg2Var2;
-        f57084b = new pg2[]{pg2Var, pg2Var2};
+    public pg2(int i, String str) {
+        this.f58987a = i;
+        this.f58988b = str;
     }
 
-    public static pg2 valueOf(String str) {
-        return (pg2) Enum.valueOf(pg2.class, str);
+    public final boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof pg2)) {
+            return false;
+        }
+        pg2 pg2Var = (pg2) obj;
+        return pg2Var.f58987a == this.f58987a && fgh.m7029a(pg2Var.f58988b, this.f58988b);
     }
 
-    public static pg2[] values() {
-        return (pg2[]) f57084b.clone();
+    public final int hashCode() {
+        return this.f58987a;
+    }
+
+    public final String toString() {
+        int i = this.f58987a;
+        int length = String.valueOf(i).length();
+        String str = this.f58988b;
+        StringBuilder sb = new StringBuilder(length + 1 + String.valueOf(str).length());
+        sb.append(i);
+        sb.append(":");
+        sb.append(str);
+        return sb.toString();
+    }
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14529q(parcel, 1, 4);
+        parcel.writeInt(this.f58987a);
+        kjh.m14524l(parcel, 2, this.f58988b);
+        kjh.m14531s(parcel, m14530r);
     }
 }

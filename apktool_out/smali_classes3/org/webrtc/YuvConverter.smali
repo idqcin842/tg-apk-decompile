@@ -1,6 +1,6 @@
 .class public final Lorg/webrtc/YuvConverter;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -648,11 +648,11 @@
     .line 238
     .line 239
     .line 240
-    new-instance v12, Lnr5;
+    new-instance v12, Lgu5;
 
     .line 241
     .line 242
-    invoke-direct {v12, v4, v9}, Lnr5;-><init>(Ljava/nio/ByteBuffer;B)V
+    invoke-direct {v12, v4, v9}, Lgu5;-><init>(Ljava/nio/ByteBuffer;B)V
 
     .line 243
     .line 244

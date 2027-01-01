@@ -1,28 +1,40 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.text.Editable;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class zd9 {
+public interface zd9 {
+    /* renamed from: D */
+    void mo892D(ae9 ae9Var, int i, int i2);
 
-    /* renamed from: e */
-    public static final zd9 f89914e = new zd9(-1, 0, 0, -1);
+    /* renamed from: J1 */
+    void mo893J1(Editable editable);
 
-    /* renamed from: a */
-    public final long f89915a;
+    /* renamed from: M */
+    boolean mo894M(ae9 ae9Var);
 
-    /* renamed from: b */
-    public final int f89916b;
-
-    /* renamed from: c */
-    public final int f89917c;
+    /* renamed from: W1 */
+    void mo895W1(ae9 ae9Var);
 
     /* renamed from: d */
-    public final int f89918d;
+    void mo896d(ae9 ae9Var);
 
-    public zd9(int i, int i2, int i3, long j) {
-        this.f89915a = j;
-        this.f89916b = i;
-        this.f89917c = i2;
-        this.f89918d = i3;
-    }
+    /* renamed from: e2 */
+    boolean mo897e2(boolean z);
+
+    /* renamed from: f1 */
+    void mo898f1(CharSequence charSequence);
+
+    /* renamed from: l */
+    boolean mo899l();
+
+    /* renamed from: u */
+    void mo900u(int i, int i2);
+
+    /* renamed from: x0 */
+    boolean mo901x0(ae9 ae9Var);
+
+    /* renamed from: y0 */
+    void mo902y0();
 }

@@ -1,16 +1,28 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.util.ArrayList;
+import java.util.List;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public interface rga {
+public abstract class rga {
     /* renamed from: a */
-    boolean mo4275a();
+    public Object mo1351a(List list) {
+        return null;
+    }
+
+    /* renamed from: b */
+    public List mo1352b() {
+        return new ArrayList();
+    }
+
+    /* renamed from: c */
+    public Object mo1353c() {
+        return null;
+    }
 
     /* renamed from: d */
-    in3 mo4276d();
-
-    void dismiss();
-
-    /* renamed from: f */
-    void mo4277f();
+    public Object mo1354d(List list) {
+        return null;
+    }
 }

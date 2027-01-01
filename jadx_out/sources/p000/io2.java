@@ -1,49 +1,110 @@
 package p000;
 
-import android.graphics.Bitmap;
-import android.graphics.BitmapShader;
 import android.graphics.Canvas;
-import android.graphics.ComposeShader;
-import android.graphics.Matrix;
-import android.graphics.Paint;
-import android.graphics.PorterDuff;
-import android.graphics.Shader;
+import android.graphics.ColorFilter;
+import android.graphics.drawable.Drawable;
+import android.view.View;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class io2 extends fo2 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class io2 extends Drawable {
+
+    /* renamed from: a */
+    public final Drawable f30918a;
+
+    /* renamed from: b */
+    public final Drawable f30919b;
 
     /* renamed from: d */
-    public final w8a f30638d;
+    public int f30921d;
 
     /* renamed from: e */
-    public final w8a f30639e;
+    public int f30922e;
 
-    public io2() {
-        super((byte) 0);
-        Shader.TileMode tileMode = Shader.TileMode.CLAMP;
-        this.f30638d = new w8a(tileMode);
-        this.f30639e = new w8a(tileMode);
+    /* renamed from: c */
+    public final ArrayList f30920c = new ArrayList();
+
+    /* renamed from: f */
+    public boolean f30923f = false;
+
+    /* renamed from: g */
+    public final C1025ln f30924g = new C1025ln(new x92(this, 14), 420, b03.f3708h);
+
+    /* renamed from: h */
+    public int f30925h = xm7.f86684d4;
+
+    public io2(Drawable drawable, Drawable drawable2) {
+        this.f30918a = drawable;
+        this.f30919b = drawable2;
     }
 
-    @Override // p000.ksc
-    /* renamed from: l */
-    public final void mo2878l(Canvas canvas, yrc yrcVar) {
-        Paint paint = (Paint) this.f19234a;
-        boolean m7735f = m7735f(yrcVar.f88140k, yrcVar);
-        Bitmap bitmap = yrcVar.f88137h;
-        w8a w8aVar = this.f30638d;
-        boolean m29378c = m7735f | w8aVar.m29378c(bitmap);
-        Bitmap m31892d = yrcVar.m31892d();
-        w8a w8aVar2 = this.f30639e;
-        boolean m29378c2 = m29378c | w8aVar2.m29378c(m31892d);
-        BitmapShader bitmapShader = w8aVar.f79882d;
-        Matrix matrix = yrcVar.f88132c;
-        bitmapShader.setLocalMatrix(matrix);
-        w8aVar2.f79882d.setLocalMatrix(matrix);
-        if (m29378c2 || paint.getShader() == null) {
-            paint.setShader(new ComposeShader(w8aVar.f79882d, new ComposeShader(w8aVar2.f79882d, ((w8a) this.f19235b).f79882d, PorterDuff.Mode.DST_IN), PorterDuff.Mode.SRC_OVER));
+    /* renamed from: a */
+    public final void m11956a(int i, int i2) {
+        this.f30921d = i;
+        this.f30922e = i2;
+    }
+
+    /* renamed from: b */
+    public final void m11957b(boolean z) {
+        if (this.f30923f == z) {
+            return;
         }
-        m7732c(canvas, yrcVar);
+        this.f30923f = z;
+        ArrayList arrayList = this.f30920c;
+        int size = arrayList.size();
+        int i = 0;
+        while (i < size) {
+            Object obj = arrayList.get(i);
+            i++;
+            ((View) obj).invalidate();
+        }
+        invalidateSelf();
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void draw(Canvas canvas) {
+        float m15743e = this.f30924g.m15743e(this.f30923f);
+        int i = this.f30925h;
+        Drawable drawable = this.f30918a;
+        drawable.setAlpha(i);
+        drawable.setBounds(getBounds());
+        drawable.draw(canvas);
+        if (m15743e > 0.0f) {
+            Drawable drawable2 = this.f30919b;
+            drawable2.setAlpha((int) (this.f30925h * m15743e));
+            drawable2.setBounds(getBounds().left + this.f30921d, getBounds().top + this.f30922e, drawable2.getIntrinsicWidth() + getBounds().left + this.f30921d, drawable2.getIntrinsicHeight() + getBounds().top + this.f30922e);
+            float m8848W1 = AbstractC0361gm.m8848W1(0.5f, 1.0f, m15743e);
+            canvas.save();
+            canvas.scale(m8848W1, m8848W1, drawable2.getBounds().centerX(), drawable2.getBounds().centerY());
+            drawable2.draw(canvas);
+            canvas.restore();
+        }
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final int getIntrinsicHeight() {
+        return this.f30918a.getIntrinsicHeight();
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final int getIntrinsicWidth() {
+        return this.f30918a.getIntrinsicWidth();
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final int getOpacity() {
+        return -2;
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void setAlpha(int i) {
+        this.f30925h = i;
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void setColorFilter(ColorFilter colorFilter) {
+        this.f30918a.setColorFilter(colorFilter);
+        this.f30919b.setColorFilter(colorFilter);
     }
 }

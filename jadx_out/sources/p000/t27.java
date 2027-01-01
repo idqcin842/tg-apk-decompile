@@ -1,39 +1,48 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.content.Context;
+import android.view.MotionEvent;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class t27 implements Runnable {
+public final class t27 extends C1747y7 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f69135a;
+    /* renamed from: e0 */
+    public final /* synthetic */ byte f70974e0;
 
-    /* renamed from: b */
-    public final /* synthetic */ u27 f69136b;
-
-    public /* synthetic */ t27(u27 u27Var, byte b) {
-        this.f69135a = b;
-        this.f69136b = u27Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ t27(Context context, int i, boolean z, boolean z2, s7e s7eVar, byte b) {
+        super(i, s7eVar, context, z, z2);
+        this.f70974e0 = b;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f69135a;
-        u27 u27Var = this.f69136b;
-        switch (b) {
+    @Override // p000.C1747y7
+    /* renamed from: m */
+    public final void mo27438m() {
+        switch (this.f70974e0) {
             case 0:
-                u27Var.f72093W = null;
-                if (cy0.f10488a) {
-                    f84.m7247b("chatItemAnimator enable notifications");
+                setBackground(null);
+                break;
+            default:
+                setBackground(null);
+                break;
+        }
+    }
+
+    @Override // android.view.View
+    public final boolean onTouchEvent(MotionEvent motionEvent) {
+        switch (this.f70974e0) {
+            case 0:
+                if (getVisibility() == 0 && getAlpha() >= 0.5f) {
                     break;
                 }
                 break;
             default:
-                u27Var.f72093W = null;
-                if (cy0.f10488a) {
-                    f84.m7247b("chatItemAnimator enable notifications");
+                if (getVisibility() == 0 && getAlpha() >= 0.5f) {
                     break;
                 }
                 break;
         }
+        return super.onTouchEvent(motionEvent);
     }
 }

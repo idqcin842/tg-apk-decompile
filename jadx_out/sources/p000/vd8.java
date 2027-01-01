@@ -1,62 +1,26 @@
 package p000;
 
-import android.os.Bundle;
-import java.util.ArrayList;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
 public final class vd8 {
 
+    /* renamed from: a */
+    public final byte f78537a;
+
     /* renamed from: b */
-    public static final vd8 f75797b = new ud8().m26508b();
+    public final int f78538b;
 
     /* renamed from: c */
-    public static final String f75798c;
+    public final String f78539c;
 
-    /* renamed from: a */
-    public final wf4 f75799a;
+    /* renamed from: d */
+    public final boolean f78540d;
 
-    static {
-        String str = m8c.f41573a;
-        f75798c = "0";
-    }
-
-    public vd8(wf4 wf4Var) {
-        this.f75799a = wf4Var;
-    }
-
-    /* renamed from: a */
-    public final boolean m27440a(int i) {
-        return this.f75799a.f80422a.get(i);
-    }
-
-    /* renamed from: b */
-    public final Bundle m27441b() {
-        Bundle bundle = new Bundle();
-        ArrayList<Integer> arrayList = new ArrayList<>();
-        int i = 0;
-        while (true) {
-            wf4 wf4Var = this.f75799a;
-            if (i >= wf4Var.f80422a.size()) {
-                bundle.putIntegerArrayList(f75798c, arrayList);
-                return bundle;
-            }
-            arrayList.add(Integer.valueOf(wf4Var.m29503a(i)));
-            i++;
-        }
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (obj instanceof vd8) {
-            return this.f75799a.equals(((vd8) obj).f75799a);
-        }
-        return false;
-    }
-
-    public final int hashCode() {
-        return this.f75799a.hashCode();
+    /* JADX WARN: Multi-variable type inference failed */
+    public vd8(int i, int i2, String str, boolean z) {
+        this.f78537a = i;
+        this.f78538b = i2;
+        this.f78539c = str;
+        this.f78540d = z;
     }
 }

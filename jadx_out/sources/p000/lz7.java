@@ -1,50 +1,50 @@
 package p000;
 
-import android.os.Bundle;
-import android.os.Parcel;
-import android.os.Parcelable;
-import com.google.android.gms.identity.intents.model.UserAddress;
+import android.content.Context;
+import android.os.CancellationSignal;
+import java.util.ArrayList;
+import org.json.JSONObject;
+import org.telegram.tgnet.ConnectionsManager;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class lz7 extends AbstractC0005a4 {
-    public static final Parcelable.Creator<lz7> CREATOR = new i6d(4);
-
+public abstract class lz7 {
     /* renamed from: a */
-    public String f40838a;
+    public static void m16020a(Context context, int i, mwe mweVar) {
+        if (uy0.f76843i) {
+            context.getClass();
+            gh0 gh0Var = new gh0(context, (byte) 1);
+            DialogC1643ve dialogC1643ve = new DialogC1643ve(3, null, context);
+            dialogC1643ve.mo2231r(500L);
+            ConnectionsManager.getInstance(i).sendRequestTyped(new b9d((byte) 12), new ExecutorC0388hc((byte) 0), new f45(dialogC1643ve, mweVar, gh0Var, context, i));
+        }
+    }
 
     /* renamed from: b */
-    public aa1 f40839b;
-
-    /* renamed from: c */
-    public UserAddress f40840c;
-
-    /* renamed from: d */
-    public t08 f40841d;
-
-    /* renamed from: e */
-    public String f40842e;
-
-    /* renamed from: f */
-    public Bundle f40843f;
-
-    /* renamed from: h */
-    public String f40844h;
-
-    /* renamed from: n */
-    public Bundle f40845n;
-
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29782l(parcel, 1, this.f40838a);
-        wse.m29781k(parcel, 2, this.f40839b, i);
-        wse.m29781k(parcel, 3, this.f40840c, i);
-        wse.m29781k(parcel, 4, this.f40841d, i);
-        wse.m29782l(parcel, 5, this.f40842e);
-        wse.m29772b(parcel, 6, this.f40843f);
-        wse.m29782l(parcel, 7, this.f40844h);
-        wse.m29772b(parcel, 8, this.f40845n);
-        wse.m29789s(parcel, m29788r);
+    public static void m16021b(boolean[] zArr, uf6 uf6Var, boolean z, gh0 gh0Var, Context context, int i, Runnable[] runnableArr, iuc iucVar, TLRPC.TL_error tL_error) {
+        if (zArr[0]) {
+            return;
+        }
+        if (tL_error != null) {
+            uf6Var.mo4335a(0L, null, tL_error.text);
+            return;
+        }
+        try {
+            ht4 ht4Var = new ht4(new JSONObject(iucVar.options.data).getJSONObject("publicKey").toString());
+            ArrayList arrayList = new ArrayList();
+            arrayList.add(ht4Var);
+            ct4 ct4Var = new ct4(ej2.m6065k(arrayList), !z);
+            try {
+                CancellationSignal cancellationSignal = new CancellationSignal();
+                gh0Var.m8494d(context, ct4Var, cancellationSignal, context.getMainExecutor(), new jz7(uf6Var, context, i));
+                runnableArr[0] = new he4(cancellationSignal, (byte) 4);
+            } catch (Exception e) {
+                uf6Var.mo4335a(0L, null, e.getMessage());
+            }
+        } catch (Exception e2) {
+            u94.m28732g(e2);
+            uf6Var.mo4335a(0L, null, e2.getMessage());
+        }
     }
 }

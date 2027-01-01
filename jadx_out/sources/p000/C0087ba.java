@@ -3,108 +3,108 @@ package p000;
 import android.net.Uri;
 import java.util.Arrays;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: ba */
 /* loaded from: classes.dex */
 public final class C0087ba {
 
     /* renamed from: h */
-    public static final String f5095h;
+    public static final String f4670h;
 
     /* renamed from: i */
-    public static final String f5096i;
+    public static final String f4671i;
 
     /* renamed from: j */
-    public static final String f5097j;
+    public static final String f4672j;
 
     /* renamed from: k */
-    public static final String f5098k;
+    public static final String f4673k;
 
     /* renamed from: l */
-    public static final String f5099l;
+    public static final String f4674l;
 
     /* renamed from: m */
-    public static final String f5100m;
+    public static final String f4675m;
 
     /* renamed from: n */
-    public static final String f5101n;
+    public static final String f4676n;
 
     /* renamed from: o */
-    public static final String f5102o;
+    public static final String f4677o;
 
     /* renamed from: p */
-    public static final String f5103p;
+    public static final String f4678p;
 
     /* renamed from: q */
-    public static final String f5104q;
+    public static final String f4679q;
 
     /* renamed from: r */
-    public static final String f5105r;
+    public static final String f4680r;
 
     /* renamed from: s */
-    public static final String f5106s;
+    public static final String f4681s;
 
     /* renamed from: a */
-    public final int f5107a;
+    public final int f4682a;
 
     /* renamed from: b */
-    public final Uri[] f5108b;
+    public final Uri[] f4683b;
 
     /* renamed from: c */
-    public final cp6[] f5109c;
+    public final yq6[] f4684c;
 
     /* renamed from: d */
-    public final int[] f5110d;
+    public final int[] f4685d;
 
     /* renamed from: e */
-    public final long[] f5111e;
+    public final long[] f4686e;
 
     /* renamed from: f */
-    public final String[] f5112f;
+    public final String[] f4687f;
 
     /* renamed from: g */
-    public final AbstractC0123ca[] f5113g;
+    public final AbstractC0123ca[] f4688g;
 
     static {
-        String str = m8c.f41573a;
-        f5095h = "0";
-        f5096i = "1";
-        f5097j = "2";
-        f5098k = "3";
-        f5099l = "4";
-        f5100m = "5";
-        f5101n = "6";
-        f5102o = "7";
-        f5103p = "8";
-        f5104q = "9";
-        f5105r = "a";
-        f5106s = "b";
+        String str = jwe.f35409a;
+        f4670h = "0";
+        f4671i = "1";
+        f4672j = "2";
+        f4673k = "3";
+        f4674l = "4";
+        f4675m = "5";
+        f4676n = "6";
+        f4677o = "7";
+        f4678p = "8";
+        f4679q = "9";
+        f4680r = "a";
+        f4681s = "b";
     }
 
-    public C0087ba(int i, int[] iArr, cp6[] cp6VarArr, long[] jArr, String[] strArr, AbstractC0123ca[] abstractC0123caArr) {
+    public C0087ba(int i, int[] iArr, yq6[] yq6VarArr, long[] jArr, String[] strArr, AbstractC0123ca[] abstractC0123caArr) {
         Uri uri;
         int i2 = 0;
-        yqe.m31864f(iArr.length == cp6VarArr.length);
-        yqe.m31864f(iArr.length == abstractC0123caArr.length);
-        this.f5107a = i;
-        this.f5110d = iArr;
-        this.f5109c = cp6VarArr;
-        this.f5111e = jArr;
-        this.f5108b = new Uri[cp6VarArr.length];
+        fhh.m7046f(iArr.length == yq6VarArr.length);
+        fhh.m7046f(iArr.length == abstractC0123caArr.length);
+        this.f4682a = i;
+        this.f4685d = iArr;
+        this.f4684c = yq6VarArr;
+        this.f4686e = jArr;
+        this.f4683b = new Uri[yq6VarArr.length];
         while (true) {
-            Uri[] uriArr = this.f5108b;
+            Uri[] uriArr = this.f4683b;
             if (i2 >= uriArr.length) {
-                this.f5112f = strArr;
-                this.f5113g = abstractC0123caArr;
+                this.f4687f = strArr;
+                this.f4688g = abstractC0123caArr;
                 return;
             }
-            cp6 cp6Var = cp6VarArr[i2];
-            if (cp6Var == null) {
+            yq6 yq6Var = yq6VarArr[i2];
+            if (yq6Var == null) {
                 uri = null;
             } else {
-                xo6 xo6Var = cp6Var.f9882b;
-                xo6Var.getClass();
-                uri = xo6Var.f84481a;
+                tq6 tq6Var = yq6Var.f90664b;
+                tq6Var.getClass();
+                uri = tq6Var.f72959a;
             }
             uriArr[i2] = uri;
             i2++;
@@ -112,11 +112,11 @@ public final class C0087ba {
     }
 
     /* renamed from: a */
-    public final int m2560a(int i) {
+    public final int m2079a(int i) {
         int i2;
         int i3 = i + 1;
         while (true) {
-            int[] iArr = this.f5110d;
+            int[] iArr = this.f4685d;
             if (i3 >= iArr.length || (i2 = iArr[i3]) == 0 || i2 == 1) {
                 break;
             }
@@ -133,10 +133,10 @@ public final class C0087ba {
             return false;
         }
         C0087ba c0087ba = (C0087ba) obj;
-        return this.f5107a == c0087ba.f5107a && Arrays.equals(this.f5109c, c0087ba.f5109c) && Arrays.equals(this.f5110d, c0087ba.f5110d) && Arrays.equals(this.f5111e, c0087ba.f5111e) && Arrays.equals(this.f5112f, c0087ba.f5112f) && Arrays.equals(this.f5113g, c0087ba.f5113g);
+        return this.f4682a == c0087ba.f4682a && Arrays.equals(this.f4684c, c0087ba.f4684c) && Arrays.equals(this.f4685d, c0087ba.f4685d) && Arrays.equals(this.f4686e, c0087ba.f4686e) && Arrays.equals(this.f4687f, c0087ba.f4687f) && Arrays.equals(this.f4688g, c0087ba.f4688g);
     }
 
     public final int hashCode() {
-        return (Arrays.hashCode(this.f5113g) + ((((Arrays.hashCode(this.f5111e) + ((Arrays.hashCode(this.f5110d) + ((Arrays.hashCode(this.f5109c) + (((this.f5107a * 31) - 1) * 961)) * 31)) * 31)) * 29791) + Arrays.hashCode(this.f5112f)) * 31)) * 31;
+        return (Arrays.hashCode(this.f4688g) + ((((Arrays.hashCode(this.f4686e) + ((Arrays.hashCode(this.f4685d) + ((Arrays.hashCode(this.f4684c) + (((this.f4682a * 31) - 1) * 961)) * 31)) * 31)) * 29791) + Arrays.hashCode(this.f4687f)) * 31)) * 31;
     }
 }

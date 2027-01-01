@@ -1,47 +1,40 @@
 package p000;
 
-import java.nio.ByteBuffer;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class uwa extends df2 {
+public final class uwa {
 
-    /* renamed from: h */
-    public static final /* synthetic */ bj4 f74549h;
+    /* renamed from: a */
+    public float f76751a;
 
-    /* renamed from: n */
-    public static final /* synthetic */ bj4 f74550n;
+    /* renamed from: b */
+    public float f76752b;
+
+    /* renamed from: c */
+    public float f76753c;
+
+    /* renamed from: d */
+    public float f76754d;
+
+    /* renamed from: e */
+    public float f76755e;
 
     /* renamed from: f */
-    public long[] f74551f;
+    public long f76756f;
 
-    static {
-        u34 u34Var = new u34(uwa.class, "StaticChunkOffsetBox.java");
-        f74549h = u34Var.m26294e(u34Var.m26293d("getChunkOffsets", "com.coremedia.iso.boxes.StaticChunkOffsetBox", "", "", "[J"));
-        f74550n = u34Var.m26294e(u34Var.m26293d("setChunkOffsets", "com.coremedia.iso.boxes.StaticChunkOffsetBox", "[J", "chunkOffsets", "void"));
-    }
+    /* renamed from: g */
+    public long f76757g;
 
-    @Override // p000.AbstractC0304f2, p000.AbstractC1709x1
-    public final void _parseDetails(ByteBuffer byteBuffer) {
-        m7135f(byteBuffer);
-        int m13513a = jqd.m13513a(uke.m26840g(byteBuffer));
-        this.f74551f = new long[m13513a];
-        for (int i = 0; i < m13513a; i++) {
-            this.f74551f[i] = uke.m26840g(byteBuffer);
-        }
-    }
+    /* renamed from: h */
+    public float f76758h;
 
-    @Override // p000.AbstractC0304f2, p000.AbstractC1709x1
-    public final void getContent(ByteBuffer byteBuffer) {
-        m7138i(byteBuffer);
-        byteBuffer.putInt(this.f74551f.length);
-        for (long j : this.f74551f) {
-            byteBuffer.putInt((int) j);
-        }
-    }
+    /* renamed from: i */
+    public float f76759i;
 
-    @Override // p000.AbstractC1709x1
-    public final long getContentSize() {
-        return (this.f74551f.length << 2) + 8;
+    /* renamed from: j */
+    public final /* synthetic */ vwa f76760j;
+
+    public uwa(vwa vwaVar) {
+        this.f76760j = vwaVar;
     }
 }

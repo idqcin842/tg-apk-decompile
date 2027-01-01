@@ -1,19 +1,19 @@
 package androidx.car.app.model;
 
-import p000.eu9;
-import p000.ht9;
-import p000.sgb;
+import p000.ev9;
+import p000.f4e;
+import p000.iu9;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class SearchTemplate implements sgb {
+public final class SearchTemplate implements f4e {
     private final ActionStrip mActionStrip;
     private final Action mHeaderAction;
     private final String mInitialSearchText;
     private final boolean mIsLoading;
     private final ItemList mItemList;
-    private final ht9 mSearchCallbackDelegate;
+    private final iu9 mSearchCallbackDelegate;
     private final String mSearchHint;
     private final boolean mShowKeyboardByDefault;
 
@@ -55,10 +55,10 @@ public final class SearchTemplate implements sgb {
         return this.mItemList;
     }
 
-    public ht9 getSearchCallbackDelegate() {
-        ht9 ht9Var = this.mSearchCallbackDelegate;
-        Objects.requireNonNull(ht9Var);
-        return ht9Var;
+    public iu9 getSearchCallbackDelegate() {
+        iu9 iu9Var = this.mSearchCallbackDelegate;
+        Objects.requireNonNull(iu9Var);
+        return iu9Var;
     }
 
     public String getSearchHint() {
@@ -81,7 +81,7 @@ public final class SearchTemplate implements sgb {
         return "SearchTemplate";
     }
 
-    public SearchTemplate(eu9 eu9Var) {
+    public SearchTemplate(ev9 ev9Var) {
         throw null;
     }
 }

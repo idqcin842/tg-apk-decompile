@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_messages_messagesSlice_layer215;
-.super Lorg/telegram/tgnet/TLRPC$TL_messages_messagesSlice;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ll1d;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -23,7 +23,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_messages_messagesSlice;-><init>()V
+    invoke-direct {p0}, Ll1d;-><init>()V
 
     .line 2
     .line 3
@@ -45,7 +45,7 @@
     move-result v0
 
     .line 5
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->flags:I
+    iput v0, p0, Lh1d;->flags:I
 
     .line 6
     .line 7
@@ -60,7 +60,7 @@
     move-result v0
 
     .line 12
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->inexact:Z
+    iput-boolean v0, p0, Ll1d;->inexact:Z
 
     .line 13
     .line 14
@@ -72,11 +72,11 @@
     move-result v0
 
     .line 18
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->count:I
+    iput v0, p0, Lh1d;->count:I
 
     .line 19
     .line 20
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->flags:I
+    iget v0, p0, Lh1d;->flags:I
 
     .line 21
     .line 22
@@ -103,12 +103,12 @@
     move-result v0
 
     .line 33
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->next_rate:I
+    iput v0, p0, Lh1d;->next_rate:I
 
     .line 34
     .line 35
     :cond_0
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->flags:I
+    iget v0, p0, Lh1d;->flags:I
 
     .line 36
     .line 37
@@ -135,12 +135,12 @@
     move-result v0
 
     .line 48
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->offset_id_offset:I
+    iput v0, p0, Lh1d;->offset_id_offset:I
 
     .line 49
     .line 50
     :cond_1
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->flags:I
+    iget v0, p0, Lh1d;->flags:I
 
     .line 51
     .line 52
@@ -168,7 +168,7 @@
     move-result v0
 
     .line 64
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$SearchPostsFlood;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$SearchPostsFlood;
+    invoke-static {p1, v0, p2}, Ldbc;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Ldbc;
 
     .line 65
     .line 66
@@ -176,16 +176,16 @@
     move-result-object v0
 
     .line 68
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->search_flood:Lorg/telegram/tgnet/TLRPC$SearchPostsFlood;
+    iput-object v0, p0, Lh1d;->search_flood:Ldbc;
 
     .line 69
     .line 70
     :cond_2
-    new-instance v0, Lrdb;
+    new-instance v0, Lr1e;
 
     .line 71
     .line 72
-    invoke-direct {v0, v1}, Lrdb;-><init>(B)V
+    invoke-direct {v0, v1}, Lr1e;-><init>(B)V
 
     .line 73
     .line 74
@@ -198,19 +198,19 @@
     move-result-object v0
 
     .line 79
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->messages:Ljava/util/ArrayList;
+    iput-object v0, p0, Lh1d;->messages:Ljava/util/ArrayList;
 
     .line 80
     .line 81
-    new-instance v0, Ly6b;
+    new-instance v0, Lwod;
 
     .line 82
     .line 83
-    const/16 v1, 0xe
+    const/16 v1, 0x18
 
     .line 84
     .line 85
-    invoke-direct {v0, v1}, Ly6b;-><init>(B)V
+    invoke-direct {v0, v1}, Lwod;-><init>(B)V
 
     .line 86
     .line 87
@@ -223,31 +223,35 @@
     move-result-object v0
 
     .line 92
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->chats:Ljava/util/ArrayList;
+    iput-object v0, p0, Lh1d;->chats:Ljava/util/ArrayList;
 
     .line 93
     .line 94
-    new-instance v0, Ly6b;
+    new-instance v0, Lwod;
 
     .line 95
     .line 96
-    invoke-direct {v0, v2}, Ly6b;-><init>(B)V
+    const/16 v1, 0x11
 
     .line 97
     .line 98
-    .line 99
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
+    invoke-direct {v0, v1}, Lwod;-><init>(B)V
 
+    .line 99
     .line 100
     .line 101
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
+
     .line 102
+    .line 103
+    .line 104
     move-result-object p1
 
-    .line 103
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->users:Ljava/util/ArrayList;
-
-    .line 104
     .line 105
+    iput-object p1, p0, Lh1d;->users:Ljava/util/ArrayList;
+
+    .line 106
+    .line 107
     return-void
 .end method
 
@@ -265,14 +269,14 @@
     .line 5
     .line 6
     .line 7
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->flags:I
+    iget v0, p0, Lh1d;->flags:I
 
     .line 8
     .line 9
     const/4 v1, 0x2
 
     .line 10
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->inexact:Z
+    iget-boolean v2, p0, Ll1d;->inexact:Z
 
     .line 11
     .line 12
@@ -284,7 +288,7 @@
     move-result v0
 
     .line 16
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->flags:I
+    iput v0, p0, Lh1d;->flags:I
 
     .line 17
     .line 18
@@ -293,7 +297,7 @@
     .line 19
     .line 20
     .line 21
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->count:I
+    iget v0, p0, Lh1d;->count:I
 
     .line 22
     .line 23
@@ -302,7 +306,7 @@
     .line 24
     .line 25
     .line 26
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->flags:I
+    iget v0, p0, Lh1d;->flags:I
 
     .line 27
     .line 28
@@ -321,7 +325,7 @@
 
     .line 34
     .line 35
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->next_rate:I
+    iget v0, p0, Lh1d;->next_rate:I
 
     .line 36
     .line 37
@@ -331,7 +335,7 @@
     .line 39
     .line 40
     :cond_0
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->flags:I
+    iget v0, p0, Lh1d;->flags:I
 
     .line 41
     .line 42
@@ -350,7 +354,7 @@
 
     .line 48
     .line 49
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->offset_id_offset:I
+    iget v0, p0, Lh1d;->offset_id_offset:I
 
     .line 50
     .line 51
@@ -360,7 +364,7 @@
     .line 53
     .line 54
     :cond_1
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->flags:I
+    iget v0, p0, Lh1d;->flags:I
 
     .line 55
     .line 56
@@ -380,17 +384,17 @@
 
     .line 63
     .line 64
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->search_flood:Lorg/telegram/tgnet/TLRPC$SearchPostsFlood;
+    iget-object v0, p0, Lh1d;->search_flood:Ldbc;
 
     .line 65
     .line 66
-    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLRPC$SearchPostsFlood;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    invoke-virtual {v0, p1}, Ldbc;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
     .line 67
     .line 68
     .line 69
     :cond_2
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->messages:Ljava/util/ArrayList;
+    iget-object v0, p0, Lh1d;->messages:Ljava/util/ArrayList;
 
     .line 70
     .line 71
@@ -399,7 +403,7 @@
     .line 72
     .line 73
     .line 74
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->chats:Ljava/util/ArrayList;
+    iget-object v0, p0, Lh1d;->chats:Ljava/util/ArrayList;
 
     .line 75
     .line 76
@@ -408,7 +412,7 @@
     .line 77
     .line 78
     .line 79
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$messages_Messages;->users:Ljava/util/ArrayList;
+    iget-object p0, p0, Lh1d;->users:Ljava/util/ArrayList;
 
     .line 80
     .line 81

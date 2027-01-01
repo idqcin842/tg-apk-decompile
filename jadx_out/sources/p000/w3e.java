@@ -1,22 +1,33 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class w3e implements lo7 {
+public final class w3e extends t3e {
 
-    /* renamed from: a */
-    public static final w3e f79341a = new w3e();
+    /* renamed from: c */
+    public final Runnable f80642c;
 
-    static {
-        eqb.m6874x(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, new yjd(1)), 2)));
+    public w3e(long j, boolean z, Runnable runnable) {
+        super(j, z);
+        this.f80642c = runnable;
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
-        }
-        throw null;
+    @Override // java.lang.Runnable
+    public final void run() {
+        this.f80642c.run();
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("Task[");
+        Runnable runnable = this.f80642c;
+        sb.append(runnable.getClass().getSimpleName());
+        sb.append('@');
+        sb.append(c53.m3159a(runnable));
+        sb.append(", ");
+        sb.append(this.f71117a);
+        sb.append(", ");
+        sb.append(this.f71118b ? "Blocking" : "Non-blocking");
+        sb.append(']');
+        return sb.toString();
     }
 }

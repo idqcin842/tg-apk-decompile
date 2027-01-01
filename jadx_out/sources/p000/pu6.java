@@ -1,42 +1,38 @@
 package p000;
 
-import android.os.Build;
-import android.text.TextUtils;
+import java.util.List;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class pu6 {
 
     /* renamed from: a */
-    public su6 f58029a;
+    public final kn5 f61060a;
 
-    public pu6(String str, int i, int i2) {
-        if (str == null) {
-            rwc.m23952c("package shouldn't be null");
-            throw null;
-        }
-        if (TextUtils.isEmpty(str)) {
-            ix5.m12226k("packageName should be nonempty");
-            throw null;
-        }
-        if (Build.VERSION.SDK_INT >= 28) {
-            this.f58029a = new ru6(str, i, i2);
-        } else {
-            this.f58029a = new su6(str, i, i2);
-        }
+    /* renamed from: b */
+    public final int f61061b;
+
+    /* renamed from: c */
+    public final long f61062c;
+
+    public pu6(List list, int i, long j) {
+        this.f61060a = kn5.m14649q(list);
+        this.f61061b = i;
+        this.f61062c = j;
     }
 
     public final boolean equals(Object obj) {
         if (this == obj) {
             return true;
         }
-        if (obj instanceof pu6) {
-            return this.f58029a.equals(((pu6) obj).f58029a);
+        if (!(obj instanceof pu6)) {
+            return false;
         }
-        return false;
+        pu6 pu6Var = (pu6) obj;
+        return this.f61060a.equals(pu6Var.f61060a) && this.f61061b == pu6Var.f61061b && this.f61062c == pu6Var.f61062c;
     }
 
     public final int hashCode() {
-        return this.f58029a.hashCode();
+        return ydh.m32854b(this.f61062c) + (((this.f61060a.hashCode() * 31) + this.f61061b) * 31);
     }
 }

@@ -1,35 +1,47 @@
 package p000;
 
-import org.telegram.tgnet.TLObject;
+import android.view.View;
 
-/* loaded from: classes.dex */
-public final class fi4 extends ku2 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class fi4 implements Runnable {
 
     /* renamed from: a */
-    public /* synthetic */ Object f18717a;
+    public final /* synthetic */ byte f18404a;
 
     /* renamed from: b */
-    public int f18718b;
+    public final /* synthetic */ hi4 f18405b;
 
-    /* renamed from: c */
-    public final /* synthetic */ gi4 f18719c;
-
-    /* renamed from: d */
-    public Object f18720d;
-
-    /* renamed from: e */
-    public ci4 f18721e;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public fi4(gi4 gi4Var, ju2 ju2Var) {
-        super(ju2Var);
-        this.f18719c = gi4Var;
+    public /* synthetic */ fi4(hi4 hi4Var, byte b) {
+        this.f18404a = b;
+        this.f18405b = hi4Var;
     }
 
-    @Override // p000.cd0
-    public final Object invokeSuspend(Object obj) {
-        this.f18717a = obj;
-        this.f18718b |= TLObject.FLAG_31;
-        return this.f18719c.mo2791i(null, this);
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f18404a;
+        hi4 hi4Var = this.f18405b;
+        switch (b) {
+            case 0:
+                View view = hi4Var.f27194m;
+                if (view.getWindowVisibility() == 0 && view.isShown()) {
+                    gi4 gi4Var = hi4Var.f27200s;
+                    gi4Var.getClass();
+                    System.currentTimeMillis();
+                    gi4Var.f22557c = false;
+                    hi4Var.f27200s.m8556a();
+                    break;
+                }
+                break;
+            default:
+                View view2 = hi4Var.f27194m;
+                if (view2.getWindowVisibility() == 0 && view2.isShown()) {
+                    gi4 gi4Var2 = hi4Var.f27200s;
+                    gi4Var2.f22556b = false;
+                    gi4Var2.m8556a();
+                    break;
+                }
+                break;
+        }
     }
 }

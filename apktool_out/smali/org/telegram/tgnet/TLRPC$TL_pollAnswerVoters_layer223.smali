@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_pollAnswerVoters_layer223;
-.super Lorg/telegram/tgnet/TLRPC$TL_pollAnswerVoters;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Li8c;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -23,7 +23,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_pollAnswerVoters;-><init>()V
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 2
     .line 3
@@ -45,7 +45,7 @@
     move-result v0
 
     .line 5
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$PollAnswerVoters;->flags:I
+    iput v0, p0, Lh8c;->flags:I
 
     .line 6
     .line 7
@@ -60,11 +60,11 @@
     move-result v0
 
     .line 12
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$PollAnswerVoters;->chosen:Z
+    iput-boolean v0, p0, Lh8c;->chosen:Z
 
     .line 13
     .line 14
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$PollAnswerVoters;->flags:I
+    iget v0, p0, Lh8c;->flags:I
 
     .line 15
     .line 16
@@ -79,7 +79,7 @@
     move-result v0
 
     .line 21
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$PollAnswerVoters;->correct:Z
+    iput-boolean v0, p0, Lh8c;->correct:Z
 
     .line 22
     .line 23
@@ -91,7 +91,7 @@
     move-result-object v0
 
     .line 27
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$PollAnswerVoters;->option:[B
+    iput-object v0, p0, Lh8c;->option:[B
 
     .line 28
     .line 29
@@ -103,7 +103,7 @@
     move-result p1
 
     .line 33
-    iput p1, p0, Lorg/telegram/tgnet/TLRPC$PollAnswerVoters;->voters:I
+    iput p1, p0, Lh8c;->voters:I
 
     .line 34
     .line 35
@@ -124,14 +124,14 @@
     .line 5
     .line 6
     .line 7
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$PollAnswerVoters;->flags:I
+    iget v0, p0, Lh8c;->flags:I
 
     .line 8
     .line 9
     const/4 v1, 0x1
 
     .line 10
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$PollAnswerVoters;->chosen:Z
+    iget-boolean v2, p0, Lh8c;->chosen:Z
 
     .line 11
     .line 12
@@ -143,14 +143,14 @@
     move-result v0
 
     .line 16
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$PollAnswerVoters;->flags:I
+    iput v0, p0, Lh8c;->flags:I
 
     .line 17
     .line 18
     const/4 v1, 0x2
 
     .line 19
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$PollAnswerVoters;->correct:Z
+    iget-boolean v2, p0, Lh8c;->correct:Z
 
     .line 20
     .line 21
@@ -162,7 +162,7 @@
     move-result v0
 
     .line 25
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$PollAnswerVoters;->flags:I
+    iput v0, p0, Lh8c;->flags:I
 
     .line 26
     .line 27
@@ -171,7 +171,7 @@
     .line 28
     .line 29
     .line 30
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$PollAnswerVoters;->option:[B
+    iget-object v0, p0, Lh8c;->option:[B
 
     .line 31
     .line 32
@@ -180,7 +180,7 @@
     .line 33
     .line 34
     .line 35
-    iget p0, p0, Lorg/telegram/tgnet/TLRPC$PollAnswerVoters;->voters:I
+    iget p0, p0, Lh8c;->voters:I
 
     .line 36
     .line 37

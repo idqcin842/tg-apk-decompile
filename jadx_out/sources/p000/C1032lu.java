@@ -1,54 +1,36 @@
 package p000;
 
-import org.telegram.p006ui.C1298o;
+import android.animation.ValueAnimator;
+import org.telegram.p006ui.C1290l;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: lu */
 /* loaded from: classes2.dex */
-public final class C1032lu extends yue {
+public final /* synthetic */ class C1032lu implements ValueAnimator.AnimatorUpdateListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f40292a;
+    public final /* synthetic */ byte f41593a;
 
     /* renamed from: b */
-    public final /* synthetic */ C1298o f40293b;
+    public final /* synthetic */ C1290l f41594b;
 
-    public /* synthetic */ C1032lu(C1298o c1298o, byte b) {
-        this.f40292a = b;
-        this.f40293b = c1298o;
+    public /* synthetic */ C1032lu(C1290l c1290l, byte b) {
+        this.f41593a = b;
+        this.f41594b = c1290l;
     }
 
-    @Override // p000.yue
-    /* renamed from: a */
-    public final void mo6524a(boolean z) {
-        byte b = this.f40292a;
-        C1298o c1298o = this.f40293b;
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+        byte b = this.f41593a;
+        C1290l c1290l = this.f41594b;
         switch (b) {
             case 0:
-                if (z) {
-                    c1298o.f54669i0.m1849h(false);
-                    break;
-                }
+                c1290l.m21625V(((Integer) valueAnimator.getAnimatedValue()).intValue());
                 break;
             default:
-                lu0 lu0Var = c1298o.f36703J;
-                if (lu0Var != null) {
-                    lu0Var.f40297C0 = z;
-                    break;
-                }
-                break;
-        }
-    }
-
-    @Override // p000.yue
-    /* renamed from: b */
-    public final void mo15142b() {
-        switch (this.f40292a) {
-            case 0:
-                if (AbstractC1097nl.m16609E3()) {
-                    new a01(this.f40293b.f54668h0, null).m47i(s76.m24195M0(2131743722, null)).mo22340j();
-                    break;
-                }
+                float floatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                c1290l.f56532d1 = floatValue;
+                c1290l.f56551u0.setTranslationY(((1.0f - floatValue) * AbstractC0361gm.m8796M(51.0f)) + c1290l.f56550t0);
                 break;
         }
     }

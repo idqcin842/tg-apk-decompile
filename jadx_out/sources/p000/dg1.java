@@ -1,58 +1,49 @@
 package p000;
 
-import android.app.Activity;
-import android.widget.FrameLayout;
+import org.telegram.p006ui.TwoStepVerificationActivity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class dg1 extends FrameLayout {
+public final /* synthetic */ class dg1 implements Runnable {
 
     /* renamed from: a */
-    public final u5c f12534a;
+    public final /* synthetic */ byte f12032a;
 
     /* renamed from: b */
-    public final ckb f12535b;
+    public final /* synthetic */ vg1 f12033b;
 
     /* renamed from: c */
-    public final int f12536c;
+    public final /* synthetic */ rya f12034c;
 
     /* renamed from: d */
-    public final int f12537d;
+    public final /* synthetic */ TwoStepVerificationActivity f12035d;
 
-    /* renamed from: e */
-    public final RunnableC0942je f12538e;
-
-    /* renamed from: f */
-    public final /* synthetic */ fg1 f12539f;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public dg1(fg1 fg1Var, Activity activity, int i, int i2, int i3, RunnableC0942je runnableC0942je, ckb ckbVar) {
-        super(activity);
-        this.f12539f = fg1Var;
-        this.f12537d = i;
-        this.f12536c = i2;
-        this.f12535b = ckbVar;
-        this.f12538e = runnableC0942je;
-        u5c u5cVar = new u5c(activity, i2, i3, true, new C0112c(this, (byte) 25), new za1((Object) this, (byte) 2), null, ckbVar);
-        this.f12534a = u5cVar;
-        setClipChildren(false);
-        setClipToPadding(false);
-        u5cVar.setClipToPadding(false);
-        u5cVar.mo10134z1(AbstractC1097nl.m16645M(12.0f), AbstractC1097nl.m16645M(16.0f), false);
-        u5cVar.f72326h3.f56200r = false;
-        u5cVar.setCaptureSectionsDecoratorAllowed(true);
-        u5cVar.setOverScrollMode(0);
-        addView(u5cVar, ame.m1236c(-1.0f, -1));
-        u5cVar.setOnScrollListener(new cg1(this, runnableC0942je, (byte) 0));
-        wu4 wu4Var = fg1Var.f18432x.f34090d1;
-        if (wu4Var != null) {
-            wu4Var.m29806b(u5cVar);
-        }
+    public /* synthetic */ dg1(vg1 vg1Var, rya ryaVar, TwoStepVerificationActivity twoStepVerificationActivity, byte b) {
+        this.f12032a = b;
+        this.f12033b = vg1Var;
+        this.f12034c = ryaVar;
+        this.f12035d = twoStepVerificationActivity;
     }
 
-    @Override // android.view.ViewGroup, android.view.View
-    public final void onAttachedToWindow() {
-        super.onAttachedToWindow();
-        this.f12534a.f72326h3.mo21494O(false);
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f12032a;
+        TwoStepVerificationActivity twoStepVerificationActivity = this.f12035d;
+        rya ryaVar = this.f12034c;
+        vg1 vg1Var = this.f12033b;
+        switch (b) {
+            case 0:
+                vg1Var.f78820D0.setLoading(false);
+                ryaVar.presentFragment(twoStepVerificationActivity);
+                break;
+            case 1:
+                vg1Var.f78826J0.setLoading(false);
+                ryaVar.presentFragment(twoStepVerificationActivity);
+                break;
+            default:
+                vg1Var.f78826J0.setLoading(false);
+                ryaVar.presentFragment(twoStepVerificationActivity);
+                break;
+        }
     }
 }

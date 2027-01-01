@@ -1,21 +1,37 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.util.Iterator;
+import java.util.Map;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class tme {
+public abstract class tme implements Iterator {
 
     /* renamed from: a */
-    public final zwe f70879a;
+    public final Iterator f72730a;
 
-    /* renamed from: b */
-    public final ime f70880b;
+    public tme(Iterator it) {
+        it.getClass();
+        this.f72730a = it;
+    }
 
-    /* renamed from: c */
-    public final lle f70881c;
+    /* renamed from: a */
+    public Object mo24452a(Object obj) {
+        return ((Map.Entry) obj).getValue();
+    }
 
-    public /* synthetic */ tme(nfe nfeVar) {
-        this.f70879a = (zwe) nfeVar.f45592a;
-        this.f70880b = (ime) nfeVar.f45593b;
-        this.f70881c = (lle) nfeVar.f45594c;
+    @Override // java.util.Iterator
+    public final boolean hasNext() {
+        return this.f72730a.hasNext();
+    }
+
+    @Override // java.util.Iterator
+    public final Object next() {
+        return mo24452a(this.f72730a.next());
+    }
+
+    @Override // java.util.Iterator
+    public final void remove() {
+        this.f72730a.remove();
     }
 }

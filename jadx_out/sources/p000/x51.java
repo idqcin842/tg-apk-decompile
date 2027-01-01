@@ -1,44 +1,50 @@
 package p000;
 
-import android.content.Context;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.p006ui.Components.FragmentContextView;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class x51 extends FragmentContextView {
+public final class x51 {
 
-    /* renamed from: X0 */
-    public final /* synthetic */ byte f82578X0 = 0;
+    /* renamed from: a */
+    public h27 f84877a;
 
-    /* renamed from: Y0 */
-    public final /* synthetic */ AbstractC1227e f82579Y0;
+    /* renamed from: b */
+    public ArrayList f84878b;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public x51(wvb wvbVar, Context context, wvb wvbVar2) {
-        super(context, wvbVar2, null, false, null);
-        this.f82579Y0 = wvbVar;
-    }
+    /* renamed from: c */
+    public int f84879c;
 
-    @Override // org.telegram.p006ui.Components.FragmentContextView, android.view.View
-    public final void setVisibility(int i) {
-        byte b = this.f82578X0;
-        AbstractC1227e abstractC1227e = this.f82579Y0;
-        switch (b) {
-            case 0:
-                h61 h61Var = (h61) abstractC1227e;
-                h61Var.f26104I.m27647j(h61Var.f26105J, i == 0, true);
-                break;
-            default:
-                wvb wvbVar = (wvb) abstractC1227e;
-                wvbVar.f81679V0.m27647j(wvbVar.f81649G0, i == 0, true);
-                break;
-        }
-    }
+    /* renamed from: f */
+    public boolean f84882f;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public x51(h61 h61Var, Context context, h61 h61Var2, v51 v51Var, ckb ckbVar) {
-        super(context, h61Var2, v51Var, false, ckbVar);
-        this.f82579Y0 = h61Var;
-    }
+    /* renamed from: h */
+    public int f84884h;
+
+    /* renamed from: i */
+    public float f84885i;
+
+    /* renamed from: j */
+    public float f84886j;
+
+    /* renamed from: k */
+    public float f84887k;
+
+    /* renamed from: l */
+    public float f84888l;
+
+    /* renamed from: m */
+    public float f84889m;
+
+    /* renamed from: n */
+    public float f84890n;
+
+    /* renamed from: d */
+    public float f84880d = 1.0f;
+
+    /* renamed from: e */
+    public float f84881e = 1.0f;
+
+    /* renamed from: g */
+    public boolean f84883g = true;
 }

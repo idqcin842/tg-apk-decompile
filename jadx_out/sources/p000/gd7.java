@@ -1,79 +1,43 @@
 package p000;
 
-import java.util.concurrent.Delayed;
-import java.util.concurrent.Executor;
-import java.util.concurrent.Future;
-import java.util.concurrent.ScheduledFuture;
-import java.util.concurrent.TimeUnit;
+import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class gd7 extends wge implements ScheduledFuture, a46, Future {
+public final class gd7 {
+
+    /* renamed from: a */
+    public long f22063a;
 
     /* renamed from: b */
-    public final AbstractC1524s2 f22152b;
+    public long f22064b;
 
-    /* renamed from: c */
-    public final ScheduledFuture f22153c;
-
-    public gd7(AbstractC1524s2 abstractC1524s2, ScheduledFuture scheduledFuture) {
-        this.f22152b = abstractC1524s2;
-        this.f22153c = scheduledFuture;
-    }
-
-    @Override // p000.a46
     /* renamed from: a */
-    public final void mo382a(Runnable runnable, Executor executor) {
-        this.f22152b.mo382a(runnable, executor);
+    public static gd7 m8344a(long j, long j2) {
+        gd7 gd7Var = new gd7();
+        gd7Var.f22063a = j;
+        gd7Var.f22064b = j2;
+        return gd7Var;
     }
 
-    @Override // p000.wge
-    /* renamed from: c */
-    public final Object mo6210c() {
-        return this.f22152b;
-    }
-
-    @Override // java.util.concurrent.Future
-    public final boolean cancel(boolean z) {
-        boolean m8909d = m8909d(z);
-        if (m8909d) {
-            this.f22153c.cancel(z);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        return m8909d;
+        if (obj != null && gd7.class == obj.getClass()) {
+            gd7 gd7Var = (gd7) obj;
+            if (this.f22063a == gd7Var.f22063a && this.f22064b == gd7Var.f22064b) {
+                return true;
+            }
+        }
+        return false;
     }
 
-    @Override // java.lang.Comparable
-    public final int compareTo(Delayed delayed) {
-        return this.f22153c.compareTo(delayed);
+    public final int hashCode() {
+        return Objects.hash(Long.valueOf(this.f22063a), Long.valueOf(this.f22064b));
     }
 
-    /* renamed from: d */
-    public final boolean m8909d(boolean z) {
-        return this.f22152b.cancel(z);
-    }
-
-    @Override // java.util.concurrent.Future
-    public final Object get() {
-        return this.f22152b.get();
-    }
-
-    @Override // java.util.concurrent.Delayed
-    public final long getDelay(TimeUnit timeUnit) {
-        return this.f22153c.getDelay(timeUnit);
-    }
-
-    @Override // java.util.concurrent.Future
-    public final boolean isCancelled() {
-        return this.f22152b.isCancelled();
-    }
-
-    @Override // java.util.concurrent.Future
-    public final boolean isDone() {
-        return this.f22152b.isDone();
-    }
-
-    @Override // java.util.concurrent.Future
-    public final Object get(long j, TimeUnit timeUnit) {
-        return this.f22152b.get(j, timeUnit);
+    public final String toString() {
+        return "TopicKey{dialogId=" + this.f22063a + ", topicId=" + this.f22064b + '}';
     }
 }

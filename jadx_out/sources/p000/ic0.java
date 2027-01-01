@@ -1,26 +1,44 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
+import java.util.regex.Pattern;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class ic0 extends AbstractC0005a4 {
-    public static final Parcelable.Creator<ic0> CREATOR = new fie((byte) 21);
+public final class ic0 extends to5 {
 
-    /* renamed from: a */
-    public int f29642a;
+    /* renamed from: e */
+    public static final Pattern f29838e = mj6.f44099m;
 
+    @Override // p000.to5
     /* renamed from: b */
-    public String f29643b;
+    public final ih6 mo783b() {
+        int i = this.f72833d + 1;
+        this.f72833d = i;
+        mj6 mj6Var = this.f72830a;
+        mj6Var.f44107g = i;
+        if (mj6Var.m16720d() == '\n') {
+            cz3 cz3Var = new cz3((byte) 1);
+            this.f72833d++;
+            return cz3Var;
+        }
+        if (this.f72833d < this.f72832c.length()) {
+            String str = this.f72832c;
+            int i2 = this.f72833d;
+            if (f29838e.matcher(str.substring(i2, i2 + 1)).matches()) {
+                String str2 = this.f72832c;
+                int i3 = this.f72833d;
+                this.f72830a.getClass();
+                n4e n4eVar = new n4e(str2.substring(i3, i3 + 1));
+                this.f72833d++;
+                return n4eVar;
+            }
+        }
+        return m28039e("\\");
+    }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        int i2 = this.f29642a;
-        wse.m29787q(parcel, 2, 4);
-        parcel.writeInt(i2);
-        wse.m29782l(parcel, 3, this.f29643b);
-        wse.m29789s(parcel, m29788r);
+    @Override // p000.to5
+    /* renamed from: c */
+    public final char mo784c() {
+        return '\\';
     }
 }

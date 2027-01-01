@@ -4,35 +4,35 @@ import java.util.ArrayList;
 import java.util.List;
 import p003j$.util.DesugarCollections;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: ea */
 /* loaded from: classes.dex */
 public final class C0275ea {
 
     /* renamed from: a */
-    public final long f14982a;
+    public final long f14737a;
 
     /* renamed from: b */
-    public final int f14983b;
+    public final int f14738b;
 
     /* renamed from: c */
-    public final List f14984c;
+    public final List f14739c;
 
     /* renamed from: d */
-    public final List f14985d;
+    public final List f14740d;
 
     /* renamed from: e */
-    public final List f14986e;
+    public final List f14741e;
 
     /* renamed from: f */
-    public final List f14987f;
+    public final List f14742f;
 
     public C0275ea(long j, int i, ArrayList arrayList, List list, List list2, List list3) {
-        this.f14982a = j;
-        this.f14983b = i;
-        this.f14984c = DesugarCollections.unmodifiableList(arrayList);
-        this.f14985d = DesugarCollections.unmodifiableList(list);
-        this.f14986e = DesugarCollections.unmodifiableList(list2);
-        this.f14987f = DesugarCollections.unmodifiableList(list3);
+        this.f14737a = j;
+        this.f14738b = i;
+        this.f14739c = DesugarCollections.unmodifiableList(arrayList);
+        this.f14740d = DesugarCollections.unmodifiableList(list);
+        this.f14741e = DesugarCollections.unmodifiableList(list2);
+        this.f14742f = DesugarCollections.unmodifiableList(list3);
     }
 }

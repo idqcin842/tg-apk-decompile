@@ -1,32 +1,20 @@
 package p000;
 
-import java.util.List;
-import p003j$.util.DesugarCollections;
+import android.view.ViewGroup;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class mla extends kla {
+public abstract class mla {
 
     /* renamed from: a */
-    public final long f42739a;
+    public boolean f44400a;
+
+    /* renamed from: a */
+    public abstract void m16899a(ViewGroup viewGroup);
 
     /* renamed from: b */
-    public final long f42740b;
+    public abstract void m16900b(qb0 qb0Var, ViewGroup viewGroup);
 
     /* renamed from: c */
-    public final List f42741c;
-
-    public mla(long j, long j2, List list) {
-        this.f42739a = j;
-        this.f42740b = j2;
-        this.f42741c = DesugarCollections.unmodifiableList(list);
-    }
-
-    @Override // p000.kla
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("SCTE-35 SpliceInsertCommand { programSplicePts=");
-        sb.append(this.f42739a);
-        sb.append(", programSplicePlaybackPositionUs= ");
-        return ws6.m29758p(sb, this.f42740b, " }");
-    }
+    public abstract void m16901c(ViewGroup viewGroup);
 }

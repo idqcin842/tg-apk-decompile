@@ -1,66 +1,116 @@
 package p000;
 
-import java.nio.charset.Charset;
-import java.util.Arrays;
-import java.util.HashSet;
-import java.util.Set;
-import p003j$.util.DesugarCollections;
+import android.content.Context;
+import android.graphics.Path;
+import android.graphics.RectF;
+import android.text.Layout;
+import android.text.SpannableString;
+import android.text.SpannableStringBuilder;
+import android.text.Spanned;
+import android.text.TextUtils;
+import android.view.MotionEvent;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class o21 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public class o21 extends c56 {
 
-    /* renamed from: c */
-    public static final String f47562c;
+    /* renamed from: P */
+    private final Path f49098P;
 
-    /* renamed from: d */
-    public static final Set f47563d;
+    /* renamed from: Q */
+    public final RectF f49099Q;
 
-    /* renamed from: e */
-    public static final o21 f47564e;
+    /* renamed from: R */
+    public p21 f49100R;
 
-    /* renamed from: f */
-    public static final o21 f47565f;
+    /* renamed from: S */
+    public p21 f49101S;
 
-    /* renamed from: a */
-    public final String f47566a;
-
-    /* renamed from: b */
-    public final String f47567b;
-
-    static {
-        String m5952a = due.m5952a("hts/frbslgiggolai.o/0clgbthfra=snpoo", "tp:/ieaeogn.ogepscmvc/o/ac?omtjo_rt3");
-        f47562c = m5952a;
-        String m5952a2 = due.m5952a("hts/frbslgigp.ogepscmv/ieo/eaybtho", "tp:/ieaeogn-agolai.o/1frlglgc/aclg");
-        String m5952a3 = due.m5952a("AzSCki82AwsLzKd5O8zo", "IayckHiZRO1EFl1aGoK");
-        f47563d = DesugarCollections.unmodifiableSet(new HashSet(Arrays.asList(new wy3("proto"), new wy3("json"))));
-        f47564e = new o21(m5952a, null);
-        f47565f = new o21(m5952a2, m5952a3);
+    public o21(Context context) {
+        super(context, null);
+        this.f49098P = new Path();
+        this.f49099Q = new RectF();
     }
 
-    public o21(String str, String str2) {
-        this.f47566a = str;
-        this.f47567b = str2;
+    @Override // android.widget.TextView, android.view.View
+    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
+        super.onLayout(z, i, i2, i3, i4);
+        if (this.f49101S == null || getMeasuredWidth() <= 0) {
+            return;
+        }
+        SpannableString spannableString = new SpannableString(" btn");
+        spannableString.setSpan(this.f49101S, 1, spannableString.length(), 33);
+        SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder(TextUtils.ellipsize(getText(), getPaint(), (((getMeasuredWidth() - getPaddingLeft()) - getPaddingRight()) - this.f49101S.m22293a()) - AbstractC0361gm.m8796M(4.0f), TextUtils.TruncateAt.END));
+        spannableStringBuilder.append((CharSequence) spannableString);
+        setText(spannableStringBuilder);
+        this.f49101S = null;
     }
 
-    /* renamed from: a */
-    public static o21 m17171a(byte[] bArr) {
-        String str = new String(bArr, Charset.forName("UTF-8"));
-        if (!str.startsWith("1$")) {
-            ix5.m12226k("Version marker missing from extras");
-            return null;
+    @Override // p000.c56, android.widget.TextView, android.view.View
+    public final boolean onTouchEvent(MotionEvent motionEvent) {
+        p21 p21Var;
+        Runnable runnable;
+        p21 p21Var2;
+        Layout layout;
+        int action = motionEvent.getAction();
+        float x = motionEvent.getX() - getPaddingLeft();
+        int y = ((int) motionEvent.getY()) - getPaddingTop();
+        if ((getText() instanceof Spanned) && (layout = getLayout()) != null && y >= 0 && y < layout.getHeight()) {
+            int lineForVertical = layout.getLineForVertical(y);
+            Spanned spanned = (Spanned) getText();
+            p21[] p21VarArr = (p21[]) spanned.getSpans(layout.getLineStart(lineForVertical), layout.getLineEnd(lineForVertical), p21.class);
+            for (int i = 0; i < p21VarArr.length; i++) {
+                p21Var = p21VarArr[i];
+                layout.getSelectionPath(spanned.getSpanStart(p21Var), spanned.getSpanEnd(p21Var), this.f49098P);
+                Path path = this.f49098P;
+                RectF rectF = this.f49099Q;
+                path.computeBounds(rectF, true);
+                if (rectF.contains(x, y)) {
+                    break;
+                }
+            }
         }
-        String[] split = str.substring(2).split("\\Q\\\\E", 2);
-        if (split.length != 2) {
-            ix5.m12226k("Extra is not a valid encoded LegacyFlgDestination");
-            return null;
+        p21Var = null;
+        if (action == 0) {
+            this.f49100R = p21Var;
+            if (p21Var != null) {
+                i21 i21Var = p21Var.f57761e;
+                if (i21Var == null) {
+                    i21Var = new i21(this);
+                    p21Var.f57761e = i21Var;
+                }
+                i21Var.m11359c(true);
+                return true;
+            }
+        } else if (action == 1 || action == 3) {
+            p21 p21Var3 = this.f49100R;
+            if (p21Var3 != null) {
+                i21 i21Var2 = p21Var3.f57761e;
+                if (i21Var2 == null) {
+                    i21Var2 = new i21(this);
+                    p21Var3.f57761e = i21Var2;
+                }
+                i21Var2.m11359c(false);
+                if (action == 1 && (runnable = this.f49100R.f57760d) != null) {
+                    runnable.run();
+                }
+            }
+            this.f49100R = null;
+        } else if (action == 2 && (p21Var2 = this.f49100R) != null && p21Var2 != p21Var) {
+            i21 i21Var3 = p21Var2.f57761e;
+            if (i21Var3 == null) {
+                i21Var3 = new i21(this);
+                p21Var2.f57761e = i21Var3;
+            }
+            i21Var3.m11359c(false);
+            this.f49100R = null;
         }
-        String str2 = split[0];
-        if (str2.isEmpty()) {
-            ix5.m12226k("Missing endpoint in CCTDestination extras");
-            return null;
-        }
-        String str3 = split[1];
-        return new o21(str2, str3.isEmpty() ? null : str3);
+        return this.f49100R != null || super.onTouchEvent(motionEvent);
+    }
+
+    public o21(Context context, s7e s7eVar) {
+        super(context, s7eVar);
+        this.f49098P = new Path();
+        this.f49099Q = new RectF();
     }
 }

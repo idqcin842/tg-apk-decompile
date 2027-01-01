@@ -1,43 +1,41 @@
-.class public final Laa8;
-.super Lgh6;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Laa8;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
 
 
-# instance fields
-.field public final synthetic L:Lorg/telegram/ui/PhotoViewer;
-
-
-# direct methods
-.method public constructor <init>(Lorg/telegram/ui/PhotoViewer;Landroid/content/Context;ILandroid/graphics/Bitmap;Landroid/graphics/Bitmap;ILck6;)V
+# virtual methods
+.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Laa8;->L:Lorg/telegram/ui/PhotoViewer;
+    sget-object p0, Lorg/telegram/ui/PhotoViewer;->i9:[Landroid/graphics/drawable/Drawable;
 
     .line 2
     .line 3
-    move-object p1, p2
+    sget-object p0, Lj01;->x:Lj01;
 
     .line 4
-    move p2, p3
-
     .line 5
-    move-object p3, p4
+    if-eqz p0, :cond_0
 
     .line 6
-    move-object p4, p5
-
     .line 7
-    move p5, p6
+    iget-object p0, p0, Lj01;->e:Loz0;
 
     .line 8
-    move-object p6, p7
-
     .line 9
-    invoke-direct/range {p0 .. p6}, Lgh6;-><init>(Landroid/content/Context;ILandroid/graphics/Bitmap;Landroid/graphics/Bitmap;ILck6;)V
+    if-eqz p0, :cond_0
 
     .line 10
     .line 11
+    invoke-virtual {p0}, Loz0;->updatePosition()V
+
     .line 12
+    .line 13
+    .line 14
+    :cond_0
     return-void
 .end method

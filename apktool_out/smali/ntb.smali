@@ -1,362 +1,290 @@
 .class public final Lntb;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lp53;
+.super Lctb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public a:Landroidx/appcompat/widget/Toolbar;
+.field private flags:I
 
-.field public b:I
+.field public message:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
 
-.field public c:Landroid/view/View;
+.field public show_name:Z
 
-.field public d:Landroid/graphics/drawable/Drawable;
+.field public slug:Ljava/lang/String;
 
-.field public e:Landroid/graphics/drawable/Drawable;
+.field public to_id:Lgub;
 
-.field public f:Landroid/graphics/drawable/Drawable;
-
-.field public g:Z
-
-.field public h:Ljava/lang/CharSequence;
-
-.field public i:Ljava/lang/CharSequence;
-
-.field public j:Ljava/lang/CharSequence;
-
-.field public k:Landroid/view/Window$Callback;
-
-.field public l:Z
-
-.field public m:Lb9;
-
-.field public n:I
-
-.field public o:Landroid/graphics/drawable/Drawable;
+.field public ton:Z
 
 
 # virtual methods
-.method public final a(I)V
-    .locals 4
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    iget-object v0, p0, Lntb;->a:Landroidx/appcompat/widget/Toolbar;
+    const-string p0, "inputInvoiceStarGiftResale"
 
     .line 2
     .line 3
-    iget v1, p0, Lntb;->b:I
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 2
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 2
+    .line 3
     .line 4
+    move-result v0
+
     .line 5
-    xor-int/2addr v1, p1
+    iput v0, p0, Lntb;->flags:I
 
     .line 6
-    iput p1, p0, Lntb;->b:I
-
     .line 7
+    const/4 v1, 0x1
+
     .line 8
-    if-eqz v1, :cond_8
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 9
     .line 10
-    and-int/lit8 v2, v1, 0x4
-
     .line 11
+    move-result v0
+
     .line 12
-    const/4 v3, 0x0
+    iput-boolean v0, p0, Lntb;->ton:Z
 
     .line 13
-    if-eqz v2, :cond_3
-
     .line 14
-    .line 15
-    and-int/lit8 v2, p1, 0x4
+    iget v0, p0, Lntb;->flags:I
 
+    .line 15
     .line 16
+    const/4 v1, 0x4
+
     .line 17
-    if-eqz v2, :cond_0
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 18
     .line 19
-    invoke-virtual {p0}, Lntb;->b()V
-
     .line 20
+    move-result v0
+
     .line 21
+    iput-boolean v0, p0, Lntb;->show_name:Z
+
     .line 22
-    :cond_0
-    iget v2, p0, Lntb;->b:I
-
     .line 23
-    .line 24
-    and-int/lit8 v2, v2, 0x4
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
 
+    .line 24
     .line 25
     .line 26
-    if-eqz v2, :cond_2
+    move-result-object v0
 
     .line 27
+    iput-object v0, p0, Lntb;->slug:Ljava/lang/String;
+
     .line 28
-    iget-object v2, p0, Lntb;->f:Landroid/graphics/drawable/Drawable;
-
     .line 29
-    .line 30
-    if-nez v2, :cond_1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
+    .line 30
     .line 31
     .line 32
-    iget-object v2, p0, Lntb;->o:Landroid/graphics/drawable/Drawable;
+    move-result v0
 
     .line 33
-    .line 34
-    :cond_1
-    invoke-virtual {v0, v2}, Landroidx/appcompat/widget/Toolbar;->setNavigationIcon(Landroid/graphics/drawable/Drawable;)V
+    invoke-static {p1, v0, p2}, Lgub;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lgub;
 
+    .line 34
     .line 35
     .line 36
+    move-result-object v0
+
     .line 37
-    goto :goto_0
+    iput-object v0, p0, Lntb;->to_id:Lgub;
 
     .line 38
-    :cond_2
-    invoke-virtual {v0, v3}, Landroidx/appcompat/widget/Toolbar;->setNavigationIcon(Landroid/graphics/drawable/Drawable;)V
-
     .line 39
+    iget v0, p0, Lntb;->flags:I
+
     .line 40
     .line 41
-    :cond_3
-    :goto_0
-    and-int/lit8 v2, v1, 0x3
+    const/4 v1, 0x2
 
     .line 42
-    .line 43
-    if-eqz v2, :cond_4
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
+    .line 43
     .line 44
     .line 45
-    invoke-virtual {p0}, Lntb;->c()V
+    move-result v0
 
     .line 46
+    if-eqz v0, :cond_0
+
     .line 47
     .line 48
-    :cond_4
-    and-int/lit8 v2, v1, 0x8
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 49
     .line 50
-    if-eqz v2, :cond_6
-
     .line 51
+    move-result v0
+
     .line 52
-    and-int/lit8 v2, p1, 0x8
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
 
     .line 53
     .line 54
-    if-eqz v2, :cond_5
-
     .line 55
+    move-result-object p1
+
     .line 56
-    iget-object v2, p0, Lntb;->h:Ljava/lang/CharSequence;
+    iput-object p1, p0, Lntb;->message:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
 
     .line 57
     .line 58
-    invoke-virtual {v0, v2}, Landroidx/appcompat/widget/Toolbar;->setTitle(Ljava/lang/CharSequence;)V
+    :cond_0
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 4
+
+    .line 1
+    const v0, -0x164f39a8
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget v0, p0, Lntb;->flags:I
+
+    .line 8
+    .line 9
+    iget-boolean v1, p0, Lntb;->ton:Z
+
+    .line 10
+    .line 11
+    const/4 v2, 0x1
+
+    .line 12
+    invoke-static {v0, v2, v1}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
+
+    .line 16
+    iput v0, p0, Lntb;->flags:I
+
+    .line 17
+    .line 18
+    const/4 v1, 0x4
+
+    .line 19
+    iget-boolean v3, p0, Lntb;->show_name:Z
+
+    .line 20
+    .line 21
+    invoke-static {v0, v1, v3}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+
+    .line 22
+    .line 23
+    .line 24
+    move-result v0
+
+    .line 25
+    iput v0, p0, Lntb;->flags:I
+
+    .line 26
+    .line 27
+    iget-object v1, p0, Lntb;->message:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
+
+    .line 28
+    .line 29
+    if-nez v1, :cond_0
+
+    .line 30
+    .line 31
+    const/4 v2, 0x0
+
+    .line 32
+    :cond_0
+    const/4 v1, 0x2
+
+    .line 33
+    invoke-static {v0, v1, v2}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+
+    .line 34
+    .line 35
+    .line 36
+    move-result v0
+
+    .line 37
+    iput v0, p0, Lntb;->flags:I
+
+    .line 38
+    .line 39
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 40
+    .line 41
+    .line 42
+    iget-object v0, p0, Lntb;->slug:Ljava/lang/String;
+
+    .line 43
+    .line 44
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
+
+    .line 45
+    .line 46
+    .line 47
+    iget-object v0, p0, Lntb;->to_id:Lgub;
+
+    .line 48
+    .line 49
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 50
+    .line 51
+    .line 52
+    iget v0, p0, Lntb;->flags:I
+
+    .line 53
+    .line 54
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 55
+    .line 56
+    .line 57
+    move-result v0
+
+    .line 58
+    if-eqz v0, :cond_1
 
     .line 59
     .line 60
+    iget-object p0, p0, Lntb;->message:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
+
     .line 61
-    iget-object v2, p0, Lntb;->i:Ljava/lang/CharSequence;
-
     .line 62
-    .line 63
-    invoke-virtual {v0, v2}, Landroidx/appcompat/widget/Toolbar;->setSubtitle(Ljava/lang/CharSequence;)V
+    invoke-virtual {p0, p1}, Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
+    .line 63
     .line 64
     .line 65
-    .line 66
-    goto :goto_1
-
-    .line 67
-    :cond_5
-    invoke-virtual {v0, v3}, Landroidx/appcompat/widget/Toolbar;->setTitle(Ljava/lang/CharSequence;)V
-
-    .line 68
-    .line 69
-    .line 70
-    invoke-virtual {v0, v3}, Landroidx/appcompat/widget/Toolbar;->setSubtitle(Ljava/lang/CharSequence;)V
-
-    .line 71
-    .line 72
-    .line 73
-    :cond_6
-    :goto_1
-    and-int/lit8 v1, v1, 0x10
-
-    .line 74
-    .line 75
-    if-eqz v1, :cond_8
-
-    .line 76
-    .line 77
-    iget-object p0, p0, Lntb;->c:Landroid/view/View;
-
-    .line 78
-    .line 79
-    if-eqz p0, :cond_8
-
-    .line 80
-    .line 81
-    and-int/lit8 p1, p1, 0x10
-
-    .line 82
-    .line 83
-    if-eqz p1, :cond_7
-
-    .line 84
-    .line 85
-    invoke-virtual {v0, p0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
-
-    .line 86
-    .line 87
-    .line 88
-    return-void
-
-    .line 89
-    :cond_7
-    invoke-virtual {v0, p0}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
-
-    .line 90
-    .line 91
-    .line 92
-    :cond_8
-    return-void
-.end method
-
-.method public final b()V
-    .locals 2
-
-    .line 1
-    iget v0, p0, Lntb;->b:I
-
-    .line 2
-    .line 3
-    and-int/lit8 v0, v0, 0x4
-
-    .line 4
-    .line 5
-    if-eqz v0, :cond_1
-
-    .line 6
-    .line 7
-    iget-object v0, p0, Lntb;->j:Ljava/lang/CharSequence;
-
-    .line 8
-    .line 9
-    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    .line 10
-    .line 11
-    .line 12
-    move-result v0
-
-    .line 13
-    iget-object v1, p0, Lntb;->a:Landroidx/appcompat/widget/Toolbar;
-
-    .line 14
-    .line 15
-    if-eqz v0, :cond_0
-
-    .line 16
-    .line 17
-    iget p0, p0, Lntb;->n:I
-
-    .line 18
-    .line 19
-    invoke-virtual {v1, p0}, Landroidx/appcompat/widget/Toolbar;->setNavigationContentDescription(I)V
-
-    .line 20
-    .line 21
-    .line 22
-    return-void
-
-    .line 23
-    :cond_0
-    iget-object p0, p0, Lntb;->j:Ljava/lang/CharSequence;
-
-    .line 24
-    .line 25
-    invoke-virtual {v1, p0}, Landroidx/appcompat/widget/Toolbar;->setNavigationContentDescription(Ljava/lang/CharSequence;)V
-
-    .line 26
-    .line 27
-    .line 28
     :cond_1
-    return-void
-.end method
-
-.method public final c()V
-    .locals 2
-
-    .line 1
-    iget v0, p0, Lntb;->b:I
-
-    .line 2
-    .line 3
-    and-int/lit8 v1, v0, 0x2
-
-    .line 4
-    .line 5
-    if-eqz v1, :cond_1
-
-    .line 6
-    .line 7
-    and-int/lit8 v0, v0, 0x1
-
-    .line 8
-    .line 9
-    if-eqz v0, :cond_0
-
-    .line 10
-    .line 11
-    iget-object v0, p0, Lntb;->e:Landroid/graphics/drawable/Drawable;
-
-    .line 12
-    .line 13
-    if-nez v0, :cond_2
-
-    .line 14
-    .line 15
-    iget-object v0, p0, Lntb;->d:Landroid/graphics/drawable/Drawable;
-
-    .line 16
-    .line 17
-    goto :goto_0
-
-    .line 18
-    :cond_0
-    iget-object v0, p0, Lntb;->d:Landroid/graphics/drawable/Drawable;
-
-    .line 19
-    .line 20
-    goto :goto_0
-
-    .line 21
-    :cond_1
-    const/4 v0, 0x0
-
-    .line 22
-    :cond_2
-    :goto_0
-    iget-object p0, p0, Lntb;->a:Landroidx/appcompat/widget/Toolbar;
-
-    .line 23
-    .line 24
-    invoke-virtual {p0, v0}, Landroidx/appcompat/widget/Toolbar;->setLogo(Landroid/graphics/drawable/Drawable;)V
-
-    .line 25
-    .line 26
-    .line 27
     return-void
 .end method

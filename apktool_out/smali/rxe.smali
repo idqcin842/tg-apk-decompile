@@ -1,94 +1,69 @@
 .class public final Lrxe;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Llo7;
+.super Landroid/graphics/drawable/Drawable$ConstantState;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# static fields
-.field public static final a:Lrxe;
+# instance fields
+.field public a:I
 
+.field public b:Lqxe;
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.field public c:Landroid/content/res/ColorStateList;
 
-    .line 1
-    new-instance v0, Lrxe;
+.field public d:Landroid/graphics/PorterDuff$Mode;
 
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+.field public e:Z
 
-    .line 4
-    .line 5
-    .line 6
-    sput-object v0, Lrxe;->a:Lrxe;
+.field public f:Landroid/graphics/Bitmap;
 
-    .line 7
-    .line 8
-    new-instance v0, Lygd;
+.field public g:Landroid/content/res/ColorStateList;
 
-    .line 9
-    .line 10
-    const/4 v1, 0x1
+.field public h:Landroid/graphics/PorterDuff$Mode;
 
-    .line 11
-    invoke-direct {v0, v1}, Lygd;-><init>(I)V
+.field public i:I
 
-    .line 12
-    .line 13
-    .line 14
-    const-class v1, Lcjd;
+.field public j:Z
 
-    .line 15
-    .line 16
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
+.field public k:Z
 
-    .line 17
-    .line 18
-    .line 19
-    move-result-object v0
-
-    .line 20
-    invoke-static {v0}, Leqb;->x(Ljava/util/HashMap;)V
-
-    .line 21
-    .line 22
-    .line 23
-    return-void
-.end method
+.field public l:Landroid/graphics/Paint;
 
 
 # virtual methods
-.method public final synthetic a(Ljava/lang/Object;Ljava/lang/Object;)V
+.method public getChangingConfigurations()I
     .locals 0
 
     .line 1
-    if-nez p1, :cond_0
+    iget p0, p0, Lrxe;->a:I
 
     .line 2
     .line 3
-    check-cast p2, Lmo7;
+    return p0
+.end method
+
+.method public final newDrawable()Landroid/graphics/drawable/Drawable;
+    .locals 1
+
+    .line 1
+    new-instance v0, Ltxe;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p0}, Ltxe;-><init>(Lrxe;)V
 
     .line 4
     .line 5
-    const/4 p0, 0x0
-
     .line 6
-    throw p0
+    return-object v0
+.end method
+
+.method public final newDrawable(Landroid/content/res/Resources;)Landroid/graphics/drawable/Drawable;
+    .locals 0
 
     .line 7
-    :cond_0
-    new-instance p0, Ljava/lang/ClassCastException;
+    new-instance p1, Ltxe;
 
-    .line 8
-    .line 9
-    invoke-direct {p0}, Ljava/lang/ClassCastException;-><init>()V
+    invoke-direct {p1, p0}, Ltxe;-><init>(Lrxe;)V
 
-    .line 10
-    .line 11
-    .line 12
-    throw p0
+    return-object p1
 .end method

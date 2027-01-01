@@ -1,73 +1,75 @@
 package p000;
 
 import android.content.Context;
-import android.view.View;
-import android.view.ViewGroup;
-import android.widget.FrameLayout;
-import android.widget.ImageView;
+import android.graphics.PorterDuff;
+import android.graphics.PorterDuffColorFilter;
+import android.graphics.drawable.Drawable;
+import org.telegram.tgnet.ConnectionsManager;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class lo1 extends FrameLayout {
+public final class lo1 extends as1 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f39870a;
+    /* renamed from: e */
+    public uk9 f41106e;
 
-    /* renamed from: b */
-    public final /* synthetic */ vr1 f39871b;
+    /* renamed from: f */
+    public int f41107f;
+
+    /* renamed from: h */
+    public final /* synthetic */ boolean f41108h;
+
+    /* renamed from: n */
+    public final /* synthetic */ pr1 f41109n;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ lo1(vr1 vr1Var, Context context, byte b) {
+    public lo1(pr1 pr1Var, Context context, boolean z) {
         super(context);
-        this.f39870a = b;
-        this.f39871b = vr1Var;
+        this.f41109n = pr1Var;
+        this.f41108h = z;
     }
 
-    @Override // android.view.ViewGroup
-    public final void measureChildWithMargins(View view, int i, int i2, int i3, int i4) {
-        switch (this.f39870a) {
-            case 1:
-                vr1 vr1Var = this.f39871b;
-                if (view == vr1Var.f77235j3) {
-                    ImageView imageView = vr1Var.f77207h3;
-                    int i5 = (imageView == null || imageView.getVisibility() == 8) ? 18 : 66;
-                    ImageView imageView2 = vr1Var.f77221i3;
-                    if (imageView2 != null && imageView2.getVisibility() != 8) {
-                        i5 += 48;
+    @Override // p000.as1
+    /* renamed from: d */
+    public final void mo1499d() {
+        try {
+            int themedColor = this.f41109n.getThemedColor(w7e.f81690gf);
+            if (this.f41106e != null) {
+                Drawable background = getBackground();
+                Drawable drawable = this.f41106e;
+                if (background == drawable) {
+                    if (themedColor != this.f41107f) {
+                        w7e.m30787G1(drawable, 436207615 & themedColor, true);
                     }
-                    ((ViewGroup.MarginLayoutParams) view.getLayoutParams()).leftMargin = AbstractC1097nl.m16645M(i5);
+                    if (getImageView() != null && (themedColor != this.f41107f || getImageView().getColorFilter() == null)) {
+                        getImageView().setColorFilter(new PorterDuffColorFilter(themedColor, PorterDuff.Mode.MULTIPLY));
+                    }
+                    this.f41107f = themedColor;
+                    if (getTextView() != null || getTextView().getCurrentTextColor() == themedColor) {
+                    }
+                    getTextView().setTextColor(themedColor);
+                    return;
                 }
-                super.measureChildWithMargins(view, i, i2, i3, i4);
-                break;
-            default:
-                super.measureChildWithMargins(view, i, i2, i3, i4);
-                break;
+            }
+            uk9 m30822U = w7e.m30822U(AbstractC0361gm.m8796M(19.0f), themedColor & 436207615, this.f41108h ? AbstractC0361gm.m8796M(4.0f) : 0, AbstractC0361gm.m8796M(3.0f), 0, AbstractC0361gm.m8796M(3.0f));
+            this.f41106e = m30822U;
+            setBackground(m30822U);
+            if (getImageView() != null) {
+                getImageView().setColorFilter(new PorterDuffColorFilter(themedColor, PorterDuff.Mode.MULTIPLY));
+            }
+            this.f41107f = themedColor;
+            if (getTextView() != null) {
+            }
+        } catch (Exception e) {
+            u94.m28732g(e);
         }
     }
 
-    @Override // android.view.View
-    public final void setTranslationY(float f) {
-        switch (this.f39870a) {
-            case 2:
-                super.setTranslationY(f);
-                this.f39871b.f77275m1.invalidate();
-                break;
-            default:
-                super.setTranslationY(f);
-                break;
-        }
-    }
-
-    @Override // android.view.View
-    public final void setVisibility(int i) {
-        switch (this.f39870a) {
-            case 0:
-                super.setVisibility(i);
-                this.f39871b.f76827Gd.m14874f(2, i == 0, getMeasuredWidth() > 0);
-                break;
-            default:
-                super.setVisibility(i);
-                break;
+    @Override // p000.as1
+    public final void setEditButton(boolean z) {
+        super.setEditButton(z);
+        if (this.f41108h) {
+            getTextView().setMaxWidth(z ? AbstractC0361gm.m8796M(116.0f) : ConnectionsManager.DEFAULT_DATACENTER_ID);
         }
     }
 }

@@ -1,68 +1,130 @@
 package p000;
 
-import android.text.TextUtils;
+import java.io.Serializable;
 import java.util.ArrayList;
-import java.util.List;
-import p003j$.util.DesugarCollections;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class le5 implements zb7 {
+public final class le5 extends AbstractC1630v1 {
 
     /* renamed from: a */
-    public final String f39159a;
+    public final /* synthetic */ byte f40384a;
 
     /* renamed from: b */
-    public final String f39160b;
+    public final ni0 f40385b;
 
     /* renamed from: c */
-    public final List f39161c;
+    public final Serializable f40386c;
 
-    public le5(String str, String str2, List list) {
-        this.f39159a = str;
-        this.f39160b = str2;
-        this.f39161c = DesugarCollections.unmodifiableList(new ArrayList(list));
+    public le5() {
+        this.f40384a = (byte) 1;
+        this.f40385b = new ho5();
+        this.f40386c = new ArrayList();
     }
 
-    @Override // p000.zb7
+    @Override // p000.AbstractC1630v1
     /* renamed from: a */
-    public final uj4 mo1141a() {
-        return null;
-    }
-
-    @Override // p000.zb7
-    /* renamed from: c */
-    public final byte[] mo1143c() {
-        return null;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    public final void mo2292a(CharSequence charSequence) {
+        switch (this.f40384a) {
+            case 1:
+                ((ArrayList) this.f40386c).add(charSequence);
+                break;
         }
-        if (obj != null && le5.class == obj.getClass()) {
-            le5 le5Var = (le5) obj;
-            if (TextUtils.equals(this.f39159a, le5Var.f39159a) && TextUtils.equals(this.f39160b, le5Var.f39160b) && this.f39161c.equals(le5Var.f39161c)) {
-                return true;
-            }
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:21:0x003f A[LOOP:2: B:19:0x003b->B:21:0x003f, LOOP_END] */
+    @Override // p000.AbstractC1630v1
+    /* renamed from: d */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final void mo2293d() {
+        int i;
+        int i2;
+        switch (this.f40384a) {
+            case 1:
+                ArrayList arrayList = (ArrayList) this.f40386c;
+                int size = arrayList.size();
+                do {
+                    size--;
+                    if (size >= 0) {
+                        CharSequence charSequence = (CharSequence) arrayList.get(size);
+                        int length = charSequence.length();
+                        i2 = 0;
+                        while (true) {
+                            if (i2 < length) {
+                                char charAt = charSequence.charAt(i2);
+                                if (charAt != ' ') {
+                                    switch (charAt) {
+                                    }
+                                }
+                                i2++;
+                            } else {
+                                i2 = -1;
+                            }
+                        }
+                    }
+                    StringBuilder sb = new StringBuilder();
+                    for (i = 0; i < size + 1; i++) {
+                        sb.append((CharSequence) arrayList.get(i));
+                        sb.append('\n');
+                    }
+                    ((ho5) this.f40385b).f27648g = sb.toString();
+                    break;
+                } while (i2 == -1);
+                StringBuilder sb2 = new StringBuilder();
+                while (i < size + 1) {
+                }
+                ((ho5) this.f40385b).f27648g = sb2.toString();
+                break;
         }
-        return false;
     }
 
-    public final int hashCode() {
-        String str = this.f39159a;
-        int hashCode = (str != null ? str.hashCode() : 0) * 31;
-        String str2 = this.f39160b;
-        return this.f39161c.hashCode() + ((hashCode + (str2 != null ? str2.hashCode() : 0)) * 31);
+    @Override // p000.AbstractC1630v1
+    /* renamed from: e */
+    public final ni0 mo2294e() {
+        byte b = this.f40384a;
+        ni0 ni0Var = this.f40385b;
+        switch (b) {
+            case 0:
+                return (ke5) ni0Var;
+            default:
+                return (ho5) ni0Var;
+        }
     }
 
-    public final String toString() {
-        String str = this.f39159a;
-        return "HlsTrackMetadataEntry".concat(str != null ? AbstractC1442pw.m22210m(bi8.m2825n(" [", str, ", "), this.f39160b, "]") : "");
+    @Override // p000.AbstractC1630v1
+    /* renamed from: g */
+    public final void mo7627g(qo5 qo5Var) {
+        switch (this.f40384a) {
+            case 0:
+                qo5Var.mo16718a((String) this.f40386c, (ke5) this.f40385b);
+                break;
+        }
     }
 
-    @Override // p000.zb7
-    /* renamed from: b */
-    public final void mo1142b(ip6 ip6Var) {
+    @Override // p000.AbstractC1630v1
+    /* renamed from: h */
+    public final ci2 mo2295h(pm3 pm3Var) {
+        switch (this.f40384a) {
+            case 0:
+                return null;
+            default:
+                if (pm3Var.f59652g >= 4) {
+                    return new ci2(-1, pm3Var.f59648c + 4, false);
+                }
+                if (pm3Var.f59653h) {
+                    return ci2.m3704a(pm3Var.f59650e);
+                }
+                return null;
+        }
+    }
+
+    public le5(int i, String str) {
+        this.f40384a = (byte) 0;
+        ke5 ke5Var = new ke5();
+        this.f40385b = ke5Var;
+        ke5Var.f37263g = i;
+        this.f40386c = str;
     }
 }

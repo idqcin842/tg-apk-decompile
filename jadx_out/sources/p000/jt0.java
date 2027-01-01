@@ -1,69 +1,139 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
-import org.telegram.p006ui.ActionBar.C1223a;
+import android.app.Activity;
+import android.graphics.Paint;
+import org.telegram.p006ui.LaunchActivity;
+import org.telegram.tgnet.ConnectionsManager;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class jt0 extends AnimatorListenerAdapter {
+public final /* synthetic */ class jt0 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ boolean f35073a;
+    public final /* synthetic */ byte f35143a;
 
     /* renamed from: b */
-    public final /* synthetic */ float f35074b;
+    public final /* synthetic */ lu0 f35144b;
 
-    /* renamed from: c */
-    public final /* synthetic */ float f35075c;
-
-    /* renamed from: d */
-    public final /* synthetic */ vt0 f35076d;
-
-    public jt0(vt0 vt0Var, boolean z, float f, float f2) {
-        this.f35076d = vt0Var;
-        this.f35073a = z;
-        this.f35074b = f;
-        this.f35075c = f2;
+    public /* synthetic */ jt0(lu0 lu0Var, byte b) {
+        this.f35143a = b;
+        this.f35144b = lu0Var;
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        float f;
-        vt0 vt0Var = this.f35076d;
-        nt0 nt0Var = vt0Var.f77774E;
-        st0 st0Var = vt0Var.f77814Y;
-        mt0 mt0Var = vt0Var.f77853x;
-        vt0Var.f77835j0 = false;
-        boolean z = this.f35073a;
-        if (z) {
-            mt0Var.setForceOffsetY(-AbstractC1097nl.m16645M(24.0f));
-            mt0Var.setTopActionBarOffsetY(-AbstractC1097nl.m16645M(24.0f));
-            mt0Var.setSwipeOffsetY(0.0f);
-            f = vt0Var.f77834i0;
-        } else {
-            vt0Var.m28582I();
-            vt0Var.m28585L();
-            float m16645M = AbstractC1097nl.m16645M(24.0f);
-            float f2 = this.f35074b;
-            mt0Var.setForceOffsetY(f2 - m16645M);
-            mt0Var.setTopActionBarOffsetY(f2 - AbstractC1097nl.m16645M(24.0f));
-            mt0Var.setSwipeOffsetY(0.0f);
-            f = 1.0f - vt0Var.f77834i0;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f35143a;
+        lu0 lu0Var = this.f35144b;
+        switch (b) {
+            case 0:
+                lu0Var.m15935q();
+                break;
+            case 1:
+                if (!lu0Var.f41661h0 && lu0Var.f41619O != 0) {
+                    wpd wpdVar = new wpd();
+                    wpdVar.bot = ra7.m25539w1(lu0Var.f41613L).m25815s1(lu0Var.f41615M);
+                    wpdVar.peer = ra7.m25539w1(lu0Var.f41613L).m25785n1(lu0Var.f41617N);
+                    wpdVar.query_id = lu0Var.f41619O;
+                    wpdVar.silent = false;
+                    if (lu0Var.f41621P != 0) {
+                        h6a.m10107B(lu0Var.f41613L);
+                        int i = lu0Var.f41621P;
+                        mvb mvbVar = new mvb();
+                        mvbVar.reply_to_msg_id = i;
+                        wpdVar.reply_to = mvbVar;
+                        if (lu0Var.f41623Q != 0) {
+                            mvbVar.monoforum_peer_id = ra7.m25539w1(lu0Var.f41613L).m25785n1(lu0Var.f41623Q);
+                            wpdVar.reply_to.flags |= 32;
+                        }
+                    } else if (lu0Var.f41623Q != 0) {
+                        svb svbVar = new svb();
+                        wpdVar.reply_to = svbVar;
+                        svbVar.monoforum_peer_id = ra7.m25539w1(lu0Var.f41613L).m25785n1(lu0Var.f41623Q);
+                    }
+                    ConnectionsManager.getInstance(lu0Var.f41613L).sendRequest(wpdVar, new gt0(lu0Var, r2));
+                    break;
+                }
+                break;
+            case 2:
+                lu0Var.m15917I();
+                break;
+            case 3:
+                lu0Var.f41681x.requestLayout();
+                break;
+            case 4:
+                if (!lu0Var.f41605H.m6424A()) {
+                    lu0Var.m15939v();
+                    break;
+                }
+                break;
+            case 5:
+                lu0Var.f41600C0 = true;
+                lu0Var.m15931m(true);
+                break;
+            case 6:
+                lu0Var.m15940w();
+                break;
+            case 7:
+                bu0 bu0Var = lu0Var.f41681x;
+                float swipeOffsetY = bu0Var.getSwipeOffsetY();
+                Paint paint = lu0Var.f41629T;
+                if (swipeOffsetY > 0.0f) {
+                    paint.setAlpha((int) ((1.0f - geh.m8376a(bu0Var.getSwipeOffsetY() / bu0Var.getHeight(), 0.0f, 1.0f)) * 64.0f));
+                } else {
+                    paint.setAlpha(64);
+                }
+                lu0Var.f41657f.invalidate();
+                lu0Var.f41605H.m6453l(false, false);
+                if (lu0Var.f41652d != null) {
+                    float f = (1.0f - (Math.min(bu0Var.getTopActionBarOffsetY(), bu0Var.getTranslationY() - bu0Var.getTopActionBarOffsetY()) / bu0Var.getTopActionBarOffsetY()) <= 0.5f ? (byte) 0 : (byte) 1) * 100.0f;
+                    tma tmaVar = lu0Var.f41652d;
+                    uma umaVar = tmaVar.f72728m;
+                    if (((float) umaVar.f75927i) != f) {
+                        umaVar.f75927i = f;
+                        tmaVar.m27998h();
+                    }
+                }
+                if (lu0Var.f41662i0) {
+                    int i2 = lu0Var.f41667n.bottom;
+                } else {
+                    bu0Var.getSwipeOffsetY();
+                }
+                System.currentTimeMillis();
+                break;
+            case 8:
+                lu0Var.f41605H.m6453l(true, false);
+                break;
+            case 9:
+                Activity activity = lu0Var.f41670p0;
+                if (activity instanceof LaunchActivity) {
+                    ((LaunchActivity) activity).m20561t0(pr1.m23493ra(lu0Var.f41615M));
+                }
+                lu0Var.m15931m(true);
+                break;
+            case 10:
+                cu0 cu0Var = lu0Var.f41605H;
+                cu0Var.getClass();
+                cu0Var.f16277T = System.currentTimeMillis();
+                cu0Var.m6460v("settings_button_pressed", null);
+                break;
+            case 11:
+                dq6.m5214e0(lu0Var.f41613L).m5235A0(lu0Var.f41615M, dq6.f12876i2 ? 1 : 0, null);
+                break;
+            case 12:
+                by0.m2904u(lu0Var.getContext(), x96.m31732M0(2131752836, null));
+                break;
+            case 13:
+                v99.m29984A0(lu0Var.f41613L, lu0Var.getContext(), new q01(dz0.m5584a(lu0Var.getContext()), lu0Var.f41609J), lu0Var.f41615M);
+                break;
+            case 14:
+                lu0.m15907l(lu0Var.f41613L, lu0Var.f41615M, new jt0(lu0Var, (byte) 15));
+                break;
+            case 15:
+                lu0Var.m15931m(false);
+                break;
+            default:
+                lu0Var.m15931m(false);
+                break;
         }
-        vt0Var.f77833h0 = f;
-        st0Var.setAlpha(1.0f - f);
-        st0Var.setTranslationY((-C1223a.getCurrentActionBarHeight()) * vt0Var.f77833h0);
-        vt0Var.f77841o0.setAlpha(vt0Var.f77833h0);
-        if (z) {
-            st0Var.setVisibility(8);
-        }
-        mt0Var.setSwipeOffsetAnimationDisallowed(false);
-        mt0Var.setTranslationX(AbstractC1097nl.m16687U1(this.f35075c, 0.0f, vt0Var.f77834i0));
-        vt0Var.f77840n0.setTranslationX(0.0f);
-        vt0Var.f77829f.invalidate();
-        nt0Var.setViewPortHeightOffset(0.0f);
-        nt0Var.m22091l(true, true);
-        vt0Var.m28581H();
     }
 }

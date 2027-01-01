@@ -1,36 +1,34 @@
 package p000;
 
-import org.telegram.messenger.voip.Instance;
-import org.telegram.messenger.voip.NativeInstance;
-import org.telegram.messenger.voip.VoIPService;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class fic implements NativeInstance.AudioLevelsCallback, NativeInstance.VideoSourcesCallback, Instance.OnStateUpdatedListener {
+public final class fic extends rhc {
+    public long channel_id;
+    public int forwards;
 
-    /* renamed from: a */
-    public final /* synthetic */ VoIPService f18745a;
+    /* renamed from: id */
+    public int f18425id;
 
-    /* renamed from: b */
-    public final /* synthetic */ int f18746b;
-
-    public /* synthetic */ fic(VoIPService voIPService, int i) {
-        this.f18745a = voIPService;
-        this.f18746b = i;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateChannelMessageForwards";
     }
 
-    @Override // org.telegram.messenger.voip.Instance.OnStateUpdatedListener
-    public final void onStateUpdated(int i, boolean z) {
-        this.f18745a.lambda$createGroupInstance$75(this.f18746b, i, z);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.channel_id = inputSerializedData.readInt64(z);
+        this.f18425id = inputSerializedData.readInt32(z);
+        this.forwards = inputSerializedData.readInt32(z);
     }
 
-    @Override // org.telegram.messenger.voip.NativeInstance.VideoSourcesCallback
-    public final void run(long j, int[] iArr) {
-        this.f18745a.lambda$createGroupInstance$74(this.f18746b, j, iArr);
-    }
-
-    @Override // org.telegram.messenger.voip.NativeInstance.AudioLevelsCallback
-    public final void run(int[] iArr, float[] fArr, boolean[] zArr) {
-        this.f18745a.lambda$createGroupInstance$72(this.f18746b, iArr, fArr, zArr);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-761649164);
+        outputSerializedData.writeInt64(this.channel_id);
+        outputSerializedData.writeInt32(this.f18425id);
+        outputSerializedData.writeInt32(this.forwards);
     }
 }

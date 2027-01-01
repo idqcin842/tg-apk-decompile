@@ -1,6 +1,6 @@
 .class public final Lorg/telegram/ui/Components/m;
-.super Lp24;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ld44;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
@@ -18,7 +18,7 @@
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, Lp24;-><init>(Landroid/view/View;)V
+    invoke-direct {p0, p2}, Ld44;-><init>(Landroid/view/View;)V
 
     .line 4
     .line 5
@@ -47,11 +47,11 @@
 
     .line 2
     .line 3
-    iget-object v0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->j0:Lorg/telegram/ui/Components/ChatActivityEnterView;
+    iget-object v0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->q0:Lorg/telegram/ui/Components/ChatActivityEnterView;
 
     .line 4
     .line 5
-    iget-boolean v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->j5:Z
+    iget-boolean v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->m5:Z
 
     .line 6
     .line 7
@@ -59,7 +59,7 @@
 
     .line 8
     .line 9
-    iget-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->C2:Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;
+    iget-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->F2:Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;
 
     .line 10
     .line 11
@@ -67,7 +67,7 @@
 
     .line 12
     .line 13
-    iget-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->H4:Landroid/graphics/Rect;
+    iget-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->K4:Landroid/graphics/Rect;
 
     .line 14
     .line 15
@@ -96,7 +96,7 @@
 
     .line 25
     :cond_0
-    iget-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->G4:Landroid/graphics/RectF;
+    iget-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->J4:Landroid/graphics/RectF;
 
     .line 26
     .line 27
@@ -119,7 +119,7 @@
 
     .line 35
     :cond_1
-    iget-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->Z1:Lorg/telegram/ui/Components/ChatActivityEnterView$SlideTextView;
+    iget-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->c2:Lorg/telegram/ui/Components/ChatActivityEnterView$SlideTextView;
 
     .line 36
     .line 37
@@ -127,7 +127,7 @@
 
     .line 38
     .line 39
-    iget-object v1, v1, Lorg/telegram/ui/Components/ChatActivityEnterView$SlideTextView;->I:Landroid/graphics/Rect;
+    iget-object v1, v1, Lorg/telegram/ui/Components/ChatActivityEnterView$SlideTextView;->L:Landroid/graphics/Rect;
 
     .line 40
     .line 41
@@ -135,7 +135,7 @@
 
     .line 42
     .line 43
-    sget-object v3, Lnl;->P:Landroid/graphics/RectF;
+    sget-object v3, Lgm;->P:Landroid/graphics/RectF;
 
     .line 44
     .line 45
@@ -144,7 +144,7 @@
     .line 46
     .line 47
     .line 48
-    iget-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->Z1:Lorg/telegram/ui/Components/ChatActivityEnterView$SlideTextView;
+    iget-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->c2:Lorg/telegram/ui/Components/ChatActivityEnterView$SlideTextView;
 
     .line 49
     .line 50
@@ -179,7 +179,7 @@
     .line 63
     .line 64
     .line 65
-    iget-object v0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->C2:Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;
+    iget-object v0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->F2:Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;
 
     .line 66
     .line 67
@@ -246,11 +246,11 @@
 
     .line 2
     .line 3
-    iget-object p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->j0:Lorg/telegram/ui/Components/ChatActivityEnterView;
+    iget-object p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->q0:Lorg/telegram/ui/Components/ChatActivityEnterView;
 
     .line 4
     .line 5
-    iget-boolean p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->j5:Z
+    iget-boolean p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->m5:Z
 
     .line 6
     .line 7
@@ -312,7 +312,7 @@
 
     .line 2
     .line 3
-    iget-object v0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->j0:Lorg/telegram/ui/Components/ChatActivityEnterView;
+    iget-object v0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->q0:Lorg/telegram/ui/Components/ChatActivityEnterView;
 
     .line 4
     .line 5
@@ -323,7 +323,7 @@
 
     .line 7
     .line 8
-    iget-object p0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->H4:Landroid/graphics/Rect;
+    iget-object p0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->K4:Landroid/graphics/Rect;
 
     .line 9
     .line 10
@@ -336,12 +336,12 @@
 
     .line 14
     .line 15
-    const p1, 0x7f0fda21
+    const p1, 0x7f0fd9ac
 
     .line 16
     .line 17
     .line 18
-    invoke-static {p1, p0}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 19
     .line 20
@@ -365,11 +365,11 @@
 
     .line 28
     .line 29
-    iget-object p0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->I4:Landroid/graphics/Rect;
+    iget-object p0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->L4:Landroid/graphics/Rect;
 
     .line 30
     .line 31
-    iget-object p1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->G4:Landroid/graphics/RectF;
+    iget-object p1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->J4:Landroid/graphics/RectF;
 
     .line 32
     .line 33
@@ -406,7 +406,7 @@
     .line 46
     .line 47
     .line 48
-    iget-object p0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->I4:Landroid/graphics/Rect;
+    iget-object p0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->L4:Landroid/graphics/Rect;
 
     .line 49
     .line 50
@@ -415,7 +415,7 @@
     .line 51
     .line 52
     .line 53
-    const p0, 0x7f0fd675
+    const p0, 0x7f0fd5e3
 
     .line 54
     .line 55
@@ -423,7 +423,7 @@
     const/4 p1, 0x0
 
     .line 57
-    invoke-static {p0, p1}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 58
     .line 59
@@ -447,7 +447,7 @@
 
     .line 67
     .line 68
-    iget-object p1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->C2:Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;
+    iget-object p1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->F2:Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;
 
     .line 69
     .line 70
@@ -455,7 +455,7 @@
 
     .line 71
     .line 72
-    iget-object p1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->Z1:Lorg/telegram/ui/Components/ChatActivityEnterView$SlideTextView;
+    iget-object p1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->c2:Lorg/telegram/ui/Components/ChatActivityEnterView$SlideTextView;
 
     .line 73
     .line 74
@@ -463,7 +463,7 @@
 
     .line 75
     .line 76
-    iget-object p1, p1, Lorg/telegram/ui/Components/ChatActivityEnterView$SlideTextView;->I:Landroid/graphics/Rect;
+    iget-object p1, p1, Lorg/telegram/ui/Components/ChatActivityEnterView$SlideTextView;->L:Landroid/graphics/Rect;
 
     .line 77
     .line 78
@@ -471,7 +471,7 @@
 
     .line 79
     .line 80
-    sget-object v2, Lnl;->Q:Landroid/graphics/Rect;
+    sget-object v2, Lgm;->Q:Landroid/graphics/Rect;
 
     .line 81
     .line 82
@@ -480,7 +480,7 @@
     .line 83
     .line 84
     .line 85
-    iget-object p1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->Z1:Lorg/telegram/ui/Components/ChatActivityEnterView$SlideTextView;
+    iget-object p1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->c2:Lorg/telegram/ui/Components/ChatActivityEnterView$SlideTextView;
 
     .line 86
     .line 87
@@ -509,7 +509,7 @@
     .line 98
     .line 99
     .line 100
-    iget-object v0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->C2:Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;
+    iget-object v0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->F2:Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;
 
     .line 101
     .line 102
@@ -547,12 +547,12 @@
 
     .line 118
     .line 119
-    const p1, 0x7f0ff673
+    const p1, 0x7f0ff654
 
     .line 120
     .line 121
     .line 122
-    invoke-static {p1, p0}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 123
     .line 124

@@ -1,10 +1,10 @@
 package androidx.car.app.hardware.common;
 
-import p000.AbstractC1442pw;
-import p000.x91;
+import p000.AbstractC0409hx;
+import p000.ka1;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class CarZone {
     public static final int CAR_ZONE_COLUMN_ALL = 16;
@@ -13,7 +13,7 @@ public final class CarZone {
     public static final int CAR_ZONE_COLUMN_LEFT = 32;
     public static final int CAR_ZONE_COLUMN_PASSENGER = 96;
     public static final int CAR_ZONE_COLUMN_RIGHT = 64;
-    public static final CarZone CAR_ZONE_GLOBAL = new CarZone(new x91());
+    public static final CarZone CAR_ZONE_GLOBAL = new CarZone(new ka1());
     public static final int CAR_ZONE_ROW_ALL = 0;
     public static final int CAR_ZONE_ROW_EXCLUDE_FIRST = 4;
     public static final int CAR_ZONE_ROW_FIRST = 1;
@@ -22,8 +22,8 @@ public final class CarZone {
     private final int mColumn;
     private final int mRow;
 
-    public CarZone(x91 x91Var) {
-        x91Var.getClass();
+    public CarZone(ka1 ka1Var) {
+        ka1Var.getClass();
         this.mRow = 0;
         this.mColumn = 16;
     }
@@ -69,7 +69,7 @@ public final class CarZone {
         } else if (i2 == 96) {
             str = "CAR_ZONE_COLUMN_PASSENGER";
         }
-        return AbstractC1442pw.m22209l("[CarZone row value: ", str2, ", column value: ", str, "]");
+        return AbstractC0409hx.m11230k("[CarZone row value: ", str2, ", column value: ", str, "]");
     }
 
     private CarZone() {

@@ -1,19 +1,39 @@
 package p000;
 
-import android.app.AppOpsManager;
-import android.content.Context;
-import android.os.Build;
-import android.os.Process;
+import org.telegram.p006ui.Components.EditTextBoldCursor;
+import org.telegram.p006ui.TwoStepVerificationActivity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public abstract class sqe {
+public final /* synthetic */ class sqe implements Runnable {
 
     /* renamed from: a */
-    public static gc8 f67456a;
+    public final /* synthetic */ byte f70301a;
 
-    /* renamed from: a */
-    public static boolean m24914a(Context context) {
-        return Build.VERSION.SDK_INT >= 26 && context.getPackageManager().hasSystemFeature("android.software.picture_in_picture") && ((AppOpsManager) context.getSystemService("appops")).checkOpNoThrow("android:picture_in_picture", Process.myUid(), context.getPackageName()) == 0;
+    /* renamed from: b */
+    public final /* synthetic */ TwoStepVerificationActivity f70302b;
+
+    public /* synthetic */ sqe(TwoStepVerificationActivity twoStepVerificationActivity, byte b) {
+        this.f70301a = b;
+        this.f70302b = twoStepVerificationActivity;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        EditTextBoldCursor editTextBoldCursor;
+        byte b = this.f70301a;
+        TwoStepVerificationActivity twoStepVerificationActivity = this.f70302b;
+        switch (b) {
+            case 0:
+                twoStepVerificationActivity.m21350L0();
+                break;
+            default:
+                if (!twoStepVerificationActivity.isFinishing() && !twoStepVerificationActivity.f56211y && (editTextBoldCursor = twoStepVerificationActivity.f56207r) != null && twoStepVerificationActivity.f56187U >= 0) {
+                    editTextBoldCursor.requestFocus();
+                    AbstractC0361gm.m8785J3(twoStepVerificationActivity.f56207r);
+                    break;
+                }
+                break;
+        }
     }
 }

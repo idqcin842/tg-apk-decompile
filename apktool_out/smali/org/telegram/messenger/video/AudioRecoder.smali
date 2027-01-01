@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/video/AudioRecoder;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -20,7 +20,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/ArrayList<",
-            "Lg10;",
+            "Lf20;",
             ">;"
         }
     .end annotation
@@ -48,7 +48,7 @@
 
 .field public final format:Landroid/media/MediaFormat;
 
-.field mainInput:Lg10;
+.field mainInput:Lf20;
 
 .field private pendingAudioDecoderOutputBufferIndex:I
 
@@ -64,7 +64,7 @@
         value = {
             "(",
             "Ljava/util/ArrayList<",
-            "Lg10;",
+            "Lf20;",
             ">;J)V"
         }
     .end annotation
@@ -175,11 +175,11 @@
     move-result-object p2
 
     .line 54
-    check-cast p2, Lg10;
+    check-cast p2, Lf20;
 
     .line 55
     .line 56
-    iput-object p2, p0, Lorg/telegram/messenger/video/AudioRecoder;->mainInput:Lg10;
+    iput-object p2, p0, Lorg/telegram/messenger/video/AudioRecoder;->mainInput:Lf20;
 
     .line 57
     .line 58
@@ -207,11 +207,11 @@
     move-result-object p3
 
     .line 69
-    check-cast p3, Lg10;
+    check-cast p3, Lf20;
 
     .line 70
     .line 71
-    invoke-virtual {p3}, Lg10;->b()I
+    invoke-virtual {p3}, Lf20;->b()I
 
     .line 72
     .line 73
@@ -235,11 +235,11 @@
     move-result-object p3
 
     .line 83
-    check-cast p3, Lg10;
+    check-cast p3, Lf20;
 
     .line 84
     .line 85
-    invoke-virtual {p3}, Lg10;->b()I
+    invoke-virtual {p3}, Lf20;->b()I
 
     .line 86
     .line 87
@@ -366,7 +366,7 @@
     move-result-object p2
 
     .line 147
-    check-cast p2, Lg10;
+    check-cast p2, Lf20;
 
     .line 148
     .line 149
@@ -378,7 +378,7 @@
 
     .line 152
     .line 153
-    invoke-virtual {p2, p3, v0}, Lg10;->e(II)V
+    invoke-virtual {p2, p3, v0}, Lf20;->e(II)V
 
     .line 154
     .line 155
@@ -421,11 +421,11 @@
 
     .line 11
     :cond_0
-    iget-object p0, p0, Lorg/telegram/messenger/video/AudioRecoder;->mainInput:Lg10;
+    iget-object p0, p0, Lorg/telegram/messenger/video/AudioRecoder;->mainInput:Lf20;
 
     .line 12
     .line 13
-    invoke-virtual {p0}, Lg10;->c()Z
+    invoke-virtual {p0}, Lf20;->c()Z
 
     .line 14
     .line 15
@@ -521,11 +521,11 @@
     move-result-object v6
 
     .line 38
-    check-cast v6, Lg10;
+    check-cast v6, Lf20;
 
     .line 39
     .line 40
-    invoke-virtual {v6}, Lg10;->c()Z
+    invoke-virtual {v6}, Lf20;->c()Z
 
     .line 41
     .line 42
@@ -537,7 +537,7 @@
 
     .line 45
     .line 46
-    invoke-virtual {v6}, Lg10;->a()S
+    invoke-virtual {v6}, Lf20;->a()S
 
     .line 47
     .line 48
@@ -548,7 +548,7 @@
     int-to-float v4, v4
 
     .line 51
-    iget v6, v6, Lg10;->a:F
+    iget v6, v6, Lf20;->a:F
 
     .line 52
     .line 53
@@ -663,11 +663,11 @@
     move-result-object v1
 
     .line 21
-    check-cast v1, Lg10;
+    check-cast v1, Lf20;
 
     .line 22
     .line 23
-    invoke-virtual {v1}, Lg10;->d()V
+    invoke-virtual {v1}, Lf20;->d()V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -689,7 +689,7 @@
     move-exception p0
 
     .line 31
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 32
     .line 33

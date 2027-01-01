@@ -1,6 +1,6 @@
 .class public final Lorg/telegram/utils/code/highlight/PrismaHighlighter;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/AutoCloseable;
@@ -11,7 +11,7 @@
 
 .field public final b:[Ljava/lang/String;
 
-.field public final c:Lqk8;
+.field public final c:Ljm8;
 
 
 # direct methods
@@ -102,16 +102,16 @@
 
     .line 40
     .line 41
-    new-instance v0, Lqk8;
+    new-instance v0, Ljm8;
 
     .line 42
     .line 43
-    invoke-direct {v0, p1}, Lqk8;-><init>([Ljava/lang/String;)V
+    invoke-direct {v0, p1}, Ljm8;-><init>([Ljava/lang/String;)V
 
     .line 44
     .line 45
     .line 46
-    iput-object v0, p0, Lorg/telegram/utils/code/highlight/PrismaHighlighter;->c:Lqk8;
+    iput-object v0, p0, Lorg/telegram/utils/code/highlight/PrismaHighlighter;->c:Ljm8;
 
     .line 47
     .line 48
@@ -163,7 +163,7 @@
 
     .line 65
     .line 66
-    invoke-static {p0}, Lwdb;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
 
     .line 67
     .line 68
@@ -176,7 +176,7 @@
 
     .line 71
     .line 72
-    invoke-static {p0}, Lrwc;->c(Ljava/lang/String;)V
+    invoke-static {p0}, Lomf;->j(Ljava/lang/String;)V
 
     .line 73
     .line 74
@@ -261,7 +261,7 @@
     return p0
 .end method
 
-.method public static d(ILjava/lang/String;[I)V
+.method public static e(ILjava/lang/String;[I)V
     .locals 7
 
     .line 1
@@ -438,7 +438,7 @@
 
     .line 83
     .line 84
-    invoke-static {p0}, Lwdb;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
 
     .line 85
     .line 86
@@ -462,7 +462,7 @@
 
     .line 93
     .line 94
-    invoke-static {p0}, Lwdb;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
 
     .line 95
     .line 96
@@ -476,7 +476,7 @@
 
     .line 99
     .line 100
-    invoke-static {p0}, Lwdb;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
 
     .line 101
     .line 102
@@ -575,7 +575,66 @@
     goto :goto_0
 .end method
 
-.method public final declared-synchronized c(Ljava/lang/String;Ljava/lang/String;)Lpy5;
+.method public final declared-synchronized close()V
+    .locals 5
+
+    .line 1
+    monitor-enter p0
+
+    .line 2
+    :try_start_0
+    iget-wide v0, p0, Lorg/telegram/utils/code/highlight/PrismaHighlighter;->a:J
+
+    .line 3
+    .line 4
+    const-wide/16 v2, 0x0
+
+    .line 5
+    .line 6
+    cmp-long v4, v0, v2
+
+    .line 7
+    .line 8
+    if-eqz v4, :cond_0
+
+    .line 9
+    .line 10
+    invoke-static {v0, v1}, Lorg/telegram/utils/code/highlight/PrismaHighlighter;->nativeDestroy(J)V
+
+    .line 11
+    .line 12
+    .line 13
+    iput-wide v2, p0, Lorg/telegram/utils/code/highlight/PrismaHighlighter;->a:J
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 14
+    .line 15
+    :cond_0
+    monitor-exit p0
+
+    .line 16
+    return-void
+
+    .line 17
+    :goto_0
+    :try_start_1
+    monitor-exit p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 18
+    throw v0
+
+    .line 19
+    :catchall_0
+    move-exception v0
+
+    .line 20
+    goto :goto_0
+.end method
+
+.method public final declared-synchronized d(Ljava/lang/String;Ljava/lang/String;)Lz06;
     .locals 4
 
     .line 1
@@ -618,20 +677,20 @@
     array-length v0, v0
 
     .line 19
-    invoke-static {v0, p1, p2}, Lorg/telegram/utils/code/highlight/PrismaHighlighter;->d(ILjava/lang/String;[I)V
+    invoke-static {v0, p1, p2}, Lorg/telegram/utils/code/highlight/PrismaHighlighter;->e(ILjava/lang/String;[I)V
 
     .line 20
     .line 21
     .line 22
-    new-instance p1, Lpy5;
+    new-instance p1, Lz06;
 
     .line 23
     .line 24
-    iget-object v0, p0, Lorg/telegram/utils/code/highlight/PrismaHighlighter;->c:Lqk8;
+    iget-object v0, p0, Lorg/telegram/utils/code/highlight/PrismaHighlighter;->c:Ljm8;
 
     .line 25
     .line 26
-    invoke-direct {p1, p2, v0}, Lpy5;-><init>([ILqk8;)V
+    invoke-direct {p1, p2, v0}, Lz06;-><init>([ILjm8;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -692,64 +751,5 @@
     move-exception p1
 
     .line 50
-    goto :goto_0
-.end method
-
-.method public final declared-synchronized close()V
-    .locals 5
-
-    .line 1
-    monitor-enter p0
-
-    .line 2
-    :try_start_0
-    iget-wide v0, p0, Lorg/telegram/utils/code/highlight/PrismaHighlighter;->a:J
-
-    .line 3
-    .line 4
-    const-wide/16 v2, 0x0
-
-    .line 5
-    .line 6
-    cmp-long v4, v0, v2
-
-    .line 7
-    .line 8
-    if-eqz v4, :cond_0
-
-    .line 9
-    .line 10
-    invoke-static {v0, v1}, Lorg/telegram/utils/code/highlight/PrismaHighlighter;->nativeDestroy(J)V
-
-    .line 11
-    .line 12
-    .line 13
-    iput-wide v2, p0, Lorg/telegram/utils/code/highlight/PrismaHighlighter;->a:J
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 14
-    .line 15
-    :cond_0
-    monitor-exit p0
-
-    .line 16
-    return-void
-
-    .line 17
-    :goto_0
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 18
-    throw v0
-
-    .line 19
-    :catchall_0
-    move-exception v0
-
-    .line 20
     goto :goto_0
 .end method

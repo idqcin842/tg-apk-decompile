@@ -3,26 +3,26 @@ package org.telegram.messenger.secretmedia;
 import android.content.Context;
 import android.net.Uri;
 import android.util.LongSparseArray;
-import p000.w23;
-import p000.wd4;
-import p000.yyb;
+import p000.qme;
+import p000.sf4;
+import p000.x23;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class ExtendedDefaultDataSourceFactory implements w23 {
-    private final w23 baseDataSourceFactory;
+public final class ExtendedDefaultDataSourceFactory implements x23 {
+    private final x23 baseDataSourceFactory;
     private final Context context;
-    private final yyb listener;
+    private final qme listener;
     private final LongSparseArray<Uri> mtprotoUris;
 
-    public ExtendedDefaultDataSourceFactory(Context context, yyb yybVar, w23 w23Var) {
+    public ExtendedDefaultDataSourceFactory(Context context, qme qmeVar, x23 x23Var) {
         this.mtprotoUris = new LongSparseArray<>();
         this.context = context.getApplicationContext();
-        this.listener = yybVar;
-        this.baseDataSourceFactory = w23Var;
+        this.listener = qmeVar;
+        this.baseDataSourceFactory = x23Var;
     }
 
-    @Override // p000.w23
+    @Override // p000.x23
     public ExtendedDefaultDataSource createDataSource() {
         return new ExtendedDefaultDataSource(this.context, this.listener, this.baseDataSourceFactory.createDataSource(), this.mtprotoUris);
     }
@@ -35,15 +35,15 @@ public final class ExtendedDefaultDataSourceFactory implements w23 {
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
-    public ExtendedDefaultDataSourceFactory(Context context, String str, yyb yybVar) {
-        this(context, yybVar, r0);
-        wd4 wd4Var = new wd4((byte) 5);
-        wd4Var.f80321d = str;
-        wd4Var.f80320c = yybVar;
-        wd4Var.f80318a = true;
+    public ExtendedDefaultDataSourceFactory(Context context, String str, qme qmeVar) {
+        this(context, qmeVar, r0);
+        sf4 sf4Var = new sf4((byte) 6);
+        sf4Var.f69281e = str;
+        sf4Var.f69280d = qmeVar;
+        sf4Var.f69278b = true;
     }
 
     public ExtendedDefaultDataSourceFactory(Context context, String str) {
-        this(context, str, (yyb) null);
+        this(context, str, (qme) null);
     }
 }

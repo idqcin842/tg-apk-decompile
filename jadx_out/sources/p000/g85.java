@@ -1,197 +1,100 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffColorFilter;
-import android.text.TextUtils;
 import android.view.View;
-import android.view.accessibility.AccessibilityNodeInfo;
-import android.widget.FrameLayout;
-import android.widget.ImageView;
-import java.util.HashSet;
-import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public abstract class g85 extends FrameLayout implements zjb {
+public final class g85 implements um5 {
 
     /* renamed from: a */
-    public oia f20769a;
+    public float f20625a;
 
     /* renamed from: b */
-    public oia f20770b;
+    public TLRPC.FileLocation f20626b;
 
     /* renamed from: c */
-    public ImageView f20771c;
+    public TLRPC.FileLocation f20627c;
 
     /* renamed from: d */
-    public ImageView f20772d;
+    public fm5 f20628d;
 
     /* renamed from: e */
-    public byte f20773e;
+    public final long f20629e;
 
     /* renamed from: f */
-    public boolean f20774f;
+    public final /* synthetic */ v85 f20630f;
 
-    /* renamed from: h */
-    public int f20775h;
+    public g85(v85 v85Var, long j) {
+        this.f20630f = v85Var;
+        this.f20629e = j;
+    }
 
-    /* renamed from: n */
-    public byte f20776n;
+    @Override // p000.um5
+    /* renamed from: C */
+    public final boolean mo764C() {
+        return false;
+    }
 
-    /* renamed from: r */
-    public Paint f20777r;
+    @Override // p000.um5
+    /* renamed from: N */
+    public final void mo765N(float f) {
+        this.f20630f.f78088k1.m7422O(this.f20628d, f);
+        m7805a(f);
+    }
 
     /* renamed from: a */
-    public final void m8441a(int i, int i2) {
-        oia oiaVar = this.f20769a;
-        elb.m6716q(oiaVar);
-        ImageView imageView = this.f20771c;
-        elb.m6716q(imageView);
-        oiaVar.setTextColor(i2);
-        oiaVar.setTag(null);
-        imageView.setColorFilter(new PorterDuffColorFilter(i, PorterDuff.Mode.MULTIPLY));
-        imageView.setTag(null);
-    }
-
-    /* renamed from: b */
-    public final void m8442b(int i, String str, boolean z) {
-        this.f20769a.mo17750l(str, false);
-        oia oiaVar = this.f20770b;
-        oiaVar.mo17750l(null, false);
-        ImageView imageView = this.f20771c;
-        imageView.setImageResource(i);
-        imageView.setVisibility(0);
-        oiaVar.setVisibility(8);
-        this.f20772d.setVisibility(8);
-        imageView.setPadding(0, AbstractC1097nl.m16645M(7.0f), 0, 0);
-        this.f20774f = z;
-        setWillNotDraw(!z);
-    }
-
-    public oia getTextView() {
-        return this.f20769a;
-    }
-
-    public ImageView getValueImageView() {
-        return this.f20772d;
-    }
-
-    public oia getValueTextView() {
-        return this.f20770b;
-    }
-
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        float m16645M;
-        int i;
-        ImageView imageView = this.f20771c;
-        if (this.f20774f) {
-            if (s76.f65639a0) {
-                m16645M = 0.0f;
-            } else {
-                m16645M = AbstractC1097nl.m16645M(imageView.getVisibility() == 0 ? 68.0f : 20.0f);
+    public final void m7805a(float f) {
+        this.f20625a = f;
+        C1072mx c1072mx = this.f20630f.f77976I1;
+        if (c1072mx != null) {
+            for (int i = 0; i < c1072mx.getChildCount(); i++) {
+                View childAt = c1072mx.getChildAt(i);
+                if (childAt instanceof bb5) {
+                    bb5 bb5Var = (bb5) childAt;
+                    if (bb5Var.m2110c()) {
+                        xa5 xa5Var = bb5Var.f4817y;
+                        xa5Var.setProgress(f);
+                        if (f < 1.0f) {
+                            AbstractC0361gm.m8860Y3(xa5Var, true, 1.0f, true, true);
+                        } else {
+                            AbstractC0361gm.m8860Y3(xa5Var, false, 1.0f, true, true);
+                        }
+                    }
+                }
             }
-            float f = m16645M;
-            float measuredHeight = getMeasuredHeight() - 1;
-            int measuredWidth = getMeasuredWidth();
-            if (s76.f65639a0) {
-                i = AbstractC1097nl.m16645M(imageView.getVisibility() == 0 ? 68.0f : 20.0f);
-            } else {
-                i = 0;
-            }
-            canvas.drawLine(f, measuredHeight, measuredWidth - i, getMeasuredHeight() - 1, this.f20777r);
         }
     }
 
-    @Override // android.view.View
-    public final void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo accessibilityNodeInfo) {
-        super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
-        CharSequence text = this.f20769a.getText();
-        if (TextUtils.isEmpty(text)) {
-            return;
-        }
-        CharSequence text2 = this.f20770b.getText();
-        if (TextUtils.isEmpty(text2)) {
-            accessibilityNodeInfo.setText(text);
-            return;
-        }
-        accessibilityNodeInfo.setText(((Object) text) + ": " + ((Object) text2));
+    @Override // p000.um5
+    /* renamed from: c */
+    public final boolean mo768c() {
+        return true;
     }
 
-    @Override // android.widget.FrameLayout, android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
-        int m16645M;
-        byte b = this.f20776n;
-        byte b2 = this.f20773e;
-        oia oiaVar = this.f20769a;
-        ImageView imageView = this.f20772d;
-        ImageView imageView2 = this.f20771c;
-        int i5 = i4 - i2;
-        int i6 = i3 - i;
-        oia oiaVar2 = this.f20770b;
-        int textHeight = (i5 - oiaVar2.getTextHeight()) / 2;
-        int m16645M2 = s76.f65639a0 ? AbstractC1097nl.m16645M(b2) : 0;
-        oiaVar2.layout(m16645M2, textHeight, oiaVar2.getMeasuredWidth() + m16645M2, oiaVar2.getMeasuredHeight() + textHeight);
-        int textHeight2 = (i5 - oiaVar.getTextHeight()) / 2;
-        if (s76.f65639a0) {
-            m16645M = (getMeasuredWidth() - oiaVar.getMeasuredWidth()) - AbstractC1097nl.m16645M(imageView2.getVisibility() == 0 ? this.f20775h : b2);
-        } else {
-            m16645M = AbstractC1097nl.m16645M(imageView2.getVisibility() == 0 ? this.f20775h : b2);
-        }
-        oiaVar.layout(m16645M, textHeight2, oiaVar.getMeasuredWidth() + m16645M, oiaVar.getMeasuredHeight() + textHeight2);
-        if (imageView2.getVisibility() == 0) {
-            int m16645M3 = AbstractC1097nl.m16645M(5.0f);
-            int m16645M4 = !s76.f65639a0 ? AbstractC1097nl.m16645M(b) : (i6 - imageView2.getMeasuredWidth()) - AbstractC1097nl.m16645M(b);
-            imageView2.layout(m16645M4, m16645M3, imageView2.getMeasuredWidth() + m16645M4, imageView2.getMeasuredHeight() + m16645M3);
-        }
-        if (imageView.getVisibility() == 0) {
-            int measuredHeight = (i5 - imageView.getMeasuredHeight()) / 2;
-            int m16645M5 = s76.f65639a0 ? AbstractC1097nl.m16645M(23.0f) : (i6 - imageView.getMeasuredWidth()) - AbstractC1097nl.m16645M(23.0f);
-            imageView.layout(m16645M5, measuredHeight, imageView.getMeasuredWidth() + m16645M5, imageView.getMeasuredHeight() + measuredHeight);
-        }
+    @Override // p000.um5
+    public final qc8 getCloseIntoObject() {
+        return null;
     }
 
-    @Override // android.widget.FrameLayout, android.view.View
-    public void onMeasure(int i, int i2) {
-        ImageView imageView = this.f20772d;
-        int size = View.MeasureSpec.getSize(i);
-        int m16645M = AbstractC1097nl.m16645M(48.0f);
-        oia oiaVar = this.f20770b;
-        oiaVar.measure(bi8.m2816e(this.f20773e, size, TLObject.FLAG_31), View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(20.0f), TLObject.FLAG_30));
-        this.f20769a.measure(View.MeasureSpec.makeMeasureSpec((size - AbstractC1097nl.m16645M(r2 + 71)) - oiaVar.getTextWidth(), TLObject.FLAG_31), View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(20.0f), TLObject.FLAG_30));
-        ImageView imageView2 = this.f20771c;
-        if (imageView2.getVisibility() == 0) {
-            imageView2.measure(View.MeasureSpec.makeMeasureSpec(size, TLObject.FLAG_31), View.MeasureSpec.makeMeasureSpec(m16645M, TLObject.FLAG_31));
-        }
-        if (imageView.getVisibility() == 0) {
-            imageView.measure(View.MeasureSpec.makeMeasureSpec(size, TLObject.FLAG_31), View.MeasureSpec.makeMeasureSpec(m16645M, TLObject.FLAG_31));
-        }
-        setMeasuredDimension(size, AbstractC1097nl.m16645M(50.0f) + (this.f20774f ? 1 : 0));
+    @Override // p000.um5
+    public final String getInitialSearchString() {
+        return null;
     }
 
-    public void setOffsetFromImage(int i) {
-        this.f20775h = i;
+    @Override // p000.um5
+    /* renamed from: p */
+    public final void mo769p(gsb gsbVar, gsb gsbVar2, double d, String str, TLRPC.PhotoSize photoSize, TLRPC.PhotoSize photoSize2, boolean z, TLRPC.VideoSize videoSize) {
+        AbstractC0361gm.m8909h3(new hf1(this, gsbVar, gsbVar2, videoSize, d, str, photoSize2, photoSize));
     }
 
-    public void setTextColor(int i) {
-        oia oiaVar = this.f20769a;
-        elb.m6716q(oiaVar);
-        oiaVar.setTextColor(i);
+    @Override // p000.um5
+    /* renamed from: b0 */
+    public final void mo767b0() {
     }
 
-    @Override // p000.zjb
-    public final void updateColors() {
-        try {
-            this.f20777r.setColor(gkb.m9656x0(null, gkb.f23564Vg, false));
-            invalidate();
-        } catch (Exception e) {
-            f84.m7252g(e);
-        }
-    }
-
-    @Override // p000.zjb
-    public final void addColorKeys(HashSet hashSet) {
+    @Override // p000.um5
+    /* renamed from: V */
+    public final void mo766V(boolean z, boolean z2) {
     }
 }

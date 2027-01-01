@@ -1,34 +1,20 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class ysb extends AnimatorListenerAdapter {
+public abstract class ysb extends TLObject {
+    public long access_hash;
+
+    /* renamed from: id */
+    public long f90765id;
+    public int msg_id;
+    public String slug;
 
     /* renamed from: a */
-    public final /* synthetic */ byte f88210a;
-
-    /* renamed from: b */
-    public final /* synthetic */ zsb f88211b;
-
-    public /* synthetic */ ysb(zsb zsbVar, byte b) {
-        this.f88210a = b;
-        this.f88211b = zsbVar;
-    }
-
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        byte b = this.f88210a;
-        zsb zsbVar = this.f88211b;
-        switch (b) {
-            case 0:
-                zsbVar.f91344b.f16303s.setVisibility(8);
-                break;
-            default:
-                zsbVar.f91344b.f16294a.setVisibility(8);
-                break;
-        }
+    public static ysb m33214a(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (ysb) TLObject.TLdeserialize("InputGroupCall", i != -1945083841 ? i != -659913713 ? i != -33127873 ? null : new btb() : new zsb() : new atb(), inputSerializedData, i, z);
     }
 }

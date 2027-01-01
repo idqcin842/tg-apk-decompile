@@ -1,31 +1,31 @@
 .class public Lorg/telegram/ui/Components/PollVotesAlert$UserCell;
 .super Landroid/widget/LinearLayout;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lzjb;
+.implements Lp7e;
 
 
 # instance fields
-.field public E:Ljava/util/ArrayList;
+.field public H:Ljava/util/ArrayList;
 
-.field public final synthetic F:Log8;
+.field public final synthetic I:Lhi8;
 
-.field public final a:Lqb0;
+.field public final a:Lmc0;
 
-.field public final b:Loia;
+.field public final b:Ldja;
 
 .field public final c:Landroid/widget/TextView;
 
 .field public final d:Landroid/widget/TextView;
 
-.field public final e:Le90;
+.field public final e:Lca0;
 
-.field public final f:Ljya;
+.field public final f:Lvya;
 
-.field public h:Lorg/telegram/tgnet/TLRPC$User;
+.field public h:Lioc;
 
-.field public n:Lorg/telegram/tgnet/TLRPC$Chat;
+.field public n:Lkjb;
 
 .field public r:Ljava/lang/CharSequence;
 
@@ -39,11 +39,11 @@
 
 
 # direct methods
-.method public constructor <init>(Log8;Landroid/content/Context;)V
+.method public constructor <init>(Lhi8;Landroid/content/Context;)V
     .locals 13
 
     .line 1
-    iput-object p1, p0, Lorg/telegram/ui/Components/PollVotesAlert$UserCell;->F:Log8;
+    iput-object p1, p0, Lorg/telegram/ui/Components/PollVotesAlert$UserCell;->I:Lhi8;
 
     .line 2
     .line 3
@@ -85,7 +85,7 @@
 
     .line 22
     .line 23
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 24
     .line 25
@@ -93,7 +93,7 @@
     move-result v2
 
     .line 27
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 28
     .line 29
@@ -106,32 +106,32 @@
     .line 32
     .line 33
     .line 34
-    new-instance p1, Le90;
+    new-instance p1, Lca0;
 
     .line 35
     .line 36
     const/4 v1, 0x0
 
     .line 37
-    invoke-direct {p1, v1}, Le90;-><init>(Lckb;)V
+    invoke-direct {p1, v1}, Lca0;-><init>(Ls7e;)V
 
     .line 38
     .line 39
     .line 40
-    iput-object p1, p0, Lorg/telegram/ui/Components/PollVotesAlert$UserCell;->e:Le90;
+    iput-object p1, p0, Lorg/telegram/ui/Components/PollVotesAlert$UserCell;->e:Lca0;
 
     .line 41
     .line 42
-    new-instance p1, Lqb0;
+    new-instance p1, Lmc0;
 
     .line 43
     .line 44
-    invoke-direct {p1, p2}, Lqb0;-><init>(Landroid/content/Context;)V
+    invoke-direct {p1, p2}, Lmc0;-><init>(Landroid/content/Context;)V
 
     .line 45
     .line 46
     .line 47
-    iput-object p1, p0, Lorg/telegram/ui/Components/PollVotesAlert$UserCell;->a:Lqb0;
+    iput-object p1, p0, Lorg/telegram/ui/Components/PollVotesAlert$UserCell;->a:Lmc0;
 
     .line 48
     .line 49
@@ -139,7 +139,7 @@
 
     .line 50
     .line 51
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 52
     .line 53
@@ -147,7 +147,7 @@
     move-result v2
 
     .line 55
-    invoke-virtual {p1, v2}, Lqb0;->setRoundRadius(I)V
+    invoke-virtual {p1, v2}, Lmc0;->setRoundRadius(I)V
 
     .line 56
     .line 57
@@ -177,7 +177,7 @@
     const/4 v7, 0x0
 
     .line 69
-    invoke-static/range {v3 .. v9}, Lame;->t(IIIIIII)Landroid/widget/LinearLayout$LayoutParams;
+    invoke-static/range {v3 .. v9}, Lzch;->t(IIIIIII)Landroid/widget/LinearLayout$LayoutParams;
 
     .line 70
     .line 71
@@ -190,29 +190,29 @@
     .line 74
     .line 75
     .line 76
-    new-instance p1, Loia;
+    new-instance p1, Ldja;
 
     .line 77
     .line 78
-    invoke-direct {p1, p2}, Loia;-><init>(Landroid/content/Context;)V
+    invoke-direct {p1, p2}, Ldja;-><init>(Landroid/content/Context;)V
 
     .line 79
     .line 80
     .line 81
-    iput-object p1, p0, Lorg/telegram/ui/Components/PollVotesAlert$UserCell;->b:Loia;
+    iput-object p1, p0, Lorg/telegram/ui/Components/PollVotesAlert$UserCell;->b:Ldja;
 
     .line 82
     .line 83
-    sget v2, Lgkb;->j5:I
+    sget v2, Lw7e;->d5:I
 
     .line 84
     .line 85
-    invoke-static {p1, v2, v1}, Lelb;->V(Loia;ILckb;)V
+    invoke-static {p1, v2, v1}, Lz8e;->V(Ldja;ILs7e;)V
 
     .line 86
     .line 87
     .line 88
-    invoke-static {}, Lnl;->o()Landroid/graphics/Typeface;
+    invoke-static {}, Lgm;->o()Landroid/graphics/Typeface;
 
     .line 89
     .line 90
@@ -220,7 +220,7 @@
     move-result-object v3
 
     .line 92
-    invoke-virtual {p1, v3}, Loia;->setTypeface(Landroid/graphics/Typeface;)V
+    invoke-virtual {p1, v3}, Ldja;->setTypeface(Landroid/graphics/Typeface;)V
 
     .line 93
     .line 94
@@ -229,12 +229,12 @@
 
     .line 96
     .line 97
-    invoke-virtual {p1, v3}, Loia;->setTextSize(I)V
+    invoke-virtual {p1, v3}, Ldja;->setTextSize(I)V
 
     .line 98
     .line 99
     .line 100
-    sget-boolean v4, Ls76;->a0:Z
+    sget-boolean v4, Lx96;->a0:Z
 
     .line 101
     .line 102
@@ -249,7 +249,7 @@
     or-int/2addr v0, v3
 
     .line 106
-    invoke-virtual {p1, v0}, Loia;->setGravity(I)V
+    invoke-virtual {p1, v0}, Ldja;->setGravity(I)V
 
     .line 107
     .line 108
@@ -281,7 +281,7 @@
     const/4 v8, 0x0
 
     .line 120
-    invoke-static/range {v3 .. v10}, Lame;->q(IIFIIIII)Landroid/widget/LinearLayout$LayoutParams;
+    invoke-static/range {v3 .. v10}, Lzch;->q(IIFIIIII)Landroid/widget/LinearLayout$LayoutParams;
 
     .line 121
     .line 122
@@ -307,11 +307,11 @@
 
     .line 133
     .line 134
-    sget v3, Lgkb;->r5:I
+    sget v3, Lw7e;->l5:I
 
     .line 135
     .line 136
-    invoke-static {v0, v3, v1}, Lelb;->W(Landroid/widget/TextView;ILckb;)V
+    invoke-static {v0, v3, v1}, Lz8e;->W(Landroid/widget/TextView;ILs7e;)V
 
     .line 137
     .line 138
@@ -350,7 +350,7 @@
     const/4 v9, 0x4
 
     .line 153
-    invoke-static/range {v5 .. v12}, Lame;->q(IIFIIIII)Landroid/widget/LinearLayout$LayoutParams;
+    invoke-static/range {v5 .. v12}, Lzch;->q(IIFIIIII)Landroid/widget/LinearLayout$LayoutParams;
 
     .line 154
     .line 155
@@ -376,7 +376,7 @@
 
     .line 166
     .line 167
-    invoke-static {v0, v2, v1}, Lelb;->W(Landroid/widget/TextView;ILckb;)V
+    invoke-static {v0, v2, v1}, Lz8e;->W(Landroid/widget/TextView;ILs7e;)V
 
     .line 168
     .line 169
@@ -395,7 +395,7 @@
     const/4 v9, 0x2
 
     .line 176
-    invoke-static/range {v5 .. v12}, Lame;->q(IIFIIIII)Landroid/widget/LinearLayout$LayoutParams;
+    invoke-static/range {v5 .. v12}, Lzch;->q(IIFIIIII)Landroid/widget/LinearLayout$LayoutParams;
 
     .line 177
     .line 178
@@ -408,7 +408,7 @@
     .line 181
     .line 182
     .line 183
-    new-instance p2, Ljya;
+    new-instance p2, Lvya;
 
     .line 184
     .line 185
@@ -416,12 +416,12 @@
 
     .line 186
     .line 187
-    invoke-direct {p2, v0, p1}, Ljya;-><init>(ILandroid/view/View;)V
+    invoke-direct {p2, v0, p1}, Lvya;-><init>(ILandroid/view/View;)V
 
     .line 188
     .line 189
     .line 190
-    iput-object p2, p0, Lorg/telegram/ui/Components/PollVotesAlert$UserCell;->f:Ljya;
+    iput-object p2, p0, Lorg/telegram/ui/Components/PollVotesAlert$UserCell;->f:Lvya;
 
     .line 191
     .line 192
@@ -434,7 +434,7 @@
     .locals 0
 
     .line 1
-    sget p0, Lgkb;->z9:I
+    sget p0, Lw7e;->t9:I
 
     .line 2
     .line 3
@@ -484,15 +484,15 @@
     .line 2
     .line 3
     .line 4
-    iget-object p0, p0, Lorg/telegram/ui/Components/PollVotesAlert$UserCell;->f:Ljya;
+    iget-object p0, p0, Lorg/telegram/ui/Components/PollVotesAlert$UserCell;->f:Lvya;
 
     .line 5
     .line 6
-    iget-object p0, p0, Ljya;->a:Lam;
+    iget-object p0, p0, Lvya;->a:Ltm;
 
     .line 7
     .line 8
-    invoke-virtual {p0}, Lam;->a()V
+    invoke-virtual {p0}, Ltm;->a()V
 
     .line 9
     .line 10
@@ -504,15 +504,15 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/PollVotesAlert$UserCell;->f:Ljya;
+    iget-object v0, p0, Lorg/telegram/ui/Components/PollVotesAlert$UserCell;->f:Lvya;
 
     .line 2
     .line 3
-    iget-object v0, v0, Ljya;->a:Lam;
+    iget-object v0, v0, Lvya;->a:Ltm;
 
     .line 4
     .line 5
-    invoke-virtual {v0}, Lam;->b()V
+    invoke-virtual {v0}, Ltm;->b()V
 
     .line 6
     .line 7
@@ -529,15 +529,15 @@
     .locals 10
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/PollVotesAlert$UserCell;->F:Log8;
+    iget-object v0, p0, Lorg/telegram/ui/Components/PollVotesAlert$UserCell;->I:Lhi8;
 
     .line 2
     .line 3
-    iget-object v1, v0, Log8;->C1:Landroid/graphics/RectF;
+    iget-object v1, v0, Lhi8;->F1:Landroid/graphics/RectF;
 
     .line 4
     .line 5
-    iget-object v0, v0, Log8;->w1:Landroid/graphics/Paint;
+    iget-object v0, v0, Lhi8;->z1:Landroid/graphics/Paint;
 
     .line 6
     .line 7
@@ -584,7 +584,7 @@
     .line 25
     .line 26
     .line 27
-    iget-object v2, p0, Lorg/telegram/ui/Components/PollVotesAlert$UserCell;->a:Lqb0;
+    iget-object v2, p0, Lorg/telegram/ui/Components/PollVotesAlert$UserCell;->a:Lmc0;
 
     .line 28
     .line 29
@@ -680,7 +680,7 @@
 
     .line 72
     .line 73
-    invoke-static {v5}, Lnl;->M(F)I
+    invoke-static {v5}, Lgm;->M(F)I
 
     .line 74
     .line 75
@@ -692,7 +692,7 @@
 
     .line 78
     .line 79
-    invoke-static {v5}, Lnl;->M(F)I
+    invoke-static {v5}, Lgm;->M(F)I
 
     .line 80
     .line 81
@@ -704,7 +704,7 @@
 
     .line 84
     :cond_1
-    invoke-static {v5}, Lnl;->M(F)I
+    invoke-static {v5}, Lgm;->M(F)I
 
     .line 85
     .line 86
@@ -712,7 +712,7 @@
     move-result v2
 
     .line 88
-    invoke-static {v4}, Lnl;->M(F)I
+    invoke-static {v4}, Lgm;->M(F)I
 
     .line 89
     .line 90
@@ -721,7 +721,7 @@
 
     .line 92
     :goto_0
-    sget-boolean v7, Ls76;->a0:Z
+    sget-boolean v7, Lx96;->a0:Z
 
     .line 93
     .line 94
@@ -752,7 +752,7 @@
 
     .line 105
     .line 106
-    invoke-static {v8}, Lnl;->M(F)I
+    invoke-static {v8}, Lgm;->M(F)I
 
     .line 107
     .line 108
@@ -773,7 +773,7 @@
     int-to-float v2, v2
 
     .line 115
-    invoke-static {v8}, Lnl;->M(F)I
+    invoke-static {v8}, Lgm;->M(F)I
 
     .line 116
     .line 117
@@ -792,7 +792,7 @@
     .line 122
     .line 123
     .line 124
-    invoke-static {v8}, Lnl;->M(F)I
+    invoke-static {v8}, Lgm;->M(F)I
 
     .line 125
     .line 126
@@ -803,7 +803,7 @@
     int-to-float v2, v2
 
     .line 129
-    invoke-static {v8}, Lnl;->M(F)I
+    invoke-static {v8}, Lgm;->M(F)I
 
     .line 130
     .line 131
@@ -835,7 +835,7 @@
 
     .line 144
     .line 145
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 146
     .line 147
@@ -843,7 +843,7 @@
     move-result v2
 
     .line 149
-    invoke-static {v4}, Lnl;->M(F)I
+    invoke-static {v4}, Lgm;->M(F)I
 
     .line 150
     .line 151
@@ -859,7 +859,7 @@
 
     .line 155
     .line 156
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 157
     .line 158
@@ -871,7 +871,7 @@
 
     .line 161
     .line 162
-    invoke-static {v4}, Lnl;->M(F)I
+    invoke-static {v4}, Lgm;->M(F)I
 
     .line 163
     .line 164
@@ -880,7 +880,7 @@
 
     .line 166
     :goto_1
-    sget-boolean v5, Ls76;->a0:Z
+    sget-boolean v5, Lx96;->a0:Z
 
     .line 167
     .line 168
@@ -907,7 +907,7 @@
     int-to-float v5, v2
 
     .line 178
-    invoke-static {v8}, Lnl;->M(F)I
+    invoke-static {v8}, Lgm;->M(F)I
 
     .line 179
     .line 180
@@ -928,7 +928,7 @@
     int-to-float v2, v2
 
     .line 187
-    invoke-static {v8}, Lnl;->M(F)I
+    invoke-static {v8}, Lgm;->M(F)I
 
     .line 188
     .line 189
@@ -947,7 +947,7 @@
     .line 194
     .line 195
     .line 196
-    invoke-static {v8}, Lnl;->M(F)I
+    invoke-static {v8}, Lgm;->M(F)I
 
     .line 197
     .line 198
@@ -958,7 +958,7 @@
     int-to-float v2, v2
 
     .line 201
-    invoke-static {v8}, Lnl;->M(F)I
+    invoke-static {v8}, Lgm;->M(F)I
 
     .line 202
     .line 203
@@ -983,7 +983,7 @@
 
     .line 212
     .line 213
-    sget-boolean v0, Ls76;->a0:Z
+    sget-boolean v0, Lx96;->a0:Z
 
     .line 214
     .line 215
@@ -1003,7 +1003,7 @@
 
     .line 221
     :cond_6
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 222
     .line 223
@@ -1041,7 +1041,7 @@
     move-result v0
 
     .line 238
-    sget-boolean v2, Ls76;->a0:Z
+    sget-boolean v2, Lx96;->a0:Z
 
     .line 239
     .line 240
@@ -1049,7 +1049,7 @@
 
     .line 241
     .line 242
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 243
     .line 244
@@ -1086,7 +1086,7 @@
     int-to-float v8, p0
 
     .line 257
-    sget-object v9, Lgkb;->j0:Landroid/graphics/Paint;
+    sget-object v9, Lw7e;->h0:Landroid/graphics/Paint;
 
     .line 258
     .line 259
@@ -1130,7 +1130,7 @@
 
     .line 12
     .line 13
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 14
     .line 15
@@ -1181,7 +1181,7 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/PollVotesAlert$UserCell;->f:Ljya;
+    iget-object v0, p0, Lorg/telegram/ui/Components/PollVotesAlert$UserCell;->f:Lvya;
 
     .line 2
     .line 3
@@ -1190,7 +1190,7 @@
     .line 4
     .line 5
     :try_start_0
-    iget-object v0, v0, Ljya;->a:Lam;
+    iget-object v0, v0, Lvya;->a:Ltm;
 
     .line 6
     .line 7
@@ -1213,7 +1213,7 @@
 
     .line 13
     .line 14
-    iget-object v1, v0, Lam;->G:Ljava/lang/Integer;
+    iget-object v1, v0, Ltm;->J:Ljava/lang/Integer;
 
     .line 15
     .line 16
@@ -1221,23 +1221,23 @@
 
     .line 17
     .line 18
-    sget v1, Lgkb;->z9:I
+    sget v1, Lw7e;->t9:I
 
     .line 19
     .line 20
-    iget-object v2, p0, Lorg/telegram/ui/Components/PollVotesAlert$UserCell;->F:Log8;
+    iget-object v2, p0, Lorg/telegram/ui/Components/PollVotesAlert$UserCell;->I:Lhi8;
 
     .line 21
     .line 22
-    sget-object v3, Log8;->H1:Lbn;
+    sget-object v3, Lhi8;->K1:Lun;
 
     .line 23
     .line 24
-    iget-object v2, v2, Llu0;->H0:Lckb;
+    iget-object v2, v2, Lbv0;->K0:Ls7e;
 
     .line 25
     .line 26
-    invoke-static {v1, v2}, Lgkb;->w0(ILckb;)I
+    invoke-static {v1, v2}, Lw7e;->u0(ILs7e;)I
 
     .line 27
     .line 28
@@ -1253,12 +1253,12 @@
     move-result-object v1
 
     .line 34
-    invoke-virtual {v0, v1}, Lam;->k(Ljava/lang/Integer;)V
+    invoke-virtual {v0, v1}, Ltm;->k(Ljava/lang/Integer;)V
 
     .line 35
     .line 36
     .line 37
-    iget-object p0, p0, Lorg/telegram/ui/Components/PollVotesAlert$UserCell;->b:Loia;
+    iget-object p0, p0, Lorg/telegram/ui/Components/PollVotesAlert$UserCell;->b:Ldja;
 
     .line 38
     .line 39
@@ -1280,7 +1280,7 @@
     move-exception p0
 
     .line 46
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 47
     .line 48

@@ -1,52 +1,74 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
+import android.util.SparseArray;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class qo4 extends AnimatorListenerAdapter {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class qo4 implements rx9 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f60311a;
+    public final SparseArray f63538a;
 
     /* renamed from: b */
-    public final /* synthetic */ to4 f60312b;
+    public final SparseArray f63539b;
 
-    public /* synthetic */ qo4(to4 to4Var, byte b) {
-        this.f60311a = b;
-        this.f60312b = to4Var;
+    /* renamed from: c */
+    public final long f63540c;
+
+    /* renamed from: d */
+    public final long f63541d;
+
+    /* renamed from: e */
+    public final int f63542e;
+
+    public qo4(SparseArray sparseArray, SparseArray sparseArray2, long j, long j2, int i) {
+        this.f63538a = sparseArray;
+        this.f63539b = sparseArray2;
+        this.f63540c = j;
+        this.f63541d = j2;
+        this.f63542e = i;
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        byte b = this.f60311a;
-        to4 to4Var = this.f60312b;
-        switch (b) {
-            case 0:
-                super.onAnimationEnd(animator);
-                to4Var.f70963b.f34670d = 0.0f;
-                to4Var.f70970e0 = null;
-                to4Var.m25989j(to4Var.f70950M);
-                break;
-            case 1:
-                super.onAnimationEnd(animator);
-                to4Var.f70963b.f34670d = 0.0f;
-                to4Var.f70970e0 = null;
-                to4Var.m25989j(to4Var.f70950M);
-                break;
-            case 2:
-                super.onAnimationEnd(animator);
-                to4Var.f70963b.f34670d = 0.0f;
-                to4Var.f70970e0 = null;
-                to4Var.m25989j(to4Var.f70950M);
-                break;
-            default:
-                super.onAnimationEnd(animator);
-                to4Var.f70963b.f34670d = 0.0f;
-                to4Var.f70970e0 = null;
-                to4Var.m25989j(to4Var.f70950M);
-                break;
+    @Override // p000.rx9
+    /* renamed from: c */
+    public final boolean mo2481c() {
+        return true;
+    }
+
+    @Override // p000.rx9
+    /* renamed from: d */
+    public final boolean mo2482d() {
+        return false;
+    }
+
+    @Override // p000.rx9
+    /* renamed from: f */
+    public final qx9 mo2483f(long j) {
+        SparseArray sparseArray = this.f63538a;
+        int i = this.f63542e;
+        long[] jArr = (long[]) sparseArray.get(i);
+        SparseArray sparseArray2 = this.f63539b;
+        long[] jArr2 = (long[]) sparseArray2.get(i);
+        if (jArr == null || jArr2 == null) {
+            jArr = (long[]) sparseArray.get(i);
+            jArr2 = (long[]) sparseArray2.get(i);
+            if (jArr == null || jArr2 == null) {
+                jArr = (long[]) sparseArray.valueAt(0);
+                jArr2 = (long[]) sparseArray2.valueAt(0);
+            }
         }
+        if (jArr.length == 0 || j < jArr[0]) {
+            tx9 tx9Var = new tx9(0L, this.f63541d);
+            return new qx9(tx9Var, tx9Var);
+        }
+        int m13836f = jwe.m13836f(jArr, j, true);
+        tx9 tx9Var2 = new tx9(jArr[m13836f], jArr2[m13836f]);
+        return new qx9(tx9Var2, tx9Var2);
+    }
+
+    @Override // p000.rx9
+    /* renamed from: h */
+    public final long mo2484h() {
+        return this.f63540c;
     }
 }

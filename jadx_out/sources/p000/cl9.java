@@ -1,30 +1,31 @@
 package p000;
 
-import android.opengl.GLES20;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public class cl9 extends ea0 {
+public final /* synthetic */ class cl9 {
 
-    /* renamed from: d */
-    public final int f9000d;
+    /* renamed from: a */
+    public final /* synthetic */ byte f8910a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public cl9(String str, byte b) {
-        super("uniform mat4 uTextureMatrix;\nattribute vec4 aPosition;\nattribute vec4 aTextureCoord;\nvarying vec2 vTextureCoord;\nvarying vec2 vScreenTextureCoord;\nvoid main() {\n    gl_Position = aPosition;\n    vTextureCoord = (uTextureMatrix * vec4(aTextureCoord.xy, 0.0, 1.0)).xy;\n    vScreenTextureCoord = aPosition.xy * 0.5 + 0.5;\n}\n", str);
-        switch (b) {
-            case 1:
-                super("attribute vec4 aPosition;\nattribute vec4 aTextureCoord;\nvarying vec2 vTextureCoord;\nvoid main() {\n    gl_Position = aPosition;\n    vTextureCoord = aTextureCoord.xy;\n}\n", str);
-                this.f9000d = GLES20.glGetUniformLocation(this.f14988a, "texOffset");
-                break;
-            default:
-                this.f9000d = GLES20.glGetUniformLocation(this.f14988a, "uTextureMatrix");
-                break;
-        }
+    /* renamed from: b */
+    public final /* synthetic */ si8 f8911b;
+
+    public /* synthetic */ cl9(si8 si8Var, byte b) {
+        this.f8910a = b;
+        this.f8911b = si8Var;
     }
 
-    public cl9() {
-        super("attribute vec4 aPosition;\nattribute vec4 aTextureCoord;\nvarying vec2 vTextureCoord;\nvoid main() {\n    gl_Position = aPosition;\n    vTextureCoord = aTextureCoord.xy;\n}\n", hl9.f27408G);
-        this.f9000d = GLES20.glGetUniformLocation(this.f14988a, "texOffset");
+    /* renamed from: a */
+    public final void m3833a(Exception exc) {
+        byte b = this.f8910a;
+        si8 si8Var = this.f8911b;
+        switch (b) {
+            case 0:
+                ((kn9) si8Var.f69535b).f38253i.post(new an9(si8Var, exc, (byte) 0));
+                break;
+            default:
+                ((kn9) si8Var.f69535b).f38253i.post(new an9(si8Var, exc, (byte) 1));
+                break;
+        }
     }
 }

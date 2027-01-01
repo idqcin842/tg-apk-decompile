@@ -1,50 +1,40 @@
 package p000;
 
-import android.content.Context;
-import android.view.View;
-import android.view.ViewGroup;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.p005tl.TL_stories;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class szb extends m49 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public class szb extends lzb {
+    public TL_stories.TL_geoPointAddress address;
+    public int flags;
+    public kpb geo;
 
-    /* renamed from: c */
-    public Context f68841c;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "mediaAreaGeoPoint";
+    }
 
-    /* renamed from: d */
-    public View f68842d;
-
-    /* renamed from: e */
-    public int f68843e;
-
-    /* renamed from: D */
-    public final void m25342D(View view) {
-        if (this.f68842d == view) {
-            return;
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.coordinates = mzb.m17232a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.geo = kpb.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.address = TL_stories.TL_geoPointAddress.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
         }
-        this.f68843e++;
-        this.f68842d = view;
-        mo6828g(1);
     }
 
-    @Override // p000.m49
-    /* renamed from: b */
-    public final int mo408b() {
-        return 2;
-    }
-
-    @Override // p000.m49
-    /* renamed from: d */
-    public final int mo409d(int i) {
-        if (i == 0) {
-            return 0;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-891992787);
+        outputSerializedData.writeInt32(this.flags);
+        this.coordinates.serializeToStream(outputSerializedData);
+        this.geo.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.address.serializeToStream(outputSerializedData);
         }
-        return this.f68843e;
-    }
-
-    @Override // p000.m49
-    /* renamed from: x */
-    public final j59 mo411x(ViewGroup viewGroup, int i) {
-        return i == 0 ? new r39(new enb(this.f68841c, (byte) 1)) : new r39(this.f68842d);
     }
 }

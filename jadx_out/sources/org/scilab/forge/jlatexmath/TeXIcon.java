@@ -9,7 +9,7 @@ import ru.noties.jlatexmath.awt.RenderingHints;
 import ru.noties.jlatexmath.awt.geom.AffineTransform;
 import ru.noties.jlatexmath.swing.Icon;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 public class TeXIcon implements Icon {
     private static final int MAX_PIXELS = 4096;
@@ -19,14 +19,14 @@ public class TeXIcon implements Icon {
     private Box box;
 
     /* renamed from: fg */
-    private Color f49813fg;
+    private Color f51674fg;
     private Insets insets;
     public boolean isColored;
     private final float size;
 
     public TeXIcon(Box box, float f, boolean z) {
         this.insets = new Insets(0, 0, 0, 0);
-        this.f49813fg = null;
+        this.f51674fg = null;
         this.isColored = false;
         this.box = box;
         float f2 = defaultSize;
@@ -109,7 +109,7 @@ public class TeXIcon implements Icon {
         graphics2D.setRenderingHint(RenderingHints.KEY_TEXT_ANTIALIASING, RenderingHints.VALUE_TEXT_ANTIALIAS_ON);
         float f = this.size;
         graphics2D.scale(f, f);
-        Color color2 = this.f49813fg;
+        Color color2 = this.f51674fg;
         if (color2 != null) {
             graphics2D.setColor(color2);
         } else if (component != null) {
@@ -127,7 +127,7 @@ public class TeXIcon implements Icon {
     }
 
     public void setForeground(Color color) {
-        this.f49813fg = color;
+        this.f51674fg = color;
     }
 
     public void setIconHeight(int i, int i2) {

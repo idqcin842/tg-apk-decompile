@@ -1,100 +1,160 @@
 package p000;
 
 import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffColorFilter;
-import android.graphics.RectF;
-import android.graphics.drawable.Drawable;
+import android.graphics.Matrix;
+import android.view.TextureView;
 import android.view.View;
-import org.telegram.messenger.ImageReceiver;
-import org.telegram.messenger.web.R;
-import org.telegram.tgnet.TLRPC;
+import android.widget.FrameLayout;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: ny */
 /* loaded from: classes2.dex */
-public final class C1110ny extends View {
+public class C1110ny extends FrameLayout {
 
     /* renamed from: a */
-    public final ImageReceiver f47242a;
+    public final RunnableC1073my f48537a;
 
     /* renamed from: b */
-    public final Drawable f47243b;
+    public float f48538b;
 
     /* renamed from: c */
-    public final Paint f47244c;
+    public int f48539c;
 
     /* renamed from: d */
-    public final Paint f47245d;
+    public boolean f48540d;
+
+    /* renamed from: e */
+    public int f48541e;
+
+    /* renamed from: f */
+    public final Matrix f48542f;
 
     public C1110ny(Context context) {
         super(context);
-        Paint paint = new Paint(1);
-        this.f47244c = paint;
-        this.f47245d = new Paint(1);
-        ImageReceiver imageReceiver = new ImageReceiver(this);
-        this.f47242a = imageReceiver;
-        imageReceiver.setAlpha(0.0f);
-        imageReceiver.f49929h1 = new C1039m0(this, (byte) 20);
-        this.f47243b = context.getDrawable(R.drawable.input_attach).mutate().getConstantState().newDrawable();
-        paint.setStyle(Paint.Style.STROKE);
-        paint.setStrokeWidth(AbstractC1097nl.m16645M(3.0f));
-        paint.setStrokeCap(Paint.Cap.ROUND);
+        this.f48542f = new Matrix();
+        this.f48539c = 0;
+        this.f48537a = new RunnableC1073my(this, (byte) 0);
     }
 
-    @Override // android.view.View
-    public final void onAttachedToWindow() {
-        super.onAttachedToWindow();
-        this.f47242a.m17947I();
-    }
-
-    @Override // android.view.View
-    public final void onDetachedFromWindow() {
-        super.onDetachedFromWindow();
-        this.f47242a.m17949K();
-    }
-
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        super.onDraw(canvas);
-        RectF rectF = AbstractC1097nl.f46076P;
-        rectF.set(0.0f, 0.0f, getWidth(), AbstractC1097nl.m16645M(10.0f) + getHeight());
-        canvas.drawRoundRect(rectF, AbstractC1097nl.m16645M(10.0f), AbstractC1097nl.m16645M(10.0f), this.f47245d);
-        float m16645M = AbstractC1097nl.m16645M(42.0f);
-        float m16645M2 = AbstractC1097nl.m16645M(42.0f);
-        ImageReceiver imageReceiver = this.f47242a;
-        imageReceiver.m17981i0((getWidth() / 2.0f) - AbstractC1097nl.m16645M(66.0f), (getHeight() / 2.0f) - (AbstractC1097nl.m16645M(42.0f) / 2.0f), m16645M, m16645M2);
-        imageReceiver.m17979h(canvas, null);
-        Paint paint = this.f47244c;
-        canvas.drawLine((getWidth() / 2.0f) - AbstractC1097nl.m16645M(8.0f), getHeight() / 2.0f, (getWidth() / 2.0f) + AbstractC1097nl.m16645M(8.0f), getHeight() / 2.0f, paint);
-        canvas.drawLine(getWidth() / 2.0f, (getHeight() / 2.0f) - AbstractC1097nl.m16645M(8.0f), getWidth() / 2.0f, AbstractC1097nl.m16645M(8.0f) + (getHeight() / 2.0f), paint);
-        int m16645M3 = AbstractC1097nl.m16645M(24.0f) + (getWidth() / 2);
-        int height = (getHeight() / 2) - (AbstractC1097nl.m16645M(42.0f) / 2);
-        int m16645M4 = AbstractC1097nl.m16645M(66.0f) + (getWidth() / 2);
-        int m16645M5 = (AbstractC1097nl.m16645M(42.0f) / 2) + (getHeight() / 2);
-        Drawable drawable = this.f47243b;
-        drawable.setBounds(m16645M3, height, m16645M4, m16645M5);
-        drawable.draw(canvas);
-    }
-
-    public void setAttachBot(TLRPC.TL_attachMenuBot tL_attachMenuBot) {
-        TLRPC.TL_attachMenuBotIcon m10866l0 = ho6.m10866l0(tL_attachMenuBot);
-        if (m10866l0 != null) {
-            this.f47242a.m17972d0(vj5.m27607b(m10866l0.icon), "42_42", zk3.m32462f(m10866l0.icon, gkb.f24051q5, 1.0f, null), "svg", tL_attachMenuBot, 0);
+    /* renamed from: a */
+    public final void m18079a(float f, int i) {
+        if (this.f48538b != f) {
+            this.f48538b = f;
+            this.f48541e = i;
+            requestLayout();
         }
     }
 
-    @Override // android.view.View
-    public void setBackgroundColor(int i) {
-        this.f47245d.setColor(i);
+    public float getAspectRatio() {
+        return this.f48538b;
     }
 
-    public void setColor(int i) {
-        PorterDuff.Mode mode = PorterDuff.Mode.SRC_IN;
-        this.f47243b.setColorFilter(i, mode);
-        this.f47244c.setColor(i);
-        this.f47242a.f49946p1 = new PorterDuffColorFilter(i, mode);
+    public int getResizeMode() {
+        return this.f48539c;
+    }
+
+    public int getVideoRotation() {
+        return this.f48541e;
+    }
+
+    /* JADX WARN: Code restructure failed: missing block: B:20:0x004b, code lost:
+    
+        if (r4 > 0.0f) goto L31;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:21:0x0065, code lost:
+    
+        r1 = r1 / r4;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:23:0x0067, code lost:
+    
+        r2 = r2 * r4;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:44:0x0052, code lost:
+    
+        if (r4 <= 0.0f) goto L30;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:48:0x0063, code lost:
+    
+        if (r4 > 0.0f) goto L30;
+     */
+    @Override // android.widget.FrameLayout, android.view.View
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public void onMeasure(int i, int i2) {
+        float f;
+        super.onMeasure(i, i2);
+        if (this.f48538b > 0.0f) {
+            int measuredWidth = getMeasuredWidth();
+            int measuredHeight = getMeasuredHeight();
+            float f2 = measuredWidth;
+            float f3 = measuredHeight;
+            float f4 = (this.f48538b / (f2 / f3)) - 1.0f;
+            float abs = Math.abs(f4);
+            RunnableC1073my runnableC1073my = this.f48537a;
+            if (abs <= 0.01f) {
+                if (runnableC1073my.f45328b) {
+                    return;
+                }
+                runnableC1073my.f45328b = true;
+                ((C1110ny) runnableC1073my.f45329c).post(runnableC1073my);
+                return;
+            }
+            int i3 = this.f48539c;
+            if (i3 == 0) {
+                f = this.f48538b;
+            } else if (i3 == 1) {
+                float f5 = f2 / this.f48538b;
+                measuredHeight = (int) f5;
+            } else if (i3 == 2) {
+                float f6 = f3 * this.f48538b;
+                measuredWidth = (int) f6;
+            } else if (i3 == 3) {
+                f = this.f48538b;
+            } else if (i3 == 4) {
+                f = this.f48538b;
+            }
+            if (!runnableC1073my.f45328b) {
+                runnableC1073my.f45328b = true;
+                ((C1110ny) runnableC1073my.f45329c).post(runnableC1073my);
+            }
+            super.onMeasure(View.MeasureSpec.makeMeasureSpec(measuredWidth, TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(measuredHeight, TLObject.FLAG_30));
+            int childCount = getChildCount();
+            for (int i4 = 0; i4 < childCount; i4++) {
+                View childAt = getChildAt(i4);
+                if (childAt instanceof TextureView) {
+                    Matrix matrix = this.f48542f;
+                    matrix.reset();
+                    float width = getWidth() / 2;
+                    float height = getHeight() / 2;
+                    matrix.postRotate(this.f48541e, width, height);
+                    int i5 = this.f48541e;
+                    if (i5 == 90 || i5 == 270) {
+                        float height2 = getHeight() / getWidth();
+                        matrix.postScale(1.0f / height2, height2, width, height);
+                    }
+                    ((TextureView) childAt).setTransform(matrix);
+                    return;
+                }
+            }
+        }
+    }
+
+    public void setDrawingReady(boolean z) {
+        if (this.f48540d == z) {
+            return;
+        }
+        this.f48540d = z;
+    }
+
+    public void setResizeMode(int i) {
+        if (this.f48539c != i) {
+            this.f48539c = i;
+            requestLayout();
+        }
+    }
+
+    public void setAspectRatioListener(InterfaceC1036ly interfaceC1036ly) {
     }
 }

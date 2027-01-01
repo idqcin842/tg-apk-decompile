@@ -1,22 +1,57 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class nle implements lo7 {
+public final class nle {
 
     /* renamed from: a */
-    public static final nle f46211a = new nle();
+    public x83 f47510a;
 
-    static {
-        eqb.m6874x(eqb.m6866p(cjd.class, new ygd(1)));
-    }
+    /* renamed from: b */
+    public long f47511b;
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
-        }
-        throw null;
-    }
+    /* renamed from: c */
+    public long f47512c;
+
+    /* renamed from: d */
+    public int f47513d;
+
+    /* renamed from: e */
+    public int f47514e;
+
+    /* renamed from: k */
+    public boolean f47520k;
+
+    /* renamed from: m */
+    public mle f47522m;
+
+    /* renamed from: o */
+    public boolean f47524o;
+
+    /* renamed from: p */
+    public long f47525p;
+
+    /* renamed from: q */
+    public boolean f47526q;
+
+    /* renamed from: f */
+    public long[] f47515f = new long[0];
+
+    /* renamed from: g */
+    public int[] f47516g = new int[0];
+
+    /* renamed from: h */
+    public int[] f47517h = new int[0];
+
+    /* renamed from: i */
+    public long[] f47518i = new long[0];
+
+    /* renamed from: j */
+    public boolean[] f47519j = new boolean[0];
+
+    /* renamed from: l */
+    public boolean[] f47521l = new boolean[0];
+
+    /* renamed from: n */
+    public final zx7 f47523n = new zx7();
 }

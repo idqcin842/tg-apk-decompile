@@ -5,64 +5,63 @@ import java.util.TimerTask;
 import org.telegram.messenger.MediaController;
 import org.telegram.messenger.Utilities;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 public final class sv2 extends TimerTask {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f67737a;
+    public final /* synthetic */ byte f70547a;
 
     /* renamed from: b */
-    public final /* synthetic */ Object f67738b;
+    public final /* synthetic */ Object f70548b;
 
     /* renamed from: c */
-    public final /* synthetic */ Object f67739c;
+    public final /* synthetic */ Object f70549c;
 
     public /* synthetic */ sv2(Object obj, Object obj2, byte b) {
-        this.f67737a = b;
-        this.f67739c = obj;
-        this.f67738b = obj2;
+        this.f70547a = b;
+        this.f70549c = obj;
+        this.f70548b = obj2;
     }
 
     @Override // java.util.TimerTask, java.lang.Runnable
     public final void run() {
-        byte b = 2;
-        switch (this.f67737a) {
+        switch (this.f70547a) {
             case 0:
                 try {
-                    ((Timer) ((o02) this.f67739c).f47414h).cancel();
-                    ((o02) this.f67739c).f47414h = null;
+                    ((Timer) ((l02) this.f70549c).f39258h).cancel();
+                    ((l02) this.f70549c).f39258h = null;
                 } catch (Exception e) {
-                    f84.m7252g(e);
+                    u94.m28732g(e);
                 }
-                Utilities.f50157g.m10678b(new ms2((o02) this.f67739c, (String) this.f67738b, (byte) 2));
+                Utilities.f52013g.m31119b(new ns2((l02) this.f70549c, (String) this.f70548b, (byte) 3));
                 return;
             case 1:
-                no5 no5Var = (no5) this.f67739c;
+                ir5 ir5Var = (ir5) this.f70549c;
                 try {
-                    no5Var.f46407f.cancel();
-                    no5Var.f46407f = null;
+                    ir5Var.f31092f.cancel();
+                    ir5Var.f31092f = null;
                 } catch (Exception e2) {
-                    f84.m7252g(e2);
+                    u94.m28732g(e2);
                 }
-                AbstractC1097nl.m16739e3(new mo5(this, (String) this.f67738b, (byte) 0));
+                AbstractC0361gm.m8909h3(new hr5(this, (String) this.f70548b, (byte) 0));
                 return;
             case 2:
-                synchronized (((MediaController) this.f67739c).f50114x1) {
-                    AbstractC1097nl.m16739e3(new oj6(this, (w07) this.f67738b, b));
+                synchronized (((MediaController) this.f70549c).f51958u1) {
+                    AbstractC0361gm.m8909h3(new ye6((Object) this, this.f70548b, (byte) 14));
                 }
                 return;
             default:
-                zs9 zs9Var = (zs9) this.f67739c;
+                au9 au9Var = (au9) this.f70549c;
                 try {
-                    zs9Var.f91330n.cancel();
-                    zs9Var.f91330n = null;
+                    au9Var.f3278n.cancel();
+                    au9Var.f3278n = null;
                 } catch (Exception e3) {
-                    f84.m7252g(e3);
+                    u94.m28732g(e3);
                 }
-                String str = (String) this.f67738b;
-                zs9Var.getClass();
-                AbstractC1097nl.m16739e3(new vb9(zs9Var, str, (byte) 24));
+                String str = (String) this.f70548b;
+                au9Var.getClass();
+                AbstractC0361gm.m8909h3(new qk9(au9Var, str, (byte) 15));
                 return;
         }
     }

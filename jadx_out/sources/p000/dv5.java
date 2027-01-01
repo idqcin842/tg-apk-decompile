@@ -1,29 +1,42 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-import java.util.ArrayList;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class dv5 extends AbstractC0005a4 {
-    public static final Parcelable.Creator<dv5> CREATOR = new xyd((byte) 2);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class dv5 implements Runnable {
 
     /* renamed from: a */
-    public String f13689a;
+    public final /* synthetic */ byte f13446a;
 
     /* renamed from: b */
-    public String f13690b;
+    public final /* synthetic */ iv5 f13447b;
 
     /* renamed from: c */
-    public ArrayList f13691c;
+    public final /* synthetic */ mzc f13448c;
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29782l(parcel, 2, this.f13689a);
-        wse.m29782l(parcel, 3, this.f13690b);
-        wse.m29786p(parcel, 4, this.f13691c);
-        wse.m29789s(parcel, m29788r);
+    /* renamed from: d */
+    public final /* synthetic */ long f13449d;
+
+    public /* synthetic */ dv5(iv5 iv5Var, mzc mzcVar, long j, byte b) {
+        this.f13446a = b;
+        this.f13447b = iv5Var;
+        this.f13448c = mzcVar;
+        this.f13449d = j;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f13446a;
+        mzc mzcVar = this.f13448c;
+        iv5 iv5Var = this.f13447b;
+        switch (b) {
+            case 0:
+                ra7.m25539w1(iv5Var.f6389a).m25805q4(mzcVar.users, false);
+                vn0.m30238b(iv5Var.f6389a).m30240c(this.f13449d, mzcVar.bot_id, mzcVar.query_id, false);
+                break;
+            default:
+                ra7.m25539w1(iv5Var.f6389a).m25805q4(mzcVar.users, false);
+                vn0.m30238b(iv5Var.f6389a).m30240c(this.f13449d, mzcVar.bot_id, mzcVar.query_id, false);
+                break;
+        }
     }
 }

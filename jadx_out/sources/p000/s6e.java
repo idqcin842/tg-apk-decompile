@@ -1,104 +1,58 @@
 package p000;
 
+import android.content.ClipData;
 import android.content.Context;
-import java.util.UUID;
-import java.util.concurrent.ExecutorService;
-import java.util.concurrent.Executors;
+import android.text.Editable;
+import android.text.Selection;
+import android.text.Spanned;
+import android.util.Log;
+import android.view.View;
+import android.widget.TextView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class s6e {
-
-    /* renamed from: i */
-    public static final la6 f65594i = new la6("ClientCastAnalytics", null);
-
-    /* renamed from: j */
-    public static final boolean f65595j = true;
-
     /* renamed from: a */
-    public final w6a f65596a;
-
-    /* renamed from: b */
-    public final wed f65597b;
-
-    /* renamed from: c */
-    public final a8d f65598c;
-
-    /* renamed from: e */
-    public Long f65600e;
-
-    /* renamed from: g */
-    public j1c f65602g;
-
-    /* renamed from: h */
-    public byte f65603h = 1;
-
-    /* renamed from: d */
-    public final String f65599d = UUID.randomUUID().toString();
-
-    /* renamed from: f */
-    public final ExecutorService f65601f = Executors.unconfigurableExecutorService(Executors.newCachedThreadPool());
-
-    public s6e(Context context, u64 u64Var, w6a w6aVar, wed wedVar, a8d a8dVar) {
-        this.f65596a = w6aVar;
-        this.f65597b = wedVar;
-        this.f65598c = a8dVar;
-    }
-
-    /* renamed from: a */
-    public final void m24172a(final i4f i4fVar, final int i) {
-        this.f65601f.execute(new Runnable() { // from class: gzd
-            /* JADX WARN: Removed duplicated region for block: B:13:0x0075  */
-            /* JADX WARN: Removed duplicated region for block: B:16:? A[RETURN, SYNTHETIC] */
-            @Override // java.lang.Runnable
-            /*
-                Code decompiled incorrectly, please refer to instructions dump.
-            */
-            public final void run() {
-                n70 n70Var;
-                j1c j1cVar;
-                g4f m11374n = i4f.m11374n(i4fVar);
-                s6e s6eVar = s6e.this;
-                String str = s6eVar.f65599d;
-                m11374n.m31564c();
-                i4f.m11382v((i4f) m11374n.f86995b, str);
-                m11374n.m31564c();
-                i4f.m11383w((i4f) m11374n.f86995b, str);
-                Long l = s6eVar.f65600e;
-                if (l != null) {
-                    int longValue = (int) l.longValue();
-                    m11374n.m31564c();
-                    i4f.m11384x((i4f) m11374n.f86995b, longValue);
+    public static mt2 m26742a(View view, mt2 mt2Var) {
+        CharSequence coerceToStyledText;
+        if (Log.isLoggable("ReceiveContent", 3)) {
+            Log.d("ReceiveContent", "onReceive: " + mt2Var);
+        }
+        lt2 lt2Var = mt2Var.f44951a;
+        if (lt2Var.mo13709f() == 2) {
+            return mt2Var;
+        }
+        ClipData mo13707b = lt2Var.mo13707b();
+        int mo13706a = lt2Var.mo13706a();
+        TextView textView = (TextView) view;
+        Editable editable = (Editable) textView.getText();
+        Context context = textView.getContext();
+        boolean z = false;
+        for (int i = 0; i < mo13707b.getItemCount(); i++) {
+            ClipData.Item itemAt = mo13707b.getItemAt(i);
+            if ((mo13706a & 1) != 0) {
+                coerceToStyledText = itemAt.coerceToText(context);
+                if (coerceToStyledText instanceof Spanned) {
+                    coerceToStyledText = coerceToStyledText.toString();
                 }
-                i4f i4fVar2 = (i4f) m11374n.m31562a();
-                byte b = s6eVar.f65603h;
-                int i2 = b - 1;
-                n70 n70Var2 = null;
-                if (b == 0) {
-                    throw null;
-                }
-                short s = i;
-                if (i2 != 0) {
-                    if (i2 == 1) {
-                        n70Var = new n70(Integer.valueOf(s - 1), i4fVar2, ik8.f30263a, null);
-                    }
-                    s6e.f65594i.m14717b("analytics event: %s", n70Var2);
-                    vqe.m27774h(n70Var2);
-                    j1cVar = s6eVar.f65602g;
-                    if (j1cVar == null) {
-                        j1cVar.m12924a(n70Var2);
-                        return;
-                    }
-                    return;
-                }
-                n70Var = new n70(Integer.valueOf(s - 1), i4fVar2, ik8.f30264b, null);
-                n70Var2 = n70Var;
-                s6e.f65594i.m14717b("analytics event: %s", n70Var2);
-                vqe.m27774h(n70Var2);
-                j1cVar = s6eVar.f65602g;
-                if (j1cVar == null) {
+            } else {
+                coerceToStyledText = itemAt.coerceToStyledText(context);
+            }
+            if (coerceToStyledText != null) {
+                if (z) {
+                    editable.insert(Selection.getSelectionEnd(editable), "\n");
+                    editable.insert(Selection.getSelectionEnd(editable), coerceToStyledText);
+                } else {
+                    int selectionStart = Selection.getSelectionStart(editable);
+                    int selectionEnd = Selection.getSelectionEnd(editable);
+                    int max = Math.max(0, Math.min(selectionStart, selectionEnd));
+                    int max2 = Math.max(0, Math.max(selectionStart, selectionEnd));
+                    Selection.setSelection(editable, max2);
+                    editable.replace(max, max2, coerceToStyledText);
+                    z = true;
                 }
             }
-        });
+        }
+        return null;
     }
 }

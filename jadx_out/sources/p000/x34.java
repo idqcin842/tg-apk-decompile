@@ -1,53 +1,188 @@
 package p000;
 
-import android.view.animation.Interpolator;
+import android.os.Parcel;
+import android.os.Parcelable;
+import android.util.Base64;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.List;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
-public final class x34 implements Interpolator {
-
-    /* renamed from: c */
-    public static final float[] f82427c = {0.0f, 1.0E-4f, 2.0E-4f, 5.0E-4f, 8.0E-4f, 0.0013f, 0.0018f, 0.0024f, 0.0032f, 0.004f, 0.0049f, 0.0059f, 0.0069f, 0.0081f, 0.0093f, 0.0106f, 0.012f, 0.0135f, 0.0151f, 0.0167f, 0.0184f, 0.0201f, 0.022f, 0.0239f, 0.0259f, 0.0279f, 0.03f, 0.0322f, 0.0345f, 0.0368f, 0.0391f, 0.0416f, 0.0441f, 0.0466f, 0.0492f, 0.0519f, 0.0547f, 0.0574f, 0.0603f, 0.0632f, 0.0662f, 0.0692f, 0.0722f, 0.0754f, 0.0785f, 0.0817f, 0.085f, 0.0884f, 0.0917f, 0.0952f, 0.0986f, 0.1021f, 0.1057f, 0.1093f, 0.113f, 0.1167f, 0.1205f, 0.1243f, 0.1281f, 0.132f, 0.1359f, 0.1399f, 0.1439f, 0.148f, 0.1521f, 0.1562f, 0.1604f, 0.1647f, 0.1689f, 0.1732f, 0.1776f, 0.182f, 0.1864f, 0.1909f, 0.1954f, 0.1999f, 0.2045f, 0.2091f, 0.2138f, 0.2184f, 0.2232f, 0.2279f, 0.2327f, 0.2376f, 0.2424f, 0.2473f, 0.2523f, 0.2572f, 0.2622f, 0.2673f, 0.2723f, 0.2774f, 0.2826f, 0.2877f, 0.2929f, 0.2982f, 0.3034f, 0.3087f, 0.3141f, 0.3194f, 0.3248f, 0.3302f, 0.3357f, 0.3412f, 0.3467f, 0.3522f, 0.3578f, 0.3634f, 0.369f, 0.3747f, 0.3804f, 0.3861f, 0.3918f, 0.3976f, 0.4034f, 0.4092f, 0.4151f, 0.421f, 0.4269f, 0.4329f, 0.4388f, 0.4448f, 0.4508f, 0.4569f, 0.463f, 0.4691f, 0.4752f, 0.4814f, 0.4876f, 0.4938f, 0.5f, 0.5063f, 0.5126f, 0.5189f, 0.5252f, 0.5316f, 0.538f, 0.5444f, 0.5508f, 0.5573f, 0.5638f, 0.5703f, 0.5768f, 0.5834f, 0.59f, 0.5966f, 0.6033f, 0.6099f, 0.6166f, 0.6233f, 0.6301f, 0.6369f, 0.6436f, 0.6505f, 0.6573f, 0.6642f, 0.671f, 0.678f, 0.6849f, 0.6919f, 0.6988f, 0.7059f, 0.7129f, 0.7199f, 0.727f, 0.7341f, 0.7413f, 0.7484f, 0.7556f, 0.7628f, 0.77f, 0.7773f, 0.7846f, 0.7919f, 0.7992f, 0.8066f, 0.814f, 0.8214f, 0.8288f, 0.8363f, 0.8437f, 0.8513f, 0.8588f, 0.8664f, 0.874f, 0.8816f, 0.8892f, 0.8969f, 0.9046f, 0.9124f, 0.9201f, 0.928f, 0.9358f, 0.9437f, 0.9516f, 0.9595f, 0.9675f, 0.9755f, 0.9836f, 0.9918f, 1.0f};
-
-    /* renamed from: d */
-    public static final float[] f82428d = {0.0f, 1.0E-4f, 2.0E-4f, 5.0E-4f, 9.0E-4f, 0.0014f, 0.002f, 0.0027f, 0.0036f, 0.0046f, 0.0058f, 0.0071f, 0.0085f, 0.0101f, 0.0118f, 0.0137f, 0.0158f, 0.018f, 0.0205f, 0.0231f, 0.0259f, 0.0289f, 0.0321f, 0.0355f, 0.0391f, 0.043f, 0.0471f, 0.0514f, 0.056f, 0.0608f, 0.066f, 0.0714f, 0.0771f, 0.083f, 0.0893f, 0.0959f, 0.1029f, 0.1101f, 0.1177f, 0.1257f, 0.1339f, 0.1426f, 0.1516f, 0.161f, 0.1707f, 0.1808f, 0.1913f, 0.2021f, 0.2133f, 0.2248f, 0.2366f, 0.2487f, 0.2611f, 0.2738f, 0.2867f, 0.2998f, 0.3131f, 0.3265f, 0.34f, 0.3536f, 0.3673f, 0.381f, 0.3946f, 0.4082f, 0.4217f, 0.4352f, 0.4485f, 0.4616f, 0.4746f, 0.4874f, 0.5f, 0.5124f, 0.5246f, 0.5365f, 0.5482f, 0.5597f, 0.571f, 0.582f, 0.5928f, 0.6033f, 0.6136f, 0.6237f, 0.6335f, 0.6431f, 0.6525f, 0.6616f, 0.6706f, 0.6793f, 0.6878f, 0.6961f, 0.7043f, 0.7122f, 0.7199f, 0.7275f, 0.7349f, 0.7421f, 0.7491f, 0.7559f, 0.7626f, 0.7692f, 0.7756f, 0.7818f, 0.7879f, 0.7938f, 0.7996f, 0.8053f, 0.8108f, 0.8162f, 0.8215f, 0.8266f, 0.8317f, 0.8366f, 0.8414f, 0.8461f, 0.8507f, 0.8551f, 0.8595f, 0.8638f, 0.8679f, 0.872f, 0.876f, 0.8798f, 0.8836f, 0.8873f, 0.8909f, 0.8945f, 0.8979f, 0.9013f, 0.9046f, 0.9078f, 0.9109f, 0.9139f, 0.9169f, 0.9198f, 0.9227f, 0.9254f, 0.9281f, 0.9307f, 0.9333f, 0.9358f, 0.9382f, 0.9406f, 0.9429f, 0.9452f, 0.9474f, 0.9495f, 0.9516f, 0.9536f, 0.9556f, 0.9575f, 0.9594f, 0.9612f, 0.9629f, 0.9646f, 0.9663f, 0.9679f, 0.9695f, 0.971f, 0.9725f, 0.9739f, 0.9753f, 0.9766f, 0.9779f, 0.9791f, 0.9803f, 0.9815f, 0.9826f, 0.9837f, 0.9848f, 0.9858f, 0.9867f, 0.9877f, 0.9885f, 0.9894f, 0.9902f, 0.991f, 0.9917f, 0.9924f, 0.9931f, 0.9937f, 0.9944f, 0.9949f, 0.9955f, 0.996f, 0.9964f, 0.9969f, 0.9973f, 0.9977f, 0.998f, 0.9984f, 0.9986f, 0.9989f, 0.9991f, 0.9993f, 0.9995f, 0.9997f, 0.9998f, 0.9999f, 0.9999f, 1.0f, 1.0f};
+public final class x34 extends AbstractC0005a4 {
+    public static final Parcelable.Creator<x34> CREATOR = new kog((byte) 23);
 
     /* renamed from: a */
-    public final float[] f82429a;
+    public final String f84600a;
 
     /* renamed from: b */
-    public final float f82430b;
+    public final byte[] f84601b;
 
-    /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
-    public x34(byte b) {
-        this(f82427c);
-        switch (b) {
-            case 1:
-                this(f82428d);
-                break;
-            default:
-                break;
-        }
+    /* renamed from: c */
+    public final byte[][] f84602c;
+
+    /* renamed from: d */
+    public final byte[][] f84603d;
+
+    /* renamed from: e */
+    public final byte[][] f84604e;
+
+    /* renamed from: f */
+    public final byte[][] f84605f;
+
+    /* renamed from: h */
+    public final int[] f84606h;
+
+    /* renamed from: n */
+    public final byte[][] f84607n;
+
+    public x34(String str, byte[] bArr, byte[][] bArr2, byte[][] bArr3, byte[][] bArr4, byte[][] bArr5, int[] iArr, byte[][] bArr6) {
+        this.f84600a = str;
+        this.f84601b = bArr;
+        this.f84602c = bArr2;
+        this.f84603d = bArr3;
+        this.f84604e = bArr4;
+        this.f84605f = bArr5;
+        this.f84606h = iArr;
+        this.f84607n = bArr6;
     }
 
-    @Override // android.animation.TimeInterpolator
-    public final float getInterpolation(float f) {
-        if (f >= 1.0f) {
-            return 1.0f;
+    /* renamed from: b */
+    public static List m31521b(int[] iArr) {
+        if (iArr == null) {
+            return Collections.EMPTY_LIST;
         }
-        if (f <= 0.0f) {
-            return 0.0f;
+        ArrayList arrayList = new ArrayList(iArr.length);
+        int length = iArr.length;
+        int i = 0;
+        while (i < length) {
+            i = fk6.m7167g(iArr[i], i, 1, arrayList);
         }
-        float[] fArr = this.f82429a;
-        int min = Math.min((int) ((fArr.length - 1) * f), fArr.length - 2);
-        float f2 = this.f82430b;
-        float m22201d = AbstractC1442pw.m22201d(min, f2, f, f2);
-        float f3 = fArr[min];
-        return xf4.m30595z(fArr[min + 1], f3, m22201d, f3);
+        Collections.sort(arrayList);
+        return arrayList;
     }
 
-    public x34(float[] fArr) {
-        this.f82429a = fArr;
-        this.f82430b = 1.0f / (fArr.length - 1);
+    /* renamed from: d */
+    public static List m31522d(byte[][] bArr) {
+        if (bArr == null) {
+            return Collections.EMPTY_LIST;
+        }
+        ArrayList arrayList = new ArrayList(bArr.length);
+        for (byte[] bArr2 : bArr) {
+            arrayList.add(Base64.encodeToString(bArr2, 3));
+        }
+        Collections.sort(arrayList);
+        return arrayList;
+    }
+
+    /* renamed from: e */
+    public static void m31523e(StringBuilder sb, String str, byte[][] bArr) {
+        String str2;
+        sb.append(str);
+        sb.append("=");
+        if (bArr == null) {
+            str2 = "null";
+        } else {
+            sb.append("(");
+            int length = bArr.length;
+            boolean z = true;
+            int i = 0;
+            while (i < length) {
+                byte[] bArr2 = bArr[i];
+                if (!z) {
+                    sb.append(", ");
+                }
+                sb.append("'");
+                sb.append(Base64.encodeToString(bArr2, 3));
+                sb.append("'");
+                i++;
+                z = false;
+            }
+            str2 = ")";
+        }
+        sb.append(str2);
+    }
+
+    public final boolean equals(Object obj) {
+        if (obj instanceof x34) {
+            x34 x34Var = (x34) obj;
+            if (oth.m22186a(this.f84600a, x34Var.f84600a) && Arrays.equals(this.f84601b, x34Var.f84601b) && oth.m22186a(m31522d(this.f84602c), m31522d(x34Var.f84602c)) && oth.m22186a(m31522d(this.f84603d), m31522d(x34Var.f84603d)) && oth.m22186a(m31522d(this.f84604e), m31522d(x34Var.f84604e)) && oth.m22186a(m31522d(this.f84605f), m31522d(x34Var.f84605f)) && oth.m22186a(m31521b(this.f84606h), m31521b(x34Var.f84606h)) && oth.m22186a(m31522d(this.f84607n), m31522d(x34Var.f84607n))) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public final String toString() {
+        String sb;
+        StringBuilder m11232m = AbstractC0409hx.m11232m("ExperimentTokens", "(");
+        String str = this.f84600a;
+        if (str == null) {
+            sb = "null";
+        } else {
+            StringBuilder sb2 = new StringBuilder(String.valueOf(str).length() + 2);
+            sb2.append("'");
+            sb2.append(str);
+            sb2.append("'");
+            sb = sb2.toString();
+        }
+        m11232m.append(sb);
+        m11232m.append(", direct=");
+        byte[] bArr = this.f84601b;
+        if (bArr == null) {
+            m11232m.append("null");
+        } else {
+            m11232m.append("'");
+            m11232m.append(Base64.encodeToString(bArr, 3));
+            m11232m.append("'");
+        }
+        m11232m.append(", ");
+        m31523e(m11232m, "GAIA", this.f84602c);
+        m11232m.append(", ");
+        m31523e(m11232m, "PSEUDO", this.f84603d);
+        m11232m.append(", ");
+        m31523e(m11232m, "ALWAYS", this.f84604e);
+        m11232m.append(", ");
+        m31523e(m11232m, "OTHER", this.f84605f);
+        m11232m.append(", ");
+        m11232m.append("weak");
+        m11232m.append("=");
+        int[] iArr = this.f84606h;
+        if (iArr == null) {
+            m11232m.append("null");
+        } else {
+            m11232m.append("(");
+            int length = iArr.length;
+            boolean z = true;
+            int i = 0;
+            while (i < length) {
+                int i2 = iArr[i];
+                if (!z) {
+                    m11232m.append(", ");
+                }
+                m11232m.append(i2);
+                i++;
+                z = false;
+            }
+            m11232m.append(")");
+        }
+        m11232m.append(", ");
+        m31523e(m11232m, "directs", this.f84607n);
+        m11232m.append(")");
+        return m11232m.toString();
+    }
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14524l(parcel, 2, this.f84600a);
+        kjh.m14515c(parcel, 3, this.f84601b);
+        kjh.m14516d(parcel, 4, this.f84602c);
+        kjh.m14516d(parcel, 5, this.f84603d);
+        kjh.m14516d(parcel, 6, this.f84604e);
+        kjh.m14516d(parcel, 7, this.f84605f);
+        kjh.m14519g(parcel, 8, this.f84606h);
+        kjh.m14516d(parcel, 9, this.f84607n);
+        kjh.m14531s(parcel, m14530r);
     }
 }

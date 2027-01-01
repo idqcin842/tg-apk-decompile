@@ -1,63 +1,110 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.graphics.Bitmap;
+import android.view.Surface;
+import java.util.concurrent.atomic.AtomicLong;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class sye {
+public final class sye implements p55 {
+
     /* renamed from: a */
-    public static int m25265a(Object obj, Object obj2, int i, Object obj3, int[] iArr, Object[] objArr, Object[] objArr2) {
-        int i2;
-        int i3;
-        int m28732a = vye.m28732a(obj);
-        int i4 = m28732a & i;
-        int m25266b = m25266b(i4, obj3);
-        if (m25266b != 0) {
-            int i5 = ~i;
-            int i6 = m28732a & i5;
-            int i7 = -1;
-            while (true) {
-                i2 = m25266b - 1;
-                int i8 = iArr[i2];
-                i3 = i8 & i;
-                if ((i8 & i5) != i6 || !v0f.m27254a(obj, objArr[i2]) || (objArr2 != null && !v0f.m27254a(obj2, objArr2[i2]))) {
-                    if (i3 == 0) {
-                        break;
-                    }
-                    i7 = i2;
-                    m25266b = i3;
-                }
-            }
-            if (i7 == -1) {
-                m25268d(i4, i3, obj3);
-                return i2;
-            }
-            iArr[i7] = (iArr[i7] & i5) | (i3 & i);
-            return i2;
-        }
-        return -1;
-    }
+    public final uze f70713a;
 
     /* renamed from: b */
-    public static int m25266b(int i, Object obj) {
-        return obj instanceof byte[] ? ((byte[]) obj)[i] & 255 : obj instanceof short[] ? (char) ((short[]) obj)[i] : ((int[]) obj)[i];
-    }
+    public final int f70714b;
 
     /* renamed from: c */
-    public static Object m25267c(int i) {
-        if (i >= 2 && i <= 1073741824 && Integer.highestOneBit(i) == i) {
-            return i <= 256 ? new byte[i] : i <= 65536 ? new short[i] : new int[i];
-        }
-        ix5.m12226k(ug9.m26550j(i, "must be power of 2 between 2^1 and 2^30: "));
-        return null;
-    }
+    public final long f70715c;
 
     /* renamed from: d */
-    public static void m25268d(int i, int i2, Object obj) {
-        if (obj instanceof byte[]) {
-            ((byte[]) obj)[i] = (byte) i2;
-        } else if (obj instanceof short[]) {
-            ((short[]) obj)[i] = (short) i2;
-        } else {
-            ((int[]) obj)[i] = i2;
+    public final AtomicLong f70716d = new AtomicLong();
+
+    public sye(uze uzeVar, int i, long j) {
+        this.f70713a = uzeVar;
+        this.f70714b = i;
+        this.f70715c = j;
+    }
+
+    @Override // p000.jr9
+    /* renamed from: a */
+    public final Surface mo4309a() {
+        return this.f70713a.mo7128l(this.f70714b);
+    }
+
+    @Override // p000.jr9
+    /* renamed from: b */
+    public final n53 mo4310b() {
+        throw new UnsupportedOperationException();
+    }
+
+    @Override // p000.tr7
+    /* renamed from: c */
+    public final void mo4311c(qr3 qr3Var, long j, nl4 nl4Var, boolean z) {
+        int i;
+        String scheme;
+        tq6 tq6Var = qr3Var.f63726a.f90664b;
+        boolean equals = (tq6Var == null || (scheme = tq6Var.f72959a.getScheme()) == null) ? false : scheme.equals("transformer_surface_asset");
+        long m25018b = qr3Var.m25018b(j);
+        AtomicLong atomicLong = this.f70716d;
+        if (nl4Var != null) {
+            if (nl4Var.f47382G % xm7.f86536I2 != 0) {
+                ml4 m17730a = nl4Var.m17730a();
+                m17730a.f44391z = nl4Var.f47377B;
+                m17730a.f44343A = nl4Var.f47376A;
+                m17730a.f44348F = 0;
+                nl4Var = new nl4(m17730a);
+            }
+            nl4 nl4Var2 = nl4Var;
+            if (equals) {
+                i = 4;
+            } else {
+                String str = nl4Var2.f47420t;
+                str.getClass();
+                if (zd7.m34037k(str)) {
+                    i = 2;
+                } else if (str.equals("video/raw")) {
+                    i = 3;
+                } else {
+                    if (!zd7.m34039m(str)) {
+                        kp5.m14729j("MIME type not supported ".concat(str));
+                        return;
+                    }
+                    i = 1;
+                }
+            }
+            this.f70713a.mo7130n(this.f70714b, i, nl4Var2, qr3Var.f63731f.f87182b, atomicLong.get() + this.f70715c);
         }
+        atomicLong.addAndGet(m25018b);
+    }
+
+    @Override // p000.jr9
+    /* renamed from: d */
+    public final int mo4312d() {
+        return this.f70713a.mo7124h(this.f70714b);
+    }
+
+    @Override // p000.jr9
+    /* renamed from: e */
+    public final int mo4313e(Bitmap bitmap, yq2 yq2Var) {
+        return this.f70713a.mo7131o(this.f70714b, bitmap, yq2Var) ? 1 : 2;
+    }
+
+    @Override // p000.jr9
+    /* renamed from: f */
+    public final void mo4314f() {
+        this.f70713a.mo7134r(this.f70714b);
+    }
+
+    @Override // p000.jr9
+    /* renamed from: g */
+    public final boolean mo4315g() {
+        throw new UnsupportedOperationException();
+    }
+
+    @Override // p000.jr9
+    /* renamed from: h */
+    public final boolean mo4316h(long j) {
+        return this.f70713a.mo7123g(this.f70714b);
     }
 }

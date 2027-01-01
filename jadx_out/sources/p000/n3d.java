@@ -1,29 +1,13 @@
 package p000;
 
-import java.io.FileDescriptor;
-import java.io.PrintWriter;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public interface n3d {
-    /* renamed from: a */
-    boolean mo7185a(k5d k5dVar);
-
-    /* renamed from: b */
-    void mo7186b();
-
-    /* renamed from: c */
-    void mo7187c();
-
-    /* renamed from: d */
-    vd0 mo7188d(vd0 vd0Var);
-
-    /* renamed from: e */
-    void mo7189e(String str, FileDescriptor fileDescriptor, PrintWriter printWriter, String[] strArr);
-
-    /* renamed from: f */
-    void mo7190f();
-
-    /* renamed from: g */
-    boolean mo7191g();
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public abstract class n3d extends TLObject {
+    public static n3d TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (n3d) TLObject.TLdeserialize("payments.GiveawayInfo", i != -512366993 ? i != 13456752 ? i != 1130879648 ? null : new o3d() : new TLRPC.TL_payments_giveawayInfoResults_layer186() : new p3d(), inputSerializedData, i, z);
+    }
 }

@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_messages_sendEncryptedMultiMedia;
-.super Lorg/telegram/tgnet/TLObject;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -13,6 +13,14 @@
     name = "TL_messages_sendEncryptedMultiMedia"
 .end annotation
 
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lorg/telegram/tgnet/TLMethod<",
+        "Lm2d;",
+        ">;"
+    }
+.end annotation
+
 
 # static fields
 .field public static final constructor:I = -0x35353536
@@ -23,7 +31,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/ArrayList<",
-            "Lorg/telegram/tgnet/TLRPC$InputEncryptedFile;",
+            "Lbsb;",
             ">;"
         }
     .end annotation
@@ -45,7 +53,7 @@
     .locals 1
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLObject;-><init>()V
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLMethod;-><init>()V
 
     .line 2
     .line 3
@@ -81,11 +89,22 @@
 
 
 # virtual methods
-.method public deserializeResponse(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+.method public deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lm2d;
+    .locals 0
+
+    .line 6
+    invoke-static {p1, p2, p3}, Lm2d;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lm2d;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
     .locals 0
 
     .line 1
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$messages_SentEncryptedMessage;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$messages_SentEncryptedMessage;
+    invoke-virtual {p0, p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$TL_messages_sendEncryptedMultiMedia;->deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lm2d;
 
     .line 2
     .line 3
@@ -101,6 +120,17 @@
 
     .line 1
     return-void
+.end method
+
+.method public getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "messages.sendEncryptedMultiMedia"
+
+    .line 2
+    .line 3
+    return-object p0
 .end method
 
 .method public serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V

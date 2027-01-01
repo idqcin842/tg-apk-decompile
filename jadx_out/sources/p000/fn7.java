@@ -1,90 +1,86 @@
 package p000;
 
-import p003j$.util.Objects;
+import android.app.Notification;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class fn7 extends AbstractC0423ia {
-
-    /* renamed from: c */
-    public int f19193c;
-
-    /* renamed from: d */
-    public int f19194d;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class fn7 extends tn7 {
 
     /* renamed from: e */
-    public String f19195e;
+    public final /* synthetic */ byte f18863e;
 
     /* renamed from: f */
-    public String f19196f;
+    public Object f18864f;
 
-    /* renamed from: g */
-    public kn7 f19197g;
-
-    /* renamed from: h */
-    public int f19198h;
-
-    /* renamed from: i */
-    public boolean f19199i;
-
-    /* renamed from: b */
-    public static fn7 m7716b(int i, String str, boolean z) {
-        fn7 fn7Var = new fn7(1, true);
-        fn7Var.f19193c = i;
-        fn7Var.f19195e = str;
-        fn7Var.f19199i = z;
-        return fn7Var;
+    public fn7(byte b) {
+        this.f18863e = b;
+        switch (b) {
+            case 1:
+                this.f18864f = new ArrayList();
+                break;
+        }
     }
 
+    @Override // p000.tn7
+    /* renamed from: b */
+    public final void mo6270b(d11 d11Var) {
+        switch (this.f18863e) {
+            case 0:
+                Notification.BigTextStyle bigText = new Notification.BigTextStyle((Notification.Builder) d11Var.f10379c).setBigContentTitle(this.f72797b).bigText((CharSequence) this.f18864f);
+                if (this.f72799d) {
+                    bigText.setSummaryText(this.f72798c);
+                    break;
+                }
+                break;
+            default:
+                Notification.InboxStyle bigContentTitle = new Notification.InboxStyle((Notification.Builder) d11Var.f10379c).setBigContentTitle(this.f72797b);
+                if (this.f72799d) {
+                    bigContentTitle.setSummaryText(this.f72798c);
+                }
+                ArrayList arrayList = (ArrayList) this.f18864f;
+                int size = arrayList.size();
+                int i = 0;
+                while (i < size) {
+                    Object obj = arrayList.get(i);
+                    i++;
+                    bigContentTitle.addLine((CharSequence) obj);
+                }
+                break;
+        }
+    }
+
+    @Override // p000.tn7
     /* renamed from: c */
-    public static fn7 m7717c(int i, String str, String str2) {
-        fn7 fn7Var = new fn7(5, true);
-        fn7Var.f19193c = i;
-        fn7Var.f19195e = str;
-        fn7Var.f19196f = str2;
-        return fn7Var;
+    public final String mo6271c() {
+        switch (this.f18863e) {
+            case 0:
+                return "androidx.core.app.NotificationCompat$BigTextStyle";
+            default:
+                return "androidx.core.app.NotificationCompat$InboxStyle";
+        }
     }
 
     /* renamed from: d */
-    public static fn7 m7718d(int i, String str) {
-        fn7 fn7Var = new fn7(4, true);
-        fn7Var.f19193c = i;
-        fn7Var.f19195e = str;
-        return fn7Var;
+    public final void m7293d(String str) {
+        if (str != null) {
+            ((ArrayList) this.f18864f).add(kn7.m14657c(str));
+        }
     }
 
-    @Override // p000.AbstractC0423ia
-    /* renamed from: a */
-    public final boolean mo2070a(AbstractC0423ia abstractC0423ia) {
-        if (this == abstractC0423ia) {
-            return true;
-        }
-        if (fn7.class != abstractC0423ia.getClass()) {
-            return false;
-        }
-        fn7 fn7Var = (fn7) abstractC0423ia;
-        return this.f19193c == fn7Var.f19193c && this.f19194d == fn7Var.f19194d && this.f19198h == fn7Var.f19198h && this.f19199i == fn7Var.f19199i && Objects.equals(this.f19195e, fn7Var.f19195e) && Objects.equals(this.f19196f, fn7Var.f19196f) && this.f19197g == fn7Var.f19197g;
+    /* renamed from: e */
+    public final void m7294e(String str) {
+        this.f18864f = kn7.m14657c(str);
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (obj == null || fn7.class != obj.getClass()) {
-            return false;
-        }
-        fn7 fn7Var = (fn7) obj;
-        if (this.f19193c != fn7Var.f19193c || this.f19198h != fn7Var.f19198h) {
-            return false;
-        }
-        if (this.f29495a != 8) {
-            if (this.f19194d != fn7Var.f19194d || !Objects.equals(this.f19195e, fn7Var.f19195e)) {
-                return false;
-            }
-            if (this.f29495a != 6 && !Objects.equals(this.f19196f, fn7Var.f19196f)) {
-                return false;
-            }
-        }
-        return this.f19197g == fn7Var.f19197g;
+    /* renamed from: f */
+    public final void m7295f(String str) {
+        this.f72797b = kn7.m14657c(str);
+    }
+
+    /* renamed from: g */
+    public final void m7296g(String str) {
+        this.f72798c = kn7.m14657c(str);
+        this.f72799d = true;
     }
 }

@@ -1,269 +1,335 @@
 .class public final Ls8f;
-.super Lzef;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-
-# static fields
-.field private static final zzb:Ls8f;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field private zzd:I
+.field public final a:[I
 
-.field private zze:I
+.field public b:J
 
-.field private zzf:I
+.field public c:J
 
-.field private zzg:Z
+.field public d:Z
 
-.field private zzh:Z
+.field public e:Z
 
-.field private zzi:I
+.field public f:[I
 
-.field private zzj:I
+.field public g:I
+
+.field public h:I
+
+.field public i:Landroid/graphics/Rect;
+
+.field public j:I
+
+.field public k:I
 
 
 # direct methods
-.method static constructor <clinit>()V
+.method public constructor <init>()V
     .locals 2
 
     .line 1
-    new-instance v0, Ls8f;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {v0}, Lzef;-><init>()V
-
     .line 4
+    const-wide v0, -0x7fffffffffffffffL    # -4.9E-324
+
     .line 5
     .line 6
-    sput-object v0, Ls8f;->zzb:Ls8f;
+    .line 7
+    .line 8
+    .line 9
+    iput-wide v0, p0, Ls8f;->b:J
+
+    .line 10
+    .line 11
+    iput-wide v0, p0, Ls8f;->c:J
+
+    .line 12
+    .line 13
+    const/4 v0, 0x4
+
+    .line 14
+    new-array v0, v0, [I
+
+    .line 15
+    .line 16
+    iput-object v0, p0, Ls8f;->a:[I
+
+    .line 17
+    .line 18
+    const/4 v0, -0x1
+
+    .line 19
+    iput v0, p0, Ls8f;->j:I
+
+    .line 20
+    .line 21
+    iput v0, p0, Ls8f;->k:I
+
+    .line 22
+    .line 23
+    return-void
+.end method
+
+.method public static a([II)I
+    .locals 1
+
+    .line 1
+    if-ltz p1, :cond_0
+
+    .line 2
+    .line 3
+    array-length v0, p0
+
+    .line 4
+    if-ge p1, v0, :cond_0
+
+    .line 5
+    .line 6
+    aget p0, p0, p1
 
     .line 7
     .line 8
-    const-class v1, Ls8f;
+    return p0
 
     .line 9
+    :cond_0
+    const/4 p1, 0x0
+
     .line 10
-    invoke-static {v1, v0}, Lzef;->e(Ljava/lang/Class;Lzef;)V
+    aget p0, p0, p1
 
     .line 11
     .line 12
-    .line 13
-    return-void
+    return p0
+.end method
+
+.method public static c(II)I
+    .locals 1
+
+    .line 1
+    const v0, 0xffffff
+
+    .line 2
+    .line 3
+    .line 4
+    and-int/2addr p0, v0
+
+    .line 5
+    mul-int/lit8 p1, p1, 0x11
+
+    .line 6
+    .line 7
+    shl-int/lit8 p1, p1, 0x18
+
+    .line 8
+    .line 9
+    or-int/2addr p0, p1
+
+    .line 10
+    return p0
 .end method
 
 
 # virtual methods
-.method public final h(ILzef;)Ljava/lang/Object;
-    .locals 5
+.method public final b(Lkb1;ZLandroid/graphics/Rect;[I)V
+    .locals 9
 
     .line 1
-    add-int/lit8 p1, p1, -0x1
+    invoke-virtual {p3}, Landroid/graphics/Rect;->width()I
 
     .line 2
     .line 3
-    const/4 p0, 0x1
-
     .line 4
-    if-eqz p1, :cond_4
+    move-result v0
 
     .line 5
+    invoke-virtual {p3}, Landroid/graphics/Rect;->height()I
+
     .line 6
-    const/4 p2, 0x5
-
     .line 7
-    const/4 v0, 0x4
-
     .line 8
-    const/4 v1, 0x3
+    move-result p3
 
     .line 9
-    const/4 v2, 0x2
+    const/4 v1, 0x1
 
     .line 10
-    if-eq p1, v2, :cond_3
+    xor-int/2addr p2, v1
 
     .line 11
-    .line 12
-    if-eq p1, v1, :cond_2
+    mul-int v2, p2, v0
 
+    .line 12
     .line 13
+    const/4 v3, 0x0
+
     .line 14
-    if-eq p1, v0, :cond_1
+    :goto_0
+    move v4, v3
 
     .line 15
+    :cond_0
+    move v6, v1
+
     .line 16
-    if-eq p1, p2, :cond_0
+    move v5, v3
 
     .line 17
+    :goto_1
+    const/4 v7, 0x4
+
     .line 18
-    const/4 p0, 0x0
+    if-ge v5, v6, :cond_2
 
     .line 19
-    return-object p0
-
     .line 20
-    :cond_0
-    sget-object p0, Ls8f;->zzb:Ls8f;
+    const/16 v8, 0x40
 
     .line 21
     .line 22
-    return-object p0
+    if-gt v6, v8, :cond_2
 
     .line 23
-    :cond_1
-    new-instance p0, Li9e;
-
     .line 24
-    .line 25
-    sget-object p1, Ls8f;->zzb:Ls8f;
+    invoke-virtual {p1}, Lkb1;->b()I
 
+    .line 25
     .line 26
     .line 27
-    invoke-direct {p0, p1}, Lyef;-><init>(Lzef;)V
+    move-result v8
 
     .line 28
+    if-ge v8, v7, :cond_1
+
     .line 29
     .line 30
-    return-object p0
+    const/4 v5, -0x1
 
     .line 31
-    :cond_2
-    new-instance p0, Ls8f;
+    move v6, v5
 
     .line 32
+    move v5, v3
+
     .line 33
-    invoke-direct {p0}, Lzef;-><init>()V
+    goto :goto_2
 
     .line 34
+    :cond_1
+    shl-int/lit8 v5, v5, 0x4
+
     .line 35
     .line 36
-    return-object p0
+    invoke-virtual {p1, v7}, Lkb1;->f(I)I
 
     .line 37
-    :cond_3
-    const/16 p1, 0x9
-
     .line 38
     .line 39
-    new-array p1, p1, [Ljava/lang/Object;
+    move-result v7
 
     .line 40
+    or-int/2addr v5, v7
+
     .line 41
-    const-string v3, "zzd"
+    shl-int/lit8 v6, v6, 0x2
 
     .line 42
     .line 43
-    const/4 v4, 0x0
+    goto :goto_1
 
     .line 44
-    aput-object v3, p1, v4
+    :cond_2
+    and-int/lit8 v6, v5, 0x3
 
     .line 45
     .line 46
-    const-string v3, "zze"
+    if-ge v5, v7, :cond_3
 
     .line 47
     .line 48
-    aput-object v3, p1, p0
+    move v5, v0
 
     .line 49
+    goto :goto_2
+
     .line 50
-    const-string p0, "zzf"
+    :cond_3
+    shr-int/lit8 v5, v5, 0x2
 
     .line 51
     .line 52
-    aput-object p0, p1, v2
+    :goto_2
+    sub-int v7, v0, v4
 
     .line 53
     .line 54
-    sget-object p0, Lah2;->s:Lah2;
+    invoke-static {v5, v7}, Ljava/lang/Math;->min(II)I
 
     .line 55
     .line 56
-    aput-object p0, p1, v1
-
     .line 57
+    move-result v5
+
     .line 58
-    const-string p0, "zzg"
+    if-lez v5, :cond_4
 
     .line 59
     .line 60
-    aput-object p0, p1, v0
+    add-int v7, v2, v5
 
     .line 61
     .line 62
-    const-string p0, "zzh"
+    iget-object v8, p0, Ls8f;->a:[I
 
     .line 63
     .line 64
-    aput-object p0, p1, p2
+    aget v6, v8, v6
 
     .line 65
     .line 66
-    const-string p0, "zzi"
+    invoke-static {p4, v2, v7, v6}, Ljava/util/Arrays;->fill([IIII)V
 
     .line 67
     .line 68
-    const/4 p2, 0x6
-
     .line 69
-    aput-object p0, p1, p2
+    add-int/2addr v4, v5
 
     .line 70
+    move v2, v7
+
     .line 71
-    sget-object p0, Lo6e;->n:Lo6e;
+    :cond_4
+    if-lt v4, v0, :cond_0
 
     .line 72
     .line 73
-    const/4 p2, 0x7
+    add-int/lit8 p2, p2, 0x2
 
     .line 74
-    aput-object p0, p1, p2
-
     .line 75
-    .line 76
-    const-string p0, "zzj"
+    if-lt p2, p3, :cond_5
 
+    .line 76
     .line 77
+    return-void
+
     .line 78
-    const/16 p2, 0x8
+    :cond_5
+    mul-int v2, p2, v0
 
     .line 79
     .line 80
-    aput-object p0, p1, p2
+    invoke-virtual {p1}, Lkb1;->c()V
 
     .line 81
     .line 82
-    sget-object p0, Ls8f;->zzb:Ls8f;
-
     .line 83
-    .line 84
-    new-instance p2, Lvgf;
-
-    .line 85
-    .line 86
-    const-string v0, "\u0001\u0006\u0000\u0001\u0001\u0006\u0006\u0000\u0000\u0000\u0001\u1004\u0000\u0002\u180c\u0001\u0003\u1007\u0002\u0004\u1007\u0003\u0005\u180c\u0004\u0006\u1006\u0005"
-
-    .line 87
-    .line 88
-    invoke-direct {p2, p0, v0, p1}, Lvgf;-><init>(Lodf;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    .line 89
-    .line 90
-    .line 91
-    return-object p2
-
-    .line 92
-    :cond_4
-    invoke-static {p0}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
-
-    .line 93
-    .line 94
-    .line 95
-    move-result-object p0
-
-    .line 96
-    return-object p0
+    goto :goto_0
 .end method

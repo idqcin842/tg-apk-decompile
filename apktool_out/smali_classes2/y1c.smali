@@ -1,96 +1,24 @@
 .class public final Ly1c;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lz0b;
-
-
-# instance fields
-.field public final synthetic a:Le2c;
-
-
-# direct methods
-.method public constructor <init>(Le2c;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Ly1c;->a:Le2c;
-
-    .line 5
-    .line 6
-    return-void
-.end method
+.super Lx1c;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # virtual methods
-.method public final b()Z
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
     .locals 0
 
     .line 1
-    iget-object p0, p0, Ly1c;->a:Le2c;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
 
     .line 2
     .line 3
-    iget-object p0, p0, Le2c;->b:Lb2c;
-
     .line 4
+    move-result-wide p1
+
     .line 5
-    invoke-virtual {p0}, Lb2c;->a()Z
+    iput-wide p1, p0, Lx1c;->stars:J
 
     .line 6
     .line 7
-    .line 8
-    move-result p0
-
-    .line 9
-    return p0
-.end method
-
-.method public final c()Z
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ly1c;->a:Le2c;
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Le2c;->b:Lb2c;
-
-    .line 4
-    .line 5
-    invoke-virtual {p0}, Lb2c;->c()Z
-
-    .line 6
-    .line 7
-    .line 8
-    move-result p0
-
-    .line 9
-    return p0
-.end method
-
-.method public final e(Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/String;Ljava/lang/Object;Ls07;ZZII)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ly1c;->a:Le2c;
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Le2c;->b:Lb2c;
-
-    .line 4
-    .line 5
-    invoke-virtual {p0, p7, p3, p1, p6}, Lb2c;->f(ILjava/lang/Object;Lorg/telegram/tgnet/TLRPC$Document;Z)V
-
-    .line 6
-    .line 7
-    .line 8
     return-void
 .end method

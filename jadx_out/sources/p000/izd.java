@@ -1,25 +1,32 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class izd implements lo7 {
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-    /* renamed from: a */
-    public static final izd f31784a = new izd();
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class izd extends TLMethod {
 
-    /* renamed from: b */
-    public static final w64 f31785b = new w64("confidence", AbstractC1442pw.m22213p(eqb.m6865o(r9d.class, new m8d(1))));
+    /* renamed from: id */
+    public ArrayList<gub> f31805id;
 
-    /* renamed from: c */
-    public static final w64 f31786c = new w64("languageCode", AbstractC1442pw.m22213p(eqb.m6865o(r9d.class, new m8d(2))));
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return Vector.TLDeserialize(inputSerializedData, i, z, new wod((byte) 9));
+    }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final void mo111a(Object obj, Object obj2) {
-        sme smeVar = (sme) obj;
-        mo7 mo7Var = (mo7) obj2;
-        smeVar.getClass();
-        mo7Var.mo6960a(f31785b, null);
-        mo7Var.mo6960a(f31786c, smeVar.f67098a);
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "stories.getPeerMaxIDs";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(2018087280);
+        Vector.serialize(outputSerializedData, this.f31805id);
     }
 }

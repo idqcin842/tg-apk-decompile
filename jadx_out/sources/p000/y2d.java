@@ -1,78 +1,59 @@
 package p000;
 
-import android.os.Looper;
-import android.os.Message;
-import android.util.Log;
-import java.util.concurrent.locks.ReentrantLock;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class y2d extends f69 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class y2d extends TLObject {
+    public int flags;
+    public boolean pending;
+    public String text;
+    public ArrayList<qhc> timestamps;
+    public long transcription_id;
+    public int trial_remains_num;
+    public int trial_remains_until_date;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f85675a;
-
-    /* renamed from: b */
-    public final /* synthetic */ Object f85676b;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ y2d(Object obj, Looper looper, byte b) {
-        super(looper, (byte) 1);
-        this.f85675a = b;
-        this.f85676b = obj;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.transcribedAudio";
     }
 
-    @Override // android.os.Handler
-    public final void handleMessage(Message message) {
-        switch (this.f85675a) {
-            case 0:
-                a3d a3dVar = (a3d) this.f85676b;
-                int i = message.what;
-                if (i == 1) {
-                    ReentrantLock reentrantLock = a3dVar.f275b;
-                    reentrantLock.lock();
-                    try {
-                        if (a3dVar.m193e()) {
-                            a3dVar.m196i();
-                        }
-                        return;
-                    } finally {
-                        reentrantLock.unlock();
-                    }
-                }
-                if (i == 2) {
-                    a3dVar.m194g();
-                    return;
-                }
-                StringBuilder sb = new StringBuilder(String.valueOf(i).length() + 20);
-                sb.append("Unknown message id: ");
-                sb.append(i);
-                Log.w("GoogleApiClientImpl", sb.toString());
-                return;
-            default:
-                int i2 = message.what;
-                if (i2 != 1) {
-                    if (i2 == 2) {
-                        throw ((RuntimeException) message.obj);
-                    }
-                    StringBuilder sb2 = new StringBuilder(String.valueOf(i2).length() + 20);
-                    sb2.append("Unknown message id: ");
-                    sb2.append(i2);
-                    Log.w("GACStateManager", sb2.toString());
-                    return;
-                }
-                e3d e3dVar = (e3d) message.obj;
-                f3d f3dVar = (f3d) this.f85676b;
-                e3dVar.getClass();
-                f3dVar.f17267a.lock();
-                try {
-                    if (f3dVar.f17277m == e3dVar.f14384a) {
-                        e3dVar.mo6128a();
-                    }
-                    return;
-                } finally {
-                    f3dVar.f17267a.unlock();
-                }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.pending = TLObject.hasFlag(readInt32, 1);
+        this.transcription_id = inputSerializedData.readInt64(z);
+        this.text = inputSerializedData.readString(z);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.trial_remains_num = inputSerializedData.readInt32(z);
+            this.trial_remains_until_date = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.timestamps = Vector.deserialize(inputSerializedData, new wod((byte) 28), z);
+        }
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(523819625);
+        int flag = TLObject.setFlag(this.flags, 1, this.pending);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 4, this.timestamps != null);
+        this.flags = flag2;
+        outputSerializedData.writeInt32(flag2);
+        outputSerializedData.writeInt64(this.transcription_id);
+        outputSerializedData.writeString(this.text);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeInt32(this.trial_remains_num);
+            outputSerializedData.writeInt32(this.trial_remains_until_date);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            Vector.serialize(outputSerializedData, this.timestamps);
         }
     }
 }

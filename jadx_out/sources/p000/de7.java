@@ -1,57 +1,58 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.io.ByteArrayOutputStream;
+import java.io.InputStream;
+import java.io.UnsupportedEncodingException;
+import java.security.SecureRandom;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class de7 implements zb7 {
+public abstract class de7 {
 
     /* renamed from: a */
-    public final long f12429a;
+    public static final SecureRandom f11934a = new SecureRandom();
 
-    /* renamed from: b */
-    public final long f12430b;
-
-    /* renamed from: c */
-    public final long f12431c;
-
-    public de7(long j, long j2, long j3) {
-        this.f12429a = j;
-        this.f12430b = j2;
-        this.f12431c = j3;
-    }
-
-    @Override // p000.zb7
     /* renamed from: a */
-    public final uj4 mo1141a() {
-        return null;
-    }
-
-    @Override // p000.zb7
-    /* renamed from: c */
-    public final byte[] mo1143c() {
-        return null;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    public static byte[] m4819a(String str) {
+        if (str == null) {
+            return null;
         }
-        if (!(obj instanceof de7)) {
-            return false;
+        try {
+            return str.getBytes("UTF-8");
+        } catch (UnsupportedEncodingException unused) {
+            return null;
         }
-        de7 de7Var = (de7) obj;
-        return this.f12429a == de7Var.f12429a && this.f12430b == de7Var.f12430b && this.f12431c == de7Var.f12431c;
     }
 
-    public final int hashCode() {
-        return qne.m22788b(this.f12431c) + ((qne.m22788b(this.f12430b) + ((qne.m22788b(this.f12429a) + 527) * 31)) * 31);
-    }
-
-    public final String toString() {
-        return "Mp4Timestamp: creation time=" + this.f12429a + ", modification time=" + this.f12430b + ", timescale=" + this.f12431c;
-    }
-
-    @Override // p000.zb7
     /* renamed from: b */
-    public final void mo1142b(ip6 ip6Var) {
+    public static String m4820b(InputStream inputStream) {
+        ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
+        while (true) {
+            int read = inputStream.read();
+            if (read == -1) {
+                if (byteArrayOutputStream.size() == 0) {
+                    return null;
+                }
+            } else {
+                if (read == 10) {
+                    break;
+                }
+                if (read != 13) {
+                    byteArrayOutputStream.write(read);
+                } else {
+                    int read2 = inputStream.read();
+                    if (read2 == -1) {
+                        byteArrayOutputStream.write(read);
+                        break;
+                    }
+                    if (read2 == 10) {
+                        break;
+                    }
+                    byteArrayOutputStream.write(read);
+                    byteArrayOutputStream.write(read2);
+                }
+            }
+        }
+        return byteArrayOutputStream.toString("UTF-8");
     }
 }

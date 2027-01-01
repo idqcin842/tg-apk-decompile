@@ -1,118 +1,109 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Point;
-import android.graphics.Rect;
-import android.view.Display;
-import android.view.Gravity;
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+import android.view.KeyEvent;
 import android.view.View;
-import android.view.WindowManager;
-import java.util.WeakHashMap;
-import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public class ty6 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ty6 extends AnimatorListenerAdapter {
 
     /* renamed from: a */
-    public final Context f71767a;
+    public final /* synthetic */ byte f73700a;
 
     /* renamed from: b */
-    public final gy6 f71768b;
+    public final /* synthetic */ boolean f73701b;
 
     /* renamed from: c */
-    public final boolean f71769c;
+    public final /* synthetic */ float f73702c;
 
     /* renamed from: d */
-    public final int f71770d;
+    public final /* synthetic */ KeyEvent.Callback f73703d;
 
-    /* renamed from: e */
-    public View f71771e;
-
-    /* renamed from: g */
-    public boolean f71773g;
-
-    /* renamed from: h */
-    public zy6 f71774h;
-
-    /* renamed from: i */
-    public qy6 f71775i;
-
-    /* renamed from: j */
-    public ry6 f71776j;
-
-    /* renamed from: f */
-    public int f71772f = 8388611;
-
-    /* renamed from: k */
-    public final ry6 f71777k = new ry6(this);
-
-    public ty6(Context context, gy6 gy6Var, View view, boolean z, int i, int i2) {
-        this.f71767a = context;
-        this.f71768b = gy6Var;
-        this.f71771e = view;
-        this.f71769c = z;
-        this.f71770d = i;
+    public /* synthetic */ ty6(KeyEvent.Callback callback, boolean z, float f, byte b) {
+        this.f73700a = b;
+        this.f73703d = callback;
+        this.f73701b = z;
+        this.f73702c = f;
     }
 
-    /* renamed from: a */
-    public final qy6 m26191a() {
-        qy6 qy6Var = this.f71775i;
-        if (qy6Var == null) {
-            Context context = this.f71767a;
-            Display defaultDisplay = ((WindowManager) context.getSystemService("window")).getDefaultDisplay();
-            Point point = new Point();
-            sy6.m25153a(defaultDisplay, point);
-            int min = Math.min(point.x, point.y);
-            int dimensionPixelSize = context.getResources().getDimensionPixelSize(R.dimen.abc_cascading_menus_min_smallest_width);
-            Context context2 = this.f71767a;
-            if (min >= dimensionPixelSize) {
-                qy6Var = new ea1(context2, this.f71771e, this.f71770d, this.f71769c);
-            } else {
-                qy6Var = new cna(context2, this.f71768b, this.f71771e, this.f71770d, this.f71769c);
-            }
-            qy6Var.mo6351l(this.f71768b);
-            qy6Var.mo4282r(this.f71777k);
-            qy6Var.mo4278n(this.f71771e);
-            qy6Var.mo2032h(this.f71774h);
-            qy6Var.mo4279o(this.f71773g);
-            qy6Var.mo4280p(this.f71772f);
-            this.f71775i = qy6Var;
-        }
-        return qy6Var;
-    }
-
-    /* renamed from: b */
-    public final boolean m26192b() {
-        qy6 qy6Var = this.f71775i;
-        return qy6Var != null && qy6Var.mo4275a();
-    }
-
-    /* renamed from: c */
-    public void mo26193c() {
-        this.f71775i = null;
-        ry6 ry6Var = this.f71776j;
-        if (ry6Var != null) {
-            ry6Var.onDismiss();
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        byte b = this.f73700a;
+        boolean z = this.f73701b;
+        KeyEvent.Callback callback = this.f73703d;
+        switch (b) {
+            case 0:
+                super.onAnimationEnd(animator);
+                if (!z) {
+                    super/*android.app.Dialog*/.dismiss();
+                    break;
+                }
+                break;
+            default:
+                nt9 nt9Var = (nt9) callback;
+                l8e l8eVar = nt9Var.f48138e;
+                nt9Var.f48148l0 = null;
+                nt9Var.f48149m0 = z ? 1.0f : 0.0f;
+                for (int i = 0; i < l8eVar.getChildCount(); i++) {
+                    l8eVar.getChildAt(i).invalidate();
+                }
+                l8eVar.invalidate();
+                nt9Var.mo17972p();
+                if (!z) {
+                    float childCount = nt9Var.f48152o0 * l8eVar.getChildCount();
+                    float scrollX = nt9Var.getScrollX();
+                    float f = this.f73702c;
+                    float childCount2 = (scrollX + f) / (nt9Var.f48151n0 * l8eVar.getChildCount());
+                    float measuredWidth = (childCount - nt9Var.getMeasuredWidth()) / childCount;
+                    if (childCount2 > measuredWidth) {
+                        f = 0.0f;
+                        childCount2 = measuredWidth;
+                    }
+                    float f2 = childCount * childCount2;
+                    if (f2 - f < 0.0f) {
+                        f2 = f;
+                    }
+                    nt9Var.f48153p0 = (nt9Var.getScrollX() + f) - f2;
+                    int i2 = (int) (f2 - f);
+                    nt9Var.f48154q0 = i2;
+                    if (i2 < 0) {
+                        nt9Var.f48154q0 = 0;
+                    }
+                    for (int i3 = 0; i3 < l8eVar.getChildCount(); i3++) {
+                        View childAt = l8eVar.getChildAt(i3);
+                        if (childAt instanceof o0b) {
+                            ((o0b) childAt).setExpanded(false);
+                        }
+                        childAt.getLayoutParams().width = AbstractC0361gm.m8796M(33.0f);
+                    }
+                    nt9Var.f48147k0 = false;
+                    nt9Var.getLayoutParams().height = AbstractC0361gm.m8796M(36.0f);
+                    l8eVar.requestLayout();
+                    break;
+                }
+                break;
         }
     }
 
-    /* renamed from: d */
-    public final void m26194d(int i, int i2, boolean z, boolean z2) {
-        qy6 m26191a = m26191a();
-        m26191a.mo4283s(z2);
-        if (z) {
-            int i3 = this.f71772f;
-            View view = this.f71771e;
-            WeakHashMap weakHashMap = mdc.f42107a;
-            if ((Gravity.getAbsoluteGravity(i3, view.getLayoutDirection()) & 7) == 5) {
-                i -= this.f71771e.getWidth();
-            }
-            m26191a.mo4281q(i);
-            m26191a.mo4284t(i2);
-            int i4 = (int) ((this.f71767a.getResources().getDisplayMetrics().density * 48.0f) / 2.0f);
-            m26191a.f61689a = new Rect(i - i4, i2 - i4, i + i4, i2 + i4);
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationStart(Animator animator) {
+        switch (this.f73700a) {
+            case 0:
+                super.onAnimationStart(animator);
+                uy6 uy6Var = ((vy6) this.f73703d).f80255H;
+                uy6Var.setVisibility(0);
+                if (this.f73701b) {
+                    float f = this.f73702c;
+                    uy6Var.setScaleX(f);
+                    uy6Var.setScaleY(f);
+                    break;
+                }
+                break;
+            default:
+                super.onAnimationStart(animator);
+                break;
         }
-        m26191a.mo4277f();
     }
 }

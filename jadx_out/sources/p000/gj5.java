@@ -1,31 +1,16 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.os.IBinder;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class gj5 implements Runnable {
+public final class gj5 implements ij5 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f22970a;
+    public IBinder f22689a;
 
-    /* renamed from: b */
-    public final /* synthetic */ hj5 f22971b;
-
-    public /* synthetic */ gj5(hj5 hj5Var, byte b) {
-        this.f22970a = b;
-        this.f22971b = hj5Var;
-    }
-
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f22970a;
-        hj5 hj5Var = this.f22971b;
-        switch (b) {
-            case 0:
-                hj5Var.f27223e.m26790Q(true);
-                break;
-            default:
-                hj5Var.f27223e.m26790Q(true);
-                break;
-        }
+    @Override // android.os.IInterface
+    public final IBinder asBinder() {
+        return this.f22689a;
     }
 }

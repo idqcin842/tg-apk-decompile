@@ -1,110 +1,84 @@
 package p000;
 
+import android.content.Context;
+import android.graphics.Bitmap;
 import android.graphics.Canvas;
-import android.graphics.RectF;
-import android.view.ViewGroup;
-import org.telegram.messenger.ImageReceiver;
-import org.telegram.messenger.web.R;
+import android.graphics.Paint;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public abstract class b8b {
-
-    /* renamed from: b */
-    public float f4973b;
-
-    /* renamed from: d */
-    public uaa f4975d;
-
-    /* renamed from: e */
-    public ImageReceiver f4976e;
-
-    /* renamed from: f */
-    public j38 f4977f;
+public final class b8b extends View {
 
     /* renamed from: a */
-    public boolean f4972a = false;
-
-    /* renamed from: c */
-    public final RectF f4974c = new RectF();
+    public final /* synthetic */ boolean f4446a;
 
     /* renamed from: b */
-    public static z7b m2522b(vaa vaaVar) {
-        if (vaaVar == null) {
-            return null;
-        }
-        qb0 imageView = vaaVar.getImageView();
-        z7b z7bVar = new z7b(imageView, (byte) 2);
-        int[] iArr = new int[2];
-        imageView.getLocationOnScreen(iArr);
-        int i = iArr[0];
-        float f = i;
-        float f2 = iArr[1];
-        float width = imageView.getWidth() + i;
-        float height = imageView.getHeight() + iArr[1];
-        RectF rectF = z7bVar.f4974c;
-        rectF.set(f, f2, width, height);
-        z7bVar.f4975d = new uaa(imageView.getContext(), null, false, R.drawable.large_repost_story, vaaVar.f75588E);
-        z7bVar.f4973b = Math.max(rectF.width(), rectF.height()) / 2.0f;
-        return z7bVar;
-    }
+    public final /* synthetic */ Canvas f4447b;
 
     /* renamed from: c */
-    public static a8b m2523c(ac3 ac3Var) {
-        if (ac3Var == null) {
-            return null;
-        }
-        ImageReceiver imageReceiver = ac3Var.f1395r;
-        if (ac3Var.getRootView() == null) {
-            return null;
-        }
-        float f = imageReceiver.f49882N0;
-        a8b a8bVar = new a8b(ac3Var, f / 2.0f);
-        float[] fArr = new float[2];
-        ac3Var.getRootView().getLocationOnScreen(new int[2]);
-        AbstractC1097nl.m16802r1(ac3Var, (ViewGroup) ac3Var.getRootView(), fArr);
-        float f2 = r5[0] + fArr[0] + imageReceiver.f49878L0;
-        float f3 = r5[1] + fArr[1] + imageReceiver.f49880M0;
-        RectF rectF = a8bVar.f4974c;
-        rectF.set(f2, f3, f2 + f, f + f3);
-        a8bVar.f4976e = imageReceiver;
-        a8bVar.f4973b = Math.max(rectF.width(), rectF.height()) / 2.0f;
-        return a8bVar;
-    }
+    public final /* synthetic */ float f4448c;
 
     /* renamed from: d */
-    public static z7b m2524d(z8b z8bVar) {
-        d48 currentPeerView;
-        j38 j38Var;
-        if (z8bVar == null) {
-            return null;
-        }
-        z7b z7bVar = new z7b(z8bVar, (byte) 1);
-        p8b p8bVar = z8bVar.f89552o0;
-        if (p8bVar == null || (currentPeerView = p8bVar.getCurrentPeerView()) == null || (j38Var = currentPeerView.f11180C0) == null) {
-            return null;
-        }
-        n8b n8bVar = z8bVar.f89561s;
-        float x = n8bVar == null ? 0.0f : n8bVar.getX();
-        n8b n8bVar2 = z8bVar.f89561s;
-        float y = n8bVar2 != null ? n8bVar2.getY() : 0.0f;
-        z7bVar.f4974c.set(j38Var.getX() + currentPeerView.getX() + z8bVar.f89512Y + x + z8bVar.f89570w.getLeft(), j38Var.getY() + currentPeerView.getY() + z8bVar.f89510X + y + z8bVar.f89570w.getTop(), (((x + z8bVar.f89512Y) + z8bVar.f89570w.getRight()) - (z8bVar.f89570w.getWidth() - currentPeerView.getRight())) - (currentPeerView.getWidth() - j38Var.getRight()), (((y + z8bVar.f89510X) + z8bVar.f89570w.getBottom()) - (z8bVar.f89570w.getHeight() - currentPeerView.getBottom())) - (currentPeerView.getHeight() - j38Var.getBottom()));
-        z7bVar.f4972a = true;
-        z7bVar.f4973b = AbstractC1097nl.m16645M(8.0f);
-        d48 m32192x = z8bVar.m32192x();
-        if (m32192x != null) {
-            z7bVar.f4977f = m32192x.f11180C0;
-        }
-        return z7bVar;
-    }
+    public final /* synthetic */ float f4449d;
 
     /* renamed from: e */
-    public abstract void mo482e();
+    public final /* synthetic */ float f4450e;
 
     /* renamed from: f */
-    public abstract void mo483f(boolean z);
+    public final /* synthetic */ Paint f4451f;
 
-    /* renamed from: a */
-    public void mo481a(Canvas canvas, float f) {
+    /* renamed from: h */
+    public final /* synthetic */ Bitmap f4452h;
+
+    /* renamed from: n */
+    public final /* synthetic */ Paint f4453n;
+
+    /* renamed from: r */
+    public final /* synthetic */ float f4454r;
+
+    /* renamed from: s */
+    public final /* synthetic */ float f4455s;
+
+    /* renamed from: w */
+    public final /* synthetic */ r8b f4456w;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public b8b(r8b r8bVar, Context context, boolean z, Canvas canvas, float f, float f2, float f3, Paint paint, Bitmap bitmap, Paint paint2, float f4, float f5) {
+        super(context);
+        this.f4456w = r8bVar;
+        this.f4446a = z;
+        this.f4447b = canvas;
+        this.f4448c = f;
+        this.f4449d = f2;
+        this.f4450e = f3;
+        this.f4451f = paint;
+        this.f4452h = bitmap;
+        this.f4453n = paint2;
+        this.f4454r = f4;
+        this.f4455s = f5;
+    }
+
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        super.onDraw(canvas);
+        r8b r8bVar = this.f4456w;
+        float f = r8bVar.f65037I2;
+        Paint paint = this.f4453n;
+        float f2 = this.f4450e;
+        float f3 = this.f4449d;
+        float f4 = this.f4448c;
+        if (this.f4446a) {
+            if (f > 0.0f) {
+                this.f4447b.drawCircle(f4, f3, f2 * f, this.f4451f);
+            }
+            canvas.drawBitmap(this.f4452h, 0.0f, 0.0f, paint);
+        } else {
+            canvas.drawCircle(f4, f3, (1.0f - f) * f2, paint);
+        }
+        canvas.save();
+        canvas.translate(this.f4454r, this.f4455s);
+        r8bVar.f65134m1.draw(canvas);
+        canvas.restore();
     }
 }

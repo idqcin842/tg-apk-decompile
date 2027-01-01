@@ -1,36 +1,17 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class km5 implements Runnable {
+import android.graphics.drawable.Drawable;
+import org.telegram.messenger.ImageReceiver;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f37162a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public interface km5 {
+    /* renamed from: I */
+    void mo2859I(ImageReceiver imageReceiver);
 
-    /* renamed from: b */
-    public final /* synthetic */ nm5 f37163b;
+    /* renamed from: S */
+    void mo2860S(ImageReceiver imageReceiver, boolean z, boolean z2, boolean z3);
 
-    public /* synthetic */ km5(nm5 nm5Var, byte b) {
-        this.f37162a = b;
-        this.f37163b = nm5Var;
-    }
-
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f37162a;
-        nm5 nm5Var = this.f37163b;
-        switch (b) {
-            case 0:
-                tx0 tx0Var = nm5Var.f46241A;
-                if (tx0Var != null) {
-                    nm5Var.f46242a.mo14409g(tx0Var);
-                    nm5Var.f46241A = null;
-                    break;
-                }
-                break;
-            default:
-                nm5Var.m16875a(null, true, null);
-                break;
-        }
-    }
+    /* renamed from: c0 */
+    void mo2864c0(int i, Drawable drawable);
 }

@@ -1,165 +1,776 @@
-.class public final synthetic Lbh8;
+.class public final Lbh8;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lpd;
-.implements Lt8c;
+.implements Ldy3;
 
 
 # instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Lch8;
+.field public final synthetic a:Lhh8;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lch8;B)V
+.method public constructor <init>(Lhh8;)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lbh8;->a:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lbh8;->b:Lch8;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lbh8;->a:Lhh8;
 
+    .line 5
     .line 6
-    .line 7
-    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final k(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Number;Ljava/io/Serializable;Ljava/io/Serializable;)V
+.method public final A()Z
     .locals 0
 
     .line 1
-    check-cast p1, Lg4c;
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final a()J
+    .locals 2
+
+    .line 1
+    const-wide/16 v0, 0x0
 
     .line 2
     .line 3
-    check-cast p2, Landroid/view/View;
+    return-wide v0
+.end method
+
+.method public final b()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final c(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final d()I
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final e()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final f(Lxpe;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final g()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final h(I)V
+    .locals 0
+
+    .line 1
+    if-eqz p1, :cond_0
+
+    .line 2
+    .line 3
+    const/4 p1, 0x1
+
+    .line 4
+    goto :goto_0
+
+    .line 5
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 6
+    :goto_0
+    iget-object p0, p0, Lbh8;->a:Lhh8;
+
+    .line 7
+    .line 8
+    iput-boolean p1, p0, Lhh8;->F0:Z
+
+    .line 9
+    .line 10
+    iget-object p0, p0, Lhh8;->e:Lxv0;
+
+    .line 11
+    .line 12
+    invoke-virtual {p0}, Lxv0;->requestLayout()V
+
+    .line 13
+    .line 14
+    .line 15
+    return-void
+.end method
+
+.method public final i()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final j()Z
+    .locals 3
+
+    .line 1
+    iget-object p0, p0, Lbh8;->a:Lhh8;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lhh8;->f0:Lkh8;
 
     .line 4
     .line 5
-    check-cast p3, Ljava/lang/Integer;
+    invoke-virtual {p0}, Lkh8;->getEditField()Lorg/telegram/ui/Components/EditTextBoldCursor;
 
     .line 6
     .line 7
-    check-cast p4, Ljava/lang/Float;
-
     .line 8
+    move-result-object p0
+
     .line 9
-    check-cast p5, Ljava/lang/Float;
+    const/4 v0, 0x0
 
     .line 10
-    .line 11
-    iget p1, p1, Lg4c;->d:I
+    if-nez p0, :cond_0
 
+    .line 11
     .line 12
+    return v0
+
     .line 13
-    const/4 p3, 0x1
+    :cond_0
+    new-instance v1, Landroid/view/KeyEvent;
 
     .line 14
-    if-ne p1, p3, :cond_0
-
     .line 15
+    const/16 v2, 0x43
+
     .line 16
-    check-cast p2, Lehb;
-
     .line 17
-    .line 18
-    iget-object p1, p2, Lehb;->e:Lorg/telegram/ui/Components/Switch;
+    invoke-direct {v1, v0, v2}, Landroid/view/KeyEvent;-><init>(II)V
 
+    .line 18
     .line 19
     .line 20
-    iget-boolean p1, p1, Lorg/telegram/ui/Components/Switch;->h:Z
+    invoke-virtual {p0, v1}, Landroid/view/View;->dispatchKeyEvent(Landroid/view/KeyEvent;)Z
 
     .line 21
     .line 22
-    xor-int/2addr p1, p3
-
     .line 23
-    iget-object p0, p0, Lbh8;->b:Lch8;
+    const/4 p0, 0x1
 
     .line 24
-    .line 25
-    iput-boolean p1, p0, Lch8;->n:Z
+    return p0
+.end method
 
+.method public final k(Ljava/lang/String;)V
+    .locals 4
+
+    .line 1
+    iget-object p0, p0, Lbh8;->a:Lhh8;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lhh8;->f0:Lkh8;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Lkh8;->getEditField()Lorg/telegram/ui/Components/EditTextBoldCursor;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    if-nez p0, :cond_0
+
+    .line 10
+    .line 11
+    return-void
+
+    .line 12
+    :cond_0
+    invoke-virtual {p0}, Landroid/widget/TextView;->getSelectionEnd()I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
+
+    .line 16
+    const/4 v1, 0x0
+
+    .line 17
+    if-gez v0, :cond_1
+
+    .line 18
+    .line 19
+    move v0, v1
+
+    .line 20
+    :cond_1
+    :try_start_0
+    invoke-virtual {p0}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object v2
+
+    .line 24
+    invoke-virtual {v2}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
+
+    .line 25
     .line 26
     .line 27
-    invoke-virtual {p2, p1}, Lehb;->setChecked(Z)V
+    move-result-object v2
 
     .line 28
-    .line 29
-    .line 30
-    iget-object p1, p0, Lch8;->d:Lu5c;
+    const/4 v3, 0x0
 
+    .line 29
+    invoke-static {p1, v2, v1, v3, v1}, Lts3;->m(Ljava/lang/CharSequence;Landroid/graphics/Paint$FontMetricsInt;Z[II)Ljava/lang/CharSequence;
+
+    .line 30
     .line 31
     .line 32
-    iget-object p1, p1, Lu5c;->h3:Lp5c;
+    move-result-object p1
 
     .line 33
-    .line 34
-    invoke-virtual {p1, p3}, Lp5c;->O(Z)V
+    invoke-virtual {p0}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
 
+    .line 34
     .line 35
     .line 36
+    move-result-object v1
+
     .line 37
-    invoke-virtual {p0, p3}, Lch8;->Z(Z)V
+    invoke-interface {v1, v0, p1}, Landroid/text/Editable;->insert(ILjava/lang/CharSequence;)Landroid/text/Editable;
 
     .line 38
     .line 39
     .line 40
-    :cond_0
+    move-result-object v1
+
+    .line 41
+    invoke-virtual {p0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 42
+    .line 43
+    .line 44
+    invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
+
+    .line 45
+    .line 46
+    .line 47
+    move-result p1
+
+    .line 48
+    add-int/2addr v0, p1
+
+    .line 49
+    invoke-virtual {p0, v0, v0}, Lorg/telegram/ui/Components/EditTextBoldCursor;->setSelection(II)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 50
+    .line 51
+    .line 52
+    return-void
+
+    .line 53
+    :catch_0
+    move-exception p0
+
+    .line 54
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
+
+    .line 55
+    .line 56
+    .line 57
     return-void
 .end method
 
-.method public final p(Lsd;I)V
+.method public final l(Lorg/telegram/tgnet/TLRPC$StickerSet;Lowb;Z)V
     .locals 0
 
     .line 1
-    iget-byte p1, p0, Lbh8;->a:B
+    return-void
+.end method
+
+.method public final m(Lkgc;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final n()V
+    .locals 5
+
+    .line 1
+    new-instance v0, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lbh8;->b:Lch8;
+    iget-object v1, p0, Lbh8;->a:Lhh8;
 
     .line 4
     .line 5
-    packed-switch p1, :pswitch_data_0
+    invoke-virtual {v1}, Lorg/telegram/ui/ActionBar/e;->getParentActivity()Landroid/app/Activity;
 
     .line 6
     .line 7
     .line 8
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->finishFragment()V
+    move-result-object v2
 
     .line 9
+    invoke-static {v1}, Lhh8;->o0(Lhh8;)Ls7e;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v1
+
+    .line 13
+    const/4 v3, 0x0
+
+    .line 14
+    invoke-direct {v0, v3, v1, v2}, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;-><init>(ILs7e;Landroid/content/Context;)V
+
+    .line 15
+    .line 16
+    .line 17
+    const v1, 0x7f0ff437
+
+    .line 18
+    .line 19
+    .line 20
+    const/4 v2, 0x0
+
+    .line 21
+    invoke-static {v1, v2}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v1
+
+    .line 25
+    iget-object v3, v0, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;->a:Lve;
+
+    .line 26
+    .line 27
+    iput-object v1, v3, Lve;->V:Ljava/lang/CharSequence;
+
+    .line 28
+    .line 29
+    const v1, 0x7f0ff438
+
+    .line 30
+    .line 31
+    .line 32
+    invoke-static {v1, v2}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object v1
+
+    .line 36
+    iput-object v1, v3, Lve;->X:Ljava/lang/CharSequence;
+
+    .line 37
+    .line 38
+    const v1, 0x7f0ff456
+
+    .line 39
+    .line 40
+    .line 41
+    invoke-static {v1, v2}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object v1
+
+    .line 45
+    new-instance v3, Lpy7;
+
+    .line 46
+    .line 47
+    const/16 v4, 0xb
+
+    .line 48
+    .line 49
+    invoke-direct {v3, p0, v4}, Lpy7;-><init>(Ljava/lang/Object;B)V
+
+    .line 50
+    .line 51
+    .line 52
+    invoke-virtual {v0, v1, v3}, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;->j(Ljava/lang/CharSequence;Lne;)V
+
+    .line 53
+    .line 54
+    .line 55
+    const p0, 0x7f0ff654
+
+    .line 56
+    .line 57
+    .line 58
+    invoke-static {p0, v2}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
+
+    .line 59
+    .line 60
+    .line 61
+    move-result-object p0
+
+    .line 62
+    invoke-virtual {v0, p0, v2}, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;->g(Ljava/lang/String;Lne;)V
+
+    .line 63
+    .line 64
+    .line 65
+    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;->o()Lve;
+
+    .line 66
+    .line 67
+    .line 68
+    return-void
+.end method
+
+.method public final o()F
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final p()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final q(I)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final r(Ljava/util/ArrayList;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final s()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final t(Landroid/view/View;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/Object;ZII)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final u()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final v(JLorg/telegram/tgnet/TLRPC$Document;Ljava/lang/String;Z)V
+    .locals 3
+
+    .line 1
+    iget-object p0, p0, Lbh8;->a:Lhh8;
+
+    .line 2
+    .line 3
+    iget-object p5, p0, Lhh8;->f0:Lkh8;
+
+    .line 4
+    .line 5
+    invoke-virtual {p5}, Lkh8;->getEditField()Lorg/telegram/ui/Components/EditTextBoldCursor;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p5
+
+    .line 9
+    if-nez p5, :cond_0
+
     .line 10
     .line 11
     return-void
 
     .line 12
-    :pswitch_0
-    invoke-virtual {p0}, Lch8;->d0()V
+    :cond_0
+    invoke-virtual {p5}, Landroid/widget/TextView;->getSelectionEnd()I
 
     .line 13
     .line 14
     .line 15
-    return-void
+    move-result v0
 
     .line 16
-    nop
+    const/4 v1, 0x0
 
     .line 17
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    if-gez v0, :cond_1
+
+    .line 18
+    .line 19
+    move v0, v1
+
+    .line 20
+    :cond_1
+    :try_start_0
+    new-instance v2, Landroid/text/SpannableString;
+
+    .line 21
+    .line 22
+    invoke-direct {v2, p4}, Landroid/text/SpannableString;-><init>(Ljava/lang/CharSequence;)V
+
+    .line 23
+    .line 24
+    .line 25
+    if-eqz p3, :cond_2
+
+    .line 26
+    .line 27
+    new-instance p1, Lgn;
+
+    .line 28
+    .line 29
+    invoke-virtual {p5}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object p2
+
+    .line 33
+    invoke-virtual {p2}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object p2
+
+    .line 37
+    invoke-direct {p1, p3, p2}, Lgn;-><init>(Lorg/telegram/tgnet/TLRPC$Document;Landroid/graphics/Paint$FontMetricsInt;)V
+
+    .line 38
+    .line 39
+    .line 40
+    goto :goto_0
+
+    .line 41
+    :cond_2
+    new-instance p3, Lgn;
+
+    .line 42
+    .line 43
+    invoke-virtual {p5}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
+
+    .line 44
+    .line 45
+    .line 46
+    move-result-object p4
+
+    .line 47
+    invoke-virtual {p4}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
+
+    .line 48
+    .line 49
+    .line 50
+    move-result-object p4
+
+    .line 51
+    invoke-direct {p3, p1, p2, p4}, Lgn;-><init>(JLandroid/graphics/Paint$FontMetricsInt;)V
+
+    .line 52
+    .line 53
+    .line 54
+    move-object p1, p3
+
+    .line 55
+    :goto_0
+    iget-object p0, p0, Lhh8;->V:Lbz3;
+
+    .line 56
+    .line 57
+    iget p0, p0, Lbz3;->c:I
+
+    .line 58
+    .line 59
+    iput p0, p1, Lgn;->cacheType:I
+
+    .line 60
+    .line 61
+    invoke-virtual {v2}, Landroid/text/SpannableString;->length()I
+
+    .line 62
+    .line 63
+    .line 64
+    move-result p0
+
+    .line 65
+    const/16 p2, 0x21
+
+    .line 66
+    .line 67
+    invoke-virtual {v2, p1, v1, p0, p2}, Landroid/text/SpannableString;->setSpan(Ljava/lang/Object;III)V
+
+    .line 68
+    .line 69
+    .line 70
+    invoke-virtual {p5}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
+
+    .line 71
+    .line 72
+    .line 73
+    move-result-object p0
+
+    .line 74
+    invoke-interface {p0, v0, v2}, Landroid/text/Editable;->insert(ILjava/lang/CharSequence;)Landroid/text/Editable;
+
+    .line 75
+    .line 76
+    .line 77
+    move-result-object p0
+
+    .line 78
+    invoke-virtual {p5, p0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 79
+    .line 80
+    .line 81
+    invoke-virtual {v2}, Landroid/text/SpannableString;->length()I
+
+    .line 82
+    .line 83
+    .line 84
+    move-result p0
+
+    .line 85
+    add-int/2addr v0, p0
+
+    .line 86
+    invoke-virtual {p5, v0, v0}, Lorg/telegram/ui/Components/EditTextBoldCursor;->setSelection(II)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 87
+    .line 88
+    .line 89
+    return-void
+
+    .line 90
+    :catch_0
+    move-exception p0
+
+    .line 91
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
+
+    .line 92
+    .line 93
+    .line 94
+    return-void
+.end method
+
+.method public final w(Landroid/view/View;Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/String;Ljava/lang/Object;Ld27;ZI)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final x(J)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final y()Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lbh8;->a:Lhh8;
+
+    .line 2
+    .line 3
+    iget-boolean p0, p0, Lhh8;->F0:Z
+
+    .line 4
+    .line 5
+    return p0
+.end method
+
+.method public final z(Lkgc;)V
+    .locals 0
+
+    .line 1
+    return-void
 .end method

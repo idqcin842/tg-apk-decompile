@@ -1,17 +1,20 @@
-.class public abstract Lno3;
+.class public interface abstract Lno3;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# direct methods
-.method public static a(Landroid/widget/EdgeEffect;FF)V
-    .locals 0
+# virtual methods
+.method public abstract I(ILmx6;)V
+.end method
 
-    .line 1
-    invoke-virtual {p0, p1, p2}, Landroid/widget/EdgeEffect;->onPull(FF)V
+.method public abstract N(ILmx6;Lbh2;)V
+.end method
 
-    .line 2
-    .line 3
-    .line 4
-    return-void
+.method public abstract a(ILmx6;Ljava/lang/Exception;)V
+.end method
+
+.method public abstract n(ILmx6;I)V
+.end method
+
+.method public abstract y(ILmx6;)V
 .end method

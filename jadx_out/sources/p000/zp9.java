@@ -1,55 +1,92 @@
 package p000;
 
-import java.util.Iterator;
+import java.util.ArrayList;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class zp9 extends aq9 implements Iterator {
-
-    /* renamed from: a */
-    public yp9 f91139a;
-
-    /* renamed from: b */
-    public boolean f91140b = true;
+public final class zp9 {
 
     /* renamed from: c */
-    public final /* synthetic */ bq9 f91141c;
+    public static final Pattern f94038c = Pattern.compile("[0-9]+");
 
-    public zp9(bq9 bq9Var) {
-        this.f91141c = bq9Var;
-    }
-
-    @Override // p000.aq9
     /* renamed from: a */
-    public final void mo1692a(yp9 yp9Var) {
-        yp9 yp9Var2 = this.f91139a;
-        if (yp9Var == yp9Var2) {
-            yp9 yp9Var3 = yp9Var2.f87962d;
-            this.f91139a = yp9Var3;
-            this.f91140b = yp9Var3 == null;
-        }
-    }
+    public int f94039a;
 
-    @Override // java.util.Iterator
-    public final boolean hasNext() {
-        if (this.f91140b) {
-            return this.f91141c.f6453a != null;
-        }
-        yp9 yp9Var = this.f91139a;
-        return (yp9Var == null || yp9Var.f87961c == null) ? false : true;
-    }
+    /* renamed from: b */
+    public ArrayList f94040b;
 
-    @Override // java.util.Iterator
-    public final Object next() {
-        if (this.f91140b) {
-            this.f91140b = false;
-            yp9 yp9Var = this.f91141c.f6453a;
-            this.f91139a = yp9Var;
-            return yp9Var;
+    /* renamed from: a */
+    public final String m34239a(String str, String str2, String str3, boolean z) {
+        int length = str.length();
+        int i = this.f94039a;
+        if (length < i) {
+            return null;
         }
-        yp9 yp9Var2 = this.f91139a;
-        yp9 yp9Var3 = yp9Var2 != null ? yp9Var2.f87961c : null;
-        this.f91139a = yp9Var3;
-        return yp9Var3;
+        int i2 = 0;
+        Matcher matcher = f94038c.matcher(str.substring(0, i));
+        int parseInt = matcher.find() ? Integer.parseInt(matcher.group(0)) : 0;
+        ArrayList arrayList = this.f94040b;
+        int size = arrayList.size();
+        int i3 = 0;
+        while (i3 < size) {
+            Object obj = arrayList.get(i3);
+            i3++;
+            v68 v68Var = (v68) obj;
+            if (parseInt >= v68Var.f77728a && parseInt <= v68Var.f77729b && str.length() <= v68Var.f77730c) {
+                if (z) {
+                    int i4 = v68Var.f77731d;
+                    if (((i4 & 3) == 0 && str3 == null && str2 == null) || ((str3 != null && (i4 & 1) != 0) || (str2 != null && (i4 & 2) != 0))) {
+                        return v68Var.m29810a(str, str2, str3);
+                    }
+                } else if (str3 == null) {
+                    if (str2 == null) {
+                        return v68Var.m29810a(str, str2, str3);
+                    }
+                    if (str2 != null && (v68Var.f77731d & 2) != 0) {
+                        return v68Var.m29810a(str, str2, str3);
+                    }
+                } else {
+                    if ((v68Var.f77731d & 1) != 0) {
+                        return v68Var.m29810a(str, str2, str3);
+                    }
+                    if (str2 != null) {
+                        return v68Var.m29810a(str, str2, str3);
+                    }
+                    continue;
+                }
+            }
+        }
+        if (z) {
+            return null;
+        }
+        if (str2 != null) {
+            ArrayList arrayList2 = this.f94040b;
+            int size2 = arrayList2.size();
+            while (i2 < size2) {
+                Object obj2 = arrayList2.get(i2);
+                i2++;
+                v68 v68Var2 = (v68) obj2;
+                if (parseInt >= v68Var2.f77728a && parseInt <= v68Var2.f77729b && str.length() <= v68Var2.f77730c && (str3 == null || (v68Var2.f77731d & 1) != 0)) {
+                    return v68Var2.m29810a(str, str2, str3);
+                }
+            }
+            return null;
+        }
+        if (str3 == null) {
+            return null;
+        }
+        ArrayList arrayList3 = this.f94040b;
+        int size3 = arrayList3.size();
+        while (i2 < size3) {
+            Object obj3 = arrayList3.get(i2);
+            i2++;
+            v68 v68Var3 = (v68) obj3;
+            if (parseInt >= v68Var3.f77728a && parseInt <= v68Var3.f77729b && str.length() <= v68Var3.f77730c && (str2 == null || (v68Var3.f77731d & 2) != 0)) {
+                return v68Var3.m29810a(str, str2, str3);
+            }
+        }
+        return null;
     }
 }

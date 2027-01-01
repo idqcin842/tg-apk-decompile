@@ -1,1124 +1,907 @@
-.class public abstract Lmg8;
-.super Landroid/widget/FrameLayout;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Lmg8;
+.super Landroid/graphics/drawable/Drawable;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Lmm;
+.field public final a:Landroid/text/TextPaint;
 
-.field public final b:Landroid/widget/TextView;
+.field public final b:Landroid/text/TextPaint;
 
-.field public final c:Lbe2;
+.field public c:Lorg/telegram/ui/Components/RadialProgress2;
 
-.field public final synthetic d:Log8;
+.field public d:Z
+
+.field public e:Ljava/lang/String;
+
+.field public f:Ljava/lang/CharSequence;
+
+.field public g:Landroid/text/StaticLayout;
+
+.field public h:Landroid/text/StaticLayout;
+
+.field public final i:I
+
+.field public final j:I
+
+.field public final k:I
+
+.field public final l:I
+
+.field public m:I
 
 
 # direct methods
-.method public constructor <init>(Log8;Landroid/content/Context;)V
-    .locals 17
+.method public constructor <init>()V
+    .locals 3
 
     .line 1
-    move-object/from16 v0, p0
+    invoke-direct {p0}, Landroid/graphics/drawable/Drawable;-><init>()V
 
     .line 2
     .line 3
-    move-object/from16 v1, p1
-
     .line 4
+    const-string v0, ""
+
     .line 5
-    iput-object v1, v0, Lmg8;->d:Log8;
-
     .line 6
+    iput-object v0, p0, Lmg8;->e:Ljava/lang/String;
+
     .line 7
-    move-object/from16 v1, p2
-
     .line 8
+    iput-object v0, p0, Lmg8;->f:Ljava/lang/CharSequence;
+
     .line 9
-    invoke-direct {v0, v1}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
-
     .line 10
+    const/4 v0, -0x1
+
     .line 11
+    iput v0, p0, Lmg8;->m:I
+
     .line 12
-    sget v1, Lgkb;->i5:I
-
     .line 13
-    .line 14
-    const/4 v2, 0x0
+    const/high16 v0, 0x42800000    # 64.0f
 
+    .line 14
     .line 15
-    invoke-static {v1, v2, v0}, Lelb;->h(ILckb;Landroid/view/View;)V
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 16
     .line 17
     .line 18
-    new-instance v1, Lmm;
+    move-result v0
 
     .line 19
-    .line 20
-    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
+    iput v0, p0, Lmg8;->i:I
 
+    .line 20
     .line 21
+    const v0, 0x412a8f5c    # 10.66f
+
     .line 22
     .line 23
-    move-result-object v3
-
     .line 24
-    invoke-direct {v1, v3}, Lmm;-><init>(Landroid/content/Context;)V
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 25
     .line 26
     .line 27
-    iput-object v1, v0, Lmg8;->a:Lmm;
+    move-result v0
 
     .line 28
-    .line 29
-    const/4 v3, 0x1
+    iput v0, p0, Lmg8;->j:I
 
+    .line 29
     .line 30
-    const/high16 v4, 0x41600000    # 14.0f
+    const/high16 v0, 0x41400000    # 12.0f
 
     .line 31
     .line 32
-    invoke-virtual {v1, v3, v4}, Landroid/widget/TextView;->setTextSize(IF)V
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 33
     .line 34
     .line 35
-    invoke-static {}, Lnl;->o()Landroid/graphics/Typeface;
+    move-result v0
 
     .line 36
+    iput v0, p0, Lmg8;->k:I
+
     .line 37
     .line 38
-    move-result-object v5
+    const/high16 v0, 0x40800000    # 4.0f
 
     .line 39
-    invoke-virtual {v1, v5}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
-
     .line 40
+    invoke-static {v0}, Lgm;->M(F)I
+
     .line 41
     .line 42
-    sget v5, Lgkb;->f7:I
-
     .line 43
+    move-result v0
+
     .line 44
-    invoke-static {v1, v5, v2}, Lelb;->W(Landroid/widget/TextView;ILckb;)V
+    iput v0, p0, Lmg8;->l:I
 
     .line 45
     .line 46
+    new-instance v0, Landroid/text/TextPaint;
+
     .line 47
-    invoke-virtual {v1, v3}, Landroid/widget/TextView;->setSingleLine(Z)V
-
     .line 48
-    .line 49
-    .line 50
-    sget-object v6, Landroid/text/TextUtils$TruncateAt;->END:Landroid/text/TextUtils$TruncateAt;
+    const/4 v1, 0x1
 
+    .line 49
+    invoke-direct {v0, v1}, Landroid/text/TextPaint;-><init>(I)V
+
+    .line 50
     .line 51
     .line 52
-    invoke-virtual {v1, v6}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
+    iput-object v0, p0, Lmg8;->a:Landroid/text/TextPaint;
 
     .line 53
     .line 54
+    const/high16 v2, 0x41700000    # 15.0f
+
     .line 55
-    sget-boolean v6, Ls76;->a0:Z
-
     .line 56
+    invoke-static {v2}, Lgm;->M(F)I
+
     .line 57
-    const/4 v7, 0x3
-
     .line 58
-    const/4 v8, 0x5
-
     .line 59
-    if-eqz v6, :cond_0
+    move-result v2
 
     .line 60
+    int-to-float v2, v2
+
     .line 61
-    move v6, v8
+    invoke-virtual {v0, v2}, Landroid/graphics/Paint;->setTextSize(F)V
 
     .line 62
-    goto :goto_0
-
     .line 63
-    :cond_0
-    move v6, v7
-
     .line 64
-    :goto_0
-    const/16 v9, 0x10
+    invoke-static {}, Lgm;->o()Landroid/graphics/Typeface;
 
     .line 65
     .line 66
-    or-int/2addr v6, v9
-
     .line 67
-    invoke-virtual {v1, v6}, Landroid/widget/TextView;->setGravity(I)V
+    move-result-object v2
 
     .line 68
+    invoke-virtual {v0, v2}, Landroid/graphics/Paint;->setTypeface(Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
+
     .line 69
     .line 70
-    new-instance v6, Landroid/widget/TextView;
-
     .line 71
-    .line 72
-    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
+    new-instance v0, Landroid/text/TextPaint;
 
+    .line 72
     .line 73
+    invoke-direct {v0, v1}, Landroid/text/TextPaint;-><init>(I)V
+
     .line 74
     .line 75
-    move-result-object v10
-
     .line 76
-    invoke-direct {v6, v10}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
+    iput-object v0, p0, Lmg8;->b:Landroid/text/TextPaint;
 
     .line 77
     .line 78
+    const/high16 p0, 0x41500000    # 13.0f
+
     .line 79
-    iput-object v6, v0, Lmg8;->b:Landroid/widget/TextView;
-
     .line 80
-    .line 81
-    invoke-virtual {v6, v3, v4}, Landroid/widget/TextView;->setTextSize(IF)V
+    invoke-static {p0}, Lgm;->M(F)I
 
+    .line 81
     .line 82
     .line 83
+    move-result p0
+
     .line 84
-    invoke-static {v6, v5, v2}, Lelb;->W(Landroid/widget/TextView;ILckb;)V
+    int-to-float p0, p0
 
     .line 85
+    invoke-virtual {v0, p0}, Landroid/graphics/Paint;->setTextSize(F)V
+
     .line 86
     .line 87
-    sget-boolean v3, Ls76;->a0:Z
-
     .line 88
-    .line 89
-    if-eqz v3, :cond_1
-
-    .line 90
-    .line 91
-    move v3, v8
-
-    .line 92
-    goto :goto_1
-
-    .line 93
-    :cond_1
-    move v3, v7
-
-    .line 94
-    :goto_1
-    or-int/2addr v3, v9
-
-    .line 95
-    invoke-virtual {v6, v3}, Landroid/widget/TextView;->setGravity(I)V
-
-    .line 96
-    .line 97
-    .line 98
-    new-instance v3, Lbe2;
-
-    .line 99
-    .line 100
-    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    .line 101
-    .line 102
-    .line 103
-    move-result-object v10
-
-    .line 104
-    invoke-direct {v3, v0, v10, v7}, Lbe2;-><init>(Landroid/widget/FrameLayout;Landroid/content/Context;B)V
-
-    .line 105
-    .line 106
-    .line 107
-    iput-object v3, v0, Lmg8;->c:Lbe2;
-
-    .line 108
-    .line 109
-    invoke-static {v4}, Lnl;->M(F)I
-
-    .line 110
-    .line 111
-    .line 112
-    move-result v4
-
-    .line 113
-    int-to-float v4, v4
-
-    .line 114
-    invoke-virtual {v3, v4}, Ltn;->setTextSize(F)V
-
-    .line 115
-    .line 116
-    .line 117
-    invoke-static {v3, v5, v2}, Lelb;->T(Ltn;ILckb;)V
-
-    .line 118
-    .line 119
-    .line 120
-    sget-boolean v2, Ls76;->a0:Z
-
-    .line 121
-    .line 122
-    if-eqz v2, :cond_2
-
-    .line 123
-    .line 124
-    move v2, v7
-
-    .line 125
-    goto :goto_2
-
-    .line 126
-    :cond_2
-    move v2, v8
-
-    .line 127
-    :goto_2
-    invoke-virtual {v3, v2}, Ltn;->setGravity(I)V
-
-    .line 128
-    .line 129
-    .line 130
-    new-instance v2, Lg37;
-
-    .line 131
-    .line 132
-    const/16 v4, 0x19
-
-    .line 133
-    .line 134
-    invoke-direct {v2, v0, v4}, Lg37;-><init>(Ljava/lang/Object;B)V
-
-    .line 135
-    .line 136
-    .line 137
-    invoke-virtual {v3, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
-
-    .line 138
-    .line 139
-    .line 140
-    sget-boolean v2, Ls76;->a0:Z
-
-    .line 141
-    .line 142
-    if-eqz v2, :cond_3
-
-    .line 143
-    .line 144
-    move v4, v8
-
-    .line 145
-    goto :goto_3
-
-    .line 146
-    :cond_3
-    move v4, v7
-
-    .line 147
-    :goto_3
-    or-int/lit8 v12, v4, 0x30
-
-    .line 148
-    .line 149
-    const/4 v4, 0x0
-
-    .line 150
-    if-eqz v2, :cond_4
-
-    .line 151
-    .line 152
-    move v5, v4
-
-    .line 153
-    goto :goto_4
-
-    .line 154
-    :cond_4
-    move v5, v9
-
-    .line 155
-    :goto_4
-    int-to-float v13, v5
-
-    .line 156
-    if-nez v2, :cond_5
-
-    .line 157
-    .line 158
-    move v9, v4
-
-    .line 159
-    :cond_5
-    int-to-float v15, v9
-
-    .line 160
-    const/16 v16, 0x0
-
-    .line 161
-    .line 162
-    const/4 v10, -0x2
-
-    .line 163
-    const/high16 v11, -0x40800000    # -1.0f
-
-    .line 164
-    .line 165
-    const/4 v14, 0x0
-
-    .line 166
-    invoke-static/range {v10 .. v16}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
-
-    .line 167
-    .line 168
-    .line 169
-    move-result-object v2
-
-    .line 170
-    invoke-virtual {v0, v1, v2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
-
-    .line 171
-    .line 172
-    .line 173
-    sget-boolean v1, Ls76;->a0:Z
-
-    .line 174
-    .line 175
-    if-eqz v1, :cond_6
-
-    .line 176
-    .line 177
-    move v1, v8
-
-    .line 178
-    goto :goto_5
-
-    .line 179
-    :cond_6
-    move v1, v7
-
-    .line 180
-    :goto_5
-    or-int/lit8 v11, v1, 0x30
-
-    .line 181
-    .line 182
-    const/4 v14, 0x0
-
-    .line 183
-    const/4 v15, 0x0
-
-    .line 184
-    const/4 v9, -0x2
-
-    .line 185
-    const/high16 v10, -0x40800000    # -1.0f
-
-    .line 186
-    .line 187
-    const/4 v12, 0x0
-
-    .line 188
-    const/4 v13, 0x0
-
-    .line 189
-    invoke-static/range {v9 .. v15}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
-
-    .line 190
-    .line 191
-    .line 192
-    move-result-object v1
-
-    .line 193
-    invoke-virtual {v0, v6, v1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
-
-    .line 194
-    .line 195
-    .line 196
-    sget-boolean v1, Ls76;->a0:Z
-
-    .line 197
-    .line 198
-    if-nez v1, :cond_7
-
-    .line 199
-    .line 200
-    move v7, v8
-
-    .line 201
-    :cond_7
-    or-int/lit8 v10, v7, 0x30
-
-    .line 202
-    .line 203
-    const/high16 v13, 0x41800000    # 16.0f
-
-    .line 204
-    .line 205
-    const/4 v14, 0x0
-
-    .line 206
-    const/4 v8, -0x2
-
-    .line 207
-    const/high16 v9, -0x40800000    # -1.0f
-
-    .line 208
-    .line 209
-    const/high16 v11, 0x41800000    # 16.0f
-
-    .line 210
-    .line 211
-    const/4 v12, 0x0
-
-    .line 212
-    invoke-static/range {v8 .. v14}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
-
-    .line 213
-    .line 214
-    .line 215
-    move-result-object v1
-
-    .line 216
-    invoke-virtual {v0, v3, v1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
-
-    .line 217
-    .line 218
-    .line 219
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/String;Ljava/util/ArrayList;IIIZ)V
-    .locals 5
+.method public final draw(Landroid/graphics/Canvas;)V
+    .locals 14
 
     .line 1
-    const/4 v0, 0x0
+    iget-boolean v0, p0, Lmg8;->d:Z
 
     .line 2
+    .line 3
     const/4 v1, 0x0
 
-    .line 3
-    iget-object v2, p0, Lmg8;->a:Lmm;
-
     .line 4
+    iget-object v4, p0, Lmg8;->b:Landroid/text/TextPaint;
+
     .line 5
-    if-eqz p2, :cond_0
-
     .line 6
-    .line 7
-    invoke-static {v2}, Lzk7;->i(Landroid/view/View;)V
+    iget-object v7, p0, Lmg8;->a:Landroid/text/TextPaint;
 
+    .line 7
     .line 8
+    if-eqz v0, :cond_0
+
     .line 9
     .line 10
-    new-instance v3, Landroid/text/SpannableStringBuilder;
+    invoke-virtual {v7}, Landroid/graphics/Paint;->getAlpha()I
 
     .line 11
     .line 12
-    invoke-direct {v3, p1}, Landroid/text/SpannableStringBuilder;-><init>(Ljava/lang/CharSequence;)V
-
     .line 13
+    move-result v0
+
     .line 14
+    invoke-virtual {v4}, Landroid/graphics/Paint;->getAlpha()I
+
     .line 15
-    const/4 v4, -0x1
-
     .line 16
-    invoke-static {p2, p1, v3, v4}, Lho6;->h(Ljava/util/ArrayList;Ljava/lang/CharSequence;Landroid/text/Spannable;I)V
-
     .line 17
+    move-result v2
+
     .line 18
+    sget v3, Lw7e;->A6:I
+
     .line 19
-    invoke-virtual {v2}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
-
     .line 20
+    const/4 v5, 0x0
+
     .line 21
+    invoke-static {v1, v3, v5}, Lw7e;->v0([ZIZ)I
+
     .line 22
-    move-result-object p1
-
     .line 23
-    invoke-virtual {p1}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
-
     .line 24
+    move-result v3
+
     .line 25
+    invoke-virtual {v7, v3}, Landroid/graphics/Paint;->setColor(I)V
+
     .line 26
-    move-result-object p1
-
     .line 27
-    invoke-static {v3, p1, v1, v0, v1}, Lxq3;->m(Ljava/lang/CharSequence;Landroid/graphics/Paint$FontMetricsInt;Z[II)Ljava/lang/CharSequence;
-
     .line 28
+    invoke-virtual {v7, v0}, Landroid/graphics/Paint;->setAlpha(I)V
+
     .line 29
     .line 30
-    move-result-object p1
-
     .line 31
-    invoke-virtual {v2}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
+    sget v0, Lw7e;->s6:I
 
     .line 32
     .line 33
+    invoke-static {v1, v0, v5}, Lw7e;->v0([ZIZ)I
+
     .line 34
-    move-result-object v3
-
     .line 35
-    invoke-virtual {v3}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
-
     .line 36
+    move-result v0
+
     .line 37
+    invoke-virtual {v4, v0}, Landroid/graphics/Paint;->setColor(I)V
+
     .line 38
-    move-result-object v3
-
     .line 39
-    invoke-static {p1, p2, v3, v1}, Lw07;->C5(Ljava/lang/CharSequence;Ljava/util/ArrayList;Landroid/graphics/Paint$FontMetricsInt;Z)Landroid/text/Spannable;
-
     .line 40
+    invoke-virtual {v4, v2}, Landroid/graphics/Paint;->setAlpha(I)V
+
     .line 41
     .line 42
-    invoke-virtual {v2, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
     .line 43
+    :cond_0
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->getBounds()Landroid/graphics/Rect;
+
     .line 44
     .line 45
-    goto :goto_0
-
     .line 46
-    :cond_0
-    invoke-virtual {v2}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
+    move-result-object v0
 
     .line 47
+    invoke-virtual {v0}, Landroid/graphics/Rect;->width()I
+
     .line 48
     .line 49
-    move-result-object p2
-
     .line 50
-    invoke-virtual {p2}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
+    move-result v0
 
     .line 51
+    iget v13, p0, Lmg8;->i:I
+
     .line 52
     .line 53
-    move-result-object p2
+    if-lez v0, :cond_3
 
     .line 54
-    invoke-static {p1, p2, v1, v0, v1}, Lxq3;->m(Ljava/lang/CharSequence;Landroid/graphics/Paint$FontMetricsInt;Z[II)Ljava/lang/CharSequence;
-
     .line 55
+    iget v2, p0, Lmg8;->m:I
+
     .line 56
     .line 57
-    move-result-object p1
+    if-ne v0, v2, :cond_1
 
     .line 58
-    invoke-virtual {v2, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
     .line 59
+    iget-object v2, p0, Lmg8;->g:Landroid/text/StaticLayout;
+
     .line 60
     .line 61
-    :goto_0
-    invoke-static {p3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    if-eqz v2, :cond_1
 
     .line 62
     .line 63
-    .line 64
-    move-result-object p1
+    iget-object v2, p0, Lmg8;->h:Landroid/text/StaticLayout;
 
+    .line 64
     .line 65
-    const/4 p2, 0x1
+    if-nez v2, :cond_3
 
     .line 66
-    new-array v2, p2, [Ljava/lang/Object;
-
     .line 67
-    .line 68
-    aput-object p1, v2, v1
+    :cond_1
+    iput v0, p0, Lmg8;->m:I
 
+    .line 68
     .line 69
+    sub-int/2addr v0, v13
+
     .line 70
-    const-string p1, "%d"
+    iget v2, p0, Lmg8;->k:I
 
     .line 71
     .line 72
-    invoke-static {p1, v2}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    sub-int v5, v0, v2
 
     .line 73
     .line 74
-    .line 75
-    move-result-object p1
+    if-gtz v5, :cond_2
 
+    .line 75
     .line 76
-    sget-boolean v2, Ls76;->a0:Z
+    iput-object v1, p0, Lmg8;->g:Landroid/text/StaticLayout;
 
     .line 77
     .line 78
-    if-eqz v2, :cond_1
+    iput-object v1, p0, Lmg8;->h:Landroid/text/StaticLayout;
 
     .line 79
     .line 80
-    new-instance v2, Landroid/text/SpannableStringBuilder;
+    goto :goto_0
 
     .line 81
-    .line 82
-    const-string v3, "% \u2013 "
+    :cond_2
+    iget-object v0, p0, Lmg8;->e:Ljava/lang/String;
 
+    .line 82
     .line 83
+    int-to-float v1, v5
+
     .line 84
-    invoke-static {p3, v3}, Lgc1;->p(ILjava/lang/String;)Ljava/lang/String;
+    sget-object v2, Landroid/text/TextUtils$TruncateAt;->MIDDLE:Landroid/text/TextUtils$TruncateAt;
 
     .line 85
     .line 86
+    invoke-static {v0, v7, v1, v2}, Landroid/text/TextUtils;->ellipsize(Ljava/lang/CharSequence;Landroid/text/TextPaint;FLandroid/text/TextUtils$TruncateAt;)Ljava/lang/CharSequence;
+
     .line 87
-    move-result-object p3
-
     .line 88
-    invoke-direct {v2, p3}, Landroid/text/SpannableStringBuilder;-><init>(Ljava/lang/CharSequence;)V
-
     .line 89
-    .line 90
-    .line 91
-    goto :goto_1
+    move-result-object v6
 
+    .line 90
+    iget-object v0, p0, Lmg8;->f:Ljava/lang/CharSequence;
+
+    .line 91
     .line 92
-    :cond_1
-    new-instance v2, Landroid/text/SpannableStringBuilder;
+    sget-object v2, Landroid/text/TextUtils$TruncateAt;->END:Landroid/text/TextUtils$TruncateAt;
 
     .line 93
     .line 94
-    const-string v3, " \u2013 "
+    invoke-static {v0, v4, v1, v2}, Landroid/text/TextUtils;->ellipsize(Ljava/lang/CharSequence;Landroid/text/TextPaint;FLandroid/text/TextUtils$TruncateAt;)Ljava/lang/CharSequence;
 
     .line 95
     .line 96
-    const-string v4, "%"
-
     .line 97
+    move-result-object v3
+
     .line 98
-    invoke-static {p3, v3, v4}, Lxf4;->n(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    move v8, v5
 
     .line 99
+    new-instance v5, Landroid/text/StaticLayout;
+
     .line 100
     .line 101
-    move-result-object p3
+    sget-object v9, Landroid/text/Layout$Alignment;->ALIGN_NORMAL:Landroid/text/Layout$Alignment;
 
     .line 102
-    invoke-direct {v2, p3}, Landroid/text/SpannableStringBuilder;-><init>(Ljava/lang/CharSequence;)V
-
     .line 103
+    const/4 v11, 0x0
+
     .line 104
+    const/4 v12, 0x0
+
     .line 105
-    :goto_1
-    new-instance p3, Ld4c;
+    const/high16 v10, 0x3f800000    # 1.0f
 
     .line 106
     .line 107
-    invoke-static {}, Lnl;->o()Landroid/graphics/Typeface;
+    invoke-direct/range {v5 .. v12}, Landroid/text/StaticLayout;-><init>(Ljava/lang/CharSequence;Landroid/text/TextPaint;ILandroid/text/Layout$Alignment;FFZ)V
 
     .line 108
     .line 109
     .line 110
-    move-result-object v3
+    move-object v6, v9
 
     .line 111
-    invoke-direct {p3, v3}, Ld4c;-><init>(Landroid/graphics/Typeface;)V
+    iput-object v5, p0, Lmg8;->g:Landroid/text/StaticLayout;
 
     .line 112
     .line 113
-    .line 114
-    invoke-virtual {p1}, Ljava/lang/String;->length()I
+    new-instance v2, Landroid/text/StaticLayout;
 
+    .line 114
     .line 115
+    move v5, v8
+
     .line 116
+    const/4 v8, 0x0
+
     .line 117
-    move-result p1
+    const/4 v9, 0x0
 
     .line 118
-    const/4 v3, 0x3
+    const/high16 v7, 0x3f800000    # 1.0f
 
     .line 119
-    add-int/2addr p1, v3
-
     .line 120
-    const/16 v4, 0x21
+    invoke-direct/range {v2 .. v9}, Landroid/text/StaticLayout;-><init>(Ljava/lang/CharSequence;Landroid/text/TextPaint;ILandroid/text/Layout$Alignment;FFZ)V
 
     .line 121
     .line 122
-    invoke-virtual {v2, p3, v3, p1, v4}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
-
     .line 123
+    iput-object v2, p0, Lmg8;->h:Landroid/text/StaticLayout;
+
     .line 124
     .line 125
-    iget-object p1, p0, Lmg8;->b:Landroid/widget/TextView;
+    :cond_3
+    :goto_0
+    iget-object v0, p0, Lmg8;->g:Landroid/text/StaticLayout;
 
     .line 126
     .line 127
-    invoke-virtual {p1, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    if-eqz v0, :cond_4
 
     .line 128
     .line 129
+    iget-object v0, p0, Lmg8;->h:Landroid/text/StaticLayout;
+
     .line 130
-    iget-object p1, p0, Lmg8;->c:Lbe2;
-
     .line 131
+    if-eqz v0, :cond_4
+
     .line 132
-    if-nez p5, :cond_3
-
     .line 133
-    .line 134
-    iget-object p0, p0, Lmg8;->d:Log8;
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->getBounds()Landroid/graphics/Rect;
 
+    .line 134
     .line 135
     .line 136
-    iget-object p0, p0, Log8;->o1:Lorg/telegram/tgnet/TLRPC$Poll;
+    move-result-object v0
 
     .line 137
-    .line 138
-    iget-boolean p0, p0, Lorg/telegram/tgnet/TLRPC$Poll;->quiz:Z
+    iget v1, v0, Landroid/graphics/Rect;->left:I
 
+    .line 138
     .line 139
+    add-int/2addr v1, v13
+
     .line 140
-    if-eqz p0, :cond_2
+    int-to-float v1, v1
 
     .line 141
+    iget v2, v0, Landroid/graphics/Rect;->top:I
+
     .line 142
-    const-string p0, "Answer"
-
     .line 143
-    .line 144
-    new-array p3, v1, [Ljava/lang/Object;
+    iget v3, p0, Lmg8;->j:I
 
+    .line 144
     .line 145
+    add-int/2addr v2, v3
+
     .line 146
-    invoke-static {p4, p0, p3}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    int-to-float v2, v2
 
     .line 147
+    iget-object v3, p0, Lmg8;->g:Landroid/text/StaticLayout;
+
     .line 148
     .line 149
-    move-result-object p0
+    invoke-virtual {v3}, Landroid/text/Layout;->getHeight()I
 
     .line 150
-    invoke-virtual {p1, p0, p6, p2}, Ltn;->c(Ljava/lang/CharSequence;ZZ)V
-
     .line 151
     .line 152
+    move-result v3
+
     .line 153
-    return-void
+    int-to-float v3, v3
 
     .line 154
-    :cond_2
-    const-string p0, "Vote"
+    add-float/2addr v3, v2
 
     .line 155
-    .line 156
-    new-array p3, v1, [Ljava/lang/Object;
+    iget v4, p0, Lmg8;->l:I
 
+    .line 156
     .line 157
+    int-to-float v4, v4
+
     .line 158
-    invoke-static {p4, p0, p3}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    add-float/2addr v3, v4
 
     .line 159
+    iget-object v4, p0, Lmg8;->c:Lorg/telegram/ui/Components/RadialProgress2;
+
     .line 160
     .line 161
-    move-result-object p0
+    iget v5, v0, Landroid/graphics/Rect;->left:I
 
     .line 162
-    invoke-virtual {p1, p0, p6, p2}, Ltn;->c(Ljava/lang/CharSequence;ZZ)V
-
     .line 163
+    const/high16 v6, 0x41200000    # 10.0f
+
     .line 164
     .line 165
-    return-void
+    invoke-static {v6}, Lgm;->M(F)I
 
     .line 166
-    :cond_3
-    if-ne p5, p2, :cond_4
-
     .line 167
     .line 168
-    const p0, 0x7f0fe01e
+    move-result v7
 
     .line 169
-    .line 170
-    .line 171
-    invoke-static {p0, v0}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    add-int/2addr v7, v5
 
+    .line 170
+    iget v5, v0, Landroid/graphics/Rect;->top:I
+
+    .line 171
     .line 172
+    const/high16 v8, 0x41100000    # 9.0f
+
     .line 173
     .line 174
-    move-result-object p0
+    invoke-static {v8}, Lgm;->M(F)I
 
     .line 175
-    invoke-virtual {p1, p0, p6, p2}, Ltn;->c(Ljava/lang/CharSequence;ZZ)V
-
     .line 176
     .line 177
+    move-result v9
+
     .line 178
-    return-void
+    add-int/2addr v9, v5
 
     .line 179
-    :cond_4
-    const p0, 0x7f0fe022
+    iget v5, v0, Landroid/graphics/Rect;->left:I
 
     .line 180
     .line 181
-    .line 182
-    invoke-static {p0, v0}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v6}, Lgm;->M(F)I
 
+    .line 182
     .line 183
     .line 184
+    move-result v6
+
     .line 185
-    move-result-object p0
+    add-int/2addr v6, v5
 
     .line 186
-    invoke-virtual {p1, p0, p6, p2}, Ltn;->c(Ljava/lang/CharSequence;ZZ)V
+    const/high16 v5, 0x42280000    # 42.0f
 
     .line 187
     .line 188
+    invoke-static {v5}, Lgm;->M(F)I
+
     .line 189
+    .line 190
+    .line 191
+    move-result v10
+
+    .line 192
+    add-int/2addr v10, v6
+
+    .line 193
+    iget v0, v0, Landroid/graphics/Rect;->top:I
+
+    .line 194
+    .line 195
+    invoke-static {v8}, Lgm;->M(F)I
+
+    .line 196
+    .line 197
+    .line 198
+    move-result v6
+
+    .line 199
+    add-int/2addr v6, v0
+
+    .line 200
+    invoke-static {v5}, Lgm;->M(F)I
+
+    .line 201
+    .line 202
+    .line 203
+    move-result v0
+
+    .line 204
+    add-int/2addr v0, v6
+
+    .line 205
+    invoke-virtual {v4, v7, v9, v10, v0}, Lorg/telegram/ui/Components/RadialProgress2;->o(IIII)V
+
+    .line 206
+    .line 207
+    .line 208
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
+
+    .line 209
+    .line 210
+    .line 211
+    invoke-virtual {p1, v1, v2}, Landroid/graphics/Canvas;->translate(FF)V
+
+    .line 212
+    .line 213
+    .line 214
+    iget-object v0, p0, Lmg8;->g:Landroid/text/StaticLayout;
+
+    .line 215
+    .line 216
+    invoke-virtual {v0, p1}, Landroid/text/Layout;->draw(Landroid/graphics/Canvas;)V
+
+    .line 217
+    .line 218
+    .line 219
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->restore()V
+
+    .line 220
+    .line 221
+    .line 222
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
+
+    .line 223
+    .line 224
+    .line 225
+    invoke-virtual {p1, v1, v3}, Landroid/graphics/Canvas;->translate(FF)V
+
+    .line 226
+    .line 227
+    .line 228
+    iget-object v0, p0, Lmg8;->h:Landroid/text/StaticLayout;
+
+    .line 229
+    .line 230
+    invoke-virtual {v0, p1}, Landroid/text/Layout;->draw(Landroid/graphics/Canvas;)V
+
+    .line 231
+    .line 232
+    .line 233
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->restore()V
+
+    .line 234
+    .line 235
+    .line 236
+    iget-object p0, p0, Lmg8;->c:Lorg/telegram/ui/Components/RadialProgress2;
+
+    .line 237
+    .line 238
+    invoke-virtual {p0, p1}, Lorg/telegram/ui/Components/RadialProgress2;->draw(Landroid/graphics/Canvas;)V
+
+    .line 239
+    .line 240
+    .line 241
+    :cond_4
     return-void
 .end method
 
-.method public final onLayout(ZIIII)V
+.method public final getIntrinsicHeight()I
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lmg8;->a:Landroid/text/TextPaint;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    iget v1, v0, Landroid/graphics/Paint$FontMetricsInt;->descent:I
+
+    .line 8
+    .line 9
+    iget v0, v0, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
+
+    .line 10
+    .line 11
+    sub-int/2addr v1, v0
+
+    .line 12
+    iget v0, p0, Lmg8;->j:I
+
+    .line 13
+    .line 14
+    add-int/2addr v1, v0
+
+    .line 15
+    iget v2, p0, Lmg8;->l:I
+
+    .line 16
+    .line 17
+    add-int/2addr v1, v2
+
+    .line 18
+    iget-object p0, p0, Lmg8;->b:Landroid/text/TextPaint;
+
+    .line 19
+    .line 20
+    invoke-virtual {p0}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object p0
+
+    .line 24
+    iget v2, p0, Landroid/graphics/Paint$FontMetricsInt;->descent:I
+
+    .line 25
+    .line 26
+    iget p0, p0, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
+
+    .line 27
+    .line 28
+    sub-int/2addr v2, p0
+
+    .line 29
+    add-int/2addr v2, v1
+
+    .line 30
+    add-int/2addr v2, v0
+
+    .line 31
+    return v2
+.end method
+
+.method public final getOpacity()I
     .locals 0
 
     .line 1
-    invoke-super/range {p0 .. p5}, Landroid/widget/FrameLayout;->onLayout(ZIIII)V
+    const/4 p0, -0x3
+
+    .line 2
+    return p0
+.end method
+
+.method public final onBoundsChange(Landroid/graphics/Rect;)V
+    .locals 0
+
+    .line 1
+    invoke-super {p0, p1}, Landroid/graphics/drawable/Drawable;->onBoundsChange(Landroid/graphics/Rect;)V
 
     .line 2
     .line 3
     .line 4
-    sget-boolean p1, Ls76;->a0:Z
+    const/4 p1, -0x1
 
     .line 5
-    .line 6
-    iget-object p2, p0, Lmg8;->b:Landroid/widget/TextView;
+    iput p1, p0, Lmg8;->m:I
 
+    .line 6
     .line 7
+    const/4 p1, 0x0
+
     .line 8
-    iget-object p0, p0, Lmg8;->a:Lmm;
+    iput-object p1, p0, Lmg8;->g:Landroid/text/StaticLayout;
 
     .line 9
     .line 10
-    if-eqz p1, :cond_0
+    iput-object p1, p0, Lmg8;->h:Landroid/text/StaticLayout;
 
     .line 11
     .line 12
-    invoke-virtual {p0}, Landroid/view/View;->getLeft()I
-
-    .line 13
-    .line 14
-    .line 15
-    move-result p0
-
-    .line 16
-    invoke-virtual {p2}, Landroid/view/View;->getMeasuredWidth()I
-
-    .line 17
-    .line 18
-    .line 19
-    move-result p1
-
-    .line 20
-    sub-int/2addr p0, p1
-
-    .line 21
-    invoke-virtual {p2}, Landroid/view/View;->getTop()I
-
-    .line 22
-    .line 23
-    .line 24
-    move-result p1
-
-    .line 25
-    invoke-virtual {p2}, Landroid/view/View;->getMeasuredWidth()I
-
-    .line 26
-    .line 27
-    .line 28
-    move-result p3
-
-    .line 29
-    add-int/2addr p3, p0
-
-    .line 30
-    invoke-virtual {p2}, Landroid/view/View;->getBottom()I
-
-    .line 31
-    .line 32
-    .line 33
-    move-result p4
-
-    .line 34
-    invoke-virtual {p2, p0, p1, p3, p4}, Landroid/view/View;->layout(IIII)V
-
-    .line 35
-    .line 36
-    .line 37
-    return-void
-
-    .line 38
-    :cond_0
-    invoke-virtual {p0}, Landroid/view/View;->getRight()I
-
-    .line 39
-    .line 40
-    .line 41
-    move-result p0
-
-    .line 42
-    invoke-virtual {p2}, Landroid/view/View;->getTop()I
-
-    .line 43
-    .line 44
-    .line 45
-    move-result p1
-
-    .line 46
-    invoke-virtual {p2}, Landroid/view/View;->getMeasuredWidth()I
-
-    .line 47
-    .line 48
-    .line 49
-    move-result p3
-
-    .line 50
-    add-int/2addr p3, p0
-
-    .line 51
-    invoke-virtual {p2}, Landroid/view/View;->getBottom()I
-
-    .line 52
-    .line 53
-    .line 54
-    move-result p4
-
-    .line 55
-    invoke-virtual {p2, p0, p1, p3, p4}, Landroid/view/View;->layout(IIII)V
-
-    .line 56
-    .line 57
-    .line 58
     return-void
 .end method
 
-.method public final onMeasure(II)V
-    .locals 8
+.method public final setAlpha(I)V
+    .locals 3
 
     .line 1
-    const/high16 p2, 0x42000000    # 32.0f
+    iget-object v0, p0, Lmg8;->c:Lorg/telegram/ui/Components/RadialProgress2;
 
     .line 2
     .line 3
-    invoke-static {p2}, Lnl;->M(F)I
+    int-to-float v1, p1
 
     .line 4
+    const/high16 v2, 0x437f0000    # 255.0f
+
     .line 5
     .line 6
-    move-result v0
+    div-float/2addr v1, v2
 
     .line 7
-    const/high16 v1, 0x40000000    # 2.0f
+    iput v1, v0, Lorg/telegram/ui/Components/RadialProgress2;->E:F
 
     .line 8
     .line 9
-    invoke-static {v0, v1}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+    iget-object v0, p0, Lmg8;->a:Landroid/text/TextPaint;
 
     .line 10
     .line 11
+    invoke-virtual {v0, p1}, Landroid/graphics/Paint;->setAlpha(I)V
+
     .line 12
-    move-result v6
-
     .line 13
-    const/4 v5, 0x0
-
     .line 14
-    const/4 v7, 0x0
+    iget-object v0, p0, Lmg8;->b:Landroid/text/TextPaint;
 
     .line 15
-    iget-object v3, p0, Lmg8;->b:Landroid/widget/TextView;
-
     .line 16
+    invoke-virtual {v0, p1}, Landroid/graphics/Paint;->setAlpha(I)V
+
     .line 17
-    move-object v2, p0
-
     .line 18
-    move v4, p1
-
     .line 19
-    invoke-virtual/range {v2 .. v7}, Landroid/view/ViewGroup;->measureChildWithMargins(Landroid/view/View;IIII)V
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
     .line 20
     .line 21
     .line 22
-    move-object p0, v3
+    return-void
+.end method
 
-    .line 23
-    iget-object v3, v2, Lmg8;->c:Lbe2;
+.method public final setColorFilter(Landroid/graphics/ColorFilter;)V
+    .locals 1
 
-    .line 24
-    .line 25
-    invoke-virtual/range {v2 .. v7}, Landroid/view/ViewGroup;->measureChildWithMargins(Landroid/view/View;IIII)V
+    .line 1
+    iget-object v0, p0, Lmg8;->a:Landroid/text/TextPaint;
 
-    .line 26
-    .line 27
-    .line 28
-    invoke-virtual {p0}, Landroid/view/View;->getMeasuredWidth()I
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1}, Landroid/graphics/Paint;->setColorFilter(Landroid/graphics/ColorFilter;)Landroid/graphics/ColorFilter;
 
-    .line 29
-    .line 30
-    .line 31
-    move-result p0
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, Lmg8;->b:Landroid/text/TextPaint;
 
-    .line 32
-    invoke-virtual {v3}, Landroid/view/View;->getMeasuredWidth()I
+    .line 7
+    .line 8
+    invoke-virtual {v0, p1}, Landroid/graphics/Paint;->setColorFilter(Landroid/graphics/ColorFilter;)Landroid/graphics/ColorFilter;
 
-    .line 33
-    .line 34
-    .line 35
-    move-result p1
+    .line 9
+    .line 10
+    .line 11
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
-    .line 36
-    add-int/2addr p1, p0
-
-    .line 37
-    invoke-static {p2}, Lnl;->M(F)I
-
-    .line 38
-    .line 39
-    .line 40
-    move-result p0
-
-    .line 41
-    add-int v5, p0, p1
-
-    .line 42
-    .line 43
-    iget-object v3, v2, Lmg8;->a:Lmm;
-
-    .line 44
-    .line 45
-    invoke-virtual/range {v2 .. v7}, Landroid/view/ViewGroup;->measureChildWithMargins(Landroid/view/View;IIII)V
-
-    .line 46
-    .line 47
-    .line 48
-    invoke-static {v4}, Landroid/view/View$MeasureSpec;->getSize(I)I
-
-    .line 49
-    .line 50
-    .line 51
-    move-result p0
-
-    .line 52
-    invoke-static {p2}, Lnl;->M(F)I
-
-    .line 53
-    .line 54
-    .line 55
-    move-result p1
-
-    .line 56
-    invoke-virtual {v2, p0, p1}, Landroid/view/View;->setMeasuredDimension(II)V
-
-    .line 57
-    .line 58
-    .line 59
+    .line 12
+    .line 13
+    .line 14
     return-void
 .end method

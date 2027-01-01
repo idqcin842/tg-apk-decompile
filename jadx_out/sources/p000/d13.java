@@ -1,198 +1,168 @@
 package p000;
 
+import android.animation.ValueAnimator;
 import android.content.Context;
-import android.graphics.PorterDuff;
-import android.view.View;
-import android.view.ViewConfiguration;
-import android.view.ViewGroup;
-import android.widget.EditText;
+import android.graphics.Paint;
+import android.os.Build;
+import android.text.InputFilter;
+import android.text.SpannableStringBuilder;
+import android.view.ActionMode;
+import android.view.GestureDetector;
+import android.view.Menu;
+import android.view.MotionEvent;
+import java.util.HashSet;
 import org.telegram.messenger.web.R;
-import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class d13 extends ViewGroup {
+public abstract class d13 extends uq3 implements p7e {
 
-    /* renamed from: a */
-    public final b13 f10891a;
+    /* renamed from: i2 */
+    public final s7e f10385i2;
 
-    /* renamed from: b */
-    public EditText f10892b;
+    /* renamed from: j2 */
+    public final ld4 f10386j2;
 
-    /* renamed from: c */
-    public final View[] f10893c;
+    /* renamed from: k2 */
+    public Runnable f10387k2;
 
-    /* renamed from: d */
-    public View f10894d;
+    /* renamed from: l2 */
+    public int f10388l2;
 
-    /* renamed from: e */
-    public boolean f10895e;
-
-    /* renamed from: f */
-    public boolean f10896f;
-
-    /* renamed from: h */
-    public final a13 f10897h;
-
-    /* renamed from: n */
-    public boolean f10898n;
-
-    /* renamed from: r */
-    public final a13 f10899r;
-
-    /* renamed from: s */
-    public int f10900s;
-
-    /* renamed from: w */
-    public int f10901w;
-
-    public d13(Context context) {
-        super(context);
-        String str;
-        this.f10893c = new View[12];
-        int i = 0;
-        this.f10897h = new a13(this, (byte) 0);
-        byte b = 1;
-        this.f10899r = new a13(this, (byte) 1);
-        int i2 = 0;
-        while (i2 < 11) {
-            if (i2 != 9) {
-                switch (i2) {
-                    case 1:
-                        str = "ABC";
-                        break;
-                    case 2:
-                        str = "DEF";
-                        break;
-                    case 3:
-                        str = "GHI";
-                        break;
-                    case 4:
-                        str = "JKL";
-                        break;
-                    case 5:
-                        str = "MNO";
-                        break;
-                    case 6:
-                        str = "PQRS";
-                        break;
-                    case 7:
-                        str = "TUV";
-                        break;
-                    case 8:
-                        str = "WXYZ";
-                        break;
-                    case 9:
-                    default:
-                        str = "";
-                        break;
-                    case 10:
-                        str = "+";
-                        break;
-                }
-                String valueOf = String.valueOf(i2 != 10 ? i2 + 1 : 0);
-                this.f10893c[i2] = new c13(context, valueOf, str);
-                this.f10893c[i2].setOnClickListener(new q81((Object) this, (Object) valueOf, (byte) 28));
-                addView(this.f10893c[i2]);
-            }
-            i2++;
+    public d13(int i, s7e s7eVar, Context context) {
+        super(context, s7eVar);
+        this.f10385i2 = s7eVar;
+        this.f10386j2 = new ld4(getContext(), new c13());
+        setBackground(null);
+        setIncludeFontPadding(true);
+        setShowSoftInputOnFocus(false);
+        setSingleLine(false);
+        setMaxLines(50);
+        this.f10388l2 = i;
+        setFilters(new InputFilter[]{new InputFilter.LengthFilter(i)});
+        setTextSize(1, 22.0f);
+        setGravity(80);
+        setPadding(AbstractC0361gm.m8796M(18.0f), AbstractC0361gm.m8796M(4.0f), AbstractC0361gm.m8796M(18.0f), AbstractC0361gm.m8796M(12.0f));
+        z8e.m33887W(this, w7e.f81062Fe, s7eVar);
+        z8e.m33870F(this, w7e.f81359Sc, s7eVar);
+        z8e.m33866B(this, w7e.f81667fg, s7eVar);
+        int i2 = w7e.f81085Ge;
+        z8e.m33904l(this, 34, i2, s7eVar);
+        z8e.m33867C(this, i2, s7eVar);
+        z8e.m33904l(this, 30, w7e.f81108He, s7eVar);
+        z8e.m33904l(this, 36, w7e.f81691gg, s7eVar);
+        if (Build.VERSION.SDK_INT >= 28) {
+            setFallbackLineSpacing(false);
         }
-        b13 b13Var = new b13(this, context, new bj4(context, new iz1(this, ViewConfiguration.get(context).getScaledTouchSlop(), b)));
-        this.f10891a = b13Var;
-        b13Var.setImageResource(R.drawable.msg_clear_input);
-        elb.m6717r(b13Var, gkb.f23207G6, null, PorterDuff.Mode.SRC_ATOP);
-        int m16645M = AbstractC1097nl.m16645M(11.0f);
-        b13Var.setPadding(m16645M, m16645M, m16645M, m16645M);
-        b13Var.setOnClickListener(new x10(b));
-        this.f10893c[11] = b13Var;
-        addView(b13Var);
-        while (true) {
-            View[] viewArr = this.f10893c;
-            if (i >= viewArr.length) {
-                return;
-            }
-            View view = viewArr[i];
-            if (view != null) {
-                cte.m4608b(view, 0.02f, 1.2f);
-                m4827a(i, view);
-            }
-            i++;
+        setOnFocusChangeListener(new jq0((a62) this, (byte) 4));
+        setTextIsSelectable(true);
+        setLongClickable(false);
+        setFocusableInTouchMode(false);
+    }
+
+    /* renamed from: K */
+    public final void m4304K() {
+        setLongClickable(false);
+        SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder(getText());
+        if (((C1086na[]) spannableStringBuilder.getSpans(0, spannableStringBuilder.length(), C1086na.class)).length == 0) {
+            SpannableStringBuilder spannableStringBuilder2 = new SpannableStringBuilder("x");
+            C1086na c1086na = new C1086na(this.f10385i2);
+            ValueAnimator ofInt = ValueAnimator.ofInt(c1086na.f46450f, xm7.f86684d4);
+            ofInt.addUpdateListener(new C1049ma(c1086na, this, (byte) 0));
+            ofInt.setDuration(200L);
+            ofInt.start();
+            spannableStringBuilder2.setSpan(c1086na, 0, spannableStringBuilder2.length(), 33);
+            setText(getText().append((CharSequence) spannableStringBuilder2));
         }
     }
 
-    /* renamed from: a */
-    public static void m4827a(int i, View view) {
-        boolean z = i < 3;
-        int i2 = i % 3;
-        boolean z2 = i2 == 0;
-        boolean z3 = i2 == 2;
-        boolean z4 = i > 8;
-        int i3 = gkb.f23861i6;
-        int m9656x0 = gkb.m9656x0(null, i3, false);
-        int m7638o = fk2.m7638o(gkb.m9656x0(null, i3, false), 30);
-        float f = 12.0f;
-        int m16645M = AbstractC1097nl.m16645M((z2 && z) ? 24.0f : 12.0f);
-        int m16645M2 = AbstractC1097nl.m16645M((z3 && z) ? 24.0f : 12.0f);
-        int m16645M3 = AbstractC1097nl.m16645M((z3 && z4) ? 24.0f : 12.0f);
-        if (z2 && z4) {
-            f = 24.0f;
-        }
-        tc0 m9611i0 = gkb.m9611i0(m16645M, m16645M2, m16645M3, AbstractC1097nl.m16645M(f), m9656x0, m7638o, m7638o);
-        alb m6683L = elb.m6683L(i3);
-        alb m6706g = elb.m6706g(i3, 30);
-        view.setBackground(m9611i0);
-        elb.m6709j(view, m9611i0, m6683L, m6706g, null);
-    }
-
-    @Override // android.view.View
-    public final boolean canScrollHorizontally(int i) {
-        return true;
-    }
-
-    @Override // android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
-        int m2809E = bi8.m2809E(32.0f, getWidth(), 3);
-        int m2809E2 = bi8.m2809E(42.0f, getHeight(), 4);
-        int i5 = 0;
-        while (true) {
-            View[] viewArr = this.f10893c;
-            if (i5 >= viewArr.length) {
-                return;
-            }
-            int m16645M = AbstractC1097nl.m16645M(6.0f) + m2809E;
-            int m16645M2 = AbstractC1097nl.m16645M(10.0f) + (m16645M * (i5 % 3));
-            int m16645M3 = AbstractC1097nl.m16645M(6.0f) + m2809E2;
-            int m16645M4 = AbstractC1097nl.m16645M(10.0f) + (m16645M3 * (i5 / 3));
-            View view = viewArr[i5];
-            if (view != null) {
-                view.layout(m16645M2, m16645M4, m16645M2 + m2809E, m16645M4 + m2809E2);
-            }
-            i5++;
-        }
-    }
-
-    @Override // android.view.View
-    public final void onMeasure(int i, int i2) {
-        setMeasuredDimension(View.MeasureSpec.getSize(i), View.MeasureSpec.getSize(i2));
-        int m2809E = bi8.m2809E(32.0f, getWidth(), 3);
-        int m2809E2 = bi8.m2809E(42.0f, getHeight(), 4);
-        for (View view : this.f10893c) {
-            if (view != null) {
-                view.measure(View.MeasureSpec.makeMeasureSpec(m2809E, TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(m2809E2, TLObject.FLAG_30));
+    /* renamed from: L */
+    public final void m4305L(boolean z) {
+        SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder(getText());
+        for (C1086na c1086na : (C1086na[]) spannableStringBuilder.getSpans(0, spannableStringBuilder.length(), C1086na.class)) {
+            ns2 ns2Var = new ns2(this, c1086na, (byte) 20);
+            if (z) {
+                setCursorVisible(false);
+                ValueAnimator ofInt = ValueAnimator.ofInt(c1086na.f46450f, 0);
+                ofInt.addUpdateListener(new C1049ma(c1086na, this, (byte) 1));
+                ofInt.addListener(new C0339g0(ns2Var, (byte) 4));
+                ofInt.setDuration(200L);
+                ofInt.start();
+            } else {
+                ns2Var.run();
             }
         }
     }
 
-    public void setDispatchBackWhenEmpty(boolean z) {
-        this.f10895e = z;
+    @Override // p000.yq3, android.view.View
+    public final boolean dispatchTouchEvent(MotionEvent motionEvent) {
+        if (!((GestureDetector) this.f10386j2.f40328b).onTouchEvent(motionEvent) || isLongClickable()) {
+            return super.dispatchTouchEvent(motionEvent);
+        }
+        return false;
     }
 
-    public void setEditText(EditText editText) {
-        this.f10892b = editText;
-        this.f10895e = false;
+    public int getEditTextSelectionEnd() {
+        int selectionEnd = getSelectionEnd();
+        if (selectionEnd < 0) {
+            return 0;
+        }
+        return selectionEnd;
     }
 
-    public void setViewToFindFocus(View view) {
-        this.f10894d = view;
+    public int getEditTextSelectionStart() {
+        int selectionStart = getSelectionStart();
+        if (selectionStart < 0) {
+            return 0;
+        }
+        return selectionStart;
+    }
+
+    public Paint.FontMetricsInt getFontMetricsInt() {
+        return getPaint().getFontMetricsInt();
+    }
+
+    @Override // org.telegram.p006ui.Components.EditTextBoldCursor
+    /* renamed from: o */
+    public final void mo647o(ActionMode actionMode, Menu menu) {
+        menu.clear();
+        menu.add(R.id.menu_delete, R.id.menu_delete, 0, x96.m31732M0(2131751521, null));
+    }
+
+    @Override // p000.yq3, android.widget.TextView
+    public final void onSelectionChanged(int i, int i2) {
+        super.onSelectionChanged(i, i2);
+        if (!hasSelection() || ((C1086na[]) getText().getSpans(i, i2, C1086na.class)).length == 0) {
+            return;
+        }
+        setSelection(i, i2 - 1);
+    }
+
+    public void setMaxLength(int i) {
+        if (this.f10388l2 != i) {
+            this.f10388l2 = i;
+            setFilters(new InputFilter[]{new InputFilter.LengthFilter(i)});
+        }
+    }
+
+    public void setOnFocused(Runnable runnable) {
+        this.f10387k2 = runnable;
+    }
+
+    @Override // p000.p7e
+    public final void updateColors() {
+        s7e s7eVar = this.f10385i2;
+        try {
+            setHintColor(w7e.m30895u0(w7e.f81085Ge, s7eVar));
+            setCursorColor(w7e.m30895u0(w7e.f81108He, s7eVar));
+            setHandlesColor(w7e.m30895u0(w7e.f81691gg, s7eVar));
+            invalidate();
+        } catch (Exception e) {
+            u94.m28732g(e);
+        }
+    }
+
+    @Override // p000.p7e
+    public final void addColorKeys(HashSet hashSet) {
     }
 }

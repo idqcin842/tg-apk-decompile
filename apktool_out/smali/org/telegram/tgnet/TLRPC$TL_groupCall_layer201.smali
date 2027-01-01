@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_groupCall_layer201;
-.super Lorg/telegram/tgnet/TLRPC$TL_groupCall;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Laqb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -18,12 +18,16 @@
 .field public static final constructor:I = -0x32072c1d
 
 
+# instance fields
+.field private conference_from_call:J
+
+
 # direct methods
 .method public constructor <init>()V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_groupCall;-><init>()V
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 2
     .line 3
@@ -45,7 +49,7 @@
     move-result v0
 
     .line 5
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iput v0, p0, Lrpb;->flags:I
 
     .line 6
     .line 7
@@ -60,11 +64,11 @@
     move-result v0
 
     .line 12
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->join_muted:Z
+    iput-boolean v0, p0, Lrpb;->join_muted:Z
 
     .line 13
     .line 14
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iget v0, p0, Lrpb;->flags:I
 
     .line 15
     .line 16
@@ -79,11 +83,11 @@
     move-result v0
 
     .line 21
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->can_change_join_muted:Z
+    iput-boolean v0, p0, Lrpb;->can_change_join_muted:Z
 
     .line 22
     .line 23
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iget v0, p0, Lrpb;->flags:I
 
     .line 24
     .line 25
@@ -99,11 +103,11 @@
     move-result v0
 
     .line 31
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->join_date_asc:Z
+    iput-boolean v0, p0, Lrpb;->join_date_asc:Z
 
     .line 32
     .line 33
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iget v0, p0, Lrpb;->flags:I
 
     .line 34
     .line 35
@@ -119,11 +123,11 @@
     move-result v0
 
     .line 41
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->schedule_start_subscribed:Z
+    iput-boolean v0, p0, Lrpb;->schedule_start_subscribed:Z
 
     .line 42
     .line 43
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iget v0, p0, Lrpb;->flags:I
 
     .line 44
     .line 45
@@ -139,11 +143,11 @@
     move-result v0
 
     .line 51
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->can_start_video:Z
+    iput-boolean v0, p0, Lrpb;->can_start_video:Z
 
     .line 52
     .line 53
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iget v0, p0, Lrpb;->flags:I
 
     .line 54
     .line 55
@@ -159,11 +163,11 @@
     move-result v0
 
     .line 61
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->record_video_active:Z
+    iput-boolean v0, p0, Lrpb;->record_video_active:Z
 
     .line 62
     .line 63
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iget v0, p0, Lrpb;->flags:I
 
     .line 64
     .line 65
@@ -179,11 +183,11 @@
     move-result v0
 
     .line 71
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->rtmp_stream:Z
+    iput-boolean v0, p0, Lrpb;->rtmp_stream:Z
 
     .line 72
     .line 73
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iget v0, p0, Lrpb;->flags:I
 
     .line 74
     .line 75
@@ -199,11 +203,11 @@
     move-result v0
 
     .line 81
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->listeners_hidden:Z
+    iput-boolean v0, p0, Laqb;->listeners_hidden:Z
 
     .line 82
     .line 83
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iget v0, p0, Lrpb;->flags:I
 
     .line 84
     .line 85
@@ -219,7 +223,7 @@
     move-result v0
 
     .line 91
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->conference:Z
+    iput-boolean v0, p0, Laqb;->conference:Z
 
     .line 92
     .line 93
@@ -231,7 +235,7 @@
     move-result-wide v2
 
     .line 97
-    iput-wide v2, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->id:J
+    iput-wide v2, p0, Lrpb;->id:J
 
     .line 98
     .line 99
@@ -243,7 +247,7 @@
     move-result-wide v2
 
     .line 103
-    iput-wide v2, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->access_hash:J
+    iput-wide v2, p0, Lrpb;->access_hash:J
 
     .line 104
     .line 105
@@ -255,11 +259,11 @@
     move-result v0
 
     .line 109
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->participants_count:I
+    iput v0, p0, Lrpb;->participants_count:I
 
     .line 110
     .line 111
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iget v0, p0, Lrpb;->flags:I
 
     .line 112
     .line 113
@@ -287,12 +291,12 @@
     move-result-object v0
 
     .line 125
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->title:Ljava/lang/String;
+    iput-object v0, p0, Lrpb;->title:Ljava/lang/String;
 
     .line 126
     .line 127
     :cond_0
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iget v0, p0, Lrpb;->flags:I
 
     .line 128
     .line 129
@@ -320,12 +324,12 @@
     move-result v0
 
     .line 141
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->stream_dc_id:I
+    iput v0, p0, Lrpb;->stream_dc_id:I
 
     .line 142
     .line 143
     :cond_1
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iget v0, p0, Lrpb;->flags:I
 
     .line 144
     .line 145
@@ -353,12 +357,12 @@
     move-result v0
 
     .line 157
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->record_start_date:I
+    iput v0, p0, Lrpb;->record_start_date:I
 
     .line 158
     .line 159
     :cond_2
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iget v0, p0, Lrpb;->flags:I
 
     .line 160
     .line 161
@@ -386,12 +390,12 @@
     move-result v0
 
     .line 173
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->schedule_date:I
+    iput v0, p0, Lrpb;->schedule_date:I
 
     .line 174
     .line 175
     :cond_3
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iget v0, p0, Lrpb;->flags:I
 
     .line 176
     .line 177
@@ -419,7 +423,7 @@
     move-result v0
 
     .line 189
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->unmuted_video_count:I
+    iput v0, p0, Lrpb;->unmuted_video_count:I
 
     .line 190
     .line 191
@@ -432,7 +436,7 @@
     move-result v0
 
     .line 195
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->unmuted_video_limit:I
+    iput v0, p0, Lrpb;->unmuted_video_limit:I
 
     .line 196
     .line 197
@@ -444,11 +448,11 @@
     move-result v0
 
     .line 201
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->version:I
+    iput v0, p0, Lrpb;->version:I
 
     .line 202
     .line 203
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iget v0, p0, Lrpb;->flags:I
 
     .line 204
     .line 205
@@ -472,7 +476,7 @@
     move-result-wide p1
 
     .line 215
-    iput-wide p1, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->conference_from_call:J
+    iput-wide p1, p0, Lorg/telegram/tgnet/TLRPC$TL_groupCall_layer201;->conference_from_call:J
 
     .line 216
     .line 217
@@ -494,14 +498,14 @@
     .line 5
     .line 6
     .line 7
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iget v0, p0, Lrpb;->flags:I
 
     .line 8
     .line 9
     const/4 v1, 0x2
 
     .line 10
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->join_muted:Z
+    iget-boolean v2, p0, Lrpb;->join_muted:Z
 
     .line 11
     .line 12
@@ -513,14 +517,14 @@
     move-result v0
 
     .line 16
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iput v0, p0, Lrpb;->flags:I
 
     .line 17
     .line 18
     const/4 v1, 0x4
 
     .line 19
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->can_change_join_muted:Z
+    iget-boolean v2, p0, Lrpb;->can_change_join_muted:Z
 
     .line 20
     .line 21
@@ -532,7 +536,7 @@
     move-result v0
 
     .line 25
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iput v0, p0, Lrpb;->flags:I
 
     .line 26
     .line 27
@@ -540,7 +544,7 @@
 
     .line 28
     .line 29
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->join_date_asc:Z
+    iget-boolean v2, p0, Lrpb;->join_date_asc:Z
 
     .line 30
     .line 31
@@ -552,7 +556,7 @@
     move-result v0
 
     .line 35
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iput v0, p0, Lrpb;->flags:I
 
     .line 36
     .line 37
@@ -560,7 +564,7 @@
 
     .line 38
     .line 39
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->schedule_start_subscribed:Z
+    iget-boolean v2, p0, Lrpb;->schedule_start_subscribed:Z
 
     .line 40
     .line 41
@@ -572,7 +576,7 @@
     move-result v0
 
     .line 45
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iput v0, p0, Lrpb;->flags:I
 
     .line 46
     .line 47
@@ -580,7 +584,7 @@
 
     .line 48
     .line 49
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->can_start_video:Z
+    iget-boolean v2, p0, Lrpb;->can_start_video:Z
 
     .line 50
     .line 51
@@ -592,7 +596,7 @@
     move-result v0
 
     .line 55
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iput v0, p0, Lrpb;->flags:I
 
     .line 56
     .line 57
@@ -600,7 +604,7 @@
 
     .line 58
     .line 59
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->record_video_active:Z
+    iget-boolean v2, p0, Lrpb;->record_video_active:Z
 
     .line 60
     .line 61
@@ -612,7 +616,7 @@
     move-result v0
 
     .line 65
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iput v0, p0, Lrpb;->flags:I
 
     .line 66
     .line 67
@@ -620,7 +624,7 @@
 
     .line 68
     .line 69
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->rtmp_stream:Z
+    iget-boolean v2, p0, Lrpb;->rtmp_stream:Z
 
     .line 70
     .line 71
@@ -632,7 +636,7 @@
     move-result v0
 
     .line 75
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iput v0, p0, Lrpb;->flags:I
 
     .line 76
     .line 77
@@ -640,7 +644,7 @@
 
     .line 78
     .line 79
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->listeners_hidden:Z
+    iget-boolean v2, p0, Laqb;->listeners_hidden:Z
 
     .line 80
     .line 81
@@ -652,11 +656,11 @@
     move-result v0
 
     .line 85
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iput v0, p0, Lrpb;->flags:I
 
     .line 86
     .line 87
-    iget-boolean v1, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->conference:Z
+    iget-boolean v1, p0, Laqb;->conference:Z
 
     .line 88
     .line 89
@@ -672,7 +676,7 @@
     move-result v0
 
     .line 95
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iput v0, p0, Lrpb;->flags:I
 
     .line 96
     .line 97
@@ -681,7 +685,7 @@
     .line 98
     .line 99
     .line 100
-    iget-wide v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->id:J
+    iget-wide v0, p0, Lrpb;->id:J
 
     .line 101
     .line 102
@@ -690,7 +694,7 @@
     .line 103
     .line 104
     .line 105
-    iget-wide v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->access_hash:J
+    iget-wide v0, p0, Lrpb;->access_hash:J
 
     .line 106
     .line 107
@@ -699,7 +703,7 @@
     .line 108
     .line 109
     .line 110
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->participants_count:I
+    iget v0, p0, Lrpb;->participants_count:I
 
     .line 111
     .line 112
@@ -708,7 +712,7 @@
     .line 113
     .line 114
     .line 115
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iget v0, p0, Lrpb;->flags:I
 
     .line 116
     .line 117
@@ -728,7 +732,7 @@
 
     .line 124
     .line 125
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->title:Ljava/lang/String;
+    iget-object v0, p0, Lrpb;->title:Ljava/lang/String;
 
     .line 126
     .line 127
@@ -738,7 +742,7 @@
     .line 129
     .line 130
     :cond_0
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iget v0, p0, Lrpb;->flags:I
 
     .line 131
     .line 132
@@ -758,7 +762,7 @@
 
     .line 139
     .line 140
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->stream_dc_id:I
+    iget v0, p0, Lrpb;->stream_dc_id:I
 
     .line 141
     .line 142
@@ -768,7 +772,7 @@
     .line 144
     .line 145
     :cond_1
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iget v0, p0, Lrpb;->flags:I
 
     .line 146
     .line 147
@@ -788,7 +792,7 @@
 
     .line 154
     .line 155
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->record_start_date:I
+    iget v0, p0, Lrpb;->record_start_date:I
 
     .line 156
     .line 157
@@ -798,7 +802,7 @@
     .line 159
     .line 160
     :cond_2
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iget v0, p0, Lrpb;->flags:I
 
     .line 161
     .line 162
@@ -818,7 +822,7 @@
 
     .line 169
     .line 170
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->schedule_date:I
+    iget v0, p0, Lrpb;->schedule_date:I
 
     .line 171
     .line 172
@@ -828,7 +832,7 @@
     .line 174
     .line 175
     :cond_3
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iget v0, p0, Lrpb;->flags:I
 
     .line 176
     .line 177
@@ -848,7 +852,7 @@
 
     .line 184
     .line 185
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->unmuted_video_count:I
+    iget v0, p0, Lrpb;->unmuted_video_count:I
 
     .line 186
     .line 187
@@ -858,7 +862,7 @@
     .line 189
     .line 190
     :cond_4
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->unmuted_video_limit:I
+    iget v0, p0, Lrpb;->unmuted_video_limit:I
 
     .line 191
     .line 192
@@ -867,7 +871,7 @@
     .line 193
     .line 194
     .line 195
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->version:I
+    iget v0, p0, Lrpb;->version:I
 
     .line 196
     .line 197
@@ -876,7 +880,7 @@
     .line 198
     .line 199
     .line 200
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->flags:I
+    iget v0, p0, Lrpb;->flags:I
 
     .line 201
     .line 202
@@ -892,7 +896,7 @@
 
     .line 207
     .line 208
-    iget-wide v0, p0, Lorg/telegram/tgnet/TLRPC$GroupCall;->conference_from_call:J
+    iget-wide v0, p0, Lorg/telegram/tgnet/TLRPC$TL_groupCall_layer201;->conference_from_call:J
 
     .line 209
     .line 210

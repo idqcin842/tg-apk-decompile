@@ -1,44 +1,28 @@
 package p000;
 
-/* loaded from: classes.dex */
-public final class ojd implements wqd {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: b */
-    public static final ojd f49299b = new ojd(0);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ojd extends TLMethod {
+    public int hash;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f49300a;
-
-    public /* synthetic */ ojd(byte b) {
-        this.f49300a = b;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return cxc.m4217a(inputSerializedData, i, z);
     }
 
-    @Override // p000.wqd
-    public final boolean zza(Class cls) {
-        switch (this.f49300a) {
-            case 0:
-                return rjd.class.isAssignableFrom(cls);
-            default:
-                return false;
-        }
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "help.getAppConfig";
     }
 
-    @Override // p000.wqd
-    public final lud zzb(Class cls) {
-        switch (this.f49300a) {
-            case 0:
-                if (!rjd.class.isAssignableFrom(cls)) {
-                    String name = cls.getName();
-                    throw new IllegalArgumentException(name.length() != 0 ? "Unsupported message type: ".concat(name) : new String("Unsupported message type: "));
-                }
-                try {
-                    return (lud) rjd.m23604d(cls.asSubclass(rjd.class)).mo23605a(3);
-                } catch (Exception e) {
-                    String name2 = cls.getName();
-                    throw new RuntimeException(name2.length() != 0 ? "Unable to get message info for ".concat(name2) : new String("Unable to get message info for "), e);
-                }
-            default:
-                throw new IllegalStateException("This should never be called.");
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1642330196);
+        outputSerializedData.writeInt32(this.hash);
     }
 }

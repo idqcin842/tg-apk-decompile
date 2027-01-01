@@ -1,18 +1,25 @@
 package p000;
 
-import android.app.Notification;
-import android.net.Uri;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class rl7 implements vx5, ux5 {
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class rl7 {
     /* renamed from: a */
-    public static Notification.MessagingStyle.Message m23643a(CharSequence charSequence, long j, CharSequence charSequence2) {
-        return new Notification.MessagingStyle.Message(charSequence, j, charSequence2);
+    public final /* synthetic */ zr0 f66707a;
+
+    public /* synthetic */ rl7(zr0 zr0Var) {
+        this.f66707a = zr0Var;
     }
 
-    /* renamed from: b */
-    public static Notification.MessagingStyle.Message m23644b(Notification.MessagingStyle.Message message, String str, Uri uri) {
-        return message.setData(str, uri);
+    @Override // p000.vx5
+    /* renamed from: a */
+    public final void mo3036a(String str) {
+        AbstractC0361gm.m8909h3(new qb7(this.f66707a, str, (byte) 26));
+    }
+
+    @Override // p000.ux5
+    /* renamed from: l */
+    public final void mo3861l(Exception exc) {
+        AbstractC0361gm.m8909h3(new qy6(this.f66707a, (byte) 26));
     }
 }

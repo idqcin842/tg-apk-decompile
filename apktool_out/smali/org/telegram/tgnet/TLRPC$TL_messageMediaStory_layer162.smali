@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_messageMediaStory_layer162;
 .super Lorg/telegram/tgnet/TLRPC$MessageMedia;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -128,16 +128,16 @@
     .line 44
     .line 45
     :cond_0
-    new-instance p1, Lorg/telegram/tgnet/TLRPC$TL_peerUser;
+    new-instance p1, Ll7c;
 
     .line 46
     .line 47
-    invoke-direct {p1}, Lorg/telegram/tgnet/TLRPC$TL_peerUser;-><init>()V
+    invoke-direct {p1}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 48
     .line 49
     .line 50
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$MessageMedia;->peer:Lorg/telegram/tgnet/TLRPC$Peer;
+    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$MessageMedia;->peer:Lu6c;
 
     .line 51
     .line 52
@@ -145,7 +145,7 @@
 
     .line 53
     .line 54
-    iput-wide v0, p1, Lorg/telegram/tgnet/TLRPC$Peer;->user_id:J
+    iput-wide v0, p1, Lu6c;->user_id:J
 
     .line 55
     .line 56
@@ -174,12 +174,11 @@
     or-int/2addr v1, v2
 
     .line 9
-    :goto_0
     iput v1, p0, Lorg/telegram/tgnet/TLRPC$MessageMedia;->flags:I
 
     .line 10
     .line 11
-    goto :goto_1
+    goto :goto_0
 
     .line 12
     :cond_0
@@ -187,95 +186,96 @@
 
     .line 13
     .line 14
-    goto :goto_0
+    iput v1, p0, Lorg/telegram/tgnet/TLRPC$MessageMedia;->flags:I
 
     .line 15
-    :goto_1
+    .line 16
+    :goto_0
     const v0, -0x344df278    # -2.3337744E7f
 
-    .line 16
     .line 17
     .line 18
+    .line 19
     invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
-    .line 19
     .line 20
     .line 21
+    .line 22
     iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageMedia;->flags:I
 
-    .line 22
     .line 23
+    .line 24
     const/4 v1, 0x2
 
-    .line 24
+    .line 25
     iget-boolean v3, p0, Lorg/telegram/tgnet/TLRPC$MessageMedia;->via_mention:Z
 
-    .line 25
     .line 26
+    .line 27
     invoke-static {v0, v1, v3}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
 
-    .line 27
     .line 28
     .line 29
-    move-result v0
-
     .line 30
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$MessageMedia;->flags:I
+    move-result v0
 
     .line 31
+    iput v0, p0, Lorg/telegram/tgnet/TLRPC$MessageMedia;->flags:I
+
     .line 32
+    .line 33
     invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
-    .line 33
     .line 34
     .line 35
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$MessageMedia;->peer:Lorg/telegram/tgnet/TLRPC$Peer;
-
     .line 36
-    .line 37
-    iget-wide v0, v0, Lorg/telegram/tgnet/TLRPC$Peer;->user_id:J
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$MessageMedia;->peer:Lu6c;
 
+    .line 37
     .line 38
+    iget-wide v0, v0, Lu6c;->user_id:J
+
     .line 39
+    .line 40
     invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
 
-    .line 40
     .line 41
     .line 42
+    .line 43
     iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageMedia;->id:I
 
-    .line 43
     .line 44
+    .line 45
     invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
-    .line 45
     .line 46
     .line 47
+    .line 48
     iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageMedia;->flags:I
 
-    .line 48
     .line 49
+    .line 50
     invoke-static {v0, v2}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
-    .line 50
     .line 51
     .line 52
+    .line 53
     move-result v0
 
-    .line 53
+    .line 54
     if-eqz v0, :cond_1
 
-    .line 54
     .line 55
+    .line 56
     iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$MessageMedia;->storyItem:Lorg/telegram/tgnet/tl/TL_stories$StoryItem;
 
-    .line 56
     .line 57
+    .line 58
     invoke-virtual {p0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
-    .line 58
     .line 59
     .line 60
+    .line 61
     :cond_1
     return-void
 .end method

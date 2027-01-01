@@ -40,438 +40,435 @@ import android.widget.TextView;
 import java.io.File;
 import java.util.ArrayList;
 import org.telegram.messenger.ImageReceiver;
-import org.telegram.messenger.web.R;
 import org.telegram.tgnet.ConnectionsManager;
 import org.telegram.tgnet.TLRPC;
-import p000.AbstractC0289eo;
-import p000.AbstractC1097nl;
-import p000.C0100bn;
-import p000.C0332fu;
-import p000.C1098nm;
-import p000.C1704wx;
-import p000.ame;
-import p000.b84;
-import p000.bk8;
-import p000.bo8;
-import p000.c98;
-import p000.ca8;
-import p000.cj1;
-import p000.d03;
-import p000.d97;
-import p000.f84;
-import p000.fa8;
-import p000.fc2;
-import p000.gba;
-import p000.gkb;
-import p000.hz8;
-import p000.id8;
-import p000.jy5;
-import p000.ky5;
-import p000.lod;
-import p000.lv9;
-import p000.mx4;
-import p000.n98;
-import p000.oia;
-import p000.op1;
-import p000.ov9;
-import p000.pa8;
-import p000.qa8;
-import p000.qv9;
-import p000.rl9;
-import p000.rs9;
-import p000.s76;
-import p000.sv9;
-import p000.tv9;
-import p000.tzb;
-import p000.u98;
-import p000.ug9;
-import p000.vb9;
-import p000.vj5;
-import p000.vk7;
-import p000.w07;
-import p000.w20;
-import p000.xbc;
-import p000.xc5;
-import p000.xf4;
-import p000.xq3;
-import p000.yj5;
-import p000.za8;
-import p000.zk7;
+import p000.AbstractC0361gm;
+import p000.AbstractC1765yo;
+import p000.C0362gn;
+import p000.C1110ny;
+import p000.C1615un;
+import p000.al8;
+import p000.b03;
+import p000.b1f;
+import p000.dja;
+import p000.f08;
+import p000.fm5;
+import p000.gc2;
+import p000.gca;
+import p000.h27;
+import p000.hb4;
+import p000.hc8;
+import p000.hf5;
+import p000.hm5;
+import p000.i89;
+import p000.ic8;
+import p000.jj1;
+import p000.kw9;
+import p000.lbb;
+import p000.mb8;
+import p000.mp1;
+import p000.nw9;
+import p000.pne;
+import p000.pw9;
+import p000.q94;
+import p000.qc8;
+import p000.qk9;
+import p000.qw9;
+import p000.ra7;
+import p000.rw9;
+import p000.sh8;
+import p000.sw9;
+import p000.tm7;
+import p000.ts3;
+import p000.tt9;
+import p000.u06;
+import p000.u94;
+import p000.ua8;
+import p000.ub8;
+import p000.ue4;
+import p000.v30;
+import p000.w7e;
+import p000.x96;
+import p000.xb8;
+import p000.xm7;
+import p000.xp5;
+import p000.zch;
+import p000.ze8;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public class SecretMediaViewer implements vk7, GestureDetector.OnGestureListener, GestureDetector.OnDoubleTapListener {
+public class SecretMediaViewer implements tm7, GestureDetector.OnGestureListener, GestureDetector.OnDoubleTapListener {
 
-    /* renamed from: w1 */
-    public static volatile SecretMediaViewer f53989w1;
-
-    /* renamed from: A0 */
-    public float f53990A0;
+    /* renamed from: z1 */
+    public static volatile SecretMediaViewer f55863z1;
 
     /* renamed from: B0 */
-    public float f53991B0;
+    public float f55865B0;
 
     /* renamed from: C0 */
-    public float f53992C0;
+    public float f55866C0;
 
     /* renamed from: D0 */
-    public float f53993D0;
-
-    /* renamed from: E */
-    public u98 f53994E;
+    public float f55867D0;
 
     /* renamed from: E0 */
-    public float f53995E0;
-
-    /* renamed from: F */
-    public boolean f53996F;
+    public float f55868E0;
 
     /* renamed from: F0 */
-    public float f53997F0;
-
-    /* renamed from: G */
-    public w20 f53998G;
+    public float f55869F0;
 
     /* renamed from: G0 */
-    public int[] f53999G0;
+    public float f55870G0;
 
     /* renamed from: H */
-    public AnimatorSet f54000H;
+    public mb8 f55871H;
 
     /* renamed from: H0 */
-    public boolean f54001H0;
+    public float f55872H0;
 
     /* renamed from: I */
-    public boolean f54002I;
+    public boolean f55873I;
 
     /* renamed from: I0 */
-    public long f54003I0;
+    public float f55874I0;
 
     /* renamed from: J */
-    public boolean f54004J;
+    public v30 f55875J;
 
     /* renamed from: J0 */
-    public AnimatorSet f54005J0;
+    public int[] f55876J0;
 
     /* renamed from: K */
-    public boolean f54006K;
+    public AnimatorSet f55877K;
 
     /* renamed from: K0 */
-    public GestureDetector f54007K0;
+    public boolean f55878K0;
 
     /* renamed from: L */
-    public boolean f54008L;
+    public boolean f55879L;
+
+    /* renamed from: L0 */
+    public long f55880L0;
 
     /* renamed from: M */
-    public op1 f54010M;
+    public boolean f55881M;
 
     /* renamed from: M0 */
-    public float f54011M0;
+    public AnimatorSet f55882M0;
 
     /* renamed from: N */
-    public int f54012N;
+    public boolean f55883N;
+
+    /* renamed from: N0 */
+    public GestureDetector f55884N0;
 
     /* renamed from: O */
-    public int f54014O;
-
-    /* renamed from: O0 */
-    public float f54015O0;
+    public boolean f55885O;
 
     /* renamed from: P */
-    public xbc f54016P;
+    public mp1 f55887P;
 
     /* renamed from: P0 */
-    public float f54017P0;
+    public float f55888P0;
 
     /* renamed from: Q */
-    public bo8 f54018Q;
-
-    /* renamed from: Q0 */
-    public float f54019Q0;
+    public int f55889Q;
 
     /* renamed from: R */
-    public oia f54020R;
+    public int f55891R;
 
     /* renamed from: R0 */
-    public float f54021R0;
+    public float f55892R0;
 
     /* renamed from: S */
-    public View f54022S;
+    public b1f f55893S;
 
     /* renamed from: S0 */
-    public float f54023S0;
+    public float f55894S0;
 
     /* renamed from: T */
-    public tv9 f54024T;
+    public al8 f55895T;
 
     /* renamed from: T0 */
-    public float f54025T0;
+    public float f55896T0;
 
     /* renamed from: U */
-    public ImageView f54026U;
+    public dja f55897U;
 
     /* renamed from: U0 */
-    public float f54027U0;
+    public float f55898U0;
 
     /* renamed from: V */
-    public id8 f54028V;
+    public View f55899V;
 
     /* renamed from: V0 */
-    public float f54029V0;
+    public float f55900V0;
 
     /* renamed from: W */
-    public FrameLayout f54030W;
+    public sw9 f55901W;
 
     /* renamed from: W0 */
-    public float f54031W0;
+    public float f55902W0;
 
     /* renamed from: X */
-    public c98 f54032X;
+    public ImageView f55903X;
 
     /* renamed from: X0 */
-    public float f54033X0;
+    public float f55904X0;
 
     /* renamed from: Y */
-    public qa8 f54034Y;
+    public ze8 f55905Y;
 
     /* renamed from: Y0 */
-    public boolean f54035Y0;
+    public float f55906Y0;
 
     /* renamed from: Z */
-    public ca8 f54036Z;
+    public FrameLayout f55907Z;
 
     /* renamed from: Z0 */
-    public boolean f54037Z0;
+    public float f55908Z0;
 
     /* renamed from: a */
-    public int f54038a;
+    public int f55909a;
 
     /* renamed from: a0 */
-    public int f54039a0;
+    public ua8 f55910a0;
 
     /* renamed from: a1 */
-    public boolean f54040a1;
+    public float f55911a1;
     private float animationValue;
 
     /* renamed from: b */
-    public Activity f54041b;
+    public Activity f55912b;
 
     /* renamed from: b0 */
-    public boolean f54042b0;
+    public ic8 f55913b0;
 
     /* renamed from: b1 */
-    public boolean f54043b1;
+    public boolean f55914b1;
 
     /* renamed from: c */
-    public WindowManager.LayoutParams f54044c;
+    public WindowManager.LayoutParams f55915c;
 
     /* renamed from: c0 */
-    public boolean f54045c0;
-
-    /* renamed from: d */
-    public jy5 f54047d;
-
-    /* renamed from: d0 */
-    public float f54048d0;
-
-    /* renamed from: d1 */
-    public boolean f54049d1;
-
-    /* renamed from: e */
-    public C0332fu f54050e;
-
-    /* renamed from: e0 */
-    public long f54051e0;
-
-    /* renamed from: e1 */
-    public boolean f54052e1;
-
-    /* renamed from: f */
-    public View f54053f;
-
-    /* renamed from: f0 */
-    public WindowInsets f54054f0;
-
-    /* renamed from: f1 */
-    public rs9 f54055f1;
-
-    /* renamed from: g0 */
-    public w07 f54056g0;
-
-    /* renamed from: g1 */
-    public boolean f54057g1;
-
-    /* renamed from: h0 */
-    public yj5 f54059h0;
-
-    /* renamed from: i0 */
-    public boolean f54061i0;
-
-    /* renamed from: k1 */
-    public ky5 f54066k1;
-
-    /* renamed from: l0 */
-    public byte f54067l0;
-
-    /* renamed from: l1 */
-    public boolean f54068l1;
-
-    /* renamed from: m0 */
-    public long f54069m0;
-
-    /* renamed from: m1 */
-    public int f54070m1;
-
-    /* renamed from: n */
-    public sv9 f54071n;
-
-    /* renamed from: n0 */
-    public Runnable f54072n0;
-
-    /* renamed from: n1 */
-    public boolean f54073n1;
-
-    /* renamed from: o0 */
-    public boolean f54074o0;
-
-    /* renamed from: o1 */
-    public Runnable f54075o1;
-
-    /* renamed from: p0 */
-    public float f54076p0;
-
-    /* renamed from: p1 */
-    public boolean f54077p1;
-
-    /* renamed from: q0 */
-    public float f54078q0;
-
-    /* renamed from: r */
-    public xc5 f54080r;
-
-    /* renamed from: r0 */
-    public float f54081r0;
-
-    /* renamed from: r1 */
-    public float[] f54082r1;
-
-    /* renamed from: s */
-    public boolean f54083s;
-
-    /* renamed from: s0 */
-    public float f54084s0;
-
-    /* renamed from: t0 */
-    public float f54086t0;
-
-    /* renamed from: u0 */
-    public float f54088u0;
-
-    /* renamed from: v0 */
-    public float f54090v0;
-
-    /* renamed from: v1 */
-    public boolean f54091v1;
-
-    /* renamed from: w */
-    public long f54092w;
-
-    /* renamed from: w0 */
-    public float f54093w0;
-
-    /* renamed from: x */
-    public C1704wx f54094x;
-
-    /* renamed from: y */
-    public TextureView f54096y;
-
-    /* renamed from: y0 */
-    public float f54097y0;
-
-    /* renamed from: z0 */
-    public float f54098z0;
-
-    /* renamed from: h */
-    public final ImageReceiver f54058h = new ImageReceiver(null);
-
-    /* renamed from: j0 */
-    public boolean f54063j0 = true;
-
-    /* renamed from: k0 */
-    public final PhotoBackgroundDrawable f54065k0 = new PhotoBackgroundDrawable();
-
-    /* renamed from: x0 */
-    public float f54095x0 = 1.0f;
-
-    /* renamed from: L0 */
-    public final DecelerateInterpolator f54009L0 = new DecelerateInterpolator(1.5f);
-
-    /* renamed from: N0 */
-    public float f54013N0 = 1.0f;
+    public ub8 f55916c0;
 
     /* renamed from: c1 */
-    public boolean f54046c1 = true;
-
-    /* renamed from: h1 */
-    public final lv9 f54060h1 = new lv9(this, 2);
-
-    /* renamed from: i1 */
-    public final int[] f54062i1 = new int[2];
-
-    /* renamed from: j1 */
-    public final int[] f54064j1 = new int[2];
-
-    /* renamed from: q1 */
-    public final lv9 f54079q1 = new lv9(this, 3);
-
-    /* renamed from: s1 */
-    private Path f54085s1 = new Path();
-
-    /* renamed from: t1 */
-    public final C0100bn f54087t1 = new C0100bn("videoCrossfadeAlpha", 14);
-
-    /* renamed from: u1 */
-    public final C0100bn f54089u1 = new C0100bn("animationValue", 15);
+    public boolean f55917c1;
 
     /* renamed from: d */
-    public static SecretMediaViewer m20208d() {
+    public xp5 f55918d;
+
+    /* renamed from: d0 */
+    public int f55919d0;
+
+    /* renamed from: d1 */
+    public boolean f55920d1;
+
+    /* renamed from: e */
+    public qw9 f55921e;
+
+    /* renamed from: e0 */
+    public boolean f55922e0;
+
+    /* renamed from: e1 */
+    public boolean f55923e1;
+
+    /* renamed from: f */
+    public View f55924f;
+
+    /* renamed from: f0 */
+    public boolean f55925f0;
+
+    /* renamed from: g0 */
+    public float f55927g0;
+
+    /* renamed from: g1 */
+    public boolean f55928g1;
+
+    /* renamed from: h0 */
+    public long f55930h0;
+
+    /* renamed from: h1 */
+    public boolean f55931h1;
+
+    /* renamed from: i0 */
+    public WindowInsets f55932i0;
+
+    /* renamed from: i1 */
+    public tt9 f55933i1;
+
+    /* renamed from: j0 */
+    public h27 f55934j0;
+
+    /* renamed from: j1 */
+    public boolean f55935j1;
+
+    /* renamed from: k0 */
+    public hm5 f55936k0;
+
+    /* renamed from: l0 */
+    public boolean f55938l0;
+
+    /* renamed from: n */
+    public rw9 f55942n;
+
+    /* renamed from: n1 */
+    public u06 f55944n1;
+
+    /* renamed from: o0 */
+    public byte f55945o0;
+
+    /* renamed from: o1 */
+    public boolean f55946o1;
+
+    /* renamed from: p0 */
+    public long f55947p0;
+
+    /* renamed from: p1 */
+    public int f55948p1;
+
+    /* renamed from: q0 */
+    public Runnable f55949q0;
+
+    /* renamed from: q1 */
+    public boolean f55950q1;
+
+    /* renamed from: r */
+    public hf5 f55951r;
+
+    /* renamed from: r0 */
+    public boolean f55952r0;
+
+    /* renamed from: r1 */
+    public Runnable f55953r1;
+
+    /* renamed from: s */
+    public boolean f55954s;
+
+    /* renamed from: s0 */
+    public float f55955s0;
+
+    /* renamed from: s1 */
+    public boolean f55956s1;
+
+    /* renamed from: t0 */
+    public float f55957t0;
+
+    /* renamed from: u0 */
+    public float f55959u0;
+
+    /* renamed from: u1 */
+    public float[] f55960u1;
+
+    /* renamed from: v0 */
+    public float f55961v0;
+
+    /* renamed from: w */
+    public long f55963w;
+
+    /* renamed from: w0 */
+    public float f55964w0;
+
+    /* renamed from: x */
+    public C1110ny f55966x;
+
+    /* renamed from: x0 */
+    public float f55967x0;
+
+    /* renamed from: y */
+    public TextureView f55969y;
+
+    /* renamed from: y0 */
+    public float f55970y0;
+
+    /* renamed from: y1 */
+    public boolean f55971y1;
+
+    /* renamed from: z0 */
+    public float f55972z0;
+
+    /* renamed from: h */
+    public final ImageReceiver f55929h = new ImageReceiver(null);
+
+    /* renamed from: m0 */
+    public boolean f55940m0 = true;
+
+    /* renamed from: n0 */
+    public final PhotoBackgroundDrawable f55943n0 = new PhotoBackgroundDrawable();
+
+    /* renamed from: A0 */
+    public float f55864A0 = 1.0f;
+
+    /* renamed from: O0 */
+    public final DecelerateInterpolator f55886O0 = new DecelerateInterpolator(1.5f);
+
+    /* renamed from: Q0 */
+    public float f55890Q0 = 1.0f;
+
+    /* renamed from: f1 */
+    public boolean f55926f1 = true;
+
+    /* renamed from: k1 */
+    public final kw9 f55937k1 = new kw9(this, 2);
+
+    /* renamed from: l1 */
+    public final int[] f55939l1 = new int[2];
+
+    /* renamed from: m1 */
+    public final int[] f55941m1 = new int[2];
+
+    /* renamed from: t1 */
+    public final kw9 f55958t1 = new kw9(this, 3);
+
+    /* renamed from: v1 */
+    private Path f55962v1 = new Path();
+
+    /* renamed from: w1 */
+    public final C1615un f55965w1 = new C1615un("videoCrossfadeAlpha", 14);
+
+    /* renamed from: x1 */
+    public final C1615un f55968x1 = new C1615un("animationValue", 15);
+
+    /* renamed from: d */
+    public static SecretMediaViewer m21236d() {
         SecretMediaViewer secretMediaViewer;
-        SecretMediaViewer secretMediaViewer2 = f53989w1;
+        SecretMediaViewer secretMediaViewer2 = f55863z1;
         if (secretMediaViewer2 != null) {
             return secretMediaViewer2;
         }
         synchronized (PhotoViewer.class) {
-            secretMediaViewer = f53989w1;
+            secretMediaViewer = f55863z1;
             if (secretMediaViewer == null) {
                 secretMediaViewer = new SecretMediaViewer();
-                f53989w1 = secretMediaViewer;
+                f55863z1 = secretMediaViewer;
             }
         }
         return secretMediaViewer;
     }
 
     /* renamed from: e */
-    public static boolean m20209e() {
-        return f53989w1 != null;
+    public static boolean m21237e() {
+        return f55863z1 != null;
     }
 
     /* renamed from: a */
-    public final void m20210a(float f, float f2, float f3, boolean z) {
-        if (this.f54095x0 == f && this.f54090v0 == f2 && this.f54093w0 == f3) {
+    public final void m21238a(float f, float f2, float f3, boolean z) {
+        if (this.f55864A0 == f && this.f55970y0 == f2 && this.f55972z0 == f3) {
             return;
         }
-        this.f54049d1 = z;
-        this.f53990A0 = f;
-        this.f54097y0 = f2;
-        this.f54098z0 = f3;
-        this.f54003I0 = System.currentTimeMillis();
+        this.f55928g1 = z;
+        this.f55867D0 = f;
+        this.f55865B0 = f2;
+        this.f55866C0 = f3;
+        this.f55880L0 = System.currentTimeMillis();
         AnimatorSet animatorSet = new AnimatorSet();
-        this.f54005J0 = animatorSet;
+        this.f55882M0 = animatorSet;
         animatorSet.playTogether(ObjectAnimator.ofFloat(this, "animationValue", 0.0f, 1.0f));
-        this.f54005J0.setInterpolator(this.f54009L0);
-        this.f54005J0.setDuration(250L);
-        this.f54005J0.addListener(new qv9(this, (byte) 3));
-        this.f54005J0.start();
+        this.f55882M0.setInterpolator(this.f55886O0);
+        this.f55882M0.setDuration(250L);
+        this.f55882M0.addListener(new pw9(this, (byte) 3));
+        this.f55882M0.start();
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:4:0x0015, code lost:
@@ -486,23 +483,23 @@ public class SecretMediaViewer implements vk7, GestureDetector.OnGestureListener
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
-    public final void m20211b(boolean z) {
-        float f = this.f54090v0;
-        float f2 = this.f54093w0;
-        m20222o(this.f54095x0);
-        float f3 = this.f54090v0;
-        float f4 = this.f54027U0;
+    public final void m21239b(boolean z) {
+        float f = this.f55970y0;
+        float f2 = this.f55972z0;
+        m21250o(this.f55864A0);
+        float f3 = this.f55970y0;
+        float f4 = this.f55904X0;
         if (f3 >= f4) {
-            f4 = this.f54029V0;
+            f4 = this.f55906Y0;
         }
         f = f4;
-        float f5 = this.f54093w0;
-        float f6 = this.f54031W0;
+        float f5 = this.f55972z0;
+        float f6 = this.f55908Z0;
         if (f5 >= f6) {
-            f6 = this.f54033X0;
+            f6 = this.f55911a1;
         }
         f2 = f6;
-        m20210a(this.f54095x0, f, f2, z);
+        m21238a(this.f55864A0, f, f2, z);
     }
 
     /* JADX WARN: Removed duplicated region for block: B:40:0x00b7  */
@@ -515,9 +512,9 @@ public class SecretMediaViewer implements vk7, GestureDetector.OnGestureListener
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
-    public final boolean m20212c(boolean z, boolean z2) {
-        za8 za8Var;
-        u98 u98Var;
+    public final boolean m21240c(boolean z, boolean z2) {
+        qc8 qc8Var;
+        mb8 mb8Var;
         Runnable runnable;
         Runnable runnable2;
         char c;
@@ -529,145 +526,145 @@ public class SecretMediaViewer implements vk7, GestureDetector.OnGestureListener
         byte b;
         int i;
         Bitmap bitmap;
-        if (this.f54041b != null && this.f54061i0) {
-            if (this.f54067l0 != 0 && Math.abs(this.f54069m0 - System.currentTimeMillis()) >= 500) {
-                Runnable runnable3 = this.f54072n0;
+        if (this.f55912b != null && this.f55938l0) {
+            if (this.f55945o0 != 0 && Math.abs(this.f55947p0 - System.currentTimeMillis()) >= 500) {
+                Runnable runnable3 = this.f55949q0;
                 if (runnable3 != null) {
                     runnable3.run();
-                    this.f54072n0 = null;
+                    this.f55949q0 = null;
                 }
-                this.f54067l0 = (byte) 0;
+                this.f55945o0 = (byte) 0;
             }
-            if (this.f54067l0 == 0 && (!this.f54077p1 || !z2)) {
-                Activity activity = this.f54041b;
+            if (this.f55945o0 == 0 && (!this.f55956s1 || !z2)) {
+                Activity activity = this.f55912b;
                 byte b2 = 1;
                 if (activity != null) {
-                    AbstractC1097nl.m16764j3(activity, this.f54073n1);
-                    Activity activity2 = this.f54041b;
-                    int i2 = this.f54070m1;
+                    AbstractC0361gm.m8934m3(activity, this.f55950q1);
+                    Activity activity2 = this.f55912b;
+                    int i2 = this.f55948p1;
                     if (activity2 != null) {
-                        AbstractC1097nl.m16804r3(activity2.getWindow(), i2, true, null);
+                        AbstractC0361gm.m8974u3(activity2.getWindow(), i2, true, null);
                     }
-                    Activity activity3 = this.f54041b;
+                    Activity activity3 = this.f55912b;
                     boolean z4 = activity3 instanceof LaunchActivity;
-                    int i3 = this.f54070m1;
+                    int i3 = this.f55948p1;
                     if (z4) {
-                        ((LaunchActivity) activity3).m19545z(i3);
+                        ((LaunchActivity) activity3).m20567z(i3);
                     } else if (activity3 != null) {
-                        AbstractC1097nl.m16804r3(activity3.getWindow(), i3, true, null);
+                        AbstractC0361gm.m8974u3(activity3.getWindow(), i3, true, null);
                     }
                 }
-                ky5 ky5Var = this.f54066k1;
-                if (ky5Var != null) {
-                    ky5Var.m14508a();
-                    this.f54066k1 = null;
+                u06 u06Var = this.f55944n1;
+                if (u06Var != null) {
+                    u06Var.m28407a();
+                    this.f55944n1 = null;
                 }
-                zk7.m32464f(this.f54038a).m32476n(this, zk7.f90805u);
-                zk7.m32464f(this.f54038a).m32476n(this, zk7.f90753m0);
-                zk7.m32464f(this.f54038a).m32476n(this, zk7.f90735j0);
-                this.f54063j0 = false;
+                xm7.m32092f(this.f55909a).m32104n(this, xm7.f86789u);
+                xm7.m32092f(this.f55909a).m32104n(this, xm7.f86737m0);
+                xm7.m32092f(this.f55909a).m32104n(this, xm7.f86719j0);
+                this.f55940m0 = false;
                 System.currentTimeMillis();
-                op1 op1Var = this.f54010M;
-                if (op1Var != null) {
-                    w07 w07Var = this.f54056g0;
-                    TLRPC.MessageMedia messageMedia = w07Var.f78764k.media;
+                mp1 mp1Var = this.f55887P;
+                if (mp1Var != null) {
+                    h27 h27Var = this.f55934j0;
+                    TLRPC.MessageMedia messageMedia = h27Var.f25345k.media;
                     if (!(messageMedia.photo instanceof TLRPC.TL_photoEmpty) && !(messageMedia.document instanceof TLRPC.TL_documentEmpty)) {
-                        za8Var = op1Var.mo5769M(w07Var, null, 0, true, false);
-                        u98Var = this.f53994E;
-                        if (u98Var != null) {
-                            u98Var.mo17404f0();
+                        qc8Var = mp1Var.mo19M(h27Var, null, 0, true, false);
+                        mb8Var = this.f55871H;
+                        if (mb8Var != null) {
+                            mb8Var.mo16270f0();
                         }
-                        PhotoBackgroundDrawable photoBackgroundDrawable = this.f54065k0;
+                        PhotoBackgroundDrawable photoBackgroundDrawable = this.f55943n0;
                         if (z) {
-                            m20219l(false, true);
+                            m21247l(false, true);
                             AnimatorSet animatorSet = new AnimatorSet();
-                            ObjectAnimator ofFloat = ObjectAnimator.ofFloat(this.f54050e, (Property<C0332fu, Float>) View.SCALE_X, 0.9f);
-                            ObjectAnimator ofFloat2 = ObjectAnimator.ofFloat(this.f54050e, (Property<C0332fu, Float>) View.SCALE_Y, 0.9f);
-                            ObjectAnimator ofInt = ObjectAnimator.ofInt(photoBackgroundDrawable, AbstractC0289eo.f16001d, 0);
-                            w20 w20Var = this.f53998G;
+                            ObjectAnimator ofFloat = ObjectAnimator.ofFloat(this.f55921e, (Property<qw9, Float>) View.SCALE_X, 0.9f);
+                            ObjectAnimator ofFloat2 = ObjectAnimator.ofFloat(this.f55921e, (Property<qw9, Float>) View.SCALE_Y, 0.9f);
+                            ObjectAnimator ofInt = ObjectAnimator.ofInt(photoBackgroundDrawable, AbstractC1765yo.f90449d, 0);
+                            v30 v30Var = this.f55875J;
                             Property property = View.ALPHA;
-                            ObjectAnimator ofFloat3 = ObjectAnimator.ofFloat(w20Var, (Property<w20, Float>) property, 0.0f);
-                            ObjectAnimator ofFloat4 = ObjectAnimator.ofFloat(this.f54036Z, (Property<ca8, Float>) property, 0.0f);
-                            ObjectAnimator ofFloat5 = ObjectAnimator.ofFloat(this.f54053f, (Property<View, Float>) property, 0.0f);
-                            tv9 tv9Var = this.f54024T;
-                            animatorSet.playTogether(ofFloat, ofFloat2, ofInt, ofFloat3, ofFloat4, ofFloat5, ObjectAnimator.ofFloat(tv9Var, tv9Var.f71624n, 0.0f), ObjectAnimator.ofFloat(this.f54024T, (Property<tv9, Float>) property, 0.0f));
-                            this.f54067l0 = (byte) 2;
-                            this.f54072n0 = new lv9(this, za8Var, b2);
+                            ObjectAnimator ofFloat3 = ObjectAnimator.ofFloat(v30Var, (Property<v30, Float>) property, 0.0f);
+                            ObjectAnimator ofFloat4 = ObjectAnimator.ofFloat(this.f55916c0, (Property<ub8, Float>) property, 0.0f);
+                            ObjectAnimator ofFloat5 = ObjectAnimator.ofFloat(this.f55924f, (Property<View, Float>) property, 0.0f);
+                            sw9 sw9Var = this.f55901W;
+                            animatorSet.playTogether(ofFloat, ofFloat2, ofInt, ofFloat3, ofFloat4, ofFloat5, ObjectAnimator.ofFloat(sw9Var, sw9Var.f70605n, 0.0f), ObjectAnimator.ofFloat(this.f55901W, (Property<sw9, Float>) property, 0.0f));
+                            this.f55945o0 = (byte) 2;
+                            this.f55949q0 = new kw9(this, qc8Var, b2);
                             animatorSet.setDuration(200L);
-                            animatorSet.addListener(new qv9(this, (byte) 2));
-                            this.f54069m0 = System.currentTimeMillis();
+                            animatorSet.addListener(new pw9(this, (byte) 2));
+                            this.f55947p0 = System.currentTimeMillis();
                             runnable = null;
-                            this.f54050e.setLayerType(2, null);
+                            this.f55921e.setLayerType(2, null);
                             animatorSet.start();
                         } else {
-                            this.f54067l0 = (byte) 3;
-                            this.f54050e.invalidate();
-                            this.f54005J0 = new AnimatorSet();
-                            if (za8Var != null) {
-                                ImageReceiver imageReceiver = za8Var.f89716a;
-                                Drawable drawable = imageReceiver.f49911b0;
+                            this.f55945o0 = (byte) 3;
+                            this.f55921e.invalidate();
+                            this.f55882M0 = new AnimatorSet();
+                            if (qc8Var != null) {
+                                ImageReceiver imageReceiver = qc8Var.f62589a;
+                                Drawable drawable = imageReceiver.f51784e0;
                                 c2 = 7;
                                 if (drawable instanceof BitmapDrawable) {
                                     bitmap = ((BitmapDrawable) drawable).getBitmap();
                                 } else {
-                                    Drawable drawable2 = imageReceiver.f49941n0;
+                                    Drawable drawable2 = imageReceiver.f51811q0;
                                     bitmap = drawable2 instanceof BitmapDrawable ? ((BitmapDrawable) drawable2).getBitmap() : null;
                                 }
-                                if (bitmap == null || z2 || this.f54075o1 != null) {
+                                if (bitmap == null || z2 || this.f55953r1 != null) {
                                     c = 3;
                                 } else {
-                                    za8Var.f89716a.m18007v0(false, true);
-                                    RectF rectF = za8Var.f89716a.f49888Q0;
+                                    qc8Var.f62589a.m18938t0(false, true);
+                                    RectF rectF = qc8Var.f62589a.f51758T0;
                                     float f = rectF.right - rectF.left;
                                     c3 = 6;
                                     float f2 = rectF.bottom - rectF.top;
-                                    Point point = AbstractC1097nl.f46119q;
+                                    Point point = AbstractC0361gm.f23080q;
                                     c4 = 5;
                                     c5 = 4;
                                     c = 3;
-                                    this.f53990A0 = Math.max(f / point.x, f2 / (point.y + AbstractC1097nl.f46111m));
-                                    float f3 = za8Var.f89717b;
+                                    this.f55867D0 = Math.max(f / point.x, f2 / (point.y + AbstractC0361gm.f23072m));
+                                    float f3 = qc8Var.f62590b;
                                     float f4 = rectF.left;
-                                    this.f54097y0 = ((f / 2.0f) + (f3 + f4)) - (r8 / 2);
-                                    this.f54098z0 = ((f2 / 2.0f) + (za8Var.f89718c + rectF.top)) - (r7 / 2);
-                                    this.f53997F0 = Math.abs(f4 - za8Var.f89716a.f49878L0);
-                                    int abs = (int) Math.abs(rectF.top - za8Var.f89716a.f49880M0);
-                                    za8Var.f89719d.getLocationInWindow(new int[2]);
-                                    float f5 = (r8[1] - (za8Var.f89718c + rectF.top)) + za8Var.f89725j;
-                                    this.f53991B0 = f5;
+                                    this.f55865B0 = ((f / 2.0f) + (f3 + f4)) - (r8 / 2);
+                                    this.f55866C0 = ((f2 / 2.0f) + (qc8Var.f62591c + rectF.top)) - (r7 / 2);
+                                    this.f55874I0 = Math.abs(f4 - qc8Var.f62589a.f51748O0);
+                                    int abs = (int) Math.abs(rectF.top - qc8Var.f62589a.f51750P0);
+                                    qc8Var.f62592d.getLocationInWindow(new int[2]);
+                                    float f5 = (r8[1] - (qc8Var.f62591c + rectF.top)) + qc8Var.f62598j;
+                                    this.f55868E0 = f5;
                                     float f6 = abs;
-                                    this.f53991B0 = Math.max(0.0f, Math.max(f5, f6));
-                                    float height = (((za8Var.f89718c + rectF.top) + ((int) f2)) - (za8Var.f89719d.getHeight() + r8[1])) + za8Var.f89724i;
-                                    this.f53992C0 = height;
-                                    this.f53992C0 = Math.max(0.0f, Math.max(height, f6));
-                                    this.f53993D0 = 0.0f;
-                                    this.f53993D0 = Math.max(0.0f, Math.max(0.0f, f6));
-                                    this.f53995E0 = 0.0f;
-                                    this.f53995E0 = Math.max(0.0f, Math.max(0.0f, f6));
-                                    this.f54003I0 = System.currentTimeMillis();
-                                    this.f54049d1 = true;
-                                    this.f54001H0 = false;
-                                    m20219l(false, true);
-                                    z3 = this.f54006K;
-                                    C0100bn c0100bn = this.f54089u1;
+                                    this.f55868E0 = Math.max(0.0f, Math.max(f5, f6));
+                                    float height = (((qc8Var.f62591c + rectF.top) + ((int) f2)) - (qc8Var.f62592d.getHeight() + r8[1])) + qc8Var.f62597i;
+                                    this.f55869F0 = height;
+                                    this.f55869F0 = Math.max(0.0f, Math.max(height, f6));
+                                    this.f55870G0 = 0.0f;
+                                    this.f55870G0 = Math.max(0.0f, Math.max(0.0f, f6));
+                                    this.f55872H0 = 0.0f;
+                                    this.f55872H0 = Math.max(0.0f, Math.max(0.0f, f6));
+                                    this.f55880L0 = System.currentTimeMillis();
+                                    this.f55928g1 = true;
+                                    this.f55878K0 = false;
+                                    m21247l(false, true);
+                                    z3 = this.f55883N;
+                                    C1615un c1615un = this.f55968x1;
                                     if (z3) {
                                         b = 0;
-                                        ImageReceiver imageReceiver2 = this.f54058h;
-                                        imageReceiver2.f49939m1 = true;
-                                        AnimatorSet animatorSet2 = this.f54005J0;
-                                        ObjectAnimator ofInt2 = ObjectAnimator.ofInt(photoBackgroundDrawable, AbstractC0289eo.f16001d, 0);
-                                        ObjectAnimator ofFloat6 = ObjectAnimator.ofFloat(this, c0100bn, 0.0f, 1.0f);
-                                        w20 w20Var2 = this.f53998G;
+                                        ImageReceiver imageReceiver2 = this.f55929h;
+                                        imageReceiver2.f51808o1 = true;
+                                        AnimatorSet animatorSet2 = this.f55882M0;
+                                        ObjectAnimator ofInt2 = ObjectAnimator.ofInt(photoBackgroundDrawable, AbstractC1765yo.f90449d, 0);
+                                        ObjectAnimator ofFloat6 = ObjectAnimator.ofFloat(this, c1615un, 0.0f, 1.0f);
+                                        v30 v30Var2 = this.f55875J;
                                         Property property2 = View.ALPHA;
-                                        ObjectAnimator ofFloat7 = ObjectAnimator.ofFloat(w20Var2, (Property<w20, Float>) property2, 0.0f);
-                                        ObjectAnimator ofFloat8 = ObjectAnimator.ofFloat(this.f54036Z, (Property<ca8, Float>) property2, 0.0f);
-                                        ObjectAnimator ofFloat9 = ObjectAnimator.ofFloat(this.f54053f, (Property<View, Float>) property2, 0.0f);
-                                        tv9 tv9Var2 = this.f54024T;
-                                        ObjectAnimator ofFloat10 = ObjectAnimator.ofFloat(tv9Var2, tv9Var2.f71624n, 0.0f);
-                                        ObjectAnimator ofFloat11 = ObjectAnimator.ofFloat(this.f54024T, (Property<tv9, Float>) property2, 0.0f);
+                                        ObjectAnimator ofFloat7 = ObjectAnimator.ofFloat(v30Var2, (Property<v30, Float>) property2, 0.0f);
+                                        ObjectAnimator ofFloat8 = ObjectAnimator.ofFloat(this.f55916c0, (Property<ub8, Float>) property2, 0.0f);
+                                        ObjectAnimator ofFloat9 = ObjectAnimator.ofFloat(this.f55924f, (Property<View, Float>) property2, 0.0f);
+                                        sw9 sw9Var2 = this.f55901W;
+                                        ObjectAnimator ofFloat10 = ObjectAnimator.ofFloat(sw9Var2, sw9Var2.f70605n, 0.0f);
+                                        ObjectAnimator ofFloat11 = ObjectAnimator.ofFloat(this.f55901W, (Property<sw9, Float>) property2, 0.0f);
                                         i = 2;
-                                        ObjectAnimator ofFloat12 = ObjectAnimator.ofFloat(this.f54080r, (Property<xc5, Float>) property2, 0.0f);
-                                        ObjectAnimator ofFloat13 = ObjectAnimator.ofFloat(imageReceiver2, AbstractC0289eo.f16000c, 0.0f);
+                                        ObjectAnimator ofFloat12 = ObjectAnimator.ofFloat(this.f55951r, (Property<hf5, Float>) property2, 0.0f);
+                                        ObjectAnimator ofFloat13 = ObjectAnimator.ofFloat(imageReceiver2, AbstractC1765yo.f90448c, 0.0f);
                                         Animator[] animatorArr = new Animator[9];
                                         animatorArr[0] = ofInt2;
                                         animatorArr[1] = ofFloat6;
@@ -680,22 +677,22 @@ public class SecretMediaViewer implements vk7, GestureDetector.OnGestureListener
                                         animatorArr[8] = ofFloat13;
                                         animatorSet2.playTogether(animatorArr);
                                     } else {
-                                        this.f54045c0 = false;
-                                        this.f54042b0 = false;
-                                        AnimatorSet animatorSet3 = this.f54005J0;
-                                        ObjectAnimator ofInt3 = ObjectAnimator.ofInt(photoBackgroundDrawable, AbstractC0289eo.f16001d, 0);
-                                        ObjectAnimator ofFloat14 = ObjectAnimator.ofFloat(this, c0100bn, 0.0f, 1.0f);
-                                        w20 w20Var3 = this.f53998G;
+                                        this.f55925f0 = false;
+                                        this.f55922e0 = false;
+                                        AnimatorSet animatorSet3 = this.f55882M0;
+                                        ObjectAnimator ofInt3 = ObjectAnimator.ofInt(photoBackgroundDrawable, AbstractC1765yo.f90449d, 0);
+                                        ObjectAnimator ofFloat14 = ObjectAnimator.ofFloat(this, c1615un, 0.0f, 1.0f);
+                                        v30 v30Var3 = this.f55875J;
                                         Property property3 = View.ALPHA;
-                                        ObjectAnimator ofFloat15 = ObjectAnimator.ofFloat(w20Var3, (Property<w20, Float>) property3, 0.0f);
-                                        ObjectAnimator ofFloat16 = ObjectAnimator.ofFloat(this.f54036Z, (Property<ca8, Float>) property3, 0.0f);
-                                        ObjectAnimator ofFloat17 = ObjectAnimator.ofFloat(this.f54053f, (Property<View, Float>) property3, 0.0f);
-                                        tv9 tv9Var3 = this.f54024T;
-                                        ObjectAnimator ofFloat18 = ObjectAnimator.ofFloat(tv9Var3, tv9Var3.f71624n, 0.0f);
-                                        ObjectAnimator ofFloat19 = ObjectAnimator.ofFloat(this.f54024T, (Property<tv9, Float>) property3, 0.0f);
+                                        ObjectAnimator ofFloat15 = ObjectAnimator.ofFloat(v30Var3, (Property<v30, Float>) property3, 0.0f);
+                                        ObjectAnimator ofFloat16 = ObjectAnimator.ofFloat(this.f55916c0, (Property<ub8, Float>) property3, 0.0f);
+                                        ObjectAnimator ofFloat17 = ObjectAnimator.ofFloat(this.f55924f, (Property<View, Float>) property3, 0.0f);
+                                        sw9 sw9Var3 = this.f55901W;
+                                        ObjectAnimator ofFloat18 = ObjectAnimator.ofFloat(sw9Var3, sw9Var3.f70605n, 0.0f);
+                                        ObjectAnimator ofFloat19 = ObjectAnimator.ofFloat(this.f55901W, (Property<sw9, Float>) property3, 0.0f);
                                         b = 0;
-                                        ObjectAnimator ofFloat20 = ObjectAnimator.ofFloat(this.f54080r, (Property<xc5, Float>) property3, 0.0f);
-                                        ObjectAnimator ofFloat21 = ObjectAnimator.ofFloat(this, this.f54087t1, 0.0f);
+                                        ObjectAnimator ofFloat20 = ObjectAnimator.ofFloat(this.f55951r, (Property<hf5, Float>) property3, 0.0f);
+                                        ObjectAnimator ofFloat21 = ObjectAnimator.ofFloat(this, this.f55965w1, 0.0f);
                                         Animator[] animatorArr2 = new Animator[9];
                                         animatorArr2[0] = ofInt3;
                                         animatorArr2[1] = ofFloat14;
@@ -709,13 +706,13 @@ public class SecretMediaViewer implements vk7, GestureDetector.OnGestureListener
                                         animatorSet3.playTogether(animatorArr2);
                                         i = 2;
                                     }
-                                    this.f54072n0 = new lv9(this, za8Var, b);
-                                    this.f54005J0.setInterpolator(new DecelerateInterpolator());
-                                    this.f54005J0.setDuration(250L);
-                                    this.f54005J0.addListener(new n98((Object) this, (Object) za8Var, (byte) 14));
-                                    this.f54069m0 = System.currentTimeMillis();
-                                    this.f54050e.setLayerType(i, null);
-                                    this.f54005J0.start();
+                                    this.f55949q0 = new kw9(this, qc8Var, b);
+                                    this.f55882M0.setInterpolator(new DecelerateInterpolator());
+                                    this.f55882M0.setDuration(250L);
+                                    this.f55882M0.addListener(new f08((Object) this, (Object) qc8Var, (byte) 16));
+                                    this.f55947p0 = System.currentTimeMillis();
+                                    this.f55921e.setLayerType(i, null);
+                                    this.f55882M0.start();
                                     runnable = null;
                                 }
                             } else {
@@ -725,42 +722,42 @@ public class SecretMediaViewer implements vk7, GestureDetector.OnGestureListener
                             c3 = 6;
                             c4 = 5;
                             c5 = 4;
-                            int i4 = AbstractC1097nl.f46119q.y + AbstractC1097nl.f46111m;
-                            if (this.f54093w0 < 0.0f) {
+                            int i4 = AbstractC0361gm.f23080q.y + AbstractC0361gm.f23072m;
+                            if (this.f55972z0 < 0.0f) {
                                 i4 = -i4;
                             }
-                            this.f54098z0 = i4;
-                            this.f54001H0 = false;
-                            m20219l(false, true);
-                            z3 = this.f54006K;
-                            C0100bn c0100bn2 = this.f54089u1;
+                            this.f55866C0 = i4;
+                            this.f55878K0 = false;
+                            m21247l(false, true);
+                            z3 = this.f55883N;
+                            C1615un c1615un2 = this.f55968x1;
                             if (z3) {
                             }
-                            this.f54072n0 = new lv9(this, za8Var, b);
-                            this.f54005J0.setInterpolator(new DecelerateInterpolator());
-                            this.f54005J0.setDuration(250L);
-                            this.f54005J0.addListener(new n98((Object) this, (Object) za8Var, (byte) 14));
-                            this.f54069m0 = System.currentTimeMillis();
-                            this.f54050e.setLayerType(i, null);
-                            this.f54005J0.start();
+                            this.f55949q0 = new kw9(this, qc8Var, b);
+                            this.f55882M0.setInterpolator(new DecelerateInterpolator());
+                            this.f55882M0.setDuration(250L);
+                            this.f55882M0.addListener(new f08((Object) this, (Object) qc8Var, (byte) 16));
+                            this.f55947p0 = System.currentTimeMillis();
+                            this.f55921e.setLayerType(i, null);
+                            this.f55882M0.start();
                             runnable = null;
                         }
-                        runnable2 = this.f54075o1;
+                        runnable2 = this.f55953r1;
                         if (runnable2 != null) {
                             runnable2.run();
-                            this.f54075o1 = runnable;
+                            this.f55953r1 = runnable;
                         }
                         return true;
                     }
                 }
-                za8Var = null;
-                u98Var = this.f53994E;
-                if (u98Var != null) {
+                qc8Var = null;
+                mb8Var = this.f55871H;
+                if (mb8Var != null) {
                 }
-                PhotoBackgroundDrawable photoBackgroundDrawable2 = this.f54065k0;
+                PhotoBackgroundDrawable photoBackgroundDrawable2 = this.f55943n0;
                 if (z) {
                 }
-                runnable2 = this.f54075o1;
+                runnable2 = this.f55953r1;
                 if (runnable2 != null) {
                 }
                 return true;
@@ -769,34 +766,34 @@ public class SecretMediaViewer implements vk7, GestureDetector.OnGestureListener
         return false;
     }
 
-    @Override // p000.vk7
+    @Override // p000.tm7
     public final void didReceivedNotification(int i, int i2, Object... objArr) {
-        if (i == zk7.f90805u) {
-            if (((Boolean) objArr[2]).booleanValue() || this.f54056g0 == null || ((Long) objArr[1]).longValue() != 0 || !((ArrayList) objArr[0]).contains(Integer.valueOf(this.f54056g0.m29052f1()))) {
+        if (i == xm7.f86789u) {
+            if (((Boolean) objArr[2]).booleanValue() || this.f55934j0 == null || ((Long) objArr[1]).longValue() != 0 || !((ArrayList) objArr[0]).contains(Integer.valueOf(this.f55934j0.m9922j1()))) {
                 return;
             }
-            if (this.f54006K && !this.f54002I) {
-                this.f54004J = true;
+            if (this.f55883N && !this.f55879L) {
+                this.f55881M = true;
                 return;
             } else {
-                if (m20212c(true, true)) {
+                if (m21240c(true, true)) {
                     return;
                 }
-                this.f54057g1 = true;
+                this.f55935j1 = true;
                 return;
             }
         }
-        if (i != zk7.f90735j0) {
-            if (i == zk7.f90753m0) {
-                if (this.f54056g0.m29052f1() == ((TLRPC.Message) objArr[0]).f50286id) {
-                    if (this.f54006K && !this.f54002I) {
-                        this.f54004J = true;
+        if (i != xm7.f86719j0) {
+            if (i == xm7.f86737m0) {
+                if (this.f55934j0.m9922j1() == ((TLRPC.Message) objArr[0]).f52123id) {
+                    if (this.f55883N && !this.f55879L) {
+                        this.f55881M = true;
                         return;
                     } else {
-                        if (m20212c(true, true)) {
+                        if (m21240c(true, true)) {
                             return;
                         }
-                        this.f54057g1 = true;
+                        this.f55935j1 = true;
                         return;
                     }
                 }
@@ -804,7 +801,7 @@ public class SecretMediaViewer implements vk7, GestureDetector.OnGestureListener
             }
             return;
         }
-        if (this.f54056g0 == null || this.f54071n == null || ((Long) objArr[0]).longValue() != this.f54092w) {
+        if (this.f55934j0 == null || this.f55942n == null || ((Long) objArr[0]).longValue() != this.f55963w) {
             return;
         }
         SparseArray sparseArray = (SparseArray) objArr[1];
@@ -812,9 +809,9 @@ public class SecretMediaViewer implements vk7, GestureDetector.OnGestureListener
             int keyAt = sparseArray.keyAt(i3);
             ArrayList arrayList = (ArrayList) sparseArray.get(keyAt);
             for (int i4 = 0; i4 < arrayList.size(); i4++) {
-                if (this.f54056g0.m29052f1() == ((Integer) arrayList.get(i4)).intValue()) {
-                    this.f54056g0.f78764k.destroyTime = keyAt;
-                    this.f54071n.invalidate();
+                if (this.f55934j0.m9922j1() == ((Integer) arrayList.get(i4)).intValue()) {
+                    this.f55934j0.f25345k.destroyTime = keyAt;
+                    this.f55942n.invalidate();
                     return;
                 }
             }
@@ -822,22 +819,22 @@ public class SecretMediaViewer implements vk7, GestureDetector.OnGestureListener
     }
 
     /* renamed from: f */
-    public final /* synthetic */ WindowInsets m20213f(WindowInsets windowInsets) {
-        WindowInsets windowInsets2 = this.f54054f0;
-        this.f54054f0 = windowInsets;
+    public final /* synthetic */ WindowInsets m21241f(WindowInsets windowInsets) {
+        WindowInsets windowInsets2 = this.f55932i0;
+        this.f55932i0 = windowInsets;
         if (windowInsets2 == null || !windowInsets2.toString().equals(windowInsets.toString())) {
-            this.f54047d.requestLayout();
+            this.f55918d.requestLayout();
         }
         return Build.VERSION.SDK_INT >= 30 ? WindowInsets.CONSUMED : windowInsets.consumeSystemWindowInsets();
     }
 
     /* JADX WARN: Removed duplicated region for block: B:67:0x024d  */
-    /* JADX WARN: Removed duplicated region for block: B:76:0x0289  */
+    /* JADX WARN: Removed duplicated region for block: B:76:0x0288  */
     /* renamed from: g */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
-    public final void m20214g(Canvas canvas) {
+    public final void m21242g(Canvas canvas) {
         float f;
         float f2;
         float f3;
@@ -854,88 +851,88 @@ public class SecretMediaViewer implements vk7, GestureDetector.OnGestureListener
         float f13;
         float f14;
         boolean z2;
-        int m17996q;
-        int m17992o;
+        int m18929p;
+        int m18925n;
         int i;
         float f15;
         float f16;
         int i2;
-        if (this.f54061i0) {
-            if (this.f54005J0 != null) {
-                rs9 rs9Var = this.f54055f1;
-                if (!rs9Var.f64401q) {
-                    rs9Var.m23838a();
+        if (this.f55938l0) {
+            if (this.f55882M0 != null) {
+                tt9 tt9Var = this.f55933i1;
+                if (!tt9Var.f73364q) {
+                    tt9Var.m28221a();
                 }
-                float f17 = this.f54095x0;
-                float f18 = this.f53990A0;
+                float f17 = this.f55864A0;
+                float f18 = this.f55867D0;
                 float f19 = this.animationValue;
                 f4 = ((f18 - f17) * f19) + f17;
-                float f20 = this.f54093w0;
-                f5 = xf4.m30595z(this.f54098z0, f20, f19, f20);
-                float f21 = this.f54090v0;
-                f6 = xf4.m30595z(this.f54097y0, f21, f19, f21);
-                float f22 = this.f54078q0;
-                f7 = xf4.m30595z(this.f53991B0, f22, f19, f22);
-                float f23 = this.f54081r0;
-                f8 = xf4.m30595z(this.f53992C0, f23, f19, f23);
-                float f24 = this.f54084s0;
+                float f20 = this.f55972z0;
+                f5 = hb4.m10316A(this.f55866C0, f20, f19, f20);
+                float f21 = this.f55970y0;
+                f6 = hb4.m10316A(this.f55865B0, f21, f19, f21);
+                float f22 = this.f55957t0;
+                f7 = hb4.m10316A(this.f55868E0, f22, f19, f22);
+                float f23 = this.f55959u0;
+                f8 = hb4.m10316A(this.f55869F0, f23, f19, f23);
+                float f24 = this.f55961v0;
                 f = -1.0f;
-                f9 = xf4.m30595z(this.f53993D0, f24, f19, f24);
-                float f25 = this.f54086t0;
+                f9 = hb4.m10316A(this.f55870G0, f24, f19, f24);
+                float f25 = this.f55964w0;
                 f2 = 1.0f;
-                f10 = xf4.m30595z(this.f53995E0, f25, f19, f25);
-                float f26 = this.f54088u0;
+                f10 = hb4.m10316A(this.f55872H0, f25, f19, f25);
+                float f26 = this.f55967x0;
                 f3 = 0.0f;
-                f11 = xf4.m30595z(this.f53997F0, f26, f19, f26);
+                f11 = hb4.m10316A(this.f55874I0, f26, f19, f26);
                 f12 = (f18 == 1.0f && f17 == 1.0f && f21 == 0.0f) ? f5 : -1.0f;
-                this.f54050e.invalidate();
+                this.f55921e.invalidate();
             } else {
                 f = -1.0f;
                 f2 = 1.0f;
                 f3 = 0.0f;
-                if (this.f54003I0 != 0) {
-                    this.f54090v0 = this.f54097y0;
-                    this.f54093w0 = this.f54098z0;
-                    this.f54081r0 = this.f53992C0;
-                    this.f54078q0 = this.f53991B0;
-                    this.f54084s0 = this.f53993D0;
-                    this.f54086t0 = this.f53995E0;
-                    this.f54088u0 = this.f53997F0;
-                    float f27 = this.f53990A0;
-                    this.f54095x0 = f27;
-                    this.f54003I0 = 0L;
-                    m20222o(f27);
-                    this.f54049d1 = false;
+                if (this.f55880L0 != 0) {
+                    this.f55970y0 = this.f55865B0;
+                    this.f55972z0 = this.f55866C0;
+                    this.f55959u0 = this.f55869F0;
+                    this.f55957t0 = this.f55868E0;
+                    this.f55961v0 = this.f55870G0;
+                    this.f55964w0 = this.f55872H0;
+                    this.f55967x0 = this.f55874I0;
+                    float f27 = this.f55867D0;
+                    this.f55864A0 = f27;
+                    this.f55880L0 = 0L;
+                    m21250o(f27);
+                    this.f55928g1 = false;
                 }
-                rs9 rs9Var2 = this.f54055f1;
-                if (!rs9Var2.f64401q && rs9Var2.m23839b()) {
-                    rs9 rs9Var3 = this.f54055f1;
-                    float f28 = rs9Var3.f64386b;
-                    if (f28 < this.f54029V0 && f28 > this.f54027U0) {
-                        this.f54090v0 = rs9Var3.f64394j;
+                tt9 tt9Var2 = this.f55933i1;
+                if (!tt9Var2.f73364q && tt9Var2.m28222b()) {
+                    tt9 tt9Var3 = this.f55933i1;
+                    float f28 = tt9Var3.f73349b;
+                    if (f28 < this.f55906Y0 && f28 > this.f55904X0) {
+                        this.f55970y0 = tt9Var3.f73357j;
                     }
-                    float f29 = rs9Var3.f64387c;
-                    if (f29 < this.f54033X0 && f29 > this.f54031W0) {
-                        this.f54093w0 = rs9Var3.f64395k;
+                    float f29 = tt9Var3.f73350c;
+                    if (f29 < this.f55911a1 && f29 > this.f55908Z0) {
+                        this.f55972z0 = tt9Var3.f73358k;
                     }
-                    this.f54050e.invalidate();
+                    this.f55921e.invalidate();
                 }
-                f4 = this.f54095x0;
-                f5 = this.f54093w0;
-                f6 = this.f54090v0;
-                f7 = this.f54078q0;
-                f8 = this.f54081r0;
-                f9 = this.f54084s0;
-                f10 = this.f54086t0;
-                f11 = this.f54088u0;
-                f12 = !this.f54037Z0 ? f5 : -1.0f;
+                f4 = this.f55864A0;
+                f5 = this.f55972z0;
+                f6 = this.f55970y0;
+                f7 = this.f55957t0;
+                f8 = this.f55959u0;
+                f9 = this.f55961v0;
+                f10 = this.f55964w0;
+                f11 = this.f55967x0;
+                f12 = !this.f55917c1 ? f5 : -1.0f;
             }
-            if (this.f53999G0 != null) {
+            if (this.f55876J0 != null) {
                 int i3 = 8;
-                if (this.f54082r1 == null) {
-                    this.f54082r1 = new float[8];
+                if (this.f55960u1 == null) {
+                    this.f55960u1 = new float[8];
                 }
-                boolean z3 = this.f54001H0;
+                boolean z3 = this.f55878K0;
                 float f30 = this.animationValue;
                 if (!z3) {
                     f30 = f2 - f30;
@@ -943,12 +940,12 @@ public class SecretMediaViewer implements vk7, GestureDetector.OnGestureListener
                 int i4 = 0;
                 z = true;
                 while (i4 < i3) {
-                    float[] fArr = this.f54082r1;
+                    float[] fArr = this.f55960u1;
                     float f31 = f3;
-                    float m16687U1 = AbstractC1097nl.m16687U1(this.f53999G0[i4 / 2] * 2.0f, f31, f30);
-                    fArr[i4 + 1] = m16687U1;
-                    fArr[i4] = m16687U1;
-                    if (this.f54082r1[i4] > f31) {
+                    float m8848W1 = AbstractC0361gm.m8848W1(this.f55876J0[i4 / 2] * 2.0f, f31, f30);
+                    fArr[i4 + 1] = m8848W1;
+                    fArr[i4] = m8848W1;
+                    if (this.f55960u1[i4] > f31) {
                         z = false;
                     }
                     i4 += 2;
@@ -958,45 +955,45 @@ public class SecretMediaViewer implements vk7, GestureDetector.OnGestureListener
             } else {
                 z = true;
             }
-            if (this.f54067l0 != 3) {
-                float f32 = this.f54095x0;
-                PhotoBackgroundDrawable photoBackgroundDrawable = this.f54065k0;
-                if (f32 != f2 || f12 == f || this.f54049d1) {
-                    photoBackgroundDrawable.setAlpha(zk7.f90703d4);
+            if (this.f55945o0 != 3) {
+                float f32 = this.f55864A0;
+                PhotoBackgroundDrawable photoBackgroundDrawable = this.f55943n0;
+                if (f32 != f2 || f12 == f || this.f55928g1) {
+                    photoBackgroundDrawable.setAlpha(xm7.f86684d4);
                 } else {
-                    float height = this.f54050e.getHeight() / 4.0f;
+                    float height = this.f55921e.getHeight() / 4.0f;
                     photoBackgroundDrawable.setAlpha((int) Math.max(127.0f, (f2 - (Math.min(Math.abs(f12), height) / height)) * 255.0f));
                 }
-                if (!this.f54049d1) {
-                    float f33 = this.f54029V0;
+                if (!this.f55928g1) {
+                    float f33 = this.f55906Y0;
                     if (f6 > f33) {
                         float width = (f6 - f33) / canvas.getWidth();
                         float f34 = f2;
                         float min = Math.min(f34, width);
                         f14 = min * 0.3f;
                         f13 = f34 - min;
-                        f6 = this.f54029V0;
-                        C1704wx c1704wx = this.f54094x;
-                        z2 = c1704wx == null && c1704wx.getVisibility() == 0;
+                        f6 = this.f55906Y0;
+                        C1110ny c1110ny = this.f55966x;
+                        z2 = c1110ny == null && c1110ny.getVisibility() == 0;
                         canvas.save();
                         float f35 = f4 - f14;
-                        canvas.translate((this.f54050e.getWidth() / 2) + f6, (this.f54050e.getHeight() / 2) + f5);
+                        canvas.translate((this.f55921e.getWidth() / 2) + f6, (this.f55921e.getHeight() / 2) + f5);
                         canvas.scale(f35, f35);
-                        ImageReceiver imageReceiver = this.f54058h;
-                        m17996q = imageReceiver.m17996q();
-                        m17992o = imageReceiver.m17992o();
-                        i = this.f54012N;
-                        if (i != 0 && (i2 = this.f54014O) != 0) {
-                            m17996q = i;
-                            m17992o = i2;
+                        ImageReceiver imageReceiver = this.f55929h;
+                        m18929p = imageReceiver.m18929p();
+                        m18925n = imageReceiver.m18925n();
+                        i = this.f55889Q;
+                        if (i != 0 && (i2 = this.f55891R) != 0) {
+                            m18929p = i;
+                            m18925n = i2;
                         }
-                        if (z2 && this.f54042b0 && Math.abs((m17996q / m17992o) - (this.f54096y.getMeasuredWidth() / this.f54096y.getMeasuredHeight())) > 0.01f) {
-                            m17996q = this.f54096y.getMeasuredWidth();
-                            m17992o = this.f54096y.getMeasuredHeight();
+                        if (z2 && this.f55922e0 && Math.abs((m18929p / m18925n) - (this.f55969y.getMeasuredWidth() / this.f55969y.getMeasuredHeight())) > 0.01f) {
+                            m18929p = this.f55969y.getMeasuredWidth();
+                            m18925n = this.f55969y.getMeasuredHeight();
                         }
-                        float f36 = m17992o;
-                        float f37 = m17996q;
-                        float min2 = Math.min(this.f54050e.getHeight() / f36, this.f54050e.getWidth() / f37);
+                        float f36 = m18925n;
+                        float f37 = m18929p;
+                        float min2 = Math.min(this.f55921e.getHeight() / f36, this.f55921e.getWidth() / f37);
                         int i5 = (int) (f37 * min2);
                         int i6 = (int) (f36 * min2);
                         f15 = (-i5) / 2;
@@ -1007,34 +1004,34 @@ public class SecretMediaViewer implements vk7, GestureDetector.OnGestureListener
                         float f41 = i6 / 2;
                         canvas.clipRect(f39, (f7 / f35) + f16, f40, f41 - (f8 / f35));
                         if (!z) {
-                            this.f54085s1.reset();
-                            RectF rectF = AbstractC1097nl.f46076P;
+                            this.f55962v1.reset();
+                            RectF rectF = AbstractC0361gm.f23037P;
                             rectF.set(f39, (f9 / f35) + f16, f40, f41 - (f10 / f35));
-                            this.f54085s1.addRoundRect(rectF, this.f54082r1, Path.Direction.CW);
-                            canvas.clipPath(this.f54085s1);
+                            this.f55962v1.addRoundRect(rectF, this.f55960u1, Path.Direction.CW);
+                            canvas.clipPath(this.f55962v1);
                         }
-                        if (z2 || !this.f54042b0 || !this.f54045c0 || this.f54048d0 != 1.0f) {
+                        if (z2 || !this.f55922e0 || !this.f55925f0 || this.f55927g0 != 1.0f) {
                             imageReceiver.setAlpha(f13);
-                            imageReceiver.m17981i0(f15, f16, i5, i6);
-                            imageReceiver.m17979h(canvas, null);
+                            imageReceiver.m18912g0(f15, f16, i5, i6);
+                            imageReceiver.m18911g(canvas);
                         }
                         if (z2) {
-                            if (!this.f54045c0 && this.f54042b0) {
-                                this.f54045c0 = true;
-                                this.f54048d0 = 0.0f;
-                                this.f54051e0 = System.currentTimeMillis();
+                            if (!this.f55925f0 && this.f55922e0) {
+                                this.f55925f0 = true;
+                                this.f55927g0 = 0.0f;
+                                this.f55930h0 = System.currentTimeMillis();
                             }
                             canvas.translate(f15, f16);
-                            this.f54096y.setAlpha(f13 * this.f54048d0);
-                            this.f54094x.draw(canvas);
-                            if (this.f54045c0 && this.f54048d0 < 1.0f) {
+                            this.f55969y.setAlpha(f13 * this.f55927g0);
+                            this.f55966x.draw(canvas);
+                            if (this.f55925f0 && this.f55927g0 < 1.0f) {
                                 long currentTimeMillis = System.currentTimeMillis();
-                                long j = currentTimeMillis - this.f54051e0;
-                                this.f54051e0 = currentTimeMillis;
-                                this.f54048d0 = (j / 200.0f) + this.f54048d0;
-                                this.f54050e.invalidate();
-                                if (this.f54048d0 > 1.0f) {
-                                    this.f54048d0 = 1.0f;
+                                long j = currentTimeMillis - this.f55930h0;
+                                this.f55930h0 = currentTimeMillis;
+                                this.f55927g0 = (j / 200.0f) + this.f55927g0;
+                                this.f55921e.invalidate();
+                                if (this.f55927g0 > 1.0f) {
+                                    this.f55927g0 = 1.0f;
                                 }
                             }
                         }
@@ -1044,28 +1041,28 @@ public class SecretMediaViewer implements vk7, GestureDetector.OnGestureListener
             }
             f13 = 1.0f;
             f14 = 0.0f;
-            C1704wx c1704wx2 = this.f54094x;
-            if (c1704wx2 == null) {
+            C1110ny c1110ny2 = this.f55966x;
+            if (c1110ny2 == null) {
             }
             canvas.save();
             float f352 = f4 - f14;
-            canvas.translate((this.f54050e.getWidth() / 2) + f6, (this.f54050e.getHeight() / 2) + f5);
+            canvas.translate((this.f55921e.getWidth() / 2) + f6, (this.f55921e.getHeight() / 2) + f5);
             canvas.scale(f352, f352);
-            ImageReceiver imageReceiver2 = this.f54058h;
-            m17996q = imageReceiver2.m17996q();
-            m17992o = imageReceiver2.m17992o();
-            i = this.f54012N;
+            ImageReceiver imageReceiver2 = this.f55929h;
+            m18929p = imageReceiver2.m18929p();
+            m18925n = imageReceiver2.m18925n();
+            i = this.f55889Q;
             if (i != 0) {
-                m17996q = i;
-                m17992o = i2;
+                m18929p = i;
+                m18925n = i2;
             }
             if (z2) {
-                m17996q = this.f54096y.getMeasuredWidth();
-                m17992o = this.f54096y.getMeasuredHeight();
+                m18929p = this.f55969y.getMeasuredWidth();
+                m18925n = this.f55969y.getMeasuredHeight();
             }
-            float f362 = m17992o;
-            float f372 = m17996q;
-            float min22 = Math.min(this.f54050e.getHeight() / f362, this.f54050e.getWidth() / f372);
+            float f362 = m18925n;
+            float f372 = m18929p;
+            float min22 = Math.min(this.f55921e.getHeight() / f362, this.f55921e.getWidth() / f372);
             int i52 = (int) (f372 * min22);
             int i62 = (int) (f362 * min22);
             f15 = (-i52) / 2;
@@ -1080,8 +1077,8 @@ public class SecretMediaViewer implements vk7, GestureDetector.OnGestureListener
             if (z2) {
             }
             imageReceiver2.setAlpha(f13);
-            imageReceiver2.m17981i0(f15, f16, i52, i62);
-            imageReceiver2.m17979h(canvas, null);
+            imageReceiver2.m18912g0(f15, f16, i52, i62);
+            imageReceiver2.m18911g(canvas);
             if (z2) {
             }
             canvas.restore();
@@ -1093,7 +1090,7 @@ public class SecretMediaViewer implements vk7, GestureDetector.OnGestureListener
     }
 
     public float getVideoCrossfadeAlpha() {
-        return this.f54048d0;
+        return this.f55927g0;
     }
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -1101,137 +1098,137 @@ public class SecretMediaViewer implements vk7, GestureDetector.OnGestureListener
     /* JADX WARN: Type inference failed for: r17v1 */
     /* JADX WARN: Type inference failed for: r17v3 */
     /* renamed from: h */
-    public final void m20215h(w07 w07Var, op1 op1Var, cj1 cj1Var, fc2 fc2Var) {
-        za8 mo5769M;
+    public final void m21243h(h27 h27Var, mp1 mp1Var, jj1 jj1Var, gc2 gc2Var) {
+        qc8 mo19M;
         ?? r17;
         String str;
         Bitmap bitmap;
         int i;
         PhotoBackgroundDrawable photoBackgroundDrawable;
         float f;
-        File m2454O;
-        if (this.f54041b == null || !w07Var.m29088n5() || op1Var == null || (mo5769M = op1Var.mo5769M(w07Var, null, 0, true, false)) == null) {
+        File m24554P;
+        if (this.f55912b == null || !h27Var.m9777B5() || mp1Var == null || (mo19M = mp1Var.mo19M(h27Var, null, 0, true, false)) == null) {
             return;
         }
-        this.f54077p1 = w07Var.f78764k.ttl == Integer.MAX_VALUE;
-        this.f54075o1 = fc2Var;
-        this.f54010M = op1Var;
+        this.f55956s1 = h27Var.f25345k.ttl == Integer.MAX_VALUE;
+        this.f55953r1 = gc2Var;
+        this.f55887P = mp1Var;
         System.currentTimeMillis();
-        this.f54063j0 = true;
-        this.f54061i0 = true;
-        this.f54074o0 = false;
-        C1704wx c1704wx = this.f54094x;
-        if (c1704wx != null) {
-            c1704wx.setVisibility(4);
+        this.f55940m0 = true;
+        this.f55938l0 = true;
+        this.f55952r0 = false;
+        C1110ny c1110ny = this.f55966x;
+        if (c1110ny != null) {
+            c1110ny.setVisibility(4);
         }
-        m20217j();
-        this.f54011M0 = 0.0f;
-        this.f54013N0 = 1.0f;
-        this.f54015O0 = 0.0f;
-        this.f54017P0 = 0.0f;
-        this.f54019Q0 = 0.0f;
-        this.f54021R0 = 0.0f;
-        this.f54023S0 = 0.0f;
-        this.f54025T0 = 0.0f;
-        this.f54035Y0 = false;
-        this.f54037Z0 = false;
-        this.f54040a1 = false;
-        this.f54043b1 = false;
-        this.f54046c1 = true;
-        m20222o(this.f54095x0);
-        PhotoBackgroundDrawable photoBackgroundDrawable2 = this.f54065k0;
+        m21245j();
+        this.f55888P0 = 0.0f;
+        this.f55890Q0 = 1.0f;
+        this.f55892R0 = 0.0f;
+        this.f55894S0 = 0.0f;
+        this.f55896T0 = 0.0f;
+        this.f55898U0 = 0.0f;
+        this.f55900V0 = 0.0f;
+        this.f55902W0 = 0.0f;
+        this.f55914b1 = false;
+        this.f55917c1 = false;
+        this.f55920d1 = false;
+        this.f55923e1 = false;
+        this.f55926f1 = true;
+        m21250o(this.f55864A0);
+        PhotoBackgroundDrawable photoBackgroundDrawable2 = this.f55943n0;
         photoBackgroundDrawable2.setAlpha(0);
-        this.f54050e.setAlpha(1.0f);
-        this.f54050e.setVisibility(0);
-        this.f54071n.setAlpha(1.0f);
-        this.f54006K = false;
-        this.f54002I = false;
-        this.f54004J = false;
-        this.f54008L = true;
-        ImageReceiver imageReceiver = this.f54058h;
-        imageReceiver.f49939m1 = false;
-        this.f54012N = 0;
-        this.f54014O = 0;
-        RectF rectF = new RectF(mo5769M.f89716a.f49888Q0);
-        rectF.left = Math.max(rectF.left, mo5769M.f89716a.f49878L0);
-        rectF.top = Math.max(rectF.top, mo5769M.f89716a.f49880M0);
-        rectF.right = Math.min(rectF.right, mo5769M.f89716a.m18008w());
-        rectF.bottom = Math.min(rectF.bottom, mo5769M.f89716a.m18010x());
+        this.f55921e.setAlpha(1.0f);
+        this.f55921e.setVisibility(0);
+        this.f55942n.setAlpha(1.0f);
+        this.f55883N = false;
+        this.f55879L = false;
+        this.f55881M = false;
+        this.f55885O = true;
+        ImageReceiver imageReceiver = this.f55929h;
+        imageReceiver.f51808o1 = false;
+        this.f55889Q = 0;
+        this.f55891R = 0;
+        RectF rectF = new RectF(mo19M.f62589a.f51758T0);
+        rectF.left = Math.max(rectF.left, mo19M.f62589a.f51748O0);
+        rectF.top = Math.max(rectF.top, mo19M.f62589a.f51750P0);
+        rectF.right = Math.min(rectF.right, mo19M.f62589a.m18941v());
+        rectF.bottom = Math.min(rectF.bottom, mo19M.f62589a.m18943w());
         float width = rectF.width();
         float height = rectF.height();
-        Point point = AbstractC1097nl.f46119q;
-        this.f54095x0 = Math.max(width / point.x, height / (point.y + AbstractC1097nl.f46111m));
-        int[] iArr = mo5769M.f89723h;
+        Point point = AbstractC0361gm.f23080q;
+        this.f55864A0 = Math.max(width / point.x, height / (point.y + AbstractC0361gm.f23072m));
+        int[] iArr = mo19M.f62596h;
         if (iArr != null) {
-            this.f53999G0 = new int[iArr.length];
+            this.f55876J0 = new int[iArr.length];
             r17 = 1;
             int i2 = 0;
             while (true) {
-                int[] iArr2 = mo5769M.f89723h;
+                int[] iArr2 = mo19M.f62596h;
                 if (i2 >= iArr2.length) {
                     break;
                 }
-                this.f53999G0[i2] = iArr2[i2];
+                this.f55876J0[i2] = iArr2[i2];
                 i2++;
             }
         } else {
             r17 = 1;
-            this.f53999G0 = null;
+            this.f55876J0 = null;
         }
-        float f2 = mo5769M.f89717b;
+        float f2 = mo19M.f62590b;
         float f3 = rectF.left;
-        this.f54090v0 = ((width / 2.0f) + (f2 + f3)) - (r10 / 2);
-        this.f54093w0 = ((height / 2.0f) + (mo5769M.f89718c + rectF.top)) - (r8 / 2);
-        this.f54088u0 = Math.abs(f3 - mo5769M.f89716a.f49878L0);
-        int abs = (int) Math.abs(rectF.top - mo5769M.f89716a.f49880M0);
-        mo5769M.f89719d.getLocationInWindow(new int[2]);
-        float f4 = (r8[r17] - (mo5769M.f89718c + rectF.top)) + mo5769M.f89725j;
-        this.f54078q0 = f4;
+        this.f55970y0 = ((width / 2.0f) + (f2 + f3)) - (r10 / 2);
+        this.f55972z0 = ((height / 2.0f) + (mo19M.f62591c + rectF.top)) - (r8 / 2);
+        this.f55967x0 = Math.abs(f3 - mo19M.f62589a.f51748O0);
+        int abs = (int) Math.abs(rectF.top - mo19M.f62589a.f51750P0);
+        mo19M.f62592d.getLocationInWindow(new int[2]);
+        float f4 = (r8[r17] - (mo19M.f62591c + rectF.top)) + mo19M.f62598j;
+        this.f55957t0 = f4;
         float f5 = abs;
-        this.f54078q0 = Math.max(0.0f, Math.max(f4, f5));
-        float height2 = (((mo5769M.f89718c + rectF.top) + ((int) height)) - (mo5769M.f89719d.getHeight() + r8[r17])) + mo5769M.f89724i;
-        this.f54081r0 = height2;
-        this.f54081r0 = Math.max(0.0f, Math.max(height2, f5));
-        this.f54084s0 = 0.0f;
-        this.f54084s0 = Math.max(0.0f, Math.max(0.0f, f5));
-        this.f54086t0 = 0.0f;
-        this.f54086t0 = Math.max(0.0f, Math.max(0.0f, f5));
-        this.f54003I0 = System.currentTimeMillis();
-        this.f54097y0 = 0.0f;
-        this.f54098z0 = 0.0f;
-        this.f53992C0 = 0.0f;
-        this.f53995E0 = 0.0f;
-        this.f53997F0 = 0.0f;
-        this.f53991B0 = 0.0f;
-        this.f53993D0 = 0.0f;
-        this.f53990A0 = 1.0f;
+        this.f55957t0 = Math.max(0.0f, Math.max(f4, f5));
+        float height2 = (((mo19M.f62591c + rectF.top) + ((int) height)) - (mo19M.f62592d.getHeight() + r8[r17])) + mo19M.f62597i;
+        this.f55959u0 = height2;
+        this.f55959u0 = Math.max(0.0f, Math.max(height2, f5));
+        this.f55961v0 = 0.0f;
+        this.f55961v0 = Math.max(0.0f, Math.max(0.0f, f5));
+        this.f55964w0 = 0.0f;
+        this.f55964w0 = Math.max(0.0f, Math.max(0.0f, f5));
+        this.f55880L0 = System.currentTimeMillis();
+        this.f55865B0 = 0.0f;
+        this.f55866C0 = 0.0f;
+        this.f55869F0 = 0.0f;
+        this.f55872H0 = 0.0f;
+        this.f55874I0 = 0.0f;
+        this.f55868E0 = 0.0f;
+        this.f55870G0 = 0.0f;
+        this.f55867D0 = 1.0f;
         boolean z = r17;
-        this.f54001H0 = z;
-        this.f54049d1 = z;
-        ky5 ky5Var = this.f54066k1;
-        if (ky5Var != null) {
-            ky5Var.m14508a();
-            this.f54066k1 = null;
+        this.f55878K0 = z;
+        this.f55928g1 = z;
+        u06 u06Var = this.f55944n1;
+        if (u06Var != null) {
+            u06Var.m28407a();
+            this.f55944n1 = null;
         }
-        this.f54066k1 = LaunchActivity.m19489b0();
-        zk7.m32464f(this.f54038a).m32466a(this, zk7.f90805u);
-        zk7.m32464f(this.f54038a).m32466a(this, zk7.f90753m0);
-        zk7.m32464f(this.f54038a).m32466a(this, zk7.f90735j0);
-        this.f54092w = w07.m28785C1(w07Var.f78764k.peer_id);
-        this.f54056g0 = w07Var;
-        TLRPC.Document m28940F0 = w07Var.m28940F0();
-        yj5 yj5Var = this.f54059h0;
-        if (yj5Var != null) {
-            yj5Var.m31669a();
-            this.f54059h0 = null;
+        this.f55944n1 = LaunchActivity.m20509c0();
+        xm7.m32092f(this.f55909a).m32094a(this, xm7.f86789u);
+        xm7.m32092f(this.f55909a).m32094a(this, xm7.f86737m0);
+        xm7.m32092f(this.f55909a).m32094a(this, xm7.f86719j0);
+        this.f55963w = h27.m9636G1(h27Var.f25345k.peer_id);
+        this.f55934j0 = h27Var;
+        TLRPC.Document m9806I0 = h27Var.m9806I0();
+        hm5 hm5Var = this.f55936k0;
+        if (hm5Var != null) {
+            hm5Var.m10842a();
+            this.f55936k0 = null;
         }
-        ImageReceiver imageReceiver2 = mo5769M.f89716a;
-        Drawable drawable = imageReceiver2.f49911b0;
+        ImageReceiver imageReceiver2 = mo19M.f62589a;
+        Drawable drawable = imageReceiver2.f51784e0;
         if (drawable instanceof BitmapDrawable) {
             bitmap = ((BitmapDrawable) drawable).getBitmap();
-            str = imageReceiver2.f49905Z;
+            str = imageReceiver2.f51778c0;
         } else {
-            Drawable drawable2 = imageReceiver2.f49941n0;
+            Drawable drawable2 = imageReceiver2.f51811q0;
             if (drawable2 instanceof BitmapDrawable) {
                 bitmap = ((BitmapDrawable) drawable2).getBitmap();
                 str = null;
@@ -1240,439 +1237,436 @@ public class SecretMediaViewer implements vk7, GestureDetector.OnGestureListener
                 bitmap = null;
             }
         }
-        this.f54059h0 = bitmap != null ? new yj5(bitmap, str, 0) : null;
-        this.f54024T.setVisibility(8);
-        if (m28940F0 != null) {
+        this.f55936k0 = bitmap != null ? new hm5(bitmap, str, 0) : null;
+        this.f55901W.setVisibility(8);
+        if (m9806I0 != null) {
             int i3 = 0;
             while (true) {
-                if (i3 >= m28940F0.attributes.size()) {
+                if (i3 >= m9806I0.attributes.size()) {
                     break;
                 }
-                TLRPC.DocumentAttribute documentAttribute = m28940F0.attributes.get(i3);
+                TLRPC.DocumentAttribute documentAttribute = m9806I0.attributes.get(i3);
                 if (documentAttribute instanceof TLRPC.TL_documentAttributeVideo) {
                     TLRPC.TL_documentAttributeVideo tL_documentAttributeVideo = (TLRPC.TL_documentAttributeVideo) documentAttribute;
-                    this.f54012N = tL_documentAttributeVideo.f50271w;
-                    this.f54014O = tL_documentAttributeVideo.f50270h;
+                    this.f55889Q = tL_documentAttributeVideo.f52120w;
+                    this.f55891R = tL_documentAttributeVideo.f52119h;
                     break;
                 }
                 i3++;
             }
-            if (w07.m28900t3(m28940F0, false)) {
-                this.f53998G.setTitle(s76.m24195M0(2131751367, null));
-                String str2 = w07Var.f78764k.attachPath;
+            if (h27.m9633F3(m9806I0, false)) {
+                this.f55875J.setTitle(x96.m31732M0(2131751332, null));
+                String str2 = h27Var.f25345k.attachPath;
                 f = 1.0f;
                 photoBackgroundDrawable = photoBackgroundDrawable2;
                 i = 2;
-                imageReceiver.m17970c0((str2 == null || !w07Var.f78823y0) ? vj5.m27607b(m28940F0) : vj5.m27612g(str2), null, this.f54059h0 != null ? new BitmapDrawable(this.f54059h0.f87460c) : null, -1L, null, w07Var, 1);
+                imageReceiver.m18901a0((str2 == null || !h27Var.f25412y0) ? fm5.m7233b(m9806I0) : fm5.m7238g(str2), null, this.f55936k0 != null ? new BitmapDrawable(this.f55936k0.f27538c) : null, -1L, null, h27Var, 1);
             } else {
                 i = 2;
                 photoBackgroundDrawable = photoBackgroundDrawable2;
                 f = 1.0f;
-                this.f54039a0 = 1;
-                this.f53998G.setTitle(s76.m24195M0(2131751365, null));
-                File file = new File(w07Var.f78764k.attachPath);
+                this.f55919d0 = 1;
+                this.f55875J.setTitle(x96.m31732M0(2131751330, null));
+                File file = new File(h27Var.f25345k.attachPath);
                 if (file.exists()) {
-                    m20216i(file);
+                    m21244i(file);
                 } else {
-                    boolean m28938E3 = w07Var.m28938E3();
-                    int i4 = this.f54038a;
-                    if (m28938E3) {
-                        b84.m2447H(i4);
-                        m2454O = b84.m2451L(m28940F0, null, true, true);
+                    boolean m9844Q3 = h27Var.m9844Q3();
+                    int i4 = this.f55909a;
+                    if (m9844Q3) {
+                        q94.m24547I(i4);
+                        m24554P = q94.m24551M(m9806I0, null, true, true);
                     } else {
-                        b84.m2447H(i4);
-                        m2454O = b84.m2454O(w07Var.f78764k, false, true);
+                        q94.m24547I(i4);
+                        m24554P = q94.m24554P(h27Var.f25345k, false, true);
                     }
-                    File file2 = new File(m2454O.getAbsolutePath() + ".enc");
+                    File file2 = new File(m24554P.getAbsolutePath() + ".enc");
                     if (file2.exists()) {
-                        m2454O = file2;
+                        m24554P = file2;
                     }
-                    m20216i(m2454O);
+                    m21244i(m24554P);
                 }
-                this.f54006K = true;
-                this.f54024T.setVisibility(0);
-                imageReceiver.m17970c0(null, null, this.f54059h0 != null ? new BitmapDrawable(this.f54059h0.f87460c) : null, -1L, null, w07Var, 2);
+                this.f55883N = true;
+                this.f55901W.setVisibility(0);
+                imageReceiver.m18901a0(null, null, this.f55936k0 != null ? new BitmapDrawable(this.f55936k0.f27538c) : null, -1L, null, h27Var, 2);
             }
         } else {
             i = 2;
             photoBackgroundDrawable = photoBackgroundDrawable2;
             f = 1.0f;
-            this.f53998G.setTitle(s76.m24195M0(2131751366, null));
-            TLRPC.PhotoSize m2469x = b84.m2469x(w07Var.f78787p0, AbstractC1097nl.m16711Z0(false), false, null, false);
-            imageReceiver.m17970c0(vj5.m27611f(m2469x, w07Var.f78779n0), null, this.f54059h0 != null ? new BitmapDrawable(this.f54059h0.f87460c) : null, -1L, null, w07Var, 2);
-            if (m2469x != null) {
-                this.f54012N = m2469x.f50293w;
-                this.f54014O = m2469x.f50292h;
+            this.f55875J.setTitle(x96.m31732M0(2131751331, null));
+            TLRPC.PhotoSize m24569y = q94.m24569y(h27Var.f25371p0, AbstractC0361gm.m8874b1(false), false, null, false);
+            imageReceiver.m18901a0(fm5.m7237f(m24569y, h27Var.f25361n0), null, this.f55936k0 != null ? new BitmapDrawable(this.f55936k0.f27538c) : null, -1L, null, h27Var, 2);
+            if (m24569y != null) {
+                this.f55889Q = m24569y.f52127w;
+                this.f55891R = m24569y.f52126h;
             }
         }
-        m20218k(w07Var, "", false);
-        m20218k(w07Var, w07Var.f78826z, true);
-        m20221n(true, false);
-        m20219l(false, false);
-        this.f54028V.m11647a(true, true);
-        boolean z2 = this.f54077p1;
-        sv9 sv9Var = this.f54071n;
+        m21246k(h27Var, "", false);
+        m21246k(h27Var, h27Var.f25415z, true);
+        m21249n(true, false);
+        m21247l(false, false);
+        this.f55905Y.m34059a(true, true);
+        boolean z2 = this.f55956s1;
+        rw9 rw9Var = this.f55942n;
         if (z2) {
-            sv9Var.f67759e = true;
-            TextPaint textPaint = sv9Var.f67763r;
-            textPaint.setTextSize(AbstractC1097nl.m16645M(13.0f));
-            textPaint.setTypeface(AbstractC1097nl.m16792p1("fonts/num.otf"));
+            rw9Var.f67330e = true;
+            TextPaint textPaint = rw9Var.f67334r;
+            textPaint.setTextSize(AbstractC0361gm.m8796M(13.0f));
+            textPaint.setTypeface(AbstractC0361gm.m8957r1("fonts/num.otf"));
             textPaint.setColor(-1);
             StaticLayout staticLayout = new StaticLayout("1", textPaint, 999, Layout.Alignment.ALIGN_NORMAL, 1.0f, 0.0f, false);
-            sv9Var.f67764s = staticLayout;
-            sv9Var.f67765w = staticLayout.getLineCount() > 0 ? sv9Var.f67764s.getLineWidth(0) : 0.0f;
-            sv9Var.f67766x = sv9Var.f67764s.getHeight();
-            sv9Var.invalidate();
-            this.f54071n.setOnClickListener(new bk8(this, (byte) 22));
+            rw9Var.f67335s = staticLayout;
+            rw9Var.f67336w = staticLayout.getLineCount() > 0 ? rw9Var.f67335s.getLineWidth(0) : 0.0f;
+            rw9Var.f67337x = rw9Var.f67335s.getHeight();
+            rw9Var.invalidate();
+            this.f55942n.setOnClickListener(new sh8(this, (byte) 27));
         } else {
-            sv9Var.setOnClickListener(null);
+            rw9Var.setOnClickListener(null);
         }
         try {
-            if (this.f54047d.getParent() != null) {
-                ((WindowManager) this.f54041b.getSystemService("window")).removeView(this.f54047d);
+            if (this.f55918d.getParent() != null) {
+                ((WindowManager) this.f55912b.getSystemService("window")).removeView(this.f55918d);
             }
         } catch (Exception e) {
-            f84.m7252g(e);
+            u94.m28732g(e);
         }
-        ((WindowManager) this.f54041b.getSystemService("window")).addView(this.f54047d, this.f54044c);
-        this.f54071n.invalidate();
-        this.f54083s = true;
-        Window window = this.f54041b.getWindow();
-        int i5 = Build.VERSION.SDK_INT;
-        this.f54073n1 = i5 >= 26 ? lod.m15046a(window.getDecorView().getSystemUiVisibility(), 16) : false;
-        AbstractC1097nl.m16764j3(this.f54041b, false);
-        AbstractC1097nl.m16774l3(this.f54047d, false);
-        Activity activity = this.f54041b;
+        ((WindowManager) this.f55912b.getSystemService("window")).addView(this.f55918d, this.f55915c);
+        this.f55942n.invalidate();
+        this.f55954s = true;
+        Window window = this.f55912b.getWindow();
+        this.f55950q1 = AbstractC0361gm.m8817Q0(window);
+        AbstractC0361gm.m8934m3(this.f55912b, false);
+        AbstractC0361gm.m8944o3(this.f55918d, false);
+        Activity activity = this.f55912b;
         if (activity instanceof LaunchActivity) {
-            this.f54070m1 = i5 >= 26 ? ((LaunchActivity) activity).getWindow().getNavigationBarColor() : 0;
-            ((LaunchActivity) this.f54041b).m19545z(-16777216);
+            this.f55948p1 = Build.VERSION.SDK_INT >= 26 ? ((LaunchActivity) activity).getWindow().getNavigationBarColor() : 0;
+            ((LaunchActivity) this.f55912b).m20567z(-16777216);
         } else {
-            this.f54070m1 = window.getNavigationBarColor();
-            Activity activity2 = this.f54041b;
+            this.f55948p1 = window.getNavigationBarColor();
+            Activity activity2 = this.f55912b;
             if (activity2 != null) {
-                AbstractC1097nl.m16804r3(activity2.getWindow(), -16777216, true, null);
+                AbstractC0361gm.m8974u3(activity2.getWindow(), -16777216, true, null);
             }
         }
         AnimatorSet animatorSet = new AnimatorSet();
-        this.f54005J0 = animatorSet;
-        w20 w20Var = this.f53998G;
+        this.f55882M0 = animatorSet;
+        v30 v30Var = this.f55875J;
         Property property = View.ALPHA;
         float[] fArr = new float[i];
         // fill-array-data instruction
         fArr[0] = 0.0f;
         fArr[1] = 1.0f;
-        ObjectAnimator ofFloat = ObjectAnimator.ofFloat(w20Var, (Property<w20, Float>) property, fArr);
+        ObjectAnimator ofFloat = ObjectAnimator.ofFloat(v30Var, (Property<v30, Float>) property, fArr);
         float[] fArr2 = new float[i];
         // fill-array-data instruction
         fArr2[0] = 0.0f;
         fArr2[1] = 1.0f;
-        ObjectAnimator ofFloat2 = ObjectAnimator.ofFloat(this.f54036Z, (Property<ca8, Float>) property, fArr2);
+        ObjectAnimator ofFloat2 = ObjectAnimator.ofFloat(this.f55916c0, (Property<ub8, Float>) property, fArr2);
         float[] fArr3 = new float[i];
         // fill-array-data instruction
         fArr3[0] = 0.0f;
         fArr3[1] = 1.0f;
-        ObjectAnimator ofFloat3 = ObjectAnimator.ofFloat(this.f54080r, (Property<xc5, Float>) property, fArr3);
-        ObjectAnimator ofInt = ObjectAnimator.ofInt(photoBackgroundDrawable, AbstractC0289eo.f16001d, 0, zk7.f90703d4);
+        ObjectAnimator ofFloat3 = ObjectAnimator.ofFloat(this.f55951r, (Property<hf5, Float>) property, fArr3);
+        ObjectAnimator ofInt = ObjectAnimator.ofInt(photoBackgroundDrawable, AbstractC1765yo.f90449d, 0, xm7.f86684d4);
         float[] fArr4 = new float[i];
         // fill-array-data instruction
         fArr4[0] = 0.0f;
         fArr4[1] = 1.0f;
-        ObjectAnimator ofFloat4 = ObjectAnimator.ofFloat(this, this.f54089u1, fArr4);
-        tv9 tv9Var = this.f54024T;
-        int i6 = i;
-        ObjectAnimator ofFloat5 = ObjectAnimator.ofFloat(tv9Var, tv9Var.f71624n, f);
-        tv9 tv9Var2 = this.f54024T;
-        if (!this.f54006K) {
+        ObjectAnimator ofFloat4 = ObjectAnimator.ofFloat(this, this.f55968x1, fArr4);
+        sw9 sw9Var = this.f55901W;
+        int i5 = i;
+        ObjectAnimator ofFloat5 = ObjectAnimator.ofFloat(sw9Var, sw9Var.f70605n, f);
+        sw9 sw9Var2 = this.f55901W;
+        if (!this.f55883N) {
             f = 0.0f;
         }
-        ObjectAnimator ofFloat6 = ObjectAnimator.ofFloat(tv9Var2, (Property<tv9, Float>) property, f);
+        ObjectAnimator ofFloat6 = ObjectAnimator.ofFloat(sw9Var2, (Property<sw9, Float>) property, f);
         Animator[] animatorArr = new Animator[7];
         animatorArr[0] = ofFloat;
         animatorArr[1] = ofFloat2;
-        animatorArr[i6] = ofFloat3;
+        animatorArr[i5] = ofFloat3;
         animatorArr[3] = ofInt;
         animatorArr[4] = ofFloat4;
         animatorArr[5] = ofFloat5;
         animatorArr[6] = ofFloat6;
         animatorSet.playTogether(animatorArr);
-        this.f54067l0 = (byte) 3;
-        this.f54072n0 = new rl9(this, cj1Var, w07Var, (byte) 11);
-        this.f54005J0.setDuration(250L);
-        this.f54005J0.addListener(new qv9(this, (byte) 0));
-        this.f54069m0 = System.currentTimeMillis();
-        if (gba.m8847o() == 0) {
-            this.f54050e.setLayerType(i6, null);
+        this.f55945o0 = (byte) 3;
+        this.f55949q0 = new i89((Object) this, (Object) jj1Var, (Object) h27Var, (byte) 21);
+        this.f55882M0.setDuration(250L);
+        this.f55882M0.addListener(new pw9(this, (byte) 0));
+        this.f55947p0 = System.currentTimeMillis();
+        if (gca.m8231o() == 0) {
+            this.f55921e.setLayerType(i5, null);
         }
-        this.f54005J0.setInterpolator(new DecelerateInterpolator());
-        photoBackgroundDrawable.f54100b = 0;
-        photoBackgroundDrawable.f54099a = new vb9(this, mo5769M, (byte) 29);
-        this.f54005J0.start();
+        this.f55882M0.setInterpolator(new DecelerateInterpolator());
+        photoBackgroundDrawable.f55974b = 0;
+        photoBackgroundDrawable.f55973a = new qk9(this, mo19M, (byte) 20);
+        this.f55882M0.start();
     }
 
     /* renamed from: i */
-    public final void m20216i(File file) {
-        if (this.f54041b == null) {
+    public final void m21244i(File file) {
+        if (this.f55912b == null) {
             return;
         }
-        m20217j();
+        m21245j();
         boolean z = false;
-        if (this.f54096y == null) {
-            C1704wx c1704wx = new C1704wx(this.f54041b);
-            this.f54094x = c1704wx;
-            c1704wx.setVisibility(0);
-            this.f54050e.addView(this.f54094x, 0, ame.m1238e(-1, -1, 17));
-            TextureView textureView = new TextureView(this.f54041b);
-            this.f54096y = textureView;
+        if (this.f55969y == null) {
+            C1110ny c1110ny = new C1110ny(this.f55912b);
+            this.f55966x = c1110ny;
+            c1110ny.setVisibility(0);
+            this.f55921e.addView(this.f55966x, 0, zch.m33989e(-1, -1, 17));
+            TextureView textureView = new TextureView(this.f55912b);
+            this.f55969y = textureView;
             textureView.setOpaque(false);
-            this.f54094x.addView(this.f54096y, ame.m1238e(-1, -1, 17));
+            this.f55966x.addView(this.f55969y, zch.m33989e(-1, -1, 17));
         }
-        this.f54042b0 = false;
-        this.f54045c0 = false;
-        this.f54096y.setAlpha(1.0f);
-        u98 u98Var = this.f53994E;
+        this.f55922e0 = false;
+        this.f55925f0 = false;
+        this.f55969y.setAlpha(1.0f);
+        mb8 mb8Var = this.f55871H;
         byte b = 1;
-        if (u98Var == null) {
-            u98 u98Var2 = new u98(this, b);
-            this.f53994E = u98Var2;
-            u98Var2.m17422z0(this.f54096y);
-            u98Var = this.f53994E;
-            u98Var.f48561K = new mx4(this, file, z, (byte) 18);
+        if (mb8Var == null) {
+            mb8 mb8Var2 = new mb8(this, b);
+            this.f55871H = mb8Var2;
+            mb8Var2.m26522z0(this.f55969y);
+            mb8Var = this.f55871H;
+            mb8Var.f67815N = new ue4(this, file, z, (byte) 26);
         }
-        u98Var.m17407i0(Uri.fromFile(file), "other");
-        this.f53994E.mo17416t0(true);
-        this.f54028V.m11647a(true, true);
+        mb8Var.m26510i0(Uri.fromFile(file), "other");
+        this.f55871H.mo16273t0(true);
+        this.f55905Y.m34059a(true, true);
     }
 
     /* renamed from: j */
-    public final void m20217j() {
-        u98 u98Var = this.f53994E;
-        if (u98Var != null) {
-            this.f54039a0 = 0;
-            u98Var.m17410l0();
-            this.f53994E = null;
+    public final void m21245j() {
+        mb8 mb8Var = this.f55871H;
+        if (mb8Var != null) {
+            this.f55919d0 = 0;
+            mb8Var.m26513l0();
+            this.f55871H = null;
         }
         try {
-            Activity activity = this.f54041b;
+            Activity activity = this.f55912b;
             if (activity != null) {
                 activity.getWindow().clearFlags(128);
             }
         } catch (Exception e) {
-            f84.m7252g(e);
+            u94.m28732g(e);
         }
-        C1704wx c1704wx = this.f54094x;
-        if (c1704wx != null) {
-            this.f54050e.removeView(c1704wx);
-            this.f54094x = null;
+        C1110ny c1110ny = this.f55966x;
+        if (c1110ny != null) {
+            this.f55921e.removeView(c1110ny);
+            this.f55966x = null;
         }
-        if (this.f54096y != null) {
-            this.f54096y = null;
+        if (this.f55969y != null) {
+            this.f55969y = null;
         }
-        this.f53996F = false;
+        this.f55873I = false;
     }
 
     /* renamed from: k */
-    public final void m20218k(w07 w07Var, CharSequence charSequence, boolean z) {
+    public final void m21246k(h27 h27Var, CharSequence charSequence, boolean z) {
         boolean z2;
-        CharSequence cloneSpans = C1098nm.cloneSpans(charSequence, 3);
-        if (this.f54036Z == null) {
-            FrameLayout frameLayout = new FrameLayout(this.f54050e.getContext());
-            this.f54030W = frameLayout;
-            this.f54034Y.setContainer(frameLayout);
-            ca8 ca8Var = new ca8(this, this.f54050e.getContext(), this.f54034Y, this.f54030W, (byte) 1);
-            this.f54036Z = ca8Var;
-            this.f54034Y.setScrollView(ca8Var);
-            this.f54030W.setClipChildren(false);
-            this.f54036Z.addView(this.f54030W, new ViewGroup.LayoutParams(-1, -2));
-            this.f54050e.addView(this.f54036Z, ame.m1237d(-1, -1.0f, 80, 0.0f, 0.0f, 0.0f, 0.0f));
-            this.f54032X.m27599m(this.f54050e.getContext()).bringToFront();
+        CharSequence cloneSpans = C0362gn.cloneSpans(charSequence, 3);
+        if (this.f55916c0 == null) {
+            FrameLayout frameLayout = new FrameLayout(this.f55921e.getContext());
+            this.f55907Z = frameLayout;
+            this.f55913b0.setContainer(frameLayout);
+            ub8 ub8Var = new ub8(this, this.f55921e.getContext(), this.f55913b0, this.f55907Z, (byte) 1);
+            this.f55916c0 = ub8Var;
+            this.f55913b0.setScrollView(ub8Var);
+            this.f55907Z.setClipChildren(false);
+            this.f55916c0.addView(this.f55907Z, new ViewGroup.LayoutParams(-1, -2));
+            this.f55921e.addView(this.f55916c0, zch.m33988d(-1, -1.0f, 80, 0.0f, 0.0f, 0.0f, 0.0f));
+            this.f55910a0.m14153m(this.f55921e.getContext()).bringToFront();
         }
         boolean z3 = true;
-        if (this.f54034Y.getParent() != this.f54030W) {
-            this.f54034Y.setMeasureAllChildren(true);
-            this.f54030W.addView(this.f54034Y, -1, -2);
+        if (this.f55913b0.getParent() != this.f55907Z) {
+            this.f55913b0.setMeasureAllChildren(true);
+            this.f55907Z.addView(this.f55913b0, -1, -2);
         }
         boolean isEmpty = TextUtils.isEmpty(cloneSpans);
-        boolean isEmpty2 = TextUtils.isEmpty(this.f54034Y.getCurrentView().getText());
-        qa8 qa8Var = this.f54034Y;
-        TextView nextView = z ? qa8Var.getNextView() : qa8Var.getCurrentView();
+        boolean isEmpty2 = TextUtils.isEmpty(this.f55913b0.getCurrentView().getText());
+        ic8 ic8Var = this.f55913b0;
+        TextView nextView = z ? ic8Var.getNextView() : ic8Var.getCurrentView();
         int maxLines = nextView.getMaxLines();
         if (maxLines == 1) {
-            this.f54034Y.getCurrentView().setSingleLine(false);
-            this.f54034Y.getNextView().setSingleLine(false);
+            this.f55913b0.getCurrentView().setSingleLine(false);
+            this.f55913b0.getNextView().setSingleLine(false);
         }
         if (maxLines != Integer.MAX_VALUE) {
-            this.f54034Y.getCurrentView().setMaxLines(ConnectionsManager.DEFAULT_DATACENTER_ID);
-            this.f54034Y.getNextView().setMaxLines(ConnectionsManager.DEFAULT_DATACENTER_ID);
-            this.f54034Y.getCurrentView().setEllipsize(null);
-            this.f54034Y.getNextView().setEllipsize(null);
+            this.f55913b0.getCurrentView().setMaxLines(ConnectionsManager.DEFAULT_DATACENTER_ID);
+            this.f55913b0.getNextView().setMaxLines(ConnectionsManager.DEFAULT_DATACENTER_ID);
+            this.f55913b0.getCurrentView().setEllipsize(null);
+            this.f55913b0.getNextView().setEllipsize(null);
         }
         nextView.setScrollX(0);
-        ca8 ca8Var2 = this.f54036Z;
-        ca8Var2.f45047l0 = false;
+        ub8 ub8Var2 = this.f55916c0;
+        ub8Var2.f18043o0 = false;
         if (z) {
-            TransitionManager.endTransitions(ca8Var2);
-            TransitionSet duration = new TransitionSet().addTransition(new ov9(this, isEmpty2, isEmpty, (byte) 1)).addTransition(new ov9(this, isEmpty2, isEmpty, (byte) 0)).setDuration(200L);
+            TransitionManager.endTransitions(ub8Var2);
+            TransitionSet duration = new TransitionSet().addTransition(new nw9(this, isEmpty2, isEmpty, (byte) 1)).addTransition(new nw9(this, isEmpty2, isEmpty, (byte) 0)).setDuration(200L);
             if (!isEmpty2) {
-                this.f54036Z.f45047l0 = true;
-                duration.addTransition(new fa8(this, (byte) 2));
+                this.f55916c0.f18043o0 = true;
+                duration.addTransition(new xb8(this, (byte) 2));
             } else if (!isEmpty) {
-                duration.addTarget((View) this.f54034Y);
+                duration.addTarget((View) this.f55913b0);
             }
-            TransitionManager.beginDelayedTransition(this.f54036Z, duration);
+            TransitionManager.beginDelayedTransition(this.f55916c0, duration);
             z2 = true;
         } else {
-            this.f54034Y.getCurrentView().setText((CharSequence) null);
-            ca8 ca8Var3 = this.f54036Z;
-            if (ca8Var3 != null) {
-                ca8Var3.scrollTo(0, 0);
+            this.f55913b0.getCurrentView().setText((CharSequence) null);
+            ub8 ub8Var3 = this.f55916c0;
+            if (ub8Var3 != null) {
+                ub8Var3.scrollTo(0, 0);
             }
             z2 = false;
         }
         if (isEmpty) {
-            this.f54034Y.m6632a(null, z, false);
-            this.f54034Y.getCurrentView().setTextColor(-1);
-            qa8 qa8Var2 = this.f54034Y;
+            this.f55913b0.m27610a(null, z, false);
+            this.f55913b0.getCurrentView().setTextColor(-1);
+            ic8 ic8Var2 = this.f55913b0;
             if (z2 && !isEmpty2) {
                 z3 = false;
             }
-            qa8Var2.m22569b(4, z3);
-            this.f54034Y.setTag(null);
+            ic8Var2.m11715b(4, z3);
+            this.f55913b0.setTag(null);
         } else {
-            gkb.m9561O();
-            TLRPC.Message message = w07Var.f78764k;
-            if (message == null || message.translatedText == null || !TextUtils.equals(message.translatedToLanguage, tzb.m26215C0())) {
-                if (w07Var.f78764k.entities.isEmpty()) {
-                    cloneSpans = xq3.m30930m(new SpannableStringBuilder(cloneSpans), nextView.getPaint().getFontMetricsInt(), false, null, 0);
+            w7e.m30803M();
+            TLRPC.Message message = h27Var.f25345k;
+            if (message == null || message.translatedText == null || !TextUtils.equals(message.translatedToLanguage, pne.m23142D0())) {
+                if (h27Var.f25345k.entities.isEmpty()) {
+                    cloneSpans = ts3.m28181m(new SpannableStringBuilder(cloneSpans), nextView.getPaint().getFontMetricsInt(), false, null, 0);
                 } else {
                     SpannableString spannableString = new SpannableString(cloneSpans);
-                    w07Var.m29038c(spannableString, true, false);
-                    if (w07.m28811L4(w07Var.f78764k)) {
-                        w07.m28874h(w07Var.mo1851P3(), spannableString, false, 3, (int) w07Var.m28968M0(), false);
+                    h27Var.m9890c(spannableString, true, false);
+                    if (h27.m9686Y4(h27Var.f25345k)) {
+                        h27.m9714h(h27Var.mo1467b4(), spannableString, false, 3, (int) h27Var.m9835P0(), false);
                     }
-                    cloneSpans = xq3.m30930m(spannableString, nextView.getPaint().getFontMetricsInt(), false, null, 0);
+                    cloneSpans = ts3.m28181m(spannableString, nextView.getPaint().getFontMetricsInt(), false, null, 0);
                 }
             }
-            this.f54034Y.setTag(cloneSpans);
+            this.f55913b0.setTag(cloneSpans);
             try {
-                this.f54034Y.m6632a(cloneSpans, z, false);
-                ca8 ca8Var4 = this.f54036Z;
-                if (ca8Var4 != null) {
-                    ca8Var4.m16196H(ca8Var4.getWidth(), ca8Var4.getHeight());
+                this.f55913b0.m27610a(cloneSpans, z, false);
+                ub8 ub8Var4 = this.f55916c0;
+                if (ub8Var4 != null) {
+                    ub8Var4.m6933H(ub8Var4.getWidth(), ub8Var4.getHeight());
                 }
             } catch (Exception e) {
-                f84.m7252g(e);
+                u94.m28732g(e);
             }
             nextView.setScrollY(0);
             nextView.setTextColor(-1);
-            this.f54034Y.setVisibility(this.f54063j0 ? 0 : 4);
+            this.f55913b0.setVisibility(this.f55940m0 ? 0 : 4);
         }
-        if (this.f54034Y.getCurrentView() instanceof pa8) {
-            ((pa8) this.f54034Y.getCurrentView()).setLoading(false);
+        if (this.f55913b0.getCurrentView() instanceof hc8) {
+            ((hc8) this.f55913b0.getCurrentView()).setLoading(false);
         }
     }
 
     /* renamed from: l */
-    public final void m20219l(boolean z, boolean z2) {
-        boolean z3 = this.f54006K && z;
-        if (this.f54068l1 == z3 && z2) {
+    public final void m21247l(boolean z, boolean z2) {
+        boolean z3 = this.f55883N && z;
+        if (this.f55946o1 == z3 && z2) {
             return;
         }
-        this.f54068l1 = z3;
-        this.f54026U.animate().cancel();
-        ImageView imageView = this.f54026U;
+        this.f55946o1 = z3;
+        this.f55903X.animate().cancel();
+        ImageView imageView = this.f55903X;
         if (z2) {
-            imageView.animate().scaleX(z3 ? 1.0f : 0.6f).scaleY(z3 ? 1.0f : 0.6f).alpha(z3 ? 1.0f : 0.0f).setDuration(340L).setInterpolator(d03.f10810h).start();
+            imageView.animate().scaleX(z3 ? 1.0f : 0.6f).scaleY(z3 ? 1.0f : 0.6f).alpha(z3 ? 1.0f : 0.0f).setDuration(340L).setInterpolator(b03.f3708h).start();
             return;
         }
         imageView.setScaleX(z3 ? 1.0f : 0.6f);
-        this.f54026U.setScaleY(z3 ? 1.0f : 0.6f);
-        this.f54026U.setAlpha(z3 ? 1.0f : 0.0f);
+        this.f55903X.setScaleY(z3 ? 1.0f : 0.6f);
+        this.f55903X.setAlpha(z3 ? 1.0f : 0.0f);
     }
 
     /* renamed from: m */
-    public final void m20220m() {
-        this.f54080r.m30438q(true);
-        String m24195M0 = s76.m24195M0(this.f54006K ? 2131743107 : 2131746937, null);
-        xc5 xc5Var = this.f54080r;
-        xc5Var.f83345h = xc5.m30423a(m24195M0, xc5Var.getTextPaint());
-        this.f54080r.m30442u(m24195M0);
-        this.f54080r.m30435n(12.0f, 7.0f, 11.0f, 7.0f);
-        xc5 xc5Var2 = this.f54080r;
-        xc5Var2.getClass();
-        xc5Var2.f83341f0 = AbstractC1097nl.m16645M(2.0f);
-        xc5 xc5Var3 = this.f54080r;
-        xc5Var3.getClass();
-        xc5Var3.f83338e0 = 0.0f;
-        hz8 hz8Var = new hz8(R.raw.fire_on, AbstractC1097nl.m16645M(34.0f), AbstractC1097nl.m16645M(34.0f));
-        hz8Var.start();
-        xc5Var3.m30434m(hz8Var);
-        this.f54080r.m30444w();
-        d97.m5112e1().edit().putInt("viewoncehint", d97.m5112e1().getInt("viewoncehint", 0) + 1).commit();
+    public final void m21248m() {
+        this.f55951r.m10599r(true);
+        String m31732M0 = x96.m31732M0(this.f55883N ? 2131742959 : 2131746827, null);
+        hf5 hf5Var = this.f55951r;
+        hf5Var.f26832h = hf5.m10580a(m31732M0, hf5Var.getTextPaint());
+        this.f55951r.m10603v(m31732M0);
+        this.f55951r.m10596o(12.0f, 7.0f, 11.0f, 7.0f);
+        hf5 hf5Var2 = this.f55951r;
+        hf5Var2.getClass();
+        hf5Var2.f26835i0 = AbstractC0361gm.m8796M(2.0f);
+        hf5 hf5Var3 = this.f55951r;
+        hf5Var3.getClass();
+        hf5Var3.f26833h0 = 0.0f;
+        hf5Var3.m10594m();
+        this.f55951r.m10606y();
+        ra7.m25522g1().edit().putInt("viewoncehint", ra7.m25522g1().getInt("viewoncehint", 0) + 1).commit();
     }
 
     /* renamed from: n */
-    public final void m20221n(boolean z, boolean z2) {
-        lv9 lv9Var = this.f54079q1;
-        AbstractC1097nl.m16800r(lv9Var);
-        if (z && this.f54006K) {
-            AbstractC1097nl.m16744f3(lv9Var, 3000L);
+    public final void m21249n(boolean z, boolean z2) {
+        kw9 kw9Var = this.f55958t1;
+        AbstractC0361gm.m8955r(kw9Var);
+        if (z && this.f55883N) {
+            AbstractC0361gm.m8914i3(kw9Var, 3000L);
         }
         if (z) {
-            this.f53998G.setVisibility(0);
+            this.f55875J.setVisibility(0);
         }
-        this.f53998G.setEnabled(z);
-        this.f54063j0 = z;
-        m20219l(z, z2);
+        this.f55875J.setEnabled(z);
+        this.f55940m0 = z;
+        m21247l(z, z2);
         if (!z2) {
-            this.f53998G.setAlpha(z ? 1.0f : 0.0f);
-            this.f54036Z.setAlpha(z ? 1.0f : 0.0f);
-            this.f54022S.setAlpha(z ? 1.0f : 0.0f);
-            this.f54053f.setAlpha(z ? 1.0f : 0.0f);
+            this.f55875J.setAlpha(z ? 1.0f : 0.0f);
+            this.f55916c0.setAlpha(z ? 1.0f : 0.0f);
+            this.f55899V.setAlpha(z ? 1.0f : 0.0f);
+            this.f55924f.setAlpha(z ? 1.0f : 0.0f);
             if (z) {
                 return;
             }
-            this.f53998G.setVisibility(8);
-            this.f54036Z.scrollTo(0, 0);
+            this.f55875J.setVisibility(8);
+            this.f55916c0.scrollTo(0, 0);
             return;
         }
         ArrayList arrayList = new ArrayList();
-        w20 w20Var = this.f53998G;
+        v30 v30Var = this.f55875J;
         Property property = View.ALPHA;
         byte b = 1;
-        arrayList.add(ObjectAnimator.ofFloat(w20Var, (Property<w20, Float>) property, z ? 1.0f : 0.0f));
-        tv9 tv9Var = this.f54024T;
-        arrayList.add(ObjectAnimator.ofFloat(tv9Var, tv9Var.f71624n, z ? 1.0f : 0.0f));
-        arrayList.add(ObjectAnimator.ofFloat(this.f54036Z, (Property<ca8, Float>) property, z ? 1.0f : 0.0f));
-        arrayList.add(ObjectAnimator.ofFloat(this.f54022S, (Property<View, Float>) property, z ? 1.0f : 0.0f));
-        arrayList.add(ObjectAnimator.ofFloat(this.f54053f, (Property<View, Float>) property, z ? 1.0f : 0.0f));
+        arrayList.add(ObjectAnimator.ofFloat(v30Var, (Property<v30, Float>) property, z ? 1.0f : 0.0f));
+        sw9 sw9Var = this.f55901W;
+        arrayList.add(ObjectAnimator.ofFloat(sw9Var, sw9Var.f70605n, z ? 1.0f : 0.0f));
+        arrayList.add(ObjectAnimator.ofFloat(this.f55916c0, (Property<ub8, Float>) property, z ? 1.0f : 0.0f));
+        arrayList.add(ObjectAnimator.ofFloat(this.f55899V, (Property<View, Float>) property, z ? 1.0f : 0.0f));
+        arrayList.add(ObjectAnimator.ofFloat(this.f55924f, (Property<View, Float>) property, z ? 1.0f : 0.0f));
         AnimatorSet animatorSet = new AnimatorSet();
-        this.f54000H = animatorSet;
+        this.f55877K = animatorSet;
         animatorSet.playTogether(arrayList);
         if (!z) {
-            this.f54000H.addListener(new qv9(this, b));
+            this.f55877K.addListener(new pw9(this, b));
         }
-        this.f54000H.setDuration(200L);
-        this.f54000H.start();
+        this.f55877K.setDuration(200L);
+        this.f55877K.start();
     }
 
     /* renamed from: o */
-    public final void m20222o(float f) {
-        ImageReceiver imageReceiver = this.f54058h;
-        int width = ((int) ((imageReceiver.f49882N0 * f) - this.f54050e.getWidth())) / 2;
-        int height = ((int) ((imageReceiver.f49884O0 * f) - this.f54050e.getHeight())) / 2;
+    public final void m21250o(float f) {
+        ImageReceiver imageReceiver = this.f55929h;
+        int width = ((int) ((imageReceiver.f51752Q0 * f) - this.f55921e.getWidth())) / 2;
+        int height = ((int) ((imageReceiver.f51754R0 * f) - this.f55921e.getHeight())) / 2;
         if (width > 0) {
-            this.f54027U0 = -width;
-            this.f54029V0 = width;
+            this.f55904X0 = -width;
+            this.f55906Y0 = width;
         } else {
-            this.f54029V0 = 0.0f;
-            this.f54027U0 = 0.0f;
+            this.f55906Y0 = 0.0f;
+            this.f55904X0 = 0.0f;
         }
         if (height > 0) {
-            this.f54031W0 = -height;
-            this.f54033X0 = height;
+            this.f55908Z0 = -height;
+            this.f55911a1 = height;
         } else {
-            this.f54033X0 = 0.0f;
-            this.f54031W0 = 0.0f;
+            this.f55911a1 = 0.0f;
+            this.f55908Z0 = 0.0f;
         }
     }
 
@@ -1689,29 +1683,29 @@ public class SecretMediaViewer implements vk7, GestureDetector.OnGestureListener
         Code decompiled incorrectly, please refer to instructions dump.
     */
     public final boolean onDoubleTap(MotionEvent motionEvent) {
-        float f = this.f54095x0;
-        if ((f == 1.0f && (this.f54093w0 != 0.0f || this.f54090v0 != 0.0f)) || this.f54003I0 != 0 || this.f54067l0 != 0) {
+        float f = this.f55864A0;
+        if ((f == 1.0f && (this.f55972z0 != 0.0f || this.f55970y0 != 0.0f)) || this.f55880L0 != 0 || this.f55945o0 != 0) {
             return false;
         }
         if (f == 1.0f) {
-            float m26563w = ug9.m26563w(3.0f, this.f54095x0, (motionEvent.getX() - (this.f54050e.getWidth() / 2)) - this.f54090v0, motionEvent.getX() - (this.f54050e.getWidth() / 2));
-            float m26563w2 = ug9.m26563w(3.0f, this.f54095x0, (motionEvent.getY() - (this.f54050e.getHeight() / 2)) - this.f54093w0, motionEvent.getY() - (this.f54050e.getHeight() / 2));
-            m20222o(3.0f);
-            float f2 = this.f54027U0;
-            if (m26563w >= f2) {
-                f2 = this.f54029V0;
+            float m15379x = lbb.m15379x(3.0f, this.f55864A0, (motionEvent.getX() - (this.f55921e.getWidth() / 2)) - this.f55970y0, motionEvent.getX() - (this.f55921e.getWidth() / 2));
+            float m15379x2 = lbb.m15379x(3.0f, this.f55864A0, (motionEvent.getY() - (this.f55921e.getHeight() / 2)) - this.f55972z0, motionEvent.getY() - (this.f55921e.getHeight() / 2));
+            m21250o(3.0f);
+            float f2 = this.f55904X0;
+            if (m15379x >= f2) {
+                f2 = this.f55906Y0;
             }
-            m26563w = f2;
-            float f3 = this.f54031W0;
-            if (m26563w2 >= f3) {
-                f3 = this.f54033X0;
+            m15379x = f2;
+            float f3 = this.f55908Z0;
+            if (m15379x2 >= f3) {
+                f3 = this.f55911a1;
             }
-            m26563w2 = f3;
-            m20210a(3.0f, m26563w, m26563w2, true);
+            m15379x2 = f3;
+            m21238a(3.0f, m15379x, m15379x2, true);
         } else {
-            m20210a(1.0f, 0.0f, 0.0f, true);
+            m21238a(1.0f, 0.0f, 0.0f, true);
         }
-        this.f54040a1 = true;
+        this.f55920d1 = true;
         return true;
     }
 
@@ -1727,12 +1721,12 @@ public class SecretMediaViewer implements vk7, GestureDetector.OnGestureListener
 
     @Override // android.view.GestureDetector.OnGestureListener
     public final boolean onFling(MotionEvent motionEvent, MotionEvent motionEvent2, float f, float f2) {
-        if (this.f54095x0 == 1.0f) {
+        if (this.f55864A0 == 1.0f) {
             return false;
         }
-        this.f54055f1.m23838a();
-        this.f54055f1.m23840c(Math.round(this.f54090v0), Math.round(this.f54093w0), Math.round(f), Math.round(f2), (int) this.f54027U0, (int) this.f54029V0, (int) this.f54031W0, (int) this.f54033X0);
-        this.f54050e.postInvalidate();
+        this.f55933i1.m28221a();
+        this.f55933i1.m28223c(Math.round(this.f55970y0), Math.round(this.f55972z0), Math.round(f), Math.round(f2), (int) this.f55904X0, (int) this.f55906Y0, (int) this.f55908Z0, (int) this.f55911a1);
+        this.f55921e.postInvalidate();
         return false;
     }
 
@@ -1743,19 +1737,19 @@ public class SecretMediaViewer implements vk7, GestureDetector.OnGestureListener
 
     @Override // android.view.GestureDetector.OnDoubleTapListener
     public final boolean onSingleTapConfirmed(MotionEvent motionEvent) {
-        if (this.f54052e1) {
+        if (this.f55931h1) {
             return false;
         }
-        if (this.f53994E == null || !this.f54063j0 || motionEvent.getX() < this.f54026U.getX() || motionEvent.getY() < this.f54026U.getY() || motionEvent.getX() > this.f54026U.getX() + this.f54026U.getMeasuredWidth() || motionEvent.getX() > this.f54026U.getX() + this.f54026U.getMeasuredWidth()) {
-            m20221n(!this.f54063j0, true);
+        if (this.f55871H == null || !this.f55940m0 || motionEvent.getX() < this.f55903X.getX() || motionEvent.getY() < this.f55903X.getY() || motionEvent.getX() > this.f55903X.getX() + this.f55903X.getMeasuredWidth() || motionEvent.getX() > this.f55903X.getX() + this.f55903X.getMeasuredWidth()) {
+            m21249n(!this.f55940m0, true);
             return true;
         }
-        this.f53994E.mo17416t0(!r5.f48583d.mo14008s());
-        if (this.f53994E.f48583d.mo14008s()) {
-            m20221n(true, true);
+        this.f55871H.mo16273t0(!r5.f67834d.mo3665s());
+        if (this.f55871H.f67834d.mo3665s()) {
+            m21249n(true, true);
             return true;
         }
-        m20219l(true, true);
+        m21247l(true, true);
         return true;
     }
 
@@ -1766,23 +1760,23 @@ public class SecretMediaViewer implements vk7, GestureDetector.OnGestureListener
 
     public void setAnimationValue(float f) {
         this.animationValue = f;
-        this.f54050e.invalidate();
+        this.f55921e.invalidate();
     }
 
     public void setVideoCrossfadeAlpha(float f) {
-        this.f54048d0 = f;
-        this.f54050e.invalidate();
+        this.f55927g0 = f;
+        this.f55921e.invalidate();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public class PhotoBackgroundDrawable extends ColorDrawable {
 
         /* renamed from: a */
-        public vb9 f54099a;
+        public qk9 f55973a;
 
         /* renamed from: b */
-        public int f54100b;
+        public int f55974b;
 
         public PhotoBackgroundDrawable() {
             super(-16777216);
@@ -1790,38 +1784,38 @@ public class SecretMediaViewer implements vk7, GestureDetector.OnGestureListener
 
         @Override // android.graphics.drawable.ColorDrawable, android.graphics.drawable.Drawable
         public final void draw(Canvas canvas) {
-            vb9 vb9Var;
+            qk9 qk9Var;
             super.draw(canvas);
             if (getAlpha() != 0) {
-                if (this.f54100b != 2 || (vb9Var = this.f54099a) == null) {
+                if (this.f55974b != 2 || (qk9Var = this.f55973a) == null) {
                     invalidateSelf();
                 } else {
-                    vb9Var.run();
-                    this.f54099a = null;
+                    qk9Var.run();
+                    this.f55973a = null;
                 }
-                this.f54100b++;
+                this.f55974b++;
             }
         }
 
         @Override // android.graphics.drawable.ColorDrawable, android.graphics.drawable.Drawable
         public void setAlpha(int i) {
             SecretMediaViewer secretMediaViewer = SecretMediaViewer.this;
-            ky5 ky5Var = secretMediaViewer.f54066k1;
-            if (ky5Var != null) {
-                ky5Var.m14509b(secretMediaViewer.f54061i0 && i == 255);
+            u06 u06Var = secretMediaViewer.f55944n1;
+            if (u06Var != null) {
+                u06Var.m28408b(secretMediaViewer.f55938l0 && i == 255);
             }
             super.setAlpha(i);
         }
 
         @Override // android.graphics.drawable.Drawable
         public final void setBounds(Rect rect) {
-            rect.bottom += AbstractC1097nl.f46113n;
+            rect.bottom += AbstractC0361gm.f23074n;
             super.setBounds(rect);
         }
 
         @Override // android.graphics.drawable.Drawable
         public final void setBounds(int i, int i2, int i3, int i4) {
-            super.setBounds(i, i2, i3, i4 + AbstractC1097nl.f46113n);
+            super.setBounds(i, i2, i3, i4 + AbstractC0361gm.f23074n);
         }
     }
 

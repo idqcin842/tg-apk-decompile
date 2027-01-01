@@ -1,209 +1,182 @@
 .class public final Lemb;
-.super Landroid/animation/AnimatorListenerAdapter;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lorg/telegram/tgnet/TLObject;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+
+# static fields
+.field public static final synthetic a:I
 
 
 # instance fields
-.field public final synthetic a:Z
+.field public date:I
 
-.field public final synthetic b:Z
+.field private flags:I
 
-.field public final synthetic c:I
+.field public peer:Lu6c;
 
-.field public final synthetic d:Z
+.field public requested_by:J
 
-.field public final synthetic e:Lwmb;
-
-
-# direct methods
-.method public constructor <init>(Lwmb;ZIIZ)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Lemb;->e:Lwmb;
-
-    .line 2
-    .line 3
-    iput-boolean p2, p0, Lemb;->a:Z
-
-    .line 4
-    .line 5
-    iput-boolean p3, p0, Lemb;->b:Z
-
-    .line 6
-    .line 7
-    iput p4, p0, Lemb;->c:I
-
-    .line 8
-    .line 9
-    iput-boolean p5, p0, Lemb;->d:Z
-
-    .line 10
-    .line 11
-    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
-
-    .line 12
-    .line 13
-    .line 14
-    return-void
-.end method
+.field public visible:Z
 
 
 # virtual methods
-.method public final onAnimationEnd(Landroid/animation/Animator;)V
-    .locals 7
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    const/4 p1, 0x0
+    const-string p0, "communityPeerRequest"
 
     .line 2
-    iget-object v0, p0, Lemb;->e:Lwmb;
+    .line 3
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 2
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 2
     .line 3
     .line 4
-    iput-object p1, v0, Lwmb;->t1:Landroid/animation/AnimatorSet;
+    move-result v0
 
     .line 5
-    .line 6
-    iget-object p1, v0, Lwmb;->N0:[Landroid/widget/FrameLayout;
+    iput v0, p0, Lemb;->flags:I
 
+    .line 6
     .line 7
+    const/4 v1, 0x1
+
     .line 8
-    iget v1, p0, Lemb;->c:I
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 9
     .line 10
-    const/4 v2, 0x4
-
     .line 11
-    iget-boolean v3, p0, Lemb;->b:Z
+    move-result v0
 
     .line 12
+    iput-boolean v0, p0, Lemb;->visible:Z
+
     .line 13
-    iget-boolean v4, p0, Lemb;->a:Z
-
     .line 14
-    .line 15
-    if-eqz v4, :cond_0
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
+    .line 15
     .line 16
     .line 17
-    aget-object v4, p1, v3
+    move-result v0
 
     .line 18
-    .line 19
-    invoke-virtual {v4}, Landroid/view/View;->getVisibility()I
+    invoke-static {p1, v0, p2}, Lu6c;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lu6c;
 
+    .line 19
     .line 20
     .line 21
+    move-result-object v0
+
     .line 22
-    move-result v4
+    iput-object v0, p0, Lemb;->peer:Lu6c;
 
     .line 23
-    if-nez v4, :cond_1
-
     .line 24
-    .line 25
-    aget-object v4, p1, v3
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
 
+    .line 25
     .line 26
     .line 27
-    const/high16 v5, 0x3f800000    # 1.0f
+    move-result-wide v0
 
     .line 28
-    .line 29
-    invoke-virtual {v4, v5}, Landroid/view/View;->setAlpha(F)V
+    iput-wide v0, p0, Lemb;->requested_by:J
 
+    .line 29
     .line 30
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
     .line 31
     .line 32
-    aget-object v4, p1, v3
-
     .line 33
+    move-result p1
+
     .line 34
-    invoke-virtual {v4, v2}, Landroid/view/View;->setVisibility(I)V
+    iput p1, p0, Lemb;->date:I
 
     .line 35
     .line 36
-    .line 37
-    goto :goto_0
-
-    .line 38
-    :cond_0
-    aget-object v4, p1, v1
-
-    .line 39
-    .line 40
-    invoke-virtual {v4, v2}, Landroid/view/View;->setVisibility(I)V
-
-    .line 41
-    .line 42
-    .line 43
-    :cond_1
-    :goto_0
-    iget-byte v4, v0, Lwmb;->b:B
-
-    .line 44
-    .line 45
-    const/4 v5, 0x2
-
-    .line 46
-    const/4 v6, 0x1
-
-    .line 47
-    if-eq v4, v6, :cond_3
-
-    .line 48
-    .line 49
-    if-eq v4, v5, :cond_3
-
-    .line 50
-    .line 51
-    if-ne v1, v6, :cond_2
-
-    .line 52
-    .line 53
-    aget-object p0, p1, v3
-
-    .line 54
-    .line 55
-    const/4 p1, 0x0
-
-    .line 56
-    invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
-
-    .line 57
-    .line 58
-    .line 59
-    :cond_2
     return-void
+.end method
 
-    .line 60
-    :cond_3
-    iget-object p1, v0, Lwmb;->L0:[Lwrc;
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 3
 
-    .line 61
-    .line 62
-    iget-boolean p0, p0, Lemb;->d:Z
+    .line 1
+    const v0, 0x7beafa85
 
-    .line 63
-    .line 64
-    if-eqz p0, :cond_4
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
-    .line 65
-    .line 66
-    const/4 v5, 0x0
+    .line 5
+    .line 6
+    .line 7
+    iget v0, p0, Lemb;->flags:I
 
-    .line 67
-    :cond_4
-    aget-object p0, p1, v5
+    .line 8
+    .line 9
+    const/4 v1, 0x1
 
-    .line 68
-    .line 69
-    invoke-virtual {p0, v2}, Landroid/view/View;->setVisibility(I)V
+    .line 10
+    iget-boolean v2, p0, Lemb;->visible:Z
 
-    .line 70
-    .line 71
-    .line 72
+    .line 11
+    .line 12
+    invoke-static {v0, v1, v2}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
+
+    .line 16
+    iput v0, p0, Lemb;->flags:I
+
+    .line 17
+    .line 18
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 19
+    .line 20
+    .line 21
+    iget-object v0, p0, Lemb;->peer:Lu6c;
+
+    .line 22
+    .line 23
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 24
+    .line 25
+    .line 26
+    iget-wide v0, p0, Lemb;->requested_by:J
+
+    .line 27
+    .line 28
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
+
+    .line 29
+    .line 30
+    .line 31
+    iget p0, p0, Lemb;->date:I
+
+    .line 32
+    .line 33
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 34
+    .line 35
+    .line 36
     return-void
 .end method

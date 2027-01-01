@@ -1,93 +1,56 @@
 package p000;
 
-import android.app.Dialog;
-import android.graphics.Typeface;
-import android.os.Bundle;
-import android.view.KeyEvent;
-import android.view.ViewGroup;
-import android.view.Window;
-import android.view.WindowManager;
-import android.widget.FrameLayout;
-import java.util.WeakHashMap;
-import org.telegram.messenger.web.R;
-import org.telegram.p006ui.LaunchActivity;
-import org.telegram.tgnet.TLObject;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.view.MotionEvent;
+import org.telegram.p006ui.ActionBar.ActionBarPopupWindow$ActionBarPopupWindowLayout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class xw7 extends Dialog {
+public final class xw7 extends ActionBarPopupWindow$ActionBarPopupWindowLayout {
 
-    /* renamed from: a */
-    public final FrameLayout f85014a;
+    /* renamed from: a0 */
+    public float f87734a0;
 
-    /* renamed from: b */
-    public final ww7 f85015b;
+    /* renamed from: b0 */
+    public float f87735b0;
 
-    public xw7(LaunchActivity launchActivity) {
-        super(launchActivity, R.style.TransparentDialog);
-        AbstractC1097nl.m16680T(getWindow());
-        FrameLayout frameLayout = new FrameLayout(launchActivity);
-        this.f85014a = frameLayout;
-        ct7 ct7Var = new ct7((byte) 8);
-        WeakHashMap weakHashMap = mdc.f42107a;
-        edc.m6454i(frameLayout, ct7Var);
-        ww7 ww7Var = new ww7(this, launchActivity);
-        this.f85015b = ww7Var;
-        frameLayout.addView(ww7Var, ame.m1238e(-1, -1, zk7.f90513C1));
+    /* renamed from: c0 */
+    public final i21 f87736c0;
+
+    /* renamed from: d0 */
+    public boolean f87737d0;
+
+    public xw7(yw7 yw7Var, Context context) {
+        super(context, yw7Var.f91366m1);
+        this.f87736c0 = new i21(this);
+        this.f87737d0 = true;
     }
 
-    @Override // android.app.Dialog, android.content.DialogInterface
-    public final void dismiss() {
-        LaunchActivity launchActivity;
-        if (!this.f85015b.m28645i() || (launchActivity = LaunchActivity.f52611F1) == null) {
-            return;
+    @Override // org.telegram.p006ui.ActionBar.ActionBarPopupWindow$ActionBarPopupWindowLayout, android.view.ViewGroup, android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        float m11357a = this.f87736c0.m11357a(0.05f);
+        if (m11357a < 1.0f) {
+            canvas.save();
+            canvas.scale(m11357a, m11357a, this.f87734a0, this.f87735b0);
         }
-        launchActivity.moveTaskToBack(true);
+        super.dispatchDraw(canvas);
+        if (m11357a < 1.0f) {
+            canvas.restore();
+        }
     }
 
-    @Override // android.app.Dialog, android.view.Window.Callback
-    public final boolean dispatchKeyEvent(KeyEvent keyEvent) {
-        LaunchActivity launchActivity;
-        if (keyEvent.getKeyCode() != 4 || keyEvent.getRepeatCount() != 0) {
-            return super.dispatchKeyEvent(keyEvent);
+    @Override // android.view.ViewGroup, android.view.View
+    public final boolean dispatchTouchEvent(MotionEvent motionEvent) {
+        int action = motionEvent.getAction();
+        i21 i21Var = this.f87736c0;
+        if (action == 0) {
+            this.f87734a0 = motionEvent.getX();
+            this.f87735b0 = motionEvent.getY();
+            i21Var.m11359c(this.f87737d0);
+        } else if (motionEvent.getAction() == 1 || motionEvent.getAction() == 3) {
+            i21Var.m11359c(false);
         }
-        if (this.f85015b.m28645i() && (launchActivity = LaunchActivity.f52611F1) != null) {
-            launchActivity.moveTaskToBack(true);
-        }
-        return true;
-    }
-
-    @Override // android.app.Dialog
-    public final void onBackPressed() {
-        LaunchActivity launchActivity;
-        if (!this.f85015b.m28645i() || (launchActivity = LaunchActivity.f52611F1) == null) {
-            return;
-        }
-        launchActivity.moveTaskToBack(true);
-    }
-
-    @Override // android.app.Dialog
-    public final void onCreate(Bundle bundle) {
-        super.onCreate(bundle);
-        Window window = getWindow();
-        window.setWindowAnimations(R.style.DialogNoAnimation);
-        ViewGroup.LayoutParams layoutParams = new ViewGroup.LayoutParams(-1, -1);
-        FrameLayout frameLayout = this.f85014a;
-        setContentView(frameLayout, layoutParams);
-        WindowManager.LayoutParams attributes = window.getAttributes();
-        attributes.width = -1;
-        attributes.height = -1;
-        attributes.gravity = zk7.f90513C1;
-        attributes.dimAmount = 0.0f;
-        int i = attributes.flags & (-3);
-        attributes.flags = i;
-        attributes.softInputMode = 16;
-        boolean z = cy0.f10488a;
-        attributes.flags = i | TLObject.FLAG_13;
-        Typeface typeface = AbstractC1097nl.f46087a;
-        attributes.flags = i | (-2013190784);
-        window.setAttributes(attributes);
-        frameLayout.setSystemUiVisibility(256);
-        AbstractC1097nl.m16769k3(this, false);
+        return super.dispatchTouchEvent(motionEvent);
     }
 }

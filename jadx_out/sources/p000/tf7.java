@@ -1,75 +1,46 @@
 package p000;
 
-import java.util.Arrays;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class tf7 {
+public final class tf7 implements od7 {
 
     /* renamed from: a */
-    public final short f70133a;
+    public final int f72159a;
 
-    /* renamed from: b */
-    public boolean f70134b;
-
-    /* renamed from: c */
-    public boolean f70135c;
-
-    /* renamed from: d */
-    public byte[] f70136d;
-
-    /* renamed from: e */
-    public int f70137e;
-
-    /* JADX WARN: Multi-variable type inference failed */
     public tf7(int i) {
-        this.f70133a = i;
-        byte[] bArr = new byte[zk7.f90590N1];
-        this.f70136d = bArr;
-        bArr[2] = 1;
+        fhh.m7045e("Unsupported orientation", i == 0 || i == 90 || i == 180 || i == 270);
+        this.f72159a = i;
     }
 
+    @Override // p000.od7
     /* renamed from: a */
-    public final void m25700a(int i, int i2, byte[] bArr) {
-        if (this.f70134b) {
-            int i3 = i2 - i;
-            byte[] bArr2 = this.f70136d;
-            int length = bArr2.length;
-            int i4 = this.f70137e + i3;
-            if (length < i4) {
-                bArr2 = Arrays.copyOf(bArr2, i4 << 1);
-                this.f70136d = bArr2;
-            }
-            System.arraycopy(bArr, i, bArr2, this.f70137e, i3);
-            this.f70137e += i3;
-        }
+    public final nl4 mo4792a() {
+        return null;
     }
 
-    /* renamed from: b */
-    public final boolean m25701b(int i) {
-        if (!this.f70134b) {
-            return false;
-        }
-        this.f70137e -= i;
-        this.f70134b = false;
-        this.f70135c = true;
-        return true;
-    }
-
+    @Override // p000.od7
     /* renamed from: c */
-    public final void m25702c() {
-        this.f70134b = false;
-        this.f70135c = false;
+    public final byte[] mo4794c() {
+        return null;
     }
 
-    /* renamed from: d */
-    public final void m25703d(int i) {
-        yqe.m31874p(!this.f70134b);
-        boolean z = i == this.f70133a;
-        this.f70134b = z;
-        if (z) {
-            this.f70137e = 3;
-            this.f70135c = false;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        return (obj instanceof tf7) && this.f72159a == ((tf7) obj).f72159a;
+    }
+
+    public final int hashCode() {
+        return 527 + this.f72159a;
+    }
+
+    public final String toString() {
+        return "Orientation= " + this.f72159a;
+    }
+
+    @Override // p000.od7
+    /* renamed from: b */
+    public final void mo4793b(er6 er6Var) {
     }
 }

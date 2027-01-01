@@ -1,6 +1,6 @@
 .class public final Lorg/telegram/messenger/voip/CallAudioDevice;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -79,7 +79,7 @@
     .line 8
     :cond_0
     :try_start_0
-    sget-boolean v2, Lgba;->U:Z
+    sget-boolean v2, Lgca;->T:Z
 
     .line 9
     .line 10
@@ -209,15 +209,15 @@
     move-result-object v2
 
     .line 69
-    new-instance v3, Luj0;
+    new-instance v3, Ltk0;
 
     .line 70
     .line 71
-    const/16 v4, 0xf
+    const/16 v4, 0x11
 
     .line 72
     .line 73
-    invoke-direct {v3, v4}, Luj0;-><init>(B)V
+    invoke-direct {v3, v4}, Ltk0;-><init>(B)V
 
     .line 74
     .line 75
@@ -329,7 +329,7 @@
     move-exception p0
 
     .line 129
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 130
     .line 131
@@ -341,7 +341,7 @@
     .locals 3
 
     .line 1
-    invoke-static {}, Ld97;->e1()Landroid/content/SharedPreferences;
+    invoke-static {}, Lra7;->g1()Landroid/content/SharedPreferences;
 
     .line 2
     .line 3
@@ -453,7 +453,7 @@
 
     .line 30
     :cond_1
-    sget-boolean v0, Lcy0;->a:Z
+    sget-boolean v0, Luy0;->a:Z
 
     .line 31
     .line 32
@@ -469,7 +469,7 @@
 
     .line 37
     .line 38
-    invoke-static {v0, p0, v2}, Lbi8;->n(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, p0, v2}, Ltj8;->o(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 39
     .line 40
@@ -498,7 +498,7 @@
     move-result-object p0
 
     .line 53
-    invoke-static {p0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 54
     .line 55
@@ -543,7 +543,7 @@
 
     .line 12
     :cond_0
-    invoke-static {p0}, Ld97;->s1(I)Ld97;
+    invoke-static {p0}, Lra7;->w1(I)Lra7;
 
     .line 13
     .line 14
@@ -551,34 +551,38 @@
     move-result-object p0
 
     .line 16
-    iget-object p0, p0, Ld97;->n4:Lqr;
+    iget-object p0, p0, Lra7;->r4:Lks;
 
     .line 17
     .line 18
-    iget-object p0, p0, Lqr;->J:Lvp2;
+    iget-object p0, p0, Lks;->N:Lyp2;
 
     .line 19
     .line 20
-    iget-object p0, p0, Lvp2;->f:Ljava/lang/String;
+    iget-object p0, p0, Lyp2;->g:Ljava/lang/Object;
 
     .line 21
     .line 22
-    invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+    check-cast p0, Ljava/lang/String;
 
     .line 23
     .line 24
+    invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
     .line 25
+    .line 26
+    .line 27
     move-result v0
 
-    .line 26
-    if-eqz v0, :cond_1
-
-    .line 27
     .line 28
-    const-string p0, "java"
+    if-eqz v0, :cond_1
 
     .line 29
     .line 30
+    const-string p0, "java"
+
+    .line 31
+    .line 32
     :cond_1
     return-object p0
 .end method
@@ -716,7 +720,7 @@
     .locals 3
 
     .line 1
-    invoke-static {}, Ld97;->e1()Landroid/content/SharedPreferences;
+    invoke-static {}, Lra7;->g1()Landroid/content/SharedPreferences;
 
     .line 2
     .line 3

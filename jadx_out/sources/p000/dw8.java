@@ -1,60 +1,33 @@
 package p000;
 
-import android.graphics.Bitmap;
-import android.graphics.Rect;
+import android.view.View;
+import org.telegram.p006ui.ProxyListActivity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class dw8 {
+public final /* synthetic */ class dw8 implements e59, InterfaceC1090ne {
 
     /* renamed from: a */
-    public Bitmap f13790a;
+    public final /* synthetic */ ProxyListActivity f13557a;
 
-    /* renamed from: b */
-    public int f13791b;
+    public /* synthetic */ dw8(ProxyListActivity proxyListActivity) {
+        this.f13557a = proxyListActivity;
+    }
 
-    /* renamed from: c */
-    public final Rect f13792c = new Rect();
-
-    /* renamed from: d */
-    public int f13793d;
-
-    /* renamed from: e */
-    public int f13794e;
-
+    @Override // p000.e59
     /* renamed from: f */
-    public float f13795f;
+    public final boolean mo152f(int i, View view) {
+        ProxyListActivity proxyListActivity = this.f13557a;
+        if (i < proxyListActivity.f55846n || i >= proxyListActivity.f55847r) {
+            return false;
+        }
+        proxyListActivity.f55839a.m5759b0(i);
+        return true;
+    }
 
-    /* renamed from: g */
-    public boolean[] f13796g;
-
-    /* renamed from: h */
-    public float[] f13797h;
-
-    /* renamed from: i */
-    public int f13798i;
-
-    /* renamed from: j */
-    public int f13799j;
-
-    /* renamed from: k */
-    public int f13800k;
-
-    /* renamed from: l */
-    public int f13801l;
-
-    /* renamed from: m */
-    public float[] f13802m;
-
-    /* renamed from: n */
-    public float[] f13803n;
-
-    /* renamed from: o */
-    public float[] f13804o;
-
-    /* renamed from: p */
-    public boolean[] f13805p;
-
-    /* renamed from: q */
-    public int[] f13806q;
+    @Override // p000.InterfaceC1090ne
+    /* renamed from: u */
+    public final void mo188u(DialogC1643ve dialogC1643ve, int i) {
+        this.f13557a.m21227n0();
+    }
 }

@@ -1,29 +1,25 @@
 package p000;
 
-import android.view.View;
-import org.telegram.p006ui.Components.ChatActivityEnterView;
+import android.view.ViewTreeObserver;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class cu1 implements x39 {
+public final class cu1 implements ViewTreeObserver.OnDrawListener {
 
     /* renamed from: a */
-    public final /* synthetic */ ChatActivityEnterView f10109a;
+    public final /* synthetic */ tia f9913a;
 
-    public /* synthetic */ cu1(ChatActivityEnterView chatActivityEnterView) {
-        this.f10109a = chatActivityEnterView;
+    /* renamed from: b */
+    public final /* synthetic */ o6a f9914b;
+
+    public cu1(tia tiaVar, o6a o6aVar) {
+        this.f9913a = tiaVar;
+        this.f9914b = o6aVar;
     }
 
-    @Override // p000.x39
-    /* renamed from: h */
-    public final boolean mo103h(int i, View view) {
-        if (!(view instanceof am0)) {
-            return false;
-        }
-        String str = ((am0) view).getCommand() + " ";
-        ChatActivityEnterView chatActivityEnterView = this.f10109a;
-        chatActivityEnterView.setFieldText(str);
-        chatActivityEnterView.f51238n0.m31720c();
-        return true;
+    @Override // android.view.ViewTreeObserver.OnDrawListener
+    public final void onDraw() {
+        tia tiaVar = this.f9913a;
+        tiaVar.post(new cm1(this, tiaVar, this.f9914b, (byte) 6));
     }
 }

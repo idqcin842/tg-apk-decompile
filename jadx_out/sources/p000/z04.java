@@ -1,34 +1,37 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.util.ArrayList;
+import org.telegram.tgnet.TLRPC;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class z04 {
+public class z04 {
 
     /* renamed from: a */
-    public final char f88641a;
+    public final ArrayList f91738a = new ArrayList();
 
     /* renamed from: b */
-    public final String f88642b;
+    public final jg6 f91739b = new jg6();
 
     /* renamed from: c */
-    public final byte f88643c;
+    public final jg6 f91740c = new jg6();
 
-    /* renamed from: d */
-    public final int f88644d;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public z04(String str, int i, int i2) {
-        this.f88642b = str;
-        this.f88641a = i;
-        this.f88643c = i2;
-        this.f88644d = -1;
-    }
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public z04(int i, int i2, int i3, String str) {
-        this.f88642b = str;
-        this.f88641a = i;
-        this.f88643c = i2;
-        this.f88644d = i3;
+    /* renamed from: a */
+    public final void m33369a(kob kobVar, TLRPC.TL_message tL_message, h27 h27Var) {
+        long m9631E0 = h27.m9631E0(tL_message);
+        this.f91738a.add(kobVar);
+        jg6 jg6Var = this.f91739b;
+        j1d j1dVar = (j1d) jg6Var.m13134f(m9631E0);
+        if (j1dVar == null) {
+            j1dVar = new j1d();
+            jg6Var.m13139k(m9631E0, j1dVar);
+        }
+        j1dVar.messages.add(tL_message);
+        jg6 jg6Var2 = this.f91740c;
+        ArrayList arrayList = (ArrayList) jg6Var2.m13134f(m9631E0);
+        if (arrayList == null) {
+            arrayList = fk6.m7178r(jg6Var2, m9631E0);
+        }
+        arrayList.add(h27Var);
     }
 }

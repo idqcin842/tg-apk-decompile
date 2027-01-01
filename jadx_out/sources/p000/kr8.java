@@ -1,60 +1,130 @@
 package p000;
 
 import java.util.ArrayList;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.p006ui.ProfileActivity;
-import org.telegram.tgnet.p005tl.TL_stars;
+import java.util.HashSet;
+import org.telegram.messenger.Utilities;
+import p003j$.time.LocalDate;
+import p003j$.time.Period;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class kr8 implements v8c {
+public final class kr8 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f37603a;
+    public final int f38475a;
 
     /* renamed from: b */
-    public final /* synthetic */ pr8 f37604b;
+    public boolean f38476b;
 
     /* renamed from: c */
-    public final /* synthetic */ TL_stars.SavedStarGift f37605c;
+    public mr8 f38477c;
 
-    public /* synthetic */ kr8(pr8 pr8Var, TL_stars.SavedStarGift savedStarGift, byte b) {
-        this.f37603a = b;
-        this.f37604b = pr8Var;
-        this.f37605c = savedStarGift;
+    /* renamed from: g */
+    public final boolean[] f38481g;
+
+    /* renamed from: i */
+    public boolean f38483i;
+
+    /* renamed from: d */
+    public final ArrayList f38478d = new ArrayList();
+
+    /* renamed from: e */
+    public final ArrayList f38479e = new ArrayList();
+
+    /* renamed from: f */
+    public final ArrayList f38480f = new ArrayList();
+
+    /* renamed from: h */
+    public final ArrayList f38482h = new ArrayList();
+
+    /* renamed from: j */
+    public final ArrayList f38484j = new ArrayList();
+
+    public kr8(int i, int i2) {
+        boolean[] zArr = new boolean[2];
+        this.f38481g = zArr;
+        this.f38475a = i2;
+        if (i2 <= 0) {
+            zArr[0] = true;
+        } else {
+            ArrayList arrayList = new ArrayList();
+            HashSet hashSet = new HashSet();
+            String valueOf = String.valueOf(i2);
+            for (int i3 = 0; i3 < valueOf.length(); i3++) {
+                int charAt = valueOf.charAt(i3) - '0';
+                if (charAt >= 0 && charAt <= 9) {
+                    arrayList.add(Integer.valueOf(charAt));
+                    hashSet.add(Integer.valueOf(charAt));
+                }
+            }
+            ywb ywbVar = new ywb();
+            String[] strArr = nr8.f47967s;
+            ywbVar.short_name = "FestiveFontEmoji";
+            dq6.m5214e0(i).m5342n0(ywbVar, 0, false, false, new m77((Object) this, (Object) hashSet, (Object) arrayList, (byte) 6));
+        }
+        String str = nr8.f47967s[Utilities.f52008b.nextInt(3)];
+        ywb ywbVar2 = new ywb();
+        ywbVar2.short_name = "EmojiAnimations";
+        dq6.m5214e0(i).m5342n0(ywbVar2, 0, false, false, new k25((Object) this, (Object) str, (byte) 26));
     }
 
-    @Override // p000.v8c
+    /* renamed from: c */
+    public static kr8 m14777c(int i, joc jocVar, kr8 kr8Var) {
+        xeb xebVar;
+        if (!rdh.m25977e(2) || !qh0.m24811e(jocVar)) {
+            if (kr8Var == null) {
+                return null;
+            }
+            kr8Var.m14779b(false);
+            return null;
+        }
+        int years = (jocVar == null || (xebVar = jocVar.birthday) == null || (xebVar.flags & 1) == 0) ? 0 : Period.between(LocalDate.m12262of(xebVar.year, xebVar.month, xebVar.day), LocalDate.now()).getYears();
+        if (kr8Var != null) {
+            if (kr8Var.f38475a == years) {
+                return kr8Var;
+            }
+            kr8Var.m14779b(false);
+        }
+        return new kr8(i, years);
+    }
+
     /* renamed from: a */
-    public final void mo82a(Object obj) {
-        byte b = this.f37603a;
-        TL_stars.SavedStarGift savedStarGift = this.f37605c;
-        pr8 pr8Var = this.f37604b;
-        byte b2 = 1;
-        switch (b) {
-            case 0:
-                pr8Var.f57779a.f71334e.m6937b(new kr8(pr8Var, savedStarGift, b2), (String) obj);
-                break;
-            default:
-                TL_stars.TL_starGiftCollection tL_starGiftCollection = (TL_stars.TL_starGiftCollection) obj;
-                kca kcaVar = pr8Var.f57779a;
-                eta etaVar = kcaVar.f71334e;
-                int i = tL_starGiftCollection.collection_id;
-                etaVar.getClass();
-                ArrayList arrayList = new ArrayList();
-                arrayList.add(savedStarGift);
-                etaVar.m6936a(i, arrayList);
-                kcaVar.m26106f(true);
-                yec yecVar = kcaVar.f71337n;
-                int i2 = tL_starGiftCollection.collection_id;
-                yecVar.m31558e(i2, kcaVar.f71334e.m6941f(i2) + 1);
-                AbstractC1227e abstractC1227e = kcaVar.f71330a;
-                if (abstractC1227e instanceof ProfileActivity) {
-                    ((ProfileActivity) abstractC1227e).m20181u3(true);
-                }
-                kcaVar.m26117r();
-                a01.m10b0(abstractC1227e).m32R(savedStarGift.gift.getDocument(), AbstractC1097nl.m16688U2(s76.m24215a0(null, null, 2131750347, fra.m7805o1(savedStarGift.gift), tL_starGiftCollection.title))).mo22340j();
-                break;
+    public final void m14778a() {
+        if (this.f38476b || this.f38480f.size() < this.f38479e.size()) {
+            return;
+        }
+        boolean[] zArr = this.f38481g;
+        int i = 0;
+        if (zArr[0] && zArr[1]) {
+            this.f38476b = true;
+            ArrayList arrayList = this.f38482h;
+            int size = arrayList.size();
+            while (i < size) {
+                Object obj = arrayList.get(i);
+                i++;
+                ((Runnable) obj).run();
+            }
+            arrayList.clear();
+        }
+    }
+
+    /* renamed from: b */
+    public final void m14779b(boolean z) {
+        if (!z && !this.f38484j.isEmpty()) {
+            this.f38483i = true;
+            return;
+        }
+        this.f38482h.clear();
+        int i = 0;
+        while (true) {
+            ArrayList arrayList = this.f38479e;
+            if (i >= arrayList.size()) {
+                arrayList.clear();
+                return;
+            } else {
+                ((mr8) arrayList.get(i)).m18883J();
+                i++;
+            }
         }
     }
 }

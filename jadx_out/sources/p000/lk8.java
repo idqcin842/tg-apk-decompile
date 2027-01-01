@@ -1,25 +1,25 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class lk8 {
+import android.graphics.ColorFilter;
+import android.graphics.PorterDuff;
+import android.graphics.drawable.BitmapDrawable;
+import android.graphics.drawable.Drawable;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class lk8 extends BitmapDrawable {
 
     /* renamed from: a */
-    public final mx4 f39683a;
+    public int[] f40744a;
 
     /* renamed from: b */
-    public final long f39684b;
+    public Drawable f40745b;
 
-    public lk8(nk8 nk8Var, mx4 mx4Var) {
-        long length;
-        this.f39683a = mx4Var;
-        long length2 = ((nk8Var.f46032b.length() + nk8Var.f46031a.length()) << 1) + 128;
-        py5 py5Var = (py5) mx4Var.f43714b;
-        if (py5Var == null) {
-            length = 1024;
-        } else {
-            length = (((int[]) py5Var.f58497c) == null ? 0L : ((int[]) py5Var.f58497c).length << 2) + (((int[]) py5Var.f58496b).length << 2) + 64;
-        }
-        this.f39684b = length2 + length;
+    @Override // android.graphics.drawable.Drawable
+    public final void setColorFilter(int i, PorterDuff.Mode mode) {
+    }
+
+    @Override // android.graphics.drawable.BitmapDrawable, android.graphics.drawable.Drawable
+    public final void setColorFilter(ColorFilter colorFilter) {
     }
 }

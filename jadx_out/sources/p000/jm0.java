@@ -1,178 +1,147 @@
 package p000;
 
-import android.app.DownloadManager;
-import android.database.Cursor;
-import android.net.Uri;
-import android.os.Environment;
-import android.text.TextUtils;
-import android.util.Pair;
-import java.io.File;
-import org.json.JSONObject;
-import org.telegram.tgnet.TLRPC;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.ColorFilter;
+import android.graphics.Paint;
+import android.graphics.PorterDuff;
+import android.graphics.PorterDuffColorFilter;
+import android.graphics.Rect;
+import android.graphics.RectF;
+import android.graphics.drawable.Drawable;
+import android.text.Layout;
+import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class jm0 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class jm0 extends Drawable {
 
     /* renamed from: a */
-    public Long f34531a;
+    public final RectF f34607a = new RectF();
 
     /* renamed from: b */
-    public final String f34532b;
+    public final int f34608b;
 
     /* renamed from: c */
-    public final String f34533c;
+    public final s7e f34609c;
 
     /* renamed from: d */
-    public File f34534d;
+    public final k7a f34610d;
 
     /* renamed from: e */
-    public final String f34535e;
+    public final m4e f34611e;
 
     /* renamed from: f */
-    public long f34536f;
+    public final m4e f34612f;
 
     /* renamed from: g */
-    public long f34537g;
+    public final Drawable f34613g;
 
     /* renamed from: h */
-    public boolean f34538h;
+    public final Drawable f34614h;
 
     /* renamed from: i */
-    public boolean f34539i;
+    public int f34615i;
 
     /* renamed from: j */
-    public long f34540j;
+    public int f34616j;
 
     /* renamed from: k */
-    public boolean f34541k;
+    public final Paint f34617k;
 
     /* renamed from: l */
-    public boolean f34542l;
+    public int f34618l;
 
-    /* renamed from: m */
-    public final Runnable f34543m = new q00(this, 20);
-
-    /* renamed from: n */
-    public final /* synthetic */ km0 f34544n;
-
-    public jm0(km0 km0Var, String str, String str2) {
-        this.f34544n = km0Var;
-        this.f34532b = str;
-        this.f34533c = str2;
-        TLRPC.User m5272X1 = d97.m5125s1(km0Var.f37150b).m5272X1(Long.valueOf(km0Var.f37151c));
-        DownloadManager.Request request = new DownloadManager.Request(Uri.parse(str));
-        request.setTitle(r7c.m23393r(m5272X1));
-        request.setDescription(TextUtils.isEmpty(str2) ? "Downloading file..." : xf4.m30593x("Downloading ", str2, "..."));
-        request.setNotificationVisibility(0);
-        request.setDestinationInExternalPublicDir(Environment.DIRECTORY_DOWNLOADS, str2);
-        this.f34531a = Long.valueOf(km0Var.f37152d.enqueue(request));
+    public jm0(Context context, int i, s7e s7eVar, k7a k7aVar) {
+        Paint paint = new Paint(1);
+        this.f34617k = paint;
+        this.f34608b = i;
+        this.f34609c = s7eVar;
+        this.f34610d = k7aVar;
+        m4e m4eVar = new m4e(x96.m31732M0(2131753023, null), 14.0f, AbstractC0361gm.m8940o());
+        this.f34611e = m4eVar;
+        Layout.Alignment alignment = Layout.Alignment.ALIGN_CENTER;
+        m4eVar.m16110a();
+        m4e m4eVar2 = new m4e("", 13.0f, null);
+        this.f34612f = m4eVar2;
+        m4eVar2.m16121l(4);
+        m4eVar2.m16110a();
+        this.f34613g = context.getResources().getDrawable(R.drawable.filled_topic_new_24).mutate();
+        Drawable m11225f = AbstractC0409hx.m11225f(context, R.drawable.arrow_more);
+        this.f34614h = m11225f;
+        m11225f.setAlpha(xm7.f86709h2);
+        paint.setColor(-16777216);
+        paint.setAlpha(30);
     }
 
-    /* renamed from: a */
-    public final void m13419a() {
-        km0 km0Var = this.f34544n;
-        km0Var.getClass();
-        this.f34539i = true;
-        Long l = this.f34531a;
-        if (l != null) {
-            km0Var.f37152d.remove(l.longValue());
-            this.f34531a = null;
+    @Override // android.graphics.drawable.Drawable
+    public final void draw(Canvas canvas) {
+        int i;
+        int i2;
+        s7e s7eVar = this.f34609c;
+        if (w7e.m30857h1(s7eVar)) {
+            int m30895u0 = w7e.m30895u0(w7e.f82140za, s7eVar);
+            i = w7e.m30895u0(w7e.f80941Aa, s7eVar);
+            i2 = m30895u0;
+        } else {
+            i = -1;
+            i2 = -1;
         }
-        km0Var.f37153e.remove(this);
-        km0Var.m14233e();
+        int i3 = this.f34618l;
+        Drawable drawable = this.f34614h;
+        Drawable drawable2 = this.f34613g;
+        if (i3 != i || drawable2.getColorFilter() == null) {
+            this.f34618l = i;
+            int i4 = this.f34618l;
+            PorterDuff.Mode mode = PorterDuff.Mode.SRC_IN;
+            drawable2.setColorFilter(new PorterDuffColorFilter(i4, mode));
+            drawable.setColorFilter(new PorterDuffColorFilter(this.f34618l, mode));
+        }
+        float m8796M = AbstractC0361gm.m8796M(16.0f);
+        float m8796M2 = AbstractC0361gm.m8796M(16.0f);
+        Paint m14185b = this.f34610d.m14185b(1.0f, 1);
+        RectF rectF = this.f34607a;
+        canvas.drawRoundRect(rectF, m8796M, m8796M2, m14185b);
+        canvas.save();
+        canvas.translate(0.0f, rectF.top + AbstractC0361gm.m8796M(17.0f));
+        canvas.drawCircle(rectF.centerX(), AbstractC0361gm.m8796M(35.0f), AbstractC0361gm.m8796M(35.0f), this.f34617k);
+        int centerX = (int) (rectF.centerX() - AbstractC0361gm.m8796M(20.0f));
+        int m8796M3 = AbstractC0361gm.m8796M(15.0f);
+        drawable2.setBounds(centerX, m8796M3, AbstractC0361gm.m8796M(40.0f) + centerX, AbstractC0361gm.m8796M(40.0f) + m8796M3);
+        drawable2.draw(canvas);
+        canvas.translate(0.0f, AbstractC0361gm.m8796M(70.0f));
+        canvas.translate(0.0f, AbstractC0361gm.m8796M(14.0f));
+        float centerX2 = rectF.centerX();
+        m4e m4eVar = this.f34611e;
+        this.f34611e.m16112c(centerX2 - (m4eVar.m16119j() / 2.0f), m4eVar.m16117h() / 2.0f, 1.0f, i2, canvas);
+        canvas.translate(0.0f, m4eVar.m16117h());
+        canvas.translate(0.0f, AbstractC0361gm.m8796M(4.0f));
+        float centerX3 = rectF.centerX();
+        m4e m4eVar2 = this.f34612f;
+        this.f34612f.m16112c(centerX3 - (m4eVar2.m16119j() / 2.0f), 0.0f, 1.0f, i2, canvas);
+        canvas.translate(0.0f, m4eVar2.m16117h());
+        canvas.translate(0.0f, AbstractC0361gm.m8796M(2.0f));
+        drawable.setBounds((int) (rectF.centerX() - AbstractC0361gm.m8796M(10.0f)), 0, (int) (rectF.centerX() + AbstractC0361gm.m8796M(10.0f)), AbstractC0361gm.m8796M(20.0f));
+        drawable.draw(canvas);
+        canvas.restore();
     }
 
-    /* renamed from: b */
-    public final Pair m13420b() {
-        if (this.f34538h) {
-            return new Pair(Long.valueOf(this.f34537g), Long.valueOf(this.f34537g));
-        }
-        if (this.f34531a == null || this.f34539i) {
-            return new Pair(Long.valueOf(this.f34536f), Long.valueOf(this.f34537g));
-        }
-        if (System.currentTimeMillis() - this.f34540j < 150) {
-            return new Pair(Long.valueOf(this.f34536f), Long.valueOf(this.f34537g));
-        }
-        m13422d();
-        return new Pair(Long.valueOf(this.f34536f), Long.valueOf(this.f34537g));
+    @Override // android.graphics.drawable.Drawable
+    public final int getOpacity() {
+        return 0;
     }
 
-    /* renamed from: c */
-    public final boolean m13421c() {
-        return (this.f34538h || this.f34531a == null) ? false : true;
+    @Override // android.graphics.drawable.Drawable
+    public final void onBoundsChange(Rect rect) {
+        super.onBoundsChange(rect);
+        this.f34607a.set(rect);
     }
 
-    /* JADX WARN: Code restructure failed: missing block: B:34:0x00a7, code lost:
-    
-        if (0 == 0) goto L29;
-     */
-    /* renamed from: d */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final void m13422d() {
-        km0 km0Var = this.f34544n;
-        if (this.f34538h || this.f34539i) {
-            return;
-        }
-        Runnable runnable = this.f34543m;
-        AbstractC1097nl.m16800r(runnable);
-        this.f34540j = System.currentTimeMillis();
-        DownloadManager.Query query = new DownloadManager.Query();
-        query.setFilterById(this.f34531a.longValue());
-        Cursor cursor = null;
-        try {
-            try {
-                cursor = km0Var.f37152d.query(query);
-                if (cursor.moveToFirst()) {
-                    int i = cursor.getInt(cursor.getColumnIndex("status"));
-                    if (i == 8) {
-                        File file = new File(Uri.parse(cursor.getString(cursor.getColumnIndex("local_uri"))).getPath());
-                        this.f34534d = file;
-                        this.f34538h = true;
-                        long length = file.length();
-                        this.f34537g = length;
-                        if (length <= 0) {
-                            m13419a();
-                        }
-                        km0Var.m14234f();
-                    } else if (i == 16) {
-                        m13419a();
-                        cursor.close();
-                        return;
-                    } else {
-                        this.f34536f = cursor.getLong(cursor.getColumnIndex("bytes_so_far"));
-                        this.f34537g = cursor.getLong(cursor.getColumnIndex("total_size"));
-                        AbstractC1097nl.m16744f3(runnable, 160L);
-                    }
-                } else if (!this.f34538h) {
-                    m13419a();
-                }
-            } catch (Exception e) {
-                f84.m7252g(e);
-            }
-            cursor.close();
-            km0Var.m14233e();
-        } catch (Throwable th) {
-            if (0 != 0) {
-                cursor.close();
-            }
-            throw th;
-        }
+    @Override // android.graphics.drawable.Drawable
+    public final void setAlpha(int i) {
     }
 
-    public jm0(km0 km0Var, JSONObject jSONObject) {
-        this.f34544n = km0Var;
-        this.f34532b = jSONObject.optString("url");
-        this.f34533c = jSONObject.optString("file_name");
-        this.f34537g = jSONObject.optLong("size");
-        this.f34538h = jSONObject.optBoolean("done");
-        this.f34535e = jSONObject.optString("mime");
-        String optString = jSONObject.optString("path");
-        if (TextUtils.isEmpty(optString)) {
-            return;
-        }
-        this.f34534d = new File(optString);
+    @Override // android.graphics.drawable.Drawable
+    public final void setColorFilter(ColorFilter colorFilter) {
     }
 }

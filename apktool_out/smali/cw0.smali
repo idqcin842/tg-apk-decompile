@@ -1,142 +1,154 @@
-.class public final synthetic Lcw0;
+.class public final Lcw0;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/lang/reflect/InvocationHandler;
 
 
 # instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Lww0;
-
-.field public final synthetic c:I
+.field public final a:Lorg/chromium/support_lib_boundary/FeatureFlagHolderBoundaryInterface;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lww0;IB)V
+.method public constructor <init>(Lorg/chromium/support_lib_boundary/FeatureFlagHolderBoundaryInterface;)V
     .locals 0
 
     .line 1
-    iput-byte p3, p0, Lcw0;->a:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lcw0;->b:Lww0;
-
     .line 4
+    iput-object p1, p0, Lcw0;->a:Lorg/chromium/support_lib_boundary/FeatureFlagHolderBoundaryInterface;
+
     .line 5
-    iput p2, p0, Lcw0;->c:I
-
     .line 6
-    .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 8
-    .line 9
-    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(J)V
-    .locals 10
+.method public final invoke(Ljava/lang/Object;Ljava/lang/reflect/Method;[Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
 
     .line 1
-    iget-byte v0, p0, Lcw0;->a:B
+    iget-object p0, p0, Lcw0;->a:Lorg/chromium/support_lib_boundary/FeatureFlagHolderBoundaryInterface;
 
     .line 2
     .line 3
-    const-wide/16 v1, 0x0
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
-
     .line 6
-    .line 7
-    .line 8
-    iget-object v4, p0, Lcw0;->b:Lww0;
+    move-result-object p1
 
+    .line 7
+    invoke-virtual {p1}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
+
+    .line 8
     .line 9
     .line 10
-    iget-object v0, v4, Lww0;->a:Llw0;
+    move-result-object p1
 
     .line 11
-    .line 12
-    new-instance v3, Lew0;
+    :try_start_0
+    invoke-virtual {p2}, Ljava/lang/reflect/Method;->getDeclaringClass()Ljava/lang/Class;
 
+    .line 12
     .line 13
     .line 14
-    const/4 v8, 0x0
+    move-result-object v0
 
     .line 15
-    iget v5, p0, Lcw0;->c:I
+    invoke-virtual {v0}, Ljava/lang/Class;->getName()Ljava/lang/String;
 
     .line 16
     .line 17
-    move-wide v6, p1
-
     .line 18
-    invoke-direct/range {v3 .. v8}, Lew0;-><init>(Lww0;IJB)V
+    move-result-object v0
 
     .line 19
-    .line 20
-    .line 21
-    invoke-interface {v0, v3, v1, v2}, Llw0;->j(Ljava/lang/Runnable;J)Lkw0;
+    const/4 v1, 0x1
 
+    .line 20
+    invoke-static {v0, v1, p1}, Ljava/lang/Class;->forName(Ljava/lang/String;ZLjava/lang/ClassLoader;)Ljava/lang/Class;
+
+    .line 21
     .line 22
     .line 23
+    move-result-object p1
+
     .line 24
-    return-void
+    invoke-virtual {p2}, Ljava/lang/reflect/Method;->getParameterTypes()[Ljava/lang/Class;
 
     .line 25
-    :pswitch_0
-    move-wide v6, p1
-
     .line 26
-    iget-object v5, p0, Lcw0;->b:Lww0;
-
     .line 27
+    move-result-object v0
+
     .line 28
-    iget-object p1, v5, Lww0;->a:Llw0;
+    invoke-virtual {p2}, Ljava/lang/reflect/Method;->getName()Ljava/lang/String;
 
     .line 29
     .line 30
-    new-instance v4, Lew0;
-
     .line 31
+    move-result-object v1
+
     .line 32
-    const/4 v9, 0x1
+    invoke-virtual {p1, v1, v0}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     .line 33
-    iget p0, p0, Lcw0;->c:I
-
     .line 34
     .line 35
-    move-wide v7, v6
+    move-result-object p1
 
     .line 36
-    move v6, p0
+    invoke-virtual {p1, p0, p3}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 37
-    invoke-direct/range {v4 .. v9}, Lew0;-><init>(Lww0;IJB)V
-
     .line 38
     .line 39
+    move-result-object p0
+    :try_end_0
+    .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/ReflectiveOperationException; {:try_start_0 .. :try_end_0} :catch_0
+
     .line 40
-    invoke-interface {p1, v4, v1, v2}, Llw0;->j(Ljava/lang/Runnable;J)Lkw0;
+    return-object p0
 
     .line 41
-    .line 42
-    .line 43
-    return-void
+    :catch_0
+    move-exception p0
 
+    .line 42
+    const-string p1, "Reflection failed for method "
+
+    .line 43
     .line 44
-    nop
+    invoke-static {p1, p2, p0}, Lxp9;->j(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Throwable;)V
 
     .line 45
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 46
+    .line 47
+    const/4 p0, 0x0
+
+    .line 48
+    return-object p0
+
+    .line 49
+    :catch_1
+    move-exception p0
+
+    .line 50
+    invoke-virtual {p0}, Ljava/lang/reflect/InvocationTargetException;->getTargetException()Ljava/lang/Throwable;
+
+    .line 51
+    .line 52
+    .line 53
+    move-result-object p0
+
+    .line 54
+    throw p0
 .end method

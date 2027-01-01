@@ -8,37 +8,37 @@ import java.util.function.ObjIntConsumer;
 import java.util.function.ObjLongConsumer;
 import java.util.function.Supplier;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.stream.b4 */
 /* loaded from: classes4.dex */
 public final class C0667b4 extends AbstractC0876w3 {
 
     /* renamed from: h */
-    public final /* synthetic */ byte f32285h;
+    public final /* synthetic */ byte f32307h;
 
     /* renamed from: i */
-    public final /* synthetic */ Object f32286i;
+    public final /* synthetic */ Object f32308i;
 
     /* renamed from: j */
-    public final /* synthetic */ Object f32287j;
+    public final /* synthetic */ Object f32309j;
 
     /* renamed from: k */
-    public final /* synthetic */ Object f32288k;
+    public final /* synthetic */ Object f32310k;
 
     public /* synthetic */ C0667b4(EnumC0680c7 enumC0680c7, Object obj, Object obj2, Object obj3, byte b) {
-        this.f32285h = b;
-        this.f32287j = obj;
-        this.f32288k = obj2;
-        this.f32286i = obj3;
+        this.f32307h = b;
+        this.f32309j = obj;
+        this.f32310k = obj2;
+        this.f32308i = obj3;
     }
 
     @Override // p003j$.util.stream.AbstractC0876w3
     /* renamed from: Y */
-    public final InterfaceC0827r4 mo12711Y() {
-        byte b = this.f32285h;
-        Object obj = this.f32287j;
-        Object obj2 = this.f32288k;
-        Object obj3 = this.f32286i;
+    public final InterfaceC0827r4 mo12659Y() {
+        byte b = this.f32307h;
+        Object obj = this.f32309j;
+        Object obj2 = this.f32310k;
+        Object obj3 = this.f32308i;
         switch (b) {
             case 0:
                 return new C0896y3((Supplier) obj3, (ObjLongConsumer) obj2, (C0822r) obj);

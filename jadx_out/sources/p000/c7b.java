@@ -1,38 +1,44 @@
 package p000;
 
-import android.app.Activity;
-import android.graphics.Canvas;
-import android.graphics.Path;
-import android.graphics.RectF;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class c7b extends hf7 {
+public final /* synthetic */ class c7b implements Runnable {
 
-    /* renamed from: O */
-    private final Path f7835O;
+    /* renamed from: a */
+    public final /* synthetic */ byte f7707a;
 
-    /* renamed from: P */
-    public final /* synthetic */ g8b f7836P;
+    /* renamed from: b */
+    public final /* synthetic */ r8b f7708b;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public c7b(g8b g8bVar, Activity activity, q13 q13Var, yi0 yi0Var) {
-        super(activity, q13Var, yi0Var);
-        this.f7836P = g8bVar;
-        this.f7835O = new Path();
+    /* renamed from: c */
+    public final /* synthetic */ boolean f7709c;
+
+    public /* synthetic */ c7b(r8b r8bVar, boolean z, byte b) {
+        this.f7707a = b;
+        this.f7708b = r8bVar;
+        this.f7709c = z;
     }
 
-    @Override // p000.hf7
-    /* renamed from: a */
-    public final void mo3696a(cj0 cj0Var, Canvas canvas, RectF rectF, float f) {
-        if (canvas.isHardwareAccelerated()) {
-            canvas.save();
-            this.f7835O.rewind();
-            this.f7835O.addRoundRect(rectF, f, f, Path.Direction.CW);
-            canvas.clipPath(this.f7835O);
-            canvas.translate(0.0f, 0.0f);
-            cj0Var.m4162b(canvas, true);
-            canvas.restore();
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f7707a;
+        boolean z = this.f7709c;
+        r8b r8bVar = this.f7708b;
+        switch (b) {
+            case 0:
+                r8bVar.f65075V = null;
+                r8bVar.f65106e = false;
+                r8bVar.m25461p(z);
+                break;
+            case 1:
+                r8bVar.m25438d(z);
+                break;
+            default:
+                if (!z) {
+                    r8bVar.f65052N0.m5697b(false, false);
+                    break;
+                }
+                break;
         }
     }
 }

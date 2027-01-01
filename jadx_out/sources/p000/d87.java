@@ -1,47 +1,49 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class d87 extends z31 {
+public final /* synthetic */ class d87 implements Runnable {
 
-    /* renamed from: e */
-    public final /* synthetic */ d97 f11656e;
+    /* renamed from: a */
+    public final /* synthetic */ byte f11408a;
 
-    public d87(d97 d97Var) {
-        this.f11656e = d97Var;
-    }
-
-    @Override // p000.z31
     /* renamed from: b */
-    public final boolean mo5073b(Object obj) {
-        return true;
+    public final /* synthetic */ ra7 f11409b;
+
+    /* renamed from: c */
+    public final /* synthetic */ long f11410c;
+
+    /* renamed from: d */
+    public final /* synthetic */ Runnable f11411d;
+
+    public /* synthetic */ d87(ra7 ra7Var, long j, Runnable runnable, byte b) {
+        this.f11408a = b;
+        this.f11409b = ra7Var;
+        this.f11410c = j;
+        this.f11411d = runnable;
     }
 
-    @Override // p000.z31
-    /* renamed from: e */
-    public final void mo2036e(int i, Object obj, o8c o8cVar) {
-        this.f11656e.getMessagesStorage().f66098a.m10678b(new z77(i, (C0301f) o8cVar, (byte) 1));
-    }
-
-    @Override // p000.z31
-    /* renamed from: f */
-    public final void mo2037f(int i, Object obj, long j, y31 y31Var) {
-        TLRPC.TL_messages_getAvailableEffects tL_messages_getAvailableEffects = new TLRPC.TL_messages_getAvailableEffects();
-        tL_messages_getAvailableEffects.hash = (int) j;
-        this.f11656e.getConnectionsManager().sendRequest(tL_messages_getAvailableEffects, new a87(y31Var, (byte) 1));
-    }
-
-    @Override // p000.z31
-    /* renamed from: g */
-    public final void mo2038g(int i, Object obj, Object obj2) {
-        sb7.m24352a0(i).f66098a.m10678b(new tg3(i, obj2, (byte) 27));
-    }
-
-    @Override // p000.z31
-    /* renamed from: h */
-    public final void mo5074h(int i, long j) {
-        this.f11656e.f11894a4.edit().putLong("effects_last_" + i, j).apply();
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f11408a;
+        Runnable runnable = this.f11411d;
+        long j = this.f11410c;
+        ra7 ra7Var = this.f11409b;
+        switch (b) {
+            case 0:
+                ra7Var.m25763j3(0, j, true);
+                if (runnable != null) {
+                    runnable.run();
+                    break;
+                }
+                break;
+            default:
+                ra7Var.m25763j3(0, j, true);
+                if (runnable != null) {
+                    runnable.run();
+                    break;
+                }
+                break;
+        }
     }
 }

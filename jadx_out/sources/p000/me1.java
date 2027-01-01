@@ -1,70 +1,68 @@
 package p000;
 
-import android.app.Activity;
-import android.view.ViewGroup;
-import java.util.ArrayList;
+import android.view.View;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.p005tl.TL_stars;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class me1 extends g49 {
+public final /* synthetic */ class me1 implements owe {
+
+    /* renamed from: a */
+    public final /* synthetic */ gf1 f43662a;
+
+    /* renamed from: b */
+    public final /* synthetic */ int f43663b;
 
     /* renamed from: c */
-    public final /* synthetic */ Activity f42127c;
+    public final /* synthetic */ View f43664c;
 
-    /* renamed from: d */
-    public final /* synthetic */ ckb f42128d;
-
-    /* renamed from: e */
-    public final /* synthetic */ int f42129e;
-
-    /* renamed from: f */
-    public final /* synthetic */ oe1 f42130f;
-
-    public me1(oe1 oe1Var, Activity activity, ckb ckbVar, int i) {
-        this.f42130f = oe1Var;
-        this.f42127c = activity;
-        this.f42128d = ckbVar;
-        this.f42129e = i;
+    public /* synthetic */ me1(gf1 gf1Var, int i, View view) {
+        this.f43662a = gf1Var;
+        this.f43663b = i;
+        this.f43664c = view;
     }
 
-    @Override // p000.g49
-    /* renamed from: D */
-    public final boolean mo407D(j59 j59Var) {
-        return true;
-    }
-
-    @Override // p000.m49
-    /* renamed from: b */
-    public final int mo408b() {
-        u87 u87Var = d97.m5125s1(this.f42129e).f11779H3;
-        if (u87Var == null) {
-            return 0;
-        }
-        return u87Var.f72491c.size();
-    }
-
-    @Override // p000.m49
-    /* renamed from: t */
-    public final void mo410t(j59 j59Var, int i) {
-        ne1 ne1Var = (ne1) j59Var.f33188a;
-        elb.m6707h(gkb.f23741d6, this.f42128d, ne1Var);
-        boolean z = i == this.f42130f.f48725e;
-        ne1Var.f45330s = z;
-        ne1Var.f45331w.m24801f(z, true);
-        ne1Var.invalidate();
-        u87 u87Var = d97.m5125s1(this.f42129e).f11779H3;
-        if (u87Var != null) {
-            ArrayList arrayList = u87Var.f72491c;
-            if (i < 0 || i >= arrayList.size()) {
-                return;
+    @Override // p000.owe
+    /* renamed from: a */
+    public final void mo4335a(Object obj, Object obj2, Object obj3) {
+        Long l = (Long) obj;
+        Integer num = (Integer) obj2;
+        TL_stars.TL_starGiftUnique tL_starGiftUnique = (TL_stars.TL_starGiftUnique) obj3;
+        gf1 gf1Var = this.f43662a;
+        int i = gf1Var.f22220Y;
+        int i2 = this.f43663b;
+        if (i2 == i) {
+            gf1Var.f22242n = l.longValue();
+            gf1Var.m8417p1(true);
+        } else if (i2 == gf1Var.f22234g0) {
+            gf1Var.f22256x = l.longValue();
+            gf1Var.m8418q1();
+        } else if (i2 == gf1Var.f22238j0) {
+            if (l.longValue() == 0) {
+                gf1Var.f22203H = null;
+            } else if (tL_starGiftUnique != null) {
+                TLRPC.TL_emojiStatusCollectible m25532q0 = ra7.m25532q0(tL_starGiftUnique);
+                if (num != null) {
+                    m25532q0.flags |= 1;
+                    m25532q0.until = num.intValue();
+                }
+                gf1Var.f22203H = m25532q0;
+                gf1Var.f22249s = -1;
+                gf1Var.f22256x = 0L;
+            } else {
+                TLRPC.TL_emojiStatus tL_emojiStatus = new TLRPC.TL_emojiStatus();
+                tL_emojiStatus.document_id = l.longValue();
+                if (num != null) {
+                    tL_emojiStatus.flags |= 1;
+                    tL_emojiStatus.until = num.intValue();
+                }
+                gf1Var.f22203H = tL_emojiStatus;
             }
-            ne1Var.m16307a((t87) arrayList.get(i));
+            gf1Var.m8418q1();
         }
-    }
-
-    @Override // p000.m49
-    /* renamed from: x */
-    public final j59 mo411x(ViewGroup viewGroup, int i) {
-        return new r39(new ne1(this.f42130f, this.f42127c));
+        gf1Var.mo6894m1(true);
+        ((ue1) this.f43664c).m28898c(l.longValue(), tL_starGiftUnique != null, true);
+        gf1Var.mo6895o1(true);
     }
 }

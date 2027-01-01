@@ -1,22 +1,61 @@
 package p000;
 
-import android.app.Notification;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ol7 extends g83 {
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class ol7 {
-    /* renamed from: a */
-    public static Notification.MessagingStyle m17823a(Notification.MessagingStyle messagingStyle, Notification.MessagingStyle.Message message) {
-        return messagingStyle.addMessage(message);
+    /* renamed from: F */
+    public final /* synthetic */ ql7 f51189F;
+
+    public ol7(ql7 ql7Var) {
+        this.f51189F = ql7Var;
     }
 
-    /* renamed from: b */
-    public static Notification.MessagingStyle m17824b(CharSequence charSequence) {
-        return new Notification.MessagingStyle(charSequence);
+    @Override // p000.g83
+    /* renamed from: K */
+    public final long mo6312K(long j, long j2, long j3) {
+        return (j > 0 ? 150L : 0L) + ((j2 > 0 || j3 > 0) ? 150L : 0L);
     }
 
-    /* renamed from: c */
-    public static Notification.MessagingStyle m17825c(Notification.MessagingStyle messagingStyle, CharSequence charSequence) {
-        return messagingStyle.setConversationTitle(charSequence);
+    @Override // p000.g83
+    /* renamed from: L */
+    public final long mo7800L() {
+        return 150L;
+    }
+
+    @Override // p000.g83
+    /* renamed from: M */
+    public final void mo1540M() {
+        C1565ta c1565ta = this.f51189F.f19252a;
+        if (c1565ta != null) {
+            c1565ta.invalidate();
+        }
+    }
+
+    @Override // p000.g83
+    /* renamed from: O */
+    public final void mo1541O() {
+        C1565ta c1565ta = this.f51189F.f19252a;
+        if (c1565ta != null) {
+            c1565ta.invalidate();
+        }
+    }
+
+    @Override // p000.g83
+    /* renamed from: P */
+    public final void mo1542P(o69 o69Var) {
+        C1565ta c1565ta = this.f51189F.f19252a;
+        if (c1565ta != null) {
+            c1565ta.invalidate();
+        }
+    }
+
+    @Override // p000.g83
+    /* renamed from: Q */
+    public final void mo1543Q() {
+        C1565ta c1565ta = this.f51189F.f19252a;
+        if (c1565ta != null) {
+            c1565ta.invalidate();
+        }
     }
 }

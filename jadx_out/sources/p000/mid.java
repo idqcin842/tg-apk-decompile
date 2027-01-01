@@ -1,60 +1,40 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class mid extends tid {
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLEnumObject;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-    /* renamed from: r */
-    public final transient int f42477r;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class mid extends TLMethod {
+    private int flags;
 
-    /* renamed from: s */
-    public final transient int f42478s;
+    /* renamed from: id */
+    public ArrayList<gub> f44046id;
+    public int limit;
+    public boolean my_stories_from;
 
-    /* renamed from: w */
-    public final /* synthetic */ tid f42479w;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public mid(tid tidVar, int i, int i2) {
-        super((byte) 4);
-        this.f42479w = tidVar;
-        this.f42477r = i;
-        this.f42478s = i2;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return TLEnumObject.TLdeserialize(inputSerializedData, i, z, new q4d((byte) 25));
     }
 
-    @Override // java.util.List
-    public final Object get(int i) {
-        lze.m15239a(i, this.f42478s);
-        return this.f42479w.get(i + this.f42477r);
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "contacts.setBlocked";
     }
 
-    @Override // p000.y0d
-    /* renamed from: q */
-    public final int mo6749q() {
-        return this.f42479w.mo2557s() + this.f42477r + this.f42478s;
-    }
-
-    @Override // p000.y0d
-    /* renamed from: s */
-    public final int mo2557s() {
-        return this.f42479w.mo2557s() + this.f42477r;
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
-    public final int size() {
-        return this.f42478s;
-    }
-
-    @Override // p000.y0d
-    /* renamed from: v */
-    public final Object[] mo6750v() {
-        return this.f42479w.mo6750v();
-    }
-
-    @Override // p000.tid, java.util.List
-    /* renamed from: z */
-    public final tid subList(int i, int i2) {
-        lze.m15240b(i, i2, this.f42478s);
-        int i3 = this.f42477r;
-        return this.f42479w.subList(i + i3, i2 + i3);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1798939530);
+        int flag = TLObject.setFlag(this.flags, 1, this.my_stories_from);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        Vector.serialize(outputSerializedData, this.f44046id);
+        outputSerializedData.writeInt32(this.limit);
     }
 }

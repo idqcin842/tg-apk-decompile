@@ -1,20 +1,37 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class bmd {
-    /* renamed from: a */
-    public boolean mo3019a() {
-        return false;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class bmd extends TLMethod {
+    public gub peer;
+
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        hzc hzcVar;
+        if (-1231326505 != i) {
+            hzcVar = null;
+        } else {
+            hzcVar = new hzc();
+            hzcVar.admins = new ArrayList<>();
+            hzcVar.users = new ArrayList<>();
+        }
+        return (hzc) TLObject.TLdeserialize("messages.chatAdminsWithInvites", hzcVar, inputSerializedData, i, z);
     }
 
-    /* renamed from: c */
-    public abstract void mo3021c();
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.getAdminsWithInvites";
+    }
 
-    /* renamed from: d */
-    public abstract void mo3022d();
-
-    /* renamed from: b */
-    public void mo3020b() {
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(958457583);
+        this.peer.serializeToStream(outputSerializedData);
     }
 }

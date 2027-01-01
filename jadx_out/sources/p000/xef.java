@@ -1,45 +1,86 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class xef implements hgf {
+import java.util.ArrayList;
+import org.telegram.p006ui.Wallet.C1268c;
 
-    /* renamed from: b */
-    public static final xef f83648b = new xef(0);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class xef implements mwe {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f83649a;
+    public final /* synthetic */ byte f85774a;
 
-    public /* synthetic */ xef(byte b) {
-        this.f83649a = b;
+    /* renamed from: b */
+    public final /* synthetic */ dff f85775b;
+
+    /* renamed from: c */
+    public final /* synthetic */ ay0 f85776c;
+
+    /* renamed from: d */
+    public final /* synthetic */ C1268c f85777d;
+
+    public /* synthetic */ xef(dff dffVar, ay0 ay0Var, C1268c c1268c, byte b) {
+        this.f85774a = b;
+        this.f85775b = dffVar;
+        this.f85776c = ay0Var;
+        this.f85777d = c1268c;
     }
 
-    @Override // p000.hgf
-    public final vgf zzb(Class cls) {
-        switch (this.f83649a) {
+    @Override // p000.mwe
+    /* renamed from: a */
+    public final void mo80a(Object obj, Object obj2) {
+        byte b = this.f85774a;
+        byte b2 = 17;
+        C1268c c1268c = this.f85777d;
+        ay0 ay0Var = this.f85776c;
+        dff dffVar = this.f85775b;
+        switch (b) {
             case 0:
-                if (!zef.class.isAssignableFrom(cls)) {
-                    ix5.m12226k("Unsupported message type: ".concat(cls.getName()));
-                    return null;
-                }
-                try {
-                    return (vgf) zef.m32317k(cls.asSubclass(zef.class)).mo451h(3, null);
-                } catch (Exception e) {
-                    xub.m31022k("Unable to get message info for ".concat(cls.getName()), e);
-                    return null;
+                x25 x25Var = (x25) obj;
+                String str = (String) obj2;
+                ay0Var.mo1744c(false);
+                if (x25Var != null) {
+                    kff kffVar = new kff();
+                    kffVar.f37384h = true;
+                    ArrayList arrayList = kffVar.f37378a;
+                    arrayList.clear();
+                    if (!x25Var.m31505e()) {
+                        arrayList.addAll(x25Var.m31506i());
+                    }
+                    kffVar.m14415h0();
+                    kffVar.f37383f = new r9f(dffVar, c1268c, b2);
+                    dffVar.presentFragment(kffVar);
+                    break;
+                } else {
+                    q01.m24279b0(dffVar).m24311f0(str != null ? str : "NULL_ERROR", false);
+                    break;
                 }
             default:
-                throw new IllegalStateException("This should never be called.");
-        }
-    }
-
-    @Override // p000.hgf
-    public final boolean zzc(Class cls) {
-        switch (this.f83649a) {
-            case 0:
-                return zef.class.isAssignableFrom(cls);
-            default:
-                return false;
+                u25 u25Var = (u25) obj;
+                String str2 = (String) obj2;
+                ay0Var.mo1744c(false);
+                if (u25Var != null) {
+                    if (!dffVar.f12013f) {
+                        dffVar.f12012e.add(u25Var);
+                        kff kffVar2 = new kff();
+                        x25 x25Var2 = u25Var.f74089b;
+                        ArrayList arrayList2 = kffVar2.f37378a;
+                        arrayList2.clear();
+                        if (!x25Var2.m31505e()) {
+                            arrayList2.addAll(x25Var2.m31506i());
+                        }
+                        kffVar2.m14415h0();
+                        kffVar2.f37383f = new k1f(dffVar, c1268c, u25Var, b2);
+                        dffVar.presentFragment(kffVar2);
+                        break;
+                    } else {
+                        u25Var.close();
+                        break;
+                    }
+                } else {
+                    q01.m24279b0(dffVar).m24311f0(str2 != null ? str2 : "NULL_ERROR", false);
+                    break;
+                }
         }
     }
 }

@@ -1,36 +1,52 @@
 package p000;
 
-import org.telegram.messenger.voip.VoIPService;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.p005tl.TL_wallet;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class bic implements o8c {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class bic extends rhc {
+    public byte[] data;
+    private int flags;
+    public long query_id;
+    public lrc query_type;
+    public long user_id;
+    public TL_wallet.card wallet_card;
+    public long widget_id;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f5909a;
-
-    /* renamed from: b */
-    public final /* synthetic */ VoIPService f5910b;
-
-    public /* synthetic */ bic(VoIPService voIPService, byte b) {
-        this.f5909a = b;
-        this.f5910b = voIPService;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateBotWidgetCopyQuery";
     }
 
-    @Override // p000.o8c
-    /* renamed from: a */
-    public final void mo1633a(Object obj, Object obj2) {
-        byte b = this.f5909a;
-        VoIPService voIPService = this.f5910b;
-        Boolean bool = (Boolean) obj;
-        Boolean bool2 = (Boolean) obj2;
-        switch (b) {
-            case 0:
-                voIPService.lambda$switchToSpeaker$88(bool, bool2);
-                break;
-            default:
-                voIPService.lambda$toggleSpeakerphoneOrShowRouteSheet$92(bool, bool2);
-                break;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.query_id = inputSerializedData.readInt64(z);
+        this.query_type = lrc.m15868a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.user_id = inputSerializedData.readInt64(z);
+        this.data = inputSerializedData.readByteArray(z);
+        this.widget_id = inputSerializedData.readInt64(z);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.wallet_card = TL_wallet.card.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-91635977);
+        int flag = TLObject.setFlag(this.flags, 2, this.wallet_card != null);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeInt64(this.query_id);
+        this.query_type.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt64(this.user_id);
+        outputSerializedData.writeByteArray(this.data);
+        outputSerializedData.writeInt64(this.widget_id);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.wallet_card.serializeToStream(outputSerializedData);
         }
     }
 }

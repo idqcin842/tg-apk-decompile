@@ -1,100 +1,91 @@
 package p000;
 
-import java.nio.charset.Charset;
+import android.text.SpannableStringBuilder;
+import android.text.TextUtils;
 import java.util.ArrayList;
-import java.util.Set;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class zh8 extends lq4 {
-    private static final zh8 DEFAULT_INSTANCE;
-    private static volatile uv7 PARSER = null;
-    public static final int STRINGS_FIELD_NUMBER = 1;
-    private wn5 strings_ = du8.f13636d;
-
-    static {
-        zh8 zh8Var = new zh8();
-        DEFAULT_INSTANCE = zh8Var;
-        lq4.m15083j(zh8.class, zh8Var);
-    }
-
-    /* renamed from: m */
-    public static zh8 m32364m() {
-        return DEFAULT_INSTANCE;
-    }
-
-    /* renamed from: o */
-    public static yh8 m32365o() {
-        return (yh8) ((jq4) DEFAULT_INSTANCE.mo4124c(5));
-    }
-
-    @Override // p000.lq4
-    /* renamed from: c */
-    public final Object mo4124c(int i) {
-        uv7 uv7Var;
-        switch (bi8.m2810F(i)) {
-            case 0:
-                return (byte) 1;
-            case 1:
-                return null;
-            case 2:
-                return new b09(DEFAULT_INSTANCE, "\u0001\u0001\u0000\u0000\u0001\u0001\u0001\u0000\u0001\u0000\u0001\u001a", new Object[]{"strings_"});
-            case 3:
-                return new zh8();
-            case 4:
-                return new yh8(DEFAULT_INSTANCE);
-            case 5:
-                return DEFAULT_INSTANCE;
-            case 6:
-                uv7 uv7Var2 = PARSER;
-                if (uv7Var2 != null) {
-                    return uv7Var2;
-                }
-                synchronized (zh8.class) {
-                    uv7Var = PARSER;
-                    if (uv7Var == null) {
-                        uv7Var = new kq4();
-                        PARSER = uv7Var;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public abstract class zh8 {
+    /* renamed from: a */
+    public static int m34085a(h27 h27Var) {
+        if (h27Var.f25203D == 17) {
+            TLRPC.Message message = h27Var.f25345k;
+            int i = h27Var.f25233K1;
+            TLRPC.MessageMedia m9745s1 = h27.m9745s1(message);
+            TLRPC.TL_messageMediaPoll tL_messageMediaPoll = (TLRPC.TL_messageMediaPoll) (TLRPC.TL_messageMediaPoll.class.isInstance(m9745s1) ? (TLRPC.MessageMedia) TLRPC.TL_messageMediaPoll.class.cast(m9745s1) : null);
+            if (tL_messageMediaPoll != null) {
+                g8c g8cVar = tL_messageMediaPoll.poll;
+                int i2 = g8cVar.closed ? 8 : 0;
+                if (g8cVar.subscribers_only) {
+                    z3c z3cVar = message.fwd_from;
+                    kjb m25636O0 = ra7.m25539w1(i).m25636O0(Long.valueOf(-(z3cVar != null ? uc3.m28846n(z3cVar.from_id) : h27.m9631E0(h27Var.f25345k))));
+                    if (m25636O0 != null) {
+                        if (m25636O0.left || m25636O0.kicked) {
+                            i2 |= 1;
+                        }
+                        z3c z3cVar2 = message.fwd_from;
+                        if ((z3cVar2 != null ? z3cVar2.date : message.date) - m25636O0.date < 86400) {
+                            i2 |= 2;
+                        }
                     }
                 }
-                return uv7Var;
-            default:
-                p0d.m21363a();
-                return null;
-        }
-    }
-
-    /* renamed from: l */
-    public final void m32366l(Set set) {
-        wn5 wn5Var = this.strings_;
-        boolean z = ((AbstractC1487r3) wn5Var).f62047a;
-        wn5 wn5Var2 = wn5Var;
-        if (!z) {
-            int size = wn5Var.size();
-            du8 m5941j = ((du8) wn5Var).m5941j(size == 0 ? 10 : size << 1);
-            this.strings_ = m5941j;
-            wn5Var2 = m5941j;
-        }
-        Charset charset = xn5.f84384a;
-        if (wn5Var2 instanceof ArrayList) {
-            ((ArrayList) wn5Var2).ensureCapacity(set.size() + wn5Var2.size());
-        }
-        int size2 = wn5Var2.size();
-        for (Object obj : set) {
-            if (obj == null) {
-                String str = "Element at index " + (wn5Var2.size() - size2) + " is null.";
-                for (int size3 = wn5Var2.size() - 1; size3 >= size2; size3--) {
-                    wn5Var2.remove(size3);
+                ArrayList<String> arrayList = tL_messageMediaPoll.poll.countries_iso2;
+                if (arrayList == null || arrayList.isEmpty()) {
+                    return i2;
                 }
-                rwc.m23952c(str);
-                return;
+                return !tL_messageMediaPoll.poll.countries_iso2.contains((String) ra7.m25539w1(i).f65581r4.f38657f0.f90544g) ? i2 | 4 : i2;
             }
-            wn5Var2.add(obj);
         }
+        return 0;
     }
 
-    /* renamed from: n */
-    public final wn5 m32367n() {
-        return this.strings_;
+    /* renamed from: b */
+    public static SpannableStringBuilder m34086b(int i, h27 h27Var) {
+        if (h27Var.f25203D == 17) {
+            TLRPC.Message message = h27Var.f25345k;
+            int i2 = h27Var.f25233K1;
+            TLRPC.MessageMedia m9745s1 = h27.m9745s1(message);
+            TLRPC.TL_messageMediaPoll tL_messageMediaPoll = (TLRPC.TL_messageMediaPoll) (TLRPC.TL_messageMediaPoll.class.isInstance(m9745s1) ? (TLRPC.MessageMedia) TLRPC.TL_messageMediaPoll.class.cast(m9745s1) : null);
+            if (tL_messageMediaPoll != null) {
+                if (dfg.m4862a(i, 4)) {
+                    ArrayList arrayList = new ArrayList(tL_messageMediaPoll.poll.countries_iso2.size());
+                    ArrayList<String> arrayList2 = tL_messageMediaPoll.poll.countries_iso2;
+                    int size = arrayList2.size();
+                    int i3 = 0;
+                    while (i3 < size) {
+                        String str = arrayList2.get(i3);
+                        i3++;
+                        String str2 = str;
+                        String m31762i0 = x96.m31762i0(2131750439, str2);
+                        if (!TextUtils.isEmpty(m31762i0)) {
+                            str2 = m31762i0;
+                        }
+                        arrayList.add(str2);
+                    }
+                    boolean z = tL_messageMediaPoll.poll.subscribers_only;
+                    if (arrayList.size() == 1) {
+                        return AbstractC0361gm.m8854X2(x96.m31752a0(null, null, z ? 2131746681 : 2131746678, arrayList.get(0)));
+                    }
+                    StringBuffer stringBuffer = new StringBuffer();
+                    for (int i4 = 0; i4 < arrayList.size() - 1; i4++) {
+                        if (stringBuffer.length() > 0) {
+                            stringBuffer.append(", ");
+                        }
+                        stringBuffer.append((String) arrayList.get(i4));
+                    }
+                    return AbstractC0361gm.m8854X2(x96.m31752a0(null, null, z ? 2131746680 : 2131746677, stringBuffer, AbstractC0409hx.m11227h(1, arrayList)));
+                }
+                if (dfg.m4862a(i, 1)) {
+                    z3c z3cVar = message.fwd_from;
+                    return AbstractC0361gm.m8854X2(x96.m31752a0(null, null, 2131746682, uc3.m28852t(ra7.m25539w1(i2).m25636O0(Long.valueOf(-(z3cVar != null ? uc3.m28846n(z3cVar.from_id) : h27.m9631E0(h27Var.f25345k)))))));
+                }
+                if (dfg.m4862a(i, 2)) {
+                    return AbstractC0361gm.m8854X2(x96.m31732M0(2131746679, null));
+                }
+            }
+        }
+        return null;
     }
 }

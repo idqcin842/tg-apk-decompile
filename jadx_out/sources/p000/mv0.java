@@ -1,609 +1,636 @@
 package p000;
 
-import android.app.Activity;
+import android.R;
+import android.animation.ValueAnimator;
 import android.content.Context;
 import android.graphics.Canvas;
-import android.graphics.Rect;
+import android.graphics.Paint;
 import android.graphics.RectF;
 import android.graphics.drawable.Drawable;
-import android.text.TextUtils;
+import android.text.TextPaint;
+import android.view.MotionEvent;
 import android.view.View;
 import android.widget.FrameLayout;
-import androidx.recyclerview.widget.RecyclerView;
-import org.telegram.messenger.Utilities;
-import org.telegram.messenger.web.R;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.p006ui.ActionBar.C1223a;
+import android.widget.TextView;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.Iterator;
+import java.util.WeakHashMap;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.ActionBar.ActionBarLayout;
+import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
+import org.telegram.p006ui.C1290l;
 import org.telegram.p006ui.LaunchActivity;
-import org.telegram.tgnet.ConnectionsManager;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public abstract class mv0 extends lu0 {
+public final class mv0 extends FrameLayout {
 
-    /* renamed from: N1 */
-    public static final /* synthetic */ int f43449N1 = 0;
+    /* renamed from: O */
+    public static final HashMap f45076O = new HashMap();
 
-    /* renamed from: A1 */
-    public int f43450A1;
+    /* renamed from: P */
+    public static final HashMap f45077P = new HashMap();
 
-    /* renamed from: B1 */
-    public boolean f43451B1;
+    /* renamed from: Q */
+    public static TextPaint f45078Q;
 
-    /* renamed from: C1 */
-    public boolean f43452C1;
+    /* renamed from: H */
+    public boolean f45079H;
 
-    /* renamed from: D1 */
-    public C1545sm f43453D1;
+    /* renamed from: I */
+    public final RectF f45080I;
 
-    /* renamed from: E1 */
-    public boolean f43454E1;
+    /* renamed from: J */
+    public ValueAnimator f45081J;
 
-    /* renamed from: F1 */
-    public boolean f43455F1;
+    /* renamed from: K */
+    public float f45082K;
 
-    /* renamed from: G1 */
-    public uo3 f43456G1;
+    /* renamed from: L */
+    public int f45083L;
 
-    /* renamed from: H1 */
-    public boolean f43457H1;
+    /* renamed from: M */
+    public final HashSet f45084M;
 
-    /* renamed from: I1 */
-    public boolean f43458I1;
+    /* renamed from: N */
+    public final HashSet f45085N;
 
-    /* renamed from: J1 */
-    public float f43459J1;
+    /* renamed from: a */
+    public final Paint f45086a;
 
-    /* renamed from: K1 */
-    public int f43460K1;
+    /* renamed from: b */
+    public boolean f45087b;
 
-    /* renamed from: L1 */
-    public int f43461L1;
+    /* renamed from: c */
+    public boolean f45088c;
 
-    /* renamed from: M1 */
-    public int f43462M1;
+    /* renamed from: d */
+    public final ActionBarLayout f45089d;
 
-    /* renamed from: h1 */
-    public final Drawable f43463h1;
+    /* renamed from: e */
+    public final kv0 f45090e;
 
-    /* renamed from: i1 */
-    public final C1104ns f43464i1;
-
-    /* renamed from: j1 */
-    public final h49 f43465j1;
-
-    /* renamed from: k1 */
-    public final iv0 f43466k1;
-
-    /* renamed from: l1 */
-    public boolean f43467l1;
-
-    /* renamed from: m1 */
-    public int f43468m1;
-
-    /* renamed from: n1 */
-    public final AbstractC1227e f43469n1;
-
-    /* renamed from: o1 */
-    public final boolean f43470o1;
-
-    /* renamed from: p1 */
-    public final gv0 f43471p1;
-
-    /* renamed from: q1 */
-    public float f43472q1;
-
-    /* renamed from: r1 */
-    public boolean f43473r1;
-
-    /* renamed from: s1 */
-    public float f43474s1;
-
-    /* renamed from: t1 */
-    public boolean f43475t1;
-
-    /* renamed from: u1 */
-    public boolean f43476u1;
-
-    /* renamed from: v1 */
-    public final RectF f43477v1;
-
-    /* renamed from: w1 */
-    public int f43478w1;
-
-    /* renamed from: x1 */
-    public int f43479x1;
-
-    /* renamed from: y1 */
-    public int f43480y1;
-
-    /* renamed from: z1 */
-    public int f43481z1;
-
-    public mv0(Context context, AbstractC1227e abstractC1227e, lv0 lv0Var) {
-        super(lv0Var.f40441b, lv0Var.f40446g, context, lv0Var.f40440a);
-        fja fjaVar;
-        this.f43472q1 = 0.4f;
-        byte b = 1;
-        this.f43473r1 = true;
-        this.f43474s1 = 1.0f;
-        this.f43475t1 = false;
-        this.f43477v1 = new RectF();
-        this.f43462M1 = 1;
-        this.f43478w1 = 0;
-        this.f43479x1 = 0;
-        this.f43480y1 = 0;
-        this.f43481z1 = 0;
-        this.f43450A1 = 0;
-        this.f43451B1 = true;
-        this.f43452C1 = false;
-        this.f43454E1 = false;
-        this.f43460K1 = -1;
-        boolean z = lv0Var.f40442c;
-        boolean z2 = lv0Var.f40443d;
-        boolean z3 = lv0Var.f40444e;
-        int i = lv0Var.f40445f;
-        this.f43469n1 = abstractC1227e;
-        this.f43470o1 = z;
-        this.f43463h1 = context.getDrawable(R.drawable.header_shadow).mutate();
-        if (z2) {
-            gv0 gv0Var = new gv0(this, context, z3, z);
-            this.f43471p1 = gv0Var;
-            fjaVar = gv0Var;
-        } else {
-            fjaVar = new hv0(this, context, z3, z);
-        }
-        h49 mo15922C0 = mo15922C0(context);
-        this.f43465j1 = mo15922C0;
-        C1104ns c1104ns = new C1104ns(b);
-        this.f43464i1 = c1104ns;
-        if (z3) {
-            c1104ns.mo3501k1(true);
-        }
-        mo15922C0.setLayoutManager(c1104ns);
-        gv0 gv0Var2 = this.f43471p1;
-        if (gv0Var2 != null) {
-            gv0Var2.setBottomSheetContainerView(this.f40349c);
-            this.f43471p1.setTargetListView(mo15922C0);
-        }
-        if (z) {
-            mo15922C0.setHasFixedSize(true);
-            mo15922C0.setAdapter(mo702B0(mo15922C0));
-            this.f40317N = fjaVar;
-            fjaVar.addView(mo15922C0, ame.m1236c(-2.0f, -1));
-        } else {
-            mo15922C0.setAdapter(new kv0(this, mo702B0(mo15922C0), context));
-            this.f40346b = fjaVar;
-            iv0 iv0Var = new iv0(this, context, fjaVar);
-            this.f43466k1 = iv0Var;
-            elb.m6707h(gkb.f23836h5, this.f40306H0, iv0Var);
-            elb.m6711l(iv0Var, 5, gkb.f23207G6, this.f40306H0);
-            elb.m6711l(iv0Var, 3, gkb.f24270z8, this.f40306H0);
-            iv0Var.setBackButtonImage(R.drawable.ic_ab_back);
-            elb.m6711l(iv0Var, 1, gkb.f24246y8, this.f40306H0);
-            iv0Var.setCastShadows(true);
-            iv0Var.setTitle(mo703E0());
-            iv0Var.setActionBarMenuOnItemClick(new C1492r8(this, (byte) 11));
-            fjaVar.addView(mo15922C0);
-            fjaVar.addView(iv0Var, ame.m1237d(-1, -2.0f, 0, 6.0f, 0.0f, 6.0f, 0.0f));
-            mo15922C0.m1578j(new C1744y(fjaVar, (byte) 9));
-        }
-        if (i == 2) {
-            m15926O0();
-        }
-        mo704K0(fjaVar);
-        m15927Q0();
-    }
-
-    @Override // p000.lu0
-    /* renamed from: A */
-    public boolean mo3515A() {
-        return false;
-    }
-
-    /* renamed from: A0 */
-    public final void m15921A0() {
-        C1088nc c1088nc = this.f40339Y;
-        if (c1088nc == null || this.f40346b == null || this.f40373q0 == null || !mo6747P0() || this.f43470o1) {
-            return;
-        }
-        Rect bounds = this.f40373q0.getBounds();
-        if (this.f40346b.getMeasuredWidth() >= this.f40349c.getMeasuredWidth()) {
-            c1088nc.m16235c(((this.f40346b.getMeasuredHeight() - bounds.top) - AbstractC1097nl.m16645M(30.0f)) - ((int) this.f40346b.getTranslationY()));
-        } else {
-            c1088nc.m16235c(0);
-        }
-    }
-
-    /* renamed from: B0 */
-    public g49 mo702B0(h49 h49Var) {
-        return new mu0(this, (byte) 0);
-    }
-
-    /* renamed from: C0 */
-    public h49 mo15922C0(Context context) {
-        return new C1553su(this, context, this.f40306H0, (byte) 2);
-    }
-
-    /* renamed from: D0 */
-    public int mo7811D0() {
-        return AbstractC1097nl.m16645M(56.0f);
-    }
-
-    /* renamed from: E0 */
-    public CharSequence mo703E0() {
-        return s76.m24195M0(2131744137, null);
-    }
-
-    /* renamed from: F0 */
-    public final boolean m15923F0() {
-        return fk2.m7631h(gkb.m9653w0(gkb.f23836h5, this.f40306H0)) > 0.699999988079071d;
-    }
-
-    /* renamed from: L0 */
-    public final void m15924L0(Canvas canvas, FrameLayout frameLayout) {
-        int i = this.f43462M1;
-        Drawable drawable = this.f43463h1;
-        iv0 iv0Var = this.f43466k1;
-        if (i == 1) {
-            boolean z = this.f43473r1;
-            float f = this.f43474s1;
-            if (z) {
-                if (f != 1.0f) {
-                    this.f43474s1 = f + 0.10666667f;
-                    frameLayout.invalidate();
-                }
-            } else if (f != 0.0f) {
-                this.f43474s1 = f - 0.10666667f;
-                frameLayout.invalidate();
-            }
-            this.f43474s1 = Utilities.m18154i(this.f43474s1, 1.0f, 0.0f);
-            if (iv0Var != null && iv0Var.getVisibility() == 0 && iv0Var.getAlpha() != 0.0f && this.f43474s1 != 0.0f) {
-                drawable.setBounds(this.f40377s0, iv0Var.getBottom(), frameLayout.getMeasuredWidth() - this.f40377s0, drawable.getIntrinsicHeight() + iv0Var.getBottom());
-                drawable.setAlpha((int) (iv0Var.getAlpha() * 255.0f * this.f43474s1));
-                drawable.draw(canvas);
-                if (drawable.getAlpha() < 255) {
-                    frameLayout.invalidate();
-                }
-            }
-            this.f43467l1 = true;
-        } else if (i == 2 && ((int) (this.f43474s1 * 255.0f)) != 0 && this.f43473r1) {
-            drawable.setBounds(this.f40377s0, iv0Var.getBottom() + ((int) iv0Var.getTranslationY()), frameLayout.getMeasuredWidth() - this.f40377s0, drawable.getIntrinsicHeight() + iv0Var.getBottom() + ((int) iv0Var.getTranslationY()));
-            drawable.setAlpha((int) (this.f43474s1 * 255.0f));
-            drawable.draw(canvas);
-        }
-        if (this.f43458I1) {
-            canvas.restore();
-            this.f43458I1 = false;
-        }
-    }
-
-    /* renamed from: M0 */
-    public void mo4586M0(Canvas canvas, View view) {
-        int i;
-        this.f43458I1 = false;
-        if (this.f43470o1) {
-            return;
-        }
-        boolean z = this.f43455F1;
-        h49 h49Var = this.f43465j1;
-        if (z) {
-            int height = h49Var.getHeight();
-            for (int i2 = 0; i2 < h49Var.getChildCount(); i2++) {
-                View childAt = h49Var.getChildAt(i2);
-                int m1530S = RecyclerView.m1530S(childAt);
-                if (m1530S != -1 && m1530S != h49Var.getAdapter().mo408b() - 1) {
-                    height = Math.min(height, childAt.getTop() + (this.f43454E1 ? (int) childAt.getTranslationY() : 0));
-                }
-            }
-            i = height - AbstractC1097nl.m16645M(16.0f);
-        } else {
-            j59 m1556L = h49Var.m1556L(0);
-            int i3 = -AbstractC1097nl.m16645M(16.0f);
-            if (m1556L != null) {
-                View view2 = m1556L.f33188a;
-                i3 = view2.getBottom() - AbstractC1097nl.m16645M(16.0f);
-                if (this.f43454E1) {
-                    i = ((int) view2.getTranslationY()) + i3;
-                }
-            }
-            i = i3;
-        }
-        int i4 = (i - ((this.f43479x1 + this.f43480y1) + this.f43481z1)) + this.f43450A1;
-        if (this.f43475t1 && this.f43476u1) {
-            i4 -= AbstractC1097nl.m16645M(this.f43462M1 == 2 ? 8.0f : 16.0f);
-        }
-        float f = i4;
-        this.f43459J1 = f;
-        mo6746J0(f);
-        int i5 = this.f43462M1;
-        float f2 = 1.0f;
-        iv0 iv0Var = this.f43466k1;
-        if (i5 == 1) {
-            float m16645M = 1.0f - ((AbstractC1097nl.m16645M(16.0f) + i4) / mo7811D0());
-            if (m16645M < 0.0f) {
-                m16645M = 0.0f;
-            }
-            AbstractC1097nl.m16694V3(iv0Var, m16645M != 0.0f, 1.0f, true, this.f43467l1);
-        } else if (i5 == 2) {
-            float max = Math.max(((AbstractC1097nl.m16645M(8.0f) + (i4 - this.f43450A1)) + this.f43480y1) - AbstractC1097nl.f46111m, 0.0f);
-            float m24800e = this.f43453D1.m24800e(false, max == 0.0f ? 1.0f : 0.0f);
-            if (m24800e != 0.0f && m24800e != 1.0f) {
-                canvas.save();
-                canvas.clipRect(0.0f, max, this.f40346b.getMeasuredWidth(), this.f40346b.getMeasuredHeight());
-                this.f43458I1 = true;
-            }
-            this.f43474s1 = m24800e;
-            f2 = AbstractC1097nl.m16687U1(1.0f, 0.5f, m24800e);
-            iv0Var.f50716e.setAlpha(m24800e);
-            mo2088G0(m24800e);
-            iv0Var.f50716e.setScaleX(m24800e);
-            iv0Var.f50716e.setPivotY(r6.getMeasuredHeight() / 2.0f);
-            iv0Var.f50716e.setScaleY(m24800e);
-            oia titleTextView = iv0Var.getTitleTextView();
-            titleTextView.setTranslationX(AbstractC1097nl.m16687U1(AbstractC1097nl.m16645M(21.0f) - titleTextView.getLeft(), 0.0f, m24800e) + 0.0f);
-            if (this.f43457H1) {
-                titleTextView.setTranslationX(((iv0Var.getMeasuredWidth() - titleTextView.getTextWidth()) / 2.0f) - titleTextView.getLeft());
-            }
-            iv0Var.setTranslationY(max);
-            i4 -= AbstractC1097nl.m16702X1(m24800e, 0, AbstractC1097nl.m16645M(13.0f) + (((this.f43478w1 - this.f43479x1) - this.f43480y1) - this.f43481z1));
-            iv0Var.getBackground().setBounds(0, AbstractC1097nl.m16702X1(m24800e, iv0Var.getHeight(), 0), iv0Var.getWidth(), iv0Var.getHeight());
-            boolean z2 = this.f43452C1;
-            if (m24800e > 0.5f) {
-                if (z2) {
-                    this.f43452C1 = false;
-                    iv0Var.setTag(1);
-                }
-            } else if (!z2) {
-                this.f43452C1 = true;
-                iv0Var.setTag(null);
-            }
-        }
-        if (mo6747P0()) {
-            boolean z3 = this instanceof yk0;
-            Drawable drawable = this.f40373q0;
-            if (z3) {
-                drawable.setBounds(-AbstractC1097nl.m16645M(6.0f), i4, AbstractC1097nl.m16645M(6.0f) + view.getMeasuredWidth(), view.getMeasuredHeight());
-            } else {
-                drawable.setBounds(0, i4, view.getMeasuredWidth(), view.getMeasuredHeight());
-            }
-            m15921A0();
-            this.f40373q0.draw(canvas);
-            if (this.f43475t1 && f2 > 0.0f) {
-                int m16645M2 = AbstractC1097nl.m16645M(36.0f);
-                int m16645M3 = AbstractC1097nl.m16645M(20.0f) + i4;
-                float measuredWidth = (view.getMeasuredWidth() - m16645M2) / 2.0f;
-                float f3 = m16645M3;
-                float measuredWidth2 = (view.getMeasuredWidth() + m16645M2) / 2.0f;
-                float m16645M4 = AbstractC1097nl.m16645M(4.0f) + m16645M3;
-                RectF rectF = this.f43477v1;
-                rectF.set(measuredWidth, f3, measuredWidth2, m16645M4);
-                gkb.f24094s0.setColor(gkb.m9653w0(gkb.f24233xj, this.f40306H0));
-                gkb.f24094s0.setAlpha((int) (r15.getAlpha() * f2));
-                canvas.drawRoundRect(rectF, AbstractC1097nl.m16645M(2.0f), AbstractC1097nl.m16645M(2.0f), gkb.f24094s0);
-            }
-        }
-        mo11239H0(canvas, i4);
-    }
-
-    /* renamed from: N0 */
-    public final void m15925N0() {
-        h49 h49Var = this.f43465j1;
-        if (h49Var == null || this.f43464i1 == null || h49Var.getChildCount() <= 0) {
-            return;
-        }
-        View view = null;
-        int i = -1;
-        int i2 = ConnectionsManager.DEFAULT_DATACENTER_ID;
-        for (int i3 = 0; i3 < h49Var.getChildCount(); i3++) {
-            View childAt = h49Var.getChildAt(i3);
-            int m1530S = RecyclerView.m1530S(childAt);
-            if (m1530S >= 0 && childAt.getTop() < i2) {
-                i2 = childAt.getTop();
-                view = childAt;
-                i = m1530S;
-            }
-        }
-        if (view != null) {
-            this.f43460K1 = i;
-            this.f43461L1 = this.f40346b.getTop() + view.getTop();
-            this.f40357e1 = System.currentTimeMillis() + 80;
-        }
-    }
-
-    /* renamed from: O0 */
-    public final void m15926O0() {
-        if (this.f43470o1) {
-            return;
-        }
-        this.f43462M1 = 2;
-        int currentActionBarHeight = C1223a.getCurrentActionBarHeight();
-        this.f43479x1 = currentActionBarHeight;
-        this.f43478w1 = currentActionBarHeight + AbstractC1097nl.f46111m;
-        this.f43480y1 = AbstractC1097nl.m16645M(16.0f);
-        this.f43481z1 = AbstractC1097nl.m16645M(-20.0f);
-        this.f43453D1 = new C1545sm(this.f40346b, 0L, 350L, d03.f10810h);
-        this.f43466k1.f50716e.setPivotX(0.0f);
-        this.f43465j1.setClipToPadding(true);
-    }
-
-    /* renamed from: P0 */
-    public boolean mo6747P0() {
-        return true;
-    }
-
-    /* renamed from: Q0 */
-    public final void m15927Q0() {
-        if (this.f40360f1 != null) {
-            LaunchActivity.f52611F1.m19500H(true, true, true);
-            return;
-        }
-        iv0 iv0Var = this.f43466k1;
-        if (iv0Var != null && iv0Var.getTag() != null) {
-            AbstractC1097nl.m16784n3(this, m15923F0());
-            return;
-        }
-        AbstractC1227e abstractC1227e = this.f43469n1;
-        if (abstractC1227e != null) {
-            AbstractC1097nl.m16784n3(this, abstractC1227e.isLightStatusBar());
-        }
-    }
-
-    /* renamed from: R0 */
-    public void mo15928R0() {
-        iv0 iv0Var = this.f43466k1;
-        if (iv0Var != null) {
-            iv0Var.setTitle(mo703E0());
-        }
-    }
-
-    /* renamed from: S0 */
-    public final void m15929S0() {
-        iv0 iv0Var = this.f43466k1;
-        if (iv0Var == null || TextUtils.equals(mo703E0(), iv0Var.getTitle())) {
-            return;
-        }
-        iv0Var.m18822R(mo703E0(), false, 350L, d03.f10810h);
-    }
-
-    @Override // p000.lu0
-    /* renamed from: b0 */
-    public void mo2094b0() {
-        mo6746J0(this.f43459J1);
-        m15921A0();
-    }
-
-    @Override // p000.lu0, p000.md0
     /* renamed from: f */
-    public final boolean mo9895f() {
-        iv0 iv0Var = this.f43466k1;
-        if (iv0Var != null && iv0Var.getTag() != null) {
-            return m15923F0();
-        }
-        AbstractC1227e abstractC1227e = this.f43469n1;
-        return abstractC1227e != null ? abstractC1227e.isLightStatusBar() : m15923F0();
+    public int f45091f;
+
+    /* renamed from: h */
+    public final C0987km f45092h;
+
+    /* renamed from: n */
+    public int f45093n;
+
+    /* renamed from: r */
+    public final C0987km f45094r;
+
+    /* renamed from: s */
+    public boolean f45095s;
+
+    /* renamed from: w */
+    public final C1025ln f45096w;
+
+    /* renamed from: x */
+    public int f45097x;
+
+    /* renamed from: y */
+    public boolean f45098y;
+
+    public mv0(Context context, ActionBarLayout actionBarLayout) {
+        super(context);
+        this.f45086a = new Paint(1);
+        this.f45087b = true;
+        this.f45088c = false;
+        b03 b03Var = b03.f3708h;
+        this.f45092h = new C0987km(this, 200L, b03Var, 0);
+        this.f45094r = new C0987km(this, 200L, b03Var, 0);
+        this.f45096w = new C1025ln(this, 0L, 200L, b03Var);
+        this.f45097x = sue.f70479w0;
+        this.f45080I = new RectF();
+        this.f45084M = new HashSet();
+        this.f45085N = new HashSet();
+        this.f45089d = actionBarLayout;
+        setNavigationBarColor(w7e.m30898v0(null, w7e.f81399U6, false));
+        kv0 kv0Var = new kv0(this, this);
+        this.f45090e = kv0Var;
+        u2f.m28583l(this, kv0Var);
+        m17142n();
+        m17143o(false);
     }
 
-    /* renamed from: y0 */
-    public final void m15930y0() {
-        h49 h49Var = this.f43465j1;
-        if (h49Var == null || h49Var.getLayoutManager() == null || this.f43460K1 < 0) {
+    /* JADX INFO: Access modifiers changed from: private */
+    public static TextPaint getTextPaint() {
+        if (f45078Q == null) {
+            TextPaint textPaint = new TextPaint(1);
+            f45078Q = textPaint;
+            textPaint.setTypeface(AbstractC0361gm.m8940o());
+            f45078Q.setTextSize(AbstractC0361gm.m8796M(17.0f));
+        }
+        return f45078Q;
+    }
+
+    /* renamed from: p */
+    public static String m17129p(String str) {
+        if (str == null) {
+            return null;
+        }
+        int indexOf = str.indexOf(35);
+        return indexOf >= 0 ? str.substring(0, indexOf + 1) : str;
+    }
+
+    /* renamed from: b */
+    public final void m17130b() {
+        ValueAnimator valueAnimator;
+        ArrayList<lv0> tabs = getTabs();
+        int size = tabs.size();
+        if (size == 0) {
             return;
         }
-        int top = (this.f43461L1 - this.f40346b.getTop()) - h49Var.getPaddingTop();
-        if (h49Var.getLayoutManager() instanceof c16) {
-            ((c16) h49Var.getLayoutManager()).mo3493g1(this.f43460K1, top);
+        lv0 lv0Var = (lv0) AbstractC0409hx.m11227h(1, tabs);
+        LaunchActivity launchActivity = LaunchActivity.f54488L1;
+        vv0 vv0Var = launchActivity == null ? null : launchActivity.f54492A0;
+        if (vv0Var != null && (valueAnimator = vv0Var.f79964d) != null) {
+            valueAnimator.cancel();
+            vv0Var.f79964d = null;
         }
-        this.f43460K1 = -1;
+        if (size == 1 || vv0Var == null) {
+            m17133e(lv0Var);
+        } else {
+            vv0Var.m30404f();
+        }
     }
 
-    /* renamed from: z0 */
-    public boolean mo15931z0(View view, float f, float f2) {
+    /* renamed from: c */
+    public final jv0 m17131c(lv0 lv0Var) {
+        ArrayList<jv0> tabDrawables = getTabDrawables();
+        for (int i = 0; i < tabDrawables.size(); i++) {
+            if (tabDrawables.get(i).f35306a == lv0Var) {
+                return tabDrawables.get(i);
+            }
+        }
+        return null;
+    }
+
+    /* renamed from: d */
+    public final void m17132d(RectF rectF, float f) {
+        rectF.set(AbstractC0361gm.m8796M(4.0f), (getHeight() - AbstractC0361gm.m8796M(4.0f)) - AbstractC0361gm.m8796M(50.0f), getWidth() - AbstractC0361gm.m8796M(4.0f), getHeight() - AbstractC0361gm.m8796M(4.0f));
+        rectF.offset(0.0f, (-AbstractC0361gm.m8796M(8.0f)) * f);
+        float m8848W1 = AbstractC0361gm.m8848W1(1.0f, 0.95f, Math.abs(f));
+        float centerX = rectF.centerX();
+        float centerY = rectF.centerY();
+        float width = rectF.width();
+        float height = rectF.height();
+        float f2 = (width / 2.0f) * m8848W1;
+        rectF.left = centerX - f2;
+        rectF.right = centerX + f2;
+        float f3 = (height / 2.0f) * m8848W1;
+        rectF.top = centerY - f3;
+        rectF.bottom = centerY + f3;
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        Canvas canvas2;
+        getTabs();
+        ArrayList<jv0> tabDrawables = getTabDrawables();
+        if (this.f45082K > 0.0f) {
+            this.f45086a.setColor(this.f45092h.m14576a(this.f45091f, false));
+            super.dispatchDraw(canvas);
+            int m14576a = this.f45094r.m14576a(this.f45093n, false);
+            float m15743e = this.f45096w.m15743e(this.f45095s);
+            if (this.f45087b) {
+                int i = 0;
+                while (i < tabDrawables.size()) {
+                    jv0 jv0Var = tabDrawables.get(i);
+                    float m13738c = jv0Var.m13738c();
+                    float m13737b = jv0Var.m13737b();
+                    if (m13737b <= 0.0f || m13738c > 1.99f) {
+                        canvas2 = canvas;
+                    } else {
+                        RectF rectF = this.f45080I;
+                        m17132d(rectF, m13738c);
+                        jv0Var.f35328w = 0.0f;
+                        boolean z = m15743e > 0.5f;
+                        jv0Var.f35318m = m14576a;
+                        jv0Var.f35320o = z;
+                        canvas2 = canvas;
+                        jv0Var.m13736a(AbstractC0361gm.m8796M(18.0f), m13737b, 1.0f, canvas2, rectF);
+                    }
+                    i++;
+                    canvas = canvas2;
+                }
+            }
+        }
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public final boolean dispatchHoverEvent(MotionEvent motionEvent) {
+        kv0 kv0Var;
+        if (!this.f45087b || getTabs().isEmpty() || (kv0Var = this.f45090e) == null || !kv0Var.m4429f(motionEvent)) {
+            return super.dispatchHoverEvent(motionEvent);
+        }
         return true;
     }
 
-    /* renamed from: G0 */
-    public void mo2088G0(float f) {
+    /* renamed from: e */
+    public final void m17133e(lv0 lv0Var) {
+        pr1 pr1Var;
+        jo1 jo1Var;
+        AbstractC1224e m20503Q = LaunchActivity.m20503Q();
+        if (m20503Q == null || m20503Q.getParentActivity() == null) {
+            return;
+        }
+        boolean z = m20503Q instanceof pr1;
+        byte b = 1;
+        if (z && (jo1Var = (pr1Var = (pr1) m20503Q).f60541e0) != null) {
+            jo1Var.m19892W();
+            pr1Var.f60541e0.m19874R0(true, false, true);
+        }
+        if (lv0Var.f41732J == null) {
+            new C1703x0(this, lv0Var, (byte) 9).mo153a(m20503Q);
+            if (lv0Var.f41725C) {
+                if (z && ((pr1) m20503Q).mo9326a() == lv0Var.f41735a.f27502c) {
+                    return;
+                }
+                this.f45088c = true;
+                AbstractC0361gm.m8914i3(new eu0(this, m20503Q, pr1.m23493ra(lv0Var.f41735a.f27502c), b), 220L);
+                return;
+            }
+            return;
+        }
+        AbstractC1224e sheetFragment = this.f45089d.getSheetFragment();
+        C1290l c1290l = lv0Var.f41732J;
+        C1699wx c1699wx = c1290l.f56501O;
+        gv0.m9285a(c1699wx);
+        sheetFragment.addSheet(c1699wx);
+        C1662vx c1662vx = c1699wx.f84152c;
+        c1699wx.f84156h = false;
+        c1699wx.f84157n = false;
+        ValueAnimator valueAnimator = c1699wx.f84142H;
+        if (valueAnimator != null) {
+            valueAnimator.cancel();
+        }
+        ValueAnimator valueAnimator2 = c1699wx.f84143I;
+        if (valueAnimator2 != null) {
+            valueAnimator2.cancel();
+        }
+        c1699wx.f84162y = 0.0f;
+        c1699wx.f84161x = 0.0f;
+        c1699wx.m31439r();
+        c1699wx.m31434A();
+        c1662vx.invalidate();
+        c1662vx.requestLayout();
+        c1290l.m21626W(sheetFragment.getParentActivity(), sheetFragment);
+        c1699wx.m31438q(sheetFragment);
+        c1699wx.m31437o();
+        m17136h(this.f45097x, lv0Var, false);
     }
 
-    /* renamed from: J0 */
-    public void mo6746J0(float f) {
+    /* renamed from: f */
+    public final void m17134f() {
+        ArrayList<lv0> tabs = getTabs();
+        ArrayList<jv0> tabDrawables = getTabDrawables();
+        for (int i = 0; i < tabs.size(); i++) {
+            tabs.get(i).m15952a();
+        }
+        tabs.clear();
+        for (int i2 = 0; i2 < tabDrawables.size(); i2++) {
+            tabDrawables.get(i2).f35309d = -1;
+        }
+        m17142n();
+        m17143o(true);
+        invalidate();
+        tabs.isEmpty();
     }
 
-    /* renamed from: K0 */
-    public void mo704K0(fja fjaVar) {
+    /* renamed from: g */
+    public final void m17135g(lv0 lv0Var, twe tweVar) {
+        String str;
+        if (lv0Var == null) {
+            tweVar.mo153a(Boolean.TRUE);
+            return;
+        }
+        if (!lv0Var.f41759y) {
+            m17136h(this.f45097x, lv0Var, true);
+            tweVar.mo153a(Boolean.TRUE);
+            return;
+        }
+        ioc m25713b2 = ra7.m25539w1(lv0Var.f41735a.f27500a).m25713b2(Long.valueOf(lv0Var.f41735a.f27502c));
+        if (m25713b2 != null) {
+            str = ws2.m31303m(0, m25713b2.first_name, m25713b2.last_name);
+        } else {
+            hlf hlfVar = lv0Var.f41735a;
+            str = hlfVar.f27506g == 6 ? hlfVar.f27504e : null;
+        }
+        boolean[] zArr = {false};
+        AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(getContext());
+        DialogC1643ve dialogC1643ve = alertDialog$Builder.f52302a;
+        dialogC1643ve.f78612V = str;
+        dialogC1643ve.f78616X = x96.m31732M0(2131752860, null);
+        alertDialog$Builder.m19728j(x96.m31732M0(2131752859, null), new C1057mi(this, zArr, lv0Var, tweVar, r9));
+        alertDialog$Builder.m19725g(x96.m31732M0(2131752532, null), new C1681wf(zArr, (Object) tweVar, (Object) r9, (byte) 8));
+        DialogC1643ve[] dialogC1643veArr = {dialogC1643ve};
+        dialogC1643ve.setOnDismissListener(new hv0(zArr, tweVar));
+        dialogC1643veArr[0].show();
+        z8e.m33887W((TextView) dialogC1643veArr[0].m30057d(-1), w7e.f81777k7, null);
     }
 
-    /* renamed from: H0 */
-    public void mo11239H0(Canvas canvas, int i) {
+    public Paint getBackgroundPaint() {
+        return this.f45086a;
     }
 
-    /* renamed from: I0 */
-    public void mo4585I0(int i, int i2) {
+    public int getExpandedHeight() {
+        int size = getTabs().size();
+        if (size == 0) {
+            return 0;
+        }
+        return size == 1 ? AbstractC0361gm.m8796M(60.0f) : AbstractC0361gm.m8796M(68.0f);
     }
 
-    /* JADX WARN: Illegal instructions before constructor call */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public mv0(AbstractC1227e abstractC1227e, boolean z, boolean z2, ckb ckbVar) {
-        this(r0, abstractC1227e, new lv0(r1));
-        Activity parentActivity = abstractC1227e.getParentActivity();
-        lv0 lv0Var = new lv0();
-        lv0Var.f40440a = z;
-        lv0Var.f40442c = false;
-        lv0Var.f40443d = z2;
-        lv0Var.f40446g = ckbVar;
+    public ArrayList<jv0> getTabDrawables() {
+        int i = this.f45097x;
+        Integer valueOf = Integer.valueOf(i);
+        HashMap hashMap = f45077P;
+        ArrayList<jv0> arrayList = (ArrayList) hashMap.get(valueOf);
+        if (arrayList != null) {
+            return arrayList;
+        }
+        Integer valueOf2 = Integer.valueOf(i);
+        ArrayList<jv0> arrayList2 = new ArrayList<>();
+        hashMap.put(valueOf2, arrayList2);
+        return arrayList2;
     }
 
-    /* JADX WARN: Illegal instructions before constructor call */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public mv0(Context context, AbstractC1227e abstractC1227e, boolean z, boolean z2, ckb ckbVar) {
-        this(context, abstractC1227e, new lv0(r0));
-        lv0 lv0Var = new lv0();
-        lv0Var.f40440a = z;
-        lv0Var.f40442c = z2;
-        lv0Var.f40443d = false;
-        lv0Var.f40446g = ckbVar;
+    public ArrayList<lv0> getTabs() {
+        int i = this.f45097x;
+        Integer valueOf = Integer.valueOf(i);
+        HashMap hashMap = f45076O;
+        ArrayList<lv0> arrayList = (ArrayList) hashMap.get(valueOf);
+        if (arrayList != null) {
+            return arrayList;
+        }
+        Integer valueOf2 = Integer.valueOf(i);
+        ArrayList<lv0> arrayList2 = new ArrayList<>();
+        hashMap.put(valueOf2, arrayList2);
+        return arrayList2;
     }
 
-    /* JADX WARN: Illegal instructions before constructor call */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public mv0(int i, ckb ckbVar, Context context, boolean z) {
-        this(context, (AbstractC1227e) null, new lv0(r0));
-        lv0 lv0Var = new lv0();
-        lv0Var.f40440a = z;
-        lv0Var.f40442c = false;
-        lv0Var.f40443d = false;
-        lv0Var.f40445f = i;
-        lv0Var.f40446g = ckbVar;
+    /* renamed from: h */
+    public final boolean m17136h(int i, lv0 lv0Var, boolean z) {
+        Integer valueOf = Integer.valueOf(i);
+        HashMap hashMap = f45076O;
+        ArrayList arrayList = (ArrayList) hashMap.get(valueOf);
+        if (arrayList == null) {
+            Integer valueOf2 = Integer.valueOf(i);
+            ArrayList arrayList2 = new ArrayList();
+            hashMap.put(valueOf2, arrayList2);
+            arrayList = arrayList2;
+        }
+        Integer valueOf3 = Integer.valueOf(i);
+        HashMap hashMap2 = f45077P;
+        ArrayList arrayList3 = (ArrayList) hashMap2.get(valueOf3);
+        if (arrayList3 == null) {
+            Integer valueOf4 = Integer.valueOf(i);
+            arrayList3 = new ArrayList();
+            hashMap2.put(valueOf4, arrayList3);
+        }
+        arrayList.remove(lv0Var);
+        if (z) {
+            lv0Var.m15952a();
+        }
+        for (int i2 = 0; i2 < arrayList3.size(); i2++) {
+            jv0 jv0Var = (jv0) arrayList3.get(i2);
+            int indexOf = arrayList.indexOf(jv0Var.f35306a);
+            jv0Var.f35309d = indexOf;
+            if (indexOf >= 0) {
+                jv0Var.f35308c = indexOf;
+            }
+        }
+        m17142n();
+        AbstractC0361gm.m8914i3(new eu0((Object) this, (Object) arrayList3, (Object) lv0Var, (byte) 2), 320L);
+        m17143o(true);
+        invalidate();
+        kv0 kv0Var = this.f45090e;
+        if (kv0Var != null) {
+            kv0Var.m4432i();
+        }
+        return arrayList.isEmpty();
     }
 
-    /* JADX WARN: Illegal instructions before constructor call */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public mv0(Context context, AbstractC1227e abstractC1227e, boolean z, boolean z2, int i, ckb ckbVar) {
-        this(context, abstractC1227e, new lv0(r0));
-        lv0 lv0Var = new lv0();
-        lv0Var.f40440a = z;
-        lv0Var.f40442c = false;
-        lv0Var.f40443d = false;
-        lv0Var.f40444e = z2;
-        lv0Var.f40445f = i;
-        lv0Var.f40446g = ckbVar;
+    /* renamed from: i */
+    public final void m17137i(int i, boolean z) {
+        if (i != this.f45091f) {
+            ActionBarLayout actionBarLayout = this.f45089d;
+            if (!actionBarLayout.f52201U || actionBarLayout.f52211a0) {
+                z = false;
+            }
+            this.f45091f = i;
+            int m30888s = w7e.m30888s(i, w7e.m30884q1((AbstractC0361gm.m8741B(i) > 0.721f ? 1 : (AbstractC0361gm.m8741B(i) == 0.721f ? 0 : -1)) < 0 ? 0.08f : 0.75f, -1));
+            this.f45093n = m30888s;
+            this.f45095s = AbstractC0361gm.m8741B(m30888s) < 0.721f;
+            if (!z) {
+                this.f45092h.m14576a(this.f45091f, true);
+                this.f45094r.m14576a(this.f45093n, true);
+                this.f45096w.m15745g(this.f45095s, true);
+            }
+            invalidate();
+        }
     }
 
-    /* JADX WARN: Illegal instructions before constructor call */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public mv0(ckb ckbVar, Context context, boolean z) {
-        this(context, (AbstractC1227e) null, new lv0(r0));
-        lv0 lv0Var = new lv0();
-        lv0Var.f40440a = z;
-        lv0Var.f40441b = 2;
-        lv0Var.f40442c = false;
-        lv0Var.f40443d = false;
-        lv0Var.f40444e = false;
-        lv0Var.f40445f = 2;
-        lv0Var.f40446g = ckbVar;
+    /* renamed from: j */
+    public final boolean m17138j(float f, float f2, int i) {
+        ArrayList<lv0> tabs = getTabs();
+        ArrayList<jv0> tabDrawables = getTabDrawables();
+        if (this.f45087b) {
+            lv0 lv0Var = tabs.isEmpty() ? null : tabs.get(0);
+            jv0 m17131c = m17131c(lv0Var);
+            if (m17131c != null) {
+                uk9 uk9Var = m17131c.f35317l;
+                float m13738c = m17131c.m13738c();
+                RectF rectF = this.f45080I;
+                m17132d(rectF, m13738c);
+                if (i == 0 || i == 2) {
+                    boolean contains = uk9Var.getBounds().contains((int) (f - rectF.left), (int) (f2 - rectF.centerY()));
+                    this.f45098y = contains;
+                    this.f45079H = !contains && rectF.contains(f, f2);
+                    uk9Var.setState(this.f45098y ? new int[]{R.attr.state_pressed, R.attr.state_enabled} : new int[0]);
+                } else {
+                    byte b = 3;
+                    if (i == 1 || i == 3) {
+                        if (this.f45079H && i == 1) {
+                            m17130b();
+                        } else if (this.f45098y && i == 1) {
+                            m17135g(lv0Var, new C1806zs(b));
+                        }
+                        this.f45098y = false;
+                        this.f45079H = false;
+                        uk9Var.setState(new int[0]);
+                    }
+                }
+                for (int i2 = 0; i2 < tabDrawables.size(); i2++) {
+                    if (tabDrawables.get(i2) != m17131c) {
+                        tabDrawables.get(i2).f35317l.setState(new int[0]);
+                    }
+                }
+            } else {
+                this.f45079H = false;
+                this.f45098y = false;
+            }
+        } else {
+            this.f45079H = false;
+            this.f45098y = false;
+        }
+        return this.f45079H || this.f45098y;
     }
 
-    /* JADX WARN: Illegal instructions before constructor call */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public mv0(AbstractC1227e abstractC1227e, boolean z) {
-        this(r0, abstractC1227e, new lv0(r1));
-        Activity parentActivity = abstractC1227e.getParentActivity();
-        lv0 lv0Var = new lv0();
-        lv0Var.f40440a = false;
-        lv0Var.f40442c = z;
-        lv0Var.f40446g = abstractC1227e.getResourceProvider();
+    /* renamed from: k */
+    public final lv0 m17139k(h27 h27Var) {
+        TLRPC.Message message;
+        TLRPC.MessageMedia messageMedia;
+        brc brcVar;
+        if (h27Var == null || (message = h27Var.f25345k) == null || (messageMedia = message.media) == null || (brcVar = messageMedia.webpage) == null) {
+            return null;
+        }
+        return m17140l(brcVar);
+    }
+
+    /* renamed from: l */
+    public final lv0 m17140l(brc brcVar) {
+        if (brcVar == null) {
+            return null;
+        }
+        ArrayList<lv0> tabs = getTabs();
+        for (int i = 0; i < tabs.size(); i++) {
+            lv0 lv0Var = tabs.get(i);
+            C1290l c1290l = lv0Var.f41732J;
+            if (c1290l != null && !c1290l.f56538h0.isEmpty()) {
+                Object m11227h = AbstractC0409hx.m11227h(1, lv0Var.f41732J.f56538h0);
+                if ((m11227h instanceof brc) && ((brc) m11227h).f6045id == brcVar.f6045id) {
+                    m17133e(lv0Var);
+                    return lv0Var;
+                }
+            }
+        }
+        return null;
+    }
+
+    /* renamed from: m */
+    public final lv0 m17141m(hlf hlfVar) {
+        Integer valueOf = Integer.valueOf(this.f45097x);
+        HashMap hashMap = f45076O;
+        ArrayList arrayList = (ArrayList) hashMap.get(valueOf);
+        if (arrayList == null) {
+            Integer valueOf2 = Integer.valueOf(this.f45097x);
+            ArrayList arrayList2 = new ArrayList();
+            hashMap.put(valueOf2, arrayList2);
+            arrayList = arrayList2;
+        }
+        for (int i = 0; i < arrayList.size(); i++) {
+            lv0 lv0Var = (lv0) arrayList.get(i);
+            if (hlfVar.equals(lv0Var.f41735a)) {
+                m17133e(lv0Var);
+                return lv0Var;
+            }
+        }
+        return null;
+    }
+
+    /* renamed from: n */
+    public final void m17142n() {
+        CharSequence m28181m;
+        ArrayList<lv0> tabs = getTabs();
+        ArrayList<jv0> tabDrawables = getTabDrawables();
+        CharSequence charSequence = null;
+        for (int i = 0; i < tabDrawables.size(); i++) {
+            jv0 jv0Var = tabDrawables.get(i);
+            if (tabs.size() <= 1 || jv0Var.f35308c != 0) {
+                m28181m = ts3.m28181m(jv0Var.f35306a.mo5543b(), getTextPaint().getFontMetricsInt(), false, null, 0);
+                jv0Var.f35327v = null;
+            } else {
+                m28181m = ts3.m28181m(x96.m31720G(tabs.size() - 1, "BotMoreTabs", jv0Var.f35306a.mo5543b()), getTextPaint().getFontMetricsInt(), false, null, 0);
+                if (m28181m == null) {
+                    jv0Var.f35327v = null;
+                } else {
+                    jv0Var.f35327v = new m4e(m28181m, 17.0f, AbstractC0361gm.m8940o());
+                }
+            }
+            charSequence = m28181m;
+        }
+        if (tabs.isEmpty()) {
+            setImportantForAccessibility(2);
+            setContentDescription(x96.m31752a0(null, null, 2131754744, ""));
+        } else {
+            setImportantForAccessibility(1);
+            if (charSequence == null) {
+                charSequence = "";
+            }
+            setContentDescription(x96.m31752a0(null, null, 2131754744, charSequence));
+        }
+    }
+
+    /* renamed from: o */
+    public final void m17143o(boolean z) {
+        if (this.f45083L != getExpandedHeight()) {
+            ValueAnimator valueAnimator = this.f45081J;
+            if (valueAnimator != null) {
+                this.f45081J = null;
+                valueAnimator.cancel();
+            }
+            this.f45083L = getExpandedHeight();
+            Iterator it = this.f45085N.iterator();
+            while (it.hasNext()) {
+                ((Runnable) it.next()).run();
+            }
+            if (z) {
+                ValueAnimator ofFloat = ValueAnimator.ofFloat(this.f45082K, this.f45083L);
+                this.f45081J = ofFloat;
+                ofFloat.addUpdateListener(new C0302f0(this, (byte) 22));
+                this.f45081J.addListener(new C0339g0(this, (byte) 29));
+                this.f45081J.setDuration(250L);
+                this.f45081J.setInterpolator(AbstractC0276eb.f14812w);
+                this.f45081J.start();
+            } else {
+                this.f45082K = this.f45083L;
+                invalidate();
+            }
+            Object parent = getParent();
+            if (parent instanceof View) {
+                WeakHashMap weakHashMap = u2f.f74178a;
+                k2f.m13969c((View) parent);
+            }
+        }
+    }
+
+    @Override // android.view.View
+    public final boolean onTouchEvent(MotionEvent motionEvent) {
+        return m17138j(motionEvent.getX(), motionEvent.getY(), motionEvent.getAction()) || super.onTouchEvent(motionEvent);
+    }
+
+    public void setCurrentAccount(int i) {
+        if (this.f45097x != i) {
+            this.f45097x = i;
+            m17143o(false);
+            invalidate();
+        }
+    }
+
+    public void setNavigationBarColor(int i) {
+        m17137i(i, true);
+    }
+
+    public void setupTab(jv0 jv0Var) {
+        int m14576a = this.f45094r.m14576a(this.f45093n, false);
+        float m15743e = this.f45096w.m15743e(this.f45095s);
+        jv0Var.f35328w = 0.0f;
+        boolean z = m15743e > 0.5f;
+        jv0Var.f35318m = m14576a;
+        jv0Var.f35320o = z;
+    }
+
+    @Override // android.view.View
+    public final boolean verifyDrawable(Drawable drawable) {
+        super.verifyDrawable(drawable);
+        return true;
     }
 }

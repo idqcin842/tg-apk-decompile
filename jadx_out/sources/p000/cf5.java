@@ -1,129 +1,89 @@
 package p000;
 
-import android.graphics.Bitmap;
-import android.os.AsyncTask;
-import java.io.BufferedReader;
-import java.io.InputStreamReader;
-import java.net.HttpURLConnection;
-import java.net.URL;
-import java.util.HashMap;
-import java.util.Map;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Rect;
+import android.text.TextPaint;
+import android.util.TypedValue;
+import org.telegram.p006ui.Components.EditTextBoldCursor;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class cf5 extends AsyncTask {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public class cf5 extends EditTextBoldCursor {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f8260a = 0;
+    /* renamed from: Q1 */
+    public final TextPaint f8265Q1;
 
-    /* renamed from: b */
-    public final HashMap f8261b = new HashMap();
+    /* renamed from: R1 */
+    public String f8266R1;
 
-    /* renamed from: c */
-    public Exception f8262c;
+    /* renamed from: S1 */
+    public final Rect f8267S1;
 
-    /* renamed from: d */
-    public final v8c f8263d;
-
-    public cf5(C1457qa c1457qa) {
-        this.f8263d = c1457qa;
+    public cf5(Context context) {
+        super(context);
+        TextPaint textPaint = new TextPaint(1);
+        this.f8265Q1 = textPaint;
+        this.f8267S1 = new Rect();
+        textPaint.setColor(w7e.m30898v0(null, w7e.f80961B6, false));
     }
 
-    @Override // android.os.AsyncTask
-    public final Object doInBackground(Object[] objArr) {
-        byte b = this.f8260a;
-        HashMap hashMap = this.f8261b;
-        switch (b) {
-            case 0:
-                try {
-                    HttpURLConnection httpURLConnection = (HttpURLConnection) new URL(((String[]) objArr)[0]).openConnection();
-                    for (Map.Entry entry : hashMap.entrySet()) {
-                        if (entry.getKey() != null && entry.getValue() != null) {
-                            httpURLConnection.setRequestProperty((String) entry.getKey(), (String) entry.getValue());
-                        }
-                    }
-                    httpURLConnection.setRequestMethod("GET");
-                    httpURLConnection.setDoInput(true);
-                    int responseCode = httpURLConnection.getResponseCode();
-                    if (responseCode < 200 || responseCode >= 300) {
-                        httpURLConnection.disconnect();
-                        break;
-                    } else if (httpURLConnection.getContentType() == null || !httpURLConnection.getContentType().contains("svg")) {
-                        break;
-                    } else {
-                        break;
-                    }
-                } catch (Exception e) {
-                    this.f8262c = e;
-                    return null;
+    public String getHintText() {
+        return this.f8266R1;
+    }
+
+    @Override // org.telegram.p006ui.Components.EditTextBoldCursor, p000.yq3, android.widget.TextView, android.view.View
+    public void onDraw(Canvas canvas) {
+        Canvas canvas2;
+        if (this.f8266R1 != null && length() < this.f8266R1.length()) {
+            int i = 0;
+            float f = 0.0f;
+            while (i < this.f8266R1.length()) {
+                int length = length();
+                TextPaint textPaint = this.f8265Q1;
+                float measureText = i < length ? getPaint().measureText(getText(), i, i + 1) : textPaint.measureText(this.f8266R1, i, i + 1);
+                if (i < length()) {
+                    f += measureText;
+                    canvas2 = canvas;
+                } else {
+                    int color = textPaint.getColor();
+                    canvas.save();
+                    String str = this.f8266R1;
+                    textPaint.getTextBounds(str, 0, str.length(), this.f8267S1);
+                    mo3420B(i);
+                    canvas2 = canvas;
+                    canvas2.drawText(this.f8266R1, i, i + 1, f, (r5.height() + getHeight()) / 2.0f, (Paint) textPaint);
+                    f += measureText;
+                    canvas2.restore();
+                    textPaint.setColor(color);
                 }
-                break;
-            default:
-                try {
-                    HttpURLConnection httpURLConnection2 = (HttpURLConnection) new URL(((String[]) objArr)[0]).openConnection();
-                    for (Map.Entry entry2 : hashMap.entrySet()) {
-                        if (entry2.getKey() != null && entry2.getValue() != null) {
-                            httpURLConnection2.setRequestProperty((String) entry2.getKey(), (String) entry2.getValue());
-                        }
-                    }
-                    httpURLConnection2.setRequestMethod("GET");
-                    httpURLConnection2.setDoInput(true);
-                    int responseCode2 = httpURLConnection2.getResponseCode();
-                    BufferedReader bufferedReader = (responseCode2 < 200 || responseCode2 >= 300) ? new BufferedReader(new InputStreamReader(httpURLConnection2.getErrorStream())) : new BufferedReader(new InputStreamReader(httpURLConnection2.getInputStream()));
-                    StringBuilder sb = new StringBuilder();
-                    while (true) {
-                        String readLine = bufferedReader.readLine();
-                        if (readLine == null) {
-                            bufferedReader.close();
-                            break;
-                        } else {
-                            sb.append(readLine);
-                        }
-                    }
-                } catch (Exception e2) {
-                    this.f8262c = e2;
-                    return null;
-                }
-                break;
+                i++;
+                canvas = canvas2;
+            }
         }
-        return null;
+        super.onDraw(canvas);
     }
 
-    @Override // android.os.AsyncTask
-    public final void onPostExecute(Object obj) {
-        byte b = this.f8260a;
-        v8c v8cVar = this.f8263d;
-        switch (b) {
-            case 0:
-                Bitmap bitmap = (Bitmap) obj;
-                lp9 lp9Var = (lp9) v8cVar;
-                if (lp9Var != null) {
-                    if (this.f8262c != null) {
-                        lp9Var.mo82a(null);
-                        break;
-                    } else {
-                        lp9Var.mo82a(bitmap);
-                        break;
-                    }
-                }
-                break;
-            default:
-                String str = (String) obj;
-                C1457qa c1457qa = (C1457qa) v8cVar;
-                if (c1457qa != null) {
-                    if (this.f8262c != null) {
-                        c1457qa.mo82a(null);
-                        break;
-                    } else {
-                        c1457qa.mo82a(str);
-                        break;
-                    }
-                }
-                break;
-        }
+    @Override // p000.yq3, android.widget.TextView, android.view.View
+    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
+        super.onLayout(z, i, i2, i3, i4);
+        invalidate();
     }
 
-    public cf5(lp9 lp9Var) {
-        this.f8263d = lp9Var;
+    public void setHintText(String str) {
+        this.f8266R1 = str;
+        invalidate();
+        setText(getText());
+    }
+
+    @Override // org.telegram.p006ui.Components.EditTextBoldCursor, android.widget.TextView
+    public void setTextSize(int i, float f) {
+        super.setTextSize(i, f);
+        this.f8265Q1.setTextSize(TypedValue.applyDimension(i, f, getResources().getDisplayMetrics()));
+    }
+
+    /* renamed from: B */
+    public void mo3420B(int i) {
     }
 }

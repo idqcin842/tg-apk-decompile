@@ -1,10 +1,40 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public abstract class jfe {
-    /* renamed from: a */
-    public static float m13250a(float f) {
-        return 1.0f - foe.m7753a(f, 0.0f, 1.0f);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public enum jfe extends mge {
+    public jfe() {
+        super("CommentStart", 44);
+    }
+
+    @Override // p000.mge
+    /* renamed from: c */
+    public final void mo649c(wde wdeVar, qh1 qh1Var) {
+        mde mdeVar = wdeVar.f82677n;
+        char m24817d = qh1Var.m24817d();
+        lfe lfeVar = mge.f43882n0;
+        if (m24817d == 0) {
+            wdeVar.m31005m(this);
+            mdeVar.f43639e.append((char) 65533);
+            wdeVar.f82666c = lfeVar;
+            return;
+        }
+        if (m24817d == '-') {
+            wdeVar.f82666c = mge.f43880m0;
+            return;
+        }
+        hee heeVar = mge.f43861a;
+        if (m24817d == '>') {
+            wdeVar.m31005m(this);
+            wdeVar.m31001i();
+            wdeVar.f82666c = heeVar;
+        } else if (m24817d != 65535) {
+            mdeVar.f43639e.append(m24817d);
+            wdeVar.f82666c = lfeVar;
+        } else {
+            wdeVar.m31004l(this);
+            wdeVar.m31001i();
+            wdeVar.f82666c = heeVar;
+        }
     }
 }

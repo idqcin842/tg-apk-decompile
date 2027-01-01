@@ -1,26 +1,30 @@
-.class public abstract Lkpd;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Lkpd;
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# direct methods
-.method public static a(Landroid/os/Bundle;)Ljava/lang/Object;
-    .locals 2
+# instance fields
+.field public version:I
+
+
+# virtual methods
+.method public final deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+    .locals 1
 
     .line 1
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+    new-instance p0, Lwod;
 
     .line 2
     .line 3
-    const/16 v1, 0x22
+    const/4 v0, 0x3
 
     .line 4
-    .line 5
-    if-lt v0, v1, :cond_0
+    invoke-direct {p0, v0}, Lwod;-><init>(B)V
 
+    .line 5
     .line 6
     .line 7
-    invoke-static {p0}, Lr4;->f(Landroid/os/Bundle;)Ljava/lang/Object;
+    invoke-static {p1, p2, p3, p0}, Lorg/telegram/tgnet/Vector;->TLDeserialize(Lorg/telegram/tgnet/InputSerializedData;IZLorg/telegram/tgnet/Vector$TLDeserializer;)Lorg/telegram/tgnet/Vector;
 
     .line 8
     .line 9
@@ -29,43 +33,41 @@
 
     .line 11
     return-object p0
+.end method
 
+.method public final getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "messages.getVoipModels"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, 0x208de40b
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget p0, p0, Lkpd;->version:I
+
+    .line 8
+    .line 9
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 10
+    .line 11
     .line 12
-    :cond_0
-    const-string v0, "RESULT_DATA"
-
-    .line 13
-    .line 14
-    invoke-virtual {p0, v0}, Landroid/os/Bundle;->getParcelable(Ljava/lang/String;)Landroid/os/Parcelable;
-
-    .line 15
-    .line 16
-    .line 17
-    move-result-object p0
-
-    .line 18
-    const-class v0, Landroid/content/Intent;
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, p0}, Ljava/lang/Class;->isInstance(Ljava/lang/Object;)Z
-
-    .line 21
-    .line 22
-    .line 23
-    move-result v0
-
-    .line 24
-    if-eqz v0, :cond_1
-
-    .line 25
-    .line 26
-    return-object p0
-
-    .line 27
-    :cond_1
-    const/4 p0, 0x0
-
-    .line 28
-    return-object p0
+    return-void
 .end method

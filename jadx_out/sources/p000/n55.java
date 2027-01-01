@@ -1,17 +1,42 @@
 package p000;
 
-import android.view.View;
-import org.telegram.tgnet.TLObject;
+import android.os.SystemClock;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class n55 extends g85 {
-    @Override // p000.g85, android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        if (AbstractC1097nl.m16672R1()) {
-            super.onMeasure(View.MeasureSpec.makeMeasureSpec(Math.min(AbstractC1097nl.m16645M(420.0f), View.MeasureSpec.getSize(i)), TLObject.FLAG_30), i2);
-        } else {
-            super.onMeasure(i, i2);
-        }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class n55 {
+
+    /* renamed from: a */
+    public final ni7 f45853a;
+
+    /* renamed from: b */
+    public final l55 f45854b;
+
+    /* renamed from: c */
+    public final long f45855c = SystemClock.uptimeMillis();
+
+    /* renamed from: d */
+    public boolean f45856d;
+
+    /* renamed from: e */
+    public boolean f45857e;
+
+    /* renamed from: f */
+    public boolean f45858f;
+
+    /* renamed from: g */
+    public Runnable f45859g;
+
+    /* renamed from: h */
+    public gw2 f45860h;
+
+    public n55(ni7 ni7Var, l55 l55Var) {
+        this.f45853a = ni7Var;
+        this.f45854b = l55Var;
+    }
+
+    /* renamed from: a */
+    public final boolean m17400a() {
+        return SystemClock.uptimeMillis() - this.f45855c < 700;
     }
 }

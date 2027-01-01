@@ -1,41 +1,74 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class fve {
+import java.util.ArrayList;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class fve implements Runnable {
+
     /* renamed from: a */
-    public static final Object m8021a(long j, tn4 tn4Var, ju2 ju2Var) {
-        Object gn2Var;
-        Object m6897C;
-        if (j <= 0) {
-            throw new pob("Timed out immediately", null);
+    public final /* synthetic */ byte f19415a;
+
+    /* renamed from: b */
+    public final /* synthetic */ lve f19416b;
+
+    public /* synthetic */ fve(lve lveVar, byte b) {
+        this.f19415a = b;
+        this.f19416b = lveVar;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f19415a;
+        lve lveVar = this.f19416b;
+        switch (b) {
+            case 0:
+                lveVar.m15968Y0(true);
+                break;
+            case 1:
+                lveVar.f41818X1.setVisibility(8);
+                break;
+            case 2:
+                lveVar.m15964U0();
+                lveVar.m15972c1(true, false);
+                break;
+            case 3:
+                fg7 fg7Var = lveVar.f41814T1;
+                fg7Var.f61681b.m20115s(x96.m31732M0(2131745398, null), true);
+                break;
+            case 4:
+                fg7 fg7Var2 = lveVar.f41814T1;
+                fg7Var2.f61681b.m20115s(x96.m31732M0(2131749339, null), true);
+                break;
+            case 5:
+                lveVar.m15964U0();
+                lveVar.m15972c1(true, false);
+                break;
+            case 6:
+                lveVar.f41818X1.setVisibility(8);
+                break;
+            case 7:
+                ArrayList arrayList = lveVar.f41823c2;
+                if (arrayList.isEmpty()) {
+                    arrayList.addAll(dq6.m5214e0(lveVar.f6389a).f12979m1);
+                    lveVar.m15971b1(true, true);
+                    break;
+                }
+                break;
+            case 8:
+                lveVar.m15964U0();
+                lveVar.m15972c1(true, false);
+                break;
+            case 9:
+                lveVar.m15971b1(true, true);
+                break;
+            case 10:
+                lveVar.dismiss();
+                break;
+            default:
+                lveVar.m15964U0();
+                lveVar.m15972c1(true, false);
+                break;
         }
-        qob qobVar = new qob(j, ju2Var);
-        mle.m15767b(qobVar, true, new tk3(ube.m26463b(qobVar.f81320e.getContext()).mo12869a(qobVar.f60349f, qobVar, qobVar.f117d)));
-        try {
-            v3c.m27288a(2, tn4Var);
-            gn2Var = tn4Var.invoke(qobVar, qobVar);
-        } catch (Throwable th) {
-            gn2Var = new gn2(th, false);
-        }
-        Object obj = fv2.f19799a;
-        if (gn2Var == obj || (m6897C = qobVar.m6897C(gn2Var)) == obd.f48602b) {
-            return obj;
-        }
-        if (m6897C instanceof gn2) {
-            Throwable th2 = ((gn2) m6897C).f24514a;
-            if (!(th2 instanceof pob)) {
-                throw th2;
-            }
-            if (((pob) th2).f57646a != qobVar) {
-                throw th2;
-            }
-            if (gn2Var instanceof gn2) {
-                throw ((gn2) gn2Var).f24514a;
-            }
-        } else {
-            gn2Var = obd.m17423a(m6897C);
-        }
-        return gn2Var;
     }
 }

@@ -1,19 +1,19 @@
 .class public final synthetic Lan8;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljava/util/function/Consumer;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Ljava/lang/Object;
+.field public final synthetic b:Lorg/telegram/ui/PrivacySettingsActivity;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;B)V
+.method public synthetic constructor <init>(Lorg/telegram/ui/PrivacySettingsActivity;B)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lan8;->b:Ljava/lang/Object;
+    iput-object p1, p0, Lan8;->b:Lorg/telegram/ui/PrivacySettingsActivity;
 
     .line 4
     .line 5
@@ -35,15 +35,15 @@
 
 
 # virtual methods
-.method public final accept(Ljava/lang/Object;)V
-    .locals 8
+.method public final run()V
+    .locals 4
 
     .line 1
     iget-byte v0, p0, Lan8;->a:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Lan8;->b:Ljava/lang/Object;
+    iget-object p0, p0, Lan8;->b:Lorg/telegram/ui/PrivacySettingsActivity;
 
     .line 4
     .line 5
@@ -52,190 +52,150 @@
     .line 6
     .line 7
     .line 8
-    check-cast p0, Le2b;
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 9
     .line 10
-    check-cast p1, Ljava/util/List;
-
     .line 11
+    new-instance v0, Lqz0;
+
     .line 12
-    new-instance v0, Lwoa;
-
     .line 13
-    .line 14
-    const/16 v1, 0x13
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getParentActivity()Landroid/app/Activity;
 
+    .line 14
     .line 15
     .line 16
-    invoke-direct {v0, p0, p1, v1}, Lwoa;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    move-result-object v1
 
     .line 17
-    .line 18
-    .line 19
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    const/4 v2, 0x0
 
+    .line 18
+    invoke-direct {v0, v1, v2}, Lqz0;-><init>(Landroid/content/Context;Ls7e;)V
+
+    .line 19
     .line 20
     .line 21
+    const/4 v1, 0x0
+
     .line 22
-    return-void
+    new-array v1, v1, [Ljava/lang/String;
 
     .line 23
-    :pswitch_0
-    check-cast p0, Lorg/telegram/ui/ProfileActivity;
-
     .line 24
-    .line 25
-    check-cast p1, Ljava/util/HashSet;
+    const v3, 0x7f0e0049
 
+    .line 25
     .line 26
     .line 27
-    sget-object v0, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
+    invoke-virtual {v0, v3, v1}, Lqz0;->h(I[Ljava/lang/String;)V
 
     .line 28
     .line 29
-    iget-object v0, p0, Lorg/telegram/ui/ProfileActivity;->n5:Ljava/util/HashSet;
-
     .line 30
+    iget-object v1, v0, Lqz0;->b:Landroid/widget/TextView;
+
     .line 31
-    new-instance v1, Ljava/util/ArrayList;
-
     .line 32
-    .line 33
-    invoke-direct {v1, p1}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+    const v3, 0x7f0fcd8a
 
+    .line 33
     .line 34
     .line 35
+    invoke-static {v3, v2}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
+
     .line 36
-    const/4 p1, 0x0
-
     .line 37
-    :goto_0
-    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
-
     .line 38
+    move-result-object v2
+
     .line 39
+    invoke-virtual {v1, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
     .line 40
-    move-result v2
-
     .line 41
-    const/4 v3, 0x1
-
     .line 42
-    if-ge p1, v2, :cond_1
+    const/16 v1, 0x5dc
 
     .line 43
     .line 44
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getMessagesController()Ld97;
+    invoke-static {p0, v0, v1}, Lj01;->g(Lorg/telegram/ui/ActionBar/e;Loz0;I)Lj01;
 
     .line 45
     .line 46
     .line 47
-    move-result-object v2
+    move-result-object v0
 
     .line 48
-    iget-object v2, v2, Ld97;->j4:Luub;
+    invoke-virtual {v0}, Lj01;->j()Lj01;
 
     .line 49
     .line 50
-    iget-wide v4, p0, Lorg/telegram/ui/ProfileActivity;->f1:J
-
     .line 51
-    .line 52
-    invoke-virtual {v1, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    :try_start_0
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/e;->fragmentView:Landroid/view/View;
 
+    .line 52
     .line 53
+    const/4 v1, 0x3
+
     .line 54
+    const/4 v2, 0x2
+
     .line 55
-    move-result-object v6
+    invoke-virtual {v0, v1, v2}, Landroid/view/View;->performHapticFeedback(II)Z
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 56
-    check-cast v6, Ljava/lang/Integer;
-
     .line 57
     .line 58
-    invoke-virtual {v6}, Ljava/lang/Integer;->intValue()I
+    :catch_0
+    invoke-virtual {p0}, Lorg/telegram/ui/PrivacySettingsActivity;->M0()V
 
     .line 59
     .line 60
     .line 61
-    move-result v6
-
-    .line 62
-    int-to-long v6, v6
-
-    .line 63
-    invoke-virtual {v2, v4, v5, v6, v7}, Luub;->f(JJ)Lorg/telegram/tgnet/TLRPC$TL_forumTopic;
-
-    .line 64
-    .line 65
-    .line 66
-    move-result-object v2
-
-    .line 67
-    if-nez v2, :cond_0
-
-    .line 68
-    .line 69
-    invoke-virtual {v1, p1}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
-
-    .line 70
-    .line 71
-    .line 72
-    add-int/lit8 p1, p1, -0x1
-
-    .line 73
-    .line 74
-    :cond_0
-    add-int/2addr p1, v3
-
-    .line 75
-    goto :goto_0
-
-    .line 76
-    :cond_1
-    invoke-virtual {v0}, Ljava/util/HashSet;->clear()V
-
-    .line 77
-    .line 78
-    .line 79
-    invoke-virtual {v0, v1}, Ljava/util/AbstractCollection;->addAll(Ljava/util/Collection;)Z
-
-    .line 80
-    .line 81
-    .line 82
-    invoke-virtual {p0, v3}, Lorg/telegram/ui/ProfileActivity;->l4(Z)V
-
-    .line 83
-    .line 84
-    .line 85
     return-void
 
-    .line 86
-    nop
+    .line 62
+    :pswitch_0
+    iget-object p0, p0, Lorg/telegram/ui/PrivacySettingsActivity;->c:Lve;
 
-    .line 87
+    .line 63
+    .line 64
+    invoke-virtual {p0}, Lve;->dismiss()V
+
+    .line 65
+    .line 66
+    .line 67
+    return-void
+
+    .line 68
+    :pswitch_1
+    iget-object v0, p0, Lorg/telegram/ui/PrivacySettingsActivity;->a:Le42;
+
+    .line 69
+    .line 70
+    invoke-virtual {v0}, Ls59;->f()V
+
+    .line 71
+    .line 72
+    .line 73
+    const/4 v0, 0x1
+
+    .line 74
+    iput-boolean v0, p0, Lorg/telegram/ui/PrivacySettingsActivity;->V:Z
+
+    .line 75
+    .line 76
+    return-void
+
+    .line 77
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_1
         :pswitch_0
     .end packed-switch
-.end method
-
-.method public final synthetic andThen(Ljava/util/function/Consumer;)Ljava/util/function/Consumer;
-    .locals 1
-
-    .line 1
-    iget-byte v0, p0, Lan8;->a:B
-
-    .line 2
-    .line 3
-    invoke-static {p0, p1}, Lj$/util/function/Consumer$-CC;->$default$andThen(Ljava/util/function/Consumer;Ljava/util/function/Consumer;)Ljava/util/function/Consumer;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    return-object p0
 .end method

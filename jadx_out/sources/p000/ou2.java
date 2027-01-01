@@ -9,50 +9,50 @@ import java.util.List;
 import java.util.Set;
 import p003j$.util.DesugarCollections;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class ou2 implements Iterable {
 
     /* renamed from: a */
-    public final Object f55322a = new Object();
+    public final Object f57193a = new Object();
 
     /* renamed from: b */
-    public final HashMap f55323b = new HashMap();
+    public final HashMap f57194b = new HashMap();
 
     /* renamed from: c */
-    public Set f55324c = Collections.EMPTY_SET;
+    public Set f57195c = Collections.EMPTY_SET;
 
     /* renamed from: d */
-    public List f55325d = Collections.EMPTY_LIST;
+    public List f57196d = Collections.EMPTY_LIST;
 
-    /* renamed from: h */
-    public final int m21243h(zm3 zm3Var) {
+    /* renamed from: c */
+    public final int m22191c(mo3 mo3Var) {
         int intValue;
-        synchronized (this.f55322a) {
-            intValue = this.f55323b.containsKey(zm3Var) ? ((Integer) this.f55323b.get(zm3Var)).intValue() : 0;
+        synchronized (this.f57193a) {
+            intValue = this.f57194b.containsKey(mo3Var) ? ((Integer) this.f57194b.get(mo3Var)).intValue() : 0;
         }
         return intValue;
     }
 
-    /* renamed from: i */
-    public final void m21244i(zm3 zm3Var) {
-        synchronized (this.f55322a) {
-            Integer num = (Integer) this.f55323b.get(zm3Var);
+    /* renamed from: g */
+    public final void m22192g(mo3 mo3Var) {
+        synchronized (this.f57193a) {
+            Integer num = (Integer) this.f57194b.get(mo3Var);
             if (num == null) {
                 return;
             }
-            ArrayList arrayList = new ArrayList(this.f55325d);
-            arrayList.remove(zm3Var);
-            this.f55325d = DesugarCollections.unmodifiableList(arrayList);
+            ArrayList arrayList = new ArrayList(this.f57196d);
+            arrayList.remove(mo3Var);
+            this.f57196d = DesugarCollections.unmodifiableList(arrayList);
             int intValue = num.intValue();
-            HashMap hashMap = this.f55323b;
+            HashMap hashMap = this.f57194b;
             if (intValue == 1) {
-                hashMap.remove(zm3Var);
-                HashSet hashSet = new HashSet(this.f55324c);
-                hashSet.remove(zm3Var);
-                this.f55324c = DesugarCollections.unmodifiableSet(hashSet);
+                hashMap.remove(mo3Var);
+                HashSet hashSet = new HashSet(this.f57195c);
+                hashSet.remove(mo3Var);
+                this.f57195c = DesugarCollections.unmodifiableSet(hashSet);
             } else {
-                hashMap.put(zm3Var, Integer.valueOf(num.intValue() - 1));
+                hashMap.put(mo3Var, Integer.valueOf(num.intValue() - 1));
             }
         }
     }
@@ -60,8 +60,8 @@ public final class ou2 implements Iterable {
     @Override // java.lang.Iterable
     public final Iterator iterator() {
         Iterator it;
-        synchronized (this.f55322a) {
-            it = this.f55325d.iterator();
+        synchronized (this.f57193a) {
+            it = this.f57196d.iterator();
         }
         return it;
     }

@@ -16,18 +16,18 @@ import p003j$.time.temporal.InterfaceC0548q;
 import p003j$.time.temporal.Temporal;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.time.chrono.g0 */
 /* loaded from: classes4.dex */
 public final class C0470g0 extends AbstractC0463d {
     private static final long serialVersionUID = -8722293800195731463L;
 
     /* renamed from: a */
-    public final transient LocalDate f31854a;
+    public final transient LocalDate f31876a;
 
     public C0470g0(LocalDate localDate) {
         Objects.requireNonNull(localDate, "isoDate");
-        this.f31854a = localDate;
+        this.f31876a = localDate;
     }
 
     private void readObject(ObjectInputStream objectInputStream) {
@@ -40,25 +40,25 @@ public final class C0470g0 extends AbstractC0463d {
 
     @Override // p003j$.time.chrono.AbstractC0463d, p003j$.time.chrono.InterfaceC0459b
     /* renamed from: A */
-    public final ChronoLocalDateTime mo12317A(C0521j c0521j) {
+    public final ChronoLocalDateTime mo12265A(C0521j c0521j) {
         return new C0467f(this, c0521j);
     }
 
     @Override // p003j$.time.chrono.AbstractC0463d
     /* renamed from: C */
-    public final InterfaceC0459b mo12447C(long j) {
-        return m12464I(this.f31854a.m12327N(j));
+    public final InterfaceC0459b mo12395C(long j) {
+        return m12412I(this.f31876a.m12275N(j));
     }
 
     @Override // p003j$.time.chrono.AbstractC0463d
     /* renamed from: F */
-    public final InterfaceC0459b mo12308k(InterfaceC0544m interfaceC0544m) {
-        return (C0470g0) super.mo12308k(interfaceC0544m);
+    public final InterfaceC0459b mo12256k(InterfaceC0544m interfaceC0544m) {
+        return (C0470g0) super.mo12256k(interfaceC0544m);
     }
 
     /* renamed from: G */
-    public final int m12462G() {
-        return this.f31854a.getYear() + 543;
+    public final int m12410G() {
+        return this.f31876a.getYear() + 543;
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:12:0x0022, code lost:
@@ -70,58 +70,58 @@ public final class C0470g0 extends AbstractC0463d {
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
-    public final C0470g0 mo12305c(long j, InterfaceC0546o interfaceC0546o) {
+    public final C0470g0 mo12253c(long j, InterfaceC0546o interfaceC0546o) {
         if (!(interfaceC0546o instanceof EnumC0532a)) {
-            return (C0470g0) super.mo12305c(j, interfaceC0546o);
+            return (C0470g0) super.mo12253c(j, interfaceC0546o);
         }
         EnumC0532a enumC0532a = (EnumC0532a) interfaceC0546o;
-        if (mo12298y(enumC0532a) == j) {
+        if (mo12246y(enumC0532a) == j) {
             return this;
         }
-        int[] iArr = AbstractC0468f0.f31848a;
+        int[] iArr = AbstractC0468f0.f31870a;
         int i = iArr[enumC0532a.ordinal()];
         if (i != 4) {
             if (i == 5) {
-                C0466e0.f31845c.mo12444r(enumC0532a).m12568b(j, enumC0532a);
-                long m12462G = m12462G() * 12;
-                return m12464I(this.f31854a.m12326M(j - ((m12462G + r10.f31808b) - 1)));
+                C0466e0.f31867c.mo12392r(enumC0532a).m12516b(j, enumC0532a);
+                long m12410G = m12410G() * 12;
+                return m12412I(this.f31876a.m12274M(j - ((m12410G + r10.f31830b) - 1)));
             }
             if (i != 6) {
             }
         }
-        int m12567a = C0466e0.f31845c.mo12444r(enumC0532a).m12567a(j, enumC0532a);
+        int m12515a = C0466e0.f31867c.mo12392r(enumC0532a).m12515a(j, enumC0532a);
         int i2 = iArr[enumC0532a.ordinal()];
         if (i2 == 4) {
-            LocalDate localDate = this.f31854a;
-            if (m12462G() < 1) {
-                m12567a = 1 - m12567a;
+            LocalDate localDate = this.f31876a;
+            if (m12410G() < 1) {
+                m12515a = 1 - m12515a;
             }
-            return m12464I(localDate.m12330R(m12567a - 543));
+            return m12412I(localDate.m12278R(m12515a - 543));
         }
         if (i2 == 6) {
-            return m12464I(this.f31854a.m12330R(m12567a - 543));
+            return m12412I(this.f31876a.m12278R(m12515a - 543));
         }
         if (i2 == 7) {
-            return m12464I(this.f31854a.m12330R((-542) - m12462G()));
+            return m12412I(this.f31876a.m12278R((-542) - m12410G()));
         }
-        return m12464I(this.f31854a.mo12305c(j, interfaceC0546o));
+        return m12412I(this.f31876a.mo12253c(j, interfaceC0546o));
     }
 
     /* renamed from: I */
-    public final C0470g0 m12464I(LocalDate localDate) {
-        return localDate.equals(this.f31854a) ? this : new C0470g0(localDate);
+    public final C0470g0 m12412I(LocalDate localDate) {
+        return localDate.equals(this.f31876a) ? this : new C0470g0(localDate);
     }
 
     @Override // p003j$.time.chrono.InterfaceC0459b
     /* renamed from: a */
-    public final AbstractC0457a mo12331a() {
-        return C0466e0.f31845c;
+    public final AbstractC0457a mo12279a() {
+        return C0466e0.f31867c;
     }
 
     @Override // p003j$.time.chrono.AbstractC0463d, p003j$.time.chrono.InterfaceC0459b, p003j$.time.temporal.Temporal
     /* renamed from: d */
-    public final InterfaceC0459b mo12306d(long j, InterfaceC0548q interfaceC0548q) {
-        return (C0470g0) super.mo12306d(j, interfaceC0548q);
+    public final InterfaceC0459b mo12254d(long j, InterfaceC0548q interfaceC0548q) {
+        return (C0470g0) super.mo12254d(j, interfaceC0548q);
     }
 
     @Override // p003j$.time.chrono.AbstractC0463d
@@ -130,109 +130,109 @@ public final class C0470g0 extends AbstractC0463d {
             return true;
         }
         if (obj instanceof C0470g0) {
-            return this.f31854a.equals(((C0470g0) obj).f31854a);
+            return this.f31876a.equals(((C0470g0) obj).f31876a);
         }
         return false;
     }
 
     @Override // p003j$.time.chrono.AbstractC0463d, p003j$.time.chrono.InterfaceC0459b
     public final int hashCode() {
-        C0466e0.f31845c.getClass();
-        return 146118545 ^ this.f31854a.hashCode();
+        C0466e0.f31867c.getClass();
+        return 146118545 ^ this.f31876a.hashCode();
     }
 
     @Override // p003j$.time.chrono.AbstractC0463d, p003j$.time.temporal.Temporal
     /* renamed from: k */
-    public final Temporal mo12308k(LocalDate localDate) {
-        return (C0470g0) super.mo12308k(localDate);
+    public final Temporal mo12256k(LocalDate localDate) {
+        return (C0470g0) super.mo12256k(localDate);
     }
 
     @Override // p003j$.time.chrono.AbstractC0463d, p003j$.time.temporal.InterfaceC0543l
     /* renamed from: l */
-    public final C0550s mo12295l(InterfaceC0546o interfaceC0546o) {
+    public final C0550s mo12243l(InterfaceC0546o interfaceC0546o) {
         if (!(interfaceC0546o instanceof EnumC0532a)) {
-            return interfaceC0546o.mo12553k(this);
+            return interfaceC0546o.mo12501k(this);
         }
-        if (!AbstractC0454a.m12426p(this, interfaceC0546o)) {
-            throw new C0549r(AbstractC0491d.m12487a("Unsupported field: ", interfaceC0546o));
+        if (!AbstractC0454a.m12374p(this, interfaceC0546o)) {
+            throw new C0549r(AbstractC0491d.m12435a("Unsupported field: ", interfaceC0546o));
         }
         EnumC0532a enumC0532a = (EnumC0532a) interfaceC0546o;
-        int i = AbstractC0468f0.f31848a[enumC0532a.ordinal()];
+        int i = AbstractC0468f0.f31870a[enumC0532a.ordinal()];
         if (i == 1 || i == 2 || i == 3) {
-            return this.f31854a.mo12295l(interfaceC0546o);
+            return this.f31876a.mo12243l(interfaceC0546o);
         }
         if (i != 4) {
-            return C0466e0.f31845c.mo12444r(enumC0532a);
+            return C0466e0.f31867c.mo12392r(enumC0532a);
         }
-        C0550s c0550s = EnumC0532a.YEAR.f31990b;
-        return C0550s.m12565e(1L, m12462G() <= 0 ? (-(c0550s.f32013a + 543)) + 1 : c0550s.f32016d + 543);
+        C0550s c0550s = EnumC0532a.YEAR.f32012b;
+        return C0550s.m12513e(1L, m12410G() <= 0 ? (-(c0550s.f32035a + 543)) + 1 : c0550s.f32038d + 543);
     }
 
     @Override // p003j$.time.chrono.AbstractC0463d
     /* renamed from: q */
-    public final InterfaceC0475k mo12452q() {
-        return m12462G() >= 1 ? EnumC0472h0.f31856BE : EnumC0472h0.BEFORE_BE;
+    public final InterfaceC0475k mo12400q() {
+        return m12410G() >= 1 ? EnumC0472h0.f31878BE : EnumC0472h0.BEFORE_BE;
     }
 
     @Override // p003j$.time.chrono.AbstractC0463d, p003j$.time.chrono.InterfaceC0459b
     /* renamed from: s */
-    public final InterfaceC0459b mo12309u(long j, InterfaceC0548q interfaceC0548q) {
-        return (C0470g0) super.mo12309u(j, interfaceC0548q);
+    public final InterfaceC0459b mo12257u(long j, InterfaceC0548q interfaceC0548q) {
+        return (C0470g0) super.mo12257u(j, interfaceC0548q);
     }
 
     @Override // p003j$.time.chrono.AbstractC0463d, p003j$.time.temporal.Temporal
     /* renamed from: u */
-    public final Temporal mo12309u(long j, ChronoUnit chronoUnit) {
-        return (C0470g0) super.mo12309u(j, chronoUnit);
+    public final Temporal mo12257u(long j, ChronoUnit chronoUnit) {
+        return (C0470g0) super.mo12257u(j, chronoUnit);
     }
 
     @Override // p003j$.time.chrono.AbstractC0463d
     /* renamed from: w */
-    public final InterfaceC0459b mo12453w(long j) {
-        return m12464I(this.f31854a.plusDays(j));
+    public final InterfaceC0459b mo12401w(long j) {
+        return m12412I(this.f31876a.plusDays(j));
     }
 
     @Override // p003j$.time.chrono.AbstractC0463d
     /* renamed from: x */
-    public final InterfaceC0459b mo12454x(long j) {
-        return m12464I(this.f31854a.m12326M(j));
+    public final InterfaceC0459b mo12402x(long j) {
+        return m12412I(this.f31876a.m12274M(j));
     }
 
     @Override // p003j$.time.temporal.InterfaceC0543l
     /* renamed from: y */
-    public final long mo12298y(InterfaceC0546o interfaceC0546o) {
+    public final long mo12246y(InterfaceC0546o interfaceC0546o) {
         if (!(interfaceC0546o instanceof EnumC0532a)) {
-            return interfaceC0546o.mo12554l(this);
+            return interfaceC0546o.mo12502l(this);
         }
-        int i = AbstractC0468f0.f31848a[((EnumC0532a) interfaceC0546o).ordinal()];
+        int i = AbstractC0468f0.f31870a[((EnumC0532a) interfaceC0546o).ordinal()];
         if (i == 4) {
-            int m12462G = m12462G();
-            if (m12462G < 1) {
-                m12462G = 1 - m12462G;
+            int m12410G = m12410G();
+            if (m12410G < 1) {
+                m12410G = 1 - m12410G;
             }
-            return m12462G;
+            return m12410G;
         }
         if (i == 5) {
-            return ((m12462G() * 12) + this.f31854a.f31808b) - 1;
+            return ((m12410G() * 12) + this.f31876a.f31830b) - 1;
         }
         if (i == 6) {
-            return m12462G();
+            return m12410G();
         }
         if (i != 7) {
-            return this.f31854a.mo12298y(interfaceC0546o);
+            return this.f31876a.mo12246y(interfaceC0546o);
         }
-        return m12462G() < 1 ? 0 : 1;
+        return m12410G() < 1 ? 0 : 1;
     }
 
     @Override // p003j$.time.chrono.AbstractC0463d, p003j$.time.chrono.InterfaceC0459b
     /* renamed from: z */
-    public final long mo12336z() {
-        return this.f31854a.mo12336z();
+    public final long mo12284z() {
+        return this.f31876a.mo12284z();
     }
 
     @Override // p003j$.time.chrono.AbstractC0463d, p003j$.time.temporal.Temporal
     /* renamed from: d */
-    public final Temporal mo12306d(long j, InterfaceC0548q interfaceC0548q) {
-        return (C0470g0) super.mo12306d(j, interfaceC0548q);
+    public final Temporal mo12254d(long j, InterfaceC0548q interfaceC0548q) {
+        return (C0470g0) super.mo12254d(j, interfaceC0548q);
     }
 }

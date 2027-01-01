@@ -1,49 +1,35 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class c64 implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class c64 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f7682a;
+    public final byte f7590a;
 
     /* renamed from: b */
-    public final /* synthetic */ int[] f7683b;
+    public final int f7591b;
 
     /* renamed from: c */
-    public final /* synthetic */ int f7684c;
+    public final String f7592c;
 
-    public /* synthetic */ c64(int[] iArr, int i) {
-        this.f7682a = (byte) 0;
-        this.f7684c = i;
-        this.f7683b = iArr;
+    /* renamed from: d */
+    public final String f7593d;
+
+    /* renamed from: e */
+    public final byte f7594e;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public c64(int i, int i2, String str, String str2) {
+        this.f7590a = (byte) 1;
+        this.f7591b = i;
+        this.f7592c = str;
+        this.f7593d = str2;
+        this.f7594e = i2;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f7682a;
-        int i = this.f7684c;
-        int[] iArr = this.f7683b;
-        switch (b) {
-            case 0:
-                h64.f26142j.m14643d(i, iArr[0], 0, false);
-                break;
-            case 1:
-                AbstractC1097nl.m16739e3(new c64((byte) 2, i, iArr));
-                break;
-            default:
-                int i2 = iArr[0];
-                if (i2 != 0) {
-                    h64.m10249a(h64.f26142j.m14643d(i, i2, 0, false));
-                    break;
-                }
-                break;
-        }
-    }
-
-    public /* synthetic */ c64(byte b, int i, int[] iArr) {
-        this.f7682a = b;
-        this.f7683b = iArr;
-        this.f7684c = i;
+    /* JADX WARN: Multi-variable type inference failed */
+    public c64(int i) {
+        this.f7590a = i;
     }
 }

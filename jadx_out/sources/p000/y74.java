@@ -1,30 +1,41 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class y74 {
 
     /* renamed from: a */
-    public final /* synthetic */ boolean f86229a;
+    public final Long f88667a;
 
     /* renamed from: b */
-    public final /* synthetic */ String f86230b;
+    public final int f88668b;
 
     /* renamed from: c */
-    public final /* synthetic */ boolean f86231c;
+    public final String f88669c;
 
-    /* renamed from: d */
-    public final /* synthetic */ b84 f86232d;
-
-    public y74(b84 b84Var, boolean z, String str, boolean z2) {
-        this.f86232d = b84Var;
-        this.f86229a = z;
-        this.f86230b = str;
-        this.f86231c = z2;
+    public y74(Long l, int i, String str) {
+        this.f88667a = l;
+        this.f88668b = i;
+        this.f88669c = str;
     }
 
-    /* renamed from: a */
-    public final void m31316a() {
-        b84.f4872K.m10678b(new a71(this, this.f86229a, this.f86230b, this.f86231c, (byte) 2));
+    public final boolean equals(Object obj) {
+        return (obj instanceof y74) && obj.toString().equals(toString());
+    }
+
+    public final int hashCode() {
+        return toString().hashCode();
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder();
+        Long l = this.f88667a;
+        sb.append(l == null ? "-" : l.toString());
+        sb.append("#");
+        sb.append(this.f88668b);
+        sb.append(" ");
+        String str = this.f88669c;
+        sb.append(str != null ? str : "-");
+        return sb.toString();
     }
 }

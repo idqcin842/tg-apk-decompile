@@ -1,127 +1,184 @@
 .class public final synthetic Lwza;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Lorg/telegram/tgnet/RequestDelegate;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lzza;
+.field public final synthetic b:Le0b;
 
-.field public final synthetic c:Z
+.field public final synthetic c:I
+
+.field public final synthetic d:Lc0b;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lzza;ZB)V
+.method public synthetic constructor <init>(Le0b;ILc0b;B)V
     .locals 0
 
     .line 1
-    iput-byte p3, p0, Lwza;->a:B
+    iput-byte p4, p0, Lwza;->a:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Lwza;->b:Lzza;
+    iput-object p1, p0, Lwza;->b:Le0b;
 
     .line 4
     .line 5
-    iput-boolean p2, p0, Lwza;->c:Z
+    iput p2, p0, Lwza;->c:I
 
     .line 6
     .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p3, p0, Lwza;->d:Lc0b;
 
     .line 8
     .line 9
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 10
+    .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 3
+.method public final run(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
+    .locals 9
 
     .line 1
     iget-byte v0, p0, Lwza;->a:B
 
     .line 2
     .line 3
-    const/16 v1, 0x8
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    iget-boolean v2, p0, Lwza;->c:Z
-
     .line 6
-    .line 7
-    iget-object p0, p0, Lwza;->b:Lzza;
+    new-instance v1, Lxza;
 
+    .line 7
     .line 8
+    const/4 v7, 0x2
+
     .line 9
-    packed-switch v0, :pswitch_data_0
+    iget-object v2, p0, Lwza;->b:Le0b;
 
     .line 10
     .line 11
+    iget v4, p0, Lwza;->c:I
+
     .line 12
-    if-eqz v2, :cond_0
-
     .line 13
-    .line 14
-    iget-object p0, p0, Lzza;->h:Landroid/widget/ImageView;
+    iget-object v5, p0, Lwza;->d:Lc0b;
 
+    .line 14
     .line 15
+    move-object v3, p1
+
     .line 16
-    invoke-virtual {p0, v1}, Landroid/widget/ImageView;->setVisibility(I)V
+    move-object v6, p2
 
     .line 17
+    invoke-direct/range {v1 .. v7}, Lxza;-><init>(Le0b;Lorg/telegram/tgnet/TLObject;ILc0b;Lorg/telegram/tgnet/TLRPC$TL_error;B)V
+
     .line 18
     .line 19
-    :cond_0
-    return-void
-
     .line 20
-    :pswitch_0
-    if-eqz v2, :cond_1
+    invoke-static {v1}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 21
     .line 22
-    iget-object p0, p0, Lzza;->y:Landroid/widget/FrameLayout;
-
     .line 23
+    return-void
+
     .line 24
-    invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
+    :pswitch_0
+    move-object v4, p1
 
     .line 25
-    .line 26
-    .line 27
-    :cond_1
-    return-void
+    move-object v7, p2
 
+    .line 26
+    new-instance v2, Lxza;
+
+    .line 27
     .line 28
-    :pswitch_1
-    if-nez v2, :cond_2
+    const/4 v8, 0x1
 
     .line 29
+    iget-object v3, p0, Lwza;->b:Le0b;
+
     .line 30
-    iget-object p0, p0, Lzza;->n:Landroid/widget/ImageView;
-
     .line 31
-    .line 32
-    invoke-virtual {p0, v1}, Landroid/widget/ImageView;->setVisibility(I)V
+    iget v5, p0, Lwza;->c:I
 
+    .line 32
     .line 33
+    iget-object v6, p0, Lwza;->d:Lc0b;
+
     .line 34
     .line 35
-    :cond_2
-    return-void
+    invoke-direct/range {v2 .. v8}, Lxza;-><init>(Le0b;Lorg/telegram/tgnet/TLObject;ILc0b;Lorg/telegram/tgnet/TLRPC$TL_error;B)V
 
     .line 36
+    .line 37
+    .line 38
+    invoke-static {v2}, Lgm;->h3(Ljava/lang/Runnable;)V
+
+    .line 39
+    .line 40
+    .line 41
+    return-void
+
+    .line 42
+    :pswitch_1
+    move-object v4, p1
+
+    .line 43
+    move-object v7, p2
+
+    .line 44
+    new-instance v2, Lxza;
+
+    .line 45
+    .line 46
+    const/4 v8, 0x0
+
+    .line 47
+    iget-object v3, p0, Lwza;->b:Le0b;
+
+    .line 48
+    .line 49
+    iget v5, p0, Lwza;->c:I
+
+    .line 50
+    .line 51
+    iget-object v6, p0, Lwza;->d:Lc0b;
+
+    .line 52
+    .line 53
+    invoke-direct/range {v2 .. v8}, Lxza;-><init>(Le0b;Lorg/telegram/tgnet/TLObject;ILc0b;Lorg/telegram/tgnet/TLRPC$TL_error;B)V
+
+    .line 54
+    .line 55
+    .line 56
+    invoke-static {v2}, Lgm;->h3(Ljava/lang/Runnable;)V
+
+    .line 57
+    .line 58
+    .line 59
+    return-void
+
+    .line 60
     nop
 
-    .line 37
+    .line 61
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_1

@@ -1,42 +1,67 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
+import java.util.ArrayList;
+import java.util.HashSet;
+import java.util.concurrent.CountDownLatch;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class jy9 extends AnimatorListenerAdapter {
+public final /* synthetic */ class jy9 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f35469a;
+    public final /* synthetic */ byte f35603a;
 
     /* renamed from: b */
-    public final /* synthetic */ ly9 f35470b;
+    public final /* synthetic */ f0a f35604b;
 
-    public /* synthetic */ jy9(ly9 ly9Var, byte b) {
-        this.f35469a = b;
-        this.f35470b = ly9Var;
+    public /* synthetic */ jy9(f0a f0aVar, byte b) {
+        this.f35603a = b;
+        this.f35604b = f0aVar;
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        byte b = this.f35469a;
-        ly9 ly9Var = this.f35470b;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f35603a;
+        f0a f0aVar = this.f35604b;
         switch (b) {
             case 0:
-                super.onAnimationEnd(animator);
-                ly9Var.f40759J = null;
+                f0aVar.getClass();
+                HashSet hashSet = mh5.f43928a;
+                cu2 cu2Var = em5.m6228z().f15853p;
+                if (((CountDownLatch) cu2Var.f9917c) == null) {
+                    cu2Var.f9917c = new CountDownLatch(1);
+                }
+                mh5.f43929b = true;
+                mh5.f43932e = false;
+                mh5.f43934g = false;
+                AbstractC0361gm.m8914i3(new jy9(f0aVar, (byte) 2), 0L);
                 break;
             case 1:
-                super.onAnimationEnd(animator);
-                ly9Var.f40759J = null;
+                ArrayList arrayList = f0aVar.f16777F1;
+                if (arrayList != null) {
+                    arrayList.clear();
+                }
+                ArrayList arrayList2 = f0aVar.f16779G1;
+                if (arrayList2 != null) {
+                    arrayList2.clear();
+                }
+                ArrayList arrayList3 = f0aVar.f16785I1;
+                if (arrayList3 != null) {
+                    arrayList3.clear();
+                }
+                f0aVar.f16888u0.m25209E(true);
+                break;
+            case 2:
+                f0aVar.f16833Z1.start();
+                break;
+            case 3:
+                f0aVar.m6610A(true, true, true);
                 break;
             default:
-                super.onAnimationEnd(animator);
-                ly9Var.f40764O = 0.0f;
-                ly9Var.f40759J = null;
-                ly9Var.f40763N = false;
-                ly9Var.m15224d(true, false);
+                xm7 m32091e = xm7.m32091e();
+                jy9 jy9Var = f0aVar.f16827W1;
+                m32091e.f86835e.remove(jy9Var);
+                xm7.m32091e().m32097d(jy9Var);
                 break;
         }
     }

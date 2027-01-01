@@ -1,17 +1,42 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class mo9 extends yi6 {
-    @Override // p000.yi6
-    /* renamed from: V0 */
-    public final boolean mo15796V0(li6 li6Var) {
-        return false;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class mo9 implements Runnable {
+
+    /* renamed from: a */
+    public final /* synthetic */ byte f44643a;
+
+    /* renamed from: b */
+    public final /* synthetic */ int[] f44644b;
+
+    /* renamed from: c */
+    public final /* synthetic */ Runnable f44645c;
+
+    public /* synthetic */ mo9(int[] iArr, Runnable runnable, byte b) {
+        this.f44643a = b;
+        this.f44644b = iArr;
+        this.f44645c = runnable;
     }
 
-    @Override // p000.yi6
-    /* renamed from: W0 */
-    public final boolean mo15797W0(li6 li6Var) {
-        return false;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f44643a;
+        byte b2 = 1;
+        Runnable runnable = this.f44645c;
+        int[] iArr = this.f44644b;
+        switch (b) {
+            case 0:
+                AbstractC0361gm.m8909h3(new mo9(iArr, runnable, b2));
+                break;
+            default:
+                int i = iArr[0] - 1;
+                iArr[0] = i;
+                if (i == 0 && runnable != null) {
+                    runnable.run();
+                    break;
+                }
+                break;
+        }
     }
 }

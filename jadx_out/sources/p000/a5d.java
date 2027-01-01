@@ -1,82 +1,65 @@
 package p000;
 
-import android.os.IBinder;
-import android.os.IInterface;
-import android.os.Parcel;
-import android.os.Parcelable;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
+import org.telegram.tgnet.p005tl.TL_stars;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class a5d extends AbstractC0005a4 {
-    public static final Parcelable.Creator<a5d> CREATOR = new p2d((byte) 15);
+public class a5d extends z4d {
+    public static final int constructor = 1822222573;
 
-    /* renamed from: a */
-    public final int f420a;
-
-    /* renamed from: b */
-    public final IBinder f421b;
-
-    /* renamed from: c */
-    public final hq2 f422c;
-
-    /* renamed from: d */
-    public final boolean f423d;
-
-    /* renamed from: e */
-    public final boolean f424e;
-
-    public a5d(int i, IBinder iBinder, hq2 hq2Var, boolean z, boolean z2) {
-        this.f420a = i;
-        this.f421b = iBinder;
-        this.f422c = hq2Var;
-        this.f423d = z;
-        this.f424e = z2;
+    @Override // org.telegram.tgnet.TLObject
+    public String getName() {
+        return "payments.starsStatus";
     }
 
-    public final boolean equals(Object obj) {
-        Object oefVar;
-        if (obj == null) {
-            return false;
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.balance = TL_stars.StarsAmount.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.subscriptions = Vector.deserialize(inputSerializedData, new r1e((byte) 22), z);
         }
-        if (this == obj) {
-            return true;
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.subscriptions_next_offset = inputSerializedData.readString(z);
         }
-        if (!(obj instanceof a5d)) {
-            return false;
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.subscriptions_missing_balance = inputSerializedData.readInt64(z);
         }
-        a5d a5dVar = (a5d) obj;
-        if (!this.f422c.equals(a5dVar.f422c)) {
-            return false;
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.history = Vector.deserialize(inputSerializedData, new r1e((byte) 23), z);
         }
-        Object obj2 = null;
-        IBinder iBinder = this.f421b;
-        if (iBinder == null) {
-            oefVar = null;
-        } else {
-            int i = AbstractBinderC0234d5.f11413b;
-            IInterface queryLocalInterface = iBinder.queryLocalInterface("com.google.android.gms.common.internal.IAccountAccessor");
-            oefVar = queryLocalInterface instanceof jf5 ? (jf5) queryLocalInterface : new oef(iBinder, "com.google.android.gms.common.internal.IAccountAccessor", (byte) 4);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.next_offset = inputSerializedData.readString(z);
         }
-        IBinder iBinder2 = a5dVar.f421b;
-        if (iBinder2 != null) {
-            int i2 = AbstractBinderC0234d5.f11413b;
-            IInterface queryLocalInterface2 = iBinder2.queryLocalInterface("com.google.android.gms.common.internal.IAccountAccessor");
-            obj2 = queryLocalInterface2 instanceof jf5 ? (jf5) queryLocalInterface2 : new oef(iBinder2, "com.google.android.gms.common.internal.IAccountAccessor", (byte) 4);
-        }
-        return aqe.m1694a(oefVar, obj2);
+        this.chats = Vector.deserialize(inputSerializedData, new wod((byte) 24), z);
+        this.users = Vector.deserialize(inputSerializedData, new wod((byte) 17), z);
     }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29787q(parcel, 1, 4);
-        parcel.writeInt(this.f420a);
-        wse.m29776f(parcel, 2, this.f421b);
-        wse.m29781k(parcel, 3, this.f422c, i);
-        wse.m29787q(parcel, 4, 4);
-        parcel.writeInt(this.f423d ? 1 : 0);
-        wse.m29787q(parcel, 5, 4);
-        parcel.writeInt(this.f424e ? 1 : 0);
-        wse.m29789s(parcel, m29788r);
+    @Override // org.telegram.tgnet.TLObject
+    public void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(constructor);
+        outputSerializedData.writeInt32(this.flags);
+        this.balance.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            Vector.serialize(outputSerializedData, this.subscriptions);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            outputSerializedData.writeString(this.subscriptions_next_offset);
+        }
+        if (TLObject.hasFlag(this.flags, 16)) {
+            outputSerializedData.writeInt64(this.subscriptions_missing_balance);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            Vector.serialize(outputSerializedData, this.history);
+        }
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeString(this.next_offset);
+        }
+        Vector.serialize(outputSerializedData, this.chats);
+        Vector.serialize(outputSerializedData, this.users);
     }
 }

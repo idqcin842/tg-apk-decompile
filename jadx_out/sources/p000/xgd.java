@@ -1,36 +1,35 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class xgd extends odd {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: h */
-    public final transient Object[] f83787h;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class xgd extends TLMethod {
+    public boolean broadcast_messages_allowed;
+    public yqb channel;
+    private int flags;
+    public long send_paid_messages_stars;
 
-    /* renamed from: n */
-    public final transient boolean f83788n;
-
-    /* renamed from: r */
-    public final transient boolean f83789r;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public xgd(int i, Object[] objArr) {
-        super((byte) 1);
-        this.f83787h = objArr;
-        this.f83788n = i;
-        this.f83789r = true;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return wnc.m31181a(inputSerializedData, i, z);
     }
 
-    @Override // java.util.List
-    public final Object get(int i) {
-        p2f.m21464a(i, this.f83789r ? 1 : 0);
-        Object obj = this.f83787h[(i << 1) + (this.f83788n ? 1 : 0)];
-        obj.getClass();
-        return obj;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "channels.updatePaidMessagesPrice";
     }
 
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
-    public final int size() {
-        return this.f83789r ? 1 : 0;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1259483771);
+        int flag = TLObject.setFlag(this.flags, 1, this.broadcast_messages_allowed);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        this.channel.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt64(this.send_paid_messages_stars);
     }
 }

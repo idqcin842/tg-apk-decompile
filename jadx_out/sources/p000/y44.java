@@ -1,79 +1,27 @@
 package p000;
 
-import android.content.Context;
-import android.view.MotionEvent;
-import android.view.View;
-import android.widget.HorizontalScrollView;
+import java.util.List;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class y44 extends HorizontalScrollView {
-
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public interface y44 {
     /* renamed from: a */
-    public final /* synthetic */ byte f85752a;
+    y44 mo2102a();
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ y44(Context context, byte b) {
-        super(context);
-        this.f85752a = b;
-    }
+    /* renamed from: b */
+    int mo2103b(z44 z44Var, kz0 kz0Var);
 
-    @Override // android.widget.HorizontalScrollView, android.view.ViewGroup
-    public final boolean onInterceptTouchEvent(MotionEvent motionEvent) {
-        switch (this.f85752a) {
-            case 0:
-                return (canScrollHorizontally(1) || canScrollHorizontally(-1)) && super.onInterceptTouchEvent(motionEvent);
-            default:
-                return super.onInterceptTouchEvent(motionEvent);
-        }
-    }
+    /* renamed from: c */
+    boolean mo2104c(z44 z44Var);
 
-    @Override // android.widget.HorizontalScrollView, android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        switch (this.f85752a) {
-            case 1:
-                int mode = View.MeasureSpec.getMode(i);
-                int size = View.MeasureSpec.getSize(i);
-                if (mode != 1073741824) {
-                    super.onMeasure(View.MeasureSpec.makeMeasureSpec(size, 0), i2);
-                    int measuredWidth = getMeasuredWidth();
-                    if (mode == Integer.MIN_VALUE) {
-                        measuredWidth = Math.min(measuredWidth, size);
-                    }
-                    setMeasuredDimension(measuredWidth, getMeasuredHeight());
-                    break;
-                } else {
-                    super.onMeasure(i, i2);
-                    break;
-                }
-            case 2:
-                int mode2 = View.MeasureSpec.getMode(i);
-                int size2 = View.MeasureSpec.getSize(i);
-                if (mode2 != 1073741824) {
-                    super.onMeasure(View.MeasureSpec.makeMeasureSpec(size2, 0), i2);
-                    int measuredWidth2 = getMeasuredWidth();
-                    if (mode2 == Integer.MIN_VALUE) {
-                        measuredWidth2 = Math.min(measuredWidth2, size2);
-                    }
-                    setMeasuredDimension(measuredWidth2, getMeasuredHeight());
-                    break;
-                } else {
-                    super.onMeasure(i, i2);
-                    break;
-                }
-            default:
-                super.onMeasure(i, i2);
-                break;
-        }
-    }
+    /* renamed from: d */
+    void mo2105d(long j, long j2);
 
-    @Override // android.widget.HorizontalScrollView, android.view.View
-    public final boolean onTouchEvent(MotionEvent motionEvent) {
-        switch (this.f85752a) {
-            case 0:
-                return (canScrollHorizontally(1) || canScrollHorizontally(-1)) && super.onTouchEvent(motionEvent);
-            default:
-                return super.onTouchEvent(motionEvent);
-        }
-    }
+    /* renamed from: e */
+    List mo2106e();
+
+    /* renamed from: f */
+    void mo2107f(a54 a54Var);
+
+    void release();
 }

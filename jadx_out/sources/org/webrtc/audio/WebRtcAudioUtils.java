@@ -6,12 +6,12 @@ import android.media.AudioManager;
 import android.os.Build;
 import java.util.Arrays;
 import org.webrtc.Logging;
-import p000.AbstractC1442pw;
-import p000.ug9;
-import p000.xf4;
-import p000.zk7;
+import p000.AbstractC0409hx;
+import p000.hb4;
+import p000.kx8;
+import p000.xm7;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 public final class WebRtcAudioUtils {
     private static final String TAG = "WebRtcAudioUtilsExternal";
@@ -37,7 +37,7 @@ public final class WebRtcAudioUtils {
             case 9:
                 return "MP3";
             default:
-                return ug9.m26550j(i, "Invalid encoding: ");
+                return kx8.m14955m(i, "Invalid encoding: ");
         }
     }
 
@@ -133,10 +133,10 @@ public final class WebRtcAudioUtils {
                 return "TYPE_BLE_SPEAKER";
             case 28:
             default:
-                return xf4.m30583n(i, "TYPE_UNKNOWN(", ")");
+                return hb4.m10333p(i, "TYPE_UNKNOWN(", ")");
             case 29:
                 return "TYPE_HDMI_EARC";
-            case zk7.f90616R /* 30 */:
+            case xm7.f86596R /* 30 */:
                 return "TYPE_BLE_BROADCAST";
             case 31:
                 return "TYPE_DOCK_ANALOG";
@@ -155,7 +155,7 @@ public final class WebRtcAudioUtils {
     private static void logAudioDeviceInfo(String str, AudioManager audioManager) {
         AudioDeviceInfo[] devices = audioManager.getDevices(3);
         if (devices.length != 0) {
-            Logging.m20926d(str, "Audio Devices: ");
+            Logging.m21928d(str, "Audio Devices: ");
             for (AudioDeviceInfo audioDeviceInfo : devices) {
                 StringBuilder sb = new StringBuilder("  ");
                 sb.append(deviceTypeToString(audioDeviceInfo.getType()));
@@ -177,7 +177,7 @@ public final class WebRtcAudioUtils {
                 }
                 sb.append("id=");
                 sb.append(audioDeviceInfo.getId());
-                Logging.m20926d(str, sb.toString());
+                Logging.m21928d(str, sb.toString());
             }
         }
     }
@@ -190,25 +190,25 @@ public final class WebRtcAudioUtils {
     }
 
     private static void logAudioStateBasic(String str, Context context, AudioManager audioManager) {
-        Logging.m20926d(str, "Audio State: audio mode: " + modeToString(audioManager.getMode()) + ", has mic: " + hasMicrophone(context) + ", mic muted: " + audioManager.isMicrophoneMute() + ", music active: " + audioManager.isMusicActive() + ", speakerphone: " + audioManager.isSpeakerphoneOn() + ", BT SCO: " + audioManager.isBluetoothScoOn());
+        Logging.m21928d(str, "Audio State: audio mode: " + modeToString(audioManager.getMode()) + ", has mic: " + hasMicrophone(context) + ", mic muted: " + audioManager.isMicrophoneMute() + ", music active: " + audioManager.isMusicActive() + ", speakerphone: " + audioManager.isSpeakerphoneOn() + ", BT SCO: " + audioManager.isBluetoothScoOn());
     }
 
     private static void logAudioStateVolume(String str, AudioManager audioManager) {
         int[] iArr = {0, 3, 2, 4, 5, 1};
-        Logging.m20926d(str, "Audio State: ");
+        Logging.m21928d(str, "Audio State: ");
         boolean isVolumeFixed = audioManager.isVolumeFixed();
-        Logging.m20926d(str, "  fixed volume=" + isVolumeFixed);
+        Logging.m21928d(str, "  fixed volume=" + isVolumeFixed);
         if (isVolumeFixed) {
             return;
         }
         for (int i = 0; i < 6; i++) {
             int i2 = iArr[i];
-            Logging.m20926d(str, AbstractC1442pw.m22210m(new StringBuilder("  "), streamTypeToString(i2), ": ") + "volume=" + audioManager.getStreamVolume(i2) + ", max=" + audioManager.getStreamMaxVolume(i2) + ", muted=" + audioManager.isStreamMute(i2));
+            Logging.m21928d(str, AbstractC0409hx.m11231l(new StringBuilder("  "), streamTypeToString(i2), ": ") + "volume=" + audioManager.getStreamVolume(i2) + ", max=" + audioManager.getStreamMaxVolume(i2) + ", muted=" + audioManager.isStreamMute(i2));
         }
     }
 
     private static void logDeviceInfo(String str) {
-        Logging.m20926d(str, "Android SDK: " + Build.VERSION.SDK_INT + ", Release: " + Build.VERSION.RELEASE + ", Brand: " + Build.BRAND + ", Device: " + Build.DEVICE + ", Id: " + Build.ID + ", Hardware: " + Build.HARDWARE + ", Manufacturer: " + Build.MANUFACTURER + ", Model: " + Build.MODEL + ", Product: " + Build.PRODUCT);
+        Logging.m21928d(str, "Android SDK: " + Build.VERSION.SDK_INT + ", Release: " + Build.VERSION.RELEASE + ", Brand: " + Build.BRAND + ", Device: " + Build.DEVICE + ", Id: " + Build.ID + ", Hardware: " + Build.HARDWARE + ", Manufacturer: " + Build.MANUFACTURER + ", Model: " + Build.MODEL + ", Product: " + Build.PRODUCT);
     }
 
     public static String modeToString(int i) {

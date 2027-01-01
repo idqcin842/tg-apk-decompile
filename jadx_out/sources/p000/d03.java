@@ -1,117 +1,273 @@
 package p000;
 
-import android.graphics.PointF;
-import android.view.animation.Interpolator;
-import android.view.animation.PathInterpolator;
+import android.graphics.Bitmap;
+import android.os.Bundle;
+import android.os.Parcelable;
+import android.text.Layout;
+import android.text.Spanned;
+import android.text.SpannedString;
+import android.text.TextUtils;
+import java.util.ArrayList;
+import org.telegram.tgnet.TLObject;
+import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class d03 implements Interpolator {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class d03 {
 
-    /* renamed from: f */
-    public static final d03 f10808f = new d03(0.25d, 0.1d, 0.25d, 1.0d);
+    /* renamed from: A */
+    public static final String f10287A;
 
-    /* renamed from: g */
-    public static final d03 f10809g = new d03(0.0d, 0.0d, 0.58d, 1.0d);
+    /* renamed from: B */
+    public static final String f10288B;
 
-    /* renamed from: h */
-    public static final d03 f10810h = new d03(0.23d, 1.0d, 0.32d, 1.0d);
+    /* renamed from: C */
+    public static final String f10289C;
 
-    /* renamed from: i */
-    public static final d03 f10811i = new d03(0.42d, 0.0d, 1.0d, 1.0d);
+    /* renamed from: D */
+    public static final String f10290D;
 
-    /* renamed from: j */
-    public static final d03 f10812j = new d03(0.42d, 0.0d, 0.58d, 1.0d);
+    /* renamed from: E */
+    public static final String f10291E;
 
-    /* renamed from: k */
-    public static final d03 f10813k = new d03(0.34d, 1.56d, 0.64d, 1.0d);
+    /* renamed from: F */
+    public static final String f10292F;
 
-    /* renamed from: l */
-    public static final PathInterpolator f10814l;
+    /* renamed from: G */
+    public static final String f10293G;
+
+    /* renamed from: H */
+    public static final String f10294H;
+
+    /* renamed from: I */
+    public static final String f10295I;
+
+    /* renamed from: J */
+    public static final String f10296J;
+
+    /* renamed from: K */
+    public static final String f10297K;
+
+    /* renamed from: L */
+    public static final String f10298L;
+
+    /* renamed from: s */
+    public static final String f10299s;
+
+    /* renamed from: t */
+    public static final String f10300t;
+
+    /* renamed from: u */
+    public static final String f10301u;
+
+    /* renamed from: v */
+    public static final String f10302v;
+
+    /* renamed from: w */
+    public static final String f10303w;
+
+    /* renamed from: x */
+    public static final String f10304x;
+
+    /* renamed from: y */
+    public static final String f10305y;
+
+    /* renamed from: z */
+    public static final String f10306z;
 
     /* renamed from: a */
-    public final PointF f10815a;
+    public final CharSequence f10307a;
 
     /* renamed from: b */
-    public final PointF f10816b;
+    public final Layout.Alignment f10308b;
 
     /* renamed from: c */
-    public final PointF f10817c;
+    public final Layout.Alignment f10309c;
 
     /* renamed from: d */
-    public final PointF f10818d;
+    public final Bitmap f10310d;
 
     /* renamed from: e */
-    public final PointF f10819e;
+    public final float f10311e;
+
+    /* renamed from: f */
+    public final int f10312f;
+
+    /* renamed from: g */
+    public final int f10313g;
+
+    /* renamed from: h */
+    public final float f10314h;
+
+    /* renamed from: i */
+    public final int f10315i;
+
+    /* renamed from: j */
+    public final float f10316j;
+
+    /* renamed from: k */
+    public final float f10317k;
+
+    /* renamed from: l */
+    public final boolean f10318l;
+
+    /* renamed from: m */
+    public final int f10319m;
+
+    /* renamed from: n */
+    public final int f10320n;
+
+    /* renamed from: o */
+    public final float f10321o;
+
+    /* renamed from: p */
+    public final int f10322p;
+
+    /* renamed from: q */
+    public final float f10323q;
+
+    /* renamed from: r */
+    public final int f10324r;
 
     static {
-        new PathInterpolator(nqe.m16976d("M 0,0 C 0.05, 0, 0.133333, 0.06, 0.166666, 0.4 C 0.208333, 0.82, 0.25, 1, 1, 1"));
-        new PathInterpolator(0.05f, 0.7f, 0.1f, 1.0f);
-        new PathInterpolator(0.3f, 0.0f, 0.8f, 0.15f);
-        f10814l = new PathInterpolator(0.0f, 0.0f, 0.0f, 1.0f);
+        new d03("", null, null, null, -3.4028235E38f, TLObject.FLAG_31, TLObject.FLAG_31, -3.4028235E38f, TLObject.FLAG_31, TLObject.FLAG_31, -3.4028235E38f, -3.4028235E38f, -3.4028235E38f, false, -16777216, TLObject.FLAG_31, 0.0f, 0);
+        String str = jwe.f35409a;
+        f10299s = "0";
+        f10300t = "h";
+        f10301u = "1";
+        f10302v = "2";
+        f10303w = "3";
+        f10304x = "i";
+        f10305y = "4";
+        f10306z = "5";
+        f10287A = "6";
+        f10288B = "7";
+        f10289C = "8";
+        f10290D = "9";
+        f10291E = "a";
+        f10292F = "b";
+        f10293G = "c";
+        f10294H = "d";
+        f10295I = "e";
+        f10296J = "f";
+        f10297K = "g";
+        f10298L = "j";
     }
 
-    public d03(float f, float f2, float f3, float f4) {
-        PointF pointF = new PointF(f, f2);
-        PointF pointF2 = new PointF(f3, f4);
-        this.f10817c = new PointF();
-        this.f10818d = new PointF();
-        this.f10819e = new PointF();
-        float f5 = pointF.x;
-        if (f5 < 0.0f || f5 > 1.0f) {
-            ix5.m12226k("startX value must be in the range [0, 1]");
-            throw null;
+    public d03(CharSequence charSequence, Layout.Alignment alignment, Layout.Alignment alignment2, Bitmap bitmap, float f, int i, int i2, float f2, int i3, int i4, float f3, float f4, float f5, boolean z, int i5, int i6, float f6, int i7) {
+        if (charSequence == null) {
+            bitmap.getClass();
+        } else {
+            fhh.m7046f(bitmap == null);
         }
-        float f6 = pointF2.x;
-        if (f6 < 0.0f || f6 > 1.0f) {
-            ix5.m12226k("endX value must be in the range [0, 1]");
-            throw null;
+        if (charSequence instanceof Spanned) {
+            this.f10307a = SpannedString.valueOf(charSequence);
+        } else if (charSequence != null) {
+            this.f10307a = charSequence.toString();
+        } else {
+            this.f10307a = null;
         }
-        this.f10815a = pointF;
-        this.f10816b = pointF2;
+        this.f10308b = alignment;
+        this.f10309c = alignment2;
+        this.f10310d = bitmap;
+        this.f10311e = f;
+        this.f10312f = i;
+        this.f10313g = i2;
+        this.f10314h = f2;
+        this.f10315i = i3;
+        this.f10316j = f4;
+        this.f10317k = f5;
+        this.f10318l = z;
+        this.f10319m = i5;
+        this.f10320n = i4;
+        this.f10321o = f3;
+        this.f10322p = i6;
+        this.f10323q = f6;
+        this.f10324r = i7;
     }
 
-    @Override // android.animation.TimeInterpolator
-    public final float getInterpolation(float f) {
-        PointF pointF;
-        PointF pointF2;
-        PointF pointF3;
-        PointF pointF4;
-        PointF pointF5;
-        int i = 1;
-        float f2 = f;
-        while (true) {
-            pointF = this.f10816b;
-            pointF2 = this.f10815a;
-            pointF3 = this.f10817c;
-            pointF4 = this.f10818d;
-            pointF5 = this.f10819e;
-            if (i >= 14) {
-                break;
+    /* renamed from: a */
+    public final Bundle m4292a() {
+        Bundle bundle = new Bundle();
+        CharSequence charSequence = this.f10307a;
+        if (charSequence != null) {
+            bundle.putCharSequence(f10299s, charSequence);
+            if (charSequence instanceof Spanned) {
+                Spanned spanned = (Spanned) charSequence;
+                String str = f13.f16933a;
+                ArrayList<? extends Parcelable> arrayList = new ArrayList<>();
+                for (yp9 yp9Var : (yp9[]) spanned.getSpans(0, spanned.length(), yp9.class)) {
+                    yp9Var.getClass();
+                    Bundle bundle2 = new Bundle();
+                    bundle2.putString(yp9.f90570c, yp9Var.f90572a);
+                    bundle2.putInt(yp9.f90571d, yp9Var.f90573b);
+                    arrayList.add(f13.m6636a(spanned, yp9Var, 1, bundle2));
+                }
+                for (d5e d5eVar : (d5e[]) spanned.getSpans(0, spanned.length(), d5e.class)) {
+                    d5eVar.getClass();
+                    Bundle bundle3 = new Bundle();
+                    bundle3.putInt(d5e.f10920d, d5eVar.f10923a);
+                    bundle3.putInt(d5e.f10921e, d5eVar.f10924b);
+                    bundle3.putInt(d5e.f10922f, d5eVar.f10925c);
+                    arrayList.add(f13.m6636a(spanned, d5eVar, 2, bundle3));
+                }
+                for (wg5 wg5Var : (wg5[]) spanned.getSpans(0, spanned.length(), wg5.class)) {
+                    arrayList.add(f13.m6636a(spanned, wg5Var, 3, null));
+                }
+                for (p9f p9fVar : (p9f[]) spanned.getSpans(0, spanned.length(), p9f.class)) {
+                    p9fVar.getClass();
+                    Bundle bundle4 = new Bundle();
+                    bundle4.putString(p9f.f58501b, p9fVar.f58502a);
+                    arrayList.add(f13.m6636a(spanned, p9fVar, 4, bundle4));
+                }
+                if (!arrayList.isEmpty()) {
+                    bundle.putParcelableArrayList(f10300t, arrayList);
+                }
             }
-            float f3 = pointF2.x * 3.0f;
-            pointF5.x = f3;
-            float f4 = ((pointF.x - pointF2.x) * 3.0f) - f3;
-            pointF4.x = f4;
-            float f5 = (1.0f - pointF5.x) - f4;
-            pointF3.x = f5;
-            float f6 = (((((f5 * f2) + pointF4.x) * f2) + pointF5.x) * f2) - f;
-            if (Math.abs(f6) < 0.001d) {
-                break;
-            }
-            f2 -= f6 / (((((pointF3.x * 3.0f) * f2) + (pointF4.x * 2.0f)) * f2) + pointF5.x);
-            i++;
         }
-        float f7 = pointF2.y * 3.0f;
-        pointF5.y = f7;
-        float f8 = ((pointF.y - pointF2.y) * 3.0f) - f7;
-        pointF4.y = f8;
-        float f9 = (1.0f - pointF5.y) - f8;
-        pointF3.y = f9;
-        return ((((f9 * f2) + pointF4.y) * f2) + pointF5.y) * f2;
+        bundle.putSerializable(f10301u, this.f10308b);
+        bundle.putSerializable(f10302v, this.f10309c);
+        bundle.putFloat(f10305y, this.f10311e);
+        bundle.putInt(f10306z, this.f10312f);
+        bundle.putInt(f10287A, this.f10313g);
+        bundle.putFloat(f10288B, this.f10314h);
+        bundle.putInt(f10289C, this.f10315i);
+        bundle.putInt(f10290D, this.f10320n);
+        bundle.putFloat(f10291E, this.f10321o);
+        bundle.putFloat(f10292F, this.f10316j);
+        bundle.putFloat(f10293G, this.f10317k);
+        bundle.putBoolean(f10295I, this.f10318l);
+        bundle.putInt(f10294H, this.f10319m);
+        bundle.putInt(f10296J, this.f10322p);
+        bundle.putFloat(f10297K, this.f10323q);
+        bundle.putInt(f10298L, this.f10324r);
+        return bundle;
     }
 
-    public d03(double d, double d2, double d3, double d4) {
-        this((float) d, (float) d2, (float) d3, (float) d4);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj == null || d03.class != obj.getClass()) {
+            return false;
+        }
+        d03 d03Var = (d03) obj;
+        if (!TextUtils.equals(this.f10307a, d03Var.f10307a) || this.f10308b != d03Var.f10308b || this.f10309c != d03Var.f10309c) {
+            return false;
+        }
+        Bitmap bitmap = d03Var.f10310d;
+        Bitmap bitmap2 = this.f10310d;
+        if (bitmap2 == null) {
+            if (bitmap != null) {
+                return false;
+            }
+        } else if (bitmap == null || !bitmap2.sameAs(bitmap)) {
+            return false;
+        }
+        return this.f10311e == d03Var.f10311e && this.f10312f == d03Var.f10312f && this.f10313g == d03Var.f10313g && this.f10314h == d03Var.f10314h && this.f10315i == d03Var.f10315i && this.f10316j == d03Var.f10316j && this.f10317k == d03Var.f10317k && this.f10318l == d03Var.f10318l && this.f10319m == d03Var.f10319m && this.f10320n == d03Var.f10320n && this.f10321o == d03Var.f10321o && this.f10322p == d03Var.f10322p && this.f10323q == d03Var.f10323q && this.f10324r == d03Var.f10324r;
+    }
+
+    public final int hashCode() {
+        return Objects.hash(this.f10307a, this.f10308b, this.f10309c, this.f10310d, Float.valueOf(this.f10311e), Integer.valueOf(this.f10312f), Integer.valueOf(this.f10313g), Float.valueOf(this.f10314h), Integer.valueOf(this.f10315i), Float.valueOf(this.f10316j), Float.valueOf(this.f10317k), Boolean.valueOf(this.f10318l), Integer.valueOf(this.f10319m), Integer.valueOf(this.f10320n), Float.valueOf(this.f10321o), Integer.valueOf(this.f10322p), Float.valueOf(this.f10323q), Integer.valueOf(this.f10324r));
     }
 }

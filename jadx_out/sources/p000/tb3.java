@@ -1,46 +1,44 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffColorFilter;
-import android.graphics.drawable.Drawable;
+import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class tb3 extends jk2 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class tb3 {
 
-    /* renamed from: E */
-    public int f69828E;
+    /* renamed from: a */
+    public final String f71732a;
 
-    /* renamed from: F */
-    public final /* synthetic */ Drawable f69829F;
+    /* renamed from: b */
+    public final String f71733b;
 
-    /* renamed from: G */
-    public final /* synthetic */ Drawable f69830G;
+    /* renamed from: c */
+    public final String f71734c;
 
-    /* renamed from: H */
-    public final /* synthetic */ vd3 f69831H;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public tb3(vd3 vd3Var, Drawable drawable, Drawable drawable2, Drawable drawable3, Drawable drawable4) {
-        super(drawable, drawable2);
-        this.f69831H = vd3Var;
-        this.f69829F = drawable3;
-        this.f69830G = drawable4;
+    public tb3(String str, String str2, String str3) {
+        this.f71732a = str;
+        this.f71733b = str2;
+        this.f71734c = str3;
     }
 
-    @Override // p000.jk2, android.graphics.drawable.Drawable
-    public final void draw(Canvas canvas) {
-        vd3 vd3Var = this.f69831H;
-        int i = vd3Var.f5270b;
-        int m2592f = vd3Var.m2592f(i == 0 ? gkb.f24102s8 : gkb.f23349M8);
-        if (this.f69828E != m2592f) {
-            this.f69828E = m2592f;
-            int m7629f = fk2.m7629f(0.1f, vd3Var.m2592f(i == 0 ? gkb.f23065A8 : gkb.f23418P8), m2592f);
-            PorterDuff.Mode mode = PorterDuff.Mode.MULTIPLY;
-            this.f69829F.setColorFilter(new PorterDuffColorFilter(m7629f, mode));
-            this.f69830G.setColorFilter(new PorterDuffColorFilter(m2592f, mode));
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        super.draw(canvas);
+        if (obj != null && tb3.class == obj.getClass()) {
+            tb3 tb3Var = (tb3) obj;
+            if (Objects.equals(this.f71732a, tb3Var.f71732a) && Objects.equals(this.f71733b, tb3Var.f71733b) && Objects.equals(this.f71734c, tb3Var.f71734c)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public final int hashCode() {
+        int hashCode = this.f71732a.hashCode() * 31;
+        String str = this.f71733b;
+        int hashCode2 = (hashCode + (str != null ? str.hashCode() : 0)) * 31;
+        String str2 = this.f71734c;
+        return hashCode2 + (str2 != null ? str2.hashCode() : 0);
     }
 }

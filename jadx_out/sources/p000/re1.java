@@ -1,39 +1,66 @@
 package p000;
 
-import android.view.View;
+import android.animation.ValueAnimator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class re1 implements v8c {
+public final class re1 implements ValueAnimator.AnimatorUpdateListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f62970a;
+    public final /* synthetic */ byte f65983a;
 
     /* renamed from: b */
-    public final /* synthetic */ ve1 f62971b;
+    public boolean f65984b = false;
 
-    public /* synthetic */ re1(ve1 ve1Var, byte b) {
-        this.f62970a = b;
-        this.f62971b = ve1Var;
+    /* renamed from: c */
+    public final /* synthetic */ tm7 f65985c;
+
+    public /* synthetic */ re1(tm7 tm7Var, byte b) {
+        this.f65983a = b;
+        this.f65985c = tm7Var;
     }
 
-    @Override // p000.v8c
-    /* renamed from: a */
-    public final void mo82a(Object obj) {
-        byte b = this.f62970a;
-        ve1 ve1Var = this.f62971b;
-        View view = (View) obj;
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+        byte b = this.f65983a;
+        tm7 tm7Var = this.f65985c;
         switch (b) {
             case 0:
-                if (view instanceof inb) {
-                    view.setBackgroundColor(gkb.m9653w0(gkb.f23860i5, ve1Var.f75818b));
+                gf1 gf1Var = (gf1) tm7Var;
+                gf1Var.f22248r0 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                gf1Var.f22246q0.invalidate();
+                if (!this.f65984b && gf1Var.f22248r0 > 0.5f) {
+                    this.f65984b = true;
+                    break;
+                }
+                break;
+            case 1:
+                x38 x38Var = (x38) tm7Var;
+                x38Var.f84666c0 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                x38Var.f84664b0.invalidate();
+                if (!this.f65984b && x38Var.f84666c0 > 0.5f) {
+                    this.f65984b = true;
+                    break;
+                }
+                break;
+            case 2:
+                r8b r8bVar = (r8b) tm7Var;
+                r8bVar.f65037I2 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                b8b b8bVar = r8bVar.f65033H2;
+                if (b8bVar != null) {
+                    b8bVar.invalidate();
+                }
+                if (!this.f65984b && r8bVar.f65037I2 > 0.5f) {
+                    this.f65984b = true;
                     break;
                 }
                 break;
             default:
-                if (view instanceof inb) {
-                    inb inbVar = (inb) view;
-                    inbVar.setFallbackWallpaper(inbVar.f30531H.f86594a.f46968b ? null : ve1Var.f75827w);
+                oae oaeVar = (oae) tm7Var;
+                oaeVar.f50173n2 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                oaeVar.f50169m2.invalidate();
+                if (!this.f65984b && oaeVar.f50173n2 > 0.5f) {
+                    this.f65984b = true;
                     break;
                 }
                 break;

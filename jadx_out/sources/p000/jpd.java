@@ -1,38 +1,50 @@
 package p000;
 
-import java.util.Arrays;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class jpd {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class jpd extends TLMethod {
+    public int add_offset;
+    private int flags;
+    public int limit;
+    public int max_id;
+    public int min_id;
+    public int offset_id;
+    public gub peer;
+    public gub saved_peer_id;
+    public int top_msg_id;
 
-    /* renamed from: a */
-    public final jte f34838a;
-
-    /* renamed from: b */
-    public final Boolean f34839b;
-
-    /* renamed from: c */
-    public final uxe f34840c;
-
-    public /* synthetic */ jpd(efb efbVar) {
-        this.f34838a = (jte) efbVar.f15400b;
-        this.f34839b = (Boolean) efbVar.f15401c;
-        this.f34840c = (uxe) efbVar.f15402d;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return h1d.TLdeserialize(inputSerializedData, i, z);
     }
 
-    public final boolean equals(Object obj) {
-        if (obj == this) {
-            return true;
-        }
-        if (!(obj instanceof jpd)) {
-            return false;
-        }
-        jpd jpdVar = (jpd) obj;
-        return aqe.m1694a(this.f34838a, jpdVar.f34838a) && aqe.m1694a(this.f34839b, jpdVar.f34839b) && aqe.m1694a(null, null) && aqe.m1694a(this.f34840c, jpdVar.f34840c);
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.getUnreadReactions";
     }
 
-    public final int hashCode() {
-        return Arrays.hashCode(new Object[]{this.f34838a, this.f34839b, null, this.f34840c});
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1115713364);
+        int flag = TLObject.setFlag(this.flags, 2, this.saved_peer_id != null);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        this.peer.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeInt32(this.top_msg_id);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.saved_peer_id.serializeToStream(outputSerializedData);
+        }
+        outputSerializedData.writeInt32(this.offset_id);
+        outputSerializedData.writeInt32(this.add_offset);
+        outputSerializedData.writeInt32(this.limit);
+        outputSerializedData.writeInt32(this.max_id);
+        outputSerializedData.writeInt32(this.min_id);
     }
 }

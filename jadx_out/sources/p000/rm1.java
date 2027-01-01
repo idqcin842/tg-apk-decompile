@@ -1,28 +1,39 @@
 package p000;
 
 import android.app.Activity;
-import org.telegram.tgnet.TLRPC;
+import java.util.ArrayList;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class rm1 extends i72 {
+public final class rm1 extends lv3 {
 
-    /* renamed from: N */
-    public final /* synthetic */ vr1 f63932N;
+    /* renamed from: P1 */
+    public final /* synthetic */ byte f66767P1;
+
+    /* renamed from: Q1 */
+    public final /* synthetic */ pr1 f66768Q1;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public rm1(vr1 vr1Var, Activity activity, int i, TLRPC.Document document, ckb ckbVar) {
-        super(activity, i, document, ckbVar);
-        this.f63932N = vr1Var;
+    public /* synthetic */ rm1(pr1 pr1Var, AbstractC1224e abstractC1224e, Activity activity, s7e s7eVar, ArrayList arrayList, byte b) {
+        super(abstractC1224e, activity, s7eVar, arrayList);
+        this.f66767P1 = b;
+        this.f66768Q1 = pr1Var;
     }
 
-    @Override // android.widget.LinearLayout, android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
-        super.onLayout(z, i, i2, i3, i4);
-        float y = getY();
-        vr1 vr1Var = this.f63932N;
-        float y2 = vr1Var.f77190g1.getY() + y;
-        this.f29270K = vr1Var.f77275m1.getBackgroundSizeY();
-        this.f29269J = y2;
+    @Override // p000.lv3, p000.bv0, android.app.Dialog, android.content.DialogInterface, p000.ie0
+    public final void dismiss() {
+        byte b = this.f66767P1;
+        pr1 pr1Var = this.f66768Q1;
+        switch (b) {
+            case 0:
+                super.dismiss();
+                pr1Var.m23584F6(false, true, 0.0f);
+                break;
+            default:
+                super.dismiss();
+                pr1Var.m23584F6(false, true, 0.0f);
+                break;
+        }
     }
 }

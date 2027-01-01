@@ -1,39 +1,34 @@
 package p000;
 
-import android.media.AudioManager;
-import org.telegram.messenger.voip.VoIPService;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class gic implements Runnable {
+public final class gic extends rhc {
+    public long channel_id;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f22920a;
+    /* renamed from: id */
+    public int f22656id;
+    public int views;
 
-    /* renamed from: b */
-    public final /* synthetic */ VoIPService f22921b;
-
-    /* renamed from: c */
-    public final /* synthetic */ AudioManager f22922c;
-
-    public /* synthetic */ gic(VoIPService voIPService, AudioManager audioManager, byte b) {
-        this.f22920a = b;
-        this.f22921b = voIPService;
-        this.f22922c = audioManager;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateChannelMessageViews";
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f22920a;
-        AudioManager audioManager = this.f22922c;
-        VoIPService voIPService = this.f22921b;
-        switch (b) {
-            case 0:
-                voIPService.lambda$configureDeviceForCall$108(audioManager);
-                break;
-            default:
-                voIPService.lambda$configureDeviceForCall$109(audioManager);
-                break;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.channel_id = inputSerializedData.readInt64(z);
+        this.f22656id = inputSerializedData.readInt32(z);
+        this.views = inputSerializedData.readInt32(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-232346616);
+        outputSerializedData.writeInt64(this.channel_id);
+        outputSerializedData.writeInt32(this.f22656id);
+        outputSerializedData.writeInt32(this.views);
     }
 }

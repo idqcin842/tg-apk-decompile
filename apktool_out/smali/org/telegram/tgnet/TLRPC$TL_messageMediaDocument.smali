@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_messageMediaDocument;
 .super Lorg/telegram/tgnet/TLRPC$MessageMedia;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -225,15 +225,15 @@
 
     .line 93
     .line 94
-    new-instance v0, Lodb;
+    new-instance v0, Lwod;
 
     .line 95
     .line 96
-    const/16 v1, 0x9
+    const/16 v1, 0x16
 
     .line 97
     .line 98
-    invoke-direct {v0, v1}, Lodb;-><init>(B)V
+    invoke-direct {v0, v1}, Lwod;-><init>(B)V
 
     .line 99
     .line 100
@@ -498,7 +498,7 @@
 
     .line 68
     .line 69
-    iget-object v1, p0, Lorg/telegram/tgnet/TLRPC$MessageMedia;->webpage:Lorg/telegram/tgnet/TLRPC$WebPage;
+    iget-object v1, p0, Lorg/telegram/tgnet/TLRPC$MessageMedia;->webpage:Lbrc;
 
     .line 70
     .line 71

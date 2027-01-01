@@ -1,23 +1,33 @@
 package p000;
 
-import java.util.concurrent.locks.AbstractOwnableSynchronizer;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class pcf extends AbstractOwnableSynchronizer implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class pcf implements Runnable {
 
     /* renamed from: a */
-    public final i2c f56827a;
+    public final /* synthetic */ byte f58725a;
 
-    public /* synthetic */ pcf(i2c i2cVar) {
-        this.f56827a = i2cVar;
-    }
+    /* renamed from: b */
+    public final /* synthetic */ scf f58726b;
 
-    public final String toString() {
-        return this.f56827a.toString();
+    public /* synthetic */ pcf(scf scfVar, byte b) {
+        this.f58725a = b;
+        this.f58726b = scfVar;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
+        byte b = this.f58725a;
+        scf scfVar = this.f58726b;
+        switch (b) {
+            case 0:
+                scfVar.performClick();
+                break;
+            default:
+                scfVar.f69129h.invalidate();
+                scfVar.f69136n.invalidate();
+                scfVar.f69124e.invalidate();
+                break;
+        }
     }
 }

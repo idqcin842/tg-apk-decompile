@@ -1,51 +1,26 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class unb implements mq9 {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-    /* renamed from: a */
-    public final mq9 f73797a;
-
-    /* renamed from: b */
-    public final long f73798b;
-
-    public unb(mq9 mq9Var, long j) {
-        this.f73797a = mq9Var;
-        this.f73798b = j;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class unb extends rnb {
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "emojiGroupPremium";
     }
 
-    @Override // p000.mq9
-    /* renamed from: a */
-    public final void mo7432a() {
-        this.f73797a.mo7432a();
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.title = inputSerializedData.readString(z);
+        this.icon_emoji_id = inputSerializedData.readInt64(z);
     }
 
-    @Override // p000.mq9
-    /* renamed from: b */
-    public final int mo7433b() {
-        return this.f73797a.mo7433b();
-    }
-
-    @Override // p000.mq9
-    /* renamed from: i */
-    public final boolean mo7436i() {
-        return this.f73797a.mo7436i();
-    }
-
-    @Override // p000.mq9
-    /* renamed from: m */
-    public final int mo7437m(long j) {
-        return this.f73797a.mo7437m(j - this.f73798b);
-    }
-
-    @Override // p000.mq9
-    /* renamed from: n */
-    public final int mo7438n(nt6 nt6Var, i53 i53Var, int i) {
-        int mo7438n = this.f73797a.mo7438n(nt6Var, i53Var, i);
-        if (mo7438n == -4) {
-            i53Var.f29031e += this.f73798b;
-        }
-        return mo7438n;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(154914612);
+        outputSerializedData.writeString(this.title);
+        outputSerializedData.writeInt64(this.icon_emoji_id);
     }
 }

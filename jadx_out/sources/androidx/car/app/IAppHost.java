@@ -7,10 +7,10 @@ import android.os.IInterface;
 import android.os.Parcel;
 import android.text.TextUtils;
 import androidx.car.app.ISurfaceCallback;
-import p000.e01;
-import p000.hje;
+import p000.q9h;
+import p000.u01;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public interface IAppHost extends IInterface {
     public static final String DESCRIPTOR = "androidx$car$app$IAppHost".replace('$', '.');
@@ -19,17 +19,17 @@ public interface IAppHost extends IInterface {
 
     void invalidate();
 
-    e01 openMicrophone(e01 e01Var);
+    u01 openMicrophone(u01 u01Var);
 
     void sendLocation(Location location);
 
     void setSurfaceCallback(ISurfaceCallback iSurfaceCallback);
 
-    void showAlert(e01 e01Var);
+    void showAlert(u01 u01Var);
 
     void showToast(CharSequence charSequence, int i);
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class Default implements IAppHost {
         @Override // android.os.IInterface
         public IBinder asBinder() {
@@ -37,7 +37,7 @@ public interface IAppHost extends IInterface {
         }
 
         @Override // androidx.car.app.IAppHost
-        public e01 openMicrophone(e01 e01Var) {
+        public u01 openMicrophone(u01 u01Var) {
             return null;
         }
 
@@ -58,7 +58,7 @@ public interface IAppHost extends IInterface {
         }
 
         @Override // androidx.car.app.IAppHost
-        public void showAlert(e01 e01Var) {
+        public void showAlert(u01 u01Var) {
         }
 
         @Override // androidx.car.app.IAppHost
@@ -66,7 +66,7 @@ public interface IAppHost extends IInterface {
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static abstract class Stub extends Binder implements IAppHost {
         static final int TRANSACTION_dismissAlert = 7;
         static final int TRANSACTION_invalidate = 2;
@@ -76,7 +76,7 @@ public interface IAppHost extends IInterface {
         static final int TRANSACTION_showAlert = 6;
         static final int TRANSACTION_showToast = 3;
 
-        /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+        /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
         private static class Proxy implements IAppHost {
             private IBinder mRemote;
 
@@ -123,15 +123,15 @@ public interface IAppHost extends IInterface {
             }
 
             @Override // androidx.car.app.IAppHost
-            public e01 openMicrophone(e01 e01Var) {
+            public u01 openMicrophone(u01 u01Var) {
                 Parcel obtain = Parcel.obtain();
                 Parcel obtain2 = Parcel.obtain();
                 try {
                     obtain.writeInterfaceToken(IAppHost.DESCRIPTOR);
-                    hje.m10675b(obtain, e01Var, 0);
+                    q9h.m24612b(obtain, u01Var, 0);
                     this.mRemote.transact(8, obtain, obtain2, 0);
                     obtain2.readException();
-                    return (e01) hje.m10674a(obtain2, e01.CREATOR);
+                    return (u01) q9h.m24611a(obtain2, u01.CREATOR);
                 } finally {
                     obtain2.recycle();
                     obtain.recycle();
@@ -144,7 +144,7 @@ public interface IAppHost extends IInterface {
                 Parcel obtain2 = Parcel.obtain();
                 try {
                     obtain.writeInterfaceToken(IAppHost.DESCRIPTOR);
-                    hje.m10675b(obtain, location, 0);
+                    q9h.m24612b(obtain, location, 0);
                     this.mRemote.transact(5, obtain, obtain2, 0);
                     obtain2.readException();
                 } finally {
@@ -169,12 +169,12 @@ public interface IAppHost extends IInterface {
             }
 
             @Override // androidx.car.app.IAppHost
-            public void showAlert(e01 e01Var) {
+            public void showAlert(u01 u01Var) {
                 Parcel obtain = Parcel.obtain();
                 Parcel obtain2 = Parcel.obtain();
                 try {
                     obtain.writeInterfaceToken(IAppHost.DESCRIPTOR);
-                    hje.m10675b(obtain, e01Var, 0);
+                    q9h.m24612b(obtain, u01Var, 0);
                     this.mRemote.transact(6, obtain, obtain2, 0);
                     obtain2.readException();
                 } finally {
@@ -233,7 +233,7 @@ public interface IAppHost extends IInterface {
                     parcel2.writeNoException();
                     return true;
                 case 3:
-                    showToast((CharSequence) hje.m10674a(parcel, TextUtils.CHAR_SEQUENCE_CREATOR), parcel.readInt());
+                    showToast((CharSequence) q9h.m24611a(parcel, TextUtils.CHAR_SEQUENCE_CREATOR), parcel.readInt());
                     parcel2.writeNoException();
                     return true;
                 case 4:
@@ -241,11 +241,11 @@ public interface IAppHost extends IInterface {
                     parcel2.writeNoException();
                     return true;
                 case 5:
-                    sendLocation((Location) hje.m10674a(parcel, Location.CREATOR));
+                    sendLocation((Location) q9h.m24611a(parcel, Location.CREATOR));
                     parcel2.writeNoException();
                     return true;
                 case 6:
-                    showAlert((e01) hje.m10674a(parcel, e01.CREATOR));
+                    showAlert((u01) q9h.m24611a(parcel, u01.CREATOR));
                     parcel2.writeNoException();
                     return true;
                 case 7:
@@ -253,9 +253,9 @@ public interface IAppHost extends IInterface {
                     parcel2.writeNoException();
                     return true;
                 case 8:
-                    e01 openMicrophone = openMicrophone((e01) hje.m10674a(parcel, e01.CREATOR));
+                    u01 openMicrophone = openMicrophone((u01) q9h.m24611a(parcel, u01.CREATOR));
                     parcel2.writeNoException();
-                    hje.m10675b(parcel2, openMicrophone, 1);
+                    q9h.m24612b(parcel2, openMicrophone, 1);
                     return true;
                 default:
                     return super.onTransact(i, parcel, parcel2, i2);

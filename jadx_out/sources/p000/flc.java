@@ -1,52 +1,39 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.Path;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffXfermode;
-import android.graphics.RectF;
-import android.graphics.Shader;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class flc extends a76 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class flc extends rhc {
+    public boolean blocked;
+    public boolean blocked_my_stories_from;
+    private int flags;
+    public u6c peer_id;
 
-    /* renamed from: M */
-    public final Paint f19035M;
-
-    /* renamed from: N */
-    public final /* synthetic */ hlc f19036N;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public flc(hlc hlcVar, ckb ckbVar) {
-        super(ckbVar);
-        this.f19036N = hlcVar;
-        Paint paint = new Paint(1);
-        this.f19035M = paint;
-        paint.setXfermode(new PorterDuffXfermode(PorterDuff.Mode.SRC_IN));
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updatePeerBlocked";
     }
 
-    @Override // p000.a76
-    /* renamed from: b */
-    public final void mo423b(Canvas canvas, Path path) {
-        super.mo423b(canvas, path);
-        hlc hlcVar = this.f19036N;
-        RectF rectF = hlcVar.f27480f;
-        if (hlcVar.f27499o0 != null) {
-            canvas.saveLayer(rectF, null);
-            hlcVar.f27499o0.m30620c((AbstractC1097nl.m16645M(206.0f) - hlcVar.f27499o0.m30627j()) / 2.0f, (rectF.bottom - AbstractC1097nl.m16645M(7.0f)) - hlcVar.f27499o0.m30625h(), 1.0f, -1, canvas);
-            Shader shader = this.f568x.getShader();
-            Paint paint = this.f19035M;
-            paint.setShader(shader);
-            canvas.drawRect(rectF, paint);
-            canvas.restore();
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.blocked = TLObject.hasFlag(readInt32, 1);
+        this.blocked_my_stories_from = TLObject.hasFlag(this.flags, 2);
+        this.peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void invalidateSelf() {
-        super.invalidateSelf();
-        this.f19036N.f27470a.invalidate();
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-337610926);
+        int flag = TLObject.setFlag(this.flags, 1, this.blocked);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.blocked_my_stories_from);
+        this.flags = flag2;
+        outputSerializedData.writeInt32(flag2);
+        this.peer_id.serializeToStream(outputSerializedData);
     }
 }

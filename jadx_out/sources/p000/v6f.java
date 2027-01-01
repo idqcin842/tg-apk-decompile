@@ -1,40 +1,56 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class v6f extends zef {
-    private static final v6f zzb;
-    private int zzd;
-    private int zze;
-    private int zzf;
-    private int zzg;
-    private int zzh;
+import java.util.HashSet;
+import java.util.concurrent.atomic.AtomicInteger;
+import org.telegram.messenger.voip.VoIPService;
+import org.telegram.tgnet.RequestDelegate;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-    static {
-        v6f v6fVar = new v6f();
-        zzb = v6fVar;
-        zef.m32316e(v6f.class, v6fVar);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class v6f implements RequestDelegate {
+
+    /* renamed from: a */
+    public final /* synthetic */ byte f77784a;
+
+    /* renamed from: b */
+    public final /* synthetic */ VoIPService f77785b;
+
+    /* renamed from: c */
+    public final /* synthetic */ long f77786c;
+
+    /* renamed from: d */
+    public final /* synthetic */ HashSet f77787d;
+
+    /* renamed from: e */
+    public final /* synthetic */ AtomicInteger f77788e;
+
+    /* renamed from: f */
+    public final /* synthetic */ int f77789f;
+
+    /* renamed from: g */
+    public final /* synthetic */ String f77790g;
+
+    public /* synthetic */ v6f(VoIPService voIPService, long j, HashSet hashSet, AtomicInteger atomicInteger, int i, String str, byte b) {
+        this.f77784a = b;
+        this.f77785b = voIPService;
+        this.f77786c = j;
+        this.f77787d = hashSet;
+        this.f77788e = atomicInteger;
+        this.f77789f = i;
+        this.f77790g = str;
     }
 
-    @Override // p000.zef
-    /* renamed from: h */
-    public final Object mo451h(int i, zef zefVar) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
+    @Override // org.telegram.tgnet.RequestDelegate
+    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
+        switch (this.f77784a) {
+            case 0:
+                this.f77785b.lambda$startConferenceGroupCall$46(this.f77786c, this.f77787d, this.f77788e, this.f77789f, this.f77790g, tLObject, tL_error);
+                break;
+            default:
+                this.f77785b.lambda$startConferenceGroupCall$54(this.f77786c, this.f77787d, this.f77788e, this.f77789f, this.f77790g, tLObject, tL_error);
+                break;
         }
-        if (i2 == 2) {
-            return new vgf(zzb, "\u0001\u0004\u0000\u0001\u0001\u0004\u0004\u0000\u0000\u0000\u0001င\u0000\u0002င\u0001\u0003င\u0002\u0004င\u0003", new Object[]{"zzd", "zze", "zzf", "zzg", "zzh"});
-        }
-        if (i2 == 3) {
-            return new v6f();
-        }
-        if (i2 == 4) {
-            return new i9e(zzb);
-        }
-        if (i2 != 5) {
-            return null;
-        }
-        return zzb;
     }
 }

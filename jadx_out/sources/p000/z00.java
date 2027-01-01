@@ -1,73 +1,69 @@
 package p000;
 
-import android.media.AudioManager;
-import org.telegram.messenger.MediaController;
-import p003j$.util.concurrent.ConcurrentHashMap;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Path;
+import android.widget.TextView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class z00 implements AudioManager.OnAudioFocusChangeListener {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class z00 extends tra {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f88637a;
+    /* renamed from: L0 */
+    Path f91723L0;
 
-    /* renamed from: b */
-    public final /* synthetic */ Object f88638b;
+    /* renamed from: M0 */
+    public final float[] f91724M0;
 
-    public /* synthetic */ z00(Object obj, byte b) {
-        this.f88637a = b;
-        this.f88638b = obj;
+    /* renamed from: N0 */
+    public final /* synthetic */ b10 f91725N0;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public z00(b10 b10Var, Context context, s7e s7eVar, r00 r00Var, w20 w20Var, w20 w20Var2, w20 w20Var3, w20 w20Var4, w20 w20Var5, w20 w20Var6) {
+        super(context, s7eVar, r00Var, w20Var, null, w20Var2, w20Var3, w20Var4, w20Var5, w20Var6);
+        this.f91725N0 = b10Var;
+        this.f91723L0 = new Path();
+        this.f91724M0 = new float[8];
     }
 
-    @Override // android.media.AudioManager.OnAudioFocusChangeListener
-    public final void onAudioFocusChange(int i) {
-        p00 p00Var;
-        byte b = this.f88637a;
-        Object obj = this.f88638b;
-        switch (b) {
-            case 0:
-                b10 b10Var = (b10) obj;
-                b10Var.getClass();
-                if (i != -3 && i != -2) {
-                    if (i == -1) {
-                        g24 g24Var = b10Var.f4188c;
-                        if (g24Var != null) {
-                            g24Var.f20233h.m8931b(33, -1, 0).m7423b();
-                        }
-                        b10Var.m2110a();
-                        b10Var.m2111b(1);
-                        break;
-                    } else if (i == 1) {
-                        b10Var.m2111b(2);
-                        g24 g24Var2 = b10Var.f4188c;
-                        if (g24Var2 != null) {
-                            g24Var2.f20233h.m8931b(33, 1, 0).m7423b();
-                            break;
-                        }
-                    } else {
-                        AbstractC1442pw.m22215r(i, "Unknown focus change type: ", "AudioFocusManager");
-                        break;
-                    }
-                } else if (i != -2 && ((p00Var = b10Var.f4189d) == null || p00Var.f55836a != 1)) {
-                    b10Var.m2111b(4);
-                    break;
-                } else {
-                    g24 g24Var3 = b10Var.f4188c;
-                    if (g24Var3 != null) {
-                        g24Var3.f20233h.m8931b(33, 0, 0).m7423b();
-                    }
-                    b10Var.m2111b(3);
-                    break;
-                }
-                break;
-            default:
-                MediaController mediaController = (MediaController) obj;
-                ConcurrentHashMap concurrentHashMap = MediaController.f49981W1;
-                if (i != 1) {
-                    mediaController.f50047W = false;
-                    break;
-                }
-                break;
+    @Override // p000.tra, android.view.ViewGroup, android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        canvas.save();
+        canvas.clipPath(this.f91723L0);
+        super.dispatchDraw(canvas);
+        canvas.restore();
+    }
+
+    @Override // p000.tra
+    public final int getFinalHeight() {
+        return AbstractC0361gm.m8796M(288.0f);
+    }
+
+    @Override // p000.tra
+    public final float getRealHeight() {
+        return AbstractC0361gm.m8796M(288.0f);
+    }
+
+    @Override // p000.tra
+    /* renamed from: k */
+    public final void mo4297k(int i) {
+        TextView textView = this.f91725N0.f3876V1;
+        if (textView == null || !w7e.m30787G1(textView.getBackground(), i, false)) {
+            return;
         }
+        textView.invalidate();
+    }
+
+    @Override // android.view.View
+    public final void onSizeChanged(int i, int i2, int i3, int i4) {
+        super.onSizeChanged(i, i2, i3, i4);
+        float m8796M = AbstractC0361gm.m8796M(12.0f);
+        float[] fArr = this.f91724M0;
+        fArr[3] = m8796M;
+        fArr[2] = m8796M;
+        fArr[1] = m8796M;
+        fArr[0] = m8796M;
+        this.f91723L0.rewind();
+        this.f91723L0.addRoundRect(0.0f, 0.0f, i, i2, this.f91724M0, Path.Direction.CW);
     }
 }

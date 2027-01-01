@@ -4,32 +4,32 @@ import android.os.Binder;
 import androidx.car.app.model.AlertCallbackDelegateImpl;
 import androidx.car.app.model.OnClickDelegateImpl;
 import androidx.car.app.model.OnContentRefreshDelegateImpl;
-import p000.d79;
+import p000.j89;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: androidx.car.app.model.a */
 /* loaded from: classes.dex */
-public final /* synthetic */ class C0047a implements d79 {
+public final /* synthetic */ class C0047a implements j89 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f2741a;
+    public final /* synthetic */ byte f2417a;
 
     /* renamed from: b */
-    public final /* synthetic */ Binder f2742b;
+    public final /* synthetic */ Binder f2418b;
 
     public /* synthetic */ C0047a(Binder binder, byte b) {
-        this.f2741a = b;
-        this.f2742b = binder;
+        this.f2417a = b;
+        this.f2418b = binder;
     }
 
-    @Override // p000.d79
+    @Override // p000.j89
     /* renamed from: a */
-    public final Object mo1388a() {
+    public final Object mo1123a() {
         Object lambda$onAlertDismissed$1;
         Object lambda$onClick$0;
         Object lambda$onContentRefreshRequested$0;
-        byte b = this.f2741a;
-        Binder binder = this.f2742b;
+        byte b = this.f2417a;
+        Binder binder = this.f2418b;
         switch (b) {
             case 0:
                 lambda$onAlertDismissed$1 = ((AlertCallbackDelegateImpl.AlertCallbackStub) binder).lambda$onAlertDismissed$1();

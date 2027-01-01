@@ -1,102 +1,78 @@
 package p000;
 
-import java.util.ArrayList;
-import org.telegram.tgnet.RequestDelegate;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.Vector;
+import android.text.SpannableStringBuilder;
+import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class cq0 implements RequestDelegate {
+public final /* synthetic */ class cq0 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f9901a;
+    public final /* synthetic */ byte f9585a;
 
     /* renamed from: b */
-    public final /* synthetic */ iq0 f9902b;
+    public final /* synthetic */ pq0 f9586b;
 
-    public /* synthetic */ cq0(iq0 iq0Var, byte b) {
-        this.f9901a = b;
-        this.f9902b = iq0Var;
+    public /* synthetic */ cq0(pq0 pq0Var, byte b) {
+        this.f9585a = b;
+        this.f9586b = pq0Var;
     }
 
-    @Override // org.telegram.tgnet.RequestDelegate
-    public final void run(final TLObject tLObject, TLRPC.TL_error tL_error) {
-        byte b = this.f9901a;
-        final iq0 iq0Var = this.f9902b;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f9585a;
+        pq0 pq0Var = this.f9586b;
         switch (b) {
             case 0:
-                final byte b2 = 1;
-                AbstractC1097nl.m16739e3(new Runnable() { // from class: aq0
-                    @Override // java.lang.Runnable
-                    public final void run() {
-                        byte b3 = b2;
-                        TLObject tLObject2 = tLObject;
-                        iq0 iq0Var2 = iq0Var;
-                        switch (b3) {
-                            case 0:
-                                iq0Var2.f30983j = new ArrayList();
-                                iq0Var2.f30982i = false;
-                                if (tLObject2 instanceof Vector) {
-                                    Vector vector = (Vector) tLObject2;
-                                    for (int i = 0; i < vector.objects.size(); i++) {
-                                        iq0Var2.f30983j.add((TLRPC.User) vector.objects.get(i));
-                                    }
-                                    d97.m5125s1(iq0Var2.f30974a).m5352k4(iq0Var2.f30983j, false);
-                                    break;
-                                }
-                                break;
-                            default:
-                                int i2 = iq0Var2.f30974a;
-                                iq0Var2.f30985l = new ArrayList();
-                                iq0Var2.f30984k = false;
-                                if (tLObject2 instanceof TLRPC.messages_Chats) {
-                                    TLRPC.messages_Chats messages_chats = (TLRPC.messages_Chats) tLObject2;
-                                    d97.m5125s1(i2).m5310d4(messages_chats.chats, false);
-                                    iq0Var2.f30985l.addAll(messages_chats.chats);
-                                }
-                                zk7.m32464f(i2).m32473k(zk7.f90613Q3, new Object[0]);
-                                break;
+                cq0 cq0Var = pq0Var.f60010w0;
+                int currentTime = pq0Var.getConnectionsManager().getCurrentTime();
+                pq0Var.f59986e0.setEnabled(pq0Var.f59982c0 > 0 || pq0Var.f59970T > currentTime);
+                int i = pq0Var.f59970T;
+                C1490rb c1490rb = pq0Var.f59986e0;
+                if (currentTime >= i) {
+                    c1490rb.m26606g(null, true);
+                    pq0Var.f59986e0.m26608i(kwa.m14909h1(false, pq0Var.f59980b0 ? x96.m31732M0(2131752912, null) : x96.m31721H(' ', "BotStarsButtonWithdrawShort", (int) pq0Var.f59982c0), pq0Var.f59989g0), true, true);
+                    break;
+                } else {
+                    c1490rb.m26608i(x96.m31732M0(2131752911, null), true, true);
+                    if (pq0Var.f60008v0 == null) {
+                        pq0Var.f60008v0 = new SpannableStringBuilder("l");
+                        kk2 kk2Var = new kk2(R.drawable.mini_switch_lock, 0);
+                        kk2Var.f37758n = 1;
+                        pq0Var.f60008v0.setSpan(kk2Var, 0, 1, 33);
+                    }
+                    SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder();
+                    spannableStringBuilder.append((CharSequence) pq0Var.f60008v0).append((CharSequence) pq0.m23252F0(pq0Var.f59970T - currentTime));
+                    pq0Var.f59986e0.m26606g(spannableStringBuilder, true);
+                    j01 j01Var = pq0Var.f59998n0;
+                    if (j01Var != null) {
+                        oz0 oz0Var = j01Var.f32716e;
+                        if ((oz0Var instanceof qz0) && oz0Var.isAttachedToWindow()) {
+                            kx8.m14960r(null, null, 2131752895, new Object[]{pq0.m23252F0(pq0Var.f59970T - currentTime)}, ((qz0) pq0Var.f59998n0.f32716e).f64243b);
                         }
                     }
-                });
+                    AbstractC0361gm.m8955r(cq0Var);
+                    AbstractC0361gm.m8914i3(cq0Var, 1000L);
+                    break;
+                }
+                break;
+            case 1:
+                pq0Var.m23268C0();
+                break;
+            case 2:
+                by0.m2904u(pq0Var.getParentActivity(), x96.m31732M0(2131752899, null));
+                break;
+            case 3:
+                pq0Var.m23266A0();
+                break;
+            case 4:
+                by0.m2904u(pq0Var.getParentActivity(), x96.m31732M0(2131752975, null));
+                break;
+            case 5:
+                by0.m2904u(pq0Var.getParentActivity(), x96.m31732M0(2131752995, null));
                 break;
             default:
-                final byte b3 = 0;
-                AbstractC1097nl.m16739e3(new Runnable() { // from class: aq0
-                    @Override // java.lang.Runnable
-                    public final void run() {
-                        byte b32 = b3;
-                        TLObject tLObject2 = tLObject;
-                        iq0 iq0Var2 = iq0Var;
-                        switch (b32) {
-                            case 0:
-                                iq0Var2.f30983j = new ArrayList();
-                                iq0Var2.f30982i = false;
-                                if (tLObject2 instanceof Vector) {
-                                    Vector vector = (Vector) tLObject2;
-                                    for (int i = 0; i < vector.objects.size(); i++) {
-                                        iq0Var2.f30983j.add((TLRPC.User) vector.objects.get(i));
-                                    }
-                                    d97.m5125s1(iq0Var2.f30974a).m5352k4(iq0Var2.f30983j, false);
-                                    break;
-                                }
-                                break;
-                            default:
-                                int i2 = iq0Var2.f30974a;
-                                iq0Var2.f30985l = new ArrayList();
-                                iq0Var2.f30984k = false;
-                                if (tLObject2 instanceof TLRPC.messages_Chats) {
-                                    TLRPC.messages_Chats messages_chats = (TLRPC.messages_Chats) tLObject2;
-                                    d97.m5125s1(i2).m5310d4(messages_chats.chats, false);
-                                    iq0Var2.f30985l.addAll(messages_chats.chats);
-                                }
-                                zk7.m32464f(i2).m32473k(zk7.f90613Q3, new Object[0]);
-                                break;
-                        }
-                    }
-                });
+                pq0Var.f59988f0.setLoading(false);
                 break;
         }
     }

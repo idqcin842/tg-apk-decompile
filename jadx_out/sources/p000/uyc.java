@@ -1,49 +1,18 @@
 package p000;
 
-import android.view.animation.Interpolator;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class uyc {
-
-    /* renamed from: a */
-    public final int f74738a;
-
-    /* renamed from: b */
-    public float f74739b;
-
-    /* renamed from: c */
-    public final Interpolator f74740c;
-
-    /* renamed from: d */
-    public final short f74741d;
-
-    /* JADX WARN: Type inference failed for: r1v1, types: [int, short] */
-    public uyc(int i, Interpolator interpolator, long j) {
-        this.f74738a = i;
-        this.f74740c = interpolator;
-        this.f74741d = (int) j;
-    }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public abstract class uyc extends TLObject {
+    public ArrayList<teb> effects = new ArrayList<>();
+    public ArrayList<TLRPC.Document> documents = new ArrayList<>();
 
     /* renamed from: a */
-    public long mo26202a() {
-        return this.f74741d;
-    }
-
-    /* renamed from: b */
-    public float mo26203b() {
-        float f = this.f74739b;
-        Interpolator interpolator = this.f74740c;
-        return interpolator != null ? interpolator.getInterpolation(f) : f;
-    }
-
-    /* renamed from: c */
-    public int mo26204c() {
-        return this.f74738a;
-    }
-
-    /* renamed from: d */
-    public void mo26205d(float f) {
-        this.f74739b = f;
+    public static uyc m29479a(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (uyc) TLObject.TLdeserialize("messages.AvailableEffects", i != -1109696146 ? i != -772957605 ? null : new xyc() : new wyc(), inputSerializedData, i, z);
     }
 }

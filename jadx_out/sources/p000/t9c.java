@@ -1,64 +1,41 @@
 package p000;
 
-import android.content.res.ColorStateList;
-import android.content.res.Resources;
-import android.graphics.Bitmap;
-import android.graphics.Paint;
-import android.graphics.PorterDuff;
-import android.graphics.drawable.Drawable;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class t9c extends Drawable.ConstantState {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class t9c extends TLObject {
+    public int count;
+    public String shortcut;
+    public int shortcut_id;
+    public int top_message;
 
     /* renamed from: a */
-    public int f69732a;
-
-    /* renamed from: b */
-    public s9c f69733b;
-
-    /* renamed from: c */
-    public ColorStateList f69734c;
-
-    /* renamed from: d */
-    public PorterDuff.Mode f69735d;
-
-    /* renamed from: e */
-    public boolean f69736e;
-
-    /* renamed from: f */
-    public Bitmap f69737f;
-
-    /* renamed from: g */
-    public ColorStateList f69738g;
-
-    /* renamed from: h */
-    public PorterDuff.Mode f69739h;
-
-    /* renamed from: i */
-    public int f69740i;
-
-    /* renamed from: j */
-    public boolean f69741j;
-
-    /* renamed from: k */
-    public boolean f69742k;
-
-    /* renamed from: l */
-    public Paint f69743l;
-
-    @Override // android.graphics.drawable.Drawable.ConstantState
-    public int getChangingConfigurations() {
-        return this.f69732a;
+    public static t9c m27646a(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (t9c) TLObject.TLdeserialize("quickReply", 110563371 != i ? null : new t9c(), inputSerializedData, i, z);
     }
 
-    @Override // android.graphics.drawable.Drawable.ConstantState
-    public final Drawable newDrawable() {
-        return new v9c(this);
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "quickReply";
     }
 
-    @Override // android.graphics.drawable.Drawable.ConstantState
-    public final Drawable newDrawable(Resources resources) {
-        return new v9c(this);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.shortcut_id = inputSerializedData.readInt32(z);
+        this.shortcut = inputSerializedData.readString(z);
+        this.top_message = inputSerializedData.readInt32(z);
+        this.count = inputSerializedData.readInt32(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(110563371);
+        outputSerializedData.writeInt32(this.shortcut_id);
+        outputSerializedData.writeString(this.shortcut);
+        outputSerializedData.writeInt32(this.top_message);
+        outputSerializedData.writeInt32(this.count);
     }
 }

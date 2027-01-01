@@ -1,11 +1,17 @@
 package p000;
 
-import java.io.Closeable;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public interface vi5 extends Closeable, mz5, kr7 {
-    @Override // java.io.Closeable, java.lang.AutoCloseable
-    @rp7(dz5.ON_DESTROY)
-    void close();
+public final class vi5 {
+
+    /* renamed from: a */
+    public final double f79086a;
+
+    /* renamed from: b */
+    public final double f79087b;
+
+    public vi5(double d, double d2) {
+        this.f79086a = d;
+        this.f79087b = d2;
+    }
 }

@@ -1,142 +1,267 @@
 package p000;
 
-import android.graphics.Bitmap;
+import android.content.Context;
 import android.os.Bundle;
-import android.text.TextUtils;
-import java.io.ByteArrayOutputStream;
-import java.io.IOException;
+import android.os.Handler;
+import android.os.Looper;
+import android.os.SystemClock;
+import android.support.v4.media.session.MediaSessionCompat$Token;
+import android.util.Log;
+import java.lang.ref.WeakReference;
 import java.util.ArrayList;
-import java.util.Collections;
-import java.util.List;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class cu6 implements nu6 {
-
-    /* renamed from: a */
-    public final /* synthetic */ ou6 f10140a;
-
-    /* renamed from: b */
-    public final /* synthetic */ ko6 f10141b;
+public final class cu6 {
 
     /* renamed from: c */
-    public final /* synthetic */ int f10142c;
+    public static uz4 f9931c;
 
-    public /* synthetic */ cu6(ou6 ou6Var, ko6 ko6Var, int i) {
-        this.f10140a = ou6Var;
-        this.f10141b = ko6Var;
-        this.f10142c = i;
+    /* renamed from: a */
+    public final Context f9932a;
+
+    /* renamed from: b */
+    public final ArrayList f9933b = new ArrayList();
+
+    static {
+        Log.isLoggable("AxMediaRouter", 3);
     }
 
-    @Override // p000.nu6
-    /* renamed from: a */
-    public final void mo1833a(ts6 ts6Var) {
-        byte[] bArr;
-        ko6 ko6Var = this.f10141b;
-        if (TextUtils.isEmpty(ko6Var.f37287a)) {
-            pbd.m21635f("MediaSessionLegacyStub", "onAddQueueItem(): Media ID shouldn't be empty");
+    public cu6(Context context) {
+        this.f9932a = context;
+    }
+
+    /* renamed from: b */
+    public static void m4150b() {
+        if (Looper.myLooper() == Looper.getMainLooper()) {
             return;
         }
-        int i = sy5.f68582a;
-        String str = ko6Var.f37287a;
-        qo6 qo6Var = new qo6();
-        to6 to6Var = new to6();
-        List list = Collections.EMPTY_LIST;
-        zk5 zk5Var = bl5.f6061b;
-        n69 n69Var = n69.f44575e;
-        vo6 vo6Var = new vo6();
-        yo6 yo6Var = yo6.f87825d;
-        if (str == null) {
-            str = "";
+        t1e.m27432h("The media router service must only be accessed on the application's main thread.");
+    }
+
+    /* renamed from: c */
+    public static uz4 m4151c() {
+        uz4 uz4Var = f9931c;
+        if (uz4Var != null) {
+            return uz4Var;
         }
-        String str2 = str;
-        ce4 ce4Var = new ce4((byte) 12, false);
-        ce4Var.f8189b = ko6Var.f37295r;
-        yo6 yo6Var2 = new yo6(ce4Var);
-        CharSequence charSequence = ko6Var.f37288b;
-        ip6 ip6Var = new ip6();
-        ip6Var.f30808f = ko6Var.f37289c;
-        ip6Var.f30809g = ko6Var.f37290d;
-        ip6Var.f30816n = ko6Var.f37293h;
-        ip6Var.f30811i = sy5.m25150c(null);
-        Bitmap bitmap = ko6Var.f37291e;
-        if (bitmap == null) {
-            bArr = null;
-        } else {
-            if (ko6Var.f37292f == null) {
-                try {
-                    ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-                    try {
-                        bitmap.compress(Bitmap.CompressFormat.PNG, 0, byteArrayOutputStream);
-                        ko6Var.f37292f = byteArrayOutputStream.toByteArray();
-                        byteArrayOutputStream.close();
-                    } finally {
-                    }
-                } catch (IOException e) {
-                    pbd.m21636g("MediaDescriptionCompat", "Failed to compress MediaDescriptionCompat artwork", e);
+        t1e.m27432h("getGlobalRouter cannot be called when sGlobal is null");
+        return null;
+    }
+
+    /* renamed from: d */
+    public static cu6 m4152d(Context context) {
+        if (context == null) {
+            kp5.m14729j("context must not be null");
+            return null;
+        }
+        m4150b();
+        uz4 uz4Var = f9931c;
+        if (uz4Var == null) {
+            uz4Var = new uz4(context.getApplicationContext());
+            f9931c = uz4Var;
+        }
+        ArrayList arrayList = uz4Var.f76958i;
+        int size = arrayList.size();
+        while (true) {
+            size--;
+            if (size < 0) {
+                cu6 cu6Var = new cu6(context);
+                arrayList.add(new WeakReference(cu6Var));
+                return cu6Var;
+            }
+            cu6 cu6Var2 = (cu6) ((WeakReference) arrayList.get(size)).get();
+            if (cu6Var2 == null) {
+                arrayList.remove(size);
+            } else if (cu6Var2.f9932a == context) {
+                return cu6Var2;
+            }
+        }
+    }
+
+    /* renamed from: e */
+    public static MediaSessionCompat$Token m4153e() {
+        uz4 uz4Var = f9931c;
+        if (uz4Var == null) {
+            return null;
+        }
+        iq2 iq2Var = uz4Var.f76947C;
+        if (iq2Var != null) {
+            iv6 iv6Var = (iv6) iq2Var.f31047b;
+            if (iv6Var != null) {
+                return ((vu6) iv6Var.f31339b).f79898c;
+            }
+            return null;
+        }
+        iv6 iv6Var2 = uz4Var.f76948D;
+        if (iv6Var2 != null) {
+            return ((vu6) iv6Var2.f31339b).f79898c;
+        }
+        return null;
+    }
+
+    /* renamed from: f */
+    public static au6 m4154f() {
+        m4150b();
+        return m4151c().m29488e();
+    }
+
+    /* renamed from: g */
+    public static boolean m4155g() {
+        Bundle bundle;
+        if (f9931c == null) {
+            return false;
+        }
+        eu6 eu6Var = m4151c().f76970u;
+        return eu6Var == null || (bundle = eu6Var.f16375e) == null || bundle.getBoolean("androidx.mediarouter.media.MediaRouterParams.ENABLE_GROUP_VOLUME_UX", true);
+    }
+
+    /* renamed from: i */
+    public static void m4156i(eu6 eu6Var) {
+        m4150b();
+        uz4 m4151c = m4151c();
+        eu6 eu6Var2 = m4151c.f76970u;
+        rz4 rz4Var = m4151c.f76950a;
+        m4151c.f76970u = eu6Var;
+        boolean m29489f = m4151c.m29489f();
+        es6 es6Var = m4151c.f76967r;
+        if (m29489f) {
+            if (es6Var == null) {
+                es6 es6Var2 = new es6(m4151c.f76957h, new q73((Object) m4151c, (byte) 10));
+                m4151c.f76967r = es6Var2;
+                m4151c.m29484a(es6Var2, true);
+                m4151c.m29494k();
+                xb3 xb3Var = m4151c.f76952c;
+                ((Handler) xb3Var.f85474d).post((mm6) xb3Var.f85478h);
+            }
+            if ((eu6Var2 != null && eu6Var2.f16374d) != eu6Var.f16374d) {
+                es6 es6Var3 = m4151c.f76967r;
+                es6Var3.f73334h = m4151c.f76945A;
+                if (!es6Var3.f73329b) {
+                    es6Var3.f73329b = true;
+                    ((HandlerC0075az) es6Var3.f73332e).sendEmptyMessage(2);
                 }
             }
-            bArr = ko6Var.f37292f;
-        }
-        int i2 = 3;
-        if (bArr != null) {
-            ip6Var.m11992b(bArr, 3);
-        }
-        Bundle bundle = ko6Var.f37294n;
-        Bundle bundle2 = bundle != null ? new Bundle(bundle) : null;
-        boolean z = true;
-        if (bundle2 != null && bundle2.containsKey("android.media.extra.BT_FOLDER_TYPE")) {
-            long j = bundle2.getLong("android.media.extra.BT_FOLDER_TYPE");
-            if (j != 0) {
-                if (j == 1) {
-                    i2 = 1;
-                } else if (j == 2) {
-                    i2 = 2;
-                } else if (j != 3) {
-                    if (j == 4) {
-                        i2 = 4;
-                    } else if (j == 5) {
-                        i2 = 5;
-                    } else if (j == 6) {
-                        i2 = 6;
-                    }
-                }
-                ip6Var.f30819q = Integer.valueOf(i2);
-                bundle2.remove("android.media.extra.BT_FOLDER_TYPE");
+        } else if (es6Var != null) {
+            zt6 m29487d = m4151c.m29487d(es6Var);
+            if (m29487d != null) {
+                m4150b();
+                es6Var.f73333f = null;
+                es6Var.m28215h(null);
+                m4151c.m29496m(m29487d, null);
+                rz4Var.m26459b(514, m29487d);
+                m4151c.f76961l.remove(m29487d);
             }
-            i2 = 0;
-            ip6Var.f30819q = Integer.valueOf(i2);
-            bundle2.remove("android.media.extra.BT_FOLDER_TYPE");
+            m4151c.f76967r = null;
+            xb3 xb3Var2 = m4151c.f76952c;
+            ((Handler) xb3Var2.f85474d).post((mm6) xb3Var2.f85478h);
         }
-        ip6Var.f30820r = Boolean.FALSE;
-        if (bundle2 != null && bundle2.containsKey("androidx.media3.session.EXTRAS_KEY_MEDIA_TYPE_COMPAT")) {
-            ip6Var.f30800I = Integer.valueOf((int) bundle2.getLong("androidx.media3.session.EXTRAS_KEY_MEDIA_TYPE_COMPAT"));
-            bundle2.remove("androidx.media3.session.EXTRAS_KEY_MEDIA_TYPE_COMPAT");
+        rz4Var.m26459b(769, eu6Var);
+    }
+
+    /* renamed from: j */
+    public static void m4157j(int i) {
+        if (i < 0 || i > 3) {
+            kp5.m14729j("Unsupported reason to unselect route");
+            return;
         }
-        if (bundle2 != null && bundle2.containsKey("androidx.media.utils.extras.CUSTOM_BROWSER_ACTION_ID_LIST")) {
-            ArrayList<String> stringArrayList = bundle2.getStringArrayList("androidx.media.utils.extras.CUSTOM_BROWSER_ACTION_ID_LIST");
-            stringArrayList.getClass();
-            ip6Var.f30802K = bl5.m2953q(bl5.m2953q(stringArrayList));
+        m4150b();
+        uz4 m4151c = m4151c();
+        au6 m29486c = m4151c.m29486c();
+        if (m4151c.m29488e() != m29486c) {
+            m4151c.m29492i(m29486c, i);
         }
-        if (bundle2 == null || !bundle2.containsKey("androidx.media3.mediadescriptioncompat.title")) {
-            ip6Var.f30803a = charSequence;
+    }
+
+    /* renamed from: a */
+    public final void m4158a(ut6 ut6Var, vt6 vt6Var, int i) {
+        wt6 wt6Var;
+        if (ut6Var == null) {
+            kp5.m14729j("selector must not be null");
+            return;
+        }
+        if (vt6Var == null) {
+            kp5.m14729j("callback must not be null");
+            return;
+        }
+        m4150b();
+        ArrayList arrayList = this.f9933b;
+        int size = arrayList.size();
+        boolean z = false;
+        int i2 = 0;
+        while (true) {
+            if (i2 >= size) {
+                i2 = -1;
+                break;
+            } else if (((wt6) arrayList.get(i2)).f83879b == vt6Var) {
+                break;
+            } else {
+                i2++;
+            }
+        }
+        if (i2 < 0) {
+            wt6Var = new wt6(this, vt6Var);
+            arrayList.add(wt6Var);
         } else {
-            ip6Var.f30803a = bundle2.getCharSequence("androidx.media3.mediadescriptioncompat.title");
-            ip6Var.f30807e = charSequence;
-            bundle2.remove("androidx.media3.mediadescriptioncompat.title");
+            wt6Var = (wt6) arrayList.get(i2);
         }
-        if (bundle2 != null && !bundle2.isEmpty()) {
-            ip6Var.f30801J = bundle2;
+        boolean z2 = true;
+        if (i != wt6Var.f83881d) {
+            wt6Var.f83881d = i;
+            z = true;
         }
-        ip6Var.f30821s = Boolean.TRUE;
-        kp6 kp6Var = new kp6(ip6Var);
-        if (to6Var.f70991b != null && to6Var.f70990a == null) {
-            z = false;
+        long elapsedRealtime = SystemClock.elapsedRealtime();
+        if ((i & 1) != 0) {
+            z = true;
         }
-        yqe.m31874p(z);
-        cp6 cp6Var = new cp6(str2, new so6(qo6Var), null, new wo6(vo6Var), kp6Var, yo6Var2);
-        ou6 ou6Var = this.f10140a;
-        a46 m30988k = ou6Var.f55336j.m30988k(ts6Var, bl5.m2956u(cp6Var));
-        m30988k.mo382a(new io4(m30988k, new C1659vp(ou6Var, ts6Var, this.f10142c), (byte) 0), new ac2(ou6Var, (byte) 4));
+        wt6Var.f83882e = elapsedRealtime;
+        ut6 ut6Var2 = wt6Var.f83880c;
+        ut6Var2.m29383a();
+        ut6Var.m29383a();
+        if (ut6Var2.f76512b.containsAll(ut6Var.f76512b)) {
+            z2 = z;
+        } else {
+            ut6 ut6Var3 = wt6Var.f83880c;
+            df2 df2Var = new df2();
+            if (ut6Var3 == null) {
+                kp5.m14729j("selector must not be null");
+                return;
+            }
+            ut6Var3.m29383a();
+            if (!ut6Var3.f76512b.isEmpty()) {
+                df2Var.f11989a = new ArrayList(ut6Var3.f76512b);
+            }
+            df2Var.m4844f(ut6Var.m29384c());
+            wt6Var.f83880c = df2Var.m4845g();
+        }
+        if (z2) {
+            m4151c().m29494k();
+        }
+    }
+
+    /* renamed from: h */
+    public final void m4159h(vt6 vt6Var) {
+        if (vt6Var == null) {
+            kp5.m14729j("callback must not be null");
+            return;
+        }
+        m4150b();
+        ArrayList arrayList = this.f9933b;
+        int size = arrayList.size();
+        int i = 0;
+        while (true) {
+            if (i >= size) {
+                i = -1;
+                break;
+            } else if (((wt6) arrayList.get(i)).f83879b == vt6Var) {
+                break;
+            } else {
+                i++;
+            }
+        }
+        if (i >= 0) {
+            arrayList.remove(i);
+            m4151c().m29494k();
+        }
     }
 }

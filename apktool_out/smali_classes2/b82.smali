@@ -1,27 +1,33 @@
 .class public final synthetic Lb82;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
 
 
 # instance fields
-.field public final synthetic a:Lq07;
+.field public final synthetic a:Lg92;
 
-.field public final synthetic b:Lj82;
+.field public final synthetic b:F
 
-.field public final synthetic c:Z
+.field public final synthetic c:F
 
 .field public final synthetic d:F
 
 .field public final synthetic e:F
 
-.field public final synthetic f:Lh49;
+.field public final synthetic f:F
+
+.field public final synthetic g:F
+
+.field public final synthetic h:F
+
+.field public final synthetic i:F
 
 
 # direct methods
-.method public synthetic constructor <init>(Lq07;Lj82;ZFFLh49;)V
+.method public synthetic constructor <init>(Lg92;FFFFFFFF)V
     .locals 0
 
     .line 1
@@ -30,15 +36,15 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lb82;->a:Lq07;
+    iput-object p1, p0, Lb82;->a:Lg92;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lb82;->b:Lj82;
+    iput p2, p0, Lb82;->b:F
 
     .line 7
     .line 8
-    iput-boolean p3, p0, Lb82;->c:Z
+    iput p3, p0, Lb82;->c:F
 
     .line 9
     .line 10
@@ -50,17 +56,29 @@
 
     .line 13
     .line 14
-    iput-object p6, p0, Lb82;->f:Lh49;
+    iput p6, p0, Lb82;->f:F
 
     .line 15
     .line 16
+    iput p7, p0, Lb82;->g:F
+
+    .line 17
+    .line 18
+    iput p8, p0, Lb82;->h:F
+
+    .line 19
+    .line 20
+    iput p9, p0, Lb82;->i:F
+
+    .line 21
+    .line 22
     return-void
 .end method
 
 
 # virtual methods
 .method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 4
+    .locals 7
 
     .line 1
     invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
@@ -83,119 +101,141 @@
     move-result p1
 
     .line 11
-    iget-object v0, p0, Lb82;->b:Lj82;
+    iget-object v0, p0, Lb82;->a:Lg92;
 
     .line 12
     .line 13
-    iget v1, v0, Lj82;->f:I
+    invoke-virtual {v0}, Lg92;->getTransitionParams()Ln92;
 
     .line 14
     .line 15
-    int-to-float v1, v1
-
     .line 16
-    mul-float/2addr v1, p1
+    move-result-object v1
 
     .line 17
-    iget-object v2, p0, Lb82;->a:Lq07;
+    iput p1, v1, Ln92;->N1:F
 
     .line 18
     .line 19
-    iput v1, v2, Lq07;->f:F
+    invoke-virtual {v0}, Lg92;->getTransitionParams()Ln92;
 
     .line 20
     .line 21
-    iget v1, v0, Lj82;->g:I
-
     .line 22
+    move-result-object v1
+
     .line 23
-    int-to-float v1, v1
+    iget v1, v1, Ln92;->N1:F
 
     .line 24
-    mul-float/2addr v1, p1
-
     .line 25
-    iput v1, v2, Lq07;->h:F
+    const/high16 v2, 0x3f800000    # 1.0f
 
     .line 26
     .line 27
-    iget v1, v0, Lj82;->h:I
+    cmpl-float v1, v1, v2
 
     .line 28
     .line 29
-    int-to-float v1, v1
+    if-lez v1, :cond_0
 
     .line 30
-    mul-float/2addr v1, p1
-
     .line 31
-    iput v1, v2, Lq07;->e:F
+    invoke-virtual {v0}, Lg92;->getTransitionParams()Ln92;
 
     .line 32
     .line 33
-    iget v0, v0, Lj82;->i:I
-
     .line 34
+    move-result-object v1
+
     .line 35
-    int-to-float v0, v0
+    iput v2, v1, Ln92;->N1:F
 
     .line 36
-    mul-float/2addr v0, p1
-
     .line 37
-    iput v0, v2, Lq07;->g:F
+    :cond_0
+    invoke-virtual {v0}, Lg92;->getPhotoImage()Lorg/telegram/messenger/ImageReceiver;
 
     .line 38
     .line 39
-    iget-boolean v0, p0, Lb82;->c:Z
-
     .line 40
+    move-result-object v1
+
     .line 41
-    if-eqz v0, :cond_0
+    sub-float/2addr v2, p1
 
     .line 42
-    .line 43
-    iget v0, p0, Lb82;->d:F
+    iget v3, p0, Lb82;->c:F
 
+    .line 43
     .line 44
+    mul-float/2addr v3, v2
+
     .line 45
-    mul-float/2addr v0, p1
+    iget v4, p0, Lb82;->b:F
 
     .line 46
-    const/high16 v1, 0x3f800000    # 1.0f
-
     .line 47
+    add-float/2addr v3, v4
+
     .line 48
-    iget v3, p0, Lb82;->e:F
+    iget v4, p0, Lb82;->e:F
 
     .line 49
     .line 50
-    invoke-static {v1, p1, v3, v0}, Lxf4;->z(FFFF)F
+    mul-float/2addr v4, v2
 
     .line 51
+    iget v5, p0, Lb82;->d:F
+
     .line 52
     .line 53
-    move-result p1
+    add-float/2addr v4, v5
 
     .line 54
-    iput p1, v2, Lq07;->n:F
+    iget v5, p0, Lb82;->f:F
 
     .line 55
     .line 56
-    :cond_0
-    iget-object p0, p0, Lb82;->f:Lh49;
+    mul-float/2addr v5, v2
 
     .line 57
-    .line 58
-    if-eqz p0, :cond_1
+    iget v6, p0, Lb82;->g:F
 
+    .line 58
     .line 59
+    mul-float/2addr v6, p1
+
     .line 60
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+    add-float/2addr v6, v5
 
     .line 61
+    iget v5, p0, Lb82;->h:F
+
     .line 62
     .line 63
-    :cond_1
+    mul-float/2addr v5, v2
+
+    .line 64
+    iget p0, p0, Lb82;->i:F
+
+    .line 65
+    .line 66
+    mul-float/2addr p0, p1
+
+    .line 67
+    add-float/2addr p0, v5
+
+    .line 68
+    invoke-virtual {v1, v3, v4, v6, p0}, Lorg/telegram/messenger/ImageReceiver;->g0(FFFF)V
+
+    .line 69
+    .line 70
+    .line 71
+    invoke-virtual {v0}, Lg92;->invalidate()V
+
+    .line 72
+    .line 73
+    .line 74
     return-void
 .end method

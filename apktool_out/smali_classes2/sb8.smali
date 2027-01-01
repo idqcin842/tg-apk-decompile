@@ -1,113 +1,43 @@
-.class public final synthetic Lsb8;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.class public final Lsb8;
+.super Loj6;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Lub8;
+.field public final synthetic O:Lorg/telegram/ui/PhotoViewer;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lub8;B)V
+.method public constructor <init>(Lorg/telegram/ui/PhotoViewer;Landroid/content/Context;ILandroid/graphics/Bitmap;Landroid/graphics/Bitmap;ILzl6;)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lsb8;->a:B
+    iput-object p1, p0, Lsb8;->O:Lorg/telegram/ui/PhotoViewer;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lsb8;->b:Lub8;
+    move-object p1, p2
 
     .line 4
+    move p2, p3
+
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    move-object p3, p4
 
     .line 6
+    move-object p4, p5
+
     .line 7
+    move p5, p6
+
     .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final run()V
-    .locals 2
-
-    .line 1
-    iget-byte v0, p0, Lsb8;->a:B
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lsb8;->b:Lub8;
-
-    .line 4
-    .line 5
-    packed-switch v0, :pswitch_data_0
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object v0, p0, Lub8;->I:Ljava/lang/Runnable;
+    move-object p6, p7
 
     .line 9
+    invoke-direct/range {p0 .. p6}, Loj6;-><init>(Landroid/content/Context;ILandroid/graphics/Bitmap;Landroid/graphics/Bitmap;ILzl6;)V
+
     .line 10
-    const/4 v1, 0x0
-
     .line 11
-    iput-object v1, p0, Lub8;->I:Ljava/lang/Runnable;
-
     .line 12
-    .line 13
-    if-eqz v0, :cond_0
-
-    .line 14
-    .line 15
-    invoke-interface {v0}, Ljava/lang/Runnable;->run()V
-
-    .line 16
-    .line 17
-    .line 18
-    :cond_0
-    iget-object p0, p0, Lub8;->J:Ljava/lang/Runnable;
-
-    .line 19
-    .line 20
-    if-eqz p0, :cond_1
-
-    .line 21
-    .line 22
-    invoke-interface {p0}, Ljava/lang/Runnable;->run()V
-
-    .line 23
-    .line 24
-    .line 25
-    :cond_1
     return-void
-
-    .line 26
-    :pswitch_0
-    iget-object p0, p0, Lub8;->d:Lcia;
-
-    .line 27
-    .line 28
-    const/4 v0, 0x0
-
-    .line 29
-    invoke-virtual {p0, v0}, Lcia;->a(Z)V
-
-    .line 30
-    .line 31
-    .line 32
-    return-void
-
-    .line 33
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

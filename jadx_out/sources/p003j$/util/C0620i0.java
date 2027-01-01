@@ -5,26 +5,26 @@ import java.util.function.IntConsumer;
 import p003j$.util.function.IntConsumer$CC;
 import p003j$.util.stream.InterfaceC0788n5;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.i0 */
 /* loaded from: classes4.dex */
 public final /* synthetic */ class C0620i0 implements IntConsumer {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f32204a;
+    public final /* synthetic */ byte f32226a;
 
     /* renamed from: b */
-    public final /* synthetic */ Consumer f32205b;
+    public final /* synthetic */ Consumer f32227b;
 
     public /* synthetic */ C0620i0(Consumer consumer, byte b) {
-        this.f32204a = b;
-        this.f32205b = consumer;
+        this.f32226a = b;
+        this.f32227b = consumer;
     }
 
     @Override // java.util.function.IntConsumer
     public final void accept(int i) {
-        byte b = this.f32204a;
-        Consumer consumer = this.f32205b;
+        byte b = this.f32226a;
+        Consumer consumer = this.f32227b;
         switch (b) {
             case 0:
                 consumer.accept(Integer.valueOf(i));
@@ -36,7 +36,7 @@ public final /* synthetic */ class C0620i0 implements IntConsumer {
     }
 
     public final /* synthetic */ IntConsumer andThen(IntConsumer intConsumer) {
-        switch (this.f32204a) {
+        switch (this.f32226a) {
         }
         return IntConsumer$CC.$default$andThen(this, intConsumer);
     }

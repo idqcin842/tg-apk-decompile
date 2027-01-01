@@ -1,168 +1,265 @@
-.class public abstract Lhb3;
+.class public final synthetic Lhb3;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/util/function/Predicate;
 
 
-# static fields
-.field public static final a:Landroid/util/SparseArray;
+# instance fields
+.field public final synthetic a:B
+
+.field public final synthetic b:Lmb3;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public synthetic constructor <init>(Lmb3;B)V
+    .locals 0
 
     .line 1
-    new-instance v0, Landroid/util/SparseArray;
+    iput-byte p2, p0, Lhb3;->a:B
 
     .line 2
     .line 3
-    const/4 v1, 0x6
+    iput-object p1, p0, Lhb3;->b:Lmb3;
 
     .line 4
-    invoke-direct {v0, v1}, Landroid/util/SparseArray;-><init>(I)V
-
     .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 6
     .line 7
-    sput-object v0, Lhb3;->a:Landroid/util/SparseArray;
-
     .line 8
-    .line 9
     return-void
 .end method
 
-.method public static a(ILjava/lang/CharSequence;Z)Landroid/text/SpannableStringBuilder;
-    .locals 4
+
+# virtual methods
+.method public final synthetic and(Ljava/util/function/Predicate;)Ljava/util/function/Predicate;
+    .locals 1
 
     .line 1
-    instance-of v0, p1, Landroid/text/SpannableStringBuilder;
+    iget-byte v0, p0, Lhb3;->a:B
 
     .line 2
     .line 3
-    if-eqz v0, :cond_0
+    invoke-static {p0, p1}, Lj$/util/function/Predicate$-CC;->$default$and(Ljava/util/function/Predicate;Ljava/util/function/Predicate;)Ljava/util/function/Predicate;
 
     .line 4
     .line 5
-    check-cast p1, Landroid/text/SpannableStringBuilder;
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
+.end method
+
+.method public final synthetic negate()Ljava/util/function/Predicate;
+    .locals 1
+
+    .line 1
+    iget-byte v0, p0, Lhb3;->a:B
+
+    .line 2
+    .line 3
+    invoke-static {p0}, Lj$/util/function/Predicate$-CC;->$default$negate(Ljava/util/function/Predicate;)Ljava/util/function/Predicate;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
+.end method
+
+.method public final synthetic or(Ljava/util/function/Predicate;)Ljava/util/function/Predicate;
+    .locals 1
+
+    .line 1
+    iget-byte v0, p0, Lhb3;->a:B
+
+    .line 2
+    .line 3
+    invoke-static {p0, p1}, Lj$/util/function/Predicate$-CC;->$default$or(Ljava/util/function/Predicate;Ljava/util/function/Predicate;)Ljava/util/function/Predicate;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
+.end method
+
+.method public final test(Ljava/lang/Object;)Z
+    .locals 9
+
+    .line 1
+    iget-byte v0, p0, Lhb3;->a:B
+
+    .line 2
+    .line 3
+    const-wide/16 v1, 0x0
+
+    .line 4
+    .line 5
+    const/4 v3, 0x0
 
     .line 6
+    const/4 v4, 0x1
+
     .line 7
-    goto :goto_0
+    iget-object p0, p0, Lhb3;->b:Lmb3;
 
     .line 8
-    :cond_0
-    new-instance v0, Landroid/text/SpannableStringBuilder;
-
     .line 9
-    .line 10
-    invoke-direct {v0, p1}, Landroid/text/SpannableStringBuilder;-><init>(Ljava/lang/CharSequence;)V
+    check-cast p1, Lh27;
 
+    .line 10
     .line 11
+    packed-switch v0, :pswitch_data_0
+
     .line 12
     .line 13
-    move-object p1, v0
-
     .line 14
-    :goto_0
-    const/4 v0, 0x0
+    iget-object p1, p1, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 15
-    if-eqz p2, :cond_1
-
     .line 16
+    iget-object p1, p1, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lu6c;
+
     .line 17
-    const-string v1, "* \u2068"
-
     .line 18
-    .line 19
-    invoke-virtual {p1, v0, v1}, Landroid/text/SpannableStringBuilder;->insert(ILjava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
+    if-eqz p1, :cond_0
 
+    .line 19
     .line 20
+    iget-wide v0, p1, Lu6c;->chat_id:J
+
     .line 21
     .line 22
-    goto :goto_1
+    iget-wide p0, p0, Lmb3;->W1:J
 
     .line 23
-    :cond_1
-    const-string v1, "* "
-
     .line 24
+    neg-long p0, p0
+
     .line 25
-    invoke-virtual {p1, v0, v1}, Landroid/text/SpannableStringBuilder;->insert(ILjava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
+    cmp-long p0, v0, p0
 
     .line 26
     .line 27
-    .line 28
-    :goto_1
-    sget-object v1, Lhb3;->a:Landroid/util/SparseArray;
+    if-eqz p0, :cond_0
 
+    .line 28
     .line 29
+    move v3, v4
+
     .line 30
-    invoke-virtual {v1, p0}, Landroid/util/SparseArray;->get(I)Ljava/lang/Object;
+    :cond_0
+    return v3
 
     .line 31
+    :pswitch_0
+    iget-object p1, p1, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
+
     .line 32
     .line 33
-    move-result-object v2
+    iget-object p1, p1, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lu6c;
 
     .line 34
-    check-cast v2, Lgk2;
-
     .line 35
+    if-eqz p1, :cond_1
+
     .line 36
-    if-nez v2, :cond_2
-
     .line 37
+    iget-wide v5, p1, Lu6c;->chat_id:J
+
     .line 38
-    new-instance v2, Lgk2;
-
     .line 39
+    iget-wide p0, p0, Lmb3;->W1:J
+
     .line 40
-    invoke-direct {v2, p0, v0}, Lgk2;-><init>(II)V
-
     .line 41
+    neg-long v7, p0
+
     .line 42
+    cmp-long v0, v5, v7
+
     .line 43
-    sget v3, Lgkb;->Xl:I
-
     .line 44
-    .line 45
-    invoke-virtual {v2, v3}, Lgk2;->a(I)V
+    if-nez v0, :cond_1
 
+    .line 45
     .line 46
+    cmp-long p0, p0, v1
+
     .line 47
     .line 48
-    invoke-virtual {v1, p0, v2}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
+    if-eqz p0, :cond_1
 
     .line 49
     .line 50
+    move v3, v4
+
     .line 51
-    :cond_2
-    const/4 p0, 0x1
+    :cond_1
+    return v3
 
     .line 52
-    const/16 v1, 0x21
+    :pswitch_1
+    iget-wide v5, p0, Lmb3;->W1:J
 
     .line 53
     .line 54
-    invoke-virtual {p1, v2, v0, p0, v1}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
+    iget-object p0, p1, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 55
     .line 56
+    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lu6c;
+
     .line 57
-    if-eqz p2, :cond_3
-
     .line 58
+    if-eqz p0, :cond_2
+
     .line 59
-    const/16 p0, 0x2069
-
     .line 60
-    .line 61
-    invoke-virtual {p1, p0}, Landroid/text/SpannableStringBuilder;->append(C)Landroid/text/SpannableStringBuilder;
+    iget-wide p0, p0, Lu6c;->chat_id:J
 
+    .line 61
     .line 62
+    neg-long v7, v5
+
     .line 63
+    cmp-long p0, p0, v7
+
     .line 64
+    .line 65
+    if-nez p0, :cond_3
+
+    .line 66
+    .line 67
+    :cond_2
+    cmp-long p0, v5, v1
+
+    .line 68
+    .line 69
+    if-nez p0, :cond_4
+
+    .line 70
+    .line 71
     :cond_3
-    return-object p1
+    move v3, v4
+
+    .line 72
+    :cond_4
+    return v3
+
+    .line 73
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -1,87 +1,66 @@
 package p000;
 
-import p003j$.util.Objects;
+import android.media.AudioRecord;
+import android.os.SystemClock;
+import org.telegram.utils.recorder.audio.C1309d;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class r10 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class r10 implements Runnable {
 
     /* renamed from: a */
-    public final int f61867a;
+    public final /* synthetic */ byte f64458a;
 
     /* renamed from: b */
-    public final int f61868b;
+    public final /* synthetic */ C1309d f64459b;
 
-    /* renamed from: c */
-    public final int f61869c;
-
-    /* renamed from: d */
-    public final boolean f61870d;
-
-    /* renamed from: e */
-    public final boolean f61871e;
-
-    /* renamed from: f */
-    public final int f61872f;
-
-    /* renamed from: g */
-    public final p00 f61873g;
-
-    /* renamed from: h */
-    public final int f61874h;
-
-    /* renamed from: i */
-    public final int f61875i;
-
-    /* renamed from: j */
-    public final boolean f61876j;
-
-    /* renamed from: k */
-    public final boolean f61877k;
-
-    public r10(q10 q10Var) {
-        this.f61867a = q10Var.f58691a;
-        this.f61868b = q10Var.f58692b;
-        this.f61869c = q10Var.f58693c;
-        this.f61870d = q10Var.f58694d;
-        this.f61871e = q10Var.f58695e;
-        this.f61872f = q10Var.f58696f;
-        this.f61873g = q10Var.f58697g;
-        this.f61874h = q10Var.f58698h;
-        this.f61875i = q10Var.f58699i;
-        this.f61876j = q10Var.f58700j;
-        this.f61877k = q10Var.f58701k;
+    public /* synthetic */ r10(C1309d c1309d, byte b) {
+        this.f64458a = b;
+        this.f64459b = c1309d;
     }
 
-    /* renamed from: a */
-    public final q10 m23186a() {
-        q10 q10Var = new q10();
-        q10Var.f58691a = this.f61867a;
-        q10Var.f58692b = this.f61868b;
-        q10Var.f58693c = this.f61869c;
-        q10Var.f58694d = this.f61870d;
-        q10Var.f58695e = this.f61871e;
-        q10Var.f58696f = this.f61872f;
-        q10Var.f58697g = this.f61873g;
-        q10Var.f58698h = this.f61874h;
-        q10Var.f58699i = this.f61875i;
-        q10Var.f58700j = this.f61876j;
-        q10Var.f58701k = this.f61877k;
-        return q10Var;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // java.lang.Runnable
+    public final void run() {
+        switch (this.f64458a) {
+            case 0:
+                C1309d c1309d = this.f64459b;
+                try {
+                    if (c1309d.f56730n) {
+                        c1309d.m21712f(null);
+                        return;
+                    }
+                    byte b = 2;
+                    int minBufferSize = AudioRecord.getMinBufferSize(48000, 16, 2);
+                    if (minBufferSize <= 0) {
+                        minBufferSize = 7680;
+                    }
+                    int max = Math.max(minBufferSize << 1, 7680);
+                    AudioRecord audioRecord = new AudioRecord(0, 48000, 16, 2, max);
+                    c1309d.f56732p = audioRecord;
+                    if (audioRecord.getState() != 1) {
+                        throw new IllegalStateException("Unable to initialize AudioRecord");
+                    }
+                    c1309d.f56732p.startRecording();
+                    if (c1309d.f56732p.getRecordingState() != 3) {
+                        throw new IllegalStateException("Unable to start AudioRecord");
+                    }
+                    c1309d.f56722f.m18243b("AudioRecord started: minBufferBytes=" + minBufferSize + ", bufferBytes=" + max + ", sessionId=" + c1309d.f56732p.getAudioSessionId());
+                    c1309d.f56734r = SystemClock.elapsedRealtime();
+                    k40 k40Var = c1309d.f56723g;
+                    ((f50) k40Var.f36077c).f17300i.post(new RunnableC1398ou(k40Var, k40Var.f36075a, (byte) 1));
+                    c1309d.f56725i.post(new r10(c1309d, b));
+                    return;
+                } catch (Throwable th) {
+                    c1309d.m21712f(C1309d.m21707a(th));
+                    return;
+                }
+            case 1:
+                this.f64459b.m21712f(null);
+                return;
+            case 2:
+            default:
+                this.f64459b.m21709c();
+                return;
         }
-        if (obj == null || r10.class != obj.getClass()) {
-            return false;
-        }
-        r10 r10Var = (r10) obj;
-        return this.f61867a == r10Var.f61867a && this.f61868b == r10Var.f61868b && this.f61869c == r10Var.f61869c && this.f61870d == r10Var.f61870d && this.f61871e == r10Var.f61871e && this.f61872f == r10Var.f61872f && this.f61874h == r10Var.f61874h && this.f61875i == r10Var.f61875i && this.f61876j == r10Var.f61876j && this.f61877k == r10Var.f61877k && this.f61873g.equals(r10Var.f61873g);
-    }
-
-    public final int hashCode() {
-        return Objects.hash(Integer.valueOf(this.f61867a), Integer.valueOf(this.f61868b), Integer.valueOf(this.f61869c), Boolean.valueOf(this.f61870d), Boolean.valueOf(this.f61871e), Integer.valueOf(this.f61872f), this.f61873g, Integer.valueOf(this.f61874h), Integer.valueOf(this.f61875i), Boolean.valueOf(this.f61877k), Boolean.valueOf(this.f61876j));
     }
 }

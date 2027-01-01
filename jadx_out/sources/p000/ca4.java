@@ -1,85 +1,50 @@
 package p000;
 
-import android.app.Activity;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.Path;
-import android.graphics.RectF;
-import android.widget.FrameLayout;
-import java.util.HashSet;
+import android.net.Uri;
+import androidx.core.content.FileProvider;
+import java.io.File;
+import java.io.IOException;
+import java.util.HashMap;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class ca4 extends FrameLayout implements zjb {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ca4 {
 
     /* renamed from: a */
-    public final Paint f7944a;
+    public final String f7911a;
 
     /* renamed from: b */
-    public final float[] f7945b;
+    public final HashMap f7912b = new HashMap();
 
-    /* renamed from: c */
-    private Path f7946c;
-
-    /* renamed from: d */
-    public float f7947d;
-
-    public ca4(Activity activity) {
-        super(activity);
-        Paint paint = new Paint();
-        this.f7944a = paint;
-        this.f7945b = new float[8];
-        this.f7946c = new Path();
-        setWillNotDraw(false);
-        paint.setColor(gkb.m9656x0(null, gkb.f23147Di, false));
+    public ca4(String str) {
+        this.f7911a = str;
     }
 
     /* renamed from: a */
-    public final void m3719a(float f, float f2) {
-        float[] fArr = this.f7945b;
-        fArr[7] = f;
-        fArr[6] = f;
-        fArr[1] = f;
-        fArr[0] = f;
-        fArr[5] = f2;
-        fArr[4] = f2;
-        fArr[3] = f2;
-        fArr[2] = f2;
-    }
-
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        super.onDraw(canvas);
-        float measuredWidth = getMeasuredWidth() / 2.0f;
-        this.f7946c.rewind();
-        RectF rectF = AbstractC1097nl.f46076P;
-        rectF.set(0.0f, 0.0f, measuredWidth - AbstractC1097nl.m16702X1(this.f7947d, 0, AbstractC1097nl.m16645M(4.0f)), getMeasuredHeight());
-        m3719a(AbstractC1097nl.m16645M(8.0f), AbstractC1097nl.m16702X1(this.f7947d, 0, AbstractC1097nl.m16645M(8.0f)));
-        Path path = this.f7946c;
-        Path.Direction direction = Path.Direction.CW;
-        float[] fArr = this.f7945b;
-        path.addRoundRect(rectF, fArr, direction);
-        Path path2 = this.f7946c;
-        Paint paint = this.f7944a;
-        canvas.drawPath(path2, paint);
-        this.f7946c.rewind();
-        rectF.set(measuredWidth + AbstractC1097nl.m16702X1(this.f7947d, 0, AbstractC1097nl.m16645M(4.0f)), 0.0f, getMeasuredWidth(), getMeasuredHeight());
-        m3719a(AbstractC1097nl.m16702X1(this.f7947d, 0, AbstractC1097nl.m16645M(8.0f)), AbstractC1097nl.m16645M(8.0f));
-        this.f7946c.addRoundRect(rectF, fArr, direction);
-        canvas.drawPath(this.f7946c, paint);
-    }
-
-    @Override // p000.zjb
-    public final void updateColors() {
-        try {
-            this.f7944a.setColor(gkb.m9656x0(null, gkb.f23147Di, false));
-            invalidate();
-        } catch (Exception e) {
-            f84.m7252g(e);
+    public final File m3285a(Uri uri) {
+        String encodedPath = uri.getEncodedPath();
+        int indexOf = encodedPath.indexOf(47, 1);
+        if (indexOf == -1) {
+            kp5.m14735p(uri, "Unable to find path from root: ");
+            return null;
         }
-    }
-
-    @Override // p000.zjb
-    public final void addColorKeys(HashSet hashSet) {
+        String decode = Uri.decode(encodedPath.substring(1, indexOf));
+        String decode2 = Uri.decode(encodedPath.substring(indexOf + 1));
+        File file = (File) this.f7912b.get(decode);
+        if (file == null) {
+            kp5.m14735p(uri, "Unable to find configured root for ");
+            return null;
+        }
+        File file2 = new File(file, decode2);
+        try {
+            File canonicalFile = file2.getCanonicalFile();
+            if (FileProvider.m1159e(canonicalFile.getPath()).startsWith(FileProvider.m1159e(file.getPath()).concat("/"))) {
+                return canonicalFile;
+            }
+            throw new SecurityException("Resolved path jumped beyond configured root");
+        } catch (IOException unused) {
+            kp5.m14735p(file2, "Failed to resolve canonical path for ");
+            return null;
+        }
     }
 }

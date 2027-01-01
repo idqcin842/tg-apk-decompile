@@ -1,23 +1,31 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class pqd {
-    /* renamed from: a */
-    public static final Object m22020a(wu2 wu2Var, Object obj, Object obj2, tn4 tn4Var, ju2 ju2Var) {
-        Object m4015c = ced.m4015c(wu2Var, obj2);
-        try {
-            pma pmaVar = new pma(ju2Var, wu2Var);
-            v3c.m27288a(2, tn4Var);
-            Object invoke = tn4Var.invoke(obj, pmaVar);
-            ced.m4013a(wu2Var, m4015c);
-            if (invoke == fv2.f19799a) {
-                ju2Var.getClass();
-            }
-            return invoke;
-        } catch (Throwable th) {
-            ced.m4013a(wu2Var, m4015c);
-            throw th;
-        }
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLEnumObject;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class pqd extends TLMethod {
+    public ArrayList<esb> events;
+
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return TLEnumObject.TLdeserialize(inputSerializedData, i, z, new q4d((byte) 25));
+    }
+
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.reportFeedEvents";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-459090480);
+        Vector.serialize(outputSerializedData, this.events);
     }
 }

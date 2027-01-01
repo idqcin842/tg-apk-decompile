@@ -4,49 +4,49 @@ import java.util.Arrays;
 import p003j$.sun.nio.p004cs.C0451c;
 import p003j$.time.C0518g;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes4.dex */
 public class Base64 {
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class Decoder {
 
         /* renamed from: a */
-        public static final int[] f32058a;
+        public static final int[] f32080a;
 
         /* renamed from: b */
-        public static final int[] f32059b;
+        public static final int[] f32081b;
 
         /* renamed from: c */
-        public static final Decoder f32060c;
+        public static final Decoder f32082c;
 
         static {
             int[] iArr;
             int[] iArr2 = new int[256];
-            f32058a = iArr2;
+            f32080a = iArr2;
             Arrays.fill(iArr2, -1);
             int i = 0;
             int i2 = 0;
             while (true) {
-                iArr = f32058a;
+                iArr = f32080a;
                 if (i2 >= 64) {
                     break;
                 }
-                iArr[Encoder.f32061a[i2]] = i2;
+                iArr[Encoder.f32083a[i2]] = i2;
                 i2++;
             }
             iArr[61] = -2;
             int[] iArr3 = new int[256];
-            f32059b = iArr3;
+            f32081b = iArr3;
             Arrays.fill(iArr3, -1);
             while (true) {
-                int[] iArr4 = f32059b;
+                int[] iArr4 = f32081b;
                 if (i >= 64) {
                     iArr4[61] = -2;
-                    f32060c = new Decoder();
+                    f32082c = new Decoder();
                     return;
                 } else {
-                    iArr4[Encoder.f32062b[i]] = i;
+                    iArr4[Encoder.f32084b[i]] = i;
                     i++;
                 }
             }
@@ -71,14 +71,14 @@ public class Base64 {
             byte[] bArr;
             char c;
             int i3;
-            byte[] bytes = str.getBytes(C0451c.f31793a);
+            byte[] bytes = str.getBytes(C0451c.f31815a);
             int length = bytes.length;
             char c2 = 2;
             if (length == 0) {
                 i = 0;
             } else {
                 if (length < 2) {
-                    C0518g.m12514c("Input byte[] should at least have 2 bytes for base64 bytes");
+                    C0518g.m12462c("Input byte[] should at least have 2 bytes for base64 bytes");
                     return null;
                 }
                 int i4 = bytes[length + (-1)] == 61 ? bytes[length + (-2)] == 61 ? 2 : 1 : 0;
@@ -99,7 +99,7 @@ public class Base64 {
                     bArr = null;
                     break;
                 }
-                int[] iArr = f32058a;
+                int[] iArr = f32080a;
                 if (i6 == i5) {
                     bArr = null;
                     if (i7 + 4 < length2) {
@@ -156,7 +156,7 @@ public class Base64 {
                                 if (i18 != length2) {
                                     i7 += 2;
                                 }
-                                C0518g.m12514c("Input byte array has wrong 4-byte ending unit");
+                                C0518g.m12462c("Input byte array has wrong 4-byte ending unit");
                                 return bArr;
                             }
                             i7 = i18;
@@ -181,28 +181,28 @@ public class Base64 {
                 i8 += 2;
                 bArr2[i20] = (byte) (i9 >> 8);
             } else if (i6 == 12) {
-                C0518g.m12514c("Last unit does not have enough valid bits");
+                C0518g.m12462c("Last unit does not have enough valid bits");
                 return bArr;
             }
             if (i7 >= length2) {
                 return i8 != i ? Arrays.copyOf(bArr2, i8) : bArr2;
             }
-            C0518g.m12521j("Input byte array has incorrect ending byte at ", i7);
+            C0518g.m12469j("Input byte array has incorrect ending byte at ", i7);
             return bArr;
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class Encoder {
 
         /* renamed from: a */
-        public static final char[] f32061a = {'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z', 'a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z', '0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '+', '/'};
+        public static final char[] f32083a = {'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z', 'a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z', '0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '+', '/'};
 
         /* renamed from: b */
-        public static final char[] f32062b = {'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z', 'a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z', '0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '-', '_'};
+        public static final char[] f32084b = {'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z', 'a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z', '0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '-', '_'};
 
         /* renamed from: c */
-        public static final Encoder f32063c = new Encoder();
+        public static final Encoder f32085c = new Encoder();
 
         public String encodeToString(byte[] bArr) {
             int length = ((bArr.length + 2) / 3) << 2;
@@ -212,7 +212,7 @@ public class Base64 {
             int i2 = 0;
             int i3 = 0;
             while (true) {
-                char[] cArr = f32061a;
+                char[] cArr = f32083a;
                 if (i2 >= i) {
                     if (i2 < length2) {
                         int i4 = i2 + 1;
@@ -265,10 +265,10 @@ public class Base64 {
     }
 
     public static Decoder getDecoder() {
-        return Decoder.f32060c;
+        return Decoder.f32082c;
     }
 
     public static Encoder getEncoder() {
-        return Encoder.f32063c;
+        return Encoder.f32085c;
     }
 }

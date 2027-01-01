@@ -1,46 +1,45 @@
 package p000;
 
-import org.webrtc.MediaStream;
-import org.webrtc.NativeLifecycleLock;
-import org.webrtc.VideoTrack;
+import android.text.TextUtils;
+import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class kw6 implements NativeLifecycleLock.NativePointerCallable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public class kw6 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f37901a;
+    public final String f39000a;
 
     /* renamed from: b */
-    public final /* synthetic */ MediaStream f37902b;
+    public final int f39001b;
 
     /* renamed from: c */
-    public final /* synthetic */ VideoTrack f37903c;
+    public final int f39002c;
 
-    public /* synthetic */ kw6(MediaStream mediaStream, VideoTrack videoTrack, byte b) {
-        this.f37901a = b;
-        this.f37902b = mediaStream;
-        this.f37903c = videoTrack;
+    public kw6(String str, int i, int i2) {
+        this.f39000a = str;
+        this.f39001b = i;
+        this.f39002c = i2;
     }
 
-    @Override // org.webrtc.NativeLifecycleLock.NativePointerCallable
-    public final Object call(long j) {
-        Boolean lambda$removeTrack$9;
-        Boolean lambda$addPreservedTrack$5;
-        Boolean lambda$addTrack$3;
-        byte b = this.f37901a;
-        VideoTrack videoTrack = this.f37903c;
-        MediaStream mediaStream = this.f37902b;
-        switch (b) {
-            case 0:
-                lambda$removeTrack$9 = mediaStream.lambda$removeTrack$9(videoTrack, j);
-                return lambda$removeTrack$9;
-            case 1:
-                lambda$addPreservedTrack$5 = mediaStream.lambda$addPreservedTrack$5(videoTrack, j);
-                return lambda$addPreservedTrack$5;
-            default:
-                lambda$addTrack$3 = mediaStream.lambda$addTrack$3(videoTrack, j);
-                return lambda$addTrack$3;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (!(obj instanceof kw6)) {
+            return false;
+        }
+        kw6 kw6Var = (kw6) obj;
+        int i = kw6Var.f39002c;
+        String str = kw6Var.f39000a;
+        int i2 = kw6Var.f39001b;
+        int i3 = this.f39002c;
+        String str2 = this.f39000a;
+        int i4 = this.f39001b;
+        return (i4 < 0 || i2 < 0) ? TextUtils.equals(str2, str) && i3 == i : TextUtils.equals(str2, str) && i4 == i2 && i3 == i;
+    }
+
+    public final int hashCode() {
+        return Objects.hash(this.f39000a, Integer.valueOf(this.f39002c));
     }
 }

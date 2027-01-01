@@ -1,35 +1,42 @@
 package p000;
 
-import com.google.android.gms.location.LocationRequest;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class vw4 implements dg5 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class vw4 implements Runnable {
 
     /* renamed from: a */
-    public LocationRequest f78132a;
-
-    /* renamed from: a */
-    public final void m28632a() {
-        this.f78132a.f9593c = 1000L;
-    }
+    public final /* synthetic */ byte f80066a;
 
     /* renamed from: b */
-    public final void m28633b() {
-        LocationRequest locationRequest = this.f78132a;
-        long j = locationRequest.f9593c;
-        long j2 = locationRequest.f9592b;
-        if (j == j2 / 6) {
-            locationRequest.f9593c = 166L;
-        }
-        if (locationRequest.f9599r == j2) {
-            locationRequest.f9599r = 1000L;
-        }
-        locationRequest.f9592b = 1000L;
-    }
+    public final /* synthetic */ xw4 f80067b;
 
     /* renamed from: c */
-    public final void m28634c() {
-        this.f78132a.f9591a = 100;
+    public final /* synthetic */ boolean f80068c;
+
+    public /* synthetic */ vw4(xw4 xw4Var, boolean z, byte b) {
+        this.f80066a = b;
+        this.f80067b = xw4Var;
+        this.f80068c = z;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f80066a;
+        boolean z = this.f80068c;
+        xw4 xw4Var = this.f80067b;
+        switch (b) {
+            case 0:
+                if (!z) {
+                    xw4Var.f87675K.setVisibility(8);
+                    break;
+                }
+                break;
+            default:
+                if (!z) {
+                    xw4Var.f87720w.setVisibility(8);
+                    break;
+                }
+                break;
+        }
     }
 }

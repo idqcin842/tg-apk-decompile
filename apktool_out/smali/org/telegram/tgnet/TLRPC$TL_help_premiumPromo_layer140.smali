@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_help_premiumPromo_layer140;
 .super Lorg/telegram/tgnet/TLRPC$TL_help_premiumPromo;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -49,91 +49,92 @@
 
     .line 6
     .line 7
-    new-instance v0, Lnw6;
+    new-instance v0, Lax6;
 
     .line 8
     .line 9
-    const/4 v1, 0x6
+    const/16 v1, 0xb
 
     .line 10
-    invoke-direct {v0, v1}, Lnw6;-><init>(B)V
-
     .line 11
+    invoke-direct {v0, v1}, Lax6;-><init>(B)V
+
     .line 12
     .line 13
+    .line 14
     invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
 
-    .line 14
     .line 15
     .line 16
-    move-result-object v0
-
     .line 17
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_help_premiumPromo;->status_entities:Ljava/util/ArrayList;
+    move-result-object v0
 
     .line 18
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_help_premiumPromo;->status_entities:Ljava/util/ArrayList;
+
     .line 19
+    .line 20
     invoke-static {p1, p2}, Lorg/telegram/tgnet/Vector;->deserializeString(Lorg/telegram/tgnet/InputSerializedData;Z)Ljava/util/ArrayList;
 
-    .line 20
     .line 21
     .line 22
-    move-result-object v0
-
     .line 23
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_help_premiumPromo;->video_sections:Ljava/util/ArrayList;
+    move-result-object v0
 
     .line 24
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_help_premiumPromo;->video_sections:Ljava/util/ArrayList;
+
     .line 25
-    new-instance v0, Lodb;
-
     .line 26
+    new-instance v0, Lwod;
+
     .line 27
-    const/16 v1, 0x9
-
     .line 28
-    .line 29
-    invoke-direct {v0, v1}, Lodb;-><init>(B)V
+    const/16 v1, 0x16
 
+    .line 29
     .line 30
+    invoke-direct {v0, v1}, Lwod;-><init>(B)V
+
     .line 31
     .line 32
+    .line 33
     invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
 
-    .line 33
     .line 34
     .line 35
-    move-result-object v0
-
     .line 36
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_help_premiumPromo;->videos:Ljava/util/ArrayList;
+    move-result-object v0
 
     .line 37
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_help_premiumPromo;->videos:Ljava/util/ArrayList;
+
     .line 38
+    .line 39
     invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
 
-    .line 39
     .line 40
     .line 41
+    .line 42
     move-result-object v0
 
-    .line 42
+    .line 43
     iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_help_premiumPromo;->currency:Ljava/lang/String;
 
-    .line 43
     .line 44
+    .line 45
     invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
 
-    .line 45
     .line 46
     .line 47
+    .line 48
     move-result-wide p1
 
-    .line 48
+    .line 49
     iput-wide p1, p0, Lorg/telegram/tgnet/TLRPC$TL_help_premiumPromo;->monthly_amount:J
 
-    .line 49
     .line 50
+    .line 51
     return-void
 .end method
 

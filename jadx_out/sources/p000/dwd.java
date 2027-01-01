@@ -1,30 +1,40 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLEnumObject;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class dwd extends AbstractC0005a4 {
-    public static final Parcelable.Creator<dwd> CREATOR = new ypd((byte) 25);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class dwd extends TLMethod {
+    public long amount;
+    private int flags;
+    public gub peer;
+    public byte[] tmp_password;
+    public boolean ton;
 
-    /* renamed from: a */
-    public final int f13824a;
-
-    /* renamed from: b */
-    public final String f13825b;
-
-    public dwd(int i, String str) {
-        this.f13824a = i;
-        this.f13825b = str;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return TLEnumObject.TLdeserialize(inputSerializedData, i, z, new q4d((byte) 25));
     }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29787q(parcel, 2, 4);
-        parcel.writeInt(this.f13824a);
-        wse.m29782l(parcel, 3, this.f13825b);
-        wse.m29789s(parcel, m29788r);
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "payments.withdrawStarsRevenueToWallet";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1461184265);
+        int flag = TLObject.setFlag(this.flags, 1, this.ton);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        this.peer.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeInt64(this.amount);
+        }
+        outputSerializedData.writeByteArray(this.tmp_password);
     }
 }

@@ -1,55 +1,64 @@
 package p000;
 
-import android.view.Choreographer;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
+import org.telegram.tgnet.p005tl.TL_stars;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class bbc extends abc implements Choreographer.FrameCallback {
-    @Override // p000.abc
-    /* renamed from: a */
-    public final void mo727a() {
-        long j;
-        this.f1341b.registerDisplayListener(this, m8c.m15436q(null));
-        this.f1340a.removeFrameCallback(this);
-        this.f1340a.postFrameCallback(this);
-        if (this.f1341b.getDisplay(0) != null) {
-            j = (long) (1.0E9d / r0.getRefreshRate());
-        } else {
-            pbd.m21635f("VideoFrameReleaseHelper", "Unable to query display refresh rate");
-            j = -9223372036854775807L;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class bbc extends wac {
+    @Override // p000.wac, org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z) & (-1572865);
+        this.flags = readInt32;
+        this.name_hidden = TLObject.hasFlag(readInt32, 1);
+        this.unsaved = TLObject.hasFlag(this.flags, 32);
+        this.refunded = TLObject.hasFlag(this.flags, 512);
+        this.can_upgrade = TLObject.hasFlag(this.flags, 1024);
+        this.pinned_to_top = TLObject.hasFlag(this.flags, TLObject.FLAG_12);
+        this.upgrade_separate = TLObject.hasFlag(this.flags, 131072);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.from_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
         }
-        this.f1343d = j;
-    }
-
-    @Override // p000.abc
-    /* renamed from: b */
-    public final void mo728b() {
-        this.f1341b.unregisterDisplayListener(this);
-        this.f1340a.removeFrameCallback(this);
-        this.f1342c = -9223372036854775807L;
-        this.f1343d = -9223372036854775807L;
-    }
-
-    @Override // android.view.Choreographer.FrameCallback
-    public final void doFrame(long j) {
-        this.f1342c = j;
-        this.f1340a.removeFrameCallback(this);
-        this.f1340a.postFrameCallbackDelayed(this, 500L);
-    }
-
-    @Override // android.hardware.display.DisplayManager.DisplayListener
-    public final void onDisplayChanged(int i) {
-        long j;
-        if (i == 0) {
-            this.f1340a.removeFrameCallback(this);
-            this.f1340a.postFrameCallback(this);
-            if (this.f1341b.getDisplay(0) != null) {
-                j = (long) (1.0E9d / r5.getRefreshRate());
-            } else {
-                pbd.m21635f("VideoFrameReleaseHelper", "Unable to query display refresh rate");
-                j = -9223372036854775807L;
-            }
-            this.f1343d = j;
+        this.date = inputSerializedData.readInt32(z);
+        this.gift = TL_stars.StarGift.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.message = TLRPC.TL_textWithEntities.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.msg_id = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 2048)) {
+            this.saved_id = inputSerializedData.readInt64(z);
+        }
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.convert_stars = inputSerializedData.readInt64(z);
+        }
+        if (TLObject.hasFlag(this.flags, 64)) {
+            this.upgrade_stars = inputSerializedData.readInt64(z);
+        }
+        if (TLObject.hasFlag(this.flags, 128)) {
+            this.can_export_at = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 256)) {
+            this.transfer_stars = inputSerializedData.readInt64(z);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
+            this.can_transfer_at = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_14)) {
+            this.can_resell_at = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 32768)) {
+            this.collection_id = Vector.deserializeInt(inputSerializedData, z);
+        }
+        if (TLObject.hasFlag(this.flags, 65536)) {
+            this.prepaid_upgrade_hash = inputSerializedData.readString(z);
+        }
+        if (TLObject.hasFlag(this.flags, 262144)) {
+            this.drop_original_details_stars = inputSerializedData.readInt64(z);
         }
     }
 }

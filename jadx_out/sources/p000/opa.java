@@ -1,232 +1,149 @@
 package p000;
 
 import android.content.Context;
-import android.graphics.BitmapShader;
-import android.graphics.Canvas;
-import android.graphics.CornerPathEffect;
-import android.graphics.Matrix;
-import android.graphics.Paint;
-import android.graphics.Path;
-import android.text.Layout;
-import android.text.StaticLayout;
-import android.text.TextPaint;
 import android.view.View;
-import org.telegram.tgnet.TLObject;
+import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
+import org.telegram.tgnet.ConnectionsManager;
 import org.telegram.tgnet.TLRPC;
 import org.telegram.tgnet.p005tl.TL_stars;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class opa extends View {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class opa implements View.OnClickListener {
 
     /* renamed from: a */
-    public final TextPaint f49681a;
+    public final /* synthetic */ byte f51489a;
 
     /* renamed from: b */
-    public final k26 f49682b;
+    public final /* synthetic */ xra f51490b;
 
-    /* renamed from: c */
-    public final Paint f49683c;
-
-    /* renamed from: d */
-    public final Paint f49684d;
-
-    /* renamed from: e */
-    public StaticLayout f49685e;
-
-    /* renamed from: f */
-    public boolean f49686f;
-
-    /* renamed from: h */
-    public int f49687h;
-
-    /* renamed from: n */
-    public int f49688n;
-
-    /* renamed from: r */
-    public BitmapShader f49689r;
-
-    /* renamed from: s */
-    public Matrix f49690s;
-
-    /* renamed from: w */
-    public Matrix f49691w;
-
-    /* renamed from: x */
-    public CharSequence f49692x;
-
-    public opa(Context context) {
-        super(context);
-        this.f49687h = AbstractC1097nl.m16645M(6.0f);
-        this.f49688n = AbstractC1097nl.m16645M(2.0f);
-        TextPaint textPaint = new TextPaint(1);
-        this.f49681a = textPaint;
-        textPaint.setColor(-1);
-        textPaint.setTextSize(AbstractC1097nl.m16645M(13.0f));
-        Paint paint = new Paint(1);
-        this.f49683c = paint;
-        paint.setPathEffect(new CornerPathEffect(AbstractC1097nl.m16645M(9.66f)));
-        Paint paint2 = new Paint(1);
-        this.f49684d = paint2;
-        paint2.setPathEffect(new CornerPathEffect(AbstractC1097nl.m16645M(9.66f)));
-        this.f49682b = new k26(true);
+    public /* synthetic */ opa(xra xraVar, byte b) {
+        this.f51489a = b;
+        this.f51490b = xraVar;
     }
 
-    /* renamed from: a */
-    public final void m17895a(int i, CharSequence charSequence) {
-        if (i <= 0) {
-            this.f49692x = charSequence;
-            return;
-        }
-        this.f49685e = new StaticLayout(charSequence, this.f49681a, i - AbstractC1097nl.m16645M(18.0f), Layout.Alignment.ALIGN_CENTER, 1.0f, 0.0f, false);
-        k26 k26Var = this.f49682b;
-        k26Var.rewind();
-        int i2 = this.f49687h;
-        int i3 = this.f49688n;
-        k26Var.f71537e = i2;
-        k26Var.f71538f = i3;
-        if (this.f49686f) {
-            k26Var.m13709e(null, 0, 0.0f, 0.0f);
-            float width = this.f49685e.getWidth();
-            float f = Float.MIN_VALUE;
-            float f2 = 0.0f;
-            for (int i4 = 0; i4 < this.f49685e.getLineCount(); i4++) {
-                width = Math.min(width, this.f49685e.getLineLeft(i4));
-                f = Math.min(f, this.f49685e.getLineTop(i4));
-                f2 = Math.max(f2, this.f49685e.getLineRight(i4));
-                this.f49685e.getLineBottom(i4);
-            }
-            this.f49682b.addRect(width, f, f2, this.f49685e.getHeight(), Path.Direction.CW);
-        } else {
-            k26Var.m13709e(this.f49685e, 0, 0.0f, 0.0f);
-            StaticLayout staticLayout = this.f49685e;
-            staticLayout.getSelectionPath(0, staticLayout.getText().length(), k26Var);
-            k26Var.m26154a();
-        }
-        invalidate();
-    }
-
-    /* renamed from: b */
-    public final void m17896b(int i, TL_stars.SavedStarGift savedStarGift) {
-        if (savedStarGift == null || savedStarGift.from_id == null || !(savedStarGift.gift instanceof TL_stars.TL_starGiftUnique)) {
-            setVisibility(8);
-            return;
-        }
-        setVisibility(0);
-        long m6219e = e7c.m6212h(i).m6219e();
-        long m11606n = ib3.m11606n(savedStarGift.from_id);
-        long m11606n2 = ib3.m11606n(savedStarGift.gift.owner_id);
-        if (m6219e == m11606n) {
-            set(AbstractC1097nl.m16688U2(s76.m24215a0(null, null, savedStarGift.gift.crafted ? 2131749390 : 2131749391, s76.m24233r(savedStarGift.date, false))));
-        } else if (m6219e == m11606n2) {
-            set(AbstractC1097nl.m16688U2(s76.m24215a0(null, null, 2131749357, ib3.m11610r(i, m11606n), s76.m24233r(savedStarGift.date, false))));
-        } else {
-            set(AbstractC1097nl.m16688U2(s76.m24215a0(null, null, 2131749356, ib3.m11610r(i, m11606n), ib3.m11610r(i, m11606n2), s76.m24233r(savedStarGift.date, false))));
-        }
-    }
-
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        Matrix matrix;
-        super.onDraw(canvas);
-        if (this.f49685e != null) {
-            canvas.save();
-            canvas.translate((getWidth() - this.f49685e.getWidth()) / 2.0f, AbstractC1097nl.m16645M(16.0f));
-            Matrix matrix2 = this.f49690s;
-            if (matrix2 != null) {
-                matrix2.reset();
-                this.f49691w.reset();
-                View view = this;
-                while (true) {
-                    matrix = this.f49691w;
-                    if (view == null) {
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Removed duplicated region for block: B:51:0x00fc  */
+    /* JADX WARN: Removed duplicated region for block: B:63:0x0128  */
+    @Override // android.view.View.OnClickListener
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final void onClick(View view) {
+        int i;
+        TLRPC.Message message;
+        TLRPC.Message message2;
+        byte b = this.f51489a;
+        int i2 = 0;
+        Object[] objArr = 0;
+        Object[] objArr2 = 0;
+        xra xraVar = this.f51490b;
+        switch (b) {
+            case 0:
+                if (!xraVar.m32207A2()) {
+                    if (view.getAlpha() >= 0.99f) {
+                        if (xraVar.f87279g3 != null || !xraVar.m32209B2(xraVar.m32206A1())) {
+                            xraVar.m32242a2();
+                            break;
+                        } else {
+                            xraVar.m32252f2();
+                            break;
+                        }
+                    } else {
+                        xraVar.m32255h1();
                         break;
                     }
-                    matrix.postConcat(view.getMatrix());
-                    view = view.getParent() instanceof View ? (View) view.getParent() : null;
                 }
-                matrix.invert(this.f49690s);
-                this.f49690s.preTranslate((-this.f49687h) / 2, -AbstractC1097nl.m16645M(16.0f));
-                this.f49690s.preScale(12.0f, 12.0f);
-                this.f49689r.setLocalMatrix(this.f49690s);
-            }
-            Paint paint = this.f49683c;
-            k26 k26Var = this.f49682b;
-            canvas.drawPath(k26Var, paint);
-            int m9639r1 = gkb.m9639r1(0.35f, -16777216);
-            Paint paint2 = this.f49684d;
-            paint2.setColor(m9639r1);
-            canvas.drawPath(k26Var, paint2);
-            this.f49685e.draw(canvas);
-            canvas.restore();
+                break;
+            case 1:
+                xraVar.m32229S1();
+                break;
+            case 2:
+                xraVar.m32224N1();
+                break;
+            case 3:
+                TL_stars.TL_starGiftUnique m32206A1 = xraVar.m32206A1();
+                if (ct7.m4112B(m32206A1)) {
+                    if (!xraVar.m32251f1()) {
+                        ct7.m4134v(xraVar.getContext(), xraVar.f6389a, xraVar.f6358K0, xraVar.mo2686i(), "STARGIFT_ONCHAIN_SALE_DISABLED", Boolean.valueOf(m32206A1.fixed_sale));
+                        break;
+                    } else if (!ct7.m4128p(m32206A1)) {
+                        xraVar.m32235W1();
+                        break;
+                    } else {
+                        xraVar.m32236X1();
+                        break;
+                    }
+                } else if (view.getAlpha() < 0.99f) {
+                    xraVar.m32255h1();
+                    break;
+                } else {
+                    TL_stars.TL_starGiftUnique m32206A12 = xraVar.m32206A1();
+                    if (m32206A12 != null) {
+                        if (m32206A12.resell_amount != null) {
+                            AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(0, xraVar.f6358K0, xraVar.getContext());
+                            alertDialog$Builder.f52302a.f78612V = x96.m31752a0(null, null, 2131749752, xraVar.m32270r1());
+                            alertDialog$Builder.f52302a.f78616X = x96.m31732M0(2131749753, null);
+                            alertDialog$Builder.m19728j(x96.m31732M0(2131750312, null), new rpa(xraVar, m32206A12, objArr2 == true ? 1 : 0));
+                            alertDialog$Builder.m19725g(x96.m31732M0(2131752532, null), new xp9((byte) 20));
+                            alertDialog$Builder.m19733o();
+                            break;
+                        } else {
+                            h27 h27Var = xraVar.f87235E2;
+                            if (h27Var != null && (message2 = h27Var.f25345k) != null) {
+                                zzb zzbVar = message2.action;
+                                if (zzbVar instanceof x2c) {
+                                    i = ((x2c) zzbVar).can_resell_at;
+                                    if (i > ConnectionsManager.getInstance(xraVar.f6389a).getCurrentTime()) {
+                                        kwa.m14919r1(xraVar.getContext(), xraVar.f6389a, null, new spa(xraVar, m32206A12, objArr == true ? 1 : 0), xraVar.f6358K0);
+                                        break;
+                                    } else {
+                                        Context context = xraVar.getContext();
+                                        h27 h27Var2 = xraVar.f87235E2;
+                                        if (h27Var2 != null && (message = h27Var2.f25345k) != null) {
+                                            zzb zzbVar2 = message.action;
+                                            if (zzbVar2 instanceof x2c) {
+                                                i2 = ((x2c) zzbVar2).can_resell_at;
+                                                xraVar.m32285z2(i2 - ConnectionsManager.getInstance(xraVar.f6389a).getCurrentTime(), context, true);
+                                                break;
+                                            }
+                                        }
+                                        vac vacVar = xraVar.f87231C2;
+                                        if (vacVar != null) {
+                                            i2 = vacVar.can_resell_at;
+                                        }
+                                        xraVar.m32285z2(i2 - ConnectionsManager.getInstance(xraVar.f6389a).getCurrentTime(), context, true);
+                                    }
+                                }
+                            }
+                            vac vacVar2 = xraVar.f87231C2;
+                            i = vacVar2 != null ? vacVar2.can_resell_at : 0;
+                            if (i > ConnectionsManager.getInstance(xraVar.f6389a).getCurrentTime()) {
+                            }
+                        }
+                    }
+                }
+                break;
+            case 4:
+                xraVar.m32227Q1();
+                break;
+            case 5:
+                u09 m18945x = xraVar.f87264Z1.f73064d[0].getImageReceiver().m18945x();
+                if (m18945x != null && !m18945x.f73944m0) {
+                    m18945x.m28421J(0, false, false);
+                    m18945x.m28415D(false);
+                    break;
+                }
+                break;
+            case 6:
+                xraVar.m32230T1(false);
+                break;
+            case 7:
+                xraVar.m32248d2();
+                break;
+            default:
+                xraVar.m32248d2();
+                break;
         }
-    }
-
-    @Override // android.view.View
-    public final void onMeasure(int i, int i2) {
-        int size = View.MeasureSpec.getSize(i);
-        CharSequence charSequence = this.f49692x;
-        if (charSequence != null) {
-            m17895a(size, charSequence);
-        }
-        int makeMeasureSpec = View.MeasureSpec.makeMeasureSpec(size, TLObject.FLAG_30);
-        StaticLayout staticLayout = this.f49685e;
-        super.onMeasure(makeMeasureSpec, View.MeasureSpec.makeMeasureSpec(staticLayout == null ? 0 : staticLayout.getHeight() + AbstractC1097nl.m16645M(32.0f), TLObject.FLAG_30));
-        setPivotX(getMeasuredWidth() / 2.0f);
-        setPivotY(getMeasuredHeight());
-    }
-
-    public void set(w07 w07Var) {
-        TLRPC.Message message;
-        if (w07Var == null || (message = w07Var.f78764k) == null || message.action == null) {
-            setVisibility(8);
-            return;
-        }
-        int i = w07Var.f78652K1;
-        long m6219e = e7c.m6212h(i).m6219e();
-        TLRPC.MessageAction messageAction = w07Var.f78764k.action;
-        if (messageAction instanceof TLRPC.TL_messageActionStarGift) {
-            setVisibility(8);
-            return;
-        }
-        if (!(messageAction instanceof TLRPC.TL_messageActionStarGiftUnique)) {
-            setVisibility(8);
-            return;
-        }
-        TLRPC.TL_messageActionStarGiftUnique tL_messageActionStarGiftUnique = (TLRPC.TL_messageActionStarGiftUnique) messageAction;
-        TLRPC.Peer peer = tL_messageActionStarGiftUnique.from_id;
-        if (peer == null) {
-            setVisibility(8);
-            return;
-        }
-        long m11606n = ib3.m11606n(peer);
-        long m11606n2 = ib3.m11606n(tL_messageActionStarGiftUnique.peer);
-        if (m6219e == m11606n) {
-            set(AbstractC1097nl.m16688U2(s76.m24215a0(null, null, (tL_messageActionStarGiftUnique.craft || tL_messageActionStarGiftUnique.gift.crafted) ? 2131749390 : 2131749391, s76.m24233r(w07Var.f78764k.date, false))));
-        } else if (m6219e == m11606n2) {
-            set(AbstractC1097nl.m16688U2(s76.m24215a0(null, null, 2131749357, ib3.m11610r(i, m11606n), s76.m24233r(w07Var.f78764k.date, false))));
-        } else {
-            set(AbstractC1097nl.m16688U2(s76.m24215a0(null, null, 2131749356, ib3.m11610r(i, m11606n), ib3.m11610r(i, m11606n2), s76.m24233r(w07Var.f78764k.date, false))));
-        }
-        setVisibility(0);
-    }
-
-    public void setFullRect(boolean z) {
-        this.f49686f = z;
-    }
-
-    public void setRoundRadius(float f) {
-        this.f49683c.setPathEffect(new CornerPathEffect(f));
-        this.f49684d.setPathEffect(new CornerPathEffect(f));
-    }
-
-    @Override // android.view.View
-    public void setTranslationY(float f) {
-        super.setTranslationY(f);
-        invalidate();
-    }
-
-    public void set(CharSequence charSequence) {
-        m17895a(getMeasuredWidth(), charSequence);
     }
 }

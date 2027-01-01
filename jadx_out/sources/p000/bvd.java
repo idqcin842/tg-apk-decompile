@@ -1,25 +1,28 @@
 package p000;
 
-/* loaded from: classes.dex */
-public interface bvd {
-    /* renamed from: a */
-    Object mo3316a();
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: b */
-    void mo3317b(Object obj);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class bvd extends TLMethod {
+    public gub peer;
 
-    /* renamed from: c */
-    void mo3318c(Object obj, byte[] bArr, int i, int i2, wbd wbdVar);
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (w4d) TLObject.TLdeserialize("payments.starsRevenueAdsAccountUrl", 961445665 != i ? null : new w4d(), inputSerializedData, i, z);
+    }
 
-    /* renamed from: d */
-    void mo3319d(rjd rjdVar, rjd rjdVar2);
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "payments.getStarsRevenueAdsAccountUrl";
+    }
 
-    /* renamed from: e */
-    int mo3320e(rjd rjdVar);
-
-    /* renamed from: f */
-    boolean mo3321f(rjd rjdVar, rjd rjdVar2);
-
-    /* renamed from: g */
-    boolean mo3322g(Object obj);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-774377531);
+        this.peer.serializeToStream(outputSerializedData);
+    }
 }

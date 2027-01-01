@@ -1,30 +1,22 @@
 package p000;
 
-import android.text.Editable;
-import android.text.TextWatcher;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.p006ui.Components.EditTextBoldCursor;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class hbb implements Comparable {
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public interface hbb {
     /* renamed from: a */
-    boolean mo10423a();
+    public final long f26428a;
 
-    /* renamed from: d */
-    void mo10424d(TextWatcher textWatcher);
+    /* renamed from: b */
+    public final byte[] f26429b;
 
-    EditTextBoldCursor getEditField();
+    public hbb(long j, byte[] bArr) {
+        this.f26428a = j;
+        this.f26429b = bArr;
+    }
 
-    float getEditFieldBottomOffset();
-
-    Editable getEditText();
-
-    CharSequence getFieldText();
-
-    AbstractC1227e getParentFragment();
-
-    int getVisibility();
-
-    void setFieldText(CharSequence charSequence);
+    @Override // java.lang.Comparable
+    public final int compareTo(Object obj) {
+        return Long.compare(this.f26428a, ((hbb) obj).f26428a);
+    }
 }

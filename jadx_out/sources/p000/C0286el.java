@@ -1,52 +1,30 @@
 package p000;
 
-import android.text.TextPaint;
-import android.text.style.ClickableSpan;
-import android.view.View;
+import android.util.Log;
+import java.util.logging.Level;
+import java.util.logging.Logger;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: el */
 /* loaded from: classes.dex */
-public final class C0286el extends ClickableSpan {
+public final class C0286el extends pc6 {
 
     /* renamed from: a */
-    public final /* synthetic */ int f15746a;
+    public final /* synthetic */ byte f15723a;
 
     /* renamed from: b */
-    public final /* synthetic */ int f15747b;
+    public Object f15724b;
 
-    /* renamed from: c */
-    public final /* synthetic */ ckb f15748c;
-
-    /* renamed from: d */
-    public final /* synthetic */ Runnable f15749d;
-
-    public C0286el(int i, int i2, ckb ckbVar, Runnable runnable) {
-        this.f15746a = i;
-        this.f15747b = i2;
-        this.f15748c = ckbVar;
-        this.f15749d = runnable;
-    }
-
-    @Override // android.text.style.ClickableSpan
-    public final void onClick(View view) {
-        Runnable runnable = this.f15749d;
-        if (runnable != null) {
-            runnable.run();
-        }
-    }
-
-    @Override // android.text.style.ClickableSpan, android.text.style.CharacterStyle
-    public final void updateDrawState(TextPaint textPaint) {
-        super.updateDrawState(textPaint);
-        int i = this.f15746a;
-        textPaint.setUnderlineText(i == 4);
-        int i2 = this.f15747b;
-        if (i2 >= 0) {
-            textPaint.setColor(gkb.m9653w0(i2, this.f15748c));
-        }
-        if (i == 2) {
-            textPaint.setTypeface(AbstractC1097nl.m16785o());
+    @Override // p000.pc6
+    /* renamed from: b */
+    public final void mo6167b(String str) {
+        switch (this.f15723a) {
+            case 0:
+                Log.d("isoparser", ((String) this.f15724b) + ":" + str);
+                break;
+            default:
+                ((Logger) this.f15724b).log(Level.FINE, str);
+                break;
         }
     }
 }

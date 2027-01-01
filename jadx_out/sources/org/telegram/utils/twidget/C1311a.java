@@ -1,0 +1,145 @@
+package org.telegram.utils.twidget;
+
+import android.content.Context;
+import android.content.res.AssetManager;
+import java.io.File;
+import java.io.FileOutputStream;
+import java.io.InputStream;
+import java.nio.charset.Charset;
+import java.nio.charset.StandardCharsets;
+import java.security.MessageDigest;
+import java.util.concurrent.ExecutorService;
+import org.telegram.tgnet.TLObject;
+import p000.anf;
+import p000.t1e;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* renamed from: org.telegram.utils.twidget.a */
+/* loaded from: classes3.dex */
+public final class C1311a extends AbstractC1312b {
+    @Override // org.telegram.utils.twidget.AbstractC1312b
+    /* renamed from: b */
+    public final long mo21733b(Context context, String str, String str2, float f, float f2, int i, String str3, String str4, String str5, String str6, boolean z, WidgetSandboxBackend widgetSandboxBackend) {
+        File file;
+        char c;
+        int i2;
+        AssetManager assetManager;
+        if (!WidgetSandboxNative.available()) {
+            t1e.m27432h("libtwidget is missing");
+            return 0L;
+        }
+        int i3 = 0;
+        WidgetSandboxNative.conformance(false);
+        WidgetSandboxNative.attackScan(false);
+        WidgetSandboxNative.limits(null);
+        ExecutorService executorService = anf.f2774a;
+        synchronized (anf.class) {
+            file = anf.f2775b;
+            if (file == null) {
+                AssetManager assets = context.getApplicationContext().getAssets();
+                InputStream open = assets.open("WidgetSandbox/manifest.txt");
+                try {
+                    String m1363a = anf.m1363a(open);
+                    open.close();
+                    byte[] digest = MessageDigest.getInstance("SHA-256").digest(m1363a.getBytes(StandardCharsets.UTF_8));
+                    StringBuilder sb = new StringBuilder();
+                    int i4 = 0;
+                    while (true) {
+                        c = 1;
+                        if (i4 >= 12) {
+                            break;
+                        }
+                        sb.append(String.format("%02x", Integer.valueOf(digest[i4] & 255)));
+                        i4++;
+                    }
+                    File file2 = new File(context.getFilesDir(), "widget-sandbox/" + ((Object) sb));
+                    File file3 = new File(file2, "ready");
+                    if (!file3.isFile()) {
+                        String[] split = m1363a.split("\n");
+                        int length = split.length;
+                        int i5 = 0;
+                        while (i5 < length) {
+                            String str7 = split[i5];
+                            if (str7.isEmpty()) {
+                                i2 = i3;
+                                assetManager = assets;
+                            } else {
+                                String[] split2 = str7.split(" ", 2);
+                                String str8 = split2[c];
+                                if (str8.contains("..") || str8.startsWith("/")) {
+                                    throw new IllegalArgumentException("Invalid bundle path");
+                                }
+                                File file4 = new File(file2, str8);
+                                if (!file4.getParentFile().isDirectory() && !file4.getParentFile().mkdirs()) {
+                                    throw new IllegalStateException("Cannot create bundle directory");
+                                }
+                                MessageDigest messageDigest = MessageDigest.getInstance("SHA-256");
+                                open = assets.open("WidgetSandbox/WidgetJS/" + str8);
+                                try {
+                                    FileOutputStream fileOutputStream = new FileOutputStream(file4);
+                                    try {
+                                        byte[] bArr = new byte[TLObject.FLAG_14];
+                                        while (true) {
+                                            int read = open.read(bArr);
+                                            if (read == -1) {
+                                                break;
+                                            }
+                                            messageDigest.update(bArr, i3, read);
+                                            fileOutputStream.write(bArr, i3, read);
+                                        }
+                                        fileOutputStream.close();
+                                        open.close();
+                                        StringBuilder sb2 = new StringBuilder();
+                                        byte[] digest2 = messageDigest.digest();
+                                        int length2 = digest2.length;
+                                        int i6 = i3;
+                                        while (i6 < length2) {
+                                            int i7 = i3;
+                                            AssetManager assetManager2 = assets;
+                                            Object[] objArr = new Object[1];
+                                            objArr[i7] = Integer.valueOf(digest2[i6] & 255);
+                                            sb2.append(String.format("%02x", objArr));
+                                            i6++;
+                                            i3 = i7;
+                                            assets = assetManager2;
+                                        }
+                                        i2 = i3;
+                                        assetManager = assets;
+                                        if (!split2[i2].equals(sb2.toString())) {
+                                            throw new IllegalStateException("Bundle checksum mismatch: " + str8);
+                                        }
+                                    } catch (Throwable th) {
+                                        try {
+                                            fileOutputStream.close();
+                                            throw th;
+                                        } catch (Throwable th2) {
+                                            th.addSuppressed(th2);
+                                            throw th;
+                                        }
+                                    }
+                                } finally {
+                                }
+                            }
+                            i5++;
+                            i3 = i2;
+                            assets = assetManager;
+                            c = 1;
+                        }
+                        FileOutputStream fileOutputStream2 = new FileOutputStream(file3);
+                        try {
+                            fileOutputStream2.write(1);
+                            fileOutputStream2.close();
+                        } finally {
+                        }
+                    }
+                    anf.f2775b = file2;
+                    file = file2;
+                } finally {
+                }
+            }
+        }
+        String absolutePath = file.getAbsolutePath();
+        Charset charset = StandardCharsets.UTF_8;
+        return WidgetSandboxNative.create(absolutePath.getBytes(charset), str.getBytes(charset), str2.getBytes(charset), f, f2, i, str3.getBytes(charset), str4.getBytes(charset), str5.getBytes(charset), str6.getBytes(charset), z, widgetSandboxBackend);
+    }
+}

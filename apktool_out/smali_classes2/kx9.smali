@@ -1,253 +1,380 @@
-.class public final synthetic Lkx9;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public abstract Lkx9;
+.super Landroid/view/View$AccessibilityDelegate;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
-# interfaces
-.implements Lv8c;
+
+# static fields
+.field public static final c:Ljava/lang/String; = "android.widget.SeekBar"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final a:Ljava/util/HashMap;
 
-.field public final synthetic b:Lcz9;
-
-.field public final synthetic c:Ljava/lang/String;
-
-.field public final synthetic d:Ljava/util/LinkedHashSet;
+.field public final b:Lce;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcz9;Ljava/lang/String;Ljava/util/LinkedHashSet;B)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 2
 
     .line 1
-    iput-byte p4, p0, Lkx9;->a:B
+    invoke-direct {p0}, Landroid/view/View$AccessibilityDelegate;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lkx9;->b:Lcz9;
-
     .line 4
-    .line 5
-    iput-object p2, p0, Lkx9;->c:Ljava/lang/String;
+    new-instance v0, Ljava/util/HashMap;
 
+    .line 5
     .line 6
+    const/4 v1, 0x4
+
     .line 7
-    iput-object p3, p0, Lkx9;->d:Ljava/util/LinkedHashSet;
+    invoke-direct {v0, v1}, Ljava/util/HashMap;-><init>(I)V
 
     .line 8
     .line 9
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 10
+    iput-object v0, p0, Lkx9;->a:Ljava/util/HashMap;
+
     .line 11
     .line 12
+    new-instance v0, Lce;
+
+    .line 13
+    .line 14
+    const/16 v1, 0x11
+
+    .line 15
+    .line 16
+    invoke-direct {v0, p0, v1}, Lce;-><init>(Ljava/lang/Object;B)V
+
+    .line 17
+    .line 18
+    .line 19
+    iput-object v0, p0, Lkx9;->b:Lce;
+
+    .line 20
+    .line 21
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/Object;)V
-    .locals 12
+.method public a()Z
+    .locals 0
 
     .line 1
-    iget-byte v0, p0, Lkx9;->a:B
+    const/4 p0, 0x1
+
+    .line 2
+    return p0
+.end method
+
+.method public b()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x1
+
+    .line 2
+    return p0
+.end method
+
+.method public abstract c(Z)V
+.end method
+
+.method public d()Ljava/lang/CharSequence;
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return-object p0
+.end method
+
+.method public e(Landroid/view/View;Landroid/view/accessibility/AccessibilityNodeInfo;)V
+    .locals 1
+
+    .line 1
+    sget-object p1, Lkx9;->c:Ljava/lang/String;
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    invoke-virtual {p2, p1}, Landroid/view/accessibility/AccessibilityNodeInfo;->setClassName(Ljava/lang/CharSequence;)V
 
     .line 4
-    packed-switch v0, :pswitch_data_0
-
     .line 5
     .line 6
-    .line 7
-    iget-object v0, p0, Lkx9;->b:Lcz9;
+    invoke-virtual {p0}, Lkx9;->d()Ljava/lang/CharSequence;
 
+    .line 7
     .line 8
     .line 9
-    iget-object v2, p0, Lkx9;->c:Ljava/lang/String;
+    move-result-object p1
 
     .line 10
-    .line 11
-    iget-object p0, p0, Lkx9;->d:Ljava/util/LinkedHashSet;
+    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
+    .line 11
     .line 12
     .line 13
-    check-cast p1, Ljava/lang/Runnable;
+    move-result v0
 
     .line 14
+    if-nez v0, :cond_0
+
     .line 15
-    iget v0, v0, Lcz9;->W:I
-
     .line 16
-    .line 17
-    invoke-static {v0}, Lho6;->d0(I)Lho6;
+    invoke-virtual {p2, p1}, Landroid/view/accessibility/AccessibilityNodeInfo;->setText(Ljava/lang/CharSequence;)V
 
+    .line 17
     .line 18
     .line 19
+    :cond_0
+    invoke-virtual {p0}, Lkx9;->a()Z
+
     .line 20
-    move-result-object v0
-
     .line 21
-    new-instance v3, Lmx9;
-
     .line 22
+    move-result p1
+
     .line 23
-    invoke-direct {v3, p0, p1, v1}, Lmx9;-><init>(Ljava/util/LinkedHashSet;Ljava/lang/Runnable;B)V
+    if-eqz p1, :cond_1
 
     .line 24
     .line 25
+    sget-object p1, Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;->ACTION_SCROLL_BACKWARD:Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
+
     .line 26
-    if-nez v2, :cond_0
-
     .line 27
-    .line 28
-    new-instance p0, Ljava/util/ArrayList;
+    invoke-virtual {p2, p1}, Landroid/view/accessibility/AccessibilityNodeInfo;->addAction(Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;)V
 
+    .line 28
     .line 29
     .line 30
-    invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
+    :cond_1
+    invoke-virtual {p0}, Lkx9;->b()Z
 
     .line 31
     .line 32
     .line 33
-    invoke-virtual {v3, p0}, Lmx9;->a(Ljava/lang/Object;)V
+    move-result p0
 
     .line 34
+    if-eqz p0, :cond_2
+
     .line 35
     .line 36
-    goto :goto_0
+    sget-object p0, Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;->ACTION_SCROLL_FORWARD:Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
 
     .line 37
-    :cond_0
-    const/4 p0, 0x5
-
     .line 38
-    invoke-virtual {v0, p0}, Lho6;->t0(I)Ljava/util/ArrayList;
+    invoke-virtual {p2, p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->addAction(Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;)V
 
     .line 39
     .line 40
     .line 41
-    move-result-object p0
+    :cond_2
+    return-void
+.end method
 
+.method public final f(Landroid/view/accessibility/AccessibilityNodeInfo;)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-virtual {p0, v0, p1}, Lkx9;->e(Landroid/view/View;Landroid/view/accessibility/AccessibilityNodeInfo;)V
+
+    .line 3
+    .line 4
+    .line 5
+    return-void
+.end method
+
+.method public g(Landroid/view/View;ILandroid/os/Bundle;)Z
+    .locals 3
+
+    .line 1
+    const/16 p3, 0x1000
+
+    .line 2
+    .line 3
+    const/4 v0, 0x0
+
+    .line 4
+    const/16 v1, 0x2000
+
+    .line 5
+    .line 6
+    if-eq p2, p3, :cond_0
+
+    .line 7
+    .line 8
+    if-eq p2, v1, :cond_0
+
+    .line 9
+    .line 10
+    return v0
+
+    .line 11
+    :cond_0
+    const/4 p3, 0x1
+
+    .line 12
+    if-ne p2, v1, :cond_1
+
+    .line 13
+    .line 14
+    move v0, p3
+
+    .line 15
+    :cond_1
+    invoke-virtual {p0, v0}, Lkx9;->c(Z)V
+
+    .line 16
+    .line 17
+    .line 18
+    if-eqz p1, :cond_3
+
+    .line 19
+    .line 20
+    sget-object p2, Lu2f;->a:Ljava/util/WeakHashMap;
+
+    .line 21
+    .line 22
+    invoke-virtual {p1}, Landroid/view/View;->isAttachedToWindow()Z
+
+    .line 23
+    .line 24
+    .line 25
+    move-result p2
+
+    .line 26
+    if-eqz p2, :cond_3
+
+    .line 27
+    .line 28
+    iget-object p2, p0, Lkx9;->a:Ljava/util/HashMap;
+
+    .line 29
+    .line 30
+    invoke-virtual {p2, p1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object v0
+
+    .line 34
+    check-cast v0, Ljava/lang/Runnable;
+
+    .line 35
+    .line 36
+    if-nez v0, :cond_2
+
+    .line 37
+    .line 38
+    new-instance v0, Lqk9;
+
+    .line 39
+    .line 40
+    const/16 v1, 0x16
+
+    .line 41
     .line 42
-    iget-object p1, v0, Lho6;->t0:[Ljava/util/ArrayList;
+    invoke-direct {v0, p0, p1, v1}, Lqk9;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 43
     .line 44
-    const/4 v0, 0x1
-
     .line 45
-    aget-object p1, p1, v0
+    invoke-virtual {p2, p1, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 46
     .line 47
-    sget-object v0, Lorg/telegram/messenger/Utilities;->g:Lhk3;
-
     .line 48
+    iget-object p0, p0, Lkx9;->b:Lce;
+
     .line 49
-    new-instance v1, Lv25;
-
     .line 50
-    .line 51
-    invoke-direct {v1, v2, p0, p1, v3}, Lv25;-><init>(Ljava/lang/String;Ljava/util/ArrayList;Ljava/util/ArrayList;Lmx9;)V
+    invoke-virtual {p1, p0}, Landroid/view/View;->addOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
 
+    .line 51
     .line 52
     .line 53
+    goto :goto_0
+
     .line 54
-    invoke-virtual {v0, v1}, Lhk3;->b(Ljava/lang/Runnable;)V
+    :cond_2
+    invoke-virtual {p1, v0}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
 
     .line 55
     .line 56
     .line 57
     :goto_0
-    return-void
+    const-wide/16 v1, 0x190
 
     .line 58
-    :pswitch_0
-    iget-object v0, p0, Lkx9;->b:Lcz9;
-
     .line 59
-    .line 60
-    iget-object v4, p0, Lkx9;->c:Ljava/lang/String;
+    invoke-virtual {p1, v0, v1, v2}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
 
+    .line 60
     .line 61
     .line 62
-    iget-object p0, p0, Lkx9;->d:Ljava/util/LinkedHashSet;
+    :cond_3
+    return p3
+.end method
 
-    .line 63
-    .line 64
-    check-cast p1, Ljava/lang/Runnable;
+.method public final onInitializeAccessibilityNodeInfo(Landroid/view/View;Landroid/view/accessibility/AccessibilityNodeInfo;)V
+    .locals 0
 
-    .line 65
-    .line 66
-    iget v0, v0, Lcz9;->W:I
+    .line 1
+    invoke-super {p0, p1, p2}, Landroid/view/View$AccessibilityDelegate;->onInitializeAccessibilityNodeInfo(Landroid/view/View;Landroid/view/accessibility/AccessibilityNodeInfo;)V
 
-    .line 67
-    .line 68
-    invoke-static {v0}, Lho6;->d0(I)Lho6;
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p0, p1, p2}, Lkx9;->e(Landroid/view/View;Landroid/view/accessibility/AccessibilityNodeInfo;)V
 
-    .line 69
-    .line 70
-    .line 71
-    move-result-object v2
-
-    .line 72
-    sget-object v3, Lcz9;->c2:[Ljava/lang/String;
-
-    .line 73
-    .line 74
-    new-instance v6, Lr78;
-
-    .line 75
-    .line 76
-    const/16 v0, 0x1c
-
-    .line 77
-    .line 78
-    invoke-direct {v6, p0, p1, v0}, Lr78;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
-
-    .line 79
-    .line 80
-    .line 81
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 82
-    .line 83
-    .line 84
-    move-result-object v11
-
-    .line 85
-    const/4 v10, 0x0
-
-    .line 86
-    const/4 v5, 0x0
-
-    .line 87
-    const/4 v7, 0x0
-
-    .line 88
-    const/4 v8, 0x0
-
-    .line 89
-    const/4 v9, 0x0
-
-    .line 90
-    invoke-virtual/range {v2 .. v11}, Lho6;->X([Ljava/lang/String;Ljava/lang/String;ZLeo6;ZZZZLjava/lang/Integer;)V
-
-    .line 91
-    .line 92
-    .line 93
+    .line 5
+    .line 6
+    .line 7
     return-void
+.end method
 
-    .line 94
-    nop
+.method public final performAccessibilityAction(Landroid/view/View;ILandroid/os/Bundle;)Z
+    .locals 1
 
-    .line 95
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 1
+    invoke-super {p0, p1, p2, p3}, Landroid/view/View$AccessibilityDelegate;->performAccessibilityAction(Landroid/view/View;ILandroid/os/Bundle;)Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    const/4 p0, 0x1
+
+    .line 8
+    return p0
+
+    .line 9
+    :cond_0
+    invoke-virtual {p0, p1, p2, p3}, Lkx9;->g(Landroid/view/View;ILandroid/os/Bundle;)Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p0
+
+    .line 13
+    return p0
 .end method

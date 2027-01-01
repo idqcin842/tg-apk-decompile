@@ -1,31 +1,39 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.ParcelFileDescriptor;
-import android.os.Parcelable;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class nwd extends AbstractC0005a4 {
-    public static final Parcelable.Creator<nwd> CREATOR = new ypd((byte) 26);
+public final class nwd extends TLMethod {
+    public long connection_id;
+    public int duration;
+    private int flags;
+    public uub peer;
+    public p7c reason;
+    public boolean video;
 
-    /* renamed from: a */
-    public final int f47150a;
-
-    /* renamed from: b */
-    public final ParcelFileDescriptor f47151b;
-
-    public nwd(int i, ParcelFileDescriptor parcelFileDescriptor) {
-        this.f47150a = i;
-        this.f47151b = parcelFileDescriptor;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return wnc.m31181a(inputSerializedData, i, z);
     }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29787q(parcel, 2, 4);
-        parcel.writeInt(this.f47150a);
-        wse.m29781k(parcel, 3, this.f47151b, i | 1);
-        wse.m29789s(parcel, m29788r);
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "phone.discardCall";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1295269440);
+        int flag = TLObject.setFlag(this.flags, 1, this.video);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.duration);
+        this.reason.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt64(this.connection_id);
     }
 }

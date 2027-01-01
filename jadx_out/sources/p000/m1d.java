@@ -1,35 +1,32 @@
 package p000;
 
-import android.os.BadParcelableException;
-import android.os.Bundle;
-import android.os.Parcel;
-import android.os.Parcelable;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class m1d {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class m1d extends TLObject {
+    public int count;
+    public ArrayList<kgc> sets;
 
-    /* renamed from: a */
-    public static final /* synthetic */ int f40926a = 0;
-
-    static {
-        m1d.class.getClassLoader();
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.myStickers";
     }
 
-    /* renamed from: a */
-    public static Parcelable m15286a(Parcel parcel) {
-        Parcelable.Creator creator = Bundle.CREATOR;
-        if (parcel.readInt() == 0) {
-            return null;
-        }
-        return (Parcelable) creator.createFromParcel(parcel);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.count = inputSerializedData.readInt32(z);
+        this.sets = Vector.deserialize(inputSerializedData, new ltc((byte) 29), z);
     }
 
-    /* renamed from: b */
-    public static void m15287b(Parcel parcel) {
-        int dataAvail = parcel.dataAvail();
-        if (dataAvail > 0) {
-            throw new BadParcelableException(ug9.m26550j(dataAvail, "Parcel data not fully consumed, unread size: "));
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-83926371);
+        outputSerializedData.writeInt32(this.count);
+        Vector.serialize(outputSerializedData, this.sets);
     }
 }

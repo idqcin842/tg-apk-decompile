@@ -1,86 +1,55 @@
-.class public interface abstract Lyw3;
+.class public final Lyw3;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+
+
+# instance fields
+.field public final synthetic a:B
+
+
+# direct methods
+.method public synthetic constructor <init>(B)V
+    .locals 0
+
+    .line 1
+    iput-byte p1, p0, Lyw3;->a:B
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method private final a(Landroid/view/View;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method private final b(Landroid/view/View;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
 
 
 # virtual methods
-.method public abstract A()Z
-.end method
+.method public final onClick(Landroid/view/View;)V
+    .locals 0
 
-.method public abstract a()J
-.end method
+    .line 1
+    iget-byte p0, p0, Lyw3;->a:B
 
-.method public abstract b()Z
-.end method
-
-.method public abstract c()Z
-.end method
-
-.method public abstract d(Lorg/telegram/tgnet/TLRPC$StickerSet;Lorg/telegram/tgnet/TLRPC$InputStickerSet;Z)V
-.end method
-
-.method public abstract e(Ljava/lang/Object;Ljava/lang/Object;)V
-.end method
-
-.method public abstract f()I
-.end method
-
-.method public abstract g(Le2c;)V
-.end method
-
-.method public abstract h()Z
-.end method
-
-.method public abstract i(Lorg/telegram/tgnet/TLRPC$StickerSetCovered;)V
-.end method
-
-.method public abstract j(I)V
-.end method
-
-.method public abstract k()Z
-.end method
-
-.method public abstract l()Z
-.end method
-
-.method public abstract m(Ljava/lang/String;)V
-.end method
-
-.method public abstract n()V
-.end method
-
-.method public abstract o()F
-.end method
-
-.method public abstract p()V
-.end method
-
-.method public abstract q(Lorg/telegram/tgnet/TLRPC$StickerSetCovered;)V
-.end method
-
-.method public abstract r(I)V
-.end method
-
-.method public abstract s(Ljava/util/ArrayList;)V
-.end method
-
-.method public abstract t()V
-.end method
-
-.method public abstract u(Landroid/view/View;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/Object;ZII)V
-.end method
-
-.method public abstract v()V
-.end method
-
-.method public abstract w(JLorg/telegram/tgnet/TLRPC$Document;Ljava/lang/String;Z)V
-.end method
-
-.method public abstract x(Landroid/view/View;Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/String;Ljava/lang/Object;Ls07;ZI)V
-.end method
-
-.method public abstract y(J)V
-.end method
-
-.method public abstract z()Z
+    .line 2
+    .line 3
+    return-void
 .end method

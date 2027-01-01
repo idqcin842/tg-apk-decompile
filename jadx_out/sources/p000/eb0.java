@@ -1,176 +1,133 @@
 package p000;
 
-import java.util.concurrent.Executor;
-import java.util.concurrent.ExecutorService;
-import java.util.concurrent.Executors;
+import java.util.List;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class eb0 {
+public final class eb0 implements y44 {
 
     /* renamed from: a */
-    public static ExecutorService f15089a;
+    public final /* synthetic */ byte f14835a;
 
     /* renamed from: b */
-    public static final int[] f15090b = {2002, 2000, 1920, 1601, 1600, 1001, 1000, 960, 800, 800, 480, 400, 400, 2048};
+    public final zx7 f14836b;
 
-    /* renamed from: a */
-    public static synchronized Executor m6372a() {
-        ExecutorService executorService;
-        synchronized (eb0.class) {
-            executorService = f15089a;
-            if (executorService == null) {
-                String str = m8c.f41573a;
-                executorService = Executors.newSingleThreadExecutor(new wo2("ExoPlayer:BackgroundExecutor", (byte) 1));
-                f15089a = executorService;
-            }
-        }
-        return executorService;
-    }
-
-    /* renamed from: b */
-    public static void m6373b(int i, rv7 rv7Var) {
-        rv7Var.m23909K(7);
-        byte[] bArr = rv7Var.f64609a;
-        bArr[0] = -84;
-        bArr[1] = 64;
-        bArr[2] = -1;
-        bArr[3] = -1;
-        bArr[4] = (byte) ((i >> 16) & zk7.f90703d4);
-        bArr[5] = (byte) ((i >> 8) & zk7.f90703d4);
-        bArr[6] = (byte) (i & zk7.f90703d4);
-    }
-
-    /* JADX WARN: Code restructure failed: missing block: B:40:0x0080, code lost:
-    
-        if (r9 == 11) goto L46;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:44:0x0085, code lost:
-    
-        if (r9 != 11) goto L45;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:46:0x008a, code lost:
-    
-        if (r9 != 8) goto L45;
-     */
     /* renamed from: c */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public static C0380h4 m6374c(xa1 xa1Var) {
-        int i;
-        int i2;
-        int m30323f = xa1Var.m30323f(16);
-        int m30323f2 = xa1Var.m30323f(16);
-        if (m30323f2 == 65535) {
-            m30323f2 = xa1Var.m30323f(24);
-            i = 7;
-        } else {
-            i = 4;
+    public final lja f14837c;
+
+    public eb0(byte b) {
+        this.f14835a = b;
+        switch (b) {
+            case 1:
+                this.f14836b = new zx7(4);
+                this.f14837c = new lja(-1, -1, "image/webp");
+                break;
+            default:
+                this.f14836b = new zx7(4);
+                this.f14837c = new lja(-1, -1, "image/avif");
+                break;
         }
-        int i3 = m30323f2 + i;
-        if (m30323f == 44097) {
-            i3 += 2;
-        }
-        if (xa1Var.m30323f(2) == 3) {
-            do {
-                xa1Var.m30323f(2);
-            } while (xa1Var.m30322e());
-        }
-        int m30323f3 = xa1Var.m30323f(10);
-        if (xa1Var.m30322e() && xa1Var.m30323f(3) > 0) {
-            xa1Var.m30331n(2);
-        }
-        int i4 = xa1Var.m30322e() ? 48000 : 44100;
-        int m30323f4 = xa1Var.m30323f(4);
-        int[] iArr = f15090b;
-        if (i4 == 44100 && m30323f4 == 13) {
-            i2 = iArr[m30323f4];
-        } else if (i4 != 48000 || m30323f4 >= 14) {
-            i2 = 0;
-        } else {
-            int i5 = iArr[m30323f4];
-            int i6 = m30323f3 % 5;
-            if (i6 != 1) {
-                if (i6 == 2) {
-                    if (m30323f4 != 8) {
-                    }
-                    i2 = i5 + 1;
-                } else if (i6 != 3) {
-                    if (i6 == 4) {
-                        if (m30323f4 != 3) {
-                            if (m30323f4 != 8) {
-                            }
-                        }
-                        i2 = i5 + 1;
-                    }
-                    i2 = i5;
-                }
-            }
-            if (m30323f4 != 3) {
-            }
-            i2 = i5 + 1;
-        }
-        return new C0380h4(i4, i3, i2);
     }
 
+    @Override // p000.y44
+    /* renamed from: a */
+    public final y44 mo2102a() {
+        byte b = this.f14835a;
+        return this;
+    }
+
+    @Override // p000.y44
+    /* renamed from: b */
+    public final int mo2103b(z44 z44Var, kz0 kz0Var) {
+        byte b = this.f14835a;
+        lja ljaVar = this.f14837c;
+        switch (b) {
+        }
+        return ljaVar.mo2103b(z44Var, kz0Var);
+    }
+
+    @Override // p000.y44
+    /* renamed from: c */
+    public final boolean mo2104c(z44 z44Var) {
+        byte b = this.f14835a;
+        zx7 zx7Var = this.f14836b;
+        switch (b) {
+            case 0:
+                i73 i73Var = (i73) z44Var;
+                i73Var.m11511a(4, false);
+                zx7Var.m34369K(4);
+                i73Var.mo11519i(zx7Var.f94563a, 0, 4, false);
+                if (zx7Var.m34361C() == 1718909296) {
+                    zx7Var.m34369K(4);
+                    i73Var.mo11519i(zx7Var.f94563a, 0, 4, false);
+                    if (zx7Var.m34361C() == 1635150182) {
+                    }
+                }
+                break;
+            default:
+                zx7Var.m34369K(4);
+                i73 i73Var2 = (i73) z44Var;
+                i73Var2.mo11519i(zx7Var.f94563a, 0, 4, false);
+                if (zx7Var.m34361C() == 1380533830) {
+                    i73Var2.m11511a(4, false);
+                    zx7Var.m34369K(4);
+                    i73Var2.mo11519i(zx7Var.f94563a, 0, 4, false);
+                    if (zx7Var.m34361C() == 1464156752) {
+                    }
+                }
+                break;
+        }
+        return false;
+    }
+
+    @Override // p000.y44
     /* renamed from: d */
-    public static void m6375d(xa1 xa1Var, C0343g4 c0343g4) {
-        int m30323f = xa1Var.m30323f(5);
-        xa1Var.m30331n(2);
-        if (xa1Var.m30322e()) {
-            xa1Var.m30331n(5);
-        }
-        if (m30323f >= 7 && m30323f <= 10) {
-            xa1Var.m30330m();
-        }
-        if (xa1Var.m30322e()) {
-            int m30323f2 = xa1Var.m30323f(3);
-            if (c0343g4.f20394b == -1 && m30323f >= 0 && m30323f <= 15 && (m30323f2 == 0 || m30323f2 == 1)) {
-                c0343g4.f20394b = m30323f;
-            }
-            if (xa1Var.m30322e()) {
-                m6377f(xa1Var);
-            }
+    public final void mo2105d(long j, long j2) {
+        byte b = this.f14835a;
+        lja ljaVar = this.f14837c;
+        switch (b) {
+            case 0:
+                ljaVar.mo2105d(j, j2);
+                break;
+            default:
+                ljaVar.mo2105d(j, j2);
+                break;
         }
     }
 
+    @Override // p000.y44
     /* renamed from: e */
-    public static void m6376e(xa1 xa1Var, C0343g4 c0343g4) {
-        xa1Var.m30331n(2);
-        boolean m30322e = xa1Var.m30322e();
-        int m30323f = xa1Var.m30323f(8);
-        for (int i = 0; i < m30323f; i++) {
-            xa1Var.m30331n(2);
-            if (xa1Var.m30322e()) {
-                xa1Var.m30331n(5);
-            }
-            if (m30322e) {
-                xa1Var.m30331n(24);
-            } else {
-                if (xa1Var.m30322e()) {
-                    if (!xa1Var.m30322e()) {
-                        xa1Var.m30331n(4);
-                    }
-                    c0343g4.f20395c = xa1Var.m30323f(6) + 1;
-                }
-                xa1Var.m30331n(4);
-            }
-        }
-        if (xa1Var.m30322e()) {
-            xa1Var.m30331n(3);
-            if (xa1Var.m30322e()) {
-                m6377f(xa1Var);
-            }
+    public final List mo2106e() {
+        byte b = this.f14835a;
+        hk4 hk4Var = kn5.f38170b;
+        return s79.f68631e;
+    }
+
+    @Override // p000.y44
+    /* renamed from: f */
+    public final void mo2107f(a54 a54Var) {
+        byte b = this.f14835a;
+        lja ljaVar = this.f14837c;
+        switch (b) {
+            case 0:
+                ljaVar.mo2107f(a54Var);
+                break;
+            default:
+                ljaVar.mo2107f(a54Var);
+                break;
         }
     }
 
-    /* renamed from: f */
-    public static void m6377f(xa1 xa1Var) {
-        int m30323f = xa1Var.m30323f(6);
-        if (m30323f < 2 || m30323f > 42) {
-            throw vv7.m28627d(String.format("Invalid language tag bytes number: %d. Must be between 2 and 42.", Integer.valueOf(m30323f)));
-        }
-        xa1Var.m30331n(m30323f << 3);
+    @Override // p000.y44
+    public final void release() {
+        byte b = this.f14835a;
+    }
+
+    /* renamed from: g */
+    private final void m5898g() {
+    }
+
+    /* renamed from: h */
+    private final void m5899h() {
     }
 }

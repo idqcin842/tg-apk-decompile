@@ -1,47 +1,35 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public interface mz3 {
-    /* renamed from: A */
-    void mo1862A(oz3 oz3Var);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class mz3 implements rr9 {
+    @Override // p000.rr9
+    /* renamed from: a */
+    public final int mo6501a() {
+        return 0;
+    }
 
-    /* renamed from: B */
-    void mo1863B(boolean z);
+    @Override // p000.rr9
+    /* renamed from: b */
+    public final int mo6502b(s14 s14Var, n53 n53Var, int i) {
+        n53Var.setFlags(4);
+        return -4;
+    }
 
-    /* renamed from: C */
-    void mo1864C();
+    @Override // p000.rr9
+    /* renamed from: k */
+    public final boolean mo6504k() {
+        return true;
+    }
 
-    /* renamed from: d */
-    void mo1878d(boolean z);
-
-    /* renamed from: e */
-    void mo1880e(boolean z);
-
-    /* renamed from: f */
-    void mo1882f();
-
-    /* renamed from: g */
-    void mo1884g();
-
-    /* renamed from: i */
-    boolean mo1888i(oz3 oz3Var);
-
-    /* renamed from: j */
-    void mo1890j(boolean z);
-
+    @Override // p000.rr9
     /* renamed from: o */
-    boolean mo1896o();
+    public final int mo6505o(long j) {
+        return 0;
+    }
 
-    /* renamed from: p */
-    boolean mo1898p();
-
-    /* renamed from: u */
-    void mo1904u(float f, float f2, float[] fArr);
-
-    /* renamed from: v */
-    int[] mo1906v(oz3 oz3Var);
-
-    /* renamed from: x */
-    void mo1909x();
+    @Override // p000.rr9
+    /* renamed from: h */
+    public final void mo6503h() {
+    }
 }

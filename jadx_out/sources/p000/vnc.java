@@ -1,23 +1,26 @@
 package p000;
 
-import android.content.Context;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class vnc extends coc {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class vnc extends rhc {
+    public long query_id;
 
-    /* renamed from: E */
-    public final /* synthetic */ xnc f76498E;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public vnc(xnc xncVar, Context context, tnc tncVar) {
-        super(context, tncVar, 2);
-        this.f76498E = xncVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateWebViewResultSent";
     }
 
-    @Override // p000.coc
-    /* renamed from: a */
-    public final void mo4391a() {
-        this.f76498E.f84424s = true;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.query_id = inputSerializedData.readInt64(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(361936797);
+        outputSerializedData.writeInt64(this.query_id);
     }
 }

@@ -1,92 +1,65 @@
 .class public final Lyvb;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lns8;
+.super Lwvb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Lorg/telegram/tgnet/TLRPC$TL_forumTopic;
-
-.field public final synthetic b:Lzvb;
-
-
-# direct methods
-.method public constructor <init>(Lzvb;Lorg/telegram/tgnet/TLRPC$TL_forumTopic;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lyvb;->b:Lzvb;
-
-    .line 5
-    .line 6
-    iput-object p2, p0, Lyvb;->a:Lorg/telegram/tgnet/TLRPC$TL_forumTopic;
-
-    .line 7
-    .line 8
-    return-void
-.end method
+.field public slug:Ljava/lang/String;
 
 
 # virtual methods
-.method public final i(Lkn7;)V
+.method public final getName()Ljava/lang/String;
     .locals 0
 
     .line 1
-    return-void
-.end method
-
-.method public final l()V
-    .locals 3
-
-    .line 1
-    iget-object v0, p0, Lyvb;->b:Lzvb;
+    const-string p0, "inputSavedStarGiftSlug"
 
     .line 2
     .line 3
-    iget-object v0, v0, Lzvb;->a:Lcwb;
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 0
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
+
+    .line 2
+    .line 3
     .line 4
+    move-result-object p1
+
     .line 5
-    iget-object v1, p0, Lyvb;->a:Lorg/telegram/tgnet/TLRPC$TL_forumTopic;
+    iput-object p1, p0, Lyvb;->slug:Ljava/lang/String;
 
     .line 6
     .line 7
-    iget v2, v1, Lorg/telegram/tgnet/TLRPC$TL_forumTopic;->id:I
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, 0x2085c238
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object p0, p0, Lyvb;->slug:Ljava/lang/String;
 
     .line 8
     .line 9
-    invoke-virtual {v0, v2}, Lcwb;->Z(I)V
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
 
     .line 10
     .line 11
     .line 12
-    new-instance v0, Lpvb;
-
-    .line 13
-    .line 14
-    const/4 v2, 0x1
-
-    .line 15
-    invoke-direct {v0, p0, v1, v2}, Lpvb;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
-
-    .line 16
-    .line 17
-    .line 18
-    const-wide/16 v1, 0x12c
-
-    .line 19
-    .line 20
-    invoke-static {v0, v1, v2}, Lnl;->f3(Ljava/lang/Runnable;J)V
-
-    .line 21
-    .line 22
-    .line 23
     return-void
 .end method

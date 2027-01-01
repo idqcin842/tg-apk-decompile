@@ -1,168 +1,172 @@
 package p000;
 
-import android.view.TextureView;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
+import android.graphics.RectF;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.FrameLayout;
+import android.widget.TextView;
+import java.util.ArrayList;
+import java.util.HashSet;
+import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
 import org.telegram.p006ui.ProfileActivity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class ao8 implements vb8, fi0 {
+public final /* synthetic */ class ao8 implements ph4, InterfaceC1090ne, ar7, yn8, e59, n54, isa, mb5, yc7, it8 {
 
     /* renamed from: a */
-    public final /* synthetic */ ProfileActivity f3091a;
+    public final /* synthetic */ byte f2852a;
 
-    public /* synthetic */ ao8(ProfileActivity profileActivity) {
-        this.f3091a = profileActivity;
+    /* renamed from: b */
+    public final /* synthetic */ ProfileActivity f2853b;
+
+    public /* synthetic */ ao8(ProfileActivity profileActivity, byte b) {
+        this.f2852a = b;
+        this.f2853b = profileActivity;
     }
 
-    @Override // p000.fi0
-    /* renamed from: D */
-    public final int mo884D() {
-        fi0 m1634a = m1634a();
-        if (m1634a != null) {
-            return m1634a.mo884D();
-        }
-        return 0;
+    @Override // p000.n54
+    /* renamed from: A */
+    public final void mo1A(int i, float f, float f2, o54 o54Var) {
+        RectF rectF = ProfileActivity.f55423o7;
+        this.f2853b.m21165g4();
     }
 
-    @Override // p000.fi0
-    /* renamed from: E0 */
-    public final int mo887E0() {
-        fi0 m1634a = m1634a();
-        return m1634a != null ? m1634a.mo887E0() : gkb.m9653w0(gkb.f23209G8, this.f3091a.f53544A0);
+    @Override // p000.ar7
+    /* renamed from: P1 */
+    public final oof mo1378P1(View view, oof oofVar) {
+        RectF rectF = ProfileActivity.f55423o7;
+        int i = oofVar.f51419a.mo7318f(519).f41223d;
+        ProfileActivity profileActivity = this.f2853b;
+        profileActivity.f55670e7 = i;
+        FrameLayout frameLayout = profileActivity.f55480H5;
+        if (frameLayout != null) {
+            ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) frameLayout.getLayoutParams();
+            int i2 = profileActivity.f55670e7 + profileActivity.f55661d7;
+            if (marginLayoutParams != null && marginLayoutParams.bottomMargin != i2) {
+                marginLayoutParams.bottomMargin = i2;
+                profileActivity.f55480H5.setLayoutParams(marginLayoutParams);
+            }
+        }
+        if (profileActivity.f55554R != null) {
+            profileActivity.m21108M1();
+            lda ldaVar = profileActivity.f55554R.f75442O;
+            if (ldaVar != null) {
+                ldaVar.setButtonOffset(profileActivity.f55670e7 + profileActivity.f55661d7);
+            }
+        }
+        return oof.f51418b;
     }
 
-    /* renamed from: a */
-    public final fi0 m1634a() {
-        tha thaVar;
-        tha thaVar2;
-        ProfileActivity profileActivity = this.f3091a;
-        thaVar = ((AbstractC1227e) profileActivity).simpleActionBar;
-        if (thaVar == null) {
-            return null;
+    @Override // p000.e59
+    /* renamed from: f */
+    public final boolean mo152f(int i, View view) {
+        RectF rectF = ProfileActivity.f55423o7;
+        ProfileActivity profileActivity = this.f2853b;
+        er8 er8Var = profileActivity.f55662e;
+        if (er8Var.f16132x || er8Var.f16131w.isEmpty()) {
+            return false;
         }
-        thaVar2 = ((AbstractC1227e) profileActivity).simpleActionBar;
-        return thaVar2.getMenuGlassColorProvider();
+        AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(0, profileActivity.f55446D0, profileActivity.getParentActivity());
+        String m31732M0 = x96.m31732M0(2131751979, null);
+        DialogC1643ve dialogC1643ve = alertDialog$Builder.f52302a;
+        dialogC1643ve.f78612V = m31732M0;
+        dialogC1643ve.f78616X = x96.m31732M0(2131751984, null);
+        alertDialog$Builder.m19728j(x96.m31732M0(2131752022, null), new ao8(profileActivity, (byte) 1));
+        alertDialog$Builder.m19725g(x96.m31732M0(2131752532, null), null);
+        profileActivity.showDialog(dialogC1643ve);
+        TextView textView = (TextView) dialogC1643ve.m30057d(-1);
+        if (textView != null) {
+            z8e.m33887W(textView, w7e.f81777k7, null);
+        }
+        return true;
     }
 
-    @Override // p000.fi0
-    /* renamed from: a0 */
-    public final int mo895a0() {
-        tha thaVar;
-        tha thaVar2;
-        fi0 m1634a = m1634a();
-        if (m1634a == null) {
-            return 0;
-        }
-        ProfileActivity profileActivity = this.f3091a;
-        thaVar = ((AbstractC1227e) profileActivity).simpleActionBar;
-        if (thaVar == null) {
-            return 0;
-        }
-        thaVar2 = ((AbstractC1227e) profileActivity).simpleActionBar;
-        if (thaVar2.f70350A0) {
-            return m1634a.mo895a0();
-        }
-        return 0;
-    }
-
-    @Override // p000.fi0
-    /* renamed from: c0 */
-    public final float mo897c0() {
-        fi0 m1634a = m1634a();
-        if (m1634a != null) {
-            return m1634a.mo897c0();
-        }
-        return -1.0f;
-    }
-
-    @Override // p000.vb8
+    @Override // p000.mb5
     /* renamed from: g */
-    public final void mo1635g(w07 w07Var) {
-        ProfileActivity profileActivity = this.f3091a;
-        profileActivity.f53748a.m10099N0(true);
-        in8 in8Var = profileActivity.f53652O;
-        if (in8Var != null && in8Var.getCurrentListView() != null) {
-            profileActivity.f53652O.getCurrentListView().m10099N0(true);
+    public final void mo1380g(int i, ArrayList arrayList) {
+        clb clbVar;
+        RectF rectF = ProfileActivity.f55423o7;
+        HashSet hashSet = new HashSet();
+        ArrayList arrayList2 = new ArrayList();
+        ProfileActivity profileActivity = this.f2853b;
+        mjb mjbVar = profileActivity.f55823y2;
+        if (mjbVar != null && (clbVar = mjbVar.participants) != null && clbVar.participants != null) {
+            for (int i2 = 0; i2 < profileActivity.f55823y2.participants.participants.size(); i2++) {
+                hashSet.add(Long.valueOf(profileActivity.f55823y2.participants.participants.get(i2).user_id));
+            }
         }
-        profileActivity.f53777d1.setBackgroundColor(fk2.m7629f(0.1f, profileActivity.m20132e2(profileActivity.f53745Z4.f86635f), gkb.m9653w0(gkb.f23670a7, profileActivity.f53544A0)));
+        profileActivity.getMessagesController().m25772l(profileActivity.f55485I2, profileActivity, arrayList, i, new C1035lx(arrayList2, (byte) 11), new C1035lx(profileActivity, (byte) 12), new j08((Object) profileActivity, (Object) arrayList2, (Object) hashSet, (byte) 19));
     }
 
-    @Override // p000.fi0
-    /* renamed from: j0 */
-    public final float mo905j0() {
-        fi0 m1634a = m1634a();
-        if (m1634a != null) {
-            return m1634a.mo905j0();
-        }
-        return -1.0f;
+    @Override // p000.yc7
+    /* renamed from: j */
+    public final void mo69j(boolean z) {
+        RectF rectF = ProfileActivity.f55423o7;
+        ProfileActivity profileActivity = this.f2853b;
+        profileActivity.f55516M1 = (byte) 0;
+        xm7 notificationCenter = profileActivity.getNotificationCenter();
+        int i = xm7.f86768r;
+        notificationCenter.m32104n(profileActivity, i);
+        profileActivity.getNotificationCenter().m32101k(i, new Object[0]);
+        profileActivity.finishFragment();
+        profileActivity.getNotificationCenter().m32101k(xm7.f86550K2, Long.valueOf(-profileActivity.f55485I2.f37727id), null, profileActivity.f55485I2, Boolean.valueOf(z));
     }
 
-    @Override // p000.vb8
-    /* renamed from: n */
-    public final TextureView mo1636n() {
-        return null;
+    @Override // p000.ph4
+    public final boolean run() {
+        RectF rectF = ProfileActivity.f55423o7;
+        ProfileActivity profileActivity = this.f2853b;
+        return profileActivity.f55477H2 != null || profileActivity.m21104K2();
     }
 
-    @Override // p000.vb8
-    /* renamed from: p */
-    public final void mo1637p(w07 w07Var) {
-        kq8 kq8Var = this.f3091a.f53860n0;
-        if (kq8Var == null || !kq8Var.f37492a) {
-            return;
-        }
-        kq8Var.f37490L.m24800e(true, 0.0f);
-        kq8Var.invalidate();
-    }
-
-    @Override // p000.fi0
-    /* renamed from: t0 */
-    public final float mo913t0() {
-        fi0 m1634a = m1634a();
-        if (m1634a != null) {
-            return m1634a.mo913t0();
-        }
-        return 0.0f;
-    }
-
-    @Override // p000.fi0
+    @Override // p000.InterfaceC1090ne
     /* renamed from: u */
-    public final int mo914u() {
-        tha thaVar;
-        tha thaVar2;
-        fi0 m1634a = m1634a();
-        if (m1634a == null) {
-            return 0;
+    public final void mo188u(DialogC1643ve dialogC1643ve, int i) {
+        byte b = this.f2852a;
+        ProfileActivity profileActivity = this.f2853b;
+        switch (b) {
+            case 1:
+                RectF rectF = ProfileActivity.f55423o7;
+                er8 er8Var = profileActivity.f55662e;
+                er8Var.f16131w.clear();
+                ra7.m25522g1().edit().remove("settingsSearchRecent2").commit();
+                er8Var.mo801f();
+                break;
+            case 2:
+                RectF rectF2 = ProfileActivity.f55423o7;
+                profileActivity.getClass();
+                gca.f21855k = null;
+                gca.f21858l = null;
+                gca.m8198A();
+                profileActivity.getConnectionsManager().switchBackend(true);
+                break;
+            case 6:
+                RectF rectF3 = ProfileActivity.f55423o7;
+                ap8 ap8Var = profileActivity.f55554R;
+                if (ap8Var != null) {
+                    ap8Var.m28988J();
+                    break;
+                }
+                break;
+            default:
+                RectF rectF4 = ProfileActivity.f55423o7;
+                profileActivity.getMessagesController().m25826u(profileActivity.f55690h1);
+                if (q01.m24277a(profileActivity)) {
+                    q01.m24281d(profileActivity, true).mo11281j();
+                    break;
+                }
+                break;
         }
-        ProfileActivity profileActivity = this.f3091a;
-        thaVar = ((AbstractC1227e) profileActivity).simpleActionBar;
-        if (thaVar == null) {
-            return 0;
-        }
-        thaVar2 = ((AbstractC1227e) profileActivity).simpleActionBar;
-        if (thaVar2.f70350A0) {
-            return m1634a.mo914u();
-        }
-        return 0;
     }
 
-    @Override // p000.fi0
-    /* renamed from: u0 */
-    public final int mo915u0() {
-        fi0 m1634a = m1634a();
-        if (m1634a != null) {
-            return m1634a.mo915u0();
-        }
-        return 0;
+    @Override // p000.mb5
+    /* renamed from: e */
+    public final void mo1379e(ioc iocVar) {
     }
 
-    @Override // p000.fi0
-    /* renamed from: z0 */
-    public final int mo919z0() {
-        fi0 m1634a = m1634a();
-        if (m1634a != null) {
-            return m1634a.mo919z0();
-        }
-        return 0;
+    @Override // p000.n54
+    /* renamed from: l0 */
+    public final void mo12l0(float f, int i) {
     }
 }

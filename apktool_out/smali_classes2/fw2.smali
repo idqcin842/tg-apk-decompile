@@ -1,6 +1,6 @@
 .class public final synthetic Lfw2;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Landroid/content/DialogInterface$OnDismissListener;
@@ -23,7 +23,7 @@
 
 
 # direct methods
-.method public synthetic constructor <init>([ZLdl6;[ZLv8c;[II)V
+.method public synthetic constructor <init>([ZLbn6;[ZLtwe;[II)V
     .locals 1
 
     .line 1
@@ -66,7 +66,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>([Z[ZLandroid/content/Context;ILorg/telegram/tgnet/TLRPC$User;Lwq0;)V
+.method public synthetic constructor <init>([Z[ZLandroid/content/Context;ILioc;Lnr0;)V
     .locals 1
 
     .line 20
@@ -140,11 +140,11 @@
 
     .line 21
     .line 22
-    check-cast v3, Lorg/telegram/tgnet/TLRPC$User;
+    check-cast v3, Lioc;
 
     .line 23
     .line 24
-    check-cast v2, Lwq0;
+    check-cast v2, Lnr0;
 
     .line 25
     .line 26
@@ -168,11 +168,11 @@
 
     .line 35
     .line 36
-    iget-wide p0, v3, Lorg/telegram/tgnet/TLRPC$User;->id:J
+    iget-wide p0, v3, Lioc;->id:J
 
     .line 37
     .line 38
-    invoke-static {v5, v4, p0, p1}, Lu8a;->e(Landroid/content/Context;IJ)V
+    invoke-static {v5, v4, p0, p1}, Lu9a;->e(Landroid/content/Context;IJ)V
 
     .line 39
     .line 40
@@ -185,7 +185,7 @@
 
     .line 44
     .line 45
-    invoke-virtual {v2, p0, p1}, Lwq0;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-virtual {v2, p0, p1}, Lnr0;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 46
     .line 47
@@ -195,11 +195,11 @@
 
     .line 49
     :pswitch_0
-    check-cast v5, Ldl6;
+    check-cast v5, Lbn6;
 
     .line 50
     .line 51
-    check-cast v3, Lv8c;
+    check-cast v3, Ltwe;
 
     .line 52
     .line 53
@@ -211,7 +211,7 @@
 
     .line 56
     .line 57
-    invoke-virtual {v5}, Ldl6;->run()V
+    invoke-virtual {v5}, Lbn6;->run()V
 
     .line 58
     .line 59
@@ -231,7 +231,7 @@
     const/4 p0, 0x0
 
     .line 67
-    invoke-interface {v3, p0}, Lv8c;->a(Ljava/lang/Object;)V
+    invoke-interface {v3, p0}, Ltwe;->a(Ljava/lang/Object;)V
 
     .line 68
     .line 69

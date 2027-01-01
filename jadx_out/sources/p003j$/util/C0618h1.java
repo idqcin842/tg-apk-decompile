@@ -5,32 +5,32 @@ import java.util.function.Consumer;
 import java.util.function.LongConsumer;
 import p003j$.time.AbstractC0454a;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.h1 */
 /* loaded from: classes4.dex */
 public final class C0618h1 implements InterfaceC0641p0, LongConsumer, InterfaceC0924y {
 
     /* renamed from: a */
-    public boolean f32200a = false;
+    public boolean f32222a = false;
 
     /* renamed from: b */
-    public long f32201b;
+    public long f32223b;
 
     /* renamed from: c */
-    public final /* synthetic */ InterfaceC0565a1 f32202c;
+    public final /* synthetic */ InterfaceC0565a1 f32224c;
 
     public C0618h1(InterfaceC0565a1 interfaceC0565a1) {
-        this.f32202c = interfaceC0565a1;
+        this.f32224c = interfaceC0565a1;
     }
 
     @Override // java.util.function.LongConsumer
     public final void accept(long j) {
-        this.f32200a = true;
-        this.f32201b = j;
+        this.f32222a = true;
+        this.f32223b = j;
     }
 
     public final /* synthetic */ LongConsumer andThen(LongConsumer longConsumer) {
-        return AbstractC0454a.m12413c(this, longConsumer);
+        return AbstractC0454a.m12361c(this, longConsumer);
     }
 
     @Override // p003j$.util.InterfaceC0641p0, java.util.Iterator, p003j$.util.InterfaceC0924y
@@ -40,8 +40,8 @@ public final class C0618h1 implements InterfaceC0641p0, LongConsumer, InterfaceC
             return;
         }
         Objects.requireNonNull(consumer);
-        if (AbstractC0917u1.f32678a) {
-            AbstractC0917u1.m12859a(C0618h1.class, "{0} calling PrimitiveIterator.OfLong.forEachRemainingLong(action::accept)");
+        if (AbstractC0917u1.f32700a) {
+            AbstractC0917u1.m12807a(C0618h1.class, "{0} calling PrimitiveIterator.OfLong.forEachRemainingLong(action::accept)");
             throw null;
         }
         Objects.requireNonNull(consumer);
@@ -50,28 +50,28 @@ public final class C0618h1 implements InterfaceC0641p0, LongConsumer, InterfaceC
 
     @Override // java.util.Iterator
     public final boolean hasNext() {
-        if (!this.f32200a) {
-            this.f32202c.tryAdvance((LongConsumer) this);
+        if (!this.f32222a) {
+            this.f32224c.tryAdvance((LongConsumer) this);
         }
-        return this.f32200a;
+        return this.f32222a;
     }
 
     @Override // java.util.Iterator
     public final Long next() {
-        if (!AbstractC0917u1.f32678a) {
+        if (!AbstractC0917u1.f32700a) {
             return Long.valueOf(nextLong());
         }
-        AbstractC0917u1.m12859a(C0618h1.class, "{0} calling PrimitiveIterator.OfLong.nextLong()");
+        AbstractC0917u1.m12807a(C0618h1.class, "{0} calling PrimitiveIterator.OfLong.nextLong()");
         throw null;
     }
 
     @Override // p003j$.util.InterfaceC0641p0
     public final long nextLong() {
-        if (!this.f32200a && !hasNext()) {
+        if (!this.f32222a && !hasNext()) {
             throw new NoSuchElementException();
         }
-        this.f32200a = false;
-        return this.f32201b;
+        this.f32222a = false;
+        return this.f32223b;
     }
 
     @Override // p003j$.util.InterfaceC0644q0

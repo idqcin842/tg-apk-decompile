@@ -2,55 +2,56 @@ package p000;
 
 import android.animation.Animator;
 import android.animation.AnimatorListenerAdapter;
+import android.animation.ValueAnimator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 public final class fx1 extends AnimatorListenerAdapter {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f19923a;
+    public final /* synthetic */ byte f19525a;
 
     /* renamed from: b */
-    public final /* synthetic */ boolean f19924b;
+    public final /* synthetic */ boolean f19526b;
 
     /* renamed from: c */
-    public final /* synthetic */ px1 f19925c;
+    public final /* synthetic */ s70 f19527c;
 
-    public /* synthetic */ fx1(px1 px1Var, boolean z, byte b) {
-        this.f19923a = b;
-        this.f19925c = px1Var;
-        this.f19924b = z;
+    public /* synthetic */ fx1(s70 s70Var, boolean z, byte b) {
+        this.f19525a = b;
+        this.f19527c = s70Var;
+        this.f19526b = z;
     }
 
     @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
     public final void onAnimationEnd(Animator animator) {
-        int m16645M;
-        byte b = this.f19923a;
-        boolean z = this.f19924b;
-        px1 px1Var = this.f19925c;
+        int m8796M;
+        byte b = this.f19525a;
+        boolean z = this.f19526b;
+        s70 s70Var = this.f19527c;
         switch (b) {
             case 0:
-                qy1 qy1Var = px1Var.f58353e;
+                ny1 ny1Var = (ny1) s70Var.f68557e;
                 if (z) {
-                    qy1Var.f61453B2.setVisibility(8);
-                    m16645M = AbstractC1097nl.m16645M(36.0f);
+                    ny1Var.f48569E2.setVisibility(8);
+                    m8796M = AbstractC0361gm.m8796M(36.0f);
                 } else {
-                    qy1Var.f61488I2.setVisibility(8);
-                    m16645M = 0;
+                    ny1Var.f48604L2.setVisibility(8);
+                    m8796M = 0;
                 }
-                for (int i = 0; i < qy1Var.f61477G1.size(); i++) {
-                    ((lz1) qy1Var.f61477G1.valueAt(i)).setMeasureOffsetY(m16645M);
+                for (int i = 0; i < ny1Var.f48593J1.size(); i++) {
+                    ((hz1) ny1Var.f48593J1.valueAt(i)).setMeasureOffsetY(m8796M);
                 }
-                if (px1Var.f58349a == animator) {
-                    px1Var.f58349a = null;
+                if (((ValueAnimator) s70Var.f68554b) == animator) {
+                    s70Var.f68554b = null;
                     break;
                 }
                 break;
             default:
-                qy1 qy1Var2 = px1Var.f58353e;
-                qy1Var2.f61473F2 = z;
+                ny1 ny1Var2 = (ny1) s70Var.f68557e;
+                ny1Var2.f48589I2 = z;
                 if (!z) {
-                    qy1Var2.f61478G2.setVisibility(8);
+                    ny1Var2.f48594J2.setVisibility(8);
                     break;
                 }
                 break;
@@ -59,20 +60,20 @@ public final class fx1 extends AnimatorListenerAdapter {
 
     @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
     public final void onAnimationStart(Animator animator) {
-        switch (this.f19923a) {
+        switch (this.f19525a) {
             case 0:
-                qy1 qy1Var = this.f19925c.f58353e;
-                if (this.f19924b) {
-                    qy1Var.f61488I2.setAlpha(0.0f);
-                    qy1Var.f61488I2.setVisibility(0);
-                    int m16645M = AbstractC1097nl.m16645M(36.0f);
-                    for (int i = 0; i < qy1Var.f61477G1.size(); i++) {
-                        ((lz1) qy1Var.f61477G1.valueAt(i)).setMeasureOffsetY(m16645M);
+                ny1 ny1Var = (ny1) this.f19527c.f68557e;
+                if (this.f19526b) {
+                    ny1Var.f48604L2.setAlpha(0.0f);
+                    ny1Var.f48604L2.setVisibility(0);
+                    int m8796M = AbstractC0361gm.m8796M(36.0f);
+                    for (int i = 0; i < ny1Var.f48593J1.size(); i++) {
+                        ((hz1) ny1Var.f48593J1.valueAt(i)).setMeasureOffsetY(m8796M);
                     }
                     break;
                 } else {
-                    qy1Var.f61453B2.setAlpha(0.0f);
-                    qy1Var.f61453B2.setVisibility(0);
+                    ny1Var.f48569E2.setAlpha(0.0f);
+                    ny1Var.f48569E2.setVisibility(0);
                     break;
                 }
             default:

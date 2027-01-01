@@ -1,6 +1,6 @@
 .class public Landroidx/car/app/hardware/common/CarResultStub;
 .super Landroidx/car/app/hardware/ICarHardwareResult$Stub;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -15,9 +15,9 @@
 
 
 # instance fields
-.field private final mBundle:Le01;
+.field private final mBundle:Lu01;
 
-.field private final mHostDispatcher:Lr91;
+.field private final mHostDispatcher:Lea1;
 
 .field private final mIsSingleShot:Z
 
@@ -25,7 +25,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/Map<",
-            "Ljp7;",
+            "Lkr7;",
             "Ljava/util/concurrent/Executor;",
             ">;"
         }
@@ -44,14 +44,14 @@
 
 
 # direct methods
-.method public constructor <init>(ILe01;ZLjava/lang/Object;Lr91;)V
+.method public constructor <init>(ILu01;ZLjava/lang/Object;Lea1;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(I",
-            "Le01;",
+            "Lu01;",
             "ZTT;",
-            "Lr91;",
+            "Lea1;",
             ")V"
         }
     .end annotation
@@ -80,7 +80,7 @@
     .line 12
     .line 13
     .line 14
-    iput-object p5, p0, Landroidx/car/app/hardware/common/CarResultStub;->mHostDispatcher:Lr91;
+    iput-object p5, p0, Landroidx/car/app/hardware/common/CarResultStub;->mHostDispatcher:Lea1;
 
     .line 15
     .line 16
@@ -88,7 +88,7 @@
 
     .line 17
     .line 18
-    iput-object p2, p0, Landroidx/car/app/hardware/common/CarResultStub;->mBundle:Le01;
+    iput-object p2, p0, Landroidx/car/app/hardware/common/CarResultStub;->mBundle:Lu01;
 
     .line 19
     .line 20
@@ -108,11 +108,11 @@
     return-void
 .end method
 
-.method public static synthetic a(Landroidx/car/app/hardware/common/CarResultStub;ZLe01;)Ljava/lang/Object;
+.method public static synthetic a(Landroidx/car/app/hardware/common/CarResultStub;ZLu01;)Ljava/lang/Object;
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2}, Landroidx/car/app/hardware/common/CarResultStub;->lambda$onCarHardwareResult$0(ZLe01;)Ljava/lang/Object;
+    invoke-direct {p0, p1, p2}, Landroidx/car/app/hardware/common/CarResultStub;->lambda$onCarHardwareResult$0(ZLu01;)Ljava/lang/Object;
 
     .line 2
     .line 3
@@ -135,18 +135,18 @@
     return-void
 .end method
 
-.method private convertAndRecast(Le01;)Ljava/lang/Object;
+.method private convertAndRecast(Lu01;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Le01;",
+            "Lu01;",
             ")TT;"
         }
     .end annotation
 
     .line 1
-    invoke-virtual {p1}, Le01;->a()Ljava/lang/Object;
+    invoke-virtual {p1}, Lu01;->a()Ljava/lang/Object;
 
     .line 2
     .line 3
@@ -186,11 +186,11 @@
     throw p0
 .end method
 
-.method private synthetic lambda$onCarHardwareResult$0(ZLe01;)Ljava/lang/Object;
+.method private synthetic lambda$onCarHardwareResult$0(ZLu01;)Ljava/lang/Object;
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2}, Landroidx/car/app/hardware/common/CarResultStub;->notifyResults(ZLe01;)V
+    invoke-direct {p0, p1, p2}, Landroidx/car/app/hardware/common/CarResultStub;->notifyResults(ZLu01;)V
 
     .line 2
     .line 3
@@ -201,7 +201,7 @@
     return-object p0
 .end method
 
-.method private notifyResults(ZLe01;)V
+.method private notifyResults(ZLu01;)V
     .locals 4
 
     .line 1
@@ -209,7 +209,7 @@
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, Landroidx/car/app/hardware/common/CarResultStub;->convertAndRecast(Le01;)Ljava/lang/Object;
+    invoke-direct {p0, p2}, Landroidx/car/app/hardware/common/CarResultStub;->convertAndRecast(Lu01;)Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -283,15 +283,15 @@
 
     .line 37
     .line 38
-    new-instance v2, Lwz0;
+    new-instance v2, Lwx0;
 
     .line 39
     .line 40
-    const/16 v3, 0x10
+    const/16 v3, 0x13
 
     .line 41
     .line 42
-    invoke-direct {v2, v0, p1, v3}, Lwz0;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v2, v0, p1, v3}, Lwx0;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 43
     .line 44
@@ -328,13 +328,13 @@
 
 
 # virtual methods
-.method public addListener(Ljava/util/concurrent/Executor;Ljp7;)V
+.method public addListener(Ljava/util/concurrent/Executor;Lkr7;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/util/concurrent/Executor;",
-            "Ljp7;",
+            "Lkr7;",
             ")V"
         }
     .end annotation
@@ -366,7 +366,7 @@
     throw p0
 .end method
 
-.method public onCarHardwareResult(IZLe01;Landroid/os/IBinder;)V
+.method public onCarHardwareResult(IZLu01;Landroid/os/IBinder;)V
     .locals 1
 
     .line 1
@@ -378,14 +378,14 @@
     move-result-object p1
 
     .line 5
-    new-instance p4, Llh;
+    new-instance p4, Lei;
 
     .line 6
     .line 7
     const/4 v0, 0x3
 
     .line 8
-    invoke-direct {p4, p0, p2, p3, v0}, Llh;-><init>(Ljava/lang/Object;ZLjava/lang/Object;B)V
+    invoke-direct {p4, p0, p2, p3, v0}, Lei;-><init>(Ljava/lang/Object;ZLjava/lang/Object;B)V
 
     .line 9
     .line 10
@@ -394,7 +394,7 @@
 
     .line 12
     .line 13
-    invoke-static {p1, p0, p4}, Landroidx/car/app/utils/e;->c(Landroidx/car/app/IOnDoneCallback;Ljava/lang/String;Ld79;)V
+    invoke-static {p1, p0, p4}, Landroidx/car/app/utils/e;->c(Landroidx/car/app/IOnDoneCallback;Ljava/lang/String;Lj89;)V
 
     .line 14
     .line 15
@@ -402,12 +402,12 @@
     return-void
 .end method
 
-.method public removeListener(Ljp7;)Z
+.method public removeListener(Lkr7;)Z
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ljp7;",
+            "Lkr7;",
             ")Z"
         }
     .end annotation
@@ -458,7 +458,7 @@
 
     .line 22
     .line 23
-    iget-object p1, p0, Landroidx/car/app/hardware/common/CarResultStub;->mHostDispatcher:Lr91;
+    iget-object p1, p0, Landroidx/car/app/hardware/common/CarResultStub;->mHostDispatcher:Lea1;
 
     .line 24
     .line 25
@@ -466,7 +466,7 @@
 
     .line 26
     .line 27
-    iget-object p0, p0, Landroidx/car/app/hardware/common/CarResultStub;->mBundle:Le01;
+    iget-object p0, p0, Landroidx/car/app/hardware/common/CarResultStub;->mBundle:Lu01;
 
     .line 28
     .line 29
@@ -475,11 +475,11 @@
     .line 30
     .line 31
     .line 32
-    new-instance v1, Luj0;
+    new-instance v1, Ltk0;
 
     .line 33
     .line 34
-    invoke-direct {v1, p1, v0, p0}, Luj0;-><init>(Lr91;ILe01;)V
+    invoke-direct {v1, p1, v0, p0}, Ltk0;-><init>(Lea1;ILu01;)V
 
     .line 35
     .line 36
@@ -488,7 +488,7 @@
 
     .line 38
     .line 39
-    invoke-static {p0, v1}, Landroidx/car/app/utils/e;->d(Ljava/lang/String;Le79;)V
+    invoke-static {p0, v1}, Landroidx/car/app/utils/e;->d(Ljava/lang/String;Lk89;)V
 
     .line 40
     .line 41

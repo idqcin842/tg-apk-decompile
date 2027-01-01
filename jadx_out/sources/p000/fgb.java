@@ -1,39 +1,18 @@
 package p000;
 
-import com.google.android.gms.tasks.TaskCompletionSource;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.p005tl.TL_bots;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class fgb {
+public abstract class fgb extends TLObject {
+    public long bot_id;
+    public TLRPC.TL_textWithEntities description;
+    public long icon;
 
-    /* renamed from: a */
-    public final a44[] f18507a;
-
-    /* renamed from: b */
-    public final boolean f18508b;
-
-    /* renamed from: c */
-    public final char f18509c;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public fgb(a44[] a44VarArr, boolean z, int i) {
-        this.f18507a = a44VarArr;
-        boolean z2 = false;
-        if (a44VarArr != null && z) {
-            z2 = true;
-        }
-        this.f18508b = z2;
-        this.f18509c = i;
+    public static fgb TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (fgb) TLObject.TLdeserialize("BotVerification", i != -147976487 ? i != -113453988 ? null : new TL_bots.botVerification_layer229() : new ggb(), inputSerializedData, i, z);
     }
-
-    /* renamed from: b */
-    public static egb m7516b() {
-        egb egbVar = new egb();
-        egbVar.f15461b = true;
-        egbVar.f15463d = (char) 0;
-        return egbVar;
-    }
-
-    /* renamed from: c */
-    public abstract void mo7517c(fw4 fw4Var, TaskCompletionSource taskCompletionSource);
 }

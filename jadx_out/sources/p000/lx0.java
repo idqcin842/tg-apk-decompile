@@ -1,44 +1,29 @@
 package p000;
 
-import org.telegram.tgnet.InputSerializedData;
-import org.telegram.tgnet.OutputSerializedData;
-import org.telegram.tgnet.TLObject;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class lx0 extends TLObject {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class lx0 {
 
     /* renamed from: a */
-    public long f40635a;
+    public final String f41893a;
 
     /* renamed from: b */
-    public long f40636b;
+    public final int f41894b;
 
     /* renamed from: c */
-    public String f40637c;
+    public final int f41895c;
 
     /* renamed from: d */
-    public tuc f40638d;
+    public final byte[] f41896d;
 
-    @Override // org.telegram.tgnet.TLObject
-    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
-        this.f40635a = inputSerializedData.readInt64(z);
-        this.f40636b = inputSerializedData.readInt64(z);
-        this.f40637c = inputSerializedData.readString(z);
-        tuc tucVar = new tuc();
-        this.f40638d = tucVar;
-        tucVar.readParams(inputSerializedData, z);
-    }
+    /* renamed from: e */
+    public final int f41897e;
 
-    @Override // org.telegram.tgnet.TLObject
-    public final void serializeToStream(OutputSerializedData outputSerializedData) {
-        outputSerializedData.writeInt64(this.f40635a);
-        outputSerializedData.writeInt64(this.f40636b);
-        String str = this.f40637c;
-        if (str == null) {
-            str = "";
-        }
-        outputSerializedData.writeString(str);
-        this.f40638d.serializeToStream(outputSerializedData);
+    public lx0(String str, int i, int i2, byte[] bArr, int i3) {
+        this.f41893a = str;
+        this.f41894b = i;
+        this.f41895c = i2;
+        this.f41896d = bArr;
+        this.f41897e = i3;
     }
 }

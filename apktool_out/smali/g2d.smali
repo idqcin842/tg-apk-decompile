@@ -1,106 +1,80 @@
 .class public abstract Lg2d;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.super Lorg/telegram/tgnet/TLObject;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field private final a:Lcom/google/android/gms/tasks/TaskCompletionSource;
+.field public hash:J
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 1
+.method public static a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lg2d;
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const v0, -0x7764a611
 
     .line 2
     .line 3
     .line 4
-    const/4 v0, 0x0
+    if-eq p1, v0, :cond_1
 
     .line 5
-    iput-object v0, p0, Lg2d;->a:Lcom/google/android/gms/tasks/TaskCompletionSource;
-
     .line 6
-    .line 7
-    return-void
-.end method
-
-.method public constructor <init>(Lcom/google/android/gms/tasks/TaskCompletionSource;)V
-    .locals 0
-
-    .line 8
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lg2d;->a:Lcom/google/android/gms/tasks/TaskCompletionSource;
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public a(Ljava/lang/Exception;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lg2d;->a:Lcom/google/android/gms/tasks/TaskCompletionSource;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-virtual {p0, p1}, Lcom/google/android/gms/tasks/TaskCompletionSource;->trySetException(Ljava/lang/Exception;)Z
-
-    .line 6
-    .line 7
-    .line 8
-    :cond_0
-    return-void
-.end method
-
-.method public abstract b()V
-.end method
-
-.method public final c()Lcom/google/android/gms/tasks/TaskCompletionSource;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lg2d;->a:Lcom/google/android/gms/tasks/TaskCompletionSource;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public final run()V
-    .locals 1
-
-    .line 1
-    :try_start_0
-    invoke-virtual {p0}, Lg2d;->b()V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-
-    .line 5
-    :catch_0
-    move-exception v0
-
-    .line 6
-    invoke-virtual {p0, v0}, Lg2d;->a(Ljava/lang/Exception;)V
+    const v0, 0x3259950a
 
     .line 7
     .line 8
     .line 9
-    return-void
+    if-eq p1, v0, :cond_0
+
+    .line 10
+    .line 11
+    const/4 v0, 0x0
+
+    .line 12
+    goto :goto_0
+
+    .line 13
+    :cond_0
+    new-instance v0, Lh2d;
+
+    .line 14
+    .line 15
+    invoke-direct {v0}, Lh2d;-><init>()V
+
+    .line 16
+    .line 17
+    .line 18
+    goto :goto_0
+
+    .line 19
+    :cond_1
+    new-instance v0, Li2d;
+
+    .line 20
+    .line 21
+    invoke-direct {v0}, Lorg/telegram/tgnet/TLObject;-><init>()V
+
+    .line 22
+    .line 23
+    .line 24
+    :goto_0
+    const-string v1, "messages.SavedReactionTags"
+
+    .line 25
+    .line 26
+    invoke-static {v1, v0, p0, p1, p2}, Lorg/telegram/tgnet/TLObject;->TLdeserialize(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object p0
+
+    .line 30
+    check-cast p0, Lg2d;
+
+    .line 31
+    .line 32
+    return-object p0
 .end method

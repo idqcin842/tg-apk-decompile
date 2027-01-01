@@ -12,14 +12,13 @@ import android.text.style.UnderlineSpan;
 import java.util.ArrayList;
 import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public abstract class ru2 {
     /* renamed from: a */
-    public static SpannableStringBuilder m23867a(String str) {
+    public static SpannableStringBuilder m26342a(String str) {
         try {
-            byte b = 15;
-            Spanned fromHtml = Build.VERSION.SDK_INT >= 24 ? Html.fromHtml("<inject>" + str + "</inject>", 63, null, new pu2(new jef(b))) : Html.fromHtml("<inject>" + str + "</inject>", null, new pu2(new jef(b)));
+            Spanned fromHtml = Build.VERSION.SDK_INT >= 24 ? Html.fromHtml("<inject>" + str + "</inject>", 63, null, new pu2(new toh())) : Html.fromHtml("<inject>" + str + "</inject>", null, new pu2(new toh()));
             if (fromHtml == null) {
                 return null;
             }
@@ -56,14 +55,14 @@ public abstract class ru2 {
                     arrayList.add(tL_messageEntityStrike);
                 } else if (obj instanceof qu2) {
                     qu2 qu2Var = (qu2) obj;
-                    byte b2 = qu2Var.f61102a;
-                    if (b2 == 0) {
+                    byte b = qu2Var.f63925a;
+                    if (b == 0) {
                         TLRPC.TL_messageEntitySpoiler tL_messageEntitySpoiler = new TLRPC.TL_messageEntitySpoiler();
                         tL_messageEntitySpoiler.offset = spanStart;
                         tL_messageEntitySpoiler.length = spanEnd - spanStart;
                         arrayList.add(tL_messageEntitySpoiler);
-                    } else if (b2 == 1) {
-                        if (TextUtils.isEmpty(qu2Var.f61103b)) {
+                    } else if (b == 1) {
+                        if (TextUtils.isEmpty(qu2Var.f63926b)) {
                             TLRPC.TL_messageEntityPre tL_messageEntityPre = new TLRPC.TL_messageEntityPre();
                             tL_messageEntityPre.offset = spanStart;
                             tL_messageEntityPre.length = spanEnd - spanStart;
@@ -71,21 +70,21 @@ public abstract class ru2 {
                         } else {
                             arrayList2.add(qu2Var);
                         }
-                    } else if (b2 == 2 || b2 == 3) {
+                    } else if (b == 2 || b == 3) {
                         arrayList3.add(qu2Var);
                     }
-                } else if (obj instanceof C1098nm) {
+                } else if (obj instanceof C0362gn) {
                     TLRPC.TL_messageEntityCustomEmoji tL_messageEntityCustomEmoji = new TLRPC.TL_messageEntityCustomEmoji();
-                    C1098nm c1098nm = (C1098nm) obj;
-                    tL_messageEntityCustomEmoji.document_id = c1098nm.documentId;
-                    tL_messageEntityCustomEmoji.document = c1098nm.document;
+                    C0362gn c0362gn = (C0362gn) obj;
+                    tL_messageEntityCustomEmoji.document_id = c0362gn.documentId;
+                    tL_messageEntityCustomEmoji.document = c0362gn.document;
                     tL_messageEntityCustomEmoji.offset = spanStart;
                     tL_messageEntityCustomEmoji.length = spanEnd - spanStart;
                     arrayList.add(tL_messageEntityCustomEmoji);
                 }
             }
             SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder(fromHtml.toString());
-            ho6.m10862h(arrayList, spannableStringBuilder, spannableStringBuilder, -1);
+            dq6.m5221j(arrayList, spannableStringBuilder, spannableStringBuilder, -1);
             for (Object obj2 : spans) {
                 if (obj2 instanceof URLSpan) {
                     int spanStart2 = fromHtml.getSpanStart(obj2);
@@ -95,24 +94,24 @@ public abstract class ru2 {
                     if (charSequence.equals(url)) {
                         spannableStringBuilder.setSpan(new URLSpan(url), spanStart2, spanEnd2, 33);
                     } else {
-                        spannableStringBuilder.setSpan(new m4c(url, null), spanStart2, spanEnd2, 33);
+                        spannableStringBuilder.setSpan(new zre(url, null), spanStart2, spanEnd2, 33);
                     }
                 }
             }
-            ho6.m10854a(null, spannableStringBuilder, arrayList);
+            dq6.m5210a(arrayList, spannableStringBuilder, null);
             for (int i = 0; i < arrayList2.size(); i++) {
                 qu2 qu2Var2 = (qu2) arrayList2.get(i);
                 int spanStart3 = fromHtml.getSpanStart(qu2Var2);
                 int spanEnd3 = fromHtml.getSpanEnd(qu2Var2);
-                spannableStringBuilder.setSpan(new th2(qu2Var2.f61103b, spannableStringBuilder.subSequence(spanStart3, spanEnd3).toString(), true), spanStart3, spanEnd3, 33);
+                spannableStringBuilder.setSpan(new th2(qu2Var2.f63926b, spannableStringBuilder.subSequence(spanStart3, spanEnd3).toString(), true), spanStart3, spanEnd3, 33);
             }
             for (int i2 = 0; i2 < arrayList3.size(); i2++) {
                 qu2 qu2Var3 = (qu2) arrayList3.get(i2);
-                xy8.m31164e(spannableStringBuilder, fromHtml.getSpanStart(qu2Var3), fromHtml.getSpanEnd(qu2Var3), qu2Var3.f61102a == 3);
+                k09.m13944e(spannableStringBuilder, fromHtml.getSpanStart(qu2Var3), fromHtml.getSpanEnd(qu2Var3), qu2Var3.f63925a == 3);
             }
             return spannableStringBuilder;
         } catch (Exception e) {
-            f84.m7250e("Html.fromHtml", e);
+            u94.m28730e("Html.fromHtml", e);
             return null;
         }
     }

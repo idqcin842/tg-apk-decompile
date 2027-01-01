@@ -1,42 +1,74 @@
 package p000;
 
-import java.util.List;
-import p003j$.util.DesugarCollections;
+import android.content.ClipData;
+import android.content.ClipboardManager;
+import android.text.TextUtils;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class cgf {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class cgf implements View.OnClickListener {
 
     /* renamed from: a */
-    public static final yff f8439a = new yff();
+    public final /* synthetic */ byte f8456a;
 
     /* renamed from: b */
-    public static final agf f8440b = new agf();
+    public final /* synthetic */ ggf f8457b;
 
-    /* renamed from: a */
-    public void mo877a(long j, Object obj) {
-        Object unmodifiableList;
-        List list = (List) jhf.m13304g(obj, j);
-        if (list instanceof wff) {
-            unmodifiableList = ((wff) list).zzd();
-        } else {
-            if (yff.f87086c.isAssignableFrom(list.getClass())) {
-                return;
-            }
-            if ((list instanceof sgf) && (list instanceof hff)) {
-                qdf qdfVar = (qdf) ((hff) list);
-                boolean z = qdfVar.f59574a;
-                if (z && z) {
-                    qdfVar.f59574a = false;
-                    return;
-                }
-                return;
-            }
-            unmodifiableList = DesugarCollections.unmodifiableList(list);
-        }
-        jhf.m13306i(obj, j, unmodifiableList);
+    public /* synthetic */ cgf(ggf ggfVar, byte b) {
+        this.f8456a = b;
+        this.f8457b = ggfVar;
     }
 
-    /* renamed from: b */
-    public abstract void mo878b(long j, Object obj, Object obj2);
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        byte b = this.f8456a;
+        ggf ggfVar = this.f8457b;
+        switch (b) {
+            case 0:
+                if (ggfVar.f22414y != null) {
+                    AbstractC0361gm.m8987x1(ggfVar.f22389R);
+                    ggfVar.m8482u0(null, ggfVar.f22414y);
+                    break;
+                }
+                break;
+            case 1:
+                if (ggfVar.f22414y != null) {
+                    AbstractC0361gm.m8987x1(ggfVar.f22389R);
+                    ggfVar.m8482u0(null, ggfVar.f22414y);
+                    break;
+                }
+                break;
+            case 2:
+                ClipboardManager clipboardManager = (ClipboardManager) ggfVar.getParentActivity().getSystemService("clipboard");
+                if (clipboardManager != null && clipboardManager.hasPrimaryClip()) {
+                    ClipData primaryClip = clipboardManager.getPrimaryClip();
+                    if (primaryClip != null && primaryClip.getItemCount() != 0) {
+                        CharSequence coerceToText = primaryClip.getItemAt(0).coerceToText(ggfVar.getParentActivity());
+                        if (!TextUtils.isEmpty(coerceToText)) {
+                            ggfVar.f22389R.setText(coerceToText.toString().trim());
+                            C0935j7 c0935j7 = ggfVar.f22389R;
+                            c0935j7.setSelection(c0935j7.length());
+                            break;
+                        } else {
+                            ggfVar.f22394W = false;
+                            ggfVar.m8485x0(true);
+                            break;
+                        }
+                    } else {
+                        ggfVar.f22394W = false;
+                        ggfVar.m8485x0(true);
+                        break;
+                    }
+                } else {
+                    ggfVar.f22394W = false;
+                    ggfVar.m8485x0(true);
+                    break;
+                }
+                break;
+            default:
+                ggfVar.m8479q0();
+                break;
+        }
+    }
 }

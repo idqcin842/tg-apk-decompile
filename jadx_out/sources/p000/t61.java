@@ -1,23 +1,35 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class t61 extends AbstractC1785z3 {
+import android.content.Context;
+import android.view.View;
 
-    /* renamed from: n */
-    public final /* synthetic */ u61 f69493n;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class t61 extends sre {
 
-    public t61(u61 u61Var) {
-        this.f69493n = u61Var;
+    /* renamed from: b */
+    public static final /* synthetic */ int f71305b = 0;
+
+    static {
+        sre.m27314h(new t61());
     }
 
-    @Override // p000.AbstractC1785z3
-    /* renamed from: i */
-    public final String mo25567i() {
-        s61 s61Var = (s61) this.f69493n.f72343a.get();
-        if (s61Var == null) {
-            return "Completer object has been garbage collected, future will fail soon";
-        }
-        return "tag=[" + s61Var.f65468a + "]";
+    @Override // p000.sre
+    /* renamed from: b */
+    public final void mo181b(View view, tre treVar, boolean z, dte dteVar, ite iteVar) {
+        u61 u61Var = (u61) view;
+        kjb kjbVar = (kjb) treVar.f73107H;
+        View.OnClickListener onClickListener = treVar.f73104E;
+        u61Var.f74482c = kjbVar;
+        yu8 yu8Var = u61Var.f74481b;
+        yu8Var.setTag(Long.valueOf(kjbVar.f37727id));
+        u61Var.f74480a.m9279v(kjbVar, null, null, (!ia2.m11619T(kjbVar) || kjbVar.megagroup) ? kjbVar.has_geo ? x96.m31732M0(2131748281, null) : !ia2.m11665t0(kjbVar) ? x96.m31732M0(2131748280, null).toLowerCase() : x96.m31732M0(2131748277, null).toLowerCase() : !ia2.m11665t0(kjbVar) ? x96.m31732M0(2131752258, null).toLowerCase() : x96.m31732M0(2131752247, null).toLowerCase(), false, false);
+        yu8Var.setOnClickListener(onClickListener);
+    }
+
+    @Override // p000.sre
+    /* renamed from: d */
+    public final View mo182d(Context context, o59 o59Var, int i, s7e s7eVar) {
+        return new u61(context);
     }
 }

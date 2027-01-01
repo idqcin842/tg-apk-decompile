@@ -1,29 +1,31 @@
 package p000;
 
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.p006ui.ActionBar.ActionBarLayout;
+import java.util.Map;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public interface fh5 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public abstract class fh5 {
+
     /* renamed from: a */
-    void mo7573a(float f);
+    public final String f18350a;
 
     /* renamed from: b */
-    void mo7574b(ActionBarLayout actionBarLayout, boolean z);
+    public final int f18351b;
 
-    /* renamed from: e */
-    void mo7575e(int[] iArr);
+    /* renamed from: c */
+    public final Map f18352c;
 
-    /* renamed from: h */
-    boolean mo7576h(AbstractC1227e abstractC1227e, ActionBarLayout actionBarLayout);
+    /* renamed from: d */
+    public int f18353d = -1;
 
-    /* renamed from: j */
-    boolean mo7577j();
+    public fh5(int i, String str, Map map) {
+        this.f18350a = str;
+        this.f18351b = i;
+        this.f18352c = map;
+    }
 
-    /* renamed from: k */
-    boolean mo7578k(ActionBarLayout actionBarLayout);
-
-    /* renamed from: l */
-    boolean mo7579l(ActionBarLayout actionBarLayout, gh5 gh5Var);
+    /* renamed from: a */
+    public Map mo4899a() {
+        return this.f18352c;
+    }
 }

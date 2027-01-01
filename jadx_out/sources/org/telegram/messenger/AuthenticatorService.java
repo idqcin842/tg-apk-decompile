@@ -3,25 +3,25 @@ package org.telegram.messenger;
 import android.app.Service;
 import android.content.Intent;
 import android.os.IBinder;
-import p000.e60;
+import p000.d70;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class AuthenticatorService extends Service {
 
     /* renamed from: a */
-    public static e60 f49837a;
+    public static d70 f51698a;
 
     @Override // android.app.Service
     public final IBinder onBind(Intent intent) {
         if (!intent.getAction().equals("android.accounts.AccountAuthenticator")) {
             return null;
         }
-        e60 e60Var = f49837a;
-        if (e60Var == null) {
-            e60Var = new e60(this);
-            f49837a = e60Var;
+        d70 d70Var = f51698a;
+        if (d70Var == null) {
+            d70Var = new d70(this);
+            f51698a = d70Var;
         }
-        return e60Var.getIBinder();
+        return d70Var.getIBinder();
     }
 }

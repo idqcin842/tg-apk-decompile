@@ -1,10 +1,10 @@
 .class public Lorg/telegram/messenger/AuthenticatorService;
 .super Landroid/app/Service;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
-.field public static a:Le60;
+.field public static a:Ld70;
 
 
 # direct methods
@@ -50,7 +50,7 @@
 
     .line 12
     .line 13
-    sget-object p1, Lorg/telegram/messenger/AuthenticatorService;->a:Le60;
+    sget-object p1, Lorg/telegram/messenger/AuthenticatorService;->a:Ld70;
 
     .line 14
     .line 15
@@ -58,7 +58,7 @@
 
     .line 16
     .line 17
-    new-instance p1, Le60;
+    new-instance p1, Ld70;
 
     .line 18
     .line 19
@@ -67,7 +67,7 @@
     .line 20
     .line 21
     .line 22
-    sput-object p1, Lorg/telegram/messenger/AuthenticatorService;->a:Le60;
+    sput-object p1, Lorg/telegram/messenger/AuthenticatorService;->a:Ld70;
 
     .line 23
     .line 24

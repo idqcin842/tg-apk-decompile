@@ -1,26 +1,13 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class dg2 extends AbstractC0005a4 {
-    public static final Parcelable.Creator<dg2> CREATOR = new d01((byte) 8);
-
-    /* renamed from: a */
-    public final boolean f12540a;
-
-    public dg2(boolean z) {
-        this.f12540a = z;
+public final class dg2 extends Exception {
+    public dg2(String str, String str2) {
+        super(str2 != null ? str2.toString() : null);
     }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        parcel.getClass();
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29787q(parcel, 1, 4);
-        parcel.writeInt(this.f12540a ? 1 : 0);
-        wse.m29789s(parcel, m29788r);
+    public dg2(String str) {
+        this("android.credentials.ClearCredentialStateException.TYPE_UNKNOWN", str);
     }
 }

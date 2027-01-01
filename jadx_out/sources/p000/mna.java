@@ -1,97 +1,113 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Rect;
+import android.text.Editable;
+import android.text.TextUtils;
+import android.text.TextWatcher;
+import android.widget.TextView;
+import org.telegram.p006ui.Components.EditTextBoldCursor;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class mna extends xv4 implements s34 {
-
-    /* renamed from: w */
-    public static final /* synthetic */ int f42905w = 0;
-
-    /* renamed from: f */
-    public final t34 f42906f;
-
-    /* renamed from: h */
-    public final xr9 f42907h;
-
-    /* renamed from: n */
-    public final wv4[] f42908n;
-
-    /* renamed from: r */
-    public final ckb f42909r;
-
-    /* renamed from: s */
-    public int f42910s;
-
-    public mna(Context context, ckb ckbVar, xr9 xr9Var) {
-        super(context);
-        this.f42906f = new t34(0, this, d03.f10810h, 1600L);
-        this.f42907h = xr9Var;
-        this.f42909r = ckbVar;
-        int i = gkb.f23339Ll;
-        int m9639r1 = gkb.m9639r1(0.09411765f, gkb.m9653w0(i, ckbVar));
-        gkb.m9639r1(0.1254902f, gkb.m9653w0(i, ckbVar));
-        this.f84900e.setColor(m9639r1);
-        this.f42908n = new wv4[]{wv4.m29823c(context, ckbVar, vv4.f78053I, 2131749407), wv4.m29823c(context, ckbVar, vv4.f78072x, 2131749424), wv4.m29823c(context, ckbVar, vv4.f78056L, 2131749405)};
-        int i2 = 0;
-        while (true) {
-            wv4[] wv4VarArr = this.f42908n;
-            if (i2 >= wv4VarArr.length) {
-                wv4VarArr[0].m29828f(true, false);
-                return;
-            } else {
-                this.f84896a.addView(wv4VarArr[i2], ame.m1245l(1.0f, 0, -1));
-                this.f42908n[i2].setOnClickListener(new ViewOnClickListenerC1671w0(this, i2, (byte) 27));
-                i2++;
-            }
-        }
-    }
+public final class mna implements TextWatcher {
 
     /* renamed from: a */
-    public final void m15785a(int i) {
-        int i2 = this.f42910s;
-        if (i2 != i) {
-            wv4[] wv4VarArr = this.f42908n;
-            wv4VarArr[i2].m29828f(false, true);
-            wv4VarArr[i].m29828f(true, true);
-            this.f42910s = i;
-            this.f42906f.m25424a(i);
-            this.f42907h.mo82a(Integer.valueOf(i));
-        }
-    }
+    public boolean f44598a;
 
     /* renamed from: b */
-    public final void m15786b() {
-        float f = this.f42906f.f69204f;
-        float m16702X1 = AbstractC1097nl.m16702X1(f / 3.0f, AbstractC1097nl.m16645M(8.0f), getMeasuredWidth() - AbstractC1097nl.m16645M(8.0f));
-        float m16702X12 = AbstractC1097nl.m16702X1((f + 1.0f) / 3.0f, AbstractC1097nl.m16645M(8.0f), getMeasuredWidth() - AbstractC1097nl.m16645M(8.0f));
-        int measuredHeight = getMeasuredHeight() - AbstractC1097nl.m16645M(8.0f);
-        Rect rect = this.f84898c;
-        rect.set((int) m16702X1, AbstractC1097nl.m16645M(8.0f), (int) m16702X12, measuredHeight);
-        int m16645M = AbstractC1097nl.m16645M(this.f84897b * 7.0f);
-        Rect rect2 = this.f84899d;
-        rect2.set(rect);
-        int i = -m16645M;
-        rect2.inset(i, i);
+    public final /* synthetic */ int f44599b;
+
+    /* renamed from: c */
+    public final /* synthetic */ EditTextBoldCursor f44600c;
+
+    /* renamed from: d */
+    public final /* synthetic */ eu7 f44601d;
+
+    /* renamed from: e */
+    public final /* synthetic */ int[] f44602e;
+
+    /* renamed from: f */
+    public final /* synthetic */ TextView f44603f;
+
+    public mna(int i, EditTextBoldCursor editTextBoldCursor, eu7 eu7Var, int[] iArr, TextView textView) {
+        this.f44599b = i;
+        this.f44600c = editTextBoldCursor;
+        this.f44601d = eu7Var;
+        this.f44602e = iArr;
+        this.f44603f = textView;
     }
 
-    @Override // android.view.View
-    public final void onSizeChanged(int i, int i2, int i3, int i4) {
-        super.onSizeChanged(i, i2, i3, i4);
-        m15786b();
+    /* JADX WARN: Removed duplicated region for block: B:15:0x00f5  */
+    /* JADX WARN: Removed duplicated region for block: B:18:0x0107  */
+    @Override // android.text.TextWatcher
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final void afterTextChanged(Editable editable) {
+        double d;
+        if (this.f44598a) {
+            return;
+        }
+        try {
+            d = TextUtils.isEmpty(editable) ? 0.0d : Double.parseDouble(editable.toString());
+            try {
+                if (d > ra7.m25539w1(this.f44599b).f65581r4.f38655e3.m14426f() / 1.0E9d) {
+                    this.f44598a = true;
+                    d = ra7.m25539w1(this.f44599b).f65581r4.f38655e3.m14426f() / 1.0E9d;
+                    this.f44600c.setText(Double.toString(d));
+                    EditTextBoldCursor editTextBoldCursor = this.f44600c;
+                    editTextBoldCursor.setSelection(editTextBoldCursor.getText().length());
+                    eu7 eu7Var = this.f44601d;
+                    int[] iArr = this.f44602e;
+                    int i = -iArr[0];
+                    iArr[0] = i;
+                    AbstractC0361gm.m8765F3(i, eu7Var, null);
+                } else if (d > 0.0d && d < ra7.m25539w1(this.f44599b).f65581r4.f38650d3.m14426f() / 1.0E9d) {
+                    this.f44598a = true;
+                    d = ra7.m25539w1(this.f44599b).f65581r4.f38650d3.m14426f() / 1.0E9d;
+                    this.f44600c.setText(Double.toString(d));
+                    EditTextBoldCursor editTextBoldCursor2 = this.f44600c;
+                    editTextBoldCursor2.setSelection(editTextBoldCursor2.getText().length());
+                    eu7 eu7Var2 = this.f44601d;
+                    int[] iArr2 = this.f44602e;
+                    int i2 = -iArr2[0];
+                    iArr2[0] = i2;
+                    AbstractC0361gm.m8765F3(i2, eu7Var2, null);
+                }
+            } catch (Exception unused) {
+                this.f44598a = true;
+                this.f44600c.setText(d <= 0.0d ? "" : Double.toString(d));
+                EditTextBoldCursor editTextBoldCursor3 = this.f44600c;
+                editTextBoldCursor3.setSelection(editTextBoldCursor3.getText().length());
+                this.f44598a = false;
+                this.f44601d.m6471c(this.f44600c.isFocused(), !TextUtils.isEmpty(this.f44600c.getText()));
+                TextView textView = this.f44603f;
+                if (d != 0.0d) {
+                }
+            }
+        } catch (Exception unused2) {
+            d = 0.0d;
+        }
+        this.f44598a = false;
+        this.f44601d.m6471c(this.f44600c.isFocused(), !TextUtils.isEmpty(this.f44600c.getText()));
+        TextView textView2 = this.f44603f;
+        if (d != 0.0d) {
+            textView2.animate().alpha(0.0f).start();
+            this.f44603f.setText("");
+            return;
+        }
+        textView2.animate().alpha(1.0f).start();
+        TextView textView3 = this.f44603f;
+        StringBuilder sb = new StringBuilder("≈");
+        fg0.m6995e();
+        sb.append(fg0.m6994c("USD", 2, (long) (d * ra7.m25539w1(this.f44599b).f65581r4.f38681k.f47766i * 100.0d), false));
+        textView3.setText(sb.toString());
     }
 
-    @Override // p000.s34
-    /* renamed from: x */
-    public final void mo800x(int i, float f, float f2, t34 t34Var) {
-        m15786b();
-        invalidate();
+    @Override // android.text.TextWatcher
+    public final void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
     }
 
-    @Override // p000.s34
-    /* renamed from: O */
-    public final void mo791O(float f, int i) {
+    @Override // android.text.TextWatcher
+    public final void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
     }
 }

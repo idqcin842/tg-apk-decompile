@@ -1,153 +1,165 @@
-.class public final synthetic Lhb8;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.class public final Lhb8;
+.super Landroid/animation/AnimatorListenerAdapter;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Ljb8;
+.field public final synthetic b:Landroid/view/View;
+
+.field public final synthetic c:Lorg/telegram/ui/PhotoViewer;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljb8;B)V
+.method public synthetic constructor <init>(Lorg/telegram/ui/PhotoViewer;Landroid/view/View;B)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lhb8;->a:B
+    iput-byte p3, p0, Lhb8;->a:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Lhb8;->b:Ljb8;
+    iput-object p1, p0, Lhb8;->c:Lorg/telegram/ui/PhotoViewer;
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p2, p0, Lhb8;->b:Landroid/view/View;
 
     .line 6
     .line 7
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+
     .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
+.method public final onAnimationEnd(Landroid/animation/Animator;)V
     .locals 3
 
     .line 1
-    iget-byte v0, p0, Lhb8;->a:B
+    iget-byte p1, p0, Lhb8;->a:B
 
     .line 2
     .line 3
-    const/4 v1, 0x4
+    iget-object v0, p0, Lhb8;->b:Landroid/view/View;
 
     .line 4
-    iget-object p0, p0, Lhb8;->b:Ljb8;
-
     .line 5
+    const/4 v1, 0x0
+
     .line 6
-    packed-switch v0, :pswitch_data_0
+    iget-object v2, p0, Lhb8;->c:Lorg/telegram/ui/PhotoViewer;
 
     .line 7
     .line 8
-    .line 9
-    iget-object p0, p0, Ljb8;->a:Lha8;
+    packed-switch p1, :pswitch_data_0
 
+    .line 9
     .line 10
     .line 11
-    iget-object p0, p0, Lkb8;->h:Lrb;
+    iput-boolean v1, v2, Lorg/telegram/ui/PhotoViewer;->E3:Z
 
     .line 12
     .line 13
-    invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
+    const/4 p0, 0x0
 
     .line 14
+    invoke-virtual {v0, p0}, Landroid/view/View;->setOutlineProvider(Landroid/view/ViewOutlineProvider;)V
+
     .line 15
     .line 16
-    return-void
-
     .line 17
-    :pswitch_0
-    iget-object p0, p0, Ljb8;->a:Lha8;
+    iget-object p1, v2, Lorg/telegram/ui/PhotoViewer;->A3:Landroid/widget/ImageView;
 
     .line 18
     .line 19
-    iget-object v0, p0, Lkb8;->n:Lorg/telegram/ui/Components/RadialProgressView;
+    if-eqz p1, :cond_0
 
     .line 20
     .line 21
-    iget-object v2, p0, Lkb8;->r:La8;
+    invoke-virtual {p1, p0}, Landroid/view/View;->setOutlineProvider(Landroid/view/ViewOutlineProvider;)V
 
     .line 22
     .line 23
-    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
-
     .line 24
+    :cond_0
+    iget-object p1, v2, Lorg/telegram/ui/PhotoViewer;->I2:Lkc8;
+
     .line 25
     .line 26
-    iget-boolean v0, p0, Lkb8;->G:Z
+    if-eqz p1, :cond_1
 
     .line 27
     .line 28
-    if-eqz v0, :cond_0
+    invoke-virtual {p1, p0}, Landroid/view/View;->setOutlineProvider(Landroid/view/ViewOutlineProvider;)V
 
     .line 29
     .line 30
-    const/4 v0, 0x0
-
     .line 31
-    iput-boolean v0, p0, Lkb8;->G:Z
+    :cond_1
+    iget-object p0, v2, Lorg/telegram/ui/PhotoViewer;->G2:Landroid/view/SurfaceView;
 
     .line 32
     .line 33
-    iget v0, p0, Lkb8;->F:F
+    if-eqz p0, :cond_2
 
     .line 34
     .line 35
-    invoke-virtual {p0, v0}, Lkb8;->setPlaybackSpeed(F)V
+    invoke-virtual {p0, v1}, Landroid/view/SurfaceView;->setVisibility(I)V
 
     .line 36
     .line 37
     .line 38
-    :cond_0
-    const/4 v0, 0x1
+    :cond_2
+    return-void
 
     .line 39
-    invoke-virtual {v2, v0}, Landroid/view/View;->setEnabled(Z)V
+    :pswitch_0
+    iput-boolean v1, v2, Lorg/telegram/ui/PhotoViewer;->E3:Z
 
     .line 40
     .line 41
+    iget-object p1, v2, Lorg/telegram/ui/PhotoViewer;->l4:Lya8;
+
     .line 42
-    const/high16 v0, 0x3f800000    # 1.0f
-
     .line 43
-    .line 44
-    invoke-virtual {v2, v0}, Landroid/view/View;->setAlpha(F)V
+    invoke-virtual {p1}, Lya8;->run()V
 
+    .line 44
     .line 45
     .line 46
-    .line 47
-    iget-object p0, p0, Lkb8;->b:Lorg/telegram/ui/PhotoViewer;
+    new-instance p1, Ld98;
 
+    .line 47
     .line 48
+    const/4 v1, 0x6
+
     .line 49
-    if-eqz p0, :cond_1
+    invoke-direct {p1, p0, v0, v1}, Ld98;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 50
     .line 51
-    invoke-virtual {p0}, Lorg/telegram/ui/PhotoViewer;->s()V
-
     .line 52
+    const-wide/16 v0, 0x64
+
     .line 53
     .line 54
-    :cond_1
-    return-void
+    invoke-static {p1, v0, v1}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 55
+    .line 56
+    .line 57
+    return-void
+
+    .line 58
+    nop
+
+    .line 59
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

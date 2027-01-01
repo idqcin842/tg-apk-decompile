@@ -1,60 +1,79 @@
 package p000;
 
-import org.telegram.messenger.ImageReceiver;
-import org.telegram.tgnet.TLRPC;
+import android.content.Context;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.FrameLayout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class a29 extends z19 {
+public final class a29 extends s59 {
 
-    /* renamed from: g0 */
-    public final /* synthetic */ c29 f220g0;
+    /* renamed from: c */
+    public final /* synthetic */ int f219c;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public a29(c29 c29Var, z19 z19Var, TLRPC.ReactionCount reactionCount, boolean z) {
-        super(z19Var, c29Var.f7525l, c29Var.f7536w, reactionCount, z, c29Var.f7538y);
-        this.f220g0 = c29Var;
+    /* renamed from: d */
+    public final /* synthetic */ Context f220d;
+
+    /* renamed from: e */
+    public final /* synthetic */ s7e f221e;
+
+    /* renamed from: f */
+    public final /* synthetic */ boolean f222f;
+
+    /* renamed from: h */
+    public final /* synthetic */ h29 f223h;
+
+    public a29(h29 h29Var, int i, Context context, s7e s7eVar, boolean z) {
+        this.f223h = h29Var;
+        this.f219c = i;
+        this.f220d = context;
+        this.f221e = s7eVar;
+        this.f222f = z;
     }
 
-    @Override // p000.z19
-    /* renamed from: j */
-    public final float mo152j() {
-        return this.f220g0.f7514a;
+    @Override // p000.s59
+    /* renamed from: b */
+    public final int mo91b() {
+        h29 h29Var = this.f223h;
+        return h29Var.f25434n.size() + ((h29Var.f25423L.isEmpty() || ra7.m25539w1(this.f219c).m25671T3()) ? 0 : 1);
     }
 
-    @Override // p000.z19
-    /* renamed from: k */
-    public final ImageReceiver mo153k() {
-        return (ImageReceiver) this.f220g0.f7500E.get(this.f88758r);
+    @Override // p000.s59
+    /* renamed from: d */
+    public final int mo92d(int i) {
+        return i < this.f223h.f25434n.size() ? 0 : 1;
     }
 
-    @Override // p000.z19
-    /* renamed from: l */
-    public final boolean mo154l() {
-        return this.f220g0.f7537x.mo1851P3();
-    }
-
-    @Override // p000.z19
-    /* renamed from: m */
-    public final boolean mo155m() {
-        c29 c29Var = this.f220g0;
-        int m29052f1 = c29Var.f7537x.m29052f1();
-        long m29044d1 = c29Var.f7537x.m29044d1();
-        x19 x19Var = x19.f82251B;
-        if (x19Var == null) {
-            return false;
+    @Override // p000.s59
+    /* renamed from: t */
+    public final void mo93t(o69 o69Var, int i) {
+        if (o69Var.f49582f == 0) {
+            ((x19) o69Var.f49577a).setUserReaction((c4c) this.f223h.f25434n.get(i));
         }
-        int i = x19Var.f82256a;
-        if (i != 2 && i != 0) {
-            return false;
-        }
-        long j = x19Var.f82270o;
-        return ((j != 0 && m29044d1 == j) || m29052f1 == x19Var.f82269n) && x19Var.f82271p.equals(this.f88758r);
     }
 
-    @Override // p000.z19
-    /* renamed from: n */
-    public final void mo156n() {
-        this.f220g0.f7500E.remove(this.f88758r);
+    @Override // p000.s59
+    /* renamed from: x */
+    public final o69 mo94x(ViewGroup viewGroup, int i) {
+        FrameLayout x19Var;
+        if (i != 0) {
+            h29 h29Var = this.f223h;
+            e17 e17Var = h29Var.f25425N;
+            if (e17Var == null) {
+                h29Var.m10013e();
+            } else if (e17Var.getParent() != null) {
+                ((ViewGroup) h29Var.f25425N.getParent()).removeView(h29Var.f25425N);
+            }
+            Context context = this.f220d;
+            x19Var = new FrameLayout(context);
+            View view = new View(context);
+            z8e.m33901i(view, z8e.m33874J(0.06f, w7e.f82114y8), this.f221e);
+            x19Var.addView(view, zch.m33987c(8.0f, -1));
+            x19Var.addView(h29Var.f25425N, zch.m33988d(-1, -1.0f, 0, 0.0f, 8.0f, 0.0f, 0.0f));
+        } else {
+            x19Var = new x19(0, this.f219c, this.f221e, this.f220d, true, this.f222f);
+        }
+        return new y49(x19Var);
     }
 }

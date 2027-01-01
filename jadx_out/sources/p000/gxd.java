@@ -1,30 +1,39 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class gxd extends AbstractC0005a4 {
-    public static final Parcelable.Creator<gxd> CREATOR = new ypd((byte) 28);
+public final class gxd extends TLMethod {
+    private int flags;
+    public byte[] g_a_hash;
+    public u7c protocol;
+    public int random_id;
+    public sxb user_id;
+    public boolean video;
 
-    /* renamed from: a */
-    public final int f25300a;
-
-    /* renamed from: b */
-    public final String f25301b;
-
-    public gxd(int i, String str) {
-        this.f25300a = i;
-        this.f25301b = str;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return n5d.m17406a(inputSerializedData, i, z);
     }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29787q(parcel, 2, 4);
-        parcel.writeInt(this.f25300a);
-        wse.m29782l(parcel, 3, this.f25301b);
-        wse.m29789s(parcel, m29788r);
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "phone.requestCall";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1124046573);
+        int flag = TLObject.setFlag(this.flags, 1, this.video);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        this.user_id.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.random_id);
+        outputSerializedData.writeByteArray(this.g_a_hash);
+        this.protocol.serializeToStream(outputSerializedData);
     }
 }

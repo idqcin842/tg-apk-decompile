@@ -1,6 +1,6 @@
 .class Lorg/telegram/messenger/voip/VoIPService$5;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Lorg/webrtc/VideoSink;
@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lorg/telegram/messenger/voip/VoIPService;->checkVideoFrame(Lorg/telegram/tgnet/TLRPC$GroupCallParticipant;Z)V
+    value = Lorg/telegram/messenger/voip/VoIPService;->checkVideoFrame(Lupb;Z)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -91,7 +91,7 @@
     move-result-object v0
 
     .line 11
-    check-cast v0, Lorg/telegram/tgnet/TLRPC$GroupCallParticipant;
+    check-cast v0, Lupb;
 
     .line 12
     .line 13
@@ -227,7 +227,7 @@
 
     .line 77
     .line 78
-    iput p1, v0, Lorg/telegram/tgnet/TLRPC$GroupCallParticipant;->hasPresentationFrame:I
+    iput p1, v0, Lupb;->hasPresentationFrame:I
 
     .line 79
     .line 80
@@ -235,7 +235,7 @@
 
     .line 81
     :cond_2
-    iput p1, v0, Lorg/telegram/tgnet/TLRPC$GroupCallParticipant;->hasCameraFrame:I
+    iput p1, v0, Lupb;->hasCameraFrame:I
 
     .line 82
     .line 83
@@ -245,7 +245,7 @@
 
     .line 84
     .line 85
-    iget-object p0, p0, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lfa2;
+    iget-object p0, p0, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lga2;
 
     .line 86
     .line 87
@@ -253,7 +253,7 @@
 
     .line 88
     .line 89
-    invoke-virtual {p0}, Lfa2;->D()V
+    invoke-virtual {p0}, Lga2;->D()V
 
     .line 90
     .line 91
@@ -329,7 +329,7 @@
     .line 30
     .line 31
     .line 32
-    invoke-static {v1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v1}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 33
     .line 34

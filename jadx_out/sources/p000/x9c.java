@@ -1,13 +1,16 @@
 package p000;
 
-import java.util.Map;
-import java.util.WeakHashMap;
-import p003j$.util.DesugarCollections;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class x9c {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public abstract class x9c extends TLObject {
 
     /* renamed from: a */
-    public static final Map f82955a = DesugarCollections.synchronizedMap(new WeakHashMap());
+    public static final /* synthetic */ int f85369a = 0;
+    public long chat_id;
+    public ukb chat_invite;
+    public kgc set;
+    public String url;
+    public long user_id;
 }

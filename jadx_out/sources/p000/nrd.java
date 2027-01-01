@@ -1,22 +1,55 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class nrd implements lo7 {
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-    /* renamed from: a */
-    public static final nrd f46823a = new nrd();
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class nrd extends TLMethod {
+    public boolean emojis;
+    public String emoticon;
+    private int flags;
+    public long hash;
+    public ArrayList<String> lang_code;
+    public int limit;
+    public int offset;
 
-    static {
-        eqb.m6874x(eqb.m6865o(r9d.class, eqb.m6869s(eqb.m6865o(r9d.class, eqb.m6869s(eqb.m6865o(r9d.class, new m8d(1)), 2)), 3)));
+    /* renamed from: q */
+    public String f47982q;
+
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        TLObject tLObject;
+        if (i != -2100698480) {
+            tLObject = i != 1611711796 ? null : new z0d();
+        } else {
+            y0d y0dVar = new y0d();
+            y0dVar.stickers = new ArrayList<>();
+            tLObject = y0dVar;
+        }
+        return (x0d) TLObject.TLdeserialize("messages.FoundStickers", tLObject, inputSerializedData, i, z);
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
-        }
-        throw null;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.searchStickers";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(699516522);
+        int flag = TLObject.setFlag(this.flags, 1, this.emojis);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeString(this.f47982q);
+        outputSerializedData.writeString(this.emoticon);
+        Vector.serializeString(outputSerializedData, this.lang_code);
+        outputSerializedData.writeInt32(this.offset);
+        outputSerializedData.writeInt32(this.limit);
+        outputSerializedData.writeInt64(this.hash);
     }
 }

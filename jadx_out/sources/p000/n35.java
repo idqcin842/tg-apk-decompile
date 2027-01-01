@@ -1,27 +1,32 @@
 package p000;
 
-import org.telegram.p006ui.Components.UndoView;
-import org.telegram.p006ui.LaunchActivity;
+import android.hardware.biometrics.BiometricPrompt;
+import android.hardware.biometrics.BiometricPrompt$AuthenticationCallback;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class n35 extends UndoView {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class n35 extends BiometricPrompt$AuthenticationCallback {
 
-    /* renamed from: k0 */
-    public final /* synthetic */ w55 f44253k0;
+    /* renamed from: a */
+    public final /* synthetic */ p35 f45638a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public n35(w55 w55Var, LaunchActivity launchActivity) {
-        super(launchActivity);
-        this.f44253k0 = w55Var;
+    public n35(p35 p35Var) {
+        this.f45638a = p35Var;
     }
 
-    @Override // org.telegram.p006ui.Components.UndoView
-    /* renamed from: k */
-    public final void mo9730k(long j, int i, Object obj, Object obj2, Runnable runnable, Runnable runnable2) {
-        if (this.f44253k0.f79600p2 != null) {
+    public final void onAuthenticationError(int i, CharSequence charSequence) {
+        p35 p35Var = this.f45638a;
+        if (!p35Var.m22316f() || p35Var.f57814f) {
             return;
         }
-        super.mo9730k(j, i, obj, obj2, runnable, runnable2);
+        if (i == 10 || i == 5) {
+            p35Var.m22313c("AUTH_CANCELED");
+        } else {
+            p35Var.m22311a();
+        }
+    }
+
+    public final void onAuthenticationSucceeded(BiometricPrompt.AuthenticationResult authenticationResult) {
+        this.f45638a.m22313c(null);
     }
 }

@@ -1,31 +1,22 @@
 package p000;
 
-import java.util.concurrent.locks.LockSupport;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class vh0 extends AbstractC0003a2 {
+public final class vh0 {
 
-    /* renamed from: e */
-    public final Thread f76009e;
+    /* renamed from: a */
+    public final vj5 f78978a;
 
-    /* renamed from: f */
-    public final e04 f76010f;
-
-    public vh0(wu2 wu2Var, Thread thread, e04 e04Var) {
-        super(wu2Var, true);
-        this.f76009e = thread;
-        this.f76010f = e04Var;
-    }
-
-    @Override // p000.es5
-    /* renamed from: f */
-    public final void mo6905f(Object obj) {
-        Thread currentThread = Thread.currentThread();
-        Thread thread = this.f76009e;
-        if (co5.m4355a(currentThread, thread)) {
-            return;
+    public vh0(vj5 vj5Var, byte b) {
+        switch (b) {
+            case 1:
+                chh.m3697h(vj5Var);
+                this.f78978a = vj5Var;
+                break;
+            default:
+                chh.m3697h(vj5Var);
+                this.f78978a = vj5Var;
+                break;
         }
-        LockSupport.unpark(thread);
     }
 }

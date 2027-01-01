@@ -1,33 +1,42 @@
 package p000;
 
-import java.lang.ref.WeakReference;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class t0e extends WeakReference {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class t0e extends TLMethod {
+    private int flags;
+    public nrb password;
 
-    /* renamed from: a */
-    public final int f68979a;
-
-    public t0e(Exception exc) {
-        super(exc, null);
-        this.f68979a = System.identityHashCode(exc);
-    }
-
-    public final boolean equals(Object obj) {
-        if (obj != null && obj.getClass() == t0e.class) {
-            if (this == obj) {
-                return true;
-            }
-            t0e t0eVar = (t0e) obj;
-            if (this.f68979a == t0eVar.f68979a && get() == t0eVar.get()) {
-                return true;
-            }
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        a8d a8dVar;
+        if (-422514943 != i) {
+            a8dVar = null;
+        } else {
+            a8dVar = new a8d();
+            a8dVar.dcs = new ArrayList<>();
         }
-        return false;
+        return (a8d) TLObject.TLdeserialize("wallet.secretPhraseParts", a8dVar, inputSerializedData, i, z);
     }
 
-    public final int hashCode() {
-        return this.f68979a;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "wallet.exportSecretPhrase";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1871197780);
+        int flag = TLObject.setFlag(this.flags, 1, this.password != null);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.password.serializeToStream(outputSerializedData);
+        }
     }
 }

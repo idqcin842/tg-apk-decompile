@@ -1,31 +1,52 @@
 package p000;
 
-import android.graphics.PointF;
-import android.os.Parcel;
-import android.os.Parcelable;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class j6d extends AbstractC0005a4 {
-    public static final Parcelable.Creator<j6d> CREATOR = new fhd(4);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class j6d extends i6d {
+    public int count;
+    private int flags;
+    public boolean has_more;
+    public String state;
+    public pgc stealth_mode;
+    public ArrayList<f7c> peer_stories = new ArrayList<>();
+    public ArrayList<kjb> chats = new ArrayList<>();
+    public ArrayList<ioc> users = new ArrayList<>();
 
-    /* renamed from: a */
-    public final PointF[] f33353a;
-
-    /* renamed from: b */
-    public final int f33354b;
-
-    public j6d(PointF[] pointFArr, int i) {
-        this.f33353a = pointFArr;
-        this.f33354b = i;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "stories.allStories";
     }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29785o(parcel, 2, this.f33353a, i);
-        wse.m29787q(parcel, 3, 4);
-        parcel.writeInt(this.f33354b);
-        wse.m29789s(parcel, m29788r);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.has_more = TLObject.hasFlag(readInt32, 1);
+        this.count = inputSerializedData.readInt32(z);
+        this.state = inputSerializedData.readString(z);
+        this.peer_stories = Vector.deserialize(inputSerializedData, new q4d((byte) 14), z);
+        this.chats = Vector.deserialize(inputSerializedData, new wod((byte) 24), z);
+        this.users = Vector.deserialize(inputSerializedData, new wod((byte) 17), z);
+        this.stealth_mode = pgc.m23007a(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1862033025);
+        int flag = TLObject.setFlag(this.flags, 1, this.has_more);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeInt32(this.count);
+        outputSerializedData.writeString(this.state);
+        Vector.serialize(outputSerializedData, this.peer_stories);
+        Vector.serialize(outputSerializedData, this.chats);
+        Vector.serialize(outputSerializedData, this.users);
+        this.stealth_mode.serializeToStream(outputSerializedData);
     }
 }

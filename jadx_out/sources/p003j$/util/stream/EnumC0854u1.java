@@ -1,6 +1,6 @@
 package p003j$.util.stream;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.stream.u1 */
 /* loaded from: classes4.dex */
 public enum EnumC0854u1 {
@@ -10,13 +10,13 @@ public enum EnumC0854u1 {
 
 
     /* renamed from: a */
-    public final boolean f32581a;
+    public final boolean f32603a;
 
     /* renamed from: b */
-    public final boolean f32582b;
+    public final boolean f32604b;
 
     EnumC0854u1(boolean z, boolean z2) {
-        this.f32581a = z;
-        this.f32582b = z2;
+        this.f32603a = z;
+        this.f32604b = z2;
     }
 }

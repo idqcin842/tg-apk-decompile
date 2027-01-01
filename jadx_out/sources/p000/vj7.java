@@ -1,25 +1,40 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.RequestDelegate;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class vj7 implements iv5, hv5 {
+public final /* synthetic */ class vj7 implements RequestDelegate {
 
     /* renamed from: a */
-    public final /* synthetic */ ir0 f76210a;
+    public final /* synthetic */ byte f79141a;
 
-    public /* synthetic */ vj7(ir0 ir0Var) {
-        this.f76210a = ir0Var;
+    /* renamed from: b */
+    public final /* synthetic */ sk7 f79142b;
+
+    public /* synthetic */ vj7(sk7 sk7Var, byte b) {
+        this.f79141a = b;
+        this.f79142b = sk7Var;
     }
 
-    @Override // p000.iv5
-    /* renamed from: a */
-    public final void mo1166a(String str) {
-        AbstractC1097nl.m16739e3(new mh7(this.f76210a, str, (byte) 11));
-    }
-
-    @Override // p000.hv5
-    /* renamed from: j */
-    public final void mo6053j(Exception exc) {
-        AbstractC1097nl.m16739e3(new af7(this.f76210a, (byte) 13));
+    @Override // org.telegram.tgnet.RequestDelegate
+    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
+        byte b = this.f79141a;
+        sk7 sk7Var = this.f79142b;
+        switch (b) {
+            case 0:
+                AbstractC0361gm.m8909h3(new qb7(sk7Var, tLObject, (byte) 18));
+                break;
+            default:
+                if (!(tLObject instanceof wnc)) {
+                    sk7Var.getClass();
+                    break;
+                } else {
+                    sk7Var.getMessagesController().m25740f4((wnc) tLObject, false);
+                    break;
+                }
+        }
     }
 }

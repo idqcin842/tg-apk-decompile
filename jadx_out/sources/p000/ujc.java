@@ -1,110 +1,58 @@
 package p000;
 
-import org.telegram.p006ui.Dictation.DictationAsr;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class ujc implements v8c {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ujc extends rhc {
+    public long chat_instance;
+    public byte[] data;
+    private int flags;
+    public kob message;
+    public int msg_id;
+    public u6c peer;
+    public long query_id;
+    public long user_id;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f73528a;
-
-    /* renamed from: b */
-    public final /* synthetic */ zjc f73529b;
-
-    /* renamed from: c */
-    public final /* synthetic */ String[] f73530c;
-
-    public /* synthetic */ ujc(zjc zjcVar, String[] strArr, byte b) {
-        this.f73528a = b;
-        this.f73529b = zjcVar;
-        this.f73530c = strArr;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateEphemeralBotCallbackQuery";
     }
 
-    @Override // p000.v8c
-    /* renamed from: a */
-    public final void mo82a(Object obj) {
-        rj3 rj3Var;
-        rj3 rj3Var2;
-        ckc ckcVar;
-        byte b = this.f73528a;
-        String[] strArr = this.f73530c;
-        zjc zjcVar = this.f73529b;
-        Integer num = (Integer) obj;
-        switch (b) {
-            case 0:
-                if (num.intValue() != 0) {
-                    String str = strArr[num.intValue() - 1];
-                    bi3 m19385V = DictationAsr.m19385V(str);
-                    boolean z = (m19385V == null || DictationAsr.m19365B(m19385V)) ? false : true;
-                    DictationAsr.m19415m0(str);
-                    DictationAsr.m19430u(m19385V, str);
-                    if (z && zjcVar.f90451c == 2 && zjcVar.f90445Y == null && zjcVar.f90459g0 == null) {
-                        zjcVar.f90434N.clear();
-                        zjcVar.m32428p();
-                    }
-                    String m22692L = qi3.m22692L(str);
-                    zjcVar.f90468n0 = m22692L;
-                    rjc rjcVar = zjcVar.f90432L;
-                    if (rjcVar != null) {
-                        rjcVar.setLanguage(m22692L);
-                    }
-                    if (zjcVar.f90451c == 2 && (rj3Var = zjcVar.f90457f) != null) {
-                        rj3Var.m23553l(str);
-                    }
-                    zjcVar.m32433u();
-                    break;
-                } else {
-                    DictationAsr.m19417n0(true);
-                    break;
-                }
-                break;
-            default:
-                zjcVar.getClass();
-                if (num.intValue() != 0) {
-                    String str2 = strArr[num.intValue() - 1];
-                    bi3 m19385V2 = DictationAsr.m19385V(str2);
-                    boolean z2 = (m19385V2 == null || DictationAsr.m19365B(m19385V2)) ? false : true;
-                    DictationAsr.m19415m0(str2);
-                    DictationAsr.m19430u(m19385V2, str2);
-                    if (z2 && zjcVar.f90451c == 2 && (ckcVar = zjcVar.f90460h) != null) {
-                        zjcVar.f90467n = "";
-                        if (ckcVar.f8897S1) {
-                            ckcVar.f8846A1 = null;
-                        }
-                        ckcVar.f8947n0 = "";
-                        ckcVar.f8848B1 = -1;
-                        ckcVar.f8949o0 = null;
-                        ckcVar.f8956r0.clear();
-                        ckcVar.f8910X0 = true;
-                        ckcVar.f8860G0 = 0.0f;
-                        ckcVar.f8857F0 = 0.0f;
-                        ckcVar.f8863H0 = 0.0f;
-                        ckcVar.f8866I0 = 0.0f;
-                        ckcVar.f8872K0 = -1.0f;
-                        ckcVar.f8869J0 = -1.0f;
-                        ckcVar.f8878M0 = -1.0f;
-                        ckcVar.f8884O0 = false;
-                        ckcVar.f8905V0 = 0L;
-                        ckcVar.f8908W0 = 0.0f;
-                        ckcVar.f8851D0 = true;
-                        ckcVar.f8921c1 = true;
-                        ckcVar.invalidate();
-                    }
-                    ckc ckcVar2 = zjcVar.f90460h;
-                    if (ckcVar2 != null) {
-                        ckcVar2.setLanguage(qi3.m22692L(str2));
-                    }
-                    if (zjcVar.f90451c == 2 && (rj3Var2 = zjcVar.f90457f) != null) {
-                        rj3Var2.m23553l(str2);
-                    }
-                    zjcVar.m32433u();
-                    break;
-                } else {
-                    DictationAsr.m19417n0(true);
-                    break;
-                }
-                break;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.query_id = inputSerializedData.readInt64(z);
+        this.user_id = inputSerializedData.readInt64(z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.peer = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
         }
+        this.msg_id = inputSerializedData.readInt32(z);
+        this.data = inputSerializedData.readByteArray(z);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.chat_instance = inputSerializedData.readInt64(z);
+        }
+        this.message = kob.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(2081454550);
+        int flag = TLObject.setFlag(this.flags, 1, this.peer != null);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeInt64(this.query_id);
+        outputSerializedData.writeInt64(this.user_id);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.peer.serializeToStream(outputSerializedData);
+        }
+        outputSerializedData.writeInt32(this.msg_id);
+        outputSerializedData.writeByteArray(this.data);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeInt64(this.chat_instance);
+        }
+        this.message.serializeToStream(outputSerializedData);
     }
 }

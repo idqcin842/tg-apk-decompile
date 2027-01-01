@@ -1,6 +1,6 @@
 .class public final synthetic Lex1;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
@@ -23,7 +23,7 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(Li39;Ljava/util/ArrayList;ZIILjava/util/ArrayList;)V
+.method public synthetic constructor <init>(Lq49;Ljava/util/ArrayList;ZIILjava/util/ArrayList;)V
     .locals 1
 
     .line 20
@@ -48,7 +48,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(Lpx1;IILlz1;ZLqs0;)V
+.method public synthetic constructor <init>(Ls70;IILhz1;ZLft0;)V
     .locals 1
 
     .line 1
@@ -133,7 +133,7 @@
     .line 17
     .line 18
     .line 19
-    check-cast p0, Li39;
+    check-cast p0, Lq49;
 
     .line 20
     .line 21
@@ -145,15 +145,15 @@
 
     .line 24
     .line 25
-    iget-object p0, p0, Li39;->e:Lds6;
+    iget-object p0, p0, Lq49;->e:Lyt6;
 
     .line 26
     .line 27
-    iget-object v0, p0, Lds6;->e:Ljava/lang/Object;
+    iget-object v0, p0, Lyt6;->e:Ljava/lang/Object;
 
     .line 28
     .line 29
-    check-cast v0, Lh49;
+    check-cast v0, Lo59;
 
     .line 30
     .line 31
@@ -407,11 +407,11 @@
     .line 140
     .line 141
     .line 142
-    iget-object p0, p0, Lds6;->n:Ljava/lang/Object;
+    iget-object p0, p0, Lyt6;->h:Ljava/lang/Object;
 
     .line 143
     .line 144
-    check-cast p0, Lk39;
+    check-cast p0, Ls49;
 
     .line 145
     .line 146
@@ -419,7 +419,7 @@
 
     .line 147
     .line 148
-    invoke-interface {p0}, Lk39;->d()V
+    invoke-interface {p0}, Ls49;->d()V
 
     .line 149
     .line 150
@@ -429,15 +429,15 @@
 
     .line 152
     :pswitch_0
-    check-cast p0, Lpx1;
+    check-cast p0, Ls70;
 
     .line 153
     .line 154
-    check-cast v6, Llz1;
+    check-cast v6, Lhz1;
 
     .line 155
     .line 156
-    check-cast v2, Lqs0;
+    check-cast v2, Lft0;
 
     .line 157
     .line 158
@@ -461,7 +461,7 @@
     move-result v0
 
     .line 168
-    invoke-static {v0, v4, v3}, Lfk2;->f(FII)I
+    invoke-static {v0, v4, v3}, Ljk2;->f(FII)I
 
     .line 169
     .line 170
@@ -469,200 +469,204 @@
     move-result v4
 
     .line 172
-    iget-object p0, p0, Lpx1;->e:Lqy1;
+    iget-object p0, p0, Ls70;->e:Ljava/lang/Object;
 
     .line 173
     .line 174
-    iget-object v7, p0, Lqy1;->H1:Ley1;
+    check-cast p0, Lny1;
 
     .line 175
     .line 176
-    iget-object v8, p0, Lqy1;->g2:Lorg/telegram/ui/ActionBar/a;
+    iget-object v7, p0, Lny1;->K1:Lby1;
 
     .line 177
     .line 178
-    iget-object v9, p0, Lqy1;->h2:Ltha;
+    iget-object v8, p0, Lny1;->j2:Lorg/telegram/ui/ActionBar/a;
 
     .line 179
     .line 180
-    if-eq v7, v6, :cond_6
+    iget-object v9, p0, Lny1;->k2:Lgia;
 
     .line 181
     .line 182
-    iget-object v7, p0, Lqy1;->I1:Ley1;
+    if-eq v7, v6, :cond_6
 
     .line 183
     .line 184
-    if-eq v7, v6, :cond_6
+    iget-object v7, p0, Lny1;->L1:Lby1;
 
     .line 185
     .line 186
-    invoke-virtual {v6, v3}, Llz1;->setCustomActionBarBackground(I)V
+    if-eq v7, v6, :cond_6
 
     .line 187
     .line 188
-    .line 189
-    invoke-virtual {v6, v5}, Llz1;->setCustomActionBarColorsOverride(Z)V
+    invoke-virtual {v6, v3}, Lhz1;->setCustomActionBarBackground(I)V
 
+    .line 189
     .line 190
     .line 191
-    .line 192
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->cancel()V
+    invoke-virtual {v6, v5}, Lhz1;->setCustomActionBarColorsOverride(Z)V
 
+    .line 192
     .line 193
     .line 194
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->cancel()V
+
     .line 195
+    .line 196
+    .line 197
     goto :goto_4
 
-    .line 196
-    :cond_6
-    iput v4, p0, Lqy1;->m3:I
-
-    .line 197
     .line 198
-    const/4 p1, 0x1
+    :cond_6
+    iput v4, p0, Lny1;->p3:I
 
     .line 199
-    iput-boolean p1, p0, Lqy1;->l3:Z
-
     .line 200
+    const/4 p1, 0x1
+
     .line 201
-    if-eqz v8, :cond_7
+    iput-boolean p1, p0, Lny1;->o3:Z
 
     .line 202
     .line 203
-    invoke-virtual {v8}, Lorg/telegram/ui/ActionBar/a;->updateColors()V
+    if-eqz v8, :cond_7
 
     .line 204
     .line 205
-    .line 206
-    invoke-virtual {v8}, Landroid/view/View;->invalidate()V
+    invoke-virtual {v8}, Lorg/telegram/ui/ActionBar/a;->updateColors()V
 
+    .line 206
     .line 207
     .line 208
-    .line 209
-    :cond_7
-    iget-object p1, p0, Lqy1;->J4:Lqv4;
+    invoke-virtual {v8}, Landroid/view/View;->invalidate()V
 
+    .line 209
     .line 210
     .line 211
-    invoke-virtual {p1, v4}, Lqv4;->a(I)V
+    :cond_7
+    iget-object p1, p0, Lny1;->M4:Lhz4;
 
     .line 212
     .line 213
-    .line 214
-    invoke-virtual {p0}, Lqy1;->o1()V
+    invoke-virtual {p1, v4}, Lhz4;->a(I)V
 
+    .line 214
     .line 215
     .line 216
-    .line 217
-    iget-object p1, p0, Lqy1;->e1:Lix1;
+    invoke-virtual {p0}, Lny1;->o1()V
 
+    .line 217
     .line 218
     .line 219
-    if-eqz p1, :cond_8
+    iget-object p1, p0, Lny1;->h1:Lix1;
 
     .line 220
     .line 221
-    invoke-virtual {p1}, Landroid/view/View;->invalidate()V
+    if-eqz p1, :cond_8
 
     .line 222
     .line 223
-    .line 224
-    :cond_8
-    invoke-virtual {v6, v4}, Llz1;->setCustomActionBarBackground(I)V
+    invoke-virtual {p1}, Landroid/view/View;->invalidate()V
 
+    .line 224
     .line 225
     .line 226
-    .line 227
-    iget-boolean p1, p0, Lqy1;->b1:Z
+    :cond_8
+    invoke-virtual {v6, v4}, Lhz1;->setCustomActionBarBackground(I)V
 
+    .line 227
     .line 228
     .line 229
-    invoke-virtual {v6, p1}, Llz1;->setCustomActionBarColorsOverride(Z)V
+    iget-boolean p1, p0, Lny1;->e1:Z
 
     .line 230
     .line 231
-    .line 232
-    iget-object p1, p0, Lqy1;->H1:Ley1;
+    invoke-virtual {v6, p1}, Lhz1;->setCustomActionBarColorsOverride(Z)V
 
+    .line 232
     .line 233
     .line 234
-    invoke-virtual {p1}, Landroid/view/View;->invalidate()V
+    iget-object p1, p0, Lny1;->K1:Lby1;
 
     .line 235
     .line 236
-    .line 237
-    iget-object p0, p0, Lqy1;->y2:Lzx1;
+    invoke-virtual {p1}, Landroid/view/View;->invalidate()V
 
+    .line 237
     .line 238
     .line 239
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+    iget-object p0, p0, Lny1;->B2:Lxx1;
 
     .line 240
     .line 241
-    .line 242
-    invoke-virtual {v2, v8, v0}, Lqs0;->b(Lorg/telegram/ui/ActionBar/a;F)V
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
+    .line 242
     .line 243
     .line 244
-    .line 245
-    if-eqz v9, :cond_9
+    invoke-virtual {v2, v8, v0}, Lft0;->h(Lorg/telegram/ui/ActionBar/a;F)V
 
+    .line 245
     .line 246
     .line 247
-    sget p0, Lgkb;->G6:I
+    if-eqz v9, :cond_9
 
     .line 248
     .line 249
-    invoke-virtual {v2, p0}, Lqs0;->a(I)I
+    sget p0, Lw7e;->A6:I
 
     .line 250
     .line 251
+    invoke-virtual {v2, p0}, Lft0;->b(I)I
+
     .line 252
+    .line 253
+    .line 254
     move-result p0
 
-    .line 253
-    invoke-virtual {v9, p0}, Ltha;->setTitleColor(I)V
-
-    .line 254
     .line 255
-    .line 256
-    invoke-virtual {v9, p0, v1}, Ltha;->c0(IZ)V
+    invoke-virtual {v9, p0}, Lgia;->setTitleColor(I)V
 
+    .line 256
     .line 257
     .line 258
-    .line 259
-    sget p0, Lgkb;->u8:I
+    invoke-virtual {v9, p0, v1}, Lgia;->d0(IZ)V
 
+    .line 259
     .line 260
     .line 261
-    invoke-virtual {v2, p0}, Lqs0;->a(I)I
+    sget p0, Lw7e;->o8:I
 
     .line 262
     .line 263
+    invoke-virtual {v2, p0}, Lft0;->b(I)I
+
     .line 264
+    .line 265
+    .line 266
     move-result p0
 
-    .line 265
-    invoke-virtual {v9, p0, v1}, Ltha;->b0(IZ)V
-
-    .line 266
     .line 267
-    .line 268
-    invoke-virtual {v9}, Ltha;->g0()V
+    invoke-virtual {v9, p0, v1}, Lgia;->c0(IZ)V
 
+    .line 268
     .line 269
     .line 270
+    invoke-virtual {v9}, Lgia;->h0()V
+
     .line 271
+    .line 272
+    .line 273
     :cond_9
     :goto_4
     return-void
 
-    .line 272
+    .line 274
     nop
 
-    .line 273
+    .line 275
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

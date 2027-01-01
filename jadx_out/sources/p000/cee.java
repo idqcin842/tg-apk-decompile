@@ -1,32 +1,21 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class cee implements lo7 {
+public enum cee extends mge {
+    public cee() {
+        super("RawtextEndTagOpen", 14);
+    }
 
-    /* renamed from: a */
-    public static final cee f8220a = new cee();
-
-    /* renamed from: b */
-    public static final w64 f8221b = new w64("imageFormat", AbstractC1442pw.m22213p(eqb.m6866p(cjd.class, new ygd(1))));
-
+    @Override // p000.mge
     /* renamed from: c */
-    public static final w64 f8222c = new w64("originalImageSize", AbstractC1442pw.m22213p(eqb.m6866p(cjd.class, new ygd(2))));
-
-    /* renamed from: d */
-    public static final w64 f8223d = new w64("compressedImageSize", AbstractC1442pw.m22213p(eqb.m6866p(cjd.class, new ygd(3))));
-
-    /* renamed from: e */
-    public static final w64 f8224e = new w64("isOdmlImage", AbstractC1442pw.m22213p(eqb.m6866p(cjd.class, new ygd(4))));
-
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final void mo111a(Object obj, Object obj2) {
-        z3f z3fVar = (z3f) obj;
-        mo7 mo7Var = (mo7) obj2;
-        mo7Var.mo6960a(f8221b, z3fVar.f89010a);
-        mo7Var.mo6960a(f8222c, z3fVar.f89011b);
-        mo7Var.mo6960a(f8223d, null);
-        mo7Var.mo6960a(f8224e, null);
+    public final void mo649c(wde wdeVar, qh1 qh1Var) {
+        if (qh1Var.m24828o()) {
+            wdeVar.m30996d(false);
+            wdeVar.f82666c = mge.f43837I;
+        } else {
+            wdeVar.m31000h("</");
+            wdeVar.f82666c = mge.f43869e;
+        }
     }
 }

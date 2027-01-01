@@ -1,19 +1,33 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class pnb implements ci4 {
+import org.telegram.tgnet.OutputSerializedData;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class pnb extends onb {
 
     /* renamed from: a */
-    public final Throwable f57548a;
+    public final /* synthetic */ byte f59834a;
 
-    public pnb(Throwable th) {
-        this.f57548a = th;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        switch (this.f59834a) {
+            case 0:
+                return "emailVerifyPurposeLoginChange";
+            default:
+                return "emailVerifyPurposePassport";
+        }
     }
 
-    @Override // p000.ci4
-    /* renamed from: c */
-    public final Object mo4106c(Object obj, ju2 ju2Var) {
-        throw this.f57548a;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        switch (this.f59834a) {
+            case 0:
+                outputSerializedData.writeInt32(1383932651);
+                break;
+            default:
+                outputSerializedData.writeInt32(-1141565819);
+                break;
+        }
     }
 }

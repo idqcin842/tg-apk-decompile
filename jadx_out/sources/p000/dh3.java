@@ -1,10 +1,31 @@
 package p000;
 
-import java.util.ArrayList;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public interface dh3 {
+public final /* synthetic */ class dh3 implements Runnable {
+
     /* renamed from: a */
-    void mo5620a(zd6 zd6Var, ArrayList arrayList);
+    public final /* synthetic */ byte f12089a;
+
+    /* renamed from: b */
+    public final /* synthetic */ hh3 f12090b;
+
+    public /* synthetic */ dh3(hh3 hh3Var, byte b) {
+        this.f12089a = b;
+        this.f12090b = hh3Var;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f12089a;
+        hh3 hh3Var = this.f12090b;
+        switch (b) {
+            case 0:
+                hh3Var.m10654X(false);
+                break;
+            default:
+                hh3Var.mo5498O(true);
+                break;
+        }
+    }
 }

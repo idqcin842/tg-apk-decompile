@@ -1,59 +1,49 @@
-.class public abstract Lhq;
+.class public final synthetic Lhq;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Lgw5;
+
+
+# instance fields
+.field public final synthetic a:Liq;
 
 
 # direct methods
-.method public static a(Landroid/view/View;)I
+.method public synthetic constructor <init>(Liq;)V
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Landroid/view/View;->getTextAlignment()I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    move-result p0
+    iput-object p1, p0, Lhq;->a:Liq;
 
     .line 5
-    return p0
-.end method
-
-.method public static b(Landroid/view/View;)I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/View;->getTextDirection()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static c(Landroid/view/View;I)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/view/View;->setTextAlignment(I)V
-
-    .line 2
-    .line 3
-    .line 4
+    .line 6
     return-void
 .end method
 
-.method public static d(Landroid/view/View;I)V
+
+# virtual methods
+.method public final i(Landroid/view/KeyEvent;)Z
     .locals 0
 
     .line 1
-    invoke-virtual {p0, p1}, Landroid/view/View;->setTextDirection(I)V
+    iget-object p0, p0, Lhq;->a:Liq;
 
     .line 2
     .line 3
+    invoke-virtual {p0, p1}, Liq;->d(Landroid/view/KeyEvent;)Z
+
     .line 4
-    return-void
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
 .end method

@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/SMSJobsNotification;
 .super Landroid/app/Service;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -14,7 +14,7 @@
 
 .field public b:Z
 
-.field public c:Lml7;
+.field public c:Lkn7;
 
 
 # direct methods
@@ -85,7 +85,7 @@
 
     .line 10
     .line 11
-    invoke-static {v1}, Ld97;->s1(I)Ld97;
+    invoke-static {v1}, Lra7;->w1(I)Lra7;
 
     .line 12
     .line 13
@@ -93,15 +93,15 @@
     move-result-object v3
 
     .line 15
-    iget-object v3, v3, Ld97;->n4:Lqr;
+    iget-object v3, v3, Lra7;->r4:Lks;
 
     .line 16
     .line 17
-    iget-object v3, v3, Lqr;->d3:Lfp2;
+    iget-object v3, v3, Lks;->j3:Lkp2;
 
     .line 18
     .line 19
-    iget-boolean v3, v3, Lfp2;->f:Z
+    iget-boolean v3, v3, Lkp2;->f:Z
 
     .line 20
     .line 21
@@ -113,7 +113,7 @@
 
     .line 23
     .line 24
-    invoke-static {v1}, Lap9;->e(I)Lap9;
+    invoke-static {v1}, Lfq9;->e(I)Lfq9;
 
     .line 25
     .line 26
@@ -121,7 +121,7 @@
     move-result-object v3
 
     .line 28
-    iget v3, v3, Lap9;->d:I
+    iget v3, v3, Lfq9;->d:I
 
     .line 29
     .line 30
@@ -132,7 +132,7 @@
 
     .line 32
     .line 33
-    invoke-static {v1}, Lap9;->e(I)Lap9;
+    invoke-static {v1}, Lfq9;->e(I)Lfq9;
 
     .line 34
     .line 35
@@ -140,7 +140,7 @@
     move-result-object v3
 
     .line 37
-    iget-object v3, v3, Lap9;->e:Lorg/telegram/tgnet/TL_smsjobs$TL_smsjobs_status;
+    iget-object v3, v3, Lfq9;->e:Lw5d;
 
     .line 38
     .line 39
@@ -315,7 +315,7 @@
 
     .line 117
     .line 118
-    iget-object v6, v5, Lorg/telegram/messenger/SMSJobsNotification;->c:Lml7;
+    iget-object v6, v5, Lorg/telegram/messenger/SMSJobsNotification;->c:Lkn7;
 
     .line 119
     .line 120
@@ -323,12 +323,12 @@
 
     .line 121
     .line 122
-    const v8, 0x7f0fd8ad
+    const v8, 0x7f0fd81b
 
     .line 123
     .line 124
     .line 125
-    invoke-static {v8, v7}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v8, v7}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 126
     .line 127
@@ -336,7 +336,7 @@
     move-result-object v8
 
     .line 129
-    invoke-virtual {v6, v8}, Lml7;->e(Ljava/lang/CharSequence;)V
+    invoke-virtual {v6, v8}, Lkn7;->e(Ljava/lang/CharSequence;)V
 
     .line 130
     .line 131
@@ -345,7 +345,7 @@
 
     .line 133
     .line 134
-    invoke-static {v6}, Lap9;->e(I)Lap9;
+    invoke-static {v6}, Lfq9;->e(I)Lfq9;
 
     .line 135
     .line 136
@@ -353,7 +353,7 @@
     move-result-object v6
 
     .line 138
-    iget-object v6, v6, Lap9;->e:Lorg/telegram/tgnet/TL_smsjobs$TL_smsjobs_status;
+    iget-object v6, v6, Lfq9;->e:Lw5d;
 
     .line 139
     .line 140
@@ -361,11 +361,11 @@
 
     .line 141
     .line 142
-    iget v8, v6, Lorg/telegram/tgnet/TL_smsjobs$TL_smsjobs_status;->recent_sent:I
+    iget v8, v6, Lw5d;->recent_sent:I
 
     .line 143
     .line 144
-    iget v6, v6, Lorg/telegram/tgnet/TL_smsjobs$TL_smsjobs_status;->recent_remains:I
+    iget v6, v6, Lw5d;->recent_remains:I
 
     .line 145
     .line 146
@@ -384,7 +384,7 @@
 
     .line 151
     :goto_3
-    iget-object v9, v5, Lorg/telegram/messenger/SMSJobsNotification;->c:Lml7;
+    iget-object v9, v5, Lorg/telegram/messenger/SMSJobsNotification;->c:Lkn7;
 
     .line 152
     .line 153
@@ -419,12 +419,12 @@
 
     .line 167
     .line 168
-    const v10, 0x7f0fd8ae
+    const v10, 0x7f0fd81c
 
     .line 169
     .line 170
     .line 171
-    invoke-static {v7, v7, v10, v12}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v7, v7, v10, v12}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 172
     .line 173
@@ -432,16 +432,16 @@
     move-result-object v7
 
     .line 175
-    invoke-virtual {v9, v7}, Lml7;->d(Ljava/lang/String;)V
+    invoke-virtual {v9, v7}, Lkn7;->d(Ljava/lang/String;)V
 
     .line 176
     .line 177
     .line 178
-    iget-object v7, v5, Lorg/telegram/messenger/SMSJobsNotification;->c:Lml7;
+    iget-object v7, v5, Lorg/telegram/messenger/SMSJobsNotification;->c:Lkn7;
 
     .line 179
     .line 180
-    invoke-virtual {v7, v6, v8, v0}, Lml7;->h(IIZ)V
+    invoke-virtual {v7, v6, v8, v0}, Lkn7;->h(IIZ)V
 
     .line 181
     .line 182
@@ -491,7 +491,7 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/SMSJobsNotification;->c:Lml7;
+    iget-object v0, p0, Lorg/telegram/messenger/SMSJobsNotification;->c:Lkn7;
 
     .line 2
     .line 3
@@ -508,20 +508,20 @@
 
     .line 7
     .line 8
-    new-instance v1, Lem7;
+    new-instance v1, Lco7;
 
     .line 9
     .line 10
-    invoke-direct {v1, v0}, Lem7;-><init>(Landroid/content/Context;)V
+    invoke-direct {v1, v0}, Lco7;-><init>(Landroid/content/Context;)V
 
     .line 11
     .line 12
     .line 13
-    iget-object p0, p0, Lorg/telegram/messenger/SMSJobsNotification;->c:Lml7;
+    iget-object p0, p0, Lorg/telegram/messenger/SMSJobsNotification;->c:Lkn7;
 
     .line 14
     .line 15
-    invoke-virtual {p0}, Lml7;->b()Landroid/app/Notification;
+    invoke-virtual {p0}, Lkn7;->b()Landroid/app/Notification;
 
     .line 16
     .line 17
@@ -536,7 +536,7 @@
 
     .line 21
     .line 22
-    invoke-virtual {v1, v0, v2, p0}, Lem7;->e(Ljava/lang/String;ILandroid/app/Notification;)V
+    invoke-virtual {v1, v0, v2, p0}, Lco7;->e(Ljava/lang/String;ILandroid/app/Notification;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -550,7 +550,7 @@
     move-exception p0
 
     .line 27
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 28
     .line 29
@@ -601,11 +601,11 @@
 
     .line 12
     .line 13
-    new-instance v0, Lem7;
+    new-instance v0, Lco7;
 
     .line 14
     .line 15
-    invoke-direct {v0, p0}, Lem7;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, p0}, Lco7;-><init>(Landroid/content/Context;)V
 
     .line 16
     .line 17
@@ -617,7 +617,7 @@
     const/4 v1, 0x0
 
     .line 21
-    invoke-virtual {v0, p0, v1}, Lem7;->b(ILjava/lang/String;)V
+    invoke-virtual {v0, p0, v1}, Lco7;->b(ILjava/lang/String;)V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
@@ -636,7 +636,7 @@
 
     .line 2
     .line 3
-    sget p3, Le7c;->t0:I
+    sget p3, Lsue;->w0:I
 
     .line 4
     .line 5
@@ -689,7 +689,7 @@
 
     .line 28
     .line 29
-    iget-object p2, p0, Lorg/telegram/messenger/SMSJobsNotification;->c:Lml7;
+    iget-object p2, p0, Lorg/telegram/messenger/SMSJobsNotification;->c:Lkn7;
 
     .line 30
     .line 31
@@ -700,12 +700,12 @@
 
     .line 33
     .line 34
-    invoke-static {}, Lxm7;->c()V
+    invoke-static {}, Lwo7;->c()V
 
     .line 35
     .line 36
     .line 37
-    new-instance p2, Lml7;
+    new-instance p2, Lkn7;
 
     .line 38
     .line 39
@@ -713,25 +713,25 @@
 
     .line 40
     .line 41
-    sget-object v1, Lxm7;->k0:Ljava/lang/String;
+    sget-object v1, Lwo7;->n0:Ljava/lang/String;
 
     .line 42
     .line 43
-    invoke-direct {p2, v0, v1}, Lml7;-><init>(Landroid/content/Context;Ljava/lang/String;)V
+    invoke-direct {p2, v0, v1}, Lkn7;-><init>(Landroid/content/Context;Ljava/lang/String;)V
 
     .line 44
     .line 45
     .line 46
-    iput-object p2, p0, Lorg/telegram/messenger/SMSJobsNotification;->c:Lml7;
+    iput-object p2, p0, Lorg/telegram/messenger/SMSJobsNotification;->c:Lkn7;
 
     .line 47
     .line 48
-    const v0, 0x7f08038d
+    const v0, 0x7f080390
 
     .line 49
     .line 50
     .line 51
-    iget-object v1, p2, Lml7;->F:Landroid/app/Notification;
+    iget-object v1, p2, Lkn7;->F:Landroid/app/Notification;
 
     .line 52
     .line 53
@@ -747,7 +747,7 @@
     move-result-wide v0
 
     .line 59
-    iget-object p2, p2, Lml7;->F:Landroid/app/Notification;
+    iget-object p2, p2, Lkn7;->F:Landroid/app/Notification;
 
     .line 60
     .line 61
@@ -755,15 +755,15 @@
 
     .line 62
     .line 63
-    iget-object p2, p0, Lorg/telegram/messenger/SMSJobsNotification;->c:Lml7;
+    iget-object p2, p0, Lorg/telegram/messenger/SMSJobsNotification;->c:Lkn7;
 
     .line 64
     .line 65
-    sget-object v0, Lxm7;->k0:Ljava/lang/String;
+    sget-object v0, Lwo7;->n0:Ljava/lang/String;
 
     .line 66
     .line 67
-    iput-object v0, p2, Lml7;->y:Ljava/lang/String;
+    iput-object v0, p2, Lkn7;->y:Ljava/lang/String;
 
     .line 68
     .line 69
@@ -821,11 +821,11 @@
     move-result-object p2
 
     .line 97
-    iget-object v0, p0, Lorg/telegram/messenger/SMSJobsNotification;->c:Lml7;
+    iget-object v0, p0, Lorg/telegram/messenger/SMSJobsNotification;->c:Lkn7;
 
     .line 98
     .line 99
-    iput-object p2, v0, Lml7;->g:Landroid/app/PendingIntent;
+    iput-object p2, v0, Lkn7;->g:Landroid/app/PendingIntent;
 
     .line 100
     .line 101
@@ -833,7 +833,7 @@
 
     .line 102
     :cond_1
-    const v0, 0x7f0fd8ad
+    const v0, 0x7f0fd81b
 
     .line 103
     .line 104
@@ -841,7 +841,7 @@
     const/4 v1, 0x0
 
     .line 106
-    invoke-static {v0, v1}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 107
     .line 108
@@ -849,7 +849,7 @@
     move-result-object v0
 
     .line 110
-    invoke-virtual {p2, v0}, Lml7;->e(Ljava/lang/CharSequence;)V
+    invoke-virtual {p2, v0}, Lkn7;->e(Ljava/lang/CharSequence;)V
 
     .line 111
     .line 112
@@ -858,7 +858,7 @@
 
     .line 114
     .line 115
-    invoke-static {p2}, Lap9;->e(I)Lap9;
+    invoke-static {p2}, Lfq9;->e(I)Lfq9;
 
     .line 116
     .line 117
@@ -866,7 +866,7 @@
     move-result-object p2
 
     .line 119
-    iget-object p2, p2, Lap9;->e:Lorg/telegram/tgnet/TL_smsjobs$TL_smsjobs_status;
+    iget-object p2, p2, Lfq9;->e:Lw5d;
 
     .line 120
     .line 121
@@ -874,11 +874,11 @@
 
     .line 122
     .line 123
-    iget v0, p2, Lorg/telegram/tgnet/TL_smsjobs$TL_smsjobs_status;->recent_sent:I
+    iget v0, p2, Lw5d;->recent_sent:I
 
     .line 124
     .line 125
-    iget p2, p2, Lorg/telegram/tgnet/TL_smsjobs$TL_smsjobs_status;->recent_remains:I
+    iget p2, p2, Lw5d;->recent_remains:I
 
     .line 126
     .line 127
@@ -897,7 +897,7 @@
 
     .line 132
     :goto_0
-    iget-object v2, p0, Lorg/telegram/messenger/SMSJobsNotification;->c:Lml7;
+    iget-object v2, p0, Lorg/telegram/messenger/SMSJobsNotification;->c:Lkn7;
 
     .line 133
     .line 134
@@ -932,12 +932,12 @@
 
     .line 148
     .line 149
-    const p1, 0x7f0fd8ae
+    const p1, 0x7f0fd81c
 
     .line 150
     .line 151
     .line 152
-    invoke-static {v1, v1, p1, v6}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v1, v1, p1, v6}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 153
     .line 154
@@ -945,26 +945,26 @@
     move-result-object p1
 
     .line 156
-    invoke-virtual {v2, p1}, Lml7;->d(Ljava/lang/String;)V
+    invoke-virtual {v2, p1}, Lkn7;->d(Ljava/lang/String;)V
 
     .line 157
     .line 158
     .line 159
-    iget-object p1, p0, Lorg/telegram/messenger/SMSJobsNotification;->c:Lml7;
+    iget-object p1, p0, Lorg/telegram/messenger/SMSJobsNotification;->c:Lkn7;
 
     .line 160
     .line 161
-    invoke-virtual {p1, p2, v0, p3}, Lml7;->h(IIZ)V
+    invoke-virtual {p1, p2, v0, p3}, Lkn7;->h(IIZ)V
 
     .line 162
     .line 163
     .line 164
     :try_start_0
-    iget-object p1, p0, Lorg/telegram/messenger/SMSJobsNotification;->c:Lml7;
+    iget-object p1, p0, Lorg/telegram/messenger/SMSJobsNotification;->c:Lkn7;
 
     .line 165
     .line 166
-    invoke-virtual {p1}, Lml7;->b()Landroid/app/Notification;
+    invoke-virtual {p1}, Lkn7;->b()Landroid/app/Notification;
 
     .line 167
     .line 168
@@ -990,26 +990,26 @@
     move-exception p1
 
     .line 177
-    invoke-static {p1}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p1}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 178
     .line 179
     .line 180
     :goto_1
-    new-instance p1, Li19;
+    new-instance p1, Lsh9;
 
     .line 181
     .line 182
-    const/16 p2, 0x1d
+    const/16 p2, 0xf
 
     .line 183
     .line 184
-    invoke-direct {p1, p0, p2}, Li19;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {p1, p0, p2}, Lsh9;-><init>(Ljava/lang/Object;B)V
 
     .line 185
     .line 186
     .line 187
-    invoke-static {p1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p1}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 188
     .line 189
@@ -1047,7 +1047,7 @@
     move-result-object p1
 
     .line 15
-    invoke-static {p1}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->b(Ljava/lang/String;)V
 
     .line 16
     .line 17

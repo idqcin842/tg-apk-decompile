@@ -1,36 +1,32 @@
 package p000;
 
-import org.telegram.messenger.voip.ConferenceCall;
+import java.util.concurrent.ThreadFactory;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class bp2 implements Runnable {
+public final /* synthetic */ class bp2 implements ThreadFactory {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f6357a;
+    public final /* synthetic */ byte f5898a;
 
     /* renamed from: b */
-    public final /* synthetic */ ConferenceCall f6358b;
+    public final /* synthetic */ String f5899b;
 
-    public /* synthetic */ bp2(ConferenceCall conferenceCall, byte b) {
-        this.f6357a = b;
-        this.f6358b = conferenceCall;
+    public /* synthetic */ bp2(String str, byte b) {
+        this.f5898a = b;
+        this.f5899b = str;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f6357a;
-        ConferenceCall conferenceCall = this.f6358b;
+    @Override // java.util.concurrent.ThreadFactory
+    public final Thread newThread(Runnable runnable) {
+        byte b = this.f5898a;
+        String str = this.f5899b;
         switch (b) {
             case 0:
-                conferenceCall.lambda$checkParticipants$1();
-                break;
-            case 1:
-                conferenceCall.lambda$checkEmojiHash$0();
-                break;
-            default:
-                conferenceCall.poll();
+                Thread thread = new Thread(runnable, str);
+                thread.setPriority(10);
                 break;
         }
+        return new Thread(runnable, str);
     }
 }

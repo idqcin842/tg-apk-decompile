@@ -1,67 +1,96 @@
 package p000;
 
-import android.util.SparseIntArray;
-import java.util.ArrayList;
-import org.telegram.messenger.AbstractApplicationC1159a;
+import android.content.SharedPreferences;
+import java.io.File;
+import java.util.concurrent.CountDownLatch;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.TimeUnit;
+import org.telegram.messenger.voip.OpusDred;
+import org.telegram.p006ui.Dictation.DictationAsr;
+import org.telegram.p006ui.Dictation.DictationLid;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class jk3 {
-
-    /* renamed from: j */
-    public static ArrayList f34402j;
-
-    /* renamed from: k */
-    public static jk3 f34403k;
-
-    /* renamed from: l */
-    public static final ArrayList f34404l = new ArrayList();
-
-    /* renamed from: m */
-    public static final RunnableC0334fw f34405m = new RunnableC0334fw(6);
+public final /* synthetic */ class jk3 implements Runnable {
 
     /* renamed from: a */
-    public ArrayList f34406a;
+    public final /* synthetic */ byte f34377a;
 
     /* renamed from: b */
-    public SparseIntArray f34407b;
+    public final /* synthetic */ File f34378b;
 
-    /* renamed from: c */
-    public ArrayList f34408c;
+    public /* synthetic */ jk3(File file, byte b) {
+        this.f34377a = b;
+        this.f34378b = file;
+    }
 
-    /* renamed from: d */
-    public int f34409d;
-
-    /* renamed from: e */
-    public int f34410e;
-
-    /* renamed from: f */
-    public int f34411f;
-
-    /* renamed from: g */
-    public int f34412g;
-
-    /* renamed from: h */
-    public boolean f34413h;
-
-    /* renamed from: i */
-    public RunnableC1040m1 f34414i;
-
-    /* renamed from: a */
-    public static void m13386a(Runnable runnable) {
-        if (Thread.currentThread() != AbstractApplicationC1159a.f50190d.getLooper().getThread()) {
-            boolean z = cy0.f10488a;
-            return;
+    @Override // java.lang.Runnable
+    public final void run() {
+        int m27051c;
+        byte b = this.f34377a;
+        File file = this.f34378b;
+        switch (b) {
+            case 0:
+                ExecutorService executorService = DictationLid.f54434a;
+                SharedPreferences m25522g1 = ra7.m25522g1();
+                boolean z = true;
+                long[] jArr = {0};
+                try {
+                    CountDownLatch m27053e = sk3.m27053e();
+                    if (m27053e != null) {
+                        try {
+                            m27053e.await(20000L, TimeUnit.MILLISECONDS);
+                        } catch (InterruptedException unused) {
+                        }
+                    }
+                    phc m27054f = sk3.m27054f(sk3.m27049a(), "tinylid");
+                    if (m27054f == null && !file.exists()) {
+                        u94.m28727b("Dictation: tinylid: not on the server");
+                    }
+                    if (sk3.m27057i(m27054f, file)) {
+                        u94.m28727b("Dictation: tinylid: a newer model on the server, updating");
+                    }
+                    m27051c = sk3.m27051c(m27054f, file, true, new rj2(jArr, (byte) 26));
+                    if (m27051c >= 0) {
+                        m25522g1.edit().putLong("tinylid_checked", System.currentTimeMillis()).apply();
+                    }
+                } catch (Throwable th) {
+                    th = th;
+                    z = false;
+                }
+                if (m27051c > 0) {
+                    DictationLid.f54438e = true;
+                    DictationLid.f54440g = true;
+                    try {
+                        DictationLid.f54434a.execute(new jk3(file, (byte) 2));
+                    } catch (Throwable th2) {
+                        th = th2;
+                        try {
+                            u94.m28730e("Dictation: tinylid: download failed", th);
+                            break;
+                        } finally {
+                            if (!z) {
+                                DictationLid.f54441h = false;
+                            }
+                            DictationLid.f54439f = false;
+                            DictationLid.m20465h();
+                            DictationAsr.m20419g0("tinylid.bin");
+                        }
+                    }
+                    return;
+                }
+                return;
+            case 1:
+                DictationLid.m20464g(file);
+                return;
+            case 2:
+                DictationLid.m20464g(file);
+                DictationLid.f54441h = false;
+                DictationLid.m20465h();
+                return;
+            default:
+                OpusDred.lambda$loadDocument$10(file);
+                return;
         }
-        if (f34402j == null) {
-            ArrayList arrayList = f34404l;
-            if (arrayList.isEmpty()) {
-                f34402j = new ArrayList(100);
-            } else {
-                f34402j = (ArrayList) xf4.m30581l(1, arrayList);
-            }
-            AbstractC1097nl.m16739e3(f34405m);
-        }
-        f34402j.add(runnable);
     }
 }

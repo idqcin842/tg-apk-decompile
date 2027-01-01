@@ -1,56 +1,57 @@
 package p000;
 
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.p006ui.ProfileActivity;
-import org.telegram.tgnet.TLRPC;
+import android.os.Handler;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class sn8 implements xa2 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class sn8 implements x16 {
+
+    /* renamed from: r */
+    public static final sn8 f70050r = new sn8();
 
     /* renamed from: a */
-    public final /* synthetic */ TLRPC.Chat f67173a;
+    public int f70051a;
 
     /* renamed from: b */
-    public final /* synthetic */ ab2 f67174b;
+    public int f70052b;
+
+    /* renamed from: e */
+    public Handler f70055e;
 
     /* renamed from: c */
-    public final /* synthetic */ ProfileActivity f67175c;
+    public boolean f70053c = true;
 
-    public sn8(ProfileActivity profileActivity, TLRPC.Chat chat, ab2 ab2Var) {
-        this.f67175c = profileActivity;
-        this.f67173a = chat;
-        this.f67174b = ab2Var;
-    }
+    /* renamed from: d */
+    public boolean f70054d = true;
 
-    @Override // p000.xa2
+    /* renamed from: f */
+    public final z16 f70056f = new z16(this);
+
+    /* renamed from: h */
+    public final db8 f70057h = new db8(this, 22);
+
+    /* renamed from: n */
+    public final tg7 f70058n = new tg7(this);
+
     /* renamed from: a */
-    public final void mo11021a(TLRPC.User user) {
-        ProfileActivity profileActivity = this.f67175c;
-        profileActivity.f53636M.m19242m(-profileActivity.f53795f1, user, profileActivity.f53583F2.megagroup ? 10 : 9);
-    }
-
-    @Override // p000.xa2
-    /* renamed from: b */
-    public final void mo11022b(int i, TLRPC.TL_chatAdminRights tL_chatAdminRights, TLRPC.TL_chatBannedRights tL_chatBannedRights, String str) {
-        TLRPC.Chat chat;
-        ProfileActivity profileActivity = this.f67175c;
-        profileActivity.removeSelfFromStack();
-        TLRPC.User m5272X1 = profileActivity.getMessagesController().m5272X1(Long.valueOf(profileActivity.f53786e1));
-        if (m5272X1 == null || (chat = this.f67173a) == null || profileActivity.f53786e1 == 0) {
-            return;
-        }
-        ab2 ab2Var = this.f67174b;
-        if (!ab2Var.f940R || ab2Var.getParentLayout() == null) {
-            return;
-        }
-        for (AbstractC1227e abstractC1227e : ab2Var.getParentLayout().getFragmentStack()) {
-            if (abstractC1227e instanceof xc1) {
-                xc1 xc1Var = (xc1) abstractC1227e;
-                xc1Var.m30415Z0();
-                AbstractC1097nl.m16739e3(new l48(xc1Var, m5272X1, chat, (byte) 12));
-                return;
+    public final void m27234a() {
+        int i = this.f70052b + 1;
+        this.f70052b = i;
+        if (i == 1) {
+            if (this.f70053c) {
+                this.f70056f.m33388e(n16.ON_RESUME);
+                this.f70053c = false;
+            } else {
+                Handler handler = this.f70055e;
+                handler.getClass();
+                handler.removeCallbacks(this.f70057h);
             }
         }
+    }
+
+    @Override // p000.x16
+    /* renamed from: m */
+    public final z16 mo2566m() {
+        return this.f70056f;
     }
 }

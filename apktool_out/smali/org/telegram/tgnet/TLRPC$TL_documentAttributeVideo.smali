@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_documentAttributeVideo;
 .super Lorg/telegram/tgnet/TLRPC$DocumentAttribute;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -15,7 +15,11 @@
 
 
 # static fields
-.field public static final constructor:I = 0x43c57c48
+.field public static final constructor:I = 0x34b22519
+
+
+# instance fields
+.field public display_metadata:Lzpc;
 
 
 # direct methods
@@ -34,7 +38,7 @@
 
 # virtual methods
 .method public readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
-    .locals 2
+    .locals 3
 
     .line 1
     invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
@@ -229,22 +233,97 @@
     .line 93
     .line 94
     .line 95
-    move-result-object p1
+    move-result-object v0
 
     .line 96
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->video_codec:Ljava/lang/String;
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->video_codec:Ljava/lang/String;
 
     .line 97
     .line 98
     :cond_2
+    iget v0, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->flags:I
+
+    .line 99
+    .line 100
+    const/16 v1, 0x40
+
+    .line 101
+    .line 102
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 103
+    .line 104
+    .line 105
+    move-result v0
+
+    .line 106
+    if-eqz v0, :cond_4
+
+    .line 107
+    .line 108
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 109
+    .line 110
+    .line 111
+    move-result v0
+
+    .line 112
+    const v1, -0x2bd1f715
+
+    .line 113
+    .line 114
+    .line 115
+    if-eq v1, v0, :cond_3
+
+    .line 116
+    .line 117
+    const/4 v1, 0x0
+
+    .line 118
+    goto :goto_0
+
+    .line 119
+    :cond_3
+    new-instance v1, Lzpc;
+
+    .line 120
+    .line 121
+    invoke-direct {v1}, Lzpc;-><init>()V
+
+    .line 122
+    .line 123
+    .line 124
+    :goto_0
+    const-string v2, "videoMessageDisplayMetadata"
+
+    .line 125
+    .line 126
+    invoke-static {v2, v1, p1, v0, p2}, Lorg/telegram/tgnet/TLObject;->TLdeserialize(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+
+    .line 127
+    .line 128
+    .line 129
+    move-result-object p1
+
+    .line 130
+    check-cast p1, Lzpc;
+
+    .line 131
+    .line 132
+    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$TL_documentAttributeVideo;->display_metadata:Lzpc;
+
+    .line 133
+    .line 134
+    :cond_4
     return-void
 .end method
 
 .method public serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
-    .locals 3
+    .locals 4
 
     .line 1
-    const v0, 0x43c57c48
+    const v0, 0x34b22519
 
     .line 2
     .line 3
@@ -258,14 +337,14 @@
 
     .line 8
     .line 9
-    const/4 v1, 0x1
+    iget-boolean v1, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->round_message:Z
 
     .line 10
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->round_message:Z
-
     .line 11
+    const/4 v2, 0x1
+
     .line 12
-    invoke-static {v0, v1, v2}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+    invoke-static {v0, v2, v1}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
 
     .line 13
     .line 14
@@ -280,11 +359,11 @@
     const/4 v1, 0x2
 
     .line 19
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->supports_streaming:Z
+    iget-boolean v3, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->supports_streaming:Z
 
     .line 20
     .line 21
-    invoke-static {v0, v1, v2}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+    invoke-static {v0, v1, v3}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
 
     .line 22
     .line 23
@@ -300,11 +379,11 @@
 
     .line 28
     .line 29
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->nosound:Z
+    iget-boolean v3, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->nosound:Z
 
     .line 30
     .line 31
-    invoke-static {v0, v1, v2}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+    invoke-static {v0, v1, v3}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
 
     .line 32
     .line 33
@@ -316,126 +395,180 @@
 
     .line 36
     .line 37
-    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+    iget-object v1, p0, Lorg/telegram/tgnet/TLRPC$TL_documentAttributeVideo;->display_metadata:Lzpc;
 
     .line 38
     .line 39
-    .line 40
-    iget-wide v0, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->duration:D
+    if-nez v1, :cond_0
 
+    .line 40
     .line 41
+    const/4 v2, 0x0
+
     .line 42
-    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeDouble(D)V
+    :cond_0
+    const/16 v1, 0x40
 
     .line 43
     .line 44
-    .line 45
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->w:I
+    invoke-static {v0, v1, v2}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
 
+    .line 45
     .line 46
     .line 47
-    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+    move-result v0
 
     .line 48
+    iput v0, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->flags:I
+
     .line 49
     .line 50
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->h:I
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
     .line 51
     .line 52
-    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
-
     .line 53
+    iget-wide v2, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->duration:D
+
     .line 54
     .line 55
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->flags:I
+    invoke-interface {p1, v2, v3}, Lorg/telegram/tgnet/OutputSerializedData;->writeDouble(D)V
 
     .line 56
     .line 57
-    const/4 v1, 0x4
-
     .line 58
-    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+    iget v0, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->w:I
 
     .line 59
     .line 60
-    .line 61
-    move-result v0
-
-    .line 62
-    if-eqz v0, :cond_0
-
-    .line 63
-    .line 64
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->preload_prefix_size:I
-
-    .line 65
-    .line 66
     invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
+    .line 61
+    .line 62
+    .line 63
+    iget v0, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->h:I
+
+    .line 64
+    .line 65
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 66
     .line 67
     .line 68
-    .line 69
-    :cond_0
     iget v0, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->flags:I
 
+    .line 69
     .line 70
+    const/4 v2, 0x4
+
     .line 71
-    const/16 v1, 0x10
+    invoke-static {v0, v2}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 72
     .line 73
-    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
-
     .line 74
-    .line 75
-    .line 76
     move-result v0
 
-    .line 77
+    .line 75
     if-eqz v0, :cond_1
+
+    .line 76
+    .line 77
+    iget v0, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->preload_prefix_size:I
 
     .line 78
     .line 79
-    iget-wide v0, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->video_start_ts:D
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
     .line 80
     .line 81
-    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeDouble(D)V
-
     .line 82
-    .line 83
-    .line 84
     :cond_1
     iget v0, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->flags:I
 
+    .line 83
+    .line 84
+    const/16 v2, 0x10
+
     .line 85
     .line 86
-    const/16 v1, 0x20
+    invoke-static {v0, v2}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 87
     .line 88
-    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
-
     .line 89
-    .line 90
-    .line 91
     move-result v0
 
-    .line 92
+    .line 90
     if-eqz v0, :cond_2
+
+    .line 91
+    .line 92
+    iget-wide v2, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->video_start_ts:D
 
     .line 93
     .line 94
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->video_codec:Ljava/lang/String;
+    invoke-interface {p1, v2, v3}, Lorg/telegram/tgnet/OutputSerializedData;->writeDouble(D)V
 
     .line 95
     .line 96
-    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
-
     .line 97
+    :cond_2
+    iget v0, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->flags:I
+
     .line 98
     .line 99
-    :cond_2
+    const/16 v2, 0x20
+
+    .line 100
+    .line 101
+    invoke-static {v0, v2}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 102
+    .line 103
+    .line 104
+    move-result v0
+
+    .line 105
+    if-eqz v0, :cond_3
+
+    .line 106
+    .line 107
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->video_codec:Ljava/lang/String;
+
+    .line 108
+    .line 109
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
+
+    .line 110
+    .line 111
+    .line 112
+    :cond_3
+    iget v0, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->flags:I
+
+    .line 113
+    .line 114
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 115
+    .line 116
+    .line 117
+    move-result v0
+
+    .line 118
+    if-eqz v0, :cond_4
+
+    .line 119
+    .line 120
+    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_documentAttributeVideo;->display_metadata:Lzpc;
+
+    .line 121
+    .line 122
+    invoke-virtual {p0, p1}, Lzpc;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 123
+    .line 124
+    .line 125
+    :cond_4
     return-void
 .end method

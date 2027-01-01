@@ -4,46 +4,46 @@ import androidx.media3.decoder.SimpleDecoderOutputBuffer;
 import java.nio.ByteBuffer;
 import java.nio.ByteOrder;
 import java.util.List;
-import p000.g53;
-import p000.i53;
-import p000.iia;
-import p000.k53;
-import p000.m8c;
-import p000.rv7;
-import p000.uj4;
-import p000.yqe;
-import p000.zk7;
+import p000.fhh;
+import p000.jwe;
+import p000.l53;
+import p000.n53;
+import p000.nl4;
+import p000.p53;
+import p000.xia;
+import p000.xm7;
+import p000.zx7;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class FfmpegAudioDecoder extends iia {
+public final class FfmpegAudioDecoder extends xia {
 
     /* renamed from: z */
-    public static final byte[] f2892z = {102, 76, 97, 67};
+    public static final byte[] f2568z = {102, 76, 97, 67};
 
     /* renamed from: r */
-    public final String f2893r;
+    public final String f2569r;
 
     /* renamed from: s */
-    public final byte[] f2894s;
+    public final byte[] f2570s;
 
     /* renamed from: t */
-    public final byte f2895t;
+    public final byte f2571t;
 
     /* renamed from: u */
-    public int f2896u;
+    public int f2572u;
 
     /* renamed from: v */
-    public long f2897v;
+    public long f2573v;
 
     /* renamed from: w */
-    public boolean f2898w;
+    public boolean f2574w;
 
     /* renamed from: x */
-    public volatile int f2899x;
+    public volatile int f2575x;
 
     /* renamed from: y */
-    public volatile int f2900y;
+    public volatile int f2576y;
 
     /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
     /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
@@ -54,18 +54,18 @@ public final class FfmpegAudioDecoder extends iia {
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
-    public FfmpegAudioDecoder(int i, uj4 uj4Var, boolean z) {
-        super(new i53[16], new SimpleDecoderOutputBuffer[16]);
+    public FfmpegAudioDecoder(int i, nl4 nl4Var, boolean z) {
+        super(new n53[16], new SimpleDecoderOutputBuffer[16]);
         byte[] bArr;
         int i2;
         byte[] bArr2;
-        String str = FfmpegLibrary.f2934a;
-        uj4Var.f73457t.getClass();
-        String str2 = uj4Var.f73457t;
-        String m1508a = FfmpegLibrary.m1508a(str2);
-        m1508a.getClass();
-        this.f2893r = m1508a;
-        List list = uj4Var.f73460w;
+        String str = FfmpegLibrary.f2610a;
+        nl4Var.f47420t.getClass();
+        String str2 = nl4Var.f47420t;
+        String m1244a = FfmpegLibrary.m1244a(str2);
+        m1244a.getClass();
+        this.f2569r = m1244a;
+        List list = nl4Var.f47423w;
         char c = 65535;
         switch (str2.hashCode()) {
             case -1003765268:
@@ -106,12 +106,12 @@ public final class FfmpegAudioDecoder extends iia {
                 byte[] bArr5 = (byte[]) list.get(1);
                 byte[] bArr6 = new byte[bArr4.length + bArr5.length + 6];
                 bArr6[0] = (byte) (bArr4.length >> 8);
-                bArr6[1] = (byte) (bArr4.length & zk7.f90703d4);
+                bArr6[1] = (byte) (bArr4.length & xm7.f86684d4);
                 System.arraycopy(bArr4, 0, bArr6, 2, bArr4.length);
                 bArr6[bArr4.length + 2] = 0;
                 bArr6[bArr4.length + 3] = 0;
                 bArr6[bArr4.length + 4] = (byte) (bArr5.length >> 8);
-                bArr6[bArr4.length + 5] = (byte) (bArr5.length & zk7.f90703d4);
+                bArr6[bArr4.length + 5] = (byte) (bArr5.length & xm7.f86684d4);
                 System.arraycopy(bArr5, 0, bArr6, bArr4.length + 6, bArr5.length);
                 bArr = bArr6;
                 break;
@@ -136,7 +136,7 @@ public final class FfmpegAudioDecoder extends iia {
                     byte[] bArr8 = (byte[]) list.get(i3);
                     if (bArr8.length >= 4) {
                         for (int i4 = 0; i4 < 4; i4++) {
-                            if (bArr8[i4] == f2892z[i4]) {
+                            if (bArr8[i4] == f2568z[i4]) {
                             }
                         }
                         i2 = 4;
@@ -172,15 +172,15 @@ public final class FfmpegAudioDecoder extends iia {
                 bArr = bArr3;
                 break;
         }
-        this.f2894s = bArr;
-        this.f2895t = z ? (byte) 4 : (byte) 2;
-        this.f2896u = z ? 131070 : 65535;
-        long ffmpegInitialize = ffmpegInitialize(this.f2893r, bArr, z, uj4Var.f73428P, uj4Var.f73426N);
-        this.f2897v = ffmpegInitialize;
+        this.f2570s = bArr;
+        this.f2571t = z ? (byte) 4 : (byte) 2;
+        this.f2572u = z ? 131070 : 65535;
+        long ffmpegInitialize = ffmpegInitialize(this.f2569r, bArr, z, nl4Var.f47391P, nl4Var.f47389N);
+        this.f2573v = ffmpegInitialize;
         if (ffmpegInitialize == 0) {
             throw new FfmpegDecoderException("Initialization failed.");
         }
-        m11771q(i);
+        m32025q(i);
     }
 
     private native int ffmpegDecode(long j, ByteBuffer byteBuffer, int i, SimpleDecoderOutputBuffer simpleDecoderOutputBuffer, ByteBuffer byteBuffer2, int i2);
@@ -196,61 +196,61 @@ public final class FfmpegAudioDecoder extends iia {
     private native long ffmpegReset(long j, byte[] bArr);
 
     private ByteBuffer growOutputBuffer(SimpleDecoderOutputBuffer simpleDecoderOutputBuffer, int i) {
-        this.f2896u = i;
-        ByteBuffer byteBuffer = simpleDecoderOutputBuffer.f2844b;
+        this.f2572u = i;
+        ByteBuffer byteBuffer = simpleDecoderOutputBuffer.f2520b;
         byteBuffer.getClass();
-        yqe.m31864f(i >= byteBuffer.limit());
+        fhh.m7046f(i >= byteBuffer.limit());
         ByteBuffer order = ByteBuffer.allocateDirect(i).order(ByteOrder.nativeOrder());
         int position = byteBuffer.position();
         byteBuffer.position(0);
         order.put(byteBuffer);
         order.position(position);
         order.limit(i);
-        simpleDecoderOutputBuffer.f2844b = order;
+        simpleDecoderOutputBuffer.f2520b = order;
         return order;
     }
 
-    @Override // p000.iia
+    @Override // p000.xia
     /* renamed from: f */
-    public final i53 mo1462f() {
-        return new i53(2, FfmpegLibrary.m1509b());
+    public final n53 mo1198f() {
+        return new n53(2, FfmpegLibrary.m1245b());
     }
 
-    @Override // p000.d53
+    @Override // p000.i53
     public final String getName() {
-        return "ffmpeg" + FfmpegLibrary.m1510c() + "-" + this.f2893r;
+        return "ffmpeg" + FfmpegLibrary.m1246c() + "-" + this.f2569r;
     }
 
-    @Override // p000.iia
+    @Override // p000.xia
     /* renamed from: h */
-    public final g53 mo1464h(Throwable th) {
+    public final l53 mo1200h(Throwable th) {
         return new FfmpegDecoderException("Unexpected decode error", th);
     }
 
-    @Override // p000.iia
+    @Override // p000.xia
     /* renamed from: i */
-    public final g53 mo1465i(i53 i53Var, k53 k53Var, boolean z) {
-        SimpleDecoderOutputBuffer simpleDecoderOutputBuffer = (SimpleDecoderOutputBuffer) k53Var;
+    public final l53 mo1201i(n53 n53Var, p53 p53Var, boolean z) {
+        SimpleDecoderOutputBuffer simpleDecoderOutputBuffer = (SimpleDecoderOutputBuffer) p53Var;
         if (z) {
-            long ffmpegReset = ffmpegReset(this.f2897v, this.f2894s);
-            this.f2897v = ffmpegReset;
+            long ffmpegReset = ffmpegReset(this.f2573v, this.f2570s);
+            this.f2573v = ffmpegReset;
             if (ffmpegReset == 0) {
                 return new FfmpegDecoderException("Error resetting (see logcat).");
             }
         }
-        ByteBuffer byteBuffer = i53Var.f29029c;
-        String str = m8c.f41573a;
+        ByteBuffer byteBuffer = n53Var.f45847c;
+        String str = jwe.f35409a;
         int limit = byteBuffer.limit();
-        long j = i53Var.f29031e;
-        int i = this.f2896u;
+        long j = n53Var.f45849e;
+        int i = this.f2572u;
         simpleDecoderOutputBuffer.timeUs = j;
-        ByteBuffer byteBuffer2 = simpleDecoderOutputBuffer.f2844b;
+        ByteBuffer byteBuffer2 = simpleDecoderOutputBuffer.f2520b;
         if (byteBuffer2 == null || byteBuffer2.capacity() < i) {
-            simpleDecoderOutputBuffer.f2844b = ByteBuffer.allocateDirect(i).order(ByteOrder.nativeOrder());
+            simpleDecoderOutputBuffer.f2520b = ByteBuffer.allocateDirect(i).order(ByteOrder.nativeOrder());
         }
-        simpleDecoderOutputBuffer.f2844b.position(0);
-        simpleDecoderOutputBuffer.f2844b.limit(i);
-        int ffmpegDecode = ffmpegDecode(this.f2897v, byteBuffer, limit, simpleDecoderOutputBuffer, simpleDecoderOutputBuffer.f2844b, this.f2896u);
+        simpleDecoderOutputBuffer.f2520b.position(0);
+        simpleDecoderOutputBuffer.f2520b.limit(i);
+        int ffmpegDecode = ffmpegDecode(this.f2573v, byteBuffer, limit, simpleDecoderOutputBuffer, simpleDecoderOutputBuffer.f2520b, this.f2572u);
         if (ffmpegDecode == -2) {
             return new FfmpegDecoderException("Error decoding (see logcat).");
         }
@@ -262,28 +262,28 @@ public final class FfmpegAudioDecoder extends iia {
             simpleDecoderOutputBuffer.shouldBeSkipped = true;
             return null;
         }
-        if (!this.f2898w) {
-            this.f2899x = ffmpegGetChannelCount(this.f2897v);
-            this.f2900y = ffmpegGetSampleRate(this.f2897v);
-            if (this.f2900y == 0 && "alac".equals(this.f2893r)) {
-                this.f2894s.getClass();
-                rv7 rv7Var = new rv7(this.f2894s);
-                rv7Var.m23912N(this.f2894s.length - 4);
-                this.f2900y = rv7Var.m23903E();
+        if (!this.f2574w) {
+            this.f2575x = ffmpegGetChannelCount(this.f2573v);
+            this.f2576y = ffmpegGetSampleRate(this.f2573v);
+            if (this.f2576y == 0 && "alac".equals(this.f2569r)) {
+                this.f2570s.getClass();
+                zx7 zx7Var = new zx7(this.f2570s);
+                zx7Var.m34372N(this.f2570s.length - 4);
+                this.f2576y = zx7Var.m34363E();
             }
-            this.f2898w = true;
+            this.f2574w = true;
         }
-        ByteBuffer byteBuffer3 = simpleDecoderOutputBuffer.f2844b;
+        ByteBuffer byteBuffer3 = simpleDecoderOutputBuffer.f2520b;
         byteBuffer3.getClass();
         byteBuffer3.position(0);
         byteBuffer3.limit(ffmpegDecode);
         return null;
     }
 
-    @Override // p000.iia, p000.d53
+    @Override // p000.xia, p000.i53
     public final void release() {
         super.release();
-        ffmpegRelease(this.f2897v);
-        this.f2897v = 0L;
+        ffmpegRelease(this.f2573v);
+        this.f2573v = 0L;
     }
 }

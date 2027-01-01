@@ -1,42 +1,72 @@
 package p000;
 
-import android.content.Context;
-import android.view.View;
+import org.telegram.tgnet.ConnectionsManager;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class yy1 extends f4c {
-    static {
-        f4c.m7194h(new yy1());
-    }
+public final /* synthetic */ class yy1 implements Runnable {
 
-    /* renamed from: i */
-    public static g4c m31966i(CharSequence charSequence, String str) {
-        g4c m8327L = g4c.m8327L(yy1.class);
-        m8327L.f20502m = str;
-        m8327L.f20503n = charSequence;
-        return m8327L;
-    }
+    /* renamed from: a */
+    public final /* synthetic */ byte f91508a;
 
-    @Override // p000.f4c
     /* renamed from: b */
-    public final void mo477b(View view, g4c g4cVar, boolean z, p5c p5cVar, u5c u5cVar) {
-        zy1 zy1Var = (zy1) view;
-        CharSequence charSequence = g4cVar.f20502m;
-        CharSequence charSequence2 = g4cVar.f20503n;
-        zy1Var.f91737b.setText(charSequence);
-        zy1Var.f91738c.setText(charSequence2);
+    public final /* synthetic */ hz1 f91509b;
+
+    public /* synthetic */ yy1(hz1 hz1Var, byte b) {
+        this.f91508a = b;
+        this.f91509b = hz1Var;
     }
 
-    @Override // p000.f4c
-    /* renamed from: d */
-    public final View mo479d(Context context, h49 h49Var, int i, ckb ckbVar) {
-        return new zy1(context, ckbVar);
-    }
-
-    @Override // p000.f4c
-    /* renamed from: f */
-    public final boolean mo1070f() {
-        return false;
+    @Override // java.lang.Runnable
+    public final void run() {
+        mjb m25642P0;
+        u6c u6cVar;
+        byte b = this.f91508a;
+        hz1 hz1Var = this.f91509b;
+        switch (b) {
+            case 0:
+                hz1Var.f28562M.m6434O();
+                break;
+            case 1:
+                hz1Var.m11283d0();
+                break;
+            case 2:
+                if (!hz1Var.f28582j0) {
+                    wpd wpdVar = new wpd();
+                    wpdVar.bot = ra7.m25539w1(hz1Var.f28569T).m25815s1(hz1Var.f28564O);
+                    wpdVar.peer = ra7.m25539w1(hz1Var.f28569T).m25785n1(hz1Var.f28565P);
+                    wpdVar.query_id = hz1Var.f28566Q;
+                    wpdVar.silent = false;
+                    if (hz1Var.f28567R != 0) {
+                        h6a.m10107B(hz1Var.f28569T);
+                        int i = hz1Var.f28567R;
+                        mvb mvbVar = new mvb();
+                        mvbVar.reply_to_msg_id = i;
+                        wpdVar.reply_to = mvbVar;
+                        if (hz1Var.f28568S != 0) {
+                            mvbVar.monoforum_peer_id = ra7.m25539w1(hz1Var.f28569T).m25785n1(hz1Var.f28568S);
+                            wpdVar.reply_to.flags |= 32;
+                        }
+                    } else if (hz1Var.f28568S != 0) {
+                        svb svbVar = new svb();
+                        wpdVar.reply_to = svbVar;
+                        svbVar.monoforum_peer_id = ra7.m25539w1(hz1Var.f28569T).m25785n1(hz1Var.f28568S);
+                    }
+                    if (hz1Var.f28565P < 0 && (m25642P0 = ra7.m25539w1(hz1Var.f28569T).m25642P0(-hz1Var.f28565P)) != null && (u6cVar = m25642P0.default_send_as) != null) {
+                        wpdVar.send_as = ra7.m25539w1(hz1Var.f28569T).m25797p1(u6cVar);
+                    }
+                    ConnectionsManager.getInstance(hz1Var.f28569T).sendRequest(wpdVar, new C0093bg(hz1Var, (byte) 12));
+                    break;
+                }
+                break;
+            case 3:
+                hz1Var.f6810d.m18171q1(hz1Var, 0);
+                hz1Var.f28562M.m6453l(false, false);
+                System.currentTimeMillis();
+                break;
+            default:
+                hz1Var.f28562M.m6453l(true, false);
+                break;
+        }
     }
 }

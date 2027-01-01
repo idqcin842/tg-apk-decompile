@@ -1,56 +1,72 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class ce7 implements zb7 {
+public final class ce7 {
 
     /* renamed from: a */
-    public final float f8193a;
+    public final ke7 f8233a;
 
     /* renamed from: b */
-    public final float f8194b;
+    public final int f8234b;
 
-    public ce7(float f, float f2) {
-        yqe.m31863e("Invalid latitude or longitude", f >= -90.0f && f <= 90.0f && f2 >= -180.0f && f2 <= 180.0f);
-        this.f8193a = f;
-        this.f8194b = f2;
-    }
-
-    @Override // p000.zb7
-    /* renamed from: a */
-    public final uj4 mo1141a() {
-        return null;
-    }
-
-    @Override // p000.zb7
     /* renamed from: c */
-    public final byte[] mo1143c() {
-        return null;
+    public final int f8235c;
+
+    /* renamed from: d */
+    public final int f8236d;
+
+    /* renamed from: e */
+    public final /* synthetic */ iq2 f8237e;
+
+    public ce7(iq2 iq2Var, ke7 ke7Var, int i, int i2, int i3) {
+        this.f8237e = iq2Var;
+        this.f8233a = ke7Var;
+        this.f8234b = i;
+        this.f8235c = i2;
+        this.f8236d = i3;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    /* renamed from: a */
+    public final int m3409a() {
+        ke7 ke7Var = this.f8233a;
+        ke7 ke7Var2 = ke7.BYTE;
+        int i = this.f8236d;
+        if (ke7Var != ke7Var2) {
+            return i;
         }
-        if (obj != null && ce7.class == obj.getClass()) {
-            ce7 ce7Var = (ce7) obj;
-            if (this.f8193a == ce7Var.f8193a && this.f8194b == ce7Var.f8194b) {
-                return true;
-            }
-        }
-        return false;
-    }
-
-    public final int hashCode() {
-        return Float.valueOf(this.f8194b).hashCode() + ((Float.valueOf(this.f8193a).hashCode() + 527) * 31);
+        sf4 sf4Var = (sf4) this.f8237e.f31049d;
+        up3 up3Var = (up3) sf4Var.f69280d;
+        String str = (String) sf4Var.f69279c;
+        int i2 = this.f8234b;
+        return str.substring(i2, i + i2).getBytes(up3Var.f76135a[this.f8235c].charset()).length;
     }
 
     public final String toString() {
-        return "xyz: latitude=" + this.f8193a + ", longitude=" + this.f8194b;
-    }
-
-    @Override // p000.zb7
-    /* renamed from: b */
-    public final void mo1142b(ip6 ip6Var) {
+        StringBuilder sb = new StringBuilder();
+        ke7 ke7Var = this.f8233a;
+        sb.append(ke7Var);
+        sb.append('(');
+        sf4 sf4Var = (sf4) this.f8237e.f31049d;
+        if (ke7Var == ke7.ECI) {
+            up3 up3Var = (up3) sf4Var.f69280d;
+            sb.append(up3Var.f76135a[this.f8235c].charset().displayName());
+        } else {
+            String str = (String) sf4Var.f69279c;
+            int i = this.f8236d;
+            int i2 = this.f8234b;
+            String substring = str.substring(i2, i + i2);
+            StringBuilder sb2 = new StringBuilder();
+            for (int i3 = 0; i3 < substring.length(); i3++) {
+                if (substring.charAt(i3) < ' ' || substring.charAt(i3) > '~') {
+                    sb2.append('.');
+                } else {
+                    sb2.append(substring.charAt(i3));
+                }
+            }
+            sb.append(sb2.toString());
+        }
+        sb.append(')');
+        return sb.toString();
     }
 }

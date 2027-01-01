@@ -1,6 +1,6 @@
 .class public final synthetic Lh52;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Landroid/view/View$OnClickListener;
@@ -9,11 +9,11 @@
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Ln52;
+.field public final synthetic b:Lm52;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ln52;B)V
+.method public synthetic constructor <init>(Lm52;B)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lh52;->b:Ln52;
+    iput-object p1, p0, Lh52;->b:Lm52;
 
     .line 4
     .line 5
@@ -46,7 +46,7 @@
     const/4 v0, 0x0
 
     .line 4
-    iget-object p0, p0, Lh52;->b:Ln52;
+    iget-object p0, p0, Lh52;->b:Lm52;
 
     .line 5
     .line 6
@@ -55,7 +55,7 @@
     .line 7
     .line 8
     .line 9
-    invoke-virtual {p0, v0, v0}, Ln52;->e(ZZ)V
+    invoke-virtual {p0, v0, v0}, Lm52;->e(ZZ)V
 
     .line 10
     .line 11
@@ -64,7 +64,7 @@
 
     .line 13
     :pswitch_0
-    invoke-virtual {p0}, Ln52;->d()Z
+    invoke-virtual {p0}, Lm52;->d()Z
 
     .line 14
     .line 15
@@ -79,7 +79,7 @@
     const/4 p1, 0x1
 
     .line 20
-    invoke-virtual {p0, p1, v0}, Ln52;->e(ZZ)V
+    invoke-virtual {p0, p1, v0}, Lm52;->e(ZZ)V
 
     .line 21
     .line 22

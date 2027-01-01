@@ -1,10 +1,31 @@
 package p000;
 
-import java.util.List;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class ic4 implements Runnable {
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public interface ic4 {
     /* renamed from: a */
-    Object mo11629a(List list);
+    public final /* synthetic */ byte f29862a;
+
+    /* renamed from: b */
+    public final /* synthetic */ gd4 f29863b;
+
+    public /* synthetic */ ic4(gd4 gd4Var, byte b) {
+        this.f29862a = b;
+        this.f29863b = gd4Var;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f29862a;
+        gd4 gd4Var = this.f29863b;
+        switch (b) {
+            case 0:
+                gd4Var.m8341x0();
+                break;
+            default:
+                gd4Var.m8340w0();
+                break;
+        }
+    }
 }

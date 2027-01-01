@@ -1,60 +1,17 @@
 package p000;
 
-import android.os.Handler;
-import android.os.Looper;
-import java.util.concurrent.Executor;
-import java.util.concurrent.RejectedExecutionException;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class gg0 implements Executor {
+public final class gg0 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f22678a;
+    public final vn8 f22356a;
 
     /* renamed from: b */
-    public final Handler f22679b;
+    public final String f22357b;
 
-    public gg0(byte b) {
-        this.f22678a = b;
-        switch (b) {
-            case 1:
-                this.f22679b = new Handler(Looper.getMainLooper());
-                break;
-            default:
-                this.f22679b = new Handler(Looper.getMainLooper());
-                break;
-        }
-    }
-
-    @Override // java.util.concurrent.Executor
-    public final void execute(Runnable runnable) {
-        byte b = this.f22678a;
-        Handler handler = this.f22679b;
-        switch (b) {
-            case 0:
-                handler.post(runnable);
-                return;
-            case 1:
-                handler.post(runnable);
-                return;
-            case 2:
-                runnable.getClass();
-                if (handler.post(runnable)) {
-                    return;
-                }
-                throw new RejectedExecutionException(handler + " is shutting down");
-            default:
-                runnable.getClass();
-                if (handler.post(runnable)) {
-                    return;
-                }
-                throw new RejectedExecutionException(handler + " is shutting down");
-        }
-    }
-
-    public /* synthetic */ gg0(Handler handler, byte b) {
-        this.f22678a = b;
-        this.f22679b = handler;
+    public /* synthetic */ gg0(hv6 hv6Var) {
+        this.f22356a = (vn8) hv6Var.f28330b;
+        this.f22357b = (String) hv6Var.f28331c;
     }
 }

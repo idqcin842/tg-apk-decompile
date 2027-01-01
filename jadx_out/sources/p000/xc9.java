@@ -1,87 +1,93 @@
 package p000;
 
 import android.content.Context;
-import android.text.TextUtils;
-import android.view.View;
-import org.telegram.tgnet.TLRPC;
+import android.widget.FrameLayout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class xc9 extends f4c {
+public abstract class xc9 extends FrameLayout {
+
+    /* renamed from: a */
+    public si0 f85594a;
 
     /* renamed from: b */
-    public static final /* synthetic */ int f83443b = 0;
+    public final db1 f85595b;
 
-    static {
-        f4c.m7194h(new xc9());
-    }
+    /* renamed from: c */
+    public int f85596c;
 
-    @Override // p000.f4c
-    /* renamed from: b */
-    public final void mo477b(View view, g4c g4cVar, boolean z, p5c p5cVar, u5c u5cVar) {
-        w07 w07Var;
-        qw6 qw6Var;
-        yc9 yc9Var = (yc9) view;
-        sh0 sh0Var = (sh0) g4cVar.f20489H;
-        jf9 jf9Var = (jf9) g4cVar.f20490I;
-        yc9Var.f5318a = sh0Var;
-        yc9Var.f86734T = jf9Var;
-        yc9Var.f86728N = s76.f65639a0;
-        yc9Var.m2610c(sh0Var);
-        yc9Var.f86721G.m13902b();
-        TLRPC.Document m31478i = yc9Var.m31478i();
-        if (yc9Var.f86736V != m31478i) {
-            yc9Var.f86736V = m31478i;
-            if (m31478i == null) {
-                w07Var = null;
-            } else {
-                TLRPC.TL_message tL_message = new TLRPC.TL_message();
-                tL_message.out = true;
-                tL_message.f50286id = -Long.valueOf(m31478i.f50268id).hashCode();
-                tL_message.peer_id = new TLRPC.TL_peerUser();
-                TLRPC.TL_peerUser tL_peerUser = new TLRPC.TL_peerUser();
-                tL_message.from_id = tL_peerUser;
-                TLRPC.Peer peer = tL_message.peer_id;
-                int i = yc9Var.f86740n;
-                long m6219e = e7c.m6212h(i).m6219e();
-                peer.user_id = m6219e;
-                tL_peerUser.user_id = m6219e;
-                tL_message.date = (int) (System.currentTimeMillis() / 1000);
-                tL_message.message = "";
-                TLRPC.TL_messageMediaDocument tL_messageMediaDocument = new TLRPC.TL_messageMediaDocument();
-                tL_message.media = tL_messageMediaDocument;
-                tL_messageMediaDocument.flags |= 3;
-                tL_messageMediaDocument.document = m31478i;
-                tL_message.flags |= 768;
-                sh0 sh0Var2 = yc9Var.f5318a;
-                if (sh0Var2 != null && (qw6Var = sh0Var2.f66692g) != null && !TextUtils.isEmpty(qw6Var.f61290e)) {
-                    tL_message.attachPath = yc9Var.f5318a.f66692g.f61290e;
-                }
-                w07Var = new w07(i, tL_message, false, true);
-            }
-            yc9Var.f86735U = w07Var;
-        }
-        yc9Var.m31477g(m31478i);
-        yc9Var.m31480l();
-        if (yc9Var.f86729O) {
-            yc9Var.m31481n(false);
-        }
-        yc9Var.requestLayout();
-        yc9Var.invalidate();
-    }
-
-    @Override // p000.f4c
     /* renamed from: d */
-    public final View mo479d(Context context, h49 h49Var, int i, ckb ckbVar) {
-        yc9 yc9Var = new yc9(i, ckbVar, context);
-        yc9Var.setBackground(new vd9(gkb.m9653w0(gkb.f23741d6, ckbVar)));
-        yc9Var.f86738a0 = true;
-        return yc9Var;
+    public int f85597d;
+
+    /* renamed from: e */
+    public int f85598e;
+
+    /* renamed from: f */
+    public int f85599f;
+
+    /* renamed from: h */
+    public int f85600h;
+
+    public xc9(Context context) {
+        super(context);
+        db1 db1Var = new db1();
+        db1Var.f11599b = Long.MIN_VALUE;
+        db1Var.f11598a = -1;
+        this.f85595b = db1Var;
     }
 
-    @Override // p000.f4c
+    /* renamed from: c */
+    public final void m31864c(si0 si0Var) {
+        this.f85595b.m4701a(si0Var, new t99(this, (byte) 1));
+    }
+
+    /* renamed from: d */
+    public int mo812d() {
+        return 0;
+    }
+
+    /* renamed from: e */
+    public void mo26174e(int i) {
+        int i2;
+        int m27872d = tih.m27872d(this.f85594a);
+        int i3 = 0;
+        int mo812d = (i > 0 || m27872d > 0) ? mo812d() : 0;
+        si0 si0Var = this.f85594a;
+        if (si0Var == null || !si0Var.f69516n) {
+            i2 = this.f85598e;
+        } else {
+            i2 = si0Var.f69514l <= 0 ? 0 : AbstractC0361gm.m8796M(((r3 - 1) << 4) + 10);
+        }
+        si0 si0Var2 = this.f85594a;
+        if (si0Var2 == null || !si0Var2.f69517o) {
+            i3 = this.f85600h;
+        } else {
+            if (si0Var2.f69515m > 0) {
+                i3 = AbstractC0361gm.m8796M(((r4 - 1) << 4) + 10);
+            }
+        }
+        int i4 = i + mo812d;
+        int i5 = m27872d + mo812d;
+        int i6 = this.f85597d;
+        int i7 = this.f85599f;
+        if (x96.f85302a0) {
+            setPadding(i6 + i5, i2, i7 + i4, i3);
+        } else {
+            setPadding(i6 + i4, i2, i7 + i5, i3);
+        }
+    }
+
     /* renamed from: f */
-    public final boolean mo1070f() {
-        return false;
+    public final void m31865f(int i, int i2, int i3, int i4) {
+        this.f85597d = i;
+        this.f85598e = i2;
+        this.f85599f = i3;
+        this.f85600h = i4;
+        int i5 = this.f85596c;
+        if (x96.f85302a0) {
+            setPadding(i, i2, i3 + i5, i4);
+        } else {
+            setPadding(i + i5, i2, i3, i4);
+        }
     }
 }

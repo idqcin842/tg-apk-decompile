@@ -1,87 +1,42 @@
 package p000;
 
-import android.content.IntentFilter;
 import android.os.Bundle;
-import android.os.Parcelable;
-import java.util.ArrayList;
-import java.util.HashSet;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class ar6 {
 
     /* renamed from: a */
-    public final Bundle f3256a;
+    public static final String f3050a;
 
     /* renamed from: b */
-    public final ArrayList f3257b;
+    public static final String f3051b;
 
     /* renamed from: c */
-    public final ArrayList f3258c;
+    public static final String f3052c;
 
     /* renamed from: d */
-    public final HashSet f3259d;
+    public static final String f3053d;
 
-    public ar6(String str, String str2) {
-        this.f3257b = new ArrayList();
-        this.f3258c = new ArrayList();
-        this.f3259d = new HashSet();
-        Bundle bundle = new Bundle();
-        this.f3256a = bundle;
-        if (str == null) {
-            rwc.m23952c("id must not be null");
-            throw null;
-        }
-        bundle.putString("id", str);
-        if (str2 != null) {
-            bundle.putString("name", str2);
-        } else {
-            rwc.m23952c("name must not be null");
-            throw null;
-        }
+    static {
+        String str = jwe.f35409a;
+        f3050a = "0";
+        f3051b = "1";
+        f3052c = "2";
+        f3053d = "3";
     }
 
     /* renamed from: a */
-    public final void m1712a(ArrayList arrayList) {
-        if (arrayList == null) {
-            ix5.m12226k("filters must not be null");
-            return;
+    public static ar6 m1486a(Bundle bundle) {
+        Bundle m13855p = jwe.m13855p(bundle.getBundle(f3050a));
+        bundle.getBoolean(f3051b, false);
+        bundle.getBoolean(f3052c, false);
+        bundle.getBoolean(f3053d, false);
+        if (m13855p == null) {
+            m13855p = Bundle.EMPTY;
         }
-        if (arrayList.isEmpty()) {
-            return;
-        }
-        int size = arrayList.size();
-        int i = 0;
-        while (i < size) {
-            Object obj = arrayList.get(i);
-            i++;
-            IntentFilter intentFilter = (IntentFilter) obj;
-            if (intentFilter != null) {
-                ArrayList arrayList2 = this.f3258c;
-                if (!arrayList2.contains(intentFilter)) {
-                    arrayList2.add(intentFilter);
-                }
-            }
-        }
-    }
-
-    /* renamed from: b */
-    public final br6 m1713b() {
-        ArrayList<? extends Parcelable> arrayList = new ArrayList<>(this.f3258c);
-        Bundle bundle = this.f3256a;
-        bundle.putParcelableArrayList("controlFilters", arrayList);
-        bundle.putStringArrayList("groupMemberIds", new ArrayList<>(this.f3257b));
-        bundle.putStringArrayList("allowedPackages", new ArrayList<>(this.f3259d));
-        return new br6(bundle);
-    }
-
-    public ar6(br6 br6Var) {
-        this.f3257b = new ArrayList();
-        this.f3258c = new ArrayList();
-        this.f3259d = new HashSet();
-        this.f3256a = new Bundle(br6Var.f6512a);
-        this.f3257b = br6Var.m3177c();
-        this.f3258c = br6Var.m3176b();
-        this.f3259d = br6Var.m3175a();
+        ar6 ar6Var = new ar6();
+        new Bundle(m13855p);
+        return ar6Var;
     }
 }

@@ -1,51 +1,48 @@
 package p000;
 
-import android.app.Activity;
-import org.telegram.tgnet.TLRPC;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class pu5 extends nu5 {
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class pu5 extends vr1 {
+    /* renamed from: e */
+    public final xu5 f61056e;
 
-    /* renamed from: Vd */
-    public final /* synthetic */ av5 f58028Vd;
+    /* renamed from: f */
+    public final qu5 f61057f;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public pu5(av5 av5Var) {
-        super(null);
-        this.f58028Vd = av5Var;
+    /* renamed from: h */
+    public final le2 f61058h;
+
+    /* renamed from: n */
+    public final Object f61059n;
+
+    public pu5(xu5 xu5Var, qu5 qu5Var, le2 le2Var, Object obj) {
+        this.f61056e = xu5Var;
+        this.f61057f = qu5Var;
+        this.f61058h = le2Var;
+        this.f61059n = obj;
     }
 
-    @Override // p000.vr1
-    /* renamed from: X7 */
-    public final boolean mo9859X7() {
+    @Override // p000.nu5
+    /* renamed from: k */
+    public final boolean mo11942k() {
         return false;
     }
 
-    @Override // p000.vr1, p000.ew1
-    /* renamed from: a */
-    public final long mo6991a() {
-        return 0L;
-    }
-
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e, p000.in5
-    public final Activity getParentActivity() {
-        return AbstractC1097nl.m16700X(this.f58028Vd.getContext());
-    }
-
-    @Override // p000.vr1, org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final ckb getResourceProvider() {
-        return this.f58028Vd.f3699q1;
-    }
-
-    @Override // p000.vr1, p000.ew1
-    /* renamed from: i */
-    public final TLRPC.User mo6994i() {
-        return e7c.m6212h(this.currentAccount).m6220f();
-    }
-
-    @Override // p000.vr1, org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final boolean isLightStatusBar() {
-        return false;
+    @Override // p000.nu5
+    /* renamed from: l */
+    public final void mo6870l(Throwable th) {
+        le2 le2Var = this.f61058h;
+        le2 m32333E = xu5.m32333E(le2Var);
+        xu5 xu5Var = this.f61056e;
+        qu5 qu5Var = this.f61057f;
+        Object obj = this.f61059n;
+        if (m32333E == null || !xu5Var.m32346O(qu5Var, m32333E, obj)) {
+            qu5Var.f63936a.m5952c(new r56(2), 2);
+            le2 m32333E2 = xu5.m32333E(le2Var);
+            if (m32333E2 == null || !xu5Var.m32346O(qu5Var, m32333E2, obj)) {
+                xu5Var.mo3843f(xu5Var.m32353p(qu5Var, obj));
+            }
+        }
     }
 }

@@ -1,20 +1,20 @@
 package androidx.car.app.model;
 
-import p000.aq5;
-import p000.e25;
-import p000.lp7;
+import p000.mr7;
+import p000.rs5;
+import p000.t55;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class GridItem implements aq5 {
+public final class GridItem implements rs5 {
     public static final int IMAGE_TYPE_ICON = 1;
     public static final int IMAGE_TYPE_LARGE = 2;
     private final Badge mBadge;
     private final CarIcon mImage;
     private final int mImageType;
     private final boolean mIsLoading;
-    private final lp7 mOnClickDelegate;
+    private final mr7 mOnClickDelegate;
     private final CarText mText;
     private final CarText mTitle;
 
@@ -56,7 +56,7 @@ public final class GridItem implements aq5 {
         return this.mImageType;
     }
 
-    public lp7 getOnClickDelegate() {
+    public mr7 getOnClickDelegate() {
         return this.mOnClickDelegate;
     }
 
@@ -80,7 +80,7 @@ public final class GridItem implements aq5 {
         return "[title: " + CarText.toShortString(this.mTitle) + ", text: " + CarText.toShortString(this.mText) + ", image: " + this.mImage + ", isLoading: " + this.mIsLoading + ", badge: " + this.mBadge + "]";
     }
 
-    public GridItem(e25 e25Var) {
+    public GridItem(t55 t55Var) {
         throw null;
     }
 }

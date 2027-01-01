@@ -1,57 +1,33 @@
 package p000;
 
-import java.util.ArrayList;
-import org.telegram.messenger.Utilities;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
 public final /* synthetic */ class c74 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f7805a;
+    public final /* synthetic */ byte f7695a;
 
     /* renamed from: b */
-    public final /* synthetic */ l74 f7806b;
+    public final /* synthetic */ h74 f7696b;
 
-    /* renamed from: c */
-    public final /* synthetic */ m74 f7807c;
-
-    public /* synthetic */ c74(l74 l74Var, m74 m74Var, byte b) {
-        this.f7805a = b;
-        this.f7806b = l74Var;
-        this.f7807c = m74Var;
+    public /* synthetic */ c74(h74 h74Var, byte b) {
+        this.f7695a = b;
+        this.f7696b = h74Var;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        switch (this.f7805a) {
+        byte b = this.f7695a;
+        byte b2 = 0;
+        h74 h74Var = this.f7696b;
+        switch (b) {
             case 0:
-                l74 l74Var = this.f7806b;
-                m74 m74Var = this.f7807c;
-                ArrayList arrayList = l74Var.f38646m;
-                if (arrayList == null) {
-                    arrayList = new ArrayList();
-                    l74Var.f38646m = arrayList;
-                }
-                if (m74Var != null && !arrayList.contains(m74Var)) {
-                    l74Var.f38646m.add(m74Var);
-                }
-                if (!l74Var.f38646m.isEmpty()) {
-                    Utilities.f50154d.m10677a(l74Var.f38629f1);
-                }
-                if (m74Var != null && l74Var.f38608Y != 1 && l74Var.f38608Y != 0) {
-                    m74Var.mo11558a();
-                    break;
-                }
+                h74Var.f26058a0 = false;
+                h74Var.f26057W = true;
+                h74Var.m10193h();
                 break;
             default:
-                l74 l74Var2 = this.f7806b;
-                m74 m74Var2 = this.f7807c;
-                if (l74Var2.f38646m != null) {
-                    f84.m7249d("FileLoadOperation " + l74Var2.f38656r + " removing stream listener " + m74Var2);
-                    l74Var2.f38646m.remove(m74Var2);
-                    break;
-                }
+                h74Var.post(new c74(h74Var, b2));
                 break;
         }
     }

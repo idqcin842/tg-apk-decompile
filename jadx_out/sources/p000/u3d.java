@@ -1,17 +1,24 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class u3d {
+import java.util.ArrayList;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: a */
-    public final v3d f72155a;
-
-    /* renamed from: b */
-    public final w3d f72156b;
-
-    public u3d(v3d v3dVar, w3d w3dVar) {
-        this.f72155a = v3dVar;
-        this.f72156b = w3dVar;
-    }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public abstract class u3d extends TLObject {
+    public long bot_id;
+    public String credentials_title;
+    public String currency;
+    public int date;
+    public String description;
+    public s6c info;
+    public lyb invoice;
+    public xqc photo;
+    public long provider_id;
+    public qdc shipping;
+    public long tip_amount;
+    public String title;
+    public long total_amount;
+    public String transaction_id;
+    public ArrayList<ioc> users = new ArrayList<>();
 }

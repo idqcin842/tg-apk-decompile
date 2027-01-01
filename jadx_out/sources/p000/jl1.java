@@ -1,68 +1,59 @@
 package p000;
 
-import org.telegram.tgnet.ConnectionsManager;
-import org.telegram.tgnet.RequestDelegate;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import android.text.style.URLSpan;
+import android.view.View;
 import org.telegram.tgnet.p005tl.TL_stars;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class jl1 implements Runnable {
+public final /* synthetic */ class jl1 implements uwe {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f34460a = 1;
+    public final /* synthetic */ byte f34497a;
 
     /* renamed from: b */
-    public final /* synthetic */ int f34461b;
+    public final /* synthetic */ Object f34498b;
 
     /* renamed from: c */
-    public final /* synthetic */ boolean f34462c;
+    public final /* synthetic */ Object f34499c;
 
-    /* renamed from: d */
-    public final /* synthetic */ int f34463d;
-
-    /* renamed from: e */
-    public final /* synthetic */ Object f34464e;
-
-    public /* synthetic */ jl1(int i, int i2, String str, boolean z) {
-        this.f34464e = str;
-        this.f34461b = i;
-        this.f34462c = z;
-        this.f34463d = i2;
+    public /* synthetic */ jl1(Object obj, Object obj2, byte b) {
+        this.f34497a = b;
+        this.f34498b = obj;
+        this.f34499c = obj2;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f34460a;
-        Object obj = this.f34464e;
+    @Override // p000.uwe
+    /* renamed from: a */
+    public final Object mo5010a(Object obj) {
+        byte b = this.f34497a;
+        Object obj2 = this.f34499c;
+        Object obj3 = this.f34498b;
         switch (b) {
             case 0:
-                vr1 vr1Var = (vr1) obj;
-                vr1Var.getMessagesController().m5294b0(vr1Var.f77266l6, ha2.m10347T(vr1Var.f77159e) ? vr1Var.f77266l6 : 0L, this.f34461b, this.f34463d, this.f34462c, new dk1(vr1Var, (byte) 24));
-                break;
+                pr1 pr1Var = (pr1) obj3;
+                View view = (View) obj2;
+                pr1Var.m23952t6((URLSpan) obj, false, pr1Var.f60104A5, view instanceof g92 ? (g92) view : null);
+                return Boolean.TRUE;
+            case 1:
+                return ng8.m17598d((View) obj, (String) obj3, (String) obj2, null, null);
             default:
-                final String str = (String) obj;
-                TL_stars.getUniqueStarGift getuniquestargift = new TL_stars.getUniqueStarGift();
-                getuniquestargift.slug = str;
-                final int i = this.f34461b;
-                ConnectionsManager connectionsManager = ConnectionsManager.getInstance(i);
-                final int i2 = this.f34463d;
-                final boolean z = this.f34462c;
-                connectionsManager.sendRequest(getuniquestargift, new RequestDelegate() { // from class: lq7
-                    @Override // org.telegram.tgnet.RequestDelegate
-                    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
-                        AbstractC1097nl.m16739e3(new bz0(tLObject, i, z, i2, str));
+                xra xraVar = (xra) obj3;
+                TL_stars.StarGift starGift = (TL_stars.StarGift) obj;
+                ((twe) obj2).mo153a(starGift);
+                wqa wqaVar = xraVar.f87264Z1.f73051Q;
+                for (uqa uqaVar : wqaVar.f83651n) {
+                    if (uqaVar != null) {
+                        TL_stars.StarGift starGift2 = uqaVar.f76267r;
+                        if (starGift2 == null) {
+                            starGift2 = null;
+                        }
+                        if (starGift2 == starGift) {
+                            uqaVar.m29319c(true);
+                        }
                     }
-                });
-                break;
+                }
+                return new m77((Object) xraVar, (Object) starGift, (Object) new dc9(wqaVar, starGift, (byte) 19), (byte) 10);
         }
-    }
-
-    public /* synthetic */ jl1(vr1 vr1Var, int i, int i2, boolean z) {
-        this.f34464e = vr1Var;
-        this.f34461b = i;
-        this.f34463d = i2;
-        this.f34462c = z;
     }
 }

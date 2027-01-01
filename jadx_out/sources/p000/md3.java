@@ -1,43 +1,38 @@
 package p000;
 
-import android.content.Context;
-import org.telegram.p006ui.Components.FragmentContextView;
+import android.animation.ValueAnimator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class md3 extends FragmentContextView {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class md3 implements Runnable {
 
-    /* renamed from: X0 */
-    public final /* synthetic */ byte f42059X0;
+    /* renamed from: a */
+    public final /* synthetic */ byte f43565a;
 
-    /* renamed from: Y0 */
-    public final /* synthetic */ gf3 f42060Y0;
+    /* renamed from: b */
+    public final /* synthetic */ nd3 f43566b;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public md3(gf3 gf3Var, Context context, gf3 gf3Var2, byte b) {
-        super(context, gf3Var2, true);
-        this.f42059X0 = b;
-        switch (b) {
-            case 1:
-                this.f42060Y0 = gf3Var;
-                super(context, gf3Var2, false);
-                break;
-            default:
-                this.f42060Y0 = gf3Var;
-                break;
-        }
+    public /* synthetic */ md3(nd3 nd3Var, byte b) {
+        this.f43565a = b;
+        this.f43566b = nd3Var;
     }
 
-    @Override // org.telegram.p006ui.Components.FragmentContextView, android.view.View
-    public final void setVisibility(int i) {
-        byte b = this.f42059X0;
-        gf3 gf3Var = this.f42060Y0;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f43565a;
+        nd3 nd3Var = this.f43566b;
         switch (b) {
             case 0:
-                gf3Var.f22422L1.m27647j(gf3Var.f22407I1, i == 0, true);
+                gf3 gf3Var = nd3Var.f46831f0;
+                ValueAnimator valueAnimator = gf3Var.f50521n0;
+                if (valueAnimator != null) {
+                    valueAnimator.start();
+                }
+                gf3Var.f50522o0 = null;
                 break;
             default:
-                gf3Var.f22422L1.m27647j(gf3Var.f22417K1, i == 0, true);
+                nd3Var.f46837x = false;
+                nd3Var.invalidate();
                 break;
         }
     }

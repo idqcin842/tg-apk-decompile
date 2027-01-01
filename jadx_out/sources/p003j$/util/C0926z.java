@@ -5,7 +5,7 @@ import java.util.function.LongConsumer;
 import p003j$.time.AbstractC0454a;
 import p003j$.util.function.IntConsumer$CC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.z */
 /* loaded from: classes4.dex */
 public final class C0926z implements LongConsumer, IntConsumer {
@@ -15,7 +15,7 @@ public final class C0926z implements LongConsumer, IntConsumer {
     private long max = Long.MIN_VALUE;
 
     /* renamed from: a */
-    public final void m12866a(C0926z c0926z) {
+    public final void m12814a(C0926z c0926z) {
         this.count += c0926z.count;
         this.sum += c0926z.sum;
         this.min = Math.min(this.min, c0926z.min);
@@ -44,7 +44,7 @@ public final class C0926z implements LongConsumer, IntConsumer {
     }
 
     public final /* synthetic */ LongConsumer andThen(LongConsumer longConsumer) {
-        return AbstractC0454a.m12413c(this, longConsumer);
+        return AbstractC0454a.m12361c(this, longConsumer);
     }
 
     @Override // java.util.function.IntConsumer

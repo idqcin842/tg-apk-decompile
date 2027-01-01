@@ -1,31 +1,36 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.io.IOException;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class er5 {
+public class er5 extends IOException {
 
     /* renamed from: a */
-    public static final Integer f16193a;
+    public boolean f16078a;
 
-    static {
-        Integer num;
-        Object obj;
-        Integer num2 = null;
-        try {
-            obj = Class.forName("android.os.Build$VERSION").getField("SDK_INT").get(null);
-        } catch (Throwable unused) {
-        }
-        if (obj instanceof Integer) {
-            num = (Integer) obj;
-            if (num != null && num.intValue() > 0) {
-                num2 = num;
-            }
-            f16193a = num2;
-        }
-        num = null;
-        if (num != null) {
-            num2 = num;
-        }
-        f16193a = num2;
+    /* renamed from: a */
+    public static er5 m6341a() {
+        return new er5("Protocol message had invalid UTF-8.");
+    }
+
+    /* renamed from: b */
+    public static dr5 m6342b() {
+        return new dr5("Protocol message tag had invalid wire type.");
+    }
+
+    /* renamed from: c */
+    public static er5 m6343c() {
+        return new er5("CodedInputStream encountered a malformed varint.");
+    }
+
+    /* renamed from: d */
+    public static er5 m6344d() {
+        return new er5("CodedInputStream encountered an embedded string or message which claimed to have negative size.");
+    }
+
+    /* renamed from: e */
+    public static er5 m6345e() {
+        return new er5("While parsing a protocol message, the input ended unexpectedly in the middle of a field.  This could mean either that the input has been truncated or that an embedded message misreported its own length.");
     }
 }

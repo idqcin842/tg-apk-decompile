@@ -3,22 +3,22 @@ package org.telegram.messenger;
 import android.app.Service;
 import android.content.Intent;
 import android.os.IBinder;
-import p000.zs2;
+import p000.at2;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class ContactsSyncAdapterService extends Service {
 
     /* renamed from: a */
-    public static zs2 f49841a;
+    public static at2 f51702a;
 
     @Override // android.app.Service
     public final IBinder onBind(Intent intent) {
-        zs2 zs2Var = f49841a;
-        if (zs2Var == null) {
-            zs2Var = new zs2(this, true);
-            f49841a = zs2Var;
+        at2 at2Var = f51702a;
+        if (at2Var == null) {
+            at2Var = new at2(this, true);
+            f51702a = at2Var;
         }
-        return zs2Var.getSyncAdapterBinder();
+        return at2Var.getSyncAdapterBinder();
     }
 }

@@ -1,30 +1,38 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class l96 {
+public final /* synthetic */ class l96 implements Runnable {
 
     /* renamed from: a */
-    public long f38795a;
+    public final /* synthetic */ byte f40073a;
 
     /* renamed from: b */
-    public int f38796b;
+    public final /* synthetic */ vr5 f40074b;
 
     /* renamed from: c */
-    public int f38797c;
+    public final /* synthetic */ u96 f40075c;
 
-    /* renamed from: d */
-    public int f38798d;
+    public /* synthetic */ l96(vr5 vr5Var, u96 u96Var, byte b) {
+        this.f40073a = b;
+        this.f40074b = vr5Var;
+        this.f40075c = u96Var;
+    }
 
-    /* renamed from: e */
-    public int f38799e;
-
-    /* renamed from: f */
-    public int f38800f;
-
-    /* renamed from: g */
-    public int f38801g;
-
-    /* renamed from: h */
-    public w07 f38802h;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f40073a;
+        u96 u96Var = this.f40075c;
+        vr5 vr5Var = this.f40074b;
+        switch (b) {
+            case 0:
+                vr5Var.run();
+                u96Var.m28749a();
+                break;
+            default:
+                vr5Var.run();
+                u96Var.m28749a();
+                break;
+        }
+    }
 }

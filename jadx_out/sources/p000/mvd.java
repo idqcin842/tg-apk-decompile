@@ -1,73 +1,32 @@
 package p000;
 
-import java.util.Arrays;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* loaded from: classes.dex */
-public abstract class mvd {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class mvd extends TLMethod {
+    public long giveaway_id;
+    public gub peer;
+    public dxb purpose;
 
-    /* renamed from: a */
-    public static final Class f43542a;
-
-    /* renamed from: b */
-    public static final qyd f43543b;
-
-    /* renamed from: c */
-    public static final qyd f43544c;
-
-    /* renamed from: d */
-    public static final qyd f43545d;
-
-    static {
-        Class<?> cls;
-        try {
-            cls = Class.forName("com.google.protobuf.GeneratedMessage");
-        } catch (Throwable unused) {
-            cls = null;
-        }
-        f43542a = cls;
-        f43543b = m15963b(false);
-        f43544c = m15963b(true);
-        f43545d = new qyd();
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return wnc.m31181a(inputSerializedData, i, z);
     }
 
-    /* renamed from: a */
-    public static void m15962a(qyd qydVar, rjd rjdVar, rjd rjdVar2) {
-        qydVar.getClass();
-        kyd kydVar = rjdVar.zzjp;
-        kyd kydVar2 = rjdVar2.zzjp;
-        if (!kydVar2.equals(kyd.f38048e)) {
-            int i = kydVar.f38049a + kydVar2.f38049a;
-            int[] copyOf = Arrays.copyOf(kydVar.f38050b, i);
-            System.arraycopy(kydVar2.f38050b, 0, copyOf, kydVar.f38049a, kydVar2.f38049a);
-            Object[] copyOf2 = Arrays.copyOf(kydVar.f38051c, i);
-            System.arraycopy(kydVar2.f38051c, 0, copyOf2, kydVar.f38049a, kydVar2.f38049a);
-            kydVar = new kyd(i, copyOf, copyOf2, true);
-        }
-        rjdVar.zzjp = kydVar;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "payments.launchPrepaidGiveaway";
     }
 
-    /* renamed from: b */
-    public static qyd m15963b(boolean z) {
-        Class<?> cls;
-        try {
-            cls = Class.forName("com.google.protobuf.UnknownFieldSetSchema");
-        } catch (Throwable unused) {
-            cls = null;
-        }
-        if (cls != null) {
-            try {
-                return (qyd) cls.getConstructor(Boolean.TYPE).newInstance(Boolean.valueOf(z));
-            } catch (Throwable unused2) {
-            }
-        }
-        return null;
-    }
-
-    /* renamed from: c */
-    public static boolean m15964c(Object obj, Object obj2) {
-        if (obj != obj2) {
-            return obj != null && obj.equals(obj2);
-        }
-        return true;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1609928480);
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt64(this.giveaway_id);
+        this.purpose.serializeToStream(outputSerializedData);
     }
 }

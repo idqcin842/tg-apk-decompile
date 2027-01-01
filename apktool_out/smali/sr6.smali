@@ -1,183 +1,38 @@
-.class public final Lsr6;
+.class public interface abstract Lsr6;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Landroid/widget/SeekBar$OnSeekBarChangeListener;
-
-
-# instance fields
-.field public final synthetic a:Ltr6;
-
-
-# direct methods
-.method public constructor <init>(Ltr6;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lsr6;->a:Ltr6;
-
-    .line 5
-    .line 6
-    return-void
-.end method
+.implements La7a;
 
 
 # virtual methods
-.method public final onProgressChanged(Landroid/widget/SeekBar;IZ)V
-    .locals 0
-
-    .line 1
-    if-eqz p3, :cond_2
-
-    .line 2
-    .line 3
-    invoke-virtual {p1}, Landroid/view/View;->getTag()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p1
-
-    .line 7
-    check-cast p1, Lfs6;
-
-    .line 8
-    .line 9
-    iget-object p0, p0, Lsr6;->a:Ltr6;
-
-    .line 10
-    .line 11
-    iget-object p0, p0, Ltr6;->M:Ljava/util/HashMap;
-
-    .line 12
-    .line 13
-    iget-object p3, p1, Lfs6;->c:Ljava/lang/String;
-
-    .line 14
-    .line 15
-    invoke-virtual {p0, p3}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 16
-    .line 17
-    .line 18
-    move-result-object p0
-
-    .line 19
-    check-cast p0, Llr6;
-
-    .line 20
-    .line 21
-    if-eqz p0, :cond_1
-
-    .line 22
-    .line 23
-    if-nez p2, :cond_0
-
-    .line 24
-    .line 25
-    const/4 p3, 0x1
-
-    .line 26
-    goto :goto_0
-
-    .line 27
-    :cond_0
-    const/4 p3, 0x0
-
-    .line 28
-    :goto_0
-    invoke-virtual {p0, p3}, Llr6;->u(Z)V
-
-    .line 29
-    .line 30
-    .line 31
-    :cond_1
-    invoke-virtual {p1, p2}, Lfs6;->j(I)V
-
-    .line 32
-    .line 33
-    .line 34
-    :cond_2
-    return-void
+.method public abstract c(J)J
 .end method
 
-.method public final onStartTrackingTouch(Landroid/widget/SeekBar;)V
-    .locals 2
-
-    .line 1
-    iget-object p0, p0, Lsr6;->a:Ltr6;
-
-    .line 2
-    .line 3
-    iget-object v0, p0, Ltr6;->N:Lfs6;
-
-    .line 4
-    .line 5
-    if-eqz v0, :cond_0
-
-    .line 6
-    .line 7
-    iget-object v0, p0, Ltr6;->I:Lhy;
-
-    .line 8
-    .line 9
-    const/4 v1, 0x2
-
-    .line 10
-    invoke-virtual {v0, v1}, Landroid/os/Handler;->removeMessages(I)V
-
-    .line 11
-    .line 12
-    .line 13
-    :cond_0
-    invoke-virtual {p1}, Landroid/view/View;->getTag()Ljava/lang/Object;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object p1
-
-    .line 17
-    check-cast p1, Lfs6;
-
-    .line 18
-    .line 19
-    iput-object p1, p0, Ltr6;->N:Lfs6;
-
-    .line 20
-    .line 21
-    return-void
+.method public abstract f([Lw34;[Z[Lrr9;[ZJ)J
 .end method
 
-.method public final onStopTrackingTouch(Landroid/widget/SeekBar;)V
-    .locals 2
+.method public abstract g()V
+.end method
 
-    .line 1
-    iget-object p0, p0, Lsr6;->a:Ltr6;
+.method public abstract j(JLsx9;)J
+.end method
 
-    .line 2
-    .line 3
-    iget-object p0, p0, Ltr6;->I:Lhy;
+.method public abstract l()V
+.end method
 
-    .line 4
-    .line 5
-    const/4 p1, 0x2
+.method public abstract m(J)J
+.end method
 
-    .line 6
-    const-wide/16 v0, 0x1f4
+.method public abstract n(J)V
+.end method
 
-    .line 7
-    .line 8
-    invoke-virtual {p0, p1, v0, v1}, Landroid/os/Handler;->sendEmptyMessageDelayed(IJ)Z
+.method public abstract q()J
+.end method
 
-    .line 9
-    .line 10
-    .line 11
-    return-void
+.method public abstract r(Lrr6;J)V
+.end method
+
+.method public abstract s()Lple;
 .end method

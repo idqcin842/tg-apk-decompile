@@ -1,31 +1,28 @@
-.class public final synthetic Lkz;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/view/View$OnClickListener;
+.class public final Lkz;
+.super Lwof;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final synthetic M:B
 
-.field public final synthetic b:Lvz;
+.field public final synthetic N:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lvz;B)V
+.method public synthetic constructor <init>(Ljava/lang/Object;Ljava/lang/Runnable;B)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lkz;->a:B
+    iput-byte p3, p0, Lkz;->M:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Lkz;->b:Lvz;
+    iput-object p1, p0, Lkz;->N:Ljava/lang/Object;
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p2}, Lwof;-><init>(Ljava/lang/Runnable;)V
 
     .line 6
     .line 7
@@ -35,169 +32,166 @@
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 2
+.method public final b(Loof;)Loof;
+    .locals 1
 
     .line 1
-    iget-byte p1, p0, Lkz;->a:B
+    iget-byte v0, p0, Lkz;->M:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Lkz;->b:Lvz;
+    iget-object p0, p0, Lkz;->N:Ljava/lang/Object;
 
     .line 4
     .line 5
-    packed-switch p1, :pswitch_data_0
+    packed-switch v0, :pswitch_data_0
 
     .line 6
     .line 7
     .line 8
-    iget-object p1, p0, Lvz;->T1:Lpz;
+    check-cast p0, Lpr1;
 
     .line 9
     .line 10
-    iget-object p0, p0, Lvz;->c2:Llr4;
+    invoke-virtual {p0, p1}, Lpr1;->a7(Loof;)Loof;
 
     .line 11
     .line 12
-    invoke-virtual {p0}, Llr4;->e()J
-
     .line 13
+    move-result-object p0
+
     .line 14
+    return-object p0
+
     .line 15
-    move-result-wide v0
+    :pswitch_0
+    if-eqz p1, :cond_3
 
     .line 16
-    long-to-int p0, v0
-
     .line 17
-    invoke-virtual {p1, p0}, Liwa;->setValueAnimated(I)V
+    check-cast p0, Ltz;
 
     .line 18
     .line 19
+    invoke-virtual {p0, p1}, Ltz;->i(Loof;)Z
+
     .line 20
-    return-void
-
     .line 21
-    :pswitch_0
-    iget-object p1, p0, Lvz;->T1:Lpz;
-
     .line 22
+    move-result p0
+
     .line 23
-    invoke-virtual {p1}, Liwa;->getValue()I
+    if-nez p0, :cond_3
 
     .line 24
     .line 25
-    .line 26
-    move-result p1
+    sget p0, Landroid/os/Build$VERSION;->SDK_INT:I
 
+    .line 26
     .line 27
-    iget-object v0, p0, Lvz;->c2:Llr4;
+    const/16 v0, 0x22
 
     .line 28
     .line 29
-    invoke-virtual {v0}, Llr4;->e()J
+    if-lt p0, v0, :cond_0
 
     .line 30
     .line 31
-    .line 32
-    move-result-wide v0
+    new-instance p0, Ldof;
 
+    .line 32
     .line 33
-    long-to-int v0, v0
+    invoke-direct {p0, p1}, Ldof;-><init>(Loof;)V
 
     .line 34
-    if-ge p1, v0, :cond_0
-
     .line 35
     .line 36
-    iget-object p1, p0, Lvz;->R1:Lsb;
+    goto :goto_0
 
     .line 37
-    .line 38
-    invoke-static {p1}, Lnl;->B3(Landroid/view/View;)V
+    :cond_0
+    const/16 v0, 0x1e
 
+    .line 38
     .line 39
+    if-lt p0, v0, :cond_1
+
     .line 40
     .line 41
-    iget-object p1, p0, Llu0;->c:Lcu0;
+    new-instance p0, Lcof;
 
     .line 42
     .line 43
-    iget-object p0, p0, Llu0;->H0:Lckb;
+    invoke-direct {p0, p1}, Lcof;-><init>(Loof;)V
 
     .line 44
     .line 45
-    new-instance v1, La01;
-
     .line 46
+    goto :goto_0
+
     .line 47
-    invoke-direct {v1, p1, p0}, La01;-><init>(Landroid/widget/FrameLayout;Lckb;)V
+    :cond_1
+    const/16 v0, 0x1d
 
     .line 48
     .line 49
-    .line 50
-    const/4 p0, 0x0
+    if-lt p0, v0, :cond_2
 
+    .line 50
     .line 51
-    new-array p0, p0, [Ljava/lang/Object;
+    new-instance p0, Lbof;
 
     .line 52
     .line 53
-    const-string p1, "Gift2AuctionMinimumBidIncreased"
+    invoke-direct {p0, p1}, Lbof;-><init>(Loof;)V
 
     .line 54
     .line 55
-    invoke-static {v0, p1, p0}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
     .line 56
-    .line 57
-    .line 58
-    move-result-object p0
+    goto :goto_0
 
+    .line 57
+    :cond_2
+    new-instance p0, Laof;
+
+    .line 58
     .line 59
-    const/16 p1, 0x24
+    invoke-direct {p0, p1}, Laof;-><init>(Loof;)V
 
     .line 60
     .line 61
-    const v0, 0x7f0e0084
-
     .line 62
+    :goto_0
+    const/16 p1, 0x8
+
     .line 63
     .line 64
-    invoke-static {p0, v1, v0, p1}, Lpw;->v(Ljava/lang/String;La01;II)V
+    sget-object v0, Llp5;->e:Llp5;
 
     .line 65
     .line 66
+    invoke-virtual {p0, p1, v0}, Leof;->c(ILlp5;)V
+
     .line 67
-    goto :goto_0
-
     .line 68
-    :cond_0
-    invoke-virtual {p0, p1}, Lvz;->W0(I)V
-
     .line 69
+    invoke-virtual {p0}, Leof;->b()Loof;
+
     .line 70
     .line 71
-    :goto_0
-    return-void
-
     .line 72
-    :pswitch_1
-    invoke-virtual {p0}, Lvz;->dismiss()V
+    move-result-object p1
 
     .line 73
-    .line 74
-    .line 75
-    return-void
+    :cond_3
+    return-object p1
 
-    .line 76
+    .line 74
     nop
 
-    .line 77
+    .line 75
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

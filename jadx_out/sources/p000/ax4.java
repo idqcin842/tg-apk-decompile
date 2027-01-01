@@ -1,285 +1,237 @@
 package p000;
 
-import android.os.IBinder;
-import android.os.IInterface;
-import android.os.Parcel;
-import android.os.Parcelable;
-import android.os.RemoteException;
-import com.google.android.gms.maps.model.CameraPosition;
-import com.google.android.gms.maps.model.LatLng;
-import java.util.HashMap;
+import android.graphics.Canvas;
+import android.graphics.CornerPathEffect;
+import android.graphics.LinearGradient;
+import android.graphics.Paint;
+import android.graphics.Path;
+import android.graphics.PorterDuff;
+import android.graphics.PorterDuffXfermode;
+import android.graphics.Shader;
+import android.text.TextUtils;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ax4 {
-
-    /* renamed from: a */
-    public ve2 f3869a;
-
-    /* renamed from: b */
-    public HashMap f3870b;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public class ax4 extends dn2 {
 
     /* renamed from: c */
-    public HashMap f3871c;
+    public m4e f3469c;
 
-    /* renamed from: a */
-    public final zw4 m1974a(il4 il4Var) {
-        w6d uhfVar;
-        ve2 ve2Var = this.f3869a;
-        ch6 ch6Var = (ch6) il4Var.f30313b;
-        ve2Var.getClass();
-        try {
-            vqe.m27775i(ch6Var, "MarkerOptions must not be null.");
-            l6e l6eVar = (l6e) ve2Var.f75834b;
-            Parcel m24014R = l6eVar.m24014R();
-            phd.m21848b(m24014R, ch6Var);
-            Parcel m24013Q = l6eVar.m24013Q(m24014R, 11);
-            IBinder readStrongBinder = m24013Q.readStrongBinder();
-            int i = bif.f5917b;
-            if (readStrongBinder == null) {
-                uhfVar = null;
-            } else {
-                IInterface queryLocalInterface = readStrongBinder.queryLocalInterface("com.google.android.gms.maps.model.internal.IMarkerDelegate");
-                uhfVar = queryLocalInterface instanceof w6d ? (w6d) queryLocalInterface : new uhf(readStrongBinder, "com.google.android.gms.maps.model.internal.IMarkerDelegate", (byte) 6);
-            }
-            m24013Q.recycle();
-            bh6 bh6Var = uhfVar != null ? new bh6(uhfVar) : null;
-            zw4 zw4Var = new zw4(bh6Var);
-            this.f3870b.put(bh6Var, zw4Var);
-            return zw4Var;
-        } catch (RemoteException e) {
-            p0d.m21371i(e);
-            return null;
-        }
-    }
+    /* renamed from: d */
+    public m4e f3470d;
 
-    /* renamed from: b */
-    public final void m1975b(fg5 fg5Var) {
-        ve2 ve2Var = this.f3869a;
-        x5d x5dVar = ((ww4) fg5Var).f81794a;
-        ve2Var.getClass();
-        try {
-            vqe.m27775i(x5dVar, "CameraUpdate must not be null.");
-            l6e l6eVar = (l6e) ve2Var.f75834b;
-            nh5 nh5Var = (nh5) x5dVar.f82638b;
-            Parcel m24014R = l6eVar.m24014R();
-            phd.m21849c(m24014R, nh5Var);
-            l6eVar.m24018V(m24014R, 5);
-        } catch (RemoteException e) {
-            p0d.m21371i(e);
-        }
-    }
+    /* renamed from: e */
+    public final C1025ln f3471e;
 
-    /* renamed from: c */
-    public final void m1976c(fg5 fg5Var) {
-        ve2 ve2Var = this.f3869a;
-        x5d x5dVar = ((ww4) fg5Var).f81794a;
-        ve2Var.getClass();
-        try {
-            vqe.m27775i(x5dVar, "CameraUpdate must not be null.");
-            l6e l6eVar = (l6e) ve2Var.f75834b;
-            nh5 nh5Var = (nh5) x5dVar.f82638b;
-            Parcel m24014R = l6eVar.m24014R();
-            phd.m21849c(m24014R, nh5Var);
-            m24014R.writeInt(500);
-            phd.m21849c(m24014R, null);
-            l6eVar.m24018V(m24014R, 7);
-        } catch (RemoteException e) {
-            p0d.m21371i(e);
-        }
+    /* renamed from: f */
+    private Path f3472f;
+
+    /* renamed from: h */
+    private final Path f3473h;
+
+    /* renamed from: n */
+    public final Paint f3474n;
+
+    /* renamed from: r */
+    public final Paint f3475r;
+
+    /* renamed from: s */
+    public final float f3476s;
+
+    /* renamed from: w */
+    public vwa f3477w;
+
+    /* renamed from: x */
+    public boolean f3478x;
+
+    /* renamed from: y */
+    public int f3479y;
+
+    public ax4(View view, float f) {
+        super(view);
+        this.f3471e = new C1025ln(new he4(this, (byte) 26), 320L, b03.f3708h, 0);
+        this.f3472f = new Path();
+        this.f3473h = new Path();
+        Paint paint = new Paint(1);
+        this.f3474n = paint;
+        Paint paint2 = new Paint(1);
+        this.f3475r = paint2;
+        this.f3479y = -1;
+        Path path = this.f3472f;
+        this.f3476s = f;
+        m1724d(path, f, false);
+        paint.setXfermode(new PorterDuffXfermode(PorterDuff.Mode.DST_OUT));
+        ((Paint) this.f12693b).setColor(-698031);
+        ((Paint) this.f12693b).setPathEffect(new CornerPathEffect(AbstractC0361gm.m8796M(2.33f)));
+        paint2.setColor(0);
+        paint2.setStyle(Paint.Style.STROKE);
+        paint2.setStrokeJoin(Paint.Join.ROUND);
+        paint2.setStrokeCap(Paint.Cap.ROUND);
     }
 
     /* renamed from: d */
-    public final nu5 m1977d() {
-        ve2 ve2Var = this.f3869a;
-        ve2Var.getClass();
-        try {
-            l6e l6eVar = (l6e) ve2Var.f75834b;
-            Parcel m24013Q = l6eVar.m24013Q(l6eVar.m24014R(), 1);
-            Parcelable.Creator<CameraPosition> creator = CameraPosition.CREATOR;
-            int i = phd.f57185a;
-            CameraPosition createFromParcel = m24013Q.readInt() == 0 ? null : creator.createFromParcel(m24013Q);
-            m24013Q.recycle();
-            LatLng latLng = createFromParcel.f9606a;
-            return new nu5(new ng5(latLng.f9610a, latLng.f9611b), createFromParcel.f9607b, (byte) 2);
-        } catch (RemoteException e) {
-            p0d.m21371i(e);
-            return null;
+    public static void m1724d(Path path, float f, final boolean z) {
+        uwe uweVar = new uwe() { // from class: zw4
+            @Override // p000.uwe
+            /* renamed from: a */
+            public final Object mo5010a(Object obj) {
+                Float f2 = (Float) obj;
+                return Float.valueOf(z ? 48.0f - f2.floatValue() : f2.floatValue());
+            }
+        };
+        path.rewind();
+        float f2 = f * 24.5f;
+        path.moveTo(hb4.m10327j((Float) uweVar.mo5010a(Float.valueOf(46.83f)), f), AbstractC0361gm.m8796M(f2));
+        path.lineTo(hb4.m10327j((Float) uweVar.mo5010a(Float.valueOf(23.5f)), f), AbstractC0361gm.m8796M(1.17f * f));
+        path.cubicTo(hb4.m10327j((Float) uweVar.mo5010a(Float.valueOf(22.75f)), f), AbstractC0361gm.m8796M(0.42f * f), hb4.m10327j((Float) uweVar.mo5010a(Float.valueOf(21.73f)), f), 0.0f, hb4.m10327j((Float) uweVar.mo5010a(Float.valueOf(20.68f)), f), 0.0f);
+        float f3 = f * 0.05f;
+        path.cubicTo(hb4.m10327j((Float) uweVar.mo5010a(Float.valueOf(19.62f)), f), 0.0f, hb4.m10327j((Float) uweVar.mo5010a(Float.valueOf(2.73f)), f), AbstractC0361gm.m8796M(f3), hb4.m10327j((Float) uweVar.mo5010a(Float.valueOf(1.55f)), f), AbstractC0361gm.m8796M(f3));
+        path.cubicTo(hb4.m10327j((Float) uweVar.mo5010a(Float.valueOf(0.36f)), f), AbstractC0361gm.m8796M(f3), hb4.m10327j((Float) uweVar.mo5010a(Float.valueOf(-0.23f)), f), AbstractC0361gm.m8796M(1.4885f * f), hb4.m10327j((Float) uweVar.mo5010a(Float.valueOf(0.6f)), f), AbstractC0361gm.m8796M(2.32f * f));
+        path.lineTo(hb4.m10327j((Float) uweVar.mo5010a(Float.valueOf(45.72f)), f), AbstractC0361gm.m8796M(47.44f * f));
+        float m10327j = hb4.m10327j((Float) uweVar.mo5010a(Float.valueOf(46.56f)), f);
+        float m8796M = AbstractC0361gm.m8796M(48.28f * f);
+        Float valueOf = Float.valueOf(48.0f);
+        path.cubicTo(m10327j, m8796M, hb4.m10327j((Float) uweVar.mo5010a(valueOf), f), AbstractC0361gm.m8796M(47.68f * f), hb4.m10327j((Float) uweVar.mo5010a(valueOf), f), AbstractC0361gm.m8796M(46.5f * f));
+        path.cubicTo(hb4.m10327j((Float) uweVar.mo5010a(valueOf), f), AbstractC0361gm.m8796M(45.31f * f), hb4.m10327j((Float) uweVar.mo5010a(valueOf), f), AbstractC0361gm.m8796M(28.38f * f), hb4.m10327j((Float) uweVar.mo5010a(valueOf), f), AbstractC0361gm.m8796M(27.32f * f));
+        path.cubicTo(hb4.m10327j((Float) uweVar.mo5010a(valueOf), f), AbstractC0361gm.m8796M(26.26f * f), hb4.m10327j((Float) uweVar.mo5010a(Float.valueOf(47.5f)), f), AbstractC0361gm.m8796M(25.24f * f), hb4.m10327j((Float) uweVar.mo5010a(Float.valueOf(46.82f)), f), AbstractC0361gm.m8796M(f2));
+        path.close();
+    }
+
+    /* renamed from: c */
+    public final void m1725c(Canvas canvas, m4e m4eVar, float f) {
+        canvas.save();
+        canvas.translate(f, f);
+        float width = (getBounds().width() / 2.0f) + AbstractC0361gm.m8796M(this.f3478x ? -7.0f : 6.0f);
+        float height = (getBounds().height() / 2.0f) - AbstractC0361gm.m8796M(this.f3478x ? 5.0f : 6.0f);
+        canvas.rotate(this.f3478x ? -45.0f : 45.0f, width, height);
+        float min = Math.min(1.0f, AbstractC0361gm.m8796M(40.0f) / m4eVar.f42453c);
+        canvas.scale(min, min, width, height);
+        m4eVar.m16112c(width - (m4eVar.m16119j() / 2.0f), height + AbstractC0361gm.m8796M(1.0f), 1.0f, this.f3479y, canvas);
+        canvas.restore();
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void draw(Canvas canvas) {
+        Canvas canvas2;
+        canvas.save();
+        canvas.translate(getBounds().right - AbstractC0361gm.m8796M(48.0f), getBounds().top);
+        Paint paint = this.f3475r;
+        if (paint.getAlpha() > 0) {
+            paint.setStrokeWidth(AbstractC0361gm.m8796M(1.33f) << 1);
+            canvas.drawPath(this.f3472f, paint);
         }
+        canvas.drawPath(this.f3472f, (Paint) this.f12693b);
+        vwa vwaVar = this.f3477w;
+        float f = this.f3476s;
+        if (vwaVar != null) {
+            float f2 = f * 48.0f;
+            canvas2 = canvas;
+            canvas2.saveLayer(0.0f, 0.0f, AbstractC0361gm.m8796M(f2), AbstractC0361gm.m8796M(f2), null);
+            this.f3477w.m30617f(0, 0, AbstractC0361gm.m8796M(48.0f), AbstractC0361gm.m8796M(48.0f));
+            this.f3477w.m30615d();
+            this.f3477w.m30612a(canvas2, -1);
+            this.f3473h.set(this.f3472f);
+            this.f3473h.toggleInverseFillType();
+            canvas2.drawPath(this.f3473h, this.f3474n);
+            canvas2.restore();
+            invalidateSelf();
+        } else {
+            canvas2 = canvas;
+        }
+        if (this.f3469c != null) {
+            C1025ln c1025ln = this.f3471e;
+            float m15744f = c1025ln.m15744f(false, 1.0f);
+            if (!c1025ln.f41052i) {
+                this.f3470d = null;
+            }
+            canvas2.save();
+            if (this.f3470d == null || !c1025ln.f41052i) {
+                m1725c(canvas2, this.f3469c, 0.0f);
+            } else {
+                canvas2.clipPath(this.f3472f);
+                float m8796M = AbstractC0361gm.m8796M(f * 64.0f);
+                m1725c(canvas2, this.f3470d, m8796M * m15744f);
+                m1725c(canvas2, this.f3469c, (1.0f - m15744f) * (-m8796M));
+            }
+            canvas2.restore();
+        }
+        canvas2.restore();
     }
 
     /* renamed from: e */
-    public final float m1978e() {
-        ve2 ve2Var = this.f3869a;
-        ve2Var.getClass();
-        try {
-            l6e l6eVar = (l6e) ve2Var.f75834b;
-            Parcel m24013Q = l6eVar.m24013Q(l6eVar.m24014R(), 2);
-            float readFloat = m24013Q.readFloat();
-            m24013Q.recycle();
-            return readFloat;
-        } catch (RemoteException e) {
-            p0d.m21371i(e);
-            return 0.0f;
+    public final void m1726e(kec kecVar, boolean z, boolean z2) {
+        float f;
+        float f2;
+        Paint paint = (Paint) this.f12693b;
+        if (kecVar == null) {
+            paint.setShader(null);
+            return;
         }
+        boolean z3 = this.f3478x ? !z : z;
+        float m8796M = AbstractC0361gm.m8796M(48.0f);
+        float m8796M2 = AbstractC0361gm.m8796M(48.0f);
+        int i = kecVar.center_color | (-16777216);
+        float f3 = -0.1f;
+        float f4 = 0.05f;
+        if (z3) {
+            f = -0.15f;
+            f2 = 0.07f;
+        } else {
+            f = -0.1f;
+            f2 = 0.05f;
+        }
+        float f5 = 0.0f;
+        int m30834a = w7e.m30834a(f2, f - (z2 ? 0.125f : 0.0f), i);
+        int i2 = kecVar.edge_color | (-16777216);
+        if (z3) {
+            f3 = -0.15f;
+            f4 = 0.07f;
+        }
+        int[] iArr = {m30834a, w7e.m30834a(f4, f3 - (z2 ? 0.125f : 0.0f), i2)};
+        float f6 = 1.0f;
+        if (!z3) {
+            f5 = 1.0f;
+            f6 = 0.0f;
+        }
+        paint.setShader(new LinearGradient(0.0f, 0.0f, m8796M, m8796M2, iArr, new float[]{f6, f5}, Shader.TileMode.CLAMP));
     }
 
     /* renamed from: f */
-    public final float m1979f() {
-        ve2 ve2Var = this.f3869a;
-        ve2Var.getClass();
-        try {
-            l6e l6eVar = (l6e) ve2Var.f75834b;
-            Parcel m24013Q = l6eVar.m24013Q(l6eVar.m24014R(), 3);
-            float readFloat = m24013Q.readFloat();
-            m24013Q.recycle();
-            return readFloat;
-        } catch (RemoteException e) {
-            p0d.m21371i(e);
-            return 0.0f;
-        }
+    public final void m1727f(int i) {
+        Paint paint = (Paint) this.f12693b;
+        paint.setShader(null);
+        paint.setColor(i);
     }
 
     /* renamed from: g */
-    public final iu3 m1980g() {
-        ehd ehdVar;
-        ve2 ve2Var = this.f3869a;
-        ve2Var.getClass();
-        try {
-            m79 m79Var = (m79) ve2Var.f75835c;
-            if (m79Var == null) {
-                l6e l6eVar = (l6e) ve2Var.f75834b;
-                Parcel m24013Q = l6eVar.m24013Q(l6eVar.m24014R(), 25);
-                IBinder readStrongBinder = m24013Q.readStrongBinder();
-                if (readStrongBinder == null) {
-                    ehdVar = null;
-                } else {
-                    IInterface queryLocalInterface = readStrongBinder.queryLocalInterface("com.google.android.gms.maps.internal.IUiSettingsDelegate");
-                    ehdVar = queryLocalInterface instanceof ehd ? (ehd) queryLocalInterface : new ehd(readStrongBinder, "com.google.android.gms.maps.internal.IUiSettingsDelegate", (byte) 6);
-                }
-                m24013Q.recycle();
-                m79Var = new m79((Object) ehdVar, (byte) 18);
-                ve2Var.f75835c = m79Var;
-            }
-            iu3 iu3Var = new iu3((byte) 7, false);
-            iu3Var.f31254b = m79Var;
-            return iu3Var;
-        } catch (RemoteException e) {
-            p0d.m21371i(e);
-            return null;
-        }
+    public final void m1728g() {
+        Path path = this.f3472f;
+        this.f3478x = true;
+        m1724d(path, this.f3476s, true);
     }
 
     /* renamed from: h */
-    public final void m1981h(fg5 fg5Var) {
-        ve2 ve2Var = this.f3869a;
-        x5d x5dVar = ((ww4) fg5Var).f81794a;
-        ve2Var.getClass();
-        try {
-            vqe.m27775i(x5dVar, "CameraUpdate must not be null.");
-            l6e l6eVar = (l6e) ve2Var.f75834b;
-            nh5 nh5Var = (nh5) x5dVar.f82638b;
-            Parcel m24014R = l6eVar.m24014R();
-            phd.m21849c(m24014R, nh5Var);
-            l6eVar.m24018V(m24014R, 4);
-        } catch (RemoteException e) {
-            p0d.m21371i(e);
-        }
+    public final void m1729h(int i, String str, boolean z) {
+        this.f3470d = null;
+        this.f3471e.m15744f(true, 1.0f);
+        this.f3469c = new m4e(str, i, z ? AbstractC0361gm.m8940o() : null);
+        invalidateSelf();
     }
 
     /* renamed from: i */
-    public final void m1982i(jg5 jg5Var) {
-        ve2 ve2Var = this.f3869a;
-        kg6 kg6Var = jg5Var == null ? null : ((bx4) jg5Var).f7099a;
-        ve2Var.getClass();
-        try {
-            l6e l6eVar = (l6e) ve2Var.f75834b;
-            Parcel m24014R = l6eVar.m24014R();
-            phd.m21848b(m24014R, kg6Var);
-            Parcel m24013Q = l6eVar.m24013Q(m24014R, 91);
-            m24013Q.readInt();
-            m24013Q.recycle();
-        } catch (RemoteException e) {
-            p0d.m21371i(e);
-        }
-    }
-
-    /* renamed from: j */
-    public final void m1983j(int i) {
-        ve2 ve2Var = this.f3869a;
-        if (i == 0) {
-            ve2Var.m27462S(1);
-        } else if (i == 1) {
-            ve2Var.m27462S(2);
+    public final void m1730i(int i, String str) {
+        m4e m4eVar = this.f3469c;
+        if (m4eVar == null) {
+            m1729h(i, str, true);
         } else {
-            if (i != 2) {
+            if (TextUtils.equals(m4eVar.m16118i(), str)) {
                 return;
             }
-            ve2Var.m27462S(4);
-        }
-    }
-
-    /* renamed from: k */
-    public final void m1984k(boolean z) {
-        ve2 ve2Var = this.f3869a;
-        ve2Var.getClass();
-        try {
-            l6e l6eVar = (l6e) ve2Var.f75834b;
-            Parcel m24014R = l6eVar.m24014R();
-            int i = phd.f57185a;
-            m24014R.writeInt(z ? 1 : 0);
-            l6eVar.m24018V(m24014R, 22);
-        } catch (RemoteException e) {
-            p0d.m21371i(e);
-        }
-    }
-
-    /* renamed from: l */
-    public final void m1985l(og5 og5Var) {
-        ve2 ve2Var = this.f3869a;
-        yw4 yw4Var = new yw4((Object) og5Var, (byte) 3);
-        ve2Var.getClass();
-        try {
-            l6e l6eVar = (l6e) ve2Var.f75834b;
-            g6d g6dVar = new g6d(yw4Var, 0);
-            Parcel m24014R = l6eVar.m24014R();
-            phd.m21849c(m24014R, g6dVar);
-            l6eVar.m24018V(m24014R, 96);
-        } catch (RemoteException e) {
-            p0d.m21371i(e);
-        }
-    }
-
-    /* renamed from: m */
-    public final void m1986m(ez1 ez1Var) {
-        ve2 ve2Var = this.f3869a;
-        yw4 yw4Var = new yw4(this, ez1Var);
-        ve2Var.getClass();
-        try {
-            l6e l6eVar = (l6e) ve2Var.f75834b;
-            g6d g6dVar = new g6d(yw4Var, (byte) 0);
-            Parcel m24014R = l6eVar.m24014R();
-            phd.m21849c(m24014R, g6dVar);
-            l6eVar.m24018V(m24014R, 30);
-        } catch (RemoteException e) {
-            p0d.m21371i(e);
-        }
-    }
-
-    /* renamed from: n */
-    public final void m1987n(int i, int i2, int i3, int i4) {
-        ve2 ve2Var = this.f3869a;
-        ve2Var.getClass();
-        try {
-            l6e l6eVar = (l6e) ve2Var.f75834b;
-            Parcel m24014R = l6eVar.m24014R();
-            m24014R.writeInt(i);
-            m24014R.writeInt(i2);
-            m24014R.writeInt(i3);
-            m24014R.writeInt(i4);
-            l6eVar.m24018V(m24014R, 39);
-        } catch (RemoteException e) {
-            p0d.m21371i(e);
+            this.f3470d = this.f3469c;
+            this.f3469c = new m4e(str, i, AbstractC0361gm.m8940o());
+            this.f3471e.m15744f(true, 0.0f);
+            invalidateSelf();
         }
     }
 }

@@ -1,139 +1,163 @@
 .class public final synthetic Lus7;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Landroid/view/View$OnClickListener;
+.implements Ltwe;
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final synthetic a:Landroid/content/Context;
 
-.field public final synthetic b:Lys7;
+.field public final synthetic b:I
+
+.field public final synthetic c:J
+
+.field public final synthetic d:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
+
+.field public final synthetic e:Z
+
+.field public final synthetic f:Ls7e;
+
+.field public final synthetic g:Ltwe;
+
+.field public final synthetic h:Lq01;
+
+.field public final synthetic i:Ljava/lang/Runnable;
+
+.field public final synthetic j:Ljava/lang/Runnable;
+
+.field public final synthetic k:Ljr8;
+
+.field public final synthetic l:Lmoa;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lys7;B)V
+.method public synthetic constructor <init>(Landroid/content/Context;IJLorg/telegram/tgnet/TLRPC$TL_textWithEntities;ZLs7e;Ltwe;Lq01;Ljava/lang/Runnable;Ljava/lang/Runnable;Ljr8;Lmoa;)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lus7;->a:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lus7;->b:Lys7;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lus7;->a:Landroid/content/Context;
 
+    .line 5
     .line 6
+    iput p2, p0, Lus7;->b:I
+
     .line 7
     .line 8
+    iput-wide p3, p0, Lus7;->c:J
+
+    .line 9
+    .line 10
+    iput-object p5, p0, Lus7;->d:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
+
+    .line 11
+    .line 12
+    iput-boolean p6, p0, Lus7;->e:Z
+
+    .line 13
+    .line 14
+    iput-object p7, p0, Lus7;->f:Ls7e;
+
+    .line 15
+    .line 16
+    iput-object p8, p0, Lus7;->g:Ltwe;
+
+    .line 17
+    .line 18
+    iput-object p9, p0, Lus7;->h:Lq01;
+
+    .line 19
+    .line 20
+    iput-object p10, p0, Lus7;->i:Ljava/lang/Runnable;
+
+    .line 21
+    .line 22
+    iput-object p11, p0, Lus7;->j:Ljava/lang/Runnable;
+
+    .line 23
+    .line 24
+    iput-object p12, p0, Lus7;->k:Ljr8;
+
+    .line 25
+    .line 26
+    iput-object p13, p0, Lus7;->l:Lmoa;
+
+    .line 27
+    .line 28
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 1
+.method public final a(Ljava/lang/Object;)V
+    .locals 14
 
     .line 1
-    iget-byte p1, p0, Lus7;->a:B
+    iget-object v13, p0, Lus7;->l:Lmoa;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lus7;->b:Lys7;
+    move-object v2, p1
 
     .line 4
-    .line 5
-    packed-switch p1, :pswitch_data_0
+    check-cast v2, Lorg/telegram/tgnet/tl/TL_stars$TL_starGiftUnique;
 
+    .line 5
     .line 6
+    iget-object v0, p0, Lus7;->a:Landroid/content/Context;
+
     .line 7
     .line 8
-    iget-object p0, p0, Lys7;->h:Lws7;
+    iget v1, p0, Lus7;->b:I
 
     .line 9
     .line 10
-    invoke-interface {p0}, Lws7;->D()V
+    iget-wide v3, p0, Lus7;->c:J
 
     .line 11
     .line 12
-    .line 13
-    return-void
+    iget-object v5, p0, Lus7;->d:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
 
+    .line 13
     .line 14
-    :pswitch_0
-    iget-object p0, p0, Lys7;->h:Lws7;
+    iget-boolean v6, p0, Lus7;->e:Z
 
     .line 15
     .line 16
-    invoke-interface {p0}, Lws7;->t()V
+    iget-object v7, p0, Lus7;->f:Ls7e;
 
     .line 17
     .line 18
-    .line 19
-    return-void
+    iget-object v8, p0, Lus7;->g:Ltwe;
 
+    .line 19
     .line 20
-    :pswitch_1
-    iget-object p0, p0, Lys7;->h:Lws7;
+    iget-object v9, p0, Lus7;->h:Lq01;
 
     .line 21
     .line 22
-    invoke-interface {p0}, Lws7;->b()V
+    iget-object v10, p0, Lus7;->i:Ljava/lang/Runnable;
 
     .line 23
     .line 24
-    .line 25
-    return-void
+    iget-object v11, p0, Lus7;->j:Ljava/lang/Runnable;
 
+    .line 25
     .line 26
-    :pswitch_2
-    iget p1, p0, Lys7;->a:I
+    iget-object v12, p0, Lus7;->k:Ljr8;
 
     .line 27
     .line 28
-    const/4 v0, 0x1
+    invoke-static/range {v0 .. v13}, Lct7;->d(Landroid/content/Context;ILorg/telegram/tgnet/tl/TL_stars$TL_starGiftUnique;JLorg/telegram/tgnet/TLRPC$TL_textWithEntities;ZLs7e;Ltwe;Lq01;Ljava/lang/Runnable;Ljava/lang/Runnable;Ljr8;Lmoa;)V
 
     .line 29
-    add-int/2addr p1, v0
-
     .line 30
-    rem-int/lit8 p1, p1, 0x3
-
     .line 31
-    .line 32
-    invoke-virtual {p0, p1, v0}, Lys7;->d(IZ)V
-
-    .line 33
-    .line 34
-    .line 35
     return-void
-
-    .line 36
-    :pswitch_3
-    iget-object p0, p0, Lys7;->h:Lws7;
-
-    .line 37
-    .line 38
-    invoke-interface {p0}, Lws7;->a()V
-
-    .line 39
-    .line 40
-    .line 41
-    return-void
-
-    .line 42
-    nop
-
-    .line 43
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

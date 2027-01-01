@@ -1,314 +1,210 @@
 .class public final Lov9;
-.super Landroid/transition/Fade;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lsza;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final synthetic O:B
 
-.field public final synthetic b:Z
-
-.field public final synthetic c:Z
-
-.field public final synthetic d:Lorg/telegram/ui/SecretMediaViewer;
+.field public final synthetic P:Lxf3;
 
 
 # direct methods
-.method public constructor <init>(Lorg/telegram/ui/SecretMediaViewer;ZZB)V
+.method public synthetic constructor <init>(Lxf3;Landroid/app/Activity;Lyh4;B)V
     .locals 0
 
     .line 1
-    iput-byte p4, p0, Lov9;->a:B
+    iput-byte p4, p0, Lov9;->O:B
 
     .line 2
     .line 3
-    packed-switch p4, :pswitch_data_0
+    iput-object p1, p0, Lov9;->P:Lxf3;
 
     .line 4
     .line 5
-    .line 6
-    iput-object p1, p0, Lov9;->d:Lorg/telegram/ui/SecretMediaViewer;
-
-    .line 7
-    .line 8
-    iput-boolean p2, p0, Lov9;->b:Z
-
-    .line 9
-    .line 10
-    iput-boolean p3, p0, Lov9;->c:Z
-
-    .line 11
-    .line 12
     const/4 p1, 0x1
 
-    .line 13
-    invoke-direct {p0, p1}, Landroid/transition/Fade;-><init>(I)V
+    .line 6
+    const/4 p4, 0x0
 
-    .line 14
-    .line 15
-    .line 16
+    .line 7
+    invoke-direct {p0, p2, p3, p1, p4}, Lsza;-><init>(Landroid/content/Context;Landroid/view/View;ILs7e;)V
+
+    .line 8
+    .line 9
+    .line 10
     return-void
-
-    .line 17
-    :pswitch_0
-    iput-object p1, p0, Lov9;->d:Lorg/telegram/ui/SecretMediaViewer;
-
-    .line 18
-    .line 19
-    iput-boolean p2, p0, Lov9;->b:Z
-
-    .line 20
-    .line 21
-    iput-boolean p3, p0, Lov9;->c:Z
-
-    .line 22
-    .line 23
-    const/4 p1, 0x2
-
-    .line 24
-    invoke-direct {p0, p1}, Landroid/transition/Fade;-><init>(I)V
-
-    .line 25
-    .line 26
-    .line 27
-    return-void
-
-    .line 28
-    nop
-
-    .line 29
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
 .end method
 
 
 # virtual methods
-.method public final onAppear(Landroid/view/ViewGroup;Landroid/view/View;Landroid/transition/TransitionValues;Landroid/transition/TransitionValues;)Landroid/animation/Animator;
-    .locals 1
+.method public final setVisibility(I)V
+    .locals 3
 
     .line 1
-    iget-byte v0, p0, Lov9;->a:B
+    iget-byte v0, p0, Lov9;->O:B
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    const/16 v1, 0x8
 
     .line 4
     .line 5
-    .line 6
-    invoke-super {p0, p1, p2, p3, p4}, Landroid/transition/Fade;->onAppear(Landroid/view/ViewGroup;Landroid/view/View;Landroid/transition/TransitionValues;Landroid/transition/TransitionValues;)Landroid/animation/Animator;
+    iget-object v2, p0, Lov9;->P:Lxf3;
 
+    .line 6
     .line 7
+    packed-switch v0, :pswitch_data_0
+
     .line 8
     .line 9
-    move-result-object p0
-
     .line 10
-    return-object p0
+    iget-object v0, v2, Lbw9;->S0:Lte4;
 
     .line 11
-    :pswitch_0
-    invoke-super {p0, p1, p2, p3, p4}, Landroid/transition/Fade;->onAppear(Landroid/view/ViewGroup;Landroid/view/View;Landroid/transition/TransitionValues;Landroid/transition/TransitionValues;)Landroid/animation/Animator;
-
     .line 12
+    invoke-virtual {v0}, Landroid/view/View;->getTag()Ljava/lang/Object;
+
     .line 13
     .line 14
-    move-result-object p1
-
     .line 15
-    iget-boolean p3, p0, Lov9;->b:Z
+    move-result-object v0
 
     .line 16
+    if-eqz v0, :cond_0
+
     .line 17
-    if-eqz p3, :cond_0
-
     .line 18
-    .line 19
-    iget-boolean p3, p0, Lov9;->c:Z
+    invoke-super {p0, v1}, Lsza;->setVisibility(I)V
 
+    .line 19
     .line 20
     .line 21
-    if-nez p3, :cond_0
+    goto :goto_0
 
     .line 22
-    .line 23
-    iget-object p3, p0, Lov9;->d:Lorg/telegram/ui/SecretMediaViewer;
+    :cond_0
+    invoke-super {p0, p1}, Lsza;->setVisibility(I)V
 
+    .line 23
     .line 24
     .line 25
-    iget-object p3, p3, Lorg/telegram/ui/SecretMediaViewer;->Y:Lqa8;
+    :goto_0
+    return-void
 
     .line 26
+    :pswitch_0
+    iget-object v0, v2, Lbw9;->S0:Lte4;
+
     .line 27
-    if-ne p2, p3, :cond_0
-
     .line 28
-    .line 29
-    new-instance p2, Lsv8;
+    invoke-virtual {v0}, Landroid/view/View;->getTag()Ljava/lang/Object;
 
+    .line 29
     .line 30
     .line 31
-    const/16 p3, 0xa
+    move-result-object v0
 
     .line 32
-    .line 33
-    invoke-direct {p2, p0, p3}, Lsv8;-><init>(Ljava/lang/Object;B)V
+    if-eqz v0, :cond_1
 
+    .line 33
     .line 34
+    invoke-super {p0, v1}, Lsza;->setVisibility(I)V
+
     .line 35
     .line 36
-    invoke-virtual {p1, p2}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
-
     .line 37
+    goto :goto_1
+
     .line 38
+    :cond_1
+    invoke-super {p0, p1}, Lsza;->setVisibility(I)V
+
     .line 39
-    move-object p2, p1
-
     .line 40
-    check-cast p2, Landroid/animation/ObjectAnimator;
-
     .line 41
+    :goto_1
+    return-void
+
     .line 42
-    new-instance p3, Lzu8;
+    :pswitch_1
+    iget-object v0, v2, Lbw9;->S0:Lte4;
 
     .line 43
     .line 44
-    const/16 p4, 0x15
+    invoke-virtual {v0}, Landroid/view/View;->getTag()Ljava/lang/Object;
 
     .line 45
     .line 46
-    invoke-direct {p3, p0, p4}, Lzu8;-><init>(Ljava/lang/Object;B)V
-
     .line 47
-    .line 48
-    .line 49
-    invoke-virtual {p2, p3}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+    move-result-object v0
 
+    .line 48
+    if-eqz v0, :cond_2
+
+    .line 49
     .line 50
+    invoke-super {p0, v1}, Lsza;->setVisibility(I)V
+
     .line 51
     .line 52
-    :cond_0
-    return-object p1
-
     .line 53
+    goto :goto_2
+
+    .line 54
+    :cond_2
+    invoke-super {p0, p1}, Lsza;->setVisibility(I)V
+
+    .line 55
+    .line 56
+    .line 57
+    :goto_2
+    return-void
+
+    .line 58
+    :pswitch_2
+    iget-object v0, v2, Lbw9;->S0:Lte4;
+
+    .line 59
+    .line 60
+    invoke-virtual {v0}, Landroid/view/View;->getTag()Ljava/lang/Object;
+
+    .line 61
+    .line 62
+    .line 63
+    move-result-object v0
+
+    .line 64
+    if-eqz v0, :cond_3
+
+    .line 65
+    .line 66
+    invoke-super {p0, v1}, Lsza;->setVisibility(I)V
+
+    .line 67
+    .line 68
+    .line 69
+    goto :goto_3
+
+    .line 70
+    :cond_3
+    invoke-super {p0, p1}, Lsza;->setVisibility(I)V
+
+    .line 71
+    .line 72
+    .line 73
+    :goto_3
+    return-void
+
+    .line 74
+    nop
+
+    .line 75
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final onDisappear(Landroid/view/ViewGroup;Landroid/view/View;Landroid/transition/TransitionValues;Landroid/transition/TransitionValues;)Landroid/animation/Animator;
-    .locals 1
-
-    .line 1
-    iget-byte v0, p0, Lov9;->a:B
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0, p1, p2, p3, p4}, Landroid/transition/Fade;->onDisappear(Landroid/view/ViewGroup;Landroid/view/View;Landroid/transition/TransitionValues;Landroid/transition/TransitionValues;)Landroid/animation/Animator;
-
-    .line 7
-    .line 8
-    .line 9
-    move-result-object p0
-
-    .line 10
-    return-object p0
-
-    .line 11
-    :pswitch_0
-    invoke-super {p0, p1, p2, p3, p4}, Landroid/transition/Fade;->onDisappear(Landroid/view/ViewGroup;Landroid/view/View;Landroid/transition/TransitionValues;Landroid/transition/TransitionValues;)Landroid/animation/Animator;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p1
-
-    .line 15
-    iget-boolean p3, p0, Lov9;->b:Z
-
-    .line 16
-    .line 17
-    if-nez p3, :cond_0
-
-    .line 18
-    .line 19
-    iget-boolean p3, p0, Lov9;->c:Z
-
-    .line 20
-    .line 21
-    if-eqz p3, :cond_0
-
-    .line 22
-    .line 23
-    iget-object p3, p0, Lov9;->d:Lorg/telegram/ui/SecretMediaViewer;
-
-    .line 24
-    .line 25
-    iget-object p3, p3, Lorg/telegram/ui/SecretMediaViewer;->Y:Lqa8;
-
-    .line 26
-    .line 27
-    if-ne p2, p3, :cond_0
-
-    .line 28
-    .line 29
-    new-instance p2, Lsv8;
-
-    .line 30
-    .line 31
-    const/16 p3, 0xb
-
-    .line 32
-    .line 33
-    invoke-direct {p2, p0, p3}, Lsv8;-><init>(Ljava/lang/Object;B)V
-
-    .line 34
-    .line 35
-    .line 36
-    invoke-virtual {p1, p2}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
-
-    .line 37
-    .line 38
-    .line 39
-    move-object p2, p1
-
-    .line 40
-    check-cast p2, Landroid/animation/ObjectAnimator;
-
-    .line 41
-    .line 42
-    new-instance p3, Lzu8;
-
-    .line 43
-    .line 44
-    const/16 p4, 0x16
-
-    .line 45
-    .line 46
-    invoke-direct {p3, p0, p4}, Lzu8;-><init>(Ljava/lang/Object;B)V
-
-    .line 47
-    .line 48
-    .line 49
-    invoke-virtual {p2, p3}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
-
-    .line 50
-    .line 51
-    .line 52
-    :cond_0
-    return-object p1
-
-    .line 53
-    :pswitch_data_0
-    .packed-switch 0x1
+        :pswitch_2
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

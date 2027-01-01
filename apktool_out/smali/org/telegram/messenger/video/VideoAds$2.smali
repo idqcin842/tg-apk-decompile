@@ -1,6 +1,6 @@
 .class Lorg/telegram/messenger/video/VideoAds$2;
 .super Lorg/telegram/ui/ActionBar/e;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -44,11 +44,11 @@
     .locals 0
 
     .line 1
-    sget-object p0, Lorg/telegram/ui/LaunchActivity;->F1:Lorg/telegram/ui/LaunchActivity;
+    sget-object p0, Lorg/telegram/ui/LaunchActivity;->L1:Lorg/telegram/ui/LaunchActivity;
 
     .line 2
     .line 3
-    invoke-static {p0}, Lnl;->X(Landroid/content/Context;)Landroid/app/Activity;
+    invoke-static {p0}, Lgm;->X(Landroid/content/Context;)Landroid/app/Activity;
 
     .line 4
     .line 5
@@ -86,7 +86,7 @@
 
     .line 2
     .line 3
-    invoke-static {p0}, Lnl;->X(Landroid/content/Context;)Landroid/app/Activity;
+    invoke-static {p0}, Lgm;->X(Landroid/content/Context;)Landroid/app/Activity;
 
     .line 4
     .line 5
@@ -98,7 +98,7 @@
 
     .line 8
     .line 9
-    sget-object p0, Lorg/telegram/ui/LaunchActivity;->F1:Lorg/telegram/ui/LaunchActivity;
+    sget-object p0, Lorg/telegram/ui/LaunchActivity;->L1:Lorg/telegram/ui/LaunchActivity;
 
     .line 10
     .line 11

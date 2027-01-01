@@ -1,22 +1,51 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class sxd implements lo7 {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: a */
-    public static final sxd f68565a = new sxd();
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class sxd extends TLMethod {
+    public ysb call;
+    private int flags;
+    public Boolean join_muted;
+    public Boolean messages_enabled;
+    public boolean reset_invite_hash;
+    public Long send_paid_messages_stars;
 
-    static {
-        eqb.m6874x(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, new ygd(1)), 2)), 3)), 4)), 5)), 6)));
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return wnc.m31181a(inputSerializedData, i, z);
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "phone.toggleGroupCallSettings";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1757179150);
+        int flag = TLObject.setFlag(this.flags, 2, this.reset_invite_hash);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 1, this.join_muted != null);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 4, this.messages_enabled != null);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 8, this.send_paid_messages_stars != null);
+        this.flags = flag4;
+        outputSerializedData.writeInt32(flag4);
+        this.call.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeBool(this.join_muted.booleanValue());
         }
-        throw null;
+        if (TLObject.hasFlag(this.flags, 4)) {
+            outputSerializedData.writeBool(this.messages_enabled.booleanValue());
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            outputSerializedData.writeInt64(this.send_paid_messages_stars.longValue());
+        }
     }
 }

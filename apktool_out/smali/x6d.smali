@@ -1,190 +1,177 @@
 .class public final Lx6d;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-
-# instance fields
-.field public final synthetic a:Lla1;
-
-
-# direct methods
-.method public constructor <init>(Lla1;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lx6d;->a:Lla1;
-
-    .line 5
-    .line 6
-    return-void
-.end method
+.super Lv6d;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # virtual methods
-.method public final a()V
-    .locals 7
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    iget-object p0, p0, Lx6d;->a:Lla1;
+    const-string p0, "updates.channelDifferenceEmpty"
 
     .line 2
     .line 3
-    iget-object v0, p0, Lla1;->e:Lo9d;
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 2
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 2
+    .line 3
     .line 4
+    move-result v0
+
     .line 5
-    if-eqz v0, :cond_1
+    iput v0, p0, Lv6d;->flags:I
 
     .line 6
     .line 7
-    const/4 v1, 0x0
+    const/4 v1, 0x1
 
     .line 8
-    const/4 v2, 0x1
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 9
-    :try_start_0
-    iget-object v3, p0, Lla1;->j:Lz69;
-
     .line 10
     .line 11
-    if-eqz v3, :cond_0
+    move-result v0
 
     .line 12
-    .line 13
-    invoke-virtual {v3}, Lz69;->u()V
+    iput-boolean v0, p0, Lv6d;->isFinal:Z
 
+    .line 13
     .line 14
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
     .line 15
     .line 16
+    .line 17
+    move-result v0
+
+    .line 18
+    iput v0, p0, Lv6d;->pts:I
+
+    .line 19
+    .line 20
+    iget v0, p0, Lv6d;->flags:I
+
+    .line 21
+    .line 22
+    const/4 v1, 0x2
+
+    .line 23
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 24
+    .line 25
+    .line 26
+    move-result v0
+
+    .line 27
+    if-eqz v0, :cond_0
+
+    .line 28
+    .line 29
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 30
+    .line 31
+    .line 32
+    move-result p1
+
+    .line 33
+    iput p1, p0, Lv6d;->timeout:I
+
+    .line 34
+    .line 35
     :cond_0
-    check-cast v0, Lf9d;
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 3
+
+    .line 1
+    const v0, 0x3e11affb
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget v0, p0, Lv6d;->flags:I
+
+    .line 8
+    .line 9
+    const/4 v1, 0x1
+
+    .line 10
+    iget-boolean v2, p0, Lv6d;->isFinal:Z
+
+    .line 11
+    .line 12
+    invoke-static {v0, v1, v2}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
+
+    .line 16
+    iput v0, p0, Lv6d;->flags:I
 
     .line 17
     .line 18
-    invoke-virtual {v0}, Ls0d;->R()Landroid/os/Parcel;
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
     .line 19
     .line 20
     .line 21
-    move-result-object v3
+    iget v0, p0, Lv6d;->pts:I
 
     .line 22
-    sget v4, Lghd;->a:I
-
     .line 23
-    .line 24
-    invoke-virtual {v3, v1}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
+    .line 24
     .line 25
     .line 26
+    iget v0, p0, Lv6d;->flags:I
+
     .line 27
-    invoke-virtual {v0, v3, v2}, Ls0d;->V(Landroid/os/Parcel;I)V
-    :try_end_0
-    .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
-
     .line 28
+    const/4 v1, 0x2
+
     .line 29
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
     .line 30
-    goto :goto_0
-
     .line 31
-    :catch_0
-    move-exception v0
-
     .line 32
-    sget-object v3, Lla1;->m:Lla6;
+    move-result v0
 
     .line 33
+    if-eqz v0, :cond_0
+
     .line 34
-    const-class v4, Lo9d;
-
     .line 35
-    .line 36
-    invoke-virtual {v4}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
+    iget p0, p0, Lv6d;->timeout:I
 
+    .line 36
     .line 37
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
     .line 38
     .line 39
-    move-result-object v4
-
     .line 40
-    const/4 v5, 0x2
-
-    .line 41
-    new-array v5, v5, [Ljava/lang/Object;
-
-    .line 42
-    .line 43
-    const-string v6, "onConnected"
-
-    .line 44
-    .line 45
-    aput-object v6, v5, v1
-
-    .line 46
-    .line 47
-    aput-object v4, v5, v2
-
-    .line 48
-    .line 49
-    const-string v1, "Unable to call %s on %s."
-
-    .line 50
-    .line 51
-    invoke-virtual {v3, v0, v1, v5}, Lla6;->a(Ljava/lang/Exception;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    .line 52
-    .line 53
-    .line 54
-    :goto_0
-    iget-object p0, p0, Lla1;->l:Llne;
-
-    .line 55
-    .line 56
-    if-eqz p0, :cond_1
-
-    .line 57
-    .line 58
-    new-instance v0, Llc8;
-
-    .line 59
-    .line 60
-    const/4 v1, 0x3
-
-    .line 61
-    invoke-direct {v0, v1}, Llc8;-><init>(I)V
-
-    .line 62
-    .line 63
-    .line 64
-    new-instance v1, Laif;
-
-    .line 65
-    .line 66
-    invoke-direct {v1, v0}, Laif;-><init>(Llc8;)V
-
-    .line 67
-    .line 68
-    .line 69
-    iget-object p0, p0, Llne;->a:Ljava/lang/Object;
-
-    .line 70
-    .line 71
-    check-cast p0, Lkj2;
-
-    .line 72
-    .line 73
-    invoke-static {p0, v1}, Lkj2;->C(Lkj2;Laif;)V
-
-    .line 74
-    .line 75
-    .line 76
-    :cond_1
+    :cond_0
     return-void
 .end method

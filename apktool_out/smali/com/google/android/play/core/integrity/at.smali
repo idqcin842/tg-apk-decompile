@@ -1,16 +1,16 @@
 .class final Lcom/google/android/play/core/integrity/at;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field private final a:Lj1d;
+.field private final a:Lmqf;
 
-.field private final b:Lj1d;
+.field private final b:Lmqf;
 
 
 # direct methods
-.method public constructor <init>(Lj1d;Lj1d;)V
+.method public constructor <init>(Lmqf;Lmqf;)V
     .locals 0
 
     .line 1
@@ -19,11 +19,11 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lcom/google/android/play/core/integrity/at;->a:Lj1d;
+    iput-object p1, p0, Lcom/google/android/play/core/integrity/at;->a:Lmqf;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lcom/google/android/play/core/integrity/at;->b:Lj1d;
+    iput-object p2, p0, Lcom/google/android/play/core/integrity/at;->b:Lmqf;
 
     .line 7
     .line 8
@@ -32,11 +32,11 @@
 
 
 # virtual methods
-.method public final a(Landroid/app/Activity;Lcom/google/android/gms/tasks/TaskCompletionSource;Lv0d;)Lcom/google/android/play/core/integrity/as;
+.method public final a(Landroid/app/Activity;Lcom/google/android/gms/tasks/TaskCompletionSource;Lypf;)Lcom/google/android/play/core/integrity/as;
     .locals 7
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/play/core/integrity/at;->a:Lj1d;
+    iget-object v0, p0, Lcom/google/android/play/core/integrity/at;->a:Lmqf;
 
     .line 2
     .line 3
@@ -44,7 +44,7 @@
 
     .line 4
     .line 5
-    invoke-interface {v0}, Lj1d;->a()Ljava/lang/Object;
+    invoke-interface {v0}, Lmqf;->a()Ljava/lang/Object;
 
     .line 6
     .line 7
@@ -64,11 +64,11 @@
     .line 13
     .line 14
     .line 15
-    iget-object p0, p0, Lcom/google/android/play/core/integrity/at;->b:Lj1d;
+    iget-object p0, p0, Lcom/google/android/play/core/integrity/at;->b:Lmqf;
 
     .line 16
     .line 17
-    invoke-interface {p0}, Lj1d;->a()Ljava/lang/Object;
+    invoke-interface {p0}, Lmqf;->a()Ljava/lang/Object;
 
     .line 18
     .line 19
@@ -107,7 +107,7 @@
     move-object v6, p3
 
     .line 36
-    invoke-direct/range {v1 .. v6}, Lcom/google/android/play/core/integrity/as;-><init>(Landroid/content/Context;Lcom/google/android/play/core/integrity/k;Landroid/app/Activity;Lcom/google/android/gms/tasks/TaskCompletionSource;Lv0d;)V
+    invoke-direct/range {v1 .. v6}, Lcom/google/android/play/core/integrity/as;-><init>(Landroid/content/Context;Lcom/google/android/play/core/integrity/k;Landroid/app/Activity;Lcom/google/android/gms/tasks/TaskCompletionSource;Lypf;)V
 
     .line 37
     .line 38

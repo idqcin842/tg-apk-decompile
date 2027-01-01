@@ -1,63 +1,57 @@
 package p000;
 
-import android.graphics.Rect;
-import android.text.Layout;
 import android.view.View;
-import java.lang.ref.WeakReference;
+import android.widget.FrameLayout;
+import org.telegram.p006ui.ActionBar.C1220a;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: im */
 /* loaded from: classes2.dex */
-public final class C0434im implements InterfaceC0987km {
+public final class C0434im extends FrameLayout {
 
     /* renamed from: a */
-    public final WeakReference f30336a;
+    public boolean f30783a;
 
     /* renamed from: b */
-    public final boolean f30337b;
+    public int f30784b;
 
     /* renamed from: c */
-    public Layout f30338c;
+    public C1137oo f30785c;
 
     /* renamed from: d */
-    public C1098nm f30339d;
+    public C1137oo f30786d;
 
-    /* renamed from: e */
-    public Rect f30340e;
-
-    /* renamed from: f */
-    public C0135cm f30341f;
-
-    /* renamed from: h */
-    public tq3 f30342h;
-
-    /* renamed from: n */
-    public boolean f30343n;
-
-    /* renamed from: r */
-    public float f30344r;
-
-    /* renamed from: s */
-    public float f30345s;
-
-    /* renamed from: w */
-    public boolean f30346w;
-
-    public C0434im(View view, boolean z) {
-        this.f30336a = new WeakReference(view);
-        this.f30337b = z;
+    public C1137oo getSubtitleTextView() {
+        return this.f30786d;
     }
 
-    @Override // p000.InterfaceC0987km
-    public final void invalidate() {
-        View view = (View) this.f30336a.get();
-        if (view == null) {
-            return;
-        }
-        if (!this.f30337b || view.getParent() == null) {
-            view.invalidate();
+    public C1137oo getTitle() {
+        return this.f30785c;
+    }
+
+    @Override // android.widget.FrameLayout, android.view.ViewGroup, android.view.View
+    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
+        C1137oo c1137oo = this.f30786d;
+        C1137oo c1137oo2 = this.f30785c;
+        int m27882E = tj8.m27882E(42.0f, C1220a.getCurrentActionBarHeight(), 2) + (this.f30783a ? AbstractC0361gm.f23072m : 0);
+        int i5 = this.f30784b;
+        if (c1137oo.getVisibility() != 8) {
+            c1137oo2.layout(i5, (AbstractC0361gm.m8796M(1.0f) + m27882E) - c1137oo2.getPaddingTop(), c1137oo2.getMeasuredWidth() + i5, c1137oo2.getPaddingBottom() + ((AbstractC0361gm.m8796M(1.3f) + (c1137oo2.getTextHeight() + m27882E)) - c1137oo2.getPaddingTop()));
         } else {
-            ((View) view.getParent()).invalidate();
+            c1137oo2.layout(i5, (AbstractC0361gm.m8796M(11.0f) + m27882E) - c1137oo2.getPaddingTop(), c1137oo2.getMeasuredWidth() + i5, c1137oo2.getPaddingBottom() + ((AbstractC0361gm.m8796M(11.0f) + (c1137oo2.getTextHeight() + m27882E)) - c1137oo2.getPaddingTop()));
         }
+        c1137oo.layout(i5, AbstractC0361gm.m8796M(20.0f) + m27882E, c1137oo.getMeasuredWidth() + i5, AbstractC0361gm.m8796M(24.0f) + c1137oo.getTextHeight() + m27882E);
+    }
+
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        int size = View.MeasureSpec.getSize(i);
+        C1137oo c1137oo = this.f30785c;
+        int paddingRight = c1137oo.getPaddingRight() + size;
+        int m8796M = paddingRight - AbstractC0361gm.m8796M(16.0f);
+        c1137oo.measure(View.MeasureSpec.makeMeasureSpec(m8796M, TLObject.FLAG_31), View.MeasureSpec.makeMeasureSpec(c1137oo.getPaddingRight() + AbstractC0361gm.m8796M(32.0f), TLObject.FLAG_31));
+        this.f30786d.measure(View.MeasureSpec.makeMeasureSpec(m8796M, TLObject.FLAG_31), View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(20.0f), TLObject.FLAG_31));
+        setMeasuredDimension(paddingRight, View.MeasureSpec.getSize(i2));
     }
 }

@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_dialog_layer223;
-.super Lorg/telegram/tgnet/TLRPC$TL_dialog;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lzmb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -23,7 +23,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_dialog;-><init>()V
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 2
     .line 3
@@ -45,7 +45,7 @@
     move-result v0
 
     .line 5
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->flags:I
+    iput v0, p0, Lpmb;->flags:I
 
     .line 6
     .line 7
@@ -60,11 +60,11 @@
     move-result v0
 
     .line 12
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->pinned:Z
+    iput-boolean v0, p0, Lpmb;->pinned:Z
 
     .line 13
     .line 14
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->flags:I
+    iget v0, p0, Lpmb;->flags:I
 
     .line 15
     .line 16
@@ -80,11 +80,11 @@
     move-result v0
 
     .line 22
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->unread_mark:Z
+    iput-boolean v0, p0, Lpmb;->unread_mark:Z
 
     .line 23
     .line 24
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->flags:I
+    iget v0, p0, Lpmb;->flags:I
 
     .line 25
     .line 26
@@ -100,7 +100,7 @@
     move-result v0
 
     .line 32
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->view_forum_as_messages:Z
+    iput-boolean v0, p0, Lpmb;->view_forum_as_messages:Z
 
     .line 33
     .line 34
@@ -112,7 +112,7 @@
     move-result v0
 
     .line 38
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$Peer;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$Peer;
+    invoke-static {p1, v0, p2}, Lu6c;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lu6c;
 
     .line 39
     .line 40
@@ -120,7 +120,7 @@
     move-result-object v0
 
     .line 42
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->peer:Lorg/telegram/tgnet/TLRPC$Peer;
+    iput-object v0, p0, Lpmb;->peer:Lu6c;
 
     .line 43
     .line 44
@@ -132,7 +132,7 @@
     move-result v0
 
     .line 48
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->top_message:I
+    iput v0, p0, Lpmb;->top_message:I
 
     .line 49
     .line 50
@@ -144,7 +144,7 @@
     move-result v0
 
     .line 54
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->read_inbox_max_id:I
+    iput v0, p0, Lpmb;->read_inbox_max_id:I
 
     .line 55
     .line 56
@@ -156,7 +156,7 @@
     move-result v0
 
     .line 60
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->read_outbox_max_id:I
+    iput v0, p0, Lpmb;->read_outbox_max_id:I
 
     .line 61
     .line 62
@@ -168,7 +168,7 @@
     move-result v0
 
     .line 66
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->unread_count:I
+    iput v0, p0, Lpmb;->unread_count:I
 
     .line 67
     .line 68
@@ -180,7 +180,7 @@
     move-result v0
 
     .line 72
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->unread_mentions_count:I
+    iput v0, p0, Lpmb;->unread_mentions_count:I
 
     .line 73
     .line 74
@@ -192,7 +192,7 @@
     move-result v0
 
     .line 78
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->unread_reactions_count:I
+    iput v0, p0, Lpmb;->unread_reactions_count:I
 
     .line 79
     .line 80
@@ -204,7 +204,7 @@
     move-result v0
 
     .line 84
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$PeerNotifySettings;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$PeerNotifySettings;
+    invoke-static {p1, v0, p2}, Lz6c;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lz6c;
 
     .line 85
     .line 86
@@ -212,11 +212,11 @@
     move-result-object v0
 
     .line 88
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->notify_settings:Lorg/telegram/tgnet/TLRPC$PeerNotifySettings;
+    iput-object v0, p0, Lpmb;->notify_settings:Lz6c;
 
     .line 89
     .line 90
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->flags:I
+    iget v0, p0, Lpmb;->flags:I
 
     .line 91
     .line 92
@@ -243,12 +243,12 @@
     move-result v0
 
     .line 103
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->pts:I
+    iput v0, p0, Lpmb;->pts:I
 
     .line 104
     .line 105
     :cond_0
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->flags:I
+    iget v0, p0, Lpmb;->flags:I
 
     .line 106
     .line 107
@@ -275,7 +275,7 @@
     move-result v0
 
     .line 118
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$DraftMessage;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$DraftMessage;
+    invoke-static {p1, v0, p2}, Ldnb;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Ldnb;
 
     .line 119
     .line 120
@@ -283,12 +283,12 @@
     move-result-object v0
 
     .line 122
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->draft:Lorg/telegram/tgnet/TLRPC$DraftMessage;
+    iput-object v0, p0, Lpmb;->draft:Ldnb;
 
     .line 123
     .line 124
     :cond_1
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->flags:I
+    iget v0, p0, Lpmb;->flags:I
 
     .line 125
     .line 126
@@ -316,12 +316,12 @@
     move-result v0
 
     .line 138
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->folder_id:I
+    iput v0, p0, Lpmb;->folder_id:I
 
     .line 139
     .line 140
     :cond_2
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->flags:I
+    iget v0, p0, Lpmb;->flags:I
 
     .line 141
     .line 142
@@ -349,7 +349,7 @@
     move-result p1
 
     .line 154
-    iput p1, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->ttl_period:I
+    iput p1, p0, Lpmb;->ttl_period:I
 
     .line 155
     .line 156
@@ -371,14 +371,14 @@
     .line 5
     .line 6
     .line 7
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->flags:I
+    iget v0, p0, Lpmb;->flags:I
 
     .line 8
     .line 9
     const/4 v1, 0x4
 
     .line 10
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->pinned:Z
+    iget-boolean v2, p0, Lpmb;->pinned:Z
 
     .line 11
     .line 12
@@ -390,7 +390,7 @@
     move-result v0
 
     .line 16
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->flags:I
+    iput v0, p0, Lpmb;->flags:I
 
     .line 17
     .line 18
@@ -398,7 +398,7 @@
 
     .line 19
     .line 20
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->unread_mark:Z
+    iget-boolean v2, p0, Lpmb;->unread_mark:Z
 
     .line 21
     .line 22
@@ -410,7 +410,7 @@
     move-result v0
 
     .line 26
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->flags:I
+    iput v0, p0, Lpmb;->flags:I
 
     .line 27
     .line 28
@@ -418,7 +418,7 @@
 
     .line 29
     .line 30
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->view_forum_as_messages:Z
+    iget-boolean v2, p0, Lpmb;->view_forum_as_messages:Z
 
     .line 31
     .line 32
@@ -430,7 +430,7 @@
     move-result v0
 
     .line 36
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->flags:I
+    iput v0, p0, Lpmb;->flags:I
 
     .line 37
     .line 38
@@ -439,7 +439,7 @@
     .line 39
     .line 40
     .line 41
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->peer:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object v0, p0, Lpmb;->peer:Lu6c;
 
     .line 42
     .line 43
@@ -448,7 +448,7 @@
     .line 44
     .line 45
     .line 46
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->top_message:I
+    iget v0, p0, Lpmb;->top_message:I
 
     .line 47
     .line 48
@@ -457,7 +457,7 @@
     .line 49
     .line 50
     .line 51
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->read_inbox_max_id:I
+    iget v0, p0, Lpmb;->read_inbox_max_id:I
 
     .line 52
     .line 53
@@ -466,7 +466,7 @@
     .line 54
     .line 55
     .line 56
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->read_outbox_max_id:I
+    iget v0, p0, Lpmb;->read_outbox_max_id:I
 
     .line 57
     .line 58
@@ -475,7 +475,7 @@
     .line 59
     .line 60
     .line 61
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->unread_count:I
+    iget v0, p0, Lpmb;->unread_count:I
 
     .line 62
     .line 63
@@ -484,7 +484,7 @@
     .line 64
     .line 65
     .line 66
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->unread_mentions_count:I
+    iget v0, p0, Lpmb;->unread_mentions_count:I
 
     .line 67
     .line 68
@@ -493,7 +493,7 @@
     .line 69
     .line 70
     .line 71
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->unread_reactions_count:I
+    iget v0, p0, Lpmb;->unread_reactions_count:I
 
     .line 72
     .line 73
@@ -502,7 +502,7 @@
     .line 74
     .line 75
     .line 76
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->notify_settings:Lorg/telegram/tgnet/TLRPC$PeerNotifySettings;
+    iget-object v0, p0, Lpmb;->notify_settings:Lz6c;
 
     .line 77
     .line 78
@@ -511,7 +511,7 @@
     .line 79
     .line 80
     .line 81
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->flags:I
+    iget v0, p0, Lpmb;->flags:I
 
     .line 82
     .line 83
@@ -530,7 +530,7 @@
 
     .line 89
     .line 90
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->pts:I
+    iget v0, p0, Lpmb;->pts:I
 
     .line 91
     .line 92
@@ -540,7 +540,7 @@
     .line 94
     .line 95
     :cond_0
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->flags:I
+    iget v0, p0, Lpmb;->flags:I
 
     .line 96
     .line 97
@@ -559,7 +559,7 @@
 
     .line 103
     .line 104
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->draft:Lorg/telegram/tgnet/TLRPC$DraftMessage;
+    iget-object v0, p0, Lpmb;->draft:Ldnb;
 
     .line 105
     .line 106
@@ -569,7 +569,7 @@
     .line 108
     .line 109
     :cond_1
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->flags:I
+    iget v0, p0, Lpmb;->flags:I
 
     .line 110
     .line 111
@@ -589,7 +589,7 @@
 
     .line 118
     .line 119
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->folder_id:I
+    iget v0, p0, Lpmb;->folder_id:I
 
     .line 120
     .line 121
@@ -599,7 +599,7 @@
     .line 123
     .line 124
     :cond_2
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->flags:I
+    iget v0, p0, Lpmb;->flags:I
 
     .line 125
     .line 126
@@ -619,7 +619,7 @@
 
     .line 133
     .line 134
-    iget p0, p0, Lorg/telegram/tgnet/TLRPC$Dialog;->ttl_period:I
+    iget p0, p0, Lpmb;->ttl_period:I
 
     .line 135
     .line 136

@@ -1,73 +1,100 @@
 package p000;
 
-import java.util.Locale;
-import org.telegram.SQLite.SQLitePreparedStatement;
-import org.telegram.tgnet.NativeByteBuffer;
+import android.os.Handler;
+import android.os.Message;
+import java.util.ArrayList;
+import java.util.Iterator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class tl3 implements Runnable {
+public final /* synthetic */ class tl3 implements Handler.Callback {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f70754a;
+    public final /* synthetic */ byte f72594a;
 
     /* renamed from: b */
-    public final /* synthetic */ yl3 f70755b;
+    public final /* synthetic */ Object f72595b;
 
-    /* renamed from: c */
-    public final /* synthetic */ w07 f70756c;
-
-    public /* synthetic */ tl3(yl3 yl3Var, w07 w07Var, byte b) {
-        this.f70754a = b;
-        this.f70755b = yl3Var;
-        this.f70756c = w07Var;
+    public /* synthetic */ tl3(Object obj, byte b) {
+        this.f72594a = b;
+        this.f72595b = obj;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f70754a;
-        w07 w07Var = this.f70756c;
-        yl3 yl3Var = this.f70755b;
+    @Override // android.os.Handler.Callback
+    public final boolean handleMessage(Message message) {
+        byte b = this.f72594a;
+        Object obj = this.f72595b;
         switch (b) {
             case 0:
-                try {
-                    SQLitePreparedStatement executeFast = yl3Var.getMessagesStorage().f66100b.executeFast("DELETE FROM downloading_documents WHERE hash = ? AND id = ?");
-                    executeFast.bindInteger(1, w07Var.m28940F0().dc_id);
-                    executeFast.bindLong(2, w07Var.m28940F0().f50268id);
-                    executeFast.step();
-                    executeFast.dispose();
-                    break;
-                } catch (Exception e) {
-                    f84.m7252g(e);
-                    return;
-                }
+                ((xl3) obj).handleMessage(message);
+                return true;
             case 1:
-                try {
-                    Locale locale = Locale.ENGLISH;
-                    yl3Var.getMessagesStorage().f66100b.executeFast("UPDATE downloading_documents SET state = 1, date = " + System.currentTimeMillis() + " WHERE hash = " + w07Var.m28940F0().dc_id + " AND id = " + w07Var.m28940F0().f50268id).stepThis().dispose();
-                    yl3Var.getMessagesStorage().f66100b.executeFast("DELETE FROM downloading_documents WHERE state = 1 AND rowid NOT IN (SELECT rowid FROM downloading_documents WHERE state = 1 ORDER BY date DESC LIMIT 100)").stepThis().dispose();
-                    break;
-                } catch (Exception e2) {
-                    f84.m7252g(e2);
+                p66 p66Var = (p66) obj;
+                n66 n66Var = p66Var.f58173d;
+                n66Var.getClass();
+                Iterator it = p66Var.f58174e.iterator();
+                while (it.hasNext()) {
+                    o66 o66Var = (o66) it.next();
+                    if (!o66Var.f49564d && o66Var.f49563c) {
+                        qh4 m68i = o66Var.f49562b.m68i();
+                        o66Var.f49562b = new a11();
+                        o66Var.f49563c = false;
+                        n66Var.mo17413f(o66Var.f49561a, m68i);
+                    }
+                    udb udbVar = p66Var.f58172c;
+                    udbVar.getClass();
+                    if (udbVar.f75279a.hasMessages(1)) {
+                        return true;
+                    }
                 }
+                return true;
+            case 2:
+                hu7 hu7Var = (hu7) obj;
+                int i = message.what;
+                if (i == 1) {
+                    ((pab) hu7Var.f28207g).m22571a();
+                } else if (i == 2) {
+                    ((qab) hu7Var.f28208h).m24640a();
+                } else if (i == 3) {
+                    ((rab) hu7Var.f28209i).m25864a();
+                } else {
+                    if (i != 4) {
+                        return false;
+                    }
+                    ((sab) hu7Var.f28210j).m26814a();
+                }
+                return true;
             default:
-                try {
-                    NativeByteBuffer nativeByteBuffer = new NativeByteBuffer(w07Var.f78764k.getObjectSize());
-                    w07Var.f78764k.serializeToStream(nativeByteBuffer);
-                    SQLitePreparedStatement executeFast2 = yl3Var.getMessagesStorage().f66100b.executeFast("REPLACE INTO downloading_documents VALUES(?, ?, ?, ?, ?)");
-                    executeFast2.bindByteBuffer(1, nativeByteBuffer);
-                    executeFast2.bindInteger(2, w07Var.m28940F0().dc_id);
-                    executeFast2.bindLong(3, w07Var.m28940F0().f50268id);
-                    executeFast2.bindInteger(4, 0);
-                    executeFast2.bindLong(5, System.currentTimeMillis());
-                    executeFast2.step();
-                    executeFast2.dispose();
-                    nativeByteBuffer.reuse();
-                    break;
-                } catch (Exception e3) {
-                    f84.m7252g(e3);
-                    return;
+                ane aneVar = (ane) obj;
+                if (!aneVar.f2747B || message.what == 4) {
+                    try {
+                        int i2 = message.what;
+                        if (i2 == 1) {
+                            ArrayList arrayList = aneVar.f2757j;
+                            for (int i3 = 0; i3 < arrayList.size(); i3++) {
+                                ((x6a) arrayList.get(i3)).start();
+                            }
+                        } else if (i2 == 2) {
+                            aneVar.f2760m.add((mr9) message.obj);
+                            if (!aneVar.f2769v) {
+                                aneVar.f2756i.m28888j(3);
+                                aneVar.f2769v = true;
+                            }
+                        } else if (i2 == 3) {
+                            aneVar.m1358a();
+                        } else {
+                            if (i2 != 4) {
+                                return false;
+                            }
+                            aneVar.m1359b(message.arg1, (f44) message.obj);
+                        }
+                    } catch (f44 e) {
+                        aneVar.m1359b(2, e);
+                    } catch (RuntimeException e2) {
+                        aneVar.m1359b(2, f44.m6709d(e2));
+                    }
                 }
+                return true;
         }
     }
 }

@@ -1,50 +1,46 @@
 package p000;
 
-import android.util.Base64;
-import java.util.ArrayList;
-import java.util.List;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class tkc {
+public final class tkc extends rhc {
+    public int date;
+    public String device;
+    private int flags;
+    public long hash;
+    public String location;
+    public boolean unconfirmed;
 
-    /* renamed from: a */
-    public static final xk5 f70737a = new xk5(new int[]{0, 2, 1}, 3);
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateNewAuthorization";
+    }
 
-    /* renamed from: b */
-    public static final xk5 f70738b = new xk5(new int[]{0, 2, 1, 3, 4}, 5);
-
-    /* renamed from: c */
-    public static final xk5 f70739c = new xk5(new int[]{0, 2, 1, 5, 3, 4}, 6);
-
-    /* renamed from: d */
-    public static final xk5 f70740d = xk5.m30730c(2, 1, 6, 5, 3, 4);
-
-    /* renamed from: e */
-    public static final xk5 f70741e = xk5.m30730c(2, 1, 7, 5, 6, 3, 4);
-
-    /* renamed from: a */
-    public static bc7 m25930a(List list) {
-        ArrayList arrayList = new ArrayList();
-        for (int i = 0; i < list.size(); i++) {
-            String str = (String) list.get(i);
-            String str2 = m8c.f41573a;
-            String[] split = str.split("=", 2);
-            if (split.length != 2) {
-                pbd.m21635f("VorbisUtil", "Failed to parse Vorbis comment: ".concat(str));
-            } else if (split[0].equals("METADATA_BLOCK_PICTURE")) {
-                try {
-                    arrayList.add(lb8.m14733d(new rv7(Base64.decode(split[1], 0))));
-                } catch (RuntimeException e) {
-                    pbd.m21636g("VorbisUtil", "Failed to parse vorbis picture", e);
-                }
-            } else {
-                arrayList.add(new qkc(split[0], split[1]));
-            }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.unconfirmed = TLObject.hasFlag(readInt32, 1);
+        this.hash = inputSerializedData.readInt64(z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.date = inputSerializedData.readInt32(z);
+            this.device = inputSerializedData.readString(z);
+            this.location = inputSerializedData.readString(z);
         }
-        if (arrayList.isEmpty()) {
-            return null;
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1991136273);
+        outputSerializedData.writeInt32(this.flags);
+        outputSerializedData.writeInt64(this.hash);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeInt32(this.date);
+            outputSerializedData.writeString(this.device);
+            outputSerializedData.writeString(this.location);
         }
-        return new bc7(arrayList);
     }
 }

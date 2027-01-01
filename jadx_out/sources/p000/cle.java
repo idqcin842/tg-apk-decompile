@@ -1,31 +1,36 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public enum cle implements h8d {
-    /* JADX INFO: Fake field, exist only in values array */
-    SOURCE_UNKNOWN(0),
-    BITMAP(1),
-    /* JADX INFO: Fake field, exist only in values array */
-    BYTEARRAY(2),
-    /* JADX INFO: Fake field, exist only in values array */
-    BYTEBUFFER(3),
-    /* JADX INFO: Fake field, exist only in values array */
-    FILEPATH(4),
-    /* JADX INFO: Fake field, exist only in values array */
-    ANDROID_MEDIA_IMAGE(5);
+import android.animation.ValueAnimator;
 
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class cle implements ValueAnimator.AnimatorUpdateListener {
 
     /* renamed from: a */
-    public final byte f9008a;
+    public final /* synthetic */ byte f8920a;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    cle(int i) {
-        this.f9008a = i;
+    /* renamed from: b */
+    public final /* synthetic */ ele f8921b;
+
+    public /* synthetic */ cle(ele eleVar, byte b) {
+        this.f8920a = b;
+        this.f8921b = eleVar;
     }
 
-    @Override // p000.h8d
-    public final int zza() {
-        return this.f9008a;
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+        byte b = this.f8920a;
+        ele eleVar = this.f8921b;
+        switch (b) {
+            case 0:
+                eleVar.f15787b0 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                eleVar.m6199h();
+                eleVar.m6198g();
+                break;
+            default:
+                eleVar.f15776P = Math.max(1.0f, ((Float) valueAnimator.getAnimatedValue()).floatValue());
+                eleVar.f15794h.invalidate();
+                break;
+        }
     }
 }

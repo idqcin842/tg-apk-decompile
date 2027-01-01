@@ -1,61 +1,41 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class n1e extends aoe {
-    private static final n1e zzl;
-    private static volatile owe zzm;
-    private int zzc;
-    private boolean zze;
-    private int zzf;
-    private long zzg;
-    private long zzh;
-    private long zzi;
-    private boolean zzk;
-    private String zzd = "";
-    private String zzj = "";
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLEnumObject;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-    static {
-        n1e n1eVar = new n1e();
-        zzl = n1eVar;
-        aoe.m1648g(n1e.class, n1eVar);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class n1e extends TLMethod {
+    public byte[] body;
+    private int flags;
+    public int msg_id;
+    public long session_id;
+    public String trace_id;
+
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return TLEnumObject.TLdeserialize(inputSerializedData, i, z, new q4d((byte) 25));
     }
 
-    /* JADX WARN: Type inference failed for: r2v12, types: [java.lang.Object, owe] */
-    @Override // p000.aoe
-    /* renamed from: d */
-    public final Object mo160d(int i) {
-        owe oweVar;
-        switch (u2e.f72107a[i - 1]) {
-            case 1:
-                return new n1e();
-            case 2:
-                return new i1e(zzl);
-            case 3:
-                return new cxe(zzl, "\u0001\b\u0000\u0001\u0001\b\b\u0000\u0000\u0000\u0001ဈ\u0000\u0002ဇ\u0001\u0003ဌ\u0002\u0004ဂ\u0003\u0005ဂ\u0004\u0006ဂ\u0005\u0007ဈ\u0006\bဇ\u0007", new Object[]{"zzc", "zzd", "zze", "zzf", m3e.f41076b, "zzg", "zzh", "zzi", "zzj", "zzk"});
-            case 4:
-                return zzl;
-            case 5:
-                owe oweVar2 = zzm;
-                if (oweVar2 != null) {
-                    return oweVar2;
-                }
-                synchronized (n1e.class) {
-                    owe oweVar3 = zzm;
-                    oweVar = oweVar3;
-                    if (oweVar3 == null) {
-                        ?? wneVar = new wne();
-                        zzm = wneVar;
-                        oweVar = wneVar;
-                    }
-                }
-                return oweVar;
-            case 6:
-                return (byte) 1;
-            default:
-                p0d.m21363a();
-            case 7:
-                return null;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "wallet.tonConnectSubmitResponse";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-87655108);
+        int flag = TLObject.setFlag(this.flags, 1, this.trace_id != null);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeInt64(this.session_id);
+        outputSerializedData.writeInt32(this.msg_id);
+        outputSerializedData.writeByteArray(this.body);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeString(this.trace_id);
         }
     }
 }

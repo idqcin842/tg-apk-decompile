@@ -1,8 +1,8 @@
 package com.google.android.recaptcha.internal;
 
-import p000.p0d;
+import p000.omf;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 abstract class zzuv {
     private static volatile int zza = 100;
@@ -48,21 +48,21 @@ abstract class zzuv {
                 if (i != 0) {
                     return false;
                 }
-                p0d.m21374l("Protocol message end-group tag did not match expected tag.");
+                omf.m18732o("Protocol message end-group tag did not match expected tag.");
                 return false;
             }
             if (i3 == 5) {
                 zzd(obj, i2, zzufVar.zzf());
                 return true;
             }
-            p0d.m21372j();
+            omf.m18729l();
             return false;
         }
         Object zzb = zzb();
         int i4 = i2 << 3;
         int i5 = i + 1;
         if (i5 >= zza) {
-            p0d.m21374l("Protocol message had too many levels of nesting.  May be malicious.  Use setRecursionLimit() to increase the recursion depth limit.");
+            omf.m18732o("Protocol message had too many levels of nesting.  May be malicious.  Use setRecursionLimit() to increase the recursion depth limit.");
             return false;
         }
         while (zzufVar.zzc() != Integer.MAX_VALUE && zzk(zzb, zzufVar, i5)) {
@@ -71,7 +71,7 @@ abstract class zzuv {
             zzf(obj, i2, zzc(zzb));
             return true;
         }
-        p0d.m21374l("Protocol message end-group tag did not match expected tag.");
+        omf.m18732o("Protocol message end-group tag did not match expected tag.");
         return false;
     }
 }

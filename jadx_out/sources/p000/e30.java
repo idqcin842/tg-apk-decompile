@@ -1,42 +1,52 @@
 package p000;
 
-import java.util.ArrayList;
-import org.telegram.messenger.Utilities;
+import android.widget.FrameLayout;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 public final /* synthetic */ class e30 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f14320a;
+    public final /* synthetic */ byte f14172a;
 
     /* renamed from: b */
-    public final /* synthetic */ g30 f14321b;
+    public final /* synthetic */ g40 f14173b;
 
     /* renamed from: c */
-    public final /* synthetic */ String f14322c;
+    public final /* synthetic */ TLRPC.TL_error f14174c;
 
-    public /* synthetic */ e30(g30 g30Var, String str, byte b) {
-        this.f14320a = b;
-        this.f14321b = g30Var;
-        this.f14322c = str;
+    public /* synthetic */ e30(g40 g40Var, TLRPC.TL_error tL_error, byte b) {
+        this.f14172a = b;
+        this.f14173b = g40Var;
+        this.f14174c = tL_error;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        switch (this.f14320a) {
+        FrameLayout frameLayout;
+        s7e s7eVar;
+        byte b = this.f14172a;
+        TLRPC.TL_error tL_error = this.f14174c;
+        g40 g40Var = this.f14173b;
+        switch (b) {
             case 0:
-                g30 g30Var = this.f14321b;
-                String str = this.f14322c;
-                g30Var.f20289f = null;
-                AbstractC1097nl.m16739e3(new e30(g30Var, str, (byte) 1));
+                frameLayout = (FrameLayout) g40Var.f6392b;
+                s7eVar = g40Var.f6358K0;
+                break;
+            case 1:
+                frameLayout = (FrameLayout) g40Var.f6392b;
+                s7eVar = g40Var.f6358K0;
+                break;
+            case 2:
+                frameLayout = (FrameLayout) g40Var.f6392b;
+                s7eVar = g40Var.f6358K0;
                 break;
             default:
-                g30 g30Var2 = this.f14321b;
-                String str2 = this.f14322c;
-                g30Var2.getClass();
-                Utilities.f50157g.m10678b(new f30(g30Var2, str2, new ArrayList(g30Var2.f20291n.f25689m2)));
+                frameLayout = (FrameLayout) g40Var.f6392b;
+                s7eVar = g40Var.f6358K0;
                 break;
         }
+        tj8.m27904t(frameLayout, s7eVar, tL_error, false);
     }
 }

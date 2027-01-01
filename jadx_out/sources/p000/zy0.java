@@ -1,93 +1,55 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Typeface;
-import android.text.TextUtils;
-import android.widget.ImageView;
-import android.widget.TextView;
-import org.telegram.tgnet.TLRPC;
+import android.widget.FrameLayout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public class zy0 extends ny0 {
+public final /* synthetic */ class zy0 implements Runnable {
 
     /* renamed from: a */
-    public final kz8 f91733a;
+    public final /* synthetic */ byte f94591a;
 
     /* renamed from: b */
-    public TextView f91734b;
+    public final /* synthetic */ j01 f94592b;
 
-    /* renamed from: c */
-    public int f91735c;
-
-    public zy0(Context context, ckb ckbVar) {
-        super(context, ckbVar);
-        kz8 kz8Var = new kz8(context);
-        this.f91733a = kz8Var;
-        kz8Var.setScaleType(ImageView.ScaleType.CENTER);
-        addView(kz8Var, ame.m1241h(56.0f, 48.0f, 8388627));
-        yy0 yy0Var = new yy0(context, null, (byte) 0);
-        yy0Var.setDisablePaddingsOffset(true);
-        this.f91734b = yy0Var;
-        zk7.m32465i(yy0Var);
-        this.f91734b.setSingleLine();
-        this.f91734b.setTypeface(Typeface.SANS_SERIF);
-        this.f91734b.setTextSize(1, 15.0f);
-        this.f91734b.setEllipsize(TextUtils.TruncateAt.END);
-        this.f91734b.setPadding(0, AbstractC1097nl.m16645M(8.0f), 0, AbstractC1097nl.m16645M(8.0f));
-        addView(this.f91734b, ame.m1242i(-2.0f, -2.0f, 8388627, 56.0f, 0.0f, 16.0f, 0.0f));
-        elb.m6677F(this.f91734b, gkb.f24185vj, ckbVar);
-        setTextColor(getThemedColor(gkb.f24209wj));
-        setBackground(getThemedColor(gkb.f24161uj));
+    public /* synthetic */ zy0(j01 j01Var, byte b) {
+        this.f94591a = b;
+        this.f94592b = j01Var;
     }
 
-    /* renamed from: g */
-    public final void m32687g(int i, int i2, int i3, String... strArr) {
-        kz8 kz8Var = this.f91733a;
-        kz8Var.m14531f(i, i2, i3, null);
-        for (String str : strArr) {
-            kz8Var.m14533h(this.f91735c, str);
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f94591a;
+        j01 j01Var = this.f94592b;
+        switch (b) {
+            case 0:
+                FrameLayout frameLayout = j01Var.f32719h;
+                oz0 oz0Var = j01Var.f32716e;
+                gz0 gz0Var = j01Var.f32728q;
+                if (gz0Var != null && !oz0Var.top) {
+                    gz0Var.mo4068b(0.0f);
+                    j01Var.f32728q.mo4069c(j01Var);
+                }
+                oz0Var.transitionRunningExit = false;
+                oz0Var.onExitTransitionEnd();
+                oz0Var.onHide();
+                frameLayout.removeView(j01Var.f32717f);
+                frameLayout.removeOnLayoutChangeListener(j01Var.f32714c);
+                oz0Var.onDetach();
+                Runnable runnable = j01Var.f32734w;
+                if (runnable != null) {
+                    runnable.run();
+                    break;
+                }
+                break;
+            case 1:
+                FrameLayout frameLayout2 = j01Var.f32719h;
+                frameLayout2.removeView(j01Var.f32717f);
+                frameLayout2.removeOnLayoutChangeListener(j01Var.f32714c);
+                break;
+            default:
+                j01Var.m12822b();
+                break;
         }
-    }
-
-    @Override // p000.wy0
-    public CharSequence getAccessibilityText() {
-        return this.f91734b.getText();
-    }
-
-    /* renamed from: h */
-    public final void m32688h(int i, String... strArr) {
-        m32687g(i, 32, 32, strArr);
-    }
-
-    /* renamed from: i */
-    public final void m32689i(TLRPC.Document document, String... strArr) {
-        kz8 kz8Var = this.f91733a;
-        kz8Var.setAutoRepeat(true);
-        kz8Var.m14532g(36, 36, document);
-        for (String str : strArr) {
-            kz8Var.m14533h(this.f91735c, str);
-        }
-    }
-
-    @Override // p000.wy0
-    public final void onShow() {
-        super.onShow();
-        this.f91733a.m14529d();
-    }
-
-    public void setIconPaddingBottom(int i) {
-        this.f91733a.setLayoutParams(ame.m1242i(56.0f, 48 - i, 8388627, 0.0f, 0.0f, 0.0f, i));
-    }
-
-    public void setTextColor(int i) {
-        this.f91735c = i;
-        this.f91734b.setTextColor(i);
-    }
-
-    public zy0(int i, int i2, ckb ckbVar, Context context) {
-        this(context, ckbVar);
-        setBackground(i);
-        setTextColor(i2);
     }
 }

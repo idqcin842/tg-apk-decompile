@@ -1,60 +1,42 @@
 package p000;
 
-import java.util.function.IntSupplier;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class mp2 extends gp2 {
+public final class mp2 extends lp2 {
 
     /* renamed from: d */
-    public int f43028d;
+    public double f44668d;
 
     /* renamed from: e */
-    public IntSupplier f43029e;
+    public double f44669e;
 
     /* renamed from: f */
-    public int f43030f;
+    public double f44670f;
 
     /* renamed from: g */
-    public int f43031g;
-
-    /* renamed from: h */
-    public Integer f43032h;
+    public double f44671g;
 
     /* renamed from: u */
-    public final void m15822u() {
-        this.f43032h = 25;
-    }
-
-    /* renamed from: v */
-    public final np2 m15823v(up2 up2Var) {
-        IntSupplier mn9Var;
-        IntSupplier intSupplier = this.f43029e;
-        if (intSupplier != null) {
-            mn9Var = intSupplier;
-        } else {
-            int i = this.f43028d;
-            m9748r(i >= this.f43030f && i <= this.f43031g, Integer.valueOf(i));
-            mn9Var = new mn9(this.f43028d);
-        }
-        np2 np2Var = new np2(m9749s(), mn9Var, this.f43030f, this.f43031g, this.f43032h, this.f24612a);
-        m9747q(up2Var, np2Var);
+    public final np2 m17025u(iv6 iv6Var) {
+        double d = this.f44668d;
+        m15827r(d >= this.f44669e && d <= this.f44670f, Double.valueOf(d));
+        np2 np2Var = new np2(m15828s(), this.f44668d, this.f44669e, this.f44670f, this.f44671g, this.f41215a);
+        m15826q(iv6Var, np2Var);
         return np2Var;
     }
 
-    /* renamed from: w */
-    public final void m15824w(int i) {
-        this.f43028d = i;
-        this.f43029e = null;
+    /* renamed from: v */
+    public final void m17026v(double d) {
+        if (d >= 0.0d) {
+            this.f44671g = d;
+        } else {
+            throw new IllegalArgumentException("precision " + d);
+        }
     }
 
-    /* renamed from: x */
-    public final void m15825x(int i, int i2) {
-        if (i > i2) {
-            ix5.m12226k(AbstractC1442pw.m22207j(i, i2, "range ", ".."));
-        } else {
-            this.f43030f = i;
-            this.f43031g = i2;
-        }
+    /* renamed from: w */
+    public final void m17027w() {
+        this.f44669e = 0.0d;
+        this.f44670f = Double.MAX_VALUE;
     }
 }

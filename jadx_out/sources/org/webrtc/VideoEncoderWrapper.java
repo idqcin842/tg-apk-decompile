@@ -4,11 +4,11 @@ import org.webrtc.NativeLifecycleLock;
 import org.webrtc.VideoEncoder;
 import org.webrtc.VideoEncoderWrapper;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 class VideoEncoderWrapper {
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     interface Natives {
         void onEncodedFrame(long j, EncodedImage encodedImage);
     }
@@ -26,10 +26,10 @@ class VideoEncoderWrapper {
     }
 
     public static boolean getScalingSettingsOn(VideoEncoder.ScalingSettings scalingSettings) {
-        return scalingSettings.f55103on;
+        return scalingSettings.f56979on;
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     static class NativeEncoderCallback implements VideoEncoder.Callback {
         private final NativeLifecycleLock lifecycleLock;
 
@@ -43,7 +43,7 @@ class VideoEncoderWrapper {
         }
 
         public void invalidate() {
-            this.lifecycleLock.dispose(new C1396g((byte) 1));
+            this.lifecycleLock.dispose(new C1391g((byte) 1));
         }
 
         @Override // org.webrtc.VideoEncoder.Callback

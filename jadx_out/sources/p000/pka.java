@@ -1,48 +1,71 @@
 package p000;
 
-import java.nio.ByteBuffer;
+import android.content.Context;
+import android.graphics.PointF;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class pka extends AbstractC1042m3 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public class pka extends m36 {
 
-    /* renamed from: f */
-    public static final /* synthetic */ bj4 f57390f;
+    /* renamed from: q */
+    public final b03 f59555q;
 
-    /* renamed from: h */
-    public static final /* synthetic */ bj4 f57391h;
+    /* renamed from: r */
+    public int f59556r;
 
-    /* renamed from: e */
-    public float f57392e;
+    /* renamed from: s */
+    public float f59557s;
 
-    static {
-        u34 u34Var = new u34(pka.class, "SoundMediaHeaderBox.java");
-        f57390f = u34Var.m26294e(u34Var.m26293d("getBalance", "com.coremedia.iso.boxes.SoundMediaHeaderBox", "", "", "float"));
-        f57391h = u34Var.m26294e(u34Var.m26293d("toString", "com.coremedia.iso.boxes.SoundMediaHeaderBox", "", "", "java.lang.String"));
+    public pka(Context context) {
+        super(context);
+        this.f59555q = b03.f3706f;
+        this.f59557s = 1.0f;
     }
 
-    @Override // p000.AbstractC0304f2, p000.AbstractC1709x1
-    public final void _parseDetails(ByteBuffer byteBuffer) {
-        m7135f(byteBuffer);
-        this.f57392e = uke.m26838e(byteBuffer);
-        uke.m26839f(byteBuffer);
+    @Override // p000.m36, p000.k69
+    /* renamed from: g */
+    public final void mo1921g(View view, j69 j69Var) {
+        int m16095j = m16095j(m16098o(), view);
+        int mo10052k = mo10052k(mo5521p(), view);
+        int mo7499m = mo7499m((int) Math.sqrt((mo10052k * mo10052k) + (m16095j * m16095j)));
+        if (mo7499m > 0) {
+            j69Var.m12985b(-m16095j, -mo10052k, mo7499m, this.f59555q);
+        }
+        AbstractC0361gm.m8914i3(new uha(this, (byte) 1), Math.max(0, mo7499m));
     }
 
-    @Override // p000.AbstractC0304f2, p000.AbstractC1709x1
-    public final void getContent(ByteBuffer byteBuffer) {
-        m7138i(byteBuffer);
-        ble.m2999c(byteBuffer, this.f57392e);
-        ble.m3000d(0, byteBuffer);
+    @Override // p000.m36
+    /* renamed from: k */
+    public final int mo10052k(int i, View view) {
+        return super.mo10052k(i, view) - this.f59556r;
     }
 
-    public final String toString() {
-        g6a m26291b = u34.m26291b(f57391h, this, this);
-        a99.m624a().getClass();
-        a99.m625b(m26291b);
-        StringBuilder sb = new StringBuilder("SoundMediaHeaderBox[balance=");
-        gc1.m8878s(u34.m26291b(f57390f, this, this));
-        sb.append(this.f57392e);
-        sb.append("]");
-        return sb.toString();
+    @Override // p000.m36
+    /* renamed from: m */
+    public final int mo7499m(int i) {
+        return Math.round(Math.min(super.mo7499m(i), 500) * this.f59557s);
+    }
+
+    @Override // p000.m36
+    /* renamed from: n */
+    public final int mo16097n(int i) {
+        return Math.round(Math.min(super.mo16097n(i), xm7.f86689e2) * this.f59557s);
+    }
+
+    @Override // p000.m36
+    /* renamed from: q */
+    public final void mo16099q(j69 j69Var) {
+        PointF mo3304a = mo3304a(this.f36249a);
+        if (mo3304a == null || (mo3304a.x == 0.0f && mo3304a.y == 0.0f)) {
+            j69Var.f33410d = this.f36249a;
+            m14124h();
+            return;
+        }
+        k69.m14122b(mo3304a);
+        this.f42338k = mo3304a;
+        this.f42342o = (int) (mo3304a.x * 10000.0f);
+        this.f42343p = (int) (mo3304a.y * 10000.0f);
+        j69Var.m12985b((int) (this.f42342o * 1.2f), (int) (this.f42343p * 1.2f), (int) (mo16097n(10000) * 1.2f), this.f59555q);
     }
 }

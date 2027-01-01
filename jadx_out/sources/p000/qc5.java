@@ -1,22 +1,57 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public abstract class qc5 {
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class qc5 extends AnimatorListenerAdapter {
+
     /* renamed from: a */
-    public static int[] m22605a() {
-        return new int[]{10000, 3600, 400, 20, -10787210, -8681059, -14341066, 2000, 1800, zk7.f90516C4, 10, -2013375, -1482439, -7666429, 500, 900, zk7.f90696c3, 7, -1214690, -1214690, -6606592, zk7.f90669Y3, 600, zk7.f90707e2, 4, -1926647, -1926647, -6668800, 100, zk7.f90656W4, zk7.f90800t1, 3, -12539616, -12539616, -15244800, 50, zk7.f90520D1, 80, 2, -12147733, -12147733, -16756594, 10, 60, 60, 1, -6988581, -6988581, -11991141, 0, 30, 30, 0, -6988581, -6988581, -11991141};
-    }
+    public final /* synthetic */ byte f62582a;
 
     /* renamed from: b */
-    public static int m22606b(int i, int i2, int i3) {
-        int[] iArr = d97.m5125s1(i).f11869W3;
-        for (int i4 = 0; i4 < iArr.length / 7; i4++) {
-            int i5 = i4 * 7;
-            if (i2 >= iArr[i5]) {
-                return iArr[i5 + 1 + i3];
-            }
+    public final /* synthetic */ sc5 f62583b;
+
+    public /* synthetic */ qc5(sc5 sc5Var, byte b) {
+        this.f62582a = b;
+        this.f62583b = sc5Var;
+    }
+
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        byte b = this.f62582a;
+        sc5 sc5Var = this.f62583b;
+        switch (b) {
+            case 0:
+                if (sc5Var.f69071f0 == animator) {
+                    sc5Var.f69071f0 = null;
+                    sc5Var.m26856b();
+                    break;
+                }
+                break;
+            default:
+                if (sc5Var.f69069e0 == animator) {
+                    sc5Var.f69069e0 = null;
+                    break;
+                }
+                break;
         }
-        return 0;
+    }
+
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationStart(Animator animator) {
+        switch (this.f62582a) {
+            case 1:
+                rc5 rc5Var = this.f62583b.f69067d0;
+                if (rc5Var != null) {
+                    ((ta8) rc5Var).f71674a.f55019i0.requestLayout();
+                    break;
+                }
+                break;
+            default:
+                super.onAnimationStart(animator);
+                break;
+        }
     }
 }

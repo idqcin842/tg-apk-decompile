@@ -1,39 +1,27 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class haf extends zef {
-    private static final haf zzb;
-    private int zzd;
-    private long zze;
-    private long zzf;
-    private hff zzg = ugf.f72999d;
+import java.util.Arrays;
 
-    static {
-        haf hafVar = new haf();
-        zzb = hafVar;
-        zef.m32316e(haf.class, hafVar);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class haf implements InterfaceC0217cp {
+
+    /* renamed from: a */
+    public final byte f26344a;
+
+    public haf(w10 w10Var) {
+        this.f26344a = w10Var.f80424a;
     }
 
-    @Override // p000.zef
-    /* renamed from: h */
-    public final Object mo451h(int i, zef zefVar) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
+    public final boolean equals(Object obj) {
+        if (!(obj instanceof haf) || !fgh.m7029a(Integer.valueOf(this.f26344a), Integer.valueOf(((haf) obj).f26344a)) || !fgh.m7029a(1, 1) || !fgh.m7029a(null, null)) {
+            return false;
         }
-        if (i2 == 2) {
-            return new vgf(zzb, "\u0001\u0003\u0000\u0001\u0001\u0003\u0003\u0000\u0001\u0000\u0001ဂ\u0000\u0002ဂ\u0001\u0003\u001b", new Object[]{"zzd", "zze", "zzf", "zzg", kaf.class});
-        }
-        if (i2 == 3) {
-            return new haf();
-        }
-        if (i2 == 4) {
-            return new d9f(zzb);
-        }
-        if (i2 != 5) {
-            return null;
-        }
-        return zzb;
+        Boolean bool = Boolean.TRUE;
+        return fgh.m7029a(bool, bool);
+    }
+
+    public final int hashCode() {
+        return Arrays.hashCode(new Object[]{Integer.valueOf(this.f26344a), 1, null, Boolean.TRUE});
     }
 }

@@ -1,115 +1,49 @@
 package p000;
 
-import android.database.DataSetObserver;
-import android.view.View;
-import android.view.ViewGroup;
-import android.widget.ListAdapter;
-import android.widget.SpinnerAdapter;
+import android.content.Context;
+import android.graphics.PorterDuff;
+import android.graphics.drawable.Drawable;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: kq */
 /* loaded from: classes.dex */
-public final class C0991kq implements ListAdapter, SpinnerAdapter {
-
-    /* renamed from: a */
-    public SpinnerAdapter f37459a;
+public final class C0991kq {
 
     /* renamed from: b */
-    public ListAdapter f37460b;
+    public static final PorterDuff.Mode f38394b = PorterDuff.Mode.SRC_IN;
 
-    @Override // android.widget.ListAdapter
-    public final boolean areAllItemsEnabled() {
-        ListAdapter listAdapter = this.f37460b;
-        if (listAdapter != null) {
-            return listAdapter.areAllItemsEnabled();
+    /* renamed from: c */
+    public static C0991kq f38395c;
+
+    /* renamed from: a */
+    public ub9 f38396a;
+
+    /* renamed from: a */
+    public static synchronized C0991kq m14765a() {
+        C0991kq c0991kq;
+        synchronized (C0991kq.class) {
+            if (f38395c == null) {
+                m14766c();
+            }
+            c0991kq = f38395c;
         }
-        return true;
+        return c0991kq;
     }
 
-    @Override // android.widget.Adapter
-    public final int getCount() {
-        SpinnerAdapter spinnerAdapter = this.f37459a;
-        if (spinnerAdapter == null) {
-            return 0;
-        }
-        return spinnerAdapter.getCount();
-    }
-
-    @Override // android.widget.SpinnerAdapter
-    public final View getDropDownView(int i, View view, ViewGroup viewGroup) {
-        SpinnerAdapter spinnerAdapter = this.f37459a;
-        if (spinnerAdapter == null) {
-            return null;
-        }
-        return spinnerAdapter.getDropDownView(i, view, viewGroup);
-    }
-
-    @Override // android.widget.Adapter
-    public final Object getItem(int i) {
-        SpinnerAdapter spinnerAdapter = this.f37459a;
-        if (spinnerAdapter == null) {
-            return null;
-        }
-        return spinnerAdapter.getItem(i);
-    }
-
-    @Override // android.widget.Adapter
-    public final long getItemId(int i) {
-        SpinnerAdapter spinnerAdapter = this.f37459a;
-        if (spinnerAdapter == null) {
-            return -1L;
-        }
-        return spinnerAdapter.getItemId(i);
-    }
-
-    @Override // android.widget.Adapter
-    public final int getItemViewType(int i) {
-        return 0;
-    }
-
-    @Override // android.widget.Adapter
-    public final View getView(int i, View view, ViewGroup viewGroup) {
-        return getDropDownView(i, view, viewGroup);
-    }
-
-    @Override // android.widget.Adapter
-    public final int getViewTypeCount() {
-        return 1;
-    }
-
-    @Override // android.widget.Adapter
-    public final boolean hasStableIds() {
-        SpinnerAdapter spinnerAdapter = this.f37459a;
-        return spinnerAdapter != null && spinnerAdapter.hasStableIds();
-    }
-
-    @Override // android.widget.Adapter
-    public final boolean isEmpty() {
-        return getCount() == 0;
-    }
-
-    @Override // android.widget.ListAdapter
-    public final boolean isEnabled(int i) {
-        ListAdapter listAdapter = this.f37460b;
-        if (listAdapter != null) {
-            return listAdapter.isEnabled(i);
-        }
-        return true;
-    }
-
-    @Override // android.widget.Adapter
-    public final void registerDataSetObserver(DataSetObserver dataSetObserver) {
-        SpinnerAdapter spinnerAdapter = this.f37459a;
-        if (spinnerAdapter != null) {
-            spinnerAdapter.registerDataSetObserver(dataSetObserver);
+    /* renamed from: c */
+    public static synchronized void m14766c() {
+        synchronized (C0991kq.class) {
+            if (f38395c == null) {
+                C0991kq c0991kq = new C0991kq();
+                f38395c = c0991kq;
+                c0991kq.f38396a = ub9.m28806d();
+                f38395c.f38396a.m28818l(new C0954jq((byte) 0));
+            }
         }
     }
 
-    @Override // android.widget.Adapter
-    public final void unregisterDataSetObserver(DataSetObserver dataSetObserver) {
-        SpinnerAdapter spinnerAdapter = this.f37459a;
-        if (spinnerAdapter != null) {
-            spinnerAdapter.unregisterDataSetObserver(dataSetObserver);
-        }
+    /* renamed from: b */
+    public final synchronized Drawable m14767b(Context context, int i) {
+        return this.f38396a.m28815g(context, i);
     }
 }

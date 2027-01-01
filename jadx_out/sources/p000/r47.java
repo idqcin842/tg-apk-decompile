@@ -1,62 +1,42 @@
 package p000;
 
-import android.content.SharedPreferences;
-import org.telegram.messenger.AbstractApplicationC1159a;
-import org.telegram.messenger.BackupAgent;
-import org.telegram.messenger.Utilities;
-import org.telegram.tgnet.SerializedData;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class r47 implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class r47 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f62175a;
+    public final C1462qk f64709a;
 
     /* renamed from: b */
-    public final /* synthetic */ TLObject f62176b;
+    public final long f64710b;
 
-    public /* synthetic */ r47(TLObject tLObject, byte b) {
-        this.f62175a = b;
-        this.f62176b = tLObject;
+    public r47(C1462qk c1462qk, long j) {
+        this.f64709a = c1462qk;
+        this.f64710b = j;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f62175a;
-        TLObject tLObject = this.f62176b;
-        switch (b) {
-            case 0:
-                if (tLObject instanceof TLRPC.TL_auth_loggedOut) {
-                    TLRPC.TL_auth_loggedOut tL_auth_loggedOut = (TLRPC.TL_auth_loggedOut) tLObject;
-                    if (tL_auth_loggedOut.future_auth_token != null) {
-                        SharedPreferences sharedPreferences = AbstractApplicationC1159a.f50188b.getSharedPreferences("saved_tokens", 0);
-                        int i = sharedPreferences.getInt("count", 0);
-                        SerializedData serializedData = new SerializedData(tL_auth_loggedOut.getObjectSize());
-                        tL_auth_loggedOut.serializeToStream(serializedData);
-                        sharedPreferences.edit().putString(ug9.m26550j(i, "log_out_token_"), Utilities.m18151f(serializedData.toByteArray())).putInt("count", i + 1).apply();
-                        BackupAgent.m17932a();
-                        break;
-                    }
-                }
-                break;
-            default:
-                if (!(tLObject instanceof TLRPC.TL_help_passportConfig)) {
-                    gba.m8846n();
-                    break;
-                } else {
-                    TLRPC.TL_help_passportConfig tL_help_passportConfig = (TLRPC.TL_help_passportConfig) tLObject;
-                    String str = tL_help_passportConfig.countries_langs.data;
-                    int i2 = tL_help_passportConfig.hash;
-                    gba.f21991f0 = null;
-                    gba.f21988e0 = str;
-                    gba.f21994g0 = i2;
-                    gba.m8857y();
-                    gba.m8846n();
-                    break;
-                }
+    /* renamed from: a */
+    public static r47 m25353a() {
+        return new r47(C1462qk.m24879h(0L, EnumC1499rk.f66613a), 0L);
+    }
+
+    /* renamed from: b */
+    public static r47 m25354b(zgc zgcVar) {
+        return zgcVar == null ? m25353a() : new r47(C1462qk.m24883m(zgcVar.price), zgcVar.schedule_date);
+    }
+
+    /* renamed from: c */
+    public final zgc m25355c() {
+        zgc zgcVar = new zgc();
+        C1462qk c1462qk = this.f64709a;
+        if (c1462qk != null && !c1462qk.m24892l()) {
+            zgcVar.price = c1462qk.m24895q();
         }
+        long j = this.f64710b;
+        if (j > 0) {
+            zgcVar.schedule_date = (int) j;
+            zgcVar.flags |= 1;
+        }
+        return zgcVar;
     }
 }

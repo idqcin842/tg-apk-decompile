@@ -1,22 +1,57 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class iwe implements lo7 {
+public abstract class iwe {
 
     /* renamed from: a */
-    public static final iwe f31553a = new iwe();
+    public static final gwe f31427a;
 
     static {
-        eqb.m6874x(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, new ygd(1)), 2)));
+        f31427a = (yte.f90859e && yte.f90858d && !AbstractC1723xk.m32036a()) ? new gwe((byte) 1) : new gwe((byte) 0);
     }
 
-    @Override // p000.uy3
     /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    public static int m12158a(String str) {
+        int length = str.length();
+        int i = 0;
+        while (i < length && str.charAt(i) < 128) {
+            i++;
         }
-        throw null;
+        int i2 = length;
+        while (true) {
+            if (i >= length) {
+                break;
+            }
+            char charAt = str.charAt(i);
+            if (charAt < 2048) {
+                i2 += (127 - charAt) >>> 31;
+                i++;
+            } else {
+                int length2 = str.length();
+                int i3 = 0;
+                while (i < length2) {
+                    char charAt2 = str.charAt(i);
+                    if (charAt2 < 2048) {
+                        i3 += (127 - charAt2) >>> 31;
+                    } else {
+                        i3 += 2;
+                        if (55296 <= charAt2 && charAt2 <= 57343) {
+                            if (Character.codePointAt(str, i) < 65536) {
+                                throw new hwe(i, length2);
+                            }
+                            i++;
+                        }
+                    }
+                    i++;
+                }
+                i2 += i3;
+            }
+        }
+        if (i2 >= length) {
+            return i2;
+        }
+        omf.m18726i(i2 + 4294967296L);
+        return 0;
     }
 }

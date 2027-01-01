@@ -1,45 +1,56 @@
 package p000;
 
-import org.telegram.tgnet.InputSerializedData;
-import org.telegram.tgnet.OutputSerializedData;
-import org.telegram.tgnet.SerializedData;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import android.os.Parcel;
+import android.os.Parcelable;
+import java.util.Arrays;
+import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class of0 extends TLObject {
+public final class of0 extends AbstractC0005a4 {
+    public static final Parcelable.Creator<of0> CREATOR = new srf((byte) 21);
 
     /* renamed from: a */
-    public int f48758a;
+    public final boolean f50715a;
 
     /* renamed from: b */
-    public long f48759b;
+    public final byte[] f50716b;
 
     /* renamed from: c */
-    public TLRPC.InputStorePaymentPurpose f48760c;
+    public final String f50717c;
 
-    /* renamed from: a */
-    public static of0 m17452a(int i, SerializedData serializedData) {
-        return (of0) TLObject.TLdeserialize(of0.class, i != 495638674 ? null : new of0(), serializedData, i, true);
+    public of0(boolean z, byte[] bArr, String str) {
+        if (z) {
+            chh.m3697h(bArr);
+            chh.m3697h(str);
+        }
+        this.f50715a = z;
+        this.f50716b = bArr;
+        this.f50717c = str;
     }
 
-    @Override // org.telegram.tgnet.TLObject
-    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
-        this.f48758a = inputSerializedData.readInt32(z);
-        this.f48759b = inputSerializedData.readInt64(z);
-        if ((this.f48758a & 1) != 0) {
-            this.f48760c = TLRPC.InputStorePaymentPurpose.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (!(obj instanceof of0)) {
+            return false;
+        }
+        of0 of0Var = (of0) obj;
+        return this.f50715a == of0Var.f50715a && Arrays.equals(this.f50716b, of0Var.f50716b) && Objects.equals(this.f50717c, of0Var.f50717c);
     }
 
-    @Override // org.telegram.tgnet.TLObject
-    public final void serializeToStream(OutputSerializedData outputSerializedData) {
-        outputSerializedData.writeInt32(495638674);
-        outputSerializedData.writeInt32(this.f48758a);
-        outputSerializedData.writeInt64(this.f48759b);
-        if ((this.f48758a & 1) != 0) {
-            this.f48760c.serializeToStream(outputSerializedData);
-        }
+    public final int hashCode() {
+        return Arrays.hashCode(this.f50716b) + (Objects.hash(Boolean.valueOf(this.f50715a), this.f50717c) * 31);
+    }
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14529q(parcel, 1, 4);
+        parcel.writeInt(this.f50715a ? 1 : 0);
+        kjh.m14515c(parcel, 2, this.f50716b);
+        kjh.m14524l(parcel, 3, this.f50717c);
+        kjh.m14531s(parcel, m14530r);
     }
 }

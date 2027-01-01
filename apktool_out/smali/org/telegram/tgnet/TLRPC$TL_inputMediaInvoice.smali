@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_inputMediaInvoice;
 .super Lorg/telegram/tgnet/TLRPC$InputMedia;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -25,15 +25,15 @@
 
 .field public flags:I
 
-.field public invoice:Lorg/telegram/tgnet/TLRPC$TL_invoice;
+.field public invoice:Llyb;
 
 .field public payload:[B
 
-.field public photo:Lorg/telegram/tgnet/TLRPC$TL_inputWebDocument;
+.field public photo:Lhyb;
 
 .field public provider:Ljava/lang/String;
 
-.field public provider_data:Lorg/telegram/tgnet/TLRPC$TL_dataJSON;
+.field public provider_data:Lmmb;
 
 .field public start_param:Ljava/lang/String;
 
@@ -56,7 +56,7 @@
 
 # virtual methods
 .method public readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
-    .locals 2
+    .locals 3
 
     .line 1
     invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
@@ -110,7 +110,7 @@
     move-result v0
 
     .line 26
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     .line 27
     .line 28
@@ -122,176 +122,223 @@
     move-result v0
 
     .line 32
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$TL_inputWebDocument;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_inputWebDocument;
+    const v1, -0x6412bcb3
 
     .line 33
     .line 34
     .line 35
-    move-result-object v0
+    if-eq v1, v0, :cond_0
 
     .line 36
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaInvoice;->photo:Lorg/telegram/tgnet/TLRPC$TL_inputWebDocument;
-
     .line 37
+    const/4 v1, 0x0
+
     .line 38
-    :cond_0
-    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+    goto :goto_0
 
     .line 39
+    :cond_0
+    new-instance v1, Lhyb;
+
     .line 40
     .line 41
-    move-result v0
+    invoke-direct {v1}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 42
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$TL_invoice;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_invoice;
-
     .line 43
     .line 44
-    .line 45
-    move-result-object v0
+    new-instance v2, Ljava/util/ArrayList;
 
+    .line 45
     .line 46
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaInvoice;->invoice:Lorg/telegram/tgnet/TLRPC$TL_invoice;
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
 
     .line 47
     .line 48
-    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readByteArray(Z)[B
-
     .line 49
+    iput-object v2, v1, Lhyb;->attributes:Ljava/util/ArrayList;
+
     .line 50
     .line 51
-    move-result-object v0
+    :goto_0
+    const-string v2, "inputWebDocument"
 
     .line 52
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaInvoice;->payload:[B
-
     .line 53
-    .line 54
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaInvoice;->flags:I
+    invoke-static {v2, v1, p1, v0, p2}, Lorg/telegram/tgnet/TLObject;->TLdeserialize(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
 
+    .line 54
     .line 55
     .line 56
-    const/16 v1, 0x8
-
-    .line 57
-    .line 58
-    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
-
-    .line 59
-    .line 60
-    .line 61
-    move-result v0
-
-    .line 62
-    if-eqz v0, :cond_1
-
-    .line 63
-    .line 64
-    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
-
-    .line 65
-    .line 66
-    .line 67
     move-result-object v0
 
-    .line 68
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaInvoice;->provider:Ljava/lang/String;
+    .line 57
+    check-cast v0, Lhyb;
 
-    .line 69
-    .line 70
+    .line 58
+    .line 59
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaInvoice;->photo:Lhyb;
+
+    .line 60
+    .line 61
     :cond_1
     invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
-    .line 71
-    .line 72
-    .line 73
+    .line 62
+    .line 63
+    .line 64
     move-result v0
 
-    .line 74
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$TL_dataJSON;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_dataJSON;
+    .line 65
+    invoke-static {p1, v0, p2}, Llyb;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Llyb;
 
-    .line 75
-    .line 76
-    .line 77
+    .line 66
+    .line 67
+    .line 68
     move-result-object v0
 
-    .line 78
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaInvoice;->provider_data:Lorg/telegram/tgnet/TLRPC$TL_dataJSON;
+    .line 69
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaInvoice;->invoice:Llyb;
 
-    .line 79
-    .line 80
+    .line 70
+    .line 71
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readByteArray(Z)[B
+
+    .line 72
+    .line 73
+    .line 74
+    move-result-object v0
+
+    .line 75
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaInvoice;->payload:[B
+
+    .line 76
+    .line 77
     iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaInvoice;->flags:I
 
-    .line 81
-    .line 82
-    const/4 v1, 0x2
+    .line 78
+    .line 79
+    const/16 v1, 0x8
 
-    .line 83
+    .line 80
+    .line 81
     invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
+    .line 82
+    .line 83
     .line 84
-    .line 85
-    .line 86
     move-result v0
 
-    .line 87
+    .line 85
     if-eqz v0, :cond_2
+
+    .line 86
+    .line 87
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
 
     .line 88
     .line 89
-    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
-
     .line 90
-    .line 91
-    .line 92
     move-result-object v0
 
+    .line 91
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaInvoice;->provider:Ljava/lang/String;
+
+    .line 92
     .line 93
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaInvoice;->start_param:Ljava/lang/String;
+    :cond_2
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 94
     .line 95
-    :cond_2
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaInvoice;->flags:I
-
     .line 96
+    move-result v0
+
     .line 97
-    const/4 v1, 0x4
+    invoke-static {p1, v0, p2}, Lmmb;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lmmb;
 
     .line 98
-    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
-
     .line 99
     .line 100
+    move-result-object v0
+
     .line 101
-    move-result v0
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaInvoice;->provider_data:Lmmb;
 
     .line 102
-    if-eqz v0, :cond_3
-
     .line 103
-    .line 104
-    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaInvoice;->flags:I
 
+    .line 104
     .line 105
+    const/4 v1, 0x2
+
     .line 106
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
     .line 107
+    .line 108
+    .line 109
     move-result v0
 
-    .line 108
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$InputMedia;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$InputMedia;
-
-    .line 109
     .line 110
-    .line 111
-    move-result-object p1
+    if-eqz v0, :cond_3
 
+    .line 111
     .line 112
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaInvoice;->extend_media:Lorg/telegram/tgnet/TLRPC$InputMedia;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
 
     .line 113
     .line 114
+    .line 115
+    move-result-object v0
+
+    .line 116
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaInvoice;->start_param:Ljava/lang/String;
+
+    .line 117
+    .line 118
     :cond_3
+    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaInvoice;->flags:I
+
+    .line 119
+    .line 120
+    const/4 v1, 0x4
+
+    .line 121
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 122
+    .line 123
+    .line 124
+    move-result v0
+
+    .line 125
+    if-eqz v0, :cond_4
+
+    .line 126
+    .line 127
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 128
+    .line 129
+    .line 130
+    move-result v0
+
+    .line 131
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$InputMedia;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$InputMedia;
+
+    .line 132
+    .line 133
+    .line 134
+    move-result-object p1
+
+    .line 135
+    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaInvoice;->extend_media:Lorg/telegram/tgnet/TLRPC$InputMedia;
+
+    .line 136
+    .line 137
+    :cond_4
     return-void
 .end method
 
@@ -355,21 +402,21 @@
 
     .line 30
     .line 31
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaInvoice;->photo:Lorg/telegram/tgnet/TLRPC$TL_inputWebDocument;
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaInvoice;->photo:Lhyb;
 
     .line 32
     .line 33
-    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLRPC$TL_inputWebDocument;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    invoke-virtual {v0, p1}, Lhyb;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
     .line 34
     .line 35
     .line 36
     :cond_0
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaInvoice;->invoice:Lorg/telegram/tgnet/TLRPC$TL_invoice;
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaInvoice;->invoice:Llyb;
 
     .line 37
     .line 38
-    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLRPC$TL_invoice;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
     .line 39
     .line 40
@@ -413,11 +460,11 @@
     .line 60
     .line 61
     :cond_1
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaInvoice;->provider_data:Lorg/telegram/tgnet/TLRPC$TL_dataJSON;
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaInvoice;->provider_data:Lmmb;
 
     .line 62
     .line 63
-    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLRPC$TL_dataJSON;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    invoke-virtual {v0, p1}, Lmmb;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
     .line 64
     .line 65

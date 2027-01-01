@@ -1,49 +1,183 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
-import org.telegram.messenger.web.R;
-import org.telegram.p006ui.Components.C1257p;
-import org.telegram.p006ui.Components.ColorPicker$RadioButton;
+import android.graphics.Color;
+import android.text.TextUtils;
+import java.util.HashMap;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class pj2 extends AnimatorListenerAdapter {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public abstract class pj2 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f57298a;
+    public static final Pattern f59466a = Pattern.compile("^rgb\\((\\d{1,3}),(\\d{1,3}),(\\d{1,3})\\)$");
 
     /* renamed from: b */
-    public final /* synthetic */ C1257p f57299b;
+    public static final Pattern f59467b = Pattern.compile("^rgba\\((\\d{1,3}),(\\d{1,3}),(\\d{1,3}),(\\d{1,3})\\)$");
 
-    public /* synthetic */ pj2(C1257p c1257p, byte b) {
-        this.f57298a = b;
-        this.f57299b = c1257p;
+    /* renamed from: c */
+    public static final Pattern f59468c = Pattern.compile("^rgba\\((\\d{1,3}),(\\d{1,3}),(\\d{1,3}),(\\d*\\.?\\d*?)\\)$");
+
+    /* renamed from: d */
+    public static final HashMap f59469d;
+
+    static {
+        HashMap hashMap = new HashMap();
+        f59469d = hashMap;
+        tc1.m27707p(-984833, hashMap, "aliceblue", -332841, "antiquewhite");
+        hashMap.put("aqua", -16711681);
+        hashMap.put("aquamarine", -8388652);
+        tc1.m27707p(-983041, hashMap, "azure", -657956, "beige");
+        tc1.m27707p(-6972, hashMap, "bisque", -16777216, "black");
+        tc1.m27707p(-5171, hashMap, "blanchedalmond", -16776961, "blue");
+        tc1.m27707p(-7722014, hashMap, "blueviolet", -5952982, "brown");
+        tc1.m27707p(-2180985, hashMap, "burlywood", -10510688, "cadetblue");
+        tc1.m27707p(-8388864, hashMap, "chartreuse", -2987746, "chocolate");
+        tc1.m27707p(-32944, hashMap, "coral", -10185235, "cornflowerblue");
+        tc1.m27707p(-1828, hashMap, "cornsilk", -2354116, "crimson");
+        hashMap.put("cyan", -16711681);
+        hashMap.put("darkblue", -16777077);
+        tc1.m27707p(-16741493, hashMap, "darkcyan", -4684277, "darkgoldenrod");
+        hashMap.put("darkgray", -5658199);
+        hashMap.put("darkgreen", -16751616);
+        hashMap.put("darkgrey", -5658199);
+        hashMap.put("darkkhaki", -4343957);
+        tc1.m27707p(-7667573, hashMap, "darkmagenta", -11179217, "darkolivegreen");
+        tc1.m27707p(-29696, hashMap, "darkorange", -6737204, "darkorchid");
+        tc1.m27707p(-7667712, hashMap, "darkred", -1468806, "darksalmon");
+        tc1.m27707p(-7357297, hashMap, "darkseagreen", -12042869, "darkslateblue");
+        hashMap.put("darkslategray", -13676721);
+        hashMap.put("darkslategrey", -13676721);
+        hashMap.put("darkturquoise", -16724271);
+        hashMap.put("darkviolet", -7077677);
+        tc1.m27707p(-60269, hashMap, "deeppink", -16728065, "deepskyblue");
+        hashMap.put("dimgray", -9868951);
+        hashMap.put("dimgrey", -9868951);
+        hashMap.put("dodgerblue", -14774017);
+        hashMap.put("firebrick", -5103070);
+        tc1.m27707p(-1296, hashMap, "floralwhite", -14513374, "forestgreen");
+        hashMap.put("fuchsia", -65281);
+        hashMap.put("gainsboro", -2302756);
+        tc1.m27707p(-460545, hashMap, "ghostwhite", -10496, "gold");
+        hashMap.put("goldenrod", -2448096);
+        hashMap.put("gray", -8355712);
+        tc1.m27707p(-16744448, hashMap, "green", -5374161, "greenyellow");
+        hashMap.put("grey", -8355712);
+        hashMap.put("honeydew", -983056);
+        tc1.m27707p(-38476, hashMap, "hotpink", -3318692, "indianred");
+        tc1.m27707p(-11861886, hashMap, "indigo", -16, "ivory");
+        tc1.m27707p(-989556, hashMap, "khaki", -1644806, "lavender");
+        tc1.m27707p(-3851, hashMap, "lavenderblush", -8586240, "lawngreen");
+        tc1.m27707p(-1331, hashMap, "lemonchiffon", -5383962, "lightblue");
+        tc1.m27707p(-1015680, hashMap, "lightcoral", -2031617, "lightcyan");
+        hashMap.put("lightgoldenrodyellow", -329006);
+        hashMap.put("lightgray", -2894893);
+        hashMap.put("lightgreen", -7278960);
+        hashMap.put("lightgrey", -2894893);
+        tc1.m27707p(-18751, hashMap, "lightpink", -24454, "lightsalmon");
+        tc1.m27707p(-14634326, hashMap, "lightseagreen", -7876870, "lightskyblue");
+        hashMap.put("lightslategray", -8943463);
+        hashMap.put("lightslategrey", -8943463);
+        hashMap.put("lightsteelblue", -5192482);
+        hashMap.put("lightyellow", -32);
+        tc1.m27707p(-16711936, hashMap, "lime", -13447886, "limegreen");
+        hashMap.put("linen", -331546);
+        hashMap.put("magenta", -65281);
+        tc1.m27707p(-8388608, hashMap, "maroon", -10039894, "mediumaquamarine");
+        tc1.m27707p(-16777011, hashMap, "mediumblue", -4565549, "mediumorchid");
+        tc1.m27707p(-7114533, hashMap, "mediumpurple", -12799119, "mediumseagreen");
+        tc1.m27707p(-8689426, hashMap, "mediumslateblue", -16713062, "mediumspringgreen");
+        tc1.m27707p(-12004916, hashMap, "mediumturquoise", -3730043, "mediumvioletred");
+        tc1.m27707p(-15132304, hashMap, "midnightblue", -655366, "mintcream");
+        tc1.m27707p(-6943, hashMap, "mistyrose", -6987, "moccasin");
+        tc1.m27707p(-8531, hashMap, "navajowhite", -16777088, "navy");
+        tc1.m27707p(-133658, hashMap, "oldlace", -8355840, "olive");
+        tc1.m27707p(-9728477, hashMap, "olivedrab", -23296, "orange");
+        tc1.m27707p(-47872, hashMap, "orangered", -2461482, "orchid");
+        tc1.m27707p(-1120086, hashMap, "palegoldenrod", -6751336, "palegreen");
+        tc1.m27707p(-5247250, hashMap, "paleturquoise", -2396013, "palevioletred");
+        tc1.m27707p(-4139, hashMap, "papayawhip", -9543, "peachpuff");
+        tc1.m27707p(-3308225, hashMap, "peru", -16181, "pink");
+        tc1.m27707p(-2252579, hashMap, "plum", -5185306, "powderblue");
+        tc1.m27707p(-8388480, hashMap, "purple", -10079335, "rebeccapurple");
+        tc1.m27707p(-65536, hashMap, "red", -4419697, "rosybrown");
+        tc1.m27707p(-12490271, hashMap, "royalblue", -7650029, "saddlebrown");
+        tc1.m27707p(-360334, hashMap, "salmon", -744352, "sandybrown");
+        tc1.m27707p(-13726889, hashMap, "seagreen", -2578, "seashell");
+        tc1.m27707p(-6270419, hashMap, "sienna", -4144960, "silver");
+        tc1.m27707p(-7876885, hashMap, "skyblue", -9807155, "slateblue");
+        hashMap.put("slategray", -9404272);
+        hashMap.put("slategrey", -9404272);
+        hashMap.put("snow", -1286);
+        hashMap.put("springgreen", -16711809);
+        tc1.m27707p(-12156236, hashMap, "steelblue", -2968436, "tan");
+        tc1.m27707p(-16744320, hashMap, "teal", -2572328, "thistle");
+        tc1.m27707p(-40121, hashMap, "tomato", 0, "transparent");
+        tc1.m27707p(-12525360, hashMap, "turquoise", -1146130, "violet");
+        tc1.m27707p(-663885, hashMap, "wheat", -1, "white");
+        tc1.m27707p(-657931, hashMap, "whitesmoke", -256, "yellow");
+        hashMap.put("yellowgreen", -6632142);
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        byte b = this.f57298a;
-        C1257p c1257p = this.f57299b;
-        switch (b) {
-            case 0:
-                if (c1257p.f52313L == c1257p.f52314M) {
-                    c1257p.f52309H.setVisibility(4);
-                }
-                c1257p.f52306E = null;
-                break;
-            default:
-                ColorPicker$RadioButton[] colorPicker$RadioButtonArr = c1257p.f52341w;
-                if (c1257p.f52313L == 1) {
-                    c1257p.f52308G.setVisibility(4);
-                }
-                for (int i = 0; i < colorPicker$RadioButtonArr.length; i++) {
-                    if (colorPicker$RadioButtonArr[i].getTag(R.id.index_tag) == null) {
-                        colorPicker$RadioButtonArr[i].setVisibility(4);
-                    }
-                }
-                c1257p.f52306E = null;
-                break;
+    /* renamed from: a */
+    public static int m23034a(String str, boolean z) {
+        int parseInt;
+        fhh.m7046f(!TextUtils.isEmpty(str));
+        String replace = str.replace(" ", "");
+        if (replace.charAt(0) == '#') {
+            int parseLong = (int) Long.parseLong(replace.substring(1), 16);
+            if (replace.length() == 7) {
+                return parseLong | (-16777216);
+            }
+            if (replace.length() == 9) {
+                return ((parseLong & xm7.f86684d4) << 24) | (parseLong >>> 8);
+            }
+            vr8.m30339c();
+            return 0;
         }
+        if (replace.startsWith("rgba")) {
+            Matcher matcher = (z ? f59468c : f59467b).matcher(replace);
+            if (matcher.matches()) {
+                if (z) {
+                    String group = matcher.group(4);
+                    group.getClass();
+                    parseInt = (int) (Float.parseFloat(group) * 255.0f);
+                } else {
+                    String group2 = matcher.group(4);
+                    group2.getClass();
+                    parseInt = Integer.parseInt(group2, 10);
+                }
+                String group3 = matcher.group(1);
+                group3.getClass();
+                int parseInt2 = Integer.parseInt(group3, 10);
+                String group4 = matcher.group(2);
+                group4.getClass();
+                int parseInt3 = Integer.parseInt(group4, 10);
+                String group5 = matcher.group(3);
+                group5.getClass();
+                return Color.argb(parseInt, parseInt2, parseInt3, Integer.parseInt(group5, 10));
+            }
+        } else if (replace.startsWith("rgb")) {
+            Matcher matcher2 = f59466a.matcher(replace);
+            if (matcher2.matches()) {
+                String group6 = matcher2.group(1);
+                group6.getClass();
+                int parseInt4 = Integer.parseInt(group6, 10);
+                String group7 = matcher2.group(2);
+                group7.getClass();
+                int parseInt5 = Integer.parseInt(group7, 10);
+                String group8 = matcher2.group(3);
+                group8.getClass();
+                return Color.rgb(parseInt4, parseInt5, Integer.parseInt(group8, 10));
+            }
+        } else {
+            Integer num = (Integer) f59469d.get(sdg.m26883c(replace));
+            if (num != null) {
+                return num.intValue();
+            }
+        }
+        vr8.m30339c();
+        return 0;
     }
 }

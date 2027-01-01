@@ -1,304 +1,238 @@
 package p000;
 
-import android.content.Context;
+import android.app.Activity;
+import android.util.SparseArray;
 import java.util.ArrayList;
-import java.util.HashMap;
-import org.telegram.tgnet.ConnectionsManager;
+import java.util.HashSet;
+import org.telegram.p006ui.TwoStepVerificationActivity;
+import org.telegram.tgnet.TLObject;
 import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_bots;
-import org.telegram.tgnet.p005tl.TL_payments;
 import org.telegram.tgnet.p005tl.TL_stars;
-import org.telegram.tgnet.p005tl.TL_update;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class iq0 {
-
-    /* renamed from: m */
-    public static volatile iq0[] f30972m = new iq0[4];
-
-    /* renamed from: n */
-    public static final Object[] f30973n = new Object[4];
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class iq0 implements Runnable {
 
     /* renamed from: a */
-    public final int f30974a;
+    public final /* synthetic */ byte f31037a = 4;
 
     /* renamed from: b */
-    public final HashMap f30975b = new HashMap();
+    public final /* synthetic */ boolean f31038b;
 
     /* renamed from: c */
-    public final HashMap f30976c = new HashMap();
+    public final /* synthetic */ long f31039c;
 
     /* renamed from: d */
-    public final HashMap f30977d = new HashMap();
+    public final /* synthetic */ Object f31040d;
 
     /* renamed from: e */
-    public final HashMap f30978e = new HashMap();
+    public final /* synthetic */ Object f31041e;
 
     /* renamed from: f */
-    public final HashMap f30979f = new HashMap();
-
-    /* renamed from: g */
-    public final HashMap f30980g = new HashMap();
+    public final /* synthetic */ Object f31042f;
 
     /* renamed from: h */
-    public final HashMap f30981h = new HashMap();
+    public final /* synthetic */ Object f31043h;
 
-    /* renamed from: i */
-    public boolean f30982i;
+    /* renamed from: n */
+    public final /* synthetic */ Object f31044n;
 
-    /* renamed from: j */
-    public ArrayList f30983j;
-
-    /* renamed from: k */
-    public boolean f30984k;
-
-    /* renamed from: l */
-    public ArrayList f30985l;
-
-    static {
-        for (int i = 0; i < 4; i++) {
-            f30973n[i] = new Object();
-        }
+    public /* synthetic */ iq0(pq0 pq0Var, TLRPC.TL_error tL_error, TwoStepVerificationActivity twoStepVerificationActivity, Activity activity, boolean z, long j, TLObject tLObject) {
+        this.f31040d = pq0Var;
+        this.f31041e = tL_error;
+        this.f31042f = twoStepVerificationActivity;
+        this.f31043h = activity;
+        this.f31038b = z;
+        this.f31039c = j;
+        this.f31044n = tLObject;
     }
 
-    public iq0(int i) {
-        this.f30974a = i;
-    }
-
-    /* renamed from: g */
-    public static iq0 m12060g(int i) {
-        iq0 iq0Var;
-        iq0 iq0Var2 = f30972m[i];
-        if (iq0Var2 != null) {
-            return iq0Var2;
-        }
-        synchronized (f30973n[i]) {
-            iq0Var = f30972m[i];
-            if (iq0Var == null) {
-                iq0[] iq0VarArr = f30972m;
-                iq0 iq0Var3 = new iq0(i);
-                iq0VarArr[i] = iq0Var3;
-                iq0Var = iq0Var3;
-            }
-        }
-        return iq0Var;
-    }
-
-    /* renamed from: a */
-    public final boolean m12061a(long j) {
-        TLRPC.TL_starsRevenueStatus tL_starsRevenueStatus;
-        TLRPC.TL_payments_starsRevenueStats m12067h = m12067h(j, false);
-        return (m12067h == null || (tL_starsRevenueStatus = m12067h.status) == null || (tL_starsRevenueStatus.available_balance.amount <= 0 && tL_starsRevenueStatus.overall_revenue.amount <= 0 && tL_starsRevenueStatus.current_balance.amount <= 0)) ? false : true;
-    }
-
-    /* renamed from: b */
-    public final boolean m12062b(long j) {
-        TLRPC.TL_starsRevenueStatus tL_starsRevenueStatus;
-        TLRPC.TL_payments_starsRevenueStats m12069j = m12069j(j, false);
-        return (m12069j == null || (tL_starsRevenueStatus = m12069j.status) == null || (tL_starsRevenueStatus.current_balance.amount <= 0 && tL_starsRevenueStatus.available_balance.amount <= 0 && tL_starsRevenueStatus.overall_revenue.amount <= 0)) ? false : true;
-    }
-
-    /* renamed from: c */
-    public final TL_stars.StarsAmount m12063c(long j) {
-        TLRPC.TL_payments_starsRevenueStats m12067h = m12067h(j, false);
-        return m12067h == null ? TL_stars.StarsAmount.ofStars(0L) : m12067h.status.current_balance;
-    }
-
-    /* renamed from: d */
-    public final fq0 m12064d(long j) {
-        Long valueOf = Long.valueOf(j);
-        HashMap hashMap = this.f30980g;
-        fq0 fq0Var = (fq0) hashMap.get(valueOf);
-        if (fq0Var != null) {
-            return fq0Var;
-        }
-        Long valueOf2 = Long.valueOf(j);
-        fq0 fq0Var2 = new fq0(this.f30974a, j);
-        hashMap.put(valueOf2, fq0Var2);
-        return fq0Var2;
-    }
-
-    /* renamed from: e */
-    public final gq0 m12065e(long j) {
-        Long valueOf = Long.valueOf(j);
-        HashMap hashMap = this.f30981h;
-        gq0 gq0Var = (gq0) hashMap.get(valueOf);
-        if (gq0Var != null) {
-            return gq0Var;
-        }
-        Long valueOf2 = Long.valueOf(j);
-        gq0 gq0Var2 = new gq0(this.f30974a, j);
-        hashMap.put(valueOf2, gq0Var2);
-        return gq0Var2;
-    }
-
-    /* renamed from: f */
-    public final void m12066f(Context context, long j, long j2, v8c v8cVar) {
-        fq0 fq0Var = (fq0) this.f30980g.get(Long.valueOf(j));
-        byte b = 0;
-        if (fq0Var != null) {
-            ArrayList arrayList = fq0Var.f19329e;
-            for (int i = 0; i < arrayList.size(); i++) {
-                if (!((TL_payments.connectedBotStarRef) arrayList.get(i)).revoked && ((TL_payments.connectedBotStarRef) arrayList.get(i)).bot_id == j2) {
-                    v8cVar.mo82a((TL_payments.connectedBotStarRef) arrayList.get(i));
+    @Override // java.lang.Runnable
+    public final void run() {
+        ArrayList arrayList;
+        ArrayList arrayList2;
+        ArrayList arrayList3;
+        ArrayList arrayList4;
+        String str;
+        ArrayList arrayList5;
+        switch (this.f31037a) {
+            case 0:
+                ((pq0) this.f31040d).m23267B0((TLRPC.TL_error) this.f31041e, (TwoStepVerificationActivity) this.f31042f, (Activity) this.f31043h, this.f31038b, this.f31039c, (TLObject) this.f31044n);
+                return;
+            case 1:
+                boolean z = true;
+                dq6 dq6Var = (dq6) this.f31040d;
+                ArrayList arrayList6 = (ArrayList) this.f31041e;
+                boolean z2 = this.f31038b;
+                ArrayList arrayList7 = (ArrayList) this.f31042f;
+                ArrayList arrayList8 = (ArrayList) this.f31043h;
+                jg6 jg6Var = (jg6) this.f31044n;
+                long j = this.f31039c;
+                dq6Var.getMessagesController().m25805q4(arrayList6, z2);
+                dq6Var.getMessagesController().m25764j4(arrayList7, z2);
+                int size = arrayList8.size();
+                int i = 0;
+                boolean z3 = false;
+                while (i < size) {
+                    h27 h27Var = (h27) arrayList8.get(i);
+                    SparseArray sparseArray = (SparseArray) jg6Var.m13134f(h27.m9631E0(h27Var.f25345k));
+                    if (sparseArray != null && (arrayList = (ArrayList) sparseArray.get(h27Var.m9922j1())) != null) {
+                        int i2 = 0;
+                        while (i2 < arrayList.size()) {
+                            h27 h27Var2 = (h27) arrayList.get(i2);
+                            h27Var2.f25199C = h27Var;
+                            h27Var2.m9936m();
+                            zzb zzbVar = h27Var2.f25345k.action;
+                            if (zzbVar instanceof g2c) {
+                                h27Var2.m9966r0(null, null);
+                            } else if (zzbVar instanceof b1c) {
+                                h27Var2.m9944n0(null);
+                            } else if (zzbVar instanceof b2c) {
+                                h27Var2.m9961q0(null, false);
+                            } else if (zzbVar instanceof c2c) {
+                                h27Var2.m9961q0(null, z);
+                            }
+                            i2++;
+                            z = true;
+                        }
+                        z3 = true;
+                    }
+                    i++;
+                    z = true;
+                }
+                if (z3) {
+                    dq6Var.getNotificationCenter().m32101k(58, Long.valueOf(j), arrayList8, jg6Var);
                     return;
                 }
-            }
+                return;
+            case 2:
+                my6 my6Var = (my6) this.f31040d;
+                TLRPC.TL_error tL_error = (TLRPC.TL_error) this.f31041e;
+                TLObject tLObject = (TLObject) this.f31044n;
+                vkb vkbVar = (vkb) this.f31042f;
+                boolean z4 = this.f31038b;
+                long j2 = this.f31039c;
+                oy6 oy6Var = (oy6) this.f31043h;
+                my6Var.getClass();
+                if (tL_error == null) {
+                    jzc jzcVar = (jzc) tLObject;
+                    if (vkbVar == null && z4) {
+                        my6Var.f45355a.put(j2, jzcVar);
+                    }
+                }
+                oy6Var.run(tLObject, tL_error);
+                return;
+            case 3:
+                hua huaVar = (hua) this.f31040d;
+                mwe mweVar = (mwe) this.f31041e;
+                s3d s3dVar = (s3d) this.f31042f;
+                TL_stars.StarGift starGift = (TL_stars.StarGift) this.f31043h;
+                long j3 = this.f31039c;
+                TLRPC.TL_textWithEntities tL_textWithEntities = (TLRPC.TL_textWithEntities) this.f31044n;
+                boolean z5 = this.f31038b;
+                if (huaVar.f28257e) {
+                    huaVar.m11110f(s3dVar, starGift, j3, tL_textWithEntities, z5, mweVar);
+                    return;
+                } else {
+                    hua.m11069c("NO_BALANCE");
+                    mweVar.mo80a(Boolean.FALSE, null);
+                    return;
+                }
+            default:
+                ape apeVar = (ape) this.f31040d;
+                woe woeVar = (woe) this.f31042f;
+                TLObject tLObject2 = (TLObject) this.f31044n;
+                boolean z6 = this.f31038b;
+                TLRPC.TL_error tL_error2 = (TLRPC.TL_error) this.f31041e;
+                long j4 = this.f31039c;
+                HashSet hashSet = (HashSet) this.f31043h;
+                synchronized (apeVar) {
+                    arrayList2 = woeVar.f83478b;
+                    arrayList3 = woeVar.f83480d;
+                    arrayList4 = woeVar.f83479c;
+                    str = woeVar.f83481e;
+                }
+                if (tLObject2 instanceof a3d) {
+                    ArrayList<TLRPC.TL_textWithEntities> arrayList9 = ((a3d) tLObject2).result;
+                    int min = Math.min(arrayList3.size(), arrayList9.size());
+                    for (int i3 = 0; i3 < min; i3++) {
+                        ((qwe) arrayList3.get(i3)).mo4675a(Boolean.valueOf(z6), (Integer) arrayList2.get(i3), pne.m23146I0((TLRPC.TL_textWithEntities) arrayList4.get(i3), arrayList9.get(i3)), str);
+                    }
+                } else {
+                    if (tL_error2 == null) {
+                        arrayList5 = arrayList3;
+                    } else if ("TRANSLATIONS_DISABLED_ALT".equalsIgnoreCase(tL_error2.text)) {
+                        int i4 = 0;
+                        while (i4 < arrayList2.size()) {
+                            int intValue = ((Integer) arrayList2.get(i4)).intValue();
+                            qwe qweVar = (qwe) arrayList3.get(i4);
+                            ArrayList arrayList10 = arrayList3;
+                            String str2 = str;
+                            pne.m23151z0(((TLRPC.TL_textWithEntities) arrayList4.get(i4)).text, null, str2, new moe(apeVar, qweVar, z6, intValue, str2, j4, (byte) 1));
+                            i4++;
+                            arrayList3 = arrayList10;
+                            str = str2;
+                            arrayList4 = arrayList4;
+                        }
+                    } else {
+                        arrayList5 = arrayList3;
+                        if ("TO_LANG_INVALID".equals(tL_error2.text)) {
+                            apeVar.m1435M(j4, false);
+                            xm7.m32091e().m32101k(xm7.f86650Y4, 1, x96.m31732M0(2131743328, null));
+                        } else if ("QUOTA_EXCEEDED".equals(tL_error2.text)) {
+                            xm7.m32091e().m32101k(xm7.f86650Y4, 1, x96.m31732M0(2131743329, null));
+                        }
+                    }
+                    for (int i5 = 0; i5 < arrayList5.size(); i5++) {
+                        ((qwe) arrayList5.get(i5)).mo4675a(Boolean.valueOf(z6), (Integer) arrayList2.get(i5), null, woeVar.f83481e);
+                    }
+                }
+                synchronized (apeVar) {
+                    for (int i6 = 0; i6 < arrayList2.size(); i6++) {
+                        hashSet.remove(arrayList2.get(i6));
+                    }
+                }
+                return;
         }
-        DialogC1536sd dialogC1536sd = new DialogC1536sd(3, null, context);
-        TL_payments.getConnectedStarRefBot getconnectedstarrefbot = new TL_payments.getConnectedStarRefBot();
-        int i2 = this.f30974a;
-        getconnectedstarrefbot.peer = d97.m5125s1(i2).m5344j1(j);
-        getconnectedstarrefbot.bot = d97.m5125s1(i2).m5375o1(j2);
-        int sendRequest = ConnectionsManager.getInstance(i2).sendRequest(getconnectedstarrefbot, new dq0((Object) this, (Object) dialogC1536sd, j2, (Object) v8cVar, (byte) 0));
-        dialogC1536sd.f66261j0 = true;
-        dialogC1536sd.setOnCancelListener(new eq0(this, sendRequest, b));
-        dialogC1536sd.mo24549t(200L);
     }
 
-    /* renamed from: h */
-    public final TLRPC.TL_payments_starsRevenueStats m12067h(long j, boolean z) {
-        Long l = (Long) this.f30975b.get(Long.valueOf(j));
-        TLRPC.TL_payments_starsRevenueStats tL_payments_starsRevenueStats = (TLRPC.TL_payments_starsRevenueStats) this.f30976c.get(Long.valueOf(j));
-        if (l != null && System.currentTimeMillis() - l.longValue() <= 300000 && !z) {
-            return tL_payments_starsRevenueStats;
-        }
-        TLRPC.TL_payments_getStarsRevenueStats tL_payments_getStarsRevenueStats = new TLRPC.TL_payments_getStarsRevenueStats();
-        tL_payments_getStarsRevenueStats.dark = gkb.f23248I.m7660o();
-        int i = this.f30974a;
-        tL_payments_getStarsRevenueStats.peer = d97.m5125s1(i).m5344j1(j);
-        ConnectionsManager.getInstance(i).sendRequest(tL_payments_getStarsRevenueStats, new zp0(this, j, (byte) 0));
-        return tL_payments_starsRevenueStats;
+    public /* synthetic */ iq0(dq6 dq6Var, ArrayList arrayList, boolean z, ArrayList arrayList2, ArrayList arrayList3, jg6 jg6Var, long j) {
+        this.f31040d = dq6Var;
+        this.f31041e = arrayList;
+        this.f31038b = z;
+        this.f31042f = arrayList2;
+        this.f31043h = arrayList3;
+        this.f31044n = jg6Var;
+        this.f31039c = j;
     }
 
-    /* renamed from: i */
-    public final long m12068i(long j) {
-        TLRPC.TL_starsRevenueStatus tL_starsRevenueStatus;
-        TL_stars.StarsAmount starsAmount;
-        TLRPC.TL_payments_starsRevenueStats m12069j = m12069j(j, false);
-        if (m12069j == null || (tL_starsRevenueStatus = m12069j.status) == null || (starsAmount = tL_starsRevenueStatus.current_balance) == null) {
-            return 0L;
-        }
-        return starsAmount.amount;
+    public /* synthetic */ iq0(my6 my6Var, TLRPC.TL_error tL_error, TLObject tLObject, vkb vkbVar, boolean z, long j, oy6 oy6Var) {
+        this.f31040d = my6Var;
+        this.f31041e = tL_error;
+        this.f31044n = tLObject;
+        this.f31042f = vkbVar;
+        this.f31038b = z;
+        this.f31039c = j;
+        this.f31043h = oy6Var;
     }
 
-    /* renamed from: j */
-    public final TLRPC.TL_payments_starsRevenueStats m12069j(long j, boolean z) {
-        Long l = (Long) this.f30977d.get(Long.valueOf(j));
-        TLRPC.TL_payments_starsRevenueStats tL_payments_starsRevenueStats = (TLRPC.TL_payments_starsRevenueStats) this.f30978e.get(Long.valueOf(j));
-        if (l != null && System.currentTimeMillis() - l.longValue() <= 300000 && !z) {
-            return tL_payments_starsRevenueStats;
-        }
-        TLRPC.TL_payments_getStarsRevenueStats tL_payments_getStarsRevenueStats = new TLRPC.TL_payments_getStarsRevenueStats();
-        byte b = 1;
-        tL_payments_getStarsRevenueStats.ton = true;
-        tL_payments_getStarsRevenueStats.dark = gkb.f23248I.m7660o();
-        int i = this.f30974a;
-        tL_payments_getStarsRevenueStats.peer = d97.m5125s1(i).m5344j1(j);
-        TLRPC.ChatFull m5218N0 = d97.m5125s1(i).m5218N0(-j);
-        ConnectionsManager.getInstance(i).sendRequest(tL_payments_getStarsRevenueStats, new zp0(this, j, b), null, null, 0, m5218N0 != null ? m5218N0.stats_dc : ConnectionsManager.DEFAULT_DATACENTER_ID, 1, true);
-        return tL_payments_starsRevenueStats;
+    public /* synthetic */ iq0(hua huaVar, mwe mweVar, s3d s3dVar, TL_stars.StarGift starGift, long j, TLRPC.TL_textWithEntities tL_textWithEntities, boolean z) {
+        this.f31040d = huaVar;
+        this.f31041e = mweVar;
+        this.f31042f = s3dVar;
+        this.f31043h = starGift;
+        this.f31039c = j;
+        this.f31044n = tL_textWithEntities;
+        this.f31038b = z;
     }
 
-    /* renamed from: k */
-    public final hq0 m12070k(long j) {
-        Long valueOf = Long.valueOf(j);
-        HashMap hashMap = this.f30979f;
-        hq0 hq0Var = (hq0) hashMap.get(valueOf);
-        if (hq0Var != null) {
-            return hq0Var;
-        }
-        Long valueOf2 = Long.valueOf(j);
-        hq0 hq0Var2 = new hq0();
-        hashMap.put(valueOf2, hq0Var2);
-        return hq0Var2;
-    }
-
-    /* renamed from: l */
-    public final void m12071l(long j) {
-        hq0 m12070k = m12070k(j);
-        boolean[] zArr = m12070k.f27924d;
-        for (int i = 0; i < 3; i++) {
-            if (!zArr[i]) {
-                m12070k.f27921a[i].clear();
-                m12070k.f27923c[i] = null;
-                zArr[i] = false;
-                m12070k.f27925e[i] = false;
-                m12075p(i, j);
-            }
-        }
-    }
-
-    /* renamed from: m */
-    public final boolean m12072m(long j) {
-        return m12069j(j, false) != null;
-    }
-
-    /* renamed from: n */
-    public final void m12073n() {
-        if (this.f30982i || this.f30983j != null) {
-            return;
-        }
-        this.f30982i = true;
-        ConnectionsManager.getInstance(this.f30974a).sendRequest(new TL_bots.getAdminedBots(), new cq0(this, (byte) 1));
-    }
-
-    /* renamed from: o */
-    public final void m12074o() {
-        if (this.f30984k || this.f30985l != null) {
-            return;
-        }
-        this.f30984k = true;
-        ConnectionsManager.getInstance(this.f30974a).sendRequest(new TLRPC.TL_channels_getAdminedPublicChannels(), new cq0(this, (byte) 0));
-    }
-
-    /* renamed from: p */
-    public final void m12075p(int i, long j) {
-        hq0 m12070k = m12070k(j);
-        boolean[] zArr = m12070k.f27924d;
-        if (zArr[i] || m12070k.f27925e[i]) {
-            return;
-        }
-        zArr[i] = true;
-        TL_stars.TL_payments_getStarsTransactions tL_payments_getStarsTransactions = new TL_stars.TL_payments_getStarsTransactions();
-        int i2 = this.f30974a;
-        tL_payments_getStarsTransactions.peer = d97.m5125s1(i2).m5344j1(j);
-        tL_payments_getStarsTransactions.inbound = i == 1;
-        tL_payments_getStarsTransactions.outbound = i == 2;
-        String str = m12070k.f27923c[i];
-        tL_payments_getStarsTransactions.offset = str;
-        if (str == null) {
-            tL_payments_getStarsTransactions.offset = "";
-        }
-        ConnectionsManager.getInstance(i2).sendRequest(tL_payments_getStarsTransactions, new C1463qg((Object) this, (Object) m12070k, i, j, (byte) 1));
-    }
-
-    /* renamed from: q */
-    public final void m12076q(TL_update.TL_updateStarsRevenueStatus tL_updateStarsRevenueStatus) {
-        long m11606n = ib3.m11606n(tL_updateStarsRevenueStatus.peer);
-        if (m11606n >= 0) {
-            TLRPC.TL_payments_starsRevenueStats m12067h = m12067h(m11606n, true);
-            if (m12067h != null) {
-                m12067h.status = tL_updateStarsRevenueStatus.status;
-                zk7.m32464f(this.f30974a).m32473k(zk7.f90536F3, Long.valueOf(m11606n));
-            }
-            m12071l(m11606n);
-            return;
-        }
-        jg1 jg1Var = jg1.f34059t1;
-        if (jg1Var == null || jg1Var.f34105p0 != ib3.m11606n(tL_updateStarsRevenueStatus.peer)) {
-            return;
-        }
-        jg1 jg1Var2 = jg1.f34059t1;
-        TLRPC.TL_starsRevenueStatus tL_starsRevenueStatus = tL_updateStarsRevenueStatus.status;
-        jg1Var2.m13263M(tL_starsRevenueStatus.current_balance instanceof TL_stars.TL_starsTonAmount, tL_starsRevenueStatus);
-        jg1.f34059t1.m13262K();
-    }
-
-    /* renamed from: r */
-    public final void m12077r(long j) {
-        Long l = (Long) this.f30975b.get(Long.valueOf(j));
-        m12067h(j, l == null || System.currentTimeMillis() - l.longValue() > 30000);
+    public /* synthetic */ iq0(ape apeVar, woe woeVar, TLObject tLObject, boolean z, TLRPC.TL_error tL_error, long j, HashSet hashSet) {
+        this.f31040d = apeVar;
+        this.f31042f = woeVar;
+        this.f31044n = tLObject;
+        this.f31038b = z;
+        this.f31041e = tL_error;
+        this.f31039c = j;
+        this.f31043h = hashSet;
     }
 }

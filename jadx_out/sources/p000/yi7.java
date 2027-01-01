@@ -1,167 +1,176 @@
 package p000;
 
 import android.content.Context;
-import android.text.SpannableStringBuilder;
-import android.text.TextUtils;
-import java.util.ArrayList;
-import java.util.HashMap;
-import org.telegram.tgnet.ConnectionsManager;
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_stars;
-import org.telegram.tgnet.p005tl.TL_wallet;
-import p003j$.util.Objects;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class yi7 implements v8c {
+public abstract class yi7 extends vja implements wi7, View.OnLayoutChangeListener {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f87392a;
+    /* renamed from: a0 */
+    public final pr6 f89931a0;
 
-    /* renamed from: b */
-    public final /* synthetic */ long f87393b;
+    /* renamed from: b0 */
+    public View f89932b0;
 
-    /* renamed from: c */
-    public final /* synthetic */ int f87394c;
+    /* renamed from: c0 */
+    public xi7 f89933c0;
 
-    /* renamed from: d */
-    public final /* synthetic */ Object f87395d;
+    /* renamed from: d0 */
+    public zu0 f89934d0;
 
-    public /* synthetic */ yi7(Object obj, long j, int i, byte b) {
-        this.f87392a = b;
-        this.f87395d = obj;
-        this.f87393b = j;
-        this.f87394c = i;
+    /* renamed from: e0 */
+    public int f89935e0;
+
+    /* renamed from: f0 */
+    public boolean f89936f0;
+
+    public yi7(Context context) {
+        super(context, null);
+        this.f89931a0 = new pr6();
     }
 
-    @Override // p000.v8c
-    /* renamed from: a */
-    public final void mo82a(Object obj) {
-        byte b = this.f87392a;
-        long j = this.f87393b;
-        int i = this.f87394c;
-        Object obj2 = this.f87395d;
-        switch (b) {
-            case 0:
-                ((bj7) obj2).m2891e0(i, j, (TLRPC.TL_error) obj);
-                break;
-            case 1:
-                ar7 ar7Var = (ar7) obj2;
-                Long l = (Long) obj;
-                if (!ar7Var.f40307I) {
-                    final Context context = ar7Var.getContext();
-                    final int i2 = ar7Var.f40343a;
-                    final TL_stars.TL_starGiftUnique tL_starGiftUnique = ar7Var.f3261h1;
-                    final long j2 = ar7Var.f3262i1;
-                    long longValue = l.longValue();
-                    final ckb ckbVar = ar7Var.f40306H0;
-                    a21 a21Var = ar7Var.f3271r1;
-                    Objects.requireNonNull(a21Var);
-                    final cf7 cf7Var = new cf7(a21Var, (byte) 5);
-                    final a01 a01Var = new a01(ar7Var.f40349c, ar7Var.f40306H0);
-                    final yq7 yq7Var = new yq7(ar7Var, (byte) 1);
-                    final yq7 yq7Var2 = new yq7(ar7Var, (byte) 2);
-                    HashMap hashMap = iq7.f31026a;
-                    TL_stars.sendStarGiftOnchainOffer sendstargiftonchainoffer = new TL_stars.sendStarGiftOnchainOffer();
-                    sendstargiftonchainoffer.slug = tL_starGiftUnique.slug;
-                    final long j3 = this.f87393b;
-                    sendstargiftonchainoffer.amount = j3;
-                    sendstargiftonchainoffer.duration = i;
-                    sendstargiftonchainoffer.random_id = longValue;
-                    vq7.m27736j(tL_starGiftUnique);
-                    cf7Var.mo82a(Boolean.TRUE);
-                    ConnectionsManager.getInstance(i2).sendRequestTyped(sendstargiftonchainoffer, new ExecutorC1125oc((byte) 0), new o8c() { // from class: eq7
-                        /* JADX WARN: Multi-variable type inference failed */
-                        /* JADX WARN: Type inference failed for: r13v0 */
-                        /* JADX WARN: Type inference failed for: r13v1, types: [java.lang.String, pfb[], w11[]] */
-                        /* JADX WARN: Type inference failed for: r13v5 */
-                        @Override // p000.o8c
-                        /* renamed from: a */
-                        public final void mo1633a(Object obj3, Object obj4) {
-                            zp7 zp7Var;
-                            TL_stars.TL_payments_starGiftOnchainOfferTx tL_payments_starGiftOnchainOfferTx = (TL_stars.TL_payments_starGiftOnchainOfferTx) obj3;
-                            TLRPC.TL_error tL_error = (TLRPC.TL_error) obj4;
-                            cf7.this.mo82a(Boolean.FALSE);
-                            int i3 = i2;
-                            TL_stars.TL_starGiftUnique tL_starGiftUnique2 = tL_starGiftUnique;
-                            Context context2 = context;
-                            ckb ckbVar2 = ckbVar;
-                            a01 a01Var2 = a01Var;
-                            if (tL_payments_starGiftOnchainOfferTx == null || tL_payments_starGiftOnchainOfferTx.message == null) {
-                                if (tL_error != null && "STARGIFT_ONCHAIN_OFFER_INTENT_CONFLICT".equals(tL_error.text)) {
-                                    String str = tL_starGiftUnique2.slug;
-                                    sb7 m24352a0 = sb7.m24352a0(i3);
-                                    m24352a0.f66098a.m10678b(new u57(m24352a0, str, (byte) 25));
-                                }
-                                vq7.m27748v(context2, i3, ckbVar2, a01Var2, tL_error, null);
-                                return;
-                            }
-                            ez4 m12102p = iq7.m12102p(context2, ckbVar2, a01Var2, i3, tL_payments_starGiftOnchainOfferTx);
-                            if (m12102p == null) {
-                                return;
-                            }
-                            String m27736j = vq7.m27736j(tL_starGiftUnique2);
-                            zp7 zp7Var2 = new zp7(context2, i3, tL_starGiftUnique2, ckbVar2);
-                            long j4 = j2;
-                            String m11610r = j4 != 0 ? ib3.m11610r(i3, j4) : null;
-                            zp7Var2.m32573b1(AbstractC1097nl.m16688U2(!TextUtils.isEmpty(m11610r) ? s76.m24215a0(null, null, 2131749561, m11610r, m27736j) : s76.m24215a0(null, null, 2131749562, m27736j)), s76.m24195M0(2131749560, null));
-                            int m27734h = vq7.m27734h(tL_starGiftUnique2);
-                            long j5 = j3;
-                            long m27743q = vq7.m27743q(m27734h, j5);
-                            long j6 = m12102p.f16950b;
-                            long j7 = ((j6 + 99999) / 100000) * 100000;
-                            long max = Math.max(0L, j7 - j5);
-                            ?? r13 = 0;
-                            String m24195M0 = s76.m24195M0(2131749527, null);
-                            SpannableStringBuilder m27737k = vq7.m27737k(j5 - m27743q);
-                            qfb qfbVar = zp7Var2.f91112U1;
-                            qfbVar.m22657g(m24195M0, m27737k, null, null);
-                            if (m27743q > 0) {
-                                r13 = 0;
-                                qfbVar.m22657g(s76.m24195M0(2131749529, null), TextUtils.concat(vq7.m27737k(m27743q), " ", x11.m30026b(vq7.m27735i(m27734h), null, ckbVar2, null)), null, null);
-                            }
-                            if (j6 > j5) {
-                                qfbVar.m22657g(s76.m24195M0(2131749494, r13), vq7.m27737k(max), r13, r13);
-                            }
-                            qfbVar.m22657g(s76.m24195M0(2131749528, r13), vq7.m27737k(j7), r13, r13);
-                            qfbVar.m22657g(s76.m24195M0(2131749486, r13), m27736j, r13, r13);
-                            int i4 = tL_payments_starGiftOnchainOfferTx.expires_at;
-                            if (i4 > 0) {
-                                zp7Var = zp7Var2;
-                                qfbVar.m22657g(s76.m24195M0(2131749530, r13), s76.m24239x(i4, true), r13, r13);
-                            } else {
-                                zp7Var = zp7Var2;
-                            }
-                            TL_wallet.walletOnchainGiftActionOfferCreate walletonchaingiftactionoffercreate = new TL_wallet.walletOnchainGiftActionOfferCreate();
-                            walletonchaingiftactionoffercreate.offer_address = tL_payments_starGiftOnchainOfferTx.offer_address;
-                            if (!TextUtils.isEmpty(tL_starGiftUnique2.owner_address)) {
-                                walletonchaingiftactionoffercreate.flags |= 1;
-                                walletonchaingiftactionoffercreate.counterparty_address = tL_starGiftUnique2.owner_address;
-                            }
-                            walletonchaingiftactionoffercreate.price = j5;
-                            walletonchaingiftactionoffercreate.amount = j6;
-                            walletonchaingiftactionoffercreate.service_fee = m27743q;
-                            if (i4 > 0) {
-                                walletonchaingiftactionoffercreate.flags |= 2;
-                                walletonchaingiftactionoffercreate.expires_at = i4;
-                            }
-                            m12102p.f16956h = walletonchaingiftactionoffercreate;
-                            m12102p.f16957i = tL_starGiftUnique2;
-                            zp7 zp7Var3 = zp7Var;
-                            zp7Var3.m32572a1(AbstractC1097nl.m16688U2(s76.m24195M0(2131749533, null)));
-                            zp7Var3.f91129l2 = 2131749568;
-                            zp7Var3.m32571Z0(m12102p);
-                            zp7Var3.f91132o2 = new x25(yq7Var2, m12102p, i4, (byte) 20);
-                            zp7Var3.m32569X0(new af7(yq7Var, (byte) 18), new cf7(tL_starGiftUnique2, (byte) 4), new aq7(context2, i3, ckbVar2, zp7Var3, (byte) 1));
-                            zp7Var3.show();
-                        }
-                    });
-                    break;
-                }
-                break;
-            default:
-                ((nfa) obj2).m16363H0(i, j, (ArrayList) obj);
-                break;
+    /* renamed from: Q */
+    public final void m33018Q() {
+        View view = this.f89932b0;
+        if (view == null || this.f89933c0 == null) {
+            return;
         }
+        this.f89935e0 = (view.getMeasuredHeight() - this.f89932b0.getPaddingBottom()) - this.f89933c0.getMeasuredHeight();
+    }
+
+    @Override // p000.vi7
+    /* renamed from: k */
+    public final void mo1063k(int i, View view) {
+        this.f89931a0.f60875a = 0;
+        zu0 zu0Var = this.f89934d0;
+        if (zu0Var != null) {
+            zu0Var.onStopNestedScroll(view);
+        }
+    }
+
+    @Override // p000.wi7
+    /* renamed from: l */
+    public final void mo1064l(View view, int i, int i2, int i3, int i4, int i5, int[] iArr) {
+        xi7 xi7Var;
+        if (view != this.f89932b0 || (xi7Var = this.f89933c0) == null || ((m51) xi7Var).getListView() == null) {
+            return;
+        }
+        o59 listView = ((m51) this.f89933c0).getListView();
+        if (this.f89933c0.getTop() == this.f89935e0) {
+            iArr[1] = i4;
+            listView.scrollBy(0, i4);
+        }
+    }
+
+    @Override // p000.vi7
+    /* renamed from: n */
+    public final boolean mo1066n(View view, View view2, int i, int i2) {
+        return view.isAttachedToWindow() && i == 2;
+    }
+
+    @Override // p000.vja, android.view.ViewGroup, android.view.View
+    public final void onAttachedToWindow() {
+        super.onAttachedToWindow();
+        this.f89936f0 = true;
+        xi7 xi7Var = this.f89933c0;
+        if (xi7Var != null) {
+            xi7Var.addOnLayoutChangeListener(this);
+        }
+    }
+
+    @Override // p000.vja, android.view.ViewGroup, android.view.View
+    public final void onDetachedFromWindow() {
+        super.onDetachedFromWindow();
+        this.f89936f0 = false;
+        xi7 xi7Var = this.f89933c0;
+        if (xi7Var != null) {
+            xi7Var.removeOnLayoutChangeListener(this);
+        }
+    }
+
+    @Override // android.view.View.OnLayoutChangeListener
+    public final void onLayoutChange(View view, int i, int i2, int i3, int i4, int i5, int i6, int i7, int i8) {
+        m33018Q();
+    }
+
+    @Override // android.widget.FrameLayout, android.view.View
+    public void onMeasure(int i, int i2) {
+        super.onMeasure(i, i2);
+        m33018Q();
+    }
+
+    @Override // p000.vi7
+    /* renamed from: q */
+    public final void mo1067q(View view, View view2, int i, int i2) {
+        this.f89931a0.f60875a = i;
+    }
+
+    @Override // p000.vi7
+    /* renamed from: r */
+    public final void mo1068r(View view, int i, int i2, int[] iArr, int i3) {
+        xi7 xi7Var;
+        if (view != this.f89932b0 || (xi7Var = this.f89933c0) == null || ((m51) xi7Var).getListView() == null) {
+            return;
+        }
+        int top = this.f89933c0.getTop();
+        if (i2 >= 0) {
+            zu0 zu0Var = this.f89934d0;
+            if (zu0Var != null) {
+                zu0Var.onNestedPreScroll(view, i, i2, iArr);
+                return;
+            }
+            return;
+        }
+        if (top > this.f89935e0) {
+            if (this.f89934d0 == null || this.f89932b0.canScrollVertically(i2)) {
+                return;
+            }
+            this.f89934d0.onNestedScroll(view, 0, 0, i, i2);
+            return;
+        }
+        o59 listView = ((m51) this.f89933c0).getListView();
+        int m15170K0 = ((l36) listView.getLayoutManager()).m15170K0();
+        if (m15170K0 != -1) {
+            o69 m1297N = listView.m1297N(m15170K0);
+            int top2 = m1297N != null ? m1297N.f49577a.getTop() : -1;
+            int paddingTop = listView.getPaddingTop();
+            if (top2 == paddingTop && m15170K0 == 0) {
+                return;
+            }
+            iArr[1] = m15170K0 != 0 ? i2 : Math.max(i2, top2 - paddingTop);
+            listView.scrollBy(0, i2);
+        }
+    }
+
+    public void setBottomSheetContainerView(zu0 zu0Var) {
+        this.f89934d0 = zu0Var;
+    }
+
+    public void setChildLayout(xi7 xi7Var) {
+        if (this.f89933c0 != xi7Var) {
+            this.f89933c0 = xi7Var;
+            if (this.f89936f0 && xi7Var != null) {
+                m51 m51Var = (m51) xi7Var;
+                if (m51Var.getListView() != null) {
+                    m51Var.getListView().addOnLayoutChangeListener(this);
+                }
+            }
+        }
+        m33018Q();
+    }
+
+    public void setTargetListView(View view) {
+        this.f89932b0 = view;
+        m33018Q();
+    }
+
+    @Override // android.view.ViewGroup, android.view.ViewParent
+    public final void onStopNestedScroll(View view) {
+    }
+
+    @Override // p000.vi7
+    /* renamed from: m */
+    public final void mo1065m(View view, int i, int i2, int i3, int i4, int i5) {
     }
 }

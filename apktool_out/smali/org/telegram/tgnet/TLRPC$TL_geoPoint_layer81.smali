@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_geoPoint_layer81;
-.super Lorg/telegram/tgnet/TLRPC$TL_geoPoint;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Llpb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -23,7 +23,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_geoPoint;-><init>()V
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 2
     .line 3
@@ -45,7 +45,7 @@
     move-result-wide v0
 
     .line 5
-    iput-wide v0, p0, Lorg/telegram/tgnet/TLRPC$GeoPoint;->_long:D
+    iput-wide v0, p0, Lkpb;->_long:D
 
     .line 6
     .line 7
@@ -57,7 +57,7 @@
     move-result-wide p1
 
     .line 11
-    iput-wide p1, p0, Lorg/telegram/tgnet/TLRPC$GeoPoint;->lat:D
+    iput-wide p1, p0, Lkpb;->lat:D
 
     .line 12
     .line 13
@@ -78,7 +78,7 @@
     .line 5
     .line 6
     .line 7
-    iget-wide v0, p0, Lorg/telegram/tgnet/TLRPC$GeoPoint;->_long:D
+    iget-wide v0, p0, Lkpb;->_long:D
 
     .line 8
     .line 9
@@ -87,7 +87,7 @@
     .line 10
     .line 11
     .line 12
-    iget-wide v0, p0, Lorg/telegram/tgnet/TLRPC$GeoPoint;->lat:D
+    iget-wide v0, p0, Lkpb;->lat:D
 
     .line 13
     .line 14

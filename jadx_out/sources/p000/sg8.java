@@ -1,47 +1,63 @@
 package p000;
 
+import android.graphics.Canvas;
+import android.text.TextUtils;
 import android.view.View;
-import android.widget.RelativeLayout;
-import org.telegram.p006ui.PopupNotificationActivity;
-import org.telegram.tgnet.TLObject;
+import org.telegram.p006ui.Components.RadialProgress2;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class sg8 extends RelativeLayout {
+public final class sg8 extends kg8 {
 
+    /* renamed from: b */
+    public final h27 f69394b;
+
+    /* renamed from: c */
+    public final RadialProgress2 f69395c;
+
+    public sg8(h27 h27Var) {
+        this.f69394b = h27Var;
+        RadialProgress2 radialProgress2 = new RadialProgress2(null, null);
+        this.f69395c = radialProgress2;
+        TLRPC.Document m9806I0 = h27Var.m9806I0();
+        if (h27.m9724j3(m9806I0)) {
+            TLRPC.PhotoSize m24569y = q94.m24569y(m9806I0.thumbs, AbstractC0361gm.m8796M(22.0f), true, null, false);
+            radialProgress2.m20166i(q94.m24569y(m9806I0.thumbs, AbstractC0361gm.m8796M(44.0f), true, m24569y, true), m24569y, m9806I0, h27Var);
+        } else {
+            String m9751u0 = h27.m9751u0(m9806I0, true);
+            if (TextUtils.isEmpty(m9751u0)) {
+                radialProgress2.m20165h(null, null, null);
+            } else {
+                radialProgress2.m20164g(m9751u0);
+            }
+        }
+        radialProgress2.m20163f(w7e.f81384Te, w7e.f81407Ue, w7e.f81664fd, w7e.f81688gd);
+    }
+
+    @Override // p000.kg8
     /* renamed from: a */
-    public final /* synthetic */ PopupNotificationActivity f66560a;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public sg8(PopupNotificationActivity popupNotificationActivity, PopupNotificationActivity popupNotificationActivity2) {
-        super(popupNotificationActivity2);
-        this.f66560a = popupNotificationActivity;
+    public final void mo14427a(View view) {
+        super.mo14427a(view);
+        RadialProgress2 radialProgress2 = this.f69395c;
+        radialProgress2.m20169l(view);
+        radialProgress2.m20161d();
+        radialProgress2.setIcon(0, false, false);
     }
 
-    @Override // android.widget.RelativeLayout, android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
-        super.onLayout(z, i, i2, i3, i4);
-        for (int i5 = 0; i5 < getChildCount(); i5++) {
-            View childAt = getChildAt(i5);
-            if (childAt.getTag() instanceof String) {
-                int left = childAt.getLeft();
-                PopupNotificationActivity popupNotificationActivity = this.f66560a;
-                childAt.layout(left, AbstractC1097nl.m16645M(3.0f) + popupNotificationActivity.f53346b.getTop(), childAt.getRight(), popupNotificationActivity.f53346b.getBottom());
-            }
-        }
+    @Override // p000.kg8
+    /* renamed from: b */
+    public final void mo14428b() {
+        super.mo14428b();
+        this.f69395c.m20162e();
     }
 
-    @Override // android.widget.RelativeLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        super.onMeasure(i, i2);
-        PopupNotificationActivity popupNotificationActivity = this.f66560a;
-        int measuredWidth = popupNotificationActivity.f53346b.getMeasuredWidth();
-        int measuredHeight = popupNotificationActivity.f53346b.getMeasuredHeight();
-        for (int i3 = 0; i3 < getChildCount(); i3++) {
-            View childAt = getChildAt(i3);
-            if (childAt.getTag() instanceof String) {
-                childAt.measure(View.MeasureSpec.makeMeasureSpec(measuredWidth, TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(measuredHeight - AbstractC1097nl.m16645M(3.0f), TLObject.FLAG_30));
-            }
-        }
+    @Override // p000.kg8
+    /* renamed from: c */
+    public final void mo14429c(Canvas canvas, int i, int i2) {
+        RadialProgress2 radialProgress2 = this.f69395c;
+        radialProgress2.setCircleRadius(i / 2);
+        radialProgress2.m20172o(0, 0, i, i2);
+        radialProgress2.draw(canvas);
     }
 }

@@ -14,12 +14,12 @@ import org.webrtc.EncodedImage;
 import org.webrtc.ThreadUtils;
 import org.webrtc.VideoDecoder;
 import org.webrtc.VideoFrame;
-import p000.ix5;
-import p000.nw6;
-import p000.ug9;
-import p000.ws6;
+import p000.ax6;
+import p000.fk6;
+import p000.kp5;
+import p000.kx8;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 class AndroidVideoDecoder implements VideoDecoder, VideoSink {
     private static final int DEQUEUE_INPUT_TIMEOUT_US = 500000;
@@ -52,7 +52,7 @@ class AndroidVideoDecoder implements VideoDecoder, VideoSink {
     private final Object dimensionLock = new Object();
     private final Object renderedTextureMetadataLock = new Object();
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     private static class DecodedTextureMetadata {
         final Integer decodeTimeMs;
         final long presentationTimestampUs;
@@ -63,7 +63,7 @@ class AndroidVideoDecoder implements VideoDecoder, VideoSink {
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     private static class FrameInfo {
         final long decodeStartTimeMs;
         final int rotation;
@@ -76,10 +76,10 @@ class AndroidVideoDecoder implements VideoDecoder, VideoSink {
 
     public AndroidVideoDecoder(MediaCodecWrapperFactory mediaCodecWrapperFactory, String str, VideoCodecMimeType videoCodecMimeType, int i, EglBase.Context context) {
         if (!isSupportedColorFormat(i)) {
-            ix5.m12226k(ug9.m26550j(i, "Unsupported color format: "));
+            kp5.m14729j(kx8.m14955m(i, "Unsupported color format: "));
             throw null;
         }
-        Logging.m20926d(TAG, "ctor name: " + str + " type: " + videoCodecMimeType + " color format: " + i + " context: " + context);
+        Logging.m21928d(TAG, "ctor name: " + str + " type: " + videoCodecMimeType + " color format: " + i + " context: " + context);
         this.mediaCodecWrapperFactory = mediaCodecWrapperFactory;
         this.codecName = str;
         this.codecType = videoCodecMimeType;
@@ -90,7 +90,7 @@ class AndroidVideoDecoder implements VideoDecoder, VideoSink {
 
     private VideoFrame.Buffer copyI420Buffer(ByteBuffer byteBuffer, int i, int i2, int i3, int i4) {
         if (i % 2 != 0) {
-            nw6.m17088f(ug9.m26550j(i, "Stride is not divisible by two: "));
+            ax6.m1733e(kx8.m14955m(i, "Stride is not divisible by two: "));
             return null;
         }
         int i5 = (i3 + 1) / 2;
@@ -100,8 +100,8 @@ class AndroidVideoDecoder implements VideoDecoder, VideoSink {
         int i9 = i * i2;
         int i10 = i7 * i6;
         int i11 = i9 + i10;
-        int m29767y = ws6.m29767y(i7, i2, 2, i9);
-        int i12 = m29767y + i10;
+        int m7157A = fk6.m7157A(i7, i2, 2, i9);
+        int i12 = m7157A + i10;
         VideoFrame.I420Buffer allocateI420Buffer = allocateI420Buffer(i3, i4);
         try {
             byteBuffer.limit(i8);
@@ -117,17 +117,17 @@ class AndroidVideoDecoder implements VideoDecoder, VideoSink {
                 dataU.put(byteBuffer);
             }
             byteBuffer.limit(i12);
-            byteBuffer.position(m29767y);
+            byteBuffer.position(m7157A);
             copyPlane(byteBuffer.slice(), i7, allocateI420Buffer.getDataV(), allocateI420Buffer.getStrideV(), i5, i6);
             if (i2 % 2 == 1) {
-                byteBuffer.position(((i6 - 1) * i7) + m29767y);
+                byteBuffer.position(((i6 - 1) * i7) + m7157A);
                 ByteBuffer dataV = allocateI420Buffer.getDataV();
                 dataV.position(allocateI420Buffer.getStrideV() * i6);
                 dataV.put(byteBuffer);
             }
             return allocateI420Buffer;
         } catch (RuntimeException e) {
-            Logging.m20928e(TAG, "copyI420Buffer failed", e);
+            Logging.m21930e(TAG, "copyI420Buffer failed", e);
             return allocateI420Buffer;
         }
     }
@@ -168,7 +168,7 @@ class AndroidVideoDecoder implements VideoDecoder, VideoSink {
         }
         int i7 = bufferInfo.size;
         if (i7 < ((i3 * i4) * 3) / 2) {
-            Logging.m20927e(TAG, "Insufficient output buffer size: " + bufferInfo.size);
+            Logging.m21929e(TAG, "Insufficient output buffer size: " + bufferInfo.size);
             return;
         }
         if (i7 < ((i5 * i4) * 3) / 2 && i6 == i4 && i5 > i3) {
@@ -207,9 +207,9 @@ class AndroidVideoDecoder implements VideoDecoder, VideoSink {
 
     private VideoCodecStatus initDecodeInternal(int i, int i2) {
         this.decoderThreadChecker.checkIsOnValidThread();
-        Logging.m20926d(TAG, "initDecodeInternal name: " + this.codecName + " type: " + this.codecType + " width: " + i + " height: " + i2 + " color format: " + this.colorFormat);
+        Logging.m21928d(TAG, "initDecodeInternal name: " + this.codecName + " type: " + this.codecType + " width: " + i + " height: " + i2 + " color format: " + this.colorFormat);
         if (this.outputThread != null) {
-            Logging.m20927e(TAG, "initDecodeInternal called while the codec is already running");
+            Logging.m21929e(TAG, "initDecodeInternal called while the codec is already running");
             return VideoCodecStatus.FALLBACK_SOFTWARE;
         }
         this.width = i;
@@ -233,15 +233,15 @@ class AndroidVideoDecoder implements VideoDecoder, VideoSink {
                 Thread createOutputThread = createOutputThread(this.codec, countDownLatch);
                 this.outputThread = createOutputThread;
                 createOutputThread.start();
-                Logging.m20926d(TAG, "initDecodeInternal done");
+                Logging.m21928d(TAG, "initDecodeInternal done");
                 return VideoCodecStatus.OK;
             } catch (IllegalArgumentException | IllegalStateException e) {
-                Logging.m20928e(TAG, "initDecode failed", e);
+                Logging.m21930e(TAG, "initDecode failed", e);
                 release();
                 return VideoCodecStatus.FALLBACK_SOFTWARE;
             }
         } catch (IOException | IllegalArgumentException | IllegalStateException unused) {
-            Logging.m20927e(TAG, "Cannot create media decoder " + this.codecName);
+            Logging.m21929e(TAG, "Cannot create media decoder " + this.codecName);
             return VideoCodecStatus.FALLBACK_SOFTWARE;
         }
     }
@@ -259,7 +259,7 @@ class AndroidVideoDecoder implements VideoDecoder, VideoSink {
         int integer;
         int integer2;
         this.outputThreadChecker.checkIsOnValidThread();
-        Logging.m20926d(TAG, "Decoder format changed: " + mediaFormat);
+        Logging.m21928d(TAG, "Decoder format changed: " + mediaFormat);
         if (mediaFormat.containsKey("crop-left") && mediaFormat.containsKey("crop-right") && mediaFormat.containsKey("crop-bottom") && mediaFormat.containsKey("crop-top")) {
             integer = (mediaFormat.getInteger("crop-right") + 1) - mediaFormat.getInteger("crop-left");
             integer2 = (mediaFormat.getInteger("crop-bottom") + 1) - mediaFormat.getInteger("crop-top");
@@ -274,7 +274,7 @@ class AndroidVideoDecoder implements VideoDecoder, VideoSink {
                     return;
                 }
                 if (integer <= 0 || integer2 <= 0) {
-                    Logging.m20930w(TAG, "Unexpected format dimensions. Configured " + this.width + "*" + this.height + ". New " + integer + "*" + integer2 + ". Skip it");
+                    Logging.m21932w(TAG, "Unexpected format dimensions. Configured " + this.width + "*" + this.height + ". New " + integer + "*" + integer2 + ". Skip it");
                     return;
                 }
                 this.width = integer;
@@ -282,7 +282,7 @@ class AndroidVideoDecoder implements VideoDecoder, VideoSink {
             }
             if (this.surfaceTextureHelper == null && mediaFormat.containsKey("color-format")) {
                 this.colorFormat = mediaFormat.getInteger("color-format");
-                Logging.m20926d(TAG, "Color: 0x" + Integer.toHexString(this.colorFormat));
+                Logging.m21928d(TAG, "Color: 0x" + Integer.toHexString(this.colorFormat));
                 if (!isSupportedColorFormat(this.colorFormat)) {
                     stopOnOutputThread(new IllegalStateException("Unsupported color format: " + this.colorFormat));
                     return;
@@ -295,7 +295,7 @@ class AndroidVideoDecoder implements VideoDecoder, VideoSink {
                 if (mediaFormat.containsKey("slice-height")) {
                     this.sliceHeight = mediaFormat.getInteger("slice-height");
                 }
-                Logging.m20926d(TAG, "Frame stride and slice height: " + this.stride + " x " + this.sliceHeight);
+                Logging.m21928d(TAG, "Frame stride and slice height: " + this.stride + " x " + this.sliceHeight);
                 this.stride = Math.max(this.width, this.stride);
                 this.sliceHeight = Math.max(this.height, this.sliceHeight);
             }
@@ -311,36 +311,36 @@ class AndroidVideoDecoder implements VideoDecoder, VideoSink {
     /* JADX INFO: Access modifiers changed from: private */
     public void releaseCodecOnOutputThread(MediaCodecWrapper mediaCodecWrapper) {
         this.outputThreadChecker.checkIsOnValidThread();
-        Logging.m20926d(TAG, "Releasing MediaCodec on output thread");
+        Logging.m21928d(TAG, "Releasing MediaCodec on output thread");
         try {
             mediaCodecWrapper.stop();
         } catch (Exception e) {
-            Logging.m20928e(TAG, "Media decoder stop failed", e);
+            Logging.m21930e(TAG, "Media decoder stop failed", e);
         }
         try {
             mediaCodecWrapper.release();
         } catch (Exception e2) {
-            Logging.m20928e(TAG, "Media decoder release failed", e2);
+            Logging.m21930e(TAG, "Media decoder release failed", e2);
             this.shutdownException = e2;
         }
-        Logging.m20926d(TAG, "Release on output thread done");
+        Logging.m21928d(TAG, "Release on output thread done");
     }
 
     /* JADX WARN: Multi-variable type inference failed */
     private VideoCodecStatus releaseInternal() {
         VideoCodecStatus videoCodecStatus;
         if (!this.running) {
-            Logging.m20926d(TAG, "release: Decoder is not running.");
+            Logging.m21928d(TAG, "release: Decoder is not running.");
             return VideoCodecStatus.OK;
         }
         try {
             this.running = false;
             if (!ThreadUtils.awaitUninterruptibly(this.outputThreadDeliveryStopped, 5000L)) {
-                Logging.m20928e(TAG, "Output thread slow to stop delivering frames", new RuntimeException());
+                Logging.m21930e(TAG, "Output thread slow to stop delivering frames", new RuntimeException());
                 ThreadUtils.awaitUninterruptibly(this.outputThreadDeliveryStopped);
             }
             if (!ThreadUtils.joinUninterruptibly(this.outputThread, 5000L)) {
-                Logging.m20928e(TAG, "Media decoder release timeout", new RuntimeException());
+                Logging.m21930e(TAG, "Media decoder release timeout", new RuntimeException());
                 videoCodecStatus = VideoCodecStatus.TIMEOUT;
             } else {
                 if (this.shutdownException == null) {
@@ -350,7 +350,7 @@ class AndroidVideoDecoder implements VideoDecoder, VideoSink {
                     this.frameInfos.clear();
                     return VideoCodecStatus.OK;
                 }
-                Logging.m20928e(TAG, "Media decoder release error", new RuntimeException(this.shutdownException));
+                Logging.m21930e(TAG, "Media decoder release error", new RuntimeException(this.shutdownException));
                 this.shutdownException = null;
                 videoCodecStatus = VideoCodecStatus.ERROR;
             }
@@ -397,17 +397,17 @@ class AndroidVideoDecoder implements VideoDecoder, VideoSink {
             sb.append(this.codec != null);
             sb.append(", callback: ");
             sb.append(this.callback);
-            Logging.m20926d(TAG, sb.toString());
+            Logging.m21928d(TAG, sb.toString());
             return VideoCodecStatus.UNINITIALIZED;
         }
         ByteBuffer byteBuffer = encodedImage.buffer;
         if (byteBuffer == null) {
-            Logging.m20927e(TAG, "decode() - no input data");
+            Logging.m21929e(TAG, "decode() - no input data");
             return VideoCodecStatus.ERR_PARAMETER;
         }
         int remaining = byteBuffer.remaining();
         if (remaining == 0) {
-            Logging.m20927e(TAG, "decode() - input buffer empty");
+            Logging.m21929e(TAG, "decode() - input buffer empty");
             return VideoCodecStatus.ERR_PARAMETER;
         }
         synchronized (this.dimensionLock) {
@@ -420,19 +420,19 @@ class AndroidVideoDecoder implements VideoDecoder, VideoSink {
             return reinitDecode;
         }
         if (this.keyFrameRequired && encodedImage.frameType != EncodedImage.FrameType.VideoFrameKey) {
-            Logging.m20927e(TAG, "decode() - key frame required first");
+            Logging.m21929e(TAG, "decode() - key frame required first");
             return VideoCodecStatus.NO_OUTPUT;
         }
         try {
             int dequeueInputBuffer = this.codec.dequeueInputBuffer(500000L);
             if (dequeueInputBuffer < 0) {
-                Logging.m20927e(TAG, "decode() - no HW buffers available; decoder falling behind");
+                Logging.m21929e(TAG, "decode() - no HW buffers available; decoder falling behind");
                 return VideoCodecStatus.ERROR;
             }
             try {
                 ByteBuffer inputBuffer = this.codec.getInputBuffer(dequeueInputBuffer);
                 if (inputBuffer.capacity() < remaining) {
-                    Logging.m20927e(TAG, "decode() - HW buffer too small");
+                    Logging.m21929e(TAG, "decode() - HW buffer too small");
                     return VideoCodecStatus.ERROR;
                 }
                 inputBuffer.put(encodedImage.buffer);
@@ -444,16 +444,16 @@ class AndroidVideoDecoder implements VideoDecoder, VideoSink {
                     }
                     return VideoCodecStatus.OK;
                 } catch (IllegalStateException e) {
-                    Logging.m20928e(TAG, "queueInputBuffer failed", e);
+                    Logging.m21930e(TAG, "queueInputBuffer failed", e);
                     this.frameInfos.pollLast();
                     return VideoCodecStatus.ERROR;
                 }
             } catch (IllegalStateException e2) {
-                Logging.m20928e(TAG, "getInputBuffer with index=" + dequeueInputBuffer + " failed", e2);
+                Logging.m21930e(TAG, "getInputBuffer with index=" + dequeueInputBuffer + " failed", e2);
                 return VideoCodecStatus.ERROR;
             }
         } catch (IllegalStateException e3) {
-            Logging.m20928e(TAG, "dequeueInputBuffer failed", e3);
+            Logging.m21930e(TAG, "dequeueInputBuffer failed", e3);
             return VideoCodecStatus.ERROR;
         }
     }
@@ -470,7 +470,7 @@ class AndroidVideoDecoder implements VideoDecoder, VideoSink {
                 return;
             }
             if (dequeueOutputBuffer < 0) {
-                Logging.m20929v(TAG, "dequeueOutputBuffer returned " + dequeueOutputBuffer);
+                Logging.m21931v(TAG, "dequeueOutputBuffer returned " + dequeueOutputBuffer);
                 return;
             }
             FrameInfo poll = this.frameInfos.poll();
@@ -488,7 +488,7 @@ class AndroidVideoDecoder implements VideoDecoder, VideoSink {
                 deliverByteFrame(dequeueOutputBuffer, bufferInfo, i, num);
             }
         } catch (IllegalStateException e) {
-            Logging.m20928e(TAG, "deliverDecodedFrame failed", e);
+            Logging.m21930e(TAG, "deliverDecodedFrame failed", e);
         }
     }
 
@@ -527,7 +527,7 @@ class AndroidVideoDecoder implements VideoDecoder, VideoSink {
 
     @Override // org.webrtc.VideoDecoder
     public VideoCodecStatus release() {
-        Logging.m20926d(TAG, "release");
+        Logging.m21928d(TAG, "release");
         VideoCodecStatus releaseInternal = releaseInternal();
         if (this.surface != null) {
             releaseSurface();

@@ -1,46 +1,32 @@
 package p000;
 
-import android.os.Bundle;
-import java.util.concurrent.locks.ReentrantLock;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class w2d implements lw4, mw4 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class w2d extends v2d {
+    public long hash;
+    public ArrayList<TLRPC.Document> stickers;
 
-    /* renamed from: a */
-    public final /* synthetic */ x2d f79257a;
-
-    public /* synthetic */ w2d(x2d x2dVar) {
-        this.f79257a = x2dVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.stickers";
     }
 
-    @Override // p000.lw4
-    public final void onConnected(Bundle bundle) {
-        x2d x2dVar = this.f79257a;
-        vqe.m27774h(x2dVar.f82350I);
-        aha ahaVar = x2dVar.f82364w;
-        vqe.m27774h(ahaVar);
-        ahaVar.m939B(new v2d(x2dVar));
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.hash = inputSerializedData.readInt64(z);
+        this.stickers = Vector.deserialize(inputSerializedData, new wod((byte) 22), z);
     }
 
-    @Override // p000.mw4
-    public final void onConnectionFailed(hq2 hq2Var) {
-        x2d x2dVar = this.f79257a;
-        ReentrantLock reentrantLock = x2dVar.f82355b;
-        reentrantLock.lock();
-        try {
-            if (x2dVar.f82365x && !hq2Var.m11063b()) {
-                x2dVar.m30058f();
-                x2dVar.m30055a();
-            } else {
-                x2dVar.m30059g(hq2Var);
-            }
-        } finally {
-            reentrantLock.unlock();
-        }
-    }
-
-    @Override // p000.lw4
-    public final void onConnectionSuspended(int i) {
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(816245886);
+        outputSerializedData.writeInt64(this.hash);
+        Vector.serialize(outputSerializedData, this.stickers);
     }
 }

@@ -1,130 +1,110 @@
-.class public Let6;
-.super Ldt6;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Let6;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
 
 
-# virtual methods
-.method public final c()Lpu6;
-    .locals 4
+# instance fields
+.field public final synthetic a:B
 
-    .line 1
-    iget-object p0, p0, Ldt6;->a:Landroid/media/session/MediaSession;
+.field public final synthetic b:Lot6;
 
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Landroid/media/session/MediaSession;->getCurrentControllerInfo()Landroid/media/session/MediaSessionManager$RemoteUserInfo;
 
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    new-instance v0, Lpu6;
-
-    .line 8
-    .line 9
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 10
-    .line 11
-    .line 12
-    invoke-virtual {p0}, Landroid/media/session/MediaSessionManager$RemoteUserInfo;->getPackageName()Ljava/lang/String;
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-object v1
-
-    .line 16
-    const/4 v2, 0x0
-
-    .line 17
-    if-eqz v1, :cond_1
-
-    .line 18
-    .line 19
-    invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    .line 20
-    .line 21
-    .line 22
-    move-result v1
-
-    .line 23
-    if-nez v1, :cond_0
-
-    .line 24
-    .line 25
-    new-instance v1, Lru6;
-
-    .line 26
-    .line 27
-    invoke-virtual {p0}, Landroid/media/session/MediaSessionManager$RemoteUserInfo;->getPackageName()Ljava/lang/String;
-
-    .line 28
-    .line 29
-    .line 30
-    move-result-object v2
-
-    .line 31
-    invoke-virtual {p0}, Landroid/media/session/MediaSessionManager$RemoteUserInfo;->getPid()I
-
-    .line 32
-    .line 33
-    .line 34
-    move-result v3
-
-    .line 35
-    invoke-virtual {p0}, Landroid/media/session/MediaSessionManager$RemoteUserInfo;->getUid()I
-
-    .line 36
-    .line 37
-    .line 38
-    move-result p0
-
-    .line 39
-    invoke-direct {v1, v2, v3, p0}, Lsu6;-><init>(Ljava/lang/String;II)V
-
-    .line 40
-    .line 41
-    .line 42
-    iput-object v1, v0, Lpu6;->a:Lsu6;
-
-    .line 43
-    .line 44
-    return-object v0
-
-    .line 45
-    :cond_0
-    const-string p0, "packageName should be nonempty"
-
-    .line 46
-    .line 47
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
-
-    .line 48
-    .line 49
-    .line 50
-    return-object v2
-
-    .line 51
-    :cond_1
-    const-string p0, "package shouldn\'t be null"
-
-    .line 52
-    .line 53
-    invoke-static {p0}, Lrwc;->c(Ljava/lang/String;)V
-
-    .line 54
-    .line 55
-    .line 56
-    return-object v2
-.end method
-
-.method public final d(Lpu6;)V
+# direct methods
+.method public synthetic constructor <init>(Lot6;B)V
     .locals 0
 
     .line 1
+    iput-byte p2, p0, Let6;->a:B
+
+    .line 2
+    .line 3
+    iput-object p1, p0, Let6;->b:Lot6;
+
+    .line 4
+    .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
     return-void
+.end method
+
+
+# virtual methods
+.method public final onClick(Landroid/view/View;)V
+    .locals 0
+
+    .line 1
+    iget-byte p1, p0, Let6;->a:B
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Let6;->b:Lot6;
+
+    .line 4
+    .line 5
+    packed-switch p1, :pswitch_data_0
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object p1, p0, Lot6;->r:Lau6;
+
+    .line 9
+    .line 10
+    invoke-virtual {p1}, Lau6;->g()Z
+
+    .line 11
+    .line 12
+    .line 13
+    move-result p1
+
+    .line 14
+    if-eqz p1, :cond_0
+
+    .line 15
+    .line 16
+    iget-object p1, p0, Lot6;->f:Lcu6;
+
+    .line 17
+    .line 18
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 19
+    .line 20
+    .line 21
+    const/4 p1, 0x2
+
+    .line 22
+    invoke-static {p1}, Lcu6;->j(I)V
+
+    .line 23
+    .line 24
+    .line 25
+    :cond_0
+    invoke-virtual {p0}, Liq;->dismiss()V
+
+    .line 26
+    .line 27
+    .line 28
+    return-void
+
+    .line 29
+    :pswitch_0
+    invoke-virtual {p0}, Liq;->dismiss()V
+
+    .line 30
+    .line 31
+    .line 32
+    return-void
+
+    .line 33
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

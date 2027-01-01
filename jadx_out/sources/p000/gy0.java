@@ -1,38 +1,46 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.messenger.web.R;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class gy0 implements Runnable {
-
+public final class gy0 extends ky0 {
+    @Override // p000.ky0
     /* renamed from: a */
-    public final /* synthetic */ byte f25309a;
-
-    /* renamed from: b */
-    public final /* synthetic */ wy0 f25310b;
-
-    public /* synthetic */ gy0(wy0 wy0Var, byte b) {
-        this.f25309a = b;
-        this.f25310b = wy0Var;
+    public final float mo6578a() {
+        return 1.0f;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f25309a;
-        wy0 wy0Var = this.f25310b;
-        switch (b) {
-            case 0:
-                wy0Var.onExitTransitionStart();
-                break;
-            case 1:
-                wy0Var.onEnterTransitionStart();
-                break;
-            default:
-                try {
-                    wy0Var.performHapticFeedback(3, 2);
-                    break;
-                } catch (Exception unused) {
-                    return;
-                }
+    @Override // p000.ky0
+    /* renamed from: c */
+    public final float mo5562c() {
+        return 1.0f;
+    }
+
+    @Override // p000.ky0
+    /* renamed from: d */
+    public final int mo6579d() {
+        return R.raw.photo_eraser;
+    }
+
+    @Override // p000.ky0
+    /* renamed from: f */
+    public final float mo6580f() {
+        return 0.35f;
+    }
+
+    @Override // p000.ky0
+    /* renamed from: h */
+    public final String mo6581h(int i) {
+        if (i == 0) {
+            return "blitWithMaskEraser";
         }
+        if (i == 1) {
+            return "compositeWithMaskEraser";
+        }
+        if (i != 2) {
+            return null;
+        }
+        return "brush";
     }
 }

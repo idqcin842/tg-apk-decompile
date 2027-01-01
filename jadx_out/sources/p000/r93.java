@@ -1,79 +1,87 @@
 package p000;
 
-import java.nio.ByteBuffer;
+import android.util.SparseArray;
+import android.util.SparseBooleanArray;
+import java.util.HashMap;
+import java.util.Map;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class r93 extends iia implements sab {
+public final class r93 extends wle {
 
-    /* renamed from: r */
-    public final String f62597r;
+    /* renamed from: J */
+    public final boolean f65204J;
 
-    /* renamed from: s */
-    public final bbb f62598s;
+    /* renamed from: K */
+    public final boolean f65205K;
 
-    public r93(String str, bbb bbbVar) {
-        super(new xab[2], new yab[2]);
-        this.f62597r = str;
-        m11771q(1024);
-        this.f62598s = bbbVar;
-    }
+    /* renamed from: L */
+    public final boolean f65206L;
 
-    @Override // p000.iia
-    /* renamed from: f */
-    public final i53 mo1462f() {
-        return new xab();
-    }
+    /* renamed from: M */
+    public final boolean f65207M;
 
-    @Override // p000.iia
-    /* renamed from: g */
-    public final k53 mo1463g() {
-        return new nia(this);
-    }
+    /* renamed from: N */
+    public boolean f65208N;
 
-    @Override // p000.d53
-    public final String getName() {
-        return this.f62597r;
-    }
+    /* renamed from: O */
+    public final boolean f65209O;
 
-    @Override // p000.iia
-    /* renamed from: h */
-    public final g53 mo1464h(Throwable th) {
-        return new tab("Unexpected decode error", th);
-    }
+    /* renamed from: P */
+    public final boolean f65210P;
 
-    @Override // p000.iia
-    /* renamed from: i */
-    public final g53 mo1465i(i53 i53Var, k53 k53Var, boolean z) {
-        xab xabVar = (xab) i53Var;
-        yab yabVar = (yab) k53Var;
-        try {
-            ByteBuffer byteBuffer = xabVar.f29029c;
-            byteBuffer.getClass();
-            byte[] array = byteBuffer.array();
-            int limit = byteBuffer.limit();
-            bbb bbbVar = this.f62598s;
-            if (z) {
-                bbbVar.reset();
-            }
-            rab mo2577q = bbbVar.mo2577q(0, limit, array);
-            long j = xabVar.f29031e;
-            long j2 = xabVar.f83042r;
-            yabVar.timeUs = j;
-            yabVar.f86568a = mo2577q;
-            if (j2 != Long.MAX_VALUE) {
-                j = j2;
-            }
-            yabVar.f86569b = j;
-            yabVar.shouldBeSkipped = false;
-            return null;
-        } catch (tab e) {
-            return e;
+    /* renamed from: Q */
+    public final SparseArray f65211Q;
+
+    /* renamed from: R */
+    public final SparseBooleanArray f65212R;
+
+    public r93(s93 s93Var) {
+        m31135d(s93Var);
+        this.f65204J = s93Var.f68816w0;
+        this.f65205K = s93Var.f68817x0;
+        this.f65206L = s93Var.f68818y0;
+        this.f65207M = s93Var.f68819z0;
+        this.f65208N = s93Var.f68811A0;
+        this.f65209O = s93Var.f68812B0;
+        this.f65210P = s93Var.f68813C0;
+        SparseArray sparseArray = s93Var.f68814D0;
+        SparseArray sparseArray2 = new SparseArray();
+        for (int i = 0; i < sparseArray.size(); i++) {
+            sparseArray2.put(sparseArray.keyAt(i), new HashMap((Map) sparseArray.valueAt(i)));
         }
+        this.f65211Q = sparseArray2;
+        this.f65212R = s93Var.f68815E0.clone();
     }
 
-    @Override // p000.sab
+    @Override // p000.wle
+    /* renamed from: a */
+    public final void mo25488a(ule uleVar) {
+        this.f83195H.put(uleVar.f75881a, uleVar);
+    }
+
+    @Override // p000.wle
     /* renamed from: b */
-    public final void mo3748b(long j) {
+    public final xle mo25489b() {
+        return new s93(this);
+    }
+
+    @Override // p000.wle
+    /* renamed from: c */
+    public final wle mo25490c() {
+        super.mo25490c();
+        return this;
+    }
+
+    public r93() {
+        this.f65211Q = new SparseArray();
+        this.f65212R = new SparseBooleanArray();
+        this.f65204J = true;
+        this.f65205K = true;
+        this.f65206L = true;
+        this.f65207M = true;
+        this.f65208N = true;
+        this.f65209O = true;
+        this.f65210P = true;
     }
 }

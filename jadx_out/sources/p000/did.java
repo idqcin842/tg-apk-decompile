@@ -1,17 +1,79 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class did {
+public final class did extends TLMethod {
+    public boolean bots_app;
+    public boolean bots_guestchat;
+    public boolean bots_inline;
+    public boolean bots_pm;
+    public boolean channels;
+    public boolean correspondents;
+    private int flags;
+    public boolean forward_chats;
+    public boolean forward_users;
+    public boolean groups;
+    public long hash;
+    public int limit;
+    public int offset;
+    public boolean phone_calls;
 
-    /* renamed from: a */
-    public final rtd f12855a;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        hwc hwcVar;
+        if (i == -1255369827) {
+            hwcVar = new jwc();
+        } else if (i == -567906571) {
+            hwcVar = new kwc();
+        } else if (i != 1891070632) {
+            hwcVar = null;
+        } else {
+            iwc iwcVar = new iwc();
+            iwcVar.categories = new ArrayList<>();
+            iwcVar.chats = new ArrayList<>();
+            iwcVar.users = new ArrayList<>();
+            hwcVar = iwcVar;
+        }
+        return (hwc) TLObject.TLdeserialize("contacts.TopPeers", hwcVar, inputSerializedData, i, z);
+    }
 
-    /* renamed from: b */
-    public final u04 f12856b;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "contacts.getTopPeers";
+    }
 
-    public did(rtd rtdVar, u04 u04Var) {
-        this.f12855a = rtdVar;
-        this.f12856b = u04Var;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1758168906);
+        int flag = TLObject.setFlag(this.flags, 1, this.correspondents);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.bots_pm);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 4, this.bots_inline);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 8, this.phone_calls);
+        this.flags = flag4;
+        int flag5 = TLObject.setFlag(flag4, 16, this.forward_users);
+        this.flags = flag5;
+        int flag6 = TLObject.setFlag(flag5, 32, this.forward_chats);
+        this.flags = flag6;
+        int flag7 = TLObject.setFlag(flag6, 1024, this.groups);
+        this.flags = flag7;
+        int flag8 = TLObject.setFlag(flag7, 32768, this.channels);
+        this.flags = flag8;
+        int flag9 = TLObject.setFlag(flag8, 65536, this.bots_app);
+        this.flags = flag9;
+        int flag10 = TLObject.setFlag(flag9, 131072, this.bots_guestchat);
+        this.flags = flag10;
+        outputSerializedData.writeInt32(flag10);
+        outputSerializedData.writeInt32(this.offset);
+        outputSerializedData.writeInt32(this.limit);
+        outputSerializedData.writeInt64(this.hash);
     }
 }

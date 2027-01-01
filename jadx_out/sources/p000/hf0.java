@@ -1,55 +1,114 @@
 package p000;
 
-import java.util.concurrent.atomic.AtomicInteger;
+import java.io.Closeable;
+import java.nio.channels.WritableByteChannel;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.NoSuchElementException;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class hf0 implements Runnable {
-
-    /* renamed from: a */
-    public final /* synthetic */ byte f26842a;
-
-    /* renamed from: b */
-    public final /* synthetic */ AtomicInteger f26843b;
+public abstract class hf0 implements bt2, Iterator, Closeable {
 
     /* renamed from: c */
-    public final /* synthetic */ AtomicInteger f26844c;
+    public static final gf0 f26741c = new gf0("eof ");
 
-    /* renamed from: d */
-    public final /* synthetic */ ao6 f26845d;
+    /* renamed from: a */
+    public ew0 f26742a;
 
-    public /* synthetic */ hf0(AtomicInteger atomicInteger, AtomicInteger atomicInteger2, ao6 ao6Var, byte b) {
-        this.f26842a = b;
-        this.f26843b = atomicInteger;
-        this.f26844c = atomicInteger2;
-        this.f26845d = ao6Var;
+    /* renamed from: b */
+    public ArrayList f26743b;
+
+    static {
+        pc6.m22614a(hf0.class);
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f26842a;
-        ao6 ao6Var = this.f26845d;
-        AtomicInteger atomicInteger = this.f26844c;
-        AtomicInteger atomicInteger2 = this.f26843b;
-        switch (b) {
-            case 0:
-                if (atomicInteger2.incrementAndGet() == atomicInteger.get() && ao6Var != null) {
-                    ao6Var.run();
-                    break;
-                }
-                break;
-            case 1:
-                if (atomicInteger2.incrementAndGet() == atomicInteger.get() && ao6Var != null) {
-                    ao6Var.run();
-                    break;
-                }
-                break;
-            default:
-                if (atomicInteger2.incrementAndGet() == atomicInteger.get() && ao6Var != null) {
-                    ao6Var.run();
-                    break;
-                }
-                break;
+    /* renamed from: a */
+    public final void m10574a(ew0 ew0Var) {
+        if (ew0Var != null) {
+            this.f26743b = new ArrayList(this.f26743b);
+            ew0Var.setParent(this);
+            this.f26743b.add(ew0Var);
         }
+    }
+
+    /* renamed from: b */
+    public final long m10575b() {
+        long j = 0;
+        for (int i = 0; i < this.f26743b.size(); i++) {
+            j += ((ew0) this.f26743b.get(i)).getSize();
+        }
+        return j;
+    }
+
+    @Override // java.io.Closeable, java.lang.AutoCloseable
+    public final void close() {
+        throw null;
+    }
+
+    /* renamed from: d */
+    public final void m10576d(WritableByteChannel writableByteChannel) {
+        ArrayList arrayList = this.f26743b;
+        int size = arrayList.size();
+        int i = 0;
+        while (i < size) {
+            Object obj = arrayList.get(i);
+            i++;
+            ((ew0) obj).getBox(writableByteChannel);
+        }
+    }
+
+    @Override // java.util.Iterator
+    public final boolean hasNext() {
+        ew0 ew0Var = this.f26742a;
+        gf0 gf0Var = f26741c;
+        if (ew0Var == gf0Var) {
+            return false;
+        }
+        if (ew0Var != null) {
+            return true;
+        }
+        try {
+            if (ew0Var == null || ew0Var == gf0Var) {
+                this.f26742a = gf0Var;
+                throw new NoSuchElementException();
+            }
+            this.f26742a = ew0Var;
+            return true;
+        } catch (NoSuchElementException unused) {
+            this.f26742a = gf0Var;
+            return false;
+        }
+    }
+
+    @Override // java.util.Iterator
+    public final Object next() {
+        ew0 ew0Var = this.f26742a;
+        gf0 gf0Var = f26741c;
+        if (ew0Var != null && ew0Var != gf0Var) {
+            this.f26742a = null;
+            return ew0Var;
+        }
+        this.f26742a = gf0Var;
+        kp5.m14732m();
+        return null;
+    }
+
+    @Override // java.util.Iterator
+    public final void remove() {
+        throw new UnsupportedOperationException();
+    }
+
+    public String toString() {
+        StringBuilder sb = new StringBuilder(getClass().getSimpleName());
+        sb.append("[");
+        for (int i = 0; i < this.f26743b.size(); i++) {
+            if (i > 0) {
+                sb.append(";");
+            }
+            sb.append(((ew0) this.f26743b.get(i)).toString());
+        }
+        sb.append("]");
+        return sb.toString();
     }
 }

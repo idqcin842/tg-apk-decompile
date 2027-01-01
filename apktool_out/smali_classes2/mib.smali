@@ -1,43 +1,73 @@
-.class public Lmib;
-.super Landroid/graphics/Path;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Lmib;
+.super Lvgb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field private a:Landroid/graphics/Path;
-
-
-# direct methods
-.method public constructor <init>(Landroid/graphics/Path;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Landroid/graphics/Path;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lmib;->a:Landroid/graphics/Path;
-
-    .line 5
-    .line 6
-    return-void
-.end method
+.field public message:Lorg/telegram/tgnet/TLRPC$Message;
 
 
 # virtual methods
-.method public final addRect(FFFFLandroid/graphics/Path$Direction;)V
+.method public final getName()Ljava/lang/String;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lmib;->a:Landroid/graphics/Path;
+    const-string p0, "channelAdminLogEventActionStopPoll"
 
     .line 2
     .line 3
-    invoke-virtual/range {p0 .. p5}, Landroid/graphics/Path;->addRect(FFFFLandroid/graphics/Path$Direction;)V
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 1
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 2
+    .line 3
     .line 4
+    move-result v0
+
+    .line 5
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$Message;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$Message;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p1
+
+    .line 9
+    iput-object p1, p0, Lmib;->message:Lorg/telegram/tgnet/TLRPC$Message;
+
+    .line 10
+    .line 11
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, -0x70f869bd
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
     .line 5
     .line 6
+    .line 7
+    iget-object p0, p0, Lmib;->message:Lorg/telegram/tgnet/TLRPC$Message;
+
+    .line 8
+    .line 9
+    invoke-virtual {p0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 10
+    .line 11
+    .line 12
     return-void
 .end method

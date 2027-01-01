@@ -1,290 +1,370 @@
 .class public final Lz9a;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ldh3;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Lsaa;
+.field public final a:Lzd;
+
+.field public final b:J
+
+.field public final c:F
+
+.field public final d:F
+
+.field public final e:F
 
 
 # direct methods
-.method public constructor <init>(Lsaa;)V
-    .locals 0
+.method public constructor <init>(Landroid/view/View;)V
+    .locals 3
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lzd;
 
     .line 2
     .line 3
+    const/4 v1, 0x5
+
     .line 4
-    iput-object p1, p0, Lz9a;->a:Lsaa;
+    invoke-direct {v0, p1, v1}, Lzd;-><init>(Landroid/view/View;B)V
 
     .line 5
     .line 6
+    .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-wide v1
+
+    .line 14
+    iput-wide v1, p0, Lz9a;->b:J
+
+    .line 15
+    .line 16
+    iput-object v0, p0, Lz9a;->a:Lzd;
+
+    .line 17
+    .line 18
+    sget-object p1, Lorg/telegram/messenger/Utilities;->c:Lppf;
+
+    .line 19
+    .line 20
+    invoke-virtual {p1}, Lppf;->nextFloat()F
+
+    .line 21
+    .line 22
+    .line 23
+    move-result v0
+
+    .line 24
+    invoke-static {v0}, Lorg/telegram/messenger/Utilities;->l(F)F
+
+    .line 25
+    .line 26
+    .line 27
+    move-result v0
+
+    .line 28
+    const/high16 v1, 0x40a00000    # 5.0f
+
+    .line 29
+    .line 30
+    const/high16 v2, 0x41100000    # 9.0f
+
+    .line 31
+    .line 32
+    invoke-static {v1, v2, v0}, Lgm;->W1(FFF)F
+
+    .line 33
+    .line 34
+    .line 35
+    move-result v0
+
+    .line 36
+    iput v0, p0, Lz9a;->c:F
+
+    .line 37
+    .line 38
+    invoke-virtual {p1}, Lppf;->nextFloat()F
+
+    .line 39
+    .line 40
+    .line 41
+    move-result v0
+
+    .line 42
+    invoke-static {v0}, Lorg/telegram/messenger/Utilities;->l(F)F
+
+    .line 43
+    .line 44
+    .line 45
+    move-result v0
+
+    .line 46
+    const/high16 v2, 0x40200000    # 2.5f
+
+    .line 47
+    .line 48
+    invoke-static {v2, v1, v0}, Lgm;->W1(FFF)F
+
+    .line 49
+    .line 50
+    .line 51
+    move-result v0
+
+    .line 52
+    iput v0, p0, Lz9a;->d:F
+
+    .line 53
+    .line 54
+    invoke-virtual {p1}, Lppf;->nextFloat()F
+
+    .line 55
+    .line 56
+    .line 57
+    move-result p1
+
+    .line 58
+    invoke-static {p1}, Lorg/telegram/messenger/Utilities;->l(F)F
+
+    .line 59
+    .line 60
+    .line 61
+    move-result p1
+
+    .line 62
+    const v0, 0x40a66666    # 5.2f
+
+    .line 63
+    .line 64
+    .line 65
+    invoke-static {v2, v0, p1}, Lgm;->W1(FFF)F
+
+    .line 66
+    .line 67
+    .line 68
+    move-result p1
+
+    .line 69
+    iput p1, p0, Lz9a;->e:F
+
+    .line 70
+    .line 71
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Lzd6;Ljava/util/ArrayList;)V
-    .locals 4
+.method public final a(Landroid/graphics/Canvas;F)V
+    .locals 8
 
     .line 1
-    const/4 p1, 0x0
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     .line 2
-    move v0, p1
-
     .line 3
-    :goto_0
-    invoke-virtual {p2}, Ljava/util/ArrayList;->size()I
-
     .line 4
-    .line 5
-    .line 6
-    move-result v1
+    move-result-wide v0
 
+    .line 5
+    iget-wide v2, p0, Lz9a;->b:J
+
+    .line 6
     .line 7
-    const/4 v2, 0x1
+    sub-long/2addr v0, v2
 
     .line 8
-    if-ge v0, v1, :cond_1
+    long-to-float v0, v0
 
     .line 9
-    .line 10
-    invoke-virtual {p2, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    const/high16 v1, 0x447a0000    # 1000.0f
 
+    .line 10
     .line 11
+    div-float/2addr v0, v1
+
     .line 12
+    const/4 v1, 0x0
+
     .line 13
-    move-result-object v1
+    invoke-virtual {p1, v1, v1}, Landroid/graphics/Canvas;->translate(FF)V
 
     .line 14
-    check-cast v1, Leh3;
-
     .line 15
     .line 16
-    iget-object v1, v1, Leh3;->a:Lorg/telegram/tgnet/TLObject;
+    iget v2, p0, Lz9a;->c:F
 
     .line 17
     .line 18
-    instance-of v3, v1, Lorg/telegram/tgnet/TLRPC$Chat;
+    mul-float/2addr v2, v0
 
     .line 19
+    float-to-double v2, v2
+
     .line 20
-    if-eqz v3, :cond_0
+    const-wide v4, 0x400921fb54442d18L    # Math.PI
 
     .line 21
     .line 22
-    check-cast v1, Lorg/telegram/tgnet/TLRPC$Chat;
-
     .line 23
     .line 24
-    invoke-static {v1}, Lha2;->B(Lorg/telegram/tgnet/TLRPC$Chat;)Z
-
     .line 25
+    mul-double/2addr v2, v4
+
     .line 26
+    invoke-static {v2, v3}, Ljava/lang/Math;->sin(D)D
+
     .line 27
-    move-result v1
-
     .line 28
-    if-nez v1, :cond_0
-
     .line 29
+    move-result-wide v2
+
     .line 30
-    invoke-virtual {p2, v0}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
+    double-to-float v2, v2
 
     .line 31
+    const/high16 v3, 0x3f800000    # 1.0f
+
     .line 32
     .line 33
-    add-int/lit8 v0, v0, -0x1
+    mul-float/2addr v2, v3
 
     .line 34
+    mul-float/2addr v2, p2
+
     .line 35
-    :cond_0
-    add-int/2addr v0, v2
+    invoke-virtual {p1, v2}, Landroid/graphics/Canvas;->rotate(F)V
 
     .line 36
-    goto :goto_0
-
     .line 37
-    :cond_1
-    iget-object p0, p0, Lz9a;->a:Lsaa;
-
     .line 38
-    .line 39
-    iput-object p2, p0, Lsaa;->v2:Ljava/util/ArrayList;
+    iget v2, p0, Lz9a;->d:F
 
+    .line 39
     .line 40
+    mul-float/2addr v2, v0
+
     .line 41
-    move p2, p1
+    float-to-double v2, v2
 
     .line 42
-    :goto_1
-    iget-object v0, p0, Lsaa;->v2:Ljava/util/ArrayList;
+    mul-double/2addr v2, v4
 
     .line 43
-    .line 44
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+    invoke-static {v2, v3}, Ljava/lang/Math;->cos(D)D
 
+    .line 44
     .line 45
     .line 46
+    move-result-wide v2
+
     .line 47
-    move-result v0
+    double-to-float v2, v2
 
     .line 48
-    if-ge p2, v0, :cond_5
+    const/high16 v3, 0x3f000000    # 0.5f
 
     .line 49
     .line 50
-    iget-object v0, p0, Lsaa;->v2:Ljava/util/ArrayList;
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 51
     .line 52
-    invoke-virtual {v0, p2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
     .line 53
+    move-result v6
+
     .line 54
+    int-to-float v6, v6
+
     .line 55
-    move-result-object v0
+    mul-float/2addr v2, v6
 
     .line 56
-    check-cast v0, Leh3;
+    mul-float/2addr v2, p2
 
     .line 57
-    .line 58
-    iget-object v1, v0, Leh3;->a:Lorg/telegram/tgnet/TLObject;
+    iget v6, p0, Lz9a;->e:F
 
+    .line 58
     .line 59
+    mul-float/2addr v0, v6
+
     .line 60
-    instance-of v3, v1, Lorg/telegram/tgnet/TLRPC$User;
+    float-to-double v6, v0
 
     .line 61
+    mul-double/2addr v6, v4
+
     .line 62
-    if-eqz v3, :cond_2
+    invoke-static {v6, v7}, Ljava/lang/Math;->sin(D)D
 
     .line 63
     .line 64
-    iget v1, p0, Llu0;->a:I
-
     .line 65
+    move-result-wide v4
+
     .line 66
-    invoke-static {v1}, Ld97;->s1(I)Ld97;
+    double-to-float v0, v4
 
     .line 67
+    invoke-static {v3}, Lgm;->M(F)I
+
     .line 68
     .line 69
-    move-result-object v1
-
     .line 70
-    iget-object v0, v0, Leh3;->a:Lorg/telegram/tgnet/TLObject;
+    move-result v3
 
     .line 71
+    int-to-float v3, v3
+
     .line 72
-    check-cast v0, Lorg/telegram/tgnet/TLRPC$User;
+    mul-float/2addr v0, v3
 
     .line 73
+    mul-float/2addr v0, p2
+
     .line 74
-    invoke-virtual {v1, v0, v2, p1}, Ld97;->j4(Lorg/telegram/tgnet/TLRPC$User;ZZ)Z
+    invoke-virtual {p1, v2, v0}, Landroid/graphics/Canvas;->translate(FF)V
 
     .line 75
     .line 76
     .line 77
-    goto :goto_2
+    neg-float v0, v1
 
     .line 78
-    :cond_2
-    instance-of v3, v1, Lorg/telegram/tgnet/TLRPC$Chat;
+    neg-float v2, v1
 
     .line 79
-    .line 80
-    if-eqz v3, :cond_3
+    invoke-virtual {p1, v0, v2}, Landroid/graphics/Canvas;->translate(FF)V
 
+    .line 80
     .line 81
     .line 82
-    iget v1, p0, Llu0;->a:I
+    cmpl-float p1, p2, v1
 
     .line 83
     .line 84
-    invoke-static {v1}, Ld97;->s1(I)Ld97;
+    if-lez p1, :cond_0
 
     .line 85
     .line 86
-    .line 87
-    move-result-object v1
+    iget-object p0, p0, Lz9a;->a:Lzd;
 
+    .line 87
     .line 88
-    iget-object v0, v0, Leh3;->a:Lorg/telegram/tgnet/TLObject;
+    invoke-virtual {p0}, Lzd;->run()V
 
     .line 89
     .line 90
-    check-cast v0, Lorg/telegram/tgnet/TLRPC$Chat;
-
     .line 91
-    .line 92
-    invoke-virtual {v1, v0, v2}, Ld97;->b4(Lorg/telegram/tgnet/TLRPC$Chat;Z)V
-
-    .line 93
-    .line 94
-    .line 95
-    goto :goto_2
-
-    .line 96
-    :cond_3
-    instance-of v1, v1, Lorg/telegram/tgnet/TLRPC$EncryptedChat;
-
-    .line 97
-    .line 98
-    if-eqz v1, :cond_4
-
-    .line 99
-    .line 100
-    iget v1, p0, Llu0;->a:I
-
-    .line 101
-    .line 102
-    invoke-static {v1}, Ld97;->s1(I)Ld97;
-
-    .line 103
-    .line 104
-    .line 105
-    move-result-object v1
-
-    .line 106
-    iget-object v0, v0, Leh3;->a:Lorg/telegram/tgnet/TLObject;
-
-    .line 107
-    .line 108
-    check-cast v0, Lorg/telegram/tgnet/TLRPC$EncryptedChat;
-
-    .line 109
-    .line 110
-    invoke-virtual {v1, v0, v2}, Ld97;->g4(Lorg/telegram/tgnet/TLRPC$EncryptedChat;Z)V
-
-    .line 111
-    .line 112
-    .line 113
-    :cond_4
-    :goto_2
-    add-int/lit8 p2, p2, 0x1
-
-    .line 114
-    .line 115
-    goto :goto_1
-
-    .line 116
-    :cond_5
-    iget-object p0, p0, Lsaa;->D1:Lpaa;
-
-    .line 117
-    .line 118
-    invoke-virtual {p0}, Lm49;->f()V
-
-    .line 119
-    .line 120
-    .line 121
+    :cond_0
     return-void
 .end method

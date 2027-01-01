@@ -1,158 +1,146 @@
 .class public final synthetic Ldh;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Landroid/content/DialogInterface$OnClickListener;
+.implements Lrp7;
 
 
 # instance fields
-.field public final synthetic a:J
+.field public final synthetic a:B
 
-.field public final synthetic b:J
+.field public final synthetic b:Z
 
-.field public final synthetic c:Lorg/telegram/ui/ActionBar/e;
+.field public final synthetic c:Lup7;
 
-.field public final synthetic d:Lckb;
+.field public final synthetic d:Lup7;
+
+.field public final synthetic e:Lup7;
 
 
 # direct methods
-.method public synthetic constructor <init>(JJLckb;Lorg/telegram/ui/ActionBar/e;)V
+.method public synthetic constructor <init>(ZLup7;Lup7;Lup7;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p5, p0, Ldh;->a:B
 
     .line 2
     .line 3
+    iput-boolean p1, p0, Ldh;->b:Z
+
     .line 4
-    iput-wide p1, p0, Ldh;->a:J
-
     .line 5
+    iput-object p2, p0, Ldh;->c:Lup7;
+
     .line 6
-    iput-wide p3, p0, Ldh;->b:J
-
     .line 7
+    iput-object p3, p0, Ldh;->d:Lup7;
+
     .line 8
-    iput-object p6, p0, Ldh;->c:Lorg/telegram/ui/ActionBar/e;
-
     .line 9
-    .line 10
-    iput-object p5, p0, Ldh;->d:Lckb;
+    iput-object p4, p0, Ldh;->e:Lup7;
 
+    .line 10
     .line 11
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 12
+    .line 13
+    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/content/DialogInterface;I)V
-    .locals 7
+.method public final b(I)V
+    .locals 4
 
     .line 1
-    const/4 p1, 0x0
+    iget-byte v0, p0, Ldh;->a:B
 
     .line 2
-    if-nez p2, :cond_0
-
     .line 3
-    .line 4
-    move v4, p1
+    iget-object v1, p0, Ldh;->e:Lup7;
 
+    .line 4
     .line 5
-    goto :goto_1
+    iget-object v2, p0, Ldh;->d:Lup7;
 
     .line 6
-    :cond_0
-    const/4 v0, 0x1
-
     .line 7
-    if-eq p2, v0, :cond_1
+    iget-object v3, p0, Ldh;->c:Lup7;
 
     .line 8
     .line 9
-    const/4 v0, 0x2
+    iget-boolean p0, p0, Ldh;->b:Z
 
     .line 10
-    if-ne p2, v0, :cond_2
-
     .line 11
+    packed-switch v0, :pswitch_data_0
+
     .line 12
-    :cond_1
-    :goto_0
-    move v4, v0
-
     .line 13
-    goto :goto_1
-
     .line 14
-    :cond_2
-    const/4 v0, 0x3
+    if-eqz p0, :cond_0
 
     .line 15
-    goto :goto_0
-
     .line 16
-    :goto_1
-    sget p2, Le7c;->t0:I
+    if-nez p1, :cond_0
 
     .line 17
     .line 18
-    invoke-static {p2}, Lxm7;->n(I)Lxm7;
+    invoke-static {v3, v2, v1}, Lmk;->d(Lup7;Lup7;Lup7;)V
 
     .line 19
     .line 20
     .line 21
-    move-result-object v1
+    :cond_0
+    return-void
 
     .line 22
-    iget-wide v2, p0, Ldh;->a:J
+    :pswitch_0
+    if-eqz p0, :cond_1
 
     .line 23
     .line 24
-    iget-wide v5, p0, Ldh;->b:J
+    if-nez p1, :cond_1
 
     .line 25
     .line 26
-    invoke-virtual/range {v1 .. v6}, Lxm7;->T(JIJ)V
+    invoke-static {v3, v2, v1}, Lmk;->d(Lup7;Lup7;Lup7;)V
 
     .line 27
     .line 28
     .line 29
-    iget-object p2, p0, Ldh;->c:Lorg/telegram/ui/ActionBar/e;
+    :cond_1
+    return-void
 
     .line 30
-    .line 31
-    invoke-static {p2}, La01;->a(Lorg/telegram/ui/ActionBar/e;)Z
+    :pswitch_1
+    if-eqz p0, :cond_2
 
+    .line 31
     .line 32
+    if-nez p1, :cond_2
+
     .line 33
     .line 34
-    move-result v0
+    invoke-static {v3, v2, v1}, Lmk;->d(Lup7;Lup7;Lup7;)V
 
     .line 35
-    if-eqz v0, :cond_3
-
     .line 36
     .line 37
-    iget-object p0, p0, Ldh;->d:Lckb;
+    :cond_2
+    return-void
 
     .line 38
+    nop
+
     .line 39
-    invoke-static {p2, v4, p1, p0}, La01;->z(Lorg/telegram/ui/ActionBar/e;IILckb;)Lsz0;
-
-    .line 40
-    .line 41
-    .line 42
-    move-result-object p0
-
-    .line 43
-    invoke-virtual {p0}, Lsz0;->j()Lsz0;
-
-    .line 44
-    .line 45
-    .line 46
-    :cond_3
-    return-void
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

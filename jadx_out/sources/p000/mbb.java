@@ -1,17 +1,18 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class mbb {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public interface mbb {
 
-    /* renamed from: a */
-    public final xgb f41825a;
+    /* renamed from: E */
+    public static final srh f43092E = new srh((byte) 26);
 
-    /* renamed from: b */
-    public final xgb f41826b;
+    /* renamed from: I0 */
+    obb mo16303I0(nl4 nl4Var);
 
-    public mbb(xgb xgbVar, xgb xgbVar2) {
-        this.f41825a = xgbVar;
-        this.f41826b = xgbVar2;
-    }
+    /* renamed from: h */
+    boolean mo16304h(nl4 nl4Var);
+
+    /* renamed from: v1 */
+    int mo16305v1(nl4 nl4Var);
 }

@@ -1,418 +1,780 @@
 .class public final Lws;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Landroid/animation/TypeEvaluator;
+.implements Landroid/app/Application$ActivityLifecycleCallbacks;
 
 
 # static fields
-.field public static final a:Lws;
+.field public static f:Lws;
+
+
+# instance fields
+.field public a:I
+
+.field public b:Z
+
+.field public c:J
+
+.field public final d:Ljava/util/concurrent/CopyOnWriteArrayList;
+
+.field public final e:Ljava/util/ArrayList;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(Lorg/telegram/messenger/a;)V
+    .locals 2
 
     .line 1
-    new-instance v0, Lws;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
     .line 4
-    .line 5
-    .line 6
-    sput-object v0, Lws;->a:Lws;
+    const/4 v0, 0x1
 
+    .line 5
+    iput-boolean v0, p0, Lws;->b:Z
+
+    .line 6
     .line 7
+    const-wide/16 v0, 0x0
+
     .line 8
+    .line 9
+    iput-wide v0, p0, Lws;->c:J
+
+    .line 10
+    .line 11
+    new-instance v0, Ljava/util/concurrent/CopyOnWriteArrayList;
+
+    .line 12
+    .line 13
+    invoke-direct {v0}, Ljava/util/concurrent/CopyOnWriteArrayList;-><init>()V
+
+    .line 14
+    .line 15
+    .line 16
+    iput-object v0, p0, Lws;->d:Ljava/util/concurrent/CopyOnWriteArrayList;
+
+    .line 17
+    .line 18
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 19
+    .line 20
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 21
+    .line 22
+    .line 23
+    iput-object v0, p0, Lws;->e:Ljava/util/ArrayList;
+
+    .line 24
+    .line 25
+    sput-object p0, Lws;->f:Lws;
+
+    .line 26
+    .line 27
+    invoke-virtual {p1, p0}, Landroid/app/Application;->registerActivityLifecycleCallbacks(Landroid/app/Application$ActivityLifecycleCallbacks;)V
+
+    .line 28
+    .line 29
+    .line 30
     return-void
 .end method
 
 
 # virtual methods
-.method public final evaluate(FLjava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 10
+.method public final a(Landroid/app/Activity;)V
+    .locals 4
 
     .line 1
-    check-cast p2, Ljava/lang/Integer;
+    iget p1, p0, Lws;->a:I
 
     .line 2
     .line 3
-    invoke-virtual {p2}, Ljava/lang/Integer;->intValue()I
+    const/4 v0, 0x1
+
+    .line 4
+    add-int/2addr p1, v0
+
+    .line 5
+    iput p1, p0, Lws;->a:I
+
+    .line 6
+    .line 7
+    if-ne p1, v0, :cond_2
+
+    .line 8
+    .line 9
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-wide v0
+
+    .line 13
+    iget-wide v2, p0, Lws;->c:J
+
+    .line 14
+    .line 15
+    sub-long/2addr v0, v2
+
+    .line 16
+    const-wide/16 v2, 0xc8
+
+    .line 17
+    .line 18
+    cmp-long p1, v0, v2
+
+    .line 19
+    .line 20
+    if-gez p1, :cond_0
+
+    .line 21
+    .line 22
+    const/4 p1, 0x0
+
+    .line 23
+    iput-boolean p1, p0, Lws;->b:Z
+
+    .line 24
+    .line 25
+    :cond_0
+    sget-boolean p1, Luy0;->a:Z
+
+    .line 26
+    .line 27
+    if-eqz p1, :cond_1
+
+    .line 28
+    .line 29
+    const-string p1, "switch to foreground"
+
+    .line 30
+    .line 31
+    invoke-static {p1}, Lu94;->b(Ljava/lang/String;)V
+
+    .line 32
+    .line 33
+    .line 34
+    :cond_1
+    iget-object p0, p0, Lws;->d:Ljava/util/concurrent/CopyOnWriteArrayList;
+
+    .line 35
+    .line 36
+    invoke-virtual {p0}, Ljava/util/concurrent/CopyOnWriteArrayList;->iterator()Ljava/util/Iterator;
+
+    .line 37
+    .line 38
+    .line 39
+    move-result-object p0
+
+    .line 40
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 41
+    .line 42
+    .line 43
+    move-result p1
+
+    .line 44
+    if-eqz p1, :cond_2
+
+    .line 45
+    .line 46
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 47
+    .line 48
+    .line 49
+    move-result-object p1
+
+    .line 50
+    check-cast p1, Lll4;
+
+    .line 51
+    .line 52
+    :try_start_0
+    invoke-interface {p1}, Lll4;->b()V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 53
+    .line 54
+    .line 55
+    goto :goto_0
+
+    .line 56
+    :catch_0
+    move-exception p1
+
+    .line 57
+    invoke-static {p1}, Lu94;->g(Ljava/lang/Throwable;)V
+
+    .line 58
+    .line 59
+    .line 60
+    goto :goto_0
+
+    .line 61
+    :cond_2
+    return-void
+.end method
+
+.method public final b(Landroid/app/Activity;)V
+    .locals 3
+
+    .line 1
+    iget p1, p0, Lws;->a:I
+
+    .line 2
+    .line 3
+    const/4 v0, 0x1
+
+    .line 4
+    sub-int/2addr p1, v0
+
+    .line 5
+    iput p1, p0, Lws;->a:I
+
+    .line 6
+    .line 7
+    if-nez p1, :cond_1
+
+    .line 8
+    .line 9
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-wide v1
+
+    .line 13
+    iput-wide v1, p0, Lws;->c:J
+
+    .line 14
+    .line 15
+    iput-boolean v0, p0, Lws;->b:Z
+
+    .line 16
+    .line 17
+    sget-boolean p1, Luy0;->a:Z
+
+    .line 18
+    .line 19
+    if-eqz p1, :cond_0
+
+    .line 20
+    .line 21
+    const-string p1, "switch to background"
+
+    .line 22
+    .line 23
+    invoke-static {p1}, Lu94;->b(Ljava/lang/String;)V
+
+    .line 24
+    .line 25
+    .line 26
+    :cond_0
+    iget-object p0, p0, Lws;->d:Ljava/util/concurrent/CopyOnWriteArrayList;
+
+    .line 27
+    .line 28
+    invoke-virtual {p0}, Ljava/util/concurrent/CopyOnWriteArrayList;->iterator()Ljava/util/Iterator;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object p0
+
+    .line 32
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 33
+    .line 34
+    .line 35
+    move-result p1
+
+    .line 36
+    if-eqz p1, :cond_1
+
+    .line 37
+    .line 38
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object p1
+
+    .line 42
+    check-cast p1, Lll4;
+
+    .line 43
+    .line 44
+    :try_start_0
+    invoke-interface {p1}, Lll4;->a()V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 45
+    .line 46
+    .line 47
+    goto :goto_0
+
+    .line 48
+    :catch_0
+    move-exception p1
+
+    .line 49
+    invoke-static {p1}, Lu94;->g(Ljava/lang/Throwable;)V
+
+    .line 50
+    .line 51
+    .line 52
+    goto :goto_0
+
+    .line 53
+    :cond_1
+    return-void
+.end method
+
+.method public final c(Landroid/app/Activity;)V
+    .locals 2
+
+    .line 1
+    iget-object p0, p0, Lws;->e:Ljava/util/ArrayList;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
 
     .line 4
     .line 5
     .line 6
-    move-result p0
+    move-result v0
 
     .line 7
-    shr-int/lit8 p2, p0, 0x18
+    add-int/lit8 v0, v0, -0x1
 
     .line 8
     .line 9
-    and-int/lit16 p2, p2, 0xff
+    :goto_0
+    if-ltz v0, :cond_2
 
     .line 10
     .line 11
-    int-to-float p2, p2
+    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     .line 12
-    const/high16 v0, 0x437f0000    # 255.0f
-
     .line 13
     .line 14
-    div-float/2addr p2, v0
+    move-result-object v1
 
     .line 15
-    shr-int/lit8 v1, p0, 0x10
+    check-cast v1, Ljava/lang/ref/WeakReference;
 
     .line 16
     .line 17
-    and-int/lit16 v1, v1, 0xff
+    invoke-virtual {v1}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
 
     .line 18
     .line 19
-    int-to-float v1, v1
-
     .line 20
-    div-float/2addr v1, v0
+    move-result-object v1
 
     .line 21
-    shr-int/lit8 v2, p0, 0x8
+    check-cast v1, Landroid/app/Activity;
 
     .line 22
     .line 23
-    and-int/lit16 v2, v2, 0xff
+    if-eqz v1, :cond_0
 
     .line 24
     .line 25
-    int-to-float v2, v2
+    if-ne v1, p1, :cond_1
 
     .line 26
-    div-float/2addr v2, v0
-
     .line 27
-    and-int/lit16 p0, p0, 0xff
+    :cond_0
+    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
 
     .line 28
     .line 29
-    int-to-float p0, p0
-
     .line 30
-    div-float/2addr p0, v0
+    :cond_1
+    add-int/lit8 v0, v0, -0x1
 
     .line 31
-    check-cast p3, Ljava/lang/Integer;
+    .line 32
+    goto :goto_0
+
+    .line 33
+    :cond_2
+    return-void
+.end method
+
+.method public final onActivityCreated(Landroid/app/Activity;Landroid/os/Bundle;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final onActivityDestroyed(Landroid/app/Activity;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Lws;->c(Landroid/app/Activity;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public final onActivityPaused(Landroid/app/Activity;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Lws;->c(Landroid/app/Activity;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public final onActivityResumed(Landroid/app/Activity;)V
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0, p1}, Lws;->c(Landroid/app/Activity;)V
+
+    .line 2
+    .line 3
+    .line 4
+    new-instance v0, Ljava/lang/ref/WeakReference;
+
+    .line 5
+    .line 6
+    invoke-direct {v0, p1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
+
+    .line 7
+    .line 8
+    .line 9
+    iget-object p0, p0, Lws;->e:Ljava/util/ArrayList;
+
+    .line 10
+    .line 11
+    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 12
+    .line 13
+    .line 14
+    return-void
+.end method
+
+.method public final onActivitySaveInstanceState(Landroid/app/Activity;Landroid/os/Bundle;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final onActivityStarted(Landroid/app/Activity;)V
+    .locals 6
+
+    .line 1
+    iget v0, p0, Lws;->a:I
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    const/4 v2, 0x1
+
+    .line 5
+    if-nez v0, :cond_0
+
+    .line 6
+    .line 7
+    move v0, v2
+
+    .line 8
+    goto :goto_0
+
+    .line 9
+    :cond_0
+    move v0, v1
+
+    .line 10
+    :goto_0
+    invoke-virtual {p0, p1}, Lws;->a(Landroid/app/Activity;)V
+
+    .line 11
+    .line 12
+    .line 13
+    if-eqz v0, :cond_3
+
+    .line 14
+    .line 15
+    invoke-static {v2}, Lorg/telegram/messenger/a;->c(Z)V
+
+    .line 16
+    .line 17
+    .line 18
+    sget-wide p0, Lyha;->b0:J
+
+    .line 19
+    .line 20
+    const-wide/16 v2, 0x0
+
+    .line 21
+    .line 22
+    cmp-long v0, p0, v2
+
+    .line 23
+    .line 24
+    if-nez v0, :cond_1
+
+    .line 25
+    .line 26
+    const/4 p0, -0x1
+
+    .line 27
+    goto :goto_1
+
+    .line 28
+    :cond_1
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-wide v4
 
     .line 32
+    sub-long/2addr v4, p0
+
     .line 33
-    invoke-virtual {p3}, Ljava/lang/Integer;->intValue()I
+    const-wide/16 p0, 0x3e8
 
     .line 34
     .line 35
+    div-long/2addr v4, p0
+
     .line 36
-    move-result p3
+    invoke-static {v2, v3, v4, v5}, Ljava/lang/Math;->max(JJ)J
 
     .line 37
-    shr-int/lit8 v3, p3, 0x18
-
     .line 38
     .line 39
-    and-int/lit16 v3, v3, 0xff
+    move-result-wide p0
 
     .line 40
+    long-to-int p0, p0
+
     .line 41
-    int-to-float v3, v3
+    :goto_1
+    const/4 p1, 0x4
 
     .line 42
-    div-float/2addr v3, v0
+    if-ge v1, p1, :cond_3
 
     .line 43
-    shr-int/lit8 v4, p3, 0x10
-
     .line 44
-    .line 45
-    and-int/lit16 v4, v4, 0xff
+    invoke-static {v1}, Lsue;->h(I)Lsue;
 
+    .line 45
     .line 46
     .line 47
-    int-to-float v4, v4
+    move-result-object p1
 
     .line 48
-    div-float/2addr v4, v0
+    invoke-virtual {p1}, Lsue;->o()Z
 
     .line 49
-    shr-int/lit8 v5, p3, 0x8
-
     .line 50
     .line 51
-    and-int/lit16 v5, v5, 0xff
+    move-result p1
 
     .line 52
-    .line 53
-    int-to-float v5, v5
+    if-eqz p1, :cond_2
 
+    .line 53
     .line 54
-    div-float/2addr v5, v0
+    invoke-static {v1}, Lyha;->n(I)Lyha;
 
     .line 55
-    and-int/lit16 p3, p3, 0xff
-
     .line 56
     .line 57
-    int-to-float p3, p3
+    move-result-object p1
 
     .line 58
-    div-float/2addr p3, v0
+    sget-object v0, Lorg/telegram/messenger/Utilities;->d:Lwl3;
 
     .line 59
-    float-to-double v6, v1
-
     .line 60
-    const-wide v8, 0x400199999999999aL    # 2.2
+    new-instance v2, Ldc7;
 
     .line 61
     .line 62
+    const/16 v3, 0x16
+
     .line 63
     .line 64
-    .line 65
-    invoke-static {v6, v7, v8, v9}, Ljava/lang/Math;->pow(DD)D
+    invoke-direct {v2, p1, p0, v3}, Ldc7;-><init>(Ljava/lang/Object;IB)V
 
+    .line 65
     .line 66
     .line 67
+    invoke-virtual {v0, v2}, Lwl3;->b(Ljava/lang/Runnable;)V
+
     .line 68
-    move-result-wide v6
-
     .line 69
-    double-to-float v1, v6
-
     .line 70
-    float-to-double v6, v2
+    :cond_2
+    add-int/lit8 v1, v1, 0x1
 
     .line 71
-    invoke-static {v6, v7, v8, v9}, Ljava/lang/Math;->pow(DD)D
-
     .line 72
+    goto :goto_1
+
     .line 73
-    .line 74
-    move-result-wide v6
+    :cond_3
+    return-void
+.end method
 
-    .line 75
-    double-to-float v2, v6
+.method public final onActivityStopped(Landroid/app/Activity;)V
+    .locals 3
 
-    .line 76
-    float-to-double v6, p0
+    .line 1
+    iget v0, p0, Lws;->a:I
 
-    .line 77
-    invoke-static {v6, v7, v8, v9}, Ljava/lang/Math;->pow(DD)D
+    .line 2
+    .line 3
+    const/4 v1, 0x0
 
-    .line 78
-    .line 79
-    .line 80
-    move-result-wide v6
+    .line 4
+    if-nez v0, :cond_0
 
-    .line 81
-    double-to-float p0, v6
+    .line 5
+    .line 6
+    const/4 v0, 0x1
 
-    .line 82
-    float-to-double v6, v4
+    .line 7
+    goto :goto_0
 
-    .line 83
-    invoke-static {v6, v7, v8, v9}, Ljava/lang/Math;->pow(DD)D
+    .line 8
+    :cond_0
+    move v0, v1
 
-    .line 84
-    .line 85
-    .line 86
-    move-result-wide v6
+    .line 9
+    :goto_0
+    invoke-virtual {p0, p1}, Lws;->b(Landroid/app/Activity;)V
 
-    .line 87
-    double-to-float v4, v6
+    .line 10
+    .line 11
+    .line 12
+    if-nez v0, :cond_2
 
-    .line 88
-    float-to-double v5, v5
+    .line 13
+    .line 14
+    iget p0, p0, Lws;->a:I
 
-    .line 89
-    invoke-static {v5, v6, v8, v9}, Ljava/lang/Math;->pow(DD)D
+    .line 15
+    .line 16
+    if-nez p0, :cond_2
 
-    .line 90
-    .line 91
-    .line 92
-    move-result-wide v5
+    .line 17
+    .line 18
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
-    .line 93
-    double-to-float v5, v5
+    .line 19
+    .line 20
+    .line 21
+    move-result-wide p0
 
-    .line 94
-    float-to-double v6, p3
+    .line 22
+    sput-wide p0, Lyha;->b0:J
 
-    .line 95
-    invoke-static {v6, v7, v8, v9}, Ljava/lang/Math;->pow(DD)D
+    .line 23
+    .line 24
+    :goto_1
+    const/4 p0, 0x4
 
-    .line 96
-    .line 97
-    .line 98
-    move-result-wide v6
+    .line 25
+    if-ge v1, p0, :cond_2
 
-    .line 99
-    double-to-float p3, v6
+    .line 26
+    .line 27
+    invoke-static {v1}, Lsue;->h(I)Lsue;
 
-    .line 100
-    invoke-static {v3, p2, p1, p2}, Lxf4;->z(FFFF)F
-
-    .line 101
-    .line 102
-    .line 103
-    move-result p2
-
-    .line 104
-    invoke-static {v4, v1, p1, v1}, Lxf4;->z(FFFF)F
-
-    .line 105
-    .line 106
-    .line 107
-    move-result v1
-
-    .line 108
-    invoke-static {v5, v2, p1, v2}, Lxf4;->z(FFFF)F
-
-    .line 109
-    .line 110
-    .line 111
-    move-result v2
-
-    .line 112
-    invoke-static {p3, p0, p1, p0}, Lxf4;->z(FFFF)F
-
-    .line 113
-    .line 114
-    .line 115
-    move-result p0
-
-    .line 116
-    mul-float/2addr p2, v0
-
-    .line 117
-    float-to-double v3, v1
-
-    .line 118
-    const-wide v5, 0x3fdd1745d1745d17L    # 0.45454545454545453
-
-    .line 119
-    .line 120
-    .line 121
-    .line 122
-    .line 123
-    invoke-static {v3, v4, v5, v6}, Ljava/lang/Math;->pow(DD)D
-
-    .line 124
-    .line 125
-    .line 126
-    move-result-wide v3
-
-    .line 127
-    double-to-float p1, v3
-
-    .line 128
-    mul-float/2addr p1, v0
-
-    .line 129
-    float-to-double v1, v2
-
-    .line 130
-    invoke-static {v1, v2, v5, v6}, Ljava/lang/Math;->pow(DD)D
-
-    .line 131
-    .line 132
-    .line 133
-    move-result-wide v1
-
-    .line 134
-    double-to-float p3, v1
-
-    .line 135
-    mul-float/2addr p3, v0
-
-    .line 136
-    float-to-double v1, p0
-
-    .line 137
-    invoke-static {v1, v2, v5, v6}, Ljava/lang/Math;->pow(DD)D
-
-    .line 138
-    .line 139
-    .line 140
-    move-result-wide v1
-
-    .line 141
-    double-to-float p0, v1
-
-    .line 142
-    mul-float/2addr p0, v0
-
-    .line 143
-    invoke-static {p2}, Ljava/lang/Math;->round(F)I
-
-    .line 144
-    .line 145
-    .line 146
-    move-result p2
-
-    .line 147
-    shl-int/lit8 p2, p2, 0x18
-
-    .line 148
-    .line 149
-    invoke-static {p1}, Ljava/lang/Math;->round(F)I
-
-    .line 150
-    .line 151
-    .line 152
-    move-result p1
-
-    .line 153
-    shl-int/lit8 p1, p1, 0x10
-
-    .line 154
-    .line 155
-    or-int/2addr p2, p1
-
-    .line 156
-    invoke-static {p3}, Ljava/lang/Math;->round(F)I
-
-    .line 157
-    .line 158
-    .line 159
-    move-result p1
-
-    .line 160
-    shl-int/lit8 p1, p1, 0x8
-
-    .line 161
-    .line 162
-    or-int/2addr p2, p1
-
-    .line 163
-    invoke-static {p0}, Ljava/lang/Math;->round(F)I
-
-    .line 164
-    .line 165
-    .line 166
-    move-result p0
-
-    .line 167
-    or-int/2addr p2, p0
-
-    .line 168
-    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 169
-    .line 170
-    .line 171
+    .line 28
+    .line 29
+    .line 30
     move-result-object p0
 
-    .line 172
-    return-object p0
+    .line 31
+    invoke-virtual {p0}, Lsue;->o()Z
+
+    .line 32
+    .line 33
+    .line 34
+    move-result p0
+
+    .line 35
+    if-eqz p0, :cond_1
+
+    .line 36
+    .line 37
+    invoke-static {v1}, Lyha;->n(I)Lyha;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object p0
+
+    .line 41
+    sget-object p1, Lorg/telegram/messenger/Utilities;->d:Lwl3;
+
+    .line 42
+    .line 43
+    new-instance v0, Ltha;
+
+    .line 44
+    .line 45
+    const/16 v2, 0x9
+
+    .line 46
+    .line 47
+    invoke-direct {v0, p0, v2}, Ltha;-><init>(Lyha;B)V
+
+    .line 48
+    .line 49
+    .line 50
+    invoke-virtual {p1, v0}, Lwl3;->b(Ljava/lang/Runnable;)V
+
+    .line 51
+    .line 52
+    .line 53
+    :cond_1
+    add-int/lit8 v1, v1, 0x1
+
+    .line 54
+    .line 55
+    goto :goto_1
+
+    .line 56
+    :cond_2
+    return-void
 .end method

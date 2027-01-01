@@ -1,17 +1,19 @@
 package p000;
 
-import android.app.Activity;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class vo1 extends h0c {
+public final class vo1 extends s62 {
 
-    /* renamed from: E */
-    public final /* synthetic */ vr1 f76512E;
+    /* renamed from: Y0 */
+    public boolean f79513Y0;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public vo1(vr1 vr1Var, Activity activity, vr1 vr1Var2, ckb ckbVar) {
-        super(vr1Var2, ckbVar, activity);
-        this.f76512E = vr1Var;
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final void onBecomeFullyVisible() {
+        super.onBecomeFullyVisible();
+        if (this.f79513Y0) {
+            return;
+        }
+        m26729v0();
+        this.f79513Y0 = true;
     }
 }

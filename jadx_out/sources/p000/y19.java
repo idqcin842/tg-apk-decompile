@@ -1,49 +1,38 @@
 package p000;
 
-import java.util.Comparator;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class y19 implements Comparator {
+public final /* synthetic */ class y19 implements Runnable {
 
     /* renamed from: a */
-    public long f85634a;
+    public final /* synthetic */ byte f88162a;
 
-    @Override // java.util.Comparator
-    public final int compare(Object obj, Object obj2) {
-        int i;
-        int i2;
-        int i3;
-        int i4;
-        z19 z19Var = (z19) obj;
-        z19 z19Var2 = (z19) obj2;
-        if (this.f85634a >= 0) {
-            boolean z = z19Var.f88752l;
-            if (z != z19Var2.f88752l) {
-                return z ? -1 : 1;
-            }
-            boolean z2 = z19Var.f88724P;
-            if (z2 != z19Var2.f88724P) {
-                return z2 ? -1 : 1;
-            }
-            if (z2 && (i3 = z19Var.f88750j) != (i4 = z19Var2.f88750j)) {
-                return i3 - i4;
-            }
-            i = z19Var.f88735a.lastDrawnPosition;
-            i2 = z19Var2.f88735a.lastDrawnPosition;
-        } else {
-            boolean z3 = z19Var.f88752l;
-            if (z3 != z19Var2.f88752l) {
-                return z3 ? -1 : 1;
-            }
-            int i5 = z19Var.f88749i;
-            int i6 = z19Var2.f88749i;
-            if (i5 != i6) {
-                return i6 - i5;
-            }
-            i = z19Var.f88735a.lastDrawnPosition;
-            i2 = z19Var2.f88735a.lastDrawnPosition;
+    /* renamed from: b */
+    public final /* synthetic */ h29 f88163b;
+
+    /* renamed from: c */
+    public final /* synthetic */ TLObject f88164c;
+
+    public /* synthetic */ y19(h29 h29Var, TLObject tLObject, byte b) {
+        this.f88162a = b;
+        this.f88163b = h29Var;
+        this.f88164c = tLObject;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f88162a;
+        TLObject tLObject = this.f88164c;
+        h29 h29Var = this.f88163b;
+        switch (b) {
+            case 0:
+                xm7.m32092f(h29Var.f25428b).m32097d(new y19(h29Var, tLObject, (byte) 1));
+                break;
+            default:
+                h29Var.m10010b(tLObject);
+                break;
         }
-        return i - i2;
     }
 }

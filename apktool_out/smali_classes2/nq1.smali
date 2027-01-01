@@ -1,113 +1,118 @@
-.class public abstract Lnq1;
-.super Lh49;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lnq1;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lv2b;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic g3:Lvr1;
+.field public final synthetic a:B
+
+.field public final synthetic b:Lg92;
+
+.field public final synthetic c:Landroid/graphics/RectF;
 
 
 # direct methods
-.method public constructor <init>(Lvr1;Landroid/content/Context;Ltr1;)V
+.method public synthetic constructor <init>(Lg92;Landroid/graphics/RectF;B)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lnq1;->g3:Lvr1;
+    iput-byte p3, p0, Lnq1;->a:B
 
     .line 2
     .line 3
-    invoke-direct {p0, p2, p3}, Lh49;-><init>(Landroid/content/Context;Lckb;)V
+    iput-object p1, p0, Lnq1;->b:Lg92;
 
     .line 4
     .line 5
+    iput-object p2, p0, Lnq1;->c:Landroid/graphics/RectF;
+
     .line 6
+    .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final b([I)V
-    .locals 2
+.method public final run()V
+    .locals 3
 
     .line 1
-    iget-object p0, p0, Lnq1;->g3:Lvr1;
+    iget-byte v0, p0, Lnq1;->a:B
 
     .line 2
     .line 3
-    iget v0, p0, Lvr1;->R9:F
+    iget-object v1, p0, Lnq1;->c:Landroid/graphics/RectF;
 
     .line 4
     .line 5
-    float-to-int v0, v0
+    iget-object p0, p0, Lnq1;->b:Lg92;
 
     .line 6
-    const/high16 v1, 0x40800000    # 4.0f
-
     .line 7
-    .line 8
-    invoke-static {v1}, Lnl;->M(F)I
+    packed-switch v0, :pswitch_data_0
 
+    .line 8
     .line 9
     .line 10
+    invoke-virtual {p0}, Lg92;->getScrimBlockBounds()Landroid/graphics/RectF;
+
     .line 11
-    move-result v1
-
     .line 12
-    sub-int/2addr v0, v1
-
     .line 13
-    const/4 v1, 0x0
+    move-result-object v0
 
     .line 14
-    aput v0, p1, v1
+    if-ne v0, v1, :cond_0
 
     .line 15
     .line 16
-    iget-object v0, p0, Lvr1;->A0:Lrn1;
+    const/4 v0, 0x0
 
     .line 17
-    .line 18
-    invoke-virtual {v0}, Landroid/view/View;->getMeasuredHeight()I
+    invoke-virtual {p0, v0}, Lg92;->setScrimBlockBounds(Landroid/graphics/RectF;)V
 
+    .line 18
     .line 19
     .line 20
+    :cond_0
+    return-void
+
     .line 21
-    move-result v0
+    :pswitch_0
+    new-instance v0, Lnq1;
 
     .line 22
-    iget-object p0, p0, Lvr1;->A0:Lrn1;
-
     .line 23
+    const/4 v2, 0x1
+
     .line 24
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
+    invoke-direct {v0, p0, v1, v2}, Lnq1;-><init>(Lg92;Landroid/graphics/RectF;B)V
 
     .line 25
     .line 26
     .line 27
-    move-result p0
+    const-wide/16 v1, 0x190
 
     .line 28
-    const/high16 v1, 0x40400000    # 3.0f
-
     .line 29
-    .line 30
-    invoke-static {v1, p0, v0}, Lug9;->f(FII)I
+    invoke-static {v0, v1, v2}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
+    .line 30
     .line 31
     .line 32
-    .line 33
-    move-result p0
-
-    .line 34
-    const/4 v0, 0x1
-
-    .line 35
-    aput p0, p1, v0
-
-    .line 36
-    .line 37
     return-void
+
+    .line 33
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

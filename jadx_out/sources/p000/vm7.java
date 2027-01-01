@@ -1,21 +1,79 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class vm7 {
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.HashSet;
+import java.util.Iterator;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class vm7 extends ArrayList {
 
     /* renamed from: a */
-    public final long f76373a;
+    public HashSet f79426a;
 
-    /* renamed from: b */
-    public final long f76374b;
+    @Override // java.util.ArrayList, java.util.AbstractList, java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final boolean add(Object obj) {
+        if (this.f79426a.add(obj)) {
+            return super.add(obj);
+        }
+        return false;
+    }
 
-    /* renamed from: c */
-    public final boolean f76375c;
+    @Override // java.util.ArrayList, java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final boolean addAll(Collection collection) {
+        Iterator it = collection.iterator();
+        boolean z = false;
+        while (it.hasNext()) {
+            if (add(it.next())) {
+                z = true;
+            }
+        }
+        return z;
+    }
 
-    public vm7(long j, long j2, boolean z) {
-        this.f76373a = j;
-        this.f76374b = j2;
-        this.f76375c = z;
+    @Override // java.util.ArrayList, java.util.AbstractList, java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final void clear() {
+        this.f79426a.clear();
+        super.clear();
+    }
+
+    @Override // java.util.ArrayList, java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final boolean contains(Object obj) {
+        return this.f79426a.contains(obj);
+    }
+
+    @Override // java.util.ArrayList, java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final boolean remove(Object obj) {
+        if (this.f79426a.remove(obj)) {
+            return super.remove(obj);
+        }
+        return false;
+    }
+
+    @Override // java.util.ArrayList, java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final boolean removeAll(Collection collection) {
+        throw new UnsupportedOperationException();
+    }
+
+    @Override // java.util.ArrayList, java.util.AbstractList, java.util.List
+    public final void add(int i, Object obj) {
+        if (this.f79426a.add(obj)) {
+            super.add(i, obj);
+        }
+    }
+
+    @Override // java.util.ArrayList, java.util.AbstractList, java.util.List
+    public final Object remove(int i) {
+        Object remove = super.remove(i);
+        if (remove != null) {
+            this.f79426a.remove(remove);
+        }
+        return remove;
+    }
+
+    @Override // java.util.ArrayList, java.util.AbstractList, java.util.List
+    public final boolean addAll(int i, Collection collection) {
+        throw new UnsupportedOperationException();
     }
 }

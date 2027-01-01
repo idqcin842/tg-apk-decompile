@@ -1,71 +1,67 @@
 package p000;
 
-import java.util.ArrayList;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
+import android.text.TextUtils;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class i43 implements s39, InterfaceC1423pd {
+public final class i43 extends AbstractC0386ha {
 
-    /* renamed from: a */
-    public final /* synthetic */ n43 f28946a;
+    /* renamed from: c */
+    public final int f29152c;
 
-    public /* synthetic */ i43(n43 n43Var) {
-        this.f28946a = n43Var;
+    /* renamed from: d */
+    public final int f29153d;
+
+    /* renamed from: e */
+    public final int f29154e;
+
+    /* renamed from: f */
+    public final CharSequence f29155f;
+
+    /* renamed from: g */
+    public final String f29156g;
+
+    /* renamed from: h */
+    public final int f29157h;
+
+    public i43(int i, int i2, int i3, int i4, CharSequence charSequence, String str) {
+        super(2, false);
+        this.f29157h = i;
+        this.f29152c = i2;
+        this.f29153d = i3;
+        this.f29154e = i4;
+        this.f29155f = charSequence;
+        this.f29156g = str;
     }
 
-    @Override // p000.InterfaceC1423pd
-    /* renamed from: p */
-    public final void mo879p(DialogC1536sd dialogC1536sd, int i) {
-        int i2;
-        int i3;
-        int i4;
-        n43 n43Var = this.f28946a;
-        q43 q43Var = n43Var.f44309x3;
-        ArrayList arrayList = n43Var.f44300o3;
-        arrayList.clear();
-        int i5 = 0;
-        while (true) {
-            m43[] m43VarArr = n43Var.f44301p3;
-            if (i5 >= m43VarArr.length) {
-                i2 = ((AbstractC1227e) q43Var).currentAccount;
-                hya.m11176c(i2).m11185l(0);
-                i3 = ((AbstractC1227e) q43Var).currentAccount;
-                hya.m11176c(i3).m11185l(1);
-                i4 = ((AbstractC1227e) q43Var).currentAccount;
-                hya.m11176c(i4).m11185l(2);
-                n43Var.f44292g3 = true;
-                n43Var.m16099J1();
-                n43Var.m16100K1(true);
-                return;
-            }
-            m43 m43Var = m43VarArr[i5];
-            if (m43Var.f75010c > 0) {
-                arrayList.add(Integer.valueOf(m43Var.f41133d));
-            }
-            i5++;
-        }
+    /* renamed from: b */
+    public static i43 m11451b(CharSequence charSequence, String str) {
+        return new i43(-1, 0, 0, 0, charSequence, str);
     }
 
-    @Override // p000.s39
-    public final int run() {
-        n43 n43Var = this.f28946a;
-        ArrayList arrayList = n43Var.f44297l3;
-        int i = 0;
-        while (true) {
-            if (i >= arrayList.size()) {
-                i = -1;
-                break;
-            }
-            if (((h43) arrayList.get(i)).f29495a == 5) {
-                break;
-            }
-            i++;
+    public final boolean equals(Object obj) {
+        if (!(obj instanceof i43)) {
+            return false;
         }
-        if (i < 0) {
-            return -1;
+        i43 i43Var = (i43) obj;
+        CharSequence charSequence = i43Var.f29155f;
+        int i = i43Var.f26322a;
+        int i2 = this.f26322a;
+        if (i != i2) {
+            return false;
         }
-        n43Var.f44294i3.mo3493g1(i, AbstractC1097nl.m16645M(60.0f));
-        return i;
+        CharSequence charSequence2 = this.f29155f;
+        if (i2 == 1 || i2 == 4 || i2 == 3 || i2 == 5) {
+            return TextUtils.equals(charSequence2, charSequence);
+        }
+        if (i2 == 2) {
+            return i43Var.f29157h == this.f29157h && TextUtils.equals(charSequence2, charSequence) && i43Var.f29153d == this.f29153d && i43Var.f29154e == this.f29154e && i43Var.f29152c == this.f29152c;
+        }
+        return true;
+    }
+
+    public i43(int i, String str) {
+        super(i, false);
+        this.f29155f = str;
     }
 }

@@ -1,35 +1,36 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.drawable.Drawable;
+import android.graphics.RenderNode;
 import android.view.View;
-import android.widget.FrameLayout;
-import android.widget.TextView;
-import org.telegram.tgnet.TLObject;
+import android.view.ViewGroup;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class l95 extends FrameLayout {
+public final class l95 extends h95 {
 
-    /* renamed from: a */
-    public Drawable f38793a;
+    /* renamed from: h */
+    public final /* synthetic */ o95 f40072h;
 
-    /* renamed from: b */
-    public TextView f38794b;
-
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        Drawable drawable = this.f38793a;
-        drawable.setBounds(0, getMeasuredHeight() - AbstractC1097nl.m16645M(3.0f), getMeasuredWidth(), getMeasuredHeight());
-        drawable.draw(canvas);
+    public l95(o95 o95Var) {
+        this.f40072h = o95Var;
+        this.f26230e = -1;
     }
 
-    @Override // android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(40.0f), TLObject.FLAG_30));
-    }
-
-    public void setText(String str) {
-        this.f38794b.setText(str);
+    @Override // p000.s59
+    /* renamed from: x */
+    public final o69 mo94x(ViewGroup viewGroup, int i) {
+        g95 g95Var = new g95(viewGroup.getContext());
+        g95Var.setPadding(AbstractC0361gm.m8796M(22.0f), 0, AbstractC0361gm.m8796M(22.0f), 0);
+        f95 f95Var = new f95(g95Var);
+        o95 o95Var = this.f40072h;
+        View view = o95Var.f49826a1;
+        RenderNode renderNode = o95Var.f49824Y0;
+        float f = o95Var.f49825Z0;
+        g95 g95Var2 = f95Var.f17799v;
+        g95Var2.f21480K = view;
+        g95Var2.f21478I = renderNode;
+        g95Var2.f21479J = f;
+        g95Var2.setDelegate(o95Var.f49828c1);
+        return f95Var;
     }
 }

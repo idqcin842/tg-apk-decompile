@@ -1,167 +1,49 @@
 package p000;
 
-import android.app.Activity;
-import android.app.Application;
-import android.app.Fragment;
-import android.os.Build;
-import android.os.Bundle;
+import android.os.Looper;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public class s89 extends Fragment {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class s89 implements Runnable {
+
+    /* renamed from: a */
+    public final /* synthetic */ byte f68739a;
 
     /* renamed from: b */
-    public static final /* synthetic */ int f65777b = 0;
+    public final /* synthetic */ t89 f68740b;
 
-    /* renamed from: a */
-    public am8 f65778a;
-
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-    /* renamed from: s89$a */
-    public static final class C1531a implements Application.ActivityLifecycleCallbacks {
-        public static final r89 Companion = new r89();
-
-        public static final void registerIn(Activity activity) {
-            Companion.getClass();
-            r89.m23409a(activity);
-        }
-
-        @Override // android.app.Application.ActivityLifecycleCallbacks
-        public void onActivityCreated(Activity activity, Bundle bundle) {
-            activity.getClass();
-        }
-
-        @Override // android.app.Application.ActivityLifecycleCallbacks
-        public void onActivityDestroyed(Activity activity) {
-            activity.getClass();
-        }
-
-        @Override // android.app.Application.ActivityLifecycleCallbacks
-        public void onActivityPaused(Activity activity) {
-            activity.getClass();
-        }
-
-        @Override // android.app.Application.ActivityLifecycleCallbacks
-        public void onActivityPostCreated(Activity activity, Bundle bundle) {
-            activity.getClass();
-            int i = s89.f65777b;
-            q89.m22541a(activity, dz5.ON_CREATE);
-        }
-
-        @Override // android.app.Application.ActivityLifecycleCallbacks
-        public void onActivityPostResumed(Activity activity) {
-            activity.getClass();
-            int i = s89.f65777b;
-            q89.m22541a(activity, dz5.ON_RESUME);
-        }
-
-        @Override // android.app.Application.ActivityLifecycleCallbacks
-        public void onActivityPostStarted(Activity activity) {
-            activity.getClass();
-            int i = s89.f65777b;
-            q89.m22541a(activity, dz5.ON_START);
-        }
-
-        @Override // android.app.Application.ActivityLifecycleCallbacks
-        public void onActivityPreDestroyed(Activity activity) {
-            activity.getClass();
-            int i = s89.f65777b;
-            q89.m22541a(activity, dz5.ON_DESTROY);
-        }
-
-        @Override // android.app.Application.ActivityLifecycleCallbacks
-        public void onActivityPrePaused(Activity activity) {
-            activity.getClass();
-            int i = s89.f65777b;
-            q89.m22541a(activity, dz5.ON_PAUSE);
-        }
-
-        @Override // android.app.Application.ActivityLifecycleCallbacks
-        public void onActivityPreStopped(Activity activity) {
-            activity.getClass();
-            int i = s89.f65777b;
-            q89.m22541a(activity, dz5.ON_STOP);
-        }
-
-        @Override // android.app.Application.ActivityLifecycleCallbacks
-        public void onActivityResumed(Activity activity) {
-            activity.getClass();
-        }
-
-        @Override // android.app.Application.ActivityLifecycleCallbacks
-        public void onActivitySaveInstanceState(Activity activity, Bundle bundle) {
-            activity.getClass();
-            bundle.getClass();
-        }
-
-        @Override // android.app.Application.ActivityLifecycleCallbacks
-        public void onActivityStarted(Activity activity) {
-            activity.getClass();
-        }
-
-        @Override // android.app.Application.ActivityLifecycleCallbacks
-        public void onActivityStopped(Activity activity) {
-            activity.getClass();
-        }
+    public /* synthetic */ s89(t89 t89Var, byte b) {
+        this.f68739a = b;
+        this.f68740b = t89Var;
     }
 
-    /* renamed from: a */
-    public final void m24311a(dz5 dz5Var) {
-        if (Build.VERSION.SDK_INT < 29) {
-            Activity activity = getActivity();
-            activity.getClass();
-            q89.m22541a(activity, dz5Var);
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f68739a;
+        t89 t89Var = this.f68740b;
+        switch (b) {
+            case 0:
+                mm6 mm6Var = t89Var.f71526x;
+                s89 s89Var = t89Var.f71524s;
+                if (s89Var != null) {
+                    t89Var.cancelRunnable(s89Var);
+                    t89Var.f71524s = null;
+                }
+                t89Var.cancelRunnable(mm6Var);
+                t89Var.postRunnable(mm6Var);
+                break;
+            case 1:
+                t89Var.finish();
+                Looper myLooper = Looper.myLooper();
+                if (myLooper != null) {
+                    myLooper.quit();
+                    break;
+                }
+                break;
+            default:
+                t89Var.f71524s = null;
+                t89Var.f71526x.run();
+                break;
         }
-    }
-
-    @Override // android.app.Fragment
-    public final void onActivityCreated(Bundle bundle) {
-        super.onActivityCreated(bundle);
-        m24311a(dz5.ON_CREATE);
-    }
-
-    @Override // android.app.Fragment
-    public final void onDestroy() {
-        super.onDestroy();
-        m24311a(dz5.ON_DESTROY);
-        this.f65778a = null;
-    }
-
-    @Override // android.app.Fragment
-    public final void onPause() {
-        super.onPause();
-        m24311a(dz5.ON_PAUSE);
-    }
-
-    @Override // android.app.Fragment
-    public final void onResume() {
-        super.onResume();
-        am8 am8Var = this.f65778a;
-        if (am8Var != null) {
-            ((bm8) am8Var.f2379b).m3013a();
-        }
-        m24311a(dz5.ON_RESUME);
-    }
-
-    @Override // android.app.Fragment
-    public final void onStart() {
-        super.onStart();
-        am8 am8Var = this.f65778a;
-        if (am8Var != null) {
-            bm8 bm8Var = (bm8) am8Var.f2379b;
-            int i = bm8Var.f6163a + 1;
-            bm8Var.f6163a = i;
-            if (i == 1 && bm8Var.f6166d) {
-                bm8Var.f6168f.m22352e(dz5.ON_START);
-                bm8Var.f6166d = false;
-            }
-        }
-        m24311a(dz5.ON_START);
-    }
-
-    @Override // android.app.Fragment
-    public final void onStop() {
-        super.onStop();
-        m24311a(dz5.ON_STOP);
     }
 }

@@ -1,54 +1,102 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
-import android.view.View;
+import android.text.TextUtils;
 import java.util.ArrayList;
+import org.telegram.tgnet.ConnectionsManager;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class o0a extends AnimatorListenerAdapter {
+public final class o0a implements tm7 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f47459a;
+    public final int f48979a;
 
     /* renamed from: b */
-    public final /* synthetic */ ArrayList f47460b;
+    public final kjb f48980b;
 
     /* renamed from: c */
-    public final /* synthetic */ p0a f47461c;
+    public ejb f48981c;
 
-    public /* synthetic */ o0a(p0a p0aVar, ArrayList arrayList, byte b) {
-        this.f47459a = b;
-        this.f47461c = p0aVar;
-        this.f47460b = arrayList;
+    /* renamed from: f */
+    public boolean f48984f;
+
+    /* renamed from: h */
+    public boolean f48985h;
+
+    /* renamed from: r */
+    public boolean f48987r;
+
+    /* renamed from: s */
+    public boolean f48988s;
+
+    /* renamed from: d */
+    public final ArrayList f48982d = new ArrayList();
+
+    /* renamed from: e */
+    public final ArrayList f48983e = new ArrayList();
+
+    /* renamed from: n */
+    public int f48986n = -1;
+
+    public o0a(int i, long j, ejb ejbVar) {
+        this.f48979a = i;
+        this.f48980b = ra7.m25539w1(i).m25636O0(Long.valueOf(j));
+        mjb m25642P0 = ra7.m25539w1(i).m25642P0(j);
+        this.f48981c = ejbVar;
+        if (m25642P0 == null) {
+            if (!this.f48988s) {
+                this.f48988s = true;
+                xm7.m32092f(i).m32095b(this, xm7.f86617U);
+            }
+            ra7.m25539w1(i).m25763j3(0, j, false);
+        }
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        byte b = this.f47459a;
-        p0a p0aVar = this.f47461c;
-        ArrayList arrayList = this.f47460b;
-        switch (b) {
-            case 0:
-                for (int i = 0; i < arrayList.size(); i++) {
-                    p0aVar.removeView((View) arrayList.get(i));
-                }
-                p0aVar.getClass();
-                p0aVar.f55880h.clear();
-                p0aVar.f55875b = null;
-                p0aVar.f55876c = false;
-                ((q0a) p0aVar.f55881n).f58671b.setAllowDrawCursor(true);
-                break;
-            default:
-                for (int i2 = 0; i2 < arrayList.size(); i2++) {
-                    p0aVar.removeView((View) arrayList.get(i2));
-                }
-                p0aVar.f55880h.clear();
-                p0aVar.f55875b = null;
-                p0aVar.f55876c = false;
-                ((q0a) p0aVar.f55881n).f58671b.setAllowDrawCursor(true);
-                break;
+    /* renamed from: a */
+    public final void m18196a() {
+        if (this.f48988s) {
+            this.f48988s = false;
+            int i = this.f48979a;
+            xm7.m32092f(i).m32104n(this, xm7.f86617U);
+            if (this.f48986n >= 0) {
+                ConnectionsManager.getInstance(i).cancelRequest(this.f48986n, true);
+                this.f48986n = -1;
+            }
+            this.f48984f = false;
+        }
+    }
+
+    /* renamed from: b */
+    public final void m18197b() {
+        if (this.f48984f || this.f48985h) {
+            return;
+        }
+        ejb ejbVar = this.f48981c;
+        if ((ejbVar instanceof jjb) && TextUtils.isEmpty(ejbVar.f15586q)) {
+            return;
+        }
+        this.f48984f = true;
+        kjb kjbVar = this.f48980b;
+        if (ia2.m11619T(kjbVar)) {
+            tfd tfdVar = new tfd();
+            tfdVar.channel = ra7.m25526k1(kjbVar);
+            tfdVar.filter = this.f48981c;
+            tfdVar.limit = 30;
+            byte b = 0;
+            tfdVar.offset = this.f48987r ? 0 : this.f48982d.size();
+            ConnectionsManager.getInstance(this.f48979a).sendRequestTyped(tfdVar, new ExecutorC0388hc(b), new xh8(this, (byte) 19));
+        }
+    }
+
+    @Override // p000.tm7
+    public final void didReceivedNotification(int i, int i2, Object... objArr) {
+        if (i == xm7.f86617U) {
+            long j = ((mjb) objArr[0]).f44121id;
+            kjb kjbVar = this.f48980b;
+            if (j == kjbVar.f37727id && !ia2.m11619T(kjbVar) && this.f48984f) {
+                this.f48984f = false;
+                m18197b();
+            }
         }
     }
 }

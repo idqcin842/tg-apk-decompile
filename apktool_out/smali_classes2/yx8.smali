@@ -1,135 +1,117 @@
-.class public final synthetic Lyx8;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lt8c;
-.implements Lu8c;
+.class public final Lyx8;
+.super Lo59;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Ldy8;
+.field public i3:Lib4;
 
-
-# direct methods
-.method public synthetic constructor <init>(Ldy8;)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Lyx8;->a:Ldy8;
-
-    .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
+.field public j3:Lly8;
 
 
 # virtual methods
-.method public final d(Lg4c;Landroid/view/View;Ljava/lang/Integer;Ljava/lang/Float;Ljava/lang/Float;)Ljava/lang/Boolean;
-    .locals 0
+.method public final dispatchDraw(Landroid/graphics/Canvas;)V
+    .locals 7
 
     .line 1
-    iget p3, p1, Lia;->a:I
+    iget-object v0, p0, Lyx8;->j3:Lly8;
 
     .line 2
     .line 3
-    const/16 p4, 0x10
+    if-eqz v0, :cond_0
 
     .line 4
     .line 5
-    const/4 p5, 0x0
+    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
 
     .line 6
-    if-ne p3, p4, :cond_1
-
     .line 7
     .line 8
-    iget-object p3, p1, Lg4c;->H:Ljava/lang/Object;
+    move-result v0
 
     .line 9
+    int-to-float v4, v0
+
     .line 10
-    instance-of p4, p3, Lgy8;
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
 
     .line 11
     .line 12
-    if-eqz p4, :cond_0
-
     .line 13
+    move-result v0
+
     .line 14
-    check-cast p3, Lgy8;
+    int-to-float v5, v0
 
     .line 15
+    const/4 v6, 0x0
+
     .line 16
-    iget-boolean p3, p3, Lgy8;->g:Z
+    const/4 v2, 0x0
 
     .line 17
+    const/4 v3, 0x0
+
     .line 18
-    if-nez p3, :cond_1
+    move-object v1, p1
 
     .line 19
-    .line 20
-    :cond_0
-    iget-object p0, p0, Lyx8;->a:Ldy8;
+    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->saveLayer(FFFFLandroid/graphics/Paint;)I
 
+    .line 20
     .line 21
     .line 22
-    invoke-virtual {p0, p1, p2}, Ldy8;->i0(Lg4c;Landroid/view/View;)V
+    move-result p1
 
     .line 23
+    goto :goto_0
+
     .line 24
+    :cond_0
+    move-object v1, p1
+
     .line 25
-    const/4 p5, 0x1
+    const/4 p1, -0x1
 
     .line 26
-    :cond_1
-    invoke-static {p5}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    :goto_0
+    iget-object v0, p0, Lyx8;->i3:Lib4;
 
     .line 27
     .line 28
+    if-eqz v0, :cond_1
+
     .line 29
-    move-result-object p0
-
     .line 30
-    return-object p0
-.end method
+    invoke-virtual {v0, v1}, Lib4;->accept(Ljava/lang/Object;)V
 
-.method public final k(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Number;Ljava/io/Serializable;Ljava/io/Serializable;)V
-    .locals 0
+    .line 31
+    .line 32
+    .line 33
+    :cond_1
+    invoke-super {p0, v1}, Lo59;->dispatchDraw(Landroid/graphics/Canvas;)V
 
-    .line 1
-    check-cast p1, Lg4c;
+    .line 34
+    .line 35
+    .line 36
+    iget-object p0, p0, Lyx8;->j3:Lly8;
 
-    .line 2
-    .line 3
-    check-cast p2, Landroid/view/View;
+    .line 37
+    .line 38
+    if-eqz p0, :cond_2
 
-    .line 4
-    .line 5
-    check-cast p3, Ljava/lang/Integer;
+    .line 39
+    .line 40
+    invoke-virtual {p0, v1}, Lly8;->accept(Ljava/lang/Object;)V
 
-    .line 6
-    .line 7
-    check-cast p4, Ljava/lang/Float;
+    .line 41
+    .line 42
+    .line 43
+    invoke-virtual {v1, p1}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
-    .line 8
-    .line 9
-    check-cast p5, Ljava/lang/Float;
-
-    .line 10
-    .line 11
-    iget-object p0, p0, Lyx8;->a:Ldy8;
-
-    .line 12
-    .line 13
-    invoke-virtual {p0, p1, p2}, Ldy8;->g0(Lg4c;Landroid/view/View;)V
-
-    .line 14
-    .line 15
-    .line 16
+    .line 44
+    .line 45
+    .line 46
+    :cond_2
     return-void
 .end method

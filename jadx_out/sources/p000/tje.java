@@ -1,77 +1,51 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class tje extends l2e {
-    private static final tje zzb;
-    private int zzd;
-    private int zze;
-    private int zzg;
-    private int zzi;
-    private String zzf = "";
-    private String zzh = "";
+import android.animation.ValueAnimator;
+import android.view.View;
+import android.widget.FrameLayout;
 
-    static {
-        tje tjeVar = new tje();
-        zzb = tjeVar;
-        l2e.m14582k(tje.class, tjeVar);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class tje implements ValueAnimator.AnimatorUpdateListener {
+
+    /* renamed from: a */
+    public final /* synthetic */ byte f72442a;
+
+    /* renamed from: b */
+    public final /* synthetic */ gke f72443b;
+
+    public /* synthetic */ tje(gke gkeVar, byte b) {
+        this.f72442a = b;
+        this.f72443b = gkeVar;
     }
 
-    /* renamed from: n */
-    public static /* synthetic */ void m25916n(tje tjeVar, String str) {
-        tjeVar.zzd |= 8;
-        tjeVar.zzh = str;
-    }
-
-    /* renamed from: o */
-    public static /* synthetic */ void m25917o(tje tjeVar, String str) {
-        str.getClass();
-        tjeVar.zzd |= 2;
-        tjeVar.zzf = str;
-    }
-
-    /* renamed from: p */
-    public static /* synthetic */ void m25918p(tje tjeVar, int i) {
-        tjeVar.zzd |= 16;
-        tjeVar.zzi = i;
-    }
-
-    /* renamed from: q */
-    public static void m25919q(tje tjeVar, int i) {
-        tjeVar.zzg = eqb.m6855e(i);
-        tjeVar.zzd |= 4;
-    }
-
-    /* renamed from: r */
-    public static /* synthetic */ void m25920r(tje tjeVar, int i) {
-        tjeVar.zzd |= 1;
-        tjeVar.zze = i;
-    }
-
-    /* renamed from: s */
-    public static aje m25921s() {
-        return (aje) zzb.m14585f();
-    }
-
-    @Override // p000.l2e
-    /* renamed from: d */
-    public final Object mo3204d(int i) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+        byte b = this.f72442a;
+        gke gkeVar = this.f72443b;
+        switch (b) {
+            case 0:
+                gkeVar.m8686b(((Float) valueAnimator.getAnimatedValue()).floatValue());
+                break;
+            case 1:
+                float floatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                gkeVar.f22824d0 = floatValue;
+                n8e n8eVar = gkeVar.f22815V;
+                n8eVar.setVisibility(floatValue > 0.0f ? 0 : 8);
+                n8eVar.setAlpha(floatValue);
+                n8eVar.setTranslationY((1.0f - floatValue) * (-AbstractC0361gm.m8796M(8.0f)));
+                gkeVar.m8686b(floatValue);
+                int m8796M = AbstractC0361gm.m8796M(100.0f) + AbstractC0361gm.f23072m + ((int) (AbstractC0361gm.m8796M(36.0f) * floatValue));
+                ((FrameLayout.LayoutParams) gkeVar.f22842r.getLayoutParams()).topMargin = m8796M;
+                View view = gkeVar.f22802I;
+                if (view != null) {
+                    ((FrameLayout.LayoutParams) view.getLayoutParams()).topMargin = m8796M;
+                }
+                gkeVar.f22830h.requestLayout();
+                break;
+            default:
+                gkeVar.setProgress(((Float) valueAnimator.getAnimatedValue()).floatValue());
+                break;
         }
-        if (i2 == 2) {
-            return new ibe(zzb, "\u0004\u0005\u0000\u0001\u0001\u0007\u0005\u0000\u0000\u0000\u0001င\u0000\u0002ဈ\u0001\u0004᠌\u0002\u0005ဈ\u0003\u0007င\u0004", new Object[]{"zzd", "zze", "zzf", "zzg", frd.f19504d, "zzh", "zzi"});
-        }
-        if (i2 == 3) {
-            return new tje();
-        }
-        if (i2 == 4) {
-            return new aje(zzb);
-        }
-        if (i2 == 5) {
-            return zzb;
-        }
-        throw null;
     }
 }

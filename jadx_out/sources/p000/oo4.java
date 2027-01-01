@@ -1,80 +1,74 @@
 package p000;
 
-import android.animation.AnimatorSet;
-import android.animation.ValueAnimator;
-import android.view.GestureDetector;
-import android.view.MotionEvent;
-import java.security.SecureRandom;
-import org.telegram.messenger.Utilities;
+import android.graphics.Bitmap;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class oo4 implements GestureDetector.OnGestureListener {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class oo4 implements rp4 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f49621a;
+    public final /* synthetic */ byte f51384a;
 
     /* renamed from: b */
-    public final /* synthetic */ to4 f49622b;
+    public final /* synthetic */ Object f51385b;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    public oo4(to4 to4Var, int i) {
-        this.f49622b = to4Var;
-        this.f49621a = i;
+    public /* synthetic */ oo4(Object obj, byte b) {
+        this.f51384a = b;
+        this.f51385b = obj;
     }
 
-    @Override // android.view.GestureDetector.OnGestureListener
-    public final boolean onDown(MotionEvent motionEvent) {
-        to4 to4Var = this.f49622b;
-        ValueAnimator valueAnimator = to4Var.f70968d0;
-        if (valueAnimator != null) {
-            valueAnimator.removeAllListeners();
-            to4Var.f70968d0.cancel();
-            to4Var.f70968d0 = null;
+    @Override // p000.rp4
+    public final Object apply(Object obj) {
+        byte b = this.f51384a;
+        Object obj2 = this.f51385b;
+        switch (b) {
+            case 0:
+                so4 so4Var = (so4) obj2;
+                kle kleVar = (kle) obj;
+                if (kleVar == null) {
+                    return null;
+                }
+                if ((so4Var.f70118b & 2048) == 0 || !di2.m4926f(kleVar.f37910g)) {
+                    return kleVar;
+                }
+                return null;
+            case 1:
+                qf7 qf7Var = (qf7) obj2;
+                kle kleVar2 = (kle) obj;
+                if (kleVar2 == null) {
+                    return null;
+                }
+                if ((qf7Var.f62909b & 1024) == 0 || !di2.m4926f(kleVar2.f37910g)) {
+                    return kleVar2;
+                }
+                return null;
+            case 2:
+                Bitmap bitmap = (Bitmap) obj;
+                int height = bitmap.getHeight();
+                int width = bitmap.getWidth();
+                hn5 hn5Var = (hn5) ((uq9) obj2).f76258c;
+                if (!hn5Var.m10874a(Math.max(height, width))) {
+                    return bitmap;
+                }
+                if (hn5Var.m10874a(height)) {
+                    height--;
+                }
+                if (hn5Var.m10874a(width)) {
+                    width--;
+                }
+                return AbstractC1516rz.m26447r(Bitmap.createScaledBitmap(bitmap, width, height, true));
+            default:
+                Bitmap bitmap2 = (Bitmap) obj;
+                int width2 = bitmap2.getWidth();
+                int i = ((C0942je) obj2).f33959b;
+                if (width2 > i || bitmap2.getHeight() > i) {
+                    float f = i;
+                    float width3 = bitmap2.getWidth();
+                    float height2 = bitmap2.getHeight();
+                    float min = Math.min(f / width3, f / height2);
+                    bitmap2 = Bitmap.createScaledBitmap(bitmap2, (int) (width3 * min), (int) (height2 * min), true);
+                }
+                return AbstractC1516rz.m26447r(bitmap2);
         }
-        AnimatorSet animatorSet = to4Var.f70970e0;
-        if (animatorSet != null) {
-            animatorSet.removeAllListeners();
-            to4Var.f70970e0.cancel();
-            to4Var.f70970e0 = null;
-        }
-        AbstractC1097nl.m16800r(to4Var.f70972f0);
-        to4Var.f70961a = true;
-        return true;
-    }
-
-    @Override // android.view.GestureDetector.OnGestureListener
-    public final boolean onFling(MotionEvent motionEvent, MotionEvent motionEvent2, float f, float f2) {
-        return false;
-    }
-
-    @Override // android.view.GestureDetector.OnGestureListener
-    public final void onLongPress(MotionEvent motionEvent) {
-        this.f49622b.mo11365g();
-    }
-
-    @Override // android.view.GestureDetector.OnGestureListener
-    public final boolean onScroll(MotionEvent motionEvent, MotionEvent motionEvent2, float f, float f2) {
-        jo4 jo4Var = this.f49622b.f70963b;
-        if (this.f49621a == 4) {
-            jo4Var.f34670d -= f * 0.5f;
-            jo4Var.f34675i -= f2 * 0.05f;
-            return true;
-        }
-        jo4Var.f34670d = (f * 0.5f) + jo4Var.f34670d;
-        jo4Var.f34675i = (f2 * 0.05f) + jo4Var.f34675i;
-        return true;
-    }
-
-    @Override // android.view.GestureDetector.OnGestureListener
-    public final boolean onSingleTapUp(MotionEvent motionEvent) {
-        float measuredWidth = this.f49622b.getMeasuredWidth() / 2.0f;
-        SecureRandom secureRandom = Utilities.f50152b;
-        AbstractC1097nl.m16744f3(new no4(this, ((measuredWidth - motionEvent.getX()) * (secureRandom.nextInt(30) + 40)) / measuredWidth, ((measuredWidth - motionEvent.getY()) * (secureRandom.nextInt(30) + 40)) / measuredWidth, (byte) 0), 16L);
-        return true;
-    }
-
-    @Override // android.view.GestureDetector.OnGestureListener
-    public final void onShowPress(MotionEvent motionEvent) {
     }
 }

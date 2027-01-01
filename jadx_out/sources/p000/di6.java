@@ -1,29 +1,44 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class di6 extends bf2 {
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-    /* renamed from: s */
-    public final long f12829s;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class di6 implements Runnable {
 
-    public di6(y23 y23Var, e33 e33Var, uj4 uj4Var, int i, Object obj, long j, long j2, long j3, String str) {
-        super(y23Var, e33Var, 1, uj4Var, i, obj, j, j2, str);
-        uj4Var.getClass();
-        this.f12829s = j3;
-    }
+    /* renamed from: a */
+    public final /* synthetic */ byte f12139a;
+
+    /* renamed from: b */
+    public final /* synthetic */ ki6 f12140b;
 
     /* renamed from: c */
-    public long mo3239c() {
-        long j = this.f12829s;
-        if (j != -1) {
-            return j + 1;
-        }
-        return -1L;
-    }
+    public final /* synthetic */ TLRPC.TL_error f12141c;
 
     /* renamed from: d */
-    public boolean mo3240d() {
-        throw null;
+    public final /* synthetic */ TLObject f12142d;
+
+    public /* synthetic */ di6(ki6 ki6Var, TLRPC.TL_error tL_error, TLObject tLObject, byte b) {
+        this.f12139a = b;
+        this.f12140b = ki6Var;
+        this.f12141c = tL_error;
+        this.f12142d = tLObject;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f12139a;
+        TLObject tLObject = this.f12142d;
+        TLRPC.TL_error tL_error = this.f12141c;
+        ki6 ki6Var = this.f12140b;
+        switch (b) {
+            case 0:
+                ki6Var.getNotificationCenter().m32097d(new di6(ki6Var, tL_error, tLObject, (byte) 1));
+                break;
+            default:
+                ki6Var.m14473o0(tLObject, tL_error);
+                break;
+        }
     }
 }

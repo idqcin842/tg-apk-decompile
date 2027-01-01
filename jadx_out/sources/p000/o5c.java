@@ -1,30 +1,17 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.drawable.ColorDrawable;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class o5c extends ColorDrawable {
-
-    /* renamed from: a */
-    public final int f47943a;
-
-    /* renamed from: b */
-    public final ckb f47944b;
-
-    public o5c(int i, ckb ckbVar) {
-        super(gkb.m9653w0(i, ckbVar));
-        this.f47943a = i;
-        this.f47944b = ckbVar;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class o5c extends m5c {
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "notifyChats";
     }
 
-    @Override // android.graphics.drawable.ColorDrawable, android.graphics.drawable.Drawable
-    public final void draw(Canvas canvas) {
-        int m9653w0 = gkb.m9653w0(this.f47943a, this.f47944b);
-        if (getColor() != m9653w0) {
-            setColor(m9653w0);
-        }
-        super.draw(canvas);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1073230141);
     }
 }

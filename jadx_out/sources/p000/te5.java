@@ -1,69 +1,207 @@
 package p000;
 
-import java.util.regex.Pattern;
+import android.util.Pair;
+import java.util.List;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class te5 extends AbstractC1672w1 {
+public final class te5 implements y44 {
 
-    /* renamed from: e */
-    public static final Pattern[][] f70095e = {new Pattern[]{null, null}, new Pattern[]{Pattern.compile("^<(?:script|pre|style)(?:\\s|>|$)", 2), Pattern.compile("</(?:script|pre|style)>", 2)}, new Pattern[]{Pattern.compile("^<!--"), Pattern.compile("-->")}, new Pattern[]{Pattern.compile("^<[?]"), Pattern.compile("\\?>")}, new Pattern[]{Pattern.compile("^<![A-Z]"), Pattern.compile(">")}, new Pattern[]{Pattern.compile("^<!\\[CDATA\\["), Pattern.compile("\\]\\]>")}, new Pattern[]{Pattern.compile("^</?(?:address|article|aside|base|basefont|blockquote|body|caption|center|col|colgroup|dd|details|dialog|dir|div|dl|dt|fieldset|figcaption|figure|footer|form|frame|frameset|h1|h2|h3|h4|h5|h6|head|header|hr|html|iframe|legend|li|link|main|menu|menuitem|nav|noframes|ol|optgroup|option|p|param|section|source|summary|table|tbody|td|tfoot|th|thead|title|tr|track|ul)(?:\\s|[/]?[>]|$)", 2), null}, new Pattern[]{Pattern.compile("^(?:<[A-Za-z][A-Za-z0-9-]*(?:\\s+[a-zA-Z_:][a-zA-Z0-9:._-]*(?:\\s*=\\s*(?:[^\"'=<>`\\x00-\\x20]+|'[^']*'|\"[^\"]*\"))?)*\\s*/?>|</[A-Za-z][A-Za-z0-9-]*\\s*[>])\\s*$", 2), null}};
+    /* renamed from: a */
+    public final /* synthetic */ byte f72026a;
 
     /* renamed from: b */
-    public final Pattern f70097b;
-
-    /* renamed from: a */
-    public final se5 f70096a = new se5();
+    public final lja f72027b;
 
     /* renamed from: c */
-    public boolean f70098c = false;
+    public a54 f72028c;
 
     /* renamed from: d */
-    public C1089nd f70099d = new C1089nd((byte) 2);
+    public y44 f72029d;
 
-    public te5(Pattern pattern) {
-        this.f70097b = pattern;
-    }
-
-    @Override // p000.AbstractC1672w1
-    /* renamed from: a */
-    public final void mo2603a(CharSequence charSequence) {
-        C1089nd c1089nd = this.f70099d;
-        StringBuilder sb = (StringBuilder) c1089nd.f45224c;
-        if (c1089nd.f45223b != 0) {
-            sb.append('\n');
-        }
-        sb.append(charSequence);
-        c1089nd.f45223b++;
-        Pattern pattern = this.f70097b;
-        if (pattern == null || !pattern.matcher(charSequence).find()) {
-            return;
-        }
-        this.f70098c = true;
-    }
-
-    @Override // p000.AbstractC1672w1
-    /* renamed from: d */
-    public final void mo2604d() {
-        this.f70096a.f66459g = ((StringBuilder) this.f70099d.f45224c).toString();
-        this.f70099d = null;
-    }
-
-    @Override // p000.AbstractC1672w1
     /* renamed from: e */
-    public final nh0 mo2605e() {
-        return this.f70096a;
+    public Pair f72030e;
+
+    /* renamed from: f */
+    public final y44 f72031f;
+
+    public te5(int i, byte b) {
+        this.f72026a = b;
+        switch (b) {
+            case 1:
+                this.f72027b = new lja(65496, 2, "image/jpeg");
+                this.f72031f = (i & 1) == 0 ? new nv5() : null;
+                break;
+            default:
+                this.f72027b = new lja(-1, -1, "image/heif");
+                this.f72031f = (i & 1) != 0 ? null : new se5();
+                break;
+        }
     }
 
-    @Override // p000.AbstractC1672w1
-    /* renamed from: h */
-    public final ai2 mo2607h(al3 al3Var) {
-        if (this.f70098c) {
-            return null;
+    @Override // p000.y44
+    /* renamed from: a */
+    public final y44 mo2102a() {
+        byte b = this.f72026a;
+        return this;
+    }
+
+    @Override // p000.y44
+    /* renamed from: b */
+    public final int mo2103b(z44 z44Var, kz0 kz0Var) {
+        byte b = this.f72026a;
+        y44 y44Var = this.f72027b;
+        y44 y44Var2 = this.f72031f;
+        switch (b) {
+            case 0:
+                y44 y44Var3 = this.f72029d;
+                if (y44Var3 == null) {
+                    y44 y44Var4 = (se5) y44Var2;
+                    fhh.m7057q(y44Var3 == null);
+                    y44Var4.getClass();
+                    if (y44Var4.mo2104c(z44Var)) {
+                        y44Var = y44Var4;
+                    }
+                    this.f72029d = y44Var;
+                    ((i73) z44Var).f29437f = 0;
+                    Pair pair = this.f72030e;
+                    if (pair != null) {
+                        y44Var.mo2105d(((Long) pair.first).longValue(), ((Long) this.f72030e.second).longValue());
+                        this.f72030e = null;
+                    }
+                    y44 y44Var5 = this.f72029d;
+                    a54 a54Var = this.f72028c;
+                    a54Var.getClass();
+                    y44Var5.mo2107f(a54Var);
+                }
+                break;
+            default:
+                y44 y44Var6 = this.f72029d;
+                if (y44Var6 == null) {
+                    y44 y44Var7 = (nv5) y44Var2;
+                    fhh.m7057q(y44Var6 == null);
+                    y44Var7.getClass();
+                    if (y44Var7.mo2104c(z44Var)) {
+                        y44Var = y44Var7;
+                    }
+                    this.f72029d = y44Var;
+                    ((i73) z44Var).f29437f = 0;
+                    Pair pair2 = this.f72030e;
+                    if (pair2 != null) {
+                        y44Var.mo2105d(((Long) pair2.first).longValue(), ((Long) this.f72030e.second).longValue());
+                        this.f72030e = null;
+                    }
+                    y44 y44Var8 = this.f72029d;
+                    a54 a54Var2 = this.f72028c;
+                    a54Var2.getClass();
+                    y44Var8.mo2107f(a54Var2);
+                }
+                break;
         }
-        if (al3Var.f2282h && this.f70097b == null) {
-            return null;
+        return this.f72029d.mo2103b(z44Var, kz0Var);
+    }
+
+    @Override // p000.y44
+    /* renamed from: c */
+    public final boolean mo2104c(z44 z44Var) {
+        byte b = this.f72026a;
+        y44 y44Var = this.f72031f;
+        switch (b) {
+            case 0:
+                if (((se5) y44Var) != null && i9h.m11598a((i73) z44Var, true)) {
+                    return true;
+                }
+                i73 i73Var = (i73) z44Var;
+                i73Var.f29437f = 0;
+                return i9h.m11598a(i73Var, false);
+            default:
+                nv5 nv5Var = (nv5) y44Var;
+                if (nv5Var != null && nv5Var.mo2104c(z44Var)) {
+                    return true;
+                }
+                ((i73) z44Var).f29437f = 0;
+                return this.f72027b.mo2104c(z44Var);
         }
-        return ai2.m1020a(al3Var.f2276b);
+    }
+
+    @Override // p000.y44
+    /* renamed from: d */
+    public final void mo2105d(long j, long j2) {
+        switch (this.f72026a) {
+            case 0:
+                y44 y44Var = this.f72029d;
+                if (y44Var == null) {
+                    this.f72030e = Pair.create(Long.valueOf(j), Long.valueOf(j2));
+                    break;
+                } else {
+                    y44Var.mo2105d(j, j2);
+                    break;
+                }
+            default:
+                y44 y44Var2 = this.f72029d;
+                if (y44Var2 == null) {
+                    this.f72030e = Pair.create(Long.valueOf(j), Long.valueOf(j2));
+                    break;
+                } else {
+                    y44Var2.mo2105d(j, j2);
+                    break;
+                }
+        }
+    }
+
+    @Override // p000.y44
+    /* renamed from: e */
+    public final List mo2106e() {
+        byte b = this.f72026a;
+        hk4 hk4Var = kn5.f38170b;
+        return s79.f68631e;
+    }
+
+    @Override // p000.y44
+    /* renamed from: f */
+    public final void mo2107f(a54 a54Var) {
+        byte b = this.f72026a;
+        lja ljaVar = this.f72027b;
+        y44 y44Var = this.f72031f;
+        switch (b) {
+            case 0:
+                this.f72028c = a54Var;
+                if (((se5) y44Var) == null) {
+                    this.f72029d = ljaVar;
+                    ljaVar.mo2107f(a54Var);
+                    break;
+                }
+                break;
+            default:
+                this.f72028c = a54Var;
+                if (((nv5) y44Var) == null) {
+                    this.f72029d = ljaVar;
+                    ljaVar.mo2107f(a54Var);
+                    break;
+                }
+                break;
+        }
+    }
+
+    @Override // p000.y44
+    public final void release() {
+        byte b = this.f72026a;
+        y44 y44Var = this.f72031f;
+        switch (b) {
+            case 0:
+                se5 se5Var = (se5) y44Var;
+                if (se5Var != null) {
+                    se5Var.release();
+                    break;
+                }
+                break;
+            default:
+                nv5 nv5Var = (nv5) y44Var;
+                if (nv5Var != null) {
+                    nv5Var.release();
+                    break;
+                }
+                break;
+        }
     }
 }

@@ -1,12 +1,19 @@
 package p000;
 
-import android.hardware.biometrics.BiometricPrompt$AuthenticationCallback;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class r50 {
+public final class r50 extends Exception {
+
     /* renamed from: a */
-    public static BiometricPrompt$AuthenticationCallback m23315a(t50 t50Var) {
-        return new q50(t50Var);
+    public final nl4 f64791a;
+
+    public r50(Exception exc, nl4 nl4Var) {
+        super(exc);
+        this.f64791a = nl4Var;
+    }
+
+    public r50(nl4 nl4Var, String str) {
+        super(str);
+        this.f64791a = nl4Var;
     }
 }

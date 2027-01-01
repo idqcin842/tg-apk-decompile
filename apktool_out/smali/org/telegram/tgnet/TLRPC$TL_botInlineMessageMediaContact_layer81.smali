@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_botInlineMessageMediaContact_layer81;
-.super Lorg/telegram/tgnet/TLRPC$TL_botInlineMessageMediaContact;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lmfb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -23,7 +23,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_botInlineMessageMediaContact;-><init>()V
+    invoke-direct {p0}, Lkfb;-><init>()V
 
     .line 2
     .line 3
@@ -45,7 +45,7 @@
     move-result v0
 
     .line 5
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$BotInlineMessage;->flags:I
+    iput v0, p0, Lmfb;->flags:I
 
     .line 6
     .line 7
@@ -57,7 +57,7 @@
     move-result-object v0
 
     .line 11
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$BotInlineMessage;->phone_number:Ljava/lang/String;
+    iput-object v0, p0, Lkfb;->phone_number:Ljava/lang/String;
 
     .line 12
     .line 13
@@ -69,7 +69,7 @@
     move-result-object v0
 
     .line 17
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$BotInlineMessage;->first_name:Ljava/lang/String;
+    iput-object v0, p0, Lkfb;->first_name:Ljava/lang/String;
 
     .line 18
     .line 19
@@ -81,11 +81,11 @@
     move-result-object v0
 
     .line 23
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$BotInlineMessage;->last_name:Ljava/lang/String;
+    iput-object v0, p0, Lkfb;->last_name:Ljava/lang/String;
 
     .line 24
     .line 25
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$BotInlineMessage;->flags:I
+    iget v0, p0, Lmfb;->flags:I
 
     .line 26
     .line 27
@@ -120,7 +120,7 @@
     move-result-object p1
 
     .line 42
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$BotInlineMessage;->reply_markup:Lorg/telegram/tgnet/TLRPC$ReplyMarkup;
+    iput-object p1, p0, Lkfb;->reply_markup:Lorg/telegram/tgnet/TLRPC$ReplyMarkup;
 
     .line 43
     .line 44
@@ -142,7 +142,7 @@
     .line 5
     .line 6
     .line 7
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$BotInlineMessage;->flags:I
+    iget v0, p0, Lmfb;->flags:I
 
     .line 8
     .line 9
@@ -151,7 +151,7 @@
     .line 10
     .line 11
     .line 12
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$BotInlineMessage;->phone_number:Ljava/lang/String;
+    iget-object v0, p0, Lkfb;->phone_number:Ljava/lang/String;
 
     .line 13
     .line 14
@@ -160,7 +160,7 @@
     .line 15
     .line 16
     .line 17
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$BotInlineMessage;->first_name:Ljava/lang/String;
+    iget-object v0, p0, Lkfb;->first_name:Ljava/lang/String;
 
     .line 18
     .line 19
@@ -169,7 +169,7 @@
     .line 20
     .line 21
     .line 22
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$BotInlineMessage;->last_name:Ljava/lang/String;
+    iget-object v0, p0, Lkfb;->last_name:Ljava/lang/String;
 
     .line 23
     .line 24
@@ -178,7 +178,7 @@
     .line 25
     .line 26
     .line 27
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$BotInlineMessage;->flags:I
+    iget v0, p0, Lmfb;->flags:I
 
     .line 28
     .line 29
@@ -197,7 +197,7 @@
 
     .line 35
     .line 36
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$BotInlineMessage;->reply_markup:Lorg/telegram/tgnet/TLRPC$ReplyMarkup;
+    iget-object p0, p0, Lkfb;->reply_markup:Lorg/telegram/tgnet/TLRPC$ReplyMarkup;
 
     .line 37
     .line 38

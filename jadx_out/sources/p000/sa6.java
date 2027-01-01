@@ -1,102 +1,50 @@
 package p000;
 
-import android.os.Bundle;
-import org.telegram.tgnet.RequestDelegate;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import android.content.Intent;
+import android.net.Uri;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class sa6 implements RequestDelegate {
+public final class sa6 extends AbstractC0007a6 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f65889a;
+    public final /* synthetic */ db6 f68884a;
 
-    /* renamed from: b */
-    public final /* synthetic */ sd6 f65890b;
-
-    /* renamed from: c */
-    public final /* synthetic */ TLRPC.auth_SentCode f65891c;
-
-    /* renamed from: d */
-    public final /* synthetic */ Bundle f65892d;
-
-    /* renamed from: e */
-    public final /* synthetic */ boolean f65893e;
-
-    public /* synthetic */ sa6(byte b, sd6 sd6Var, Bundle bundle, TLRPC.auth_SentCode auth_sentcode, boolean z) {
-        this.f65889a = b;
-        this.f65890b = sd6Var;
-        this.f65891c = auth_sentcode;
-        this.f65892d = bundle;
-        this.f65893e = z;
+    public sa6(db6 db6Var) {
+        this.f68884a = db6Var;
     }
 
-    @Override // org.telegram.tgnet.RequestDelegate
-    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
-        switch (this.f65889a) {
-            case 0:
-                boolean z = tLObject instanceof TLRPC.TL_boolTrue;
-                final sd6 sd6Var = this.f65890b;
-                final TLRPC.auth_SentCode auth_sentcode = this.f65891c;
-                final Bundle bundle = this.f65892d;
-                if (!z) {
-                    sd6Var.getClass();
-                    f84.m7247b("{SAFETYNET_REQUESTFIREBASESMS_FALSE} Resend firebase sms because auth.requestFirebaseSms = false");
-                    sd6Var.m24627E1(bundle, auth_sentcode, "SAFETYNET_REQUESTFIREBASESMS_FALSE");
-                    break;
-                } else {
-                    sd6Var.m24645v1(false, true);
-                    sd6Var.f66386r0 = false;
-                    auth_sentcode.type.verifiedFirebase = true;
-                    final byte b = 0;
-                    final boolean z2 = this.f65893e;
-                    AbstractC1097nl.m16739e3(new Runnable() { // from class: ta6
-                        @Override // java.lang.Runnable
-                        public final void run() {
-                            switch (b) {
-                                case 0:
-                                    sd6Var.m24638n1(bundle, auth_sentcode, z2);
-                                    break;
-                                default:
-                                    sd6Var.m24638n1(bundle, auth_sentcode, z2);
-                                    break;
-                            }
-                        }
-                    });
-                    break;
-                }
-            default:
-                boolean z3 = tLObject instanceof TLRPC.TL_boolTrue;
-                final sd6 sd6Var2 = this.f65890b;
-                final TLRPC.auth_SentCode auth_sentcode2 = this.f65891c;
-                final Bundle bundle2 = this.f65892d;
-                if (!z3) {
-                    sd6Var2.getClass();
-                    f84.m7247b("{PLAYINTEGRITY_REQUESTFIREBASESMS_FALSE} Resend firebase sms because auth.requestFirebaseSms = false");
-                    sd6Var2.m24627E1(bundle2, auth_sentcode2, "PLAYINTEGRITY_REQUESTFIREBASESMS_FALSE");
-                    break;
-                } else {
-                    sd6Var2.m24645v1(false, true);
-                    sd6Var2.f66386r0 = false;
-                    auth_sentcode2.type.verifiedFirebase = true;
-                    final byte b2 = 1;
-                    final boolean z4 = this.f65893e;
-                    AbstractC1097nl.m16739e3(new Runnable() { // from class: ta6
-                        @Override // java.lang.Runnable
-                        public final void run() {
-                            switch (b2) {
-                                case 0:
-                                    sd6Var2.m24638n1(bundle2, auth_sentcode2, z4);
-                                    break;
-                                default:
-                                    sd6Var2.m24638n1(bundle2, auth_sentcode2, z4);
-                                    break;
-                            }
-                        }
-                    });
-                    break;
-                }
+    @Override // p000.AbstractC0007a6
+    /* renamed from: b */
+    public final void mo52b(int i) {
+        db6 db6Var = this.f68884a;
+        if (i == -1) {
+            db6Var.finishFragment();
+            return;
+        }
+        if (i != 1) {
+            if (i == 5) {
+                db6Var.m4722K0(false);
+                return;
+            }
+            if (i == 6) {
+                db6Var.m4721J0(null);
+                return;
+            }
+            if ((i == 2 || i == 3 || i == 4) && db6Var.f11619I != null) {
+                db6Var.m4723L0();
+                db6Var.f11619I.m25233j(i != 3 ? i == 4 ? 2 : 0 : 1);
+                return;
+            }
+            return;
+        }
+        try {
+            kpb kpbVar = db6Var.f11628M0.f25345k.media.geo;
+            double d = kpbVar.lat;
+            double d2 = kpbVar._long;
+            db6Var.getParentActivity().startActivity(new Intent("android.intent.action.VIEW", Uri.parse("geo:" + d + "," + d2 + "?q=" + d + "," + d2)));
+        } catch (Exception e) {
+            u94.m28732g(e);
         }
     }
 }

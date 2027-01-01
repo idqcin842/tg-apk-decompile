@@ -1,8 +1,26 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public interface wt6 {
+public final class wt6 {
+
+    /* renamed from: a */
+    public final cu6 f83878a;
+
+    /* renamed from: b */
+    public final vt6 f83879b;
+
+    /* renamed from: c */
+    public ut6 f83880c = ut6.f76510c;
+
     /* renamed from: d */
-    void mo12235d(ss6 ss6Var, int i);
+    public int f83881d;
+
+    /* renamed from: e */
+    public long f83882e;
+
+    public wt6(cu6 cu6Var, vt6 vt6Var) {
+        this.f83878a = cu6Var;
+        this.f83879b = vt6Var;
+    }
 }

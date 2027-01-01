@@ -1,14 +1,19 @@
-.class public interface abstract Le69;
+.class public abstract Le69;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # virtual methods
-.method public abstract a()I
+.method public a(Landroidx/recyclerview/widget/RecyclerView;I)V
+    .locals 0
+
+    .line 1
+    return-void
 .end method
 
-.method public abstract b(Ld69;)V
-.end method
+.method public b(Landroidx/recyclerview/widget/RecyclerView;II)V
+    .locals 0
 
-.method public abstract c()V
+    .line 1
+    return-void
 .end method

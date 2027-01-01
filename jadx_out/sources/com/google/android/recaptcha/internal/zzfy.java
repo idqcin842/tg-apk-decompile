@@ -1,45 +1,45 @@
 package com.google.android.recaptcha.internal;
 
-import p000.bse;
-import p000.cn2;
-import p000.fn4;
 import p000.fv2;
-import p000.hcb;
+import p000.gn2;
+import p000.hp4;
 import p000.ju2;
-import p000.k5c;
+import p000.qih;
+import p000.ucb;
+import p000.yse;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-final class zzfy extends hcb implements fn4 {
+final class zzfy extends ucb implements hp4 {
     int zza;
     final /* synthetic */ zzhk zzb;
     final /* synthetic */ zzgb zzc;
     final /* synthetic */ long zzd;
-    final /* synthetic */ cn2 zze;
+    final /* synthetic */ gn2 zze;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public zzfy(zzhk zzhkVar, zzgb zzgbVar, long j, cn2 cn2Var, ju2 ju2Var) {
+    public zzfy(zzhk zzhkVar, zzgb zzgbVar, long j, gn2 gn2Var, ju2 ju2Var) {
         super(1, ju2Var);
         this.zzb = zzhkVar;
         this.zzc = zzgbVar;
         this.zzd = j;
-        this.zze = cn2Var;
+        this.zze = gn2Var;
     }
 
-    @Override // p000.cd0
+    @Override // p000.xd0
     public final ju2 create(ju2 ju2Var) {
         return new zzfy(this.zzb, this.zzc, this.zzd, this.zze, ju2Var);
     }
 
-    @Override // p000.fn4
+    @Override // p000.hp4
     public final /* bridge */ /* synthetic */ Object invoke(Object obj) {
-        return ((zzfy) create((ju2) obj)).invokeSuspend(k5c.f35904a);
+        return ((zzfy) create((ju2) obj)).invokeSuspend(yse.f90766a);
     }
 
-    @Override // p000.cd0
+    @Override // p000.xd0
     public final Object invokeSuspend(Object obj) {
         int i = this.zza;
-        bse.m3238b(obj);
+        qih.m24862b(obj);
         if (i != 0) {
             return obj;
         }
@@ -47,7 +47,7 @@ final class zzfy extends hcb implements fn4 {
         zzfx zzfxVar = new zzfx(this.zzc, this.zzd, this.zze, null);
         this.zza = 1;
         Object zze = zzhj.zze(zzhkVar, 41, zzfxVar, this);
-        fv2 fv2Var = fv2.f19799a;
+        fv2 fv2Var = fv2.f19384a;
         return zze == fv2Var ? fv2Var : zze;
     }
 }

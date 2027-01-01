@@ -1,10 +1,32 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.util.LinkedHashMap;
+import java.util.LinkedHashSet;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class a3f {
+public final class a3f {
+
     /* renamed from: a */
-    public static int m199a(int i) {
-        return (int) (Integer.rotateLeft((int) (i * (-862048943)), 15) * 461845907);
+    public final k3i f297a = new k3i(26);
+
+    /* renamed from: b */
+    public final LinkedHashMap f298b = new LinkedHashMap();
+
+    /* renamed from: c */
+    public final LinkedHashSet f299c = new LinkedHashSet();
+
+    /* renamed from: d */
+    public volatile boolean f300d;
+
+    /* renamed from: a */
+    public static void m171a(AutoCloseable autoCloseable) {
+        if (autoCloseable != null) {
+            try {
+                lbb.m15377v(autoCloseable);
+            } catch (Exception e) {
+                t1e.m27433i(e);
+            }
+        }
     }
 }

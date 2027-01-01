@@ -1,21 +1,40 @@
 package p000;
 
-import java.nio.ByteBuffer;
+import android.os.Build;
+import androidx.recyclerview.widget.RecyclerView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class cje {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class cje extends e69 {
+
     /* renamed from: a */
-    public static int m4179a(ByteBuffer byteBuffer, int i, int i2) {
-        int i3 = 0;
-        while (i < i2) {
-            int i4 = byteBuffer.get(i) & 255;
-            if (i3 >= 2 && i4 == 1) {
-                return i - 2;
-            }
-            i3 = i4 == 0 ? i3 + 1 : 0;
-            i++;
+    public final /* synthetic */ byte f8684a;
+
+    /* renamed from: b */
+    public final /* synthetic */ mje f8685b;
+
+    public /* synthetic */ cje(mje mjeVar, byte b) {
+        this.f8684a = b;
+        this.f8685b = mjeVar;
+    }
+
+    @Override // p000.e69
+    /* renamed from: b */
+    public final void mo909b(RecyclerView recyclerView, int i, int i2) {
+        un3 un3Var;
+        byte b = this.f8684a;
+        mje mjeVar = this.f8685b;
+        switch (b) {
+            case 0:
+                mjeVar.m16752H0();
+                break;
+            default:
+                if (Build.VERSION.SDK_INT >= 31 && (un3Var = mjeVar.f44199l1) != null) {
+                    un3Var.m29250f(i, i2);
+                    mjeVar.m16751G0();
+                    break;
+                }
+                break;
         }
-        return i2;
     }
 }

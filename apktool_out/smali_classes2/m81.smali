@@ -1,83 +1,91 @@
-.class public final Lm81;
-.super Lsn;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lm81;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Landroid/animation/TimeInterpolator;
 
 
 # instance fields
-.field public final synthetic e0:B
-
-.field public final synthetic f0:Ln81;
+.field public final synthetic a:B
 
 
 # direct methods
-.method public synthetic constructor <init>(Ln81;B)V
-    .locals 1
+.method public synthetic constructor <init>(B)V
+    .locals 0
 
     .line 1
-    iput-byte p2, p0, Lm81;->e0:B
+    iput-byte p1, p0, Lm81;->a:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Lm81;->f0:Ln81;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    const/4 p1, 0x0
-
     .line 6
-    const/4 p2, 0x0
-
-    .line 7
-    const/4 v0, 0x1
-
-    .line 8
-    invoke-direct {p0, v0, p1, p2}, Lsn;-><init>(ZZZ)V
-
-    .line 9
-    .line 10
-    .line 11
     return-void
 .end method
 
 
 # virtual methods
-.method public final invalidateSelf()V
-    .locals 1
+.method public final getInterpolation(F)F
+    .locals 2
 
     .line 1
-    iget-byte v0, p0, Lm81;->e0:B
+    iget-byte p0, p0, Lm81;->a:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Lm81;->f0:Ln81;
+    packed-switch p0, :pswitch_data_0
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
-
     .line 6
+    return p1
+
     .line 7
-    .line 8
-    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
-
-    .line 9
-    .line 10
-    .line 11
-    return-void
-
-    .line 12
     :pswitch_0
-    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
+    mul-float p0, p1, p1
+
+    .line 8
+    .line 9
+    mul-float/2addr p0, p1
+
+    .line 10
+    const/high16 v0, 0x40c00000    # 6.0f
+
+    .line 11
+    .line 12
+    mul-float/2addr v0, p1
 
     .line 13
+    const/high16 v1, 0x41700000    # 15.0f
+
     .line 14
     .line 15
-    return-void
+    sub-float/2addr v0, v1
 
     .line 16
-    nop
+    mul-float/2addr v0, p1
 
     .line 17
+    const/high16 p1, 0x41200000    # 10.0f
+
+    .line 18
+    .line 19
+    add-float/2addr v0, p1
+
+    .line 20
+    mul-float/2addr v0, p0
+
+    .line 21
+    return v0
+
+    .line 22
+    nop
+
+    .line 23
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

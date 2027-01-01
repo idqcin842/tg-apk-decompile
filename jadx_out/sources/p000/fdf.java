@@ -1,49 +1,41 @@
 package p000;
 
-import java.util.concurrent.Callable;
-import java.util.concurrent.Executors;
-import java.util.concurrent.ScheduledExecutorService;
-import java.util.concurrent.ScheduledFuture;
-import java.util.concurrent.TimeUnit;
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class fdf extends tcf implements ScheduledExecutorService {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class fdf extends AnimatorListenerAdapter {
+
+    /* renamed from: a */
+    public final /* synthetic */ ny1 f18153a;
 
     /* renamed from: b */
-    public final ScheduledExecutorService f18224b;
+    public final /* synthetic */ rdf f18154b;
 
-    public fdf(ScheduledExecutorService scheduledExecutorService) {
-        super(scheduledExecutorService);
-        this.f18224b = scheduledExecutorService;
+    /* renamed from: c */
+    public final /* synthetic */ gdf f18155c;
+
+    public fdf(gdf gdfVar, ny1 ny1Var, rdf rdfVar) {
+        this.f18155c = gdfVar;
+        this.f18153a = ny1Var;
+        this.f18154b = rdfVar;
     }
 
-    @Override // p000.tcf, java.lang.AutoCloseable
-    public final /* synthetic */ void close() {
-        AbstractC1747y2.m31286j(this);
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationCancel(Animator animator) {
+        this.f18155c.m8354a(false);
     }
 
-    @Override // java.util.concurrent.ScheduledExecutorService
-    public final ScheduledFuture schedule(Runnable runnable, long j, TimeUnit timeUnit) {
-        jdf jdfVar = new jdf(Executors.callable(runnable, null));
-        return new vcf(jdfVar, this.f18224b.schedule(jdfVar, j, timeUnit));
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        this.f18155c.m8354a(true);
     }
 
-    @Override // java.util.concurrent.ScheduledExecutorService
-    public final /* bridge */ /* synthetic */ ScheduledFuture scheduleAtFixedRate(Runnable runnable, long j, long j2, TimeUnit timeUnit) {
-        edf edfVar = new edf(runnable);
-        return new vcf(edfVar, this.f18224b.scheduleAtFixedRate(edfVar, j, j2, timeUnit));
-    }
-
-    @Override // java.util.concurrent.ScheduledExecutorService
-    public final /* bridge */ /* synthetic */ ScheduledFuture scheduleWithFixedDelay(Runnable runnable, long j, long j2, TimeUnit timeUnit) {
-        edf edfVar = new edf(runnable);
-        return new vcf(edfVar, this.f18224b.scheduleWithFixedDelay(edfVar, j, j2, timeUnit));
-    }
-
-    @Override // java.util.concurrent.ScheduledExecutorService
-    public final /* bridge */ /* synthetic */ ScheduledFuture schedule(Callable callable, long j, TimeUnit timeUnit) {
-        jdf jdfVar = new jdf(callable);
-        return new vcf(jdfVar, this.f18224b.schedule(jdfVar, j, timeUnit));
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationStart(Animator animator) {
+        if (this.f18153a != null) {
+            AbstractC0361gm.m8987x1(this.f18154b);
+        }
     }
 }

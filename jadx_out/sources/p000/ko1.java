@@ -1,75 +1,57 @@
 package p000;
 
 import android.content.Context;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffColorFilter;
-import android.graphics.drawable.Drawable;
-import org.telegram.tgnet.ConnectionsManager;
+import android.view.View;
+import android.widget.FrameLayout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class ko1 extends gs1 {
+public final class ko1 extends bs1 {
 
-    /* renamed from: e */
-    public tc0 f37278e;
-
-    /* renamed from: f */
-    public int f37279f;
-
-    /* renamed from: h */
-    public final /* synthetic */ boolean f37280h;
-
-    /* renamed from: n */
-    public final /* synthetic */ vr1 f37281n;
+    /* renamed from: d */
+    public final /* synthetic */ pr1 f38297d;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ko1(vr1 vr1Var, Context context, boolean z) {
+    public ko1(pr1 pr1Var, Context context) {
         super(context);
-        this.f37281n = vr1Var;
-        this.f37280h = z;
+        this.f38297d = pr1Var;
     }
 
-    @Override // p000.gs1
-    /* renamed from: d */
-    public final void mo9798d() {
-        try {
-            int themedColor = this.f37281n.getThemedColor(gkb.f23989nf);
-            if (this.f37278e != null) {
-                Drawable background = getBackground();
-                Drawable drawable = this.f37278e;
-                if (background == drawable) {
-                    if (themedColor != this.f37279f) {
-                        gkb.m9542H1(drawable, 436207615 & themedColor, true);
-                    }
-                    if (getImageView() != null && (themedColor != this.f37279f || getImageView().getColorFilter() == null)) {
-                        getImageView().setColorFilter(new PorterDuffColorFilter(themedColor, PorterDuff.Mode.MULTIPLY));
-                    }
-                    this.f37279f = themedColor;
-                    if (getTextView() != null || getTextView().getCurrentTextColor() == themedColor) {
-                    }
-                    getTextView().setTextColor(themedColor);
-                    return;
-                }
+    @Override // android.view.View
+    public final boolean hasOverlappingRendering() {
+        return false;
+    }
+
+    @Override // android.view.View
+    public final void setTranslationY(float f) {
+        super.setTranslationY(f);
+        pr1 pr1Var = this.f38297d;
+        jo1 jo1Var = pr1Var.f60541e0;
+        if (jo1Var != null) {
+            jo1Var.invalidate();
+        }
+        if (getVisibility() != 8) {
+            pr1Var.m23684P7(true);
+            FrameLayout frameLayout = pr1Var.f60407V;
+            if (frameLayout != null) {
+                frameLayout.setTranslationY(f);
             }
-            tc0 m9578W = gkb.m9578W(AbstractC1097nl.m16645M(19.0f), themedColor & 436207615, this.f37280h ? AbstractC1097nl.m16645M(4.0f) : 0, AbstractC1097nl.m16645M(3.0f), 0, AbstractC1097nl.m16645M(3.0f));
-            this.f37278e = m9578W;
-            setBackground(m9578W);
-            if (getImageView() != null) {
-                getImageView().setColorFilter(new PorterDuffColorFilter(themedColor, PorterDuff.Mode.MULTIPLY));
+            pr1Var.m23752W7();
+            pr1Var.m23772Y7();
+            View view = pr1Var.fragmentView;
+            if (view != null) {
+                view.invalidate();
             }
-            this.f37279f = themedColor;
-            if (getTextView() != null) {
-            }
-        } catch (Exception e) {
-            f84.m7252g(e);
         }
     }
 
-    @Override // p000.gs1
-    public final void setEditButton(boolean z) {
-        super.setEditButton(z);
-        if (this.f37280h) {
-            getTextView().setMaxWidth(z ? AbstractC1097nl.m16645M(116.0f) : ConnectionsManager.DEFAULT_DATACENTER_ID);
+    @Override // android.view.View
+    public final void setVisibility(int i) {
+        FrameLayout frameLayout;
+        super.setVisibility(i);
+        if (i != 8 || (frameLayout = this.f38297d.f60407V) == null) {
+            return;
         }
+        frameLayout.setTranslationY(0.0f);
     }
 }

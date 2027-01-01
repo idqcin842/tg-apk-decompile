@@ -1,42 +1,23 @@
 package p000;
 
-import android.net.Uri;
-import java.util.ArrayList;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public interface u89 {
+    /* renamed from: A0 */
+    void mo5091A0();
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class u89 extends v89 {
+    /* renamed from: D */
+    void mo5092D();
 
-    /* renamed from: f */
-    public final tz8 f72495f;
+    /* renamed from: D0 */
+    void mo5093D0();
 
-    /* renamed from: h */
-    public final m79 f72496h;
+    /* renamed from: E */
+    void mo5094E();
 
-    public u89(uj4 uj4Var, bl5 bl5Var, bx9 bx9Var, ArrayList arrayList, ArrayList arrayList2, ArrayList arrayList3) {
-        super(uj4Var, bl5Var, bx9Var, arrayList, arrayList2, arrayList3);
-        Uri.parse(((je0) bl5Var.get(0)).f33873a);
-        long j = bx9Var.f7120e;
-        tz8 tz8Var = j <= 0 ? null : new tz8(bx9Var.f7119d, j, null);
-        this.f72495f = tz8Var;
-        this.f72496h = tz8Var == null ? new m79(new tz8(0L, -1L, null), (byte) 10) : null;
-    }
+    /* renamed from: I */
+    void mo5096I();
 
-    @Override // p000.v89
-    /* renamed from: a */
-    public final String mo26436a() {
-        return null;
-    }
-
-    @Override // p000.v89
-    /* renamed from: c */
-    public final c23 mo25599c() {
-        return this.f72496h;
-    }
-
-    @Override // p000.v89
-    /* renamed from: e */
-    public final tz8 mo26437e() {
-        return this.f72495f;
-    }
+    /* renamed from: c0 */
+    boolean mo5112c0();
 }

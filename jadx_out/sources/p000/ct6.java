@@ -1,191 +1,141 @@
 package p000;
 
-import android.os.Binder;
-import android.os.Bundle;
-import android.os.IBinder;
-import android.os.IInterface;
-import android.os.Parcel;
-import android.os.SystemClock;
-import java.lang.ref.WeakReference;
+import android.content.Context;
+import android.graphics.drawable.Drawable;
+import android.net.Uri;
+import android.util.Log;
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.ImageView;
+import android.widget.TextView;
+import java.io.IOException;
 import java.util.ArrayList;
-import java.util.List;
+import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class ct6 extends Binder implements ah5 {
+public final class ct6 extends s59 {
 
-    /* renamed from: b */
-    public static final /* synthetic */ int f10074b = 0;
+    /* renamed from: c */
+    public final ArrayList f9854c = new ArrayList();
 
-    /* renamed from: a */
-    public final WeakReference f10075a;
+    /* renamed from: d */
+    public final LayoutInflater f9855d;
+
+    /* renamed from: e */
+    public final Drawable f9856e;
+
+    /* renamed from: f */
+    public final Drawable f9857f;
+
+    /* renamed from: h */
+    public final Drawable f9858h;
+
+    /* renamed from: n */
+    public final Drawable f9859n;
+
+    /* renamed from: r */
+    public final /* synthetic */ dt6 f9860r;
 
     public ct6(dt6 dt6Var) {
-        attachInterface(this, "android.support.v4.media.session.IMediaSession");
-        this.f10075a = new WeakReference(dt6Var);
+        this.f9860r = dt6Var;
+        Context context = dt6Var.f13280n;
+        this.f9855d = LayoutInflater.from(context);
+        this.f9856e = peh.m22645d(context, R.attr.mediaRouteDefaultIconDrawable);
+        this.f9857f = peh.m22645d(context, R.attr.mediaRouteTvIconDrawable);
+        this.f9858h = peh.m22645d(context, R.attr.mediaRouteSpeakerIconDrawable);
+        this.f9859n = peh.m22645d(context, R.attr.mediaRouteSpeakerGroupIconDrawable);
+        m4110D();
     }
 
-    /* renamed from: a */
-    public final void m4595a(wg5 wg5Var) {
-        dt6 dt6Var = (dt6) this.f10075a.get();
-        if (dt6Var == null || wg5Var == null) {
+    /* renamed from: D */
+    public final void m4110D() {
+        ArrayList arrayList = this.f9854c;
+        arrayList.clear();
+        dt6 dt6Var = this.f9860r;
+        arrayList.add(new at6(dt6Var.f13280n.getString(R.string.mr_chooser_title)));
+        ArrayList arrayList2 = dt6Var.f13282s;
+        int size = arrayList2.size();
+        int i = 0;
+        while (i < size) {
+            Object obj = arrayList2.get(i);
+            i++;
+            arrayList.add(new at6((au6) obj));
+        }
+        mo801f();
+    }
+
+    @Override // p000.s59
+    /* renamed from: b */
+    public final int mo91b() {
+        return this.f9854c.size();
+    }
+
+    @Override // p000.s59
+    /* renamed from: d */
+    public final int mo92d(int i) {
+        return ((at6) this.f9854c.get(i)).f3175b;
+    }
+
+    /* JADX WARN: Code restructure failed: missing block: B:24:0x0054, code lost:
+    
+        if (r1 != null) goto L25;
+     */
+    @Override // p000.s59
+    /* renamed from: t */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final void mo93t(o69 o69Var, int i) {
+        Drawable createFromStream;
+        int mo92d = mo92d(i);
+        at6 at6Var = (at6) this.f9854c.get(i);
+        byte b = 1;
+        if (mo92d == 1) {
+            ((zs6) o69Var).f94192v.setText(at6Var.f3174a.toString());
             return;
         }
-        dt6Var.f13585f.register(wg5Var, new pu6("android.media.session.MediaController", Binder.getCallingPid(), Binder.getCallingUid()));
-        synchronized (dt6Var.f13583d) {
+        if (mo92d != 2) {
+            Log.w("RecyclerAdapter", "Cannot bind item to ViewHolder because of wrong view type");
+            return;
         }
+        bt6 bt6Var = (bt6) o69Var;
+        au6 au6Var = (au6) at6Var.f3174a;
+        View view = bt6Var.f6148v;
+        view.setVisibility(0);
+        bt6Var.f6150x.setVisibility(4);
+        view.setOnClickListener(new i93(bt6Var, au6Var, b));
+        bt6Var.f6151y.setText(au6Var.f3242d);
+        ImageView imageView = bt6Var.f6149w;
+        ct6 ct6Var = bt6Var.f6152z;
+        Uri uri = au6Var.f3244f;
+        if (uri != null) {
+            try {
+                createFromStream = Drawable.createFromStream(ct6Var.f9860r.f13280n.getContentResolver().openInputStream(uri), null);
+            } catch (IOException e) {
+                Log.w("RecyclerAdapter", "Failed to load " + uri, e);
+            }
+        }
+        int i2 = au6Var.f3252n;
+        createFromStream = i2 != 1 ? i2 != 2 ? au6Var.m1566e() ? ct6Var.f9859n : ct6Var.f9856e : ct6Var.f9858h : ct6Var.f9857f;
+        imageView.setImageDrawable(createFromStream);
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r5v8, types: [wg5] */
-    @Override // android.os.Binder
-    public final boolean onTransact(int i, Parcel parcel, Parcel parcel2, int i2) {
-        int i3;
-        Bundle bundle;
-        wg5 wg5Var = null;
-        r5 = null;
-        Bundle bundle2 = null;
-        od8 od8Var = null;
-        ug5 ug5Var = null;
-        if (i == 3) {
-            parcel.enforceInterface("android.support.v4.media.session.IMediaSession");
-            IBinder readStrongBinder = parcel.readStrongBinder();
-            if (readStrongBinder != null) {
-                IInterface queryLocalInterface = readStrongBinder.queryLocalInterface("android.support.v4.media.session.IMediaControllerCallback");
-                if (queryLocalInterface == null || !(queryLocalInterface instanceof wg5)) {
-                    ug5 ug5Var2 = new ug5();
-                    ug5Var2.f72970a = readStrongBinder;
-                    wg5Var = ug5Var2;
-                } else {
-                    wg5Var = (wg5) queryLocalInterface;
-                }
+    @Override // p000.s59
+    /* renamed from: x */
+    public final o69 mo94x(ViewGroup viewGroup, int i) {
+        LayoutInflater layoutInflater = this.f9855d;
+        if (i != 1) {
+            if (i == 2) {
+                return new bt6(this, layoutInflater.inflate(R.layout.mr_picker_route_item, viewGroup, false));
             }
-            m4595a(wg5Var);
-            parcel2.getClass();
-            parcel2.writeNoException();
-            return true;
+            t1e.m27430d();
+            return null;
         }
-        if (i == 4) {
-            parcel.enforceInterface("android.support.v4.media.session.IMediaSession");
-            IBinder readStrongBinder2 = parcel.readStrongBinder();
-            if (readStrongBinder2 != null) {
-                IInterface queryLocalInterface2 = readStrongBinder2.queryLocalInterface("android.support.v4.media.session.IMediaControllerCallback");
-                if (queryLocalInterface2 == null || !(queryLocalInterface2 instanceof wg5)) {
-                    ug5 ug5Var3 = new ug5();
-                    ug5Var3.f72970a = readStrongBinder2;
-                    ug5Var = ug5Var3;
-                } else {
-                    ug5Var = (wg5) queryLocalInterface2;
-                }
-            }
-            dt6 dt6Var = (dt6) this.f10075a.get();
-            if (dt6Var != null && ug5Var != null) {
-                dt6Var.f13585f.unregister(ug5Var);
-                Binder.getCallingPid();
-                Binder.getCallingUid();
-                synchronized (dt6Var.f13583d) {
-                }
-            }
-            parcel2.getClass();
-            parcel2.writeNoException();
-            return true;
-        }
-        if (i == 28) {
-            parcel.enforceInterface("android.support.v4.media.session.IMediaSession");
-            dt6 dt6Var2 = (dt6) this.f10075a.get();
-            if (dt6Var2 != null) {
-                od8Var = dt6Var2.f13586g;
-                mp6 mp6Var = dt6Var2.f13588i;
-                if (od8Var != null) {
-                    float f = od8Var.f48694d;
-                    long j = od8Var.f48698n;
-                    int i4 = od8Var.f48691a;
-                    long j2 = od8Var.f48692b;
-                    long j3 = -1;
-                    if (j2 != -1 && ((i4 == 3 || i4 == 4 || i4 == 5) && j > 0)) {
-                        long elapsedRealtime = SystemClock.elapsedRealtime();
-                        long j4 = ((long) (f * (elapsedRealtime - j))) + j2;
-                        if (mp6Var != null) {
-                            Bundle bundle3 = mp6Var.f43088a;
-                            if (bundle3.containsKey("android.media.metadata.DURATION")) {
-                                j3 = bundle3.getLong("android.media.metadata.DURATION", 0L);
-                            }
-                        }
-                        long j5 = (j3 < 0 || j4 <= j3) ? j4 < 0 ? 0L : j4 : j3;
-                        ArrayList arrayList = new ArrayList();
-                        long j6 = od8Var.f48693c;
-                        long j7 = od8Var.f48695e;
-                        int i5 = od8Var.f48696f;
-                        CharSequence charSequence = od8Var.f48697h;
-                        List list = od8Var.f48699r;
-                        if (list != null) {
-                            arrayList.addAll(list);
-                        }
-                        od8Var = new od8(od8Var.f48691a, j5, j6, od8Var.f48694d, j7, i5, charSequence, elapsedRealtime, arrayList, od8Var.f48700s, od8Var.f48701w);
-                    }
-                }
-            }
-            parcel2.getClass();
-            parcel2.writeNoException();
-            if (od8Var == null) {
-                parcel2.writeInt(0);
-                return true;
-            }
-            parcel2.writeInt(1);
-            od8Var.writeToParcel(parcel2, 1);
-            return true;
-        }
-        if (i == 37) {
-            parcel.enforceInterface("android.support.v4.media.session.IMediaSession");
-            dt6 dt6Var3 = (dt6) this.f10075a.get();
-            i3 = dt6Var3 != null ? dt6Var3.f13589j : -1;
-            parcel2.getClass();
-            parcel2.writeNoException();
-            parcel2.writeInt(i3);
-            return true;
-        }
-        if (i == 45) {
-            parcel.enforceInterface("android.support.v4.media.session.IMediaSession");
-            parcel2.getClass();
-            parcel2.writeNoException();
-            parcel2.writeInt(0);
-            return true;
-        }
-        if (i == 47) {
-            parcel.enforceInterface("android.support.v4.media.session.IMediaSession");
-            dt6 dt6Var4 = (dt6) this.f10075a.get();
-            i3 = dt6Var4 != null ? dt6Var4.f13590k : -1;
-            parcel2.getClass();
-            parcel2.writeNoException();
-            parcel2.writeInt(i3);
-            return true;
-        }
-        if (i != 50) {
-            if (i != 1598968902) {
-                return super.onTransact(i, parcel, parcel2, i2);
-            }
-            parcel2.getClass();
-            parcel2.writeString("android.support.v4.media.session.IMediaSession");
-            return true;
-        }
-        parcel.enforceInterface("android.support.v4.media.session.IMediaSession");
-        dt6 dt6Var5 = (dt6) this.f10075a.get();
-        if (dt6Var5 != null && (bundle = dt6Var5.f13584e) != null) {
-            bundle2 = new Bundle(bundle);
-        }
-        parcel2.getClass();
-        parcel2.writeNoException();
-        if (bundle2 == null) {
-            parcel2.writeInt(0);
-            return true;
-        }
-        parcel2.writeInt(1);
-        bundle2.writeToParcel(parcel2, 1);
-        return true;
-    }
-
-    @Override // android.os.IInterface
-    public final IBinder asBinder() {
-        return this;
+        View inflate = layoutInflater.inflate(R.layout.mr_picker_header_item, viewGroup, false);
+        zs6 zs6Var = new zs6(inflate);
+        zs6Var.f94192v = (TextView) inflate.findViewById(R.id.mr_picker_header_name);
+        return zs6Var;
     }
 }

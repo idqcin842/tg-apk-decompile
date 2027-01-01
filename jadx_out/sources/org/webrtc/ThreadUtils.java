@@ -6,33 +6,32 @@ import android.os.SystemClock;
 import java.util.concurrent.Callable;
 import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.TimeUnit;
-import p000.wdb;
-import p000.xub;
+import p000.t1e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 public class ThreadUtils {
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     /* renamed from: org.webrtc.ThreadUtils$1CaughtException, reason: invalid class name */
     class C1CaughtException {
 
         /* renamed from: e */
-        Exception f55101e;
+        Exception f56977e;
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     /* renamed from: org.webrtc.ThreadUtils$1Result, reason: invalid class name */
     class C1Result {
         public V value;
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public interface BlockingOperation {
         void run();
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class ThreadChecker {
         private Thread thread = Thread.currentThread();
 
@@ -43,7 +42,7 @@ public class ThreadUtils {
             if (Thread.currentThread() == this.thread) {
                 return;
             }
-            wdb.m29485b("Wrong thread");
+            t1e.m27432h("Wrong thread");
         }
 
         public void detachThread() {
@@ -79,7 +78,7 @@ public class ThreadUtils {
         if (Thread.currentThread() == Looper.getMainLooper().getThread()) {
             return;
         }
-        wdb.m29485b("Not on main thread!");
+        t1e.m27432h("Not on main thread!");
     }
 
     public static StackTraceElement[] concatStackTraces(StackTraceElement[] stackTraceElementArr, StackTraceElement[] stackTraceElementArr2) {
@@ -109,7 +108,7 @@ public class ThreadUtils {
             try {
                 return callable.call();
             } catch (Exception e) {
-                xub.m31024m(e);
+                t1e.m27433i(e);
                 return null;
             }
         }
@@ -123,18 +122,18 @@ public class ThreadUtils {
                 try {
                     C1Result.this.value = callable.call();
                 } catch (Exception e2) {
-                    c1CaughtException.f55101e = e2;
+                    c1CaughtException.f56977e = e2;
                 }
                 countDownLatch.countDown();
             }
         });
         awaitUninterruptibly(countDownLatch);
-        Exception exc = c1CaughtException.f55101e;
+        Exception exc = c1CaughtException.f56977e;
         if (exc == null) {
             return c1Result.value;
         }
         RuntimeException runtimeException = new RuntimeException(exc);
-        runtimeException.setStackTrace(concatStackTraces(c1CaughtException.f55101e.getStackTrace(), runtimeException.getStackTrace()));
+        runtimeException.setStackTrace(concatStackTraces(c1CaughtException.f56977e.getStackTrace(), runtimeException.getStackTrace()));
         throw runtimeException;
     }
 

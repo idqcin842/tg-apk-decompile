@@ -1,48 +1,95 @@
 package p000;
 
-import android.view.View;
+import android.app.Activity;
+import android.content.Context;
+import android.graphics.Bitmap;
+import android.widget.FrameLayout;
+import java.io.File;
+import java.util.ArrayList;
+import org.telegram.p006ui.PhotoViewer;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class tb8 implements View.OnClickListener {
+public final class tb8 extends nx5 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f69883a;
+    /* renamed from: X1 */
+    public boolean f71752X1;
 
-    /* renamed from: b */
-    public final /* synthetic */ ub8 f69884b;
+    /* renamed from: Y1 */
+    public final /* synthetic */ PhotoViewer f71753Y1;
 
-    /* renamed from: c */
-    public final /* synthetic */ Runnable f69885c;
-
-    public /* synthetic */ tb8(ub8 ub8Var, Runnable runnable, byte b) {
-        this.f69883a = b;
-        this.f69884b = ub8Var;
-        this.f69885c = runnable;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public tb8(PhotoViewer photoViewer, Context context, Activity activity, int i, Bitmap bitmap, Bitmap bitmap2, int i2, ArrayList arrayList, zl6 zl6Var, i98 i98Var, s7e s7eVar) {
+        super(context, activity, i, bitmap, bitmap2, i2, arrayList, zl6Var, i98Var, s7eVar);
+        this.f71753Y1 = photoViewer;
     }
 
-    @Override // android.view.View.OnClickListener
-    public final void onClick(View view) {
-        byte b = this.f69883a;
-        Runnable runnable = this.f69885c;
-        ub8 ub8Var = this.f69884b;
-        switch (b) {
-            case 0:
-                cia ciaVar = ub8Var.f72657d;
-                if (ciaVar.f8606I) {
-                    ub8Var.f72651I = runnable;
-                    ciaVar.m4150a(true);
-                    break;
+    @Override // p000.nx5
+    public final FrameLayout getCaptionsBulletinContainer() {
+        return this.f71753Y1.f55019i0;
+    }
+
+    @Override // p000.nx5
+    public final long getCaptionsTrimEnd() {
+        wa8 wa8Var = this.f71753Y1.f54963c8;
+        if (wa8Var == null) {
+            return 0L;
+        }
+        return (long) (wa8Var.getRightProgress() * r3.m20672A0());
+    }
+
+    @Override // p000.nx5
+    public final long getCaptionsTrimStart() {
+        wa8 wa8Var = this.f71753Y1.f54963c8;
+        if (wa8Var == null) {
+            return 0L;
+        }
+        return (long) (wa8Var.getLeftProgress() * r3.m20672A0());
+    }
+
+    @Override // p000.nx5
+    public final File getCaptionsVideoFile() {
+        int i;
+        PhotoViewer photoViewer = this.f71753Y1;
+        if (!photoViewer.f55140v1 || photoViewer.f55003g5 == null || (i = photoViewer.f55000g2) == 1 || i == 11) {
+            return null;
+        }
+        return new File(photoViewer.f55003g5);
+    }
+
+    @Override // p000.nx5
+    public final long getCaptionsVideoPosition() {
+        s0f s0fVar = this.f71753Y1.f54765J2;
+        if (s0fVar != null) {
+            return s0fVar.m26499S();
+        }
+        return 0L;
+    }
+
+    @Override // p000.nx5
+    public final int getPKeyboardHeight() {
+        iw5 iw5Var = this.f71753Y1.f54814O1;
+        if (iw5Var != null) {
+            return iw5Var.f31404l;
+        }
+        return 0;
+    }
+
+    @Override // p000.nx5
+    /* renamed from: k0 */
+    public final void mo18054k0(boolean z) {
+        PhotoViewer photoViewer = this.f71753Y1;
+        if (photoViewer.f54765J2 != null) {
+            photoViewer.f54775K2 = false;
+            photoViewer.m20807n();
+            if (z) {
+                photoViewer.f54765J2.mo16270f0();
+            } else {
+                if (photoViewer.m20743U0()) {
+                    return;
                 }
-                break;
-            default:
-                cia ciaVar2 = ub8Var.f72657d;
-                if (ciaVar2.f8606I) {
-                    ub8Var.f72651I = runnable;
-                    ciaVar2.m4150a(true);
-                    break;
-                }
-                break;
+                photoViewer.f54765J2.mo16271g0();
+            }
         }
     }
 }

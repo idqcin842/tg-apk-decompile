@@ -1,11 +1,17 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public interface oi0 {
-    /* renamed from: b */
-    ni0 mo5863b();
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class oi0 {
 
-    /* renamed from: c */
-    void mo5864c(ni0 ni0Var);
+    /* renamed from: a */
+    public final byte[] f50918a;
+
+    /* renamed from: b */
+    public final byte[] f50919b;
+
+    public oi0(byte[] bArr, byte[] bArr2) {
+        this.f50918a = bArr;
+        this.f50919b = bArr2;
+    }
 }

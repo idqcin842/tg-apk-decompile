@@ -1,23 +1,17 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 public final class we9 {
 
     /* renamed from: a */
-    public final /* synthetic */ of9 f80365a;
+    public final ve9[] f82748a;
 
-    public we9(of9 of9Var) {
-        this.f80365a = of9Var;
-    }
+    /* renamed from: b */
+    public final ue9 f82749b;
 
-    /* renamed from: a */
-    public final void m29490a() {
-        of9 of9Var = this.f80365a;
-        ce9 ce9Var = of9Var.f48813S3;
-        if (ce9Var != null) {
-            ce9Var.m4007g();
-        }
-        of9Var.f48839q3.onContentChanged();
+    public we9(ve9[] ve9VarArr, ue9 ue9Var) {
+        this.f82748a = ve9VarArr;
+        this.f82749b = ue9Var;
     }
 }

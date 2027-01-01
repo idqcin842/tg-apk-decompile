@@ -1,52 +1,31 @@
 .class public final Lv69;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljava/util/concurrent/Executor;
+.implements Ljava/io/Serializable;
 
 
 # instance fields
-.field public final synthetic a:Ljava/util/concurrent/ExecutorService;
-
-.field public final synthetic b:Lix5;
-
-
-# direct methods
-.method public constructor <init>(Ljava/util/concurrent/ExecutorService;Lix5;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lv69;->a:Ljava/util/concurrent/ExecutorService;
-
-    .line 5
-    .line 6
-    iput-object p2, p0, Lv69;->b:Lix5;
-
-    .line 7
-    .line 8
-    return-void
-.end method
+.field public a:Z
 
 
 # virtual methods
-.method public final execute(Ljava/lang/Runnable;)V
+.method public final toString()Ljava/lang/String;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lv69;->a:Ljava/util/concurrent/ExecutorService;
+    iget-boolean p0, p0, Lv69;->a:Z
 
     .line 2
     .line 3
-    invoke-interface {p0, p1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+    invoke-static {p0}, Ljava/lang/String;->valueOf(Z)Ljava/lang/String;
 
     .line 4
     .line 5
     .line 6
-    return-void
+    move-result-object p0
+
+    .line 7
+    return-object p0
 .end method

@@ -1,6 +1,6 @@
 .class public final synthetic Lpp0;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Lorg/telegram/tgnet/RequestDelegate;
@@ -9,9 +9,9 @@
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:J
+.field public final synthetic b:I
 
-.field public final synthetic c:Z
+.field public final synthetic c:J
 
 .field public final synthetic d:Ljava/lang/Object;
 
@@ -19,12 +19,117 @@
 
 .field public final synthetic f:Ljava/lang/Object;
 
+.field public final synthetic g:Ljava/lang/Object;
+
+.field public final synthetic h:Ljava/lang/Object;
+
 
 # direct methods
-.method public synthetic constructor <init>(Ld97;Lzd6;JLz87;Z)V
+.method public synthetic constructor <init>(ILgq0;Lprb;Lorg/telegram/ui/TwoStepVerificationActivity;Ls00;Lorg/telegram/ui/ActionBar/e;J)V
     .locals 1
 
+    .line 22
+    const/4 v0, 0x1
+
+    iput-byte v0, p0, Lpp0;->a:B
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Lpp0;->b:I
+
+    iput-object p2, p0, Lpp0;->d:Ljava/lang/Object;
+
+    iput-object p3, p0, Lpp0;->e:Ljava/lang/Object;
+
+    iput-object p4, p0, Lpp0;->f:Ljava/lang/Object;
+
+    iput-object p5, p0, Lpp0;->g:Ljava/lang/Object;
+
+    iput-object p6, p0, Lpp0;->h:Ljava/lang/Object;
+
+    iput-wide p7, p0, Lpp0;->c:J
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(ILve;Landroid/content/Context;JLs7e;Lqr0;Lp;)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    iput-byte v0, p0, Lpp0;->a:B
+
+    .line 3
+    .line 4
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 5
+    .line 6
+    .line 7
+    iput p1, p0, Lpp0;->b:I
+
+    .line 8
+    .line 9
+    iput-object p2, p0, Lpp0;->d:Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    iput-object p3, p0, Lpp0;->e:Ljava/lang/Object;
+
+    .line 12
+    .line 13
+    iput-wide p4, p0, Lpp0;->c:J
+
+    .line 14
+    .line 15
+    iput-object p6, p0, Lpp0;->f:Ljava/lang/Object;
+
+    .line 16
+    .line 17
+    iput-object p7, p0, Lpp0;->g:Ljava/lang/Object;
+
+    .line 18
+    .line 19
+    iput-object p8, p0, Lpp0;->h:Ljava/lang/Object;
+
     .line 20
+    .line 21
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Landroid/app/Activity;Ls7e;J[BLpr1;Lh27;I)V
+    .locals 1
+
+    .line 24
+    const/4 v0, 0x4
+
+    iput-byte v0, p0, Lpp0;->a:B
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lpp0;->d:Ljava/lang/Object;
+
+    iput-object p2, p0, Lpp0;->f:Ljava/lang/Object;
+
+    iput-wide p3, p0, Lpp0;->c:J
+
+    iput-object p5, p0, Lpp0;->e:Ljava/lang/Object;
+
+    iput-object p6, p0, Lpp0;->g:Ljava/lang/Object;
+
+    iput-object p7, p0, Lpp0;->h:Ljava/lang/Object;
+
+    iput p8, p0, Lpp0;->b:I
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lorg/telegram/ui/LaunchActivity;ILjava/lang/String;Ljava/lang/String;Lioc;Ljava/lang/String;J)V
+    .locals 1
+
+    .line 25
     const/4 v0, 0x3
 
     iput-byte v0, p0, Lpp0;->a:B
@@ -33,570 +138,697 @@
 
     iput-object p1, p0, Lpp0;->d:Ljava/lang/Object;
 
-    iput-object p2, p0, Lpp0;->e:Ljava/lang/Object;
+    iput p2, p0, Lpp0;->b:I
 
-    iput-wide p3, p0, Lpp0;->b:J
+    iput-object p3, p0, Lpp0;->e:Ljava/lang/Object;
+
+    iput-object p4, p0, Lpp0;->f:Ljava/lang/Object;
+
+    iput-object p5, p0, Lpp0;->g:Ljava/lang/Object;
+
+    iput-object p6, p0, Lpp0;->h:Ljava/lang/Object;
+
+    iput-wide p7, p0, Lpp0;->c:J
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lv85;JLjava/util/HashSet;Ljava/util/concurrent/atomic/AtomicInteger;ILga2;Ljava/lang/String;)V
+    .locals 1
+
+    .line 23
+    const/4 v0, 0x2
+
+    iput-byte v0, p0, Lpp0;->a:B
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lpp0;->d:Ljava/lang/Object;
+
+    iput-wide p2, p0, Lpp0;->c:J
+
+    iput-object p4, p0, Lpp0;->e:Ljava/lang/Object;
 
     iput-object p5, p0, Lpp0;->f:Ljava/lang/Object;
 
-    iput-boolean p6, p0, Lpp0;->c:Z
+    iput p6, p0, Lpp0;->b:I
 
-    return-void
-.end method
+    iput-object p7, p0, Lpp0;->g:Ljava/lang/Object;
 
-.method public synthetic constructor <init>(Ldd0;Ljava/lang/Object;ZJLjava/lang/Object;B)V
-    .locals 0
+    iput-object p8, p0, Lpp0;->h:Ljava/lang/Object;
 
-    .line 18
-    iput-byte p7, p0, Lpp0;->a:B
-
-    iput-object p1, p0, Lpp0;->d:Ljava/lang/Object;
-
-    iput-object p2, p0, Lpp0;->e:Ljava/lang/Object;
-
-    iput-boolean p3, p0, Lpp0;->c:Z
-
-    iput-wide p4, p0, Lpp0;->b:J
-
-    iput-object p6, p0, Lpp0;->f:Ljava/lang/Object;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Ljava/lang/Object;ZJLjava/lang/Object;Ljava/lang/Object;B)V
-    .locals 0
-
-    .line 21
-    iput-byte p7, p0, Lpp0;->a:B
-
-    iput-object p1, p0, Lpp0;->d:Ljava/lang/Object;
-
-    iput-boolean p2, p0, Lpp0;->c:Z
-
-    iput-wide p3, p0, Lpp0;->b:J
-
-    iput-object p5, p0, Lpp0;->e:Ljava/lang/Object;
-
-    iput-object p6, p0, Lpp0;->f:Ljava/lang/Object;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Llc2;JZLjava/lang/String;Lqc;)V
-    .locals 1
-
-    .line 19
-    const/4 v0, 0x1
-
-    iput-byte v0, p0, Lpp0;->a:B
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lpp0;->d:Ljava/lang/Object;
-
-    iput-wide p2, p0, Lpp0;->b:J
-
-    iput-boolean p4, p0, Lpp0;->c:Z
-
-    iput-object p5, p0, Lpp0;->e:Ljava/lang/Object;
-
-    iput-object p6, p0, Lpp0;->f:Ljava/lang/Object;
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Lyp0;Lorg/telegram/ui/TwoStepVerificationActivity;Landroid/app/Activity;ZJ)V
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    iput-byte v0, p0, Lpp0;->a:B
-
-    .line 3
-    .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 5
-    .line 6
-    .line 7
-    iput-object p1, p0, Lpp0;->d:Ljava/lang/Object;
-
-    .line 8
-    .line 9
-    iput-object p2, p0, Lpp0;->e:Ljava/lang/Object;
-
-    .line 10
-    .line 11
-    iput-object p3, p0, Lpp0;->f:Ljava/lang/Object;
-
-    .line 12
-    .line 13
-    iput-boolean p4, p0, Lpp0;->c:Z
-
-    .line 14
-    .line 15
-    iput-wide p5, p0, Lpp0;->b:J
-
-    .line 16
-    .line 17
     return-void
 .end method
 
 
 # virtual methods
 .method public final run(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
-    .locals 14
+    .locals 20
 
     .line 1
-    iget-byte v0, p0, Lpp0;->a:B
+    move-object/from16 v0, p0
 
     .line 2
     .line 3
-    iget-object v1, p0, Lpp0;->f:Ljava/lang/Object;
+    move-object/from16 v1, p1
 
     .line 4
     .line 5
-    iget-object v2, p0, Lpp0;->e:Ljava/lang/Object;
+    move-object/from16 v2, p2
 
     .line 6
     .line 7
-    iget-object v3, p0, Lpp0;->d:Ljava/lang/Object;
+    iget-byte v3, v0, Lpp0;->a:B
 
     .line 8
     .line 9
-    packed-switch v0, :pswitch_data_0
+    iget v4, v0, Lpp0;->b:I
 
     .line 10
     .line 11
-    .line 12
-    move-object v5, v3
+    iget-object v5, v0, Lpp0;->h:Ljava/lang/Object;
 
+    .line 12
     .line 13
-    check-cast v5, Ld1c;
+    iget-object v6, v0, Lpp0;->g:Ljava/lang/Object;
 
     .line 14
     .line 15
-    move-object v6, v2
+    iget-object v7, v0, Lpp0;->e:Ljava/lang/Object;
 
     .line 16
-    check-cast v6, Lz0c;
-
     .line 17
-    .line 18
-    move-object v12, v1
+    iget-object v8, v0, Lpp0;->f:Ljava/lang/Object;
 
+    .line 18
     .line 19
-    check-cast v12, Ljava/util/HashSet;
+    iget-object v9, v0, Lpp0;->d:Ljava/lang/Object;
 
     .line 20
     .line 21
-    new-instance v4, Lqp0;
+    packed-switch v3, :pswitch_data_0
 
     .line 22
     .line 23
-    iget-boolean v8, p0, Lpp0;->c:Z
-
     .line 24
+    move-object v12, v9
+
     .line 25
-    iget-wide v10, p0, Lpp0;->b:J
+    check-cast v12, Landroid/app/Activity;
 
     .line 26
     .line 27
-    move-object v7, p1
+    move-object v13, v8
 
     .line 28
-    move-object/from16 v9, p2
+    check-cast v13, Ls7e;
 
     .line 29
     .line 30
-    invoke-direct/range {v4 .. v12}, Lqp0;-><init>(Ld1c;Lz0c;Lorg/telegram/tgnet/TLObject;ZLorg/telegram/tgnet/TLRPC$TL_error;JLjava/util/HashSet;)V
+    move-object/from16 v16, v7
 
     .line 31
     .line 32
+    check-cast v16, [B
+
     .line 33
-    invoke-static {v4}, Lnl;->e3(Ljava/lang/Runnable;)V
-
     .line 34
-    .line 35
-    .line 36
-    return-void
+    move-object v11, v6
 
+    .line 35
+    check-cast v11, Lpr1;
+
+    .line 36
     .line 37
-    :pswitch_0
-    move-object v6, v3
+    move-object v14, v5
 
     .line 38
-    check-cast v6, Luub;
+    check-cast v14, Lh27;
 
     .line 39
     .line 40
-    move-object v11, v2
+    const-wide/16 v5, 0xc8
 
     .line 41
-    check-cast v11, Ljava/util/HashSet;
-
     .line 42
-    .line 43
-    move-object v12, v1
+    if-eqz v1, :cond_2
 
+    .line 43
     .line 44
-    check-cast v12, Lm40;
+    instance-of v2, v1, Lkvc;
 
     .line 45
     .line 46
-    new-instance v5, Lsp0;
+    if-eqz v2, :cond_0
 
     .line 47
     .line 48
-    iget-boolean v8, p0, Lpp0;->c:Z
+    new-instance v10, Lln6;
 
     .line 49
     .line 50
-    iget-wide v9, p0, Lpp0;->b:J
+    move-object/from16 v17, v11
 
     .line 51
     .line 52
-    move-object v7, p1
+    move-object v11, v1
 
     .line 53
-    invoke-direct/range {v5 .. v12}, Lsp0;-><init>(Luub;Lorg/telegram/tgnet/TLObject;ZJLjava/util/HashSet;Lm40;)V
+    check-cast v11, Lkvc;
 
     .line 54
     .line 55
-    .line 56
-    invoke-static {v5}, Lnl;->e3(Ljava/lang/Runnable;)V
+    const/16 v19, 0x4
 
+    .line 56
     .line 57
+    move-object/from16 v18, v14
+
     .line 58
     .line 59
-    return-void
+    iget-wide v14, v0, Lpp0;->c:J
 
     .line 60
-    :pswitch_1
-    move-object v7, v3
-
     .line 61
-    check-cast v7, Lp2b;
+    invoke-direct/range {v10 .. v19}, Lln6;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;JLjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 62
     .line 63
-    move-object v12, v2
-
     .line 64
-    check-cast v12, Lv8c;
+    invoke-static {v10}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 65
     .line 66
-    move-object v13, v1
-
     .line 67
-    check-cast v13, Lckb;
+    goto :goto_0
 
     .line 68
+    :cond_0
+    move-object/from16 v17, v11
+
     .line 69
-    new-instance v6, Lsp0;
-
     .line 70
+    instance-of v0, v1, Llvc;
+
     .line 71
-    iget-boolean v9, p0, Lpp0;->c:Z
-
     .line 72
+    if-eqz v0, :cond_1
+
     .line 73
-    iget-wide v10, p0, Lpp0;->b:J
-
     .line 74
-    .line 75
-    move-object/from16 v8, p2
+    new-instance v10, Lm99;
 
+    .line 75
     .line 76
+    const/4 v15, 0x0
+
     .line 77
-    invoke-direct/range {v6 .. v13}, Lsp0;-><init>(Lp2b;Lorg/telegram/tgnet/TLRPC$TL_error;ZJLv8c;Lckb;)V
+    move-object/from16 v11, v17
 
     .line 78
     .line 79
-    .line 80
-    invoke-static {v6}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-direct/range {v10 .. v15}, Lm99;-><init>(Lpr1;Landroid/app/Activity;Ls7e;Lh27;B)V
 
+    .line 80
     .line 81
     .line 82
+    invoke-static {v10, v5, v6}, Lgm;->i3(Ljava/lang/Runnable;J)V
+
     .line 83
-    return-void
-
     .line 84
-    :pswitch_2
-    move-object v5, v3
-
     .line 85
-    check-cast v5, Ld97;
+    goto :goto_0
 
     .line 86
-    .line 87
-    move-object v7, v2
+    :cond_1
+    move-object/from16 v11, v17
 
+    .line 87
     .line 88
-    check-cast v7, Lzd6;
+    instance-of v0, v1, Ljvc;
 
     .line 89
     .line 90
-    move-object v10, v1
+    if-eqz v0, :cond_3
 
     .line 91
-    check-cast v10, Lz87;
-
     .line 92
-    .line 93
-    const/4 v0, 0x0
+    new-instance v0, Lxi1;
 
+    .line 93
     .line 94
-    if-eqz p1, :cond_0
+    invoke-direct {v0, v11, v4, v14}, Lxi1;-><init>(Lpr1;ILh27;)V
 
     .line 95
     .line 96
-    check-cast p1, Lorg/telegram/tgnet/TLRPC$TL_channels_sendAsPeers;
-
     .line 97
-    .line 98
-    iget-object v1, p1, Lorg/telegram/tgnet/TLRPC$TL_channels_sendAsPeers;->peers:Ljava/util/ArrayList;
+    invoke-static {v0, v5, v6}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
+    .line 98
     .line 99
     .line 100
-    invoke-virtual {v1}, Ljava/util/ArrayList;->isEmpty()Z
+    goto :goto_0
 
     .line 101
+    :cond_2
+    if-eqz v2, :cond_3
+
     .line 102
     .line 103
-    move-result v1
+    const-string v0, "AD_EXPIRED"
 
     .line 104
-    if-nez v1, :cond_0
-
     .line 105
+    iget-object v1, v2, Lorg/telegram/tgnet/TLRPC$TL_error;->text:Ljava/lang/String;
+
     .line 106
-    new-instance v0, Lu57;
-
     .line 107
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+
     .line 108
-    const/4 v1, 0x1
-
     .line 109
-    invoke-direct {v0, v5, p1, v1}, Lu57;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
-
     .line 110
-    .line 111
-    .line 112
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    move-result v0
 
+    .line 111
+    if-eqz v0, :cond_3
+
+    .line 112
     .line 113
+    new-instance v10, Lm99;
+
     .line 114
     .line 115
-    move-object v0, p1
+    const/4 v15, 0x1
 
     .line 116
-    :cond_0
-    move-object v6, v0
+    invoke-direct/range {v10 .. v15}, Lm99;-><init>(Lpr1;Landroid/app/Activity;Ls7e;Lh27;B)V
 
     .line 117
-    new-instance v4, Lsp0;
-
     .line 118
     .line 119
-    const/4 v12, 0x4
+    invoke-static {v10, v5, v6}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 120
-    iget-wide v8, p0, Lpp0;->b:J
-
     .line 121
     .line 122
-    iget-boolean v11, p0, Lpp0;->c:Z
-
-    .line 123
-    .line 124
-    invoke-direct/range {v4 .. v12}, Lsp0;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;JLjava/lang/Object;ZB)V
-
-    .line 125
-    .line 126
-    .line 127
-    invoke-static {v4}, Lnl;->e3(Ljava/lang/Runnable;)V
-
-    .line 128
-    .line 129
-    .line 130
+    :cond_3
+    :goto_0
     return-void
 
-    .line 131
-    :pswitch_3
-    move-object v6, v3
+    .line 123
+    :pswitch_0
+    check-cast v9, Lorg/telegram/ui/LaunchActivity;
 
+    .line 124
+    .line 125
+    move-object v4, v7
+
+    .line 126
+    check-cast v4, Ljava/lang/String;
+
+    .line 127
+    .line 128
+    check-cast v8, Ljava/lang/String;
+
+    .line 129
+    .line 130
+    check-cast v6, Lioc;
+
+    .line 131
     .line 132
-    check-cast v6, Lvw6;
+    move-object v7, v5
 
     .line 133
-    .line 134
-    move-object v9, v2
+    check-cast v7, Ljava/lang/String;
 
+    .line 134
     .line 135
-    check-cast v9, Lorg/telegram/tgnet/TLRPC$TL_chatInviteImporter;
+    sget-object v2, Lorg/telegram/ui/LaunchActivity;->G1:Ljava/lang/String;
 
     .line 136
     .line 137
-    move-object v13, v1
+    new-instance v2, Lrp0;
 
     .line 138
-    check-cast v13, Lxw6;
-
     .line 139
-    .line 140
-    invoke-virtual {v6}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget v3, v0, Lpp0;->b:I
 
+    .line 140
     .line 141
+    move-object v5, v8
+
     .line 142
+    move-object v1, v9
+
     .line 143
-    new-instance v5, Lqp0;
+    iget-wide v8, v0, Lpp0;->c:J
 
     .line 144
     .line 145
-    iget-boolean v10, p0, Lpp0;->c:Z
+    move-object v0, v2
 
     .line 146
+    move-object/from16 v2, p1
+
     .line 147
-    iget-wide v11, p0, Lpp0;->b:J
-
     .line 148
+    invoke-direct/range {v0 .. v9}, Lrp0;-><init>(Lorg/telegram/ui/LaunchActivity;Lorg/telegram/tgnet/TLObject;ILjava/lang/String;Ljava/lang/String;Lioc;Ljava/lang/String;J)V
+
     .line 149
-    move-object v8, p1
-
     .line 150
-    move-object/from16 v7, p2
-
     .line 151
-    .line 152
-    invoke-direct/range {v5 .. v13}, Lqp0;-><init>(Lvw6;Lorg/telegram/tgnet/TLRPC$TL_error;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_chatInviteImporter;ZJLxw6;)V
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
+    .line 152
     .line 153
     .line 154
-    .line 155
-    invoke-static {v5}, Lnl;->e3(Ljava/lang/Runnable;)V
-
-    .line 156
-    .line 157
-    .line 158
     return-void
 
-    .line 159
-    :pswitch_4
-    move-object v6, v3
+    .line 155
+    :pswitch_1
+    move-object v11, v9
 
+    .line 156
+    check-cast v11, Lv85;
+
+    .line 157
+    .line 158
+    check-cast v7, Ljava/util/HashSet;
+
+    .line 159
     .line 160
-    check-cast v6, Llc2;
+    check-cast v8, Ljava/util/concurrent/atomic/AtomicInteger;
 
     .line 161
     .line 162
-    move-object v11, v2
+    check-cast v6, Lga2;
 
     .line 163
-    check-cast v11, Ljava/lang/String;
-
     .line 164
-    .line 165
-    move-object v12, v1
+    check-cast v5, Ljava/lang/String;
 
+    .line 165
     .line 166
-    check-cast v12, Lqc;
+    instance-of v3, v1, Lwnc;
 
     .line 167
     .line 168
-    new-instance v5, Lcc2;
+    iget-wide v13, v0, Lpp0;->c:J
 
     .line 169
     .line 170
-    iget-wide v8, p0, Lpp0;->b:J
+    if-eqz v3, :cond_4
 
     .line 171
     .line 172
-    iget-boolean v10, p0, Lpp0;->c:Z
+    move-object v12, v1
 
     .line 173
-    .line 174
-    move-object v7, p1
+    check-cast v12, Lwnc;
 
+    .line 174
     .line 175
-    invoke-direct/range {v5 .. v12}, Lcc2;-><init>(Llc2;Lorg/telegram/tgnet/TLObject;JZLjava/lang/String;Lqc;)V
+    iget v0, v11, Lbv0;->a:I
 
     .line 176
     .line 177
-    .line 178
-    invoke-static {v5}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lra7;->w1(I)Lra7;
 
+    .line 178
     .line 179
     .line 180
+    move-result-object v0
+
     .line 181
-    return-void
+    const/4 v1, 0x0
 
     .line 182
-    :pswitch_5
-    move-object v6, v3
+    invoke-virtual {v0, v12, v1}, Lra7;->f4(Lwnc;Z)V
 
     .line 183
-    check-cast v6, Lyp0;
-
     .line 184
     .line 185
-    move-object v8, v2
+    new-instance v10, Lgc2;
 
     .line 186
-    check-cast v8, Lorg/telegram/ui/TwoStepVerificationActivity;
-
     .line 187
-    .line 188
-    move-object v9, v1
+    const/16 v15, 0x1a
 
+    .line 188
     .line 189
-    check-cast v9, Landroid/app/Activity;
+    invoke-direct/range {v10 .. v15}, Lgc2;-><init>(Ljava/lang/Object;Ljava/lang/Object;JB)V
 
     .line 190
     .line 191
-    new-instance v5, Lqp0;
-
     .line 192
-    .line 193
-    iget-boolean v10, p0, Lpp0;->c:Z
+    invoke-static {v10}, Lgm;->h3(Ljava/lang/Runnable;)V
 
+    .line 193
     .line 194
     .line 195
-    iget-wide v11, p0, Lpp0;->b:J
+    goto :goto_1
 
     .line 196
+    :cond_4
+    invoke-virtual {v11}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 197
-    move-object v13, p1
-
     .line 198
-    move-object/from16 v7, p2
-
     .line 199
-    .line 200
-    invoke-direct/range {v5 .. v13}, Lqp0;-><init>(Lyp0;Lorg/telegram/tgnet/TLRPC$TL_error;Lorg/telegram/ui/TwoStepVerificationActivity;Landroid/app/Activity;ZJLorg/telegram/tgnet/TLObject;)V
+    if-eqz v2, :cond_5
 
+    .line 200
     .line 201
+    const-string v0, "USER_PRIVACY_RESTRICTED"
+
     .line 202
     .line 203
-    invoke-static {v5}, Lnl;->e3(Ljava/lang/Runnable;)V
+    iget-object v1, v2, Lorg/telegram/tgnet/TLRPC$TL_error;->text:Ljava/lang/String;
 
     .line 204
     .line 205
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+
     .line 206
+    .line 207
+    .line 208
+    move-result v0
+
+    .line 209
+    if-eqz v0, :cond_5
+
+    .line 210
+    .line 211
+    invoke-static {v13, v14}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    .line 212
+    .line 213
+    .line 214
+    move-result-object v0
+
+    .line 215
+    invoke-virtual {v7, v0}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    .line 216
+    .line 217
+    .line 218
+    :cond_5
+    :goto_1
+    invoke-virtual {v8}, Ljava/util/concurrent/atomic/AtomicInteger;->incrementAndGet()I
+
+    .line 219
+    .line 220
+    .line 221
+    move-result v0
+
+    .line 222
+    if-ne v0, v4, :cond_6
+
+    .line 223
+    .line 224
+    invoke-virtual {v7}, Ljava/util/HashSet;->isEmpty()Z
+
+    .line 225
+    .line 226
+    .line 227
+    move-result v0
+
+    .line 228
+    if-nez v0, :cond_6
+
+    .line 229
+    .line 230
+    new-instance v10, Lel1;
+
+    .line 231
+    .line 232
+    const/16 v15, 0x1d
+
+    .line 233
+    .line 234
+    move-object v14, v5
+
+    .line 235
+    move-object v13, v6
+
+    .line 236
+    move-object v12, v7
+
+    .line 237
+    invoke-direct/range {v10 .. v15}, Lel1;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+
+    .line 238
+    .line 239
+    .line 240
+    invoke-static {v10}, Lgm;->h3(Ljava/lang/Runnable;)V
+
+    .line 241
+    .line 242
+    .line 243
+    :cond_6
     return-void
 
-    .line 207
+    .line 244
+    :pswitch_2
+    move-object v3, v9
+
+    .line 245
+    check-cast v3, Lgq0;
+
+    .line 246
+    .line 247
+    move-object v4, v7
+
+    .line 248
+    check-cast v4, Lprb;
+
+    .line 249
+    .line 250
+    check-cast v8, Lorg/telegram/ui/TwoStepVerificationActivity;
+
+    .line 251
+    .line 252
+    check-cast v6, Ls00;
+
+    .line 253
+    .line 254
+    move-object v7, v5
+
+    .line 255
+    check-cast v7, Lorg/telegram/ui/ActionBar/e;
+
+    .line 256
+    .line 257
+    new-instance v1, Lrp0;
+
+    .line 258
+    .line 259
+    move-object v5, v1
+
+    .line 260
+    iget v1, v0, Lpp0;->b:I
+
+    .line 261
+    .line 262
+    move-object v10, v5
+
+    .line 263
+    move-object v5, v8
+
+    .line 264
+    iget-wide v8, v0, Lpp0;->c:J
+
+    .line 265
+    .line 266
+    move-object v0, v10
+
+    .line 267
+    invoke-direct/range {v0 .. v9}, Lrp0;-><init>(ILorg/telegram/tgnet/TLRPC$TL_error;Lgq0;Lprb;Lorg/telegram/ui/TwoStepVerificationActivity;Ls00;Lorg/telegram/ui/ActionBar/e;J)V
+
+    .line 268
+    .line 269
+    .line 270
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
+
+    .line 271
+    .line 272
+    .line 273
+    return-void
+
+    .line 274
+    :pswitch_3
+    move-object v3, v9
+
+    .line 275
+    check-cast v3, Lve;
+
+    .line 276
+    .line 277
+    move-object v4, v7
+
+    .line 278
+    check-cast v4, Landroid/content/Context;
+
+    .line 279
+    .line 280
+    move-object v7, v8
+
+    .line 281
+    check-cast v7, Ls7e;
+
+    .line 282
+    .line 283
+    move-object v8, v6
+
+    .line 284
+    check-cast v8, Lqr0;
+
+    .line 285
+    .line 286
+    move-object v9, v5
+
+    .line 287
+    check-cast v9, Lp;
+
+    .line 288
+    .line 289
+    new-instance v2, Lrp0;
+
+    .line 290
+    .line 291
+    move-object v5, v2
+
+    .line 292
+    iget v2, v0, Lpp0;->b:I
+
+    .line 293
+    .line 294
+    iget-wide v10, v0, Lpp0;->c:J
+
+    .line 295
+    .line 296
+    move-object v0, v5
+
+    .line 297
+    move-wide v5, v10
+
+    .line 298
+    invoke-direct/range {v0 .. v9}, Lrp0;-><init>(Lorg/telegram/tgnet/TLObject;ILve;Landroid/content/Context;JLs7e;Lqr0;Lp;)V
+
+    .line 299
+    .line 300
+    .line 301
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
+
+    .line 302
+    .line 303
+    .line 304
+    return-void
+
+    .line 305
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_5
-        :pswitch_4
         :pswitch_3
         :pswitch_2
         :pswitch_1

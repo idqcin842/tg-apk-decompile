@@ -1,48 +1,140 @@
 package p000;
 
-import android.text.Editable;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.text.Layout;
+import android.view.View;
+import android.widget.FrameLayout;
 import java.util.ArrayList;
-import org.telegram.tgnet.TLRPC;
+import java.util.HashSet;
+import org.telegram.p006ui.Components.AnimatedArrowDrawable;
+import org.telegram.tgnet.TLObject;
 import org.telegram.tgnet.p005tl.TL_iv;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final /* synthetic */ class od9 implements u12, xy1 {
+public final class od9 extends FrameLayout implements p7e, x5e {
 
     /* renamed from: a */
-    public final /* synthetic */ yd9 f48703a;
+    public final s7e f50655a;
 
     /* renamed from: b */
-    public final /* synthetic */ qy1 f48704b;
+    public final al8 f50656b;
 
-    public /* synthetic */ od9(yd9 yd9Var, qy1 qy1Var) {
-        this.f48703a = yd9Var;
-        this.f48704b = qy1Var;
+    /* renamed from: c */
+    public final AnimatedArrowDrawable f50657c;
+
+    /* renamed from: d */
+    public final ae9 f50658d;
+
+    /* renamed from: e */
+    public final Paint f50659e;
+
+    /* renamed from: f */
+    public si0 f50660f;
+
+    /* renamed from: h */
+    public sf9 f50661h;
+
+    /* renamed from: n */
+    public boolean f50662n;
+
+    public od9(Context context, s7e s7eVar) {
+        super(context);
+        this.f50659e = new Paint();
+        this.f50655a = s7eVar;
+        setClipToPadding(false);
+        setWillNotDraw(false);
+        AnimatedArrowDrawable animatedArrowDrawable = new AnimatedArrowDrawable(w7e.m30895u0(w7e.f81839ml, s7eVar));
+        this.f50657c = animatedArrowDrawable;
+        animatedArrowDrawable.setCallback(new C1429po(this, (byte) 9));
+        al8 al8Var = new al8((byte) 3, context, this);
+        this.f50656b = al8Var;
+        al8Var.setOnClickListener(new sh8(this, (byte) 16));
+        addView(al8Var, zch.m33989e(53, -1, 51));
+        ae9 ae9Var = new ae9(context, s7eVar);
+        this.f50658d = ae9Var;
+        ae9Var.setAllowNewlines(false);
+        ae9Var.setTextSize(1, gca.f21810S0);
+        ae9Var.setHint(x96.m31732M0(2131753971, null));
+        ae9Var.setPadding(0, AbstractC0361gm.m8796M(14.0f), 0, AbstractC0361gm.m8796M(12.66f));
+        ae9Var.setListener(new ld9(this));
+        ae9Var.setDelegate(new t99(this, (byte) 2));
+        addView(ae9Var, zch.m33988d(-1, -2.0f, 51, 53.0f, 0.0f, 16.0f, 0.0f));
+        updateColors();
     }
 
-    @Override // p000.u12
-    /* renamed from: b */
-    public final void mo16087b(TLRPC.MessageMedia messageMedia, int i, boolean z, int i2, long j) {
-        qy1 qy1Var = this.f48704b;
-        if (messageMedia == null || messageMedia.geo == null) {
-            qy1Var.m23040W(true);
+    @Override // p000.p7e
+    public final void addColorKeys(HashSet hashSet) {
+        hashSet.add(Integer.valueOf(w7e.f81839ml));
+        hashSet.add(Integer.valueOf(w7e.f81887ol));
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        sf9 sf9Var = this.f50661h;
+        y5e textSelectionHelper = sf9Var != null ? sf9Var.f69318a.getTextSelectionHelper() : null;
+        if (textSelectionHelper != null) {
+            if (this.f50658d.getLayout() != null) {
+                canvas.save();
+                canvas.translate(r1.getPaddingLeft() + r1.getLeft(), r1.getPaddingTop() + r1.getTop());
+                textSelectionHelper.m32624Y(canvas, this, 0);
+                canvas.restore();
+            }
+        }
+        super.dispatchDraw(canvas);
+    }
+
+    public ae9 getEditText() {
+        return this.f50658d;
+    }
+
+    public si0 getRow() {
+        return this.f50660f;
+    }
+
+    @Override // p000.x5e
+    /* renamed from: h */
+    public final void mo814h(ArrayList arrayList) {
+        ae9 ae9Var = this.f50658d;
+        Layout layout = ae9Var.getLayout();
+        if (layout == null) {
             return;
         }
-        TL_iv.pageBlockMap pageblockmap = new TL_iv.pageBlockMap();
-        pageblockmap.geo = messageMedia.geo;
-        pageblockmap.zoom = 15;
-        pageblockmap.f50468w = 600;
-        pageblockmap.f50467h = 400;
-        this.f48703a.f86831Q.m17548U1(pageblockmap);
-        qy1Var.m23040W(true);
+        arrayList.add(new md9(this, layout, ae9Var.getPaddingLeft() + ae9Var.getLeft(), ae9Var.getPaddingTop() + ae9Var.getTop()));
     }
 
-    @Override // p000.xy1
-    /* renamed from: f */
-    public final void mo17441f(ArrayList arrayList, Editable editable, boolean z, int i, int i2, long j, boolean z2, long j2) {
-        if (!arrayList.isEmpty()) {
-            this.f48703a.f86831Q.m17574d2((w07) arrayList.get(0));
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        si0 si0Var = this.f50660f;
+        if (si0Var != null) {
+            TL_iv.PageBlock pageBlock = si0Var.f69504b;
+            if ((pageBlock instanceof TL_iv.pageBlockDetails) && ((TL_iv.pageBlockDetails) pageBlock).open) {
+                return;
+            }
         }
-        this.f48704b.m23040W(true);
+        canvas.drawRect(0.0f, r0 - 1, getMeasuredWidth(), getMeasuredHeight(), this.f50659e);
+    }
+
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), i2);
+    }
+
+    public void setLocked(boolean z) {
+        this.f50658d.setLocked(z);
+    }
+
+    @Override // p000.p7e
+    public final void updateColors() {
+        this.f50658d.updateColors();
+        int i = w7e.f81839ml;
+        s7e s7eVar = this.f50655a;
+        int m30895u0 = w7e.m30895u0(i, s7eVar);
+        AnimatedArrowDrawable animatedArrowDrawable = this.f50657c;
+        animatedArrowDrawable.f52531a.setColor(m30895u0);
+        animatedArrowDrawable.invalidateSelf();
+        this.f50659e.setColor(w7e.m30895u0(w7e.f81887ol, s7eVar));
     }
 }

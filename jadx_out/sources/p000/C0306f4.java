@@ -3,37 +3,37 @@ package p000;
 import java.util.List;
 import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: f4 */
 /* loaded from: classes.dex */
-public final class C0306f4 implements e34 {
+public final class C0306f4 implements y44 {
 
     /* renamed from: a */
-    public final C0269e4 f17285a = new C0269e4(null, 0, "audio/ac4", (byte) 1);
+    public final C0269e4 f17162a = new C0269e4(null, 0, "audio/ac4", (byte) 1);
 
     /* renamed from: b */
-    public final rv7 f17286b = new rv7(TLObject.FLAG_14);
+    public final zx7 f17163b = new zx7(TLObject.FLAG_14);
 
     /* renamed from: c */
-    public boolean f17287c;
+    public boolean f17164c;
 
-    @Override // p000.e34
+    @Override // p000.y44
     /* renamed from: b */
-    public final int mo1081b(f34 f34Var, sy0 sy0Var) {
-        rv7 rv7Var = this.f17286b;
-        int read = ((s63) f34Var).read(rv7Var.f64609a, 0, TLObject.FLAG_14);
+    public final int mo2103b(z44 z44Var, kz0 kz0Var) {
+        zx7 zx7Var = this.f17163b;
+        int read = ((i73) z44Var).read(zx7Var.f94563a, 0, TLObject.FLAG_14);
         if (read == -1) {
             return -1;
         }
-        rv7Var.m23912N(0);
-        rv7Var.m23911M(read);
-        boolean z = this.f17287c;
-        C0269e4 c0269e4 = this.f17285a;
+        zx7Var.m34372N(0);
+        zx7Var.m34371M(read);
+        boolean z = this.f17164c;
+        C0269e4 c0269e4 = this.f17162a;
         if (!z) {
-            c0269e4.f14405o = 0L;
-            this.f17287c = true;
+            c0269e4.f14259o = 0L;
+            this.f17164c = true;
         }
-        c0269e4.mo6133b(rv7Var);
+        c0269e4.mo3378b(zx7Var);
         return 0;
     }
 
@@ -41,51 +41,51 @@ public final class C0306f4 implements e34 {
     
         return false;
      */
-    @Override // p000.e34
+    @Override // p000.y44
     /* renamed from: c */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
-    public final boolean mo1082c(f34 f34Var) {
-        s63 s63Var;
+    public final boolean mo2104c(z44 z44Var) {
+        i73 i73Var;
         int i;
-        rv7 rv7Var = new rv7(10);
+        zx7 zx7Var = new zx7(10);
         int i2 = 0;
         while (true) {
-            s63Var = (s63) f34Var;
-            s63Var.mo7163f(rv7Var.f64609a, 0, 10, false);
-            rv7Var.m23912N(0);
-            if (rv7Var.m23902D() != 4801587) {
+            i73Var = (i73) z44Var;
+            i73Var.mo11519i(zx7Var.f94563a, 0, 10, false);
+            zx7Var.m34372N(0);
+            if (zx7Var.m34362D() != 4801587) {
                 break;
             }
-            rv7Var.m23913O(3);
-            int m23936z = rv7Var.m23936z();
-            i2 += m23936z + 10;
-            s63Var.m24147a(m23936z, false);
+            zx7Var.m34373O(3);
+            int m34396z = zx7Var.m34396z();
+            i2 += m34396z + 10;
+            i73Var.m11511a(m34396z, false);
         }
-        s63Var.f65479f = 0;
-        s63Var.m24147a(i2, false);
+        i73Var.f29437f = 0;
+        i73Var.m11511a(i2, false);
         int i3 = 0;
         int i4 = i2;
         while (true) {
             int i5 = 7;
-            s63Var.mo7163f(rv7Var.f64609a, 0, 7, false);
-            rv7Var.m23912N(0);
-            int m23906H = rv7Var.m23906H();
-            if (m23906H != 44096 && m23906H != 44097) {
-                s63Var.f65479f = 0;
+            i73Var.mo11519i(zx7Var.f94563a, 0, 7, false);
+            zx7Var.m34372N(0);
+            int m34366H = zx7Var.m34366H();
+            if (m34366H != 44096 && m34366H != 44097) {
+                i73Var.f29437f = 0;
                 i4++;
                 if (i4 - i2 >= 8192) {
                     break;
                 }
-                s63Var.m24147a(i4, false);
+                i73Var.m11511a(i4, false);
                 i3 = 0;
             } else {
                 i3++;
                 if (i3 >= 4) {
                     return true;
                 }
-                byte[] bArr = rv7Var.f64609a;
+                byte[] bArr = zx7Var.f94563a;
                 if (bArr.length < 7) {
                     i = -1;
                 } else {
@@ -95,7 +95,7 @@ public final class C0306f4 implements e34 {
                     } else {
                         i5 = 4;
                     }
-                    if (m23906H == 44097) {
+                    if (m34366H == 44097) {
                         i5 += 2;
                     }
                     i = i6 + i5;
@@ -103,40 +103,40 @@ public final class C0306f4 implements e34 {
                 if (i == -1) {
                     break;
                 }
-                s63Var.m24147a(i - 7, false);
+                i73Var.m11511a(i - 7, false);
             }
         }
     }
 
-    @Override // p000.e34
+    @Override // p000.y44
     /* renamed from: d */
-    public final void mo1083d(long j, long j2) {
-        this.f17287c = false;
-        this.f17285a.mo6134d();
+    public final void mo2105d(long j, long j2) {
+        this.f17164c = false;
+        this.f17162a.mo3379c();
     }
 
-    @Override // p000.e34
+    @Override // p000.y44
     /* renamed from: e */
-    public final List mo1084e() {
-        zk5 zk5Var = bl5.f6061b;
-        return n69.f44575e;
+    public final List mo2106e() {
+        hk4 hk4Var = kn5.f38170b;
+        return s79.f68631e;
     }
 
-    @Override // p000.e34
+    @Override // p000.y44
     /* renamed from: f */
-    public final void mo1085f(g34 g34Var) {
-        this.f17285a.mo6138h(g34Var, new m2c(0, 1));
-        g34Var.mo3907j0();
-        g34Var.mo3902S0(new da0(-9223372036854775807L));
+    public final void mo2107f(a54 a54Var) {
+        this.f17162a.mo3383g(a54Var, new fqe(0, 1));
+        a54Var.mo221u0();
+        a54Var.mo220f1(new za0(-9223372036854775807L));
     }
 
-    @Override // p000.e34
+    @Override // p000.y44
     /* renamed from: a */
-    public final e34 mo1080a() {
+    public final y44 mo2102a() {
         return this;
     }
 
-    @Override // p000.e34
+    @Override // p000.y44
     public final void release() {
     }
 }

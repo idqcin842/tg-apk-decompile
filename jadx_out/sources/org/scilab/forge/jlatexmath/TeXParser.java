@@ -4,11 +4,12 @@ import java.lang.Character;
 import java.util.HashSet;
 import java.util.Set;
 import org.scilab.forge.jlatexmath.TeXFormula;
-import p000.uj0;
-import p000.xf4;
+import p000.fk6;
+import p000.hb4;
+import p000.tk0;
 import ru.noties.jlatexmath.awt.Color;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class TeXParser {
     private static final char BACKPRIME = 8245;
@@ -181,7 +182,7 @@ public class TeXParser {
             int i2 = 0;
             while (this.pos < this.len) {
                 if (this.parseString.length() > 65536) {
-                    uj0.m26745i("Formula too large after macro expansion");
+                    tk0.m27940k("Formula too large after macro expansion");
                     return;
                 }
                 char charAt2 = this.parseString.charAt(this.pos);
@@ -229,13 +230,13 @@ public class TeXParser {
                     } else if (NewCommandMacro.isMacro(command)) {
                         i2++;
                         if (i2 > 10000) {
-                            uj0.m26745i("Macro expansion limit exceeded");
+                            tk0.m27940k("Macro expansion limit exceeded");
                             return;
                         }
                         long j = firstpassExpansionWork + this.len;
                         firstpassExpansionWork = j;
                         if (j > MAX_FIRSTPASS_WORK) {
-                            uj0.m26745i("Formula expands too much");
+                            tk0.m27940k("Formula expands too much");
                             return;
                         }
                         MacroInfo macroInfo = MacroInfo.Commands.get(command);
@@ -257,13 +258,13 @@ public class TeXParser {
                         if (macroInfo2 != null) {
                             i2++;
                             if (i2 > 10000) {
-                                uj0.m26745i("Macro expansion limit exceeded");
+                                tk0.m27940k("Macro expansion limit exceeded");
                                 return;
                             }
                             long j2 = firstpassExpansionWork + this.len;
                             firstpassExpansionWork = j2;
                             if (j2 > MAX_FIRSTPASS_WORK) {
-                                uj0.m26745i("Formula expands too much");
+                                tk0.m27940k("Formula expands too much");
                                 return;
                             }
                             try {
@@ -667,7 +668,7 @@ public class TeXParser {
             insert(this.spos, this.pos, (String) macroInfo.invoke(this, optsArgs));
             return null;
         }
-        uj0.m26745i("Macro expansion limit exceeded");
+        tk0.m27940k("Macro expansion limit exceeded");
         return null;
     }
 
@@ -687,7 +688,7 @@ public class TeXParser {
                 if (this.isPartial) {
                     return new ColorAtom(new RomanAtom(new TeXFormula("\\backslash ".concat(command)).root), (Color) null, Color.RED);
                 }
-                uj0.m26745i(xf4.m30593x("Unknown symbol or command or predefined TeXFormula: '", command, "'"));
+                tk0.m27940k(fk6.m7175o("Unknown symbol or command or predefined TeXFormula: '", command, "'"));
                 return null;
             }
         } catch (FormulaNotFoundException unused2) {
@@ -721,7 +722,7 @@ public class TeXParser {
         if (this.arrayMode) {
             ((ArrayOfAtoms) this.formula).addRow();
         } else {
-            uj0.m26745i("You can add a row only in array mode !");
+            tk0.m27940k("You can add a row only in array mode !");
         }
     }
 
@@ -786,7 +787,7 @@ public class TeXParser {
         TeXFormula.FontInfos externalFont = (!unicodeBlock.equals(of) || TeXFormula.isRegisteredBlock(unicodeBlock)) ? TeXFormula.getExternalFont(of) : null;
         if (externalFont == null) {
             if (this.isPartial) {
-                return new ColorAtom(new RomanAtom(new TeXFormula(xf4.m30583n(convertToRomanNumber, "\\text{(Unknown char ", ")}")).root), (Color) null, Color.RED);
+                return new ColorAtom(new RomanAtom(new TeXFormula(hb4.m10333p(convertToRomanNumber, "\\text{(Unknown char ", ")}")).root), (Color) null, Color.RED);
             }
             throw new ParseException("Unknown character : '" + Character.toString(convertToRomanNumber) + "' (or " + ((int) convertToRomanNumber) + ")");
         }
@@ -996,7 +997,7 @@ public class TeXParser {
         if (this.isPartial) {
             return stringBuffer.toString();
         }
-        uj0.m26745i(xf4.m30586q("The token ", str, " must be closed by ", str2));
+        tk0.m27940k(hb4.m10336s("The token ", str, " must be closed by ", str2));
         return null;
     }
 
@@ -1142,7 +1143,7 @@ public class TeXParser {
             }
         }
         if (i3 >= 2) {
-            uj0.m26745i("Illegal end,  missing '}' !");
+            tk0.m27940k("Illegal end,  missing '}' !");
             return null;
         }
         StringBuffer stringBuffer = this.parseString;
@@ -1230,7 +1231,7 @@ public class TeXParser {
         long j2 = j + i3 + 1;
         parseState2.work = j2;
         if (j2 > MAX_PARSE_WORK) {
-            uj0.m26745i("Formula is too complex to parse");
+            tk0.m27940k("Formula is too complex to parse");
             return;
         }
         parseState2.depth = i2 + 1;
@@ -1397,7 +1398,7 @@ public class TeXParser {
         this.arrayMode = z;
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     private static final class ParseState {
         int depth;
         long work;

@@ -1,87 +1,103 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Path;
+import android.os.Bundle;
 import android.view.View;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.LaunchActivity;
+import org.telegram.p006ui.ProfileActivity;
+import org.telegram.tgnet.ConnectionsManager;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class i00 extends bra {
+public final /* synthetic */ class i00 implements View.OnClickListener {
 
-    /* renamed from: H0 */
-    Path f28552H0;
+    /* renamed from: a */
+    public final /* synthetic */ byte f28697a;
 
-    /* renamed from: I0 */
-    public final float[] f28553I0;
+    /* renamed from: b */
+    public final /* synthetic */ long f28698b;
 
-    /* renamed from: J0 */
-    public final /* synthetic */ short f28554J0;
+    /* renamed from: c */
+    public final /* synthetic */ Object f28699c;
 
-    /* renamed from: K0 */
-    public final /* synthetic */ n00 f28555K0;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    /* JADX WARN: Multi-variable type inference failed */
-    public i00(n00 n00Var, Context context, ckb ckbVar, RunnableC1077n1 runnableC1077n1, x10 x10Var, x10 x10Var2, x10 x10Var3, x10 x10Var4, x10 x10Var5, x10 x10Var6, int i) {
-        super(context, ckbVar, runnableC1077n1, x10Var, null, x10Var2, x10Var3, x10Var4, x10Var5, x10Var6);
-        this.f28555K0 = n00Var;
-        this.f28554J0 = i;
-        this.f28552H0 = new Path();
-        this.f28553I0 = new float[8];
+    public /* synthetic */ i00(Object obj, long j, byte b) {
+        this.f28697a = b;
+        this.f28699c = obj;
+        this.f28698b = j;
     }
 
-    @Override // p000.bra, android.view.ViewGroup, android.view.View
-    public final void dispatchDraw(Canvas canvas) {
-        canvas.save();
-        canvas.clipPath(this.f28552H0);
-        super.dispatchDraw(canvas);
-        canvas.restore();
-    }
-
-    @Override // android.view.ViewGroup
-    public final boolean drawChild(Canvas canvas, View view, long j) {
-        if (view == this.f6563b) {
-            return true;
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        byte b = this.f28697a;
+        long j = this.f28698b;
+        Object obj = this.f28699c;
+        switch (b) {
+            case 0:
+                q00 q00Var = (q00) obj;
+                AbstractC1224e m20504S = LaunchActivity.m20504S();
+                if (m20504S != null) {
+                    if (!eve.m6508C(j)) {
+                        Bundle bundle = new Bundle();
+                        if (j > 0) {
+                            bundle.putLong("user_id", j);
+                            if (j == sue.m27337h(q00Var.f6389a).m27344e()) {
+                                bundle.putBoolean("my_profile", true);
+                            }
+                        } else {
+                            bundle.putLong("chat_id", -j);
+                        }
+                        bundle.putBoolean("open_gifts", true);
+                        m20504S.presentFragment(new ProfileActivity(bundle, null));
+                    }
+                }
+                Runnable runnable = q00Var.f61559h2;
+                if (runnable != null) {
+                    runnable.run();
+                }
+                q00Var.dismiss();
+                break;
+            case 1:
+                pg3 pg3Var = (pg3) obj;
+                ra7 messagesController = pg3Var.getMessagesController();
+                long j2 = this.f28698b;
+                boolean m25822t2 = messagesController.m25822t2(j2, 0L, null);
+                if (m25822t2) {
+                    pg3Var.getNotificationsController().m31214T(j2, 4, 0L);
+                } else {
+                    pg3Var.getNotificationsController().m31214T(j2, 3, 0L);
+                }
+                q01.m24269A(pg3Var, !m25822t2, null).mo11281j();
+                pg3Var.finishPreviewFragment();
+                break;
+            case 2:
+                dx4 dx4Var = (dx4) obj;
+                AbstractC1224e m20504S2 = LaunchActivity.m20504S();
+                if (m20504S2 != null) {
+                    dx4Var.dismiss();
+                    m20504S2.presentFragment(ProfileActivity.m21049m3(j));
+                    break;
+                }
+                break;
+            case 3:
+                iv5 iv5Var = (iv5) obj;
+                iv5Var.dismiss();
+                qpd qpdVar = new qpd();
+                qpdVar.hash = iv5Var.f31324l1;
+                ConnectionsManager.getInstance(iv5Var.f6389a).sendRequestTyped(qpdVar, null, new kt4((Object) iv5Var, this.f28698b, (Object) qpdVar, (byte) 1), 2);
+                break;
+            case 4:
+                d68 d68Var = (d68) obj;
+                Bundle bundle2 = new Bundle();
+                if (j >= 0) {
+                    bundle2.putLong("user_id", j);
+                } else {
+                    bundle2.putLong("chat_id", -j);
+                }
+                d68Var.f11203n0.m14245L(new ProfileActivity(bundle2, null));
+                break;
+            default:
+                ((d49) obj).f10686f.mo153a(Long.valueOf(j));
+                break;
         }
-        return super.drawChild(canvas, view, j);
-    }
-
-    @Override // p000.bra
-    public final int getFinalHeight() {
-        return AbstractC1097nl.m16645M(this.f28554J0);
-    }
-
-    @Override // p000.bra
-    public final float getRealHeight() {
-        return AbstractC1097nl.m16645M(this.f28554J0);
-    }
-
-    @Override // android.view.View
-    public final void invalidate() {
-        super.invalidate();
-        k00 k00Var = this.f28555K0.f43923T1;
-        if (k00Var != null) {
-            k00Var.invalidate();
-        }
-    }
-
-    @Override // p000.bra
-    /* renamed from: k */
-    public final void mo3200k(int i) {
-        this.f28555K0.f43923T1.setRibbonColor(i);
-    }
-
-    @Override // android.view.View
-    public final void onSizeChanged(int i, int i2, int i3, int i4) {
-        super.onSizeChanged(i, i2, i3, i4);
-        float m16645M = AbstractC1097nl.m16645M(12.0f);
-        float[] fArr = this.f28553I0;
-        fArr[3] = m16645M;
-        fArr[2] = m16645M;
-        fArr[1] = m16645M;
-        fArr[0] = m16645M;
-        this.f28552H0.rewind();
-        this.f28552H0.addRoundRect(0.0f, 0.0f, i, i2, this.f28553I0, Path.Direction.CW);
     }
 }

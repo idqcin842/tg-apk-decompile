@@ -1,42 +1,38 @@
 package p000;
 
-import java.util.ArrayList;
-import org.telegram.tgnet.p005tl.TL_ephemeral;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final /* synthetic */ class u84 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f72483a;
+    public final /* synthetic */ byte f74772a;
 
     /* renamed from: b */
-    public final /* synthetic */ a94 f72484b;
+    public final /* synthetic */ b94 f74773b;
 
     /* renamed from: c */
-    public final /* synthetic */ TL_ephemeral.TL_sendMessage f72485c;
+    public final /* synthetic */ a94 f74774c;
 
-    /* renamed from: d */
-    public final /* synthetic */ Object[] f72486d;
-
-    public /* synthetic */ u84(a94 a94Var, TL_ephemeral.TL_sendMessage tL_sendMessage, Object[] objArr, byte b) {
-        this.f72483a = b;
-        this.f72484b = a94Var;
-        this.f72485c = tL_sendMessage;
-        this.f72486d = objArr;
+    public /* synthetic */ u84(b94 b94Var, a94 a94Var, byte b) {
+        this.f74772a = b;
+        this.f74773b = b94Var;
+        this.f74774c = a94Var;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        byte b = this.f72483a;
-        Object[] objArr = this.f72486d;
-        a94 a94Var = this.f72484b;
+        byte b = this.f74772a;
+        a94 a94Var = this.f74774c;
+        b94 b94Var = this.f74773b;
         switch (b) {
             case 0:
-                a94Var.getSendMessagesHelper().m10186O(this.f72485c, (ArrayList) objArr[1], (ArrayList) objArr[2], null, (t4a) objArr[4], ((Boolean) objArr[5]).booleanValue());
+                b94Var.m2033n(a94Var, null);
+                a94Var.f878f.freeResources();
                 break;
             default:
-                a94Var.getSendMessagesHelper().m10186O(this.f72485c, (ArrayList) objArr[1], (ArrayList) objArr[2], null, (t4a) objArr[4], ((Boolean) objArr[5]).booleanValue());
+                a94Var.f885m = null;
+                b94Var.f4493E0.remove(a94Var);
+                a94Var.f884l = true;
                 break;
         }
     }

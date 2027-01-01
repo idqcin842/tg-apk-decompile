@@ -1,49 +1,25 @@
-.class public final Leie;
-.super La4;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Leie;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Leie;",
-            ">;"
-        }
-    .end annotation
-.end field
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final a:[B
+.field public final synthetic a:Llie;
+
+.field public final synthetic b:J
+
+.field public final synthetic c:Ljava/util/ArrayList;
+
+.field public final synthetic d:Z
+
+.field public final synthetic e:B
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Lfie;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x6
-
-    .line 4
-    invoke-direct {v0, v1}, Lfie;-><init>(B)V
-
-    .line 5
-    .line 6
-    .line 7
-    sput-object v0, Leie;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public constructor <init>([B)V
+.method public synthetic constructor <init>(Llie;JLjava/util/ArrayList;ZI)V
     .locals 0
 
     .line 1
@@ -52,47 +28,138 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Leie;->a:[B
+    iput-object p1, p0, Leie;->a:Llie;
 
     .line 5
     .line 6
+    iput-wide p2, p0, Leie;->b:J
+
+    .line 7
+    .line 8
+    iput-object p4, p0, Leie;->c:Ljava/util/ArrayList;
+
+    .line 9
+    .line 10
+    iput-boolean p5, p0, Leie;->d:Z
+
+    .line 11
+    .line 12
+    iput-byte p6, p0, Leie;->e:B
+
+    .line 13
+    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 1
+.method public final run()V
+    .locals 9
 
     .line 1
-    const/16 p2, 0x4f45
+    sget-boolean v0, Luy0;->a:Z
 
     .line 2
     .line 3
-    invoke-static {p1, p2}, Lwse;->r(Landroid/os/Parcel;I)I
+    iget-wide v2, p0, Leie;->b:J
 
     .line 4
     .line 5
-    .line 6
-    move-result p2
+    iget-object v4, p0, Leie;->c:Ljava/util/ArrayList;
 
+    .line 6
     .line 7
-    const/4 v0, 0x2
+    const/4 v1, 0x0
 
     .line 8
-    iget-object p0, p0, Leie;->a:[B
+    if-eqz v0, :cond_1
 
     .line 9
     .line 10
-    invoke-static {p1, v0, p0}, Lwse;->c(Landroid/os/Parcel;I[B)V
+    const-string v0, "loaded from cache "
 
     .line 11
     .line 12
-    .line 13
-    invoke-static {p1, p2}, Lwse;->s(Landroid/os/Parcel;I)V
+    const-string v5, " topics_count="
 
+    .line 13
     .line 14
+    invoke-static {v2, v3, v0, v5}, Ltj8;->n(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 15
     .line 16
+    .line 17
+    move-result-object v0
+
+    .line 18
+    if-nez v4, :cond_0
+
+    .line 19
+    .line 20
+    move v5, v1
+
+    .line 21
+    goto :goto_0
+
+    .line 22
+    :cond_0
+    invoke-virtual {v4}, Ljava/util/ArrayList;->size()I
+
+    .line 23
+    .line 24
+    .line 25
+    move-result v5
+
+    .line 26
+    :goto_0
+    invoke-static {v5, v0}, Lhx;->s(ILjava/lang/StringBuilder;)V
+
+    .line 27
+    .line 28
+    .line 29
+    :cond_1
+    move v0, v1
+
+    .line 30
+    iget-object v1, p0, Leie;->a:Llie;
+
+    .line 31
+    .line 32
+    iget-object v5, v1, Llie;->c:Lorg/telegram/messenger/support/LongSparseIntArray;
+
+    .line 33
+    .line 34
+    invoke-virtual {v5, v2, v3, v0}, Lorg/telegram/messenger/support/LongSparseIntArray;->put(JI)V
+
+    .line 35
+    .line 36
+    .line 37
+    const/4 v5, 0x0
+
+    .line 38
+    const/4 v8, -0x1
+
+    .line 39
+    iget-boolean v6, p0, Leie;->d:Z
+
+    .line 40
+    .line 41
+    iget-byte v7, p0, Leie;->e:B
+
+    .line 42
+    .line 43
+    invoke-virtual/range {v1 .. v8}, Llie;->v(JLjava/util/ArrayList;Ljg6;ZII)V
+
+    .line 44
+    .line 45
+    .line 46
+    const/4 p0, 0x1
+
+    .line 47
+    invoke-virtual {v1, v2, v3, p0}, Llie;->z(JZ)V
+
+    .line 48
+    .line 49
+    .line 50
     return-void
 .end method

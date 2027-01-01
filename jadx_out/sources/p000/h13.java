@@ -1,46 +1,42 @@
 package p000;
 
-import android.os.Bundle;
-import android.text.Spanned;
+import android.os.StrictMode;
+import java.util.Locale;
+import java.util.concurrent.Executors;
+import java.util.concurrent.ThreadFactory;
+import java.util.concurrent.atomic.AtomicLong;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class h13 {
-
-    /* renamed from: a */
-    public static final String f25561a;
-
-    /* renamed from: b */
-    public static final String f25562b;
-
-    /* renamed from: c */
-    public static final String f25563c;
-
-    /* renamed from: d */
-    public static final String f25564d;
+public final class h13 implements ThreadFactory {
 
     /* renamed from: e */
-    public static final String f25565e;
-
-    static {
-        String str = m8c.f41573a;
-        f25561a = "0";
-        f25562b = "1";
-        f25563c = "2";
-        f25564d = "3";
-        f25565e = "4";
-    }
+    public static final ThreadFactory f25069e = Executors.defaultThreadFactory();
 
     /* renamed from: a */
-    public static Bundle m10008a(Spanned spanned, Object obj, int i, Bundle bundle) {
-        Bundle bundle2 = new Bundle();
-        bundle2.putInt(f25561a, spanned.getSpanStart(obj));
-        bundle2.putInt(f25562b, spanned.getSpanEnd(obj));
-        bundle2.putInt(f25563c, spanned.getSpanFlags(obj));
-        bundle2.putInt(f25564d, i);
-        if (bundle != null) {
-            bundle2.putBundle(f25565e, bundle);
-        }
-        return bundle2;
+    public final AtomicLong f25070a = new AtomicLong();
+
+    /* renamed from: b */
+    public final String f25071b;
+
+    /* renamed from: c */
+    public final byte f25072c;
+
+    /* renamed from: d */
+    public final StrictMode.ThreadPolicy f25073d;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public h13(String str, int i, StrictMode.ThreadPolicy threadPolicy) {
+        this.f25071b = str;
+        this.f25072c = i;
+        this.f25073d = threadPolicy;
+    }
+
+    @Override // java.util.concurrent.ThreadFactory
+    public final Thread newThread(Runnable runnable) {
+        Thread newThread = f25069e.newThread(new ns2((Object) this, (Object) runnable, (byte) 21));
+        Locale locale = Locale.ROOT;
+        newThread.setName(this.f25071b + " Thread #" + this.f25070a.getAndIncrement());
+        return newThread;
     }
 }

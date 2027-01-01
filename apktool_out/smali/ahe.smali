@@ -1,33 +1,52 @@
 .class public final Lahe;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Landroid/view/ViewGroup$MarginLayoutParams;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Ljava/lang/Float;
+.field public a:I
+
+.field public b:B
 
 
 # direct methods
-.method public synthetic constructor <init>(Lsed;)V
-    .locals 0
+.method public constructor <init>(Lahe;)V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p1}, Landroid/view/ViewGroup$MarginLayoutParams;-><init>(Landroid/view/ViewGroup$MarginLayoutParams;)V
 
     .line 2
     .line 3
     .line 4
-    iget-object p1, p1, Lsed;->a:Ljava/lang/Object;
+    const/4 v0, 0x0
 
     .line 5
+    iput v0, p0, Lahe;->a:I
+
     .line 6
-    check-cast p1, Ljava/lang/Float;
-
     .line 7
-    .line 8
-    iput-object p1, p0, Lahe;->a:Ljava/lang/Float;
+    iget p1, p1, Lahe;->a:I
 
+    .line 8
     .line 9
+    iput p1, p0, Lahe;->a:I
+
     .line 10
+    .line 11
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/view/ViewGroup$LayoutParams;)V
+    .locals 0
+
+    .line 12
+    invoke-direct {p0, p1}, Landroid/view/ViewGroup$MarginLayoutParams;-><init>(Landroid/view/ViewGroup$LayoutParams;)V
+
+    const/4 p1, 0x0
+
+    .line 13
+    iput p1, p0, Lahe;->a:I
+
     return-void
 .end method

@@ -7,35 +7,35 @@ import android.graphics.Shader;
 import android.view.MotionEvent;
 import android.view.View;
 import android.widget.FrameLayout;
-import p000.AbstractC1097nl;
-import p000.qj2;
-import p000.rcb;
-import p000.zk7;
+import p000.AbstractC0361gm;
+import p000.edb;
+import p000.uj2;
+import p000.xm7;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 public class ColorPicker extends FrameLayout {
 
     /* renamed from: d */
-    public static final int[] f51855d = {-1431751, -2409774, -13610525, -11942419, -8337308, -205211, -223667, -16777216, -1};
+    public static final int[] f53600d = {-1431751, -2409774, -13610525, -11942419, -8337308, -205211, -223667, -16777216, -1};
 
     /* renamed from: e */
-    public static final float[] f51856e = {0.0f, 0.14f, 0.24f, 0.39f, 0.49f, 0.62f, 0.73f, 0.85f, 1.0f};
+    public static final float[] f53601e = {0.0f, 0.14f, 0.24f, 0.39f, 0.49f, 0.62f, 0.73f, 0.85f, 1.0f};
 
     /* renamed from: a */
-    public float f51857a;
+    public float f53602a;
 
     /* renamed from: b */
-    public float f51858b;
+    public float f53603b;
 
     /* renamed from: c */
-    public float f51859c;
+    public float f53604c;
 
     /* renamed from: a */
-    public static int m19177a(float f) {
+    public static int m20142a(float f) {
         float[] fArr;
         int i;
-        int[] iArr = f51855d;
+        int[] iArr = f53600d;
         if (f <= 0.0f) {
             return iArr[0];
         }
@@ -44,7 +44,7 @@ public class ColorPicker extends FrameLayout {
         }
         int i2 = 1;
         while (true) {
-            fArr = f51856e;
+            fArr = f53601e;
             if (i2 >= 9) {
                 i2 = -1;
                 i = -1;
@@ -67,35 +67,35 @@ public class ColorPicker extends FrameLayout {
         int green2 = Color.green(i4);
         int blue = Color.blue(i3);
         int blue2 = Color.blue(i4);
-        return Color.argb(zk7.f90703d4, Math.min(zk7.f90703d4, (int) (((red2 - red) * min) + red)), Math.min(zk7.f90703d4, (int) (((green2 - green) * min) + green)), Math.min(zk7.f90703d4, (int) (((blue2 - blue) * min) + blue)));
+        return Color.argb(xm7.f86684d4, Math.min(xm7.f86684d4, (int) (((red2 - red) * min) + red)), Math.min(xm7.f86684d4, (int) (((green2 - green) * min) + green)), Math.min(xm7.f86684d4, (int) (((blue2 - blue) * min) + blue)));
     }
 
     private void setDraggingFactor(float f) {
-        this.f51859c = f;
+        this.f53604c = f;
         invalidate();
     }
 
     public float getDraggingFactor() {
-        return this.f51859c;
+        return this.f53604c;
     }
 
     public View getSettingsButton() {
         return null;
     }
 
-    public rcb getSwatch() {
-        return new rcb(this.f51857a, this.f51858b, m19177a(this.f51857a));
+    public edb getSwatch() {
+        return new edb(this.f53602a, this.f53603b, m20142a(this.f53602a));
     }
 
     @Override // android.view.View
     public final void onDraw(Canvas canvas) {
-        canvas.drawRoundRect(null, AbstractC1097nl.m16645M(6.0f), AbstractC1097nl.m16645M(6.0f), null);
+        canvas.drawRoundRect(null, AbstractC0361gm.m8796M(6.0f), AbstractC0361gm.m8796M(6.0f), null);
         throw null;
     }
 
     @Override // android.widget.FrameLayout, android.view.ViewGroup, android.view.View
     public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
-        new LinearGradient(AbstractC1097nl.m16645M(56.0f), 0.0f, (i3 - i) - AbstractC1097nl.m16645M(56.0f), 0.0f, f51855d, f51856e, Shader.TileMode.REPEAT);
+        new LinearGradient(AbstractC0361gm.m8796M(56.0f), 0.0f, (i3 - i) - AbstractC0361gm.m8796M(56.0f), 0.0f, f53600d, f53601e, Shader.TileMode.REPEAT);
         throw null;
     }
 
@@ -109,8 +109,8 @@ public class ColorPicker extends FrameLayout {
     }
 
     public void setLocation(float f) {
-        this.f51857a = f;
-        m19177a(f);
+        this.f53602a = f;
+        m20142a(f);
         throw null;
     }
 
@@ -118,9 +118,9 @@ public class ColorPicker extends FrameLayout {
         throw null;
     }
 
-    public void setSwatch(rcb rcbVar) {
-        setLocation(rcbVar.f62846b);
-        setWeight(rcbVar.f62847c);
+    public void setSwatch(edb edbVar) {
+        setLocation(edbVar.f15237b);
+        setWeight(edbVar.f15238c);
     }
 
     public void setUndoEnabled(boolean z) {
@@ -128,10 +128,10 @@ public class ColorPicker extends FrameLayout {
     }
 
     public void setWeight(float f) {
-        this.f51858b = f;
+        this.f53603b = f;
         invalidate();
     }
 
-    public void setDelegate(qj2 qj2Var) {
+    public void setDelegate(uj2 uj2Var) {
     }
 }

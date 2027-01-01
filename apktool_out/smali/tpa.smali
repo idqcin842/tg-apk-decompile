@@ -1,0 +1,153 @@
+.class public final synthetic Ltpa;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Lne;
+
+
+# instance fields
+.field public final synthetic a:Lxra;
+
+.field public final synthetic b:Lwvb;
+
+.field public final synthetic c:J
+
+.field public final synthetic d:J
+
+.field public final synthetic e:J
+
+
+# direct methods
+.method public synthetic constructor <init>(Lxra;Lwvb;JJJ)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Ltpa;->a:Lxra;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Ltpa;->b:Lwvb;
+
+    .line 7
+    .line 8
+    iput-wide p3, p0, Ltpa;->c:J
+
+    .line 9
+    .line 10
+    iput-wide p5, p0, Ltpa;->d:J
+
+    .line 11
+    .line 12
+    iput-wide p7, p0, Ltpa;->e:J
+
+    .line 13
+    .line 14
+    return-void
+.end method
+
+
+# virtual methods
+.method public final u(Lve;I)V
+    .locals 11
+
+    .line 1
+    iget-object v1, p0, Ltpa;->a:Lxra;
+
+    .line 2
+    .line 3
+    iget-object p1, p0, Ltpa;->b:Lwvb;
+
+    .line 4
+    .line 5
+    iget-wide v3, p0, Ltpa;->c:J
+
+    .line 6
+    .line 7
+    iget-wide v5, p0, Ltpa;->d:J
+
+    .line 8
+    .line 9
+    iget-wide v7, p0, Ltpa;->e:J
+
+    .line 10
+    .line 11
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 12
+    .line 13
+    .line 14
+    new-instance v2, Lve;
+
+    .line 15
+    .line 16
+    sget-object p0, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
+
+    .line 17
+    .line 18
+    const/4 p2, 0x3
+
+    .line 19
+    const/4 v0, 0x0
+
+    .line 20
+    invoke-direct {v2, p2, v0, p0}, Lve;-><init>(ILs7e;Landroid/content/Context;)V
+
+    .line 21
+    .line 22
+    .line 23
+    const-wide/16 v9, 0x1f4
+
+    .line 24
+    .line 25
+    invoke-virtual {v2, v9, v10}, Lve;->r(J)V
+
+    .line 26
+    .line 27
+    .line 28
+    new-instance p0, Lttd;
+
+    .line 29
+    .line 30
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLMethod;-><init>()V
+
+    .line 31
+    .line 32
+    .line 33
+    iput-object p1, p0, Lttd;->stargift:Lwvb;
+
+    .line 34
+    .line 35
+    iget p1, v1, Lbv0;->a:I
+
+    .line 36
+    .line 37
+    invoke-static {p1}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object p1
+
+    .line 41
+    new-instance v0, Lloa;
+
+    .line 42
+    .line 43
+    invoke-direct/range {v0 .. v8}, Lloa;-><init>(Lxra;Lve;JJJ)V
+
+    .line 44
+    .line 45
+    .line 46
+    invoke-virtual {p1, p0, v0}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLMethod;Lorg/telegram/tgnet/RequestDelegate;)I
+
+    .line 47
+    .line 48
+    .line 49
+    return-void
+.end method

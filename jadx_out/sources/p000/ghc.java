@@ -1,40 +1,36 @@
 package p000;
 
-import android.animation.ValueAnimator;
-import android.view.WindowManager;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class ghc implements ValueAnimator.AnimatorUpdateListener {
+public final class ghc extends TLObject {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f22848a;
+    public static final /* synthetic */ int f22531a = 0;
 
-    /* renamed from: b */
-    public final /* synthetic */ jhc f22849b;
+    /* renamed from: id */
+    public int f22532id;
+    public TLRPC.TL_textWithEntities title;
 
-    public /* synthetic */ ghc(jhc jhcVar, byte b) {
-        this.f22848a = b;
-        this.f22849b = jhcVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "todoItem";
     }
 
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        byte b = this.f22848a;
-        jhc jhcVar = this.f22849b;
-        switch (b) {
-            case 0:
-                float floatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                WindowManager.LayoutParams layoutParams = jhcVar.f34222d;
-                layoutParams.x = (int) floatValue;
-                AbstractC1097nl.m16664P3(jhcVar.f34221c, jhcVar.f34219a, layoutParams);
-                break;
-            default:
-                float floatValue2 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                WindowManager.LayoutParams layoutParams2 = jhcVar.f34222d;
-                layoutParams2.y = (int) floatValue2;
-                AbstractC1097nl.m16664P3(jhcVar.f34221c, jhcVar.f34219a, layoutParams2);
-                break;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.f22532id = inputSerializedData.readInt32(z);
+        this.title = TLRPC.TL_textWithEntities.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-878074577);
+        outputSerializedData.writeInt32(this.f22532id);
+        this.title.serializeToStream(outputSerializedData);
     }
 }

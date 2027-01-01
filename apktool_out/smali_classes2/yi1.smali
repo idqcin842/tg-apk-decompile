@@ -1,148 +1,227 @@
 .class public final synthetic Lyi1;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lw8c;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:J
+.field public final synthetic a:B
 
-.field public final synthetic b:Ljava/lang/String;
+.field public final synthetic b:Lpr1;
+
+.field public final synthetic c:I
 
 
 # direct methods
-.method public synthetic constructor <init>(JLjava/lang/String;)V
+.method public synthetic constructor <init>(Lpr1;IB)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p3, p0, Lyi1;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lyi1;->b:Lpr1;
+
     .line 4
-    iput-wide p1, p0, Lyi1;->a:J
-
     .line 5
-    .line 6
-    iput-object p3, p0, Lyi1;->b:Ljava/lang/String;
+    iput p2, p0, Lyi1;->c:I
 
+    .line 6
     .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 4
+.method public final run()V
+    .locals 10
 
     .line 1
-    check-cast p1, Lw07;
+    iget-byte v0, p0, Lyi1;->a:B
 
     .line 2
     .line 3
-    invoke-virtual {p1}, Lw07;->a1()J
+    const/4 v1, 0x1
 
     .line 4
+    iget v2, p0, Lyi1;->c:I
+
     .line 5
     .line 6
-    move-result-wide v0
+    iget-object v3, p0, Lyi1;->b:Lpr1;
 
     .line 7
-    iget-wide v2, p0, Lyi1;->a:J
-
     .line 8
-    .line 9
-    cmp-long v0, v2, v0
+    packed-switch v0, :pswitch_data_0
 
+    .line 9
     .line 10
     .line 11
-    if-nez v0, :cond_2
+    invoke-virtual {v3}, Lorg/telegram/ui/ActionBar/e;->getConnectionsManager()Lorg/telegram/tgnet/ConnectionsManager;
 
     .line 12
     .line 13
-    iget-object v0, p1, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
-
     .line 14
+    move-result-object p0
+
     .line 15
-    if-eqz v0, :cond_1
+    invoke-virtual {p0, v2, v1}, Lorg/telegram/tgnet/ConnectionsManager;->cancelRequest(IZ)V
 
     .line 16
     .line 17
-    iget-object p0, p0, Lyi1;->b:Ljava/lang/String;
-
     .line 18
+    return-void
+
     .line 19
-    invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+    :pswitch_0
+    invoke-virtual {v3, v2}, Lpr1;->R9(I)V
 
     .line 20
     .line 21
     .line 22
-    move-result v0
+    return-void
 
     .line 23
-    iget-object p1, p1, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    :pswitch_1
+    invoke-virtual {v3}, Lorg/telegram/ui/ActionBar/e;->getConnectionsManager()Lorg/telegram/tgnet/ConnectionsManager;
 
     .line 24
     .line 25
-    if-eqz v0, :cond_0
-
     .line 26
+    move-result-object p0
+
     .line 27
-    iget p0, p1, Lorg/telegram/tgnet/TLRPC$Message;->flags2:I
+    invoke-virtual {p0, v2, v1}, Lorg/telegram/tgnet/ConnectionsManager;->cancelRequest(IZ)V
 
     .line 28
     .line 29
-    and-int/lit16 p0, p0, -0x1001
-
     .line 30
+    return-void
+
     .line 31
-    iput p0, p1, Lorg/telegram/tgnet/TLRPC$Message;->flags2:I
+    :pswitch_2
+    invoke-virtual {v3, v2}, Lpr1;->M8(I)V
 
     .line 32
     .line 33
-    const/4 p0, 0x0
-
     .line 34
-    iput-object p0, p1, Lorg/telegram/tgnet/TLRPC$Message;->from_rank:Ljava/lang/String;
+    return-void
 
     .line 35
+    :pswitch_3
+    invoke-virtual {v3, v2}, Lpr1;->N8(I)V
+
     .line 36
-    goto :goto_0
-
     .line 37
-    :cond_0
-    iget v0, p1, Lorg/telegram/tgnet/TLRPC$Message;->flags2:I
-
     .line 38
+    return-void
+
     .line 39
-    or-int/lit16 v0, v0, 0x1000
+    :pswitch_4
+    invoke-virtual {v3}, Lorg/telegram/ui/ActionBar/e;->getConnectionsManager()Lorg/telegram/tgnet/ConnectionsManager;
 
     .line 40
     .line 41
-    iput v0, p1, Lorg/telegram/tgnet/TLRPC$Message;->flags2:I
-
     .line 42
+    move-result-object p0
+
     .line 43
-    iput-object p0, p1, Lorg/telegram/tgnet/TLRPC$Message;->from_rank:Ljava/lang/String;
+    invoke-virtual {p0, v2, v1}, Lorg/telegram/tgnet/ConnectionsManager;->cancelRequest(IZ)V
 
     .line 44
     .line 45
-    :cond_1
-    :goto_0
-    sget-object p0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-
     .line 46
+    return-void
+
     .line 47
-    return-object p0
+    :pswitch_5
+    const/4 v8, 0x1
 
     .line 48
-    :cond_2
-    sget-object p0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+    const/4 v9, 0x0
 
     .line 49
+    iget-object v3, p0, Lyi1;->b:Lpr1;
+
     .line 50
-    return-object p0
+    .line 51
+    iget v4, p0, Lyi1;->c:I
+
+    .line 52
+    .line 53
+    const/4 v5, 0x0
+
+    .line 54
+    const/4 v6, 0x0
+
+    .line 55
+    const/4 v7, 0x0
+
+    .line 56
+    invoke-virtual/range {v3 .. v9}, Lpr1;->l(IIZIZI)V
+
+    .line 57
+    .line 58
+    .line 59
+    return-void
+
+    .line 60
+    :pswitch_6
+    invoke-virtual {v3}, Lorg/telegram/ui/ActionBar/e;->getConnectionsManager()Lorg/telegram/tgnet/ConnectionsManager;
+
+    .line 61
+    .line 62
+    .line 63
+    move-result-object p0
+
+    .line 64
+    invoke-virtual {p0, v2, v1}, Lorg/telegram/tgnet/ConnectionsManager;->cancelRequest(IZ)V
+
+    .line 65
+    .line 66
+    .line 67
+    return-void
+
+    .line 68
+    :pswitch_7
+    invoke-virtual {v3, v2}, Lpr1;->m9(I)V
+
+    .line 69
+    .line 70
+    .line 71
+    return-void
+
+    .line 72
+    :pswitch_8
+    invoke-virtual {v3, v2}, Lpr1;->l9(I)V
+
+    .line 73
+    .line 74
+    .line 75
+    return-void
+
+    .line 76
+    nop
+
+    .line 77
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -4,50 +4,50 @@ import java.util.Deque;
 import java.util.function.Consumer;
 import p003j$.util.Spliterator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.stream.j3 */
 /* loaded from: classes4.dex */
 public final class C0746j3 extends AbstractC0756k3 {
     @Override // p003j$.util.Spliterator
     public final void forEachRemaining(Consumer consumer) {
-        if (this.f32430a == null) {
+        if (this.f32452a == null) {
             return;
         }
-        if (this.f32433d != null) {
+        if (this.f32455d != null) {
             while (tryAdvance(consumer)) {
             }
             return;
         }
-        Spliterator spliterator = this.f32432c;
+        Spliterator spliterator = this.f32454c;
         if (spliterator != null) {
             spliterator.forEachRemaining(consumer);
             return;
         }
-        Deque m12764b = m12764b();
+        Deque m12712b = m12712b();
         while (true) {
-            InterfaceC0725h2 m12763a = AbstractC0756k3.m12763a(m12764b);
-            if (m12763a == null) {
-                this.f32430a = null;
+            InterfaceC0725h2 m12711a = AbstractC0756k3.m12711a(m12712b);
+            if (m12711a == null) {
+                this.f32452a = null;
                 return;
             }
-            m12763a.forEach(consumer);
+            m12711a.forEach(consumer);
         }
     }
 
     @Override // p003j$.util.Spliterator
     public final boolean tryAdvance(Consumer consumer) {
-        InterfaceC0725h2 m12763a;
-        if (!m12765c()) {
+        InterfaceC0725h2 m12711a;
+        if (!m12713c()) {
             return false;
         }
-        boolean tryAdvance = this.f32433d.tryAdvance(consumer);
+        boolean tryAdvance = this.f32455d.tryAdvance(consumer);
         if (!tryAdvance) {
-            if (this.f32432c == null && (m12763a = AbstractC0756k3.m12763a(this.f32434e)) != null) {
-                Spliterator spliterator = m12763a.spliterator();
-                this.f32433d = spliterator;
+            if (this.f32454c == null && (m12711a = AbstractC0756k3.m12711a(this.f32456e)) != null) {
+                Spliterator spliterator = m12711a.spliterator();
+                this.f32455d = spliterator;
                 return spliterator.tryAdvance(consumer);
             }
-            this.f32430a = null;
+            this.f32452a = null;
         }
         return tryAdvance;
     }

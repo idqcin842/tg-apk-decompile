@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/time/FastDateParser;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Lorg/telegram/messenger/time/DateParser;
@@ -1410,7 +1410,7 @@
     const/4 p2, 0x1
 
     .line 103
-    invoke-static {p2, p2, p1}, Lop2;->m(IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p2, p1}, Lpp2;->n(IILjava/lang/String;)Ljava/lang/String;
 
     .line 104
     .line 105
@@ -2470,7 +2470,7 @@
 
     .line 70
     .line 71
-    invoke-static {v3, p1, v2}, Lbi8;->n(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v3, p1, v2}, Ltj8;->o(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 72
     .line 73

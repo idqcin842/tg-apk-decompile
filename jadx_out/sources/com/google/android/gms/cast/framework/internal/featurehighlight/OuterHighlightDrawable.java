@@ -4,22 +4,22 @@ import android.graphics.Canvas;
 import android.graphics.ColorFilter;
 import android.graphics.drawable.Drawable;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 class OuterHighlightDrawable extends Drawable {
 
     /* renamed from: a */
-    public float f9520a;
+    public float f9204a;
 
     /* renamed from: b */
-    public float f9521b;
+    public float f9205b;
 
     /* renamed from: c */
-    public float f9522c;
+    public float f9206c;
 
     @Override // android.graphics.drawable.Drawable
     public final void draw(Canvas canvas) {
-        canvas.drawCircle(this.f9521b + 0.0f, this.f9522c + 0.0f, 0.0f * this.f9520a, null);
+        canvas.drawCircle(this.f9205b + 0.0f, this.f9206c + 0.0f, 0.0f * this.f9204a, null);
     }
 
     @Override // android.graphics.drawable.Drawable
@@ -43,17 +43,17 @@ class OuterHighlightDrawable extends Drawable {
     }
 
     public void setScale(float f) {
-        this.f9520a = f;
+        this.f9204a = f;
         invalidateSelf();
     }
 
     public void setTranslationX(float f) {
-        this.f9521b = f;
+        this.f9205b = f;
         invalidateSelf();
     }
 
     public void setTranslationY(float f) {
-        this.f9522c = f;
+        this.f9206c = f;
         invalidateSelf();
     }
 }

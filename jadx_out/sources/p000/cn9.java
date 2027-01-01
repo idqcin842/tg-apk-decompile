@@ -1,53 +1,56 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
+import android.content.Context;
+import java.io.File;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
 public final class cn9 {
 
     /* renamed from: a */
-    public int f9138a;
+    public final Context f9001a;
 
     /* renamed from: b */
-    public int f9139b;
+    public final wp5 f9002b;
 
     /* renamed from: c */
-    public int f9140c;
+    public File f9003c;
 
     /* renamed from: d */
-    public int f9141d;
+    public en9 f9004d;
 
     /* renamed from: e */
-    public int f9142e;
+    public in9 f9005e;
 
     /* renamed from: f */
-    public int f9143f;
+    public fn9 f9006f;
 
     /* renamed from: g */
-    public boolean f9144g;
+    public gn9 f9007g;
 
     /* renamed from: h */
-    public boolean f9145h;
+    public int f9008h;
 
-    /* renamed from: a */
-    public final void m4274a(int i, int i2) {
-        this.f9140c = i;
-        this.f9141d = i2;
-        this.f9145h = true;
-        if (this.f9144g) {
-            if (i2 != Integer.MIN_VALUE) {
-                this.f9138a = i2;
-            }
-            if (i != Integer.MIN_VALUE) {
-                this.f9139b = i;
-                return;
-            }
-            return;
-        }
-        if (i != Integer.MIN_VALUE) {
-            this.f9138a = i;
-        }
-        if (i2 != Integer.MIN_VALUE) {
-            this.f9139b = i2;
-        }
+    /* renamed from: i */
+    public boolean f9009i = true;
+
+    /* renamed from: j */
+    public boolean f9010j;
+
+    /* renamed from: k */
+    public boolean f9011k;
+
+    /* renamed from: l */
+    public o73 f9012l;
+
+    /* renamed from: m */
+    public c4e f9013m;
+
+    /* renamed from: n */
+    public qp5 f9014n;
+
+    public cn9(Context context, wp5 wp5Var) {
+        this.f9001a = context;
+        this.f9002b = wp5Var;
     }
 }

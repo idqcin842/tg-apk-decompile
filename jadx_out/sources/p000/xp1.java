@@ -1,55 +1,24 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
+import android.content.Context;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class xp1 implements Runnable {
+public final class xp1 extends yn0 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f84534a;
+    /* renamed from: R */
+    public final /* synthetic */ cq1 f87023R;
 
-    /* renamed from: b */
-    public final /* synthetic */ w07 f84535b;
-
-    public /* synthetic */ xp1(h5a h5aVar, w07 w07Var) {
-        this.f84534a = (byte) 2;
-        this.f84535b = w07Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public xp1(cq1 cq1Var, Context context, int i, s7e s7eVar) {
+        super(i, s7eVar, context);
+        this.f87023R = cq1Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        TLRPC.Message message;
-        byte b = this.f84534a;
-        w07 w07Var = this.f84535b;
-        switch (b) {
-            case 0:
-                w07Var.f78790q = false;
-                break;
-            case 1:
-                xyb.m31178f(w07Var);
-                break;
-            case 2:
-                if (w07Var != null && (message = w07Var.f78764k) != null) {
-                    message.reqId = 0;
-                    break;
-                }
-                break;
-            case 3:
-                n50 n50Var = (n50) gkb.f23764e5.remove(w07Var);
-                if (n50Var != null) {
-                    n50Var.f44365i = null;
-                    break;
-                }
-                break;
-            default:
-                zk7.m32464f(w07Var.f78652K1).m32473k(zk7.f90506B1, w07Var);
-                break;
-        }
-    }
-
-    public /* synthetic */ xp1(w07 w07Var, byte b) {
-        this.f84534a = b;
-        this.f84535b = w07Var;
+    @Override // p000.yn0
+    public final int getSideMenuWidth() {
+        pr1 pr1Var = this.f87023R.f9600U;
+        int i = pr1.f60088Yd;
+        return pr1Var.m23988x7();
     }
 }

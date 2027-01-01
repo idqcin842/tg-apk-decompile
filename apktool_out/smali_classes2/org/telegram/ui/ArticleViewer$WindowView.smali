@@ -1,21 +1,21 @@
 .class Lorg/telegram/ui/ArticleViewer$WindowView;
 .super Landroid/widget/FrameLayout;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lzjb;
+.implements Lp7e;
 
 
 # instance fields
-.field public E:I
+.field public H:I
 
-.field public F:I
+.field public I:I
 
-.field public G:I
+.field public J:I
 
-.field public H:Z
+.field public K:Z
 
-.field public final synthetic I:Lorg/telegram/ui/o;
+.field public final synthetic L:Lorg/telegram/ui/l;
 
 .field public final a:Landroid/graphics/Paint;
 
@@ -45,11 +45,11 @@
 
 
 # direct methods
-.method public constructor <init>(Lorg/telegram/ui/o;Landroid/app/Activity;)V
+.method public constructor <init>(Lorg/telegram/ui/l;Landroid/app/Activity;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->I:Lorg/telegram/ui/o;
+    iput-object p1, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->L:Lorg/telegram/ui/l;
 
     .line 2
     .line 3
@@ -88,15 +88,15 @@
     .locals 12
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->I:Lorg/telegram/ui/o;
+    iget-object v0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->L:Lorg/telegram/ui/l;
 
     .line 2
     .line 3
-    iget-object v1, v0, Lorg/telegram/ui/o;->L:Lgx;
+    iget-object v1, v0, Lorg/telegram/ui/l;->O:Lwx;
 
     .line 4
     .line 5
-    iget-object v2, v0, Lorg/telegram/ui/o;->w0:Landroid/animation/AnimatorSet;
+    iget-object v2, v0, Lorg/telegram/ui/l;->z0:Landroid/animation/AnimatorSet;
 
     .line 6
     .line 7
@@ -107,7 +107,7 @@
 
     .line 9
     .line 10
-    iget-boolean v2, v0, Lorg/telegram/ui/o;->V0:Z
+    iget-boolean v2, v0, Lorg/telegram/ui/l;->Y0:Z
 
     .line 11
     .line 12
@@ -115,7 +115,7 @@
 
     .line 13
     .line 14
-    iget-object v2, v0, Lorg/telegram/ui/o;->Q:Landroid/widget/FrameLayout;
+    iget-object v2, v0, Lorg/telegram/ui/l;->T:Landroid/widget/FrameLayout;
 
     .line 15
     .line 16
@@ -131,11 +131,11 @@
 
     .line 21
     .line 22
-    iget-object v2, v0, Lorg/telegram/ui/o;->Q0:Ljib;
+    iget-object v2, v0, Lorg/telegram/ui/l;->T0:Ly5e;
 
     .line 23
     .line 24
-    invoke-virtual {v2}, Lvib;->w()Z
+    invoke-virtual {v2}, Lk6e;->w()Z
 
     .line 25
     .line 26
@@ -372,7 +372,7 @@
     .line 135
     .line 136
     .line 137
-    iget-object v8, v0, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object v8, v0, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 138
     .line 139
@@ -384,7 +384,7 @@
 
     .line 142
     .line 143
-    invoke-virtual {v8}, Lorg/telegram/ui/m;->e()Z
+    invoke-virtual {v8}, Lorg/telegram/ui/k;->e()Z
 
     .line 144
     .line 145
@@ -396,7 +396,7 @@
 
     .line 148
     .line 149
-    iget-object v8, v0, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object v8, v0, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 150
     .line 151
@@ -404,11 +404,11 @@
 
     .line 152
     .line 153
-    iget-object v8, v8, Lorg/telegram/ui/m;->e:Lww;
+    iget-object v8, v8, Lorg/telegram/ui/k;->e:Lnx;
 
     .line 154
     .line 155
-    invoke-virtual {v8, v2}, Lkz1;->b(Z)Z
+    invoke-virtual {v8, v2}, Lgz1;->b(Z)Z
 
     .line 156
     .line 157
@@ -420,7 +420,7 @@
 
     .line 160
     .line 161
-    iget-object v8, v0, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object v8, v0, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 162
     .line 163
@@ -428,11 +428,11 @@
 
     .line 164
     .line 165
-    iget-object v8, v8, Lorg/telegram/ui/m;->e:Lww;
+    iget-object v8, v8, Lorg/telegram/ui/k;->e:Lnx;
 
     .line 166
     .line 167
-    iget-boolean v8, v8, Lkz1;->c:Z
+    iget-boolean v8, v8, Lgz1;->c:Z
 
     .line 168
     .line 169
@@ -452,7 +452,7 @@
 
     .line 174
     :goto_0
-    iput-boolean v8, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->H:Z
+    iput-boolean v8, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->K:Z
 
     .line 175
     .line 176
@@ -460,7 +460,7 @@
 
     .line 177
     .line 178
-    iget-boolean v8, v1, Lgx;->I:Z
+    iget-boolean v8, v1, Lwx;->L:Z
 
     .line 179
     .line 180
@@ -493,7 +493,7 @@
     .line 192
     .line 193
     .line 194
-    invoke-static {v2, v9}, Lnl;->b1(ZF)F
+    invoke-static {v2, v9}, Lgm;->d1(ZF)F
 
     .line 195
     .line 196
@@ -524,7 +524,7 @@
 
     .line 208
     .line 209
-    iget-boolean v5, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->H:Z
+    iget-boolean v5, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->K:Z
 
     .line 210
     .line 211
@@ -550,11 +550,11 @@
 
     .line 221
     .line 222
-    iput-object v6, v0, Lkf5;->d:Low;
+    iput-object v6, v0, Lsh5;->d:Lfx;
 
     .line 223
     .line 224
-    iput-object v6, v0, Lkf5;->f:Landroid/view/View;
+    iput-object v6, v0, Lsh5;->f:Landroid/view/View;
 
     .line 225
     .line 226
@@ -566,7 +566,7 @@
 
     .line 229
     .line 230
-    iget-object p1, v0, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object p1, v0, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 231
     .line 232
@@ -581,7 +581,7 @@
     int-to-float v0, v4
 
     .line 237
-    invoke-virtual {p1, v0}, Lorg/telegram/ui/m;->setTranslationX(F)V
+    invoke-virtual {p1, v0}, Lorg/telegram/ui/k;->setTranslationX(F)V
 
     .line 238
     .line 239
@@ -612,11 +612,11 @@
     div-float/2addr p1, v0
 
     .line 251
-    iput p1, v1, Lgx;->J:F
+    iput p1, v1, Lwx;->M:F
 
     .line 252
     .line 253
-    iget-object p1, v1, Lgx;->c:Lfx;
+    iget-object p1, v1, Lwx;->c:Lvx;
 
     .line 254
     .line 255
@@ -625,12 +625,12 @@
     .line 256
     .line 257
     .line 258
-    invoke-virtual {v1}, Lgx;->u()V
+    invoke-virtual {v1}, Lwx;->u()V
 
     .line 259
     .line 260
     .line 261
-    invoke-virtual {v1}, Lgx;->r()V
+    invoke-virtual {v1}, Lwx;->r()V
 
     .line 262
     .line 263
@@ -640,7 +640,7 @@
     .line 265
     .line 266
     :cond_7
-    iget-object p1, v0, Lorg/telegram/ui/o;->h0:Lorg/telegram/ui/a;
+    iget-object p1, v0, Lorg/telegram/ui/l;->k0:Lorg/telegram/ui/a;
 
     .line 267
     .line 268
@@ -780,7 +780,7 @@
 
     .line 334
     .line 335
-    iget-boolean v8, v1, Lgx;->I:Z
+    iget-boolean v8, v1, Lwx;->L:Z
 
     .line 336
     .line 337
@@ -848,7 +848,7 @@
 
     .line 368
     .line 369
-    iget-object v8, v0, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object v8, v0, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 370
     .line 371
@@ -860,7 +860,7 @@
 
     .line 374
     :cond_d
-    iget-object v8, v0, Lorg/telegram/ui/o;->h0:Lorg/telegram/ui/a;
+    iget-object v8, v0, Lorg/telegram/ui/l;->k0:Lorg/telegram/ui/a;
 
     .line 375
     .line 376
@@ -873,11 +873,11 @@
 
     .line 379
     .line 380
-    iget p1, v1, Lgx;->J:F
+    iget p1, v1, Lwx;->M:F
 
     .line 381
     .line 382
-    iget-object v9, v1, Lgx;->c:Lfx;
+    iget-object v9, v1, Lwx;->c:Lvx;
 
     .line 383
     .line 384
@@ -957,7 +957,7 @@
     .line 418
     .line 419
     :cond_f
-    iget-boolean v5, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->H:Z
+    iget-boolean v5, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->K:Z
 
     .line 420
     .line 421
@@ -1017,7 +1017,7 @@
 
     .line 445
     .line 446
-    iget-object v1, v0, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object v1, v0, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 447
     .line 448
@@ -1078,7 +1078,7 @@
 
     .line 475
     .line 476
-    invoke-virtual {v1, v4}, Lgx;->l(F)Landroid/animation/ValueAnimator;
+    invoke-virtual {v1, v4}, Lwx;->l(F)Landroid/animation/ValueAnimator;
 
     .line 477
     .line 478
@@ -1103,7 +1103,7 @@
 
     .line 488
     :cond_13
-    iget-object v1, v0, Lorg/telegram/ui/o;->h0:Lorg/telegram/ui/a;
+    iget-object v1, v0, Lorg/telegram/ui/l;->k0:Lorg/telegram/ui/a;
 
     .line 489
     .line 490
@@ -1134,7 +1134,7 @@
     move-result-object v1
 
     .line 503
-    sget-object v9, Lorg/telegram/ui/o;->f1:Lorg/telegram/ui/b;
+    sget-object v9, Lorg/telegram/ui/l;->i1:Lorg/telegram/ui/b;
 
     .line 504
     .line 505
@@ -1197,7 +1197,7 @@
 
     .line 532
     .line 533
-    iget-object v1, v0, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object v1, v0, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 534
     .line 535
@@ -1242,7 +1242,7 @@
 
     .line 554
     .line 555
-    invoke-virtual {v1, v11}, Lgx;->l(F)Landroid/animation/ValueAnimator;
+    invoke-virtual {v1, v11}, Lwx;->l(F)Landroid/animation/ValueAnimator;
 
     .line 556
     .line 557
@@ -1267,7 +1267,7 @@
 
     .line 567
     :cond_16
-    iget-object v1, v0, Lorg/telegram/ui/o;->h0:Lorg/telegram/ui/a;
+    iget-object v1, v0, Lorg/telegram/ui/l;->k0:Lorg/telegram/ui/a;
 
     .line 568
     .line 569
@@ -1287,7 +1287,7 @@
     move-result-object v1
 
     .line 577
-    sget-object v9, Lorg/telegram/ui/o;->f1:Lorg/telegram/ui/b;
+    sget-object v9, Lorg/telegram/ui/l;->i1:Lorg/telegram/ui/b;
 
     .line 578
     .line 579
@@ -1369,7 +1369,7 @@
     .line 614
     .line 615
     .line 616
-    sget-object p1, Ld03;->h:Ld03;
+    sget-object p1, Lb03;->h:Lb03;
 
     .line 617
     .line 618
@@ -1378,11 +1378,11 @@
     .line 619
     .line 620
     .line 621
-    new-instance p1, Lorg/telegram/ui/n;
+    new-instance p1, Lorg/telegram/ui/c;
 
     .line 622
     .line 623
-    invoke-direct {p1, p0, v5}, Lorg/telegram/ui/n;-><init>(Lorg/telegram/ui/ArticleViewer$WindowView;Z)V
+    invoke-direct {p1, p0, v5}, Lorg/telegram/ui/c;-><init>(Lorg/telegram/ui/ArticleViewer$WindowView;Z)V
 
     .line 624
     .line 625
@@ -1397,7 +1397,7 @@
     .line 630
     .line 631
     .line 632
-    iput-boolean v2, v0, Lorg/telegram/ui/o;->V0:Z
+    iput-boolean v2, v0, Lorg/telegram/ui/l;->Y0:Z
 
     .line 633
     .line 634
@@ -1473,7 +1473,7 @@
     .line 667
     .line 668
     :cond_19
-    iget-object p1, v0, Lorg/telegram/ui/o;->Q0:Ljib;
+    iget-object p1, v0, Lorg/telegram/ui/l;->T0:Ly5e;
 
     .line 669
     .line 670
@@ -1481,7 +1481,7 @@
 
     .line 671
     .line 672
-    invoke-virtual {p1}, Lvib;->w()Z
+    invoke-virtual {p1}, Lk6e;->w()Z
 
     .line 673
     .line 674
@@ -1493,11 +1493,11 @@
 
     .line 677
     .line 678
-    iget-object p1, v0, Lorg/telegram/ui/o;->Q0:Ljib;
+    iget-object p1, v0, Lorg/telegram/ui/l;->T0:Ly5e;
 
     .line 679
     .line 680
-    invoke-virtual {p1, v3}, Ljib;->e(Z)V
+    invoke-virtual {p1, v3}, Ly5e;->e(Z)V
 
     .line 681
     .line 682
@@ -1512,7 +1512,7 @@
 
     .line 686
     .line 687
-    iget-boolean p0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->H:Z
+    iget-boolean p0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->K:Z
 
     .line 688
     .line 689
@@ -1531,7 +1531,7 @@
     .locals 0
 
     .line 1
-    sget p0, Lgkb;->El:I
+    sget p0, Lw7e;->yl:I
 
     .line 2
     .line 3
@@ -1548,7 +1548,7 @@
     .line 8
     .line 9
     .line 10
-    sget p0, Lgkb;->d6:I
+    sget p0, Lw7e;->X5:I
 
     .line 11
     .line 12
@@ -1565,7 +1565,7 @@
     .line 17
     .line 18
     .line 19
-    sget p0, Lgkb;->G6:I
+    sget p0, Lw7e;->A6:I
 
     .line 20
     .line 21
@@ -1582,7 +1582,7 @@
     .line 26
     .line 27
     .line 28
-    sget p0, Lgkb;->y6:I
+    sget p0, Lw7e;->s6:I
 
     .line 29
     .line 30
@@ -1599,7 +1599,7 @@
     .line 35
     .line 36
     .line 37
-    sget p0, Lgkb;->J6:I
+    sget p0, Lw7e;->D6:I
 
     .line 38
     .line 39
@@ -1616,7 +1616,7 @@
     .line 44
     .line 45
     .line 46
-    sget p0, Lgkb;->K6:I
+    sget p0, Lw7e;->E6:I
 
     .line 47
     .line 48
@@ -1633,7 +1633,7 @@
     .line 53
     .line 54
     .line 55
-    sget p0, Lgkb;->k6:I
+    sget p0, Lw7e;->e6:I
 
     .line 56
     .line 57
@@ -1650,7 +1650,7 @@
     .line 62
     .line 63
     .line 64
-    sget p0, Lgkb;->d7:I
+    sget p0, Lw7e;->X6:I
 
     .line 65
     .line 66
@@ -1667,7 +1667,7 @@
     .line 71
     .line 72
     .line 73
-    sget p0, Lgkb;->M6:I
+    sget p0, Lw7e;->G6:I
 
     .line 74
     .line 75
@@ -1684,7 +1684,7 @@
     .line 80
     .line 81
     .line 82
-    sget p0, Lgkb;->Ld:I
+    sget p0, Lw7e;->Fd:I
 
     .line 83
     .line 84
@@ -1737,11 +1737,11 @@
 
     .line 13
     .line 14
-    iget-object p1, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->I:Lorg/telegram/ui/o;
+    iget-object p1, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->L:Lorg/telegram/ui/l;
 
     .line 15
     .line 16
-    iget-object v2, p1, Lorg/telegram/ui/o;->e0:Ljava/util/ArrayList;
+    iget-object v2, p1, Lorg/telegram/ui/l;->h0:Ljava/util/ArrayList;
 
     .line 17
     .line 18
@@ -1757,7 +1757,7 @@
 
     .line 23
     .line 24
-    iget-object v3, p1, Lorg/telegram/ui/o;->i0:Lju;
+    iget-object v3, p1, Lorg/telegram/ui/l;->l0:Lav;
 
     .line 25
     .line 26
@@ -1765,7 +1765,7 @@
 
     .line 27
     .line 28
-    iget-boolean v4, v3, Lauc;->U:Z
+    iget-boolean v4, v3, Lejf;->a0:Z
 
     .line 29
     .line 30
@@ -1773,7 +1773,7 @@
 
     .line 31
     .line 32
-    iget-boolean v3, v3, Lauc;->a0:Z
+    iget-boolean v3, v3, Lejf;->d0:Z
 
     .line 33
     .line 34
@@ -1786,7 +1786,7 @@
 
     .line 37
     .line 38
-    iget v3, p1, Lorg/telegram/ui/o;->K0:I
+    iget v3, p1, Lorg/telegram/ui/l;->N0:I
 
     .line 39
     .line 40
@@ -1794,7 +1794,7 @@
 
     .line 41
     .line 42
-    iget-object p0, p1, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object p0, p1, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 43
     .line 44
@@ -1807,7 +1807,7 @@
     .line 47
     .line 48
     .line 49
-    iget-object p0, p1, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object p0, p1, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 50
     .line 51
@@ -1824,7 +1824,7 @@
     .line 56
     .line 57
     .line 58
-    iget-object p0, p1, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object p0, p1, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 59
     .line 60
@@ -1835,12 +1835,12 @@
     const/4 v3, 0x0
 
     .line 63
-    invoke-virtual {p0, v3}, Lorg/telegram/ui/m;->setTranslationX(F)V
+    invoke-virtual {p0, v3}, Lorg/telegram/ui/k;->setTranslationX(F)V
 
     .line 64
     .line 65
     .line 66
-    iget-object p0, p1, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object p0, p1, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 67
     .line 68
@@ -1848,7 +1848,7 @@
 
     .line 69
     .line 70
-    iget-object v3, p1, Lorg/telegram/ui/o;->L:Lgx;
+    iget-object v3, p1, Lorg/telegram/ui/l;->O:Lwx;
 
     .line 71
     .line 72
@@ -1863,7 +1863,7 @@
 
     .line 76
     :cond_1
-    iget-object v3, p1, Lorg/telegram/ui/o;->m0:Landroid/graphics/Paint;
+    iget-object v3, p1, Lorg/telegram/ui/l;->p0:Landroid/graphics/Paint;
 
     .line 77
     .line 78
@@ -1904,16 +1904,16 @@
     const/4 v2, -0x1
 
     .line 96
-    invoke-virtual {p1, v2, p0, v1}, Lorg/telegram/ui/o;->c0(ILjava/lang/Object;Z)V
+    invoke-virtual {p1, v2, p0, v1}, Lorg/telegram/ui/l;->c0(ILjava/lang/Object;Z)V
 
     .line 97
     .line 98
     .line 99
-    iget-object p0, p1, Lorg/telegram/ui/o;->h0:Lorg/telegram/ui/a;
+    iget-object p0, p1, Lorg/telegram/ui/l;->k0:Lorg/telegram/ui/a;
 
     .line 100
     .line 101
-    iget-object v2, p1, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object v2, p1, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 102
     .line 103
@@ -1929,11 +1929,11 @@
     move-result p0
 
     .line 109
-    iget-object v2, p1, Lorg/telegram/ui/o;->h0:Lorg/telegram/ui/a;
+    iget-object v2, p1, Lorg/telegram/ui/l;->k0:Lorg/telegram/ui/a;
 
     .line 110
     .line 111
-    iget-object v3, p1, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object v3, p1, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 112
     .line 113
@@ -1953,11 +1953,11 @@
 
     .line 120
     .line 121
-    iget-object p0, p1, Lorg/telegram/ui/o;->h0:Lorg/telegram/ui/a;
+    iget-object p0, p1, Lorg/telegram/ui/l;->k0:Lorg/telegram/ui/a;
 
     .line 122
     .line 123
-    iget-object v2, p1, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object v2, p1, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 124
     .line 125
@@ -1973,11 +1973,11 @@
     move-result p0
 
     .line 131
-    iget-object v0, p1, Lorg/telegram/ui/o;->h0:Lorg/telegram/ui/a;
+    iget-object v0, p1, Lorg/telegram/ui/l;->k0:Lorg/telegram/ui/a;
 
     .line 132
     .line 133
-    iget-object v2, p1, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object v2, p1, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 134
     .line 135
@@ -1990,11 +1990,11 @@
     .line 138
     .line 139
     .line 140
-    iget-object v0, p1, Lorg/telegram/ui/o;->h0:Lorg/telegram/ui/a;
+    iget-object v0, p1, Lorg/telegram/ui/l;->k0:Lorg/telegram/ui/a;
 
     .line 141
     .line 142
-    iget-object v2, p1, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object v2, p1, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 143
     .line 144
@@ -2017,7 +2017,7 @@
     .line 152
     :cond_3
     :goto_1
-    invoke-virtual {p1}, Lorg/telegram/ui/o;->h()V
+    invoke-virtual {p1}, Lorg/telegram/ui/l;->h()V
 
     .line 153
     .line 154
@@ -2029,11 +2029,11 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->I:Lorg/telegram/ui/o;
+    iget-object v0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->L:Lorg/telegram/ui/l;
 
     .line 2
     .line 3
-    iget-object v1, v0, Lorg/telegram/ui/o;->L:Lgx;
+    iget-object v1, v0, Lorg/telegram/ui/l;->O:Lwx;
 
     .line 4
     .line 5
@@ -2053,11 +2053,11 @@
 
     .line 12
     :cond_0
-    iget-object v1, v0, Lorg/telegram/ui/o;->U:Landroid/view/WindowInsets;
+    iget-object v1, v0, Lorg/telegram/ui/l;->X:Landroid/view/WindowInsets;
 
     .line 13
     .line 14
-    iput-object p1, v0, Lorg/telegram/ui/o;->U:Landroid/view/WindowInsets;
+    iput-object p1, v0, Lorg/telegram/ui/l;->X:Landroid/view/WindowInsets;
 
     .line 15
     .line 16
@@ -2094,7 +2094,7 @@
     .line 31
     .line 32
     :cond_1
-    iget-object v1, v0, Lorg/telegram/ui/o;->g0:Lorg/telegram/ui/ArticleViewer$WindowView;
+    iget-object v1, v0, Lorg/telegram/ui/l;->j0:Lorg/telegram/ui/ArticleViewer$WindowView;
 
     .line 33
     .line 34
@@ -2120,7 +2120,7 @@
 
     .line 44
     .line 45
-    iget-object v1, v0, Lorg/telegram/ui/o;->M:Landroid/app/Activity;
+    iget-object v1, v0, Lorg/telegram/ui/l;->P:Landroid/app/Activity;
 
     .line 46
     .line 47
@@ -2219,7 +2219,7 @@
 
     .line 93
     :cond_3
-    iput-boolean v2, v0, Lorg/telegram/ui/o;->V:Z
+    iput-boolean v2, v0, Lorg/telegram/ui/l;->Y:Z
 
     .line 94
     .line 95
@@ -2244,11 +2244,11 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->I:Lorg/telegram/ui/o;
+    iget-object v0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->L:Lorg/telegram/ui/l;
 
     .line 5
     .line 6
-    iget-object v1, v0, Lorg/telegram/ui/o;->U:Landroid/view/WindowInsets;
+    iget-object v1, v0, Lorg/telegram/ui/l;->X:Landroid/view/WindowInsets;
 
     .line 7
     .line 8
@@ -2256,7 +2256,7 @@
 
     .line 9
     .line 10
-    iget v1, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->E:I
+    iget v1, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->H:I
 
     .line 11
     .line 12
@@ -2264,7 +2264,7 @@
 
     .line 13
     .line 14
-    iget v1, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->G:I
+    iget v1, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->J:I
 
     .line 15
     .line 16
@@ -2272,7 +2272,7 @@
 
     .line 17
     .line 18
-    iget-object v0, v0, Lorg/telegram/ui/o;->g0:Lorg/telegram/ui/ArticleViewer$WindowView;
+    iget-object v0, v0, Lorg/telegram/ui/l;->j0:Lorg/telegram/ui/ArticleViewer$WindowView;
 
     .line 19
     .line 20
@@ -2311,7 +2311,7 @@
 
     .line 36
     .line 37
-    iget v1, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->F:I
+    iget v1, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->I:I
 
     .line 38
     .line 39
@@ -2325,7 +2325,7 @@
     int-to-float v3, v1
 
     .line 43
-    iget v4, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->E:I
+    iget v4, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->H:I
 
     .line 44
     .line 45
@@ -2335,7 +2335,7 @@
     int-to-float v4, v0
 
     .line 47
-    iget p0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->G:I
+    iget p0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->J:I
 
     .line 48
     .line 49
@@ -2375,7 +2375,7 @@
 
     .line 63
     .line 64
-    iget p1, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->F:I
+    iget p1, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->I:I
 
     .line 65
     .line 66
@@ -2386,7 +2386,7 @@
 
     .line 68
     .line 69
-    iget v0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->E:I
+    iget v0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->H:I
 
     .line 70
     .line 71
@@ -2408,11 +2408,11 @@
 
     .line 78
     .line 79
-    iget p1, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->F:I
+    iget p1, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->I:I
 
     .line 80
     .line 81
-    iget p0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->G:I
+    iget p0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->J:I
 
     .line 82
     .line 83
@@ -2469,15 +2469,15 @@
 
     .line 16
     .line 17
-    iget-object p1, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->I:Lorg/telegram/ui/o;
+    iget-object p1, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->L:Lorg/telegram/ui/l;
 
     .line 18
     .line 19
-    iget-object v0, p1, Lorg/telegram/ui/o;->i0:Lju;
+    iget-object v0, p1, Lorg/telegram/ui/l;->l0:Lav;
 
     .line 20
     .line 21
-    iget-object v0, v0, Lauc;->W:Lvp0;
+    iget-object v0, v0, Lejf;->c0:Lsc;
 
     .line 22
     .line 23
@@ -2489,7 +2489,7 @@
     move-result v0
 
     .line 27
-    iget-object v2, p1, Lorg/telegram/ui/o;->i0:Lju;
+    iget-object v2, p1, Lorg/telegram/ui/l;->l0:Lav;
 
     .line 28
     .line 29
@@ -2497,7 +2497,7 @@
 
     .line 30
     .line 31
-    iget-object p0, v2, Lauc;->W:Lvp0;
+    iget-object p0, v2, Lejf;->c0:Lsc;
 
     .line 32
     .line 33
@@ -2506,15 +2506,15 @@
     .line 34
     .line 35
     .line 36
-    iget-object p0, p1, Lorg/telegram/ui/o;->i0:Lju;
+    iget-object p0, p1, Lorg/telegram/ui/l;->l0:Lav;
 
     .line 37
     .line 38
-    iget-object p0, p0, Lauc;->W:Lvp0;
+    iget-object p0, p0, Lejf;->c0:Lsc;
 
     .line 39
     .line 40
-    invoke-static {p0}, Lnl;->v1(Landroid/view/View;)V
+    invoke-static {p0}, Lgm;->x1(Landroid/view/View;)V
 
     .line 41
     .line 42
@@ -2523,7 +2523,7 @@
 
     .line 44
     :cond_0
-    iget-object v0, v2, Lauc;->c0:Lvp0;
+    iget-object v0, v2, Lejf;->f0:Lsc;
 
     .line 45
     .line 46
@@ -2539,11 +2539,11 @@
 
     .line 51
     .line 52
-    iget-object p0, p1, Lorg/telegram/ui/o;->i0:Lju;
+    iget-object p0, p1, Lorg/telegram/ui/l;->l0:Lav;
 
     .line 53
     .line 54
-    iget-object p0, p0, Lauc;->c0:Lvp0;
+    iget-object p0, p0, Lejf;->f0:Lsc;
 
     .line 55
     .line 56
@@ -2552,15 +2552,15 @@
     .line 57
     .line 58
     .line 59
-    iget-object p0, p1, Lorg/telegram/ui/o;->i0:Lju;
+    iget-object p0, p1, Lorg/telegram/ui/l;->l0:Lav;
 
     .line 60
     .line 61
-    iget-object p0, p0, Lauc;->c0:Lvp0;
+    iget-object p0, p0, Lejf;->f0:Lsc;
 
     .line 62
     .line 63
-    invoke-static {p0}, Lnl;->v1(Landroid/view/View;)V
+    invoke-static {p0}, Lgm;->x1(Landroid/view/View;)V
 
     .line 64
     .line 65
@@ -2569,7 +2569,7 @@
 
     .line 67
     :cond_1
-    iget-boolean v0, p1, Lorg/telegram/ui/o;->p0:Z
+    iget-boolean v0, p1, Lorg/telegram/ui/l;->s0:Z
 
     .line 68
     .line 69
@@ -2577,7 +2577,7 @@
 
     .line 70
     .line 71
-    invoke-static {p0}, Lnl;->v1(Landroid/view/View;)V
+    invoke-static {p0}, Lgm;->x1(Landroid/view/View;)V
 
     .line 72
     .line 73
@@ -2586,7 +2586,7 @@
 
     .line 75
     :cond_2
-    iget-object p0, p1, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object p0, p1, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 76
     .line 77
@@ -2601,7 +2601,7 @@
 
     .line 81
     .line 82
-    invoke-virtual {p0}, Lorg/telegram/ui/m;->e()Z
+    invoke-virtual {p0}, Lorg/telegram/ui/k;->e()Z
 
     .line 83
     .line 84
@@ -2613,7 +2613,7 @@
 
     .line 87
     .line 88
-    iget-object p0, p1, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object p0, p1, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 89
     .line 90
@@ -2621,7 +2621,7 @@
 
     .line 91
     .line 92
-    invoke-virtual {p0}, Lorg/telegram/ui/m;->getWebView()Lks0;
+    invoke-virtual {p0}, Lorg/telegram/ui/k;->getWebView()Lat0;
 
     .line 93
     .line 94
@@ -2633,7 +2633,7 @@
 
     .line 97
     .line 98
-    iget-object p0, p1, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object p0, p1, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 99
     .line 100
@@ -2641,7 +2641,7 @@
 
     .line 101
     .line 102
-    invoke-virtual {p0}, Lorg/telegram/ui/m;->getWebView()Lks0;
+    invoke-virtual {p0}, Lorg/telegram/ui/k;->getWebView()Lat0;
 
     .line 103
     .line 104
@@ -2661,7 +2661,7 @@
 
     .line 111
     .line 112
-    iget-object p0, p1, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object p0, p1, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 113
     .line 114
@@ -2669,7 +2669,7 @@
 
     .line 115
     .line 116
-    invoke-virtual {p0}, Lorg/telegram/ui/m;->getWebView()Lks0;
+    invoke-virtual {p0}, Lorg/telegram/ui/k;->getWebView()Lat0;
 
     .line 117
     .line 118
@@ -2677,7 +2677,7 @@
     move-result-object p0
 
     .line 120
-    invoke-virtual {p0}, Lks0;->goBack()V
+    invoke-virtual {p0}, Lat0;->goBack()V
 
     .line 121
     .line 122
@@ -2686,7 +2686,7 @@
 
     .line 124
     :cond_3
-    invoke-virtual {p1, v1, v0}, Lorg/telegram/ui/o;->l(ZZ)V
+    invoke-virtual {p1, v1, v0}, Lorg/telegram/ui/l;->l(ZZ)V
 
     .line 125
     .line 126
@@ -2710,15 +2710,15 @@
     .locals 6
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->I:Lorg/telegram/ui/o;
+    iget-object v0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->L:Lorg/telegram/ui/l;
 
     .line 2
     .line 3
-    iget-object v1, v0, Lorg/telegram/ui/o;->S0:Lyb8;
+    iget-object v1, v0, Lorg/telegram/ui/l;->V0:Lqd8;
 
     .line 4
     .line 5
-    iget-boolean v1, v1, Lyb8;->n:Z
+    iget-boolean v1, v1, Lqd8;->n:Z
 
     .line 6
     .line 7
@@ -2726,7 +2726,7 @@
 
     .line 8
     .line 9
-    iget-object p0, v0, Lorg/telegram/ui/o;->h0:Lorg/telegram/ui/a;
+    iget-object p0, v0, Lorg/telegram/ui/l;->k0:Lorg/telegram/ui/a;
 
     .line 10
     .line 11
@@ -2741,7 +2741,7 @@
     neg-float p0, p0
 
     .line 16
-    iget-object v1, v0, Lorg/telegram/ui/o;->h0:Lorg/telegram/ui/a;
+    iget-object v1, v0, Lorg/telegram/ui/l;->k0:Lorg/telegram/ui/a;
 
     .line 17
     .line 18
@@ -2761,11 +2761,11 @@
     .line 24
     .line 25
     .line 26
-    iget-object p0, v0, Lorg/telegram/ui/o;->S0:Lyb8;
+    iget-object p0, v0, Lorg/telegram/ui/l;->V0:Lqd8;
 
     .line 27
     .line 28
-    invoke-virtual {p0, p1}, Lyb8;->h(Landroid/view/MotionEvent;)Z
+    invoke-virtual {p0, p1}, Lqd8;->h(Landroid/view/MotionEvent;)Z
 
     .line 29
     .line 30
@@ -2777,7 +2777,7 @@
 
     .line 33
     :cond_0
-    iget-object v1, v0, Lorg/telegram/ui/o;->Q0:Ljib;
+    iget-object v1, v0, Lorg/telegram/ui/l;->T0:Ly5e;
 
     .line 34
     .line 35
@@ -2789,7 +2789,7 @@
     move-result-object v2
 
     .line 39
-    invoke-virtual {v1, v2}, Lvib;->m(Landroid/content/Context;)Luib;
+    invoke-virtual {v1, v2}, Lk6e;->m(Landroid/content/Context;)Lj6e;
 
     .line 40
     .line 41
@@ -2805,7 +2805,7 @@
     move-result-object v2
 
     .line 47
-    iget-object v3, v0, Lorg/telegram/ui/o;->h0:Lorg/telegram/ui/a;
+    iget-object v3, v0, Lorg/telegram/ui/l;->k0:Lorg/telegram/ui/a;
 
     .line 48
     .line 49
@@ -2820,7 +2820,7 @@
     neg-float v3, v3
 
     .line 54
-    iget-object v4, v0, Lorg/telegram/ui/o;->h0:Lorg/telegram/ui/a;
+    iget-object v4, v0, Lorg/telegram/ui/l;->k0:Lorg/telegram/ui/a;
 
     .line 55
     .line 56
@@ -2840,11 +2840,11 @@
     .line 62
     .line 63
     .line 64
-    iget-object v3, v0, Lorg/telegram/ui/o;->Q0:Ljib;
+    iget-object v3, v0, Lorg/telegram/ui/l;->T0:Ly5e;
 
     .line 65
     .line 66
-    invoke-virtual {v3}, Lvib;->w()Z
+    invoke-virtual {v3}, Lk6e;->w()Z
 
     .line 67
     .line 68
@@ -2859,7 +2859,7 @@
 
     .line 72
     .line 73
-    iget-object v3, v0, Lorg/telegram/ui/o;->Q0:Ljib;
+    iget-object v3, v0, Lorg/telegram/ui/l;->T0:Ly5e;
 
     .line 74
     .line 75
@@ -2871,7 +2871,7 @@
     move-result-object v5
 
     .line 79
-    invoke-virtual {v3, v5}, Lvib;->m(Landroid/content/Context;)Luib;
+    invoke-virtual {v3, v5}, Lk6e;->m(Landroid/content/Context;)Lj6e;
 
     .line 80
     .line 81
@@ -2879,7 +2879,7 @@
     move-result-object v3
 
     .line 83
-    invoke-virtual {v3, v2}, Luib;->onTouchEvent(Landroid/view/MotionEvent;)Z
+    invoke-virtual {v3, v2}, Lj6e;->onTouchEvent(Landroid/view/MotionEvent;)Z
 
     .line 84
     .line 85
@@ -2892,7 +2892,7 @@
     .line 88
     .line 89
     :cond_1
-    invoke-virtual {v1, p1}, Luib;->b(Landroid/view/MotionEvent;)Z
+    invoke-virtual {v1, p1}, Lj6e;->b(Landroid/view/MotionEvent;)Z
 
     .line 90
     .line 91
@@ -2904,7 +2904,7 @@
 
     .line 94
     .line 95
-    iget-object v1, v0, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object v1, v0, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 96
     .line 97
@@ -2923,7 +2923,7 @@
 
     .line 103
     .line 104
-    invoke-virtual {v1}, Lorg/telegram/ui/m;->e()Z
+    invoke-virtual {v1}, Lorg/telegram/ui/k;->e()Z
 
     .line 105
     .line 106
@@ -2935,7 +2935,7 @@
 
     .line 109
     .line 110
-    iget-object v1, v0, Lorg/telegram/ui/o;->e0:Ljava/util/ArrayList;
+    iget-object v1, v0, Lorg/telegram/ui/l;->h0:Ljava/util/ArrayList;
 
     .line 111
     .line 112
@@ -2986,11 +2986,11 @@
 
     .line 133
     .line 134
-    iget-object v1, v0, Lorg/telegram/ui/o;->Q0:Ljib;
+    iget-object v1, v0, Lorg/telegram/ui/l;->T0:Ly5e;
 
     .line 135
     .line 136
-    invoke-virtual {v1}, Lvib;->w()Z
+    invoke-virtual {v1}, Lk6e;->w()Z
 
     .line 137
     .line 138
@@ -3010,7 +3010,7 @@
     move-result v1
 
     .line 146
-    iget-object v3, v0, Lorg/telegram/ui/o;->h0:Lorg/telegram/ui/a;
+    iget-object v3, v0, Lorg/telegram/ui/l;->k0:Lorg/telegram/ui/a;
 
     .line 147
     .line 148
@@ -3041,7 +3041,7 @@
     move-result v1
 
     .line 161
-    iget-object v3, v0, Lorg/telegram/ui/o;->h0:Lorg/telegram/ui/a;
+    iget-object v3, v0, Lorg/telegram/ui/l;->k0:Lorg/telegram/ui/a;
 
     .line 162
     .line 163
@@ -3065,7 +3065,7 @@
     .line 171
     .line 172
     :cond_4
-    iget-object v0, v0, Lorg/telegram/ui/o;->Q0:Ljib;
+    iget-object v0, v0, Lorg/telegram/ui/l;->T0:Ly5e;
 
     .line 173
     .line 174
@@ -3077,7 +3077,7 @@
     move-result-object v1
 
     .line 178
-    invoke-virtual {v0, v1}, Lvib;->m(Landroid/content/Context;)Luib;
+    invoke-virtual {v0, v1}, Lk6e;->m(Landroid/content/Context;)Lj6e;
 
     .line 179
     .line 180
@@ -3085,7 +3085,7 @@
     move-result-object v0
 
     .line 182
-    invoke-virtual {v0, v2}, Luib;->onTouchEvent(Landroid/view/MotionEvent;)Z
+    invoke-virtual {v0, v2}, Lj6e;->onTouchEvent(Landroid/view/MotionEvent;)Z
 
     .line 183
     .line 184
@@ -3184,11 +3184,11 @@
 
     .line 28
     .line 29
-    iget-object p4, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->I:Lorg/telegram/ui/o;
+    iget-object p4, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->L:Lorg/telegram/ui/l;
 
     .line 30
     .line 31
-    iget-object v2, p4, Lorg/telegram/ui/o;->h0:Lorg/telegram/ui/a;
+    iget-object v2, p4, Lorg/telegram/ui/l;->k0:Lorg/telegram/ui/a;
 
     .line 32
     .line 33
@@ -3238,7 +3238,7 @@
 
     .line 54
     :cond_0
-    iget-object v4, p4, Lorg/telegram/ui/o;->o0:Landroid/graphics/Paint;
+    iget-object v4, p4, Lorg/telegram/ui/l;->r0:Landroid/graphics/Paint;
 
     .line 55
     .line 56
@@ -3275,7 +3275,7 @@
     int-to-float v9, p0
 
     .line 71
-    iget-object v10, p4, Lorg/telegram/ui/o;->o0:Landroid/graphics/Paint;
+    iget-object v10, p4, Lorg/telegram/ui/l;->r0:Landroid/graphics/Paint;
 
     .line 72
     .line 73
@@ -3297,7 +3297,7 @@
 
     .line 80
     .line 81
-    invoke-static {p0}, Lnl;->M(F)I
+    invoke-static {p0}, Lgm;->M(F)I
 
     .line 82
     .line 83
@@ -3331,7 +3331,7 @@
     move-result p0
 
     .line 97
-    iget-object p1, p4, Lorg/telegram/ui/o;->n0:Landroid/graphics/drawable/Drawable;
+    iget-object p1, p4, Lorg/telegram/ui/l;->q0:Landroid/graphics/drawable/Drawable;
 
     .line 98
     .line 99
@@ -3368,7 +3368,7 @@
     .line 114
     .line 115
     .line 116
-    iget-object p1, p4, Lorg/telegram/ui/o;->n0:Landroid/graphics/drawable/Drawable;
+    iget-object p1, p4, Lorg/telegram/ui/l;->q0:Landroid/graphics/drawable/Drawable;
 
     .line 117
     .line 118
@@ -3387,7 +3387,7 @@
     .line 123
     .line 124
     .line 125
-    iget-object p0, p4, Lorg/telegram/ui/o;->n0:Landroid/graphics/drawable/Drawable;
+    iget-object p0, p4, Lorg/telegram/ui/l;->q0:Landroid/graphics/drawable/Drawable;
 
     .line 126
     .line 127
@@ -3431,14 +3431,14 @@
     .line 2
     .line 3
     .line 4
-    iget-object p0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->I:Lorg/telegram/ui/o;
+    iget-object p0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->L:Lorg/telegram/ui/l;
 
     .line 5
     .line 6
     const/4 v0, 0x1
 
     .line 7
-    iput-boolean v0, p0, Lorg/telegram/ui/o;->X:Z
+    iput-boolean v0, p0, Lorg/telegram/ui/l;->a0:Z
 
     .line 8
     .line 9
@@ -3457,15 +3457,15 @@
     const/4 v0, 0x0
 
     .line 5
-    iget-object p0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->I:Lorg/telegram/ui/o;
+    iget-object p0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->L:Lorg/telegram/ui/l;
 
     .line 6
     .line 7
-    iput-boolean v0, p0, Lorg/telegram/ui/o;->X:Z
+    iput-boolean v0, p0, Lorg/telegram/ui/l;->a0:Z
 
     .line 8
     .line 9
-    iget-object v0, p0, Lkf5;->x:Lorg/telegram/messenger/video/VideoPlayerHolderBase;
+    iget-object v0, p0, Lsh5;->x:Lorg/telegram/messenger/video/VideoPlayerHolderBase;
 
     .line 10
     .line 11
@@ -3481,12 +3481,12 @@
     .line 15
     .line 16
     .line 17
-    iput-object v1, p0, Lkf5;->x:Lorg/telegram/messenger/video/VideoPlayerHolderBase;
+    iput-object v1, p0, Lsh5;->x:Lorg/telegram/messenger/video/VideoPlayerHolderBase;
 
     .line 18
     .line 19
     :cond_0
-    iput-object v1, p0, Lkf5;->y:Lkw;
+    iput-object v1, p0, Lsh5;->y:Lbx;
 
     .line 20
     .line 21
@@ -3501,15 +3501,15 @@
 
     .line 2
     .line 3
-    iget-object v1, v0, Lorg/telegram/ui/ArticleViewer$WindowView;->I:Lorg/telegram/ui/o;
+    iget-object v1, v0, Lorg/telegram/ui/ArticleViewer$WindowView;->L:Lorg/telegram/ui/l;
 
     .line 4
     .line 5
-    iget-object v7, v1, Lorg/telegram/ui/o;->y0:Landroid/graphics/Paint;
+    iget-object v7, v1, Lorg/telegram/ui/l;->B0:Landroid/graphics/Paint;
 
     .line 6
     .line 7
-    iget-object v2, v1, Lorg/telegram/ui/o;->L:Lgx;
+    iget-object v2, v1, Lorg/telegram/ui/l;->O:Lwx;
 
     .line 8
     .line 9
@@ -3543,7 +3543,7 @@
     int-to-float v6, v9
 
     .line 23
-    iget-object v15, v1, Lorg/telegram/ui/o;->m0:Landroid/graphics/Paint;
+    iget-object v15, v1, Lorg/telegram/ui/l;->p0:Landroid/graphics/Paint;
 
     .line 24
     .line 25
@@ -3565,7 +3565,7 @@
     .line 31
     .line 32
     .line 33
-    iget-object v10, v1, Lorg/telegram/ui/o;->U:Landroid/view/WindowInsets;
+    iget-object v10, v1, Lorg/telegram/ui/l;->X:Landroid/view/WindowInsets;
 
     .line 34
     .line 35
@@ -3603,7 +3603,7 @@
     move v15, v5
 
     .line 51
-    iget-boolean v0, v1, Lorg/telegram/ui/o;->V:Z
+    iget-boolean v0, v1, Lorg/telegram/ui/l;->Y:Z
 
     .line 52
     .line 53
@@ -3703,7 +3703,7 @@
     int-to-float v0, v9
 
     .line 94
-    iget-object v1, v1, Lorg/telegram/ui/o;->z0:Landroid/graphics/Paint;
+    iget-object v1, v1, Lorg/telegram/ui/l;->C0:Landroid/graphics/Paint;
 
     .line 95
     .line 96
@@ -3785,11 +3785,11 @@
     sub-int/2addr p4, p2
 
     .line 2
-    iget-object p1, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->I:Lorg/telegram/ui/o;
+    iget-object p1, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->L:Lorg/telegram/ui/l;
 
     .line 3
     .line 4
-    iget p2, p1, Lorg/telegram/ui/o;->P0:I
+    iget p2, p1, Lorg/telegram/ui/l;->S0:I
 
     .line 5
     .line 6
@@ -3804,7 +3804,7 @@
 
     .line 10
     :goto_0
-    iget-object v1, p1, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object v1, p1, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 11
     .line 12
@@ -3819,11 +3819,11 @@
 
     .line 16
     .line 17
-    iget-object v1, v1, Lorg/telegram/ui/m;->c:Lrx;
+    iget-object v1, v1, Lorg/telegram/ui/k;->c:Liy;
 
     .line 18
     .line 19
-    iget-object v1, v1, Lrx;->n:Ljava/util/HashMap;
+    iget-object v1, v1, Liy;->n:Ljava/util/HashMap;
 
     .line 20
     .line 21
@@ -3896,12 +3896,12 @@
 
     .line 53
     :cond_1
-    iput p4, p1, Lorg/telegram/ui/o;->P0:I
+    iput p4, p1, Lorg/telegram/ui/l;->S0:I
 
     .line 54
     .line 55
     :cond_2
-    iget-object p2, p1, Lorg/telegram/ui/o;->U:Landroid/view/WindowInsets;
+    iget-object p2, p1, Lorg/telegram/ui/l;->X:Landroid/view/WindowInsets;
 
     .line 56
     .line 57
@@ -3929,7 +3929,7 @@
 
     .line 68
     .line 69
-    iget p3, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->E:I
+    iget p3, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->H:I
 
     .line 70
     .line 71
@@ -3940,7 +3940,7 @@
 
     .line 73
     .line 74
-    iput v0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->F:I
+    iput v0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->I:I
 
     .line 75
     .line 76
@@ -3964,7 +3964,7 @@
 
     .line 84
     .line 85
-    iput v0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->F:I
+    iput v0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->I:I
 
     .line 86
     .line 87
@@ -3979,14 +3979,14 @@
     sub-int/2addr p5, p3
 
     .line 91
-    iget p3, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->G:I
+    iget p3, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->J:I
 
     .line 92
     .line 93
     sub-int/2addr p5, p3
 
     .line 94
-    iput p5, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->F:I
+    iput p5, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->I:I
 
     .line 95
     .line 96
@@ -4013,7 +4013,7 @@
 
     .line 104
     :goto_3
-    iget-object p2, p1, Lorg/telegram/ui/o;->h0:Lorg/telegram/ui/a;
+    iget-object p2, p1, Lorg/telegram/ui/l;->k0:Lorg/telegram/ui/a;
 
     .line 105
     .line 106
@@ -4028,7 +4028,7 @@
     add-int/2addr p3, v0
 
     .line 111
-    iget-object p4, p1, Lorg/telegram/ui/o;->h0:Lorg/telegram/ui/a;
+    iget-object p4, p1, Lorg/telegram/ui/l;->k0:Lorg/telegram/ui/a;
 
     .line 112
     .line 113
@@ -4048,7 +4048,7 @@
     .line 119
     .line 120
     .line 121
-    iget-object p2, p1, Lorg/telegram/ui/o;->Q:Landroid/widget/FrameLayout;
+    iget-object p2, p1, Lorg/telegram/ui/l;->T:Landroid/widget/FrameLayout;
 
     .line 122
     .line 123
@@ -4063,7 +4063,7 @@
     add-int/2addr p3, v0
 
     .line 128
-    iget-object p1, p1, Lorg/telegram/ui/o;->Q:Landroid/widget/FrameLayout;
+    iget-object p1, p1, Lorg/telegram/ui/l;->T:Landroid/widget/FrameLayout;
 
     .line 129
     .line 130
@@ -4106,11 +4106,11 @@
     move-result p2
 
     .line 9
-    iget-object v0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->I:Lorg/telegram/ui/o;
+    iget-object v0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->L:Lorg/telegram/ui/l;
 
     .line 10
     .line 11
-    iget-object v1, v0, Lorg/telegram/ui/o;->U:Landroid/view/WindowInsets;
+    iget-object v1, v0, Lorg/telegram/ui/l;->X:Landroid/view/WindowInsets;
 
     .line 12
     .line 13
@@ -4123,11 +4123,11 @@
     .line 16
     .line 17
     .line 18
-    iget-object v1, v0, Lorg/telegram/ui/o;->U:Landroid/view/WindowInsets;
+    iget-object v1, v0, Lorg/telegram/ui/l;->X:Landroid/view/WindowInsets;
 
     .line 19
     .line 20
-    sget-boolean v2, Lnl;->y:Z
+    sget-boolean v2, Lgm;->y:Z
 
     .line 21
     .line 22
@@ -4135,7 +4135,7 @@
 
     .line 23
     .line 24
-    sget-object v2, Lnl;->q:Landroid/graphics/Point;
+    sget-object v2, Lgm;->q:Landroid/graphics/Point;
 
     .line 25
     .line 26
@@ -4151,7 +4151,7 @@
 
     .line 31
     :cond_0
-    sget v2, Lnl;->m:I
+    sget v2, Lgm;->m:I
 
     .line 32
     .line 33
@@ -4212,11 +4212,11 @@
     move-result v2
 
     .line 59
-    iput v2, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->E:I
+    iput v2, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->H:I
 
     .line 60
     .line 61
-    iput p2, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->G:I
+    iput p2, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->J:I
 
     .line 62
     .line 63
@@ -4244,11 +4244,11 @@
     move-result v2
 
     .line 74
-    iput v2, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->E:I
+    iput v2, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->H:I
 
     .line 75
     .line 76
-    iput p2, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->G:I
+    iput p2, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->J:I
 
     .line 77
     .line 78
@@ -4256,7 +4256,7 @@
 
     .line 79
     :cond_3
-    iput p1, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->E:I
+    iput p1, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->H:I
 
     .line 80
     .line 81
@@ -4268,7 +4268,7 @@
     move-result v2
 
     .line 85
-    iput v2, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->G:I
+    iput v2, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->J:I
 
     .line 86
     .line 87
@@ -4294,7 +4294,7 @@
     .line 95
     .line 96
     :goto_1
-    iget-object p0, v0, Lorg/telegram/ui/o;->L:Lgx;
+    iget-object p0, v0, Lorg/telegram/ui/l;->O:Lwx;
 
     .line 97
     .line 98
@@ -4302,7 +4302,7 @@
 
     .line 99
     .line 100
-    sget-object p0, Lnl;->q:Landroid/graphics/Point;
+    sget-object p0, Lgm;->q:Landroid/graphics/Point;
 
     .line 101
     .line 102
@@ -4314,7 +4314,7 @@
 
     .line 105
     .line 106
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 107
     .line 108
@@ -4340,12 +4340,12 @@
 
     .line 116
     :goto_2
-    iput-boolean p0, v0, Lorg/telegram/ui/o;->p0:Z
+    iput-boolean p0, v0, Lorg/telegram/ui/l;->s0:Z
 
     .line 117
     .line 118
     :cond_6
-    iget-object p0, v0, Lorg/telegram/ui/o;->h0:Lorg/telegram/ui/a;
+    iget-object p0, v0, Lorg/telegram/ui/l;->k0:Lorg/telegram/ui/a;
 
     .line 119
     .line 120
@@ -4374,7 +4374,7 @@
     .line 131
     .line 132
     .line 133
-    iget-object p0, v0, Lorg/telegram/ui/o;->Q:Landroid/widget/FrameLayout;
+    iget-object p0, v0, Lorg/telegram/ui/l;->T:Landroid/widget/FrameLayout;
 
     .line 134
     .line 135
@@ -4467,11 +4467,11 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->I:Lorg/telegram/ui/o;
+    iget-object v0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->L:Lorg/telegram/ui/l;
 
     .line 2
     .line 3
-    iget-object v1, v0, Lorg/telegram/ui/o;->m0:Landroid/graphics/Paint;
+    iget-object v1, v0, Lorg/telegram/ui/l;->p0:Landroid/graphics/Paint;
 
     .line 4
     .line 5
@@ -4490,7 +4490,7 @@
     .line 10
     .line 11
     .line 12
-    iget-object v1, v0, Lorg/telegram/ui/o;->y0:Landroid/graphics/Paint;
+    iget-object v1, v0, Lorg/telegram/ui/l;->B0:Landroid/graphics/Paint;
 
     .line 13
     .line 14
@@ -4503,7 +4503,7 @@
 
     .line 18
     .line 19
-    iget-object v1, v0, Lorg/telegram/ui/o;->W0:Lky5;
+    iget-object v1, v0, Lorg/telegram/ui/l;->Z0:Lu06;
 
     .line 20
     .line 21
@@ -4511,7 +4511,7 @@
 
     .line 22
     .line 23
-    iget-boolean v0, v0, Lorg/telegram/ui/o;->W:Z
+    iget-boolean v0, v0, Lorg/telegram/ui/l;->Z:Z
 
     .line 24
     .line 25
@@ -4557,7 +4557,7 @@
 
     .line 43
     :goto_0
-    invoke-virtual {v1, p1}, Lky5;->b(Z)V
+    invoke-virtual {v1, p1}, Lu06;->b(Z)V
 
     .line 44
     .line 45
@@ -4579,11 +4579,11 @@
 
     .line 2
     .line 3
-    iget-object v0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->I:Lorg/telegram/ui/o;
+    iget-object v0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->L:Lorg/telegram/ui/l;
 
     .line 4
     .line 5
-    iget-object v1, v0, Lorg/telegram/ui/o;->W0:Lky5;
+    iget-object v1, v0, Lorg/telegram/ui/l;->Z0:Lu06;
 
     .line 6
     .line 7
@@ -4591,7 +4591,7 @@
 
     .line 8
     .line 9
-    iget-boolean v0, v0, Lorg/telegram/ui/o;->W:Z
+    iget-boolean v0, v0, Lorg/telegram/ui/l;->Z:Z
 
     .line 10
     .line 11
@@ -4637,7 +4637,7 @@
 
     .line 29
     :goto_0
-    invoke-virtual {v1, p1}, Lky5;->b(Z)V
+    invoke-virtual {v1, p1}, Lu06;->b(Z)V
 
     .line 30
     .line 31
@@ -4655,20 +4655,20 @@
     .locals 9
 
     .line 1
-    sget-object v0, Lorg/telegram/ui/o;->d1:Ljava/util/HashSet;
+    sget-object v0, Lorg/telegram/ui/l;->g1:Ljava/util/HashSet;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->I:Lorg/telegram/ui/o;
+    iget-object p0, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->L:Lorg/telegram/ui/l;
 
     .line 4
     .line 5
-    iget-object v0, p0, Lorg/telegram/ui/o;->L:Lgx;
+    iget-object v0, p0, Lorg/telegram/ui/l;->O:Lwx;
 
     .line 6
     .line 7
     :try_start_0
-    sget v1, Lgkb;->El:I
+    sget v1, Lw7e;->yl:I
 
     .line 8
     .line 9
@@ -4678,7 +4678,7 @@
     const/4 v3, 0x0
 
     .line 11
-    invoke-static {v2, v1, v3}, Lgkb;->x0([ZIZ)I
+    invoke-static {v2, v1, v3}, Lw7e;->v0([ZIZ)I
 
     .line 12
     .line 13
@@ -4686,7 +4686,7 @@
     move-result v1
 
     .line 15
-    iget-object v4, p0, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object v4, p0, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 16
     .line 17
@@ -4701,7 +4701,7 @@
 
     .line 21
     :goto_0
-    iget-object v6, p0, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object v6, p0, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 22
     .line 23
@@ -4720,7 +4720,7 @@
 
     .line 29
     .line 30
-    iget v7, v6, Lorg/telegram/ui/m;->E:I
+    iget v7, v6, Lorg/telegram/ui/k;->H:I
 
     .line 31
     .line 32
@@ -4728,7 +4728,7 @@
 
     .line 33
     .line 34
-    iget v8, v6, Lorg/telegram/ui/m;->x:I
+    iget v8, v6, Lorg/telegram/ui/k;->x:I
 
     .line 35
     .line 36
@@ -4736,12 +4736,12 @@
 
     .line 37
     .line 38
-    iput v1, v6, Lorg/telegram/ui/m;->x:I
+    iput v1, v6, Lorg/telegram/ui/k;->x:I
 
     .line 39
     .line 40
     :cond_0
-    iget v8, v6, Lorg/telegram/ui/m;->y:I
+    iget v8, v6, Lorg/telegram/ui/k;->y:I
 
     .line 41
     .line 42
@@ -4749,16 +4749,16 @@
 
     .line 43
     .line 44
-    iput v1, v6, Lorg/telegram/ui/m;->y:I
+    iput v1, v6, Lorg/telegram/ui/k;->y:I
 
     .line 45
     .line 46
     :cond_1
-    iput v1, v6, Lorg/telegram/ui/m;->E:I
+    iput v1, v6, Lorg/telegram/ui/k;->H:I
 
     .line 47
     .line 48
-    iget-boolean v7, v6, Lorg/telegram/ui/m;->n:Z
+    iget-boolean v7, v6, Lorg/telegram/ui/k;->n:Z
 
     .line 49
     .line 50
@@ -4766,7 +4766,7 @@
 
     .line 51
     .line 52
-    iget-object v6, v6, Lorg/telegram/ui/m;->r:Lqw;
+    iget-object v6, v6, Lorg/telegram/ui/k;->r:Lgx;
 
     .line 53
     .line 54
@@ -4774,7 +4774,7 @@
 
     .line 55
     .line 56
-    invoke-static {v1}, Lnl;->B(I)F
+    invoke-static {v1}, Lgm;->B(I)F
 
     .line 57
     .line 58
@@ -4806,7 +4806,7 @@
 
     .line 70
     :goto_1
-    invoke-virtual {v6, v7, v3}, Lqw;->b(ZZ)V
+    invoke-virtual {v6, v7, v3}, Lgx;->b(ZZ)V
 
     .line 71
     .line 72
@@ -4824,7 +4824,7 @@
 
     .line 77
     :cond_5
-    iget-object v6, p0, Lorg/telegram/ui/o;->i0:Lju;
+    iget-object v6, p0, Lorg/telegram/ui/l;->l0:Lav;
 
     .line 78
     .line 79
@@ -4844,7 +4844,7 @@
 
     .line 86
     .line 87
-    sget-boolean v7, Lgba;->r0:Z
+    sget-boolean v7, Lgca;->q0:Z
 
     .line 88
     .line 89
@@ -4852,7 +4852,7 @@
 
     .line 90
     .line 91
-    invoke-virtual {v4}, Lorg/telegram/ui/m;->getBackgroundColor()I
+    invoke-virtual {v4}, Lorg/telegram/ui/k;->getBackgroundColor()I
 
     .line 92
     .line 93
@@ -4868,16 +4868,16 @@
 
     .line 97
     :goto_2
-    invoke-virtual {v6, v4}, Lauc;->setMenuColors(I)V
+    invoke-virtual {v6, v4}, Lejf;->setMenuColors(I)V
 
     .line 98
     .line 99
     .line 100
-    iget-object v4, p0, Lorg/telegram/ui/o;->i0:Lju;
+    iget-object v4, p0, Lorg/telegram/ui/l;->l0:Lav;
 
     .line 101
     .line 102
-    iget-object v6, p0, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object v6, p0, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 103
     .line 104
@@ -4893,7 +4893,7 @@
 
     .line 109
     .line 110
-    sget-boolean v7, Lgba;->r0:Z
+    sget-boolean v7, Lgca;->q0:Z
 
     .line 111
     .line 112
@@ -4901,7 +4901,7 @@
 
     .line 113
     .line 114
-    invoke-virtual {v6}, Lorg/telegram/ui/m;->getActionBarColor()I
+    invoke-virtual {v6}, Lorg/telegram/ui/k;->getActionBarColor()I
 
     .line 115
     .line 116
@@ -4917,13 +4917,13 @@
 
     .line 120
     :goto_3
-    invoke-virtual {v4, v6, v3}, Lauc;->d(IZ)V
+    invoke-virtual {v4, v6, v3}, Lejf;->d(IZ)V
 
     .line 121
     .line 122
     .line 123
     :cond_8
-    iget-object v4, p0, Lorg/telegram/ui/o;->m0:Landroid/graphics/Paint;
+    iget-object v4, p0, Lorg/telegram/ui/l;->p0:Landroid/graphics/Paint;
 
     .line 124
     .line 125
@@ -4937,7 +4937,7 @@
     .line 129
     .line 130
     :cond_9
-    iget-boolean v1, p0, Lorg/telegram/ui/o;->A0:Z
+    iget-boolean v1, p0, Lorg/telegram/ui/l;->D0:Z
 
     .line 131
     .line 132
@@ -4945,7 +4945,7 @@
 
     .line 133
     .line 134
-    iget-object v1, p0, Lorg/telegram/ui/o;->z0:Landroid/graphics/Paint;
+    iget-object v1, p0, Lorg/telegram/ui/l;->C0:Landroid/graphics/Paint;
 
     .line 135
     .line 136
@@ -4957,11 +4957,11 @@
 
     .line 139
     .line 140
-    sget v4, Lgkb;->a7:I
+    sget v4, Lw7e;->U6:I
 
     .line 141
     .line 142
-    invoke-static {v2, v4, v5}, Lgkb;->x0([ZIZ)I
+    invoke-static {v2, v4, v5}, Lw7e;->v0([ZIZ)I
 
     .line 143
     .line 144
@@ -4973,11 +4973,11 @@
 
     .line 147
     :cond_a
-    sget v4, Lgkb;->a7:I
+    sget v4, Lw7e;->U6:I
 
     .line 148
     .line 149
-    invoke-static {v2, v4, v3}, Lgkb;->x0([ZIZ)I
+    invoke-static {v2, v4, v3}, Lw7e;->v0([ZIZ)I
 
     .line 150
     .line 151
@@ -4996,7 +4996,7 @@
 
     .line 157
     .line 158
-    iget-object v1, v0, Lgx;->e:Lru0;
+    iget-object v1, v0, Lwx;->e:Lgv0;
 
     .line 159
     .line 160
@@ -5004,7 +5004,7 @@
 
     .line 161
     .line 162
-    iget-object v1, v1, Lru0;->b:Lqu0;
+    iget-object v1, v1, Lgv0;->b:Lfv0;
 
     .line 163
     .line 164
@@ -5012,7 +5012,7 @@
 
     .line 165
     .line 166
-    invoke-virtual {v0}, Lgx;->f()Z
+    invoke-virtual {v0}, Lwx;->f()Z
 
     .line 167
     .line 168
@@ -5020,13 +5020,13 @@
     move-result v0
 
     .line 170
-    invoke-static {v1, v0}, Lnl;->o3(Landroid/view/View;Z)V
+    invoke-static {v1, v0}, Lgm;->r3(Landroid/view/View;Z)V
 
     .line 171
     .line 172
     .line 173
     :cond_c
-    iget-object v0, p0, Lorg/telegram/ui/o;->m0:Landroid/graphics/Paint;
+    iget-object v0, p0, Lorg/telegram/ui/l;->p0:Landroid/graphics/Paint;
 
     .line 174
     .line 175
@@ -5034,7 +5034,7 @@
 
     .line 176
     .line 177
-    sget-object v0, Lorg/telegram/ui/o;->s1:Landroid/graphics/Paint;
+    sget-object v0, Lorg/telegram/ui/l;->v1:Landroid/graphics/Paint;
 
     .line 178
     .line 179
@@ -5042,13 +5042,13 @@
 
     .line 180
     .line 181
-    invoke-static {p0}, Lorg/telegram/ui/o;->e0(Lkf5;)V
+    invoke-static {p0}, Lorg/telegram/ui/l;->e0(Lsh5;)V
 
     .line 182
     .line 183
     .line 184
     :cond_d
-    iget-object v0, p0, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object v0, p0, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 185
     .line 186
@@ -5060,7 +5060,7 @@
 
     .line 189
     :goto_5
-    iget-object v1, p0, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object v1, p0, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 190
     .line 191
@@ -5079,7 +5079,7 @@
 
     .line 197
     .line 198
-    iget-object v1, v1, Lorg/telegram/ui/m;->b:Lvw;
+    iget-object v1, v1, Lorg/telegram/ui/k;->b:Lmx;
 
     .line 199
     .line 200
@@ -5111,7 +5111,7 @@
     move-result-object v4
 
     .line 213
-    instance-of v5, v4, Lhw;
+    instance-of v5, v4, Lyw;
 
     .line 214
     .line 215
@@ -5122,11 +5122,11 @@
     move-object v5, v4
 
     .line 218
-    check-cast v5, Lhw;
+    check-cast v5, Lyw;
 
     .line 219
     .line 220
-    iget-object v5, v5, Lhw;->e:Lifb;
+    iget-object v5, v5, Lyw;->e:Ld3e;
 
     .line 221
     .line 222
@@ -5137,11 +5137,11 @@
     move-object v5, v4
 
     .line 225
-    check-cast v5, Lhw;
+    check-cast v5, Lyw;
 
     .line 226
     .line 227
-    iget-object v5, v5, Lhw;->e:Lifb;
+    iget-object v5, v5, Lyw;->e:Ld3e;
 
     .line 228
     .line 229
@@ -5172,7 +5172,7 @@
 
     .line 241
     :cond_10
-    iget-object p0, p0, Lorg/telegram/ui/o;->g0:Lorg/telegram/ui/ArticleViewer$WindowView;
+    iget-object p0, p0, Lorg/telegram/ui/l;->j0:Lorg/telegram/ui/ArticleViewer$WindowView;
 
     .line 242
     .line 243
@@ -5195,7 +5195,7 @@
     move-exception p0
 
     .line 250
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 251
     .line 252

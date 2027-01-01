@@ -1,57 +1,37 @@
 package p000;
 
-import android.text.SpannableString;
-import android.text.TextUtils;
-import org.telegram.tgnet.p005tl.TL_iv;
+import android.animation.ValueAnimator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final /* synthetic */ class fe9 implements Runnable {
+public final /* synthetic */ class fe9 implements ValueAnimator.AnimatorUpdateListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f18249a;
+    public final /* synthetic */ byte f18183a;
 
     /* renamed from: b */
-    public final /* synthetic */ kj9 f18250b;
+    public final /* synthetic */ te9 f18184b;
 
-    public /* synthetic */ fe9(kj9 kj9Var, byte b) {
-        this.f18249a = b;
-        this.f18250b = kj9Var;
+    public /* synthetic */ fe9(te9 te9Var, byte b) {
+        this.f18183a = b;
+        this.f18184b = te9Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        switch (this.f18249a) {
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+        byte b = this.f18183a;
+        te9 te9Var = this.f18184b;
+        switch (b) {
             case 0:
-                this.f18250b.m14179w();
+                te9Var.f72057M = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                te9Var.m27759I0();
+                te9Var.f72071T.setTranslationX(AbstractC0361gm.m8863Z1(te9Var.f72057M, te9Var.f72053K[0] - te9Var.f72055L[0], 0));
+                te9Var.f72071T.setTranslationY(AbstractC0361gm.m8863Z1(te9Var.f72057M, te9Var.f72053K[1] - te9Var.f72055L[1], 0));
+                te9Var.f72069S.invalidate();
                 break;
             default:
-                kj9 kj9Var = this.f18250b;
-                kj9Var.f36984H = null;
-                sh0 sh0Var = kj9Var.f37013y;
-                if (sh0Var != null) {
-                    TL_iv.PageBlock pageBlock = sh0Var.f66687b;
-                    if ((pageBlock instanceof TL_iv.pageBlockPreformatted) && !TextUtils.isEmpty(((TL_iv.pageBlockPreformatted) pageBlock).language)) {
-                        String obj = kj9Var.f37006f.getText().toString();
-                        if (!obj.equals(kj9Var.f36985I)) {
-                            sh0 sh0Var2 = kj9Var.f37013y;
-                            String str = ((TL_iv.pageBlockPreformatted) sh0Var2.f66687b).language;
-                            int i = kj9Var.f36986J + 1;
-                            kj9Var.f36986J = i;
-                            hm2 hm2Var = new hm2(kj9Var, i, sh0Var2, obj, (byte) 6);
-                            pk8 pk8Var = wh2.f80511a;
-                            SpannableString spannableString = new SpannableString(obj);
-                            String m21894b = pk8.m21894b(str);
-                            if (!m21894b.isEmpty() && spannableString.length() != 0) {
-                                wh2.f80511a.m21897d(spannableString.toString(), m21894b, new l62((Object) spannableString, (Object) hm2Var, (byte) 7));
-                                break;
-                            } else {
-                                AbstractC1097nl.m16739e3(new s72(hm2Var, spannableString, (byte) 19));
-                                break;
-                            }
-                        }
-                    }
-                }
+                te9Var.f72074U0 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                te9Var.m27769j0();
                 break;
         }
     }

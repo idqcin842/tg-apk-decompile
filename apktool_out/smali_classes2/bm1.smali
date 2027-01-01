@@ -1,142 +1,144 @@
-.class public final Lbm1;
+.class public final synthetic Lbm1;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Landroid/view/View$OnAttachStateChangeListener;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lam;
+.field public final synthetic b:B
+
+.field public final synthetic c:Lpr1;
+
+.field public final synthetic d:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(Lam;B)V
-    .locals 0
+.method public synthetic constructor <init>(ILpr1;Z)V
+    .locals 1
 
     .line 1
-    iput-byte p2, p0, Lbm1;->a:B
+    const/4 v0, 0x1
 
     .line 2
-    .line 3
-    iput-object p1, p0, Lbm1;->b:Lam;
+    iput-byte v0, p0, Lbm1;->a:B
 
+    .line 3
     .line 4
-    .line 5
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 5
     .line 6
     .line 7
+    iput-byte p1, p0, Lbm1;->b:B
+
     .line 8
+    .line 9
+    iput-object p2, p0, Lbm1;->c:Lpr1;
+
+    .line 10
+    .line 11
+    iput-boolean p3, p0, Lbm1;->d:Z
+
+    .line 12
+    .line 13
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lpr1;ZI)V
+    .locals 1
+
+    .line 14
+    const/4 v0, 0x0
+
+    iput-byte v0, p0, Lbm1;->a:B
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lbm1;->c:Lpr1;
+
+    iput-boolean p2, p0, Lbm1;->d:Z
+
+    iput-byte p3, p0, Lbm1;->b:B
+
     return-void
 .end method
 
 
 # virtual methods
-.method public final onViewAttachedToWindow(Landroid/view/View;)V
-    .locals 0
+.method public final run()V
+    .locals 3
 
     .line 1
-    iget-byte p1, p0, Lbm1;->a:B
+    iget-byte v0, p0, Lbm1;->a:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Lbm1;->b:Lam;
+    iget-boolean v1, p0, Lbm1;->d:Z
 
     .line 4
     .line 5
-    packed-switch p1, :pswitch_data_0
+    iget-object v2, p0, Lbm1;->c:Lpr1;
 
     .line 6
     .line 7
-    .line 8
-    invoke-virtual {p0}, Lam;->a()V
+    iget-byte p0, p0, Lbm1;->b:B
 
+    .line 8
     .line 9
+    packed-switch v0, :pswitch_data_0
+
     .line 10
     .line 11
-    return-void
-
     .line 12
-    :pswitch_0
-    invoke-virtual {p0}, Lam;->a()V
+    const/4 v0, 0x2
 
     .line 13
+    if-eq p0, v0, :cond_0
+
     .line 14
     .line 15
-    return-void
+    invoke-virtual {v2}, Lpr1;->ua()V
 
     .line 16
-    :pswitch_1
-    invoke-virtual {p0}, Lam;->a()V
-
     .line 17
     .line 18
+    invoke-virtual {v2}, Lpr1;->Tc()V
+
     .line 19
-    return-void
-
     .line 20
-    nop
-
     .line 21
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-.end method
+    :cond_0
+    invoke-static {v2}, Lq01;->b0(Lorg/telegram/ui/ActionBar/e;)Lq01;
 
-.method public final onViewDetachedFromWindow(Landroid/view/View;)V
-    .locals 0
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v0
 
-    .line 1
-    iget-byte p1, p0, Lbm1;->a:B
+    .line 25
+    invoke-static {v0, p0, v1}, Lsm2;->f(Lq01;IZ)V
 
-    .line 2
-    .line 3
-    iget-object p0, p0, Lbm1;->b:Lam;
-
-    .line 4
-    .line 5
-    packed-switch p1, :pswitch_data_0
-
-    .line 6
-    .line 7
-    .line 8
-    invoke-virtual {p0}, Lam;->b()V
-
-    .line 9
-    .line 10
-    .line 11
+    .line 26
+    .line 27
+    .line 28
     return-void
 
-    .line 12
+    .line 29
     :pswitch_0
-    invoke-virtual {p0}, Lam;->b()V
+    invoke-virtual {v2, p0, v1}, Lpr1;->zd(IZ)V
 
-    .line 13
-    .line 14
-    .line 15
+    .line 30
+    .line 31
+    .line 32
     return-void
 
-    .line 16
-    :pswitch_1
-    invoke-virtual {p0}, Lam;->b()V
-
-    .line 17
-    .line 18
-    .line 19
-    return-void
-
-    .line 20
-    nop
-
-    .line 21
+    .line 33
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

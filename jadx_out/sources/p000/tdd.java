@@ -1,36 +1,34 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public abstract class tdd {
+public final class tdd extends TLMethod {
+    public String api_hash;
+    public int api_id;
+    public String phone_number;
+    public cmb settings;
 
-    /* renamed from: a */
-    public static final lj0 f70059a = new lj0("audio_recorder_v2_enabled", false);
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return kuc.m14877a(inputSerializedData, i, z);
+    }
 
-    /* renamed from: b */
-    public static final rz3 f70060b = new rz3("audio_recorder_noise_suppression", d40.f11131a);
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "auth.sendCode";
+    }
 
-    /* renamed from: c */
-    public static final rz3 f70061c = new rz3("round_video_output_resolution", gm9.P480);
-
-    /* renamed from: d */
-    public static final rz3 f70062d = new rz3("round_video_camera_resolution", cm9.f9075a);
-
-    /* renamed from: e */
-    public static final rz3 f70063e = new rz3("round_video_frame_rate", dm9.FPS_30);
-
-    /* renamed from: f */
-    public static final tn5 f70064f = new tn5();
-
-    /* renamed from: g */
-    public static final lj0 f70065g = new lj0("round_video_composition", true);
-
-    /* renamed from: h */
-    public static final rz3 f70066h = new rz3("round_video_last_camera", bm9.f6171a);
-
-    /* renamed from: i */
-    public static final rz3 f70067i = new rz3("header_done_button_style", vha.f76029a);
-
-    /* renamed from: j */
-    public static final rz3 f70068j = new rz3("header_done_button_shape", uha.f73120b);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1502141361);
+        outputSerializedData.writeString(this.phone_number);
+        outputSerializedData.writeInt32(this.api_id);
+        outputSerializedData.writeString(this.api_hash);
+        this.settings.serializeToStream(outputSerializedData);
+    }
 }

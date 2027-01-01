@@ -1,86 +1,72 @@
 package p000;
 
-import android.graphics.Rect;
-import android.os.Bundle;
-import android.view.View;
-import android.view.accessibility.AccessibilityEvent;
-import android.view.accessibility.AccessibilityNodeInfo;
-import android.widget.ScrollView;
-import androidx.core.widget.NestedScrollView;
+import java.util.Collection;
+import java.util.Iterator;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class rg7 extends C1414p4 {
-    @Override // p000.C1414p4
+public final class rg7 extends AbstractC1408p3 {
+
+    /* renamed from: e */
+    public final AbstractC1408p3 f66353e;
+
+    /* renamed from: f */
+    public final o73 f66354f;
+
+    public rg7(AbstractC1408p3 abstractC1408p3, o73 o73Var) {
+        abstractC1408p3.getClass();
+        this.f66353e = abstractC1408p3;
+        this.f66354f = o73Var;
+    }
+
+    @Override // p000.AbstractC1408p3
     /* renamed from: b */
-    public final void mo13741b(View view, AccessibilityEvent accessibilityEvent) {
-        super.mo13741b(view, accessibilityEvent);
-        NestedScrollView nestedScrollView = (NestedScrollView) view;
-        accessibilityEvent.setClassName(ScrollView.class.getName());
-        accessibilityEvent.setScrollable(nestedScrollView.getScrollRange() > 0);
-        accessibilityEvent.setScrollX(nestedScrollView.getScrollX());
-        accessibilityEvent.setScrollY(nestedScrollView.getScrollY());
-        accessibilityEvent.setMaxScrollX(nestedScrollView.getScrollX());
-        accessibilityEvent.setMaxScrollY(nestedScrollView.getScrollRange());
+    public final void mo22303b() {
+        this.f66353e.mo22303b();
     }
 
-    @Override // p000.C1414p4
-    /* renamed from: c */
-    public final void mo13742c(View view, C1564t4 c1564t4) {
-        int scrollRange;
-        AccessibilityNodeInfo accessibilityNodeInfo = c1564t4.f69308a;
-        this.f56079a.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo);
-        NestedScrollView nestedScrollView = (NestedScrollView) view;
-        c1564t4.m25495i("android.widget.ScrollView");
-        if (!nestedScrollView.isEnabled() || (scrollRange = nestedScrollView.getScrollRange()) <= 0) {
-            return;
-        }
-        accessibilityNodeInfo.setScrollable(true);
-        if (nestedScrollView.getScrollY() > 0) {
-            c1564t4.m25489b(C1451q4.f58887g);
-            c1564t4.m25489b(C1451q4.f58888h);
-        }
-        if (nestedScrollView.getScrollY() < scrollRange) {
-            c1564t4.m25489b(C1451q4.f58886f);
-            c1564t4.m25489b(C1451q4.f58889i);
-        }
-    }
-
-    /* JADX WARN: Code restructure failed: missing block: B:19:0x003e, code lost:
-    
-        if (r5 != 16908346) goto L29;
-     */
-    @Override // p000.C1414p4
+    @Override // p000.AbstractC1408p3
     /* renamed from: d */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final boolean mo13743d(View view, int i, Bundle bundle) {
-        if (super.mo13743d(view, i, bundle)) {
-            return true;
-        }
-        NestedScrollView nestedScrollView = (NestedScrollView) view;
-        if (nestedScrollView.isEnabled()) {
-            int height = nestedScrollView.getHeight();
-            Rect rect = new Rect();
-            if (nestedScrollView.getMatrix().isIdentity() && nestedScrollView.getGlobalVisibleRect(rect)) {
-                height = rect.height();
-            }
-            if (i != 4096) {
-                if (i == 8192 || i == 16908344) {
-                    int max = Math.max(nestedScrollView.getScrollY() - ((height - nestedScrollView.getPaddingBottom()) - nestedScrollView.getPaddingTop()), 0);
-                    if (max != nestedScrollView.getScrollY()) {
-                        nestedScrollView.m1457z(0 - nestedScrollView.getScrollX(), max - nestedScrollView.getScrollY(), true);
-                        return true;
-                    }
-                }
-            }
-            int min = Math.min(nestedScrollView.getScrollY() + ((height - nestedScrollView.getPaddingBottom()) - nestedScrollView.getPaddingTop()), nestedScrollView.getScrollRange());
-            if (min != nestedScrollView.getScrollY()) {
-                nestedScrollView.m1457z(0 - nestedScrollView.getScrollX(), min - nestedScrollView.getScrollY(), true);
-                return true;
-            }
-        }
-        return false;
+    public final Map mo22304d() {
+        return new zi6(this.f66353e.mo12199a(), new rh6(this, (byte) 15));
+    }
+
+    @Override // p000.AbstractC1408p3
+    /* renamed from: e */
+    public final Collection mo15751e() {
+        return new C1116o3(this, (byte) 0);
+    }
+
+    @Override // p000.AbstractC1408p3
+    /* renamed from: f */
+    public final Set mo22305f() {
+        return this.f66353e.mo15755j();
+    }
+
+    @Override // p000.AbstractC1408p3
+    /* renamed from: h */
+    public final Iterator mo15753h() {
+        return new qt5(this.f66353e.mo15752g().iterator(), new wi6(this.f66354f));
+    }
+
+    @Override // p000.AbstractC1408p3
+    /* renamed from: i */
+    public final Collection mo15754i(Object obj) {
+        return odh.m18591b((List) this.f66353e.mo15754i(obj), new ui6(this.f66354f, obj));
+    }
+
+    @Override // p000.AbstractC1408p3
+    /* renamed from: k */
+    public final boolean mo15756k(Object obj, Object obj2) {
+        return mo15754i(obj).remove(obj2);
+    }
+
+    @Override // p000.AbstractC1408p3
+    /* renamed from: l */
+    public final int mo15757l() {
+        return this.f66353e.mo15757l();
     }
 }

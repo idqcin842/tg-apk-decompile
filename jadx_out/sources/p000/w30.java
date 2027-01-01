@@ -1,59 +1,59 @@
 package p000;
 
-import java.util.concurrent.ExecutorService;
-import java.util.concurrent.ThreadFactory;
-import org.telegram.p006ui.Dictation.DictationLid;
-import org.telegram.p006ui.Wallet.WalletEngine2;
-import org.telegram.utils.twidget.WidgetEngineService;
+import android.animation.AnimatorSet;
+import android.app.Activity;
+import android.os.SystemClock;
+import android.view.MotionEvent;
+import android.widget.FrameLayout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class w30 implements ThreadFactory {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class w30 extends FrameLayout {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f79261a;
+    public final mc0[] f80566a;
 
-    public /* synthetic */ w30(byte b) {
-        this.f79261a = b;
+    /* renamed from: b */
+    public boolean f80567b;
+
+    /* renamed from: c */
+    public AnimatorSet f80568c;
+
+    /* renamed from: d */
+    public long f80569d;
+
+    /* renamed from: e */
+    public final /* synthetic */ g40 f80570e;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public w30(g40 g40Var, Activity activity) {
+        super(activity);
+        this.f80570e = g40Var;
+        this.f80566a = new mc0[2];
+        for (int i = 0; i < 2; i++) {
+            this.f80566a[i] = new mc0(activity);
+            this.f80566a[i].getImageReceiver().f51799k1 = new C0983ki(this, i, (byte) 1);
+            this.f80566a[i].setRoundRadius(AbstractC0361gm.m8796M(4.0f));
+            if (i == 1) {
+                this.f80566a[i].setVisibility(8);
+            }
+            addView(this.f80566a[i], zch.m33987c(-1.0f, -1));
+        }
     }
 
-    @Override // java.util.concurrent.ThreadFactory
-    public final Thread newThread(Runnable runnable) {
-        switch (this.f79261a) {
-            case 0:
-                return new Thread(runnable, "AudioRecorderFiles");
-            case 1:
-                return new Thread(runnable, "AudioRecorderOutput");
-            case 2:
-                ExecutorService executorService = DictationLid.f52560a;
-                return new Thread(runnable, "DictationLid");
-            case 3:
-                return new Thread(runnable, "GramWalletStorage");
-            case 4:
-                Thread thread = new Thread(runnable, "PrismaHighlight");
-                thread.setDaemon(true);
-                return thread;
-            case 5:
-                return new Thread(runnable, "Lottie-" + hz8.f28453Q0.getAndIncrement());
-            case 6:
-                return new Thread(runnable, "LottieLow-" + hz8.f28454R0.getAndIncrement());
-            case 7:
-                return new Thread(runnable, "RoundVideoFiles");
-            case 8:
-                return new Thread(runnable, "RoundVideoOutput");
-            case 9:
-                return new Thread(runnable, "ExoPlayer:AudioTrackReleaseThread");
-            case 10:
-                return WalletEngine2.lambda$new$0(runnable);
-            case 11:
-                String str = WidgetEngineService.f54872b;
-                Thread thread2 = new Thread(runnable, "widget-engine-destroy");
-                thread2.setDaemon(true);
-                return thread2;
-            default:
-                Thread thread3 = new Thread(runnable, "widget-sandbox-io");
-                thread3.setDaemon(true);
-                return thread3;
+    @Override // android.view.View
+    public final boolean onTouchEvent(MotionEvent motionEvent) {
+        int action = motionEvent.getAction();
+        g40 g40Var = this.f80570e;
+        if (action == 0) {
+            if (this.f80566a[this.f80567b ? 1 : 0].getImageReceiver().m18874A()) {
+                g40Var.m7680M0(true, true);
+                this.f80569d = SystemClock.elapsedRealtime();
+                return true;
+            }
+        } else if (action != 2 && SystemClock.elapsedRealtime() - this.f80569d >= 400) {
+            g40Var.m7680M0(false, true);
         }
+        return true;
     }
 }

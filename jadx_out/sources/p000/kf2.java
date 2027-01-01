@@ -1,50 +1,50 @@
 package p000;
 
-import android.animation.ValueAnimator;
-import android.view.View;
+import android.os.Parcel;
+import android.os.RemoteException;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class kf2 implements ValueAnimator.AnimatorUpdateListener {
+public final class kf2 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f36684a;
+    public final ulh f37312a;
 
-    /* renamed from: b */
-    public final /* synthetic */ Object f36685b;
-
-    /* renamed from: c */
-    public final /* synthetic */ Object f36686c;
-
-    public /* synthetic */ kf2(Object obj, Object obj2, byte b) {
-        this.f36684a = b;
-        this.f36686c = obj;
-        this.f36685b = obj2;
+    public kf2(ulh ulhVar) {
+        chh.m3697h(ulhVar);
+        this.f37312a = ulhVar;
     }
 
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        byte b = this.f36684a;
-        Object obj = this.f36685b;
-        Object obj2 = this.f36686c;
-        switch (b) {
-            case 0:
-                float floatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                of2 of2Var = (of2) obj2;
-                mf2 mf2Var = (mf2) obj;
-                of2.m17453b(floatValue, mf2Var);
-                of2Var.m17454a(floatValue, mf2Var, false);
-                of2Var.invalidateSelf();
-                break;
-            case 1:
-                e0b e0bVar = (e0b) obj2;
-                e0bVar.f14141b = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                e0bVar.invalidate();
-                ((ls9) obj).invalidate();
-                break;
-            default:
-                ((zec) obj2).mo4256F((View) obj, ((Float) valueAnimator.getAnimatedValue()).floatValue());
-                break;
+    public final boolean equals(Object obj) {
+        if (!(obj instanceof kf2)) {
+            return false;
+        }
+        try {
+            ulh ulhVar = this.f37312a;
+            ulh ulhVar2 = ((kf2) obj).f37312a;
+            ech echVar = (ech) ulhVar;
+            Parcel m30272R = echVar.m30272R();
+            x6g.m31631c(m30272R, ulhVar2);
+            Parcel m30271Q = echVar.m30271Q(m30272R, 17);
+            boolean z = m30271Q.readInt() != 0;
+            m30271Q.recycle();
+            return z;
+        } catch (RemoteException e) {
+            omf.m18728k(e);
+            return false;
+        }
+    }
+
+    public final int hashCode() {
+        try {
+            ech echVar = (ech) this.f37312a;
+            Parcel m30271Q = echVar.m30271Q(echVar.m30272R(), 18);
+            int readInt = m30271Q.readInt();
+            m30271Q.recycle();
+            return readInt;
+        } catch (RemoteException e) {
+            omf.m18728k(e);
+            return 0;
         }
     }
 }

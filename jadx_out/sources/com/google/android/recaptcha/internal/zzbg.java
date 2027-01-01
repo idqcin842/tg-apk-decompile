@@ -4,7 +4,7 @@ import org.telegram.tgnet.TLObject;
 import p000.ju2;
 import p000.ku2;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 final class zzbg extends ku2 {
     /* synthetic */ Object zza;
@@ -18,7 +18,7 @@ final class zzbg extends ku2 {
         this.zzb = zzboVar;
     }
 
-    @Override // p000.cd0
+    @Override // p000.xd0
     public final Object invokeSuspend(Object obj) {
         Object zzm;
         this.zza = obj;

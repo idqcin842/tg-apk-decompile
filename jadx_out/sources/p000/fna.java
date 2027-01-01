@@ -1,31 +1,36 @@
 package p000;
 
-import android.os.Build;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class fna implements su4, tu4 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class fna implements ju2, gv2 {
 
     /* renamed from: a */
-    public final /* synthetic */ nna f19204a;
+    public final ju2 f18872a;
 
-    @Override // p000.tu4
-    /* renamed from: c */
-    public final int mo5930c() {
-        return this.f19204a.m16893T0();
+    /* renamed from: b */
+    public final wu2 f18873b;
+
+    public fna(ju2 ju2Var, wu2 wu2Var) {
+        this.f18872a = ju2Var;
+        this.f18873b = wu2Var;
     }
 
-    @Override // p000.su4
-    /* renamed from: k */
-    public final void mo2584k(int i) {
-        nna nnaVar = this.f19204a;
-        gm3 gm3Var = nnaVar.f46379i2;
-        if (Build.VERSION.SDK_INT < 31 || gm3Var == null) {
-            return;
+    @Override // p000.gv2
+    public final gv2 getCallerFrame() {
+        ju2 ju2Var = this.f18872a;
+        if (ju2Var instanceof gv2) {
+            return (gv2) ju2Var;
         }
-        if (lod.m15046a(i, 4)) {
-            gm3Var.m9693h(nnaVar.f40334V0.m29809e());
-        }
-        gm3Var.m9690e(nnaVar.f46384n2, nnaVar.f40346b.getWidth(), nnaVar.f40346b.getHeight());
+        return null;
+    }
+
+    @Override // p000.ju2
+    public final wu2 getContext() {
+        return this.f18873b;
+    }
+
+    @Override // p000.ju2
+    public final void resumeWith(Object obj) {
+        this.f18872a.resumeWith(obj);
     }
 }

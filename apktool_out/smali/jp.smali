@@ -1,17 +1,41 @@
 .class public abstract Ljp;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+
+# static fields
+.field public static final c:Ljava/util/HashSet;
 
 
 # instance fields
-.field public a:Ljava/lang/Object;
+.field public final a:Ljava/lang/String;
 
-.field public b:Ljava/lang/Object;
+.field public final b:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>()V
+.method static constructor <clinit>()V
     .locals 1
+
+    .line 1
+    new-instance v0, Ljava/util/HashSet;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/util/HashSet;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Ljp;->c:Ljava/util/HashSet;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -19,491 +43,152 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Landroid/util/SparseIntArray;
+    iput-object p1, p0, Ljp;->a:Ljava/lang/String;
 
     .line 5
     .line 6
-    invoke-direct {v0}, Landroid/util/SparseIntArray;-><init>()V
+    iput-object p2, p0, Ljp;->b:Ljava/lang/String;
 
     .line 7
     .line 8
+    sget-object p1, Ljp;->c:Ljava/util/HashSet;
+
     .line 9
-    iput-object v0, p0, Ljp;->a:Ljava/lang/Object;
-
     .line 10
-    .line 11
-    new-instance v0, Landroid/util/SparseIntArray;
+    invoke-virtual {p1, p0}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
+    .line 11
     .line 12
     .line 13
-    invoke-direct {v0}, Landroid/util/SparseIntArray;-><init>()V
-
-    .line 14
-    .line 15
-    .line 16
-    iput-object v0, p0, Ljp;->b:Ljava/lang/Object;
-
-    .line 17
-    .line 18
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/content/Context;)V
-    .locals 0
-
-    .line 19
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 20
-    iput-object p1, p0, Ljp;->a:Ljava/lang/Object;
-
-    return-void
-.end method
-
-.method public constructor <init>(Lmp;)V
-    .locals 0
-
-    .line 21
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Ljp;->b:Ljava/lang/Object;
-
     return-void
 .end method
 
 
 # virtual methods
-.method public final c()V
-    .locals 2
+.method public a()Z
+    .locals 1
 
     .line 1
-    iget-object v0, p0, Ljp;->a:Ljava/lang/Object;
+    sget p0, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 2
     .line 3
-    check-cast v0, Lhk;
+    const/16 v0, 0x21
 
     .line 4
     .line 5
-    if-eqz v0, :cond_0
+    if-lt p0, v0, :cond_0
 
     .line 6
     .line 7
-    :try_start_0
-    iget-object v1, p0, Ljp;->b:Ljava/lang/Object;
+    const/4 p0, 0x1
 
     .line 8
-    .line 9
-    check-cast v1, Lmp;
-
-    .line 10
-    .line 11
-    iget-object v1, v1, Lmp;->e:Landroid/content/Context;
-
-    .line 12
-    .line 13
-    invoke-virtual {v1, v0}, Landroid/content/Context;->unregisterReceiver(Landroid/content/BroadcastReceiver;)V
-    :try_end_0
-    .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 14
-    .line 15
-    .line 16
-    :catch_0
-    const/4 v0, 0x0
-
-    .line 17
-    iput-object v0, p0, Ljp;->a:Ljava/lang/Object;
-
-    .line 18
-    .line 19
-    :cond_0
-    return-void
-.end method
-
-.method public abstract d()Landroid/content/IntentFilter;
-.end method
-
-.method public abstract e()I
-.end method
-
-.method public final f(Landroid/view/MenuItem;)Landroid/view/MenuItem;
-    .locals 2
-
-    .line 1
-    instance-of v0, p1, Ldcb;
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_2
-
-    .line 4
-    .line 5
-    check-cast p1, Ldcb;
-
-    .line 6
-    .line 7
-    iget-object v0, p0, Ljp;->b:Ljava/lang/Object;
-
-    .line 8
-    .line 9
-    check-cast v0, Lfia;
-
-    .line 10
-    .line 11
-    if-nez v0, :cond_0
-
-    .line 12
-    .line 13
-    new-instance v0, Lfia;
-
-    .line 14
-    .line 15
-    const/4 v1, 0x0
-
-    .line 16
-    invoke-direct {v0, v1}, Lfia;-><init>(I)V
-
-    .line 17
-    .line 18
-    .line 19
-    iput-object v0, p0, Ljp;->b:Ljava/lang/Object;
-
-    .line 20
-    .line 21
-    :cond_0
-    invoke-virtual {v0, p1}, Lfia;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object v0
-
-    .line 25
-    check-cast v0, Landroid/view/MenuItem;
-
-    .line 26
-    .line 27
-    if-nez v0, :cond_1
-
-    .line 28
-    .line 29
-    new-instance v0, Loy6;
-
-    .line 30
-    .line 31
-    iget-object v1, p0, Ljp;->a:Ljava/lang/Object;
-
-    .line 32
-    .line 33
-    check-cast v1, Landroid/content/Context;
-
-    .line 34
-    .line 35
-    invoke-direct {v0, v1, p1}, Loy6;-><init>(Landroid/content/Context;Ldcb;)V
-
-    .line 36
-    .line 37
-    .line 38
-    iget-object p0, p0, Ljp;->b:Ljava/lang/Object;
-
-    .line 39
-    .line 40
-    check-cast p0, Lfia;
-
-    .line 41
-    .line 42
-    invoke-virtual {p0, p1, v0}, Lfia;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 43
-    .line 44
-    .line 45
-    :cond_1
-    return-object v0
-
-    .line 46
-    :cond_2
-    return-object p1
-.end method
-
-.method public final g(II)I
-    .locals 6
-
-    .line 1
-    invoke-virtual {p0, p1}, Ljp;->i(I)I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    const/4 v1, 0x0
-
-    .line 6
-    move v2, v1
-
-    .line 7
-    move v3, v2
-
-    .line 8
-    move v4, v3
+    return p0
 
     .line 9
-    :goto_0
-    if-ge v2, p1, :cond_2
+    :cond_0
+    const/4 p0, 0x0
 
     .line 10
-    .line 11
-    invoke-virtual {p0, v2}, Ljp;->i(I)I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result v5
-
-    .line 15
-    add-int/2addr v3, v5
-
-    .line 16
-    if-ne v3, p2, :cond_0
-
-    .line 17
-    .line 18
-    add-int/lit8 v4, v4, 0x1
-
-    .line 19
-    .line 20
-    move v3, v1
-
-    .line 21
-    goto :goto_1
-
-    .line 22
-    :cond_0
-    if-le v3, p2, :cond_1
-
-    .line 23
-    .line 24
-    add-int/lit8 v4, v4, 0x1
-
-    .line 25
-    .line 26
-    move v3, v5
-
-    .line 27
-    :cond_1
-    :goto_1
-    add-int/lit8 v2, v2, 0x1
-
-    .line 28
-    .line 29
-    goto :goto_0
-
-    .line 30
-    :cond_2
-    add-int/2addr v3, v0
-
-    .line 31
-    if-le v3, p2, :cond_3
-
-    .line 32
-    .line 33
-    add-int/lit8 v4, v4, 0x1
-
-    .line 34
-    .line 35
-    :cond_3
-    return v4
+    return p0
 .end method
 
-.method public h(II)I
-    .locals 5
-
-    .line 1
-    invoke-virtual {p0, p1}, Ljp;->i(I)I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    const/4 v1, 0x0
-
-    .line 6
-    if-eq v0, p2, :cond_3
-
-    .line 7
-    .line 8
-    move v2, v1
-
-    .line 9
-    move v3, v2
-
-    .line 10
-    :goto_0
-    if-ge v2, p1, :cond_2
-
-    .line 11
-    .line 12
-    invoke-virtual {p0, v2}, Ljp;->i(I)I
-
-    .line 13
-    .line 14
-    .line 15
-    move-result v4
-
-    .line 16
-    add-int/2addr v3, v4
-
-    .line 17
-    if-ne v3, p2, :cond_0
-
-    .line 18
-    .line 19
-    move v3, v1
-
-    .line 20
-    goto :goto_1
-
-    .line 21
-    :cond_0
-    if-le v3, p2, :cond_1
-
-    .line 22
-    .line 23
-    move v3, v4
-
-    .line 24
-    :cond_1
-    :goto_1
-    add-int/lit8 v2, v2, 0x1
-
-    .line 25
-    .line 26
-    goto :goto_0
-
-    .line 27
-    :cond_2
-    add-int/2addr v0, v3
-
-    .line 28
-    if-gt v0, p2, :cond_3
-
-    .line 29
-    .line 30
-    return v3
-
-    .line 31
-    :cond_3
-    return v1
-.end method
-
-.method public abstract i(I)I
-.end method
-
-.method public final j()V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ljp;->a:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    check-cast p0, Landroid/util/SparseIntArray;
-
-    .line 4
-    .line 5
-    invoke-virtual {p0}, Landroid/util/SparseIntArray;->clear()V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
-
-.method public abstract k()V
-.end method
-
-.method public final l()V
+.method public b()Z
     .locals 3
 
     .line 1
-    invoke-virtual {p0}, Ljp;->c()V
+    sget-object v0, Lhp;->a:Ljava/util/HashSet;
 
     .line 2
     .line 3
-    .line 4
-    invoke-virtual {p0}, Ljp;->d()Landroid/content/IntentFilter;
+    iget-object p0, p0, Ljp;->b:Ljava/lang/String;
 
+    .line 4
     .line 5
+    invoke-virtual {v0, p0}, Ljava/util/HashSet;->contains(Ljava/lang/Object;)Z
+
     .line 6
     .line 7
-    move-result-object v0
-
     .line 8
-    invoke-virtual {v0}, Landroid/content/IntentFilter;->countActions()I
-
-    .line 9
-    .line 10
-    .line 11
     move-result v1
 
+    .line 9
+    if-nez v1, :cond_2
+
+    .line 10
+    .line 11
+    sget-object v1, Landroid/os/Build;->TYPE:Ljava/lang/String;
+
     .line 12
-    if-nez v1, :cond_0
-
     .line 13
-    .line 14
-    return-void
+    const-string v2, "eng"
 
+    .line 14
     .line 15
-    :cond_0
-    iget-object v1, p0, Ljp;->a:Ljava/lang/Object;
+    invoke-virtual {v2, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     .line 16
     .line 17
-    check-cast v1, Lhk;
-
     .line 18
+    move-result v2
+
     .line 19
-    if-nez v1, :cond_1
+    if-nez v2, :cond_0
 
     .line 20
     .line 21
-    new-instance v1, Lhk;
+    const-string v2, "userdebug"
 
     .line 22
     .line 23
-    const/4 v2, 0x1
+    invoke-virtual {v2, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     .line 24
-    invoke-direct {v1, p0, v2}, Lhk;-><init>(Ljava/lang/Object;B)V
-
     .line 25
     .line 26
+    move-result v1
+
     .line 27
-    iput-object v1, p0, Ljp;->a:Ljava/lang/Object;
+    if-eqz v1, :cond_1
 
     .line 28
     .line 29
-    :cond_1
-    iget-object p0, p0, Ljp;->b:Ljava/lang/Object;
+    :cond_0
+    const-string v1, ":dev"
 
     .line 30
     .line 31
-    check-cast p0, Lmp;
+    invoke-virtual {p0, v1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
     .line 32
     .line 33
-    iget-object p0, p0, Lmp;->e:Landroid/content/Context;
-
     .line 34
+    move-result-object p0
+
     .line 35
-    invoke-virtual {p0, v1, v0}, Landroid/content/Context;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)Landroid/content/Intent;
+    invoke-interface {v0, p0}, Ljava/util/Collection;->contains(Ljava/lang/Object;)Z
 
     .line 36
     .line 37
     .line 38
-    return-void
+    move-result p0
+
+    .line 39
+    if-nez p0, :cond_2
+
+    .line 40
+    .line 41
+    :cond_1
+    const/4 p0, 0x0
+
+    .line 42
+    return p0
+
+    .line 43
+    :cond_2
+    const/4 p0, 0x1
+
+    .line 44
+    return p0
 .end method

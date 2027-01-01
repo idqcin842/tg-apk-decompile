@@ -1,114 +1,75 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.text.Layout;
-import android.text.StaticLayout;
-import android.text.TextPaint;
-import android.view.View;
+import android.os.Bundle;
+import androidx.core.graphics.drawable.IconCompat;
+import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class q68 extends View {
-
-    /* renamed from: E */
-    public boolean f59063E;
-
-    /* renamed from: F */
-    public long f59064F;
-
-    /* renamed from: G */
-    public float f59065G;
-
-    /* renamed from: H */
-    public float f59066H;
-
-    /* renamed from: I */
-    public float f59067I;
-
-    /* renamed from: J */
-    public my7 f59068J;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class q68 {
 
     /* renamed from: a */
-    public TextPaint f59069a;
+    public CharSequence f62044a;
 
     /* renamed from: b */
-    public TextPaint f59070b;
+    public IconCompat f62045b;
 
     /* renamed from: c */
-    public StaticLayout f59071c;
+    public String f62046c;
 
     /* renamed from: d */
-    public float f59072d;
+    public String f62047d;
 
     /* renamed from: e */
-    public float f59073e;
+    public boolean f62048e;
 
     /* renamed from: f */
-    public StaticLayout f59074f;
+    public boolean f62049f;
 
-    /* renamed from: h */
-    public float f59075h;
+    /* renamed from: a */
+    public static q68 m24453a(Bundle bundle) {
+        Bundle bundle2 = bundle.getBundle("icon");
+        CharSequence charSequence = bundle.getCharSequence("name");
+        IconCompat m1161a = bundle2 != null ? IconCompat.m1161a(bundle2) : null;
+        String string = bundle.getString("uri");
+        String string2 = bundle.getString("key");
+        boolean z = bundle.getBoolean("isBot");
+        boolean z2 = bundle.getBoolean("isImportant");
+        q68 q68Var = new q68();
+        q68Var.f62044a = charSequence;
+        q68Var.f62045b = m1161a;
+        q68Var.f62046c = string;
+        q68Var.f62047d = string2;
+        q68Var.f62048e = z;
+        q68Var.f62049f = z2;
+        return q68Var;
+    }
 
-    /* renamed from: n */
-    public float f59076n;
+    /* renamed from: b */
+    public final Bundle m24454b() {
+        Bundle bundle = new Bundle();
+        bundle.putCharSequence("name", this.f62044a);
+        IconCompat iconCompat = this.f62045b;
+        bundle.putBundle("icon", iconCompat != null ? iconCompat.m1172l() : null);
+        bundle.putString("uri", this.f62046c);
+        bundle.putString("key", this.f62047d);
+        bundle.putBoolean("isBot", this.f62048e);
+        bundle.putBoolean("isImportant", this.f62049f);
+        return bundle;
+    }
 
-    /* renamed from: r */
-    public boolean f59077r;
-
-    /* renamed from: s */
-    public C1545sm f59078s;
-
-    /* renamed from: w */
-    public boolean f59079w;
-
-    /* renamed from: x */
-    public s68 f59080x;
-
-    /* renamed from: y */
-    public o6b f59081y;
-
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        float m24799d = this.f59078s.m24799d(this.f59077r);
-        if (m24799d <= 0.0f || this.f59071c == null || this.f59074f == null) {
-            return;
+    public final boolean equals(Object obj) {
+        if (obj == null || !(obj instanceof q68)) {
+            return false;
         }
-        canvas.saveLayerAlpha(0.0f, 0.0f, getWidth(), getHeight(), (int) (m24799d * 255.0f), 31);
-        canvas.save();
-        canvas.translate(((getWidth() - this.f59072d) / 2.0f) - this.f59073e, getHeight() * 0.22f);
-        this.f59071c.draw(canvas);
-        canvas.restore();
-        canvas.save();
-        canvas.translate(((getWidth() - this.f59075h) / 2.0f) - this.f59076n, (getHeight() * 0.22f) + AbstractC1097nl.m16645M(60.0f));
-        this.f59074f.draw(canvas);
-        canvas.restore();
-        canvas.restore();
+        q68 q68Var = (q68) obj;
+        String str = this.f62047d;
+        String str2 = q68Var.f62047d;
+        return (str == null && str2 == null) ? Objects.equals(Objects.toString(this.f62044a), Objects.toString(q68Var.f62044a)) && Objects.equals(this.f62046c, q68Var.f62046c) && Boolean.valueOf(this.f62048e).equals(Boolean.valueOf(q68Var.f62048e)) && Boolean.valueOf(this.f62049f).equals(Boolean.valueOf(q68Var.f62049f)) : Objects.equals(str, str2);
     }
 
-    @Override // android.view.View
-    public final void onMeasure(int i, int i2) {
-        setMeasuredDimension(View.MeasureSpec.getSize(i), View.MeasureSpec.getSize(i2));
-        TextPaint textPaint = this.f59069a;
-        textPaint.setColor(-1);
-        textPaint.setShadowLayer(AbstractC1097nl.m16645M(8.0f), 0.0f, 0.0f, 805306368);
-        textPaint.setTextSize(AbstractC1097nl.m16645M(34.0f));
-        TextPaint textPaint2 = this.f59070b;
-        textPaint2.setColor(-1);
-        textPaint2.setShadowLayer(AbstractC1097nl.m16645M(12.0f), 0.0f, 0.0f, 805306368);
-        textPaint2.setTextSize(AbstractC1097nl.m16645M(58.0f));
-        if (this.f59071c == null) {
-            StaticLayout staticLayout = new StaticLayout(s76.m24195M0(2131751084, null), textPaint, getMeasuredWidth(), Layout.Alignment.ALIGN_NORMAL, 1.0f, 0.0f, false);
-            this.f59071c = staticLayout;
-            this.f59072d = staticLayout.getLineCount() > 0 ? this.f59071c.getLineWidth(0) : 0.0f;
-            this.f59073e = this.f59071c.getLineCount() > 0 ? this.f59071c.getLineLeft(0) : 0.0f;
-        }
-    }
-
-    public void setAllowTouch(boolean z) {
-        this.f59079w = z;
-    }
-
-    public void setFilterView(s68 s68Var) {
-        this.f59080x = s68Var;
+    public final int hashCode() {
+        String str = this.f62047d;
+        return str != null ? str.hashCode() : Objects.hash(this.f62044a, this.f62046c, Boolean.valueOf(this.f62048e), Boolean.valueOf(this.f62049f));
     }
 }

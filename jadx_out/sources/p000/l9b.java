@@ -1,9 +1,17 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class l9b implements u24 {
+import android.graphics.Canvas;
+import android.view.View;
 
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public abstract class l9b {
     /* renamed from: a */
-    public final /* synthetic */ byte f38821a;
+    public abstract void mo15322a(Canvas canvas, float f);
+
+    /* renamed from: b */
+    public abstract void mo15323b(boolean z);
+
+    /* renamed from: c */
+    public abstract void mo15324c(View view);
 }

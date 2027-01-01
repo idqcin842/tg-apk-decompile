@@ -1,6 +1,6 @@
 .class public final Landroid/support/v4/media/session/MediaSessionCompat$Token;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Landroid/os/Parcelable;
@@ -23,9 +23,9 @@
 
 .field public final b:Landroid/os/Parcelable;
 
-.field public c:Lbh5;
+.field public c:Ljj5;
 
-.field public d:Leac;
+.field public d:Lcye;
 
 
 # direct methods
@@ -33,14 +33,14 @@
     .locals 2
 
     .line 1
-    new-instance v0, Ljt6;
+    new-instance v0, Ldv6;
 
     .line 2
     .line 3
     const/4 v1, 0x3
 
     .line 4
-    invoke-direct {v0, v1}, Ljt6;-><init>(B)V
+    invoke-direct {v0, v1}, Ldv6;-><init>(B)V
 
     .line 5
     .line 6
@@ -78,14 +78,14 @@
 
     .line 12
     .line 13
-    iput-object p2, p0, Landroid/support/v4/media/session/MediaSessionCompat$Token;->c:Lbh5;
+    iput-object p2, p0, Landroid/support/v4/media/session/MediaSessionCompat$Token;->c:Ljj5;
 
     .line 14
     .line 15
     const/4 p1, 0x0
 
     .line 16
-    iput-object p1, p0, Landroid/support/v4/media/session/MediaSessionCompat$Token;->d:Leac;
+    iput-object p1, p0, Landroid/support/v4/media/session/MediaSessionCompat$Token;->d:Lcye;
 
     .line 17
     .line 18
@@ -94,7 +94,7 @@
 
 
 # virtual methods
-.method public final a()Lbh5;
+.method public final a()Ljj5;
     .locals 1
 
     .line 1
@@ -106,7 +106,7 @@
 
     .line 4
     :try_start_0
-    iget-object p0, p0, Landroid/support/v4/media/session/MediaSessionCompat$Token;->c:Lbh5;
+    iget-object p0, p0, Landroid/support/v4/media/session/MediaSessionCompat$Token;->c:Ljj5;
 
     .line 5
     .line 6
@@ -132,7 +132,7 @@
     goto :goto_0
 .end method
 
-.method public final b(Lbh5;)V
+.method public final b(Ljj5;)V
     .locals 1
 
     .line 1
@@ -144,7 +144,7 @@
 
     .line 4
     :try_start_0
-    iput-object p1, p0, Landroid/support/v4/media/session/MediaSessionCompat$Token;->c:Lbh5;
+    iput-object p1, p0, Landroid/support/v4/media/session/MediaSessionCompat$Token;->c:Ljj5;
 
     .line 5
     .line 6
@@ -170,7 +170,7 @@
     goto :goto_0
 .end method
 
-.method public final c(Leac;)V
+.method public final c(Lcye;)V
     .locals 1
 
     .line 1
@@ -182,7 +182,7 @@
 
     .line 4
     :try_start_0
-    iput-object p1, p0, Landroid/support/v4/media/session/MediaSessionCompat$Token;->d:Leac;
+    iput-object p1, p0, Landroid/support/v4/media/session/MediaSessionCompat$Token;->d:Lcye;
 
     .line 5
     .line 6

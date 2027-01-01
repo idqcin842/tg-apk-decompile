@@ -1,55 +1,43 @@
 package p000;
 
-import p003j$.util.Objects;
+import android.os.Looper;
+import java.util.concurrent.Executor;
+import java.util.concurrent.ExecutorService;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class kd5 {
+public final class kd5 implements Executor {
 
     /* renamed from: a */
-    public final String f36605a;
+    public final /* synthetic */ byte f37224a;
 
     /* renamed from: b */
-    public final byte f36606b;
+    public final Object f37225b;
 
-    /* renamed from: c */
-    public final double f36607c;
-
-    /* renamed from: d */
-    public final String f36608d;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public kd5(int i, String str, String str2) {
-        boolean z = true;
-        if (i == 1 && !str2.startsWith("0x") && !str2.startsWith("0X")) {
-            z = false;
-        }
-        yqe.m31874p(z);
-        this.f36605a = str;
-        this.f36606b = i;
-        this.f36608d = str2;
-        this.f36607c = 0.0d;
+    public kd5(Looper looper) {
+        this.f37224a = (byte) 0;
+        this.f37225b = new k79(looper, (byte) 4);
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // java.util.concurrent.Executor
+    public final void execute(Runnable runnable) {
+        byte b = this.f37224a;
+        Object obj = this.f37225b;
+        switch (b) {
+            case 0:
+                ((k79) obj).post(runnable);
+                break;
+            case 1:
+                ((ExecutorService) obj).execute(new fr9(runnable, (byte) 0));
+                break;
+            default:
+                ((k79) obj).post(runnable);
+                break;
         }
-        if (!(obj instanceof kd5)) {
-            return false;
-        }
-        kd5 kd5Var = (kd5) obj;
-        return this.f36606b == kd5Var.f36606b && Double.compare(this.f36607c, kd5Var.f36607c) == 0 && this.f36605a.equals(kd5Var.f36605a) && Objects.equals(this.f36608d, kd5Var.f36608d);
     }
 
-    public final int hashCode() {
-        return Objects.hash(this.f36605a, Integer.valueOf(this.f36606b), Double.valueOf(this.f36607c), this.f36608d);
-    }
-
-    public kd5(String str, double d) {
-        this.f36605a = str;
-        this.f36606b = (byte) 2;
-        this.f36607c = d;
-        this.f36608d = null;
+    public /* synthetic */ kd5(Object obj, byte b) {
+        this.f37224a = b;
+        this.f37225b = obj;
     }
 }

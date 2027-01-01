@@ -1,103 +1,191 @@
 .class public final synthetic Lyx0;
-.super Lfo4;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ltn4;
+.implements Landroid/content/DialogInterface$OnCancelListener;
 
 
-# static fields
-.field public static final a:Lyx0;
+# instance fields
+.field public final synthetic a:B
+
+.field public final synthetic b:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 6
+.method public synthetic constructor <init>(IB)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lyx0;
+    iput-byte p2, p0, Lyx0;->a:B
 
     .line 2
     .line 3
-    const-string v4, "createSegment(JLkotlinx/coroutines/channels/ChannelSegment;)Lkotlinx/coroutines/channels/ChannelSegment;"
+    iput p1, p0, Lyx0;->b:I
 
     .line 4
     .line 5
-    const/4 v5, 0x1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
-    const/4 v1, 0x2
-
     .line 7
-    const-class v2, Lzx0;
-
     .line 8
-    .line 9
-    const-string v3, "createSegment"
-
-    .line 10
-    .line 11
-    invoke-direct/range {v0 .. v5}, Lfo4;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
-
-    .line 12
-    .line 13
-    .line 14
-    sput-object v0, Lyx0;->a:Lyx0;
-
-    .line 15
-    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 6
+.method public final onCancel(Landroid/content/DialogInterface;)V
+    .locals 3
 
     .line 1
-    check-cast p1, Ljava/lang/Number;
+    iget-byte p1, p0, Lyx0;->a:B
 
     .line 2
     .line 3
-    invoke-virtual {p1}, Ljava/lang/Number;->longValue()J
+    const/4 v0, 0x1
 
     .line 4
+    iget p0, p0, Lyx0;->b:I
+
     .line 5
     .line 6
-    move-result-wide v1
+    packed-switch p1, :pswitch_data_0
 
     .line 7
-    move-object v3, p2
-
     .line 8
-    check-cast v3, Lqg1;
-
     .line 9
-    .line 10
-    sget-object p0, Lzx0;->a:Lqg1;
+    invoke-static {}, Lx96;->D0()Lx96;
 
+    .line 10
     .line 11
     .line 12
-    new-instance v0, Lqg1;
+    move-result-object p1
 
     .line 13
+    if-eqz p0, :cond_1
+
     .line 14
-    iget-object v4, v3, Lqg1;->g:Lxx0;
-
     .line 15
-    .line 16
-    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-object p1, p1, Lx96;->T:Ljava/util/HashMap;
 
+    .line 16
     .line 17
+    invoke-virtual {p1}, Ljava/util/HashMap;->entrySet()Ljava/util/Set;
+
     .line 18
     .line 19
-    const/4 v5, 0x0
-
     .line 20
-    invoke-direct/range {v0 .. v5}, Lqg1;-><init>(JLqg1;Lxx0;I)V
+    move-result-object p1
 
     .line 21
+    invoke-interface {p1}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
     .line 22
     .line 23
-    return-object v0
+    .line 24
+    move-result-object p1
+
+    .line 25
+    :cond_0
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 26
+    .line 27
+    .line 28
+    move-result v1
+
+    .line 29
+    if-eqz v1, :cond_1
+
+    .line 30
+    .line 31
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object v1
+
+    .line 35
+    check-cast v1, Ljava/util/Map$Entry;
+
+    .line 36
+    .line 37
+    invoke-interface {v1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object v1
+
+    .line 41
+    check-cast v1, Lu96;
+
+    .line 42
+    .line 43
+    iget v2, v1, Lu96;->c:I
+
+    .line 44
+    .line 45
+    if-ne v2, p0, :cond_0
+
+    .line 46
+    .line 47
+    iget v2, v1, Lu96;->d:I
+
+    .line 48
+    .line 49
+    invoke-static {v2}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object v2
+
+    .line 53
+    invoke-virtual {v2, p0, v0}, Lorg/telegram/tgnet/ConnectionsManager;->cancelRequest(IZ)V
+
+    .line 54
+    .line 55
+    .line 56
+    invoke-interface {p1}, Ljava/util/Iterator;->remove()V
+
+    .line 57
+    .line 58
+    .line 59
+    invoke-virtual {v1}, Lu96;->a()V
+
+    .line 60
+    .line 61
+    .line 62
+    :cond_1
+    return-void
+
+    .line 63
+    :pswitch_0
+    sget p1, Lsue;->w0:I
+
+    .line 64
+    .line 65
+    invoke-static {p1}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
+
+    .line 66
+    .line 67
+    .line 68
+    move-result-object p1
+
+    .line 69
+    invoke-virtual {p1, p0, v0}, Lorg/telegram/tgnet/ConnectionsManager;->cancelRequest(IZ)V
+
+    .line 70
+    .line 71
+    .line 72
+    return-void
+
+    .line 73
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

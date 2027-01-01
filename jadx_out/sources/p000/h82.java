@@ -1,91 +1,60 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
-import android.view.View;
-import android.view.ViewPropertyAnimator;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class h82 extends AnimatorListenerAdapter {
+public final class h82 extends f83 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f26247a;
+    /* renamed from: f */
+    public int f26131f;
 
-    /* renamed from: b */
-    public final /* synthetic */ n73 f26248b;
+    /* renamed from: g */
+    public int f26132g;
 
-    /* renamed from: c */
-    public final /* synthetic */ ViewPropertyAnimator f26249c;
+    /* renamed from: h */
+    public int f26133h;
 
-    /* renamed from: d */
-    public final /* synthetic */ View f26250d;
+    /* renamed from: i */
+    public int f26134i;
 
-    /* renamed from: e */
-    public final /* synthetic */ k82 f26251e;
+    /* renamed from: j */
+    public boolean f26135j;
 
-    public /* synthetic */ h82(k82 k82Var, n73 n73Var, ViewPropertyAnimator viewPropertyAnimator, View view, byte b) {
-        this.f26247a = b;
-        this.f26251e = k82Var;
-        this.f26248b = n73Var;
-        this.f26249c = viewPropertyAnimator;
-        this.f26250d = view;
-    }
+    /* renamed from: k */
+    public boolean f26136k;
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        byte b = this.f26247a;
-        View view = this.f26250d;
-        ViewPropertyAnimator viewPropertyAnimator = this.f26249c;
-        k82 k82Var = this.f26251e;
-        n73 n73Var = this.f26248b;
-        switch (b) {
-            case 0:
-                viewPropertyAnimator.setListener(null);
-                view.setAlpha(1.0f);
-                view.setScaleX(1.0f);
-                view.setScaleX(1.0f);
-                if (view instanceof g92) {
-                    ((g92) view).setAnimationOffsetX(0.0f);
-                } else {
-                    view.setTranslationX(0.0f);
-                }
-                view.setTranslationY(0.0f);
-                if (k82Var.f56388B.remove(n73Var.f44597a)) {
-                    k82Var.m23306d(n73Var.f44597a);
-                    k82Var.m21560G();
-                    break;
-                }
-                break;
-            default:
-                viewPropertyAnimator.setListener(null);
-                view.setAlpha(1.0f);
-                view.setScaleX(1.0f);
-                view.setScaleX(1.0f);
-                if (view instanceof g92) {
-                    ((g92) view).setAnimationOffsetX(0.0f);
-                } else {
-                    view.setTranslationX(0.0f);
-                }
-                view.setTranslationY(0.0f);
-                if (k82Var.f56388B.remove(n73Var.f44598b)) {
-                    k82Var.m23306d(n73Var.f44598b);
-                    k82Var.m21560G();
-                    break;
-                }
-                break;
-        }
-    }
+    /* renamed from: l */
+    public boolean f26137l;
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationStart(Animator animator) {
-        switch (this.f26247a) {
-            case 0:
-                j59 j59Var = this.f26248b.f44597a;
-                break;
-            default:
-                j59 j59Var2 = this.f26248b.f44598b;
-                break;
-        }
-    }
+    /* renamed from: m */
+    public boolean f26138m;
+
+    /* renamed from: n */
+    public boolean f26139n;
+
+    /* renamed from: o */
+    public float f26140o;
+
+    /* renamed from: p */
+    public float f26141p;
+
+    /* renamed from: q */
+    public float f26142q;
+
+    /* renamed from: r */
+    public float f26143r;
+
+    /* renamed from: s */
+    public int f26144s;
+
+    /* renamed from: t */
+    public int f26145t;
+
+    /* renamed from: u */
+    public int f26146u;
+
+    /* renamed from: v */
+    public int f26147v;
+
+    /* renamed from: w */
+    public boolean f26148w;
 }

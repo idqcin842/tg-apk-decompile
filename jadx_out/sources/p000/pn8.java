@@ -1,633 +1,630 @@
 package p000;
 
-import android.app.Activity;
-import android.app.ActivityManager;
+import android.animation.ValueAnimator;
 import android.content.Context;
-import android.content.Intent;
-import android.content.SharedPreferences;
-import android.content.pm.ConfigurationInfo;
-import android.graphics.RectF;
-import android.os.Build;
+import android.graphics.Bitmap;
+import android.graphics.BitmapFactory;
+import android.graphics.Camera;
+import android.graphics.Canvas;
+import android.graphics.Matrix;
+import android.graphics.Paint;
+import android.graphics.Path;
+import android.graphics.Point;
+import android.view.GestureDetector;
+import android.view.MotionEvent;
 import android.view.View;
-import android.webkit.CookieManager;
-import android.webkit.WebStorage;
-import android.webkit.WebView;
-import android.widget.Toast;
-import java.util.ArrayList;
-import java.util.Set;
+import android.widget.FrameLayout;
+import android.widget.ImageView;
+import android.widget.TextView;
+import java.io.File;
+import java.io.FileOutputStream;
 import org.telegram.messenger.AbstractApplicationC1159a;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
-import org.telegram.p006ui.Dictation.DictationLid;
-import org.telegram.p006ui.LaunchActivity;
-import org.telegram.p006ui.ProfileActivity;
-import org.telegram.p006ui.UserInfoActivity;
-import org.telegram.tgnet.ConnectionsManager;
-import org.telegram.tgnet.TLRPC;
+import org.telegram.messenger.Utilities;
+import org.telegram.messenger.voip.VideoCapturerDevice;
+import org.telegram.messenger.voip.VoIPService;
+import org.telegram.messenger.web.R;
+import org.telegram.p006ui.ActionBar.C1220a;
+import org.telegram.tgnet.TLObject;
+import org.webrtc.RendererCommon;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class pn8 implements x39 {
+public abstract class pn8 extends FrameLayout implements VoIPService.StateListener {
+
+    /* renamed from: H */
+    public float f59791H;
+
+    /* renamed from: I */
+    public float f59792I;
+
+    /* renamed from: J */
+    public float f59793J;
+
+    /* renamed from: K */
+    public float f59794K;
+
+    /* renamed from: L */
+    public float f59795L;
+
+    /* renamed from: M */
+    public final float f59796M;
+
+    /* renamed from: N */
+    public final float f59797N;
+
+    /* renamed from: O */
+    private final Path f59798O;
+
+    /* renamed from: P */
+    public final Camera f59799P;
+
+    /* renamed from: Q */
+    public final Matrix f59800Q;
+
+    /* renamed from: R */
+    public final Matrix f59801R;
+
+    /* renamed from: S */
+    public final boolean f59802S;
+
+    /* renamed from: T */
+    public final C0954jq f59803T;
+
+    /* renamed from: U */
+    public final C0954jq f59804U;
+
+    /* renamed from: V */
+    public final cf7 f59805V;
+
+    /* renamed from: W */
+    public final cf7 f59806W;
 
     /* renamed from: a */
-    public int f57541a = 0;
+    public boolean f59807a;
+
+    /* renamed from: a0 */
+    public final GestureDetector f59808a0;
 
     /* renamed from: b */
-    public final /* synthetic */ Context f57542b;
+    public final xp5 f59809b;
+
+    /* renamed from: b0 */
+    public ValueAnimator f59810b0;
 
     /* renamed from: c */
-    public final /* synthetic */ ProfileActivity f57543c;
+    public final nn8 f59811c;
 
-    public pn8(ProfileActivity profileActivity, Context context) {
-        this.f57543c = profileActivity;
-        this.f57542b = context;
+    /* renamed from: d */
+    public final l8e f59812d;
+
+    /* renamed from: e */
+    public final e8f[] f59813e;
+
+    /* renamed from: f */
+    public final u7f f59814f;
+
+    /* renamed from: h */
+    public int f59815h;
+
+    /* renamed from: n */
+    public boolean f59816n;
+
+    /* renamed from: r */
+    public final C1220a f59817r;
+
+    /* renamed from: s */
+    public float f59818s;
+
+    /* renamed from: w */
+    public int f59819w;
+
+    /* renamed from: x */
+    public int f59820x;
+
+    /* renamed from: y */
+    public int f59821y;
+
+    public pn8(Context context, float f, float f2) {
+        super(context);
+        this.f59815h = 1;
+        this.f59821y = -1;
+        this.f59791H = 0.0f;
+        this.f59792I = 0.0f;
+        this.f59793J = 0.0f;
+        this.f59798O = new Path();
+        this.f59799P = new Camera();
+        this.f59800Q = new Matrix();
+        this.f59801R = new Matrix();
+        this.f59803T = new C0954jq(80, 80);
+        this.f59804U = new C0954jq(80, 80);
+        this.f59805V = new cf7(true, -10497967, -16730994, -5649306, -10833593);
+        this.f59806W = new cf7(true, -16735258, -14061833, -15151390, -12602625);
+        this.f59796M = f;
+        this.f59797N = f2;
+        this.f59813e = new e8f[3];
+        u5f u5fVar = (u5f) this;
+        this.f59808a0 = new GestureDetector(context, new mn8(u5fVar));
+        xp5 xp5Var = new xp5((byte) 18, context, u5fVar);
+        this.f59809b = xp5Var;
+        xp5Var.setClickable(true);
+        addView(xp5Var, zch.m33987c(-1.0f, -1));
+        u7f u7fVar = new u7f(context, false, false);
+        this.f59814f = u7fVar;
+        RendererCommon.ScalingType scalingType = RendererCommon.ScalingType.SCALE_ASPECT_FILL;
+        t7f t7fVar = u7fVar.f74720d;
+        t7fVar.setScalingType(scalingType);
+        u7fVar.f74723e0 = (byte) 1;
+        u7fVar.f74726g0 = true;
+        t7fVar.setAlpha(0.0f);
+        t7fVar.setRotateTextureWithScreen(true);
+        t7fVar.setUseCameraRotation(true);
+        addView(u7fVar, zch.m33987c(-1.0f, -1));
+        C1220a c1220a = new C1220a(context, null);
+        this.f59817r = c1220a;
+        c1220a.setBackButtonDrawable(new pb0(false));
+        c1220a.setBackgroundColor(0);
+        z8e.m33904l(c1220a, 1, w7e.f81317Qg, null);
+        c1220a.setOccupyStatusBar(true);
+        c1220a.setActionBarMenuOnItemClick(new sm8(u5fVar, (byte) 4));
+        addView(c1220a);
+        nn8 nn8Var = new nn8(u5fVar, getContext());
+        this.f59811c = nn8Var;
+        nn8Var.setMaxLines(1);
+        nn8Var.setEllipsize(null);
+        nn8Var.setMinWidth(AbstractC0361gm.m8796M(64.0f));
+        nn8Var.setTag(-1);
+        nn8Var.setTextSize(1, 14.0f);
+        int i = w7e.f81455Wg;
+        z8e.m33887W(nn8Var, i, null);
+        nn8Var.setGravity(17);
+        nn8Var.setTypeface(AbstractC0361gm.m8940o());
+        nn8Var.getPaint().setTextAlign(Paint.Align.CENTER);
+        nn8Var.setContentDescription(x96.m31732M0(2131742618, null));
+        int m8796M = AbstractC0361gm.m8796M(8.0f);
+        int m13444p = jk2.m13444p(w7e.m30898v0(null, i, false), 76);
+        nn8Var.setForeground(w7e.m30856h0(m8796M, m8796M, m8796M, m8796M, 0, m13444p, m13444p));
+        nn8Var.setPadding(0, AbstractC0361gm.m8796M(12.0f), 0, AbstractC0361gm.m8796M(12.0f));
+        nn8Var.setOnClickListener(new sh8(u5fVar, (byte) 10));
+        addView(nn8Var, zch.m33988d(52, 52.0f, 81, 0.0f, 0.0f, 0.0f, 80.0f));
+        l8e l8eVar = new l8e((byte) 12, context, u5fVar);
+        this.f59812d = l8eVar;
+        l8eVar.setClipChildren(false);
+        addView(l8eVar, zch.m33989e(-1, 64, 80));
+        int i2 = 0;
+        while (i2 < this.f59813e.length) {
+            String m31732M0 = i2 == 0 ? x96.m31732M0(2131742637, null) : i2 == 1 ? x96.m31732M0(2131742783, null) : x96.m31732M0(2131742871, null);
+            this.f59813e[i2] = new e8f(context, m31732M0);
+            this.f59813e[i2].setContentDescription(m31732M0);
+            this.f59813e[i2].setPadding(AbstractC0361gm.m8796M(16.0f), 0, AbstractC0361gm.m8796M(10.0f), 0);
+            this.f59812d.addView(this.f59813e[i2], zch.m33999o(-2, -1));
+            this.f59813e[i2].setOnClickListener(new ViewOnClickListenerC1629v0(u5fVar, i2, (byte) 20));
+            i2++;
+        }
+        setWillNotDraw(false);
+        VoIPService sharedInstance = VoIPService.getSharedInstance();
+        if (sharedInstance != null) {
+            this.f59814f.f74720d.setMirror(sharedInstance.isFrontFaceCamera());
+            this.f59814f.f74720d.m33823b(VideoCapturerDevice.getEglBase().getEglBaseContext(), new on8());
+            sharedInstance.setLocalSink(this.f59814f.f74720d, false);
+        }
+        xp5 xp5Var2 = this.f59809b;
+        FrameLayout frameLayout = new FrameLayout(getContext());
+        frameLayout.setBackground(new cf7(false, -14602694, -13935795, -14395293, -14203560));
+        ImageView imageView = new ImageView(getContext());
+        imageView.setScaleType(ImageView.ScaleType.CENTER);
+        imageView.setImageResource(R.drawable.screencast_big);
+        frameLayout.addView(imageView, zch.m33988d(82, 82.0f, 17, 0.0f, 0.0f, 0.0f, 60.0f));
+        TextView textView = new TextView(getContext());
+        textView.setText(x96.m31732M0(2131742601, null));
+        textView.setGravity(17);
+        textView.setLineSpacing(AbstractC0361gm.m8796M(2.0f), 1.0f);
+        textView.setTextColor(-1);
+        textView.setTextSize(1, 15.0f);
+        textView.setTypeface(AbstractC0361gm.m8940o());
+        frameLayout.addView(textView, zch.m33988d(-1, -2.0f, 17, 21.0f, 28.0f, 21.0f, 0.0f));
+        frameLayout.setTag("screencast_stub");
+        frameLayout.setVisibility(8);
+        xp5Var2.addView(frameLayout);
+        ImageView imageView2 = new ImageView(getContext());
+        imageView2.setTag("image_stab");
+        imageView2.setImageResource(R.drawable.icplaceholder);
+        imageView2.setScaleType(ImageView.ScaleType.FIT_XY);
+        xp5Var2.addView(imageView2);
+        ValueAnimator ofFloat = ValueAnimator.ofFloat(0.0f, 1.0f);
+        ofFloat.addUpdateListener(new zu1(u5fVar, f, f2, (byte) 7));
+        ofFloat.addListener(new in8(u5fVar, (byte) 1));
+        ValueAnimator ofFloat2 = ValueAnimator.ofFloat(0.0f, 1.0f);
+        ofFloat2.addUpdateListener(new d26(u5fVar, (byte) 28));
+        b03 b03Var = b03.f3706f;
+        ofFloat.setInterpolator(b03Var);
+        ofFloat.setDuration(320L);
+        ofFloat.start();
+        ofFloat2.setInterpolator(b03Var);
+        ofFloat2.setDuration(320L);
+        ofFloat2.setStartDelay(32L);
+        ofFloat2.start();
+        this.f59812d.setAlpha(0.0f);
+        this.f59812d.setScaleY(0.8f);
+        this.f59812d.setScaleX(0.8f);
+        this.f59812d.animate().alpha(1.0f).scaleX(1.0f).scaleY(1.0f).setStartDelay(120L).setDuration(250L).start();
+        this.f59811c.setTranslationY(AbstractC0361gm.m8796M(53.0f));
+        this.f59811c.setTranslationX((f - (AbstractC0361gm.f23080q.x / 2.0f)) + AbstractC0361gm.m8796M(8.0f) + AbstractC0361gm.m8796M(26.0f));
+        this.f59811c.animate().translationY(0.0f).translationX(0.0f).setDuration(320L).start();
+        this.f59802S = true;
+        m23135c(1, false);
     }
 
     /* renamed from: a */
-    public final void m21927a(Context context, int i) {
-        int i2;
-        long j;
-        Long l;
-        int i3;
-        long j2;
-        int i4;
-        int i5;
-        int i6;
-        int i7;
-        int i8;
-        int i9 = zk7.f90800t1;
+    public final void m23133a(boolean z, boolean z2) {
+        if (this.f59807a || this.f59791H != 1.0f) {
+            return;
+        }
+        u5f u5fVar = (u5f) this;
         byte b = 0;
-        if (i == 0) {
-            this.f57543c.getUserConfig().f14748V = true;
-            this.f57543c.getUserConfig().m6231u(false);
-            ProfileActivity profileActivity = this.f57543c;
-            RectF rectF = ProfileActivity.f53542s7;
-            profileActivity.getContactsController().m28560l();
-            return;
-        }
-        long j3 = 0;
-        if (i == 1) {
-            ProfileActivity profileActivity2 = this.f57543c;
-            RectF rectF2 = ProfileActivity.f53542s7;
-            profileActivity2.getContactsController().m28535A(0L, false);
-            return;
-        }
-        if (i == 2) {
-            ProfileActivity profileActivity3 = this.f57543c;
-            RectF rectF3 = ProfileActivity.f53542s7;
-            profileActivity3.getContactsController().m28545K();
-            return;
-        }
-        byte b2 = 3;
-        if (i == 3) {
-            this.f57543c.getMessagesController().m5131A0();
-            return;
-        }
-        if (i == 4) {
-            cy0.f10488a = !cy0.f10488a;
-            AbstractApplicationC1159a.f50188b.getSharedPreferences("systemConfig", 0).edit().putBoolean("logsEnabled", cy0.f10488a).commit();
-            ProfileActivity profileActivity4 = this.f57543c;
-            RectF rectF4 = ProfileActivity.f53542s7;
-            profileActivity4.m20167p4();
-            this.f57543c.f53775d.mo2207f();
-            if (cy0.f10488a) {
-                bi8.m2826o(AbstractApplicationC1159a.f50196s, new StringBuilder("app start time = "));
-                try {
-                    f84.m7247b("buildVersion = " + AbstractApplicationC1159a.f50188b.getPackageManager().getPackageInfo(AbstractApplicationC1159a.f50188b.getPackageName(), 0).versionCode);
-                    return;
-                } catch (Exception e) {
-                    f84.m7252g(e);
-                    return;
-                }
+        u5fVar.f74472c0.f88525w.f33582W = false;
+        u5fVar.f74472c0.f88525w.invalidate();
+        byte b2 = 1;
+        this.f59807a = true;
+        m23134b();
+        y5f y5fVar = u5fVar.f74472c0;
+        y5fVar.f88519r0 = null;
+        VoIPService sharedInstance = VoIPService.getSharedInstance();
+        y5fVar.f88528x0.setLockOnScreen(false);
+        byte b3 = 2;
+        if (z2) {
+            y5fVar.f88517q0 = true;
+            if (sharedInstance != null && !z) {
+                sharedInstance.requestVideoCall(false);
+                sharedInstance.setVideoState(false, 2);
+                sharedInstance.switchToSpeaker();
             }
-            return;
-        }
-        if (i == 5) {
-            gba.f22036u0 = !gba.f22036u0;
-            SharedPreferences.Editor edit = d97.m5112e1().edit();
-            edit.putBoolean("inappCamera", gba.f22036u0);
-            edit.apply();
-            return;
-        }
-        byte b3 = 14;
-        if (i == 6) {
-            sb7 messagesStorage = this.f57543c.getMessagesStorage();
-            messagesStorage.f66098a.m10678b(new p97(messagesStorage, b3));
-            DictationLid.m19441b();
-            kpe.m14302a();
-            gba.m8819D(false);
-            ws6.m29751i(ws6.m29751i(ws6.m29751i(ws6.m29751i(ws6.m29751i(ws6.m29751i(ws6.m29751i(ws6.m29751i(ws6.m29751i(d97.m5112e1().edit().remove("archivehint").remove("proximityhint"), "archivehint_l", "searchpostsnew", "speedhint", "gifhint"), "reminderhint", "soundHint", "themehint", "bganimationhint"), "filterhint", "n_0", "storyprvhint", "storyhint"), "storyhint2", "storydualhint", "storysvddualhint", "stories_camera"), "dualcam", "dualmatrix", "dual_available", "archivehint"), "askNotificationsAfter", "askNotificationsDuration", "viewoncehint", "voicepausehint"), "taptostorysoundhint", "nothanos", "voiceoncehint", "savedhint"), "savedsearchhint", "savedsearchtaghint", "newppsms", "monetizationadshint"), "seekSpeedHintShowed", "unsupport_video/av01", "statusgiftpage", "multistorieshint").remove("trimvoicehint").remove("taptostoryhighlighthint").apply();
-            dje.m5741a();
-            i4 = ((AbstractC1227e) this.f57543c).currentAccount;
-            d97.m5125s1(i4).f11901b4.edit().remove("featured_hidden").remove("emoji_featured_hidden").commit();
-            gba.f21939I = 0;
-            gba.f21949N = 0;
-            gba.f21955Q = false;
-            gba.f21951O = false;
-            gba.f21953P = false;
-            gba.f21970X0 = 3;
-            gba.f21972Y0 = 3;
-            gba.f21974Z0 = 3;
-            gba.f22025q1 = 3;
-            gba.f21976a0 = 2;
-            gba.m8832Q(2);
-            gba.m8823H(false);
-            gba.m8822G(false);
-            gba.m8818C(false);
-            i5 = ((AbstractC1227e) this.f57543c).currentAccount;
-            lc2 m14745e = lc2.m14745e(i5);
-            m14745e.f39016c = 0L;
-            m14745e.f39017d = 0L;
-            m14745e.m14753f().edit().clear().apply();
-            this.f57543c.getNotificationCenter().m32473k(i9, new Object[0]);
-            fb9.m7370a0();
-            i6 = ((AbstractC1227e) this.f57543c).currentAccount;
-            q48.m22455e(i6).m22456a();
-            SharedPreferences sharedPreferences = this.f57543c.getMessagesController().f11894a4;
-            SharedPreferences.Editor edit2 = sharedPreferences.edit();
-            ws6.m29751i(edit2, "peerColors", "profilePeerColors", "boostingappearance", "bizbothint").remove("movecaptionhint");
-            for (String str : sharedPreferences.getAll().keySet()) {
-                if (str.contains("show_gift_for_") || str.contains("bdayhint_") || str.contains("bdayanim_") || str.startsWith("ask_paid_message_") || str.startsWith("topicssidetabs")) {
-                    edit2.remove(str);
-                }
+            if (sharedInstance != null) {
+                y5fVar.m32650m(y5fVar.f88493f, sharedInstance, true);
             }
-            edit2.apply();
-            i7 = ((AbstractC1227e) this.f57543c).currentAccount;
-            SharedPreferences.Editor edit3 = d97.m5125s1(i7).f11887Z3.edit();
-            i8 = ((AbstractC1227e) this.f57543c).currentAccount;
-            for (String str2 : d97.m5125s1(i8).f11887Z3.getAll().keySet()) {
-                if (str2.startsWith("dialog_bar_botver")) {
-                    edit3.remove(str2);
+        } else if (sharedInstance != null) {
+            sharedInstance.setVideoState(false, 0);
+        }
+        y5fVar.f88522t0 = y5fVar.f88521s0;
+        y5fVar.m32661y();
+        if (u5fVar.f74472c0.f88516p0 && z2) {
+            ValueAnimator ofFloat = ValueAnimator.ofFloat(0.0f, 1.0f);
+            ofFloat.addUpdateListener(new kn8(this, b));
+            ofFloat.setInterpolator(b03.f3706f);
+            ofFloat.setStartDelay(60L);
+            ofFloat.setDuration(350L);
+            ofFloat.addListener(new ln8(this, (byte) 2));
+            ofFloat.start();
+            this.f59811c.animate().setStartDelay(60L).alpha(0.0f).setDuration(100L).start();
+            this.f59817r.animate().setStartDelay(60L).alpha(0.0f).setDuration(100L).start();
+            this.f59812d.animate().setStartDelay(60L).alpha(0.0f).setDuration(100L).start();
+        } else if (z2) {
+            animate().setStartDelay(60L).alpha(0.0f).setDuration(350L).setInterpolator(b03.f3706f).setListener(new ln8(this, (byte) 0));
+        } else {
+            ValueAnimator ofFloat2 = ValueAnimator.ofFloat(1.0f, 0.0f);
+            ofFloat2.addUpdateListener(new kn8(this, b2));
+            ofFloat2.addListener(new ln8(this, (byte) 1));
+            ValueAnimator ofFloat3 = ValueAnimator.ofFloat(1.0f, 0.0f);
+            ofFloat3.addUpdateListener(new kn8(this, b3));
+            b03 b03Var = b03.f3706f;
+            ofFloat2.setInterpolator(b03Var);
+            ofFloat2.setDuration(320L);
+            ofFloat2.start();
+            ofFloat3.setInterpolator(b03Var);
+            ofFloat3.setDuration(320L);
+            ofFloat3.start();
+            this.f59812d.setAlpha(1.0f);
+            this.f59812d.setScaleY(1.0f);
+            this.f59812d.setScaleX(1.0f);
+            this.f59812d.animate().alpha(0.0f).scaleX(0.8f).scaleY(0.8f).setDuration(250L).start();
+            this.f59811c.animate().translationY(AbstractC0361gm.m8796M(53.0f)).translationX((this.f59796M - (AbstractC0361gm.f23080q.x / 2.0f)) + AbstractC0361gm.m8796M(8.0f) + AbstractC0361gm.m8796M(26.0f)).setDuration(192L).start();
+            animate().alpha(0.0f).setDuration(80L).setStartDelay(240L).start();
+        }
+        invalidate();
+    }
+
+    /* renamed from: b */
+    public final void m23134b() {
+        u7f u7fVar = this.f59814f;
+        if (this.f59816n) {
+            try {
+                Bitmap bitmap = u7fVar.f74720d.getBitmap();
+                if (bitmap != null) {
+                    Bitmap createBitmap = Bitmap.createBitmap(bitmap, 0, 0, bitmap.getWidth(), bitmap.getHeight(), u7fVar.f74720d.getMatrix(), true);
+                    bitmap.recycle();
+                    Bitmap createScaledBitmap = Bitmap.createScaledBitmap(createBitmap, 80, (int) (createBitmap.getHeight() / (createBitmap.getWidth() / 80.0f)), true);
+                    if (createScaledBitmap != null) {
+                        if (createScaledBitmap != createBitmap) {
+                            createBitmap.recycle();
+                        }
+                        Utilities.blurBitmap(createScaledBitmap, 7);
+                        FileOutputStream fileOutputStream = new FileOutputStream(new File(AbstractApplicationC1159a.m19108g(), "cthumb" + this.f59815h + ".jpg"));
+                        createScaledBitmap.compress(Bitmap.CompressFormat.JPEG, 87, fileOutputStream);
+                        fileOutputStream.close();
+                        View findViewWithTag = this.f59809b.findViewWithTag("image_stab");
+                        if (findViewWithTag instanceof ImageView) {
+                            ((ImageView) findViewWithTag).setImageBitmap(createScaledBitmap);
+                        }
+                    }
                 }
+            } catch (Throwable unused) {
             }
-            edit3.apply();
+        }
+    }
+
+    /* renamed from: c */
+    public final void m23135c(int i, boolean z) {
+        int i2;
+        ValueAnimator ofFloat;
+        if (this.f59819w == i || (i2 = this.f59820x) == i) {
             return;
         }
-        if (i == 7) {
-            dhc.m5670h(this.f57543c.getParentActivity());
+        u7f u7fVar = this.f59814f;
+        if (!z) {
+            this.f59820x = i;
+            this.f59819w = i;
+            this.f59818s = 0.0f;
+            m23137e();
+            u7fVar.setVisibility(0);
+            this.f59816n = false;
+            this.f59815h = 1;
+            m23136d(true, false);
             return;
         }
-        if (i == 9) {
-            ((LaunchActivity) this.f57543c.getParentActivity()).m19490A(true);
-            return;
+        if (i2 == 0) {
+            if (this.f59815h != i) {
+                this.f59815h = i;
+                this.f59816n = false;
+                m23136d(true, true);
+                if (VoIPService.getSharedInstance() != null) {
+                    VoIPService.getSharedInstance().switchCamera();
+                }
+            } else {
+                m23136d(false, false);
+                u7fVar.animate().alpha(1.0f).setDuration(250L).start();
+            }
+        } else if (i == 0) {
+            this.f59809b.findViewWithTag("screencast_stub").setVisibility(0);
+            m23134b();
+            m23136d(false, false);
+            u7fVar.animate().alpha(0.0f).setDuration(250L).start();
+        } else {
+            m23134b();
+            this.f59815h = i;
+            this.f59816n = false;
+            m23136d(true, false);
+            u7fVar.animate().alpha(0.0f).setDuration(250L).start();
+            if (VoIPService.getSharedInstance() != null) {
+                VoIPService.getSharedInstance().switchCamera();
+            }
         }
-        if (i == 10) {
-            sb7 messagesStorage2 = this.f57543c.getMessagesStorage();
-            messagesStorage2.f66098a.m10678b(new i97(messagesStorage2, -1, b2));
-            return;
+        int i3 = this.f59820x;
+        if (i > i3) {
+            this.f59821y = i3;
+            this.f59820x = i3 + 1;
+            ofFloat = ValueAnimator.ofFloat(0.1f, 1.0f);
+            this.f59810b0 = ofFloat;
+        } else {
+            this.f59821y = i3;
+            this.f59820x = i3 - 1;
+            this.f59819w = i;
+            ofFloat = ValueAnimator.ofFloat(1.0f, 0.0f);
+            this.f59810b0 = ofFloat;
         }
-        if (i == 11) {
-            gba.f21963U = !gba.f21963U;
-            SharedPreferences.Editor edit4 = d97.m5112e1().edit();
-            edit4.putBoolean("disableVoiceAudioEffects", gba.f21963U);
-            edit4.apply();
-            return;
-        }
-        if (i == 12) {
-            gba.f21989e1 = null;
-            gba.m8857y();
-            zk7.m32463e().m32473k(zk7.f90649V4, new Object[0]);
-            return;
-        }
-        if (i == 13) {
-            Set set = this.f57543c.getMessagesController().f12039x3;
-            set.add("VALIDATE_PHONE_NUMBER");
-            set.add("VALIDATE_PASSWORD");
-            this.f57543c.getNotificationCenter().m32473k(i9, new Object[0]);
+        ofFloat.addUpdateListener(new kn8(this, (byte) 3));
+        this.f59810b0.addListener(new C0952jo(this, i, (byte) 6));
+        this.f59810b0.setInterpolator(b03.f3706f);
+        this.f59810b0.setDuration(350L);
+        this.f59810b0.start();
+    }
+
+    /* renamed from: d */
+    public final void m23136d(boolean z, boolean z2) {
+        Bitmap bitmap;
+        ImageView imageView = (ImageView) this.f59809b.findViewWithTag("image_stab");
+        if (!z) {
+            imageView.setVisibility(8);
             return;
         }
         try {
-            if (i == 14) {
-                AbstractApplicationC1159a.f50188b.deleteDatabase("webview.db");
-                AbstractApplicationC1159a.f50188b.deleteDatabase("webviewCache.db");
-                WebStorage.getInstance().deleteAllData();
-                WebView webView = new WebView(AbstractApplicationC1159a.f50188b);
-                webView.clearHistory();
-                webView.destroy();
-                return;
-            }
-            if (i == 15) {
-                CookieManager cookieManager = CookieManager.getInstance();
-                cookieManager.removeAllCookies(null);
-                cookieManager.flush();
-                return;
-            }
-            if (i == 16) {
-                gba.m8826K();
-                Toast.makeText(this.f57543c.getParentActivity(), s76.m24195M0(gba.f21932E0 ? 2131751576 : 2131751577, null), 0).show();
-                return;
-            }
-            if (i == 17) {
-                gba.f21965V = !gba.f21965V;
-                SharedPreferences.Editor edit5 = d97.m5112e1().edit();
-                edit5.putBoolean("forceDisableTabletMode", gba.f21965V);
-                edit5.apply();
-                Activity m16700X = AbstractC1097nl.m16700X(context);
-                Intent launchIntentForPackage = m16700X.getPackageManager().getLaunchIntentForPackage(m16700X.getPackageName());
-                m16700X.finishAffinity();
-                m16700X.startActivity(launchIntentForPackage);
-                System.exit(0);
-                return;
-            }
-            if (i == 18) {
-                hge.m10542a((LaunchActivity) this.f57543c.getParentActivity(), !gba.f22031s1, true);
-                return;
-            }
-            if (i == 19) {
-                this.f57543c.getMessagesController().m5290a3(true);
-                TLRPC.TL_help_dismissSuggestion tL_help_dismissSuggestion = new TLRPC.TL_help_dismissSuggestion();
-                tL_help_dismissSuggestion.suggestion = "VALIDATE_PHONE_NUMBER";
-                tL_help_dismissSuggestion.peer = new TLRPC.TL_inputPeerEmpty();
-                this.f57543c.getConnectionsManager().sendRequest(tL_help_dismissSuggestion, new nn8(this, b));
-                return;
-            }
-            if (i != 20) {
-                if (i == 21) {
-                    AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(0, this.f57543c.f53544A0, this.f57543c.getParentActivity());
-                    alertDialog$Builder.f50649a.f66220S = "Force performance class";
-                    int m8847o = gba.m8847o();
-                    int m8854v = gba.m8854v();
-                    alertDialog$Builder.m18795e(new CharSequence[]{AbstractC1097nl.m16688U2((m8847o == 2 ? "**HIGH**" : "HIGH").concat(m8854v == 2 ? " (measured)" : "")), AbstractC1097nl.m16688U2((m8847o == 1 ? "**AVERAGE**" : "AVERAGE").concat(m8854v == 1 ? " (measured)" : "")), AbstractC1097nl.m16688U2((m8847o == 0 ? "**LOW**" : "LOW").concat(m8854v == 0 ? " (measured)" : ""))}, new y43(m8854v, (byte) 1));
-                    bi8.m2835x("Cancel", 2131752563, alertDialog$Builder, null);
-                    return;
-                }
-                if (i == 23) {
-                    boolean m16884g0 = nn3.m16884g0(this.f57543c.getParentActivity());
-                    d97.m5112e1().edit().putBoolean("dual_available", !m16884g0).apply();
-                    Toast.makeText(this.f57543c.getParentActivity(), s76.m24195M0(!m16884g0 ? 2131751591 : 2131751593, null), 0).show();
-                    return;
-                }
-                if (i == 24) {
-                    gba.m8829N();
-                    for (int i10 = 0; i10 < this.f57543c.getParentLayout().getFragmentStack().size(); i10++) {
-                        ((AbstractC1227e) this.f57543c.getParentLayout().getFragmentStack().get(i10)).clearSheets();
-                    }
-                    return;
-                }
-                if (i == 25) {
-                    gba.m8828M();
-                    return;
-                }
-                if (i == 26) {
-                    gba.m8827L();
-                    return;
-                }
-                if (i == 27) {
-                    this.f57543c.getMediaDataController().m10896H0(false, true, null);
-                    return;
-                }
-                if (i == 29) {
-                    sl0.m24779a();
-                    rn0.m23685b();
-                    km0.m14229a();
-                    u8a.m26440c();
-                    return;
-                }
-                if (i == 30) {
-                    p50.m21478a();
-                    return;
-                }
-                if (i == 32) {
-                    gba.m8825J();
-                    return;
-                }
-                if (i == 33) {
-                    gba.f21948M0 = !gba.f21948M0;
-                    SharedPreferences.Editor edit6 = d97.m5112e1().edit();
-                    edit6.putBoolean("debugVideoQualities", gba.f21948M0);
-                    edit6.apply();
-                    return;
-                }
-                if (i == 34) {
-                    gba.f21956Q0 = !gba.f21956Q0;
-                    AbstractC1097nl.f46087a = null;
-                    SharedPreferences.Editor edit7 = d97.m5112e1().edit();
-                    edit7.putBoolean("useSystemBoldFont", gba.f21956Q0);
-                    edit7.apply();
-                    return;
-                }
-                if (i == 35) {
-                    i2 = ((AbstractC1227e) this.f57543c).currentAccount;
-                    d97.m5125s1(i2).m5290a3(true);
-                    return;
-                } else {
-                    if (i == 36) {
-                        gba.f22011m = !gba.f22011m;
-                        SharedPreferences.Editor edit8 = d97.m5112e1().edit();
-                        edit8.putBoolean("forceForumTabs", gba.f22011m);
-                        edit8.apply();
-                        return;
-                    }
-                    if (i == 37) {
-                        f84.m7255j();
-                        f84.m7248c(true);
-                        return;
-                    }
-                    return;
-                }
-            }
-            int i11 = ConnectionsManager.CPU_COUNT;
-            int memoryClass = ((ActivityManager) AbstractApplicationC1159a.f50188b.getSystemService("activity")).getMemoryClass();
-            StringBuilder sb = new StringBuilder();
-            int i12 = 0;
-            long j4 = 0;
-            long j5 = 0;
-            long j6 = 0;
-            long j7 = 0;
-            long j8 = 0;
-            long j9 = 0;
-            long j10 = 0;
-            long j11 = 0;
-            while (true) {
-                j = j3;
-                if (i12 >= i11) {
-                    break;
-                }
-                Long m16762j1 = AbstractC1097nl.m16762j1("/sys/devices/system/cpu/cpu" + i12 + "/cpufreq/cpuinfo_min_freq");
-                Long m16762j12 = AbstractC1097nl.m16762j1("/sys/devices/system/cpu/cpu" + i12 + "/cpufreq/cpuinfo_cur_freq");
-                Long m16762j13 = AbstractC1097nl.m16762j1("/sys/devices/system/cpu/cpu" + i12 + "/cpufreq/cpuinfo_max_freq");
-                Long m16762j14 = AbstractC1097nl.m16762j1("/sys/devices/system/cpu/cpu" + i12 + "/cpu_capacity");
-                sb.append("#");
-                sb.append(i12);
-                sb.append(" ");
-                if (m16762j1 != null) {
-                    sb.append("min=");
-                    long longValue = m16762j1.longValue();
-                    i3 = i12;
-                    sb.append(longValue / 1000);
-                    sb.append(" ");
-                    j5++;
-                    j4 = (m16762j1.longValue() / 1000) + j4;
-                } else {
-                    i3 = i12;
-                }
-                if (m16762j12 != null) {
-                    sb.append("cur=");
-                    j2 = j4;
-                    sb.append(m16762j12.longValue() / 1000);
-                    sb.append(" ");
-                    j6 += m16762j12.longValue() / 1000;
-                    j7++;
-                } else {
-                    j2 = j4;
-                }
-                if (m16762j13 != null) {
-                    sb.append("max=");
-                    sb.append(m16762j13.longValue() / 1000);
-                    sb.append(" ");
-                    j8 = (m16762j13.longValue() / 1000) + j8;
-                    j9++;
-                }
-                if (m16762j14 != null) {
-                    sb.append("cpc=");
-                    sb.append(m16762j14);
-                    sb.append(" ");
-                    j10 = m16762j14.longValue() + j10;
-                    j11++;
-                }
-                sb.append("\n");
-                i12 = i3 + 1;
-                j3 = j;
-                j4 = j2;
-            }
-            long j12 = j4;
-            StringBuilder sb2 = new StringBuilder();
-            sb2.append(Build.MANUFACTURER);
-            sb2.append(", ");
-            sb2.append(Build.MODEL);
-            sb2.append(" (");
-            sb2.append(Build.PRODUCT);
-            sb2.append(", ");
-            sb2.append(Build.DEVICE);
-            sb2.append(")  (android ");
-            int i13 = Build.VERSION.SDK_INT;
-            sb2.append(i13);
-            sb2.append(")\n");
-            if (i13 >= 31) {
-                sb2.append("SoC: ");
-                sb2.append(Build.SOC_MANUFACTURER);
-                sb2.append(", ");
-                sb2.append(Build.SOC_MODEL);
-                sb2.append("\n");
-            }
-            String m16767k1 = AbstractC1097nl.m16767k1("/sys/kernel/gpu/gpu_model");
-            if (m16767k1 != null) {
-                sb2.append("GPU: ");
-                sb2.append(m16767k1);
-                Long m16762j15 = AbstractC1097nl.m16762j1("/sys/kernel/gpu/gpu_min_clock");
-                Long m16762j16 = AbstractC1097nl.m16762j1("/sys/kernel/gpu/gpu_mm_min_clock");
-                Long m16762j17 = AbstractC1097nl.m16762j1("/sys/kernel/gpu/gpu_max_clock");
-                if (m16762j15 != null) {
-                    sb2.append(", min=");
-                    long longValue2 = m16762j15.longValue();
-                    l = m16762j16;
-                    sb2.append(longValue2 / 1000);
-                } else {
-                    l = m16762j16;
-                }
-                if (l != null) {
-                    sb2.append(", mmin=");
-                    sb2.append(l.longValue() / 1000);
-                }
-                if (m16762j17 != null) {
-                    sb2.append(", max=");
-                    sb2.append(m16762j17.longValue() / 1000);
-                }
-                sb2.append("\n");
-            }
-            ConfigurationInfo deviceConfigurationInfo = ((ActivityManager) AbstractApplicationC1159a.f50188b.getSystemService("activity")).getDeviceConfigurationInfo();
-            sb2.append("GLES Version: ");
-            sb2.append(deviceConfigurationInfo.getGlEsVersion());
-            sb2.append("\nMemory: class=");
-            sb2.append(AbstractC1097nl.m16761j0(memoryClass << 20, false, false));
-            ActivityManager.MemoryInfo memoryInfo = new ActivityManager.MemoryInfo();
-            ((ActivityManager) AbstractApplicationC1159a.f50188b.getSystemService("activity")).getMemoryInfo(memoryInfo);
-            sb2.append(", total=");
-            sb2.append(AbstractC1097nl.m16761j0(memoryInfo.totalMem, false, false));
-            sb2.append(", avail=");
-            sb2.append(AbstractC1097nl.m16761j0(memoryInfo.availMem, false, false));
-            sb2.append(", low?=");
-            sb2.append(memoryInfo.lowMemory);
-            sb2.append(" (threshold=");
-            sb2.append(AbstractC1097nl.m16761j0(memoryInfo.threshold, false, false));
-            sb2.append(")\nCurrent class: ");
-            sb2.append(gba.m8856x(gba.m8847o()));
-            sb2.append(", measured: ");
-            sb2.append(gba.m8856x(gba.m8854v()));
-            if (i13 >= 31) {
-                sb2.append(", suggest=");
-                sb2.append(Build.VERSION.MEDIA_PERFORMANCE_CLASS);
-            }
-            sb2.append("\n");
-            sb2.append(i11);
-            sb2.append(" CPUs");
-            if (j5 > j) {
-                sb2.append(", avgMinFreq=");
-                sb2.append(j12 / j5);
-            }
-            if (j7 > j) {
-                sb2.append(", avgCurFreq=");
-                sb2.append(j6 / j7);
-            }
-            if (j9 > j) {
-                sb2.append(", avgMaxFreq=");
-                sb2.append(j8 / j9);
-            }
-            if (j11 > j) {
-                sb2.append(", avgCapacity=");
-                sb2.append(j10 / j11);
-            }
-            sb2.append("\n");
-            sb2.append((CharSequence) sb);
-            ProfileActivity.m19989W2("video/avc", sb2);
-            ProfileActivity.m19989W2("video/hevc", sb2);
-            ProfileActivity.m19989W2("video/x-vnd.on2.vp8", sb2);
-            ProfileActivity.m19989W2("video/x-vnd.on2.vp9", sb2);
-            this.f57543c.showDialog(new on8(this, this.f57543c.getParentActivity(), sb2.toString()));
-        } catch (Exception unused) {
+            bitmap = BitmapFactory.decodeFile(new File(AbstractApplicationC1159a.m19108g(), "cthumb" + this.f59815h + ".jpg").getAbsolutePath());
+        } catch (Throwable unused) {
+            bitmap = null;
+        }
+        if (bitmap == null || bitmap.getPixel(0, 0) == 0) {
+            imageView.setImageResource(R.drawable.icplaceholder);
+        } else {
+            imageView.setImageBitmap(bitmap);
+        }
+        if (!z2) {
+            imageView.setAlpha(1.0f);
+            imageView.setVisibility(0);
+        } else {
+            imageView.setVisibility(0);
+            imageView.setAlpha(0.0f);
+            imageView.animate().alpha(1.0f).setDuration(250L).start();
         }
     }
 
-    @Override // p000.x39
-    /* renamed from: h */
-    public final boolean mo103h(int i, View view) {
-        String str;
-        int i2;
-        String str2;
-        int i3;
-        char c;
-        String str3;
-        ProfileActivity profileActivity = this.f57543c;
-        if (i != profileActivity.f53547A3) {
-            if (i >= profileActivity.f53943x4 && i < profileActivity.f53951y4) {
-                boolean isEmpty = profileActivity.f53567D2.isEmpty();
-                ArrayList arrayList = profileActivity.f53705U4;
-                return profileActivity.mo1032g(!isEmpty ? (TLRPC.ChatParticipant) arrayList.get(((Integer) profileActivity.f53567D2.get(i - profileActivity.f53943x4)).intValue()) : (TLRPC.ChatParticipant) arrayList.get(i - profileActivity.f53943x4), true, false, view);
+    @Override // android.view.ViewGroup, android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        if (this.f59791H < 1.0f) {
+            Point point = AbstractC0361gm.f23080q;
+            int i = point.x;
+            int i2 = point.y + AbstractC0361gm.f23072m + AbstractC0361gm.f23074n;
+            float m8796M = AbstractC0361gm.m8796M(28.0f) - (AbstractC0361gm.m8796M(28.0f) * this.f59791H);
+            this.f59798O.reset();
+            Path path = this.f59798O;
+            float m8796M2 = this.f59796M + AbstractC0361gm.m8796M(33.5f);
+            float m8796M3 = this.f59797N + AbstractC0361gm.m8796M(26.6f);
+            float m8796M4 = AbstractC0361gm.m8796M(26.0f);
+            Path.Direction direction = Path.Direction.CW;
+            path.addCircle(m8796M2, m8796M3, m8796M4, direction);
+            int m8796M5 = AbstractC0361gm.m8796M(52.0f);
+            int m8796M6 = AbstractC0361gm.m8796M(52.0f);
+            int m8863Z1 = AbstractC0361gm.m8863Z1(this.f59791H, m8796M5, i);
+            int m8863Z12 = AbstractC0361gm.m8863Z1(this.f59791H, m8796M6, i2);
+            float m8796M7 = this.f59794K - ((1.0f - this.f59791H) * AbstractC0361gm.m8796M(20.0f));
+            float m8796M8 = this.f59795L - ((1.0f - this.f59791H) * AbstractC0361gm.m8796M(51.0f));
+            this.f59798O.addRoundRect(m8796M7, m8796M8, m8796M7 + m8863Z1, m8796M8 + m8863Z12, m8796M, m8796M, direction);
+            canvas.clipPath(this.f59798O);
+        }
+        if (this.f59793J > 0.0f) {
+            int[] floatingViewLocation = getFloatingViewLocation();
+            float f = this.f59793J;
+            int i3 = (int) (floatingViewLocation[0] * f);
+            int i4 = (int) (floatingViewLocation[1] * f);
+            int i5 = floatingViewLocation[2];
+            float m10316A = hb4.m10316A(1.0f, f, r5 - i5, i5) / AbstractC0361gm.f23080q.x;
+            this.f59798O.reset();
+            this.f59798O.addRoundRect(0.0f, 0.0f, getWidth() * m10316A, getHeight() * m10316A, AbstractC0361gm.m8796M(6.0f), AbstractC0361gm.m8796M(6.0f), Path.Direction.CW);
+            canvas.translate(i3, i4);
+            canvas.clipPath(this.f59798O);
+            canvas.scale(m10316A, m10316A);
+        }
+        super.dispatchDraw(canvas);
+    }
+
+    /* renamed from: e */
+    public final void m23137e() {
+        int i = this.f59819w;
+        e8f[] e8fVarArr = this.f59813e;
+        e8f e8fVar = e8fVarArr[i];
+        e8f e8fVar2 = i < e8fVarArr.length - 1 ? e8fVarArr[i + 1] : null;
+        float measuredWidth = (e8fVar.getMeasuredWidth() / 2) + e8fVar.getLeft();
+        float measuredWidth2 = (getMeasuredWidth() / 2) - measuredWidth;
+        if (e8fVar2 != null) {
+            measuredWidth2 -= (((e8fVar2.getMeasuredWidth() / 2) + e8fVar2.getLeft()) - measuredWidth) * this.f59818s;
+        }
+        int i2 = 0;
+        while (true) {
+            float f = 0.7f;
+            if (i2 >= e8fVarArr.length) {
+                break;
             }
-            if (i != profileActivity.f53711V2) {
-                if (i == profileActivity.f53608I3) {
-                    profileActivity.m20111X1(i, view);
-                    return true;
+            int i3 = this.f59819w;
+            float f2 = 0.9f;
+            if (i2 >= i3 && i2 <= i3 + 1) {
+                float f3 = this.f59818s;
+                float f4 = 0.3f * f3;
+                if (i2 == i3) {
+                    f = 1.0f - f4;
+                    f2 = 1.0f - (f3 * 0.1f);
+                } else {
+                    f = 0.7f + f4;
+                    f2 = 0.9f + (f3 * 0.1f);
                 }
-                if (profileActivity.m20114Y1(i, view)) {
-                    return true;
-                }
-                return profileActivity.m20169q3(view.getWidth() / 2.0f, (int) (view.getHeight() * 0.75f), i, view);
             }
-            if (profileActivity.m20114Y1(i, view)) {
-                return true;
-            }
-            TLRPC.UserFull userFull = profileActivity.f53933w2;
-            if (userFull == null) {
-                return false;
-            }
-            try {
-                AbstractC1097nl.m16745g(UserInfoActivity.m20339d0(userFull.birthday));
-                a01.m10b0(profileActivity).m47i(s76.m24195M0(2131753701, null)).mo22340j();
-                return true;
-            } catch (Exception e) {
-                f84.m7252g(e);
-                return true;
+            e8fVarArr[i2].setAlpha(f);
+            e8fVarArr[i2].setScaleX(f2);
+            e8fVarArr[i2].setScaleY(f2);
+            e8fVarArr[i2].setTranslationX(measuredWidth2);
+            i2++;
+        }
+        this.f59811c.invalidate();
+        if (this.f59820x == 0) {
+            e8fVarArr[2].setAlpha(this.f59818s * 0.7f);
+        }
+        if (this.f59820x == 2) {
+            float f5 = this.f59818s;
+            if (f5 > 0.0f) {
+                e8fVarArr[0].setAlpha((1.0f - f5) * 0.7f);
+            } else {
+                e8fVarArr[0].setAlpha(0.0f);
             }
         }
-        int i4 = this.f57541a + 1;
-        this.f57541a = i4;
-        if (i4 < 2) {
-            boolean z = cy0.f10488a;
-            try {
-                Toast.makeText(profileActivity.getParentActivity(), s76.m24195M0(2131751583, "DebugMenuLongPress"), 0).show();
-                return true;
-            } catch (Exception e2) {
-                f84.m7252g(e2);
-                return true;
+        if (this.f59820x == 1) {
+            if (this.f59821y == 0) {
+                e8fVarArr[2].setAlpha(this.f59818s * 0.7f);
+            }
+            if (this.f59821y == 2) {
+                e8fVarArr[0].setAlpha((1.0f - this.f59818s) * 0.7f);
             }
         }
-        AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(0, profileActivity.f53544A0, profileActivity.getParentActivity());
-        String m24195M0 = s76.m24195M0(2131751604, null);
-        DialogC1536sd dialogC1536sd = alertDialog$Builder.f50649a;
-        dialogC1536sd.f66220S = m24195M0;
-        String m24195M02 = s76.m24195M0(2131751587, null);
-        String m24195M03 = s76.m24195M0(2131751581, null);
-        String m24195M04 = s76.m24195M0(2131751580, null);
-        String m24195M05 = s76.m24195M0(2131751579, null);
-        if (cy0.f10488a) {
-            str = "DebugMenuDisableLogs";
-            i2 = 2131751597;
-        } else {
-            str = "DebugMenuEnableLogs";
-            i2 = 2131751589;
+    }
+
+    public int[] getFloatingViewLocation() {
+        return null;
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public final void onAttachedToWindow() {
+        super.onAttachedToWindow();
+        VoIPService sharedInstance = VoIPService.getSharedInstance();
+        if (sharedInstance != null) {
+            sharedInstance.registerStateListener(this);
         }
-        String m24195M06 = s76.m24195M0(i2, str);
-        if (gba.f22036u0) {
-            str2 = "DebugMenuDisableCamera";
-            i3 = 2131751598;
-        } else {
-            str2 = "DebugMenuEnableCamera";
-            i3 = 2131751590;
+    }
+
+    @Override // org.telegram.messenger.voip.VoIPService.StateListener
+    public final void onCameraFirstFrameAvailable() {
+        if (this.f59816n) {
+            return;
         }
-        String m24195M07 = s76.m24195M0(i3, str2);
-        String m24195M08 = s76.m24195M0(2131751601, "DebugMenuClearMediaCache");
-        String m24195M09 = s76.m24195M0(2131751603, null);
-        AbstractApplicationC1159a.m18190r();
-        String m24195M010 = s76.m24195M0(2131751602, "DebugMenuCheckAppUpdate");
-        String m24195M011 = s76.m24195M0(2131751582, "DebugMenuReadAllDialogs");
-        String m24195M012 = s76.m24195M0(2131751599, null);
-        String m24195M013 = s76.m24195M0(gba.f21932E0 ? 2131751596 : 2131751588, null);
-        AbstractC1097nl.m16677S1();
-        String m24197N0 = s76.m24197N0(nn3.m16884g0(profileActivity.getParentActivity()) ? "DebugMenuDualOff" : "DebugMenuDualOn");
-        String str4 = !gba.f21973Z ? "Enable Invoice Payment" : "Disable Invoice Payment";
-        String str5 = gba.f22027r0 ? "Disabled adaptive browser colors" : "Enable adaptive browser colors";
-        String str6 = gba.f21948M0 ? "Disable video qualities debug" : "Enable video qualities debug";
-        if (Build.VERSION.SDK_INT >= 28) {
-            c = 28;
-            str3 = s76.m24195M0(gba.f21956Q0 ? 2131751595 : 2131751578, null);
-        } else {
-            c = 28;
-            str3 = null;
+        this.f59816n = true;
+        if (this.f59820x != 0) {
+            this.f59814f.animate().alpha(1.0f).setDuration(250L).start();
         }
-        String str7 = !gba.f22011m ? "Force Forum Tabs" : "Do Not Force Forum Tabs";
-        CharSequence[] charSequenceArr = new CharSequence[38];
-        charSequenceArr[0] = m24195M02;
-        charSequenceArr[1] = m24195M03;
-        charSequenceArr[2] = m24195M04;
-        charSequenceArr[3] = m24195M05;
-        charSequenceArr[4] = m24195M06;
-        charSequenceArr[5] = m24195M07;
-        charSequenceArr[6] = m24195M08;
-        charSequenceArr[7] = m24195M09;
-        charSequenceArr[8] = null;
-        charSequenceArr[9] = m24195M010;
-        charSequenceArr[10] = m24195M011;
-        charSequenceArr[11] = null;
-        charSequenceArr[12] = null;
-        charSequenceArr[13] = null;
-        charSequenceArr[14] = null;
-        charSequenceArr[15] = m24195M012;
-        charSequenceArr[16] = m24195M013;
-        charSequenceArr[17] = null;
-        charSequenceArr[18] = null;
-        charSequenceArr[19] = null;
-        charSequenceArr[20] = null;
-        charSequenceArr[21] = null;
-        charSequenceArr[22] = null;
-        charSequenceArr[23] = m24197N0;
-        charSequenceArr[24] = null;
-        charSequenceArr[25] = null;
-        charSequenceArr[26] = str4;
-        charSequenceArr[27] = null;
-        charSequenceArr[c] = null;
-        charSequenceArr[29] = null;
-        charSequenceArr[30] = null;
-        charSequenceArr[31] = null;
-        charSequenceArr[32] = str5;
-        charSequenceArr[33] = str6;
-        charSequenceArr[34] = str3;
-        charSequenceArr[35] = "Reload app config";
-        charSequenceArr[36] = str7;
-        charSequenceArr[37] = "Make Memory Dump";
-        alertDialog$Builder.m18795e(charSequenceArr, new DialogInterfaceOnClickListenerC1762yh((Object) this, (Object) this.f57542b, (byte) 9));
-        alertDialog$Builder.m18797g(s76.m24195M0(2131752563, "Cancel"), null);
-        profileActivity.showDialog(dialogC1536sd);
+    }
+
+    @Override // org.telegram.messenger.voip.VoIPService.StateListener
+    public final void onCameraSwitch(boolean z) {
+        if (VoIPService.getSharedInstance() != null) {
+            this.f59814f.f74720d.setMirror(VoIPService.getSharedInstance().isFrontFaceCamera());
+        }
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public final void onDetachedFromWindow() {
+        super.onDetachedFromWindow();
+        VoIPService sharedInstance = VoIPService.getSharedInstance();
+        if (sharedInstance != null) {
+            sharedInstance.unregisterStateListener(this);
+        }
+    }
+
+    @Override // android.widget.FrameLayout, android.view.ViewGroup, android.view.View
+    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
+        super.onLayout(z, i, i2, i3, i4);
+        m23137e();
+    }
+
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        super.onMeasure(i, i2);
+        measureChildWithMargins(this.f59812d, 0, 0, View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(64.0f), TLObject.FLAG_30), 0);
+    }
+
+    @Override // android.view.View
+    public final boolean onTouchEvent(MotionEvent motionEvent) {
         return true;
+    }
+
+    public void setBottomPadding(int i) {
+        ((FrameLayout.LayoutParams) this.f59811c.getLayoutParams()).bottomMargin = AbstractC0361gm.m8796M(80.0f) + i;
+        ((FrameLayout.LayoutParams) this.f59812d.getLayoutParams()).bottomMargin = i;
+    }
+
+    @Override // org.telegram.messenger.voip.VoIPService.StateListener
+    public final void onAudioSettingsChanged() {
+    }
+
+    @Override // org.telegram.messenger.voip.VoIPService.StateListener
+    public final void onScreenOnChange(boolean z) {
+    }
+
+    @Override // org.telegram.messenger.voip.VoIPService.StateListener
+    public final void onSignalBarsCountChanged(int i) {
+    }
+
+    @Override // org.telegram.messenger.voip.VoIPService.StateListener
+    public final void onStateChanged(int i) {
+    }
+
+    @Override // org.telegram.messenger.voip.VoIPService.StateListener
+    public final void onVideoAvailableChange(boolean z) {
+    }
+
+    @Override // org.telegram.messenger.voip.VoIPService.StateListener
+    public final void onMediaStateUpdated(int i, int i2) {
     }
 }

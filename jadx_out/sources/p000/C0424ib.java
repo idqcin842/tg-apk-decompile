@@ -1,172 +1,359 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.PorterDuff;
-import android.text.SpannableStringBuilder;
-import android.view.View;
-import android.widget.FrameLayout;
-import android.widget.ImageView;
-import java.util.HashSet;
-import org.telegram.messenger.web.R;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import java.io.EOFException;
+import java.util.List;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: ib */
-/* loaded from: classes2.dex */
-public final class C0424ib extends FrameLayout implements zjb {
+/* loaded from: classes.dex */
+public final class C0424ib implements y44 {
 
     /* renamed from: a */
-    public final qb0 f29575a;
+    public final int f29774a;
 
     /* renamed from: b */
-    public final oia f29576b;
+    public final C0939jb f29775b;
 
     /* renamed from: c */
-    public final oia f29577c;
+    public final zx7 f29776c;
 
     /* renamed from: d */
-    public final e90 f29578d;
+    public final zx7 f29777d;
 
     /* renamed from: e */
-    public final ImageView f29579e;
+    public final kb1 f29778e;
 
     /* renamed from: f */
-    public TLRPC.Chat f29580f;
+    public a54 f29779f;
+
+    /* renamed from: g */
+    public long f29780g;
 
     /* renamed from: h */
-    public boolean f29581h;
+    public long f29781h;
 
-    /* renamed from: n */
-    public final int f29582n;
+    /* renamed from: i */
+    public int f29782i;
 
-    /* renamed from: r */
-    public final yd2 f29583r;
+    /* renamed from: j */
+    public boolean f29783j;
 
-    /* renamed from: s */
-    public int f29584s;
+    /* renamed from: k */
+    public boolean f29784k;
 
-    public C0424ib(Context context, View.OnClickListener onClickListener, boolean z, int i) {
-        super(context);
-        this.f29582n = e7c.f14729t0;
-        this.f29578d = new e90((ckb) null);
-        qb0 qb0Var = new qb0(context);
-        this.f29575a = qb0Var;
-        qb0Var.setRoundRadius(AbstractC1097nl.m16645M(24.0f));
-        boolean z2 = s76.f65639a0;
-        addView(qb0Var, ame.m1237d(48, 48.0f, (z2 ? 5 : 3) | 48, z2 ? 0.0f : i + 12, 6.0f, z2 ? i + 12 : 0.0f, 6.0f));
-        if (z) {
-            yd2 yd2Var = new yd2(21, null, context);
-            this.f29583r = yd2Var;
-            yd2Var.m31488b(-1, gkb.f23741d6, gkb.f23909k7);
-            yd2Var.setDrawUnchecked(false);
-            yd2Var.setDrawBackgroundAsArc(3);
-            boolean z3 = s76.f65639a0;
-            addView(yd2Var, ame.m1237d(24, 24.0f, (z3 ? 5 : 3) | 48, z3 ? 0.0f : i + 42, 32.0f, z3 ? i + 42 : 0.0f, 0.0f));
+    /* renamed from: l */
+    public boolean f29785l;
+
+    public C0424ib(int i) {
+        this.f29774a = (i & 2) != 0 ? i | 1 : i;
+        this.f29775b = new C0939jb(0, null, "audio/mp4a-latm", true);
+        this.f29776c = new zx7(2048);
+        this.f29782i = -1;
+        this.f29781h = -1L;
+        zx7 zx7Var = new zx7(10);
+        this.f29777d = zx7Var;
+        byte[] bArr = zx7Var.f94563a;
+        this.f29778e = new kb1(bArr.length, bArr);
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:10:0x00c5  */
+    /* JADX WARN: Removed duplicated region for block: B:13:0x00ce  */
+    /* JADX WARN: Removed duplicated region for block: B:33:0x0126 A[RETURN] */
+    /* JADX WARN: Removed duplicated region for block: B:35:0x0128  */
+    /* JADX WARN: Removed duplicated region for block: B:44:0x00c7  */
+    /* JADX WARN: Removed duplicated region for block: B:77:0x00a8  */
+    /* JADX WARN: Removed duplicated region for block: B:79:0x00af  */
+    @Override // p000.y44
+    /* renamed from: b */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final int mo2103b(z44 z44Var, kz0 kz0Var) {
+        long j;
+        int i;
+        int i2;
+        long j2;
+        long j3;
+        boolean z;
+        boolean z2;
+        C0939jb c0939jb;
+        boolean z3;
+        this.f29779f.getClass();
+        long j4 = ((i73) z44Var).f29434c;
+        int i3 = this.f29774a;
+        int i4 = i3 & 2;
+        int i5 = 0;
+        if (i4 != 0 || ((i3 & 1) != 0 && j4 != -1)) {
+            kb1 kb1Var = this.f29778e;
+            zx7 zx7Var = this.f29777d;
+            if (!this.f29783j) {
+                this.f29782i = -1;
+                i73 i73Var = (i73) z44Var;
+                i73Var.f29437f = 0;
+                j = 0;
+                if (i73Var.f29435d == 0) {
+                    m11695g(i73Var);
+                }
+                i = 0;
+                while (true) {
+                    try {
+                        try {
+                            i73 i73Var2 = (i73) z44Var;
+                            if (!i73Var2.mo11519i(zx7Var.f94563a, i5, 2, true)) {
+                                break;
+                            }
+                            zx7Var.m34372N(i5);
+                            if (((zx7Var.m34366H() & 65526) == 65520 ? 1 : i5) != 0) {
+                                if (!i73Var2.mo11519i(zx7Var.f94563a, i5, 4, true)) {
+                                    break;
+                                }
+                                kb1Var.m14310l(14);
+                                int m14304f = kb1Var.m14304f(13);
+                                if (m14304f > 6) {
+                                    j3 = j + m14304f;
+                                    i++;
+                                    if (i == 1000) {
+                                        break;
+                                    }
+                                    try {
+                                        if (!i73Var2.m11511a(m14304f - 6, true)) {
+                                            break;
+                                        }
+                                        j = j3;
+                                        i5 = 0;
+                                    } catch (EOFException unused) {
+                                    }
+                                } else {
+                                    j2 = j;
+                                    try {
+                                        this.f29783j = true;
+                                        throw dy7.m5569a("Malformed ADTS stream", null);
+                                    } catch (EOFException unused2) {
+                                        j = j2;
+                                        i73Var.f29437f = 0;
+                                        if (i <= 0) {
+                                        }
+                                        this.f29783j = true;
+                                        zx7 zx7Var2 = this.f29776c;
+                                        int read = ((i73) z44Var).read(zx7Var2.f94563a, 0, 2048);
+                                        if (read == i2) {
+                                        }
+                                        z2 = this.f29785l;
+                                        C0939jb c0939jb2 = this.f29775b;
+                                        if (!z2) {
+                                        }
+                                        c0939jb = c0939jb2;
+                                        z3 = true;
+                                        if (z) {
+                                        }
+                                    }
+                                }
+                            } else {
+                                i = i5;
+                                break;
+                            }
+                        } catch (EOFException unused3) {
+                        }
+                    } catch (EOFException unused4) {
+                    }
+                }
+                i73Var.f29437f = 0;
+                if (i <= 0) {
+                    this.f29782i = (int) (j / i);
+                    i2 = -1;
+                } else {
+                    i2 = -1;
+                    this.f29782i = -1;
+                }
+                this.f29783j = true;
+                zx7 zx7Var22 = this.f29776c;
+                int read2 = ((i73) z44Var).read(zx7Var22.f94563a, 0, 2048);
+                z = read2 == i2;
+                z2 = this.f29785l;
+                C0939jb c0939jb22 = this.f29775b;
+                if (!z2) {
+                    boolean z4 = (i3 & 1) != 0 && this.f29782i > 0;
+                    if (!z4 || c0939jb22.f33755s != -9223372036854775807L || z) {
+                        if (z4) {
+                            long j5 = c0939jb22.f33755s;
+                            if (j5 != -9223372036854775807L) {
+                                a54 a54Var = this.f29779f;
+                                boolean z5 = i4 != 0;
+                                int i6 = this.f29782i;
+                                c0939jb = c0939jb22;
+                                a54Var.mo220f1(new wq2(j4, this.f29781h, (int) (((i6 << 3) * 1000000) / j5), i6, z5, true));
+                                z3 = true;
+                                this.f29785l = true;
+                                if (z) {
+                                    return -1;
+                                }
+                                zx7Var22.m34372N(0);
+                                zx7Var22.m34371M(read2);
+                                if (!this.f29784k) {
+                                    c0939jb.f33757u = this.f29780g;
+                                    this.f29784k = z3;
+                                }
+                                c0939jb.mo3378b(zx7Var22);
+                                return 0;
+                            }
+                        }
+                        c0939jb = c0939jb22;
+                        this.f29779f.mo220f1(new za0(-9223372036854775807L));
+                        z3 = true;
+                        this.f29785l = true;
+                        if (z) {
+                        }
+                    }
+                }
+                c0939jb = c0939jb22;
+                z3 = true;
+                if (z) {
+                }
+            }
         }
-        oia oiaVar = new oia(context);
-        this.f29576b = oiaVar;
-        elb.m6693V(oiaVar, gkb.f23207G6, null);
-        oiaVar.setTextSize(17);
-        oiaVar.setGravity((s76.f65639a0 ? 5 : 3) | 48);
-        boolean z4 = s76.f65639a0;
-        addView(oiaVar, ame.m1237d(-1, 20.0f, (z4 ? 5 : 3) | 48, z4 ? 62 : i + 73, 9.5f, z4 ? i + 73 : 62, 0.0f));
-        oia oiaVar2 = new oia(context);
-        this.f29577c = oiaVar2;
-        oiaVar2.setTextSize(14);
-        int i2 = gkb.f24244y6;
-        elb.m6693V(oiaVar2, i2, null);
-        oiaVar2.setLinkTextColor(gkb.m9656x0(null, gkb.f23278J6, false));
-        oiaVar2.setGravity((s76.f65639a0 ? 5 : 3) | 48);
-        boolean z5 = s76.f65639a0;
-        addView(oiaVar2, ame.m1237d(-1, 20.0f, (z5 ? 5 : 3) | 48, z5 ? 62 : i + 73, 32.5f, z5 ? i + 73 : 62, 6.0f));
-        ImageView imageView = new ImageView(context);
-        this.f29579e = imageView;
-        imageView.setScaleType(ImageView.ScaleType.CENTER);
-        imageView.setImageResource(R.drawable.msg_panel_clear);
-        imageView.setOnClickListener(onClickListener);
-        int i3 = gkb.f23861i6;
-        tc0 m9602f0 = gkb.m9602f0(gkb.m9656x0(null, i3, false), 1, -1);
-        alb m6683L = elb.m6683L(i3);
-        imageView.setBackground(m9602f0);
-        elb.m6709j(imageView, m9602f0, null, m6683L, null);
-        elb.m6717r(imageView, i2, null, PorterDuff.Mode.MULTIPLY);
-        boolean z6 = s76.f65639a0;
-        addView(imageView, ame.m1237d(48, 48.0f, (z6 ? 3 : 5) | 48, z6 ? 7.0f : 0.0f, 6.0f, z6 ? 0.0f : 7.0f, 0.0f));
+        i2 = -1;
+        zx7 zx7Var222 = this.f29776c;
+        int read22 = ((i73) z44Var).read(zx7Var222.f94563a, 0, 2048);
+        if (read22 == i2) {
+        }
+        z2 = this.f29785l;
+        C0939jb c0939jb222 = this.f29775b;
+        if (!z2) {
+        }
+        c0939jb = c0939jb222;
+        z3 = true;
+        if (z) {
+        }
+        j = j3;
+        i73Var.f29437f = 0;
+        if (i <= 0) {
+        }
+        this.f29783j = true;
+        zx7 zx7Var2222 = this.f29776c;
+        int read222 = ((i73) z44Var).read(zx7Var2222.f94563a, 0, 2048);
+        if (read222 == i2) {
+        }
+        z2 = this.f29785l;
+        C0939jb c0939jb2222 = this.f29775b;
+        if (!z2) {
+        }
+        c0939jb = c0939jb2222;
+        z3 = true;
+        if (z) {
+        }
+        j2 = j;
+        j = j2;
+        i73Var.f29437f = 0;
+        if (i <= 0) {
+        }
+        this.f29783j = true;
+        zx7 zx7Var22222 = this.f29776c;
+        int read2222 = ((i73) z44Var).read(zx7Var22222.f94563a, 0, 2048);
+        if (read2222 == i2) {
+        }
+        z2 = this.f29785l;
+        C0939jb c0939jb22222 = this.f29775b;
+        if (!z2) {
+        }
+        c0939jb = c0939jb22222;
+        z3 = true;
+        if (z) {
+        }
     }
 
-    /* renamed from: a */
-    public final void m11583a(TLRPC.Chat chat, boolean z) {
-        String m22210m = AbstractC1442pw.m22210m(new StringBuilder(), d97.m5125s1(this.f29582n).f11826P2, "/");
-        this.f29580f = chat;
-        e90 e90Var = this.f29578d;
-        e90Var.m6265p(chat);
-        this.f29576b.mo17750l(chat.title, false);
-        SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder(m22210m + ha2.m10338K(chat, false));
-        spannableStringBuilder.setSpan(new k4c("", (zib) null), m22210m.length(), spannableStringBuilder.length(), 33);
-        this.f29577c.mo17750l(spannableStringBuilder, false);
-        this.f29575a.m22579g(chat, e90Var);
-        this.f29581h = z;
-    }
-
-    public TLRPC.Chat getCurrentChannel() {
-        return this.f29580f;
-    }
-
-    public ImageView getDeleteButton() {
-        return this.f29579e;
-    }
-
-    public oia getNameTextView() {
-        return this.f29576b;
-    }
-
-    public oia getStatusTextView() {
-        return this.f29577c;
-    }
-
-    @Override // android.view.View
-    public final boolean hasOverlappingRendering() {
+    @Override // p000.y44
+    /* renamed from: c */
+    public final boolean mo2104c(z44 z44Var) {
+        i73 i73Var = (i73) z44Var;
+        int m11695g = m11695g(i73Var);
+        int i = m11695g;
+        int i2 = 0;
+        int i3 = 0;
+        do {
+            zx7 zx7Var = this.f29777d;
+            i73Var.mo11519i(zx7Var.f94563a, 0, 2, false);
+            zx7Var.m34372N(0);
+            if ((zx7Var.m34366H() & 65526) == 65520) {
+                i2++;
+                if (i2 >= 4 && i3 > 188) {
+                    return true;
+                }
+                i73Var.mo11519i(zx7Var.f94563a, 0, 4, false);
+                kb1 kb1Var = this.f29778e;
+                kb1Var.m14310l(14);
+                int m14304f = kb1Var.m14304f(13);
+                if (m14304f <= 6) {
+                    i++;
+                    i73Var.f29437f = 0;
+                    i73Var.m11511a(i, false);
+                } else {
+                    i73Var.m11511a(m14304f - 6, false);
+                    i3 += m14304f;
+                }
+            } else {
+                i++;
+                i73Var.f29437f = 0;
+                i73Var.m11511a(i, false);
+            }
+            i2 = 0;
+            i3 = 0;
+        } while (i - m11695g < 8192);
         return false;
     }
 
-    @Override // android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M((this.f29581h ? 12 : 0) + 60), TLObject.FLAG_30));
+    @Override // p000.y44
+    /* renamed from: d */
+    public final void mo2105d(long j, long j2) {
+        this.f29784k = false;
+        this.f29775b.mo3379c();
+        this.f29780g = j2;
     }
 
-    @Override // p000.zjb
-    public final void updateColors() {
+    @Override // p000.y44
+    /* renamed from: e */
+    public final List mo2106e() {
+        hk4 hk4Var = kn5.f38170b;
+        return s79.f68631e;
+    }
+
+    @Override // p000.y44
+    /* renamed from: f */
+    public final void mo2107f(a54 a54Var) {
+        this.f29779f = a54Var;
+        this.f29775b.mo3383g(a54Var, new fqe(0, 1));
+        a54Var.mo221u0();
+    }
+
+    /* renamed from: g */
+    public final int m11695g(i73 i73Var) {
         int i = 0;
-        int i2 = 0;
         while (true) {
-            try {
-                int[] iArr = gkb.f24030p8;
-                if (i >= iArr.length) {
-                    break;
-                }
-                i2 = (i2 * 31) + gkb.m9656x0(null, iArr[i], false);
-                i++;
-            } catch (Exception e) {
-                f84.m7252g(e);
-                return;
+            zx7 zx7Var = this.f29777d;
+            i73Var.mo11519i(zx7Var.f94563a, 0, 10, false);
+            zx7Var.m34372N(0);
+            if (zx7Var.m34362D() != 4801587) {
+                break;
             }
+            zx7Var.m34373O(3);
+            int m34396z = zx7Var.m34396z();
+            i += m34396z + 10;
+            i73Var.m11511a(m34396z, false);
         }
-        if (i2 != this.f29584s) {
-            this.f29584s = i2;
-            TLRPC.Chat chat = this.f29580f;
-            if (chat != null) {
-                this.f29578d.m6265p(chat);
-                this.f29575a.invalidate();
-            }
+        i73Var.f29437f = 0;
+        i73Var.m11511a(i, false);
+        if (this.f29781h == -1) {
+            this.f29781h = i;
         }
-        oia oiaVar = this.f29577c;
-        if (oiaVar != null) {
-            oiaVar.setLinkTextColor(gkb.m9656x0(null, gkb.f23278J6, false));
-        }
+        return i;
     }
 
-    @Override // p000.zjb
-    public final void addColorKeys(HashSet hashSet) {
+    @Override // p000.y44
+    /* renamed from: a */
+    public final y44 mo2102a() {
+        return this;
+    }
+
+    @Override // p000.y44
+    public final void release() {
     }
 }

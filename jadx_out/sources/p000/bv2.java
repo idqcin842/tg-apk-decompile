@@ -6,175 +6,175 @@ import java.util.concurrent.locks.LockSupport;
 import org.telegram.tgnet.ConnectionsManager;
 import sun.misc.Unsafe;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class bv2 extends Thread {
 
     /* renamed from: r */
-    public static final /* synthetic */ AtomicIntegerFieldUpdater f6859r = AtomicIntegerFieldUpdater.newUpdater(bv2.class, "workerCtl$volatile");
+    public static final /* synthetic */ AtomicIntegerFieldUpdater f6443r = AtomicIntegerFieldUpdater.newUpdater(bv2.class, "workerCtl$volatile");
 
     /* renamed from: s */
-    public static final /* synthetic */ long f6860s = AbstractC1556sx.f67886a.objectFieldOffset(bv2.class.getDeclaredField("workerCtl$volatile"));
+    public static final /* synthetic */ long f6444s = AbstractC0962jy.f35513a.objectFieldOffset(bv2.class.getDeclaredField("workerCtl$volatile"));
 
     /* renamed from: a */
-    public final d0d f6861a;
+    public final hpf f6445a;
 
     /* renamed from: b */
-    public final t59 f6862b;
+    public final y69 f6446b;
 
     /* renamed from: c */
-    public cv2 f6863c;
+    public cv2 f6447c;
 
     /* renamed from: d */
-    public long f6864d;
+    public long f6448d;
 
     /* renamed from: e */
-    public long f6865e;
+    public long f6449e;
 
     /* renamed from: f */
-    public int f6866f;
+    public int f6450f;
 
     /* renamed from: h */
-    public boolean f6867h;
+    public boolean f6451h;
     private volatile int indexInArray;
 
     /* renamed from: n */
-    public final /* synthetic */ dv2 f6868n;
+    public final /* synthetic */ dv2 f6452n;
     private volatile Object nextParkedWorker;
     private volatile /* synthetic */ int workerCtl$volatile;
 
     public bv2(dv2 dv2Var, int i) {
-        this.f6868n = dv2Var;
+        this.f6452n = dv2Var;
         setDaemon(true);
         setContextClassLoader(dv2.class.getClassLoader());
-        this.f6861a = new d0d();
-        this.f6862b = new t59();
-        this.f6863c = cv2.f10177d;
-        this.nextParkedWorker = dv2.f13677w;
+        this.f6445a = new hpf();
+        this.f6446b = new y69();
+        this.f6447c = cv2.f9984d;
+        this.nextParkedWorker = dv2.f13421w;
         int nanoTime = (int) System.nanoTime();
-        this.f6866f = nanoTime == 0 ? 42 : nanoTime;
-        m3283f(i);
+        this.f6450f = nanoTime == 0 ? 42 : nanoTime;
+        m2786f(i);
     }
 
     /* renamed from: a */
-    public final dgb m3278a(boolean z) {
-        dgb m3282e;
-        dgb m3282e2;
+    public final t3e m2781a(boolean z) {
+        t3e m2785e;
+        t3e m2785e2;
         long j;
         Unsafe unsafe;
         Unsafe unsafe2;
-        cv2 cv2Var = this.f6863c;
-        dv2 dv2Var = this.f6868n;
-        dgb dgbVar = null;
-        d0d d0dVar = this.f6861a;
-        cv2 cv2Var2 = cv2.f10174a;
+        cv2 cv2Var = this.f6447c;
+        dv2 dv2Var = this.f6452n;
+        t3e t3eVar = null;
+        hpf hpfVar = this.f6445a;
+        cv2 cv2Var2 = cv2.f9981a;
         if (cv2Var != cv2Var2) {
-            AtomicLongFieldUpdater atomicLongFieldUpdater = dv2.f13675r;
+            AtomicLongFieldUpdater atomicLongFieldUpdater = dv2.f13419r;
             do {
                 j = atomicLongFieldUpdater.get(dv2Var);
                 if (((int) ((9223367638808264704L & j) >> 42)) == 0) {
-                    d0dVar.getClass();
-                    long j2 = d0d.f10874f;
+                    hpfVar.getClass();
+                    long j2 = hpf.f27729f;
                     loop1: while (true) {
-                        unsafe = AbstractC1556sx.f67886a;
-                        dgb dgbVar2 = (dgb) unsafe.getObjectVolatile(d0dVar, j2);
-                        if (dgbVar2 == null || !dgbVar2.f12597b) {
+                        unsafe = AbstractC0962jy.f35513a;
+                        t3e t3eVar2 = (t3e) unsafe.getObjectVolatile(hpfVar, j2);
+                        if (t3eVar2 == null || !t3eVar2.f71118b) {
                             break;
                         }
                         do {
-                            unsafe2 = AbstractC1556sx.f67886a;
-                            if (unsafe2.compareAndSwapObject(d0dVar, d0d.f10874f, dgbVar2, (Object) null)) {
-                                dgbVar = dgbVar2;
+                            unsafe2 = AbstractC0962jy.f35513a;
+                            if (unsafe2.compareAndSwapObject(hpfVar, hpf.f27729f, t3eVar2, (Object) null)) {
+                                t3eVar = t3eVar2;
                                 break loop1;
                             }
-                        } while (unsafe2.getObjectVolatile(d0dVar, j2) == dgbVar2);
+                        } while (unsafe2.getObjectVolatile(hpfVar, j2) == t3eVar2);
                     }
-                    int intVolatile = unsafe.getIntVolatile(d0dVar, d0d.f10873e);
-                    int intVolatile2 = unsafe.getIntVolatile(d0dVar, d0d.f10875g);
+                    int intVolatile = unsafe.getIntVolatile(hpfVar, hpf.f27728e);
+                    int intVolatile2 = unsafe.getIntVolatile(hpfVar, hpf.f27730g);
                     while (true) {
-                        if (intVolatile == intVolatile2 || AbstractC1556sx.f67886a.getIntVolatile(d0dVar, d0d.f10872d) == 0) {
+                        if (intVolatile == intVolatile2 || AbstractC0962jy.f35513a.getIntVolatile(hpfVar, hpf.f27727d) == 0) {
                             break;
                         }
                         intVolatile2--;
-                        dgb m4809c = d0dVar.m4809c(intVolatile2, true);
-                        if (m4809c != null) {
-                            dgbVar = m4809c;
+                        t3e m10911c = hpfVar.m10911c(intVolatile2, true);
+                        if (m10911c != null) {
+                            t3eVar = m10911c;
                             break;
                         }
                     }
-                    if (dgbVar != null) {
-                        return dgbVar;
+                    if (t3eVar != null) {
+                        return t3eVar;
                     }
-                    dgb dgbVar3 = (dgb) dv2Var.f13683f.m638d();
-                    return dgbVar3 == null ? m3286i(1) : dgbVar3;
+                    t3e t3eVar3 = (t3e) dv2Var.f13427f.m6928d();
+                    return t3eVar3 == null ? m2789i(1) : t3eVar3;
                 }
-            } while (!dv2.f13675r.compareAndSet(dv2Var, j, j - 4398046511104L));
-            this.f6863c = cv2Var2;
+            } while (!dv2.f13419r.compareAndSet(dv2Var, j, j - 4398046511104L));
+            this.f6447c = cv2Var2;
         }
         if (z) {
-            boolean z2 = m3281d(dv2Var.f13678a << 1) == 0;
-            if (z2 && (m3282e2 = m3282e()) != null) {
-                return m3282e2;
+            boolean z2 = m2784d(dv2Var.f13422a << 1) == 0;
+            if (z2 && (m2785e2 = m2785e()) != null) {
+                return m2785e2;
             }
-            d0dVar.getClass();
-            dgb dgbVar4 = (dgb) AbstractC1556sx.m24991a(d0d.f10874f, d0dVar, null);
-            if (dgbVar4 == null) {
-                dgbVar4 = d0dVar.m4808b();
+            hpfVar.getClass();
+            t3e t3eVar4 = (t3e) AbstractC0962jy.m13899a(hpf.f27729f, hpfVar, null);
+            if (t3eVar4 == null) {
+                t3eVar4 = hpfVar.m10910b();
             }
-            if (dgbVar4 != null) {
-                return dgbVar4;
+            if (t3eVar4 != null) {
+                return t3eVar4;
             }
-            if (!z2 && (m3282e = m3282e()) != null) {
-                return m3282e;
+            if (!z2 && (m2785e = m2785e()) != null) {
+                return m2785e;
             }
         } else {
-            dgb m3282e3 = m3282e();
-            if (m3282e3 != null) {
-                return m3282e3;
+            t3e m2785e3 = m2785e();
+            if (m2785e3 != null) {
+                return m2785e3;
             }
         }
-        return m3286i(3);
+        return m2789i(3);
     }
 
     /* renamed from: b */
-    public final int m3279b() {
+    public final int m2782b() {
         return this.indexInArray;
     }
 
     /* renamed from: c */
-    public final Object m3280c() {
+    public final Object m2783c() {
         return this.nextParkedWorker;
     }
 
     /* renamed from: d */
-    public final int m3281d(int i) {
-        int i2 = this.f6866f;
+    public final int m2784d(int i) {
+        int i2 = this.f6450f;
         int i3 = i2 ^ (i2 << 13);
         int i4 = i3 ^ (i3 >> 17);
         int i5 = i4 ^ (i4 << 5);
-        this.f6866f = i5;
+        this.f6450f = i5;
         int i6 = i - 1;
         return (i6 & i) == 0 ? i5 & i6 : (i5 & ConnectionsManager.DEFAULT_DATACENTER_ID) % i;
     }
 
     /* renamed from: e */
-    public final dgb m3282e() {
-        int m3281d = m3281d(2);
-        dv2 dv2Var = this.f6868n;
-        ew4 ew4Var = dv2Var.f13683f;
-        ew4 ew4Var2 = dv2Var.f13682e;
-        if (m3281d == 0) {
-            dgb dgbVar = (dgb) ew4Var2.m638d();
-            return dgbVar != null ? dgbVar : (dgb) ew4Var.m638d();
+    public final t3e m2785e() {
+        int m2784d = m2784d(2);
+        dv2 dv2Var = this.f6452n;
+        wz4 wz4Var = dv2Var.f13427f;
+        wz4 wz4Var2 = dv2Var.f13426e;
+        if (m2784d == 0) {
+            t3e t3eVar = (t3e) wz4Var2.m6928d();
+            return t3eVar != null ? t3eVar : (t3e) wz4Var.m6928d();
         }
-        dgb dgbVar2 = (dgb) ew4Var.m638d();
-        return dgbVar2 != null ? dgbVar2 : (dgb) ew4Var2.m638d();
+        t3e t3eVar2 = (t3e) wz4Var.m6928d();
+        return t3eVar2 != null ? t3eVar2 : (t3e) wz4Var2.m6928d();
     }
 
     /* renamed from: f */
-    public final void m3283f(int i) {
+    public final void m2786f(int i) {
         StringBuilder sb = new StringBuilder();
-        sb.append(this.f6868n.f13681d);
+        sb.append(this.f6452n.f13425d);
         sb.append("-worker-");
         sb.append(i == 0 ? "TERMINATED" : String.valueOf(i));
         setName(sb.toString());
@@ -182,62 +182,62 @@ public final class bv2 extends Thread {
     }
 
     /* renamed from: g */
-    public final void m3284g(Object obj) {
+    public final void m2787g(Object obj) {
         this.nextParkedWorker = obj;
     }
 
     /* renamed from: h */
-    public final boolean m3285h(cv2 cv2Var) {
-        cv2 cv2Var2 = this.f6863c;
-        boolean z = cv2Var2 == cv2.f10174a;
+    public final boolean m2788h(cv2 cv2Var) {
+        cv2 cv2Var2 = this.f6447c;
+        boolean z = cv2Var2 == cv2.f9981a;
         if (z) {
-            dv2.f13675r.addAndGet(this.f6868n, 4398046511104L);
+            dv2.f13419r.addAndGet(this.f6452n, 4398046511104L);
         }
         if (cv2Var2 != cv2Var) {
-            this.f6863c = cv2Var;
+            this.f6447c = cv2Var;
         }
         return z;
     }
 
     /* renamed from: i */
-    public final dgb m3286i(int i) {
+    public final t3e m2789i(int i) {
         int i2;
         long j;
-        dgb dgbVar;
+        t3e t3eVar;
         long j2;
         long j3;
         Unsafe unsafe;
         int i3 = i;
-        AtomicLongFieldUpdater atomicLongFieldUpdater = dv2.f13675r;
-        dv2 dv2Var = this.f6868n;
+        AtomicLongFieldUpdater atomicLongFieldUpdater = dv2.f13419r;
+        dv2 dv2Var = this.f6452n;
         int i4 = (int) (atomicLongFieldUpdater.get(dv2Var) & 2097151);
-        dgb dgbVar2 = null;
+        t3e t3eVar2 = null;
         if (i4 < 2) {
             return null;
         }
-        int m3281d = m3281d(i4);
+        int m2784d = m2784d(i4);
         int i5 = 0;
         long j4 = Long.MAX_VALUE;
         while (i5 < i4) {
-            m3281d++;
-            if (m3281d > i4) {
-                m3281d = 1;
+            m2784d++;
+            if (m2784d > i4) {
+                m2784d = 1;
             }
-            bv2 bv2Var = (bv2) dv2Var.f13684h.m23424b(m3281d);
+            bv2 bv2Var = (bv2) dv2Var.f13428h.m22601b(m2784d);
             if (bv2Var == null || bv2Var == this) {
                 i2 = i4;
             } else {
-                d0d d0dVar = bv2Var.f6861a;
+                hpf hpfVar = bv2Var.f6445a;
                 if (i3 == 3) {
-                    dgbVar = d0dVar.m4808b();
+                    t3eVar = hpfVar.m10910b();
                     i2 = i4;
                     j = 0;
                 } else {
-                    d0dVar.getClass();
-                    Unsafe unsafe2 = AbstractC1556sx.f67886a;
-                    int intVolatile = unsafe2.getIntVolatile(d0dVar, d0d.f10873e);
+                    hpfVar.getClass();
+                    Unsafe unsafe2 = AbstractC0962jy.f35513a;
+                    int intVolatile = unsafe2.getIntVolatile(hpfVar, hpf.f27728e);
                     j = 0;
-                    int intVolatile2 = unsafe2.getIntVolatile(d0dVar, d0d.f10875g);
+                    int intVolatile2 = unsafe2.getIntVolatile(hpfVar, hpf.f27730g);
                     boolean z = i3 == 1;
                     while (true) {
                         if (intVolatile == intVolatile2) {
@@ -246,63 +246,63 @@ public final class bv2 extends Thread {
                         }
                         if (z) {
                             i2 = i4;
-                            if (AbstractC1556sx.f67886a.getIntVolatile(d0dVar, d0d.f10872d) == 0) {
+                            if (AbstractC0962jy.f35513a.getIntVolatile(hpfVar, hpf.f27727d) == 0) {
                                 break;
                             }
                         } else {
                             i2 = i4;
                         }
                         int i6 = intVolatile + 1;
-                        dgb m4809c = d0dVar.m4809c(intVolatile, z);
-                        if (m4809c != null) {
-                            dgbVar = m4809c;
+                        t3e m10911c = hpfVar.m10911c(intVolatile, z);
+                        if (m10911c != null) {
+                            t3eVar = m10911c;
                             break;
                         }
                         intVolatile = i6;
                         i4 = i2;
                     }
-                    dgbVar = dgbVar2;
+                    t3eVar = t3eVar2;
                 }
-                t59 t59Var = this.f6862b;
-                if (dgbVar != null) {
-                    t59Var.f69464a = dgbVar;
+                y69 y69Var = this.f6446b;
+                if (t3eVar != null) {
+                    y69Var.f88595a = t3eVar;
                     j3 = -1;
                     j2 = -1;
                 } else {
                     j2 = -1;
-                    long j5 = d0d.f10874f;
+                    long j5 = hpf.f27729f;
                     while (true) {
-                        dgb dgbVar3 = (dgb) AbstractC1556sx.f67886a.getObjectVolatile(d0dVar, j5);
-                        if (dgbVar3 == null) {
+                        t3e t3eVar3 = (t3e) AbstractC0962jy.f35513a.getObjectVolatile(hpfVar, j5);
+                        if (t3eVar3 == null) {
                             break;
                         }
-                        if (((dgbVar3.f12597b ? 1 : 2) & i) == 0) {
+                        if (((t3eVar3.f71118b ? 1 : 2) & i) == 0) {
                             break;
                         }
-                        hgb.f27015f.getClass();
-                        d0d d0dVar2 = d0dVar;
-                        long nanoTime = System.nanoTime() - dgbVar3.f12596a;
-                        long j6 = hgb.f27011b;
+                        x3e.f84722f.getClass();
+                        hpf hpfVar2 = hpfVar;
+                        long nanoTime = System.nanoTime() - t3eVar3.f71117a;
+                        long j6 = x3e.f84718b;
                         if (nanoTime < j6) {
                             j3 = j6 - nanoTime;
                             break;
                         }
                         do {
-                            unsafe = AbstractC1556sx.f67886a;
-                            if (unsafe.compareAndSwapObject(d0dVar2, d0d.f10874f, dgbVar3, (Object) null)) {
-                                t59Var.f69464a = dgbVar3;
+                            unsafe = AbstractC0962jy.f35513a;
+                            if (unsafe.compareAndSwapObject(hpfVar2, hpf.f27729f, t3eVar3, (Object) null)) {
+                                y69Var.f88595a = t3eVar3;
                                 j3 = -1;
                                 break;
                             }
-                        } while (unsafe.getObjectVolatile(d0dVar2, j5) == dgbVar3);
-                        d0dVar = d0dVar2;
+                        } while (unsafe.getObjectVolatile(hpfVar2, j5) == t3eVar3);
+                        hpfVar = hpfVar2;
                     }
                     j3 = -2;
                 }
                 if (j3 == j2) {
-                    dgb dgbVar4 = (dgb) t59Var.f69464a;
-                    t59Var.f69464a = null;
-                    return dgbVar4;
+                    t3e t3eVar4 = (t3e) y69Var.f88595a;
+                    y69Var.f88595a = null;
+                    return t3eVar4;
                 }
                 if (j3 > j) {
                     j4 = Math.min(j4, j3);
@@ -311,12 +311,12 @@ public final class bv2 extends Thread {
             i5++;
             i3 = i;
             i4 = i2;
-            dgbVar2 = null;
+            t3eVar2 = null;
         }
         if (j4 == Long.MAX_VALUE) {
             j4 = 0;
         }
-        this.f6865e = j4;
+        this.f6449e = j4;
         return null;
     }
 
@@ -340,91 +340,91 @@ public final class bv2 extends Thread {
         cv2 cv2Var;
         loop0: while (true) {
             boolean z = false;
-            while (dv2.f13676s.get(this.f6868n) == 0) {
-                cv2 cv2Var2 = this.f6863c;
-                cv2 cv2Var3 = cv2.f10178e;
+            while (dv2.f13420s.get(this.f6452n) == 0) {
+                cv2 cv2Var2 = this.f6447c;
+                cv2 cv2Var3 = cv2.f9985e;
                 if (cv2Var2 == cv2Var3) {
                     break loop0;
                 }
-                dgb m3278a = m3278a(this.f6867h);
-                if (m3278a != null) {
-                    this.f6865e = 0L;
-                    dv2 dv2Var = this.f6868n;
-                    this.f6864d = 0L;
-                    if (this.f6863c == cv2.f10176c) {
-                        this.f6863c = cv2.f10175b;
+                t3e m2781a = m2781a(this.f6451h);
+                if (m2781a != null) {
+                    this.f6449e = 0L;
+                    dv2 dv2Var = this.f6452n;
+                    this.f6448d = 0L;
+                    if (this.f6447c == cv2.f9983c) {
+                        this.f6447c = cv2.f9982b;
                     }
-                    if (m3278a.f12597b) {
-                        if (m3285h(cv2.f10175b) && !dv2Var.m5958e() && !dv2Var.m5957d(dv2.f13675r.get(dv2Var))) {
-                            dv2Var.m5958e();
+                    if (m2781a.f71118b) {
+                        if (m2788h(cv2.f9982b) && !dv2Var.m5526f() && !dv2Var.m5525e(dv2.f13419r.get(dv2Var))) {
+                            dv2Var.m5526f();
                         }
                         try {
-                            m3278a.run();
+                            m2781a.run();
                         } catch (Throwable th) {
                             Thread currentThread = Thread.currentThread();
                             currentThread.getUncaughtExceptionHandler().uncaughtException(currentThread, th);
                         }
-                        dv2.f13675r.addAndGet(dv2Var, -2097152L);
-                        if (this.f6863c != cv2Var3) {
-                            this.f6863c = cv2.f10177d;
+                        dv2.f13419r.addAndGet(dv2Var, -2097152L);
+                        if (this.f6447c != cv2Var3) {
+                            this.f6447c = cv2.f9984d;
                         }
                     } else {
                         try {
-                            m3278a.run();
+                            m2781a.run();
                         } catch (Throwable th2) {
                             Thread currentThread2 = Thread.currentThread();
                             currentThread2.getUncaughtExceptionHandler().uncaughtException(currentThread2, th2);
                         }
                     }
                 } else {
-                    this.f6867h = false;
-                    if (this.f6865e == 0) {
+                    this.f6451h = false;
+                    if (this.f6449e == 0) {
                         Object obj = this.nextParkedWorker;
-                        zs5 zs5Var = dv2.f13677w;
-                        if (obj != zs5Var) {
+                        ldb ldbVar = dv2.f13421w;
+                        if (obj != ldbVar) {
                             int i = -1;
-                            AbstractC1556sx.f67886a.putIntVolatile(this, f6860s, -1);
-                            while (this.nextParkedWorker != dv2.f13677w) {
-                                Unsafe unsafe = AbstractC1556sx.f67886a;
-                                long j = f6860s;
+                            AbstractC0962jy.f35513a.putIntVolatile(this, f6444s, -1);
+                            while (this.nextParkedWorker != dv2.f13421w) {
+                                Unsafe unsafe = AbstractC0962jy.f35513a;
+                                long j = f6444s;
                                 if (unsafe.getIntVolatile(this, j) == i) {
-                                    dv2 dv2Var2 = this.f6868n;
-                                    AtomicIntegerFieldUpdater atomicIntegerFieldUpdater = dv2.f13676s;
+                                    dv2 dv2Var2 = this.f6452n;
+                                    AtomicIntegerFieldUpdater atomicIntegerFieldUpdater = dv2.f13420s;
                                     if (atomicIntegerFieldUpdater.get(dv2Var2) == 0) {
-                                        cv2 cv2Var4 = this.f6863c;
-                                        cv2 cv2Var5 = cv2.f10178e;
+                                        cv2 cv2Var4 = this.f6447c;
+                                        cv2 cv2Var5 = cv2.f9985e;
                                         if (cv2Var4 != cv2Var5) {
-                                            m3285h(cv2.f10176c);
+                                            m2788h(cv2.f9983c);
                                             Thread.interrupted();
-                                            if (this.f6864d == 0) {
+                                            if (this.f6448d == 0) {
                                                 cv2Var = cv2Var5;
-                                                this.f6864d = System.nanoTime() + this.f6868n.f13680c;
+                                                this.f6448d = System.nanoTime() + this.f6452n.f13424c;
                                             } else {
                                                 cv2Var = cv2Var5;
                                             }
-                                            LockSupport.parkNanos(this.f6868n.f13680c);
-                                            if (System.nanoTime() - this.f6864d >= 0) {
-                                                this.f6864d = 0L;
-                                                dv2 dv2Var3 = this.f6868n;
-                                                synchronized (dv2Var3.f13684h) {
+                                            LockSupport.parkNanos(this.f6452n.f13424c);
+                                            if (System.nanoTime() - this.f6448d >= 0) {
+                                                this.f6448d = 0L;
+                                                dv2 dv2Var3 = this.f6452n;
+                                                synchronized (dv2Var3.f13428h) {
                                                     if (!(atomicIntegerFieldUpdater.get(dv2Var3) != 0)) {
-                                                        AtomicLongFieldUpdater atomicLongFieldUpdater = dv2.f13675r;
-                                                        if (((int) (atomicLongFieldUpdater.get(dv2Var3) & 2097151)) > dv2Var3.f13678a) {
+                                                        AtomicLongFieldUpdater atomicLongFieldUpdater = dv2.f13419r;
+                                                        if (((int) (atomicLongFieldUpdater.get(dv2Var3) & 2097151)) > dv2Var3.f13422a) {
                                                             if (unsafe.compareAndSwapInt(this, j, -1, 1)) {
                                                                 int i2 = this.indexInArray;
-                                                                m3283f(0);
-                                                                dv2Var3.m5956c(this, i2, 0);
+                                                                m2786f(0);
+                                                                dv2Var3.m5524d(this, i2, 0);
                                                                 int andDecrement = (int) (atomicLongFieldUpdater.getAndDecrement(dv2Var3) & 2097151);
                                                                 if (andDecrement != i2) {
-                                                                    Object m23424b = dv2Var3.f13684h.m23424b(andDecrement);
-                                                                    m23424b.getClass();
-                                                                    bv2 bv2Var = (bv2) m23424b;
-                                                                    dv2Var3.f13684h.m23425c(i2, bv2Var);
-                                                                    bv2Var.m3283f(i2);
-                                                                    dv2Var3.m5956c(bv2Var, andDecrement, i2);
+                                                                    Object m22601b = dv2Var3.f13428h.m22601b(andDecrement);
+                                                                    m22601b.getClass();
+                                                                    bv2 bv2Var = (bv2) m22601b;
+                                                                    dv2Var3.f13428h.m22602c(i2, bv2Var);
+                                                                    bv2Var.m2786f(i2);
+                                                                    dv2Var3.m5524d(bv2Var, andDecrement, i2);
                                                                 }
-                                                                dv2Var3.f13684h.m23425c(andDecrement, null);
-                                                                this.f6863c = cv2Var;
+                                                                dv2Var3.f13428h.m22602c(andDecrement, null);
+                                                                this.f6447c = cv2Var;
                                                             }
                                                         }
                                                     }
@@ -436,13 +436,13 @@ public final class bv2 extends Thread {
                                 }
                             }
                         } else {
-                            dv2 dv2Var4 = this.f6868n;
-                            AtomicLongFieldUpdater atomicLongFieldUpdater2 = dv2.f13674n;
-                            if (this.nextParkedWorker == zs5Var) {
+                            dv2 dv2Var4 = this.f6452n;
+                            AtomicLongFieldUpdater atomicLongFieldUpdater2 = dv2.f13418n;
+                            if (this.nextParkedWorker == ldbVar) {
                                 while (true) {
                                     long j2 = atomicLongFieldUpdater2.get(dv2Var4);
                                     int i3 = this.indexInArray;
-                                    this.nextParkedWorker = dv2Var4.f13684h.m23424b((int) (j2 & 2097151));
+                                    this.nextParkedWorker = dv2Var4.f13428h.m22601b((int) (j2 & 2097151));
                                     dv2 dv2Var5 = dv2Var4;
                                     AtomicLongFieldUpdater atomicLongFieldUpdater3 = atomicLongFieldUpdater2;
                                     if (!atomicLongFieldUpdater3.compareAndSet(dv2Var5, j2, ((j2 + 2097152) & (-2097152)) | i3)) {
@@ -453,10 +453,10 @@ public final class bv2 extends Thread {
                             }
                         }
                     } else if (z) {
-                        m3285h(cv2.f10176c);
+                        m2788h(cv2.f9983c);
                         Thread.interrupted();
-                        LockSupport.parkNanos(this.f6865e);
-                        this.f6865e = 0L;
+                        LockSupport.parkNanos(this.f6449e);
+                        this.f6449e = 0L;
                     } else {
                         z = true;
                     }
@@ -464,6 +464,6 @@ public final class bv2 extends Thread {
             }
             break loop0;
         }
-        m3285h(cv2.f10178e);
+        m2788h(cv2.f9985e);
     }
 }

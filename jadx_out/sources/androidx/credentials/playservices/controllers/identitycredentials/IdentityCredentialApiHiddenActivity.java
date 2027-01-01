@@ -5,31 +5,31 @@ import android.app.PendingIntent;
 import android.content.Intent;
 import android.os.Bundle;
 import android.os.ResultReceiver;
-import p000.dy2;
-import p000.iy2;
-import p000.xf4;
+import p000.by2;
+import p000.gy2;
+import p000.hb4;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class IdentityCredentialApiHiddenActivity extends Activity {
 
     /* renamed from: a */
-    public ResultReceiver f2833a;
+    public ResultReceiver f2509a;
 
     /* renamed from: b */
-    public boolean f2834b;
+    public boolean f2510b;
 
     @Override // android.app.Activity
     public final void onActivityResult(int i, int i2, Intent intent) {
         super.onActivityResult(i, i2, intent);
-        ResultReceiver resultReceiver = this.f2833a;
+        ResultReceiver resultReceiver = this.f2509a;
         if (resultReceiver != null) {
-            dy2 dy2Var = iy2.f31682a;
-            Bundle m30579j = xf4.m30579j(i, "FAILURE_RESPONSE", "ACTIVITY_REQUEST_CODE", false);
-            m30579j.putParcelable("RESULT_DATA", intent);
-            resultReceiver.send(i2, m30579j);
+            int i3 = gy2.f24287d;
+            Bundle m10328k = hb4.m10328k(i, "FAILURE_RESPONSE", "ACTIVITY_REQUEST_CODE", false);
+            m10328k.putParcelable("RESULT_DATA", intent);
+            resultReceiver.send(i2, m10328k);
         }
-        this.f2834b = false;
+        this.f2510b = false;
         finish();
     }
 
@@ -38,7 +38,7 @@ public class IdentityCredentialApiHiddenActivity extends Activity {
         super.onCreate(bundle);
         overridePendingTransition(0, 0);
         ResultReceiver resultReceiver = (ResultReceiver) getIntent().getParcelableExtra("RESULT_RECEIVER");
-        this.f2833a = resultReceiver;
+        this.f2509a = resultReceiver;
         if (resultReceiver == null) {
             finish();
         }
@@ -48,21 +48,21 @@ public class IdentityCredentialApiHiddenActivity extends Activity {
             return;
         }
         if (bundle != null) {
-            this.f2834b = bundle.getBoolean("androidx.credentials.playservices.AWAITING_RESULT", false);
+            this.f2510b = bundle.getBoolean("androidx.credentials.playservices.AWAITING_RESULT", false);
         }
-        if (this.f2834b) {
+        if (this.f2510b) {
             return;
         }
         PendingIntent pendingIntent = (PendingIntent) getIntent().getParcelableExtra("EXTRA_FLOW_PENDING_INTENT");
         if (pendingIntent != null) {
-            this.f2834b = true;
-            startIntentSenderForResult(pendingIntent.getIntentSender(), iy2.f31684c ? 1 : 0, null, 0, 0, 0, null);
+            this.f2510b = true;
+            startIntentSenderForResult(pendingIntent.getIntentSender(), gy2.f24286c ? 1 : 0, null, 0, 0, 0, null);
             return;
         }
-        ResultReceiver resultReceiver2 = this.f2833a;
+        ResultReceiver resultReceiver2 = this.f2509a;
         if (resultReceiver2 != null) {
-            dy2 dy2Var = iy2.f31682a;
-            dy2.m5989c(resultReceiver2, stringExtra, "Internal error");
+            int i = gy2.f24287d;
+            by2.m2956c(resultReceiver2, stringExtra, "Internal error");
         }
         finish();
     }
@@ -70,7 +70,7 @@ public class IdentityCredentialApiHiddenActivity extends Activity {
     @Override // android.app.Activity
     public final void onSaveInstanceState(Bundle bundle) {
         bundle.getClass();
-        bundle.putBoolean("androidx.credentials.playservices.AWAITING_RESULT", this.f2834b);
+        bundle.putBoolean("androidx.credentials.playservices.AWAITING_RESULT", this.f2510b);
         super.onSaveInstanceState(bundle);
     }
 }

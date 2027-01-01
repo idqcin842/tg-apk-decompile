@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_messageActionGiftCode_layer167;
-.super Lorg/telegram/tgnet/TLRPC$TL_messageActionGiftCode;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ld1c;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -23,7 +23,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_messageActionGiftCode;-><init>()V
+    invoke-direct {p0}, Lzzb;-><init>()V
 
     .line 2
     .line 3
@@ -45,7 +45,7 @@
     move-result v0
 
     .line 5
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->flags:I
+    iput v0, p0, Lzzb;->flags:I
 
     .line 6
     .line 7
@@ -60,11 +60,11 @@
     move-result v0
 
     .line 12
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionGiftCode;->via_giveaway:Z
+    iput-boolean v0, p0, Ld1c;->via_giveaway:Z
 
     .line 13
     .line 14
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->flags:I
+    iget v0, p0, Lzzb;->flags:I
 
     .line 15
     .line 16
@@ -79,11 +79,11 @@
     move-result v0
 
     .line 21
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionGiftCode;->unclaimed:Z
+    iput-boolean v0, p0, Ld1c;->unclaimed:Z
 
     .line 22
     .line 23
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->flags:I
+    iget v0, p0, Lzzb;->flags:I
 
     .line 24
     .line 25
@@ -110,7 +110,7 @@
     move-result v0
 
     .line 36
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$Peer;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$Peer;
+    invoke-static {p1, v0, p2}, Lu6c;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lu6c;
 
     .line 37
     .line 38
@@ -118,7 +118,7 @@
     move-result-object v0
 
     .line 40
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionGiftCode;->boost_peer:Lorg/telegram/tgnet/TLRPC$Peer;
+    iput-object v0, p0, Ld1c;->boost_peer:Lu6c;
 
     .line 41
     .line 42
@@ -131,30 +131,26 @@
     move-result v0
 
     .line 46
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->months:I
+    mul-int/lit8 v0, v0, 0x1e
 
     .line 47
     .line 48
-    mul-int/lit8 v0, v0, 0x1e
+    iput v0, p0, Lzzb;->days:I
 
     .line 49
     .line 50
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->days:I
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
 
     .line 51
     .line 52
-    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
-
     .line 53
-    .line 54
-    .line 55
     move-result-object p1
 
-    .line 56
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionGiftCode;->slug:Ljava/lang/String;
+    .line 54
+    iput-object p1, p0, Ld1c;->slug:Ljava/lang/String;
 
-    .line 57
-    .line 58
+    .line 55
+    .line 56
     return-void
 .end method
 
@@ -172,14 +168,14 @@
     .line 5
     .line 6
     .line 7
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->flags:I
+    iget v0, p0, Lzzb;->flags:I
 
     .line 8
     .line 9
     const/4 v1, 0x1
 
     .line 10
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionGiftCode;->via_giveaway:Z
+    iget-boolean v2, p0, Ld1c;->via_giveaway:Z
 
     .line 11
     .line 12
@@ -191,14 +187,14 @@
     move-result v0
 
     .line 16
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->flags:I
+    iput v0, p0, Lzzb;->flags:I
 
     .line 17
     .line 18
     const/4 v1, 0x4
 
     .line 19
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionGiftCode;->unclaimed:Z
+    iget-boolean v2, p0, Ld1c;->unclaimed:Z
 
     .line 20
     .line 21
@@ -210,7 +206,7 @@
     move-result v0
 
     .line 25
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->flags:I
+    iput v0, p0, Lzzb;->flags:I
 
     .line 26
     .line 27
@@ -219,7 +215,7 @@
     .line 28
     .line 29
     .line 30
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->flags:I
+    iget v0, p0, Lzzb;->flags:I
 
     .line 31
     .line 32
@@ -238,7 +234,7 @@
 
     .line 38
     .line 39
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionGiftCode;->boost_peer:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object v0, p0, Ld1c;->boost_peer:Lu6c;
 
     .line 40
     .line 41
@@ -248,23 +244,41 @@
     .line 43
     .line 44
     :cond_0
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->months:I
+    iget v0, p0, Lzzb;->days:I
 
     .line 45
     .line 46
-    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+    int-to-float v0, v0
 
     .line 47
+    const/high16 v1, 0x41f00000    # 30.0f
+
     .line 48
     .line 49
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionGiftCode;->slug:Ljava/lang/String;
+    div-float/2addr v0, v1
 
     .line 50
-    .line 51
-    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
+    invoke-static {v0}, Ljava/lang/Math;->round(F)I
 
+    .line 51
     .line 52
     .line 53
+    move-result v0
+
     .line 54
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 55
+    .line 56
+    .line 57
+    iget-object p0, p0, Ld1c;->slug:Ljava/lang/String;
+
+    .line 58
+    .line 59
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
+
+    .line 60
+    .line 61
+    .line 62
     return-void
 .end method

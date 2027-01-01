@@ -1,43 +1,42 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class i9f extends zef {
-    private static final i9f zzb;
-    private int zzd;
-    private boolean zze;
-    private boolean zzf;
-    private int zzg;
-    private int zzi;
-    private int zzj;
-    private String zzh = "";
-    private String zzk = "";
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.RectF;
+import android.view.View;
 
-    static {
-        i9f i9fVar = new i9f();
-        zzb = i9fVar;
-        zef.m32316e(i9f.class, i9fVar);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class i9f extends View {
+
+    /* renamed from: a */
+    public final /* synthetic */ byte f29701a;
+
+    /* renamed from: b */
+    public final /* synthetic */ k9f f29702b;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ i9f(k9f k9fVar, Context context, byte b) {
+        super(context);
+        this.f29701a = b;
+        this.f29702b = k9fVar;
     }
 
-    @Override // p000.zef
-    /* renamed from: h */
-    public final Object mo451h(int i, zef zefVar) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        byte b = this.f29701a;
+        k9f k9fVar = this.f29702b;
+        switch (b) {
+            case 0:
+                RectF rectF = AbstractC0361gm.f23037P;
+                rectF.set(0.0f, 0.0f, getWidth(), getHeight());
+                k9fVar.m14279j(canvas, rectF, k9fVar.f36831m0 ? -1 : k9fVar.f36834n0, 1.0f);
+                break;
+            default:
+                RectF rectF2 = AbstractC0361gm.f23037P;
+                rectF2.set(0.0f, 0.0f, getWidth(), getHeight());
+                k9fVar.m14274e(canvas, rectF2, k9fVar.f36831m0 ? -1 : k9fVar.f36834n0, 1.0f);
+                break;
         }
-        if (i2 == 2) {
-            return new vgf(zzb, "\u0001\u0007\u0000\u0001\u0001\u0007\u0007\u0000\u0000\u0000\u0001ဇ\u0000\u0002ဇ\u0001\u0003င\u0002\u0004ဈ\u0003\u0005င\u0004\u0006င\u0005\u0007ဈ\u0006", new Object[]{"zzd", "zze", "zzf", "zzg", "zzh", "zzi", "zzj", "zzk"});
-        }
-        if (i2 == 3) {
-            return new i9f();
-        }
-        if (i2 == 4) {
-            return new d9f(zzb);
-        }
-        if (i2 != 5) {
-            return null;
-        }
-        return zzb;
     }
 }

@@ -1,29 +1,50 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class mj8 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public abstract /* synthetic */ class mj8 {
 
     /* renamed from: a */
-    public final byte f42515a;
+    public static final /* synthetic */ int[] f44112a;
 
-    /* renamed from: b */
-    public final int f42516b;
-
-    /* renamed from: c */
-    public final String f42517c;
-
-    /* renamed from: d */
-    public final String f42518d;
-
-    /* renamed from: e */
-    public int f42519e;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public mj8(int i, int i2, String str, String str2) {
-        this.f42515a = i;
-        this.f42516b = i2;
-        this.f42517c = str;
-        this.f42518d = str2;
+    static {
+        int[] iArr = new int[tj8.m27884G(9).length];
+        try {
+            iArr[0] = 1;
+        } catch (NoSuchFieldError unused) {
+        }
+        try {
+            iArr[1] = 2;
+        } catch (NoSuchFieldError unused2) {
+        }
+        try {
+            iArr[6] = 3;
+        } catch (NoSuchFieldError unused3) {
+        }
+        try {
+            iArr[2] = 4;
+        } catch (NoSuchFieldError unused4) {
+        }
+        try {
+            iArr[3] = 5;
+        } catch (NoSuchFieldError unused5) {
+        }
+        try {
+            iArr[4] = 6;
+        } catch (NoSuchFieldError unused6) {
+        }
+        try {
+            iArr[5] = 7;
+        } catch (NoSuchFieldError unused7) {
+        }
+        try {
+            iArr[7] = 8;
+        } catch (NoSuchFieldError unused8) {
+        }
+        try {
+            iArr[8] = 9;
+        } catch (NoSuchFieldError unused9) {
+        }
+        f44112a = iArr;
     }
 }

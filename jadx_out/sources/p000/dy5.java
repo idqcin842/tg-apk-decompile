@@ -1,20 +1,23 @@
 package p000;
 
-import android.view.View;
+import org.telegram.p006ui.LanguageSelectActivity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class dy5 implements View.OnLayoutChangeListener {
+public final class dy5 extends g83 {
 
-    /* renamed from: a */
-    public boolean f13890a;
+    /* renamed from: F */
+    public final /* synthetic */ LanguageSelectActivity f13672F;
 
-    @Override // android.view.View.OnLayoutChangeListener
-    public final void onLayoutChange(View view, int i, int i2, int i3, int i4, int i5, int i6, int i7, int i8) {
-        boolean z = i4 - i2 > i3 - i;
-        if (z != this.f13890a) {
-            AbstractC1097nl.m16739e3(new wh3(this, (byte) 24));
-            this.f13890a = z;
-        }
+    public dy5(LanguageSelectActivity languageSelectActivity) {
+        this.f13672F = languageSelectActivity;
+    }
+
+    @Override // p000.g83
+    /* renamed from: P */
+    public final void mo1542P(o69 o69Var) {
+        LanguageSelectActivity languageSelectActivity = this.f13672F;
+        languageSelectActivity.f54475b.invalidate();
+        languageSelectActivity.f54475b.m18265G1();
     }
 }

@@ -1,129 +1,119 @@
 .class public final synthetic Lz02;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Landroid/view/View$OnClickListener;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lj12;
+.field public final synthetic b:Le12;
+
+.field public final synthetic c:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(Lj12;B)V
+.method public synthetic constructor <init>(Le12;ZB)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lz02;->a:B
+    iput-byte p3, p0, Lz02;->a:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Lz02;->b:Lj12;
+    iput-object p1, p0, Lz02;->b:Le12;
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-boolean p2, p0, Lz02;->c:Z
 
     .line 6
     .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 0
+.method public final run()V
+    .locals 4
 
     .line 1
-    iget-byte p1, p0, Lz02;->a:B
+    iget-byte v0, p0, Lz02;->a:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Lz02;->b:Lj12;
+    const/4 v1, 0x4
 
     .line 4
+    const/4 v2, 0x0
+
     .line 5
-    packed-switch p1, :pswitch_data_0
+    iget-boolean v3, p0, Lz02;->c:Z
 
     .line 6
     .line 7
-    .line 8
-    invoke-virtual {p0}, Lj12;->v0()V
+    iget-object p0, p0, Lz02;->b:Le12;
 
+    .line 8
     .line 9
+    packed-switch v0, :pswitch_data_0
+
     .line 10
     .line 11
-    return-void
-
     .line 12
-    :pswitch_0
-    invoke-virtual {p0}, Lj12;->q0()V
+    iget-object p0, p0, Le12;->i0:Landroid/widget/TextView;
 
     .line 13
     .line 14
-    .line 15
-    return-void
+    if-nez v3, :cond_0
 
+    .line 15
     .line 16
-    :pswitch_1
-    invoke-virtual {p0}, Lj12;->q0()V
+    move v1, v2
 
     .line 17
+    :cond_0
+    invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
+
     .line 18
     .line 19
-    return-void
-
     .line 20
-    :pswitch_2
-    invoke-virtual {p0}, Lj12;->q0()V
+    return-void
 
     .line 21
+    :pswitch_0
+    iget-object p0, p0, Le12;->g0:Landroid/widget/LinearLayout;
+
     .line 22
     .line 23
-    return-void
+    if-eqz v3, :cond_1
 
     .line 24
-    :pswitch_3
-    invoke-virtual {p0}, Lj12;->r0()V
-
     .line 25
+    move v1, v2
+
     .line 26
+    :cond_1
+    invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
+
     .line 27
-    return-void
-
     .line 28
-    :pswitch_4
-    invoke-virtual {p0}, Lj12;->n0()V
-
     .line 29
+    return-void
+
     .line 30
-    .line 31
-    return-void
-
-    .line 32
-    :pswitch_5
-    invoke-virtual {p0}, Lj12;->q0()V
-
-    .line 33
-    .line 34
-    .line 35
-    return-void
-
-    .line 36
     nop
 
-    .line 37
+    .line 31
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

@@ -3,21 +3,21 @@ package com.google.android.recaptcha.internal;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
-import p000.bse;
-import p000.dnd;
+import p000.deg;
 import p000.ev2;
 import p000.fv2;
-import p000.gpd;
-import p000.hcb;
-import p000.ib9;
+import p000.ggg;
+import p000.hc9;
 import p000.ju2;
-import p000.k5c;
-import p000.qr5;
-import p000.tn4;
+import p000.ju5;
+import p000.qih;
+import p000.ucb;
+import p000.vp4;
+import p000.yse;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-final class zzaf extends hcb implements tn4 {
+final class zzaf extends ucb implements vp4 {
     int zza;
     final /* synthetic */ zzaj zzb;
     final /* synthetic */ String zzc;
@@ -32,24 +32,24 @@ final class zzaf extends hcb implements tn4 {
         this.zzd = zzhkVar;
     }
 
-    @Override // p000.cd0
+    @Override // p000.xd0
     public final ju2 create(Object obj, ju2 ju2Var) {
         zzaf zzafVar = new zzaf(this.zzb, this.zzc, this.zzd, ju2Var);
         zzafVar.zze = obj;
         return zzafVar;
     }
 
-    @Override // p000.tn4
+    @Override // p000.vp4
     public final /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2) {
-        return ((zzaf) create((ev2) obj, (ju2) obj2)).invokeSuspend(k5c.f35904a);
+        return ((zzaf) create((ev2) obj, (ju2) obj2)).invokeSuspend(yse.f90766a);
     }
 
-    @Override // p000.cd0
+    @Override // p000.xd0
     public final Object invokeSuspend(Object obj) {
         zzxx zzp;
         List list;
         int i = this.zza;
-        bse.m3238b(obj);
+        qih.m24862b(obj);
         if (i == 0) {
             ev2 ev2Var = (ev2) this.zze;
             ArrayList arrayList = new ArrayList();
@@ -66,18 +66,18 @@ final class zzaf extends hcb implements tn4 {
             }
             int size = arrayList3.size();
             for (int i2 = 0; i2 < size; i2++) {
-                arrayList2.add(gpd.m9762b(ev2Var, new zzae(this.zzd, (zzar) arrayList3.get(i2), str, arrayList, null)));
+                arrayList2.add(ggg.m8487b(ev2Var, new zzae(this.zzd, (zzar) arrayList3.get(i2), str, arrayList, null)));
             }
-            qr5[] qr5VarArr = (qr5[]) arrayList2.toArray(new qr5[0]);
-            qr5[] qr5VarArr2 = (qr5[]) Arrays.copyOf(qr5VarArr, qr5VarArr.length);
+            ju5[] ju5VarArr = (ju5[]) arrayList2.toArray(new ju5[0]);
+            ju5[] ju5VarArr2 = (ju5[]) Arrays.copyOf(ju5VarArr, ju5VarArr.length);
             this.zza = 1;
-            Object m5814c = dnd.m5814c(qr5VarArr2, this);
-            fv2 fv2Var = fv2.f19799a;
-            if (m5814c == fv2Var) {
+            Object m4823c = deg.m4823c(ju5VarArr2, this);
+            fv2 fv2Var = fv2.f19384a;
+            if (m4823c == fv2Var) {
                 return fv2Var;
             }
         }
         zzp = this.zzb.zzp(this.zzc);
-        return new ib9(zzp);
+        return new hc9(zzp);
     }
 }

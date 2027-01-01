@@ -1,121 +1,223 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.Path;
-import android.graphics.Rect;
-import android.graphics.RectF;
-import android.view.View;
-import android.widget.FrameLayout;
-import org.telegram.p006ui.LaunchActivity;
-import org.telegram.tgnet.TLObject;
+import android.text.SpannableStringBuilder;
+import android.text.TextUtils;
+import android.widget.TextView;
+import java.util.ArrayList;
+import java.util.Arrays;
+import org.json.JSONArray;
+import org.telegram.messenger.Utilities;
+import org.telegram.p006ui.Wallet.C1268c;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.p005tl.TL_wallet;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class w35 extends FrameLayout {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class w35 implements mwe {
 
     /* renamed from: a */
-    public final Rect f79278a;
+    public final /* synthetic */ byte f80579a;
 
     /* renamed from: b */
-    public final RectF f79279b;
+    public final /* synthetic */ Object f80580b;
 
     /* renamed from: c */
-    final Path f79280c;
+    public final /* synthetic */ Object f80581c;
 
     /* renamed from: d */
-    public final /* synthetic */ w55 f79281d;
+    public final /* synthetic */ Object f80582d;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public w35(w55 w55Var, LaunchActivity launchActivity) {
-        super(launchActivity);
-        this.f79281d = w55Var;
-        this.f79278a = new Rect();
-        this.f79279b = new RectF();
-        this.f79280c = new Path();
+    /* renamed from: e */
+    public final /* synthetic */ Object f80583e;
+
+    /* renamed from: f */
+    public final /* synthetic */ Object f80584f;
+
+    /* renamed from: g */
+    public final /* synthetic */ Object f80585g;
+
+    public /* synthetic */ w35(z45 z45Var, k25 k25Var, x25 x25Var, lhc lhcVar, String str, byte[] bArr) {
+        this.f80579a = (byte) 3;
+        this.f80580b = z45Var;
+        this.f80582d = k25Var;
+        this.f80585g = x25Var;
+        this.f80583e = lhcVar;
+        this.f80581c = str;
+        this.f80584f = bArr;
     }
 
-    @Override // android.view.ViewGroup, android.view.View
-    public final void dispatchDraw(Canvas canvas) {
-        View view;
-        x65 x65Var;
-        w55 w55Var = this.f79281d;
-        u35 u35Var = w55Var.f79560h1;
-        if (w55Var.f79502S3 != 1.0f) {
-            if (w55Var.f79463I4 != null && w55Var.f79479M4) {
-                canvas.save();
-                float measuredHeight = (w55Var.f79463I4.getAvatarImageView().getMeasuredHeight() / 2.0f) * (getMeasuredHeight() / w55Var.f79463I4.getAvatarImageView().getMeasuredHeight());
-                float f = (1.0f - w55Var.f79502S3) * measuredHeight;
-                float m16645M = AbstractC1097nl.m16645M(13.0f);
-                float f2 = w55Var.f79502S3;
-                int i = (int) ((m16645M * f2) + f);
-                int i2 = (int) ((1.0f - f2) * measuredHeight);
-                w55Var.f79463I4.getAvatarWavesDrawable().m14681a(canvas, w55Var.f79463I4.getAvatarImageView().getMeasuredHeight() / 2, w55Var.f79463I4.getAvatarImageView().getMeasuredHeight() / 2, this);
-                w55Var.f79463I4.getAvatarImageView().getImageReceiver().m17981i0(0.0f, 0.0f, getMeasuredWidth(), getMeasuredHeight());
-                w55Var.f79463I4.getAvatarImageView().m22590t(i, i, i2, i2);
-                w55Var.f79463I4.getAvatarImageView().getImageReceiver().m17979h(canvas, null);
-                w55Var.f79463I4.getAvatarImageView().setRoundRadius(w55Var.f79463I4.getAvatarImageView().getMeasuredHeight() / 2);
-                canvas.restore();
-            } else if (w55Var.f79475L4 != null && w55Var.f79471K4 == null && w55Var.f79431A4) {
-                canvas.save();
-                float measuredHeight2 = (w55Var.f79475L4.getAvatarImageView().getMeasuredHeight() / 2.0f) * (getMeasuredHeight() / w55Var.f79475L4.getAvatarImageView().getMeasuredHeight());
-                float f3 = (1.0f - w55Var.f79502S3) * measuredHeight2;
-                float m16645M2 = AbstractC1097nl.m16645M(13.0f);
-                float f4 = w55Var.f79502S3;
-                int i3 = (int) ((m16645M2 * f4) + f3);
-                int i4 = (int) ((1.0f - f4) * measuredHeight2);
-                w55Var.f79475L4.getAvatarImageView().getImageReceiver().m17981i0(0.0f, 0.0f, getMeasuredWidth(), getMeasuredHeight());
-                w55Var.f79475L4.getAvatarImageView().m22590t(i3, i3, i4, i4);
-                w55Var.f79475L4.getAvatarImageView().getImageReceiver().m17979h(canvas, null);
-                w55Var.f79475L4.getAvatarImageView().setRoundRadius(w55Var.f79475L4.getAvatarImageView().getMeasuredHeight() / 2);
-                canvas.restore();
-            }
-        }
-        u35Var.setAlpha(w55Var.f79502S3);
-        this.f79280c.reset();
-        float measuredHeight3 = getMeasuredHeight();
-        float measuredWidth = getMeasuredWidth();
-        RectF rectF = this.f79279b;
-        rectF.set(0.0f, 0.0f, measuredHeight3, measuredWidth);
-        this.f79280c.addRoundRect(rectF, new float[]{AbstractC1097nl.m16645M(13.0f), AbstractC1097nl.m16645M(13.0f), AbstractC1097nl.m16645M(13.0f), AbstractC1097nl.m16645M(13.0f), 0.0f, 0.0f, 0.0f, 0.0f}, Path.Direction.CCW);
-        canvas.save();
-        canvas.clipPath(this.f79280c);
-        if (u35Var.f67422j1) {
-            for (int i5 = 0; i5 < u35Var.getChildCount(); i5++) {
-                view = u35Var.getChildAt(i5);
-                if (view instanceof qq8) {
+    @Override // p000.mwe
+    /* renamed from: a */
+    public final void mo80a(Object obj, Object obj2) {
+        lhc lhcVar;
+        int i = 0;
+        switch (this.f80579a) {
+            case 0:
+                z45 z45Var = (z45) this.f80580b;
+                k25 k25Var = (k25) this.f80582d;
+                lhc lhcVar2 = (lhc) this.f80583e;
+                String str = (String) this.f80581c;
+                byte[] bArr = (byte[]) this.f80584f;
+                v45 v45Var = (v45) this.f80585g;
+                x25 x25Var = (x25) obj;
+                String str2 = (String) obj2;
+                z45Var.getClass();
+                if (str2 == null) {
+                    if (x25Var != null) {
+                        x25 m31503b = x25Var.m31503b();
+                        Utilities.f52011e.m31119b(new h87(z45Var, m31503b, lhcVar2, str, bArr, v45Var, new k25(m31503b, k25Var, (byte) 4), (byte) 8));
+                        break;
+                    } else {
+                        str2 = "Recovery phrase is unavailable";
+                    }
+                }
+                k25Var.mo153a(str2);
+                break;
+            case 1:
+                z45 z45Var2 = (z45) this.f80580b;
+                m46 m46Var = (m46) this.f80582d;
+                String str3 = (String) this.f80581c;
+                String str4 = (String) this.f80583e;
+                String str5 = (String) this.f80584f;
+                String str6 = (String) this.f80585g;
+                lhc lhcVar3 = (lhc) obj;
+                TLRPC.TL_error tL_error = (TLRPC.TL_error) obj2;
+                z45Var2.getClass();
+                if (tL_error != null || lhcVar3 == null) {
+                    m46Var.mo80a(null, z45.m33693z(tL_error, "createSession"));
+                    break;
+                } else {
+                    ArrayList arrayList = z45Var2.f92283d;
+                    int size = arrayList.size();
+                    while (i < size) {
+                        Object obj3 = arrayList.get(i);
+                        i++;
+                        lhc lhcVar4 = (lhc) obj3;
+                        if (lhcVar4.f40594id == lhcVar3.f40594id && (lhcVar4.manifest != null || lhcVar4.manifest_error != null || lhcVar4.closed || lhcVar4.closing)) {
+                            lhcVar = lhcVar4;
+                            z45Var2.m33703p(lhcVar);
+                            m46Var.mo80a(new v45(lhcVar, str3, str4, str5, str6), null);
+                            break;
+                        }
+                    }
+                    lhcVar = lhcVar3;
+                    z45Var2.m33703p(lhcVar);
+                    m46Var.mo80a(new v45(lhcVar, str3, str4, str5, str6), null);
+                }
+                break;
+            case 2:
+                z45 z45Var3 = (z45) this.f80580b;
+                cc2 cc2Var = (cc2) this.f80582d;
+                hoc hocVar = (hoc) this.f80583e;
+                String str7 = (String) this.f80581c;
+                byte[] bArr2 = (byte[]) this.f80584f;
+                JSONArray jSONArray = (JSONArray) this.f80585g;
+                lhc lhcVar5 = (lhc) obj;
+                TLRPC.TL_error tL_error2 = (TLRPC.TL_error) obj2;
+                C1268c c1268c = z45Var3.f92281b;
+                if (tL_error2 == null && lhcVar5 != null) {
+                    if (lhcVar5.f40594id != hocVar.tc_session_id || !hocVar.tc_client_id.equals(lhcVar5.dapp_client_id) || lhcVar5.closed || lhcVar5.closing || lhcVar5.nonce == null || !TextUtils.equals(str7, c1268c.m21488A()) || !Arrays.equals(bArr2, c1268c.m21493G())) {
+                        cc2Var.mo80a(null, "Wallet or TON Connect session changed. Open the request again.");
+                        break;
+                    } else {
+                        c1268c.m21495H(true, false, false, new z35(z45Var3, cc2Var, lhcVar5, str7, bArr2, jSONArray, hocVar));
+                        break;
+                    }
+                } else {
+                    cc2Var.mo80a(null, z45.m33693z(tL_error2, "createSession"));
                     break;
                 }
-            }
+                break;
+            case 3:
+                z45 z45Var4 = (z45) this.f80580b;
+                k25 k25Var2 = (k25) this.f80582d;
+                x25 x25Var2 = (x25) this.f80585g;
+                lhc lhcVar6 = (lhc) this.f80583e;
+                String str8 = (String) this.f80581c;
+                byte[] bArr3 = (byte[]) this.f80584f;
+                jhc jhcVar = (jhc) obj;
+                TLRPC.TL_error tL_error3 = (TLRPC.TL_error) obj2;
+                z45Var4.getClass();
+                if (tL_error3 == null && jhcVar != null) {
+                    Utilities.f52011e.m31119b(new h87(z45Var4, x25Var2, lhcVar6, str8, bArr3, jhcVar, k25Var2, (byte) 10));
+                    break;
+                } else {
+                    k25Var2.mo153a(z45.m33693z(tL_error3, "getNextEventId"));
+                    break;
+                }
+            case 4:
+                n55 n55Var = (n55) this.f80580b;
+                int[] iArr = (int[]) this.f80582d;
+                C1268c c1268c2 = (C1268c) this.f80583e;
+                TextView textView = (TextView) this.f80581c;
+                y45 y45Var = (y45) this.f80584f;
+                el1 el1Var = (el1) this.f80585g;
+                TL_wallet.walletTransaction wallettransaction = (TL_wallet.walletTransaction) obj;
+                String str9 = (String) obj2;
+                if (!n55Var.f45857e && !n55Var.f45856d) {
+                    if (wallettransaction != null && wallettransaction.traceSucceeded && !wallettransaction.traceIncomplete) {
+                        iArr[0] = 1;
+                        SpannableStringBuilder m21479t = C1268c.m21479t(wallettransaction.fee, true);
+                        CharSequence m21534s = c1268c2.m21534s(wallettransaction.fee, true);
+                        textView.setText(TextUtils.isEmpty(m21534s) ? x96.m31745V(null, null, 2131742495, m21479t) : x96.m31745V(null, null, 2131742494, m21479t, m21534s));
+                    } else if (c1268c2.m21490C() < y45Var.f88330c) {
+                        iArr[0] = 2;
+                        textView.setText(x96.m31732M0(2131742441, null));
+                    } else {
+                        iArr[0] = 3;
+                        textView.setText(x96.m31732M0(2131742279, null));
+                        if (str9 != null) {
+                            z45.m33684m("widget preview", str9);
+                        }
+                    }
+                    el1Var.run();
+                    break;
+                }
+                break;
+            default:
+                xra xraVar = (xra) this.f80580b;
+                boolean[] zArr = (boolean[]) this.f80582d;
+                TextView textView2 = (TextView) this.f80583e;
+                j4d[] j4dVarArr = (j4d[]) this.f80581c;
+                Runnable[] runnableArr = (Runnable[]) this.f80584f;
+                long[] jArr = (long[]) this.f80585g;
+                j4d j4dVar = (j4d) obj;
+                if (!zArr[0]) {
+                    if (j4dVar != null) {
+                        j4dVarArr[0] = j4dVar;
+                        if (C1268c.m21461F(xraVar.f6389a).m21490C() >= j4dVar.amount) {
+                            runnableArr[0] = C1268c.m21461F(xraVar.f6389a).m21525l(j4dVar, new j77(textView2, jArr, (byte) 12));
+                            break;
+                        } else {
+                            textView2.setVisibility(8);
+                            break;
+                        }
+                    } else {
+                        textView2.setVisibility(8);
+                        break;
+                    }
+                }
+                break;
         }
-        view = null;
-        if (view != null && (x65Var = w55Var.f79471K4) != null && x65Var.f82734w && !w55Var.f79610r4) {
-            canvas.save();
-            Rect rect = this.f79278a;
-            rect.setEmpty();
-            u35Var.getChildVisibleRect(view, rect, null);
-            int i6 = rect.left;
-            if (i6 < (-u35Var.getMeasuredWidth())) {
-                i6 += u35Var.getMeasuredWidth() << 1;
-            } else if (i6 > u35Var.getMeasuredWidth()) {
-                i6 -= u35Var.getMeasuredWidth() << 1;
-            }
-            canvas.translate(i6, 0.0f);
-            w55Var.f79471K4.draw(canvas);
-            canvas.restore();
-        }
-        super.dispatchDraw(canvas);
-        canvas.restore();
     }
 
-    @Override // android.view.View
-    public final void invalidate() {
-        super.invalidate();
-        this.f79281d.f40346b.invalidate();
+    public /* synthetic */ w35(z45 z45Var, m46 m46Var, String str, String str2, String str3, String str4) {
+        this.f80579a = (byte) 1;
+        this.f80580b = z45Var;
+        this.f80582d = m46Var;
+        this.f80581c = str;
+        this.f80583e = str2;
+        this.f80584f = str3;
+        this.f80585g = str4;
     }
 
-    @Override // android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        int min = Math.min(View.MeasureSpec.getSize(i), View.MeasureSpec.getSize(i2));
-        super.onMeasure(View.MeasureSpec.makeMeasureSpec(min, TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(getPaddingBottom() + min, TLObject.FLAG_30));
+    public /* synthetic */ w35(Object obj, Object obj2, Object obj3, Object obj4, Object obj5, Object obj6, byte b) {
+        this.f80579a = b;
+        this.f80580b = obj;
+        this.f80582d = obj2;
+        this.f80583e = obj3;
+        this.f80581c = obj4;
+        this.f80584f = obj5;
+        this.f80585g = obj6;
     }
 }

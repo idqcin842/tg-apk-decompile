@@ -1,94 +1,90 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
-import org.telegram.p006ui.Components.C1259r;
+import android.graphics.Rect;
+import android.view.MotionEvent;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class vm1 extends AnimatorListenerAdapter {
+public final class vm1 implements View.OnTouchListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f76357a;
+    public final /* synthetic */ byte f79382a;
 
     /* renamed from: b */
-    public final /* synthetic */ vr1 f76358b;
+    public final int[] f79383b;
 
-    public /* synthetic */ vm1(vr1 vr1Var, byte b) {
-        this.f76357a = b;
-        this.f76358b = vr1Var;
+    /* renamed from: c */
+    public final /* synthetic */ Rect f79384c;
+
+    /* renamed from: d */
+    public final /* synthetic */ Object f79385d;
+
+    public vm1(v85 v85Var, Rect rect) {
+        this.f79382a = (byte) 1;
+        this.f79385d = v85Var;
+        this.f79384c = rect;
+        this.f79383b = new int[2];
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        rn1 rn1Var;
-        byte b = this.f76357a;
-        vr1 vr1Var = this.f76358b;
+    @Override // android.view.View.OnTouchListener
+    public final boolean onTouch(View view, MotionEvent motionEvent) {
+        c85 c85Var;
+        byte b = this.f79382a;
+        Object obj = this.f79385d;
+        int[] iArr = this.f79383b;
+        Rect rect = this.f79384c;
         switch (b) {
             case 0:
-                C1259r c1259r = vr1Var.f77334q3;
-                if (c1259r != null) {
-                    c1259r.setIsMessageTransition(false);
-                    vr1Var.f77334q3.m19295m();
-                    vr1Var.f77334q3.setVisibility(4);
-                    break;
+                pr1 pr1Var = (pr1) obj;
+                if (motionEvent.getActionMasked() != 0) {
+                    if (motionEvent.getActionMasked() == 4) {
+                        pr1Var.m23721T5(true);
+                        break;
+                    }
+                } else {
+                    C0973k8 c0973k8 = pr1Var.f60707p9;
+                    if (c0973k8 != null && c0973k8.isShowing()) {
+                        View contentView = pr1Var.f60707p9.getContentView();
+                        contentView.getLocationInWindow(iArr);
+                        int i = iArr[0];
+                        rect.set(i, iArr[1], contentView.getMeasuredWidth() + i, contentView.getMeasuredHeight() + iArr[1]);
+                        if (!rect.contains((int) motionEvent.getX(), (int) motionEvent.getY())) {
+                            pr1Var.m23721T5(true);
+                            break;
+                        }
+                    }
                 }
-                break;
-            case 1:
-                vr1Var.f77095Z9 = AbstractC1097nl.m16645M(30.0f);
-                vr1Var.m28147N7();
-                break;
-            case 2:
-                if (vr1Var.fragmentView != null && (rn1Var = vr1Var.f76727A0) != null) {
-                    rn1Var.invalidate();
-                    vr1Var.fragmentView.invalidate();
-                    break;
-                }
-                break;
-            case 3:
-                vr1Var.f76973R.setVisibility(4);
-                break;
-            case 4:
-                if (animator.equals(vr1Var.f77406v3)) {
-                    vr1Var.f77406v3 = null;
-                    break;
-                }
-                break;
-            case 5:
-                if (animator.equals(vr1Var.f77406v3)) {
-                    vr1Var.f77406v3 = null;
-                    break;
-                }
-                break;
-            case 6:
-                if (animator.equals(vr1Var.f77421w3)) {
-                    vr1Var.f77436x3 = 1.0f;
-                    vr1Var.m28221Vc();
-                    vr1Var.f77421w3 = null;
-                    break;
-                }
-                break;
-            case 7:
-                if (animator.equals(vr1Var.f77421w3)) {
-                    vr1Var.f77436x3 = 0.0f;
-                    vr1Var.m28221Vc();
-                    vr1Var.f77421w3 = null;
-                    break;
-                }
-                break;
-            case 8:
-                vr1Var.f77209h5 = null;
-                break;
-            case 9:
-                vr1Var.f77156db = 1.0f;
-                vr1Var.f77100a0.setVisibility(4);
-                vr1Var.f77146d1.setVisibility(4);
-                vr1Var.m28147N7();
                 break;
             default:
-                vr1Var.f77156db = 0.0f;
-                vr1Var.m28147N7();
+                v85 v85Var = (v85) obj;
+                if (motionEvent.getActionMasked() != 0) {
+                    if (motionEvent.getActionMasked() == 4 && (c85Var = v85Var.f78023T4) != null && c85Var.isShowing()) {
+                        v85Var.f78023T4.dismiss();
+                        break;
+                    }
+                } else {
+                    c85 c85Var2 = v85Var.f78023T4;
+                    if (c85Var2 != null && c85Var2.isShowing()) {
+                        View contentView2 = v85Var.f78023T4.getContentView();
+                        contentView2.getLocationInWindow(iArr);
+                        int i2 = iArr[0];
+                        rect.set(i2, iArr[1], contentView2.getMeasuredWidth() + i2, contentView2.getMeasuredHeight() + iArr[1]);
+                        if (!rect.contains((int) motionEvent.getX(), (int) motionEvent.getY())) {
+                            v85Var.f78023T4.dismiss();
+                            break;
+                        }
+                    }
+                }
                 break;
         }
+        return false;
+    }
+
+    public vm1(pr1 pr1Var, Rect rect) {
+        this.f79382a = (byte) 0;
+        this.f79385d = pr1Var;
+        this.f79384c = rect;
+        this.f79383b = new int[2];
     }
 }

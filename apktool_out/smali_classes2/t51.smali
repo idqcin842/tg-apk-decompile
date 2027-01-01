@@ -1,482 +1,252 @@
 .class public final synthetic Lt51;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lorg/telegram/tgnet/RequestDelegate;
+.implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:I
-
-.field public final synthetic c:Ljava/lang/Object;
-
-.field public final synthetic d:Ljava/lang/Object;
-
-.field public final synthetic e:Ljava/lang/Object;
-
-.field public final synthetic f:Ljava/lang/Object;
-
-.field public final synthetic g:Ljava/lang/Object;
-
-.field public final synthetic h:Ljava/lang/Object;
+.field public final synthetic b:Lu51;
 
 
 # direct methods
-.method public synthetic constructor <init>(ILorg/telegram/tgnet/TLRPC$InputGroupCall;[Ljava/lang/String;Landroid/widget/FrameLayout;Lu26;Llu0;Lckb;)V
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    iput-byte v0, p0, Lt51;->a:B
-
-    .line 3
-    .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 5
-    .line 6
-    .line 7
-    iput p1, p0, Lt51;->b:I
-
-    .line 8
-    .line 9
-    iput-object p2, p0, Lt51;->c:Ljava/lang/Object;
-
-    .line 10
-    .line 11
-    iput-object p3, p0, Lt51;->d:Ljava/lang/Object;
-
-    .line 12
-    .line 13
-    iput-object p4, p0, Lt51;->e:Ljava/lang/Object;
-
-    .line 14
-    .line 15
-    iput-object p5, p0, Lt51;->f:Ljava/lang/Object;
-
-    .line 16
-    .line 17
-    iput-object p6, p0, Lt51;->g:Ljava/lang/Object;
-
-    .line 18
-    .line 19
-    iput-object p7, p0, Lt51;->h:Ljava/lang/Object;
-
-    .line 20
-    .line 21
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Lorg/telegram/ui/ExternalActionActivity;Ljava/lang/Object;ILjava/lang/Object;Lorg/telegram/tgnet/tl/TL_account$getAuthorizationForm;Ljava/lang/String;Ljava/lang/String;B)V
+.method public synthetic constructor <init>(Lu51;B)V
     .locals 0
 
-    .line 22
-    iput-byte p8, p0, Lt51;->a:B
+    .line 1
+    iput-byte p2, p0, Lt51;->a:B
 
-    iput-object p1, p0, Lt51;->c:Ljava/lang/Object;
+    .line 2
+    .line 3
+    iput-object p1, p0, Lt51;->b:Lu51;
 
-    iput-object p2, p0, Lt51;->d:Ljava/lang/Object;
-
-    iput p3, p0, Lt51;->b:I
-
-    iput-object p4, p0, Lt51;->e:Ljava/lang/Object;
-
-    iput-object p5, p0, Lt51;->f:Ljava/lang/Object;
-
-    iput-object p6, p0, Lt51;->g:Ljava/lang/Object;
-
-    iput-object p7, p0, Lt51;->h:Ljava/lang/Object;
-
+    .line 4
+    .line 5
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final run(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
-    .locals 18
+.method public final onClick(Landroid/view/View;)V
+    .locals 7
 
     .line 1
-    move-object/from16 v0, p0
+    iget-byte p1, p0, Lt51;->a:B
 
     .line 2
     .line 3
-    iget-byte v1, v0, Lt51;->a:B
+    iget-object p0, p0, Lt51;->b:Lu51;
 
     .line 4
     .line 5
-    const/4 v2, 0x0
+    packed-switch p1, :pswitch_data_0
 
     .line 6
-    iget-object v3, v0, Lt51;->h:Ljava/lang/Object;
-
     .line 7
     .line 8
-    iget-object v4, v0, Lt51;->g:Ljava/lang/Object;
+    iget-object p0, p0, Lu51;->b:Lw51;
 
     .line 9
     .line 10
-    iget-object v5, v0, Lt51;->f:Ljava/lang/Object;
+    iget-object p0, p0, Lw51;->y:Lz51;
 
     .line 11
     .line 12
-    iget-object v6, v0, Lt51;->e:Ljava/lang/Object;
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->finishPreviewFragment()V
 
     .line 13
     .line 14
-    iget-object v7, v0, Lt51;->d:Ljava/lang/Object;
-
     .line 15
+    return-void
+
     .line 16
-    iget-object v8, v0, Lt51;->c:Ljava/lang/Object;
+    :pswitch_0
+    iget-object p1, p0, Lu51;->b:Lw51;
 
     .line 17
     .line 18
-    packed-switch v1, :pswitch_data_0
+    iget-object v0, p1, Lw51;->y:Lz51;
 
     .line 19
     .line 20
+    invoke-static {v0}, Lz51;->z0(Lz51;)Lrj5;
+
     .line 21
-    move-object v1, v8
-
     .line 22
-    check-cast v1, Lorg/telegram/ui/ExternalActionActivity;
-
     .line 23
+    move-result-object p1
+
     .line 24
-    move-object v2, v7
+    invoke-interface {p1}, Lrj5;->getFragmentStack()Ljava/util/List;
 
     .line 25
-    check-cast v2, Lsd;
-
     .line 26
     .line 27
-    check-cast v6, Lorg/telegram/tgnet/tl/TL_account$authorizationForm;
+    move-result-object p1
 
     .line 28
-    .line 29
-    check-cast v5, Lorg/telegram/tgnet/tl/TL_account$getAuthorizationForm;
+    invoke-interface {p1}, Ljava/util/List;->size()I
 
+    .line 29
     .line 30
     .line 31
-    move-object v7, v4
+    move-result p1
 
     .line 32
-    check-cast v7, Ljava/lang/String;
+    const/4 v1, 0x3
 
     .line 33
-    .line 34
-    move-object v8, v3
+    if-lt p1, v1, :cond_0
 
+    .line 34
     .line 35
-    check-cast v8, Ljava/lang/String;
+    invoke-static {v0}, Lz51;->i0(Lz51;)Lrj5;
 
     .line 36
     .line 37
-    sget-object v3, Lorg/telegram/ui/ExternalActionActivity;->y:Ljava/util/ArrayList;
-
     .line 38
+    move-result-object p1
+
     .line 39
-    new-instance v3, Lgh0;
+    invoke-interface {p1}, Lrj5;->getFragmentStack()Ljava/util/List;
 
     .line 40
     .line 41
-    iget v4, v0, Lt51;->b:I
-
     .line 42
+    move-result-object p1
+
     .line 43
-    move-object v0, v6
+    invoke-static {v0}, Lz51;->A0(Lz51;)Lrj5;
 
     .line 44
-    move-object v6, v5
-
     .line 45
-    move-object v5, v0
-
     .line 46
-    move-object v0, v3
+    move-result-object v2
 
     .line 47
-    move-object/from16 v3, p1
+    invoke-interface {v2}, Lrj5;->getFragmentStack()Ljava/util/List;
 
     .line 48
     .line 49
-    invoke-direct/range {v0 .. v8}, Lgh0;-><init>(Lorg/telegram/ui/ExternalActionActivity;Lsd;Lorg/telegram/tgnet/TLObject;ILorg/telegram/tgnet/tl/TL_account$authorizationForm;Lorg/telegram/tgnet/tl/TL_account$getAuthorizationForm;Ljava/lang/String;Ljava/lang/String;)V
-
     .line 50
-    .line 51
-    .line 52
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    move-result-object v2
 
+    .line 51
+    invoke-interface {v2}, Ljava/util/List;->size()I
+
+    .line 52
     .line 53
     .line 54
+    move-result v2
+
     .line 55
-    return-void
+    sub-int/2addr v2, v1
 
     .line 56
-    :pswitch_0
-    move-object/from16 v1, p1
+    invoke-interface {p1, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     .line 57
     .line 58
-    move-object v10, v8
-
     .line 59
-    check-cast v10, Lorg/telegram/ui/ExternalActionActivity;
+    move-result-object p1
 
     .line 60
+    check-cast p1, Lorg/telegram/ui/ActionBar/e;
+
     .line 61
-    check-cast v7, [I
-
     .line 62
-    .line 63
-    move-object v11, v6
+    instance-of v1, p1, Lpr1;
 
+    .line 63
     .line 64
-    check-cast v11, Lsd;
+    if-eqz v1, :cond_0
 
     .line 65
     .line 66
-    move-object v14, v5
+    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getMessagesController()Lra7;
 
     .line 67
-    check-cast v14, Lorg/telegram/tgnet/tl/TL_account$getAuthorizationForm;
-
     .line 68
     .line 69
-    move-object v15, v4
+    move-result-object v1
 
     .line 70
-    check-cast v15, Ljava/lang/String;
+    iget-wide v2, v0, Lz51;->y:J
 
     .line 71
     .line 72
-    move-object/from16 v16, v3
+    invoke-static {v2, v3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
     .line 73
     .line 74
-    check-cast v16, Ljava/lang/String;
-
     .line 75
+    move-result-object v2
+
     .line 76
-    sget-object v3, Lorg/telegram/ui/ExternalActionActivity;->y:Ljava/util/ArrayList;
+    invoke-virtual {v1, v2}, Lra7;->b2(Ljava/lang/Long;)Lioc;
 
     .line 77
     .line 78
-    move-object v13, v1
-
     .line 79
-    check-cast v13, Lorg/telegram/tgnet/tl/TL_account$authorizationForm;
+    move-result-object v2
 
     .line 80
+    new-instance v5, Lhv6;
+
     .line 81
-    if-eqz v13, :cond_0
-
     .line 82
+    check-cast p1, Lpr1;
+
     .line 83
-    new-instance v1, Lorg/telegram/tgnet/tl/TL_account$getPassword;
-
     .line 84
+    const/16 v1, 0xc
+
     .line 85
-    invoke-direct {v1}, Lorg/telegram/tgnet/tl/TL_account$getPassword;-><init>()V
-
     .line 86
-    .line 87
-    .line 88
-    iget v12, v0, Lt51;->b:I
+    const/4 v3, 0x0
 
+    .line 87
+    invoke-direct {v5, p0, p1, v3, v1}, Lhv6;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZB)V
+
+    .line 88
     .line 89
     .line 90
-    invoke-static {v12}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
+    const/4 v6, 0x0
 
     .line 91
+    const/4 v1, 0x1
+
     .line 92
+    const/4 v3, 0x0
+
     .line 93
-    move-result-object v0
+    const/4 v4, 0x0
 
     .line 94
-    new-instance v9, Lt51;
+    invoke-static/range {v0 .. v6}, Lmk;->q(Lorg/telegram/ui/ActionBar/e;ILioc;Lkjb;ZLyc7;Ls7e;)V
 
     .line 95
     .line 96
-    const/16 v17, 0x2
-
     .line 97
-    .line 98
-    invoke-direct/range {v9 .. v17}, Lt51;-><init>(Lorg/telegram/ui/ExternalActionActivity;Ljava/lang/Object;ILjava/lang/Object;Lorg/telegram/tgnet/tl/TL_account$getAuthorizationForm;Ljava/lang/String;Ljava/lang/String;B)V
+    :cond_0
+    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->finishPreviewFragment()V
 
+    .line 98
     .line 99
     .line 100
+    return-void
+
     .line 101
-    invoke-virtual {v0, v1, v9}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/RequestDelegate;)I
-
-    .line 102
-    .line 103
-    .line 104
-    move-result v0
-
-    .line 105
-    aput v0, v7, v2
-
-    .line 106
-    .line 107
-    goto :goto_0
-
-    .line 108
-    :cond_0
-    new-instance v0, Lgw2;
-
-    .line 109
-    .line 110
-    const/16 v1, 0x15
-
-    .line 111
-    .line 112
-    move-object/from16 v2, p2
-
-    .line 113
-    .line 114
-    invoke-direct {v0, v10, v11, v2, v1}, Lgw2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
-
-    .line 115
-    .line 116
-    .line 117
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
-
-    .line 118
-    .line 119
-    .line 120
-    :goto_0
-    return-void
-
-    .line 121
-    :pswitch_1
-    move-object/from16 v1, p1
-
-    .line 122
-    .line 123
-    check-cast v8, Lorg/telegram/tgnet/TLRPC$InputGroupCall;
-
-    .line 124
-    .line 125
-    move-object v10, v7
-
-    .line 126
-    check-cast v10, [Ljava/lang/String;
-
-    .line 127
-    .line 128
-    move-object v11, v6
-
-    .line 129
-    check-cast v11, Landroid/widget/FrameLayout;
-
-    .line 130
-    .line 131
-    move-object v12, v5
-
-    .line 132
-    check-cast v12, Lu26;
-
-    .line 133
-    .line 134
-    move-object v13, v4
-
-    .line 135
-    check-cast v13, Llu0;
-
-    .line 136
-    .line 137
-    move-object v14, v3
-
-    .line 138
-    check-cast v14, Lckb;
-
-    .line 139
-    .line 140
-    instance-of v3, v1, Lorg/telegram/tgnet/TLRPC$Updates;
-
-    .line 141
-    .line 142
-    iget v0, v0, Lt51;->b:I
-
-    .line 143
-    .line 144
-    if-eqz v3, :cond_1
-
-    .line 145
-    .line 146
-    invoke-static {v0}, Ld97;->s1(I)Ld97;
-
-    .line 147
-    .line 148
-    .line 149
-    move-result-object v3
-
-    .line 150
-    check-cast v1, Lorg/telegram/tgnet/TLRPC$Updates;
-
-    .line 151
-    .line 152
-    invoke-virtual {v3, v1, v2}, Ld97;->Z3(Lorg/telegram/tgnet/TLRPC$Updates;Z)V
-
-    .line 153
-    .line 154
-    .line 155
-    :cond_1
-    new-instance v1, Lorg/telegram/tgnet/tl/TL_phone$exportGroupCallInvite;
-
-    .line 156
-    .line 157
-    invoke-direct {v1}, Lorg/telegram/tgnet/tl/TL_phone$exportGroupCallInvite;-><init>()V
-
-    .line 158
-    .line 159
-    .line 160
-    iput-object v8, v1, Lorg/telegram/tgnet/tl/TL_phone$exportGroupCallInvite;->call:Lorg/telegram/tgnet/TLRPC$InputGroupCall;
-
-    .line 161
-    .line 162
-    invoke-static {v0}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
-
-    .line 163
-    .line 164
-    .line 165
-    move-result-object v0
-
-    .line 166
-    new-instance v9, Lhk0;
-
-    .line 167
-    .line 168
-    const/4 v15, 0x2
-
-    .line 169
-    invoke-direct/range {v9 .. v15}, Lhk0;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
-
-    .line 170
-    .line 171
-    .line 172
-    invoke-virtual {v0, v1, v9}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/RequestDelegate;)I
-
-    .line 173
-    .line 174
-    .line 175
-    return-void
-
-    .line 176
-    nop
-
-    .line 177
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

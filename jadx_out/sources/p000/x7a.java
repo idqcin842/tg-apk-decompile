@@ -1,50 +1,81 @@
 package p000;
 
-import android.view.View;
-import android.view.ViewGroup;
-import java.io.Serializable;
-import org.telegram.p006ui.ActionBar.C1223a;
+import android.content.Context;
+import android.os.Parcel;
+import android.os.RemoteException;
+import android.util.Log;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class x7a implements t8c, u8c, zo7 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class x7a {
+
+    /* renamed from: c */
+    public static final qc6 f85139c = new qc6("SessionManager", null);
 
     /* renamed from: a */
-    public final /* synthetic */ g8a f82822a;
+    public final v0g f85140a;
 
-    public /* synthetic */ x7a(g8a g8aVar) {
-        this.f82822a = g8aVar;
+    /* renamed from: b */
+    public final Context f85141b;
+
+    public x7a(v0g v0gVar, Context context) {
+        this.f85140a = v0gVar;
+        this.f85141b = context;
     }
 
-    @Override // p000.zo7
-    /* renamed from: H0 */
-    public final kzc mo1165H0(View view, kzc kzcVar) {
-        xm5 m16626I0 = AbstractC1097nl.m16626I0(kzcVar, false);
-        int i = m16626I0.f84287d;
-        g8a g8aVar = this.f82822a;
-        g8aVar.f20819d0 = i;
-        int i2 = m16626I0.f84285b;
-        if (g8aVar.f20802Q != null) {
-            int currentActionBarHeight = C1223a.getCurrentActionBarHeight() + i2;
-            ViewGroup.LayoutParams layoutParams = g8aVar.f20802Q.getLayoutParams();
-            if (layoutParams.height != currentActionBarHeight) {
-                layoutParams.height = currentActionBarHeight;
-                g8aVar.f20802Q.setLayoutParams(layoutParams);
-            }
+    /* renamed from: a */
+    public final void m31663a(y7a y7aVar) {
+        chh.m3694e("Must be called from the main thread.");
+        try {
+            v0g v0gVar = this.f85140a;
+            n3g n3gVar = new n3g(y7aVar);
+            Parcel m30272R = v0gVar.m30272R();
+            o6g.m18349d(m30272R, n3gVar);
+            v0gVar.m30276V(m30272R, 2);
+        } catch (RemoteException e) {
+            f85139c.m24655a(e, "Unable to call %s on %s.", "addSessionManagerListener", v0g.class.getSimpleName());
         }
-        qd0.m22631i(g8aVar.f20816c, i2, i, AbstractC1097nl.m16645M(12.0f), g8aVar.f20821e0);
-        return kzc.f38137b;
     }
 
-    @Override // p000.u8c
+    /* renamed from: b */
+    public final void m31664b(boolean z) {
+        qc6 qc6Var = f85139c;
+        chh.m3694e("Must be called from the main thread.");
+        try {
+            Log.i(qc6Var.f62584a, qc6Var.m24658d("End session for %s", this.f85141b.getPackageName()));
+            v0g v0gVar = this.f85140a;
+            Parcel m30272R = v0gVar.m30272R();
+            int i = o6g.f49621a;
+            m30272R.writeInt(1);
+            m30272R.writeInt(z ? 1 : 0);
+            v0gVar.m30276V(m30272R, 6);
+        } catch (RemoteException e) {
+            qc6Var.m24655a(e, "Unable to call %s on %s.", "endCurrentSession", v0g.class.getSimpleName());
+        }
+    }
+
+    /* renamed from: c */
+    public final ya1 m31665c() {
+        chh.m3694e("Must be called from the main thread.");
+        n7a m31666d = m31666d();
+        if (m31666d == null || !(m31666d instanceof ya1)) {
+            return null;
+        }
+        return (ya1) m31666d;
+    }
+
     /* renamed from: d */
-    public final Boolean mo4207d(g4c g4cVar, View view, Integer num, Float f, Float f2) {
-        return Boolean.valueOf(this.f82822a.m8456j0(g4cVar, view));
-    }
-
-    @Override // p000.t8c
-    /* renamed from: k */
-    public final void mo1175k(Object obj, Object obj2, Number number, Serializable serializable, Serializable serializable2) {
-        this.f82822a.m8455i0((g4c) obj);
+    public final n7a m31666d() {
+        chh.m3694e("Must be called from the main thread.");
+        try {
+            v0g v0gVar = this.f85140a;
+            Parcel m30274T = v0gVar.m30274T(v0gVar.m30272R(), 1);
+            vj5 m15847T = lq7.m15847T(m30274T.readStrongBinder());
+            m30274T.recycle();
+            return (n7a) lq7.m15848U(m15847T);
+        } catch (RemoteException e) {
+            f85139c.m24655a(e, "Unable to call %s on %s.", "getWrappedCurrentSession", v0g.class.getSimpleName());
+            return null;
+        }
     }
 }

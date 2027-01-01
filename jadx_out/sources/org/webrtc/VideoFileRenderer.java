@@ -9,14 +9,14 @@ import java.nio.charset.Charset;
 import java.util.concurrent.CountDownLatch;
 import org.webrtc.EglBase;
 import org.webrtc.VideoFrame;
-import p000.gnb;
-import p000.ix5;
-import p000.pvb;
-import p000.xub;
-import p000.zk7;
-import p000.zob;
+import p000.aoe;
+import p000.eye;
+import p000.kp5;
+import p000.wye;
+import p000.xm7;
+import p000.z4b;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 public class VideoFileRenderer implements VideoSink {
     private static final String TAG = "VideoFileRenderer";
@@ -36,7 +36,7 @@ public class VideoFileRenderer implements VideoSink {
 
     public VideoFileRenderer(String str, int i, int i2, final EglBase.Context context) {
         if (i % 2 == 1 || i2 % 2 == 1) {
-            ix5.m12226k("Does not support uneven width or height");
+            kp5.m14729j("Does not support uneven width or height");
             throw null;
         }
         this.outputFileName = str;
@@ -60,7 +60,7 @@ public class VideoFileRenderer implements VideoSink {
         ThreadUtils.invokeAtFrontUninterruptibly(handler, new Runnable() { // from class: org.webrtc.VideoFileRenderer.1
             @Override // java.lang.Runnable
             public void run() {
-                VideoFileRenderer.this.eglBase = AbstractC1392c.m21140a(context, EglBase.CONFIG_PIXEL_BUFFER);
+                VideoFileRenderer.this.eglBase = AbstractC1387c.m22142a(context, EglBase.CONFIG_PIXEL_BUFFER);
                 VideoFileRenderer.this.eglBase.createDummyPbufferSurface();
                 VideoFileRenderer.this.eglBase.makeCurrent();
                 VideoFileRenderer.this.yuvConverter = new YuvConverter();
@@ -80,10 +80,10 @@ public class VideoFileRenderer implements VideoSink {
     public /* synthetic */ void lambda$release$3() {
         try {
             this.videoOutFile.close();
-            Logging.m20926d(TAG, "Video written to disk as " + this.outputFileName + ". The number of frames is " + this.frameCount + " and the dimensions of the frames are " + this.outputFileWidth + "x" + this.outputFileHeight + ".");
+            Logging.m21928d(TAG, "Video written to disk as " + this.outputFileName + ". The number of frames is " + this.frameCount + " and the dimensions of the frames are " + this.outputFileWidth + "x" + this.outputFileHeight + ".");
             this.fileThread.quit();
         } catch (IOException e) {
-            xub.m31022k("Error closing output file", e);
+            wye.m31466f("Error closing output file", e);
         }
     }
 
@@ -96,7 +96,7 @@ public class VideoFileRenderer implements VideoSink {
             this.videoOutFile.write(this.outputFrameBuffer.array(), this.outputFrameBuffer.arrayOffset(), this.outputFrameSize);
             this.frameCount++;
         } catch (IOException e) {
-            xub.m31022k("Error writing video to disk", e);
+            wye.m31466f("Error writing video to disk", e);
         }
     }
 
@@ -104,8 +104,8 @@ public class VideoFileRenderer implements VideoSink {
     /* renamed from: renderFrameOnRenderThread, reason: merged with bridge method [inline-methods] */
     public void lambda$onFrame$0(VideoFrame videoFrame) {
         VideoFrame.Buffer buffer = videoFrame.getBuffer();
-        int i = videoFrame.getRotation() % zk7.f90556I2 == 0 ? this.outputFileWidth : this.outputFileHeight;
-        int i2 = videoFrame.getRotation() % zk7.f90556I2 == 0 ? this.outputFileHeight : this.outputFileWidth;
+        int i = videoFrame.getRotation() % xm7.f86536I2 == 0 ? this.outputFileWidth : this.outputFileHeight;
+        int i2 = videoFrame.getRotation() % xm7.f86536I2 == 0 ? this.outputFileHeight : this.outputFileWidth;
         float width = buffer.getWidth() / buffer.getHeight();
         float f = i / i2;
         int width2 = buffer.getWidth();
@@ -119,25 +119,25 @@ public class VideoFileRenderer implements VideoSink {
         videoFrame.release();
         VideoFrame.I420Buffer i420 = cropAndScale.toI420();
         cropAndScale.release();
-        this.fileThreadHandler.post(new zob((Object) this, (Object) i420, (Object) videoFrame, (byte) 13));
+        this.fileThreadHandler.post(new z4b(this, i420, videoFrame, (byte) 26));
     }
 
     @Override // org.webrtc.VideoSink
     public void onFrame(VideoFrame videoFrame) {
         videoFrame.retain();
-        this.renderThreadHandler.post(new pvb((Object) this, (Object) videoFrame, (byte) 25));
+        this.renderThreadHandler.post(new eye(this, videoFrame, (byte) 4));
     }
 
     public void release() {
         CountDownLatch countDownLatch = new CountDownLatch(1);
-        this.renderThreadHandler.post(new pvb((Object) this, (Object) countDownLatch, (byte) 26));
+        this.renderThreadHandler.post(new eye(this, countDownLatch, (byte) 5));
         ThreadUtils.awaitUninterruptibly(countDownLatch);
-        this.fileThreadHandler.post(new gnb(this, (byte) 19));
+        this.fileThreadHandler.post(new aoe(this, (byte) 9));
         try {
             this.fileThread.join();
         } catch (InterruptedException e) {
             Thread.currentThread().interrupt();
-            Logging.m20928e(TAG, "Interrupted while waiting for the write to disk to complete.", e);
+            Logging.m21930e(TAG, "Interrupted while waiting for the write to disk to complete.", e);
         }
     }
 }

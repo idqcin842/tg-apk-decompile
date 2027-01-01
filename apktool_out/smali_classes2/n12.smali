@@ -1,99 +1,102 @@
-.class public final synthetic Ln12;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lv39;
+.class public final Ln12;
+.super Lm36;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Lw12;
-
-.field public final synthetic c:Lvr1;
-
-.field public final synthetic d:Lckb;
+.field public final synthetic q:Lpz1;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lw12;Lvr1;Lckb;B)V
+.method public constructor <init>(Lpz1;Landroid/content/Context;)V
     .locals 0
 
     .line 1
-    iput-byte p4, p0, Ln12;->a:B
+    iput-object p1, p0, Ln12;->q:Lpz1;
 
     .line 2
     .line 3
-    iput-object p1, p0, Ln12;->b:Lw12;
+    invoke-direct {p0, p2}, Lm36;-><init>(Landroid/content/Context;)V
 
     .line 4
     .line 5
-    iput-object p2, p0, Ln12;->c:Lvr1;
-
     .line 6
-    .line 7
-    iput-object p3, p0, Ln12;->d:Lckb;
-
-    .line 8
-    .line 9
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 10
-    .line 11
-    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final h(ILandroid/view/View;)V
-    .locals 2
+.method public final k(ILandroid/view/View;)I
+    .locals 1
 
     .line 1
-    iget-byte p2, p0, Ln12;->a:B
+    invoke-super {p0, p1, p2}, Lm36;->k(ILandroid/view/View;)I
 
     .line 2
     .line 3
-    iget-object v0, p0, Ln12;->d:Lckb;
-
     .line 4
+    move-result p1
+
     .line 5
-    iget-object v1, p0, Ln12;->c:Lvr1;
+    iget-object p0, p0, Ln12;->q:Lpz1;
 
     .line 6
     .line 7
-    iget-object p0, p0, Ln12;->b:Lw12;
+    iget-object p0, p0, Lpz1;->V:Lby1;
 
     .line 8
     .line 9
-    packed-switch p2, :pswitch_data_0
+    check-cast p0, Ls12;
 
     .line 10
     .line 11
-    .line 12
-    invoke-virtual {p0, v1, v0, p1}, Lw12;->j0(Lvr1;Lckb;I)V
+    iget-object p2, p0, Ls12;->j0:Ljv;
 
+    .line 12
     .line 13
+    invoke-virtual {p2}, Landroid/view/View;->getPaddingTop()I
+
     .line 14
     .line 15
-    return-void
-
     .line 16
-    :pswitch_0
-    invoke-virtual {p0, v1, v0, p1}, Lw12;->n0(Lvr1;Lckb;I)V
+    move-result p2
 
     .line 17
+    iget v0, p0, Ls12;->L0:I
+
     .line 18
     .line 19
-    return-void
+    iget p0, p0, Ls12;->K0:I
 
     .line 20
-    nop
-
     .line 21
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    sub-int/2addr v0, p0
+
+    .line 22
+    sub-int/2addr p2, v0
+
+    .line 23
+    sub-int/2addr p1, p2
+
+    .line 24
+    return p1
+.end method
+
+.method public final m(I)I
+    .locals 0
+
+    .line 1
+    invoke-super {p0, p1}, Lm36;->m(I)I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    shl-int/lit8 p0, p0, 0x2
+
+    .line 6
+    .line 7
+    return p0
 .end method

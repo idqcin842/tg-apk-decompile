@@ -1,60 +1,73 @@
 package p000;
 
-import android.content.Context;
-import org.telegram.messenger.web.R;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.tgnet.TLRPC;
+import org.telegram.messenger.Utilities;
+import org.telegram.tgnet.SerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class dr8 extends saa {
+public final class dr8 {
 
-    /* renamed from: Q2 */
-    public final /* synthetic */ AbstractC1227e f13459Q2;
+    /* renamed from: a */
+    public final String f13100a;
 
-    /* renamed from: R2 */
-    public final /* synthetic */ kca f13460R2;
+    /* renamed from: b */
+    public final Runnable f13101b;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public dr8(kca kcaVar, Context context, String str, String str2, ckb ckbVar, AbstractC1227e abstractC1227e) {
-        super(context, null, str, false, str2, false, ckbVar);
-        this.f13460R2 = kcaVar;
-        this.f13459Q2 = abstractC1227e;
+    /* renamed from: c */
+    public final String f13102c;
+
+    /* renamed from: d */
+    public final String[] f13103d;
+
+    /* renamed from: e */
+    public final int f13104e;
+
+    /* renamed from: f */
+    public final short f13105f;
+
+    /* renamed from: g */
+    public int f13106g;
+
+    /* renamed from: h */
+    public String f13107h;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public dr8(int i, String str, String str2, String str3, String str4, int i2, Runnable runnable) {
+        this.f13105f = i;
+        this.f13100a = str;
+        this.f13102c = str2;
+        this.f13101b = runnable;
+        this.f13104e = i2;
+        if (str3 != null) {
+            if (str4 != null) {
+                this.f13103d = new String[]{str3, str4};
+            } else {
+                this.f13103d = new String[]{str3};
+            }
+        }
     }
 
-    @Override // p000.saa
-    /* renamed from: G0 */
-    public final void mo405G0(zd6 zd6Var, int i, TLRPC.TL_forumTopic tL_forumTopic, boolean z) {
-        a01 m10b0;
-        if (!z || (m10b0 = a01.m10b0(this.f13459Q2)) == null) {
-            return;
-        }
-        if (zd6Var.m32284m() == 1) {
-            long m32281j = zd6Var.m32281j(0);
-            if (m32281j == e7c.m6212h(this.f40343a).f14773n) {
-                sz0 m21G = m10b0.m21G(R.raw.saved_messages, 5000, AbstractC1097nl.m16688U2(s76.m24215a0(null, null, 2131749741, new Object[0])));
-                m21G.f68770s = false;
-                m21G.mo22340j();
-            } else {
-                int i2 = this.f40343a;
-                if (m32281j < 0) {
-                    sz0 m21G2 = m10b0.m21G(R.raw.forward, 5000, AbstractC1097nl.m16688U2(s76.m24215a0(null, null, 2131749745, tL_forumTopic != null ? tL_forumTopic.title : d97.m5125s1(i2).m5212M0(Long.valueOf(-m32281j)).title)));
-                    m21G2.f68770s = false;
-                    m21G2.mo22340j();
-                } else {
-                    sz0 m21G3 = m10b0.m21G(R.raw.forward, 5000, AbstractC1097nl.m16688U2(s76.m24215a0(null, null, 2131749745, d97.m5125s1(i2).m5272X1(Long.valueOf(m32281j)).first_name)));
-                    m21G3.f68770s = false;
-                    m21G3.mo22340j();
-                }
-            }
-        } else {
-            sz0 m31Q = m10b0.m31Q(R.raw.forward, 36, AbstractC1097nl.m16688U2(s76.m24183G(zd6Var.m32284m(), "GiftCollectionSharedToManyChats", Integer.valueOf(zd6Var.m32284m()))));
-            m31Q.f68770s = false;
-            m31Q.mo22340j();
-        }
-        try {
-            this.f13460R2.performHapticFeedback(3);
-        } catch (Exception unused) {
-        }
+    public final boolean equals(Object obj) {
+        return (obj instanceof dr8) && this.f13105f == ((dr8) obj).f13105f;
+    }
+
+    public final String toString() {
+        SerializedData serializedData = new SerializedData();
+        serializedData.writeInt32(this.f13106g);
+        serializedData.writeInt32(1);
+        serializedData.writeInt32(this.f13105f);
+        return Utilities.m19080f(serializedData.toByteArray());
+    }
+
+    public dr8(int i, String str, String str2, int i2, Runnable runnable) {
+        this(i, str, null, str2, null, i2, runnable);
+    }
+
+    public dr8(int i, String str, String str2, String str3, int i2, Runnable runnable) {
+        this(i, str, str2, str3, null, i2, runnable);
+    }
+
+    public dr8(int i, String str, int i2, Runnable runnable) {
+        this(i, str, null, null, null, i2, runnable);
     }
 }

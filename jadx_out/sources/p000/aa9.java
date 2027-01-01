@@ -1,42 +1,42 @@
 package p000;
 
-import android.content.Context;
-import android.view.View;
-import org.telegram.tgnet.TLObject;
+import android.net.Uri;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class aa9 extends C0009a8 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class aa9 extends ba9 {
 
-    /* renamed from: b0 */
-    public final int f876b0;
+    /* renamed from: f */
+    public final h19 f1046f;
 
-    /* renamed from: c0 */
-    public long f877c0;
+    /* renamed from: h */
+    public final si8 f1047h;
 
-    /* renamed from: d0 */
-    public y99 f878d0;
-
-    public aa9(int i, ckb ckbVar, Context context) {
-        super(0, ckbVar, context, false, false);
-        this.f876b0 = i;
-        setPadding(AbstractC1097nl.m16645M(18.0f), 0, AbstractC1097nl.m16645M(18.0f), 0);
-        m454c(gkb.f23161E8, gkb.f23185F8);
-        setIconColor(-1);
-        this.f692c.setTranslationX(AbstractC1097nl.m16645M(2.0f));
-        this.f692c.setScaleX(1.2f);
-        this.f692c.setScaleY(1.2f);
-        m452a(2);
-        setBackground(null);
-        this.f692c.addOnAttachStateChangeListener(new ViewOnAttachStateChangeListenerC0315fd(this, (byte) 16));
+    public aa9(nl4 nl4Var, kn5 kn5Var, fy9 fy9Var, ArrayList arrayList, ArrayList arrayList2, ArrayList arrayList3) {
+        super(nl4Var, kn5Var, fy9Var, arrayList, arrayList2, arrayList3);
+        Uri.parse(((ff0) kn5Var.get(0)).f18195a);
+        long j = fy9Var.f19647e;
+        h19 h19Var = j <= 0 ? null : new h19(fy9Var.f19646d, j, null);
+        this.f1046f = h19Var;
+        this.f1047h = h19Var == null ? new si8(new h19(0L, -1L, null), (byte) 18) : null;
     }
 
-    @Override // p000.C0009a8, android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        int size = View.MeasureSpec.getSize(i);
-        if (View.MeasureSpec.getMode(i) == Integer.MIN_VALUE) {
-            size = AbstractC1097nl.m16645M(250.0f);
-        }
-        super.onMeasure(View.MeasureSpec.makeMeasureSpec(size, TLObject.FLAG_30), i2);
+    @Override // p000.ba9
+    /* renamed from: a */
+    public final String mo435a() {
+        return null;
+    }
+
+    @Override // p000.ba9
+    /* renamed from: b */
+    public final d23 mo436b() {
+        return this.f1047h;
+    }
+
+    @Override // p000.ba9
+    /* renamed from: c */
+    public final h19 mo437c() {
+        return this.f1046f;
     }
 }

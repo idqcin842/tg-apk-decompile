@@ -1,49 +1,56 @@
 package p000;
 
-import android.content.DialogInterface;
+import android.content.Context;
+import android.content.res.Configuration;
+import android.graphics.Canvas;
+import android.view.View;
+import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class su0 implements DialogInterface.OnDismissListener {
+public final class su0 extends zu0 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f67628a = 1;
+    /* renamed from: L */
+    public final /* synthetic */ bv0 f70458L;
 
-    /* renamed from: b */
-    public final /* synthetic */ v8c f67629b;
-
-    /* renamed from: c */
-    public final /* synthetic */ boolean[] f67630c;
-
-    public /* synthetic */ su0(v8c v8cVar, boolean[] zArr) {
-        this.f67629b = v8cVar;
-        this.f67630c = zArr;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public su0(bv0 bv0Var, Context context) {
+        super(bv0Var, context);
+        this.f70458L = bv0Var;
     }
 
-    @Override // android.content.DialogInterface.OnDismissListener
-    public final void onDismiss(DialogInterface dialogInterface) {
-        byte b = this.f67628a;
-        boolean[] zArr = this.f67630c;
-        v8c v8cVar = this.f67629b;
-        switch (b) {
-            case 0:
-                if (!zArr[0]) {
-                    v8cVar.mo82a(Boolean.FALSE);
-                    zArr[0] = true;
-                    break;
-                }
-                break;
-            default:
-                if (!zArr[0]) {
-                    v8cVar.mo82a(Boolean.FALSE);
-                    break;
-                }
-                break;
+    @Override // p000.zu0, android.view.ViewGroup, android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        super.dispatchDraw(canvas);
+        this.f70458L.mo2743S(canvas);
+    }
+
+    @Override // p000.zu0, android.view.ViewGroup
+    public final boolean drawChild(Canvas canvas, View view, long j) {
+        try {
+            return super.drawChild(canvas, view, j);
+        } catch (Exception e) {
+            u94.m28732g(e);
+            return true;
         }
     }
 
-    public /* synthetic */ su0(boolean[] zArr, v8c v8cVar) {
-        this.f67630c = zArr;
-        this.f67629b = v8cVar;
+    @Override // android.view.ViewGroup, android.view.View
+    public final void onAttachedToWindow() {
+        super.onAttachedToWindow();
+        setTag(R.id.bulletin_delegate_tag, new C1440pz(this, (byte) 3));
+    }
+
+    @Override // android.view.View
+    public final void onConfigurationChanged(Configuration configuration) {
+        bv0 bv0Var = this.f70458L;
+        bv0Var.f6404f = null;
+        bv0Var.f6395c.requestApplyInsets();
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public final void onDetachedFromWindow() {
+        super.onDetachedFromWindow();
+        setTag(R.id.bulletin_delegate_tag, null);
     }
 }

@@ -1,30 +1,56 @@
 package p000;
 
-import android.content.Intent;
-import android.net.Uri;
-import org.telegram.messenger.AbstractApplicationC1159a;
+import android.os.Parcel;
+import android.os.Parcelable;
+import java.util.Arrays;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class xw8 implements InterfaceC1423pd {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class xw8 extends AbstractC0005a4 {
+    public static final Parcelable.Creator<xw8> CREATOR = new lvf((byte) 28);
 
     /* renamed from: a */
-    public final /* synthetic */ ex8 f85016a;
+    public final ax8 f87738a;
 
-    public /* synthetic */ xw8(ex8 ex8Var) {
-        this.f85016a = ex8Var;
+    /* renamed from: b */
+    public final i31 f87739b;
+
+    public xw8(String str, int i) {
+        chh.m3697h(str);
+        try {
+            this.f87738a = ax8.m1739a(str);
+            try {
+                this.f87739b = i31.m11397a(i);
+            } catch (h31 e) {
+                throw new IllegalArgumentException(e);
+            }
+        } catch (zw8 e2) {
+            throw new IllegalArgumentException(e2);
+        }
     }
 
-    @Override // p000.InterfaceC1423pd
-    /* renamed from: p */
-    public final void mo879p(DialogC1536sd dialogC1536sd, int i) {
-        ex8 ex8Var = this.f85016a;
-        try {
-            Intent intent = new Intent("android.settings.APPLICATION_DETAILS_SETTINGS");
-            intent.setData(Uri.parse("package:" + AbstractApplicationC1159a.f50188b.getPackageName()));
-            ex8Var.getParentActivity().startActivity(intent);
-        } catch (Exception e) {
-            f84.m7252g(e);
+    public final boolean equals(Object obj) {
+        if (!(obj instanceof xw8)) {
+            return false;
         }
+        xw8 xw8Var = (xw8) obj;
+        return this.f87738a.equals(xw8Var.f87738a) && this.f87739b.equals(xw8Var.f87739b);
+    }
+
+    public final int hashCode() {
+        return Arrays.hashCode(new Object[]{this.f87738a, this.f87739b});
+    }
+
+    public final String toString() {
+        return AbstractC0409hx.m11230k("PublicKeyCredentialParameters{\n type=", String.valueOf(this.f87738a), ", \n algorithm=", String.valueOf(this.f87739b), "\n }");
+    }
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int m14530r = kjh.m14530r(parcel, 20293);
+        this.f87738a.getClass();
+        kjh.m14524l(parcel, 2, "public-key");
+        kjh.m14521i(parcel, 3, Integer.valueOf(this.f87739b.f29051a.mo17708a()));
+        kjh.m14531s(parcel, m14530r);
     }
 }

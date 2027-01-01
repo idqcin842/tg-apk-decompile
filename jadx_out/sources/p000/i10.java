@@ -1,656 +1,358 @@
 package p000;
 
-import android.app.RemoteInput;
-import android.content.BroadcastReceiver;
 import android.content.Context;
-import android.content.Intent;
-import android.content.IntentFilter;
-import android.content.res.ColorStateList;
-import android.graphics.Bitmap;
 import android.graphics.PorterDuff;
-import android.graphics.drawable.Icon;
-import android.icu.text.Collator;
-import android.icu.text.DateFormat;
-import android.icu.text.ListFormatter;
-import android.icu.text.NumberFormat;
-import android.icu.text.PluralRules;
-import android.icu.text.RelativeDateTimeFormatter;
-import android.icu.util.Currency;
-import android.icu.util.TimeZone;
-import android.media.AudioFocusRequest;
-import android.media.AudioManager;
-import android.os.Build;
-import android.os.Looper;
-import android.view.MenuItem;
-import java.io.File;
-import java.io.IOException;
-import java.nio.file.Files;
-import java.nio.file.StandardCopyOption;
+import android.graphics.drawable.Drawable;
+import android.text.TextUtils;
+import android.view.View;
+import android.widget.FrameLayout;
+import android.widget.ImageView;
+import android.widget.LinearLayout;
+import android.widget.TextView;
 import java.util.ArrayList;
-import java.util.Date;
-import java.util.Locale;
-import org.json.JSONArray;
-import org.json.JSONObject;
-import org.telegram.messenger.voip.CallAudioDevice;
-import org.webrtc.MediaStreamTrack;
+import org.telegram.messenger.Utilities;
+import org.telegram.messenger.web.R;
+import org.telegram.tgnet.ConnectionsManager;
+import org.telegram.tgnet.p005tl.TL_stars;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class i10 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class i10 extends bw0 implements pt4 {
 
-    /* renamed from: a */
-    public static AudioManager f28624a;
+    /* renamed from: R1 */
+    public final long f28839R1;
 
-    /* renamed from: a */
-    public static void m11251a(AudioManager audioManager, e10 e10Var) {
-        if (Build.VERSION.SDK_INT < 26) {
-            audioManager.abandonAudioFocus(e10Var.f14169b);
+    /* renamed from: S1 */
+    public final c10 f28840S1;
+
+    /* renamed from: T1 */
+    public final LinearLayout f28841T1;
+
+    /* renamed from: U1 */
+    public final d10 f28842U1;
+
+    /* renamed from: V1 */
+    public final TextView f28843V1;
+
+    /* renamed from: W1 */
+    public final f10 f28844W1;
+
+    /* renamed from: X1 */
+    public mt4 f28845X1;
+
+    /* renamed from: Y1 */
+    public dte f28846Y1;
+
+    /* renamed from: Z1 */
+    public int f28847Z1;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Type inference failed for: r12v1 */
+    /* JADX WARN: Type inference failed for: r12v2, types: [int[], java.lang.String, t8e] */
+    /* JADX WARN: Type inference failed for: r12v25 */
+    public i10(Context context, s7e s7eVar, long j, TL_stars.StarGift starGift, ArrayList arrayList, jw4 jw4Var, boolean z) {
+        super(context, null, false, false, 1, s7eVar);
+        ca0 ca0Var;
+        kjb kjbVar;
+        ?? r12;
+        Context context2;
+        s7e s7eVar2;
+        c56 c56Var;
+        long j2 = starGift.f52160id;
+        this.f28839R1 = j2;
+        this.f6525D1 = AbstractC0361gm.m8796M(6.0f);
+        this.f6547t1 = 0.2f;
+        m2767p0(jk2.m13434f(0.1f, w7e.m30895u0(w7e.f81584c5, this.f6358K0), w7e.m30895u0(w7e.f81560b5, this.f6358K0)));
+        m2733E();
+        LinearLayout linearLayout = new LinearLayout(context);
+        this.f28841T1 = linearLayout;
+        byte b = 1;
+        linearLayout.setOrientation(1);
+        linearLayout.setClipChildren(false);
+        linearLayout.setClipToPadding(false);
+        linearLayout.setClickable(true);
+        c10 c10Var = new c10(this, context);
+        this.f28840S1 = c10Var;
+        linearLayout.addView(c10Var);
+        s21 s21Var = new s21(s7eVar, context, true);
+        s21Var.m26605f();
+        FrameLayout.LayoutParams m33988d = zch.m33988d(-1, 48.0f, 80, 16.0f, 16.0f, 16.0f, 16.0f);
+        int i = m33988d.leftMargin;
+        int i2 = this.f6429v0;
+        m33988d.leftMargin = i + i2;
+        m33988d.rightMargin += i2;
+        this.f6392b.addView(s21Var, m33988d);
+        o59 o59Var = this.f6540m1;
+        int i3 = this.f6429v0;
+        o59Var.setPadding(i3, 0, i3, AbstractC0361gm.m8796M(64.0f));
+        this.f28846Y1.mo5498O(false);
+        int i4 = z ? xm7.f86807w3 : xm7.f86728k3;
+        this.f28845X1 = qt4.m25059c(this.f6389a).m25070l(j2, this);
+        d10 d10Var = new d10(this, context, s7eVar, new RunnableC1074mz(this, (byte) 2), new w20(b), new w20(b), new w20(b), new w20(b), new w20(b), new w20(b), i4);
+        this.f28842U1 = d10Var;
+        d10Var.mo28117d(new zqa(1, 1));
+        d10Var.setPreviewingAttributes(arrayList);
+        d10Var.removeView(d10Var.f73055U);
+        c10Var.addView(d10Var, 0, zch.m33989e(-1, i4, 48));
+        mc0 mc0Var = new mc0(context);
+        mc0Var.setRoundRadius(AbstractC0361gm.m8796M(45.0f));
+        c10Var.addView(mc0Var, zch.m33988d(90, 90.0f, 49, 0.0f, 42.0f, 0.0f, 0.0f));
+        int i5 = this.f6389a;
+        if (j == 0) {
+            ioc m25713b2 = ra7.m25539w1(i5).m25713b2(Long.valueOf(sue.m27337h(this.f6389a).m27344e()));
+            ca0Var = new ca0(0, m25713b2);
+            kjbVar = m25713b2;
+        } else if (j > 0) {
+            ioc m25713b22 = ra7.m25539w1(i5).m25713b2(Long.valueOf(j));
+            ca0Var = new ca0(0, m25713b22);
+            kjbVar = m25713b22;
+        } else {
+            kjb m25636O0 = ra7.m25539w1(i5).m25636O0(Long.valueOf(-j));
+            ca0Var = new ca0(m25636O0);
+            kjbVar = m25636O0;
+        }
+        mc0Var.m16312g(kjbVar, ca0Var);
+        TextView textView = new TextView(context);
+        this.f28843V1 = textView;
+        tj8.m27905u(textView, 1, 21.0f);
+        textView.setText(uc3.m28851s(j != 0 ? j : sue.m27337h(this.f6389a).m27344e()));
+        textView.setGravity(17);
+        textView.setTextColor(-1);
+        textView.setPadding(0, 0, AbstractC0361gm.m8796M(36.0f), 0);
+        textView.setSingleLine();
+        textView.setEllipsize(TextUtils.TruncateAt.END);
+        textView.setMaxLines(1);
+        c10Var.addView(textView, zch.m33988d(-2, -2.0f, 81, 16.0f, 0.0f, 16.0f, 40.0f));
+        TextView textView2 = new TextView(context);
+        textView2.setTextSize(1, 13.0f);
+        textView2.setPadding(AbstractC0361gm.m8796M(8.0f), AbstractC0361gm.m8796M(8.0f), AbstractC0361gm.m8796M(8.0f), AbstractC0361gm.m8796M(8.0f));
+        textView2.setGravity(17);
+        textView2.setTextColor(-1342177281);
+        if (z) {
+            textView2.setText(x96.m31732M0(2131749674, null));
+            context2 = context;
+            r12 = 0;
+            s7eVar2 = s7eVar;
+        } else {
+            textView2.setText(AbstractC0361gm.m8784J2(x96.m31732M0(2131750229, null), false, AbstractC0361gm.m8796M(2.6666667f), AbstractC0361gm.m8796M(1.0f)));
+            r12 = 0;
+            context2 = context;
+            s7eVar2 = s7eVar;
+            textView2.setOnClickListener(new w00(context, s7eVar, j, starGift, arrayList));
+            pjh.m23047b(textView2, 0.02f, 1.5f);
+        }
+        c10Var.addView(textView2, zch.m33988d(-1, -2.0f, 87, 16.0f, 0.0f, 16.0f, 12.0f));
+        LinearLayout linearLayout2 = new LinearLayout(context2);
+        linearLayout2.setOrientation(0);
+        linearLayout2.setGravity(17);
+        linearLayout2.setClickable(true);
+        e10 e10Var = new e10(this.f6389a, s7eVar2, context2);
+        e10Var.f87702h0 = true;
+        s7e s7eVar3 = s7eVar2;
+        e10Var.m32522h(starGift, true, false, false, false, false);
+        e10Var.setImageSize(AbstractC0361gm.m8796M(84.0f));
+        e10Var.setImageLayer(7);
+        e10Var.f87678N.setVisibility(8);
+        e10Var.f87696e.m29450g(r12);
+        e10Var.setRibbonTextOneOf(this.f28845X1.f44956d.availability_total);
+        linearLayout2.addView(e10Var, zch.m33996l(0.0f, xm7.f86826z1, xm7.f86826z1));
+        ImageView imageView = new ImageView(context);
+        imageView.setImageResource(R.drawable.ic_ab_back);
+        imageView.setScaleX(-1.0f);
+        z8e.m33910r(imageView, w7e.f81681g6, s7eVar3, PorterDuff.Mode.SRC_IN);
+        linearLayout2.addView(imageView, zch.m34001q(24, 24, 0.0f, 16, 12, 0, 12, 0));
+        f10 f10Var = new f10(this, context, this.f6389a, s7eVar3);
+        this.f28844W1 = f10Var;
+        f10Var.f87694d.removeView(f10Var.f87672H);
+        f10Var.f87702h0 = true;
+        f10Var.m32522h(starGift, true, false, false, false, false);
+        f10Var.setImageSize(AbstractC0361gm.m8796M(100.0f));
+        f10Var.setImageLayer(7);
+        f10Var.f87678N.setVisibility(8);
+        f10Var.f87696e.m29450g(r12);
+        f10Var.setRibbonTextOneOf(this.f28845X1.f44956d.availability_total);
+        f10Var.setRibbonText(x96.m31732M0(2131750199, r12));
+        linearLayout2.addView(f10Var, zch.m33996l(0.0f, xm7.f86826z1, xm7.f86826z1));
+        TextView textView3 = new TextView(context);
+        textView3.setTextSize(1, 13.0f);
+        textView3.setGravity(17);
+        textView3.setText(x96.m31732M0(2131749697, r12));
+        int i6 = w7e.f81968s6;
+        z8e.m33887W(textView3, i6, s7eVar3);
+        float m19083i = Utilities.m19083i(starGift.availability_remains / starGift.availability_total, 1.0f, 0.0f);
+        FrameLayout frameLayout = new FrameLayout(context);
+        int m8796M = AbstractC0361gm.m8796M(14.0f);
+        int i7 = w7e.f81467X5;
+        int m30895u0 = w7e.m30895u0(i7, s7eVar3);
+        int i8 = w7e.f80937A6;
+        Drawable m30832Z = w7e.m30832Z(m8796M, jk2.m13434f(0.2f, m30895u0, w7e.m30895u0(i8, s7eVar3)));
+        frameLayout.setBackground(m30832Z);
+        u8e m33907o = z8e.m33907o(frameLayout, true);
+        m33907o.f74793d = m30832Z;
+        m33907o.f74794e = r12;
+        m33907o.f74795f = r12;
+        t8e t8eVar = new t8e();
+        m33907o.f74794e = t8eVar;
+        t8eVar.m27633c(i7, i8, 3, 0.2f, s7eVar3);
+        t8eVar.f71537g = z8e.m33911s(m30832Z);
+        TextView textView4 = new TextView(context);
+        textView4.setTextSize(1, 13.0f);
+        textView4.setGravity(19);
+        textView4.setTypeface(AbstractC0361gm.m8940o());
+        z8e.m33887W(textView4, i8, s7eVar3);
+        textView4.setText(x96.m31721H(',', "Gift2AvailabilityLeft", starGift.availability_remains));
+        TextView m27896l = tj8.m27896l(frameLayout, textView4, zch.m33988d(-1, -1.0f, 3, 11.0f, 0.0f, 11.0f, 0.0f), context);
+        m27896l.setTextSize(1, 13.0f);
+        m27896l.setGravity(21);
+        m27896l.setTypeface(AbstractC0361gm.m8940o());
+        z8e.m33887W(m27896l, i8, s7eVar3);
+        m27896l.setText(x96.m31721H(',', "Gift2AvailabilitySold", starGift.availability_total - starGift.availability_remains));
+        frameLayout.addView(m27896l, zch.m33988d(-1, -1.0f, 5, 11.0f, 0.0f, 11.0f, 0.0f));
+        View g10Var = new g10(context, m19083i);
+        int m8796M2 = AbstractC0361gm.m8796M(14.0f);
+        int i9 = w7e.f82100xi;
+        Drawable m30832Z2 = w7e.m30832Z(m8796M2, w7e.m30895u0(i9, s7eVar3));
+        v8e m33876L = z8e.m33876L(i9);
+        g10Var.setBackground(m30832Z2);
+        z8e.m33902j(g10Var, m30832Z2, m33876L, null, s7eVar3);
+        frameLayout.addView(g10Var, zch.m33989e(-1, -1, xm7.f86493C1));
+        h10 h10Var = new h10(context, m19083i);
+        h10Var.setWillNotDraw(false);
+        frameLayout.addView(h10Var, zch.m33989e(-1, -1, xm7.f86493C1));
+        TextView textView5 = new TextView(context);
+        textView5.setTextSize(1, 13.0f);
+        textView5.setGravity(19);
+        textView5.setTypeface(AbstractC0361gm.m8940o());
+        textView5.setTextColor(-1);
+        textView5.setText(x96.m31721H(',', "Gift2AvailabilityLeft", starGift.availability_remains));
+        h10Var.addView(textView5, zch.m33988d(-1, -1.0f, 3, 11.0f, 0.0f, 11.0f, 0.0f));
+        TextView textView6 = new TextView(context);
+        textView6.setTextSize(1, 13.0f);
+        textView6.setGravity(21);
+        textView6.setTypeface(AbstractC0361gm.m8940o());
+        textView6.setTextColor(-1);
+        textView6.setText(x96.m31721H(',', "Gift2AvailabilitySold", starGift.availability_total - starGift.availability_remains));
+        h10Var.addView(textView6, zch.m33988d(-1, -1.0f, 5, 11.0f, 0.0f, 11.0f, 0.0f));
+        mt4 mt4Var = this.f28845X1;
+        if (mt4Var == null || mt4Var.f44958f == null) {
+            c56Var = null;
+        } else {
+            c56Var = new c56(context, null);
+            c56Var.setTextSize(1, 13.0f);
+            c56Var.setGravity(17);
+            z8e.m33887W(c56Var, i6, s7eVar3);
+            c56Var.setText(AbstractC0361gm.m8849W2(x96.m31745V(null, null, 2131750238, x96.m31717E(starGift.availability_total, ','), Integer.valueOf(this.f28845X1.f44958f.total_rounds), Integer.valueOf(starGift.gifts_per_round), AbstractC0361gm.m8784J2(AbstractC0361gm.m8829S2(x96.m31732M0(2131750237, null), -1, 0, new u00(context, s7eVar3, starGift, (byte) 1), null), true, AbstractC0361gm.m8796M(2.6666667f), AbstractC0361gm.m8796M(1.0f)))));
+            z8e.m33870F(c56Var, w7e.f81008D6, s7eVar3);
+        }
+        if (!z) {
+            linearLayout.addView(linearLayout2, zch.m33995k(0.0f, 20.0f, 0.0f, 10.0f, -1, -2));
+            linearLayout.addView(textView3, zch.m33995k(40.0f, 0.0f, 40.0f, 15.0f, -1, -2));
+            linearLayout.addView(frameLayout, zch.m33995k(14.0f, 18.0f, 14.0f, 10.0f, -1, 28));
+            if (c56Var != null) {
+                linearLayout.addView(c56Var, zch.m33995k(40.0f, 0.0f, 40.0f, 32.0f, -1, -2));
+            }
+            int currentTime = ConnectionsManager.getInstance(this.f6389a).getCurrentTime();
+            mt4 mt4Var2 = this.f28845X1;
+            if (mt4Var2 == null || !mt4Var2.m17113g(currentTime)) {
+                s21Var.m26608i(x96.m31732M0(2131750225, null), false, true);
+            } else {
+                s21Var.m26608i(x96.m31732M0(2131750220, null), false, true);
+            }
+            mt4 mt4Var3 = this.f28845X1;
+            if (mt4Var3 != null && mt4Var3.f44958f != null) {
+                boolean m17113g = mt4Var3.m17113g(currentTime);
+                mt4 mt4Var4 = this.f28845X1;
+                if (m17113g) {
+                    s21Var.m26606g(x96.m31752a0(null, null, 2131750215, x96.m31754c0(mt4Var4.f44958f.start_date - currentTime)), false);
+                } else {
+                    s21Var.m26606g(x96.m31752a0(null, null, 2131750201, x96.m31754c0(mt4Var4.f44958f.end_date - currentTime)), false);
+                }
+            }
+            s21Var.setOnClickListener(new w00(this, j, context, s7eVar3, jw4Var, (byte) 1));
             return;
         }
-        Object obj = e10Var.f14173f;
-        obj.getClass();
-        audioManager.abandonAudioFocusRequest((AudioFocusRequest) obj);
+        if (context != null) {
+            TextView textView7 = new TextView(context);
+            textView7.setTypeface(AbstractC0361gm.m8940o());
+            textView7.setGravity(17);
+            textView7.setText(x96.m31752a0(null, null, 2131749675, starGift.title));
+            textView7.setTextSize(1, 20.0f);
+            z8e.m33887W(textView7, i8, s7eVar3);
+            linearLayout.addView(textView7, zch.m34004t(-1, -2, 17, 20, 14, 20, 6));
+            TextView textView8 = new TextView(context);
+            textView8.setGravity(17);
+            hb4.m10339v(14.0f, 2131749673, 1, textView8, null);
+            z8e.m33887W(textView8, i8, s7eVar3);
+            linearLayout.addView(textView8, zch.m34004t(-1, -2, 17, 20, 0, 20, 16));
+            kk8 kk8Var = new kk8(context, s7eVar3);
+            kk8Var.f37815a.mo4987l(x96.m31732M0(2131749681, null), false);
+            kk8Var.f37816b.setText(x96.m31732M0(2131749680, null));
+            kk8Var.f37818d.setVisibility(8);
+            ImageView imageView2 = kk8Var.f37817c;
+            imageView2.setImageResource(R.drawable.msg_emoji_gem);
+            PorterDuff.Mode mode = PorterDuff.Mode.SRC_ATOP;
+            z8e.m33910r(imageView2, i8, s7eVar3, mode);
+            linearLayout.addView(kk8Var, zch.m33995k(6.0f, 0.0f, 6.0f, -2.0f, -1, -2));
+            kk8 kk8Var2 = new kk8(context, s7eVar3);
+            kk8Var2.f37815a.mo4987l(x96.m31732M0(2131749679, null), false);
+            kk8Var2.f37816b.setText(x96.m31732M0(2131749678, null));
+            kk8Var2.f37818d.setVisibility(8);
+            ImageView imageView3 = kk8Var2.f37817c;
+            imageView3.setImageResource(R.drawable.menu_feature_cover_24);
+            z8e.m33910r(imageView3, i8, s7eVar3, mode);
+            linearLayout.addView(kk8Var2, zch.m33995k(6.0f, 0.0f, 6.0f, -2.0f, -1, -2));
+            kk8 kk8Var3 = new kk8(context, s7eVar3);
+            kk8Var3.f37815a.mo4987l(x96.m31732M0(2131749677, null), false);
+            kk8Var3.f37816b.setText(x96.m31732M0(2131749676, null));
+            kk8Var3.f37818d.setVisibility(8);
+            ImageView imageView4 = kk8Var3.f37817c;
+            imageView4.setImageResource(R.drawable.menu_verification);
+            z8e.m33910r(imageView4, i8, s7eVar3, mode);
+            linearLayout.addView(kk8Var3, zch.m33995k(6.0f, 0.0f, 6.0f, 14.0f, -1, -2));
+        }
+        s21Var.m26608i(xra.m32200k2(x96.m31732M0(2131743270, null)), false, true);
+        s21Var.setOnClickListener(new ViewOnClickListenerC0340g1(this, (byte) 14));
     }
 
-    /* renamed from: b */
-    public static Icon m11252b(Bitmap bitmap) {
-        return Icon.createWithAdaptiveBitmap(bitmap);
+    @Override // p000.bw0
+    /* renamed from: C0 */
+    public final n59 mo27C0(o59 o59Var) {
+        dte dteVar = new dte(this.f6540m1, getContext(), this.f6389a, 0, true, new C0228d(this, (byte) 12), this.f6358K0);
+        this.f28846Y1 = dteVar;
+        dteVar.f13353r = false;
+        return dteVar;
     }
 
-    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
-    /* renamed from: c */
-    public static DateFormat m11253c(JSONObject jSONObject, String str, Locale locale) {
-        boolean z;
-        int i;
-        boolean z2;
-        String optString = jSONObject.optString("dateStyle");
-        optString.getClass();
-        int i2 = 2;
-        boolean z3 = true;
-        switch (optString.hashCode()) {
-            case -1078030475:
-                if (optString.equals("medium")) {
-                    z = false;
-                    break;
-                }
-                z = -1;
-                break;
-            case 3154575:
-                if (optString.equals("full")) {
-                    z = true;
-                    break;
-                }
-                z = -1;
-                break;
-            case 3327612:
-                if (optString.equals("long")) {
-                    z = 2;
-                    break;
-                }
-                z = -1;
-                break;
-            case 109413500:
-                if (optString.equals("short")) {
-                    z = 3;
-                    break;
-                }
-                z = -1;
-                break;
-            default:
-                z = -1;
-                break;
-        }
-        switch (z) {
-            case false:
-                i = 2;
-                break;
-            case true:
-                i = 0;
-                break;
-            case true:
-                i = 1;
-                break;
-            case true:
-                i = 3;
-                break;
-            default:
-                i = -1;
-                break;
-        }
-        String optString2 = jSONObject.optString("timeStyle");
-        optString2.getClass();
-        switch (optString2.hashCode()) {
-            case -1078030475:
-                if (optString2.equals("medium")) {
-                    z2 = false;
-                    break;
-                }
-                z2 = -1;
-                break;
-            case 3154575:
-                if (optString2.equals("full")) {
-                    z2 = true;
-                    break;
-                }
-                z2 = -1;
-                break;
-            case 3327612:
-                if (optString2.equals("long")) {
-                    z2 = 2;
-                    break;
-                }
-                z2 = -1;
-                break;
-            case 109413500:
-                if (optString2.equals("short")) {
-                    z2 = 3;
-                    break;
-                }
-                z2 = -1;
-                break;
-            default:
-                z2 = -1;
-                break;
-        }
-        switch (z2) {
-            case false:
-                break;
-            case true:
-                i2 = 0;
-                break;
-            case true:
-                i2 = 1;
-                break;
-            case true:
-                i2 = 3;
-                break;
-            default:
-                i2 = -1;
-                break;
-        }
-        DateFormat dateTimeInstance = i >= 0 ? i2 >= 0 ? DateFormat.getDateTimeInstance(i, i2, locale) : DateFormat.getDateInstance(i, locale) : i2 >= 0 ? DateFormat.getTimeInstance(i2, locale) : null;
-        if (dateTimeInstance == null) {
-            StringBuilder sb = new StringBuilder();
-            String optString3 = jSONObject.optString("era");
-            if (!optString3.isEmpty()) {
-                sb.append(optString3.equals("long") ? "GGGG" : optString3.equals("narrow") ? "GGGGG" : "G");
-            }
-            String optString4 = jSONObject.optString("year");
-            if (!optString4.isEmpty()) {
-                sb.append(optString4.equals("2-digit") ? "yy" : "y");
-            }
-            String optString5 = jSONObject.optString("month");
-            if (!optString5.isEmpty()) {
-                sb.append(optString5.equals("long") ? "MMMM" : optString5.equals("short") ? "MMM" : optString5.equals("narrow") ? "MMMMM" : optString5.equals("2-digit") ? "MM" : "M");
-            }
-            String optString6 = jSONObject.optString("weekday");
-            if (!optString6.isEmpty()) {
-                sb.append(optString6.equals("long") ? "EEEE" : optString6.equals("narrow") ? "EEEEE" : "EEE");
-            }
-            String optString7 = jSONObject.optString("day");
-            if (!optString7.isEmpty()) {
-                sb.append(optString7.equals("2-digit") ? "dd" : "d");
-            }
-            String optString8 = jSONObject.optString("hour");
-            if (!optString8.isEmpty()) {
-                sb.append(m11256f(jSONObject, optString8.equals("2-digit")));
-            }
-            if (jSONObject.has("minute")) {
-                sb.append("mm");
-            }
-            if (jSONObject.has("second")) {
-                sb.append("ss");
-            }
-            if (sb.length() == 0) {
-                boolean equals = str.equals("toLocaleTimeString");
-                if (!str.equals("toLocaleTimeString") && !str.equals("toLocaleString")) {
-                    z3 = false;
-                }
-                if (!equals) {
-                    sb.append("yMd");
-                }
-                if (z3) {
-                    sb.append(m11256f(jSONObject, false));
-                    sb.append("mmss");
-                }
-            }
-            String optString9 = jSONObject.optString("timeZoneName");
-            if (!optString9.isEmpty()) {
-                sb.append(optString9.equals("long") ? "zzzz" : "z");
-            }
-            dateTimeInstance = DateFormat.getInstanceForSkeleton(sb.toString(), locale);
-        }
-        String optString10 = jSONObject.optString("timeZone");
-        if (!optString10.isEmpty()) {
-            dateTimeInstance.setTimeZone(TimeZone.getTimeZone(optString10));
-        }
-        return dateTimeInstance;
-    }
-
-    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
-    /* JADX WARN: Code restructure failed: missing block: B:48:0x00f4, code lost:
-    
-        if (r13.equals("date") != false) goto L49;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:96:0x01cd, code lost:
-    
-        if (r2.equals("day") == false) goto L101;
-     */
-    /* JADX WARN: Failed to find 'out' block for switch in B:75:0x01d1. Please report as an issue. */
-    /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
-    /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue
-    java.lang.NullPointerException: Cannot invoke "java.util.List.iterator()" because the return value of "jadx.core.dex.visitors.regions.SwitchOverStringVisitor$SwitchData.getNewCases()" is null
-    	at jadx.core.dex.visitors.regions.SwitchOverStringVisitor.restoreSwitchOverString(SwitchOverStringVisitor.java:109)
-    	at jadx.core.dex.visitors.regions.SwitchOverStringVisitor.visitRegion(SwitchOverStringVisitor.java:66)
-    	at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverseIterativeStepInternal(DepthRegionTraversal.java:77)
-    	at jadx.core.dex.visitors.regions.DepthRegionTraversal.traverseIterativeStepInternal(DepthRegionTraversal.java:82)
-     */
-    /* JADX WARN: Removed duplicated region for block: B:136:0x0277 A[Catch: Exception -> 0x029d, TryCatch #0 {Exception -> 0x029d, blocks: (B:6:0x0014, B:8:0x0023, B:9:0x0028, B:11:0x0033, B:12:0x0042, B:14:0x0048, B:15:0x0051, B:16:0x0065, B:18:0x006a, B:20:0x0072, B:22:0x008f, B:25:0x00f6, B:27:0x0098, B:29:0x00a0, B:31:0x00a9, B:33:0x00b1, B:35:0x00ba, B:39:0x00c6, B:41:0x00d1, B:43:0x00d7, B:45:0x00e5, B:47:0x00ee, B:49:0x010b, B:51:0x0113, B:53:0x0122, B:54:0x012b, B:57:0x013b, B:59:0x0141, B:60:0x0183, B:64:0x0199, B:66:0x019f, B:76:0x01d5, B:79:0x01e6, B:80:0x01fa, B:82:0x01ed, B:85:0x01f6, B:86:0x01d8, B:87:0x01db, B:88:0x01de, B:98:0x0201, B:100:0x0209, B:101:0x0212, B:103:0x020e, B:104:0x0146, B:106:0x014c, B:107:0x0151, B:109:0x0157, B:110:0x015a, B:112:0x0162, B:113:0x0167, B:115:0x016d, B:116:0x0172, B:118:0x017a, B:119:0x017f, B:120:0x0217, B:122:0x021f, B:124:0x0228, B:126:0x0230, B:130:0x0244, B:132:0x024a, B:134:0x0271, B:136:0x0277, B:137:0x027e, B:139:0x0284, B:140:0x028b, B:142:0x0291, B:143:0x0298, B:149:0x026d, B:150:0x0260, B:152:0x0268, B:153:0x004d, B:154:0x0036, B:156:0x003a), top: B:5:0x0014 }] */
-    /* JADX WARN: Removed duplicated region for block: B:139:0x0284 A[Catch: Exception -> 0x029d, TryCatch #0 {Exception -> 0x029d, blocks: (B:6:0x0014, B:8:0x0023, B:9:0x0028, B:11:0x0033, B:12:0x0042, B:14:0x0048, B:15:0x0051, B:16:0x0065, B:18:0x006a, B:20:0x0072, B:22:0x008f, B:25:0x00f6, B:27:0x0098, B:29:0x00a0, B:31:0x00a9, B:33:0x00b1, B:35:0x00ba, B:39:0x00c6, B:41:0x00d1, B:43:0x00d7, B:45:0x00e5, B:47:0x00ee, B:49:0x010b, B:51:0x0113, B:53:0x0122, B:54:0x012b, B:57:0x013b, B:59:0x0141, B:60:0x0183, B:64:0x0199, B:66:0x019f, B:76:0x01d5, B:79:0x01e6, B:80:0x01fa, B:82:0x01ed, B:85:0x01f6, B:86:0x01d8, B:87:0x01db, B:88:0x01de, B:98:0x0201, B:100:0x0209, B:101:0x0212, B:103:0x020e, B:104:0x0146, B:106:0x014c, B:107:0x0151, B:109:0x0157, B:110:0x015a, B:112:0x0162, B:113:0x0167, B:115:0x016d, B:116:0x0172, B:118:0x017a, B:119:0x017f, B:120:0x0217, B:122:0x021f, B:124:0x0228, B:126:0x0230, B:130:0x0244, B:132:0x024a, B:134:0x0271, B:136:0x0277, B:137:0x027e, B:139:0x0284, B:140:0x028b, B:142:0x0291, B:143:0x0298, B:149:0x026d, B:150:0x0260, B:152:0x0268, B:153:0x004d, B:154:0x0036, B:156:0x003a), top: B:5:0x0014 }] */
-    /* JADX WARN: Removed duplicated region for block: B:142:0x0291 A[Catch: Exception -> 0x029d, TryCatch #0 {Exception -> 0x029d, blocks: (B:6:0x0014, B:8:0x0023, B:9:0x0028, B:11:0x0033, B:12:0x0042, B:14:0x0048, B:15:0x0051, B:16:0x0065, B:18:0x006a, B:20:0x0072, B:22:0x008f, B:25:0x00f6, B:27:0x0098, B:29:0x00a0, B:31:0x00a9, B:33:0x00b1, B:35:0x00ba, B:39:0x00c6, B:41:0x00d1, B:43:0x00d7, B:45:0x00e5, B:47:0x00ee, B:49:0x010b, B:51:0x0113, B:53:0x0122, B:54:0x012b, B:57:0x013b, B:59:0x0141, B:60:0x0183, B:64:0x0199, B:66:0x019f, B:76:0x01d5, B:79:0x01e6, B:80:0x01fa, B:82:0x01ed, B:85:0x01f6, B:86:0x01d8, B:87:0x01db, B:88:0x01de, B:98:0x0201, B:100:0x0209, B:101:0x0212, B:103:0x020e, B:104:0x0146, B:106:0x014c, B:107:0x0151, B:109:0x0157, B:110:0x015a, B:112:0x0162, B:113:0x0167, B:115:0x016d, B:116:0x0172, B:118:0x017a, B:119:0x017f, B:120:0x0217, B:122:0x021f, B:124:0x0228, B:126:0x0230, B:130:0x0244, B:132:0x024a, B:134:0x0271, B:136:0x0277, B:137:0x027e, B:139:0x0284, B:140:0x028b, B:142:0x0291, B:143:0x0298, B:149:0x026d, B:150:0x0260, B:152:0x0268, B:153:0x004d, B:154:0x0036, B:156:0x003a), top: B:5:0x0014 }] */
-    /* JADX WARN: Removed duplicated region for block: B:79:0x01e6 A[Catch: Exception -> 0x029d, TryCatch #0 {Exception -> 0x029d, blocks: (B:6:0x0014, B:8:0x0023, B:9:0x0028, B:11:0x0033, B:12:0x0042, B:14:0x0048, B:15:0x0051, B:16:0x0065, B:18:0x006a, B:20:0x0072, B:22:0x008f, B:25:0x00f6, B:27:0x0098, B:29:0x00a0, B:31:0x00a9, B:33:0x00b1, B:35:0x00ba, B:39:0x00c6, B:41:0x00d1, B:43:0x00d7, B:45:0x00e5, B:47:0x00ee, B:49:0x010b, B:51:0x0113, B:53:0x0122, B:54:0x012b, B:57:0x013b, B:59:0x0141, B:60:0x0183, B:64:0x0199, B:66:0x019f, B:76:0x01d5, B:79:0x01e6, B:80:0x01fa, B:82:0x01ed, B:85:0x01f6, B:86:0x01d8, B:87:0x01db, B:88:0x01de, B:98:0x0201, B:100:0x0209, B:101:0x0212, B:103:0x020e, B:104:0x0146, B:106:0x014c, B:107:0x0151, B:109:0x0157, B:110:0x015a, B:112:0x0162, B:113:0x0167, B:115:0x016d, B:116:0x0172, B:118:0x017a, B:119:0x017f, B:120:0x0217, B:122:0x021f, B:124:0x0228, B:126:0x0230, B:130:0x0244, B:132:0x024a, B:134:0x0271, B:136:0x0277, B:137:0x027e, B:139:0x0284, B:140:0x028b, B:142:0x0291, B:143:0x0298, B:149:0x026d, B:150:0x0260, B:152:0x0268, B:153:0x004d, B:154:0x0036, B:156:0x003a), top: B:5:0x0014 }] */
-    /* JADX WARN: Removed duplicated region for block: B:81:0x01eb  */
-    /* renamed from: d */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public static String m11254d(String str) {
-        NumberFormat percentInstance;
-        RelativeDateTimeFormatter.RelativeUnit relativeUnit;
-        String str2;
-        RelativeDateTimeFormatter.AbsoluteUnit absoluteUnit;
-        RelativeDateTimeFormatter.Direction direction;
-        int i = Build.VERSION.SDK_INT;
-        if (i >= 24) {
-            try {
-                JSONObject jSONObject = new JSONObject(str);
-                JSONObject optJSONObject = jSONObject.optJSONObject("opts");
-                if (optJSONObject == null) {
-                    optJSONObject = new JSONObject();
-                }
-                Object opt = jSONObject.opt("locale");
-                int i2 = 0;
-                String optString = opt instanceof String ? (String) opt : opt instanceof JSONArray ? ((JSONArray) opt).optString(0, "") : "";
-                Locale locale = optString.isEmpty() ? Locale.getDefault() : Locale.forLanguageTag(optString);
-                double optDouble = jSONObject.optDouble("value", 0.0d);
-                String optString2 = jSONObject.optString("kind");
-                switch (optString2.hashCode()) {
-                    case -1034364087:
-                        if (optString2.equals("number")) {
-                            String optString3 = optJSONObject.optString("style");
-                            int hashCode = optString3.hashCode();
-                            if (hashCode != -678927291) {
-                                if (hashCode == 575402001 && optString3.equals("currency")) {
-                                    percentInstance = NumberFormat.getCurrencyInstance(locale);
-                                    String optString4 = optJSONObject.optString("currency");
-                                    if (!optString4.isEmpty()) {
-                                        try {
-                                            percentInstance.setCurrency(Currency.getInstance(optString4));
-                                        } catch (Exception unused) {
-                                        }
-                                    }
-                                    if (optJSONObject.has("minimumFractionDigits")) {
-                                        percentInstance.setMinimumFractionDigits(optJSONObject.optInt("minimumFractionDigits"));
-                                    }
-                                    if (optJSONObject.has("maximumFractionDigits")) {
-                                        percentInstance.setMaximumFractionDigits(optJSONObject.optInt("maximumFractionDigits"));
-                                    }
-                                    if (optJSONObject.has("useGrouping")) {
-                                        percentInstance.setGroupingUsed(optJSONObject.optBoolean("useGrouping"));
-                                    }
-                                    return percentInstance.format(optDouble);
-                                }
-                            } else if (optString3.equals("percent")) {
-                                percentInstance = NumberFormat.getPercentInstance(locale);
-                                if (optJSONObject.has("minimumFractionDigits")) {
-                                }
-                                if (optJSONObject.has("maximumFractionDigits")) {
-                                }
-                                if (optJSONObject.has("useGrouping")) {
-                                }
-                                return percentInstance.format(optDouble);
-                            }
-                            percentInstance = NumberFormat.getNumberInstance(locale);
-                            if (optJSONObject.has("minimumFractionDigits")) {
-                            }
-                            if (optJSONObject.has("maximumFractionDigits")) {
-                            }
-                            if (optJSONObject.has("useGrouping")) {
-                            }
-                            return percentInstance.format(optDouble);
-                        }
-                        break;
-                    case -985163900:
-                        if (optString2.equals("plural")) {
-                            return PluralRules.forLocale(locale).select(optDouble);
-                        }
-                        break;
-                    case -554435892:
-                        if (optString2.equals("relative")) {
-                            String optString5 = jSONObject.optString("unit", "second");
-                            if (optString5.endsWith("s")) {
-                                optString5 = optString5.substring(0, optString5.length() - 1);
-                            }
-                            switch (optString5.hashCode()) {
-                                case -1074026988:
-                                    if (optString5.equals("minute")) {
-                                        relativeUnit = RelativeDateTimeFormatter.RelativeUnit.MINUTES;
-                                        break;
-                                    }
-                                    relativeUnit = RelativeDateTimeFormatter.RelativeUnit.SECONDS;
-                                    break;
-                                case 99228:
-                                    if (optString5.equals("day")) {
-                                        relativeUnit = RelativeDateTimeFormatter.RelativeUnit.DAYS;
-                                        break;
-                                    }
-                                    relativeUnit = RelativeDateTimeFormatter.RelativeUnit.SECONDS;
-                                    break;
-                                case 3208676:
-                                    if (optString5.equals("hour")) {
-                                        relativeUnit = RelativeDateTimeFormatter.RelativeUnit.HOURS;
-                                        break;
-                                    }
-                                    relativeUnit = RelativeDateTimeFormatter.RelativeUnit.SECONDS;
-                                    break;
-                                case 3645428:
-                                    if (optString5.equals("week")) {
-                                        relativeUnit = RelativeDateTimeFormatter.RelativeUnit.WEEKS;
-                                        break;
-                                    }
-                                    relativeUnit = RelativeDateTimeFormatter.RelativeUnit.SECONDS;
-                                    break;
-                                case 3704893:
-                                    if (optString5.equals("year")) {
-                                        relativeUnit = RelativeDateTimeFormatter.RelativeUnit.YEARS;
-                                        break;
-                                    }
-                                    relativeUnit = RelativeDateTimeFormatter.RelativeUnit.SECONDS;
-                                    break;
-                                case 104080000:
-                                    if (optString5.equals("month")) {
-                                        relativeUnit = RelativeDateTimeFormatter.RelativeUnit.MONTHS;
-                                        break;
-                                    }
-                                    relativeUnit = RelativeDateTimeFormatter.RelativeUnit.SECONDS;
-                                    break;
-                                default:
-                                    relativeUnit = RelativeDateTimeFormatter.RelativeUnit.SECONDS;
-                                    break;
-                            }
-                            RelativeDateTimeFormatter relativeDateTimeFormatter = RelativeDateTimeFormatter.getInstance(locale);
-                            if (optJSONObject.optString("numeric").equals(CallAudioDevice.NAME_AUTO)) {
-                                if (optDouble != 0.0d || !optString5.equals("second")) {
-                                    switch (optString5.hashCode()) {
-                                        case 99228:
-                                            break;
-                                        case 3645428:
-                                            if (optString5.equals("week")) {
-                                                i2 = 1;
-                                                break;
-                                            }
-                                            i2 = -1;
-                                            break;
-                                        case 3704893:
-                                            if (optString5.equals("year")) {
-                                                i2 = 2;
-                                                break;
-                                            }
-                                            i2 = -1;
-                                            break;
-                                        case 104080000:
-                                            if (optString5.equals("month")) {
-                                                i2 = 3;
-                                                break;
-                                            }
-                                            i2 = -1;
-                                            break;
-                                        default:
-                                            i2 = -1;
-                                            break;
-                                    }
-                                    str2 = null;
-                                    switch (i2) {
-                                        case 0:
-                                            absoluteUnit = RelativeDateTimeFormatter.AbsoluteUnit.DAY;
-                                            if (optDouble != -1.0d) {
-                                                direction = RelativeDateTimeFormatter.Direction.LAST;
-                                            } else if (optDouble == 0.0d) {
-                                                direction = RelativeDateTimeFormatter.Direction.THIS;
-                                            } else if (optDouble == 1.0d) {
-                                                direction = RelativeDateTimeFormatter.Direction.NEXT;
-                                            }
-                                            str2 = relativeDateTimeFormatter.format(direction, absoluteUnit);
-                                            break;
-                                        case 1:
-                                            absoluteUnit = RelativeDateTimeFormatter.AbsoluteUnit.WEEK;
-                                            if (optDouble != -1.0d) {
-                                            }
-                                            str2 = relativeDateTimeFormatter.format(direction, absoluteUnit);
-                                            break;
-                                        case 2:
-                                            absoluteUnit = RelativeDateTimeFormatter.AbsoluteUnit.YEAR;
-                                            if (optDouble != -1.0d) {
-                                            }
-                                            str2 = relativeDateTimeFormatter.format(direction, absoluteUnit);
-                                            break;
-                                        case 3:
-                                            absoluteUnit = RelativeDateTimeFormatter.AbsoluteUnit.MONTH;
-                                            if (optDouble != -1.0d) {
-                                            }
-                                            str2 = relativeDateTimeFormatter.format(direction, absoluteUnit);
-                                            break;
-                                    }
-                                } else {
-                                    str2 = relativeDateTimeFormatter.format(RelativeDateTimeFormatter.Direction.PLAIN, RelativeDateTimeFormatter.AbsoluteUnit.NOW);
-                                }
-                                if (str2 != null) {
-                                    return str2;
-                                }
-                            }
-                            return relativeDateTimeFormatter.format(Math.abs(optDouble), optDouble < 0.0d ? RelativeDateTimeFormatter.Direction.LAST : RelativeDateTimeFormatter.Direction.NEXT, relativeUnit);
-                        }
-                        break;
-                    case 3076014:
-                        break;
-                    case 3322014:
-                        if (optString2.equals("list") && i >= 26) {
-                            JSONArray optJSONArray = jSONObject.optJSONArray("value");
-                            ArrayList arrayList = new ArrayList();
-                            if (optJSONArray != null) {
-                                while (i2 < optJSONArray.length()) {
-                                    arrayList.add(String.valueOf(optJSONArray.opt(i2)));
-                                    i2++;
-                                }
-                            }
-                            return ListFormatter.getInstance(locale).format(arrayList);
-                        }
-                        break;
-                    case 103164673:
-                        if (optString2.equals("lower")) {
-                            return jSONObject.optString("value").toLowerCase(locale);
-                        }
-                        break;
-                    case 111499426:
-                        if (optString2.equals("upper")) {
-                            return jSONObject.optString("value").toUpperCase(locale);
-                        }
-                        break;
-                    case 346468911:
-                        if (optString2.equals("dateMethod")) {
-                            return m11253c(optJSONObject, jSONObject.optString("method"), locale).format(new Date((long) optDouble));
-                        }
-                        break;
-                    case 950484197:
-                        if (optString2.equals("compare")) {
-                            return Integer.toString(Integer.signum(Collator.getInstance(locale).compare(jSONObject.optString("a"), jSONObject.optString("b"))));
-                        }
-                        break;
-                }
-            } catch (Exception unused2) {
-            }
-        }
+    @Override // p000.bw0
+    /* renamed from: F0 */
+    public final CharSequence mo28F0() {
         return "";
     }
 
-    /* renamed from: e */
-    public static synchronized AudioManager m11255e(Context context) {
-        synchronized (i10.class) {
-            Context applicationContext = context.getApplicationContext();
-            if (applicationContext != null) {
-                f28624a = null;
-            }
-            AudioManager audioManager = f28624a;
-            if (audioManager != null) {
-                return audioManager;
-            }
-            Looper myLooper = Looper.myLooper();
-            if (myLooper == null || myLooper == Looper.getMainLooper()) {
-                AudioManager audioManager2 = (AudioManager) applicationContext.getSystemService(MediaStreamTrack.AUDIO_TRACK_KIND);
-                f28624a = audioManager2;
-                audioManager2.getClass();
-                return audioManager2;
-            }
-            zo2 zo2Var = new zo2();
-            eb0.m6372a().execute(new gc2(applicationContext, zo2Var, (byte) 28));
-            zo2Var.m32543b();
-            AudioManager audioManager3 = f28624a;
-            audioManager3.getClass();
-            return audioManager3;
-        }
+    @Override // p000.bv0, android.app.Dialog, android.content.DialogInterface, p000.ie0
+    public final void dismiss() {
+        qt4.m25059c(this.f6389a).m25072n(this.f28839R1, this);
+        super.dismiss();
     }
 
-    /* JADX WARN: Code restructure failed: missing block: B:4:0x0010, code lost:
-    
-        if (r4.optBoolean("hour12") != false) goto L16;
-     */
-    /* renamed from: f */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public static String m11256f(JSONObject jSONObject, boolean z) {
-        String str = "H";
-        if (!jSONObject.has("hour12")) {
-            String optString = jSONObject.optString("hourCycle");
-            if (!optString.equals("h11") && !optString.equals("h12")) {
-                if (!optString.equals("h23") && !optString.equals("h24")) {
-                    str = "j";
-                }
-            }
-            str = "h";
-        }
-        return z ? str.concat(str) : str;
-    }
-
-    /* renamed from: g */
-    public static boolean m11257g(File file, File file2) {
+    @Override // p000.bv0
+    /* renamed from: m0 */
+    public final void mo46m0() {
+        super.mo46m0();
         try {
-            Files.move(file.toPath(), file2.toPath(), StandardCopyOption.REPLACE_EXISTING);
-            return true;
-        } catch (IOException unused) {
-            return false;
-        }
-    }
-
-    /* renamed from: h */
-    public static Intent m11258h(Context context, BroadcastReceiver broadcastReceiver, IntentFilter intentFilter, int i) {
-        return (i & 4) != 0 ? context.registerReceiver(broadcastReceiver, intentFilter, AbstractC0105bs.m3216l(context), null) : context.registerReceiver(broadcastReceiver, intentFilter, null, null, i & 1);
-    }
-
-    /* JADX WARN: Code restructure failed: missing block: B:25:0x0025, code lost:
-    
-        if (r0 == Integer.MIN_VALUE) goto L16;
-     */
-    /* renamed from: i */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public static int m11259i(AudioManager audioManager, e10 e10Var) {
-        int volumeControlStream;
-        int i = Build.VERSION.SDK_INT;
-        if (i >= 26) {
-            Object obj = e10Var.f14173f;
-            obj.getClass();
-            return audioManager.requestAudioFocus((AudioFocusRequest) obj);
-        }
-        AudioManager.OnAudioFocusChangeListener onAudioFocusChangeListener = e10Var.f14169b;
-        p00 p00Var = e10Var.f14171d;
-        p00Var.getClass();
-        if (i >= 26) {
-            try {
-                volumeControlStream = p00Var.m21355b().getVolumeControlStream();
-            } catch (RuntimeException unused) {
+            int m13434f = jk2.m13434f(0.1f, w7e.m30895u0(w7e.f81584c5, this.f6358K0), w7e.m30895u0(w7e.f81560b5, this.f6358K0));
+            if (m13434f != this.f28847Z1) {
+                this.f28847Z1 = m13434f;
+                m2767p0(m13434f);
             }
-        } else {
-            if ((p00Var.f55837b & 1) != 1) {
-                switch (p00Var.f55838c) {
-                    case 2:
-                        volumeControlStream = 0;
-                        break;
-                    case 3:
-                        volumeControlStream = 8;
-                        break;
-                    case 4:
-                        volumeControlStream = 4;
-                        break;
-                    case 5:
-                    case 7:
-                    case 8:
-                    case 9:
-                    case 10:
-                        volumeControlStream = 5;
-                        break;
-                    case 6:
-                        volumeControlStream = 2;
-                        break;
-                    case 11:
-                        volumeControlStream = 10;
-                        break;
-                    case 12:
-                    default:
-                        volumeControlStream = 3;
-                        break;
-                    case 13:
-                        break;
-                }
-            }
-            volumeControlStream = 1;
+        } catch (Exception e) {
+            u94.m28732g(e);
         }
-        return audioManager.requestAudioFocus(onAudioFocusChangeListener, volumeControlStream, e10Var.f14168a);
     }
 
-    /* renamed from: j */
-    public static void m11260j(RemoteInput.Builder builder, String str) {
-        builder.setAllowDataType(str, true);
-    }
-
-    /* renamed from: k */
-    public static void m11261k(MenuItem menuItem, char c, int i) {
-        menuItem.setAlphabeticShortcut(c, i);
-    }
-
-    /* renamed from: l */
-    public static void m11262l(MenuItem menuItem, CharSequence charSequence) {
-        menuItem.setContentDescription(charSequence);
-    }
-
-    /* renamed from: m */
-    public static void m11263m(MenuItem menuItem, ColorStateList colorStateList) {
-        menuItem.setIconTintList(colorStateList);
-    }
-
-    /* renamed from: n */
-    public static void m11264n(MenuItem menuItem, PorterDuff.Mode mode) {
-        menuItem.setIconTintMode(mode);
-    }
-
-    /* renamed from: o */
-    public static void m11265o(MenuItem menuItem, char c, int i) {
-        menuItem.setNumericShortcut(c, i);
-    }
-
-    /* renamed from: p */
-    public static void m11266p(MenuItem menuItem, CharSequence charSequence) {
-        menuItem.setTooltipText(charSequence);
+    @Override // p000.pt4
+    /* renamed from: q */
+    public final void mo1849q(mt4 mt4Var) {
+        this.f28845X1 = mt4Var;
     }
 }

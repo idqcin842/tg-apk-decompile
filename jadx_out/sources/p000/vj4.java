@@ -1,20 +1,33 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class vj4 extends g29 {
-
-    /* renamed from: c */
-    public static final vj4 f76186c;
-
-    static {
-        vj4 vj4Var = new vj4();
-        f76186c = vj4Var;
-        vj4Var.setStackTrace(g29.f20278b);
-    }
+public final class vj4 extends ku2 {
 
     /* renamed from: a */
-    public static vj4 m27605a() {
-        return g29.f20277a ? new vj4() : f76186c;
+    public uj4 f79131a;
+
+    /* renamed from: b */
+    public tn8 f79132b;
+
+    /* renamed from: c */
+    public oy0 f79133c;
+
+    /* renamed from: d */
+    public boolean f79134d;
+
+    /* renamed from: e */
+    public /* synthetic */ Object f79135e;
+
+    /* renamed from: f */
+    public int f79136f;
+
+    @Override // p000.xd0
+    public final Object invokeSuspend(Object obj) {
+        this.f79135e = obj;
+        this.f79136f |= TLObject.FLAG_31;
+        return s7h.m26770a(null, null, false, this);
     }
 }

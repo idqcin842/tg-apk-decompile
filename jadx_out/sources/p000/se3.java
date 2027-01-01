@@ -1,402 +1,482 @@
 package p000;
 
-import android.app.Activity;
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Color;
-import android.graphics.LinearGradient;
-import android.graphics.Paint;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffXfermode;
-import android.graphics.RectF;
-import android.graphics.Shader;
-import android.graphics.drawable.Drawable;
-import android.graphics.drawable.GradientDrawable;
-import android.text.TextUtils;
-import android.view.MotionEvent;
+import android.animation.ValueAnimator;
 import android.view.View;
-import android.view.ViewGroup;
-import android.widget.FrameLayout;
-import android.widget.LinearLayout;
-import android.widget.TextView;
-import org.telegram.messenger.web.R;
-import org.telegram.p006ui.ActionBar.C1223a;
-import org.telegram.p006ui.Components.Premium.LimitPreviewView;
-import org.telegram.tgnet.TLObject;
+import androidx.recyclerview.widget.RecyclerView;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.ActionBar.C1220a;
+import org.telegram.p006ui.Components.UndoView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class se3 extends FrameLayout {
+public final class se3 extends l36 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f66453a = 2;
+    /* renamed from: I */
+    public boolean f69198I;
 
-    /* renamed from: b */
-    public Object f66454b;
+    /* renamed from: J */
+    public boolean f69199J;
 
-    /* renamed from: c */
-    public boolean f66455c;
+    /* renamed from: K */
+    public ValueAnimator f69200K;
 
-    /* renamed from: d */
-    public final Object f66456d;
+    /* renamed from: L */
+    public final /* synthetic */ og3 f69201L;
 
-    public se3(o6c o6cVar, Context context, boolean z) {
-        super(context);
-        this.f66456d = new TextView[2];
-        this.f66455c = !z;
-        setBackground(null);
-        View view = new View(context);
-        this.f66454b = view;
-        if (!z) {
-            view.setBackground(yjb.m31687f(gkb.f23147Di, 4.0f));
-        }
-        addView(view, ame.m1237d(-1, -1.0f, 0, 16.0f, z ? 0.0f : 16.0f, 16.0f, 16.0f));
-        for (int i = 0; i < 2; i++) {
-            ((TextView[]) this.f66456d)[i] = new TextView(context);
-            ((TextView[]) this.f66456d)[i].setLines(1);
-            ((TextView[]) this.f66456d)[i].setSingleLine(true);
-            ((TextView[]) this.f66456d)[i].setGravity(1);
-            ((TextView[]) this.f66456d)[i].setEllipsize(TextUtils.TruncateAt.END);
-            ((TextView[]) this.f66456d)[i].setGravity(17);
-            boolean z2 = this.f66455c;
-            TextView[] textViewArr = (TextView[]) this.f66456d;
-            if (z2) {
-                textViewArr[i].setTextColor(gkb.m9656x0(null, gkb.f23243Hi, false));
-                ((TextView[]) this.f66456d)[i].setTypeface(AbstractC1097nl.m16785o());
-            } else {
-                textViewArr[i].setTextColor(gkb.m9656x0(null, gkb.f23147Di, false));
-            }
-            ((TextView[]) this.f66456d)[i].setTextSize(1, 14.0f);
-            ((TextView[]) this.f66456d)[i].setPadding(0, 0, 0, this.f66455c ? 0 : AbstractC1097nl.m16645M(13.0f));
-            addView(((TextView[]) this.f66456d)[i], ame.m1238e(-2, -2, 17));
-            if (i == 1) {
-                ((TextView[]) this.f66456d)[i].setAlpha(0.0f);
-            }
+    /* renamed from: M */
+    public final /* synthetic */ pg3 f69202M;
+
+    public se3(pg3 pg3Var, og3 og3Var) {
+        this.f69202M = pg3Var;
+        this.f69201L = og3Var;
+    }
+
+    @Override // p000.l36
+    /* renamed from: Q0 */
+    public final int mo11783Q0() {
+        og3 og3Var = this.f69201L;
+        return (og3Var.f50774s == 0 && this.f69202M.m22849F3() && og3Var.f50775w == 2) ? 1 : 0;
+    }
+
+    @Override // p000.l36, p000.z59
+    /* renamed from: a0 */
+    public final void mo13926a0(bf2 bf2Var, l69 l69Var) {
+        boolean z = uy0.f76835a;
+        try {
+            super.mo13926a0(bf2Var, l69Var);
+        } catch (IndexOutOfBoundsException e) {
+            u94.m28732g(e);
+            AbstractC0361gm.m8909h3(new re3(this.f69201L, (byte) 0));
         }
     }
 
-    /* renamed from: a */
-    public final void m24653a(String str) {
-        ((TextView[]) this.f66456d)[0].setText(str);
+    @Override // p000.l36
+    /* renamed from: a1 */
+    public final void mo15184a1(View view, View view2, int i, int i2) {
+        this.f69198I = true;
+        super.mo15184a1(view, view2, i, i2);
+        this.f69198I = false;
     }
 
-    @Override // android.view.ViewGroup, android.view.View
-    public final void dispatchDraw(Canvas canvas) {
-        byte b = this.f66453a;
-        Object obj = this.f66456d;
-        switch (b) {
-            case 0:
-                Paint paint = (Paint) this.f66454b;
-                if (this.f66455c) {
-                    paint.setStyle(Paint.Style.STROKE);
-                    paint.setStrokeWidth(AbstractC1097nl.m16645M(1.33f));
-                    paint.setColor(((gf3) obj).getThemedColor(gkb.f23147Di));
-                    canvas.drawCircle(getWidth() / 2.0f, getHeight() / 2.0f, AbstractC1097nl.m16645M(16.0f), paint);
-                }
-                super.dispatchDraw(canvas);
-                break;
-            case 3:
-                Paint paint2 = (Paint) this.f66454b;
-                if (this.f66455c) {
-                    paint2.setStyle(Paint.Style.STROKE);
-                    paint2.setStrokeWidth(AbstractC1097nl.m16645M(1.33f));
-                    paint2.setColor(((ff6) obj).getThemedColor(gkb.f23147Di));
-                    canvas.drawCircle(getWidth() / 2.0f, getHeight() / 2.0f, AbstractC1097nl.m16645M(16.0f), paint2);
-                }
-                super.dispatchDraw(canvas);
-                break;
-            case 5:
-                tx9 tx9Var = (tx9) obj;
-                if (!this.f66455c && tx9Var.f71724r > 0.0f) {
-                    if (((Paint) this.f66454b) == null) {
-                        Paint paint3 = new Paint();
-                        this.f66454b = paint3;
-                        paint3.setShader(new LinearGradient(0.0f, 0.0f, AbstractC1097nl.m16645M(18.0f), 0.0f, new int[]{-1, 0}, new float[]{0.0f, 1.0f}, Shader.TileMode.CLAMP));
-                        ((Paint) this.f66454b).setXfermode(new PorterDuffXfermode(PorterDuff.Mode.DST_OUT));
-                    }
-                    canvas.saveLayerAlpha(0.0f, 0.0f, getMeasuredWidth(), getMeasuredHeight(), zk7.f90703d4, 31);
-                    super.dispatchDraw(canvas);
-                    ((Paint) this.f66454b).setAlpha((int) (tx9Var.f71724r * 255.0f));
-                    canvas.drawRect(0.0f, 0.0f, AbstractC1097nl.m16645M(18.0f), getMeasuredHeight(), (Paint) this.f66454b);
-                    canvas.restore();
-                    break;
-                } else {
-                    super.dispatchDraw(canvas);
-                    break;
-                }
-                break;
-            default:
-                super.dispatchDraw(canvas);
-                break;
+    @Override // p000.z59
+    /* renamed from: e0 */
+    public final void mo26889e0() {
+        ValueAnimator valueAnimator = this.f69200K;
+        if (valueAnimator != null) {
+            valueAnimator.removeAllListeners();
+            this.f69200K.cancel();
+        }
+        og3 og3Var = this.f69201L;
+        if (og3Var.f50765a.getScrollState() != 1) {
+            ValueAnimator ofFloat = ValueAnimator.ofFloat(this.f69202M.f59109X, 0.0f);
+            this.f69200K = ofFloat;
+            ofFloat.addUpdateListener(new C0986kl(this, og3Var, (byte) 14));
+            this.f69200K.addListener(new vc2(this, (byte) 11));
+            this.f69200K.setDuration(200L);
+            this.f69200K.setInterpolator(b03.f3706f);
+            this.f69200K.start();
         }
     }
 
-    @Override // android.view.ViewGroup
-    public final boolean drawChild(Canvas canvas, View view, long j) {
-        switch (this.f66453a) {
-            case 1:
-                boolean z = this.f66455c;
-                LimitPreviewView limitPreviewView = (LimitPreviewView) this.f66456d;
-                if (!(view instanceof TextView)) {
-                    return super.drawChild(canvas, view, j);
-                }
-                boolean drawChild = super.drawChild(canvas, view, j);
-                float f = limitPreviewView.f51895a;
-                boolean z2 = false;
-                boolean z3 = f != 0.0f && f <= 1.0f && z;
-                if (f == 1.0f && !z) {
-                    z2 = true;
-                }
-                if ((!z3 && !z2) || !limitPreviewView.m19182e()) {
-                    return drawChild;
-                }
-                canvas.saveLayer(view.getLeft(), view.getTop(), view.getRight(), view.getBottom(), (Paint) this.f66454b, 31);
-                canvas.drawRect(view.getLeft(), view.getTop(), view.getRight(), view.getBottom(), limitPreviewView.f51906f0.mo5858c(getX() + ((ViewGroup) getParent()).getX(), getY() + ((ViewGroup) getParent()).getY()));
-                canvas.restore();
-                invalidate();
-                return drawChild;
-            default:
-                return super.drawChild(canvas, view, j);
+    @Override // p000.l36
+    /* renamed from: g1 */
+    public final void mo15194g1(int i, int i2) {
+        if (this.f69198I) {
+            i2 -= this.f69201L.f50765a.getPaddingTop();
         }
+        super.mo15194g1(i, i2);
     }
 
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
+    /* JADX WARN: Code restructure failed: missing block: B:11:0x002b, code lost:
+    
+        if (r4.m22889Q2(r6) != false) goto L14;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:19:0x0045, code lost:
+    
+        if (r11.m19737E() == false) goto L23;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:227:0x0185, code lost:
+    
+        if (r8.m19737E() == false) goto L114;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:253:0x01d9, code lost:
+    
+        if (r8.m19737E() == false) goto L137;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:281:0x0259, code lost:
+    
+        if (r8 <= (-1)) goto L169;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:34:0x0075, code lost:
+    
+        if (r11.m19737E() == false) goto L37;
+     */
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Removed duplicated region for block: B:176:0x03fb A[ADDED_TO_REGION] */
+    /* JADX WARN: Removed duplicated region for block: B:188:0x00fd  */
+    /* JADX WARN: Removed duplicated region for block: B:194:0x0116  */
+    /* JADX WARN: Removed duplicated region for block: B:255:0x01e9  */
+    /* JADX WARN: Removed duplicated region for block: B:62:0x00e1 A[ADDED_TO_REGION] */
+    /* JADX WARN: Removed duplicated region for block: B:69:0x0264  */
+    /* JADX WARN: Removed duplicated region for block: B:75:0x0280  */
+    /* JADX WARN: Removed duplicated region for block: B:77:0x0284  */
+    /* JADX WARN: Removed duplicated region for block: B:80:0x028f  */
+    /* JADX WARN: Type inference failed for: r11v18 */
+    /* JADX WARN: Type inference failed for: r11v3 */
+    /* JADX WARN: Type inference failed for: r11v4, types: [int] */
+    /* JADX WARN: Type inference failed for: r20v0 */
+    /* JADX WARN: Type inference failed for: r20v1 */
+    /* JADX WARN: Type inference failed for: r20v7 */
+    /* JADX WARN: Type inference failed for: r20v8 */
+    /* JADX WARN: Type inference failed for: r5v4, types: [se3, z59] */
+    /* JADX WARN: Type inference failed for: r8v12, types: [se3, z59] */
+    @Override // p000.l36, p000.z59
+    /* renamed from: n0 */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final int mo2194n0(int i, bf2 bf2Var, l69 l69Var) {
+        boolean z;
+        int m8796M;
+        ?? r20;
+        boolean z2;
+        boolean z3;
+        int i2;
+        boolean z4;
+        boolean z5;
         float f;
-        switch (this.f66453a) {
-            case 4:
-                RectF rectF = (RectF) this.f66454b;
-                int m16645M = AbstractC1097nl.m16645M(13.0f);
-                og8 og8Var = (og8) this.f66456d;
-                Drawable drawable = og8Var.f48935j1;
-                int i = (og8Var.f48946u1 - og8Var.f40375r0) - m16645M;
-                if (og8Var.f40387z0 == 1) {
-                    i = (int) (og8Var.f48933h1.getTranslationY() + i);
+        int i3;
+        int i4;
+        C1220a c1220a;
+        C1220a c1220a2;
+        C1220a c1220a3;
+        C1220a c1220a4;
+        int i5;
+        int m8796M2;
+        View m33791m;
+        int mo2194n0;
+        ve3 ve3Var;
+        float viewOffset;
+        float f2;
+        C1220a c1220a5;
+        C1220a c1220a6;
+        C1220a c1220a7;
+        C1220a c1220a8;
+        pg3 pg3Var = this.f69202M;
+        UndoView[] undoViewArr = pg3Var.f59003C0;
+        og3 og3Var = this.f69201L;
+        lg3 lg3Var = og3Var.f50765a;
+        int i6 = 0;
+        if (!lg3Var.f49444Z1) {
+            boolean z6 = lg3Var.getScrollState() == 1;
+            if (z6 != this.f69199J) {
+                this.f69199J = z6;
+                if (!z6) {
                 }
-                int m16645M2 = AbstractC1097nl.m16645M(20.0f) + i;
-                int m16645M3 = AbstractC1097nl.m16645M(15.0f) + getMeasuredHeight();
-                int i2 = og8Var.f40375r0;
-                int i3 = m16645M3 + i2;
-                if (i2 + i < C1223a.getCurrentActionBarHeight()) {
-                    float m16645M4 = AbstractC1097nl.m16645M(4.0f) + m16645M;
-                    float min = Math.min(1.0f, ((C1223a.getCurrentActionBarHeight() - i) - og8Var.f40375r0) / m16645M4);
-                    int currentActionBarHeight = (int) ((C1223a.getCurrentActionBarHeight() - m16645M4) * min);
-                    i -= currentActionBarHeight;
-                    m16645M2 -= currentActionBarHeight;
-                    i3 += currentActionBarHeight;
-                    f = 1.0f - min;
+            }
+            float f3 = 0.0f;
+            if (i > 0 && pg3Var.f59109X != 0.0f) {
+                c1220a7 = ((AbstractC1224e) pg3Var).actionBar;
+                if (c1220a7 != null) {
+                    c1220a8 = ((AbstractC1224e) pg3Var).actionBar;
+                }
+                float f4 = pg3Var.f59109X - i;
+                if (f4 < 0.0f) {
+                    i6 = (int) (-f4);
                 } else {
-                    f = 1.0f;
+                    f3 = f4;
                 }
-                int i4 = AbstractC1097nl.f46111m;
-                int i5 = m16645M2 + i4;
-                drawable.setBounds(0, i + i4, getMeasuredWidth(), i3);
-                drawable.draw(canvas);
-                if (f != 1.0f) {
-                    gkb.f24094s0.setColor(gkb.m9656x0(null, gkb.f23836h5, false));
-                    rectF.set(og8Var.f40377s0, og8Var.f40375r0 + r4, getMeasuredWidth() - og8Var.f40377s0, AbstractC1097nl.m16645M(24.0f) + og8Var.f40375r0 + r4);
-                    canvas.drawRoundRect(rectF, AbstractC1097nl.m16645M(12.0f) * f, AbstractC1097nl.m16645M(12.0f) * f, gkb.f24094s0);
+                pg3Var.m22949j5(og3Var, f3);
+                return super.mo2194n0(i6, bf2Var, l69Var);
+            }
+            if (pg3Var.f59064O && pg3Var.f59146d3 == 0) {
+                c1220a5 = ((AbstractC1224e) pg3Var).actionBar;
+                if (c1220a5 != null) {
+                    c1220a6 = ((AbstractC1224e) pg3Var).actionBar;
                 }
-                if (f != 0.0f) {
-                    int m16645M5 = AbstractC1097nl.m16645M(36.0f);
-                    rectF.set((getMeasuredWidth() - m16645M5) / 2, i5, (getMeasuredWidth() + m16645M5) / 2, AbstractC1097nl.m16645M(4.0f) + i5);
-                    int m9656x0 = gkb.m9656x0(null, gkb.f24233xj, false);
-                    int alpha = Color.alpha(m9656x0);
-                    gkb.f24094s0.setColor(m9656x0);
-                    gkb.f24094s0.setAlpha((int) (alpha * 1.0f * f));
-                    canvas.drawRoundRect(rectF, AbstractC1097nl.m16645M(2.0f), AbstractC1097nl.m16645M(2.0f), gkb.f24094s0);
-                }
-                int m9656x02 = gkb.m9656x0(null, gkb.f23836h5, false);
-                gkb.f24094s0.setColor(Color.argb((int) (og8Var.f48937l1.getAlpha() * 255.0f), Color.red(m9656x02), Color.green(m9656x02), Color.blue(m9656x02)));
-                canvas.drawRect(og8Var.f40377s0, 0.0f, getMeasuredWidth() - og8Var.f40377s0, AbstractC1097nl.f46111m, gkb.f24094s0);
-                break;
-            default:
-                super.onDraw(canvas);
-                break;
-        }
-    }
-
-    @Override // android.view.ViewGroup
-    public final boolean onInterceptTouchEvent(MotionEvent motionEvent) {
-        switch (this.f66453a) {
-            case 4:
-                og8 og8Var = (og8) this.f66456d;
-                if (motionEvent.getAction() == 0 && og8Var.f48946u1 != 0) {
-                    if (motionEvent.getY() < AbstractC1097nl.m16645M(12.0f) + og8Var.f48946u1 && og8Var.f48937l1.getAlpha() == 0.0f) {
-                        og8Var.dismiss();
-                        return true;
+                z = true;
+                int paddingTop = og3Var.f50765a.getPaddingTop();
+                m8796M = (z || pg3Var.f59048K3.m15596c() || pg3Var.f59099V) ? paddingTop : paddingTop - AbstractC0361gm.m8796M(81.0f);
+                if (pg3Var.f59099V && og3Var.f50774s == 0 && !pg3Var.f59214q2 && pg3Var.f59134b3 == 0) {
+                    if (pg3Var.f59146d3 == 0) {
+                        ra7 messagesController = pg3Var.getMessagesController();
+                        messagesController.getClass();
+                        if (gca.f21863m1) {
+                            ?? r202 = 1;
+                            boolean z7 = z;
+                            z2 = z7;
+                            z3 = r202;
+                            if (messagesController.f65442W.m13134f(2305843009213693953L) != null) {
+                                z2 = z7;
+                                z3 = r202;
+                                if (og3Var.f50775w == 2) {
+                                    i2 = 1;
+                                    z5 = z7;
+                                    z4 = r202;
+                                    if ((i2 == 0 || (z5 && !pg3Var.f59048K3.m15596c())) && i < 0) {
+                                        og3Var.f50765a.setOverScrollMode(0);
+                                        int m15170K0 = og3Var.f50767c.m15170K0();
+                                        f = 1.0f;
+                                        ?? r11 = (m15170K0 == 0 || (m33791m = og3Var.f50767c.m33791m(m15170K0)) == null || m33791m.getBottom() - m8796M > AbstractC0361gm.m8796M(1.0f)) ? m15170K0 : z4;
+                                        if (!z6) {
+                                            if (r11 != 0 || i2 == 0) {
+                                                i3 = -1;
+                                                if (((r11 == z4 && i2 != 0) || r11 == 0) && z5 && z6 && !pg3Var.f59048K3.m15596c()) {
+                                                    float f5 = pg3Var.f59079R;
+                                                    lg3 lg3Var2 = og3Var.f50765a;
+                                                    if (f5 == 0.0f) {
+                                                        lg3Var2.setOverScrollMode(0);
+                                                    } else {
+                                                        lg3Var2.setOverScrollMode(2);
+                                                    }
+                                                    i4 = (int) (i * 0.3f);
+                                                }
+                                            } else {
+                                                View m33791m2 = og3Var.f50767c.m33791m(r11);
+                                                float top = ((m33791m2.getTop() - paddingTop) / m33791m2.getMeasuredHeight()) + 1.0f;
+                                                if (top > 1.0f) {
+                                                    top = 1.0f;
+                                                }
+                                                og3Var.f50765a.setOverScrollMode(2);
+                                                i4 = (int) lbb.m15354B(top, 0.25f, 0.45f, i);
+                                                if (i4 > -1) {
+                                                    i4 = -1;
+                                                }
+                                                UndoView undoView = undoViewArr[0];
+                                                if (undoView != null && undoView.getVisibility() == 0) {
+                                                    boolean z8 = z4;
+                                                    undoViewArr[0].mo15312d(z8 ? 1 : 0, z8);
+                                                }
+                                            }
+                                            i3 = i4;
+                                            if (og3Var.f50774s == 0) {
+                                                viewOffset = ((int) og3Var.f50765a.getViewOffset()) - i;
+                                                if (viewOffset >= 0.0f) {
+                                                }
+                                                og3Var.f50765a.setViewsOffset(f2);
+                                            }
+                                            if (og3Var.f50774s == 0) {
+                                            }
+                                            mo2194n0 = super.mo2194n0(i3, bf2Var, l69Var);
+                                            if (mo2194n0 == 0) {
+                                                pg3Var.m22949j5(og3Var, pg3Var.f59109X - (pg3Var.f59035I0.getOverScrollCoef() * i));
+                                            }
+                                            return mo2194n0;
+                                        }
+                                        View m33791m3 = og3Var.f50767c.m33791m(r11);
+                                        if (m33791m3 != null && r11 < 10) {
+                                            int i7 = 0;
+                                            while (i2 < r11) {
+                                                we3 we3Var = og3Var.f50768d;
+                                                if (((yg3) we3Var.f1576Q.get(i2)).f26322a == 0) {
+                                                    if (!((yg3) we3Var.f1576Q.get(i2)).f89686f || we3Var.f1573N) {
+                                                        m8796M2 = AbstractC0361gm.m8796M(gca.f21860l1 ? 76.0f : 70.0f);
+                                                    } else {
+                                                        m8796M2 = AbstractC0361gm.m8796M(gca.f21860l1 ? 86.0f : 91.0f);
+                                                    }
+                                                    i5 = m8796M2 + 1;
+                                                } else {
+                                                    i5 = 0;
+                                                }
+                                                i7 += i5;
+                                                i2++;
+                                            }
+                                            int i8 = (-(m33791m3.getTop() - m8796M)) + i7;
+                                            if (!pg3Var.f59048K3.m15596c()) {
+                                                c1220a3 = ((AbstractC1224e) pg3Var).actionBar;
+                                                if (c1220a3 != null) {
+                                                    c1220a4 = ((AbstractC1224e) pg3Var).actionBar;
+                                                }
+                                                i8 -= AbstractC0361gm.m8796M(48.0f);
+                                            }
+                                            if (z5 && ((((ValueAnimator) og3Var.f50766b.f59956c) != null || pg3Var.f59035I0.m18569g()) && !pg3Var.f59048K3.m15596c() && !pg3Var.f59099V)) {
+                                                i8 += AbstractC0361gm.m8796M(81.0f);
+                                            }
+                                            if ((((ValueAnimator) og3Var.f50766b.f59956c) != null || pg3Var.f59035I0.m18569g()) && !pg3Var.f59048K3.m15596c() && !pg3Var.f59099V) {
+                                                c1220a = ((AbstractC1224e) pg3Var).actionBar;
+                                                if (c1220a != null) {
+                                                    c1220a2 = ((AbstractC1224e) pg3Var).actionBar;
+                                                }
+                                                i8 += AbstractC0361gm.m8796M(48.0f);
+                                            }
+                                            if (i8 < Math.abs(i)) {
+                                                i3 = -i8;
+                                                if (og3Var.f50774s == 0 && og3Var.f50765a.getViewOffset() != 0.0f && i > 0 && z6) {
+                                                    viewOffset = ((int) og3Var.f50765a.getViewOffset()) - i;
+                                                    if (viewOffset >= 0.0f) {
+                                                        i3 = (int) viewOffset;
+                                                        f2 = 0.0f;
+                                                    } else {
+                                                        f2 = viewOffset;
+                                                        i3 = 0;
+                                                    }
+                                                    og3Var.f50765a.setViewsOffset(f2);
+                                                }
+                                                if (og3Var.f50774s == 0 || og3Var.f50775w == 0 || !pg3Var.m22849F3() || pg3Var.f59099V) {
+                                                    mo2194n0 = super.mo2194n0(i3, bf2Var, l69Var);
+                                                    if (mo2194n0 == 0 && i < 0 && z6 && !pg3Var.f59048K3.m15596c() && z5 && pg3Var.f59265z3 == 0.0f) {
+                                                        pg3Var.m22949j5(og3Var, pg3Var.f59109X - (pg3Var.f59035I0.getOverScrollCoef() * i));
+                                                    }
+                                                    return mo2194n0;
+                                                }
+                                                int mo2194n02 = super.mo2194n0(i3, bf2Var, l69Var);
+                                                ve3 ve3Var2 = og3Var.f50772n;
+                                                if (ve3Var2 != null) {
+                                                    ve3Var2.f19563a = mo2194n02;
+                                                }
+                                                int m15170K02 = og3Var.f50767c.m15170K0();
+                                                View m33791m4 = m15170K02 == 0 ? og3Var.f50767c.m33791m(m15170K02) : null;
+                                                if (m15170K02 != 0 || m33791m4 == null || m33791m4.getBottom() - m8796M < AbstractC0361gm.m8796M(4.0f)) {
+                                                    pg3Var.f59174i3 = 0L;
+                                                    pg3Var.f59184k3 = false;
+                                                    boolean z9 = og3Var.f50775w != 2;
+                                                    og3Var.f50775w = (byte) 2;
+                                                    if (z9 && AbstractC0361gm.m8758E1()) {
+                                                        AbstractC0361gm.m8923k2(x96.m31732M0(2131754920, null));
+                                                    }
+                                                    ve3 ve3Var3 = og3Var.f50772n;
+                                                    if (ve3Var3 != null) {
+                                                        ValueAnimator valueAnimator = ve3Var3.f19593z;
+                                                        if (valueAnimator != null) {
+                                                            valueAnimator.cancel();
+                                                        }
+                                                        mc3 mc3Var = ve3Var3.f19544H;
+                                                        if (mc3Var != null) {
+                                                            mc3Var.removeCallbacks(ve3Var3.f19570d0);
+                                                        }
+                                                        ve3Var3.f19591x = 0.0f;
+                                                        ve3Var3.f19592y = false;
+                                                        ve3Var3.f19572e0 = false;
+                                                        og3Var.f50772n.m7508f(0.0f);
+                                                        og3Var.f50772n.f19545I = og3Var.f50765a;
+                                                    }
+                                                } else {
+                                                    if (pg3Var.f59174i3 == 0) {
+                                                        pg3Var.f59174i3 = System.currentTimeMillis();
+                                                    }
+                                                    if (og3Var.f50775w == 2 && (ve3Var = og3Var.f50772n) != null) {
+                                                        ve3Var.m7509g();
+                                                    }
+                                                    if (z5 && !pg3Var.f59048K3.m15596c() && !pg3Var.f59099V) {
+                                                        m8796M += AbstractC0361gm.m8796M(81.0f);
+                                                    }
+                                                    float top2 = ((m33791m4.getTop() - m8796M) / m33791m4.getMeasuredHeight()) + f;
+                                                    if (top2 > f) {
+                                                        top2 = f;
+                                                    }
+                                                    boolean z10 = top2 > 0.85f && System.currentTimeMillis() - pg3Var.f59174i3 > 220;
+                                                    if (pg3Var.f59184k3 != z10) {
+                                                        pg3Var.f59184k3 = z10;
+                                                        if (og3Var.f50775w == 2) {
+                                                            try {
+                                                                og3Var.f50765a.performHapticFeedback(3, 2);
+                                                            } catch (Exception unused) {
+                                                            }
+                                                            ve3 ve3Var4 = og3Var.f50772n;
+                                                            if (ve3Var4 != null) {
+                                                                ve3Var4.m7503a(z10);
+                                                            }
+                                                        }
+                                                    }
+                                                    if (og3Var.f50775w == 2 && i3 - mo2194n02 != 0 && i < 0 && z6) {
+                                                        og3Var.f50765a.setViewsOffset(tc1.m27696e(i, 0.2f, f - (og3Var.f50765a.getViewOffset() / AbstractC0361gm.m8796M(72.0f)), og3Var.f50765a.getViewOffset()));
+                                                    }
+                                                    ve3 ve3Var5 = og3Var.f50772n;
+                                                    if (ve3Var5 != null) {
+                                                        ve3Var5.m7508f(top2);
+                                                        og3Var.f50772n.f19545I = og3Var.f50765a;
+                                                    }
+                                                }
+                                                if (m33791m4 != null) {
+                                                    m33791m4.invalidate();
+                                                }
+                                                if (og3Var.f50775w == 1 && mo2194n02 == 0 && i < 0 && z6 && !pg3Var.f59048K3.m15596c() && z5 && pg3Var.f59265z3 == 0.0f) {
+                                                    pg3Var.m22949j5(og3Var, pg3Var.f59109X - (AbstractC0361gm.m8848W1(0.2f, 0.5f, pg3Var.f59035I0.f50526r0) * i));
+                                                }
+                                                return mo2194n02;
+                                            }
+                                        }
+                                    } else {
+                                        f = 1.0f;
+                                    }
+                                    i3 = i;
+                                    if (og3Var.f50774s == 0) {
+                                    }
+                                    if (og3Var.f50774s == 0) {
+                                    }
+                                    mo2194n0 = super.mo2194n0(i3, bf2Var, l69Var);
+                                    if (mo2194n0 == 0) {
+                                    }
+                                    return mo2194n0;
+                                }
+                            }
+                            i2 = 0;
+                            z5 = z2;
+                            z4 = z3;
+                            if (i2 == 0) {
+                            }
+                            og3Var.f50765a.setOverScrollMode(0);
+                            int m15170K03 = og3Var.f50767c.m15170K0();
+                            f = 1.0f;
+                            if (m15170K03 == 0) {
+                            }
+                            if (!z6) {
+                            }
+                        }
                     }
+                    r20 = 1;
+                } else {
+                    r20 = 1;
                 }
-                return super.onInterceptTouchEvent(motionEvent);
-            default:
-                return super.onInterceptTouchEvent(motionEvent);
-        }
-    }
-
-    @Override // android.widget.FrameLayout, android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
-        switch (this.f66453a) {
-            case 4:
-                super.onLayout(z, i, i2, i3, i4);
-                ((og8) this.f66456d).m17660B0();
-                break;
-            default:
-                super.onLayout(z, i, i2, i3, i4);
-                break;
-        }
-    }
-
-    @Override // android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        int mo2727M;
-        switch (this.f66453a) {
-            case 4:
-                int size = View.MeasureSpec.getSize(i2);
-                og8 og8Var = (og8) this.f66456d;
-                C1061mm c1061mm = og8Var.f48945t1;
-                kg8 kg8Var = og8Var.f48934i1;
-                ig8 ig8Var = og8Var.f48933h1;
-                if (!og8Var.f40333V) {
-                    this.f66455c = true;
-                    int i3 = og8Var.f40377s0;
-                    setPadding(i3, AbstractC1097nl.f46111m, i3, 0);
-                    this.f66455c = false;
+                z2 = z;
+                z3 = r20;
+                i2 = 0;
+                z5 = z2;
+                z4 = z3;
+                if (i2 == 0) {
                 }
-                int paddingTop = size - getPaddingTop();
-                ((FrameLayout.LayoutParams) ig8Var.getLayoutParams()).topMargin = C1223a.getCurrentActionBarHeight();
-                ((FrameLayout.LayoutParams) og8Var.f48936k1.getLayoutParams()).topMargin = C1223a.getCurrentActionBarHeight();
-                int m16645M = AbstractC1097nl.m16645M(15.0f) + og8Var.f40375r0 + AbstractC1097nl.f46111m;
-                int mo2730R = kg8Var.mo2730R();
-                for (int i4 = 0; i4 < mo2730R; i4++) {
-                    if (i4 == 0) {
-                        c1061mm.measure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i - (og8Var.f40377s0 << 1)), TLObject.FLAG_30), i2);
-                        mo2727M = c1061mm.getMeasuredHeight();
-                    } else {
-                        mo2727M = ((kg8Var.mo2727M(i4) - 1) * AbstractC1097nl.m16645M(50.0f)) + AbstractC1097nl.m16645M(32.0f);
-                    }
-                    m16645M = mo2727M + m16645M;
+                og3Var.f50765a.setOverScrollMode(0);
+                int m15170K032 = og3Var.f50767c.m15170K0();
+                f = 1.0f;
+                if (m15170K032 == 0) {
                 }
-                int m16645M2 = AbstractC1097nl.m16645M(8.0f) + (m16645M < paddingTop ? paddingTop - m16645M : paddingTop - ((paddingTop / 5) * 3));
-                if (ig8Var.getPaddingTop() != m16645M2) {
-                    this.f66455c = true;
-                    ig8Var.setPinnedSectionOffsetY(-m16645M2);
-                    ig8Var.setPadding(0, m16645M2, 0, AbstractC1097nl.f46113n);
-                    this.f66455c = false;
+                if (!z6) {
                 }
-                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(size, TLObject.FLAG_30));
-                break;
-            case 5:
-            default:
-                super.onMeasure(i, i2);
-                break;
-            case 6:
-                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(this.f66455c ? 80.0f : 50.0f), TLObject.FLAG_30));
-                break;
+            }
+            z = false;
+            int paddingTop2 = og3Var.f50765a.getPaddingTop();
+            if (z) {
+            }
+            if (pg3Var.f59099V) {
+            }
+            r20 = 1;
+            z2 = z;
+            z3 = r20;
+            i2 = 0;
+            z5 = z2;
+            z4 = z3;
+            if (i2 == 0) {
+            }
+            og3Var.f50765a.setOverScrollMode(0);
+            int m15170K0322 = og3Var.f50767c.m15170K0();
+            f = 1.0f;
+            if (m15170K0322 == 0) {
+            }
+            if (!z6) {
+            }
         }
+        return 0;
     }
 
-    @Override // android.view.View
-    public final boolean onTouchEvent(MotionEvent motionEvent) {
-        switch (this.f66453a) {
-            case 4:
-                return !((og8) this.f66456d).f40307I && super.onTouchEvent(motionEvent);
-            default:
-                return super.onTouchEvent(motionEvent);
+    @Override // p000.z59
+    /* renamed from: u0 */
+    public final void mo2195u0(RecyclerView recyclerView, l69 l69Var, int i) {
+        if (this.f69202M.m22849F3() && i == 1) {
+            super.mo2195u0(recyclerView, l69Var, i);
+            return;
         }
-    }
-
-    @Override // android.view.View, android.view.ViewParent
-    public final void requestLayout() {
-        switch (this.f66453a) {
-            case 4:
-                if (!this.f66455c) {
-                    super.requestLayout();
-                    break;
-                }
-                break;
-            default:
-                super.requestLayout();
-                break;
-        }
-    }
-
-    @Override // android.view.View
-    public final void setVisibility(int i) {
-        switch (this.f66453a) {
-            case 2:
-                super.setVisibility(i);
-                if (i == 0 && !this.f66455c) {
-                    ((qb0) this.f66454b).setImageDrawable(new hz8(R.raw.utyan_empty2, AbstractC1097nl.m16645M(130.0f), AbstractC1097nl.m16645M(130.0f)));
-                    this.f66455c = true;
-                    break;
-                }
-                break;
-            default:
-                super.setVisibility(i);
-                break;
-        }
-    }
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public se3(og8 og8Var, Context context) {
-        super(context);
-        this.f66456d = og8Var;
-        this.f66455c = false;
-        this.f66454b = new RectF();
-    }
-
-    public se3(Context context) {
-        super(context);
-        LinearLayout m26549i = ug9.m26549i(context, 1);
-        addView(m26549i, ame.m1238e(-2, -2, 17));
-        qb0 qb0Var = new qb0(context);
-        this.f66454b = qb0Var;
-        m26549i.addView(qb0Var, ame.m1251r(zk7.f90583M1, zk7.f90583M1, 1));
-        TextView textView = new TextView(context);
-        textView.setTextColor(-1);
-        textView.setText(s76.m24195M0(2131748566, null));
-        textView.setTextSize(1, 20.0f);
-        textView.setTypeface(AbstractC1097nl.m16785o());
-        m26549i.addView(textView, ame.m1253t(-2, -2, 1, 0, 8, 0, 0));
-        a21 a21Var = new a21(null, context, true);
-        this.f66456d = a21Var;
-        a21Var.m130i(s76.m24195M0(2131748565, null), false, true);
-        m26549i.addView(a21Var, ame.m1253t((int) ((a21Var.f145d.m24825e() + AbstractC1097nl.m16645M(24.0f)) / AbstractC1097nl.f46117p), 38, 1, 0, 18, 0, 0));
-        a21Var.setOnClickListener(new x10((byte) 1));
-        setBackground(new GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM, new int[]{-16777216, -11184811}));
-    }
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public se3(ff6 ff6Var, Activity activity, boolean z) {
-        super(activity);
-        this.f66456d = ff6Var;
-        this.f66455c = z;
-        this.f66454b = new Paint(1);
-    }
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public se3(LimitPreviewView limitPreviewView, Context context, boolean z) {
-        super(context);
-        this.f66456d = limitPreviewView;
-        Paint paint = new Paint();
-        this.f66454b = paint;
-        setLayerType(2, null);
-        paint.setXfermode(new PorterDuffXfermode(PorterDuff.Mode.SRC_IN));
-        this.f66455c = z;
-    }
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public se3(tx9 tx9Var, Context context, boolean z) {
-        super(context);
-        this.f66456d = tx9Var;
-        this.f66455c = z;
-    }
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public se3(gf3 gf3Var, Activity activity, boolean z) {
-        super(activity);
-        this.f66456d = gf3Var;
-        this.f66455c = z;
-        this.f66454b = new Paint(1);
+        n36 n36Var = new n36(recyclerView.getContext(), 0);
+        n36Var.f36249a = i;
+        m33799v0(n36Var);
     }
 }

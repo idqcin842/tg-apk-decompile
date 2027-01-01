@@ -1,6 +1,6 @@
 .class Lorg/telegram/messenger/voip/VoIPService$1;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -152,7 +152,7 @@
     move-exception p0
 
     .line 25
-    sget-boolean v0, Lcy0;->a:Z
+    sget-boolean v0, Luy0;->a:Z
 
     .line 26
     .line 27
@@ -164,7 +164,7 @@
 
     .line 30
     .line 31
-    invoke-static {v0, p0}, Lf84;->e(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v0, p0}, Lu94;->e(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 32
     .line 33
@@ -406,7 +406,7 @@
     .line 108
     .line 109
     :cond_3
-    sget-object v1, Lorg/telegram/messenger/Utilities;->e:Lhk3;
+    sget-object v1, Lorg/telegram/messenger/Utilities;->e:Lwl3;
 
     .line 110
     .line 111
@@ -419,12 +419,12 @@
     .line 114
     .line 115
     .line 116
-    invoke-virtual {v1, v2}, Lhk3;->b(Ljava/lang/Runnable;)V
+    invoke-virtual {v1, v2}, Lwl3;->b(Ljava/lang/Runnable;)V
 
     .line 117
     .line 118
     .line 119
-    sget-object p0, Lorg/telegram/messenger/Utilities;->e:Lhk3;
+    sget-object p0, Lorg/telegram/messenger/Utilities;->e:Lwl3;
 
     .line 120
     .line 121
@@ -445,7 +445,7 @@
     .line 128
     .line 129
     .line 130
-    invoke-virtual {p0, v1}, Lhk3;->b(Ljava/lang/Runnable;)V
+    invoke-virtual {p0, v1}, Lwl3;->b(Ljava/lang/Runnable;)V
 
     .line 131
     .line 132

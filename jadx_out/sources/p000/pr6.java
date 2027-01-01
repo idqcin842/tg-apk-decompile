@@ -1,18 +1,42 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class pr6 {
+public class pr6 {
 
     /* renamed from: a */
-    public final Object f57769a;
+    public int f60875a;
 
     /* renamed from: b */
-    public final byte f57770b;
+    public int f60876b;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    public pr6(Object obj, int i) {
-        this.f57769a = obj;
-        this.f57770b = i;
+    public /* synthetic */ pr6(int i, int i2) {
+        this.f60875a = i;
+        this.f60876b = i2;
+    }
+
+    /* renamed from: a */
+    public final int m24013a() {
+        int i = this.f60876b;
+        if (i == 2) {
+            return 10;
+        }
+        if (i == 5) {
+            return 11;
+        }
+        if (i == 29) {
+            return 12;
+        }
+        if (i != 42) {
+            return i != 22 ? i != 23 ? 0 : 15 : TLObject.FLAG_30;
+        }
+        return 16;
+    }
+
+    /* renamed from: b */
+    public final int m24014b() {
+        return this.f60875a | this.f60876b;
     }
 }

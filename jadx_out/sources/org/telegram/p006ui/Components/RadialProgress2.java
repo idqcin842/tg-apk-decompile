@@ -12,205 +12,205 @@ import java.util.Locale;
 import org.telegram.messenger.ImageReceiver;
 import org.telegram.tgnet.TLObject;
 import org.telegram.tgnet.TLRPC;
-import p000.AbstractC1097nl;
-import p000.ckb;
-import p000.gkb;
-import p000.ij0;
-import p000.vj5;
-import p000.w07;
-import p000.ws6;
-import p000.xf4;
-import p000.xh6;
+import p000.AbstractC0361gm;
+import p000.fm5;
+import p000.h27;
+import p000.hb4;
+import p000.hk0;
+import p000.hk6;
+import p000.kx8;
+import p000.s7e;
+import p000.w7e;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 public class RadialProgress2 {
 
     /* renamed from: A */
-    public float f51926A;
+    public float f53671A;
 
     /* renamed from: B */
-    public boolean f51927B;
+    public boolean f53672B;
 
     /* renamed from: C */
-    public Bitmap f51928C;
+    public Bitmap f53673C;
 
     /* renamed from: D */
-    public Canvas f51929D;
+    public Canvas f53674D;
 
     /* renamed from: E */
-    public float f51930E;
+    public float f53675E;
 
     /* renamed from: F */
-    public ckb f51931F;
+    public s7e f53676F;
 
     /* renamed from: G */
-    public int f51932G;
+    public int f53677G;
 
     /* renamed from: H */
-    public float f51933H;
+    public float f53678H;
 
     /* renamed from: I */
-    public float f51934I;
+    public float f53679I;
 
     /* renamed from: b */
-    public View f51936b;
+    public View f53681b;
 
     /* renamed from: c */
-    public boolean f51937c;
+    public boolean f53682c;
 
     /* renamed from: e */
-    public final Paint f51939e;
+    public final Paint f53684e;
 
     /* renamed from: f */
-    public final Paint f51940f;
+    public final Paint f53685f;
 
     /* renamed from: g */
-    public final Paint f51941g;
+    public final Paint f53686g;
 
     /* renamed from: h */
-    public final Paint f51942h;
+    public final Paint f53687h;
 
     /* renamed from: i */
-    public final xh6 f51943i;
+    public final hk6 f53688i;
 
     /* renamed from: j */
-    public final xh6 f51944j;
+    public final hk6 f53689j;
 
     /* renamed from: k */
-    public float f51945k;
+    public float f53690k;
 
     /* renamed from: l */
-    public int f51946l;
+    public int f53691l;
 
     /* renamed from: m */
-    public int f51947m;
+    public int f53692m;
 
     /* renamed from: n */
-    public int f51948n;
+    public int f53693n;
 
     /* renamed from: o */
-    public int f51949o;
+    public int f53694o;
 
     /* renamed from: p */
-    public int f51950p;
+    public int f53695p;
 
     /* renamed from: q */
-    public int f51951q;
+    public int f53696q;
 
     /* renamed from: r */
-    public float f51952r;
+    public float f53697r;
 
     /* renamed from: s */
-    public float f51953s;
+    public float f53698s;
 
     /* renamed from: t */
-    public int f51954t;
+    public int f53699t;
 
     /* renamed from: u */
-    public int f51955u;
+    public int f53700u;
 
     /* renamed from: v */
-    public int f51956v;
+    public int f53701v;
 
     /* renamed from: w */
-    public final ImageReceiver f51957w;
+    public final ImageReceiver f53702w;
 
     /* renamed from: x */
-    public int f51958x;
+    public int f53703x;
 
     /* renamed from: y */
-    public boolean f51959y;
+    public boolean f53704y;
 
     /* renamed from: z */
-    public boolean f51960z;
+    public boolean f53705z;
 
     /* renamed from: a */
-    public final RectF f51935a = new RectF();
+    public final RectF f53680a = new RectF();
 
     /* renamed from: d */
-    public int f51938d = -1;
+    public int f53683d = -1;
 
-    public RadialProgress2(View view, ckb ckbVar) {
+    public RadialProgress2(View view, s7e s7eVar) {
         Paint paint = new Paint(1);
-        this.f51940f = paint;
-        this.f51941g = new Paint(1);
-        this.f51942h = new Paint(1);
-        this.f51945k = 1.0f;
-        this.f51950p = -1;
-        this.f51951q = -1;
-        this.f51953s = 1.0f;
-        this.f51954t = -1;
-        this.f51955u = -1;
-        this.f51956v = -1;
-        this.f51926A = 1.0f;
-        this.f51927B = true;
-        this.f51930E = 1.0f;
-        this.f51933H = 1.0f;
-        this.f51934I = 1.0f;
-        this.f51931F = ckbVar;
-        this.f51939e = new Paint(1);
-        this.f51936b = view;
+        this.f53685f = paint;
+        this.f53686g = new Paint(1);
+        this.f53687h = new Paint(1);
+        this.f53690k = 1.0f;
+        this.f53695p = -1;
+        this.f53696q = -1;
+        this.f53698s = 1.0f;
+        this.f53699t = -1;
+        this.f53700u = -1;
+        this.f53701v = -1;
+        this.f53671A = 1.0f;
+        this.f53672B = true;
+        this.f53675E = 1.0f;
+        this.f53678H = 1.0f;
+        this.f53679I = 1.0f;
+        this.f53676F = s7eVar;
+        this.f53684e = new Paint(1);
+        this.f53681b = view;
         ImageReceiver imageReceiver = new ImageReceiver(view);
-        this.f51957w = imageReceiver;
-        imageReceiver.f49876K0 = true;
-        xh6 xh6Var = new xh6();
-        this.f51943i = xh6Var;
-        xh6 xh6Var2 = new xh6();
-        this.f51944j = xh6Var2;
-        xh6Var2.f83825j = true;
-        xh6Var2.f83817b.setStrokeWidth(AbstractC1097nl.m16645M(2.0f));
-        xh6Var2.m30665d(4, false);
-        int m16645M = AbstractC1097nl.m16645M(22.0f);
-        this.f51958x = m16645M;
-        imageReceiver.m17997q0(m16645M);
+        this.f53702w = imageReceiver;
+        imageReceiver.f51746N0 = true;
+        hk6 hk6Var = new hk6();
+        this.f53688i = hk6Var;
+        hk6 hk6Var2 = new hk6();
+        this.f53689j = hk6Var2;
+        hk6Var2.f27356j = true;
+        hk6Var2.f27348b.setStrokeWidth(AbstractC0361gm.m8796M(2.0f));
+        hk6Var2.m10791d(4, false);
+        int m8796M = AbstractC0361gm.m8796M(22.0f);
+        this.f53703x = m8796M;
+        imageReceiver.m18928o0(m8796M);
         paint.setColor(1677721600);
         if (view != null) {
-            xh6Var.f83811A = new ij0(view);
-            xh6Var2.f83811A = new ij0(view);
+            hk6Var.f27342A = new hk0(view);
+            hk6Var2.f27342A = new hk0(view);
         }
     }
 
     /* renamed from: a */
-    public final int m19193a() {
-        return this.f51943i.f83832q;
-    }
-
-    /* renamed from: b */
-    public final float m19194b() {
-        xh6 xh6Var = this.f51943i;
-        int i = xh6Var.f83832q;
-        int i2 = xh6Var.f83831p;
+    public final float m20158a() {
+        hk6 hk6Var = this.f53688i;
+        int i = hk6Var.f27363q;
+        int i2 = hk6Var.f27362p;
         if ((i == 3 || i == 6 || i == 10 || i == 8 || i == 0) && i2 == 4) {
-            return xh6Var.m30663b();
+            return hk6Var.m10789b();
         }
         if (i != 4) {
             return 1.0f;
         }
-        return 1.0f - xh6Var.m30663b();
+        return 1.0f - hk6Var.m10789b();
     }
 
-    /* renamed from: c */
-    public final void m19195c() {
-        if (this.f51928C == null) {
+    /* renamed from: b */
+    public final void m20159b() {
+        if (this.f53673C == null) {
             try {
-                this.f51928C = Bitmap.createBitmap(AbstractC1097nl.m16645M(48.0f), AbstractC1097nl.m16645M(48.0f), Bitmap.Config.ARGB_8888);
-                this.f51929D = new Canvas(this.f51928C);
+                this.f53673C = Bitmap.createBitmap(AbstractC0361gm.m8796M(48.0f), AbstractC0361gm.m8796M(48.0f), Bitmap.Config.ARGB_8888);
+                this.f53674D = new Canvas(this.f53673C);
             } catch (Throwable unused) {
             }
         }
     }
 
-    /* renamed from: d */
-    public final void m19196d() {
-        int m16645M = AbstractC1097nl.m16645M(2.0f);
-        View view = this.f51936b;
-        RectF rectF = this.f51935a;
-        int i = ((int) rectF.left) - m16645M;
-        int i2 = ((int) rectF.top) - m16645M;
-        int i3 = m16645M << 1;
+    /* renamed from: c */
+    public final void m20160c() {
+        int m8796M = AbstractC0361gm.m8796M(2.0f);
+        View view = this.f53681b;
+        RectF rectF = this.f53680a;
+        int i = ((int) rectF.left) - m8796M;
+        int i2 = ((int) rectF.top) - m8796M;
+        int i3 = m8796M << 1;
         view.invalidate(i, i2, ((int) rectF.right) + i3, ((int) rectF.bottom) + i3);
+    }
+
+    /* renamed from: d */
+    public final void m20161d() {
+        this.f53702w.m18881H();
     }
 
     public void draw(Canvas canvas) {
@@ -232,389 +232,385 @@ public class RadialProgress2 {
         Canvas canvas4;
         int argb;
         boolean z;
-        xh6 xh6Var = this.f51943i;
-        int i6 = xh6Var.f83832q;
-        Paint paint2 = xh6Var.f83818c;
-        if (i6 != 4 || xh6Var.m30663b() < 1.0f) {
-            RectF rectF = this.f51935a;
+        hk6 hk6Var = this.f53688i;
+        int i6 = hk6Var.f27363q;
+        Paint paint2 = hk6Var.f27349c;
+        if (i6 != 4 || hk6Var.m10789b() < 1.0f) {
+            RectF rectF = this.f53680a;
             if (rectF.isEmpty()) {
                 return;
             }
-            int i7 = xh6Var.f83832q;
-            float m19194b = m19194b();
-            boolean z2 = this.f51960z;
-            xh6 xh6Var2 = this.f51944j;
-            Paint paint3 = this.f51942h;
-            if (!z2 || this.f51951q >= 0) {
-                int i8 = this.f51955u;
+            int i7 = hk6Var.f27363q;
+            float m20158a = m20158a();
+            boolean z2 = this.f53705z;
+            hk6 hk6Var2 = this.f53689j;
+            Paint paint3 = this.f53687h;
+            if (!z2 || this.f53696q >= 0) {
+                int i8 = this.f53700u;
                 if (i8 >= 0) {
-                    xh6Var2.m30664c(gkb.m9653w0(i8, this.f51931F));
+                    hk6Var2.m10790c(w7e.m30895u0(i8, this.f53676F));
                 } else {
-                    xh6Var2.m30664c(this.f51948n);
+                    hk6Var2.m10790c(this.f53693n);
                 }
-                int i9 = this.f51950p;
+                int i9 = this.f53695p;
                 if (i9 >= 0) {
-                    int i10 = this.f51951q;
-                    ckb ckbVar = this.f51931F;
+                    int i10 = this.f53696q;
+                    s7e s7eVar = this.f53676F;
                     if (i10 >= 0) {
-                        paint3.setColor(AbstractC1097nl.m16676S0(this.f51952r, this.f51953s, gkb.m9653w0(i9, ckbVar), gkb.m9653w0(this.f51951q, this.f51931F)));
+                        paint3.setColor(AbstractC0361gm.m8837U0(this.f53697r, this.f53698s, w7e.m30895u0(i9, s7eVar), w7e.m30895u0(this.f53696q, this.f53676F)));
                     } else {
-                        paint3.setColor(gkb.m9653w0(i9, ckbVar));
+                        paint3.setColor(w7e.m30895u0(i9, s7eVar));
                     }
                 } else {
-                    paint3.setColor(this.f51946l);
+                    paint3.setColor(this.f53691l);
                 }
             } else {
-                int i11 = this.f51956v;
+                int i11 = this.f53701v;
                 if (i11 >= 0) {
-                    xh6Var2.m30664c(gkb.m9653w0(i11, this.f51931F));
+                    hk6Var2.m10790c(w7e.m30895u0(i11, this.f53676F));
                 } else {
-                    xh6Var2.m30664c(this.f51949o);
+                    hk6Var2.m10790c(this.f53694o);
                 }
-                int i12 = this.f51954t;
+                int i12 = this.f53699t;
                 if (i12 >= 0) {
-                    paint3.setColor(gkb.m9653w0(i12, this.f51931F));
+                    paint3.setColor(w7e.m30895u0(i12, this.f53676F));
                 } else {
-                    paint3.setColor(this.f51947m);
+                    paint3.setColor(this.f53692m);
                 }
             }
-            boolean z3 = this.f51959y;
-            Paint paint4 = this.f51941g;
+            boolean z3 = this.f53704y;
+            Paint paint4 = this.f53686g;
             if (z3) {
-                int i13 = this.f51956v;
+                int i13 = this.f53701v;
                 if (i13 >= 0) {
-                    i = gkb.m9653w0(i13, this.f51931F);
-                    xh6Var.m30664c(i);
-                    paint2.setColor(gkb.m9653w0(this.f51954t, this.f51931F) | (-16777216));
+                    i = w7e.m30895u0(i13, this.f53676F);
+                    hk6Var.m10790c(i);
+                    paint2.setColor(w7e.m30895u0(this.f53699t, this.f53676F) | (-16777216));
                 } else {
-                    i = this.f51949o;
-                    xh6Var.m30664c(i);
-                    paint2.setColor(this.f51947m | (-16777216));
+                    i = this.f53694o;
+                    hk6Var.m10790c(i);
+                    paint2.setColor(this.f53692m | (-16777216));
                 }
-                int i14 = this.f51954t;
+                int i14 = this.f53699t;
                 if (i14 >= 0) {
-                    paint4.setColor(gkb.m9653w0(i14, this.f51931F));
+                    paint4.setColor(w7e.m30895u0(i14, this.f53676F));
                 } else {
-                    paint4.setColor(this.f51947m);
+                    paint4.setColor(this.f53692m);
                 }
             } else {
-                int i15 = this.f51955u;
+                int i15 = this.f53700u;
                 if (i15 >= 0) {
-                    i = gkb.m9653w0(i15, this.f51931F);
-                    xh6Var.m30664c(i);
-                    paint2.setColor(gkb.m9653w0(this.f51950p, this.f51931F) | (-16777216));
+                    i = w7e.m30895u0(i15, this.f53676F);
+                    hk6Var.m10790c(i);
+                    paint2.setColor(w7e.m30895u0(this.f53695p, this.f53676F) | (-16777216));
                 } else {
-                    i = this.f51948n;
-                    xh6Var.m30664c(i);
-                    paint2.setColor(this.f51946l | (-16777216));
+                    i = this.f53693n;
+                    hk6Var.m10790c(i);
+                    paint2.setColor(this.f53691l | (-16777216));
                 }
-                int i16 = this.f51950p;
+                int i16 = this.f53695p;
                 if (i16 >= 0) {
-                    paint4.setColor(gkb.m9653w0(i16, this.f51931F));
+                    paint4.setColor(w7e.m30895u0(i16, this.f53676F));
                 } else {
-                    paint4.setColor(this.f51946l);
+                    paint4.setColor(this.f53691l);
                 }
             }
-            if ((this.f51937c || this.f51951q >= 0) && this.f51929D != null) {
-                this.f51928C.eraseColor(0);
+            if ((this.f53682c || this.f53696q >= 0) && this.f53674D != null) {
+                this.f53673C.eraseColor(0);
             }
-            paint4.setAlpha((int) (paint4.getAlpha() * m19194b * this.f51930E * this.f51926A));
-            paint3.setAlpha((int) (paint3.getAlpha() * m19194b * this.f51930E));
-            if ((this.f51937c || this.f51951q >= 0) && this.f51929D != null) {
+            paint4.setAlpha((int) (paint4.getAlpha() * m20158a * this.f53675E * this.f53671A));
+            paint3.setAlpha((int) (paint3.getAlpha() * m20158a * this.f53675E));
+            if ((this.f53682c || this.f53696q >= 0) && this.f53674D != null) {
                 ceil = (int) Math.ceil(rectF.width() / 2.0f);
                 ceil2 = (int) Math.ceil(rectF.height() / 2.0f);
             } else {
                 ceil = (int) rectF.centerX();
                 ceil2 = (int) rectF.centerY();
             }
-            ImageReceiver imageReceiver = this.f51957w;
-            boolean m17940B = imageReceiver.m17940B();
-            Paint paint5 = this.f51940f;
+            ImageReceiver imageReceiver = this.f53702w;
+            boolean m18874A = imageReceiver.m18874A();
+            Paint paint5 = this.f53685f;
             boolean z4 = true;
-            if (m17940B) {
-                float f4 = imageReceiver.f49931i1;
+            if (m18874A) {
+                float f4 = imageReceiver.f51801l1;
                 f = 1.0f;
-                paint5.setAlpha((int) (this.f51930E * 100.0f * f4 * m19194b));
+                paint5.setAlpha((int) (this.f53675E * 100.0f * f4 * m20158a));
                 if (f4 >= 1.0f) {
                     argb = -1;
-                    f2 = m19194b;
+                    f2 = m20158a;
                     paint = paint3;
                     z = false;
                 } else {
                     int red = Color.red(i);
                     int green = Color.green(i);
-                    f2 = m19194b;
+                    f2 = m20158a;
                     int blue = Color.blue(i);
                     paint = paint3;
                     argb = Color.argb(Color.alpha(i) + ((int) ((255 - r9) * f4)), red + ((int) ((255 - red) * f4)), green + ((int) ((255 - green) * f4)), blue + ((int) ((255 - blue) * f4)));
                     z = true;
                 }
-                xh6Var.m30664c(argb);
-                int i17 = this.f51958x;
+                hk6Var.m10790c(argb);
+                int i17 = this.f53703x;
                 float f5 = ceil - i17;
                 float f6 = ceil2 - i17;
                 float f7 = i17 << 1;
-                imageReceiver.m17981i0(f5, f6, f7, f7);
+                imageReceiver.m18912g0(f5, f6, f7, f7);
                 z4 = z;
             } else {
                 f = 1.0f;
-                f2 = m19194b;
+                f2 = m20158a;
                 paint = paint3;
             }
-            Canvas canvas5 = this.f51929D;
-            if (canvas5 == null || this.f51951q < 0 || this.f51953s == f) {
+            Canvas canvas5 = this.f53674D;
+            if (canvas5 == null || this.f53696q < 0 || this.f53698s == f) {
                 i2 = TLObject.FLAG_31;
             } else {
                 i2 = canvas5.save();
                 float f8 = f;
-                float m29768z = ws6.m29768z(f8, this.f51953s, 0.1f, f8);
-                this.f51929D.scale(m29768z, m29768z, ceil, ceil2);
+                float m14946d = kx8.m14946d(f8, this.f53698s, 0.1f, f8);
+                this.f53674D.scale(m14946d, m14946d, ceil, ceil2);
             }
-            if (z4 && this.f51927B) {
-                if ((this.f51937c || this.f51951q >= 0) && (canvas4 = this.f51929D) != null) {
-                    canvas4.drawCircle(ceil, ceil2, this.f51958x, paint4);
+            if (z4 && this.f53672B) {
+                if ((this.f53682c || this.f53696q >= 0) && (canvas4 = this.f53674D) != null) {
+                    canvas4.drawCircle(ceil, ceil2, this.f53703x, paint4);
                 } else if (i7 != 4 || f2 != 0.0f) {
-                    canvas.drawCircle(ceil, ceil2, this.f51958x, paint4);
+                    canvas.drawCircle(ceil, ceil2, this.f53703x, paint4);
                 }
             }
-            if (imageReceiver.m17940B()) {
-                imageReceiver.setAlpha(this.f51930E * f2 * this.f51933H);
-                if ((this.f51937c || this.f51951q >= 0) && (canvas3 = this.f51929D) != null) {
-                    imageReceiver.m17979h(canvas3, null);
-                    this.f51929D.drawCircle(ceil, ceil2, this.f51958x, paint5);
+            if (imageReceiver.m18874A()) {
+                imageReceiver.setAlpha(f2 * this.f53675E * this.f53678H);
+                if ((this.f53682c || this.f53696q >= 0) && (canvas3 = this.f53674D) != null) {
+                    imageReceiver.m18911g(canvas3);
+                    this.f53674D.drawCircle(ceil, ceil2, this.f53703x, paint5);
                 } else {
-                    imageReceiver.m17979h(canvas, null);
-                    canvas.drawCircle(ceil, ceil2, this.f51958x, paint5);
+                    imageReceiver.m18911g(canvas);
+                    canvas.drawCircle(ceil, ceil2, this.f53703x, paint5);
                 }
             }
-            int i18 = this.f51958x;
-            int i19 = this.f51932G;
+            int i18 = this.f53703x;
+            int i19 = this.f53677G;
             if (i19 > 0 && i18 > i19) {
                 i18 = i19;
             }
-            if (this.f51934I != 1.0f) {
+            if (this.f53679I != 1.0f) {
                 canvas.save();
-                float f9 = this.f51934I;
+                float f9 = this.f53679I;
                 canvas.scale(f9, f9, ceil, ceil2);
             }
-            xh6Var.setBounds(ceil - i18, ceil2 - i18, ceil + i18, ceil2 + i18);
-            xh6Var.f83815E = imageReceiver.m17940B();
-            if (this.f51937c || this.f51951q >= 0) {
-                Canvas canvas6 = this.f51929D;
+            hk6Var.setBounds(ceil - i18, ceil2 - i18, ceil + i18, ceil2 + i18);
+            hk6Var.f27346E = imageReceiver.m18874A();
+            if (this.f53682c || this.f53696q >= 0) {
+                Canvas canvas6 = this.f53674D;
                 if (canvas6 != null) {
-                    xh6Var.draw(canvas6);
+                    hk6Var.draw(canvas6);
                 } else {
-                    xh6Var.draw(canvas);
+                    hk6Var.draw(canvas);
                 }
             } else {
-                xh6Var.f83830o = this.f51930E;
-                xh6Var.draw(canvas);
+                hk6Var.f27361o = this.f53675E;
+                hk6Var.draw(canvas);
             }
-            if (i2 != Integer.MIN_VALUE && (canvas2 = this.f51929D) != null) {
+            if (i2 != Integer.MIN_VALUE && (canvas2 = this.f53674D) != null) {
                 canvas2.restoreToCount(i2);
             }
-            if (this.f51937c || this.f51951q >= 0) {
-                if (Math.abs(rectF.width() - AbstractC1097nl.m16645M(44.0f)) < AbstractC1097nl.f46117p) {
-                    centerX = rectF.centerX() + AbstractC1097nl.m16645M(16.0f);
+            if (this.f53682c || this.f53696q >= 0) {
+                if (Math.abs(rectF.width() - AbstractC0361gm.m8796M(44.0f)) < AbstractC0361gm.f23078p) {
+                    centerX = rectF.centerX() + AbstractC0361gm.m8796M(16.0f);
                     i4 = 20;
-                    centerY = rectF.centerY() + AbstractC1097nl.m16645M(16.0f);
+                    centerY = rectF.centerY() + AbstractC0361gm.m8796M(16.0f);
                     i3 = 0;
                 } else {
-                    centerX = rectF.centerX() + AbstractC1097nl.m16645M(18.0f);
+                    centerX = rectF.centerX() + AbstractC0361gm.m8796M(18.0f);
                     i3 = 2;
                     i4 = 22;
-                    centerY = rectF.centerY() + AbstractC1097nl.m16645M(18.0f);
+                    centerY = rectF.centerY() + AbstractC0361gm.m8796M(18.0f);
                 }
                 int i20 = i4 / 2;
-                if (this.f51937c) {
-                    f3 = xh6Var2.f83832q != 4 ? 1.0f : 1.0f - xh6Var2.m30663b();
-                    if (f3 == 0.0f) {
-                        this.f51937c = false;
+                if (this.f53682c) {
+                    float m10789b = hk6Var2.f27363q != 4 ? 1.0f : 1.0f - hk6Var2.m10789b();
+                    if (m10789b == 0.0f) {
+                        this.f53682c = false;
                     }
+                    f3 = m10789b;
                 } else {
                     f3 = 1.0f;
                 }
-                Canvas canvas7 = this.f51929D;
+                Canvas canvas7 = this.f53674D;
                 if (canvas7 != null) {
                     float f10 = i4 + 18 + i3;
-                    canvas7.drawCircle(AbstractC1097nl.m16645M(f10), AbstractC1097nl.m16645M(f10), AbstractC1097nl.m16645M(i20 + 1) * f3 * this.f51945k, gkb.f23950m0);
+                    canvas7.drawCircle(AbstractC0361gm.m8796M(f10), AbstractC0361gm.m8796M(f10), AbstractC0361gm.m8796M(i20 + 1) * f3 * this.f53690k, w7e.f81770k0);
                 } else {
-                    int i21 = this.f51938d;
-                    Paint paint6 = this.f51939e;
+                    int i21 = this.f53683d;
+                    Paint paint6 = this.f53684e;
                     paint6.setColor(i21);
-                    canvas.drawCircle(centerX, centerY, AbstractC1097nl.m16645M(12.0f), paint6);
+                    canvas.drawCircle(centerX, centerY, AbstractC0361gm.m8796M(12.0f), paint6);
                 }
-                if (this.f51929D != null) {
-                    canvas.drawBitmap(this.f51928C, (int) rectF.left, (int) rectF.top, (Paint) null);
+                if (this.f53674D != null) {
+                    canvas.drawBitmap(this.f53673C, (int) rectF.left, (int) rectF.top, (Paint) null);
                 }
-                if (this.f51945k < 1.0f) {
+                if (this.f53690k < 1.0f) {
                     i5 = canvas.save();
-                    float f11 = this.f51945k;
+                    float f11 = this.f53690k;
                     canvas.scale(f11, f11, centerX, centerY);
                 } else {
                     i5 = TLObject.FLAG_31;
                 }
                 float f12 = i20;
-                canvas.drawCircle(centerX, centerY, xf4.m30595z(1.0f, this.f51953s, AbstractC1097nl.m16645M(1.0f), AbstractC1097nl.m16645M(f12) * f3), paint);
-                if (this.f51937c) {
-                    xh6Var2.setBounds((int) (centerX - (AbstractC1097nl.m16645M(f12) * f3)), (int) (centerY - (AbstractC1097nl.m16645M(f12) * f3)), (int) ((AbstractC1097nl.m16645M(f12) * f3) + centerX), (int) ((AbstractC1097nl.m16645M(f12) * f3) + centerY));
-                    xh6Var2.draw(canvas);
+                canvas.drawCircle(centerX, centerY, hb4.m10316A(1.0f, this.f53698s, AbstractC0361gm.m8796M(1.0f), AbstractC0361gm.m8796M(f12) * f3), paint);
+                if (this.f53682c) {
+                    hk6Var2.setBounds((int) (centerX - (AbstractC0361gm.m8796M(f12) * f3)), (int) (centerY - (AbstractC0361gm.m8796M(f12) * f3)), (int) ((AbstractC0361gm.m8796M(f12) * f3) + centerX), (int) ((AbstractC0361gm.m8796M(f12) * f3) + centerY));
+                    hk6Var2.draw(canvas);
                 }
                 if (i5 != Integer.MIN_VALUE) {
                     canvas.restoreToCount(i5);
                 }
             }
-            if (this.f51934I != 1.0f) {
+            if (this.f53679I != 1.0f) {
                 canvas.restore();
             }
         }
     }
 
     /* renamed from: e */
-    public final void m19197e() {
-        this.f51957w.m17947I();
+    public final void m20162e() {
+        this.f53702w.m18883J();
     }
 
     /* renamed from: f */
-    public final void m19198f() {
-        this.f51957w.m17949K();
+    public final void m20163f(int i, int i2, int i3, int i4) {
+        this.f53695p = i;
+        this.f53699t = i2;
+        this.f53700u = i3;
+        this.f53701v = i4;
     }
 
     /* renamed from: g */
-    public final void m19199g(int i, int i2, int i3, int i4) {
-        this.f51950p = i;
-        this.f51954t = i2;
-        this.f51955u = i3;
-        this.f51956v = i4;
-    }
-
-    /* renamed from: h */
-    public final void m19200h(String str) {
+    public final void m20164g(String str) {
         String str2;
         if (str != null) {
             Locale locale = Locale.US;
-            str2 = xf4.m30582m(this.f51958x << 1, this.f51958x << 1, "_");
+            str2 = hb4.m10332o(this.f53703x << 1, this.f53703x << 1, "_");
         } else {
             str2 = null;
         }
-        this.f51957w.m17974e0(str, str2, null, null, -1L);
+        this.f53702w.m18905c0(str, str2, null, null, -1L);
+    }
+
+    /* renamed from: h */
+    public final void m20165h(TLRPC.PhotoSize photoSize, TLRPC.Document document, h27 h27Var) {
+        Locale locale = Locale.US;
+        fm5 m7234c = fm5.m7234c(photoSize, document);
+        int i = this.f53703x;
+        this.f53702w.m18903b0(m7234c, hb4.m10332o(i << 1, i << 1, "_"), null, null, h27Var, 1);
     }
 
     /* renamed from: i */
-    public final void m19201i(TLRPC.PhotoSize photoSize, TLRPC.Document document, w07 w07Var) {
+    public final void m20166i(TLRPC.PhotoSize photoSize, TLRPC.PhotoSize photoSize2, TLRPC.Document document, Object obj) {
         Locale locale = Locale.US;
-        vj5 m27608c = vj5.m27608c(photoSize, document);
-        int i = this.f51958x;
-        this.f51957w.m17972d0(m27608c, xf4.m30582m(i << 1, i << 1, "_"), null, null, w07Var, 1);
+        String m10332o = hb4.m10332o(this.f53703x << 1, this.f53703x << 1, "_");
+        this.f53702w.m18897X(photoSize == null ? null : fm5.m7234c(photoSize, document), m10332o, photoSize2 != null ? fm5.m7234c(photoSize2, document) : null, m10332o, null, 0L, null, obj, 1);
     }
 
     /* renamed from: j */
-    public final void m19202j(TLRPC.PhotoSize photoSize, TLRPC.PhotoSize photoSize2, TLRPC.Document document, Object obj) {
-        Locale locale = Locale.US;
-        String m30582m = xf4.m30582m(this.f51958x << 1, this.f51958x << 1, "_");
-        this.f51957w.m17964Z(photoSize == null ? null : vj5.m27608c(photoSize, document), m30582m, photoSize2 != null ? vj5.m27608c(photoSize2, document) : null, m30582m, null, 0L, null, obj, 1);
+    public final void m20167j(int i, boolean z, boolean z2) {
+        if (i == 2 || i == 3 || i == 4) {
+            hk6 hk6Var = this.f53689j;
+            if (z && i == hk6Var.f27363q) {
+                return;
+            }
+            hk6Var.m10791d(i, z2);
+            boolean z3 = i != 4 || hk6Var.m10789b() < 1.0f;
+            this.f53682c = z3;
+            if (z3) {
+                m20159b();
+            }
+            if (z2) {
+                m20160c();
+            } else {
+                this.f53681b.invalidate();
+            }
+        }
     }
 
     /* renamed from: k */
-    public final void m19203k(int i, boolean z, boolean z2) {
-        if (i == 2 || i == 3 || i == 4) {
-            xh6 xh6Var = this.f51944j;
-            if (z && i == xh6Var.f83832q) {
-                return;
-            }
-            xh6Var.m30665d(i, z2);
-            boolean z3 = i != 4 || xh6Var.m30663b() < 1.0f;
-            this.f51937c = z3;
-            if (z3) {
-                m19195c();
-            }
-            if (z2) {
-                m19196d();
-            } else {
-                this.f51936b.invalidate();
-            }
-        }
+    public final void m20168k(int i) {
+        this.f53684e.setColor(i);
     }
 
     /* renamed from: l */
-    public final void m19204l(int i) {
-        this.f51939e.setColor(i);
+    public final void m20169l(View view) {
+        this.f53681b = view;
+        this.f53702w.m18926n0(view);
+        Objects.requireNonNull(view);
+        this.f53688i.f27342A = new hk0(view);
+        this.f53689j.f27342A = new hk0(view);
     }
 
     /* renamed from: m */
-    public final void m19205m(View view) {
-        this.f51936b = view;
-        this.f51957w.m17995p0(view);
-        Objects.requireNonNull(view);
-        this.f51943i.f83811A = new ij0(view);
-        this.f51944j.f83811A = new ij0(view);
+    public final void m20170m(boolean z, boolean z2) {
+        if (z2) {
+            this.f53705z = z;
+        } else {
+            this.f53704y = z;
+        }
+        m20160c();
     }
 
     /* renamed from: n */
-    public final void m19206n(boolean z, boolean z2) {
-        if (z2) {
-            this.f51960z = z;
+    public final void m20171n(boolean z, float f) {
+        if (this.f53682c) {
+            this.f53689j.m10792e(z, f);
         } else {
-            this.f51959y = z;
+            this.f53688i.m10792e(z, f);
         }
-        m19196d();
     }
 
     /* renamed from: o */
-    public final void m19207o(boolean z, float f) {
-        if (this.f51937c) {
-            this.f51944j.m30666e(z, f);
-        } else {
-            this.f51943i.m30666e(z, f);
-        }
-    }
-
-    /* renamed from: p */
-    public final void m19208p(int i, int i2, int i3, int i4) {
-        this.f51935a.set(i, i2, i3, i4);
+    public final void m20172o(int i, int i2, int i3, int i4) {
+        this.f53680a.set(i, i2, i3, i4);
     }
 
     public void setAsMini() {
-        xh6 xh6Var = this.f51943i;
-        xh6Var.f83825j = true;
-        xh6Var.f83817b.setStrokeWidth(AbstractC1097nl.m16645M(2.0f));
+        hk6 hk6Var = this.f53688i;
+        hk6Var.f27356j = true;
+        hk6Var.f27348b.setStrokeWidth(AbstractC0361gm.m8796M(2.0f));
     }
 
     public void setBackgroundGradientDrawable(LinearGradient linearGradient) {
-        xh6 xh6Var = this.f51943i;
-        xh6Var.f83813C = linearGradient;
-        xh6Var.f83814D = new Matrix();
-        xh6 xh6Var2 = this.f51944j;
-        xh6Var2.f83813C = linearGradient;
-        xh6Var2.f83814D = new Matrix();
+        hk6 hk6Var = this.f53688i;
+        hk6Var.f27344C = linearGradient;
+        hk6Var.f27345D = new Matrix();
+        hk6 hk6Var2 = this.f53689j;
+        hk6Var2.f27344C = linearGradient;
+        hk6Var2.f27345D = new Matrix();
     }
 
     public void setCircleRadius(int i) {
-        this.f51958x = i;
-        this.f51957w.m17997q0(i);
+        this.f53703x = i;
+        this.f53702w.m18928o0(i);
     }
 
     public void setColors(int i, int i2, int i3, int i4) {
-        this.f51946l = i;
-        this.f51947m = i2;
-        this.f51948n = i3;
-        this.f51949o = i4;
-        this.f51950p = -1;
-        this.f51954t = -1;
-        this.f51955u = -1;
-        this.f51956v = -1;
+        this.f53691l = i;
+        this.f53692m = i2;
+        this.f53693n = i3;
+        this.f53694o = i4;
+        this.f53695p = -1;
+        this.f53699t = -1;
+        this.f53700u = -1;
+        this.f53701v = -1;
     }
 
     public void setIcon(int i, boolean z, boolean z2) {
-        xh6 xh6Var = this.f51943i;
-        if (z && i == xh6Var.f83832q) {
+        hk6 hk6Var = this.f53688i;
+        if (z && i == hk6Var.f27363q) {
             return;
         }
-        xh6Var.m30665d(i, z2);
-        View view = this.f51936b;
+        hk6Var.m10791d(i, z2);
+        View view = this.f53681b;
         if (view != null) {
             if (z2) {
-                m19196d();
+                m20160c();
             } else {
                 view.invalidate();
             }

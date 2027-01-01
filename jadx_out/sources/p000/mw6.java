@@ -1,42 +1,45 @@
 package p000;
 
-import org.webrtc.AudioTrack;
-import org.webrtc.MediaStream;
-import org.webrtc.NativeLifecycleLock;
+import android.text.TextUtils;
+import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class mw6 implements NativeLifecycleLock.NativePointerCallable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public class mw6 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f43634a;
+    public final String f45171a;
 
     /* renamed from: b */
-    public final /* synthetic */ MediaStream f43635b;
+    public final int f45172b;
 
     /* renamed from: c */
-    public final /* synthetic */ AudioTrack f43636c;
+    public final int f45173c;
 
-    public /* synthetic */ mw6(MediaStream mediaStream, AudioTrack audioTrack, byte b) {
-        this.f43634a = b;
-        this.f43635b = mediaStream;
-        this.f43636c = audioTrack;
+    public mw6(String str, int i, int i2) {
+        this.f45171a = str;
+        this.f45172b = i;
+        this.f45173c = i2;
     }
 
-    @Override // org.webrtc.NativeLifecycleLock.NativePointerCallable
-    public final Object call(long j) {
-        Boolean lambda$addTrack$1;
-        Boolean lambda$removeTrack$7;
-        byte b = this.f43634a;
-        AudioTrack audioTrack = this.f43636c;
-        MediaStream mediaStream = this.f43635b;
-        switch (b) {
-            case 0:
-                lambda$addTrack$1 = mediaStream.lambda$addTrack$1(audioTrack, j);
-                return lambda$addTrack$1;
-            default:
-                lambda$removeTrack$7 = mediaStream.lambda$removeTrack$7(audioTrack, j);
-                return lambda$removeTrack$7;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (!(obj instanceof mw6)) {
+            return false;
+        }
+        mw6 mw6Var = (mw6) obj;
+        int i = mw6Var.f45173c;
+        String str = mw6Var.f45171a;
+        int i2 = mw6Var.f45172b;
+        int i3 = this.f45173c;
+        String str2 = this.f45171a;
+        int i4 = this.f45172b;
+        return (i4 < 0 || i2 < 0) ? TextUtils.equals(str2, str) && i3 == i : TextUtils.equals(str2, str) && i4 == i2 && i3 == i;
+    }
+
+    public final int hashCode() {
+        return Objects.hash(this.f45171a, Integer.valueOf(this.f45173c));
     }
 }

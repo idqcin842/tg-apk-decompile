@@ -1,22 +1,45 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class umd implements lo7 {
+public final class umd extends TLMethod {
+    public boolean exclude_pinned;
+    public int flags;
+    public int folder_id;
+    public long hash;
+    public int limit;
+    public int offset_date;
+    public int offset_id;
+    public gub offset_peer;
 
-    /* renamed from: a */
-    public static final umd f73765a = new umd();
-
-    static {
-        eqb.m6874x(eqb.m6865o(r9d.class, eqb.m6869s(eqb.m6865o(r9d.class, new m8d(1)), 2)));
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (xzc) TLObject.TLdeserialize("messages.Dialogs", i != -780898236 ? i != -253500010 ? i != 771611027 ? null : new yzc() : new zzc() : new a0d(), inputSerializedData, i, z);
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.getDialogs";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1594569905);
+        int flag = TLObject.setFlag(this.flags, 1, this.exclude_pinned);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeInt32(this.folder_id);
         }
-        throw null;
+        outputSerializedData.writeInt32(this.offset_date);
+        outputSerializedData.writeInt32(this.offset_id);
+        this.offset_peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.limit);
+        outputSerializedData.writeInt64(this.hash);
     }
 }

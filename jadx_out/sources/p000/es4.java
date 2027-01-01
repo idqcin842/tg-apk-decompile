@@ -1,33 +1,23 @@
 package p000;
 
-import android.app.Activity;
-import android.view.Menu;
-import org.telegram.p006ui.Components.ChatActivityEnterView;
+import androidx.recyclerview.widget.RecyclerView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class es4 extends ChatActivityEnterView {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class es4 {
 
-    /* renamed from: X7 */
-    public final /* synthetic */ is4 f16231X7;
+    /* renamed from: a */
+    public boolean f16179a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public es4(is4 is4Var, Activity activity, ds4 ds4Var) {
-        super(activity, ds4Var, null, false, null);
-        this.f16231X7 = is4Var;
-    }
+    /* renamed from: b */
+    public int f16180b;
 
-    @Override // org.telegram.p006ui.Components.ChatActivityEnterView
-    /* renamed from: E0 */
-    public final void mo6890E0(Menu menu) {
-        vr1.m27798E6(menu, null, false, false, false, false);
-    }
+    /* renamed from: c */
+    public int f16181c;
 
-    @Override // org.telegram.p006ui.Components.ChatActivityEnterView
-    /* renamed from: e1 */
-    public final void mo6891e1(float f) {
-        is4 is4Var = this.f16231X7;
-        is4Var.f31126l1.setInputBubbleHeight(f);
-        is4Var.m12121y0();
-    }
+    /* renamed from: d */
+    public RecyclerView f16182d;
+
+    /* renamed from: e */
+    public int f16183e;
 }

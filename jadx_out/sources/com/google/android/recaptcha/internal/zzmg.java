@@ -2,17 +2,17 @@ package com.google.android.recaptcha.internal;
 
 import java.util.logging.Level;
 import java.util.logging.Logger;
-import p000.AbstractC1442pw;
-import p000.xf4;
+import p000.AbstractC0409hx;
+import p000.fk6;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class zzmg {
     public static String zza(String str, Object... objArr) {
         int length;
         int length2;
         int indexOf;
-        String m22209l;
+        String m11230k;
         int i = 0;
         int i2 = 0;
         while (true) {
@@ -22,17 +22,17 @@ public final class zzmg {
             }
             Object obj = objArr[i2];
             if (obj == null) {
-                m22209l = "null";
+                m11230k = "null";
             } else {
                 try {
-                    m22209l = obj.toString();
+                    m11230k = obj.toString();
                 } catch (Exception e) {
-                    String m30593x = xf4.m30593x(obj.getClass().getName(), "@", Integer.toHexString(System.identityHashCode(obj)));
-                    Logger.getLogger("com.google.common.base.Strings").logp(Level.WARNING, "com.google.common.base.Strings", "lenientToString", "Exception during lenientFormat for ".concat(m30593x), (Throwable) e);
-                    m22209l = AbstractC1442pw.m22209l("<", m30593x, " threw ", e.getClass().getName(), ">");
+                    String m7175o = fk6.m7175o(obj.getClass().getName(), "@", Integer.toHexString(System.identityHashCode(obj)));
+                    Logger.getLogger("com.google.common.base.Strings").logp(Level.WARNING, "com.google.common.base.Strings", "lenientToString", "Exception during lenientFormat for ".concat(m7175o), (Throwable) e);
+                    m11230k = AbstractC0409hx.m11230k("<", m7175o, " threw ", e.getClass().getName(), ">");
                 }
             }
-            objArr[i2] = m22209l;
+            objArr[i2] = m11230k;
             i2++;
         }
         StringBuilder sb = new StringBuilder(str.length() + (length << 4));

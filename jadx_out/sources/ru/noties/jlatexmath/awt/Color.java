@@ -1,8 +1,8 @@
 package ru.noties.jlatexmath.awt;
 
-import p000.zk7;
+import p000.xm7;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class Color {
     public static final Color BLACK;
@@ -41,7 +41,7 @@ public class Color {
     }
 
     public int getAlpha() {
-        return zk7.f90703d4;
+        return xm7.f86684d4;
     }
 
     public int getBlue() {

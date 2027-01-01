@@ -1,12 +1,32 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.util.Set;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class fpe {
+public final class fpe implements epe {
+
     /* renamed from: a */
-    public static long m7760a(long j) {
-        long j2 = (j ^ (j >>> 33)) * (-49064778989728563L);
-        long j3 = (j2 ^ (j2 >>> 33)) * (-4265267296055464877L);
-        return j3 ^ (j3 >>> 33);
+    public final Set f18996a;
+
+    /* renamed from: b */
+    public final f90 f18997b;
+
+    /* renamed from: c */
+    public final hpe f18998c;
+
+    public fpe(Set set, f90 f90Var, hpe hpeVar) {
+        this.f18996a = set;
+        this.f18997b = f90Var;
+        this.f18998c = hpeVar;
+    }
+
+    /* renamed from: a */
+    public final gpe m7351a(String str, d04 d04Var, vme vmeVar) {
+        Set set = this.f18996a;
+        if (set.contains(d04Var)) {
+            return new gpe(this.f18997b, str, d04Var, vmeVar, this.f18998c);
+        }
+        throw new IllegalArgumentException(String.format("%s is not supported byt this factory. Supported encodings are: %s.", d04Var, set));
     }
 }

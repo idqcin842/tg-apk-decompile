@@ -1,109 +1,120 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.ColorFilter;
-import android.graphics.Paint;
-import android.graphics.RectF;
-import android.graphics.drawable.Drawable;
+import android.content.Context;
+import android.os.Bundle;
+import androidx.recyclerview.widget.RecyclerView;
+import java.util.ArrayList;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class we3 extends Drawable {
+public final class we3 extends ah3 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f80350a;
+    /* renamed from: f0 */
+    public final /* synthetic */ og3 f82713f0;
 
-    /* renamed from: b */
-    public Paint f80351b;
+    /* renamed from: g0 */
+    public final /* synthetic */ pg3 f82714g0;
 
-    /* renamed from: c */
-    public RectF f80352c;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public we3(pg3 pg3Var, pg3 pg3Var2, Context context, int i, int i2, boolean z, ArrayList arrayList, int i3, TLRPC.RequestPeerType requestPeerType, og3 og3Var) {
+        super(pg3Var2, context, i, i2, z, arrayList, i3, requestPeerType);
+        this.f82714g0 = pg3Var;
+        this.f82713f0 = og3Var;
+    }
 
-    public we3(byte b) {
-        this.f80350a = b;
-        switch (b) {
-            case 2:
-                this.f80352c = new RectF();
-                this.f80351b = new Paint(1);
-                break;
+    @Override // p000.ah3
+    /* renamed from: K */
+    public final void mo791K() {
+        this.f82714g0.presentFragment(new C0957jt());
+    }
+
+    @Override // p000.ah3
+    /* renamed from: L */
+    public final void mo792L() {
+        pg3 pg3Var = this.f82714g0;
+        DialogC1643ve dialogC1643ve = new DialogC1643ve(3, null, pg3Var.getParentActivity());
+        TLRPC.RequestPeerType requestPeerType = pg3Var.f59044K;
+        if (requestPeerType instanceof TLRPC.TL_requestPeerTypeBroadcast) {
+            Bundle m14951i = kx8.m14951i(0, "step");
+            Boolean bool = pg3Var.f59044K.has_username;
+            if (bool != null) {
+                m14951i.putBoolean("forcePublic", bool.booleanValue());
+            }
+            rf1 rf1Var = new rf1(m14951i);
+            rf1Var.f66210x0 = new C1404p((Object) pg3Var, (Object) rf1Var, (Object) dialogC1643ve, (byte) 8);
+            pg3Var.presentFragment(rf1Var);
+            return;
+        }
+        if (requestPeerType instanceof TLRPC.TL_requestPeerTypeChat) {
+            Bundle bundle = new Bundle();
+            Boolean bool2 = pg3Var.f59044K.bot_participant;
+            bundle.putLongArray("result", (bool2 == null || !bool2.booleanValue()) ? new long[]{pg3Var.getUserConfig().m27344e()} : new long[]{pg3Var.getUserConfig().m27344e(), pg3Var.f59049L});
+            Boolean bool3 = pg3Var.f59044K.forum;
+            bundle.putInt("chatType", (bool3 == null || !bool3.booleanValue()) ? 4 : 5);
+            bundle.putBoolean("canToggleTopics", false);
+            wb5 wb5Var = new wb5(bundle);
+            wb5Var.f82364a0 = new of3(pg3Var, dialogC1643ve);
+            pg3Var.presentFragment(wb5Var);
         }
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void draw(Canvas canvas) {
-        switch (this.f80350a) {
-            case 0:
-                RectF rectF = this.f80352c;
-                rectF.set(getBounds());
-                rectF.inset(0.0f, (rectF.height() - AbstractC1097nl.m16645M(28.0f)) / 2.0f);
-                canvas.drawRoundRect(rectF, AbstractC1097nl.m16645M(14.0f), AbstractC1097nl.m16645M(14.0f), this.f80351b);
-                break;
-            case 1:
-                RectF rectF2 = this.f80352c;
-                rectF2.set(0.0f, 0.0f, AbstractC1097nl.m16645M(30.0f), AbstractC1097nl.m16645M(30.0f));
-                canvas.drawRoundRect(rectF2, AbstractC1097nl.m16655O(8.0f), AbstractC1097nl.m16655O(8.0f), this.f80351b);
-                break;
-            default:
-                RectF rectF3 = this.f80352c;
-                rectF3.set(getBounds());
-                float height = rectF3.height() * 0.2f;
-                canvas.drawRoundRect(rectF3, height, height, this.f80351b);
-                break;
+    @Override // p000.ah3
+    /* renamed from: M */
+    public final void mo793M(ioc iocVar) {
+        int i;
+        i = ((AbstractC1224e) this.f82714g0).currentAccount;
+        ra7.m25539w1(i).m25632N3(null, iocVar, null, 0, null, false, false);
+    }
+
+    @Override // p000.ah3
+    /* renamed from: O */
+    public final boolean mo795O() {
+        return this.f82714g0.f59105W0 == 0;
+    }
+
+    @Override // p000.ah3, p000.s59
+    /* renamed from: f */
+    public final void mo801f() {
+        mo91b();
+        int i = og3.f50756P;
+        try {
+            super.mo801f();
+        } catch (Exception e) {
+            u94.m28732g(e);
+        }
+        pg3 pg3Var = this.f82714g0;
+        if (pg3Var.f59105W0 == 15) {
+            pg3Var.f59197n0.setVisibility(this.f1584Y ? 8 : 0);
         }
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final int getOpacity() {
-        switch (this.f80350a) {
-            case 0:
-                return -2;
-            case 1:
-            default:
-                return -3;
+    @Override // p000.ah3, p000.ic3
+    /* renamed from: o */
+    public final void mo804o(mc3 mc3Var) {
+        int i;
+        if (mc3Var.getMessage() != null) {
+            pg3 pg3Var = this.f82714g0;
+            lie lieVar = pg3Var.getMessagesController().f65549m4;
+            long j = -mc3Var.getDialogId();
+            i = ((AbstractC1224e) pg3Var).currentAccount;
+            TLRPC.TL_forumTopic m15552g = lieVar.m15552g(j, h27.m9723j2(i, mc3Var.getMessage().f25345k, true, false));
+            if (m15552g != null) {
+                if (pg3Var.f59214q2) {
+                    pg3Var.m22971r3(mc3Var.getDialogId(), m15552g.f52129id, false, null);
+                } else {
+                    ul4.m29199m(pg3Var, -mc3Var.getDialogId(), m15552g, 0);
+                }
+            }
         }
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void setAlpha(int i) {
-        switch (this.f80350a) {
-            case 0:
-                this.f80351b.setAlpha(i);
-                break;
-            case 1:
-                this.f80351b.setAlpha(i);
-                break;
-            default:
-                this.f80351b.setAlpha(i);
-                break;
-        }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setColorFilter(ColorFilter colorFilter) {
-        switch (this.f80350a) {
-            case 0:
-            case 1:
-                break;
-            default:
-                this.f80351b.setColorFilter(colorFilter);
-                break;
-        }
-    }
-
-    /* renamed from: a */
-    private final void m29488a(ColorFilter colorFilter) {
-    }
-
-    /* renamed from: b */
-    private final void m29489b(ColorFilter colorFilter) {
-    }
-
-    public we3(int i) {
-        this.f80350a = (byte) 1;
-        Paint paint = new Paint();
-        this.f80351b = paint;
-        this.f80352c = new RectF();
-        paint.setAlpha(45);
-        paint.setColor(i);
+    @Override // p000.ah3, p000.ic3
+    /* renamed from: v */
+    public final void mo807v(mc3 mc3Var) {
+        og3 og3Var = this.f82713f0;
+        og3Var.f50765a.getClass();
+        this.f82714g0.m22875M4(mc3Var, RecyclerView.m1267U(mc3Var), 0.0f, og3Var.f50768d);
     }
 }

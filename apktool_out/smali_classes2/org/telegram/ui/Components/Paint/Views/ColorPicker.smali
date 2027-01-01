@@ -1,6 +1,6 @@
 .class public Lorg/telegram/ui/Components/Paint/Views/ColorPicker;
 .super Landroid/widget/FrameLayout;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -78,7 +78,6 @@
     .line 24
     .line 25
     .line 26
-    .line 27
     :array_1
     .array-data 4
         0x0
@@ -419,11 +418,11 @@
     return-object p0
 .end method
 
-.method public getSwatch()Lrcb;
+.method public getSwatch()Ledb;
     .locals 3
 
     .line 1
-    new-instance v0, Lrcb;
+    new-instance v0, Ledb;
 
     .line 2
     .line 3
@@ -447,7 +446,7 @@
 
     .line 12
     .line 13
-    invoke-direct {v0, v2, p0, v1}, Lrcb;-><init>(FFI)V
+    invoke-direct {v0, v2, p0, v1}, Ledb;-><init>(FFI)V
 
     .line 14
     .line 15
@@ -463,7 +462,7 @@
 
     .line 2
     .line 3
-    invoke-static {p0}, Lnl;->M(F)I
+    invoke-static {p0}, Lgm;->M(F)I
 
     .line 4
     .line 5
@@ -474,7 +473,7 @@
     int-to-float v0, v0
 
     .line 8
-    invoke-static {p0}, Lnl;->M(F)I
+    invoke-static {p0}, Lgm;->M(F)I
 
     .line 9
     .line 10
@@ -511,7 +510,7 @@
 
     .line 5
     .line 6
-    invoke-static {p0}, Lnl;->M(F)I
+    invoke-static {p0}, Lgm;->M(F)I
 
     .line 7
     .line 8
@@ -522,7 +521,7 @@
     int-to-float v1, p1
 
     .line 11
-    invoke-static {p0}, Lnl;->M(F)I
+    invoke-static {p0}, Lgm;->M(F)I
 
     .line 12
     .line 13
@@ -602,7 +601,7 @@
     throw p0
 .end method
 
-.method public setDelegate(Lqj2;)V
+.method public setDelegate(Luj2;)V
     .locals 0
 
     .line 1
@@ -638,11 +637,11 @@
     throw p0
 .end method
 
-.method public setSwatch(Lrcb;)V
+.method public setSwatch(Ledb;)V
     .locals 1
 
     .line 1
-    iget v0, p1, Lrcb;->b:F
+    iget v0, p1, Ledb;->b:F
 
     .line 2
     .line 3
@@ -651,7 +650,7 @@
     .line 4
     .line 5
     .line 6
-    iget p1, p1, Lrcb;->c:F
+    iget p1, p1, Ledb;->c:F
 
     .line 7
     .line 8

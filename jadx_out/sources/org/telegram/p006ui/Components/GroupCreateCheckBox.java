@@ -4,19 +4,19 @@ import android.graphics.Canvas;
 import android.graphics.Typeface;
 import android.view.View;
 import java.util.HashSet;
-import p000.AbstractC1097nl;
-import p000.gkb;
-import p000.zjb;
+import p000.AbstractC0361gm;
+import p000.p7e;
+import p000.w7e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public class GroupCreateCheckBox extends View implements zjb {
+public class GroupCreateCheckBox extends View implements p7e {
 
     /* renamed from: a */
-    public float f51844a;
+    public float f53589a;
 
     public float getProgress() {
-        return this.f51844a;
+        return this.f53589a;
     }
 
     @Override // android.view.View
@@ -33,30 +33,30 @@ public class GroupCreateCheckBox extends View implements zjb {
 
     @Override // android.view.View
     public final void onDraw(Canvas canvas) {
-        if (getVisibility() != 0 || this.f51844a == 0.0f) {
+        if (getVisibility() != 0 || this.f53589a == 0.0f) {
             return;
         }
         getMeasuredWidth();
         getMeasuredHeight();
-        Typeface typeface = AbstractC1097nl.f46087a;
+        Typeface typeface = AbstractC0361gm.f23048a;
         throw null;
     }
 
     public void setProgress(float f) {
-        if (this.f51844a == f) {
+        if (this.f53589a == f) {
             return;
         }
-        this.f51844a = f;
+        this.f53589a = f;
         invalidate();
     }
 
-    @Override // p000.zjb
+    @Override // p000.p7e
     public final void updateColors() {
-        gkb.m9650v0(0);
+        w7e.m30892t0(0);
         throw null;
     }
 
-    @Override // p000.zjb
+    @Override // p000.p7e
     public final void addColorKeys(HashSet hashSet) {
     }
 

@@ -1,25 +1,25 @@
 .class public final Lf3;
 .super Li3;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/util/NavigableSet;
 
 
 # instance fields
-.field public final synthetic e:Lye7;
+.field public final synthetic e:Lqg7;
 
 
 # direct methods
-.method public constructor <init>(Lye7;Ljava/util/NavigableMap;)V
+.method public constructor <init>(Lqg7;Ljava/util/NavigableMap;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lf3;->e:Lye7;
+    iput-object p1, p0, Lf3;->e:Lqg7;
 
     .line 2
     .line 3
-    invoke-direct {p0, p1, p2}, Li3;-><init>(Lye7;Ljava/util/SortedMap;)V
+    invoke-direct {p0, p1, p2}, Li3;-><init>(Lqg7;Ljava/util/SortedMap;)V
 
     .line 4
     .line 5
@@ -29,11 +29,26 @@
 
 
 # virtual methods
+.method public final bridge synthetic c()Ljava/util/SortedMap;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Lf3;->g()Ljava/util/NavigableMap;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
 .method public final ceiling(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Lf3;->i()Ljava/util/NavigableMap;
+    invoke-virtual {p0}, Lf3;->g()Ljava/util/NavigableMap;
 
     .line 2
     .line 3
@@ -87,7 +102,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lf3;->i()Ljava/util/NavigableMap;
+    invoke-virtual {p0}, Lf3;->g()Ljava/util/NavigableMap;
 
     .line 4
     .line 5
@@ -103,11 +118,11 @@
     move-result-object v1
 
     .line 11
-    iget-object p0, p0, Lf3;->e:Lye7;
+    iget-object p0, p0, Lf3;->e:Lqg7;
 
     .line 12
     .line 13
-    invoke-direct {v0, p0, v1}, Lf3;-><init>(Lye7;Ljava/util/NavigableMap;)V
+    invoke-direct {v0, p0, v1}, Lf3;-><init>(Lqg7;Ljava/util/NavigableMap;)V
 
     .line 14
     .line 15
@@ -119,7 +134,7 @@
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Lf3;->i()Ljava/util/NavigableMap;
+    invoke-virtual {p0}, Lf3;->g()Ljava/util/NavigableMap;
 
     .line 2
     .line 3
@@ -138,18 +153,22 @@
     return-object p0
 .end method
 
-.method public final bridge synthetic h()Ljava/util/SortedMap;
+.method public final g()Ljava/util/NavigableMap;
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Lf3;->i()Ljava/util/NavigableMap;
+    iget-object p0, p0, Ld3;->b:Ljava/util/Map;
 
     .line 2
     .line 3
-    .line 4
-    move-result-object p0
+    check-cast p0, Ljava/util/SortedMap;
 
+    .line 4
     .line 5
+    check-cast p0, Ljava/util/NavigableMap;
+
+    .line 6
+    .line 7
     return-object p0
 .end method
 
@@ -161,7 +180,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lf3;->i()Ljava/util/NavigableMap;
+    invoke-virtual {p0}, Lf3;->g()Ljava/util/NavigableMap;
 
     .line 4
     .line 5
@@ -177,11 +196,11 @@
     move-result-object p1
 
     .line 11
-    iget-object p0, p0, Lf3;->e:Lye7;
+    iget-object p0, p0, Lf3;->e:Lqg7;
 
     .line 12
     .line 13
-    invoke-direct {v0, p0, p1}, Lf3;-><init>(Lye7;Ljava/util/NavigableMap;)V
+    invoke-direct {v0, p0, p1}, Lf3;-><init>(Lqg7;Ljava/util/NavigableMap;)V
 
     .line 14
     .line 15
@@ -206,7 +225,7 @@
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Lf3;->i()Ljava/util/NavigableMap;
+    invoke-virtual {p0}, Lf3;->g()Ljava/util/NavigableMap;
 
     .line 2
     .line 3
@@ -225,30 +244,11 @@
     return-object p0
 .end method
 
-.method public final i()Ljava/util/NavigableMap;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ld3;->b:Ljava/util/Map;
-
-    .line 2
-    .line 3
-    check-cast p0, Ljava/util/SortedMap;
-
-    .line 4
-    .line 5
-    check-cast p0, Ljava/util/NavigableMap;
-
-    .line 6
-    .line 7
-    return-object p0
-.end method
-
 .method public final lower(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Lf3;->i()Ljava/util/NavigableMap;
+    invoke-virtual {p0}, Lf3;->g()Ljava/util/NavigableMap;
 
     .line 2
     .line 3
@@ -373,7 +373,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lf3;->i()Ljava/util/NavigableMap;
+    invoke-virtual {p0}, Lf3;->g()Ljava/util/NavigableMap;
 
     .line 4
     .line 5
@@ -389,11 +389,11 @@
     move-result-object p1
 
     .line 11
-    iget-object p0, p0, Lf3;->e:Lye7;
+    iget-object p0, p0, Lf3;->e:Lqg7;
 
     .line 12
     .line 13
-    invoke-direct {v0, p0, p1}, Lf3;-><init>(Lye7;Ljava/util/NavigableMap;)V
+    invoke-direct {v0, p0, p1}, Lf3;-><init>(Lqg7;Ljava/util/NavigableMap;)V
 
     .line 14
     .line 15
@@ -424,7 +424,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lf3;->i()Ljava/util/NavigableMap;
+    invoke-virtual {p0}, Lf3;->g()Ljava/util/NavigableMap;
 
     .line 4
     .line 5
@@ -440,11 +440,11 @@
     move-result-object p1
 
     .line 11
-    iget-object p0, p0, Lf3;->e:Lye7;
+    iget-object p0, p0, Lf3;->e:Lqg7;
 
     .line 12
     .line 13
-    invoke-direct {v0, p0, p1}, Lf3;-><init>(Lye7;Ljava/util/NavigableMap;)V
+    invoke-direct {v0, p0, p1}, Lf3;-><init>(Lqg7;Ljava/util/NavigableMap;)V
 
     .line 14
     .line 15

@@ -1,62 +1,65 @@
 package p000;
 
+import android.graphics.Paint;
+import android.graphics.RectF;
+import android.text.TextPaint;
 import java.util.ArrayList;
-import java.util.Map;
+import java.util.HashMap;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ve5 extends xe5 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ve5 {
 
-    /* renamed from: e */
-    public final ve5 f75841e;
-
-    /* renamed from: f */
-    public ArrayList f75842f;
-
-    public ve5(String str, int i, Map map, ve5 ve5Var) {
-        super(i, str, map);
-        this.f75841e = ve5Var;
-    }
-
-    @Override // p000.xe5
     /* renamed from: a */
-    public final Map mo27479a() {
-        return this.f83609c;
-    }
+    public final TextPaint f78691a;
 
     /* renamed from: b */
-    public final void m27480b(int i) {
-        if (this.f83610d > -1) {
-            return;
-        }
-        this.f83610d = i;
-        ArrayList arrayList = this.f75842f;
-        if (arrayList != null) {
-            int size = arrayList.size();
-            int i2 = 0;
-            while (i2 < size) {
-                Object obj = arrayList.get(i2);
-                i2++;
-                ((ve5) obj).m27480b(i);
-            }
-        }
-    }
+    public final float f78692b;
 
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("BlockImpl{name='");
-        sb.append(this.f83607a);
-        sb.append("', start=");
-        sb.append(this.f83608b);
-        sb.append(", end=");
-        sb.append(this.f83610d);
-        sb.append(", attributes=");
-        sb.append(this.f83609c);
-        sb.append(", parent=");
-        ve5 ve5Var = this.f75841e;
-        sb.append(ve5Var != null ? ve5Var.f83607a : null);
-        sb.append(", children=");
-        sb.append(this.f75842f);
-        sb.append('}');
-        return sb.toString();
+    /* renamed from: c */
+    public final HashMap f78693c;
+
+    /* renamed from: d */
+    public final RectF f78694d;
+
+    /* renamed from: e */
+    public final RectF f78695e;
+
+    /* renamed from: f */
+    public final Paint f78696f;
+
+    /* renamed from: g */
+    public final ArrayList f78697g;
+
+    /* renamed from: h */
+    public final float f78698h;
+
+    public ve5() {
+        float f;
+        TextPaint textPaint = new TextPaint(1);
+        this.f78691a = textPaint;
+        this.f78692b = 1.0f;
+        this.f78693c = new HashMap();
+        this.f78694d = new RectF();
+        this.f78695e = new RectF();
+        Paint paint = new Paint();
+        this.f78696f = paint;
+        this.f78697g = new ArrayList();
+        this.f78698h = 1000.0f / AbstractC0361gm.f23081r;
+        textPaint.setTypeface(AbstractC0361gm.m8940o());
+        textPaint.setColor(-1);
+        int m8231o = gca.m8231o();
+        if (m8231o == 0) {
+            f = 0.25f;
+            this.f78692b = 0.25f;
+        } else if (m8231o != 1) {
+            f = 0.75f;
+            this.f78692b = 0.75f;
+        } else {
+            f = 0.5f;
+            this.f78692b = 0.5f;
+        }
+        textPaint.setTextSize(AbstractC0361gm.m8796M(f * 24.0f));
+        paint.setColor(-1);
     }
 }

@@ -8,11 +8,11 @@ import java.util.LinkedHashMap;
 import java.util.LinkedHashSet;
 import java.util.Map;
 import java.util.Set;
-import p000.ev7;
-import p000.jy3;
-import p000.tg6;
+import p000.bj6;
+import p000.mx7;
+import p000.nz3;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class zzch {
     public zzch() {
@@ -43,14 +43,14 @@ public final class zzch {
             }
             return linkedHashSet;
         } catch (Exception unused) {
-            return jy3.f35445a;
+            return nz3.f48869a;
         }
     }
 
     private static final Map zzb() {
-        ev7[] ev7VarArr = {new ev7(0, zzvs.NET_CAPABILITY_MMS), new ev7(1, zzvs.NET_CAPABILITY_SUPL), new ev7(2, zzvs.NET_CAPABILITY_DUN), new ev7(3, zzvs.NET_CAPABILITY_FOTA), new ev7(4, zzvs.NET_CAPABILITY_IMS), new ev7(5, zzvs.NET_CAPABILITY_CBS), new ev7(6, zzvs.NET_CAPABILITY_WIFI_P2P), new ev7(7, zzvs.NET_CAPABILITY_IA), new ev7(8, zzvs.NET_CAPABILITY_RCS), new ev7(9, zzvs.NET_CAPABILITY_XCAP), new ev7(10, zzvs.NET_CAPABILITY_EIMS), new ev7(11, zzvs.NET_CAPABILITY_NOT_METERED), new ev7(12, zzvs.NET_CAPABILITY_INTERNET), new ev7(13, zzvs.NET_CAPABILITY_NOT_RESTRICTED), new ev7(14, zzvs.NET_CAPABILITY_TRUSTED), new ev7(15, zzvs.NET_CAPABILITY_NOT_VPN)};
-        LinkedHashMap linkedHashMap = new LinkedHashMap(tg6.m25719a(16));
-        tg6.m25721c(linkedHashMap, ev7VarArr);
+        mx7[] mx7VarArr = {new mx7(0, zzvs.NET_CAPABILITY_MMS), new mx7(1, zzvs.NET_CAPABILITY_SUPL), new mx7(2, zzvs.NET_CAPABILITY_DUN), new mx7(3, zzvs.NET_CAPABILITY_FOTA), new mx7(4, zzvs.NET_CAPABILITY_IMS), new mx7(5, zzvs.NET_CAPABILITY_CBS), new mx7(6, zzvs.NET_CAPABILITY_WIFI_P2P), new mx7(7, zzvs.NET_CAPABILITY_IA), new mx7(8, zzvs.NET_CAPABILITY_RCS), new mx7(9, zzvs.NET_CAPABILITY_XCAP), new mx7(10, zzvs.NET_CAPABILITY_EIMS), new mx7(11, zzvs.NET_CAPABILITY_NOT_METERED), new mx7(12, zzvs.NET_CAPABILITY_INTERNET), new mx7(13, zzvs.NET_CAPABILITY_NOT_RESTRICTED), new mx7(14, zzvs.NET_CAPABILITY_TRUSTED), new mx7(15, zzvs.NET_CAPABILITY_NOT_VPN)};
+        LinkedHashMap linkedHashMap = new LinkedHashMap(bj6.m2425a(16));
+        bj6.m2427c(linkedHashMap, mx7VarArr);
         linkedHashMap.put(17, zzvs.NET_CAPABILITY_CAPTIVE_PORTAL);
         linkedHashMap.put(16, zzvs.NET_CAPABILITY_VALIDATED);
         int i = Build.VERSION.SDK_INT;

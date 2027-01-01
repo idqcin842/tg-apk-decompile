@@ -1,11 +1,27 @@
 package p000;
 
-import java.io.Closeable;
+import java.io.IOException;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public interface mab extends Closeable, mz5, kr7 {
-    @Override // java.io.Closeable, java.lang.AutoCloseable
-    @rp7(dz5.ON_DESTROY)
-    void close();
+public abstract class mab extends Exception {
+
+    /* renamed from: a */
+    public final String f42975a;
+
+    public mab(String str, String str2) {
+        super(str, null);
+        this.f42975a = str2;
+    }
+
+    @Override // java.lang.Throwable
+    public final String toString() {
+        String str = this.f42975a;
+        return AbstractC0409hx.m11231l(new StringBuilder(), super.toString(), str != null ? AbstractC0409hx.m11229j("; request-id: ", str) : "");
+    }
+
+    public mab(String str, String str2, IOException iOException) {
+        super(str, iOException);
+        this.f42975a = str2;
+    }
 }

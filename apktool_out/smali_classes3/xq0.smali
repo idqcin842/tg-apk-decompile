@@ -1,161 +1,352 @@
-.class public final synthetic Lxq0;
+.class public final Lxq0;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lv8c;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final a:I
 
-.field public final synthetic b:Lps0;
+.field public final b:J
 
-.field public final synthetic c:Lms0;
+.field public c:I
+
+.field public d:Z
+
+.field public final e:Ljava/util/ArrayList;
+
+.field public f:J
+
+.field public g:I
+
+.field public h:Z
+
+.field public i:Z
+
+.field public j:Ljava/lang/String;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lps0;Lms0;B)V
-    .locals 0
+.method public constructor <init>(IJ)V
+    .locals 4
 
     .line 1
-    iput-byte p3, p0, Lxq0;->a:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lxq0;->b:Lps0;
-
     .line 4
+    new-instance v0, Ljava/util/ArrayList;
+
     .line 5
-    iput-object p2, p0, Lxq0;->c:Lms0;
-
     .line 6
-    .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
+    .line 7
     .line 8
     .line 9
+    iput-object v0, p0, Lxq0;->e:Ljava/util/ArrayList;
+
     .line 10
+    .line 11
+    const/4 v0, 0x1
+
+    .line 12
+    iput v0, p0, Lxq0;->g:I
+
+    .line 13
+    .line 14
+    const/4 v0, 0x0
+
+    .line 15
+    iput-boolean v0, p0, Lxq0;->h:Z
+
+    .line 16
+    .line 17
+    iput-boolean v0, p0, Lxq0;->i:Z
+
+    .line 18
+    .line 19
+    const/4 v1, 0x0
+
+    .line 20
+    iput-object v1, p0, Lxq0;->j:Ljava/lang/String;
+
+    .line 21
+    .line 22
+    iput p1, p0, Lxq0;->a:I
+
+    .line 23
+    .line 24
+    iput-wide p2, p0, Lxq0;->b:J
+
+    .line 25
+    .line 26
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-wide p1
+
+    .line 30
+    iget-wide v2, p0, Lxq0;->f:J
+
+    .line 31
+    .line 32
+    sub-long/2addr p1, v2
+
+    .line 33
+    const-wide/32 v2, 0xdbba0
+
+    .line 34
+    .line 35
+    .line 36
+    cmp-long p1, p1, v2
+
+    .line 37
+    .line 38
+    if-lez p1, :cond_0
+
+    .line 39
+    .line 40
+    iput v0, p0, Lxq0;->c:I
+
+    .line 41
+    .line 42
+    iput-boolean v0, p0, Lxq0;->d:Z
+
+    .line 43
+    .line 44
+    iput-boolean v0, p0, Lxq0;->i:Z
+
+    .line 45
+    .line 46
+    const-wide/16 p1, 0x0
+
+    .line 47
+    .line 48
+    iput-wide p1, p0, Lxq0;->f:J
+
+    .line 49
+    .line 50
+    iput-object v1, p0, Lxq0;->j:Ljava/lang/String;
+
+    .line 51
+    .line 52
+    iput-boolean v0, p0, Lxq0;->h:Z
+
+    .line 53
+    .line 54
+    invoke-virtual {p0}, Lxq0;->a()V
+
+    .line 55
+    .line 56
+    .line 57
+    :cond_0
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/Object;)V
-    .locals 3
+.method public final a()V
+    .locals 6
 
     .line 1
-    iget-byte v0, p0, Lxq0;->a:B
+    iget-boolean v0, p0, Lxq0;->h:Z
 
     .line 2
     .line 3
-    const-string v1, "location_requested"
+    if-nez v0, :cond_3
 
     .line 4
     .line 5
-    iget-object v2, p0, Lxq0;->c:Lms0;
+    iget-boolean v0, p0, Lxq0;->i:Z
 
     .line 6
     .line 7
-    iget-object p0, p0, Lxq0;->b:Lps0;
+    if-nez v0, :cond_3
 
     .line 8
     .line 9
-    packed-switch v0, :pswitch_data_0
+    iget-boolean v0, p0, Lxq0;->d:Z
 
     .line 10
     .line 11
+    if-nez v0, :cond_3
+
     .line 12
-    check-cast p1, Ljava/lang/Boolean;
-
     .line 13
-    .line 14
-    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
+    .line 14
     .line 15
     .line 16
+    move-result-wide v0
+
     .line 17
-    move-result p1
+    iput-wide v0, p0, Lxq0;->f:J
 
     .line 18
-    if-eqz p1, :cond_0
-
     .line 19
+    const/4 v0, 0x1
+
     .line 20
-    const-string p1, "home_screen_added"
+    iput-boolean v0, p0, Lxq0;->h:Z
 
     .line 21
     .line 22
-    const/4 v0, 0x0
+    new-instance v1, Livd;
 
     .line 23
-    invoke-virtual {p0, v2, p1, v0}, Lps0;->u(Lms0;Ljava/lang/String;Lorg/json/JSONObject;)V
-
     .line 24
+    invoke-direct {v1}, Lorg/telegram/tgnet/TLMethod;-><init>()V
+
     .line 25
     .line 26
-    goto :goto_0
-
     .line 27
-    :cond_0
-    const-string p1, "error"
+    iget v2, p0, Lxq0;->a:I
 
     .line 28
     .line 29
-    const-string v0, "UNSUPPORTED"
+    invoke-static {v2}, Lra7;->w1(I)Lra7;
 
     .line 30
     .line 31
-    invoke-static {v0, p1}, Lps0;->x(Ljava/lang/Object;Ljava/lang/String;)Lorg/json/JSONObject;
-
     .line 32
-    .line 33
-    .line 34
-    move-result-object p1
+    move-result-object v3
 
+    .line 33
+    iget-wide v4, p0, Lxq0;->b:J
+
+    .line 34
     .line 35
-    const-string v0, "home_screen_failed"
+    invoke-virtual {v3, v4, v5}, Lra7;->n1(J)Lgub;
 
     .line 36
     .line 37
-    invoke-virtual {p0, v2, v0, p1}, Lps0;->u(Lms0;Ljava/lang/String;Lorg/json/JSONObject;)V
-
     .line 38
-    .line 39
-    .line 40
-    :goto_0
-    return-void
+    move-result-object v3
 
+    .line 39
+    iput-object v3, v1, Livd;->peer:Lgub;
+
+    .line 40
     .line 41
-    :pswitch_0
-    check-cast p1, Lorg/json/JSONObject;
+    const/16 v3, 0x14
 
     .line 42
     .line 43
-    invoke-virtual {p0, v2, v1, p1}, Lps0;->u(Lms0;Ljava/lang/String;Lorg/json/JSONObject;)V
+    iput v3, v1, Livd;->limit:I
 
     .line 44
     .line 45
-    .line 46
-    return-void
+    iget v3, p0, Lxq0;->g:I
 
+    .line 46
     .line 47
-    :pswitch_1
-    check-cast p1, Lorg/json/JSONObject;
+    const/4 v4, 0x3
 
     .line 48
+    const/4 v5, 0x0
+
     .line 49
-    invoke-virtual {p0, v2, v1, p1}, Lps0;->u(Lms0;Ljava/lang/String;Lorg/json/JSONObject;)V
+    if-ne v3, v4, :cond_0
 
     .line 50
     .line 51
+    move v4, v0
+
     .line 52
-    return-void
+    goto :goto_0
 
     .line 53
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    :cond_0
+    move v4, v5
+
+    .line 54
+    :goto_0
+    iput-boolean v4, v1, Livd;->order_by_date:Z
+
+    .line 55
+    .line 56
+    const/4 v4, 0x2
+
+    .line 57
+    if-eq v3, v4, :cond_1
+
+    .line 58
+    .line 59
+    move v0, v5
+
+    .line 60
+    :cond_1
+    iput-boolean v0, v1, Livd;->order_by_revenue:Z
+
+    .line 61
+    .line 62
+    iget-object v0, p0, Lxq0;->j:Ljava/lang/String;
+
+    .line 63
+    .line 64
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    .line 65
+    .line 66
+    .line 67
+    move-result v0
+
+    .line 68
+    if-nez v0, :cond_2
+
+    .line 69
+    .line 70
+    iget-object v0, p0, Lxq0;->j:Ljava/lang/String;
+
+    .line 71
+    .line 72
+    iput-object v0, v1, Livd;->offset:Ljava/lang/String;
+
+    .line 73
+    .line 74
+    goto :goto_1
+
+    .line 75
+    :cond_2
+    const-string v0, ""
+
+    .line 76
+    .line 77
+    iput-object v0, v1, Livd;->offset:Ljava/lang/String;
+
+    .line 78
+    .line 79
+    :goto_1
+    invoke-static {v2}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
+
+    .line 80
+    .line 81
+    .line 82
+    move-result-object v0
+
+    .line 83
+    new-instance v2, Lbg;
+
+    .line 84
+    .line 85
+    const/16 v3, 0x8
+
+    .line 86
+    .line 87
+    invoke-direct {v2, p0, v3}, Lbg;-><init>(Ljava/lang/Object;B)V
+
+    .line 88
+    .line 89
+    .line 90
+    invoke-virtual {v0, v1, v2}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLMethod;Lorg/telegram/tgnet/RequestDelegate;)I
+
+    .line 91
+    .line 92
+    .line 93
+    :cond_3
+    return-void
 .end method

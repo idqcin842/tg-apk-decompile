@@ -1,91 +1,161 @@
 package p000;
 
 import android.content.Context;
+import android.graphics.Canvas;
+import android.text.StaticLayout;
 import android.view.View;
-import android.widget.LinearLayout;
-import org.telegram.messenger.web.R;
+import android.widget.FrameLayout;
+import org.telegram.p006ui.Components.EditTextBoldCursor;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class wz7 extends LinearLayout {
+public final class wz7 extends FrameLayout {
 
     /* renamed from: a */
-    public boolean f82073a;
+    public final /* synthetic */ byte f84308a;
 
     /* renamed from: b */
-    public final /* synthetic */ int f82074b;
+    public StaticLayout f84309b;
 
     /* renamed from: c */
-    public final /* synthetic */ int[] f82075c;
+    public float f84310c;
 
     /* renamed from: d */
-    public final /* synthetic */ int[] f82076d;
+    public final /* synthetic */ EditTextBoldCursor f84311d;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public wz7(Context context, int i, int[] iArr, int[] iArr2) {
+    public /* synthetic */ wz7(Context context, EditTextBoldCursor editTextBoldCursor, byte b) {
         super(context);
-        this.f82074b = i;
-        this.f82075c = iArr;
-        this.f82076d = iArr2;
+        this.f84308a = b;
+        this.f84311d = editTextBoldCursor;
     }
 
-    @Override // android.widget.LinearLayout, android.view.View
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        byte b = this.f84308a;
+        EditTextBoldCursor editTextBoldCursor = this.f84311d;
+        switch (b) {
+            case 0:
+                if (this.f84309b != null) {
+                    canvas.save();
+                    canvas.translate(AbstractC0361gm.m8796M(21.0f) + this.f84310c, editTextBoldCursor.getLineY() + AbstractC0361gm.m8796M(3.0f));
+                    this.f84309b.draw(canvas);
+                    canvas.restore();
+                    break;
+                }
+                break;
+            case 1:
+                if (this.f84309b != null) {
+                    canvas.save();
+                    canvas.translate(AbstractC0361gm.m8796M(21.0f) + this.f84310c, editTextBoldCursor.getLineY() + AbstractC0361gm.m8796M(3.0f));
+                    this.f84309b.draw(canvas);
+                    canvas.restore();
+                    break;
+                }
+                break;
+            default:
+                if (this.f84309b != null) {
+                    canvas.save();
+                    canvas.translate(AbstractC0361gm.m8796M(21.0f) + this.f84310c, editTextBoldCursor.getLineY() + AbstractC0361gm.m8796M(3.0f));
+                    this.f84309b.draw(canvas);
+                    canvas.restore();
+                    break;
+                }
+                break;
+        }
+    }
+
+    @Override // android.widget.FrameLayout, android.view.View
     public final void onMeasure(int i, int i2) {
-        int size = View.MeasureSpec.getSize(i);
-        this.f82073a = true;
-        int m16645M = AbstractC1097nl.m16645M(9.0f);
-        int i3 = this.f82074b;
-        int i4 = i3 - 1;
-        int i5 = m16645M * i4;
-        int[] iArr = this.f82075c;
-        int i6 = (iArr[0] * i3) + i5;
-        float f = 1.0f;
-        if (i6 <= size) {
-            setWeightSum(1.0f);
-            int childCount = getChildCount();
-            for (int i7 = 0; i7 < childCount; i7++) {
-                getChildAt(i7).getLayoutParams().width = 0;
-                ((LinearLayout.LayoutParams) getChildAt(i7).getLayoutParams()).weight = 1.0f / childCount;
-            }
-        } else if (this.f82076d[0] + i5 <= size) {
-            setWeightSum(1.0f);
-            int i8 = size - i5;
-            int childCount2 = getChildCount();
-            for (int i9 = 0; i9 < childCount2; i9++) {
-                LinearLayout.LayoutParams layoutParams = (LinearLayout.LayoutParams) getChildAt(i9).getLayoutParams();
-                layoutParams.width = 0;
-                float intValue = ((Integer) r9.getTag(R.id.width_tag)).intValue() / i8;
-                layoutParams.weight = intValue;
-                f -= intValue;
-            }
-            float f2 = f / i4;
-            if (f2 > 0.0f) {
-                int childCount3 = getChildCount();
-                for (int i10 = 0; i10 < childCount3; i10++) {
-                    View childAt = getChildAt(i10);
-                    LinearLayout.LayoutParams layoutParams2 = (LinearLayout.LayoutParams) childAt.getLayoutParams();
-                    if (((Integer) childAt.getTag(R.id.width_tag)).intValue() != iArr[0]) {
-                        layoutParams2.weight += f2;
+        byte b = this.f84308a;
+        EditTextBoldCursor editTextBoldCursor = this.f84311d;
+        int i3 = 0;
+        switch (b) {
+            case 0:
+                int size = View.MeasureSpec.getSize(i) - AbstractC0361gm.m8796M(34.0f);
+                StaticLayout m20112p = editTextBoldCursor.m20112p(size);
+                this.f84309b = m20112p;
+                if (m20112p != null) {
+                    int lineCount = m20112p.getLineCount();
+                    if (lineCount > 1) {
+                        i2 = View.MeasureSpec.makeMeasureSpec((this.f84309b.getLineBottom(lineCount - 1) - this.f84309b.getLineBottom(0)) + AbstractC0361gm.m8796M(64.0f), TLObject.FLAG_30);
+                    }
+                    if (x96.f85302a0) {
+                        float f = 0.0f;
+                        while (true) {
+                            if (i3 < lineCount) {
+                                if (this.f84309b.getLineLeft(i3) != 0.0f) {
+                                    this.f84310c = 0.0f;
+                                } else {
+                                    f = Math.max(f, this.f84309b.getLineWidth(i3));
+                                    if (i3 == lineCount - 1) {
+                                        this.f84310c = size - f;
+                                    }
+                                    i3++;
+                                }
+                            }
+                        }
                     }
                 }
-            }
-        } else {
-            setWeightSum(0.0f);
-            int childCount4 = getChildCount();
-            for (int i11 = 0; i11 < childCount4; i11++) {
-                getChildAt(i11).getLayoutParams().width = -2;
-                ((LinearLayout.LayoutParams) getChildAt(i11).getLayoutParams()).weight = 0.0f;
-            }
+                super.onMeasure(i, i2);
+                break;
+            case 1:
+                int size2 = View.MeasureSpec.getSize(i) - AbstractC0361gm.m8796M(34.0f);
+                StaticLayout m20112p2 = editTextBoldCursor.m20112p(size2);
+                this.f84309b = m20112p2;
+                if (m20112p2 != null) {
+                    int lineCount2 = m20112p2.getLineCount();
+                    if (lineCount2 > 1) {
+                        i2 = View.MeasureSpec.makeMeasureSpec((this.f84309b.getLineBottom(lineCount2 - 1) - this.f84309b.getLineBottom(0)) + AbstractC0361gm.m8796M(64.0f), TLObject.FLAG_30);
+                    }
+                    if (x96.f85302a0) {
+                        float f2 = 0.0f;
+                        while (true) {
+                            if (i3 < lineCount2) {
+                                if (this.f84309b.getLineLeft(i3) != 0.0f) {
+                                    this.f84310c = 0.0f;
+                                } else {
+                                    f2 = Math.max(f2, this.f84309b.getLineWidth(i3));
+                                    if (i3 == lineCount2 - 1) {
+                                        this.f84310c = size2 - f2;
+                                    }
+                                    i3++;
+                                }
+                            }
+                        }
+                    }
+                }
+                super.onMeasure(i, i2);
+                break;
+            default:
+                int size3 = View.MeasureSpec.getSize(i) - AbstractC0361gm.m8796M(34.0f);
+                StaticLayout m20112p3 = editTextBoldCursor.m20112p(size3);
+                this.f84309b = m20112p3;
+                if (m20112p3 != null) {
+                    int lineCount3 = m20112p3.getLineCount();
+                    if (lineCount3 > 1) {
+                        i2 = View.MeasureSpec.makeMeasureSpec((this.f84309b.getLineBottom(lineCount3 - 1) - this.f84309b.getLineBottom(0)) + AbstractC0361gm.m8796M(64.0f), TLObject.FLAG_30);
+                    }
+                    if (x96.f85302a0) {
+                        float f3 = 0.0f;
+                        while (true) {
+                            if (i3 < lineCount3) {
+                                if (this.f84309b.getLineLeft(i3) != 0.0f) {
+                                    this.f84310c = 0.0f;
+                                } else {
+                                    f3 = Math.max(f3, this.f84309b.getLineWidth(i3));
+                                    if (i3 == lineCount3 - 1) {
+                                        this.f84310c = size3 - f3;
+                                    }
+                                    i3++;
+                                }
+                            }
+                        }
+                    }
+                }
+                super.onMeasure(i, i2);
+                break;
         }
-        this.f82073a = false;
-        super.onMeasure(i, i2);
-    }
-
-    @Override // android.view.View, android.view.ViewParent
-    public final void requestLayout() {
-        if (this.f82073a) {
-            return;
-        }
-        super.requestLayout();
     }
 }

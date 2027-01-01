@@ -1,158 +1,193 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.RectF;
-import android.text.TextPaint;
-import android.view.View;
 import java.util.ArrayList;
+import java.util.HashMap;
+import org.telegram.messenger.AbstractApplicationC1159a;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 public final class d84 {
 
     /* renamed from: a */
-    public final int f11646a;
-
-    /* renamed from: b */
-    public boolean f11647b;
-
-    /* renamed from: c */
-    public boolean f11648c;
-
-    /* renamed from: d */
-    public final Object f11649d;
+    public final v74 f11388a;
 
     /* renamed from: e */
-    public final Object f11650e;
+    public boolean f11392e;
 
     /* renamed from: f */
-    public final Object f11651f;
+    public boolean f11393f;
 
     /* renamed from: g */
-    public final Object f11652g;
+    public boolean f11394g;
 
     /* renamed from: h */
-    public final Object f11653h;
+    public boolean f11395h;
 
-    public d84(View view) {
-        this.f11653h = new Paint(1);
-        this.f11649d = new C1545sm(350L, view, d03.f10810h);
-        this.f11651f = new uy8(view);
-        this.f11652g = new t11(view);
-        C1546sn c1546sn = new C1546sn(false, false, false);
-        this.f11650e = c1546sn;
-        c1546sn.m24842w(AbstractC1097nl.m16645M(11.0f));
-        c1546sn.m24837r(true, true);
-        c1546sn.setCallback(view);
-        c1546sn.f67113N = (int) (AbstractC1097nl.f46119q.x * 0.3f);
-        this.f11647b = false;
-        c1546sn.m24839t(s76.m24195M0(2131746114, null), false, true);
-        String m24195M0 = s76.m24195M0(2131746113, null);
-        TextPaint textPaint = c1546sn.f67126a;
-        this.f11646a = (int) Math.ceil(Math.max(textPaint.measureText(m24195M0), textPaint.measureText(s76.m24195M0(2131746114, null))));
+    /* renamed from: i */
+    public int f11396i;
+
+    /* renamed from: k */
+    public int f11398k;
+
+    /* renamed from: l */
+    public a84 f11399l;
+
+    /* renamed from: b */
+    public final ArrayList f11389b = new ArrayList();
+
+    /* renamed from: c */
+    public final HashMap f11390c = new HashMap();
+
+    /* renamed from: d */
+    public final ks3 f11391d = new ks3((Object) this, (byte) 21);
+
+    /* renamed from: j */
+    public int f11397j = 100;
+
+    public d84(v74 v74Var) {
+        this.f11388a = v74Var;
     }
 
     /* renamed from: a */
-    public final void m5069a(l74 l74Var) {
-        ArrayList arrayList = (ArrayList) this.f11649d;
-        int i = 0;
-        int i2 = 0;
-        while (i2 < arrayList.size()) {
-            if (arrayList.get(i2) == l74Var) {
-                arrayList.remove(i2);
-                i2--;
+    public final void m4654a(int i, int i2, ArrayList arrayList) {
+        if (i == this.f11398k && this.f11393f) {
+            this.f11393f = false;
+            int size = arrayList.size();
+            HashMap hashMap = this.f11390c;
+            ArrayList arrayList2 = this.f11389b;
+            if (i2 == -1 || i2 == -2) {
+                arrayList2.subList(0, size).clear();
+                int size2 = arrayList.size();
+                int i3 = 0;
+                while (i3 < size2) {
+                    Object obj = arrayList.get(i3);
+                    i3++;
+                    hashMap.remove(Long.valueOf(((a84) obj).f675c));
+                }
+                m4657d();
+                this.f11397j = 100;
+                this.f11396i = 0;
+                if (arrayList2.isEmpty()) {
+                    return;
+                }
+                m4658e(0L);
+                return;
             }
-            i2++;
-        }
-        while (true) {
-            if (i >= arrayList.size()) {
-                i = -1;
-                break;
-            } else if (l74Var.f38605W0 > ((l74) arrayList.get(i)).f38605W0) {
-                break;
-            } else {
-                i++;
+            if (i2 >= 0) {
+                m4658e(Math.max(i2 * 1000, 2000L));
+                return;
             }
-        }
-        if (i >= 0) {
-            arrayList.add(i, l74Var);
-        } else {
-            arrayList.add(l74Var);
+            if (i2 == -3) {
+                if (size > 1) {
+                    this.f11397j = size / 2;
+                    m4658e(0L);
+                    return;
+                }
+                a84 a84Var = (a84) arrayList2.remove(0);
+                Integer num = (Integer) hashMap.remove(Long.valueOf(a84Var.f675c));
+                int intValue = num == null ? 1 : num.intValue() + 1;
+                if (intValue < 3) {
+                    arrayList2.add(a84Var);
+                    hashMap.put(Long.valueOf(a84Var.f675c), Integer.valueOf(intValue));
+                }
+                m4657d();
+                this.f11397j = 100;
+                int size3 = arrayList2.size();
+                int i4 = 0;
+                while (i4 < size3) {
+                    Object obj2 = arrayList2.get(i4);
+                    i4++;
+                    if (!hashMap.containsKey(Long.valueOf(((a84) obj2).f675c))) {
+                        m4658e(0L);
+                        return;
+                    }
+                }
+            }
+            if (i2 != -5) {
+                this.f11396i = Math.min(this.f11396i + 1, 8);
+            }
+            this.f11395h = i2 == -3;
+            m4658e(i2 != -5 ? 2000 << (this.f11396i - 1) : 2000L);
         }
     }
 
     /* renamed from: b */
-    public final void m5070b(boolean z) {
-        hk3 hk3Var = (hk3) this.f11651f;
-        c84 c84Var = (c84) this.f11653h;
-        if (z) {
-            hk3Var.m10677a(c84Var);
-            c84Var.run();
-        } else {
-            if (this.f11648c) {
-                return;
-            }
-            this.f11648c = true;
-            hk3Var.m10677a(c84Var);
-            hk3Var.m10679c(c84Var, 20L);
+    public final void m4655b(a84 a84Var) {
+        m4656c();
+        a84 a84Var2 = this.f11399l;
+        if (a84Var2 != null && a84Var2.f675c == a84Var.f675c) {
+            this.f11399l = null;
         }
+        this.f11389b.add(a84Var);
+        m4657d();
+        if (this.f11395h) {
+            x74.f85112e.cancelRunnable(this.f11391d);
+            this.f11394g = false;
+            this.f11395h = false;
+        }
+        m4658e(1000L);
     }
 
     /* renamed from: c */
-    public final void m5071c(Canvas canvas, RectF rectF, float f, float f2, int i, boolean z, boolean z2) {
-        Paint paint = (Paint) this.f11653h;
-        uy8 uy8Var = (uy8) this.f11651f;
-        C1546sn c1546sn = (C1546sn) this.f11650e;
-        if (z != this.f11647b) {
-            this.f11647b = z;
-            c1546sn.m24839t(s76.m24195M0(z ? 2131746113 : 2131746114, null), true, true);
+    public final void m4656c() {
+        v74 v74Var = this.f11388a;
+        if (this.f11392e) {
+            return;
         }
-        int m24823c = (int) (c1546sn.m24823c() + AbstractC1097nl.m16645M(23.66f));
-        float m16645M = AbstractC1097nl.m16645M(17.66f);
-        rectF.set(f - m24823c, f2 - m16645M, f, f2);
-        float m25399a = ((t11) this.f11652g).m25399a(0.02f) * ((C1545sm) this.f11649d).m24799d(z2);
-        if (m25399a > 0.0f) {
-            paint.setColor(fk2.m7638o(i, 30));
-            canvas.save();
-            canvas.scale(m25399a, m25399a, f, f2);
-            float f3 = m16645M / 2.0f;
-            canvas.drawRoundRect(rectF, f3, f3, paint);
-            c1546sn.setBounds((int) (rectF.left + AbstractC1097nl.m16645M(6.0f)), (int) rectF.top, (int) (rectF.right - AbstractC1097nl.m16645M(17.66f)), (int) rectF.bottom);
-            c1546sn.m24840u(i);
-            c1546sn.draw(canvas);
-            float m16645M2 = AbstractC1097nl.m16645M(14.0f);
-            int m16645M3 = (int) ((rectF.right - AbstractC1097nl.m16645M(3.33f)) - m16645M2);
-            float f4 = m16645M2 / 2.0f;
-            uy8Var.setBounds(m16645M3, (int) ((rectF.centerY() - f4) + AbstractC1097nl.m16645M(0.33f)), (int) (rectF.right - AbstractC1097nl.m16645M(3.33f)), (int) (rectF.centerY() + f4 + AbstractC1097nl.m16645M(0.33f)));
-            Paint paint2 = uy8Var.f74723b;
-            paint2.setColor(i);
-            paint2.setAlpha(uy8Var.f74725d);
-            boolean z3 = !z;
-            if (uy8Var.f74726e != z3) {
-                uy8Var.f74726e = z3;
-                uy8Var.f74722a.invalidate();
+        this.f11392e = true;
+        ArrayList arrayList = new ArrayList();
+        String[] split = AbstractApplicationC1159a.f52044b.getSharedPreferences("feed_events", 0).getString("outbox" + v74Var.f77835a, "").split("\n");
+        int length = split.length;
+        boolean z = false;
+        for (int i = 0; i < length; i++) {
+            String trim = split[i].trim();
+            if (!trim.isEmpty()) {
+                try {
+                    boolean startsWith = trim.startsWith("~");
+                    if (startsWith) {
+                        trim = trim.substring(1);
+                    }
+                    arrayList.add(a84.m325a(trim));
+                    z |= startsWith;
+                } catch (RuntimeException unused) {
+                    z = true;
+                }
             }
-            uy8Var.draw(canvas);
-            canvas.restore();
+        }
+        this.f11389b.addAll(0, arrayList);
+        if (z) {
+            m4657d();
         }
     }
 
     /* renamed from: d */
-    public final void m5072d(boolean z) {
-        this.f11648c = z;
-        ((t11) this.f11652g).m25400c(z);
+    public final void m4657d() {
+        StringBuilder sb = new StringBuilder();
+        ArrayList arrayList = this.f11389b;
+        int size = arrayList.size();
+        int i = 0;
+        while (i < size) {
+            Object obj = arrayList.get(i);
+            i++;
+            sb.append(((a84) obj).m326b());
+            sb.append('\n');
+        }
+        if (this.f11399l != null) {
+            sb.append('~');
+            sb.append(this.f11399l.m326b());
+            sb.append('\n');
+        }
+        v74 v74Var = this.f11388a;
+        String sb2 = sb.toString();
+        AbstractApplicationC1159a.f52044b.getSharedPreferences("feed_events", 0).edit().putString("outbox" + v74Var.f77835a, sb2).apply();
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    public d84(int i, int i2, hk3 hk3Var) {
-        this.f11649d = new ArrayList();
-        this.f11650e = new ArrayList();
-        this.f11648c = false;
-        this.f11652g = new c84(this, (byte) 0);
-        this.f11653h = new c84(this, (byte) 1);
-        this.f11646a = i;
-        this.f11647b = i2;
-        this.f11651f = hk3Var;
+    /* renamed from: e */
+    public final void m4658e(long j) {
+        if (this.f11394g || this.f11393f) {
+            return;
+        }
+        this.f11394g = true;
+        x74.f85112e.postRunnable(this.f11391d, j);
     }
 }

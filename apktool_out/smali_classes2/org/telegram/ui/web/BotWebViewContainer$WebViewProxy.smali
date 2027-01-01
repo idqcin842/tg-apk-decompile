@@ -1,16 +1,16 @@
 .class public Lorg/telegram/ui/web/BotWebViewContainer$WebViewProxy;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public a:Lps0;
+.field public a:Let0;
 
-.field public final b:Lks0;
+.field public final b:Lat0;
 
 
 # direct methods
-.method public constructor <init>(Lks0;Lps0;)V
+.method public constructor <init>(Lat0;Let0;)V
     .locals 0
 
     .line 1
@@ -19,11 +19,11 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lorg/telegram/ui/web/BotWebViewContainer$WebViewProxy;->b:Lks0;
+    iput-object p1, p0, Lorg/telegram/ui/web/BotWebViewContainer$WebViewProxy;->b:Lat0;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lorg/telegram/ui/web/BotWebViewContainer$WebViewProxy;->a:Lps0;
+    iput-object p2, p0, Lorg/telegram/ui/web/BotWebViewContainer$WebViewProxy;->a:Let0;
 
     .line 7
     .line 8
@@ -38,7 +38,7 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/web/BotWebViewContainer$WebViewProxy;->a:Lps0;
+    iget-object v0, p0, Lorg/telegram/ui/web/BotWebViewContainer$WebViewProxy;->a:Let0;
 
     .line 2
     .line 3
@@ -50,23 +50,24 @@
 
     .line 6
     :cond_0
-    new-instance v0, Lns0;
+    new-instance v0, Lup6;
 
     .line 7
     .line 8
-    const/4 v1, 0x0
+    const/16 v1, 0x1d
 
     .line 9
-    invoke-direct {v0, p0, p1, p2, v1}, Lns0;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
-
     .line 10
+    invoke-direct {v0, p0, p1, p2, v1}, Lup6;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+
     .line 11
     .line 12
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
-
     .line 13
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
+
     .line 14
     .line 15
+    .line 16
     return-void
 .end method
 
@@ -76,7 +77,7 @@
     .end annotation
 
     .line 1
-    new-instance v0, Lo67;
+    new-instance v0, Lc87;
 
     .line 2
     .line 3
@@ -99,12 +100,12 @@
     move-object v5, p4
 
     .line 10
-    invoke-direct/range {v0 .. v6}, Lo67;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct/range {v0 .. v6}, Lc87;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 11
     .line 12
     .line 13
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 14
     .line 15

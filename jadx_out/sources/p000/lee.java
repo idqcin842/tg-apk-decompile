@@ -1,25 +1,34 @@
 package p000;
 
-import android.os.Build;
-import android.widget.EdgeEffect;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class lee {
-    /* renamed from: a */
-    public static float m14826a(EdgeEffect edgeEffect) {
-        if (Build.VERSION.SDK_INT >= 31) {
-            return oo3.m17859b(edgeEffect);
-        }
-        return 0.0f;
+public enum lee extends mge {
+    public lee() {
+        super("ScriptDataEscapedDash", 22);
     }
 
-    /* renamed from: b */
-    public static float m14827b(EdgeEffect edgeEffect, float f, float f2) {
-        if (Build.VERSION.SDK_INT >= 31) {
-            return oo3.m17860c(edgeEffect, f, f2);
+    @Override // p000.mge
+    /* renamed from: c */
+    public final void mo649c(wde wdeVar, qh1 qh1Var) {
+        if (qh1Var.m24823j()) {
+            wdeVar.m31004l(this);
+            wdeVar.f82666c = mge.f43861a;
+            return;
         }
-        no3.m16901a(edgeEffect, f, f2);
-        return f;
+        char m24817d = qh1Var.m24817d();
+        kee keeVar = mge.f43849O;
+        if (m24817d == 0) {
+            wdeVar.m31005m(this);
+            wdeVar.m30998f((char) 65533);
+            wdeVar.f82666c = keeVar;
+        } else if (m24817d == '-') {
+            wdeVar.m30998f(m24817d);
+            wdeVar.f82666c = mge.f43851Q;
+        } else if (m24817d == '<') {
+            wdeVar.f82666c = mge.f43852R;
+        } else {
+            wdeVar.m30998f(m24817d);
+            wdeVar.f82666c = keeVar;
+        }
     }
 }

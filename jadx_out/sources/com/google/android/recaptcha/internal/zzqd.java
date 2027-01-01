@@ -5,11 +5,11 @@ import java.util.Arrays;
 import java.util.Collection;
 import java.util.RandomAccess;
 import org.telegram.tgnet.ConnectionsManager;
-import p000.AbstractC1442pw;
-import p000.sw8;
-import p000.t53;
+import p000.AbstractC0409hx;
+import p000.ru3;
+import p000.vr8;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 final class zzqd extends zzpz implements RandomAccess, zzsu, zzub {
     private static final boolean[] zza;
@@ -31,12 +31,12 @@ final class zzqd extends zzpz implements RandomAccess, zzsu, zzub {
     }
 
     private final String zzh(int i) {
-        return AbstractC1442pw.m22207j(i, this.zzc, "Index:", ", Size:");
+        return AbstractC0409hx.m11228i(i, this.zzc, "Index:", ", Size:");
     }
 
     private final void zzi(int i) {
         if (i < 0 || i >= this.zzc) {
-            t53.m25530i(zzh(i));
+            ru3.m26347i(zzh(i));
         }
     }
 
@@ -46,7 +46,7 @@ final class zzqd extends zzpz implements RandomAccess, zzsu, zzub {
         boolean booleanValue = ((Boolean) obj).booleanValue();
         zza();
         if (i < 0 || i > (i2 = this.zzc)) {
-            t53.m25530i(zzh(i));
+            ru3.m26347i(zzh(i));
             return;
         }
         int i3 = i + 1;
@@ -168,7 +168,7 @@ final class zzqd extends zzpz implements RandomAccess, zzsu, zzub {
     public final void removeRange(int i, int i2) {
         zza();
         if (i2 < i) {
-            t53.m25530i("toIndex < fromIndex");
+            ru3.m26347i("toIndex < fromIndex");
             return;
         }
         boolean[] zArr = this.zzb;
@@ -198,7 +198,7 @@ final class zzqd extends zzpz implements RandomAccess, zzsu, zzub {
         if (i >= this.zzc) {
             return new zzqd(i == 0 ? zza : Arrays.copyOf(this.zzb, i), this.zzc, true);
         }
-        sw8.m24981e();
+        vr8.m30339c();
         return null;
     }
 

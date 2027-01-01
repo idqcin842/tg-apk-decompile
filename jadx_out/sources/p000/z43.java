@@ -1,26 +1,43 @@
 package p000;
 
-import android.app.Activity;
-import org.telegram.tgnet.TLRPC;
+import android.content.DialogInterface;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class z43 extends saa {
+public final /* synthetic */ class z43 implements DialogInterface.OnClickListener {
 
-    /* renamed from: Q2 */
-    public final /* synthetic */ a53 f89024Q2;
+    /* renamed from: a */
+    public final /* synthetic */ byte f92278a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public z43(a53 a53Var, Activity activity, String str) {
-        super(activity, null, str, false, null, false, null);
-        this.f89024Q2 = a53Var;
+    /* renamed from: b */
+    public final /* synthetic */ int f92279b;
+
+    public /* synthetic */ z43(int i, byte b) {
+        this.f92278a = b;
+        this.f92279b = i;
     }
 
-    @Override // p000.saa
-    /* renamed from: G0 */
-    public final void mo405G0(zd6 zd6Var, int i, TLRPC.TL_forumTopic tL_forumTopic, boolean z) {
-        if (z) {
-            AbstractC1097nl.m16744f3(new ms2(this, zd6Var, i), 250L);
+    @Override // android.content.DialogInterface.OnClickListener
+    public final void onClick(DialogInterface dialogInterface, int i) {
+        switch (this.f92278a) {
+            case 0:
+                int i2 = 2 - i;
+                if (i2 != this.f92279b) {
+                    gca.m8239w(i2);
+                    break;
+                } else {
+                    gca.m8239w(-1);
+                    break;
+                }
+            default:
+                int i3 = 2 - i;
+                if (i3 != this.f92279b) {
+                    gca.m8239w(i3);
+                    break;
+                } else {
+                    gca.m8239w(-1);
+                    break;
+                }
         }
     }
 }

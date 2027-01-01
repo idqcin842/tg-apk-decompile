@@ -1,20 +1,41 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public interface z5a {
+import org.telegram.tgnet.ConnectionsManager;
+import org.telegram.tgnet.TLRPC;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class z5a {
+
+    /* renamed from: a */
+    public String f92440a;
+
+    /* renamed from: b */
+    public String f92441b;
+
     /* renamed from: c */
-    boolean mo8968c();
+    public boolean f92442c;
+
+    /* renamed from: d */
+    public String f92443d;
+
+    /* renamed from: e */
+    public boolean f92444e;
+
+    /* renamed from: f */
+    public TLRPC.TL_inputStickerSetItem f92445f;
 
     /* renamed from: g */
-    long mo8970g();
+    public rye f92446g;
 
-    /* renamed from: t */
-    boolean mo8972t(c76 c76Var);
-
-    /* renamed from: u */
-    long mo8973u();
-
-    /* renamed from: v */
-    void mo8974v(long j);
+    /* renamed from: a */
+    public final void m33800a(int i, gsb gsbVar, Runnable runnable) {
+        gtd gtdVar = new gtd();
+        gtdVar.peer = new pub();
+        TLRPC.TL_inputMediaUploadedDocument tL_inputMediaUploadedDocument = new TLRPC.TL_inputMediaUploadedDocument();
+        gtdVar.media = tL_inputMediaUploadedDocument;
+        tL_inputMediaUploadedDocument.file = gsbVar;
+        tL_inputMediaUploadedDocument.mime_type = this.f92443d;
+        ConnectionsManager.getInstance(i).sendRequest(gtdVar, new y5a(this, runnable), 2);
+    }
 }

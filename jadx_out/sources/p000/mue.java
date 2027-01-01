@@ -1,12 +1,24 @@
 package p000;
 
-import java.io.Serializable;
+import android.os.Parcel;
+import android.os.Parcelable;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class mue {
+public final class mue extends AbstractC0005a4 {
+    public static final Parcelable.Creator<mue> CREATOR = new h7h((byte) 29);
+
     /* renamed from: a */
-    public static vbb m15920a(vbb vbbVar) {
-        return !(vbbVar instanceof xbb) ? vbbVar instanceof wbb ? vbbVar : vbbVar instanceof Serializable ? new wbb(vbbVar) : new xbb(vbbVar) : vbbVar;
+    public String f45051a;
+
+    /* renamed from: b */
+    public String f45052b;
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14524l(parcel, 2, this.f45051a);
+        kjh.m14524l(parcel, 3, this.f45052b);
+        kjh.m14531s(parcel, m14530r);
     }
 }

@@ -1,137 +1,113 @@
 .class public final Lcq9;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public a:Ljava/lang/String;
 
-.field public final b:Ljava/lang/Runnable;
+.field public b:Ljava/lang/String;
 
+.field public c:Ljava/lang/String;
 
-# direct methods
-.method public synthetic constructor <init>(Ljava/lang/Runnable;B)V
-    .locals 0
+.field public d:I
 
-    .line 1
-    iput-byte p2, p0, Lcq9;->a:B
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lcq9;->b:Ljava/lang/Runnable;
-
-    .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
+.field public e:I
 
 
 # virtual methods
-.method public final run()V
+.method public final toString()Ljava/lang/String;
     .locals 3
 
     .line 1
-    iget-byte v0, p0, Lcq9;->a:B
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lcq9;->b:Ljava/lang/Runnable;
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
-
     .line 6
+    iget-object v1, p0, Lcq9;->a:Ljava/lang/String;
+
     .line 7
     .line 8
-    sget-object v0, Lrc7;->b:Ljava/lang/ThreadLocal;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 9
     .line 10
-    new-instance v1, Ljava/util/ArrayDeque;
-
     .line 11
-    .line 12
-    invoke-direct {v1}, Ljava/util/ArrayDeque;-><init>()V
+    const-string v1, ","
 
+    .line 12
     .line 13
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 14
     .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/ThreadLocal;->set(Ljava/lang/Object;)V
-
     .line 16
+    iget-object v2, p0, Lcq9;->b:Ljava/lang/String;
+
     .line 17
     .line 18
-    invoke-interface {p0}, Ljava/lang/Runnable;->run()V
+    if-nez v2, :cond_0
 
     .line 19
     .line 20
-    .line 21
-    return-void
+    const-string v2, ""
 
+    .line 21
     .line 22
-    :pswitch_0
-    sget-object v0, Lrc7;->b:Ljava/lang/ThreadLocal;
+    :cond_0
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 23
     .line 24
-    invoke-virtual {v0}, Ljava/lang/ThreadLocal;->get()Ljava/lang/Object;
-
     .line 25
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 26
     .line 27
-    move-result-object v0
-
     .line 28
-    check-cast v0, Ljava/util/Deque;
+    iget v2, p0, Lcq9;->e:I
 
     .line 29
     .line 30
-    invoke-static {v0}, Lvqe;->h(Ljava/lang/Object;)V
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 31
     .line 32
     .line 33
-    invoke-interface {v0, p0}, Ljava/util/Deque;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 34
     .line 35
     .line 36
-    invoke-interface {v0}, Ljava/util/Deque;->size()I
+    iget-object v2, p0, Lcq9;->c:Ljava/lang/String;
 
     .line 37
     .line 38
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 39
-    move-result v1
-
     .line 40
-    const/4 v2, 0x1
-
     .line 41
-    if-gt v1, v2, :cond_1
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 42
     .line 43
-    :cond_0
-    invoke-interface {p0}, Ljava/lang/Runnable;->run()V
-
     .line 44
+    iget p0, p0, Lcq9;->d:I
+
     .line 45
     .line 46
-    invoke-interface {v0}, Ljava/util/Deque;->removeFirst()Ljava/lang/Object;
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 47
     .line 48
     .line 49
-    invoke-interface {v0}, Ljava/util/Deque;->peekFirst()Ljava/lang/Object;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 50
     .line 51
@@ -139,131 +115,5 @@
     move-result-object p0
 
     .line 53
-    check-cast p0, Ljava/lang/Runnable;
-
-    .line 54
-    .line 55
-    if-nez p0, :cond_0
-
-    .line 56
-    .line 57
-    :cond_1
-    return-void
-
-    .line 58
-    :pswitch_1
-    const/4 v0, 0x0
-
-    .line 59
-    invoke-static {v0}, Landroid/os/Process;->setThreadPriority(I)V
-
-    .line 60
-    .line 61
-    .line 62
-    invoke-interface {p0}, Ljava/lang/Runnable;->run()V
-
-    .line 63
-    .line 64
-    .line 65
-    return-void
-
-    .line 66
-    :pswitch_2
-    invoke-interface {p0}, Ljava/lang/Runnable;->run()V
-
-    .line 67
-    .line 68
-    .line 69
-    return-void
-
-    .line 70
-    :pswitch_3
-    :try_start_0
-    invoke-interface {p0}, Ljava/lang/Runnable;->run()V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 71
-    .line 72
-    .line 73
-    goto :goto_0
-
-    .line 74
-    :catch_0
-    move-exception p0
-
-    .line 75
-    const-string v0, "Executor"
-
-    .line 76
-    .line 77
-    const-string v1, "Background execution failure."
-
-    .line 78
-    .line 79
-    invoke-static {v0, v1, p0}, Lxme;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Exception;)V
-
-    .line 80
-    .line 81
-    .line 82
-    :goto_0
-    return-void
-
-    .line 83
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 1
-
-    .line 1
-    iget-byte v0, p0, Lcq9;->a:B
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    .line 7
-    .line 8
-    .line 9
-    move-result-object p0
-
-    .line 10
     return-object p0
-
-    .line 11
-    :pswitch_0
-    iget-object p0, p0, Lcq9;->b:Ljava/lang/Runnable;
-
-    .line 12
-    .line 13
-    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object p0
-
-    .line 17
-    return-object p0
-
-    .line 18
-    nop
-
-    .line 19
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
 .end method

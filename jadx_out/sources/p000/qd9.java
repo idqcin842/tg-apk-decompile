@@ -1,63 +1,52 @@
 package p000;
 
-import android.content.Intent;
-import java.util.ArrayList;
-import org.telegram.tgnet.TLRPC;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.view.View;
+import java.util.HashSet;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class qd9 implements m02 {
+public final class qd9 extends View implements p7e {
 
     /* renamed from: a */
-    public final /* synthetic */ qy1 f59564a;
+    public final s7e f62691a;
 
     /* renamed from: b */
-    public final /* synthetic */ yd9 f59565b;
+    public final Paint f62692b;
 
-    public qd9(yd9 yd9Var, qy1 qy1Var) {
-        this.f59565b = yd9Var;
-        this.f59564a = qy1Var;
+    /* renamed from: c */
+    public si0 f62693c;
+
+    public qd9(Context context, s7e s7eVar) {
+        super(context);
+        this.f62692b = new Paint();
+        this.f62691a = s7eVar;
+        updateColors();
     }
 
-    @Override // p000.m02
-    /* renamed from: A */
-    public final void mo2213A() {
-        try {
-            Intent intent = new Intent("android.intent.action.GET_CONTENT");
-            intent.setType("*/*");
-            this.f59565b.startActivityForResult(intent, 21);
-        } catch (Exception e) {
-            f84.m7252g(e);
-        }
+    @Override // p000.p7e
+    public final void addColorKeys(HashSet hashSet) {
+        hashSet.add(Integer.valueOf(w7e.f81887ol));
     }
 
-    @Override // p000.m02
-    /* renamed from: l */
-    public final void mo2215l(ArrayList arrayList, String str, ArrayList arrayList2, ArrayList arrayList3, boolean z, int i, long j, boolean z2, long j2) {
-        boolean isEmpty = arrayList.isEmpty();
-        yd9 yd9Var = this.f59565b;
-        if (!isEmpty) {
-            yd9Var.f86831Q.m17578e2((String) arrayList.get(0));
-        } else if (!arrayList3.isEmpty()) {
-            of9 of9Var = yd9Var.f86831Q;
-            w07 w07Var = (w07) arrayList3.get(0);
-            of9Var.getClass();
-            if (w07Var != null && w07Var.m28940F0() != null) {
-                TLRPC.Document m28940F0 = w07Var.m28940F0();
-                TLRPC.Message message = w07Var.f78764k;
-                of9Var.m17582f2(m28940F0, message != null ? message.attachPath : null);
-            }
-        }
-        this.f59564a.m23040W(true);
+    public si0 getRow() {
+        return this.f62693c;
     }
 
-    @Override // p000.m02
-    /* renamed from: T */
-    public final void mo2214T() {
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        canvas.drawRect(0.0f, AbstractC0361gm.m8796M(6.0f), getMeasuredWidth(), AbstractC0361gm.m8796M(6.0f) + 1, this.f62692b);
     }
 
-    @Override // p000.m02
-    /* renamed from: n */
-    public final void mo2216n(ArrayList arrayList, boolean z, int i, long j) {
+    @Override // android.view.View
+    public final void onMeasure(int i, int i2) {
+        setMeasuredDimension(View.MeasureSpec.getSize(i), AbstractC0361gm.m8796M(6.0f) + 1);
+    }
+
+    @Override // p000.p7e
+    public final void updateColors() {
+        this.f62692b.setColor(w7e.m30895u0(w7e.f81887ol, this.f62691a));
     }
 }

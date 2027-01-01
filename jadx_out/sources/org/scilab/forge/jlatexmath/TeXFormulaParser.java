@@ -5,14 +5,14 @@ import java.util.Map;
 import org.w3c.dom.Element;
 import org.w3c.dom.Node;
 import org.w3c.dom.NodeList;
-import p000.AbstractC1442pw;
-import p000.bi8;
-import p000.eqb;
-import p000.t53;
-import p000.xf4;
+import p000.AbstractC0409hx;
+import p000.fk6;
+import p000.lbb;
+import p000.tj8;
+import p000.y53;
 import ru.noties.jlatexmath.awt.Color;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class TeXFormulaParser {
     private static final String ARG_OBJ_ATTR = "formula";
@@ -30,17 +30,17 @@ public class TeXFormulaParser {
     private final Map<String, TeXFormula> tempFormulas;
     private int type;
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     private interface ActionParser {
         void parse(Element element);
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     private interface ArgumentValueParser {
         Object parseValue(String str, String str2);
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     private class BooleanValueParser implements ArgumentValueParser {
         public BooleanValueParser() {
         }
@@ -54,12 +54,12 @@ public class TeXFormulaParser {
             if ("false".equals(str)) {
                 return Boolean.FALSE;
             }
-            t53.m25528f(PredefinedTeXFormulaParser.RESOURCE_NAME, "Argument", TeXFormulaParser.ARG_VAL_ATTR, AbstractC1442pw.m22209l("has an invalid '", str2, "'-value : '", str, "'!"));
+            y53.m32613e(PredefinedTeXFormulaParser.RESOURCE_NAME, "Argument", TeXFormulaParser.ARG_VAL_ATTR, AbstractC0409hx.m11230k("has an invalid '", str2, "'-value : '", str, "'!"));
             return null;
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     private class CharValueParser implements ArgumentValueParser {
         public CharValueParser() {
         }
@@ -70,12 +70,12 @@ public class TeXFormulaParser {
             if (str.length() == 1) {
                 return new Character(str.charAt(0));
             }
-            t53.m25528f(PredefinedTeXFormulaParser.RESOURCE_NAME, "Argument", TeXFormulaParser.ARG_VAL_ATTR, "must have a value that consists of exactly 1 character!");
+            y53.m32613e(PredefinedTeXFormulaParser.RESOURCE_NAME, "Argument", TeXFormulaParser.ARG_VAL_ATTR, "must have a value that consists of exactly 1 character!");
             return null;
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     private class ColorConstantValueParser implements ArgumentValueParser {
         public ColorConstantValueParser() {
         }
@@ -86,12 +86,12 @@ public class TeXFormulaParser {
             try {
                 return Color.class.getDeclaredField(str).get(null);
             } catch (Exception e) {
-                throw new XMLResourceParseException(PredefinedTeXFormulaParser.RESOURCE_NAME, "Argument", TeXFormulaParser.ARG_VAL_ATTR, xf4.m30593x("has an unknown color constant name as value : '", str, "'!"), e);
+                throw new XMLResourceParseException(PredefinedTeXFormulaParser.RESOURCE_NAME, "Argument", TeXFormulaParser.ARG_VAL_ATTR, fk6.m7175o("has an unknown color constant name as value : '", str, "'!"), e);
             }
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     private class CreateCommandParser implements ActionParser {
         public CreateCommandParser() {
         }
@@ -112,22 +112,22 @@ public class TeXFormulaParser {
                 for (Object obj : argumentValues) {
                     str = str + "Created object: " + obj + "\n";
                 }
-                StringBuilder m2825n = bi8.m2825n("Error creating the temporary command '", attrValueAndCheckIfNotNull, "' while constructing the predefined command '");
-                m2825n.append(TeXFormulaParser.this.formulaName);
-                m2825n.append("'!\n");
-                m2825n.append(str);
-                throw new XMLResourceParseException(m2825n.toString());
+                StringBuilder m27899o = tj8.m27899o("Error creating the temporary command '", attrValueAndCheckIfNotNull, "' while constructing the predefined command '");
+                m27899o.append(TeXFormulaParser.this.formulaName);
+                m27899o.append("'!\n");
+                m27899o.append(str);
+                throw new XMLResourceParseException(m27899o.toString());
             } catch (Exception e) {
-                StringBuilder m2825n2 = bi8.m2825n("Error creating the temporary command '", attrValueAndCheckIfNotNull, "' while constructing the predefined command '");
-                m2825n2.append(TeXFormulaParser.this.formulaName);
-                m2825n2.append("'!\n");
-                m2825n2.append(e.toString());
-                throw new XMLResourceParseException(m2825n2.toString());
+                StringBuilder m27899o2 = tj8.m27899o("Error creating the temporary command '", attrValueAndCheckIfNotNull, "' while constructing the predefined command '");
+                m27899o2.append(TeXFormulaParser.this.formulaName);
+                m27899o2.append("'!\n");
+                m27899o2.append(e.toString());
+                throw new XMLResourceParseException(m27899o2.toString());
             }
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     private class CreateTeXFormulaParser implements ActionParser {
         public CreateTeXFormulaParser() {
         }
@@ -140,16 +140,16 @@ public class TeXFormulaParser {
             try {
                 TeXFormulaParser.this.tempFormulas.put(attrValueAndCheckIfNotNull, (TeXFormula) TeXFormula.class.getConstructor(argumentClasses).newInstance(TeXFormulaParser.this.getArgumentValues(elementsByTagName)));
             } catch (Exception e) {
-                StringBuilder m2825n = bi8.m2825n("Error creating the temporary TeXFormula '", attrValueAndCheckIfNotNull, "' while constructing the predefined TeXFormula '");
-                m2825n.append(TeXFormulaParser.this.formulaName);
-                m2825n.append("'!\n");
-                m2825n.append(e.toString());
-                throw new XMLResourceParseException(m2825n.toString());
+                StringBuilder m27899o = tj8.m27899o("Error creating the temporary TeXFormula '", attrValueAndCheckIfNotNull, "' while constructing the predefined TeXFormula '");
+                m27899o.append(TeXFormulaParser.this.formulaName);
+                m27899o.append("'!\n");
+                m27899o.append(e.toString());
+                throw new XMLResourceParseException(m27899o.toString());
             }
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     private class FloatValueParser implements ArgumentValueParser {
         public FloatValueParser() {
         }
@@ -160,12 +160,12 @@ public class TeXFormulaParser {
             try {
                 return new Float(Float.parseFloat(str));
             } catch (NumberFormatException e) {
-                throw new XMLResourceParseException(PredefinedTeXFormulaParser.RESOURCE_NAME, "Argument", TeXFormulaParser.ARG_VAL_ATTR, AbstractC1442pw.m22209l("has an invalid '", str2, "'-value : '", str, "'!"), e);
+                throw new XMLResourceParseException(PredefinedTeXFormulaParser.RESOURCE_NAME, "Argument", TeXFormulaParser.ARG_VAL_ATTR, AbstractC0409hx.m11230k("has an invalid '", str2, "'-value : '", str, "'!"), e);
             }
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     private class IntValueParser implements ArgumentValueParser {
         public IntValueParser() {
         }
@@ -176,12 +176,12 @@ public class TeXFormulaParser {
             try {
                 return new Float(Integer.parseInt(str));
             } catch (NumberFormatException e) {
-                throw new XMLResourceParseException(PredefinedTeXFormulaParser.RESOURCE_NAME, "Argument", TeXFormulaParser.ARG_VAL_ATTR, AbstractC1442pw.m22209l("has an invalid '", str2, "'-value : '", str, "'!"), e);
+                throw new XMLResourceParseException(PredefinedTeXFormulaParser.RESOURCE_NAME, "Argument", TeXFormulaParser.ARG_VAL_ATTR, AbstractC0409hx.m11230k("has an invalid '", str2, "'-value : '", str, "'!"), e);
             }
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     private class MethodInvocationParser implements ActionParser {
         public MethodInvocationParser() {
         }
@@ -192,7 +192,7 @@ public class TeXFormulaParser {
             String attrValueAndCheckIfNotNull2 = TeXFormulaParser.getAttrValueAndCheckIfNotNull(TeXFormulaParser.ARG_OBJ_ATTR, element);
             Object obj = TeXFormulaParser.this.tempFormulas.get(attrValueAndCheckIfNotNull2);
             if (obj == null) {
-                t53.m25528f(PredefinedTeXFormulaParser.RESOURCE_NAME, "Argument", TeXFormulaParser.ARG_OBJ_ATTR, xf4.m30593x("has an unknown temporary TeXFormula name as value : '", attrValueAndCheckIfNotNull2, "'!"));
+                y53.m32613e(PredefinedTeXFormulaParser.RESOURCE_NAME, "Argument", TeXFormulaParser.ARG_OBJ_ATTR, fk6.m7175o("has an unknown temporary TeXFormula name as value : '", attrValueAndCheckIfNotNull2, "'!"));
                 return;
             }
             NodeList elementsByTagName = element.getElementsByTagName("Argument");
@@ -200,16 +200,16 @@ public class TeXFormulaParser {
             try {
                 TeXFormula.class.getMethod(attrValueAndCheckIfNotNull, argumentClasses).invoke((TeXFormula) obj, TeXFormulaParser.this.getArgumentValues(elementsByTagName));
             } catch (Exception e) {
-                StringBuilder m6862l = eqb.m6862l("Error invoking the method '", attrValueAndCheckIfNotNull, "' on the temporary TeXFormula '", attrValueAndCheckIfNotNull2, "' while constructing the predefined TeXFormula '");
-                m6862l.append(TeXFormulaParser.this.formulaName);
-                m6862l.append("'!\n");
-                m6862l.append(e.toString());
-                throw new XMLResourceParseException(m6862l.toString());
+                StringBuilder m15368m = lbb.m15368m("Error invoking the method '", attrValueAndCheckIfNotNull, "' on the temporary TeXFormula '", attrValueAndCheckIfNotNull2, "' while constructing the predefined TeXFormula '");
+                m15368m.append(TeXFormulaParser.this.formulaName);
+                m15368m.append("'!\n");
+                m15368m.append(e.toString());
+                throw new XMLResourceParseException(m15368m.toString());
             }
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     private class ReturnParser implements ActionParser {
         public ReturnParser() {
         }
@@ -224,14 +224,14 @@ public class TeXFormulaParser {
                 TeXFormulaParser.this.result = obj;
                 return;
             }
-            StringBuilder m2825n = bi8.m2825n("contains an unknown temporary TeXFormula variable name '", attrValueAndCheckIfNotNull, "' for the predefined TeXFormula '");
-            m2825n.append(TeXFormulaParser.this.formulaName);
-            m2825n.append("'!");
-            throw new XMLResourceParseException(PredefinedTeXFormulaParser.RESOURCE_NAME, TeXFormulaParser.RETURN_EL, "name", m2825n.toString());
+            StringBuilder m27899o = tj8.m27899o("contains an unknown temporary TeXFormula variable name '", attrValueAndCheckIfNotNull, "' for the predefined TeXFormula '");
+            m27899o.append(TeXFormulaParser.this.formulaName);
+            m27899o.append("'!");
+            throw new XMLResourceParseException(PredefinedTeXFormulaParser.RESOURCE_NAME, TeXFormulaParser.RETURN_EL, "name", m27899o.toString());
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     private class TeXConstantsValueParser implements ArgumentValueParser {
         public TeXConstantsValueParser() {
         }
@@ -242,12 +242,12 @@ public class TeXFormulaParser {
             try {
                 return Integer.valueOf(TeXConstants.class.getDeclaredField(str).getInt(null));
             } catch (Exception e) {
-                throw new XMLResourceParseException(PredefinedTeXFormulaParser.RESOURCE_NAME, "Argument", TeXFormulaParser.ARG_VAL_ATTR, xf4.m30593x("has an unknown constant name as value : '", str, "'!"), e);
+                throw new XMLResourceParseException(PredefinedTeXFormulaParser.RESOURCE_NAME, "Argument", TeXFormulaParser.ARG_VAL_ATTR, fk6.m7175o("has an unknown constant name as value : '", str, "'!"), e);
             }
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     private class TeXFormulaValueParser implements ArgumentValueParser {
         public TeXFormulaValueParser() {
         }
@@ -261,7 +261,7 @@ public class TeXFormulaParser {
             if (obj != null) {
                 return (TeXFormula) obj;
             }
-            t53.m25528f(PredefinedTeXFormulaParser.RESOURCE_NAME, "Argument", TeXFormulaParser.ARG_VAL_ATTR, xf4.m30593x("has an unknown temporary TeXFormula name as value : '", str, "'!"));
+            y53.m32613e(PredefinedTeXFormulaParser.RESOURCE_NAME, "Argument", TeXFormulaParser.ARG_VAL_ATTR, fk6.m7175o("has an unknown temporary TeXFormula name as value : '", str, "'!"));
             return null;
         }
     }
@@ -311,7 +311,7 @@ public class TeXFormulaParser {
     /* JADX INFO: Access modifiers changed from: private */
     public static void checkNullValue(String str, String str2) {
         if (str.equals("")) {
-            t53.m25528f(PredefinedTeXFormulaParser.RESOURCE_NAME, "Argument", ARG_VAL_ATTR, xf4.m30593x("is required for an argument of type '", str2, "'!"));
+            y53.m32613e(PredefinedTeXFormulaParser.RESOURCE_NAME, "Argument", ARG_VAL_ATTR, fk6.m7175o("is required for an argument of type '", str2, "'!"));
         }
     }
 
@@ -322,7 +322,7 @@ public class TeXFormulaParser {
         for (int i2 = 0; i2 < nodeList.getLength(); i2++) {
             Class<?> cls = classMappings.get(getAttrValueAndCheckIfNotNull(TeXSymbolParser.TYPE_ATTR, (Element) nodeList.item(i2)));
             if (cls == null) {
-                t53.m25528f(PredefinedTeXFormulaParser.RESOURCE_NAME, "Argument", TeXSymbolParser.TYPE_ATTR, "has an invalid class name value!");
+                y53.m32613e(PredefinedTeXFormulaParser.RESOURCE_NAME, "Argument", TeXSymbolParser.TYPE_ATTR, "has an invalid class name value!");
                 return null;
             }
             clsArr[i] = cls;
@@ -350,7 +350,7 @@ public class TeXFormulaParser {
         if (!attribute.equals("")) {
             return attribute;
         }
-        t53.m25528f(PredefinedTeXFormulaParser.RESOURCE_NAME, element.getTagName(), str, null);
+        y53.m32613e(PredefinedTeXFormulaParser.RESOURCE_NAME, element.getTagName(), str, null);
         return null;
     }
 
@@ -369,7 +369,7 @@ public class TeXFormulaParser {
         return this.result;
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     private class StringValueParser implements ArgumentValueParser {
         public StringValueParser() {
         }

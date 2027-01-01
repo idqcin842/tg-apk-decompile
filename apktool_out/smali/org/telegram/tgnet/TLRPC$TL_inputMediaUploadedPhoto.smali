@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_inputMediaUploadedPhoto;
 .super Lorg/telegram/tgnet/TLRPC$InputMedia;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -92,7 +92,7 @@
     move-result v0
 
     .line 28
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$InputFile;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$InputFile;
+    invoke-static {p1, v0, p2}, Lgsb;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lgsb;
 
     .line 29
     .line 30
@@ -100,7 +100,7 @@
     move-result-object v0
 
     .line 32
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$InputMedia;->file:Lorg/telegram/tgnet/TLRPC$InputFile;
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$InputMedia;->file:Lgsb;
 
     .line 33
     .line 34
@@ -123,15 +123,15 @@
 
     .line 42
     .line 43
-    new-instance v0, Lodb;
+    new-instance v0, Lwod;
 
     .line 44
     .line 45
-    const/16 v2, 0xe
+    const/16 v2, 0x1a
 
     .line 46
     .line 47
-    invoke-direct {v0, v2}, Lodb;-><init>(B)V
+    invoke-direct {v0, v2}, Lwod;-><init>(B)V
 
     .line 48
     .line 49
@@ -205,7 +205,7 @@
     move-result v0
 
     .line 83
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$InputDocument;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$InputDocument;
+    invoke-static {p1, v0, p2}, Lyrb;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lyrb;
 
     .line 84
     .line 85
@@ -213,7 +213,7 @@
     move-result-object p1
 
     .line 87
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$InputMedia;->video:Lorg/telegram/tgnet/TLRPC$InputDocument;
+    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$InputMedia;->video:Lyrb;
 
     .line 88
     .line 89
@@ -283,7 +283,7 @@
     .line 29
     .line 30
     .line 31
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$InputMedia;->file:Lorg/telegram/tgnet/TLRPC$InputFile;
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$InputMedia;->file:Lgsb;
 
     .line 32
     .line 33
@@ -366,7 +366,7 @@
 
     .line 71
     .line 72
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$InputMedia;->video:Lorg/telegram/tgnet/TLRPC$InputDocument;
+    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$InputMedia;->video:Lyrb;
 
     .line 73
     .line 74

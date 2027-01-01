@@ -1,70 +1,287 @@
 .class public final Ljj9;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lsre;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# instance fields
-.field public final a:Lorg/telegram/tgnet/tl/TL_iv$PageBlock;
-
-.field public final b:I
-
-.field public final c:I
-
-.field public final d:Z
-
-.field public final e:Z
+# static fields
+.field public static final synthetic b:I
 
 
 # direct methods
-.method public constructor <init>(Lorg/telegram/tgnet/tl/TL_iv$PageBlock;II)V
-    .locals 6
-
-    const/4 v4, 0x0
-
-    const/4 v5, 0x0
-
-    move-object v0, p0
-
-    move-object v1, p1
-
-    move v2, p2
-
-    move v3, p3
-
-    .line 15
-    invoke-direct/range {v0 .. v5}, Ljj9;-><init>(Lorg/telegram/tgnet/tl/TL_iv$PageBlock;IIZZ)V
-
-    return-void
-.end method
-
-.method public constructor <init>(Lorg/telegram/tgnet/tl/TL_iv$PageBlock;IIZZ)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Ljj9;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Ljj9;->a:Lorg/telegram/tgnet/tl/TL_iv$PageBlock;
+    invoke-direct {v0}, Lsre;-><init>()V
 
+    .line 4
     .line 5
     .line 6
-    iput p2, p0, Ljj9;->b:I
+    invoke-static {v0}, Lsre;->h(Lsre;)V
 
     .line 7
     .line 8
-    iput p3, p0, Ljj9;->c:I
-
     .line 9
-    .line 10
-    iput-boolean p4, p0, Ljj9;->d:Z
-
-    .line 11
-    .line 12
-    iput-boolean p5, p0, Ljj9;->e:Z
-
-    .line 13
-    .line 14
     return-void
+.end method
+
+
+# virtual methods
+.method public final b(Landroid/view/View;Ltre;ZLdte;Lite;)V
+    .locals 2
+
+    .line 1
+    check-cast p1, Lkj9;
+
+    .line 2
+    .line 3
+    iget-object p0, p2, Ltre;->H:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    check-cast p0, Lsi0;
+
+    .line 6
+    .line 7
+    iget-object p2, p2, Ltre;->I:Ljava/lang/Object;
+
+    .line 8
+    .line 9
+    check-cast p2, Lij9;
+
+    .line 10
+    .line 11
+    iget-object p3, p1, Lkj9;->r:Lae9;
+
+    .line 12
+    .line 13
+    iput-object p0, p1, Lxc9;->a:Lsi0;
+
+    .line 14
+    .line 15
+    iput-object p2, p1, Lkj9;->s:Lij9;
+
+    .line 16
+    .line 17
+    const/high16 p4, 0x41800000    # 16.0f
+
+    .line 18
+    .line 19
+    invoke-static {p4}, Lgm;->M(F)I
+
+    .line 20
+    .line 21
+    .line 22
+    move-result p5
+
+    .line 23
+    const/high16 v0, 0x3f800000    # 1.0f
+
+    .line 24
+    .line 25
+    invoke-static {v0}, Lgm;->M(F)I
+
+    .line 26
+    .line 27
+    .line 28
+    move-result v0
+
+    .line 29
+    invoke-static {p4}, Lgm;->M(F)I
+
+    .line 30
+    .line 31
+    .line 32
+    move-result p4
+
+    .line 33
+    const/high16 v1, 0x41000000    # 8.0f
+
+    .line 34
+    .line 35
+    invoke-static {v1}, Lgm;->M(F)I
+
+    .line 36
+    .line 37
+    .line 38
+    move-result v1
+
+    .line 39
+    invoke-virtual {p1, p5, v0, p4, v1}, Lxc9;->f(IIII)V
+
+    .line 40
+    .line 41
+    .line 42
+    invoke-virtual {p1, p0}, Lxc9;->c(Lsi0;)V
+
+    .line 43
+    .line 44
+    .line 45
+    const/4 p1, 0x0
+
+    .line 46
+    if-eqz p2, :cond_0
+
+    .line 47
+    .line 48
+    iget-wide p4, p0, Lsi0;->t:J
+
+    .line 49
+    .line 50
+    check-cast p2, Lqf9;
+
+    .line 51
+    .line 52
+    iget-object p0, p2, Lqf9;->a:Ljg9;
+
+    .line 53
+    .line 54
+    iget-object p0, p0, Ljg9;->x3:Ljava/util/HashMap;
+
+    .line 55
+    .line 56
+    invoke-static {p4, p5}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    .line 57
+    .line 58
+    .line 59
+    move-result-object p2
+
+    .line 60
+    invoke-virtual {p0, p2}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 61
+    .line 62
+    .line 63
+    move-result-object p0
+
+    .line 64
+    check-cast p0, Lorg/telegram/tgnet/tl/TL_iv$RichText;
+
+    .line 65
+    .line 66
+    goto :goto_0
+
+    .line 67
+    :cond_0
+    move-object p0, p1
+
+    .line 68
+    :goto_0
+    invoke-static {p0}, Lgk9;->l(Lorg/telegram/tgnet/tl/TL_iv$RichText;)Ljava/lang/String;
+
+    .line 69
+    .line 70
+    .line 71
+    move-result-object p2
+
+    .line 72
+    invoke-virtual {p3}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
+
+    .line 73
+    .line 74
+    .line 75
+    move-result-object p4
+
+    .line 76
+    invoke-static {p4}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 77
+    .line 78
+    .line 79
+    move-result-object p4
+
+    .line 80
+    invoke-virtual {p4, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 81
+    .line 82
+    .line 83
+    move-result p2
+
+    .line 84
+    if-nez p2, :cond_1
+
+    .line 85
+    .line 86
+    const/4 p2, 0x1
+
+    .line 87
+    invoke-static {p0, p1, p2}, Lgk9;->r(Lorg/telegram/tgnet/tl/TL_iv$RichText;Lorg/telegram/tgnet/tl/TL_iv$PageBlock;Z)Landroid/text/SpannableStringBuilder;
+
+    .line 88
+    .line 89
+    .line 90
+    move-result-object p0
+
+    .line 91
+    invoke-virtual {p3}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
+
+    .line 92
+    .line 93
+    .line 94
+    move-result-object p2
+
+    .line 95
+    invoke-virtual {p2}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
+
+    .line 96
+    .line 97
+    .line 98
+    move-result-object p2
+
+    .line 99
+    const/4 p4, 0x0
+
+    .line 100
+    invoke-static {p0, p2, p4, p1, p4}, Lts3;->m(Ljava/lang/CharSequence;Landroid/graphics/Paint$FontMetricsInt;Z[II)Ljava/lang/CharSequence;
+
+    .line 101
+    .line 102
+    .line 103
+    move-result-object p0
+
+    .line 104
+    invoke-virtual {p3, p0}, Lae9;->setTextSilently(Ljava/lang/CharSequence;)V
+
+    .line 105
+    .line 106
+    .line 107
+    invoke-virtual {p3}, Lyq3;->f()V
+
+    .line 108
+    .line 109
+    .line 110
+    :cond_1
+    return-void
+.end method
+
+.method public final d(Landroid/content/Context;Lo59;ILs7e;)Landroid/view/View;
+    .locals 0
+
+    .line 1
+    new-instance p0, Lkj9;
+
+    .line 2
+    .line 3
+    invoke-direct {p0, p1, p4}, Lkj9;-><init>(Landroid/content/Context;Ls7e;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object p0
+.end method
+
+.method public final f()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
 .end method

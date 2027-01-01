@@ -1,241 +1,190 @@
 package p000;
 
-import android.graphics.PorterDuff;
-import android.text.TextUtils;
-import android.view.View;
-import android.widget.FrameLayout;
-import android.widget.ImageView;
-import android.widget.LinearLayout;
-import android.widget.TextView;
-import java.util.List;
-import org.telegram.messenger.web.R;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.tgnet.TLRPC;
+import android.app.Activity;
+import android.view.MotionEvent;
+import android.view.ViewConfiguration;
+import android.view.ViewGroup;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.LaunchActivity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class jw1 {
+public final class jw1 extends awe {
 
-    /* renamed from: a */
-    public final AbstractC1227e f35223a;
+    /* renamed from: M1 */
+    public final int f35361M1;
 
-    /* renamed from: b */
-    public final TLRPC.Chat f35224b;
+    /* renamed from: N1 */
+    public final ly6 f35362N1;
 
-    /* renamed from: c */
-    public final int f35225c;
+    /* renamed from: O1 */
+    public final yh4 f35363O1;
 
-    /* renamed from: d */
-    public FrameLayout f35226d;
+    /* renamed from: P1 */
+    public final sza f35364P1;
 
-    /* renamed from: e */
-    public gw1 f35227e;
+    /* renamed from: Q1 */
+    public final sza f35365Q1;
 
-    /* renamed from: f */
-    public LinearLayout f35228f;
+    /* renamed from: R1 */
+    public float f35366R1;
 
-    /* renamed from: g */
-    public TextView f35229g;
+    /* renamed from: S1 */
+    public boolean f35367S1;
 
-    /* renamed from: h */
-    public ImageView f35230h;
+    /* renamed from: T1 */
+    public int f35368T1;
 
-    /* renamed from: i */
-    public hw1 f35231i;
+    /* renamed from: U1 */
+    public final /* synthetic */ lw1 f35369U1;
 
-    /* renamed from: j */
-    public TLRPC.ChatFull f35232j;
-
-    /* renamed from: k */
-    public int f35233k;
-
-    /* renamed from: l */
-    public int f35234l = -1;
-
-    /* renamed from: m */
-    public iw1 f35235m;
-
-    public jw1(AbstractC1227e abstractC1227e, TLRPC.Chat chat) {
-        this.f35223a = abstractC1227e;
-        this.f35224b = chat;
-        this.f35225c = abstractC1227e.getCurrentAccount();
-    }
-
-    /* renamed from: a */
-    public final void m13581a(boolean z, boolean z2) {
-        if (z != (this.f35226d.getVisibility() == 0)) {
-            if (z) {
-                int i = this.f35234l;
-                AbstractC1227e abstractC1227e = this.f35223a;
-                TLRPC.Chat chat = this.f35224b;
-                if (i == -1 && chat != null) {
-                    d97 messagesController = abstractC1227e.getMessagesController();
-                    long j = chat.f50260id;
-                    i = messagesController.f11894a4.getInt("chatPendingRequests" + j, 0);
-                    this.f35234l = i;
-                }
-                if (this.f35233k == i) {
-                    return;
-                }
-                if (i != 0 && chat != null) {
-                    abstractC1227e.getMessagesController().m5254T4(0, chat.f50260id);
-                }
-            }
-            iw1 iw1Var = this.f35235m;
-            if (iw1Var != null) {
-                iw1Var.mo5679d(z, z2);
-            }
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public jw1(lw1 lw1Var, AbstractC1224e abstractC1224e, long j) {
+        super(abstractC1224e.getCurrentAccount(), abstractC1224e.getResourceProvider(), abstractC1224e.getParentActivity());
+        this.f35369U1 = lw1Var;
+        this.f35361M1 = ViewConfiguration.get(getContext()).getScaledTouchSlop();
+        int i = w7e.f81399U6;
+        m2767p0(w7e.m30895u0(i, this.f6358K0));
+        this.f3424E1 = i;
+        this.f3423D1 = i;
+        m1714D0(0.0f);
+        m2735G(i);
+        this.f3447z1 = false;
+        this.f3420A1 = false;
+        ly6 ly6Var = new ly6(this, abstractC1224e, this.f6395c, j);
+        this.f35362N1 = ly6Var;
+        ly6Var.f84224B = false;
+        this.f6424r0 = (byte) 75;
+        this.f3442u1.f94398O.setHint(x96.m31732M0(2131745320, null));
+        C1491rc c1491rc = ly6Var.f84232f;
+        this.f3436o1 = c1491rc;
+        this.f3435n1 = c1491rc;
+        this.f3434m1.setAdapter(c1491rc);
+        this.f3434m1.m18302z1();
+        v38 v38Var = this.f3434m1;
+        ly6Var.f84242p = v38Var;
+        v38Var.setOnItemClickListener(new be4(ly6Var, (byte) 12));
+        e69 onScrollListener = v38Var.getOnScrollListener();
+        if (onScrollListener == null) {
+            v38Var.setOnScrollListener(ly6Var.f84226D);
+        } else {
+            v38Var.setOnScrollListener(new og1(ly6Var, onScrollListener, (byte) 6));
         }
+        int indexOfChild = ((ViewGroup) this.f3434m1.getParent()).indexOfChild(this.f3434m1);
+        yh4 m31448b = ly6Var.m31448b();
+        this.f35363O1 = m31448b;
+        this.f6392b.addView(m31448b, indexOfChild, zch.m33987c(-1.0f, -1));
+        sza m31447a = ly6Var.m31447a();
+        this.f35364P1 = m31447a;
+        this.f6392b.addView(m31447a, indexOfChild, zch.m33987c(-1.0f, -1));
+        sza m31449c = ly6Var.m31449c();
+        this.f35365Q1 = m31449c;
+        this.f6392b.addView(m31449c, indexOfChild, zch.m33987c(-1.0f, -1));
+        ly6Var.m31451e();
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    /* renamed from: b */
-    public final FrameLayout m13582b() {
-        if (this.f35226d == null) {
-            AbstractC1227e abstractC1227e = this.f35223a;
-            FrameLayout frameLayout = new FrameLayout(abstractC1227e.getParentActivity());
-            this.f35226d = frameLayout;
-            final byte b = 0;
-            frameLayout.setBackground(gkb.m9556M0(false));
-            this.f35226d.setOnClickListener(new View.OnClickListener(this) { // from class: fw1
-
-                /* renamed from: b */
-                public final /* synthetic */ jw1 f19851b;
-
-                {
-                    this.f19851b = this;
-                }
-
-                @Override // android.view.View.OnClickListener
-                public final void onClick(View view) {
-                    byte b2 = b;
-                    jw1 jw1Var = this.f19851b;
-                    switch (b2) {
-                        case 0:
-                            AbstractC1227e abstractC1227e2 = jw1Var.f35223a;
-                            hw1 hw1Var = jw1Var.f35231i;
-                            if (hw1Var == null) {
-                                hw1Var = new hw1(jw1Var, abstractC1227e2, jw1Var.f35224b.f50260id);
-                                jw1Var.f35231i = hw1Var;
-                            }
-                            abstractC1227e2.showDialog(hw1Var);
-                            break;
-                        default:
-                            jw1Var.f35223a.getMessagesController().m5254T4(jw1Var.f35233k, jw1Var.f35224b.f50260id);
-                            jw1Var.f35234l = jw1Var.f35233k;
-                            jw1Var.m13581a(false, true);
-                            break;
-                    }
-                }
-            });
-            LinearLayout linearLayout = new LinearLayout(abstractC1227e.getParentActivity());
-            this.f35228f = linearLayout;
-            linearLayout.setOrientation(0);
-            this.f35226d.addView(this.f35228f, ame.m1237d(-1, -1.0f, 48, 0.0f, 0.0f, 100.0f, 0.0f));
-            gw1 gw1Var = new gw1(0 == true ? 1 : 0, abstractC1227e.getParentActivity(), 0 == true ? 1 : 0);
-            this.f35227e = gw1Var;
-            gw1Var.setAvatarsTextSize(AbstractC1097nl.m16645M(18.0f));
-            v90 v90Var = this.f35227e.f79905a;
-            for (int i = 0; i < v90Var.f75480c.length; i++) {
-                v90Var.m27380j(0, 0, null);
-            }
-            this.f35228f.addView(this.f35227e, ame.m1237d(-2, -1.0f, 48, 8.0f, 0.0f, 10.0f, 0.0f));
-            TextView textView = new TextView(abstractC1227e.getParentActivity());
-            this.f35229g = textView;
-            textView.setEllipsize(TextUtils.TruncateAt.END);
-            this.f35229g.setGravity(16);
-            this.f35229g.setSingleLine();
-            this.f35229g.setText((CharSequence) null);
-            elb.m6694W(this.f35229g, gkb.f23585We, abstractC1227e.getResourceProvider());
-            this.f35229g.setTypeface(AbstractC1097nl.m16785o());
-            this.f35228f.addView(this.f35229g, ame.m1237d(-1, -1.0f, 48, 0.0f, 0.0f, 0.0f, 0.0f));
-            this.f35230h = new ImageView(abstractC1227e.getParentActivity());
-            int i2 = gkb.f24221x7;
-            int themedColor = abstractC1227e.getThemedColor(i2);
-            final byte b2 = 1;
-            tc0 m9602f0 = gkb.m9602f0(436207615 & themedColor, 1, AbstractC1097nl.m16645M(14.0f));
-            int i3 = themedColor >>> 24;
-            ImageView imageView = this.f35230h;
-            if (i3 == 255) {
-                elb.m6688Q(imageView, m9602f0, null, elb.m6706g(i2, 25), abstractC1227e.getResourceProvider());
+    @Override // p000.awe
+    /* renamed from: A0 */
+    public final void mo1711A0(MotionEvent motionEvent, C0935j7 c0935j7) {
+        AbstractC1224e abstractC1224e;
+        int action = motionEvent.getAction();
+        ly6 ly6Var = this.f35362N1;
+        if (action == 0) {
+            this.f35366R1 = this.f3444w1;
+            ly6Var.m31454i(false);
+        } else if (motionEvent.getAction() == 1 && Math.abs(this.f3444w1 - this.f35366R1) < this.f35361M1 && !this.f35367S1) {
+            Activity m8851X = AbstractC0361gm.m8851X(getContext());
+            if (m8851X instanceof LaunchActivity) {
+                LaunchActivity launchActivity = (LaunchActivity) m8851X;
+                abstractC1224e = (AbstractC1224e) launchActivity.m20531N().getFragmentStack().get(launchActivity.m20531N().getFragmentStack().size() - 1);
             } else {
-                imageView.setBackground(m9602f0);
+                abstractC1224e = null;
             }
-            elb.m6717r(this.f35230h, gkb.f23539Ue, abstractC1227e.getResourceProvider(), PorterDuff.Mode.MULTIPLY);
-            this.f35230h.setContentDescription(s76.m24195M0(2131751999, null));
-            this.f35230h.setImageResource(R.drawable.miniplayer_close);
-            this.f35230h.setScaleType(ImageView.ScaleType.CENTER);
-            this.f35230h.setOnClickListener(new View.OnClickListener(this) { // from class: fw1
-
-                /* renamed from: b */
-                public final /* synthetic */ jw1 f19851b;
-
-                {
-                    this.f19851b = this;
-                }
-
-                @Override // android.view.View.OnClickListener
-                public final void onClick(View view) {
-                    byte b22 = b2;
-                    jw1 jw1Var = this.f19851b;
-                    switch (b22) {
-                        case 0:
-                            AbstractC1227e abstractC1227e2 = jw1Var.f35223a;
-                            hw1 hw1Var = jw1Var.f35231i;
-                            if (hw1Var == null) {
-                                hw1Var = new hw1(jw1Var, abstractC1227e2, jw1Var.f35224b.f50260id);
-                                jw1Var.f35231i = hw1Var;
-                            }
-                            abstractC1227e2.showDialog(hw1Var);
-                            break;
-                        default:
-                            jw1Var.f35223a.getMessagesController().m5254T4(jw1Var.f35233k, jw1Var.f35224b.f50260id);
-                            jw1Var.f35234l = jw1Var.f35233k;
-                            jw1Var.m13581a(false, true);
-                            break;
-                    }
-                }
-            });
-            this.f35226d.addView(this.f35230h, ame.m1237d(36, -1.0f, 53, 0.0f, 0.0f, 4.0f, 0.0f));
-            TLRPC.ChatFull chatFull = this.f35232j;
-            if (chatFull != null) {
-                m13583c(chatFull.requests_pending, chatFull.recent_requesters, false);
+            if (abstractC1224e instanceof pr1) {
+                boolean m23922pa = ((pr1) abstractC1224e).m23922pa();
+                this.f35367S1 = true;
+                AbstractC0361gm.m8914i3(new ye6((Object) this, (Object) c0935j7, (byte) 26), m23922pa ? 200L : 0L);
+            } else {
+                this.f35367S1 = true;
+                m2771s0(true);
+                c0935j7.requestFocus();
+                AbstractC0361gm.m8909h3(new ds5(c0935j7, (byte) 2));
             }
         }
-        return this.f35226d;
+        if (motionEvent.getAction() == 1 || motionEvent.getAction() == 3) {
+            ly6Var.m31454i(true);
+        }
     }
 
-    /* renamed from: c */
-    public final void m13583c(int i, List list, boolean z) {
-        if (this.f35226d != null) {
-            AbstractC1227e abstractC1227e = this.f35223a;
-            if (i <= 0) {
-                TLRPC.Chat chat = this.f35224b;
-                if (chat != null) {
-                    abstractC1227e.getMessagesController().m5254T4(0, chat.f50260id);
-                    this.f35234l = 0;
-                }
-                m13581a(false, z);
-                this.f35233k = 0;
-                return;
-            }
-            if (this.f35233k != i) {
-                this.f35233k = i;
-                this.f35229g.setText(s76.m24183G(i, "JoinUsersRequests", new Object[0]));
-                m13581a(true, z);
-                if (list == null || list.isEmpty()) {
-                    return;
-                }
-                int min = Math.min(3, list.size());
-                for (int i2 = 0; i2 < min; i2++) {
-                    TLRPC.User m5272X1 = abstractC1227e.getMessagesController().m5272X1((Long) list.get(i2));
-                    if (m5272X1 != null) {
-                        this.f35227e.m29380b(i2, this.f35225c, m5272X1);
-                    }
-                }
-                this.f35227e.setCount(min);
-                this.f35227e.m29379a(true);
-            }
+    @Override // p000.awe
+    /* renamed from: C0 */
+    public final void mo1713C0(String str) {
+        this.f35362N1.m31455j(str);
+    }
+
+    @Override // p000.awe
+    /* renamed from: E0 */
+    public final void mo1715E0(int i) {
+        super.mo1715E0(i);
+        this.f35363O1.setTranslationY(this.f3433l1.getMeasuredHeight() + i);
+        float f = i;
+        this.f35364P1.setTranslationY(f);
+        this.f35365Q1.setTranslationY(f);
+    }
+
+    @Override // p000.awe
+    /* renamed from: H0 */
+    public final void mo1718H0() {
+        v38 v38Var = this.f3434m1;
+        if (v38Var.getChildCount() > 0) {
+            super.mo1718H0();
+            return;
         }
+        int paddingTop = v38Var.getVisibility() == 0 ? v38Var.getPaddingTop() - AbstractC0361gm.m8796M(8.0f) : 0;
+        if (this.f3444w1 != paddingTop) {
+            this.f3444w1 = paddingTop;
+            mo1715E0(paddingTop);
+        }
+    }
+
+    @Override // p000.awe, p000.bv0, android.app.Dialog, android.content.DialogInterface, p000.ie0
+    public final void dismiss() {
+        lw1 lw1Var = this.f35369U1;
+        jw1 jw1Var = (jw1) lw1Var.f41870k;
+        if (jw1Var != null && !jw1Var.f35362N1.f84228b) {
+            lw1Var.f41870k = null;
+        }
+        super.dismiss();
+    }
+
+    @Override // p000.bv0
+    /* renamed from: m0 */
+    public final void mo46m0() {
+        super.mo46m0();
+        int m30895u0 = w7e.m30895u0(w7e.f81399U6, this.f6358K0);
+        if (m30895u0 != this.f35368T1) {
+            this.f35368T1 = m30895u0;
+            m2767p0(m30895u0);
+        }
+    }
+
+    @Override // p000.bv0, android.app.Dialog
+    public final void onBackPressed() {
+        vy6 vy6Var = this.f35362N1.f84245s;
+        if (vy6Var != null) {
+            vy6Var.m30632e(false);
+        } else {
+            super.onBackPressed();
+        }
+    }
+
+    @Override // p000.bv0, android.app.Dialog
+    public final void show() {
+        ly6 ly6Var = this.f35362N1;
+        if (ly6Var.f84228b && this.f3444w1 == 0) {
+            this.f3444w1 = AbstractC0361gm.m8796M(8.0f);
+        }
+        super.show();
+        ly6Var.f84228b = false;
     }
 }

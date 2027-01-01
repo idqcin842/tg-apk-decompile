@@ -1,37 +1,34 @@
 package p000;
 
-import android.graphics.Canvas;
+import android.content.ClipboardManager;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class kw8 extends h49 {
+public final /* synthetic */ class kw8 implements ClipboardManager.OnPrimaryClipChangedListener {
 
-    /* renamed from: g3 */
-    public r94 f37906g3;
+    /* renamed from: a */
+    public final /* synthetic */ byte f39004a;
 
-    /* renamed from: h3 */
-    public yw8 f37907h3;
+    /* renamed from: b */
+    public final /* synthetic */ AbstractC1224e f39005b;
 
-    @Override // p000.h49, android.view.ViewGroup, android.view.View
-    public final void dispatchDraw(Canvas canvas) {
-        Canvas canvas2;
-        int i;
-        if (this.f37907h3 != null) {
-            canvas2 = canvas;
-            i = canvas2.saveLayer(0.0f, 0.0f, getWidth(), getHeight(), null);
-        } else {
-            canvas2 = canvas;
-            i = -1;
-        }
-        r94 r94Var = this.f37906g3;
-        if (r94Var != null) {
-            r94Var.m12768x(canvas2);
-        }
-        super.dispatchDraw(canvas2);
-        yw8 yw8Var = this.f37907h3;
-        if (yw8Var != null) {
-            yw8Var.m12768x(canvas2);
-            canvas2.restoreToCount(i);
+    public /* synthetic */ kw8(AbstractC1224e abstractC1224e, byte b) {
+        this.f39004a = b;
+        this.f39005b = abstractC1224e;
+    }
+
+    @Override // android.content.ClipboardManager.OnPrimaryClipChangedListener
+    public final void onPrimaryClipChanged() {
+        byte b = this.f39004a;
+        AbstractC1224e abstractC1224e = this.f39005b;
+        switch (b) {
+            case 0:
+                ((ow8) abstractC1224e).m22249j0();
+                break;
+            default:
+                ((ggf) abstractC1224e).m8481s0(true);
+                break;
         }
     }
 }

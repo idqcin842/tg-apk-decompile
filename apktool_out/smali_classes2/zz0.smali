@@ -1,742 +1,571 @@
-.class public final enum Lzz0;
-.super Ljava/lang/Enum;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-
-# static fields
-.field public static final enum E:Lzz0;
-
-.field public static final enum F:Lzz0;
-
-.field public static final enum G:Lzz0;
-
-.field public static final enum H:Lzz0;
-
-.field public static final enum I:Lzz0;
-
-.field public static final enum J:Lzz0;
-
-.field public static final synthetic K:[Lzz0;
-
-.field public static final enum e:Lzz0;
-
-.field public static final enum f:Lzz0;
-
-.field public static final enum h:Lzz0;
-
-.field public static final enum n:Lzz0;
-
-.field public static final enum r:Lzz0;
-
-.field public static final enum s:Lzz0;
-
-.field public static final enum w:Lzz0;
-
-.field public static final enum x:Lzz0;
-
-.field public static final enum y:Lzz0;
+.class public final Lzz0;
+.super Landroid/widget/FrameLayout;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Ljava/lang/String;
+.field public final a:Lln;
 
-.field public final b:I
+.field public final b:Lln;
 
-.field public final c:Z
+.field public final c:Landroid/graphics/Paint;
 
-.field public final d:Lyz0;
+.field public final d:Landroid/graphics/RectF;
+
+.field public final e:J
+
+.field public final synthetic f:La01;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 27
+.method public constructor <init>(La01;Landroid/app/Activity;)V
+    .locals 2
 
     .line 1
-    new-instance v0, Lzz0;
+    iput-object p1, p0, Lzz0;->f:La01;
 
     .line 2
     .line 3
-    const-string v1, "PHOTO"
+    invoke-direct {p0, p2}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
 
     .line 4
     .line 5
-    const/4 v2, 0x0
-
     .line 6
-    const-string v3, "PhotoSavedHint"
+    new-instance p1, Lln;
 
     .line 7
     .line 8
-    const v4, 0x7f0fe07b
+    sget-object p2, Lb03;->h:Lb03;
 
     .line 9
     .line 10
+    const-wide/16 v0, 0x140
+
     .line 11
-    sget-object v10, Lyz0;->e:Lyz0;
-
     .line 12
+    invoke-direct {p1, v0, v1, p0, p2}, Lln;-><init>(JLandroid/view/View;Landroid/view/animation/Interpolator;)V
+
     .line 13
-    move-object v5, v10
-
     .line 14
-    invoke-direct/range {v0 .. v5}, Lzz0;-><init>(Ljava/lang/String;ILjava/lang/String;ILyz0;)V
-
     .line 15
+    iput-object p1, p0, Lzz0;->a:Lln;
+
     .line 16
     .line 17
-    sput-object v0, Lzz0;->e:Lzz0;
+    new-instance p1, Lln;
 
     .line 18
     .line 19
-    new-instance v1, Lzz0;
+    invoke-direct {p1, v0, v1, p0, p2}, Lln;-><init>(JLandroid/view/View;Landroid/view/animation/Interpolator;)V
 
     .line 20
     .line 21
-    const-string v2, "PhotosSavedHint"
-
     .line 22
+    iput-object p1, p0, Lzz0;->b:Lln;
+
     .line 23
-    const-string v3, "PHOTOS"
-
     .line 24
-    .line 25
-    const/4 v4, 0x1
+    new-instance p1, Landroid/graphics/Paint;
 
+    .line 25
     .line 26
-    invoke-direct {v1, v3, v4, v2, v10}, Lzz0;-><init>(Ljava/lang/String;ILjava/lang/String;Lyz0;)V
+    const/4 p2, 0x1
 
     .line 27
+    invoke-direct {p1, p2}, Landroid/graphics/Paint;-><init>(I)V
+
     .line 28
     .line 29
-    sput-object v1, Lzz0;->f:Lzz0;
-
     .line 30
+    iput-object p1, p0, Lzz0;->c:Landroid/graphics/Paint;
+
     .line 31
-    new-instance v5, Lzz0;
-
     .line 32
+    sget-object p2, Landroid/graphics/Paint$Style;->STROKE:Landroid/graphics/Paint$Style;
+
     .line 33
-    const-string v8, "VideoSavedHint"
-
     .line 34
-    .line 35
-    const v9, 0x7f0fd188
+    invoke-virtual {p1, p2}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
+    .line 35
     .line 36
     .line 37
-    .line 38
-    const-string v6, "VIDEO"
+    const p2, 0xfffffff
 
+    .line 38
     .line 39
     .line 40
-    const/4 v7, 0x2
+    invoke-virtual {p1, p2}, Landroid/graphics/Paint;->setColor(I)V
 
     .line 41
-    invoke-direct/range {v5 .. v10}, Lzz0;-><init>(Ljava/lang/String;ILjava/lang/String;ILyz0;)V
-
     .line 42
     .line 43
+    const p2, 0x3fd47ae1    # 1.66f
+
     .line 44
-    move-object v2, v5
-
     .line 45
-    sput-object v2, Lzz0;->h:Lzz0;
-
     .line 46
-    .line 47
-    new-instance v3, Lzz0;
+    invoke-static {p2}, Lgm;->M(F)I
 
+    .line 47
     .line 48
     .line 49
-    const-string v5, "VideosSavedHint"
+    move-result p2
 
     .line 50
+    int-to-float p2, p2
+
     .line 51
-    const-string v6, "VIDEOS"
+    invoke-virtual {p1, p2}, Landroid/graphics/Paint;->setStrokeWidth(F)V
 
     .line 52
     .line 53
-    const/4 v11, 0x3
-
     .line 54
-    invoke-direct {v3, v6, v11, v5, v10}, Lzz0;-><init>(Ljava/lang/String;ILjava/lang/String;Lyz0;)V
+    sget-object p2, Landroid/graphics/Paint$Cap;->ROUND:Landroid/graphics/Paint$Cap;
 
     .line 55
     .line 56
-    .line 57
-    sput-object v3, Lzz0;->n:Lzz0;
+    invoke-virtual {p1, p2}, Landroid/graphics/Paint;->setStrokeCap(Landroid/graphics/Paint$Cap;)V
 
+    .line 57
     .line 58
     .line 59
-    new-instance v5, Lzz0;
+    sget-object p2, Landroid/graphics/Paint$Join;->ROUND:Landroid/graphics/Paint$Join;
 
     .line 60
     .line 61
-    const-string v8, "LivePhotoSavedHint"
+    invoke-virtual {p1, p2}, Landroid/graphics/Paint;->setStrokeJoin(Landroid/graphics/Paint$Join;)V
 
     .line 62
     .line 63
-    const v9, 0x7f0fe6e2
-
     .line 64
+    new-instance p1, Landroid/graphics/RectF;
+
     .line 65
     .line 66
-    const-string v6, "LIVEPHOTO"
+    invoke-direct {p1}, Landroid/graphics/RectF;-><init>()V
 
     .line 67
     .line 68
-    const/4 v7, 0x4
-
     .line 69
-    invoke-direct/range {v5 .. v10}, Lzz0;-><init>(Ljava/lang/String;ILjava/lang/String;ILyz0;)V
+    iput-object p1, p0, Lzz0;->d:Landroid/graphics/RectF;
 
     .line 70
     .line 71
-    .line 72
-    sput-object v5, Lzz0;->r:Lzz0;
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
+    .line 72
     .line 73
     .line 74
-    new-instance v6, Lzz0;
+    move-result-wide p1
+
+    .line 75
+    iput-wide p1, p0, Lzz0;->e:J
+
+    .line 76
+    .line 77
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onDraw(Landroid/graphics/Canvas;)V
+    .locals 17
+
+    .line 1
+    move-object/from16 v0, p0
+
+    .line 2
+    .line 3
+    iget-object v1, v0, Lzz0;->f:La01;
+
+    .line 4
+    .line 5
+    iget v2, v1, La01;->a:F
+
+    .line 6
+    .line 7
+    iget-object v3, v0, Lzz0;->a:Lln;
+
+    .line 8
+    .line 9
+    const/4 v4, 0x0
+
+    .line 10
+    invoke-virtual {v3, v4, v2}, Lln;->f(ZF)F
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v2
+
+    .line 14
+    iget v1, v1, La01;->a:F
+
+    .line 15
+    .line 16
+    const/high16 v3, 0x3f800000    # 1.0f
+
+    .line 17
+    .line 18
+    cmpl-float v1, v1, v3
+
+    .line 19
+    .line 20
+    if-ltz v1, :cond_0
+
+    .line 21
+    .line 22
+    const/4 v1, 0x1
+
+    .line 23
+    goto :goto_0
+
+    .line 24
+    :cond_0
+    move v1, v4
+
+    .line 25
+    :goto_0
+    iget-object v5, v0, Lzz0;->b:Lln;
+
+    .line 26
+    .line 27
+    invoke-virtual {v5, v1}, Lln;->e(Z)F
+
+    .line 28
+    .line 29
+    .line 30
+    move-result v1
+
+    .line 31
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
+
+    .line 32
+    .line 33
+    .line 34
+    move-result v5
+
+    .line 35
+    int-to-float v5, v5
+
+    .line 36
+    const/high16 v6, 0x40000000    # 2.0f
+
+    .line 37
+    .line 38
+    div-float/2addr v5, v6
+
+    .line 39
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
+
+    .line 40
+    .line 41
+    .line 42
+    move-result v7
+
+    .line 43
+    int-to-float v7, v7
+
+    .line 44
+    div-float/2addr v7, v6
+
+    .line 45
+    const/high16 v6, 0x41500000    # 13.0f
+
+    .line 46
+    .line 47
+    invoke-static {v6}, Lgm;->O(F)F
+
+    .line 48
+    .line 49
+    .line 50
+    move-result v8
+
+    .line 51
+    sub-float v8, v5, v8
+
+    .line 52
+    .line 53
+    invoke-static {v6}, Lgm;->O(F)F
+
+    .line 54
+    .line 55
+    .line 56
+    move-result v9
+
+    .line 57
+    sub-float v9, v7, v9
+
+    .line 58
+    .line 59
+    invoke-static {v6}, Lgm;->O(F)F
+
+    .line 60
+    .line 61
+    .line 62
+    move-result v10
+
+    .line 63
+    add-float/2addr v10, v5
+
+    .line 64
+    invoke-static {v6}, Lgm;->O(F)F
+
+    .line 65
+    .line 66
+    .line 67
+    move-result v5
+
+    .line 68
+    add-float/2addr v5, v7
+
+    .line 69
+    iget-object v12, v0, Lzz0;->d:Landroid/graphics/RectF;
+
+    .line 70
+    .line 71
+    invoke-virtual {v12, v8, v9, v10, v5}, Landroid/graphics/RectF;->set(FFFF)V
+
+    .line 72
+    .line 73
+    .line 74
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     .line 75
     .line 76
-    const-string v7, "LivePhotosSavedHint"
-
     .line 77
+    move-result-wide v5
+
     .line 78
-    const-string v8, "LIVEPHOTOS"
+    iget-wide v7, v0, Lzz0;->e:J
 
     .line 79
     .line 80
-    const/4 v9, 0x5
+    sub-long/2addr v5, v7
 
     .line 81
-    invoke-direct {v6, v8, v9, v7, v10}, Lzz0;-><init>(Ljava/lang/String;ILjava/lang/String;Lyz0;)V
+    long-to-float v5, v5
 
     .line 82
+    const v6, 0x3ee66666    # 0.45f
+
     .line 83
     .line 84
-    sput-object v6, Lzz0;->s:Lzz0;
-
     .line 85
+    mul-float/2addr v5, v6
+
     .line 86
-    new-instance v7, Lzz0;
+    const v6, 0x45a8c000    # 5400.0f
 
     .line 87
     .line 88
-    const-string v8, "MediaSavedHint"
-
     .line 89
+    rem-float/2addr v5, v6
+
     .line 90
-    const-string v12, "MEDIA"
+    const/high16 v7, 0x44be0000    # 1520.0f
 
     .line 91
     .line 92
-    const/4 v13, 0x6
+    mul-float/2addr v7, v5
 
     .line 93
-    invoke-direct {v7, v12, v13, v8, v10}, Lzz0;-><init>(Ljava/lang/String;ILjava/lang/String;Lyz0;)V
+    div-float/2addr v7, v6
 
     .line 94
+    const/high16 v6, 0x41a00000    # 20.0f
+
     .line 95
     .line 96
-    sput-object v7, Lzz0;->w:Lzz0;
+    sub-float/2addr v7, v6
 
     .line 97
+    const/4 v6, 0x0
+
     .line 98
-    new-instance v14, Lzz0;
+    invoke-static {v6, v7}, Ljava/lang/Math;->max(FF)F
 
     .line 99
     .line 100
-    const-string v15, "PHOTO_TO_DOWNLOADS"
-
     .line 101
+    move-result v6
+
     .line 102
-    const/16 v16, 0x7
+    :goto_1
+    const/4 v7, 0x4
 
     .line 103
+    if-ge v4, v7, :cond_1
+
     .line 104
-    const-string v17, "PhotoSavedToDownloadsHintLinked"
-
     .line 105
-    .line 106
-    const v18, 0x7f0fe07a
+    sget-object v7, Lqf2;->h:Ls54;
 
+    .line 106
     .line 107
+    mul-int/lit16 v8, v4, 0x546
+
     .line 108
     .line 109
-    sget-object v24, Lyz0;->d:Lyz0;
+    int-to-float v9, v8
 
     .line 110
+    sub-float v9, v5, v9
+
     .line 111
-    move-object/from16 v19, v24
-
     .line 112
-    .line 113
-    invoke-direct/range {v14 .. v19}, Lzz0;-><init>(Ljava/lang/String;ILjava/lang/String;ILyz0;)V
+    const v10, 0x4426c000    # 667.0f
 
+    .line 113
     .line 114
     .line 115
+    div-float/2addr v9, v10
+
     .line 116
-    sput-object v14, Lzz0;->x:Lzz0;
+    invoke-virtual {v7, v9}, Ls54;->getInterpolation(F)F
 
     .line 117
     .line 118
-    new-instance v19, Lzz0;
-
     .line 119
-    .line 120
-    const-string v22, "VideoSavedToDownloadsHintLinked"
+    add-int/lit16 v8, v8, 0x29b
 
+    .line 120
     .line 121
+    int-to-float v8, v8
+
     .line 122
-    const v23, 0x7f0fd187
+    sub-float v8, v5, v8
 
     .line 123
     .line 124
+    div-float/2addr v8, v10
+
     .line 125
-    const-string v20, "VIDEO_TO_DOWNLOADS"
+    invoke-virtual {v7, v8}, Ls54;->getInterpolation(F)F
 
     .line 126
     .line 127
-    const/16 v21, 0x8
-
     .line 128
+    move-result v7
+
     .line 129
-    invoke-direct/range {v19 .. v24}, Lzz0;-><init>(Ljava/lang/String;ILjava/lang/String;ILyz0;)V
+    const/high16 v8, 0x437a0000    # 250.0f
 
     .line 130
     .line 131
+    mul-float/2addr v7, v8
+
     .line 132
-    move-object/from16 v8, v19
+    add-float/2addr v6, v7
 
     .line 133
-    .line 134
-    sput-object v8, Lzz0;->y:Lzz0;
+    add-int/lit8 v4, v4, 0x1
 
+    .line 134
     .line 135
+    goto :goto_1
+
     .line 136
-    new-instance v15, Lzz0;
+    :cond_1
+    sub-float v4, v3, v1
 
     .line 137
     .line 138
-    const v19, 0x7f0fee18
+    mul-float/2addr v4, v3
 
     .line 139
-    .line 140
-    .line 141
-    sget-object v20, Lyz0;->h:Lyz0;
+    const/4 v5, -0x1
 
+    .line 140
+    invoke-static {v4, v5}, Lw7e;->q1(FI)I
+
+    .line 141
     .line 142
     .line 143
-    const-string v16, "GIF"
+    move-result v4
 
     .line 144
+    iget-object v5, v0, Lzz0;->c:Landroid/graphics/Paint;
+
     .line 145
-    const/16 v17, 0x9
-
     .line 146
-    .line 147
-    const-string v18, "GifSavedHint"
+    invoke-virtual {v5, v4}, Landroid/graphics/Paint;->setColor(I)V
 
+    .line 147
     .line 148
     .line 149
-    invoke-direct/range {v15 .. v20}, Lzz0;-><init>(Ljava/lang/String;ILjava/lang/String;ILyz0;)V
+    const/high16 v4, -0x3d4c0000    # -90.0f
 
     .line 150
     .line 151
+    sub-float v13, v4, v6
+
     .line 152
-    sput-object v15, Lzz0;->E:Lzz0;
-
     .line 153
-    .line 154
-    new-instance v19, Lzz0;
+    const v4, 0x3ca3d70a    # 0.02f
 
+    .line 154
     .line 155
     .line 156
-    const-string v22, "GifSavedToDownloadsHintLinked"
+    invoke-static {v4, v2}, Ljava/lang/Math;->max(FF)F
 
     .line 157
     .line 158
-    const v23, 0x7f0fee17
-
     .line 159
+    move-result v4
+
     .line 160
+    const/high16 v6, -0x3c4c0000    # -360.0f
+
     .line 161
-    const-string v20, "GIF_TO_DOWNLOADS"
-
     .line 162
-    .line 163
-    const/16 v21, 0xa
+    mul-float v14, v4, v6
 
+    .line 163
     .line 164
+    const/4 v15, 0x0
+
     .line 165
-    invoke-direct/range {v19 .. v24}, Lzz0;-><init>(Ljava/lang/String;ILjava/lang/String;ILyz0;)V
+    move-object/from16 v11, p1
 
     .line 166
     .line 167
+    move-object/from16 v16, v5
+
     .line 168
-    move-object/from16 v10, v19
-
     .line 169
-    .line 170
-    sput-object v10, Lzz0;->F:Lzz0;
+    invoke-virtual/range {v11 .. v16}, Landroid/graphics/Canvas;->drawArc(Landroid/graphics/RectF;FFZLandroid/graphics/Paint;)V
 
+    .line 170
     .line 171
     .line 172
-    new-instance v16, Lzz0;
+    cmpg-float v2, v2, v3
 
     .line 173
     .line 174
-    const-string v17, "AUDIO"
+    if-gez v2, :cond_2
 
     .line 175
     .line 176
-    const/16 v18, 0xb
+    cmpg-float v1, v1, v3
 
     .line 177
     .line 178
-    const-string v19, "AudioSavedHint"
+    if-gez v1, :cond_2
 
     .line 179
     .line 180
-    const v20, 0x7f0ffba5
+    invoke-virtual {v0}, Landroid/view/View;->invalidate()V
 
     .line 181
     .line 182
     .line 183
-    sget-object v21, Lyz0;->f:Lyz0;
+    :cond_2
+    invoke-super/range {p0 .. p1}, Landroid/widget/FrameLayout;->onDraw(Landroid/graphics/Canvas;)V
 
     .line 184
     .line 185
-    invoke-direct/range {v16 .. v21}, Lzz0;-><init>(Ljava/lang/String;ILjava/lang/String;ILyz0;)V
-
     .line 186
-    .line 187
-    .line 188
-    move-object/from16 v12, v21
-
-    .line 189
-    .line 190
-    sput-object v16, Lzz0;->G:Lzz0;
-
-    .line 191
-    .line 192
-    move/from16 v17, v4
-
-    .line 193
-    .line 194
-    new-instance v4, Lzz0;
-
-    .line 195
-    .line 196
-    move/from16 v18, v9
-
-    .line 197
-    .line 198
-    const-string v9, "AudiosSavedHint"
-
-    .line 199
-    .line 200
-    move/from16 v25, v11
-
-    .line 201
-    .line 202
-    const-string v11, "AUDIOS"
-
-    .line 203
-    .line 204
-    move/from16 v26, v13
-
-    .line 205
-    .line 206
-    const/16 v13, 0xc
-
-    .line 207
-    .line 208
-    invoke-direct {v4, v11, v13, v9, v12}, Lzz0;-><init>(Ljava/lang/String;ILjava/lang/String;Lyz0;)V
-
-    .line 209
-    .line 210
-    .line 211
-    sput-object v4, Lzz0;->H:Lzz0;
-
-    .line 212
-    .line 213
-    new-instance v19, Lzz0;
-
-    .line 214
-    .line 215
-    const-string v22, "FileSavedHintLinked"
-
-    .line 216
-    .line 217
-    const v23, 0x7f0fef82
-
-    .line 218
-    .line 219
-    .line 220
-    const-string v20, "UNKNOWN"
-
-    .line 221
-    .line 222
-    const/16 v21, 0xd
-
-    .line 223
-    .line 224
-    invoke-direct/range {v19 .. v24}, Lzz0;-><init>(Ljava/lang/String;ILjava/lang/String;ILyz0;)V
-
-    .line 225
-    .line 226
-    .line 227
-    move-object/from16 v9, v24
-
-    .line 228
-    .line 229
-    sput-object v19, Lzz0;->I:Lzz0;
-
-    .line 230
-    .line 231
-    new-instance v11, Lzz0;
-
-    .line 232
-    .line 233
-    const-string v12, "FilesSavedHintLinked"
-
-    .line 234
-    .line 235
-    move/from16 v20, v13
-
-    .line 236
-    .line 237
-    const-string v13, "UNKNOWNS"
-
-    .line 238
-    .line 239
-    move-object/from16 v21, v0
-
-    .line 240
-    .line 241
-    const/16 v0, 0xe
-
-    .line 242
-    .line 243
-    invoke-direct {v11, v13, v0, v12, v9}, Lzz0;-><init>(Ljava/lang/String;ILjava/lang/String;Lyz0;)V
-
-    .line 244
-    .line 245
-    .line 246
-    sput-object v11, Lzz0;->J:Lzz0;
-
-    .line 247
-    .line 248
-    const/16 v9, 0xf
-
-    .line 249
-    .line 250
-    new-array v9, v9, [Lzz0;
-
-    .line 251
-    .line 252
-    const/4 v12, 0x0
-
-    .line 253
-    aput-object v21, v9, v12
-
-    .line 254
-    .line 255
-    aput-object v1, v9, v17
-
-    .line 256
-    .line 257
-    const/4 v1, 0x2
-
-    .line 258
-    aput-object v2, v9, v1
-
-    .line 259
-    .line 260
-    aput-object v3, v9, v25
-
-    .line 261
-    .line 262
-    const/4 v1, 0x4
-
-    .line 263
-    aput-object v5, v9, v1
-
-    .line 264
-    .line 265
-    aput-object v6, v9, v18
-
-    .line 266
-    .line 267
-    aput-object v7, v9, v26
-
-    .line 268
-    .line 269
-    const/4 v1, 0x7
-
-    .line 270
-    aput-object v14, v9, v1
-
-    .line 271
-    .line 272
-    const/16 v1, 0x8
-
-    .line 273
-    .line 274
-    aput-object v8, v9, v1
-
-    .line 275
-    .line 276
-    const/16 v1, 0x9
-
-    .line 277
-    .line 278
-    aput-object v15, v9, v1
-
-    .line 279
-    .line 280
-    const/16 v1, 0xa
-
-    .line 281
-    .line 282
-    aput-object v10, v9, v1
-
-    .line 283
-    .line 284
-    const/16 v1, 0xb
-
-    .line 285
-    .line 286
-    aput-object v16, v9, v1
-
-    .line 287
-    .line 288
-    aput-object v4, v9, v20
-
-    .line 289
-    .line 290
-    const/16 v1, 0xd
-
-    .line 291
-    .line 292
-    aput-object v19, v9, v1
-
-    .line 293
-    .line 294
-    aput-object v11, v9, v0
-
-    .line 295
-    .line 296
-    sput-object v9, Lzz0;->K:[Lzz0;
-
-    .line 297
-    .line 298
     return-void
-.end method
-
-.method public constructor <init>(Ljava/lang/String;ILjava/lang/String;ILyz0;)V
-    .locals 0
-
-    .line 15
-    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 16
-    iput-object p3, p0, Lzz0;->a:Ljava/lang/String;
-
-    .line 17
-    iput p4, p0, Lzz0;->b:I
-
-    .line 18
-    iput-object p5, p0, Lzz0;->d:Lyz0;
-
-    const/4 p1, 0x0
-
-    .line 19
-    iput-boolean p1, p0, Lzz0;->c:Z
-
-    return-void
-.end method
-
-.method public constructor <init>(Ljava/lang/String;ILjava/lang/String;Lyz0;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p3, p0, Lzz0;->a:Ljava/lang/String;
-
-    .line 5
-    .line 6
-    iput-object p4, p0, Lzz0;->d:Lyz0;
-
-    .line 7
-    .line 8
-    const/4 p1, 0x0
-
-    .line 9
-    iput p1, p0, Lzz0;->b:I
-
-    .line 10
-    .line 11
-    const/4 p1, 0x1
-
-    .line 12
-    iput-boolean p1, p0, Lzz0;->c:Z
-
-    .line 13
-    .line 14
-    return-void
-.end method
-
-.method public static valueOf(Ljava/lang/String;)Lzz0;
-    .locals 1
-
-    .line 1
-    const-class v0, Lzz0;
-
-    .line 2
-    .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    check-cast p0, Lzz0;
-
-    .line 8
-    .line 9
-    return-object p0
-.end method
-
-.method public static values()[Lzz0;
-    .locals 1
-
-    .line 1
-    sget-object v0, Lzz0;->K:[Lzz0;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, [Lzz0;->clone()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    check-cast v0, [Lzz0;
-
-    .line 8
-    .line 9
-    return-object v0
 .end method

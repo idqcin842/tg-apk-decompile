@@ -1,154 +1,240 @@
 package p000;
 
-import java.io.Serializable;
+import android.os.Build;
+import android.os.Environment;
+import android.text.TextUtils;
+import java.io.File;
 import java.util.ArrayList;
-import java.util.concurrent.atomic.AtomicInteger;
-import org.telegram.tgnet.RequestDelegate;
-import org.telegram.tgnet.TLObject;
+import java.util.concurrent.CountDownLatch;
+import java.util.concurrent.atomic.AtomicBoolean;
+import org.telegram.messenger.MediaController;
 import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_stories;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class cm6 implements RequestDelegate {
+public final /* synthetic */ class cm6 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f9060a = 1;
+    public final /* synthetic */ byte f8949a;
 
     /* renamed from: b */
-    public final /* synthetic */ sob f9061b;
+    public final /* synthetic */ dm6 f8950b;
 
-    /* renamed from: c */
-    public final /* synthetic */ long f9062c;
-
-    /* renamed from: d */
-    public final /* synthetic */ boolean f9063d;
-
-    /* renamed from: e */
-    public final /* synthetic */ tob f9064e;
-
-    /* renamed from: f */
-    public final /* synthetic */ Runnable f9065f;
-
-    /* renamed from: g */
-    public final /* synthetic */ Object f9066g;
-
-    /* renamed from: h */
-    public final /* synthetic */ Cloneable f9067h;
-
-    /* renamed from: i */
-    public final /* synthetic */ Serializable f9068i;
-
-    public /* synthetic */ cm6(ho6 ho6Var, sob sobVar, long j, zd6 zd6Var, boolean z, tob tobVar, AtomicInteger atomicInteger, Runnable runnable) {
-        this.f9066g = ho6Var;
-        this.f9061b = sobVar;
-        this.f9062c = j;
-        this.f9067h = zd6Var;
-        this.f9063d = z;
-        this.f9064e = tobVar;
-        this.f9068i = atomicInteger;
-        this.f9065f = runnable;
+    public /* synthetic */ cm6(dm6 dm6Var, byte b) {
+        this.f8949a = b;
+        this.f8950b = dm6Var;
     }
 
-    @Override // org.telegram.tgnet.RequestDelegate
-    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
-        char c;
-        byte b = this.f9060a;
-        Runnable runnable = this.f9065f;
-        Object obj = this.f9068i;
-        tob tobVar = this.f9064e;
-        boolean z = this.f9063d;
-        Cloneable cloneable = this.f9067h;
-        sob sobVar = this.f9061b;
-        Object obj2 = this.f9066g;
-        switch (b) {
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b;
+        File file;
+        File file2;
+        File file3;
+        byte b2 = this.f8949a;
+        byte b3 = 1;
+        dm6 dm6Var = this.f8950b;
+        switch (b2) {
             case 0:
-                ho6 ho6Var = (ho6) obj2;
-                zd6 zd6Var = (zd6) cloneable;
-                AtomicInteger atomicInteger = (AtomicInteger) obj;
-                tob.m25995a(sobVar);
-                if (tL_error == null) {
-                    TLRPC.messages_Messages messages_messages = (TLRPC.messages_Messages) tLObject;
-                    int i = 0;
-                    while (true) {
-                        int size = messages_messages.messages.size();
-                        ArrayList<TLRPC.Message> arrayList = messages_messages.messages;
-                        long j = this.f9062c;
-                        if (i < size) {
-                            TLRPC.Message message = arrayList.get(i);
-                            if (message.dialog_id == 0) {
-                                message.dialog_id = j;
-                            }
-                            i++;
-                        } else {
-                            uj5.m26759T(arrayList);
-                            ho6Var.m10985n(messages_messages.messages, zd6Var, messages_messages.users, messages_messages.chats, j, false);
-                            ho6Var.getMessagesStorage().m24489o1(messages_messages.users, messages_messages.chats, true, true);
-                            ho6Var.m10940X1(zd6Var, messages_messages.messages, z);
-                        }
+                DialogC1643ve dialogC1643ve = dm6Var.f12557b;
+                C0381h5 c0381h5 = dm6Var.f12556a;
+                try {
+                    if (dialogC1643ve.isShowing()) {
+                        dialogC1643ve.dismiss();
+                        b = 1;
+                    } else {
+                        b = 1;
+                        dm6Var.f12562h = true;
                     }
-                } else {
-                    tob.m25997c(tobVar, "messages.getMessages error: " + tL_error.code + " " + tL_error.text);
+                    if (dm6Var.f12565s != null) {
+                        AbstractC0361gm.m8909h3(new cm6(dm6Var, b));
+                    }
+                } catch (Exception e) {
+                    u94.m28732g(e);
                 }
-                if (atomicInteger.decrementAndGet() == 0 && runnable != null) {
-                    AbstractC1097nl.m16739e3(runnable);
+                int i = c0381h5.f25818a;
+                xm7.m32092f(i).m32104n(dm6Var, xm7.f86654Z1);
+                xm7.m32092f(i).m32104n(dm6Var, xm7.f86647Y1);
+                xm7.m32092f(i).m32104n(dm6Var, xm7.f86661a2);
+                break;
+            case 1:
+                dm6Var.f12565s.mo610a(dm6Var.f12563n);
+                break;
+            case 2:
+                if (!dm6Var.f12562h) {
+                    dm6Var.f12557b.show();
                     break;
                 }
                 break;
-            default:
-                b3b b3bVar = (b3b) obj2;
-                ArrayList arrayList2 = (ArrayList) cloneable;
-                int[] iArr = (int[]) obj;
-                int i2 = b3bVar.f4471a;
-                tob.m25995a(sobVar);
-                if (tLObject != null) {
-                    TL_stories.TL_stories_stories tL_stories_stories = (TL_stories.TL_stories_stories) tLObject;
-                    for (int i3 = 0; i3 < arrayList2.size(); i3++) {
-                        w07 w07Var = (w07) arrayList2.get(i3);
+            case 3:
+                AtomicBoolean atomicBoolean = dm6Var.f12567x;
+                boolean z = dm6Var.f12566w;
+                C0381h5 c0381h52 = dm6Var.f12556a;
+                ArrayList arrayList = dm6Var.f12558c;
+                try {
+                    byte b4 = 15;
+                    byte b5 = 0;
+                    if (Build.VERSION.SDK_INT >= 29) {
+                        int size = arrayList.size();
+                        int i2 = 0;
+                        while (i2 < size) {
+                            h27 h27Var = (h27) arrayList.get(i2);
+                            if (!dm6Var.m5078b(h27Var)) {
+                                String str = h27Var.f25345k.attachPath;
+                                TLRPC.Document m9806I0 = h27Var.m9806I0();
+                                TLRPC.Document document = h27Var.f25364n3;
+                                if (document != null) {
+                                    str = null;
+                                    m9806I0 = document;
+                                }
+                                String m24543D = q94.m24543D(m9806I0);
+                                if (str != null && str.length() > 0 && !new File(str).exists()) {
+                                    str = null;
+                                }
+                                if (TextUtils.isEmpty(str)) {
+                                    q94.m24547I(c0381h52.f25818a);
+                                    TLRPC.MessageMedia m9742r1 = h27.m9742r1(h27Var);
+                                    TLRPC.Document document2 = h27Var.f25364n3;
+                                    if (document2 != null) {
+                                        file3 = q94.m24551M(document2, null, false, true);
+                                    } else {
+                                        File m24554P = q94.m24554P(h27Var.f25345k, false, true);
+                                        if (m9742r1 instanceof TLRPC.TL_messageMediaDocument) {
+                                            TLRPC.TL_messageMediaDocument tL_messageMediaDocument = (TLRPC.TL_messageMediaDocument) m9742r1;
+                                            if (!tL_messageMediaDocument.alt_documents.isEmpty()) {
+                                                file3 = q94.m24551M(tL_messageMediaDocument.alt_documents.get(0), null, false, true);
+                                            }
+                                        }
+                                        file3 = m24554P;
+                                    }
+                                    str = file3.toString();
+                                }
+                                File file4 = new File(str);
+                                if (!file4.exists()) {
+                                    dm6Var.f12564r = new CountDownLatch(1);
+                                    AbstractC0361gm.m8909h3(new ye6(dm6Var, h27Var, b4));
+                                    dm6Var.f12564r.await();
+                                }
+                                if (!dm6Var.f12561f) {
+                                    if (!file4.exists()) {
+                                        q94.m24547I(c0381h52.f25818a);
+                                        file4 = q94.m24551M(h27Var.f25345k, null, true, true);
+                                        StringBuilder sb = new StringBuilder();
+                                        sb.append("saving file: correcting path from ");
+                                        sb.append(str);
+                                        sb.append(" to ");
+                                        sb.append(file4 == null ? null : file4.getAbsolutePath());
+                                        u94.m28727b(sb.toString());
+                                    }
+                                    if (file4 != null && file4.exists()) {
+                                        File m30181a = (!h27Var.m9976t4() || h27Var.m9950o2() == null) ? null : vl9.m30181a(h27Var, file4, atomicBoolean, new qm4(dm6Var, dm6Var.f12560e, b3));
+                                        if (!dm6Var.f12561f) {
+                                            int i3 = z ? 3 : 2;
+                                            File file5 = m30181a != null ? m30181a : file4;
+                                            if (m24543D == null) {
+                                                m24543D = file4.getName();
+                                            }
+                                            MediaController.m18962c0(i3, file5, m24543D);
+                                            if (m30181a != null) {
+                                                m30181a.delete();
+                                            }
+                                            dm6Var.f12563n++;
+                                        }
+                                    }
+                                }
+                            }
+                            i2++;
+                            b4 = 15;
+                        }
+                    } else {
+                        File externalStoragePublicDirectory = z ? Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_MUSIC) : Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS);
+                        externalStoragePublicDirectory.mkdir();
+                        int size2 = arrayList.size();
                         int i4 = 0;
                         while (true) {
-                            int size2 = tL_stories_stories.stories.size();
-                            long j2 = this.f9062c;
-                            if (i4 >= size2) {
-                                TL_stories.TL_storyItemDeleted tL_storyItemDeleted = new TL_stories.TL_storyItemDeleted();
-                                tL_storyItemDeleted.f50486id = b3b.m2228d(w07Var);
-                                b3b.m2226a(i2, j2, w07Var, tL_storyItemDeleted);
-                            } else if (tL_stories_stories.stories.get(i4).f50486id == b3b.m2228d(w07Var)) {
-                                b3b.m2226a(i2, j2, w07Var, tL_stories_stories.stories.get(i4));
-                            } else {
+                            if (i4 < size2) {
+                                h27 h27Var2 = (h27) arrayList.get(i4);
+                                if (!dm6Var.m5078b(h27Var2)) {
+                                    TLRPC.Document m9806I02 = h27Var2.m9806I0();
+                                    TLRPC.Document document3 = h27Var2.f25364n3;
+                                    if (document3 != null) {
+                                        m9806I02 = document3;
+                                    }
+                                    String m24543D2 = q94.m24543D(m9806I02);
+                                    File file6 = new File(externalStoragePublicDirectory, m24543D2);
+                                    if (file6.exists()) {
+                                        int lastIndexOf = m24543D2.lastIndexOf(46);
+                                        for (int i5 = 0; i5 < 10; i5++) {
+                                            file6 = new File(externalStoragePublicDirectory, lastIndexOf != -1 ? m24543D2.substring(0, lastIndexOf) + "(" + (i5 + 1) + ")" + m24543D2.substring(lastIndexOf) : m24543D2 + "(" + (i5 + 1) + ")");
+                                            if (file6.exists()) {
+                                            }
+                                        }
+                                    }
+                                    if (!file6.exists()) {
+                                        file6.createNewFile();
+                                    }
+                                    String str2 = h27Var2.f25345k.attachPath;
+                                    if (h27Var2.f25364n3 != null) {
+                                        str2 = null;
+                                    }
+                                    if (str2 != null && str2.length() > 0 && !new File(str2).exists()) {
+                                        str2 = null;
+                                    }
+                                    if (h27Var2.f25364n3 != null) {
+                                        q94.m24547I(c0381h52.f25818a);
+                                        file = null;
+                                        file2 = q94.m24551M(h27Var2.f25364n3, null, false, true);
+                                    } else {
+                                        file = null;
+                                        if (str2 == null || str2.length() == 0) {
+                                            q94.m24547I(c0381h52.f25818a);
+                                            str2 = q94.m24554P(h27Var2.f25345k, false, true).toString();
+                                        }
+                                        file2 = new File(str2);
+                                    }
+                                    if (!file2.exists()) {
+                                        dm6Var.f12564r = new CountDownLatch(1);
+                                        AbstractC0361gm.m8909h3(new ye6((Object) dm6Var, (Object) h27Var2, (byte) 15));
+                                        dm6Var.f12564r.await();
+                                    }
+                                    if (file2.exists()) {
+                                        File m30181a2 = (!h27Var2.m9976t4() || h27Var2.m9950o2() == null) ? file : vl9.m30181a(h27Var2, file2, atomicBoolean, new qm4(dm6Var, dm6Var.f12560e, (byte) 1));
+                                        if (dm6Var.f12561f) {
+                                            file6.delete();
+                                        } else {
+                                            if (m30181a2 != null) {
+                                                file2 = m30181a2;
+                                            }
+                                            dm6Var.m5077a(file2, file6, h27Var2.m10001y1());
+                                            if (m30181a2 != null) {
+                                                m30181a2.delete();
+                                            }
+                                            dm6Var.f12563n++;
+                                        }
+                                    } else {
+                                        continue;
+                                    }
+                                }
                                 i4++;
                             }
                         }
-                        if (z) {
-                            b3bVar.f4472b.f66098a.m10678b(new woa((Object) b3bVar, (Object) arrayList2, (byte) 26));
-                        }
                     }
-                    c = 0;
-                } else {
-                    c = 0;
-                    if (tL_error != null) {
-                        tob.m25997c(tobVar, "fillMessagesWithStories: getStoriesByID error " + tL_error.code + " " + tL_error.text);
+                    if (dm6Var.f12559d.isEmpty()) {
+                        AbstractC0361gm.m8909h3(new cm6(dm6Var, b5));
+                        break;
                     }
-                }
-                int i5 = iArr[c] - 1;
-                iArr[c] = i5;
-                if (i5 == 0) {
-                    runnable.run();
-                    break;
+                } catch (Exception e2) {
+                    u94.m28732g(e2);
                 }
                 break;
+            default:
+                try {
+                    dm6Var.f12557b.dismiss();
+                    break;
+                } catch (Exception e3) {
+                    u94.m28732g(e3);
+                    return;
+                }
         }
-    }
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public /* synthetic */ cm6(b3b b3bVar, sob sobVar, ArrayList arrayList, long j, boolean z, tob tobVar, int[] iArr, Runnable runnable) {
-        this.f9066g = b3bVar;
-        this.f9061b = sobVar;
-        this.f9067h = arrayList;
-        this.f9062c = j;
-        this.f9063d = z;
-        this.f9064e = tobVar;
-        this.f9068i = iArr;
-        this.f9065f = runnable;
     }
 }

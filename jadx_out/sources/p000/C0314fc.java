@@ -1,37 +1,95 @@
 package p000;
 
-import android.graphics.Bitmap;
-import android.graphics.Canvas;
-import android.graphics.Matrix;
-import android.graphics.Shader;
+import android.animation.ValueAnimator;
+import android.view.View;
+import android.widget.FrameLayout;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: fc */
-/* loaded from: classes3.dex */
-public final class C0314fc extends AbstractC0125cc {
+/* loaded from: classes2.dex */
+public final class C0314fc extends FrameLayout {
 
-    /* renamed from: n */
-    public final w8a f18052n;
+    /* renamed from: a */
+    public View[] f18009a;
 
-    /* renamed from: r */
-    public final w8a f18053r;
+    /* renamed from: b */
+    public boolean f18010b;
 
-    public C0314fc() {
-        super("uniform shader shaderPattern;\nuniform shader shaderGradient;\nuniform shader shaderGradientSoftLight;\nhalf4 main(float2 p) {\n    half a = shaderPattern.eval(p).a;\n    half4 gradient = shaderGradient.eval(p);\n    half4 gradientSoftLight = shaderGradientSoftLight.eval(p);\n    return half4(mix(gradient.rgb, gradientSoftLight.rgb, a), 1.0);\n}\n");
-        Shader.TileMode tileMode = Shader.TileMode.CLAMP;
-        this.f18052n = new w8a(tileMode);
-        this.f18053r = new w8a(tileMode);
+    /* renamed from: c */
+    public float f18011c;
+
+    /* renamed from: d */
+    public ValueAnimator f18012d;
+
+    /* renamed from: a */
+    public final void m6923a() {
+        View[] viewArr = this.f18009a;
+        float measuredWidth = getMeasuredWidth() > 0 ? getMeasuredWidth() : AbstractC0361gm.f23080q.x;
+        float f = x96.f85302a0 ? -1.0f : 1.0f;
+        View view = viewArr[0];
+        if (view != null) {
+            view.setTranslationX((-this.f18011c) * measuredWidth * f);
+            viewArr[0].setVisibility(this.f18011c < 1.0f ? 0 : 8);
+        }
+        View view2 = viewArr[1];
+        if (view2 != null) {
+            view2.setTranslationX((1.0f - this.f18011c) * measuredWidth * f);
+            viewArr[1].setVisibility(this.f18011c <= 0.0f ? 8 : 0);
+        }
     }
 
-    @Override // p000.ksc
-    /* renamed from: l */
-    public final void mo2878l(Canvas canvas, yrc yrcVar) {
-        m3771d(yrcVar);
-        boolean m3769b = m3769b(yrcVar);
-        Bitmap bitmap = yrcVar.f88137h;
-        Matrix matrix = yrcVar.f88132c;
-        m3770c("shaderGradient", this.f18052n, bitmap, matrix, m3769b);
-        m3770c("shaderGradientSoftLight", this.f18053r, yrcVar.m31892d(), matrix, m3769b);
-        m3768a(canvas, yrcVar);
+    /* JADX WARN: Multi-variable type inference failed */
+    /* renamed from: b */
+    public final void m6924b(int i, boolean z) {
+        this.f18010b = i;
+        ValueAnimator valueAnimator = this.f18012d;
+        if (valueAnimator != null) {
+            valueAnimator.cancel();
+            this.f18012d = null;
+        }
+        if (!z) {
+            this.f18011c = i;
+            m6923a();
+            requestLayout();
+            return;
+        }
+        ValueAnimator ofFloat = ValueAnimator.ofFloat(this.f18011c, i);
+        this.f18012d = ofFloat;
+        ofFloat.addUpdateListener(new C0302f0(this, (byte) 5));
+        this.f18012d.addListener(new C0339g0(this, (byte) 6));
+        this.f18012d.setDuration(320L);
+        this.f18012d.setInterpolator(b03.f3708h);
+        this.f18012d.start();
+    }
+
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        int i3;
+        View[] viewArr = this.f18009a;
+        int i4 = 0;
+        View view = viewArr[0];
+        if (view == null || view.getVisibility() != 0) {
+            i3 = 0;
+        } else {
+            viewArr[0].measure(i, 0);
+            i3 = viewArr[0].getMeasuredHeight();
+        }
+        View view2 = viewArr[1];
+        if (view2 != null && view2.getVisibility() == 0) {
+            viewArr[1].measure(i, 0);
+            i4 = viewArr[1].getMeasuredHeight();
+        }
+        float f = this.f18011c;
+        if (f > 0.0f) {
+            i3 = f >= 1.0f ? i4 : AbstractC0361gm.m8863Z1(f, i3, i4);
+        }
+        super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(i3, TLObject.FLAG_30));
+    }
+
+    @Override // android.view.View
+    public final void onSizeChanged(int i, int i2, int i3, int i4) {
+        super.onSizeChanged(i, i2, i3, i4);
+        m6923a();
     }
 }

@@ -1,75 +1,90 @@
 package p000;
 
-import android.view.View;
-import android.view.ViewGroup;
-import android.widget.FrameLayout;
-import android.widget.TextView;
-import org.telegram.tgnet.TLRPC;
+import android.content.SharedPreferences;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.List;
+import org.telegram.tgnet.ConnectionsManager;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class iw8 extends m49 {
+public final class iw8 implements tm7 {
 
     /* renamed from: c */
-    public final /* synthetic */ cx8 f31494c;
+    public static final iw8 f31408c;
 
-    public iw8(cx8 cx8Var) {
-        this.f31494c = cx8Var;
-    }
-
-    @Override // p000.m49
-    /* renamed from: b */
-    public final int mo408b() {
-        return this.f31494c.f58189s;
-    }
-
-    @Override // p000.m49
     /* renamed from: d */
-    public final int mo409d(int i) {
-        cx8 cx8Var = this.f31494c;
-        mw8 mw8Var = (mw8) cx8Var.f58187n.get(cx8Var.m22238f(i));
-        return (mw8Var.f43640b == null || i != mw8Var.f43642d) ? 1 : 0;
+    public static final List f31409d;
+
+    /* renamed from: a */
+    public boolean f31410a;
+
+    /* renamed from: b */
+    public jr8 f31411b;
+
+    static {
+        iw8 iw8Var = new iw8();
+        iw8Var.f31411b = new jr8(iw8Var, (byte) 7);
+        f31408c = iw8Var;
+        f31409d = Arrays.asList(5, 10, 15, 30, 60);
     }
 
-    @Override // p000.m49
-    /* renamed from: t */
-    public final void mo410t(j59 j59Var, int i) {
-        cx8 cx8Var = this.f31494c;
-        mw8 mw8Var = (mw8) cx8Var.f58187n.get(cx8Var.m22238f(i));
-        int i2 = j59Var.f33193f;
-        View view = j59Var.f33188a;
-        if (i2 != 0) {
-            ((jw8) view).set((TLRPC.Document) mw8Var.f43641c.get((i - mw8Var.f43642d) - (mw8Var.f43640b == null ? 0 : 1)));
+    /* renamed from: a */
+    public final void m12156a() {
+        this.f31410a = false;
+        if (gca.f21818W0) {
+            ArrayList arrayList = new ArrayList(gca.f21890v1);
+            Collections.sort(arrayList, new jk7((byte) 15));
+            int size = arrayList.size();
+            int i = 0;
+            while (i < size) {
+                Object obj = arrayList.get(i);
+                i++;
+                fca fcaVar = (fca) obj;
+                if (fcaVar != gca.f21896x1 && !fcaVar.f18049c && fcaVar.f18050d) {
+                    SharedPreferences.Editor edit = ra7.m25522g1().edit();
+                    edit.putBoolean("proxy_enabled", true);
+                    fcaVar.f18047a.m13771i(edit);
+                    edit.apply();
+                    gca.f21896x1 = fcaVar;
+                    xm7.m32091e().m32101k(xm7.f86545J4, new Object[0]);
+                    xm7.m32091e().m32101k(xm7.f86559L4, new Object[0]);
+                    ConnectionsManager.setProxySettings(true, gca.f21896x1.f18047a);
+                    return;
+                }
+            }
+        }
+    }
+
+    @Override // p000.tm7
+    public final void didReceivedNotification(int i, int i2, Object... objArr) {
+        jr8 jr8Var = this.f31411b;
+        if (i == xm7.f86552K4) {
+            boolean z = gca.f21825a;
+            if (ra7.m25522g1().getBoolean("proxy_enabled", false) && gca.f21896x1 != null && gca.f21818W0 && gca.f21890v1.size() > 1 && this.f31410a) {
+                m12156a();
+                return;
+            }
             return;
         }
-        lw8 lw8Var = (lw8) view;
-        String str = mw8Var.f43640b;
-        int i3 = (cx8Var.f58191x || mw8Var.f43639a != 2) ? 0 : 1;
-        TextView textView = lw8Var.f40580b;
-        TextView textView2 = lw8Var.f40579a;
-        textView2.setText(str != null ? str.replace('\n', ' ') : null);
-        textView2.setTextColor(lw8Var.f40581c.f58192y);
-        textView.setVisibility(i3 != 0 ? 0 : 8);
-        FrameLayout.LayoutParams layoutParams = (FrameLayout.LayoutParams) textView2.getLayoutParams();
-        int m16645M = AbstractC1097nl.m16645M(15.0f) + (i3 != 0 ? AbstractC1097nl.m16645M(6.0f) + AbstractC1097nl.m16645M(20.0f) + AbstractC1097nl.m16645M(12.0f) + ((int) Math.ceil(textView.getPaint().measureText(textView.getText().toString()))) : 0);
-        if (layoutParams.rightMargin != m16645M) {
-            layoutParams.rightMargin = m16645M;
-            textView2.setLayoutParams(layoutParams);
+        if (i == xm7.f86545J4) {
+            AbstractC0361gm.m8955r(jr8Var);
+            return;
         }
-    }
-
-    @Override // p000.m49
-    /* renamed from: x */
-    public final j59 mo411x(ViewGroup viewGroup, int i) {
-        View jw8Var;
-        cx8 cx8Var = this.f31494c;
-        if (i == 0) {
-            jw8Var = new lw8(cx8Var, viewGroup.getContext());
-            jw8Var.setLayoutParams(new v49(-1, AbstractC1097nl.m16645M(44.0f)));
-        } else {
-            jw8Var = new jw8(viewGroup.getContext(), cx8Var.f58180a);
-            jw8Var.setLayoutParams(new v49(-1, -2));
+        if (i == xm7.f86619U1 && i2 == sue.f70479w0) {
+            boolean z2 = gca.f21825a;
+            if (((!ra7.m25522g1().getBoolean("proxy_enabled", false) || gca.f21896x1 == null) && !gca.f21818W0) || gca.f21890v1.size() <= 1) {
+                return;
+            }
+            if (ConnectionsManager.getInstance(i2).getConnectionState() != 4) {
+                AbstractC0361gm.m8955r(jr8Var);
+            } else {
+                if (this.f31410a) {
+                    return;
+                }
+                AbstractC0361gm.m8914i3(jr8Var, ((Integer) f31409d.get(gca.f21820X0)).intValue() * 1000);
+            }
         }
-        return new hw8(jw8Var);
     }
 }

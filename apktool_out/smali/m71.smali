@@ -1,6 +1,6 @@
 .class public final synthetic Lm71;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -9,121 +9,81 @@
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lorg/telegram/messenger/camera/CameraView;
+.field public final synthetic b:Lorg/telegram/messenger/camera/CameraController;
+
+.field public final synthetic c:Lorg/telegram/messenger/camera/CameraSession;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lorg/telegram/messenger/camera/CameraView;B)V
+.method public synthetic constructor <init>(Lorg/telegram/messenger/camera/CameraController;Lorg/telegram/messenger/camera/CameraSession;B)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lm71;->a:B
+    iput-byte p3, p0, Lm71;->a:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Lm71;->b:Lorg/telegram/messenger/camera/CameraView;
+    iput-object p1, p0, Lm71;->b:Lorg/telegram/messenger/camera/CameraController;
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p2, p0, Lm71;->c:Lorg/telegram/messenger/camera/CameraSession;
 
     .line 6
     .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
 .method public final run()V
-    .locals 1
+    .locals 2
 
     .line 1
     iget-byte v0, p0, Lm71;->a:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Lm71;->b:Lorg/telegram/messenger/camera/CameraView;
+    iget-object v1, p0, Lm71;->c:Lorg/telegram/messenger/camera/CameraSession;
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
+    iget-object p0, p0, Lm71;->b:Lorg/telegram/messenger/camera/CameraController;
 
     .line 6
     .line 7
-    .line 8
-    invoke-static {p0}, Lorg/telegram/messenger/camera/CameraView;->f(Lorg/telegram/messenger/camera/CameraView;)V
+    packed-switch v0, :pswitch_data_0
 
+    .line 8
     .line 9
     .line 10
+    invoke-static {p0, v1}, Lorg/telegram/messenger/camera/CameraController;->o(Lorg/telegram/messenger/camera/CameraController;Lorg/telegram/messenger/camera/CameraSession;)V
+
     .line 11
-    return-void
-
     .line 12
-    :pswitch_0
-    invoke-static {p0}, Lorg/telegram/messenger/camera/CameraView;->a(Lorg/telegram/messenger/camera/CameraView;)V
-
     .line 13
+    return-void
+
     .line 14
+    :pswitch_0
+    invoke-static {p0, v1}, Lorg/telegram/messenger/camera/CameraController;->b(Lorg/telegram/messenger/camera/CameraController;Lorg/telegram/messenger/camera/CameraSession;)V
+
     .line 15
-    return-void
-
     .line 16
-    :pswitch_1
-    invoke-static {p0}, Lorg/telegram/messenger/camera/CameraView;->k(Lorg/telegram/messenger/camera/CameraView;)V
-
     .line 17
+    return-void
+
     .line 18
-    .line 19
-    return-void
-
-    .line 20
-    :pswitch_2
-    invoke-static {p0}, Lorg/telegram/messenger/camera/CameraView;->m(Lorg/telegram/messenger/camera/CameraView;)V
-
-    .line 21
-    .line 22
-    .line 23
-    return-void
-
-    .line 24
-    :pswitch_3
-    invoke-static {p0}, Lorg/telegram/messenger/camera/CameraView;->j(Lorg/telegram/messenger/camera/CameraView;)V
-
-    .line 25
-    .line 26
-    .line 27
-    return-void
-
-    .line 28
-    :pswitch_4
-    invoke-static {p0}, Lorg/telegram/messenger/camera/CameraView;->b(Lorg/telegram/messenger/camera/CameraView;)V
-
-    .line 29
-    .line 30
-    .line 31
-    return-void
-
-    .line 32
-    :pswitch_5
-    invoke-static {p0}, Lorg/telegram/messenger/camera/CameraView;->g(Lorg/telegram/messenger/camera/CameraView;)V
-
-    .line 33
-    .line 34
-    .line 35
-    return-void
-
-    .line 36
     nop
 
-    .line 37
+    .line 19
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

@@ -1,110 +1,143 @@
 package p000;
 
 import android.content.Context;
+import android.graphics.Paint;
 import android.view.View;
-import android.view.ViewGroup;
 import android.widget.FrameLayout;
-import org.telegram.messenger.ImageReceiver;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import java.util.ArrayList;
+import org.telegram.messenger.Utilities;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class wj8 extends FrameLayout {
+public final class wj8 extends FrameLayout implements ru7 {
 
     /* renamed from: a */
-    public float f80694a;
+    public final s7e f83064a;
 
     /* renamed from: b */
-    public final vj8 f80695b;
+    public final ArrayList f83065b;
 
     /* renamed from: c */
-    public final ImageReceiver f80696c;
+    public final vj8 f83066c;
 
     /* renamed from: d */
-    public final ImageReceiver f80697d;
+    public final vj8 f83067d;
 
     /* renamed from: e */
-    public boolean f80698e;
+    public final vj8 f83068e;
 
     /* renamed from: f */
-    public boolean f80699f;
+    public final boolean f83069f;
 
-    /* renamed from: h */
-    public float f80700h;
-
-    /* renamed from: n */
-    public float f80701n;
-
-    /* renamed from: r */
-    public TLRPC.Document f80702r;
-
-    /* renamed from: s */
-    public boolean f80703s;
-
-    /* renamed from: w */
-    public final /* synthetic */ ki8 f80704w;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public wj8(ki8 ki8Var, Context context) {
+    public wj8(Context context, s7e s7eVar) {
         super(context);
-        this.f80704w = ki8Var;
-        this.f80699f = true;
-        vj8 vj8Var = new vj8(this, context);
-        this.f80695b = vj8Var;
-        ImageReceiver imageReceiver = new ImageReceiver(vj8Var);
-        this.f80696c = imageReceiver;
-        ImageReceiver imageReceiver2 = new ImageReceiver(vj8Var);
-        this.f80697d = imageReceiver2;
-        imageReceiver.f49957u0 = false;
-        imageReceiver2.f49957u0 = false;
-        setClipChildren(false);
-        addView(vj8Var, ame.m1238e(-1, -2, 21));
+        this.f83065b = new ArrayList();
+        this.f83064a = s7eVar;
+        for (w06 w06Var : w06.values()) {
+            if (w06Var.f80397e) {
+                this.f83065b.add(w06Var);
+            }
+            if (this.f83065b.size() == 3) {
+                break;
+            }
+        }
+        if (this.f83065b.size() < 3) {
+            u94.m28732g(new IllegalArgumentException("There should be at least 3 premium icons!"));
+            this.f83069f = true;
+        } else {
+            this.f83066c = m31098a(context, 0);
+            this.f83067d = m31098a(context, 1);
+            this.f83068e = m31098a(context, 2);
+            setClipChildren(false);
+        }
     }
 
     /* renamed from: a */
-    public final void m29582a(boolean z, boolean z2, boolean z3) {
-        boolean z4 = this.f80698e;
-        vj8 vj8Var = this.f80695b;
-        if (z4 != z2) {
-            this.f80698e = z2;
-            if (!z3) {
-                this.f80700h = z2 ? 1.0f : 0.0f;
-            }
-            vj8Var.invalidate();
+    public final vj8 m31098a(Context context, int i) {
+        w06 w06Var = (w06) this.f83065b.get(i);
+        vj8 vj8Var = new vj8(context);
+        dsa dsaVar = new dsa(20);
+        vj8Var.f79143e = dsaVar;
+        Paint paint = new Paint(1);
+        vj8Var.f79144f = paint;
+        dsaVar.f13198r = (byte) 12;
+        dsaVar.f13199s = (byte) 8;
+        dsaVar.f13200t = (byte) 6;
+        if (i == 1) {
+            dsaVar.f13175N = 1001;
         }
-        if (this.f80699f != z) {
-            this.f80699f = z;
-            if (!z3) {
-                this.f80701n = z ? 1.0f : 0.0f;
-            }
-            vj8Var.invalidate();
+        if (i == 0) {
+            dsaVar.f13175N = 1002;
         }
-    }
-
-    @Override // android.view.ViewGroup, android.view.View
-    public final void onAttachedToWindow() {
-        super.onAttachedToWindow();
-        this.f80696c.m17947I();
-        this.f80697d.m17947I();
-    }
-
-    @Override // android.view.ViewGroup, android.view.View
-    public final void onDetachedFromWindow() {
-        super.onDetachedFromWindow();
-        this.f80696c.m17949K();
-        this.f80697d.m17949K();
+        dsaVar.f13176O = this.f83064a;
+        dsaVar.f13177P = w7e.f81137Ik;
+        dsaVar.m5449c();
+        paint.setColor(-1);
+        vj8Var.setLayoutParams(zch.m33988d(-2, -2.0f, 17, 0.0f, 52.0f, 0.0f, 0.0f));
+        vj8Var.setForeground(w06Var.f80395c);
+        vj8Var.setBackgroundResource(w06Var.f80394b);
+        vj8Var.setPadding(AbstractC0361gm.m8796M(8.0f));
+        vj8Var.setBackgroundOuterPadding(AbstractC0361gm.m8796M(32.0f));
+        addView(vj8Var);
+        return vj8Var;
     }
 
     @Override // android.widget.FrameLayout, android.view.View
     public final void onMeasure(int i, int i2) {
-        int i3 = (int) (this.f80704w.f83998t3 * 0.6f);
-        vj8 vj8Var = this.f80695b;
-        ViewGroup.LayoutParams layoutParams = vj8Var.getLayoutParams();
-        ViewGroup.LayoutParams layoutParams2 = vj8Var.getLayoutParams();
-        int m16645M = i3 - AbstractC1097nl.m16645M(16.0f);
-        layoutParams2.height = m16645M;
-        layoutParams.width = m16645M;
-        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec((int) (i3 * 0.7f), TLObject.FLAG_30));
+        super.onMeasure(i, i2);
+        if (this.f83069f) {
+            return;
+        }
+        int min = Math.min(View.MeasureSpec.getSize(i), View.MeasureSpec.getSize(i2));
+        int m8796M = AbstractC0361gm.m8796M(76.0f);
+        FrameLayout.LayoutParams layoutParams = (FrameLayout.LayoutParams) this.f83066c.getLayoutParams();
+        layoutParams.height = m8796M;
+        layoutParams.width = m8796M;
+        float f = m8796M;
+        layoutParams.bottomMargin = (int) ((min * 0.1f) + f);
+        FrameLayout.LayoutParams layoutParams2 = (FrameLayout.LayoutParams) this.f83067d.getLayoutParams();
+        layoutParams2.height = m8796M;
+        layoutParams2.width = m8796M;
+        int i3 = (int) (f * 0.95f);
+        layoutParams2.rightMargin = i3;
+        FrameLayout.LayoutParams layoutParams3 = (FrameLayout.LayoutParams) this.f83068e.getLayoutParams();
+        layoutParams3.height = m8796M;
+        layoutParams3.width = m8796M;
+        layoutParams3.leftMargin = i3;
+    }
+
+    @Override // p000.ru7
+    public void setOffset(float f) {
+        if (this.f83069f) {
+            return;
+        }
+        float abs = Math.abs(f / getMeasuredWidth());
+        float interpolation = b03.f3709i.getInterpolation(abs);
+        int right = getRight();
+        vj8 vj8Var = this.f83068e;
+        vj8Var.setTranslationX(((vj8Var.getWidth() * 1.5f) + (right - vj8Var.getRight()) + AbstractC0361gm.m8796M(32.0f)) * interpolation);
+        vj8Var.setTranslationY(AbstractC0361gm.m8796M(16.0f) * interpolation);
+        float m19083i = Utilities.m19083i(AbstractC0361gm.m8848W1(1.0f, 1.5f, interpolation), 1.0f, 0.0f);
+        vj8Var.setScaleX(m19083i);
+        vj8Var.setScaleY(m19083i);
+        int top = getTop();
+        vj8 vj8Var2 = this.f83066c;
+        vj8Var2.setTranslationY((((top - vj8Var2.getTop()) - (vj8Var2.getHeight() * 1.8f)) - AbstractC0361gm.m8796M(32.0f)) * abs);
+        vj8Var2.setTranslationX(AbstractC0361gm.m8796M(16.0f) * abs);
+        float m19083i2 = Utilities.m19083i(AbstractC0361gm.m8848W1(1.0f, 1.8f, abs), 1.0f, 0.0f);
+        vj8Var2.setScaleX(m19083i2);
+        vj8Var2.setScaleY(m19083i2);
+        float interpolation2 = b03.f3707g.getInterpolation(abs);
+        int left = getLeft();
+        vj8 vj8Var3 = this.f83067d;
+        vj8Var3.setTranslationX((((left - vj8Var3.getLeft()) - (vj8Var3.getWidth() * 2.5f)) + AbstractC0361gm.m8796M(32.0f)) * interpolation2);
+        vj8Var3.setTranslationY(((vj8Var3.getHeight() * 2.5f) + (getBottom() - vj8Var3.getBottom()) + AbstractC0361gm.m8796M(32.0f)) * interpolation2);
+        float m19083i3 = Utilities.m19083i(AbstractC0361gm.m8848W1(1.0f, 2.5f, abs), 1.0f, 0.0f);
+        vj8Var3.setScaleX(m19083i3);
+        vj8Var3.setScaleY(m19083i3);
+        float f2 = abs < 0.4f ? abs / 0.4f : 1.0f;
+        vj8Var.f79145h = f2;
+        vj8Var2.f79145h = f2;
+        vj8Var3.f79145h = f2;
     }
 }

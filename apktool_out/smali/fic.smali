@@ -1,91 +1,111 @@
-.class public final synthetic Lfic;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lorg/telegram/messenger/voip/NativeInstance$AudioLevelsCallback;
-.implements Lorg/telegram/messenger/voip/NativeInstance$VideoSourcesCallback;
-.implements Lorg/telegram/messenger/voip/Instance$OnStateUpdatedListener;
+.class public final Lfic;
+.super Lrhc;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Lorg/telegram/messenger/voip/VoIPService;
+.field public channel_id:J
 
-.field public final synthetic b:I
+.field public forwards:I
 
-
-# direct methods
-.method public synthetic constructor <init>(Lorg/telegram/messenger/voip/VoIPService;I)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Lfic;->a:Lorg/telegram/messenger/voip/VoIPService;
-
-    .line 2
-    .line 3
-    iput p2, p0, Lfic;->b:I
-
-    .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
+.field public id:I
 
 
 # virtual methods
-.method public final onStateUpdated(IZ)V
-    .locals 1
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    iget-object v0, p0, Lfic;->a:Lorg/telegram/messenger/voip/VoIPService;
+    const-string p0, "updateChannelMessageForwards"
 
     .line 2
     .line 3
-    iget p0, p0, Lfic;->b:I
-
-    .line 4
-    .line 5
-    invoke-static {v0, p0, p1, p2}, Lorg/telegram/messenger/voip/VoIPService;->t(Lorg/telegram/messenger/voip/VoIPService;IIZ)V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
+    return-object p0
 .end method
 
-.method public final run(J[I)V
-    .locals 1
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 2
 
     .line 1
-    iget-object v0, p0, Lfic;->a:Lorg/telegram/messenger/voip/VoIPService;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
 
     .line 2
     .line 3
-    iget p0, p0, Lfic;->b:I
-
     .line 4
+    move-result-wide v0
+
     .line 5
-    invoke-static {v0, p0, p1, p2, p3}, Lorg/telegram/messenger/voip/VoIPService;->v0(Lorg/telegram/messenger/voip/VoIPService;IJ[I)V
+    iput-wide v0, p0, Lfic;->channel_id:J
 
     .line 6
     .line 7
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
     .line 8
-    return-void
-.end method
-
-.method public final run([I[F[Z)V
-    .locals 1
-
     .line 9
-    iget-object v0, p0, Lfic;->a:Lorg/telegram/messenger/voip/VoIPService;
+    .line 10
+    move-result v0
 
-    iget p0, p0, Lfic;->b:I
+    .line 11
+    iput v0, p0, Lfic;->id:I
 
-    invoke-static {v0, p0, p1, p2, p3}, Lorg/telegram/messenger/voip/VoIPService;->A0(Lorg/telegram/messenger/voip/VoIPService;I[I[F[Z)V
+    .line 12
+    .line 13
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
+    .line 14
+    .line 15
+    .line 16
+    move-result p1
+
+    .line 17
+    iput p1, p0, Lfic;->forwards:I
+
+    .line 18
+    .line 19
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 2
+
+    .line 1
+    const v0, -0x2d65d80c
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-wide v0, p0, Lfic;->channel_id:J
+
+    .line 8
+    .line 9
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
+
+    .line 10
+    .line 11
+    .line 12
+    iget v0, p0, Lfic;->id:I
+
+    .line 13
+    .line 14
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 15
+    .line 16
+    .line 17
+    iget p0, p0, Lfic;->forwards:I
+
+    .line 18
+    .line 19
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 20
+    .line 21
+    .line 22
     return-void
 .end method

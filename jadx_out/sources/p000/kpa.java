@@ -1,31 +1,47 @@
 package p000;
 
-import android.text.TextPaint;
-import android.text.style.ClickableSpan;
-import android.view.View;
+import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class kpa extends ClickableSpan {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class kpa implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ long f37453a;
+    public final /* synthetic */ byte f38385a;
 
     /* renamed from: b */
-    public final /* synthetic */ fra f37454b;
+    public final /* synthetic */ xra f38386b;
 
-    public kpa(fra fraVar, long j) {
-        this.f37454b = fraVar;
-        this.f37453a = j;
+    /* renamed from: c */
+    public final /* synthetic */ pr1 f38387c;
+
+    /* renamed from: d */
+    public final /* synthetic */ long f38388d;
+
+    public /* synthetic */ kpa(xra xraVar, pr1 pr1Var, long j, byte b) {
+        this.f38385a = b;
+        this.f38386b = xraVar;
+        this.f38387c = pr1Var;
+        this.f38388d = j;
     }
 
-    @Override // android.text.style.ClickableSpan
-    public final void onClick(View view) {
-        this.f37454b.m7827T1(this.f37453a);
-    }
-
-    @Override // android.text.style.ClickableSpan, android.text.style.CharacterStyle
-    public final void updateDrawState(TextPaint textPaint) {
-        textPaint.setColor(textPaint.linkColor);
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f38385a;
+        long j = this.f38388d;
+        pr1 pr1Var = this.f38387c;
+        xra xraVar = this.f38386b;
+        switch (b) {
+            case 0:
+                j01 m24292I = q01.m24279b0(pr1Var).m24292I(R.raw.forward, x96.m31732M0(2131749763, null), AbstractC0361gm.m8854X2(x96.m31752a0(null, null, 2131749764, xraVar.m32270r1(), uc3.m28851s(j))));
+                m24292I.f32732u = true;
+                m24292I.mo11281j();
+                break;
+            default:
+                j01 m24292I2 = q01.m24279b0(pr1Var).m24292I(R.raw.forward, x96.m31732M0(2131749763, null), AbstractC0361gm.m8854X2(x96.m31752a0(null, null, 2131749764, xraVar.m32270r1(), uc3.m28851s(j))));
+                m24292I2.f32732u = true;
+                m24292I2.mo11281j();
+                break;
+        }
     }
 }

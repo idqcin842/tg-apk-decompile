@@ -1,75 +1,35 @@
 .class public final Lf92;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public A:Landroid/text/StaticLayout;
+.field public final a:Landroid/graphics/RectF;
 
-.field public B:Ljm;
+.field public final b:Landroid/graphics/RectF;
 
-.field public C:I
+.field public final c:Landroid/graphics/RectF;
 
-.field public D:I
+.field public final d:Landroid/graphics/RectF;
 
-.field public final synthetic E:Lg92;
+.field public final e:Landroid/graphics/RectF;
 
-.field public a:I
+.field public final f:Landroid/graphics/RectF;
 
-.field public b:I
+.field public g:I
 
-.field public c:I
+.field public h:Landroid/text/StaticLayout;
 
-.field public d:I
+.field public final i:Landroid/graphics/PointF;
 
-.field public e:F
+.field public final j:Landroid/graphics/Matrix;
 
-.field public f:I
-
-.field public g:F
-
-.field public h:F
-
-.field public i:Z
-
-.field public j:I
-
-.field public k:Z
-
-.field public l:Z
-
-.field public m:F
-
-.field public n:F
-
-.field public o:Z
-
-.field public p:Landroid/text/StaticLayout;
-
-.field public q:Lxgb;
-
-.field public r:Ljm;
-
-.field public s:Lorg/telegram/tgnet/TLRPC$PollAnswer;
-
-.field public t:Lorg/telegram/tgnet/TLRPC$TodoItem;
-
-.field public u:Z
-
-.field public v:I
-
-.field public w:Ltc0;
-
-.field public x:Ldf8;
-
-.field public y:Le90;
-
-.field public z:Lorg/telegram/messenger/ImageReceiver;
+.field public final k:[F
 
 
 # direct methods
-.method public constructor <init>(Lg92;)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 2
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -77,125 +37,202 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lf92;->E:Lg92;
+    new-instance v0, Landroid/graphics/RectF;
 
     .line 5
     .line 6
+    invoke-direct {v0}, Landroid/graphics/RectF;-><init>()V
+
+    .line 7
+    .line 8
+    .line 9
+    iput-object v0, p0, Lf92;->a:Landroid/graphics/RectF;
+
+    .line 10
+    .line 11
+    new-instance v0, Landroid/graphics/RectF;
+
+    .line 12
+    .line 13
+    invoke-direct {v0}, Landroid/graphics/RectF;-><init>()V
+
+    .line 14
+    .line 15
+    .line 16
+    iput-object v0, p0, Lf92;->b:Landroid/graphics/RectF;
+
+    .line 17
+    .line 18
+    new-instance v0, Landroid/graphics/RectF;
+
+    .line 19
+    .line 20
+    invoke-direct {v0}, Landroid/graphics/RectF;-><init>()V
+
+    .line 21
+    .line 22
+    .line 23
+    iput-object v0, p0, Lf92;->c:Landroid/graphics/RectF;
+
+    .line 24
+    .line 25
+    new-instance v0, Landroid/graphics/RectF;
+
+    .line 26
+    .line 27
+    invoke-direct {v0}, Landroid/graphics/RectF;-><init>()V
+
+    .line 28
+    .line 29
+    .line 30
+    iput-object v0, p0, Lf92;->d:Landroid/graphics/RectF;
+
+    .line 31
+    .line 32
+    new-instance v0, Landroid/graphics/RectF;
+
+    .line 33
+    .line 34
+    invoke-direct {v0}, Landroid/graphics/RectF;-><init>()V
+
+    .line 35
+    .line 36
+    .line 37
+    iput-object v0, p0, Lf92;->e:Landroid/graphics/RectF;
+
+    .line 38
+    .line 39
+    new-instance v0, Landroid/graphics/RectF;
+
+    .line 40
+    .line 41
+    invoke-direct {v0}, Landroid/graphics/RectF;-><init>()V
+
+    .line 42
+    .line 43
+    .line 44
+    iput-object v0, p0, Lf92;->f:Landroid/graphics/RectF;
+
+    .line 45
+    .line 46
+    new-instance v0, Landroid/graphics/PointF;
+
+    .line 47
+    .line 48
+    const/high16 v1, 0x7fc00000    # Float.NaN
+
+    .line 49
+    .line 50
+    invoke-direct {v0, v1, v1}, Landroid/graphics/PointF;-><init>(FF)V
+
+    .line 51
+    .line 52
+    .line 53
+    iput-object v0, p0, Lf92;->i:Landroid/graphics/PointF;
+
+    .line 54
+    .line 55
+    new-instance v0, Landroid/graphics/Matrix;
+
+    .line 56
+    .line 57
+    invoke-direct {v0}, Landroid/graphics/Matrix;-><init>()V
+
+    .line 58
+    .line 59
+    .line 60
+    iput-object v0, p0, Lf92;->j:Landroid/graphics/Matrix;
+
+    .line 61
+    .line 62
+    const/4 v0, 0x2
+
+    .line 63
+    new-array v0, v0, [F
+
+    .line 64
+    .line 65
+    iput-object v0, p0, Lf92;->k:[F
+
+    .line 66
+    .line 67
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()V
-    .locals 1
+.method public final a(Landroid/graphics/Canvas;)V
+    .locals 4
 
     .line 1
-    iget-object v0, p0, Lf92;->z:Lorg/telegram/messenger/ImageReceiver;
+    iget-object v0, p0, Lf92;->i:Landroid/graphics/PointF;
 
     .line 2
     .line 3
-    if-eqz v0, :cond_0
+    iget v1, v0, Landroid/graphics/PointF;->x:F
 
     .line 4
     .line 5
-    invoke-virtual {v0}, Lorg/telegram/messenger/ImageReceiver;->I()Z
+    invoke-static {v1}, Ljava/lang/Float;->isNaN(F)Z
 
     .line 6
     .line 7
     .line 8
-    :cond_0
-    iget-object p0, p0, Lf92;->x:Ldf8;
+    move-result v1
 
     .line 9
+    if-eqz v1, :cond_0
+
     .line 10
-    if-eqz p0, :cond_1
-
     .line 11
+    iget-object v1, p0, Lf92;->j:Landroid/graphics/Matrix;
+
     .line 12
-    iget-object v0, p0, Ldf8;->b:Ly90;
-
     .line 13
-    .line 14
-    invoke-virtual {v0}, Ly90;->a()V
+    invoke-virtual {p1, v1}, Landroid/graphics/Canvas;->getMatrix(Landroid/graphics/Matrix;)V
 
+    .line 14
     .line 15
     .line 16
-    .line 17
-    iget-object v0, p0, Ldf8;->c:Lorg/telegram/messenger/ImageReceiver;
+    iget-object p0, p0, Lf92;->k:[F
 
+    .line 17
     .line 18
+    const/4 p1, 0x1
+
     .line 19
-    invoke-virtual {v0}, Lorg/telegram/messenger/ImageReceiver;->I()Z
+    const/4 v2, 0x0
 
     .line 20
+    aput v2, p0, p1
+
     .line 21
     .line 22
-    iget-object p0, p0, Ldf8;->F:Lorg/telegram/ui/Components/RadialProgress2;
+    const/4 v3, 0x0
 
     .line 23
-    .line 24
-    invoke-virtual {p0}, Lorg/telegram/ui/Components/RadialProgress2;->e()V
+    aput v2, p0, v3
 
+    .line 24
     .line 25
+    invoke-virtual {v1, p0}, Landroid/graphics/Matrix;->mapPoints([F)V
+
     .line 26
     .line 27
-    :cond_1
-    return-void
-.end method
+    .line 28
+    aget v1, p0, v3
 
-.method public final b()V
-    .locals 1
+    .line 29
+    .line 30
+    aget p0, p0, p1
 
-    .line 1
-    iget-object v0, p0, Lf92;->z:Lorg/telegram/messenger/ImageReceiver;
+    .line 31
+    .line 32
+    invoke-virtual {v0, v1, p0}, Landroid/graphics/PointF;->set(FF)V
 
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-virtual {v0}, Lorg/telegram/messenger/ImageReceiver;->K()V
-
-    .line 6
-    .line 7
-    .line 8
+    .line 33
+    .line 34
+    .line 35
     :cond_0
-    iget-object p0, p0, Lf92;->x:Ldf8;
-
-    .line 9
-    .line 10
-    if-eqz p0, :cond_1
-
-    .line 11
-    .line 12
-    iget-object v0, p0, Ldf8;->b:Ly90;
-
-    .line 13
-    .line 14
-    invoke-virtual {v0}, Ly90;->b()V
-
-    .line 15
-    .line 16
-    .line 17
-    iget-object v0, p0, Ldf8;->c:Lorg/telegram/messenger/ImageReceiver;
-
-    .line 18
-    .line 19
-    invoke-virtual {v0}, Lorg/telegram/messenger/ImageReceiver;->K()V
-
-    .line 20
-    .line 21
-    .line 22
-    iget-object p0, p0, Ldf8;->F:Lorg/telegram/ui/Components/RadialProgress2;
-
-    .line 23
-    .line 24
-    invoke-virtual {p0}, Lorg/telegram/ui/Components/RadialProgress2;->f()V
-
-    .line 25
-    .line 26
-    .line 27
-    :cond_1
     return-void
 .end method

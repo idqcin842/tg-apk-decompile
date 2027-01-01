@@ -1,156 +1,229 @@
 .class public final Lwc2;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lxa2;
+.super Leb2;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Lorg/telegram/tgnet/TLObject;
+.field public final synthetic g1:[Z
 
-.field public final synthetic b:J
+.field public final synthetic h1:J
 
-.field public final synthetic c:Z
-
-.field public final synthetic d:Lmd2;
+.field public final synthetic i1:Lnd2;
 
 
 # direct methods
-.method public constructor <init>(Lmd2;Lorg/telegram/tgnet/TLObject;JZ)V
+.method public constructor <init>(Lnd2;JJLorg/telegram/tgnet/TLRPC$TL_chatAdminRights;Lorg/telegram/tgnet/TLRPC$TL_chatBannedRights;Lorg/telegram/tgnet/TLRPC$TL_chatBannedRights;Ljava/lang/String;I[ZJ)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lwc2;->i1:Lnd2;
 
     .line 2
     .line 3
+    iput-object p11, p0, Lwc2;->g1:[Z
+
     .line 4
-    iput-object p1, p0, Lwc2;->d:Lmd2;
-
     .line 5
-    .line 6
-    iput-object p2, p0, Lwc2;->a:Lorg/telegram/tgnet/TLObject;
+    iput-wide p12, p0, Lwc2;->h1:J
 
+    .line 6
     .line 7
+    move-wide p1, p2
+
     .line 8
-    iput-wide p3, p0, Lwc2;->b:J
+    move-wide p3, p4
 
     .line 9
+    move-object p5, p6
+
     .line 10
-    iput-boolean p5, p0, Lwc2;->c:Z
+    move-object p6, p7
 
     .line 11
+    move-object p7, p8
+
     .line 12
+    move-object p8, p9
+
+    .line 13
+    move p9, p10
+
+    .line 14
+    const/4 p10, 0x1
+
+    .line 15
+    const/4 p11, 0x0
+
+    .line 16
+    const/4 p12, 0x0
+
+    .line 17
+    invoke-direct/range {p0 .. p12}, Leb2;-><init>(JJLorg/telegram/tgnet/TLRPC$TL_chatAdminRights;Lorg/telegram/tgnet/TLRPC$TL_chatBannedRights;Lorg/telegram/tgnet/TLRPC$TL_chatBannedRights;Ljava/lang/String;IZZLjava/lang/String;)V
+
+    .line 18
+    .line 19
+    .line 20
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Lorg/telegram/tgnet/TLRPC$User;)V
-    .locals 0
+.method public final onTransitionAnimationEnd(ZZ)V
+    .locals 4
 
     .line 1
-    iget-object p0, p0, Lwc2;->d:Lmd2;
+    if-nez p1, :cond_1
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1}, Lmd2;->w0(Lorg/telegram/tgnet/TLRPC$User;)V
+    if-eqz p2, :cond_1
 
     .line 4
     .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final b(ILorg/telegram/tgnet/TLRPC$TL_chatAdminRights;Lorg/telegram/tgnet/TLRPC$TL_chatBannedRights;Ljava/lang/String;)V
-    .locals 3
-
-    .line 1
-    iget-object v0, p0, Lwc2;->a:Lorg/telegram/tgnet/TLObject;
-
-    .line 2
-    .line 3
-    instance-of v1, v0, Lorg/telegram/tgnet/TLRPC$ChannelParticipant;
-
-    .line 4
-    .line 5
-    if-eqz v1, :cond_0
+    iget-object p1, p0, Lwc2;->g1:[Z
 
     .line 6
     .line 7
-    move-object v1, v0
+    const/4 p2, 0x0
 
     .line 8
-    check-cast v1, Lorg/telegram/tgnet/TLRPC$ChannelParticipant;
+    aget-boolean p1, p1, p2
 
     .line 9
     .line 10
-    iput-object p2, v1, Lorg/telegram/tgnet/TLRPC$ChannelParticipant;->admin_rights:Lorg/telegram/tgnet/TLRPC$TL_chatAdminRights;
+    if-eqz p1, :cond_1
 
     .line 11
     .line 12
-    iput-object p3, v1, Lorg/telegram/tgnet/TLRPC$ChannelParticipant;->banned_rights:Lorg/telegram/tgnet/TLRPC$TL_chatBannedRights;
+    iget-object p1, p0, Lwc2;->i1:Lnd2;
 
     .line 13
     .line 14
-    iput-object p4, v1, Lorg/telegram/tgnet/TLRPC$ChannelParticipant;->rank:Ljava/lang/String;
+    invoke-static {p1}, Lq01;->a(Lorg/telegram/ui/ActionBar/e;)Z
 
     .line 15
     .line 16
-    :cond_0
-    iget-object p2, p0, Lwc2;->d:Lmd2;
-
     .line 17
+    move-result p2
+
     .line 18
-    iget-object p3, p2, Lmd2;->m1:Lfd2;
+    if-eqz p2, :cond_1
 
     .line 19
     .line 20
-    if-eqz p3, :cond_2
+    const-wide/16 v0, 0x0
 
     .line 21
     .line 22
-    const/4 p4, 0x1
+    iget-wide v2, p0, Lwc2;->h1:J
 
     .line 23
-    iget-wide v1, p0, Lwc2;->b:J
-
     .line 24
+    cmp-long p2, v2, v0
+
     .line 25
-    if-ne p1, p4, :cond_1
-
     .line 26
-    .line 27
-    invoke-interface {p3, v1, v2}, Lfd2;->b(J)V
+    if-lez p2, :cond_0
 
+    .line 27
     .line 28
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getMessagesController()Lra7;
+
     .line 29
     .line 30
-    goto :goto_0
-
     .line 31
-    :cond_1
-    invoke-interface {p3, v1, v2, v0}, Lfd2;->c(JLorg/telegram/tgnet/TLObject;)V
+    move-result-object p0
 
     .line 32
+    invoke-static {v2, v3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
     .line 33
     .line 34
-    :cond_2
-    :goto_0
-    iget-boolean p0, p0, Lwc2;->c:Z
-
     .line 35
+    move-result-object p2
+
     .line 36
-    if-eqz p0, :cond_3
+    invoke-virtual {p0, p2}, Lra7;->b2(Ljava/lang/Long;)Lioc;
 
     .line 37
     .line 38
-    invoke-virtual {p2}, Lorg/telegram/ui/ActionBar/e;->removeSelfFromStack()V
-
     .line 39
+    move-result-object p0
+
     .line 40
+    if-eqz p0, :cond_1
+
     .line 41
-    :cond_3
+    .line 42
+    iget-object p0, p0, Lioc;->first_name:Ljava/lang/String;
+
+    .line 43
+    .line 44
+    invoke-static {p0, p1}, Lq01;->C(Ljava/lang/String;Lorg/telegram/ui/ActionBar/e;)Lj01;
+
+    .line 45
+    .line 46
+    .line 47
+    move-result-object p0
+
+    .line 48
+    invoke-virtual {p0}, Lj01;->j()Lj01;
+
+    .line 49
+    .line 50
+    .line 51
+    return-void
+
+    .line 52
+    :cond_0
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getMessagesController()Lra7;
+
+    .line 53
+    .line 54
+    .line 55
+    move-result-object p0
+
+    .line 56
+    neg-long v0, v2
+
+    .line 57
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    .line 58
+    .line 59
+    .line 60
+    move-result-object p2
+
+    .line 61
+    invoke-virtual {p0, p2}, Lra7;->O0(Ljava/lang/Long;)Lkjb;
+
+    .line 62
+    .line 63
+    .line 64
+    move-result-object p0
+
+    .line 65
+    if-eqz p0, :cond_1
+
+    .line 66
+    .line 67
+    iget-object p0, p0, Lkjb;->title:Ljava/lang/String;
+
+    .line 68
+    .line 69
+    invoke-static {p0, p1}, Lq01;->C(Ljava/lang/String;Lorg/telegram/ui/ActionBar/e;)Lj01;
+
+    .line 70
+    .line 71
+    .line 72
+    move-result-object p0
+
+    .line 73
+    invoke-virtual {p0}, Lj01;->j()Lj01;
+
+    .line 74
+    .line 75
+    .line 76
+    :cond_1
     return-void
 .end method

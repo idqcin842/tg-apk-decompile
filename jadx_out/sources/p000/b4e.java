@@ -1,22 +1,39 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class b4e implements lo7 {
+import java.io.File;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class b4e {
 
     /* renamed from: a */
-    public static final b4e f4555a = new b4e();
+    public final File f4162a;
 
-    static {
-        eqb.m6874x(eqb.m6864n(r8d.class, eqb.m6868r(eqb.m6864n(r8d.class, new q7d(1)), 2)));
-    }
+    /* renamed from: b */
+    public long f4163b;
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
-        }
-        throw null;
+    /* renamed from: c */
+    public long f4164c;
+
+    /* renamed from: d */
+    public boolean f4165d;
+
+    /* renamed from: e */
+    public boolean f4166e;
+
+    /* renamed from: f */
+    public gsb f4167f;
+
+    /* renamed from: g */
+    public bsb f4168g;
+
+    /* renamed from: h */
+    public byte[] f4169h;
+
+    /* renamed from: i */
+    public byte[] f4170i;
+
+    public b4e(File file) {
+        this.f4162a = file;
     }
 }

@@ -1,6 +1,6 @@
 .class Lorg/telegram/ui/PhotoViewer$BackgroundDrawable;
 .super Landroid/graphics/drawable/ColorDrawable;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -25,7 +25,7 @@
 
 .field public final c:Landroid/graphics/Paint;
 
-.field public d:Lcx7;
+.field public d:Ld98;
 
 .field public e:Z
 
@@ -110,7 +110,7 @@
 
     .line 2
     .line 3
-    iget-object v1, v0, Lorg/telegram/ui/PhotoViewer;->s7:Lky5;
+    iget-object v1, v0, Lorg/telegram/ui/PhotoViewer;->v7:Lu06;
 
     .line 4
     .line 5
@@ -128,13 +128,13 @@
     xor-int/2addr v3, v2
 
     .line 11
-    invoke-virtual {v1, v3}, Lky5;->b(Z)V
+    invoke-virtual {v1, v3}, Lu06;->b(Z)V
 
     .line 12
     .line 13
     .line 14
     :cond_0
-    iget-object v1, v0, Lorg/telegram/ui/PhotoViewer;->c2:Lky5;
+    iget-object v1, v0, Lorg/telegram/ui/PhotoViewer;->f2:Lu06;
 
     .line 15
     .line 16
@@ -149,13 +149,13 @@
     xor-int/2addr v3, v2
 
     .line 21
-    invoke-virtual {v1, v3}, Lky5;->b(Z)V
+    invoke-virtual {v1, v3}, Lu06;->b(Z)V
 
     .line 22
     .line 23
     .line 24
     :cond_1
-    iget-object v0, v0, Lorg/telegram/ui/PhotoViewer;->b2:Lqy1;
+    iget-object v0, v0, Lorg/telegram/ui/PhotoViewer;->e2:Lny1;
 
     .line 25
     .line 26
@@ -167,16 +167,16 @@
 
     .line 29
     .line 30
-    iget-object v1, v0, Lqy1;->H1:Ley1;
+    iget-object v1, v0, Lny1;->K1:Lby1;
 
     .line 31
     .line 32
-    invoke-virtual {v1}, Ley1;->t()V
+    invoke-virtual {v1}, Lby1;->u()V
 
     .line 33
     .line 34
     .line 35
-    iget-boolean v1, v0, Lqy1;->t4:Z
+    iget-boolean v1, v0, Lny1;->w4:Z
 
     .line 36
     .line 37
@@ -184,15 +184,15 @@
 
     .line 38
     .line 39
-    iput-boolean p0, v0, Lqy1;->t4:Z
+    iput-boolean p0, v0, Lny1;->w4:Z
 
     .line 40
     .line 41
-    iget-object v1, v0, Lqy1;->H1:Ley1;
+    iget-object v1, v0, Lny1;->K1:Lby1;
 
     .line 42
     .line 43
-    iget-object v3, v0, Lqy1;->p1:Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;
+    iget-object v3, v0, Lny1;->s1:Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;
 
     .line 44
     .line 45
@@ -204,7 +204,7 @@
 
     .line 48
     .line 49
-    iget-boolean v1, v3, Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;->B1:Z
+    iget-boolean v1, v3, Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;->K1:Z
 
     .line 50
     .line 51
@@ -216,7 +216,7 @@
 
     .line 54
     .line 55
-    iget-boolean p0, v0, Lqy1;->u4:Z
+    iget-boolean p0, v0, Lny1;->x4:Z
 
     .line 56
     .line 57
@@ -235,7 +235,7 @@
 
     .line 62
     :goto_0
-    iget-boolean v0, v3, Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;->J:Z
+    iget-boolean v0, v3, Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;->M:Z
 
     .line 63
     .line 64
@@ -243,7 +243,7 @@
 
     .line 65
     .line 66
-    iget-boolean v0, v3, Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;->a1:Z
+    iget-boolean v0, v3, Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;->j1:Z
 
     .line 67
     .line 68
@@ -255,7 +255,7 @@
 
     .line 71
     .line 72
-    iget-object p0, v3, Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;->e0:Lw22;
+    iget-object p0, v3, Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;->h0:Lt22;
 
     .line 73
     .line 74
@@ -279,11 +279,11 @@
     move-result-object p0
 
     .line 84
-    iput-object p0, v3, Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;->A0:Ljava/lang/Boolean;
+    iput-object p0, v3, Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;->D0:Ljava/lang/Boolean;
 
     .line 85
     .line 86
-    invoke-virtual {v3, v2}, Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;->v0(Z)V
+    invoke-virtual {v3, v2}, Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;->A0(Z)V
 
     .line 87
     .line 88
@@ -292,7 +292,7 @@
 
     .line 90
     :cond_3
-    invoke-virtual {v3}, Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;->L0()V
+    invoke-virtual {v3}, Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;->R0()V
 
     .line 91
     .line 92
@@ -305,7 +305,7 @@
     .locals 9
 
     .line 1
-    sget-object v0, Lorg/telegram/ui/PhotoViewer;->e9:[Landroid/graphics/drawable/Drawable;
+    sget-object v0, Lorg/telegram/ui/PhotoViewer;->i9:[Landroid/graphics/drawable/Drawable;
 
     .line 2
     .line 3
@@ -313,7 +313,7 @@
 
     .line 4
     .line 5
-    iget-byte v1, v0, Lorg/telegram/ui/PhotoViewer;->m4:B
+    iget-byte v1, v0, Lorg/telegram/ui/PhotoViewer;->p4:B
 
     .line 6
     .line 7
@@ -321,7 +321,7 @@
 
     .line 8
     .line 9
-    invoke-static {}, Lnl;->R1()Z
+    invoke-static {}, Lgm;->T1()Z
 
     .line 10
     .line 11
@@ -333,7 +333,7 @@
 
     .line 14
     .line 15
-    iget-object v1, v0, Lorg/telegram/ui/PhotoViewer;->c5:Lza8;
+    iget-object v1, v0, Lorg/telegram/ui/PhotoViewer;->f5:Lqc8;
 
     .line 16
     .line 17
@@ -341,7 +341,7 @@
 
     .line 18
     .line 19
-    iget-object v1, v1, Lza8;->m:Lada;
+    iget-object v1, v1, Lqc8;->m:Lyda;
 
     .line 20
     .line 21
@@ -349,7 +349,7 @@
 
     .line 22
     .line 23
-    iget-object v0, v0, Lorg/telegram/ui/PhotoViewer;->i0:Lorg/telegram/ui/Components/ClippingImageView;
+    iget-object v0, v0, Lorg/telegram/ui/PhotoViewer;->l0:Lorg/telegram/ui/Components/ClippingImageView;
 
     .line 24
     .line 25
@@ -527,7 +527,7 @@
 
     .line 104
     .line 105
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 106
     .line 107
@@ -538,7 +538,7 @@
     int-to-float v1, v1
 
     .line 110
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 111
     .line 112
@@ -720,7 +720,7 @@
 
     .line 193
     .line 194
-    iget-object p1, p0, Lorg/telegram/ui/PhotoViewer$BackgroundDrawable;->d:Lcx7;
+    iget-object p1, p0, Lorg/telegram/ui/PhotoViewer$BackgroundDrawable;->d:Ld98;
 
     .line 195
     .line 196
@@ -728,7 +728,7 @@
 
     .line 197
     .line 198
-    invoke-static {p1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p1}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 199
     .line 200
@@ -736,7 +736,7 @@
     const/4 p1, 0x0
 
     .line 202
-    iput-object p1, p0, Lorg/telegram/ui/PhotoViewer$BackgroundDrawable;->d:Lcx7;
+    iput-object p1, p0, Lorg/telegram/ui/PhotoViewer$BackgroundDrawable;->d:Ld98;
 
     .line 203
     .line 204
@@ -752,7 +752,7 @@
 
     .line 2
     .line 3
-    iget-object v1, v0, Lorg/telegram/ui/PhotoViewer;->E:Landroid/app/Activity;
+    iget-object v1, v0, Lorg/telegram/ui/PhotoViewer;->H:Landroid/app/Activity;
 
     .line 4
     .line 5
@@ -808,11 +808,11 @@
 
     .line 28
     :cond_1
-    new-instance v0, Lorg/telegram/ui/y;
+    new-instance v0, Lorg/telegram/ui/v;
 
     .line 29
     .line 30
-    invoke-direct {v0, p0}, Lorg/telegram/ui/y;-><init>(Lorg/telegram/ui/PhotoViewer$BackgroundDrawable;)V
+    invoke-direct {v0, p0}, Lorg/telegram/ui/v;-><init>(Lorg/telegram/ui/PhotoViewer$BackgroundDrawable;)V
 
     .line 31
     .line 32
@@ -821,7 +821,7 @@
 
     .line 34
     .line 35
-    invoke-static {v0, v1, v2}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    invoke-static {v0, v1, v2}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 36
     .line 37

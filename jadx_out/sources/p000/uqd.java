@@ -1,37 +1,33 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class uqd extends l2e {
-    private static final uqd zzb;
-    private int zzd;
-    private String zze = "";
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLEnumObject;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-    static {
-        uqd uqdVar = new uqd();
-        zzb = uqdVar;
-        l2e.m14582k(uqd.class, uqdVar);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class uqd extends TLMethod {
+    public ArrayList<rtb> metrics;
+    public gub peer;
+
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return TLEnumObject.TLdeserialize(inputSerializedData, i, z, new q4d((byte) 25));
     }
 
-    @Override // p000.l2e
-    /* renamed from: d */
-    public final Object mo3204d(int i) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
-        }
-        if (i2 == 2) {
-            return new ibe(zzb, "\u0004\u0001\u0000\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0001ဈ\u0000", new Object[]{"zzd", "zze"});
-        }
-        if (i2 == 3) {
-            return new uqd();
-        }
-        if (i2 == 4) {
-            return new lpd(zzb);
-        }
-        if (i2 == 5) {
-            return zzb;
-        }
-        throw null;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.reportReadMetrics";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1080542694);
+        this.peer.serializeToStream(outputSerializedData);
+        Vector.serialize(outputSerializedData, this.metrics);
     }
 }

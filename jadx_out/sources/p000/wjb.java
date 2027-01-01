@@ -1,134 +1,102 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.ColorFilter;
-import android.graphics.Paint;
-import android.graphics.Rect;
-import android.graphics.RectF;
-import android.graphics.drawable.Drawable;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class wjb extends Drawable {
-
-    /* renamed from: a */
-    public final /* synthetic */ byte f80713a = 1;
-
-    /* renamed from: b */
-    public final /* synthetic */ int f80714b;
-
-    /* renamed from: c */
-    public final /* synthetic */ int f80715c;
-
-    /* renamed from: d */
-    public Object f80716d;
-
-    public wjb(int i, int i2, int i3) {
-        this.f80714b = i;
-        this.f80715c = i3;
-        Paint paint = new Paint(1);
-        this.f80716d = paint;
-        paint.setStyle(Paint.Style.STROKE);
-        paint.setStrokeWidth(i);
-        paint.setColor(i2);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void draw(Canvas canvas) {
-        int i;
-        byte b = this.f80713a;
-        int i2 = this.f80715c;
-        switch (b) {
-            case 0:
-                Rect bounds = getBounds();
-                canvas.drawCircle(bounds.centerX(), bounds.centerY(), i2 / 2.0f, (Paint) this.f80716d);
-                break;
-            default:
-                Rect bounds2 = getBounds();
-                int i3 = this.f80714b;
-                if (i3 != 7) {
-                    if (i3 == 1 || i3 == 6) {
-                        if (i2 <= 0) {
-                            i2 = AbstractC1097nl.m16645M(20.0f);
-                        }
-                        i = i2;
-                    } else {
-                        i = i3 == 3 ? Math.max(bounds2.width(), bounds2.height()) / 2 : (int) Math.ceil(Math.sqrt(((bounds2.top - bounds2.centerY()) * (bounds2.top - bounds2.centerY())) + ((bounds2.left - bounds2.centerX()) * (bounds2.left - bounds2.centerX()))));
-                    }
-                    canvas.drawCircle(bounds2.centerX(), bounds2.centerY(), i, gkb.f24261z);
-                    break;
-                } else {
-                    RectF rectF = (RectF) this.f80716d;
-                    if (rectF == null) {
-                        rectF = new RectF();
-                        this.f80716d = rectF;
-                    }
-                    rectF.set(bounds2);
-                    float m16645M = i2 <= 0 ? AbstractC1097nl.m16645M(6.0f) : i2;
-                    canvas.drawRoundRect((RectF) this.f80716d, m16645M, m16645M, gkb.f24261z);
-                    break;
-                }
+public final class wjb extends njb {
+    @Override // p000.njb, org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z) & (-1073741825);
+        this.flags = readInt32;
+        this.can_view_participants = TLObject.hasFlag(readInt32, 8);
+        this.can_set_username = TLObject.hasFlag(this.flags, 64);
+        this.can_set_stickers = TLObject.hasFlag(this.flags, 128);
+        this.hidden_prehistory = TLObject.hasFlag(this.flags, 1024);
+        this.can_set_location = TLObject.hasFlag(this.flags, 65536);
+        this.has_scheduled = TLObject.hasFlag(this.flags, TLObject.FLAG_19);
+        this.can_view_stats = TLObject.hasFlag(this.flags, TLObject.FLAG_20);
+        this.blocked = TLObject.hasFlag(this.flags, TLObject.FLAG_22);
+        this.f44121id = inputSerializedData.readInt64(z);
+        this.about = inputSerializedData.readString(z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.participants_count = inputSerializedData.readInt32(z);
         }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getIntrinsicHeight() {
-        switch (this.f80713a) {
-            case 0:
-                return this.f80715c + this.f80714b;
-            default:
-                return super.getIntrinsicHeight();
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.admins_count = inputSerializedData.readInt32(z);
         }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getIntrinsicWidth() {
-        switch (this.f80713a) {
-            case 0:
-                return this.f80715c + this.f80714b;
-            default:
-                return super.getIntrinsicWidth();
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.kicked_count = inputSerializedData.readInt32(z);
+            this.banned_count = inputSerializedData.readInt32(z);
         }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getOpacity() {
-        switch (this.f80713a) {
-            case 0:
-                return -2;
-            default:
-                return 0;
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
+            this.online_count = inputSerializedData.readInt32(z);
         }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setAlpha(int i) {
-        switch (this.f80713a) {
-            case 0:
-                ((Paint) this.f80716d).setAlpha(i);
-                break;
+        this.read_inbox_max_id = inputSerializedData.readInt32(z);
+        this.read_outbox_max_id = inputSerializedData.readInt32(z);
+        this.unread_count = inputSerializedData.readInt32(z);
+        this.chat_photo = TLRPC.Photo.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.notify_settings = z6c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_23)) {
+            this.exported_invite = oob.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
         }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setColorFilter(ColorFilter colorFilter) {
-        switch (this.f80713a) {
-            case 0:
-                ((Paint) this.f80716d).setColorFilter(colorFilter);
-                break;
+        this.bot_info = Vector.deserialize(inputSerializedData, new wod((byte) 14), z);
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.migrated_from_chat_id = inputSerializedData.readInt64(z);
+            this.migrated_from_max_id = inputSerializedData.readInt32(z);
         }
-    }
-
-    /* renamed from: a */
-    private final void m29591a(int i) {
-    }
-
-    /* renamed from: b */
-    private final void m29592b(ColorFilter colorFilter) {
-    }
-
-    public wjb(int i, int i2) {
-        this.f80714b = i;
-        this.f80715c = i2;
+        if (TLObject.hasFlag(this.flags, 32)) {
+            this.pinned_msg_id = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 256)) {
+            this.stickerset = TLRPC.StickerSet.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 512)) {
+            this.available_min_id = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 2048)) {
+            this.folder_id = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_14)) {
+            this.linked_chat_id = inputSerializedData.readInt64(z);
+        }
+        if (TLObject.hasFlag(this.flags, 32768)) {
+            this.location = zib.m34104a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 131072)) {
+            this.slowmode_seconds = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 262144)) {
+            this.slowmode_next_send_date = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_12)) {
+            this.stats_dc = inputSerializedData.readInt32(z);
+        }
+        this.pts = inputSerializedData.readInt32(z);
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_21)) {
+            this.call = ysb.m33214a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 16777216)) {
+            this.ttl_period = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 33554432)) {
+            this.pending_suggestions = Vector.deserializeString(inputSerializedData, z);
+        }
+        if (TLObject.hasFlag(this.flags, 67108864)) {
+            this.groupcall_default_join_as = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_27)) {
+            this.theme_emoticon = inputSerializedData.readString(z);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_28)) {
+            this.requests_pending = inputSerializedData.readInt32(z);
+            this.recent_requesters = Vector.deserializeLong(inputSerializedData, z);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_29)) {
+            this.default_send_as = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
     }
 }

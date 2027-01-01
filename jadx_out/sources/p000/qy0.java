@@ -1,46 +1,19 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class qy0 extends hg4 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class qy0 extends hq4 implements vp4 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f61445a;
+    public static final qy0 f64154a = new qy0(2, ry0.class, "createSegment", "createSegment(JLkotlinx/coroutines/channels/ChannelSegment;)Lkotlinx/coroutines/channels/ChannelSegment;", 1);
 
-    public /* synthetic */ qy0(byte b) {
-        this.f61445a = b;
-    }
-
-    @Override // p000.hg4
-    /* renamed from: a */
-    public final float mo6752a(Object obj) {
-        switch (this.f61445a) {
-            case 0:
-                return ((wy0) obj).inOutOffset;
-            case 1:
-                return ((hf6) obj).f26927O;
-            default:
-                return ((hf6) obj).f26926N;
-        }
-    }
-
-    @Override // p000.hg4
-    /* renamed from: b */
-    public final void mo6753b(Object obj, float f) {
-        switch (this.f61445a) {
-            case 0:
-                ((wy0) obj).setInOutOffset(f);
-                break;
-            case 1:
-                hf6 hf6Var = (hf6) obj;
-                hf6Var.f26927O = f;
-                hf6Var.invalidate();
-                break;
-            default:
-                hf6 hf6Var2 = (hf6) obj;
-                hf6Var2.f26926N = f;
-                hf6Var2.invalidate();
-                break;
-        }
+    @Override // p000.vp4
+    public final Object invoke(Object obj, Object obj2) {
+        long longValue = ((Number) obj).longValue();
+        bh1 bh1Var = (bh1) obj2;
+        bh1 bh1Var2 = ry0.f67449a;
+        py0 py0Var = bh1Var.f5294g;
+        py0Var.getClass();
+        return new bh1(longValue, bh1Var, py0Var, 0);
     }
 }

@@ -5,28 +5,28 @@ import java.util.ArrayList;
 import org.json.JSONArray;
 import org.json.JSONObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class Purchase {
 
     /* renamed from: a */
-    public final String f9419a;
+    public final String f9103a;
 
     /* renamed from: b */
-    public final String f9420b;
+    public final String f9104b;
 
     /* renamed from: c */
-    public final JSONObject f9421c;
+    public final JSONObject f9105c;
 
     public Purchase(String str, String str2) {
-        this.f9419a = str;
-        this.f9420b = str2;
-        this.f9421c = new JSONObject(str);
+        this.f9103a = str;
+        this.f9104b = str2;
+        this.f9105c = new JSONObject(str);
     }
 
     /* renamed from: a */
-    public final String m4394a() {
-        String optString = this.f9421c.optString("orderId");
+    public final String m3898a() {
+        String optString = this.f9105c.optString("orderId");
         if (TextUtils.isEmpty(optString)) {
             return null;
         }
@@ -34,15 +34,15 @@ public final class Purchase {
     }
 
     /* renamed from: b */
-    public final String m4395b() {
-        JSONObject jSONObject = this.f9421c;
+    public final String m3899b() {
+        JSONObject jSONObject = this.f9105c;
         return jSONObject.optString("token", jSONObject.optString("purchaseToken"));
     }
 
     /* renamed from: c */
-    public final ArrayList m4396c() {
+    public final ArrayList m3900c() {
         ArrayList arrayList = new ArrayList();
-        JSONObject jSONObject = this.f9421c;
+        JSONObject jSONObject = this.f9105c;
         if (jSONObject.has("productIds")) {
             JSONArray optJSONArray = jSONObject.optJSONArray("productIds");
             if (optJSONArray != null) {
@@ -64,14 +64,14 @@ public final class Purchase {
             return false;
         }
         Purchase purchase = (Purchase) obj;
-        return TextUtils.equals(this.f9419a, purchase.f9419a) && TextUtils.equals(this.f9420b, purchase.f9420b);
+        return TextUtils.equals(this.f9103a, purchase.f9103a) && TextUtils.equals(this.f9104b, purchase.f9104b);
     }
 
     public final int hashCode() {
-        return this.f9419a.hashCode();
+        return this.f9103a.hashCode();
     }
 
     public final String toString() {
-        return "Purchase. Json: ".concat(String.valueOf(this.f9419a));
+        return "Purchase. Json: ".concat(String.valueOf(this.f9103a));
     }
 }

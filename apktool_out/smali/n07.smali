@@ -1,25 +1,11 @@
-.class public final Ln07;
-.super Landroid/text/style/CharacterStyle;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public interface abstract Ln07;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # virtual methods
-.method public final updateDrawState(Landroid/text/TextPaint;)V
-    .locals 0
+.method public abstract Z(Luz6;)Z
+.end method
 
-    .line 1
-    sget-object p0, Lgkb;->o2:Landroid/text/TextPaint;
-
-    .line 2
-    .line 3
-    iget p0, p0, Landroid/text/TextPaint;->linkColor:I
-
-    .line 4
-    .line 5
-    invoke-virtual {p1, p0}, Landroid/graphics/Paint;->setColor(I)V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
+.method public abstract e(Luz6;Z)V
 .end method

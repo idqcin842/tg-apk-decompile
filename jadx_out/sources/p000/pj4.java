@@ -1,88 +1,37 @@
 package p000;
 
-import android.os.Bundle;
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.Collections;
-import java.util.List;
-import p003j$.util.DesugarCollections;
+import android.content.Context;
+import android.widget.LinearLayout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
 public final class pj4 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f57302a;
+    public final LinearLayout f59479a;
 
     /* renamed from: b */
-    public final List f57303b;
+    public final int f59480b;
 
     /* renamed from: c */
-    public final boolean f57304c;
+    public final int f59481c;
 
-    public pj4(ArrayList arrayList, boolean z) {
-        this.f57302a = (byte) 1;
-        if (arrayList.isEmpty()) {
-            this.f57303b = Collections.EMPTY_LIST;
-        } else {
-            this.f57303b = DesugarCollections.unmodifiableList(new ArrayList(arrayList));
-        }
-        this.f57304c = z;
-    }
+    /* renamed from: d */
+    public final Context f59482d;
 
-    /* renamed from: a */
-    public static pj4 m21868a(Bundle bundle) {
-        if (bundle == null) {
-            return null;
-        }
-        ArrayList arrayList = new ArrayList();
-        ArrayList parcelableArrayList = bundle.getParcelableArrayList("routes");
-        if (parcelableArrayList != null) {
-            for (int i = 0; i < parcelableArrayList.size(); i++) {
-                Bundle bundle2 = (Bundle) parcelableArrayList.get(i);
-                arrayList.add(bundle2 != null ? new br6(bundle2) : null);
-            }
-        }
-        return new pj4(arrayList, bundle.getBoolean("supportsDynamicGroupRoute", false));
-    }
+    /* renamed from: e */
+    public final /* synthetic */ qj4 f59483e;
 
-    public final String toString() {
-        switch (this.f57302a) {
-            case 1:
-                StringBuilder sb = new StringBuilder("MediaRouteProviderDescriptor{ routes=");
-                List list = this.f57303b;
-                sb.append(Arrays.toString(list.toArray()));
-                sb.append(", isValid=");
-                int size = list.size();
-                boolean z = false;
-                int i = 0;
-                while (true) {
-                    if (i >= size) {
-                        z = true;
-                    } else {
-                        br6 br6Var = (br6) list.get(i);
-                        if (br6Var != null && br6Var.m3179e()) {
-                            i++;
-                        }
-                    }
-                }
-                sb.append(z);
-                sb.append(" }");
-                return sb.toString();
-            default:
-                return super.toString();
-        }
-    }
-
-    public pj4() {
-        this.f57302a = (byte) 0;
-        this.f57304c = true;
-        this.f57303b = Collections.singletonList(null);
-    }
-
-    public pj4(ArrayList arrayList) {
-        this.f57302a = (byte) 0;
-        this.f57304c = false;
-        this.f57303b = arrayList;
+    public pj4(qj4 qj4Var, Context context, int i) {
+        this.f59483e = qj4Var;
+        this.f59482d = context;
+        this.f59480b = i;
+        int m8796M = AbstractC0361gm.m8796M(18.0f);
+        this.f59481c = m8796M;
+        sj4 sj4Var = qj4Var.f63161Q;
+        ej4 ej4Var = sj4.f69583p;
+        LinearLayout m27039b = sj4Var.m27039b(context, null, true, false, false);
+        m27039b.setPadding(m8796M, 0, m8796M, 0);
+        this.f59479a = m27039b;
     }
 }

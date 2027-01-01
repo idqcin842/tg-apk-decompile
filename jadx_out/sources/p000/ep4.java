@@ -1,43 +1,67 @@
 package p000;
 
-import android.text.TextUtils;
+import java.util.LinkedHashMap;
+import java.util.Map;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class ep4 extends lp4 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ep4 extends LinkedHashMap {
 
-    /* renamed from: y */
-    public final /* synthetic */ mp4 f16081y;
+    /* renamed from: b */
+    public static final /* synthetic */ int f16013b = 0;
+
+    /* renamed from: a */
+    public final /* synthetic */ byte f16014a;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ep4(mp4 mp4Var) {
-        super(mp4Var);
-        this.f16081y = mp4Var;
+    public /* synthetic */ ep4(int i, float f, boolean z, byte b) {
+        super(i, f, z);
+        this.f16014a = b;
     }
 
-    @Override // p000.lp4
-    /* renamed from: F */
-    public final void mo6803F(boolean z) {
-        mp4 mp4Var = this.f16081y;
-        C1491r7 c1491r7 = mp4Var.f43039H;
-        if (c1491r7 != null) {
-            c1491r7.setShowSearchProgress(z);
+    /* JADX WARN: Multi-variable type inference failed */
+    /* renamed from: a */
+    public final Matcher m6302a(Pattern pattern, String str) {
+        Matcher matcher = (Matcher) get(pattern);
+        if (matcher != null) {
+            matcher.reset(str);
+            return matcher;
         }
-        mp4Var.f43076s.mo12285e(z, true);
+        Matcher matcher2 = pattern.matcher(str);
+        put(pattern, matcher2);
+        return matcher2;
     }
 
-    @Override // p000.m49
-    /* renamed from: f */
-    public final void mo2207f() {
-        super.mo2207f();
-        boolean isEmpty = TextUtils.isEmpty(this.f39959f);
-        iza izaVar = this.f16081y.f43076s;
-        if (isEmpty) {
-            izaVar.setStickerType(11);
-            izaVar.f31771d.setText(s76.m24195M0(2131745433, null));
-        } else {
-            izaVar.setStickerType(1);
-            izaVar.f31771d.setText(s76.m24215a0(null, null, 2131747845, this.f39959f));
+    @Override // java.util.LinkedHashMap
+    public final boolean removeEldestEntry(Map.Entry entry) {
+        switch (this.f16014a) {
+            case 0:
+                if (size() > 4) {
+                }
+                break;
+            case 1:
+                if (size() > 32) {
+                }
+                break;
+            case 2:
+                if (size() > 600) {
+                }
+                break;
+            case 3:
+                if (size() > 512) {
+                }
+                break;
+            case 4:
+                if (size() > 100) {
+                }
+                break;
+            default:
+                if (size() > 8192) {
+                }
+                break;
         }
+        return false;
     }
 }

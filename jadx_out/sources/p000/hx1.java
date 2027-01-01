@@ -4,42 +4,42 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import org.telegram.p006ui.Components.ChatAttachAlertPhotoLayout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class hx1 extends sa8 {
+public final class hx1 extends jc8 {
 
     /* renamed from: a */
-    public final /* synthetic */ kk6 f28330a;
+    public final /* synthetic */ gm6 f28458a;
 
     /* renamed from: b */
-    public final /* synthetic */ qy1 f28331b;
+    public final /* synthetic */ ny1 f28459b;
 
-    public hx1(qy1 qy1Var, kk6 kk6Var) {
-        this.f28331b = qy1Var;
-        this.f28330a = kk6Var;
+    public hx1(ny1 ny1Var, gm6 gm6Var) {
+        this.f28459b = ny1Var;
+        this.f28458a = gm6Var;
     }
 
-    @Override // p000.sa8, p000.ya8
+    @Override // p000.jc8, p000.pc8
     /* renamed from: L */
-    public final void mo8787L(int i, sac sacVar, final boolean z, final int i2, int i3, final boolean z2) {
-        qy1 qy1Var = this.f28331b;
-        qy1Var.f61649u4 = true;
-        if (qy1Var.f61577d3 == null) {
+    public final void mo4696L(int i, rye ryeVar, final boolean z, final int i2, int i3, final boolean z2) {
+        ny1 ny1Var = this.f28459b;
+        ny1Var.f48765x4 = true;
+        if (ny1Var.f48693g3 == null) {
             return;
         }
-        final kk6 kk6Var = this.f28330a;
-        kk6Var.f13007s = sacVar;
-        AbstractC1579tj.m25859X(qy1Var.f61513N2, 0L, qy1Var.m23059f0() + 1, new v8c() { // from class: gx1
-            @Override // p000.v8c
+        final gm6 gm6Var = this.f28458a;
+        gm6Var.f1999s = ryeVar;
+        AbstractC1059mk.m16802X(ny1Var.f48629Q2, 0L, ny1Var.m18145e0() + 1, new twe() { // from class: gx1
+            @Override // p000.twe
             /* renamed from: a */
-            public final void mo82a(Object obj) {
-                ArrayList arrayList = ChatAttachAlertPhotoLayout.f51414M1;
+            public final void mo153a(Object obj) {
+                ArrayList arrayList = ChatAttachAlertPhotoLayout.f53150W1;
                 arrayList.clear();
-                HashMap hashMap = ChatAttachAlertPhotoLayout.f51413L1;
+                HashMap hashMap = ChatAttachAlertPhotoLayout.f53149V1;
                 hashMap.clear();
                 arrayList.add(0);
-                hashMap.put(0, kk6Var);
-                hx1.this.f28331b.f61577d3.mo183m0(7, true, z, i2, 0, 0L, false, z2, ((Long) obj).longValue());
+                hashMap.put(0, gm6Var);
+                hx1.this.f28459b.f48693g3.mo228R(7, true, z, i2, 0, 0L, false, z2, ((Long) obj).longValue());
             }
         });
     }

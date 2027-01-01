@@ -1,97 +1,44 @@
 package p000;
 
-import android.content.Context;
-import android.view.MotionEvent;
-import android.view.VelocityTracker;
-import android.view.ViewConfiguration;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class tq4 {
-
-    /* renamed from: w */
-    public static final int f71148w = ViewConfiguration.getTapTimeout();
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class tq4 implements Runnable {
 
     /* renamed from: a */
-    public final int f71149a;
+    public final /* synthetic */ byte f72946a;
 
     /* renamed from: b */
-    public final int f71150b;
+    public final /* synthetic */ uq4 f72947b;
 
-    /* renamed from: c */
-    public final int f71151c;
+    public /* synthetic */ tq4(uq4 uq4Var, byte b) {
+        this.f72946a = b;
+        this.f72947b = uq4Var;
+    }
 
-    /* renamed from: d */
-    public final int f71152d;
-
-    /* renamed from: f */
-    public final uq4 f71154f;
-
-    /* renamed from: g */
-    public final uq4 f71155g;
-
-    /* renamed from: h */
-    public boolean f71156h;
-
-    /* renamed from: i */
-    public boolean f71157i;
-
-    /* renamed from: j */
-    public boolean f71158j;
-
-    /* renamed from: k */
-    public boolean f71159k;
-
-    /* renamed from: l */
-    public boolean f71160l;
-
-    /* renamed from: m */
-    public MotionEvent f71161m;
-
-    /* renamed from: n */
-    public MotionEvent f71162n;
-
-    /* renamed from: o */
-    public boolean f71163o;
-
-    /* renamed from: p */
-    public float f71164p;
-
-    /* renamed from: q */
-    public float f71165q;
-
-    /* renamed from: r */
-    public float f71166r;
-
-    /* renamed from: s */
-    public float f71167s;
-
-    /* renamed from: t */
-    public boolean f71168t;
-
-    /* renamed from: v */
-    public VelocityTracker f71170v;
-
-    /* renamed from: u */
-    public long f71169u = ViewConfiguration.getLongPressTimeout();
-
-    /* renamed from: e */
-    public final HandlerC0410hy f71153e = new HandlerC0410hy(this, (byte) 4);
-
-    public tq4(Context context, uq4 uq4Var) {
-        this.f71154f = uq4Var;
-        this.f71155g = uq4Var;
-        if (context == null) {
-            ix5.m12226k("Context must not be null");
-            throw null;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f72946a;
+        uq4 uq4Var = this.f72947b;
+        switch (b) {
+            case 0:
+                if (uq4Var.f76241d.f79622N == uq4Var) {
+                    uq4Var.f76241d.f79639d0 = false;
+                    uq4Var.f76241d.f79641e0 = null;
+                    uq4Var.f76241d.mo22630h();
+                    break;
+                }
+                break;
+            default:
+                if (uq4Var.f76241d.f79622N == uq4Var && !uq4Var.f76239b) {
+                    uq4Var.f76241d.f79639d0 = true;
+                    Runnable runnable = uq4Var.f76241d.f79641e0;
+                    uq4Var.f76241d.f79641e0 = null;
+                    if (runnable != null) {
+                        runnable.run();
+                        break;
+                    }
+                }
+                break;
         }
-        this.f71168t = true;
-        ViewConfiguration viewConfiguration = ViewConfiguration.get(context);
-        int scaledTouchSlop = viewConfiguration.getScaledTouchSlop();
-        int scaledDoubleTapSlop = viewConfiguration.getScaledDoubleTapSlop();
-        this.f71151c = viewConfiguration.getScaledMinimumFlingVelocity();
-        this.f71152d = viewConfiguration.getScaledMaximumFlingVelocity();
-        this.f71149a = scaledTouchSlop * scaledTouchSlop;
-        this.f71150b = scaledDoubleTapSlop * scaledDoubleTapSlop;
     }
 }

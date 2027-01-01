@@ -1,21 +1,40 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class zsd {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: a */
-    public final psd f91359a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class zsd extends TLMethod {
+    private int flags;
+    public gub peer;
+    public gub saved_peer_id;
+    public int top_msg_id;
 
-    /* renamed from: b */
-    public final Integer f91360b;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return oyc.m22255a(inputSerializedData, i, z);
+    }
 
-    /* renamed from: c */
-    public final m3f f91361c;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.unpinAllMessages";
+    }
 
-    public /* synthetic */ zsd(efb efbVar) {
-        this.f91359a = (psd) efbVar.f15400b;
-        this.f91360b = (Integer) efbVar.f15401c;
-        this.f91361c = (m3f) efbVar.f15402d;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(103667527);
+        int flag = TLObject.setFlag(this.flags, 2, this.saved_peer_id != null);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        this.peer.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeInt32(this.top_msg_id);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.saved_peer_id.serializeToStream(outputSerializedData);
+        }
     }
 }

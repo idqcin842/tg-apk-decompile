@@ -1,58 +1,59 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-import java.util.Arrays;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class mv8 extends AbstractC0005a4 {
-    public static final Parcelable.Creator<mv8> CREATOR = new i6d((byte) 29);
+public abstract class mv8 extends e71 implements yv5 {
 
     /* renamed from: a */
-    public final String f43509a;
+    public final boolean f45128a;
 
-    /* renamed from: b */
-    public final String f43510b;
+    public mv8(Object obj, Class cls, String str, String str2, int i) {
+        super(obj, cls, str, str2, (i & 1) == 1);
+        this.f45128a = false;
+    }
 
-    /* renamed from: c */
-    public final String f43511c;
+    @Override // p000.e71
+    /* renamed from: b, reason: merged with bridge method [inline-methods] */
+    public final yv5 getReflected() {
+        if (this.f45128a) {
+            wye.m31465e("Kotlin reflection is not yet supported for synthetic Java properties. Please follow/upvote https://youtrack.jetbrains.com/issue/KT-55980");
+            return null;
+        }
+        vv5 compute = compute();
+        if (compute != this) {
+            return (yv5) compute;
+        }
+        throw new iv2("Kotlin reflection implementation is not found at runtime. Make sure you have kotlin-reflect.jar in the classpath");
+    }
 
-    public mv8(String str, String str2, String str3) {
-        vqe.m27774h(str);
-        this.f43509a = str;
-        vqe.m27774h(str2);
-        this.f43510b = str2;
-        this.f43511c = str3;
+    @Override // p000.e71
+    public final vv5 compute() {
+        return this.f45128a ? this : super.compute();
     }
 
     public final boolean equals(Object obj) {
-        if (!(obj instanceof mv8)) {
-            return false;
+        if (obj == this) {
+            return true;
         }
-        mv8 mv8Var = (mv8) obj;
-        return aqe.m1694a(this.f43509a, mv8Var.f43509a) && aqe.m1694a(this.f43510b, mv8Var.f43510b) && aqe.m1694a(this.f43511c, mv8Var.f43511c);
+        if (obj instanceof mv8) {
+            mv8 mv8Var = (mv8) obj;
+            return getOwner().equals(mv8Var.getOwner()) && getName().equals(mv8Var.getName()) && getSignature().equals(mv8Var.getSignature()) && xq5.m32173a(getBoundReceiver(), mv8Var.getBoundReceiver());
+        }
+        if (obj instanceof yv5) {
+            return obj.equals(compute());
+        }
+        return false;
     }
 
     public final int hashCode() {
-        return Arrays.hashCode(new Object[]{this.f43509a, this.f43510b, this.f43511c});
+        return getSignature().hashCode() + ((getName().hashCode() + (getOwner().hashCode() * 31)) * 31);
     }
 
     public final String toString() {
-        StringBuilder sb = new StringBuilder("PublicKeyCredentialRpEntity{\n id='");
-        sb.append(this.f43509a);
-        sb.append("', \n name='");
-        sb.append(this.f43510b);
-        sb.append("', \n icon='");
-        return AbstractC1442pw.m22210m(sb, this.f43511c, "'}");
-    }
-
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29782l(parcel, 2, this.f43509a);
-        wse.m29782l(parcel, 3, this.f43510b);
-        wse.m29782l(parcel, 4, this.f43511c);
-        wse.m29789s(parcel, m29788r);
+        vv5 compute = compute();
+        if (compute != this) {
+            return compute.toString();
+        }
+        return "property " + getName() + " (Kotlin reflection is not available)";
     }
 }

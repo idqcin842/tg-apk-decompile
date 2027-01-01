@@ -1,109 +1,67 @@
 .class public final Lbm5;
-.super La4;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lorg/telegram/tgnet/TLRPC$PhotoSize;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lbm5;",
-            ">;"
-        }
-    .end annotation
-.end field
+# instance fields
+.field public final a:Lorg/telegram/tgnet/TLRPC$Photo;
+
+.field public final b:Lwub;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>(Lorg/telegram/tgnet/TLRPC$Photo;)V
+    .locals 3
 
     .line 1
-    new-instance v0, Lxyd;
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$PhotoSize;-><init>()V
 
     .line 2
     .line 3
+    .line 4
+    iput-object p1, p0, Lbm5;->a:Lorg/telegram/tgnet/TLRPC$Photo;
+
+    .line 5
+    .line 6
+    new-instance v0, Lwub;
+
+    .line 7
+    .line 8
     const/4 v1, 0x0
 
-    .line 4
-    invoke-direct {v0, v1}, Lxyd;-><init>(B)V
-
-    .line 5
-    .line 6
-    .line 7
-    sput-object v0, Lbm5;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 8
     .line 9
-    return-void
-.end method
-
-
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    if-ne p0, p1, :cond_0
-
-    .line 3
-    .line 4
-    return v0
-
-    .line 5
-    :cond_0
-    instance-of p0, p1, Lbm5;
-
-    .line 6
-    .line 7
-    if-eqz p0, :cond_1
-
-    .line 8
-    .line 9
-    return v0
+    invoke-direct {v0, v1}, Lwub;-><init>(B)V
 
     .line 10
-    :cond_1
-    const/4 p0, 0x0
-
     .line 11
-    return p0
-.end method
+    .line 12
+    iget-wide v1, p1, Lorg/telegram/tgnet/TLRPC$Photo;->id:J
 
-.method public final hashCode()I
-    .locals 0
+    .line 13
+    .line 14
+    iput-wide v1, v0, Lvub;->id:J
 
-    .line 1
-    const/4 p0, 0x0
+    .line 15
+    .line 16
+    iget-object v1, p1, Lorg/telegram/tgnet/TLRPC$Photo;->file_reference:[B
 
-    .line 2
-    return p0
-.end method
+    .line 17
+    .line 18
+    iput-object v1, v0, Lvub;->file_reference:[B
 
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 0
+    .line 19
+    .line 20
+    iget-wide v1, p1, Lorg/telegram/tgnet/TLRPC$Photo;->access_hash:J
 
-    .line 1
-    const/16 p0, 0x4f45
+    .line 21
+    .line 22
+    iput-wide v1, v0, Lvub;->access_hash:J
 
-    .line 2
-    .line 3
-    invoke-static {p1, p0}, Lwse;->r(Landroid/os/Parcel;I)I
+    .line 23
+    .line 24
+    iput-object v0, p0, Lbm5;->b:Lwub;
 
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    invoke-static {p1, p0}, Lwse;->s(Landroid/os/Parcel;I)V
-
-    .line 8
-    .line 9
-    .line 10
+    .line 25
+    .line 26
     return-void
 .end method

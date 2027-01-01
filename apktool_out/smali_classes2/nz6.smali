@@ -1,639 +1,312 @@
 .class public final Lnz6;
-.super Landroid/graphics/drawable/Drawable;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljc8;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public a:Landroid/graphics/Paint;
+.field public final synthetic a:Lqz6;
 
-.field public b:Landroid/graphics/Paint;
 
-.field public c:J
+# direct methods
+.method public constructor <init>(Lqz6;)V
+    .locals 0
 
-.field public d:F
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-.field public e:Z
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lnz6;->a:Lqz6;
 
-.field public f:Z
-
-.field public g:F
-
-.field public h:F
-
-.field public i:F
-
-.field public j:F
-
-.field public k:F
-
-.field public l:J
-
-.field public m:Lg92;
+    .line 5
+    .line 6
+    return-void
+.end method
 
 
 # virtual methods
-.method public final a()V
-    .locals 5
+.method public final L(ILrye;ZIIZ)V
+    .locals 0
 
     .line 1
-    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->getBounds()Landroid/graphics/Rect;
+    if-ltz p1, :cond_0
 
     .line 2
     .line 3
-    .line 4
-    move-result-object v0
+    iget-object p0, p0, Lnz6;->a:Lqz6;
 
+    .line 4
     .line 5
-    invoke-virtual {v0}, Landroid/graphics/Rect;->centerX()I
+    iget-object p2, p0, Lqz6;->U:Ljava/util/ArrayList;
 
     .line 6
     .line 7
+    invoke-virtual {p2}, Ljava/util/ArrayList;->size()I
+
     .line 8
-    move-result v1
-
     .line 9
-    int-to-float v1, v1
-
     .line 10
-    invoke-virtual {v0}, Landroid/graphics/Rect;->centerY()I
+    move-result p2
 
     .line 11
+    if-ge p1, p2, :cond_0
+
     .line 12
     .line 13
-    move-result v2
+    iget-object p2, p0, Lqz6;->y:Loz6;
 
     .line 14
-    int-to-float v2, v2
-
     .line 15
-    iget v3, v0, Landroid/graphics/Rect;->left:I
+    iget-object p0, p0, Lqz6;->U:Ljava/util/ArrayList;
 
     .line 16
     .line 17
-    int-to-float v4, v3
+    invoke-virtual {p0, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     .line 18
-    sub-float/2addr v4, v1
-
     .line 19
-    int-to-float v3, v3
-
     .line 20
-    sub-float/2addr v3, v1
+    move-result-object p0
 
     .line 21
-    mul-float/2addr v3, v4
+    check-cast p0, Lwfb;
 
     .line 22
-    iget v0, v0, Landroid/graphics/Rect;->top:I
-
     .line 23
+    invoke-interface {p2, p0, p3, p4}, Loz6;->c0(Lwfb;ZI)V
+
     .line 24
-    int-to-float v1, v0
-
     .line 25
-    sub-float/2addr v1, v2
-
     .line 26
-    int-to-float v0, v0
-
-    .line 27
-    invoke-static {v0, v2, v1, v3}, Lxf4;->z(FFFF)F
-
-    .line 28
-    .line 29
-    .line 30
-    move-result v0
-
-    .line 31
-    float-to-double v0, v0
-
-    .line 32
-    invoke-static {v0, v1}, Ljava/lang/Math;->sqrt(D)D
-
-    .line 33
-    .line 34
-    .line 35
-    move-result-wide v0
-
-    .line 36
-    invoke-static {v0, v1}, Ljava/lang/Math;->ceil(D)D
-
-    .line 37
-    .line 38
-    .line 39
-    move-result-wide v0
-
-    .line 40
-    double-to-float v0, v0
-
-    .line 41
-    iput v0, p0, Lnz6;->g:F
-
-    .line 42
-    .line 43
+    :cond_0
     return-void
 .end method
 
-.method public final draw(Landroid/graphics/Canvas;)V
-    .locals 9
+.method public final M(Lh27;Lorg/telegram/tgnet/TLRPC$FileLocation;IZZ)Lqc8;
+    .locals 3
 
     .line 1
-    iget-object v0, p0, Lnz6;->a:Landroid/graphics/Paint;
+    const/4 p1, 0x0
 
     .line 2
+    if-ltz p3, :cond_2
+
     .line 3
-    iget v1, p0, Lnz6;->d:F
-
     .line 4
+    iget-object p0, p0, Lnz6;->a:Lqz6;
+
     .line 5
-    const/high16 v2, 0x3f800000    # 1.0f
-
     .line 6
+    iget-object p2, p0, Lqz6;->U:Ljava/util/ArrayList;
+
     .line 7
-    cmpl-float v3, v1, v2
-
     .line 8
+    invoke-virtual {p2}, Ljava/util/ArrayList;->size()I
+
     .line 9
-    const/4 v4, 0x0
-
     .line 10
-    if-nez v3, :cond_1
-
     .line 11
+    move-result p2
+
     .line 12
-    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->getBounds()Landroid/graphics/Rect;
+    if-ge p3, p2, :cond_2
 
     .line 13
     .line 14
+    invoke-virtual {p0}, Lqz6;->getListView()Lpz6;
+
     .line 15
-    move-result-object v1
-
     .line 16
-    iget-object v3, p0, Lnz6;->b:Landroid/graphics/Paint;
-
     .line 17
+    move-result-object p2
+
     .line 18
-    if-eqz v3, :cond_0
+    invoke-virtual {p2}, Landroid/view/ViewGroup;->getChildCount()I
 
     .line 19
     .line 20
-    move-object v0, v3
-
     .line 21
-    :cond_0
-    invoke-virtual {p1, v1, v0}, Landroid/graphics/Canvas;->drawRect(Landroid/graphics/Rect;Landroid/graphics/Paint;)V
+    move-result p2
 
     .line 22
+    iget-object p4, p0, Lqz6;->U:Ljava/util/ArrayList;
+
     .line 23
     .line 24
-    goto :goto_1
+    invoke-virtual {p4, p3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     .line 25
-    :cond_1
-    cmpl-float v3, v1, v4
-
     .line 26
     .line 27
-    if-eqz v3, :cond_7
+    move-result-object p3
 
     .line 28
+    const/4 p4, 0x0
+
     .line 29
-    iget-boolean v3, p0, Lnz6;->e:Z
+    move p5, p4
 
     .line 30
+    :goto_0
+    if-ge p5, p2, :cond_2
+
     .line 31
-    if-eqz v3, :cond_2
-
     .line 32
-    .line 33
-    sget-object v3, Ld03;->h:Ld03;
+    invoke-virtual {p0}, Lqz6;->getListView()Lpz6;
 
+    .line 33
     .line 34
     .line 35
-    invoke-virtual {v3, v1}, Ld03;->getInterpolation(F)F
+    move-result-object v0
 
     .line 36
+    invoke-virtual {v0, p5}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
     .line 37
     .line 38
-    move-result v1
-
     .line 39
-    goto :goto_0
+    move-result-object v0
 
     .line 40
-    :cond_2
-    sget-object v3, Ld03;->h:Ld03;
+    instance-of v1, v0, Lfu2;
 
     .line 41
     .line 42
-    sub-float v1, v2, v1
+    if-eqz v1, :cond_0
 
     .line 43
     .line 44
-    invoke-virtual {v3, v1}, Ld03;->getInterpolation(F)F
+    move-object v1, v0
 
     .line 45
+    check-cast v1, Lfu2;
+
     .line 46
     .line 47
-    move-result v1
+    invoke-virtual {v1}, Lfu2;->getResult()Lwfb;
 
     .line 48
-    sub-float v1, v2, v1
-
     .line 49
     .line 50
-    :goto_0
-    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->getBounds()Landroid/graphics/Rect;
+    move-result-object v2
 
     .line 51
+    if-ne v2, p3, :cond_0
+
     .line 52
     .line 53
-    move-result-object v3
+    invoke-virtual {v1}, Lfu2;->getPhotoImage()Lorg/telegram/messenger/ImageReceiver;
 
     .line 54
-    invoke-virtual {v3}, Landroid/graphics/Rect;->centerX()I
-
     .line 55
     .line 56
+    move-result-object v1
+
     .line 57
-    move-result v5
+    goto :goto_1
 
     .line 58
-    int-to-float v5, v5
+    :cond_0
+    move-object v1, p1
 
     .line 59
-    invoke-virtual {v3}, Landroid/graphics/Rect;->centerY()I
+    :goto_1
+    if-eqz v1, :cond_1
 
     .line 60
     .line 61
+    const/4 p1, 0x2
+
     .line 62
-    move-result v3
+    new-array p1, p1, [I
 
     .line 63
-    int-to-float v3, v3
-
     .line 64
-    iget v6, p0, Lnz6;->j:F
+    invoke-virtual {v0, p1}, Landroid/view/View;->getLocationInWindow([I)V
 
     .line 65
     .line 66
-    cmpl-float v7, v6, v4
-
     .line 67
+    new-instance p2, Lqc8;
+
     .line 68
-    if-ltz v7, :cond_3
-
     .line 69
-    .line 70
-    iget v7, p0, Lnz6;->k:F
+    invoke-direct {p2}, Lqc8;-><init>()V
 
+    .line 70
     .line 71
     .line 72
-    cmpl-float v8, v7, v4
+    aget p3, p1, p4
 
     .line 73
     .line 74
-    if-gez v8, :cond_5
+    iput p3, p2, Lqc8;->b:I
 
     .line 75
     .line 76
-    :cond_3
-    iget v6, p0, Lnz6;->h:F
+    const/4 p3, 0x1
 
     .line 77
+    aget p1, p1, p3
+
     .line 78
-    cmpl-float v7, v6, v4
-
     .line 79
+    iput p1, p2, Lqc8;->c:I
+
     .line 80
-    if-ltz v7, :cond_4
-
     .line 81
-    .line 82
-    iget v7, p0, Lnz6;->i:F
+    invoke-virtual {p0}, Lqz6;->getListView()Lpz6;
 
+    .line 82
     .line 83
     .line 84
-    cmpl-float v8, v7, v4
-
-    .line 85
-    .line 86
-    if-gez v8, :cond_5
-
-    .line 87
-    .line 88
-    :cond_4
-    move v7, v3
-
-    .line 89
-    move v6, v5
-
-    .line 90
-    :cond_5
-    sub-float v8, v2, v1
-
-    .line 91
-    .line 92
-    invoke-static {v6, v5, v8, v5}, Lxf4;->z(FFFF)F
-
-    .line 93
-    .line 94
-    .line 95
-    move-result v5
-
-    .line 96
-    invoke-static {v7, v3, v8, v3}, Lxf4;->z(FFFF)F
-
-    .line 97
-    .line 98
-    .line 99
-    move-result v3
-
-    .line 100
-    iget v6, p0, Lnz6;->g:F
-
-    .line 101
-    .line 102
-    mul-float/2addr v6, v1
-
-    .line 103
-    iget-object v1, p0, Lnz6;->b:Landroid/graphics/Paint;
-
-    .line 104
-    .line 105
-    if-eqz v1, :cond_6
-
-    .line 106
-    .line 107
-    move-object v0, v1
-
-    .line 108
-    :cond_6
-    invoke-virtual {p1, v5, v3, v6, v0}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
-
-    .line 109
-    .line 110
-    .line 111
-    :cond_7
-    :goto_1
-    iget-boolean p1, p0, Lnz6;->f:Z
-
-    .line 112
-    .line 113
-    if-eqz p1, :cond_b
-
-    .line 114
-    .line 115
-    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
-
-    .line 116
-    .line 117
-    .line 118
-    move-result-wide v0
-
-    .line 119
-    iget-wide v5, p0, Lnz6;->c:J
-
-    .line 120
-    .line 121
-    sub-long v5, v0, v5
-
-    .line 122
-    .line 123
-    const-wide/16 v7, 0x14
-
-    .line 124
-    .line 125
-    cmp-long p1, v5, v7
-
-    .line 126
-    .line 127
-    if-lez p1, :cond_8
-
-    .line 128
-    .line 129
-    const-wide/16 v5, 0x11
-
-    .line 130
-    .line 131
-    :cond_8
-    iput-wide v0, p0, Lnz6;->c:J
-
-    .line 132
-    .line 133
-    iget-boolean p1, p0, Lnz6;->e:Z
-
-    .line 134
-    .line 135
-    iget v0, p0, Lnz6;->d:F
-
-    .line 136
-    .line 137
-    const/high16 v1, 0x43700000    # 240.0f
-
-    .line 138
-    .line 139
-    if-eqz p1, :cond_9
-
-    .line 140
-    .line 141
-    long-to-float p1, v5
-
-    .line 142
-    div-float/2addr p1, v1
-
-    .line 143
-    add-float/2addr p1, v0
-
-    .line 144
-    iput p1, p0, Lnz6;->d:F
-
-    .line 145
-    .line 146
-    cmpl-float p1, p1, v2
-
-    .line 147
-    .line 148
-    if-ltz p1, :cond_a
-
-    .line 149
-    .line 150
-    iput v2, p0, Lnz6;->d:F
-
-    .line 151
-    .line 152
-    goto :goto_2
-
-    .line 153
-    :cond_9
-    long-to-float p1, v5
-
-    .line 154
-    div-float/2addr p1, v1
-
-    .line 155
-    sub-float/2addr v0, p1
-
-    .line 156
-    iput v0, p0, Lnz6;->d:F
-
-    .line 157
-    .line 158
-    cmpg-float p1, v0, v4
-
-    .line 159
-    .line 160
-    if-gtz p1, :cond_a
-
-    .line 161
-    .line 162
-    iput v4, p0, Lnz6;->d:F
-
-    .line 163
-    .line 164
-    :goto_2
-    const/high16 p1, -0x40800000    # -1.0f
-
-    .line 165
-    .line 166
-    iput p1, p0, Lnz6;->h:F
-
-    .line 167
-    .line 168
-    iput p1, p0, Lnz6;->i:F
-
-    .line 169
-    .line 170
-    iput p1, p0, Lnz6;->j:F
-
-    .line 171
-    .line 172
-    iput p1, p0, Lnz6;->k:F
-
-    .line 173
-    .line 174
-    const/4 p1, 0x0
-
-    .line 175
-    iput-boolean p1, p0, Lnz6;->f:Z
-
-    .line 176
-    .line 177
-    :cond_a
-    iget-object p0, p0, Lnz6;->m:Lg92;
-
-    .line 178
-    .line 179
-    if-eqz p0, :cond_b
-
-    .line 180
-    .line 181
-    invoke-virtual {p0}, Lg92;->invalidate()V
-
-    .line 182
-    .line 183
-    .line 184
-    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
-    .line 185
-    .line 186
-    .line 187
-    move-result-object p1
-
-    .line 188
-    if-eqz p1, :cond_b
-
-    .line 189
-    .line 190
-    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
-    .line 191
-    .line 192
-    .line 193
     move-result-object p0
 
-    .line 194
-    check-cast p0, Landroid/view/ViewGroup;
+    .line 85
+    iput-object p0, p2, Lqc8;->d:Landroid/view/View;
 
-    .line 195
-    .line 196
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+    .line 86
+    .line 87
+    iput-object v1, p2, Lqc8;->a:Lorg/telegram/messenger/ImageReceiver;
 
-    .line 197
-    .line 198
-    .line 199
-    :cond_b
-    return-void
-.end method
+    .line 88
+    .line 89
+    invoke-virtual {v1}, Lorg/telegram/messenger/ImageReceiver;->o()Lhm5;
 
-.method public final getOpacity()I
-    .locals 0
+    .line 90
+    .line 91
+    .line 92
+    move-result-object p0
 
-    .line 1
-    const/4 p0, -0x2
+    .line 93
+    iput-object p0, p2, Lqc8;->e:Lhm5;
 
-    .line 2
-    return p0
-.end method
+    .line 94
+    .line 95
+    invoke-virtual {v1}, Lorg/telegram/messenger/ImageReceiver;->y()[I
 
-.method public final setAlpha(I)V
-    .locals 0
+    .line 96
+    .line 97
+    .line 98
+    move-result-object p0
 
-    .line 1
-    iget-object p0, p0, Lnz6;->a:Landroid/graphics/Paint;
+    .line 99
+    iput-object p0, p2, Lqc8;->h:[I
 
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1}, Landroid/graphics/Paint;->setAlpha(I)V
+    .line 100
+    .line 101
+    return-object p2
 
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
+    .line 102
+    :cond_1
+    add-int/lit8 p5, p5, 0x1
 
-.method public final setBounds(IIII)V
-    .locals 0
+    .line 103
+    .line 104
+    goto :goto_0
 
-    .line 1
-    invoke-super {p0, p1, p2, p3, p4}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-virtual {p0}, Lnz6;->a()V
-
-    .line 5
-    .line 6
-    .line 7
-    return-void
-.end method
-
-.method public final setBounds(Landroid/graphics/Rect;)V
-    .locals 0
-
-    .line 8
-    invoke-super {p0, p1}, Landroid/graphics/drawable/Drawable;->setBounds(Landroid/graphics/Rect;)V
-
-    .line 9
-    invoke-virtual {p0}, Lnz6;->a()V
-
-    return-void
-.end method
-
-.method public final setColorFilter(Landroid/graphics/ColorFilter;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lnz6;->a:Landroid/graphics/Paint;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1}, Landroid/graphics/Paint;->setColorFilter(Landroid/graphics/ColorFilter;)Landroid/graphics/ColorFilter;
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
+    .line 105
+    :cond_2
+    return-object p1
 .end method

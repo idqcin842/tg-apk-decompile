@@ -8,15 +8,15 @@ import java.util.concurrent.LinkedBlockingQueue;
 import java.util.concurrent.ThreadFactory;
 import java.util.concurrent.ThreadPoolExecutor;
 import java.util.concurrent.TimeUnit;
-import p000.RunnableC1623uq;
-import p000.g2e;
-import p000.mcd;
+import p000.RunnableC1140or;
+import p000.q1g;
+import p000.rrg;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class DynamiteClearcutLogger {
     private static final ExecutorService zza;
-    private mcd zzb = new mcd();
+    private q1g zzb = new q1g();
     private VisionClearcutLogger zzc;
 
     static {
@@ -30,21 +30,21 @@ public class DynamiteClearcutLogger {
         this.zzc = new VisionClearcutLogger(context);
     }
 
-    public final void zza(int i, g2e g2eVar) {
+    public final void zza(int i, rrg rrgVar) {
         if (i == 3) {
-            mcd mcdVar = this.zzb;
-            synchronized (mcdVar.f41924a) {
+            q1g q1gVar = this.zzb;
+            synchronized (q1gVar.f61696a) {
                 long currentTimeMillis = System.currentTimeMillis();
-                if (mcdVar.f41925b + 30000 > currentTimeMillis) {
+                if (q1gVar.f61697b + 30000 > currentTimeMillis) {
                     if (Log.isLoggable("Vision", 2)) {
                         Log.v("Vision", "Skipping image analysis log due to rate limiting");
                         return;
                     }
                     return;
                 }
-                mcdVar.f41925b = currentTimeMillis;
+                q1gVar.f61697b = currentTimeMillis;
             }
         }
-        zza.execute(new RunnableC1623uq((Object) this, i, (Object) g2eVar, (byte) 5));
+        zza.execute(new RunnableC1140or((Object) this, i, (Object) rrgVar, (byte) 5));
     }
 }

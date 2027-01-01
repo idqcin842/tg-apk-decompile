@@ -1,270 +1,199 @@
-.class public final synthetic Lhx3;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/view/View$OnClickListener;
+.class public final Lhx3;
+.super Laz3;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Llx3;
+.field public final synthetic d:Lbz3;
 
 
 # direct methods
-.method public synthetic constructor <init>(Llx3;B)V
-    .locals 0
+.method public constructor <init>(Lbz3;)V
+    .locals 1
 
     .line 1
-    iput-byte p2, p0, Lhx3;->a:B
+    iput-object p1, p0, Lhx3;->d:Lbz3;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lhx3;->b:Llx3;
+    const/4 v0, 0x1
 
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p1, v0}, Laz3;-><init>(Lbz3;I)V
 
+    .line 5
     .line 6
     .line 7
-    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 7
+.method public final a(Landroidx/recyclerview/widget/RecyclerView;I)V
+    .locals 2
 
     .line 1
-    iget-byte p1, p0, Lhx3;->a:B
+    if-nez p2, :cond_0
 
     .line 2
     .line 3
-    const/4 v0, 0x0
+    iget-object v0, p0, Lhx3;->d:Lbz3;
 
     .line 4
+    .line 5
     const/4 v1, 0x0
 
-    .line 5
-    const/4 v2, 0x0
-
     .line 6
-    const-string v3, ""
+    iput-boolean v1, v0, Lbz3;->j0:Z
 
     .line 7
     .line 8
-    const/4 v4, 0x1
+    :cond_0
+    invoke-super {p0, p1, p2}, Laz3;->a(Landroidx/recyclerview/widget/RecyclerView;I)V
 
     .line 9
-    iget-object p0, p0, Lhx3;->b:Llx3;
+    .line 10
+    .line 11
+    return-void
+.end method
+
+.method public final b(Landroidx/recyclerview/widget/RecyclerView;II)V
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lhx3;->d:Lbz3;
+
+    .line 2
+    .line 3
+    iget-object v1, v0, Lbz3;->U:Ltw3;
+
+    .line 4
+    .line 5
+    invoke-virtual {v1}, Ll36;->H0()I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v2
+
+    .line 9
+    invoke-virtual {v0, v2}, Lbz3;->U(I)V
 
     .line 10
     .line 11
-    packed-switch p1, :pswitch_data_0
-
     .line 12
+    invoke-super {p0, p1, p2, p3}, Laz3;->b(Landroidx/recyclerview/widget/RecyclerView;II)V
+
     .line 13
     .line 14
-    iget-object p1, p0, Llx3;->d:Ljx3;
-
     .line 15
-    .line 16
-    invoke-virtual {p1, v3}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    iget-object p0, v0, Lbz3;->W:Lcy3;
 
+    .line 16
     .line 17
+    if-eqz p0, :cond_0
+
     .line 18
     .line 19
-    invoke-virtual {p0, v2, v1}, Llx3;->b(Ljava/lang/String;Z)V
+    iget-object p1, v0, Lbz3;->T:Lpx3;
 
     .line 20
     .line 21
-    .line 22
-    iget-object v3, p0, Llx3;->r:Lkx3;
+    invoke-virtual {p1}, Landroidx/recyclerview/widget/RecyclerView;->getAdapter()Ls59;
 
+    .line 22
     .line 23
     .line 24
-    if-eqz v3, :cond_0
+    move-result-object p1
 
     .line 25
-    .line 26
-    invoke-virtual {v3}, Lcza;->N1()V
+    if-ne p1, p0, :cond_0
 
+    .line 26
     .line 27
+    iget-object p1, p0, Lcy3;->y:Lby3;
+
     .line 28
     .line 29
-    invoke-virtual {v3, v2}, Lcza;->P1(Lzya;)V
+    iget-object p1, p1, Lby3;->a:Lcy3;
 
     .line 30
     .line 31
-    .line 32
-    invoke-virtual {v3, v4, v4}, Lcza;->Q1(ZZ)V
+    iget-object p2, p1, Lcy3;->J:Lbz3;
 
+    .line 32
     .line 33
+    iget-object p2, p2, Lbz3;->c0:Low3;
+
     .line 34
     .line 35
-    :cond_0
-    invoke-virtual {p0, v1}, Llx3;->f(Z)V
+    iget-boolean p2, p2, Low3;->J:Z
 
     .line 36
     .line 37
-    .line 38
-    invoke-virtual {p1}, Landroid/view/View;->clearAnimation()V
+    if-nez p2, :cond_0
 
+    .line 38
     .line 39
+    iget-boolean p1, p1, Lcy3;->I:Z
+
     .line 40
     .line 41
-    invoke-virtual {p1}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
+    if-nez p1, :cond_0
 
     .line 42
     .line 43
+    invoke-virtual {v1}, Ll36;->M0()I
+
     .line 44
-    move-result-object p1
-
     .line 45
-    invoke-virtual {p1, v0}, Landroid/view/ViewPropertyAnimator;->translationX(F)Landroid/view/ViewPropertyAnimator;
-
     .line 46
+    move-result p1
+
     .line 47
+    invoke-virtual {p0}, Lcy3;->b()I
+
     .line 48
-    move-result-object p1
-
     .line 49
-    sget-object v0, Ld03;->h:Ld03;
-
     .line 50
+    move-result p2
+
     .line 51
-    invoke-virtual {p1, v0}, Landroid/view/ViewPropertyAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)Landroid/view/ViewPropertyAnimator;
+    add-int/lit8 p1, p1, 0x14
 
     .line 52
     .line 53
-    .line 54
-    move-result-object p1
+    if-le p1, p2, :cond_0
 
+    .line 54
     .line 55
-    invoke-virtual {p1}, Landroid/view/ViewPropertyAnimator;->start()V
+    iget-object p0, p0, Lcy3;->y:Lby3;
 
     .line 56
     .line 57
-    .line 58
-    invoke-virtual {p0, v1}, Llx3;->c(Z)V
+    invoke-static {p0}, Lj$/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 58
     .line 59
     .line 60
-    .line 61
-    return-void
+    new-instance p1, Lks3;
 
+    .line 61
     .line 62
-    :pswitch_0
-    iget-object p1, p0, Llx3;->r:Lkx3;
+    const/16 p2, 0x9
 
     .line 63
     .line 64
-    iget-object v5, p0, Llx3;->d:Ljx3;
+    invoke-direct {p1, p0, p2}, Lks3;-><init>(Ljava/lang/Object;B)V
 
     .line 65
     .line 66
-    iget-object v6, p0, Llx3;->c:Lrt9;
-
     .line 67
-    .line 68
-    iget-byte v6, v6, Lrt9;->k:B
+    invoke-static {p1}, Lgm;->h3(Ljava/lang/Runnable;)V
 
+    .line 68
     .line 69
     .line 70
-    if-ne v6, v4, :cond_2
-
-    .line 71
-    .line 72
-    invoke-virtual {v5, v3}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    .line 73
-    .line 74
-    .line 75
-    invoke-virtual {p0, v2, v1}, Llx3;->b(Ljava/lang/String;Z)V
-
-    .line 76
-    .line 77
-    .line 78
-    if-eqz p1, :cond_1
-
-    .line 79
-    .line 80
-    invoke-virtual {p1}, Lcza;->N1()V
-
-    .line 81
-    .line 82
-    .line 83
-    invoke-virtual {p1, v2}, Lcza;->P1(Lzya;)V
-
-    .line 84
-    .line 85
-    .line 86
-    invoke-virtual {p1, v4, v4}, Lcza;->Q1(ZZ)V
-
-    .line 87
-    .line 88
-    .line 89
-    :cond_1
-    invoke-virtual {p0, v1}, Llx3;->f(Z)V
-
-    .line 90
-    .line 91
-    .line 92
-    invoke-virtual {v5}, Landroid/view/View;->clearAnimation()V
-
-    .line 93
-    .line 94
-    .line 95
-    invoke-virtual {v5}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
-
-    .line 96
-    .line 97
-    .line 98
-    move-result-object p1
-
-    .line 99
-    invoke-virtual {p1, v0}, Landroid/view/ViewPropertyAnimator;->translationX(F)Landroid/view/ViewPropertyAnimator;
-
-    .line 100
-    .line 101
-    .line 102
-    move-result-object p1
-
-    .line 103
-    sget-object v0, Ld03;->h:Ld03;
-
-    .line 104
-    .line 105
-    invoke-virtual {p1, v0}, Landroid/view/ViewPropertyAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)Landroid/view/ViewPropertyAnimator;
-
-    .line 106
-    .line 107
-    .line 108
-    move-result-object p1
-
-    .line 109
-    invoke-virtual {p1}, Landroid/view/ViewPropertyAnimator;->start()V
-
-    .line 110
-    .line 111
-    .line 112
-    invoke-virtual {p0, v1}, Llx3;->c(Z)V
-
-    .line 113
-    .line 114
-    .line 115
-    :cond_2
+    :cond_0
     return-void
-
-    .line 116
-    nop
-
-    .line 117
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

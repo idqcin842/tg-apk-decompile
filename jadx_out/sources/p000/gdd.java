@@ -1,65 +1,28 @@
 package p000;
 
-import java.util.Iterator;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class gdd implements Iterator {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class gdd extends TLMethod {
+    public nrb password;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f22171a;
-
-    /* renamed from: b */
-    public Iterator f22172b;
-
-    public gdd(Iterator it, byte b) {
-        this.f22171a = b;
-        switch (b) {
-            case 1:
-                it.getClass();
-                this.f22172b = it;
-                break;
-            default:
-                it.getClass();
-                this.f22172b = it;
-                break;
-        }
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return buc.m2723a(inputSerializedData, i, z);
     }
 
-    @Override // java.util.Iterator
-    public final boolean hasNext() {
-        switch (this.f22171a) {
-        }
-        return this.f22172b.hasNext();
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "auth.checkPassword";
     }
 
-    @Override // java.util.Iterator
-    public final Object next() {
-        switch (this.f22171a) {
-        }
-        return (String) this.f22172b.next();
-    }
-
-    @Override // java.util.Iterator
-    public final void remove() {
-        switch (this.f22171a) {
-            case 0:
-                this.f22172b.remove();
-                return;
-            case 1:
-                this.f22172b.remove();
-                return;
-            case 2:
-                throw new UnsupportedOperationException();
-            case 3:
-                throw new UnsupportedOperationException();
-            default:
-                throw new UnsupportedOperationException();
-        }
-    }
-
-    public gdd(hhf hhfVar) {
-        this.f22171a = (byte) 4;
-        this.f22172b = hhfVar.f27073a.iterator();
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-779399914);
+        this.password.serializeToStream(outputSerializedData);
     }
 }

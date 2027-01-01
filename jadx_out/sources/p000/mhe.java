@@ -1,22 +1,34 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class mhe implements lo7 {
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class mhe implements Runnable {
 
     /* renamed from: a */
-    public static final mhe f42386a = new mhe();
+    public final /* synthetic */ byte f43961a;
 
-    static {
-        eqb.m6874x(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, new ygd(1)), 2)), 3)), 4)), 5)), 6)), 7)), 8)), 9)));
+    /* renamed from: b */
+    public final /* synthetic */ rhe f43962b;
+
+    public /* synthetic */ mhe(rhe rheVar, byte b) {
+        this.f43961a = b;
+        this.f43962b = rheVar;
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f43961a;
+        rhe rheVar = this.f43962b;
+        switch (b) {
+            case 0:
+                new jk8((AbstractC1224e) rheVar, 11, false).show();
+                break;
+            default:
+                rheVar.f66436e.requestFocus();
+                AbstractC0361gm.m8785J3(rheVar.f66436e);
+                break;
         }
-        throw null;
     }
 }

@@ -1,56 +1,49 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.ColorFilter;
-import android.graphics.Rect;
-import android.graphics.drawable.Drawable;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class jz8 extends Drawable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class jz8 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f35513a;
+    public final Class f35688a;
 
     /* renamed from: b */
-    public final /* synthetic */ byte f35514b;
+    public final Class f35689b;
 
-    /* renamed from: c */
-    public final /* synthetic */ kz8 f35515c;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public jz8(kz8 kz8Var, int i, int i2) {
-        this.f35515c = kz8Var;
-        this.f35513a = i;
-        this.f35514b = i2;
+    public jz8(Class cls, Class cls2) {
+        this.f35688a = cls;
+        this.f35689b = cls2;
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void draw(Canvas canvas) {
-        Rect rect = AbstractC1097nl.f46077Q;
-        int centerX = getBounds().centerX();
-        float f = this.f35513a;
-        int m16645M = centerX - (AbstractC1097nl.m16645M(f) / 2);
-        int centerY = getBounds().centerY();
-        float f2 = this.f35514b;
-        rect.set(m16645M, centerY - (AbstractC1097nl.m16645M(f2) / 2), (AbstractC1097nl.m16645M(f) / 2) + getBounds().centerX(), (AbstractC1097nl.m16645M(f2) / 2) + getBounds().centerY());
-        kz8 kz8Var = this.f35515c;
-        kz8Var.f38126c.m17983j0(rect);
-        kz8Var.f38126c.m17979h(canvas, null);
+    /* renamed from: a */
+    public static jz8 m13927a(Class cls) {
+        return new jz8(iz8.class, cls);
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final int getOpacity() {
-        return -2;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj == null || jz8.class != obj.getClass()) {
+            return false;
+        }
+        jz8 jz8Var = (jz8) obj;
+        if (this.f35689b.equals(jz8Var.f35689b)) {
+            return this.f35688a.equals(jz8Var.f35688a);
+        }
+        return false;
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void setAlpha(int i) {
-        this.f35515c.f38126c.setAlpha(i / 255.0f);
+    public final int hashCode() {
+        return this.f35688a.hashCode() + (this.f35689b.hashCode() * 31);
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void setColorFilter(ColorFilter colorFilter) {
-        this.f35515c.f38126c.f49946p1 = colorFilter;
+    public final String toString() {
+        Class cls = this.f35689b;
+        Class cls2 = this.f35688a;
+        if (cls2 == iz8.class) {
+            return cls.getName();
+        }
+        return "@" + cls2.getName() + " " + cls.getName();
     }
 }

@@ -1,41 +1,55 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class n1d {
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-    /* renamed from: a */
-    public final byte f44184a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class n1d extends TLObject {
+    private int flags;
+    public e7d state;
+    public ArrayList<TLRPC.ForumTopic> topics;
+    public ArrayList<pmb> dialogs = new ArrayList<>();
+    public ArrayList<TLRPC.Message> messages = new ArrayList<>();
+    public ArrayList<kjb> chats = new ArrayList<>();
+    public ArrayList<ioc> users = new ArrayList<>();
 
-    /* renamed from: b */
-    public final long f44185b;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public n1d(int i, long j) {
-        this.f44184a = i;
-        this.f44185b = j;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.peerDialogs";
     }
 
-    public final boolean equals(Object obj) {
-        if (obj == this) {
-            return true;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        if (TLObject.hasFlag(readInt32, 1)) {
+            this.topics = Vector.deserialize(inputSerializedData, new vyc((byte) 5), z);
         }
-        if (!(obj instanceof n1d)) {
-            return false;
+        this.dialogs = Vector.deserialize(inputSerializedData, new vyc((byte) 6), z);
+        this.messages = Vector.deserialize(inputSerializedData, new r1e((byte) 4), z);
+        this.chats = Vector.deserialize(inputSerializedData, new wod((byte) 24), z);
+        this.users = Vector.deserialize(inputSerializedData, new wod((byte) 17), z);
+        this.state = e7d.m5807a(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1488325659);
+        int flag = TLObject.setFlag(this.flags, 1, this.topics != null);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            Vector.serialize(outputSerializedData, this.topics);
         }
-        n1d n1dVar = (n1d) obj;
-        return this.f44184a == n1dVar.f44184a && this.f44185b == n1dVar.f44185b;
-    }
-
-    public final int hashCode() {
-        long j = this.f44185b;
-        return ((this.f44184a ^ 1000003) * 1000003) ^ ((int) ((j >>> 32) ^ j));
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("EventRecord{eventType=");
-        sb.append((int) this.f44184a);
-        sb.append(", eventTimestamp=");
-        return ws6.m29758p(sb, this.f44185b, "}");
+        Vector.serialize(outputSerializedData, this.dialogs);
+        Vector.serialize(outputSerializedData, this.messages);
+        Vector.serialize(outputSerializedData, this.chats);
+        Vector.serialize(outputSerializedData, this.users);
+        this.state.serializeToStream(outputSerializedData);
     }
 }

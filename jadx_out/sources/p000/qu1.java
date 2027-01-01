@@ -1,61 +1,32 @@
 package p000;
 
-import android.view.KeyEvent;
-import android.widget.TextView;
-import androidx.appcompat.widget.SearchView;
+import android.content.Context;
 import org.telegram.p006ui.Components.ChatActivityEnterView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class qu1 implements TextView.OnEditorActionListener {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class qu1 extends f47 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f61100a;
+    /* renamed from: H0 */
+    public final /* synthetic */ y8f f63923H0;
 
-    /* renamed from: b */
-    public final /* synthetic */ Object f61101b;
+    /* renamed from: I0 */
+    public final /* synthetic */ ChatActivityEnterView f63924I0;
 
-    public /* synthetic */ qu1(Object obj, byte b) {
-        this.f61100a = b;
-        this.f61101b = obj;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public qu1(ChatActivityEnterView chatActivityEnterView, Context context, s7e s7eVar, y8f y8fVar) {
+        super(context, s7eVar);
+        this.f63924I0 = chatActivityEnterView;
+        this.f63923H0 = y8fVar;
     }
 
-    @Override // android.widget.TextView.OnEditorActionListener
-    public final boolean onEditorAction(TextView textView, int i, KeyEvent keyEvent) {
-        byte b = this.f61100a;
-        Object obj = this.f61101b;
-        switch (b) {
-            case 0:
-                ChatActivityEnterView chatActivityEnterView = (ChatActivityEnterView) obj;
-                if (i == 4) {
-                    chatActivityEnterView.mo18895D1();
-                } else if (keyEvent != null && i == 0 && !keyEvent.isShiftPressed()) {
-                    if (chatActivityEnterView.f51265q3) {
-                        if (keyEvent.isCtrlPressed()) {
-                        }
-                    } else if (!keyEvent.isCtrlPressed()) {
-                    }
-                    if (keyEvent.getAction() == 0 && chatActivityEnterView.f51029O2 == null) {
-                        chatActivityEnterView.mo18895D1();
-                    }
-                }
-                break;
-            case 1:
-                if (i == 6) {
-                    ((mc3) obj).run();
-                    break;
-                }
-                break;
-            case 2:
-                if (i == 6) {
-                    ((Runnable) obj).run();
-                    break;
-                }
-                break;
-            default:
-                ((SearchView) obj).m1348p();
-                break;
+    @Override // p000.f47
+    /* renamed from: m */
+    public final void mo6723m(long j) {
+        this.f63924I0.setEffectId(j);
+        y8f y8fVar = this.f63923H0;
+        if (y8fVar != null) {
+            y8fVar.invalidate();
         }
-        return true;
     }
 }

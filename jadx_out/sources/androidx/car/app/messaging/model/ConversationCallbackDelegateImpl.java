@@ -5,20 +5,20 @@ import androidx.car.app.IOnDoneCallback;
 import androidx.car.app.messaging.model.ConversationCallbackDelegateImpl;
 import androidx.car.app.messaging.model.IConversationCallback;
 import androidx.car.app.utils.AbstractC0060e;
-import p000.d79;
+import p000.j89;
 import p000.lu2;
 import p000.mu2;
-import p000.pp7;
-import p000.xub;
+import p000.qr7;
+import p000.t1e;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 class ConversationCallbackDelegateImpl implements mu2 {
     private final IConversationCallback mConversationCallbackBinder;
 
     /* JADX INFO: Access modifiers changed from: private */
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     static class ConversationCallbackStub extends IConversationCallback.Stub {
         private final lu2 mConversationCallback;
 
@@ -40,10 +40,10 @@ class ConversationCallbackDelegateImpl implements mu2 {
 
         @Override // androidx.car.app.messaging.model.IConversationCallback
         public void onMarkAsRead(IOnDoneCallback iOnDoneCallback) {
-            AbstractC0060e.m1417c(iOnDoneCallback, "onMarkAsRead", new d79() { // from class: androidx.car.app.messaging.model.b
-                @Override // p000.d79
+            AbstractC0060e.m1152c(iOnDoneCallback, "onMarkAsRead", new j89() { // from class: androidx.car.app.messaging.model.b
+                @Override // p000.j89
                 /* renamed from: a */
-                public final Object mo1388a() {
+                public final Object mo1123a() {
                     Object lambda$onMarkAsRead$0;
                     lambda$onMarkAsRead$0 = ConversationCallbackDelegateImpl.ConversationCallbackStub.this.lambda$onMarkAsRead$0();
                     return lambda$onMarkAsRead$0;
@@ -53,10 +53,10 @@ class ConversationCallbackDelegateImpl implements mu2 {
 
         @Override // androidx.car.app.messaging.model.IConversationCallback
         public void onTextReply(IOnDoneCallback iOnDoneCallback, final String str) {
-            AbstractC0060e.m1417c(iOnDoneCallback, "onReply", new d79() { // from class: androidx.car.app.messaging.model.a
-                @Override // p000.d79
+            AbstractC0060e.m1152c(iOnDoneCallback, "onReply", new j89() { // from class: androidx.car.app.messaging.model.a
+                @Override // p000.j89
                 /* renamed from: a */
-                public final Object mo1388a() {
+                public final Object mo1123a() {
                     Object lambda$onTextReply$1;
                     lambda$onTextReply$1 = ConversationCallbackDelegateImpl.ConversationCallbackStub.this.lambda$onTextReply$1(str);
                     return lambda$onTextReply$1;
@@ -69,23 +69,23 @@ class ConversationCallbackDelegateImpl implements mu2 {
         this.mConversationCallbackBinder = new ConversationCallbackStub(lu2Var);
     }
 
-    public void sendMarkAsRead(pp7 pp7Var) {
+    public void sendMarkAsRead(qr7 qr7Var) {
         try {
             IConversationCallback iConversationCallback = this.mConversationCallbackBinder;
             Objects.requireNonNull(iConversationCallback);
-            iConversationCallback.onMarkAsRead(AbstractC0060e.m1415a());
+            iConversationCallback.onMarkAsRead(AbstractC0060e.m1150a());
         } catch (RemoteException e) {
-            xub.m31024m(e);
+            t1e.m27433i(e);
         }
     }
 
-    public void sendTextReply(String str, pp7 pp7Var) {
+    public void sendTextReply(String str, qr7 qr7Var) {
         try {
             IConversationCallback iConversationCallback = this.mConversationCallbackBinder;
             Objects.requireNonNull(iConversationCallback);
-            iConversationCallback.onTextReply(AbstractC0060e.m1415a(), str);
+            iConversationCallback.onTextReply(AbstractC0060e.m1150a(), str);
         } catch (RemoteException e) {
-            xub.m31024m(e);
+            t1e.m27433i(e);
         }
     }
 

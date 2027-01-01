@@ -3,58 +3,58 @@ package p000;
 import java.util.concurrent.CancellationException;
 import java.util.concurrent.ExecutionException;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: c4 */
 /* loaded from: classes.dex */
-public final class RunnableC0117c4 extends oi4 implements Runnable {
+public final class RunnableC0117c4 extends gk4 implements Runnable {
 
     /* renamed from: n */
-    public a46 f7591n;
+    public i66 f7439n;
 
     /* renamed from: r */
-    public Object f7592r;
+    public Object f7440r;
 
     /* renamed from: o */
-    public static RunnableC0117c4 m3602o(a46 a46Var, pn4 pn4Var) {
+    public static RunnableC0117c4 m3145o(i66 i66Var, rp4 rp4Var) {
         RunnableC0117c4 runnableC0117c4 = new RunnableC0117c4();
-        a46Var.getClass();
-        runnableC0117c4.f7591n = a46Var;
-        runnableC0117c4.f7592r = pn4Var;
-        a46Var.mo382a(runnableC0117c4, bk3.f5995a);
+        i66Var.getClass();
+        runnableC0117c4.f7439n = i66Var;
+        runnableC0117c4.f7440r = rp4Var;
+        i66Var.mo3095a(runnableC0117c4, ql3.f63325a);
         return runnableC0117c4;
     }
 
-    @Override // p000.AbstractC1524s2
+    @Override // p000.AbstractC1481r2
     /* renamed from: d */
-    public final void mo3603d() {
-        a46 a46Var = this.f7591n;
+    public final void mo3146d() {
+        i66 i66Var = this.f7439n;
         boolean z = false;
-        if ((a46Var != null) & (this.f65211a instanceof C0341g2)) {
-            Object obj = this.f65211a;
-            if ((obj instanceof C0341g2) && ((C0341g2) obj).f20179a) {
+        if ((i66Var != null) & (this.f64551a instanceof C0304f2)) {
+            Object obj = this.f64551a;
+            if ((obj instanceof C0304f2) && ((C0304f2) obj).f17001a) {
                 z = true;
             }
-            a46Var.cancel(z);
+            i66Var.cancel(z);
         }
-        this.f7591n = null;
-        this.f7592r = null;
+        this.f7439n = null;
+        this.f7440r = null;
     }
 
-    @Override // p000.AbstractC1524s2
+    @Override // p000.AbstractC1481r2
     /* renamed from: j */
-    public final String mo3604j() {
+    public final String mo3147j() {
         String str;
-        a46 a46Var = this.f7591n;
-        Object obj = this.f7592r;
-        String mo3604j = super.mo3604j();
-        if (a46Var != null) {
-            str = "inputFuture=[" + a46Var + "], ";
+        i66 i66Var = this.f7439n;
+        Object obj = this.f7440r;
+        String mo3147j = super.mo3147j();
+        if (i66Var != null) {
+            str = "inputFuture=[" + i66Var + "], ";
         } else {
             str = "";
         }
         if (obj == null) {
-            if (mo3604j != null) {
-                return str.concat(mo3604j);
+            if (mo3147j != null) {
+                return str.concat(mo3147j);
             }
             return null;
         }
@@ -63,39 +63,39 @@ public final class RunnableC0117c4 extends oi4 implements Runnable {
 
     @Override // java.lang.Runnable
     public final void run() {
-        a46 a46Var = this.f7591n;
-        Object obj = this.f7592r;
-        if (((this.f65211a instanceof C0341g2) | (a46Var == null)) || (obj == null)) {
+        i66 i66Var = this.f7439n;
+        Object obj = this.f7440r;
+        if (((this.f64551a instanceof C0304f2) | (i66Var == null)) || (obj == null)) {
             return;
         }
-        this.f7591n = null;
-        if (a46Var.isCancelled()) {
-            m24096n(a46Var);
+        this.f7439n = null;
+        if (i66Var.isCancelled()) {
+            m25264n(i66Var);
             return;
         }
         try {
             try {
-                Object apply = ((pn4) obj).apply(ehe.m6589a(a46Var));
-                this.f7592r = null;
-                m24094l(apply);
+                Object apply = ((rp4) obj).apply(m8h.m16233a(i66Var));
+                this.f7440r = null;
+                m25262l(apply);
             } catch (Throwable th) {
                 try {
                     if (th instanceof InterruptedException) {
                         Thread.currentThread().interrupt();
                     }
-                    m24095m(th);
+                    m25263m(th);
                 } finally {
-                    this.f7592r = null;
+                    this.f7440r = null;
                 }
             }
         } catch (Error e) {
-            m24095m(e);
+            m25263m(e);
         } catch (CancellationException unused) {
             cancel(false);
         } catch (ExecutionException e2) {
-            m24095m(e2.getCause());
+            m25263m(e2.getCause());
         } catch (Exception e3) {
-            m24095m(e3);
+            m25263m(e3);
         }
     }
 }

@@ -1,46 +1,17 @@
-.class public final Llt2;
+.class public interface abstract Llt2;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-
-# instance fields
-.field public final a:Lkt2;
-
-
-# direct methods
-.method public constructor <init>(Lkt2;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Llt2;->a:Lkt2;
-
-    .line 5
-    .line 6
-    return-void
-.end method
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # virtual methods
-.method public final toString()Ljava/lang/String;
-    .locals 0
+.method public abstract a()I
+.end method
 
-    .line 1
-    iget-object p0, p0, Llt2;->a:Lkt2;
+.method public abstract b()Landroid/content/ClipData;
+.end method
 
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+.method public abstract e()Landroid/view/ContentInfo;
+.end method
 
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    return-object p0
+.method public abstract f()I
 .end method

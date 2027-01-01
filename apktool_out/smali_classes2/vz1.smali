@@ -1,161 +1,195 @@
 .class public final synthetic Lvz1;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lb02;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lss2;
+.field public final synthetic b:Lwz1;
+
+.field public final synthetic c:Ljava/lang/String;
+
+.field public final synthetic d:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lss2;B)V
+.method public synthetic constructor <init>(Lwz1;Ljava/lang/String;IB)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lvz1;->a:B
+    iput-byte p4, p0, Lvz1;->a:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Lvz1;->b:Lss2;
+    iput-object p1, p0, Lvz1;->b:Lwz1;
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p2, p0, Lvz1;->c:Ljava/lang/String;
 
     .line 6
     .line 7
+    iput p3, p0, Lvz1;->d:I
+
     .line 8
+    .line 9
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 10
+    .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()Ljava/lang/String;
-    .locals 3
+.method public final run()V
+    .locals 8
 
     .line 1
     iget-byte v0, p0, Lvz1;->a:B
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    packed-switch v0, :pswitch_data_0
 
     .line 4
-    const-string v2, ""
-
     .line 5
     .line 6
-    iget-object p0, p0, Lvz1;->b:Lss2;
+    iget-object v2, p0, Lvz1;->b:Lwz1;
 
     .line 7
     .line 8
-    packed-switch v0, :pswitch_data_0
+    iget-object v3, p0, Lvz1;->c:Ljava/lang/String;
 
     .line 9
     .line 10
+    iget v7, p0, Lvz1;->d:I
+
     .line 11
-    iget-object p0, p0, Lss2;->e:Ljava/util/ArrayList;
-
     .line 12
-    .line 13
-    invoke-virtual {p0}, Ljava/util/ArrayList;->isEmpty()Z
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 13
     .line 14
     .line 15
-    .line 16
-    move-result v0
+    sget v6, Lsue;->w0:I
 
+    .line 16
     .line 17
-    if-nez v0, :cond_0
+    new-instance v4, Ljava/util/ArrayList;
 
     .line 18
     .line 19
-    invoke-static {}, Lv48;->g()Lv48;
+    invoke-static {v6}, Lws2;->r(I)Lws2;
 
     .line 20
     .line 21
     .line 22
-    move-result-object v0
+    move-result-object p0
 
     .line 23
-    invoke-virtual {p0, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    iget-object p0, p0, Lws2;->c0:Ljava/util/HashMap;
 
     .line 24
     .line 25
+    invoke-virtual {p0}, Ljava/util/HashMap;->values()Ljava/util/Collection;
+
     .line 26
+    .line 27
+    .line 28
     move-result-object p0
 
-    .line 27
-    check-cast p0, Ljava/lang/String;
-
-    .line 28
     .line 29
-    invoke-virtual {v0, p0}, Lv48;->f(Ljava/lang/String;)Ljava/lang/String;
+    invoke-direct {v4, p0}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
 
     .line 30
     .line 31
     .line 32
-    move-result-object v2
+    new-instance v5, Ljava/util/ArrayList;
 
     .line 33
-    :cond_0
-    return-object v2
-
     .line 34
-    :pswitch_0
-    iget-object p0, p0, Lss2;->e:Ljava/util/ArrayList;
+    invoke-static {v6}, Lws2;->r(I)Lws2;
 
     .line 35
     .line 36
-    invoke-virtual {p0}, Ljava/util/ArrayList;->isEmpty()Z
-
     .line 37
-    .line 38
-    .line 39
-    move-result v0
+    move-result-object p0
 
+    .line 38
+    iget-object p0, p0, Lws2;->i0:Ljava/util/ArrayList;
+
+    .line 39
     .line 40
-    if-nez v0, :cond_1
+    invoke-direct {v5, p0}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
 
     .line 41
     .line 42
-    invoke-static {}, Lv48;->g()Lv48;
-
     .line 43
+    sget-object p0, Lorg/telegram/messenger/Utilities;->g:Lwl3;
+
     .line 44
     .line 45
-    move-result-object v0
+    new-instance v1, Lxw0;
 
     .line 46
-    invoke-virtual {p0, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
     .line 47
+    invoke-direct/range {v1 .. v7}, Lxw0;-><init>(Lwz1;Ljava/lang/String;Ljava/util/ArrayList;Ljava/util/ArrayList;II)V
+
     .line 48
     .line 49
-    move-result-object p0
-
     .line 50
-    check-cast p0, Ljava/lang/String;
+    invoke-virtual {p0, v1}, Lwl3;->b(Ljava/lang/Runnable;)V
 
     .line 51
     .line 52
-    invoke-virtual {v0, p0}, Lv48;->f(Ljava/lang/String;)Ljava/lang/String;
-
     .line 53
-    .line 54
-    .line 55
-    move-result-object v2
+    return-void
 
+    .line 54
+    :pswitch_0
+    iget-object v0, p0, Lvz1;->b:Lwz1;
+
+    .line 55
     .line 56
-    :cond_1
-    return-object v2
+    iget-object v1, p0, Lvz1;->c:Ljava/lang/String;
 
     .line 57
+    .line 58
+    iget p0, p0, Lvz1;->d:I
+
+    .line 59
+    .line 60
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 61
+    .line 62
+    .line 63
+    new-instance v2, Lvz1;
+
+    .line 64
+    .line 65
+    const/4 v3, 0x1
+
+    .line 66
+    invoke-direct {v2, v0, v1, p0, v3}, Lvz1;-><init>(Lwz1;Ljava/lang/String;IB)V
+
+    .line 67
+    .line 68
+    .line 69
+    invoke-static {v2}, Lgm;->h3(Ljava/lang/Runnable;)V
+
+    .line 70
+    .line 71
+    .line 72
+    return-void
+
+    .line 73
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

@@ -4,9 +4,9 @@ import java.lang.reflect.Array;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Map;
-import p000.uj0;
+import p000.tk0;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class MatrixAtom extends Atom {
     public static final int ALIGN = 2;
@@ -86,7 +86,7 @@ public class MatrixAtom extends Atom {
         while (i < length) {
             i2++;
             if (i2 > 100000 || length > 10000) {
-                uj0.m26745i("Column specification is too complex");
+                tk0.m27940k("Column specification is too complex");
                 return;
             }
             char charAt = stringBuffer.charAt(i);

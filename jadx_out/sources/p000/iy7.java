@@ -1,30 +1,50 @@
 package p000;
 
-import android.text.TextPaint;
-import android.text.style.ClickableSpan;
-import android.view.View;
+import org.telegram.p006ui.PasscodeActivity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class iy7 extends ClickableSpan {
+public final /* synthetic */ class iy7 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ sy7 f31708a;
+    public final /* synthetic */ byte f31616a;
 
-    public iy7(sy7 sy7Var) {
-        this.f31708a = sy7Var;
+    /* renamed from: b */
+    public final /* synthetic */ PasscodeActivity f31617b;
+
+    /* renamed from: c */
+    public final /* synthetic */ boolean f31618c;
+
+    public /* synthetic */ iy7(PasscodeActivity passcodeActivity, boolean z, byte b) {
+        this.f31616a = b;
+        this.f31617b = passcodeActivity;
+        this.f31618c = z;
     }
 
-    @Override // android.text.style.ClickableSpan
-    public final void onClick(View view) {
-        sy7 sy7Var = this.f31708a;
-        kx0.m14490u(sy7Var.getParentActivity(), sy7Var.f68591E.privacy_policy_url);
-    }
-
-    @Override // android.text.style.ClickableSpan, android.text.style.CharacterStyle
-    public final void updateDrawState(TextPaint textPaint) {
-        super.updateDrawState(textPaint);
-        textPaint.setUnderlineText(true);
-        textPaint.setTypeface(AbstractC1097nl.m16785o());
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f31616a;
+        boolean z = this.f31618c;
+        PasscodeActivity passcodeActivity = this.f31617b;
+        switch (b) {
+            case 0:
+                passcodeActivity.getMediaDataController().m5349p();
+                if (z) {
+                    passcodeActivity.presentFragment(new PasscodeActivity(0), true);
+                    l46 l46Var = passcodeActivity.f54653Y;
+                    if (l46Var != null) {
+                        AbstractC0361gm.m8909h3(l46Var);
+                        passcodeActivity.f54653Y = null;
+                    }
+                } else {
+                    passcodeActivity.finishFragment();
+                }
+                xm7.m32091e().m32101k(53, new Object[0]);
+                break;
+            default:
+                passcodeActivity.f54666x.m1013e(true, z);
+                AbstractC0361gm.m8955r(passcodeActivity.f54652X);
+                break;
+        }
     }
 }

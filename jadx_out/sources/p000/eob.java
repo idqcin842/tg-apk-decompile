@@ -1,49 +1,32 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class eob implements Runnable {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f16074a;
-
-    /* renamed from: b */
-    public final /* synthetic */ nob f16075b;
-
-    public /* synthetic */ eob(nob nobVar, byte b) {
-        this.f16074a = b;
-        this.f16075b = nobVar;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public class eob extends dob {
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "encryptedFile";
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f16074a;
-        nob nobVar = this.f16075b;
-        switch (b) {
-            case 0:
-                lob lobVar = nobVar.f46459N;
-                if (lobVar != null) {
-                    long j = lobVar.f39912a;
-                    if (j > 0) {
-                        nobVar.f46449I = j;
-                        break;
-                    }
-                }
-                break;
-            case 1:
-                hob hobVar = nobVar.f46482a;
-                if (hobVar != null) {
-                    hobVar.mo11033Z0();
-                    break;
-                }
-                break;
-            default:
-                hob hobVar2 = nobVar.f46482a;
-                if (hobVar2 != null) {
-                    hobVar2.mo11027N();
-                    break;
-                }
-                break;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.f12803id = inputSerializedData.readInt64(z);
+        this.access_hash = inputSerializedData.readInt64(z);
+        this.size = inputSerializedData.readInt64(z);
+        this.dc_id = inputSerializedData.readInt32(z);
+        this.key_fingerprint = inputSerializedData.readInt32(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1476358952);
+        outputSerializedData.writeInt64(this.f12803id);
+        outputSerializedData.writeInt64(this.access_hash);
+        outputSerializedData.writeInt64(this.size);
+        outputSerializedData.writeInt32(this.dc_id);
+        outputSerializedData.writeInt32(this.key_fingerprint);
     }
 }

@@ -1,74 +1,74 @@
 package p000;
 
-import org.telegram.p006ui.C1299p;
-import org.telegram.tgnet.RequestDelegate;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import android.view.View;
+import android.view.ViewGroup;
+import org.telegram.p006ui.Components.EditTextBoldCursor;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class nz7 implements RequestDelegate {
+public final /* synthetic */ class nz7 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f47384a;
+    public final /* synthetic */ byte f48915a;
 
     /* renamed from: b */
-    public final /* synthetic */ C1299p f47385b;
+    public final /* synthetic */ v08 f48916b;
 
-    public /* synthetic */ nz7(C1299p c1299p, byte b) {
-        this.f47384a = b;
-        this.f47385b = c1299p;
+    public /* synthetic */ nz7(v08 v08Var, byte b) {
+        this.f48915a = b;
+        this.f48916b = v08Var;
     }
 
-    @Override // org.telegram.tgnet.RequestDelegate
-    public final void run(final TLObject tLObject, TLRPC.TL_error tL_error) {
-        byte b = this.f47384a;
-        final byte b2 = 0;
-        final C1299p c1299p = this.f47385b;
+    @Override // java.lang.Runnable
+    public final void run() {
+        ViewGroup viewGroup;
+        byte b = this.f48915a;
+        int i = 0;
+        v08 v08Var = this.f48916b;
         switch (b) {
             case 0:
-                AbstractC1097nl.m16739e3(new Runnable() { // from class: uz7
-                    @Override // java.lang.Runnable
-                    public final void run() {
-                        byte b3 = b2;
-                        TLObject tLObject2 = tLObject;
-                        C1299p c1299p2 = c1299p;
-                        switch (b3) {
-                            case 0:
-                                c1299p2.m20651q0(tLObject2);
-                                break;
-                            default:
-                                c1299p2.m20653s0(tLObject2);
-                                break;
-                        }
-                    }
-                });
-                break;
+                ViewGroup[] viewGroupArr = v08Var.f77215d0;
+                if (viewGroupArr == null || (viewGroup = viewGroupArr[0]) == null || viewGroup.getVisibility() != 0) {
+                    return;
+                }
+                v08Var.f77212c0[0].requestFocus();
+                AbstractC0361gm.m8785J3(v08Var.f77212c0[0]);
+                return;
             case 1:
-                AbstractC1097nl.m16739e3(new tz7(c1299p, tL_error, tLObject, b2));
-                break;
+                v08Var.presentFragment(v08Var.f77235l1, true);
+                v08Var.f77235l1 = null;
+                return;
             case 2:
-                AbstractC1097nl.m16739e3(new cx7(c1299p, tL_error, (byte) 6));
+                EditTextBoldCursor[] editTextBoldCursorArr = v08Var.f77218e0;
+                if (editTextBoldCursorArr != null) {
+                    v08Var.m29610T1(editTextBoldCursorArr[0]);
+                    return;
+                }
+                return;
+            case 3:
+                AbstractC0361gm.m8785J3(v08Var.f77212c0[2]);
+                return;
+            case 4:
                 break;
+            case 5:
+                v08Var.m29595I1();
+                return;
             default:
-                final byte b3 = 1;
-                AbstractC1097nl.m16739e3(new Runnable() { // from class: uz7
-                    @Override // java.lang.Runnable
-                    public final void run() {
-                        byte b32 = b3;
-                        TLObject tLObject2 = tLObject;
-                        C1299p c1299p2 = c1299p;
-                        switch (b32) {
-                            case 0:
-                                c1299p2.m20651q0(tLObject2);
-                                break;
-                            default:
-                                c1299p2.m20653s0(tLObject2);
-                                break;
-                        }
-                    }
-                });
-                break;
+                v08Var.finishFragment();
+                return;
         }
+        while (i < v08Var.f77223g0.getChildCount()) {
+            View childAt = v08Var.f77223g0.getChildAt(i);
+            if (childAt instanceof u08) {
+                v08Var.f77223g0.removeView(childAt);
+                i--;
+            }
+            i++;
+        }
+        v08Var.m29595I1();
+        v08Var.f77256u1.clear();
+        v08Var.f77254t1.clear();
+        v08Var.f77154H.values.clear();
+        v08Var.m29626c2();
     }
 }

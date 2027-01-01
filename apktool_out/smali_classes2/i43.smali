@@ -1,300 +1,276 @@
-.class public final synthetic Li43;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ls39;
-.implements Lpd;
+.class public final Li43;
+.super Lha;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Ln43;
+.field public final c:I
+
+.field public final d:I
+
+.field public final e:I
+
+.field public final f:Ljava/lang/CharSequence;
+
+.field public final g:Ljava/lang/String;
+
+.field public final h:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Ln43;)V
-    .locals 0
+.method public constructor <init>(IIIILjava/lang/CharSequence;Ljava/lang/String;)V
+    .locals 2
 
     .line 1
-    iput-object p1, p0, Li43;->a:Ln43;
+    const/4 v0, 0x2
 
     .line 2
+    const/4 v1, 0x0
+
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, v0, v1}, Lha;-><init>(IZ)V
 
     .line 4
     .line 5
     .line 6
+    iput p1, p0, Li43;->h:I
+
+    .line 7
+    .line 8
+    iput p2, p0, Li43;->c:I
+
+    .line 9
+    .line 10
+    iput p3, p0, Li43;->d:I
+
+    .line 11
+    .line 12
+    iput p4, p0, Li43;->e:I
+
+    .line 13
+    .line 14
+    iput-object p5, p0, Li43;->f:Ljava/lang/CharSequence;
+
+    .line 15
+    .line 16
+    iput-object p6, p0, Li43;->g:Ljava/lang/String;
+
+    .line 17
+    .line 18
     return-void
+.end method
+
+.method public constructor <init>(ILjava/lang/String;)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    .line 19
+    invoke-direct {p0, p1, v0}, Lha;-><init>(IZ)V
+
+    .line 20
+    iput-object p2, p0, Li43;->f:Ljava/lang/CharSequence;
+
+    return-void
+.end method
+
+.method public static b(Ljava/lang/CharSequence;Ljava/lang/String;)Li43;
+    .locals 7
+
+    .line 1
+    new-instance v0, Li43;
+
+    .line 2
+    .line 3
+    const/4 v1, -0x1
+
+    .line 4
+    const/4 v2, 0x0
+
+    .line 5
+    const/4 v3, 0x0
+
+    .line 6
+    move v4, v3
+
+    .line 7
+    move-object v5, p0
+
+    .line 8
+    move-object v6, p1
+
+    .line 9
+    invoke-direct/range {v0 .. v6}, Li43;-><init>(IIIILjava/lang/CharSequence;Ljava/lang/String;)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-object v0
 .end method
 
 
 # virtual methods
-.method public final p(Lsd;I)V
-    .locals 7
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 6
 
     .line 1
-    iget-object p0, p0, Li43;->a:Ln43;
+    instance-of v0, p1, Li43;
 
     .line 2
     .line 3
-    iget-object p1, p0, Ln43;->x3:Lq43;
+    const/4 v1, 0x0
 
     .line 4
-    .line 5
-    iget-object p2, p0, Ln43;->o3:Ljava/util/ArrayList;
+    if-nez v0, :cond_0
 
+    .line 5
     .line 6
+    return v1
+
     .line 7
-    invoke-virtual {p2}, Ljava/util/ArrayList;->clear()V
+    :cond_0
+    check-cast p1, Li43;
 
     .line 8
     .line 9
-    .line 10
-    const/4 v0, 0x0
+    iget-object v0, p1, Li43;->f:Ljava/lang/CharSequence;
 
+    .line 10
     .line 11
-    move v1, v0
+    iget v2, p1, Lha;->a:I
 
     .line 12
-    :goto_0
-    iget-object v2, p0, Ln43;->p3:[Lm43;
-
     .line 13
-    .line 14
-    array-length v3, v2
+    iget v3, p0, Lha;->a:I
 
+    .line 14
     .line 15
-    if-ge v1, v3, :cond_1
+    if-eq v2, v3, :cond_1
 
     .line 16
     .line 17
-    aget-object v2, v2, v1
+    return v1
 
     .line 18
-    .line 19
-    iget-wide v3, v2, Lv21;->c:J
+    :cond_1
+    iget-object v2, p0, Li43;->f:Ljava/lang/CharSequence;
 
+    .line 19
     .line 20
+    const/4 v4, 0x1
+
     .line 21
-    const-wide/16 v5, 0x0
+    if-eq v3, v4, :cond_4
 
     .line 22
     .line 23
-    cmp-long v3, v3, v5
+    const/4 v5, 0x4
 
     .line 24
-    .line 25
-    if-lez v3, :cond_0
+    if-eq v3, v5, :cond_4
 
+    .line 25
     .line 26
+    const/4 v5, 0x3
+
     .line 27
-    iget v2, v2, Lm43;->d:I
+    if-eq v3, v5, :cond_4
 
     .line 28
     .line 29
-    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    const/4 v5, 0x5
 
     .line 30
+    if-eq v3, v5, :cond_4
+
     .line 31
     .line 32
-    move-result-object v2
+    const/4 v5, 0x2
 
     .line 33
-    invoke-virtual {p2, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    if-ne v3, v5, :cond_3
 
     .line 34
     .line 35
+    iget v3, p1, Li43;->h:I
+
     .line 36
-    :cond_0
-    add-int/lit8 v1, v1, 0x1
-
     .line 37
-    .line 38
-    goto :goto_0
+    iget v5, p0, Li43;->h:I
 
+    .line 38
     .line 39
-    :cond_1
-    invoke-static {p1}, Lq43;->p0(Lq43;)I
+    if-ne v3, v5, :cond_2
 
     .line 40
     .line 41
+    invoke-static {v2, v0}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
+
     .line 42
-    move-result p2
-
     .line 43
-    invoke-static {p2}, Lhya;->c(I)Lhya;
-
     .line 44
-    .line 45
-    .line 46
-    move-result-object p2
+    move-result v0
 
+    .line 45
+    if-eqz v0, :cond_2
+
+    .line 46
     .line 47
-    invoke-virtual {p2, v0}, Lhya;->l(I)V
+    iget v0, p1, Li43;->d:I
 
     .line 48
     .line 49
-    .line 50
-    invoke-static {p1}, Lq43;->q0(Lq43;)I
+    iget v2, p0, Li43;->d:I
 
+    .line 50
     .line 51
+    if-ne v0, v2, :cond_2
+
     .line 52
     .line 53
-    move-result p2
+    iget v0, p1, Li43;->e:I
 
     .line 54
-    invoke-static {p2}, Lhya;->c(I)Lhya;
-
     .line 55
+    iget v2, p0, Li43;->e:I
+
     .line 56
     .line 57
-    move-result-object p2
+    if-ne v0, v2, :cond_2
 
     .line 58
-    const/4 v0, 0x1
-
     .line 59
-    invoke-virtual {p2, v0}, Lhya;->l(I)V
+    iget p1, p1, Li43;->c:I
 
     .line 60
     .line 61
-    .line 62
-    invoke-static {p1}, Lq43;->r0(Lq43;)I
+    iget p0, p0, Li43;->c:I
 
+    .line 62
     .line 63
+    if-ne p1, p0, :cond_2
+
     .line 64
     .line 65
-    move-result p1
+    return v4
 
     .line 66
-    invoke-static {p1}, Lhya;->c(I)Lhya;
+    :cond_2
+    return v1
 
     .line 67
+    :cond_3
+    return v4
+
     .line 68
+    :cond_4
+    invoke-static {v2, v0}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
+
     .line 69
-    move-result-object p1
-
     .line 70
-    const/4 p2, 0x2
-
     .line 71
-    invoke-virtual {p1, p2}, Lhya;->l(I)V
+    move-result p0
 
     .line 72
-    .line 73
-    .line 74
-    iput-boolean v0, p0, Ln43;->g3:Z
-
-    .line 75
-    .line 76
-    invoke-virtual {p0}, Ln43;->J1()V
-
-    .line 77
-    .line 78
-    .line 79
-    invoke-virtual {p0, v0}, Ln43;->K1(Z)V
-
-    .line 80
-    .line 81
-    .line 82
-    return-void
-.end method
-
-.method public final run()I
-    .locals 5
-
-    .line 1
-    iget-object p0, p0, Li43;->a:Ln43;
-
-    .line 2
-    .line 3
-    iget-object v0, p0, Ln43;->l3:Ljava/util/ArrayList;
-
-    .line 4
-    .line 5
-    const/4 v1, 0x0
-
-    .line 6
-    :goto_0
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
-    .line 7
-    .line 8
-    .line 9
-    move-result v2
-
-    .line 10
-    const/4 v3, -0x1
-
-    .line 11
-    if-ge v1, v2, :cond_0
-
-    .line 12
-    .line 13
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object v2
-
-    .line 17
-    check-cast v2, Lh43;
-
-    .line 18
-    .line 19
-    iget v2, v2, Lia;->a:I
-
-    .line 20
-    .line 21
-    const/4 v4, 0x5
-
-    .line 22
-    if-eq v2, v4, :cond_1
-
-    .line 23
-    .line 24
-    add-int/lit8 v1, v1, 0x1
-
-    .line 25
-    .line 26
-    goto :goto_0
-
-    .line 27
-    :cond_0
-    move v1, v3
-
-    .line 28
-    :cond_1
-    if-gez v1, :cond_2
-
-    .line 29
-    .line 30
-    return v3
-
-    .line 31
-    :cond_2
-    iget-object p0, p0, Ln43;->i3:Lc16;
-
-    .line 32
-    .line 33
-    const/high16 v0, 0x42700000    # 60.0f
-
-    .line 34
-    .line 35
-    invoke-static {v0}, Lnl;->M(F)I
-
-    .line 36
-    .line 37
-    .line 38
-    move-result v0
-
-    .line 39
-    invoke-virtual {p0, v1, v0}, Lc16;->g1(II)V
-
-    .line 40
-    .line 41
-    .line 42
-    return v1
+    return p0
 .end method

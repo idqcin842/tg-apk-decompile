@@ -1,26 +1,23 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
+import android.view.animation.DecelerateInterpolator;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
 public final class dc8 {
 
-    /* renamed from: a */
-    public final byte f12316a;
+    /* renamed from: e */
+    public static final dc8 f11801e = new dc8();
 
     /* renamed from: b */
-    public final int f12317b;
+    public DecelerateInterpolator f11803b;
+
+    /* renamed from: a */
+    public short f11802a = 200;
 
     /* renamed from: c */
-    public final String f12318c;
+    public boolean f11804c = true;
 
     /* renamed from: d */
-    public final boolean f12319d;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public dc8(int i, int i2, String str, boolean z) {
-        this.f12316a = i;
-        this.f12317b = i2;
-        this.f12318c = str;
-        this.f12319d = z;
-    }
+    public boolean f11805d = true;
 }

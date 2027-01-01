@@ -1,46 +1,46 @@
 package p000;
 
-import java.io.Serializable;
-import java.security.MessageDigest;
-import java.security.NoSuchAlgorithmException;
+import android.text.TextUtils;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.TextView;
+import android.widget.ViewSwitcher;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class t6e extends l1f implements Serializable {
-
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public class t6e extends ViewSwitcher {
     /* renamed from: a */
-    public final MessageDigest f69556a;
-
-    /* renamed from: b */
-    public final int f69557b;
-
-    /* renamed from: c */
-    public final boolean f69558c;
-
-    /* renamed from: d */
-    public final String f69559d;
-
-    public t6e() {
-        boolean z;
-        try {
-            MessageDigest messageDigest = MessageDigest.getInstance("SHA-256");
-            this.f69556a = messageDigest;
-            this.f69557b = messageDigest.getDigestLength();
-            this.f69559d = "Hashing.sha256()";
-            try {
-                messageDigest.clone();
-                z = true;
-            } catch (CloneNotSupportedException unused) {
-                z = false;
+    public final void m27610a(CharSequence charSequence, boolean z, boolean z2) {
+        if (z2 || !TextUtils.equals(charSequence, getCurrentView().getText())) {
+            if (!z) {
+                getCurrentView().setText(charSequence);
+            } else {
+                getNextView().setText(charSequence);
+                showNext();
             }
-            this.f69558c = z;
-        } catch (NoSuchAlgorithmException e) {
-            nw6.m17088f(e);
-            throw null;
         }
     }
 
-    public final String toString() {
-        return this.f69559d;
+    @Override // android.widget.ViewSwitcher, android.widget.ViewAnimator, android.view.ViewGroup
+    public final void addView(View view, int i, ViewGroup.LayoutParams layoutParams) {
+        if (view instanceof TextView) {
+            super.addView(view, i, layoutParams);
+        } else {
+            vr8.m30339c();
+        }
+    }
+
+    @Override // android.widget.ViewAnimator
+    public TextView getCurrentView() {
+        return (TextView) super.getCurrentView();
+    }
+
+    @Override // android.widget.ViewSwitcher
+    public TextView getNextView() {
+        return (TextView) super.getNextView();
+    }
+
+    public void setText(CharSequence charSequence) {
+        m27610a(charSequence, true, false);
     }
 }

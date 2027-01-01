@@ -2,11 +2,11 @@ package com.google.android.recaptcha.internal;
 
 import org.telegram.tgnet.TLObject;
 import p000.fv2;
-import p000.ib9;
+import p000.hc9;
 import p000.ju2;
 import p000.ku2;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 final class zzei extends ku2 {
     /* synthetic */ Object zza;
@@ -19,11 +19,11 @@ final class zzei extends ku2 {
         this.zzb = zzeqVar;
     }
 
-    @Override // p000.cd0
+    @Override // p000.xd0
     public final Object invokeSuspend(Object obj) {
         this.zza = obj;
         this.zzc |= TLObject.FLAG_31;
-        Object mo32729execute0E7RQCE = this.zzb.mo32729execute0E7RQCE(null, 0L, this);
-        return mo32729execute0E7RQCE == fv2.f19799a ? mo32729execute0E7RQCE : new ib9(mo32729execute0E7RQCE);
+        Object mo34429execute0E7RQCE = this.zzb.mo34429execute0E7RQCE(null, 0L, this);
+        return mo34429execute0E7RQCE == fv2.f19384a ? mo34429execute0E7RQCE : new hc9(mo34429execute0E7RQCE);
     }
 }

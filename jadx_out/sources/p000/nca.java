@@ -1,58 +1,76 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Rect;
+import android.view.View;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.ActionBar.ActionBarPopupWindow$ActionBarPopupWindowLayout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class nca extends us8 {
+public final /* synthetic */ class nca implements View.OnClickListener {
 
-    /* renamed from: y */
-    public final /* synthetic */ nfa f45178y;
+    /* renamed from: a */
+    public final /* synthetic */ byte f46623a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public nca(nfa nfaVar, Context context, e2b e2bVar, mca mcaVar, ckb ckbVar) {
-        super(context, e2bVar, mcaVar, ckbVar);
-        this.f45178y = nfaVar;
+    /* renamed from: b */
+    public final /* synthetic */ ufa f46624b;
+
+    public /* synthetic */ nca(ufa ufaVar, byte b) {
+        this.f46623a = b;
+        this.f46624b = ufaVar;
     }
 
-    @Override // p000.us8
-    /* renamed from: c */
-    public final void mo16239c() {
-        rca rcaVar;
-        int measuredWidth = getMeasuredWidth();
-        int visualHeight = (int) getVisualHeight();
-        Rect rect = this.f74221w;
-        rect.set(0, 0, measuredWidth, visualHeight);
-        setClipBounds(rect);
-        invalidate();
-        nfa nfaVar = this.f45178y;
-        iea[] ieaVarArr = nfaVar.f45542n0;
-        if (ieaVarArr != null) {
-            for (iea ieaVar : ieaVarArr) {
-                if (ieaVar != null && (rcaVar = ieaVar.f29845h) != null) {
-                    int paddingTop = rcaVar.getPaddingTop();
-                    rca rcaVar2 = ieaVar.f29845h;
-                    int paddingLeft = rcaVar2.getPaddingLeft();
-                    int m16397V = nfaVar.m16397V(ieaVar.f29828F);
-                    int paddingRight = ieaVar.f29845h.getPaddingRight();
-                    rca rcaVar3 = ieaVar.f29845h;
-                    int m16395U = nfaVar.m16395U(nfaVar.mo2804w0());
-                    rcaVar3.f26824j3 = m16395U;
-                    rcaVar2.setPadding(paddingLeft, m16397V, paddingRight, m16395U);
-                    int paddingTop2 = paddingTop - ieaVar.f29845h.getPaddingTop();
-                    if (paddingTop2 != 0) {
-                        AbstractC1097nl.m16635K(ieaVar.f29845h, new rba(ieaVar, paddingTop2, (byte) 2));
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        byte b = this.f46623a;
+        ufa ufaVar = this.f46624b;
+        switch (b) {
+            case 0:
+                ufaVar.m28975E(true);
+                break;
+            case 1:
+                if (ufaVar.f75503h0.getAlpha() >= 0.1f) {
+                    lda ldaVar = ufaVar.f75442O;
+                    if (ldaVar != null && ldaVar.m9224h()) {
+                        ldaVar.m9226j();
+                    }
+                    nda ndaVar = ufaVar.f75445P;
+                    if (ndaVar != null && ndaVar.f38923f) {
+                        ufaVar.m29071x1(true);
+                        break;
                     }
                 }
-                if (ieaVar != null && ieaVar.f29848s != null) {
-                    nfaVar.m16380N1(ieaVar);
+                break;
+            case 2:
+                AbstractC1224e abstractC1224e = ufaVar.f75511k1;
+                abstractC1224e.getMessagesController().f65492d4.edit().putBoolean("story_keep", true).apply();
+                r8b.m25404D(abstractC1224e.getParentActivity(), abstractC1224e.getCurrentAccount()).m25424R(null);
+                break;
+            case 3:
+                int closestTab = ufaVar.getClosestTab();
+                ht5 m10995K = ht5.m10995K(ufaVar.f75511k1, view);
+                m10995K.f28046Q = false;
+                if (ufaVar.m28996M(closestTab, new si8(m10995K, (byte) 17))) {
+                    if (closestTab == 13 || closestTab == 11) {
+                        m10995K.m11028d0(0.0f, -AbstractC0361gm.m8796M(52.0f));
+                    } else {
+                        m10995K.f28089q0 = true;
+                    }
+                    m10995K.f28092s = (short) 0;
+                    m10995K.m11026c0();
+                    break;
                 }
-            }
-        }
-        jf3 jf3Var = nfaVar.f45475S0;
-        if (jf3Var != null) {
-            jf3Var.setTranslationY(nfaVar.f45470Q1);
+                break;
+            default:
+                nia niaVar = ufaVar.f75502h;
+                ActionBarPopupWindow$ActionBarPopupWindowLayout actionBarPopupWindow$ActionBarPopupWindowLayout = niaVar.f58289b;
+                if (actionBarPopupWindow$ActionBarPopupWindowLayout != null) {
+                    actionBarPopupWindow$ActionBarPopupWindowLayout.m19717d();
+                }
+                if (ufaVar.m28996M(ufaVar.getClosestTab(), new tda(ufaVar))) {
+                    niaVar.m22501U(null, null);
+                    break;
+                }
+                break;
         }
     }
 }

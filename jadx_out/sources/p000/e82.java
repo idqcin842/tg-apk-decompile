@@ -1,48 +1,54 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
+import android.animation.ValueAnimator;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class e82 extends AnimatorListenerAdapter {
+public final class e82 implements ValueAnimator.AnimatorUpdateListener {
 
     /* renamed from: a */
-    public final /* synthetic */ g92 f14795a;
+    public final /* synthetic */ byte f14568a;
 
     /* renamed from: b */
-    public final /* synthetic */ float f14796b;
+    public final /* synthetic */ float f14569b;
 
     /* renamed from: c */
-    public final /* synthetic */ float f14797c;
+    public final /* synthetic */ i82 f14570c;
 
     /* renamed from: d */
-    public final /* synthetic */ float f14798d;
+    public final /* synthetic */ View f14571d;
 
-    /* renamed from: e */
-    public final /* synthetic */ float f14799e;
-
-    /* renamed from: f */
-    public final /* synthetic */ k82 f14800f;
-
-    public e82(k82 k82Var, g92 g92Var, float f, float f2, float f3, float f4) {
-        this.f14800f = k82Var;
-        this.f14795a = g92Var;
-        this.f14796b = f;
-        this.f14797c = f2;
-        this.f14798d = f3;
-        this.f14799e = f4;
+    public /* synthetic */ e82(i82 i82Var, View view, float f, byte b) {
+        this.f14568a = b;
+        this.f14570c = i82Var;
+        this.f14571d = view;
+        this.f14569b = f;
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        g92 g92Var = this.f14795a;
-        g92Var.getTransitionParams().m16184e();
-        g92Var.getPhotoImage().m17981i0(this.f14796b, this.f14797c, this.f14798d, this.f14799e);
-        i72 i72Var = this.f14800f.f36157P;
-        if (i72Var != null) {
-            i72Var.f29278h.setAlpha(1.0f);
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+        byte b = this.f14568a;
+        float f = this.f14569b;
+        View view = this.f14571d;
+        i82 i82Var = this.f14570c;
+        switch (b) {
+            case 0:
+                float floatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                float measuredHeight = i82Var.f29498G.getMeasuredHeight();
+                pr1 pr1Var = i82Var.f29497F;
+                yn0 yn0Var = (yn0) view;
+                float measuredHeight2 = ((((measuredHeight - pr1Var.f60462Y9) - pr1Var.f60638kb) / 2.0f) - (yn0Var.getMeasuredHeight() / 2.0f)) + pr1Var.f60462Y9;
+                yn0Var.setTranslationY(((((float) yn0Var.getTop()) > measuredHeight2 ? measuredHeight2 - yn0Var.getTop() : 0.0f) * floatValue) + ((1.0f - floatValue) * f));
+                break;
+            default:
+                float floatValue2 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                float measuredHeight3 = i82Var.f29498G.getMeasuredHeight();
+                pr1 pr1Var2 = i82Var.f29497F;
+                ave aveVar = (ave) view;
+                float measuredHeight4 = ((((measuredHeight3 - pr1Var2.f60462Y9) - pr1Var2.f60638kb) / 2.0f) - (aveVar.getMeasuredHeight() / 2.0f)) + pr1Var2.f60462Y9;
+                aveVar.setTranslationY(((((float) aveVar.getTop()) > measuredHeight4 ? measuredHeight4 - aveVar.getTop() : 0.0f) * floatValue2) + ((1.0f - floatValue2) * f));
+                break;
         }
-        g92Var.invalidate();
     }
 }

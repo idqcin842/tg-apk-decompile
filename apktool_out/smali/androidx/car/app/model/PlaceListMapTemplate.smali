@@ -1,9 +1,9 @@
 .class public final Landroidx/car/app/model/PlaceListMapTemplate;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lsgb;
+.implements Lf4e;
 
 
 # instance fields
@@ -17,7 +17,7 @@
 
 .field private final mItemList:Landroidx/car/app/model/ItemList;
 
-.field private final mOnContentRefreshDelegate:Lnp7;
+.field private final mOnContentRefreshDelegate:Lor7;
 
 .field private final mShowCurrentLocation:Z
 
@@ -68,14 +68,14 @@
 
     .line 19
     .line 20
-    iput-object v0, p0, Landroidx/car/app/model/PlaceListMapTemplate;->mOnContentRefreshDelegate:Lnp7;
+    iput-object v0, p0, Landroidx/car/app/model/PlaceListMapTemplate;->mOnContentRefreshDelegate:Lor7;
 
     .line 21
     .line 22
     return-void
 .end method
 
-.method public constructor <init>(Lvc8;)V
+.method public constructor <init>(Lme8;)V
     .locals 0
 
     .line 23
@@ -247,7 +247,7 @@
 
     .line 74
     .line 75
-    iget-object p0, p0, Landroidx/car/app/model/PlaceListMapTemplate;->mOnContentRefreshDelegate:Lnp7;
+    iget-object p0, p0, Landroidx/car/app/model/PlaceListMapTemplate;->mOnContentRefreshDelegate:Lor7;
 
     .line 76
     .line 77
@@ -274,7 +274,7 @@
     move-result-object p0
 
     .line 86
-    iget-object p1, p1, Landroidx/car/app/model/PlaceListMapTemplate;->mOnContentRefreshDelegate:Lnp7;
+    iget-object p1, p1, Landroidx/car/app/model/PlaceListMapTemplate;->mOnContentRefreshDelegate:Lor7;
 
     .line 87
     .line 88
@@ -364,11 +364,11 @@
     return-object p0
 .end method
 
-.method public getOnContentRefreshDelegate()Lnp7;
+.method public getOnContentRefreshDelegate()Lor7;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Landroidx/car/app/model/PlaceListMapTemplate;->mOnContentRefreshDelegate:Lnp7;
+    iget-object p0, p0, Landroidx/car/app/model/PlaceListMapTemplate;->mOnContentRefreshDelegate:Lor7;
 
     .line 2
     .line 3
@@ -434,7 +434,7 @@
 
     .line 22
     .line 23
-    iget-object p0, p0, Landroidx/car/app/model/PlaceListMapTemplate;->mOnContentRefreshDelegate:Lnp7;
+    iget-object p0, p0, Landroidx/car/app/model/PlaceListMapTemplate;->mOnContentRefreshDelegate:Lor7;
 
     .line 24
     .line 25

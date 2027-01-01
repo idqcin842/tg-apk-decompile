@@ -1,309 +1,325 @@
 package p000;
 
 import android.content.Context;
+import android.graphics.Paint;
+import android.text.SpannableString;
+import android.text.TextUtils;
 import android.view.View;
 import android.view.ViewGroup;
-import androidx.recyclerview.widget.RecyclerView;
 import java.util.ArrayList;
+import java.util.HashSet;
+import org.telegram.tgnet.ConnectionsManager;
+import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public class hfa extends p39 {
+public final class hfa extends n59 {
+
+    /* renamed from: I */
+    public int f26902I;
+
+    /* renamed from: K */
+    public final /* synthetic */ ufa f26904K;
 
     /* renamed from: c */
-    public final Context f26961c;
+    public final Context f26905c;
 
     /* renamed from: d */
-    public boolean f26962d;
+    public final int f26906d;
+
+    /* renamed from: r */
+    public boolean f26911r;
+
+    /* renamed from: x */
+    public String f26914x;
+
+    /* renamed from: y */
+    public m39 f26915y;
 
     /* renamed from: e */
-    public do2 f26963e;
+    public final ArrayList f26907e = new ArrayList();
 
     /* renamed from: f */
-    public final /* synthetic */ nfa f26964f;
+    public final ArrayList f26908f = new ArrayList();
 
-    public hfa(nfa nfaVar, Context context) {
-        this.f26964f = nfaVar;
-        this.f26961c = context;
-    }
+    /* renamed from: h */
+    public final ArrayList f26909h = new ArrayList();
 
-    @Override // p000.g49
-    /* renamed from: D */
-    public boolean mo407D(j59 j59Var) {
-        return false;
-    }
+    /* renamed from: n */
+    public final ArrayList f26910n = new ArrayList();
 
-    @Override // p000.p39
-    /* renamed from: E */
-    public final boolean mo2201E(h49 h49Var) {
-        nfa nfaVar = this.f26964f;
-        if (!nfaVar.mo5479u0()) {
-            int ceil = (int) Math.ceil(mo854e() / ((this == nfaVar.f45450K || nfaVar.m16350C1(this) != -1) ? nfaVar.f45549p1[0] : nfaVar.f45563t1));
-            if (h49Var.getChildCount() != 0 && h49Var.getChildAt(0).getMeasuredHeight() * ceil > h49Var.getMeasuredHeight()) {
-                return true;
-            }
-        }
-        return false;
-    }
+    /* renamed from: s */
+    public boolean f26912s = false;
 
-    @Override // p000.p39
-    /* renamed from: F */
-    public String mo850F(int i) {
-        ArrayList arrayList = this.f26964f.f45573w1[0].f8274e;
-        if (arrayList.isEmpty()) {
-            return "";
-        }
-        for (int i2 = 0; i2 < arrayList.size(); i2++) {
-            if (i <= ((nea) arrayList.get(i2)).f45372b) {
-                return ((nea) arrayList.get(i2)).f45371a;
-            }
-        }
-        return ((nea) AbstractC1442pw.m22206i(1, arrayList)).f45371a;
-    }
+    /* renamed from: w */
+    public int f26913w = 0;
 
-    @Override // p000.p39
-    /* renamed from: G */
-    public final void mo851G(h49 h49Var, float f, int[] iArr) {
-        int i;
-        int measuredHeight = h49Var.getChildAt(0).getMeasuredHeight();
-        nfa nfaVar = this.f26964f;
-        if (nfaVar.m16353D1(this) != -1 || this == nfaVar.f45453L) {
-            i = nfaVar.f45563t1;
-        } else {
-            int m16350C1 = nfaVar.m16350C1(this);
-            int[] iArr2 = nfaVar.f45549p1;
-            i = m16350C1 != -1 ? iArr2[1] : iArr2[0];
-        }
-        int ceil = (int) (Math.ceil(mo854e() / i) * measuredHeight);
-        int measuredHeight2 = h49Var.getMeasuredHeight() - h49Var.getPaddingTop();
-        if (measuredHeight == 0) {
-            iArr[1] = 0;
-            iArr[0] = 0;
-        } else {
-            float f2 = f * (ceil - measuredHeight2);
-            iArr[0] = ((int) (f2 / measuredHeight)) * i;
-            iArr[1] = ((int) f2) % measuredHeight;
-        }
-    }
-
-    @Override // p000.p39
     /* renamed from: H */
-    public final float mo2202H(h49 h49Var) {
-        int i;
-        nfa nfaVar = this.f26964f;
-        if (this == nfaVar.f45453L || nfaVar.m16353D1(this) != -1) {
-            i = nfaVar.f45563t1;
-        } else {
-            int m16350C1 = nfaVar.m16350C1(this);
-            int[] iArr = nfaVar.f45549p1;
-            i = m16350C1 != -1 ? iArr[1] : iArr[0];
-        }
-        int ceil = (int) Math.ceil(mo854e() / i);
-        if (h49Var.getChildCount() == 0) {
-            return 0.0f;
-        }
-        int measuredHeight = h49Var.getChildAt(0).getMeasuredHeight();
-        if (RecyclerView.m1530S(h49Var.getChildAt(0)) < 0) {
-            return 0.0f;
-        }
-        return (((r3 / i) * measuredHeight) - (r2.getTop() - h49Var.getPaddingTop())) / ((ceil * measuredHeight) - (h49Var.getMeasuredHeight() - h49Var.getPaddingTop()));
-    }
+    public int f26901H = -1;
 
-    @Override // p000.p39
-    /* renamed from: I */
-    public void mo5815I() {
-        this.f26964f.m16438r1(0, true);
-    }
-
-    @Override // p000.p39
     /* renamed from: J */
-    public final void mo852J(h49 h49Var) {
-        if (this.f26962d) {
-            this.f26962d = false;
-            int i = 0;
-            for (int i2 = 0; i2 < h49Var.getChildCount(); i2++) {
-                View childAt = h49Var.getChildAt(i2);
-                if (childAt instanceof rfa) {
-                    i = ((rfa) childAt).getMessageId();
-                }
-                if (i != 0) {
-                    break;
-                }
-            }
-            if (i == 0) {
-                this.f26964f.m16379N(0, h49Var, true);
-            }
-        }
+    public final m0a f26903J = new m0a(this, (byte) 21);
+
+    public hfa(ufa ufaVar, Context context) {
+        this.f26904K = ufaVar;
+        this.f26905c = context;
+        this.f26906d = ufaVar.f75511k1.getCurrentAccount();
+        m26694C(true);
     }
 
-    @Override // p000.p39
-    /* renamed from: K */
-    public final void mo853K() {
-        this.f26962d = true;
-        iea m16389R = this.f26964f.m16389R(0);
-        if (m16389R != null) {
-            nfa.m16340q1(m16389R, null, false);
-        }
+    @Override // p000.n59
+    /* renamed from: D */
+    public final boolean mo88D(o69 o69Var) {
+        return true;
     }
 
-    /* renamed from: L */
-    public int mo10529L(int i) {
-        return this.f26964f.f45573w1[0].f8282m + i;
-    }
-
-    /* JADX WARN: Code restructure failed: missing block: B:14:0x0032, code lost:
-    
-        if (r0[1] != false) goto L14;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:21:0x0051, code lost:
-    
-        if (r5[1] != false) goto L20;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:38:0x0082, code lost:
-    
-        if (r3[1] != false) goto L39;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:40:0x0086, code lost:
-    
-        if (r0.f8281l == false) goto L39;
-     */
-    @Override // p000.m49
-    /* renamed from: b */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public int mo408b() {
-        int size;
-        nfa nfaVar = this.f26964f;
-        boolean m11586B = ib3.m11586B(nfaVar.f45539m1);
-        cfa[] cfaVarArr = nfaVar.f45573w1;
-        if (m11586B) {
-            if (cfaVarArr[0].f8270a.size() != 0 || cfaVarArr[0].f8276g) {
-                if (cfaVarArr[0].f8270a.size() == 0) {
-                    boolean[] zArr = cfaVarArr[0].f8278i;
-                    if (zArr[0]) {
-                    }
-                    return 0;
-                }
-                size = cfaVarArr[0].m4037c().size() + cfaVarArr[0].m4038d();
-                if (size != 0) {
-                    boolean[] zArr2 = cfaVarArr[0].f8278i;
-                    if (zArr2[0]) {
-                    }
-                    return size + 1;
-                }
-                return size;
-            }
-            return 1;
-        }
-        cfa cfaVar = cfaVarArr[0];
-        if (cfaVar.f8284o) {
-            return cfaVar.m4039e();
-        }
-        if (cfaVar.f8270a.size() != 0 || cfaVarArr[0].f8276g) {
-            if (cfaVarArr[0].f8270a.size() == 0) {
-                cfa cfaVar2 = cfaVarArr[0];
-                boolean[] zArr3 = cfaVar2.f8278i;
-                if (zArr3[0]) {
-                }
-            }
-            if (cfaVarArr[0].m4039e() != 0) {
-                return Math.max(cfaVarArr[0].m4039e(), cfaVarArr[0].m4037c().size() + cfaVarArr[0].m4038d());
-            }
-            size = cfaVarArr[0].m4037c().size() + cfaVarArr[0].m4038d();
-            if (size == 0) {
-                return size;
-            }
-            cfa cfaVar3 = cfaVarArr[0];
-            boolean[] zArr4 = cfaVar3.f8278i;
-            if (zArr4[0] && zArr4[1]) {
-                return size;
-            }
-            boolean z = cfaVar3.f8287r;
-            if ((z ? cfaVar3.f8290u : cfaVar3.f8283n) != 0) {
-                return (z ? cfaVar3.f8290u : cfaVar3.f8283n) + size;
-            }
-            return size + 1;
-        }
-        return 1;
-    }
-
-    @Override // p000.m49
-    /* renamed from: d */
-    public int mo409d(int i) {
-        cfa[] cfaVarArr = this.f26964f.f45573w1;
-        if (!this.f26962d && cfaVarArr[0].m4037c().size() == 0) {
-            cfa cfaVar = cfaVarArr[0];
-            if (!cfaVar.f8276g && cfaVar.f8281l) {
-                return 2;
-            }
-        }
-        cfaVarArr[0].getClass();
-        cfaVarArr[0].m4037c().size();
-        cfaVarArr[0].getClass();
-        return 0;
-    }
-
-    @Override // p000.m49
-    /* renamed from: e */
-    public int mo854e() {
-        return this.f26964f.f45573w1[0].m4039e();
-    }
-
-    @Override // p000.m49
-    /* renamed from: t */
-    public void mo410t(j59 j59Var, int i) {
-        nfa nfaVar = this.f26964f;
-        int[] iArr = nfaVar.f45549p1;
-        cfa[] cfaVarArr = nfaVar.f45573w1;
-        if (j59Var.f33193f == 0) {
-            ArrayList m4037c = cfaVarArr[0].m4037c();
-            int m4038d = i - cfaVarArr[0].m4038d();
-            View view = j59Var.f33188a;
-            if (view instanceof rfa) {
-                rfa rfaVar = (rfa) view;
-                int messageId = rfaVar.getMessageId();
-                int i2 = this == nfaVar.f45450K ? iArr[0] : nfaVar.m16350C1(this) != -1 ? iArr[1] : nfaVar.f45563t1;
-                if (m4038d < 0 || m4038d >= m4037c.size()) {
-                    rfaVar.m23499k(i2, null, false);
-                    rfaVar.m23497i(false, false);
+    /* renamed from: E */
+    public final void m10608E(m39 m39Var, String str) {
+        String str2;
+        if (TextUtils.equals(str, this.f26914x)) {
+            m39 m39Var2 = this.f26915y;
+            if (m39Var2 == null) {
+                if (m39Var == null) {
                     return;
                 }
-                w07 w07Var = (w07) m4037c.get(m4038d);
-                boolean z = w07Var.m29052f1() == messageId;
-                if (nfaVar.f45437F1) {
-                    rfaVar.m23497i(nfaVar.f45505c1[(w07.m28783B0(w07Var.f78764k) > nfaVar.f45539m1 ? 1 : (w07.m28783B0(w07Var.f78764k) == nfaVar.f45539m1 ? 0 : -1)) == 0 ? (char) 0 : (char) 1].indexOfKey(w07Var.m29052f1()) >= 0, z);
-                } else {
-                    rfaVar.m23497i(false, z);
+            } else if (m39Var2.equals(m39Var)) {
+                return;
+            }
+        }
+        this.f26914x = str;
+        this.f26915y = m39Var;
+        int i = this.f26901H;
+        int i2 = this.f26906d;
+        if (i >= 0) {
+            ConnectionsManager.getInstance(i2).cancelRequest(this.f26901H, true);
+            this.f26901H = -1;
+        }
+        this.f26910n.clear();
+        this.f26909h.clear();
+        this.f26908f.clear();
+        int i3 = 0;
+        this.f26913w = 0;
+        this.f26912s = false;
+        this.f26911r = true;
+        ArrayList arrayList = this.f26907e;
+        arrayList.clear();
+        if (this.f26915y == null) {
+            es9 m25604J1 = ra7.m25539w1(i2).m25604J1();
+            int i4 = m25604J1.f16208a;
+            ArrayList arrayList2 = m25604J1.f16217j;
+            ArrayList arrayList3 = new ArrayList();
+            if (!TextUtils.isEmpty(str)) {
+                String m8805N3 = AbstractC0361gm.m8805N3(str.toLowerCase());
+                for (int i5 = 0; i5 < arrayList2.size(); i5++) {
+                    ds9 ds9Var = (ds9) arrayList2.get(i5);
+                    long j = ds9Var.f13151a;
+                    String str3 = null;
+                    if (j == 2666000) {
+                        str2 = x96.m31732M0(2131754205, null);
+                    } else if (j == sue.m27337h(i4).m27344e()) {
+                        str2 = x96.m31732M0(2131747937, null);
+                        str3 = x96.m31732M0(2131745463, null);
+                    } else if (ds9Var.f13151a >= 0) {
+                        str2 = eve.m6527r(ra7.m25539w1(i4).m25713b2(Long.valueOf(ds9Var.f13151a)));
+                    } else {
+                        kjb m25636O0 = ra7.m25539w1(i4).m25636O0(Long.valueOf(-ds9Var.f13151a));
+                        str2 = m25636O0 != null ? m25636O0.title : "";
+                    }
+                    if (str2 != null) {
+                        String m8805N32 = AbstractC0361gm.m8805N3(str2.toLowerCase());
+                        if (m8805N32.startsWith(m8805N3) || m8805N32.contains(" ".concat(m8805N3))) {
+                            arrayList3.add(ds9Var);
+                        } else if (str3 != null) {
+                            String m8805N33 = AbstractC0361gm.m8805N3(str3.toLowerCase());
+                            if (m8805N33.startsWith(m8805N3) || m8805N33.contains(" ".concat(m8805N3))) {
+                                arrayList3.add(ds9Var);
+                            }
+                        }
+                    }
                 }
-                rfaVar.m23499k(i2, w07Var, false);
+            }
+            arrayList.addAll(arrayList3);
+        }
+        while (true) {
+            sea[] seaVarArr = this.f26904K.f75480b0;
+            if (i3 >= seaVarArr.length) {
+                break;
+            }
+            sea seaVar = seaVarArr[i3];
+            if (seaVar.f69252y == 11) {
+                seaVar.f69248r.mo7539e(true, true);
+            }
+            i3++;
+        }
+        if (this.f26915y == null) {
+            mo801f();
+        }
+        m0a m0aVar = this.f26903J;
+        AbstractC0361gm.m8955r(m0aVar);
+        AbstractC0361gm.m8914i3(m0aVar, this.f26915y != null ? 60L : 600L);
+    }
+
+    /* renamed from: F */
+    public final void m10609F() {
+        if (TextUtils.isEmpty(this.f26914x) && this.f26915y == null) {
+            this.f26911r = false;
+            return;
+        }
+        ird irdVar = new ird();
+        int i = this.f26906d;
+        irdVar.peer = ra7.m25539w1(i).m25785n1(sue.m27337h(i).m27344e());
+        byte b = 2;
+        irdVar.filter = new t4c((byte) 2);
+        irdVar.f31109q = this.f26914x;
+        m39 m39Var = this.f26915y;
+        if (m39Var != null) {
+            irdVar.flags |= 8;
+            irdVar.saved_reaction.add(m39Var.m16107g());
+        }
+        ArrayList arrayList = this.f26909h;
+        if (arrayList.size() > 0) {
+            irdVar.offset_id = ((h27) AbstractC0409hx.m11227h(1, arrayList)).m9922j1();
+        }
+        irdVar.limit = 10;
+        this.f26912s = false;
+        int i2 = this.f26902I + 1;
+        this.f26902I = i2;
+        lo8 lo8Var = new lo8(this, i2, irdVar, (byte) 15);
+        if (this.f26915y == null) {
+            lo8Var.run();
+            return;
+        }
+        hd7 m10382b0 = hd7.m10382b0(i);
+        m10382b0.f26607a.m31119b(new sc7(m10382b0, this.f26914x, 0L, this.f26915y.m16107g(), 100, this.f26910n.size(), false, new f25(this, lo8Var, b)));
+    }
+
+    /* renamed from: G */
+    public final void m10610G(boolean z) {
+        ArrayList arrayList;
+        CharSequence m31752a0;
+        CharSequence charSequence;
+        sea[] seaVarArr = this.f26904K.f75480b0;
+        ArrayList arrayList2 = this.f26908f;
+        arrayList2.clear();
+        HashSet hashSet = new HashSet();
+        int i = 0;
+        while (true) {
+            ArrayList arrayList3 = this.f26909h;
+            if (i >= arrayList3.size()) {
+                break;
+            }
+            h27 h27Var = (h27) arrayList3.get(i);
+            if (h27Var != null && !hashSet.contains(Integer.valueOf(h27Var.m9922j1()))) {
+                hashSet.add(Integer.valueOf(h27Var.m9922j1()));
+                arrayList2.add(h27Var);
+            }
+            i++;
+        }
+        int i2 = 0;
+        while (true) {
+            arrayList = this.f26910n;
+            if (i2 >= arrayList.size()) {
+                break;
+            }
+            h27 h27Var2 = (h27) arrayList.get(i2);
+            if (h27Var2 != null && !hashSet.contains(Integer.valueOf(h27Var2.m9922j1()))) {
+                hashSet.add(Integer.valueOf(h27Var2.m9922j1()));
+                arrayList2.add(h27Var2);
+            }
+            i2++;
+        }
+        if (!z || !arrayList.isEmpty()) {
+            for (int i3 = 0; i3 < seaVarArr.length; i3++) {
+                if (seaVarArr[i3].f69252y == 11 && arrayList2.isEmpty() && this.f26907e.isEmpty()) {
+                    rma rmaVar = seaVarArr[i3].f69248r.f70796d;
+                    if (this.f26915y == null || !TextUtils.isEmpty(this.f26914x)) {
+                        m31752a0 = x96.m31752a0(null, null, 2131747735, this.f26914x);
+                    } else {
+                        String m31732M0 = x96.m31732M0(2131747733, null);
+                        m39 m39Var = this.f26915y;
+                        Paint.FontMetricsInt fontMetricsInt = seaVarArr[i3].f69248r.f70796d.getPaint().getFontMetricsInt();
+                        if (TextUtils.isEmpty(m39Var.f42359f)) {
+                            SpannableString spannableString = new SpannableString("😀");
+                            spannableString.setSpan(new C0362gn(m39Var.f42360g, fontMetricsInt), 0, spannableString.length(), 17);
+                            charSequence = spannableString;
+                        } else {
+                            charSequence = m39Var.f42359f;
+                        }
+                        m31752a0 = AbstractC0361gm.m8794L2(m31732M0, charSequence, "%s");
+                    }
+                    rmaVar.setText(m31752a0);
+                    seaVarArr[i3].f69248r.f70798f.setVisibility(8);
+                    seaVarArr[i3].f69248r.mo7539e(false, true);
+                }
+            }
+        }
+        mo801f();
+    }
+
+    @Override // p000.s59
+    /* renamed from: b */
+    public final int mo91b() {
+        return this.f26908f.size() + this.f26907e.size();
+    }
+
+    @Override // p000.s59
+    /* renamed from: c */
+    public final long mo800c(int i) {
+        int hash;
+        if (i >= 0) {
+            ArrayList arrayList = this.f26907e;
+            if (i < arrayList.size()) {
+                hash = Objects.hash(1, Long.valueOf(((ds9) arrayList.get(i)).f13151a));
+            } else {
+                i -= arrayList.size();
+                ArrayList arrayList2 = this.f26908f;
+                if (i < arrayList2.size()) {
+                    hash = Objects.hash(2, Long.valueOf(((h27) arrayList2.get(i)).m9874X1()), Integer.valueOf(((h27) arrayList2.get(i)).m9922j1()));
+                }
+            }
+            return hash;
+        }
+        return i;
+    }
+
+    @Override // p000.s59
+    /* renamed from: d */
+    public final int mo92d(int i) {
+        return 23;
+    }
+
+    @Override // p000.s59
+    /* renamed from: t */
+    public final void mo93t(o69 o69Var, int i) {
+        if (i >= 0) {
+            View view = o69Var.f49577a;
+            if (view instanceof mc3) {
+                mc3 mc3Var = (mc3) view;
+                mc3Var.f43396w2 = i + 1 < mo91b();
+                ArrayList arrayList = this.f26907e;
+                if (i < arrayList.size()) {
+                    ds9 ds9Var = (ds9) arrayList.get(i);
+                    mc3Var.m16348b0(ds9Var.f13151a, ds9Var.f13154d, ds9Var.m5445c(), false, false);
+                    return;
+                }
+                int size = i - arrayList.size();
+                ArrayList arrayList2 = this.f26908f;
+                if (size < arrayList2.size()) {
+                    h27 h27Var = (h27) arrayList2.get(size);
+                    mc3Var.m16348b0(h27Var.m9874X1(), h27Var, h27Var.f25345k.date, false, false);
+                }
             }
         }
     }
 
-    @Override // p000.m49
+    @Override // p000.s59
     /* renamed from: x */
-    public j59 mo411x(ViewGroup viewGroup, int i) {
-        nfa nfaVar = this.f26964f;
-        ckb ckbVar = nfaVar.f45446I1;
-        Context context = this.f26961c;
-        if (i != 0 && i != 19) {
-            C1057mi m16329H = nfa.m16329H(0, nfaVar.f45539m1, ckbVar, context);
-            m16329H.setLayoutParams(new v49(-1, -1));
-            return new r39(m16329H);
-        }
-        if (this.f26963e == null) {
-            this.f26963e = new do2(viewGroup.getContext(), ckbVar);
-        }
-        rfa rfaVar = new rfa(context, this.f26963e, nfaVar.f45581y1.getCurrentAccount());
-        if (i == 19) {
-            rfaVar.f63146x0 = true;
-        }
-        rfaVar.setGradientView(nfaVar.f45432E);
-        if (nfaVar.m16350C1(this) != -1) {
-            rfaVar.f63120e0 = true;
-        }
-        rfaVar.setLayoutParams(new v49(-1, -2));
-        return new r39(rfaVar);
+    public final o69 mo94x(ViewGroup viewGroup, int i) {
+        ufa ufaVar = this.f26904K;
+        hi3 hi3Var = new hi3(null, this.f26905c, true, ufaVar.f75511k1.getCurrentAccount(), ufaVar.f75534u1);
+        hi3Var.setDialogCellDelegate(ufaVar);
+        hi3Var.f43383u0 = true;
+        z8e.m33900h(w7e.f81467X5, ufaVar.f75534u1, hi3Var);
+        return new y49(hi3Var);
     }
 }

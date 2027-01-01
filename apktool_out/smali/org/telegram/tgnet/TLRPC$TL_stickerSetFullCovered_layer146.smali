@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_stickerSetFullCovered_layer146;
-.super Lorg/telegram/tgnet/TLRPC$TL_stickerSetFullCovered;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lmgc;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -23,7 +23,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_stickerSetFullCovered;-><init>()V
+    invoke-direct {p0}, Lmgc;-><init>()V
 
     .line 2
     .line 3
@@ -53,60 +53,59 @@
     move-result-object v0
 
     .line 9
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$StickerSetCovered;->set:Lorg/telegram/tgnet/TLRPC$StickerSet;
+    iput-object v0, p0, Lkgc;->set:Lorg/telegram/tgnet/TLRPC$StickerSet;
 
     .line 10
     .line 11
-    new-instance v0, Lrdb;
+    new-instance v0, Lr1e;
 
     .line 12
     .line 13
-    const/16 v1, 0xd
+    const/4 v1, 0x5
 
     .line 14
-    .line 15
-    invoke-direct {v0, v1}, Lrdb;-><init>(B)V
+    invoke-direct {v0, v1}, Lr1e;-><init>(B)V
 
+    .line 15
     .line 16
     .line 17
-    .line 18
     invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
 
+    .line 18
     .line 19
     .line 20
-    .line 21
     move-result-object v0
 
+    .line 21
+    iput-object v0, p0, Lmgc;->packs:Ljava/util/ArrayList;
+
     .line 22
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_stickerSetFullCovered;->packs:Ljava/util/ArrayList;
-
     .line 23
+    new-instance v0, Lwod;
+
     .line 24
-    new-instance v0, Lodb;
-
     .line 25
+    const/16 v1, 0x16
+
     .line 26
-    const/16 v1, 0x9
-
     .line 27
-    .line 28
-    invoke-direct {v0, v1}, Lodb;-><init>(B)V
+    invoke-direct {v0, v1}, Lwod;-><init>(B)V
 
+    .line 28
     .line 29
     .line 30
-    .line 31
     invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
 
+    .line 31
     .line 32
     .line 33
-    .line 34
     move-result-object p1
 
-    .line 35
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$TL_stickerSetFullCovered;->documents:Ljava/util/ArrayList;
+    .line 34
+    iput-object p1, p0, Lmgc;->documents:Ljava/util/ArrayList;
 
+    .line 35
     .line 36
-    .line 37
     return-void
 .end method
 
@@ -124,7 +123,7 @@
     .line 5
     .line 6
     .line 7
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$StickerSetCovered;->set:Lorg/telegram/tgnet/TLRPC$StickerSet;
+    iget-object v0, p0, Lkgc;->set:Lorg/telegram/tgnet/TLRPC$StickerSet;
 
     .line 8
     .line 9
@@ -133,7 +132,7 @@
     .line 10
     .line 11
     .line 12
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_stickerSetFullCovered;->packs:Ljava/util/ArrayList;
+    iget-object v0, p0, Lmgc;->packs:Ljava/util/ArrayList;
 
     .line 13
     .line 14
@@ -142,7 +141,7 @@
     .line 15
     .line 16
     .line 17
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_stickerSetFullCovered;->documents:Ljava/util/ArrayList;
+    iget-object p0, p0, Lmgc;->documents:Ljava/util/ArrayList;
 
     .line 18
     .line 19

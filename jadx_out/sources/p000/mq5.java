@@ -1,45 +1,60 @@
 package p000;
 
-import android.graphics.Path;
-import android.view.View;
+import java.util.Iterator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class mq5 implements v8c {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class mq5 implements Iterator {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f43130a;
+    public final int f44722a;
 
     /* renamed from: b */
-    public final /* synthetic */ float f43131b;
+    public final int f44723b;
 
     /* renamed from: c */
-    public final /* synthetic */ float f43132c;
+    public boolean f44724c;
 
     /* renamed from: d */
-    public final /* synthetic */ View f43133d;
+    public int f44725d;
 
-    public /* synthetic */ mq5(View view, float f, float f2, byte b) {
-        this.f43130a = b;
-        this.f43133d = view;
-        this.f43131b = f;
-        this.f43132c = f2;
+    public mq5(int i, int i2, int i3) {
+        this.f44722a = i3;
+        this.f44723b = i2;
+        boolean z = false;
+        if (i3 <= 0 ? i >= i2 : i <= i2) {
+            z = true;
+        }
+        this.f44724c = z;
+        this.f44725d = z ? i : i2;
     }
 
-    @Override // p000.v8c
-    /* renamed from: a */
-    public final void mo82a(Object obj) {
-        byte b = this.f43130a;
-        float f = this.f43132c;
-        float f2 = this.f43131b;
-        View view = this.f43133d;
-        switch (b) {
-            case 0:
-                ((nq5) view).m16940b(f2, f, (Path) obj);
-                break;
-            default:
-                ((rfa) view).m23502n(f2, f);
-                break;
+    @Override // java.util.Iterator
+    public final boolean hasNext() {
+        return this.f44724c;
+    }
+
+    @Override // java.util.Iterator
+    public final /* bridge */ /* synthetic */ Object next() {
+        return Integer.valueOf(nextInt());
+    }
+
+    public final int nextInt() {
+        int i = this.f44725d;
+        if (i != this.f44723b) {
+            this.f44725d = this.f44722a + i;
+            return i;
         }
+        if (this.f44724c) {
+            this.f44724c = false;
+            return i;
+        }
+        kp5.m14732m();
+        return 0;
+    }
+
+    @Override // java.util.Iterator
+    public final void remove() {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
     }
 }

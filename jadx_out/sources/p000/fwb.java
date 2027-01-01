@@ -1,49 +1,56 @@
 package p000;
 
-import java.util.ArrayList;
-import p003j$.util.Objects;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class fwb implements q8c {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class fwb extends TLObject {
 
     /* renamed from: a */
-    public final /* synthetic */ pwb f19887a;
+    public static final /* synthetic */ int f19487a = 0;
+    public int flags;
+    public String home_mcc_mnc;
+    public int sim_state;
+    public int slot_index;
+    public int subscription_id;
 
-    /* renamed from: b */
-    public final /* synthetic */ String f19888b;
-
-    /* renamed from: c */
-    public final /* synthetic */ long f19889c;
-
-    /* renamed from: d */
-    public final /* synthetic */ Boolean f19890d;
-
-    public /* synthetic */ fwb(pwb pwbVar, String str, long j, Boolean bool) {
-        this.f19887a = pwbVar;
-        this.f19888b = str;
-        this.f19889c = j;
-        this.f19890d = bool;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputSimBindDiagnosticSubscription";
     }
 
-    @Override // p000.q8c
-    /* renamed from: a */
-    public final void mo812a(Object obj, Object obj2, Object obj3) {
-        ArrayList arrayList = (ArrayList) obj;
-        tub tubVar = (tub) obj2;
-        Integer num = (Integer) obj3;
-        pwb pwbVar = this.f19887a;
-        ArrayList arrayList2 = pwbVar.f58210N;
-        pwbVar.f58211O = 0;
-        if (this.f19888b.equals(pwbVar.f58209M)) {
-            if (this.f19889c == pwbVar.f58218V) {
-                if (Objects.equals(this.f19890d, pwbVar.f58219W)) {
-                    arrayList2.addAll(arrayList);
-                    pwbVar.f58213Q = tubVar;
-                    pwbVar.f58214R = tubVar == null || arrayList2.size() >= num.intValue();
-                    pwbVar.m22253n();
-                }
-            }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.subscription_id = inputSerializedData.readInt32(z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.slot_index = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.sim_state = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.home_mcc_mnc = inputSerializedData.readString(z);
+        }
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(619505180);
+        int flag = TLObject.setFlag(this.flags, 4, this.home_mcc_mnc != null);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeInt32(this.subscription_id);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeInt32(this.slot_index);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeInt32(this.sim_state);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            outputSerializedData.writeString(this.home_mcc_mnc);
         }
     }
 }

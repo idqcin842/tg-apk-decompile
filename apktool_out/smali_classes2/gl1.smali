@@ -1,13 +1,13 @@
 .class public final synthetic Lgl1;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Lvr1;
+.field public final synthetic a:Lpr1;
 
 .field public final synthetic b:I
 
@@ -17,17 +17,17 @@
 
 .field public final synthetic e:I
 
-.field public final synthetic f:Lw07;
+.field public final synthetic f:Lh27;
 
-.field public final synthetic h:Lorg/telegram/tgnet/TLRPC$TL_messages_getDiscussionMessage;
+.field public final synthetic h:Lvmd;
 
-.field public final synthetic n:Lorg/telegram/tgnet/TLRPC$Chat;
+.field public final synthetic n:Lkjb;
 
-.field public final synthetic r:Lw07;
+.field public final synthetic r:Lh27;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lvr1;IIJLorg/telegram/tgnet/TLObject;ILw07;Lorg/telegram/tgnet/TLRPC$TL_messages_getDiscussionMessage;Lorg/telegram/tgnet/TLRPC$Chat;Lw07;)V
+.method public synthetic constructor <init>(Lpr1;IIJLorg/telegram/tgnet/TLObject;ILh27;Lvmd;Lkjb;Lh27;)V
     .locals 0
 
     .line 1
@@ -36,7 +36,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lgl1;->a:Lvr1;
+    iput-object p1, p0, Lgl1;->a:Lpr1;
 
     .line 5
     .line 6
@@ -56,19 +56,19 @@
 
     .line 13
     .line 14
-    iput-object p8, p0, Lgl1;->f:Lw07;
+    iput-object p8, p0, Lgl1;->f:Lh27;
 
     .line 15
     .line 16
-    iput-object p9, p0, Lgl1;->h:Lorg/telegram/tgnet/TLRPC$TL_messages_getDiscussionMessage;
+    iput-object p9, p0, Lgl1;->h:Lvmd;
 
     .line 17
     .line 18
-    iput-object p10, p0, Lgl1;->n:Lorg/telegram/tgnet/TLRPC$Chat;
+    iput-object p10, p0, Lgl1;->n:Lkjb;
 
     .line 19
     .line 20
-    iput-object p11, p0, Lgl1;->r:Lw07;
+    iput-object p11, p0, Lgl1;->r:Lh27;
 
     .line 21
     .line 22
@@ -81,11 +81,11 @@
     .locals 11
 
     .line 1
-    iget-object v0, p0, Lgl1;->a:Lvr1;
+    iget-object v0, p0, Lgl1;->a:Lpr1;
 
     .line 2
     .line 3
-    iget v1, v0, Lvr1;->id:I
+    iget v1, v0, Lpr1;->ud:I
 
     .line 4
     .line 5
@@ -104,7 +104,7 @@
     const/4 v1, -0x1
 
     .line 11
-    iput v1, v0, Lvr1;->kd:I
+    iput v1, v0, Lpr1;->wd:I
 
     .line 12
     .line 13
@@ -112,7 +112,7 @@
 
     .line 14
     .line 15
-    instance-of v2, v1, Lorg/telegram/tgnet/TLRPC$TL_messages_discussionMessage;
+    instance-of v2, v1, Lb0d;
 
     .line 16
     .line 17
@@ -123,15 +123,15 @@
 
     .line 19
     .line 20
-    check-cast v1, Lorg/telegram/tgnet/TLRPC$TL_messages_discussionMessage;
+    check-cast v1, Lb0d;
 
     .line 21
     .line 22
-    iput-object v1, v0, Lvr1;->pd:Lorg/telegram/tgnet/TLRPC$TL_messages_discussionMessage;
+    iput-object v1, v0, Lpr1;->Bd:Lb0d;
 
     .line 23
     .line 24
-    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getMessagesController()Ld97;
+    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getMessagesController()Lra7;
 
     .line 25
     .line 26
@@ -139,20 +139,20 @@
     move-result-object v1
 
     .line 28
-    iget-object v2, v0, Lvr1;->pd:Lorg/telegram/tgnet/TLRPC$TL_messages_discussionMessage;
+    iget-object v2, v0, Lpr1;->Bd:Lb0d;
 
     .line 29
     .line 30
-    iget-object v2, v2, Lorg/telegram/tgnet/TLRPC$TL_messages_discussionMessage;->users:Ljava/util/ArrayList;
+    iget-object v2, v2, Lb0d;->users:Ljava/util/ArrayList;
 
     .line 31
     .line 32
-    invoke-virtual {v1, v2, v3}, Ld97;->k4(Ljava/util/ArrayList;Z)V
+    invoke-virtual {v1, v2, v3}, Lra7;->q4(Ljava/util/ArrayList;Z)V
 
     .line 33
     .line 34
     .line 35
-    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getMessagesController()Ld97;
+    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getMessagesController()Lra7;
 
     .line 36
     .line 37
@@ -160,15 +160,15 @@
     move-result-object v1
 
     .line 39
-    iget-object v2, v0, Lvr1;->pd:Lorg/telegram/tgnet/TLRPC$TL_messages_discussionMessage;
+    iget-object v2, v0, Lpr1;->Bd:Lb0d;
 
     .line 40
     .line 41
-    iget-object v2, v2, Lorg/telegram/tgnet/TLRPC$TL_messages_discussionMessage;->chats:Ljava/util/ArrayList;
+    iget-object v2, v2, Lb0d;->chats:Ljava/util/ArrayList;
 
     .line 42
     .line 43
-    invoke-virtual {v1, v2, v3}, Ld97;->d4(Ljava/util/ArrayList;Z)V
+    invoke-virtual {v1, v2, v3}, Lra7;->j4(Ljava/util/ArrayList;Z)V
 
     .line 44
     .line 45
@@ -183,7 +183,7 @@
     .line 49
     .line 50
     .line 51
-    iget-object v2, v0, Lvr1;->pd:Lorg/telegram/tgnet/TLRPC$TL_messages_discussionMessage;
+    iget-object v2, v0, Lpr1;->Bd:Lb0d;
 
     .line 52
     .line 53
@@ -191,7 +191,7 @@
 
     .line 54
     .line 55
-    iget-object v2, v2, Lorg/telegram/tgnet/TLRPC$TL_messages_discussionMessage;->messages:Ljava/util/ArrayList;
+    iget-object v2, v2, Lb0d;->messages:Ljava/util/ArrayList;
 
     .line 56
     .line 57
@@ -203,11 +203,11 @@
 
     .line 60
     :goto_0
-    iget-object v4, v0, Lvr1;->pd:Lorg/telegram/tgnet/TLRPC$TL_messages_discussionMessage;
+    iget-object v4, v0, Lpr1;->Bd:Lb0d;
 
     .line 61
     .line 62
-    iget-object v4, v4, Lorg/telegram/tgnet/TLRPC$TL_messages_discussionMessage;->messages:Ljava/util/ArrayList;
+    iget-object v4, v4, Lb0d;->messages:Ljava/util/ArrayList;
 
     .line 63
     .line 64
@@ -223,11 +223,11 @@
 
     .line 69
     .line 70
-    iget-object v4, v0, Lvr1;->pd:Lorg/telegram/tgnet/TLRPC$TL_messages_discussionMessage;
+    iget-object v4, v0, Lpr1;->Bd:Lb0d;
 
     .line 71
     .line 72
-    iget-object v4, v4, Lorg/telegram/tgnet/TLRPC$TL_messages_discussionMessage;->messages:Ljava/util/ArrayList;
+    iget-object v4, v4, Lb0d;->messages:Ljava/util/ArrayList;
 
     .line 73
     .line 74
@@ -287,25 +287,25 @@
     move v5, v4
 
     .line 100
-    iget-object v4, p0, Lgl1;->f:Lw07;
+    iget-object v4, p0, Lgl1;->f:Lh27;
 
     .line 101
     .line 102
     move v6, v5
 
     .line 103
-    iget-object v5, p0, Lgl1;->h:Lorg/telegram/tgnet/TLRPC$TL_messages_getDiscussionMessage;
+    iget-object v5, p0, Lgl1;->h:Lvmd;
 
     .line 104
     .line 105
     move v8, v6
 
     .line 106
-    iget-object v6, p0, Lgl1;->n:Lorg/telegram/tgnet/TLRPC$Chat;
+    iget-object v6, p0, Lgl1;->n:Lkjb;
 
     .line 107
     .line 108
-    iget-object p0, p0, Lgl1;->r:Lw07;
+    iget-object p0, p0, Lgl1;->r:Lh27;
 
     .line 109
     .line 110
@@ -325,16 +325,16 @@
 
     .line 117
     .line 118
-    new-instance v9, Lorg/telegram/tgnet/TLRPC$TL_messages_getReplies;
+    new-instance v9, Lnod;
 
     .line 119
     .line 120
-    invoke-direct {v9}, Lorg/telegram/tgnet/TLRPC$TL_messages_getReplies;-><init>()V
+    invoke-direct {v9}, Lorg/telegram/tgnet/TLMethod;-><init>()V
 
     .line 121
     .line 122
     .line 123
-    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getMessagesController()Ld97;
+    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getMessagesController()Lra7;
 
     .line 124
     .line 125
@@ -342,11 +342,11 @@
     move-result-object v2
 
     .line 127
-    iget-object v10, v1, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object v10, v1, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lu6c;
 
     .line 128
     .line 129
-    invoke-virtual {v2, v10}, Ld97;->m1(Lorg/telegram/tgnet/TLRPC$Peer;)Lorg/telegram/tgnet/TLRPC$InputPeer;
+    invoke-virtual {v2, v10}, Lra7;->p1(Lu6c;)Lgub;
 
     .line 130
     .line 131
@@ -354,7 +354,7 @@
     move-result-object v2
 
     .line 133
-    iput-object v2, v9, Lorg/telegram/tgnet/TLRPC$TL_messages_getReplies;->peer:Lorg/telegram/tgnet/TLRPC$InputPeer;
+    iput-object v2, v9, Lnod;->peer:Lgub;
 
     .line 134
     .line 135
@@ -362,11 +362,11 @@
 
     .line 136
     .line 137
-    iput v1, v9, Lorg/telegram/tgnet/TLRPC$TL_messages_getReplies;->msg_id:I
+    iput v1, v9, Lnod;->msg_id:I
 
     .line 138
     .line 139
-    iput v8, v9, Lorg/telegram/tgnet/TLRPC$TL_messages_getReplies;->offset_date:I
+    iput v8, v9, Lnod;->offset_date:I
 
     .line 140
     .line 141
@@ -374,7 +374,7 @@
 
     .line 142
     .line 143
-    iput v1, v9, Lorg/telegram/tgnet/TLRPC$TL_messages_getReplies;->limit:I
+    iput v1, v9, Lnod;->limit:I
 
     .line 144
     .line 145
@@ -385,7 +385,7 @@
 
     .line 147
     .line 148
-    iput v7, v9, Lorg/telegram/tgnet/TLRPC$TL_messages_getReplies;->offset_id:I
+    iput v7, v9, Lnod;->offset_id:I
 
     .line 149
     .line 150
@@ -393,7 +393,7 @@
 
     .line 151
     .line 152
-    iput v2, v9, Lorg/telegram/tgnet/TLRPC$TL_messages_getReplies;->add_offset:I
+    iput v2, v9, Lnod;->add_offset:I
 
     .line 153
     .line 154
@@ -416,7 +416,7 @@
 
     .line 160
     :goto_1
-    iput v2, v9, Lorg/telegram/tgnet/TLRPC$TL_messages_getReplies;->offset_id:I
+    iput v2, v9, Lnod;->offset_id:I
 
     .line 161
     .line 162
@@ -424,19 +424,19 @@
 
     .line 163
     .line 164
-    iput v2, v9, Lorg/telegram/tgnet/TLRPC$TL_messages_getReplies;->add_offset:I
+    iput v2, v9, Lnod;->add_offset:I
 
     .line 165
     .line 166
     :goto_2
-    iget v2, v0, Lvr1;->jd:I
+    iget v2, v0, Lpr1;->vd:I
 
     .line 167
     .line 168
     add-int/2addr v2, v1
 
     .line 169
-    iput v2, v0, Lvr1;->jd:I
+    iput v2, v0, Lpr1;->vd:I
 
     .line 170
     .line 171
@@ -451,19 +451,19 @@
     move-object v1, v0
 
     .line 176
-    new-instance v0, Lhl1;
+    new-instance v0, Lrl1;
 
     .line 177
     .line 178
     move-object v8, p0
 
     .line 179
-    invoke-direct/range {v0 .. v8}, Lhl1;-><init>(Lvr1;IILw07;Lorg/telegram/tgnet/TLRPC$TL_messages_getDiscussionMessage;Lorg/telegram/tgnet/TLRPC$Chat;ILw07;)V
+    invoke-direct/range {v0 .. v8}, Lrl1;-><init>(Lpr1;IILh27;Lvmd;Lkjb;ILh27;)V
 
     .line 180
     .line 181
     .line 182
-    invoke-virtual {v10, v9, v0}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/RequestDelegate;)I
+    invoke-virtual {v10, v9, v0}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLMethod;Lorg/telegram/tgnet/RequestDelegate;)I
 
     .line 183
     .line 184
@@ -471,7 +471,7 @@
     move-result p0
 
     .line 186
-    iput p0, v1, Lvr1;->ld:I
+    iput p0, v1, Lpr1;->xd:I
 
     .line 187
     .line 188
@@ -482,15 +482,15 @@
     move-object v8, p0
 
     .line 190
-    iget-object v1, v0, Lvr1;->pd:Lorg/telegram/tgnet/TLRPC$TL_messages_discussionMessage;
+    iget-object v1, v0, Lpr1;->Bd:Lb0d;
 
     .line 191
     .line 192
-    iget-object v2, v0, Lvr1;->qd:Lorg/telegram/tgnet/TLRPC$messages_Messages;
+    iget-object v2, v0, Lpr1;->Cd:Lh1d;
 
     .line 193
     .line 194
-    invoke-virtual/range {v0 .. v8}, Lvr1;->Pa(Lorg/telegram/tgnet/TLRPC$TL_messages_discussionMessage;Lorg/telegram/tgnet/TLRPC$messages_Messages;ILw07;Lorg/telegram/tgnet/TLRPC$TL_messages_getDiscussionMessage;Lorg/telegram/tgnet/TLRPC$Chat;ILw07;)V
+    invoke-virtual/range {v0 .. v8}, Lpr1;->ab(Lb0d;Lh1d;ILh27;Lvmd;Lkjb;ILh27;)V
 
     .line 195
     .line 196

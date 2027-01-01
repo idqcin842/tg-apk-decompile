@@ -1,29 +1,39 @@
 package p000;
 
-import android.os.Bundle;
-import android.util.Log;
+import android.util.SparseArray;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class g69 {
 
     /* renamed from: a */
-    public final /* synthetic */ h69 f20654a;
+    public final SparseArray f20449a = new SparseArray();
 
-    public g69(h69 h69Var) {
-        this.f20654a = h69Var;
-    }
+    /* renamed from: b */
+    public int f20450b = 0;
 
     /* renamed from: a */
-    public static void m8373a(String str, Bundle bundle) {
-        Log.d("MediaRouteProviderProxy", "Error: " + str + ", data: " + bundle);
+    public final void m7764a() {
+        int i = 0;
+        while (true) {
+            SparseArray sparseArray = this.f20449a;
+            if (i >= sparseArray.size()) {
+                return;
+            }
+            ((f69) sparseArray.valueAt(i)).f17428a.clear();
+            i++;
+        }
     }
 
     /* renamed from: b */
-    public final void m8374b(Bundle bundle) {
-        String string = bundle.getString("groupableTitle");
-        h69 h69Var = this.f20654a;
-        h69Var.f26158g = string;
-        h69Var.f26159h = bundle.getString("transferableTitle");
+    public final f69 m7765b(int i) {
+        SparseArray sparseArray = this.f20449a;
+        f69 f69Var = (f69) sparseArray.get(i);
+        if (f69Var != null) {
+            return f69Var;
+        }
+        f69 f69Var2 = new f69();
+        sparseArray.put(i, f69Var2);
+        return f69Var2;
     }
 }

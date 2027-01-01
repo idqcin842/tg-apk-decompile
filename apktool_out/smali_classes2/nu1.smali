@@ -1,173 +1,239 @@
 .class public final Lnu1;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lv39;
+.implements Landroid/widget/TextView$OnEditorActionListener;
 
 
 # instance fields
-.field public final synthetic a:Lorg/telegram/ui/Components/ChatActivityEnterView;
+.field public final synthetic a:B
+
+.field public final synthetic b:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Lorg/telegram/ui/Components/ChatActivityEnterView;)V
+.method public synthetic constructor <init>(Ljava/lang/Object;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p2, p0, Lnu1;->a:B
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lnu1;->a:Lorg/telegram/ui/Components/ChatActivityEnterView;
+    iput-object p1, p0, Lnu1;->b:Ljava/lang/Object;
 
+    .line 4
     .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 6
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final h(ILandroid/view/View;)V
-    .locals 5
+.method public final onEditorAction(Landroid/widget/TextView;ILandroid/view/KeyEvent;)Z
+    .locals 3
 
     .line 1
-    instance-of p1, p2, Lam0;
+    iget-byte p1, p0, Lnu1;->a:B
 
     .line 2
     .line 3
-    if-eqz p1, :cond_2
+    const/4 v0, 0x6
 
     .line 4
+    const/4 v1, 0x0
+
     .line 5
-    move-object p1, p2
+    const/4 v2, 0x1
 
     .line 6
-    check-cast p1, Lam0;
+    iget-object p0, p0, Lnu1;->b:Ljava/lang/Object;
 
     .line 7
     .line 8
-    invoke-virtual {p1}, Lam0;->getCommand()Ljava/lang/String;
+    packed-switch p1, :pswitch_data_0
 
     .line 9
     .line 10
     .line 11
-    move-result-object p1
+    check-cast p0, Landroidx/appcompat/widget/SearchView;
 
     .line 12
-    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
     .line 13
+    invoke-virtual {p0}, Landroidx/appcompat/widget/SearchView;->p()V
+
     .line 14
     .line 15
-    move-result v0
-
     .line 16
-    if-nez v0, :cond_2
+    return v2
 
     .line 17
+    :pswitch_0
+    if-ne p2, v0, :cond_0
+
     .line 18
-    iget-object v0, p0, Lnu1;->a:Lorg/telegram/ui/Components/ChatActivityEnterView;
-
     .line 19
-    .line 20
-    invoke-virtual {v0}, Lorg/telegram/ui/Components/ChatActivityEnterView;->c()Z
+    check-cast p0, Ljava/lang/Runnable;
 
+    .line 20
     .line 21
+    invoke-interface {p0}, Ljava/lang/Runnable;->run()V
+
     .line 22
     .line 23
-    move-result v1
-
     .line 24
-    if-eqz v1, :cond_0
+    move v1, v2
 
     .line 25
+    :cond_0
+    return v1
+
     .line 26
-    iget-object p2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->D3:Landroid/app/Activity;
+    :pswitch_1
+    if-ne p2, v0, :cond_1
 
     .line 27
     .line 28
-    iget-wide v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->F3:J
+    check-cast p0, Lm93;
 
     .line 29
     .line 30
-    new-instance v3, Lw01;
+    invoke-virtual {p0}, Lm93;->run()V
 
     .line 31
     .line 32
-    const/16 v4, 0x14
-
     .line 33
+    move v1, v2
+
     .line 34
-    invoke-direct {v3, p0, p1, v4}, Lw01;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    :cond_1
+    return v1
 
     .line 35
+    :pswitch_2
+    check-cast p0, Lorg/telegram/ui/Components/ChatActivityEnterView;
+
     .line 36
     .line 37
-    iget-object p0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->K4:Lckb;
+    const/4 p1, 0x4
 
     .line 38
-    .line 39
-    invoke-static {p2, v1, v2, v3, p0}, Ltj;->I(Landroid/content/Context;JLrj;Lckb;)Lre6;
+    if-ne p2, p1, :cond_2
 
+    .line 39
     .line 40
+    invoke-virtual {p0}, Lorg/telegram/ui/Components/ChatActivityEnterView;->K1()Z
+
     .line 41
     .line 42
-    return-void
-
     .line 43
-    :cond_0
-    iget-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->E3:Lvr1;
+    :goto_0
+    move v1, v2
 
     .line 44
+    goto :goto_2
+
     .line 45
-    if-eqz v1, :cond_1
+    :cond_2
+    if-eqz p3, :cond_4
 
     .line 46
     .line 47
-    invoke-virtual {v1, p2}, Lvr1;->q5(Landroid/view/View;)Z
+    if-nez p2, :cond_4
 
     .line 48
     .line 49
+    invoke-virtual {p3}, Landroid/view/KeyEvent;->isShiftPressed()Z
+
     .line 50
-    move-result p2
-
     .line 51
-    if-nez p2, :cond_2
-
     .line 52
+    move-result p1
+
     .line 53
-    :cond_1
-    iget p2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->R:I
+    if-nez p1, :cond_4
 
     .line 54
     .line 55
-    iget-wide v0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->F3:J
+    iget-boolean p1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->t3:Z
 
     .line 56
     .line 57
-    new-instance v2, Ly0;
+    if-eqz p1, :cond_3
 
     .line 58
     .line 59
-    const/16 v3, 0x1d
+    invoke-virtual {p3}, Landroid/view/KeyEvent;->isCtrlPressed()Z
 
     .line 60
     .line 61
-    invoke-direct {v2, p0, p1, v3}, Ly0;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
-
     .line 62
-    .line 63
-    .line 64
-    const/4 p0, 0x1
+    move-result p1
 
+    .line 63
+    if-nez p1, :cond_4
+
+    .line 64
     .line 65
-    invoke-static {p2, v0, v1, p0, v2}, Ltj;->X(IJILv8c;)V
+    goto :goto_1
 
     .line 66
+    :cond_3
+    invoke-virtual {p3}, Landroid/view/KeyEvent;->isCtrlPressed()Z
+
     .line 67
     .line 68
-    :cond_2
-    return-void
+    .line 69
+    move-result p1
+
+    .line 70
+    if-eqz p1, :cond_4
+
+    .line 71
+    .line 72
+    :goto_1
+    invoke-virtual {p3}, Landroid/view/KeyEvent;->getAction()I
+
+    .line 73
+    .line 74
+    .line 75
+    move-result p1
+
+    .line 76
+    if-nez p1, :cond_4
+
+    .line 77
+    .line 78
+    iget-object p1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->R2:Lh27;
+
+    .line 79
+    .line 80
+    if-nez p1, :cond_4
+
+    .line 81
+    .line 82
+    invoke-virtual {p0}, Lorg/telegram/ui/Components/ChatActivityEnterView;->K1()Z
+
+    .line 83
+    .line 84
+    .line 85
+    goto :goto_0
+
+    .line 86
+    :cond_4
+    :goto_2
+    return v1
+
+    .line 87
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

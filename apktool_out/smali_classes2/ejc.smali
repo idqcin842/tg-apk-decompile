@@ -1,56 +1,96 @@
 .class public final Lejc;
-.super Landroid/view/View;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lrhc;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public a:Leka;
+.field public messages:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Ljava/lang/Integer;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-.field public b:Z
+.field public shortcut_id:I
 
 
 # virtual methods
-.method public final onDraw(Landroid/graphics/Canvas;)V
-    .locals 1
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    iget-boolean v0, p0, Lejc;->b:Z
+    const-string p0, "updateDeleteQuickReplyMessages"
 
     .line 2
     .line 3
-    if-nez v0, :cond_0
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 1
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 2
+    .line 3
     .line 4
+    move-result v0
+
     .line 5
-    iget-object v0, p0, Lejc;->a:Leka;
+    iput v0, p0, Lejc;->shortcut_id:I
 
     .line 6
     .line 7
-    if-eqz v0, :cond_0
+    invoke-static {p1, p2}, Lorg/telegram/tgnet/Vector;->deserializeInt(Lorg/telegram/tgnet/InputSerializedData;Z)Ljava/util/ArrayList;
 
     .line 8
     .line 9
-    invoke-virtual {v0, p1, p0}, Leka;->b(Landroid/graphics/Canvas;Landroid/view/View;)V
+    .line 10
+    move-result-object p1
+
+    .line 11
+    iput-object p1, p0, Lejc;->messages:Ljava/util/ArrayList;
+
+    .line 12
+    .line 13
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, 0x566fe7cd
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget v0, p0, Lejc;->shortcut_id:I
+
+    .line 8
+    .line 9
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
     .line 10
     .line 11
     .line 12
-    :cond_0
-    return-void
-.end method
+    iget-object p0, p0, Lejc;->messages:Ljava/util/ArrayList;
 
-.method public setState(Z)V
-    .locals 0
+    .line 13
+    .line 14
+    invoke-static {p1, p0}, Lorg/telegram/tgnet/Vector;->serializeInt(Lorg/telegram/tgnet/OutputSerializedData;Ljava/util/ArrayList;)V
 
-    .line 1
-    iput-boolean p1, p0, Lejc;->b:Z
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
-    .line 4
-    .line 5
-    .line 6
+    .line 15
+    .line 16
+    .line 17
     return-void
 .end method

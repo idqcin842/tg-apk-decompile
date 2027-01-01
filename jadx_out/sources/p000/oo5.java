@@ -1,87 +1,60 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Path;
-import android.graphics.RectF;
-import android.view.MotionEvent;
-import android.view.View;
-import android.widget.FrameLayout;
-import org.telegram.tgnet.TLObject;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class oo5 extends ef2 {
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class oo5 extends FrameLayout {
+    /* renamed from: s */
+    public final b11 f51386s;
 
+    /* renamed from: w */
+    public ye2 f51387w;
+
+    /* renamed from: x */
+    public long f51388x;
+
+    /* renamed from: y */
+    public volatile boolean f51389y;
+
+    public oo5(z23 z23Var, f33 f33Var, nl4 nl4Var, int i, Object obj, b11 b11Var) {
+        super(z23Var, f33Var, 2, nl4Var, i, obj, -9223372036854775807L, -9223372036854775807L, null);
+        this.f51386s = b11Var;
+    }
+
+    @Override // p000.y86
     /* renamed from: a */
-    public final ni0 f49623a;
+    public final void mo4106a() {
+        if (this.f51388x == 0) {
+            this.f51386s.m1851b(this.f51387w, -9223372036854775807L, -9223372036854775807L);
+        }
+        try {
+            f33 m6686b = this.f15335b.m6686b(this.f51388x);
+            uya uyaVar = this.f15342r;
+            i73 i73Var = new i73(uyaVar, m6686b.f17108e, uyaVar.open(m6686b));
+            while (!this.f51389y) {
+                try {
+                    int mo2103b = this.f51386s.f3891a.mo2103b(i73Var, b11.f3890s);
+                    boolean z = false;
+                    fhh.m7057q(mo2103b != 1);
+                    if (mo2103b == 0) {
+                        z = true;
+                    }
+                    if (!z) {
+                        break;
+                    }
+                } finally {
+                    this.f51388x = i73Var.f29435d - this.f15335b.f17108e;
+                    this.f51386s.m1850a();
+                }
+            }
+        } finally {
+            y2h.m32601a(this.f15342r);
+        }
+    }
 
-    /* renamed from: b */
-    private final Path f49624b;
-
+    @Override // p000.y86
     /* renamed from: c */
-    public final RectF f49625c;
-
-    /* renamed from: d */
-    public float f49626d;
-
-    /* renamed from: e */
-    public final /* synthetic */ qo5 f49627e;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public oo5(qo5 qo5Var, Context context) {
-        super(context);
-        this.f49627e = qo5Var;
-        this.f49624b = new Path();
-        this.f49625c = new RectF();
-        this.f49626d = -1.0f;
-        ni0 mo21854c = qo5Var.getBaseSimpleGlass().f59514c.mo21854c(this, null, false);
-        mo21854c.m16502q(pod.m21974l(qo5Var.getResourceProvider()));
-        mo21854c.m16503r(AbstractC1097nl.m16645M(6.0f));
-        this.f49623a = mo21854c;
-        setWillNotDraw(false);
-        addView(qo5Var.f60323e, ame.m1236c(-1.0f, -1));
-    }
-
-    @Override // android.view.ViewGroup, android.view.View
-    public final void dispatchDraw(Canvas canvas) {
-        float f = this.f49627e.f60319a.f69204f;
-        if (f < 1.0f) {
-            return;
-        }
-        float min = Math.min(1.0f, f / AbstractC1097nl.m16645M(44.0f));
-        float m16645M = (1.0f - min) * AbstractC1097nl.m16645M(24.0f);
-        RectF rectF = this.f49625c;
-        rectF.set(m16645M, 0.0f, getWidth() - m16645M, f);
-        float min2 = Math.min(f / 2.0f, AbstractC1097nl.m16645M(22.0f));
-        float abs = Math.abs(min2 - this.f49626d);
-        ni0 ni0Var = this.f49623a;
-        if (abs > 0.5f) {
-            this.f49626d = min2;
-            ni0Var.m16504s(min2);
-        }
-        int m16645M2 = AbstractC1097nl.m16645M(6.0f);
-        ni0Var.setBounds(((int) rectF.left) - m16645M2, ((int) rectF.top) - m16645M2, ((int) rectF.right) + m16645M2, ((int) rectF.bottom) + m16645M2);
-        ni0Var.setAlpha((int) (min * 255.0f));
-        ni0Var.draw(canvas);
-        canvas.save();
-        this.f49624b.rewind();
-        this.f49624b.addRoundRect(rectF, min2, min2, Path.Direction.CW);
-        canvas.clipPath(this.f49624b);
-        super.dispatchDraw(canvas);
-        canvas.restore();
-    }
-
-    @Override // android.view.ViewGroup, android.view.View
-    public final boolean dispatchTouchEvent(MotionEvent motionEvent) {
-        if (motionEvent.getAction() != 0 || motionEvent.getY() <= this.f49627e.f60319a.f69204f) {
-            return super.dispatchTouchEvent(motionEvent);
-        }
-        return false;
-    }
-
-    @Override // android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(this.f49627e.f60330x, TLObject.FLAG_30));
+    public final void mo4108c() {
+        this.f51389y = true;
     }
 }

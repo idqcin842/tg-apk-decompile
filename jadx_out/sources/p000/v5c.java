@@ -1,26 +1,36 @@
 package p000;
 
-import java.nio.ByteBuffer;
-import java.util.logging.Logger;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class v5c extends fd0 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class v5c extends TLObject {
+    public int expires_date;
+    public String provider;
+    public String session_id;
+    public String url;
 
-    /* renamed from: d */
-    public ByteBuffer f75289d;
-
-    static {
-        Logger.getLogger(v5c.class.getName());
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "onrampSession";
     }
 
-    @Override // p000.fd0
-    /* renamed from: b */
-    public final void mo6158b(ByteBuffer byteBuffer) {
-        this.f75289d = (ByteBuffer) byteBuffer.slice().limit(this.f18137b);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.provider = inputSerializedData.readString(z);
+        this.session_id = inputSerializedData.readString(z);
+        this.url = inputSerializedData.readString(z);
+        this.expires_date = inputSerializedData.readInt32(z);
     }
 
-    public final String toString() {
-        return "UnknownDescriptor{tag=" + this.f18136a + ", sizeOfInstance=" + this.f18137b + ", data=" + this.f75289d + '}';
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-773575132);
+        outputSerializedData.writeString(this.provider);
+        outputSerializedData.writeString(this.session_id);
+        outputSerializedData.writeString(this.url);
+        outputSerializedData.writeInt32(this.expires_date);
     }
 }

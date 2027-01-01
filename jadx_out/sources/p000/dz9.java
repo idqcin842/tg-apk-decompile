@@ -1,119 +1,78 @@
 package p000;
 
-import android.text.TextUtils;
+import android.content.Context;
+import android.util.SparseIntArray;
 import java.util.ArrayList;
-import org.telegram.messenger.web.R;
-import org.telegram.p006ui.ActionBar.C1223a;
-import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class dz9 implements o8c {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class dz9 extends iz9 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f14064a;
+    /* renamed from: o3 */
+    public final /* synthetic */ int f13790o3;
 
-    /* renamed from: b */
-    public final /* synthetic */ gz9 f14065b;
+    /* renamed from: p3 */
+    public final /* synthetic */ f0a f13791p3;
 
-    public /* synthetic */ dz9(gz9 gz9Var, byte b) {
-        this.f14064a = b;
-        this.f14065b = gz9Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public dz9(f0a f0aVar, Context context, int i) {
+        super(f0aVar, context);
+        this.f13791p3 = f0aVar;
+        this.f13790o3 = i;
     }
 
-    @Override // p000.o8c
-    /* renamed from: a */
-    public final void mo1633a(Object obj, Object obj2) {
-        boolean z = false;
-        switch (this.f14064a) {
-            case 0:
-                ArrayList arrayList = (ArrayList) obj;
-                p5c p5cVar = (p5c) obj2;
-                gz9 gz9Var = this.f14065b;
-                y87 y87Var = gz9Var.f25437V1;
-                p5cVar.f56185G = true;
-                int m16645M = AbstractC1097nl.m16645M(64.0f);
-                arrayList.add(g4c.m8323E(AbstractC1097nl.m16645M(64.0f)));
-                if (gz9Var.f25432Q1 || gz9Var.f25440Y1) {
-                    m16645M += gz9Var.m9990T0(true, arrayList, s76.m24195M0(2131753890, null), gz9Var.f25434S1, false, false, -1);
-                }
-                if (!gz9Var.f25432Q1) {
-                    if (TextUtils.isEmpty(gz9Var.f25449h2) && !gz9Var.f25440Y1) {
-                        p5cVar.m21501V();
-                        g4c m8329c = g4c.m8329c(1, R.drawable.msg2_folder, s76.m24195M0(2131744138, null));
-                        m8329c.f20507r = true;
-                        arrayList.add(m8329c);
-                        p5cVar.m21500U();
-                        m16645M += AbstractC1097nl.m16645M(50.0f);
-                    }
-                    if (!gz9Var.f25440Y1 && y87Var != null) {
-                        m16645M += gz9Var.m9990T0(true, arrayList, s76.m24195M0(2131753889, null), y87Var.f86399c, y87Var.f86402f, !y87Var.f86401e, 2);
-                    }
-                    m16645M = m16645M + gz9Var.m9990T0(false, arrayList, s76.m24195M0(2131753892, null), gz9Var.f25435T1, gz9Var.f25453l2 || gz9Var.f25452k2, gz9Var.f25451j2, 3) + gz9Var.m9990T0(false, arrayList, s76.m24195M0(2131753891, null), gz9Var.f25436U1, gz9Var.f25460s2 || gz9Var.f25459r2, gz9Var.f25458q2, 4);
-                }
-                if (arrayList.size() <= ((gz9Var.f25432Q1 || !TextUtils.isEmpty(gz9Var.f25449h2) || gz9Var.f25440Y1) ? 1 : 2)) {
-                    if (TextUtils.isEmpty(gz9Var.f25449h2)) {
-                        arrayList.add(yy1.m31966i(s76.m24195M0(2131747923, null), s76.m24195M0(2131747922, null)));
-                    } else {
-                        arrayList.add(yy1.m31966i(AbstractC1097nl.m16688U2(s76.m24215a0(null, null, gz9Var.f25449h2.length() >= 3 ? 2131747920 : 2131747921, gz9Var.f25449h2)), s76.m24195M0(2131747922, null)));
-                    }
-                }
-                arrayList.add(g4c.m8322D(null));
-                arrayList.add(g4c.m8323E(Math.max(0, AbstractC1097nl.m16645M(24.0f) + (((AbstractC1097nl.f46119q.y - (AbstractC1097nl.m16645M(12.0f) + m16645M)) - AbstractC1097nl.f46111m) - C1223a.getCurrentActionBarHeight()))));
-                break;
-            default:
-                TLRPC.messages_BotResults messages_botresults = (TLRPC.messages_BotResults) obj;
-                gz9 gz9Var2 = this.f14065b;
-                ArrayList arrayList2 = gz9Var2.f25436U1;
-                gz9Var2.f25459r2 = false;
-                gz9Var2.f25460s2 = false;
-                if (messages_botresults == null) {
-                    gz9Var2.f25447f2.mo21494O(true);
-                    break;
-                } else {
-                    d97.m5125s1(gz9Var2.f40343a).m5352k4(messages_botresults.users, false);
-                    ArrayList<TLRPC.BotInlineResult> arrayList3 = messages_botresults.results;
-                    int size = arrayList3.size();
-                    int i = 0;
-                    while (i < size) {
-                        TLRPC.BotInlineResult botInlineResult = arrayList3.get(i);
-                        i++;
-                        TLRPC.BotInlineResult botInlineResult2 = botInlineResult;
-                        if (botInlineResult2 instanceof TLRPC.TL_botInlineMediaResult) {
-                            TLRPC.TL_botInlineMediaResult tL_botInlineMediaResult = (TLRPC.TL_botInlineMediaResult) botInlineResult2;
-                            if (tL_botInlineMediaResult.document != null) {
-                                TLRPC.TL_message tL_message = new TLRPC.TL_message();
-                                tL_message.out = true;
-                                int i2 = gz9Var2.f25466y2;
-                                gz9Var2.f25466y2 = i2 - 1;
-                                tL_message.f50286id = i2;
-                                tL_message.peer_id = new TLRPC.TL_peerUser();
-                                TLRPC.TL_peerUser tL_peerUser = new TLRPC.TL_peerUser();
-                                tL_message.from_id = tL_peerUser;
-                                TLRPC.Peer peer = tL_message.peer_id;
-                                long m6219e = e7c.m6212h(gz9Var2.f40343a).m6219e();
-                                tL_peerUser.user_id = m6219e;
-                                peer.user_id = m6219e;
-                                tL_message.date = (int) (System.currentTimeMillis() / 1000);
-                                tL_message.message = "";
-                                TLRPC.TL_messageMediaDocument tL_messageMediaDocument = new TLRPC.TL_messageMediaDocument();
-                                tL_message.media = tL_messageMediaDocument;
-                                tL_messageMediaDocument.flags |= 3;
-                                tL_messageMediaDocument.document = tL_botInlineMediaResult.document;
-                                tL_message.flags |= 768;
-                                arrayList2.add(new w07(gz9Var2.f40343a, tL_message, false, true));
+    @Override // androidx.recyclerview.widget.RecyclerView
+    /* renamed from: p0 */
+    public final void mo1329p0(int i) {
+        f0a f0aVar = this.f13791p3;
+        xy9 xy9Var = f0aVar.f16863j0;
+        if (i == 0) {
+            f0aVar.f16769B1 = false;
+            if (f0aVar.f16834a == -1 || xy9Var.getVisibility() != 0 || xy9Var.getTranslationY() <= (-AbstractC0361gm.m8796M(51.0f))) {
+                return;
+            }
+            f0aVar.m6625t(xy9Var.getTranslationY() > ((float) (-AbstractC0361gm.m8796M(16.0f))) ? 0 : 1, 0);
+        }
+    }
+
+    @Override // androidx.recyclerview.widget.RecyclerView
+    /* renamed from: q0 */
+    public final void mo1331q0(int i) {
+        int i2;
+        f0a f0aVar = this.f13791p3;
+        f0aVar.m6616f();
+        if (!f0aVar.f16769B1) {
+            int m15167H0 = f0aVar.f16890v0.m15167H0();
+            ArrayList arrayList = f0aVar.f16781H0;
+            SparseIntArray sparseIntArray = f0aVar.f16766A0;
+            if (m15167H0 != -1) {
+                if (m15167H0 > ((arrayList.size() <= 40 || f0aVar.f16778G0) ? arrayList.size() + (f0aVar.f16811R0 ? 1 : 0) : 40) && m15167H0 > f0aVar.f16796M0.size()) {
+                    int i3 = 0;
+                    while (true) {
+                        if (i3 >= sparseIntArray.size()) {
+                            break;
+                        }
+                        int keyAt = sparseIntArray.keyAt(i3);
+                        int valueAt = sparseIntArray.valueAt(i3);
+                        qx3 qx3Var = valueAt >= 0 ? (qx3) f0aVar.f16808Q0.get(valueAt) : null;
+                        if (qx3Var != null) {
+                            boolean z = qx3Var.f64100h;
+                            ArrayList arrayList2 = qx3Var.f64095c;
+                            int size = z ? arrayList2.size() : Math.min(24, arrayList2.size());
+                            if (m15167H0 > keyAt && m15167H0 <= keyAt + 1 + size) {
+                                xv3 xv3Var = f0aVar.f16859h0;
+                                xv3Var.m32494j(((xv3Var.f87599H == null || !xv3Var.f87619e0) ? 0 : 1) + (xv3Var.f87628y != null ? 1 : 0) + valueAt, true);
                             }
                         }
+                        i3++;
                     }
-                    gz9Var2.f25457p2 = messages_botresults.next_offset;
-                    if (!arrayList2.isEmpty() && !TextUtils.isEmpty(gz9Var2.f25457p2)) {
-                        z = true;
-                    }
-                    gz9Var2.f25458q2 = z;
-                    gz9Var2.f25447f2.mo21494O(true);
-                    break;
+                } else {
+                    f0aVar.f16859h0.m32494j(0, true);
                 }
-                break;
+            }
         }
+        f0aVar.m6611B();
+        AbstractC0361gm.m8860Y3(f0aVar.f16861i0, f0aVar.f16867l0.computeVerticalScrollOffset() != 0 || (i2 = this.f13790o3) == 0 || i2 == 12 || i2 == 10 || i2 == 1 || i2 == 11 || i2 == 6, 1.0f, true, true);
+        f0aVar.mo6619k();
     }
 }

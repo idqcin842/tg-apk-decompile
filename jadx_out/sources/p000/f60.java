@@ -1,65 +1,64 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.webrtc.MediaStream;
+import org.webrtc.NativeLifecycleLock;
+import org.webrtc.RtpSender;
+import org.webrtc.TimestampAligner;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class f60 implements lo7 {
+public final /* synthetic */ class f60 implements m66, cr2, NativeLifecycleLock.NativePointerCallable {
 
     /* renamed from: a */
-    public static final f60 f17472a = new f60();
+    public final /* synthetic */ byte f17398a;
 
     /* renamed from: b */
-    public static final w64 f17473b = w64.m29346c("sdkVersion");
+    public final /* synthetic */ long f17399b;
 
-    /* renamed from: c */
-    public static final w64 f17474c = w64.m29346c("model");
+    public /* synthetic */ f60(byte b, long j) {
+        this.f17398a = b;
+        this.f17399b = j;
+    }
 
-    /* renamed from: d */
-    public static final w64 f17475d = w64.m29346c("hardware");
+    @Override // p000.cr2
+    public final void accept(Object obj) {
+        ((cg8) obj).mo3641g(this.f17399b);
+    }
 
-    /* renamed from: e */
-    public static final w64 f17476e = w64.m29346c("device");
+    @Override // org.webrtc.NativeLifecycleLock.NativePointerCallable
+    public final Object call(long j) {
+        Boolean lambda$removeMediaStreamTrack$12;
+        Boolean lambda$removeTrack$8;
+        Boolean lambda$removeTrack$6;
+        Boolean lambda$setTrack$0;
+        Long lambda$translateTimestamp$0;
+        switch (this.f17398a) {
+            case 2:
+                lambda$removeMediaStreamTrack$12 = MediaStream.lambda$removeMediaStreamTrack$12(this.f17399b, j);
+                return lambda$removeMediaStreamTrack$12;
+            case 3:
+                lambda$removeTrack$8 = MediaStream.lambda$removeTrack$8(this.f17399b, j);
+                return lambda$removeTrack$8;
+            case 4:
+                lambda$removeTrack$6 = MediaStream.lambda$removeTrack$6(this.f17399b, j);
+                return lambda$removeTrack$6;
+            case 5:
+                lambda$setTrack$0 = RtpSender.lambda$setTrack$0(this.f17399b, j);
+                return lambda$setTrack$0;
+            default:
+                lambda$translateTimestamp$0 = TimestampAligner.lambda$translateTimestamp$0(this.f17399b, j);
+                return lambda$translateTimestamp$0;
+        }
+    }
 
-    /* renamed from: f */
-    public static final w64 f17477f = w64.m29346c("product");
-
-    /* renamed from: g */
-    public static final w64 f17478g = w64.m29346c("osBuild");
-
-    /* renamed from: h */
-    public static final w64 f17479h = w64.m29346c("manufacturer");
-
-    /* renamed from: i */
-    public static final w64 f17480i = w64.m29346c("fingerprint");
-
-    /* renamed from: j */
-    public static final w64 f17481j = w64.m29346c("locale");
-
-    /* renamed from: k */
-    public static final w64 f17482k = w64.m29346c("country");
-
-    /* renamed from: l */
-    public static final w64 f17483l = w64.m29346c("mccMnc");
-
-    /* renamed from: m */
-    public static final w64 f17484m = w64.m29346c("applicationBuild");
-
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final void mo111a(Object obj, Object obj2) {
-        AbstractC0948jk abstractC0948jk = (AbstractC0948jk) obj;
-        mo7 mo7Var = (mo7) obj2;
-        mo7Var.mo6960a(f17473b, ((i70) abstractC0948jk).f29247a);
-        i70 i70Var = (i70) abstractC0948jk;
-        mo7Var.mo6960a(f17474c, i70Var.f29248b);
-        mo7Var.mo6960a(f17475d, i70Var.f29249c);
-        mo7Var.mo6960a(f17476e, i70Var.f29250d);
-        mo7Var.mo6960a(f17477f, i70Var.f29251e);
-        mo7Var.mo6960a(f17478g, i70Var.f29252f);
-        mo7Var.mo6960a(f17479h, i70Var.f29253g);
-        mo7Var.mo6960a(f17480i, i70Var.f29254h);
-        mo7Var.mo6960a(f17481j, i70Var.f29255i);
-        mo7Var.mo6960a(f17482k, i70Var.f29256j);
-        mo7Var.mo6960a(f17483l, i70Var.f29257k);
-        mo7Var.mo6960a(f17484m, i70Var.f29258l);
+    @Override // p000.m66
+    public final void invoke(Object obj) {
+        t50 t50Var;
+        g63 g63Var = (g63) obj;
+        i63 i63Var = g63Var.f20420a;
+        if (g63Var != i63Var.f29361j || (t50Var = i63Var.f29365n) == null) {
+            return;
+        }
+        t50Var.mo1675i(this.f17399b);
     }
 }

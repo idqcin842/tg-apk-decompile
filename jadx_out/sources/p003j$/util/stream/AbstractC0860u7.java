@@ -8,7 +8,7 @@ import p003j$.time.AbstractC0454a;
 import p003j$.util.InterfaceC0598d1;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.stream.u7 */
 /* loaded from: classes4.dex */
 public abstract class AbstractC0860u7 extends AbstractC0880w7 implements InterfaceC0598d1 {
@@ -17,30 +17,30 @@ public abstract class AbstractC0860u7 extends AbstractC0880w7 implements Interfa
     }
 
     /* renamed from: b */
-    public Object mo12799b() {
+    public Object mo12747b() {
         return new C0655a2((byte) 1);
     }
 
     @Override // p003j$.util.InterfaceC0598d1
     public final void forEachRemaining(Object obj) {
         Objects.requireNonNull(obj);
-        long j = this.f32622e;
-        long j2 = this.f32618a;
+        long j = this.f32644e;
+        long j2 = this.f32640a;
         if (j2 < j) {
-            long j3 = this.f32621d;
+            long j3 = this.f32643d;
             if (j3 < j) {
-                if (j3 >= j2 && ((InterfaceC0598d1) this.f32620c).estimateSize() + j3 <= this.f32619b) {
-                    ((InterfaceC0598d1) this.f32620c).forEachRemaining(obj);
-                    this.f32621d = this.f32622e;
+                if (j3 >= j2 && ((InterfaceC0598d1) this.f32642c).estimateSize() + j3 <= this.f32641b) {
+                    ((InterfaceC0598d1) this.f32642c).forEachRemaining(obj);
+                    this.f32643d = this.f32644e;
                     return;
                 }
-                while (j2 > this.f32621d) {
-                    ((InterfaceC0598d1) this.f32620c).tryAdvance(mo12799b());
-                    this.f32621d++;
+                while (j2 > this.f32643d) {
+                    ((InterfaceC0598d1) this.f32642c).tryAdvance(mo12747b());
+                    this.f32643d++;
                 }
-                while (this.f32621d < this.f32622e) {
-                    ((InterfaceC0598d1) this.f32620c).tryAdvance(obj);
-                    this.f32621d++;
+                while (this.f32643d < this.f32644e) {
+                    ((InterfaceC0598d1) this.f32642c).tryAdvance(obj);
+                    this.f32643d++;
                 }
             }
         }
@@ -53,36 +53,36 @@ public abstract class AbstractC0860u7 extends AbstractC0880w7 implements Interfa
 
     @Override // p003j$.util.Spliterator
     public final /* synthetic */ long getExactSizeIfKnown() {
-        return AbstractC0454a.m12423m(this);
+        return AbstractC0454a.m12371m(this);
     }
 
     @Override // p003j$.util.Spliterator
     public final /* synthetic */ boolean hasCharacteristics(int i) {
-        return AbstractC0454a.m12425o(this, i);
+        return AbstractC0454a.m12373o(this, i);
     }
 
     @Override // p003j$.util.InterfaceC0598d1
     public final boolean tryAdvance(Object obj) {
         long j;
         Objects.requireNonNull(obj);
-        long j2 = this.f32622e;
-        long j3 = this.f32618a;
+        long j2 = this.f32644e;
+        long j3 = this.f32640a;
         if (j3 >= j2) {
             return false;
         }
         while (true) {
-            j = this.f32621d;
+            j = this.f32643d;
             if (j3 <= j) {
                 break;
             }
-            ((InterfaceC0598d1) this.f32620c).tryAdvance(mo12799b());
-            this.f32621d++;
+            ((InterfaceC0598d1) this.f32642c).tryAdvance(mo12747b());
+            this.f32643d++;
         }
-        if (j >= this.f32622e) {
+        if (j >= this.f32644e) {
             return false;
         }
-        this.f32621d = j + 1;
-        return ((InterfaceC0598d1) this.f32620c).tryAdvance(obj);
+        this.f32643d = j + 1;
+        return ((InterfaceC0598d1) this.f32642c).tryAdvance(obj);
     }
 
     public final /* bridge */ /* synthetic */ boolean tryAdvance(IntConsumer intConsumer) {

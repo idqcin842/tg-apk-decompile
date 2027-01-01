@@ -1,197 +1,162 @@
 package p000;
 
-import java.util.HashMap;
-import org.telegram.messenger.support.LongSparseIntArray;
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_chatlists;
-import p003j$.util.Objects;
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+import android.app.Activity;
+import android.view.View;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class pf3 extends AbstractC0423ia {
+public final class pf3 extends AnimatorListenerAdapter {
+
+    /* renamed from: a */
+    public final /* synthetic */ byte f58890a;
+
+    /* renamed from: b */
+    public final /* synthetic */ boolean f58891b;
 
     /* renamed from: c */
-    public final TLRPC.Dialog f56949c;
+    public final /* synthetic */ pg3 f58892c;
 
-    /* renamed from: d */
-    public final TLRPC.RecentMeUrl f56950d;
+    public /* synthetic */ pf3(pg3 pg3Var, boolean z, byte b) {
+        this.f58890a = b;
+        this.f58892c = pg3Var;
+        this.f58891b = z;
+    }
 
-    /* renamed from: e */
-    public final TLRPC.TL_contact f56951e;
-
-    /* renamed from: f */
-    public final boolean f56952f;
-
-    /* renamed from: g */
-    public final boolean f56953g;
-
-    /* renamed from: h */
-    public final boolean f56954h;
-
-    /* renamed from: i */
-    public final TL_chatlists.TL_chatlists_chatlistUpdates f56955i;
-
-    /* renamed from: j */
-    public final int f56956j;
-
-    /* renamed from: k */
-    public final int f56957k;
-
-    /* renamed from: l */
-    public final String f56958l;
-
-    /* renamed from: m */
-    public final TLRPC.Chat f56959m;
-
-    /* renamed from: n */
-    public final TLRPC.User f56960n;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public pf3(rf3 rf3Var, int i, TLRPC.Dialog dialog) {
-        super(i, true);
-        LongSparseIntArray longSparseIntArray = rf3Var.f63046Y;
-        this.f56949c = dialog;
-        if (dialog != null) {
-            int i2 = longSparseIntArray.get(dialog.f50266id, -1);
-            if (i2 >= 0) {
-                this.f56957k = i2;
-            } else {
-                int i3 = rf3Var.f63045X;
-                rf3Var.f63045X = i3 + 1;
-                this.f56957k = i3;
-                longSparseIntArray.put(dialog.f50266id, i3);
-            }
-        } else if (i == 19) {
-            this.f56957k = 5;
-        } else {
-            int i4 = rf3Var.f63045X;
-            rf3Var.f63045X = i4 + 1;
-            this.f56957k = i4;
-        }
-        if (dialog != null) {
-            int i5 = rf3Var.f63054h;
-            int i6 = rf3Var.f63028G;
-            if (i5 == 7 || i5 == 8) {
-                j87 j87Var = d97.m5125s1(i6).f11811N[rf3Var.f63054h == 8 ? (char) 1 : (char) 0];
-                this.f56953g = j87Var != null && j87Var.f33483j.indexOfKey(dialog.f50266id) >= 0;
-            } else {
-                this.f56953g = dialog.pinned;
-            }
-            this.f56954h = dialog.isFolder;
-            this.f56952f = d97.m5125s1(i6).m5419v2(dialog.f50266id);
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationCancel(Animator animator) {
+        switch (this.f58890a) {
+            case 0:
+                pg3 pg3Var = this.f58892c;
+                pg3Var.f59237u3.m30257e();
+                if (pg3Var.f58999B1 == animator) {
+                    og3[] og3VarArr = pg3Var.f59171i0;
+                    if (this.f58891b) {
+                        og3VarArr[0].f50765a.m18286i1();
+                    } else {
+                        lg3 lg3Var = og3VarArr[0].f50765a;
+                        if (lg3Var.f49468k1) {
+                            lg3Var.f49468k1 = false;
+                            lg3Var.m18270R0(false);
+                        }
+                    }
+                    pg3Var.f58999B1 = null;
+                    break;
+                }
+                break;
+            default:
+                super.onAnimationCancel(animator);
+                break;
         }
     }
 
-    public final int hashCode() {
-        return Objects.hash(this.f56949c, this.f56959m, this.f56950d, this.f56951e, this.f56958l);
-    }
-
-    public pf3(rf3 rf3Var, String str) {
-        super(22, false);
-        HashMap hashMap = rf3Var.f63047Z;
-        Integer num = (Integer) hashMap.get(str);
-        if (num != null) {
-            this.f56957k = num.intValue();
-        } else {
-            int i = rf3Var.f63045X;
-            rf3Var.f63045X = i + 1;
-            this.f56957k = i;
-            hashMap.put(str, Integer.valueOf(i));
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        int i;
+        C1412p7 c1412p7;
+        byte b = this.f58890a;
+        int i2 = 0;
+        boolean z = this.f58891b;
+        pg3 pg3Var = this.f58892c;
+        switch (b) {
+            case 0:
+                pg3Var.f59237u3.m30257e();
+                if (pg3Var.f58999B1 == animator) {
+                    pg3Var.m22931d5(false, true);
+                    if (z) {
+                        pg3Var.f59171i0[0].f50765a.m18286i1();
+                        gf3 gf3Var = pg3Var.f59035I0;
+                        if (gf3Var != null) {
+                            gf3Var.setVisibility(8);
+                        }
+                        pg3Var.f59248w3 = true;
+                        Activity parentActivity = pg3Var.getParentActivity();
+                        i = ((AbstractC1224e) pg3Var).classGuid;
+                        AbstractC0361gm.m8870a3(parentActivity, i);
+                        pg3Var.f59197n0.setVisibility(8);
+                        jf3 jf3Var = pg3Var.f59048K3;
+                        if (jf3Var != null) {
+                            jf3Var.setVisibility(8);
+                        }
+                    } else {
+                        pg3Var.f59254x3 = false;
+                        xf3 xf3Var = pg3Var.f59023G0;
+                        if (xf3Var != null) {
+                            xf3Var.setVisibility(8);
+                        }
+                        cg3 cg3Var = pg3Var.f59131b0;
+                        if (cg3Var != null) {
+                            cg3Var.m28014d();
+                        }
+                        xf3 xf3Var2 = pg3Var.f59023G0;
+                        if (xf3Var2 != null) {
+                            xf3Var2.f6623G0.clear();
+                            xf3Var2.m2832J();
+                        }
+                        lg3 lg3Var = pg3Var.f59171i0[0].f50765a;
+                        if (lg3Var.f49468k1) {
+                            lg3Var.f49468k1 = false;
+                            lg3Var.m18270R0(false);
+                        }
+                        pg3Var.f59248w3 = false;
+                        jf3 jf3Var2 = pg3Var.f59048K3;
+                        if (jf3Var2 != null) {
+                            jf3Var2.setVisibility(0);
+                        }
+                    }
+                    View view = pg3Var.fragmentView;
+                    if (view != null) {
+                        view.requestLayout();
+                    }
+                    pg3Var.m22940g5(z ? 1.0f : 0.0f);
+                    pg3Var.f59171i0[0].f50765a.setVerticalScrollBarEnabled(true);
+                    xf3 xf3Var3 = pg3Var.f59023G0;
+                    if (xf3Var3 != null) {
+                        xf3Var3.setBackground(null);
+                    }
+                    pg3Var.f58999B1 = null;
+                    break;
+                }
+                break;
+            case 1:
+                pg3Var.f59118Y3 = null;
+                if (!z && (c1412p7 = pg3Var.f59212q0) != null) {
+                    c1412p7.setVisibility(8);
+                    break;
+                }
+                break;
+            default:
+                pg3Var.f59054M = null;
+                pg3Var.f59064O = z;
+                if (!z && !pg3Var.f59069P) {
+                    pg3Var.f59035I0.setVisibility(8);
+                }
+                if (z) {
+                    pg3Var.f59011D3 = -AbstractC0361gm.m8796M(81.0f);
+                    pg3Var.m22937f5(-pg3Var.m22991y3());
+                } else {
+                    pg3Var.m22937f5(0.0f);
+                    pg3Var.f59011D3 = AbstractC0361gm.m8796M(81.0f);
+                }
+                while (true) {
+                    og3[] og3VarArr = pg3Var.f59171i0;
+                    if (i2 >= og3VarArr.length) {
+                        View view2 = pg3Var.fragmentView;
+                        if (view2 != null) {
+                            view2.requestLayout();
+                            break;
+                        }
+                    } else {
+                        og3 og3Var = og3VarArr[i2];
+                        if (og3Var != null) {
+                            og3Var.f50765a.requestLayout();
+                        }
+                        i2++;
+                    }
+                }
+                break;
         }
-        this.f56958l = str;
-    }
-
-    public pf3(rf3 rf3Var, TLRPC.User user) {
-        super(23, false);
-        this.f56960n = user;
-        long j = user.f50426id;
-        LongSparseIntArray longSparseIntArray = rf3Var.f63046Y;
-        int i = longSparseIntArray.get(j, -1);
-        if (i >= 0) {
-            this.f56957k = i;
-            return;
-        }
-        int i2 = rf3Var.f63045X;
-        rf3Var.f63045X = i2 + 1;
-        this.f56957k = i2;
-        longSparseIntArray.put(user.f50426id, i2);
-    }
-
-    public pf3(rf3 rf3Var, TLRPC.Chat chat) {
-        super(23, false);
-        this.f56959m = chat;
-        long j = chat.f50260id;
-        LongSparseIntArray longSparseIntArray = rf3Var.f63046Y;
-        int i = longSparseIntArray.get(-j, -1);
-        if (i >= 0) {
-            this.f56957k = i;
-            return;
-        }
-        int i2 = rf3Var.f63045X;
-        rf3Var.f63045X = i2 + 1;
-        this.f56957k = i2;
-        longSparseIntArray.put(-chat.f50260id, i2);
-    }
-
-    public pf3(rf3 rf3Var, TL_chatlists.TL_chatlists_chatlistUpdates tL_chatlists_chatlistUpdates) {
-        super(17, true);
-        this.f56955i = tL_chatlists_chatlistUpdates;
-        int i = rf3Var.f63045X;
-        rf3Var.f63045X = i + 1;
-        this.f56957k = i;
-    }
-
-    public pf3(rf3 rf3Var, TLRPC.RecentMeUrl recentMeUrl) {
-        super(4, true);
-        this.f56950d = recentMeUrl;
-        int i = rf3Var.f63045X;
-        rf3Var.f63045X = i + 1;
-        this.f56957k = i;
-    }
-
-    public pf3(rf3 rf3Var, int i) {
-        super(i, true);
-        this.f56956j = i;
-        if (i == 10) {
-            this.f56957k = 1;
-        } else {
-            if (i == 19) {
-                this.f56957k = 5;
-                return;
-            }
-            int i2 = rf3Var.f63045X;
-            rf3Var.f63045X = i2 + 1;
-            this.f56957k = i2;
-        }
-    }
-
-    public pf3(rf3 rf3Var, int i, int i2) {
-        super(5, true);
-        this.f56956j = i;
-        int i3 = rf3Var.f63045X;
-        rf3Var.f63045X = i3 + 1;
-        this.f56957k = i3;
-    }
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public pf3(rf3 rf3Var, TLRPC.TL_contact tL_contact) {
-        super(6, true);
-        LongSparseIntArray longSparseIntArray = rf3Var.f63046Y;
-        this.f56951e = tL_contact;
-        if (tL_contact != null) {
-            int i = longSparseIntArray.get(tL_contact.user_id, -1);
-            if (i > 0) {
-                this.f56957k = i;
-                return;
-            }
-            int i2 = rf3Var.f63045X;
-            rf3Var.f63045X = i2 + 1;
-            this.f56957k = i2;
-            longSparseIntArray.put(tL_contact.user_id, i2);
-            return;
-        }
-        int i3 = rf3Var.f63045X;
-        rf3Var.f63045X = i3 + 1;
-        this.f56957k = i3;
     }
 }

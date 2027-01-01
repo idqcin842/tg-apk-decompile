@@ -1,373 +1,505 @@
 .class public Lnq6;
-.super Lfb3;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+
+# static fields
+.field public static final i:Lnq6;
+
+.field public static final j:Ljava/lang/String;
+
+.field public static final k:Ljava/lang/String;
+
+.field public static final l:Ljava/lang/String;
+
+.field public static final m:Ljava/lang/String;
+
+.field public static final n:Ljava/lang/String;
+
+.field public static final o:Ljava/lang/String;
+
+.field public static final p:Ljava/lang/String;
+
+.field public static final q:Ljava/lang/String;
 
 
 # instance fields
-.field public B0:Z
+.field public final a:J
 
-.field public C0:Lop;
+.field public final b:J
 
-.field public D0:Lzr6;
+.field public final c:J
+
+.field public final d:J
+
+.field public final e:Z
+
+.field public final f:Z
+
+.field public final g:Z
+
+.field public final h:Z
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Lfb3;-><init>()V
+    new-instance v0, Lmq6;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lmq6;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance v1, Lnq6;
+
+    .line 7
+    .line 8
+    invoke-direct {v1, v0}, Lnq6;-><init>(Lmq6;)V
+
+    .line 9
+    .line 10
+    .line 11
+    sput-object v1, Lnq6;->i:Lnq6;
+
+    .line 12
+    .line 13
+    const-string v0, "0"
+
+    .line 14
+    .line 15
+    sput-object v0, Lnq6;->j:Ljava/lang/String;
+
+    .line 16
+    .line 17
+    const-string v0, "1"
+
+    .line 18
+    .line 19
+    sput-object v0, Lnq6;->k:Ljava/lang/String;
+
+    .line 20
+    .line 21
+    const-string v0, "2"
+
+    .line 22
+    .line 23
+    sput-object v0, Lnq6;->l:Ljava/lang/String;
+
+    .line 24
+    .line 25
+    const-string v0, "3"
+
+    .line 26
+    .line 27
+    sput-object v0, Lnq6;->m:Ljava/lang/String;
+
+    .line 28
+    .line 29
+    const-string v0, "4"
+
+    .line 30
+    .line 31
+    sput-object v0, Lnq6;->n:Ljava/lang/String;
+
+    .line 32
+    .line 33
+    const-string v0, "5"
+
+    .line 34
+    .line 35
+    sput-object v0, Lnq6;->o:Ljava/lang/String;
+
+    .line 36
+    .line 37
+    const-string v0, "6"
+
+    .line 38
+    .line 39
+    sput-object v0, Lnq6;->p:Ljava/lang/String;
+
+    .line 40
+    .line 41
+    const-string v0, "7"
+
+    .line 42
+    .line 43
+    sput-object v0, Lnq6;->q:Ljava/lang/String;
+
+    .line 44
+    .line 45
+    return-void
+.end method
+
+.method public constructor <init>(Lmq6;)V
+    .locals 2
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    const/4 v0, 0x0
+    iget-wide v0, p1, Lmq6;->a:J
 
     .line 5
-    iput-boolean v0, p0, Lnq6;->B0:Z
-
     .line 6
+    invoke-static {v0, v1}, Ljwe;->n0(J)J
+
     .line 7
-    const/4 v0, 0x1
-
     .line 8
-    iput-boolean v0, p0, Lfb3;->r0:Z
-
     .line 9
+    move-result-wide v0
+
     .line 10
-    iget-object p0, p0, Lfb3;->w0:Landroid/app/Dialog;
+    iput-wide v0, p0, Lnq6;->a:J
 
     .line 11
     .line 12
-    if-eqz p0, :cond_0
+    iget-wide v0, p1, Lmq6;->b:J
 
     .line 13
     .line 14
-    invoke-virtual {p0, v0}, Landroid/app/Dialog;->setCancelable(Z)V
+    invoke-static {v0, v1}, Ljwe;->n0(J)J
 
     .line 15
     .line 16
     .line 17
-    :cond_0
+    move-result-wide v0
+
+    .line 18
+    iput-wide v0, p0, Lnq6;->c:J
+
+    .line 19
+    .line 20
+    iget-wide v0, p1, Lmq6;->a:J
+
+    .line 21
+    .line 22
+    iput-wide v0, p0, Lnq6;->b:J
+
+    .line 23
+    .line 24
+    iget-wide v0, p1, Lmq6;->b:J
+
+    .line 25
+    .line 26
+    iput-wide v0, p0, Lnq6;->d:J
+
+    .line 27
+    .line 28
+    iget-boolean v0, p1, Lmq6;->c:Z
+
+    .line 29
+    .line 30
+    iput-boolean v0, p0, Lnq6;->e:Z
+
+    .line 31
+    .line 32
+    iget-boolean v0, p1, Lmq6;->d:Z
+
+    .line 33
+    .line 34
+    iput-boolean v0, p0, Lnq6;->f:Z
+
+    .line 35
+    .line 36
+    iget-boolean v0, p1, Lmq6;->e:Z
+
+    .line 37
+    .line 38
+    iput-boolean v0, p0, Lnq6;->g:Z
+
+    .line 39
+    .line 40
+    iget-boolean p1, p1, Lmq6;->f:Z
+
+    .line 41
+    .line 42
+    iput-boolean p1, p0, Lnq6;->h:Z
+
+    .line 43
+    .line 44
     return-void
 .end method
 
 
 # virtual methods
-.method public final P()Landroid/app/Dialog;
-    .locals 2
+.method public final a()Lmq6;
+    .locals 3
 
     .line 1
-    iget-boolean v0, p0, Lnq6;->B0:Z
+    new-instance v0, Lmq6;
 
     .line 2
     .line 3
-    if-eqz v0, :cond_0
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    invoke-virtual {p0}, Lqk4;->n()Landroid/content/Context;
-
     .line 6
+    iget-wide v1, p0, Lnq6;->b:J
+
     .line 7
     .line 8
-    move-result-object v0
+    iput-wide v1, v0, Lmq6;->a:J
 
     .line 9
-    new-instance v1, Lir6;
-
     .line 10
-    .line 11
-    invoke-direct {v1, v0}, Lir6;-><init>(Landroid/content/Context;)V
+    iget-wide v1, p0, Lnq6;->d:J
 
+    .line 11
     .line 12
+    iput-wide v1, v0, Lmq6;->b:J
+
     .line 13
     .line 14
-    iput-object v1, p0, Lnq6;->C0:Lop;
+    iget-boolean v1, p0, Lnq6;->e:Z
 
     .line 15
     .line 16
-    invoke-virtual {p0}, Lnq6;->Q()V
+    iput-boolean v1, v0, Lmq6;->c:Z
 
     .line 17
     .line 18
+    iget-boolean v1, p0, Lnq6;->f:Z
+
     .line 19
-    iget-object v0, p0, Lnq6;->D0:Lzr6;
-
     .line 20
-    .line 21
-    invoke-virtual {v1, v0}, Lir6;->f(Lzr6;)V
+    iput-boolean v1, v0, Lmq6;->d:Z
 
+    .line 21
     .line 22
+    iget-boolean v1, p0, Lnq6;->g:Z
+
     .line 23
     .line 24
-    goto :goto_0
+    iput-boolean v1, v0, Lmq6;->e:Z
 
     .line 25
-    :cond_0
-    invoke-virtual {p0}, Lqk4;->n()Landroid/content/Context;
-
     .line 26
+    iget-boolean p0, p0, Lnq6;->h:Z
+
     .line 27
     .line 28
-    move-result-object v0
+    iput-boolean p0, v0, Lmq6;->f:Z
 
     .line 29
-    new-instance v1, Lmq6;
-
     .line 30
-    .line 31
-    invoke-direct {v1, v0}, Lmq6;-><init>(Landroid/content/Context;)V
-
-    .line 32
-    .line 33
-    .line 34
-    iput-object v1, p0, Lnq6;->C0:Lop;
-
-    .line 35
-    .line 36
-    invoke-virtual {p0}, Lnq6;->Q()V
-
-    .line 37
-    .line 38
-    .line 39
-    iget-object v0, p0, Lnq6;->D0:Lzr6;
-
-    .line 40
-    .line 41
-    invoke-virtual {v1, v0}, Lmq6;->h(Lzr6;)V
-
-    .line 42
-    .line 43
-    .line 44
-    :goto_0
-    iget-object p0, p0, Lnq6;->C0:Lop;
-
-    .line 45
-    .line 46
-    return-object p0
+    return-object v0
 .end method
 
-.method public final Q()V
-    .locals 2
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 7
 
     .line 1
-    iget-object v0, p0, Lnq6;->D0:Lzr6;
+    const/4 v0, 0x1
 
     .line 2
-    .line 3
-    if-nez v0, :cond_1
-
-    .line 4
-    .line 5
-    iget-object v1, p0, Lqk4;->f:Landroid/os/Bundle;
-
-    .line 6
-    .line 7
-    if-eqz v1, :cond_0
-
-    .line 8
-    .line 9
-    const-string v0, "selector"
-
-    .line 10
-    .line 11
-    invoke-virtual {v1, v0}, Landroid/os/Bundle;->getBundle(Ljava/lang/String;)Landroid/os/Bundle;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object v0
-
-    .line 15
-    invoke-static {v0}, Lzr6;->b(Landroid/os/Bundle;)Lzr6;
-
-    .line 16
-    .line 17
-    .line 18
-    move-result-object v0
-
-    .line 19
-    iput-object v0, p0, Lnq6;->D0:Lzr6;
-
-    .line 20
-    .line 21
-    :cond_0
-    if-nez v0, :cond_1
-
-    .line 22
-    .line 23
-    sget-object v0, Lzr6;->c:Lzr6;
-
-    .line 24
-    .line 25
-    iput-object v0, p0, Lnq6;->D0:Lzr6;
-
-    .line 26
-    .line 27
-    :cond_1
-    return-void
-.end method
-
-.method public final onConfigurationChanged(Landroid/content/res/Configuration;)V
-    .locals 4
-
-    .line 1
-    const/4 p1, 0x1
-
-    .line 2
-    iput-boolean p1, p0, Lqk4;->V:Z
+    if-ne p0, p1, :cond_0
 
     .line 3
     .line 4
-    iget-object p1, p0, Lnq6;->C0:Lop;
+    return v0
 
     .line 5
-    .line 6
-    if-nez p1, :cond_0
-
-    .line 7
-    .line 8
-    return-void
-
-    .line 9
     :cond_0
-    iget-boolean p0, p0, Lnq6;->B0:Z
+    instance-of v1, p1, Lnq6;
 
-    .line 10
-    .line 11
-    const/4 v0, -0x2
+    .line 6
+    .line 7
+    const/4 v2, 0x0
 
-    .line 12
-    if-eqz p0, :cond_3
-
-    .line 13
-    .line 14
-    check-cast p1, Lir6;
-
-    .line 15
-    .line 16
-    iget-object p0, p1, Lir6;->n:Landroid/content/Context;
-
-    .line 17
-    .line 18
-    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object v1
-
-    .line 22
-    const v2, 0x7f050003
-
-    .line 23
-    .line 24
-    .line 25
-    invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getBoolean(I)Z
-
-    .line 26
-    .line 27
-    .line 28
-    move-result v1
-
-    .line 29
-    const/4 v3, -0x1
-
-    .line 30
+    .line 8
     if-nez v1, :cond_1
 
-    .line 31
-    .line 32
-    move v1, v3
+    .line 9
+    .line 10
+    return v2
 
+    .line 11
+    :cond_1
+    check-cast p1, Lnq6;
+
+    .line 12
+    .line 13
+    iget-wide v3, p0, Lnq6;->b:J
+
+    .line 14
+    .line 15
+    iget-wide v5, p1, Lnq6;->b:J
+
+    .line 16
+    .line 17
+    cmp-long v1, v3, v5
+
+    .line 18
+    .line 19
+    if-nez v1, :cond_2
+
+    .line 20
+    .line 21
+    iget-wide v3, p0, Lnq6;->d:J
+
+    .line 22
+    .line 23
+    iget-wide v5, p1, Lnq6;->d:J
+
+    .line 24
+    .line 25
+    cmp-long v1, v3, v5
+
+    .line 26
+    .line 27
+    if-nez v1, :cond_2
+
+    .line 28
+    .line 29
+    iget-boolean v1, p0, Lnq6;->e:Z
+
+    .line 30
+    .line 31
+    iget-boolean v3, p1, Lnq6;->e:Z
+
+    .line 32
     .line 33
-    goto :goto_0
+    if-ne v1, v3, :cond_2
 
     .line 34
-    :cond_1
-    invoke-static {p0}, Lmoe;->a(Landroid/content/Context;)I
-
     .line 35
+    iget-boolean v1, p0, Lnq6;->f:Z
+
     .line 36
     .line 37
-    move-result v1
+    iget-boolean v3, p1, Lnq6;->f:Z
 
     .line 38
-    :goto_0
-    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
     .line 39
+    if-ne v1, v3, :cond_2
+
     .line 40
     .line 41
-    move-result-object p0
+    iget-boolean v1, p0, Lnq6;->g:Z
 
     .line 42
-    invoke-virtual {p0, v2}, Landroid/content/res/Resources;->getBoolean(I)Z
-
     .line 43
+    iget-boolean v3, p1, Lnq6;->g:Z
+
     .line 44
     .line 45
-    move-result p0
+    if-ne v1, v3, :cond_2
 
     .line 46
-    if-nez p0, :cond_2
-
     .line 47
-    .line 48
-    move v0, v3
+    iget-boolean p0, p0, Lnq6;->h:Z
 
+    .line 48
     .line 49
-    :cond_2
-    invoke-virtual {p1}, Landroid/app/Dialog;->getWindow()Landroid/view/Window;
+    iget-boolean p1, p1, Lnq6;->h:Z
 
     .line 50
     .line 51
-    .line 52
-    move-result-object p0
+    if-ne p0, p1, :cond_2
 
+    .line 52
     .line 53
-    invoke-virtual {p0, v1, v0}, Landroid/view/Window;->setLayout(II)V
+    return v0
 
     .line 54
-    .line 55
-    .line 56
-    return-void
+    :cond_2
+    return v2
+.end method
 
-    .line 57
-    :cond_3
-    check-cast p1, Lmq6;
+.method public final hashCode()I
+    .locals 5
 
-    .line 58
-    .line 59
-    invoke-virtual {p1}, Landroid/app/Dialog;->getWindow()Landroid/view/Window;
+    .line 1
+    iget-wide v0, p0, Lnq6;->b:J
 
-    .line 60
-    .line 61
-    .line 62
-    move-result-object p0
+    .line 2
+    .line 3
+    const/16 v2, 0x20
 
-    .line 63
-    invoke-virtual {p1}, Landroid/app/Dialog;->getContext()Landroid/content/Context;
+    .line 4
+    .line 5
+    ushr-long v3, v0, v2
 
-    .line 64
-    .line 65
-    .line 66
-    move-result-object p1
+    .line 6
+    .line 7
+    xor-long/2addr v0, v3
 
-    .line 67
-    invoke-static {p1}, Lmoe;->a(Landroid/content/Context;)I
+    .line 8
+    long-to-int v0, v0
 
-    .line 68
-    .line 69
-    .line 70
-    move-result p1
+    .line 9
+    mul-int/lit8 v0, v0, 0x1f
 
-    .line 71
-    invoke-virtual {p0, p1, v0}, Landroid/view/Window;->setLayout(II)V
+    .line 10
+    .line 11
+    iget-wide v3, p0, Lnq6;->d:J
 
-    .line 72
-    .line 73
-    .line 74
-    return-void
+    .line 12
+    .line 13
+    ushr-long v1, v3, v2
+
+    .line 14
+    .line 15
+    xor-long/2addr v3, v1
+
+    .line 16
+    long-to-int v1, v3
+
+    .line 17
+    add-int/2addr v0, v1
+
+    .line 18
+    mul-int/lit8 v0, v0, 0x1f
+
+    .line 19
+    .line 20
+    iget-boolean v1, p0, Lnq6;->e:Z
+
+    .line 21
+    .line 22
+    add-int/2addr v0, v1
+
+    .line 23
+    mul-int/lit8 v0, v0, 0x1f
+
+    .line 24
+    .line 25
+    iget-boolean v1, p0, Lnq6;->f:Z
+
+    .line 26
+    .line 27
+    add-int/2addr v0, v1
+
+    .line 28
+    mul-int/lit8 v0, v0, 0x1f
+
+    .line 29
+    .line 30
+    iget-boolean v1, p0, Lnq6;->g:Z
+
+    .line 31
+    .line 32
+    add-int/2addr v0, v1
+
+    .line 33
+    mul-int/lit8 v0, v0, 0x1f
+
+    .line 34
+    .line 35
+    iget-boolean p0, p0, Lnq6;->h:Z
+
+    .line 36
+    .line 37
+    add-int/2addr v0, p0
+
+    .line 38
+    return v0
 .end method

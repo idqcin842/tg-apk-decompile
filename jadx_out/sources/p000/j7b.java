@@ -1,32 +1,37 @@
 package p000;
 
-import android.animation.ValueAnimator;
+import android.content.DialogInterface;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class j7b implements ValueAnimator.AnimatorUpdateListener {
+public final /* synthetic */ class j7b implements DialogInterface.OnDismissListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f33430a;
+    public final /* synthetic */ byte f33464a;
 
     /* renamed from: b */
-    public final /* synthetic */ g8b f33431b;
+    public final /* synthetic */ r8b f33465b;
 
-    public /* synthetic */ j7b(g8b g8bVar, byte b) {
-        this.f33430a = b;
-        this.f33431b = g8bVar;
+    public /* synthetic */ j7b(r8b r8bVar, byte b) {
+        this.f33464a = b;
+        this.f33465b = r8bVar;
     }
 
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        byte b = this.f33430a;
-        g8b g8bVar = this.f33431b;
+    @Override // android.content.DialogInterface.OnDismissListener
+    public final void onDismiss(DialogInterface dialogInterface) {
+        byte b = this.f33464a;
+        r8b r8bVar = this.f33465b;
         switch (b) {
             case 0:
-                g8bVar.f20928d1.m17289m();
+                r8bVar.f65096b1.m999x(3, false);
+                r8bVar.f65160u0 = null;
                 break;
             default:
-                g8bVar.m8518n0();
+                g8b g8bVar = r8bVar.f65096b1;
+                if (g8bVar != null) {
+                    g8bVar.m999x(4, false);
+                    break;
+                }
                 break;
         }
     }

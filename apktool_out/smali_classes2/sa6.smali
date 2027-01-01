@@ -1,261 +1,305 @@
-.class public final synthetic Lsa6;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lorg/telegram/tgnet/RequestDelegate;
+.class public final Lsa6;
+.super La6;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Lsd6;
-
-.field public final synthetic c:Lorg/telegram/tgnet/TLRPC$auth_SentCode;
-
-.field public final synthetic d:Landroid/os/Bundle;
-
-.field public final synthetic e:Z
+.field public final synthetic a:Ldb6;
 
 
 # direct methods
-.method public synthetic constructor <init>(BLsd6;Landroid/os/Bundle;Lorg/telegram/tgnet/TLRPC$auth_SentCode;Z)V
+.method public constructor <init>(Ldb6;)V
     .locals 0
 
     .line 1
-    iput-byte p1, p0, Lsa6;->a:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p2, p0, Lsa6;->b:Lsd6;
-
     .line 4
+    iput-object p1, p0, Lsa6;->a:Ldb6;
+
     .line 5
-    iput-object p4, p0, Lsa6;->c:Lorg/telegram/tgnet/TLRPC$auth_SentCode;
-
     .line 6
-    .line 7
-    iput-object p3, p0, Lsa6;->d:Landroid/os/Bundle;
-
-    .line 8
-    .line 9
-    iput-boolean p5, p0, Lsa6;->e:Z
-
-    .line 10
-    .line 11
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 12
-    .line 13
-    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final run(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
+.method public final b(I)V
     .locals 8
 
     .line 1
-    iget-byte p2, p0, Lsa6;->a:B
+    const-string v0, ","
 
     .line 2
     .line 3
-    const/4 v0, 0x0
+    const-string v1, "geo:"
 
     .line 4
-    const/4 v1, 0x1
-
     .line 5
-    packed-switch p2, :pswitch_data_0
+    const/4 v2, -0x1
 
     .line 6
+    iget-object p0, p0, Lsa6;->a:Ldb6;
+
     .line 7
     .line 8
-    instance-of p1, p1, Lorg/telegram/tgnet/TLRPC$TL_boolTrue;
+    if-ne p1, v2, :cond_0
 
     .line 9
     .line 10
-    iget-object v4, p0, Lsa6;->b:Lsd6;
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->finishFragment()V
 
     .line 11
     .line 12
-    iget-object v6, p0, Lsa6;->c:Lorg/telegram/tgnet/TLRPC$auth_SentCode;
-
     .line 13
+    return-void
+
     .line 14
-    iget-object v5, p0, Lsa6;->d:Landroid/os/Bundle;
+    :cond_0
+    const/4 v2, 0x1
 
     .line 15
+    if-ne p1, v2, :cond_1
+
     .line 16
-    if-eqz p1, :cond_0
-
     .line 17
-    .line 18
-    invoke-virtual {v4, v0, v1}, Lsd6;->v1(ZZ)V
+    :try_start_0
+    iget-object p1, p0, Ldb6;->M0:Lh27;
 
+    .line 18
     .line 19
+    iget-object p1, p1, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
+
     .line 20
     .line 21
-    iput-boolean v0, v4, Lsd6;->r0:Z
+    iget-object p1, p1, Lorg/telegram/tgnet/TLRPC$Message;->media:Lorg/telegram/tgnet/TLRPC$MessageMedia;
 
     .line 22
     .line 23
-    iget-object p1, v6, Lorg/telegram/tgnet/TLRPC$auth_SentCode;->type:Lorg/telegram/tgnet/TLRPC$auth_SentCodeType;
+    iget-object p1, p1, Lorg/telegram/tgnet/TLRPC$MessageMedia;->geo:Lkpb;
 
     .line 24
     .line 25
-    iput-boolean v1, p1, Lorg/telegram/tgnet/TLRPC$auth_SentCodeType;->verifiedFirebase:Z
+    iget-wide v2, p1, Lkpb;->lat:D
 
     .line 26
     .line 27
-    new-instance v2, Lta6;
+    iget-wide v4, p1, Lkpb;->_long:D
 
     .line 28
     .line 29
-    const/4 v3, 0x1
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getParentActivity()Landroid/app/Activity;
 
     .line 30
-    iget-boolean v7, p0, Lsa6;->e:Z
-
     .line 31
     .line 32
-    invoke-direct/range {v2 .. v7}, Lta6;-><init>(BLsd6;Landroid/os/Bundle;Lorg/telegram/tgnet/TLRPC$auth_SentCode;Z)V
+    move-result-object p0
 
     .line 33
+    new-instance p1, Landroid/content/Intent;
+
     .line 34
     .line 35
-    invoke-static {v2}, Lnl;->e3(Ljava/lang/Runnable;)V
+    const-string v6, "android.intent.action.VIEW"
 
     .line 36
     .line 37
-    .line 38
-    goto :goto_0
+    new-instance v7, Ljava/lang/StringBuilder;
 
+    .line 38
     .line 39
-    :cond_0
-    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-direct {v7, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 40
     .line 41
     .line 42
-    const-string p0, "{PLAYINTEGRITY_REQUESTFIREBASESMS_FALSE} Resend firebase sms because auth.requestFirebaseSms = false"
+    invoke-virtual {v7, v2, v3}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
 
     .line 43
     .line 44
-    invoke-static {p0}, Lf84;->b(Ljava/lang/String;)V
-
     .line 45
+    invoke-virtual {v7, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 46
     .line 47
-    const-string p0, "PLAYINTEGRITY_REQUESTFIREBASESMS_FALSE"
-
     .line 48
-    .line 49
-    invoke-virtual {v4, v5, v6, p0}, Lsd6;->E1(Landroid/os/Bundle;Lorg/telegram/tgnet/TLRPC$auth_SentCode;Ljava/lang/String;)V
+    invoke-virtual {v7, v4, v5}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
 
+    .line 49
     .line 50
     .line 51
-    .line 52
-    :goto_0
-    return-void
+    const-string v1, "?q="
 
+    .line 52
     .line 53
-    :pswitch_0
-    instance-of p1, p1, Lorg/telegram/tgnet/TLRPC$TL_boolTrue;
+    invoke-virtual {v7, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 54
     .line 55
-    iget-object v4, p0, Lsa6;->b:Lsd6;
-
     .line 56
-    .line 57
-    iget-object v6, p0, Lsa6;->c:Lorg/telegram/tgnet/TLRPC$auth_SentCode;
+    invoke-virtual {v7, v2, v3}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
 
+    .line 57
     .line 58
     .line 59
-    iget-object v5, p0, Lsa6;->d:Landroid/os/Bundle;
+    invoke-virtual {v7, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 60
     .line 61
-    if-eqz p1, :cond_1
-
     .line 62
-    .line 63
-    invoke-virtual {v4, v0, v1}, Lsd6;->v1(ZZ)V
+    invoke-virtual {v7, v4, v5}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
 
+    .line 63
     .line 64
     .line 65
-    .line 66
-    iput-boolean v0, v4, Lsd6;->r0:Z
+    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
+    .line 66
     .line 67
     .line 68
-    iget-object p1, v6, Lorg/telegram/tgnet/TLRPC$auth_SentCode;->type:Lorg/telegram/tgnet/TLRPC$auth_SentCodeType;
+    move-result-object v0
 
     .line 69
-    .line 70
-    iput-boolean v1, p1, Lorg/telegram/tgnet/TLRPC$auth_SentCodeType;->verifiedFirebase:Z
+    invoke-static {v0}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
 
+    .line 70
     .line 71
     .line 72
-    new-instance v2, Lta6;
+    move-result-object v0
 
     .line 73
+    invoke-direct {p1, v6, v0}, Landroid/content/Intent;-><init>(Ljava/lang/String;Landroid/net/Uri;)V
+
     .line 74
-    const/4 v3, 0x0
-
     .line 75
-    iget-boolean v7, p0, Lsa6;->e:Z
-
     .line 76
-    .line 77
-    invoke-direct/range {v2 .. v7}, Lta6;-><init>(BLsd6;Landroid/os/Bundle;Lorg/telegram/tgnet/TLRPC$auth_SentCode;Z)V
+    invoke-virtual {p0, p1}, Landroid/app/Activity;->startActivity(Landroid/content/Intent;)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
+    .line 77
     .line 78
     .line 79
+    return-void
+
     .line 80
-    invoke-static {v2}, Lnl;->e3(Ljava/lang/Runnable;)V
+    :catch_0
+    move-exception p0
 
     .line 81
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
+
     .line 82
     .line 83
-    goto :goto_1
-
     .line 84
-    :cond_1
-    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    return-void
 
     .line 85
+    :cond_1
+    const/4 v0, 0x5
+
     .line 86
+    const/4 v1, 0x0
+
     .line 87
-    const-string p0, "{SAFETYNET_REQUESTFIREBASESMS_FALSE} Resend firebase sms because auth.requestFirebaseSms = false"
+    if-ne p1, v0, :cond_2
 
     .line 88
     .line 89
-    invoke-static {p0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-virtual {p0, v1}, Ldb6;->K0(Z)V
 
     .line 90
     .line 91
     .line 92
-    const-string p0, "SAFETYNET_REQUESTFIREBASESMS_FALSE"
+    return-void
 
     .line 93
+    :cond_2
+    const/4 v0, 0x6
+
     .line 94
-    invoke-virtual {v4, v5, v6, p0}, Lsd6;->E1(Landroid/os/Bundle;Lorg/telegram/tgnet/TLRPC$auth_SentCode;Ljava/lang/String;)V
+    if-ne p1, v0, :cond_3
 
     .line 95
     .line 96
+    const/4 p1, 0x0
+
     .line 97
-    :goto_1
-    return-void
+    invoke-virtual {p0, p1}, Ldb6;->J0(Lya6;)V
 
     .line 98
-    nop
-
     .line 99
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 100
+    return-void
+
+    .line 101
+    :cond_3
+    const/4 v0, 0x4
+
+    .line 102
+    const/4 v3, 0x3
+
+    .line 103
+    const/4 v4, 0x2
+
+    .line 104
+    if-eq p1, v4, :cond_4
+
+    .line 105
+    .line 106
+    if-eq p1, v3, :cond_4
+
+    .line 107
+    .line 108
+    if-ne p1, v0, :cond_7
+
+    .line 109
+    .line 110
+    :cond_4
+    iget-object v5, p0, Ldb6;->I:Lr05;
+
+    .line 111
+    .line 112
+    if-eqz v5, :cond_7
+
+    .line 113
+    .line 114
+    invoke-virtual {p0}, Ldb6;->L0()V
+
+    .line 115
+    .line 116
+    .line 117
+    iget-object p0, p0, Ldb6;->I:Lr05;
+
+    .line 118
+    .line 119
+    if-eq p1, v3, :cond_6
+
+    .line 120
+    .line 121
+    if-ne p1, v0, :cond_5
+
+    .line 122
+    .line 123
+    move v2, v4
+
+    .line 124
+    goto :goto_0
+
+    .line 125
+    :cond_5
+    move v2, v1
+
+    .line 126
+    :cond_6
+    :goto_0
+    invoke-virtual {p0, v2}, Lr05;->j(I)V
+
+    .line 127
+    .line 128
+    .line 129
+    :cond_7
+    return-void
 .end method

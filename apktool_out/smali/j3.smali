@@ -1,6 +1,6 @@
 .class public final Lj3;
 .super Lb3;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/util/ListIterator;
@@ -89,11 +89,11 @@
 
     .line 15
     .line 16
-    check-cast p0, Lye7;
+    check-cast p0, Lx2;
 
     .line 17
     .line 18
-    iget p1, p0, Lye7;->f:I
+    iget p1, p0, Lx2;->f:I
 
     .line 19
     .line 20
@@ -101,7 +101,7 @@
 
     .line 21
     .line 22
-    iput p1, p0, Lye7;->f:I
+    iput p1, p0, Lx2;->f:I
 
     .line 23
     .line 24
@@ -109,7 +109,7 @@
 
     .line 25
     .line 26
-    invoke-virtual {v0}, Lk3;->h()V
+    invoke-virtual {v0}, Lk3;->c()V
 
     .line 27
     .line 28

@@ -1,11 +1,8 @@
 package p000;
 
-import java.lang.annotation.Retention;
-import java.lang.annotation.RetentionPolicy;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-@Retention(RetentionPolicy.RUNTIME)
-/* loaded from: classes.dex */
-public @interface rp7 {
-    dz5 value();
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public interface rp7 {
+    /* renamed from: b */
+    void mo4882b(int i);
 }

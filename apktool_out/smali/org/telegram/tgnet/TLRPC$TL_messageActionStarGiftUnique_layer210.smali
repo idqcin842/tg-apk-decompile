@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique_layer210;
-.super Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lx2c;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -18,12 +18,16 @@
 .field public static final constructor:I = 0x2e3ae60e
 
 
+# instance fields
+.field private resale_stars:J
+
+
 # direct methods
 .method public constructor <init>()V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;-><init>()V
+    invoke-direct {p0}, Lzzb;-><init>()V
 
     .line 2
     .line 3
@@ -45,7 +49,7 @@
     move-result v0
 
     .line 5
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->flags:I
+    iput v0, p0, Lzzb;->flags:I
 
     .line 6
     .line 7
@@ -60,11 +64,11 @@
     move-result v0
 
     .line 12
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;->upgrade:Z
+    iput-boolean v0, p0, Lx2c;->upgrade:Z
 
     .line 13
     .line 14
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->flags:I
+    iget v0, p0, Lzzb;->flags:I
 
     .line 15
     .line 16
@@ -79,11 +83,11 @@
     move-result v0
 
     .line 21
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;->transferred:Z
+    iput-boolean v0, p0, Lx2c;->transferred:Z
 
     .line 22
     .line 23
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->flags:I
+    iget v0, p0, Lzzb;->flags:I
 
     .line 24
     .line 25
@@ -98,11 +102,11 @@
     move-result v0
 
     .line 30
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;->saved:Z
+    iput-boolean v0, p0, Lx2c;->saved:Z
 
     .line 31
     .line 32
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->flags:I
+    iget v0, p0, Lzzb;->flags:I
 
     .line 33
     .line 34
@@ -118,7 +122,7 @@
     move-result v0
 
     .line 40
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;->refunded:Z
+    iput-boolean v0, p0, Lx2c;->refunded:Z
 
     .line 41
     .line 42
@@ -138,11 +142,11 @@
     move-result-object v0
 
     .line 50
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;->gift:Lorg/telegram/tgnet/tl/TL_stars$StarGift;
+    iput-object v0, p0, Lx2c;->gift:Lorg/telegram/tgnet/tl/TL_stars$StarGift;
 
     .line 51
     .line 52
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->flags:I
+    iget v0, p0, Lzzb;->flags:I
 
     .line 53
     .line 54
@@ -170,12 +174,12 @@
     move-result v0
 
     .line 66
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;->can_export_at:I
+    iput v0, p0, Lx2c;->can_export_at:I
 
     .line 67
     .line 68
     :cond_0
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->flags:I
+    iget v0, p0, Lzzb;->flags:I
 
     .line 69
     .line 70
@@ -203,12 +207,12 @@
     move-result-wide v0
 
     .line 82
-    iput-wide v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;->transfer_stars:J
+    iput-wide v0, p0, Lx2c;->transfer_stars:J
 
     .line 83
     .line 84
     :cond_1
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->flags:I
+    iget v0, p0, Lzzb;->flags:I
 
     .line 85
     .line 86
@@ -236,7 +240,7 @@
     move-result v0
 
     .line 98
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$Peer;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$Peer;
+    invoke-static {p1, v0, p2}, Lu6c;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lu6c;
 
     .line 99
     .line 100
@@ -244,12 +248,12 @@
     move-result-object v0
 
     .line 102
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;->from_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iput-object v0, p0, Lx2c;->from_id:Lu6c;
 
     .line 103
     .line 104
     :cond_2
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->flags:I
+    iget v0, p0, Lzzb;->flags:I
 
     .line 105
     .line 106
@@ -277,7 +281,7 @@
     move-result v0
 
     .line 118
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$Peer;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$Peer;
+    invoke-static {p1, v0, p2}, Lu6c;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lu6c;
 
     .line 119
     .line 120
@@ -285,7 +289,7 @@
     move-result-object v0
 
     .line 122
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;->peer:Lorg/telegram/tgnet/TLRPC$Peer;
+    iput-object v0, p0, Lx2c;->peer:Lu6c;
 
     .line 123
     .line 124
@@ -297,12 +301,12 @@
     move-result-wide v0
 
     .line 128
-    iput-wide v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;->saved_id:J
+    iput-wide v0, p0, Lx2c;->saved_id:J
 
     .line 129
     .line 130
     :cond_3
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->flags:I
+    iget v0, p0, Lzzb;->flags:I
 
     .line 131
     .line 132
@@ -330,12 +334,12 @@
     move-result-wide v0
 
     .line 144
-    iput-wide v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;->resale_stars:J
+    iput-wide v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique_layer210;->resale_stars:J
 
     .line 145
     .line 146
     :cond_4
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->flags:I
+    iget v0, p0, Lzzb;->flags:I
 
     .line 147
     .line 148
@@ -363,12 +367,12 @@
     move-result v0
 
     .line 160
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;->can_transfer_at:I
+    iput v0, p0, Lx2c;->can_transfer_at:I
 
     .line 161
     .line 162
     :cond_5
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->flags:I
+    iget v0, p0, Lzzb;->flags:I
 
     .line 163
     .line 164
@@ -396,7 +400,7 @@
     move-result p1
 
     .line 176
-    iput p1, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;->can_resell_at:I
+    iput p1, p0, Lx2c;->can_resell_at:I
 
     .line 177
     .line 178
@@ -418,14 +422,14 @@
     .line 5
     .line 6
     .line 7
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->flags:I
+    iget v0, p0, Lzzb;->flags:I
 
     .line 8
     .line 9
     const/4 v1, 0x1
 
     .line 10
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;->upgrade:Z
+    iget-boolean v2, p0, Lx2c;->upgrade:Z
 
     .line 11
     .line 12
@@ -437,14 +441,14 @@
     move-result v0
 
     .line 16
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->flags:I
+    iput v0, p0, Lzzb;->flags:I
 
     .line 17
     .line 18
     const/4 v1, 0x2
 
     .line 19
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;->transferred:Z
+    iget-boolean v2, p0, Lx2c;->transferred:Z
 
     .line 20
     .line 21
@@ -456,14 +460,14 @@
     move-result v0
 
     .line 25
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->flags:I
+    iput v0, p0, Lzzb;->flags:I
 
     .line 26
     .line 27
     const/4 v1, 0x4
 
     .line 28
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;->saved:Z
+    iget-boolean v2, p0, Lx2c;->saved:Z
 
     .line 29
     .line 30
@@ -475,7 +479,7 @@
     move-result v0
 
     .line 34
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->flags:I
+    iput v0, p0, Lzzb;->flags:I
 
     .line 35
     .line 36
@@ -483,7 +487,7 @@
 
     .line 37
     .line 38
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;->refunded:Z
+    iget-boolean v2, p0, Lx2c;->refunded:Z
 
     .line 39
     .line 40
@@ -495,7 +499,7 @@
     move-result v0
 
     .line 44
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->flags:I
+    iput v0, p0, Lzzb;->flags:I
 
     .line 45
     .line 46
@@ -504,7 +508,7 @@
     .line 47
     .line 48
     .line 49
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;->gift:Lorg/telegram/tgnet/tl/TL_stars$StarGift;
+    iget-object v0, p0, Lx2c;->gift:Lorg/telegram/tgnet/tl/TL_stars$StarGift;
 
     .line 50
     .line 51
@@ -513,7 +517,7 @@
     .line 52
     .line 53
     .line 54
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->flags:I
+    iget v0, p0, Lzzb;->flags:I
 
     .line 55
     .line 56
@@ -533,7 +537,7 @@
 
     .line 63
     .line 64
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;->can_export_at:I
+    iget v0, p0, Lx2c;->can_export_at:I
 
     .line 65
     .line 66
@@ -543,7 +547,7 @@
     .line 68
     .line 69
     :cond_0
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->flags:I
+    iget v0, p0, Lzzb;->flags:I
 
     .line 70
     .line 71
@@ -563,7 +567,7 @@
 
     .line 78
     .line 79
-    iget-wide v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;->transfer_stars:J
+    iget-wide v0, p0, Lx2c;->transfer_stars:J
 
     .line 80
     .line 81
@@ -573,7 +577,7 @@
     .line 83
     .line 84
     :cond_1
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->flags:I
+    iget v0, p0, Lzzb;->flags:I
 
     .line 85
     .line 86
@@ -593,7 +597,7 @@
 
     .line 93
     .line 94
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;->from_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object v0, p0, Lx2c;->from_id:Lu6c;
 
     .line 95
     .line 96
@@ -603,7 +607,7 @@
     .line 98
     .line 99
     :cond_2
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->flags:I
+    iget v0, p0, Lzzb;->flags:I
 
     .line 100
     .line 101
@@ -623,7 +627,7 @@
 
     .line 108
     .line 109
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;->peer:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object v0, p0, Lx2c;->peer:Lu6c;
 
     .line 110
     .line 111
@@ -632,7 +636,7 @@
     .line 112
     .line 113
     .line 114
-    iget-wide v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;->saved_id:J
+    iget-wide v0, p0, Lx2c;->saved_id:J
 
     .line 115
     .line 116
@@ -642,7 +646,7 @@
     .line 118
     .line 119
     :cond_3
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->flags:I
+    iget v0, p0, Lzzb;->flags:I
 
     .line 120
     .line 121
@@ -662,7 +666,7 @@
 
     .line 128
     .line 129
-    iget-wide v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;->resale_stars:J
+    iget-wide v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique_layer210;->resale_stars:J
 
     .line 130
     .line 131
@@ -672,7 +676,7 @@
     .line 133
     .line 134
     :cond_4
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->flags:I
+    iget v0, p0, Lzzb;->flags:I
 
     .line 135
     .line 136
@@ -692,7 +696,7 @@
 
     .line 143
     .line 144
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;->can_transfer_at:I
+    iget v0, p0, Lx2c;->can_transfer_at:I
 
     .line 145
     .line 146
@@ -702,7 +706,7 @@
     .line 148
     .line 149
     :cond_5
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->flags:I
+    iget v0, p0, Lzzb;->flags:I
 
     .line 150
     .line 151
@@ -722,7 +726,7 @@
 
     .line 158
     .line 159
-    iget p0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftUnique;->can_resell_at:I
+    iget p0, p0, Lx2c;->can_resell_at:I
 
     .line 160
     .line 161

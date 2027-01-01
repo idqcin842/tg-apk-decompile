@@ -1,121 +1,126 @@
 package p000;
 
-import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
-import sun.misc.Unsafe;
+import java.io.IOException;
+import java.nio.ByteBuffer;
+import java.util.ArrayList;
+import java.util.Collections;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class sf7 extends a2a implements qf7 {
+public final class sf7 implements oh7 {
 
     /* renamed from: h */
-    public static final /* synthetic */ AtomicReferenceFieldUpdater f66492h = AtomicReferenceFieldUpdater.newUpdater(sf7.class, Object.class, "owner$volatile");
+    public static final s79 f69308h;
 
-    /* renamed from: i */
-    public static final /* synthetic */ long f66493i = AbstractC1556sx.f67886a.objectFieldOffset(sf7.class.getDeclaredField("owner$volatile"));
-    private volatile /* synthetic */ Object owner$volatile = acd.f1455a;
+    /* renamed from: n */
+    public static final s79 f69309n;
+
+    /* renamed from: a */
+    public final v94 f69310a;
+
+    /* renamed from: b */
+    public final m7a f69311b;
 
     /* renamed from: c */
-    public final Object m24682c(ju2 ju2Var) {
-        boolean m24683d = m24683d();
-        k5c k5cVar = k5c.f35904a;
-        if (!m24683d) {
-            u71 m5871a = dqd.m5871a(ske.m24778a(ju2Var));
-            try {
-                m157a(new rf7(this, m5871a));
-                Object m26403q = m5871a.m26403q();
-                fv2 fv2Var = fv2.f19799a;
-                if (m26403q != fv2Var) {
-                    m26403q = k5cVar;
-                }
-                if (m26403q == fv2Var) {
-                    return m26403q;
-                }
-            } catch (Throwable th) {
-                m5871a.m26411z();
-                throw th;
-            }
-        }
-        return k5cVar;
-    }
+    public final vf7 f69312c;
 
     /* renamed from: d */
-    public final boolean m24683d() {
-        sf7 sf7Var;
-        while (true) {
-            Unsafe unsafe = AbstractC1556sx.f67886a;
-            long j = a2a.f224e;
-            int intVolatile = unsafe.getIntVolatile(this, j);
-            if (intVolatile > 1) {
-                while (true) {
-                    Unsafe unsafe2 = AbstractC1556sx.f67886a;
-                    long j2 = a2a.f224e;
-                    int intVolatile2 = unsafe2.getIntVolatile(this, j2);
-                    if (intVolatile2 <= 1) {
-                        sf7Var = this;
-                        break;
-                    }
-                    sf7 sf7Var2 = this;
-                    sf7Var = sf7Var2;
-                    if (!unsafe2.compareAndSwapInt(sf7Var2, j2, intVolatile2, 1)) {
-                        this = sf7Var;
-                    }
-                }
-            } else {
-                sf7Var = this;
-                if (intVolatile <= 0) {
-                    return false;
-                }
-                if (unsafe.compareAndSwapInt(sf7Var, j, intVolatile, intVolatile - 1)) {
-                    unsafe.putObjectVolatile(sf7Var, f66493i, (Object) null);
-                    return true;
-                }
-            }
-            this = sf7Var;
-        }
-    }
+    public final ArrayList f69313d;
 
     /* renamed from: e */
-    public final void m24684e(Object obj) {
-        while (true) {
-            Unsafe unsafe = AbstractC1556sx.f67886a;
-            if (Math.max(unsafe.getIntVolatile(this, a2a.f224e), 0) != 0) {
-                wdb.m29485b("This mutex is not locked");
-                return;
-            }
-            long j = f66493i;
-            Object objectVolatile = unsafe.getObjectVolatile(this, j);
-            zs5 zs5Var = acd.f1455a;
-            if (objectVolatile != zs5Var) {
-                if (objectVolatile != obj && obj != null) {
-                    throw new IllegalStateException(("This mutex is locked by " + objectVolatile + ", but " + obj + " is expected").toString());
+    public final ArrayList f69314e;
+
+    /* renamed from: f */
+    public int f69315f;
+
+    static {
+        hk4 hk4Var = kn5.f38170b;
+        Object[] objArr = {"video/av01", "video/3gpp", "video/avc", "video/hevc", "video/mp4v-es", "video/x-vnd.on2.vp9", "video/apv", "video/dolby-vision"};
+        zfh.m34067a(8, objArr);
+        f69308h = kn5.m14647o(8, objArr);
+        Object[] objArr2 = {"audio/mp4a-latm", "audio/3gpp", "audio/amr-wb", "audio/opus", "audio/vorbis", "audio/raw", "audio/iamf"};
+        zfh.m34067a(7, objArr2);
+        f69309n = kn5.m14647o(7, objArr2);
+    }
+
+    public sf7(v94 v94Var) {
+        this.f69310a = v94Var;
+        m7a m7aVar = new m7a((byte) 10);
+        this.f69311b = m7aVar;
+        this.f69312c = new vf7(v94Var, m7aVar);
+        this.f69313d = new ArrayList();
+        this.f69314e = new ArrayList();
+    }
+
+    @Override // java.lang.AutoCloseable
+    public final void close() {
+        ph7 ph7Var;
+        try {
+            byte[] bArr = new byte[8];
+            int i = 7;
+            while (true) {
+                if (i < 0) {
+                    break;
                 }
-                while (true) {
-                    Unsafe unsafe2 = AbstractC1556sx.f67886a;
-                    sf7 sf7Var = this;
-                    if (unsafe2.compareAndSwapObject(sf7Var, f66493i, objectVolatile, zs5Var)) {
-                        sf7Var.m158b();
-                        return;
-                    } else {
-                        if (unsafe2.getObjectVolatile(sf7Var, j) != objectVolatile) {
-                            this = sf7Var;
-                            break;
-                        }
-                        this = sf7Var;
-                    }
-                }
+                bArr[i] = 0;
+                i--;
             }
+            fhh.m7046f(bArr.length == 8);
+            this.f69312c.m30086b();
+            ph7Var = null;
+        } catch (IOException e) {
+            ph7Var = new ph7("Failed to finish writing data", e);
+        }
+        try {
+            this.f69310a.close();
+        } catch (IOException e2) {
+            if (ph7Var == null) {
+                ph7Var = new ph7("Failed to close output stream", e2);
+            } else {
+                y0g.m32561e("Mp4Muxer", "Failed to close output stream", e2);
+            }
+        }
+        if (ph7Var != null) {
+            throw ph7Var;
         }
     }
 
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("Mutex@");
-        sb.append(b53.m2262a(this));
-        sb.append("[isLocked=");
-        Unsafe unsafe = AbstractC1556sx.f67886a;
-        sb.append(Math.max(unsafe.getIntVolatile(this, a2a.f224e), 0) == 0);
-        sb.append(",owner=");
-        sb.append(unsafe.getObjectVolatile(this, f66493i));
-        sb.append(']');
-        return sb.toString();
+    @Override // p000.oh7
+    /* renamed from: g */
+    public final void mo3878g(od7 od7Var) {
+        fhh.m7045e("Unsupported metadata", ofh.m18594a(od7Var));
+        this.f69311b.m16203l(od7Var);
+    }
+
+    @Override // p000.oh7
+    /* renamed from: h */
+    public final void mo3879h(int i, ByteBuffer byteBuffer, my0 my0Var) {
+        ArrayList arrayList = this.f69313d;
+        fhh.m7045e("Track id is invalid", i < arrayList.size());
+        byteBuffer.getClass();
+        int i2 = my0Var.f45331b;
+        fhh.m7046f(byteBuffer.remaining() == i2);
+        jle jleVar = (jle) arrayList.get(i);
+        try {
+            if (this.f69314e.contains(jleVar)) {
+                throw null;
+            }
+            this.f69312c.m30092h(jleVar, byteBuffer, my0Var);
+        } catch (IOException e) {
+            throw new ph7("Failed to write sample for presentationTimeUs=" + my0Var.f45330a + ", size=" + i2, e);
+        }
+    }
+
+    @Override // p000.oh7
+    /* renamed from: k */
+    public final int mo3880k(nl4 nl4Var) {
+        int i = this.f69315f;
+        this.f69315f = i + 1;
+        jle jleVar = new jle(i, nl4Var);
+        ArrayList arrayList = this.f69312c.f78780c;
+        arrayList.add(jleVar);
+        Collections.sort(arrayList, new lh6((byte) 28));
+        this.f69313d.add(jleVar);
+        return i;
     }
 }

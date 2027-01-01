@@ -1,303 +1,428 @@
-.class public final synthetic Li0b;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.class public final Li0b;
+.super Lsre;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Lorg/telegram/ui/StickersActivity;
-
-.field public final synthetic c:Lorg/telegram/tgnet/TLRPC$TL_messages_stickerSet;
+# static fields
+.field public static final synthetic b:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lorg/telegram/ui/StickersActivity;Lorg/telegram/tgnet/TLRPC$TL_messages_stickerSet;B)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    iput-byte p3, p0, Li0b;->a:B
+    new-instance v0, Li0b;
 
     .line 2
     .line 3
-    iput-object p1, p0, Li0b;->b:Lorg/telegram/ui/StickersActivity;
+    invoke-direct {v0}, Lsre;-><init>()V
 
     .line 4
     .line 5
-    iput-object p2, p0, Li0b;->c:Lorg/telegram/tgnet/TLRPC$TL_messages_stickerSet;
-
     .line 6
-    .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-static {v0}, Lsre;->h(Lsre;)V
 
+    .line 7
     .line 8
     .line 9
-    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 3
+.method public final a(Lo59;Landroid/view/View;Ltre;)V
+    .locals 1
 
     .line 1
-    iget-byte v0, p0, Li0b;->a:B
+    check-cast p2, Lj0b;
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    const/4 p0, 0x0
+
+    .line 4
+    const/4 v0, 0x1
+
+    .line 5
+    if-eqz p3, :cond_0
+
+    .line 6
+    .line 7
+    iget-boolean p3, p3, Ltre;->e:Z
+
+    .line 8
+    .line 9
+    if-eqz p3, :cond_0
+
+    .line 10
+    .line 11
+    move p3, v0
+
+    .line 12
+    goto :goto_0
+
+    .line 13
+    :cond_0
+    move p3, p0
+
+    .line 14
+    :goto_0
+    invoke-virtual {p2, p3, v0}, Lj0b;->b(ZZ)V
+
+    .line 15
+    .line 16
+    .line 17
+    instance-of p3, p1, Lite;
+
+    .line 18
+    .line 19
+    if-eqz p3, :cond_1
+
+    .line 20
+    .line 21
+    check-cast p1, Lite;
+
+    .line 22
+    .line 23
+    iget-boolean p1, p1, Lite;->n3:Z
+
+    .line 24
+    .line 25
+    if-eqz p1, :cond_1
+
+    .line 26
+    .line 27
+    move p0, v0
+
+    .line 28
+    :cond_1
+    invoke-virtual {p2, p0}, Lj0b;->c(Z)V
+
+    .line 29
+    .line 30
+    .line 31
+    return-void
+.end method
+
+.method public final b(Landroid/view/View;Ltre;ZLdte;Lite;)V
+    .locals 3
+
+    .line 1
+    iget p0, p4, Ldte;->f:I
+
+    .line 2
+    .line 3
+    check-cast p1, Lj0b;
 
     .line 4
     .line 5
+    iget-object p4, p2, Ltre;->H:Ljava/lang/Object;
+
     .line 6
-    iget-object v0, p0, Li0b;->b:Lorg/telegram/ui/StickersActivity;
-
     .line 7
-    .line 8
-    iget-object p0, p0, Li0b;->c:Lorg/telegram/tgnet/TLRPC$TL_messages_stickerSet;
+    check-cast p4, Lorg/telegram/tgnet/TLRPC$TL_messages_stickerSet;
 
+    .line 8
     .line 9
+    const/4 v0, 0x0
+
     .line 10
-    invoke-virtual {v0, p0}, Lorg/telegram/ui/StickersActivity;->i0(Lorg/telegram/tgnet/TLRPC$TL_messages_stickerSet;)V
+    invoke-virtual {p1, p4, p3, v0}, Lj0b;->d(Lorg/telegram/tgnet/TLRPC$TL_messages_stickerSet;ZZ)V
 
     .line 11
     .line 12
     .line 13
-    return-void
+    iget-boolean p3, p2, Ltre;->e:Z
 
     .line 14
-    :pswitch_0
-    iget-object v0, p0, Li0b;->b:Lorg/telegram/ui/StickersActivity;
-
     .line 15
-    .line 16
-    iget-object p0, p0, Li0b;->c:Lorg/telegram/tgnet/TLRPC$TL_messages_stickerSet;
+    invoke-virtual {p1, p3, v0}, Lj0b;->b(ZZ)V
 
+    .line 16
     .line 17
     .line 18
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-boolean p3, p5, Lite;->n3:Z
 
     .line 19
     .line 20
-    .line 21
-    :try_start_0
-    new-instance v1, Landroid/content/Intent;
+    invoke-virtual {p1, p3}, Lj0b;->c(Z)V
 
+    .line 21
     .line 22
     .line 23
-    const-string v2, "android.intent.action.SEND"
+    iget-object p3, p2, Ltre;->E:Landroid/view/View$OnClickListener;
 
     .line 24
     .line 25
-    invoke-direct {v1, v2}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+    invoke-virtual {p1, p3}, Lj0b;->setOnOptionsClick(Landroid/view/View$OnClickListener;)V
 
     .line 26
     .line 27
     .line 28
-    const-string v2, "text/plain"
+    iget-object p3, p1, Lj0b;->H:Landroid/widget/TextView;
 
     .line 29
     .line 30
-    invoke-virtual {v1, v2}, Landroid/content/Intent;->setType(Ljava/lang/String;)Landroid/content/Intent;
+    iget-object p5, p2, Ltre;->F:Landroid/view/View$OnClickListener;
 
     .line 31
     .line 32
-    .line 33
-    const-string v2, "android.intent.extra.TEXT"
+    invoke-virtual {p3, p5}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
+    .line 33
     .line 34
     .line 35
-    invoke-virtual {v0, p0}, Lorg/telegram/ui/StickersActivity;->h0(Lorg/telegram/tgnet/TLRPC$TL_messages_stickerSet;)Ljava/lang/String;
+    iget-object p3, p1, Lj0b;->I:Landroid/widget/TextView;
 
     .line 36
     .line 37
-    .line 38
-    move-result-object p0
+    iget-object p5, p2, Ltre;->F:Landroid/view/View$OnClickListener;
 
+    .line 38
     .line 39
-    invoke-virtual {v1, v2, p0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+    invoke-virtual {p3, p5}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 40
     .line 41
     .line 42
-    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getParentActivity()Landroid/app/Activity;
+    iget-object p3, p1, Lj0b;->J:Lak8;
 
     .line 43
     .line 44
-    .line 45
-    move-result-object p0
+    iget-object p2, p2, Ltre;->F:Landroid/view/View$OnClickListener;
 
+    .line 45
     .line 46
-    const v0, 0x7f0fd67a
+    invoke-virtual {p3, p2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 47
     .line 48
     .line 49
-    const/4 v2, 0x0
+    iget-object p2, p4, Lorg/telegram/tgnet/TLRPC$messages_StickerSet;->set:Lorg/telegram/tgnet/TLRPC$StickerSet;
 
     .line 50
-    invoke-static {v0, v2}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
-
     .line 51
+    if-eqz p2, :cond_5
+
     .line 52
     .line 53
-    move-result-object v0
+    iget-boolean p2, p2, Lorg/telegram/tgnet/TLRPC$StickerSet;->emojis:Z
 
     .line 54
-    invoke-static {v1, v0}, Landroid/content/Intent;->createChooser(Landroid/content/Intent;Ljava/lang/CharSequence;)Landroid/content/Intent;
-
     .line 55
+    if-eqz p2, :cond_5
+
     .line 56
     .line 57
-    move-result-object v0
+    invoke-static {p0}, Ldq6;->e0(I)Ldq6;
 
     .line 58
-    const/16 v1, 0x1f4
-
     .line 59
     .line 60
-    invoke-virtual {p0, v0, v1}, Landroid/app/Activity;->startActivityForResult(Landroid/content/Intent;I)V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    move-result-object p2
 
     .line 61
+    iget-object p3, p4, Lorg/telegram/tgnet/TLRPC$messages_StickerSet;->set:Lorg/telegram/tgnet/TLRPC$StickerSet;
+
     .line 62
     .line 63
-    goto :goto_0
+    iget-wide v1, p3, Lorg/telegram/tgnet/TLRPC$StickerSet;->id:J
 
     .line 64
-    :catch_0
-    move-exception p0
-
     .line 65
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    const/4 p3, 0x1
 
     .line 66
+    invoke-virtual {p2, v1, v2, p3}, Ldq6;->E0(JZ)Z
+
     .line 67
     .line 68
-    :goto_0
-    return-void
-
     .line 69
-    :pswitch_1
-    iget-object v0, p0, Li0b;->b:Lorg/telegram/ui/StickersActivity;
+    move-result p2
 
     .line 70
-    .line 71
-    iget-object p0, p0, Li0b;->c:Lorg/telegram/tgnet/TLRPC$TL_messages_stickerSet;
+    invoke-static {p0}, Lsue;->h(I)Lsue;
 
+    .line 71
     .line 72
     .line 73
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    move-result-object p0
 
     .line 74
+    invoke-virtual {p0}, Lsue;->p()Z
+
     .line 75
     .line 76
-    :try_start_1
-    sget-object v1, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
-
     .line 77
+    move-result p0
+
     .line 78
-    const-string v2, "clipboard"
+    xor-int/lit8 p5, p0, 0x1
 
     .line 79
     .line 80
-    invoke-virtual {v1, v2}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+    if-nez p0, :cond_0
 
     .line 81
     .line 82
+    move p0, v0
+
     .line 83
-    move-result-object v1
+    :goto_0
+    iget-object v1, p4, Lorg/telegram/tgnet/TLRPC$messages_StickerSet;->documents:Ljava/util/ArrayList;
 
     .line 84
-    check-cast v1, Landroid/content/ClipboardManager;
-
     .line 85
-    .line 86
-    const-string v2, "label"
+    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
 
+    .line 86
     .line 87
     .line 88
-    invoke-virtual {v0, p0}, Lorg/telegram/ui/StickersActivity;->h0(Lorg/telegram/tgnet/TLRPC$TL_messages_stickerSet;)Ljava/lang/String;
+    move-result v1
 
     .line 89
+    if-ge p0, v1, :cond_1
+
     .line 90
     .line 91
-    move-result-object p0
+    iget-object v1, p4, Lorg/telegram/tgnet/TLRPC$messages_StickerSet;->documents:Ljava/util/ArrayList;
 
     .line 92
-    invoke-static {v2, p0}, Landroid/content/ClipData;->newPlainText(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Landroid/content/ClipData;
-
     .line 93
+    invoke-virtual {v1, p0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
     .line 94
     .line 95
-    move-result-object p0
-
     .line 96
-    invoke-virtual {v1, p0}, Landroid/content/ClipboardManager;->setPrimaryClip(Landroid/content/ClipData;)V
+    move-result-object v1
 
     .line 97
+    check-cast v1, Lorg/telegram/tgnet/TLRPC$Document;
+
     .line 98
     .line 99
-    invoke-static {v0}, La01;->j(Lorg/telegram/ui/ActionBar/e;)Lsz0;
+    invoke-static {v1}, Lh27;->z3(Lorg/telegram/tgnet/TLRPC$Document;)Z
 
     .line 100
     .line 101
     .line 102
-    move-result-object p0
+    move-result v1
 
     .line 103
-    invoke-virtual {p0}, Lsz0;->j()Lsz0;
-    :try_end_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
+    if-eqz v1, :cond_0
 
     .line 104
     .line 105
-    .line 106
-    goto :goto_1
+    add-int/lit8 p0, p0, 0x1
 
+    .line 106
     .line 107
-    :catch_1
-    move-exception p0
+    goto :goto_0
 
     .line 108
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    :cond_0
+    move v0, p5
 
     .line 109
+    :cond_1
+    if-eqz v0, :cond_2
+
     .line 110
     .line 111
-    :goto_1
-    return-void
+    if-eqz p2, :cond_4
 
     .line 112
-    :pswitch_2
-    iget-object v0, p0, Li0b;->b:Lorg/telegram/ui/StickersActivity;
-
     .line 113
+    iget-object p0, p4, Lorg/telegram/tgnet/TLRPC$messages_StickerSet;->set:Lorg/telegram/tgnet/TLRPC$StickerSet;
+
     .line 114
-    iget-object p0, p0, Li0b;->c:Lorg/telegram/tgnet/TLRPC$TL_messages_stickerSet;
-
     .line 115
-    .line 116
-    invoke-virtual {v0, p0}, Lorg/telegram/ui/StickersActivity;->j0(Lorg/telegram/tgnet/TLRPC$TL_messages_stickerSet;)V
+    iget-boolean p0, p0, Lorg/telegram/tgnet/TLRPC$StickerSet;->official:Z
 
+    .line 116
     .line 117
+    if-nez p0, :cond_4
+
     .line 118
     .line 119
-    return-void
+    const/4 p3, 0x2
 
     .line 120
-    nop
+    goto :goto_1
 
     .line 121
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    :cond_2
+    if-eqz p2, :cond_3
+
+    .line 122
+    .line 123
+    const/4 p3, 0x4
+
+    .line 124
+    goto :goto_1
+
+    .line 125
+    :cond_3
+    const/4 p3, 0x3
+
+    .line 126
+    :cond_4
+    :goto_1
+    invoke-virtual {p1, p3}, Lj0b;->e(I)V
+
+    .line 127
+    .line 128
+    .line 129
+    :cond_5
+    return-void
+.end method
+
+.method public final d(Landroid/content/Context;Lo59;ILs7e;)Landroid/view/View;
+    .locals 0
+
+    .line 1
+    new-instance p0, Lj0b;
+
+    .line 2
+    .line 3
+    const/4 p3, 0x1
+
+    .line 4
+    invoke-direct {p0, p1, p3}, Lj0b;-><init>(Landroid/content/Context;I)V
+
+    .line 5
+    .line 6
+    .line 7
+    instance-of p1, p2, Lite;
+
+    .line 8
+    .line 9
+    if-eqz p1, :cond_0
+
+    .line 10
+    .line 11
+    check-cast p2, Lite;
+
+    .line 12
+    .line 13
+    new-instance p1, Ld8;
+
+    .line 14
+    .line 15
+    const/4 p3, 0x7
+
+    .line 16
+    invoke-direct {p1, p2, p0, p3}, Ld8;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+
+    .line 17
+    .line 18
+    .line 19
+    invoke-virtual {p0, p1}, Lj0b;->setOnReorderButtonTouchListener(Landroid/view/View$OnTouchListener;)V
+
+    .line 20
+    .line 21
+    .line 22
+    :cond_0
+    return-object p0
 .end method

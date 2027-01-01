@@ -1,130 +1,173 @@
 package p000;
 
 import android.content.Context;
-import android.graphics.drawable.ShapeDrawable;
 import android.text.SpannableStringBuilder;
-import android.view.View;
-import android.widget.ImageView;
-import android.widget.TextView;
+import java.util.ArrayList;
 import org.telegram.messenger.web.R;
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_payments;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.tgnet.p005tl.TL_stars;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class kd1 extends f4c {
+public final /* synthetic */ class kd1 implements twe {
+
+    /* renamed from: a */
+    public final /* synthetic */ byte f37174a = 0;
 
     /* renamed from: b */
-    public static final /* synthetic */ int f36594b = 0;
+    public final /* synthetic */ long f37175b;
 
-    static {
-        f4c.m7194h(new kd1());
-    }
+    /* renamed from: c */
+    public final /* synthetic */ Object f37176c;
 
-    @Override // p000.f4c
-    /* renamed from: b */
-    public final void mo477b(View view, g4c g4cVar, boolean z, p5c p5cVar, u5c u5cVar) {
-        Object obj = g4cVar.f20489H;
-        if (!(obj instanceof TL_payments.connectedBotStarRef)) {
-            if (obj instanceof TL_payments.starRefProgram) {
-                ld1 ld1Var = (ld1) view;
-                TL_payments.starRefProgram starrefprogram = (TL_payments.starRefProgram) obj;
-                boolean z2 = g4cVar.f20508s;
-                TLRPC.User m5272X1 = d97.m5125s1(ld1Var.f39075a).m5272X1(Long.valueOf(starrefprogram.bot_id));
-                e90 e90Var = new e90((ckb) null);
-                e90Var.m6266q(m5272X1);
-                ld1Var.f39077c.m22579g(m5272X1, e90Var);
-                ld1Var.f39081h.setText(r7c.m23393r(m5272X1));
-                SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder();
-                if (starrefprogram.commission_permille > 0) {
-                    spannableStringBuilder.append((CharSequence) " d");
-                    mb4 mb4Var = new mb4();
-                    int i = gkb.f23898jk;
-                    mb4Var.f41789f = gkb.m9653w0(i, null);
-                    mb4Var.f41792r = i;
-                    mb4Var.f41793s = null;
-                    mb4Var.f41791n = true;
-                    mb4Var.f41794w = C0013ac.m732J0(starrefprogram.commission_permille);
-                    if (mb4Var.f41786c != null) {
-                        mb4Var.f41786c = null;
-                        mb4Var.m15488a();
-                    }
-                    spannableStringBuilder.setSpan(mb4Var, 1, 2, 33);
-                }
-                int i2 = starrefprogram.duration_months;
-                if (i2 == 0) {
-                    spannableStringBuilder.append((CharSequence) s76.m24195M0(2131748730, null));
-                } else if (i2 < 12 || i2 % 12 != 0) {
-                    spannableStringBuilder.append((CharSequence) s76.m24183G(i2, "Months", new Object[0]));
-                } else {
-                    spannableStringBuilder.append((CharSequence) s76.m24183G(i2 / 12, "Years", new Object[0]));
-                }
-                ld1Var.f39082n.setText(spannableStringBuilder);
-                ld1Var.f39083r.setVisibility(z2 ? 0 : 8);
-                ld1Var.f39078d.setVisibility(8);
-                ld1Var.f39080f.setVisibility(8);
-                ld1Var.f39079e.setVisibility(8);
-                ld1Var.f39084s = z;
-                ld1Var.setWillNotDraw(!z);
-                return;
-            }
-            return;
-        }
-        ld1 ld1Var2 = (ld1) view;
-        TL_payments.connectedBotStarRef connectedbotstarref = (TL_payments.connectedBotStarRef) obj;
-        boolean z3 = g4cVar.f20508s;
-        ckb ckbVar = ld1Var2.f39076b;
-        View view2 = ld1Var2.f39079e;
-        ImageView imageView = ld1Var2.f39080f;
-        TLRPC.User m5272X12 = d97.m5125s1(ld1Var2.f39075a).m5272X1(Long.valueOf(connectedbotstarref.bot_id));
-        e90 e90Var2 = new e90((ckb) null);
-        e90Var2.m6266q(m5272X12);
-        ld1Var2.f39077c.m22579g(m5272X12, e90Var2);
-        TextView textView = ld1Var2.f39081h;
-        textView.setText(xq3.m30930m(r7c.m23393r(m5272X12), textView.getPaint().getFontMetricsInt(), false, null, 0));
-        SpannableStringBuilder spannableStringBuilder2 = new SpannableStringBuilder();
-        if (connectedbotstarref.commission_permille > 0) {
-            spannableStringBuilder2.append((CharSequence) " d");
-            mb4 mb4Var2 = new mb4();
-            int i3 = gkb.f23898jk;
-            mb4Var2.f41789f = gkb.m9653w0(i3, null);
-            mb4Var2.f41792r = i3;
-            mb4Var2.f41793s = null;
-            mb4Var2.f41791n = true;
-            mb4Var2.f41794w = C0013ac.m732J0(connectedbotstarref.commission_permille);
-            if (mb4Var2.f41786c != null) {
-                mb4Var2.f41786c = null;
-                mb4Var2.m15488a();
-            }
-            spannableStringBuilder2.setSpan(mb4Var2, 1, 2, 33);
-        }
-        int i4 = connectedbotstarref.duration_months;
-        if (i4 == 0) {
-            spannableStringBuilder2.append((CharSequence) s76.m24195M0(2131748730, null));
-        } else if (i4 < 12 || i4 % 12 != 0) {
-            spannableStringBuilder2.append((CharSequence) s76.m24183G(i4, "Months", new Object[0]));
-        } else {
-            spannableStringBuilder2.append((CharSequence) s76.m24183G(i4 / 12, "Years", new Object[0]));
-        }
-        ld1Var2.f39082n.setText(spannableStringBuilder2);
-        ld1Var2.f39083r.setVisibility(z3 ? 0 : 8);
-        ld1Var2.f39078d.setVisibility(0);
-        imageView.setVisibility(0);
-        view2.setVisibility(0);
-        ShapeDrawable m9549K = gkb.m9549K(AbstractC1097nl.m16645M(9.665f), gkb.m9653w0(connectedbotstarref.revoked ? gkb.f23946lk : gkb.f23898jk, ckbVar));
-        alb m6683L = elb.m6683L(connectedbotstarref.revoked ? gkb.f23946lk : gkb.f23898jk);
-        view2.setBackground(m9549K);
-        elb.m6709j(view2, m9549K, m6683L, null, ckbVar);
-        imageView.setImageResource(connectedbotstarref.revoked ? R.drawable.msg_link_2 : R.drawable.msg_limit_links);
-        imageView.setScaleX(connectedbotstarref.revoked ? 0.8f : 0.6f);
-        imageView.setScaleY(connectedbotstarref.revoked ? 0.8f : 0.6f);
-        ld1Var2.f39084s = z;
-        ld1Var2.setWillNotDraw(!z);
-    }
-
-    @Override // p000.f4c
     /* renamed from: d */
-    public final View mo479d(Context context, h49 h49Var, int i, ckb ckbVar) {
-        return new ld1(i, ckbVar, context);
+    public final /* synthetic */ int f37177d;
+
+    /* renamed from: e */
+    public final /* synthetic */ Object f37178e;
+
+    /* renamed from: f */
+    public final /* synthetic */ Object f37179f;
+
+    /* renamed from: g */
+    public final /* synthetic */ Object f37180g;
+
+    public /* synthetic */ kd1(int i, long j, bv0 bv0Var, hmb hmbVar, s7e s7eVar, Context context) {
+        this.f37177d = i;
+        this.f37179f = hmbVar;
+        this.f37180g = bv0Var;
+        this.f37176c = context;
+        this.f37175b = j;
+        this.f37178e = s7eVar;
+    }
+
+    @Override // p000.twe
+    /* renamed from: a */
+    public final void mo153a(Object obj) {
+        int i;
+        SpannableStringBuilder m8854X2;
+        byte b = this.f37174a;
+        long j = this.f37175b;
+        Object obj2 = this.f37178e;
+        Object obj3 = this.f37176c;
+        Object obj4 = this.f37180g;
+        Object obj5 = this.f37179f;
+        switch (b) {
+            case 0:
+                hmb hmbVar = (hmb) obj5;
+                bv0 bv0Var = (bv0) obj4;
+                Context context = (Context) obj3;
+                s7e s7eVar = (s7e) obj2;
+                hmb hmbVar2 = (hmb) obj;
+                int i2 = this.f37177d;
+                long j2 = this.f37175b;
+                if (hmbVar2 != null) {
+                    bv0Var.dismiss();
+                    xd1.m31872S0(context, i2, hmbVar2, j2, s7eVar);
+                    break;
+                } else {
+                    ioc m25713b2 = ra7.m25539w1(i2).m25713b2(Long.valueOf(hmbVar.bot_id));
+                    if (m25713b2 != null) {
+                        ra7.m25539w1(i2).m25769k3(m25713b2, 0, true, new id1(bv0Var, context, i2, j2, s7eVar, (byte) 1));
+                        break;
+                    }
+                }
+                break;
+            case 1:
+                u87 u87Var = (u87) obj5;
+                Context context2 = (Context) obj3;
+                s7e s7eVar2 = (s7e) obj2;
+                q01 q01Var = (q01) obj4;
+                String str = (String) obj;
+                if (str != null) {
+                    ks7.m14810g(j);
+                    u87Var.run();
+                    ct7.m4134v(context2, this.f37177d, s7eVar2, q01Var, str, null);
+                    break;
+                }
+                break;
+            case 2:
+                xra xraVar = (xra) obj5;
+                TL_stars.TL_starGiftUnique tL_starGiftUnique = (TL_stars.TL_starGiftUnique) obj3;
+                m77 m77Var = (m77) obj2;
+                Boolean bool = (Boolean) obj;
+                ((lm2) obj4).mo153a(bool);
+                if (!bool.booleanValue()) {
+                    q01 m32231U0 = xraVar.m32231U0();
+                    StringBuilder sb = new StringBuilder();
+                    sb.append(tL_starGiftUnique.title);
+                    sb.append(" #");
+                    m32231U0.m24300Q(R.raw.error, 36, x96.m31752a0(null, null, 2131749484, fk6.m7173m(tL_starGiftUnique.num, ',', sb))).mo11281j();
+                    m77Var.mo153a(Boolean.FALSE);
+                    break;
+                } else {
+                    int i3 = this.f37177d;
+                    hua.m11078v(i3, false).m11089M(j);
+                    ct7.m4138z(i3, tL_starGiftUnique.slug, false, new lm2(xraVar, m77Var, i3, tL_starGiftUnique, (byte) 7));
+                    break;
+                }
+            default:
+                d1d d1dVar = (d1d) obj4;
+                int[] iArr = (int[]) obj3;
+                ArrayList arrayList = (ArrayList) obj2;
+                d1d d1dVar2 = (d1d) obj;
+                mje mjeVar = ((yie) obj5).f89977b;
+                if (d1dVar2 != null) {
+                    d1dVar.missing_invitees.addAll(d1dVar2.missing_invitees);
+                }
+                int i4 = iArr[0] + 1;
+                iArr[0] = i4;
+                if (i4 == this.f37177d) {
+                    if (!d1dVar.missing_invitees.isEmpty()) {
+                        kjb m25636O0 = mjeVar.getMessagesController().m25636O0(Long.valueOf(j));
+                        i = ((AbstractC1224e) mjeVar).currentAccount;
+                        AbstractC1059mk.m16815f(i, m25636O0, d1dVar);
+                        break;
+                    } else {
+                        q01 m24279b0 = q01.m24279b0(mjeVar);
+                        kjb m25636O02 = mjeVar.getMessagesController().m25636O0(Long.valueOf(j));
+                        m24279b0.getClass();
+                        if (arrayList.size() == 0) {
+                            m8854X2 = null;
+                        } else if (arrayList.size() != 1) {
+                            m8854X2 = ia2.m11621V(m25636O02) ? AbstractC0361gm.m8854X2(x96.m31720G(arrayList.size(), "AddedMembersToChannel", new Object[0])) : AbstractC0361gm.m8854X2(x96.m31720G(arrayList.size(), "AddedSubscribersToChannel", new Object[0]));
+                        } else if (ia2.m11621V(m25636O02)) {
+                            m8854X2 = AbstractC0361gm.m8854X2(x96.m31752a0("HasBeenAddedToChannel", null, 2131749006, "**" + eve.m6520k((ioc) arrayList.get(0), true) + "**"));
+                        } else {
+                            m8854X2 = AbstractC0361gm.m8854X2(x96.m31752a0("HasBeenAddedToGroup", null, 2131749005, "**" + eve.m6520k((ioc) arrayList.get(0), true) + "**"));
+                        }
+                        m24279b0.m24304V(arrayList, m8854X2, null, null).mo11281j();
+                        break;
+                    }
+                }
+                break;
+        }
+    }
+
+    public /* synthetic */ kd1(long j, u87 u87Var, Context context, int i, s7e s7eVar, q01 q01Var) {
+        this.f37175b = j;
+        this.f37179f = u87Var;
+        this.f37176c = context;
+        this.f37177d = i;
+        this.f37178e = s7eVar;
+        this.f37180g = q01Var;
+    }
+
+    public /* synthetic */ kd1(xra xraVar, lm2 lm2Var, TL_stars.TL_starGiftUnique tL_starGiftUnique, m77 m77Var, int i, long j) {
+        this.f37179f = xraVar;
+        this.f37180g = lm2Var;
+        this.f37176c = tL_starGiftUnique;
+        this.f37178e = m77Var;
+        this.f37177d = i;
+        this.f37175b = j;
+    }
+
+    public /* synthetic */ kd1(yie yieVar, d1d d1dVar, int[] iArr, int i, ArrayList arrayList, long j) {
+        this.f37179f = yieVar;
+        this.f37180g = d1dVar;
+        this.f37176c = iArr;
+        this.f37177d = i;
+        this.f37178e = arrayList;
+        this.f37175b = j;
     }
 }

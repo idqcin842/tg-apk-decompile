@@ -1,15 +1,29 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class mhb {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-    /* renamed from: a */
-    public static final k01 f42382a = new k01((x5f) null, false);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class mhb extends vgb {
+    public kqc new_value;
+    public kqc prev_value;
 
-    /* renamed from: b */
-    public static final k01 f42383b = new k01((x5f) null, true);
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "channelAdminLogEventActionChangeWallpaper";
+    }
 
-    /* renamed from: c */
-    public static final k01 f42384c = new k01(x5f.f82644d, false);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.prev_value = kqc.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.new_value = kqc.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(834362706);
+        this.prev_value.serializeToStream(outputSerializedData);
+        this.new_value.serializeToStream(outputSerializedData);
+    }
 }

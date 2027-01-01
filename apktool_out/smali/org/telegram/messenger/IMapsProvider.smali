@@ -1,6 +1,6 @@
 .class public interface abstract Lorg/telegram/messenger/IMapsProvider;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -21,26 +21,26 @@
 .method public abstract initializeMaps(Landroid/content/Context;)V
 .end method
 
-.method public abstract loadRawResourceStyle(Landroid/content/Context;I)Ljg5;
+.method public abstract loadRawResourceStyle(Landroid/content/Context;I)Lri5;
 .end method
 
-.method public abstract newCameraUpdateLatLng(Lng5;)Lfg5;
+.method public abstract newCameraUpdateLatLng(Lvi5;)Lni5;
 .end method
 
-.method public abstract newCameraUpdateLatLngBounds(Lhg5;I)Lfg5;
+.method public abstract newCameraUpdateLatLngBounds(Lpi5;I)Lni5;
 .end method
 
-.method public abstract newCameraUpdateLatLngZoom(Lng5;F)Lfg5;
+.method public abstract newCameraUpdateLatLngZoom(Lvi5;F)Lni5;
 .end method
 
-.method public abstract onCreateCircleOptions()Lgg5;
+.method public abstract onCreateCircleOptions()Loi5;
 .end method
 
-.method public abstract onCreateLatLngBoundsBuilder()Lig5;
+.method public abstract onCreateLatLngBoundsBuilder()Lqi5;
 .end method
 
-.method public abstract onCreateMapView(Landroid/content/Context;)Lkg5;
+.method public abstract onCreateMapView(Landroid/content/Context;)Lsi5;
 .end method
 
-.method public abstract onCreateMarkerOptions()Llg5;
+.method public abstract onCreateMarkerOptions()Lti5;
 .end method

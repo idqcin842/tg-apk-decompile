@@ -3,54 +3,54 @@ package p003j$.util.stream;
 import java.util.Arrays;
 import p003j$.time.C0518g;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.stream.l6 */
 /* loaded from: classes4.dex */
 public final class C0769l6 extends AbstractC0908z5 {
 
     /* renamed from: c */
-    public int[] f32456c;
+    public int[] f32478c;
 
     /* renamed from: d */
-    public int f32457d;
+    public int f32479d;
 
     @Override // p003j$.util.stream.InterfaceC0768l5, p003j$.util.stream.InterfaceC0788n5
     public final void accept(int i) {
-        int[] iArr = this.f32456c;
-        int i2 = this.f32457d;
-        this.f32457d = i2 + 1;
+        int[] iArr = this.f32478c;
+        int i2 = this.f32479d;
+        this.f32479d = i2 + 1;
         iArr[i2] = i;
     }
 
     @Override // p003j$.util.stream.AbstractC0728h5, p003j$.util.stream.InterfaceC0788n5
     public final void end() {
         int i = 0;
-        Arrays.sort(this.f32456c, 0, this.f32457d);
-        long j = this.f32457d;
-        InterfaceC0788n5 interfaceC0788n5 = this.f32393a;
-        interfaceC0788n5.mo12701n(j);
-        if (this.f32667b) {
-            while (i < this.f32457d && !interfaceC0788n5.mo12702q()) {
-                interfaceC0788n5.accept(this.f32456c[i]);
+        Arrays.sort(this.f32478c, 0, this.f32479d);
+        long j = this.f32479d;
+        InterfaceC0788n5 interfaceC0788n5 = this.f32415a;
+        interfaceC0788n5.mo12649n(j);
+        if (this.f32689b) {
+            while (i < this.f32479d && !interfaceC0788n5.mo12650q()) {
+                interfaceC0788n5.accept(this.f32478c[i]);
                 i++;
             }
         } else {
-            while (i < this.f32457d) {
-                interfaceC0788n5.accept(this.f32456c[i]);
+            while (i < this.f32479d) {
+                interfaceC0788n5.accept(this.f32478c[i]);
                 i++;
             }
         }
         interfaceC0788n5.end();
-        this.f32456c = null;
+        this.f32478c = null;
     }
 
     @Override // p003j$.util.stream.AbstractC0728h5, p003j$.util.stream.InterfaceC0788n5
     /* renamed from: n */
-    public final void mo12701n(long j) {
+    public final void mo12649n(long j) {
         if (j < 2147483639) {
-            this.f32456c = new int[(int) j];
+            this.f32478c = new int[(int) j];
         } else {
-            C0518g.m12514c("Stream size exceeds max array size");
+            C0518g.m12462c("Stream size exceeds max array size");
         }
     }
 }

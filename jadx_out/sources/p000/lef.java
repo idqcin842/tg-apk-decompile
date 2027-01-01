@@ -1,17 +1,24 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class lef {
-    public final boolean equals(Object obj) {
-        return obj == this || (obj instanceof lef);
+import android.content.Context;
+import android.graphics.Canvas;
+import android.view.View;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class lef extends View {
+
+    /* renamed from: a */
+    public final /* synthetic */ ref f40423a;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public lef(ref refVar, Context context) {
+        super(context);
+        this.f40423a = refVar;
     }
 
-    public final int hashCode() {
-        return -535171828;
-    }
-
-    public final String toString() {
-        return "MLKitLoggingOptions{libraryName=subject-segmentation, enableFirelog=true, firelogEventType=1}";
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        this.f40423a.m26046s(canvas);
     }
 }

@@ -1,64 +1,64 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class wye {
+import android.media.AudioRecordingConfiguration;
+import java.io.InputStream;
+import org.telegram.messenger.AbstractApplicationC1159a;
+import org.telegram.messenger.web.R;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class wye implements InterfaceC1090ne, nhf {
+
     /* renamed from: a */
-    public static int m29961a(Object obj, Object obj2, int i, Object obj3, int[] iArr, Object[] objArr, Object[] objArr2) {
-        int i2;
-        int i3;
-        int m31977a = yye.m31977a(obj);
-        int i4 = m31977a & i;
-        int m29962b = m29962b(i4, obj3);
-        if (m29962b != 0) {
-            int i5 = ~i;
-            int i6 = m31977a & i5;
-            int i7 = -1;
-            while (true) {
-                i2 = m29962b - 1;
-                i3 = iArr[i2];
-                if ((i3 & i5) != i6 || !j2f.m12961a(obj, objArr[i2]) || (objArr2 != null && !j2f.m12961a(obj2, objArr2[i2]))) {
-                    int i8 = i3 & i;
-                    if (i8 == 0) {
-                        break;
-                    }
-                    i7 = i2;
-                    m29962b = i8;
-                }
-            }
-            int i9 = i3 & i;
-            if (i7 == -1) {
-                m29964d(i4, i9, obj3);
-                return i2;
-            }
-            iArr[i7] = (iArr[i7] & i5) | (i9 & i);
-            return i2;
-        }
-        return -1;
-    }
+    public final /* synthetic */ byte f84269a;
 
     /* renamed from: b */
-    public static int m29962b(int i, Object obj) {
-        return obj instanceof byte[] ? ((byte[]) obj)[i] & 255 : obj instanceof short[] ? (char) ((short[]) obj)[i] : ((int[]) obj)[i];
+    public static /* bridge */ /* synthetic */ AudioRecordingConfiguration m31462b(Object obj) {
+        return (AudioRecordingConfiguration) obj;
     }
 
     /* renamed from: c */
-    public static Object m29963c(int i) {
-        if (i >= 2 && i <= 1073741824 && Integer.highestOneBit(i) == i) {
-            return i <= 256 ? new byte[i] : i <= 65536 ? new short[i] : new int[i];
-        }
-        ix5.m12226k(ug9.m26550j(i, "must be power of 2 between 2^1 and 2^30: "));
-        return null;
+    public static /* synthetic */ void m31463c() {
+        throw new ClassCastException();
     }
 
     /* renamed from: d */
-    public static void m29964d(int i, int i2, Object obj) {
-        if (obj instanceof byte[]) {
-            ((byte[]) obj)[i] = (byte) i2;
-        } else if (obj instanceof short[]) {
-            ((short[]) obj)[i] = (short) i2;
-        } else {
-            ((int[]) obj)[i] = i2;
+    public static /* synthetic */ void m31464d(Object obj, String str) {
+        throw new RuntimeException(str + obj);
+    }
+
+    /* renamed from: e */
+    public static /* synthetic */ void m31465e(String str) {
+        throw new UnsupportedOperationException(str);
+    }
+
+    /* renamed from: f */
+    public static /* synthetic */ void m31466f(String str, Throwable th) {
+        throw new RuntimeException(str, th);
+    }
+
+    /* renamed from: g */
+    public static /* synthetic */ void m31467g(StringBuilder sb, Object obj) {
+        sb.append(obj);
+        throw new IllegalStateException(sb.toString());
+    }
+
+    @Override // p000.nhf
+    /* renamed from: a */
+    public final InputStream mo235a() {
+        return AbstractApplicationC1159a.f52044b.getResources().openRawResource(R.raw.default_pattern);
+    }
+
+    @Override // p000.InterfaceC1090ne
+    /* renamed from: u */
+    public final void mo188u(DialogC1643ve dialogC1643ve, int i) {
+        switch (this.f84269a) {
+            case 4:
+                dialogC1643ve.dismiss();
+                break;
+            default:
+                dialogC1643ve.dismiss();
+                break;
         }
     }
 }

@@ -1,66 +1,35 @@
 package p000;
 
-import java.util.List;
-import java.util.ListIterator;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class v7d extends C0080b3 implements ListIterator {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class v7d extends TLObject {
+    private int flags;
+    public boolean has_balance;
+    public String url;
 
-    /* renamed from: e */
-    public final /* synthetic */ C0968k3 f75391e;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public v7d(C0968k3 c0968k3, int i) {
-        super(c0968k3, ((List) c0968k3.f35707c).listIterator(i), (byte) 0);
-        this.f75391e = c0968k3;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "wallet.existingBalance";
     }
 
-    @Override // java.util.ListIterator
-    public final void add(Object obj) {
-        C0968k3 c0968k3 = this.f75391e;
-        boolean isEmpty = c0968k3.isEmpty();
-        m2198b();
-        ((ListIterator) this.f4329b).add(obj);
-        ((u8d) c0968k3.f35711h).f72498d++;
-        if (isEmpty) {
-            c0968k3.m13718k();
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.has_balance = TLObject.hasFlag(readInt32, 1);
+        this.url = inputSerializedData.readString(z);
     }
 
-    @Override // java.util.ListIterator
-    public final boolean hasPrevious() {
-        m2198b();
-        return ((ListIterator) this.f4329b).hasPrevious();
-    }
-
-    @Override // java.util.ListIterator
-    public final int nextIndex() {
-        m2198b();
-        return ((ListIterator) this.f4329b).nextIndex();
-    }
-
-    @Override // java.util.ListIterator
-    public final Object previous() {
-        m2198b();
-        return ((ListIterator) this.f4329b).previous();
-    }
-
-    @Override // java.util.ListIterator
-    public final int previousIndex() {
-        m2198b();
-        return ((ListIterator) this.f4329b).previousIndex();
-    }
-
-    @Override // java.util.ListIterator
-    public final void set(Object obj) {
-        m2198b();
-        ((ListIterator) this.f4329b).set(obj);
-    }
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public v7d(C0968k3 c0968k3) {
-        super(c0968k3, (byte) 0);
-        this.f75391e = c0968k3;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1108800883);
+        int flag = TLObject.setFlag(this.flags, 1, this.has_balance);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeString(this.url);
     }
 }

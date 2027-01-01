@@ -1,22 +1,31 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class lfe implements lo7 {
-
-    /* renamed from: a */
-    public static final lfe f39263a = new lfe();
-
-    static {
-        eqb.m6874x(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, new ygd(1)), 2)), 3)), 4)), 5)), 6)), 7)));
+public enum lfe extends mge {
+    public lfe() {
+        super("Comment", 46);
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    @Override // p000.mge
+    /* renamed from: c */
+    public final void mo649c(wde wdeVar, qh1 qh1Var) {
+        mde mdeVar = wdeVar.f82677n;
+        char m24822i = qh1Var.m24822i();
+        if (m24822i == 0) {
+            wdeVar.m31005m(this);
+            qh1Var.m24815a();
+            mdeVar.f43639e.append((char) 65533);
+        } else if (m24822i == '-') {
+            wdeVar.m30993a(mge.f43883o0);
+        } else {
+            if (m24822i != 65535) {
+                mdeVar.f43639e.append(qh1Var.m24820g('-', 0));
+                return;
+            }
+            wdeVar.m31004l(this);
+            wdeVar.m31001i();
+            wdeVar.f82666c = mge.f43861a;
         }
-        throw null;
     }
 }

@@ -1,38 +1,42 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class m8f extends zef {
-    private static final m8f zzb;
-    private int zzd;
-    private String zze = "";
-    private String zzf = "";
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class m8f implements Runnable {
 
-    static {
-        m8f m8fVar = new m8f();
-        zzb = m8fVar;
-        zef.m32316e(m8f.class, m8fVar);
+    /* renamed from: a */
+    public final /* synthetic */ byte f42825a;
+
+    /* renamed from: b */
+    public final /* synthetic */ r8f f42826b;
+
+    /* renamed from: c */
+    public final /* synthetic */ int f42827c;
+
+    public /* synthetic */ m8f(r8f r8fVar, int i, byte b) {
+        this.f42825a = b;
+        this.f42826b = r8fVar;
+        this.f42827c = i;
     }
 
-    @Override // p000.zef
-    /* renamed from: h */
-    public final Object mo451h(int i, zef zefVar) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f42825a;
+        int i = this.f42827c;
+        r8f r8fVar = this.f42826b;
+        switch (b) {
+            case 0:
+                AbstractC0361gm.m8909h3(new m8f(r8fVar, i, (byte) 2));
+                break;
+            case 1:
+                AbstractC0361gm.m8909h3(new m8f(r8fVar, i, (byte) 3));
+                break;
+            case 2:
+                r8fVar.m25475c(i);
+                break;
+            default:
+                r8fVar.m25473a(i);
+                break;
         }
-        if (i2 == 2) {
-            return new vgf(zzb, "\u0001\u0002\u0000\u0001\u0001\u0002\u0002\u0000\u0000\u0000\u0001ဈ\u0000\u0002ဈ\u0001", new Object[]{"zzd", "zze", "zzf"});
-        }
-        if (i2 == 3) {
-            return new m8f();
-        }
-        if (i2 == 4) {
-            return new i9e(zzb);
-        }
-        if (i2 != 5) {
-            return null;
-        }
-        return zzb;
     }
 }

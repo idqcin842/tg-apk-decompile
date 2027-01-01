@@ -1,36 +1,57 @@
 package p000;
 
-import org.telegram.tgnet.RequestDelegate;
-import org.telegram.tgnet.TLObject;
+import android.text.TextUtils;
 import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class ra4 implements RequestDelegate {
+public final class ra4 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f62668a;
+    public final int f65300a;
 
     /* renamed from: b */
-    public final /* synthetic */ ob4 f62669b;
+    public final TLRPC.Document f65301b;
 
-    public /* synthetic */ ra4(ob4 ob4Var, byte b) {
-        this.f62668a = b;
-        this.f62669b = ob4Var;
+    /* renamed from: c */
+    public final String f65302c;
+
+    /* renamed from: d */
+    public final h27 f65303d;
+
+    /* renamed from: e */
+    public final String f65304e;
+
+    /* renamed from: f */
+    public boolean f65305f;
+
+    /* renamed from: g */
+    public boolean f65306g;
+
+    public ra4(int i, h27 h27Var, TLRPC.Document document, String str) {
+        this.f65300a = i;
+        this.f65303d = h27Var;
+        this.f65301b = document;
+        this.f65302c = str;
+        this.f65304e = TextUtils.isEmpty(str) ? q94.m24565t(null, document) : str;
+        m25506a();
     }
 
-    @Override // org.telegram.tgnet.RequestDelegate
-    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
-        byte b = this.f62668a;
-        ob4 ob4Var = this.f62669b;
-        switch (b) {
-            case 0:
-                AbstractC1097nl.m16739e3(new ow3(ob4Var, tLObject, (byte) 27));
-                break;
-            default:
-                ob4Var.getClass();
-                AbstractC1097nl.m16739e3(new gw2((Object) ob4Var, (Object) tL_error, (Object) tLObject, (byte) 28));
-                break;
+    /* renamed from: a */
+    public final void m25506a() {
+        boolean z = false;
+        String str = this.f65302c;
+        boolean m11243x = str != null ? AbstractC0409hx.m11243x(str) : false;
+        int i = this.f65300a;
+        if (!m11243x) {
+            q94.m24547I(i);
+            m11243x = q94.m24550L(this.f65301b).exists();
         }
+        this.f65305f = m11243x;
+        String str2 = this.f65304e;
+        if (!TextUtils.isEmpty(str2) && q94.m24547I(i).m24575V(str2)) {
+            z = true;
+        }
+        this.f65306g = z;
     }
 }

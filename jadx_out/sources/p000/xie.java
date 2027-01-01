@@ -1,65 +1,56 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class xie {
-    /* JADX WARN: Code restructure failed: missing block: B:23:0x0068, code lost:
-    
-        return true;
-     */
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+import android.app.Activity;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class xie extends AnimatorListenerAdapter {
+
     /* renamed from: a */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public static boolean m30704a(s63 s63Var, boolean z) {
+    public final /* synthetic */ byte f86160a;
+
+    /* renamed from: b */
+    public final /* synthetic */ boolean f86161b;
+
+    /* renamed from: c */
+    public final /* synthetic */ mje f86162c;
+
+    public /* synthetic */ xie(mje mjeVar, boolean z, byte b) {
+        this.f86160a = b;
+        this.f86162c = mjeVar;
+        this.f86161b = z;
+    }
+
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
         int i;
-        rv7 rv7Var = new rv7(16);
-        boolean z2 = true;
-        while (true) {
-            rv7Var.m23909K(8);
-            if (!s63Var.mo7163f(rv7Var.f64609a, 0, 8, true)) {
-                break;
-            }
-            long m23901C = rv7Var.m23901C();
-            int m23923m = rv7Var.m23923m();
-            if (m23901C != 1) {
-                i = 8;
-            } else {
-                if (!s63Var.mo7163f(rv7Var.f64609a, 8, 8, true)) {
-                    break;
-                }
-                rv7Var.m23911M(16);
-                m23901C = rv7Var.m23905G();
-                i = 16;
-            }
-            long j = i;
-            if (m23901C < j) {
-                break;
-            }
-            int i2 = (int) (m23901C - j);
-            if (z2) {
-                if (m23923m != 1718909296 || i2 < 8) {
-                    break;
-                }
-                rv7Var.m23909K(4);
-                s63Var.mo7163f(rv7Var.f64609a, 0, 4, false);
-                if (rv7Var.m23923m() != 1751476579) {
-                    break;
-                }
+        byte b = this.f86160a;
+        mje mjeVar = this.f86162c;
+        boolean z = this.f86161b;
+        switch (b) {
+            case 0:
+                super.onAnimationEnd(animator);
+                mjeVar.m16773e1(z ? 1.0f : 0.0f);
                 if (!z) {
+                    Activity parentActivity = mjeVar.getParentActivity();
+                    i = ((AbstractC1224e) mjeVar).classGuid;
+                    AbstractC0361gm.m8929l3(parentActivity, i);
+                    mjeVar.f44221v0.setVisibility(8);
+                    mjeVar.m16770c1(true);
+                    break;
+                } else {
+                    mjeVar.f44219u0.setVisibility(8);
                     break;
                 }
-                s63Var.m24147a(i2 - 4, false);
-                z2 = false;
-            } else {
-                if (m23923m == 1836086884) {
+            default:
+                if (!z) {
+                    mjeVar.f44215s0.setVisibility(8);
                     break;
                 }
-                if (i2 != 0) {
-                    s63Var.m24147a(i2, false);
-                }
-            }
+                break;
         }
-        return false;
     }
 }

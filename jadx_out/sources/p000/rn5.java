@@ -1,60 +1,42 @@
 package p000;
 
-import java.util.Iterator;
+import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class rn5 implements Iterator {
-
-    /* renamed from: a */
-    public final int f64020a;
+public final class rn5 extends qte {
 
     /* renamed from: b */
-    public final int f64021b;
+    public int f66883b;
 
     /* renamed from: c */
-    public boolean f64022c;
+    public Object f66884c;
 
     /* renamed from: d */
-    public int f64023d;
+    public final /* synthetic */ qte f66885d;
 
-    public rn5(int i, int i2, int i3) {
-        this.f64020a = i3;
-        this.f64021b = i2;
-        boolean z = false;
-        if (i3 <= 0 ? i >= i2 : i <= i2) {
-            z = true;
-        }
-        this.f64022c = z;
-        this.f64023d = z ? i : i2;
+    public rn5(qte qteVar) {
+        super((byte) 0);
+        this.f66885d = qteVar;
     }
 
     @Override // java.util.Iterator
     public final boolean hasNext() {
-        return this.f64022c;
+        return this.f66883b > 0 || this.f66885d.hasNext();
     }
 
     @Override // java.util.Iterator
-    public final /* bridge */ /* synthetic */ Object next() {
-        return Integer.valueOf(nextInt());
-    }
-
-    public final int nextInt() {
-        int i = this.f64023d;
-        if (i != this.f64021b) {
-            this.f64023d = this.f64020a + i;
-            return i;
+    public final Object next() {
+        int i = this.f66883b;
+        if (i <= 0) {
+            fq7 fq7Var = (fq7) this.f66885d.next();
+            this.f66884c = fq7Var.f19032a;
+            i = fq7Var.m7359a();
+            this.f66883b = i;
         }
-        if (this.f64022c) {
-            this.f64022c = false;
-            return i;
-        }
-        ix5.m12223g();
-        return 0;
-    }
-
-    @Override // java.util.Iterator
-    public final void remove() {
-        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+        this.f66883b = i - 1;
+        Object obj = this.f66884c;
+        Objects.requireNonNull(obj);
+        return obj;
     }
 }

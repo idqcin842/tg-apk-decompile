@@ -1,33 +1,43 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.view.MotionEvent;
+import org.telegram.p006ui.LaunchActivity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class wd3 extends xi0 {
-    @Override // p000.xi0
-    /* renamed from: G1 */
-    public final int mo4021G1() {
-        return AbstractC1097nl.m16645M(48.0f);
+public final /* synthetic */ class wd3 implements Runnable {
+
+    /* renamed from: a */
+    public final /* synthetic */ byte f82635a;
+
+    /* renamed from: b */
+    public final /* synthetic */ pg3 f82636b;
+
+    /* renamed from: c */
+    public final /* synthetic */ geb f82637c;
+
+    /* renamed from: d */
+    public final /* synthetic */ LaunchActivity f82638d;
+
+    public /* synthetic */ wd3(pg3 pg3Var, geb gebVar, LaunchActivity launchActivity, byte b) {
+        this.f82635a = b;
+        this.f82636b = pg3Var;
+        this.f82637c = gebVar;
+        this.f82638d = launchActivity;
     }
 
-    @Override // p000.h49, android.view.ViewGroup, android.view.View
-    public final boolean dispatchTouchEvent(MotionEvent motionEvent) {
-        return false;
-    }
-
-    @Override // p000.h49, androidx.recyclerview.widget.RecyclerView, android.view.ViewGroup
-    public final boolean onInterceptTouchEvent(MotionEvent motionEvent) {
-        return false;
-    }
-
-    @Override // p000.h49, androidx.recyclerview.widget.RecyclerView, android.view.View
-    public final boolean onTouchEvent(MotionEvent motionEvent) {
-        return false;
-    }
-
-    @Override // p000.xi0, p000.h49, android.view.ViewGroup, android.view.View
-    public final void dispatchDraw(Canvas canvas) {
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f82635a;
+        LaunchActivity launchActivity = this.f82638d;
+        geb gebVar = this.f82637c;
+        pg3 pg3Var = this.f82636b;
+        switch (b) {
+            case 0:
+                pg3Var.m22954l4(gebVar, launchActivity);
+                break;
+            default:
+                pg3Var.m22948j4(gebVar, launchActivity);
+                break;
+        }
     }
 }

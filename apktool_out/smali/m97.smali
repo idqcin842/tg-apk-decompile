@@ -1,869 +1,747 @@
 .class public final synthetic Lm97;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Lsb7;
+.field public final synthetic a:B
 
-.field public final synthetic b:J
+.field public final synthetic b:Lra7;
 
-.field public final synthetic c:B
+.field public final synthetic c:Ljg6;
 
-.field public final synthetic d:J
-
-.field public final synthetic e:J
-
-.field public final synthetic f:I
+.field public final synthetic d:Ljg6;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lsb7;JIJJI)V
+.method public synthetic constructor <init>(Lra7;Ljg6;Ljg6;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p4, p0, Lm97;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lm97;->b:Lra7;
+
     .line 4
-    iput-object p1, p0, Lm97;->a:Lsb7;
-
     .line 5
+    iput-object p2, p0, Lm97;->c:Ljg6;
+
     .line 6
-    iput-wide p2, p0, Lm97;->b:J
-
     .line 7
+    iput-object p3, p0, Lm97;->d:Ljg6;
+
     .line 8
-    iput-byte p4, p0, Lm97;->c:B
-
     .line 9
-    .line 10
-    iput-wide p5, p0, Lm97;->d:J
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 10
     .line 11
     .line 12
-    iput-wide p7, p0, Lm97;->e:J
-
-    .line 13
-    .line 14
-    iput p9, p0, Lm97;->f:I
-
-    .line 15
-    .line 16
     return-void
 .end method
 
 
 # virtual methods
 .method public final run()V
-    .locals 17
+    .locals 22
 
     .line 1
     move-object/from16 v0, p0
 
     .line 2
     .line 3
-    iget-object v1, v0, Lm97;->a:Lsb7;
+    iget-byte v1, v0, Lm97;->a:B
 
     .line 4
     .line 5
-    iget-wide v2, v0, Lm97;->b:J
+    const/4 v2, 0x3
 
     .line 6
+    const/4 v3, 0x0
+
     .line 7
-    iget v4, v0, Lm97;->f:I
+    const/4 v4, 0x1
 
     .line 8
+    const/4 v5, 0x0
+
     .line 9
-    const-string v5, "SELECT info, pinned, online, inviter FROM chat_settings_v2 WHERE uid = "
+    packed-switch v1, :pswitch_data_0
 
     .line 10
     .line 11
-    :try_start_0
-    iget-object v7, v1, Lsb7;->b:Lorg/telegram/SQLite/SQLiteDatabase;
-
     .line 12
+    iget-object v1, v0, Lm97;->b:Lra7;
+
     .line 13
-    new-instance v8, Ljava/lang/StringBuilder;
-
     .line 14
-    .line 15
-    invoke-direct {v8, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    iget-object v2, v0, Lm97;->c:Ljg6;
 
+    .line 15
     .line 16
+    iget-object v0, v0, Lm97;->d:Ljg6;
+
     .line 17
     .line 18
-    invoke-virtual {v8, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    sget-object v4, Lorg/telegram/messenger/Utilities;->d:Lwl3;
 
     .line 19
     .line 20
+    new-instance v6, Lm97;
+
     .line 21
-    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
     .line 22
+    const/4 v7, 0x2
+
     .line 23
+    invoke-direct {v6, v1, v2, v0, v7}, Lm97;-><init>(Lra7;Ljg6;Ljg6;B)V
+
     .line 24
-    move-result-object v5
-
     .line 25
-    const/4 v8, 0x0
-
     .line 26
-    new-array v9, v8, [Ljava/lang/Object;
+    invoke-virtual {v4, v6}, Lwl3;->b(Ljava/lang/Runnable;)V
 
     .line 27
     .line 28
-    invoke-virtual {v7, v5, v9}, Lorg/telegram/SQLite/SQLiteDatabase;->queryFinalized(Ljava/lang/String;[Ljava/lang/Object;)Lorg/telegram/SQLite/SQLiteCursor;
-
     .line 29
+    iput v5, v1, Lra7;->S1:I
+
     .line 30
     .line 31
-    move-result-object v5
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_1
-    .catchall {:try_start_0 .. :try_end_0} :catchall_1
+    iput-object v3, v1, Lra7;->T1:Ljg6;
 
     .line 32
-    :try_start_1
-    new-instance v7, Ljava/util/ArrayList;
-
     .line 33
+    iput-object v3, v1, Lra7;->U1:Ljg6;
+
     .line 34
-    invoke-virtual {v5}, Lorg/telegram/SQLite/SQLiteCursor;->next()Z
-
     .line 35
-    .line 36
-    .line 37
-    move-result v7
+    return-void
 
+    .line 36
+    :pswitch_0
+    iget-object v1, v0, Lm97;->b:Lra7;
+
+    .line 37
     .line 38
-    const/4 v9, 0x3
+    iget-object v3, v0, Lm97;->c:Ljg6;
 
     .line 39
-    const/4 v10, 0x2
-
     .line 40
-    const/4 v11, 0x1
+    iget-object v0, v0, Lm97;->d:Ljg6;
 
     .line 41
-    if-eqz v7, :cond_0
-
     .line 42
-    .line 43
-    invoke-virtual {v5, v8}, Lorg/telegram/SQLite/SQLiteCursor;->byteBufferValue(I)Lorg/telegram/tgnet/NativeByteBuffer;
+    iput-boolean v4, v1, Lra7;->R1:Z
 
+    .line 43
     .line 44
+    invoke-virtual {v1}, Lyd0;->getMessagesStorage()Lhd7;
+
     .line 45
     .line 46
-    move-result-object v7
-
     .line 47
-    if-eqz v7, :cond_0
+    move-result-object v1
 
     .line 48
-    .line 49
-    invoke-virtual {v7, v8}, Lorg/telegram/tgnet/NativeByteBuffer;->readInt32(Z)I
+    iget-object v4, v1, Lhd7;->a:Lwl3;
 
+    .line 49
     .line 50
+    new-instance v5, Lu87;
+
     .line 51
     .line 52
-    move-result v12
+    invoke-direct {v5, v1, v3, v0, v2}, Lu87;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 53
-    invoke-static {v7, v12, v8}, Lorg/telegram/tgnet/TLRPC$ChatFull;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$ChatFull;
-
     .line 54
     .line 55
+    invoke-virtual {v4, v5}, Lwl3;->b(Ljava/lang/Runnable;)V
+
     .line 56
-    move-result-object v12
-
     .line 57
-    invoke-virtual {v7}, Lorg/telegram/tgnet/NativeByteBuffer;->reuse()V
-
     .line 58
-    .line 59
-    .line 60
-    invoke-virtual {v5, v11}, Lorg/telegram/SQLite/SQLiteCursor;->intValue(I)I
+    return-void
 
+    .line 59
+    :pswitch_1
+    iget-object v1, v0, Lm97;->b:Lra7;
+
+    .line 60
     .line 61
+    iget-object v2, v0, Lm97;->c:Ljg6;
+
     .line 62
     .line 63
-    move-result v7
+    iget-object v0, v0, Lm97;->d:Ljg6;
 
     .line 64
-    iput v7, v12, Lorg/telegram/tgnet/TLRPC$ChatFull;->pinned_msg_id:I
-
     .line 65
-    .line 66
-    invoke-virtual {v5, v10}, Lorg/telegram/SQLite/SQLiteCursor;->intValue(I)I
+    iput-object v2, v1, Lra7;->c0:Ljg6;
 
+    .line 66
     .line 67
+    iput-object v0, v1, Lra7;->d0:Ljg6;
+
     .line 68
     .line 69
-    move-result v7
+    return-void
 
     .line 70
-    iput v7, v12, Lorg/telegram/tgnet/TLRPC$ChatFull;->online_count:I
+    :pswitch_2
+    iget-object v6, v0, Lm97;->b:Lra7;
 
     .line 71
     .line 72
-    invoke-virtual {v5, v9}, Lorg/telegram/SQLite/SQLiteCursor;->longValue(I)J
+    iget-object v1, v0, Lm97;->c:Ljg6;
 
     .line 73
     .line 74
-    .line 75
-    move-result-wide v13
+    iget-object v0, v0, Lm97;->d:Ljg6;
 
+    .line 75
     .line 76
-    iput-wide v13, v12, Lorg/telegram/tgnet/TLRPC$ChatFull;->inviterId:J
+    if-eqz v1, :cond_1
 
     .line 77
     .line 78
-    goto :goto_0
+    invoke-virtual {v1}, Ljg6;->m()I
 
     .line 79
-    :cond_0
-    const/4 v12, 0x0
-
     .line 80
-    :goto_0
-    invoke-virtual {v5}, Lorg/telegram/SQLite/SQLiteCursor;->dispose()V
-    :try_end_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
     .line 81
+    move-result v7
+
     .line 82
+    move v8, v5
+
     .line 83
-    :try_start_2
-    instance-of v5, v12, Lorg/telegram/tgnet/TLRPC$TL_chatFull;
-    :try_end_2
-    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_1
-    .catchall {:try_start_2 .. :try_end_2} :catchall_1
+    :goto_0
+    if-ge v8, v7, :cond_1
 
     .line 84
     .line 85
-    if-eqz v5, :cond_9
+    invoke-virtual {v1, v8}, Ljg6;->n(I)Ljava/lang/Object;
 
     .line 86
     .line 87
-    iget-byte v5, v0, Lm97;->c:B
-
     .line 88
+    move-result-object v9
+
     .line 89
-    iget-wide v13, v0, Lm97;->d:J
+    check-cast v9, Ljava/util/ArrayList;
 
     .line 90
     .line 91
-    if-ne v5, v11, :cond_2
+    invoke-virtual {v1, v8}, Ljg6;->j(I)J
 
     .line 92
     .line 93
-    move v0, v8
-
     .line 94
-    :goto_1
-    :try_start_3
-    iget-object v5, v12, Lorg/telegram/tgnet/TLRPC$ChatFull;->participants:Lorg/telegram/tgnet/TLRPC$ChatParticipants;
+    move-result-wide v10
 
     .line 95
-    .line 96
-    iget-object v5, v5, Lorg/telegram/tgnet/TLRPC$ChatParticipants;->participants:Ljava/util/ArrayList;
+    invoke-virtual {v9}, Ljava/util/ArrayList;->isEmpty()Z
 
+    .line 96
     .line 97
     .line 98
-    invoke-virtual {v5}, Ljava/util/ArrayList;->size()I
+    move-result v12
 
     .line 99
+    if-nez v12, :cond_0
+
     .line 100
     .line 101
-    move-result v5
+    invoke-virtual {v9, v5}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     .line 102
-    if-ge v0, v5, :cond_8
-
     .line 103
     .line 104
-    iget-object v5, v12, Lorg/telegram/tgnet/TLRPC$ChatFull;->participants:Lorg/telegram/tgnet/TLRPC$ChatParticipants;
+    move-result-object v12
 
     .line 105
+    check-cast v12, Ljava/lang/Integer;
+
     .line 106
-    iget-object v5, v5, Lorg/telegram/tgnet/TLRPC$ChatParticipants;->participants:Ljava/util/ArrayList;
-
     .line 107
-    .line 108
-    invoke-virtual {v5, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v12}, Ljava/lang/Integer;->intValue()I
 
+    .line 108
     .line 109
     .line 110
+    move-result v12
+
     .line 111
-    move-result-object v5
+    if-lez v12, :cond_0
 
     .line 112
-    check-cast v5, Lorg/telegram/tgnet/TLRPC$ChatParticipant;
-
     .line 113
+    move v14, v4
+
     .line 114
-    iget-wide v6, v5, Lorg/telegram/tgnet/TLRPC$ChatParticipant;->user_id:J
+    goto :goto_1
 
     .line 115
+    :cond_0
+    move v14, v5
+
     .line 116
-    cmp-long v5, v6, v13
+    :goto_1
+    const-wide/16 v15, 0x0
 
     .line 117
     .line 118
-    if-nez v5, :cond_1
+    const/16 v17, 0x0
 
     .line 119
     .line 120
-    iget-object v5, v12, Lorg/telegram/tgnet/TLRPC$ChatFull;->participants:Lorg/telegram/tgnet/TLRPC$ChatParticipants;
+    move v12, v8
 
     .line 121
+    const/4 v8, 0x0
+
     .line 122
-    iget-object v5, v5, Lorg/telegram/tgnet/TLRPC$ChatParticipants;->participants:Ljava/util/ArrayList;
+    move v13, v7
 
     .line 123
+    move-object v7, v9
+
     .line 124
-    invoke-virtual {v5, v0}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
-    :try_end_3
-    .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_1
-    .catchall {:try_start_3 .. :try_end_3} :catchall_1
+    const/4 v9, 0x0
 
     .line 125
+    move/from16 v18, v12
+
     .line 126
     .line 127
-    goto/16 :goto_4
+    const/4 v12, 0x1
 
     .line 128
-    .line 129
-    :cond_1
-    add-int/lit8 v0, v0, 0x1
+    move/from16 v19, v13
 
+    .line 129
     .line 130
+    const/4 v13, 0x0
+
     .line 131
-    goto :goto_1
+    move/from16 v20, v18
 
     .line 132
-    :cond_2
-    iget-wide v6, v0, Lm97;->e:J
-
     .line 133
+    const/16 v18, 0x0
+
     .line 134
-    if-nez v5, :cond_5
-
     .line 135
-    .line 136
-    :try_start_4
-    iget-object v0, v12, Lorg/telegram/tgnet/TLRPC$ChatFull;->participants:Lorg/telegram/tgnet/TLRPC$ChatParticipants;
+    invoke-virtual/range {v6 .. v18}, Lra7;->Y(Ljava/util/ArrayList;Ljava/util/ArrayList;Lorg/telegram/tgnet/TLRPC$EncryptedChat;JZIZJLorg/telegram/tgnet/TLMethod;I)V
 
+    .line 136
     .line 137
     .line 138
-    iget-object v0, v0, Lorg/telegram/tgnet/TLRPC$ChatParticipants;->participants:Ljava/util/ArrayList;
+    add-int/lit8 v8, v20, 0x1
 
     .line 139
     .line 140
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+    move/from16 v7, v19
 
     .line 141
     .line 142
+    goto :goto_0
+
     .line 143
-    move-result v5
+    :cond_1
+    if-eqz v0, :cond_6
 
     .line 144
-    move v15, v8
-
     .line 145
-    :cond_3
-    if-ge v15, v5, :cond_4
+    invoke-static {}, Lorg/telegram/ui/SecretMediaViewer;->e()Z
 
     .line 146
     .line 147
-    invoke-virtual {v0, v15}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
     .line 148
-    .line 149
-    .line 150
-    move-result-object v16
+    move-result v7
 
+    .line 149
+    if-eqz v7, :cond_2
+
+    .line 150
     .line 151
-    add-int/lit8 v15, v15, 0x1
+    invoke-static {}, Lorg/telegram/ui/SecretMediaViewer;->d()Lorg/telegram/ui/SecretMediaViewer;
 
     .line 152
     .line 153
-    move-object/from16 v9, v16
-
     .line 154
+    move-result-object v7
+
     .line 155
-    check-cast v9, Lorg/telegram/tgnet/TLRPC$ChatParticipant;
+    iget-boolean v7, v7, Lorg/telegram/ui/SecretMediaViewer;->s:Z
 
     .line 156
     .line 157
-    iget-wide v8, v9, Lorg/telegram/tgnet/TLRPC$ChatParticipant;->user_id:J
+    if-eqz v7, :cond_2
 
     .line 158
     .line 159
-    cmp-long v8, v8, v13
+    move v14, v4
 
     .line 160
+    goto :goto_2
+
     .line 161
-    if-nez v8, :cond_3
+    :cond_2
+    move v14, v5
 
     .line 162
+    :goto_2
+    if-eqz v14, :cond_3
+
     .line 163
-    goto/16 :goto_8
-
     .line 164
-    .line 165
-    :cond_4
-    new-instance v0, Lorg/telegram/tgnet/TLRPC$TL_chatParticipant;
+    invoke-static {}, Lorg/telegram/ui/SecretMediaViewer;->d()Lorg/telegram/ui/SecretMediaViewer;
 
+    .line 165
     .line 166
     .line 167
-    invoke-direct {v0}, Lorg/telegram/tgnet/TLRPC$TL_chatParticipant;-><init>()V
+    move-result-object v3
 
     .line 168
+    iget-object v3, v3, Lorg/telegram/ui/SecretMediaViewer;->j0:Lh27;
+
     .line 169
     .line 170
-    iput-wide v13, v0, Lorg/telegram/tgnet/TLRPC$ChatParticipant;->user_id:J
+    :cond_3
+    invoke-virtual {v0}, Ljg6;->m()I
 
     .line 171
     .line 172
-    iput-wide v6, v0, Lorg/telegram/tgnet/TLRPC$ChatParticipant;->inviter_id:J
-
     .line 173
+    move-result v15
+
     .line 174
-    invoke-virtual {v1}, Ldd0;->getConnectionsManager()Lorg/telegram/tgnet/ConnectionsManager;
+    move v7, v5
 
     .line 175
+    :goto_3
+    if-ge v7, v15, :cond_6
+
     .line 176
     .line 177
-    move-result-object v5
+    invoke-virtual {v0, v7}, Ljg6;->j(I)J
 
     .line 178
-    invoke-virtual {v5}, Lorg/telegram/tgnet/ConnectionsManager;->getCurrentTime()I
-
     .line 179
     .line 180
+    move-result-wide v10
+
     .line 181
-    move-result v5
+    invoke-virtual {v0, v7}, Ljg6;->n(I)Ljava/lang/Object;
 
     .line 182
-    iput v5, v0, Lorg/telegram/tgnet/TLRPC$ChatParticipant;->date:I
-
     .line 183
     .line 184
-    iget-object v5, v12, Lorg/telegram/tgnet/TLRPC$ChatFull;->participants:Lorg/telegram/tgnet/TLRPC$ChatParticipants;
+    move-result-object v8
 
     .line 185
+    check-cast v8, Ljava/util/ArrayList;
+
     .line 186
-    iget-object v5, v5, Lorg/telegram/tgnet/TLRPC$ChatParticipants;->participants:Ljava/util/ArrayList;
-
     .line 187
-    .line 188
-    invoke-virtual {v5, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    if-eqz v14, :cond_4
 
+    .line 188
     .line 189
+    if-eqz v3, :cond_4
+
     .line 190
     .line 191
-    goto :goto_4
+    iget v9, v3, Lh27;->K1:I
 
     .line 192
-    :cond_5
-    if-ne v5, v10, :cond_8
-
     .line 193
-    .line 194
-    const/4 v0, 0x0
+    iget v12, v6, Lyd0;->currentAccount:I
 
+    .line 194
     .line 195
-    :goto_2
-    iget-object v5, v12, Lorg/telegram/tgnet/TLRPC$ChatFull;->participants:Lorg/telegram/tgnet/TLRPC$ChatParticipants;
+    if-ne v9, v12, :cond_4
 
     .line 196
     .line 197
-    iget-object v5, v5, Lorg/telegram/tgnet/TLRPC$ChatParticipants;->participants:Ljava/util/ArrayList;
+    iget-object v9, v3, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 198
     .line 199
-    invoke-virtual {v5}, Ljava/util/ArrayList;->size()I
+    invoke-static {v9}, Lh27;->E0(Lorg/telegram/tgnet/TLRPC$Message;)J
 
     .line 200
     .line 201
     .line 202
-    move-result v5
+    move-result-wide v12
 
     .line 203
-    if-ge v0, v5, :cond_8
+    cmp-long v9, v12, v10
 
     .line 204
     .line 205
-    iget-object v5, v12, Lorg/telegram/tgnet/TLRPC$ChatFull;->participants:Lorg/telegram/tgnet/TLRPC$ChatParticipants;
+    if-nez v9, :cond_4
 
     .line 206
     .line 207
-    iget-object v5, v5, Lorg/telegram/tgnet/TLRPC$ChatParticipants;->participants:Ljava/util/ArrayList;
+    invoke-virtual {v3}, Lh27;->j1()I
 
     .line 208
     .line 209
-    invoke-virtual {v5, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
     .line 210
+    move-result v9
+
     .line 211
+    invoke-static {v9}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
     .line 212
-    move-result-object v5
-
     .line 213
-    check-cast v5, Lorg/telegram/tgnet/TLRPC$ChatParticipant;
-
     .line 214
+    move-result-object v9
+
     .line 215
-    iget-wide v8, v5, Lorg/telegram/tgnet/TLRPC$ChatParticipant;->user_id:J
+    invoke-virtual {v8, v9}, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
 
     .line 216
     .line 217
-    cmp-long v8, v8, v13
-
     .line 218
+    move-result v9
+
     .line 219
-    if-nez v8, :cond_7
+    if-eqz v9, :cond_4
 
     .line 220
     .line 221
-    const-wide/16 v8, 0x1
+    invoke-virtual {v3}, Lh27;->j1()I
 
     .line 222
     .line 223
-    cmp-long v6, v6, v8
-
     .line 224
+    move-result v12
+
     .line 225
-    if-nez v6, :cond_6
+    invoke-static {v12}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 226
     .line 227
-    new-instance v6, Lorg/telegram/tgnet/TLRPC$TL_chatParticipantAdmin;
-
     .line 228
+    move-result-object v9
+
     .line 229
-    invoke-direct {v6}, Lorg/telegram/tgnet/TLRPC$TL_chatParticipantAdmin;-><init>()V
+    invoke-virtual {v8, v9}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
 
     .line 230
     .line 231
     .line 232
-    goto :goto_3
+    iput-boolean v4, v3, Lh27;->I0:Z
 
     .line 233
-    :cond_6
-    new-instance v6, Lorg/telegram/tgnet/TLRPC$TL_chatParticipant;
-
     .line 234
+    move-object v13, v8
+
     .line 235
-    invoke-direct {v6}, Lorg/telegram/tgnet/TLRPC$TL_chatParticipant;-><init>()V
+    invoke-virtual {v6, v12, v10, v11}, Lra7;->T(IJ)J
 
     .line 236
     .line 237
     .line 238
-    :goto_3
-    iget-wide v7, v5, Lorg/telegram/tgnet/TLRPC$ChatParticipant;->user_id:J
+    move-result-wide v8
 
     .line 239
+    move/from16 v16, v5
+
     .line 240
-    iput-wide v7, v6, Lorg/telegram/tgnet/TLRPC$ChatParticipant;->user_id:J
-
     .line 241
-    .line 242
-    iget v7, v5, Lorg/telegram/tgnet/TLRPC$ChatParticipant;->date:I
+    invoke-static {}, Lorg/telegram/ui/SecretMediaViewer;->d()Lorg/telegram/ui/SecretMediaViewer;
 
+    .line 242
     .line 243
     .line 244
-    iput v7, v6, Lorg/telegram/tgnet/TLRPC$ChatParticipant;->date:I
+    move-result-object v5
 
     .line 245
-    .line 246
-    iget-wide v7, v5, Lorg/telegram/tgnet/TLRPC$ChatParticipant;->inviter_id:J
+    move/from16 v17, v7
 
+    .line 246
     .line 247
+    move-object v7, v6
+
     .line 248
-    iput-wide v7, v6, Lorg/telegram/tgnet/TLRPC$ChatParticipant;->inviter_id:J
+    new-instance v6, Lj50;
 
     .line 249
     .line 250
-    iget-object v5, v12, Lorg/telegram/tgnet/TLRPC$ChatFull;->participants:Lorg/telegram/tgnet/TLRPC$ChatParticipants;
+    move-object/from16 v18, v13
 
     .line 251
     .line 252
-    iget-object v5, v5, Lorg/telegram/tgnet/TLRPC$ChatParticipants;->participants:Ljava/util/ArrayList;
+    const/4 v13, 0x4
 
     .line 253
-    .line 254
-    invoke-virtual {v5, v0, v6}, Ljava/util/ArrayList;->set(ILjava/lang/Object;)Ljava/lang/Object;
+    invoke-direct/range {v6 .. v13}, Lj50;-><init>(Lyd0;JJIB)V
 
+    .line 254
     .line 255
     .line 256
-    .line 257
-    goto :goto_4
+    move-object/from16 v21, v7
 
+    .line 257
     .line 258
-    :cond_7
-    add-int/lit8 v0, v0, 0x1
+    move-object v7, v6
 
     .line 259
-    .line 260
-    goto :goto_2
+    move-object/from16 v6, v21
 
+    .line 260
     .line 261
-    :cond_8
-    :goto_4
-    iget-object v0, v12, Lorg/telegram/tgnet/TLRPC$ChatFull;->participants:Lorg/telegram/tgnet/TLRPC$ChatParticipants;
+    iput-object v7, v5, Lorg/telegram/ui/SecretMediaViewer;->r1:Ljava/lang/Runnable;
 
     .line 262
     .line 263
-    iput v4, v0, Lorg/telegram/tgnet/TLRPC$ChatParticipants;->version:I
+    invoke-virtual {v6}, Lyd0;->getNotificationCenter()Lxm7;
 
     .line 264
     .line 265
-    new-instance v0, Lu97;
-
     .line 266
+    move-result-object v5
+
     .line 267
-    move-object v4, v12
+    iget-object v7, v3, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 268
-    check-cast v4, Lorg/telegram/tgnet/TLRPC$TL_chatFull;
-
     .line 269
-    .line 270
-    const/4 v5, 0x0
+    new-array v8, v4, [Ljava/lang/Object;
 
+    .line 270
     .line 271
-    invoke-direct {v0, v1, v4, v5}, Lu97;-><init>(Lsb7;Lorg/telegram/tgnet/TLRPC$TL_chatFull;B)V
+    aput-object v7, v8, v16
 
     .line 272
     .line 273
-    .line 274
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    const/16 v7, 0x33
 
+    .line 274
     .line 275
+    invoke-virtual {v5, v7, v8}, Lxm7;->k(I[Ljava/lang/Object;)V
+
     .line 276
     .line 277
-    iget-object v0, v1, Lsb7;->b:Lorg/telegram/SQLite/SQLiteDatabase;
-
     .line 278
+    goto :goto_4
+
     .line 279
-    const-string v4, "REPLACE INTO chat_settings_v2 VALUES(?, ?, ?, ?, ?, ?, ?)"
+    :cond_4
+    move/from16 v16, v5
 
     .line 280
     .line 281
-    invoke-virtual {v0, v4}, Lorg/telegram/SQLite/SQLiteDatabase;->executeFast(Ljava/lang/String;)Lorg/telegram/SQLite/SQLitePreparedStatement;
+    move/from16 v17, v7
 
     .line 282
     .line 283
-    .line 284
-    move-result-object v0
+    move-object/from16 v18, v8
 
+    .line 284
     .line 285
-    new-instance v4, Lorg/telegram/tgnet/NativeByteBuffer;
+    :goto_4
+    invoke-virtual/range {v18 .. v18}, Ljava/util/ArrayList;->isEmpty()Z
 
     .line 286
     .line 287
-    invoke-virtual {v12}, Lorg/telegram/tgnet/TLObject;->getObjectSize()I
-
     .line 288
-    .line 289
-    .line 290
     move-result v5
 
+    .line 289
+    if-nez v5, :cond_5
+
+    .line 290
     .line 291
-    invoke-direct {v4, v5}, Lorg/telegram/tgnet/NativeByteBuffer;-><init>(I)V
+    invoke-virtual {v6}, Lyd0;->getMessagesStorage()Lhd7;
 
     .line 292
     .line 293
     .line 294
-    invoke-virtual {v12, v4}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    move-result-object v9
 
     .line 295
+    iget-object v5, v9, Lhd7;->a:Lwl3;
+
     .line 296
     .line 297
-    invoke-virtual {v0, v11, v2, v3}, Lorg/telegram/SQLite/SQLitePreparedStatement;->bindLong(IJ)V
+    new-instance v8, Loc7;
 
     .line 298
     .line 299
+    const/4 v13, 0x1
+
     .line 300
-    invoke-virtual {v0, v10, v4}, Lorg/telegram/SQLite/SQLitePreparedStatement;->bindByteBuffer(ILorg/telegram/tgnet/NativeByteBuffer;)V
+    move-wide v11, v10
 
     .line 301
+    move-object/from16 v10, v18
+
     .line 302
     .line 303
-    iget v2, v12, Lorg/telegram/tgnet/TLRPC$ChatFull;->pinned_msg_id:I
+    invoke-direct/range {v8 .. v13}, Loc7;-><init>(Lhd7;Ljava/util/ArrayList;JB)V
 
     .line 304
     .line 305
-    const/4 v3, 0x3
-
     .line 306
-    invoke-virtual {v0, v3, v2}, Lorg/telegram/SQLite/SQLitePreparedStatement;->bindInteger(II)V
+    invoke-virtual {v5, v8}, Lwl3;->b(Ljava/lang/Runnable;)V
 
     .line 307
     .line 308
     .line 309
-    iget v2, v12, Lorg/telegram/tgnet/TLRPC$ChatFull;->online_count:I
+    :cond_5
+    add-int/lit8 v7, v17, 0x1
 
     .line 310
     .line 311
-    const/4 v3, 0x4
+    move/from16 v5, v16
 
     .line 312
-    invoke-virtual {v0, v3, v2}, Lorg/telegram/SQLite/SQLitePreparedStatement;->bindInteger(II)V
-
     .line 313
+    goto/16 :goto_3
+
     .line 314
     .line 315
-    iget-wide v2, v12, Lorg/telegram/tgnet/TLRPC$ChatFull;->inviterId:J
+    :cond_6
+    sget-object v3, Lorg/telegram/messenger/Utilities;->d:Lwl3;
 
     .line 316
     .line 317
-    const/4 v5, 0x5
+    new-instance v4, Lm97;
 
     .line 318
-    invoke-virtual {v0, v5, v2, v3}, Lorg/telegram/SQLite/SQLitePreparedStatement;->bindLong(IJ)V
-
     .line 319
+    invoke-direct {v4, v6, v1, v0, v2}, Lm97;-><init>(Lra7;Ljg6;Ljg6;B)V
+
     .line 320
     .line 321
-    iget v2, v12, Lorg/telegram/tgnet/TLRPC$ChatFull;->invitesCount:I
-
     .line 322
+    invoke-virtual {v3, v4}, Lwl3;->b(Ljava/lang/Runnable;)V
+
     .line 323
-    const/4 v3, 0x6
-
     .line 324
-    invoke-virtual {v0, v3, v2}, Lorg/telegram/SQLite/SQLitePreparedStatement;->bindInteger(II)V
-
     .line 325
+    return-void
+
     .line 326
+    nop
+
     .line 327
-    iget v2, v12, Lorg/telegram/tgnet/TLRPC$ChatFull;->participants_count:I
-
-    .line 328
-    .line 329
-    const/4 v3, 0x7
-
-    .line 330
-    invoke-virtual {v0, v3, v2}, Lorg/telegram/SQLite/SQLitePreparedStatement;->bindInteger(II)V
-
-    .line 331
-    .line 332
-    .line 333
-    invoke-virtual {v0}, Lorg/telegram/SQLite/SQLitePreparedStatement;->step()I
-
-    .line 334
-    .line 335
-    .line 336
-    invoke-virtual {v0}, Lorg/telegram/SQLite/SQLitePreparedStatement;->dispose()V
-
-    .line 337
-    .line 338
-    .line 339
-    invoke-virtual {v4}, Lorg/telegram/tgnet/NativeByteBuffer;->reuse()V
-    :try_end_4
-    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_1
-    .catchall {:try_start_4 .. :try_end_4} :catchall_1
-
-    .line 340
-    .line 341
-    .line 342
-    return-void
-
-    .line 343
-    :goto_5
-    const/4 v6, 0x0
-
-    .line 344
-    goto :goto_9
-
-    .line 345
-    :goto_6
-    const/4 v6, 0x0
-
-    .line 346
-    goto :goto_7
-
-    .line 347
-    :catchall_0
-    move-exception v0
-
-    .line 348
-    move-object v6, v5
-
-    .line 349
-    goto :goto_9
-
-    .line 350
-    :catch_0
-    move-exception v0
-
-    .line 351
-    move-object v6, v5
-
-    .line 352
-    goto :goto_7
-
-    .line 353
-    :catchall_1
-    move-exception v0
-
-    .line 354
-    goto :goto_5
-
-    .line 355
-    :catch_1
-    move-exception v0
-
-    .line 356
-    goto :goto_6
-
-    .line 357
-    :goto_7
-    :try_start_5
-    invoke-virtual {v1, v0}, Lsb7;->p(Ljava/lang/Throwable;)V
-    :try_end_5
-    .catchall {:try_start_5 .. :try_end_5} :catchall_2
-
-    .line 358
-    .line 359
-    .line 360
-    if-eqz v6, :cond_9
-
-    .line 361
-    .line 362
-    invoke-virtual {v6}, Lorg/telegram/SQLite/SQLiteCursor;->dispose()V
-
-    .line 363
-    .line 364
-    .line 365
-    :cond_9
-    :goto_8
-    return-void
-
-    .line 366
-    :catchall_2
-    move-exception v0
-
-    .line 367
-    :goto_9
-    if-eqz v6, :cond_a
-
-    .line 368
-    .line 369
-    invoke-virtual {v6}, Lorg/telegram/SQLite/SQLiteCursor;->dispose()V
-
-    .line 370
-    .line 371
-    .line 372
-    :cond_a
-    throw v0
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

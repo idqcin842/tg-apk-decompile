@@ -1,63 +1,95 @@
-.class public abstract Laod;
-.super Lhcd;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Litd;
+.class public final Laod;
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# direct methods
-.method public static asInterface(Landroid/os/IBinder;)Litd;
-    .locals 2
+# instance fields
+.field public peer:Lgub;
+
+
+# virtual methods
+.method public final deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+    .locals 1
 
     .line 1
-    if-nez p0, :cond_0
+    const p0, -0xfbe1db0
 
     .line 2
     .line 3
-    const/4 p0, 0x0
-
     .line 4
-    return-object p0
+    if-eq p0, p2, :cond_0
 
     .line 5
-    :cond_0
-    const-string v0, "com.google.android.gms.flags.IFlagProvider"
-
     .line 6
+    const/4 p0, 0x0
+
     .line 7
-    invoke-interface {p0, v0}, Landroid/os/IBinder;->queryLocalInterface(Ljava/lang/String;)Landroid/os/IInterface;
+    goto :goto_0
 
     .line 8
+    :cond_0
+    new-instance p0, Lblb;
+
     .line 9
     .line 10
-    move-result-object v0
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 11
-    instance-of v1, v0, Litd;
-
     .line 12
     .line 13
-    if-eqz v1, :cond_1
+    :goto_0
+    const-string v0, "chatOnlines"
 
     .line 14
     .line 15
-    check-cast v0, Litd;
+    invoke-static {v0, p0, p1, p2, p3}, Lorg/telegram/tgnet/TLObject;->TLdeserialize(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
 
     .line 16
     .line 17
-    return-object v0
-
     .line 18
-    :cond_1
-    new-instance v0, Lfid;
+    move-result-object p0
 
     .line 19
-    .line 20
-    invoke-direct {v0, p0}, Lfid;-><init>(Landroid/os/IBinder;)V
+    check-cast p0, Lblb;
 
+    .line 20
     .line 21
-    .line 22
-    .line 23
-    return-object v0
+    return-object p0
+.end method
+
+.method public final getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "messages.getOnlines"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, 0x6e2be050
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object p0, p0, Laod;->peer:Lgub;
+
+    .line 8
+    .line 9
+    invoke-virtual {p0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
 .end method

@@ -1,80 +1,90 @@
 package p000;
 
-import android.graphics.Bitmap;
-import android.graphics.BitmapShader;
-import android.graphics.Matrix;
-import android.graphics.Paint;
-import android.graphics.Shader;
-import org.telegram.messenger.web.R;
-import org.telegram.tgnet.TLRPC;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class ni1 implements o8c {
+public final /* synthetic */ class ni1 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f45800a;
+    public final /* synthetic */ byte f47055a;
 
     /* renamed from: b */
-    public final /* synthetic */ vr1 f45801b;
+    public final /* synthetic */ pr1 f47056b;
 
-    public /* synthetic */ ni1(vr1 vr1Var, byte b) {
-        this.f45800a = b;
-        this.f45801b = vr1Var;
+    /* renamed from: c */
+    public final /* synthetic */ boolean f47057c;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public /* synthetic */ ni1(pr1 pr1Var, int i) {
+        this.f47055a = (byte) 3;
+        this.f47056b = pr1Var;
+        this.f47057c = i;
     }
 
-    @Override // p000.o8c
-    /* renamed from: a */
-    public final void mo1633a(Object obj, Object obj2) {
-        byte b = this.f45800a;
-        vr1 vr1Var = this.f45801b;
+    @Override // java.lang.Runnable
+    public final void run() {
+        g92 g92Var;
+        h27 messageObject;
+        byte b = this.f47055a;
+        boolean z = this.f47057c;
+        pr1 pr1Var = this.f47056b;
         switch (b) {
             case 0:
-                pv4 pv4Var = vr1Var.f76982R8;
-                pv4Var.m22189b((Bitmap) obj2);
-                ai0.m975d(pv4Var, vr1Var.fragmentView);
-                vr1Var.f76996S8.m21855d();
+                pr1Var.f60540e = pr1Var.getMessagesController().m25636O0(Long.valueOf(pr1Var.f60540e.f37727id));
+                if (pr1Var.m23849h8()) {
+                    kjb kjbVar = pr1Var.f60540e;
+                    if (kjbVar.in_news || !ia2.m11661r0(kjbVar)) {
+                        pr1Var.f60166Eb = false;
+                        if (z && !pr1Var.f60540e.in_news) {
+                            pr1Var.m23749W4(true, false, true);
+                            break;
+                        } else {
+                            pr1Var.m23906nc(pr1Var.f60540e.in_news ? 2131752458 : 2131752460);
+                            if (z && pr1Var.f60540e.in_news) {
+                                zi1 zi1Var = pr1Var.f60239Jb;
+                                if (pr1Var.m23849h8() && !pr1Var.isFinishing()) {
+                                    pr1Var.f60180Fb = true;
+                                    AbstractC0361gm.m8955r(zi1Var);
+                                    AbstractC0361gm.m8914i3(zi1Var, 3000L);
+                                }
+                            }
+                        }
+                    }
+                }
+                pr1Var.m23838fd(pr1Var.f60180Fb);
                 break;
             case 1:
-                vr1Var.f77010T8 = (Bitmap) obj;
-                Paint paint = new Paint(1);
-                vr1Var.f77038V8 = paint;
-                Bitmap bitmap = vr1Var.f77010T8;
-                Shader.TileMode tileMode = Shader.TileMode.CLAMP;
-                BitmapShader bitmapShader = new BitmapShader(bitmap, tileMode, tileMode);
-                vr1Var.f77024U8 = bitmapShader;
-                paint.setShader(bitmapShader);
-                vr1Var.f77052W8 = new Matrix();
-                pv4 pv4Var2 = vr1Var.f76982R8;
-                pv4Var2.m22189b((Bitmap) obj2);
-                ai0.m975d(pv4Var2, vr1Var.fragmentView);
-                vr1Var.f76996S8.m21855d();
+                pr1Var.getNotificationsController().m31201G(pr1Var.f60718q6, 0L, !z);
+                pr1Var.m23838fd(false);
+                pr1Var.m23906nc(z ? 2131752269 : 2131752347);
                 break;
             case 2:
-                Boolean bool = (Boolean) obj;
-                TLRPC.TL_error tL_error = (TLRPC.TL_error) obj2;
-                boolean z = false;
-                vr1Var.f77098Zc = false;
-                if (!vr1Var.isFinished && a01.m8a(vr1Var)) {
-                    z = true;
-                }
-                a01 m10b0 = z ? a01.m10b0(vr1Var) : a01.m7Y();
-                if (bool.booleanValue()) {
-                    m10b0.m23I(R.raw.contact_check, s76.m24195M0(2131747798, null), s76.m24195M0(2131747799, null)).mo22340j();
-                } else {
-                    m10b0.m37Z(tL_error).mo22340j();
-                }
-                if (z) {
-                    vr1Var.m28039Bd(true);
-                    break;
-                }
+                pr1Var.getMessagesController().m25710b(!z ? 1 : 0, 0, pr1Var.f60718q6);
+                pr1Var.m23906nc(z ? 2131752199 : 2131752395);
                 break;
             case 3:
-                vr1Var.m28482z8((Integer) obj, (Boolean) obj2);
+                un1 un1Var = pr1Var.f60155E0;
+                if (un1Var != null) {
+                    int childCount = un1Var.getChildCount();
+                    for (int i = 0; i < childCount; i++) {
+                        View childAt = pr1Var.f60155E0.getChildAt(i);
+                        if ((childAt instanceof g92) && (messageObject = (g92Var = (g92) childAt).getMessageObject()) != null && messageObject.m9860U(pr1Var.f60470Z3)) {
+                            g92Var.m7954a4(z ? 1 : 0, true, true);
+                        }
+                    }
+                }
+                pr1Var.f60470Z3 = null;
                 break;
             default:
-                vr1Var.m28024A8((Long) obj, (Boolean) obj2);
+                pr1Var.m24012zd(0, z);
                 break;
         }
+    }
+
+    public /* synthetic */ ni1(pr1 pr1Var, boolean z, byte b) {
+        this.f47055a = b;
+        this.f47056b = pr1Var;
+        this.f47057c = z;
     }
 }

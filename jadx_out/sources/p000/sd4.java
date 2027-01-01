@@ -1,423 +1,45 @@
 package p000;
 
 import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.drawable.Drawable;
-import android.text.TextUtils;
-import android.view.MotionEvent;
 import android.view.View;
-import java.text.SimpleDateFormat;
-import java.util.ArrayList;
-import java.util.Calendar;
-import java.util.GregorianCalendar;
-import java.util.HashSet;
-import java.util.Locale;
-import java.util.regex.Matcher;
-import java.util.regex.Pattern;
-import org.telegram.messenger.web.R;
-import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class sd4 extends h49 implements zjb {
+public final class sd4 extends m36 {
 
-    /* renamed from: l3 */
-    public static final qd4[] f66304l3 = {new qd4(R.drawable.search_media_filled, 2131745080, new TLRPC.TL_inputMessagesFilterPhotoVideo(), 0), new qd4(R.drawable.search_links_filled, 2131745083, new TLRPC.TL_inputMessagesFilterUrl(), 2), new qd4(R.drawable.search_files_filled, 2131745087, new TLRPC.TL_inputMessagesFilterDocument(), 1), new qd4(R.drawable.search_music_filled, 2131745078, new TLRPC.TL_inputMessagesFilterMusic(), 3), new qd4(R.drawable.search_voice_filled, 2131745075, new TLRPC.TL_inputMessagesFilterRoundVoice(), 5)};
+    /* renamed from: q */
+    public final /* synthetic */ bd2 f69158q;
 
-    /* renamed from: m3 */
-    public static final Pattern f66305m3 = Pattern.compile("20[0-9]{1,2}");
-
-    /* renamed from: n3 */
-    public static final Pattern f66306n3 = Pattern.compile("(\\w{3,}) ([0-9]{0,4})");
-
-    /* renamed from: o3 */
-    public static final Pattern f66307o3 = Pattern.compile("([0-9]{0,4}) (\\w{2,})");
-
-    /* renamed from: p3 */
-    public static final Pattern f66308p3 = Pattern.compile("^([0-9]{1,4})(\\.| |/|\\-)([0-9]{1,4})$");
-
-    /* renamed from: q3 */
-    public static final Pattern f66309q3 = Pattern.compile("^([0-9]{1,2})(\\.| |/|\\-)([0-9]{1,2})(\\.| |/|\\-)([0-9]{1,4})$");
-
-    /* renamed from: r3 */
-    public static final int[] f66310r3 = {31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31};
-
-    /* renamed from: g3 */
-    public final ArrayList f66311g3;
-
-    /* renamed from: h3 */
-    public final ArrayList f66312h3;
-
-    /* renamed from: i3 */
-    public final zc2 f66313i3;
-
-    /* renamed from: j3 */
-    public boolean f66314j3;
-
-    /* renamed from: k3 */
-    public final nd4 f66315k3;
-
-    public sd4(Context context, ckb ckbVar) {
-        super(context, ckbVar);
-        this.f66311g3 = new ArrayList();
-        this.f66312h3 = new ArrayList();
-        this.f66314j3 = true;
-        this.f66315k3 = new nd4(this);
-        zc2 zc2Var = new zc2((byte) 2, this, false);
-        this.f66313i3 = zc2Var;
-        zc2Var.m3497i1(0);
-        setLayoutManager(zc2Var);
-        setAdapter(new mu0(this, (byte) 3));
-        m1576i(new wn1((byte) 4));
-        setItemAnimator(new md4());
-        setWillNotDraw(false);
-        setHideIfEmpty(false);
-        setSelectorRadius(AbstractC1097nl.m16645M(28.0f));
-        elb.m6711l(this, 20, gkb.f23861i6, ckbVar);
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public sd4(bd2 bd2Var, Context context) {
+        super(context);
+        this.f69158q = bd2Var;
     }
 
-    /* renamed from: G1 */
-    public static void m24551G1(int i, int i2, ArrayList arrayList) {
-        int i3 = i2;
-        if (i3 < 0 || i3 >= 12 || i < 0 || i >= f66310r3[i3]) {
-            return;
-        }
-        int i4 = Calendar.getInstance().get(1);
-        long timeInMillis = Calendar.getInstance().getTimeInMillis();
-        GregorianCalendar gregorianCalendar = (GregorianCalendar) Calendar.getInstance();
-        int i5 = i4;
-        while (i5 >= 2013) {
-            if (i3 != 1 || i != 28 || gregorianCalendar.isLeapYear(i5)) {
-                Calendar calendar = Calendar.getInstance();
-                calendar.set(i5, i3, i + 1, 0, 0, 0);
-                long timeInMillis2 = calendar.getTimeInMillis();
-                if (timeInMillis2 <= timeInMillis) {
-                    calendar.set(i5, i2, i + 2, 0, 0, 0);
-                    long timeInMillis3 = calendar.getTimeInMillis() - 1;
-                    if (i5 == i4) {
-                        arrayList.add(new od4(timeInMillis2, timeInMillis3, s76.m24179D0().m24273p0().format(timeInMillis2)));
-                    } else {
-                        arrayList.add(new od4(timeInMillis2, timeInMillis3, s76.m24179D0().m24244C0().format(timeInMillis2)));
-                    }
+    /* JADX WARN: Code restructure failed: missing block: B:10:0x0032, code lost:
+    
+        if ((p000.AbstractC0361gm.m8796M(21.0f) + r6.getRight()) > ((p000.zd4) r5.f69158q.f4951J).getMeasuredWidth()) goto L12;
+     */
+    @Override // p000.m36, p000.k69
+    /* renamed from: g */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final void mo1921g(View view, j69 j69Var) {
+        int m16095j = m16095j(m16098o(), view);
+        if (m16095j > 0 || (m16095j == 0 && view.getLeft() - AbstractC0361gm.m8796M(21.0f) < 0)) {
+            m16095j += AbstractC0361gm.m8796M(60.0f);
+        } else {
+            if (m16095j >= 0) {
+                if (m16095j == 0) {
                 }
             }
-            i5--;
-            i3 = i2;
+            m16095j -= AbstractC0361gm.m8796M(60.0f);
         }
-    }
-
-    /* renamed from: H1 */
-    public static void m24552H1(int i, int i2, ArrayList arrayList) {
-        int i3 = Calendar.getInstance().get(1);
-        long timeInMillis = Calendar.getInstance().getTimeInMillis();
-        if (i2 < 2013 || i2 > i3) {
-            return;
+        int mo10052k = mo10052k(mo5521p(), view);
+        int max = Math.max(xm7.f86536I2, mo7499m((int) Math.sqrt((mo10052k * mo10052k) + (m16095j * m16095j))));
+        if (max > 0) {
+            j69Var.m12985b(-m16095j, -mo10052k, max, this.f42337j);
         }
-        Calendar calendar = Calendar.getInstance();
-        calendar.set(i2, i, 1, 0, 0, 0);
-        long timeInMillis2 = calendar.getTimeInMillis();
-        if (timeInMillis2 <= timeInMillis) {
-            calendar.add(2, 1);
-            arrayList.add(new od4(timeInMillis2, calendar.getTimeInMillis() - 1, s76.m24179D0().m24279u0().format(timeInMillis2)));
-        }
-    }
-
-    /* renamed from: I1 */
-    public static void m24553I1(String str, ArrayList arrayList) {
-        arrayList.clear();
-        if (str != null) {
-            String trim = str.trim();
-            if (trim.length() >= 3) {
-                if (s76.m24195M0(2131745381, null).toLowerCase().startsWith(trim) || "today".startsWith(trim)) {
-                    Calendar calendar = Calendar.getInstance();
-                    int i = calendar.get(1);
-                    int i2 = calendar.get(2);
-                    int i3 = calendar.get(5);
-                    calendar.set(i, i2, i3, 0, 0, 0);
-                    long timeInMillis = calendar.getTimeInMillis();
-                    calendar.set(i, i2, i3 + 1, 0, 0, 0);
-                    arrayList.add(new od4(timeInMillis, calendar.getTimeInMillis() - 1, s76.m24195M0(2131745381, null)));
-                    return;
-                }
-                if (s76.m24195M0(2131745380, null).toLowerCase().startsWith(trim) || "yesterday".startsWith(trim)) {
-                    Calendar calendar2 = Calendar.getInstance();
-                    int i4 = calendar2.get(1);
-                    int i5 = calendar2.get(2);
-                    int i6 = calendar2.get(5);
-                    calendar2.set(i4, i5, i6, 0, 0, 0);
-                    long timeInMillis2 = calendar2.getTimeInMillis() - 86400000;
-                    calendar2.set(i4, i5, i6 + 1, 0, 0, 0);
-                    arrayList.add(new od4(timeInMillis2, calendar2.getTimeInMillis() - 86400001, s76.m24195M0(2131745380, null)));
-                    return;
-                }
-                Calendar calendar3 = Calendar.getInstance();
-                int i7 = -1;
-                if (trim.length() > 3) {
-                    SimpleDateFormat simpleDateFormat = new SimpleDateFormat("EEEE", Locale.ENGLISH);
-                    for (int i8 = 0; i8 < 7; i8++) {
-                        calendar3.set(7, i8);
-                        if (s76.m24179D0().m24242A0().format(calendar3.getTime()).toLowerCase().startsWith(trim) || simpleDateFormat.format(calendar3.getTime()).toLowerCase().startsWith(trim)) {
-                            i7 = i8;
-                            break;
-                        }
-                    }
-                }
-                if (i7 >= 0) {
-                    Calendar calendar4 = Calendar.getInstance();
-                    long timeInMillis3 = calendar4.getTimeInMillis();
-                    calendar4.set(7, i7);
-                    if (calendar4.getTimeInMillis() > timeInMillis3) {
-                        calendar4.setTimeInMillis(calendar4.getTimeInMillis() - 604800000);
-                    }
-                    int i9 = calendar4.get(1);
-                    int i10 = calendar4.get(2);
-                    int i11 = calendar4.get(5);
-                    calendar4.set(i9, i10, i11, 0, 0, 0);
-                    long timeInMillis4 = calendar4.getTimeInMillis();
-                    calendar4.set(i9, i10, i11 + 1, 0, 0, 0);
-                    arrayList.add(new od4(timeInMillis4, calendar4.getTimeInMillis() - 1, s76.m24179D0().m24242A0().format(timeInMillis4)));
-                    return;
-                }
-                Matcher matcher = f66308p3.matcher(trim);
-                if (matcher.matches()) {
-                    String group = matcher.group(1);
-                    String group2 = matcher.group(3);
-                    int parseInt = Integer.parseInt(group);
-                    int parseInt2 = Integer.parseInt(group2);
-                    if (parseInt <= 0 || parseInt > 31) {
-                        if (parseInt < 2013 || parseInt2 > 12) {
-                            return;
-                        }
-                        m24552H1(parseInt2 - 1, parseInt, arrayList);
-                        return;
-                    }
-                    if (parseInt2 >= 2013 && parseInt <= 12) {
-                        m24552H1(parseInt - 1, parseInt2, arrayList);
-                        return;
-                    } else {
-                        if (parseInt2 <= 12) {
-                            m24551G1(parseInt - 1, parseInt2 - 1, arrayList);
-                            return;
-                        }
-                        return;
-                    }
-                }
-                Matcher matcher2 = f66309q3.matcher(trim);
-                if (matcher2.matches()) {
-                    String group3 = matcher2.group(1);
-                    String group4 = matcher2.group(3);
-                    String group5 = matcher2.group(5);
-                    if (matcher2.group(2).equals(matcher2.group(4))) {
-                        int parseInt3 = Integer.parseInt(group3);
-                        int parseInt4 = Integer.parseInt(group4) - 1;
-                        int parseInt5 = Integer.parseInt(group5);
-                        if (parseInt5 >= 10 && parseInt5 <= 99) {
-                            parseInt5 += 2000;
-                        }
-                        int i12 = parseInt5;
-                        int i13 = Calendar.getInstance().get(1);
-                        int i14 = parseInt3 - 1;
-                        if (parseInt4 < 0 || parseInt4 >= 12 || i14 < 0 || i14 >= f66310r3[parseInt4] || i12 < 2013 || i12 > i13) {
-                            return;
-                        }
-                        Calendar calendar5 = Calendar.getInstance();
-                        calendar5.set(i12, parseInt4, parseInt3, 0, 0, 0);
-                        long timeInMillis5 = calendar5.getTimeInMillis();
-                        calendar5.set(i12, parseInt4, parseInt3 + 1, 0, 0, 0);
-                        arrayList.add(new od4(timeInMillis5, calendar5.getTimeInMillis() - 1, s76.m24179D0().m24244C0().format(timeInMillis5)));
-                        return;
-                    }
-                    return;
-                }
-                if (f66305m3.matcher(trim).matches()) {
-                    int intValue = Integer.valueOf(trim).intValue();
-                    int i15 = Calendar.getInstance().get(1);
-                    if (intValue < 2013) {
-                        while (i15 >= 2013) {
-                            Calendar calendar6 = Calendar.getInstance();
-                            calendar6.set(i15, 0, 1, 0, 0, 0);
-                            long timeInMillis6 = calendar6.getTimeInMillis();
-                            calendar6.set(i15 + 1, 0, 1, 0, 0, 0);
-                            arrayList.add(new od4(timeInMillis6, calendar6.getTimeInMillis() - 1, Integer.toString(i15)));
-                            i15--;
-                        }
-                        return;
-                    }
-                    if (intValue <= i15) {
-                        Calendar calendar7 = Calendar.getInstance();
-                        calendar7.set(intValue, 0, 1, 0, 0, 0);
-                        long timeInMillis7 = calendar7.getTimeInMillis();
-                        calendar7.set(intValue + 1, 0, 1, 0, 0, 0);
-                        arrayList.add(new od4(timeInMillis7, calendar7.getTimeInMillis() - 1, Integer.toString(intValue)));
-                        return;
-                    }
-                    return;
-                }
-                Matcher matcher3 = f66306n3.matcher(trim);
-                if (matcher3.matches()) {
-                    String group6 = matcher3.group(1);
-                    String group7 = matcher3.group(2);
-                    int m24554J1 = m24554J1(group6);
-                    if (m24554J1 >= 0) {
-                        int intValue2 = Integer.valueOf(group7).intValue();
-                        if (intValue2 > 0 && intValue2 <= 31) {
-                            m24551G1(intValue2 - 1, m24554J1, arrayList);
-                            return;
-                        } else if (intValue2 >= 2013) {
-                            m24552H1(m24554J1, intValue2, arrayList);
-                            return;
-                        }
-                    }
-                }
-                Matcher matcher4 = f66307o3.matcher(trim);
-                if (matcher4.matches()) {
-                    String group8 = matcher4.group(1);
-                    int m24554J12 = m24554J1(matcher4.group(2));
-                    if (m24554J12 >= 0) {
-                        int intValue3 = Integer.valueOf(group8).intValue();
-                        if (intValue3 > 0 && intValue3 <= 31) {
-                            m24551G1(intValue3 - 1, m24554J12, arrayList);
-                            return;
-                        } else if (intValue3 >= 2013) {
-                            m24552H1(m24554J12, intValue3, arrayList);
-                        }
-                    }
-                }
-                if (TextUtils.isEmpty(trim) || trim.length() <= 2) {
-                    return;
-                }
-                int m24554J13 = m24554J1(trim);
-                long timeInMillis8 = Calendar.getInstance().getTimeInMillis();
-                if (m24554J13 >= 0) {
-                    for (int i16 = Calendar.getInstance().get(1); i16 >= 2013; i16--) {
-                        Calendar calendar8 = Calendar.getInstance();
-                        calendar8.set(i16, m24554J13, 1, 0, 0, 0);
-                        long timeInMillis9 = calendar8.getTimeInMillis();
-                        if (timeInMillis9 <= timeInMillis8) {
-                            calendar8.add(2, 1);
-                            arrayList.add(new od4(timeInMillis9, calendar8.getTimeInMillis() - 1, s76.m24179D0().m24279u0().format(timeInMillis9)));
-                        }
-                    }
-                }
-            }
-        }
-    }
-
-    /* renamed from: J1 */
-    public static int m24554J1(String str) {
-        String[] strArr = {s76.m24195M0(2131748833, null).toLowerCase(), s76.m24195M0(2131750787, null).toLowerCase(), s76.m24195M0(2131748427, null).toLowerCase(), s76.m24195M0(2131754158, null).toLowerCase(), s76.m24195M0(2131748406, null).toLowerCase(), s76.m24195M0(2131748811, null).toLowerCase(), s76.m24195M0(2131748813, null).toLowerCase(), s76.m24195M0(2131753880, null).toLowerCase(), s76.m24195M0(2131745238, null).toLowerCase(), s76.m24195M0(2131747505, null).toLowerCase(), s76.m24195M0(2131747510, null).toLowerCase(), s76.m24195M0(2131751563, null).toLowerCase()};
-        String[] strArr2 = new String[12];
-        Calendar calendar = Calendar.getInstance();
-        for (int i = 1; i <= 12; i++) {
-            calendar.set(0, 0, 0, 0, 0, 0);
-            calendar.set(2, i);
-            strArr2[i - 1] = calendar.getDisplayName(2, 2, Locale.ENGLISH).toLowerCase();
-        }
-        for (int i2 = 0; i2 < 12; i2++) {
-            if (strArr2[i2].startsWith(str) || strArr[i2].startsWith(str)) {
-                return i2;
-            }
-        }
-        return -1;
-    }
-
-    /* renamed from: K1 */
-    public final void m24555K1(ArrayList arrayList, ArrayList arrayList2, boolean z) {
-        ArrayList arrayList3 = this.f66312h3;
-        arrayList3.clear();
-        ArrayList arrayList4 = this.f66311g3;
-        arrayList3.addAll(arrayList4);
-        arrayList4.clear();
-        if (arrayList != null) {
-            for (int i = 0; i < arrayList.size(); i++) {
-                Object obj = arrayList.get(i);
-                if (obj instanceof TLRPC.User) {
-                    TLRPC.User user = (TLRPC.User) obj;
-                    qd4 qd4Var = new qd4(R.drawable.search_users_filled, 4, e7c.m6212h(e7c.f14729t0).m6220f().f50426id == user.f50426id ? s76.m24195M0(2131745574, null) : vs2.m28526m(10, user.first_name, user.last_name));
-                    qd4Var.f59542f = user;
-                    arrayList4.add(qd4Var);
-                } else if (obj instanceof TLRPC.Chat) {
-                    TLRPC.Chat chat = (TLRPC.Chat) obj;
-                    String str = chat.title;
-                    if (str.length() > 12) {
-                        str = str.substring(0, 10).concat("...");
-                    }
-                    qd4 qd4Var2 = new qd4(R.drawable.search_users_filled, 4, str);
-                    qd4Var2.f59542f = chat;
-                    arrayList4.add(qd4Var2);
-                }
-            }
-        }
-        if (arrayList2 != null) {
-            for (int i2 = 0; i2 < arrayList2.size(); i2++) {
-                od4 od4Var = (od4) arrayList2.get(i2);
-                qd4 qd4Var3 = new qd4(R.drawable.search_date_filled, 6, od4Var.f48679a);
-                qd4Var3.f59543g = od4Var;
-                arrayList4.add(qd4Var3);
-            }
-        }
-        if (z) {
-            arrayList4.add(new qd4(R.drawable.chats_archive, 2131754135, null, 7));
-        }
-        if (getAdapter() != null) {
-            k01 k01Var = new k01(getAdapter(), (byte) 3);
-            o0d.m17161a(this.f66315k3, true).m14193b(k01Var);
-            if (arrayList4.isEmpty() || !k01Var.f35533b) {
-                return;
-            }
-            this.f66313i3.mo3493g1(0, 0);
-        }
-    }
-
-    public ArrayList<glb> getThemeDescriptions() {
-        ArrayList<glb> arrayList = new ArrayList<>();
-        arrayList.add(new glb(this, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (flb) null, gkb.f23766e7));
-        arrayList.add(new glb(this, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (flb) null, gkb.f23790f7));
-        return arrayList;
-    }
-
-    @Override // androidx.recyclerview.widget.RecyclerView, android.view.View
-    public final void onDraw(Canvas canvas) {
-        super.onDraw(canvas);
-        if (this.f66314j3) {
-            canvas.drawRect(0.0f, getMeasuredHeight() - 1, getMeasuredWidth(), getMeasuredHeight(), gkb.f23878j0);
-        }
-    }
-
-    @Override // p000.h49, androidx.recyclerview.widget.RecyclerView, android.view.ViewGroup
-    public final boolean onInterceptTouchEvent(MotionEvent motionEvent) {
-        if (isEnabled()) {
-            return super.onInterceptTouchEvent(motionEvent);
-        }
-        return false;
-    }
-
-    @Override // p000.h49, androidx.recyclerview.widget.RecyclerView, android.view.View
-    public final boolean onTouchEvent(MotionEvent motionEvent) {
-        if (isEnabled()) {
-            return super.onTouchEvent(motionEvent);
-        }
-        return false;
-    }
-
-    @Override // p000.zjb
-    public final void updateColors() {
-        for (int i = 0; i < getCachedChildCount(); i++) {
-            View m1561Q = m1561Q(i);
-            if (m1561Q instanceof pd4) {
-                ((pd4) m1561Q).updateColors();
-            }
-        }
-        for (int i2 = 0; i2 < getAttachedScrapChildCount(); i2++) {
-            View m1560P = m1560P(i2);
-            if (m1560P instanceof pd4) {
-                ((pd4) m1560P).updateColors();
-            }
-        }
-    }
-
-    @Override // p000.zjb
-    public final void addColorKeys(HashSet hashSet) {
     }
 }

@@ -1,31 +1,48 @@
 package p000;
 
-import java.util.UUID;
+import java.math.RoundingMode;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public interface wm3 {
+public abstract /* synthetic */ class wm3 {
+
     /* renamed from: a */
-    UUID mo65a();
+    public static final /* synthetic */ int[] f83251a;
 
-    /* renamed from: b */
-    boolean mo66b();
-
-    /* renamed from: c */
-    void mo67c(zm3 zm3Var);
-
-    /* renamed from: d */
-    void mo68d(zm3 zm3Var);
-
-    /* renamed from: e */
-    int mo69e();
-
-    /* renamed from: f */
-    boolean mo70f(String str);
-
-    /* renamed from: g */
-    vm3 mo71g();
-
-    /* renamed from: h */
-    zm4 mo72h();
+    static {
+        int[] iArr = new int[RoundingMode.values().length];
+        f83251a = iArr;
+        try {
+            iArr[RoundingMode.UNNECESSARY.ordinal()] = 1;
+        } catch (NoSuchFieldError unused) {
+        }
+        try {
+            f83251a[RoundingMode.FLOOR.ordinal()] = 2;
+        } catch (NoSuchFieldError unused2) {
+        }
+        try {
+            f83251a[RoundingMode.CEILING.ordinal()] = 3;
+        } catch (NoSuchFieldError unused3) {
+        }
+        try {
+            f83251a[RoundingMode.DOWN.ordinal()] = 4;
+        } catch (NoSuchFieldError unused4) {
+        }
+        try {
+            f83251a[RoundingMode.UP.ordinal()] = 5;
+        } catch (NoSuchFieldError unused5) {
+        }
+        try {
+            f83251a[RoundingMode.HALF_EVEN.ordinal()] = 6;
+        } catch (NoSuchFieldError unused6) {
+        }
+        try {
+            f83251a[RoundingMode.HALF_UP.ordinal()] = 7;
+        } catch (NoSuchFieldError unused7) {
+        }
+        try {
+            f83251a[RoundingMode.HALF_DOWN.ordinal()] = 8;
+        } catch (NoSuchFieldError unused8) {
+        }
+    }
 }

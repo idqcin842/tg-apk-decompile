@@ -1,24 +1,29 @@
 package p000;
 
-import android.view.View;
-import java.io.Serializable;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class q5c implements t8c, u8c {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class q5c extends m5c {
+    public u6c peer;
+    public int top_msg_id;
 
-    /* renamed from: a */
-    public final /* synthetic */ r5c f59024a;
-
-    @Override // p000.u8c
-    /* renamed from: d */
-    public final Boolean mo4207d(g4c g4cVar, View view, Integer num, Float f, Float f2) {
-        return Boolean.valueOf(this.f59024a.mo393c0(g4cVar, view));
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "notifyForumTopic";
     }
 
-    @Override // p000.t8c
-    /* renamed from: k */
-    public final void mo1175k(Object obj, Object obj2, Number number, Serializable serializable, Serializable serializable2) {
-        this.f59024a.mo392b0((g4c) obj, (View) obj2);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.peer = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.top_msg_id = inputSerializedData.readInt32(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(577659656);
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.top_msg_id);
     }
 }

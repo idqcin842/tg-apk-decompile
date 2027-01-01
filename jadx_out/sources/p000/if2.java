@@ -1,108 +1,96 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.Matrix;
-import android.graphics.Paint;
-import android.graphics.Path;
-import java.util.Random;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class if2 {
-
-    /* renamed from: g */
-    public float f29921g;
-
-    /* renamed from: j */
-    public float f29924j;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class if2 implements rr9 {
 
     /* renamed from: a */
-    private Path f29915a = new Path();
+    public final jf2 f30198a;
 
     /* renamed from: b */
-    public final float[] f29916b = new float[4];
+    public final pr9 f30199b;
 
     /* renamed from: c */
-    public final float[] f29917c = new float[4];
+    public final int f30200c;
 
     /* renamed from: d */
-    public final Matrix f29918d = new Matrix();
-
-    /* renamed from: h */
-    public final Random f29922h = new Random();
-
-    /* renamed from: f */
-    public final byte f29920f = 6;
+    public boolean f30201d;
 
     /* renamed from: e */
-    public final float f29919e = (float) (Math.tan(0.2617993877991494d) * 1.3333333333333333d);
+    public final /* synthetic */ jf2 f30202e;
 
-    /* renamed from: i */
-    public final float[] f29923i = new float[6];
-
-    public if2() {
-        for (int i = 0; i < this.f29920f; i++) {
-            this.f29923i[i] = (this.f29922h.nextInt() % 100) / 100.0f;
-        }
+    public if2(jf2 jf2Var, jf2 jf2Var2, pr9 pr9Var, int i) {
+        this.f30202e = jf2Var;
+        this.f30198a = jf2Var2;
+        this.f30199b = pr9Var;
+        this.f30200c = i;
     }
 
+    @Override // p000.rr9
     /* renamed from: a */
-    public final void m11694a(float f, float f2, Canvas canvas, Paint paint) {
-        float f3 = this.f29921g;
-        float f4 = (f3 - 0.0f) - 0.0f;
-        float f5 = f3 + 0.0f + 0.0f;
-        float max = Math.max(f4, f5);
-        float f6 = this.f29919e;
-        float f7 = max * f6 * 1.0f;
-        this.f29915a.reset();
-        int i = 0;
-        while (true) {
-            byte b = this.f29920f;
-            if (i >= b) {
-                canvas.save();
-                canvas.rotate(0.0f, f, f2);
-                canvas.drawPath(this.f29915a, paint);
-                canvas.restore();
-                return;
-            }
-            Matrix matrix = this.f29918d;
-            matrix.reset();
-            float f8 = 360.0f / b;
-            matrix.setRotate(i * f8, f, f2);
-            float f9 = i % 2 == 0 ? f4 : f5;
-            float f10 = this.f29924j;
-            float[] fArr = this.f29923i;
-            float f11 = (fArr[i] * f10) + f9;
-            float[] fArr2 = this.f29916b;
-            fArr2[0] = f;
-            float f12 = f2 - f11;
-            fArr2[1] = f12;
-            float f13 = f5;
-            fArr2[2] = AbstractC1442pw.m22222y(f10, fArr[i], f6, f + f7);
-            fArr2[3] = f12;
-            matrix.mapPoints(fArr2);
-            int i2 = i + 1;
-            int i3 = i2 >= b ? 0 : i2;
-            float f14 = i3 % 2 == 0 ? f4 : f13;
-            float f15 = this.f29924j;
-            float f16 = (fArr[i3] * f15) + f14;
-            float[] fArr3 = this.f29917c;
-            fArr3[0] = f;
-            float f17 = f2 - f16;
-            fArr3[1] = f17;
-            float f18 = f4;
-            fArr3[2] = AbstractC1442pw.m22222y(f15, fArr[i3], f6, f - f7);
-            fArr3[3] = f17;
-            matrix.reset();
-            matrix.setRotate(f8 * i3, f, f2);
-            matrix.mapPoints(fArr3);
-            if (i == 0) {
-                this.f29915a.moveTo(fArr2[0], fArr2[1]);
-            }
-            this.f29915a.cubicTo(fArr2[2], fArr2[3], fArr3[2], fArr3[3], fArr3[0], fArr3[1]);
-            i = i2;
-            f5 = f13;
-            f4 = f18;
+    public final int mo6501a() {
+        return 0;
+    }
+
+    @Override // p000.rr9
+    /* renamed from: b */
+    public final int mo6502b(s14 s14Var, n53 n53Var, int i) {
+        jf2 jf2Var = this.f30202e;
+        if (jf2Var.m13118z()) {
+            return -3;
         }
+        ye0 ye0Var = jf2Var.f34003P;
+        pr9 pr9Var = this.f30199b;
+        if (ye0Var != null && ye0Var.m32855e(this.f30200c + 1) <= pr9Var.m24044v()) {
+            return -3;
+        }
+        m11782c();
+        return pr9Var.m24022F(s14Var, n53Var, i, jf2Var.f34009V);
+    }
+
+    /* renamed from: c */
+    public final void m11782c() {
+        if (this.f30201d) {
+            return;
+        }
+        jf2 jf2Var = this.f30202e;
+        C1431pq c1431pq = jf2Var.f34016h;
+        int[] iArr = jf2Var.f34011b;
+        int i = this.f30200c;
+        c1431pq.m23239j(iArr[i], jf2Var.f34012c[i], 0, null, jf2Var.f34001N);
+        this.f30201d = true;
+    }
+
+    @Override // p000.rr9
+    /* renamed from: k */
+    public final boolean mo6504k() {
+        jf2 jf2Var = this.f30202e;
+        return !jf2Var.m13118z() && this.f30199b.m24017A(jf2Var.f34009V);
+    }
+
+    @Override // p000.rr9
+    /* renamed from: o */
+    public final int mo6505o(long j) {
+        jf2 jf2Var = this.f30202e;
+        if (jf2Var.m13118z()) {
+            return 0;
+        }
+        boolean z = jf2Var.f34009V;
+        pr9 pr9Var = this.f30199b;
+        int m24046x = pr9Var.m24046x(j, z);
+        ye0 ye0Var = jf2Var.f34003P;
+        if (ye0Var != null) {
+            m24046x = Math.min(m24046x, ye0Var.m32855e(this.f30200c + 1) - pr9Var.m24044v());
+        }
+        pr9Var.m24028L(m24046x);
+        if (m24046x > 0) {
+            m11782c();
+        }
+        return m24046x;
+    }
+
+    @Override // p000.rr9
+    /* renamed from: h */
+    public final void mo6503h() {
     }
 }

@@ -1,6 +1,6 @@
 .class Lorg/webrtc/Camera1Session;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Lorg/webrtc/CameraSession;
@@ -323,7 +323,7 @@
 
     .line 19
     .line 20
-    invoke-static {p0}, Lwdb;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
 
     .line 21
     .line 22
@@ -980,7 +980,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Lpw;->c(Landroid/content/Context;)I
+    invoke-static {v0}, Lhx;->c(Landroid/content/Context;)I
 
     .line 4
     .line 5
@@ -1207,7 +1207,7 @@
 
     .line 58
     :cond_2
-    invoke-static {v2, v1, v4}, Lpw;->b(Lorg/webrtc/TextureBufferImpl;ZI)Lorg/webrtc/TextureBufferImpl;
+    invoke-static {v2, v1, v4}, Lhx;->b(Lorg/webrtc/TextureBufferImpl;ZI)Lorg/webrtc/TextureBufferImpl;
 
     .line 59
     .line 60

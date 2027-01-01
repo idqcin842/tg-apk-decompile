@@ -1,123 +1,180 @@
 .class public final Lokc;
-.super Landroid/media/VolumeProvider;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lrhc;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Lwt3;
+.field public options:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "[B>;"
+        }
+    .end annotation
+.end field
 
+.field public peer:Lu6c;
 
-# direct methods
-.method public constructor <init>(Lwt3;III)V
-    .locals 0
+.field public poll_id:J
 
-    .line 1
-    iput-object p1, p0, Lokc;->a:Lwt3;
+.field public positions:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Ljava/lang/Integer;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-    .line 2
-    .line 3
-    invoke-direct {p0, p2, p3, p4}, Landroid/media/VolumeProvider;-><init>(III)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
+.field public qts:I
 
 
 # virtual methods
-.method public final onAdjustVolume(I)V
-    .locals 3
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    iget-object p0, p0, Lokc;->a:Lwt3;
+    const-string p0, "updateMessagePollVote"
 
     .line 2
     .line 3
-    iget-object v0, p0, Lwt3;->f:Ljava/lang/Object;
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 2
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
+
+    .line 2
+    .line 3
     .line 4
+    move-result-wide v0
+
     .line 5
-    check-cast v0, Lce4;
+    iput-wide v0, p0, Lokc;->poll_id:J
 
     .line 6
     .line 7
-    iget-object v0, v0, Lce4;->d:Ljava/lang/Object;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 8
     .line 9
-    check-cast v0, Lcw4;
-
     .line 10
+    move-result v0
+
     .line 11
-    iget-object v0, v0, Lcw4;->a:Lzv4;
+    invoke-static {p1, v0, p2}, Lu6c;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lu6c;
 
     .line 12
     .line 13
-    new-instance v1, Law4;
-
     .line 14
+    move-result-object v0
+
     .line 15
-    const/4 v2, 0x1
+    iput-object v0, p0, Lokc;->peer:Lu6c;
 
     .line 16
-    invoke-direct {v1, p0, p1, v2}, Law4;-><init>(Lwt3;IB)V
-
     .line 17
+    invoke-static {p1, p2}, Lorg/telegram/tgnet/Vector;->deserializeByteArray(Lorg/telegram/tgnet/InputSerializedData;Z)Ljava/util/ArrayList;
+
     .line 18
     .line 19
-    invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
-
     .line 20
+    move-result-object v0
+
     .line 21
+    iput-object v0, p0, Lokc;->options:Ljava/util/ArrayList;
+
     .line 22
+    .line 23
+    invoke-static {p1, p2}, Lorg/telegram/tgnet/Vector;->deserializeInt(Lorg/telegram/tgnet/InputSerializedData;Z)Ljava/util/ArrayList;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object v0
+
+    .line 27
+    iput-object v0, p0, Lokc;->positions:Ljava/util/ArrayList;
+
+    .line 28
+    .line 29
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 30
+    .line 31
+    .line 32
+    move-result p1
+
+    .line 33
+    iput p1, p0, Lokc;->qts:I
+
+    .line 34
+    .line 35
     return-void
 .end method
 
-.method public final onSetVolumeTo(I)V
-    .locals 3
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 2
 
     .line 1
-    iget-object p0, p0, Lokc;->a:Lwt3;
+    const v0, 0x7699f014
 
     .line 2
     .line 3
-    iget-object v0, p0, Lwt3;->f:Ljava/lang/Object;
-
     .line 4
-    .line 5
-    check-cast v0, Lce4;
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
+    .line 5
     .line 6
     .line 7
-    iget-object v0, v0, Lce4;->d:Ljava/lang/Object;
+    iget-wide v0, p0, Lokc;->poll_id:J
 
     .line 8
     .line 9
-    check-cast v0, Lcw4;
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
 
     .line 10
     .line 11
-    iget-object v0, v0, Lcw4;->a:Lzv4;
-
     .line 12
+    iget-object v0, p0, Lokc;->peer:Lu6c;
+
     .line 13
-    new-instance v1, Law4;
-
     .line 14
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
     .line 15
-    const/4 v2, 0x0
-
     .line 16
-    invoke-direct {v1, p0, p1, v2}, Law4;-><init>(Lwt3;IB)V
-
     .line 17
+    iget-object v0, p0, Lokc;->options:Ljava/util/ArrayList;
+
     .line 18
     .line 19
-    invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    invoke-static {p1, v0}, Lorg/telegram/tgnet/Vector;->serializeByteArray(Lorg/telegram/tgnet/OutputSerializedData;Ljava/util/ArrayList;)V
 
     .line 20
     .line 21
     .line 22
+    iget-object v0, p0, Lokc;->positions:Ljava/util/ArrayList;
+
+    .line 23
+    .line 24
+    invoke-static {p1, v0}, Lorg/telegram/tgnet/Vector;->serializeInt(Lorg/telegram/tgnet/OutputSerializedData;Ljava/util/ArrayList;)V
+
+    .line 25
+    .line 26
+    .line 27
+    iget p0, p0, Lokc;->qts:I
+
+    .line 28
+    .line 29
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 30
+    .line 31
+    .line 32
     return-void
 .end method

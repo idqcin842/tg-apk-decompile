@@ -1,9 +1,9 @@
 .class public Lorg/telegram/messenger/VideoEncodingService;
 .super Landroid/app/Service;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lvk7;
+.implements Ltm7;
 
 
 # static fields
@@ -11,9 +11,9 @@
 
 
 # instance fields
-.field public a:Lml7;
+.field public a:Lkn7;
 
-.field public b:Lpk6;
+.field public b:Llm6;
 
 .field public c:I
 
@@ -35,11 +35,11 @@
 
 
 # virtual methods
-.method public final a(Lpk6;)V
+.method public final a(Llm6;)V
     .locals 9
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/VideoEncodingService;->b:Lpk6;
+    iget-object v0, p0, Lorg/telegram/messenger/VideoEncodingService;->b:Llm6;
 
     .line 2
     .line 3
@@ -51,15 +51,15 @@
 
     .line 6
     :cond_0
-    sget v1, Lzk7;->V1:I
+    sget v1, Lxm7;->V1:I
 
     .line 7
     .line 8
-    sget v2, Lzk7;->W1:I
+    sget v2, Lxm7;->W1:I
 
     .line 9
     .line 10
-    sget v3, Lzk7;->X1:I
+    sget v3, Lxm7;->X1:I
 
     .line 11
     .line 12
@@ -71,7 +71,7 @@
 
     .line 15
     .line 16
-    invoke-static {v0}, Lzk7;->f(I)Lzk7;
+    invoke-static {v0}, Lxm7;->f(I)Lxm7;
 
     .line 17
     .line 18
@@ -79,7 +79,7 @@
     move-result-object v0
 
     .line 20
-    invoke-virtual {v0, p0, v3}, Lzk7;->n(Lvk7;I)V
+    invoke-virtual {v0, p0, v3}, Lxm7;->n(Ltm7;I)V
 
     .line 21
     .line 22
@@ -88,7 +88,7 @@
 
     .line 24
     .line 25
-    invoke-static {v0}, Lzk7;->f(I)Lzk7;
+    invoke-static {v0}, Lxm7;->f(I)Lxm7;
 
     .line 26
     .line 27
@@ -96,7 +96,7 @@
     move-result-object v0
 
     .line 29
-    invoke-virtual {v0, p0, v2}, Lzk7;->n(Lvk7;I)V
+    invoke-virtual {v0, p0, v2}, Lxm7;->n(Ltm7;I)V
 
     .line 30
     .line 31
@@ -105,7 +105,7 @@
 
     .line 33
     .line 34
-    invoke-static {v0}, Lzk7;->f(I)Lzk7;
+    invoke-static {v0}, Lxm7;->f(I)Lxm7;
 
     .line 35
     .line 36
@@ -113,7 +113,7 @@
     move-result-object v0
 
     .line 38
-    invoke-virtual {v0, p0, v1}, Lzk7;->n(Lvk7;I)V
+    invoke-virtual {v0, p0, v1}, Lxm7;->n(Ltm7;I)V
 
     .line 39
     .line 40
@@ -123,7 +123,7 @@
 
     .line 42
     .line 43
-    iget-object v0, p1, Lpk6;->a:Lw07;
+    iget-object v0, p1, Llm6;->a:Lh27;
 
     .line 44
     .line 45
@@ -137,11 +137,11 @@
 
     .line 48
     .line 49
-    iget-object v0, v0, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v0, v0, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 50
     .line 51
-    invoke-static {v0}, Lw07;->u3(Lorg/telegram/tgnet/TLRPC$Message;)Z
+    invoke-static {v0}, Lh27;->G3(Lorg/telegram/tgnet/TLRPC$Message;)Z
 
     .line 52
     .line 53
@@ -164,11 +164,11 @@
 
     .line 60
     :goto_0
-    iget-boolean v6, p1, Lpk6;->d:Z
+    iget-boolean v6, p1, Llm6;->d:Z
 
     .line 61
     .line 62
-    iget-object v7, p0, Lorg/telegram/messenger/VideoEncodingService;->a:Lml7;
+    iget-object v7, p0, Lorg/telegram/messenger/VideoEncodingService;->a:Lkn7;
 
     .line 63
     .line 64
@@ -179,12 +179,12 @@
 
     .line 66
     .line 67
-    const v0, 0x7f0ff32e
+    const v0, 0x7f0ff30b
 
     .line 68
     .line 69
     .line 70
-    invoke-static {v0, v8}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v8}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 71
     .line 72
@@ -192,16 +192,16 @@
     move-result-object v6
 
     .line 74
-    invoke-virtual {v7, v6}, Lml7;->l(Ljava/lang/String;)V
+    invoke-virtual {v7, v6}, Lkn7;->l(Ljava/lang/String;)V
 
     .line 75
     .line 76
     .line 77
-    iget-object v6, p0, Lorg/telegram/messenger/VideoEncodingService;->a:Lml7;
+    iget-object v6, p0, Lorg/telegram/messenger/VideoEncodingService;->a:Lkn7;
 
     .line 78
     .line 79
-    invoke-static {v0, v8}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v8}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 80
     .line 81
@@ -209,7 +209,7 @@
     move-result-object v0
 
     .line 83
-    invoke-virtual {v6, v0}, Lml7;->d(Ljava/lang/String;)V
+    invoke-virtual {v6, v0}, Lkn7;->d(Ljava/lang/String;)V
 
     .line 84
     .line 85
@@ -222,12 +222,12 @@
 
     .line 88
     .line 89
-    const v0, 0x7f0fd9e4
+    const v0, 0x7f0fd96f
 
     .line 90
     .line 91
     .line 92
-    invoke-static {v0, v8}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v8}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 93
     .line 94
@@ -235,16 +235,16 @@
     move-result-object v6
 
     .line 96
-    invoke-virtual {v7, v6}, Lml7;->l(Ljava/lang/String;)V
+    invoke-virtual {v7, v6}, Lkn7;->l(Ljava/lang/String;)V
 
     .line 97
     .line 98
     .line 99
-    iget-object v6, p0, Lorg/telegram/messenger/VideoEncodingService;->a:Lml7;
+    iget-object v6, p0, Lorg/telegram/messenger/VideoEncodingService;->a:Lkn7;
 
     .line 100
     .line 101
-    invoke-static {v0, v8}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v8}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 102
     .line 103
@@ -252,7 +252,7 @@
     move-result-object v0
 
     .line 105
-    invoke-virtual {v6, v0}, Lml7;->d(Ljava/lang/String;)V
+    invoke-virtual {v6, v0}, Lkn7;->d(Ljava/lang/String;)V
 
     .line 106
     .line 107
@@ -261,12 +261,12 @@
 
     .line 109
     :cond_4
-    const v0, 0x7f0fd9e1
+    const v0, 0x7f0fd96c
 
     .line 110
     .line 111
     .line 112
-    invoke-static {v0, v8}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v8}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 113
     .line 114
@@ -274,16 +274,16 @@
     move-result-object v6
 
     .line 116
-    invoke-virtual {v7, v6}, Lml7;->l(Ljava/lang/String;)V
+    invoke-virtual {v7, v6}, Lkn7;->l(Ljava/lang/String;)V
 
     .line 117
     .line 118
     .line 119
-    iget-object v6, p0, Lorg/telegram/messenger/VideoEncodingService;->a:Lml7;
+    iget-object v6, p0, Lorg/telegram/messenger/VideoEncodingService;->a:Lkn7;
 
     .line 120
     .line 121
-    invoke-static {v0, v8}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v8}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 122
     .line 123
@@ -291,13 +291,13 @@
     move-result-object v0
 
     .line 125
-    invoke-virtual {v6, v0}, Lml7;->d(Ljava/lang/String;)V
+    invoke-virtual {v6, v0}, Lkn7;->d(Ljava/lang/String;)V
 
     .line 126
     .line 127
     .line 128
     :goto_1
-    iget-object v0, p0, Lorg/telegram/messenger/VideoEncodingService;->a:Lml7;
+    iget-object v0, p0, Lorg/telegram/messenger/VideoEncodingService;->a:Lkn7;
 
     .line 129
     .line 130
@@ -305,17 +305,17 @@
 
     .line 131
     .line 132
-    invoke-virtual {v0, v6, v4, v5}, Lml7;->h(IIZ)V
+    invoke-virtual {v0, v6, v4, v5}, Lkn7;->h(IIZ)V
 
     .line 133
     .line 134
     .line 135
     :cond_5
-    iput-object p1, p0, Lorg/telegram/messenger/VideoEncodingService;->b:Lpk6;
+    iput-object p1, p0, Lorg/telegram/messenger/VideoEncodingService;->b:Llm6;
 
     .line 136
     .line 137
-    iget v0, p1, Lpk6;->c:I
+    iget v0, p1, Llm6;->c:I
 
     .line 138
     .line 139
@@ -323,11 +323,11 @@
 
     .line 140
     .line 141
-    iget-object p1, p1, Lpk6;->a:Lw07;
+    iget-object p1, p1, Llm6;->a:Lh27;
 
     .line 142
     .line 143
-    iget-object p1, p1, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object p1, p1, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 144
     .line 145
@@ -339,7 +339,7 @@
 
     .line 148
     .line 149
-    invoke-static {v0}, Lzk7;->f(I)Lzk7;
+    invoke-static {v0}, Lxm7;->f(I)Lxm7;
 
     .line 150
     .line 151
@@ -347,7 +347,7 @@
     move-result-object p1
 
     .line 153
-    invoke-virtual {p1, p0, v3}, Lzk7;->a(Lvk7;I)V
+    invoke-virtual {p1, p0, v3}, Lxm7;->a(Ltm7;I)V
 
     .line 154
     .line 155
@@ -356,7 +356,7 @@
 
     .line 157
     .line 158
-    invoke-static {p1}, Lzk7;->f(I)Lzk7;
+    invoke-static {p1}, Lxm7;->f(I)Lxm7;
 
     .line 159
     .line 160
@@ -364,7 +364,7 @@
     move-result-object p1
 
     .line 162
-    invoke-virtual {p1, p0, v2}, Lzk7;->a(Lvk7;I)V
+    invoke-virtual {p1, p0, v2}, Lxm7;->a(Ltm7;I)V
 
     .line 163
     .line 164
@@ -373,7 +373,7 @@
 
     .line 166
     .line 167
-    invoke-static {p1}, Lzk7;->f(I)Lzk7;
+    invoke-static {p1}, Lxm7;->f(I)Lxm7;
 
     .line 168
     .line 169
@@ -381,7 +381,7 @@
     move-result-object p1
 
     .line 171
-    invoke-virtual {p1, p0, v1}, Lzk7;->a(Lvk7;I)V
+    invoke-virtual {p1, p0, v1}, Lxm7;->a(Ltm7;I)V
 
     .line 172
     .line 173
@@ -408,7 +408,7 @@
 
     .line 1
     :try_start_0
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 2
     .line 3
@@ -416,7 +416,7 @@
     move-result-object v0
 
     .line 5
-    iget-object v0, v0, Lorg/telegram/messenger/MediaController;->b0:Lpk6;
+    iget-object v0, v0, Lorg/telegram/messenger/MediaController;->e0:Llm6;
 
     .line 6
     .line 7
@@ -432,20 +432,20 @@
 
     .line 11
     .line 12
-    new-instance v1, Lem7;
+    new-instance v1, Lco7;
 
     .line 13
     .line 14
-    invoke-direct {v1, v0}, Lem7;-><init>(Landroid/content/Context;)V
+    invoke-direct {v1, v0}, Lco7;-><init>(Landroid/content/Context;)V
 
     .line 15
     .line 16
     .line 17
-    iget-object p0, p0, Lorg/telegram/messenger/VideoEncodingService;->a:Lml7;
+    iget-object p0, p0, Lorg/telegram/messenger/VideoEncodingService;->a:Lkn7;
 
     .line 18
     .line 19
-    invoke-virtual {p0}, Lml7;->b()Landroid/app/Notification;
+    invoke-virtual {p0}, Lkn7;->b()Landroid/app/Notification;
 
     .line 20
     .line 21
@@ -459,7 +459,7 @@
     const/4 v2, 0x4
 
     .line 25
-    invoke-virtual {v1, v0, v2, p0}, Lem7;->e(Ljava/lang/String;ILandroid/app/Notification;)V
+    invoke-virtual {v1, v0, v2, p0}, Lco7;->e(Ljava/lang/String;ILandroid/app/Notification;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -473,7 +473,7 @@
     move-exception p0
 
     .line 30
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 31
     .line 32
@@ -485,7 +485,7 @@
     .locals 5
 
     .line 1
-    sget v0, Lzk7;->X1:I
+    sget v0, Lxm7;->X1:I
 
     .line 2
     .line 3
@@ -612,7 +612,7 @@
     float-to-int p1, p1
 
     .line 60
-    iget-object p2, p0, Lorg/telegram/messenger/VideoEncodingService;->a:Lml7;
+    iget-object p2, p0, Lorg/telegram/messenger/VideoEncodingService;->a:Lkn7;
 
     .line 61
     .line 62
@@ -628,7 +628,7 @@
 
     .line 66
     .line 67
-    invoke-virtual {p2, p3, p1, v1}, Lml7;->h(IIZ)V
+    invoke-virtual {p2, p3, p1, v1}, Lkn7;->h(IIZ)V
 
     .line 68
     .line 69
@@ -642,7 +642,7 @@
 
     .line 74
     :cond_1
-    sget v0, Lzk7;->V1:I
+    sget v0, Lxm7;->V1:I
 
     .line 75
     .line 76
@@ -650,7 +650,7 @@
 
     .line 77
     .line 78
-    sget v0, Lzk7;->W1:I
+    sget v0, Lxm7;->W1:I
 
     .line 79
     .line 80
@@ -695,16 +695,16 @@
 
     .line 99
     .line 100
-    new-instance p1, Ltac;
+    new-instance p1, Lvye;
 
     .line 101
     .line 102
-    invoke-direct {p1, p0, v1}, Ltac;-><init>(Lorg/telegram/messenger/VideoEncodingService;B)V
+    invoke-direct {p1, p0, v1}, Lvye;-><init>(Lorg/telegram/messenger/VideoEncodingService;B)V
 
     .line 103
     .line 104
     .line 105
-    invoke-static {p1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p1}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 106
     .line 107
@@ -755,11 +755,11 @@
 
     .line 12
     .line 13
-    new-instance v2, Lem7;
+    new-instance v2, Lco7;
 
     .line 14
     .line 15
-    invoke-direct {v2, v1}, Lem7;-><init>(Landroid/content/Context;)V
+    invoke-direct {v2, v1}, Lco7;-><init>(Landroid/content/Context;)V
 
     .line 16
     .line 17
@@ -767,7 +767,7 @@
     const/4 v1, 0x4
 
     .line 19
-    invoke-virtual {v2, v1, v0}, Lem7;->b(ILjava/lang/String;)V
+    invoke-virtual {v2, v1, v0}, Lco7;->b(ILjava/lang/String;)V
 
     .line 20
     .line 21
@@ -776,7 +776,7 @@
 
     .line 23
     .line 24
-    invoke-static {v1}, Lzk7;->f(I)Lzk7;
+    invoke-static {v1}, Lxm7;->f(I)Lxm7;
 
     .line 25
     .line 26
@@ -784,11 +784,11 @@
     move-result-object v1
 
     .line 28
-    sget v2, Lzk7;->X1:I
+    sget v2, Lxm7;->X1:I
 
     .line 29
     .line 30
-    invoke-virtual {v1, p0, v2}, Lzk7;->n(Lvk7;I)V
+    invoke-virtual {v1, p0, v2}, Lxm7;->n(Ltm7;I)V
 
     .line 31
     .line 32
@@ -797,7 +797,7 @@
 
     .line 34
     .line 35
-    invoke-static {v1}, Lzk7;->f(I)Lzk7;
+    invoke-static {v1}, Lxm7;->f(I)Lxm7;
 
     .line 36
     .line 37
@@ -805,11 +805,11 @@
     move-result-object v1
 
     .line 39
-    sget v2, Lzk7;->W1:I
+    sget v2, Lxm7;->W1:I
 
     .line 40
     .line 41
-    invoke-virtual {v1, p0, v2}, Lzk7;->n(Lvk7;I)V
+    invoke-virtual {v1, p0, v2}, Lxm7;->n(Ltm7;I)V
 
     .line 42
     .line 43
@@ -818,7 +818,7 @@
 
     .line 45
     .line 46
-    invoke-static {v1}, Lzk7;->f(I)Lzk7;
+    invoke-static {v1}, Lxm7;->f(I)Lxm7;
 
     .line 47
     .line 48
@@ -826,20 +826,20 @@
     move-result-object v1
 
     .line 50
-    sget v2, Lzk7;->V1:I
+    sget v2, Lxm7;->V1:I
 
     .line 51
     .line 52
-    invoke-virtual {v1, p0, v2}, Lzk7;->n(Lvk7;I)V
+    invoke-virtual {v1, p0, v2}, Lxm7;->n(Ltm7;I)V
 
     .line 53
     .line 54
     .line 55
-    iput-object v0, p0, Lorg/telegram/messenger/VideoEncodingService;->b:Lpk6;
+    iput-object v0, p0, Lorg/telegram/messenger/VideoEncodingService;->b:Llm6;
 
     .line 56
     .line 57
-    sget-boolean p0, Lcy0;->a:Z
+    sget-boolean p0, Luy0;->a:Z
 
     .line 58
     .line 59
@@ -851,7 +851,7 @@
 
     .line 62
     .line 63
-    invoke-static {p0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 64
     .line 65
@@ -879,7 +879,7 @@
 
     .line 7
     :cond_0
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 8
     .line 9
@@ -887,7 +887,7 @@
     move-result-object p1
 
     .line 11
-    iget-object p1, p1, Lorg/telegram/messenger/MediaController;->b0:Lpk6;
+    iget-object p1, p1, Lorg/telegram/messenger/MediaController;->e0:Llm6;
 
     .line 12
     .line 13
@@ -903,7 +903,7 @@
 
     .line 17
     .line 18
-    iget-object p3, p0, Lorg/telegram/messenger/VideoEncodingService;->a:Lml7;
+    iget-object p3, p0, Lorg/telegram/messenger/VideoEncodingService;->a:Lkn7;
 
     .line 19
     .line 20
@@ -911,12 +911,12 @@
 
     .line 21
     .line 22
-    invoke-static {}, Lxm7;->c()V
+    invoke-static {}, Lwo7;->c()V
 
     .line 23
     .line 24
     .line 25
-    new-instance p3, Lml7;
+    new-instance p3, Lkn7;
 
     .line 26
     .line 27
@@ -924,16 +924,16 @@
 
     .line 28
     .line 29
-    sget-object v1, Lxm7;->k0:Ljava/lang/String;
+    sget-object v1, Lwo7;->n0:Ljava/lang/String;
 
     .line 30
     .line 31
-    invoke-direct {p3, v0, v1}, Lml7;-><init>(Landroid/content/Context;Ljava/lang/String;)V
+    invoke-direct {p3, v0, v1}, Lkn7;-><init>(Landroid/content/Context;Ljava/lang/String;)V
 
     .line 32
     .line 33
     .line 34
-    iput-object p3, p0, Lorg/telegram/messenger/VideoEncodingService;->a:Lml7;
+    iput-object p3, p0, Lorg/telegram/messenger/VideoEncodingService;->a:Lkn7;
 
     .line 35
     .line 36
@@ -942,7 +942,7 @@
     .line 37
     .line 38
     .line 39
-    iget-object v1, p3, Lml7;->F:Landroid/app/Notification;
+    iget-object v1, p3, Lkn7;->F:Landroid/app/Notification;
 
     .line 40
     .line 41
@@ -958,7 +958,7 @@
     move-result-wide v0
 
     .line 47
-    iget-object p3, p3, Lml7;->F:Landroid/app/Notification;
+    iget-object p3, p3, Lkn7;->F:Landroid/app/Notification;
 
     .line 48
     .line 49
@@ -966,15 +966,15 @@
 
     .line 50
     .line 51
-    iget-object p3, p0, Lorg/telegram/messenger/VideoEncodingService;->a:Lml7;
+    iget-object p3, p0, Lorg/telegram/messenger/VideoEncodingService;->a:Lkn7;
 
     .line 52
     .line 53
-    sget-object v0, Lxm7;->k0:Ljava/lang/String;
+    sget-object v0, Lwo7;->n0:Ljava/lang/String;
 
     .line 54
     .line 55
-    iput-object v0, p3, Lml7;->y:Ljava/lang/String;
+    iput-object v0, p3, Lkn7;->y:Ljava/lang/String;
 
     .line 56
     .line 57
@@ -985,7 +985,7 @@
     const/4 v1, 0x0
 
     .line 60
-    invoke-static {v0, v1}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 61
     .line 62
@@ -993,23 +993,23 @@
     move-result-object v0
 
     .line 64
-    invoke-virtual {p3, v0}, Lml7;->e(Ljava/lang/CharSequence;)V
+    invoke-virtual {p3, v0}, Lkn7;->e(Ljava/lang/CharSequence;)V
 
     .line 65
     .line 66
     .line 67
     :cond_2
-    invoke-virtual {p0, p1}, Lorg/telegram/messenger/VideoEncodingService;->a(Lpk6;)V
+    invoke-virtual {p0, p1}, Lorg/telegram/messenger/VideoEncodingService;->a(Llm6;)V
 
     .line 68
     .line 69
     .line 70
     :try_start_0
-    iget-object p1, p0, Lorg/telegram/messenger/VideoEncodingService;->a:Lml7;
+    iget-object p1, p0, Lorg/telegram/messenger/VideoEncodingService;->a:Lkn7;
 
     .line 71
     .line 72
-    invoke-virtual {p1}, Lml7;->b()Landroid/app/Notification;
+    invoke-virtual {p1}, Lkn7;->b()Landroid/app/Notification;
 
     .line 73
     .line 74
@@ -1034,25 +1034,25 @@
     move-exception p1
 
     .line 82
-    invoke-static {p1}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p1}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 83
     .line 84
     .line 85
     :goto_0
-    new-instance p1, Ltac;
+    new-instance p1, Lvye;
 
     .line 86
     .line 87
     const/4 p3, 0x0
 
     .line 88
-    invoke-direct {p1, p0, p3}, Ltac;-><init>(Lorg/telegram/messenger/VideoEncodingService;B)V
+    invoke-direct {p1, p0, p3}, Lvye;-><init>(Lorg/telegram/messenger/VideoEncodingService;B)V
 
     .line 89
     .line 90
     .line 91
-    invoke-static {p1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p1}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 92
     .line 93
@@ -1090,7 +1090,7 @@
     move-result-object p1
 
     .line 15
-    invoke-static {p1}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->b(Ljava/lang/String;)V
 
     .line 16
     .line 17

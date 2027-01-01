@@ -1,26 +1,62 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.p005tl.TL_account;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class gmb extends wmb {
+public final class gmb extends TLObject {
 
-    /* renamed from: m2 */
-    public final /* synthetic */ vr1 f24464m2;
+    /* renamed from: a */
+    public static final /* synthetic */ int f23143a = 0;
+    public long bot_id;
+    public int date;
+    public String device;
+    public int flags;
+    public String location;
+    public mgb recipients;
+    public TL_account.TL_businessBotRights rights;
 
-    /* renamed from: n2 */
-    public final /* synthetic */ boolean f24465n2;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public gmb(Object obj, vr1 vr1Var, boolean z) {
-        super(obj, null, true);
-        this.f24464m2 = vr1Var;
-        this.f24465n2 = z;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "connectedBot";
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final void onFragmentClosed() {
-        super.onFragmentClosed();
-        tr1 tr1Var = this.f24464m2.f76779Da;
-        tr1Var.m26085r(tr1Var.f71242f, tr1Var.f71243g, false, Boolean.valueOf(this.f24465n2), false);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.bot_id = inputSerializedData.readInt64(z);
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.recipients = (mgb) TLObject.TLdeserialize("businessBotRecipients", -1198722189 != readInt32 ? null : new mgb(), inputSerializedData, readInt32, z);
+        this.rights = TL_account.TL_businessBotRights.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.device = inputSerializedData.readString(z);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.date = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.location = inputSerializedData.readString(z);
+        }
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(54448129);
+        outputSerializedData.writeInt32(this.flags);
+        outputSerializedData.writeInt64(this.bot_id);
+        this.recipients.serializeToStream(outputSerializedData);
+        this.rights.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeString(this.device);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeInt32(this.date);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            outputSerializedData.writeString(this.location);
+        }
     }
 }

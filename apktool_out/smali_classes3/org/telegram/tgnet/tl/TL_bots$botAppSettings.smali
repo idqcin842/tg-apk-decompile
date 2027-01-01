@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/tl/TL_bots$botAppSettings;
 .super Lorg/telegram/tgnet/TLObject;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -141,7 +141,7 @@
 
     .line 19
     .line 20
-    invoke-static {v0}, Lqcb;->a([B)Ljava/lang/String;
+    invoke-static {v0}, Lddb;->a([B)Ljava/lang/String;
 
     .line 21
     .line 22
@@ -149,7 +149,7 @@
     move-result-object v0
 
     .line 24
-    invoke-static {v0}, Lqcb;->b(Ljava/lang/String;)Landroid/graphics/Path;
+    invoke-static {v0}, Lddb;->b(Ljava/lang/String;)Landroid/graphics/Path;
 
     .line 25
     .line 26

@@ -14,41 +14,41 @@ import p003j$.util.Map;
 import p003j$.util.concurrent.InterfaceC0591t;
 import p003j$.util.function.BiConsumer$CC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.j */
 /* loaded from: classes4.dex */
 public final class C0622j implements Map, Serializable, Map {
     private static final long serialVersionUID = 1978198479659022715L;
 
     /* renamed from: a */
-    public final Map f32209a;
+    public final Map f32231a;
 
     /* renamed from: b */
-    public final C0622j f32210b = this;
+    public final C0622j f32232b = this;
 
     /* renamed from: c */
-    public transient C0628l f32211c;
+    public transient C0628l f32233c;
 
     /* renamed from: d */
-    public transient C0628l f32212d;
+    public transient C0628l f32234d;
 
     /* renamed from: e */
-    public transient C0616h f32213e;
+    public transient C0616h f32235e;
 
     public C0622j(Map map) {
-        this.f32209a = (Map) Objects.requireNonNull(map);
+        this.f32231a = (Map) Objects.requireNonNull(map);
     }
 
     private void writeObject(ObjectOutputStream objectOutputStream) {
-        synchronized (this.f32210b) {
+        synchronized (this.f32232b) {
             objectOutputStream.defaultWriteObject();
         }
     }
 
     @Override // java.util.Map
     public final void clear() {
-        synchronized (this.f32210b) {
-            this.f32209a.clear();
+        synchronized (this.f32232b) {
+            this.f32231a.clear();
         }
     }
 
@@ -62,8 +62,8 @@ public final class C0622j implements Map, Serializable, Map {
     */
     public final Object compute(Object obj, BiFunction biFunction) {
         Object $default$compute;
-        synchronized (this.f32210b) {
-            Map map = this.f32209a;
+        synchronized (this.f32232b) {
+            Map map = this.f32231a;
             if (map instanceof Map) {
                 $default$compute = ((Map) map).compute(obj, biFunction);
             } else if (map instanceof ConcurrentMap) {
@@ -98,8 +98,8 @@ public final class C0622j implements Map, Serializable, Map {
     public final Object computeIfAbsent(Object obj, Function function) {
         Object $default$computeIfAbsent;
         Object apply;
-        synchronized (this.f32210b) {
-            java.util.Map map = this.f32209a;
+        synchronized (this.f32232b) {
+            java.util.Map map = this.f32231a;
             if (map instanceof Map) {
                 $default$computeIfAbsent = ((Map) map).computeIfAbsent(obj, function);
             } else if (map instanceof ConcurrentMap) {
@@ -131,8 +131,8 @@ public final class C0622j implements Map, Serializable, Map {
     */
     public final Object computeIfPresent(Object obj, BiFunction biFunction) {
         Object $default$computeIfPresent;
-        synchronized (this.f32210b) {
-            java.util.Map map = this.f32209a;
+        synchronized (this.f32232b) {
+            java.util.Map map = this.f32231a;
             if (map instanceof Map) {
                 $default$computeIfPresent = ((Map) map).computeIfPresent(obj, biFunction);
             } else if (map instanceof ConcurrentMap) {
@@ -163,8 +163,8 @@ public final class C0622j implements Map, Serializable, Map {
     @Override // java.util.Map
     public final boolean containsKey(Object obj) {
         boolean containsKey;
-        synchronized (this.f32210b) {
-            containsKey = this.f32209a.containsKey(obj);
+        synchronized (this.f32232b) {
+            containsKey = this.f32231a.containsKey(obj);
         }
         return containsKey;
     }
@@ -172,8 +172,8 @@ public final class C0622j implements Map, Serializable, Map {
     @Override // java.util.Map
     public final boolean containsValue(Object obj) {
         boolean containsValue;
-        synchronized (this.f32210b) {
-            containsValue = this.f32209a.containsValue(obj);
+        synchronized (this.f32232b) {
+            containsValue = this.f32231a.containsValue(obj);
         }
         return containsValue;
     }
@@ -181,11 +181,11 @@ public final class C0622j implements Map, Serializable, Map {
     @Override // java.util.Map
     public final Set entrySet() {
         C0628l c0628l;
-        synchronized (this.f32210b) {
-            c0628l = this.f32212d;
+        synchronized (this.f32232b) {
+            c0628l = this.f32234d;
             if (c0628l == null) {
-                c0628l = new C0628l(this.f32209a.entrySet(), this.f32210b);
-                this.f32212d = c0628l;
+                c0628l = new C0628l(this.f32231a.entrySet(), this.f32232b);
+                this.f32234d = c0628l;
             }
         }
         return c0628l;
@@ -197,24 +197,24 @@ public final class C0622j implements Map, Serializable, Map {
         if (this == obj) {
             return true;
         }
-        synchronized (this.f32210b) {
-            equals = this.f32209a.equals(obj);
+        synchronized (this.f32232b) {
+            equals = this.f32231a.equals(obj);
         }
         return equals;
     }
 
     @Override // java.util.Map, p003j$.util.Map
     public final void forEach(BiConsumer biConsumer) {
-        synchronized (this.f32210b) {
-            Map.EL.forEach(this.f32209a, biConsumer);
+        synchronized (this.f32232b) {
+            Map.EL.forEach(this.f32231a, biConsumer);
         }
     }
 
     @Override // java.util.Map
     public final Object get(Object obj) {
         Object obj2;
-        synchronized (this.f32210b) {
-            obj2 = this.f32209a.get(obj);
+        synchronized (this.f32232b) {
+            obj2 = this.f32231a.get(obj);
         }
         return obj2;
     }
@@ -222,8 +222,8 @@ public final class C0622j implements Map, Serializable, Map {
     @Override // java.util.Map, p003j$.util.Map
     public final Object getOrDefault(Object obj, Object obj2) {
         Object orDefault;
-        synchronized (this.f32210b) {
-            orDefault = Map.EL.getOrDefault(this.f32209a, obj, obj2);
+        synchronized (this.f32232b) {
+            orDefault = Map.EL.getOrDefault(this.f32231a, obj, obj2);
         }
         return orDefault;
     }
@@ -231,8 +231,8 @@ public final class C0622j implements Map, Serializable, Map {
     @Override // java.util.Map
     public final int hashCode() {
         int hashCode;
-        synchronized (this.f32210b) {
-            hashCode = this.f32209a.hashCode();
+        synchronized (this.f32232b) {
+            hashCode = this.f32231a.hashCode();
         }
         return hashCode;
     }
@@ -240,8 +240,8 @@ public final class C0622j implements Map, Serializable, Map {
     @Override // java.util.Map
     public final boolean isEmpty() {
         boolean isEmpty;
-        synchronized (this.f32210b) {
-            isEmpty = this.f32209a.isEmpty();
+        synchronized (this.f32232b) {
+            isEmpty = this.f32231a.isEmpty();
         }
         return isEmpty;
     }
@@ -249,11 +249,11 @@ public final class C0622j implements Map, Serializable, Map {
     @Override // java.util.Map
     public final Set keySet() {
         C0628l c0628l;
-        synchronized (this.f32210b) {
-            c0628l = this.f32211c;
+        synchronized (this.f32232b) {
+            c0628l = this.f32233c;
             if (c0628l == null) {
-                c0628l = new C0628l(this.f32209a.keySet(), this.f32210b);
-                this.f32211c = c0628l;
+                c0628l = new C0628l(this.f32231a.keySet(), this.f32232b);
+                this.f32233c = c0628l;
             }
         }
         return c0628l;
@@ -262,8 +262,8 @@ public final class C0622j implements Map, Serializable, Map {
     @Override // java.util.Map, p003j$.util.Map
     public final Object merge(Object obj, Object obj2, BiFunction biFunction) {
         Object merge;
-        synchronized (this.f32210b) {
-            merge = Map.EL.merge(this.f32209a, obj, obj2, biFunction);
+        synchronized (this.f32232b) {
+            merge = Map.EL.merge(this.f32231a, obj, obj2, biFunction);
         }
         return merge;
     }
@@ -271,24 +271,24 @@ public final class C0622j implements Map, Serializable, Map {
     @Override // java.util.Map
     public final Object put(Object obj, Object obj2) {
         Object put;
-        synchronized (this.f32210b) {
-            put = this.f32209a.put(obj, obj2);
+        synchronized (this.f32232b) {
+            put = this.f32231a.put(obj, obj2);
         }
         return put;
     }
 
     @Override // java.util.Map
     public final void putAll(java.util.Map map) {
-        synchronized (this.f32210b) {
-            this.f32209a.putAll(map);
+        synchronized (this.f32232b) {
+            this.f32231a.putAll(map);
         }
     }
 
     @Override // java.util.Map, p003j$.util.Map
     public final Object putIfAbsent(Object obj, Object obj2) {
         Object putIfAbsent;
-        synchronized (this.f32210b) {
-            putIfAbsent = Map.EL.putIfAbsent(this.f32209a, obj, obj2);
+        synchronized (this.f32232b) {
+            putIfAbsent = Map.EL.putIfAbsent(this.f32231a, obj, obj2);
         }
         return putIfAbsent;
     }
@@ -296,8 +296,8 @@ public final class C0622j implements Map, Serializable, Map {
     @Override // java.util.Map, p003j$.util.Map
     public final boolean remove(Object obj, Object obj2) {
         boolean remove;
-        synchronized (this.f32210b) {
-            java.util.Map map = this.f32209a;
+        synchronized (this.f32232b) {
+            java.util.Map map = this.f32231a;
             remove = map instanceof Map ? ((Map) map).remove(obj, obj2) : Map.CC.$default$remove(map, obj, obj2);
         }
         return remove;
@@ -306,8 +306,8 @@ public final class C0622j implements Map, Serializable, Map {
     @Override // java.util.Map, p003j$.util.Map
     public final boolean replace(Object obj, Object obj2, Object obj3) {
         boolean replace;
-        synchronized (this.f32210b) {
-            java.util.Map map = this.f32209a;
+        synchronized (this.f32232b) {
+            java.util.Map map = this.f32231a;
             replace = map instanceof Map ? ((Map) map).replace(obj, obj2, obj3) : Map.CC.$default$replace(map, obj, obj2, obj3);
         }
         return replace;
@@ -315,8 +315,8 @@ public final class C0622j implements Map, Serializable, Map {
 
     @Override // java.util.Map, p003j$.util.Map
     public final void replaceAll(final BiFunction biFunction) {
-        synchronized (this.f32210b) {
-            java.util.Map map = this.f32209a;
+        synchronized (this.f32232b) {
+            java.util.Map map = this.f32231a;
             if (map instanceof Map) {
                 ((Map) map).replaceAll(biFunction);
             } else if (map instanceof ConcurrentMap) {
@@ -337,7 +337,7 @@ public final class C0622j implements Map, Serializable, Map {
                 if (concurrentMap instanceof InterfaceC0591t) {
                     ((InterfaceC0591t) concurrentMap).forEach(biConsumer);
                 } else {
-                    AbstractC0454a.m12417g(concurrentMap, biConsumer);
+                    AbstractC0454a.m12365g(concurrentMap, biConsumer);
                 }
             } else {
                 Map.CC.$default$replaceAll(map, biFunction);
@@ -348,16 +348,16 @@ public final class C0622j implements Map, Serializable, Map {
     @Override // java.util.Map
     public final int size() {
         int size;
-        synchronized (this.f32210b) {
-            size = this.f32209a.size();
+        synchronized (this.f32232b) {
+            size = this.f32231a.size();
         }
         return size;
     }
 
     public final String toString() {
         String obj;
-        synchronized (this.f32210b) {
-            obj = this.f32209a.toString();
+        synchronized (this.f32232b) {
+            obj = this.f32231a.toString();
         }
         return obj;
     }
@@ -365,11 +365,11 @@ public final class C0622j implements Map, Serializable, Map {
     @Override // java.util.Map
     public final Collection values() {
         C0616h c0616h;
-        synchronized (this.f32210b) {
-            c0616h = this.f32213e;
+        synchronized (this.f32232b) {
+            c0616h = this.f32235e;
             if (c0616h == null) {
-                c0616h = new C0616h(this.f32209a.values(), this.f32210b);
-                this.f32213e = c0616h;
+                c0616h = new C0616h(this.f32231a.values(), this.f32232b);
+                this.f32235e = c0616h;
             }
         }
         return c0616h;
@@ -378,8 +378,8 @@ public final class C0622j implements Map, Serializable, Map {
     @Override // java.util.Map
     public final Object remove(Object obj) {
         Object remove;
-        synchronized (this.f32210b) {
-            remove = this.f32209a.remove(obj);
+        synchronized (this.f32232b) {
+            remove = this.f32231a.remove(obj);
         }
         return remove;
     }
@@ -387,8 +387,8 @@ public final class C0622j implements Map, Serializable, Map {
     @Override // java.util.Map, p003j$.util.Map
     public final Object replace(Object obj, Object obj2) {
         Object replace;
-        synchronized (this.f32210b) {
-            java.util.Map map = this.f32209a;
+        synchronized (this.f32232b) {
+            java.util.Map map = this.f32231a;
             replace = map instanceof Map ? ((Map) map).replace(obj, obj2) : Map.CC.$default$replace(map, obj, obj2);
         }
         return replace;

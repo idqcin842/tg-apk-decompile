@@ -1,27 +1,18 @@
 .class public final Lwi6;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Lrp4;
 
 
 # instance fields
-.field public final a:Landroid/content/Context;
-
-.field public b:Z
-
-.field public c:Lch0;
-
-.field public d:S
-
-.field public e:Landroid/os/Handler;
-
-.field public f:Lr14;
-
-.field public g:B
+.field public final synthetic a:Lyi6;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;)V
-    .locals 2
+.method public constructor <init>(Lyi6;)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -29,25 +20,45 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lwi6;->a:Landroid/content/Context;
+    iput-object p1, p0, Lwi6;->a:Lyi6;
 
     .line 5
     .line 6
-    new-instance v0, Lch0;
+    return-void
+.end method
 
+
+# virtual methods
+.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    check-cast p1, Ljava/util/Map$Entry;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lwi6;->a:Lyi6;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 6
     .line 7
     .line 8
-    const/4 v1, 0x0
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 9
-    invoke-direct {v0, p1, v1}, Lch0;-><init>(Landroid/content/Context;C)V
-
     .line 10
     .line 11
-    .line 12
-    iput-object v0, p0, Lwi6;->c:Lch0;
+    new-instance v0, Lvi6;
 
+    .line 12
     .line 13
+    invoke-direct {v0, p1, p0}, Lvi6;-><init>(Ljava/util/Map$Entry;Lyi6;)V
+
     .line 14
-    return-void
+    .line 15
+    .line 16
+    return-object v0
 .end method

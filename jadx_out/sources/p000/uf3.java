@@ -1,82 +1,59 @@
 package p000;
 
-import org.telegram.messenger.voip.VoIPService;
-import org.telegram.tgnet.RequestDelegate;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class uf3 implements RequestDelegate {
+public final class uf3 implements InterfaceC0985kk, i8b {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f72898a;
+    public final /* synthetic */ pg3 f75363a;
 
+    public /* synthetic */ uf3(pg3 pg3Var) {
+        this.f75363a = pg3Var;
+    }
+
+    @Override // p000.i8b
+    /* renamed from: a */
+    public final m8b mo11563a(long j) {
+        gf3 gf3Var = this.f75363a.f59035I0;
+        return m8b.m16229c(gf3Var != null ? gf3Var.m18567e(j) : null);
+    }
+
+    @Override // p000.i8b
     /* renamed from: b */
-    public final /* synthetic */ int f72899b;
-
-    /* renamed from: c */
-    public final /* synthetic */ Object f72900c;
-
-    /* renamed from: d */
-    public final /* synthetic */ boolean f72901d;
-
-    /* renamed from: e */
-    public final /* synthetic */ Object f72902e;
-
-    public /* synthetic */ uf3(int i, String str, VoIPService voIPService, boolean z) {
-        this.f72898a = (byte) 4;
-        this.f72902e = voIPService;
-        this.f72899b = i;
-        this.f72901d = z;
-        this.f72900c = str;
-    }
-
-    @Override // org.telegram.tgnet.RequestDelegate
-    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
-        byte b = this.f72898a;
-        Object obj = this.f72900c;
-        Object obj2 = this.f72902e;
-        switch (b) {
-            case 0:
-                AbstractC1097nl.m16739e3(new sf3((yf3) obj2, this.f72899b, (TLRPC.TL_messages_searchGlobal) obj, this.f72901d, tLObject, (byte) 0));
-                break;
-            case 1:
-                AbstractC1097nl.m16739e3(new sf3((ag3) obj2, this.f72899b, (TLRPC.TL_messages_searchGlobal) obj, this.f72901d, tLObject, (byte) 1));
-                break;
-            case 2:
-                AbstractC1097nl.m16739e3(new sf3((h5a) obj2, tLObject, (t4a) obj, this.f72901d, this.f72899b));
-                break;
-            case 3:
-                AbstractC1097nl.m16739e3(new sf3((gta) obj2, (int[]) obj, tLObject, this.f72899b, this.f72901d));
-                break;
-            default:
-                ((VoIPService) obj2).lambda$startConferenceGroupCall$57(this.f72899b, this.f72901d, (String) obj, tLObject, tL_error);
-                break;
+    public final void mo11564b(long j, rn9 rn9Var) {
+        pg3 pg3Var = this.f75363a;
+        if (pg3Var.f59035I0 == null) {
+            rn9Var.run();
+            return;
         }
+        pg3Var.m22922a5(false, true);
+        pg3Var.f59094U = true;
+        pg3Var.fragmentView.invalidate();
+        if (j == 0 || j == pg3Var.getUserConfig().m27344e()) {
+            pg3Var.f59035I0.f50499W.mo15194g1(0, 0);
+        } else {
+            pg3Var.f59035I0.m18573k(j);
+        }
+        pg3Var.f59171i0[0].f50765a.getViewTreeObserver().addOnPreDrawListener(new ViewTreeObserverOnPreDrawListenerC1739y(this, rn9Var, (byte) 2));
     }
 
-    public /* synthetic */ uf3(h5a h5aVar, t4a t4aVar, boolean z, int i) {
-        this.f72898a = (byte) 2;
-        this.f72902e = h5aVar;
-        this.f72900c = t4aVar;
-        this.f72901d = z;
-        this.f72899b = i;
-    }
-
-    public /* synthetic */ uf3(gta gtaVar, int[] iArr, int i, boolean z) {
-        this.f72898a = (byte) 3;
-        this.f72902e = gtaVar;
-        this.f72900c = iArr;
-        this.f72899b = i;
-        this.f72901d = z;
-    }
-
-    public /* synthetic */ uf3(p5c p5cVar, int i, TLRPC.TL_messages_searchGlobal tL_messages_searchGlobal, boolean z, byte b) {
-        this.f72898a = b;
-        this.f72902e = p5cVar;
-        this.f72899b = i;
-        this.f72900c = tL_messages_searchGlobal;
-        this.f72901d = z;
+    @Override // p000.InterfaceC0985kk
+    /* renamed from: v */
+    public final void mo189v(int i, int i2, boolean z) {
+        pg3 pg3Var = this.f75363a;
+        ArrayList arrayList = pg3Var.f59062N2;
+        pg3Var.f59072P2 = i;
+        pg3Var.f59077Q2 = i2;
+        pg3Var.f59082R2 = false;
+        if (pg3Var.f59031H2 == null || arrayList.isEmpty()) {
+            return;
+        }
+        ArrayList arrayList2 = new ArrayList();
+        for (int i3 = 0; i3 < arrayList.size(); i3++) {
+            arrayList2.add(gd7.m8344a(((Long) pg3Var.f59062N2.get(i3)).longValue(), 0L));
+        }
+        pg3Var.f59031H2.mo1494t(pg3Var, arrayList2, pg3Var.f59024G1.getFieldText(), false, z, i, i2, null);
     }
 }

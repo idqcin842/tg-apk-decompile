@@ -1,17 +1,17 @@
 package com.google.android.recaptcha.internal;
 
-import p000.bse;
 import p000.ev2;
 import p000.fv2;
-import p000.hcb;
 import p000.ju2;
-import p000.k5c;
-import p000.t59;
-import p000.tn4;
+import p000.qih;
+import p000.ucb;
+import p000.vp4;
+import p000.y69;
+import p000.yse;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-final class zzew extends hcb implements tn4 {
+final class zzew extends ucb implements vp4 {
     Object zza;
     int zzb;
     final /* synthetic */ long zzc;
@@ -28,66 +28,66 @@ final class zzew extends hcb implements tn4 {
         this.zzf = zzyeVar;
     }
 
-    @Override // p000.cd0
+    @Override // p000.xd0
     public final ju2 create(Object obj, ju2 ju2Var) {
         return new zzew(this.zzc, this.zzd, this.zze, this.zzf, ju2Var);
     }
 
-    @Override // p000.tn4
+    @Override // p000.vp4
     public final /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2) {
-        return ((zzew) create((ev2) obj, (ju2) obj2)).invokeSuspend(k5c.f35904a);
+        return ((zzew) create((ev2) obj, (ju2) obj2)).invokeSuspend(yse.f90766a);
     }
 
     /* JADX WARN: Removed duplicated region for block: B:14:0x004e  */
     /* JADX WARN: Removed duplicated region for block: B:16:0x0055  */
-    @Override // p000.cd0
+    @Override // p000.xd0
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
     public final Object invokeSuspend(Object obj) {
-        t59 t59Var;
-        t59 t59Var2;
+        y69 y69Var;
+        y69 y69Var2;
         long j;
         zzev zzevVar;
         Object zzc;
         zzcg zzcgVar;
         if (this.zzb != 0) {
-            t59Var2 = (t59) this.zza;
+            y69Var2 = (y69) this.zza;
             try {
-                bse.m3238b(obj);
+                qih.m24862b(obj);
                 zzc = obj;
             } catch (Exception e) {
                 e = e;
-                zzcgVar = (zzcg) t59Var2.f69464a;
+                zzcgVar = (zzcg) y69Var2.f88595a;
                 if (zzcgVar != null) {
                     throw zzfp.zzd(this.zzd, e);
                 }
                 throw zzcgVar;
             }
         } else {
-            bse.m3238b(obj);
-            t59 t59Var3 = new t59();
+            qih.m24862b(obj);
+            y69 y69Var3 = new y69();
             try {
                 j = this.zzc;
-                zzevVar = new zzev(this.zze, this.zzd, this.zzf, t59Var3, null);
-                t59Var = t59Var3;
+                zzevVar = new zzev(this.zze, this.zzd, this.zzf, y69Var3, null);
+                y69Var = y69Var3;
             } catch (Exception e2) {
                 e = e2;
-                t59Var = t59Var3;
+                y69Var = y69Var3;
             }
             try {
-                this.zza = t59Var;
+                this.zza = y69Var;
                 this.zzb = 1;
                 zzc = zzcx.zzc(j, 20, 100L, 1000L, 2.0d, zzevVar, this);
-                fv2 fv2Var = fv2.f19799a;
+                fv2 fv2Var = fv2.f19384a;
                 if (zzc == fv2Var) {
                     return fv2Var;
                 }
-                t59Var2 = t59Var;
+                y69Var2 = y69Var;
             } catch (Exception e3) {
                 e = e3;
-                t59Var2 = t59Var;
-                zzcgVar = (zzcg) t59Var2.f69464a;
+                y69Var2 = y69Var;
+                zzcgVar = (zzcg) y69Var2.f88595a;
                 if (zzcgVar != null) {
                 }
             }

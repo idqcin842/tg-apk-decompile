@@ -1,43 +1,31 @@
 package p000;
 
-import android.view.View;
-import android.widget.FrameLayout;
-import android.widget.LinearLayout;
-import android.widget.TextView;
-import org.telegram.tgnet.TLObject;
+import android.graphics.Bitmap;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class pl5 extends FrameLayout {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public abstract /* synthetic */ class pl5 {
 
     /* renamed from: a */
-    public View f57418a;
+    public static final /* synthetic */ int[] f59588a;
 
-    /* renamed from: b */
-    public TextView f57419b;
-
-    /* renamed from: c */
-    public kz8 f57420c;
-
-    /* renamed from: d */
-    public LinearLayout f57421d;
-
-    @Override // android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(80.0f), TLObject.FLAG_30));
-    }
-
-    public void setGravity(int i) {
-        this.f57419b.setGravity(i);
-    }
-
-    public void setText(CharSequence charSequence) {
-        this.f57419b.setText(charSequence);
-    }
-
-    public void setTextColor(int i) {
-        TextView textView = this.f57419b;
-        elb.m6716q(textView);
-        textView.setTextColor(i);
+    static {
+        Bitmap.CompressFormat compressFormat;
+        int[] iArr = new int[Bitmap.CompressFormat.values().length];
+        f59588a = iArr;
+        try {
+            iArr[Bitmap.CompressFormat.WEBP.ordinal()] = 1;
+        } catch (NoSuchFieldError unused) {
+        }
+        try {
+            int[] iArr2 = f59588a;
+            compressFormat = Bitmap.CompressFormat.WEBP_LOSSY;
+            iArr2[compressFormat.ordinal()] = 2;
+        } catch (NoSuchFieldError unused2) {
+        }
+        try {
+            f59588a[Bitmap.CompressFormat.WEBP_LOSSLESS.ordinal()] = 3;
+        } catch (NoSuchFieldError unused3) {
+        }
     }
 }

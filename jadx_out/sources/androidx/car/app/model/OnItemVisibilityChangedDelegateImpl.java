@@ -5,24 +5,24 @@ import androidx.car.app.IOnDoneCallback;
 import androidx.car.app.model.IOnItemVisibilityChangedListener;
 import androidx.car.app.model.OnItemVisibilityChangedDelegateImpl;
 import androidx.car.app.utils.AbstractC0060e;
-import p000.cq5;
-import p000.d79;
-import p000.pp7;
-import p000.qp7;
-import p000.xub;
+import p000.j89;
+import p000.qr7;
+import p000.rr7;
+import p000.t1e;
+import p000.ts5;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public class OnItemVisibilityChangedDelegateImpl implements qp7 {
+public class OnItemVisibilityChangedDelegateImpl implements rr7 {
     private final IOnItemVisibilityChangedListener mStub;
 
     /* JADX INFO: Access modifiers changed from: private */
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     static class OnItemVisibilityChangedListenerStub extends IOnItemVisibilityChangedListener.Stub {
-        private final cq5 mListener;
+        private final ts5 mListener;
 
-        public OnItemVisibilityChangedListenerStub(cq5 cq5Var) {
+        public OnItemVisibilityChangedListenerStub(ts5 ts5Var) {
         }
 
         /* JADX INFO: Access modifiers changed from: private */
@@ -32,10 +32,10 @@ public class OnItemVisibilityChangedDelegateImpl implements qp7 {
 
         @Override // androidx.car.app.model.IOnItemVisibilityChangedListener
         public void onItemVisibilityChanged(final int i, final int i2, IOnDoneCallback iOnDoneCallback) {
-            AbstractC0060e.m1417c(iOnDoneCallback, "onItemVisibilityChanged", new d79() { // from class: androidx.car.app.model.e
-                @Override // p000.d79
+            AbstractC0060e.m1152c(iOnDoneCallback, "onItemVisibilityChanged", new j89() { // from class: androidx.car.app.model.e
+                @Override // p000.j89
                 /* renamed from: a */
-                public final Object mo1388a() {
+                public final Object mo1123a() {
                     Object lambda$onItemVisibilityChanged$0;
                     lambda$onItemVisibilityChanged$0 = OnItemVisibilityChangedDelegateImpl.OnItemVisibilityChangedListenerStub.this.lambda$onItemVisibilityChanged$0(i, i2);
                     return lambda$onItemVisibilityChanged$0;
@@ -44,21 +44,21 @@ public class OnItemVisibilityChangedDelegateImpl implements qp7 {
         }
     }
 
-    private OnItemVisibilityChangedDelegateImpl(cq5 cq5Var) {
-        this.mStub = new OnItemVisibilityChangedListenerStub(cq5Var);
+    private OnItemVisibilityChangedDelegateImpl(ts5 ts5Var) {
+        this.mStub = new OnItemVisibilityChangedListenerStub(ts5Var);
     }
 
-    public static qp7 create(cq5 cq5Var) {
-        return new OnItemVisibilityChangedDelegateImpl(cq5Var);
+    public static rr7 create(ts5 ts5Var) {
+        return new OnItemVisibilityChangedDelegateImpl(ts5Var);
     }
 
-    public void sendItemVisibilityChanged(int i, int i2, pp7 pp7Var) {
+    public void sendItemVisibilityChanged(int i, int i2, qr7 qr7Var) {
         try {
             IOnItemVisibilityChangedListener iOnItemVisibilityChangedListener = this.mStub;
             Objects.requireNonNull(iOnItemVisibilityChangedListener);
-            iOnItemVisibilityChangedListener.onItemVisibilityChanged(i, i2, AbstractC0060e.m1415a());
+            iOnItemVisibilityChangedListener.onItemVisibilityChanged(i, i2, AbstractC0060e.m1150a());
         } catch (RemoteException e) {
-            xub.m31024m(e);
+            t1e.m27433i(e);
         }
     }
 

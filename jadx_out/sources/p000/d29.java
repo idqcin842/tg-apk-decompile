@@ -1,52 +1,58 @@
 package p000;
 
-import android.os.Bundle;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.p006ui.ProfileActivity;
+import android.view.View;
+import android.widget.LinearLayout;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class d29 implements Runnable {
+public final class d29 extends LinearLayout {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f11001a = 1;
+    public boolean f10461a;
 
-    /* renamed from: b */
-    public final /* synthetic */ long f11002b;
-
-    /* renamed from: c */
-    public final /* synthetic */ AbstractC1227e f11003c;
-
-    public /* synthetic */ d29(long j, AbstractC1227e abstractC1227e) {
-        this.f11002b = j;
-        this.f11003c = abstractC1227e;
-    }
-
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f11001a;
-        AbstractC1227e abstractC1227e = this.f11003c;
-        long j = this.f11002b;
-        switch (b) {
-            case 0:
-                abstractC1227e.presentFragment(dya.m6025e0(abstractC1227e.getMessagesController().m5212M0(Long.valueOf(-j)), true));
-                break;
-            default:
-                Bundle bundle = new Bundle();
-                if (j >= 0) {
-                    bundle.putLong("user_id", j);
-                } else {
-                    bundle.putLong("chat_id", -j);
+    @Override // android.widget.LinearLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        int i3;
+        z19 z19Var = null;
+        if (this.f10461a) {
+            i3 = 0;
+        } else {
+            i3 = 0;
+            for (int i4 = 0; i4 < getChildCount(); i4++) {
+                if (getChildAt(i4) instanceof h29) {
+                    z19Var = ((h29) getChildAt(i4)).f25431e;
+                    if (z19Var.getAdapter().mo91b() == z19Var.getChildCount()) {
+                        int childCount = z19Var.getChildCount();
+                        for (int i5 = 0; i5 < childCount; i5++) {
+                            z19Var.getChildAt(i5).measure(View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(1000.0f), 0), i2);
+                            if (z19Var.getChildAt(i5).getMeasuredWidth() > i3) {
+                                i3 = z19Var.getChildAt(i5).getMeasuredWidth();
+                            }
+                        }
+                        i3 += AbstractC0361gm.m8796M(16.0f);
+                    }
                 }
-                bundle.putBoolean("my_profile", true);
-                bundle.putBoolean("open_gifts", true);
-                abstractC1227e.presentFragment(new ProfileActivity(bundle, null));
-                break;
+            }
         }
-    }
-
-    public /* synthetic */ d29(AbstractC1227e abstractC1227e, long j) {
-        this.f11003c = abstractC1227e;
-        this.f11002b = j;
+        int size = View.MeasureSpec.getSize(i);
+        if (size < AbstractC0361gm.m8796M(240.0f)) {
+            size = AbstractC0361gm.m8796M(240.0f);
+        }
+        if (size > AbstractC0361gm.m8796M(280.0f)) {
+            size = AbstractC0361gm.m8796M(280.0f);
+        }
+        if (size < 0) {
+            size = 0;
+        }
+        if (i3 == 0 || i3 >= size) {
+            i3 = size;
+        }
+        if (z19Var != null) {
+            for (int i6 = 0; i6 < z19Var.getChildCount(); i6++) {
+                z19Var.getChildAt(i6).measure(View.MeasureSpec.makeMeasureSpec(i3, TLObject.FLAG_30), i2);
+            }
+        }
+        super.onMeasure(View.MeasureSpec.makeMeasureSpec(i3, TLObject.FLAG_30), i2);
     }
 }

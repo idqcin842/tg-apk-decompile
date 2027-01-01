@@ -1,109 +1,47 @@
-.class public final Lq24;
-.super La4;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lq24;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-
-# instance fields
-.field public final a:Landroid/os/Bundle;
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Ld01;
-
-    .line 2
-    .line 3
-    const/16 v1, 0x11
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ld01;-><init>(B)V
-
-    .line 6
-    .line 7
-    .line 8
-    sput-object v0, Lq24;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 9
-    .line 10
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/os/Bundle;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 5
-    .line 6
-    .line 7
-    iput-object p1, p0, Lq24;->a:Landroid/os/Bundle;
-
-    .line 8
-    .line 9
-    return-void
-.end method
+.class public interface abstract Lq24;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # virtual methods
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 1
+.method public abstract A(Ljava/lang/String;[B)Z
+.end method
 
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+.method public abstract b([B)Ljava/util/Map;
+.end method
 
-    .line 2
-    .line 3
-    .line 4
-    const/16 p2, 0x4f45
+.method public abstract d()Lp24;
+.end method
 
-    .line 5
-    .line 6
-    invoke-static {p1, p2}, Lwse;->r(Landroid/os/Parcel;I)I
+.method public abstract e([B)Lap4;
+.end method
 
-    .line 7
-    .line 8
-    .line 9
-    move-result p2
+.method public abstract g()[B
+.end method
 
-    .line 10
-    const/4 v0, 0x1
+.method public abstract h([B[B)V
+.end method
 
-    .line 11
-    iget-object p0, p0, Lq24;->a:Landroid/os/Bundle;
+.method public abstract i([B)V
+.end method
 
-    .line 12
-    .line 13
-    invoke-static {p1, v0, p0}, Lwse;->b(Landroid/os/Parcel;ILandroid/os/Bundle;)V
+.method public abstract k([B[B)[B
+.end method
 
-    .line 14
-    .line 15
-    .line 16
-    invoke-static {p1, p2}, Lwse;->s(Landroid/os/Parcel;I)V
+.method public abstract l(Lqz4;)V
+.end method
 
-    .line 17
-    .line 18
-    .line 19
-    return-void
+.method public abstract n([B)V
+.end method
+
+.method public abstract release()V
+.end method
+
+.method public abstract u([BLjava/util/List;ILjava/util/HashMap;)Lo24;
+.end method
+
+.method public abstract w()I
+.end method
+
+.method public abstract y([BLwf8;)V
 .end method

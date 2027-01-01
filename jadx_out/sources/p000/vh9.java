@@ -1,48 +1,33 @@
 package p000;
 
-import android.text.Layout;
-import android.view.View;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class vh9 implements te7 {
+public final class vh9 {
 
     /* renamed from: a */
-    public final wh9 f76027a;
+    public final int f79044a;
 
     /* renamed from: b */
-    public final afb f76028b;
+    public final int f79045b;
 
-    public vh9(wh9 wh9Var, afb afbVar) {
-        this.f76027a = wh9Var;
-        this.f76028b = afbVar;
-    }
+    /* renamed from: c */
+    public final int f79046c;
 
-    @Override // p000.te7
-    /* renamed from: a */
-    public final Layout mo1043a() {
-        zeb zebVar = this.f76028b.f1754b;
-        if (zebVar == null) {
-            return null;
-        }
-        return zebVar.mo3916a();
-    }
+    /* renamed from: d */
+    public final int f79047d;
 
-    @Override // p000.te7
     /* renamed from: e */
-    public final boolean mo5643e() {
-        return this.f76027a.f12635N;
-    }
+    public final int f79048e;
 
-    @Override // p000.te7
     /* renamed from: f */
-    public final View mo5645f() {
-        return null;
-    }
+    public final int f79049f;
 
-    @Override // p000.te7
-    /* renamed from: g */
-    public final String mo5647g() {
-        return this.f76027a.f12634M;
+    public vh9(int i, int i2, int i3, int i4, int i5, int i6) {
+        this.f79044a = i;
+        this.f79045b = i2;
+        this.f79046c = i3;
+        this.f79047d = i4;
+        this.f79048e = i5;
+        this.f79049f = i6;
     }
 }

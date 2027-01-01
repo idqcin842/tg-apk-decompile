@@ -1,24 +1,45 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class dmb extends AnimatorListenerAdapter {
+public final class dmb extends TLObject {
 
     /* renamed from: a */
-    public final /* synthetic */ wmb f13215a;
+    public static final /* synthetic */ int f12575a = 0;
+    public boolean can_view_history;
+    public int flags;
+    public u6c peer;
+    public boolean visible;
 
-    public dmb(wmb wmbVar) {
-        this.f13215a = wmbVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "communityPeer";
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        wmb wmbVar = this.f13215a;
-        if (wmbVar.f80966Y0 == null) {
-            wmbVar.f80927L0[0].setVisibility(4);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.can_view_history = TLObject.hasFlag(readInt32, 4);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.visible = inputSerializedData.readBool(z);
         }
+        this.peer = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1981030077);
+        int flag = TLObject.setFlag(this.flags, 4, this.can_view_history);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeBool(this.visible);
+        }
+        this.peer.serializeToStream(outputSerializedData);
     }
 }

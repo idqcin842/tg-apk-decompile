@@ -1,128 +1,29 @@
 package p000;
 
-import android.os.Looper;
-import android.util.Log;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLEnumObject;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class fcd {
+public final class fcd extends TLMethod {
+    public boolean offline;
 
-    /* renamed from: a */
-    public static ClassLoader f18130a;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return TLEnumObject.TLdeserialize(inputSerializedData, i, z, new q4d((byte) 25));
+    }
 
-    /* renamed from: b */
-    public static Thread f18131b;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "account.updateStatus";
+    }
 
-    /* renamed from: c */
-    public static final zs5 f18132c = new zs5("NULL", (byte) 1);
-
-    /* JADX WARN: Code restructure failed: missing block: B:12:0x00aa, code lost:
-    
-        if (r2 == null) goto L54;
-     */
-    /* renamed from: a */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public static synchronized ClassLoader m7393a() {
-        ClassLoader classLoader;
-        SecurityException e;
-        Thread thread;
-        ThreadGroup threadGroup;
-        synchronized (fcd.class) {
-            classLoader = f18130a;
-            if (classLoader == null) {
-                Thread thread2 = f18131b;
-                ClassLoader classLoader2 = null;
-                if (thread2 == null) {
-                    ThreadGroup threadGroup2 = Looper.getMainLooper().getThread().getThreadGroup();
-                    if (threadGroup2 == null) {
-                        thread2 = null;
-                    } else {
-                        synchronized (Void.class) {
-                            try {
-                                try {
-                                    int activeGroupCount = threadGroup2.activeGroupCount();
-                                    ThreadGroup[] threadGroupArr = new ThreadGroup[activeGroupCount];
-                                    threadGroup2.enumerate(threadGroupArr);
-                                    int i = 0;
-                                    int i2 = 0;
-                                    while (true) {
-                                        if (i2 >= activeGroupCount) {
-                                            threadGroup = null;
-                                            break;
-                                        }
-                                        threadGroup = threadGroupArr[i2];
-                                        if ("dynamiteLoader".equals(threadGroup.getName())) {
-                                            break;
-                                        }
-                                        i2++;
-                                    }
-                                    if (threadGroup == null) {
-                                        threadGroup = new ThreadGroup(threadGroup2, "dynamiteLoader");
-                                    }
-                                    int activeCount = threadGroup.activeCount();
-                                    Thread[] threadArr = new Thread[activeCount];
-                                    threadGroup.enumerate(threadArr);
-                                    while (true) {
-                                        if (i >= activeCount) {
-                                            thread = null;
-                                            break;
-                                        }
-                                        thread = threadArr[i];
-                                        if ("GmsDynamite".equals(thread.getName())) {
-                                            break;
-                                        }
-                                        i++;
-                                    }
-                                    if (thread == null) {
-                                        try {
-                                            d6d d6dVar = new d6d(threadGroup, "GmsDynamite");
-                                            try {
-                                                d6dVar.setContextClassLoader(null);
-                                                d6dVar.start();
-                                                thread = d6dVar;
-                                            } catch (SecurityException e2) {
-                                                e = e2;
-                                                thread = d6dVar;
-                                                String message = e.getMessage();
-                                                StringBuilder sb = new StringBuilder(String.valueOf(message).length() + 39);
-                                                sb.append("Failed to enumerate thread/threadgroup ");
-                                                sb.append(message);
-                                                Log.w("DynamiteLoaderV2CL", sb.toString());
-                                                thread2 = thread;
-                                                f18131b = thread2;
-                                            }
-                                        } catch (SecurityException e3) {
-                                            e = e3;
-                                        }
-                                    }
-                                } catch (SecurityException e4) {
-                                    e = e4;
-                                    thread = null;
-                                }
-                            } finally {
-                            }
-                        }
-                        thread2 = thread;
-                    }
-                    f18131b = thread2;
-                }
-                synchronized (thread2) {
-                    try {
-                        classLoader2 = f18131b.getContextClassLoader();
-                    } catch (SecurityException e5) {
-                        String message2 = e5.getMessage();
-                        StringBuilder sb2 = new StringBuilder(String.valueOf(message2).length() + 41);
-                        sb2.append("Failed to get thread context classloader ");
-                        sb2.append(message2);
-                        Log.w("DynamiteLoaderV2CL", sb2.toString());
-                    }
-                }
-                classLoader = classLoader2;
-                f18130a = classLoader;
-            }
-        }
-        return classLoader;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1713919532);
+        outputSerializedData.writeBool(this.offline);
     }
 }

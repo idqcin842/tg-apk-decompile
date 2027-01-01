@@ -1,33 +1,29 @@
 package p000;
 
-import android.animation.ValueAnimator;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class gf8 implements ValueAnimator.AnimatorUpdateListener {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class gf8 implements q1f {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f22654a;
+    public final /* synthetic */ lf8 f22320a;
 
-    /* renamed from: b */
-    public final /* synthetic */ pf8 f22655b;
-
-    public /* synthetic */ gf8(pf8 pf8Var, byte b) {
-        this.f22654a = b;
-        this.f22655b = pf8Var;
+    public gf8(lf8 lf8Var) {
+        this.f22320a = lf8Var;
     }
 
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        byte b = this.f22654a;
-        pf8 pf8Var = this.f22655b;
-        switch (b) {
-            case 0:
-                pf8Var.f57003S.setTranslationY(((Float) valueAnimator.getAnimatedValue()).floatValue());
-                break;
-            default:
-                pf8Var.f57003S.setTranslationY(((Float) valueAnimator.getAnimatedValue()).floatValue());
-                break;
-        }
+    @Override // p000.q1f
+    /* renamed from: a */
+    public final void mo8450a(long j) {
+        uze uzeVar = this.f22320a.f40481p;
+        uzeVar.getClass();
+        uzeVar.mo7129m(j);
+    }
+
+    @Override // p000.q1f
+    /* renamed from: b */
+    public final void mo8451b() {
+        uze uzeVar = this.f22320a.f40481p;
+        uzeVar.getClass();
+        uzeVar.mo7129m(-2L);
     }
 }

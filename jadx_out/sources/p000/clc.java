@@ -1,37 +1,33 @@
 package p000;
 
-import android.view.View;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class clc implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class clc extends rhc {
+    public u6c peer;
+    public TLRPC.Reaction reaction;
+    public int story_id;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f9003a;
-
-    /* renamed from: b */
-    public final /* synthetic */ hlc f9004b;
-
-    public /* synthetic */ clc(hlc hlcVar, byte b) {
-        this.f9003a = b;
-        this.f9004b = hlcVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateNewStoryReaction";
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f9003a;
-        hlc hlcVar = this.f9004b;
-        switch (b) {
-            case 0:
-                ai1 ai1Var = hlcVar.f27470a;
-                if (ai1Var.getParent() instanceof View) {
-                    ((View) ai1Var.getParent()).invalidate();
-                    break;
-                }
-                break;
-            default:
-                hlcVar.m10797p();
-                break;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.story_id = inputSerializedData.readInt32(z);
+        this.peer = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.reaction = TLRPC.Reaction.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(405070859);
+        outputSerializedData.writeInt32(this.story_id);
+        this.peer.serializeToStream(outputSerializedData);
+        this.reaction.serializeToStream(outputSerializedData);
     }
 }

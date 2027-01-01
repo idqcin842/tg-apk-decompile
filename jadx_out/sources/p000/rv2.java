@@ -17,41 +17,41 @@ import java.util.Locale;
 import org.telegram.messenger.AbstractApplicationC1159a;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class rv2 extends c49 {
+public final class rv2 extends j59 {
 
     /* renamed from: r */
-    public final Context f64580r;
+    public final Context f67259r;
 
     /* renamed from: s */
-    public final HashMap f64581s = new HashMap();
+    public final HashMap f67260s = new HashMap();
 
     /* renamed from: w */
-    public final ArrayList f64582w = new ArrayList();
+    public final ArrayList f67261w = new ArrayList();
 
     /* renamed from: x */
-    public final /* synthetic */ uv2 f64583x;
+    public final /* synthetic */ uv2 f67262x;
 
     public rv2(uv2 uv2Var, Context context, ArrayList arrayList, boolean z) {
-        Comparator c1494ra;
-        this.f64583x = uv2Var;
-        this.f64580r = context;
+        Comparator c1452qa;
+        this.f67262x = uv2Var;
+        this.f67259r = context;
         if (arrayList != null) {
             for (int i = 0; i < arrayList.size(); i++) {
                 qv2 qv2Var = (qv2) arrayList.get(i);
-                String upperCase = qv2Var.f61238a.substring(0, 1).toUpperCase();
-                ArrayList arrayList2 = (ArrayList) this.f64581s.get(upperCase);
+                String upperCase = qv2Var.f64007a.substring(0, 1).toUpperCase();
+                ArrayList arrayList2 = (ArrayList) this.f67260s.get(upperCase);
                 if (arrayList2 == null) {
                     arrayList2 = new ArrayList();
-                    this.f64581s.put(upperCase, arrayList2);
-                    this.f64582w.add(upperCase);
+                    this.f67260s.put(upperCase, arrayList2);
+                    this.f67261w.add(upperCase);
                 }
                 arrayList2.add(qv2Var);
             }
         } else {
             try {
-                InputStream open = AbstractApplicationC1159a.f50188b.getResources().getAssets().open("countries.txt");
+                InputStream open = AbstractApplicationC1159a.f52044b.getResources().getAssets().open("countries.txt");
                 BufferedReader bufferedReader = new BufferedReader(new InputStreamReader(open));
                 while (true) {
                     String readLine = bufferedReader.readLine();
@@ -60,17 +60,17 @@ public final class rv2 extends c49 {
                     }
                     String[] split = readLine.split(";");
                     qv2 qv2Var2 = new qv2();
-                    qv2Var2.f61238a = split[2];
-                    qv2Var2.f61240c = split[0];
+                    qv2Var2.f64007a = split[2];
+                    qv2Var2.f64009c = split[0];
                     String str = split[1];
-                    qv2Var2.f61241d = str;
+                    qv2Var2.f64010d = str;
                     if (!str.equals("FT") || !z) {
-                        String upperCase2 = qv2Var2.f61238a.substring(0, 1).toUpperCase();
-                        ArrayList arrayList3 = (ArrayList) this.f64581s.get(upperCase2);
+                        String upperCase2 = qv2Var2.f64007a.substring(0, 1).toUpperCase();
+                        ArrayList arrayList3 = (ArrayList) this.f67260s.get(upperCase2);
                         if (arrayList3 == null) {
                             arrayList3 = new ArrayList();
-                            this.f64581s.put(upperCase2, arrayList3);
-                            this.f64582w.add(upperCase2);
+                            this.f67260s.put(upperCase2, arrayList3);
+                            this.f67261w.add(upperCase2);
                         }
                         arrayList3.add(qv2Var2);
                     }
@@ -78,95 +78,95 @@ public final class rv2 extends c49 {
                 bufferedReader.close();
                 open.close();
             } catch (Exception e) {
-                f84.m7252g(e);
+                u94.m28732g(e);
             }
         }
         if (Build.VERSION.SDK_INT >= 24) {
-            Collator collator = Collator.getInstance(s76.m24179D0().f65696y != null ? s76.m24179D0().f65696y : Locale.getDefault());
+            Collator collator = Collator.getInstance(x96.m31716D0().f85359y != null ? x96.m31716D0().f85359y : Locale.getDefault());
             Objects.requireNonNull(collator);
-            c1494ra = new jk0(collator, (byte) 0);
+            c1452qa = new hl0(collator, (byte) 0);
         } else {
-            c1494ra = new C1494ra((byte) 9);
+            c1452qa = new C1452qa((byte) 9);
         }
-        Collections.sort(this.f64582w, c1494ra);
-        Iterator it = this.f64581s.values().iterator();
+        Collections.sort(this.f67261w, c1452qa);
+        Iterator it = this.f67260s.values().iterator();
         while (it.hasNext()) {
-            Collections.sort((ArrayList) it.next(), new kk0(c1494ra, (byte) 2));
+            Collections.sort((ArrayList) it.next(), new il0(c1452qa, (byte) 2));
         }
     }
 
-    @Override // p000.p39
+    @Override // p000.w49
     /* renamed from: F */
-    public final String mo850F(int i) {
-        int m3626S = m3626S(i);
-        ArrayList arrayList = this.f64582w;
-        if (m3626S == -1) {
-            m3626S = arrayList.size() - 1;
+    public final String mo4931F(int i) {
+        int m12951S = m12951S(i);
+        ArrayList arrayList = this.f67261w;
+        if (m12951S == -1) {
+            m12951S = arrayList.size() - 1;
         }
-        return (String) arrayList.get(m3626S);
+        return (String) arrayList.get(m12951S);
     }
 
-    @Override // p000.p39
+    @Override // p000.w49
     /* renamed from: G */
-    public final void mo851G(h49 h49Var, float f, int[] iArr) {
-        iArr[0] = (int) (mo408b() * f);
+    public final void mo4932G(o59 o59Var, float f, int[] iArr) {
+        iArr[0] = (int) (mo91b() * f);
         iArr[1] = 0;
     }
 
-    @Override // p000.c49
+    @Override // p000.j59
     /* renamed from: M */
-    public final int mo2727M(int i) {
-        ArrayList arrayList = this.f64582w;
-        int size = ((ArrayList) this.f64581s.get(arrayList.get(i))).size();
+    public final int mo4933M(int i) {
+        ArrayList arrayList = this.f67261w;
+        int size = ((ArrayList) this.f67260s.get(arrayList.get(i))).size();
         return i != arrayList.size() + (-1) ? size + 1 : size;
     }
 
-    @Override // p000.c49
+    @Override // p000.j59
     /* renamed from: P */
-    public final int mo2729P(int i, int i2) {
-        return i2 < ((ArrayList) this.f64581s.get(this.f64582w.get(i))).size() ? 0 : 1;
+    public final int mo4935P(int i, int i2) {
+        return i2 < ((ArrayList) this.f67260s.get(this.f67261w.get(i))).size() ? 0 : 1;
     }
 
-    @Override // p000.c49
+    @Override // p000.j59
     /* renamed from: R */
-    public final int mo2730R() {
-        return this.f64582w.size();
+    public final int mo4936R() {
+        return this.f67261w.size();
     }
 
-    @Override // p000.c49
+    @Override // p000.j59
     /* renamed from: T */
-    public final View mo2731T(int i, View view) {
+    public final View mo4937T(int i, View view) {
         return null;
     }
 
-    @Override // p000.c49
+    @Override // p000.j59
     /* renamed from: V */
-    public final boolean mo2732V(int i, int i2, j59 j59Var) {
-        return i2 < ((ArrayList) this.f64581s.get(this.f64582w.get(i))).size();
+    public final boolean mo4938V(int i, int i2, o69 o69Var) {
+        return i2 < ((ArrayList) this.f67260s.get(this.f67261w.get(i))).size();
     }
 
-    @Override // p000.c49
+    @Override // p000.j59
     /* renamed from: W */
-    public final void mo2733W(int i, int i2, j59 j59Var) {
-        if (j59Var.f33193f == 0) {
-            qv2 qv2Var = (qv2) ((ArrayList) this.f64581s.get(this.f64582w.get(i))).get(i2);
-            yib yibVar = (yib) j59Var.f33188a;
+    public final void mo4939W(int i, int i2, o69 o69Var) {
+        if (o69Var.f49582f == 0) {
+            qv2 qv2Var = (qv2) ((ArrayList) this.f67260s.get(this.f67261w.get(i))).get(i2);
+            n6e n6eVar = (n6e) o69Var.f49577a;
             String str = null;
-            CharSequence m30930m = xq3.m30930m(uv2.m27093a0(qv2Var), yibVar.getTextView().getPaint().getFontMetricsInt(), false, null, 0);
-            if (this.f64583x.f74400h) {
-                str = "+" + qv2Var.f61240c;
+            CharSequence m28181m = ts3.m28181m(uv2.m29427h0(qv2Var), n6eVar.getTextView().getPaint().getFontMetricsInt(), false, null, 0);
+            if (this.f67262x.f76620h) {
+                str = "+" + qv2Var.f64009c;
             }
-            yibVar.m31647c(m30930m, str, false, false);
+            n6eVar.m17425c(m28181m, str, false, false);
         }
     }
 
-    @Override // p000.c49
+    @Override // p000.j59
     /* renamed from: Y, reason: merged with bridge method [inline-methods] */
-    public final qv2 mo2728O(int i, int i2) {
+    public final qv2 mo4934O(int i, int i2) {
         if (i >= 0) {
-            ArrayList arrayList = this.f64582w;
+            ArrayList arrayList = this.f67261w;
             if (i < arrayList.size()) {
-                ArrayList arrayList2 = (ArrayList) this.f64581s.get(arrayList.get(i));
+                ArrayList arrayList2 = (ArrayList) this.f67260s.get(arrayList.get(i));
                 if (i2 >= 0 && i2 < arrayList2.size()) {
                     return (qv2) arrayList2.get(i2);
                 }
@@ -175,17 +175,17 @@ public final class rv2 extends c49 {
         return null;
     }
 
-    @Override // p000.m49
+    @Override // p000.s59
     /* renamed from: x */
-    public final j59 mo411x(ViewGroup viewGroup, int i) {
-        View m27092Z;
-        Context context = this.f64580r;
+    public final o69 mo94x(ViewGroup viewGroup, int i) {
+        View m29426g0;
+        Context context = this.f67259r;
         if (i != 0) {
-            m27092Z = new vk3(context, null);
-            m27092Z.setPadding(AbstractC1097nl.m16645M(24.0f), AbstractC1097nl.m16645M(8.0f), AbstractC1097nl.m16645M(24.0f), AbstractC1097nl.m16645M(8.0f));
+            m29426g0 = new km3(context, null);
+            m29426g0.setPadding(AbstractC0361gm.m8796M(24.0f), AbstractC0361gm.m8796M(8.0f), AbstractC0361gm.m8796M(24.0f), AbstractC0361gm.m8796M(8.0f));
         } else {
-            m27092Z = uv2.m27092Z(context);
+            m29426g0 = uv2.m29426g0(context);
         }
-        return new r39(m27092Z);
+        return new y49(m29426g0);
     }
 }

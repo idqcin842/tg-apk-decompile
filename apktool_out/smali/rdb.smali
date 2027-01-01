@@ -1,25 +1,103 @@
-.class public final synthetic Lrdb;
+.class public final Lrdb;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lorg/telegram/tgnet/Vector$TLDeserializer;
+.implements Lrk6;
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final a:Landroid/media/MediaCodec;
+
+.field public final b:Lpg6;
 
 
 # direct methods
-.method public synthetic constructor <init>(B)V
-    .locals 0
+.method public constructor <init>(Landroid/media/MediaCodec;Lpg6;)V
+    .locals 1
 
     .line 1
-    iput-byte p1, p0, Lrdb;->a:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 4
+    iput-object p1, p0, Lrdb;->a:Landroid/media/MediaCodec;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Lrdb;->b:Lpg6;
+
+    .line 7
+    .line 8
+    sget p0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    .line 9
+    .line 10
+    const/16 v0, 0x23
+
+    .line 11
+    .line 12
+    if-lt p0, v0, :cond_0
+
+    .line 13
+    .line 14
+    if-eqz p2, :cond_0
+
+    .line 15
+    .line 16
+    invoke-virtual {p2, p1}, Lpg6;->a(Landroid/media/MediaCodec;)V
+
+    .line 17
+    .line 18
+    .line 19
+    :cond_0
+    return-void
+.end method
+
+
+# virtual methods
+.method public final f(ILxz2;JI)V
+    .locals 7
+
+    .line 1
+    iget-object v0, p0, Lrdb;->a:Landroid/media/MediaCodec;
+
+    .line 2
+    .line 3
+    iget-object v3, p2, Lxz2;->i:Landroid/media/MediaCodec$CryptoInfo;
+
+    .line 4
+    .line 5
+    const/4 v2, 0x0
+
+    .line 6
+    move v1, p1
+
+    .line 7
+    move-wide v4, p3
+
+    .line 8
+    move v6, p5
+
+    .line 9
+    invoke-virtual/range {v0 .. v6}, Landroid/media/MediaCodec;->queueSecureInputBuffer(IILandroid/media/MediaCodec$CryptoInfo;JI)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
+.end method
+
+.method public final flush()V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lrdb;->a:Landroid/media/MediaCodec;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Landroid/media/MediaCodec;->flush()V
 
     .line 4
     .line 5
@@ -27,413 +105,422 @@
     return-void
 .end method
 
+.method public final g(IIIJ)V
+    .locals 7
 
-# virtual methods
-.method public final deserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+    .line 1
+    const/4 v2, 0x0
+
+    .line 2
+    iget-object v0, p0, Lrdb;->a:Landroid/media/MediaCodec;
+
+    .line 3
+    .line 4
+    move v1, p1
+
+    .line 5
+    move v3, p2
+
+    .line 6
+    move v6, p3
+
+    .line 7
+    move-wide v4, p4
+
+    .line 8
+    invoke-virtual/range {v0 .. v6}, Landroid/media/MediaCodec;->queueInputBuffer(IIIJI)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
+.end method
+
+.method public final getInputBuffer(I)Ljava/nio/ByteBuffer;
     .locals 0
 
     .line 1
-    iget-byte p0, p0, Lrdb;->a:B
+    iget-object p0, p0, Lrdb;->a:Landroid/media/MediaCodec;
 
     .line 2
     .line 3
-    packed-switch p0, :pswitch_data_0
+    invoke-virtual {p0, p1}, Landroid/media/MediaCodec;->getInputBuffer(I)Ljava/nio/ByteBuffer;
 
     .line 4
     .line 5
     .line 6
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$TL_searchResultPosition;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_searchResultPosition;
-
-    .line 7
-    .line 8
-    .line 9
     move-result-object p0
 
-    .line 10
+    .line 7
     return-object p0
+.end method
+
+.method public final getOutputBuffer(I)Ljava/nio/ByteBuffer;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lrdb;->a:Landroid/media/MediaCodec;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Landroid/media/MediaCodec;->getOutputBuffer(I)Ljava/nio/ByteBuffer;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
+.end method
+
+.method public final getOutputFormat()Landroid/media/MediaFormat;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lrdb;->a:Landroid/media/MediaCodec;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Landroid/media/MediaCodec;->getOutputFormat()Landroid/media/MediaFormat;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
+.end method
+
+.method public final h(I)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    iget-object p0, p0, Lrdb;->a:Landroid/media/MediaCodec;
+
+    .line 3
+    .line 4
+    invoke-virtual {p0, p1, v0}, Landroid/media/MediaCodec;->releaseOutputBuffer(IZ)V
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method public final i(Ldn4;)Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final j()V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lrdb;->a:Landroid/media/MediaCodec;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Landroid/media/MediaCodec;->detachOutputSurface()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final k(IJ)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lrdb;->a:Landroid/media/MediaCodec;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1, p2, p3}, Landroid/media/MediaCodec;->releaseOutputBuffer(IJ)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final l()I
+    .locals 2
+
+    .line 1
+    iget-object p0, p0, Lrdb;->a:Landroid/media/MediaCodec;
+
+    .line 2
+    .line 3
+    const-wide/16 v0, 0x0
+
+    .line 4
+    .line 5
+    invoke-virtual {p0, v0, v1}, Landroid/media/MediaCodec;->dequeueInputBuffer(J)I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result p0
+
+    .line 9
+    return p0
+.end method
+
+.method public final m(Landroid/media/MediaCodec$BufferInfo;)I
+    .locals 3
+
+    .line 1
+    :cond_0
+    iget-object v0, p0, Lrdb;->a:Landroid/media/MediaCodec;
+
+    .line 2
+    .line 3
+    const-wide/16 v1, 0x0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1, v1, v2}, Landroid/media/MediaCodec;->dequeueOutputBuffer(Landroid/media/MediaCodec$BufferInfo;J)I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    const/4 v1, -0x3
+
+    .line 10
+    if-eq v0, v1, :cond_0
 
     .line 11
-    :pswitch_0
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$TL_searchResultsCalendarPeriod;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_searchResultsCalendarPeriod;
+    .line 12
+    return v0
+.end method
+
+.method public final n(Lgbe;)V
+    .locals 0
+
+    .line 1
+    invoke-interface {p1}, Lgbe;->run()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public final o(I)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lrdb;->a:Landroid/media/MediaCodec;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Landroid/media/MediaCodec;->setVideoScalingMode(I)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final p(Landroid/view/Surface;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lrdb;->a:Landroid/media/MediaCodec;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Landroid/media/MediaCodec;->setOutputSurface(Landroid/view/Surface;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final q(Ljava/util/ArrayList;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lrdb;->a:Landroid/media/MediaCodec;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Landroid/media/MediaCodec;->subscribeToVendorParameters(Ljava/util/List;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final r(Lil6;Landroid/os/Handler;)V
+    .locals 2
+
+    .line 1
+    new-instance v0, Lwy;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x1
+
+    .line 4
+    invoke-direct {v0, p0, p1, v1}, Lwy;-><init>(Lrk6;Lil6;B)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object p0, p0, Lrdb;->a:Landroid/media/MediaCodec;
+
+    .line 8
+    .line 9
+    invoke-virtual {p0, v0, p2}, Landroid/media/MediaCodec;->setOnFrameRenderedListener(Landroid/media/MediaCodec$OnFrameRenderedListener;Landroid/os/Handler;)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
+.end method
+
+.method public final release()V
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lrdb;->b:Lpg6;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lrdb;->a:Landroid/media/MediaCodec;
+
+    .line 4
+    .line 5
+    const/16 v1, 0x23
+
+    .line 6
+    .line 7
+    :try_start_0
+    sget v2, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    .line 8
+    .line 9
+    const/16 v3, 0x1e
+
+    .line 10
+    .line 11
+    if-lt v2, v3, :cond_0
 
     .line 12
     .line 13
-    .line 14
-    move-result-object p0
+    const/16 v3, 0x21
 
+    .line 14
     .line 15
-    return-object p0
+    if-ge v2, v3, :cond_0
 
     .line 16
-    :pswitch_1
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$TL_savedReactionTag;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_savedReactionTag;
-
     .line 17
+    invoke-virtual {p0}, Landroid/media/MediaCodec;->stop()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
     .line 18
     .line 19
-    move-result-object p0
-
     .line 20
-    return-object p0
+    :cond_0
+    if-lt v2, v1, :cond_1
 
     .line 21
-    :pswitch_2
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$savedDialog;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$savedDialog;
-
     .line 22
+    if-eqz v0, :cond_1
+
     .line 23
     .line 24
-    move-result-object p0
+    invoke-virtual {v0, p0}, Lpg6;->c(Landroid/media/MediaCodec;)V
 
     .line 25
-    return-object p0
-
     .line 26
-    :pswitch_3
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$TL_quickReply;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_quickReply;
-
     .line 27
+    :cond_1
+    invoke-virtual {p0}, Landroid/media/MediaCodec;->release()V
+
     .line 28
     .line 29
-    move-result-object p0
-
     .line 30
-    return-object p0
+    return-void
 
     .line 31
-    :pswitch_4
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$InlineQueryPeerType;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$InlineQueryPeerType;
+    :catchall_0
+    move-exception v2
 
     .line 32
+    sget v3, Landroid/os/Build$VERSION;->SDK_INT:I
+
     .line 33
     .line 34
-    move-result-object p0
+    if-lt v3, v1, :cond_2
 
     .line 35
-    return-object p0
-
     .line 36
-    :pswitch_5
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$TL_messageViews;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_messageViews;
+    if-eqz v0, :cond_2
 
     .line 37
     .line 38
+    invoke-virtual {v0, p0}, Lpg6;->c(Landroid/media/MediaCodec;)V
+
     .line 39
-    move-result-object p0
-
     .line 40
-    return-object p0
-
     .line 41
-    :pswitch_6
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$TL_missingInvitee;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_missingInvitee;
+    :cond_2
+    invoke-virtual {p0}, Landroid/media/MediaCodec;->release()V
 
     .line 42
     .line 43
     .line 44
-    move-result-object p0
-
-    .line 45
-    return-object p0
-
-    .line 46
-    :pswitch_7
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$TL_highScore;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_highScore;
-
-    .line 47
-    .line 48
-    .line 49
-    move-result-object p0
-
-    .line 50
-    return-object p0
-
-    .line 51
-    :pswitch_8
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$TL_voipModel;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_voipModel;
-
-    .line 52
-    .line 53
-    .line 54
-    move-result-object p0
-
-    .line 55
-    return-object p0
-
-    .line 56
-    :pswitch_9
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$TL_transcriptionModel;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_transcriptionModel;
-
-    .line 57
-    .line 58
-    .line 59
-    move-result-object p0
-
-    .line 60
-    return-object p0
-
-    .line 61
-    :pswitch_a
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$TL_dialogFilterSuggested;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_dialogFilterSuggested;
-
-    .line 62
-    .line 63
-    .line 64
-    move-result-object p0
-
-    .line 65
-    return-object p0
-
-    .line 66
-    :pswitch_b
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$TL_messages_searchCounter;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_messages_searchCounter;
-
-    .line 67
-    .line 68
-    .line 69
-    move-result-object p0
-
-    .line 70
-    return-object p0
-
-    .line 71
-    :pswitch_c
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$TL_readParticipantDate;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_readParticipantDate;
-
-    .line 72
-    .line 73
-    .line 74
-    move-result-object p0
-
-    .line 75
-    return-object p0
-
-    .line 76
-    :pswitch_d
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$TL_emojiLanguage;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_emojiLanguage;
-
-    .line 77
-    .line 78
-    .line 79
-    move-result-object p0
-
-    .line 80
-    return-object p0
-
-    .line 81
-    :pswitch_e
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$DialogPeer;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$DialogPeer;
-
-    .line 82
-    .line 83
-    .line 84
-    move-result-object p0
-
-    .line 85
-    return-object p0
-
-    .line 86
-    :pswitch_f
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$TL_stickerPack;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_stickerPack;
-
-    .line 87
-    .line 88
-    .line 89
-    move-result-object p0
-
-    .line 90
-    return-object p0
-
-    .line 91
-    :pswitch_10
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$ExportedChatInvite;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_chatInviteExported;
-
-    .line 92
-    .line 93
-    .line 94
-    move-result-object p0
-
-    .line 95
-    return-object p0
-
-    .line 96
-    :pswitch_11
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$EmojiGroup;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$EmojiGroup;
-
-    .line 97
-    .line 98
-    .line 99
-    move-result-object p0
-
-    .line 100
-    return-object p0
-
-    .line 101
-    :pswitch_12
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$Dialog;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$Dialog;
-
-    .line 102
-    .line 103
-    .line 104
-    move-result-object p0
-
-    .line 105
-    return-object p0
-
-    .line 106
-    :pswitch_13
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$ForumTopic;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_forumTopic;
-
-    .line 107
-    .line 108
-    .line 109
-    move-result-object p0
-
-    .line 110
-    return-object p0
-
-    .line 111
-    :pswitch_14
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$DialogFilter;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$DialogFilter;
-
-    .line 112
-    .line 113
-    .line 114
-    move-result-object p0
-
-    .line 115
-    return-object p0
-
-    .line 116
-    :pswitch_15
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$TL_chatInviteImporter;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_chatInviteImporter;
-
-    .line 117
-    .line 118
-    .line 119
-    move-result-object p0
-
-    .line 120
-    return-object p0
-
-    .line 121
-    :pswitch_16
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$TL_chatAdminWithInvites;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_chatAdminWithInvites;
-
-    .line 122
-    .line 123
-    .line 124
-    move-result-object p0
-
-    .line 125
-    return-object p0
-
-    .line 126
-    :pswitch_17
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$TL_forumTopic;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_forumTopic;
-
-    .line 127
-    .line 128
-    .line 129
-    move-result-object p0
-
-    .line 130
-    return-object p0
-
-    .line 131
-    :pswitch_18
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$Message;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$Message;
-
-    .line 132
-    .line 133
-    .line 134
-    move-result-object p0
-
-    .line 135
-    return-object p0
-
-    .line 136
-    :pswitch_19
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$BotInlineResult;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$BotInlineResult;
-
-    .line 137
-    .line 138
-    .line 139
-    move-result-object p0
-
-    .line 140
-    return-object p0
-
-    .line 141
-    :pswitch_1a
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$TL_availableReaction;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_availableReaction;
-
-    .line 142
-    .line 143
-    .line 144
-    move-result-object p0
-
-    .line 145
-    return-object p0
-
-    .line 146
-    :pswitch_1b
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$TL_availableEffect;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_availableEffect;
-
-    .line 147
-    .line 148
-    .line 149
-    move-result-object p0
-
-    .line 150
-    return-object p0
-
-    .line 151
-    :pswitch_1c
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$StickerSetCovered;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$StickerSetCovered;
-
-    .line 152
-    .line 153
-    .line 154
-    move-result-object p0
-
-    .line 155
-    return-object p0
-
-    .line 156
-    nop
-
-    .line 157
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1c
-        :pswitch_1b
-        :pswitch_1a
-        :pswitch_19
-        :pswitch_18
-        :pswitch_17
-        :pswitch_16
-        :pswitch_15
-        :pswitch_14
-        :pswitch_13
-        :pswitch_12
-        :pswitch_11
-        :pswitch_10
-        :pswitch_f
-        :pswitch_e
-        :pswitch_d
-        :pswitch_c
-        :pswitch_b
-        :pswitch_a
-        :pswitch_9
-        :pswitch_8
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    throw v2
+.end method
+
+.method public final s(Ljava/util/ArrayList;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lrdb;->a:Landroid/media/MediaCodec;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Landroid/media/MediaCodec;->unsubscribeFromVendorParameters(Ljava/util/List;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final setParameters(Landroid/os/Bundle;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lrdb;->a:Landroid/media/MediaCodec;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Landroid/media/MediaCodec;->setParameters(Landroid/os/Bundle;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
 .end method

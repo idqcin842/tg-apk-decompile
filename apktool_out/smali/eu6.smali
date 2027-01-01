@@ -1,22 +1,23 @@
-.class public final synthetic Leu6;
+.class public final Leu6;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lnu6;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Lou6;
+.field public final a:B
 
-.field public final synthetic b:Landroid/os/Bundle;
+.field public final b:Z
 
-.field public final synthetic c:Landroid/os/ResultReceiver;
+.field public final c:Z
+
+.field public final d:Z
+
+.field public final e:Landroid/os/Bundle;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lou6;Lt6a;Landroid/os/Bundle;Landroid/os/ResultReceiver;)V
-    .locals 0
+.method public constructor <init>(Ldu6;)V
+    .locals 1
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -24,86 +25,70 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Leu6;->a:Lou6;
+    iget-byte v0, p1, Ldu6;->a:B
 
     .line 5
     .line 6
-    iput-object p3, p0, Leu6;->b:Landroid/os/Bundle;
+    iput-byte v0, p0, Leu6;->a:B
 
     .line 7
     .line 8
-    iput-object p4, p0, Leu6;->c:Landroid/os/ResultReceiver;
+    iget-boolean v0, p1, Ldu6;->b:Z
 
     .line 9
     .line 10
-    return-void
-.end method
+    iput-boolean v0, p0, Leu6;->b:Z
 
-
-# virtual methods
-.method public final a(Lts6;)V
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Leu6;->a:Lou6;
-
-    .line 2
-    .line 3
-    iget-object v0, v0, Lou6;->j:Lxt6;
-
-    .line 4
-    .line 5
-    iget-object v1, p0, Leu6;->b:Landroid/os/Bundle;
-
-    .line 6
-    .line 7
-    if-nez v1, :cond_0
-
-    .line 8
-    .line 9
-    sget-object v1, Landroid/os/Bundle;->EMPTY:Landroid/os/Bundle;
-
-    .line 10
     .line 11
-    :cond_0
-    invoke-virtual {v0, p1}, Lxt6;->m(Lts6;)Lpk5;
-
     .line 12
+    iget-boolean v0, p1, Ldu6;->c:Z
+
     .line 13
     .line 14
-    move-result-object p1
+    iput-boolean v0, p0, Leu6;->c:Z
 
     .line 15
-    iget-object p0, p0, Leu6;->c:Landroid/os/ResultReceiver;
-
     .line 16
+    iget-boolean v0, p1, Ldu6;->d:Z
+
     .line 17
-    if-eqz p0, :cond_1
-
     .line 18
+    iput-boolean v0, p0, Leu6;->d:Z
+
     .line 19
-    new-instance v0, Loj6;
-
     .line 20
+    iget-object p1, p1, Ldu6;->e:Landroid/os/Bundle;
+
     .line 21
-    const/16 v1, 0xc
-
     .line 22
-    .line 23
-    invoke-direct {v0, p1, p0, v1}, Loj6;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    if-nez p1, :cond_0
 
+    .line 23
     .line 24
+    sget-object p1, Landroid/os/Bundle;->EMPTY:Landroid/os/Bundle;
+
     .line 25
     .line 26
-    sget-object p0, Lbk3;->a:Lbk3;
+    goto :goto_0
 
     .line 27
-    .line 28
-    invoke-virtual {p1, v0, p0}, Lpk5;->a(Ljava/lang/Runnable;Ljava/util/concurrent/Executor;)V
+    :cond_0
+    new-instance v0, Landroid/os/Bundle;
 
+    .line 28
     .line 29
+    invoke-direct {v0, p1}, Landroid/os/Bundle;-><init>(Landroid/os/Bundle;)V
+
     .line 30
     .line 31
-    :cond_1
+    .line 32
+    move-object p1, v0
+
+    .line 33
+    :goto_0
+    iput-object p1, p0, Leu6;->e:Landroid/os/Bundle;
+
+    .line 34
+    .line 35
     return-void
 .end method

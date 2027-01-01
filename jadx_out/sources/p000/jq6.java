@@ -1,157 +1,147 @@
 package p000;
 
-import android.widget.SeekBar;
-import p003j$.util.DesugarCollections;
+import java.nio.ByteBuffer;
+import java.util.Date;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class jq6 extends as6 {
+public final class jq6 extends AbstractC0267e2 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f34876a;
+    /* renamed from: H */
+    public static final /* synthetic */ ld4 f34967H;
 
-    /* renamed from: b */
-    public final /* synthetic */ AbstractDialogC1138op f34877b;
+    /* renamed from: I */
+    public static final /* synthetic */ ld4 f34968I;
 
-    public /* synthetic */ jq6(AbstractDialogC1138op abstractDialogC1138op, byte b) {
-        this.f34876a = b;
-        this.f34877b = abstractDialogC1138op;
-    }
+    /* renamed from: J */
+    public static final /* synthetic */ ld4 f34969J;
 
-    @Override // p000.as6
-    /* renamed from: d */
-    public final void mo1523d(fs6 fs6Var) {
-        byte b = this.f34876a;
-        AbstractDialogC1138op abstractDialogC1138op = this.f34877b;
-        switch (b) {
-            case 0:
-                ((mq6) abstractDialogC1138op).m15860f();
-                break;
-            case 2:
-                ((ir6) abstractDialogC1138op).m12114e();
-                break;
-            case 3:
-                ((tr6) abstractDialogC1138op).m26096n();
-                break;
-        }
-    }
+    /* renamed from: K */
+    public static final /* synthetic */ ld4 f34970K;
 
-    @Override // p000.as6
+    /* renamed from: L */
+    public static final /* synthetic */ ld4 f34971L;
+
+    /* renamed from: M */
+    public static final /* synthetic */ ld4 f34972M;
+
+    /* renamed from: s */
+    public static final /* synthetic */ ld4 f34973s;
+
+    /* renamed from: w */
+    public static final /* synthetic */ ld4 f34974w;
+
+    /* renamed from: x */
+    public static final /* synthetic */ ld4 f34975x;
+
+    /* renamed from: y */
+    public static final /* synthetic */ ld4 f34976y;
+
     /* renamed from: e */
-    public final void mo1524e(fs6 fs6Var) {
-        wg4 m7934b;
-        vr6 vr6Var;
-        byte b = this.f34876a;
-        AbstractDialogC1138op abstractDialogC1138op = this.f34877b;
-        switch (b) {
-            case 0:
-                ((mq6) abstractDialogC1138op).m15860f();
-                break;
-            case 1:
-                ((yq6) abstractDialogC1138op).m31854q(true);
-                break;
-            case 2:
-                ((ir6) abstractDialogC1138op).m12114e();
-                break;
-            default:
-                tr6 tr6Var = (tr6) abstractDialogC1138op;
-                if (fs6Var == tr6Var.f71303r && fs6.m7933a() != null) {
-                    es6 es6Var = fs6Var.f19542a;
-                    hs6.m11107b();
-                    for (fs6 fs6Var2 : DesugarCollections.unmodifiableList(es6Var.f16236b)) {
-                        if (!DesugarCollections.unmodifiableList(tr6Var.f71303r.f19563v).contains(fs6Var2) && (m7934b = tr6Var.f71303r.m7934b(fs6Var2)) != null && (vr6Var = (vr6) m7934b.f80484b) != null && vr6Var.f77509d && !tr6Var.f71305w.contains(fs6Var2)) {
-                            tr6Var.m26097o();
-                            tr6Var.m26095l();
-                            break;
-                        }
-                    }
-                }
-                tr6Var.m26096n();
-                break;
-        }
-    }
+    public Date f34977e;
 
-    @Override // p000.as6
     /* renamed from: f */
-    public final void mo1525f(fs6 fs6Var) {
-        byte b = this.f34876a;
-        AbstractDialogC1138op abstractDialogC1138op = this.f34877b;
-        switch (b) {
-            case 0:
-                ((mq6) abstractDialogC1138op).m15860f();
-                break;
-            case 2:
-                ((ir6) abstractDialogC1138op).m12114e();
-                break;
-            case 3:
-                ((tr6) abstractDialogC1138op).m26096n();
-                break;
-        }
+    public Date f34978f;
+
+    /* renamed from: h */
+    public long f34979h;
+
+    /* renamed from: n */
+    public long f34980n;
+
+    /* renamed from: r */
+    public String f34981r;
+
+    static {
+        p54 p54Var = new p54(jq6.class, "MediaHeaderBox.java");
+        f34973s = p54Var.m22410e(p54Var.m22409d("getCreationTime", "com.coremedia.iso.boxes.MediaHeaderBox", "", "", "java.util.Date"));
+        f34974w = p54Var.m22410e(p54Var.m22409d("getModificationTime", "com.coremedia.iso.boxes.MediaHeaderBox", "", "", "java.util.Date"));
+        f34972M = p54Var.m22410e(p54Var.m22409d("toString", "com.coremedia.iso.boxes.MediaHeaderBox", "", "", "java.lang.String"));
+        f34975x = p54Var.m22410e(p54Var.m22409d("getTimescale", "com.coremedia.iso.boxes.MediaHeaderBox", "", "", "long"));
+        f34976y = p54Var.m22410e(p54Var.m22409d("getDuration", "com.coremedia.iso.boxes.MediaHeaderBox", "", "", "long"));
+        f34967H = p54Var.m22410e(p54Var.m22409d("getLanguage", "com.coremedia.iso.boxes.MediaHeaderBox", "", "", "java.lang.String"));
+        f34968I = p54Var.m22410e(p54Var.m22409d("setCreationTime", "com.coremedia.iso.boxes.MediaHeaderBox", "java.util.Date", "creationTime", "void"));
+        p54Var.m22410e(p54Var.m22409d("setModificationTime", "com.coremedia.iso.boxes.MediaHeaderBox", "java.util.Date", "modificationTime", "void"));
+        f34969J = p54Var.m22410e(p54Var.m22409d("setTimescale", "com.coremedia.iso.boxes.MediaHeaderBox", "long", "timescale", "void"));
+        f34970K = p54Var.m22410e(p54Var.m22409d("setDuration", "com.coremedia.iso.boxes.MediaHeaderBox", "long", "duration", "void"));
+        f34971L = p54Var.m22410e(p54Var.m22409d("setLanguage", "com.coremedia.iso.boxes.MediaHeaderBox", "java.lang.String", "language", "void"));
     }
 
-    @Override // p000.as6
-    /* renamed from: g */
-    public final void mo1526g(fs6 fs6Var) {
-        byte b = this.f34876a;
-        AbstractDialogC1138op abstractDialogC1138op = this.f34877b;
-        switch (b) {
-            case 0:
-                ((mq6) abstractDialogC1138op).dismiss();
-                break;
-            case 2:
-                ((ir6) abstractDialogC1138op).dismiss();
-                break;
-            case 3:
-                tr6 tr6Var = (tr6) abstractDialogC1138op;
-                tr6Var.f71303r = fs6Var;
-                tr6Var.m26097o();
-                tr6Var.m26095l();
-                break;
+    @Override // p000.AbstractC0267e2, p000.AbstractC1667w1
+    public final void _parseDetails(ByteBuffer byteBuffer) {
+        m5664f(byteBuffer);
+        if (m5663e() == 1) {
+            this.f34977e = z2h.m33477b(dbh.m4761h(byteBuffer));
+            this.f34978f = z2h.m33477b(dbh.m4761h(byteBuffer));
+            this.f34979h = dbh.m4760g(byteBuffer);
+            this.f34980n = dbh.m4761h(byteBuffer);
+        } else {
+            this.f34977e = z2h.m33477b(dbh.m4760g(byteBuffer));
+            this.f34978f = z2h.m33477b(dbh.m4760g(byteBuffer));
+            this.f34979h = dbh.m4760g(byteBuffer);
+            this.f34980n = dbh.m4760g(byteBuffer);
         }
+        int m4759f = dbh.m4759f(byteBuffer);
+        StringBuilder sb = new StringBuilder();
+        for (int i = 0; i < 3; i++) {
+            sb.append((char) (((m4759f >> ((2 - i) * 5)) & 31) + 96));
+        }
+        this.f34981r = sb.toString();
+        dbh.m4759f(byteBuffer);
     }
 
-    @Override // p000.as6
-    /* renamed from: i */
-    public final void mo1527i() {
-        byte b = this.f34876a;
-        AbstractDialogC1138op abstractDialogC1138op = this.f34877b;
-        switch (b) {
-            case 1:
-                ((yq6) abstractDialogC1138op).m31854q(false);
-                break;
-            case 3:
-                ((tr6) abstractDialogC1138op).m26096n();
-                break;
+    @Override // p000.AbstractC0267e2, p000.AbstractC1667w1
+    public final void getContent(ByteBuffer byteBuffer) {
+        m5667i(byteBuffer);
+        int m5663e = m5663e();
+        Date date = this.f34977e;
+        if (m5663e == 1) {
+            byteBuffer.putLong(z2h.m33476a(date));
+            byteBuffer.putLong(z2h.m33476a(this.f34978f));
+            byteBuffer.putInt((int) this.f34979h);
+            byteBuffer.putLong(this.f34980n);
+        } else {
+            byteBuffer.putInt((int) z2h.m33476a(date));
+            byteBuffer.putInt((int) z2h.m33476a(this.f34978f));
+            byteBuffer.putInt((int) this.f34979h);
+            byteBuffer.putInt((int) this.f34980n);
         }
+        String str = this.f34981r;
+        if (str.getBytes().length != 3) {
+            kp5.m14729j(fk6.m7175o("\"", str, "\" language string isn't exactly 3 characters long!"));
+            return;
+        }
+        int i = 0;
+        for (int i2 = 0; i2 < 3; i2++) {
+            i += (str.getBytes()[i2] - 96) << ((2 - i2) * 5);
+        }
+        fbh.m6920d(i, byteBuffer);
+        fbh.m6920d(0, byteBuffer);
     }
 
-    @Override // p000.as6
-    /* renamed from: k */
-    public final void mo1756k(fs6 fs6Var) {
-        lr6 lr6Var;
-        byte b = this.f34876a;
-        AbstractDialogC1138op abstractDialogC1138op = this.f34877b;
-        switch (b) {
-            case 1:
-                yq6 yq6Var = (yq6) abstractDialogC1138op;
-                SeekBar seekBar = (SeekBar) yq6Var.f88025i0.get(fs6Var);
-                int i = fs6Var.f19557p;
-                short s = yq6.f87987G0;
-                if (seekBar != null && yq6Var.f88019d0 != fs6Var) {
-                    seekBar.setProgress(i);
-                    break;
-                }
-                break;
-            case 3:
-                int i2 = tr6.f71267k0;
-                tr6 tr6Var = (tr6) abstractDialogC1138op;
-                if (tr6Var.f71277N != fs6Var && (lr6Var = (lr6) tr6Var.f71276M.get(fs6Var.f19544c)) != null) {
-                    int i3 = lr6Var.f40087v.f19557p;
-                    lr6Var.m15106u(i3 == 0);
-                    lr6Var.f40089x.setProgress(i3);
-                    break;
-                }
-                break;
-        }
+    @Override // p000.AbstractC1667w1
+    public final long getContentSize() {
+        return (m5663e() == 1 ? 32L : 20L) + 4;
+    }
+
+    public final String toString() {
+        lkf m22407b = p54.m22407b(f34972M, this, this);
+        ga9.m8152a().getClass();
+        ga9.m8153b(m22407b);
+        StringBuilder sb = new StringBuilder("MediaHeaderBox[creationTime=");
+        tc1.m27708q(p54.m22407b(f34973s, this, this));
+        sb.append(this.f34977e);
+        sb.append(";modificationTime=");
+        tc1.m27708q(p54.m22407b(f34974w, this, this));
+        sb.append(this.f34978f);
+        sb.append(";timescale=");
+        tc1.m27708q(p54.m22407b(f34975x, this, this));
+        sb.append(this.f34979h);
+        sb.append(";duration=");
+        tc1.m27708q(p54.m22407b(f34976y, this, this));
+        sb.append(this.f34980n);
+        sb.append(";language=");
+        tc1.m27708q(p54.m22407b(f34967H, this, this));
+        return AbstractC0409hx.m11231l(sb, this.f34981r, "]");
     }
 }

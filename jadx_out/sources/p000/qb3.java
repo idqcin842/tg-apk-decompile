@@ -1,40 +1,67 @@
 package p000;
 
-import org.telegram.p006ui.PremiumPreviewFragment;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class qb3 implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class qb3 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f59423a;
+    public final jz8 f62504a;
 
     /* renamed from: b */
-    public final /* synthetic */ bc3 f59424b;
+    public final byte f62505b;
 
-    public /* synthetic */ qb3(bc3 bc3Var, byte b) {
-        this.f59423a = b;
-        this.f59424b = bc3Var;
+    /* renamed from: c */
+    public final boolean f62506c;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public qb3(jz8 jz8Var, int i, int i2) {
+        this.f62504a = jz8Var;
+        this.f62505b = i;
+        this.f62506c = i2;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f59423a;
-        bc3 bc3Var = this.f59424b;
-        switch (b) {
-            case 0:
-                bc3Var.m2602p(true, false);
-                break;
-            case 1:
-                xc5 xc5Var = bc3Var.f5250K;
-                if (xc5Var != null) {
-                    xc5Var.m30428f(true);
-                }
-                bc3Var.f5279f0.presentFragment(new PremiumPreviewFragment(0, "stories"));
-                break;
-            default:
-                bc3Var.m2589c();
-                break;
+    /* renamed from: a */
+    public static qb3 m24646a(Class cls) {
+        return new qb3(1, 0, cls);
+    }
+
+    public final boolean equals(Object obj) {
+        if (!(obj instanceof qb3)) {
+            return false;
         }
+        qb3 qb3Var = (qb3) obj;
+        return this.f62504a.equals(qb3Var.f62504a) && this.f62505b == qb3Var.f62505b && this.f62506c == qb3Var.f62506c;
+    }
+
+    public final int hashCode() {
+        return ((((this.f62504a.hashCode() ^ 1000003) * 1000003) ^ this.f62505b) * 1000003) ^ (this.f62506c ? 1 : 0);
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public final String toString() {
+        String str;
+        StringBuilder sb = new StringBuilder("Dependency{anInterface=");
+        sb.append(this.f62504a);
+        sb.append(", type=");
+        byte b = this.f62505b;
+        sb.append(b == 1 ? "required" : b == 0 ? "optional" : "set");
+        sb.append(", injection=");
+        boolean z = this.f62506c;
+        if (z == 0) {
+            str = "direct";
+        } else if (z == 1) {
+            str = "provider";
+        } else {
+            if (z != 2) {
+                ax6.m1733e(kx8.m14955m(z ? 1 : 0, "Unsupported injection: "));
+                return null;
+            }
+            str = "deferred";
+        }
+        return AbstractC0409hx.m11231l(sb, str, "}");
+    }
+
+    public qb3(int i, int i2, Class cls) {
+        this(jz8.m13927a(cls), i, i2);
     }
 }

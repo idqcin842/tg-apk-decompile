@@ -14,37 +14,37 @@ import java.nio.ByteBuffer;
 import java.nio.channels.FileChannel;
 import org.telegram.messenger.Utilities;
 import org.telegram.tgnet.TLObject;
-import p000.AbstractC1097nl;
-import p000.RunnableC1663vt;
-import p000.e7c;
-import p000.f84;
-import p000.o4b;
-import p000.r65;
-import p000.v8c;
+import p000.AbstractC0361gm;
+import p000.RunnableC1106nu;
+import p000.a25;
+import p000.d5b;
+import p000.sue;
+import p000.twe;
+import p000.u94;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class HttpGetFileTask extends AsyncTask<String, Void, File> {
-    private v8c doneCallback;
+    private twe doneCallback;
     private Exception exception;
     private File file;
     private long max_size = -1;
     private String overrideExt;
-    private v8c progressCallback;
+    private twe progressCallback;
 
-    public HttpGetFileTask(v8c v8cVar, v8c v8cVar2) {
-        this.doneCallback = v8cVar;
-        this.progressCallback = v8cVar2;
+    public HttpGetFileTask(twe tweVar, twe tweVar2) {
+        this.doneCallback = tweVar;
+        this.progressCallback = tweVar2;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void lambda$doInBackground$0(float f) {
-        this.progressCallback.mo82a(Float.valueOf(f));
+        this.progressCallback.mo153a(Float.valueOf(f));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void lambda$doInBackground$1() {
-        this.progressCallback.mo82a(Float.valueOf(1.0f));
+        this.progressCallback.mo153a(Float.valueOf(1.0f));
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:83:0x00e5, code lost:
@@ -93,7 +93,7 @@ public class HttpGetFileTask extends AsyncTask<String, Void, File> {
                 InputStream errorStream = (responseCode < 200 || responseCode >= 300) ? httpURLConnection.getErrorStream() : httpURLConnection.getInputStream();
                 int responseCode2 = httpURLConnection.getResponseCode();
                 if (z && responseCode2 != 206) {
-                    f84.m7247b("failed to resume, server doesn't support partial content. downloading from the beginning");
+                    u94.m28727b("failed to resume, server doesn't support partial content. downloading from the beginning");
                     try {
                         File file = this.file;
                         if (file != null) {
@@ -111,10 +111,10 @@ public class HttpGetFileTask extends AsyncTask<String, Void, File> {
                         r16 = j2;
                         if (e instanceof ProtocolException) {
                             this.exception = e;
-                            f84.m7252g(e);
+                            u94.m28732g(e);
                             return null;
                         }
-                        f84.m7247b("got unexpected end of stream, lets try to resume");
+                        u94.m28727b("got unexpected end of stream, lets try to resume");
                         i++;
                         j = r16;
                     }
@@ -128,7 +128,7 @@ public class HttpGetFileTask extends AsyncTask<String, Void, File> {
                         if (str2 == null) {
                             str2 = MimeTypeMap.getSingleton().getExtensionFromMimeType(httpURLConnection.getContentType());
                         }
-                        this.file = o4b.m17227w(e7c.f14729t0, str2);
+                        this.file = d5b.m4469w(sue.f70479w0, str2);
                     }
                     bufferedInputStream = new BufferedInputStream(errorStream, TLObject.FLAG_14);
                     try {
@@ -143,7 +143,7 @@ public class HttpGetFileTask extends AsyncTask<String, Void, File> {
                                         r16 = j;
                                         if (read == -1) {
                                             if (this.progressCallback != null) {
-                                                AbstractC1097nl.m16739e3(new r65(this, (byte) 10));
+                                                AbstractC0361gm.m8909h3(new a25(this, (byte) 21));
                                             }
                                             if (channel != null) {
                                                 channel.close();
@@ -162,13 +162,13 @@ public class HttpGetFileTask extends AsyncTask<String, Void, File> {
                                                 try {
                                                     break;
                                                 } catch (Exception e2) {
-                                                    f84.m7252g(e2);
+                                                    u94.m28732g(e2);
                                                 }
                                             } else {
                                                 if (contentLengthLong > r16) {
-                                                    float m18157l = Utilities.m18157l(j2 / contentLengthLong);
+                                                    float m19086l = Utilities.m19086l(j2 / contentLengthLong);
                                                     if (this.progressCallback != null) {
-                                                        AbstractC1097nl.m16739e3(new RunnableC1663vt(this, m18157l, (byte) 2));
+                                                        AbstractC0361gm.m8909h3(new RunnableC1106nu(this, m19086l, (byte) 2));
                                                     }
                                                 }
                                                 j = r16;
@@ -254,12 +254,12 @@ public class HttpGetFileTask extends AsyncTask<String, Void, File> {
 
     @Override // android.os.AsyncTask
     public void onPostExecute(File file) {
-        v8c v8cVar = this.doneCallback;
-        if (v8cVar != null) {
+        twe tweVar = this.doneCallback;
+        if (tweVar != null) {
             if (this.exception == null) {
-                v8cVar.mo82a(file);
+                tweVar.mo153a(file);
             } else {
-                v8cVar.mo82a(null);
+                tweVar.mo153a(null);
             }
         }
     }

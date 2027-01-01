@@ -1,325 +1,61 @@
-.class public final enum Lzzc;
-.super Ljava/lang/Enum;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Lzzc;
+.super Lxzc;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# static fields
-.field public static final enum a:Lzzc;
-
-.field public static final enum b:Lzzc;
-
-.field public static final enum c:Lzzc;
-
-.field public static final enum d:Lzzc;
-
-.field public static final enum e:Lzzc;
-
-.field public static final enum f:Lzzc;
-
-.field public static final enum h:Lzzc;
-
-.field public static final enum n:Lzzc;
-
-.field public static final enum r:Lzzc;
-
-.field public static final synthetic s:[Lzzc;
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 19
+# virtual methods
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    new-instance v0, Lzzc;
+    const-string p0, "messages.dialogsNotModified"
 
     .line 2
     .line 3
-    const-string v1, "INT"
-
-    .line 4
-    .line 5
-    const/4 v2, 0x0
-
-    .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 7
-    .line 8
-    .line 9
-    sput-object v0, Lzzc;->a:Lzzc;
-
-    .line 10
-    .line 11
-    new-instance v1, Lzzc;
-
-    .line 12
-    .line 13
-    const-string v3, "LONG"
-
-    .line 14
-    .line 15
-    const/4 v4, 0x1
-
-    .line 16
-    invoke-direct {v1, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 17
-    .line 18
-    .line 19
-    sput-object v1, Lzzc;->b:Lzzc;
-
-    .line 20
-    .line 21
-    new-instance v3, Lzzc;
-
-    .line 22
-    .line 23
-    const-string v5, "FLOAT"
-
-    .line 24
-    .line 25
-    const/4 v6, 0x2
-
-    .line 26
-    invoke-direct {v3, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 27
-    .line 28
-    .line 29
-    sput-object v3, Lzzc;->c:Lzzc;
-
-    .line 30
-    .line 31
-    new-instance v5, Lzzc;
-
-    .line 32
-    .line 33
-    const-string v7, "DOUBLE"
-
-    .line 34
-    .line 35
-    const/4 v8, 0x3
-
-    .line 36
-    invoke-direct {v5, v7, v8}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 37
-    .line 38
-    .line 39
-    sput-object v5, Lzzc;->d:Lzzc;
-
-    .line 40
-    .line 41
-    new-instance v7, Lzzc;
-
-    .line 42
-    .line 43
-    const-string v9, "BOOLEAN"
-
-    .line 44
-    .line 45
-    const/4 v10, 0x4
-
-    .line 46
-    invoke-direct {v7, v9, v10}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 47
-    .line 48
-    .line 49
-    sput-object v7, Lzzc;->e:Lzzc;
-
-    .line 50
-    .line 51
-    new-instance v9, Lzzc;
-
-    .line 52
-    .line 53
-    const-string v11, "STRING"
-
-    .line 54
-    .line 55
-    const/4 v12, 0x5
-
-    .line 56
-    invoke-direct {v9, v11, v12}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 57
-    .line 58
-    .line 59
-    sput-object v9, Lzzc;->f:Lzzc;
-
-    .line 60
-    .line 61
-    new-instance v11, Lzzc;
-
-    .line 62
-    .line 63
-    sget-object v13, Ll21;->c:Ll21;
-
-    .line 64
-    .line 65
-    const-string v13, "BYTE_STRING"
-
-    .line 66
-    .line 67
-    const/4 v14, 0x6
-
-    .line 68
-    invoke-direct {v11, v13, v14}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 69
-    .line 70
-    .line 71
-    sput-object v11, Lzzc;->h:Lzzc;
-
-    .line 72
-    .line 73
-    new-instance v13, Lzzc;
-
-    .line 74
-    .line 75
-    const-string v15, "ENUM"
-
-    .line 76
-    .line 77
-    move/from16 v16, v2
-
-    .line 78
-    .line 79
-    const/4 v2, 0x7
-
-    .line 80
-    invoke-direct {v13, v15, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 81
-    .line 82
-    .line 83
-    sput-object v13, Lzzc;->n:Lzzc;
-
-    .line 84
-    .line 85
-    new-instance v15, Lzzc;
-
-    .line 86
-    .line 87
-    move/from16 v17, v2
-
-    .line 88
-    .line 89
-    const-string v2, "MESSAGE"
-
-    .line 90
-    .line 91
-    move/from16 v18, v4
-
-    .line 92
-    .line 93
-    const/16 v4, 0x8
-
-    .line 94
-    .line 95
-    invoke-direct {v15, v2, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 96
-    .line 97
-    .line 98
-    sput-object v15, Lzzc;->r:Lzzc;
-
-    .line 99
-    .line 100
-    const/16 v2, 0x9
-
-    .line 101
-    .line 102
-    new-array v2, v2, [Lzzc;
-
-    .line 103
-    .line 104
-    aput-object v0, v2, v16
-
-    .line 105
-    .line 106
-    aput-object v1, v2, v18
-
-    .line 107
-    .line 108
-    aput-object v3, v2, v6
-
-    .line 109
-    .line 110
-    aput-object v5, v2, v8
-
-    .line 111
-    .line 112
-    aput-object v7, v2, v10
-
-    .line 113
-    .line 114
-    aput-object v9, v2, v12
-
-    .line 115
-    .line 116
-    aput-object v11, v2, v14
-
-    .line 117
-    .line 118
-    aput-object v13, v2, v17
-
-    .line 119
-    .line 120
-    aput-object v15, v2, v4
-
-    .line 121
-    .line 122
-    sput-object v2, Lzzc;->s:[Lzzc;
-
-    .line 123
-    .line 124
-    return-void
-.end method
-
-.method public static valueOf(Ljava/lang/String;)Lzzc;
-    .locals 1
-
-    .line 1
-    const-class v0, Lzzc;
-
-    .line 2
-    .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    check-cast p0, Lzzc;
-
-    .line 8
-    .line 9
     return-object p0
 .end method
 
-.method public static values()[Lzzc;
-    .locals 1
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 0
 
     .line 1
-    sget-object v0, Lzzc;->s:[Lzzc;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 2
     .line 3
-    invoke-virtual {v0}, [Lzzc;->clone()Ljava/lang/Object;
-
     .line 4
+    move-result p1
+
+    .line 5
+    iput p1, p0, Lxzc;->count:I
+
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, -0xf1c1a6a
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
     .line 5
     .line 6
-    move-result-object v0
-
     .line 7
-    check-cast v0, [Lzzc;
+    iget p0, p0, Lxzc;->count:I
 
     .line 8
     .line 9
-    return-object v0
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
 .end method

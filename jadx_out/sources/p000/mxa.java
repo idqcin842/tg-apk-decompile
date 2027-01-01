@@ -1,56 +1,35 @@
 package p000;
 
-import android.graphics.Paint;
-import android.graphics.RectF;
-import android.graphics.Typeface;
-import android.text.TextPaint;
+import org.telegram.tgnet.RequestDelegate;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class mxa {
+public final /* synthetic */ class mxa implements RequestDelegate {
 
     /* renamed from: a */
-    public final eg4 f43734a;
+    public final /* synthetic */ byte f45310a;
 
     /* renamed from: b */
-    public t06 f43735b;
+    public final /* synthetic */ rya f45311b;
 
-    /* renamed from: c */
-    public final int f43736c;
+    public /* synthetic */ mxa(rya ryaVar, byte b) {
+        this.f45310a = b;
+        this.f45311b = ryaVar;
+    }
 
-    /* renamed from: d */
-    public final /* synthetic */ nxa f43737d;
-
-    public mxa(nxa nxaVar, int i) {
-        this.f43737d = nxaVar;
-        this.f43736c = i;
-        eg4 eg4Var = new eg4(nxaVar.getContext());
-        eg4Var.f15442c = true;
-        TextPaint textPaint = new TextPaint(1);
-        eg4Var.f15444e = textPaint;
-        eg4Var.f15445f = new Paint(1);
-        Paint paint = new Paint(1);
-        eg4Var.f15446h = paint;
-        Paint paint2 = new Paint(1);
-        eg4Var.f15447n = paint2;
-        eg4Var.f15451x = AbstractC1097nl.m16645M(35.0f);
-        eg4Var.f15452y = AbstractC1097nl.m16645M(22.0f);
-        eg4Var.f15435E = AbstractC1097nl.m16645M(8.0f);
-        eg4Var.f15436F = AbstractC1097nl.m16645M(3.5f);
-        eg4Var.f15437G = new RectF();
-        eg4Var.f15438H = 0.0f;
-        textPaint.setTextSize(AbstractC1097nl.m16645M(14.0f));
-        textPaint.setTextAlign(Paint.Align.CENTER);
-        textPaint.setTypeface(Typeface.create("sans-serif-medium", 0));
-        paint.setStrokeWidth(AbstractC1097nl.m16655O(1.5f));
-        Paint.Style style = Paint.Style.STROKE;
-        paint.setStyle(style);
-        paint2.setStyle(style);
-        paint2.setStrokeCap(Paint.Cap.ROUND);
-        paint2.setStrokeWidth(AbstractC1097nl.m16645M(2.0f));
-        this.f43734a = eg4Var;
-        eg4Var.setPadding(AbstractC1097nl.m16645M(16.0f), 0, AbstractC1097nl.m16645M(16.0f), 0);
-        nxaVar.f47191h.addView(eg4Var);
-        nxaVar.f47192n.add(this);
+    @Override // org.telegram.tgnet.RequestDelegate
+    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
+        byte b = this.f45310a;
+        rya ryaVar = this.f45311b;
+        switch (b) {
+            case 0:
+                ryaVar.m26414q0(tLObject);
+                break;
+            default:
+                ryaVar.m26415r0(tLObject);
+                break;
+        }
     }
 }

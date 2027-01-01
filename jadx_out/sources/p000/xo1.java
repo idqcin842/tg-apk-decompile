@@ -1,13 +1,13 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 public final class xo1 {
 
     /* renamed from: a */
-    public final /* synthetic */ vr1 f84445a;
+    public final /* synthetic */ pr1 f86947a;
 
-    public xo1(vr1 vr1Var) {
-        this.f84445a = vr1Var;
+    public xo1(pr1 pr1Var) {
+        this.f86947a = pr1Var;
     }
 }

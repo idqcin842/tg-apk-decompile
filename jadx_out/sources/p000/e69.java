@@ -1,14 +1,15 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import androidx.recyclerview.widget.RecyclerView;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public interface e69 {
+public abstract class e69 {
     /* renamed from: a */
-    int mo6176a();
+    public void mo908a(RecyclerView recyclerView, int i) {
+    }
 
     /* renamed from: b */
-    void mo6177b(d69 d69Var);
-
-    /* renamed from: c */
-    void mo6178c();
+    public void mo909b(RecyclerView recyclerView, int i, int i2) {
+    }
 }

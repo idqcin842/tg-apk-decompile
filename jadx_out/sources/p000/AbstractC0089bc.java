@@ -1,32 +1,269 @@
 package p000;
 
-import android.graphics.RuntimeShader;
+import android.graphics.RectF;
+import android.graphics.drawable.Drawable;
+import android.view.View;
+import android.view.ViewTreeObserver;
+import org.telegram.p006ui.ActionBar.ActionBarPopupWindow$ActionBarPopupWindowLayout;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: bc */
 /* loaded from: classes2.dex */
-public abstract /* synthetic */ class AbstractC0089bc {
+public abstract class AbstractC0089bc implements d07 {
+
     /* renamed from: a */
-    public static /* synthetic */ RuntimeShader m2578a() {
-        return new RuntimeShader("uniform float2 uSize;\nuniform float2 uOrigin;\nuniform float uRadius;\nuniform float uTime;\nuniform float uIntensity;\nuniform float uSweep;\nuniform float uDark;\nuniform float uHalo;\nuniform float uDp;\nuniform float uLevel;\nuniform float uPulse;  // speech pulse: −1 = none, else 0..1 progress of a bright wave along the outline\nuniform float uPulseAng;\nuniform float3 uL0;  // light palette anchors (sea glass by default, derived from the chat theme)\nuniform float3 uL1;\nuniform float3 uL2;\nuniform float3 uLHi;\nuniform float uHaloW;  // Day constructor: halo width ×, halo strength ×, white lift, rim width ×, rim brightness ×\nuniform float uHaloS;\nuniform float uLift;\nuniform float uRimW;\nuniform float uRimB;\nuniform float3 uRim;\nuniform float uThin;  // [DICT-NIGHT-THIN] 1 = a one-line field, 0 = two lines and taller (eased with the height)\nuniform float uNStroke;  // [VOICE-FIELD-GLOW-TUNE] Night only: rim stroke ×, glow (halo + inner band) ×, saturation ×\nuniform float uNGlow;\nuniform float uNSat;\nuniform float uHue;  // [DICT-NIGHT-HUE] Night: the theme's hue offset from the stock blue, in turns (0 = stock)\nfloat3 hueShift(float3 c, float h) {  // [DICT-NIGHT-HUE] rotate the hue, keep saturation / value (HSV)\n    float mx = max(c.r, max(c.g, c.b)), mn = min(c.r, min(c.g, c.b)), d = mx - mn;\n    if (d < 0.0001) return c;\n    float hh = mx == c.r ? (c.g - c.b) / d : (mx == c.g ? 2.0 + (c.b - c.r) / d : 4.0 + (c.r - c.g) / d);\n    hh = fract(hh / 6.0 + h);\n    float3 k = clamp(abs(fract(hh + float3(1.0, 2.0 / 3.0, 1.0 / 3.0)) * 6.0 - 3.0) - 1.0, 0.0, 1.0);\n    return mx * mix(float3(1.0), k, d / mx);\n}\nfloat sdRound(float2 p, float2 b, float r) {\n    float2 q = abs(p) - b + r;\n    return length(max(q, 0.0)) + min(max(q.x, q.y), 0.0) - r;\n}\n// [DICT-NIGHT-SEAM] the rim hot spots / hue at an angle (the same formulas as below, reusable for blending)\nfloat hotAt(float a, float t) {\n    float h = 0.5 + 0.5 * sin(a * 2.0 + t * 1.15) * sin(a * 3.0 - t * 0.73 + 1.7);\n    h = smoothstep(0.15, 1.0, h);\n    return clamp(h * (0.75 + 0.6 * uLevel) + 0.12 * uLevel, 0.0, 1.0);\n}\nhalf4 main(float2 fc) {\n    float2 hs = uSize * 0.5;\n    float2 c = uOrigin + hs;\n    float2 p = fc - c;\n    float d = sdRound(p, hs, uRadius);\n    float t = uTime;  // (wave speed is applied to uTime on the CPU)\n    float2 uv = (fc - uOrigin) / max(uSize.y, 1.0);\n    float ang = atan(p.y / max(hs.y, 1.0), p.x / max(hs.x, 1.0));\n    // hot spots travelling around the rim\n    float hot = 0.5 + 0.5 * sin(ang * 2.0 + t * 1.15) * sin(ang * 3.0 - t * 0.73 + 1.7);\n    hot = smoothstep(0.15, 1.0, hot);\n    hot = clamp(hot * (0.75 + 0.6 * uLevel) + 0.12 * uLevel, 0.0, 1.0);\n    // palette\n    float3 cA = mix(uL0, float3(0.12, 0.40, 1.0), uDark);\n    float3 cB = mix(uL1, float3(0.22, 0.86, 1.0), uDark);\n    float3 cC = mix(uL2, float3(0.43, 0.33, 1.0), uDark);\n    // [DICT-DAY-STILL] user 11-11, Day: the hues don't travel around the field — each side keeps its own wallpaper tone\n    // (the colour clock runs in Night only; the halo's wave / pulse still move)\n    float tc = t * uDark;\n    float3 col = mix(cA, cB, 0.5 + 0.5 * sin(ang * 1.0 + tc * 0.9));\n    col = mix(col, cC, 0.5 + 0.5 * sin(ang * 2.0 - tc * 0.6 + uv.x * 1.3));\n    float dO = max(d, 0.0), dI = min(d, 0.0);\n    // [DICT-DAY-OUTSIDE] user 11-11, Day: the glow lives outside the field (a stronger, cleaner halo, half the white\n    // lift), the inside is clean white with only a thin light rim. [DICT-AA] user 11-11: both sides are computed and blended over ~1.4 dp across the edge (was a hard\n    // if/else at d = 0: jagged, unsmoothed pixels along the field border in Day)\n    float aO = 0.0; float3 cO = col;\n    {\n        // Light: a tighter, richer halo (no milky haze over the page); Dark unchanged\n        float hw = mix(uHaloW, 1.0, uDark), hsx = mix(uHaloS, 1.0, uDark);\n        float wav = 1.0 + (1.0 - uDark) * 0.40 * sin(ang * 3.0 + t * 1.3) * sin(ang * 2.0 - t * 0.8 + 1.1);  // [DICT-DAY-WAVE] Day: the halo's reach waves along the outline\n        float halo = exp(-dO / (uHalo * mix(0.22, 0.36, uDark) * hw * wav)) * (mix(0.58, 0.22, uDark) + mix(0.42, 0.78, uDark) * hot);  // Light: emits outward\n        halo *= 1.0 - smoothstep(uHalo * 0.7 * hw, uHalo * hw, dO);\n        aO = clamp(halo * mix(1.0 + 0.35 * uLevel, 0.85, uDark) * hsx, 0.0, 1.0);  // [DICT-DAY-VOICE] Day: calmer at rest, brighter with the voice\n        // Day: a soft white LIFT halo underneath the coloured one (separates the field from busy wallpaper)\n        float lift = (1.0 - uDark) * 0.5 * uLift * exp(-dO / (uHalo * 0.32 * hw)) * (1.0 - smoothstep(uHalo * 0.8 * hw, uHalo * 1.1 * hw, dO));\n        cO = (cO * aO + float3(1.0) * lift * (1.0 - aO)) / max(aO + lift * (1.0 - aO), 0.0001);\n        aO = aO + lift * (1.0 - aO);\n        // [DICT-DAY-BORDER] user 11-11, Day: one gradient glow around the field with a small neat DARKENED border right on\n        // the edge (the glow's own hue, deeper) — the field keeps its full size, the boundary still reads crisp\n        float qb = dO / (0.6 * uDp);\n        float bline = (1.0 - uDark) * exp(-qb * qb) * 0.26;\n        float3 bc = mix(col, uRim, 0.5) * 0.72;\n        cO = (cO * aO + bc * bline) / max(aO + bline, 0.0001);\n        aO = min(1.0, aO + bline);\n        aO *= mix(1.0, uNGlow, uDark);  // [VOICE-FIELD-GLOW-TUNE]\n    }\n    float aI = 0.0; float3 cI = col;\n    // [DICT-NIGHT-SEAM] user 11-12, Night: the angle from the field's centre flips from the top edge's to the bottom\n    // edge's across its middle line, so the hues / hot spots met there in a hard seam. Away from the rim the inside now\n    // blends the top and bottom edges' values smoothly across the middle (right at the rim: the true angle, so it still\n    // meets the outer halo exactly). Day unchanged.\n    {\n        float mI = smoothstep(0.0, 9.0 * uDp, -dI) * uDark * 0.55;  // user 11-12: a middle ground — keep most of the original aurora, only soften the seam\n        if (mI > 0.0) {\n            float wy = smoothstep(-0.35 * hs.y, 0.35 * hs.y, p.y);\n            float aN = atan(-1.0, p.x / max(hs.x, 1.0)), aS = atan(1.0, p.x / max(hs.x, 1.0));\n            float hb = mix(hotAt(aN, t), hotAt(aS, t), wy);\n            float3 cN = mix(mix(cA, cB, 0.5 + 0.5 * sin(aN + tc * 0.9)), cC, 0.5 + 0.5 * sin(aN * 2.0 - tc * 0.6 + uv.x * 1.3));\n            float3 cS = mix(mix(cA, cB, 0.5 + 0.5 * sin(aS + tc * 0.9)), cC, 0.5 + 0.5 * sin(aS * 2.0 - tc * 0.6 + uv.x * 1.3));\n            hot = mix(hot, hb, mI);\n            col = mix(col, mix(cN, cS, wy), mI);\n        }\n    }\n    {\n        float rim = exp(dI / (mix(0.9 * uRimW, 1.4, uDark) * uDp)) * (mix(0.62, 0.45, uDark) + mix(0.38, 0.55, uDark) * hot) * mix(uRimB, 1.0, uDark);\n        // [DICT-NIGHT-THIN] user 11-12: the inner band also counts the OPPOSITE edge (top + bottom bands add up smoothly) — with\n        // the nearest edge only, the two bands met in a hard crease along the middle of a short field\n        float band = (exp(dI / (11.0 * uDp)) + exp(-(2.0 * hs.y + dI) / (11.0 * uDp))) * (0.25 + 0.75 * hot);\n        float n = sin(uv.x * 3.1 + t * 0.8 + sin(uv.y * 4.0 - t * 0.5) * 1.2) * sin(uv.y * 5.0 - t * 0.6 + sin(uv.x * 2.3 + t * 0.4) * 1.4);\n        n = 0.5 + 0.5 * n; n = n * n;\n        // Light is RIM-LED: a crisp luminous rim + a second, slightly wider rim glow; the interior stays clean white\n        // glass (only a ≤ 5.5 % tint that fades inward from the rim — no flowing blobs over the text). Dark unchanged.\n        float inner = n * mix(0.0, 0.20, uDark) * (0.7 + 0.5 * uLevel);  // Light: a clean inside, no flows\n        float rim2 = exp(dI / (mix(1.8, 2.2, uDark) * uDp)) * (0.5 + 0.5 * hot);\n        // [DICT-NIGHT-THIN] Night, one-line field: the inside glow + the clouds calmer (they crowd its middle); back to full\n        // as the field grows to two lines, following its height (no step)\n        float thinK = 1.0 - 0.45 * uThin * uDark;\n        aI = rim * mix(0.22, 0.95, uDark) * mix(1.0, uNStroke, uDark) + rim2 * mix(0.02, 0.0, uDark) + (band * mix(0.0, 0.42, uDark) * mix(1.0, uNGlow, uDark) + inner) * thinK;  // [VOICE-FIELD-GLOW-TUNE] × // Light: no inward smear\n        cI = mix(col, mix(uLHi, float3(0.86, 0.95, 1.0), uDark), clamp(rim, 0.0, 1.0) * mix(0.12, 0.55, uDark));\n        cI = mix(cI, uRim, (1.0 - uDark) * clamp(rim * 1.2, 0.0, 1.0) * 0.85);  // Day: the rim in its own, deeper colour\n        // Light: a brighter, cleaner field — a luminous white fill under the vivid flows (away from the rim)\n        float wf = (1.0 - uDark) * 0.55 * (1.0 - clamp(rim * 1.3 + rim2 * 0.6, 0.0, 1.0));\n        cI = (cI * aI + float3(1.0) * wf) / max(aI + wf, 0.0001);\n        aI += wf;\n        // Light: a crisp, bright inner rim line ~1.7 dp inside the edge (pale tint) — the boundary reads clearly\n        float ql = (dI + 1.4 * uDp) / (0.6 * uDp);\n        float hl = (1.0 - uDark) * exp(-ql * ql) * 0.6;\n        float3 hlc = mix(uLHi, float3(1.0), 0.35);\n        cI = (cI * aI + hlc * hl) / max(aI + hl, 0.0001);\n        aI = min(1.0, aI + hl);\n    }\n    float kx = smoothstep(-0.7 * uDp, 0.7 * uDp, d);\n    float a = mix(aI, aO, kx);\n    float3 outc = (cI * aI * (1.0 - kx) + cO * aO * kx) / max(a, 0.0001);\n    if (uPulse >= 0.0) {\n        // a lighter wave (~30 % of the perimeter, soft falloff) travels ~0.6 turn along the border, blooming, then fades\n        float head = uPulseAng + uPulse * 3.77;\n        float da = abs(mod(ang - head + 3.14159, 6.28318) - 3.14159);\n        float seg = exp(-da * da / 0.8) * sin(uPulse * 3.14159);\n        // confined to the rim stroke: a gentle brightening along the outline, no bloom outside it\n        float edge = exp(-abs(d) / (1.6 * uDp));\n        float pa = seg * edge * 0.38;\n        outc = mix(outc, mix(uLHi, float3(0.80, 0.93, 1.0), uDark), clamp(pa / max(a + pa, 0.0001), 0.0, 1.0));\n        a += pa;\n    }\n    if (uSweep >= 0.0) {\n        // the iPhone \"Enhancing…\" band: slanted (top leads), cyan-white core, blue edges, a purple haze trailing behind\n        float x = (fc.x - uOrigin.x) / max(uSize.x, 1.0);\n        float pos = mix(-0.35, 1.35, uSweep);\n        float k = (x - pos + (fc.y - c.y) / max(uSize.x, 1.0) * 0.9) / 0.15;\n        float core = exp(-k * k * 1.6);\n        float body = exp(-k * k * 0.22);\n        float trail = k < 0.0 ? exp(k * 0.32) * (1.0 - exp(-k * k * 0.5)) : 0.0;\n        float inside = 1.0 - smoothstep(-1.0, 1.0, d);\n        float near = exp(-max(d, 0.0) / (uHalo * 0.3));\n        float m = inside * mix(0.22, 1.0, uDark) + 0.6 * near * (1.0 - inside);\n        float3 cBand = mix(uL0, float3(0.18, 0.55, 1.0), uDark);\n        float3 cCore = mix(uLHi, float3(0.62, 0.95, 1.0), uDark);\n        float3 cTrail = mix(uL2, float3(0.42, 0.30, 0.95), uDark);\n        float aB = body * 0.30 * m, aC = core * mix(0.30, 0.34, uDark) * m, aT = trail * mix(0.20, 0.26, uDark) * m;\n        float sa = aB + aC + aT;\n        float3 sc = (cBand * aB + cCore * aC + cTrail * aT) / max(sa, 0.0001);\n        outc = mix(outc, sc, clamp(sa / max(a + sa, 0.0001), 0.0, 1.0));\n        a += sa;\n    }\n    if (uDark > 0.5 && uHue != 0.0) outc = hueShift(clamp(outc, 0.0, 1.0), uHue);  // [DICT-NIGHT-HUE]\n    if (uDark > 0.5 && uNSat != 1.0) { float lu = dot(outc, float3(0.299, 0.587, 0.114)); outc = clamp(mix(float3(lu), outc, uNSat), 0.0, 1.0); }  // [VOICE-FIELD-GLOW-TUNE]\n    a = clamp(a * uIntensity, 0.0, 1.0);\n    return half4(half3(outc * a), half(a));\n}\n");
-    }
+    public final int f4852a;
 
     /* renamed from: b */
-    public static /* synthetic */ RuntimeShader m2579b(String str) {
-        return new RuntimeShader(str);
-    }
+    public final View f4853b;
 
     /* renamed from: c */
-    public static /* synthetic */ void m2580c() {
-    }
+    public final pia f4854c;
 
     /* renamed from: d */
-    public static /* synthetic */ RuntimeShader m2581d() {
-        return new RuntimeShader("uniform shader content;\nuniform shader alphaMask;\nuniform shader overlay;\nuniform float4 background_color_premultiplied;\nuniform float2 shader_offset;\nhalf4 main(float2 coord) {\n    half4 source = content.eval(coord);\n    half4 background = half4(background_color_premultiplied);\n    half4 base = source + background * (1.0 - source.a);\n    float2 shaderCoord = coord + shader_offset;\n    base *= alphaMask.eval(shaderCoord).a;\n    half4 top = overlay.eval(shaderCoord);\n    return top + base * (1.0 - top.a);\n}");
-    }
+    public final s7e f4855d;
 
     /* renamed from: e */
-    public static /* synthetic */ RuntimeShader m2582e(String str) {
-        return new RuntimeShader(str);
+    public final mj2 f4856e;
+
+    /* renamed from: f */
+    public final ActionBarPopupWindow$ActionBarPopupWindowLayout f4857f;
+
+    /* renamed from: h */
+    public boolean f4858h;
+
+    /* renamed from: n */
+    public Drawable f4859n;
+
+    /* renamed from: r */
+    public final int[] f4860r = new int[2];
+
+    /* renamed from: s */
+    public int f4861s = TLObject.FLAG_31;
+
+    /* renamed from: w */
+    public final ViewTreeObserverOnPreDrawListenerC0013ac f4862w = new ViewTreeObserverOnPreDrawListenerC0013ac(this, 0);
+
+    /* renamed from: x */
+    public ViewTreeObserver f4863x;
+
+    public AbstractC0089bc(int i, View view, mj2 mj2Var, s7e s7eVar) {
+        this.f4852a = i;
+        this.f4853b = view;
+        this.f4856e = mj2Var;
+        this.f4854c = (pia) mj2Var.f44086a;
+        this.f4855d = s7eVar;
+        this.f4857f = new ActionBarPopupWindow$ActionBarPopupWindowLayout(0, 4, s7eVar, view.getContext());
+    }
+
+    @Override // p000.d07
+    /* renamed from: a */
+    public final boolean mo2127a() {
+        return false;
+    }
+
+    @Override // p000.d07
+    /* renamed from: b */
+    public final void mo2128b(pia piaVar, C1412p7 c1412p7) {
+        boolean z;
+        boolean z2 = this.f4858h;
+        boolean z3 = piaVar != null;
+        this.f4858h = z3;
+        float f = z3 ? 0.0f : 1.0f;
+        View view = this.f4853b;
+        view.setAlpha(f);
+        C1715xc c1715xc = (C1715xc) this;
+        int i = C1454qc.f62564h;
+        if (w7e.m30884q1(0.06f, w7e.m30895u0(w7e.f81062Fe, c1715xc.f4855d)) != 0 && (z = this.f4858h) != z2) {
+            if (z) {
+                this.f4859n = view.getBackground();
+                view.setBackground(null);
+            } else {
+                Drawable drawable = this.f4859n;
+                if (drawable != null) {
+                    view.setBackground(drawable);
+                    this.f4859n = null;
+                }
+            }
+        }
+        ViewTreeObserver viewTreeObserver = this.f4863x;
+        ViewTreeObserverOnPreDrawListenerC0013ac viewTreeObserverOnPreDrawListenerC0013ac = this.f4862w;
+        if (viewTreeObserver != null) {
+            if (viewTreeObserver.isAlive()) {
+                this.f4863x.removeOnPreDrawListener(viewTreeObserverOnPreDrawListenerC0013ac);
+            }
+            this.f4863x = null;
+        }
+        if (this.f4858h) {
+            int[] iArr = this.f4860r;
+            view.getLocationInWindow(iArr);
+            this.f4861s = iArr[1];
+            ViewTreeObserver viewTreeObserver2 = view.getViewTreeObserver();
+            this.f4863x = viewTreeObserver2;
+            viewTreeObserver2.addOnPreDrawListener(viewTreeObserverOnPreDrawListenerC0013ac);
+        }
+        if (this.f4858h) {
+            return;
+        }
+        C1567tc c1567tc = c1715xc.f85521H;
+        if (c1567tc.f71877a.isFocused()) {
+            AbstractC0361gm.m8987x1(c1567tc.f71877a);
+        }
+        c1567tc.f71877a.clearFocus();
+    }
+
+    @Override // p000.d07
+    /* renamed from: c */
+    public final boolean mo2129c(C1412p7 c1412p7, RectF rectF) {
+        View view = this.f4853b;
+        rectF.set(0.0f, 0.0f, view.getWidth(), view.getHeight());
+        return true;
+    }
+
+    @Override // p000.d07
+    /* renamed from: d */
+    public final boolean mo2130d() {
+        return true;
+    }
+
+    @Override // p000.d07
+    /* renamed from: f */
+    public final boolean mo2131f() {
+        return false;
+    }
+
+    @Override // p000.d07
+    /* renamed from: g */
+    public final boolean mo2132g(C1412p7 c1412p7) {
+        return false;
+    }
+
+    @Override // p000.d07
+    public final int getButtonsGlassBackgroundColor() {
+        return ((kn1) this.f4856e.f44090e).mo1704k();
+    }
+
+    @Override // p000.d07
+    public final fj0 getButtonsGlassColorProvider() {
+        return (kn1) this.f4856e.f44090e;
+    }
+
+    @Override // p000.d07
+    public final int getMenuExtraBelow() {
+        return 0;
+    }
+
+    @Override // p000.d07
+    public final fj0 getMenuGlassColorProvider() {
+        return (fj0) this.f4856e.f44089d;
+    }
+
+    @Override // p000.d07
+    public final View getMenuHostView() {
+        return this.f4853b;
+    }
+
+    @Override // p000.d07
+    public final int getMenuLiftedClipTop() {
+        return 0;
+    }
+
+    @Override // p000.d07
+    public final View getMenuLiftedView() {
+        return null;
+    }
+
+    @Override // p000.d07
+    public final int getMenuMaxHeight() {
+        return 0;
+    }
+
+    @Override // p000.d07
+    public final s7e getMenuResourcesProvider() {
+        return this.f4855d;
+    }
+
+    @Override // p000.d07
+    public final int getMenuRise() {
+        return 0;
+    }
+
+    @Override // p000.d07
+    public final int getMenuShiftX() {
+        return 0;
+    }
+
+    @Override // p000.d07
+    public final int getMenuShiftY() {
+        return 0;
+    }
+
+    @Override // p000.d07
+    public final View getMenuView() {
+        return this.f4853b;
+    }
+
+    @Override // p000.d07
+    public final pia getOpenMenuOverlay() {
+        if (this.f4858h) {
+            return this.f4854c;
+        }
+        return null;
+    }
+
+    @Override // p000.d07
+    /* renamed from: h */
+    public final boolean mo2133h() {
+        return true;
+    }
+
+    @Override // p000.d07
+    /* renamed from: i */
+    public final boolean mo2134i() {
+        return false;
+    }
+
+    @Override // p000.d07
+    /* renamed from: j */
+    public final /* synthetic */ float mo2135j(RectF rectF) {
+        fk6.m7161a(this, rectF);
+        return 0.0f;
+    }
+
+    @Override // p000.d07
+    /* renamed from: k */
+    public final boolean mo2136k() {
+        return true;
+    }
+
+    @Override // p000.d07
+    /* renamed from: l */
+    public final boolean mo2137l(C1412p7 c1412p7) {
+        return true;
+    }
+
+    @Override // p000.d07
+    /* renamed from: m */
+    public final nj0 mo2138m(pia piaVar) {
+        mj2 mj2Var = this.f4856e;
+        nj0 mo23031c = ((pj0) mj2Var.f44087b).mo23031c(piaVar, null, false);
+        mo23031c.m17690q((fj0) mj2Var.f44089d);
+        tj8.m27901q(mo23031c, AbstractC0361gm.m8796M(22.0f), 6.0f);
+        return mo23031c;
+    }
+
+    @Override // p000.d07
+    /* renamed from: n */
+    public final boolean mo2139n() {
+        return false;
+    }
+
+    @Override // p000.d07
+    public final void setMenuGlassFrostedProgress(float f) {
+        iz4 iz4Var = (iz4) this.f4856e.f44088c;
+        if (iz4Var != null) {
+            iz4Var.m12208l(f);
+        }
     }
 }

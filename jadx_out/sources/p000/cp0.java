@@ -1,49 +1,52 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
+import android.widget.FrameLayout;
+import android.widget.ImageView;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class cp0 implements vk7 {
+public final class cp0 extends bw0 {
 
-    /* renamed from: a */
-    public final /* synthetic */ long f9858a;
+    /* renamed from: R1 */
+    public final int f9541R1;
 
-    /* renamed from: b */
-    public final /* synthetic */ vk7[] f9859b;
+    /* renamed from: S1 */
+    public final String f9542S1;
 
-    /* renamed from: c */
-    public final /* synthetic */ int f9860c;
+    /* renamed from: T1 */
+    public dte f9543T1;
 
-    /* renamed from: d */
-    public final /* synthetic */ zo0 f9861d;
-
-    public cp0(long j, vk7[] vk7VarArr, int i, zo0 zo0Var) {
-        this.f9858a = j;
-        this.f9859b = vk7VarArr;
-        this.f9860c = i;
-        this.f9861d = zo0Var;
+    public cp0(AbstractC1224e abstractC1224e, String str, fc2 fc2Var) {
+        super(abstractC1224e, true, false, abstractC1224e.getResourceProvider());
+        new FrameLayout(getContext());
+        new ImageView(getContext());
+        this.f9541R1 = abstractC1224e.getCurrentAccount();
+        this.f9542S1 = str;
+        mo2819S0();
+        this.f6547t1 = 0.6f;
+        this.f6550w1 = true;
+        this.f6551x1 = true;
+        m2733E();
+        m2816P0();
+        o59 o59Var = this.f6540m1;
+        int i = this.f6429v0;
+        o59Var.setPadding(i, 0, i, 0);
+        this.f6540m1.setOnItemClickListener(new C0965k0(this, fc2Var, (byte) 3));
     }
 
-    @Override // p000.vk7
-    public final void didReceivedNotification(int i, int i2, Object... objArr) {
-        zd6 zd6Var;
-        int i3 = zk7.f90827x0;
-        if (i != i3 || (zd6Var = (zd6) objArr[0]) == null) {
-            return;
-        }
-        long j = this.f9858a;
-        if (zd6Var.m32275d(j)) {
-            TLRPC.WebPage webPage = (TLRPC.WebPage) zd6Var.m32277f(j);
-            vk7[] vk7VarArr = this.f9859b;
-            if (vk7VarArr[0] != null) {
-                zk7.m32464f(this.f9860c).m32476n(vk7VarArr[0], i3);
-                vk7VarArr[0] = null;
-            }
-            if (!(webPage instanceof TLRPC.TL_webPage)) {
-                webPage = null;
-            }
-            this.f9861d.mo82a(webPage);
-        }
+    @Override // p000.bw0
+    /* renamed from: C0 */
+    public final n59 mo27C0(o59 o59Var) {
+        dte dteVar = new dte(o59Var, getContext(), this.f9541R1, 0, false, new jn0(this, (byte) 1), this.f6358K0);
+        this.f9543T1 = dteVar;
+        dteVar.f13353r = false;
+        return dteVar;
+    }
+
+    @Override // p000.bw0
+    /* renamed from: F0 */
+    public final CharSequence mo28F0() {
+        return this.f9542S1;
     }
 }

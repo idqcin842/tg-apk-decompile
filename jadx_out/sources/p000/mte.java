@@ -1,53 +1,27 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class mte {
-
-    /* renamed from: a */
-    public final String f43355a;
-
-    /* renamed from: b */
-    public final String f43356b;
+public final class mte extends zu2 {
 
     /* renamed from: c */
-    public final String f43357c;
+    public static final mte f44980c = new mte();
 
+    @Override // p000.zu2
     /* renamed from: d */
-    public final String f43358d;
+    public final void mo149d(wu2 wu2Var, Runnable runnable) {
+        z83.f92744d.f92745c.m5523b(runnable, true);
+    }
 
-    /* renamed from: e */
-    public final vhf f43359e;
-
+    @Override // p000.zu2
     /* renamed from: f */
-    public final String f43360f;
+    public final zu2 mo17119f(int i) {
+        mdh.m16451a(i);
+        return i >= x3e.f84720d ? this : super.mo17119f(i);
+    }
 
-    /* renamed from: g */
-    public final Boolean f43361g;
-
-    /* renamed from: h */
-    public final Boolean f43362h;
-
-    /* renamed from: i */
-    public final Boolean f43363i;
-
-    /* renamed from: j */
-    public final Integer f43364j;
-
-    /* renamed from: k */
-    public final Integer f43365k;
-
-    public /* synthetic */ mte(bte bteVar) {
-        this.f43355a = bteVar.f6747a;
-        this.f43356b = bteVar.f6748b;
-        this.f43357c = bteVar.f6749c;
-        this.f43358d = bteVar.f6750d;
-        this.f43359e = (vhf) bteVar.f6757k;
-        this.f43360f = bteVar.f6751e;
-        this.f43361g = bteVar.f6752f;
-        this.f43362h = bteVar.f6753g;
-        this.f43363i = bteVar.f6754h;
-        this.f43364j = bteVar.f6755i;
-        this.f43365k = bteVar.f6756j;
+    @Override // p000.zu2
+    public final String toString() {
+        return "Dispatchers.IO";
     }
 }

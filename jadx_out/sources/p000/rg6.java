@@ -1,72 +1,48 @@
 package p000;
 
-import java.util.AbstractMap;
-import java.util.Collection;
-import java.util.Map;
-import java.util.Set;
+import android.os.Parcel;
+import android.os.Parcelable;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class rg6 extends AbstractMap {
+public final class rg6 extends AbstractC0005a4 {
+    public static final Parcelable.Creator<rg6> CREATOR = new h7h((byte) 3);
 
     /* renamed from: a */
-    public final Map f63176a;
+    public int f66347a;
 
     /* renamed from: b */
-    public final qg6 f63177b;
+    public String f66348b;
 
-    public rg6(Map map, qg6 qg6Var) {
-        map.getClass();
-        this.f63176a = map;
-        this.f63177b = qg6Var;
-    }
+    /* renamed from: c */
+    public double f66349c;
 
-    @Override // java.util.AbstractMap, java.util.Map
-    public final void clear() {
-        this.f63176a.clear();
-    }
+    /* renamed from: d */
+    public String f66350d;
 
-    @Override // java.util.AbstractMap, java.util.Map
-    public final boolean containsKey(Object obj) {
-        return this.f63176a.containsKey(obj);
-    }
+    /* renamed from: e */
+    public long f66351e;
 
-    @Override // java.util.AbstractMap, java.util.Map
-    public final Set entrySet() {
-        return new C0004a3(this, (byte) 1);
-    }
+    /* renamed from: f */
+    public int f66352f;
 
-    @Override // java.util.AbstractMap, java.util.Map
-    public final Object get(Object obj) {
-        Map map = this.f63176a;
-        Object obj2 = map.get(obj);
-        if (obj2 != null || map.containsKey(obj)) {
-            return this.f63177b.mo11814m(obj, obj2);
-        }
-        return null;
-    }
-
-    @Override // java.util.AbstractMap, java.util.Map
-    public final Set keySet() {
-        return this.f63176a.keySet();
-    }
-
-    @Override // java.util.AbstractMap, java.util.Map
-    public final Object remove(Object obj) {
-        Map map = this.f63176a;
-        if (map.containsKey(obj)) {
-            return this.f63177b.mo11814m(obj, map.remove(obj));
-        }
-        return null;
-    }
-
-    @Override // java.util.AbstractMap, java.util.Map
-    public final int size() {
-        return this.f63176a.size();
-    }
-
-    @Override // java.util.AbstractMap, java.util.Map
-    public final Collection values() {
-        return new C1116o3((AbstractMap) this, (byte) 3);
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int m14530r = kjh.m14530r(parcel, 20293);
+        int i2 = this.f66347a;
+        kjh.m14529q(parcel, 2, 4);
+        parcel.writeInt(i2);
+        kjh.m14524l(parcel, 3, this.f66348b);
+        double d = this.f66349c;
+        kjh.m14529q(parcel, 4, 8);
+        parcel.writeDouble(d);
+        kjh.m14524l(parcel, 5, this.f66350d);
+        long j = this.f66351e;
+        kjh.m14529q(parcel, 6, 8);
+        parcel.writeLong(j);
+        int i3 = this.f66352f;
+        kjh.m14529q(parcel, 7, 4);
+        parcel.writeInt(i3);
+        kjh.m14531s(parcel, m14530r);
     }
 }

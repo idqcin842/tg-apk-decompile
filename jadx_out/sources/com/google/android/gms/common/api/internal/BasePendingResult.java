@@ -9,210 +9,210 @@ import java.util.ArrayList;
 import java.util.Set;
 import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.atomic.AtomicReference;
-import p000.AbstractC0115c2;
-import p000.ee0;
-import p000.g48;
-import p000.jb9;
-import p000.l3d;
-import p000.t5f;
-import p000.v34;
-import p000.vqe;
-import p000.z3d;
+import p000.AbstractC0079b2;
+import p000.bf0;
+import p000.btf;
+import p000.chh;
+import p000.g68;
+import p000.ic9;
+import p000.osf;
+import p000.q54;
+import p000.tuh;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class BasePendingResult<R extends jb9> {
+public abstract class BasePendingResult<R extends ic9> {
 
     /* renamed from: n */
-    public static final v34 f9537n = new v34((byte) 3);
+    public static final q54 f9221n = new q54((byte) 3);
 
     /* renamed from: b */
-    public final ee0 f9539b;
+    public final bf0 f9223b;
 
     /* renamed from: c */
-    public final WeakReference f9540c;
+    public final WeakReference f9224c;
 
     /* renamed from: f */
-    public t5f f9543f;
+    public tuh f9227f;
 
     /* renamed from: h */
-    public jb9 f9545h;
+    public ic9 f9229h;
 
     /* renamed from: i */
-    public Status f9546i;
+    public Status f9230i;
 
     /* renamed from: j */
-    public volatile boolean f9547j;
+    public volatile boolean f9231j;
 
     /* renamed from: k */
-    public boolean f9548k;
+    public boolean f9232k;
 
     /* renamed from: l */
-    public boolean f9549l;
+    public boolean f9233l;
 
     /* renamed from: a */
-    public final Object f9538a = new Object();
+    public final Object f9222a = new Object();
 
     /* renamed from: d */
-    public final CountDownLatch f9541d = new CountDownLatch(1);
+    public final CountDownLatch f9225d = new CountDownLatch(1);
 
     /* renamed from: e */
-    public final ArrayList f9542e = new ArrayList();
+    public final ArrayList f9226e = new ArrayList();
 
     /* renamed from: g */
-    public final AtomicReference f9544g = new AtomicReference();
+    public final AtomicReference f9228g = new AtomicReference();
 
     /* renamed from: m */
-    public boolean f9550m = false;
+    public boolean f9234m = false;
 
-    public BasePendingResult(l3d l3dVar) {
-        this.f9539b = new ee0(l3dVar != null ? l3dVar.f38368b.f31401g : Looper.getMainLooper(), (byte) 1);
-        this.f9540c = new WeakReference(l3dVar);
+    public BasePendingResult(osf osfVar) {
+        this.f9223b = new bf0(osfVar != null ? osfVar.f57051b.f3725g : Looper.getMainLooper(), (byte) 1);
+        this.f9224c = new WeakReference(osfVar);
     }
 
     /* JADX WARN: Multi-variable type inference failed */
     /* renamed from: m */
-    public static void m4412m(jb9 jb9Var) {
-        if (jb9Var instanceof AbstractC0115c2) {
+    public static void m3915m(ic9 ic9Var) {
+        if (ic9Var instanceof AbstractC0079b2) {
             try {
-                ((AbstractC0115c2) jb9Var).m3538h();
+                ((AbstractC0079b2) ic9Var).m1870l();
             } catch (RuntimeException e) {
-                Log.w("BasePendingResult", "Unable to release ".concat(String.valueOf(jb9Var)), e);
+                Log.w("BasePendingResult", "Unable to release ".concat(String.valueOf(ic9Var)), e);
             }
         }
     }
 
     /* renamed from: b */
-    public final void m4414b(g48 g48Var) {
-        synchronized (this.f9538a) {
-            if (m4418g()) {
-                g48Var.mo2271a(this.f9546i);
+    public final void m3917b(g68 g68Var) {
+        synchronized (this.f9222a) {
+            if (m3922g()) {
+                g68Var.mo6492a(this.f9230i);
             } else {
-                this.f9542e.add(g48Var);
+                this.f9226e.add(g68Var);
             }
         }
     }
 
     /* renamed from: c */
-    public final void m4415c() {
-        synchronized (this.f9538a) {
-            if (this.f9548k || this.f9547j) {
+    public final void m3918c() {
+        synchronized (this.f9222a) {
+            if (this.f9232k || this.f9231j) {
                 return;
             }
-            m4412m(this.f9545h);
-            this.f9548k = true;
-            m4422k(mo2261d(Status.f9532r));
+            m3915m(this.f9229h);
+            this.f9232k = true;
+            m3926k(mo3919d(Status.f9216r));
         }
     }
 
     /* renamed from: e */
-    public final void m4416e(Status status) {
-        synchronized (this.f9538a) {
-            if (!m4418g()) {
-                mo4413a(mo2261d(status));
-                this.f9549l = true;
+    public final void m3920e(Status status) {
+        synchronized (this.f9222a) {
+            if (!m3922g()) {
+                mo3916a(mo3919d(status));
+                this.f9233l = true;
             }
         }
     }
 
     /* renamed from: f */
-    public final boolean m4417f() {
+    public final boolean m3921f() {
         boolean z;
-        synchronized (this.f9538a) {
-            z = this.f9548k;
+        synchronized (this.f9222a) {
+            z = this.f9232k;
         }
         return z;
     }
 
     /* renamed from: g */
-    public final boolean m4418g() {
-        return this.f9541d.getCount() == 0;
+    public final boolean m3922g() {
+        return this.f9225d.getCount() == 0;
     }
 
-    @Override // p000.wd0
+    @Override // p000.te0
     /* renamed from: h, reason: merged with bridge method [inline-methods] */
-    public final void mo4413a(jb9 jb9Var) {
-        synchronized (this.f9538a) {
-            if (this.f9549l || this.f9548k) {
-                m4412m(jb9Var);
+    public final void mo3916a(ic9 ic9Var) {
+        synchronized (this.f9222a) {
+            if (this.f9233l || this.f9232k) {
+                m3915m(ic9Var);
                 return;
             }
-            m4418g();
-            vqe.m27776j("Results have already been set", !m4418g());
-            vqe.m27776j("Result has already been consumed", !this.f9547j);
-            m4422k(jb9Var);
+            m3922g();
+            chh.m3699j("Results have already been set", !m3922g());
+            chh.m3699j("Result has already been consumed", !this.f9231j);
+            m3926k(ic9Var);
         }
     }
 
     /* renamed from: i */
-    public final void m4420i(t5f t5fVar) {
-        synchronized (this.f9538a) {
-            vqe.m27776j("Result has already been consumed.", !this.f9547j);
-            if (m4417f()) {
+    public final void m3924i(tuh tuhVar) {
+        synchronized (this.f9222a) {
+            chh.m3699j("Result has already been consumed.", !this.f9231j);
+            if (m3921f()) {
                 return;
             }
-            if (m4418g()) {
-                ee0 ee0Var = this.f9539b;
-                ee0Var.sendMessage(ee0Var.obtainMessage(1, new Pair(t5fVar, m4421j())));
+            if (m3922g()) {
+                bf0 bf0Var = this.f9223b;
+                bf0Var.sendMessage(bf0Var.obtainMessage(1, new Pair(tuhVar, m3925j())));
             } else {
-                this.f9543f = t5fVar;
+                this.f9227f = tuhVar;
             }
         }
     }
 
     /* renamed from: j */
-    public final jb9 m4421j() {
-        jb9 jb9Var;
-        synchronized (this.f9538a) {
-            vqe.m27776j("Result has already been consumed.", !this.f9547j);
-            vqe.m27776j("Result is not ready.", m4418g());
-            jb9Var = this.f9545h;
-            this.f9545h = null;
-            this.f9543f = null;
-            this.f9547j = true;
+    public final ic9 m3925j() {
+        ic9 ic9Var;
+        synchronized (this.f9222a) {
+            chh.m3699j("Result has already been consumed.", !this.f9231j);
+            chh.m3699j("Result is not ready.", m3922g());
+            ic9Var = this.f9229h;
+            this.f9229h = null;
+            this.f9227f = null;
+            this.f9231j = true;
         }
-        z3d z3dVar = (z3d) this.f9544g.getAndSet(null);
-        if (z3dVar != null) {
-            ((Set) z3dVar.f89006a.f75834b).remove(this);
+        btf btfVar = (btf) this.f9228g.getAndSet(null);
+        if (btfVar != null) {
+            ((Set) btfVar.f6181a.f89407b).remove(this);
         }
-        vqe.m27774h(jb9Var);
-        return jb9Var;
+        chh.m3697h(ic9Var);
+        return ic9Var;
     }
 
     /* renamed from: k */
-    public final void m4422k(jb9 jb9Var) {
-        this.f9545h = jb9Var;
-        this.f9546i = jb9Var.mo4409a();
-        this.f9541d.countDown();
-        if (this.f9548k) {
-            this.f9543f = null;
+    public final void m3926k(ic9 ic9Var) {
+        this.f9229h = ic9Var;
+        this.f9230i = ic9Var.mo3143a();
+        this.f9225d.countDown();
+        if (this.f9232k) {
+            this.f9227f = null;
         } else {
-            t5f t5fVar = this.f9543f;
-            if (t5fVar != null) {
-                ee0 ee0Var = this.f9539b;
-                ee0Var.removeMessages(2);
-                ee0Var.sendMessage(ee0Var.obtainMessage(1, new Pair(t5fVar, m4421j())));
+            tuh tuhVar = this.f9227f;
+            if (tuhVar != null) {
+                bf0 bf0Var = this.f9223b;
+                bf0Var.removeMessages(2);
+                bf0Var.sendMessage(bf0Var.obtainMessage(1, new Pair(tuhVar, m3925j())));
             }
         }
-        ArrayList arrayList = this.f9542e;
+        ArrayList arrayList = this.f9226e;
         int size = arrayList.size();
         for (int i = 0; i < size; i++) {
-            ((g48) arrayList.get(i)).mo2271a(this.f9546i);
+            ((g68) arrayList.get(i)).mo6492a(this.f9230i);
         }
         arrayList.clear();
     }
 
     /* renamed from: l */
-    public final void m4423l() {
+    public final void m3927l() {
         boolean z = true;
-        if (!this.f9550m && !((Boolean) f9537n.get()).booleanValue()) {
+        if (!this.f9234m && !((Boolean) f9221n.get()).booleanValue()) {
             z = false;
         }
-        this.f9550m = z;
+        this.f9234m = z;
     }
 
     /* renamed from: d */
-    public /* synthetic */ jb9 mo2261d(Status status) {
+    public /* synthetic */ ic9 mo3919d(Status status) {
         return status;
     }
 }

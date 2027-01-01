@@ -1,73 +1,119 @@
 .class public final Lvkc;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lrhc;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Lukc;
+.field public message:Lorg/telegram/tgnet/TLRPC$Message;
 
+.field public pts:I
 
-# direct methods
-.method public constructor <init>(Lukc;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lvkc;->a:Lukc;
-
-    .line 5
-    .line 6
-    return-void
-.end method
+.field public pts_count:I
 
 
 # virtual methods
-.method public final toString()Ljava/lang/String;
-    .locals 2
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    const-string p0, "updateNewChannelMessage"
 
     .line 2
     .line 3
-    const-string v1, "WaiterEB("
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 1
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 2
+    .line 3
     .line 4
+    move-result v0
+
     .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$Message;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 6
     .line 7
     .line 8
-    iget-object p0, p0, Lvkc;->a:Lukc;
+    move-result-object v0
 
     .line 9
-    .line 10
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    iput-object v0, p0, Lvkc;->message:Lorg/telegram/tgnet/TLRPC$Message;
 
+    .line 10
     .line 11
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
     .line 12
     .line 13
-    const/16 p0, 0x29
-
     .line 14
+    move-result v0
+
     .line 15
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    iput v0, p0, Lvkc;->pts:I
 
     .line 16
     .line 17
-    .line 18
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
+    .line 18
     .line 19
     .line 20
+    move-result p1
+
     .line 21
-    move-result-object p0
+    iput p1, p0, Lvkc;->pts_count:I
 
     .line 22
-    return-object p0
+    .line 23
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, 0x62ba04d9
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object v0, p0, Lvkc;->message:Lorg/telegram/tgnet/TLRPC$Message;
+
+    .line 8
+    .line 9
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 10
+    .line 11
+    .line 12
+    iget v0, p0, Lvkc;->pts:I
+
+    .line 13
+    .line 14
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 15
+    .line 16
+    .line 17
+    iget p0, p0, Lvkc;->pts_count:I
+
+    .line 18
+    .line 19
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 20
+    .line 21
+    .line 22
+    return-void
 .end method

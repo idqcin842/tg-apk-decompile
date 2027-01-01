@@ -1,184 +1,491 @@
-.class public final synthetic Lhf0;
+.class public abstract Lhf0;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Lbt2;
+.implements Ljava/util/Iterator;
+.implements Ljava/io/Closeable;
+
+
+# static fields
+.field public static final c:Lgf0;
 
 
 # instance fields
-.field public final synthetic a:B
+.field public a:Lew0;
 
-.field public final synthetic b:Ljava/util/concurrent/atomic/AtomicInteger;
-
-.field public final synthetic c:Ljava/util/concurrent/atomic/AtomicInteger;
-
-.field public final synthetic d:Lao6;
+.field public b:Ljava/util/ArrayList;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/util/concurrent/atomic/AtomicInteger;Ljava/util/concurrent/atomic/AtomicInteger;Lao6;B)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    iput-byte p4, p0, Lhf0;->a:B
+    new-instance v0, Lgf0;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lhf0;->b:Ljava/util/concurrent/atomic/AtomicInteger;
+    const-string v1, "eof "
 
     .line 4
     .line 5
-    iput-object p2, p0, Lhf0;->c:Ljava/util/concurrent/atomic/AtomicInteger;
+    invoke-direct {v0, v1}, Lw1;-><init>(Ljava/lang/String;)V
 
     .line 6
     .line 7
-    iput-object p3, p0, Lhf0;->d:Lao6;
-
     .line 8
-    .line 9
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    sput-object v0, Lhf0;->c:Lgf0;
 
+    .line 9
     .line 10
+    const-class v0, Lhf0;
+
     .line 11
     .line 12
+    invoke-static {v0}, Lpc6;->a(Ljava/lang/Class;)Lpc6;
+
+    .line 13
+    .line 14
+    .line 15
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 3
+.method public final a(Lew0;)V
+    .locals 2
 
     .line 1
-    iget-byte v0, p0, Lhf0;->a:B
+    if-eqz p1, :cond_0
 
     .line 2
     .line 3
-    iget-object v1, p0, Lhf0;->d:Lao6;
+    new-instance v0, Ljava/util/ArrayList;
 
     .line 4
     .line 5
-    iget-object v2, p0, Lhf0;->c:Ljava/util/concurrent/atomic/AtomicInteger;
+    iget-object v1, p0, Lhf0;->b:Ljava/util/ArrayList;
 
     .line 6
     .line 7
-    iget-object p0, p0, Lhf0;->b:Ljava/util/concurrent/atomic/AtomicInteger;
+    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
 
     .line 8
     .line 9
-    packed-switch v0, :pswitch_data_0
-
     .line 10
+    iput-object v0, p0, Lhf0;->b:Ljava/util/ArrayList;
+
     .line 11
     .line 12
-    invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicInteger;->incrementAndGet()I
+    invoke-interface {p1, p0}, Lew0;->setParent(Lbt2;)V
 
     .line 13
     .line 14
     .line 15
-    move-result p0
+    iget-object p0, p0, Lhf0;->b:Ljava/util/ArrayList;
 
     .line 16
-    invoke-virtual {v2}, Ljava/util/concurrent/atomic/AtomicInteger;->get()I
-
     .line 17
+    invoke-virtual {p0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 18
     .line 19
-    move-result v0
+    .line 20
+    :cond_0
+    return-void
+.end method
+
+.method public final b()J
+    .locals 5
+
+    .line 1
+    const-wide/16 v0, 0x0
+
+    .line 2
+    .line 3
+    const/4 v2, 0x0
+
+    .line 4
+    :goto_0
+    iget-object v3, p0, Lhf0;->b:Ljava/util/ArrayList;
+
+    .line 5
+    .line 6
+    invoke-virtual {v3}, Ljava/util/ArrayList;->size()I
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v3
+
+    .line 10
+    if-lt v2, v3, :cond_0
+
+    .line 11
+    .line 12
+    return-wide v0
+
+    .line 13
+    :cond_0
+    iget-object v3, p0, Lhf0;->b:Ljava/util/ArrayList;
+
+    .line 14
+    .line 15
+    invoke-virtual {v3, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v3
+
+    .line 19
+    check-cast v3, Lew0;
 
     .line 20
-    if-ne p0, v0, :cond_0
+    .line 21
+    invoke-interface {v3}, Lew0;->getSize()J
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-wide v3
+
+    .line 25
+    add-long/2addr v0, v3
+
+    .line 26
+    add-int/lit8 v2, v2, 0x1
+
+    .line 27
+    .line 28
+    goto :goto_0
+.end method
+
+.method public final close()V
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    throw p0
+.end method
+
+.method public final d(Ljava/nio/channels/WritableByteChannel;)V
+    .locals 3
+
+    .line 1
+    iget-object p0, p0, Lhf0;->b:Ljava/util/ArrayList;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    const/4 v1, 0x0
+
+    .line 8
+    :goto_0
+    if-lt v1, v0, :cond_0
+
+    .line 9
+    .line 10
+    return-void
+
+    .line 11
+    :cond_0
+    invoke-virtual {p0, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v2
+
+    .line 15
+    add-int/lit8 v1, v1, 0x1
+
+    .line 16
+    .line 17
+    check-cast v2, Lew0;
+
+    .line 18
+    .line 19
+    invoke-interface {v2, p1}, Lew0;->getBox(Ljava/nio/channels/WritableByteChannel;)V
+
+    .line 20
+    .line 21
+    .line 22
+    goto :goto_0
+.end method
+
+.method public final hasNext()Z
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lhf0;->a:Lew0;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    sget-object v2, Lhf0;->c:Lgf0;
+
+    .line 5
+    .line 6
+    if-ne v0, v2, :cond_0
+
+    .line 7
+    .line 8
+    return v1
+
+    .line 9
+    :cond_0
+    const/4 v3, 0x1
+
+    .line 10
+    if-eqz v0, :cond_1
+
+    .line 11
+    .line 12
+    return v3
+
+    .line 13
+    :cond_1
+    if-eqz v0, :cond_2
+
+    .line 14
+    .line 15
+    if-eq v0, v2, :cond_2
+
+    .line 16
+    .line 17
+    :try_start_0
+    iput-object v0, p0, Lhf0;->a:Lew0;
+
+    .line 18
+    .line 19
+    return v3
+
+    .line 20
+    :cond_2
+    iput-object v2, p0, Lhf0;->a:Lew0;
 
     .line 21
     .line 22
-    if-eqz v1, :cond_0
+    new-instance v0, Ljava/util/NoSuchElementException;
 
     .line 23
     .line 24
-    invoke-virtual {v1}, Lao6;->run()V
+    invoke-direct {v0}, Ljava/util/NoSuchElementException;-><init>()V
 
     .line 25
     .line 26
     .line 27
-    :cond_0
-    return-void
+    throw v0
+    :try_end_0
+    .catch Ljava/util/NoSuchElementException; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 28
-    :pswitch_0
-    invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicInteger;->incrementAndGet()I
+    :catch_0
+    iput-object v2, p0, Lhf0;->a:Lew0;
 
     .line 29
     .line 30
+    return v1
+.end method
+
+.method public final next()Ljava/lang/Object;
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lhf0;->a:Lew0;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    sget-object v2, Lhf0;->c:Lgf0;
+
+    .line 5
+    .line 6
+    if-eqz v0, :cond_0
+
+    .line 7
+    .line 8
+    if-eq v0, v2, :cond_0
+
+    .line 9
+    .line 10
+    iput-object v1, p0, Lhf0;->a:Lew0;
+
+    .line 11
+    .line 12
+    return-object v0
+
+    .line 13
+    :cond_0
+    iput-object v2, p0, Lhf0;->a:Lew0;
+
+    .line 14
+    .line 15
+    invoke-static {}, Lkp5;->m()V
+
+    .line 16
+    .line 17
+    .line 18
+    return-object v1
+.end method
+
+.method public final remove()V
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    throw p0
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v1
+
+    .line 7
+    invoke-virtual {v1}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v1
+
+    .line 11
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    const-string v1, "["
+
+    .line 15
+    .line 16
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 17
+    .line 18
+    .line 19
+    const/4 v1, 0x0
+
+    .line 20
+    :goto_0
+    iget-object v2, p0, Lhf0;->b:Ljava/util/ArrayList;
+
+    .line 21
+    .line 22
+    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
+
+    .line 23
+    .line 24
+    .line 25
+    move-result v2
+
+    .line 26
+    if-lt v1, v2, :cond_0
+
+    .line 27
+    .line 28
+    const-string p0, "]"
+
+    .line 29
+    .line 30
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 31
-    move-result p0
-
     .line 32
-    invoke-virtual {v2}, Ljava/util/concurrent/atomic/AtomicInteger;->get()I
-
     .line 33
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
     .line 34
     .line 35
-    move-result v0
-
     .line 36
-    if-ne p0, v0, :cond_1
+    move-result-object p0
 
     .line 37
+    return-object p0
+
     .line 38
-    if-eqz v1, :cond_1
+    :cond_0
+    if-lez v1, :cond_1
 
     .line 39
     .line 40
-    invoke-virtual {v1}, Lao6;->run()V
+    const-string v2, ";"
 
     .line 41
     .line 42
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 43
-    :cond_1
-    return-void
-
     .line 44
-    :pswitch_1
-    invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicInteger;->incrementAndGet()I
-
     .line 45
+    :cond_1
+    iget-object v2, p0, Lhf0;->b:Ljava/util/ArrayList;
+
     .line 46
     .line 47
-    move-result p0
+    invoke-virtual {v2, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     .line 48
-    invoke-virtual {v2}, Ljava/util/concurrent/atomic/AtomicInteger;->get()I
-
     .line 49
     .line 50
+    move-result-object v2
+
     .line 51
-    move-result v0
+    check-cast v2, Lew0;
 
     .line 52
-    if-ne p0, v0, :cond_2
-
     .line 53
-    .line 54
-    if-eqz v1, :cond_2
+    invoke-virtual {v2}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
+    .line 54
     .line 55
     .line 56
-    invoke-virtual {v1}, Lao6;->run()V
+    move-result-object v2
 
     .line 57
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 58
     .line 59
-    :cond_2
-    return-void
-
     .line 60
-    nop
+    add-int/lit8 v1, v1, 0x1
 
     .line 61
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 62
+    goto :goto_0
 .end method

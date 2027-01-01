@@ -1,24 +1,25 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class t54 {
+import java.util.HashMap;
 
-    /* renamed from: a */
-    public final String f69410a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class t54 extends er9 {
 
-    /* renamed from: b */
-    public final CharSequence f69411b;
+    /* renamed from: e */
+    public final HashMap f71241e = new HashMap();
 
+    @Override // p000.er9
     /* renamed from: c */
-    public final String f69412c;
+    public final br9 mo6355c(Object obj) {
+        return (br9) this.f71241e.get(obj);
+    }
 
-    /* renamed from: d */
-    public long f69413d;
-
-    public t54(CharSequence charSequence, String str, String str2) {
-        this.f69410a = str;
-        this.f69411b = charSequence;
-        this.f69412c = str2;
+    @Override // p000.er9
+    /* renamed from: g */
+    public final Object mo6356g(Object obj) {
+        Object mo6356g = super.mo6356g(obj);
+        this.f71241e.remove(obj);
+        return mo6356g;
     }
 }

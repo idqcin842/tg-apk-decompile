@@ -1,6 +1,6 @@
 .class public final synthetic Lorg/telegram/ui/Wallet/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -137,7 +137,7 @@
 
     .line 29
     .line 30
-    invoke-static {p0, v3, v1, v2}, Lorg/telegram/ui/Wallet/WalletEngine2;->W(Lorg/telegram/ui/Wallet/WalletEngine2;Lorg/telegram/ui/Wallet/WalletEngine2$RotationCallbacks;[BLjava/lang/String;)V
+    invoke-static {p0, v3, v1, v2}, Lorg/telegram/ui/Wallet/WalletEngine2;->b0(Lorg/telegram/ui/Wallet/WalletEngine2;Lorg/telegram/ui/Wallet/WalletEngine2$RotationCallbacks;[BLjava/lang/String;)V
 
     .line 31
     .line 32
@@ -150,7 +150,7 @@
 
     .line 35
     .line 36
-    check-cast v3, Ls8c;
+    check-cast v3, Lqwe;
 
     .line 37
     .line 38
@@ -158,7 +158,7 @@
 
     .line 39
     .line 40
-    invoke-static {p0, v3, v1, v2}, Lorg/telegram/ui/Wallet/WalletEngine2;->u(Lorg/telegram/ui/Wallet/WalletEngine2;Ls8c;Lorg/telegram/ui/Wallet/WalletEngine2$PreparedRotation;Ljava/lang/String;)V
+    invoke-static {p0, v3, v1, v2}, Lorg/telegram/ui/Wallet/WalletEngine2;->w(Lorg/telegram/ui/Wallet/WalletEngine2;Lqwe;Lorg/telegram/ui/Wallet/WalletEngine2$PreparedRotation;Ljava/lang/String;)V
 
     .line 41
     .line 42

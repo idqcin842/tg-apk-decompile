@@ -1,114 +1,78 @@
 .class public final Lo85;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;
-
-
-# instance fields
-.field public final synthetic a:Landroid/widget/FrameLayout;
-
-.field public final synthetic b:Lq85;
-
-
-# direct methods
-.method public constructor <init>(Lq85;Landroid/widget/FrameLayout;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lo85;->b:Lq85;
-
-    .line 5
-    .line 6
-    iput-object p2, p0, Lo85;->a:Landroid/widget/FrameLayout;
-
-    .line 7
-    .line 8
-    return-void
-.end method
+.super Lc95;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # virtual methods
-.method public final onGlobalLayout()V
-    .locals 3
+.method public final onMeasure(II)V
+    .locals 1
 
     .line 1
-    iget-object v0, p0, Lo85;->a:Landroid/widget/FrameLayout;
+    invoke-static {}, Lgm;->T1()Z
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
-
     .line 4
-    .line 5
-    .line 6
-    move-result-object v0
+    move-result v0
 
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
     .line 7
-    invoke-virtual {v0, p0}, Landroid/view/ViewTreeObserver;->removeOnGlobalLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
+    const/high16 v0, 0x43d20000    # 420.0f
 
     .line 8
     .line 9
-    .line 10
-    iget-object v0, p0, Lo85;->b:Lq85;
+    invoke-static {v0}, Lgm;->M(F)I
 
+    .line 10
     .line 11
     .line 12
-    iget-object v1, v0, Lq85;->A0:Lqe1;
+    move-result v0
 
     .line 13
-    .line 14
-    if-nez v1, :cond_0
+    invoke-static {p1}, Landroid/view/View$MeasureSpec;->getSize(I)I
 
+    .line 14
     .line 15
     .line 16
-    iget v1, v0, Lxe1;->a0:I
+    move-result p1
 
     .line 17
-    .line 18
-    invoke-virtual {v0, v1}, Lxe1;->C0(I)Landroid/view/View;
+    invoke-static {v0, p1}, Ljava/lang/Math;->min(II)I
 
+    .line 18
     .line 19
     .line 20
+    move-result p1
+
     .line 21
-    move-result-object v1
+    const/high16 v0, 0x40000000    # 2.0f
 
     .line 22
-    check-cast v1, Lqe1;
-
     .line 23
-    .line 24
-    iput-object v1, v0, Lq85;->A0:Lqe1;
+    invoke-static {p1, v0}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
+    .line 24
     .line 25
     .line 26
-    :cond_0
-    iget-object v0, v1, Lqe1;->f:Landroid/widget/LinearLayout;
+    move-result p1
 
     .line 27
-    .line 28
-    new-instance v1, Ly65;
+    invoke-super {p0, p1, p2}, Lc95;->onMeasure(II)V
 
+    .line 28
     .line 29
     .line 30
-    const/4 v2, 0x5
+    return-void
 
     .line 31
-    invoke-direct {v1, p0, v2}, Ly65;-><init>(Ljava/lang/Object;B)V
+    :cond_0
+    invoke-super {p0, p1, p2}, Lc95;->onMeasure(II)V
 
     .line 32
     .line 33
     .line 34
-    invoke-virtual {v0, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
-
-    .line 35
-    .line 36
-    .line 37
     return-void
 .end method

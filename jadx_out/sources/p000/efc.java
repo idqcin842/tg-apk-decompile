@@ -1,51 +1,53 @@
 package p000;
 
-import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class efc extends hfc {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class efc extends TLObject {
 
     /* renamed from: a */
-    public boolean f15403a = false;
+    public static final /* synthetic */ int f15376a = 0;
+    public long amount;
+    public String currency;
+    public boolean extended;
+    private int flags;
+    public boolean loadingStorePrice;
+    public boolean missingStorePrice;
+    public long stars;
+    public String store_product;
 
-    /* renamed from: b */
-    public int f15404b = 0;
-
-    /* renamed from: c */
-    public final /* synthetic */ ffc f15405c;
-
-    public efc(ffc ffcVar) {
-        this.f15405c = ffcVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "starsGiftOption";
     }
 
-    @Override // p000.hfc, p000.gfc
-    /* renamed from: b */
-    public final void mo4515b() {
-        if (this.f15403a) {
-            return;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.extended = TLObject.hasFlag(readInt32, 2);
+        this.stars = inputSerializedData.readInt64(z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.store_product = inputSerializedData.readString(z);
         }
-        this.f15403a = true;
-        hfc hfcVar = (hfc) this.f15405c.f18402e;
-        if (hfcVar != null) {
-            hfcVar.mo4515b();
-        }
+        this.currency = inputSerializedData.readString(z);
+        this.amount = inputSerializedData.readInt64(z);
     }
 
-    @Override // p000.gfc
-    /* renamed from: c */
-    public final void mo4516c() {
-        int i = this.f15404b + 1;
-        this.f15404b = i;
-        ffc ffcVar = this.f15405c;
-        if (i == ((ArrayList) ffcVar.f18400c).size()) {
-            hfc hfcVar = (hfc) ffcVar.f18402e;
-            if (hfcVar != null) {
-                hfcVar.mo4516c();
-            }
-            this.f15404b = 0;
-            this.f15403a = false;
-            ffcVar.f18399b = false;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1577421297);
+        int flag = TLObject.setFlag(this.flags, 2, this.extended);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeInt64(this.stars);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeString(this.store_product);
         }
+        outputSerializedData.writeString(this.currency);
+        outputSerializedData.writeInt64(this.amount);
     }
 }

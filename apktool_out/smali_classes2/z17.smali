@@ -1,245 +1,99 @@
 .class public final Lz17;
-.super Loia;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final O0:Landroid/graphics/Paint;
+.field public a:B
 
-.field public final synthetic P0:Lckb;
+.field public b:B
 
+.field public c:B
 
-# direct methods
-.method public constructor <init>(Landroid/content/Context;Lckb;)V
-    .locals 0
+.field public d:B
 
-    .line 1
-    iput-object p2, p0, Lz17;->P0:Lckb;
+.field public e:I
 
-    .line 2
-    .line 3
-    invoke-direct {p0, p1}, Loia;-><init>(Landroid/content/Context;)V
+.field public f:F
 
-    .line 4
-    .line 5
-    .line 6
-    new-instance p1, Landroid/graphics/Paint;
+.field public g:F
 
-    .line 7
-    .line 8
-    const/4 p2, 0x1
+.field public h:Z
 
-    .line 9
-    invoke-direct {p1, p2}, Landroid/graphics/Paint;-><init>(I)V
+.field public i:I
 
-    .line 10
-    .line 11
-    .line 12
-    iput-object p1, p0, Lz17;->O0:Landroid/graphics/Paint;
+.field public j:I
 
-    .line 13
-    .line 14
-    return-void
-.end method
+.field public k:Z
+
+.field public l:I
+
+.field public m:[F
+
+.field public n:F
+
+.field public o:F
+
+.field public p:F
+
+.field public q:F
+
+.field public r:F
+
+.field public s:F
 
 
 # virtual methods
-.method public final dispatchDraw(Landroid/graphics/Canvas;)V
-    .locals 9
+.method public final a(FIIIIII)V
+    .locals 0
 
     .line 1
-    sget v0, Lgkb;->K5:I
+    int-to-byte p2, p2
 
     .line 2
-    .line 3
-    iget-object v1, p0, Lz17;->P0:Lckb;
+    iput-byte p2, p0, Lz17;->a:B
 
+    .line 3
     .line 4
+    int-to-byte p2, p3
+
     .line 5
-    invoke-static {v0, v1}, Lgkb;->w0(ILckb;)I
+    iput-byte p2, p0, Lz17;->b:B
 
     .line 6
     .line 7
+    int-to-byte p2, p4
+
     .line 8
-    move-result v0
+    iput-byte p2, p0, Lz17;->c:B
 
     .line 9
-    iget-object v6, p0, Lz17;->O0:Landroid/graphics/Paint;
-
     .line 10
+    int-to-byte p2, p5
+
     .line 11
-    invoke-virtual {v6, v0}, Landroid/graphics/Paint;->setColor(I)V
+    iput-byte p2, p0, Lz17;->d:B
 
     .line 12
     .line 13
+    iput p6, p0, Lz17;->e:I
+
     .line 14
-    sget-object v0, Landroid/graphics/Paint$Style;->STROKE:Landroid/graphics/Paint$Style;
-
     .line 15
-    .line 16
-    invoke-virtual {v6, v0}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
+    iput p6, p0, Lz17;->i:I
 
+    .line 16
     .line 17
+    iput p1, p0, Lz17;->f:F
+
     .line 18
     .line 19
-    const/high16 v0, 0x3f800000    # 1.0f
+    int-to-byte p1, p7
 
     .line 20
+    iput p1, p0, Lz17;->l:I
+
     .line 21
-    invoke-virtual {v6, v0}, Landroid/graphics/Paint;->setStrokeWidth(F)V
-
     .line 22
-    .line 23
-    .line 24
-    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
-
-    .line 25
-    .line 26
-    .line 27
-    move-result v0
-
-    .line 28
-    int-to-float v0, v0
-
-    .line 29
-    const/high16 v7, 0x40000000    # 2.0f
-
-    .line 30
-    .line 31
-    div-float v3, v0, v7
-
-    .line 32
-    .line 33
-    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
-
-    .line 34
-    .line 35
-    .line 36
-    move-result v0
-
-    .line 37
-    int-to-float v0, v0
-
-    .line 38
-    div-float/2addr v0, v7
-
-    .line 39
-    invoke-virtual {p0}, Loia;->getTextWidth()I
-
-    .line 40
-    .line 41
-    .line 42
-    move-result v1
-
-    .line 43
-    int-to-float v1, v1
-
-    .line 44
-    div-float/2addr v1, v7
-
-    .line 45
-    sub-float/2addr v0, v1
-
-    .line 46
-    const/high16 v8, 0x41000000    # 8.0f
-
-    .line 47
-    .line 48
-    invoke-static {v8}, Lnl;->M(F)I
-
-    .line 49
-    .line 50
-    .line 51
-    move-result v1
-
-    .line 52
-    int-to-float v1, v1
-
-    .line 53
-    sub-float v4, v0, v1
-
-    .line 54
-    .line 55
-    const/4 v2, 0x0
-
-    .line 56
-    move v5, v3
-
-    .line 57
-    move-object v1, p1
-
-    .line 58
-    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
-
-    .line 59
-    .line 60
-    .line 61
-    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
-
-    .line 62
-    .line 63
-    .line 64
-    move-result p1
-
-    .line 65
-    int-to-float p1, p1
-
-    .line 66
-    div-float/2addr p1, v7
-
-    .line 67
-    invoke-virtual {p0}, Loia;->getTextWidth()I
-
-    .line 68
-    .line 69
-    .line 70
-    move-result v0
-
-    .line 71
-    int-to-float v0, v0
-
-    .line 72
-    div-float/2addr v0, v7
-
-    .line 73
-    add-float/2addr v0, p1
-
-    .line 74
-    invoke-static {v8}, Lnl;->M(F)I
-
-    .line 75
-    .line 76
-    .line 77
-    move-result p1
-
-    .line 78
-    int-to-float p1, p1
-
-    .line 79
-    add-float v2, v0, p1
-
-    .line 80
-    .line 81
-    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
-
-    .line 82
-    .line 83
-    .line 84
-    move-result p1
-
-    .line 85
-    int-to-float v4, p1
-
-    .line 86
-    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
-
-    .line 87
-    .line 88
-    .line 89
-    invoke-super {p0, v1}, Landroid/view/View;->dispatchDraw(Landroid/graphics/Canvas;)V
-
-    .line 90
-    .line 91
-    .line 92
     return-void
 .end method

@@ -1,36 +1,75 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class z17 extends oia {
+public final class z17 {
 
-    /* renamed from: O0 */
-    public final Paint f88705O0;
+    /* renamed from: a */
+    public byte f91851a;
 
-    /* renamed from: P0 */
-    public final /* synthetic */ ckb f88706P0;
+    /* renamed from: b */
+    public byte f91852b;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public z17(Context context, ckb ckbVar) {
-        super(context);
-        this.f88706P0 = ckbVar;
-        this.f88705O0 = new Paint(1);
-    }
+    /* renamed from: c */
+    public byte f91853c;
 
-    @Override // android.view.View
-    public final void dispatchDraw(Canvas canvas) {
-        int m9653w0 = gkb.m9653w0(gkb.f23300K5, this.f88706P0);
-        Paint paint = this.f88705O0;
-        paint.setColor(m9653w0);
-        paint.setStyle(Paint.Style.STROKE);
-        paint.setStrokeWidth(1.0f);
-        float height = getHeight() / 2.0f;
-        canvas.drawLine(0.0f, height, ((getWidth() / 2.0f) - (getTextWidth() / 2.0f)) - AbstractC1097nl.m16645M(8.0f), height, paint);
-        canvas.drawLine((getTextWidth() / 2.0f) + (getWidth() / 2.0f) + AbstractC1097nl.m16645M(8.0f), height, getWidth(), height, paint);
-        super.dispatchDraw(canvas);
+    /* renamed from: d */
+    public byte f91854d;
+
+    /* renamed from: e */
+    public int f91855e;
+
+    /* renamed from: f */
+    public float f91856f;
+
+    /* renamed from: g */
+    public float f91857g;
+
+    /* renamed from: h */
+    public boolean f91858h;
+
+    /* renamed from: i */
+    public int f91859i;
+
+    /* renamed from: j */
+    public int f91860j;
+
+    /* renamed from: k */
+    public boolean f91861k;
+
+    /* renamed from: l */
+    public int f91862l;
+
+    /* renamed from: m */
+    public float[] f91863m;
+
+    /* renamed from: n */
+    public float f91864n;
+
+    /* renamed from: o */
+    public float f91865o;
+
+    /* renamed from: p */
+    public float f91866p;
+
+    /* renamed from: q */
+    public float f91867q;
+
+    /* renamed from: r */
+    public float f91868r;
+
+    /* renamed from: s */
+    public float f91869s;
+
+    /* renamed from: a */
+    public final void m33391a(float f, int i, int i2, int i3, int i4, int i5, int i6) {
+        this.f91851a = (byte) i;
+        this.f91852b = (byte) i2;
+        this.f91853c = (byte) i3;
+        this.f91854d = (byte) i4;
+        this.f91855e = i5;
+        this.f91859i = i5;
+        this.f91856f = f;
+        this.f91862l = (byte) i6;
     }
 }

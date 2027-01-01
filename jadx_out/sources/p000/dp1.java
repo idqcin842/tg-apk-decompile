@@ -1,19 +1,43 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class dp1 implements lb7 {
+public final /* synthetic */ class dp1 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ vr1 f13318a;
+    public final /* synthetic */ byte f12825a;
 
-    public dp1(vr1 vr1Var) {
-        this.f13318a = vr1Var;
+    /* renamed from: b */
+    public final /* synthetic */ ep1 f12826b;
+
+    public /* synthetic */ dp1(ep1 ep1Var, byte b) {
+        this.f12825a = b;
+        this.f12826b = ep1Var;
     }
 
-    @Override // p000.lb7
-    /* renamed from: a */
-    public final void mo745a(int i) {
-        this.f13318a.m28353l8(i);
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f12825a;
+        ep1 ep1Var = this.f12826b;
+        switch (b) {
+            case 0:
+                jo1 jo1Var = ep1Var.f16004L.f60541e0;
+                if (jo1Var != null) {
+                    jo1Var.f52788X0 = false;
+                    fv1 fv1Var = jo1Var.f52797Y0;
+                    if (fv1Var != null) {
+                        fv1Var.m3012s(false);
+                        break;
+                    }
+                }
+                break;
+            default:
+                jo1 jo1Var2 = ep1Var.f16004L.f60541e0;
+                if (jo1Var2 != null) {
+                    jo1Var2.mo13592u1();
+                    break;
+                }
+                break;
+        }
     }
 }

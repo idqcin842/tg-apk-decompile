@@ -1,18 +1,22 @@
 package p000;
 
-import android.text.TextPaint;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class l4c extends k4c {
-    public l4c(String str) {
-        super(str.replace((char) 8238, ' '), (zib) null);
-    }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public abstract class l4c extends TLObject {
+    public boolean anonymous;
+    public int count;
+    public int flags;
 
-    @Override // p000.k4c, android.text.style.ClickableSpan, android.text.style.CharacterStyle
-    public final void updateDrawState(TextPaint textPaint) {
-        super.updateDrawState(textPaint);
-        textPaint.setTypeface(AbstractC1097nl.m16785o());
-        textPaint.setUnderlineText(false);
+    /* renamed from: my */
+    public boolean f39664my;
+    public u6c peer_id;
+    public boolean top;
+
+    public static l4c TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (l4c) TLObject.TLdeserialize("MessageReactor", i != -285158328 ? i != 1269016922 ? null : new m4c() : new TLRPC.TL_messageReactor_old(), inputSerializedData, i, z);
     }
 }

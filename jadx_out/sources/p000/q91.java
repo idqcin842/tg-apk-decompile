@@ -1,24 +1,43 @@
 package p000;
 
-import java.util.HashSet;
+import android.widget.FrameLayout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class q91 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public interface q91 {
+    /* renamed from: B */
+    long mo18358B();
 
-    /* renamed from: b */
-    public static final q91 f59226b = new q91(new int[]{0, 1, 2, 3, 4, 5, 6, 7});
+    /* renamed from: C */
+    void mo18359C(w91 w91Var);
+
+    /* renamed from: F */
+    void mo18361F(long j);
+
+    /* renamed from: H */
+    void mo18362H(v04 v04Var);
 
     /* renamed from: a */
-    public final HashSet f59227a = new HashSet();
+    void mo18363a(boolean z);
 
-    static {
-        new q91(new int[]{1, 2, 3, 4, 5, 6, 7});
-    }
+    /* renamed from: f */
+    FrameLayout mo18368f();
 
-    public q91(int[] iArr) {
-        for (int i : iArr) {
-            this.f59227a.add(Integer.valueOf(i));
-        }
-    }
+    /* renamed from: j */
+    s7e mo18369j();
+
+    /* renamed from: k */
+    w91 mo18370k();
+
+    /* renamed from: m */
+    w91 mo18371m();
+
+    /* renamed from: o */
+    long mo18372o();
+
+    /* renamed from: q */
+    FrameLayout mo18373q();
+
+    /* renamed from: s */
+    long mo18374s();
 }

@@ -1,126 +1,79 @@
-.class public final Lou4;
+.class public final synthetic Lou4;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lgec;
+.implements Landroid/content/DialogInterface$OnDismissListener;
 
 
 # instance fields
-.field public a:I
+.field public final synthetic a:B
 
-.field public final synthetic b:Llv3;
-
-.field public final synthetic c:Lwu4;
+.field public final synthetic b:Llc4;
 
 
 # direct methods
-.method public constructor <init>(Lwu4;Llv3;)V
+.method public synthetic constructor <init>(Llc4;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p2, p0, Lou4;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lou4;->b:Llc4;
+
     .line 4
-    iput-object p1, p0, Lou4;->c:Lwu4;
-
     .line 5
-    .line 6
-    iput-object p2, p0, Lou4;->b:Llv3;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    invoke-virtual {p2}, Landroid/view/View;->getScrollX()I
-
-    .line 9
-    .line 10
-    .line 11
-    move-result p1
-
-    .line 12
-    iput p1, p0, Lou4;->a:I
-
-    .line 13
-    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(I)V
+.method public final onDismiss(Landroid/content/DialogInterface;)V
     .locals 0
 
     .line 1
-    return-void
-.end method
-
-.method public final b(FII)V
-    .locals 1
-
-    .line 1
-    iget-object p1, p0, Lou4;->b:Llv3;
+    iget-byte p1, p0, Lou4;->a:B
 
     .line 2
     .line 3
-    invoke-virtual {p1}, Landroid/view/View;->getScrollX()I
+    iget-object p0, p0, Lou4;->b:Llc4;
 
     .line 4
     .line 5
+    packed-switch p1, :pswitch_data_0
+
     .line 6
-    move-result p1
-
     .line 7
-    iget p2, p0, Lou4;->a:I
-
     .line 8
-    .line 9
-    sub-int p2, p1, p2
+    invoke-virtual {p0}, Llc4;->run()V
 
+    .line 9
     .line 10
     .line 11
-    const/4 p3, 0x0
+    return-void
 
     .line 12
-    iget-object v0, p0, Lou4;->c:Lwu4;
+    :pswitch_0
+    invoke-virtual {p0}, Llc4;->run()V
 
     .line 13
     .line 14
-    invoke-virtual {v0, p2, p3}, Lwu4;->h(II)V
-
     .line 15
+    return-void
+
     .line 16
+    nop
+
     .line 17
-    iput p1, p0, Lou4;->a:I
-
-    .line 18
-    .line 19
-    return-void
-.end method
-
-.method public final c(I)V
-    .locals 4
-
-    .line 1
-    iget-object p0, p0, Lou4;->c:Lwu4;
-
-    .line 2
-    .line 3
-    iget-wide v0, p0, Lwu4;->g:J
-
-    .line 4
-    .line 5
-    const-wide/16 v2, 0x1
-
-    .line 6
-    .line 7
-    add-long/2addr v0, v2
-
-    .line 8
-    iput-wide v0, p0, Lwu4;->g:J
-
-    .line 9
-    .line 10
-    return-void
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

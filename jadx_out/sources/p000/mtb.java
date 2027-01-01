@@ -1,42 +1,29 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class mtb extends hfc {
+public final class mtb extends ctb {
+    public String hash;
+    public gub peer;
 
-    /* renamed from: a */
-    public boolean f43346a = false;
-
-    /* renamed from: b */
-    public final /* synthetic */ byte f43347b;
-
-    /* renamed from: c */
-    public final /* synthetic */ ntb f43348c;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public mtb(ntb ntbVar, int i) {
-        this.f43348c = ntbVar;
-        this.f43347b = i;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputInvoiceStarGiftPrepaidUpgrade";
     }
 
-    @Override // p000.hfc, p000.gfc
-    /* renamed from: a */
-    public final void mo9277a() {
-        this.f43346a = true;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.peer = gub.m9282a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.hash = inputSerializedData.readString(z);
     }
 
-    @Override // p000.hfc, p000.gfc
-    /* renamed from: b */
-    public final void mo4515b() {
-        this.f43348c.f46932a.setVisibility(0);
-    }
-
-    @Override // p000.gfc
-    /* renamed from: c */
-    public final void mo4516c() {
-        if (this.f43346a) {
-            return;
-        }
-        this.f43348c.f46932a.setVisibility(this.f43347b);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1710536520);
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeString(this.hash);
     }
 }

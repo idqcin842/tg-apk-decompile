@@ -1,40 +1,22 @@
 package p000;
 
-import android.content.Context;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ip5 {
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class ip5 extends qhb {
+    /* renamed from: a */
+    public final jo2 f30986a;
 
-    /* renamed from: E */
-    public final /* synthetic */ jp5 f30789E;
+    /* renamed from: b */
+    public c93 f30987b;
 
-    /* renamed from: x */
-    public final mp3 f30790x;
+    /* renamed from: c */
+    public a11 f30988c;
 
-    /* renamed from: y */
-    public boolean f30791y;
+    /* renamed from: d */
+    public boolean f30989d;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ip5(jp5 jp5Var, Context context) {
-        super(context);
-        this.f30789E = jp5Var;
-        this.f30790x = new mp3(this, (byte) 18);
-    }
-
-    @Override // android.view.ViewGroup, android.view.View
-    public final void onAttachedToWindow() {
-        super.onAttachedToWindow();
-        mp3 mp3Var = this.f30790x;
-        AbstractC1097nl.m16800r(mp3Var);
-        if (this.f30791y) {
-            AbstractC1097nl.m16744f3(mp3Var, 500L);
-        }
-    }
-
-    @Override // android.view.ViewGroup, android.view.View
-    public final void onDetachedFromWindow() {
-        super.onDetachedFromWindow();
-        AbstractC1097nl.m16800r(this.f30790x);
+    public ip5(jo2 jo2Var) {
+        this.f30986a = jo2Var;
     }
 }

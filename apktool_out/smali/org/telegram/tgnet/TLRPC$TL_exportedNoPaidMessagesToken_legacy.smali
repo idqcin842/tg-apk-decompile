@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_exportedNoPaidMessagesToken_legacy;
-.super Lorg/telegram/tgnet/TLRPC$TL_exportedNoPaidMessagesToken;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lvob;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -23,7 +23,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_exportedNoPaidMessagesToken;-><init>()V
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 2
     .line 3
@@ -45,7 +45,7 @@
     move-result v0
 
     .line 5
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$TL_exportedNoPaidMessagesToken;->flags:I
+    iput v0, p0, Luob;->flags:I
 
     .line 6
     .line 7
@@ -57,11 +57,11 @@
     move-result-object v0
 
     .line 11
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_exportedNoPaidMessagesToken;->token:Ljava/lang/String;
+    iput-object v0, p0, Luob;->token:Ljava/lang/String;
 
     .line 12
     .line 13
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_exportedNoPaidMessagesToken;->flags:I
+    iget v0, p0, Luob;->flags:I
 
     .line 14
     .line 15
@@ -88,7 +88,7 @@
     move-result-object p1
 
     .line 26
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$TL_exportedNoPaidMessagesToken;->url:Ljava/lang/String;
+    iput-object p1, p0, Luob;->url:Ljava/lang/String;
 
     .line 27
     .line 28
@@ -110,11 +110,11 @@
     .line 5
     .line 6
     .line 7
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_exportedNoPaidMessagesToken;->flags:I
+    iget v0, p0, Luob;->flags:I
 
     .line 8
     .line 9
-    iget-object v1, p0, Lorg/telegram/tgnet/TLRPC$TL_exportedNoPaidMessagesToken;->url:Ljava/lang/String;
+    iget-object v1, p0, Luob;->url:Ljava/lang/String;
 
     .line 10
     .line 11
@@ -144,7 +144,7 @@
     move-result v0
 
     .line 21
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$TL_exportedNoPaidMessagesToken;->flags:I
+    iput v0, p0, Luob;->flags:I
 
     .line 22
     .line 23
@@ -153,7 +153,7 @@
     .line 24
     .line 25
     .line 26
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_exportedNoPaidMessagesToken;->token:Ljava/lang/String;
+    iget-object v0, p0, Luob;->token:Ljava/lang/String;
 
     .line 27
     .line 28
@@ -162,7 +162,7 @@
     .line 29
     .line 30
     .line 31
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_exportedNoPaidMessagesToken;->flags:I
+    iget v0, p0, Luob;->flags:I
 
     .line 32
     .line 33
@@ -178,7 +178,7 @@
 
     .line 38
     .line 39
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_exportedNoPaidMessagesToken;->url:Ljava/lang/String;
+    iget-object p0, p0, Luob;->url:Ljava/lang/String;
 
     .line 40
     .line 41

@@ -1,122 +1,157 @@
 package p000;
 
-import android.content.Context;
-import android.os.Bundle;
-import android.view.View;
-import android.widget.FrameLayout;
-import java.util.ArrayList;
-import org.scilab.forge.jlatexmath.TeXSymbolParser;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
+import java.util.Iterator;
+import java.util.NoSuchElementException;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public class a31 extends AbstractC1227e {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class a31 implements Iterator {
 
     /* renamed from: a */
-    public y21 f239a;
+    public final /* synthetic */ byte f239a = 0;
 
     /* renamed from: b */
-    public h49 f240b;
+    public int f240b = 0;
 
     /* renamed from: c */
-    public final ArrayList f241c;
+    public final int f241c;
 
     /* renamed from: d */
-    public ArrayList f242d;
+    public final /* synthetic */ Object f242d;
 
-    /* renamed from: e */
-    public int f243e;
-
-    public a31(Bundle bundle) {
-        super(bundle);
-        this.f241c = new ArrayList();
-        this.f242d = new ArrayList();
+    public a31(j3g j3gVar) {
+        this.f242d = j3gVar;
+        this.f241c = j3gVar.size();
     }
 
-    /* renamed from: Z */
-    public final void m169Z() {
-        ArrayList arrayList;
-        boolean z = this.isPaused;
-        ArrayList arrayList2 = this.f241c;
-        if (z || this.f239a == null) {
-            arrayList = null;
-        } else {
-            arrayList = new ArrayList();
-            arrayList.addAll(arrayList2);
+    @Override // java.util.Iterator
+    public final boolean hasNext() {
+        switch (this.f239a) {
+            case 0:
+                if (this.f240b < this.f241c) {
+                }
+                break;
+            case 1:
+                if (this.f240b < this.f241c) {
+                }
+                break;
+            case 2:
+                if (this.f240b < this.f241c) {
+                }
+                break;
+            case 3:
+                if (this.f240b < this.f241c) {
+                }
+                break;
+            case 4:
+                if (this.f240b < this.f241c) {
+                }
+                break;
+            default:
+                if (this.f240b < this.f241c) {
+                }
+                break;
         }
-        arrayList2.clear();
-        arrayList2.add(new z21(1, null));
-        ArrayList arrayList3 = this.f242d;
-        int size = arrayList3.size();
-        boolean z2 = false;
-        int i = 0;
-        while (i < size) {
-            Object obj = arrayList3.get(i);
-            i++;
-            arrayList2.add(new z21(2, (r21) obj));
-            z2 = true;
+        return false;
+    }
+
+    @Override // java.util.Iterator
+    public final Object next() {
+        byte b = this.f239a;
+        int i = this.f241c;
+        Object obj = this.f242d;
+        switch (b) {
+            case 0:
+                int i2 = this.f240b;
+                if (i2 < i) {
+                    this.f240b = i2 + 1;
+                    return Byte.valueOf(((d31) obj).mo1902m(i2));
+                }
+                kp5.m14732m();
+                return null;
+            case 1:
+                try {
+                    int i3 = this.f240b;
+                    this.f240b = i3 + 1;
+                    return Byte.valueOf(((j3g) obj).m12927h(i3));
+                } catch (IndexOutOfBoundsException e) {
+                    throw new NoSuchElementException(e.getMessage());
+                }
+            case 2:
+                int i4 = this.f240b;
+                if (i4 < i) {
+                    this.f240b = i4 + 1;
+                    return Byte.valueOf(((tkg) obj).mo27956g(i4));
+                }
+                kp5.m14732m();
+                return null;
+            case 3:
+                int i5 = this.f240b;
+                if (i5 < i) {
+                    this.f240b = i5 + 1;
+                    return Byte.valueOf(((h0h) obj).mo9561g(i5));
+                }
+                kp5.m14732m();
+                return null;
+            case 4:
+                int i6 = this.f240b;
+                if (i6 < i) {
+                    this.f240b = i6 + 1;
+                    return Byte.valueOf(((i8h) obj).mo11571k(i6));
+                }
+                kp5.m14732m();
+                return null;
+            default:
+                int i7 = this.f240b;
+                if (i7 < i) {
+                    this.f240b = i7 + 1;
+                    return Byte.valueOf(((d3i) obj).mo4419g(i7));
+                }
+                kp5.m14732m();
+                return null;
         }
-        if (z2) {
-            arrayList2.add(new z21(3, null));
-            arrayList2.add(new z21(4, null));
+    }
+
+    @Override // java.util.Iterator
+    public final void remove() {
+        switch (this.f239a) {
+            case 0:
+                throw new UnsupportedOperationException();
+            case 1:
+                throw new UnsupportedOperationException();
+            case 2:
+                throw new UnsupportedOperationException();
+            case 3:
+                throw new UnsupportedOperationException();
+            case 4:
+                throw new UnsupportedOperationException();
+            default:
+                throw new UnsupportedOperationException();
         }
-        arrayList2.add(new z21(3, null));
-        y21 y21Var = this.f239a;
-        if (y21Var != null) {
-            if (arrayList != null) {
-                y21Var.m13097E(arrayList, arrayList2);
-            } else {
-                y21Var.mo2207f();
-            }
-        }
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final View createView(Context context) {
-        setHasOwnBackground(true);
-        FrameLayout frameLayout = new FrameLayout(context);
-        this.fragmentView = frameLayout;
-        this.simpleActionBar.setBackButtonDrawable(new ta0(false));
-        this.simpleActionBar.setActionBarMenuOnItemClick(new C1492r8(this, (byte) 13));
-        this.simpleActionBar.setTitle(s76.m24195M0(2131747587, null));
-        h49 h49Var = new h49(context, null);
-        this.f240b = h49Var;
-        h49Var.m10133y1();
-        this.f240b.setSectionsDrawBackground(true);
-        p73 p73Var = new p73();
-        p73Var.f56389C = false;
-        p73Var.f42473m = false;
-        this.f240b.setItemAnimator(p73Var);
-        this.f240b.setLayoutManager(new c16());
-        h49 h49Var2 = this.f240b;
-        y21 y21Var = new y21(this);
-        this.f239a = y21Var;
-        h49Var2.setAdapter(y21Var);
-        this.f240b.setOnItemClickListener(new fe0(this, (byte) 19));
-        frameLayout.addView(this.f240b);
-        m169Z();
-        return this.fragmentView;
+    public a31(tkg tkgVar) {
+        this.f242d = tkgVar;
+        this.f241c = tkgVar.mo27957h();
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final h49 getListViewForSimpleGlass() {
-        return this.f240b;
+    public a31(h0h h0hVar) {
+        this.f242d = h0hVar;
+        this.f241c = h0hVar.mo9563k();
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final boolean isSupportEdgeToEdge() {
-        return true;
+    public a31(d3i d3iVar) {
+        this.f242d = d3iVar;
+        this.f241c = d3iVar.mo4420h();
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final boolean onFragmentCreate() {
-        this.f243e = getArguments().getInt(TeXSymbolParser.TYPE_ATTR);
-        m169Z();
-        return super.onFragmentCreate();
+    public a31(i8h i8hVar) {
+        this.f242d = i8hVar;
+        this.f241c = i8hVar.mo11570g();
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final boolean useSimpleActionBar() {
-        return true;
+    public a31(d31 d31Var) {
+        this.f242d = d31Var;
+        this.f241c = d31Var.size();
     }
 }

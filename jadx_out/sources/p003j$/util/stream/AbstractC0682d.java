@@ -4,42 +4,42 @@ import java.util.concurrent.CountedCompleter;
 import java.util.concurrent.ForkJoinPool;
 import p003j$.util.Spliterator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.stream.d */
 /* loaded from: classes4.dex */
 public abstract class AbstractC0682d extends CountedCompleter {
 
     /* renamed from: g */
-    public static final int f32327g = ForkJoinPool.getCommonPoolParallelism() << 2;
+    public static final int f32349g = ForkJoinPool.getCommonPoolParallelism() << 2;
 
     /* renamed from: a */
-    public final AbstractC0652a f32328a;
+    public final AbstractC0652a f32350a;
 
     /* renamed from: b */
-    public Spliterator f32329b;
+    public Spliterator f32351b;
 
     /* renamed from: c */
-    public long f32330c;
+    public long f32352c;
 
     /* renamed from: d */
-    public AbstractC0682d f32331d;
+    public AbstractC0682d f32353d;
 
     /* renamed from: e */
-    public AbstractC0682d f32332e;
+    public AbstractC0682d f32354e;
 
     /* renamed from: f */
-    public Object f32333f;
+    public Object f32355f;
 
     public AbstractC0682d(AbstractC0682d abstractC0682d, Spliterator spliterator) {
         super(abstractC0682d);
-        this.f32329b = spliterator;
-        this.f32328a = abstractC0682d.f32328a;
-        this.f32330c = abstractC0682d.f32330c;
+        this.f32351b = spliterator;
+        this.f32350a = abstractC0682d.f32350a;
+        this.f32352c = abstractC0682d.f32352c;
     }
 
     /* renamed from: e */
-    public static long m12735e(long j) {
-        long j2 = j / f32327g;
+    public static long m12683e(long j) {
+        long j2 = j / f32349g;
         if (j2 > 0) {
             return j2;
         }
@@ -47,63 +47,63 @@ public abstract class AbstractC0682d extends CountedCompleter {
     }
 
     /* renamed from: a */
-    public abstract Object mo12736a();
+    public abstract Object mo12684a();
 
     /* renamed from: b */
-    public final boolean m12737b() {
+    public final boolean m12685b() {
         return ((AbstractC0682d) getCompleter()) == null;
     }
 
     /* renamed from: c */
-    public abstract AbstractC0682d mo12738c(Spliterator spliterator);
+    public abstract AbstractC0682d mo12686c(Spliterator spliterator);
 
     @Override // java.util.concurrent.CountedCompleter
     public void compute() {
         Spliterator trySplit;
-        Spliterator spliterator = this.f32329b;
+        Spliterator spliterator = this.f32351b;
         long estimateSize = spliterator.estimateSize();
-        long j = this.f32330c;
+        long j = this.f32352c;
         if (j == 0) {
-            j = m12735e(estimateSize);
-            this.f32330c = j;
+            j = m12683e(estimateSize);
+            this.f32352c = j;
         }
         boolean z = false;
         while (estimateSize > j && (trySplit = spliterator.trySplit()) != null) {
-            AbstractC0682d mo12738c = this.mo12738c(trySplit);
-            this.f32331d = mo12738c;
-            AbstractC0682d mo12738c2 = this.mo12738c(spliterator);
-            this.f32332e = mo12738c2;
+            AbstractC0682d mo12686c = this.mo12686c(trySplit);
+            this.f32353d = mo12686c;
+            AbstractC0682d mo12686c2 = this.mo12686c(spliterator);
+            this.f32354e = mo12686c2;
             this.setPendingCount(1);
             if (z) {
                 spliterator = trySplit;
-                this = mo12738c;
-                mo12738c = mo12738c2;
+                this = mo12686c;
+                mo12686c = mo12686c2;
             } else {
-                this = mo12738c2;
+                this = mo12686c2;
             }
             z = !z;
-            mo12738c.fork();
+            mo12686c.fork();
             estimateSize = spliterator.estimateSize();
         }
-        this.mo12706d(this.mo12736a());
+        this.mo12654d(this.mo12684a());
         this.tryComplete();
     }
 
     /* renamed from: d */
-    public void mo12706d(Object obj) {
-        this.f32333f = obj;
+    public void mo12654d(Object obj) {
+        this.f32355f = obj;
     }
 
     @Override // java.util.concurrent.CountedCompleter, java.util.concurrent.ForkJoinTask
     public Object getRawResult() {
-        return this.f32333f;
+        return this.f32355f;
     }
 
     @Override // java.util.concurrent.CountedCompleter
     public void onCompletion(CountedCompleter countedCompleter) {
-        this.f32329b = null;
-        this.f32332e = null;
-        this.f32331d = null;
+        this.f32351b = null;
+        this.f32354e = null;
+        this.f32353d = null;
     }
 
     @Override // java.util.concurrent.CountedCompleter, java.util.concurrent.ForkJoinTask
@@ -115,8 +115,8 @@ public abstract class AbstractC0682d extends CountedCompleter {
 
     public AbstractC0682d(AbstractC0652a abstractC0652a, Spliterator spliterator) {
         super(null);
-        this.f32328a = abstractC0652a;
-        this.f32329b = spliterator;
-        this.f32330c = 0L;
+        this.f32350a = abstractC0652a;
+        this.f32351b = spliterator;
+        this.f32352c = 0L;
     }
 }

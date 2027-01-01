@@ -1,50 +1,23 @@
 package p000;
 
-import java.util.ArrayList;
+import android.content.Context;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class g51 {
+public final class g51 extends xfa {
 
-    /* renamed from: a */
-    public w07 f20520a;
+    /* renamed from: K0 */
+    public final /* synthetic */ h51 f20338K0;
 
-    /* renamed from: b */
-    public ArrayList f20521b;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public g51(h51 h51Var, Context context, ho2 ho2Var, int i) {
+        super(context, ho2Var, i);
+        this.f20338K0 = h51Var;
+    }
 
-    /* renamed from: c */
-    public int f20522c;
-
-    /* renamed from: f */
-    public boolean f20525f;
-
-    /* renamed from: h */
-    public int f20527h;
-
+    @Override // p000.xfa
     /* renamed from: i */
-    public float f20528i;
-
-    /* renamed from: j */
-    public float f20529j;
-
-    /* renamed from: k */
-    public float f20530k;
-
-    /* renamed from: l */
-    public float f20531l;
-
-    /* renamed from: m */
-    public float f20532m;
-
-    /* renamed from: n */
-    public float f20533n;
-
-    /* renamed from: d */
-    public float f20523d = 1.0f;
-
-    /* renamed from: e */
-    public float f20524e = 1.0f;
-
-    /* renamed from: g */
-    public boolean f20526g = true;
+    public final void mo7746i() {
+        this.f20338K0.f25825w.f42482J.mo1680l(null, (s41) getTag(), true);
+    }
 }

@@ -1,19 +1,49 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class c7d {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-    /* renamed from: a */
-    public final byte f7840a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class c7d extends z6d {
+    private int flags;
 
-    /* renamed from: b */
-    public final long f7841b = System.currentTimeMillis();
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updates.differenceSlice";
+    }
 
-    /* renamed from: c */
-    public long f7842c;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        if (TLObject.hasFlag(readInt32, 1)) {
+            this.topics = Vector.deserialize(inputSerializedData, new vyc((byte) 5), z);
+        }
+        this.new_messages = Vector.deserialize(inputSerializedData, new r1e((byte) 4), z);
+        this.new_encrypted_messages = Vector.deserialize(inputSerializedData, new q4d((byte) 18), z);
+        this.other_updates = Vector.deserialize(inputSerializedData, new n3c((byte) 17), z);
+        this.chats = Vector.deserialize(inputSerializedData, new wod((byte) 24), z);
+        this.users = Vector.deserialize(inputSerializedData, new wod((byte) 17), z);
+        this.intermediate_state = e7d.m5807a(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
 
-    public c7d(c10 c10Var) {
-        this.f7840a = c10Var.f7292a;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(130363219);
+        int flag = TLObject.setFlag(this.flags, 1, this.topics != null);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            Vector.serialize(outputSerializedData, this.topics);
+        }
+        Vector.serialize(outputSerializedData, this.new_messages);
+        Vector.serialize(outputSerializedData, this.new_encrypted_messages);
+        Vector.serialize(outputSerializedData, this.other_updates);
+        Vector.serialize(outputSerializedData, this.chats);
+        Vector.serialize(outputSerializedData, this.users);
+        this.intermediate_state.serializeToStream(outputSerializedData);
     }
 }

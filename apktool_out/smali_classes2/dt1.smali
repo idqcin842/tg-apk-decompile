@@ -1,188 +1,328 @@
 .class public final synthetic Ldt1;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+.implements Lqwe;
 
 
 # instance fields
-.field public final synthetic a:Lorg/telegram/ui/Components/ChatActivityEnterView;
+.field public final synthetic a:B
 
-.field public final synthetic b:F
+.field public final synthetic b:Lorg/telegram/ui/Components/ChatActivityEnterView;
 
-.field public final synthetic c:F
-
-.field public final synthetic d:F
-
-.field public final synthetic e:F
-
-.field public final synthetic f:F
-
-.field public final synthetic g:F
+.field public final synthetic c:J
 
 
 # direct methods
-.method public synthetic constructor <init>(Lorg/telegram/ui/Components/ChatActivityEnterView;FFFFFF)V
+.method public synthetic constructor <init>(Lorg/telegram/ui/Components/ChatActivityEnterView;JB)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p4, p0, Ldt1;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Ldt1;->b:Lorg/telegram/ui/Components/ChatActivityEnterView;
+
     .line 4
-    iput-object p1, p0, Ldt1;->a:Lorg/telegram/ui/Components/ChatActivityEnterView;
-
     .line 5
+    iput-wide p2, p0, Ldt1;->c:J
+
     .line 6
-    iput p2, p0, Ldt1;->b:F
-
     .line 7
-    .line 8
-    iput p3, p0, Ldt1;->c:F
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 8
     .line 9
     .line 10
-    iput p4, p0, Ldt1;->d:F
-
-    .line 11
-    .line 12
-    iput p5, p0, Ldt1;->e:F
-
-    .line 13
-    .line 14
-    iput p6, p0, Ldt1;->f:F
-
-    .line 15
-    .line 16
-    iput p7, p0, Ldt1;->g:F
-
-    .line 17
-    .line 18
     return-void
 .end method
 
 
 # virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 4
+.method public final a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 10
 
     .line 1
-    sget v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->W7:I
+    iget-byte v0, p0, Ldt1;->a:B
 
     .line 2
     .line 3
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    iget-wide v1, p0, Ldt1;->c:J
 
     .line 4
     .line 5
+    packed-switch v0, :pswitch_data_0
+
     .line 6
-    move-result-object p1
-
     .line 7
-    check-cast p1, Ljava/lang/Float;
-
     .line 8
-    .line 9
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    check-cast p1, Ljava/lang/CharSequence;
 
+    .line 9
     .line 10
+    check-cast p2, Ljava/lang/Integer;
+
     .line 11
     .line 12
-    move-result p1
+    check-cast p3, Ljava/lang/Integer;
 
     .line 13
-    iget-object v0, p0, Ldt1;->a:Lorg/telegram/ui/Components/ChatActivityEnterView;
-
     .line 14
-    .line 15
-    invoke-virtual {v0}, Lorg/telegram/ui/Components/ChatActivityEnterView;->getSendButtonInternal()Landroid/view/View;
+    check-cast p4, Ljava/lang/Boolean;
 
+    .line 15
     .line 16
+    sget v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->s9:F
+
     .line 17
     .line 18
-    move-result-object v1
+    iget-object v3, p0, Ldt1;->b:Lorg/telegram/ui/Components/ChatActivityEnterView;
 
     .line 19
-    iget v2, p0, Ldt1;->b:F
-
     .line 20
+    iget-object p0, v3, Lorg/telegram/ui/Components/ChatActivityEnterView;->I0:Llu1;
+
     .line 21
-    iget v3, p0, Ldt1;->c:F
-
     .line 22
-    .line 23
-    invoke-static {v2, v3, p1}, Lnl;->U1(FFF)F
+    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
+    .line 23
     .line 24
     .line 25
-    .line 26
-    move-result v2
+    iget-object p0, v3, Lorg/telegram/ui/Components/ChatActivityEnterView;->R2:Lh27;
 
+    .line 26
     .line 27
-    invoke-virtual {v1, v2}, Landroid/view/View;->setAlpha(F)V
+    if-eqz p0, :cond_0
 
     .line 28
     .line 29
-    .line 30
-    invoke-virtual {v0}, Lorg/telegram/ui/Components/ChatActivityEnterView;->getSendButtonInternal()Landroid/view/View;
+    invoke-virtual {v3}, Lorg/telegram/ui/Components/ChatActivityEnterView;->x0()V
 
+    .line 30
     .line 31
     .line 32
+    goto :goto_0
+
     .line 33
-    move-result-object v1
+    :cond_0
+    invoke-virtual {v3}, Lorg/telegram/ui/Components/ChatActivityEnterView;->e()Z
 
     .line 34
-    iget v2, p0, Ldt1;->d:F
-
     .line 35
     .line 36
-    iget v3, p0, Ldt1;->e:F
+    move-result p0
 
     .line 37
-    .line 38
-    invoke-static {v2, v3, p1}, Lnl;->U1(FFF)F
+    if-eqz p0, :cond_1
 
+    .line 38
     .line 39
+    invoke-virtual {p2}, Ljava/lang/Integer;->intValue()I
+
     .line 40
     .line 41
-    move-result v2
-
     .line 42
-    invoke-virtual {v1, v2}, Landroid/view/View;->setScaleX(F)V
+    move-result p0
 
     .line 43
+    if-nez p0, :cond_1
+
     .line 44
     .line 45
-    invoke-virtual {v0}, Lorg/telegram/ui/Components/ChatActivityEnterView;->getSendButtonInternal()Landroid/view/View;
+    iget-object p0, v3, Lorg/telegram/ui/Components/ChatActivityEnterView;->G3:Landroid/app/Activity;
 
     .line 46
     .line 47
-    .line 48
-    move-result-object v0
+    new-instance p1, Lxt1;
 
+    .line 48
     .line 49
-    iget v1, p0, Ldt1;->f:F
+    const/4 p2, 0x2
 
     .line 50
-    .line 51
-    iget p0, p0, Ldt1;->g:F
+    invoke-direct {p1, v3, p2}, Lxt1;-><init>(Lorg/telegram/ui/Components/ChatActivityEnterView;B)V
 
+    .line 51
     .line 52
     .line 53
-    invoke-static {v1, p0, p1}, Lnl;->U1(FFF)F
+    iget-object p2, v3, Lorg/telegram/ui/Components/ChatActivityEnterView;->N4:Ls7e;
 
     .line 54
     .line 55
+    invoke-static {p0, v1, v2, p1, p2}, Lmk;->I(Landroid/content/Context;JLkk;Ls7e;)Lqz4;
+
     .line 56
+    .line 57
+    .line 58
+    goto :goto_0
+
+    .line 59
+    :cond_1
+    invoke-virtual {p4}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 60
+    .line 61
+    .line 62
+    move-result v4
+
+    .line 63
+    invoke-virtual {p2}, Ljava/lang/Integer;->intValue()I
+
+    .line 64
+    .line 65
+    .line 66
+    move-result v5
+
+    .line 67
+    invoke-virtual {p3}, Ljava/lang/Integer;->intValue()I
+
+    .line 68
+    .line 69
+    .line 70
+    move-result v6
+
+    .line 71
+    const-wide/16 v7, 0x0
+
+    .line 72
+    .line 73
+    const/4 v9, 0x1
+
+    .line 74
+    invoke-virtual/range {v3 .. v9}, Lorg/telegram/ui/Components/ChatActivityEnterView;->L1(ZIIJZ)Z
+
+    .line 75
+    .line 76
+    .line 77
+    :goto_0
+    return-void
+
+    .line 78
+    :pswitch_0
+    check-cast p1, Lqac;
+
+    .line 79
+    .line 80
+    check-cast p2, Ljava/lang/Integer;
+
+    .line 81
+    .line 82
+    check-cast p3, Ljava/lang/Integer;
+
+    .line 83
+    .line 84
+    check-cast p4, Ljava/lang/Boolean;
+
+    .line 85
+    .line 86
+    sget v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->s9:F
+
+    .line 87
+    .line 88
+    iget-object v3, p0, Ldt1;->b:Lorg/telegram/ui/Components/ChatActivityEnterView;
+
+    .line 89
+    .line 90
+    invoke-virtual {v3, p1}, Lorg/telegram/ui/Components/ChatActivityEnterView;->I1(Lqac;)V
+
+    .line 91
+    .line 92
+    .line 93
+    invoke-virtual {v3}, Lorg/telegram/ui/Components/ChatActivityEnterView;->e()Z
+
+    .line 94
+    .line 95
+    .line 96
     move-result p0
 
-    .line 57
-    invoke-virtual {v0, p0}, Landroid/view/View;->setScaleY(F)V
+    .line 97
+    if-eqz p0, :cond_2
 
-    .line 58
-    .line 59
-    .line 60
+    .line 98
+    .line 99
+    invoke-virtual {p2}, Ljava/lang/Integer;->intValue()I
+
+    .line 100
+    .line 101
+    .line 102
+    move-result p0
+
+    .line 103
+    if-nez p0, :cond_2
+
+    .line 104
+    .line 105
+    iget-object p0, v3, Lorg/telegram/ui/Components/ChatActivityEnterView;->G3:Landroid/app/Activity;
+
+    .line 106
+    .line 107
+    new-instance p1, Lau1;
+
+    .line 108
+    .line 109
+    invoke-direct {p1, v3}, Lau1;-><init>(Lorg/telegram/ui/Components/ChatActivityEnterView;)V
+
+    .line 110
+    .line 111
+    .line 112
+    iget-object p2, v3, Lorg/telegram/ui/Components/ChatActivityEnterView;->N4:Ls7e;
+
+    .line 113
+    .line 114
+    invoke-static {p0, v1, v2, p1, p2}, Lmk;->I(Landroid/content/Context;JLkk;Ls7e;)Lqz4;
+
+    .line 115
+    .line 116
+    .line 117
+    goto :goto_1
+
+    .line 118
+    :cond_2
+    invoke-virtual {p4}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 119
+    .line 120
+    .line 121
+    move-result v4
+
+    .line 122
+    invoke-virtual {p2}, Ljava/lang/Integer;->intValue()I
+
+    .line 123
+    .line 124
+    .line 125
+    move-result v5
+
+    .line 126
+    invoke-virtual {p3}, Ljava/lang/Integer;->intValue()I
+
+    .line 127
+    .line 128
+    .line 129
+    move-result v6
+
+    .line 130
+    const-wide/16 v7, 0x0
+
+    .line 131
+    .line 132
+    const/4 v9, 0x1
+
+    .line 133
+    invoke-virtual/range {v3 .. v9}, Lorg/telegram/ui/Components/ChatActivityEnterView;->L1(ZIIJZ)Z
+
+    .line 134
+    .line 135
+    .line 136
+    :goto_1
     return-void
+
+    .line 137
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

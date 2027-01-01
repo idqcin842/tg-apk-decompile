@@ -1,784 +1,224 @@
-.class public final Lzp;
-.super Landroid/widget/RadioButton;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lzp;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ldpb;
+.implements Landroid/window/OnBackInvokedCallback;
 
 
 # instance fields
-.field public final a:Lzo;
+.field public final synthetic a:B
 
-.field public final b:Lcq4;
-
-.field public final c:Lar;
-
-.field public d:Ltp;
+.field public final synthetic b:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
-    .locals 1
+.method public synthetic constructor <init>(Ljava/lang/Object;B)V
+    .locals 0
 
     .line 1
-    invoke-static {p1}, Lbpb;->a(Landroid/content/Context;)V
+    iput-byte p2, p0, Lzp;->a:B
 
     .line 2
     .line 3
-    .line 4
-    const v0, 0x7f04014b
+    iput-object p1, p0, Lzp;->b:Ljava/lang/Object;
 
+    .line 4
     .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 6
     .line 7
-    invoke-direct {p0, p1, p2, v0}, Landroid/widget/RadioButton;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
-
     .line 8
-    .line 9
-    .line 10
-    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object p1
-
-    .line 14
-    invoke-static {p1, p0}, Lknb;->a(Landroid/content/Context;Landroid/view/View;)V
-
-    .line 15
-    .line 16
-    .line 17
-    new-instance p1, Lzo;
-
-    .line 18
-    .line 19
-    invoke-direct {p1, p0}, Lzo;-><init>(Landroid/widget/TextView;)V
-
-    .line 20
-    .line 21
-    .line 22
-    iput-object p1, p0, Lzp;->a:Lzo;
-
-    .line 23
-    .line 24
-    invoke-virtual {p1, p2, v0}, Lzo;->e(Landroid/util/AttributeSet;I)V
-
-    .line 25
-    .line 26
-    .line 27
-    new-instance p1, Lcq4;
-
-    .line 28
-    .line 29
-    invoke-direct {p1, p0}, Lcq4;-><init>(Landroid/view/View;)V
-
-    .line 30
-    .line 31
-    .line 32
-    iput-object p1, p0, Lzp;->b:Lcq4;
-
-    .line 33
-    .line 34
-    invoke-virtual {p1, p2, v0}, Lcq4;->o(Landroid/util/AttributeSet;I)V
-
-    .line 35
-    .line 36
-    .line 37
-    new-instance p1, Lar;
-
-    .line 38
-    .line 39
-    invoke-direct {p1, p0}, Lar;-><init>(Landroid/widget/TextView;)V
-
-    .line 40
-    .line 41
-    .line 42
-    iput-object p1, p0, Lzp;->c:Lar;
-
-    .line 43
-    .line 44
-    invoke-virtual {p1, p2, v0}, Lar;->f(Landroid/util/AttributeSet;I)V
-
-    .line 45
-    .line 46
-    .line 47
-    invoke-direct {p0}, Lzp;->getEmojiTextViewHelper()Ltp;
-
-    .line 48
-    .line 49
-    .line 50
-    move-result-object p0
-
-    .line 51
-    invoke-virtual {p0, p2, v0}, Ltp;->a(Landroid/util/AttributeSet;I)V
-
-    .line 52
-    .line 53
-    .line 54
     return-void
-.end method
-
-.method private getEmojiTextViewHelper()Ltp;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lzp;->d:Ltp;
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    new-instance v0, Ltp;
-
-    .line 6
-    .line 7
-    invoke-direct {v0, p0}, Ltp;-><init>(Landroid/widget/TextView;)V
-
-    .line 8
-    .line 9
-    .line 10
-    iput-object v0, p0, Lzp;->d:Ltp;
-
-    .line 11
-    .line 12
-    :cond_0
-    return-object v0
 .end method
 
 
 # virtual methods
-.method public final drawableStateChanged()V
-    .locals 1
+.method public final onBackInvoked()V
+    .locals 2
 
     .line 1
-    invoke-super {p0}, Landroid/widget/RadioButton;->drawableStateChanged()V
+    iget-byte v0, p0, Lzp;->a:B
 
     .line 2
     .line 3
+    iget-object p0, p0, Lzp;->b:Ljava/lang/Object;
+
     .line 4
-    iget-object v0, p0, Lzp;->b:Lcq4;
-
     .line 5
-    .line 6
-    if-eqz v0, :cond_0
+    packed-switch v0, :pswitch_data_0
 
+    .line 6
     .line 7
     .line 8
-    invoke-virtual {v0}, Lcq4;->b()V
+    check-cast p0, Ll5f;
 
     .line 9
     .line 10
-    .line 11
-    :cond_0
-    iget-object p0, p0, Lzp;->c:Lar;
+    invoke-virtual {p0}, Ll5f;->run()V
 
+    .line 11
     .line 12
     .line 13
-    if-eqz p0, :cond_1
+    return-void
 
     .line 14
+    :pswitch_0
+    check-cast p0, Ljava/lang/Runnable;
+
     .line 15
-    invoke-virtual {p0}, Lar;->b()V
-
     .line 16
-    .line 17
-    .line 18
-    :cond_1
-    return-void
-.end method
-
-.method public getCompoundPaddingLeft()I
-    .locals 1
-
-    .line 1
-    invoke-super {p0}, Landroid/widget/RadioButton;->getCompoundPaddingLeft()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    iget-object p0, p0, Lzp;->a:Lzo;
-
-    .line 6
-    .line 7
-    if-eqz p0, :cond_0
-
-    .line 8
-    .line 9
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 10
-    .line 11
-    .line 12
-    :cond_0
-    return v0
-.end method
-
-.method public getSupportBackgroundTintList()Landroid/content/res/ColorStateList;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lzp;->b:Lcq4;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-virtual {p0}, Lcq4;->l()Landroid/content/res/ColorStateList;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    return-object p0
-
-    .line 10
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 11
-    return-object p0
-.end method
-
-.method public getSupportBackgroundTintMode()Landroid/graphics/PorterDuff$Mode;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lzp;->b:Lcq4;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-virtual {p0}, Lcq4;->m()Landroid/graphics/PorterDuff$Mode;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    return-object p0
-
-    .line 10
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 11
-    return-object p0
-.end method
-
-.method public getSupportButtonTintList()Landroid/content/res/ColorStateList;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lzp;->a:Lzo;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    iget-object p0, p0, Lzo;->a:Landroid/os/Parcelable;
-
-    .line 6
-    .line 7
-    check-cast p0, Landroid/content/res/ColorStateList;
-
-    .line 8
-    .line 9
-    return-object p0
-
-    .line 10
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 11
-    return-object p0
-.end method
-
-.method public getSupportButtonTintMode()Landroid/graphics/PorterDuff$Mode;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lzp;->a:Lzo;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    iget-object p0, p0, Lzo;->b:Ljava/lang/Object;
-
-    .line 6
-    .line 7
-    check-cast p0, Landroid/graphics/PorterDuff$Mode;
-
-    .line 8
-    .line 9
-    return-object p0
-
-    .line 10
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 11
-    return-object p0
-.end method
-
-.method public getSupportCompoundDrawablesTintList()Landroid/content/res/ColorStateList;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lzp;->c:Lar;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Lar;->d()Landroid/content/res/ColorStateList;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    return-object p0
-.end method
-
-.method public getSupportCompoundDrawablesTintMode()Landroid/graphics/PorterDuff$Mode;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lzp;->c:Lar;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Lar;->e()Landroid/graphics/PorterDuff$Mode;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    return-object p0
-.end method
-
-.method public setAllCaps(Z)V
-    .locals 0
-
-    .line 1
-    invoke-super {p0, p1}, Landroid/widget/RadioButton;->setAllCaps(Z)V
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-direct {p0}, Lzp;->getEmojiTextViewHelper()Ltp;
-
-    .line 5
-    .line 6
-    .line 7
-    move-result-object p0
-
-    .line 8
-    invoke-virtual {p0, p1}, Ltp;->b(Z)V
-
-    .line 9
-    .line 10
-    .line 11
-    return-void
-.end method
-
-.method public setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
-    .locals 0
-
-    .line 1
-    invoke-super {p0, p1}, Landroid/widget/RadioButton;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lzp;->b:Lcq4;
-
-    .line 5
-    .line 6
-    if-eqz p0, :cond_0
-
-    .line 7
-    .line 8
-    invoke-virtual {p0}, Lcq4;->q()V
-
-    .line 9
-    .line 10
-    .line 11
-    :cond_0
-    return-void
-.end method
-
-.method public setBackgroundResource(I)V
-    .locals 0
-
-    .line 1
-    invoke-super {p0, p1}, Landroid/widget/RadioButton;->setBackgroundResource(I)V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lzp;->b:Lcq4;
-
-    .line 5
-    .line 6
-    if-eqz p0, :cond_0
-
-    .line 7
-    .line 8
-    invoke-virtual {p0, p1}, Lcq4;->r(I)V
-
-    .line 9
-    .line 10
-    .line 11
-    :cond_0
-    return-void
-.end method
-
-.method public setButtonDrawable(I)V
-    .locals 1
-
-    .line 23
-    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    move-result-object v0
-
-    invoke-static {v0, p1}, Lmmd;->a(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
-
-    move-result-object p1
-
-    invoke-virtual {p0, p1}, Lzp;->setButtonDrawable(Landroid/graphics/drawable/Drawable;)V
-
-    return-void
-.end method
-
-.method public setButtonDrawable(Landroid/graphics/drawable/Drawable;)V
-    .locals 0
-
-    .line 1
-    invoke-super {p0, p1}, Landroid/widget/RadioButton;->setButtonDrawable(Landroid/graphics/drawable/Drawable;)V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lzp;->a:Lzo;
-
-    .line 5
-    .line 6
-    if-eqz p0, :cond_1
-
-    .line 7
-    .line 8
-    iget-boolean p1, p0, Lzo;->e:Z
-
-    .line 9
-    .line 10
-    if-eqz p1, :cond_0
-
-    .line 11
-    .line 12
-    const/4 p1, 0x0
-
-    .line 13
-    iput-boolean p1, p0, Lzo;->e:Z
-
-    .line 14
-    .line 15
-    return-void
-
-    .line 16
-    :cond_0
-    const/4 p1, 0x1
+    invoke-interface {p0}, Ljava/lang/Runnable;->run()V
 
     .line 17
-    iput-boolean p1, p0, Lzo;->e:Z
-
     .line 18
     .line 19
-    invoke-virtual {p0}, Lzo;->a()V
+    return-void
 
     .line 20
+    :pswitch_1
+    check-cast p0, Lk9b;
+
     .line 21
     .line 22
+    sget-object v0, Lorg/telegram/ui/LaunchActivity;->L1:Lorg/telegram/ui/LaunchActivity;
+
+    .line 23
+    .line 24
+    if-eqz v0, :cond_0
+
+    .line 25
+    .line 26
+    invoke-virtual {v0}, Lorg/telegram/ui/LaunchActivity;->onBackPressed()V
+
+    .line 27
+    .line 28
+    .line 29
+    goto :goto_0
+
+    .line 30
+    :cond_0
+    invoke-virtual {p0}, Lk9b;->p()V
+
+    .line 31
+    .line 32
+    .line 33
+    :goto_0
+    return-void
+
+    .line 34
+    :pswitch_2
+    check-cast p0, Lr8b;
+
+    .line 35
+    .line 36
+    invoke-virtual {p0}, Lr8b;->L()Z
+
+    .line 37
+    .line 38
+    .line 39
+    return-void
+
+    .line 40
+    :pswitch_3
+    check-cast p0, Lorg/telegram/ui/PhotoViewer;
+
+    .line 41
+    .line 42
+    sget-object v0, Lorg/telegram/ui/PhotoViewer;->i9:[Landroid/graphics/drawable/Drawable;
+
+    .line 43
+    .line 44
+    iget-object v0, p0, Lorg/telegram/ui/PhotoViewer;->H:Landroid/app/Activity;
+
+    .line 45
+    .line 46
+    instance-of v1, v0, Lorg/telegram/ui/LaunchActivity;
+
+    .line 47
+    .line 48
+    if-eqz v1, :cond_1
+
+    .line 49
+    .line 50
+    check-cast v0, Lorg/telegram/ui/LaunchActivity;
+
+    .line 51
+    .line 52
+    invoke-virtual {v0}, Lorg/telegram/ui/LaunchActivity;->onBackPressed()V
+
+    .line 53
+    .line 54
+    .line 55
+    goto :goto_1
+
+    .line 56
     :cond_1
+    invoke-virtual {p0}, Lorg/telegram/ui/PhotoViewer;->W0()Z
+
+    .line 57
+    .line 58
+    .line 59
+    move-result v0
+
+    .line 60
+    if-eqz v0, :cond_2
+
+    .line 61
+    .line 62
+    const/4 v0, 0x1
+
+    .line 63
+    const/4 v1, 0x0
+
+    .line 64
+    invoke-virtual {p0, v0, v1}, Lorg/telegram/ui/PhotoViewer;->B(ZZ)V
+
+    .line 65
+    .line 66
+    .line 67
+    :cond_2
+    :goto_1
     return-void
-.end method
 
-.method public final setCompoundDrawables(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
-    .locals 0
+    .line 68
+    :pswitch_4
+    check-cast p0, Lfp4;
 
-    .line 1
-    invoke-super {p0, p1, p2, p3, p4}, Landroid/widget/RadioButton;->setCompoundDrawables(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
+    .line 69
+    .line 70
+    invoke-interface {p0}, Lfp4;->invoke()Ljava/lang/Object;
 
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lzp;->c:Lar;
-
-    .line 5
-    .line 6
-    if-eqz p0, :cond_0
-
-    .line 7
-    .line 8
-    invoke-virtual {p0}, Lar;->b()V
-
-    .line 9
-    .line 10
-    .line 11
-    :cond_0
+    .line 71
+    .line 72
+    .line 73
     return-void
-.end method
 
-.method public final setCompoundDrawablesRelative(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
-    .locals 0
+    .line 74
+    :pswitch_5
+    check-cast p0, Lgq;
 
-    .line 1
-    invoke-super {p0, p1, p2, p3, p4}, Landroid/widget/RadioButton;->setCompoundDrawablesRelative(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
+    .line 75
+    .line 76
+    invoke-virtual {p0}, Lgq;->t()Z
 
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lzp;->c:Lar;
-
-    .line 5
-    .line 6
-    if-eqz p0, :cond_0
-
-    .line 7
-    .line 8
-    invoke-virtual {p0}, Lar;->b()V
-
-    .line 9
-    .line 10
-    .line 11
-    :cond_0
+    .line 77
+    .line 78
+    .line 79
     return-void
-.end method
 
-.method public setEmojiCompatEnabled(Z)V
-    .locals 0
+    .line 80
+    nop
 
-    .line 1
-    invoke-direct {p0}, Lzp;->getEmojiTextViewHelper()Ltp;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    invoke-virtual {p0, p1}, Ltp;->c(Z)V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
-
-.method public setFilters([Landroid/text/InputFilter;)V
-    .locals 1
-
-    .line 1
-    invoke-direct {p0}, Lzp;->getEmojiTextViewHelper()Ltp;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    iget-object v0, v0, Ltp;->b:Liu3;
-
-    .line 6
-    .line 7
-    iget-object v0, v0, Liu3;->b:Ljava/lang/Object;
-
-    .line 8
-    .line 9
-    check-cast v0, Lree;
-
-    .line 10
-    .line 11
-    invoke-virtual {v0, p1}, Lree;->a([Landroid/text/InputFilter;)[Landroid/text/InputFilter;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p1
-
-    .line 15
-    invoke-super {p0, p1}, Landroid/widget/RadioButton;->setFilters([Landroid/text/InputFilter;)V
-
-    .line 16
-    .line 17
-    .line 18
-    return-void
-.end method
-
-.method public setSupportBackgroundTintList(Landroid/content/res/ColorStateList;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lzp;->b:Lcq4;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-virtual {p0, p1}, Lcq4;->A(Landroid/content/res/ColorStateList;)V
-
-    .line 6
-    .line 7
-    .line 8
-    :cond_0
-    return-void
-.end method
-
-.method public setSupportBackgroundTintMode(Landroid/graphics/PorterDuff$Mode;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lzp;->b:Lcq4;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-virtual {p0, p1}, Lcq4;->B(Landroid/graphics/PorterDuff$Mode;)V
-
-    .line 6
-    .line 7
-    .line 8
-    :cond_0
-    return-void
-.end method
-
-.method public setSupportButtonTintList(Landroid/content/res/ColorStateList;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lzp;->a:Lzo;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    iput-object p1, p0, Lzo;->a:Landroid/os/Parcelable;
-
-    .line 6
-    .line 7
-    const/4 p1, 0x1
-
-    .line 8
-    iput-boolean p1, p0, Lzo;->c:Z
-
-    .line 9
-    .line 10
-    invoke-virtual {p0}, Lzo;->a()V
-
-    .line 11
-    .line 12
-    .line 13
-    :cond_0
-    return-void
-.end method
-
-.method public setSupportButtonTintMode(Landroid/graphics/PorterDuff$Mode;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lzp;->a:Lzo;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    iput-object p1, p0, Lzo;->b:Ljava/lang/Object;
-
-    .line 6
-    .line 7
-    const/4 p1, 0x1
-
-    .line 8
-    iput-boolean p1, p0, Lzo;->d:Z
-
-    .line 9
-    .line 10
-    invoke-virtual {p0}, Lzo;->a()V
-
-    .line 11
-    .line 12
-    .line 13
-    :cond_0
-    return-void
-.end method
-
-.method public setSupportCompoundDrawablesTintList(Landroid/content/res/ColorStateList;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lzp;->c:Lar;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1}, Lar;->l(Landroid/content/res/ColorStateList;)V
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-virtual {p0}, Lar;->b()V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public setSupportCompoundDrawablesTintMode(Landroid/graphics/PorterDuff$Mode;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lzp;->c:Lar;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1}, Lar;->m(Landroid/graphics/PorterDuff$Mode;)V
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-virtual {p0}, Lar;->b()V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
+    .line 81
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

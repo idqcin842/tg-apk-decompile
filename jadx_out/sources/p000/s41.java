@@ -1,22 +1,36 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.io.File;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 public final class s41 {
 
     /* renamed from: a */
-    public final String f65356a;
+    public final File f68214a;
 
     /* renamed from: b */
-    public final byte f65357b;
+    public long f68215b;
 
     /* renamed from: c */
-    public final g41 f65358c;
+    public long f68216c;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    public s41(String str, int i, g41 g41Var) {
-        this.f65356a = str;
-        this.f65357b = i;
-        this.f65358c = g41Var;
+    /* renamed from: d */
+    public byte f68217d;
+
+    /* renamed from: e */
+    public go5 f68218e;
+
+    /* renamed from: f */
+    public h27 f68219f;
+
+    /* renamed from: g */
+    public int f68220g;
+
+    /* renamed from: h */
+    public int f68221h;
+
+    public s41(File file) {
+        this.f68214a = file;
     }
 }

@@ -1,6 +1,6 @@
 .class public final synthetic Ls57;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -9,13 +9,13 @@
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Ld97;
+.field public final synthetic b:Lra7;
 
-.field public final synthetic c:Landroid/util/SparseArray;
+.field public final synthetic c:Lkjb;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ld97;Landroid/util/SparseArray;B)V
+.method public synthetic constructor <init>(Lra7;Lkjb;B)V
     .locals 0
 
     .line 1
@@ -23,11 +23,11 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Ls57;->b:Ld97;
+    iput-object p1, p0, Ls57;->b:Lra7;
 
     .line 4
     .line 5
-    iput-object p2, p0, Ls57;->c:Landroid/util/SparseArray;
+    iput-object p2, p0, Ls57;->c:Lkjb;
 
     .line 6
     .line 7
@@ -42,598 +42,296 @@
 
 # virtual methods
 .method public final run()V
-    .locals 23
+    .locals 9
 
     .line 1
-    move-object/from16 v0, p0
+    iget-byte v0, p0, Ls57;->a:B
 
     .line 2
     .line 3
-    iget-byte v1, v0, Ls57;->a:B
+    const/16 v1, 0x5d
 
     .line 4
     .line 5
-    const/16 v2, 0x16
+    const/4 v2, 0x3
 
     .line 6
+    const/4 v3, 0x2
+
     .line 7
-    const/16 v3, 0x15
+    const/4 v4, 0x1
 
     .line 8
+    const/4 v5, 0x0
+
     .line 9
-    const-wide/16 v4, 0x0
+    iget-object v6, p0, Ls57;->c:Lkjb;
 
     .line 10
     .line 11
-    const/4 v6, -0x1
+    iget-object p0, p0, Ls57;->b:Lra7;
 
     .line 12
-    iget-object v7, v0, Ls57;->c:Landroid/util/SparseArray;
-
     .line 13
-    .line 14
-    iget-object v0, v0, Ls57;->b:Ld97;
+    packed-switch v0, :pswitch_data_0
 
+    .line 14
     .line 15
     .line 16
-    const/4 v12, 0x2
+    const/4 v0, 0x0
 
     .line 17
-    const/4 v13, 0x0
+    invoke-virtual {p0, v0}, Lra7;->p5(Ljg6;)V
 
     .line 18
-    const/4 v14, 0x7
-
     .line 19
-    const/4 v15, 0x0
-
     .line 20
-    const/16 v16, 0x1
+    invoke-virtual {p0}, Lyd0;->getNotificationCenter()Lxm7;
 
     .line 21
     .line 22
-    packed-switch v1, :pswitch_data_0
-
     .line 23
-    .line 24
-    .line 25
-    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    move-result-object v0
 
+    .line 24
+    iget-wide v7, v6, Lkjb;->id:J
+
+    .line 25
     .line 26
+    invoke-static {v7, v8}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
     .line 27
     .line 28
+    .line 29
     move-result-object v1
 
-    .line 29
-    invoke-static {v4, v5}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
     .line 30
+    iget-boolean v6, v6, Lkjb;->collapsed_in_dialogs:Z
+
     .line 31
     .line 32
-    move-result-object v4
+    invoke-static {v6}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     .line 33
-    move v5, v15
-
     .line 34
-    :goto_0
-    invoke-virtual {v7}, Landroid/util/SparseArray;->size()I
-
     .line 35
-    .line 36
-    .line 37
-    move-result v6
+    move-result-object v6
 
+    .line 36
+    new-array v3, v3, [Ljava/lang/Object;
+
+    .line 37
     .line 38
-    if-ge v5, v6, :cond_0
+    aput-object v1, v3, v5
 
     .line 39
     .line 40
-    invoke-virtual {v7, v5}, Landroid/util/SparseArray;->keyAt(I)I
+    aput-object v6, v3, v4
 
     .line 41
     .line 42
-    .line 43
-    move-result v6
+    const/16 v1, 0x166
 
+    .line 43
     .line 44
-    invoke-virtual {v7, v5}, Landroid/util/SparseArray;->valueAt(I)Ljava/lang/Object;
+    invoke-virtual {v0, v1, v3}, Lxm7;->k(I[Ljava/lang/Object;)V
 
     .line 45
     .line 46
     .line 47
-    move-result-object v17
+    invoke-virtual {p0}, Lyd0;->getNotificationCenter()Lxm7;
 
     .line 48
-    check-cast v17, [J
-
     .line 49
     .line 50
-    const/16 p0, 0x6
+    move-result-object p0
 
     .line 51
-    .line 52
-    invoke-virtual {v0}, Ldd0;->getSendMessagesHelper()Lh5a;
+    new-array v0, v5, [Ljava/lang/Object;
 
+    .line 52
     .line 53
+    invoke-virtual {p0, v2, v0}, Lxm7;->k(I[Ljava/lang/Object;)V
+
     .line 54
     .line 55
-    move-result-object v8
-
     .line 56
-    const/16 v18, 0x5
+    return-void
 
     .line 57
-    .line 58
-    const/16 v19, 0x4
+    :pswitch_0
+    invoke-virtual {p0}, Lyd0;->getNotificationCenter()Lxm7;
 
+    .line 58
     .line 59
     .line 60
-    aget-wide v9, v17, v16
+    move-result-object p0
 
     .line 61
-    .line 62
-    long-to-int v9, v9
+    iget-wide v0, v6, Lkjb;->id:J
 
+    .line 62
     .line 63
-    invoke-virtual {v8, v9}, Lh5a;->c0(I)V
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
     .line 64
     .line 65
     .line 66
-    invoke-virtual {v0}, Ldd0;->getNotificationCenter()Lzk7;
+    move-result-object v0
 
     .line 67
+    iget-boolean v1, v6, Lkjb;->forum:Z
+
     .line 68
     .line 69
-    move-result-object v8
+    invoke-static {v1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     .line 70
-    aget-wide v9, v17, v16
-
     .line 71
     .line 72
-    long-to-int v9, v9
+    move-result-object v1
 
     .line 73
-    invoke-static {v9}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    iget-boolean v7, v6, Lkjb;->forum_tabs:Z
 
     .line 74
     .line 75
+    invoke-static {v7}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
     .line 76
-    move-result-object v9
-
     .line 77
-    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
     .line 78
-    .line 79
-    .line 80
-    move-result-object v10
+    move-result-object v7
 
+    .line 79
+    iget-boolean v6, v6, Lkjb;->forum_sidebar:Z
+
+    .line 80
     .line 81
-    aget-wide v20, v17, v15
+    invoke-static {v6}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     .line 82
     .line 83
-    invoke-static/range {v20 .. v21}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
     .line 84
+    move-result-object v6
+
     .line 85
+    const/4 v8, 0x4
+
     .line 86
-    move-result-object v20
+    new-array v8, v8, [Ljava/lang/Object;
 
     .line 87
-    sget-object v21, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
-
     .line 88
+    aput-object v0, v8, v5
+
     .line 89
-    const/16 v22, 0x3
-
     .line 90
+    aput-object v1, v8, v4
+
     .line 91
-    new-array v11, v14, [Ljava/lang/Object;
-
     .line 92
+    aput-object v7, v8, v3
+
     .line 93
-    aput-object v9, v11, v15
-
     .line 94
+    aput-object v6, v8, v2
+
     .line 95
-    aput-object v10, v11, v16
-
     .line 96
+    const/16 v0, 0x14a
+
     .line 97
-    aput-object v13, v11, v12
-
     .line 98
-    .line 99
-    aput-object v20, v11, v22
+    invoke-virtual {p0, v0, v8}, Lxm7;->k(I[Ljava/lang/Object;)V
 
+    .line 99
     .line 100
     .line 101
-    aput-object v4, v11, v19
+    return-void
 
     .line 102
-    .line 103
-    aput-object v1, v11, v18
+    :pswitch_1
+    invoke-virtual {p0}, Lyd0;->getNotificationCenter()Lxm7;
 
+    .line 103
     .line 104
     .line 105
-    aput-object v21, v11, p0
+    move-result-object p0
 
     .line 106
-    .line 107
-    invoke-virtual {v8, v3, v11}, Lzk7;->k(I[Ljava/lang/Object;)V
+    new-array v0, v4, [Ljava/lang/Object;
 
+    .line 107
     .line 108
+    aput-object v6, v0, v5
+
     .line 109
     .line 110
-    invoke-virtual {v0}, Ldd0;->getNotificationCenter()Lzk7;
+    invoke-virtual {p0, v1, v0}, Lxm7;->k(I[Ljava/lang/Object;)V
 
     .line 111
     .line 112
     .line 113
-    move-result-object v8
+    return-void
 
     .line 114
-    aget-wide v9, v17, v16
+    :pswitch_2
+    iget-wide v0, v6, Lkjb;->id:J
 
     .line 115
     .line 116
-    long-to-int v9, v9
+    invoke-virtual {p0, v0, v1, v4}, Lra7;->E(JZ)V
 
     .line 117
-    invoke-static {v9}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
     .line 118
     .line 119
+    return-void
+
     .line 120
-    move-result-object v9
+    :pswitch_3
+    invoke-virtual {p0}, Lyd0;->getNotificationCenter()Lxm7;
 
     .line 121
-    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
     .line 122
     .line 123
+    move-result-object p0
+
     .line 124
-    move-result-object v6
+    new-array v0, v4, [Ljava/lang/Object;
 
     .line 125
-    aget-wide v10, v17, v15
-
     .line 126
-    .line 127
-    invoke-static {v10, v11}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    aput-object v6, v0, v5
 
+    .line 127
     .line 128
+    invoke-virtual {p0, v1, v0}, Lxm7;->k(I[Ljava/lang/Object;)V
+
     .line 129
     .line 130
-    move-result-object v10
-
     .line 131
-    new-array v11, v14, [Ljava/lang/Object;
+    return-void
 
     .line 132
-    .line 133
-    aput-object v9, v11, v15
+    :pswitch_4
+    invoke-virtual {p0, v6}, Lra7;->g(Lkjb;)V
 
+    .line 133
     .line 134
     .line 135
-    aput-object v6, v11, v16
+    return-void
 
     .line 136
+    nop
+
     .line 137
-    aput-object v13, v11, v12
-
-    .line 138
-    .line 139
-    aput-object v10, v11, v22
-
-    .line 140
-    .line 141
-    aput-object v4, v11, v19
-
-    .line 142
-    .line 143
-    aput-object v1, v11, v18
-
-    .line 144
-    .line 145
-    aput-object v21, v11, p0
-
-    .line 146
-    .line 147
-    invoke-virtual {v8, v2, v11}, Lzk7;->k(I[Ljava/lang/Object;)V
-
-    .line 148
-    .line 149
-    .line 150
-    add-int/lit8 v5, v5, 0x1
-
-    .line 151
-    .line 152
-    goto :goto_0
-
-    .line 153
-    :cond_0
-    return-void
-
-    .line 154
-    :pswitch_0
-    const/16 p0, 0x6
-
-    .line 155
-    .line 156
-    const/16 v18, 0x5
-
-    .line 157
-    .line 158
-    const/16 v19, 0x4
-
-    .line 159
-    .line 160
-    const/16 v22, 0x3
-
-    .line 161
-    .line 162
-    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 163
-    .line 164
-    .line 165
-    move-result-object v1
-
-    .line 166
-    invoke-static {v4, v5}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    .line 167
-    .line 168
-    .line 169
-    move-result-object v4
-
-    .line 170
-    move v5, v15
-
-    .line 171
-    :goto_1
-    invoke-virtual {v7}, Landroid/util/SparseArray;->size()I
-
-    .line 172
-    .line 173
-    .line 174
-    move-result v6
-
-    .line 175
-    if-ge v5, v6, :cond_1
-
-    .line 176
-    .line 177
-    invoke-virtual {v7, v5}, Landroid/util/SparseArray;->keyAt(I)I
-
-    .line 178
-    .line 179
-    .line 180
-    move-result v6
-
-    .line 181
-    invoke-virtual {v7, v5}, Landroid/util/SparseArray;->valueAt(I)Ljava/lang/Object;
-
-    .line 182
-    .line 183
-    .line 184
-    move-result-object v8
-
-    .line 185
-    check-cast v8, [J
-
-    .line 186
-    .line 187
-    invoke-virtual {v0}, Ldd0;->getSendMessagesHelper()Lh5a;
-
-    .line 188
-    .line 189
-    .line 190
-    move-result-object v9
-
-    .line 191
-    aget-wide v10, v8, v16
-
-    .line 192
-    .line 193
-    long-to-int v10, v10
-
-    .line 194
-    invoke-virtual {v9, v10}, Lh5a;->c0(I)V
-
-    .line 195
-    .line 196
-    .line 197
-    invoke-virtual {v0}, Ldd0;->getNotificationCenter()Lzk7;
-
-    .line 198
-    .line 199
-    .line 200
-    move-result-object v9
-
-    .line 201
-    aget-wide v10, v8, v16
-
-    .line 202
-    .line 203
-    long-to-int v10, v10
-
-    .line 204
-    invoke-static {v10}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 205
-    .line 206
-    .line 207
-    move-result-object v10
-
-    .line 208
-    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 209
-    .line 210
-    .line 211
-    move-result-object v11
-
-    .line 212
-    aget-wide v20, v8, v15
-
-    .line 213
-    .line 214
-    invoke-static/range {v20 .. v21}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    .line 215
-    .line 216
-    .line 217
-    move-result-object v17
-
-    .line 218
-    sget-object v20, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
-
-    .line 219
-    .line 220
-    move/from16 v21, v12
-
-    .line 221
-    .line 222
-    new-array v12, v14, [Ljava/lang/Object;
-
-    .line 223
-    .line 224
-    aput-object v10, v12, v15
-
-    .line 225
-    .line 226
-    aput-object v11, v12, v16
-
-    .line 227
-    .line 228
-    aput-object v13, v12, v21
-
-    .line 229
-    .line 230
-    aput-object v17, v12, v22
-
-    .line 231
-    .line 232
-    aput-object v4, v12, v19
-
-    .line 233
-    .line 234
-    aput-object v1, v12, v18
-
-    .line 235
-    .line 236
-    aput-object v20, v12, p0
-
-    .line 237
-    .line 238
-    invoke-virtual {v9, v3, v12}, Lzk7;->k(I[Ljava/lang/Object;)V
-
-    .line 239
-    .line 240
-    .line 241
-    invoke-virtual {v0}, Ldd0;->getNotificationCenter()Lzk7;
-
-    .line 242
-    .line 243
-    .line 244
-    move-result-object v9
-
-    .line 245
-    aget-wide v10, v8, v16
-
-    .line 246
-    .line 247
-    long-to-int v10, v10
-
-    .line 248
-    invoke-static {v10}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 249
-    .line 250
-    .line 251
-    move-result-object v10
-
-    .line 252
-    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 253
-    .line 254
-    .line 255
-    move-result-object v6
-
-    .line 256
-    aget-wide v11, v8, v15
-
-    .line 257
-    .line 258
-    invoke-static {v11, v12}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    .line 259
-    .line 260
-    .line 261
-    move-result-object v8
-
-    .line 262
-    new-array v11, v14, [Ljava/lang/Object;
-
-    .line 263
-    .line 264
-    aput-object v10, v11, v15
-
-    .line 265
-    .line 266
-    aput-object v6, v11, v16
-
-    .line 267
-    .line 268
-    aput-object v13, v11, v21
-
-    .line 269
-    .line 270
-    aput-object v8, v11, v22
-
-    .line 271
-    .line 272
-    aput-object v4, v11, v19
-
-    .line 273
-    .line 274
-    aput-object v1, v11, v18
-
-    .line 275
-    .line 276
-    aput-object v20, v11, p0
-
-    .line 277
-    .line 278
-    invoke-virtual {v9, v2, v11}, Lzk7;->k(I[Ljava/lang/Object;)V
-
-    .line 279
-    .line 280
-    .line 281
-    add-int/lit8 v5, v5, 0x1
-
-    .line 282
-    .line 283
-    move/from16 v12, v21
-
-    .line 284
-    .line 285
-    goto :goto_1
-
-    .line 286
-    :cond_1
-    return-void
-
-    .line 287
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

@@ -12,39 +12,39 @@ import java.util.function.BiConsumer;
 import java.util.function.Consumer;
 import p003j$.util.function.Consumer$CC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public interface WebViewBuilderBoundaryInterface {
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     @Retention(RetentionPolicy.SOURCE)
     public @interface Baseline {
         public static final int DEFAULT = 0;
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class Config implements Consumer<BiConsumer<Integer, Object>> {
         public int baseline = 0;
 
         /* renamed from: a */
-        public final ArrayList f49757a = new ArrayList();
+        public final ArrayList f51618a = new ArrayList();
 
         /* renamed from: b */
-        public final ArrayList f49758b = new ArrayList();
+        public final ArrayList f51619b = new ArrayList();
 
         /* renamed from: c */
-        public final ArrayList f49759c = new ArrayList();
+        public final ArrayList f51620c = new ArrayList();
 
         @Override // java.util.function.Consumer
         public void accept(BiConsumer<Integer, Object> biConsumer) {
             biConsumer.accept(0, Integer.valueOf(this.baseline));
-            biConsumer.accept(1, new Object[]{this.f49757a, this.f49758b, this.f49759c});
+            biConsumer.accept(1, new Object[]{this.f51618a, this.f51619b, this.f51620c});
         }
 
         public void addJavascriptInterface(Object obj, String str, List<String> list) {
-            this.f49757a.add(obj);
-            this.f49758b.add(str);
-            this.f49759c.add(list);
+            this.f51618a.add(obj);
+            this.f51619b.add(str);
+            this.f51620c.add(list);
         }
 
         public final /* synthetic */ Consumer andThen(Consumer consumer) {
@@ -52,7 +52,7 @@ public interface WebViewBuilderBoundaryInterface {
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     @Target({ElementType.TYPE_USE})
     @Retention(RetentionPolicy.SOURCE)
     public @interface ConfigField {

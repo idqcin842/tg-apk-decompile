@@ -1,112 +1,63 @@
 package p000;
 
-import android.animation.ValueAnimator;
-import android.view.GestureDetector;
-import android.view.MotionEvent;
+import android.content.Context;
+import android.graphics.drawable.Drawable;
+import android.text.TextUtils;
 import android.view.View;
-import android.view.animation.PathInterpolator;
+import android.widget.TextView;
+import android.widget.ViewSwitcher;
+import org.telegram.p006ui.PhotoViewer;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class kh3 extends GestureDetector.SimpleOnGestureListener {
+public final /* synthetic */ class kh3 implements ViewSwitcher.ViewFactory {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f36846a;
+    public final /* synthetic */ byte f37459a;
 
     /* renamed from: b */
-    public final /* synthetic */ View f36847b;
+    public final /* synthetic */ Object f37460b;
 
-    public /* synthetic */ kh3(View view, byte b) {
-        this.f36846a = b;
-        this.f36847b = view;
+    public /* synthetic */ kh3(Object obj, byte b) {
+        this.f37459a = b;
+        this.f37460b = obj;
     }
 
-    @Override // android.view.GestureDetector.SimpleOnGestureListener, android.view.GestureDetector.OnDoubleTapListener
-    public final boolean onDoubleTap(MotionEvent motionEvent) {
-        switch (this.f36846a) {
-            case 2:
-                ymb ymbVar = (ymb) this.f36847b;
-                int i = ymbVar.f21419c6;
-                boolean z = false;
-                if (ymbVar.f87734Qd == 2 && ho6.m10857d0(i).m10925S() != null) {
-                    boolean m28956I5 = ymbVar.getMessageObject().m28956I5(b29.m2176b(ho6.m10857d0(i).m10925S()), false);
-                    ymbVar.mo8758w3(ymbVar.getMessageObject(), null, false, false, false, false);
-                    ymbVar.requestLayout();
-                    x19.m30034b(false);
-                    z = true;
-                    if (m28956I5) {
-                        zmb zmbVar = ymbVar.f87735Rd;
-                        x19.m30035d(zmbVar.f90990x, null, zmbVar.f90986n[1], null, motionEvent.getX(), motionEvent.getY(), b29.m2176b(ho6.m10857d0(i).m10925S()), ymbVar.f21419c6, 0);
-                        x19.m30037f();
-                    }
-                    ymbVar.getViewTreeObserver().addOnPreDrawListener(new ViewTreeObserverOnPreDrawListenerC0276eb(this, (byte) 11));
-                }
-                return z;
-            default:
-                return super.onDoubleTap(motionEvent);
-        }
-    }
-
-    @Override // android.view.GestureDetector.SimpleOnGestureListener, android.view.GestureDetector.OnGestureListener
-    public final boolean onDown(MotionEvent motionEvent) {
-        switch (this.f36846a) {
-            case 0:
-                lh3 lh3Var = (lh3) this.f36847b;
-                lh3Var.f39380n = true;
-                lh3Var.m14880a();
-                return true;
-            case 1:
-                return true;
-            default:
-                return super.onDown(motionEvent);
-        }
-    }
-
-    @Override // android.view.GestureDetector.SimpleOnGestureListener, android.view.GestureDetector.OnGestureListener
-    public final boolean onScroll(MotionEvent motionEvent, MotionEvent motionEvent2, float f, float f2) {
-        switch (this.f36846a) {
-            case 0:
-                jo4 jo4Var = ((lh3) this.f36847b).f39373a;
-                jo4Var.f34670d -= f * 0.5f;
-                jo4Var.f34675i -= f2 * 0.05f;
-                return true;
-            default:
-                return super.onScroll(motionEvent, motionEvent2, f, f2);
-        }
-    }
-
-    @Override // android.view.GestureDetector.SimpleOnGestureListener, android.view.GestureDetector.OnGestureListener
-    public final boolean onSingleTapUp(MotionEvent motionEvent) {
-        byte b = this.f36846a;
-        View view = this.f36847b;
+    @Override // android.widget.ViewSwitcher.ViewFactory
+    public final View makeView() {
+        byte b = this.f37459a;
+        byte b2 = 1;
+        Object obj = this.f37460b;
         switch (b) {
             case 0:
-                lh3 lh3Var = (lh3) view;
-                jo4 jo4Var = lh3Var.f39373a;
-                if (Math.abs(jo4Var.f34670d) <= 10.0f) {
-                    float max = Math.max(1.0f, lh3Var.getWidth() / 2.0f);
-                    float x = ((max - motionEvent.getX()) * ((((float) Math.random()) * 30.0f) + 40.0f)) / max;
-                    float y = ((max - motionEvent.getY()) * ((((float) Math.random()) * 30.0f) + 40.0f)) / max;
-                    lh3Var.m14880a();
-                    float f = jo4Var.f34670d;
-                    float f2 = jo4Var.f34675i;
-                    ValueAnimator ofFloat = ValueAnimator.ofFloat(0.0f, 1.0f);
-                    lh3Var.f39376d = ofFloat;
-                    ofFloat.setDuration(220L);
-                    lh3Var.f39376d.setInterpolator(new PathInterpolator(0.23f, 1.0f, 0.32f, 1.0f));
-                    lh3Var.f39376d.addUpdateListener(new C0361gm(this, f, x, f2, y, (byte) 3));
-                    lh3Var.f39376d.addListener(new zd2(this, (byte) 13));
-                    lh3Var.f39376d.start();
-                    break;
-                }
-                break;
+                TextView textView = new TextView((Context) obj);
+                z8e.m33887W(textView, w7e.f81540a9, null);
+                textView.setTextSize(1, 14.0f);
+                textView.setGravity(17);
+                textView.setLineSpacing(AbstractC0361gm.m8796M(2.0f), 1.0f);
+                return textView;
             case 1:
-                ex6 ex6Var = ((dx6) view).f13859e;
-                if (!ex6Var.f16727c.getBounds().contains((int) motionEvent.getX(), (int) motionEvent.getY()) && (ex6Var.f16730f.getLeft() >= motionEvent.getX() || motionEvent.getX() >= ex6Var.f16730f.getRight() || ex6Var.f16730f.getTop() >= motionEvent.getY() || motionEvent.getY() >= ex6Var.f16730f.getBottom())) {
-                    ex6Var.m7032e(false);
-                }
-                break;
+                TextView textView2 = new TextView((Context) obj);
+                textView2.setPadding(AbstractC0361gm.m8796M(16.0f), AbstractC0361gm.m8796M(12.0f), AbstractC0361gm.m8796M(16.0f), AbstractC0361gm.m8796M(12.0f));
+                textView2.setTextSize(1, 16.0f);
+                z8e.m33887W(textView2, w7e.f80937A6, null);
+                z8e.m33867C(textView2, w7e.f80961B6, null);
+                textView2.setMaxLines(1);
+                textView2.setSingleLine(true);
+                textView2.setEllipsize(TextUtils.TruncateAt.END);
+                textView2.setGravity((x96.f85302a0 ? 5 : 3) | 1);
+                return textView2;
+            case 2:
+                TextView textView3 = new TextView((Context) obj);
+                z8e.m33887W(textView3, w7e.f82088x6, null);
+                textView3.setGravity(1);
+                textView3.setLineSpacing(AbstractC0361gm.m8796M(2.0f), 1.0f);
+                textView3.setTextSize(1, 15.0f);
+                return textView3;
+            default:
+                PhotoViewer photoViewer = (PhotoViewer) obj;
+                Drawable[] drawableArr = PhotoViewer.f54671i9;
+                return new hc8(photoViewer.f54752I, photoViewer.f54904X1, photoViewer.f54872U, new q98(photoViewer, (byte) 0), new uf6(photoViewer, b2));
         }
-        return super.onSingleTapUp(motionEvent);
     }
 }

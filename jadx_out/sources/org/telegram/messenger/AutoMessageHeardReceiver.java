@@ -4,80 +4,80 @@ import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
 import org.telegram.messenger.AutoMessageHeardReceiver;
-import p000.C0418i5;
-import p000.d97;
-import p000.e7c;
-import p000.ib3;
+import p000.C0381h5;
+import p000.ra7;
+import p000.sue;
+import p000.uc3;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class AutoMessageHeardReceiver extends BroadcastReceiver {
 
     /* renamed from: a */
-    public static final /* synthetic */ int f49838a = 0;
+    public static final /* synthetic */ int f51699a = 0;
 
     @Override // android.content.BroadcastReceiver
     public final void onReceive(Context context, Intent intent) {
-        AbstractApplicationC1159a.m18191u();
+        AbstractApplicationC1159a.m19120u();
         final long longExtra = intent.getLongExtra("dialog_id", 0L);
         final int intExtra = intent.getIntExtra("max_id", 0);
         final int intExtra2 = intent.getIntExtra("currentAccount", 0);
-        if (longExtra == 0 || intExtra == 0 || !e7c.m6215q(intExtra2)) {
+        if (longExtra == 0 || intExtra == 0 || !sue.m27340q(intExtra2)) {
             return;
         }
-        final C0418i5 m11387a = C0418i5.m11387a(intExtra2);
-        if (ib3.m11588D(longExtra)) {
-            if (d97.m5125s1(m11387a.f28967a).m5272X1(Long.valueOf(longExtra)) == null) {
+        final C0381h5 m10088a = C0381h5.m10088a(intExtra2);
+        if (uc3.m28828D(longExtra)) {
+            if (ra7.m25539w1(m10088a.f25818a).m25713b2(Long.valueOf(longExtra)) == null) {
                 final byte b = 0;
-                Utilities.f50155e.m10678b(new Runnable() { // from class: u60
+                Utilities.f52011e.m31119b(new Runnable() { // from class: t70
                     @Override // java.lang.Runnable
                     public final void run() {
                         switch (b) {
                             case 0:
-                                int i = AutoMessageHeardReceiver.f49838a;
-                                C0418i5 c0418i5 = m11387a;
-                                sb7 m24352a0 = sb7.m24352a0(c0418i5.f28967a);
+                                int i = AutoMessageHeardReceiver.f51699a;
+                                C0381h5 c0381h5 = m10088a;
+                                hd7 m10382b0 = hd7.m10382b0(c0381h5.f25818a);
                                 long j = longExtra;
-                                AbstractC1097nl.m16739e3(new v60(c0418i5, m24352a0.m24468j0(j), intExtra2, j, intExtra, (byte) 0));
+                                AbstractC0361gm.m8909h3(new u70(c0381h5, m10382b0.m10501k0(j), intExtra2, j, intExtra, (byte) 0));
                                 break;
                             default:
-                                int i2 = AutoMessageHeardReceiver.f49838a;
-                                C0418i5 c0418i52 = m11387a;
-                                sb7 m24352a02 = sb7.m24352a0(c0418i52.f28967a);
+                                int i2 = AutoMessageHeardReceiver.f51699a;
+                                C0381h5 c0381h52 = m10088a;
+                                hd7 m10382b02 = hd7.m10382b0(c0381h52.f25818a);
                                 long j2 = longExtra;
-                                AbstractC1097nl.m16739e3(new v60(c0418i52, m24352a02.m24406Q(-j2), intExtra2, j2, intExtra, (byte) 1));
+                                AbstractC0361gm.m8909h3(new u70(c0381h52, m10382b02.m10439R(-j2), intExtra2, j2, intExtra, (byte) 1));
                                 break;
                         }
                     }
                 });
                 return;
             }
-        } else if (ib3.m11617y(longExtra) && d97.m5125s1(m11387a.f28967a).m5212M0(Long.valueOf(-longExtra)) == null) {
+        } else if (uc3.m28857y(longExtra) && ra7.m25539w1(m10088a.f25818a).m25636O0(Long.valueOf(-longExtra)) == null) {
             final byte b2 = 1;
-            Utilities.f50155e.m10678b(new Runnable() { // from class: u60
+            Utilities.f52011e.m31119b(new Runnable() { // from class: t70
                 @Override // java.lang.Runnable
                 public final void run() {
                     switch (b2) {
                         case 0:
-                            int i = AutoMessageHeardReceiver.f49838a;
-                            C0418i5 c0418i5 = m11387a;
-                            sb7 m24352a0 = sb7.m24352a0(c0418i5.f28967a);
+                            int i = AutoMessageHeardReceiver.f51699a;
+                            C0381h5 c0381h5 = m10088a;
+                            hd7 m10382b0 = hd7.m10382b0(c0381h5.f25818a);
                             long j = longExtra;
-                            AbstractC1097nl.m16739e3(new v60(c0418i5, m24352a0.m24468j0(j), intExtra2, j, intExtra, (byte) 0));
+                            AbstractC0361gm.m8909h3(new u70(c0381h5, m10382b0.m10501k0(j), intExtra2, j, intExtra, (byte) 0));
                             break;
                         default:
-                            int i2 = AutoMessageHeardReceiver.f49838a;
-                            C0418i5 c0418i52 = m11387a;
-                            sb7 m24352a02 = sb7.m24352a0(c0418i52.f28967a);
+                            int i2 = AutoMessageHeardReceiver.f51699a;
+                            C0381h5 c0381h52 = m10088a;
+                            hd7 m10382b02 = hd7.m10382b0(c0381h52.f25818a);
                             long j2 = longExtra;
-                            AbstractC1097nl.m16739e3(new v60(c0418i52, m24352a02.m24406Q(-j2), intExtra2, j2, intExtra, (byte) 1));
+                            AbstractC0361gm.m8909h3(new u70(c0381h52, m10382b02.m10439R(-j2), intExtra2, j2, intExtra, (byte) 1));
                             break;
                     }
                 }
             });
             return;
         }
-        d97.m5125s1(intExtra2).m5395r3(longExtra, intExtra, intExtra, 0, false, 0L, 0, true, 0);
-        d97.m5125s1(intExtra2).m5141B3(longExtra, 0L);
+        ra7.m25539w1(intExtra2).m25840w3(longExtra, intExtra, intExtra, 0, false, 0L, 0, true, 0);
+        ra7.m25539w1(intExtra2).m25585G3(longExtra, 0L);
     }
 }

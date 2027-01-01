@@ -1,39 +1,89 @@
-.class public abstract Lh8a;
+.class public final synthetic Lh8a;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
-# static fields
-.field public static final a:Landroid/content/SharedPreferences;
+# instance fields
+.field public final synthetic a:B
+
+.field public final synthetic b:Lorg/telegram/ui/SessionsActivity;
+
+.field public final synthetic c:Z
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public synthetic constructor <init>(Lorg/telegram/ui/SessionsActivity;ZB)V
+    .locals 0
 
     .line 1
-    sget-object v0, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
+    iput-byte p3, p0, Lh8a;->a:B
 
     .line 2
     .line 3
-    const-string v1, "mainconfig"
+    iput-object p1, p0, Lh8a;->b:Lorg/telegram/ui/SessionsActivity;
 
     .line 4
     .line 5
-    const/4 v2, 0x0
+    iput-boolean p2, p0, Lh8a;->c:Z
 
     .line 6
-    invoke-virtual {v0, v1, v2}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
-
     .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 8
     .line 9
-    move-result-object v0
-
     .line 10
-    sput-object v0, Lh8a;->a:Landroid/content/SharedPreferences;
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 2
+
+    .line 1
+    iget-byte v0, p0, Lh8a;->a:B
+
+    .line 2
+    .line 3
+    iget-boolean v1, p0, Lh8a;->c:Z
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Lh8a;->b:Lorg/telegram/ui/SessionsActivity;
+
+    .line 6
+    .line 7
+    packed-switch v0, :pswitch_data_0
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-virtual {p0, v1}, Lorg/telegram/ui/SessionsActivity;->x0(Z)V
 
     .line 11
     .line 12
+    .line 13
     return-void
+
+    .line 14
+    :pswitch_0
+    invoke-virtual {p0, v1}, Lorg/telegram/ui/SessionsActivity;->x0(Z)V
+
+    .line 15
+    .line 16
+    .line 17
+    return-void
+
+    .line 18
+    nop
+
+    .line 19
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

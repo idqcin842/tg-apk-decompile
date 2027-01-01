@@ -1,86 +1,165 @@
-.class public abstract Lgp;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public Lgp;
+.super Ljava/lang/Exception;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+
+# instance fields
+.field protected final mStatus:Lcom/google/android/gms/common/api/Status;
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+.end field
 
 
 # direct methods
-.method public static a(Landroid/app/Activity;)Landroid/window/OnBackInvokedDispatcher;
-    .locals 0
+.method public constructor <init>(Lcom/google/android/gms/common/api/Status;)V
+    .locals 5
 
     .line 1
-    invoke-virtual {p0}, Landroid/app/Activity;->getOnBackInvokedDispatcher()Landroid/window/OnBackInvokedDispatcher;
+    iget v0, p1, Lcom/google/android/gms/common/api/Status;->a:I
 
     .line 2
     .line 3
+    iget-object v1, p1, Lcom/google/android/gms/common/api/Status;->b:Ljava/lang/String;
+
     .line 4
-    move-result-object p0
-
     .line 5
-    return-object p0
-.end method
+    if-nez v1, :cond_0
 
-.method public static b(Ljava/lang/Object;Lmp;)Landroid/window/OnBackInvokedCallback;
-    .locals 2
-
-    .line 1
-    invoke-static {p1}, Lj$/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    .line 4
-    new-instance v0, Lfp;
-
-    .line 5
     .line 6
-    const/4 v1, 0x0
-
     .line 7
-    invoke-direct {v0, p1, v1}, Lfp;-><init>(Ljava/lang/Object;B)V
+    const-string v1, ""
 
     .line 8
     .line 9
-    .line 10
-    invoke-static {p0}, Llg;->b(Ljava/lang/Object;)Landroid/window/OnBackInvokedDispatcher;
+    :cond_0
+    invoke-static {v0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
+    .line 10
     .line 11
     .line 12
+    move-result-object v2
+
     .line 13
-    move-result-object p0
+    invoke-virtual {v2}, Ljava/lang/String;->length()I
 
     .line 14
-    const p1, 0xf4240
-
     .line 15
     .line 16
+    move-result v2
+
     .line 17
-    invoke-interface {p0, p1, v0}, Landroid/window/OnBackInvokedDispatcher;->registerOnBackInvokedCallback(ILandroid/window/OnBackInvokedCallback;)V
+    invoke-static {v1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
 
     .line 18
     .line 19
     .line 20
-    return-object v0
+    move-result-object v3
+
+    .line 21
+    add-int/lit8 v2, v2, 0x2
+
+    .line 22
+    .line 23
+    invoke-virtual {v3}, Ljava/lang/String;->length()I
+
+    .line 24
+    .line 25
+    .line 26
+    move-result v3
+
+    .line 27
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    .line 28
+    .line 29
+    add-int/2addr v2, v3
+
+    .line 30
+    invoke-direct {v4, v2}, Ljava/lang/StringBuilder;-><init>(I)V
+
+    .line 31
+    .line 32
+    .line 33
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 34
+    .line 35
+    .line 36
+    const-string v0, ": "
+
+    .line 37
+    .line 38
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 39
+    .line 40
+    .line 41
+    invoke-virtual {v4, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 42
+    .line 43
+    .line 44
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 45
+    .line 46
+    .line 47
+    move-result-object v0
+
+    .line 48
+    invoke-direct {p0, v0}, Ljava/lang/Exception;-><init>(Ljava/lang/String;)V
+
+    .line 49
+    .line 50
+    .line 51
+    iput-object p1, p0, Lgp;->mStatus:Lcom/google/android/gms/common/api/Status;
+
+    .line 52
+    .line 53
+    return-void
 .end method
 
-.method public static c(Ljava/lang/Object;Ljava/lang/Object;)V
+
+# virtual methods
+.method public getStatus()Lcom/google/android/gms/common/api/Status;
     .locals 0
 
     .line 1
-    check-cast p1, Landroid/window/OnBackInvokedCallback;
+    iget-object p0, p0, Lgp;->mStatus:Lcom/google/android/gms/common/api/Status;
 
     .line 2
     .line 3
-    invoke-static {p0}, Llg;->b(Ljava/lang/Object;)Landroid/window/OnBackInvokedDispatcher;
+    return-object p0
+.end method
+
+.method public getStatusCode()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lgp;->mStatus:Lcom/google/android/gms/common/api/Status;
+
+    .line 2
+    .line 3
+    iget p0, p0, Lcom/google/android/gms/common/api/Status;->a:I
 
     .line 4
     .line 5
-    .line 6
-    move-result-object p0
+    return p0
+.end method
 
-    .line 7
-    invoke-interface {p0, p1}, Landroid/window/OnBackInvokedDispatcher;->unregisterOnBackInvokedCallback(Landroid/window/OnBackInvokedCallback;)V
+.method public getStatusMessage()Ljava/lang/String;
+    .locals 0
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
 
-    .line 8
-    .line 9
-    .line 10
-    return-void
+    .line 1
+    iget-object p0, p0, Lgp;->mStatus:Lcom/google/android/gms/common/api/Status;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lcom/google/android/gms/common/api/Status;->b:Ljava/lang/String;
+
+    .line 4
+    .line 5
+    return-object p0
 .end method

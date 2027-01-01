@@ -1,31 +1,39 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class ogb {
+public final class ogb extends TLObject {
+    public int no_activity_days;
+    public rgb recipients;
+    public int shortcut_id;
 
     /* renamed from: a */
-    public final long f48961a;
+    public static ogb m18606a(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (ogb) TLObject.TLdeserialize("businessGreetingMessage", -451302485 != i ? null : new ogb(), inputSerializedData, i, z);
+    }
 
-    /* renamed from: b */
-    public final TLRPC.InputFile f48962b;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "businessGreetingMessage";
+    }
 
-    /* renamed from: c */
-    public final TLRPC.InputEncryptedFile f48963c;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.shortcut_id = inputSerializedData.readInt32(z);
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.recipients = (rgb) TLObject.TLdeserialize("businessRecipients", 554733559 != readInt32 ? null : new rgb(), inputSerializedData, readInt32, z);
+        this.no_activity_days = inputSerializedData.readInt32(z);
+    }
 
-    /* renamed from: d */
-    public final byte[] f48964d;
-
-    /* renamed from: e */
-    public final byte[] f48965e;
-
-    public ogb(long j, TLRPC.InputFile inputFile, TLRPC.InputEncryptedFile inputEncryptedFile, byte[] bArr, byte[] bArr2) {
-        this.f48961a = j;
-        this.f48962b = inputFile;
-        this.f48963c = inputEncryptedFile;
-        this.f48964d = bArr;
-        this.f48965e = bArr2;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-451302485);
+        outputSerializedData.writeInt32(this.shortcut_id);
+        this.recipients.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.no_activity_days);
     }
 }

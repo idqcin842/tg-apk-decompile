@@ -1,53 +1,25 @@
 package p000;
 
-import android.content.DialogInterface;
+import java.util.concurrent.CancellationException;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class ju5 implements DialogInterface.OnDismissListener {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public interface ju5 extends uu2 {
+    ke2 attachChild(ne2 ne2Var);
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f35140a;
+    void cancel(CancellationException cancellationException);
 
-    /* renamed from: b */
-    public final /* synthetic */ int f35141b;
+    CancellationException getCancellationException();
 
-    /* renamed from: c */
-    public final /* synthetic */ gja f35142c;
+    u6a getChildren();
 
-    /* renamed from: d */
-    public final /* synthetic */ Object f35143d;
+    hm3 invokeOnCompletion(hp4 hp4Var);
 
-    public /* synthetic */ ju5(gja gjaVar, Object obj, int i, byte b) {
-        this.f35140a = b;
-        this.f35142c = gjaVar;
-        this.f35143d = obj;
-        this.f35141b = i;
-    }
+    hm3 invokeOnCompletion(boolean z, boolean z2, hp4 hp4Var);
 
-    @Override // android.content.DialogInterface.OnDismissListener
-    public final void onDismiss(DialogInterface dialogInterface) {
-        byte b = this.f35140a;
-        int i = this.f35141b;
-        Object obj = this.f35143d;
-        gja gjaVar = this.f35142c;
-        switch (b) {
-            case 0:
-                av5 av5Var = (av5) gjaVar;
-                if (av5Var.f3623A1 == ((ou5) obj)) {
-                    av5Var.f3623A1 = null;
-                }
-                av5Var.mo1892k0(false);
-                av5Var.m1911y0(i);
-                break;
-            default:
-                qu7 qu7Var = (qu7) gjaVar;
-                qu7Var.f61141O1 = null;
-                if (((boolean[]) obj)[0]) {
-                    qu7Var.mo13793s0(false);
-                }
-                qu7Var.m22911L0(i);
-                break;
-        }
-    }
+    boolean isActive();
+
+    Object join(ju2 ju2Var);
+
+    boolean start();
 }

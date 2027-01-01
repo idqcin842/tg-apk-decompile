@@ -1,125 +1,58 @@
 package p000;
 
-import sun.misc.Unsafe;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* loaded from: classes.dex */
-public final class b0e extends g6c {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class b0e extends TLMethod {
+    public ArrayList<Integer> add_stories;
+    public int album_id;
+    public ArrayList<Integer> delete_stories;
+    private int flags;
+    public ArrayList<Integer> order;
+    public gub peer;
+    public String title;
 
-    /* renamed from: b */
-    public final /* synthetic */ byte f4124b;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ b0e(Unsafe unsafe, byte b) {
-        super(unsafe);
-        this.f4124b = b;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return qgc.m24796a(inputSerializedData, i, z);
     }
 
-    @Override // p000.g6c
-    /* renamed from: A */
-    public final double mo2076A(Object obj, long j) {
-        switch (this.f4124b) {
-        }
-        return Double.longBitsToDouble(this.f20686a.getLong(obj, j));
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "stories.updateAlbum";
     }
 
-    @Override // p000.g6c
-    /* renamed from: B */
-    public final byte mo2077B(long j, Object obj) {
-        switch (this.f4124b) {
-            case 0:
-                if (!d0e.f10884h) {
-                    break;
-                } else {
-                    break;
-                }
-            default:
-                if (!d0e.f10884h) {
-                    break;
-                } else {
-                    break;
-                }
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1582455222);
+        int flag = TLObject.setFlag(this.flags, 1, this.title != null);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.delete_stories != null);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 4, this.add_stories != null);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 8, this.order != null);
+        this.flags = flag4;
+        outputSerializedData.writeInt32(flag4);
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.album_id);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeString(this.title);
         }
-        return d0e.m4823n(j, obj);
-    }
-
-    @Override // p000.g6c
-    /* renamed from: m */
-    public final void mo2078m(Object obj, long j, double d) {
-        switch (this.f4124b) {
-            case 0:
-                this.f20686a.putLong(obj, j, Double.doubleToLongBits(d));
-                break;
-            default:
-                this.f20686a.putLong(obj, j, Double.doubleToLongBits(d));
-                break;
+        if (TLObject.hasFlag(this.flags, 2)) {
+            Vector.serializeInt(outputSerializedData, this.delete_stories);
         }
-    }
-
-    @Override // p000.g6c
-    /* renamed from: n */
-    public final void mo2079n(Object obj, long j, float f) {
-        byte b = this.f4124b;
-        int floatToIntBits = Float.floatToIntBits(f);
-        switch (b) {
-            case 0:
-                this.f20686a.putInt(obj, j, floatToIntBits);
-                break;
-            default:
-                this.f20686a.putInt(obj, j, floatToIntBits);
-                break;
+        if (TLObject.hasFlag(this.flags, 4)) {
+            Vector.serializeInt(outputSerializedData, this.add_stories);
         }
-    }
-
-    @Override // p000.g6c
-    /* renamed from: o */
-    public final void mo2080o(Object obj, long j, boolean z) {
-        switch (this.f4124b) {
-            case 0:
-                if (!d0e.f10884h) {
-                    d0e.m4814e(j, obj, z ? (byte) 1 : (byte) 0);
-                    break;
-                } else {
-                    d0e.m4811b(j, obj, z ? (byte) 1 : (byte) 0);
-                    break;
-                }
-            default:
-                if (!d0e.f10884h) {
-                    d0e.m4814e(j, obj, z ? (byte) 1 : (byte) 0);
-                    break;
-                } else {
-                    d0e.m4811b(j, obj, z ? (byte) 1 : (byte) 0);
-                    break;
-                }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            Vector.serializeInt(outputSerializedData, this.order);
         }
-    }
-
-    @Override // p000.g6c
-    /* renamed from: y */
-    public final boolean mo2081y(long j, Object obj) {
-        switch (this.f4124b) {
-            case 0:
-                if (d0e.f10884h) {
-                    if (d0e.m4822m(j, obj) == 0) {
-                    }
-                } else if (d0e.m4823n(j, obj) == 0) {
-                }
-                break;
-            default:
-                if (d0e.f10884h) {
-                    if (d0e.m4822m(j, obj) == 0) {
-                    }
-                } else if (d0e.m4823n(j, obj) == 0) {
-                }
-                break;
-        }
-        return true;
-    }
-
-    @Override // p000.g6c
-    /* renamed from: z */
-    public final float mo2082z(long j, Object obj) {
-        switch (this.f4124b) {
-        }
-        return Float.intBitsToFloat(this.f20686a.getInt(obj, j));
     }
 }

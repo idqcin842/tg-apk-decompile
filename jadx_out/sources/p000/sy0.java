@@ -1,45 +1,56 @@
 package p000;
 
-import android.animation.ObjectAnimator;
+import android.os.Build;
+import java.util.Locale;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class sy0 implements vy0 {
+public abstract class sy0 {
 
     /* renamed from: a */
-    public long f68569a;
+    public static final /* synthetic */ int f70664a = 0;
 
-    public sy0(w07 w07Var) {
-        this.f68569a = w07.m28783B0(w07Var.f78764k);
-        w07Var.m29052f1();
-    }
-
-    @Override // p000.vy0
-    /* renamed from: H */
-    public final void mo11801H(wy0 wy0Var, gy0 gy0Var, hy0 hy0Var, C1629uw c1629uw) {
-        ObjectAnimator ofFloat = ObjectAnimator.ofFloat(wy0Var, wy0.IN_OUT_OFFSET_Y2, wy0Var.getHeight());
-        ofFloat.setDuration(175L);
-        ofFloat.setInterpolator(mo3.f42933c);
-        ofFloat.addListener(new C1565t5(gy0Var, hy0Var, false, (byte) 7));
-        ofFloat.addUpdateListener(new C1543sk(c1629uw, wy0Var, (byte) 4));
-        ofFloat.start();
+    static {
+        if (Build.VERSION.SDK_INT >= 30) {
+            uga.m29087g(30);
+            uga.m29087g(31);
+            uga.m29087g(33);
+            uga.m29087g(1000000);
+        }
     }
 
     /* renamed from: a */
-    public final boolean m25147a(we6 we6Var) {
-        return we6Var.f20187b == this.f68569a && pf5.m21775c(we6Var);
-    }
-
-    @Override // p000.vy0
-    /* renamed from: e */
-    public final void mo11812e(wy0 wy0Var, gy0 gy0Var, cs0 cs0Var, d22 d22Var) {
-        wy0Var.setInOutOffset(wy0Var.getMeasuredHeight());
-        d22Var.accept(Float.valueOf(wy0Var.getTranslationY()));
-        ObjectAnimator ofFloat = ObjectAnimator.ofFloat(wy0Var, wy0.IN_OUT_OFFSET_Y2, 0.0f);
-        ofFloat.setDuration(this.f68569a);
-        ofFloat.setInterpolator(mo3.f42934d);
-        ofFloat.addListener(new C1565t5(gy0Var, cs0Var, false, (byte) 6));
-        ofFloat.addUpdateListener(new C1543sk(d22Var, wy0Var, (byte) 5));
-        ofFloat.start();
+    public static final boolean m27373a() {
+        int i = Build.VERSION.SDK_INT;
+        if (i >= 33) {
+            return true;
+        }
+        if (i >= 32) {
+            String str = Build.VERSION.CODENAME;
+            str.getClass();
+            if (!"REL".equals(str)) {
+                Locale locale = Locale.ROOT;
+                String upperCase = str.toUpperCase(locale);
+                upperCase.getClass();
+                Integer num = upperCase.equals("BAKLAVA") ? r1 : null;
+                String upperCase2 = "Tiramisu".toUpperCase(locale);
+                upperCase2.getClass();
+                r1 = upperCase2.equals("BAKLAVA") ? 0 : null;
+                if (num != null) {
+                    if (r1 == null || num.intValue() >= r1.intValue()) {
+                        return true;
+                    }
+                } else if (r1 == null) {
+                    String upperCase3 = str.toUpperCase(locale);
+                    upperCase3.getClass();
+                    String upperCase4 = "Tiramisu".toUpperCase(locale);
+                    upperCase4.getClass();
+                    if (upperCase3.compareTo(upperCase4) >= 0) {
+                        return true;
+                    }
+                }
+            }
+        }
+        return false;
     }
 }

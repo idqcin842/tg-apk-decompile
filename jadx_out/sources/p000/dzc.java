@@ -1,46 +1,24 @@
 package p000;
 
-import android.view.DisplayCutout;
-import android.view.WindowInsets;
-import p003j$.util.Objects;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public class dzc extends czc {
-    public dzc(kzc kzcVar, WindowInsets windowInsets) {
-        super(kzcVar, windowInsets);
-    }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public abstract class dzc extends TLObject {
+    public int cache_time;
+    public int flags;
+    public boolean gallery;
+    public String next_offset;
+    public long query_id;
+    public eqb switch_pm;
+    public fqb switch_webview;
+    public ArrayList<wfb> results = new ArrayList<>();
+    public ArrayList<ioc> users = new ArrayList<>();
 
-    @Override // p000.hzc
-    /* renamed from: a */
-    public kzc mo6054a() {
-        return kzc.m14537h(null, this.f7229c.consumeDisplayCutout());
-    }
-
-    @Override // p000.hzc
-    /* renamed from: e */
-    public qk3 mo6055e() {
-        DisplayCutout displayCutout = this.f7229c.getDisplayCutout();
-        if (displayCutout == null) {
-            return null;
-        }
-        return new qk3(displayCutout);
-    }
-
-    @Override // p000.bzc, p000.hzc
-    public boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof dzc)) {
-            return false;
-        }
-        dzc dzcVar = (dzc) obj;
-        return Objects.equals(this.f7229c, dzcVar.f7229c) && Objects.equals(this.f7233g, dzcVar.f7233g) && bzc.m3386B(this.f7234h, dzcVar.f7234h);
-    }
-
-    @Override // p000.hzc
-    public int hashCode() {
-        return this.f7229c.hashCode();
+    public static dzc TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (dzc) TLObject.TLdeserialize("messages.BotResults", i != -1803769784 ? i != -858565059 ? i != -534646026 ? null : new ezc() : new TLRPC.TL_messages_botResults_layer71() : new fzc(), inputSerializedData, i, z);
     }
 }

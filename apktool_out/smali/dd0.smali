@@ -1,462 +1,167 @@
-.class public abstract Ldd0;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Ldd0;
+.super La4;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Ldd0;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # instance fields
-.field protected final currentAccount:I
+.field public a:Ljava/lang/String;
 
-.field private parentAccountInstance:Li5;
+.field public b:Ljava/lang/String;
+
+.field public c:Ljava/lang/String;
+
+.field public d:Ljava/lang/String;
+
+.field public e:Ljava/lang/String;
+
+.field public f:Ljava/lang/String;
+
+.field public h:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(I)V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lh7h;
 
     .line 2
     .line 3
+    const/4 v1, 0x2
+
     .line 4
-    invoke-static {p1}, Li5;->a(I)Li5;
+    invoke-direct {v0, v1}, Lh7h;-><init>(B)V
 
     .line 5
     .line 6
     .line 7
-    move-result-object v0
+    sput-object v0, Ldd0;->CREATOR:Landroid/os/Parcelable$Creator;
 
     .line 8
-    iput-object v0, p0, Ldd0;->parentAccountInstance:Li5;
-
     .line 9
-    .line 10
-    iput p1, p0, Ldd0;->currentAccount:I
-
-    .line 11
-    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final getAccountInstance()Li5;
-    .locals 0
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 2
 
     .line 1
-    iget-object p0, p0, Ldd0;->parentAccountInstance:Li5;
+    const/16 p2, 0x4f45
 
     .line 2
     .line 3
-    return-object p0
-.end method
-
-.method public final getAppGlobalConfig()Lqr;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Ldd0;->getMessagesController()Ld97;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    iget-object p0, p0, Ld97;->n4:Lqr;
-
-    .line 6
-    .line 7
-    return-object p0
-.end method
-
-.method public final getColorPalette()Lq48;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ldd0;->parentAccountInstance:Li5;
-
-    .line 2
-    .line 3
-    iget p0, p0, Li5;->a:I
+    invoke-static {p1, p2}, Lkjh;->r(Landroid/os/Parcel;I)I
 
     .line 4
     .line 5
-    invoke-static {p0}, Lq48;->e(I)Lq48;
-
     .line 6
+    move-result p2
+
     .line 7
+    const/4 v0, 0x2
+
     .line 8
-    move-result-object p0
+    iget-object v1, p0, Ldd0;->a:Ljava/lang/String;
 
     .line 9
-    return-object p0
-.end method
-
-.method public final getConnectionsManager()Lorg/telegram/tgnet/ConnectionsManager;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ldd0;->parentAccountInstance:Li5;
-
-    .line 2
-    .line 3
-    iget p0, p0, Li5;->a:I
-
-    .line 4
-    .line 5
-    invoke-static {p0}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    return-object p0
-.end method
-
-.method public final getContactsController()Lvs2;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ldd0;->parentAccountInstance:Li5;
-
-    .line 2
-    .line 3
-    iget p0, p0, Li5;->a:I
-
-    .line 4
-    .line 5
-    invoke-static {p0}, Lvs2;->r(I)Lvs2;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    return-object p0
-.end method
-
-.method public final getDownloadController()Lyl3;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ldd0;->parentAccountInstance:Li5;
-
-    .line 2
-    .line 3
-    iget p0, p0, Li5;->a:I
-
-    .line 4
-    .line 5
-    invoke-static {p0}, Lyl3;->q(I)Lyl3;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    return-object p0
-.end method
-
-.method public final getFileLoader()Lb84;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ldd0;->parentAccountInstance:Li5;
-
-    .line 2
-    .line 3
-    iget p0, p0, Li5;->a:I
-
-    .line 4
-    .line 5
-    invoke-static {p0}, Lb84;->H(I)Lb84;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    return-object p0
-.end method
-
-.method public final getFileRefController()La94;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ldd0;->parentAccountInstance:Li5;
-
-    .line 2
-    .line 3
-    iget p0, p0, Li5;->a:I
-
-    .line 4
-    .line 5
-    invoke-static {p0}, La94;->n(I)La94;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    return-object p0
-.end method
-
-.method public final getLocationController()Lm96;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ldd0;->parentAccountInstance:Li5;
-
-    .line 2
-    .line 3
-    iget p0, p0, Li5;->a:I
-
-    .line 4
-    .line 5
-    invoke-static {p0}, Lm96;->f(I)Lm96;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    return-object p0
-.end method
-
-.method public final getMediaDataController()Lho6;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ldd0;->parentAccountInstance:Li5;
-
-    .line 2
-    .line 3
-    iget p0, p0, Li5;->a:I
-
-    .line 4
-    .line 5
-    invoke-static {p0}, Lho6;->d0(I)Lho6;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    return-object p0
-.end method
-
-.method public final getMemberRequestsController()Lvw6;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ldd0;->parentAccountInstance:Li5;
-
-    .line 2
-    .line 3
-    iget p0, p0, Li5;->a:I
-
-    .line 4
-    .line 5
-    invoke-static {p0}, Lvw6;->a(I)Lvw6;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    return-object p0
-.end method
-
-.method public final getMessagesController()Ld97;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ldd0;->parentAccountInstance:Li5;
-
-    .line 2
-    .line 3
-    iget p0, p0, Li5;->a:I
-
-    .line 4
-    .line 5
-    invoke-static {p0}, Ld97;->s1(I)Ld97;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    return-object p0
-.end method
-
-.method public final getMessagesStorage()Lsb7;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ldd0;->parentAccountInstance:Li5;
-
-    .line 2
-    .line 3
-    iget p0, p0, Li5;->a:I
-
-    .line 4
-    .line 5
-    invoke-static {p0}, Lsb7;->a0(I)Lsb7;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    return-object p0
-.end method
-
-.method public final getNotificationCenter()Lzk7;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ldd0;->parentAccountInstance:Li5;
-
-    .line 2
-    .line 3
-    iget p0, p0, Li5;->a:I
-
-    .line 4
-    .line 5
-    invoke-static {p0}, Lzk7;->f(I)Lzk7;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    return-object p0
-.end method
-
-.method public final getNotificationsController()Lxm7;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ldd0;->parentAccountInstance:Li5;
-
-    .line 2
-    .line 3
-    iget p0, p0, Li5;->a:I
-
-    .line 4
-    .line 5
-    invoke-static {p0}, Lxm7;->n(I)Lxm7;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    return-object p0
-.end method
-
-.method public final getSecretChatHelper()Lkv9;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ldd0;->parentAccountInstance:Li5;
-
-    .line 2
-    .line 3
-    iget p0, p0, Li5;->a:I
-
-    .line 4
-    .line 5
-    invoke-static {p0}, Lkv9;->i(I)Lkv9;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    return-object p0
-.end method
-
-.method public final getSendMessagesHelper()Lh5a;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ldd0;->parentAccountInstance:Li5;
-
-    .line 2
-    .line 3
-    iget p0, p0, Li5;->a:I
-
-    .line 4
-    .line 5
-    invoke-static {p0}, Lh5a;->B(I)Lh5a;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    return-object p0
-.end method
-
-.method public final getStatsController()Lhya;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ldd0;->parentAccountInstance:Li5;
-
-    .line 2
-    .line 3
-    iget p0, p0, Li5;->a:I
-
-    .line 4
-    .line 5
-    invoke-static {p0}, Lhya;->c(I)Lhya;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    return-object p0
-.end method
-
-.method public final getUserConfig()Le7c;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ldd0;->parentAccountInstance:Li5;
-
-    .line 2
-    .line 3
-    iget p0, p0, Li5;->a:I
-
-    .line 4
-    .line 5
-    invoke-static {p0}, Le7c;->h(I)Le7c;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    return-object p0
+    .line 10
+    invoke-static {p1, v0, v1}, Lkjh;->l(Landroid/os/Parcel;ILjava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    const/4 v0, 0x3
+
+    .line 14
+    iget-object v1, p0, Ldd0;->b:Ljava/lang/String;
+
+    .line 15
+    .line 16
+    invoke-static {p1, v0, v1}, Lkjh;->l(Landroid/os/Parcel;ILjava/lang/String;)V
+
+    .line 17
+    .line 18
+    .line 19
+    const/4 v0, 0x4
+
+    .line 20
+    iget-object v1, p0, Ldd0;->c:Ljava/lang/String;
+
+    .line 21
+    .line 22
+    invoke-static {p1, v0, v1}, Lkjh;->l(Landroid/os/Parcel;ILjava/lang/String;)V
+
+    .line 23
+    .line 24
+    .line 25
+    const/4 v0, 0x5
+
+    .line 26
+    iget-object v1, p0, Ldd0;->d:Ljava/lang/String;
+
+    .line 27
+    .line 28
+    invoke-static {p1, v0, v1}, Lkjh;->l(Landroid/os/Parcel;ILjava/lang/String;)V
+
+    .line 29
+    .line 30
+    .line 31
+    const/4 v0, 0x6
+
+    .line 32
+    iget-object v1, p0, Ldd0;->e:Ljava/lang/String;
+
+    .line 33
+    .line 34
+    invoke-static {p1, v0, v1}, Lkjh;->l(Landroid/os/Parcel;ILjava/lang/String;)V
+
+    .line 35
+    .line 36
+    .line 37
+    const/4 v0, 0x7
+
+    .line 38
+    iget-object v1, p0, Ldd0;->f:Ljava/lang/String;
+
+    .line 39
+    .line 40
+    invoke-static {p1, v0, v1}, Lkjh;->l(Landroid/os/Parcel;ILjava/lang/String;)V
+
+    .line 41
+    .line 42
+    .line 43
+    const/16 v0, 0x8
+
+    .line 44
+    .line 45
+    iget-object p0, p0, Ldd0;->h:Ljava/lang/String;
+
+    .line 46
+    .line 47
+    invoke-static {p1, v0, p0}, Lkjh;->l(Landroid/os/Parcel;ILjava/lang/String;)V
+
+    .line 48
+    .line 49
+    .line 50
+    invoke-static {p1, p2}, Lkjh;->s(Landroid/os/Parcel;I)V
+
+    .line 51
+    .line 52
+    .line 53
+    return-void
 .end method

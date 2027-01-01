@@ -1,42 +1,60 @@
 .class public final Lk83;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 3
+# instance fields
+.field public a:I
+
+.field public b:Z
+
+.field public c:I
+
+.field public d:I
+
+
+# virtual methods
+.method public final declared-synchronized a()V
+    .locals 1
 
     .line 1
-    invoke-static {}, Lj83;->c()V
+    monitor-enter p0
 
     .line 2
+    :try_start_0
+    iget v0, p0, Lk83;->d:I
+
     .line 3
     .line 4
-    sget-object v0, Lbl5;->b:Lzk5;
+    add-int/lit8 v0, v0, 0x1
 
     .line 5
     .line 6
-    sget-object v0, Ln69;->e:Ln69;
+    iput v0, p0, Lk83;->d:I
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 7
     .line 8
-    new-instance v1, Landroid/media/RouteDiscoveryPreference$Builder;
+    monitor-exit p0
 
     .line 9
+    return-void
+
     .line 10
-    const/4 v2, 0x0
+    :goto_0
+    :try_start_1
+    monitor-exit p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     .line 11
-    invoke-direct {v1, v0, v2}, Landroid/media/RouteDiscoveryPreference$Builder;-><init>(Ljava/util/List;Z)V
+    throw v0
 
     .line 12
-    .line 13
-    .line 14
-    invoke-virtual {v1}, Landroid/media/RouteDiscoveryPreference$Builder;->build()Landroid/media/RouteDiscoveryPreference;
+    :catchall_0
+    move-exception v0
 
-    .line 15
-    .line 16
-    .line 17
-    return-void
+    .line 13
+    goto :goto_0
 .end method

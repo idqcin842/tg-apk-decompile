@@ -1,64 +1,22 @@
 package p000;
 
-import android.os.Handler;
-import android.os.Looper;
-import android.os.Message;
-import android.util.Log;
-import org.telegram.messenger.WearAuthListenerService;
+import java.util.Iterator;
+import java.util.LinkedHashMap;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class d3f extends Handler {
+public final class d3f {
 
     /* renamed from: a */
-    public boolean f11125a;
-
-    /* renamed from: b */
-    public final k0f f11126b;
-
-    /* renamed from: c */
-    public final /* synthetic */ WearAuthListenerService f11127c;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public d3f(WearAuthListenerService wearAuthListenerService, Looper looper) {
-        super(looper);
-        this.f11127c = wearAuthListenerService;
-        this.f11126b = new k0f();
-    }
+    public final LinkedHashMap f10639a = new LinkedHashMap();
 
     /* renamed from: a */
-    public final synchronized void m4916a(String str) {
-        if (this.f11125a) {
-            if (Log.isLoggable("WearableLS", 2)) {
-                Log.v("WearableLS", "unbindService: " + str + ", " + String.valueOf(this.f11127c.f50171a));
-            }
-            try {
-                this.f11127c.unbindService(this.f11126b);
-            } catch (RuntimeException e) {
-                Log.e("WearableLS", "Exception when unbinding from local service", e);
-            }
-            this.f11125a = false;
+    public final void m4413a() {
+        LinkedHashMap linkedHashMap = this.f10639a;
+        Iterator it = linkedHashMap.values().iterator();
+        while (it.hasNext()) {
+            ((z2f) it.next()).m33475a();
         }
-    }
-
-    @Override // android.os.Handler
-    public final void dispatchMessage(Message message) {
-        synchronized (this) {
-            if (!this.f11125a) {
-                if (Log.isLoggable("WearableLS", 2)) {
-                    Log.v("WearableLS", "bindService: ".concat(String.valueOf(this.f11127c.f50171a)));
-                }
-                WearAuthListenerService wearAuthListenerService = this.f11127c;
-                wearAuthListenerService.bindService(wearAuthListenerService.f50174d, this.f11126b, 1);
-                this.f11125a = true;
-            }
-        }
-        try {
-            super.dispatchMessage(message);
-        } finally {
-            if (!hasMessages(0)) {
-                m4916a("dispatch");
-            }
-        }
+        linkedHashMap.clear();
     }
 }

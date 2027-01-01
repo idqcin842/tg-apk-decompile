@@ -1,50 +1,40 @@
 package p000;
 
-import android.graphics.Point;
-import android.view.View;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLEnum;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class fac implements View.OnLayoutChangeListener {
+public enum fac implements TLEnum {
+    inputReportReasonChildAbuse(-1376497949),
+    /* JADX INFO: Fake field, exist only in values array */
+    inputReportReasonCopyright(-1685456582),
+    /* JADX INFO: Fake field, exist only in values array */
+    inputReportReasonFake(-170010905),
+    inputReportReasonGeoIrrelevant(-606798099),
+    inputReportReasonIllegalDrugs(177124030),
+    /* JADX INFO: Fake field, exist only in values array */
+    inputReportReasonOther(-1041980751),
+    inputReportReasonPersonalDetails(-1631091139),
+    inputReportReasonPornography(777640226),
+    inputReportReasonSpam(1490799288),
+    inputReportReasonViolence(505595789);
 
-    /* renamed from: a */
-    public Boolean f17920a;
+    private final int constructor;
 
-    /* renamed from: b */
-    public boolean f17921b;
-
-    /* renamed from: c */
-    public final /* synthetic */ efb f17922c;
-
-    public fac(efb efbVar, View view) {
-        this.f17922c = efbVar;
-        dma dmaVar = new dma((Object) view, (hg4) dma.f13194p, 0.0f);
-        efbVar.f15401c = dmaVar;
-        dmaVar.f13213m.m6743a(1.0f);
-        ((dma) efbVar.f15401c).f13213m.m6744b(350.0f);
+    fac(int i) {
+        this.constructor = i;
     }
 
-    @Override // android.view.View.OnLayoutChangeListener
-    public final void onLayoutChange(View view, int i, int i2, int i3, int i4, int i5, int i6, int i7, int i8) {
-        Point point = AbstractC1097nl.f46119q;
-        boolean z = point.x > point.y;
-        Boolean bool = this.f17920a;
-        if (bool == null || bool.booleanValue() != z) {
-            this.f17920a = Boolean.valueOf(z);
-            this.f17921b = true;
-        }
-        if (i6 == 0 || i6 == i2 || this.f17921b) {
-            this.f17921b = false;
-            return;
-        }
-        efb efbVar = this.f17922c;
-        ((dma) efbVar.f15401c).m5800d();
-        if (view.getVisibility() != 0) {
-            view.setTranslationY(0.0f);
-            return;
-        }
-        ((dma) efbVar.f15401c).f13213m.f15878i = 0.0d;
-        view.setTranslationY((i6 - i2) + 0.0f);
-        ((dma) efbVar.f15401c).m5804h();
+    @Override // org.telegram.tgnet.TLEnum
+    /* renamed from: is */
+    public final /* synthetic */ boolean mo2051is(TLObject tLObject) {
+        return lbb.m15359d(this, tLObject);
+    }
+
+    @Override // org.telegram.tgnet.TLEnum
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(this.constructor);
     }
 }

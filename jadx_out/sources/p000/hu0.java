@@ -1,61 +1,29 @@
 package p000;
 
-import android.animation.ValueAnimator;
+import android.content.Context;
+import android.graphics.Point;
+import android.view.View;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class hu0 implements ValueAnimator.AnimatorUpdateListener {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class hu0 extends tm0 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f28135a;
+    /* renamed from: s */
+    public final /* synthetic */ lu0 f28175s;
 
-    /* renamed from: b */
-    public final /* synthetic */ ju0 f28136b;
-
-    public /* synthetic */ hu0(ju0 ju0Var, byte b) {
-        this.f28135a = b;
-        this.f28136b = ju0Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public hu0(lu0 lu0Var, Context context, s7e s7eVar) {
+        super(context, s7eVar);
+        this.f28175s = lu0Var;
     }
 
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        byte b = this.f28135a;
-        ju0 ju0Var = this.f28136b;
-        switch (b) {
-            case 0:
-                lu0 lu0Var = ju0Var.f35122H;
-                lu0Var.f40346b.setTranslationY(((Float) valueAnimator.getAnimatedValue()).floatValue());
-                lu0Var.mo2094b0();
-                lu0Var.mo10407j0(lu0Var.f40346b.getTranslationY());
-                ju0Var.invalidate();
-                break;
-            case 1:
-                float floatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                ju0Var.f35119E = floatValue;
-                lu0 lu0Var2 = ju0Var.f35122H;
-                lu0Var2.f40346b.setTranslationX(floatValue);
-                lu0Var2.f40349c.invalidate();
-                break;
-            case 2:
-                float floatValue2 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                ju0Var.f35119E = floatValue2;
-                lu0 lu0Var3 = ju0Var.f35122H;
-                lu0Var3.f40346b.setTranslationX(floatValue2);
-                lu0Var3.f40349c.invalidate();
-                break;
-            case 3:
-                float floatValue3 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                lu0 lu0Var4 = ju0Var.f35122H;
-                lu0Var4.f40339Y.setAlpha(lu0Var4.f40370n0 ? (int) (lu0Var4.f40371o0 * floatValue3) : 0);
-                break;
-            default:
-                lu0 lu0Var5 = ju0Var.f35122H;
-                cu0 cu0Var = lu0Var5.f40349c;
-                if (cu0Var != null) {
-                    cu0Var.invalidate();
-                }
-                lu0Var5.mo2094b0();
-                break;
+    @Override // p000.tm0, android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        if (!this.f28175s.f41662i0 && AbstractC0361gm.m8833T1() && !AbstractC0361gm.f23026E && !AbstractC0361gm.m8828S1()) {
+            Point point = AbstractC0361gm.f23080q;
+            i = View.MeasureSpec.makeMeasureSpec((int) (Math.min(point.x, point.y) * 0.8f), TLObject.FLAG_30);
         }
+        super.onMeasure(i, i2);
     }
 }

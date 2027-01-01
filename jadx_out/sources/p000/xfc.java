@@ -1,53 +1,35 @@
 package p000;
 
-import android.animation.ValueAnimator;
-import android.view.ViewTreeObserver;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class xfc implements ViewTreeObserver.OnPreDrawListener {
+public final class xfc extends TLObject {
+    public double current;
+    public double previous;
 
     /* renamed from: a */
-    public final /* synthetic */ float f83683a;
-
-    /* renamed from: b */
-    public final /* synthetic */ float f83684b;
-
-    /* renamed from: c */
-    public final /* synthetic */ zfc f83685c;
-
-    public xfc(zfc zfcVar, float f, float f2) {
-        this.f83685c = zfcVar;
-        this.f83683a = f;
-        this.f83684b = f2;
+    public static xfc m31949a(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (xfc) TLObject.TLdeserialize("statsAbsValueAndPrev", -884757282 != i ? null : new xfc(), inputSerializedData, i, z);
     }
 
-    @Override // android.view.ViewTreeObserver.OnPreDrawListener
-    public final boolean onPreDraw() {
-        zfc zfcVar = this.f83685c;
-        if (zfcVar.f90106Q) {
-            zfcVar.f90103N = false;
-            zfcVar.requestLayout();
-            return false;
-        }
-        ValueAnimator valueAnimator = zfcVar.f90122e0;
-        if (valueAnimator != null) {
-            valueAnimator.cancel();
-        }
-        ValueAnimator ofFloat = ValueAnimator.ofFloat(zfcVar.f90100K, 0.0f);
-        zfcVar.f90122e0 = ofFloat;
-        ofFloat.addUpdateListener(zfcVar.f90124f0);
-        zfcVar.f90122e0.setDuration(300L);
-        zfcVar.f90122e0.start();
-        float measuredWidth = this.f83683a - ((zfcVar.getMeasuredWidth() - (zfcVar.getMeasuredWidth() * 0.23f)) / 2.0f);
-        float measuredHeight = this.f83684b - ((zfcVar.getMeasuredHeight() - (zfcVar.getMeasuredHeight() * 0.23f)) / 2.0f);
-        zfcVar.getViewTreeObserver().removeOnPreDrawListener(this);
-        zfcVar.setTranslationX(measuredWidth);
-        zfcVar.setTranslationY(measuredHeight);
-        zfcVar.setScaleX(0.23f);
-        zfcVar.setScaleY(0.23f);
-        zfcVar.animate().setListener(null).cancel();
-        zfcVar.animate().setListener(new m1b(this, (byte) 24)).scaleX(1.0f).scaleY(1.0f).translationX(0.0f).translationY(0.0f).alpha(1.0f).setDuration(300L).setStartDelay(0L).setInterpolator(d03.f10808f).start();
-        return false;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "statsAbsValueAndPrev";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.current = inputSerializedData.readDouble(z);
+        this.previous = inputSerializedData.readDouble(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-884757282);
+        outputSerializedData.writeDouble(this.current);
+        outputSerializedData.writeDouble(this.previous);
     }
 }

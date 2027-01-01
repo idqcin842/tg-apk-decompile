@@ -3,9 +3,9 @@ package com.google.android.recaptcha.internal;
 import java.util.Iterator;
 import java.util.List;
 import java.util.RandomAccess;
-import p000.bve;
+import p000.oag;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 final class zzui {
     public static final /* synthetic */ int zza = 0;
@@ -158,7 +158,7 @@ final class zzui {
         }
         int zzA = zzqv.zzA(i2);
         int zza2 = ((zztd) obj).zza();
-        return bve.m3323a(zza2, zza2, zzA);
+        return oag.m18515n(zza2, zza2, zzA);
     }
 
     public static int zzi(List list) {

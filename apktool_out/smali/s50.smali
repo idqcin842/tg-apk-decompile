@@ -1,20 +1,91 @@
-.class public abstract Ls50;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Ls50;
+.super Ljava/lang/Exception;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+
+# instance fields
+.field public final a:Z
+
+.field public final b:Lnl4;
 
 
 # direct methods
-.method public static a(Landroid/hardware/biometrics/BiometricPrompt$AuthenticationResult;)I
-    .locals 0
+.method public constructor <init>(IIIILnl4;ZLo20;)V
+    .locals 2
 
     .line 1
-    invoke-virtual {p0}, Landroid/hardware/biometrics/BiometricPrompt$AuthenticationResult;->getAuthenticationType()I
+    const-string v0, "AudioTrack init failed 0 Config("
 
     .line 2
     .line 3
-    .line 4
-    move-result p0
+    const-string v1, ", "
 
+    .line 4
     .line 5
-    return p0
+    invoke-static {v0, p1, v1, p2, v1}, Lpp2;->o(Ljava/lang/String;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p1
+
+    .line 9
+    const-string p2, ") "
+
+    .line 10
+    .line 11
+    invoke-static {p1, p3, v1, p4, p2}, Lpp2;->v(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    invoke-virtual {p1, p5}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 15
+    .line 16
+    .line 17
+    if-eqz p6, :cond_0
+
+    .line 18
+    .line 19
+    const-string p2, " (recoverable)"
+
+    .line 20
+    .line 21
+    goto :goto_0
+
+    .line 22
+    :cond_0
+    const-string p2, ""
+
+    .line 23
+    .line 24
+    :goto_0
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 25
+    .line 26
+    .line 27
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object p1
+
+    .line 31
+    invoke-direct {p0, p1, p7}, Ljava/lang/Exception;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 32
+    .line 33
+    .line 34
+    iput-boolean p6, p0, Ls50;->a:Z
+
+    .line 35
+    .line 36
+    iput-object p5, p0, Ls50;->b:Lnl4;
+
+    .line 37
+    .line 38
+    return-void
 .end method

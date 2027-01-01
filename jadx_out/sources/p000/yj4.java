@@ -1,174 +1,135 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.Color;
-import android.graphics.ColorFilter;
-import android.graphics.LinearGradient;
-import android.graphics.Matrix;
-import android.graphics.Paint;
-import android.graphics.Rect;
-import android.graphics.Shader;
-import android.graphics.drawable.Drawable;
-import android.util.SparseArray;
-import android.view.View;
-import java.util.ArrayList;
-import org.telegram.messenger.web.R;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class yj4 extends Drawable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class yj4 implements tj4 {
 
+    /* renamed from: a */
+    public final /* synthetic */ vk9 f90014a;
+
+    /* renamed from: b */
+    public final /* synthetic */ p33 f90015b;
+
+    public yj4(vk9 vk9Var, p33 p33Var) {
+        this.f90014a = vk9Var;
+        this.f90015b = p33Var;
+    }
+
+    /* JADX WARN: Can't wrap try/catch for region: R(9:0|1|(5:(2:3|(9:5|6|7|(1:(1:(1:(5:12|13|14|15|16)(2:22|23))(2:24|25))(2:26|27))(2:38|39)|28|30|31|(3:33|15|16)|34))|30|31|(0)|34)|45|6|7|(0)(0)|28|(1:(0))) */
+    /* JADX WARN: Code restructure failed: missing block: B:40:0x005b, code lost:
+    
+        if (r10.mo11249j(r9, r0) != r6) goto L27;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:41:0x0081, code lost:
+    
+        r9 = move-exception;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:42:0x0082, code lost:
+    
+        r10 = new p000.fbe(r9);
+        r9 = r8.f90015b;
+        r0.f86201d = r9;
+        r0.f86202e = null;
+        r0.f86199b = 2;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:43:0x0096, code lost:
+    
+        if (p000.y7h.m32719a(r10, r9, r9, r0) == r6) goto L40;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:44:?, code lost:
+    
+        throw r9;
+     */
+    /* JADX WARN: Removed duplicated region for block: B:33:0x0074  */
+    /* JADX WARN: Removed duplicated region for block: B:38:0x004c  */
+    /* JADX WARN: Removed duplicated region for block: B:9:0x0024  */
+    @Override // p000.tj4
     /* renamed from: j */
-    public static pcb f87446j;
-
-    /* renamed from: k */
-    public static final int[] f87447k = {7322096, 16766590, 13338331, 9367192, 16749490, 16478047};
-
-    /* renamed from: l */
-    public static final SparseArray f87448l;
-
-    /* renamed from: a */
-    public final pcb f87449a;
-
-    /* renamed from: b */
-    public LinearGradient f87450b;
-
-    /* renamed from: e */
-    public int f87453e;
-
-    /* renamed from: f */
-    public final Paint f87454f;
-
-    /* renamed from: g */
-    public final Paint f87455g;
-
-    /* renamed from: h */
-    public int[] f87456h;
-
-    /* renamed from: c */
-    public final Matrix f87451c = new Matrix();
-
-    /* renamed from: d */
-    public final ArrayList f87452d = new ArrayList();
-
-    /* renamed from: i */
-    public int f87457i = -1;
-
-    static {
-        SparseArray sparseArray = new SparseArray();
-        f87448l = sparseArray;
-        sparseArray.put(7322096, new int[]{-16687423, -11814913});
-        sparseArray.put(16766590, new int[]{-1419264, -9380});
-        sparseArray.put(13338331, new int[]{-6014789, -1737985});
-        sparseArray.put(9367192, new int[]{-15617007, -6823116});
-        sparseArray.put(16749490, new int[]{-1826470, -34407});
-        sparseArray.put(16478047, new int[]{-3795707, -36532});
-    }
-
-    public yj4(int i) {
-        pcb pcbVar = f87446j;
-        if (pcbVar == null) {
-            pcbVar = qcb.m22613g(R.raw.topic_bubble, -1);
-            f87446j = pcbVar;
-        }
-        pcb clone = pcbVar.clone();
-        SparseArray sparseArray = clone.f56820r;
-        this.f87449a = clone;
-        ArrayList arrayList = clone.f56803a;
-        arrayList.add(arrayList.get(0));
-        Paint paint = new Paint(1);
-        this.f87455g = paint;
-        Paint paint2 = new Paint(1);
-        this.f87454f = paint2;
-        paint2.setStrokeWidth(AbstractC1097nl.m16645M(1.0f));
-        paint2.setStyle(Paint.Style.STROKE);
-        sparseArray.put(1, paint);
-        sparseArray.put(2, paint2);
-        m31668b(i);
-    }
-
-    /* renamed from: a */
-    public static int m31667a(int i, int i2) {
-        return Math.abs(Color.blue(i) - Color.blue(i2)) + Math.abs(Color.green(i) - Color.green(i2)) + Math.abs(Color.red(i) - Color.red(i2));
-    }
-
-    /* renamed from: b */
-    public final void m31668b(int i) {
-        int i2 = this.f87457i;
-        if (i2 == i && i2 == -1) {
-            return;
-        }
-        this.f87457i = i;
-        int[] iArr = f87447k;
-        int m31667a = m31667a(iArr[0], i);
-        this.f87453e = 0;
-        for (int i3 = 0; i3 < 6; i3++) {
-            int m31667a2 = m31667a(iArr[i3], i);
-            if (m31667a2 < m31667a) {
-                this.f87453e = i3;
-                m31667a = m31667a2;
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final Object mo11249j(uj4 uj4Var, ju2 ju2Var) {
+        xj4 xj4Var;
+        int i;
+        fv2 fv2Var;
+        wq9 wq9Var;
+        wq9 wq9Var2;
+        p33 p33Var;
+        try {
+            if (ju2Var instanceof xj4) {
+                xj4Var = (xj4) ju2Var;
+                int i2 = xj4Var.f86199b;
+                if ((i2 & TLObject.FLAG_31) != 0) {
+                    xj4Var.f86199b = i2 - TLObject.FLAG_31;
+                    Object obj = xj4Var.f86198a;
+                    i = xj4Var.f86199b;
+                    fv2Var = fv2.f19384a;
+                    if (i != 0) {
+                        qih.m24862b(obj);
+                        vk9 vk9Var = this.f90014a;
+                        xj4Var.f86201d = this;
+                        xj4Var.f86202e = uj4Var;
+                        xj4Var.f86199b = 1;
+                    } else {
+                        if (i != 1) {
+                            if (i == 2) {
+                                Throwable th = (Throwable) xj4Var.f86201d;
+                                qih.m24862b(obj);
+                                throw th;
+                            }
+                            if (i != 3) {
+                                t1e.m27432h("call to 'resume' before 'invoke' with coroutine");
+                                return null;
+                            }
+                            wq9Var2 = (wq9) xj4Var.f86201d;
+                            try {
+                                qih.m24862b(obj);
+                                wq9Var2.releaseIntercepted();
+                                return yse.f90766a;
+                            } catch (Throwable th2) {
+                                th = th2;
+                                wq9Var2.releaseIntercepted();
+                                throw th;
+                            }
+                        }
+                        uj4Var = xj4Var.f86202e;
+                        this = (yj4) xj4Var.f86201d;
+                        qih.m24862b(obj);
+                    }
+                    wq9Var = new wq9(uj4Var, xj4Var.getContext());
+                    p33Var = this.f90015b;
+                    xj4Var.f86201d = wq9Var;
+                    xj4Var.f86202e = null;
+                    xj4Var.f86199b = 3;
+                    if (p33Var.mo4877a(wq9Var, null, xj4Var) != fv2Var) {
+                        wq9Var2 = wq9Var;
+                        wq9Var2.releaseIntercepted();
+                        return yse.f90766a;
+                    }
+                    return fv2Var;
+                }
             }
-        }
-        int[] iArr2 = (int[]) f87448l.get(iArr[this.f87453e]);
-        int[] iArr3 = gkb.f23248I.m7660o() ? new int[]{fk2.m7629f(0.2f, iArr2[0], -1), fk2.m7629f(0.2f, iArr2[1], -1)} : iArr2;
-        this.f87456h = iArr3;
-        Paint paint = new Paint(1);
-        LinearGradient linearGradient = new LinearGradient(0.0f, 100.0f, 0.0f, 0.0f, iArr3, (float[]) null, Shader.TileMode.CLAMP);
-        this.f87450b = linearGradient;
-        linearGradient.setLocalMatrix(this.f87451c);
-        paint.setShader(this.f87450b);
-        this.f87449a.f56820r.put(0, paint);
-        this.f87455g.setColor(fk2.m7629f(0.1f, iArr3[1], -1));
-        this.f87454f.setColor(fk2.m7629f(0.1f, iArr3[0], -16777216));
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void draw(Canvas canvas) {
-        Matrix matrix = this.f87451c;
-        matrix.reset();
-        matrix.setScale(1.0f, getBounds().height() / 100.0f);
-        this.f87450b.setLocalMatrix(matrix);
-        Rect bounds = getBounds();
-        pcb pcbVar = this.f87449a;
-        pcbVar.setBounds(bounds);
-        pcbVar.draw(canvas);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getIntrinsicHeight() {
-        return AbstractC1097nl.m16645M(24.0f);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getIntrinsicWidth() {
-        return AbstractC1097nl.m16645M(24.0f);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getOpacity() {
-        return 0;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void invalidateSelf() {
-        super.invalidateSelf();
-        int i = 0;
-        while (true) {
-            ArrayList arrayList = this.f87452d;
-            if (i >= arrayList.size()) {
-                return;
+            p33Var = this.f90015b;
+            xj4Var.f86201d = wq9Var;
+            xj4Var.f86202e = null;
+            xj4Var.f86199b = 3;
+            if (p33Var.mo4877a(wq9Var, null, xj4Var) != fv2Var) {
             }
-            ((View) arrayList.get(i)).invalidate();
-            i++;
+            return fv2Var;
+        } catch (Throwable th3) {
+            th = th3;
+            wq9Var2 = wq9Var;
+            wq9Var2.releaseIntercepted();
+            throw th;
         }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setAlpha(int i) {
-        this.f87449a.setAlpha(i);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setColorFilter(ColorFilter colorFilter) {
+        xj4Var = new xj4(this, ju2Var);
+        Object obj2 = xj4Var.f86198a;
+        i = xj4Var.f86199b;
+        fv2Var = fv2.f19384a;
+        if (i != 0) {
+        }
+        wq9Var = new wq9(uj4Var, xj4Var.getContext());
     }
 }

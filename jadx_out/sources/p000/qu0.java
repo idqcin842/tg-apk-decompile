@@ -1,34 +1,43 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.RectF;
-import android.widget.FrameLayout;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class qu0 extends FrameLayout implements dv0 {
+public final /* synthetic */ class qu0 implements Runnable {
 
     /* renamed from: a */
-    public final dv0 f61099a;
+    public final /* synthetic */ byte f63921a;
 
-    public qu0(dv0 dv0Var) {
-        super(dv0Var.getContext());
-        this.f61099a = dv0Var;
+    /* renamed from: b */
+    public final /* synthetic */ pia f63922b;
+
+    public /* synthetic */ qu0(pia piaVar, byte b) {
+        this.f63921a = b;
+        this.f63922b = piaVar;
     }
 
-    @Override // p000.dv0
-    public RectF getRect() {
-        return this.f61099a.getRect();
-    }
-
-    @Override // p000.dv0
-    public void setDrawingFromOverlay(boolean z) {
-        this.f61099a.setDrawingFromOverlay(z);
-    }
-
-    @Override // p000.dv0
-    /* renamed from: y */
-    public final float mo5953y(Canvas canvas, RectF rectF, float f, RectF rectF2, float f2) {
-        return this.f61099a.mo5953y(canvas, rectF, f, rectF2, f2);
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f63921a;
+        pia piaVar = this.f63922b;
+        switch (b) {
+            case 0:
+                piaVar.m23017a(true);
+                break;
+            case 1:
+                piaVar.m23017a(true);
+                break;
+            case 2:
+                piaVar.m23017a(true);
+                break;
+            case 3:
+                if (!piaVar.f59396L && piaVar.f59413c0) {
+                    piaVar.m23021e();
+                    break;
+                }
+                break;
+            default:
+                piaVar.m23017a(true);
+                break;
+        }
     }
 }

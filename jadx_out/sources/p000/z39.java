@@ -1,65 +1,26 @@
 package p000;
 
 import android.view.View;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class z39 implements Runnable {
+public final class z39 extends ite {
 
-    /* renamed from: a */
-    public final /* synthetic */ View f88968a;
+    /* renamed from: q3 */
+    public final /* synthetic */ int f92213q3;
 
-    /* renamed from: b */
-    public final /* synthetic */ int f88969b;
-
-    /* renamed from: c */
-    public final /* synthetic */ float f88970c;
-
-    /* renamed from: d */
-    public final /* synthetic */ float f88971d;
-
-    /* renamed from: e */
-    public final /* synthetic */ a49 f88972e;
-
-    public z39(a49 a49Var, View view, int i, float f, float f2) {
-        this.f88972e = a49Var;
-        this.f88968a = view;
-        this.f88969b = i;
-        this.f88970c = f;
-        this.f88971d = f2;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public z39(AbstractC1224e abstractC1224e, y39 y39Var, int i) {
+        super(abstractC1224e, y39Var, null, null);
+        this.f92213q3 = i;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        sq5 sq5Var = this.f88972e.f326b;
-        h49 h49Var = (h49) sq5Var.f67368b;
-        if (this == h49Var.f25890R1) {
-            h49Var.f25890R1 = null;
-        }
-        View view = this.f88968a;
-        if (view != null) {
-            h49Var.mo10126r1(view, 0.0f, 0.0f, false);
-            if (((h49) sq5Var.f67368b).f25888Q1) {
-                return;
-            }
-            try {
-                view.playSoundEffect(0);
-            } catch (Exception unused) {
-            }
-            view.sendAccessibilityEvent(1);
-            int i = this.f88969b;
-            if (i != -1) {
-                h49 h49Var2 = (h49) sq5Var.f67368b;
-                v39 v39Var = h49Var2.f25897U0;
-                if (v39Var != null) {
-                    v39Var.mo1657h(i, view);
-                    return;
-                }
-                w39 w39Var = h49Var2.f25900V0;
-                if (w39Var != null) {
-                    w39Var.mo1117e(this.f88970c - view.getX(), this.f88971d - view.getY(), i, view);
-                }
-            }
-        }
+    @Override // p000.o59, androidx.recyclerview.widget.RecyclerView, android.view.View
+    public final void onMeasure(int i, int i2) {
+        int min = Math.min(AbstractC0361gm.m8796M(220.0f), View.MeasureSpec.getSize(i));
+        View.MeasureSpec.getSize(i2);
+        super.onMeasure(View.MeasureSpec.makeMeasureSpec(min, TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(geh.m8377b(this.f92213q3, 1, 5) * 48), TLObject.FLAG_30));
     }
 }

@@ -1,85 +1,49 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class kqe {
+public final class kqe {
+
     /* renamed from: a */
-    public static boolean m14349a(int i, CharSequence charSequence) {
-        if (i >= charSequence.length()) {
-            return false;
-        }
-        char charAt = charSequence.charAt(i);
-        switch (charAt) {
-            case '!':
-            case '\"':
-            case '#':
-            case '$':
-            case '%':
-            case '&':
-            case '\'':
-            case '(':
-            case ')':
-            case '*':
-            case '+':
-            case ',':
-            case '-':
-            case '.':
-            case '/':
-                return true;
-            default:
-                switch (charAt) {
-                    case zk7.f90799t0 /* 58 */:
-                    case zk7.f90806u0 /* 59 */:
-                    case zk7.f90813v0 /* 60 */:
-                    case zk7.f90820w0 /* 61 */:
-                    case zk7.f90827x0 /* 62 */:
-                    case zk7.f90834y0 /* 63 */:
-                    case '@':
-                        return true;
-                    default:
-                        switch (charAt) {
-                            case zk7.f90680a1 /* 91 */:
-                            case zk7.f90687b1 /* 92 */:
-                            case zk7.f90694c1 /* 93 */:
-                            case zk7.f90700d1 /* 94 */:
-                            case zk7.f90706e1 /* 95 */:
-                            case '`':
-                                return true;
-                            default:
-                                switch (charAt) {
-                                    case '{':
-                                    case zk7.f90541G1 /* 124 */:
-                                    case zk7.f90548H1 /* 125 */:
-                                    case zk7.f90555I1 /* 126 */:
-                                        return true;
-                                    default:
-                                        return false;
-                                }
-                        }
-                }
-        }
-    }
+    public final String f38430a;
 
     /* renamed from: b */
-    public static int m14350b(char c, String str, int i, int i2) {
-        while (i < i2) {
-            if (str.charAt(i) != c) {
-                return i;
-            }
-            i++;
-        }
-        return i2;
-    }
+    public final float f38431b;
 
     /* renamed from: c */
-    public static int m14351c(int i, int i2, CharSequence charSequence) {
-        while (i < i2) {
-            char charAt = charSequence.charAt(i);
-            if (charAt != '\t' && charAt != ' ') {
-                return i;
-            }
-            i++;
-        }
-        return i2;
+    public final float f38432c;
+
+    /* renamed from: d */
+    public final int f38433d;
+
+    /* renamed from: e */
+    public final int f38434e;
+
+    /* renamed from: f */
+    public final float f38435f;
+
+    /* renamed from: g */
+    public final float f38436g;
+
+    /* renamed from: h */
+    public final int f38437h;
+
+    /* renamed from: i */
+    public final float f38438i;
+
+    /* renamed from: j */
+    public final int f38439j;
+
+    public kqe(String str, float f, float f2, int i, int i2, float f3, float f4, int i3, float f5, int i4) {
+        this.f38430a = str;
+        this.f38431b = f;
+        this.f38432c = f2;
+        this.f38433d = i;
+        this.f38434e = i2;
+        this.f38435f = f3;
+        this.f38436g = f4;
+        this.f38437h = i3;
+        this.f38438i = f5;
+        this.f38439j = i4;
     }
 }

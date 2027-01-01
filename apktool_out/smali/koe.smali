@@ -1,250 +1,133 @@
-.class public abstract Lkoe;
+.class public final synthetic Lkoe;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Lvx5;
+.implements Lux5;
+
+
+# instance fields
+.field public final synthetic a:Lape;
+
+.field public final synthetic b:Lh27;
+
+.field public final synthetic c:J
+
+.field public final synthetic d:I
 
 
 # direct methods
-.method public static a(Ljava/lang/String;)Ljava/lang/Integer;
-    .locals 1
+.method public synthetic constructor <init>(Lape;Lh27;JI)V
+    .locals 0
 
     .line 1
-    if-eqz p0, :cond_0
+    iput-object p1, p0, Lkoe;->a:Lape;
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
+    iput-object p2, p0, Lkoe;->b:Lh27;
 
     .line 4
     .line 5
-    .line 6
-    move-result v0
+    iput-wide p3, p0, Lkoe;->c:J
 
+    .line 6
     .line 7
-    sparse-switch v0, :sswitch_data_0
+    iput p5, p0, Lkoe;->d:I
 
     .line 8
     .line 9
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 10
-    goto :goto_0
-
     .line 11
-    :sswitch_0
-    const-string v0, "REPEAT_OFF"
-
     .line 12
-    .line 13
-    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    .line 14
-    .line 15
-    .line 16
-    move-result p0
-
-    .line 17
-    if-eqz p0, :cond_0
-
-    .line 18
-    .line 19
-    const/4 p0, 0x0
-
-    .line 20
-    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object p0
-
-    .line 24
-    return-object p0
-
-    .line 25
-    :sswitch_1
-    const-string v0, "REPEAT_ALL"
-
-    .line 26
-    .line 27
-    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    .line 28
-    .line 29
-    .line 30
-    move-result p0
-
-    .line 31
-    if-eqz p0, :cond_0
-
-    .line 32
-    .line 33
-    const/4 p0, 0x1
-
-    .line 34
-    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 35
-    .line 36
-    .line 37
-    move-result-object p0
-
-    .line 38
-    return-object p0
-
-    .line 39
-    :sswitch_2
-    const-string v0, "REPEAT_SINGLE"
-
-    .line 40
-    .line 41
-    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    .line 42
-    .line 43
-    .line 44
-    move-result p0
-
-    .line 45
-    if-eqz p0, :cond_0
-
-    .line 46
-    .line 47
-    const/4 p0, 0x2
-
-    .line 48
-    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 49
-    .line 50
-    .line 51
-    move-result-object p0
-
-    .line 52
-    return-object p0
-
-    .line 53
-    :sswitch_3
-    const-string v0, "REPEAT_ALL_AND_SHUFFLE"
-
-    .line 54
-    .line 55
-    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    .line 56
-    .line 57
-    .line 58
-    move-result p0
-
-    .line 59
-    if-eqz p0, :cond_0
-
-    .line 60
-    .line 61
-    const/4 p0, 0x3
-
-    .line 62
-    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 63
-    .line 64
-    .line 65
-    move-result-object p0
-
-    .line 66
-    return-object p0
-
-    .line 67
-    :cond_0
-    :goto_0
-    const/4 p0, 0x0
-
-    .line 68
-    return-object p0
-
-    .line 69
-    :sswitch_data_0
-    .sparse-switch
-        -0x42a82c11 -> :sswitch_3
-        -0x3964a094 -> :sswitch_2
-        0x621b08dd -> :sswitch_1
-        0x621b3cab -> :sswitch_0
-    .end sparse-switch
+    return-void
 .end method
 
-.method public static b(Ljava/lang/Integer;)Ljava/lang/String;
-    .locals 1
+
+# virtual methods
+.method public final a(Ljava/lang/String;)V
+    .locals 8
 
     .line 1
-    if-eqz p0, :cond_0
+    new-instance v0, Lgoe;
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Ljava/lang/Integer;->intValue()I
+    const/4 v7, 0x1
 
     .line 4
+    iget-object v1, p0, Lkoe;->a:Lape;
+
     .line 5
     .line 6
-    move-result p0
+    iget-object v3, p0, Lkoe;->b:Lh27;
 
     .line 7
-    if-eqz p0, :cond_4
-
     .line 8
-    .line 9
-    const/4 v0, 0x1
+    iget-wide v4, p0, Lkoe;->c:J
 
+    .line 9
     .line 10
-    if-eq p0, v0, :cond_3
+    iget v6, p0, Lkoe;->d:I
 
     .line 11
     .line 12
-    const/4 v0, 0x2
+    move-object v2, p1
 
     .line 13
-    if-eq p0, v0, :cond_2
+    invoke-direct/range {v0 .. v7}, Lgoe;-><init>(Lape;Ljava/lang/String;Lh27;JIB)V
 
     .line 14
     .line 15
-    const/4 v0, 0x3
-
     .line 16
-    if-eq p0, v0, :cond_1
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 17
     .line 18
-    :cond_0
-    const/4 p0, 0x0
-
     .line 19
-    return-object p0
+    return-void
+.end method
 
-    .line 20
-    :cond_1
-    const-string p0, "REPEAT_ALL_AND_SHUFFLE"
+.method public final l(Ljava/lang/Exception;)V
+    .locals 7
 
-    .line 21
-    .line 22
-    return-object p0
+    .line 1
+    new-instance v0, Li57;
 
-    .line 23
-    :cond_2
-    const-string p0, "REPEAT_SINGLE"
+    .line 2
+    .line 3
+    const/16 v6, 0x14
 
-    .line 24
-    .line 25
-    return-object p0
+    .line 4
+    .line 5
+    iget-object v1, p0, Lkoe;->a:Lape;
 
-    .line 26
-    :cond_3
-    const-string p0, "REPEAT_ALL"
+    .line 6
+    .line 7
+    iget-object v2, p0, Lkoe;->b:Lh27;
 
-    .line 27
-    .line 28
-    return-object p0
+    .line 8
+    .line 9
+    iget-wide v3, p0, Lkoe;->c:J
 
-    .line 29
-    :cond_4
-    const-string p0, "REPEAT_OFF"
+    .line 10
+    .line 11
+    iget v5, p0, Lkoe;->d:I
 
-    .line 30
-    .line 31
-    return-object p0
+    .line 12
+    .line 13
+    invoke-direct/range {v0 .. v6}, Li57;-><init>(Ljava/lang/Object;Ljava/lang/Object;JIB)V
+
+    .line 14
+    .line 15
+    .line 16
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
+
+    .line 17
+    .line 18
+    .line 19
+    return-void
 .end method

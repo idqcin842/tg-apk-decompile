@@ -1,169 +1,114 @@
 package p000;
 
 import android.app.Activity;
-import android.graphics.Canvas;
-import android.text.Layout;
-import android.view.MotionEvent;
+import android.graphics.PorterDuff;
+import android.graphics.PorterDuffColorFilter;
 import android.view.View;
-import android.view.accessibility.AccessibilityNodeInfo;
-import java.util.ArrayList;
-import org.telegram.p006ui.C1298o;
+import android.widget.FrameLayout;
+import android.widget.HorizontalScrollView;
+import android.widget.ImageView;
+import java.util.HashSet;
+import org.telegram.p006ui.C1290l;
+import org.telegram.tgnet.TLObject;
 import org.telegram.tgnet.p005tl.TL_iv;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: dw */
 /* loaded from: classes2.dex */
-public final class C0260dw extends View implements iib, InterfaceC1517rw {
+public final class C0260dw extends HorizontalScrollView implements p7e, InterfaceC0444ix {
 
     /* renamed from: a */
-    public final kf5 f13729a;
+    public final sh5 f13492a;
 
     /* renamed from: b */
-    public final C1518rx f13730b;
+    public final FrameLayout f13493b;
 
     /* renamed from: c */
-    public C1405ow f13731c;
+    public final ImageView f13494c;
 
     /* renamed from: d */
-    public int f13732d;
+    public int f13495d;
 
-    /* renamed from: e */
-    public int f13733e;
-
-    /* renamed from: f */
-    public TL_iv.pageBlockSubheader f13734f;
-
-    public C0260dw(Activity activity, kf5 kf5Var, C1518rx c1518rx) {
+    public C0260dw(Activity activity, sh5 sh5Var) {
         super(activity);
-        this.f13729a = kf5Var;
-        this.f13730b = c1518rx;
+        this.f13492a = sh5Var;
+        FrameLayout frameLayout = new FrameLayout(activity);
+        this.f13493b = frameLayout;
+        addView(frameLayout, zch.m33987c(-2.0f, -2));
+        ImageView imageView = new ImageView(activity);
+        this.f13494c = imageView;
+        imageView.setScaleType(ImageView.ScaleType.FIT_CENTER);
+        frameLayout.addView(imageView, zch.m33987c(-2.0f, -2));
+        updateColors();
     }
 
-    @Override // p000.InterfaceC1517rw
+    @Override // p000.InterfaceC0444ix
     public int getBoundLeft() {
-        C1405ow c1405ow = this.f13731c;
-        if (c1405ow == null) {
-            return -1;
+        if (this.f13495d > getMeasuredWidth()) {
+            return 0;
         }
-        return bi8.m2818g(this.f13729a, 18.0f, c1405ow.m21283m() + c1405ow.f55469s);
+        return (getMeasuredWidth() - this.f13495d) / 2;
     }
 
-    @Override // p000.InterfaceC1517rw
+    @Override // p000.InterfaceC0444ix
     public int getBoundRight() {
-        C1405ow c1405ow = this.f13731c;
-        if (c1405ow == null) {
-            return -1;
-        }
-        return bi8.m2806B(this.f13729a, 18.0f, c1405ow.m21284n() + c1405ow.f55469s);
+        return this.f13495d > getMeasuredWidth() ? getMeasuredWidth() : (getMeasuredWidth() + this.f13495d) / 2;
     }
 
-    @Override // p000.InterfaceC1517rw
+    @Override // p000.InterfaceC0444ix
     public int getLastLineBoundRight() {
-        C1405ow c1405ow = this.f13731c;
-        if (c1405ow == null) {
-            return -1;
-        }
-        return bi8.m2806B(this.f13729a, 18.0f, c1405ow.m21285o() + c1405ow.f55469s);
+        return getBoundRight();
     }
 
-    public /* bridge */ /* synthetic */ int getMinWidth() {
-        return AbstractC1442pw.m22198a(this);
+    public int getMinWidth() {
+        return this.f13495d;
     }
 
-    @Override // p000.iib
-    /* renamed from: j */
-    public final void mo776j(ArrayList arrayList) {
-        C1405ow c1405ow = this.f13731c;
-        if (c1405ow != null) {
-            arrayList.add(c1405ow);
-        }
-    }
-
-    @Override // android.view.View
-    public final void onAttachedToWindow() {
-        super.onAttachedToWindow();
-        C1405ow c1405ow = this.f13731c;
-        if (c1405ow != null) {
-            c1405ow.mo9468k(this);
-        }
-    }
-
-    @Override // android.view.View
-    public final void onDetachedFromWindow() {
-        super.onDetachedFromWindow();
-        C1405ow c1405ow = this.f13731c;
-        if (c1405ow != null) {
-            c1405ow.mo9465h(this);
-        }
-    }
-
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        if (this.f13734f == null || this.f13731c == null) {
-            return;
-        }
-        canvas.save();
-        canvas.translate(this.f13732d, this.f13733e);
-        C1298o.m20577s(this.f13729a, canvas, this, 0);
-        this.f13731c.mo9461d(canvas, this);
-        canvas.restore();
-    }
-
-    @Override // android.view.View
-    public final void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo accessibilityNodeInfo) {
-        super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
-        accessibilityNodeInfo.setEnabled(true);
-        C1405ow c1405ow = this.f13731c;
-        if (c1405ow == null) {
-            return;
-        }
-        accessibilityNodeInfo.setText(C1298o.m20569f(2131754858, C1298o.m20570g(this.f13729a, this.f13730b, c1405ow)));
-    }
-
-    @Override // android.view.View
-    public final void onMeasure(int i, int i2) {
-        C0260dw c0260dw;
-        int i3;
-        int size = View.MeasureSpec.getSize(i);
-        kf5 kf5Var = this.f13729a;
-        kf5Var.getClass();
-        this.f13732d = AbstractC1097nl.m16645M(18.0f);
-        kf5Var.getClass();
-        this.f13733e = AbstractC1097nl.m16645M(8.0f);
-        TL_iv.pageBlockSubheader pageblocksubheader = this.f13734f;
-        if (pageblocksubheader != null) {
-            TL_iv.RichText richText = pageblocksubheader.text;
-            kf5 kf5Var2 = this.f13729a;
-            int m2818g = bi8.m2818g(kf5Var2, 36.0f, size);
-            TL_iv.pageBlockSubheader pageblocksubheader2 = this.f13734f;
-            C1518rx c1518rx = this.f13730b;
-            c0260dw = this;
-            C1405ow m20574n = C1298o.m20574n(kf5Var2, c0260dw, null, richText, m2818g, 0, pageblocksubheader2, (c1518rx == null || !c1518rx.f64721H) ? Layout.Alignment.ALIGN_NORMAL : vwa.m28652a(), 0, this.f13730b);
-            c0260dw.f13731c = m20574n;
-            if (m20574n != null) {
-                int height = m20574n.f55463d.getHeight() + c0260dw.f13733e;
-                int i4 = c0260dw.f13733e;
-                i3 = height + i4;
-                C1405ow c1405ow = c0260dw.f13731c;
-                c1405ow.f55469s = c0260dw.f13732d;
-                c1405ow.f55470w = i4;
-            } else {
-                i3 = 0;
-            }
+    @Override // android.widget.HorizontalScrollView, android.widget.FrameLayout, android.view.ViewGroup, android.view.View
+    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
+        int i5 = i3 - i;
+        int i6 = this.f13495d;
+        if (i6 > i5) {
+            super.onLayout(z, i, i2, i3, i4);
         } else {
-            c0260dw = this;
-            i3 = 1;
+            FrameLayout frameLayout = this.f13493b;
+            frameLayout.layout((i5 - i6) / 2, 0, (i5 + i6) / 2, frameLayout.getMeasuredHeight());
         }
-        c0260dw.setMeasuredDimension(size, i3);
     }
 
-    @Override // android.view.View
-    public final boolean onTouchEvent(MotionEvent motionEvent) {
-        return C1298o.m20572i(this.f13729a, this.f13730b, motionEvent, this, this.f13731c, this.f13732d, this.f13733e) || super.onTouchEvent(motionEvent);
+    @Override // android.widget.HorizontalScrollView, android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), i2);
     }
 
-    public void setBlock(TL_iv.pageBlockSubheader pageblocksubheader) {
-        this.f13734f = pageblocksubheader;
-        requestLayout();
+    public void setBlock(TL_iv.pageBlockMath pageblockmath) {
+        hy5 m11265a;
+        ImageView imageView = this.f13494c;
+        imageView.setImageBitmap(null);
+        sh5 sh5Var = this.f13492a;
+        sh5Var.getClass();
+        int m8796M = AbstractC0361gm.m8796M(18.0f);
+        sh5Var.getClass();
+        imageView.setPadding(m8796M, 0, AbstractC0361gm.m8796M(18.0f), 0);
+        imageView.setLayoutParams(new FrameLayout.LayoutParams(0, 0));
+        sh5Var.getClass();
+        this.f13495d = AbstractC0361gm.m8796M(36.0f);
+        if (pageblockmath == null || (m11265a = hy5.m11265a(pageblockmath.source, AbstractC0361gm.m8796M(20.0f), false)) == null) {
+            return;
+        }
+        imageView.setImageBitmap(m11265a.f28513a);
+        int m27880C = tj8.m27880C(sh5Var, 36.0f, m11265a.f28514b);
+        this.f13495d = m27880C;
+        imageView.setLayoutParams(new FrameLayout.LayoutParams(m27880C, m11265a.f28515c));
+    }
+
+    @Override // p000.p7e
+    public final void updateColors() {
+        ((C1290l) this.f13492a).getClass();
+        this.f13494c.setColorFilter(new PorterDuffColorFilter(w7e.m30892t0(w7e.f80937A6), PorterDuff.Mode.SRC_IN));
+    }
+
+    @Override // p000.p7e
+    public final void addColorKeys(HashSet hashSet) {
     }
 }

@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_inputStickerSetItem;
 .super Lorg/telegram/tgnet/TLObject;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -19,13 +19,13 @@
 
 
 # instance fields
-.field public document:Lorg/telegram/tgnet/TLRPC$InputDocument;
+.field public document:Lyrb;
 
 .field public emoji:Ljava/lang/String;
 
 .field public flags:I
 
-.field public mask_coords:Lorg/telegram/tgnet/TLRPC$TL_maskCoords;
+.field public mask_coords:Lkzb;
 
 
 # direct methods
@@ -93,7 +93,7 @@
 
 # virtual methods
 .method public readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
-    .locals 2
+    .locals 3
 
     .line 1
     invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
@@ -116,7 +116,7 @@
     move-result v0
 
     .line 11
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$InputDocument;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$InputDocument;
+    invoke-static {p1, v0, p2}, Lyrb;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lyrb;
 
     .line 12
     .line 13
@@ -124,7 +124,7 @@
     move-result-object v0
 
     .line 15
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputStickerSetItem;->document:Lorg/telegram/tgnet/TLRPC$InputDocument;
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputStickerSetItem;->document:Lyrb;
 
     .line 16
     .line 17
@@ -155,7 +155,7 @@
     move-result v0
 
     .line 30
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     .line 31
     .line 32
@@ -167,19 +167,53 @@
     move-result v0
 
     .line 36
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$TL_maskCoords;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_maskCoords;
+    const v1, -0x5129244e
 
     .line 37
     .line 38
     .line 39
-    move-result-object p1
+    if-eq v1, v0, :cond_0
 
     .line 40
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$TL_inputStickerSetItem;->mask_coords:Lorg/telegram/tgnet/TLRPC$TL_maskCoords;
-
     .line 41
+    const/4 v1, 0x0
+
     .line 42
+    goto :goto_0
+
+    .line 43
     :cond_0
+    new-instance v1, Lkzb;
+
+    .line 44
+    .line 45
+    invoke-direct {v1}, Lorg/telegram/tgnet/TLObject;-><init>()V
+
+    .line 46
+    .line 47
+    .line 48
+    :goto_0
+    const-string v2, "maskCoords"
+
+    .line 49
+    .line 50
+    invoke-static {v2, v1, p1, v0, p2}, Lorg/telegram/tgnet/TLObject;->TLdeserialize(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+
+    .line 51
+    .line 52
+    .line 53
+    move-result-object p1
+
+    .line 54
+    check-cast p1, Lkzb;
+
+    .line 55
+    .line 56
+    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$TL_inputStickerSetItem;->mask_coords:Lkzb;
+
+    .line 57
+    .line 58
+    :cond_1
     return-void
 .end method
 
@@ -206,7 +240,7 @@
     .line 10
     .line 11
     .line 12
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputStickerSetItem;->document:Lorg/telegram/tgnet/TLRPC$InputDocument;
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputStickerSetItem;->document:Lyrb;
 
     .line 13
     .line 14
@@ -243,11 +277,11 @@
 
     .line 30
     .line 31
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputStickerSetItem;->mask_coords:Lorg/telegram/tgnet/TLRPC$TL_maskCoords;
+    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputStickerSetItem;->mask_coords:Lkzb;
 
     .line 32
     .line 33
-    invoke-virtual {p0, p1}, Lorg/telegram/tgnet/TLRPC$TL_maskCoords;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    invoke-virtual {p0, p1}, Lkzb;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
     .line 34
     .line 35

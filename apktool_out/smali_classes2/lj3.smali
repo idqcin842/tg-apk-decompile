@@ -1,115 +1,147 @@
-.class public final synthetic Llj3;
+.class public final Llj3;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final a:Ljava/lang/String;
 
-.field public final synthetic b:Lrj3;
+.field public final b:Ljava/lang/String;
 
-.field public final synthetic c:F
+.field public final c:Ljava/lang/String;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lrj3;FB)V
-    .locals 0
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 1
 
     .line 1
-    iput-byte p3, p0, Llj3;->a:B
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Llj3;->b:Lrj3;
-
-    .line 4
-    .line 5
-    iput p2, p0, Llj3;->c:F
-
-    .line 6
-    .line 7
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 8
-    .line 9
-    .line 10
-    return-void
-.end method
-
-
-# virtual methods
-.method public final run()V
-    .locals 2
-
-    .line 1
-    iget-byte v0, p0, Llj3;->a:B
-
     .line 2
     .line 3
-    iget v1, p0, Llj3;->c:F
-
     .line 4
+    iput-object p1, p0, Llj3;->a:Ljava/lang/String;
+
     .line 5
-    iget-object p0, p0, Llj3;->b:Lrj3;
-
     .line 6
-    .line 7
-    packed-switch v0, :pswitch_data_0
+    iput-object p2, p0, Llj3;->b:Ljava/lang/String;
 
+    .line 7
     .line 8
+    invoke-virtual {p2}, Ljava/lang/String;->isEmpty()Z
+
     .line 9
     .line 10
-    iget-boolean v0, p0, Lrj3;->i:Z
-
     .line 11
+    move-result v0
+
     .line 12
     if-nez v0, :cond_0
 
     .line 13
     .line 14
-    iget-object p0, p0, Lrj3;->d:Lqj3;
+    const-string v0, "/"
 
     .line 15
     .line 16
-    invoke-interface {p0, v1}, Lqj3;->f(F)V
+    invoke-static {p1, v0, p2}, Lfk6;->o(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 17
     .line 18
     .line 19
-    :cond_0
-    return-void
+    move-result-object p1
 
     .line 20
-    :pswitch_0
-    iget-boolean v0, p0, Lrj3;->i:Z
+    :cond_0
+    iput-object p1, p0, Llj3;->c:Ljava/lang/String;
 
     .line 21
     .line 22
-    if-nez v0, :cond_1
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    .locals 0
 
     .line 23
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 24
-    iget-object p0, p0, Lrj3;->d:Lqj3;
+    iput-object p1, p0, Llj3;->a:Ljava/lang/String;
 
     .line 25
+    iput-object p2, p0, Llj3;->b:Ljava/lang/String;
+
     .line 26
-    invoke-interface {p0, v1}, Lqj3;->f(F)V
+    iput-object p3, p0, Llj3;->c:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Llj3;->a:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    if-eqz v0, :cond_0
+
+    .line 8
+    .line 9
+    iget-object v0, p0, Llj3;->b:Ljava/lang/String;
+
+    .line 10
+    .line 11
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v0
+
+    .line 15
+    if-eqz v0, :cond_0
+
+    .line 16
+    .line 17
+    iget-object p0, p0, Llj3;->c:Ljava/lang/String;
+
+    .line 18
+    .line 19
+    invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    .line 20
+    .line 21
+    .line 22
+    move-result p0
+
+    .line 23
+    if-eqz p0, :cond_0
+
+    .line 24
+    .line 25
+    const/4 p0, 0x1
+
+    .line 26
+    return p0
 
     .line 27
+    :cond_0
+    const/4 p0, 0x0
+
     .line 28
-    .line 29
-    :cond_1
-    return-void
-
-    .line 30
-    nop
-
-    .line 31
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return p0
 .end method

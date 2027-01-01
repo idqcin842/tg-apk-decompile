@@ -1,25 +1,29 @@
 package p000;
 
-import android.content.ClipDescription;
-import android.net.Uri;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 public interface um5 {
-    /* renamed from: e */
-    Uri mo3980e();
+    /* renamed from: C */
+    boolean mo764C();
 
-    /* renamed from: g */
-    void mo3982g();
+    /* renamed from: N */
+    void mo765N(float f);
 
-    ClipDescription getDescription();
+    /* renamed from: V */
+    void mo766V(boolean z, boolean z2);
 
-    /* renamed from: i */
-    Uri mo3983i();
+    /* renamed from: b0 */
+    void mo767b0();
 
-    /* renamed from: l */
-    Object mo3986l();
+    /* renamed from: c */
+    boolean mo768c();
 
-    /* renamed from: n */
-    void mo3987n();
+    qc8 getCloseIntoObject();
+
+    String getInitialSearchString();
+
+    /* renamed from: p */
+    void mo769p(gsb gsbVar, gsb gsbVar2, double d, String str, TLRPC.PhotoSize photoSize, TLRPC.PhotoSize photoSize2, boolean z, TLRPC.VideoSize videoSize);
 }

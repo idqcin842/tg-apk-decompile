@@ -1,33 +1,29 @@
 package p000;
 
-import java.io.ByteArrayOutputStream;
-import java.io.File;
-import java.io.InputStream;
-import java.nio.charset.StandardCharsets;
-import java.util.concurrent.ExecutorService;
-import java.util.concurrent.Executors;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
 import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class vxc {
-
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public abstract class vxc extends TLObject {
+    /* JADX WARN: Multi-variable type inference failed */
     /* renamed from: a */
-    public static final ExecutorService f78350a = Executors.newFixedThreadPool(4, new w30((byte) 12));
-
-    /* renamed from: b */
-    public static File f78351b;
-
-    /* renamed from: a */
-    public static String m28665a(InputStream inputStream) {
-        ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-        byte[] bArr = new byte[TLObject.FLAG_14];
-        while (true) {
-            int read = inputStream.read(bArr);
-            if (read == -1) {
-                return new String(byteArrayOutputStream.toByteArray(), StandardCharsets.UTF_8);
-            }
-            byteArrayOutputStream.write(bArr, 0, read);
+    public static vxc m30621a(InputSerializedData inputSerializedData, int i, boolean z) {
+        xxc xxcVar;
+        if (i == 639736408) {
+            xxc xxcVar2 = new xxc();
+            xxcVar2.colors = new ArrayList<>();
+            xxcVar = xxcVar2;
+        } else if (i != 1987928555) {
+            xxcVar = null;
+        } else {
+            wxc wxcVar = new wxc();
+            wxcVar.palette_colors = new ArrayList<>();
+            wxcVar.bg_colors = new ArrayList<>();
+            wxcVar.story_colors = new ArrayList<>();
+            xxcVar = wxcVar;
         }
+        return (vxc) TLObject.TLdeserialize("help.PeerColorSet", xxcVar, inputSerializedData, i, z);
     }
 }

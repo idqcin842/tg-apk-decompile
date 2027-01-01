@@ -9,87 +9,87 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 import java.util.Map;
-import p000.C1778yx;
-import p000.a74;
-import p000.d09;
-import p000.d33;
-import p000.dt2;
+import p000.C1439py;
 import p000.e33;
-import p000.f73;
-import p000.i94;
-import p000.m8c;
-import p000.mx4;
-import p000.r23;
-import p000.xub;
-import p000.y23;
-import p000.yqe;
-import p000.yyb;
+import p000.et2;
+import p000.f33;
+import p000.fhh;
+import p000.jwe;
+import p000.q84;
+import p000.qme;
+import p000.r19;
+import p000.s23;
+import p000.ue4;
+import p000.w73;
+import p000.wye;
+import p000.ya4;
+import p000.z23;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class ExtendedDefaultDataSource implements y23 {
+public final class ExtendedDefaultDataSource implements z23 {
     private static final String SCHEME_ASSET = "asset";
     private static final String SCHEME_CONTENT = "content";
     private static final String SCHEME_RAW = "rawresource";
     private static final String SCHEME_RTMP = "rtmp";
     private static final String TAG = "ExtendedDefaultDataSource";
-    private y23 assetDataSource;
-    private final y23 baseDataSource;
-    private y23 contentDataSource;
+    private z23 assetDataSource;
+    private final z23 baseDataSource;
+    private z23 contentDataSource;
     private final Context context;
-    private y23 dataSchemeDataSource;
-    private y23 dataSource;
-    private y23 encryptedFileDataSource;
-    private y23 fileDataSource;
+    private z23 dataSchemeDataSource;
+    private z23 dataSource;
+    private z23 encryptedFileDataSource;
+    private z23 fileDataSource;
     private final LongSparseArray<Uri> mtprotoUris;
-    private y23 rawResourceDataSource;
-    private y23 rtmpDataSource;
-    private i94 streamLoadOperation;
-    private final List<yyb> transferListeners;
+    private z23 rawResourceDataSource;
+    private z23 rtmpDataSource;
+    private ya4 streamLoadOperation;
+    private final List<qme> transferListeners;
 
-    public ExtendedDefaultDataSource(Context context, y23 y23Var, LongSparseArray<Uri> longSparseArray) {
+    public ExtendedDefaultDataSource(Context context, z23 z23Var, LongSparseArray<Uri> longSparseArray) {
         this.context = context.getApplicationContext();
-        y23Var.getClass();
-        this.baseDataSource = y23Var;
+        z23Var.getClass();
+        this.baseDataSource = z23Var;
         this.transferListeners = new ArrayList();
         this.mtprotoUris = longSparseArray;
     }
 
-    private void addListenersToDataSource(y23 y23Var) {
+    private void addListenersToDataSource(z23 z23Var) {
         for (int i = 0; i < this.transferListeners.size(); i++) {
-            y23Var.addTransferListener(this.transferListeners.get(i));
+            z23Var.addTransferListener(this.transferListeners.get(i));
         }
     }
 
-    private y23 getAssetDataSource() {
+    private z23 getAssetDataSource() {
         if (this.assetDataSource == null) {
-            C1778yx c1778yx = new C1778yx(this.context);
-            this.assetDataSource = c1778yx;
-            addListenersToDataSource(c1778yx);
+            C1439py c1439py = new C1439py(this.context);
+            this.assetDataSource = c1439py;
+            addListenersToDataSource(c1439py);
         }
         return this.assetDataSource;
     }
 
-    private y23 getContentDataSource() {
+    private z23 getContentDataSource() {
         if (this.contentDataSource == null) {
-            dt2 dt2Var = new dt2(this.context);
-            this.contentDataSource = dt2Var;
-            addListenersToDataSource(dt2Var);
+            et2 et2Var = new et2(this.context);
+            this.contentDataSource = et2Var;
+            addListenersToDataSource(et2Var);
         }
         return this.contentDataSource;
     }
 
-    private y23 getDataSchemeDataSource() {
+    private z23 getDataSchemeDataSource() {
         if (this.dataSchemeDataSource == null) {
-            r23 r23Var = new r23(false);
-            this.dataSchemeDataSource = r23Var;
-            addListenersToDataSource(r23Var);
+            s23 s23Var = new s23(false);
+            this.dataSchemeDataSource = s23Var;
+            addListenersToDataSource(s23Var);
         }
         return this.dataSchemeDataSource;
     }
 
-    private y23 getEncryptedFileDataSource() {
+    private z23 getEncryptedFileDataSource() {
         if (this.encryptedFileDataSource == null) {
             EncryptedFileDataSource encryptedFileDataSource = new EncryptedFileDataSource();
             this.encryptedFileDataSource = encryptedFileDataSource;
@@ -98,115 +98,115 @@ public final class ExtendedDefaultDataSource implements y23 {
         return this.encryptedFileDataSource;
     }
 
-    private y23 getFileDataSource() {
+    private z23 getFileDataSource() {
         if (this.fileDataSource == null) {
-            a74 a74Var = new a74(false);
-            this.fileDataSource = a74Var;
-            addListenersToDataSource(a74Var);
+            q84 q84Var = new q84(false);
+            this.fileDataSource = q84Var;
+            addListenersToDataSource(q84Var);
         }
         return this.fileDataSource;
     }
 
-    private y23 getRawResourceDataSource() {
+    private z23 getRawResourceDataSource() {
         if (this.rawResourceDataSource == null) {
-            d09 d09Var = new d09(this.context);
-            this.rawResourceDataSource = d09Var;
-            addListenersToDataSource(d09Var);
+            r19 r19Var = new r19(this.context);
+            this.rawResourceDataSource = r19Var;
+            addListenersToDataSource(r19Var);
         }
         return this.rawResourceDataSource;
     }
 
-    private y23 getRtmpDataSource() {
-        y23 y23Var = this.rtmpDataSource;
-        if (y23Var != null) {
-            return y23Var;
+    private z23 getRtmpDataSource() {
+        z23 z23Var = this.rtmpDataSource;
+        if (z23Var != null) {
+            return z23Var;
         }
         try {
-            y23 y23Var2 = (y23) Class.forName("com.google.android.exoplayer2.ext.rtmp.RtmpDataSource").getConstructor(null).newInstance(null);
-            this.rtmpDataSource = y23Var2;
-            addListenersToDataSource(y23Var2);
+            z23 z23Var2 = (z23) Class.forName("com.google.android.exoplayer2.ext.rtmp.RtmpDataSource").getConstructor(null).newInstance(null);
+            this.rtmpDataSource = z23Var2;
+            addListenersToDataSource(z23Var2);
         } catch (ClassNotFoundException unused) {
             Log.w(TAG, "Attempting to play RTMP stream without depending on the RTMP extension");
         } catch (Exception e) {
-            xub.m31022k("Error instantiating RTMP extension", e);
+            wye.m31466f("Error instantiating RTMP extension", e);
             return null;
         }
-        y23 y23Var3 = this.rtmpDataSource;
-        if (y23Var3 != null) {
-            return y23Var3;
+        z23 z23Var3 = this.rtmpDataSource;
+        if (z23Var3 != null) {
+            return z23Var3;
         }
-        y23 y23Var4 = this.baseDataSource;
-        this.rtmpDataSource = y23Var4;
-        return y23Var4;
+        z23 z23Var4 = this.baseDataSource;
+        this.rtmpDataSource = z23Var4;
+        return z23Var4;
     }
 
-    private y23 getStreamDataSource() {
+    private z23 getStreamDataSource() {
         if (this.streamLoadOperation == null) {
-            i94 i94Var = new i94();
-            this.streamLoadOperation = i94Var;
-            addListenersToDataSource(i94Var);
+            ya4 ya4Var = new ya4();
+            this.streamLoadOperation = ya4Var;
+            addListenersToDataSource(ya4Var);
         }
         return this.streamLoadOperation;
     }
 
-    private void maybeAddListenerToDataSource(y23 y23Var, yyb yybVar) {
-        if (y23Var != null) {
-            y23Var.addTransferListener(yybVar);
+    private void maybeAddListenerToDataSource(z23 z23Var, qme qmeVar) {
+        if (z23Var != null) {
+            z23Var.addTransferListener(qmeVar);
         }
     }
 
-    @Override // p000.y23
-    public void addTransferListener(yyb yybVar) {
-        this.baseDataSource.addTransferListener(yybVar);
-        this.transferListeners.add(yybVar);
-        maybeAddListenerToDataSource(this.fileDataSource, yybVar);
-        maybeAddListenerToDataSource(this.assetDataSource, yybVar);
-        maybeAddListenerToDataSource(this.contentDataSource, yybVar);
-        maybeAddListenerToDataSource(this.rtmpDataSource, yybVar);
-        maybeAddListenerToDataSource(this.dataSchemeDataSource, yybVar);
-        maybeAddListenerToDataSource(this.rawResourceDataSource, yybVar);
+    @Override // p000.z23
+    public void addTransferListener(qme qmeVar) {
+        this.baseDataSource.addTransferListener(qmeVar);
+        this.transferListeners.add(qmeVar);
+        maybeAddListenerToDataSource(this.fileDataSource, qmeVar);
+        maybeAddListenerToDataSource(this.assetDataSource, qmeVar);
+        maybeAddListenerToDataSource(this.contentDataSource, qmeVar);
+        maybeAddListenerToDataSource(this.rtmpDataSource, qmeVar);
+        maybeAddListenerToDataSource(this.dataSchemeDataSource, qmeVar);
+        maybeAddListenerToDataSource(this.rawResourceDataSource, qmeVar);
     }
 
-    @Override // p000.y23
+    @Override // p000.z23
     public void close() {
-        y23 y23Var = this.dataSource;
-        if (y23Var != null) {
+        z23 z23Var = this.dataSource;
+        if (z23Var != null) {
             try {
-                y23Var.close();
+                z23Var.close();
             } finally {
                 this.dataSource = null;
             }
         }
     }
 
-    @Override // p000.y23
+    @Override // p000.z23
     public Map<String, List<String>> getResponseHeaders() {
-        y23 y23Var = this.dataSource;
-        return y23Var == null ? Collections.EMPTY_MAP : y23Var.getResponseHeaders();
+        z23 z23Var = this.dataSource;
+        return z23Var == null ? Collections.EMPTY_MAP : z23Var.getResponseHeaders();
     }
 
-    @Override // p000.y23
+    @Override // p000.z23
     public Uri getUri() {
-        y23 y23Var = this.dataSource;
-        if (y23Var == null) {
+        z23 z23Var = this.dataSource;
+        if (z23Var == null) {
             return null;
         }
-        return y23Var.getUri();
+        return z23Var.getUri();
     }
 
-    @Override // p000.y23
-    public long open(e33 e33Var) {
-        y23 fileDataSource;
-        yqe.m31874p(this.dataSource == null);
-        Uri uri = e33Var.f14330a;
+    @Override // p000.z23
+    public long open(f33 f33Var) {
+        z23 fileDataSource;
+        fhh.m7057q(this.dataSource == null);
+        Uri uri = f33Var.f17104a;
         if ("mtproto".equals(uri.getScheme())) {
-            uri = this.mtprotoUris.get(Long.parseLong(e33Var.f14330a.toString().substring(8)));
-            d33 m6115a = e33Var.m6115a();
-            m6115a.f11046a = uri;
-            e33Var = m6115a.m4899a();
+            uri = this.mtprotoUris.get(Long.parseLong(f33Var.f17104a.toString().substring(8)));
+            e33 m6685a = f33Var.m6685a();
+            m6685a.f14207a = uri;
+            f33Var = m6685a.m5705a();
         }
         String scheme = uri.getScheme();
-        String str = m8c.f41573a;
+        String str = jwe.f35409a;
         String scheme2 = uri.getScheme();
         if (TextUtils.isEmpty(scheme2) || Objects.equals(scheme2, "file")) {
             String path = uri.getPath();
@@ -242,18 +242,18 @@ public final class ExtendedDefaultDataSource implements y23 {
             fileDataSource = this.baseDataSource;
             this.dataSource = fileDataSource;
         }
-        return fileDataSource.open(e33Var);
+        return fileDataSource.open(f33Var);
     }
 
-    @Override // p000.q23
+    @Override // p000.r23
     public int read(byte[] bArr, int i, int i2) {
-        y23 y23Var = this.dataSource;
-        y23Var.getClass();
-        return y23Var.read(bArr, i, i2);
+        z23 z23Var = this.dataSource;
+        z23Var.getClass();
+        return z23Var.read(bArr, i, i2);
     }
 
     public ExtendedDefaultDataSource(Context context, String str, int i, int i2, boolean z) {
-        this(context, new f73(str, i, i2, z, new mx4((byte) 1)), (LongSparseArray<Uri>) null);
+        this(context, new w73(str, i, i2, z, new ue4((byte) 6)), (LongSparseArray<Uri>) null);
     }
 
     public ExtendedDefaultDataSource(Context context, String str, boolean z) {
@@ -261,11 +261,11 @@ public final class ExtendedDefaultDataSource implements y23 {
     }
 
     @Deprecated
-    public ExtendedDefaultDataSource(Context context, yyb yybVar, y23 y23Var, LongSparseArray<Uri> longSparseArray) {
-        this(context, y23Var, longSparseArray);
-        if (yybVar != null) {
-            this.transferListeners.add(yybVar);
-            y23Var.addTransferListener(yybVar);
+    public ExtendedDefaultDataSource(Context context, qme qmeVar, z23 z23Var, LongSparseArray<Uri> longSparseArray) {
+        this(context, z23Var, longSparseArray);
+        if (qmeVar != null) {
+            this.transferListeners.add(qmeVar);
+            z23Var.addTransferListener(qmeVar);
         }
     }
 }

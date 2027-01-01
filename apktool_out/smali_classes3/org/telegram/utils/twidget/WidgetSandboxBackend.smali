@@ -1,10 +1,10 @@
 .class final Lorg/telegram/utils/twidget/WidgetSandboxBackend;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lrxc;
-.implements Ltwc;
+.implements Lwmf;
+.implements Lxlf;
 
 
 # static fields
@@ -47,7 +47,7 @@
         value = {
             "Lj$/util/concurrent/ConcurrentHashMap<",
             "Ljava/lang/Integer;",
-            "Luwc;",
+            "Lylf;",
             ">;"
         }
     .end annotation
@@ -93,7 +93,7 @@
         value = {
             "Ljava/util/HashMap<",
             "Ljava/lang/Long;",
-            "Lnxc;",
+            "Lsmf;",
             ">;"
         }
     .end annotation
@@ -116,7 +116,7 @@
         value = {
             "Ljava/util/HashMap<",
             "Ljava/lang/Integer;",
-            "Lvwc;",
+            "Lzlf;",
             ">;"
         }
     .end annotation
@@ -126,7 +126,7 @@
 
 .field private final recordTimes:[J
 
-.field private text:Lgyc;
+.field private text:Lknf;
 
 
 # direct methods
@@ -307,7 +307,7 @@
 
     .line 13
     .line 14
-    invoke-static {v0}, Lwdb;->b(Ljava/lang/String;)V
+    invoke-static {v0}, Lt1e;->h(Ljava/lang/String;)V
 
     .line 15
     .line 16
@@ -316,204 +316,38 @@
 .end method
 
 .method public static checkJsonDepth(Ljava/lang/String;)V
-    .locals 9
+    .locals 1
 
     .line 1
-    invoke-virtual {p0}, Ljava/lang/String;->length()I
+    const/16 v0, 0x20
 
     .line 2
     .line 3
+    invoke-static {v0, p0}, Lijh;->a(ILjava/lang/String;)Z
+
     .line 4
-    move-result v0
-
     .line 5
-    const/4 v1, 0x0
-
     .line 6
-    move v2, v1
+    move-result p0
 
     .line 7
-    move v3, v2
+    if-nez p0, :cond_0
 
     .line 8
-    move v4, v3
-
     .line 9
-    :goto_0
-    if-ge v2, v0, :cond_8
-
-    .line 10
-    .line 11
-    invoke-virtual {p0, v2}, Ljava/lang/String;->charAt(I)C
-
-    .line 12
-    .line 13
-    .line 14
-    move-result v5
-
-    .line 15
-    const/16 v6, 0x22
-
-    .line 16
-    .line 17
-    const/4 v7, 0x1
-
-    .line 18
-    if-eqz v3, :cond_1
-
-    .line 19
-    .line 20
-    const/16 v8, 0x5c
-
-    .line 21
-    .line 22
-    if-ne v5, v8, :cond_0
-
-    .line 23
-    .line 24
-    add-int/lit8 v2, v2, 0x1
-
-    .line 25
-    .line 26
-    goto :goto_1
-
-    .line 27
-    :cond_0
-    if-ne v5, v6, :cond_6
-
-    .line 28
-    .line 29
-    move v3, v1
-
-    .line 30
-    goto :goto_1
-
-    .line 31
-    :cond_1
-    if-ne v5, v6, :cond_2
-
-    .line 32
-    .line 33
-    move v3, v7
-
-    .line 34
-    goto :goto_1
-
-    .line 35
-    :cond_2
-    const/16 v6, 0x5b
-
-    .line 36
-    .line 37
-    if-eq v5, v6, :cond_5
-
-    .line 38
-    .line 39
-    const/16 v6, 0x7b
-
-    .line 40
-    .line 41
-    if-eq v5, v6, :cond_5
-
-    .line 42
-    .line 43
-    const/16 v6, 0x5d
-
-    .line 44
-    .line 45
-    if-eq v5, v6, :cond_4
-
-    .line 46
-    .line 47
-    const/16 v6, 0x7d
-
-    .line 48
-    .line 49
-    if-eq v5, v6, :cond_4
-
-    .line 50
-    .line 51
-    const/16 v6, 0x27
-
-    .line 52
-    .line 53
-    if-eq v5, v6, :cond_3
-
-    .line 54
-    .line 55
-    const/16 v6, 0x2f
-
-    .line 56
-    .line 57
-    if-eq v5, v6, :cond_3
-
-    .line 58
-    .line 59
-    const/16 v6, 0x23
-
-    .line 60
-    .line 61
-    if-ne v5, v6, :cond_6
-
-    .line 62
-    .line 63
-    :cond_3
-    const-string p0, "Not JSON"
-
-    .line 64
-    .line 65
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
-
-    .line 66
-    .line 67
-    .line 68
     return-void
 
-    .line 69
-    :cond_4
-    if-lez v4, :cond_6
-
-    .line 70
-    .line 71
-    add-int/lit8 v4, v4, -0x1
-
-    .line 72
-    .line 73
-    goto :goto_1
-
-    .line 74
-    :cond_5
-    add-int/lit8 v4, v4, 0x1
-
-    .line 75
-    .line 76
-    const/16 v5, 0x20
-
-    .line 77
-    .line 78
-    if-gt v4, v5, :cond_7
-
-    .line 79
-    .line 80
-    :cond_6
-    :goto_1
-    add-int/2addr v2, v7
-
-    .line 81
-    goto :goto_0
-
-    .line 82
-    :cond_7
+    .line 10
+    :cond_0
     const-string p0, "JSON nests too deep"
 
-    .line 83
-    .line 84
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    .line 11
+    .line 12
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
-    .line 85
-    .line 86
-    .line 87
-    :cond_8
+    .line 13
+    .line 14
+    .line 15
     return-void
 .end method
 
@@ -802,7 +636,7 @@
 
     .line 120
     :goto_1
-    sget-object v10, Lmed;->a:[B
+    sget-object v10, Lz3g;->a:[B
 
     .line 121
     .line 122
@@ -842,7 +676,7 @@
 
     .line 138
     .line 139
-    invoke-static {v8, v12, v0}, Lmed;->c(ILjava/lang/String;[B)Z
+    invoke-static {v8, v12, v0}, Lz3g;->c(ILjava/lang/String;[B)Z
 
     .line 140
     .line 141
@@ -854,7 +688,7 @@
 
     .line 144
     .line 145
-    invoke-static {v11, v0}, Lmed;->a(I[B)J
+    invoke-static {v11, v0}, Lz3g;->a(I[B)J
 
     .line 146
     .line 147
@@ -878,7 +712,7 @@
 
     .line 156
     .line 157
-    invoke-static {v13, v0}, Lmed;->a(I[B)J
+    invoke-static {v13, v0}, Lz3g;->a(I[B)J
 
     .line 158
     .line 159
@@ -894,7 +728,7 @@
 
     .line 164
     .line 165
-    invoke-static {v5, v0}, Lmed;->a(I[B)J
+    invoke-static {v5, v0}, Lz3g;->a(I[B)J
 
     .line 166
     .line 167
@@ -1071,7 +905,7 @@
 
     .line 245
     .line 246
-    invoke-static {v13, v0}, Lmed;->a(I[B)J
+    invoke-static {v13, v0}, Lz3g;->a(I[B)J
 
     .line 247
     .line 248
@@ -1110,7 +944,7 @@
 
     .line 264
     .line 265
-    invoke-static {v13, v4, v0}, Lmed;->c(ILjava/lang/String;[B)Z
+    invoke-static {v13, v4, v0}, Lz3g;->c(ILjava/lang/String;[B)Z
 
     .line 266
     .line 267
@@ -1122,7 +956,7 @@
 
     .line 270
     .line 271
-    invoke-static {v13, v9, v0}, Lmed;->c(ILjava/lang/String;[B)Z
+    invoke-static {v13, v9, v0}, Lz3g;->c(ILjava/lang/String;[B)Z
 
     .line 272
     .line 273
@@ -1166,7 +1000,7 @@
     add-int/2addr v13, v5
 
     .line 293
-    invoke-static {v13, v0}, Lmed;->a(I[B)J
+    invoke-static {v13, v0}, Lz3g;->a(I[B)J
 
     .line 294
     .line 295
@@ -1330,7 +1164,7 @@
     .line 367
     .line 368
     :try_start_1
-    invoke-static {v13, v0}, Lmed;->a(I[B)J
+    invoke-static {v13, v0}, Lz3g;->a(I[B)J
 
     .line 369
     .line 370
@@ -1357,7 +1191,7 @@
 
     .line 380
     .line 381
-    invoke-static {v14, v4, v0}, Lmed;->c(ILjava/lang/String;[B)Z
+    invoke-static {v14, v4, v0}, Lz3g;->c(ILjava/lang/String;[B)Z
 
     .line 382
     .line 383
@@ -1369,7 +1203,7 @@
 
     .line 386
     .line 387
-    invoke-static {v14, v9, v0}, Lmed;->c(ILjava/lang/String;[B)Z
+    invoke-static {v14, v9, v0}, Lz3g;->c(ILjava/lang/String;[B)Z
 
     .line 388
     .line 389
@@ -1768,7 +1602,7 @@
 
     .line 566
     .line 567
-    invoke-static {v14, v12, v0}, Lmed;->c(ILjava/lang/String;[B)Z
+    invoke-static {v14, v12, v0}, Lz3g;->c(ILjava/lang/String;[B)Z
 
     .line 568
     .line 569
@@ -1977,12 +1811,12 @@
     const/4 v8, 0x4
 
     .line 665
-    invoke-static {v10, v11, v14, v8}, Lmed;->b(J[BI)V
+    invoke-static {v10, v11, v14, v8}, Lz3g;->b(J[BI)V
 
     .line 666
     .line 667
     .line 668
-    invoke-static {v2, v12, v14, v3}, Lmed;->d(Ljava/io/ByteArrayOutputStream;Ljava/lang/String;[BLjava/util/zip/CRC32;)V
+    invoke-static {v2, v12, v14, v3}, Lz3g;->d(Ljava/io/ByteArrayOutputStream;Ljava/lang/String;[BLjava/util/zip/CRC32;)V
 
     .line 669
     .line 670
@@ -2088,7 +1922,7 @@
     move-result-object v6
 
     .line 722
-    invoke-static {v2, v9, v6, v3}, Lmed;->d(Ljava/io/ByteArrayOutputStream;Ljava/lang/String;[BLjava/util/zip/CRC32;)V
+    invoke-static {v2, v9, v6, v3}, Lz3g;->d(Ljava/io/ByteArrayOutputStream;Ljava/lang/String;[BLjava/util/zip/CRC32;)V
 
     .line 723
     .line 724
@@ -2097,7 +1931,7 @@
 
     .line 726
     .line 727
-    invoke-static {v2, v4, v6, v3}, Lmed;->d(Ljava/io/ByteArrayOutputStream;Ljava/lang/String;[BLjava/util/zip/CRC32;)V
+    invoke-static {v2, v4, v6, v3}, Lz3g;->d(Ljava/io/ByteArrayOutputStream;Ljava/lang/String;[BLjava/util/zip/CRC32;)V
 
     .line 728
     .line 729
@@ -2536,7 +2370,7 @@
     return p0
 .end method
 
-.method private layers(Lorg/json/JSONObject;F)[Layc;
+.method private layers(Lorg/json/JSONObject;F)[Lenf;
     .locals 41
 
     .line 1
@@ -2608,7 +2442,7 @@
     .line 31
     .line 32
     .line 33
-    new-array v14, v12, [Layc;
+    new-array v14, v12, [Lenf;
 
     .line 34
     .line 35
@@ -2763,7 +2597,7 @@
     move-result-object v11
 
     .line 107
-    check-cast v11, Lnxc;
+    check-cast v11, Lsmf;
 
     .line 108
     .line 109
@@ -2791,7 +2625,7 @@
     move-result-object v0
 
     .line 121
-    check-cast v0, Lvwc;
+    check-cast v0, Lzlf;
 
     .line 122
     .line 123
@@ -3061,7 +2895,7 @@
 
     .line 247
     .line 248
-    new-instance v33, Lywc;
+    new-instance v33, Ldmf;
 
     .line 249
     .line 250
@@ -3085,7 +2919,7 @@
 
     .line 259
     .line 260
-    invoke-direct/range {v33 .. v38}, Lywc;-><init>(IIIILjava/lang/String;)V
+    invoke-direct/range {v33 .. v38}, Ldmf;-><init>(IIIILjava/lang/String;)V
 
     .line 261
     .line 262
@@ -3112,11 +2946,11 @@
     move v5, v11
 
     .line 272
-    new-instance v7, Lzwc;
+    new-instance v7, Lemf;
 
     .line 273
     .line 274
-    invoke-direct {v7, v0, v1, v5, v6}, Lzwc;-><init>(IIII)V
+    invoke-direct {v7, v0, v1, v5, v6}, Lemf;-><init>(IIII)V
 
     .line 275
     .line 276
@@ -3125,7 +2959,7 @@
 
     .line 278
     :goto_2
-    invoke-virtual {v11}, Laxc;->a()Landroid/graphics/Canvas;
+    invoke-virtual {v11}, Lfmf;->a()Landroid/graphics/Canvas;
 
     .line 279
     .line 280
@@ -3232,26 +3066,26 @@
 
     .line 321
     .line 322
-    invoke-virtual/range {v0 .. v8}, Lorg/telegram/utils/twidget/y;->g(Landroid/graphics/Canvas;Lvwc;Lrxc;FFFFF)V
+    invoke-virtual/range {v0 .. v8}, Lorg/telegram/utils/twidget/y;->g(Landroid/graphics/Canvas;Lzlf;Lwmf;FFFFF)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 323
     .line 324
     .line 325
-    invoke-virtual {v11}, Laxc;->d()V
+    invoke-virtual {v11}, Lfmf;->d()V
 
     .line 326
     .line 327
     .line 328
-    new-instance v0, Lnxc;
+    new-instance v0, Lsmf;
 
     .line 329
     .line 330
     long-to-int v1, v14
 
     .line 331
-    invoke-direct {v0, v11, v1}, Lnxc;-><init>(Laxc;I)V
+    invoke-direct {v0, v11, v1}, Lsmf;-><init>(Lfmf;I)V
 
     .line 332
     .line 333
@@ -3270,7 +3104,7 @@
     move-exception v0
 
     .line 339
-    invoke-virtual {v11}, Laxc;->d()V
+    invoke-virtual {v11}, Lfmf;->d()V
 
     .line 340
     .line 341
@@ -3332,7 +3166,7 @@
 
     .line 366
     .line 367
-    iget v0, v11, Lnxc;->b:I
+    iget v0, v11, Lsmf;->b:I
 
     .line 368
     .line 369
@@ -3344,15 +3178,15 @@
     .line 371
     .line 372
     :goto_3
-    iget-object v0, v11, Lnxc;->a:Laxc;
+    iget-object v0, v11, Lsmf;->a:Lfmf;
 
     .line 373
     .line 374
-    iget v1, v0, Laxc;->c:I
+    iget v1, v0, Lfmf;->c:I
 
     .line 375
     .line 376
-    iget v2, v0, Laxc;->a:I
+    iget v2, v0, Lfmf;->a:I
 
     .line 377
     .line 378
@@ -3362,11 +3196,11 @@
     int-to-long v1, v1
 
     .line 380
-    iget v4, v0, Laxc;->d:I
+    iget v4, v0, Lfmf;->d:I
 
     .line 381
     .line 382
-    iget v5, v0, Laxc;->b:I
+    iget v5, v0, Lfmf;->b:I
 
     .line 383
     .line 384
@@ -3561,7 +3395,7 @@
 
     .line 472
     .line 473
-    new-instance v31, Layc;
+    new-instance v31, Lenf;
 
     .line 474
     .line 475
@@ -3630,7 +3464,7 @@
 
     .line 505
     :goto_7
-    invoke-direct/range {v31 .. v40}, Layc;-><init>(Laxc;[F[FDDZ[F)V
+    invoke-direct/range {v31 .. v40}, Lenf;-><init>(Lfmf;[F[FDDZ[F)V
 
     .line 506
     .line 507
@@ -3711,7 +3545,7 @@
 
     .line 540
     :cond_e
-    new-array v0, v12, [Layc;
+    new-array v0, v12, [Lenf;
 
     .line 541
     .line 542
@@ -4258,7 +4092,7 @@
 
     .line 80
     .line 81
-    new-instance v4, Lywc;
+    new-instance v4, Ldmf;
 
     .line 82
     .line 83
@@ -4277,7 +4111,7 @@
 
     .line 89
     .line 90
-    invoke-direct/range {v4 .. v9}, Lywc;-><init>(IIIILjava/lang/String;)V
+    invoke-direct/range {v4 .. v9}, Ldmf;-><init>(IIIILjava/lang/String;)V
 
     .line 91
     .line 92
@@ -4304,11 +4138,11 @@
 
     .line 100
     .line 101
-    new-instance v4, Lzwc;
+    new-instance v4, Lemf;
 
     .line 102
     .line 103
-    invoke-direct {v4, v5, v5, v9, v14}, Lzwc;-><init>(IIII)V
+    invoke-direct {v4, v5, v5, v9, v14}, Lemf;-><init>(IIII)V
 
     .line 104
     .line 105
@@ -4318,7 +4152,7 @@
     .line 107
     :goto_1
     :try_start_0
-    invoke-static {v1}, Lvwc;->b([B)Lvwc;
+    invoke-static {v1}, Lzlf;->b([B)Lzlf;
 
     .line 108
     .line 109
@@ -4362,7 +4196,7 @@
     .line 129
     .line 130
     .line 131
-    invoke-virtual {v15}, Laxc;->a()Landroid/graphics/Canvas;
+    invoke-virtual {v15}, Lfmf;->a()Landroid/graphics/Canvas;
 
     .line 132
     .line 133
@@ -4410,7 +4244,7 @@
 
     .line 150
     .line 151
-    invoke-virtual/range {v0 .. v8}, Lorg/telegram/utils/twidget/y;->g(Landroid/graphics/Canvas;Lvwc;Lrxc;FFFFF)V
+    invoke-virtual/range {v0 .. v8}, Lorg/telegram/utils/twidget/y;->g(Landroid/graphics/Canvas;Lzlf;Lwmf;FFFFF)V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -4424,12 +4258,12 @@
 
     .line 156
     :try_start_2
-    invoke-virtual {v15}, Laxc;->d()V
+    invoke-virtual {v15}, Lfmf;->d()V
 
     .line 157
     .line 158
     .line 159
-    invoke-direct {v1, v9, v0}, Lorg/telegram/utils/twidget/WidgetSandboxBackend;->layers(Lorg/json/JSONObject;F)[Layc;
+    invoke-direct {v1, v9, v0}, Lorg/telegram/utils/twidget/WidgetSandboxBackend;->layers(Lorg/json/JSONObject;F)[Lenf;
 
     .line 160
     .line 161
@@ -4488,7 +4322,7 @@
 
     .line 187
     .line 188
-    iget v11, v2, Lvwc;->b:I
+    iget v11, v2, Lzlf;->b:I
 
     .line 189
     .line 190
@@ -4498,7 +4332,7 @@
     move-wide v3, v12
 
     .line 192
-    iget-object v12, v1, Lorg/telegram/utils/twidget/WidgetSandboxBackend;->text:Lgyc;
+    iget-object v12, v1, Lorg/telegram/utils/twidget/WidgetSandboxBackend;->text:Lknf;
     :try_end_2
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_1
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
@@ -4528,7 +4362,7 @@
 
     .line 204
     :try_start_3
-    invoke-virtual/range {v0 .. v12}, Lorg/telegram/utils/twidget/z;->c(Laxc;[Layc;DIIFFIIILgyc;)V
+    invoke-virtual/range {v0 .. v12}, Lorg/telegram/utils/twidget/z;->c(Lfmf;[Lenf;DIIFFIIILknf;)V
     :try_end_3
     .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_0
     .catchall {:try_start_3 .. :try_end_3} :catchall_1
@@ -4557,7 +4391,7 @@
 
     .line 216
     :try_start_4
-    invoke-virtual {v1}, Laxc;->d()V
+    invoke-virtual {v1}, Lfmf;->d()V
 
     .line 217
     .line 218
@@ -4584,7 +4418,7 @@
     .line 224
     :goto_2
     :try_start_5
-    invoke-virtual {v1}, Laxc;->b()V
+    invoke-virtual {v1}, Lfmf;->b()V
 
     .line 225
     .line 226
@@ -4621,7 +4455,7 @@
 
     .line 240
     .line 241
-    invoke-static {v0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {v0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 242
     .line 243
@@ -4629,7 +4463,7 @@
     return-void
 .end method
 
-.method private reserveCanvas(III)Luwc;
+.method private reserveCanvas(III)Lylf;
     .locals 6
 
     .line 1
@@ -4758,11 +4592,11 @@
     move-result-object v4
 
     .line 59
-    check-cast v4, Luwc;
+    check-cast v4, Lylf;
 
     .line 60
     .line 61
-    iget-wide v4, v4, Luwc;->W:J
+    iget-wide v4, v4, Lylf;->W:J
 
     .line 62
     .line 63
@@ -4806,7 +4640,7 @@
     move-result-object p3
 
     .line 82
-    check-cast p3, Luwc;
+    check-cast p3, Lylf;
 
     .line 83
     .line 84
@@ -4814,11 +4648,11 @@
 
     .line 85
     .line 86
-    new-instance p3, Luwc;
+    new-instance p3, Lylf;
 
     .line 87
     .line 88
-    invoke-direct {p3, p1}, Luwc;-><init>(I)V
+    invoke-direct {p3, p1}, Lylf;-><init>(I)V
 
     .line 89
     .line 90
@@ -4841,7 +4675,7 @@
     .line 99
     .line 100
     :cond_2
-    iput-wide v0, p3, Luwc;->W:J
+    iput-wide v0, p3, Lylf;->W:J
 
     .line 101
     .line 102
@@ -4889,7 +4723,7 @@
 
     .line 117
     .line 118
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 119
     .line 120
@@ -5894,7 +5728,7 @@
     move-result-object p0
 
     .line 11
-    check-cast p0, Luwc;
+    check-cast p0, Lylf;
 
     .line 12
     .line 13
@@ -5909,7 +5743,7 @@
 
     .line 17
     :cond_0
-    invoke-virtual {p0}, Luwc;->j()Landroid/graphics/Bitmap;
+    invoke-virtual {p0}, Lylf;->j()Landroid/graphics/Bitmap;
 
     .line 18
     .line 19
@@ -5944,7 +5778,7 @@
     move-result-object p0
 
     .line 11
-    check-cast p0, Luwc;
+    check-cast p0, Lylf;
 
     .line 12
     .line 13
@@ -5959,7 +5793,7 @@
 
     .line 17
     :cond_0
-    invoke-virtual {p0}, Luwc;->j()Landroid/graphics/Bitmap;
+    invoke-virtual {p0}, Lylf;->j()Landroid/graphics/Bitmap;
 
     .line 18
     .line 19
@@ -6049,7 +5883,7 @@
     move-result-object v4
 
     .line 38
-    check-cast v4, Luwc;
+    check-cast v4, Lylf;
 
     .line 39
     .line 40
@@ -6107,7 +5941,7 @@
 
     .line 63
     .line 64
-    iget-object v7, v4, Luwc;->o:Landroid/graphics/Bitmap;
+    iget-object v7, v4, Lylf;->o:Landroid/graphics/Bitmap;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -6141,7 +5975,7 @@
     move-result v13
 
     .line 78
-    iget-object v5, v4, Luwc;->o:Landroid/graphics/Bitmap;
+    iget-object v5, v4, Lylf;->o:Landroid/graphics/Bitmap;
 
     .line 79
     .line 80
@@ -6165,7 +5999,7 @@
     move-result v5
 
     .line 90
-    iget-object v7, v4, Luwc;->o:Landroid/graphics/Bitmap;
+    iget-object v7, v4, Lylf;->o:Landroid/graphics/Bitmap;
 
     .line 91
     .line 92
@@ -6212,7 +6046,7 @@
 
     .line 112
     .line 113
-    iget-object v8, v4, Luwc;->o:Landroid/graphics/Bitmap;
+    iget-object v8, v4, Lylf;->o:Landroid/graphics/Bitmap;
 
     .line 114
     .line 115
@@ -6451,7 +6285,7 @@
     move-result-object p0
 
     .line 17
-    check-cast p0, Luwc;
+    check-cast p0, Lylf;
 
     .line 18
     .line 19
@@ -6464,7 +6298,7 @@
 
     .line 21
     .line 22
-    invoke-virtual {p0}, Luwc;->i()V
+    invoke-virtual {p0}, Lylf;->i()V
 
     .line 23
     .line 24
@@ -6518,7 +6352,7 @@
 
     .line 12
     .line 13
-    invoke-direct {p0, p1, p2, p3}, Lorg/telegram/utils/twidget/WidgetSandboxBackend;->reserveCanvas(III)Luwc;
+    invoke-direct {p0, p1, p2, p3}, Lorg/telegram/utils/twidget/WidgetSandboxBackend;->reserveCanvas(III)Lylf;
 
     .line 14
     .line 15
@@ -6530,7 +6364,7 @@
 
     .line 18
     :try_start_0
-    iget-object v1, v0, Luwc;->o:Landroid/graphics/Bitmap;
+    iget-object v1, v0, Lylf;->o:Landroid/graphics/Bitmap;
 
     .line 19
     .line 20
@@ -6550,7 +6384,7 @@
 
     .line 27
     .line 28
-    iget-object v1, v0, Luwc;->o:Landroid/graphics/Bitmap;
+    iget-object v1, v0, Lylf;->o:Landroid/graphics/Bitmap;
 
     .line 29
     .line 30
@@ -6567,7 +6401,7 @@
     .line 35
     .line 36
     :cond_0
-    iget-object v1, v0, Luwc;->o:Landroid/graphics/Bitmap;
+    iget-object v1, v0, Lylf;->o:Landroid/graphics/Bitmap;
 
     .line 37
     .line 38
@@ -6593,7 +6427,7 @@
     move-result-object p2
 
     .line 49
-    iput-object p2, v0, Luwc;->o:Landroid/graphics/Bitmap;
+    iput-object p2, v0, Lylf;->o:Landroid/graphics/Bitmap;
 
     .line 50
     .line 51
@@ -6601,7 +6435,7 @@
 
     .line 52
     .line 53
-    iget-object p3, v0, Luwc;->o:Landroid/graphics/Bitmap;
+    iget-object p3, v0, Lylf;->o:Landroid/graphics/Bitmap;
 
     .line 54
     .line 55
@@ -6610,19 +6444,19 @@
     .line 56
     .line 57
     .line 58
-    iput-object p2, v0, Luwc;->q:Landroid/graphics/Canvas;
+    iput-object p2, v0, Lylf;->q:Landroid/graphics/Canvas;
 
     .line 59
     .line 60
     :cond_2
-    iput-object p4, v0, Luwc;->t:[I
+    iput-object p4, v0, Lylf;->t:[I
 
     .line 61
     .line 62
     const/4 p2, 0x0
 
     .line 63
-    iput p2, v0, Luwc;->u:I
+    iput p2, v0, Lylf;->u:I
 
     .line 64
     .line 65
@@ -6630,11 +6464,11 @@
 
     .line 66
     .line 67
-    iput-wide p2, v0, Luwc;->X:J
+    iput-wide p2, v0, Lylf;->X:J
 
     .line 68
     .line 69
-    iget-object p2, v0, Luwc;->q:Landroid/graphics/Canvas;
+    iget-object p2, v0, Lylf;->q:Landroid/graphics/Canvas;
 
     .line 70
     .line 71
@@ -6653,7 +6487,7 @@
 
     .line 76
     :try_start_1
-    iget v1, v0, Luwc;->u:I
+    iget v1, v0, Lylf;->u:I
 
     .line 77
     .line 78
@@ -6664,7 +6498,7 @@
 
     .line 80
     .line 81
-    invoke-virtual {v0, p0}, Luwc;->h(Ltwc;)V
+    invoke-virtual {v0, p0}, Lylf;->h(Lxlf;)V
     :try_end_1
     .catch Ljava/lang/ArrayIndexOutOfBoundsException; {:try_start_1 .. :try_end_1} :catch_0
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
@@ -6677,7 +6511,7 @@
     .line 85
     :cond_3
     :try_start_2
-    iget-object p4, v0, Luwc;->q:Landroid/graphics/Canvas;
+    iget-object p4, v0, Lylf;->q:Landroid/graphics/Canvas;
 
     .line 86
     .line 87
@@ -6686,11 +6520,11 @@
     .line 88
     .line 89
     .line 90
-    iput-object p3, v0, Luwc;->t:[I
+    iput-object p3, v0, Lylf;->t:[I
 
     .line 91
     .line 92
-    iget p2, v0, Luwc;->r:I
+    iget p2, v0, Lylf;->r:I
 
     .line 93
     .line 94
@@ -6698,7 +6532,7 @@
 
     .line 95
     .line 96
-    iput p2, v0, Luwc;->r:I
+    iput p2, v0, Lylf;->r:I
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
@@ -6731,7 +6565,7 @@
 
     .line 110
     .line 111
-    invoke-virtual {v0}, Luwc;->i()V
+    invoke-virtual {v0}, Lylf;->i()V
 
     .line 112
     .line 113
@@ -6765,7 +6599,7 @@
 
     .line 124
     :try_start_4
-    iget-object p1, v0, Luwc;->q:Landroid/graphics/Canvas;
+    iget-object p1, v0, Lylf;->q:Landroid/graphics/Canvas;
 
     .line 125
     .line 126
@@ -6774,11 +6608,11 @@
     .line 127
     .line 128
     .line 129
-    iput-object p3, v0, Luwc;->t:[I
+    iput-object p3, v0, Lylf;->t:[I
 
     .line 130
     .line 131
-    iget p1, v0, Luwc;->r:I
+    iget p1, v0, Lylf;->r:I
 
     .line 132
     .line 133
@@ -6786,7 +6620,7 @@
 
     .line 134
     .line 135
-    iput p1, v0, Luwc;->r:I
+    iput p1, v0, Lylf;->r:I
 
     .line 136
     .line 137
@@ -6814,7 +6648,7 @@
 
     .line 143
     .line 144
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 145
     .line 146
@@ -6933,7 +6767,7 @@
 
     .line 24
     .line 25
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 26
     .line 27
@@ -7537,7 +7371,7 @@
     move-result-object p0
 
     .line 5
-    invoke-static {p0}, Li10;->d(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0}, Lh20;->d(Ljava/lang/String;)Ljava/lang/String;
 
     .line 6
     .line 7
@@ -7776,7 +7610,7 @@
 
     .line 22
     .line 23
-    invoke-static {p3}, Lvwc;->b([B)Lvwc;
+    invoke-static {p3}, Lzlf;->b([B)Lzlf;
 
     .line 24
     .line 25
@@ -7919,7 +7753,7 @@
 
     .line 84
     .line 85
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 86
     .line 87
@@ -7959,76 +7793,75 @@
     .line 14
     .line 15
     .line 16
-    new-instance v1, Lo3c;
+    new-instance v1, Lcmf;
 
     .line 17
     .line 18
-    const/16 v2, 0x13
+    const/4 v2, 0x2
 
     .line 19
-    .line 20
-    invoke-direct {v1, v0, v2}, Lo3c;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v1, v0, v2}, Lcmf;-><init>(Ljava/lang/Object;B)V
 
+    .line 20
     .line 21
     .line 22
-    .line 23
     iget-object v0, p0, Lorg/telegram/utils/twidget/WidgetSandboxBackend;->owner:Lorg/telegram/utils/twidget/z;
 
+    .line 23
     .line 24
-    .line 25
     iget v0, v0, Lorg/telegram/utils/twidget/z;->l:F
 
+    .line 25
     .line 26
-    .line 27
-    invoke-static {p1, v1, v0}, Lgyc;->a(Ljava/lang/String;Lo3c;F)Lgyc;
+    invoke-static {p1, v1, v0}, Lknf;->a(Ljava/lang/String;Lcmf;F)Lknf;
 
+    .line 27
     .line 28
     .line 29
-    .line 30
     move-result-object p1
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 31
+    .line 30
     goto :goto_0
 
-    .line 32
+    .line 31
     :catch_0
     const/4 p1, 0x0
 
-    .line 33
+    .line 32
     :goto_0
     iget-object v0, p0, Lorg/telegram/utils/twidget/WidgetSandboxBackend;->recordLock:Ljava/lang/Object;
 
+    .line 33
     .line 34
-    .line 35
     monitor-enter v0
 
-    .line 36
+    .line 35
     :try_start_1
-    iput-object p1, p0, Lorg/telegram/utils/twidget/WidgetSandboxBackend;->text:Lgyc;
+    iput-object p1, p0, Lorg/telegram/utils/twidget/WidgetSandboxBackend;->text:Lknf;
 
+    .line 36
     .line 37
-    .line 38
     monitor-exit v0
 
-    .line 39
+    .line 38
     return-void
 
-    .line 40
+    .line 39
     :goto_1
     monitor-exit v0
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 41
+    .line 40
     throw p0
 
-    .line 42
+    .line 41
     :catchall_0
     move-exception p0
 
-    .line 43
+    .line 42
     goto :goto_1
 .end method
 
@@ -8044,7 +7877,7 @@
 .end method
 
 .method public signal(I[B)V
-    .locals 25
+    .locals 24
 
     .line 1
     move/from16 v2, p1
@@ -8105,7 +7938,7 @@
 
     .line 29
     .line 30
-    if-eqz v0, :cond_22
+    if-eqz v0, :cond_23
 
     .line 31
     .line 32
@@ -8122,7 +7955,7 @@
     .line 37
     .line 38
     .line 39
-    if-gt v2, v3, :cond_22
+    if-gt v2, v3, :cond_23
 
     .line 40
     .line 41
@@ -8190,7 +8023,7 @@
     move-result v3
 
     .line 72
-    if-eqz v3, :cond_22
+    if-eqz v3, :cond_23
 
     .line 73
     .line 74
@@ -8243,7 +8076,7 @@
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     .line 96
-    if-eqz v5, :cond_22
+    if-eqz v5, :cond_23
 
     .line 97
     .line 98
@@ -8251,11 +8084,11 @@
 
     .line 99
     .line 100
-    new-instance v2, Lwxc;
+    new-instance v2, Lbnf;
 
     .line 101
     .line 102
-    invoke-direct {v2, v1, v4}, Lwxc;-><init>(Lorg/telegram/utils/twidget/z;B)V
+    invoke-direct {v2, v1, v4}, Lbnf;-><init>(Lorg/telegram/utils/twidget/z;B)V
 
     .line 103
     .line 104
@@ -8290,7 +8123,7 @@
 
     .line 114
     .line 115
-    if-eq v2, v6, :cond_22
+    if-eq v2, v6, :cond_23
 
     .line 116
     .line 117
@@ -8298,7 +8131,7 @@
 
     .line 118
     .line 119
-    if-nez v7, :cond_22
+    if-nez v7, :cond_23
 
     .line 120
     .line 121
@@ -8306,331 +8139,331 @@
 
     .line 122
     .line 123
-    const/4 v8, 0x0
-
-    .line 124
     const/16 v11, 0x13
 
+    .line 124
     .line 125
-    .line 126
-    if-eq v2, v7, :cond_1e
+    if-eq v2, v7, :cond_1f
 
+    .line 126
     .line 127
+    if-eq v2, v11, :cond_1f
+
     .line 128
+    .line 129
+    const/16 v7, 0x100
+
+    .line 130
+    .line 131
+    const/16 v11, 0xd
+
+    .line 132
+    .line 133
+    if-eq v2, v11, :cond_1d
+
+    .line 134
+    .line 135
+    const/16 v11, 0xe
+
+    .line 136
+    .line 137
     if-eq v2, v11, :cond_1e
 
-    .line 129
-    .line 130
-    const/16 v11, 0x100
-
-    .line 131
-    .line 132
-    const/16 v12, 0xd
-
-    .line 133
-    .line 134
-    if-eq v2, v12, :cond_1c
-
-    .line 135
-    .line 136
-    const/16 v12, 0xe
-
-    .line 137
     .line 138
-    if-eq v2, v12, :cond_1d
-
     .line 139
+    const/16 v11, 0xb
+
     .line 140
-    const/16 v12, 0xb
-
     .line 141
-    .line 142
-    if-ne v2, v12, :cond_4
+    const/16 v12, 0x9
 
+    .line 142
     .line 143
+    if-ne v2, v11, :cond_4
+
     .line 144
+    .line 145
     iget-object v2, v1, Lorg/telegram/utils/twidget/z;->a:Landroid/os/Handler;
 
-    .line 145
     .line 146
-    new-instance v3, Lxxc;
-
     .line 147
-    .line 148
-    invoke-direct {v3, v1, v0, v8}, Lxxc;-><init>(Lorg/telegram/utils/twidget/z;Ljava/lang/Object;B)V
+    new-instance v3, Lnkf;
 
+    .line 148
     .line 149
+    invoke-direct {v3, v1, v0, v12}, Lnkf;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+
     .line 150
     .line 151
+    .line 152
     invoke-virtual {v2, v3}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
-    .line 152
     .line 153
     .line 154
+    .line 155
     return-void
 
-    .line 155
+    .line 156
     :cond_4
     const/16 v13, 0x12
 
-    .line 156
     .line 157
+    .line 158
     const/4 v15, 0x4
 
-    .line 158
+    .line 159
     move/from16 p0, v4
 
-    .line 159
     .line 160
-    move/from16 p2, v6
-
     .line 161
+    const/4 v4, 0x3
+
     .line 162
     const-wide/16 v16, 0x0
 
     .line 163
     .line 164
-    const-wide/high16 v9, -0x4010000000000000L    # -1.0
+    move/from16 p2, v5
 
     .line 165
     .line 166
-    if-ne v2, v13, :cond_5
+    move v10, v6
 
     .line 167
+    const-wide/high16 v5, -0x4010000000000000L    # -1.0
+
     .line 168
+    .line 169
+    if-ne v2, v13, :cond_5
+
+    .line 170
+    .line 171
     :try_start_3
     new-instance v2, Lorg/json/JSONObject;
 
-    .line 169
-    .line 170
-    invoke-direct {v2, v0}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
-
-    .line 171
     .line 172
     .line 173
-    const-string v0, "receive"
+    invoke-direct {v2, v0}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
 
     .line 174
     .line 175
-    move v13, v5
-
     .line 176
-    const/16 v18, 0x1
+    const-string v0, "receive"
 
     .line 177
     .line 178
-    invoke-virtual {v2, v0}, Lorg/json/JSONObject;->optDouble(Ljava/lang/String;)D
+    const/4 v13, 0x0
 
     .line 179
+    const/16 v18, 0x1
+
     .line 180
     .line 181
-    move-result-wide v5
+    invoke-virtual {v2, v0}, Lorg/json/JSONObject;->optDouble(Ljava/lang/String;)D
 
     .line 182
-    double-to-float v0, v5
-
     .line 183
-    const-string v3, "animate"
-
     .line 184
+    move-result-wide v8
+
     .line 185
-    invoke-virtual {v2, v3}, Lorg/json/JSONObject;->optDouble(Ljava/lang/String;)D
+    double-to-float v0, v8
 
     .line 186
+    const-string v3, "animate"
+
     .line 187
     .line 188
-    move-result-wide v5
+    invoke-virtual {v2, v3}, Lorg/json/JSONObject;->optDouble(Ljava/lang/String;)D
 
     .line 189
-    double-to-float v3, v5
-
     .line 190
-    const-string v5, "paint"
-
     .line 191
+    move-result-wide v7
+
     .line 192
-    invoke-virtual {v2, v5}, Lorg/json/JSONObject;->optDouble(Ljava/lang/String;)D
+    double-to-float v3, v7
 
     .line 193
+    const-string v7, "paint"
+
     .line 194
     .line 195
-    move-result-wide v5
+    invoke-virtual {v2, v7}, Lorg/json/JSONObject;->optDouble(Ljava/lang/String;)D
 
     .line 196
-    double-to-float v5, v5
-
     .line 197
-    const-string v6, "serialize"
-
     .line 198
+    move-result-wide v7
+
     .line 199
-    move/from16 v20, v13
+    double-to-float v7, v7
 
     .line 200
+    const-string v8, "serialize"
+
     .line 201
-    const/16 v19, 0x5
-
     .line 202
-    .line 203
-    invoke-virtual {v2, v6}, Lorg/json/JSONObject;->optDouble(Ljava/lang/String;)D
+    invoke-virtual {v2, v8}, Lorg/json/JSONObject;->optDouble(Ljava/lang/String;)D
 
+    .line 203
     .line 204
     .line 205
+    move-result-wide v8
+
     .line 206
-    move-result-wide v13
+    double-to-float v8, v8
 
     .line 207
-    double-to-float v6, v13
+    const-string v9, "ticks"
 
     .line 208
-    const-string v11, "ticks"
-
     .line 209
-    .line 210
-    invoke-virtual {v2, v11}, Lorg/json/JSONObject;->optDouble(Ljava/lang/String;)D
+    move/from16 v20, v13
 
+    .line 210
     .line 211
+    const/16 v19, 0x5
+
     .line 212
     .line 213
-    move-result-wide v13
+    invoke-virtual {v2, v9}, Lorg/json/JSONObject;->optDouble(Ljava/lang/String;)D
 
     .line 214
-    double-to-float v11, v13
-
     .line 215
-    const-string v13, "framesSent"
-
     .line 216
-    .line 217
-    invoke-virtual {v2, v13}, Lorg/json/JSONObject;->optDouble(Ljava/lang/String;)D
-
-    .line 218
-    .line 219
-    .line 220
     move-result-wide v13
 
+    .line 217
+    double-to-float v9, v13
+
+    .line 218
+    const-string v13, "framesSent"
+
+    .line 219
+    .line 220
+    invoke-virtual {v2, v13}, Lorg/json/JSONObject;->optDouble(Ljava/lang/String;)D
+
     .line 221
+    .line 222
+    .line 223
+    move-result-wide v13
+
+    .line 224
     double-to-float v13, v13
 
-    .line 222
+    .line 225
     const-string v14, "opsLatency"
 
-    .line 223
-    .line 224
-    move/from16 v16, v5
-
-    .line 225
     .line 226
-    const/16 v21, 0x3
-
     .line 227
-    .line 228
-    invoke-virtual {v2, v14}, Lorg/json/JSONObject;->optDouble(Ljava/lang/String;)D
+    move/from16 v21, v12
 
+    .line 228
     .line 229
+    move/from16 v16, v13
+
     .line 230
     .line 231
-    move-result-wide v4
+    invoke-virtual {v2, v14}, Lorg/json/JSONObject;->optDouble(Ljava/lang/String;)D
 
     .line 232
-    double-to-float v4, v4
-
     .line 233
-    const-string v5, "validate"
-
     .line 234
+    move-result-wide v12
+
     .line 235
-    move v14, v8
+    double-to-float v12, v12
 
     .line 236
-    const/16 v22, 0x9
+    const-string v13, "validate"
 
     .line 237
     .line 238
-    invoke-virtual {v2, v5, v9, v10}, Lorg/json/JSONObject;->optDouble(Ljava/lang/String;D)D
+    invoke-virtual {v2, v13, v5, v6}, Lorg/json/JSONObject;->optDouble(Ljava/lang/String;D)D
 
     .line 239
     .line 240
     .line 241
-    move-result-wide v7
+    move-result-wide v13
 
     .line 242
-    double-to-float v5, v7
+    double-to-float v13, v13
 
     .line 243
-    const-string v7, "hop"
+    const-string v14, "hop"
 
     .line 244
     .line 245
-    invoke-virtual {v2, v7, v9, v10}, Lorg/json/JSONObject;->optDouble(Ljava/lang/String;D)D
+    invoke-virtual {v2, v14, v5, v6}, Lorg/json/JSONObject;->optDouble(Ljava/lang/String;D)D
 
     .line 246
     .line 247
     .line 248
-    move-result-wide v7
+    move-result-wide v5
 
     .line 249
-    double-to-float v2, v7
+    double-to-float v2, v5
 
     .line 250
-    new-array v7, v12, [F
+    new-array v5, v11, [F
 
     .line 251
     .line 252
-    aput v0, v7, v14
+    aput v0, v5, v20
 
     .line 253
     .line 254
-    aput v3, v7, v18
+    aput v3, v5, v18
 
     .line 255
     .line 256
     const/4 v0, 0x2
 
     .line 257
-    aput v16, v7, v0
+    aput v7, v5, v0
 
     .line 258
     .line 259
-    aput v6, v7, v21
+    aput v8, v5, v4
 
     .line 260
     .line 261
     const/4 v0, 0x0
 
     .line 262
-    aput v0, v7, v15
+    aput v0, v5, v15
 
     .line 263
     .line 264
-    aput v0, v7, v19
+    aput v0, v5, v19
 
     .line 265
     .line 266
-    aput v11, v7, p0
+    aput v9, v5, p0
 
     .line 267
     .line 268
     const/4 v0, 0x7
 
     .line 269
-    aput v13, v7, v0
+    aput v16, v5, v0
 
     .line 270
     .line 271
-    aput v4, v7, v20
+    aput v12, v5, p2
 
     .line 272
     .line 273
-    aput v5, v7, v22
+    aput v13, v5, v21
 
     .line 274
     .line 275
-    aput v2, v7, p2
+    aput v2, v5, v10
 
     .line 276
     .line 277
-    iput-object v7, v1, Lorg/telegram/utils/twidget/z;->S:[F
+    iput-object v5, v1, Lorg/telegram/utils/twidget/z;->S:[F
 
     .line 278
     .line 279
@@ -8638,1526 +8471,1530 @@
 
     .line 280
     :cond_5
-    move/from16 v20, v5
+    move/from16 v21, v12
 
     .line 281
     .line 282
-    move v14, v8
-
-    .line 283
     const/16 v18, 0x1
 
+    .line 283
     .line 284
-    .line 285
     const/16 v19, 0x5
 
+    .line 285
     .line 286
+    const/16 v20, 0x0
+
     .line 287
-    const/16 v21, 0x3
-
     .line 288
+    const/16 v8, 0x10
+
     .line 289
-    const/16 v22, 0x9
-
     .line 290
+    if-eq v2, v8, :cond_23
+
     .line 291
-    const/16 v4, 0x10
-
     .line 292
+    const/16 v8, 0x11
+
     .line 293
-    if-eq v2, v4, :cond_22
-
     .line 294
+    if-eq v2, v8, :cond_23
+
     .line 295
-    const/16 v4, 0x11
-
     .line 296
+    move/from16 v8, v21
+
     .line 297
-    if-eq v2, v4, :cond_22
-
     .line 298
+    if-eq v2, v8, :cond_23
+
     .line 299
-    move/from16 v4, v22
-
     .line 300
-    .line 301
-    if-eq v2, v4, :cond_22
-
-    .line 302
-    .line 303
-    move/from16 v4, v21
-
-    .line 304
-    .line 305
     if-ne v2, v4, :cond_6
 
+    .line 301
+    .line 302
+    new-instance v2, Lorg/json/JSONObject;
+
+    .line 303
+    .line 304
+    invoke-direct {v2, v0}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
+
+    .line 305
     .line 306
     .line 307
-    new-instance v2, Lorg/json/JSONObject;
+    const-string v0, "x"
 
     .line 308
     .line 309
-    invoke-direct {v2, v0}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v2, v0}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;)Z
 
     .line 310
     .line 311
     .line 312
-    const-string v0, "x"
-
-    .line 313
-    .line 314
-    invoke-virtual {v2, v0}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;)Z
-
-    .line 315
-    .line 316
-    .line 317
     move-result v3
 
-    .line 318
+    .line 313
     const-string v0, "y"
 
-    .line 319
-    .line 320
+    .line 314
+    .line 315
     invoke-virtual {v2, v0}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;)Z
 
-    .line 321
-    .line 322
-    .line 323
+    .line 316
+    .line 317
+    .line 318
     move-result v4
 
-    .line 324
+    .line 319
     const-string v0, "hold"
 
-    .line 325
-    .line 326
+    .line 320
+    .line 321
     invoke-virtual {v2, v0}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;)Z
 
-    .line 327
-    .line 328
-    .line 329
+    .line 322
+    .line 323
+    .line 324
     move-result v5
     :try_end_3
     .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_0
 
-    .line 330
+    .line 325
     iget-object v0, v1, Lorg/telegram/utils/twidget/z;->a:Landroid/os/Handler;
 
-    .line 331
-    .line 332
+    .line 326
+    .line 327
     move-object v2, v1
 
-    .line 333
-    new-instance v1, Lsb4;
+    .line 328
+    new-instance v1, Ljd4;
 
-    .line 334
-    .line 335
+    .line 329
+    .line 330
     const/4 v6, 0x1
 
-    .line 336
-    invoke-direct/range {v1 .. v6}, Lsb4;-><init>(Ljava/lang/Object;ZZZB)V
+    .line 331
+    invoke-direct/range {v1 .. v6}, Ljd4;-><init>(Ljava/lang/Object;ZZZB)V
 
-    .line 337
-    .line 338
-    .line 339
+    .line 332
+    .line 333
+    .line 334
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
-    .line 340
-    .line 341
-    .line 342
+    .line 335
+    .line 336
+    .line 337
     return-void
 
-    .line 343
+    .line 338
     :cond_6
     if-ne v2, v15, :cond_e
 
-    .line 344
-    .line 345
+    .line 339
+    .line 340
     :try_start_4
     new-instance v2, Lorg/json/JSONObject;
 
+    .line 341
+    .line 342
+    invoke-direct {v2, v0}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
+
+    .line 343
+    .line 344
+    .line 345
+    const-string v0, "loaded"
+
     .line 346
     .line 347
-    invoke-direct {v2, v0}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v2, v0}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;)Z
 
     .line 348
     .line 349
     .line 350
-    const-string v0, "loaded"
-
-    .line 351
-    .line 352
-    invoke-virtual {v2, v0}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;)Z
-
-    .line 353
-    .line 354
-    .line 355
     move-result v0
 
-    .line 356
+    .line 351
     if-eqz v0, :cond_7
 
-    .line 357
-    .line 358
+    .line 352
+    .line 353
     move/from16 v0, v18
 
-    .line 359
-    .line 360
+    .line 354
+    .line 355
     iput-boolean v0, v1, Lorg/telegram/utils/twidget/z;->B:Z
 
-    .line 361
-    .line 362
+    .line 356
+    .line 357
     :cond_7
     iget-boolean v0, v1, Lorg/telegram/utils/twidget/z;->f0:Z
 
-    .line 363
-    .line 364
+    .line 358
+    .line 359
     if-nez v0, :cond_8
 
-    .line 365
-    .line 366
+    .line 360
+    .line 361
     const-string v0, "engine"
 
-    .line 367
-    .line 368
+    .line 362
+    .line 363
     invoke-virtual {v2, v0}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
 
-    .line 369
-    .line 370
-    .line 371
+    .line 364
+    .line 365
+    .line 366
     move-result v0
 
-    .line 372
+    .line 367
     if-eqz v0, :cond_8
+
+    .line 368
+    .line 369
+    const/4 v0, 0x1
+
+    .line 370
+    iput-boolean v0, v1, Lorg/telegram/utils/twidget/z;->f0:Z
+
+    .line 371
+    .line 372
+    sget-boolean v0, Luy0;->a:Z
 
     .line 373
     .line 374
-    const/4 v0, 0x1
-
-    .line 375
-    iput-boolean v0, v1, Lorg/telegram/utils/twidget/z;->f0:Z
-
-    .line 376
-    .line 377
-    sget-boolean v0, Lcy0;->a:Z
-
-    .line 378
-    .line 379
     if-eqz v0, :cond_8
 
+    .line 375
+    .line 376
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 377
+    .line 378
+    invoke-direct {v0, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 379
     .line 380
     .line 381
-    new-instance v0, Ljava/lang/StringBuilder;
+    const-string v3, "engine"
 
     .line 382
     .line 383
-    invoke-direct {v0, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v2, v3}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
     .line 384
     .line 385
     .line 386
-    const-string v3, "engine"
-
-    .line 387
-    .line 388
-    invoke-virtual {v2, v3}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
-
-    .line 389
-    .line 390
-    .line 391
     move-result-object v3
 
+    .line 387
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 388
+    .line 389
+    .line 390
+    const-string v3, ", "
+
+    .line 391
     .line 392
     invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 393
     .line 394
     .line 395
-    const-string v3, ", "
+    const-string v3, "boot"
 
     .line 396
     .line 397
-    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v3}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
     .line 398
     .line 399
     .line 400
-    const-string v3, "boot"
-
-    .line 401
-    .line 402
-    invoke-virtual {v2, v3}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
-
-    .line 403
-    .line 404
-    .line 405
     move-result-object v3
 
-    .line 406
+    .line 401
     invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 407
-    .line 408
-    .line 409
+    .line 402
+    .line 403
+    .line 404
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    .line 410
-    .line 411
-    .line 412
+    .line 405
+    .line 406
+    .line 407
     move-result-object v0
 
-    .line 413
-    invoke-static {v0}, Lf84;->b(Ljava/lang/String;)V
+    .line 408
+    invoke-static {v0}, Lu94;->b(Ljava/lang/String;)V
 
-    .line 414
-    .line 415
-    .line 416
+    .line 409
+    .line 410
+    .line 411
     :cond_8
     const-string v0, "bottom"
 
-    .line 417
-    .line 418
+    .line 412
+    .line 413
     const-string v3, "resizeAnchor"
 
-    .line 419
-    .line 420
+    .line 414
+    .line 415
     invoke-virtual {v2, v3}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
-    .line 421
-    .line 422
-    .line 423
+    .line 416
+    .line 417
+    .line 418
     move-result-object v3
 
-    .line 424
+    .line 419
     invoke-virtual {v0, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    .line 425
-    .line 426
-    .line 427
+    .line 420
+    .line 421
+    .line 422
     move-result v0
 
-    .line 428
+    .line 423
     iput-boolean v0, v1, Lorg/telegram/utils/twidget/z;->G:Z
 
-    .line 429
-    .line 430
+    .line 424
+    .line 425
     const-string v0, "rendered"
 
-    .line 431
-    .line 432
+    .line 426
+    .line 427
     invoke-virtual {v2, v0}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;)Z
 
-    .line 433
-    .line 434
-    .line 435
+    .line 428
+    .line 429
+    .line 430
     move-result v0
 
-    .line 436
+    .line 431
     if-eqz v0, :cond_b
 
-    .line 437
-    .line 438
+    .line 432
+    .line 433
     iget-boolean v0, v1, Lorg/telegram/utils/twidget/z;->E:Z
 
-    .line 439
-    .line 440
+    .line 434
+    .line 435
     if-nez v0, :cond_b
 
-    .line 441
-    .line 442
+    .line 436
+    .line 437
     const-string v0, "height"
 
-    .line 443
-    .line 444
-    invoke-virtual {v2, v0, v9, v10}, Lorg/json/JSONObject;->optDouble(Ljava/lang/String;D)D
+    .line 438
+    .line 439
+    invoke-virtual {v2, v0, v5, v6}, Lorg/json/JSONObject;->optDouble(Ljava/lang/String;D)D
 
-    .line 445
-    .line 446
-    .line 447
+    .line 440
+    .line 441
+    .line 442
     move-result-wide v3
 
-    .line 448
+    .line 443
     iget-boolean v0, v1, Lorg/telegram/utils/twidget/z;->e0:Z
 
-    .line 449
-    .line 450
+    .line 444
+    .line 445
     if-eqz v0, :cond_9
 
-    .line 451
-    .line 452
+    .line 446
+    .line 447
     const/high16 v0, 0x457a0000    # 4000.0f
 
-    .line 453
-    .line 454
+    .line 448
+    .line 449
     goto :goto_1
 
-    .line 455
+    .line 450
     :cond_9
     const/high16 v0, 0x44160000    # 600.0f
 
-    .line 456
-    .line 457
+    .line 451
+    .line 452
     :goto_1
     iget v5, v1, Lorg/telegram/utils/twidget/z;->t:I
 
-    .line 458
-    .line 459
+    .line 453
+    .line 454
     int-to-float v5, v5
 
-    .line 460
+    .line 455
     iget v6, v1, Lorg/telegram/utils/twidget/z;->l:F
+
+    .line 456
+    .line 457
+    div-float/2addr v5, v6
+
+    .line 458
+    const/high16 v6, 0x42480000    # 50.0f
+
+    .line 459
+    .line 460
+    invoke-static {v6, v5}, Ljava/lang/Math;->max(FF)F
 
     .line 461
     .line 462
-    div-float/2addr v5, v6
-
     .line 463
-    const/high16 v6, 0x42480000    # 50.0f
-
-    .line 464
-    .line 465
-    invoke-static {v6, v5}, Ljava/lang/Math;->max(FF)F
-
-    .line 466
-    .line 467
-    .line 468
     move-result v5
 
-    .line 469
+    .line 464
     invoke-static {v0, v5}, Ljava/lang/Math;->min(FF)F
+
+    .line 465
+    .line 466
+    .line 467
+    move-result v0
+
+    .line 468
+    float-to-double v5, v0
+
+    .line 469
+    iget-boolean v0, v1, Lorg/telegram/utils/twidget/z;->u:Z
 
     .line 470
     .line 471
-    .line 472
-    move-result v0
-
-    .line 473
-    float-to-double v5, v0
-
-    .line 474
-    iget-boolean v0, v1, Lorg/telegram/utils/twidget/z;->u:Z
-
-    .line 475
-    .line 476
     if-eqz v0, :cond_a
 
-    .line 477
-    .line 478
+    .line 472
+    .line 473
     const-wide/16 v7, 0x0
 
-    .line 479
-    .line 480
+    .line 474
+    .line 475
     cmpl-double v0, v3, v7
+
+    .line 476
+    .line 477
+    if-lez v0, :cond_a
+
+    .line 478
+    .line 479
+    sub-double/2addr v5, v3
+
+    .line 480
+    invoke-static {v5, v6}, Ljava/lang/Math;->abs(D)D
 
     .line 481
     .line 482
-    if-lez v0, :cond_a
-
     .line 483
-    .line 484
-    sub-double/2addr v5, v3
-
-    .line 485
-    invoke-static {v5, v6}, Ljava/lang/Math;->abs(D)D
-
-    .line 486
-    .line 487
-    .line 488
     move-result-wide v3
 
-    .line 489
+    .line 484
     const-wide/high16 v5, 0x3ff0000000000000L    # 1.0
 
-    .line 490
-    .line 491
+    .line 485
+    .line 486
     cmpg-double v0, v3, v5
+
+    .line 487
+    .line 488
+    if-gtz v0, :cond_a
+
+    .line 489
+    .line 490
+    const/4 v0, 0x1
+
+    .line 491
+    iput-boolean v0, v1, Lorg/telegram/utils/twidget/z;->F:Z
 
     .line 492
     .line 493
-    if-gtz v0, :cond_a
+    iget-wide v3, v1, Lorg/telegram/utils/twidget/z;->D:J
 
     .line 494
     .line 495
-    const/4 v0, 0x1
-
-    .line 496
-    iput-boolean v0, v1, Lorg/telegram/utils/twidget/z;->F:Z
-
-    .line 497
-    .line 498
-    iget-wide v3, v1, Lorg/telegram/utils/twidget/z;->D:J
-
-    .line 499
-    .line 500
     cmp-long v0, v3, v16
 
-    .line 501
-    .line 502
+    .line 496
+    .line 497
     if-nez v0, :cond_a
 
-    .line 503
-    .line 504
+    .line 498
+    .line 499
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
 
-    .line 505
-    .line 506
-    .line 507
+    .line 500
+    .line 501
+    .line 502
     move-result-wide v3
 
-    .line 508
+    .line 503
     iput-wide v3, v1, Lorg/telegram/utils/twidget/z;->D:J
 
-    .line 509
-    .line 510
+    .line 504
+    .line 505
     :cond_a
     const/4 v0, 0x1
 
-    .line 511
+    .line 506
     iput-boolean v0, v1, Lorg/telegram/utils/twidget/z;->E:Z
 
-    .line 512
-    .line 513
+    .line 507
+    .line 508
     :cond_b
     iget-object v3, v1, Lorg/telegram/utils/twidget/z;->s:Ljava/lang/Object;
 
-    .line 514
-    .line 515
+    .line 509
+    .line 510
     monitor-enter v3
     :try_end_4
     .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_0
 
-    .line 516
+    .line 511
     :try_start_5
     iget-boolean v0, v1, Lorg/telegram/utils/twidget/z;->A:Z
 
-    .line 517
-    .line 518
+    .line 512
+    .line 513
     if-eqz v0, :cond_c
 
-    .line 519
-    .line 520
+    .line 514
+    .line 515
     monitor-exit v3
 
-    .line 521
+    .line 516
     return-void
 
-    .line 522
+    .line 517
     :cond_c
     iput-object v2, v1, Lorg/telegram/utils/twidget/z;->P:Lorg/json/JSONObject;
 
-    .line 523
-    .line 524
+    .line 518
+    .line 519
     iget-boolean v0, v1, Lorg/telegram/utils/twidget/z;->Q:Z
+
+    .line 520
+    .line 521
+    if-nez v0, :cond_d
+
+    .line 522
+    .line 523
+    const/4 v0, 0x1
+
+    .line 524
+    iput-boolean v0, v1, Lorg/telegram/utils/twidget/z;->Q:Z
 
     .line 525
     .line 526
-    if-nez v0, :cond_d
+    iget-object v0, v1, Lorg/telegram/utils/twidget/z;->a:Landroid/os/Handler;
 
     .line 527
     .line 528
-    const/4 v0, 0x1
+    iget-object v1, v1, Lorg/telegram/utils/twidget/z;->V:Lbnf;
 
     .line 529
-    iput-boolean v0, v1, Lorg/telegram/utils/twidget/z;->Q:Z
-
     .line 530
-    .line 531
-    iget-object v0, v1, Lorg/telegram/utils/twidget/z;->a:Landroid/os/Handler;
-
-    .line 532
-    .line 533
-    iget-object v1, v1, Lorg/telegram/utils/twidget/z;->V:Lwxc;
-
-    .line 534
-    .line 535
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
-    .line 536
-    .line 537
-    .line 538
+    .line 531
+    .line 532
+    .line 533
     :cond_d
     monitor-exit v3
 
-    .line 539
+    .line 534
     return-void
 
-    .line 540
+    .line 535
     :goto_2
     monitor-exit v3
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_1
 
-    .line 541
+    .line 536
     :try_start_6
     throw v0
 
-    .line 542
+    .line 537
     :catchall_1
     move-exception v0
 
-    .line 543
+    .line 538
     goto :goto_2
 
-    .line 544
+    .line 539
     :cond_e
     move/from16 v3, v19
 
-    .line 545
-    .line 546
-    if-ne v2, v3, :cond_22
+    .line 540
+    .line 541
+    if-ne v2, v3, :cond_23
 
-    .line 547
-    .line 548
+    .line 542
+    .line 543
     new-instance v2, Lorg/json/JSONObject;
 
-    .line 549
-    .line 550
+    .line 544
+    .line 545
     invoke-direct {v2, v0}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
     :try_end_6
     .catch Ljava/lang/Exception; {:try_start_6 .. :try_end_6} :catch_0
 
+    .line 546
+    .line 547
+    .line 548
+    const-string v0, "kind"
+
+    .line 549
+    .line 550
+    invoke-virtual {v2, v0}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+
     .line 551
     .line 552
     .line 553
-    const-string v0, "kind"
-
-    .line 554
-    .line 555
-    invoke-virtual {v2, v0}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
-
-    .line 556
-    .line 557
-    .line 558
     move-result-object v0
 
-    .line 559
+    .line 554
     const-string v3, "openLink"
 
-    .line 560
-    .line 561
+    .line 555
+    .line 556
     invoke-virtual {v3, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    .line 562
-    .line 563
-    .line 564
+    .line 557
+    .line 558
+    .line 559
     move-result v3
 
-    .line 565
+    .line 560
     if-nez v3, :cond_10
 
-    .line 566
-    .line 567
+    .line 561
+    .line 562
     const-string v3, "openTelegramLink"
 
-    .line 568
-    .line 569
+    .line 563
+    .line 564
     invoke-virtual {v3, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    .line 570
-    .line 571
-    .line 572
+    .line 565
+    .line 566
+    .line 567
     move-result v3
 
-    .line 573
+    .line 568
     if-nez v3, :cond_10
 
-    .line 574
-    .line 575
+    .line 569
+    .line 570
     const-string v3, "haptic"
 
-    .line 576
-    .line 577
+    .line 571
+    .line 572
     invoke-virtual {v3, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    .line 578
-    .line 579
-    .line 580
+    .line 573
+    .line 574
+    .line 575
     move-result v3
 
-    .line 581
+    .line 576
     if-eqz v3, :cond_f
 
-    .line 582
-    .line 583
-    iget-object v0, v1, Lorg/telegram/utils/twidget/z;->d:Lbxc;
+    .line 577
+    .line 578
+    iget-object v0, v1, Lorg/telegram/utils/twidget/z;->d:Lgmf;
 
-    .line 584
-    .line 585
+    .line 579
+    .line 580
     iget-boolean v3, v1, Lorg/telegram/utils/twidget/z;->L:Z
 
-    .line 586
-    .line 587
-    invoke-virtual {v0, v3}, Lbxc;->a(Z)Z
+    .line 581
+    .line 582
+    invoke-virtual {v0, v3}, Lgmf;->a(Z)Z
 
-    .line 588
-    .line 589
-    .line 590
+    .line 583
+    .line 584
+    .line 585
     move-result v0
 
-    .line 591
-    goto/16 :goto_9
+    .line 586
+    goto/16 :goto_a
 
-    .line 592
-    .line 593
+    .line 587
+    .line 588
     :cond_f
     const-string v3, "ready"
 
-    .line 594
-    .line 595
+    .line 589
+    .line 590
     invoke-virtual {v3, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    .line 596
-    .line 597
-    .line 598
+    .line 591
+    .line 592
+    .line 593
     move-result v0
 
-    .line 599
-    goto/16 :goto_9
+    .line 594
+    goto/16 :goto_a
 
-    .line 600
-    .line 601
+    .line 595
+    .line 596
     :cond_10
     const-string v3, "url"
 
-    .line 602
-    .line 603
+    .line 597
+    .line 598
     invoke-virtual {v2, v3}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
-    .line 604
-    .line 605
-    .line 606
-    move-result-object v4
+    .line 599
+    .line 600
+    .line 601
+    move-result-object v11
 
-    .line 607
+    .line 602
     const-string v3, "openTelegramLink"
 
-    .line 608
-    .line 609
+    .line 603
+    .line 604
     invoke-virtual {v3, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    .line 610
-    .line 611
-    .line 612
+    .line 605
+    .line 606
+    .line 607
     move-result v0
 
+    .line 608
+    if-eqz v11, :cond_1b
+
+    .line 609
+    .line 610
+    invoke-virtual {v11}, Ljava/lang/String;->length()I
+
+    .line 611
+    .line 612
     .line 613
-    if-eqz v4, :cond_1b
+    move-result v3
 
     .line 614
-    .line 615
-    invoke-virtual {v4}, Ljava/lang/String;->length()I
+    if-gt v3, v7, :cond_1b
 
+    .line 615
     .line 616
+    invoke-virtual {v11}, Ljava/lang/String;->length()I
+
     .line 617
     .line 618
-    move-result v3
-
     .line 619
-    if-gt v3, v11, :cond_1b
+    move-result v3
 
     .line 620
-    .line 621
-    invoke-virtual {v4}, Ljava/lang/String;->length()I
+    const/16 v8, 0x9
 
+    .line 621
     .line 622
+    if-lt v3, v8, :cond_1b
+
     .line 623
     .line 624
-    move-result v3
+    const-string v14, "https://"
 
     .line 625
-    const/16 v5, 0x9
-
     .line 626
+    const/4 v15, 0x0
+
     .line 627
-    if-lt v3, v5, :cond_1b
+    const/16 v16, 0x8
 
     .line 628
     .line 629
-    const-string v7, "https://"
+    const/4 v12, 0x1
 
     .line 630
+    const/4 v13, 0x0
+
     .line 631
-    const/4 v8, 0x0
+    invoke-virtual/range {v11 .. v16}, Ljava/lang/String;->regionMatches(ZILjava/lang/String;II)Z
 
     .line 632
-    const/16 v9, 0x8
-
     .line 633
     .line 634
-    const/4 v5, 0x1
-
-    .line 635
-    const/4 v6, 0x0
-
-    .line 636
-    invoke-virtual/range {v4 .. v9}, Ljava/lang/String;->regionMatches(ZILjava/lang/String;II)Z
-
-    .line 637
-    .line 638
-    .line 639
     move-result v3
 
-    .line 640
+    .line 635
     if-eqz v3, :cond_1b
 
+    .line 636
+    .line 637
+    move/from16 v3, p2
+
+    .line 638
+    .line 639
+    :goto_3
+    invoke-virtual {v11}, Ljava/lang/String;->length()I
+
+    .line 640
     .line 641
     .line 642
-    move/from16 v3, v20
+    move-result v5
 
     .line 643
-    .line 644
-    :goto_3
-    invoke-virtual {v4}, Ljava/lang/String;->length()I
-
-    .line 645
-    .line 646
-    .line 647
-    move-result v5
-
-    .line 648
     if-ge v3, v5, :cond_11
 
-    .line 649
-    .line 650
+    .line 644
+    .line 645
     const-string v5, "/?#"
 
-    .line 651
-    .line 652
-    invoke-virtual {v4, v3}, Ljava/lang/String;->charAt(I)C
+    .line 646
+    .line 647
+    invoke-virtual {v11, v3}, Ljava/lang/String;->charAt(I)C
 
-    .line 653
-    .line 654
-    .line 655
+    .line 648
+    .line 649
+    .line 650
     move-result v6
 
-    .line 656
+    .line 651
     invoke-virtual {v5, v6}, Ljava/lang/String;->indexOf(I)I
 
-    .line 657
-    .line 658
-    .line 659
+    .line 652
+    .line 653
+    .line 654
     move-result v5
 
-    .line 660
+    .line 655
     if-gez v5, :cond_11
+
+    .line 656
+    .line 657
+    add-int/lit8 v3, v3, 0x1
+
+    .line 658
+    .line 659
+    goto :goto_3
+
+    .line 660
+    :cond_11
+    move/from16 v5, p2
 
     .line 661
     .line 662
-    add-int/lit8 v3, v3, 0x1
+    invoke-virtual {v11, v5, v3}, Ljava/lang/String;->substring(II)Ljava/lang/String;
 
     .line 663
     .line 664
-    goto :goto_3
-
     .line 665
-    :cond_11
-    move/from16 v13, v20
+    move-result-object v3
 
     .line 666
-    .line 667
-    invoke-virtual {v4, v13, v3}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+    const/16 v5, 0x40
 
+    .line 667
     .line 668
+    invoke-virtual {v3, v5}, Ljava/lang/String;->indexOf(I)I
+
     .line 669
     .line 670
-    move-result-object v3
-
     .line 671
-    const/16 v4, 0x40
+    move-result v5
 
     .line 672
-    .line 673
-    invoke-virtual {v3, v4}, Ljava/lang/String;->indexOf(I)I
+    if-gez v5, :cond_1b
 
+    .line 673
     .line 674
+    const/16 v5, 0x3a
+
     .line 675
     .line 676
-    move-result v4
+    invoke-virtual {v3, v5}, Ljava/lang/String;->indexOf(I)I
 
     .line 677
-    if-gez v4, :cond_1b
-
     .line 678
     .line 679
-    const/16 v4, 0x3a
+    move-result v5
 
     .line 680
-    .line 681
-    invoke-virtual {v3, v4}, Ljava/lang/String;->indexOf(I)I
+    if-ltz v5, :cond_12
 
+    .line 681
     .line 682
+    move/from16 v13, v20
+
     .line 683
     .line 684
-    move-result v4
+    invoke-virtual {v3, v13, v5}, Ljava/lang/String;->substring(II)Ljava/lang/String;
 
     .line 685
-    if-ltz v4, :cond_12
-
     .line 686
     .line 687
-    invoke-virtual {v3, v14, v4}, Ljava/lang/String;->substring(II)Ljava/lang/String;
-
-    .line 688
-    .line 689
-    .line 690
     move-result-object v3
 
-    .line 691
+    .line 688
     :cond_12
     invoke-virtual {v3}, Ljava/lang/String;->isEmpty()Z
 
+    .line 689
+    .line 690
+    .line 691
+    move-result v5
+
     .line 692
+    if-nez v5, :cond_1a
+
     .line 693
     .line 694
-    move-result v4
-
-    .line 695
-    if-nez v4, :cond_1a
-
-    .line 696
-    .line 697
     invoke-virtual {v3}, Ljava/lang/String;->length()I
 
+    .line 695
+    .line 696
+    .line 697
+    move-result v5
+
     .line 698
+    const/16 v6, 0xfd
+
     .line 699
     .line 700
-    move-result v4
+    if-gt v5, v6, :cond_1a
 
     .line 701
-    const/16 v5, 0xfd
-
     .line 702
-    .line 703
-    if-gt v4, v5, :cond_1a
+    const-string v5, "\\."
 
+    .line 703
     .line 704
+    const/4 v6, -0x1
+
     .line 705
-    const-string v4, "\\."
+    invoke-virtual {v3, v5, v6}, Ljava/lang/String;->split(Ljava/lang/String;I)[Ljava/lang/String;
 
     .line 706
     .line 707
-    const/4 v5, -0x1
-
     .line 708
-    invoke-virtual {v3, v4, v5}, Ljava/lang/String;->split(Ljava/lang/String;I)[Ljava/lang/String;
+    move-result-object v5
 
     .line 709
+    array-length v6, v5
+
     .line 710
+    const/4 v7, 0x0
+
     .line 711
-    move-result-object v4
+    :goto_4
+    if-ge v7, v6, :cond_17
 
     .line 712
-    array-length v5, v4
-
     .line 713
-    const/4 v6, 0x0
+    aget-object v8, v5, v7
 
     .line 714
-    :goto_4
-    if-ge v6, v5, :cond_17
-
     .line 715
-    .line 716
-    aget-object v7, v4, v6
+    invoke-virtual {v8}, Ljava/lang/String;->isEmpty()Z
 
+    .line 716
     .line 717
     .line 718
-    invoke-virtual {v7}, Ljava/lang/String;->isEmpty()Z
+    move-result v9
 
     .line 719
+    if-nez v9, :cond_1a
+
     .line 720
     .line 721
-    move-result v8
+    invoke-virtual {v8}, Ljava/lang/String;->length()I
 
     .line 722
-    if-nez v8, :cond_1a
-
     .line 723
     .line 724
-    invoke-virtual {v7}, Ljava/lang/String;->length()I
+    move-result v9
 
     .line 725
+    const/16 v11, 0x3f
+
     .line 726
     .line 727
-    move-result v8
+    if-gt v9, v11, :cond_1a
 
     .line 728
-    const/16 v9, 0x3f
-
     .line 729
+    const/4 v13, 0x0
+
     .line 730
-    if-gt v8, v9, :cond_1a
+    invoke-virtual {v8, v13}, Ljava/lang/String;->charAt(I)C
 
     .line 731
     .line 732
-    const/4 v14, 0x0
-
     .line 733
-    invoke-virtual {v7, v14}, Ljava/lang/String;->charAt(I)C
+    move-result v9
 
     .line 734
+    const/16 v11, 0x2d
+
     .line 735
     .line 736
-    move-result v8
+    if-eq v9, v11, :cond_1c
 
     .line 737
-    const/16 v9, 0x2d
-
     .line 738
-    .line 739
-    if-eq v8, v9, :cond_1b
+    invoke-virtual {v8}, Ljava/lang/String;->length()I
 
+    .line 739
     .line 740
     .line 741
-    invoke-virtual {v7}, Ljava/lang/String;->length()I
+    move-result v9
 
     .line 742
-    .line 743
-    .line 744
-    move-result v8
-
-    .line 745
     const/16 v18, 0x1
 
-    .line 746
-    .line 747
-    add-int/lit8 v8, v8, -0x1
+    .line 743
+    .line 744
+    add-int/lit8 v9, v9, -0x1
 
+    .line 745
+    .line 746
+    invoke-virtual {v8, v9}, Ljava/lang/String;->charAt(I)C
+
+    .line 747
     .line 748
     .line 749
-    invoke-virtual {v7, v8}, Ljava/lang/String;->charAt(I)C
+    move-result v9
 
     .line 750
+    if-eq v9, v11, :cond_1c
+
     .line 751
     .line 752
-    move-result v8
+    move v9, v13
 
     .line 753
-    if-eq v8, v9, :cond_1b
+    :goto_5
+    invoke-virtual {v8}, Ljava/lang/String;->length()I
 
     .line 754
     .line 755
-    move v8, v14
-
     .line 756
-    :goto_5
-    invoke-virtual {v7}, Ljava/lang/String;->length()I
+    move-result v12
 
     .line 757
+    if-ge v9, v12, :cond_16
+
     .line 758
     .line 759
-    move-result v10
+    invoke-virtual {v8, v9}, Ljava/lang/String;->charAt(I)C
 
     .line 760
-    if-ge v8, v10, :cond_16
-
     .line 761
     .line 762
-    invoke-virtual {v7, v8}, Ljava/lang/String;->charAt(I)C
+    move-result v12
 
     .line 763
+    const/16 v14, 0x61
+
     .line 764
     .line 765
-    move-result v10
+    if-lt v12, v14, :cond_13
 
     .line 766
-    const/16 v11, 0x61
-
     .line 767
+    const/16 v14, 0x7a
+
     .line 768
-    if-lt v10, v11, :cond_13
-
     .line 769
+    if-le v12, v14, :cond_15
+
     .line 770
-    const/16 v11, 0x7a
-
     .line 771
-    .line 772
-    if-le v10, v11, :cond_15
-
-    .line 773
-    .line 774
     :cond_13
-    const/16 v11, 0x30
+    const/16 v14, 0x30
 
+    .line 772
+    .line 773
+    if-lt v12, v14, :cond_14
+
+    .line 774
     .line 775
+    const/16 v14, 0x39
+
     .line 776
-    if-lt v10, v11, :cond_14
-
     .line 777
+    if-le v12, v14, :cond_15
+
     .line 778
-    const/16 v11, 0x39
-
     .line 779
-    .line 780
-    if-le v10, v11, :cond_15
-
-    .line 781
-    .line 782
     :cond_14
-    if-ne v10, v9, :cond_1b
+    if-ne v12, v11, :cond_1c
 
-    .line 783
-    .line 784
+    .line 780
+    .line 781
     :cond_15
-    add-int/lit8 v8, v8, 0x1
+    add-int/lit8 v9, v9, 0x1
+
+    .line 782
+    .line 783
+    goto :goto_5
+
+    .line 784
+    :cond_16
+    add-int/lit8 v7, v7, 0x1
 
     .line 785
     .line 786
-    goto :goto_5
-
-    .line 787
-    :cond_16
-    add-int/lit8 v6, v6, 0x1
-
-    .line 788
-    .line 789
     goto :goto_4
 
-    .line 790
+    .line 787
     :cond_17
-    const/4 v14, 0x0
+    const/4 v13, 0x0
+
+    .line 788
+    const/16 v18, 0x1
+
+    .line 789
+    .line 790
+    sget-object v5, Lgmf;->m:[Ljava/lang/String;
 
     .line 791
-    sget-object v4, Lbxc;->m:[Ljava/lang/String;
-
     .line 792
+    move v6, v13
+
     .line 793
-    move v5, v14
+    move v7, v6
 
     .line 794
-    move v6, v5
+    :goto_6
+    if-ge v6, v4, :cond_19
 
     .line 795
-    const/4 v7, 0x3
-
     .line 796
-    :goto_6
-    if-ge v5, v7, :cond_19
+    aget-object v8, v5, v6
 
     .line 797
     .line 798
-    aget-object v8, v4, v5
+    invoke-virtual {v3, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     .line 799
     .line 800
-    invoke-virtual {v3, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
     .line 801
-    .line 802
-    .line 803
     move-result v9
 
-    .line 804
+    .line 802
     if-nez v9, :cond_18
+
+    .line 803
+    .line 804
+    new-instance v9, Ljava/lang/StringBuilder;
 
     .line 805
     .line 806
-    new-instance v9, Ljava/lang/StringBuilder;
+    const-string v11, "."
 
     .line 807
     .line 808
-    const-string v10, "."
+    invoke-direct {v9, v11}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 809
     .line 810
-    invoke-direct {v9, v10}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
     .line 811
-    .line 812
-    .line 813
     invoke-virtual {v9, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 812
+    .line 813
     .line 814
-    .line 815
-    .line 816
     invoke-virtual {v9}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
+    .line 815
+    .line 816
     .line 817
-    .line 818
-    .line 819
     move-result-object v8
 
-    .line 820
+    .line 818
     invoke-virtual {v3, v8}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
 
+    .line 819
+    .line 820
     .line 821
-    .line 822
-    .line 823
     move-result v8
 
-    .line 824
+    .line 822
     if-nez v8, :cond_18
+
+    .line 823
+    .line 824
+    move/from16 v20, v13
 
     .line 825
     .line 826
-    move v8, v14
-
-    .line 827
     goto :goto_7
 
-    .line 828
+    .line 827
     :cond_18
-    const/4 v8, 0x1
+    move/from16 v20, v18
 
+    .line 828
     .line 829
     :goto_7
-    or-int/2addr v6, v8
+    or-int v7, v7, v20
 
     .line 830
-    add-int/lit8 v5, v5, 0x1
-
     .line 831
+    add-int/lit8 v6, v6, 0x1
+
     .line 832
+    .line 833
     goto :goto_6
 
-    .line 833
-    :cond_19
-    if-ne v6, v0, :cond_1b
-
     .line 834
-    .line 835
-    iget-object v0, v1, Lorg/telegram/utils/twidget/z;->d:Lbxc;
+    :cond_19
+    if-ne v7, v0, :cond_1c
 
+    .line 835
     .line 836
+    iget-object v0, v1, Lorg/telegram/utils/twidget/z;->d:Lgmf;
+
     .line 837
+    .line 838
     iget-boolean v3, v1, Lorg/telegram/utils/twidget/z;->L:Z
 
-    .line 838
     .line 839
-    invoke-virtual {v0, v3}, Lbxc;->c(Z)Z
-
     .line 840
+    invoke-virtual {v0, v3}, Lgmf;->c(Z)Z
+
     .line 841
     .line 842
+    .line 843
     move-result v0
 
-    .line 843
-    if-eqz v0, :cond_1b
-
     .line 844
-    .line 845
-    const/4 v8, 0x1
+    if-eqz v0, :cond_1c
 
+    .line 845
     .line 846
-    goto :goto_8
+    move/from16 v8, v18
 
     .line 847
-    :cond_1a
-    const/4 v14, 0x0
-
     .line 848
-    :cond_1b
-    move v8, v14
+    goto :goto_9
 
     .line 849
-    :goto_8
-    move v0, v8
+    :cond_1a
+    const/4 v13, 0x0
 
     .line 850
-    :goto_9
-    if-eqz v0, :cond_22
+    goto :goto_8
 
     .line 851
-    .line 852
-    iget-object v0, v1, Lorg/telegram/utils/twidget/z;->a:Landroid/os/Handler;
+    :cond_1b
+    move/from16 v13, v20
 
+    .line 852
     .line 853
+    :cond_1c
+    :goto_8
+    move v8, v13
+
     .line 854
-    new-instance v3, Lxxc;
+    :goto_9
+    move v0, v8
 
     .line 855
-    .line 856
-    const/4 v4, 0x1
+    :goto_a
+    if-eqz v0, :cond_23
 
+    .line 856
     .line 857
-    invoke-direct {v3, v1, v2, v4}, Lxxc;-><init>(Lorg/telegram/utils/twidget/z;Ljava/lang/Object;B)V
+    iget-object v0, v1, Lorg/telegram/utils/twidget/z;->a:Landroid/os/Handler;
 
     .line 858
     .line 859
-    .line 860
-    invoke-virtual {v0, v3}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    new-instance v3, Lnkf;
 
+    .line 860
     .line 861
+    invoke-direct {v3, v1, v2, v10}, Lnkf;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+
     .line 862
     .line 863
-    return-void
-
     .line 864
-    :cond_1c
-    if-eqz v0, :cond_22
+    invoke-virtual {v0, v3}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
     .line 865
     .line 866
-    invoke-virtual {v0}, Ljava/lang/String;->length()I
-
     .line 867
-    .line 868
-    .line 869
-    move-result v3
+    return-void
 
+    .line 868
+    :cond_1d
+    if-eqz v0, :cond_23
+
+    .line 869
     .line 870
-    if-gt v3, v11, :cond_22
+    invoke-virtual {v0}, Ljava/lang/String;->length()I
 
     .line 871
     .line 872
-    iget-object v3, v1, Lorg/telegram/utils/twidget/z;->d:Lbxc;
-
     .line 873
+    move-result v3
+
     .line 874
-    iget-boolean v4, v1, Lorg/telegram/utils/twidget/z;->L:Z
+    if-gt v3, v7, :cond_23
 
     .line 875
     .line 876
-    invoke-virtual {v3, v4}, Lbxc;->c(Z)Z
+    iget-object v3, v1, Lorg/telegram/utils/twidget/z;->d:Lgmf;
 
     .line 877
     .line 878
-    .line 879
-    move-result v3
+    iget-boolean v4, v1, Lorg/telegram/utils/twidget/z;->L:Z
 
+    .line 879
     .line 880
-    if-eqz v3, :cond_22
+    invoke-virtual {v3, v4}, Lgmf;->c(Z)Z
 
     .line 881
     .line 882
-    :cond_1d
-    iget-object v3, v1, Lorg/telegram/utils/twidget/z;->a:Landroid/os/Handler;
-
     .line 883
+    move-result v3
+
     .line 884
-    new-instance v4, Ltyb;
+    if-eqz v3, :cond_23
 
     .line 885
     .line 886
-    const/16 v5, 0x9
+    :cond_1e
+    iget-object v3, v1, Lorg/telegram/utils/twidget/z;->a:Landroid/os/Handler;
 
     .line 887
     .line 888
-    invoke-direct {v4, v1, v2, v0, v5}, Ltyb;-><init>(Ljava/lang/Object;ILjava/lang/Object;B)V
+    new-instance v4, Le9e;
 
     .line 889
     .line 890
-    .line 891
-    invoke-virtual {v3, v4}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    const/16 v5, 0xf
 
+    .line 891
     .line 892
+    invoke-direct {v4, v1, v2, v0, v5}, Le9e;-><init>(Ljava/lang/Object;ILjava/lang/Object;B)V
+
     .line 893
     .line 894
-    return-void
-
     .line 895
-    :cond_1e
-    move v14, v8
+    invoke-virtual {v3, v4}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
     .line 896
-    const-wide/16 v16, 0x0
-
     .line 897
     .line 898
-    :try_start_7
-    new-instance v3, Lorg/json/JSONObject;
+    return-void
 
     .line 899
+    :cond_1f
+    const/4 v13, 0x0
+
     .line 900
-    invoke-direct {v3, v0}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
+    const-wide/16 v16, 0x0
 
     .line 901
     .line 902
+    :try_start_7
+    new-instance v3, Lorg/json/JSONObject;
+
     .line 903
-    const-string v0, "id"
-
     .line 904
-    .line 905
-    invoke-virtual {v3, v0}, Lorg/json/JSONObject;->getLong(Ljava/lang/String;)J
+    invoke-direct {v3, v0}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
 
+    .line 905
     .line 906
     .line 907
-    .line 908
-    move-result-wide v7
+    const-string v0, "id"
 
+    .line 908
     .line 909
-    const/4 v0, 0x0
+    invoke-virtual {v3, v0}, Lorg/json/JSONObject;->getLong(Ljava/lang/String;)J
 
     .line 910
-    if-ne v2, v11, :cond_1f
-
     .line 911
     .line 912
-    const-string v4, "call"
+    move-result-wide v7
 
     .line 913
+    const/4 v0, 0x0
+
     .line 914
-    invoke-virtual {v3, v4}, Lorg/json/JSONObject;->getJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
+    if-ne v2, v11, :cond_20
 
     .line 915
     .line 916
-    .line 917
-    move-result-object v3
+    const-string v4, "call"
 
+    .line 917
     .line 918
-    move-object v6, v0
+    invoke-virtual {v3, v4}, Lorg/json/JSONObject;->getJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
 
     .line 919
-    move-object v5, v3
-
     .line 920
-    move-wide v3, v7
-
     .line 921
-    move v7, v14
+    move-result-object v3
 
     .line 922
-    goto :goto_a
+    move-object v6, v0
 
     .line 923
-    :cond_1f
-    const-string v4, "data"
+    move-object v5, v3
 
     .line 924
+    move-wide v3, v7
+
     .line 925
-    invoke-virtual {v3, v4}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
+    move v7, v13
 
     .line 926
-    .line 927
-    .line 928
-    move-result-object v4
+    goto :goto_b
 
+    .line 927
+    :cond_20
+    const-string v4, "data"
+
+    .line 928
     .line 929
-    const-string v5, "wallet"
+    invoke-virtual {v3, v4}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
 
     .line 930
     .line 931
+    .line 932
+    move-result-object v4
+
+    .line 933
+    const-string v5, "wallet"
+
+    .line 934
+    .line 935
     invoke-virtual {v3, v5}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;)Z
 
-    .line 932
-    .line 933
-    .line 934
+    .line 936
+    .line 937
+    .line 938
     move-result v3
     :try_end_7
     .catch Ljava/lang/Exception; {:try_start_7 .. :try_end_7} :catch_0
 
-    .line 935
+    .line 939
     move-object v5, v0
 
-    .line 936
+    .line 940
     move-object v6, v4
 
-    .line 937
-    move-wide/from16 v23, v7
+    .line 941
+    move-wide/from16 v22, v7
 
-    .line 938
-    .line 939
+    .line 942
+    .line 943
     move v7, v3
 
-    .line 940
-    move-wide/from16 v3, v23
-
-    .line 941
-    .line 942
-    :goto_a
-    iget-object v0, v1, Lorg/telegram/utils/twidget/z;->d:Lbxc;
-
-    .line 943
     .line 944
-    if-ne v2, v11, :cond_20
+    move-wide/from16 v3, v22
 
     .line 945
     .line 946
-    invoke-virtual {v5}, Lorg/json/JSONObject;->toString()Ljava/lang/String;
+    :goto_b
+    iget-object v0, v1, Lorg/telegram/utils/twidget/z;->d:Lgmf;
 
     .line 947
     .line 948
-    .line 949
-    move-result-object v8
+    if-ne v2, v11, :cond_21
 
+    .line 949
     .line 950
-    iget-boolean v9, v1, Lorg/telegram/utils/twidget/z;->L:Z
+    invoke-virtual {v5}, Lorg/json/JSONObject;->toString()Ljava/lang/String;
 
     .line 951
     .line 952
-    invoke-virtual {v0, v8, v9}, Lbxc;->e(Ljava/lang/String;Z)Z
-
     .line 953
-    .line 954
-    .line 955
-    move-result v0
+    move-result-object v8
 
+    .line 954
+    iget-boolean v9, v1, Lorg/telegram/utils/twidget/z;->L:Z
+
+    .line 955
     .line 956
-    goto :goto_b
+    invoke-virtual {v0, v8, v9}, Lgmf;->e(Ljava/lang/String;Z)Z
 
     .line 957
-    :cond_20
-    iget-boolean v8, v1, Lorg/telegram/utils/twidget/z;->L:Z
-
     .line 958
     .line 959
-    invoke-virtual {v0, v6, v7, v8}, Lbxc;->d(Ljava/lang/String;ZZ)Z
-
-    .line 960
-    .line 961
-    .line 962
     move-result v0
 
+    .line 960
+    goto :goto_c
+
+    .line 961
+    :cond_21
+    iget-boolean v8, v1, Lorg/telegram/utils/twidget/z;->L:Z
+
+    .line 962
     .line 963
-    :goto_b
-    if-nez v0, :cond_21
+    invoke-virtual {v0, v6, v7, v8}, Lgmf;->d(Ljava/lang/String;ZZ)Z
 
     .line 964
     .line 965
-    iget-wide v5, v1, Lorg/telegram/utils/twidget/z;->v:J
-
     .line 966
+    move-result v0
+
     .line 967
-    cmp-long v0, v5, v16
+    :goto_c
+    if-nez v0, :cond_22
 
     .line 968
     .line 969
-    if-eqz v0, :cond_22
+    iget-wide v5, v1, Lorg/telegram/utils/twidget/z;->v:J
 
     .line 970
     .line 971
-    move-wide v7, v3
+    cmp-long v0, v5, v16
 
     .line 972
-    iget-object v4, v1, Lorg/telegram/utils/twidget/z;->c:Lorg/telegram/utils/twidget/b;
-
     .line 973
-    .line 974
-    const/4 v9, 0x3
+    if-eqz v0, :cond_23
 
+    .line 974
     .line 975
-    const/4 v10, 0x0
+    move-wide v7, v3
 
     .line 976
-    invoke-virtual/range {v4 .. v10}, Lorg/telegram/utils/twidget/b;->a(JJI[B)V
+    iget-object v4, v1, Lorg/telegram/utils/twidget/z;->c:Lorg/telegram/utils/twidget/b;
 
     .line 977
     .line 978
+    const/4 v9, 0x3
+
     .line 979
-    return-void
+    const/4 v10, 0x0
 
     .line 980
-    :cond_21
-    iget-object v8, v1, Lorg/telegram/utils/twidget/z;->a:Landroid/os/Handler;
+    invoke-virtual/range {v4 .. v10}, Lorg/telegram/utils/twidget/b;->a(JJI[B)V
 
     .line 981
     .line 982
-    new-instance v0, Llhc;
-
     .line 983
+    return-void
+
     .line 984
-    invoke-direct/range {v0 .. v7}, Llhc;-><init>(Lorg/telegram/utils/twidget/z;IJLorg/json/JSONObject;Ljava/lang/String;Z)V
+    :cond_22
+    iget-object v8, v1, Lorg/telegram/utils/twidget/z;->a:Landroid/os/Handler;
 
     .line 985
     .line 986
-    .line 987
-    invoke-virtual {v8, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    new-instance v0, Ls6f;
 
+    .line 987
     .line 988
+    invoke-direct/range {v0 .. v7}, Ls6f;-><init>(Lorg/telegram/utils/twidget/z;IJLorg/json/JSONObject;Ljava/lang/String;Z)V
+
     .line 989
     .line 990
+    .line 991
+    invoke-virtual {v8, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    .line 992
+    .line 993
+    .line 994
     :catch_0
-    :cond_22
+    :cond_23
     return-void
 .end method
 
@@ -10254,14 +10091,14 @@
 
     .line 41
     .line 42
-    new-instance v0, Lwxc;
+    new-instance v0, Lbnf;
 
     .line 43
     .line 44
     const/4 v3, 0x5
 
     .line 45
-    invoke-direct {v0, p0, v3}, Lwxc;-><init>(Lorg/telegram/utils/twidget/z;B)V
+    invoke-direct {v0, p0, v3}, Lbnf;-><init>(Lorg/telegram/utils/twidget/z;B)V
 
     .line 46
     .line 47
@@ -10320,7 +10157,7 @@
 
     .line 74
     .line 75
-    iget-object v0, p0, Lorg/telegram/utils/twidget/z;->W:Lwxc;
+    iget-object v0, p0, Lorg/telegram/utils/twidget/z;->W:Lbnf;
 
     .line 76
     .line 77
@@ -10333,7 +10170,7 @@
 
     .line 81
     .line 82
-    iget-object v0, p0, Lorg/telegram/utils/twidget/z;->W:Lwxc;
+    iget-object v0, p0, Lorg/telegram/utils/twidget/z;->W:Lbnf;
 
     .line 83
     .line 84
@@ -10363,7 +10200,7 @@
 
     .line 96
     .line 97
-    iget-object p0, p0, Lorg/telegram/utils/twidget/z;->d0:Lwxc;
+    iget-object p0, p0, Lorg/telegram/utils/twidget/z;->d0:Lbnf;
 
     .line 98
     .line 99

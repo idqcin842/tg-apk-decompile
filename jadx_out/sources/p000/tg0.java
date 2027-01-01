@@ -1,119 +1,47 @@
 package p000;
 
-import android.os.Looper;
-import java.util.concurrent.Executor;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public class tg0 extends rdc {
+public final class tg0 implements Runnable {
+
+    /* renamed from: a */
+    public final /* synthetic */ byte f72180a;
 
     /* renamed from: b */
-    public Executor f70209b;
+    public final /* synthetic */ int f72181b;
 
     /* renamed from: c */
-    public fod f70210c;
+    public final /* synthetic */ CharSequence f72182c;
 
     /* renamed from: d */
-    public pg0 f70211d;
+    public final /* synthetic */ dh0 f72183d;
 
-    /* renamed from: e */
-    public og0 f70212e;
-
-    /* renamed from: f */
-    public u50 f70213f;
-
-    /* renamed from: g */
-    public nt6 f70214g;
-
-    /* renamed from: h */
-    public sg0 f70215h;
-
-    /* renamed from: i */
-    public String f70216i;
-
-    /* renamed from: k */
-    public boolean f70218k;
-
-    /* renamed from: l */
-    public boolean f70219l;
-
-    /* renamed from: m */
-    public boolean f70220m;
-
-    /* renamed from: n */
-    public boolean f70221n;
-
-    /* renamed from: o */
-    public boolean f70222o;
-
-    /* renamed from: p */
-    public lf7 f70223p;
-
-    /* renamed from: q */
-    public lf7 f70224q;
-
-    /* renamed from: r */
-    public lf7 f70225r;
-
-    /* renamed from: s */
-    public lf7 f70226s;
-
-    /* renamed from: t */
-    public lf7 f70227t;
-
-    /* renamed from: v */
-    public lf7 f70229v;
-
-    /* renamed from: x */
-    public lf7 f70231x;
-
-    /* renamed from: y */
-    public lf7 f70232y;
-
-    /* renamed from: j */
-    public byte f70217j = 0;
-
-    /* renamed from: u */
-    public boolean f70228u = true;
-
-    /* renamed from: w */
-    public int f70230w = 0;
-
-    /* renamed from: f */
-    public static void m25715f(lf7 lf7Var, Object obj) {
-        if (Thread.currentThread() == Looper.getMainLooper().getThread()) {
-            lf7Var.m14840i(obj);
-        } else {
-            lf7Var.m14838g(obj);
-        }
+    public /* synthetic */ tg0(dh0 dh0Var, int i, CharSequence charSequence, byte b) {
+        this.f72180a = b;
+        this.f72183d = dh0Var;
+        this.f72181b = i;
+        this.f72182c = charSequence;
     }
 
-    /* renamed from: c */
-    public final int m25716c() {
-        pg0 pg0Var = this.f70211d;
-        if (pg0Var != null) {
-            return cnd.m4349a(pg0Var, this.f70212e);
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f72180a;
+        CharSequence charSequence = this.f72182c;
+        int i = this.f72181b;
+        dh0 dh0Var = this.f72183d;
+        switch (b) {
+            case 0:
+                oh0 oh0Var = dh0Var.f12082p0;
+                ueg uegVar = oh0Var.f50850c;
+                if (uegVar == null) {
+                    uegVar = new lh0();
+                    oh0Var.f50850c = uegVar;
+                }
+                uegVar.mo16908a(i, charSequence);
+                break;
+            default:
+                dh0Var.m4891U(i, charSequence);
+                break;
         }
-        return 0;
-    }
-
-    /* renamed from: d */
-    public final void m25717d(int i) {
-        lf7 lf7Var = this.f70231x;
-        if (lf7Var == null) {
-            lf7Var = new lf7();
-            this.f70231x = lf7Var;
-        }
-        m25715f(lf7Var, Integer.valueOf(i));
-    }
-
-    /* renamed from: e */
-    public final void m25718e(boolean z) {
-        lf7 lf7Var = this.f70227t;
-        if (lf7Var == null) {
-            lf7Var = new lf7();
-            this.f70227t = lf7Var;
-        }
-        m25715f(lf7Var, Boolean.valueOf(z));
     }
 }

@@ -1,22 +1,39 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class b7e implements lo7 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class b7e implements Runnable {
 
     /* renamed from: a */
-    public static final b7e f4815a = new b7e();
+    public final /* synthetic */ byte f4374a;
 
-    static {
-        eqb.m6874x(eqb.m6865o(r9d.class, new m8d(1)));
+    /* renamed from: b */
+    public final /* synthetic */ d7e f4375b;
+
+    /* renamed from: c */
+    public final /* synthetic */ c7e f4376c;
+
+    public /* synthetic */ b7e(d7e d7eVar, c7e c7eVar, byte b) {
+        this.f4374a = b;
+        this.f4375b = d7eVar;
+        this.f4376c = c7eVar;
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f4374a;
+        c7e c7eVar = this.f4376c;
+        d7e d7eVar = this.f4375b;
+        switch (b) {
+            case 0:
+                d7eVar.m4644a(c7eVar);
+                break;
+            case 1:
+                d7eVar.m4644a(c7eVar);
+                break;
+            default:
+                d7eVar.m4644a(c7eVar);
+                break;
         }
-        throw null;
     }
 }

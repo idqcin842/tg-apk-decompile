@@ -1,10 +1,33 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.messenger.video.VideoAds;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class hye {
+public final /* synthetic */ class hye implements Runnable {
+
     /* renamed from: a */
-    public void mo11188a() {
-        throw null;
+    public final /* synthetic */ byte f28547a;
+
+    /* renamed from: b */
+    public final /* synthetic */ VideoAds f28548b;
+
+    public /* synthetic */ hye(VideoAds videoAds, byte b) {
+        this.f28547a = b;
+        this.f28548b = videoAds;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f28547a;
+        VideoAds videoAds = this.f28548b;
+        switch (b) {
+            case 0:
+                videoAds.showPremium();
+                break;
+            default:
+                videoAds.show();
+                break;
+        }
     }
 }

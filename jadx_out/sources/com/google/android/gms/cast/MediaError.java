@@ -6,57 +6,57 @@ import com.google.android.gms.common.internal.ReflectedParcelable;
 import org.json.JSONObject;
 import org.scilab.forge.jlatexmath.TeXSymbolParser;
 import p000.AbstractC0005a4;
-import p000.pa1;
-import p000.pad;
-import p000.wse;
+import p000.cb1;
+import p000.kjh;
+import p000.tzf;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class MediaError extends AbstractC0005a4 implements ReflectedParcelable {
-    public static final Parcelable.Creator<MediaError> CREATOR = new pad(28);
+    public static final Parcelable.Creator<MediaError> CREATOR = new tzf(28);
 
     /* renamed from: a */
-    public final String f9482a;
+    public final String f9166a;
 
     /* renamed from: b */
-    public final long f9483b;
+    public final long f9167b;
 
     /* renamed from: c */
-    public final Integer f9484c;
+    public final Integer f9168c;
 
     /* renamed from: d */
-    public final String f9485d;
+    public final String f9169d;
 
     /* renamed from: e */
-    public String f9486e;
+    public String f9170e;
 
     /* renamed from: f */
-    public final JSONObject f9487f;
+    public final JSONObject f9171f;
 
     public MediaError(String str, long j, Integer num, String str2, JSONObject jSONObject) {
-        this.f9482a = str;
-        this.f9483b = j;
-        this.f9484c = num;
-        this.f9485d = str2;
-        this.f9487f = jSONObject;
+        this.f9166a = str;
+        this.f9167b = j;
+        this.f9168c = num;
+        this.f9169d = str2;
+        this.f9171f = jSONObject;
     }
 
     /* renamed from: b */
-    public static MediaError m4405b(JSONObject jSONObject) {
-        return new MediaError(jSONObject.optString(TeXSymbolParser.TYPE_ATTR, "ERROR"), jSONObject.optLong("requestId"), jSONObject.has("detailedErrorCode") ? Integer.valueOf(jSONObject.optInt("detailedErrorCode")) : null, pa1.m21610a("reason", jSONObject), jSONObject.has("customData") ? jSONObject.optJSONObject("customData") : null);
+    public static MediaError m3909b(JSONObject jSONObject) {
+        return new MediaError(jSONObject.optString(TeXSymbolParser.TYPE_ATTR, "ERROR"), jSONObject.optLong("requestId"), jSONObject.has("detailedErrorCode") ? Integer.valueOf(jSONObject.optInt("detailedErrorCode")) : null, cb1.m3293a("reason", jSONObject), jSONObject.has("customData") ? jSONObject.optJSONObject("customData") : null);
     }
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
-        JSONObject jSONObject = this.f9487f;
-        this.f9486e = jSONObject == null ? null : jSONObject.toString();
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29782l(parcel, 2, this.f9482a);
-        wse.m29787q(parcel, 3, 8);
-        parcel.writeLong(this.f9483b);
-        wse.m29779i(parcel, 4, this.f9484c);
-        wse.m29782l(parcel, 5, this.f9485d);
-        wse.m29782l(parcel, 6, this.f9486e);
-        wse.m29789s(parcel, m29788r);
+        JSONObject jSONObject = this.f9171f;
+        this.f9170e = jSONObject == null ? null : jSONObject.toString();
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14524l(parcel, 2, this.f9166a);
+        kjh.m14529q(parcel, 3, 8);
+        parcel.writeLong(this.f9167b);
+        kjh.m14521i(parcel, 4, this.f9168c);
+        kjh.m14524l(parcel, 5, this.f9169d);
+        kjh.m14524l(parcel, 6, this.f9170e);
+        kjh.m14531s(parcel, m14530r);
     }
 }

@@ -1,113 +1,121 @@
 .class public final synthetic Lxs5;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final synthetic a:Z
 
-.field public final synthetic b:Lys5;
+.field public final synthetic b:Ljava/util/HashSet;
 
-.field public final synthetic c:Z
+.field public final synthetic c:I
 
-.field public final synthetic d:Z
+.field public final synthetic d:Ltwe;
+
+.field public final synthetic e:Lo2b;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lys5;ZZB)V
+.method public synthetic constructor <init>(ZLjava/util/HashSet;ILtwe;Lo2b;)V
     .locals 0
 
     .line 1
-    iput-byte p4, p0, Lxs5;->a:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lxs5;->b:Lys5;
-
     .line 4
+    iput-boolean p1, p0, Lxs5;->a:Z
+
     .line 5
-    iput-boolean p2, p0, Lxs5;->c:Z
-
     .line 6
+    iput-object p2, p0, Lxs5;->b:Ljava/util/HashSet;
+
     .line 7
-    iput-boolean p3, p0, Lxs5;->d:Z
-
     .line 8
-    .line 9
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p3, p0, Lxs5;->c:I
 
+    .line 9
     .line 10
+    iput-object p4, p0, Lxs5;->d:Ltwe;
+
     .line 11
     .line 12
+    iput-object p5, p0, Lxs5;->e:Lo2b;
+
+    .line 13
+    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 4
+.method public final onClick(Landroid/view/View;)V
+    .locals 2
 
     .line 1
-    iget-byte v0, p0, Lxs5;->a:B
+    iget-boolean p1, p0, Lxs5;->a:Z
 
     .line 2
     .line 3
-    iget-boolean v1, p0, Lxs5;->d:Z
+    iget-object v0, p0, Lxs5;->b:Ljava/util/HashSet;
 
     .line 4
     .line 5
-    iget-boolean v2, p0, Lxs5;->c:Z
+    iget v1, p0, Lxs5;->c:I
 
     .line 6
     .line 7
-    iget-object p0, p0, Lxs5;->b:Lys5;
+    if-eqz p1, :cond_0
 
     .line 8
     .line 9
-    packed-switch v0, :pswitch_data_0
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 10
     .line 11
     .line 12
-    invoke-virtual {p0, v2}, Lys5;->setJoinRequest(Z)V
+    move-result-object p1
 
     .line 13
+    invoke-virtual {v0, p1}, Ljava/util/HashSet;->remove(Ljava/lang/Object;)Z
+
     .line 14
     .line 15
-    invoke-virtual {p0, v1}, Lys5;->setJoinToSend(Z)V
-
     .line 16
+    goto :goto_0
+
     .line 17
+    :cond_0
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
     .line 18
-    return-void
-
     .line 19
-    :pswitch_0
-    new-instance v0, Lxs5;
-
     .line 20
+    move-result-object p1
+
     .line 21
-    const/4 v3, 0x1
+    invoke-virtual {v0, p1}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
     .line 22
-    invoke-direct {v0, p0, v2, v1, v3}, Lxs5;-><init>(Lys5;ZZB)V
-
     .line 23
     .line 24
-    .line 25
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    :goto_0
+    iget-object p1, p0, Lxs5;->d:Ltwe;
 
+    .line 25
     .line 26
+    iget-object p0, p0, Lxs5;->e:Lo2b;
+
     .line 27
     .line 28
-    return-void
+    invoke-interface {p1, p0}, Ltwe;->a(Ljava/lang/Object;)V
 
     .line 29
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 30
+    .line 31
+    return-void
 .end method

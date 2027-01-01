@@ -1,32 +1,22 @@
 package p000;
 
-import android.content.Context;
-import java.util.ArrayList;
+import org.telegram.messenger.ImageReceiver;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class jxe implements zxe {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class jxe extends ImageReceiver {
 
-    /* renamed from: a */
-    public final ArrayList f35407a;
+    /* renamed from: Q1 */
+    public final /* synthetic */ kxe f35508Q1;
 
-    public jxe(Context context, swe sweVar) {
-        ArrayList arrayList = new ArrayList();
-        this.f35407a = arrayList;
-        sweVar.getClass();
-        arrayList.add(new eze(context, sweVar));
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public jxe(kxe kxeVar) {
+        super(null);
+        this.f35508Q1 = kxeVar;
     }
 
-    @Override // p000.zxe
-    /* renamed from: a */
-    public final void mo7102a(C0336fy c0336fy) {
-        ArrayList arrayList = this.f35407a;
-        int size = arrayList.size();
-        int i = 0;
-        while (i < size) {
-            Object obj = arrayList.get(i);
-            i++;
-            ((zxe) obj).mo7102a(c0336fy);
-        }
+    @Override // org.telegram.messenger.ImageReceiver, p000.InterfaceC0252dn
+    public final void invalidate() {
+        this.f35508Q1.invalidate();
     }
 }

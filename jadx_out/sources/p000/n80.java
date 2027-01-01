@@ -1,118 +1,109 @@
 package p000;
 
-import android.app.Activity;
-import android.content.Context;
-import android.content.Intent;
-import android.os.Build;
-import java.util.ArrayList;
-import org.telegram.messenger.AbstractApplicationC1159a;
-import org.telegram.messenger.FilesMigrationService;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
+import java.util.HashMap;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class n80 extends lu0 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class n80 {
 
-    /* renamed from: h1 */
-    public final /* synthetic */ byte f44654h1 = 1;
+    /* renamed from: a */
+    public final String f46093a;
 
-    /* renamed from: i1 */
-    public AbstractC1227e f44655i1;
+    /* renamed from: b */
+    public final Integer f46094b;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public n80(b90 b90Var, Activity activity) {
-        super(activity, true);
-        this.f44655i1 = b90Var;
+    /* renamed from: c */
+    public final wz3 f46095c;
+
+    /* renamed from: d */
+    public final long f46096d;
+
+    /* renamed from: e */
+    public final long f46097e;
+
+    /* renamed from: f */
+    public final HashMap f46098f;
+
+    public n80(String str, Integer num, wz3 wz3Var, long j, long j2, HashMap hashMap) {
+        this.f46093a = str;
+        this.f46094b = num;
+        this.f46095c = wz3Var;
+        this.f46096d = j;
+        this.f46097e = j2;
+        this.f46098f = hashMap;
     }
 
-    @Override // p000.lu0
-    /* renamed from: A */
-    public final boolean mo3515A() {
-        switch (this.f44654h1) {
-            case 1:
+    /* renamed from: a */
+    public final String m17455a(String str) {
+        String str2 = (String) this.f46098f.get(str);
+        return str2 == null ? "" : str2;
+    }
+
+    /* renamed from: b */
+    public final int m17456b(String str) {
+        String str2 = (String) this.f46098f.get(str);
+        if (str2 == null) {
+            return 0;
+        }
+        return Integer.valueOf(str2).intValue();
+    }
+
+    /* renamed from: c */
+    public final C0954jq m17457c() {
+        C0954jq c0954jq = new C0954jq();
+        String str = this.f46093a;
+        if (str == null) {
+            omf.m18727j("Null transportName");
+            return null;
+        }
+        c0954jq.f34940a = str;
+        c0954jq.f34941b = this.f46094b;
+        wz3 wz3Var = this.f46095c;
+        if (wz3Var == null) {
+            omf.m18727j("Null encodedPayload");
+            return null;
+        }
+        c0954jq.f34942c = wz3Var;
+        c0954jq.f34943d = Long.valueOf(this.f46096d);
+        c0954jq.f34944e = Long.valueOf(this.f46097e);
+        c0954jq.f34945f = new HashMap(this.f46098f);
+        return c0954jq;
+    }
+
+    public final boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof n80)) {
+            return false;
+        }
+        n80 n80Var = (n80) obj;
+        if (!this.f46093a.equals(n80Var.f46093a)) {
+            return false;
+        }
+        Integer num = n80Var.f46094b;
+        Integer num2 = this.f46094b;
+        if (num2 == null) {
+            if (num != null) {
                 return false;
-            default:
-                return super.mo3515A();
-        }
-    }
-
-    @Override // p000.lu0
-    /* renamed from: B */
-    public final boolean mo7808B() {
-        switch (this.f44654h1) {
-            case 1:
-                return false;
-            default:
-                return super.mo7808B();
-        }
-    }
-
-    @Override // p000.lu0
-    /* renamed from: E */
-    public final void mo831E() {
-        switch (this.f44654h1) {
-            case 0:
-                super.mo831E();
-                b90 b90Var = (b90) this.f44655i1;
-                AbstractC1097nl.m16703X2(b90Var.getParentActivity(), b90Var.getClassGuid());
-                b90Var.f5025T = null;
-                break;
-            default:
-                super.mo831E();
-                break;
-        }
-    }
-
-    @Override // p000.lu0, android.app.Dialog, android.content.DialogInterface, p000.md0
-    public final void dismiss() {
-        switch (this.f44654h1) {
-            case 0:
-                super.dismiss();
-                b90 b90Var = (b90) this.f44655i1;
-                b90Var.f5016K.m30288G1(b90Var.f5031Z);
-                b90Var.f5040f = true;
-                b90Var.fragmentView.invalidate();
-                b90Var.f5039e.animate().setListener(new C0376h0(this, (byte) 17)).alpha(0.0f).setDuration(200L).start();
-                break;
-            default:
-                super.dismiss();
-                FilesMigrationService.f49844e = null;
-                break;
-        }
-    }
-
-    /* renamed from: y0 */
-    public final void m16167y0() {
-        Activity parentActivity = ((gf3) this.f44655i1).getParentActivity();
-        boolean z = false;
-        boolean z2 = parentActivity.checkSelfPermission("android.permission.WRITE_EXTERNAL_STORAGE") == 0;
-        int i = Build.VERSION.SDK_INT;
-        if ((i >= 33 && parentActivity.checkSelfPermission("android.permission.READ_MEDIA_IMAGES") == 0 && parentActivity.checkSelfPermission("android.permission.READ_MEDIA_VIDEO") == 0 && parentActivity.checkSelfPermission("android.permission.READ_MEDIA_AUDIO") == 0) || (i < 33 && parentActivity.checkSelfPermission("android.permission.READ_EXTERNAL_STORAGE") == 0)) {
-            z = true;
-        }
-        if (z && z2) {
-            boolean z3 = FilesMigrationService.f49842c;
-            AbstractApplicationC1159a.f50188b.startService(new Intent(AbstractApplicationC1159a.f50188b, (Class<?>) FilesMigrationService.class));
-            dismiss();
-            return;
-        }
-        ArrayList arrayList = new ArrayList();
-        if (!z) {
-            if (i >= 33) {
-                arrayList.add("android.permission.READ_MEDIA_IMAGES");
-                arrayList.add("android.permission.READ_MEDIA_VIDEO");
-                arrayList.add("android.permission.READ_MEDIA_AUDIO");
-            } else {
-                arrayList.add("android.permission.READ_EXTERNAL_STORAGE");
             }
+        } else if (!num2.equals(num)) {
+            return false;
         }
-        if (!z2) {
-            arrayList.add("android.permission.WRITE_EXTERNAL_STORAGE");
-        }
-        parentActivity.requestPermissions((String[]) arrayList.toArray(new String[arrayList.size()]), 4);
+        return this.f46095c.equals(n80Var.f46095c) && this.f46096d == n80Var.f46096d && this.f46097e == n80Var.f46097e && this.f46098f.equals(n80Var.f46098f);
     }
 
-    public /* synthetic */ n80(Context context, boolean z) {
-        super(context, z);
+    public final int hashCode() {
+        int hashCode = (this.f46093a.hashCode() ^ 1000003) * 1000003;
+        Integer num = this.f46094b;
+        int hashCode2 = (((hashCode ^ (num == null ? 0 : num.hashCode())) * 1000003) ^ this.f46095c.hashCode()) * 1000003;
+        long j = this.f46096d;
+        int i = (hashCode2 ^ ((int) ((j >>> 32) ^ j))) * 1000003;
+        long j2 = this.f46097e;
+        return ((i ^ ((int) ((j2 >>> 32) ^ j2))) * 1000003) ^ this.f46098f.hashCode();
+    }
+
+    public final String toString() {
+        return "EventInternal{transportName=" + this.f46093a + ", code=" + this.f46094b + ", encodedPayload=" + this.f46095c + ", eventMillis=" + this.f46096d + ", uptimeMillis=" + this.f46097e + ", autoMetadata=" + this.f46098f + "}";
     }
 }

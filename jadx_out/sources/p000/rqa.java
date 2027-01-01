@@ -1,48 +1,60 @@
 package p000;
 
+import android.content.Context;
 import android.graphics.Canvas;
-import android.graphics.ColorFilter;
 import android.graphics.Paint;
 import android.graphics.RectF;
-import android.graphics.drawable.Drawable;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class rqa extends Drawable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class rqa extends View {
 
     /* renamed from: a */
-    public final float f64291a;
+    public final Paint f67065a;
 
     /* renamed from: b */
-    public final Paint f64292b;
+    public final C1025ln f67066b;
 
-    public rqa(float f, int i) {
+    /* renamed from: c */
+    public final C1025ln f67067c;
+
+    /* renamed from: d */
+    public float f67068d;
+
+    /* renamed from: e */
+    public float f67069e;
+
+    public rqa(Context context) {
+        super(context);
         Paint paint = new Paint(1);
-        this.f64292b = paint;
-        this.f64291a = f;
-        paint.setColor(i);
+        this.f67065a = paint;
+        byte b = 3;
+        lqa lqaVar = new lqa(this, b);
+        b03 b03Var = b03.f3708h;
+        this.f67066b = new C1025ln(lqaVar, 420L, b03Var, 0);
+        this.f67067c = new C1025ln(new lqa(this, b), 420L, b03Var, 0);
+        paint.setStyle(Paint.Style.STROKE);
+        paint.setStrokeCap(Paint.Cap.ROUND);
+        paint.setStrokeJoin(Paint.Join.ROUND);
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void draw(Canvas canvas) {
-        RectF rectF = AbstractC1097nl.f46076P;
-        rectF.set(getBounds());
-        Paint paint = this.f64292b;
-        float f = this.f64291a;
-        canvas.drawRoundRect(rectF, f, f, paint);
-        AbstractC1097nl.m16665Q(canvas, rectF, f);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getOpacity() {
-        return -2;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setAlpha(int i) {
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setColorFilter(ColorFilter colorFilter) {
+    @Override // android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        float m15744f = this.f67066b.m15744f(false, this.f67068d);
+        float m15743e = this.f67067c.m15743e(this.f67068d > 0.0f);
+        float width = getWidth() / 2.0f;
+        float height = getHeight() / 2.0f;
+        float f = this.f67069e;
+        RectF rectF = AbstractC0361gm.f23037P;
+        rectF.set(width - f, height - f, width + f, height + f);
+        int m30884q1 = w7e.m30884q1(0.25f, -1);
+        Paint paint = this.f67065a;
+        paint.setColor(m30884q1);
+        canvas.drawArc(rectF, 135.0f, 270.0f, false, paint);
+        if (m15743e > 0.0f) {
+            paint.setColor(w7e.m30884q1(m15743e, -1));
+            canvas.drawArc(rectF, 135.0f, m15744f * 270.0f, false, paint);
+        }
     }
 }

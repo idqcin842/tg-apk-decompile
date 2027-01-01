@@ -1,214 +1,79 @@
-.class public abstract Lkqe;
+.class public final Lkqe;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+
+# instance fields
+.field public final a:Ljava/lang/String;
+
+.field public final b:F
+
+.field public final c:F
+
+.field public final d:I
+
+.field public final e:I
+
+.field public final f:F
+
+.field public final g:F
+
+.field public final h:I
+
+.field public final i:F
+
+.field public final j:I
 
 
 # direct methods
-.method public static a(ILjava/lang/CharSequence;)Z
-    .locals 1
+.method public constructor <init>(Ljava/lang/String;FFIIFFIFI)V
+    .locals 0
 
     .line 1
-    invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    move-result v0
+    iput-object p1, p0, Lkqe;->a:Ljava/lang/String;
 
     .line 5
-    if-ge p0, v0, :cond_0
-
     .line 6
-    .line 7
-    invoke-interface {p1, p0}, Ljava/lang/CharSequence;->charAt(I)C
+    iput p2, p0, Lkqe;->b:F
 
+    .line 7
     .line 8
+    iput p3, p0, Lkqe;->c:F
+
     .line 9
     .line 10
-    move-result p0
+    iput p4, p0, Lkqe;->d:I
 
     .line 11
-    packed-switch p0, :pswitch_data_0
-
     .line 12
+    iput p5, p0, Lkqe;->e:I
+
     .line 13
     .line 14
-    packed-switch p0, :pswitch_data_1
+    iput p6, p0, Lkqe;->f:F
 
     .line 15
     .line 16
-    .line 17
-    packed-switch p0, :pswitch_data_2
+    iput p7, p0, Lkqe;->g:F
 
+    .line 17
     .line 18
+    iput p8, p0, Lkqe;->h:I
+
     .line 19
     .line 20
-    packed-switch p0, :pswitch_data_3
+    iput p9, p0, Lkqe;->i:F
 
     .line 21
     .line 22
+    iput p10, p0, Lkqe;->j:I
+
     .line 23
-    goto :goto_0
-
     .line 24
-    :pswitch_0
-    const/4 p0, 0x1
-
-    .line 25
-    return p0
-
-    .line 26
-    :cond_0
-    :goto_0
-    const/4 p0, 0x0
-
-    .line 27
-    return p0
-
-    .line 28
-    nop
-
-    .line 29
-    :pswitch_data_0
-    .packed-switch 0x21
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-    .end packed-switch
-
-    .line 30
-    .line 31
-    .line 32
-    .line 33
-    .line 34
-    .line 35
-    .line 36
-    .line 37
-    .line 38
-    .line 39
-    .line 40
-    :pswitch_data_1
-    .packed-switch 0x3a
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-    .end packed-switch
-
-    :pswitch_data_2
-    .packed-switch 0x5b
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-    .end packed-switch
-
-    :pswitch_data_3
-    .packed-switch 0x7b
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public static b(CLjava/lang/String;II)I
-    .locals 1
-
-    .line 1
-    :goto_0
-    if-ge p2, p3, :cond_1
-
-    .line 2
-    .line 3
-    invoke-virtual {p1, p2}, Ljava/lang/String;->charAt(I)C
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    if-eq v0, p0, :cond_0
-
-    .line 8
-    .line 9
-    return p2
-
-    .line 10
-    :cond_0
-    add-int/lit8 p2, p2, 0x1
-
-    .line 11
-    .line 12
-    goto :goto_0
-
-    .line 13
-    :cond_1
-    return p3
-.end method
-
-.method public static c(IILjava/lang/CharSequence;)I
-    .locals 2
-
-    .line 1
-    :goto_0
-    if-ge p0, p1, :cond_1
-
-    .line 2
-    .line 3
-    invoke-interface {p2, p0}, Ljava/lang/CharSequence;->charAt(I)C
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    const/16 v1, 0x9
-
-    .line 8
-    .line 9
-    if-eq v0, v1, :cond_0
-
-    .line 10
-    .line 11
-    const/16 v1, 0x20
-
-    .line 12
-    .line 13
-    if-eq v0, v1, :cond_0
-
-    .line 14
-    .line 15
-    return p0
-
-    .line 16
-    :cond_0
-    add-int/lit8 p0, p0, 0x1
-
-    .line 17
-    .line 18
-    goto :goto_0
-
-    .line 19
-    :cond_1
-    return p1
+    return-void
 .end method

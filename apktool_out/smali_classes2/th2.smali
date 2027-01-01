@@ -1,6 +1,6 @@
 .class public final Lth2;
 .super Landroid/text/style/CharacterStyle;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
@@ -55,7 +55,7 @@
 
     .line 18
     :goto_0
-    sget-object p2, Lwh2;->a:Lpk8;
+    sget-object p2, Lwh2;->a:Lim8;
 
     .line 19
     .line 20
@@ -117,7 +117,7 @@
 
     .line 4
     .line 5
-    sget v0, Lgba;->R0:I
+    sget v0, Lgca;->S0:I
 
     .line 6
     .line 7
@@ -131,7 +131,7 @@
     sub-float/2addr v0, p0
 
     .line 11
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 12
     .line 13
@@ -148,7 +148,7 @@
     .line 18
     .line 19
     :cond_0
-    sget p0, Lgkb;->Vc:I
+    sget p0, Lw7e;->Pc:I
 
     .line 20
     .line 21
@@ -158,7 +158,7 @@
     const/4 v1, 0x0
 
     .line 23
-    invoke-static {v0, p0, v1}, Lgkb;->x0([ZIZ)I
+    invoke-static {v0, p0, v1}, Lw7e;->v0([ZIZ)I
 
     .line 24
     .line 25

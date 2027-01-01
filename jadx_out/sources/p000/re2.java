@@ -3,285 +3,241 @@ package p000;
 import android.graphics.Canvas;
 import android.graphics.ColorFilter;
 import android.graphics.Paint;
+import android.graphics.Path;
+import android.graphics.Point;
+import android.graphics.PorterDuff;
+import android.graphics.PorterDuffColorFilter;
+import android.graphics.PorterDuffXfermode;
+import android.graphics.Rect;
 import android.graphics.RectF;
+import android.graphics.drawable.Drawable;
+import android.view.ContextThemeWrapper;
+import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class re2 extends kya {
+public final class re2 extends Drawable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f62972a;
+    public final s7e f65986a;
 
     /* renamed from: b */
-    public boolean f62973b;
+    public final Paint f65987b = new Paint(1);
 
     /* renamed from: c */
-    public long f62974c;
+    public final Paint f65988c;
 
     /* renamed from: d */
-    public boolean f62975d;
+    public final Drawable f65989d;
 
     /* renamed from: e */
-    public float f62976e;
+    public final RectF f65990e;
 
     /* renamed from: f */
-    public int f62977f;
+    public final C1100no f65991f;
 
     /* renamed from: g */
-    public final Paint f62978g;
+    public final C1100no f65992g;
 
     /* renamed from: h */
-    public final Object f62979h;
+    public final Paint f65993h;
 
-    public re2(boolean z) {
-        this.f62972a = (byte) 1;
-        this.f62973b = false;
-        this.f62974c = 0L;
-        this.f62975d = false;
-        this.f62979h = new RectF();
-        this.f62977f = zk7.f90703d4;
-        if (z) {
-            Paint paint = new Paint(1);
-            this.f62978g = paint;
-            paint.setStyle(Paint.Style.STROKE);
-            paint.setStrokeCap(Paint.Cap.ROUND);
-            paint.setStrokeWidth(AbstractC1097nl.m16645M(2.0f));
-        }
+    /* renamed from: i */
+    private final Path f65994i;
+
+    /* renamed from: j */
+    public final Drawable f65995j;
+
+    /* renamed from: k */
+    public int f65996k;
+
+    /* renamed from: l */
+    public boolean f65997l;
+
+    /* renamed from: m */
+    public final C1025ln f65998m;
+
+    public re2(ContextThemeWrapper contextThemeWrapper, int i, s7e s7eVar) {
+        Paint paint = new Paint(1);
+        this.f65988c = paint;
+        this.f65990e = new RectF();
+        C1100no c1100no = new C1100no(false, false, false);
+        this.f65991f = c1100no;
+        C1100no c1100no2 = new C1100no(false, false, false);
+        this.f65992g = c1100no2;
+        Paint paint2 = new Paint(1);
+        this.f65993h = paint2;
+        Path path = new Path();
+        this.f65994i = path;
+        this.f65998m = new C1025ln(new x92(this, (byte) 6), 320L, b03.f3708h, 0);
+        C1429po c1429po = new C1429po(this, (byte) 2);
+        this.f65986a = s7eVar;
+        this.f65989d = contextThemeWrapper.getResources().getDrawable(i).mutate();
+        this.f65995j = contextThemeWrapper.getResources().getDrawable(R.drawable.mini_casting_fill).mutate();
+        paint.setColor(-1);
+        paint.setXfermode(new PorterDuffXfermode(PorterDuff.Mode.DST_OUT));
+        c1100no.m17838x(AbstractC0361gm.m8957r1("fonts/num.otf"));
+        c1100no.m17835u(-16777216);
+        c1100no.m17837w(AbstractC0361gm.m8796M(7.0f));
+        c1100no.setCallback(c1429po);
+        c1100no.f47692b = 17;
+        Point point = AbstractC0361gm.f23080q;
+        c1100no.f47677N = point.x;
+        c1100no2.m17838x(AbstractC0361gm.m8957r1("fonts/num.otf"));
+        c1100no2.m17835u(-16777216);
+        c1100no2.m17837w(AbstractC0361gm.m8796M(7.0f));
+        c1100no2.setCallback(c1429po);
+        c1100no2.f47692b = 17;
+        c1100no2.f47677N = point.x;
+        RectF rectF = AbstractC0361gm.f23037P;
+        rectF.set(AbstractC0361gm.m8796M(0.66f), AbstractC0361gm.m8796M(4.0f), AbstractC0361gm.m8796M(13.0f), AbstractC0361gm.m8796M(13.33f));
+        path.addRoundRect(rectF, AbstractC0361gm.m8796M(2.66f), AbstractC0361gm.m8796M(2.66f), Path.Direction.CW);
+        paint2.setXfermode(new PorterDuffXfermode(PorterDuff.Mode.CLEAR));
     }
 
-    @Override // p000.kya
-    /* renamed from: b */
-    public final void mo5764b(int i) {
-        byte b = this.f62972a;
-        Paint paint = this.f62978g;
-        switch (b) {
-            case 0:
-                if (this.f62977f != i) {
-                    ((Paint) this.f62979h).setColor(i);
-                    paint.setColor(i);
-                }
-                this.f62977f = i;
-                break;
-            default:
-                if (paint != null) {
-                    paint.setColor(i);
-                    break;
-                }
-                break;
+    /* renamed from: a */
+    public final void m25990a(boolean z) {
+        if (this.f65997l == z) {
+            return;
         }
-    }
-
-    @Override // p000.kya
-    /* renamed from: c */
-    public final void mo5765c(boolean z) {
-        switch (this.f62972a) {
-            case 0:
-                break;
-            default:
-                this.f62973b = z;
-                break;
-        }
-    }
-
-    @Override // p000.kya
-    /* renamed from: d */
-    public final void mo5766d() {
-        switch (this.f62972a) {
-            case 0:
-                this.f62974c = System.currentTimeMillis();
-                this.f62973b = true;
-                invalidateSelf();
-                break;
-            default:
-                this.f62974c = System.currentTimeMillis();
-                this.f62975d = true;
-                invalidateSelf();
-                break;
-        }
+        this.f65997l = z;
+        invalidateSelf();
     }
 
     @Override // android.graphics.drawable.Drawable
     public final void draw(Canvas canvas) {
-        float m16645M;
-        float m16655O;
-        byte b = this.f62972a;
-        Paint paint = this.f62978g;
-        Object obj = this.f62979h;
-        switch (b) {
-            case 0:
-                float min = Math.min(this.f62976e, 1.0f);
-                float interpolation = d03.f10811i.getInterpolation(min < 0.3f ? min / 0.3f : 1.0f);
-                d03 d03Var = d03.f10809g;
-                float interpolation2 = d03Var.getInterpolation(min < 0.3f ? 0.0f : (min - 0.3f) / 0.7f);
-                if (this.f62975d) {
-                    m16645M = xf4.m30595z(1.0f, interpolation, AbstractC1097nl.m16645M(7.0f) - AbstractC1097nl.m16645M(2.1f), AbstractC1097nl.m16645M(2.1f) * interpolation);
-                    m16655O = (1.0f - d03Var.getInterpolation(this.f62976e / 2.0f)) * AbstractC1097nl.m16655O(1.5f);
-                } else {
-                    m16645M = ((AbstractC1097nl.m16645M(7.0f) - AbstractC1097nl.m16645M(2.1f)) * interpolation) + ((1.0f - interpolation) * AbstractC1097nl.m16645M(2.1f));
-                    m16655O = AbstractC1097nl.m16655O(1.5f) * d03.f10810h.getInterpolation(this.f62976e / 2.0f);
-                }
-                float m16645M2 = AbstractC1097nl.m16645M(11.0f) / 2.0f;
-                float m16655O2 = AbstractC1097nl.m16655O(2.0f);
-                float m16655O3 = (AbstractC1097nl.m16655O(0.5f) * interpolation) - (AbstractC1097nl.m16655O(0.5f) * interpolation2);
-                if (paint == null) {
-                    paint = gkb.f23737d2;
-                }
-                Paint paint2 = (Paint) obj;
-                if (paint2 == null) {
-                    paint2 = gkb.f23713c2;
-                }
-                if (paint.getStrokeWidth() != AbstractC1097nl.m16645M(0.8f)) {
-                    paint.setStrokeWidth(AbstractC1097nl.m16645M(0.8f));
-                }
-                int i = 0;
-                for (int i2 = 2; i < i2; i2 = 2) {
-                    canvas.save();
-                    canvas.translate(AbstractC1097nl.m16655O(0.2f) + (paint.getStrokeWidth() / 2.0f) + m16655O + (AbstractC1097nl.m16645M(9.0f) * i) + getBounds().left, AbstractC1097nl.m16655O(2.0f) + (paint.getStrokeWidth() / 2.0f) + getBounds().top);
-                    RectF rectF = AbstractC1097nl.f46076P;
-                    rectF.set(0.0f, m16655O3, AbstractC1097nl.m16645M(7.0f), AbstractC1097nl.m16645M(11.0f) - m16655O3);
-                    canvas.drawOval(rectF, paint);
-                    canvas.drawCircle(m16645M, m16645M2, m16655O2, paint2);
-                    canvas.restore();
-                    i++;
-                }
-                if (this.f62973b) {
-                    long currentTimeMillis = System.currentTimeMillis();
-                    long j = currentTimeMillis - this.f62974c;
-                    this.f62974c = currentTimeMillis;
-                    float f = ((j > 50 ? 50L : j) / 500.0f) + this.f62976e;
-                    this.f62976e = f;
-                    if (f >= 2.0f) {
-                        this.f62976e = 0.0f;
-                        this.f62975d = !this.f62975d;
-                    }
-                    m14514a();
-                    break;
-                }
-                break;
-            default:
-                RectF rectF2 = (RectF) obj;
-                if (paint == null) {
-                    paint = gkb.f23737d2;
-                }
-                if (paint.getStrokeWidth() != AbstractC1097nl.m16645M(2.0f)) {
-                    paint.setStrokeWidth(AbstractC1097nl.m16645M(2.0f));
-                }
-                canvas.save();
-                canvas.translate(0.0f, AbstractC1097nl.m16645M(this.f62973b ? 1.0f : 2.0f) + (AbstractC1097nl.m16645M(14.0f) / 2));
-                for (int i3 = 0; i3 < 4; i3++) {
-                    int i4 = this.f62977f;
-                    if (i3 == 0) {
-                        paint.setAlpha((int) (i4 * this.f62976e));
-                    } else if (i3 == 3) {
-                        paint.setAlpha((int) ((1.0f - this.f62976e) * i4));
-                    } else {
-                        paint.setAlpha(i4);
-                    }
-                    float m16645M3 = (AbstractC1097nl.m16645M(4.0f) * this.f62976e) + (AbstractC1097nl.m16645M(4.0f) * i3);
-                    float f2 = -m16645M3;
-                    rectF2.set(f2, f2, m16645M3, m16645M3);
-                    canvas.drawArc(rectF2, -15.0f, 30.0f, false, paint);
-                }
-                canvas.restore();
-                if (this.f62975d) {
-                    long currentTimeMillis2 = System.currentTimeMillis();
-                    long j2 = currentTimeMillis2 - this.f62974c;
-                    this.f62974c = currentTimeMillis2;
-                    this.f62976e = ((j2 <= 50 ? j2 : 50L) / 800.0f) + this.f62976e;
-                    while (true) {
-                        float f3 = this.f62976e;
-                        if (f3 <= 1.0f) {
-                            m14514a();
-                            break;
-                        } else {
-                            this.f62976e = f3 - 1.0f;
-                        }
-                    }
-                }
-                break;
+        Canvas canvas2;
+        float f;
+        float f2;
+        float f3;
+        int i;
+        float f4;
+        float m15743e = this.f65998m.m15743e(this.f65997l);
+        float m8796M = AbstractC0361gm.m8796M(5.0f);
+        C1100no c1100no = this.f65991f;
+        float m17818c = c1100no.m17818c() + (c1100no.m17824i() * m8796M);
+        float m8796M2 = AbstractC0361gm.m8796M(5.0f);
+        C1100no c1100no2 = this.f65992g;
+        float m17818c2 = c1100no2.m17818c() + (c1100no2.m17824i() * m8796M2);
+        int saveCount = canvas.getSaveCount();
+        Rect bounds = getBounds();
+        if (m17818c > 0.0f || m17818c2 > 0.0f || m15743e > 0.0f) {
+            canvas2 = canvas;
+            canvas2.saveLayerAlpha(bounds.left, bounds.top, bounds.right, bounds.bottom, xm7.f86684d4, 31);
+        } else {
+            canvas2 = canvas;
         }
-    }
-
-    @Override // p000.kya
-    /* renamed from: e */
-    public final void mo5767e() {
-        switch (this.f62972a) {
-            case 0:
-                this.f62973b = false;
-                break;
-            default:
-                this.f62975d = false;
-                break;
+        Rect rect = AbstractC0361gm.f23038Q;
+        rect.set(AbstractC0361gm.m8796M(6.0f), AbstractC0361gm.m8796M(6.0f), (bounds.width() + AbstractC0361gm.m8796M(6.0f)) - AbstractC0361gm.m8796M(12.0f), (bounds.height() + AbstractC0361gm.m8796M(6.0f)) - AbstractC0361gm.m8796M(12.0f));
+        rect.offset(bounds.left, bounds.top);
+        Drawable drawable = this.f65989d;
+        drawable.setBounds(rect);
+        canvas2.save();
+        canvas2.rotate(-0.0f, bounds.centerX(), bounds.centerY());
+        drawable.draw(canvas2);
+        canvas2.restore();
+        Paint paint = this.f65987b;
+        paint.setColor(-1);
+        float width = (bounds.width() * 0.98f) + bounds.left;
+        float height = (bounds.height() * 0.18f) + bounds.top;
+        float height2 = (bounds.height() * 0.78f) + bounds.top;
+        float m8796M3 = AbstractC0361gm.m8796M(10.0f);
+        Paint paint2 = this.f65988c;
+        RectF rectF = this.f65990e;
+        if (m17818c > 0.0f) {
+            f = m8796M3;
+            float f5 = f / 2.0f;
+            f2 = height;
+            f3 = height2;
+            rectF.set(width - m17818c, f2 - f5, width, f2 + f5);
+            canvas2.drawRoundRect(rectF, AbstractC0361gm.m8796M(3.0f), AbstractC0361gm.m8796M(3.0f), paint2);
+        } else {
+            f = m8796M3;
+            f2 = height;
+            f3 = height2;
         }
+        int i2 = (m17818c2 > 0.0f ? 1 : (m17818c2 == 0.0f ? 0 : -1));
+        if (i2 > 0) {
+            float f6 = f / 2.0f;
+            i = i2;
+            rectF.set(width - m17818c2, f3 - f6, width, f3 + f6);
+            canvas2.drawRoundRect(rectF, AbstractC0361gm.m8796M(3.0f), AbstractC0361gm.m8796M(3.0f), paint2);
+        } else {
+            i = i2;
+        }
+        float f7 = 1.0f - m15743e;
+        if (m17818c * f7 > 0.0f) {
+            paint.setAlpha((int) (c1100no.m17824i() * 255.0f * f7));
+            c1100no.f47666C = (int) (c1100no.m17824i() * 255.0f * f7);
+            float f8 = f / 2.0f;
+            rectF.set(width - m17818c, f2 - f8, width, f2 + f8);
+            rectF.inset(AbstractC0361gm.m8796M(1.0f), AbstractC0361gm.m8796M(1.0f));
+            canvas2.drawRoundRect(rectF, AbstractC0361gm.m8796M(3.0f), AbstractC0361gm.m8796M(3.0f), paint);
+            rectF.inset(-AbstractC0361gm.m8796M(1.0f), -AbstractC0361gm.m8796M(1.0f));
+            c1100no.m17830p(rectF);
+            c1100no.draw(canvas2);
+        }
+        if (m15743e > 0.0f) {
+            canvas2.save();
+            int m30895u0 = w7e.m30895u0(w7e.f82100xi, this.f65986a);
+            int i3 = this.f65996k;
+            Drawable drawable2 = this.f65995j;
+            if (i3 != m30895u0) {
+                this.f65996k = m30895u0;
+                drawable2.setColorFilter(new PorterDuffColorFilter(m30895u0, PorterDuff.Mode.SRC_IN));
+            }
+            f4 = 255.0f;
+            drawable2.setBounds((bounds.right - drawable2.getIntrinsicWidth()) - AbstractC0361gm.m8796M(3.0f), AbstractC0361gm.m8796M(0.66f) + bounds.top, bounds.right - AbstractC0361gm.m8796M(3.0f), drawable2.getIntrinsicHeight() + AbstractC0361gm.m8796M(0.66f) + bounds.top);
+            drawable2.setAlpha((int) (m15743e * 255.0f));
+            float m8848W1 = AbstractC0361gm.m8848W1(0.8f, 1.0f, m15743e);
+            canvas2.scale(m8848W1, m8848W1, drawable2.getBounds().centerX(), drawable2.getBounds().centerY());
+            if (m15743e > 0.5f) {
+                canvas2.save();
+                canvas2.translate(drawable2.getBounds().left, drawable2.getBounds().top);
+                canvas2.drawPath(this.f65994i, this.f65993h);
+                canvas2.restore();
+            }
+            drawable2.draw(canvas2);
+            canvas2.restore();
+        } else {
+            f4 = 255.0f;
+        }
+        if (i > 0) {
+            paint.setAlpha((int) (c1100no2.m17824i() * f4));
+            c1100no2.f47666C = (int) (c1100no2.m17824i() * f4);
+            float f9 = f / 2.0f;
+            rectF.set(width - m17818c2, f3 - f9, width, f3 + f9);
+            rectF.inset(AbstractC0361gm.m8796M(1.0f), AbstractC0361gm.m8796M(1.0f));
+            canvas2.drawRoundRect(rectF, AbstractC0361gm.m8796M(3.0f), AbstractC0361gm.m8796M(3.0f), paint);
+            rectF.inset(-AbstractC0361gm.m8796M(1.0f), -AbstractC0361gm.m8796M(1.0f));
+            c1100no2.m17830p(rectF);
+            c1100no2.draw(canvas2);
+        }
+        canvas2.restoreToCount(saveCount);
     }
 
     @Override // android.graphics.drawable.Drawable
     public final int getIntrinsicHeight() {
-        switch (this.f62972a) {
-            case 0:
-                return AbstractC1097nl.m16645M(18.0f);
-            default:
-                return AbstractC1097nl.m16645M(14.0f);
-        }
+        return AbstractC0361gm.m8796M(12.0f) + this.f65989d.getIntrinsicHeight();
     }
 
     @Override // android.graphics.drawable.Drawable
     public final int getIntrinsicWidth() {
-        switch (this.f62972a) {
-            case 0:
-                return AbstractC1097nl.m16645M(20.0f);
-            default:
-                return AbstractC1097nl.m16645M(18.0f);
-        }
+        return AbstractC0361gm.m8796M(12.0f) + this.f65989d.getIntrinsicWidth();
     }
 
     @Override // android.graphics.drawable.Drawable
     public final int getOpacity() {
-        byte b = this.f62972a;
-        return 0;
+        return this.f65989d.getOpacity();
     }
 
     @Override // android.graphics.drawable.Drawable
     public final void setAlpha(int i) {
-        switch (this.f62972a) {
-            case 0:
-                break;
-            default:
-                this.f62977f = i;
-                break;
-        }
+        this.f65989d.setAlpha(i);
     }
 
     @Override // android.graphics.drawable.Drawable
     public final void setColorFilter(ColorFilter colorFilter) {
-        byte b = this.f62972a;
-    }
-
-    /* renamed from: f */
-    private final void m23454f(int i) {
-    }
-
-    /* renamed from: g */
-    private final void m23455g(ColorFilter colorFilter) {
-    }
-
-    /* renamed from: h */
-    private final void m23456h(ColorFilter colorFilter) {
-    }
-
-    /* renamed from: i */
-    private final void m23457i(boolean z) {
-    }
-
-    public re2() {
-        this.f62972a = (byte) 0;
-        this.f62974c = 0L;
-        this.f62973b = false;
-        this.f62975d = true;
-        Paint paint = new Paint(1);
-        this.f62978g = paint;
-        this.f62979h = new Paint(1);
-        paint.setStyle(Paint.Style.STROKE);
-        paint.setStrokeWidth(AbstractC1097nl.m16655O(1.2f));
+        this.f65989d.setColorFilter(colorFilter);
     }
 }

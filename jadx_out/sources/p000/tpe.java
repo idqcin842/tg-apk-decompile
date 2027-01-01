@@ -1,22 +1,32 @@
 package p000;
 
-import java.io.IOException;
+import android.animation.ValueAnimator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public class tpe extends IOException {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class tpe implements ValueAnimator.AnimatorUpdateListener {
+
     /* renamed from: a */
-    public static tpe m26047a() {
-        return new tpe("While parsing a protocol message, the input ended unexpectedly in the middle of a field.  This could mean either that the input has been truncated or that an embedded message misreported its own length.");
-    }
+    public int f72924a = 0;
 
     /* renamed from: b */
-    public static tpe m26048b() {
-        return new tpe("CodedInputStream encountered an embedded string or message which claimed to have negative size.");
-    }
+    public final /* synthetic */ int f72925b;
 
     /* renamed from: c */
-    public static tpe m26049c() {
-        return new tpe("Protocol message had invalid UTF-8.");
+    public final /* synthetic */ xpe f72926c;
+
+    public tpe(xpe xpeVar, int i) {
+        this.f72926c = xpeVar;
+        this.f72925b = i;
+    }
+
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+        int floatValue = (int) (((Float) valueAnimator.getAnimatedValue()).floatValue() * this.f72925b);
+        xpe xpeVar = this.f72926c;
+        xpeVar.f87077R = true;
+        xpeVar.f87089n.scrollBy(0, floatValue - this.f72924a);
+        xpeVar.f87077R = false;
+        this.f72924a = floatValue;
     }
 }

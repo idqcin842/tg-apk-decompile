@@ -1,21 +1,14 @@
 package p000;
 
-import android.content.SharedPreferences;
-import java.util.LinkedHashSet;
+import android.content.Context;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class aga {
-
+public abstract class aga {
     /* renamed from: a */
-    public final SharedPreferences f1833a;
-
-    /* renamed from: b */
-    public final LinkedHashSet f1834b;
-
-    public aga(SharedPreferences sharedPreferences, LinkedHashSet linkedHashSet) {
-        sharedPreferences.getClass();
-        this.f1833a = sharedPreferences;
-        this.f1834b = linkedHashSet;
+    public static final boolean m773a(Context context, String str) {
+        context.getClass();
+        str.getClass();
+        return context.deleteSharedPreferences(str);
     }
 }

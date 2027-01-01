@@ -1,44 +1,59 @@
 package p000;
 
-import android.content.Context;
-import android.content.Intent;
-import android.os.Bundle;
-import com.google.android.gms.auth.api.signin.GoogleSignInOptions;
-import com.google.android.gms.auth.api.signin.internal.SignInConfiguration;
-import com.google.android.gms.auth.api.signin.internal.SignInHubActivity;
-import java.util.Iterator;
-import java.util.Set;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class w5d {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class w5d extends TLObject {
+    public boolean allow_international;
+    private int flags;
+    public String last_gift_slug;
+    public int recent_remains;
+    public int recent_sent;
+    public int recent_since;
+    public String terms_url;
+    public int total_sent;
+    public int total_since;
 
-    /* renamed from: a */
-    public static final ye4 f79683a = new ye4("GoogleSignInCommon", new String[0]);
-
-    /* renamed from: a */
-    public static Intent m29339a(Context context, GoogleSignInOptions googleSignInOptions) {
-        f79683a.m31541a("getSignInIntent()", new Object[0]);
-        SignInConfiguration signInConfiguration = new SignInConfiguration(context.getPackageName(), googleSignInOptions);
-        Intent intent = new Intent("com.google.android.gms.auth.GOOGLE_SIGN_IN");
-        intent.setPackage(context.getPackageName());
-        intent.setClass(context, SignInHubActivity.class);
-        Bundle bundle = new Bundle();
-        bundle.putParcelable("config", signInConfiguration);
-        intent.putExtra("config", bundle);
-        return intent;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "smsjobs.status";
     }
 
-    /* renamed from: b */
-    public static void m29340b(Context context) {
-        x5d.m30109E(context).m30113G();
-        Set set = nw4.f47111a;
-        synchronized (set) {
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.allow_international = TLObject.hasFlag(readInt32, 1);
+        this.recent_sent = inputSerializedData.readInt32(z);
+        this.recent_since = inputSerializedData.readInt32(z);
+        this.recent_remains = inputSerializedData.readInt32(z);
+        this.total_sent = inputSerializedData.readInt32(z);
+        this.total_since = inputSerializedData.readInt32(z);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.last_gift_slug = inputSerializedData.readString(z);
         }
-        Iterator it = set.iterator();
-        while (it.hasNext()) {
-            ((nw4) it.next()).mo190b();
+        this.terms_url = inputSerializedData.readString(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(720277905);
+        int flag = TLObject.setFlag(this.flags, 1, this.allow_international);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.last_gift_slug != null);
+        this.flags = flag2;
+        outputSerializedData.writeInt32(flag2);
+        outputSerializedData.writeInt32(this.recent_sent);
+        outputSerializedData.writeInt32(this.recent_since);
+        outputSerializedData.writeInt32(this.recent_remains);
+        outputSerializedData.writeInt32(this.total_sent);
+        outputSerializedData.writeInt32(this.total_since);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeString(this.last_gift_slug);
         }
-        ow4.m21286a();
+        outputSerializedData.writeString(this.terms_url);
     }
 }

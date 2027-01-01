@@ -1,1395 +1,1525 @@
 .class public final Lorg/telegram/ui/s;
-.super Landroid/animation/AnimatorListenerAdapter;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Landroid/view/ViewTreeObserver$OnPreDrawListener;
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final synthetic a:[Lorg/telegram/ui/Components/ClippingImageView;
 
-.field public final synthetic b:Lorg/telegram/ui/PhotoViewer;
+.field public final synthetic b:Landroid/view/ViewGroup$LayoutParams;
+
+.field public final synthetic c:F
+
+.field public final synthetic d:Lqc8;
+
+.field public final synthetic e:F
+
+.field public final synthetic f:Lpc8;
+
+.field public final synthetic h:Ljava/util/List;
+
+.field public final synthetic n:Ljava/lang/Integer;
+
+.field public final synthetic r:Lorg/telegram/ui/PhotoViewer;
 
 
 # direct methods
-.method public constructor <init>(Lorg/telegram/ui/PhotoViewer;I)V
+.method public constructor <init>(Lorg/telegram/ui/PhotoViewer;[Lorg/telegram/ui/Components/ClippingImageView;Landroid/view/ViewGroup$LayoutParams;FLqc8;FLpc8;Ljava/util/List;Ljava/lang/Integer;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lorg/telegram/ui/s;->b:Lorg/telegram/ui/PhotoViewer;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-byte p2, p0, Lorg/telegram/ui/s;->a:B
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+    iput-object p1, p0, Lorg/telegram/ui/s;->r:Lorg/telegram/ui/PhotoViewer;
 
+    .line 5
     .line 6
+    iput-object p2, p0, Lorg/telegram/ui/s;->a:[Lorg/telegram/ui/Components/ClippingImageView;
+
     .line 7
     .line 8
+    iput-object p3, p0, Lorg/telegram/ui/s;->b:Landroid/view/ViewGroup$LayoutParams;
+
+    .line 9
+    .line 10
+    iput p4, p0, Lorg/telegram/ui/s;->c:F
+
+    .line 11
+    .line 12
+    iput-object p5, p0, Lorg/telegram/ui/s;->d:Lqc8;
+
+    .line 13
+    .line 14
+    iput p6, p0, Lorg/telegram/ui/s;->e:F
+
+    .line 15
+    .line 16
+    iput-object p7, p0, Lorg/telegram/ui/s;->f:Lpc8;
+
+    .line 17
+    .line 18
+    iput-object p8, p0, Lorg/telegram/ui/s;->h:Ljava/util/List;
+
+    .line 19
+    .line 20
+    iput-object p9, p0, Lorg/telegram/ui/s;->n:Ljava/lang/Integer;
+
+    .line 21
+    .line 22
     return-void
 .end method
 
 
 # virtual methods
-.method public final onAnimationEnd(Landroid/animation/Animator;)V
-    .locals 22
+.method public final onPreDraw()Z
+    .locals 26
 
     .line 1
     move-object/from16 v1, p0
 
     .line 2
     .line 3
-    iget-object v2, v1, Lorg/telegram/ui/s;->b:Lorg/telegram/ui/PhotoViewer;
+    iget-object v7, v1, Lorg/telegram/ui/s;->r:Lorg/telegram/ui/PhotoViewer;
 
     .line 4
     .line 5
-    iget-byte v0, v2, Lorg/telegram/ui/PhotoViewer;->t4:B
+    iget-object v0, v7, Lorg/telegram/ui/PhotoViewer;->w2:Landroid/graphics/Rect;
 
     .line 6
     .line 7
-    const/4 v3, 0x2
+    iget-object v8, v7, Lorg/telegram/ui/PhotoViewer;->P0:Lorg/telegram/ui/PhotoViewer$BackgroundDrawable;
 
     .line 8
-    const/4 v4, 0x4
-
     .line 9
-    const/4 v5, 0x3
+    iget-object v2, v7, Lorg/telegram/ui/PhotoViewer;->m4:[[F
 
     .line 10
-    const/4 v6, 0x0
-
     .line 11
-    const/16 v7, 0x8
+    move-object v3, v2
 
     .line 12
-    .line 13
-    const/4 v8, 0x0
+    iget-object v2, v1, Lorg/telegram/ui/s;->a:[Lorg/telegram/ui/Components/ClippingImageView;
 
+    .line 13
     .line 14
-    const/high16 v9, 0x3f800000    # 1.0f
+    array-length v4, v2
 
     .line 15
-    .line 16
-    const/4 v10, 0x0
+    const/high16 v9, 0x3f800000    # 1.0f
 
+    .line 16
     .line 17
-    const/4 v11, 0x1
+    const/4 v10, 0x1
 
     .line 18
-    if-ne v0, v11, :cond_0
+    if-le v4, v10, :cond_0
 
     .line 19
     .line 20
-    iget-object v0, v2, Lorg/telegram/ui/PhotoViewer;->D1:Lb68;
+    aget-object v4, v2, v10
 
     .line 21
     .line 22
-    invoke-virtual {v0}, Lb68;->a()V
+    invoke-virtual {v4, v9}, Landroid/view/View;->setAlpha(F)V
 
     .line 23
     .line 24
     .line 25
-    iget-object v0, v2, Lorg/telegram/ui/PhotoViewer;->D1:Lb68;
+    aget-object v4, v2, v10
 
     .line 26
     .line 27
-    iget-object v0, v0, Lb68;->b:Luz2;
+    sget-object v5, Lorg/telegram/ui/PhotoViewer;->i9:[Landroid/graphics/drawable/Drawable;
 
     .line 28
     .line 29
-    iput-object v6, v0, Luz2;->d:Loac;
+    iget v5, v0, Landroid/graphics/Rect;->left:I
 
     .line 30
     .line 31
-    iput-boolean v10, v0, Luz2;->K:Z
+    neg-int v5, v5
 
     .line 32
+    int-to-float v5, v5
+
     .line 33
-    iget-object v0, v2, Lorg/telegram/ui/PhotoViewer;->V0:Lz72;
+    invoke-virtual {v4, v5}, Lorg/telegram/ui/Components/ClippingImageView;->setAdditionalTranslationX(F)V
 
     .line 34
     .line 35
-    invoke-virtual {v0, v7}, Landroid/view/View;->setVisibility(I)V
-
     .line 36
+    :cond_0
+    const/4 v11, 0x0
+
     .line 37
+    aget-object v4, v2, v11
+
     .line 38
-    iget-object v0, v2, Lorg/telegram/ui/PhotoViewer;->D1:Lb68;
-
     .line 39
-    .line 40
-    invoke-virtual {v0, v7}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {v4}, Landroid/view/View;->getTranslationX()F
 
+    .line 40
     .line 41
     .line 42
+    move-result v5
+
     .line 43
-    iget-object v0, v2, Lorg/telegram/ui/PhotoViewer;->D1:Lb68;
+    sget-object v6, Lorg/telegram/ui/PhotoViewer;->i9:[Landroid/graphics/drawable/Drawable;
 
     .line 44
     .line 45
-    iget-object v0, v0, Lb68;->b:Luz2;
+    iget v6, v0, Landroid/graphics/Rect;->left:I
 
     .line 46
     .line 47
-    iget-object v0, v0, Luz2;->a:Lorg/telegram/ui/Components/Crop/CropAreaView;
+    int-to-float v6, v6
 
     .line 48
+    add-float/2addr v5, v6
+
     .line 49
-    iput v8, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->o0:F
+    invoke-virtual {v4, v5}, Landroid/view/View;->setTranslationX(F)V
 
     .line 50
     .line 51
-    iput v9, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->p0:F
-
     .line 52
+    iget-object v4, v7, Lorg/telegram/ui/PhotoViewer;->k0:Lorg/telegram/ui/w;
+
     .line 53
-    iput v8, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->q0:F
-
     .line 54
-    .line 55
-    iput v8, v0, Lorg/telegram/ui/Components/Crop/CropAreaView;->r0:F
+    invoke-virtual {v4}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
 
+    .line 55
     .line 56
     .line 57
-    invoke-virtual {v0}, Landroid/view/View;->invalidate()V
+    move-result-object v4
 
     .line 58
+    invoke-virtual {v4, v1}, Landroid/view/ViewTreeObserver;->removeOnPreDrawListener(Landroid/view/ViewTreeObserver$OnPreDrawListener;)V
+
     .line 59
     .line 60
-    goto :goto_2
-
     .line 61
-    :cond_0
-    if-ne v0, v3, :cond_1
+    iget v4, v7, Lorg/telegram/ui/PhotoViewer;->g2:I
 
     .line 62
     .line 63
-    :try_start_0
-    iget-object v0, v2, Lorg/telegram/ui/PhotoViewer;->f0:Lua8;
+    const/16 v5, 0xb
 
     .line 64
     .line 65
-    iget-object v12, v2, Lorg/telegram/ui/PhotoViewer;->J1:Ls68;
+    iget-object v6, v1, Lorg/telegram/ui/s;->b:Landroid/view/ViewGroup$LayoutParams;
 
     .line 66
     .line 67
-    invoke-virtual {v0, v12}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    const/high16 v12, 0x40000000    # 2.0f
 
     .line 68
     .line 69
+    const/4 v13, 0x0
+
     .line 70
-    goto :goto_0
+    if-ne v4, v10, :cond_2
 
     .line 71
-    :catch_0
-    move-exception v0
-
     .line 72
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    iget-boolean v4, v7, Lorg/telegram/ui/PhotoViewer;->s:Z
 
     .line 73
     .line 74
+    if-nez v4, :cond_1
+
     .line 75
-    :goto_0
-    iput-object v6, v2, Lorg/telegram/ui/PhotoViewer;->J1:Ls68;
-
     .line 76
-    .line 77
-    goto :goto_2
+    sget v4, Lgm;->m:I
 
+    .line 77
     .line 78
-    :cond_1
-    if-ne v0, v5, :cond_2
+    goto :goto_0
 
     .line 79
+    :cond_1
+    move v4, v11
+
     .line 80
-    iget-object v0, v2, Lorg/telegram/ui/PhotoViewer;->M1:Lba8;
+    :goto_0
+    int-to-float v4, v4
 
     .line 81
-    .line 82
-    invoke-virtual {v0, v10}, Lav5;->i0(Z)V
+    iget-object v14, v7, Lorg/telegram/ui/PhotoViewer;->G1:Lu78;
 
+    .line 82
     .line 83
+    invoke-virtual {v14}, Landroid/view/View;->getMeasuredHeight()I
+
     .line 84
     .line 85
-    :try_start_1
-    iget-object v0, v2, Lorg/telegram/ui/PhotoViewer;->f0:Lua8;
-
     .line 86
+    move-result v14
+
     .line 87
-    iget-object v12, v2, Lorg/telegram/ui/PhotoViewer;->M1:Lba8;
+    int-to-float v14, v14
 
     .line 88
-    .line 89
-    invoke-virtual {v12}, Lav5;->getView()Landroid/view/View;
+    const/high16 v15, 0x42800000    # 64.0f
 
+    .line 89
     .line 90
+    invoke-static {v15}, Lgm;->M(F)I
+
     .line 91
     .line 92
-    move-result-object v12
-
     .line 93
-    invoke-virtual {v0, v12}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
-    :try_end_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
+    move-result v15
 
     .line 94
+    int-to-float v15, v15
+
     .line 95
+    sub-float/2addr v14, v15
+
     .line 96
-    goto :goto_1
+    sub-float/2addr v14, v4
 
     .line 97
-    :catch_1
-    move-exception v0
+    iget-object v15, v7, Lorg/telegram/ui/PhotoViewer;->G1:Lu78;
 
     .line 98
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
-
     .line 99
+    invoke-virtual {v15}, Landroid/view/View;->getMeasuredWidth()I
+
     .line 100
     .line 101
-    :goto_1
-    iput-object v6, v2, Lorg/telegram/ui/PhotoViewer;->M1:Lba8;
-
     .line 102
+    move-result v15
+
     .line 103
-    goto :goto_2
+    int-to-float v15, v15
 
     .line 104
-    :cond_2
-    if-ne v0, v4, :cond_3
+    invoke-static {v15, v14}, Ljava/lang/Math;->min(FF)F
 
     .line 105
     .line 106
-    iput-boolean v11, v2, Lorg/telegram/ui/PhotoViewer;->P1:Z
-
     .line 107
+    move-result v15
+
     .line 108
-    iget-object v0, v2, Lorg/telegram/ui/PhotoViewer;->f0:Lua8;
+    const/high16 v16, 0x41800000    # 16.0f
 
     .line 109
     .line 110
-    invoke-virtual {v0}, Landroid/view/View;->invalidate()V
+    invoke-static/range {v16 .. v16}, Lgm;->M(F)I
 
     .line 111
     .line 112
     .line 113
-    iget-object v0, v2, Lorg/telegram/ui/PhotoViewer;->O1:Laa8;
+    move-result v16
 
     .line 114
-    .line 115
-    iget-object v12, v2, Lorg/telegram/ui/PhotoViewer;->f0:Lua8;
+    shl-int/lit8 v9, v16, 0x1
 
+    .line 115
     .line 116
+    int-to-float v9, v9
+
     .line 117
-    new-instance v13, Lcx7;
+    sub-float/2addr v15, v9
 
     .line 118
+    iget-object v9, v7, Lorg/telegram/ui/PhotoViewer;->G1:Lu78;
+
     .line 119
-    const/16 v14, 0x16
-
     .line 120
-    .line 121
-    invoke-direct {v13, v1, v0, v14}, Lcx7;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-virtual {v9}, Landroid/view/View;->getMeasuredWidth()I
 
+    .line 121
     .line 122
     .line 123
+    move-result v9
+
     .line 124
-    invoke-virtual {v12, v13}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+    int-to-float v9, v9
 
     .line 125
+    div-float/2addr v9, v12
+
     .line 126
+    div-float/2addr v14, v12
+
     .line 127
-    iput-object v6, v2, Lorg/telegram/ui/PhotoViewer;->O1:Laa8;
+    add-float/2addr v14, v4
 
     .line 128
+    div-float/2addr v15, v12
+
     .line 129
-    iget-object v0, v2, Lorg/telegram/ui/PhotoViewer;->u5:Lma8;
+    sub-float v4, v9, v15
 
     .line 130
     .line 131
-    invoke-virtual {v0, v10, v11}, Lma8;->m(ZZ)V
+    sub-float v16, v14, v15
 
     .line 132
     .line 133
+    add-float/2addr v9, v15
+
     .line 134
-    iget-object v0, v2, Lorg/telegram/ui/PhotoViewer;->v5:Lma8;
+    add-float/2addr v14, v15
 
     .line 135
+    sub-float/2addr v9, v4
+
     .line 136
-    invoke-virtual {v0, v10, v11}, Lma8;->m(ZZ)V
+    iget v4, v6, Landroid/view/ViewGroup$LayoutParams;->width:I
 
     .line 137
     .line 138
+    int-to-float v4, v4
+
     .line 139
-    goto :goto_2
+    div-float/2addr v9, v4
 
     .line 140
-    :cond_3
-    const/4 v12, 0x5
+    sub-float v14, v14, v16
 
     .line 141
-    if-ne v0, v12, :cond_4
-
     .line 142
-    .line 143
-    iget-object v0, v2, Lorg/telegram/ui/PhotoViewer;->p5:Lfb8;
+    iget v4, v6, Landroid/view/ViewGroup$LayoutParams;->height:I
 
+    .line 143
     .line 144
+    int-to-float v4, v4
+
     .line 145
-    invoke-virtual {v0, v7}, Landroid/view/View;->setVisibility(I)V
+    div-float v4, v14, v4
 
     .line 146
     .line 147
-    .line 148
-    iget-object v0, v2, Lorg/telegram/ui/PhotoViewer;->p5:Lfb8;
+    invoke-static {v9, v4}, Ljava/lang/Math;->max(FF)F
 
+    .line 148
     .line 149
     .line 150
-    iput-object v6, v0, Lfb8;->d:Lobc;
+    move-result v4
 
     .line 151
-    .line 152
-    iget-object v12, v0, Lfb8;->a:Lnob;
+    iget v9, v6, Landroid/view/ViewGroup$LayoutParams;->height:I
 
+    .line 152
     .line 153
+    int-to-float v9, v9
+
     .line 154
-    const-wide/16 v15, 0x0
+    mul-float/2addr v9, v4
 
     .line 155
+    sub-float/2addr v14, v9
+
     .line 156
-    const/16 v17, 0x0
+    div-float/2addr v14, v12
 
     .line 157
-    .line 158
-    const/4 v13, 0x0
+    add-float v14, v14, v16
 
+    .line 158
     .line 159
-    const/4 v14, 0x0
+    iget-object v9, v7, Lorg/telegram/ui/PhotoViewer;->k0:Lorg/telegram/ui/w;
 
     .line 160
-    invoke-virtual/range {v12 .. v17}, Lnob;->o(ZLjava/lang/String;JF)V
-
     .line 161
+    invoke-virtual {v9}, Landroid/view/View;->getMeasuredWidth()I
+
     .line 162
     .line 163
-    :cond_4
-    :goto_2
-    iput-object v6, v2, Lorg/telegram/ui/PhotoViewer;->o6:Landroid/animation/AnimatorSet;
-
     .line 164
+    move-result v9
+
     .line 165
-    iget-byte v0, v2, Lorg/telegram/ui/PhotoViewer;->t4:B
+    iget v15, v0, Landroid/graphics/Rect;->left:I
 
     .line 166
     .line 167
-    iget-byte v12, v1, Lorg/telegram/ui/s;->a:B
+    sub-int/2addr v9, v15
 
     .line 168
-    .line 169
-    iput-byte v12, v2, Lorg/telegram/ui/PhotoViewer;->t4:B
+    iget v0, v0, Landroid/graphics/Rect;->right:I
 
+    .line 169
     .line 170
+    sub-int/2addr v9, v0
+
     .line 171
-    invoke-virtual {v2}, Lorg/telegram/ui/PhotoViewer;->d0()Ls81;
+    int-to-float v0, v9
 
     .line 172
+    iget v9, v6, Landroid/view/ViewGroup$LayoutParams;->width:I
+
     .line 173
     .line 174
-    move-result-object v12
+    int-to-float v9, v9
 
     .line 175
-    iget-object v12, v12, Lo81;->M:Lvt5;
+    invoke-static {v9, v4, v0, v12}, Lhx;->d(FFFF)F
 
     .line 176
     .line 177
-    iget-byte v13, v2, Lorg/telegram/ui/PhotoViewer;->t4:B
-
     .line 178
+    move-result v0
+
     .line 179
-    if-eqz v13, :cond_5
+    int-to-float v9, v15
 
     .line 180
-    .line 181
-    move v13, v11
+    add-float/2addr v0, v9
 
-    .line 182
+    .line 181
     goto :goto_3
 
-    .line 183
-    :cond_5
-    move v13, v10
+    .line 182
+    :cond_2
+    iget-object v0, v7, Lorg/telegram/ui/PhotoViewer;->k0:Lorg/telegram/ui/w;
 
+    .line 183
     .line 184
-    :goto_3
-    invoke-virtual {v12, v13}, Lvt5;->b(Z)V
+    invoke-virtual {v0}, Landroid/view/View;->getMeasuredWidth()I
 
     .line 185
     .line 186
     .line 187
-    iget-object v12, v2, Lorg/telegram/ui/PhotoViewer;->L1:Lvt5;
+    move-result v0
 
     .line 188
+    int-to-float v0, v0
+
     .line 189
-    if-eqz v12, :cond_7
+    iget v4, v6, Landroid/view/ViewGroup$LayoutParams;->width:I
 
     .line 190
     .line 191
-    iget-byte v13, v2, Lorg/telegram/ui/PhotoViewer;->t4:B
+    int-to-float v4, v4
 
     .line 192
+    div-float/2addr v0, v4
+
     .line 193
-    if-eq v13, v5, :cond_6
+    sget-object v4, Lgm;->q:Landroid/graphics/Point;
 
     .line 194
     .line 195
-    move v13, v11
+    iget v9, v4, Landroid/graphics/Point;->y:I
 
     .line 196
-    goto :goto_4
-
     .line 197
-    :cond_6
-    move v13, v10
+    iget-boolean v14, v7, Lorg/telegram/ui/PhotoViewer;->s:Z
 
     .line 198
-    :goto_4
-    invoke-virtual {v12, v13}, Lvt5;->b(Z)V
-
     .line 199
+    if-nez v14, :cond_3
+
     .line 200
     .line 201
-    :cond_7
-    iget-byte v12, v2, Lorg/telegram/ui/PhotoViewer;->t4:B
+    sget v14, Lgm;->m:I
 
     .line 202
     .line 203
-    if-eq v12, v5, :cond_8
+    goto :goto_1
 
     .line 204
+    :cond_3
+    move v14, v11
+
     .line 205
-    iput v8, v2, Lorg/telegram/ui/PhotoViewer;->Y5:F
+    :goto_1
+    add-int/2addr v9, v14
 
     .line 206
+    int-to-float v9, v9
+
     .line 207
-    :cond_8
-    iget v12, v2, Lorg/telegram/ui/PhotoViewer;->d2:I
+    iget v14, v6, Landroid/view/ViewGroup$LayoutParams;->height:I
 
     .line 208
     .line 209
-    if-ne v12, v11, :cond_9
+    int-to-float v14, v14
 
     .line 210
+    div-float/2addr v9, v14
+
     .line 211
-    iget-object v12, v2, Lorg/telegram/ui/PhotoViewer;->D1:Lb68;
+    invoke-static {v0, v9}, Ljava/lang/Math;->min(FF)F
 
     .line 212
     .line 213
-    invoke-virtual {v12, v10}, Landroid/view/View;->setVisibility(I)V
-
     .line 214
+    move-result v0
+
     .line 215
+    iget v9, v7, Lorg/telegram/ui/PhotoViewer;->g2:I
+
     .line 216
-    :cond_9
-    iget v12, v2, Lorg/telegram/ui/PhotoViewer;->d2:I
-
     .line 217
+    if-ne v9, v5, :cond_4
+
     .line 218
-    const/16 v13, 0xb
-
     .line 219
-    .line 220
-    if-ne v12, v13, :cond_b
+    invoke-virtual {v7, v10}, Lorg/telegram/ui/PhotoViewer;->A1(Z)F
 
+    .line 220
     .line 221
     .line 222
-    if-eq v0, v5, :cond_a
+    move-result v9
 
     .line 223
+    mul-float/2addr v9, v0
+
     .line 224
-    if-eq v0, v3, :cond_a
+    move v0, v9
 
     .line 225
+    :cond_4
+    iget v4, v4, Landroid/graphics/Point;->y:I
+
     .line 226
-    if-eq v0, v11, :cond_a
-
     .line 227
+    iget-boolean v9, v7, Lorg/telegram/ui/PhotoViewer;->s:Z
+
     .line 228
-    if-ne v0, v4, :cond_b
-
     .line 229
+    if-nez v9, :cond_5
+
     .line 230
-    :cond_a
-    iget v3, v2, Lorg/telegram/ui/PhotoViewer;->g6:F
-
     .line 231
-    .line 232
-    iput v3, v2, Lorg/telegram/ui/PhotoViewer;->b6:F
+    sget v9, Lgm;->m:I
 
+    .line 232
     .line 233
+    goto :goto_2
+
     .line 234
-    iget v3, v2, Lorg/telegram/ui/PhotoViewer;->h6:F
+    :cond_5
+    move v9, v11
 
     .line 235
+    :goto_2
+    add-int/2addr v4, v9
+
     .line 236
-    iput v3, v2, Lorg/telegram/ui/PhotoViewer;->c6:F
+    int-to-float v4, v4
 
     .line 237
-    .line 238
-    iget v3, v2, Lorg/telegram/ui/PhotoViewer;->i6:F
+    iget v9, v6, Landroid/view/ViewGroup$LayoutParams;->height:I
 
+    .line 238
     .line 239
+    int-to-float v9, v9
+
     .line 240
-    iput v3, v2, Lorg/telegram/ui/PhotoViewer;->d6:F
+    invoke-static {v9, v0, v4, v12}, Lhx;->d(FFFF)F
 
     .line 241
     .line 242
-    iget v3, v2, Lorg/telegram/ui/PhotoViewer;->j6:F
-
     .line 243
+    move-result v14
+
     .line 244
-    iput v3, v2, Lorg/telegram/ui/PhotoViewer;->e6:F
+    iget-object v4, v7, Lorg/telegram/ui/PhotoViewer;->k0:Lorg/telegram/ui/w;
 
     .line 245
     .line 246
-    goto :goto_5
+    invoke-virtual {v4}, Landroid/view/View;->getMeasuredWidth()I
 
     .line 247
-    :cond_b
-    invoke-virtual {v2, v10}, Lorg/telegram/ui/PhotoViewer;->z1(Z)F
-
     .line 248
     .line 249
+    move-result v4
+
     .line 250
-    move-result v3
+    int-to-float v4, v4
 
     .line 251
-    iput v3, v2, Lorg/telegram/ui/PhotoViewer;->d6:F
+    iget v9, v6, Landroid/view/ViewGroup$LayoutParams;->width:I
 
     .line 252
     .line 253
-    iput v3, v2, Lorg/telegram/ui/PhotoViewer;->Z5:F
+    int-to-float v9, v9
 
     .line 254
-    .line 255
-    invoke-virtual {v2, v3}, Lorg/telegram/ui/PhotoViewer;->I2(F)V
+    invoke-static {v9, v0, v4, v12}, Lhx;->d(FFFF)F
 
+    .line 255
     .line 256
     .line 257
+    move-result v4
+
     .line 258
-    iput v8, v2, Lorg/telegram/ui/PhotoViewer;->b6:F
+    iput v13, v7, Lorg/telegram/ui/PhotoViewer;->d6:F
 
     .line 259
     .line 260
-    iput v8, v2, Lorg/telegram/ui/PhotoViewer;->c6:F
+    iput v13, v7, Lorg/telegram/ui/PhotoViewer;->h6:F
 
     .line 261
     .line 262
-    :goto_5
-    const/4 v3, -0x1
+    move/from16 v25, v4
 
     .line 263
-    iput v3, v2, Lorg/telegram/ui/PhotoViewer;->n6:I
-
     .line 264
+    move v4, v0
+
     .line 265
-    iget-object v3, v2, Lorg/telegram/ui/PhotoViewer;->f0:Lua8;
+    move/from16 v0, v25
 
     .line 266
     .line 267
-    invoke-virtual {v3}, Landroid/view/View;->invalidate()V
+    :goto_3
+    iget-object v9, v1, Lorg/telegram/ui/s;->d:Lqc8;
 
     .line 268
     .line 269
+    iget-object v12, v9, Lqc8;->a:Lorg/telegram/messenger/ImageReceiver;
+
     .line 270
-    iget-object v3, v2, Lorg/telegram/ui/PhotoViewer;->i7:Lorg/telegram/ui/a0;
-
     .line 271
+    iget v12, v12, Lorg/telegram/messenger/ImageReceiver;->O0:F
+
     .line 272
-    if-eqz v3, :cond_c
-
     .line 273
-    .line 274
-    iget-object v0, v3, Lorg/telegram/ui/a0;->d:Lorg/telegram/ui/PhotoViewer;
+    iget v15, v1, Lorg/telegram/ui/s;->c:F
 
+    .line 274
     .line 275
+    sub-float/2addr v15, v12
+
     .line 276
-    iget-object v1, v3, Lorg/telegram/ui/a0;->c:Lya8;
+    invoke-static {v15}, Ljava/lang/Math;->abs(F)F
 
     .line 277
     .line 278
-    iput-object v1, v0, Lorg/telegram/ui/PhotoViewer;->d:Lya8;
-
     .line 279
+    move-result v12
+
     .line 280
-    iget-object v1, v0, Lorg/telegram/ui/PhotoViewer;->e0:Landroid/view/WindowManager$LayoutParams;
+    float-to-int v12, v12
 
     .line 281
-    .line 282
-    const v4, -0x7ffcff00
+    iget-object v15, v9, Lqc8;->a:Lorg/telegram/messenger/ImageReceiver;
 
+    .line 282
     .line 283
+    iget v15, v15, Lorg/telegram/messenger/ImageReceiver;->P0:F
+
     .line 284
     .line 285
-    iput v4, v1, Landroid/view/WindowManager$LayoutParams;->flags:I
+    move/from16 v16, v5
 
     .line 286
     .line 287
-    const/16 v4, 0x110
+    iget v5, v1, Lorg/telegram/ui/s;->e:F
 
     .line 288
     .line 289
-    iput v4, v1, Landroid/view/WindowManager$LayoutParams;->softInputMode:I
+    sub-float v15, v5, v15
 
     .line 290
     .line 291
-    iget-object v1, v0, Lorg/telegram/ui/PhotoViewer;->h0:Lorg/telegram/ui/z;
+    invoke-static {v15}, Ljava/lang/Math;->abs(F)F
 
     .line 292
     .line 293
-    invoke-virtual {v1, v10}, Landroid/view/View;->setFocusable(Z)V
-
     .line 294
+    move-result v15
+
     .line 295
+    float-to-int v15, v15
+
     .line 296
-    iget-object v1, v0, Lorg/telegram/ui/PhotoViewer;->f0:Lua8;
+    move/from16 v17, v10
 
     .line 297
     .line 298
-    invoke-virtual {v1, v10}, Landroid/view/View;->setFocusable(Z)V
+    iget-object v10, v9, Lqc8;->a:Lorg/telegram/messenger/ImageReceiver;
 
     .line 299
     .line 300
+    iget-boolean v10, v10, Lorg/telegram/messenger/ImageReceiver;->V0:Z
+
     .line 301
-    iget-object v1, v0, Lorg/telegram/ui/PhotoViewer;->M0:Lorg/telegram/ui/PhotoViewer$BackgroundDrawable;
-
     .line 302
-    .line 303
-    const/16 v4, 0xff
+    if-eqz v10, :cond_6
 
+    .line 303
     .line 304
+    move v12, v11
+
     .line 305
-    invoke-virtual {v1, v4}, Lorg/telegram/ui/PhotoViewer$BackgroundDrawable;->setAlpha(I)V
+    :cond_6
+    const/4 v10, 0x2
 
     .line 306
+    move/from16 v18, v11
+
     .line 307
     .line 308
-    iget-object v0, v0, Lorg/telegram/ui/PhotoViewer;->f0:Lua8;
+    new-array v11, v10, [I
 
     .line 309
     .line 310
-    invoke-virtual {v0, v9}, Landroid/view/View;->setAlpha(F)V
+    move/from16 v19, v10
 
     .line 311
     .line 312
+    iget-object v10, v9, Lqc8;->d:Landroid/view/View;
+
     .line 313
-    iget-object v12, v3, Lorg/telegram/ui/a0;->d:Lorg/telegram/ui/PhotoViewer;
-
     .line 314
-    .line 315
-    iget-object v0, v3, Lorg/telegram/ui/a0;->b:Ljava/util/ArrayList;
+    invoke-virtual {v10, v11}, Landroid/view/View;->getLocationInWindow([I)V
 
+    .line 315
     .line 316
     .line 317
-    iget v1, v3, Lorg/telegram/ui/a0;->a:I
+    aget v10, v11, v17
 
     .line 318
     .line 319
-    iget-object v13, v3, Lorg/telegram/ui/a0;->c:Lya8;
+    int-to-float v11, v10
 
     .line 320
-    .line 321
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    move/from16 v20, v13
 
+    .line 321
     .line 322
+    iget v13, v9, Lqc8;->c:I
+
     .line 323
     .line 324
-    move-result-object v4
+    int-to-float v13, v13
 
     .line 325
-    move-object v14, v4
+    add-float/2addr v13, v5
 
     .line 326
-    check-cast v14, Lw07;
+    sub-float/2addr v11, v13
 
     .line 327
-    .line 328
-    iget v3, v3, Lorg/telegram/ui/a0;->a:I
+    iget v5, v9, Lqc8;->j:I
 
+    .line 328
     .line 329
+    int-to-float v5, v5
+
     .line 330
-    const/16 v17, 0x1
+    add-float/2addr v11, v5
 
     .line 331
+    float-to-int v5, v11
+
     .line 332
-    const/16 v18, 0x0
+    if-gez v5, :cond_7
 
     .line 333
     .line 334
-    const/4 v15, 0x0
+    move/from16 v5, v18
 
     .line 335
-    move/from16 v16, v3
-
     .line 336
-    .line 337
-    invoke-interface/range {v13 .. v18}, Lya8;->M(Lw07;Lorg/telegram/tgnet/TLRPC$FileLocation;IZZ)Lza8;
+    :cond_7
+    iget v6, v6, Landroid/view/ViewGroup$LayoutParams;->height:I
 
+    .line 337
     .line 338
+    int-to-float v6, v6
+
     .line 339
+    add-float/2addr v13, v6
+
     .line 340
-    move-result-object v21
+    iget-object v6, v9, Lqc8;->d:Landroid/view/View;
 
     .line 341
-    const/4 v13, 0x0
-
     .line 342
-    const/4 v14, 0x0
+    invoke-virtual {v6}, Landroid/view/View;->getHeight()I
 
     .line 343
-    const/16 v16, 0x0
-
     .line 344
     .line 345
-    const/16 v18, 0x0
+    move-result v6
 
     .line 346
+    add-int/2addr v6, v10
+
     .line 347
-    const/16 v19, 0x0
+    int-to-float v6, v6
 
     .line 348
+    sub-float/2addr v13, v6
+
     .line 349
-    move-object/from16 v17, v0
+    iget v6, v9, Lqc8;->i:I
 
     .line 350
     .line 351
-    move/from16 v20, v1
+    int-to-float v6, v6
 
     .line 352
+    add-float/2addr v13, v6
+
     .line 353
-    invoke-virtual/range {v12 .. v21}, Lorg/telegram/ui/PhotoViewer;->d1(Lw07;Lorg/telegram/tgnet/TLRPC$FileLocation;Lvj5;Lvj5;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/List;ILza8;)V
+    float-to-int v6, v13
 
     .line 354
+    if-gez v6, :cond_8
+
     .line 355
     .line 356
-    iput-object v6, v2, Lorg/telegram/ui/PhotoViewer;->i7:Lorg/telegram/ui/a0;
+    move/from16 v6, v18
 
     .line 357
     .line 358
-    new-instance v0, Lla8;
+    :cond_8
+    invoke-static {v5, v15}, Ljava/lang/Math;->max(II)I
 
     .line 359
     .line 360
-    invoke-direct {v0}, Lla8;-><init>()V
-
     .line 361
-    .line 362
-    .line 363
-    iput-boolean v10, v0, Lla8;->c:Z
+    move-result v5
 
+    .line 362
+    invoke-static {v6, v15}, Ljava/lang/Math;->max(II)I
+
+    .line 363
     .line 364
     .line 365
-    invoke-virtual {v2, v10, v10, v0}, Lorg/telegram/ui/PhotoViewer;->u2(ZZLla8;)V
+    move-result v6
 
     .line 366
+    aget-object v10, v3, v18
+
     .line 367
     .line 368
-    invoke-virtual {v2, v11, v11, v0}, Lorg/telegram/ui/PhotoViewer;->u2(ZZLla8;)V
+    iget-object v11, v7, Lorg/telegram/ui/PhotoViewer;->l0:Lorg/telegram/ui/Components/ClippingImageView;
 
     .line 369
     .line 370
+    invoke-virtual {v11}, Landroid/view/View;->getScaleX()F
+
     .line 371
-    return-void
-
     .line 372
-    :cond_c
-    new-instance v3, Landroid/animation/AnimatorSet;
-
     .line 373
+    move-result v11
+
     .line 374
-    invoke-direct {v3}, Landroid/animation/AnimatorSet;-><init>()V
+    aput v11, v10, v18
 
     .line 375
     .line 376
+    aget-object v10, v3, v18
+
     .line 377
-    new-instance v5, Ljava/util/ArrayList;
-
     .line 378
-    .line 379
-    invoke-direct {v5}, Ljava/util/ArrayList;-><init>()V
+    iget-object v11, v7, Lorg/telegram/ui/PhotoViewer;->l0:Lorg/telegram/ui/Components/ClippingImageView;
 
+    .line 379
     .line 380
+    invoke-virtual {v11}, Landroid/view/View;->getScaleY()F
+
     .line 381
     .line 382
-    iget-object v6, v2, Lorg/telegram/ui/PhotoViewer;->Q0:Lhl0;
-
     .line 383
+    move-result v11
+
     .line 384
-    sget-object v12, Landroid/view/View;->TRANSLATION_Y:Landroid/util/Property;
+    aput v11, v10, v17
 
     .line 385
     .line 386
-    new-array v13, v11, [F
+    aget-object v10, v3, v18
 
     .line 387
     .line 388
-    aput v8, v13, v10
+    iget-object v11, v7, Lorg/telegram/ui/PhotoViewer;->l0:Lorg/telegram/ui/Components/ClippingImageView;
 
     .line 389
     .line 390
-    invoke-static {v6, v12, v13}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+    invoke-virtual {v11}, Landroid/view/View;->getTranslationX()F
 
     .line 391
     .line 392
     .line 393
-    move-result-object v6
+    move-result v11
 
     .line 394
-    invoke-virtual {v5, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    aput v11, v10, v19
 
     .line 395
     .line 396
+    aget-object v10, v3, v18
+
     .line 397
-    iget-object v6, v2, Lorg/telegram/ui/PhotoViewer;->Q0:Lhl0;
-
     .line 398
+    iget-object v11, v7, Lorg/telegram/ui/PhotoViewer;->l0:Lorg/telegram/ui/Components/ClippingImageView;
+
     .line 399
-    sget-object v13, Landroid/view/View;->ALPHA:Landroid/util/Property;
-
     .line 400
-    .line 401
-    new-array v14, v11, [F
+    invoke-virtual {v11}, Lorg/telegram/ui/Components/ClippingImageView;->getTranslationY()F
 
+    .line 401
     .line 402
     .line 403
-    aput v9, v14, v10
+    move-result v11
 
     .line 404
+    const/4 v13, 0x3
+
     .line 405
-    invoke-static {v6, v13, v14}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+    aput v11, v10, v13
 
     .line 406
     .line 407
-    .line 408
-    move-result-object v6
+    aget-object v10, v3, v18
 
+    .line 408
     .line 409
-    invoke-virtual {v5, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    int-to-float v11, v12
 
     .line 410
+    iget v12, v9, Lqc8;->k:F
+
     .line 411
     .line 412
-    iget-object v6, v2, Lorg/telegram/ui/PhotoViewer;->o5:Luza;
+    mul-float v21, v11, v12
 
     .line 413
     .line 414
-    if-eqz v6, :cond_d
+    move/from16 v22, v13
 
     .line 415
     .line 416
-    new-array v14, v11, [F
+    const/4 v13, 0x4
 
     .line 417
-    .line 418
-    aput v9, v14, v10
+    aput v21, v10, v13
 
+    .line 418
     .line 419
+    int-to-float v5, v5
+
     .line 420
-    invoke-static {v6, v13, v14}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+    mul-float/2addr v5, v12
 
     .line 421
+    const/16 v21, 0x5
+
     .line 422
     .line 423
-    move-result-object v6
+    aput v5, v10, v21
 
     .line 424
-    invoke-virtual {v5, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
     .line 425
+    int-to-float v5, v6
+
     .line 426
+    mul-float/2addr v5, v12
+
     .line 427
-    :cond_d
-    iget-object v6, v2, Lorg/telegram/ui/PhotoViewer;->r5:Lj98;
+    const/4 v6, 0x6
 
     .line 428
+    aput v5, v10, v6
+
     .line 429
-    if-eqz v6, :cond_e
-
     .line 430
+    iget-object v5, v7, Lorg/telegram/ui/PhotoViewer;->l0:Lorg/telegram/ui/Components/ClippingImageView;
+
     .line 431
-    new-array v14, v11, [F
-
     .line 432
-    .line 433
-    aput v9, v14, v10
+    invoke-virtual {v5}, Lorg/telegram/ui/Components/ClippingImageView;->getRadius()[I
 
+    .line 433
     .line 434
     .line 435
-    invoke-static {v6, v13, v14}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+    move-result-object v5
 
     .line 436
+    move/from16 v10, v18
+
     .line 437
     .line 438
-    move-result-object v6
+    :goto_4
+    if-ge v10, v13, :cond_a
 
     .line 439
-    invoke-virtual {v5, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
     .line 440
+    aget-object v12, v3, v18
+
     .line 441
     .line 442
-    :cond_e
-    iget-object v6, v2, Lorg/telegram/ui/PhotoViewer;->T0:Lqd3;
+    add-int/lit8 v23, v10, 0x7
 
     .line 443
     .line 444
-    new-array v14, v11, [F
+    move/from16 v24, v6
 
     .line 445
     .line 446
-    aput v8, v14, v10
+    if-eqz v5, :cond_9
 
     .line 447
     .line 448
-    invoke-static {v6, v12, v14}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+    aget v6, v5, v10
 
     .line 449
     .line 450
+    int-to-float v6, v6
+
     .line 451
-    move-result-object v6
+    goto :goto_5
 
     .line 452
-    invoke-virtual {v5, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    :cond_9
+    move/from16 v6, v20
 
     .line 453
     .line 454
+    :goto_5
+    aput v6, v12, v23
+
     .line 455
-    iget v6, v2, Lorg/telegram/ui/PhotoViewer;->d2:I
-
     .line 456
+    add-int/lit8 v10, v10, 0x1
+
     .line 457
-    if-eq v6, v11, :cond_f
-
     .line 458
-    .line 459
-    iget-object v6, v2, Lorg/telegram/ui/PhotoViewer;->G:Lw20;
+    move/from16 v6, v24
 
+    .line 459
     .line 460
+    goto :goto_4
+
     .line 461
-    new-array v14, v11, [F
+    :cond_a
+    move/from16 v24, v6
 
     .line 462
     .line 463
-    aput v8, v14, v10
+    aget-object v5, v3, v18
 
     .line 464
     .line 465
-    invoke-static {v6, v12, v14}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+    int-to-float v6, v15
 
     .line 466
+    iget v10, v9, Lqc8;->k:F
+
     .line 467
     .line 468
-    move-result-object v6
+    mul-float/2addr v6, v10
 
     .line 469
-    invoke-virtual {v5, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    aput v6, v5, v16
 
     .line 470
     .line 471
+    mul-float/2addr v11, v10
+
     .line 472
-    :cond_f
-    iget-boolean v6, v2, Lorg/telegram/ui/PhotoViewer;->j2:Z
+    const/16 v6, 0xc
 
     .line 473
     .line 474
-    if-eqz v6, :cond_10
+    aput v11, v5, v6
 
     .line 475
     .line 476
-    iget-object v6, v2, Lorg/telegram/ui/PhotoViewer;->R1:Lqa8;
+    aget-object v3, v3, v17
 
     .line 477
     .line 478
-    new-array v14, v11, [F
+    aput v4, v3, v18
 
     .line 479
     .line 480
-    aput v8, v14, v10
+    aput v4, v3, v17
 
     .line 481
     .line 482
-    invoke-static {v6, v12, v14}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+    aput v0, v3, v19
 
     .line 483
     .line 484
-    .line 485
-    move-result-object v6
+    aput v14, v3, v22
 
+    .line 485
     .line 486
-    invoke-virtual {v5, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    aput v20, v3, v13
 
     .line 487
     .line 488
+    aput v20, v3, v21
+
     .line 489
-    :cond_10
-    iget v6, v2, Lorg/telegram/ui/PhotoViewer;->d2:I
-
     .line 490
-    .line 491
-    if-eqz v6, :cond_11
+    aput v20, v3, v24
 
+    .line 491
     .line 492
+    const/4 v0, 0x7
+
     .line 493
-    if-eq v6, v4, :cond_11
+    aput v20, v3, v0
 
     .line 494
     .line 495
-    if-ne v6, v11, :cond_12
+    const/16 v0, 0x8
 
     .line 496
     .line 497
-    iget-object v4, v2, Lorg/telegram/ui/PhotoViewer;->D1:Lb68;
+    aput v20, v3, v0
 
     .line 498
     .line 499
-    new-array v6, v11, [F
+    const/16 v10, 0x9
 
     .line 500
     .line 501
-    aput v9, v6, v10
+    aput v20, v3, v10
 
     .line 502
     .line 503
-    invoke-static {v4, v13, v6}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+    const/16 v11, 0xa
 
     .line 504
     .line 505
-    .line 506
-    move-result-object v4
+    aput v20, v3, v11
 
+    .line 506
     .line 507
-    invoke-virtual {v5, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    aput v20, v3, v16
 
     .line 508
     .line 509
-    .line 510
-    goto :goto_6
+    aput v20, v3, v6
 
+    .line 510
     .line 511
-    :cond_11
-    iget-object v4, v2, Lorg/telegram/ui/PhotoViewer;->O0:Lorg/telegram/ui/Components/CheckBox;
+    move/from16 v0, v18
 
     .line 512
     .line 513
-    new-array v6, v11, [F
+    :goto_6
+    array-length v3, v2
 
     .line 514
+    if-ge v0, v3, :cond_b
+
     .line 515
-    aput v9, v6, v10
-
     .line 516
-    .line 517
-    invoke-static {v4, v13, v6}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+    aget-object v3, v2, v0
 
+    .line 517
     .line 518
+    move/from16 v4, v20
+
     .line 519
     .line 520
-    move-result-object v4
+    invoke-virtual {v3, v4}, Lorg/telegram/ui/Components/ClippingImageView;->setAnimationProgress(F)V
 
     .line 521
-    invoke-virtual {v5, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
     .line 522
     .line 523
-    .line 524
-    iget-object v4, v2, Lorg/telegram/ui/PhotoViewer;->P0:Lorg/telegram/ui/PhotoViewer$CounterView;
+    add-int/lit8 v0, v0, 0x1
 
+    .line 524
     .line 525
+    goto :goto_6
+
     .line 526
-    new-array v6, v11, [F
+    :cond_b
+    move/from16 v0, v18
 
     .line 527
     .line 528
-    aput v9, v6, v10
+    move/from16 v4, v20
 
     .line 529
     .line 530
-    invoke-static {v4, v13, v6}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+    invoke-virtual {v8, v0}, Lorg/telegram/ui/PhotoViewer$BackgroundDrawable;->setAlpha(I)V
 
     .line 531
     .line 532
     .line 533
-    move-result-object v4
+    iget-object v0, v7, Lorg/telegram/ui/PhotoViewer;->i0:Llc8;
 
     .line 534
-    invoke-virtual {v5, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
     .line 535
+    invoke-virtual {v0, v4}, Landroid/view/View;->setAlpha(F)V
+
     .line 536
     .line 537
-    :cond_12
-    :goto_6
-    iget-object v4, v2, Lorg/telegram/ui/PhotoViewer;->f1:Lc7;
-
     .line 538
-    .line 539
-    invoke-virtual {v4}, Landroid/view/View;->getTag()Ljava/lang/Object;
+    iget-object v0, v7, Lorg/telegram/ui/PhotoViewer;->n0:Landroid/view/View;
 
+    .line 539
     .line 540
+    invoke-virtual {v0, v4}, Landroid/view/View;->setAlpha(F)V
+
     .line 541
     .line 542
-    move-result-object v4
-
     .line 543
-    if-eqz v4, :cond_14
+    new-instance v0, Lec7;
 
     .line 544
     .line 545
-    iget-object v4, v2, Lorg/telegram/ui/PhotoViewer;->f1:Lc7;
+    const/16 v6, 0xa
 
     .line 546
     .line 547
-    iget-boolean v6, v2, Lorg/telegram/ui/PhotoViewer;->e2:Z
+    iget-object v3, v1, Lorg/telegram/ui/s;->h:Ljava/util/List;
 
     .line 548
     .line 549
-    if-eqz v6, :cond_13
+    iget-object v4, v1, Lorg/telegram/ui/s;->n:Ljava/lang/Integer;
 
     .line 550
     .line 551
-    move v6, v7
+    iget-object v5, v1, Lorg/telegram/ui/s;->f:Lpc8;
 
     .line 552
-    goto :goto_7
-
     .line 553
-    :cond_13
-    move v6, v10
+    invoke-direct/range {v0 .. v6}, Lec7;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 554
-    :goto_7
-    invoke-virtual {v4, v6}, Landroid/widget/ImageView;->setVisibility(I)V
-
     .line 555
     .line 556
+    iput-object v0, v7, Lorg/telegram/ui/PhotoViewer;->r4:Ljava/lang/Runnable;
+
     .line 557
-    iget-object v4, v2, Lorg/telegram/ui/PhotoViewer;->f1:Lc7;
-
     .line 558
-    .line 559
-    new-array v6, v11, [F
+    iget-boolean v3, v7, Lorg/telegram/ui/PhotoViewer;->p2:Z
 
+    .line 559
     .line 560
+    const/4 v4, 0x0
+
     .line 561
-    aput v9, v6, v10
+    const/16 v5, 0xff
 
     .line 562
     .line 563
-    invoke-static {v4, v13, v6}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+    if-nez v3, :cond_12
 
     .line 564
     .line 565
-    .line 566
-    move-result-object v4
+    new-instance v0, Landroid/animation/AnimatorSet;
 
+    .line 566
     .line 567
-    invoke-virtual {v5, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-direct {v0}, Landroid/animation/AnimatorSet;-><init>()V
 
     .line 568
     .line 569
     .line 570
-    :cond_14
-    iget-object v4, v2, Lorg/telegram/ui/PhotoViewer;->g1:Lx56;
+    new-instance v3, Ljava/util/ArrayList;
 
     .line 571
     .line 572
-    invoke-virtual {v4}, Landroid/view/View;->getTag()Ljava/lang/Object;
+    iget v6, v7, Lorg/telegram/ui/PhotoViewer;->g2:I
 
     .line 573
     .line 574
-    .line 575
-    move-result-object v4
+    move/from16 v12, v17
 
+    .line 575
     .line 576
-    if-eqz v4, :cond_17
+    if-eq v6, v12, :cond_c
 
     .line 577
     .line 578
-    iget-object v4, v2, Lorg/telegram/ui/PhotoViewer;->g1:Lx56;
+    move/from16 v22, v19
 
     .line 579
     .line 580
-    iget-boolean v6, v2, Lorg/telegram/ui/PhotoViewer;->e2:Z
+    :cond_c
+    array-length v6, v2
 
     .line 581
-    .line 582
-    if-nez v6, :cond_16
+    add-int v22, v22, v6
 
+    .line 582
     .line 583
+    array-length v6, v2
+
     .line 584
-    iget-boolean v6, v2, Lorg/telegram/ui/PhotoViewer;->I4:Z
+    if-le v6, v12, :cond_d
 
     .line 585
     .line 586
-    if-eqz v6, :cond_16
+    const/4 v6, 0x1
 
     .line 587
+    goto :goto_7
+
     .line 588
-    iget-object v6, v2, Lorg/telegram/ui/PhotoViewer;->d:Lya8;
+    :cond_d
+    const/4 v6, 0x0
 
     .line 589
+    :goto_7
+    add-int v6, v22, v6
+
     .line 590
-    if-eqz v6, :cond_15
-
     .line 591
-    .line 592
-    invoke-interface {v6}, Lya8;->O()Z
+    invoke-direct {v3, v6}, Ljava/util/ArrayList;-><init>(I)V
 
+    .line 592
     .line 593
     .line 594
+    const/4 v6, 0x0
+
     .line 595
-    move-result v6
+    :goto_8
+    array-length v12, v2
 
     .line 596
-    if-eqz v6, :cond_16
+    if-ge v6, v12, :cond_f
 
     .line 597
     .line 598
-    :cond_15
-    move v6, v10
+    aget-object v12, v2, v6
 
     .line 599
-    goto :goto_8
-
     .line 600
-    :cond_16
-    move v6, v7
+    sget-object v13, Lyo;->f:Lun;
 
     .line 601
-    :goto_8
-    invoke-virtual {v4, v6}, Landroid/view/View;->setVisibility(I)V
-
     .line 602
+    move/from16 v14, v19
+
     .line 603
     .line 604
-    iget-object v4, v2, Lorg/telegram/ui/PhotoViewer;->g1:Lx56;
+    new-array v15, v14, [F
 
     .line 605
     .line 606
-    new-array v6, v11, [F
+    fill-array-data v15, :array_0
 
     .line 607
     .line 608
-    aput v9, v6, v10
-
     .line 609
-    .line 610
-    invoke-static {v4, v13, v6}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+    invoke-static {v12, v13, v15}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
 
+    .line 610
     .line 611
     .line 612
+    move-result-object v12
+
     .line 613
-    move-result-object v4
+    if-nez v6, :cond_e
 
     .line 614
-    invoke-virtual {v5, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
     .line 615
+    new-instance v13, Ld26;
+
     .line 616
     .line 617
-    :cond_17
-    iget-object v4, v2, Lorg/telegram/ui/PhotoViewer;->h1:Lf98;
+    const/16 v14, 0x14
 
     .line 618
     .line 619
-    invoke-virtual {v4}, Landroid/view/View;->getTag()Ljava/lang/Object;
+    invoke-direct {v13, v1, v14}, Ld26;-><init>(Ljava/lang/Object;B)V
 
     .line 620
     .line 621
     .line 622
-    move-result-object v4
+    invoke-virtual {v12, v13}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
     .line 623
-    if-eqz v4, :cond_19
-
     .line 624
     .line 625
-    iget-object v4, v2, Lorg/telegram/ui/PhotoViewer;->h1:Lf98;
+    :cond_e
+    invoke-virtual {v3, v12}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 626
     .line 627
-    iget-boolean v6, v2, Lorg/telegram/ui/PhotoViewer;->e2:Z
-
     .line 628
+    add-int/lit8 v6, v6, 0x1
+
     .line 629
-    if-nez v6, :cond_18
-
     .line 630
-    .line 631
-    move v7, v10
+    const/16 v19, 0x2
 
+    .line 631
     .line 632
-    :cond_18
-    invoke-virtual {v4, v7}, Landroid/view/View;->setVisibility(I)V
+    goto :goto_8
 
     .line 633
+    :cond_f
+    array-length v2, v2
+
     .line 634
+    const/4 v12, 0x1
+
     .line 635
-    iget-object v4, v2, Lorg/telegram/ui/PhotoViewer;->h1:Lf98;
+    if-le v2, v12, :cond_10
 
     .line 636
     .line 637
-    new-array v6, v11, [F
+    iget-object v2, v7, Lorg/telegram/ui/PhotoViewer;->l0:Lorg/telegram/ui/Components/ClippingImageView;
 
     .line 638
     .line 639
-    aput v9, v6, v10
+    sget-object v6, Landroid/view/View;->ALPHA:Landroid/util/Property;
 
     .line 640
     .line 641
-    invoke-static {v4, v13, v6}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+    const/4 v14, 0x2
 
     .line 642
+    new-array v12, v14, [F
+
     .line 643
     .line 644
-    move-result-object v4
+    fill-array-data v12, :array_1
 
     .line 645
-    invoke-virtual {v5, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
     .line 646
     .line 647
-    .line 648
-    :cond_19
-    iget-object v4, v2, Lorg/telegram/ui/PhotoViewer;->k0:Landroid/view/View;
+    invoke-static {v2, v6, v12}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
 
+    .line 648
     .line 649
     .line 650
-    if-eqz v4, :cond_1a
+    move-result-object v2
 
     .line 651
-    .line 652
-    invoke-virtual {v4, v10}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {v3, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
+    .line 652
     .line 653
     .line 654
-    .line 655
-    iget-object v2, v2, Lorg/telegram/ui/PhotoViewer;->k0:Landroid/view/View;
+    :cond_10
+    sget-object v2, Lyo;->d:Lwo;
 
+    .line 655
     .line 656
+    const/4 v6, 0x0
+
     .line 657
-    new-array v4, v11, [F
+    filled-new-array {v6, v5}, [I
 
     .line 658
     .line 659
-    aput v9, v4, v10
-
     .line 660
+    move-result-object v5
+
     .line 661
-    invoke-static {v2, v13, v4}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+    invoke-static {v8, v2, v5}, Landroid/animation/ObjectAnimator;->ofInt(Ljava/lang/Object;Landroid/util/Property;[I)Landroid/animation/ObjectAnimator;
 
     .line 662
     .line 663
@@ -1397,44 +1527,422 @@
     move-result-object v2
 
     .line 665
-    invoke-virtual {v5, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 666
     .line 667
     .line 668
-    :cond_1a
-    invoke-virtual {v3, v5}, Landroid/animation/AnimatorSet;->playTogether(Ljava/util/Collection;)V
+    iget-object v2, v7, Lorg/telegram/ui/PhotoViewer;->i0:Llc8;
 
     .line 669
     .line 670
-    .line 671
-    const-wide/16 v4, 0xc8
+    sget-object v5, Landroid/view/View;->ALPHA:Landroid/util/Property;
 
+    .line 671
     .line 672
+    const/4 v14, 0x2
+
     .line 673
-    invoke-virtual {v3, v4, v5}, Landroid/animation/AnimatorSet;->setDuration(J)Landroid/animation/AnimatorSet;
+    new-array v6, v14, [F
 
     .line 674
     .line 675
-    .line 676
-    new-instance v2, Lorg/telegram/ui/r;
+    fill-array-data v6, :array_2
 
+    .line 676
     .line 677
     .line 678
-    invoke-direct {v2, v1, v0}, Lorg/telegram/ui/r;-><init>(Lorg/telegram/ui/s;I)V
+    invoke-static {v2, v5, v6}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
 
     .line 679
     .line 680
     .line 681
-    invoke-virtual {v3, v2}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+    move-result-object v2
 
     .line 682
+    invoke-virtual {v3, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 683
     .line 684
-    invoke-virtual {v3}, Landroid/animation/AnimatorSet;->start()V
-
     .line 685
+    iget-object v2, v7, Lorg/telegram/ui/PhotoViewer;->n0:Landroid/view/View;
+
     .line 686
     .line 687
-    return-void
+    new-array v6, v14, [F
+
+    .line 688
+    .line 689
+    fill-array-data v6, :array_3
+
+    .line 690
+    .line 691
+    .line 692
+    invoke-static {v2, v5, v6}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+
+    .line 693
+    .line 694
+    .line 695
+    move-result-object v2
+
+    .line 696
+    invoke-virtual {v3, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 697
+    .line 698
+    .line 699
+    iget v2, v7, Lorg/telegram/ui/PhotoViewer;->g2:I
+
+    .line 700
+    .line 701
+    const/4 v12, 0x1
+
+    .line 702
+    if-ne v2, v12, :cond_11
+
+    .line 703
+    .line 704
+    iget-object v2, v7, Lorg/telegram/ui/PhotoViewer;->G1:Lu78;
+
+    .line 705
+    .line 706
+    new-array v6, v14, [F
+
+    .line 707
+    .line 708
+    fill-array-data v6, :array_4
+
+    .line 709
+    .line 710
+    .line 711
+    invoke-static {v2, v5, v6}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+
+    .line 712
+    .line 713
+    .line 714
+    move-result-object v2
+
+    .line 715
+    invoke-virtual {v3, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 716
+    .line 717
+    .line 718
+    :cond_11
+    invoke-virtual {v0, v3}, Landroid/animation/AnimatorSet;->playTogether(Ljava/util/Collection;)V
+
+    .line 719
+    .line 720
+    .line 721
+    const-wide/16 v2, 0xc8
+
+    .line 722
+    .line 723
+    invoke-virtual {v0, v2, v3}, Landroid/animation/AnimatorSet;->setDuration(J)Landroid/animation/AnimatorSet;
+
+    .line 724
+    .line 725
+    .line 726
+    new-instance v2, Lfo7;
+
+    .line 727
+    .line 728
+    const/16 v3, 0x15
+
+    .line 729
+    .line 730
+    invoke-direct {v2, v1, v3}, Lfo7;-><init>(Ljava/lang/Object;B)V
+
+    .line 731
+    .line 732
+    .line 733
+    invoke-virtual {v0, v2}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+
+    .line 734
+    .line 735
+    .line 736
+    iget-object v2, v7, Lorg/telegram/ui/PhotoViewer;->i0:Llc8;
+
+    .line 737
+    .line 738
+    const/4 v14, 0x2
+
+    .line 739
+    invoke-virtual {v2, v14, v4}, Landroid/view/View;->setLayerType(ILandroid/graphics/Paint;)V
+
+    .line 740
+    .line 741
+    .line 742
+    const/4 v6, 0x0
+
+    .line 743
+    invoke-virtual {v7, v6}, Lorg/telegram/ui/PhotoViewer;->I1(Z)V
+
+    .line 744
+    .line 745
+    .line 746
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    .line 747
+    .line 748
+    .line 749
+    move-result-wide v2
+
+    .line 750
+    iput-wide v2, v7, Lorg/telegram/ui/PhotoViewer;->q4:J
+
+    .line 751
+    .line 752
+    new-instance v2, Ld98;
+
+    .line 753
+    .line 754
+    invoke-direct {v2, v1, v0, v10}, Ld98;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+
+    .line 755
+    .line 756
+    .line 757
+    invoke-static {v2}, Lgm;->h3(Ljava/lang/Runnable;)V
+
+    .line 758
+    .line 759
+    .line 760
+    goto :goto_a
+
+    .line 761
+    :cond_12
+    invoke-virtual {v0}, Lec7;->run()V
+
+    .line 762
+    .line 763
+    .line 764
+    iput-object v4, v7, Lorg/telegram/ui/PhotoViewer;->r4:Ljava/lang/Runnable;
+
+    .line 765
+    .line 766
+    iget-object v0, v7, Lorg/telegram/ui/PhotoViewer;->i0:Llc8;
+
+    .line 767
+    .line 768
+    const/high16 v3, 0x3f800000    # 1.0f
+
+    .line 769
+    .line 770
+    invoke-virtual {v0, v3}, Landroid/view/View;->setAlpha(F)V
+
+    .line 771
+    .line 772
+    .line 773
+    invoke-virtual {v8, v5}, Lorg/telegram/ui/PhotoViewer$BackgroundDrawable;->setAlpha(I)V
+
+    .line 774
+    .line 775
+    .line 776
+    const/4 v0, 0x0
+
+    .line 777
+    :goto_9
+    array-length v4, v2
+
+    .line 778
+    if-ge v0, v4, :cond_13
+
+    .line 779
+    .line 780
+    aget-object v4, v2, v0
+
+    .line 781
+    .line 782
+    invoke-virtual {v4, v3}, Lorg/telegram/ui/Components/ClippingImageView;->setAnimationProgress(F)V
+
+    .line 783
+    .line 784
+    .line 785
+    add-int/lit8 v0, v0, 0x1
+
+    .line 786
+    .line 787
+    goto :goto_9
+
+    .line 788
+    :cond_13
+    iget v0, v7, Lorg/telegram/ui/PhotoViewer;->g2:I
+
+    .line 789
+    .line 790
+    const/4 v12, 0x1
+
+    .line 791
+    if-ne v0, v12, :cond_14
+
+    .line 792
+    .line 793
+    iget-object v0, v7, Lorg/telegram/ui/PhotoViewer;->G1:Lu78;
+
+    .line 794
+    .line 795
+    invoke-virtual {v0, v3}, Landroid/view/View;->setAlpha(F)V
+
+    .line 796
+    .line 797
+    .line 798
+    :cond_14
+    :goto_a
+    new-instance v0, Ld98;
+
+    .line 799
+    .line 800
+    invoke-direct {v0, v1, v9, v11}, Ld98;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+
+    .line 801
+    .line 802
+    .line 803
+    iput-object v0, v8, Lorg/telegram/ui/PhotoViewer$BackgroundDrawable;->d:Ld98;
+
+    .line 804
+    .line 805
+    iget-object v0, v7, Lorg/telegram/ui/PhotoViewer;->n4:Lpr1;
+
+    .line 806
+    .line 807
+    if-eqz v0, :cond_16
+
+    .line 808
+    .line 809
+    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getFragmentView()Landroid/view/View;
+
+    .line 810
+    .line 811
+    .line 812
+    move-result-object v0
+
+    .line 813
+    if-eqz v0, :cond_16
+
+    .line 814
+    .line 815
+    iget-object v0, v7, Lorg/telegram/ui/PhotoViewer;->n4:Lpr1;
+
+    .line 816
+    .line 817
+    invoke-virtual {v0}, Lpr1;->o6()V
+
+    .line 818
+    .line 819
+    .line 820
+    iget-object v0, v0, Lpr1;->R3:Lorg/telegram/ui/Components/UndoView;
+
+    .line 821
+    .line 822
+    if-eqz v0, :cond_15
+
+    .line 823
+    .line 824
+    const/4 v6, 0x0
+
+    .line 825
+    const/4 v12, 0x1
+
+    .line 826
+    invoke-virtual {v0, v12, v6}, Lorg/telegram/ui/Components/UndoView;->d(IZ)V
+
+    .line 827
+    .line 828
+    .line 829
+    goto :goto_b
+
+    .line 830
+    :cond_15
+    const/4 v12, 0x1
+
+    .line 831
+    :goto_b
+    iget-object v0, v7, Lorg/telegram/ui/PhotoViewer;->n4:Lpr1;
+
+    .line 832
+    .line 833
+    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getFragmentView()Landroid/view/View;
+
+    .line 834
+    .line 835
+    .line 836
+    move-result-object v0
+
+    .line 837
+    invoke-virtual {v0}, Landroid/view/View;->invalidate()V
+
+    .line 838
+    .line 839
+    .line 840
+    return v12
+
+    .line 841
+    :cond_16
+    const/4 v12, 0x1
+
+    .line 842
+    return v12
+
+    .line 843
+    :array_0
+    .array-data 4
+        0x0
+        0x3f800000    # 1.0f
+    .end array-data
+
+    .line 844
+    .line 845
+    .line 846
+    .line 847
+    .line 848
+    .line 849
+    .line 850
+    .line 851
+    :array_1
+    .array-data 4
+        0x0
+        0x3f800000    # 1.0f
+    .end array-data
+
+    .line 852
+    .line 853
+    .line 854
+    .line 855
+    .line 856
+    .line 857
+    .line 858
+    .line 859
+    :array_2
+    .array-data 4
+        0x0
+        0x3f800000    # 1.0f
+    .end array-data
+
+    .line 860
+    .line 861
+    .line 862
+    .line 863
+    .line 864
+    .line 865
+    .line 866
+    .line 867
+    :array_3
+    .array-data 4
+        0x0
+        0x3f800000    # 1.0f
+    .end array-data
+
+    .line 868
+    .line 869
+    .line 870
+    .line 871
+    .line 872
+    .line 873
+    .line 874
+    .line 875
+    :array_4
+    .array-data 4
+        0x0
+        0x3f800000    # 1.0f
+    .end array-data
 .end method

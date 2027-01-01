@@ -1,23 +1,23 @@
 package org.scilab.forge.jlatexmath;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class FixedCharAtom extends CharSymbol {
 
     /* renamed from: cf */
-    private final CharFont f49771cf;
+    private final CharFont f51632cf;
 
     public FixedCharAtom(CharFont charFont) {
-        this.f49771cf = charFont;
+        this.f51632cf = charFont;
     }
 
     @Override // org.scilab.forge.jlatexmath.Atom
     public Box createBox(TeXEnvironment teXEnvironment) {
-        return new CharBox(teXEnvironment.getTeXFont().getChar(this.f49771cf, teXEnvironment.getStyle()));
+        return new CharBox(teXEnvironment.getTeXFont().getChar(this.f51632cf, teXEnvironment.getStyle()));
     }
 
     @Override // org.scilab.forge.jlatexmath.CharSymbol
     public CharFont getCharFont(TeXFont teXFont) {
-        return this.f49771cf;
+        return this.f51632cf;
     }
 }

@@ -1,6 +1,6 @@
 .class public Lorg/telegram/ui/Components/NumberTextView;
 .super Landroid/view/View;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
@@ -191,7 +191,7 @@
 
     .line 46
     .line 47
-    invoke-static {v5, v8}, Lug9;->j(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v5, v8}, Lkx8;->m(ILjava/lang/String;)Ljava/lang/String;
 
     .line 48
     .line 49
@@ -199,7 +199,7 @@
     move-result-object v5
 
     .line 51
-    invoke-static {v1, v8}, Lug9;->j(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v8}, Lkx8;->m(ILjava/lang/String;)Ljava/lang/String;
 
     .line 52
     .line 53
@@ -645,15 +645,15 @@
     const/4 v2, 0x2
 
     .line 259
-    new-array v2, v2, [F
+    new-array v3, v2, [F
 
     .line 260
     .line 261
-    aput v1, v2, v6
+    aput v1, v3, v6
 
     .line 262
     .line 263
-    aput p1, v2, v7
+    aput p1, v3, v7
 
     .line 264
     .line 265
@@ -661,7 +661,7 @@
 
     .line 266
     .line 267
-    invoke-static {v0, v1, v2}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Ljava/lang/String;[F)Landroid/animation/ObjectAnimator;
+    invoke-static {v0, v1, v3}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Ljava/lang/String;[F)Landroid/animation/ObjectAnimator;
 
     .line 268
     .line 269
@@ -673,15 +673,15 @@
 
     .line 272
     .line 273
-    iget-boolean v2, v0, Lorg/telegram/ui/Components/NumberTextView;->h:Z
+    iget-boolean v3, v0, Lorg/telegram/ui/Components/NumberTextView;->h:Z
 
     .line 274
     .line 275
-    if-eqz v2, :cond_a
+    if-eqz v3, :cond_a
 
     .line 276
     .line 277
-    const-wide/16 v2, 0xb4
+    const-wide/16 v3, 0xb4
 
     .line 278
     .line 279
@@ -689,12 +689,12 @@
 
     .line 280
     :cond_a
-    const-wide/16 v2, 0x96
+    const-wide/16 v3, 0x96
 
     .line 281
     .line 282
     :goto_8
-    invoke-virtual {v1, v2, v3}, Landroid/animation/ObjectAnimator;->setDuration(J)Landroid/animation/ObjectAnimator;
+    invoke-virtual {v1, v3, v4}, Landroid/animation/ObjectAnimator;->setDuration(J)Landroid/animation/ObjectAnimator;
 
     .line 283
     .line 284
@@ -703,39 +703,35 @@
 
     .line 286
     .line 287
-    new-instance v2, Lcp4;
+    new-instance v3, Lfo7;
 
     .line 288
     .line 289
-    const/16 v3, 0x1a
+    invoke-direct {v3, v0, v2}, Lfo7;-><init>(Ljava/lang/Object;B)V
 
     .line 290
     .line 291
-    invoke-direct {v2, v0, v3}, Lcp4;-><init>(Ljava/lang/Object;B)V
-
     .line 292
+    invoke-virtual {v1, v3}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+
     .line 293
     .line 294
-    invoke-virtual {v1, v2}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
-
     .line 295
+    iget-object v1, v0, Lorg/telegram/ui/Components/NumberTextView;->d:Landroid/animation/ObjectAnimator;
+
     .line 296
     .line 297
-    iget-object v1, v0, Lorg/telegram/ui/Components/NumberTextView;->d:Landroid/animation/ObjectAnimator;
+    invoke-virtual {v1}, Landroid/animation/ObjectAnimator;->start()V
 
     .line 298
     .line 299
-    invoke-virtual {v1}, Landroid/animation/ObjectAnimator;->start()V
-
     .line 300
-    .line 301
-    .line 302
     :cond_b
     invoke-virtual {v0}, Landroid/view/View;->invalidate()V
 
+    .line 301
+    .line 302
     .line 303
-    .line 304
-    .line 305
     return-void
 .end method
 
@@ -842,7 +838,7 @@
 
     .line 31
     .line 32
-    invoke-static {v5}, Lnl;->M(F)I
+    invoke-static {v5}, Lgm;->M(F)I
 
     .line 33
     .line 34
@@ -1368,7 +1364,7 @@
     move-result v12
 
     .line 279
-    invoke-static/range {v16 .. v16}, Lnl;->M(F)I
+    invoke-static/range {v16 .. v16}, Lgm;->M(F)I
 
     .line 280
     .line 281
@@ -1450,7 +1446,7 @@
     return-void
 .end method
 
-.method public setOnTextWidthProgressChangedListener(Lwn7;)V
+.method public setOnTextWidthProgressChangedListener(Lvp7;)V
     .locals 0
 
     .line 1
@@ -1517,7 +1513,7 @@
     int-to-float p1, p1
 
     .line 2
-    invoke-static {p1}, Lnl;->M(F)I
+    invoke-static {p1}, Lgm;->M(F)I
 
     .line 3
     .line 4

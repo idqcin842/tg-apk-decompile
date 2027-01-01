@@ -1,52 +1,45 @@
 package p000;
 
-import android.content.Context;
-import android.view.View;
-import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class lxb extends f4c {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public class lxb extends dxb {
+    public long amount;
+    public String currency;
+    int flags;
+    public gub spend_purpose_peer;
+    public long stars;
 
-    /* renamed from: b */
-    public static final /* synthetic */ int f40693b = 0;
-
-    static {
-        f4c.m7194h(new lxb());
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputStorePaymentStarsTopup";
     }
 
-    @Override // p000.f4c
-    /* renamed from: b */
-    public final void mo477b(View view, g4c g4cVar, boolean z, p5c p5cVar, u5c u5cVar) {
-        mxb mxbVar = (mxb) view;
-        boolean z2 = false;
-        if (g4cVar.f20508s) {
-            mxbVar.m16008e();
-        } else {
-            Object obj = g4cVar.f20489H;
-            if (obj == null) {
-                if (g4cVar.f20484C == -2) {
-                    mxbVar.m16005b(g4cVar.f20507r, g4cVar.f20494e);
-                } else {
-                    mxbVar.m16006c((g4cVar.f20515z & 1) != 0, g4cVar.f20507r, g4cVar.f20494e);
-                }
-            } else if (obj instanceof TLRPC.TL_forumTopic) {
-                if (g4cVar.f20491J) {
-                    mxbVar.m16004a(g4cVar.f20514y, (TLRPC.TL_forumTopic) obj, g4cVar.f20494e);
-                } else {
-                    mxbVar.m16009f((TLRPC.TL_forumTopic) obj, g4cVar.f20494e);
-                }
-            }
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.stars = inputSerializedData.readInt64(z);
+        this.currency = inputSerializedData.readString(z);
+        this.amount = inputSerializedData.readInt64(z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.spend_purpose_peer = gub.m9282a(inputSerializedData, inputSerializedData.readInt32(z), z);
         }
-        if (u5cVar != null && u5cVar.f72330l3 && mxbVar.f43739F) {
-            z2 = true;
-        }
-        mxbVar.setReorder(z2);
     }
 
-    @Override // p000.f4c
-    /* renamed from: d */
-    public final View mo479d(Context context, h49 h49Var, int i, ckb ckbVar) {
-        return new mxb(i, ckbVar, context);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-106780981);
+        int flag = TLObject.setFlag(this.flags, 1, this.spend_purpose_peer != null);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeInt64(this.stars);
+        outputSerializedData.writeString(this.currency);
+        outputSerializedData.writeInt64(this.amount);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.spend_purpose_peer.serializeToStream(outputSerializedData);
+        }
     }
 }

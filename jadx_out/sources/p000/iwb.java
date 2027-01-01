@@ -1,57 +1,82 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.ColorFilter;
-import android.graphics.Paint;
-import android.graphics.Rect;
-import android.graphics.RectF;
-import android.graphics.drawable.Drawable;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class iwb extends Drawable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class iwb extends TLObject {
 
     /* renamed from: a */
-    public final Paint f31540a = new Paint(1);
+    public static final /* synthetic */ int f31426a = 0;
+    public String carrier;
+    public boolean data_default;
+    public boolean embedded;
+    public int flags;
+    public String home_mcc_mnc;
+    public boolean number_matches;
+    public boolean number_readable;
+    public int sim_state;
+    public int slot_index;
+    public int subscription_id;
 
-    /* renamed from: b */
-    public final RectF f31541b = new RectF();
-
-    /* renamed from: c */
-    public final /* synthetic */ int f31542c;
-
-    /* renamed from: d */
-    public final /* synthetic */ pwb f31543d;
-
-    public iwb(pwb pwbVar, int i) {
-        this.f31543d = pwbVar;
-        this.f31542c = i;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputSimSlot";
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void draw(Canvas canvas) {
-        Rect bounds = getBounds();
-        RectF rectF = this.f31541b;
-        rectF.set(bounds);
-        float f = this.f31542c;
-        rectF.inset(f, f);
-        float height = rectF.height() / 2.0f;
-        int m9653w0 = gkb.m9653w0(gkb.f23392O5, this.f31543d.f58228e);
-        Paint paint = this.f31540a;
-        paint.setColor(m9653w0);
-        canvas.drawRoundRect(rectF, height, height, paint);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.embedded = TLObject.hasFlag(readInt32, 2);
+        this.number_readable = TLObject.hasFlag(this.flags, 16);
+        this.number_matches = TLObject.hasFlag(this.flags, 32);
+        this.data_default = TLObject.hasFlag(this.flags, 64);
+        this.slot_index = inputSerializedData.readInt32(z);
+        if (TLObject.hasFlag(this.flags, 128)) {
+            this.sim_state = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.subscription_id = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.home_mcc_mnc = inputSerializedData.readString(z);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.carrier = inputSerializedData.readString(z);
+        }
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final int getOpacity() {
-        return -3;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setAlpha(int i) {
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setColorFilter(ColorFilter colorFilter) {
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(2062611199);
+        int flag = TLObject.setFlag(this.flags, 2, this.embedded);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 16, this.number_readable);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 32, this.number_matches);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 64, this.data_default);
+        this.flags = flag4;
+        int flag5 = TLObject.setFlag(flag4, 4, this.home_mcc_mnc != null);
+        this.flags = flag5;
+        int flag6 = TLObject.setFlag(flag5, 8, this.carrier != null);
+        this.flags = flag6;
+        outputSerializedData.writeInt32(flag6);
+        outputSerializedData.writeInt32(this.slot_index);
+        if (TLObject.hasFlag(this.flags, 128)) {
+            outputSerializedData.writeInt32(this.sim_state);
+        }
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeInt32(this.subscription_id);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            outputSerializedData.writeString(this.home_mcc_mnc);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            outputSerializedData.writeString(this.carrier);
+        }
     }
 }

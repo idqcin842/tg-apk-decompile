@@ -8,10 +8,10 @@ import android.view.Choreographer;
 import java.util.Iterator;
 import java.util.List;
 import java.util.concurrent.CopyOnWriteArrayList;
-import p000.i79;
-import p000.um4;
+import p000.o89;
+import p000.uv1;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 public final class RenderSynchronizer {
     private static final float DEFAULT_TARGET_FPS = 30.0f;
@@ -26,7 +26,7 @@ public final class RenderSynchronizer {
     private boolean renderWindowOpen;
     private final long targetFrameIntervalNanos;
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public interface Listener {
         void onRenderWindowClose();
 
@@ -39,8 +39,8 @@ public final class RenderSynchronizer {
         this.targetFrameIntervalNanos = Math.round(1.0E9f / f);
         Handler handler = new Handler(Looper.getMainLooper());
         this.mainThreadHandler = handler;
-        handler.post(new i79(this, (byte) 1));
-        Logging.m20926d(TAG, "Created");
+        handler.post(new o89(this, (byte) 1));
+        Logging.m21928d(TAG, "Created");
     }
 
     private void closeRenderWindow() {
@@ -59,18 +59,18 @@ public final class RenderSynchronizer {
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void lambda$registerListener$1() {
-        this.choreographer.postFrameCallback(new um4(this, (byte) 3));
+        this.choreographer.postFrameCallback(new uv1(this, (byte) 4));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public void onDisplayRefreshCycleBegin(long j) {
         synchronized (this.lock) {
             if (this.listeners.isEmpty()) {
-                Logging.m20926d(TAG, "No listeners, unsubscribing to frame callbacks");
+                Logging.m21928d(TAG, "No listeners, unsubscribing to frame callbacks");
                 this.isListening = false;
                 return;
             }
-            this.choreographer.postFrameCallback(new um4(this, (byte) 3));
+            this.choreographer.postFrameCallback(new uv1(this, (byte) 4));
             long j2 = j - this.lastOpenedTimeNanos;
             long j3 = j - this.lastRefreshTimeNanos;
             this.lastRefreshTimeNanos = j;
@@ -102,9 +102,9 @@ public final class RenderSynchronizer {
         this.listeners.add(listener);
         synchronized (this.lock) {
             if (!this.isListening) {
-                Logging.m20926d(TAG, "First listener, subscribing to frame callbacks");
+                Logging.m21928d(TAG, "First listener, subscribing to frame callbacks");
                 this.isListening = true;
-                this.mainThreadHandler.post(new i79(this, (byte) 0));
+                this.mainThreadHandler.post(new o89(this, (byte) 0));
             }
         }
     }

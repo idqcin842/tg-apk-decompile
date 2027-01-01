@@ -1,56 +1,31 @@
 package p000;
 
-import android.animation.ValueAnimator;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class ajc implements ValueAnimator.AnimatorUpdateListener {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ajc extends rhc {
+    public ysb call;
+    public ArrayList<Integer> messages;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f2184a;
-
-    /* renamed from: b */
-    public final /* synthetic */ cjc f2185b;
-
-    public /* synthetic */ ajc(cjc cjcVar, byte b) {
-        this.f2184a = b;
-        this.f2185b = cjcVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateDeleteGroupCallMessages";
     }
 
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        byte b = this.f2184a;
-        cjc cjcVar = this.f2185b;
-        switch (b) {
-            case 0:
-                cjcVar.getClass();
-                cjcVar.f8730I = ((Integer) valueAnimator.getAnimatedValue()).intValue();
-                cjcVar.invalidate();
-                cjcVar.f8742U.m17647c();
-                break;
-            case 1:
-                cjcVar.f8731J = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                cjcVar.invalidate();
-                cjcVar.f8742U.m17647c();
-                break;
-            case 2:
-                cjcVar.getClass();
-                cjcVar.f8730I = ((Integer) valueAnimator.getAnimatedValue()).intValue();
-                cjcVar.invalidate();
-                cjcVar.f8742U.m17647c();
-                break;
-            case 3:
-                cjcVar.f8727F = ((Integer) valueAnimator.getAnimatedValue()).intValue();
-                cjcVar.invalidate();
-                break;
-            case 4:
-                cjcVar.f8728G = ((Integer) valueAnimator.getAnimatedValue()).intValue();
-                cjcVar.invalidate();
-                break;
-            default:
-                cjcVar.f8727F = ((Integer) valueAnimator.getAnimatedValue()).intValue();
-                cjcVar.invalidate();
-                break;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.call = ysb.m33214a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.messages = Vector.deserializeInt(inputSerializedData, z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1048963372);
+        this.call.serializeToStream(outputSerializedData);
+        Vector.serializeInt(outputSerializedData, this.messages);
     }
 }

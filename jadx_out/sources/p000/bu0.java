@@ -1,82 +1,136 @@
 package p000;
 
-import android.animation.ValueAnimator;
-import org.telegram.p006ui.Components.C1259r;
+import android.content.Context;
+import android.graphics.Point;
+import android.view.View;
+import android.widget.FrameLayout;
+import org.telegram.p006ui.ActionBar.C1220a;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class bu0 implements ValueAnimator.AnimatorUpdateListener {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class bu0 extends gz1 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f6763a;
+    /* renamed from: g0 */
+    public final /* synthetic */ byte f6186g0;
 
-    /* renamed from: b */
-    public final /* synthetic */ int f6764b;
+    /* renamed from: h0 */
+    public final /* synthetic */ Object f6187h0;
 
-    /* renamed from: c */
-    public final /* synthetic */ Object f6765c;
-
-    public /* synthetic */ bu0(Object obj, int i, byte b) {
-        this.f6763a = b;
-        this.f6765c = obj;
-        this.f6764b = i;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ bu0(byte b, Context context, Object obj) {
+        super(context);
+        this.f6186g0 = b;
+        this.f6187h0 = obj;
     }
 
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        int i;
-        byte b = this.f6763a;
-        int i2 = this.f6764b;
-        Object obj = this.f6765c;
+    /* JADX WARN: Removed duplicated region for block: B:13:0x004b  */
+    /* JADX WARN: Removed duplicated region for block: B:32:0x0096  */
+    @Override // android.widget.FrameLayout, android.view.View
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final void onMeasure(int i, int i2) {
+        int i3;
+        float f;
+        int size;
+        byte b = this.f6186g0;
+        Object obj = this.f6187h0;
         switch (b) {
             case 0:
-                int intValue = ((Integer) valueAnimator.getAnimatedValue()).intValue();
-                ((lu0) obj).m15164s0(i2, intValue, intValue);
-                break;
-            case 1:
-                tp3 tp3Var = (tp3) obj;
-                float floatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                tp3Var.f71054d.setTranslationY(floatValue);
-                float f = 1.0f - (floatValue / i2);
-                tp3Var.f71046V = f;
-                if (i2 > 0 && ((i = tp3Var.f71036L) == 2 || i == 3)) {
-                    tp3Var.f71054d.setAlpha(f);
-                }
-                tp3Var.mo17101c();
-                break;
-            case 2:
-                C1259r c1259r = (C1259r) obj;
-                if (i2 == c1259r.f52417v0) {
-                    float floatValue2 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                    if (floatValue2 >= 0.5f) {
-                        floatValue2 -= 1.0f;
+                lu0 lu0Var = (lu0) obj;
+                hu0 hu0Var = lu0Var.f41671q0;
+                int size2 = View.MeasureSpec.getSize(i2);
+                if (!AbstractC0361gm.m8833T1()) {
+                    Point point = AbstractC0361gm.f23080q;
+                    if (point.x > point.y) {
+                        i3 = (int) (size2 / 3.5f);
+                        if (i3 < 0) {
+                            i3 = 0;
+                        }
+                        f = i3;
+                        if (getOffsetY() != f && !lu0Var.f41661h0 && lu0Var.f41640Y0) {
+                            lu0Var.f41611K = true;
+                            setOffsetY(f);
+                            lu0Var.f41611K = false;
+                            lu0Var.f41640Y0 = false;
+                        }
+                        if (!lu0Var.f41662i0 && AbstractC0361gm.m8833T1() && !AbstractC0361gm.f23026E && !AbstractC0361gm.m8828S1()) {
+                            Point point2 = AbstractC0361gm.f23080q;
+                            i = View.MeasureSpec.makeMeasureSpec((int) (Math.min(point2.x, point2.y) * 0.8f), TLObject.FLAG_30);
+                        }
+                        size = View.MeasureSpec.getSize(i2);
+                        if (!lu0Var.f41662i0) {
+                            size = (size - AbstractC0361gm.f23072m) - C1220a.getCurrentActionBarHeight();
+                        }
+                        if (hu0Var != null && hu0Var.getTotalHeight() > 0) {
+                            size -= hu0Var.getTotalHeight();
+                        }
+                        super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(24.0f) + size, TLObject.FLAG_30));
+                        break;
                     }
-                    c1259r.f52422y.setRotationY(floatValue2 * 180.0f);
+                }
+                i3 = (size2 / 5) << 1;
+                if (i3 < 0) {
+                }
+                f = i3;
+                if (getOffsetY() != f) {
+                    lu0Var.f41611K = true;
+                    setOffsetY(f);
+                    lu0Var.f41611K = false;
+                    lu0Var.f41640Y0 = false;
+                }
+                if (!lu0Var.f41662i0) {
+                    Point point22 = AbstractC0361gm.f23080q;
+                    i = View.MeasureSpec.makeMeasureSpec((int) (Math.min(point22.x, point22.y) * 0.8f), TLObject.FLAG_30);
+                }
+                size = View.MeasureSpec.getSize(i2);
+                if (!lu0Var.f41662i0) {
+                }
+                if (hu0Var != null) {
+                    size -= hu0Var.getTotalHeight();
+                }
+                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(24.0f) + size, TLObject.FLAG_30));
+            default:
+                hz1 hz1Var = (hz1) obj;
+                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(((View.MeasureSpec.getSize(i2) - hz1Var.f6810d.m18111N0()) - AbstractC0361gm.m8796M(84.0f)) + hz1Var.f28577e0, TLObject.FLAG_30));
+                break;
+        }
+    }
+
+    @Override // android.view.View, android.view.ViewParent
+    public final void requestLayout() {
+        switch (this.f6186g0) {
+            case 0:
+                if (!((lu0) this.f6187h0).f41611K) {
+                    super.requestLayout();
                     break;
                 }
-                break;
-            case 3:
-                Float f2 = (Float) valueAnimator.getAnimatedValue();
-                l39 l39Var = (l39) ((t02) obj).f68881d;
-                l39Var.f38343b.put(i2, f2);
-                l39Var.f38345d = true;
-                l39Var.f38342a.invalidate();
-                break;
-            case 4:
-                vla vlaVar = (vla) obj;
-                float floatValue3 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                vlaVar.f76326n = floatValue3;
-                vlaVar.setAlpha((int) ((1.0f - floatValue3) * i2));
-                vlaVar.f76328p = true;
-                vlaVar.invalidateSelf();
                 break;
             default:
-                g92 g92Var = (g92) obj;
-                float floatValue4 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                if (g92Var.getMessageObject() != null && g92Var.getMessageObject().m29052f1() == i2) {
-                    g92Var.setSelectedBackgroundProgress(floatValue4);
+                super.requestLayout();
+                break;
+        }
+    }
+
+    @Override // p000.gz1, android.view.View
+    public final void setTranslationY(float f) {
+        switch (this.f6186g0) {
+            case 0:
+                super.setTranslationY(f);
+                lu0 lu0Var = (lu0) this.f6187h0;
+                sn0 sn0Var = lu0Var.f41673r0;
+                if (sn0Var != null) {
+                    sn0Var.setTranslationY(AbstractC0361gm.m8796M(24.0f) + f);
+                }
+                FrameLayout frameLayout = lu0Var.f41677u0;
+                if (frameLayout != null) {
+                    frameLayout.setTranslationY(lu0Var.f41681x.getTranslationY() + AbstractC0361gm.m8863Z1(lu0Var.f41664k0, C1220a.getCurrentActionBarHeight() - AbstractC0361gm.m8796M(24.0f), AbstractC0361gm.m8796M(70.0f) + lu0Var.f41667n.top));
                     break;
                 }
+                break;
+            default:
+                super.setTranslationY(f);
                 break;
         }
     }

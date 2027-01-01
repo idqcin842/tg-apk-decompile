@@ -1,260 +1,294 @@
-.class public abstract Lnve;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final enum Lnve;
+.super Ljava/lang/Enum;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Landroid/os/Parcelable;
 
 
 # static fields
-.field public static a:J
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lnve;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-.field public static b:Ljava/lang/reflect/Method;
+.field public static final synthetic b:[Lnve;
+
+
+# instance fields
+.field public final a:Ljava/lang/String;
 
 
 # direct methods
-.method public static a(Ljava/lang/String;)V
-    .locals 2
+.method static constructor <clinit>()V
+    .locals 8
 
     .line 1
-    invoke-virtual {p0}, Ljava/lang/String;->length()I
+    new-instance v0, Lnve;
 
     .line 2
     .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    const/16 v1, 0x7f
-
-    .line 6
-    .line 7
-    if-le v0, v1, :cond_0
-
-    .line 8
-    .line 9
-    const/4 v0, 0x0
-
-    .line 10
-    invoke-virtual {p0, v0, v1}, Ljava/lang/String;->substring(II)Ljava/lang/String;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object p0
-
-    .line 14
-    :cond_0
-    invoke-static {p0}, Landroid/os/Trace;->beginSection(Ljava/lang/String;)V
-
-    .line 15
-    .line 16
-    .line 17
-    return-void
-.end method
-
-.method public static b()Z
-    .locals 7
-
-    .line 1
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    .line 2
-    .line 3
-    const/16 v1, 0x1d
+    const-string v1, "USER_VERIFICATION_REQUIRED"
 
     .line 4
     .line 5
-    if-lt v0, v1, :cond_0
+    const/4 v2, 0x0
 
     .line 6
-    .line 7
-    invoke-static {}, Loxb;->a()Z
+    const-string v3, "required"
 
+    .line 7
     .line 8
+    invoke-direct {v0, v1, v2, v3}, Lnve;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+
     .line 9
     .line 10
-    move-result v0
-
     .line 11
-    return v0
+    new-instance v1, Lnve;
 
     .line 12
-    :cond_0
-    const/4 v0, 0x0
-
     .line 13
-    :try_start_0
-    sget-object v1, Lnve;->b:Ljava/lang/reflect/Method;
+    const-string v3, "USER_VERIFICATION_PREFERRED"
 
     .line 14
     .line 15
-    const/4 v2, 0x1
+    const/4 v4, 0x1
 
     .line 16
-    const/4 v3, 0x0
+    const-string v5, "preferred"
 
     .line 17
-    if-nez v1, :cond_1
-
     .line 18
-    .line 19
-    const-class v1, Landroid/os/Trace;
+    invoke-direct {v1, v3, v4, v5}, Lnve;-><init>(Ljava/lang/String;ILjava/lang/String;)V
 
+    .line 19
     .line 20
     .line 21
-    const-string v4, "TRACE_TAG_APP"
+    new-instance v3, Lnve;
 
     .line 22
     .line 23
-    invoke-virtual {v1, v4}, Ljava/lang/Class;->getField(Ljava/lang/String;)Ljava/lang/reflect/Field;
+    const-string v5, "USER_VERIFICATION_DISCOURAGED"
 
     .line 24
     .line 25
+    const/4 v6, 0x2
+
     .line 26
-    move-result-object v4
+    const-string v7, "discouraged"
 
     .line 27
-    invoke-virtual {v4, v3}, Ljava/lang/reflect/Field;->getLong(Ljava/lang/Object;)J
-
     .line 28
+    invoke-direct {v3, v5, v6, v7}, Lnve;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+
     .line 29
     .line 30
-    move-result-wide v4
-
     .line 31
-    sput-wide v4, Lnve;->a:J
+    const/4 v5, 0x3
 
     .line 32
+    new-array v5, v5, [Lnve;
+
     .line 33
-    const-string v4, "isTagEnabled"
-
     .line 34
+    aput-object v0, v5, v2
+
     .line 35
-    new-array v5, v2, [Ljava/lang/Class;
-
     .line 36
+    aput-object v1, v5, v4
+
     .line 37
-    sget-object v6, Ljava/lang/Long;->TYPE:Ljava/lang/Class;
-
     .line 38
+    aput-object v3, v5, v6
+
     .line 39
-    aput-object v6, v5, v0
-
     .line 40
-    .line 41
-    invoke-virtual {v1, v4, v5}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    sput-object v5, Lnve;->b:[Lnve;
 
+    .line 41
     .line 42
+    new-instance v0, Ltzf;
+
     .line 43
     .line 44
-    move-result-object v1
+    const/16 v1, 0x15
 
     .line 45
-    sput-object v1, Lnve;->b:Ljava/lang/reflect/Method;
-
     .line 46
-    .line 47
-    :cond_1
-    sget-wide v4, Lnve;->a:J
+    invoke-direct {v0, v1}, Ltzf;-><init>(B)V
 
+    .line 47
     .line 48
     .line 49
-    invoke-static {v4, v5}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    sput-object v0, Lnve;->CREATOR:Landroid/os/Parcelable$Creator;
 
     .line 50
     .line 51
-    .line 52
-    move-result-object v4
+    return-void
+.end method
 
-    .line 53
-    new-array v2, v2, [Ljava/lang/Object;
+.method public constructor <init>(Ljava/lang/String;ILjava/lang/String;)V
+    .locals 0
 
-    .line 54
-    .line 55
-    aput-object v4, v2, v0
+    .line 1
+    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-    .line 56
-    .line 57
-    invoke-virtual {v1, v3, v2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    .line 2
+    .line 3
+    .line 4
+    iput-object p3, p0, Lnve;->a:Ljava/lang/String;
 
-    .line 58
-    .line 59
-    .line 60
-    move-result-object v1
+    .line 5
+    .line 6
+    return-void
+.end method
 
-    .line 61
-    check-cast v1, Ljava/lang/Boolean;
+.method public static a(Ljava/lang/String;)Lnve;
+    .locals 5
 
-    .line 62
-    .line 63
-    invoke-virtual {v1}, Ljava/lang/Boolean;->booleanValue()Z
+    .line 1
+    invoke-static {}, Lnve;->values()[Lnve;
 
-    .line 64
-    .line 65
-    .line 66
-    move-result v0
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
 
-    .line 67
-    return v0
+    .line 5
+    array-length v1, v0
 
-    .line 68
-    :catch_0
-    move-exception v1
+    .line 6
+    const/4 v2, 0x0
 
-    .line 69
-    instance-of v2, v1, Ljava/lang/reflect/InvocationTargetException;
+    .line 7
+    :goto_0
+    if-ge v2, v1, :cond_1
 
-    .line 70
-    .line 71
-    if-eqz v2, :cond_3
+    .line 8
+    .line 9
+    aget-object v3, v0, v2
 
-    .line 72
-    .line 73
-    invoke-virtual {v1}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
+    .line 10
+    .line 11
+    iget-object v4, v3, Lnve;->a:Ljava/lang/String;
 
-    .line 74
-    .line 75
-    .line 76
-    move-result-object v1
+    .line 12
+    .line 13
+    invoke-virtual {p0, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    .line 77
-    instance-of v2, v1, Ljava/lang/RuntimeException;
+    .line 14
+    .line 15
+    .line 16
+    move-result v4
 
-    .line 78
-    .line 79
-    if-nez v2, :cond_2
+    .line 17
+    if-eqz v4, :cond_0
 
-    .line 80
-    .line 81
-    invoke-static {v1}, Lxub;->m(Ljava/lang/Throwable;)V
+    .line 18
+    .line 19
+    return-object v3
 
-    .line 82
-    .line 83
-    .line 84
-    return v0
+    .line 20
+    :cond_0
+    add-int/lit8 v2, v2, 0x1
 
-    .line 85
-    :cond_2
-    check-cast v1, Ljava/lang/RuntimeException;
+    .line 21
+    .line 22
+    goto :goto_0
 
-    .line 86
-    .line 87
-    throw v1
+    .line 23
+    :cond_1
+    new-instance v0, Lm2g;
 
-    .line 88
-    :cond_3
-    const-string v2, "Trace"
+    .line 24
+    .line 25
+    const-string v1, "User verification requirement "
 
-    .line 89
-    .line 90
-    const-string v3, "Unable to call isTagEnabled via reflection"
+    .line 26
+    .line 27
+    const-string v2, " not supported"
 
-    .line 91
-    .line 92
-    invoke-static {v2, v3, v1}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+    .line 28
+    .line 29
+    invoke-static {v1, p0, v2}, Lfk6;->o(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    .line 93
-    .line 94
-    .line 95
-    return v0
+    .line 30
+    .line 31
+    .line 32
+    move-result-object p0
+
+    .line 33
+    invoke-direct {v0, p0}, Ljava/lang/Exception;-><init>(Ljava/lang/String;)V
+
+    .line 34
+    .line 35
+    .line 36
+    throw v0
+.end method
+
+.method public static values()[Lnve;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lnve;->b:[Lnve;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, [Lnve;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lnve;
+
+    .line 8
+    .line 9
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final describeContents()I
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lnve;->a:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lnve;->a:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
 .end method

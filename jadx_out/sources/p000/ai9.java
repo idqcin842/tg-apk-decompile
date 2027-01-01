@@ -1,238 +1,266 @@
 package p000;
 
 import android.graphics.Canvas;
-import android.graphics.ColorFilter;
-import android.graphics.LinearGradient;
-import android.graphics.Matrix;
-import android.graphics.Paint;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffXfermode;
 import android.graphics.Rect;
-import android.graphics.Shader;
-import android.text.Layout;
-import android.text.SpannableStringBuilder;
-import android.text.TextPaint;
-import android.text.style.CharacterStyle;
 import android.view.MotionEvent;
 import android.view.View;
+import org.telegram.tgnet.p005tl.TL_iv;
+import org.telegram.tgnet.p005tl.TL_keyboard;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class ai9 extends dh9 {
-
-    /* renamed from: Z */
-    public final gi9 f2127Z;
-
-    /* renamed from: a0 */
-    public final gi9[] f2128a0;
-
-    /* renamed from: b0 */
-    public int f2129b0;
+public final class ai9 extends yh9 {
 
     /* renamed from: c0 */
-    public LinearGradient f2130c0;
+    public final zh9[] f1711c0;
 
     /* renamed from: d0 */
-    public final Matrix f2131d0;
+    public final int f1712d0;
 
     /* renamed from: e0 */
-    public final Paint f2132e0;
+    public int f1713e0;
 
-    public ai9(hi9 hi9Var, Rect rect, int i, SpannableStringBuilder spannableStringBuilder) {
-        super(hi9Var, rect, i);
-        this.f2131d0 = new Matrix();
-        this.f2132e0 = new Paint(1);
-        gi9 gi9Var = new gi9(hi9Var, spannableStringBuilder, this.f12649c);
-        this.f2127Z = gi9Var;
-        this.f2128a0 = new gi9[]{gi9Var};
+    /* renamed from: f0 */
+    public zh9 f1714f0;
+
+    /* renamed from: g0 */
+    public zh9 f1715g0;
+
+    /* renamed from: h0 */
+    public final ng2 f1716h0;
+
+    public ai9(cj9 cj9Var, Rect rect, int i, TL_iv.pageBlockButtonRow pageblockbuttonrow) {
+        super(cj9Var, rect, i);
+        this.f1713e0 = -1;
+        this.f1716h0 = new ng2(new si8(this, (byte) 10));
+        this.f1711c0 = new zh9[pageblockbuttonrow.buttons.size()];
+        int size = pageblockbuttonrow.buttons.size();
+        int i2 = 0;
+        while (true) {
+            byte b = 1;
+            if (i2 >= size) {
+                break;
+            }
+            zh9[] zh9VarArr = this.f1711c0;
+            TL_keyboard.PageButton pageButton = pageblockbuttonrow.buttons.get(i2);
+            zh9VarArr[i2] = new zh9(cj9Var, i, cj9Var.m3766l(pageButton.text, cj9.m3726Q(16, 13)), pageButton, pageButton.type, pageButton.style, h8d.m10261c(pageButton, TL_keyboard.TL_inlineButtonTypeDisabled.class), false, false, false, false, null, new sh9(this, b));
+            i2++;
+        }
+        if (pageblockbuttonrow.align_left) {
+            this.f1712d0 = 1;
+        } else if (pageblockbuttonrow.align_center) {
+            this.f1712d0 = 3;
+        } else if (pageblockbuttonrow.align_right) {
+            this.f1712d0 = 2;
+        } else {
+            this.f1712d0 = 4;
+        }
+        m846l0(m845k0());
     }
 
-    @Override // p000.dh9
+    @Override // p000.yh9
     /* renamed from: J */
-    public final int mo1034J() {
-        Rect rect = this.f12648b;
-        return this.f2127Z.f22900b.getHeight() + rect.top + rect.bottom;
+    public final int mo838J() {
+        zh9[] zh9VarArr = this.f1711c0;
+        int m8796M = zh9VarArr.length == 0 ? AbstractC0361gm.m8796M(this.f89841a.f8644M + 18) : zh9VarArr[0].m34089c();
+        Rect rect = this.f89843b;
+        return AbstractC0361gm.m8796M(4.333f) + rect.top + m8796M + rect.bottom;
     }
 
-    @Override // p000.dh9
-    /* renamed from: K */
-    public final int mo1035K() {
-        Rect rect = this.f12648b;
-        return this.f2127Z.m9474q() + rect.left + rect.right;
-    }
-
-    @Override // p000.dh9
+    @Override // p000.yh9
     /* renamed from: L */
-    public final int mo1036L() {
-        Rect rect = this.f12648b;
-        return this.f2127Z.m9475r() + rect.left + rect.right;
+    public final int mo839L() {
+        Rect rect = this.f89843b;
+        return m845k0() + rect.left + rect.right;
     }
 
-    @Override // p000.dh9
-    /* renamed from: M */
-    public final tib[] mo1037M() {
-        return this.f2128a0;
+    @Override // p000.yh9
+    /* renamed from: Q */
+    public final boolean mo840Q() {
+        return this.f1715g0 != null;
     }
 
-    @Override // p000.dh9
+    @Override // p000.yh9
     /* renamed from: U */
-    public final void mo1038U() {
-        this.f2127Z.mo9468k(this.f12646Y);
+    public final void mo841U() {
+        for (zh9 zh9Var : this.f1711c0) {
+            zh9Var.f93425a.mo2440k(this.f89844b0);
+        }
     }
 
-    @Override // p000.dh9
+    @Override // p000.yh9
     /* renamed from: W */
-    public final void mo1039W() {
-        this.f2127Z.mo9465h(this.f12646Y);
-    }
-
-    @Override // p000.dh9
-    /* renamed from: X */
-    public final void mo1040X(Canvas canvas) {
-        gi9 gi9Var = this.f2127Z;
-        int i = gi9Var.f22904f;
-        hi9 hi9Var = this.f12647a;
-        canvas.saveLayerAlpha(0.0f, 0.0f, hi9Var.f27136C, mo1034J(), zk7.f90703d4, 31);
-        int m1045j0 = m1045j0();
-        if (m1045j0 != 0) {
-            gi9Var.f22901c = (this.f12648b.left + m1045j0) - i;
-            canvas.save();
-            canvas.translate(m1045j0, 0.0f);
-        }
-        gi9Var.mo9461d(canvas, gi9Var.f22898T);
-        if (hi9Var.m10624E()) {
-            canvas.save();
-            canvas.translate(-i, 0.0f);
-            C1098nm.drawAnimatedEmojis(canvas, gi9Var.f22900b, gi9Var.f22884F, 0.0f, gi9Var.f22910x, 0.0f, 0.0f, 0.0f, 1.0f);
-            canvas.restore();
-        }
-        if (m1045j0 != 0) {
-            canvas.restore();
-        }
-        m1046k0();
-        Matrix matrix = this.f2131d0;
-        matrix.reset();
-        matrix.postTranslate(((System.currentTimeMillis() % 2000) / 2000.0f) * this.f12649c, 0.0f);
-        this.f2130c0.setLocalMatrix(matrix);
-        canvas.drawRect(0.0f, 0.0f, hi9Var.f27136C, mo1034J(), this.f2132e0);
-        canvas.restore();
-        View view = this.f12646Y;
-        if (view != null) {
-            view.invalidate();
+    public final void mo842W() {
+        for (zh9 zh9Var : this.f1711c0) {
+            zh9Var.f93425a.mo2437h(this.f89844b0);
         }
     }
 
-    @Override // p000.dh9
-    /* renamed from: Y */
-    public final void mo1041Y(Canvas canvas, int i, float f) {
-        gi9 gi9Var = this.f2127Z;
-        int i2 = gi9Var.f22904f;
-        hi9 hi9Var = this.f12647a;
-        int i3 = hi9Var.f27136C;
-        TextPaint textPaint = hi9Var.f27181w;
-        canvas.saveLayerAlpha(0.0f, 0.0f, i3, mo1034J(), zk7.f90703d4, 31);
-        int m1045j0 = m1045j0();
-        if (m1045j0 != 0) {
-            gi9Var.f22901c = (this.f12648b.left + m1045j0) - i2;
-        }
-        canvas.save();
-        canvas.translate(m1045j0 - i2, 0.0f);
-        int color = textPaint.getColor();
-        textPaint.setColor(-1);
-        textPaint.linkColor = gkb.m9653w0(hi9Var.m10623D() ? gkb.f23629Yc : gkb.f23606Xc, hi9Var.f27137D);
-        ve7.m27482b(canvas, gi9Var.f22900b, i, f, new r78((Object) this, (Object) this.f12646Y, (byte) 21));
-        canvas.restore();
-        textPaint.setColor(color);
-        m1046k0();
-        Matrix matrix = this.f2131d0;
-        matrix.reset();
-        matrix.postTranslate(((System.currentTimeMillis() % 2000) / 2000.0f) * this.f12649c, 0.0f);
-        this.f2130c0.setLocalMatrix(matrix);
-        canvas.drawRect(0.0f, 0.0f, hi9Var.f27136C, mo1034J(), this.f2132e0);
-        canvas.restore();
-        View view = this.f12646Y;
-        if (view != null) {
-            view.invalidate();
-        }
-    }
-
-    @Override // p000.dh9
+    @Override // p000.yh9
     /* renamed from: Z */
-    public final boolean mo1042Z(MotionEvent motionEvent) {
-        int m1045j0 = m1045j0();
-        gi9 gi9Var = this.f2127Z;
-        if (m1045j0 == 0) {
-            return gi9Var.m9476t(motionEvent);
+    public final boolean mo843Z(MotionEvent motionEvent) {
+        View view = this.f89844b0;
+        if (view == null) {
+            return false;
         }
-        motionEvent.offsetLocation(-m1045j0, 0.0f);
-        boolean m9476t = gi9Var.m9476t(motionEvent);
-        motionEvent.offsetLocation(m1045j0, 0.0f);
-        return m9476t;
-    }
-
-    @Override // p000.dh9, p000.te7
-    /* renamed from: a */
-    public final Layout mo1043a() {
-        return this.f2127Z.f22900b;
-    }
-
-    @Override // p000.dh9
-    /* renamed from: a0 */
-    public final void mo1044a0(int i, int i2, int i3) {
-        super.mo1044a0(i, i2, i3);
-        int m1045j0 = m1045j0();
-        if (m1045j0 != 0) {
-            gi9 gi9Var = this.f2127Z;
-            gi9Var.f22901c = (i + m1045j0) - gi9Var.f22904f;
-        }
+        return this.f1716h0.m17583a(view, motionEvent);
     }
 
     /* renamed from: j0 */
-    public final int m1045j0() {
-        hi9 hi9Var = this.f12647a;
-        if (!hi9Var.m10627H()) {
-            return 0;
+    public final zh9 m844j0(float f, float f2) {
+        m848n0();
+        zh9[] zh9VarArr = this.f1711c0;
+        int m8796M = zh9VarArr.length == 0 ? AbstractC0361gm.m8796M(this.f89841a.f8644M + 18) : zh9VarArr[0].m34089c();
+        float mo838J = (mo838J() - m8796M) / 2.0f;
+        if (f2 < mo838J || f2 > mo838J + m8796M) {
+            return null;
         }
-        int m16645M = (hi9Var.f27136C + hi9Var.f27153T) - AbstractC1097nl.m16645M(14.0f);
-        Rect rect = this.f12648b;
-        return ((m16645M - rect.right) - rect.left) - this.f2127Z.m9475r();
+        for (zh9 zh9Var : zh9VarArr) {
+            if (f >= zh9Var.f93428d && f <= r1 + zh9Var.f93429e) {
+                return zh9Var;
+            }
+        }
+        return null;
     }
 
     /* renamed from: k0 */
-    public final void m1046k0() {
-        hi9 hi9Var = this.f12647a;
-        int m9653w0 = gkb.m9653w0(hi9Var.m10623D() ? gkb.f23583Wc : gkb.f23560Vc, hi9Var.f27137D);
-        if (this.f2130c0 == null || this.f2129b0 != m9653w0) {
-            this.f2129b0 = m9653w0;
-            LinearGradient linearGradient = new LinearGradient(0.0f, 0.0f, this.f12649c, 0.0f, new int[]{gkb.m9639r1(0.7f, m9653w0), gkb.m9639r1(0.25f, m9653w0), gkb.m9639r1(0.7f, m9653w0)}, new float[]{0.0f, 0.5f, 1.0f}, Shader.TileMode.REPEAT);
-            this.f2130c0 = linearGradient;
-            Paint paint = this.f2132e0;
-            paint.setShader(linearGradient);
-            paint.setXfermode(new PorterDuffXfermode(PorterDuff.Mode.SRC_IN));
+    public final int m845k0() {
+        zh9[] zh9VarArr = this.f1711c0;
+        int length = zh9VarArr.length;
+        if (length == 0) {
+            return 0;
+        }
+        int m8796M = (length - 1) * AbstractC0361gm.m8796M(7.0f);
+        for (zh9 zh9Var : zh9VarArr) {
+            m8796M += zh9Var.m34094h();
+        }
+        return Math.min(this.f89845c, m8796M);
+    }
+
+    /* renamed from: l0 */
+    public final void m846l0(int i) {
+        boolean z;
+        int i2;
+        int i3;
+        int i4;
+        this.f1713e0 = i;
+        zh9[] zh9VarArr = this.f1711c0;
+        int length = zh9VarArr.length;
+        if (length != 0) {
+            int m8796M = AbstractC0361gm.m8796M(7.0f);
+            int i5 = (length - 1) * m8796M;
+            int max = Math.max(0, i - i5);
+            int i6 = 0;
+            for (zh9 zh9Var : zh9VarArr) {
+                int m34094h = zh9Var.m34094h();
+                zh9Var.f93429e = m34094h;
+                i6 += m34094h;
+            }
+            int i7 = this.f1712d0;
+            if (i6 > max) {
+                int i8 = 0;
+                for (zh9 zh9Var2 : zh9VarArr) {
+                    i8 += zh9Var2.f93429e - zh9Var2.m34091e();
+                }
+                if (i8 <= 0) {
+                    for (zh9 zh9Var3 : zh9VarArr) {
+                        zh9Var3.f93429e = zh9Var3.m34091e();
+                    }
+                } else {
+                    int min = Math.min(i6 - max, i8);
+                    int i9 = 0;
+                    int i10 = 0;
+                    while (i9 < zh9VarArr.length) {
+                        zh9 zh9Var4 = zh9VarArr[i9];
+                        int m34091e = zh9Var4.f93429e - zh9Var4.m34091e();
+                        if (i9 == zh9VarArr.length - 1) {
+                            i4 = min - i10;
+                            i3 = i9;
+                        } else {
+                            i3 = i9;
+                            i4 = (int) ((min * m34091e) / i8);
+                        }
+                        int min2 = Math.min(i4, m34091e);
+                        zh9Var4.f93429e -= min2;
+                        i10 += min2;
+                        i9 = i3 + 1;
+                    }
+                }
+            } else if (i7 == 4) {
+                boolean[] zArr = new boolean[zh9VarArr.length];
+                int length2 = zh9VarArr.length;
+                for (boolean z2 = true; z2 && length2 > 0; z2 = z) {
+                    int i11 = max / length2;
+                    z = false;
+                    for (int i12 = 0; i12 < zh9VarArr.length; i12++) {
+                        if (!zArr[i12] && (i2 = zh9VarArr[i12].f93429e) > i11) {
+                            zArr[i12] = true;
+                            max -= i2;
+                            length2--;
+                            z = true;
+                        }
+                    }
+                }
+                if (length2 > 0) {
+                    int i13 = max / length2;
+                    int i14 = max - (length2 * i13);
+                    for (int i15 = 0; i15 < zh9VarArr.length; i15++) {
+                        if (!zArr[i15]) {
+                            int i16 = i14 - 1;
+                            zh9VarArr[i15].f93429e = (i14 > 0 ? 1 : 0) + i13;
+                            i14 = i16;
+                        }
+                    }
+                }
+            }
+            for (zh9 zh9Var5 : zh9VarArr) {
+                i5 += zh9Var5.f93429e;
+            }
+            int m27883F = tj8.m27883F(i7);
+            int i17 = m27883F != 1 ? m27883F != 2 ? 0 : (i - i5) / 2 : i - i5;
+            for (zh9 zh9Var6 : zh9VarArr) {
+                zh9Var6.f93428d = i17;
+                i17 += zh9Var6.f93429e + m8796M;
+            }
         }
     }
 
-    @Override // p000.dh9
-    /* renamed from: l */
-    public final void mo1047l(SpannableStringBuilder spannableStringBuilder) {
-        dh9.m5624n(spannableStringBuilder, this.f2127Z, this.f2128a0);
-    }
-
-    @Override // p000.dh9
-    /* renamed from: t */
-    public final boolean mo1048t(Canvas canvas, ColorFilter colorFilter) {
-        return false;
-    }
-
-    @Override // p000.dh9
-    /* renamed from: v */
-    public final boolean mo1049v(CharacterStyle characterStyle, int i, vg9 vg9Var) {
-        if (!this.f2127Z.m9472o(characterStyle, vg9Var)) {
-            return false;
+    /* renamed from: m0 */
+    public final void m847m0(zh9 zh9Var) {
+        zh9 zh9Var2 = this.f1714f0;
+        if (zh9Var2 != zh9Var) {
+            if (zh9Var2 != null) {
+                zh9Var2.m34099m(false);
+            }
+            this.f1714f0 = zh9Var;
+            if (zh9Var != null) {
+                zh9Var.m34099m(true);
+            }
         }
-        Rect rect = this.f12648b;
-        vg9Var.f75984e = (m1045j0() + rect.left) - r0.f22904f;
-        vg9Var.f75985f = i + rect.top;
-        return true;
+    }
+
+    /* renamed from: n0 */
+    public final void m848n0() {
+        cj9 cj9Var = this.f89841a;
+        int i = cj9Var.f8634C;
+        int i2 = cj9Var.f8650S;
+        int i3 = ((i + i2) + cj9Var.f8651T) - (i2 << 1);
+        Rect rect = this.f89843b;
+        int max = Math.max(0, (i3 - rect.left) - rect.right);
+        if (this.f1713e0 != max) {
+            m846l0(max);
+        }
+    }
+
+    @Override // p000.yh9
+    /* renamed from: r */
+    public final void mo849r(Canvas canvas) {
+        m848n0();
+        for (zh9 zh9Var : this.f1711c0) {
+            canvas.save();
+            canvas.translate(zh9Var.f93428d, Math.round((mo838J() - zh9Var.m34089c()) / 2.0f));
+            zh9Var.m34087a(canvas);
+            canvas.restore();
+        }
     }
 }

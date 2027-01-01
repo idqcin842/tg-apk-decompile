@@ -1,82 +1,75 @@
 package p000;
 
-import android.os.SystemClock;
-import android.view.Choreographer;
-import org.telegram.utils.twidget.C1341z;
-import org.webrtc.RenderSynchronizer;
+import android.content.Context;
+import android.graphics.Typeface;
+import android.text.TextUtils;
+import android.widget.TextView;
+import org.telegram.p006ui.Components.FragmentContextView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class um4 implements Choreographer.FrameCallback {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class um4 extends a40 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f73723a;
+    /* renamed from: H */
+    public final /* synthetic */ byte f75902H;
 
-    /* renamed from: b */
-    public final /* synthetic */ Object f73724b;
+    /* renamed from: I */
+    public final /* synthetic */ Context f75903I;
 
-    public /* synthetic */ um4(Object obj, byte b) {
-        this.f73723a = b;
-        this.f73724b = obj;
+    /* renamed from: J */
+    public final /* synthetic */ FragmentContextView f75904J;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ um4(FragmentContextView fragmentContextView, Context context, Context context2, byte b) {
+        super(context);
+        this.f75902H = b;
+        this.f75904J = fragmentContextView;
+        this.f75903I = context2;
     }
 
-    @Override // android.view.Choreographer.FrameCallback
-    public final void doFrame(long j) {
-        byte b = this.f73723a;
-        Object obj = this.f73724b;
+    @Override // p000.a40
+    /* renamed from: a */
+    public final TextView mo172a() {
+        byte b = this.f75902H;
+        FragmentContextView fragmentContextView = this.f75904J;
+        Context context = this.f75903I;
         switch (b) {
             case 0:
-                xm4 xm4Var = (xm4) obj;
-                if (xm4Var.f84266G.get()) {
-                    long j2 = xm4Var.f84271b;
-                    if (j2 == 0) {
-                        xm4Var.f84271b = j;
-                    } else {
-                        long j3 = j - j2;
-                        int i = xm4Var.f84270a;
-                        if (j3 >= 1000000000) {
-                            xm4Var.f84272c = i;
-                            xm4Var.f84275f = xm4Var.f84274e.getAndSet(0);
-                            xm4Var.f84270a = 0;
-                            xm4Var.f84271b = j;
-                        } else {
-                            xm4Var.f84270a = i + 1;
-                        }
-                    }
-                    Choreographer.getInstance().postFrameCallback(xm4Var.f84273d);
-                    break;
+                TextView textView = new TextView(context);
+                textView.setMaxLines(1);
+                textView.setLines(1);
+                textView.setSingleLine(true);
+                textView.setEllipsize(TextUtils.TruncateAt.END);
+                textView.setTextSize(1, 15.0f);
+                textView.setGravity(19);
+                s7e s7eVar = fragmentContextView.f53579t0;
+                int i = fragmentContextView.f53551a0;
+                if (i == 0 || i == 2) {
+                    textView.setGravity(19);
+                    textView.setTypeface(Typeface.DEFAULT);
+                    textView.setTextSize(1, 15.0f);
+                } else if (i == 4) {
+                    textView.setGravity(51);
+                    z8e.m33887W(textView, w7e.f81849n7, s7eVar);
+                    textView.setTypeface(AbstractC0361gm.m8940o());
+                    textView.setTextSize(1, 15.0f);
+                } else if (i == 1 || i == 3) {
+                    textView.setGravity(19);
+                    z8e.m33887W(textView, w7e.f82017u7, s7eVar);
+                    textView.setTypeface(AbstractC0361gm.m8940o());
+                    textView.setTextSize(1, 14.0f);
                 }
-                break;
-            case 1:
-                jg6 jg6Var = (jg6) obj;
-                jg6Var.f34136j = false;
-                jg6Var.m13269e();
-                break;
-            case 2:
-                ((Runnable) obj).run();
-                break;
-            case 3:
-                ((RenderSynchronizer) obj).onDisplayRefreshCycleBegin(j);
-                break;
+                return textView;
             default:
-                C1341z c1341z = (C1341z) obj;
-                c1341z.f55044J = false;
-                long j4 = c1341z.f55088v;
-                if (!c1341z.f55035A && j4 != 0 && c1341z.f55081o.compareAndSet(false, true)) {
-                    boolean z = c1341z.f55046L && (c1341z.f55084r.getAndSet(false) || c1341z.f55083q.get());
-                    boolean z2 = c1341z.f55046L && c1341z.f55082p.getAndSet(false);
-                    if (z2) {
-                        c1341z.f55066c0 = j;
-                    }
-                    c1341z.f55060Z = SystemClock.uptimeMillis();
-                    if (!c1341z.f55062a0) {
-                        c1341z.f55062a0 = true;
-                        c1341z.f55061a.postDelayed(c1341z.f55064b0, 5000L);
-                    }
-                    c1341z.f55065c.mo20712j(j4, (j - c1341z.f55079m) / 1000000.0f, z2, z, c1341z.f55080n.getAndSet(false));
-                    break;
-                }
-                break;
+                TextView textView2 = new TextView(context);
+                textView2.setMaxLines(1);
+                textView2.setLines(1);
+                textView2.setSingleLine(true);
+                textView2.setEllipsize(TextUtils.TruncateAt.END);
+                textView2.setGravity(3);
+                textView2.setTextSize(1, 13.0f);
+                z8e.m33887W(textView2, w7e.f81945r7, fragmentContextView.f53579t0);
+                return textView2;
         }
     }
 }

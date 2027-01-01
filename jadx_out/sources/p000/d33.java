@@ -1,39 +1,67 @@
 package p000;
 
-import android.net.Uri;
-import java.util.Map;
+import java.io.InputStream;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class d33 {
+public final class d33 extends InputStream {
 
     /* renamed from: a */
-    public Uri f11046a;
+    public final z23 f10572a;
 
     /* renamed from: b */
-    public byte f11047b;
-
-    /* renamed from: c */
-    public byte[] f11048c;
+    public final f33 f10573b;
 
     /* renamed from: d */
-    public Map f11049d;
+    public boolean f10575d = false;
 
     /* renamed from: e */
-    public long f11050e;
+    public boolean f10576e = false;
 
-    /* renamed from: f */
-    public long f11051f;
+    /* renamed from: c */
+    public final byte[] f10574c = new byte[1];
 
-    /* renamed from: g */
-    public String f11052g;
+    public d33(z23 z23Var, f33 f33Var) {
+        this.f10572a = z23Var;
+        this.f10573b = f33Var;
+    }
 
-    /* renamed from: h */
-    public byte f11053h;
+    @Override // java.io.InputStream, java.io.Closeable, java.lang.AutoCloseable
+    public final void close() {
+        if (this.f10576e) {
+            return;
+        }
+        this.f10572a.close();
+        this.f10576e = true;
+    }
 
-    /* renamed from: a */
-    public final e33 m4899a() {
-        yqe.m31870l(this.f11046a, "The uri must be set.");
-        return new e33(this.f11046a, this.f11047b, this.f11048c, this.f11049d, this.f11050e, this.f11051f, this.f11052g, this.f11053h);
+    @Override // java.io.InputStream
+    public final int read(byte[] bArr, int i, int i2) {
+        fhh.m7057q(!this.f10576e);
+        boolean z = this.f10575d;
+        z23 z23Var = this.f10572a;
+        if (!z) {
+            z23Var.open(this.f10573b);
+            this.f10575d = true;
+        }
+        int read = z23Var.read(bArr, i, i2);
+        if (read == -1) {
+            return -1;
+        }
+        return read;
+    }
+
+    @Override // java.io.InputStream
+    public final int read(byte[] bArr) {
+        return read(bArr, 0, bArr.length);
+    }
+
+    @Override // java.io.InputStream
+    public final int read() {
+        byte[] bArr = this.f10574c;
+        if (read(bArr, 0, bArr.length) == -1) {
+            return -1;
+        }
+        return bArr[0] & 255;
     }
 }

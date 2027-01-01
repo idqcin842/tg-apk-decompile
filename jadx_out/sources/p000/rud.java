@@ -1,31 +1,39 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-import com.google.android.gms.wearable.ConnectionConfiguration;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class rud extends AbstractC0005a4 {
-    public static final Parcelable.Creator<rud> CREATOR = new ypd((byte) 21);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class rud extends TLMethod {
+    public long hash;
 
-    /* renamed from: a */
-    public final int f64564a;
-
-    /* renamed from: b */
-    public final ConnectionConfiguration f64565b;
-
-    public rud(int i, ConnectionConfiguration connectionConfiguration) {
-        this.f64564a = i;
-        this.f64565b = connectionConfiguration;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        b4d b4dVar;
+        if (i != -1359565892) {
+            b4dVar = i != -617358640 ? null : new d4d();
+        } else {
+            c4d c4dVar = new c4d();
+            c4dVar.auctions = new ArrayList<>();
+            c4dVar.users = new ArrayList<>();
+            c4dVar.chats = new ArrayList<>();
+            b4dVar = c4dVar;
+        }
+        return (b4d) TLObject.TLdeserialize("payments.StarGiftActiveAuctions", b4dVar, inputSerializedData, i, z);
     }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29787q(parcel, 2, 4);
-        parcel.writeInt(this.f64564a);
-        wse.m29781k(parcel, 3, this.f64565b, i);
-        wse.m29789s(parcel, m29788r);
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "payments.getStarGiftActiveAuctions";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1513074355);
+        outputSerializedData.writeInt64(this.hash);
     }
 }

@@ -1,46 +1,34 @@
 package p000;
 
-import p003j$.util.concurrent.ConcurrentHashMap;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.ActionBar.ActionBarPopupWindow$ActionBarPopupWindowLayout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class oj5 implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class oj5 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f49275a;
+    public AbstractC1224e f51013a;
 
     /* renamed from: b */
-    public final /* synthetic */ pj5 f49276b;
+    public boolean f51014b;
 
     /* renamed from: c */
-    public final /* synthetic */ long f49277c;
+    public boolean f51015c;
 
     /* renamed from: d */
-    public final /* synthetic */ long f49278d;
+    public boolean f51016d = true;
 
-    public /* synthetic */ oj5(pj5 pj5Var, long j, long j2, byte b) {
-        this.f49275a = b;
-        this.f49276b = pj5Var;
-        this.f49277c = j;
-        this.f49278d = j2;
-    }
+    /* renamed from: e */
+    public boolean f51017e;
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        switch (this.f49275a) {
-            case 0:
-                pj5 pj5Var = this.f49276b;
-                ConcurrentHashMap concurrentHashMap = pj5Var.f57312h.f73498u;
-                String str = pj5Var.f57305a.f30171e;
-                long j = this.f49277c;
-                long j2 = this.f49278d;
-                concurrentHashMap.put(str, new long[]{j, j2});
-                AbstractC1097nl.m16739e3(new oj5(pj5Var, j, j2, (byte) 1));
-                break;
-            default:
-                ij5 ij5Var = this.f49276b.f57305a;
-                zk7.m32464f(ij5Var.f30181o).m32473k(zk7.f90667Y1, ij5Var.f30171e, Long.valueOf(this.f49277c), Long.valueOf(this.f49278d));
-                break;
-        }
+    /* renamed from: f */
+    public ActionBarPopupWindow$ActionBarPopupWindowLayout f51018f;
+
+    /* renamed from: g */
+    public boolean f51019g;
+
+    public oj5(AbstractC1224e abstractC1224e) {
+        this.f51013a = abstractC1224e;
     }
 }

@@ -1,49 +1,48 @@
 package p000;
 
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.List;
-import p003j$.util.DesugarCollections;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* loaded from: classes.dex */
-public final class god extends end {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class god extends TLMethod {
+    private int flags;
 
-    /* renamed from: c */
-    public static final Class f24608c = DesugarCollections.unmodifiableList(Collections.EMPTY_LIST).getClass();
+    /* renamed from: id */
+    public int f23294id;
+    public int limit;
+    public String offset;
+    public byte[] option;
+    public gub peer;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    @Override // p000.end
-    /* renamed from: b */
-    public final void mo6778b(rjd rjdVar, rjd rjdVar2, long j) {
-        ArrayList arrayList;
-        List list = (List) d0e.m4821l(j, rjdVar2);
-        int size = list.size();
-        List list2 = (List) d0e.m4821l(j, rjdVar);
-        if (list2.isEmpty()) {
-            list2 = list2 instanceof zmd ? new nmd(size) : new ArrayList(size);
-            d0e.m4813d(j, rjdVar, list2);
-        } else {
-            if (f24608c.isAssignableFrom(list2.getClass())) {
-                ArrayList arrayList2 = new ArrayList(list2.size() + size);
-                arrayList2.addAll(list2);
-                arrayList = arrayList2;
-            } else if (list2 instanceof nzd) {
-                nzd nzdVar = (nzd) list2;
-                nmd nmdVar = new nmd(nzdVar.f47403a.size() + size);
-                nmdVar.addAll(nzdVar);
-                arrayList = nmdVar;
-            }
-            d0e.m4813d(j, rjdVar, arrayList);
-            list2 = arrayList;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (b3d) TLObject.TLdeserialize("messages.votesList", 1218005070 != i ? null : new b3d(), inputSerializedData, i, z);
+    }
+
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.getPollVotes";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1200736242);
+        int flag = TLObject.setFlag(this.flags, 1, this.option != null);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.offset != null);
+        this.flags = flag2;
+        outputSerializedData.writeInt32(flag2);
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.f23294id);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeByteArray(this.option);
         }
-        int size2 = list2.size();
-        int size3 = list.size();
-        if (size2 > 0 && size3 > 0) {
-            list2.addAll(list);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeString(this.offset);
         }
-        if (size2 > 0) {
-            list = list2;
-        }
-        d0e.m4813d(j, rjdVar, list);
+        outputSerializedData.writeInt32(this.limit);
     }
 }

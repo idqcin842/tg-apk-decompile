@@ -1,27 +1,41 @@
 package p000;
 
-import org.telegram.tgnet.p005tl.TL_aicompose;
+import android.animation.ValueAnimator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: kc */
 /* loaded from: classes2.dex */
-public final class C0977kc {
+public final /* synthetic */ class C0977kc implements ValueAnimator.AnimatorUpdateListener {
 
     /* renamed from: a */
-    public boolean f36514a;
+    public final /* synthetic */ byte f37004a;
 
     /* renamed from: b */
-    public boolean f36515b;
+    public final /* synthetic */ C1125oc f37005b;
 
-    /* renamed from: c */
-    public String f36516c;
+    public /* synthetic */ C0977kc(C1125oc c1125oc, byte b) {
+        this.f37004a = b;
+        this.f37005b = c1125oc;
+    }
 
-    /* renamed from: d */
-    public TL_aicompose.InputAiComposeTone f36517d;
-
-    /* renamed from: e */
-    public String f36518e;
-
-    /* renamed from: f */
-    public int f36519f;
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+        byte b = this.f37004a;
+        C1125oc c1125oc = this.f37005b;
+        switch (b) {
+            case 0:
+                c1125oc.f50299f = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                c1125oc.invalidate();
+                break;
+            case 1:
+                c1125oc.m18527f(valueAnimator);
+                break;
+            case 2:
+                c1125oc.f50302h = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                break;
+            default:
+                c1125oc.f50309n = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                break;
+        }
+    }
 }

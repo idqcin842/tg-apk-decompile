@@ -1,53 +1,35 @@
 package p000;
 
-import java.util.function.Predicate;
-import org.telegram.tgnet.p005tl.TL_wallet;
-import p003j$.util.function.Predicate$CC;
+import com.google.android.gms.location.LocationRequest;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class n05 implements Predicate {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class n05 implements li5 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f43941a;
+    public LocationRequest f45466a;
+
+    /* renamed from: a */
+    public final void m17273a() {
+        this.f45466a.f9277c = 1000L;
+    }
 
     /* renamed from: b */
-    public final /* synthetic */ TL_wallet.tonConnectSession f43942b;
-
-    public /* synthetic */ n05(TL_wallet.tonConnectSession tonconnectsession, byte b) {
-        this.f43941a = b;
-        this.f43942b = tonconnectsession;
-    }
-
-    public final /* synthetic */ Predicate and(Predicate predicate) {
-        byte b = this.f43941a;
-        return Predicate$CC.$default$and(this, predicate);
-    }
-
-    public final /* synthetic */ Predicate negate() {
-        byte b = this.f43941a;
-        return Predicate$CC.$default$negate(this);
-    }
-
-    /* renamed from: or */
-    public final /* synthetic */ Predicate m16037or(Predicate predicate) {
-        byte b = this.f43941a;
-        return Predicate$CC.$default$or(this, predicate);
-    }
-
-    @Override // java.util.function.Predicate
-    public final boolean test(Object obj) {
-        TL_wallet.tonConnectSession tonconnectsession = (TL_wallet.tonConnectSession) obj;
-        switch (this.f43941a) {
-            case 0:
-                if (tonconnectsession.f50510id == this.f43942b.f50510id) {
-                }
-                break;
-            default:
-                if (tonconnectsession.f50510id == this.f43942b.f50510id) {
-                }
-                break;
+    public final void m17274b() {
+        LocationRequest locationRequest = this.f45466a;
+        long j = locationRequest.f9277c;
+        long j2 = locationRequest.f9276b;
+        if (j == j2 / 6) {
+            locationRequest.f9277c = 166L;
         }
-        return false;
+        if (locationRequest.f9283r == j2) {
+            locationRequest.f9283r = 1000L;
+        }
+        locationRequest.f9276b = 1000L;
+    }
+
+    /* renamed from: c */
+    public final void m17275c() {
+        this.f45466a.f9275a = 100;
     }
 }

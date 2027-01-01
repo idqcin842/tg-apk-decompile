@@ -1,34 +1,57 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class s8a implements Runnable {
+import java.util.Comparator;
+import java.util.Iterator;
+import java.util.SortedSet;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f65779a;
-
-    /* renamed from: b */
-    public final /* synthetic */ t8a f65780b;
-
-    public /* synthetic */ s8a(t8a t8aVar, byte b) {
-        this.f65779a = b;
-        this.f65780b = t8aVar;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class s8a extends r8a implements SortedSet {
+    @Override // java.util.SortedSet
+    public final Comparator comparator() {
+        return ((SortedSet) this.f65006a).comparator();
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f65779a;
-        t8a t8aVar = this.f65780b;
-        switch (b) {
-            case 0:
-                if (t8aVar.f69658x) {
-                    t8aVar.m25600d();
-                    break;
-                }
-                break;
-            default:
-                t8aVar.invalidateSelf();
-                break;
+    @Override // java.util.SortedSet
+    public final Object first() {
+        Iterator it = this.f65006a.iterator();
+        it.getClass();
+        bj8 bj8Var = this.f65007b;
+        bj8Var.getClass();
+        while (it.hasNext()) {
+            Object next = it.next();
+            if (bj8Var.apply(next)) {
+                return next;
+            }
         }
+        kp5.m14732m();
+        return null;
+    }
+
+    @Override // java.util.SortedSet
+    public final SortedSet headSet(Object obj) {
+        return new s8a(((SortedSet) this.f65006a).headSet(obj), this.f65007b);
+    }
+
+    @Override // java.util.SortedSet
+    public final Object last() {
+        SortedSet sortedSet = (SortedSet) this.f65006a;
+        while (true) {
+            Object last = sortedSet.last();
+            if (this.f65007b.apply(last)) {
+                return last;
+            }
+            sortedSet = sortedSet.headSet(last);
+        }
+    }
+
+    @Override // java.util.SortedSet
+    public final SortedSet subSet(Object obj, Object obj2) {
+        return new s8a(((SortedSet) this.f65006a).subSet(obj, obj2), this.f65007b);
+    }
+
+    @Override // java.util.SortedSet
+    public final SortedSet tailSet(Object obj) {
+        return new s8a(((SortedSet) this.f65006a).tailSet(obj), this.f65007b);
     }
 }

@@ -1,15 +1,30 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public enum isb extends vsb {
-    public isb() {
-        super("Rawtext", 4);
+public final class isb extends hsb {
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputDocumentFileLocation";
     }
 
-    @Override // p000.vsb
-    /* renamed from: c */
-    public final void mo1735c(fqb fqbVar, fh1 fh1Var) {
-        vsb.m28570d(fqbVar, fh1Var, this, vsb.f77755y);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.f27989id = inputSerializedData.readInt64(z);
+        this.access_hash = inputSerializedData.readInt64(z);
+        this.file_reference = inputSerializedData.readByteArray(z);
+        this.thumb_size = inputSerializedData.readString(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1160743548);
+        outputSerializedData.writeInt64(this.f27989id);
+        outputSerializedData.writeInt64(this.access_hash);
+        outputSerializedData.writeByteArray(this.file_reference);
+        outputSerializedData.writeString(this.thumb_size);
     }
 }

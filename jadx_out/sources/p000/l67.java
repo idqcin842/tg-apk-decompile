@@ -1,102 +1,97 @@
 package p000;
 
-import android.text.style.CharacterStyle;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
+import java.util.ArrayList;
 import org.telegram.tgnet.TLObject;
 import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
 public final /* synthetic */ class l67 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f38528a;
+    public final /* synthetic */ byte f39771a = 0;
 
     /* renamed from: b */
-    public final /* synthetic */ boolean f38529b;
+    public final /* synthetic */ ra7 f39772b;
 
     /* renamed from: c */
-    public final /* synthetic */ boolean f38530c;
+    public final /* synthetic */ TLObject f39773c;
 
     /* renamed from: d */
-    public final /* synthetic */ vk7 f38531d;
+    public final /* synthetic */ long f39774d;
 
-    /* renamed from: e */
-    public final /* synthetic */ Object f38532e;
-
-    /* renamed from: f */
-    public final /* synthetic */ Object f38533f;
-
-    /* renamed from: h */
-    public final /* synthetic */ Object f38534h;
-
-    /* renamed from: n */
-    public final /* synthetic */ Object f38535n;
-
-    /* renamed from: r */
-    public final /* synthetic */ Object f38536r;
-
-    public /* synthetic */ l67(vk7 vk7Var, Object obj, Object obj2, Object obj3, Object obj4, boolean z, boolean z2, Object obj5, byte b) {
-        this.f38528a = b;
-        this.f38531d = vk7Var;
-        this.f38532e = obj;
-        this.f38533f = obj2;
-        this.f38534h = obj3;
-        this.f38535n = obj4;
-        this.f38529b = z;
-        this.f38530c = z2;
-        this.f38536r = obj5;
+    public /* synthetic */ l67(ra7 ra7Var, long j, TLObject tLObject) {
+        this.f39772b = ra7Var;
+        this.f39774d = j;
+        this.f39773c = tLObject;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        byte b = this.f38528a;
-        Object obj = this.f38536r;
-        boolean z = this.f38530c;
-        boolean z2 = this.f38529b;
-        Object obj2 = this.f38535n;
-        Object obj3 = this.f38534h;
-        Object obj4 = this.f38533f;
-        Object obj5 = this.f38532e;
-        vk7 vk7Var = this.f38531d;
+        byte b = this.f39771a;
+        long j = this.f39774d;
+        TLObject tLObject = this.f39773c;
+        ra7 ra7Var = this.f39772b;
         switch (b) {
             case 0:
-                d97 d97Var = (d97) vk7Var;
-                TLRPC.TL_error tL_error = (TLRPC.TL_error) obj4;
-                AbstractC1227e abstractC1227e = (AbstractC1227e) obj3;
-                TLObject tLObject = (TLObject) obj2;
-                TLRPC.InputUser inputUser = (TLRPC.InputUser) obj;
-                if (((p87) obj5) == null) {
-                    AbstractC1579tj.m25867c0(d97Var.currentAccount, tL_error, abstractC1227e, tLObject, Boolean.valueOf(z2 && !z));
-                }
-                if (z2 && (inputUser instanceof TLRPC.TL_inputUserSelf)) {
-                    d97Var.getNotificationCenter().m32473k(2, Integer.valueOf(TLObject.FLAG_13));
+                ra7Var.f65564p0.m13140l(j);
+                if (tLObject != null) {
+                    o1d o1dVar = (o1d) tLObject;
+                    c7c c7cVar = o1dVar.settings;
+                    ra7Var.m25805q4(o1dVar.users, false);
+                    ra7Var.m25764j4(o1dVar.chats, false);
+                    ra7Var.m25633N4(j, c7cVar);
                     break;
                 }
                 break;
             default:
-                vr1 vr1Var = (vr1) vk7Var;
-                String str = (String) obj5;
-                CharacterStyle characterStyle = (CharacterStyle) obj4;
-                w07 w07Var = (w07) obj3;
-                g92 g92Var = (g92) obj2;
-                ns0 ns0Var = (ns0) obj;
-                if (!str.startsWith("video?")) {
-                    if (z2 && !z) {
-                        ns0Var.run();
-                        vr1Var.getParentActivity();
-                        kx0.m14485p(str);
-                        break;
-                    } else {
-                        vr1Var.m28242Y9(w07Var, false, false);
-                        ns0Var.run();
-                        vr1Var.m28382oa(characterStyle, str, false, g92Var, w07Var);
-                        break;
-                    }
+                o5d o5dVar = (o5d) tLObject;
+                ioc m25713b2 = ra7Var.m25713b2(Long.valueOf(ra7Var.getUserConfig().m27344e()));
+                if (m25713b2 == null) {
+                    m25713b2 = ra7Var.getUserConfig().m27345f();
+                    ra7Var.m25800p4(m25713b2, false, false);
                 } else {
-                    vr1Var.m28360m6(characterStyle, false, w07Var, g92Var);
+                    ra7Var.getUserConfig().m27357v(m25713b2);
+                }
+                if (m25713b2 != null) {
+                    ArrayList arrayList = new ArrayList();
+                    arrayList.add(m25713b2);
+                    ra7Var.getMessagesStorage().m10530r1(arrayList, null, false, true);
+                    if (o5dVar.photo instanceof TLRPC.TL_photo) {
+                        TLRPC.TL_userProfilePhoto tL_userProfilePhoto = new TLRPC.TL_userProfilePhoto();
+                        m25713b2.photo = tL_userProfilePhoto;
+                        tL_userProfilePhoto.has_video = !o5dVar.photo.video_sizes.isEmpty();
+                        TLRPC.UserProfilePhoto userProfilePhoto = m25713b2.photo;
+                        TLRPC.Photo photo = o5dVar.photo;
+                        userProfilePhoto.photo_id = photo.f52125id;
+                        userProfilePhoto.photo_small = q94.m24569y(photo.sizes, xm7.f86689e2, false, null, false).location;
+                        m25713b2.photo.photo_big = q94.m24569y(o5dVar.photo.sizes, 800, false, null, false).location;
+                        m25713b2.photo.dc_id = o5dVar.photo.dc_id;
+                    } else {
+                        m25713b2.photo = new TLRPC.TL_userProfilePhotoEmpty();
+                    }
+                    joc m25719c2 = ra7Var.m25719c2(j);
+                    if (m25719c2 != null) {
+                        m25719c2.profile_photo = o5dVar.photo;
+                        ra7Var.getMessagesStorage().m10527q2(m25719c2, false);
+                    }
+                    ra7Var.getUserConfig().m27345f().photo = m25713b2.photo;
+                    ra7Var.m25800p4(m25713b2, false, false);
+                    ra7Var.getNotificationCenter().m32101k(49, new Object[0]);
+                    xm7 notificationCenter = ra7Var.getNotificationCenter();
+                    int i = ra7.f65311A5;
+                    notificationCenter.m32101k(2, Integer.valueOf(ra7.f65311A5));
+                    ra7Var.getNotificationCenter().m32101k(2, 2);
+                    ra7Var.getUserConfig().m27356u(true);
                     break;
                 }
+                break;
         }
+    }
+
+    public /* synthetic */ l67(ra7 ra7Var, TLObject tLObject, long j) {
+        this.f39772b = ra7Var;
+        this.f39773c = tLObject;
+        this.f39774d = j;
     }
 }

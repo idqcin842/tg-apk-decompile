@@ -1,40 +1,61 @@
 package p000;
 
-import android.hardware.display.DisplayManager;
-import android.view.Choreographer;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
+import org.telegram.tgnet.p005tl.TL_stars;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class abc implements DisplayManager.DisplayListener {
-
-    /* renamed from: a */
-    public final Choreographer f1340a;
-
-    /* renamed from: b */
-    public final DisplayManager f1341b;
-
-    /* renamed from: c */
-    public volatile long f1342c = -9223372036854775807L;
-
-    /* renamed from: d */
-    public volatile long f1343d = -9223372036854775807L;
-
-    public abc(Choreographer choreographer, DisplayManager displayManager) {
-        this.f1340a = choreographer;
-        this.f1341b = displayManager;
-    }
-
-    /* renamed from: a */
-    public abstract void mo727a();
-
-    /* renamed from: b */
-    public abstract void mo728b();
-
-    @Override // android.hardware.display.DisplayManager.DisplayListener
-    public final void onDisplayAdded(int i) {
-    }
-
-    @Override // android.hardware.display.DisplayManager.DisplayListener
-    public final void onDisplayRemoved(int i) {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class abc extends wac {
+    @Override // p000.wac, org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z) & (-1835009);
+        this.flags = readInt32;
+        this.name_hidden = TLObject.hasFlag(readInt32, 1);
+        this.unsaved = TLObject.hasFlag(this.flags, 32);
+        this.refunded = TLObject.hasFlag(this.flags, 512);
+        this.can_upgrade = TLObject.hasFlag(this.flags, 1024);
+        this.pinned_to_top = TLObject.hasFlag(this.flags, TLObject.FLAG_12);
+        this.upgrade_separate = TLObject.hasFlag(this.flags, 131072);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.from_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        this.date = inputSerializedData.readInt32(z);
+        this.gift = TL_stars.StarGift.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.message = TLRPC.TL_textWithEntities.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.msg_id = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 2048)) {
+            this.saved_id = inputSerializedData.readInt64(z);
+        }
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.convert_stars = inputSerializedData.readInt64(z);
+        }
+        if (TLObject.hasFlag(this.flags, 64)) {
+            this.upgrade_stars = inputSerializedData.readInt64(z);
+        }
+        if (TLObject.hasFlag(this.flags, 128)) {
+            this.can_export_at = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 256)) {
+            this.transfer_stars = inputSerializedData.readInt64(z);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
+            this.can_transfer_at = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_14)) {
+            this.can_resell_at = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 32768)) {
+            this.collection_id = Vector.deserializeInt(inputSerializedData, z);
+        }
+        if (TLObject.hasFlag(this.flags, 65536)) {
+            this.prepaid_upgrade_hash = inputSerializedData.readString(z);
+        }
     }
 }

@@ -1,66 +1,39 @@
 package p000;
 
-import java.util.ArrayList;
-import org.telegram.tgnet.ConnectionsManager;
-import org.telegram.tgnet.TLRPC;
+import android.graphics.drawable.Drawable;
+import android.view.View;
+import org.telegram.messenger.ImageReceiver;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class v29 {
+public final class v29 extends ImageReceiver {
 
-    /* renamed from: a */
-    public final int f75047a;
+    /* renamed from: Q1 */
+    public final /* synthetic */ byte f77379Q1;
 
-    /* renamed from: b */
-    public final TLRPC.InputPeer f75048b;
-
-    /* renamed from: c */
-    public final int f75049c;
-
-    /* renamed from: d */
-    public final byte[] f75050d;
-
-    /* renamed from: e */
-    public final i19 f75051e;
-
-    /* renamed from: f */
-    public final v8c f75052f;
-
-    /* renamed from: g */
-    public String f75053g;
-
-    /* renamed from: h */
-    public boolean f75054h;
-
-    /* renamed from: i */
-    public boolean f75055i;
-
-    /* renamed from: j */
-    public final ArrayList f75056j = new ArrayList();
-
-    public v29(int i, TLRPC.InputPeer inputPeer, int i2, byte[] bArr, i19 i19Var, v8c v8cVar) {
-        this.f75047a = i;
-        this.f75048b = inputPeer;
-        this.f75049c = i2;
-        this.f75050d = bArr;
-        this.f75051e = i19Var;
-        this.f75052f = v8cVar;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ v29(View view, byte b) {
+        super(view);
+        this.f77379Q1 = b;
     }
 
-    /* renamed from: a */
-    public final void m27278a() {
-        if (this.f75054h || this.f75055i) {
-            return;
+    @Override // org.telegram.messenger.ImageReceiver
+    /* renamed from: f0 */
+    public final boolean mo16907f0(Drawable drawable, String str, int i, boolean z, int i2) {
+        switch (this.f77379Q1) {
+            case 0:
+                if (drawable instanceof u09) {
+                    ((u09) drawable).m28421J(0, false, true);
+                }
+                return super.mo16907f0(drawable, str, i, z, i2);
+            default:
+                boolean mo16907f0 = super.mo16907f0(drawable, str, i, z, i2);
+                if (mo16907f0 && (drawable instanceof u09)) {
+                    u09 u09Var = (u09) drawable;
+                    u09Var.m28421J(0, false, true);
+                    u09Var.stop();
+                }
+                return mo16907f0;
         }
-        byte b = 1;
-        this.f75055i = true;
-        TLRPC.TL_messages_getPollVotes tL_messages_getPollVotes = new TLRPC.TL_messages_getPollVotes();
-        String str = this.f75053g;
-        tL_messages_getPollVotes.limit = str != null ? 10 : 15;
-        tL_messages_getPollVotes.peer = this.f75048b;
-        tL_messages_getPollVotes.f50373id = this.f75049c;
-        tL_messages_getPollVotes.option = this.f75050d;
-        tL_messages_getPollVotes.offset = str;
-        ConnectionsManager.getInstance(this.f75047a).sendRequestTyped(tL_messages_getPollVotes, new ExecutorC1125oc((byte) 0), new q29(this, b));
     }
 }

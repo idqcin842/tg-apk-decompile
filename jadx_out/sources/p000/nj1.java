@@ -1,140 +1,140 @@
 package p000;
 
-import android.animation.ValueAnimator;
-import android.view.View;
-import android.view.WindowManager;
-import android.widget.ImageView;
 import java.util.ArrayList;
-import org.telegram.p006ui.Components.ChatActivityEnterView;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class nj1 implements ValueAnimator.AnimatorUpdateListener {
+public final /* synthetic */ class nj1 implements g29 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f45881a;
+    public final /* synthetic */ byte f47204a;
 
     /* renamed from: b */
-    public final /* synthetic */ float f45882b;
+    public final /* synthetic */ pr1 f47205b;
 
     /* renamed from: c */
-    public final /* synthetic */ Object f45883c;
+    public final /* synthetic */ boolean f47206c;
 
-    public /* synthetic */ nj1(Object obj, float f, byte b) {
-        this.f45881a = b;
-        this.f45883c = obj;
-        this.f45882b = f;
+    /* renamed from: d */
+    public final /* synthetic */ h27 f47207d;
+
+    public /* synthetic */ nj1(pr1 pr1Var, boolean z, h27 h27Var, byte b) {
+        this.f47204a = b;
+        this.f47205b = pr1Var;
+        this.f47206c = z;
+        this.f47207d = h27Var;
     }
 
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        byte b = this.f45881a;
-        float f = this.f45882b;
-        Object obj = this.f45883c;
+    @Override // p000.g29
+    /* renamed from: g */
+    public final void mo7624g(long j, c4c c4cVar) {
+        byte b = this.f47204a;
+        byte b2 = 0;
+        h27 h27Var = this.f47207d;
+        boolean z = this.f47206c;
         switch (b) {
             case 0:
-                vr1 vr1Var = (vr1) obj;
-                float floatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                vr1Var.f77094Z8 = floatValue;
-                vr1Var.f77154d9 = floatValue / f;
-                View view = vr1Var.fragmentView;
-                if (view != null) {
-                    view.invalidate();
+                final pr1 pr1Var = this.f47205b;
+                pr1Var.getClass();
+                if (c4cVar != null && c4cVar.reaction != null && j != pr1Var.getUserConfig().m27344e() && z) {
+                    final ArrayList arrayList = new ArrayList(1);
+                    arrayList.add(h27Var);
+                    TLObject m25738f2 = pr1Var.getMessagesController().m25738f2(j);
+                    final ArrayList arrayList2 = new ArrayList(1);
+                    arrayList2.add(m25738f2);
+                    final TLRPC.ChannelParticipant[] channelParticipantArr = new TLRPC.ChannelParticipant[1];
+                    sfd sfdVar = new sfd();
+                    sfdVar.channel = ra7.m25526k1(pr1Var.f60540e);
+                    sfdVar.participant = ra7.m25534r1(m25738f2);
+                    final byte b3 = 0;
+                    pr1Var.getConnectionsManager().sendRequestTyped(sfdVar, new ExecutorC0388hc(b2), new mwe() { // from class: ml1
+                        @Override // p000.mwe
+                        /* renamed from: a */
+                        public final void mo80a(Object obj, Object obj2) {
+                            switch (b3) {
+                                case 0:
+                                    dvc dvcVar = (dvc) obj;
+                                    pr1 pr1Var2 = pr1Var;
+                                    TLRPC.ChannelParticipant[] channelParticipantArr2 = channelParticipantArr;
+                                    if (dvcVar != null) {
+                                        pr1Var2.getMessagesController().m25805q4(dvcVar.users, false);
+                                        pr1Var2.getMessagesController().m25764j4(dvcVar.chats, false);
+                                        channelParticipantArr2[0] = dvcVar.participant;
+                                    } else {
+                                        pr1Var2.getClass();
+                                    }
+                                    new mb3(pr1Var2, pr1Var2.f60540e, arrayList, arrayList2, channelParticipantArr2, pr1Var2.f60606i7, (int) pr1Var2.mo9327d(), pr1Var2.f60631k4, true, new RunnableC1126od((byte) 10)).show();
+                                    break;
+                                default:
+                                    dvc dvcVar2 = (dvc) obj;
+                                    pr1 pr1Var3 = pr1Var;
+                                    TLRPC.ChannelParticipant[] channelParticipantArr3 = channelParticipantArr;
+                                    if (dvcVar2 != null) {
+                                        pr1Var3.getMessagesController().m25805q4(dvcVar2.users, false);
+                                        pr1Var3.getMessagesController().m25764j4(dvcVar2.chats, false);
+                                        channelParticipantArr3[0] = dvcVar2.participant;
+                                    }
+                                    new mb3(pr1Var3, pr1Var3.f60540e, arrayList, arrayList2, channelParticipantArr3, pr1Var3.f60606i7, (int) pr1Var3.mo9327d(), pr1Var3.f60631k4, true, new RunnableC1126od((byte) 10)).show();
+                                    break;
+                            }
+                        }
+                    });
+                    pr1Var.m23721T5(true);
                     break;
                 }
                 break;
-            case 1:
-                ChatActivityEnterView chatActivityEnterView = (ChatActivityEnterView) obj;
-                int i = ChatActivityEnterView.f50903W7;
-                float floatValue2 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                ou1 ou1Var = chatActivityEnterView.f50946F0;
-                if (ou1Var != null) {
-                    ou1Var.setAlpha(1.0f - floatValue2);
-                }
-                mt1 mt1Var = chatActivityEnterView.f51022N4;
-                float m16687U1 = AbstractC1097nl.m16687U1(1.0f, 0.6f, floatValue2);
-                mt1Var.getClass();
-                ChatActivityEnterView chatActivityEnterView2 = mt1Var.f43328b;
-                chatActivityEnterView2.f51188h = m16687U1;
-                chatActivityEnterView2.m19045v2();
-                mt1 mt1Var2 = chatActivityEnterView.f51040P4;
-                mt1Var2.getClass();
-                ChatActivityEnterView chatActivityEnterView3 = mt1Var2.f43328b;
-                chatActivityEnterView3.f51237n = (1.0f - floatValue2) * f;
-                chatActivityEnterView3.m19045v2();
-                break;
-            case 2:
-                float floatValue3 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                ChatActivityEnterView chatActivityEnterView4 = (ChatActivityEnterView) ((C1567t7) obj).f69562c;
-                mt1 mt1Var3 = chatActivityEnterView4.f51022N4;
-                float m16687U12 = AbstractC1097nl.m16687U1(0.6f, 1.0f, floatValue3);
-                mt1Var3.getClass();
-                ChatActivityEnterView chatActivityEnterView5 = mt1Var3.f43328b;
-                chatActivityEnterView5.f51188h = m16687U12;
-                chatActivityEnterView5.m19045v2();
-                mt1 mt1Var4 = chatActivityEnterView4.f51040P4;
-                mt1Var4.getClass();
-                ChatActivityEnterView chatActivityEnterView6 = mt1Var4.f43328b;
-                chatActivityEnterView6.f51237n = f * floatValue3;
-                chatActivityEnterView6.m19045v2();
-                break;
-            case 3:
-                ((i42) obj).f28877Q.setTranslationY(AbstractC1097nl.m16687U1(f, 0.0f, ((Float) valueAnimator.getAnimatedValue()).floatValue()));
-                break;
-            case 4:
-                ArrayList arrayList = (ArrayList) obj;
-                float floatValue4 = 1.0f - ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                for (int i2 = 0; i2 < arrayList.size(); i2++) {
-                    View view2 = (View) arrayList.get(i2);
-                    if (view2 != null) {
-                        view2.setTranslationY(f * floatValue4);
+            default:
+                if (c4cVar != null && c4cVar.reaction != null) {
+                    final pr1 pr1Var2 = this.f47205b;
+                    if (j != pr1Var2.getUserConfig().m27344e() && z) {
+                        final ArrayList arrayList3 = new ArrayList(1);
+                        arrayList3.add(h27Var);
+                        TLObject m25738f22 = pr1Var2.getMessagesController().m25738f2(j);
+                        final ArrayList arrayList4 = new ArrayList(1);
+                        arrayList4.add(m25738f22);
+                        final TLRPC.ChannelParticipant[] channelParticipantArr2 = new TLRPC.ChannelParticipant[1];
+                        sfd sfdVar2 = new sfd();
+                        sfdVar2.channel = ra7.m25526k1(pr1Var2.f60540e);
+                        sfdVar2.participant = ra7.m25534r1(m25738f22);
+                        final byte b4 = 1;
+                        pr1Var2.getConnectionsManager().sendRequestTyped(sfdVar2, new ExecutorC0388hc(b2), new mwe() { // from class: ml1
+                            @Override // p000.mwe
+                            /* renamed from: a */
+                            public final void mo80a(Object obj, Object obj2) {
+                                switch (b4) {
+                                    case 0:
+                                        dvc dvcVar = (dvc) obj;
+                                        pr1 pr1Var22 = pr1Var2;
+                                        TLRPC.ChannelParticipant[] channelParticipantArr22 = channelParticipantArr2;
+                                        if (dvcVar != null) {
+                                            pr1Var22.getMessagesController().m25805q4(dvcVar.users, false);
+                                            pr1Var22.getMessagesController().m25764j4(dvcVar.chats, false);
+                                            channelParticipantArr22[0] = dvcVar.participant;
+                                        } else {
+                                            pr1Var22.getClass();
+                                        }
+                                        new mb3(pr1Var22, pr1Var22.f60540e, arrayList3, arrayList4, channelParticipantArr22, pr1Var22.f60606i7, (int) pr1Var22.mo9327d(), pr1Var22.f60631k4, true, new RunnableC1126od((byte) 10)).show();
+                                        break;
+                                    default:
+                                        dvc dvcVar2 = (dvc) obj;
+                                        pr1 pr1Var3 = pr1Var2;
+                                        TLRPC.ChannelParticipant[] channelParticipantArr3 = channelParticipantArr2;
+                                        if (dvcVar2 != null) {
+                                            pr1Var3.getMessagesController().m25805q4(dvcVar2.users, false);
+                                            pr1Var3.getMessagesController().m25764j4(dvcVar2.chats, false);
+                                            channelParticipantArr3[0] = dvcVar2.participant;
+                                        }
+                                        new mb3(pr1Var3, pr1Var3.f60540e, arrayList3, arrayList4, channelParticipantArr3, pr1Var3.f60606i7, (int) pr1Var3.mo9327d(), pr1Var3.f60631k4, true, new RunnableC1126od((byte) 10)).show();
+                                        break;
+                                }
+                            }
+                        });
+                        pr1Var2.m23721T5(true);
+                        break;
                     }
                 }
-                break;
-            case 5:
-                lh4 lh4Var = (lh4) obj;
-                WindowManager.LayoutParams layoutParams = lh4Var.f39415f;
-                float floatValue5 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                lh4Var.f39392E = floatValue5;
-                layoutParams.x = (int) floatValue5;
-                lh4Var.f39419j.setAlpha((1.0f - valueAnimator.getAnimatedFraction()) * f);
-                lh4Var.m14907v();
-                break;
-            case 6:
-                ((pf8) obj).f57003S.setTranslationY(AbstractC1097nl.m16687U1(f, 0.0f, ((Float) valueAnimator.getAnimatedValue()).floatValue()));
-                break;
-            case 7:
-                uu8 uu8Var = (uu8) obj;
-                float floatValue6 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                float m16687U13 = AbstractC1097nl.m16687U1(0.0f, f, floatValue6);
-                uu8Var.f74331a.setTranslationX(m16687U13);
-                uu8Var.f74332b.setTranslationX(m16687U13);
-                ImageView imageView = uu8Var.f74333c;
-                imageView.setTranslationX(m16687U13);
-                yd2 yd2Var = uu8Var.f74336f;
-                yd2Var.setTranslationX((s76.f65639a0 ? AbstractC1097nl.m16645M(32.0f) : -AbstractC1097nl.m16645M(32.0f)) + m16687U13);
-                float f2 = (floatValue6 * 0.5f) + 0.5f;
-                yd2Var.setScaleX(f2);
-                yd2Var.setScaleY(f2);
-                yd2Var.setAlpha(floatValue6);
-                float f3 = 1.0f - floatValue6;
-                float f4 = (f3 * 0.5f) + 0.5f;
-                imageView.setScaleX(f4);
-                imageView.setScaleY(f4);
-                imageView.setAlpha(f3);
-                break;
-            case 8:
-                hlc hlcVar = (hlc) obj;
-                hlcVar.getClass();
-                hlcVar.f27461R = ((((Float) valueAnimator.getAnimatedValue()).floatValue() * 240.0f) + f) % 360.0f;
-                hlcVar.f27470a.invalidate();
-                break;
-            default:
-                tpc tpcVar = (tpc) obj;
-                float floatValue7 = 1.0f - ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                tpcVar.f71120c = tpcVar.m26046c();
-                tpcVar.f71121d = f * floatValue7;
-                tpcVar.f71127s = floatValue7 > 0.0f;
                 break;
         }
     }

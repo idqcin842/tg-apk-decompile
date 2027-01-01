@@ -1,278 +1,457 @@
-.class public abstract Lds1;
-.super Landroid/widget/FrameLayout;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lds1;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Lkk;
+.implements Lvx5;
+.implements Lwqe;
 
 
 # instance fields
-.field public final a:Lcs1;
+.field public final synthetic a:Ljava/lang/Object;
 
-.field public final b:Ljh5;
+.field public final synthetic b:Z
 
-.field public c:Landroid/view/View;
+.field public final synthetic c:Ltm7;
 
-.field public d:I
+.field public final synthetic d:Ljava/lang/Object;
 
-.field public e:Z
+.field public final synthetic e:Ljava/lang/Object;
+
+.field public final synthetic f:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Ljh5;Landroid/os/Bundle;)V
+.method public synthetic constructor <init>(Lorg/telegram/ui/Components/ChatActivityEnterView;Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/String;Ljava/lang/Object;Ld27;Z)V
+    .locals 0
+
+    .line 17
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lds1;->c:Ltm7;
+
+    iput-object p2, p0, Lds1;->d:Ljava/lang/Object;
+
+    iput-object p3, p0, Lds1;->a:Ljava/lang/Object;
+
+    iput-object p4, p0, Lds1;->e:Ljava/lang/Object;
+
+    iput-object p5, p0, Lds1;->f:Ljava/lang/Object;
+
+    iput-boolean p6, p0, Lds1;->b:Z
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lorg/telegram/ui/ProfileActivity;[Ljava/lang/String;[ZLjava/lang/String;ZLwu;)V
+    .locals 0
+
+    .line 18
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lds1;->c:Ltm7;
+
+    iput-object p2, p0, Lds1;->d:Ljava/lang/Object;
+
+    iput-object p3, p0, Lds1;->e:Ljava/lang/Object;
+
+    iput-object p4, p0, Lds1;->a:Ljava/lang/Object;
+
+    iput-boolean p5, p0, Lds1;->b:Z
+
+    iput-object p6, p0, Lds1;->f:Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lpr1;Lh27;Lh6a;Lorg/telegram/tgnet/tl/TL_keyboard$KeyboardButtonProto;Lorg/telegram/ui/TwoStepVerificationActivity;Z)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    const/4 p1, 0x1
+    iput-object p3, p0, Lds1;->c:Ltm7;
 
     .line 5
-    iput-boolean p1, p0, Lds1;->e:Z
-
     .line 6
+    iput-boolean p6, p0, Lds1;->b:Z
+
     .line 7
-    iput-object p2, p0, Lds1;->b:Ljh5;
-
     .line 8
+    iput-object p2, p0, Lds1;->d:Ljava/lang/Object;
+
     .line 9
-    new-instance p2, Lcs1;
-
     .line 10
-    .line 11
-    invoke-direct {p2, p0, p3}, Lcs1;-><init>(Lds1;Landroid/os/Bundle;)V
+    iput-object p4, p0, Lds1;->a:Ljava/lang/Object;
 
+    .line 11
     .line 12
+    iput-object p5, p0, Lds1;->e:Ljava/lang/Object;
+
     .line 13
     .line 14
-    iput-object p2, p0, Lds1;->a:Lcs1;
+    iput-object p1, p0, Lds1;->f:Ljava/lang/Object;
 
     .line 15
     .line 16
-    iput-boolean p1, p2, Lvr1;->ob:Z
-
-    .line 17
-    .line 18
     return-void
 .end method
 
 
 # virtual methods
-.method public a()V
-    .locals 4
+.method public final a(Ljava/lang/String;)V
+    .locals 6
 
     .line 1
-    iget-object v0, p0, Lds1;->a:Lcs1;
+    iget-object v0, p0, Lds1;->c:Ltm7;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lvr1;->onFragmentCreate()Z
+    check-cast v0, Lorg/telegram/ui/ProfileActivity;
 
     .line 4
     .line 5
-    .line 6
-    move-result v1
+    iget-object v1, p0, Lds1;->d:Ljava/lang/Object;
 
+    .line 6
     .line 7
-    if-eqz v1, :cond_3
+    check-cast v1, [Ljava/lang/String;
 
     .line 8
     .line 9
-    iget-object v1, v0, Lorg/telegram/ui/ActionBar/e;->fragmentView:Landroid/view/View;
+    iget-object v2, p0, Lds1;->e:Ljava/lang/Object;
 
     .line 10
     .line 11
-    iput-object v1, p0, Lds1;->c:Landroid/view/View;
+    check-cast v2, [Z
 
     .line 12
     .line 13
-    iget-object v1, p0, Lds1;->b:Ljh5;
+    iget-object v3, p0, Lds1;->a:Ljava/lang/Object;
 
     .line 14
     .line 15
-    invoke-virtual {v0, v1}, Lorg/telegram/ui/ActionBar/e;->setParentLayout(Ljh5;)V
+    check-cast v3, Ljava/lang/String;
 
     .line 16
     .line 17
+    iget-object v4, p0, Lds1;->f:Ljava/lang/Object;
+
     .line 18
-    iget-object v1, p0, Lds1;->c:Landroid/view/View;
-
     .line 19
+    check-cast v4, Lwu;
+
     .line 20
-    if-nez v1, :cond_0
-
     .line 21
+    sget-object v5, Lorg/telegram/ui/ProfileActivity;->o7:Landroid/graphics/RectF;
+
     .line 22
-    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
     .line 23
-    .line 24
-    .line 25
-    move-result-object v1
+    const/4 v5, 0x0
 
+    .line 24
+    aput-object p1, v1, v5
+
+    .line 25
     .line 26
-    invoke-virtual {v0, v1}, Lvr1;->createView(Landroid/content/Context;)Landroid/view/View;
+    if-eqz p1, :cond_4
 
     .line 27
     .line 28
+    invoke-virtual {p1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
     .line 29
-    move-result-object v1
-
     .line 30
-    iput-object v1, p0, Lds1;->c:Landroid/view/View;
-
     .line 31
+    move-result v1
+
     .line 32
-    goto :goto_0
+    if-eqz v1, :cond_0
 
     .line 33
-    :cond_0
-    invoke-virtual {v1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
     .line 34
+    const-string v1, "und"
+
     .line 35
     .line 36
-    move-result-object v1
+    invoke-virtual {p1, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     .line 37
-    check-cast v1, Landroid/view/ViewGroup;
-
     .line 38
     .line 39
-    if-eqz v1, :cond_1
+    move-result v1
 
     .line 40
-    .line 41
-    invoke-virtual {v0}, Lvr1;->onRemoveFromParent()V
+    if-eqz v1, :cond_4
 
+    .line 41
     .line 42
+    :cond_0
+    iget-boolean p0, p0, Lds1;->b:Z
+
     .line 43
     .line 44
-    iget-object v2, p0, Lds1;->c:Landroid/view/View;
+    if-eqz p0, :cond_1
 
     .line 45
     .line 46
-    invoke-virtual {v1, v2}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+    invoke-static {}, Lec9;->j0()Ljava/util/HashSet;
 
     .line 47
     .line 48
     .line 49
-    :cond_1
-    :goto_0
-    iget-object v1, v0, Lvr1;->A0:Lrn1;
+    move-result-object p0
 
     .line 50
-    .line 51
-    if-eqz v1, :cond_2
+    invoke-virtual {p0, p1}, Ljava/util/HashSet;->contains(Ljava/lang/Object;)Z
 
+    .line 51
     .line 52
     .line 53
-    iget v2, p0, Lds1;->d:I
+    move-result p0
 
     .line 54
+    if-eqz p0, :cond_3
+
     .line 55
-    if-eqz v2, :cond_2
-
     .line 56
-    .line 57
-    const/4 v3, 0x0
+    :cond_1
+    iget-object p0, v0, Lorg/telegram/ui/ProfileActivity;->I2:Lkjb;
 
+    .line 57
     .line 58
-    invoke-virtual {v1, v3, v2, v3, v3}, Landroid/view/View;->setPadding(IIII)V
+    if-eqz p0, :cond_4
 
     .line 59
     .line 60
-    .line 61
-    :cond_2
-    invoke-virtual {v0}, Lvr1;->Ga()V
+    iget-boolean v0, p0, Lkjb;->has_link:Z
 
+    .line 61
     .line 62
+    if-nez v0, :cond_2
+
     .line 63
     .line 64
-    iget-object v1, p0, Lds1;->c:Landroid/view/View;
+    invoke-static {p0}, Lia2;->t0(Lkjb;)Z
 
     .line 65
     .line 66
-    const/4 v2, -0x1
-
     .line 67
-    const/high16 v3, -0x40800000    # -1.0f
+    move-result p0
 
     .line 68
-    .line 69
-    invoke-static {v3, v2}, Lame;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
+    if-eqz p0, :cond_4
 
+    .line 69
     .line 70
+    :cond_2
+    const-string p0, "uk"
+
     .line 71
     .line 72
-    move-result-object v2
+    invoke-virtual {p0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     .line 73
-    invoke-virtual {p0, v1, v2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
-
     .line 74
     .line 75
+    move-result p0
+
     .line 76
-    iget-boolean p0, p0, Lds1;->e:Z
+    if-nez p0, :cond_3
 
     .line 77
     .line 78
-    if-eqz p0, :cond_3
+    const-string p0, "ru"
 
     .line 79
     .line 80
-    invoke-virtual {v0}, Lvr1;->onResume()V
+    invoke-virtual {p0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     .line 81
     .line 82
     .line 83
+    move-result p0
+
+    .line 84
+    if-eqz p0, :cond_4
+
+    .line 85
+    .line 86
     :cond_3
+    const/4 p0, 0x1
+
+    .line 87
+    goto :goto_0
+
+    .line 88
+    :cond_4
+    move p0, v5
+
+    .line 89
+    :goto_0
+    aput-boolean p0, v2, v5
+
+    .line 90
+    .line 91
+    invoke-virtual {v4}, Lwu;->run()V
+
+    .line 92
+    .line 93
+    .line 94
     return-void
 .end method
 
-.method public b(Z)V
-    .locals 0
+.method public final e(Lprb;)V
+    .locals 8
 
     .line 1
-    return-void
-.end method
-
-.method public final onAttachedToWindow()V
-    .locals 0
-
-    .line 1
-    invoke-super {p0}, Landroid/widget/FrameLayout;->onAttachedToWindow()V
+    iget-object v0, p0, Lds1;->c:Ltm7;
 
     .line 2
     .line 3
+    move-object v1, v0
+
     .line 4
-    invoke-virtual {p0}, Lds1;->a()V
+    check-cast v1, Lh6a;
 
     .line 5
     .line 6
+    iget-object v0, p0, Lds1;->d:Ljava/lang/Object;
+
     .line 7
+    .line 8
+    move-object v3, v0
+
+    .line 9
+    check-cast v3, Lh27;
+
+    .line 10
+    .line 11
+    iget-object v0, p0, Lds1;->a:Ljava/lang/Object;
+
+    .line 12
+    .line 13
+    move-object v4, v0
+
+    .line 14
+    check-cast v4, Lorg/telegram/tgnet/tl/TL_keyboard$KeyboardButtonProto;
+
+    .line 15
+    .line 16
+    iget-object v0, p0, Lds1;->e:Ljava/lang/Object;
+
+    .line 17
+    .line 18
+    move-object v6, v0
+
+    .line 19
+    check-cast v6, Lorg/telegram/ui/TwoStepVerificationActivity;
+
+    .line 20
+    .line 21
+    iget-object v0, p0, Lds1;->f:Ljava/lang/Object;
+
+    .line 22
+    .line 23
+    move-object v7, v0
+
+    .line 24
+    check-cast v7, Lpr1;
+
+    .line 25
+    .line 26
+    iget-boolean v2, p0, Lds1;->b:Z
+
+    .line 27
+    .line 28
+    move-object v5, p1
+
+    .line 29
+    invoke-virtual/range {v1 .. v7}, Lh6a;->m0(ZLh27;Lorg/telegram/tgnet/tl/TL_keyboard$KeyboardButtonProto;Lprb;Lorg/telegram/ui/TwoStepVerificationActivity;Lpr1;)V
+
+    .line 30
+    .line 31
+    .line 32
     return-void
 .end method
 
-.method public final onDetachedFromWindow()V
-    .locals 0
+.method public final v(IIZ)V
+    .locals 10
 
     .line 1
-    invoke-super {p0}, Landroid/widget/FrameLayout;->onDetachedFromWindow()V
+    iget-object v0, p0, Lds1;->c:Ltm7;
 
     .line 2
     .line 3
+    move-object v1, v0
+
     .line 4
-    return-void
-.end method
+    check-cast v1, Lorg/telegram/ui/Components/ChatActivityEnterView;
 
-.method public setTopPadding(I)V
-    .locals 0
+    .line 5
+    .line 6
+    iget-object v0, p0, Lds1;->d:Ljava/lang/Object;
 
-    .line 1
-    iput p1, p0, Lds1;->d:I
+    .line 7
+    .line 8
+    move-object v2, v0
 
-    .line 2
-    .line 3
+    .line 9
+    check-cast v2, Lorg/telegram/tgnet/TLRPC$Document;
+
+    .line 10
+    .line 11
+    iget-object v0, p0, Lds1;->a:Ljava/lang/Object;
+
+    .line 12
+    .line 13
+    move-object v3, v0
+
+    .line 14
+    check-cast v3, Ljava/lang/String;
+
+    .line 15
+    .line 16
+    iget-object v0, p0, Lds1;->f:Ljava/lang/Object;
+
+    .line 17
+    .line 18
+    move-object v5, v0
+
+    .line 19
+    check-cast v5, Ld27;
+
+    .line 20
+    .line 21
+    sget v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->s9:F
+
+    .line 22
+    .line 23
+    iget-object v4, p0, Lds1;->e:Ljava/lang/Object;
+
+    .line 24
+    .line 25
+    iget-boolean v6, p0, Lds1;->b:Z
+
+    .line 26
+    .line 27
+    move v8, p1
+
+    .line 28
+    move v9, p2
+
+    .line 29
+    move v7, p3
+
+    .line 30
+    invoke-virtual/range {v1 .. v9}, Lorg/telegram/ui/Components/ChatActivityEnterView;->d(Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/String;Ljava/lang/Object;Ld27;ZZII)V
+
+    .line 31
+    .line 32
+    .line 33
     return-void
 .end method

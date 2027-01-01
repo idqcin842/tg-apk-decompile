@@ -1,99 +1,103 @@
-.class public final synthetic Lgy0;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/lang/Runnable;
-
-
-# instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Lwy0;
-
-
-# direct methods
-.method public synthetic constructor <init>(Lwy0;B)V
-    .locals 0
-
-    .line 1
-    iput-byte p2, p0, Lgy0;->a:B
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lgy0;->b:Lwy0;
-
-    .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
+.class public final Lgy0;
+.super Lky0;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # virtual methods
-.method public final run()V
-    .locals 2
+.method public final a()F
+    .locals 0
 
     .line 1
-    iget-byte v0, p0, Lgy0;->a:B
+    const/high16 p0, 0x3f800000    # 1.0f
 
     .line 2
     .line 3
-    iget-object p0, p0, Lgy0;->b:Lwy0;
+    return p0
+.end method
+
+.method public final c()F
+    .locals 0
+
+    .line 1
+    const/high16 p0, 0x3f800000    # 1.0f
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public final d()I
+    .locals 0
+
+    .line 1
+    const p0, 0x7f0e00d3
+
+    .line 2
+    .line 3
+    .line 4
+    return p0
+.end method
+
+.method public final f()F
+    .locals 0
+
+    .line 1
+    const p0, 0x3eb33333    # 0.35f
+
+    .line 2
+    .line 3
+    .line 4
+    return p0
+.end method
+
+.method public final h(I)Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    if-eqz p1, :cond_2
+
+    .line 2
+    .line 3
+    const/4 p0, 0x1
 
     .line 4
+    if-eq p1, p0, :cond_1
+
     .line 5
-    packed-switch v0, :pswitch_data_0
-
     .line 6
-    .line 7
-    .line 8
-    const/4 v0, 0x3
+    const/4 p0, 0x2
 
+    .line 7
+    if-eq p1, p0, :cond_0
+
+    .line 8
     .line 9
-    const/4 v1, 0x2
+    const/4 p0, 0x0
 
     .line 10
-    :try_start_0
-    invoke-virtual {p0, v0, v1}, Landroid/view/View;->performHapticFeedback(II)Z
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    return-object p0
 
     .line 11
+    :cond_0
+    const-string p0, "brush"
+
     .line 12
     .line 13
-    :catch_0
-    return-void
+    return-object p0
 
     .line 14
-    :pswitch_0
-    invoke-virtual {p0}, Lwy0;->onEnterTransitionStart()V
+    :cond_1
+    const-string p0, "compositeWithMaskEraser"
 
     .line 15
     .line 16
+    return-object p0
+
     .line 17
-    return-void
+    :cond_2
+    const-string p0, "blitWithMaskEraser"
 
     .line 18
-    :pswitch_1
-    invoke-virtual {p0}, Lwy0;->onExitTransitionStart()V
-
     .line 19
-    .line 20
-    .line 21
-    return-void
-
-    .line 22
-    nop
-
-    .line 23
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    return-object p0
 .end method

@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_documentAttributeCustomEmoji;
 .super Lorg/telegram/tgnet/TLRPC$DocumentAttribute;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -109,7 +109,7 @@
     move-result v0
 
     .line 33
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$InputStickerSet;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$InputStickerSet;
+    invoke-static {p1, v0, p2}, Lowb;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lowb;
 
     .line 34
     .line 35
@@ -117,7 +117,7 @@
     move-result-object p1
 
     .line 37
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->stickerset:Lorg/telegram/tgnet/TLRPC$InputStickerSet;
+    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->stickerset:Lowb;
 
     .line 38
     .line 39
@@ -194,7 +194,7 @@
     .line 33
     .line 34
     .line 35
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->stickerset:Lorg/telegram/tgnet/TLRPC$InputStickerSet;
+    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->stickerset:Lowb;
 
     .line 36
     .line 37

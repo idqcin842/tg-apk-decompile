@@ -1,130 +1,300 @@
-.class public abstract Loze;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Loze;
+.super Lnze;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Landroid/view/Choreographer$FrameCallback;
 
 
-# static fields
-.field public static a:Lize;
-
-
-# direct methods
-.method public static a(I)I
+# virtual methods
+.method public final a()V
     .locals 4
 
     .line 1
-    int-to-long v0, p0
+    iget-object v0, p0, Lnze;->b:Landroid/hardware/display/DisplayManager;
 
     .line 2
-    const-wide/32 v2, -0x3361d2af
-
     .line 3
+    const/4 v1, 0x0
+
     .line 4
+    invoke-static {v1}, Ljwe;->r(Landroid/os/Handler$Callback;)Landroid/os/Handler;
+
     .line 5
-    mul-long/2addr v0, v2
-
     .line 6
-    long-to-int p0, v0
-
     .line 7
-    const/16 v0, 0xf
+    move-result-object v1
 
     .line 8
-    .line 9
-    invoke-static {p0, v0}, Ljava/lang/Integer;->rotateLeft(II)I
+    invoke-virtual {v0, p0, v1}, Landroid/hardware/display/DisplayManager;->registerDisplayListener(Landroid/hardware/display/DisplayManager$DisplayListener;Landroid/os/Handler;)V
 
+    .line 9
     .line 10
     .line 11
-    .line 12
-    move-result p0
+    iget-object v0, p0, Lnze;->a:Landroid/view/Choreographer;
 
+    .line 12
     .line 13
-    int-to-long v0, p0
+    invoke-virtual {v0, p0}, Landroid/view/Choreographer;->removeFrameCallback(Landroid/view/Choreographer$FrameCallback;)V
 
     .line 14
-    const-wide/32 v2, 0x1b873593
-
     .line 15
     .line 16
-    .line 17
-    mul-long/2addr v0, v2
+    iget-object v0, p0, Lnze;->a:Landroid/view/Choreographer;
 
+    .line 17
     .line 18
-    long-to-int p0, v0
+    invoke-virtual {v0, p0}, Landroid/view/Choreographer;->postFrameCallback(Landroid/view/Choreographer$FrameCallback;)V
 
     .line 19
-    return p0
+    .line 20
+    .line 21
+    iget-object v0, p0, Lnze;->b:Landroid/hardware/display/DisplayManager;
+
+    .line 22
+    .line 23
+    const/4 v1, 0x0
+
+    .line 24
+    invoke-virtual {v0, v1}, Landroid/hardware/display/DisplayManager;->getDisplay(I)Landroid/view/Display;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object v0
+
+    .line 28
+    if-eqz v0, :cond_0
+
+    .line 29
+    .line 30
+    invoke-virtual {v0}, Landroid/view/Display;->getRefreshRate()F
+
+    .line 31
+    .line 32
+    .line 33
+    move-result v0
+
+    .line 34
+    float-to-double v0, v0
+
+    .line 35
+    const-wide v2, 0x41cdcd6500000000L    # 1.0E9
+
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    div-double/2addr v2, v0
+
+    .line 41
+    double-to-long v0, v2
+
+    .line 42
+    goto :goto_0
+
+    .line 43
+    :cond_0
+    const-string v0, "VideoFrameReleaseHelper"
+
+    .line 44
+    .line 45
+    const-string v1, "Unable to query display refresh rate"
+
+    .line 46
+    .line 47
+    invoke-static {v0, v1}, Ly0g;->g(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 48
+    .line 49
+    .line 50
+    const-wide v0, -0x7fffffffffffffffL    # -4.9E-324
+
+    .line 51
+    .line 52
+    .line 53
+    .line 54
+    .line 55
+    :goto_0
+    iput-wide v0, p0, Lnze;->d:J
+
+    .line 56
+    .line 57
+    return-void
 .end method
 
-.method public static declared-synchronized b(Lswe;)Ldye;
-    .locals 3
+.method public final b()V
+    .locals 2
 
     .line 1
-    const-class v0, Loze;
+    iget-object v0, p0, Lnze;->b:Landroid/hardware/display/DisplayManager;
 
     .line 2
     .line 3
-    monitor-enter v0
+    invoke-virtual {v0, p0}, Landroid/hardware/display/DisplayManager;->unregisterDisplayListener(Landroid/hardware/display/DisplayManager$DisplayListener;)V
 
     .line 4
-    :try_start_0
-    sget-object v1, Loze;->a:Lize;
-
     .line 5
     .line 6
-    if-nez v1, :cond_0
+    iget-object v0, p0, Lnze;->a:Landroid/view/Choreographer;
 
     .line 7
     .line 8
-    new-instance v1, Lize;
+    invoke-virtual {v0, p0}, Landroid/view/Choreographer;->removeFrameCallback(Landroid/view/Choreographer$FrameCallback;)V
 
     .line 9
     .line 10
-    const/4 v2, 0x0
-
     .line 11
-    invoke-direct {v1, v2}, Lize;-><init>(B)V
+    const-wide v0, -0x7fffffffffffffffL    # -4.9E-324
 
     .line 12
     .line 13
     .line 14
-    sput-object v1, Loze;->a:Lize;
-
     .line 15
     .line 16
-    :cond_0
-    invoke-virtual {v1, p0}, Lwx2;->c(Ljava/lang/Object;)Ljava/lang/Object;
+    iput-wide v0, p0, Lnze;->c:J
+
+    .line 17
+    .line 18
+    iput-wide v0, p0, Lnze;->d:J
+
+    .line 19
+    .line 20
+    return-void
+.end method
+
+.method public final doFrame(J)V
+    .locals 2
+
+    .line 1
+    iput-wide p1, p0, Lnze;->c:J
+
+    .line 2
+    .line 3
+    iget-object p1, p0, Lnze;->a:Landroid/view/Choreographer;
+
+    .line 4
+    .line 5
+    invoke-virtual {p1, p0}, Landroid/view/Choreographer;->removeFrameCallback(Landroid/view/Choreographer$FrameCallback;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object p1, p0, Lnze;->a:Landroid/view/Choreographer;
+
+    .line 9
+    .line 10
+    const-wide/16 v0, 0x1f4
+
+    .line 11
+    .line 12
+    invoke-virtual {p1, p0, v0, v1}, Landroid/view/Choreographer;->postFrameCallbackDelayed(Landroid/view/Choreographer$FrameCallback;J)V
+
+    .line 13
+    .line 14
+    .line 15
+    return-void
+.end method
+
+.method public final onDisplayChanged(I)V
+    .locals 4
+
+    .line 1
+    if-nez p1, :cond_1
+
+    .line 2
+    .line 3
+    iget-object p1, p0, Lnze;->a:Landroid/view/Choreographer;
+
+    .line 4
+    .line 5
+    invoke-virtual {p1, p0}, Landroid/view/Choreographer;->removeFrameCallback(Landroid/view/Choreographer$FrameCallback;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object p1, p0, Lnze;->a:Landroid/view/Choreographer;
+
+    .line 9
+    .line 10
+    invoke-virtual {p1, p0}, Landroid/view/Choreographer;->postFrameCallback(Landroid/view/Choreographer$FrameCallback;)V
+
+    .line 11
+    .line 12
+    .line 13
+    iget-object p1, p0, Lnze;->b:Landroid/hardware/display/DisplayManager;
+
+    .line 14
+    .line 15
+    const/4 v0, 0x0
+
+    .line 16
+    invoke-virtual {p1, v0}, Landroid/hardware/display/DisplayManager;->getDisplay(I)Landroid/view/Display;
 
     .line 17
     .line 18
     .line 19
-    move-result-object p0
+    move-result-object p1
 
     .line 20
-    check-cast p0, Ldye;
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    if-eqz p1, :cond_0
 
     .line 21
     .line 22
-    monitor-exit v0
+    invoke-virtual {p1}, Landroid/view/Display;->getRefreshRate()F
 
     .line 23
-    return-object p0
-
     .line 24
-    :goto_0
-    :try_start_1
-    monitor-exit v0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
     .line 25
-    throw p0
+    move-result p1
 
     .line 26
-    :catchall_0
-    move-exception p0
+    float-to-double v0, p1
 
     .line 27
+    const-wide v2, 0x41cdcd6500000000L    # 1.0E9
+
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    div-double/2addr v2, v0
+
+    .line 33
+    double-to-long v0, v2
+
+    .line 34
     goto :goto_0
+
+    .line 35
+    :cond_0
+    const-string p1, "VideoFrameReleaseHelper"
+
+    .line 36
+    .line 37
+    const-string v0, "Unable to query display refresh rate"
+
+    .line 38
+    .line 39
+    invoke-static {p1, v0}, Ly0g;->g(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 40
+    .line 41
+    .line 42
+    const-wide v0, -0x7fffffffffffffffL    # -4.9E-324
+
+    .line 43
+    .line 44
+    .line 45
+    .line 46
+    .line 47
+    :goto_0
+    iput-wide v0, p0, Lnze;->d:J
+
+    .line 48
+    .line 49
+    :cond_1
+    return-void
 .end method

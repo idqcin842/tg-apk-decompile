@@ -1,280 +1,231 @@
 package p000;
 
-import java.util.concurrent.atomic.AtomicIntegerFieldUpdater;
-import java.util.concurrent.atomic.AtomicLongFieldUpdater;
-import java.util.concurrent.atomic.AtomicReferenceArray;
-import sun.misc.Unsafe;
+import android.graphics.drawable.ColorDrawable;
+import android.text.TextUtils;
+import android.view.View;
+import java.util.ArrayList;
+import org.telegram.messenger.web.R;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public class a2a {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class a2a implements e59 {
+
+    /* renamed from: a */
+    public final /* synthetic */ k9b f224a;
 
     /* renamed from: b */
-    public static final /* synthetic */ AtomicLongFieldUpdater f221b;
+    public final /* synthetic */ o2a f225b;
 
-    /* renamed from: c */
-    public static final /* synthetic */ AtomicLongFieldUpdater f222c;
+    public a2a(o2a o2aVar, k9b k9bVar) {
+        this.f225b = o2aVar;
+        this.f224a = k9bVar;
+    }
 
-    /* renamed from: d */
-    public static final /* synthetic */ AtomicIntegerFieldUpdater f223d;
-
-    /* renamed from: e */
-    public static final /* synthetic */ long f224e;
-
+    @Override // p000.e59
     /* renamed from: f */
-    public static final /* synthetic */ long f225f;
-
-    /* renamed from: g */
-    public static final /* synthetic */ long f226g;
-    private volatile /* synthetic */ int _availablePermits$volatile;
-
-    /* renamed from: a */
-    public final t71 f227a;
-    private volatile /* synthetic */ long deqIdx$volatile;
-    private volatile /* synthetic */ long enqIdx$volatile;
-    private volatile /* synthetic */ Object head$volatile;
-    private volatile /* synthetic */ Object tail$volatile;
-
-    static {
-        Unsafe unsafe = AbstractC1556sx.f67886a;
-        f225f = unsafe.objectFieldOffset(a2a.class.getDeclaredField("head$volatile"));
-        f221b = AtomicLongFieldUpdater.newUpdater(a2a.class, "deqIdx$volatile");
-        f226g = unsafe.objectFieldOffset(a2a.class.getDeclaredField("tail$volatile"));
-        f222c = AtomicLongFieldUpdater.newUpdater(a2a.class, "enqIdx$volatile");
-        f223d = AtomicIntegerFieldUpdater.newUpdater(a2a.class, "_availablePermits$volatile");
-        f224e = unsafe.objectFieldOffset(a2a.class.getDeclaredField("_availablePermits$volatile"));
-    }
-
-    public a2a() {
-        c2a c2aVar = new c2a(0L, null, 2);
-        this.head$volatile = c2aVar;
-        this.tail$volatile = c2aVar;
-        this._availablePermits$volatile = 1;
-        this.f227a = new t71((Object) this, (byte) 2);
-    }
-
-    /* JADX WARN: Code restructure failed: missing block: B:23:0x0093, code lost:
-    
-        if (r5.m29933f() == false) goto L59;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:24:0x0095, code lost:
-    
-        r5.m31776e();
-     */
-    /* renamed from: a */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final void m157a(rf7 rf7Var) {
-        Object m24697a;
-        k5c k5cVar;
-        long j;
-        y1a y1aVar;
-        long j2;
-        long j3;
-        u71 u71Var = rf7Var.f63079a;
-        sf7 sf7Var = rf7Var.f63080b;
-        while (true) {
-            int andDecrement = f223d.getAndDecrement(this);
-            if (andDecrement <= 1) {
-                byte b = 0;
-                k5c k5cVar2 = k5c.f35904a;
-                if (andDecrement > 0) {
-                    sf7.f66492h.set(sf7Var, null);
-                    u71Var.m26393B(k5cVar2, u71Var.f49308c, new t71(new C1746y1(sf7Var, rf7Var), b));
-                    return;
-                }
-                Unsafe unsafe = AbstractC1556sx.f67886a;
-                long j4 = f226g;
-                c2a c2aVar = (c2a) unsafe.getObjectVolatile(this, j4);
-                long andIncrement = f222c.getAndIncrement(this);
-                y1a y1aVar2 = y1a.f85635a;
-                long j5 = andIncrement / b2a.f4325f;
-                while (true) {
-                    m24697a = sg6.m24697a(c2aVar, j5, y1aVar2);
-                    if (ite.m12148b(m24697a)) {
-                        k5cVar = k5cVar2;
-                        break;
-                    }
-                    ww9 m12147a = ite.m12147a(m24697a);
-                    while (true) {
-                        ww9 ww9Var = (ww9) AbstractC1556sx.f67886a.getObjectVolatile(this, j4);
-                        k5cVar = k5cVar2;
-                        j = j4;
-                        if (ww9Var.f81918d >= m12147a.f81918d) {
-                            break;
-                        }
-                        if (!m12147a.m29935j()) {
-                            break;
-                        }
-                        y1aVar = y1aVar2;
-                        while (true) {
-                            Unsafe unsafe2 = AbstractC1556sx.f67886a;
-                            j2 = j5;
-                            if (!unsafe2.compareAndSwapObject(this, f226g, ww9Var, m12147a)) {
-                                j3 = j;
-                                if (unsafe2.getObjectVolatile(this, j3) != ww9Var) {
-                                    break;
-                                }
-                                j = j3;
-                                j5 = j2;
-                            } else if (ww9Var.m29933f()) {
-                                ww9Var.m31776e();
-                            }
-                        }
-                        j4 = j3;
-                        y1aVar2 = y1aVar;
-                        j5 = j2;
-                        k5cVar2 = k5cVar;
-                    }
-                    k5cVar2 = k5cVar;
-                    j4 = j;
-                }
-                c2a c2aVar2 = (c2a) ite.m12147a(m24697a);
-                AtomicReferenceArray atomicReferenceArray = c2aVar2.f7540g;
-                int i = (int) (andIncrement % b2a.f4325f);
-                while (!atomicReferenceArray.compareAndSet(i, null, rf7Var)) {
-                    if (atomicReferenceArray.get(i) != null) {
-                        zs5 zs5Var = b2a.f4321b;
-                        zs5 zs5Var2 = b2a.f4322c;
-                        while (!atomicReferenceArray.compareAndSet(i, zs5Var, zs5Var2)) {
-                            k5c k5cVar3 = k5cVar;
-                            if (atomicReferenceArray.get(i) == zs5Var) {
-                                k5cVar = k5cVar3;
-                            }
-                        }
-                        sf7.f66492h.set(sf7Var, null);
-                        u71Var.m26393B(k5cVar, u71Var.f49308c, new t71((Object) new C1746y1(sf7Var, rf7Var), (byte) 0));
-                        return;
-                    }
-                }
-                rf7Var.mo23487a(c2aVar2, i);
-                return;
-            }
-        }
-    }
-
-    /* JADX WARN: Code restructure failed: missing block: B:20:0x0073, code lost:
-    
-        if (r5.m29933f() == false) goto L77;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:21:0x0075, code lost:
-    
-        r5.m31776e();
-     */
-    /* renamed from: b */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final void m158b() {
-        Object m24697a;
+    public final boolean mo152f(int i, View view) {
+        final sgc sgcVar;
+        final ra7 m25539w1;
+        final ioc m25713b2;
         boolean z;
-        boolean z2;
-        long j;
-        long j2;
-        a2a a2aVar = this;
-        do {
-            int andIncrement = f223d.getAndIncrement(a2aVar);
-            boolean z3 = true;
-            if (andIncrement >= 1) {
-                while (true) {
-                    Unsafe unsafe = AbstractC1556sx.f67886a;
-                    long j3 = f224e;
-                    int intVolatile = unsafe.getIntVolatile(a2aVar, j3);
-                    if (intVolatile <= 1 || unsafe.compareAndSwapInt(a2aVar, j3, intVolatile, 1)) {
+        owb m26250b;
+        o2a o2aVar = this.f225b;
+        r13 r13Var = o2aVar.f49156s;
+        int i2 = o2aVar.f49157w;
+        if (!(view instanceof x19)) {
+            return false;
+        }
+        final x19 x19Var = (x19) view;
+        k9b k9bVar = this.f224a;
+        if (k9bVar.f36709w == null || (sgcVar = ((h2a) o2aVar.f49158x.f35897c.get(i)).f25441b) == null || (m25713b2 = (m25539w1 = ra7.m25539w1(i2)).m25713b2(Long.valueOf(sgcVar.user_id))) == null) {
+            return false;
+        }
+        boolean z2 = m25539w1.f65327C0.indexOfKey(m25713b2.f30950id) >= 0;
+        boolean z3 = m25713b2.contact || ws2.m31308r(i2).f83794j0.get(Long.valueOf(m25713b2.f30950id)) != null;
+        boolean m18215b = o2aVar.m18215b(sgcVar);
+        boolean m28499M = m25539w1.m25664S1().m28499M(sgcVar);
+        boolean m6509D = eve.m6509D(m25713b2);
+        String str = TextUtils.isEmpty(m25713b2.first_name) ? TextUtils.isEmpty(m25713b2.last_name) ? "" : m25713b2.last_name : m25713b2.first_name;
+        int indexOf = str.indexOf(" ");
+        if (indexOf > 2) {
+            str = str.substring(0, indexOf);
+        }
+        if (m6509D) {
+            return false;
+        }
+        ht5 m10993I = ht5.m10993I(k9bVar.f36709w, r13Var, view);
+        m10993I.f28072i = (byte) 3;
+        m10993I.f28074j = true;
+        m10993I.m11020Z(new ColorDrawable(w7e.m30895u0(w7e.f81560b5, r13Var)));
+        m10993I.f28092s = (short) 133;
+        boolean z4 = (!m18215b || m28499M || z2 || m6509D) ? false : true;
+        final byte b = 0;
+        final String str2 = str;
+        m10993I.m11036l(R.drawable.msg_stories_myhide, x96.m31752a0(null, null, 2131744045, str), new Runnable(this) { // from class: y1a
+
+            /* renamed from: b */
+            public final /* synthetic */ a2a f88166b;
+
+            {
+                this.f88166b = this;
+            }
+
+            @Override // java.lang.Runnable
+            public final void run() {
+                byte b2 = b;
+                sgc sgcVar2 = sgcVar;
+                x19 x19Var2 = x19Var;
+                String str3 = str2;
+                ioc iocVar = m25713b2;
+                ra7 ra7Var = m25539w1;
+                a2a a2aVar = this.f88166b;
+                switch (b2) {
+                    case 0:
+                        ra7Var.m25664S1().m28534m0(iocVar.f30950id, true, true);
+                        o2a o2aVar2 = a2aVar.f225b;
+                        new q01(o2aVar2, o2aVar2.f49156s).m24300Q(R.raw.ic_ban, 36, x96.m31752a0(null, null, 2131744046, str3)).mo11281j();
+                        x19Var2.m31498a(true, o2aVar2.m18215b(sgcVar2) ? 1.0f : 0.5f);
                         break;
-                    } else {
-                        a2aVar = this;
-                    }
-                }
-                throw new IllegalStateException("The number of released permits cannot be greater than 1".toString());
-            }
-            if (andIncrement >= 0) {
-                return;
-            }
-            Unsafe unsafe2 = AbstractC1556sx.f67886a;
-            long j4 = f225f;
-            c2a c2aVar = (c2a) unsafe2.getObjectVolatile(a2aVar, j4);
-            long andIncrement2 = f221b.getAndIncrement(a2aVar);
-            long j5 = andIncrement2 / b2a.f4325f;
-            z1a z1aVar = z1a.f88767a;
-            while (true) {
-                m24697a = sg6.m24697a(c2aVar, j5, z1aVar);
-                if (ite.m12148b(m24697a)) {
-                    z = z3;
-                    break;
-                }
-                ww9 m12147a = ite.m12147a(m24697a);
-                while (true) {
-                    ww9 ww9Var = (ww9) AbstractC1556sx.f67886a.getObjectVolatile(a2aVar, j4);
-                    z = z3;
-                    j = j4;
-                    if (ww9Var.f81918d >= m12147a.f81918d) {
+                    default:
+                        ra7Var.m25664S1().m28534m0(iocVar.f30950id, false, true);
+                        o2a o2aVar3 = a2aVar.f225b;
+                        new q01(o2aVar3, o2aVar3.f49156s).m24300Q(R.raw.contact_check, 36, x96.m31752a0(null, null, 2131743844, str3)).mo11281j();
+                        x19Var2.m31498a(true, o2aVar3.m18215b(sgcVar2) ? 1.0f : 0.5f);
                         break;
-                    }
-                    if (!m12147a.m29935j()) {
+                }
+            }
+        }, z4);
+        m10993I.m11007H();
+        m10993I.m11044u();
+        final byte b2 = 1;
+        m10993I.m11036l(R.drawable.msg_menu_stories, x96.m31752a0(null, null, 2131743845, str2), new Runnable(this) { // from class: y1a
+
+            /* renamed from: b */
+            public final /* synthetic */ a2a f88166b;
+
+            {
+                this.f88166b = this;
+            }
+
+            @Override // java.lang.Runnable
+            public final void run() {
+                byte b22 = b2;
+                sgc sgcVar2 = sgcVar;
+                x19 x19Var2 = x19Var;
+                String str3 = str2;
+                ioc iocVar = m25713b2;
+                ra7 ra7Var = m25539w1;
+                a2a a2aVar = this.f88166b;
+                switch (b22) {
+                    case 0:
+                        ra7Var.m25664S1().m28534m0(iocVar.f30950id, true, true);
+                        o2a o2aVar2 = a2aVar.f225b;
+                        new q01(o2aVar2, o2aVar2.f49156s).m24300Q(R.raw.ic_ban, 36, x96.m31752a0(null, null, 2131744046, str3)).mo11281j();
+                        x19Var2.m31498a(true, o2aVar2.m18215b(sgcVar2) ? 1.0f : 0.5f);
                         break;
-                    }
-                    while (true) {
-                        Unsafe unsafe3 = AbstractC1556sx.f67886a;
-                        if (!unsafe3.compareAndSwapObject(a2aVar, f225f, ww9Var, m12147a)) {
-                            j2 = j;
-                            if (unsafe3.getObjectVolatile(a2aVar, j2) != ww9Var) {
-                                break;
-                            } else {
-                                j = j2;
-                            }
-                        } else if (ww9Var.m29933f()) {
-                            ww9Var.m31776e();
-                        }
-                    }
-                    j4 = j2;
-                    z3 = z;
+                    default:
+                        ra7Var.m25664S1().m28534m0(iocVar.f30950id, false, true);
+                        o2a o2aVar3 = a2aVar.f225b;
+                        new q01(o2aVar3, o2aVar3.f49156s).m24300Q(R.raw.contact_check, 36, x96.m31752a0(null, null, 2131743844, str3)).mo11281j();
+                        x19Var2.m31498a(true, o2aVar3.m18215b(sgcVar2) ? 1.0f : 0.5f);
+                        break;
                 }
-                z3 = z;
-                j4 = j;
             }
-            c2a c2aVar2 = (c2a) ite.m12147a(m24697a);
-            AtomicReferenceArray atomicReferenceArray = c2aVar2.f7540g;
-            c2aVar2.m31774b();
-            boolean z4 = false;
-            if (c2aVar2.f81918d <= j5) {
-                int i = (int) (andIncrement2 % b2a.f4325f);
-                Object andSet = atomicReferenceArray.getAndSet(i, b2a.f4321b);
-                if (andSet == null) {
-                    int i2 = b2a.f4320a;
-                    for (int i3 = 0; i3 < i2; i3++) {
-                        if (atomicReferenceArray.get(i) != b2a.f4322c) {
-                        }
-                    }
-                    zs5 zs5Var = b2a.f4321b;
-                    zs5 zs5Var2 = b2a.f4323d;
-                    while (true) {
-                        if (!atomicReferenceArray.compareAndSet(i, zs5Var, zs5Var2)) {
-                            if (atomicReferenceArray.get(i) != zs5Var) {
-                                break;
-                            }
-                        } else {
-                            z4 = z;
-                            break;
-                        }
-                    }
-                    z2 = !z4;
-                } else if (andSet != b2a.f4324e) {
-                    if (!(andSet instanceof s71)) {
-                        im4.m11834o(andSet, "unexpected: ");
-                        return;
-                    }
-                    s71 s71Var = (s71) andSet;
-                    zs5 mo23488b = s71Var.mo23488b(k5c.f35904a, a2aVar.f227a);
-                    if (mo23488b != null) {
-                        s71Var.mo23489e(mo23488b);
-                    }
+        }, (!m28499M || z2 || m6509D) ? false : true);
+        m10993I.m11007H();
+        m10993I.m11044u();
+        final byte b3 = 0;
+        m10993I.m11037m(R.drawable.msg_user_remove, new Runnable(this) { // from class: z1a
+
+            /* renamed from: b */
+            public final /* synthetic */ a2a f91876b;
+
+            {
+                this.f91876b = this;
+            }
+
+            @Override // java.lang.Runnable
+            public final void run() {
+                byte b4 = b3;
+                sgc sgcVar2 = sgcVar;
+                x19 x19Var2 = x19Var;
+                ioc iocVar = m25713b2;
+                ra7 ra7Var = m25539w1;
+                a2a a2aVar = this.f91876b;
+                switch (b4) {
+                    case 0:
+                        ra7Var.m25826u(iocVar.f30950id);
+                        o2a o2aVar2 = a2aVar.f225b;
+                        new q01(o2aVar2, o2aVar2.f49156s).m24309e(true).mo11281j();
+                        x19Var2.m31498a(true, o2aVar2.m18215b(sgcVar2) ? 1.0f : 0.5f);
+                        break;
+                    default:
+                        ra7Var.m25664S1().m28534m0(iocVar.f30950id, false, true);
+                        ra7Var.m25552B5(null, iocVar.f30950id);
+                        o2a o2aVar3 = a2aVar.f225b;
+                        new q01(o2aVar3, o2aVar3.f49156s).m24309e(false).mo11281j();
+                        x19Var2.m31498a(true, o2aVar3.m18215b(sgcVar2) ? 1.0f : 0.5f);
+                        break;
                 }
-                z2 = z;
-                break;
             }
-            z2 = false;
-        } while (!z2);
+        }, x96.m31732M0(2131753646, null), (z3 || z2 || m6509D) ? false : true, true);
+        final byte b4 = 1;
+        m10993I.m11036l(R.drawable.msg_block, x96.m31732M0(2131743293, null), new Runnable(this) { // from class: z1a
+
+            /* renamed from: b */
+            public final /* synthetic */ a2a f91876b;
+
+            {
+                this.f91876b = this;
+            }
+
+            @Override // java.lang.Runnable
+            public final void run() {
+                byte b42 = b4;
+                sgc sgcVar2 = sgcVar;
+                x19 x19Var2 = x19Var;
+                ioc iocVar = m25713b2;
+                ra7 ra7Var = m25539w1;
+                a2a a2aVar = this.f91876b;
+                switch (b42) {
+                    case 0:
+                        ra7Var.m25826u(iocVar.f30950id);
+                        o2a o2aVar2 = a2aVar.f225b;
+                        new q01(o2aVar2, o2aVar2.f49156s).m24309e(true).mo11281j();
+                        x19Var2.m31498a(true, o2aVar2.m18215b(sgcVar2) ? 1.0f : 0.5f);
+                        break;
+                    default:
+                        ra7Var.m25664S1().m28534m0(iocVar.f30950id, false, true);
+                        ra7Var.m25552B5(null, iocVar.f30950id);
+                        o2a o2aVar3 = a2aVar.f225b;
+                        new q01(o2aVar3, o2aVar3.f49156s).m24309e(false).mo11281j();
+                        x19Var2.m31498a(true, o2aVar3.m18215b(sgcVar2) ? 1.0f : 0.5f);
+                        break;
+                }
+            }
+        }, (z3 || !z2 || m6509D) ? false : true);
+        m10993I.m11037m(R.drawable.msg_user_remove, new ec7(this, m25713b2, str2, x19Var, sgcVar, (byte) 23), x96.m31732M0(2131744070, null), z3 && !m6509D, true);
+        TLRPC.Reaction reaction = sgcVar.reaction;
+        if (!(reaction instanceof TLRPC.TL_reactionCustomEmoji) || (m26250b = C1651vm.m30184g(i2).m26250b(((TLRPC.TL_reactionCustomEmoji) reaction).document_id)) == null) {
+            z = false;
+        } else {
+            m10993I.m11035k();
+            ArrayList arrayList = new ArrayList();
+            arrayList.add(m26250b);
+            e17 e17Var = new e17(o2aVar.f49157w, 3, r13Var, o2aVar.getContext(), arrayList);
+            e17Var.setOnClickListener(new tv4(this, arrayList, m10993I, (byte) 21));
+            m10993I.m11041q(e17Var);
+            z = true;
+        }
+        if (m10993I.m11001A() <= 0 && !z) {
+            return false;
+        }
+        m10993I.m11026c0();
+        try {
+            o2aVar.performHapticFeedback(0, 1);
+        } catch (Exception unused) {
+        }
+        return true;
     }
 }

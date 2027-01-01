@@ -1,6 +1,6 @@
 .class public final Lorg/telegram/messenger/voip/VoIPGroupNotification$State;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Lorg/telegram/messenger/voip/VoIPServiceState;
@@ -26,9 +26,9 @@
 
 .field public final dialogId:J
 
-.field private final groupCall:Lorg/telegram/tgnet/TLRPC$GroupCall;
+.field private final groupCall:Lrpb;
 
-.field private final inputGroupCall:Lorg/telegram/tgnet/TLRPC$InputGroupCall;
+.field private final inputGroupCall:Lysb;
 
 .field public final msg_id:I
 
@@ -36,7 +36,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/ArrayList<",
-            "Lorg/telegram/tgnet/TLRPC$GroupCallParticipant;",
+            "Lupb;",
             ">;"
         }
     .end annotation
@@ -46,14 +46,14 @@
 
 
 # direct methods
-.method public constructor <init>(IJJIZLorg/telegram/tgnet/TLRPC$GroupCall;Ljava/util/ArrayList;)V
+.method public constructor <init>(IJJIZLrpb;Ljava/util/ArrayList;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(IJJIZ",
-            "Lorg/telegram/tgnet/TLRPC$GroupCall;",
+            "Lrpb;",
             "Ljava/util/ArrayList<",
-            "Lorg/telegram/tgnet/TLRPC$GroupCallParticipant;",
+            "Lupb;",
             ">;)V"
         }
     .end annotation
@@ -80,24 +80,24 @@
 
     .line 11
     .line 12
-    new-instance p1, Lorg/telegram/tgnet/TLRPC$TL_inputGroupCallInviteMessage;
+    new-instance p1, Latb;
 
     .line 13
     .line 14
-    invoke-direct {p1}, Lorg/telegram/tgnet/TLRPC$TL_inputGroupCallInviteMessage;-><init>()V
+    invoke-direct {p1}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 15
     .line 16
     .line 17
-    iput-object p1, p0, Lorg/telegram/messenger/voip/VoIPGroupNotification$State;->inputGroupCall:Lorg/telegram/tgnet/TLRPC$InputGroupCall;
+    iput-object p1, p0, Lorg/telegram/messenger/voip/VoIPGroupNotification$State;->inputGroupCall:Lysb;
 
     .line 18
     .line 19
-    iput p6, p1, Lorg/telegram/tgnet/TLRPC$InputGroupCall;->msg_id:I
+    iput p6, p1, Lysb;->msg_id:I
 
     .line 20
     .line 21
-    iput-object p8, p0, Lorg/telegram/messenger/voip/VoIPGroupNotification$State;->groupCall:Lorg/telegram/tgnet/TLRPC$GroupCall;
+    iput-object p8, p0, Lorg/telegram/messenger/voip/VoIPGroupNotification$State;->groupCall:Lrpb;
 
     .line 22
     .line 23
@@ -123,11 +123,11 @@
     return p0
 .end method
 
-.method public static bridge synthetic b(Lorg/telegram/messenger/voip/VoIPGroupNotification$State;)Lorg/telegram/tgnet/TLRPC$GroupCall;
+.method public static bridge synthetic b(Lorg/telegram/messenger/voip/VoIPGroupNotification$State;)Lrpb;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/messenger/voip/VoIPGroupNotification$State;->groupCall:Lorg/telegram/tgnet/TLRPC$GroupCall;
+    iget-object p0, p0, Lorg/telegram/messenger/voip/VoIPGroupNotification$State;->groupCall:Lrpb;
 
     .line 2
     .line 3
@@ -203,7 +203,7 @@
 
     .line 7
     .line 8
-    sget-object v0, Lsgc;->m1:Lsgc;
+    sget-object v0, Ly5f;->p1:Ly5f;
 
     .line 9
     .line 10
@@ -219,7 +219,7 @@
     move-result p0
 
     .line 16
-    invoke-virtual {v0, p0}, Lsgc;->onStateChanged(I)V
+    invoke-virtual {v0, p0}, Ly5f;->onStateChanged(I)V
 
     .line 17
     .line 18
@@ -266,11 +266,11 @@
     return p0
 .end method
 
-.method public getGroupCall()Lorg/telegram/tgnet/TLRPC$GroupCall;
+.method public getGroupCall()Lrpb;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/messenger/voip/VoIPGroupNotification$State;->groupCall:Lorg/telegram/tgnet/TLRPC$GroupCall;
+    iget-object p0, p0, Lorg/telegram/messenger/voip/VoIPGroupNotification$State;->groupCall:Lrpb;
 
     .line 2
     .line 3
@@ -283,7 +283,7 @@
         value = {
             "()",
             "Ljava/util/ArrayList<",
-            "Lorg/telegram/tgnet/TLRPC$GroupCallParticipant;",
+            "Lupb;",
             ">;"
         }
     .end annotation
@@ -296,7 +296,7 @@
     return-object p0
 .end method
 
-.method public getPrivateCall()Lorg/telegram/tgnet/tl/TL_phone$PhoneCall;
+.method public getPrivateCall()Lo7c;
     .locals 0
 
     .line 1
@@ -306,7 +306,7 @@
     return-object p0
 .end method
 
-.method public getUser()Lorg/telegram/tgnet/TLRPC$User;
+.method public getUser()Lioc;
     .locals 3
 
     .line 1
@@ -314,7 +314,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Ld97;->s1(I)Ld97;
+    invoke-static {v0}, Lra7;->w1(I)Lra7;
 
     .line 4
     .line 5
@@ -334,7 +334,7 @@
     move-result-object p0
 
     .line 13
-    invoke-virtual {v0, p0}, Ld97;->X1(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$User;
+    invoke-virtual {v0, p0}, Lra7;->b2(Ljava/lang/Long;)Lioc;
 
     .line 14
     .line 15

@@ -1,15 +1,15 @@
 package androidx.car.app.navigation.model;
 
 import androidx.car.app.model.ActionStrip;
-import p000.eg6;
-import p000.jv7;
+import p000.mi6;
+import p000.rx7;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class MapController {
     private final ActionStrip mMapActionStrip;
-    private final jv7 mPanModeDelegate;
+    private final rx7 mPanModeDelegate;
 
     private MapController() {
         this.mPanModeDelegate = null;
@@ -31,7 +31,7 @@ public final class MapController {
         return this.mMapActionStrip;
     }
 
-    public jv7 getPanModeDelegate() {
+    public rx7 getPanModeDelegate() {
         return this.mPanModeDelegate;
     }
 
@@ -39,7 +39,7 @@ public final class MapController {
         return Objects.hash(this.mPanModeDelegate, this.mMapActionStrip);
     }
 
-    public MapController(eg6 eg6Var) {
+    public MapController(mi6 mi6Var) {
         throw null;
     }
 }

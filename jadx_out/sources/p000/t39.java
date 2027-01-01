@@ -1,78 +1,76 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.Rect;
-import android.graphics.RectF;
+import android.os.CountDownTimer;
 import android.view.View;
-import androidx.recyclerview.widget.RecyclerView;
+import java.util.ArrayList;
+import java.util.Date;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class t39 extends s49 implements lf5 {
+public final class t39 extends CountDownTimer {
 
     /* renamed from: a */
-    public final w8c f69219a;
+    public final /* synthetic */ w39 f71098a;
 
-    /* renamed from: b */
-    public final h49 f69220b;
-
-    /* renamed from: c */
-    public final int f69221c;
-
-    /* renamed from: d */
-    public final boolean f69222d;
-
-    public t39(h49 h49Var, w8c w8cVar, int i, boolean z) {
-        this.f69220b = h49Var;
-        this.f69219a = w8cVar;
-        this.f69221c = i;
-        this.f69222d = z;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public t39(w39 w39Var) {
+        super(Long.MAX_VALUE, 1000L);
+        this.f71098a = w39Var;
     }
 
-    @Override // p000.lf5
-    /* renamed from: a */
-    public final void mo3302a(abb abbVar, RectF rectF) {
-        abbVar.f1339b = true;
-    }
-
-    @Override // p000.s49
-    /* renamed from: d */
-    public final void mo102d(Rect rect, View view, RecyclerView recyclerView, g59 g59Var) {
-        int m13006b;
-        if (((Boolean) this.f69219a.mo4206a(view)).booleanValue()) {
-            int i = this.f69221c;
-            rect.right = i;
-            rect.left = i;
-            j59 m1563U = recyclerView.m1563U(view);
-            m49 adapter = recyclerView.getAdapter();
-            if (m1563U == null || adapter == null || (m13006b = m1563U.m13006b()) == -1) {
-                return;
+    @Override // android.os.CountDownTimer
+    public final void onTick(long j) {
+        w39 w39Var = this.f71098a;
+        o59 o59Var = w39Var.f6540m1;
+        ArrayList arrayList = w39Var.f80608S1;
+        ArrayList arrayList2 = new ArrayList(arrayList.size());
+        int size = arrayList.size();
+        int i = 0;
+        while (i < size) {
+            Object obj = arrayList.get(i);
+            i++;
+            f5c f5cVar = (f5c) obj;
+            if (f5cVar.cooldown_until_date > 0) {
+                arrayList2.add(f5cVar);
             }
-            boolean z = m13006b == 0;
-            boolean z2 = m13006b == adapter.mo408b() - 1;
-            if (z) {
-                rect.top = this.f69222d ? i : AbstractC1097nl.m16645M(4.0f);
+            if (f5cVar.cooldown_until_date * 1000 < System.currentTimeMillis()) {
+                f5cVar.cooldown_until_date = 0;
             }
-            if (z2) {
-                rect.bottom = i;
+        }
+        if (arrayList2.isEmpty()) {
+            return;
+        }
+        for (int i2 = 0; i2 < o59Var.getChildCount(); i2++) {
+            View childAt = o59Var.getChildAt(i2);
+            if (childAt instanceof t1a) {
+                t1a t1aVar = (t1a) childAt;
+                if (arrayList2.contains(t1aVar.getBoost())) {
+                    dja djaVar = t1aVar.f58744e;
+                    nd0 nd0Var = t1aVar.f58743d;
+                    int i3 = t1aVar.f70933N.cooldown_until_date;
+                    if (i3 > 0) {
+                        t1aVar.setSubtitle(x96.m31752a0(null, null, 2131753549, t1a.m27424f((i3 * 1000) - System.currentTimeMillis())));
+                        nd0Var.setAlpha(0.65f);
+                        djaVar.setAlpha(0.65f);
+                        t1aVar.m27427i(false, 0.3f);
+                    } else {
+                        t1aVar.setSubtitle(x96.m31752a0(null, null, 2131753616, x96.m31716D0().m31807n0().format(new Date(t1aVar.f70933N.expires * 1000))));
+                        if (nd0Var.getAlpha() < 1.0f) {
+                            nd0Var.animate().alpha(1.0f).start();
+                            djaVar.animate().alpha(1.0f).start();
+                            t1aVar.m27427i(true, 1.0f);
+                        } else {
+                            nd0Var.setAlpha(1.0f);
+                            djaVar.setAlpha(1.0f);
+                            t1aVar.m27427i(false, 1.0f);
+                        }
+                    }
+                }
             }
         }
     }
 
-    @Override // p000.lf5
-    /* renamed from: e */
-    public final void mo3303e(Canvas canvas, RectF rectF) {
-        canvas.save();
-        canvas.clipRect(rectF);
-        this.f69220b.m10106V0(canvas);
-        canvas.restore();
-    }
-
-    @Override // p000.s49
-    /* renamed from: f */
-    public final void mo7518f(Canvas canvas, RecyclerView recyclerView) {
-        if (recyclerView instanceof h49) {
-            ((h49) recyclerView).m10106V0(canvas);
-        }
+    @Override // android.os.CountDownTimer
+    public final void onFinish() {
     }
 }

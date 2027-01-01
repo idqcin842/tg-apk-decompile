@@ -1,31 +1,31 @@
 package com.google.android.recaptcha.internal;
 
 import android.app.Application;
-import p000.bme;
-import p000.c63;
-import p000.cdb;
-import p000.f93;
+import p000.adh;
+import p000.d05;
 import p000.ju2;
-import p000.kw4;
-import p000.ny5;
-import p000.p29;
+import p000.m63;
+import p000.qdb;
+import p000.ra3;
+import p000.x06;
+import p000.x39;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class zzu extends zzg {
     private final zzcz zza;
     private String zzb;
-    private f93 zzc;
-    private final ny5 zzd;
+    private ra3 zzc;
+    private final x06 zzd;
 
-    public zzu(zzcz zzczVar, p29 p29Var) {
+    public zzu(zzcz zzczVar, x39 x39Var) {
         this.zza = zzczVar;
         int i = zzby.zza;
-        this.zzd = bme.m3023a(zzt.zza);
+        this.zzd = adh.m619a(zzt.zza);
     }
 
     public static final /* synthetic */ Application zzl(zzu zzuVar) {
-        return (Application) ((cdb) zzuVar.zzd).m3964a();
+        return (Application) ((qdb) zzuVar.zzd).m24675a();
     }
 
     @Override // com.google.android.recaptcha.internal.zzg
@@ -59,7 +59,7 @@ public final class zzu extends zzg {
         this(null, null, 3, null);
     }
 
-    public zzu(zzcz zzczVar, p29 p29Var, int i, c63 c63Var) {
-        this(new zzcz(kw4.f37895b), null);
+    public zzu(zzcz zzczVar, x39 x39Var, int i, m63 m63Var) {
+        this(new zzcz(d05.f10327b), null);
     }
 }

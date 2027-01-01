@@ -2,36 +2,36 @@ package com.google.mlkit.vision.segmentation.subject.internal;
 
 import com.google.firebase.components.ComponentRegistrar;
 import java.util.List;
-import p000.da3;
-import p000.did;
-import p000.ebd;
-import p000.jze;
-import p000.kn2;
-import p000.ln2;
-import p000.o6e;
-import p000.pc7;
-import p000.qad;
-import p000.rtd;
-import p000.u04;
-import p000.x5f;
+import p000.b24;
+import p000.ee7;
+import p000.fqh;
+import p000.gjg;
+import p000.h4i;
+import p000.i0g;
+import p000.m7g;
+import p000.on2;
+import p000.pn2;
+import p000.qb3;
+import p000.srh;
+import p000.uzf;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class SubjectSegmentationRegistrar implements ComponentRegistrar {
     @Override // com.google.firebase.components.ComponentRegistrar
     public final List getComponents() {
-        kn2 m15026b = ln2.m15026b(rtd.class);
-        m15026b.m14246a(da3.m5459a(pc7.class));
-        m15026b.f37218f = o6e.f48018d;
-        ln2 m14247b = m15026b.m14247b();
-        kn2 m15026b2 = ln2.m15026b(did.class);
-        m15026b2.m14246a(da3.m5459a(rtd.class));
-        m15026b2.m14246a(da3.m5459a(u04.class));
-        m15026b2.f37218f = x5f.f82645e;
-        ln2 m14247b2 = m15026b2.m14247b();
-        qad qadVar = ebd.f15156f;
-        Object[] objArr = {m14247b, m14247b2};
-        jze.m13660a(2, objArr);
-        return ebd.m6393m(2, objArr);
+        on2 m23123b = pn2.m23123b(gjg.class);
+        m23123b.m18743a(qb3.m24646a(ee7.class));
+        m23123b.f51321f = srh.f70346e;
+        pn2 m18744b = m23123b.m18744b();
+        on2 m23123b2 = pn2.m23123b(m7g.class);
+        m23123b2.m18743a(qb3.m24646a(gjg.class));
+        m23123b2.m18743a(qb3.m24646a(b24.class));
+        m23123b2.f51321f = h4i.f25807e;
+        pn2 m18744b2 = m23123b2.m18744b();
+        uzf uzfVar = i0g.f28837f;
+        Object[] objArr = {m18744b, m18744b2};
+        fqh.m7380a(2, objArr);
+        return i0g.m11307m(2, objArr);
     }
 }

@@ -1,143 +1,119 @@
 package p000;
 
-import android.animation.ValueAnimator;
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffColorFilter;
-import android.graphics.PorterDuffXfermode;
-import android.graphics.RectF;
-import android.graphics.drawable.Drawable;
-import android.widget.FrameLayout;
-import android.widget.ImageView;
-import org.telegram.messenger.web.R;
+import java.io.Serializable;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class mk2 extends FrameLayout {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class mk2 implements wu2, Serializable {
 
     /* renamed from: a */
-    public final ImageView f42569a;
+    public final wu2 f44245a;
 
     /* renamed from: b */
-    public final C1546sn f42570b;
+    public final uu2 f44246b;
 
-    /* renamed from: c */
-    public final Paint f42571c;
-
-    /* renamed from: d */
-    public final Paint f42572d;
-
-    /* renamed from: e */
-    public boolean f42573e;
-
-    /* renamed from: f */
-    public int f42574f;
-
-    /* renamed from: h */
-    public float f42575h;
-
-    /* renamed from: n */
-    public ValueAnimator f42576n;
-
-    public mk2(Context context, gi0 gi0Var) {
-        super(context);
-        Paint paint = new Paint(1);
-        this.f42571c = paint;
-        Paint paint2 = new Paint(1);
-        this.f42572d = paint2;
-        this.f42575h = 1.0f;
-        cte.m4607a(this);
-        C1546sn c1546sn = new C1546sn(false, true, true);
-        this.f42570b = c1546sn;
-        c1546sn.m24840u(-9866632);
-        c1546sn.m24842w(AbstractC1097nl.m16645M(9.0f));
-        c1546sn.setCallback(this);
-        c1546sn.m24843x(AbstractC1097nl.m16792p1("fonts/num.otf"));
-        c1546sn.f67110K = true;
-        paint.setColor(-14670806);
-        paint2.setXfermode(new PorterDuffXfermode(PorterDuff.Mode.CLEAR));
-        FrameLayout frameLayout = new FrameLayout(context);
-        cab cabVar = new cab();
-        cabVar.f7970a = gi0Var;
-        cabVar.m3733a();
-        cabVar.f7976g.setColor(-14670806);
-        cabVar.invalidateSelf();
-        cabVar.f7975f = AbstractC1097nl.m16645M(1.0f);
-        frameLayout.setBackground(cabVar);
-        addView(frameLayout, ame.m1238e(40, 40, 17));
-        ImageView m30580k = xf4.m30580k(context, R.drawable.menu_comments);
-        PorterDuff.Mode mode = PorterDuff.Mode.SRC_IN;
-        m30580k.setColorFilter(new PorterDuffColorFilter(-2960428, mode));
-        frameLayout.addView(m30580k, ame.m1238e(20, 20, 17));
-        ImageView imageView = new ImageView(context);
-        this.f42569a = imageView;
-        imageView.setImageResource(R.drawable.menu_comments_arrow);
-        imageView.setColorFilter(new PorterDuffColorFilter(-2960428, mode));
-        frameLayout.addView(imageView, ame.m1238e(20, 20, 17));
-        imageView.setPivotX(AbstractC1097nl.m16645M(10.27f));
-        imageView.setPivotY(AbstractC1097nl.m16645M(9.58f));
+    public mk2(uu2 uu2Var, wu2 wu2Var) {
+        wu2Var.getClass();
+        this.f44245a = wu2Var;
+        this.f44246b = uu2Var;
     }
 
-    /* renamed from: a */
-    public final void m15707a(boolean z, boolean z2) {
-        if (z2 && this.f42573e == z) {
-            return;
+    public final boolean equals(Object obj) {
+        boolean z;
+        if (this == obj) {
+            return true;
         }
-        this.f42573e = z;
-        ImageView imageView = this.f42569a;
-        if (z2) {
-            bi8.m2829r(imageView.animate().rotation(z ? 0.0f : 180.0f), d03.f10810h, 420L);
-        } else {
-            imageView.setRotation(z ? 0.0f : 180.0f);
-        }
-    }
-
-    @Override // android.view.ViewGroup, android.view.View
-    public final void dispatchDraw(Canvas canvas) {
-        canvas.saveLayerAlpha(0.0f, 0.0f, getWidth(), getHeight(), zk7.f90703d4, 31);
-        super.dispatchDraw(canvas);
-        float f = this.f42575h;
-        C1546sn c1546sn = this.f42570b;
-        float m24829i = c1546sn.m24829i() * f;
-        float max = Math.max(AbstractC1097nl.m16645M(12.0f), c1546sn.m24823c() + AbstractC1097nl.m16645M(6.0f));
-        canvas.save();
-        RectF rectF = AbstractC1097nl.f46076P;
-        rectF.set(getWidth() - max, 0.0f, getWidth(), AbstractC1097nl.m16645M(13.0f));
-        canvas.scale(m24829i, m24829i, rectF.centerX(), rectF.centerY());
-        rectF.inset(-AbstractC1097nl.m16645M(2.0f), -AbstractC1097nl.m16645M(2.0f));
-        canvas.drawRoundRect(rectF, rectF.height() / 2.0f, rectF.height() / 2.0f, this.f42572d);
-        rectF.set(getWidth() - max, 0.0f, getWidth(), AbstractC1097nl.m16645M(13.0f));
-        canvas.drawRoundRect(rectF, rectF.height() / 2.0f, rectF.height() / 2.0f, this.f42571c);
-        canvas.translate(((max - c1546sn.m24823c()) / 2.0f) + rectF.left, AbstractC1097nl.m16645M(7.0f));
-        c1546sn.draw(canvas);
-        canvas.restore();
-        canvas.restore();
-    }
-
-    public void setCount(int i) {
-        this.f42570b.m24839t(i <= 0 ? "" : s76.m24180E(i, ','), true, true);
-        if (this.f42574f != i) {
-            ValueAnimator valueAnimator = this.f42576n;
-            if (valueAnimator != null) {
-                valueAnimator.cancel();
-                this.f42576n = null;
+        if (obj instanceof mk2) {
+            mk2 mk2Var = (mk2) obj;
+            int i = 2;
+            mk2 mk2Var2 = mk2Var;
+            int i2 = 2;
+            while (true) {
+                wu2 wu2Var = mk2Var2.f44245a;
+                mk2Var2 = wu2Var instanceof mk2 ? (mk2) wu2Var : null;
+                if (mk2Var2 == null) {
+                    break;
+                }
+                i2++;
             }
-            ValueAnimator ofFloat = ValueAnimator.ofFloat(0.0f, 1.0f);
-            this.f42576n = ofFloat;
-            ofFloat.addUpdateListener(new ap1(this, (byte) 17));
-            this.f42576n.addListener(new zd2(this, (byte) 2));
-            AbstractC1442pw.m22214q(2.5f, this.f42576n);
-            this.f42576n.setDuration(200L);
-            this.f42576n.start();
-            this.f42574f = i;
+            mk2 mk2Var3 = this;
+            while (true) {
+                wu2 wu2Var2 = mk2Var3.f44245a;
+                mk2Var3 = wu2Var2 instanceof mk2 ? (mk2) wu2Var2 : null;
+                if (mk2Var3 == null) {
+                    break;
+                }
+                i++;
+            }
+            if (i2 == i) {
+                while (true) {
+                    uu2 uu2Var = this.f44246b;
+                    if (!xq5.m32173a(mk2Var.get(uu2Var.getKey()), uu2Var)) {
+                        z = false;
+                        break;
+                    }
+                    wu2 wu2Var3 = this.f44245a;
+                    if (!(wu2Var3 instanceof mk2)) {
+                        wu2Var3.getClass();
+                        uu2 uu2Var2 = (uu2) wu2Var3;
+                        z = xq5.m32173a(mk2Var.get(uu2Var2.getKey()), uu2Var2);
+                        break;
+                    }
+                    this = (mk2) wu2Var3;
+                }
+                if (z) {
+                    return true;
+                }
+            }
         }
-        invalidate();
+        return false;
     }
 
-    @Override // android.view.View
-    public final boolean verifyDrawable(Drawable drawable) {
-        return drawable == this.f42570b || super.verifyDrawable(drawable);
+    @Override // p000.wu2
+    public final Object fold(Object obj, vp4 vp4Var) {
+        return vp4Var.invoke(this.f44245a.fold(obj, vp4Var), this.f44246b);
+    }
+
+    @Override // p000.wu2
+    public final uu2 get(vu2 vu2Var) {
+        vu2Var.getClass();
+        while (true) {
+            uu2 uu2Var = this.f44246b.get(vu2Var);
+            if (uu2Var != null) {
+                return uu2Var;
+            }
+            wu2 wu2Var = this.f44245a;
+            if (!(wu2Var instanceof mk2)) {
+                return wu2Var.get(vu2Var);
+            }
+            this = (mk2) wu2Var;
+        }
+    }
+
+    public final int hashCode() {
+        return this.f44246b.hashCode() + this.f44245a.hashCode();
+    }
+
+    @Override // p000.wu2
+    public final wu2 minusKey(vu2 vu2Var) {
+        vu2Var.getClass();
+        uu2 uu2Var = this.f44246b;
+        uu2 uu2Var2 = uu2Var.get(vu2Var);
+        wu2 wu2Var = this.f44245a;
+        if (uu2Var2 != null) {
+            return wu2Var;
+        }
+        wu2 minusKey = wu2Var.minusKey(vu2Var);
+        return minusKey == wu2Var ? this : minusKey == hz3.f28604a ? uu2Var : new mk2(uu2Var, minusKey);
+    }
+
+    @Override // p000.wu2
+    public final wu2 plus(wu2 wu2Var) {
+        wu2Var.getClass();
+        return wu2Var == hz3.f28604a ? this : (wu2) wu2Var.fold(this, new lk2((byte) 1));
+    }
+
+    public final String toString() {
+        return "[" + ((String) fold("", new lk2((byte) 0))) + ']';
     }
 }

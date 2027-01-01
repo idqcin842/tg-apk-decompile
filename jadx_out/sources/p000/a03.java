@@ -1,33 +1,18 @@
 package p000;
 
-import android.security.keystore.KeyGenParameterSpec;
-import javax.crypto.KeyGenerator;
+import android.hardware.biometrics.BiometricPrompt;
+import android.security.identity.IdentityCredential;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
 public abstract class a03 {
     /* renamed from: a */
-    public static KeyGenParameterSpec m60a(KeyGenParameterSpec.Builder builder) {
-        return builder.build();
+    public static BiometricPrompt.CryptoObject m15a(IdentityCredential identityCredential) {
+        return new BiometricPrompt.CryptoObject(identityCredential);
     }
 
     /* renamed from: b */
-    public static KeyGenParameterSpec.Builder m61b(String str, int i) {
-        return new KeyGenParameterSpec.Builder(str, i);
-    }
-
-    /* renamed from: c */
-    public static void m62c(KeyGenerator keyGenerator, KeyGenParameterSpec keyGenParameterSpec) {
-        keyGenerator.init(keyGenParameterSpec);
-    }
-
-    /* renamed from: d */
-    public static void m63d(KeyGenParameterSpec.Builder builder) {
-        builder.setBlockModes("CBC");
-    }
-
-    /* renamed from: e */
-    public static void m64e(KeyGenParameterSpec.Builder builder) {
-        builder.setEncryptionPaddings("PKCS7Padding");
+    public static IdentityCredential m16b(BiometricPrompt.CryptoObject cryptoObject) {
+        return cryptoObject.getIdentityCredential();
     }
 }

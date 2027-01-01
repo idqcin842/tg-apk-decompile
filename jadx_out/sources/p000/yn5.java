@@ -1,42 +1,43 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class yn5 extends ki5 {
+import android.view.View;
+import android.widget.FrameLayout;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class yn5 extends FrameLayout {
+
+    /* renamed from: a */
+    public View f90392a;
 
     /* renamed from: b */
-    public final String f87757b;
+    public TextView f90393b;
 
     /* renamed from: c */
-    public final String f87758c;
+    public x09 f90394c;
 
     /* renamed from: d */
-    public final String f87759d;
+    public LinearLayout f90395d;
 
-    public yn5(String str, String str2, String str3) {
-        super("----");
-        this.f87757b = str;
-        this.f87758c = str2;
-        this.f87759d = str3;
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(80.0f), TLObject.FLAG_30));
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (obj == null || yn5.class != obj.getClass()) {
-            return false;
-        }
-        yn5 yn5Var = (yn5) obj;
-        return this.f87758c.equals(yn5Var.f87758c) && this.f87757b.equals(yn5Var.f87757b) && this.f87759d.equals(yn5Var.f87759d);
+    public void setGravity(int i) {
+        this.f90393b.setGravity(i);
     }
 
-    public final int hashCode() {
-        return this.f87759d.hashCode() + op2.m17876i(op2.m17876i(527, 31, this.f87757b), 31, this.f87758c);
+    public void setText(CharSequence charSequence) {
+        this.f90393b.setText(charSequence);
     }
 
-    @Override // p000.ki5
-    public final String toString() {
-        return this.f36913a + ": domain=" + this.f87757b + ", description=" + this.f87758c;
+    public void setTextColor(int i) {
+        TextView textView = this.f90393b;
+        z8e.m33909q(textView);
+        textView.setTextColor(i);
     }
 }

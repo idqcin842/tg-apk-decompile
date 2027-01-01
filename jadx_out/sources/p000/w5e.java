@@ -1,22 +1,37 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class w5e implements lo7 {
+import android.view.Menu;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class w5e implements vx5, ux5 {
 
     /* renamed from: a */
-    public static final w5e f79684a = new w5e();
+    public final /* synthetic */ rq3 f80784a;
 
-    static {
-        eqb.m6874x(eqb.m6864n(r8d.class, eqb.m6868r(eqb.m6864n(r8d.class, new q7d(1)), 2)));
+    /* renamed from: b */
+    public final /* synthetic */ Menu f80785b;
+
+    public /* synthetic */ w5e(rq3 rq3Var, Menu menu) {
+        this.f80784a = rq3Var;
+        this.f80785b = menu;
     }
 
-    @Override // p000.uy3
+    @Override // p000.vx5
     /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
-        }
-        throw null;
+    public final void mo3036a(String str) {
+        rq3 rq3Var = this.f80784a;
+        rq3Var.f67049b = str;
+        rq3Var.m26287b(this.f80785b);
+    }
+
+    @Override // p000.ux5
+    /* renamed from: l */
+    public final void mo3861l(Exception exc) {
+        u94.m28729d("mlkit: failed to detect language in selection");
+        u94.m28732g(exc);
+        rq3 rq3Var = this.f80784a;
+        rq3Var.f67049b = null;
+        rq3Var.m26287b(this.f80785b);
     }
 }

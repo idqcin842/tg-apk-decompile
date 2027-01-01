@@ -1,109 +1,100 @@
 package p000;
 
+import android.content.Context;
 import android.graphics.Canvas;
-import android.graphics.ColorFilter;
 import android.graphics.Paint;
-import android.graphics.drawable.Drawable;
-import org.telegram.messenger.web.R;
+import android.graphics.Rect;
+import android.graphics.RectF;
+import android.view.KeyEvent;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.Components.ChatAttachAlertPhotoLayout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class w81 extends Drawable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class w81 extends qz6 {
 
-    /* renamed from: a */
-    public final Paint f79839a;
+    /* renamed from: c0 */
+    public final /* synthetic */ byte f82158c0;
 
-    /* renamed from: b */
-    public float f79840b;
+    /* renamed from: d0 */
+    public final /* synthetic */ KeyEvent.Callback f82159d0;
 
-    /* renamed from: c */
-    public float f79841c;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ w81(KeyEvent.Callback callback, Context context, long j, AbstractC1224e abstractC1224e, s7e s7eVar, byte b) {
+        super(context, j, 0L, abstractC1224e, s7eVar);
+        this.f82158c0 = b;
+        this.f82159d0 = callback;
+    }
 
-    /* renamed from: d */
-    public long f79842d;
-
-    /* renamed from: e */
-    public boolean f79843e;
-
+    @Override // p000.qz6
     /* renamed from: f */
-    public boolean f79844f;
+    public final void mo25202f(Canvas canvas, Rect rect, float f) {
+        switch (this.f82158c0) {
+            case 0:
+                a91 a91Var = (a91) this.f82159d0;
+                Paint paint = a91Var.f812e;
+                RectF rectF = a91Var.f769C0;
+                rectF.set(rect);
+                boolean mo347g = a91Var.mo347g();
+                bk0 bk0Var = a91Var.f805a0;
+                if (!mo347g) {
+                    Paint m2472c = bk0Var.m2472c(1.0f);
+                    if (m2472c != null) {
+                        canvas.drawRoundRect(rectF, f, f, m2472c);
+                        paint.setAlpha(80);
+                        canvas.drawRoundRect(rectF, f, f, paint);
+                        break;
+                    } else {
+                        paint.setAlpha(128);
+                        canvas.drawRoundRect(rectF, f, f, paint);
+                        break;
+                    }
+                } else {
+                    a91Var.mo348h(bk0Var, canvas, a91Var.f769C0, f, false, -a91Var.f792Q.getX(), -a91Var.f792Q.getY(), false);
+                    break;
+                }
+            default:
+                super.mo25202f(canvas, rect, f);
+                break;
+        }
+    }
 
-    /* renamed from: g */
-    public boolean f79845g;
-
+    @Override // p000.qz6
     /* renamed from: h */
-    public final hz8 f79846h;
+    public final boolean mo25204h() {
+        switch (this.f82158c0) {
+            case 0:
+                return true;
+            default:
+                return super.mo25204h();
+        }
+    }
 
+    @Override // p000.qz6
     /* renamed from: i */
-    public final w7b f79847i;
-
-    /* renamed from: j */
-    public final /* synthetic */ w7b f79848j;
-
-    public w81(w7b w7bVar, w7b w7bVar2) {
-        this.f79848j = w7bVar;
-        Paint paint = new Paint(1);
-        this.f79839a = paint;
-        this.f79841c = 1.0f;
-        this.f79847i = w7bVar2;
-        hz8 hz8Var = new hz8(R.raw.chat_audio_record_delete_3, AbstractC1097nl.m16645M(28.0f), AbstractC1097nl.m16645M(28.0f), false, null);
-        this.f79846h = hz8Var;
-        hz8Var.f28519p0 = true;
-        paint.setColor(-2406842);
-        hz8Var.f28497a0 = true;
-        hz8Var.m11204M(-2406842, "Cup Red");
-        hz8Var.m11204M(-2406842, "Box");
-        hz8Var.m11217j();
+    public final void mo25205i() {
+        switch (this.f82158c0) {
+            case 1:
+                ChatAttachAlertPhotoLayout chatAttachAlertPhotoLayout = ((ny1) this.f82159d0).f48739s1;
+                if (chatAttachAlertPhotoLayout != null) {
+                    chatAttachAlertPhotoLayout.m20067m0();
+                    break;
+                }
+                break;
+        }
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void draw(Canvas canvas) {
-        boolean z = this.f79845g;
-        hz8 hz8Var = this.f79846h;
-        if (z) {
-            hz8Var.setAlpha((int) (this.f79840b * 255.0f * this.f79841c));
+    @Override // p000.qz6
+    /* renamed from: n */
+    public final void mo2562n(boolean z) {
+        switch (this.f82158c0) {
+            case 1:
+                ChatAttachAlertPhotoLayout chatAttachAlertPhotoLayout = ((ny1) this.f82159d0).f48739s1;
+                if (chatAttachAlertPhotoLayout != null) {
+                    chatAttachAlertPhotoLayout.m20067m0();
+                    break;
+                }
+                break;
         }
-        int i = (int) (this.f79840b * 255.0f * this.f79841c);
-        Paint paint = this.f79839a;
-        paint.setAlpha(i);
-        long currentTimeMillis = System.currentTimeMillis() - this.f79842d;
-        if (this.f79843e || this.f79845g) {
-            float f = (currentTimeMillis / 600.0f) + this.f79840b;
-            this.f79840b = f;
-            if (f >= 1.0f) {
-                this.f79840b = 1.0f;
-                this.f79843e = false;
-            }
-        } else {
-            float f2 = this.f79840b - (currentTimeMillis / 600.0f);
-            this.f79840b = f2;
-            if (f2 <= 0.0f) {
-                this.f79840b = 0.0f;
-                this.f79843e = true;
-            }
-        }
-        this.f79842d = System.currentTimeMillis();
-        hz8Var.setBounds(getBounds());
-        if (this.f79845g) {
-            hz8Var.draw(canvas);
-        }
-        if (!this.f79845g || !hz8Var.m11222q()) {
-            canvas.drawCircle(getBounds().centerX(), getBounds().centerY(), AbstractC1097nl.m16645M(5.0f), paint);
-        }
-        this.f79848j.invalidate();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getOpacity() {
-        return -2;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setAlpha(int i) {
-        this.f79841c = i / 255.0f;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setColorFilter(ColorFilter colorFilter) {
     }
 }

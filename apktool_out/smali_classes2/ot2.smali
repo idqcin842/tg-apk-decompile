@@ -1,249 +1,292 @@
 .class public final synthetic Lot2;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Landroid/view/View$OnClickListener;
+.implements Lar7;
+.implements Ly29;
 
 
 # instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Lbu2;
+.field public final synthetic a:Lbu2;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lbu2;B)V
+.method public synthetic constructor <init>(Lbu2;)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lot2;->a:B
+    iput-object p1, p0, Lot2;->a:Lbu2;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lot2;->b:Lbu2;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 6
-    .line 7
-    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 3
+.method public final N(Landroid/view/View;Lm39;ZZ)V
+    .locals 1
 
     .line 1
-    iget-byte p1, p0, Lot2;->a:B
+    if-eqz p2, :cond_3
 
     .line 2
     .line 3
-    const/4 v0, 0x0
+    iget-object p0, p0, Lot2;->a:Lbu2;
 
     .line 4
-    iget-object p0, p0, Lot2;->b:Lbu2;
-
     .line 5
-    .line 6
-    packed-switch p1, :pswitch_data_0
+    iget-object p1, p0, Lbu2;->P:Lrz0;
 
+    .line 6
     .line 7
+    invoke-virtual {p1}, Lz29;->getReactionsWindow()Lv03;
+
     .line 8
     .line 9
-    iget-object p1, p0, Lbu2;->l:Lzt2;
-
     .line 10
+    move-result-object p1
+
     .line 11
-    if-eqz p1, :cond_0
+    iget-object p3, p0, Lbu2;->o:Ljava/util/ArrayList;
 
     .line 12
     .line 13
-    invoke-interface {p1}, Lzt2;->q()V
+    iget-object p4, p2, Lm39;->f:Ljava/lang/String;
 
     .line 14
     .line 15
-    .line 16
-    :cond_0
-    invoke-virtual {p0}, Lbu2;->d()V
+    invoke-virtual {p3, p4}, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
 
+    .line 16
     .line 17
     .line 18
+    move-result p3
+
     .line 19
-    return-void
+    iget-object p4, p0, Lbu2;->o:Ljava/util/ArrayList;
 
     .line 20
-    :pswitch_0
-    iget-object p1, p0, Lbu2;->l:Lzt2;
-
     .line 21
+    const/4 v0, 0x0
+
     .line 22
-    if-eqz p1, :cond_1
+    if-eqz p3, :cond_0
 
     .line 23
     .line 24
-    invoke-interface {p1}, Lzt2;->O()V
+    invoke-virtual {p4}, Ljava/util/ArrayList;->size()I
 
     .line 25
     .line 26
     .line 27
-    :cond_1
-    invoke-virtual {p0}, Lbu2;->d()V
+    move-result p3
 
     .line 28
-    .line 29
-    .line 30
-    return-void
+    const/4 p4, 0x1
 
+    .line 29
+    if-le p3, p4, :cond_3
+
+    .line 30
     .line 31
-    :pswitch_1
-    iget-object p1, p0, Lbu2;->w:Landroid/app/Activity;
+    iget-object p3, p0, Lbu2;->o:Ljava/util/ArrayList;
 
     .line 32
     .line 33
-    instance-of v1, p1, Lorg/telegram/ui/LaunchActivity;
+    iget-object p2, p2, Lm39;->f:Ljava/lang/String;
 
     .line 34
     .line 35
-    if-eqz v1, :cond_3
+    invoke-virtual {p3, p2}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
 
     .line 36
     .line 37
-    check-cast p1, Lorg/telegram/ui/LaunchActivity;
-
     .line 38
+    goto :goto_0
+
     .line 39
-    invoke-virtual {p1}, Lorg/telegram/ui/LaunchActivity;->M()Ljh5;
+    :cond_0
+    iget-object p2, p2, Lm39;->f:Ljava/lang/String;
 
     .line 40
     .line 41
+    invoke-virtual {p4, p2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 42
-    move-result-object v1
-
     .line 43
-    if-eqz v1, :cond_2
-
     .line 44
-    .line 45
-    invoke-virtual {p1}, Lorg/telegram/ui/LaunchActivity;->M()Ljh5;
+    iget-object p2, p0, Lbu2;->o:Ljava/util/ArrayList;
 
+    .line 45
     .line 46
+    invoke-virtual {p2}, Ljava/util/ArrayList;->size()I
+
     .line 47
     .line 48
-    move-result-object v1
-
     .line 49
-    invoke-interface {v1}, Ljh5;->getLastFragment()Lorg/telegram/ui/ActionBar/e;
+    move-result p2
 
     .line 50
-    .line 51
-    .line 52
-    move-result-object v1
+    const/4 p3, 0x7
 
+    .line 51
+    if-le p2, p3, :cond_1
+
+    .line 52
     .line 53
-    if-eqz v1, :cond_2
+    iget-object p2, p0, Lbu2;->o:Ljava/util/ArrayList;
 
     .line 54
     .line 55
-    invoke-virtual {p1}, Lorg/telegram/ui/LaunchActivity;->M()Ljh5;
+    invoke-virtual {p2, v0}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
 
     .line 56
     .line 57
     .line 58
-    move-result-object v1
+    :cond_1
+    :goto_0
+    iget-object p2, p0, Lbu2;->P:Lrz0;
 
     .line 59
-    invoke-interface {v1}, Ljh5;->getLastFragment()Lorg/telegram/ui/ActionBar/e;
-
     .line 60
+    iget-object p3, p0, Lbu2;->o:Ljava/util/ArrayList;
+
     .line 61
     .line 62
-    move-result-object v1
+    invoke-virtual {p2, p3}, Lz29;->setSelectedEmojis(Ljava/util/ArrayList;)V
 
     .line 63
-    invoke-virtual {v1}, Lorg/telegram/ui/ActionBar/e;->dismissCurrentDialog()V
-
     .line 64
     .line 65
+    if-eqz p1, :cond_3
+
     .line 66
-    :cond_2
-    new-instance v1, Lorg/telegram/ui/PremiumPreviewFragment;
-
     .line 67
-    .line 68
-    const/4 v2, 0x5
+    iget-object p2, p1, Lv03;->m:Lr03;
 
+    .line 68
     .line 69
-    invoke-static {v2}, Lorg/telegram/ui/PremiumPreviewFragment;->q0(I)Ljava/lang/String;
+    iget-object p3, p0, Lbu2;->P:Lrz0;
 
     .line 70
     .line 71
+    const/4 p4, 0x0
+
     .line 72
-    move-result-object v2
+    invoke-virtual {p3, p4, p4, v0}, Lz29;->m(Lh27;Lmjb;Z)V
 
     .line 73
-    invoke-direct {v1, v0, v2}, Lorg/telegram/ui/PremiumPreviewFragment;-><init>(ILjava/lang/String;)V
-
     .line 74
     .line 75
-    .line 76
-    invoke-virtual {p1, v1}, Lorg/telegram/ui/LaunchActivity;->s0(Lorg/telegram/ui/ActionBar/e;)V
+    if-eqz p2, :cond_2
 
+    .line 76
     .line 77
+    iget-object p3, p0, Lbu2;->o:Ljava/util/ArrayList;
+
     .line 78
     .line 79
-    :cond_3
-    iput-boolean v0, p0, Lbu2;->K:Z
+    invoke-virtual {p2, p3}, Lf0a;->setSelectedReactions(Ljava/util/ArrayList;)V
 
     .line 80
     .line 81
-    iget-object p1, p0, Lbu2;->z:Lfu;
-
     .line 82
-    .line 83
-    invoke-virtual {p1}, Landroid/view/View;->invalidate()V
+    iget-object p0, p0, Lbu2;->P:Lrz0;
 
+    .line 83
     .line 84
+    iget-object p0, p0, Lz29;->c0:Ljava/util/ArrayList;
+
     .line 85
     .line 86
-    invoke-virtual {p0}, Lbu2;->b()V
+    invoke-virtual {p2, p0}, Lf0a;->setRecentReactions(Ljava/util/List;)V
 
     .line 87
     .line 88
     .line 89
-    return-void
+    :cond_2
+    invoke-virtual {p1}, Lv03;->d()V
 
     .line 90
-    :pswitch_2
-    iput-boolean v0, p0, Lbu2;->K:Z
-
     .line 91
     .line 92
-    iget-object p1, p0, Lbu2;->z:Lfu;
-
-    .line 93
-    .line 94
-    invoke-virtual {p1}, Landroid/view/View;->invalidate()V
-
-    .line 95
-    .line 96
-    .line 97
-    invoke-virtual {p0}, Lbu2;->b()V
-
-    .line 98
-    .line 99
-    .line 100
+    :cond_3
     return-void
+.end method
 
-    .line 101
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+.method public final O()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x1
+
+    .line 2
+    return p0
+.end method
+
+.method public final P1(Landroid/view/View;Loof;)Loof;
+    .locals 0
+
+    .line 1
+    const/4 p1, 0x0
+
+    .line 2
+    invoke-static {p2, p1}, Lgm;->J0(Loof;Z)Llp5;
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-object p1
+
+    .line 6
+    iget-object p0, p0, Lot2;->a:Lbu2;
+
+    .line 7
+    .line 8
+    iput-object p1, p0, Lbu2;->q:Llp5;
+
+    .line 9
+    .line 10
+    return-object p2
+.end method
+
+.method public final X()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final q0(Landroid/graphics/Canvas;Landroid/graphics/RectF;FFFIZ)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final r0()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final z0()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
 .end method

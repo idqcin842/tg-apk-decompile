@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_decryptedMessageMediaDocument_layer101;
 .super Lorg/telegram/tgnet/TLRPC$TL_decryptedMessageMediaDocument;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -128,42 +128,43 @@
 
     .line 43
     .line 44
-    new-instance v0, Lodb;
+    new-instance v0, Lwod;
 
     .line 45
     .line 46
-    const/4 v1, 0x0
+    const/16 v1, 0x13
 
     .line 47
-    invoke-direct {v0, v1}, Lodb;-><init>(B)V
-
     .line 48
+    invoke-direct {v0, v1}, Lwod;-><init>(B)V
+
     .line 49
     .line 50
+    .line 51
     invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
 
-    .line 51
     .line 52
     .line 53
+    .line 54
     move-result-object v0
 
-    .line 54
+    .line 55
     iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$DecryptedMessageMedia;->attributes:Ljava/util/ArrayList;
 
-    .line 55
     .line 56
+    .line 57
     invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
 
-    .line 57
     .line 58
     .line 59
+    .line 60
     move-result-object p1
 
-    .line 60
+    .line 61
     iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$DecryptedMessageMedia;->caption:Ljava/lang/String;
 
-    .line 61
     .line 62
+    .line 63
     return-void
 .end method
 

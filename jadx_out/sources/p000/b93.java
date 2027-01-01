@@ -1,53 +1,52 @@
 package p000;
 
-import java.util.HashSet;
-import java.util.Iterator;
-import java.util.Set;
-import p003j$.util.DesugarCollections;
+import android.content.Context;
+import android.graphics.Matrix;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class b93 {
-
+public final /* synthetic */ class b93 implements yj6 {
+    @Override // p000.yj6
     /* renamed from: a */
-    public final String f5065a;
-
-    /* renamed from: b */
-    public final yv4 f5066b;
-
-    public b93(Set set, yv4 yv4Var) {
-        this.f5065a = m2552b(set);
-        this.f5066b = yv4Var;
+    public final Matrix mo2012a() {
+        Matrix matrix = new Matrix();
+        matrix.setScale(1.0f, -1.0f);
+        return matrix;
     }
 
+    @Override // p000.yj6
     /* renamed from: b */
-    public static String m2552b(Set set) {
-        StringBuilder sb = new StringBuilder();
-        Iterator it = set.iterator();
-        while (it.hasNext()) {
-            t70 t70Var = (t70) it.next();
-            sb.append(t70Var.f69563a);
-            sb.append('/');
-            sb.append(t70Var.f69564b);
-            if (it.hasNext()) {
-                sb.append(' ');
-            }
-        }
-        return sb.toString();
+    public final /* synthetic */ float[] mo2013b(long j) {
+        return hb4.m10318a(this, j);
     }
 
-    /* renamed from: a */
-    public final String m2553a() {
-        Set unmodifiableSet;
-        yv4 yv4Var = this.f5066b;
-        synchronized (((HashSet) yv4Var.f88364b)) {
-            unmodifiableSet = DesugarCollections.unmodifiableSet((HashSet) yv4Var.f88364b);
-        }
-        boolean isEmpty = unmodifiableSet.isEmpty();
-        String str = this.f5065a;
-        if (isEmpty) {
-            return str;
-        }
-        return str + ' ' + m2552b(yv4Var.m31954N());
+    @Override // p000.yj6
+    /* renamed from: c */
+    public final int mo2014c() {
+        return 9729;
+    }
+
+    @Override // p000.mx4
+    /* renamed from: d */
+    public final boolean mo2015d(int i, int i2) {
+        return false;
+    }
+
+    @Override // p000.yj6
+    /* renamed from: e */
+    public final rja mo2016e(int i, int i2) {
+        return new rja(i, i2);
+    }
+
+    @Override // p000.mx4
+    /* renamed from: f */
+    public final /* synthetic */ tx4 mo2017f(Context context, boolean z) {
+        return hb4.m10320c(this, context, z);
+    }
+
+    @Override // p000.wr3
+    /* renamed from: g */
+    public final long mo2018g(long j) {
+        return j;
     }
 }

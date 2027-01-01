@@ -1,201 +1,111 @@
-.class public Lxhb;
-.super Landroid/text/style/MetricAffectingSpan;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Lxhb;
+.super Lvgb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Landroid/text/TextPaint;
+.field public new_rank:Ljava/lang/String;
 
-.field public final b:Ljava/lang/String;
+.field public prev_rank:Ljava/lang/String;
 
-
-# direct methods
-.method public constructor <init>(Landroid/text/TextPaint;Ljava/lang/String;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Landroid/text/style/MetricAffectingSpan;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lxhb;->a:Landroid/text/TextPaint;
-
-    .line 5
-    .line 6
-    iput-object p2, p0, Lxhb;->b:Ljava/lang/String;
-
-    .line 7
-    .line 8
-    return-void
-.end method
+.field public user_id:J
 
 
 # virtual methods
-.method public final updateDrawState(Landroid/text/TextPaint;)V
-    .locals 1
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    iget-object p0, p0, Lxhb;->a:Landroid/text/TextPaint;
+    const-string p0, "channelAdminLogEventActionParticipantEditRank"
 
     .line 2
     .line 3
-    if-eqz p0, :cond_0
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 2
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
+
+    .line 2
+    .line 3
     .line 4
+    move-result-wide v0
+
     .line 5
-    invoke-virtual {p0}, Landroid/graphics/Paint;->getColor()I
+    iput-wide v0, p0, Lxhb;->user_id:J
 
     .line 6
     .line 7
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
+
     .line 8
-    move-result v0
-
     .line 9
-    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setColor(I)V
-
     .line 10
-    .line 11
-    .line 12
-    invoke-virtual {p0}, Landroid/graphics/Paint;->getTypeface()Landroid/graphics/Typeface;
-
-    .line 13
-    .line 14
-    .line 15
     move-result-object v0
 
+    .line 11
+    iput-object v0, p0, Lxhb;->prev_rank:Ljava/lang/String;
+
+    .line 12
+    .line 13
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
+
+    .line 14
+    .line 15
     .line 16
-    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setTypeface(Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
+    move-result-object p1
 
     .line 17
+    iput-object p1, p0, Lxhb;->new_rank:Ljava/lang/String;
+
     .line 18
     .line 19
-    invoke-virtual {p0}, Landroid/graphics/Paint;->getFlags()I
-
-    .line 20
-    .line 21
-    .line 22
-    move-result v0
-
-    .line 23
-    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setFlags(I)V
-
-    .line 24
-    .line 25
-    .line 26
-    invoke-virtual {p0}, Landroid/graphics/Paint;->getTextSize()F
-
-    .line 27
-    .line 28
-    .line 29
-    move-result v0
-
-    .line 30
-    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setTextSize(F)V
-
-    .line 31
-    .line 32
-    .line 33
-    iget v0, p0, Landroid/text/TextPaint;->baselineShift:I
-
-    .line 34
-    .line 35
-    iput v0, p1, Landroid/text/TextPaint;->baselineShift:I
-
-    .line 36
-    .line 37
-    iget p0, p0, Landroid/text/TextPaint;->bgColor:I
-
-    .line 38
-    .line 39
-    iput p0, p1, Landroid/text/TextPaint;->bgColor:I
-
-    .line 40
-    .line 41
-    :cond_0
     return-void
 .end method
 
-.method public final updateMeasureState(Landroid/text/TextPaint;)V
-    .locals 1
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 2
 
     .line 1
-    iget-object p0, p0, Lxhb;->a:Landroid/text/TextPaint;
+    const v0, 0x5806b4ec
 
     .line 2
     .line 3
-    if-eqz p0, :cond_0
-
     .line 4
-    .line 5
-    invoke-virtual {p0}, Landroid/graphics/Paint;->getColor()I
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
+    .line 5
     .line 6
     .line 7
-    .line 8
-    move-result v0
+    iget-wide v0, p0, Lxhb;->user_id:J
 
+    .line 8
     .line 9
-    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setColor(I)V
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
 
     .line 10
     .line 11
     .line 12
-    invoke-virtual {p0}, Landroid/graphics/Paint;->getTypeface()Landroid/graphics/Typeface;
+    iget-object v0, p0, Lxhb;->prev_rank:Ljava/lang/String;
 
     .line 13
     .line 14
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
+
     .line 15
-    move-result-object v0
-
     .line 16
-    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setTypeface(Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
-
     .line 17
+    iget-object p0, p0, Lxhb;->new_rank:Ljava/lang/String;
+
     .line 18
     .line 19
-    invoke-virtual {p0}, Landroid/graphics/Paint;->getFlags()I
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
 
     .line 20
     .line 21
     .line 22
-    move-result v0
-
-    .line 23
-    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setFlags(I)V
-
-    .line 24
-    .line 25
-    .line 26
-    invoke-virtual {p0}, Landroid/graphics/Paint;->getTextSize()F
-
-    .line 27
-    .line 28
-    .line 29
-    move-result v0
-
-    .line 30
-    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setTextSize(F)V
-
-    .line 31
-    .line 32
-    .line 33
-    iget v0, p0, Landroid/text/TextPaint;->baselineShift:I
-
-    .line 34
-    .line 35
-    iput v0, p1, Landroid/text/TextPaint;->baselineShift:I
-
-    .line 36
-    .line 37
-    iget p0, p0, Landroid/text/TextPaint;->bgColor:I
-
-    .line 38
-    .line 39
-    iput p0, p1, Landroid/text/TextPaint;->bgColor:I
-
-    .line 40
-    .line 41
-    :cond_0
     return-void
 .end method

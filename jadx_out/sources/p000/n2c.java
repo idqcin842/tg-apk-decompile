@@ -1,14 +1,26 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public interface n2c {
-    /* renamed from: a */
-    void mo3335a(int i, rv7 rv7Var);
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-    /* renamed from: c */
-    void mo3336c(xob xobVar, g34 g34Var, m2c m2cVar);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public class n2c extends zzb {
+    public llb theme;
 
-    /* renamed from: d */
-    void mo3337d();
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messageActionSetChatTheme";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.theme = llb.m15714a(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1189364422);
+        this.theme.serializeToStream(outputSerializedData);
+    }
 }

@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_messagePeerReaction_layer137;
-.super Lorg/telegram/tgnet/TLRPC$MessagePeerReaction;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lc4c;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -27,7 +27,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$MessagePeerReaction;-><init>()V
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 2
     .line 3
@@ -62,7 +62,7 @@
     .line 10
     .line 11
     .line 12
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$MessagePeerReaction;->reaction:Lorg/telegram/tgnet/TLRPC$Reaction;
+    iput-object v0, p0, Lc4c;->reaction:Lorg/telegram/tgnet/TLRPC$Reaction;
 
     .line 13
     .line 14
@@ -78,16 +78,16 @@
 
     .line 19
     .line 20
-    new-instance p1, Lorg/telegram/tgnet/TLRPC$TL_peerUser;
+    new-instance p1, Ll7c;
 
     .line 21
     .line 22
-    invoke-direct {p1}, Lorg/telegram/tgnet/TLRPC$TL_peerUser;-><init>()V
+    invoke-direct {p1}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 23
     .line 24
     .line 25
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$MessagePeerReaction;->peer_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iput-object p1, p0, Lc4c;->peer_id:Lu6c;
 
     .line 26
     .line 27
@@ -95,7 +95,7 @@
 
     .line 28
     .line 29
-    iput-wide v0, p1, Lorg/telegram/tgnet/TLRPC$Peer;->user_id:J
+    iput-wide v0, p1, Lu6c;->user_id:J
 
     .line 30
     .line 31
@@ -125,7 +125,7 @@
     .line 10
     .line 11
     .line 12
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$MessagePeerReaction;->reaction:Lorg/telegram/tgnet/TLRPC$Reaction;
+    iget-object p0, p0, Lc4c;->reaction:Lorg/telegram/tgnet/TLRPC$Reaction;
 
     .line 13
     .line 14

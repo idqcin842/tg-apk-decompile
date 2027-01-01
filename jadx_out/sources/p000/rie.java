@@ -1,22 +1,21 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class rie implements lo7 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class rie extends nt5 {
 
-    /* renamed from: a */
-    public static final rie f63325a = new rie();
+    /* renamed from: W */
+    public final /* synthetic */ mje f66547W;
 
-    static {
-        eqb.m6874x(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, new yjd(1)), 2)), 3)), 4)), 5)), 6)));
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public rie(mje mjeVar, lje ljeVar) {
+        super(ljeVar);
+        this.f66547W = mjeVar;
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
-        }
-        throw null;
+    @Override // p000.nt5
+    /* renamed from: r */
+    public final boolean mo17951r() {
+        return this.f66547W.f44226y > 0;
     }
 }

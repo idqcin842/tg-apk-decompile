@@ -7,7 +7,7 @@ import android.media.AudioTrack;
 import org.webrtc.Logging;
 import org.webrtc.MediaStreamTrack;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 class WebRtcAudioManager {
     private static final int BITS_PER_SAMPLE = 16;
@@ -45,11 +45,11 @@ class WebRtcAudioManager {
 
     public static int getSampleRate(AudioManager audioManager) {
         if (WebRtcAudioUtils.runningOnEmulator()) {
-            Logging.m20926d(TAG, "Running emulator, overriding sample rate to 8 kHz.");
+            Logging.m21928d(TAG, "Running emulator, overriding sample rate to 8 kHz.");
             return 8000;
         }
         int sampleRateForApiLevel = getSampleRateForApiLevel(audioManager);
-        Logging.m20926d(TAG, "Sample rate is set to " + sampleRateForApiLevel + " Hz");
+        Logging.m21928d(TAG, "Sample rate is set to " + sampleRateForApiLevel + " Hz");
         return sampleRateForApiLevel;
     }
 

@@ -1,6 +1,6 @@
 .class public final Lorg/webrtc/RenderSynchronizer;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -136,14 +136,14 @@
 
     .line 39
     .line 40
-    new-instance v0, Li79;
+    new-instance v0, Lo89;
 
     .line 41
     .line 42
     const/4 v1, 0x1
 
     .line 43
-    invoke-direct {v0, p0, v1}, Li79;-><init>(Lorg/webrtc/RenderSynchronizer;B)V
+    invoke-direct {v0, p0, v1}, Lo89;-><init>(Lorg/webrtc/RenderSynchronizer;B)V
 
     .line 44
     .line 45
@@ -297,14 +297,14 @@
 
     .line 2
     .line 3
-    new-instance v1, Lum4;
+    new-instance v1, Luv1;
 
     .line 4
     .line 5
-    const/4 v2, 0x3
+    const/4 v2, 0x4
 
     .line 6
-    invoke-direct {v1, p0, v2}, Lum4;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v1, p0, v2}, Luv1;-><init>(Ljava/lang/Object;B)V
 
     .line 7
     .line 8
@@ -381,14 +381,14 @@
 
     .line 26
     .line 27
-    new-instance v1, Lum4;
+    new-instance v1, Luv1;
 
     .line 28
     .line 29
-    const/4 v2, 0x3
+    const/4 v2, 0x4
 
     .line 30
-    invoke-direct {v1, p0, v2}, Lum4;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v1, p0, v2}, Luv1;-><init>(Ljava/lang/Object;B)V
 
     .line 31
     .line 32
@@ -677,14 +677,14 @@
 
     .line 24
     .line 25
-    new-instance v1, Li79;
+    new-instance v1, Lo89;
 
     .line 26
     .line 27
     const/4 v2, 0x0
 
     .line 28
-    invoke-direct {v1, p0, v2}, Li79;-><init>(Lorg/webrtc/RenderSynchronizer;B)V
+    invoke-direct {v1, p0, v2}, Lo89;-><init>(Lorg/webrtc/RenderSynchronizer;B)V
 
     .line 29
     .line 30

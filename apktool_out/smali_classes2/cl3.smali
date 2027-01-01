@@ -1,172 +1,321 @@
-.class public final Lcl3;
-.super Landroid/text/style/ReplacementSpan;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lcl3;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final a:Landroid/graphics/Paint;
+.field public final synthetic a:B
 
-.field public b:I
+.field public final synthetic b:Lgl3;
 
-.field public c:F
-
-.field public d:F
+.field public final synthetic c:I
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 2
+.method public synthetic constructor <init>(Lgl3;IB)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Landroid/text/style/ReplacementSpan;-><init>()V
+    iput-byte p3, p0, Lcl3;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lcl3;->b:Lgl3;
+
     .line 4
-    new-instance v0, Landroid/graphics/Paint;
-
     .line 5
-    .line 6
-    const/4 v1, 0x1
+    iput p2, p0, Lcl3;->c:I
 
+    .line 6
     .line 7
-    invoke-direct {v0, v1}, Landroid/graphics/Paint;-><init>(I)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 8
     .line 9
     .line 10
-    iput-object v0, p0, Lcl3;->a:Landroid/graphics/Paint;
-
-    .line 11
-    .line 12
-    const/high16 v0, 0x40400000    # 3.0f
-
-    .line 13
-    .line 14
-    iput v0, p0, Lcl3;->c:F
-
-    .line 15
-    .line 16
-    iput v0, p0, Lcl3;->d:F
-
-    .line 17
-    .line 18
     return-void
 .end method
 
 
 # virtual methods
-.method public final draw(Landroid/graphics/Canvas;Ljava/lang/CharSequence;IIFIIILandroid/graphics/Paint;)V
-    .locals 0
+.method public final run()V
+    .locals 7
 
     .line 1
-    invoke-virtual {p9}, Landroid/graphics/Paint;->getColor()I
+    iget-byte v0, p0, Lcl3;->a:B
 
     .line 2
     .line 3
-    .line 4
-    move-result p2
+    const-string v1, ""
 
+    .line 4
     .line 5
-    iget-object p3, p0, Lcl3;->a:Landroid/graphics/Paint;
+    const-string v2, "Dictation: session "
 
     .line 6
     .line 7
-    if-eqz p2, :cond_0
+    const/4 v3, 0x1
 
     .line 8
+    const/4 v4, 0x0
+
     .line 9
-    invoke-virtual {p9}, Landroid/graphics/Paint;->getColor()I
+    iget v5, p0, Lcl3;->c:I
 
     .line 10
     .line 11
-    .line 12
-    move-result p2
+    iget-object p0, p0, Lcl3;->b:Lgl3;
 
+    .line 12
     .line 13
-    invoke-virtual {p3, p2}, Landroid/graphics/Paint;->setColor(I)V
+    packed-switch v0, :pswitch_data_0
 
     .line 14
     .line 15
     .line 16
-    :cond_0
-    iget p2, p0, Lcl3;->c:F
+    iget-object v0, p0, Lgl3;->g:Lml3;
 
     .line 17
     .line 18
-    invoke-static {p2}, Lnl;->O(F)F
+    iget-boolean v6, p0, Lgl3;->i:Z
 
     .line 19
     .line 20
-    .line 21
-    move-result p2
+    if-nez v6, :cond_2
 
+    .line 21
     .line 22
-    const/high16 p4, 0x40000000    # 2.0f
+    invoke-virtual {v0, v5}, Lml3;->g(I)Z
 
     .line 23
     .line 24
-    div-float/2addr p2, p4
-
     .line 25
-    iget p7, p0, Lcl3;->d:F
+    move-result v6
 
     .line 26
-    .line 27
-    invoke-static {p7}, Lnl;->O(F)F
+    if-nez v6, :cond_0
 
+    .line 27
     .line 28
+    iget v6, p0, Lgl3;->j:I
+
     .line 29
     .line 30
-    move-result p7
+    if-eq v5, v6, :cond_0
 
     .line 31
-    div-float/2addr p7, p4
-
     .line 32
-    add-float/2addr p5, p2
+    move v3, v4
 
     .line 33
-    sub-int/2addr p8, p6
+    :cond_0
+    const-string v4, " no match"
 
     .line 34
-    div-int/lit8 p8, p8, 0x2
-
     .line 35
-    .line 36
-    iget p0, p0, Lcl3;->b:I
+    invoke-static {v5, v2, v4}, Llbb;->l(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 36
     .line 37
     .line 38
-    add-int/2addr p8, p0
+    move-result-object v2
 
     .line 39
-    int-to-float p0, p8
+    if-nez v3, :cond_1
 
     .line 40
-    invoke-virtual {p1, p5, p0, p7, p3}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
-
     .line 41
+    const-string v1, " (stale, ignored)"
+
     .line 42
     .line 43
+    :cond_1
+    invoke-static {v1, v2}, Lkx8;->s(Ljava/lang/String;Ljava/lang/StringBuilder;)V
+
+    .line 44
+    .line 45
+    .line 46
+    if-eqz v3, :cond_2
+
+    .line 47
+    .line 48
+    const-string v1, "no match"
+
+    .line 49
+    .line 50
+    invoke-virtual {v0, v5, v1}, Lml3;->f(ILjava/lang/String;)V
+
+    .line 51
+    .line 52
+    .line 53
+    iget-object v1, p0, Lgl3;->d:Lfl3;
+
+    .line 54
+    .line 55
+    invoke-virtual {v0}, Lml3;->m()Ljava/lang/String;
+
+    .line 56
+    .line 57
+    .line 58
+    move-result-object v0
+
+    .line 59
+    invoke-interface {v1, v0}, Lfl3;->i(Ljava/lang/String;)V
+
+    .line 60
+    .line 61
+    .line 62
+    iget-boolean v0, p0, Lgl3;->h:Z
+
+    .line 63
+    .line 64
+    if-eqz v0, :cond_2
+
+    .line 65
+    .line 66
+    const/4 v0, 0x0
+
+    .line 67
+    invoke-virtual {p0, v0}, Lgl3;->d(Ljava/lang/String;)V
+
+    .line 68
+    .line 69
+    .line 70
+    :cond_2
     return-void
-.end method
 
-.method public final getSize(Landroid/graphics/Paint;Ljava/lang/CharSequence;IILandroid/graphics/Paint$FontMetricsInt;)I
-    .locals 0
+    .line 71
+    :pswitch_0
+    iput v5, p0, Lgl3;->j:I
 
-    .line 1
-    iget p0, p0, Lcl3;->c:F
+    .line 72
+    .line 73
+    iget-object p0, p0, Lgl3;->g:Lml3;
 
-    .line 2
-    .line 3
-    invoke-static {p0}, Lnl;->M(F)I
+    .line 74
+    .line 75
+    iget-boolean v0, p0, Lml3;->f:Z
 
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
+    .line 76
+    .line 77
+    if-eqz v0, :cond_3
 
-    .line 7
-    return p0
+    .line 78
+    .line 79
+    const-string v0, "superseded"
+
+    .line 80
+    .line 81
+    invoke-virtual {p0, v0}, Lml3;->c(Ljava/lang/String;)V
+
+    .line 82
+    .line 83
+    .line 84
+    :cond_3
+    iput v5, p0, Lml3;->e:I
+
+    .line 85
+    .line 86
+    iput-boolean v3, p0, Lml3;->f:Z
+
+    .line 87
+    .line 88
+    iput-object v1, p0, Lml3;->b:Ljava/lang/String;
+
+    .line 89
+    .line 90
+    iput-object v1, p0, Lml3;->c:Ljava/lang/String;
+
+    .line 91
+    .line 92
+    iput-boolean v4, p0, Lml3;->d:Z
+
+    .line 93
+    .line 94
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 95
+    .line 96
+    const-string v1, "session "
+
+    .line 97
+    .line 98
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 99
+    .line 100
+    .line 101
+    invoke-virtual {v0, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 102
+    .line 103
+    .line 104
+    const-string v1, " begin"
+
+    .line 105
+    .line 106
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 107
+    .line 108
+    .line 109
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 110
+    .line 111
+    .line 112
+    move-result-object v0
+
+    .line 113
+    invoke-virtual {p0, v0}, Lml3;->i(Ljava/lang/String;)V
+
+    .line 114
+    .line 115
+    .line 116
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    .line 117
+    .line 118
+    invoke-direct {p0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 119
+    .line 120
+    .line 121
+    invoke-virtual {p0, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 122
+    .line 123
+    .line 124
+    const-string v0, " start (simulated)"
+
+    .line 125
+    .line 126
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 127
+    .line 128
+    .line 129
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 130
+    .line 131
+    .line 132
+    move-result-object p0
+
+    .line 133
+    invoke-static {p0}, Lu94;->b(Ljava/lang/String;)V
+
+    .line 134
+    .line 135
+    .line 136
+    return-void
+
+    .line 137
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

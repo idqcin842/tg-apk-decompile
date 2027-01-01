@@ -1,25 +1,29 @@
 .class public final synthetic Lpn6;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ls8c;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Lho6;
+.field public final synthetic a:Ldq6;
 
-.field public final synthetic b:I
+.field public final synthetic b:[Z
 
-.field public final synthetic c:I
+.field public final synthetic c:Lorg/telegram/tgnet/TLRPC$StickerSet;
 
-.field public final synthetic d:I
+.field public final synthetic d:B
 
-.field public final synthetic e:J
+.field public final synthetic e:I
+
+.field public final synthetic f:Lorg/telegram/tgnet/TLRPC$TL_messages_stickerSet;
+
+.field public final synthetic h:Ljava/lang/Runnable;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lho6;IIIJ)V
+.method public synthetic constructor <init>(Ldq6;[ZLorg/telegram/tgnet/TLRPC$StickerSet;IILorg/telegram/tgnet/TLRPC$TL_messages_stickerSet;Ljava/lang/Runnable;)V
     .locals 0
 
     .line 1
@@ -28,307 +32,280 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lpn6;->a:Lho6;
+    iput-object p1, p0, Lpn6;->a:Ldq6;
 
     .line 5
     .line 6
-    iput p2, p0, Lpn6;->b:I
+    iput-object p2, p0, Lpn6;->b:[Z
 
     .line 7
     .line 8
-    iput p3, p0, Lpn6;->c:I
+    iput-object p3, p0, Lpn6;->c:Lorg/telegram/tgnet/TLRPC$StickerSet;
 
     .line 9
     .line 10
-    iput p4, p0, Lpn6;->d:I
+    iput-byte p4, p0, Lpn6;->d:B
 
     .line 11
     .line 12
-    iput-wide p5, p0, Lpn6;->e:J
+    iput p5, p0, Lpn6;->e:I
 
     .line 13
     .line 14
+    iput-object p6, p0, Lpn6;->f:Lorg/telegram/tgnet/TLRPC$TL_messages_stickerSet;
+
+    .line 15
+    .line 16
+    iput-object p7, p0, Lpn6;->h:Ljava/lang/Runnable;
+
+    .line 17
+    .line 18
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 5
+.method public final run()V
+    .locals 12
 
     .line 1
-    check-cast p1, Ljava/util/ArrayList;
+    iget-object v0, p0, Lpn6;->a:Ldq6;
 
     .line 2
     .line 3
-    check-cast p2, Ljava/util/ArrayList;
+    iget-object v1, v0, Ldq6;->b0:[J
 
     .line 4
     .line 5
-    check-cast p3, Ljava/util/ArrayList;
+    iget-object v2, v0, Ldq6;->K:[Ljava/util/ArrayList;
 
     .line 6
     .line 7
-    check-cast p4, Ljava/util/ArrayList;
+    iget-object v3, p0, Lpn6;->b:[Z
 
     .line 8
     .line 9
-    iget-object v0, p0, Lpn6;->a:Lho6;
+    const/4 v6, 0x0
 
     .line 10
+    aget-boolean v4, v3, v6
+
     .line 11
-    iget v1, v0, Lho6;->S0:I
-
     .line 12
-    .line 13
-    iget v2, p0, Lpn6;->b:I
+    if-eqz v4, :cond_0
 
+    .line 13
     .line 14
+    return-void
+
     .line 15
-    if-ne v2, v1, :cond_1
+    :cond_0
+    const/4 v7, 0x1
 
     .line 16
-    .line 17
-    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
+    aput-boolean v7, v3, v6
 
+    .line 17
     .line 18
+    iget-object v3, p0, Lpn6;->c:Lorg/telegram/tgnet/TLRPC$StickerSet;
+
     .line 19
     .line 20
-    move-result v1
+    iget-wide v4, v3, Lorg/telegram/tgnet/TLRPC$StickerSet;->id:J
 
     .line 21
-    iget v2, p0, Lpn6;->c:I
-
     .line 22
+    invoke-virtual {v0, v4, v5, v6}, Ldq6;->j1(JZ)V
+
     .line 23
-    const/4 v3, 0x0
-
     .line 24
-    const/4 v4, 0x1
-
     .line 25
-    if-ne v1, v2, :cond_0
+    iput-boolean v6, v3, Lorg/telegram/tgnet/TLRPC$StickerSet;->archived:Z
 
     .line 26
     .line 27
-    move v1, v4
+    move-object v4, v1
 
     .line 28
-    goto :goto_0
+    iget-byte v1, p0, Lpn6;->d:B
 
     .line 29
-    :cond_0
-    move v1, v3
-
     .line 30
-    :goto_0
-    iput-boolean v1, v0, Lho6;->i1:Z
+    aget-object v5, v2, v1
 
     .line 31
     .line 32
-    iput-boolean v3, v0, Lho6;->h1:Z
+    iget v8, p0, Lpn6;->e:I
 
     .line 33
     .line 34
-    invoke-virtual {v0}, Ldd0;->getMessagesController()Ld97;
+    iget-object v9, p0, Lpn6;->f:Lorg/telegram/tgnet/TLRPC$TL_messages_stickerSet;
 
     .line 35
     .line 36
+    invoke-virtual {v5, v8, v9}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
+
     .line 37
-    move-result-object v1
-
     .line 38
-    invoke-virtual {v1, p2, v4}, Ld97;->k4(Ljava/util/ArrayList;Z)V
-
     .line 39
+    iget-object v5, v0, Ldq6;->M:Ljg6;
+
     .line 40
     .line 41
-    invoke-virtual {v0}, Ldd0;->getMessagesController()Ld97;
+    iget-wide v10, v3, Lorg/telegram/tgnet/TLRPC$StickerSet;->id:J
 
     .line 42
     .line 43
+    invoke-virtual {v5, v10, v11, v9}, Ljg6;->k(JLjava/lang/Object;)V
+
     .line 44
-    move-result-object p2
-
     .line 45
-    invoke-virtual {p2, p3, v4}, Ld97;->d4(Ljava/util/ArrayList;Z)V
-
     .line 46
+    iget-object v5, v0, Ldq6;->N:Ljg6;
+
     .line 47
     .line 48
-    iget p2, v0, Ldd0;->currentAccount:I
+    iget-wide v10, v3, Lorg/telegram/tgnet/TLRPC$StickerSet;->id:J
 
     .line 49
     .line 50
-    invoke-static {p2}, Lcm;->g(I)Lyl;
+    invoke-virtual {v5, v10, v11, v9}, Ljg6;->k(JLjava/lang/Object;)V
 
     .line 51
     .line 52
     .line 53
-    move-result-object p2
+    iget-object v5, v3, Lorg/telegram/tgnet/TLRPC$StickerSet;->short_name:Ljava/lang/String;
 
     .line 54
-    invoke-virtual {p2, p4}, Lyl;->c(Ljava/util/ArrayList;)V
-
     .line 55
+    if-eqz v5, :cond_1
+
     .line 56
     .line 57
-    iput-object p1, v0, Lho6;->b1:Ljava/util/ArrayList;
+    iget-object v8, v0, Ldq6;->R:Lj$/util/concurrent/ConcurrentHashMap;
 
     .line 58
     .line 59
-    invoke-virtual {v0}, Lho6;->n2()V
+    invoke-virtual {v5}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
 
     .line 60
     .line 61
     .line 62
-    invoke-virtual {v0}, Ldd0;->getNotificationCenter()Lzk7;
+    move-result-object v5
 
     .line 63
+    invoke-virtual {v8, v5, v9}, Lj$/util/concurrent/ConcurrentHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 64
     .line 65
-    move-result-object p1
-
     .line 66
-    iget p2, p0, Lpn6;->d:I
+    :cond_1
+    iget-object v5, v0, Ldq6;->X:Ljg6;
 
     .line 67
     .line 68
-    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    iget-wide v8, v3, Lorg/telegram/tgnet/TLRPC$StickerSet;->id:J
 
     .line 69
     .line 70
+    invoke-virtual {v5, v8, v9}, Ljg6;->l(J)V
+
     .line 71
-    move-result-object p2
-
     .line 72
-    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
     .line 73
+    aget-object v3, v2, v1
+
     .line 74
     .line 75
-    move-result-object p3
+    invoke-static {v3}, Ldq6;->t(Ljava/util/ArrayList;)J
 
     .line 76
-    invoke-virtual {v0}, Lho6;->e0()I
-
     .line 77
     .line 78
+    move-result-wide v8
+
     .line 79
-    move-result p4
+    aput-wide v8, v4, v1
 
     .line 80
-    invoke-static {p4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
     .line 81
+    aget-object v5, v2, v1
+
     .line 82
     .line 83
-    move-result-object p4
+    iget-object v2, v0, Ldq6;->c0:[I
 
     .line 84
-    iget-wide v1, p0, Lpn6;->e:J
-
     .line 85
+    aget v2, v2, v1
+
     .line 86
-    invoke-static {v1, v2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
     .line 87
+    move-wide v3, v8
+
     .line 88
+    invoke-virtual/range {v0 .. v5}, Ldq6;->O1(IIJLjava/util/ArrayList;)V
+
     .line 89
-    move-result-object p0
-
     .line 90
-    iget v1, v0, Lho6;->f1:I
-
     .line 91
-    .line 92
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    iget-object p0, p0, Lpn6;->h:Ljava/lang/Runnable;
 
+    .line 92
     .line 93
+    if-eqz p0, :cond_2
+
     .line 94
     .line 95
-    move-result-object v1
+    invoke-interface {p0}, Ljava/lang/Runnable;->run()V
 
     .line 96
-    invoke-virtual {v0}, Lho6;->k0()I
-
     .line 97
     .line 98
+    :cond_2
+    invoke-virtual {v0}, Lyd0;->getNotificationCenter()Lxm7;
+
     .line 99
-    move-result v0
-
     .line 100
-    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
     .line 101
+    move-result-object p0
+
     .line 102
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
     .line 103
+    .line 104
+    .line 105
     move-result-object v0
 
-    .line 104
-    const/4 v2, 0x7
-
-    .line 105
-    new-array v2, v2, [Ljava/lang/Object;
-
     .line 106
+    const/4 v1, 0x2
+
     .line 107
-    aput-object p2, v2, v3
+    new-array v1, v1, [Ljava/lang/Object;
 
     .line 108
     .line 109
-    aput-object p3, v2, v4
+    aput-object v0, v1, v6
 
     .line 110
     .line 111
-    const/4 p2, 0x2
+    sget-object v0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
 
     .line 112
-    aput-object p4, v2, p2
-
     .line 113
-    .line 114
-    const/4 p2, 0x3
+    aput-object v0, v1, v7
 
+    .line 114
     .line 115
-    aput-object p0, v2, p2
+    sget v0, Lxm7;->y0:I
 
     .line 116
     .line 117
-    const/4 p0, 0x4
+    invoke-virtual {p0, v0, v1}, Lxm7;->k(I[Ljava/lang/Object;)V
 
     .line 118
-    aput-object v1, v2, p0
-
     .line 119
     .line 120
-    const/4 p0, 0x5
-
-    .line 121
-    aput-object v0, v2, p0
-
-    .line 122
-    .line 123
-    sget-object p0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-
-    .line 124
-    .line 125
-    const/4 p2, 0x6
-
-    .line 126
-    aput-object p0, v2, p2
-
-    .line 127
-    .line 128
-    sget p0, Lzk7;->I0:I
-
-    .line 129
-    .line 130
-    invoke-virtual {p1, p0, v2}, Lzk7;->k(I[Ljava/lang/Object;)V
-
-    .line 131
-    .line 132
-    .line 133
-    :cond_1
     return-void
 .end method

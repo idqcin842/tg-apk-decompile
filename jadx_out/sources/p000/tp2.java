@@ -1,124 +1,109 @@
 package p000;
 
 import android.content.SharedPreferences;
-import java.util.HashSet;
-import java.util.Iterator;
-import java.util.Set;
-import org.telegram.tgnet.TLRPC;
-import p003j$.util.DesugarCollections;
+import java.util.function.IntSupplier;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class tp2 extends jp2 {
+public final class tp2 extends op2 {
 
     /* renamed from: d */
-    public final Set f71026d;
+    public final IntSupplier f72895d;
 
     /* renamed from: e */
-    public final int f71027e;
+    public final int f72896e;
 
     /* renamed from: f */
-    public volatile Set f71028f;
+    public final int f72897f;
 
-    public tp2(String str, Set set, int i) {
+    /* renamed from: g */
+    public final Integer f72898g;
+
+    /* renamed from: h */
+    public final int f72899h;
+
+    /* renamed from: i */
+    public volatile boolean f72900i;
+
+    /* renamed from: j */
+    public volatile int f72901j;
+
+    public tp2(String str, IntSupplier intSupplier, int i, int i2, Integer num, int i3) {
         super(str);
-        Set unmodifiableSet = DesugarCollections.unmodifiableSet(new HashSet(set));
-        this.f71026d = unmodifiableSet;
-        this.f71027e = i;
-        this.f71028f = unmodifiableSet;
+        this.f72895d = intSupplier;
+        this.f72896e = i;
+        this.f72897f = i2;
+        this.f72898g = num;
+        this.f72899h = i3;
     }
 
-    @Override // p000.jp2
+    @Override // p000.op2
     /* renamed from: b */
-    public final boolean mo827b(SharedPreferences.Editor editor, TLRPC.JSONValue jSONValue) {
-        if (jSONValue instanceof TLRPC.TL_jsonArray) {
-            TLRPC.TL_jsonArray tL_jsonArray = (TLRPC.TL_jsonArray) jSONValue;
-            HashSet hashSet = new HashSet();
-            int size = tL_jsonArray.value.size();
-            for (int i = 0; i < size; i++) {
-                TLRPC.JSONValue jSONValue2 = tL_jsonArray.value.get(i);
-                if (jSONValue2 instanceof TLRPC.TL_jsonNumber) {
-                    double d = ((TLRPC.TL_jsonNumber) jSONValue2).value;
-                    if (d == Math.rint(d) && Math.abs(d) < 9.223372036854776E18d) {
-                        hashSet.add(Long.valueOf((long) d));
-                    }
-                } else if (jSONValue2 instanceof TLRPC.TL_jsonString) {
-                    String str = ((TLRPC.TL_jsonString) jSONValue2).value;
-                    Long l = null;
-                    if (str != null) {
-                        try {
-                            l = Long.valueOf(Long.parseLong(str));
-                        } catch (NumberFormatException unused) {
-                        }
-                    }
-                    if (l != null) {
-                        hashSet.add(l);
-                    }
-                }
+    public final boolean mo14423b(SharedPreferences.Editor editor, pyb pybVar) {
+        double d;
+        if (pybVar instanceof tyb) {
+            d = ((tyb) pybVar).value;
+        } else {
+            if (this.f72898g == null) {
+                return false;
             }
-            if (!hashSet.equals(this.f71028f)) {
-                this.f71028f = DesugarCollections.unmodifiableSet(hashSet);
-                HashSet hashSet2 = new HashSet();
-                Iterator it = hashSet.iterator();
-                while (it.hasNext()) {
-                    hashSet2.add(Long.toString(((Long) it.next()).longValue()));
-                }
-                editor.putStringSet(m13471e(), hashSet2);
+            if (!(pybVar instanceof ryb)) {
+                return mo14424c(editor);
+            }
+            d = ((ryb) pybVar).value ? r0.intValue() : 0.0d;
+        }
+        if (d != Math.rint(d) || d < -2.147483648E9d || d > 2.147483647E9d) {
+            return false;
+        }
+        int max = Math.max(this.f72896e, Math.min(this.f72897f, (int) d));
+        if (max == m28055f()) {
+            return false;
+        }
+        this.f72901j = max;
+        this.f72900i = true;
+        editor.putInt(m18781e(), max);
+        return true;
+    }
+
+    @Override // p000.op2
+    /* renamed from: c */
+    public final boolean mo14424c(SharedPreferences.Editor editor) {
+        if (this.f72899h == 2 && this.f72900i) {
+            int i = this.f72901j;
+            this.f72900i = false;
+            editor.remove(m18781e());
+            if (i != m28055f()) {
                 return true;
             }
         }
         return false;
     }
 
-    @Override // p000.jp2
-    /* renamed from: c */
-    public final boolean mo828c(SharedPreferences.Editor editor) {
-        if (this.f71027e != 2 || this.f71028f.equals(this.f71026d)) {
-            return false;
-        }
-        this.f71028f = this.f71026d;
-        editor.remove(m13471e());
-        return true;
-    }
-
-    /* JADX WARN: Removed duplicated region for block: B:14:0x0033 A[SYNTHETIC] */
-    /* JADX WARN: Removed duplicated region for block: B:18:0x0019 A[SYNTHETIC] */
-    @Override // p000.jp2
+    @Override // p000.op2
     /* renamed from: d */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final void mo829d(SharedPreferences sharedPreferences) {
-        Long valueOf;
+    public final void mo14425d(SharedPreferences sharedPreferences) {
         try {
-            Set<String> stringSet = sharedPreferences.getStringSet(m13471e(), null);
-            if (stringSet == null) {
-                this.f71028f = this.f71026d;
+            if (!sharedPreferences.contains(m18781e())) {
+                this.f72900i = false;
                 return;
             }
-            HashSet hashSet = new HashSet();
-            for (String str : stringSet) {
-                if (str != null) {
-                    try {
-                        valueOf = Long.valueOf(Long.parseLong(str));
-                    } catch (NumberFormatException unused) {
-                    }
-                    if (valueOf == null) {
-                        hashSet.add(valueOf);
-                    }
-                }
-                valueOf = null;
-                if (valueOf == null) {
-                }
-            }
-            this.f71028f = DesugarCollections.unmodifiableSet(hashSet);
+            this.f72901j = Math.max(this.f72896e, Math.min(this.f72897f, sharedPreferences.getInt(m18781e(), 0)));
+            this.f72900i = true;
         } catch (ClassCastException e) {
-            f84.m7252g(e);
-            this.f71028f = this.f71026d;
+            u94.m28732g(e);
+            this.f72900i = false;
         }
+    }
+
+    /* renamed from: f */
+    public final int m28055f() {
+        if (this.f72900i) {
+            return this.f72901j;
+        }
+        return Math.max(this.f72896e, Math.min(this.f72897f, this.f72895d.getAsInt()));
     }
 
     public final String toString() {
-        return this.f34733a + "=" + this.f71028f;
+        return this.f51450a + "=" + m28055f();
     }
 }

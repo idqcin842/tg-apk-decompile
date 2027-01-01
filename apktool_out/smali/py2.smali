@@ -1,419 +1,559 @@
-.class public final synthetic Lpy2;
+.class public final Lpy2;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lorg/webrtc/NativeLifecycleLock$NativeDisposer;
-.implements Le46;
+.implements Lay2;
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final a:Landroid/credentials/CredentialManager;
 
 
 # direct methods
-.method public synthetic constructor <init>()V
+.method public constructor <init>(Landroid/content/Context;)V
     .locals 1
 
-    .line 9
-    const/4 v0, 0x5
-
-    iput-byte v0, p0, Lpy2;->a:B
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Lck;)V
-    .locals 0
-
     .line 1
-    const/16 p1, 0x1c
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    iput-byte p1, p0, Lpy2;->a:B
-
     .line 4
-    .line 5
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 5
     .line 6
     .line 7
-    .line 8
-    return-void
-.end method
+    const-string v0, "credential"
 
-.method public synthetic constructor <init>(Lck;IB)V
-    .locals 0
+    .line 8
+    .line 9
+    invoke-virtual {p1, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
 
     .line 10
-    iput-byte p3, p0, Lpy2;->a:B
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Lck;II)V
-    .locals 0
-
     .line 11
-    const/16 p1, 0x1a
-
-    iput-byte p1, p0, Lpy2;->a:B
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Lck;IIZ)V
-    .locals 0
-
     .line 12
-    const/16 p1, 0x12
-
-    iput-byte p1, p0, Lpy2;->a:B
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Lck;Ljava/lang/Object;B)V
-    .locals 0
-
-    .line 14
-    iput-byte p3, p0, Lpy2;->a:B
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Lck;Ljava/lang/String;JJB)V
-    .locals 0
-
-    .line 15
-    iput-byte p7, p0, Lpy2;->a:B
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Lck;Lo66;Lgp6;I)V
-    .locals 0
+    move-result-object p1
 
     .line 13
-    const/16 p1, 0x1b
+    check-cast p1, Landroid/credentials/CredentialManager;
 
-    iput-byte p1, p0, Lpy2;->a:B
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Lck;Z)V
-    .locals 0
+    .line 14
+    .line 15
+    iput-object p1, p0, Lpy2;->a:Landroid/credentials/CredentialManager;
 
     .line 16
-    const/16 p1, 0xb
-
-    iput-byte p1, p0, Lpy2;->a:B
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Lck;ZIB)V
-    .locals 0
-
     .line 17
-    iput-byte p4, p0, Lpy2;->a:B
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     return-void
 .end method
 
 
 # virtual methods
-.method public final dispose(J)V
-    .locals 0
+.method public final isAvailableOnDevice()Z
+    .locals 2
 
     .line 1
-    invoke-static {p1, p2}, Lorg/webrtc/DataChannel;->c(J)V
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 2
     .line 3
-    .line 4
-    return-void
-.end method
-
-.method public final invoke(Ljava/lang/Object;)V
-    .locals 0
-
-    .line 1
-    iget-byte p0, p0, Lpy2;->a:B
-
-    .line 2
-    .line 3
-    check-cast p1, Ldk;
+    const/16 v1, 0x22
 
     .line 4
     .line 5
-    packed-switch p0, :pswitch_data_0
+    if-lt v0, v1, :cond_0
 
     .line 6
     .line 7
+    iget-object p0, p0, Lpy2;->a:Landroid/credentials/CredentialManager;
+
     .line 8
+    .line 9
+    if-eqz p0, :cond_0
+
+    .line 10
+    .line 11
+    const/4 p0, 0x1
+
+    .line 12
+    return p0
+
+    .line 13
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 14
+    return p0
+.end method
+
+.method public final onCreateCredential(Landroid/content/Context;Ltw2;Landroid/os/CancellationSignal;Ljava/util/concurrent/Executor;Lxx2;)V
+    .locals 6
+
+    .line 1
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    check-cast p5, Lavf;
+
+    .line 5
+    .line 6
+    iget-object v0, p0, Lpy2;->a:Landroid/credentials/CredentialManager;
+
+    .line 7
+    .line 8
+    if-nez v0, :cond_0
 
     .line 9
     .line 10
-    .line 11
-    return-void
+    new-instance p0, Lnw2;
 
+    .line 11
     .line 12
-    :pswitch_0
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    const-string p1, "Your device doesn\'t support credential manager"
 
     .line 13
     .line 14
+    const/4 p2, 0x3
+
     .line 15
-    return-void
+    invoke-direct {p0, p1, p2}, Lnw2;-><init>(Ljava/lang/CharSequence;B)V
 
     .line 16
-    :pswitch_1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 17
     .line 18
+    invoke-interface {p5, p0}, Lxx2;->w(Ljava/lang/Object;)V
+
     .line 19
-    return-void
-
     .line 20
-    :pswitch_2
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 21
-    .line 22
-    .line 23
     return-void
 
+    .line 22
+    :cond_0
+    new-instance v5, Loy2;
+
+    .line 23
     .line 24
-    :pswitch_3
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    move-object v1, p2
 
     .line 25
+    check-cast v1, Lkx2;
+
     .line 26
     .line 27
-    return-void
+    invoke-direct {v5, p5, v1, p0}, Loy2;-><init>(Lavf;Lkx2;Lpy2;)V
 
     .line 28
-    :pswitch_4
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 29
     .line 30
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 31
-    return-void
-
     .line 32
-    :pswitch_5
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 33
+    new-instance p0, Landroid/credentials/CreateCredentialRequest$Builder;
+
     .line 34
     .line 35
-    return-void
+    iget-object p0, p2, Ltw2;->a:Landroid/os/Bundle;
 
     .line 36
-    :pswitch_6
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 37
+    iget-object p5, p2, Ltw2;->c:Lg5;
+
     .line 38
     .line 39
-    return-void
+    new-instance v1, Landroid/os/Bundle;
 
     .line 40
-    :pswitch_7
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 41
+    invoke-direct {v1}, Landroid/os/Bundle;-><init>()V
+
     .line 42
     .line 43
-    return-void
-
     .line 44
-    :pswitch_8
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    const-string v2, "androidx.credentials.BUNDLE_KEY_USER_ID"
 
     .line 45
     .line 46
-    .line 47
-    return-void
+    iget-object v3, p5, Lg5;->b:Ljava/lang/String;
 
+    .line 47
     .line 48
-    :pswitch_9
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v1, v2, v3}, Landroid/os/Bundle;->putCharSequence(Ljava/lang/String;Ljava/lang/CharSequence;)V
 
     .line 49
     .line 50
     .line 51
-    return-void
+    iget-object p5, p5, Lg5;->c:Ljava/lang/String;
 
     .line 52
-    :pswitch_a
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 53
+    invoke-static {p5}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
     .line 54
     .line 55
-    return-void
-
     .line 56
-    :pswitch_b
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    move-result v2
 
     .line 57
+    if-nez v2, :cond_1
+
     .line 58
     .line 59
-    return-void
+    const-string v2, "androidx.credentials.BUNDLE_KEY_USER_DISPLAY_NAME"
 
     .line 60
-    :pswitch_c
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 61
+    invoke-virtual {v1, v2, p5}, Landroid/os/Bundle;->putCharSequence(Ljava/lang/String;Ljava/lang/CharSequence;)V
+
     .line 62
     .line 63
-    return-void
-
     .line 64
-    :pswitch_d
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    :cond_1
+    const p5, 0x7f080094
 
     .line 65
     .line 66
     .line 67
-    return-void
+    invoke-static {p1, p5}, Landroid/graphics/drawable/Icon;->createWithResource(Landroid/content/Context;I)Landroid/graphics/drawable/Icon;
 
     .line 68
-    :pswitch_e
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 69
     .line 70
+    move-result-object p5
+
     .line 71
-    return-void
+    const-string v2, "androidx.credentials.BUNDLE_KEY_CREDENTIAL_TYPE_ICON"
 
     .line 72
-    :pswitch_f
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 73
+    invoke-virtual {v1, v2, p5}, Landroid/os/Bundle;->putParcelable(Ljava/lang/String;Landroid/os/Parcelable;)V
+
     .line 74
     .line 75
-    return-void
-
     .line 76
-    :pswitch_10
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    const-string p5, "androidx.credentials.BUNDLE_KEY_REQUEST_DISPLAY_INFO"
 
     .line 77
     .line 78
+    invoke-virtual {p0, p5, v1}, Landroid/os/Bundle;->putBundle(Ljava/lang/String;Landroid/os/Bundle;)V
+
     .line 79
-    return-void
-
     .line 80
-    :pswitch_11
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 81
+    iget-object p2, p2, Ltw2;->b:Landroid/os/Bundle;
+
     .line 82
     .line 83
-    return-void
+    new-instance p5, Landroid/credentials/CreateCredentialRequest$Builder;
 
     .line 84
-    :pswitch_12
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 85
+    const-string v1, "androidx.credentials.TYPE_PUBLIC_KEY_CREDENTIAL"
+
     .line 86
     .line 87
-    return-void
+    invoke-direct {p5, v1, p0, p2}, Landroid/credentials/CreateCredentialRequest$Builder;-><init>(Ljava/lang/String;Landroid/os/Bundle;Landroid/os/Bundle;)V
 
     .line 88
-    :pswitch_13
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 89
     .line 90
+    const/4 p0, 0x0
+
     .line 91
-    return-void
+    invoke-virtual {p5, p0}, Landroid/credentials/CreateCredentialRequest$Builder;->setIsSystemProviderRequired(Z)Landroid/credentials/CreateCredentialRequest$Builder;
 
     .line 92
-    :pswitch_14
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 93
     .line 94
+    move-result-object p0
+
     .line 95
-    return-void
+    const/4 p2, 0x1
 
     .line 96
-    :pswitch_15
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {p0, p2}, Landroid/credentials/CreateCredentialRequest$Builder;->setAlwaysSendAppInfoToProvider(Z)Landroid/credentials/CreateCredentialRequest$Builder;
 
     .line 97
     .line 98
     .line 99
-    return-void
+    move-result-object p0
 
     .line 100
-    :pswitch_16
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 101
     .line 102
     .line 103
-    return-void
+    invoke-virtual {p0}, Landroid/credentials/CreateCredentialRequest$Builder;->build()Landroid/credentials/CreateCredentialRequest;
 
     .line 104
-    nop
+    .line 105
+    .line 106
+    move-result-object v2
+
+    .line 107
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 108
+    .line 109
+    .line 110
+    move-object v1, p1
+
+    .line 111
+    move-object v3, p3
+
+    .line 112
+    move-object v4, p4
+
+    .line 113
+    invoke-virtual/range {v0 .. v5}, Landroid/credentials/CredentialManager;->createCredential(Landroid/content/Context;Landroid/credentials/CreateCredentialRequest;Landroid/os/CancellationSignal;Ljava/util/concurrent/Executor;Landroid/os/OutcomeReceiver;)V
+
+    .line 114
+    .line 115
+    .line 116
+    return-void
+.end method
+
+.method public final onGetCredential(Landroid/content/Context;Lct4;Landroid/os/CancellationSignal;Ljava/util/concurrent/Executor;Lxx2;)V
+    .locals 7
+
+    .line 1
+    invoke-virtual {p4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    move-object v0, p0
+
+    .line 5
+    iget-object p0, v0, Lpy2;->a:Landroid/credentials/CredentialManager;
+
+    .line 6
+    .line 7
+    if-nez p0, :cond_0
+
+    .line 8
+    .line 9
+    new-instance p0, Lzs4;
+
+    .line 10
+    .line 11
+    const-string p1, "Your device doesn\'t support credential manager"
+
+    .line 12
+    .line 13
+    const/4 p2, 0x3
+
+    .line 14
+    invoke-direct {p0, p1, p2}, Lzs4;-><init>(Ljava/lang/CharSequence;B)V
+
+    .line 15
+    .line 16
+    .line 17
+    invoke-interface {p5, p0}, Lxx2;->w(Ljava/lang/Object;)V
+
+    .line 18
+    .line 19
+    .line 20
+    return-void
+
+    .line 21
+    :cond_0
+    move-object v1, p5
+
+    .line 22
+    new-instance p5, Loy2;
+
+    .line 23
+    .line 24
+    invoke-direct {p5, v1, v0}, Loy2;-><init>(Lxx2;Lpy2;)V
+
+    .line 25
+    .line 26
+    .line 27
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 28
+    .line 29
+    .line 30
+    new-instance v0, Landroid/credentials/GetCredentialRequest$Builder;
+
+    .line 31
+    .line 32
+    const-string v0, "androidx.credentials.BUNDLE_KEY_PREFER_IDENTITY_DOC_UI"
+
+    .line 33
+    .line 34
+    const/4 v1, 0x0
+
+    .line 35
+    invoke-static {v0, v1}, Lpp2;->m(Ljava/lang/String;Z)Landroid/os/Bundle;
+
+    .line 36
+    .line 37
+    .line 38
+    move-result-object v0
+
+    .line 39
+    const-string v2, "androidx.credentials.BUNDLE_KEY_PREFER_IMMEDIATELY_AVAILABLE_CREDENTIALS"
+
+    .line 40
+    .line 41
+    iget-boolean v3, p2, Lct4;->b:Z
+
+    .line 42
+    .line 43
+    invoke-virtual {v0, v2, v3}, Landroid/os/BaseBundle;->putBoolean(Ljava/lang/String;Z)V
+
+    .line 44
+    .line 45
+    .line 46
+    const-string v2, "androidx.credentials.BUNDLE_KEY_PREFER_UI_BRANDING_COMPONENT_NAME"
+
+    .line 47
+    .line 48
+    const/4 v3, 0x0
+
+    .line 49
+    invoke-virtual {v0, v2, v3}, Landroid/os/Bundle;->putParcelable(Ljava/lang/String;Landroid/os/Parcelable;)V
+
+    .line 50
+    .line 51
+    .line 52
+    new-instance v2, Landroid/credentials/GetCredentialRequest$Builder;
+
+    .line 53
+    .line 54
+    invoke-direct {v2, v0}, Landroid/credentials/GetCredentialRequest$Builder;-><init>(Landroid/os/Bundle;)V
+
+    .line 55
+    .line 56
+    .line 57
+    iget-object p2, p2, Lct4;->a:Ljava/util/List;
+
+    .line 58
+    .line 59
+    check-cast p2, Ljava/lang/Iterable;
+
+    .line 60
+    .line 61
+    invoke-interface {p2}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    .line 62
+    .line 63
+    .line 64
+    move-result-object p2
+
+    .line 65
+    :goto_0
+    invoke-interface {p2}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 66
+    .line 67
+    .line 68
+    move-result v0
+
+    .line 69
+    if-eqz v0, :cond_1
+
+    .line 70
+    .line 71
+    invoke-interface {p2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 72
+    .line 73
+    .line 74
+    move-result-object v0
+
+    .line 75
+    check-cast v0, Lzx2;
+
+    .line 76
+    .line 77
+    new-instance v3, Landroid/credentials/CredentialOption$Builder;
+
+    .line 78
+    .line 79
+    iget-object v3, v0, Lzx2;->a:Ljava/lang/String;
+
+    .line 80
+    .line 81
+    iget-object v4, v0, Lzx2;->b:Landroid/os/Bundle;
+
+    .line 82
+    .line 83
+    iget-object v5, v0, Lzx2;->c:Landroid/os/Bundle;
+
+    .line 84
+    .line 85
+    new-instance v6, Landroid/credentials/CredentialOption$Builder;
+
+    .line 86
+    .line 87
+    invoke-direct {v6, v3, v4, v5}, Landroid/credentials/CredentialOption$Builder;-><init>(Ljava/lang/String;Landroid/os/Bundle;Landroid/os/Bundle;)V
+
+    .line 88
+    .line 89
+    .line 90
+    invoke-virtual {v6, v1}, Landroid/credentials/CredentialOption$Builder;->setIsSystemProviderRequired(Z)Landroid/credentials/CredentialOption$Builder;
+
+    .line 91
+    .line 92
+    .line 93
+    move-result-object v3
+
+    .line 94
+    iget-object v0, v0, Lzx2;->d:Ljava/util/Set;
+
+    .line 95
+    .line 96
+    invoke-virtual {v3, v0}, Landroid/credentials/CredentialOption$Builder;->setAllowedProviders(Ljava/util/Set;)Landroid/credentials/CredentialOption$Builder;
+
+    .line 97
+    .line 98
+    .line 99
+    move-result-object v0
+
+    .line 100
+    invoke-virtual {v0}, Landroid/credentials/CredentialOption$Builder;->build()Landroid/credentials/CredentialOption;
+
+    .line 101
+    .line 102
+    .line 103
+    move-result-object v0
+
+    .line 104
+    invoke-virtual {v2, v0}, Landroid/credentials/GetCredentialRequest$Builder;->addCredentialOption(Landroid/credentials/CredentialOption;)Landroid/credentials/GetCredentialRequest$Builder;
 
     .line 105
-    :pswitch_data_0
-    .packed-switch 0x6
-        :pswitch_16
-        :pswitch_15
-        :pswitch_14
-        :pswitch_13
-        :pswitch_12
-        :pswitch_11
-        :pswitch_10
-        :pswitch_f
-        :pswitch_e
-        :pswitch_d
-        :pswitch_c
-        :pswitch_b
-        :pswitch_a
-        :pswitch_9
-        :pswitch_8
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 106
+    .line 107
+    goto :goto_0
+
+    .line 108
+    :cond_1
+    invoke-virtual {v2}, Landroid/credentials/GetCredentialRequest$Builder;->build()Landroid/credentials/GetCredentialRequest;
+
+    .line 109
+    .line 110
+    .line 111
+    move-result-object p2
+
+    .line 112
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 113
+    .line 114
+    .line 115
+    invoke-virtual/range {p0 .. p5}, Landroid/credentials/CredentialManager;->getCredential(Landroid/content/Context;Landroid/credentials/GetCredentialRequest;Landroid/os/CancellationSignal;Ljava/util/concurrent/Executor;Landroid/os/OutcomeReceiver;)V
+
+    .line 116
+    .line 117
+    .line 118
+    return-void
 .end method

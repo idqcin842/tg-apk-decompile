@@ -1,65 +1,61 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.view.View;
-import android.view.accessibility.AccessibilityNodeInfo;
-import android.widget.Button;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class skb extends View {
-
-    /* renamed from: c */
-    public static final /* synthetic */ int f66901c = 0;
-
-    /* renamed from: a */
-    public final Paint f66902a;
-
-    /* renamed from: b */
-    public int[] f66903b;
-
-    public skb(Context context) {
-        super(context);
-        this.f66902a = new Paint(1);
-        this.f66903b = new int[7];
+public class skb extends mjb {
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "communityFull";
     }
 
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        float measuredWidth = getMeasuredWidth() * 0.5f;
-        float measuredHeight = getMeasuredHeight() * 0.5f;
-        float m16645M = AbstractC1097nl.m16645M(5.0f);
-        float m16645M2 = AbstractC1097nl.m16645M(20.0f) - m16645M;
-        Paint.Style style = Paint.Style.FILL;
-        Paint paint = this.f66902a;
-        paint.setStyle(style);
-        int i = 0;
-        paint.setColor(this.f66903b[0]);
-        canvas.drawCircle(measuredWidth, measuredHeight, m16645M, paint);
-        double d = 0.0d;
-        while (i < 6) {
-            float sin = (((float) Math.sin(d)) * m16645M2) + measuredWidth;
-            float cos = measuredHeight - (((float) Math.cos(d)) * m16645M2);
-            i++;
-            paint.setColor(this.f66903b[i]);
-            canvas.drawCircle(sin, cos, m16645M, paint);
-            d += 1.0471975511965976d;
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.f44121id = inputSerializedData.readInt64(z);
+        this.about = inputSerializedData.readString(z);
+        this.chat_photo = TLRPC.Photo.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.linked_peers = Vector.deserialize(inputSerializedData, new vpa((byte) 15), z);
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.notify_settings = z6c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.admins_count = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.kicked_count = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.requests_pending = inputSerializedData.readInt32(z);
         }
     }
 
-    @Override // android.view.View
-    public final void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo accessibilityNodeInfo) {
-        super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
-        accessibilityNodeInfo.setText(s76.m24195M0(2131751973, "ColorPickerMainColor"));
-        accessibilityNodeInfo.setClassName(Button.class.getName());
-        accessibilityNodeInfo.setEnabled(true);
-    }
-
-    @Override // android.view.View
-    public final void onMeasure(int i, int i2) {
-        super.onMeasure(View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(62.0f), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(62.0f), TLObject.FLAG_30));
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1885799163);
+        int flag = TLObject.setFlag(this.flags, 8, this.notify_settings != null);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeInt64(this.f44121id);
+        outputSerializedData.writeString(this.about);
+        this.chat_photo.serializeToStream(outputSerializedData);
+        Vector.serialize(outputSerializedData, this.linked_peers);
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.notify_settings.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeInt32(this.admins_count);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            outputSerializedData.writeInt32(this.kicked_count);
+        }
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeInt32(this.requests_pending);
+        }
     }
 }

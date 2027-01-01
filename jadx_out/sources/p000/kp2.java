@@ -1,18 +1,72 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.content.SharedPreferences;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class kp2 extends gp2 {
+public final class kp2 extends op2 {
 
     /* renamed from: d */
-    public float f37320d;
+    public final boolean f38353d;
 
-    /* renamed from: u */
-    public final lp2 m14267u(up2 up2Var) {
-        float f = this.f37320d;
-        m9748r(f >= -3.4028235E38f && f <= Float.MAX_VALUE, Float.valueOf(f));
-        lp2 lp2Var = new lp2(m9749s(), this.f24612a, this.f37320d);
-        m9747q(up2Var, lp2Var);
-        return lp2Var;
+    /* renamed from: e */
+    public final int f38354e;
+
+    /* renamed from: f */
+    public volatile boolean f38355f;
+
+    public kp2(int i, String str, boolean z) {
+        super(str);
+        this.f38353d = z;
+        this.f38354e = i;
+        this.f38355f = z;
+    }
+
+    @Override // p000.op2
+    /* renamed from: b */
+    public final boolean mo14423b(SharedPreferences.Editor editor, pyb pybVar) {
+        boolean z;
+        if (!(pybVar instanceof ryb) || (z = ((ryb) pybVar).value) == this.f38355f) {
+            return false;
+        }
+        this.f38355f = z;
+        editor.putBoolean(m18781e(), z);
+        return true;
+    }
+
+    @Override // p000.op2
+    /* renamed from: c */
+    public final boolean mo14424c(SharedPreferences.Editor editor) {
+        if (this.f38354e != 2) {
+            return false;
+        }
+        boolean z = this.f38355f;
+        boolean z2 = this.f38353d;
+        if (z == z2) {
+            return false;
+        }
+        this.f38355f = z2;
+        editor.remove(m18781e());
+        return true;
+    }
+
+    @Override // p000.op2
+    /* renamed from: d */
+    public final void mo14425d(SharedPreferences sharedPreferences) {
+        try {
+            this.f38355f = sharedPreferences.getBoolean(m18781e(), this.f38353d);
+        } catch (ClassCastException e) {
+            u94.m28732g(e);
+            this.f38355f = this.f38353d;
+        }
+    }
+
+    /* renamed from: f */
+    public final boolean m14719f() {
+        return this.f38355f;
+    }
+
+    public final String toString() {
+        return this.f51450a + "=" + this.f38355f;
     }
 }

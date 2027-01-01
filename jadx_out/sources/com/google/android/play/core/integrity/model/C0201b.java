@@ -3,22 +3,22 @@ package com.google.android.play.core.integrity.model;
 import java.util.HashMap;
 import java.util.Map;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: com.google.android.play.core.integrity.model.b */
 /* loaded from: classes.dex */
 public final class C0201b {
 
     /* renamed from: a */
-    private static final Map f9800a;
+    private static final Map f9484a;
 
     /* renamed from: b */
-    private static final Map f9801b;
+    private static final Map f9485b;
 
     static {
         HashMap hashMap = new HashMap();
-        f9800a = hashMap;
+        f9484a = hashMap;
         HashMap hashMap2 = new HashMap();
-        f9801b = hashMap2;
+        f9485b = hashMap2;
         hashMap.put(-1, "Standard Integrity API is not available.\nStandard Integrity API is not enabled, or the Play Store version might be old.\nRecommended actions:\n1) Make sure to be allowlisted to use Standard Integrity API.\n2) Make sure that Integrity API is enabled in Google Play Console.\n3) Ask the user to update Play Store.\n");
         hashMap.put(-2, "The Play Store app is either not installed or not the official version.\nAsk the user to install an official and recent version of Play Store.\n");
         hashMap.put(-3, "Network error: unable to obtain integrity details.\nAsk the user to check for a connection.\n");
@@ -54,13 +54,13 @@ public final class C0201b {
     }
 
     /* renamed from: a */
-    public static String m4479a(int i) {
-        Map map = f9800a;
+    public static String m3985a(int i) {
+        Map map = f9484a;
         Integer valueOf = Integer.valueOf(i);
         if (!map.containsKey(valueOf)) {
             return "";
         }
-        Map map2 = f9801b;
+        Map map2 = f9485b;
         if (!map2.containsKey(valueOf)) {
             return "";
         }

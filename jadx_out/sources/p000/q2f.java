@@ -1,40 +1,20 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class q2f extends zef {
-    private static final dff zzb = new eyd();
-    private static final q2f zzd;
-    private int zze;
-    private String zzf = "";
-    private String zzg = "";
-    private cff zzh = aff.f1786d;
+import android.content.Context;
+import android.content.res.TypedArray;
+import android.util.AttributeSet;
+import android.view.View;
 
-    static {
-        q2f q2fVar = new q2f();
-        zzd = q2fVar;
-        zef.m32316e(q2f.class, q2fVar);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public abstract class q2f {
+    /* renamed from: a */
+    public static View.AccessibilityDelegate m24366a(View view) {
+        return view.getAccessibilityDelegate();
     }
 
-    @Override // p000.zef
-    /* renamed from: h */
-    public final Object mo451h(int i, zef zefVar) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
-        }
-        if (i2 == 2) {
-            return new vgf(zzd, "\u0001\u0003\u0000\u0001\u0001\u0003\u0003\u0000\u0001\u0000\u0001ဈ\u0000\u0002ဈ\u0001\u0003ࠞ", new Object[]{"zze", "zzf", "zzg", "zzh", cc5.f8079y});
-        }
-        if (i2 == 3) {
-            return new q2f();
-        }
-        if (i2 == 4) {
-            return new i9e(zzd);
-        }
-        if (i2 != 5) {
-            return null;
-        }
-        return zzd;
+    /* renamed from: b */
+    public static void m24367b(View view, Context context, int[] iArr, AttributeSet attributeSet, TypedArray typedArray, int i, int i2) {
+        view.saveAttributeDataForStyleable(context, iArr, attributeSet, typedArray, i, i2);
     }
 }

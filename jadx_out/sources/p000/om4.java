@@ -1,74 +1,90 @@
 package p000;
 
-import android.graphics.Bitmap;
+import java.util.Iterator;
+import org.telegram.messenger.MediaController;
+import org.telegram.messenger.Utilities;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.Components.FragmentContextView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class om4 implements pn4 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class om4 implements InterfaceC0972k7, d99, InterfaceC1090ne, kga {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f49532a;
+    public final /* synthetic */ FragmentContextView f51259a;
 
-    /* renamed from: b */
-    public final /* synthetic */ Object f49533b;
-
-    public /* synthetic */ om4(Object obj, byte b) {
-        this.f49532a = b;
-        this.f49533b = obj;
+    public /* synthetic */ om4(FragmentContextView fragmentContextView) {
+        this.f51259a = fragmentContextView;
     }
 
-    @Override // p000.pn4
-    public final Object apply(Object obj) {
-        byte b = this.f49532a;
-        Object obj2 = this.f49533b;
-        switch (b) {
-            case 0:
-                sm4 sm4Var = (sm4) obj2;
-                rxb rxbVar = (rxb) obj;
-                if (rxbVar == null) {
-                    return null;
-                }
-                if ((sm4Var.f67041b & 2048) == 0 || !bi2.m2786e(rxbVar.f64856g)) {
-                    return rxbVar;
-                }
-                return null;
-            case 1:
-                be7 be7Var = (be7) obj2;
-                rxb rxbVar2 = (rxb) obj;
-                if (rxbVar2 == null) {
-                    return null;
-                }
-                if ((be7Var.f5560b & 1024) == 0 || !bi2.m2786e(rxbVar2.f64856g)) {
-                    return rxbVar2;
-                }
-                return null;
-            case 2:
-                Bitmap bitmap = (Bitmap) obj;
-                int height = bitmap.getHeight();
-                int width = bitmap.getWidth();
-                xk5 xk5Var = (xk5) ((mx4) obj2).f43715c;
-                if (!xk5Var.m30731a(Math.max(height, width))) {
-                    return bitmap;
-                }
-                if (xk5Var.m30731a(height)) {
-                    height--;
-                }
-                if (xk5Var.m30731a(width)) {
-                    width--;
-                }
-                return AbstractC1742xy.m31149r(Bitmap.createScaledBitmap(bitmap, width, height, true));
-            default:
-                Bitmap bitmap2 = (Bitmap) obj;
-                int width2 = bitmap2.getWidth();
-                int i = ((C1089nd) obj2).f45223b;
-                if (width2 > i || bitmap2.getHeight() > i) {
-                    float f = i;
-                    float width3 = bitmap2.getWidth();
-                    float height2 = bitmap2.getHeight();
-                    float min = Math.min(f / width3, f / height2);
-                    bitmap2 = Bitmap.createScaledBitmap(bitmap2, (int) (width3 * min), (int) (height2 * min), true);
-                }
-                return AbstractC1742xy.m31149r(bitmap2);
+    @Override // p000.kga
+    /* renamed from: a */
+    public final void mo14430a(qb6 qb6Var) {
+        float[] fArr = FragmentContextView.f53508Z0;
+        this.f51259a.m20133k(qb6Var);
+    }
+
+    @Override // p000.d99
+    /* renamed from: d */
+    public final void mo4502d(e99 e99Var) {
+        float[] fArr = FragmentContextView.f53508Z0;
+        FragmentContextView fragmentContextView = this.f51259a;
+        e99 e99Var2 = fragmentContextView.f53548X0;
+        float f = 1.0f - e99Var2.f14721a.f42562d.f39698c.f10144a;
+        fragmentContextView.f53556d.setAlpha(f);
+        fragmentContextView.f53556d.setScaleX(AbstractC0361gm.m8848W1(0.7f, 1.0f, f));
+        fragmentContextView.f53556d.setScaleY(AbstractC0361gm.m8848W1(0.7f, 1.0f, f));
+        Iterator it = e99Var2.iterator();
+        while (it.hasNext()) {
+            j56 j56Var = (j56) it.next();
+            float m12946c = j56Var.m12946c();
+            Object obj = j56Var.f33271a;
+            float m8848W1 = AbstractC0361gm.m8848W1(0.7f, 1.0f, m12946c);
+            xm4 xm4Var = (xm4) obj;
+            g95 g95Var = xm4Var.f86470b;
+            g95 g95Var2 = xm4Var.f86470b;
+            g95Var.setAlpha(j56Var.m12946c());
+            g95Var2.setScaleX(m8848W1);
+            g95Var2.setScaleY(m8848W1);
         }
+    }
+
+    @Override // p000.InterfaceC0972k7
+    /* renamed from: i */
+    public final void mo9570i(int i) {
+        float[] fArr = FragmentContextView.f53508Z0;
+        if (i >= 0) {
+            float[] fArr2 = FragmentContextView.f53508Z0;
+            if (i < 6) {
+                MediaController m18971x = MediaController.m18971x();
+                FragmentContextView fragmentContextView = this.f51259a;
+                float m19035y = m18971x.m19035y(fragmentContextView.f53555c0);
+                float f = fArr2[i];
+                MediaController.m18971x().m19015k0(fragmentContextView.f53555c0, f);
+                if (m19035y != f) {
+                    fragmentContextView.m20134l(m19035y, f, false);
+                }
+            }
+        }
+    }
+
+    @Override // p000.InterfaceC1090ne
+    /* renamed from: u */
+    public final void mo188u(DialogC1643ve dialogC1643ve, int i) {
+        FragmentContextView fragmentContextView = this.f51259a;
+        float[] fArr = FragmentContextView.f53508Z0;
+        AbstractC1224e abstractC1224e = fragmentContextView.f53563h;
+        if (!(abstractC1224e instanceof pg3)) {
+            rb6.m25881f(abstractC1224e.getCurrentAccount()).m25889k(fragmentContextView.f53570n.mo9326a());
+            return;
+        }
+        for (int i2 = 0; i2 < 4; i2++) {
+            Utilities.f52010d.m31119b(new ib6(rb6.m25881f(i2), (byte) 5));
+        }
+    }
+
+    @Override // p000.d99
+    /* renamed from: e */
+    public final void mo4503e() {
     }
 }

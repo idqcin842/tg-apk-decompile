@@ -1,59 +1,112 @@
-.class public abstract Lmde;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Lmde;
+.super Lkt5;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# static fields
-.field public static final a:[B
+# instance fields
+.field public final e:Ljava/lang/StringBuilder;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>()V
+    .locals 2
 
     .line 1
-    const-string v0, "US-ASCII"
+    const/4 v0, 0x4
 
     .line 2
+    const/4 v1, 0x2
+
     .line 3
-    invoke-static {v0}, Ljava/nio/charset/Charset;->forName(Ljava/lang/String;)Ljava/nio/charset/Charset;
+    invoke-direct {p0, v0, v1}, Lkt5;-><init>(IB)V
 
     .line 4
     .line 5
     .line 6
-    const-string v0, "UTF-8"
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 7
     .line 8
-    invoke-static {v0}, Ljava/nio/charset/Charset;->forName(Ljava/lang/String;)Ljava/nio/charset/Charset;
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
     .line 9
     .line 10
     .line 11
-    const-string v0, "ISO-8859-1"
+    iput-object v0, p0, Lmde;->e:Ljava/lang/StringBuilder;
 
     .line 12
     .line 13
-    invoke-static {v0}, Ljava/nio/charset/Charset;->forName(Ljava/lang/String;)Ljava/nio/charset/Charset;
+    return-void
+.end method
+
+
+# virtual methods
+.method public final s()Lkt5;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lmde;->e:Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Lkt5;->t(Ljava/lang/StringBuilder;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "<!--"
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object p0, p0, Lmde;->e:Ljava/lang/StringBuilder;
+
+    .line 9
+    .line 10
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p0
 
     .line 14
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 15
     .line 16
-    const/4 v0, 0x0
-
     .line 17
-    new-array v0, v0, [B
+    const-string p0, "-->"
 
     .line 18
     .line 19
-    sput-object v0, Lmde;->a:[B
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 20
     .line 21
-    invoke-static {v0}, Ljava/nio/ByteBuffer;->wrap([B)Ljava/nio/ByteBuffer;
-
     .line 22
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
     .line 23
     .line 24
-    return-void
+    .line 25
+    move-result-object p0
+
+    .line 26
+    return-object p0
 .end method

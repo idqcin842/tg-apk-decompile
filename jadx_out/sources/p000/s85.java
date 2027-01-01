@@ -1,49 +1,96 @@
 package p000;
 
+import android.graphics.Canvas;
+import android.graphics.ColorFilter;
+import android.graphics.Paint;
+import android.graphics.drawable.Drawable;
+import android.os.SystemClock;
 import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class s85 implements View.OnClickListener {
-
-    /* renamed from: a */
-    public final /* synthetic */ byte f65772a;
+public final class s85 extends Drawable {
 
     /* renamed from: b */
-    public final /* synthetic */ e95 f65773b;
+    public long f68662b;
 
-    public /* synthetic */ s85(e95 e95Var, byte b) {
-        this.f65772a = b;
-        this.f65773b = e95Var;
+    /* renamed from: d */
+    public boolean f68664d;
+
+    /* renamed from: e */
+    public final View f68665e;
+
+    /* renamed from: a */
+    public final Paint f68661a = new Paint(1);
+
+    /* renamed from: c */
+    public float f68663c = 1.0f;
+
+    public s85(View view) {
+        this.f68665e = view;
     }
 
-    @Override // android.view.View.OnClickListener
-    public final void onClick(View view) {
-        byte b = this.f65772a;
-        e95 e95Var = this.f65773b;
-        switch (b) {
-            case 0:
-                e95Var.f14924Y = null;
-                e95Var.f14927a0.m32273b();
-                e95Var.f14939h.mo7702b();
-                e95Var.m6315m0();
-                e95Var.m6326w0();
-                e95Var.m6327x0();
-                break;
-            case 1:
-                e95Var.f14936f.f6146r.clearFocus();
-                e95Var.f14936f.f6146r.requestFocus();
-                AbstractC1097nl.m16619G3(e95Var.f14936f.f6146r);
-                break;
-            case 2:
-                e95Var.m6321s0();
-                break;
-            case 3:
-                e95Var.mo2276r0(e95Var.m6317o0());
-                break;
-            default:
-                e95Var.mo2276r0(e95Var.m6317o0());
-                break;
+    @Override // android.graphics.drawable.Drawable
+    public final void draw(Canvas canvas) {
+        int m8796M;
+        int centerX = getBounds().centerX();
+        int centerY = getBounds().centerY();
+        View view = this.f68665e;
+        if (view instanceof dja) {
+            m8796M = AbstractC0361gm.m8796M(1.0f) + centerY;
+            centerX -= AbstractC0361gm.m8796M(3.0f);
+        } else {
+            m8796M = AbstractC0361gm.m8796M(2.0f) + centerY;
         }
+        Paint paint = this.f68661a;
+        paint.setColor(-1147527);
+        paint.setAlpha((int) (this.f68663c * 255.0f));
+        canvas.drawCircle(centerX, m8796M, AbstractC0361gm.m8796M(4.0f), paint);
+        long elapsedRealtime = SystemClock.elapsedRealtime();
+        long j = elapsedRealtime - this.f68662b;
+        if (j > 17) {
+            j = 17;
+        }
+        this.f68662b = elapsedRealtime;
+        boolean z = this.f68664d;
+        if (!z) {
+            float f = (j / 2000.0f) + this.f68663c;
+            this.f68663c = f;
+            if (f >= 1.0f) {
+                this.f68663c = 1.0f;
+                this.f68664d = true;
+            }
+        } else if (z) {
+            float f2 = this.f68663c - (j / 2000.0f);
+            this.f68663c = f2;
+            if (f2 < 0.5f) {
+                this.f68663c = 0.5f;
+                this.f68664d = false;
+            }
+        }
+        view.invalidate();
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final int getIntrinsicHeight() {
+        return AbstractC0361gm.m8796M(24.0f);
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final int getIntrinsicWidth() {
+        return AbstractC0361gm.m8796M(24.0f);
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final int getOpacity() {
+        return -2;
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void setAlpha(int i) {
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void setColorFilter(ColorFilter colorFilter) {
     }
 }

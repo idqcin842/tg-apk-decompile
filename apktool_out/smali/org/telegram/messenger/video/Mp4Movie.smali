@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/video/Mp4Movie;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
@@ -8,7 +8,7 @@
 
 .field private height:I
 
-.field private matrix:Lmh6;
+.field private matrix:Luj6;
 
 .field private tracks:Ljava/util/ArrayList;
     .annotation system Ldalvik/annotation/Signature;
@@ -33,11 +33,11 @@
     .line 2
     .line 3
     .line 4
-    sget-object v0, Lmh6;->j:Lmh6;
+    sget-object v0, Luj6;->j:Luj6;
 
     .line 5
     .line 6
-    iput-object v0, p0, Lorg/telegram/messenger/video/Mp4Movie;->matrix:Lmh6;
+    iput-object v0, p0, Lorg/telegram/messenger/video/Mp4Movie;->matrix:Luj6;
 
     .line 7
     .line 8
@@ -242,11 +242,11 @@
     return-wide p0
 .end method
 
-.method public getMatrix()Lmh6;
+.method public getMatrix()Luj6;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/messenger/video/Mp4Movie;->matrix:Lmh6;
+    iget-object p0, p0, Lorg/telegram/messenger/video/Mp4Movie;->matrix:Luj6;
 
     .line 2
     .line 3
@@ -302,11 +302,11 @@
 
     .line 2
     .line 3
-    sget-object p1, Lmh6;->j:Lmh6;
+    sget-object p1, Luj6;->j:Luj6;
 
     .line 4
     .line 5
-    iput-object p1, p0, Lorg/telegram/messenger/video/Mp4Movie;->matrix:Lmh6;
+    iput-object p1, p0, Lorg/telegram/messenger/video/Mp4Movie;->matrix:Luj6;
 
     .line 6
     .line 7
@@ -322,11 +322,11 @@
 
     .line 11
     .line 12
-    sget-object p1, Lmh6;->k:Lmh6;
+    sget-object p1, Luj6;->k:Luj6;
 
     .line 13
     .line 14
-    iput-object p1, p0, Lorg/telegram/messenger/video/Mp4Movie;->matrix:Lmh6;
+    iput-object p1, p0, Lorg/telegram/messenger/video/Mp4Movie;->matrix:Luj6;
 
     .line 15
     .line 16
@@ -342,11 +342,11 @@
 
     .line 20
     .line 21
-    sget-object p1, Lmh6;->l:Lmh6;
+    sget-object p1, Luj6;->l:Luj6;
 
     .line 22
     .line 23
-    iput-object p1, p0, Lorg/telegram/messenger/video/Mp4Movie;->matrix:Lmh6;
+    iput-object p1, p0, Lorg/telegram/messenger/video/Mp4Movie;->matrix:Luj6;
 
     .line 24
     .line 25
@@ -362,11 +362,11 @@
 
     .line 29
     .line 30
-    sget-object p1, Lmh6;->m:Lmh6;
+    sget-object p1, Luj6;->m:Luj6;
 
     .line 31
     .line 32
-    iput-object p1, p0, Lorg/telegram/messenger/video/Mp4Movie;->matrix:Lmh6;
+    iput-object p1, p0, Lorg/telegram/messenger/video/Mp4Movie;->matrix:Luj6;
 
     .line 33
     .line 34

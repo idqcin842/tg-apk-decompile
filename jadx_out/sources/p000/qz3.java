@@ -1,75 +1,83 @@
 package p000;
 
-import java.io.Serializable;
+import android.content.Context;
+import android.view.View;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class qz3 extends AbstractC1710x2 implements pz3, Serializable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class qz3 extends ite {
 
-    /* renamed from: a */
-    public final Enum[] f61746a;
+    /* renamed from: q3 */
+    public final /* synthetic */ byte f64259q3;
 
-    public qz3(Enum[] enumArr) {
-        enumArr.getClass();
-        this.f61746a = enumArr;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ qz3(Context context, int i, int i2, boolean z, mwe mweVar, rwe rweVar, swe sweVar, s7e s7eVar, int i3, int i4) {
+        super(context, i, i2, z, mweVar, rweVar, sweVar, s7eVar, i3, i4);
+        this.f64259q3 = (byte) 5;
     }
 
-    @Override // p000.AbstractC1710x2, java.util.List, java.util.Collection
-    public final boolean contains(Object obj) {
-        if (!(obj instanceof Enum)) {
-            return false;
+    @Override // p000.o59
+    /* renamed from: C1 */
+    public final boolean mo13735C1(View view) {
+        switch (this.f64259q3) {
+            case 5:
+                if (view instanceof gme) {
+                    gme gmeVar = (gme) view;
+                    if (gmeVar.f23150N > 0.0f || gmeVar.f23153Q.m778d()) {
+                        return false;
+                    }
+                }
+                return true;
+            default:
+                return super.mo13735C1(view);
         }
-        Enum r3 = (Enum) obj;
-        int ordinal = r3.ordinal();
-        Enum[] enumArr = this.f61746a;
-        enumArr.getClass();
-        return ((ordinal < 0 || ordinal >= enumArr.length) ? null : enumArr[ordinal]) == r3;
     }
 
-    @Override // java.util.List
-    public final Object get(int i) {
-        Enum[] enumArr = this.f61746a;
-        int length = enumArr.length;
-        if (i >= 0 && i < length) {
-            return enumArr[i];
+    @Override // p000.o59
+    /* renamed from: d1 */
+    public final Integer mo6690d1(int i) {
+        switch (this.f64259q3) {
+            case 0:
+                tre m5491G = this.f31238j3.m5491G(i);
+                if (m5491G == null || m5491G.f73111d != 2) {
+                    return super.mo6690d1(i);
+                }
+                return 0;
+            case 1:
+                return 0;
+            default:
+                return super.mo6690d1(i);
         }
-        t53.m25530i(AbstractC1442pw.m22207j(i, length, "index: ", ", size: "));
-        return null;
     }
 
-    @Override // p000.AbstractC1710x2
-    /* renamed from: h */
-    public final int mo23158h() {
-        return this.f61746a.length;
+    @Override // p000.o59, androidx.recyclerview.widget.RecyclerView, android.view.View
+    public final void onMeasure(int i, int i2) {
+        switch (this.f64259q3) {
+            case 2:
+                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(Math.min((int) (AbstractC0361gm.f23080q.y * 0.35f), View.MeasureSpec.getSize(i2)), View.MeasureSpec.getMode(i2)));
+                break;
+            case 3:
+                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(Math.min((int) (AbstractC0361gm.f23080q.y * 0.35f), View.MeasureSpec.getSize(i2)), View.MeasureSpec.getMode(i2)));
+                break;
+            case 4:
+                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(Math.min((int) (AbstractC0361gm.f23080q.y * 0.35f), View.MeasureSpec.getSize(i2)), View.MeasureSpec.getMode(i2)));
+                break;
+            default:
+                super.onMeasure(i, i2);
+                break;
+        }
     }
 
-    @Override // p000.AbstractC1710x2, java.util.List
-    public final int indexOf(Object obj) {
-        if (!(obj instanceof Enum)) {
-            return -1;
-        }
-        Enum r4 = (Enum) obj;
-        int ordinal = r4.ordinal();
-        Enum[] enumArr = this.f61746a;
-        enumArr.getClass();
-        if (((ordinal < 0 || ordinal >= enumArr.length) ? null : enumArr[ordinal]) == r4) {
-            return ordinal;
-        }
-        return -1;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ qz3(Context context, int i, int i2, boolean z, mwe mweVar, rwe rweVar, swe sweVar, s7e s7eVar, byte b) {
+        super(context, i, i2, z, mweVar, rweVar, sweVar, s7eVar);
+        this.f64259q3 = b;
     }
 
-    @Override // p000.AbstractC1710x2, java.util.List
-    public final int lastIndexOf(Object obj) {
-        if (!(obj instanceof Enum)) {
-            return -1;
-        }
-        Enum r4 = (Enum) obj;
-        int ordinal = r4.ordinal();
-        Enum[] enumArr = this.f61746a;
-        enumArr.getClass();
-        if (((ordinal < 0 || ordinal >= enumArr.length) ? null : enumArr[ordinal]) == r4) {
-            return ordinal;
-        }
-        return -1;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ qz3(AbstractC1224e abstractC1224e, mwe mweVar, rwe rweVar, swe sweVar) {
+        super(abstractC1224e, mweVar, rweVar, sweVar);
+        this.f64259q3 = (byte) 0;
     }
 }

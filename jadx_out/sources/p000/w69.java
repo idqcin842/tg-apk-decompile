@@ -1,7 +1,15 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.io.Serializable;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public interface w69 {
-    void accept(Object obj, Object obj2);
+public final class w69 implements Serializable {
+
+    /* renamed from: a */
+    public int f80840a;
+
+    public final String toString() {
+        return String.valueOf(this.f80840a);
+    }
 }

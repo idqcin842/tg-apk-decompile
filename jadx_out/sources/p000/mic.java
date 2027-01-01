@@ -1,28 +1,35 @@
 package p000;
 
-import android.content.Context;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class mic extends jjb {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class mic extends rhc {
+    public long channel_id;
+    public int pts;
+    public int pts_count;
+    public brc webpage;
 
-    /* renamed from: M */
-    public final /* synthetic */ nic f42476M;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public mic(nic nicVar, Context context) {
-        super(context);
-        this.f42476M = nicVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateChannelWebPage";
     }
 
-    @Override // p000.jjb, org.webrtc.RendererCommon.RendererEvents
-    public final void onFirstFrameRendered() {
-        super.onFirstFrameRendered();
-        this.f42476M.mo16511b();
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.channel_id = inputSerializedData.readInt64(z);
+        this.webpage = brc.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.pts = inputSerializedData.readInt32(z);
+        this.pts_count = inputSerializedData.readInt32(z);
     }
 
-    @Override // android.view.TextureView, android.view.View
-    public final void onSizeChanged(int i, int i2, int i3, int i4) {
-        super.onSizeChanged(i, i2, i3, i4);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(791390623);
+        outputSerializedData.writeInt64(this.channel_id);
+        this.webpage.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.pts);
+        outputSerializedData.writeInt32(this.pts_count);
     }
 }

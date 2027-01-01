@@ -1,6 +1,6 @@
 .class public final Lcom/google/android/gms/cast/framework/media/internal/ResourceProvider;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -21,7 +21,7 @@
     .line 4
     .line 5
     .line 6
-    const v1, 0x7f08010b
+    const v1, 0x7f08010c
 
     .line 7
     .line 8
@@ -30,7 +30,7 @@
 
     .line 10
     .line 11
-    const v3, 0x7f08010a
+    const v3, 0x7f08010b
 
     .line 12
     .line 13
@@ -39,12 +39,12 @@
 
     .line 15
     .line 16
-    invoke-static {v3, v0, v4, v1, v2}, Lgc1;->r(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v3, v0, v4, v1, v2}, Ltc1;->p(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     .line 17
     .line 18
     .line 19
-    const v1, 0x7f080104
+    const v1, 0x7f080105
 
     .line 20
     .line 21
@@ -53,7 +53,7 @@
 
     .line 23
     .line 24
-    const v3, 0x7f080103
+    const v3, 0x7f080104
 
     .line 25
     .line 26
@@ -62,12 +62,12 @@
 
     .line 28
     .line 29
-    invoke-static {v3, v0, v4, v1, v2}, Lgc1;->r(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v3, v0, v4, v1, v2}, Ltc1;->p(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     .line 30
     .line 31
     .line 32
-    const v1, 0x7f080109
+    const v1, 0x7f08010a
 
     .line 33
     .line 34
@@ -76,7 +76,7 @@
 
     .line 36
     .line 37
-    const v3, 0x7f080108
+    const v3, 0x7f080109
 
     .line 38
     .line 39
@@ -85,12 +85,12 @@
 
     .line 41
     .line 42
-    invoke-static {v3, v0, v4, v1, v2}, Lgc1;->r(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v3, v0, v4, v1, v2}, Ltc1;->p(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     .line 43
     .line 44
     .line 45
-    const v1, 0x7f080100
+    const v1, 0x7f080101
 
     .line 46
     .line 47
@@ -99,7 +99,7 @@
 
     .line 49
     .line 50
-    const v3, 0x7f0800ff
+    const v3, 0x7f080100
 
     .line 51
     .line 52
@@ -108,12 +108,12 @@
 
     .line 54
     .line 55
-    invoke-static {v3, v0, v4, v1, v2}, Lgc1;->r(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v3, v0, v4, v1, v2}, Ltc1;->p(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     .line 56
     .line 57
     .line 58
-    const v1, 0x7f080105
+    const v1, 0x7f080106
 
     .line 59
     .line 60
@@ -122,7 +122,7 @@
 
     .line 62
     .line 63
-    const v3, 0x7f080101
+    const v3, 0x7f080102
 
     .line 64
     .line 65
@@ -131,12 +131,12 @@
 
     .line 67
     .line 68
-    invoke-static {v3, v0, v4, v1, v2}, Lgc1;->r(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v3, v0, v4, v1, v2}, Ltc1;->p(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     .line 69
     .line 70
     .line 71
-    const v1, 0x7f080107
+    const v1, 0x7f080108
 
     .line 72
     .line 73
@@ -145,7 +145,7 @@
 
     .line 75
     .line 76
-    const v3, 0x7f080106
+    const v3, 0x7f080107
 
     .line 77
     .line 78
@@ -154,7 +154,7 @@
 
     .line 80
     .line 81
-    invoke-static {v3, v0, v4, v1, v2}, Lgc1;->r(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v3, v0, v4, v1, v2}, Ltc1;->p(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     .line 82
     .line 83
@@ -168,7 +168,7 @@
 
     .line 88
     .line 89
-    const v3, 0x7f0800fe
+    const v3, 0x7f0800ff
 
     .line 90
     .line 91
@@ -177,7 +177,7 @@
 
     .line 93
     .line 94
-    invoke-static {v3, v0, v4, v1, v2}, Lgc1;->r(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v3, v0, v4, v1, v2}, Ltc1;->p(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     .line 95
     .line 96
@@ -200,7 +200,7 @@
 
     .line 106
     .line 107
-    invoke-static {v3, v0, v4, v1, v2}, Lgc1;->r(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v3, v0, v4, v1, v2}, Ltc1;->p(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     .line 108
     .line 109
@@ -223,7 +223,7 @@
 
     .line 119
     .line 120
-    invoke-static {v3, v0, v4, v1, v2}, Lgc1;->r(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v3, v0, v4, v1, v2}, Ltc1;->p(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     .line 121
     .line 122
@@ -246,7 +246,7 @@
 
     .line 132
     .line 133
-    invoke-static {v3, v0, v4, v1, v2}, Lgc1;->r(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v3, v0, v4, v1, v2}, Ltc1;->p(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     .line 134
     .line 135
@@ -269,7 +269,7 @@
 
     .line 145
     .line 146
-    invoke-static {v3, v0, v4, v1, v2}, Lgc1;->r(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v3, v0, v4, v1, v2}, Ltc1;->p(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     .line 147
     .line 148
@@ -292,7 +292,7 @@
 
     .line 158
     .line 159
-    invoke-static {v3, v0, v4, v1, v2}, Lgc1;->r(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v3, v0, v4, v1, v2}, Ltc1;->p(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     .line 160
     .line 161
@@ -315,7 +315,7 @@
 
     .line 171
     .line 172
-    invoke-static {v3, v0, v4, v1, v2}, Lgc1;->r(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    invoke-static {v3, v0, v4, v1, v2}, Ltc1;->p(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
 
     .line 173
     .line 174

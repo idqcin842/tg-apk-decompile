@@ -1,155 +1,237 @@
-.class public final synthetic Ls4b;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Ls4b;
+.super Lsre;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
-# interfaces
-.implements Landroid/view/View$OnClickListener;
+
+# static fields
+.field public static final synthetic c:I
 
 
 # instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Lx4b;
-
-.field public final synthetic c:I
+.field public b:Lho2;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lx4b;IB)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    iput-byte p3, p0, Ls4b;->a:B
+    new-instance v0, Ls4b;
 
     .line 2
     .line 3
-    iput-object p1, p0, Ls4b;->b:Lx4b;
+    invoke-direct {v0}, Lsre;-><init>()V
 
     .line 4
     .line 5
-    iput p2, p0, Ls4b;->c:I
-
     .line 6
-    .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-static {v0}, Lsre;->h(Lsre;)V
 
+    .line 7
     .line 8
     .line 9
-    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 4
+.method public final a(Lo59;Landroid/view/View;Ltre;)V
+    .locals 0
 
     .line 1
-    iget-byte p1, p0, Ls4b;->a:B
+    check-cast p2, Lxfa;
 
     .line 2
     .line 3
-    const/4 v0, 0x1
+    const/4 p0, 0x0
 
     .line 4
-    iget v1, p0, Ls4b;->c:I
+    if-eqz p3, :cond_0
 
     .line 5
     .line 6
-    iget-object p0, p0, Ls4b;->b:Lx4b;
+    iget-boolean p1, p3, Ltre;->h:Z
 
     .line 7
     .line 8
-    packed-switch p1, :pswitch_data_0
+    if-eqz p1, :cond_0
 
     .line 9
     .line 10
+    const/4 p1, 0x1
+
     .line 11
-    iget-object p1, p0, Lx4b;->H:Ll26;
+    goto :goto_0
 
     .line 12
+    :cond_0
+    move p1, p0
+
     .line 13
-    iget-boolean v2, p1, Ll26;->e:Z
+    :goto_0
+    invoke-virtual {p2, p1, p0}, Lxfa;->l(ZZ)V
 
     .line 14
     .line 15
-    xor-int/lit8 v3, v2, 0x1
+    .line 16
+    return-void
+.end method
+
+.method public final b(Landroid/view/View;Ltre;ZLdte;Lite;)V
+    .locals 0
+
+    .line 1
+    check-cast p1, Lxfa;
+
+    .line 2
+    .line 3
+    iget-object p0, p2, Ltre;->H:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    check-cast p0, Lh27;
+
+    .line 6
+    .line 7
+    iget p3, p2, Ltre;->w:I
+
+    .line 8
+    .line 9
+    const/4 p4, 0x0
+
+    .line 10
+    invoke-virtual {p1, p3, p0, p4}, Lxfa;->k(ILh27;Z)V
+
+    .line 11
+    .line 12
+    .line 13
+    iget-boolean p0, p2, Ltre;->e:Z
+
+    .line 14
+    .line 15
+    invoke-virtual {p1, p0, p4}, Lxfa;->j(ZZ)V
 
     .line 16
     .line 17
-    iput-boolean v3, p1, Ll26;->e:Z
+    .line 18
+    iget-boolean p0, p2, Ltre;->h:Z
+
+    .line 19
+    .line 20
+    invoke-virtual {p1, p0, p4}, Lxfa;->l(ZZ)V
+
+    .line 21
+    .line 22
+    .line 23
+    return-void
+.end method
+
+.method public final d(Landroid/content/Context;Lo59;ILs7e;)Landroid/view/View;
+    .locals 0
+
+    .line 1
+    iget-object p2, p0, Ls4b;->b:Lho2;
+
+    .line 2
+    .line 3
+    if-nez p2, :cond_0
+
+    .line 4
+    .line 5
+    new-instance p2, Lho2;
+
+    .line 6
+    .line 7
+    invoke-direct {p2, p1, p4}, Lho2;-><init>(Landroid/content/Context;Ls7e;)V
+
+    .line 8
+    .line 9
+    .line 10
+    iput-object p2, p0, Ls4b;->b:Lho2;
+
+    .line 11
+    .line 12
+    :cond_0
+    new-instance p2, Lxfa;
+
+    .line 13
+    .line 14
+    iget-object p0, p0, Ls4b;->b:Lho2;
+
+    .line 15
+    .line 16
+    invoke-direct {p2, p1, p0, p3}, Lxfa;-><init>(Landroid/content/Context;Lho2;I)V
+
+    .line 17
+    .line 18
+    .line 19
+    const/4 p0, 0x1
+
+    .line 20
+    iput-boolean p0, p2, Lxfa;->A0:Z
+
+    .line 21
+    .line 22
+    iput-boolean p0, p2, Lxfa;->h0:Z
+
+    .line 23
+    .line 24
+    return-object p2
+.end method
+
+.method public final e(Ltre;Ltre;)Z
+    .locals 2
+
+    .line 1
+    iget-boolean p0, p1, Ltre;->r:Z
+
+    .line 2
+    .line 3
+    iget-boolean v0, p2, Ltre;->r:Z
+
+    .line 4
+    .line 5
+    if-ne p0, v0, :cond_0
+
+    .line 6
+    .line 7
+    iget-boolean p0, p1, Ltre;->e:Z
+
+    .line 8
+    .line 9
+    iget-boolean v0, p2, Ltre;->e:Z
+
+    .line 10
+    .line 11
+    if-ne p0, v0, :cond_0
+
+    .line 12
+    .line 13
+    iget-wide p0, p1, Ltre;->C:J
+
+    .line 14
+    .line 15
+    iget-wide v0, p2, Ltre;->C:J
+
+    .line 16
+    .line 17
+    cmp-long p0, p0, v0
 
     .line 18
     .line 19
-    iget-object p1, p0, Lx4b;->y:Lx17;
+    if-nez p0, :cond_0
 
     .line 20
     .line 21
-    invoke-virtual {p1, v2, v0}, Lx17;->a(ZZ)V
+    const/4 p0, 0x1
 
     .line 22
+    return p0
+
     .line 23
+    :cond_0
+    const/4 p0, 0x0
+
     .line 24
-    iget-object p1, p0, Lx4b;->f:Lv4b;
-
-    .line 25
-    .line 26
-    iget-object p0, p0, Lx4b;->H:Ll26;
-
-    .line 27
-    .line 28
-    invoke-virtual {p1, v1, p0, v0}, Lm26;->b(ILl26;Z)V
-
-    .line 29
-    .line 30
-    .line 31
-    return-void
-
-    .line 32
-    :pswitch_0
-    iget-object p1, p0, Lx4b;->H:Ll26;
-
-    .line 33
-    .line 34
-    iget-boolean v2, p1, Ll26;->f:Z
-
-    .line 35
-    .line 36
-    xor-int/lit8 v3, v2, 0x1
-
-    .line 37
-    .line 38
-    iput-boolean v3, p1, Ll26;->f:Z
-
-    .line 39
-    .line 40
-    iget-object p1, p0, Lx4b;->x:Lx17;
-
-    .line 41
-    .line 42
-    invoke-virtual {p1, v2, v0}, Lx17;->a(ZZ)V
-
-    .line 43
-    .line 44
-    .line 45
-    iget-object p1, p0, Lx4b;->f:Lv4b;
-
-    .line 46
-    .line 47
-    iget-object p0, p0, Lx4b;->H:Ll26;
-
-    .line 48
-    .line 49
-    invoke-virtual {p1, v1, p0, v0}, Lm26;->b(ILl26;Z)V
-
-    .line 50
-    .line 51
-    .line 52
-    return-void
-
-    .line 53
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return p0
 .end method

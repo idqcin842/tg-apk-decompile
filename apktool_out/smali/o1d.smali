@@ -1,144 +1,161 @@
 .class public final Lo1d;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lorg/telegram/tgnet/TLObject;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 7
+# instance fields
+.field public chats:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Lkjb;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public settings:Lc7c;
+
+.field public users:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Lioc;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# virtual methods
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    const-string v0, "TestSessionManager"
+    const-string p0, "messages.peerSettings"
 
     .line 2
     .line 3
-    filled-new-array {v0}, [Ljava/lang/String;
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 2
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 2
+    .line 3
     .line 4
+    move-result v0
+
     .line 5
+    invoke-static {p1, v0, p2}, Lc7c;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lc7c;
+
     .line 6
+    .line 7
+    .line 8
     move-result-object v0
 
-    .line 7
-    array-length v1, v0
-
-    .line 8
-    if-eqz v1, :cond_2
-
     .line 9
+    iput-object v0, p0, Lo1d;->settings:Lc7c;
+
     .line 10
-    new-instance v2, Ljava/lang/StringBuilder;
-
     .line 11
-    .line 12
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+    new-instance v0, Lwod;
 
+    .line 12
     .line 13
+    const/16 v1, 0x18
+
     .line 14
     .line 15
-    const/16 v3, 0x5b
+    invoke-direct {v0, v1}, Lwod;-><init>(B)V
 
     .line 16
     .line 17
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    .line 18
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object v0
+
+    .line 22
+    iput-object v0, p0, Lo1d;->chats:Ljava/util/ArrayList;
+
+    .line 23
+    .line 24
+    new-instance v0, Lwod;
+
+    .line 25
+    .line 26
+    const/16 v1, 0x11
+
+    .line 27
+    .line 28
+    invoke-direct {v0, v1}, Lwod;-><init>(B)V
+
+    .line 29
+    .line 30
+    .line 31
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object p1
+
+    .line 35
+    iput-object p1, p0, Lo1d;->users:Ljava/util/ArrayList;
+
+    .line 36
+    .line 37
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, 0x6880b94d
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object v0, p0, Lo1d;->settings:Lc7c;
+
+    .line 8
+    .line 9
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 10
+    .line 11
+    .line 12
+    iget-object v0, p0, Lo1d;->chats:Ljava/util/ArrayList;
+
+    .line 13
+    .line 14
+    invoke-static {p1, v0}, Lorg/telegram/tgnet/Vector;->serialize(Lorg/telegram/tgnet/OutputSerializedData;Ljava/util/ArrayList;)V
+
+    .line 15
+    .line 16
+    .line 17
+    iget-object p0, p0, Lo1d;->users:Ljava/util/ArrayList;
 
     .line 18
     .line 19
+    invoke-static {p1, p0}, Lorg/telegram/tgnet/Vector;->serialize(Lorg/telegram/tgnet/OutputSerializedData;Ljava/util/ArrayList;)V
+
     .line 20
-    const/4 v3, 0x0
-
     .line 21
-    :goto_0
-    if-ge v3, v1, :cond_1
-
     .line 22
-    .line 23
-    aget-object v4, v0, v3
-
-    .line 24
-    .line 25
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->length()I
-
-    .line 26
-    .line 27
-    .line 28
-    move-result v5
-
-    .line 29
-    const/4 v6, 0x1
-
-    .line 30
-    if-le v5, v6, :cond_0
-
-    .line 31
-    .line 32
-    const-string v5, ","
-
-    .line 33
-    .line 34
-    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 35
-    .line 36
-    .line 37
-    :cond_0
-    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 38
-    .line 39
-    .line 40
-    add-int/lit8 v3, v3, 0x1
-
-    .line 41
-    .line 42
-    goto :goto_0
-
-    .line 43
-    :cond_1
-    const-string v0, "] "
-
-    .line 44
-    .line 45
-    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 46
-    .line 47
-    .line 48
-    :cond_2
-    const/4 v0, 0x2
-
-    .line 49
-    :goto_1
-    const/4 v1, 0x7
-
-    .line 50
-    if-gt v0, v1, :cond_3
-
-    .line 51
-    .line 52
-    const-string v1, "fpnvsdk"
-
-    .line 53
-    .line 54
-    invoke-static {v1, v0}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
-
-    .line 55
-    .line 56
-    .line 57
-    move-result v1
-
-    .line 58
-    if-nez v1, :cond_3
-
-    .line 59
-    .line 60
-    add-int/lit8 v0, v0, 0x1
-
-    .line 61
-    .line 62
-    goto :goto_1
-
-    .line 63
-    :cond_3
     return-void
 .end method

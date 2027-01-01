@@ -1,18 +1,18 @@
 package org.webrtc;
 
-import p000.AbstractC1442pw;
+import p000.AbstractC0409hx;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 public class StatsReport {
 
     /* renamed from: id */
-    public final String f55099id;
+    public final String f56975id;
     public final double timestamp;
     public final String type;
     public final Value[] values;
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class Value {
         public final String name;
         public final String value;
@@ -26,12 +26,12 @@ public class StatsReport {
             StringBuilder sb = new StringBuilder("[");
             sb.append(this.name);
             sb.append(": ");
-            return AbstractC1442pw.m22210m(sb, this.value, "]");
+            return AbstractC0409hx.m11231l(sb, this.value, "]");
         }
     }
 
     public StatsReport(String str, String str2, double d, Value[] valueArr) {
-        this.f55099id = str;
+        this.f56975id = str;
         this.type = str2;
         this.timestamp = d;
         this.values = valueArr;
@@ -39,7 +39,7 @@ public class StatsReport {
 
     public String toString() {
         StringBuilder sb = new StringBuilder("id: ");
-        sb.append(this.f55099id);
+        sb.append(this.f56975id);
         sb.append(", type: ");
         sb.append(this.type);
         sb.append(", timestamp: ");

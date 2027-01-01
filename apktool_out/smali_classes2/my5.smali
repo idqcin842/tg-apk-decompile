@@ -1,464 +1,616 @@
-.class public final enum Lmy5;
-.super Ljava/lang/Enum;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lmy5;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
-
-# static fields
-.field public static final enum h:Lmy5;
-
-.field public static final synthetic n:[Lmy5;
+# interfaces
+.implements Ljg3;
 
 
 # instance fields
-.field public final a:Ljava/lang/String;
+.field public final synthetic a:B
 
-.field public final b:I
+.field public final synthetic b:Lorg/telegram/ui/LaunchActivity;
 
-.field public final c:I
+.field public final synthetic c:Lioc;
 
-.field public final d:I
+.field public final synthetic d:Ljava/lang/String;
 
-.field public final e:Z
-
-.field public f:Landroid/content/ComponentName;
+.field public final synthetic e:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 13
+.method public synthetic constructor <init>(Lorg/telegram/ui/LaunchActivity;Lioc;Ljava/lang/String;I)V
+    .locals 1
 
     .line 1
-    new-instance v0, Lmy5;
-
-    .line 2
-    .line 3
-    const v6, 0x7f0ffcee
-
-    .line 4
-    .line 5
-    .line 6
-    const/4 v7, 0x0
-
-    .line 7
-    const-string v1, "DEFAULT"
-
-    .line 8
-    .line 9
-    const/4 v2, 0x0
-
-    .line 10
-    const-string v3, "DefaultIcon"
-
-    .line 11
-    .line 12
-    const v4, 0x7f080308
-
-    .line 13
-    .line 14
-    .line 15
-    const v5, 0x7f0d0020
-
-    .line 16
-    .line 17
-    .line 18
-    invoke-direct/range {v0 .. v7}, Lmy5;-><init>(Ljava/lang/String;ILjava/lang/String;IIIZ)V
-
-    .line 19
-    .line 20
-    .line 21
-    sput-object v0, Lmy5;->h:Lmy5;
-
-    .line 22
-    .line 23
-    new-instance v1, Lmy5;
-
-    .line 24
-    .line 25
-    const v7, 0x7f0ffcea
-
-    .line 26
-    .line 27
-    .line 28
-    const/4 v8, 0x0
-
-    .line 29
-    const-string v2, "VINTAGE"
-
-    .line 30
-    .line 31
-    const/4 v3, 0x1
-
-    .line 32
-    const-string v4, "VintageIcon"
-
-    .line 33
-    .line 34
-    const v5, 0x7f080303
-
-    .line 35
-    .line 36
-    .line 37
-    const v6, 0x7f0d0018
-
-    .line 38
-    .line 39
-    .line 40
-    invoke-direct/range {v1 .. v8}, Lmy5;-><init>(Ljava/lang/String;ILjava/lang/String;IIIZ)V
-
-    .line 41
-    .line 42
-    .line 43
-    new-instance v2, Lmy5;
-
-    .line 44
-    .line 45
-    const v8, 0x7f0ffcf0
-
-    .line 46
-    .line 47
-    .line 48
-    const/4 v9, 0x0
-
-    .line 49
-    const-string v3, "AQUA"
-
-    .line 50
-    .line 51
-    const/4 v4, 0x2
-
-    .line 52
-    const-string v5, "AquaIcon"
-
-    .line 53
-    .line 54
-    const v6, 0x7f0802fd
-
-    .line 55
-    .line 56
-    .line 57
-    const v7, 0x7f0d0020
-
-    .line 58
-    .line 59
-    .line 60
-    invoke-direct/range {v2 .. v9}, Lmy5;-><init>(Ljava/lang/String;ILjava/lang/String;IIIZ)V
-
-    .line 61
-    .line 62
-    .line 63
-    new-instance v3, Lmy5;
-
-    .line 64
-    .line 65
-    const v9, 0x7f0ffcec
-
-    .line 66
-    .line 67
-    .line 68
-    const/4 v10, 0x1
-
-    .line 69
-    const-string v4, "PREMIUM"
-
-    .line 70
-    .line 71
-    const/4 v5, 0x3
-
-    .line 72
-    const-string v6, "PremiumIcon"
-
-    .line 73
-    .line 74
-    const v7, 0x7f0802fa
-
-    .line 75
-    .line 76
-    .line 77
-    const v8, 0x7f0d0009
-
-    .line 78
-    .line 79
-    .line 80
-    invoke-direct/range {v3 .. v10}, Lmy5;-><init>(Ljava/lang/String;ILjava/lang/String;IIIZ)V
-
-    .line 81
-    .line 82
-    .line 83
-    new-instance v4, Lmy5;
-
-    .line 84
-    .line 85
-    const v10, 0x7f0ffceb
-
-    .line 86
-    .line 87
-    .line 88
-    const/4 v11, 0x1
-
-    .line 89
-    const-string v5, "TURBO"
-
-    .line 90
-    .line 91
-    const/4 v6, 0x4
-
-    .line 92
-    const-string v7, "TurboIcon"
-
-    .line 93
-    .line 94
-    const v8, 0x7f080300
-
-    .line 95
-    .line 96
-    .line 97
-    const v9, 0x7f0d0012
-
-    .line 98
-    .line 99
-    .line 100
-    invoke-direct/range {v4 .. v11}, Lmy5;-><init>(Ljava/lang/String;ILjava/lang/String;IIIZ)V
-
-    .line 101
-    .line 102
-    .line 103
-    new-instance v5, Lmy5;
-
-    .line 104
-    .line 105
-    const v11, 0x7f0ffced
-
-    .line 106
-    .line 107
-    .line 108
-    const/4 v12, 0x1
-
-    .line 109
-    const-string v6, "NOX"
-
-    .line 110
-    .line 111
-    const/4 v7, 0x5
-
-    .line 112
-    const-string v8, "NoxIcon"
-
-    .line 113
-    .line 114
-    const v9, 0x7f0d0003
-
-    .line 115
-    .line 116
-    .line 117
-    const v10, 0x7f0d0020
-
-    .line 118
-    .line 119
-    .line 120
-    invoke-direct/range {v5 .. v12}, Lmy5;-><init>(Ljava/lang/String;ILjava/lang/String;IIIZ)V
-
-    .line 121
-    .line 122
-    .line 123
-    const/4 v6, 0x6
-
-    .line 124
-    new-array v6, v6, [Lmy5;
-
-    .line 125
-    .line 126
-    const/4 v7, 0x0
-
-    .line 127
-    aput-object v0, v6, v7
-
-    .line 128
-    .line 129
     const/4 v0, 0x1
 
-    .line 130
-    aput-object v1, v6, v0
-
-    .line 131
-    .line 132
-    const/4 v0, 0x2
-
-    .line 133
-    aput-object v2, v6, v0
-
-    .line 134
-    .line 135
-    const/4 v0, 0x3
-
-    .line 136
-    aput-object v3, v6, v0
-
-    .line 137
-    .line 138
-    const/4 v0, 0x4
-
-    .line 139
-    aput-object v4, v6, v0
-
-    .line 140
-    .line 141
-    const/4 v0, 0x5
-
-    .line 142
-    aput-object v5, v6, v0
-
-    .line 143
-    .line 144
-    sput-object v6, Lmy5;->n:[Lmy5;
-
-    .line 145
-    .line 146
-    return-void
-.end method
-
-.method public constructor <init>(Ljava/lang/String;ILjava/lang/String;IIIZ)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 2
+    iput-byte v0, p0, Lmy5;->a:B
+
     .line 3
     .line 4
-    iput-object p3, p0, Lmy5;->a:Ljava/lang/String;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
     .line 6
-    iput p4, p0, Lmy5;->b:I
-
     .line 7
-    .line 8
-    iput p5, p0, Lmy5;->c:I
+    iput-object p1, p0, Lmy5;->b:Lorg/telegram/ui/LaunchActivity;
 
+    .line 8
     .line 9
+    iput-object p2, p0, Lmy5;->c:Lioc;
+
     .line 10
-    iput p6, p0, Lmy5;->d:I
-
     .line 11
-    .line 12
-    iput-boolean p7, p0, Lmy5;->e:Z
+    iput-object p3, p0, Lmy5;->d:Ljava/lang/String;
 
+    .line 12
     .line 13
+    iput p4, p0, Lmy5;->e:I
+
     .line 14
+    .line 15
     return-void
 .end method
 
-.method public static valueOf(Ljava/lang/String;)Lmy5;
+.method public synthetic constructor <init>(Lorg/telegram/ui/LaunchActivity;Ljava/lang/String;ILioc;)V
     .locals 1
 
-    .line 1
-    const-class v0, Lmy5;
+    .line 16
+    const/4 v0, 0x0
 
-    .line 2
-    .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    iput-byte v0, p0, Lmy5;->a:B
 
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 7
-    check-cast p0, Lmy5;
+    iput-object p1, p0, Lmy5;->b:Lorg/telegram/ui/LaunchActivity;
 
-    .line 8
-    .line 9
-    return-object p0
-.end method
+    iput-object p2, p0, Lmy5;->d:Ljava/lang/String;
 
-.method public static values()[Lmy5;
-    .locals 1
+    iput p3, p0, Lmy5;->e:I
 
-    .line 1
-    sget-object v0, Lmy5;->n:[Lmy5;
+    iput-object p4, p0, Lmy5;->c:Lioc;
 
-    .line 2
-    .line 3
-    invoke-virtual {v0}, [Lmy5;->clone()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    check-cast v0, [Lmy5;
-
-    .line 8
-    .line 9
-    return-object v0
+    return-void
 .end method
 
 
 # virtual methods
-.method public final a(Landroid/content/Context;)Landroid/content/ComponentName;
-    .locals 3
+.method public final K()Z
+    .locals 0
 
     .line 1
-    iget-object v0, p0, Lmy5;->f:Landroid/content/ComponentName;
+    iget-byte p0, p0, Lmy5;->a:B
 
     .line 2
     .line 3
-    if-nez v0, :cond_0
+    const/4 p0, 0x0
+
+    .line 4
+    return p0
+.end method
+
+.method public final t(Lpg3;Ljava/util/ArrayList;Ljava/lang/CharSequence;ZZIILmje;)Z
+    .locals 23
+
+    .line 1
+    move-object/from16 v0, p0
+
+    .line 2
+    .line 3
+    move-object/from16 v1, p1
 
     .line 4
     .line 5
-    new-instance v0, Landroid/content/ComponentName;
+    move-object/from16 v2, p2
 
     .line 6
     .line 7
-    invoke-virtual {p1}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+    iget-byte v3, v0, Lmy5;->a:B
 
     .line 8
     .line 9
+    const/4 v4, 0x4
+
     .line 10
-    move-result-object p1
+    const/4 v5, 0x0
 
     .line 11
-    new-instance v1, Ljava/lang/StringBuilder;
+    const-string v6, "chat_id"
 
     .line 12
     .line 13
-    const-string v2, "org.telegram.messenger."
+    const-string v7, "user_id"
 
     .line 14
     .line 15
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    const-string v10, "enc_id"
 
     .line 16
     .line 17
+    const/4 v11, 0x1
+
     .line 18
-    iget-object v2, p0, Lmy5;->a:Ljava/lang/String;
+    const-string v12, "scrollToTopOnResume"
 
     .line 19
     .line 20
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const/4 v13, 0x0
 
     .line 21
+    iget v14, v0, Lmy5;->e:I
+
     .line 22
     .line 23
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    iget-object v15, v0, Lmy5;->d:Ljava/lang/String;
 
     .line 24
     .line 25
+    const-wide p3, 0xffffffffL
+
     .line 26
-    move-result-object v1
-
     .line 27
-    invoke-direct {v0, p1, v1}, Landroid/content/ComponentName;-><init>(Ljava/lang/String;Ljava/lang/String;)V
-
     .line 28
     .line 29
     .line 30
-    iput-object v0, p0, Lmy5;->f:Landroid/content/ComponentName;
+    iget-object v8, v0, Lmy5;->c:Lioc;
 
     .line 31
     .line 32
+    iget-object v0, v0, Lmy5;->b:Lorg/telegram/ui/LaunchActivity;
+
+    .line 33
+    .line 34
+    packed-switch v3, :pswitch_data_0
+
+    .line 35
+    .line 36
+    .line 37
+    sget-object v3, Lorg/telegram/ui/LaunchActivity;->G1:Ljava/lang/String;
+
+    .line 38
+    .line 39
+    invoke-virtual {v2, v13}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object v2
+
+    .line 43
+    check-cast v2, Lgd7;
+
+    .line 44
+    .line 45
+    iget-wide v2, v2, Lgd7;->a:J
+
+    .line 46
+    .line 47
+    invoke-static {v12, v11}, Lpp2;->m(Ljava/lang/String;Z)Landroid/os/Bundle;
+
+    .line 48
+    .line 49
+    .line 50
+    move-result-object v9
+
+    .line 51
+    invoke-static {v2, v3}, Luc3;->B(J)Z
+
+    .line 52
+    .line 53
+    .line 54
+    move-result v12
+
+    .line 55
+    if-eqz v12, :cond_0
+
+    .line 56
+    .line 57
+    and-long v2, v2, p3
+
+    .line 58
+    .line 59
+    long-to-int v2, v2
+
+    .line 60
+    invoke-virtual {v9, v10, v2}, Landroid/os/BaseBundle;->putInt(Ljava/lang/String;I)V
+
+    .line 61
+    .line 62
+    .line 63
+    goto :goto_0
+
+    .line 64
     :cond_0
-    return-object v0
+    invoke-static {v2, v3}, Luc3;->D(J)Z
+
+    .line 65
+    .line 66
+    .line 67
+    move-result v10
+
+    .line 68
+    if-eqz v10, :cond_1
+
+    .line 69
+    .line 70
+    invoke-virtual {v9, v7, v2, v3}, Landroid/os/BaseBundle;->putLong(Ljava/lang/String;J)V
+
+    .line 71
+    .line 72
+    .line 73
+    goto :goto_0
+
+    .line 74
+    :cond_1
+    neg-long v2, v2
+
+    .line 75
+    invoke-virtual {v9, v6, v2, v3}, Landroid/os/BaseBundle;->putLong(Ljava/lang/String;J)V
+
+    .line 76
+    .line 77
+    .line 78
+    :goto_0
+    const-string v2, "attach_bot"
+
+    .line 79
+    .line 80
+    invoke-static {v8}, Leve;->p(Lioc;)Ljava/lang/String;
+
+    .line 81
+    .line 82
+    .line 83
+    move-result-object v3
+
+    .line 84
+    invoke-virtual {v9, v2, v3}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 85
+    .line 86
+    .line 87
+    if-eqz v15, :cond_2
+
+    .line 88
+    .line 89
+    const-string v2, "attach_bot_start_command"
+
+    .line 90
+    .line 91
+    invoke-virtual {v9, v2, v15}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 92
+    .line 93
+    .line 94
+    :cond_2
+    invoke-static {v14}, Lra7;->w1(I)Lra7;
+
+    .line 95
+    .line 96
+    .line 97
+    move-result-object v2
+
+    .line 98
+    invoke-virtual {v2, v9, v1, v5, v5}, Lra7;->C(Landroid/os/Bundle;Lorg/telegram/ui/ActionBar/e;Lh27;Ldn1;)Z
+
+    .line 99
+    .line 100
+    .line 101
+    move-result v1
+
+    .line 102
+    if-eqz v1, :cond_3
+
+    .line 103
+    .line 104
+    invoke-static {v14}, Lxm7;->f(I)Lxm7;
+
+    .line 105
+    .line 106
+    .line 107
+    move-result-object v1
+
+    .line 108
+    new-array v2, v13, [Ljava/lang/Object;
+
+    .line 109
+    .line 110
+    invoke-virtual {v1, v4, v2}, Lxm7;->k(I[Ljava/lang/Object;)V
+
+    .line 111
+    .line 112
+    .line 113
+    invoke-virtual {v0}, Lorg/telegram/ui/LaunchActivity;->N()Lrj5;
+
+    .line 114
+    .line 115
+    .line 116
+    move-result-object v0
+
+    .line 117
+    new-instance v1, Lpr1;
+
+    .line 118
+    .line 119
+    invoke-direct {v1, v9}, Lpr1;-><init>(Landroid/os/Bundle;)V
+
+    .line 120
+    .line 121
+    .line 122
+    check-cast v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;
+
+    .line 123
+    .line 124
+    invoke-virtual {v0, v1, v11, v13}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->T(Lorg/telegram/ui/ActionBar/e;ZZ)Z
+
+    .line 125
+    .line 126
+    .line 127
+    :cond_3
+    return v11
+
+    .line 128
+    :pswitch_0
+    sget-object v3, Lorg/telegram/ui/LaunchActivity;->G1:Ljava/lang/String;
+
+    .line 129
+    .line 130
+    invoke-virtual {v2, v13}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 131
+    .line 132
+    .line 133
+    move-result-object v2
+
+    .line 134
+    check-cast v2, Lgd7;
+
+    .line 135
+    .line 136
+    iget-wide v2, v2, Lgd7;->a:J
+
+    .line 137
+    .line 138
+    new-instance v9, Lorg/telegram/tgnet/TLRPC$TL_inputMediaGame;
+
+    .line 139
+    .line 140
+    invoke-direct {v9}, Lorg/telegram/tgnet/TLRPC$TL_inputMediaGame;-><init>()V
+
+    .line 141
+    .line 142
+    .line 143
+    new-instance v4, Lvsb;
+
+    .line 144
+    .line 145
+    invoke-direct {v4}, Lorg/telegram/tgnet/TLObject;-><init>()V
+
+    .line 146
+    .line 147
+    .line 148
+    iput-object v4, v9, Lorg/telegram/tgnet/TLRPC$TL_inputMediaGame;->id:Ltsb;
+
+    .line 149
+    .line 150
+    iput-object v15, v4, Ltsb;->short_name:Ljava/lang/String;
+
+    .line 151
+    .line 152
+    invoke-static {v14}, Lra7;->w1(I)Lra7;
+
+    .line 153
+    .line 154
+    .line 155
+    move-result-object v15
+
+    .line 156
+    invoke-virtual {v15, v8}, Lra7;->u1(Lioc;)Lsxb;
+
+    .line 157
+    .line 158
+    .line 159
+    move-result-object v8
+
+    .line 160
+    iput-object v8, v4, Ltsb;->bot_id:Lsxb;
+
+    .line 161
+    .line 162
+    invoke-static {v14}, Lh6a;->B(I)Lh6a;
+
+    .line 163
+    .line 164
+    .line 165
+    move-result-object v16
+
+    .line 166
+    invoke-static {v14}, Lra7;->w1(I)Lra7;
+
+    .line 167
+    .line 168
+    .line 169
+    move-result-object v4
+
+    .line 170
+    invoke-virtual {v4, v2, v3}, Lra7;->n1(J)Lgub;
+
+    .line 171
+    .line 172
+    .line 173
+    move-result-object v17
+
+    .line 174
+    const-wide/16 v19, 0x0
+
+    .line 175
+    .line 176
+    const-wide/16 v21, 0x0
+
+    .line 177
+    .line 178
+    move-object/from16 v18, v9
+
+    .line 179
+    .line 180
+    invoke-virtual/range {v16 .. v22}, Lh6a;->o0(Lgub;Lorg/telegram/tgnet/TLRPC$TL_inputMediaGame;JJ)V
+
+    .line 181
+    .line 182
+    .line 183
+    invoke-static {v12, v11}, Lpp2;->m(Ljava/lang/String;Z)Landroid/os/Bundle;
+
+    .line 184
+    .line 185
+    .line 186
+    move-result-object v4
+
+    .line 187
+    invoke-static {v2, v3}, Luc3;->B(J)Z
+
+    .line 188
+    .line 189
+    .line 190
+    move-result v8
+
+    .line 191
+    if-eqz v8, :cond_4
+
+    .line 192
+    .line 193
+    and-long v2, v2, p3
+
+    .line 194
+    .line 195
+    long-to-int v2, v2
+
+    .line 196
+    invoke-virtual {v4, v10, v2}, Landroid/os/BaseBundle;->putInt(Ljava/lang/String;I)V
+
+    .line 197
+    .line 198
+    .line 199
+    goto :goto_1
+
+    .line 200
+    :cond_4
+    invoke-static {v2, v3}, Luc3;->D(J)Z
+
+    .line 201
+    .line 202
+    .line 203
+    move-result v8
+
+    .line 204
+    if-eqz v8, :cond_5
+
+    .line 205
+    .line 206
+    invoke-virtual {v4, v7, v2, v3}, Landroid/os/BaseBundle;->putLong(Ljava/lang/String;J)V
+
+    .line 207
+    .line 208
+    .line 209
+    goto :goto_1
+
+    .line 210
+    :cond_5
+    neg-long v2, v2
+
+    .line 211
+    invoke-virtual {v4, v6, v2, v3}, Landroid/os/BaseBundle;->putLong(Ljava/lang/String;J)V
+
+    .line 212
+    .line 213
+    .line 214
+    :goto_1
+    invoke-static {v14}, Lra7;->w1(I)Lra7;
+
+    .line 215
+    .line 216
+    .line 217
+    move-result-object v2
+
+    .line 218
+    invoke-virtual {v2, v4, v1, v5, v5}, Lra7;->C(Landroid/os/Bundle;Lorg/telegram/ui/ActionBar/e;Lh27;Ldn1;)Z
+
+    .line 219
+    .line 220
+    .line 221
+    move-result v1
+
+    .line 222
+    if-eqz v1, :cond_6
+
+    .line 223
+    .line 224
+    invoke-static {v14}, Lxm7;->f(I)Lxm7;
+
+    .line 225
+    .line 226
+    .line 227
+    move-result-object v1
+
+    .line 228
+    new-array v2, v13, [Ljava/lang/Object;
+
+    .line 229
+    .line 230
+    const/4 v3, 0x4
+
+    .line 231
+    invoke-virtual {v1, v3, v2}, Lxm7;->k(I[Ljava/lang/Object;)V
+
+    .line 232
+    .line 233
+    .line 234
+    invoke-virtual {v0}, Lorg/telegram/ui/LaunchActivity;->N()Lrj5;
+
+    .line 235
+    .line 236
+    .line 237
+    move-result-object v0
+
+    .line 238
+    new-instance v1, Lpr1;
+
+    .line 239
+    .line 240
+    invoke-direct {v1, v4}, Lpr1;-><init>(Landroid/os/Bundle;)V
+
+    .line 241
+    .line 242
+    .line 243
+    check-cast v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;
+
+    .line 244
+    .line 245
+    invoke-virtual {v0, v1, v11, v13}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->T(Lorg/telegram/ui/ActionBar/e;ZZ)Z
+
+    .line 246
+    .line 247
+    .line 248
+    :cond_6
+    return v11
+
+    .line 249
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final x(Lpg3;)Z
+    .locals 0
+
+    .line 1
+    iget-byte p0, p0, Lmy5;->a:B
+
+    .line 2
+    .line 3
+    const/4 p0, 0x0
+
+    .line 4
+    return p0
 .end method

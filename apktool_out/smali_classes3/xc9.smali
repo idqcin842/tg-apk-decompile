@@ -1,450 +1,96 @@
-.class public final Lxc9;
-.super Lf4c;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public abstract Lxc9;
+.super Landroid/widget/FrameLayout;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# static fields
-.field public static final synthetic b:I
+# instance fields
+.field public a:Lsi0;
+
+.field public final b:Ldb1;
+
+.field public c:I
+
+.field public d:I
+
+.field public e:I
+
+.field public f:I
+
+.field public h:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 2
 
     .line 1
-    new-instance v0, Lxc9;
+    invoke-direct {p0, p1}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
 
     .line 2
     .line 3
-    invoke-direct {v0}, Lf4c;-><init>()V
-
     .line 4
+    new-instance p1, Ldb1;
+
     .line 5
     .line 6
-    invoke-static {v0}, Lf4c;->h(Lf4c;)V
+    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
     .line 7
     .line 8
     .line 9
+    const-wide/high16 v0, -0x8000000000000000L
+
+    .line 10
+    .line 11
+    iput-wide v0, p1, Ldb1;->b:J
+
+    .line 12
+    .line 13
+    const/4 v0, -0x1
+
+    .line 14
+    iput v0, p1, Ldb1;->a:I
+
+    .line 15
+    .line 16
+    iput-object p1, p0, Lxc9;->b:Ldb1;
+
+    .line 17
+    .line 18
     return-void
 .end method
 
 
 # virtual methods
-.method public final b(Landroid/view/View;Lg4c;ZLp5c;Lu5c;)V
-    .locals 6
+.method public final c(Lsi0;)V
+    .locals 2
 
     .line 1
-    check-cast p1, Lyc9;
+    new-instance v0, Lt99;
 
     .line 2
     .line 3
-    iget-object p0, p2, Lg4c;->H:Ljava/lang/Object;
+    const/4 v1, 0x1
 
     .line 4
-    .line 5
-    check-cast p0, Lsh0;
+    invoke-direct {v0, p0, v1}, Lt99;-><init>(Ljava/lang/Object;B)V
 
+    .line 5
     .line 6
     .line 7
-    iget-object p2, p2, Lg4c;->I:Ljava/lang/Object;
+    iget-object p0, p0, Lxc9;->b:Ldb1;
 
     .line 8
     .line 9
-    check-cast p2, Ljf9;
+    invoke-virtual {p0, p1, v0}, Ldb1;->a(Lsi0;Lt99;)V
 
     .line 10
     .line 11
-    iput-object p0, p1, Lbc9;->a:Lsh0;
-
     .line 12
-    .line 13
-    iput-object p2, p1, Lyc9;->T:Ljf9;
-
-    .line 14
-    .line 15
-    sget-boolean p2, Ls76;->a0:Z
-
-    .line 16
-    .line 17
-    iput-boolean p2, p1, Lyc9;->N:Z
-
-    .line 18
-    .line 19
-    invoke-virtual {p1, p0}, Lbc9;->c(Lsh0;)V
-
-    .line 20
-    .line 21
-    .line 22
-    iget-object p0, p1, Lyc9;->G:Lkc9;
-
-    .line 23
-    .line 24
-    invoke-virtual {p0}, Lkc9;->b()V
-
-    .line 25
-    .line 26
-    .line 27
-    invoke-virtual {p1}, Lyc9;->i()Lorg/telegram/tgnet/TLRPC$Document;
-
-    .line 28
-    .line 29
-    .line 30
-    move-result-object p0
-
-    .line 31
-    iget-object p2, p1, Lyc9;->V:Lorg/telegram/tgnet/TLRPC$Document;
-
-    .line 32
-    .line 33
-    const/4 p3, 0x0
-
-    .line 34
-    if-eq p2, p0, :cond_2
-
-    .line 35
-    .line 36
-    iput-object p0, p1, Lyc9;->V:Lorg/telegram/tgnet/TLRPC$Document;
-
-    .line 37
-    .line 38
-    if-nez p0, :cond_0
-
-    .line 39
-    .line 40
-    const/4 p2, 0x0
-
-    .line 41
-    goto :goto_0
-
-    .line 42
-    :cond_0
-    new-instance p2, Lorg/telegram/tgnet/TLRPC$TL_message;
-
-    .line 43
-    .line 44
-    invoke-direct {p2}, Lorg/telegram/tgnet/TLRPC$TL_message;-><init>()V
-
-    .line 45
-    .line 46
-    .line 47
-    const/4 p4, 0x1
-
-    .line 48
-    iput-boolean p4, p2, Lorg/telegram/tgnet/TLRPC$Message;->out:Z
-
-    .line 49
-    .line 50
-    iget-wide v0, p0, Lorg/telegram/tgnet/TLRPC$Document;->id:J
-
-    .line 51
-    .line 52
-    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    .line 53
-    .line 54
-    .line 55
-    move-result-object p5
-
-    .line 56
-    invoke-virtual {p5}, Ljava/lang/Long;->hashCode()I
-
-    .line 57
-    .line 58
-    .line 59
-    move-result p5
-
-    .line 60
-    neg-int p5, p5
-
-    .line 61
-    iput p5, p2, Lorg/telegram/tgnet/TLRPC$Message;->id:I
-
-    .line 62
-    .line 63
-    new-instance p5, Lorg/telegram/tgnet/TLRPC$TL_peerUser;
-
-    .line 64
-    .line 65
-    invoke-direct {p5}, Lorg/telegram/tgnet/TLRPC$TL_peerUser;-><init>()V
-
-    .line 66
-    .line 67
-    .line 68
-    iput-object p5, p2, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lorg/telegram/tgnet/TLRPC$Peer;
-
-    .line 69
-    .line 70
-    new-instance p5, Lorg/telegram/tgnet/TLRPC$TL_peerUser;
-
-    .line 71
-    .line 72
-    invoke-direct {p5}, Lorg/telegram/tgnet/TLRPC$TL_peerUser;-><init>()V
-
-    .line 73
-    .line 74
-    .line 75
-    iput-object p5, p2, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lorg/telegram/tgnet/TLRPC$Peer;
-
-    .line 76
-    .line 77
-    iget-object v0, p2, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lorg/telegram/tgnet/TLRPC$Peer;
-
-    .line 78
-    .line 79
-    iget v1, p1, Lyc9;->n:I
-
-    .line 80
-    .line 81
-    invoke-static {v1}, Le7c;->h(I)Le7c;
-
-    .line 82
-    .line 83
-    .line 84
-    move-result-object v2
-
-    .line 85
-    invoke-virtual {v2}, Le7c;->e()J
-
-    .line 86
-    .line 87
-    .line 88
-    move-result-wide v2
-
-    .line 89
-    iput-wide v2, v0, Lorg/telegram/tgnet/TLRPC$Peer;->user_id:J
-
-    .line 90
-    .line 91
-    iput-wide v2, p5, Lorg/telegram/tgnet/TLRPC$Peer;->user_id:J
-
-    .line 92
-    .line 93
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
-
-    .line 94
-    .line 95
-    .line 96
-    move-result-wide v2
-
-    .line 97
-    const-wide/16 v4, 0x3e8
-
-    .line 98
-    .line 99
-    div-long/2addr v2, v4
-
-    .line 100
-    long-to-int p5, v2
-
-    .line 101
-    iput p5, p2, Lorg/telegram/tgnet/TLRPC$Message;->date:I
-
-    .line 102
-    .line 103
-    const-string p5, ""
-
-    .line 104
-    .line 105
-    iput-object p5, p2, Lorg/telegram/tgnet/TLRPC$Message;->message:Ljava/lang/String;
-
-    .line 106
-    .line 107
-    new-instance p5, Lorg/telegram/tgnet/TLRPC$TL_messageMediaDocument;
-
-    .line 108
-    .line 109
-    invoke-direct {p5}, Lorg/telegram/tgnet/TLRPC$TL_messageMediaDocument;-><init>()V
-
-    .line 110
-    .line 111
-    .line 112
-    iput-object p5, p2, Lorg/telegram/tgnet/TLRPC$Message;->media:Lorg/telegram/tgnet/TLRPC$MessageMedia;
-
-    .line 113
-    .line 114
-    iget v0, p5, Lorg/telegram/tgnet/TLRPC$MessageMedia;->flags:I
-
-    .line 115
-    .line 116
-    or-int/lit8 v0, v0, 0x3
-
-    .line 117
-    .line 118
-    iput v0, p5, Lorg/telegram/tgnet/TLRPC$MessageMedia;->flags:I
-
-    .line 119
-    .line 120
-    iput-object p0, p5, Lorg/telegram/tgnet/TLRPC$MessageMedia;->document:Lorg/telegram/tgnet/TLRPC$Document;
-
-    .line 121
-    .line 122
-    iget p5, p2, Lorg/telegram/tgnet/TLRPC$Message;->flags:I
-
-    .line 123
-    .line 124
-    or-int/lit16 p5, p5, 0x300
-
-    .line 125
-    .line 126
-    iput p5, p2, Lorg/telegram/tgnet/TLRPC$Message;->flags:I
-
-    .line 127
-    .line 128
-    iget-object p5, p1, Lbc9;->a:Lsh0;
-
-    .line 129
-    .line 130
-    if-eqz p5, :cond_1
-
-    .line 131
-    .line 132
-    iget-object p5, p5, Lsh0;->g:Lqw6;
-
-    .line 133
-    .line 134
-    if-eqz p5, :cond_1
-
-    .line 135
-    .line 136
-    iget-object p5, p5, Lqw6;->e:Ljava/lang/String;
-
-    .line 137
-    .line 138
-    invoke-static {p5}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    .line 139
-    .line 140
-    .line 141
-    move-result p5
-
-    .line 142
-    if-nez p5, :cond_1
-
-    .line 143
-    .line 144
-    iget-object p5, p1, Lbc9;->a:Lsh0;
-
-    .line 145
-    .line 146
-    iget-object p5, p5, Lsh0;->g:Lqw6;
-
-    .line 147
-    .line 148
-    iget-object p5, p5, Lqw6;->e:Ljava/lang/String;
-
-    .line 149
-    .line 150
-    iput-object p5, p2, Lorg/telegram/tgnet/TLRPC$Message;->attachPath:Ljava/lang/String;
-
-    .line 151
-    .line 152
-    :cond_1
-    new-instance p5, Lw07;
-
-    .line 153
-    .line 154
-    invoke-direct {p5, v1, p2, p3, p4}, Lw07;-><init>(ILorg/telegram/tgnet/TLRPC$Message;ZZ)V
-
-    .line 155
-    .line 156
-    .line 157
-    move-object p2, p5
-
-    .line 158
-    :goto_0
-    iput-object p2, p1, Lyc9;->U:Lw07;
-
-    .line 159
-    .line 160
-    :cond_2
-    invoke-virtual {p1, p0}, Lyc9;->g(Lorg/telegram/tgnet/TLRPC$Document;)V
-
-    .line 161
-    .line 162
-    .line 163
-    invoke-virtual {p1}, Lyc9;->l()V
-
-    .line 164
-    .line 165
-    .line 166
-    iget-boolean p0, p1, Lyc9;->O:Z
-
-    .line 167
-    .line 168
-    if-eqz p0, :cond_3
-
-    .line 169
-    .line 170
-    invoke-virtual {p1, p3}, Lyc9;->n(Z)V
-
-    .line 171
-    .line 172
-    .line 173
-    :cond_3
-    invoke-virtual {p1}, Landroid/view/View;->requestLayout()V
-
-    .line 174
-    .line 175
-    .line 176
-    invoke-virtual {p1}, Landroid/view/View;->invalidate()V
-
-    .line 177
-    .line 178
-    .line 179
     return-void
 .end method
 
-.method public final d(Landroid/content/Context;Lh49;ILckb;)Landroid/view/View;
-    .locals 0
-
-    .line 1
-    new-instance p0, Lyc9;
-
-    .line 2
-    .line 3
-    invoke-direct {p0, p3, p4, p1}, Lyc9;-><init>(ILckb;Landroid/content/Context;)V
-
-    .line 4
-    .line 5
-    .line 6
-    new-instance p1, Lvd9;
-
-    .line 7
-    .line 8
-    sget p2, Lgkb;->d6:I
-
-    .line 9
-    .line 10
-    invoke-static {p2, p4}, Lgkb;->w0(ILckb;)I
-
-    .line 11
-    .line 12
-    .line 13
-    move-result p2
-
-    .line 14
-    invoke-direct {p1, p2}, Lvd9;-><init>(I)V
-
-    .line 15
-    .line 16
-    .line 17
-    invoke-virtual {p0, p1}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
-
-    .line 18
-    .line 19
-    .line 20
-    const/4 p1, 0x1
-
-    .line 21
-    iput-boolean p1, p0, Lyc9;->a0:Z
-
-    .line 22
-    .line 23
-    return-object p0
-.end method
-
-.method public final f()Z
+.method public d()I
     .locals 0
 
     .line 1
@@ -452,4 +98,273 @@
 
     .line 2
     return p0
+.end method
+
+.method public e(I)V
+    .locals 6
+
+    .line 1
+    iget-object v0, p0, Lxc9;->a:Lsi0;
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Ltih;->d(Lsi0;)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    const/4 v1, 0x0
+
+    .line 8
+    if-gtz p1, :cond_0
+
+    .line 9
+    .line 10
+    if-gtz v0, :cond_0
+
+    .line 11
+    .line 12
+    move v2, v1
+
+    .line 13
+    goto :goto_0
+
+    .line 14
+    :cond_0
+    invoke-virtual {p0}, Lxc9;->d()I
+
+    .line 15
+    .line 16
+    .line 17
+    move-result v2
+
+    .line 18
+    :goto_0
+    iget-object v3, p0, Lxc9;->a:Lsi0;
+
+    .line 19
+    .line 20
+    if-eqz v3, :cond_2
+
+    .line 21
+    .line 22
+    iget-boolean v4, v3, Lsi0;->n:Z
+
+    .line 23
+    .line 24
+    if-eqz v4, :cond_2
+
+    .line 25
+    .line 26
+    iget v3, v3, Lsi0;->l:I
+
+    .line 27
+    .line 28
+    if-gtz v3, :cond_1
+
+    .line 29
+    .line 30
+    move v3, v1
+
+    .line 31
+    goto :goto_1
+
+    .line 32
+    :cond_1
+    add-int/lit8 v3, v3, -0x1
+
+    .line 33
+    .line 34
+    shl-int/lit8 v3, v3, 0x4
+
+    .line 35
+    .line 36
+    add-int/lit8 v3, v3, 0xa
+
+    .line 37
+    .line 38
+    int-to-float v3, v3
+
+    .line 39
+    invoke-static {v3}, Lgm;->M(F)I
+
+    .line 40
+    .line 41
+    .line 42
+    move-result v3
+
+    .line 43
+    goto :goto_1
+
+    .line 44
+    :cond_2
+    iget v3, p0, Lxc9;->e:I
+
+    .line 45
+    .line 46
+    :goto_1
+    iget-object v4, p0, Lxc9;->a:Lsi0;
+
+    .line 47
+    .line 48
+    if-eqz v4, :cond_3
+
+    .line 49
+    .line 50
+    iget-boolean v5, v4, Lsi0;->o:Z
+
+    .line 51
+    .line 52
+    if-eqz v5, :cond_3
+
+    .line 53
+    .line 54
+    iget v4, v4, Lsi0;->m:I
+
+    .line 55
+    .line 56
+    if-lez v4, :cond_4
+
+    .line 57
+    .line 58
+    add-int/lit8 v4, v4, -0x1
+
+    .line 59
+    .line 60
+    shl-int/lit8 v4, v4, 0x4
+
+    .line 61
+    .line 62
+    add-int/lit8 v4, v4, 0xa
+
+    .line 63
+    .line 64
+    int-to-float v1, v4
+
+    .line 65
+    invoke-static {v1}, Lgm;->M(F)I
+
+    .line 66
+    .line 67
+    .line 68
+    move-result v1
+
+    .line 69
+    goto :goto_2
+
+    .line 70
+    :cond_3
+    iget v1, p0, Lxc9;->h:I
+
+    .line 71
+    .line 72
+    :cond_4
+    :goto_2
+    add-int/2addr p1, v2
+
+    .line 73
+    add-int/2addr v0, v2
+
+    .line 74
+    iget v2, p0, Lxc9;->d:I
+
+    .line 75
+    .line 76
+    iget v4, p0, Lxc9;->f:I
+
+    .line 77
+    .line 78
+    sget-boolean v5, Lx96;->a0:Z
+
+    .line 79
+    .line 80
+    if-eqz v5, :cond_5
+
+    .line 81
+    .line 82
+    add-int/2addr v2, v0
+
+    .line 83
+    add-int/2addr v4, p1
+
+    .line 84
+    invoke-virtual {p0, v2, v3, v4, v1}, Landroid/view/View;->setPadding(IIII)V
+
+    .line 85
+    .line 86
+    .line 87
+    return-void
+
+    .line 88
+    :cond_5
+    add-int/2addr v2, p1
+
+    .line 89
+    add-int/2addr v4, v0
+
+    .line 90
+    invoke-virtual {p0, v2, v3, v4, v1}, Landroid/view/View;->setPadding(IIII)V
+
+    .line 91
+    .line 92
+    .line 93
+    return-void
+.end method
+
+.method public final f(IIII)V
+    .locals 2
+
+    .line 1
+    iput p1, p0, Lxc9;->d:I
+
+    .line 2
+    .line 3
+    iput p2, p0, Lxc9;->e:I
+
+    .line 4
+    .line 5
+    iput p3, p0, Lxc9;->f:I
+
+    .line 6
+    .line 7
+    iput p4, p0, Lxc9;->h:I
+
+    .line 8
+    .line 9
+    iget v0, p0, Lxc9;->c:I
+
+    .line 10
+    .line 11
+    sget-boolean v1, Lx96;->a0:Z
+
+    .line 12
+    .line 13
+    if-eqz v1, :cond_0
+
+    .line 14
+    .line 15
+    add-int/2addr p3, v0
+
+    .line 16
+    invoke-virtual {p0, p1, p2, p3, p4}, Landroid/view/View;->setPadding(IIII)V
+
+    .line 17
+    .line 18
+    .line 19
+    return-void
+
+    .line 20
+    :cond_0
+    add-int/2addr p1, v0
+
+    .line 21
+    invoke-virtual {p0, p1, p2, p3, p4}, Landroid/view/View;->setPadding(IIII)V
+
+    .line 22
+    .line 23
+    .line 24
+    return-void
 .end method

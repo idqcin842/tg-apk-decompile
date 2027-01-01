@@ -1,229 +1,207 @@
-.class public final synthetic Ll14;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public abstract Ll14;
+.super Lzu2;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
-# interfaces
-.implements Le46;
+
+# static fields
+.field public static final synthetic f:I
 
 
 # instance fields
-.field public final synthetic a:B
+.field public c:J
 
-.field public final synthetic b:Ljd8;
+.field public d:Z
+
+.field public e:Lrt;
 
 
-# direct methods
-.method public synthetic constructor <init>(Ljd8;B)V
-    .locals 0
+# virtual methods
+.method public final i(Z)V
+    .locals 4
 
     .line 1
-    iput-byte p2, p0, Ll14;->a:B
+    iget-wide v0, p0, Ll14;->c:J
 
     .line 2
     .line 3
-    iput-object p1, p0, Ll14;->b:Ljd8;
+    if-eqz p1, :cond_0
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-wide v2, 0x100000000L
 
     .line 6
     .line 7
     .line 8
+    .line 9
+    .line 10
+    goto :goto_0
+
+    .line 11
+    :cond_0
+    const-wide/16 v2, 0x1
+
+    .line 12
+    .line 13
+    :goto_0
+    sub-long/2addr v0, v2
+
+    .line 14
+    iput-wide v0, p0, Ll14;->c:J
+
+    .line 15
+    .line 16
+    const-wide/16 v2, 0x0
+
+    .line 17
+    .line 18
+    cmp-long p1, v0, v2
+
+    .line 19
+    .line 20
+    if-gtz p1, :cond_1
+
+    .line 21
+    .line 22
+    iget-boolean p1, p0, Ll14;->d:Z
+
+    .line 23
+    .line 24
+    if-eqz p1, :cond_1
+
+    .line 25
+    .line 26
+    invoke-virtual {p0}, Ll14;->shutdown()V
+
+    .line 27
+    .line 28
+    .line 29
+    :cond_1
     return-void
 .end method
 
-
-# virtual methods
-.method public final invoke(Ljava/lang/Object;)V
-    .locals 1
+.method public final j(Z)V
+    .locals 4
 
     .line 1
-    iget-byte v0, p0, Ll14;->a:B
+    iget-wide v0, p0, Ll14;->c:J
 
     .line 2
     .line 3
-    iget-object p0, p0, Ll14;->b:Ljd8;
+    if-eqz p1, :cond_0
 
     .line 4
     .line 5
-    check-cast p1, Lxd8;
+    const-wide v2, 0x100000000L
 
     .line 6
     .line 7
-    packed-switch v0, :pswitch_data_0
+    .line 8
+    .line 9
+    .line 10
+    goto :goto_0
+
+    .line 11
+    :cond_0
+    const-wide/16 v2, 0x1
+
+    .line 12
+    .line 13
+    :goto_0
+    add-long/2addr v2, v0
+
+    .line 14
+    iput-wide v2, p0, Ll14;->c:J
+
+    .line 15
+    .line 16
+    if-nez p1, :cond_1
+
+    .line 17
+    .line 18
+    const/4 p1, 0x1
+
+    .line 19
+    iput-boolean p1, p0, Ll14;->d:Z
+
+    .line 20
+    .line 21
+    :cond_1
+    return-void
+.end method
+
+.method public abstract l()J
+.end method
+
+.method public final m()Z
+    .locals 2
+
+    .line 1
+    iget-object p0, p0, Ll14;->e:Lrt;
+
+    .line 2
+    .line 3
+    const/4 v0, 0x0
+
+    .line 4
+    if-nez p0, :cond_0
+
+    .line 5
+    .line 6
+    return v0
+
+    .line 7
+    :cond_0
+    invoke-virtual {p0}, Lrt;->isEmpty()Z
 
     .line 8
     .line 9
     .line 10
-    iget-object p0, p0, Ljd8;->i:Lfyb;
+    move-result v1
 
     .line 11
-    .line 12
-    iget-object p0, p0, Lfyb;->e:Ljava/lang/Object;
+    if-eqz v1, :cond_1
 
+    .line 12
     .line 13
+    const/4 p0, 0x0
+
     .line 14
-    check-cast p0, Lhyb;
+    goto :goto_0
 
     .line 15
-    .line 16
-    invoke-interface {p1, p0}, Lxd8;->z(Lhyb;)V
+    :cond_1
+    invoke-virtual {p0}, Lrt;->removeFirst()Ljava/lang/Object;
 
+    .line 16
     .line 17
     .line 18
+    move-result-object p0
+
     .line 19
-    return-void
+    :goto_0
+    check-cast p0, Ldm3;
 
     .line 20
-    :pswitch_0
-    iget-object p0, p0, Ljd8;->f:Li14;
-
     .line 21
+    if-nez p0, :cond_2
+
     .line 22
-    invoke-interface {p1, p0}, Lxd8;->F(Li14;)V
-
     .line 23
+    return v0
+
     .line 24
+    :cond_2
+    invoke-virtual {p0}, Ldm3;->run()V
+
     .line 25
-    return-void
-
     .line 26
-    :pswitch_1
-    iget-object p0, p0, Ljd8;->f:Li14;
-
     .line 27
+    const/4 p0, 0x1
+
     .line 28
-    invoke-interface {p1, p0}, Lxd8;->E(Li14;)V
+    return p0
+.end method
 
-    .line 29
-    .line 30
-    .line 31
-    return-void
-
-    .line 32
-    :pswitch_2
-    iget-object p0, p0, Ljd8;->o:Lkd8;
-
-    .line 33
-    .line 34
-    invoke-interface {p1, p0}, Lxd8;->J(Lkd8;)V
-
-    .line 35
-    .line 36
-    .line 37
-    return-void
-
-    .line 38
-    :pswitch_3
-    invoke-virtual {p0}, Ljd8;->m()Z
-
-    .line 39
-    .line 40
-    .line 41
-    move-result p0
-
-    .line 42
-    invoke-interface {p1, p0}, Lxd8;->P(Z)V
-
-    .line 43
-    .line 44
-    .line 45
-    return-void
-
-    .line 46
-    :pswitch_4
-    iget p0, p0, Ljd8;->n:I
-
-    .line 47
-    .line 48
-    invoke-interface {p1, p0}, Lxd8;->e(I)V
-
-    .line 49
-    .line 50
-    .line 51
-    return-void
-
-    .line 52
-    :pswitch_5
-    iget-boolean v0, p0, Ljd8;->l:Z
-
-    .line 53
-    .line 54
-    iget p0, p0, Ljd8;->m:I
-
-    .line 55
-    .line 56
-    invoke-interface {p1, p0, v0}, Lxd8;->p(IZ)V
-
-    .line 57
-    .line 58
-    .line 59
-    return-void
-
-    .line 60
-    :pswitch_6
-    iget p0, p0, Ljd8;->e:I
-
-    .line 61
-    .line 62
-    invoke-interface {p1, p0}, Lxd8;->t(I)V
-
-    .line 63
-    .line 64
-    .line 65
-    return-void
-
-    .line 66
-    :pswitch_7
-    iget-boolean v0, p0, Ljd8;->l:Z
-
-    .line 67
-    .line 68
-    iget p0, p0, Ljd8;->e:I
-
-    .line 69
-    .line 70
-    invoke-interface {p1, p0, v0}, Lxd8;->H(IZ)V
-
-    .line 71
-    .line 72
-    .line 73
-    return-void
-
-    .line 74
-    :pswitch_8
-    iget-boolean v0, p0, Ljd8;->g:Z
-
-    .line 75
-    .line 76
-    invoke-interface {p1, v0}, Lxd8;->i(Z)V
-
-    .line 77
-    .line 78
-    .line 79
-    iget-boolean p0, p0, Ljd8;->g:Z
-
-    .line 80
-    .line 81
-    invoke-interface {p1, p0}, Lxd8;->o(Z)V
-
-    .line 82
-    .line 83
-    .line 84
-    return-void
-
-    .line 85
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_8
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+.method public abstract shutdown()V
 .end method

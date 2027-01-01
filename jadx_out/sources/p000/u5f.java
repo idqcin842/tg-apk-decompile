@@ -1,32 +1,25 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class u5f {
+import android.content.Context;
 
-    /* renamed from: a */
-    public static ize f72335a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class u5f extends pn8 {
 
-    /* renamed from: a */
-    public static synchronized j4f m26379a(q3f q3fVar) {
-        j4f j4fVar;
-        synchronized (u5f.class) {
-            ize izeVar = f72335a;
-            if (izeVar == null) {
-                izeVar = new ize((byte) 2);
-                f72335a = izeVar;
-            }
-            j4fVar = (j4f) izeVar.m29938c(q3fVar);
-        }
-        return j4fVar;
+    /* renamed from: c0 */
+    public final /* synthetic */ y5f f74472c0;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public u5f(y5f y5fVar, Context context, float f, float f2) {
+        super(context, f, f2);
+        this.f74472c0 = y5fVar;
     }
 
-    /* renamed from: b */
-    public static synchronized j4f m26380b() {
-        j4f m26379a;
-        synchronized (u5f.class) {
-            m26379a = m26379a(new q3f());
-        }
-        return m26379a;
+    @Override // p000.pn8
+    public final int[] getFloatingViewLocation() {
+        int[] iArr = new int[2];
+        y5f y5fVar = this.f74472c0;
+        y5fVar.f88485c0.getLocationOnScreen(iArr);
+        return new int[]{iArr[0], iArr[1], y5fVar.f88485c0.getMeasuredWidth()};
     }
 }

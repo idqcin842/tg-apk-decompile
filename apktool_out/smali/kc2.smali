@@ -1,9 +1,9 @@
 .class public final Lkc2;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lfi6;
+.implements Lpk6;
 
 
 # instance fields
@@ -19,40 +19,7 @@
 
 
 # virtual methods
-.method public final a(Lkd8;)V
-    .locals 2
-
-    .line 1
-    iget-boolean v0, p0, Lkc2;->c:Z
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-virtual {p0}, Lkc2;->f()J
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-wide v0
-
-    .line 9
-    invoke-virtual {p0, v0, v1}, Lkc2;->b(J)V
-
-    .line 10
-    .line 11
-    .line 12
-    :cond_0
-    iput-object p1, p0, Lkc2;->e:Ljava/lang/Object;
-
-    .line 13
-    .line 14
-    return-void
-.end method
-
-.method public final b(J)V
+.method public final a(J)V
     .locals 0
 
     .line 1
@@ -72,7 +39,7 @@
 
     .line 8
     .line 9
-    check-cast p1, Ledb;
+    check-cast p1, Lsdb;
 
     .line 10
     .line 11
@@ -97,6 +64,39 @@
     return-void
 .end method
 
+.method public final b(Lbf8;)V
+    .locals 2
+
+    .line 1
+    iget-boolean v0, p0, Lkc2;->c:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Lkc2;->o()J
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-wide v0
+
+    .line 9
+    invoke-virtual {p0, v0, v1}, Lkc2;->a(J)V
+
+    .line 10
+    .line 11
+    .line 12
+    :cond_0
+    iput-object p1, p0, Lkc2;->e:Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    return-void
+.end method
+
 .method public final c()V
     .locals 2
 
@@ -113,7 +113,7 @@
 
     .line 6
     .line 7
-    check-cast v0, Ledb;
+    check-cast v0, Lsdb;
 
     .line 8
     .line 9
@@ -145,7 +145,7 @@
     return-void
 .end method
 
-.method public final e()Lkd8;
+.method public final k()Lbf8;
     .locals 0
 
     .line 1
@@ -153,14 +153,14 @@
 
     .line 2
     .line 3
-    check-cast p0, Lkd8;
+    check-cast p0, Lbf8;
 
     .line 4
     .line 5
     return-object p0
 .end method
 
-.method public final f()J
+.method public final o()J
     .locals 6
 
     .line 1
@@ -180,7 +180,7 @@
 
     .line 8
     .line 9
-    check-cast v2, Ledb;
+    check-cast v2, Lsdb;
 
     .line 10
     .line 11
@@ -208,11 +208,11 @@
 
     .line 22
     .line 23
-    check-cast p0, Lkd8;
+    check-cast p0, Lbf8;
 
     .line 24
     .line 25
-    iget v4, p0, Lkd8;->a:F
+    iget v4, p0, Lbf8;->a:F
 
     .line 26
     .line 27
@@ -228,7 +228,7 @@
 
     .line 32
     .line 33
-    invoke-static {v2, v3}, Lm8c;->T(J)J
+    invoke-static {v2, v3}, Ljwe;->X(J)J
 
     .line 34
     .line 35
@@ -244,7 +244,7 @@
 
     .line 39
     :cond_0
-    iget p0, p0, Lkd8;->c:I
+    iget p0, p0, Lbf8;->c:I
 
     .line 40
     .line 41
@@ -261,7 +261,7 @@
     return-wide v0
 .end method
 
-.method public final g()Z
+.method public final q()Z
     .locals 0
 
     .line 1

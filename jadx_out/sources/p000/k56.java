@@ -1,17 +1,12 @@
 package p000;
 
-import android.text.TextPaint;
-import android.text.style.CharacterStyle;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public interface k56 {
+    /* renamed from: b */
+    int mo14109b(boolean z);
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class k56 extends CharacterStyle {
+    int getHeight();
 
-    /* renamed from: a */
-    public final float f35869a = 0.75f;
-
-    @Override // android.text.style.CharacterStyle
-    public final void updateDrawState(TextPaint textPaint) {
-        textPaint.setAlpha((int) (this.f35869a * textPaint.getAlpha()));
-    }
+    int getWidth();
 }

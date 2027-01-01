@@ -1,165 +1,145 @@
-.class public abstract synthetic Lsid;
-.super Ljava/lang/Object;
+.class public final Lsid;
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# static fields
-.field public static final synthetic a:[I
+# instance fields
+.field public data:[B
 
-.field public static final synthetic b:[I
+.field private flags:I
+
+.field public id:I
+
+.field public peer:Lgub;
 
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 5
+# virtual methods
+.method public final deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+    .locals 0
 
     .line 1
-    invoke-static {}, Lsld;->values()[Lsld;
+    invoke-static {p1, p2, p3}, Lczc;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lczc;
 
     .line 2
     .line 3
     .line 4
-    move-result-object v0
+    move-result-object p0
 
     .line 5
-    array-length v0, v0
+    return-object p0
+.end method
 
+.method public final getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "ephemeral.getCallbackAnswer"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 3
+
+    .line 1
+    const v0, 0x3fa464c8
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
     .line 6
-    new-array v0, v0, [I
-
     .line 7
+    iget v0, p0, Lsid;->flags:I
+
     .line 8
-    sput-object v0, Lsid;->b:[I
-
     .line 9
-    .line 10
-    const/4 v1, 0x1
+    iget-object v1, p0, Lsid;->data:[B
 
+    .line 10
     .line 11
-    :try_start_0
-    sget-object v2, Lsld;->r:Lsld;
+    if-eqz v1, :cond_0
 
     .line 12
     .line 13
-    invoke-virtual {v2}, Ljava/lang/Enum;->ordinal()I
+    const/4 v1, 0x1
 
     .line 14
+    goto :goto_0
+
     .line 15
+    :cond_0
+    const/4 v1, 0x0
+
     .line 16
-    move-result v2
+    :goto_0
+    const/4 v2, 0x2
 
     .line 17
-    aput v1, v0, v2
-    :try_end_0
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
+    invoke-static {v0, v2, v1}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
 
     .line 18
     .line 19
-    :catch_0
-    const/4 v0, 0x2
-
     .line 20
-    :try_start_1
-    sget-object v2, Lsid;->b:[I
+    move-result v0
 
     .line 21
+    iput v0, p0, Lsid;->flags:I
+
     .line 22
-    sget-object v3, Lsld;->w:Lsld;
-
     .line 23
-    .line 24
-    invoke-virtual {v3}, Ljava/lang/Enum;->ordinal()I
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
+    .line 24
     .line 25
     .line 26
-    .line 27
-    move-result v3
+    iget-object v0, p0, Lsid;->peer:Lgub;
 
+    .line 27
     .line 28
-    aput v0, v2, v3
-    :try_end_1
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
     .line 29
     .line 30
-    :catch_1
-    const/4 v2, 0x3
-
     .line 31
-    :try_start_2
-    sget-object v3, Lsid;->b:[I
+    iget v0, p0, Lsid;->id:I
 
     .line 32
     .line 33
-    sget-object v4, Lsld;->b:Lsld;
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
     .line 34
     .line 35
-    const/4 v4, 0x6
-
     .line 36
-    aput v2, v3, v4
-    :try_end_2
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
+    iget v0, p0, Lsid;->flags:I
 
     .line 37
     .line 38
-    :catch_2
-    const/4 v3, 0x4
+    invoke-static {v0, v2}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 39
-    invoke-static {v3}, Lbi8;->G(I)[I
-
     .line 40
     .line 41
+    move-result v0
+
     .line 42
-    move-result-object v3
+    if-eqz v0, :cond_1
 
     .line 43
-    array-length v3, v3
-
     .line 44
-    new-array v3, v3, [I
+    iget-object p0, p0, Lsid;->data:[B
 
     .line 45
     .line 46
-    sput-object v3, Lsid;->a:[I
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeByteArray([B)V
 
     .line 47
     .line 48
-    :try_start_3
-    aput v1, v3, v2
-    :try_end_3
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_3 .. :try_end_3} :catch_3
-
     .line 49
-    .line 50
-    :catch_3
-    :try_start_4
-    sget-object v3, Lsid;->a:[I
-
-    .line 51
-    .line 52
-    aput v0, v3, v1
-    :try_end_4
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_4 .. :try_end_4} :catch_4
-
-    .line 53
-    .line 54
-    :catch_4
-    :try_start_5
-    sget-object v0, Lsid;->a:[I
-
-    .line 55
-    .line 56
-    const/4 v1, 0x0
-
-    .line 57
-    aput v2, v0, v1
-    :try_end_5
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_5 .. :try_end_5} :catch_5
-
-    .line 58
-    .line 59
-    :catch_5
+    :cond_1
     return-void
 .end method

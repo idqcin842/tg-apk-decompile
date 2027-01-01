@@ -1,427 +1,279 @@
-.class public final Llr2;
-.super Lahb;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Llr2;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
-.field public final synthetic a0:B
+.field public final synthetic a:B
 
-.field public final synthetic b0:Ljava/lang/Object;
+.field public final synthetic b:Lqr2;
+
+.field public final synthetic c:Lioc;
+
+.field public final synthetic d:Lu09;
 
 
 # direct methods
-.method public constructor <init>(Lfl8;Landroid/app/Activity;)V
-    .locals 1
-
-    const/4 v0, 0x1
-
-    iput-byte v0, p0, Llr2;->a0:B
-
-    .line 10
-    iput-object p1, p0, Llr2;->b0:Ljava/lang/Object;
-
-    invoke-direct {p0, p2}, Lahb;-><init>(Landroid/content/Context;)V
-
-    return-void
-.end method
-
-.method public constructor <init>(Lnr2;Landroid/content/Context;Lckb;)V
-    .locals 1
+.method public synthetic constructor <init>(Lqr2;Lioc;Lu09;B)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x0
+    iput-byte p4, p0, Llr2;->a:B
 
     .line 2
-    iput-byte v0, p0, Llr2;->a0:B
-
     .line 3
+    iput-object p1, p0, Llr2;->b:Lqr2;
+
     .line 4
-    iput-object p1, p0, Llr2;->b0:Ljava/lang/Object;
-
     .line 5
-    .line 6
-    invoke-direct {p0, p2, p3}, Lahb;-><init>(Landroid/content/Context;Lckb;)V
+    iput-object p2, p0, Llr2;->c:Lioc;
 
+    .line 6
     .line 7
+    iput-object p3, p0, Llr2;->d:Lu09;
+
     .line 8
     .line 9
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 10
+    .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final onLayout(ZIIII)V
-    .locals 3
+.method public final onClick(Landroid/view/View;)V
+    .locals 8
 
     .line 1
-    iget-byte v0, p0, Llr2;->a0:B
+    iget-byte p1, p0, Llr2;->a:B
 
     .line 2
     .line 3
-    iget-object v1, p0, Llr2;->b0:Ljava/lang/Object;
+    const/16 v0, 0x2b
 
     .line 4
     .line 5
-    const/high16 v2, 0x41a80000    # 21.0f
+    const/16 v1, 0xa
 
     .line 6
     .line 7
-    packed-switch v0, :pswitch_data_0
+    const/4 v2, 0x0
 
     .line 8
-    .line 9
-    .line 10
-    invoke-super/range {p0 .. p5}, Lahb;->onLayout(ZIIII)V
+    const/4 v3, 0x2
 
+    .line 9
+    iget-object v4, p0, Llr2;->d:Lu09;
+
+    .line 10
     .line 11
+    iget-object v5, p0, Llr2;->c:Lioc;
+
     .line 12
     .line 13
-    invoke-static {v2}, Lnl;->M(F)I
+    iget-object p0, p0, Llr2;->b:Lqr2;
 
     .line 14
     .line 15
+    const/4 v6, 0x1
+
     .line 16
-    move-result p1
+    const/4 v7, 0x0
 
     .line 17
-    invoke-virtual {p0}, Landroid/view/View;->getMeasuredHeight()I
+    packed-switch p1, :pswitch_data_0
 
     .line 18
     .line 19
     .line 20
-    move-result p0
+    iput-byte v3, p0, Lqr2;->V:B
 
     .line 21
-    check-cast v1, Lfl8;
-
     .line 22
+    iget-object p1, p0, Lqr2;->T:Lvm5;
+
     .line 23
-    iget-object p2, v1, Lfl8;->d:Lorg/telegram/ui/PrivacyControlActivity;
-
     .line 24
+    iput-object v5, p1, Lvm5;->P:Lioc;
+
     .line 25
-    iget-object p3, p2, Lorg/telegram/ui/PrivacyControlActivity;->x0:Lqb0;
-
     .line 26
-    .line 27
-    invoke-virtual {p3}, Landroid/view/View;->getMeasuredHeight()I
+    iget-object v3, v5, Lioc;->photo:Lorg/telegram/tgnet/TLRPC$UserProfilePhoto;
 
+    .line 27
     .line 28
+    if-eqz v3, :cond_0
+
     .line 29
     .line 30
-    move-result p3
+    iget-object v2, v3, Lorg/telegram/tgnet/TLRPC$UserProfilePhoto;->photo_small:Lorg/telegram/tgnet/TLRPC$FileLocation;
 
     .line 31
-    sub-int/2addr p0, p3
-
     .line 32
-    div-int/lit8 p0, p0, 0x2
+    :cond_0
+    if-eqz v2, :cond_1
 
     .line 33
     .line 34
-    iget-object p3, p2, Lorg/telegram/ui/PrivacyControlActivity;->x0:Lqb0;
+    move v2, v6
 
     .line 35
+    goto :goto_0
+
     .line 36
-    invoke-virtual {p3}, Landroid/view/View;->getMeasuredWidth()I
+    :cond_1
+    move v2, v7
 
     .line 37
+    :goto_0
+    new-instance v3, Lod;
+
     .line 38
     .line 39
-    move-result p4
+    invoke-direct {v3, v1}, Lod;-><init>(B)V
 
     .line 40
-    add-int/2addr p4, p1
-
     .line 41
-    iget-object p2, p2, Lorg/telegram/ui/PrivacyControlActivity;->x0:Lqb0;
-
     .line 42
-    .line 43
-    invoke-virtual {p2}, Landroid/view/View;->getMeasuredHeight()I
+    new-instance v1, Lhr2;
 
+    .line 43
     .line 44
+    invoke-direct {v1, p0, v4, v7}, Lhr2;-><init>(Lqr2;Lu09;B)V
+
     .line 45
     .line 46
-    move-result p2
-
     .line 47
-    add-int/2addr p2, p0
+    invoke-virtual {p1, v2, v3, v1, v6}, Lvm5;->n(ZLjava/lang/Runnable;Landroid/content/DialogInterface$OnDismissListener;I)V
 
     .line 48
-    invoke-virtual {p3, p1, p0, p4, p2}, Landroid/view/View;->layout(IIII)V
-
     .line 49
     .line 50
+    invoke-virtual {v4, v7}, Lu09;->I(I)V
+
     .line 51
-    return-void
-
     .line 52
-    :pswitch_0
-    invoke-super/range {p0 .. p5}, Lahb;->onLayout(ZIIII)V
-
     .line 53
+    invoke-virtual {v4, v0}, Lu09;->L(I)Z
+
     .line 54
     .line 55
-    invoke-static {v2}, Lnl;->M(F)I
-
     .line 56
+    iget-object p0, p0, Lqr2;->H:Lp4e;
+
     .line 57
     .line 58
-    move-result p1
+    iget-object p0, p0, Lp4e;->e:Lx09;
 
     .line 59
-    invoke-virtual {p0}, Landroid/view/View;->getMeasuredHeight()I
-
     .line 60
+    invoke-virtual {p0}, Lx09;->d()V
+
     .line 61
     .line 62
-    move-result p0
-
     .line 63
-    check-cast v1, Lnr2;
+    return-void
 
     .line 64
+    :pswitch_0
+    iput-byte v6, p0, Lqr2;->V:B
+
     .line 65
-    iget-object p2, v1, Lnr2;->V:Lqb0;
-
     .line 66
-    .line 67
-    invoke-virtual {p2}, Landroid/view/View;->getMeasuredHeight()I
+    iget-object p1, p0, Lqr2;->T:Lvm5;
 
+    .line 67
     .line 68
+    iput-object v5, p1, Lvm5;->P:Lioc;
+
     .line 69
     .line 70
-    move-result p2
+    iget-object v5, v5, Lioc;->photo:Lorg/telegram/tgnet/TLRPC$UserProfilePhoto;
 
     .line 71
-    sub-int/2addr p0, p2
-
     .line 72
-    div-int/lit8 p0, p0, 0x2
+    if-eqz v5, :cond_2
 
     .line 73
     .line 74
-    iget-object p2, v1, Lnr2;->V:Lqb0;
+    iget-object v2, v5, Lorg/telegram/tgnet/TLRPC$UserProfilePhoto;->photo_small:Lorg/telegram/tgnet/TLRPC$FileLocation;
 
     .line 75
     .line 76
-    invoke-virtual {p2}, Landroid/view/View;->getMeasuredWidth()I
+    :cond_2
+    if-eqz v2, :cond_3
 
     .line 77
     .line 78
+    move v2, v6
+
     .line 79
-    move-result p3
+    goto :goto_1
 
     .line 80
-    add-int/2addr p3, p1
+    :cond_3
+    move v2, v7
 
     .line 81
-    iget-object p4, v1, Lnr2;->V:Lqb0;
+    :goto_1
+    new-instance v5, Lod;
 
     .line 82
     .line 83
-    invoke-virtual {p4}, Landroid/view/View;->getMeasuredHeight()I
+    invoke-direct {v5, v1}, Lod;-><init>(B)V
 
     .line 84
     .line 85
     .line 86
-    move-result p4
+    new-instance v1, Lhr2;
 
     .line 87
-    add-int/2addr p4, p0
-
     .line 88
-    invoke-virtual {p2, p1, p0, p3, p4}, Landroid/view/View;->layout(IIII)V
+    invoke-direct {v1, p0, v4, v6}, Lhr2;-><init>(Lqr2;Lu09;B)V
 
     .line 89
     .line 90
     .line 91
-    return-void
+    invoke-virtual {p1, v2, v5, v1, v3}, Lvm5;->n(ZLjava/lang/Runnable;Landroid/content/DialogInterface$OnDismissListener;I)V
 
     .line 92
-    nop
-
     .line 93
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
+    .line 94
+    invoke-virtual {v4, v7}, Lu09;->I(I)V
 
-.method public final onMeasure(II)V
-    .locals 4
+    .line 95
+    .line 96
+    .line 97
+    invoke-virtual {v4, v0}, Lu09;->L(I)Z
 
-    .line 1
-    iget-byte v0, p0, Llr2;->a0:B
+    .line 98
+    .line 99
+    .line 100
+    iget-object p0, p0, Lqr2;->y:Lp4e;
 
-    .line 2
-    .line 3
-    const/high16 v1, 0x40000000    # 2.0f
+    .line 101
+    .line 102
+    iget-object p0, p0, Lp4e;->e:Lx09;
 
-    .line 4
-    .line 5
-    const/high16 v2, 0x41f00000    # 30.0f
+    .line 103
+    .line 104
+    invoke-virtual {p0}, Lx09;->d()V
 
-    .line 6
-    .line 7
-    iget-object v3, p0, Llr2;->b0:Ljava/lang/Object;
-
-    .line 8
-    .line 9
-    packed-switch v0, :pswitch_data_0
-
-    .line 10
-    .line 11
-    .line 12
-    invoke-super {p0, p1, p2}, Lahb;->onMeasure(II)V
-
-    .line 13
-    .line 14
-    .line 15
-    check-cast v3, Lfl8;
-
-    .line 16
-    .line 17
-    iget-object p0, v3, Lfl8;->d:Lorg/telegram/ui/PrivacyControlActivity;
-
-    .line 18
-    .line 19
-    iget-object p1, p0, Lorg/telegram/ui/PrivacyControlActivity;->x0:Lqb0;
-
-    .line 20
-    .line 21
-    invoke-static {v2}, Lnl;->M(F)I
-
-    .line 22
-    .line 23
-    .line 24
-    move-result p2
-
-    .line 25
-    invoke-static {p2, v1}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
-
-    .line 26
-    .line 27
-    .line 28
-    move-result p2
-
-    .line 29
-    invoke-static {v2}, Lnl;->M(F)I
-
-    .line 30
-    .line 31
-    .line 32
-    move-result v0
-
-    .line 33
-    invoke-static {v0, v1}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
-
-    .line 34
-    .line 35
-    .line 36
-    move-result v0
-
-    .line 37
-    invoke-virtual {p1, p2, v0}, Landroid/view/View;->measure(II)V
-
-    .line 38
-    .line 39
-    .line 40
-    iget-object p0, p0, Lorg/telegram/ui/PrivacyControlActivity;->x0:Lqb0;
-
-    .line 41
-    .line 42
-    invoke-static {v2}, Lnl;->M(F)I
-
-    .line 43
-    .line 44
-    .line 45
-    move-result p1
-
-    .line 46
-    invoke-virtual {p0, p1}, Lqb0;->setRoundRadius(I)V
-
-    .line 47
-    .line 48
-    .line 49
+    .line 105
+    .line 106
+    .line 107
     return-void
 
-    .line 50
-    :pswitch_0
-    invoke-super {p0, p1, p2}, Lahb;->onMeasure(II)V
-
-    .line 51
-    .line 52
-    .line 53
-    check-cast v3, Lnr2;
-
-    .line 54
-    .line 55
-    iget-object p0, v3, Lnr2;->V:Lqb0;
-
-    .line 56
-    .line 57
-    invoke-static {v2}, Lnl;->M(F)I
-
-    .line 58
-    .line 59
-    .line 60
-    move-result p1
-
-    .line 61
-    invoke-static {p1, v1}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
-
-    .line 62
-    .line 63
-    .line 64
-    move-result p1
-
-    .line 65
-    invoke-static {v2}, Lnl;->M(F)I
-
-    .line 66
-    .line 67
-    .line 68
-    move-result p2
-
-    .line 69
-    invoke-static {p2, v1}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
-
-    .line 70
-    .line 71
-    .line 72
-    move-result p2
-
-    .line 73
-    invoke-virtual {p0, p1, p2}, Landroid/view/View;->measure(II)V
-
-    .line 74
-    .line 75
-    .line 76
-    iget-object p0, v3, Lnr2;->V:Lqb0;
-
-    .line 77
-    .line 78
-    invoke-static {v2}, Lnl;->M(F)I
-
-    .line 79
-    .line 80
-    .line 81
-    move-result p1
-
-    .line 82
-    invoke-virtual {p0, p1}, Lqb0;->setRoundRadius(I)V
-
-    .line 83
-    .line 84
-    .line 85
-    return-void
-
-    .line 86
+    .line 108
     nop
 
-    .line 87
+    .line 109
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

@@ -1,69 +1,70 @@
 package p000;
 
-import android.text.Selection;
-import android.text.Spannable;
-import android.text.method.LinkMovementMethod;
-import android.view.MotionEvent;
-import android.widget.TextView;
+import android.view.View;
+import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: jl */
-/* loaded from: classes2.dex */
-public final class C0949jl extends LinkMovementMethod {
+/* loaded from: classes3.dex */
+public final /* synthetic */ class C0949jl implements mp3 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f34435a;
+    public final /* synthetic */ byte f34490a = 0;
 
-    public /* synthetic */ C0949jl(byte b) {
-        this.f34435a = b;
+    /* renamed from: b */
+    public final /* synthetic */ float f34491b;
+
+    /* renamed from: c */
+    public final /* synthetic */ Object f34492c;
+
+    /* renamed from: d */
+    public final /* synthetic */ Object f34493d;
+
+    public /* synthetic */ C0949jl(float f, View view, Runnable runnable) {
+        this.f34492c = runnable;
+        this.f34493d = view;
+        this.f34491b = f;
     }
 
-    @Override // android.text.method.LinkMovementMethod, android.text.method.ScrollingMovementMethod, android.text.method.BaseMovementMethod, android.text.method.MovementMethod
-    public final boolean onTouchEvent(TextView textView, Spannable spannable, MotionEvent motionEvent) {
-        switch (this.f34435a) {
+    @Override // p000.mp3
+    /* renamed from: a */
+    public final void mo5585a(tma tmaVar, boolean z, float f, float f2) {
+        byte b = this.f34490a;
+        Object obj = this.f34493d;
+        float f3 = this.f34491b;
+        Object obj2 = this.f34492c;
+        switch (b) {
             case 0:
-                try {
-                    boolean onTouchEvent = super.onTouchEvent(textView, spannable, motionEvent);
-                    if (motionEvent.getAction() == 1 || motionEvent.getAction() == 3) {
-                        Selection.removeSelection(spannable);
-                    }
-                    break;
-                } catch (Exception e) {
-                    f84.m7252g(e);
-                    return false;
+                Runnable runnable = (Runnable) obj2;
+                View view = (View) obj;
+                if (runnable != null) {
+                    runnable.run();
                 }
-            case 1:
-                try {
-                    boolean onTouchEvent2 = super.onTouchEvent(textView, spannable, motionEvent);
-                    if (motionEvent.getAction() == 1 || motionEvent.getAction() == 3) {
-                        Selection.removeSelection(spannable);
-                    }
-                    break;
-                } catch (Exception e2) {
-                    f84.m7252g(e2);
-                    return false;
-                }
+                view.setTranslationX(f3);
+                view.setTag(R.id.spring_tag, null);
+                view.setTag(R.id.spring_was_translation_x_tag, null);
                 break;
-            case 2:
-                try {
-                    break;
-                } catch (Exception e3) {
-                    f84.m7252g(e3);
-                    return false;
-                }
             default:
-                try {
-                    boolean onTouchEvent3 = super.onTouchEvent(textView, spannable, motionEvent);
-                    if (motionEvent.getAction() == 1 || motionEvent.getAction() == 3) {
-                        Selection.removeSelection(spannable);
+                vr4 vr4Var = (vr4) obj2;
+                sr4 sr4Var = (sr4) obj;
+                ur4 ur4Var = vr4Var.f79713k1;
+                if (!z) {
+                    ur4Var.setTranslationY(f3);
+                    ur4Var.f47922O = false;
+                    vr4Var.f79715m1 = null;
+                    vr4Var.f79716n1 = null;
+                    if (sr4Var != null) {
+                        sr4Var.run();
+                        break;
                     }
-                    break;
-                } catch (Exception e4) {
-                    f84.m7252g(e4);
-                    return false;
                 }
                 break;
         }
-        return false;
+    }
+
+    public /* synthetic */ C0949jl(vr4 vr4Var, float f, sr4 sr4Var) {
+        this.f34492c = vr4Var;
+        this.f34491b = f;
+        this.f34493d = sr4Var;
     }
 }

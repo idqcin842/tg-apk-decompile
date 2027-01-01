@@ -1,43 +1,45 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class h70 {
+public final class h70 implements jq7 {
 
     /* renamed from: a */
-    public short f26188a;
+    public static final h70 f26021a = new h70();
 
     /* renamed from: b */
-    public short f26189b;
+    public static final m84 f26022b = m84.m16225c("eventTimeMs");
 
     /* renamed from: c */
-    public float f26190c;
+    public static final m84 f26023c = m84.m16225c("eventCode");
 
     /* renamed from: d */
-    public long f26191d;
+    public static final m84 f26024d = m84.m16225c("eventUptimeMs");
 
     /* renamed from: e */
-    public long f26192e;
+    public static final m84 f26025e = m84.m16225c("sourceExtension");
 
     /* renamed from: f */
-    public long f26193f;
+    public static final m84 f26026f = m84.m16225c("sourceExtensionJsonProto3");
 
     /* renamed from: g */
-    public float f26194g;
+    public static final m84 f26027g = m84.m16225c("timezoneOffsetSeconds");
 
     /* renamed from: h */
-    public int f26195h;
+    public static final m84 f26028h = m84.m16225c("networkConnectionInfo");
 
+    @Override // p000.zz3
     /* renamed from: a */
-    public final float m10289a(long j) {
-        if (j < this.f26191d) {
-            return 0.0f;
-        }
-        long j2 = this.f26193f;
-        if (j2 < 0 || j < j2) {
-            return z36.m32028b((j - r0) / this.f26188a, 0.0f, 1.0f) * 0.5f;
-        }
-        float f = this.f26194g;
-        return (z36.m32028b((j - j2) / this.f26195h, 0.0f, 1.0f) * f) + (1.0f - f);
+    public final void mo141a(Object obj, Object obj2) {
+        jc6 jc6Var = (jc6) obj;
+        kq7 kq7Var = (kq7) obj2;
+        kq7Var.mo1803e(f26022b, ((t80) jc6Var).f71443a);
+        t80 t80Var = (t80) jc6Var;
+        kq7Var.mo1799a(f26023c, t80Var.f71444b);
+        kq7Var.mo1803e(f26024d, t80Var.f71445c);
+        kq7Var.mo1799a(f26025e, t80Var.f71446d);
+        kq7Var.mo1799a(f26026f, t80Var.f71447e);
+        kq7Var.mo1803e(f26027g, t80Var.f71448f);
+        kq7Var.mo1799a(f26028h, t80Var.f71449g);
     }
 }

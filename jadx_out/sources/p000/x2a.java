@@ -1,41 +1,15 @@
 package p000;
 
-import org.telegram.tgnet.p005tl.TL_update;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class x2a implements Runnable {
+public final /* synthetic */ class x2a extends hq4 implements vp4 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f82331a;
+    public static final x2a f84550a = new x2a(2, a3a.class, "createSegment", "createSegment(JLkotlinx/coroutines/sync/SemaphoreSegment;)Lkotlinx/coroutines/sync/SemaphoreSegment;", 1);
 
-    /* renamed from: b */
-    public final /* synthetic */ h5a f82332b;
-
-    /* renamed from: c */
-    public final /* synthetic */ TL_update.TL_updateNewMessage f82333c;
-
-    public /* synthetic */ x2a(h5a h5aVar, TL_update.TL_updateNewMessage tL_updateNewMessage, byte b) {
-        this.f82331a = b;
-        this.f82332b = h5aVar;
-        this.f82333c = tL_updateNewMessage;
-    }
-
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f82331a;
-        TL_update.TL_updateNewMessage tL_updateNewMessage = this.f82333c;
-        h5a h5aVar = this.f82332b;
-        switch (b) {
-            case 0:
-                h5aVar.getMessagesController().m5273X3(tL_updateNewMessage.pts, -1, tL_updateNewMessage.pts_count);
-                break;
-            case 1:
-                h5aVar.getMessagesController().m5273X3(tL_updateNewMessage.pts, -1, tL_updateNewMessage.pts_count);
-                break;
-            default:
-                h5aVar.getMessagesController().m5273X3(tL_updateNewMessage.pts, -1, tL_updateNewMessage.pts_count);
-                break;
-        }
+    @Override // p000.vp4
+    public final Object invoke(Object obj, Object obj2) {
+        int i = a3a.f290a;
+        return new b3a(((Number) obj).longValue(), (b3a) obj2, 0);
     }
 }

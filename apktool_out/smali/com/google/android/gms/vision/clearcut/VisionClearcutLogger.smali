@@ -1,10 +1,10 @@
 .class public Lcom/google/android/gms/vision/clearcut/VisionClearcutLogger;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field private final zza:Lkg2;
+.field private final zza:Llg2;
 
 .field private zzb:Z
 
@@ -26,16 +26,16 @@
 
     .line 6
     .line 7
-    new-instance v0, Lkg2;
+    new-instance v0, Llg2;
 
     .line 8
     .line 9
-    invoke-direct {v0, p1}, Lkg2;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, p1}, Llg2;-><init>(Landroid/content/Context;)V
 
     .line 10
     .line 11
     .line 12
-    iput-object v0, p0, Lcom/google/android/gms/vision/clearcut/VisionClearcutLogger;->zza:Lkg2;
+    iput-object v0, p0, Lcom/google/android/gms/vision/clearcut/VisionClearcutLogger;->zza:Llg2;
 
     .line 13
     .line 14
@@ -44,7 +44,7 @@
 
 
 # virtual methods
-.method public final zza(ILg2e;)V
+.method public final zza(ILrrg;)V
     .locals 6
 
     .line 1
@@ -58,7 +58,7 @@
     .line 5
     .line 6
     :try_start_0
-    invoke-virtual {p2}, Laoe;->h()I
+    invoke-virtual {p2}, Lcdh;->h()I
 
     .line 7
     .line 8
@@ -70,16 +70,16 @@
 
     .line 11
     .line 12
-    new-instance v3, Lzje;
+    new-instance v3, Lb9h;
 
     .line 13
     .line 14
-    invoke-direct {v3, v1, v2}, Lzje;-><init>(I[B)V
+    invoke-direct {v3, v1, v2}, Lb9h;-><init>(I[B)V
 
     .line 15
     .line 16
     .line 17
-    sget-object v4, Lqwe;->c:Lqwe;
+    sget-object v4, Lrlh;->c:Lrlh;
 
     .line 18
     .line 19
@@ -96,7 +96,7 @@
     move-result-object v5
 
     .line 26
-    invoke-virtual {v4, v5}, Lqwe;->a(Ljava/lang/Class;)Lhxe;
+    invoke-virtual {v4, v5}, Lrlh;->a(Ljava/lang/Class;)Limh;
 
     .line 27
     .line 28
@@ -104,7 +104,7 @@
     move-result-object v4
 
     .line 30
-    iget-object v5, v3, Lzje;->a:Lt49;
+    iget-object v5, v3, Lb9h;->a:Lfbb;
 
     .line 31
     .line 32
@@ -112,22 +112,22 @@
 
     .line 33
     .line 34
-    new-instance v5, Lt49;
+    new-instance v5, Lfbb;
 
     .line 35
     .line 36
-    invoke-direct {v5, v3}, Lt49;-><init>(Lzje;)V
+    invoke-direct {v5, v3}, Lfbb;-><init>(Lb9h;)V
 
     .line 37
     .line 38
     .line 39
     :cond_0
-    invoke-interface {v4, p2, v5}, Lhxe;->c(Ljava/lang/Object;Lt49;)V
+    invoke-interface {v4, p2, v5}, Limh;->d(Ljava/lang/Object;Lfbb;)V
 
     .line 40
     .line 41
     .line 42
-    invoke-virtual {v3}, Lzje;->e()I
+    invoke-virtual {v3}, Lb9h;->e()I
 
     .line 43
     .line 44
@@ -164,7 +164,7 @@
 
     .line 57
     .line 58
-    iget-object p0, p0, Lcom/google/android/gms/vision/clearcut/VisionClearcutLogger;->zza:Lkg2;
+    iget-object p0, p0, Lcom/google/android/gms/vision/clearcut/VisionClearcutLogger;->zza:Llg2;
 
     .line 59
     .line 60
@@ -173,28 +173,28 @@
     .line 61
     .line 62
     .line 63
-    new-instance v0, Ltb0;
+    new-instance v0, Lpc0;
 
     .line 64
     .line 65
-    invoke-direct {v0, p0, v2}, Ltb0;-><init>(Lkg2;[B)V
+    invoke-direct {v0, p0, v2}, Lpc0;-><init>(Llg2;[B)V
 
     .line 66
     .line 67
     .line 68
-    iget-object p0, v0, Ltb0;->e:Ljava/lang/Object;
+    iget-object p0, v0, Lpc0;->e:Ljava/lang/Object;
 
     .line 69
     .line 70
-    check-cast p0, Lgde;
+    check-cast p0, Lj2h;
 
     .line 71
     .line 72
-    iput p1, p0, Lgde;->c:I
+    iput p1, p0, Lj2h;->c:I
 
     .line 73
     .line 74
-    invoke-virtual {v0}, Ltb0;->a()V
+    invoke-virtual {v0}, Lpc0;->d()V
 
     .line 75
     .line 76
@@ -203,7 +203,7 @@
 
     .line 78
     :cond_1
-    invoke-static {}, Lg2e;->k()Lf2e;
+    invoke-static {}, Lrrg;->k()Lqrg;
 
     .line 79
     .line 80
@@ -214,7 +214,7 @@
 
     .line 82
     :try_start_2
-    sget-object p1, Lfle;->b:Lfle;
+    sget-object p1, Lhah;->b:Lhah;
 
     .line 83
     .line 84
@@ -222,7 +222,7 @@
 
     .line 85
     .line 86
-    const-class p1, Lfle;
+    const-class p1, Lhah;
 
     .line 87
     .line 88
@@ -232,7 +232,7 @@
 
     .line 89
     :try_start_3
-    sget-object v3, Lfle;->b:Lfle;
+    sget-object v3, Lhah;->b:Lhah;
 
     .line 90
     .line 91
@@ -247,7 +247,7 @@
 
     .line 95
     :cond_2
-    invoke-static {}, Lane;->a()Lfle;
+    invoke-static {}, Lcch;->a()Lhah;
 
     .line 96
     .line 97
@@ -255,7 +255,7 @@
     move-result-object v3
 
     .line 99
-    sput-object v3, Lfle;->b:Lfle;
+    sput-object v3, Lhah;->b:Lhah;
 
     .line 100
     .line 101
@@ -270,7 +270,7 @@
     .line 103
     :cond_3
     :try_start_4
-    invoke-virtual {p0, v2, v1, p1}, Lxne;->c([BILfle;)V
+    invoke-virtual {p0, v2, v1, p1}, Lych;->c([BILhah;)V
 
     .line 104
     .line 105
@@ -367,7 +367,7 @@
 
     .line 143
     .line 144
-    invoke-static {p0, p1, v0}, Lule;->a(Ljava/lang/Exception;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {p0, p1, v0}, Lzbh;->a(Ljava/lang/Exception;Ljava/lang/String;[Ljava/lang/Object;)V
     :try_end_7
     .catch Ljava/lang/Exception; {:try_start_7 .. :try_end_7} :catch_1
 
@@ -381,11 +381,11 @@
     move-exception p0
 
     .line 149
-    sget-object p1, Lo0e;->a:Le1f;
+    sget-object p1, Lzpg;->a:Lkrh;
 
     .line 150
     .line 151
-    invoke-virtual {p1, p0}, Le1f;->a(Ljava/lang/Exception;)V
+    invoke-virtual {p1, p0}, Lkrh;->b(Ljava/lang/Exception;)V
 
     .line 152
     .line 153
@@ -398,7 +398,7 @@
 
     .line 157
     .line 158
-    invoke-static {p0, p1, p2}, Lule;->a(Ljava/lang/Exception;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {p0, p1, p2}, Lzbh;->a(Ljava/lang/Exception;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 159
     .line 160
@@ -495,7 +495,7 @@
 
     .line 200
     .line 201
-    const-class p2, Lg2e;
+    const-class p2, Lrrg;
 
     .line 202
     .line 203

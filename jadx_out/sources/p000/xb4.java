@@ -1,66 +1,47 @@
 package p000;
 
-import android.graphics.RectF;
-import android.view.View;
+import android.view.KeyEvent;
+import android.widget.TextView;
+import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class xb4 implements w39, x39 {
+public final /* synthetic */ class xb4 implements TextView.OnEditorActionListener {
 
     /* renamed from: a */
-    public final /* synthetic */ hc4 f83066a;
+    public final /* synthetic */ byte f85479a;
 
-    public /* synthetic */ xb4(hc4 hc4Var) {
-        this.f83066a = hc4Var;
+    /* renamed from: b */
+    public final /* synthetic */ AlertDialog$Builder f85480b;
+
+    public /* synthetic */ xb4(AlertDialog$Builder alertDialog$Builder, byte b) {
+        this.f85479a = b;
+        this.f85480b = alertDialog$Builder;
     }
 
-    @Override // p000.w39
-    /* renamed from: e */
-    public final void mo1117e(float f, float f2, int i, View view) {
-        cc4 cc4Var;
-        hc4 hc4Var = this.f83066a;
-        if (hc4Var.f26547K.mo2863b()) {
-            fc4 fc4Var = (fc4) view;
-            if (!hc4Var.f26580n) {
-                if (i != hc4Var.f26548L || (cc4Var = hc4Var.f26547K) == null) {
-                    hc4Var.m10434i(fc4Var.f18087b, i);
-                    return;
-                } else {
-                    cc4Var.mo2869e();
-                    return;
+    @Override // android.widget.TextView.OnEditorActionListener
+    public final boolean onEditorAction(TextView textView, int i, KeyEvent keyEvent) {
+        byte b = this.f85479a;
+        AlertDialog$Builder alertDialog$Builder = this.f85480b;
+        switch (b) {
+            case 0:
+                AbstractC0361gm.m8987x1(textView);
+                alertDialog$Builder.f52302a.m30057d(-1).callOnClick();
+                return false;
+            case 1:
+                AbstractC0361gm.m8987x1(textView);
+                alertDialog$Builder.f52302a.m30057d(-1).callOnClick();
+                return false;
+            case 2:
+                AbstractC0361gm.m8987x1(textView);
+                alertDialog$Builder.f52302a.m30057d(-1).callOnClick();
+                return false;
+            default:
+                if (i != 5) {
+                    return false;
                 }
-            }
-            if (i != 0) {
-                int m16645M = AbstractC1097nl.m16645M(6.0f);
-                RectF rectF = fc4Var.f18095f;
-                float f3 = m16645M;
-                if (rectF.left - f3 >= f || rectF.right + f3 <= f) {
-                    return;
-                }
-                hc4Var.f26547K.mo2876j(fc4Var.f18087b.f12305a);
-            }
+                alertDialog$Builder.f52302a.m30057d(-1).callOnClick();
+                return true;
         }
-    }
-
-    @Override // p000.x39
-    /* renamed from: h */
-    public final boolean mo103h(int i, View view) {
-        hc4 hc4Var = this.f83066a;
-        if (!hc4Var.f26547K.mo2863b() || hc4Var.f26580n || !hc4Var.f26547K.mo2871f((fc4) view)) {
-            return false;
-        }
-        hc4Var.f26541G.m10118i1(true);
-        return true;
-    }
-
-    @Override // p000.w39
-    /* renamed from: w */
-    public final boolean mo1137w(View view) {
-        return false;
-    }
-
-    @Override // p000.w39
-    /* renamed from: u */
-    public final void mo1135u(View view, float f, float f2) {
     }
 }

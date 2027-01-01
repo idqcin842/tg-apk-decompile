@@ -2,10 +2,10 @@ package androidx.car.app.navigation.model;
 
 import androidx.car.app.model.CarIcon;
 import androidx.car.app.model.CarText;
-import p000.ha3;
+import p000.ub3;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class Destination {
     private final CarText mAddress;
@@ -49,7 +49,7 @@ public final class Destination {
         return "[name: " + CarText.toShortString(this.mName) + ", address: " + CarText.toShortString(this.mAddress) + ", image: " + this.mImage + "]";
     }
 
-    public Destination(ha3 ha3Var) {
+    public Destination(ub3 ub3Var) {
         throw null;
     }
 }

@@ -1,193 +1,53 @@
 .class public final Ly50;
-.super La4;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lux2;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Ly50;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public static final e:[I
 
 
 # instance fields
-.field public final a:Z
+.field public b:Z
+
+.field public c:Z
+
+.field public d:I
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 2
+    .locals 4
 
     .line 1
-    new-instance v0, Lypd;
+    const/16 v0, 0x5622
 
     .line 2
     .line 3
-    const/16 v1, 0xd
+    const v1, 0xac44
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Lypd;-><init>(B)V
-
     .line 6
+    const/16 v2, 0x1588
+
     .line 7
     .line 8
-    sput-object v0, Ly50;->CREATOR:Landroid/os/Parcelable$Creator;
+    const/16 v3, 0x2b11
 
     .line 9
     .line 10
-    return-void
-.end method
-
-.method public constructor <init>(Z)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-boolean p1, p0, Ly50;->a:Z
-
-    .line 5
-    .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 2
-
-    .line 1
-    instance-of v0, p1, Ly50;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    if-nez v0, :cond_0
-
-    .line 5
-    .line 6
-    return v1
-
-    .line 7
-    :cond_0
-    check-cast p1, Ly50;
-
-    .line 8
-    .line 9
-    iget-boolean p0, p0, Ly50;->a:Z
-
-    .line 10
-    .line 11
-    iget-boolean p1, p1, Ly50;->a:Z
-
-    .line 12
-    .line 13
-    if-ne p0, p1, :cond_1
-
-    .line 14
-    .line 15
-    const/4 p0, 0x1
-
-    .line 16
-    return p0
-
-    .line 17
-    :cond_1
-    return v1
-.end method
-
-.method public final hashCode()I
-    .locals 2
-
-    .line 1
-    iget-boolean p0, p0, Ly50;->a:Z
-
-    .line 2
-    .line 3
-    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    const/4 v0, 0x1
-
-    .line 8
-    new-array v0, v0, [Ljava/lang/Object;
-
-    .line 9
-    .line 10
-    const/4 v1, 0x0
+    filled-new-array {v2, v3, v0, v1}, [I
 
     .line 11
-    aput-object p0, v0, v1
-
     .line 12
     .line 13
-    invoke-static {v0}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
+    move-result-object v0
 
     .line 14
-    .line 15
-    .line 16
-    move-result p0
-
-    .line 17
-    return p0
-.end method
-
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 2
-
-    .line 1
-    const/16 p2, 0x4f45
-
-    .line 2
-    .line 3
-    invoke-static {p1, p2}, Lwse;->r(Landroid/os/Parcel;I)I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p2
-
-    .line 7
-    const/4 v0, 0x4
-
-    .line 8
-    const/4 v1, 0x1
-
-    .line 9
-    invoke-static {p1, v1, v0}, Lwse;->q(Landroid/os/Parcel;II)V
-
-    .line 10
-    .line 11
-    .line 12
-    iget-boolean p0, p0, Ly50;->a:Z
-
-    .line 13
-    .line 14
-    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
+    sput-object v0, Ly50;->e:[I
 
     .line 15
     .line 16
-    .line 17
-    invoke-static {p1, p2}, Lwse;->s(Landroid/os/Parcel;I)V
-
-    .line 18
-    .line 19
-    .line 20
     return-void
 .end method

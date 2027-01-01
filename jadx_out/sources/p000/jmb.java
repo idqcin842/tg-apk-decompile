@@ -1,32 +1,33 @@
 package p000;
 
-import android.app.Activity;
-import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class jmb extends saa {
+public final class jmb extends TLObject {
 
-    /* renamed from: Q2 */
-    public final /* synthetic */ lmb f34582Q2;
+    /* renamed from: a */
+    public static final /* synthetic */ int f34749a = 0;
+    public xeb birthday;
+    public long contact_id;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public jmb(lmb lmbVar, Activity activity, String str, String str2) {
-        super(activity, null, str, false, str2, false, null);
-        this.f34582Q2 = lmbVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "contactBirthday";
     }
 
-    @Override // p000.saa
-    /* renamed from: G0 */
-    public final void mo405G0(zd6 zd6Var, int i, TLRPC.TL_forumTopic tL_forumTopic, boolean z) {
-        if (z) {
-            int m32284m = zd6Var.m32284m();
-            wmb wmbVar = this.f34582Q2.f39804a;
-            if (m32284m == 1) {
-                wmbVar.f81017n0.m19242m(((TLRPC.Dialog) zd6Var.m32285n(0)).f50266id, Integer.valueOf(i), 61);
-            } else {
-                wmbVar.f81017n0.mo9730k(0L, 61, Integer.valueOf(i), Integer.valueOf(zd6Var.m32284m()), null, null);
-            }
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.contact_id = inputSerializedData.readInt64(z);
+        this.birthday = xeb.m31919a(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(496600883);
+        outputSerializedData.writeInt64(this.contact_id);
+        this.birthday.serializeToStream(outputSerializedData);
     }
 }

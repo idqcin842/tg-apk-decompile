@@ -1,26 +1,36 @@
 package p000;
 
-import android.os.Looper;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class d46 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class d46 implements Runnable {
 
     /* renamed from: a */
-    public final za5 f11165a;
+    public final /* synthetic */ byte f10674a;
 
     /* renamed from: b */
-    public volatile b46 f11166b;
+    public final /* synthetic */ k46 f10675b;
 
-    public d46(Looper looper, Object obj, String str) {
-        this.f11165a = new za5(looper);
-        vqe.m27775i(obj, "Listener must not be null");
-        vqe.m27772f(str);
-        this.f11166b = new b46(obj, str);
+    public /* synthetic */ d46(k46 k46Var, byte b) {
+        this.f10674a = b;
+        this.f10675b = k46Var;
     }
 
-    /* renamed from: a */
-    public final void m4923a(c46 c46Var) {
-        this.f11165a.execute(new io4((Object) this, (Object) c46Var, (byte) 15));
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f10674a;
+        k46 k46Var = this.f10675b;
+        switch (b) {
+            case 0:
+                by0.m2904u(k46Var.getParentActivity(), x96.m31732M0(2131745718, null));
+                break;
+            case 1:
+                k46Var.f36118r.f83573d.requestFocus();
+                AbstractC0361gm.m8785J3(k46Var.f36118r.f83573d);
+                break;
+            default:
+                k46Var.f36118r.f83573d.clearFocus();
+                AbstractC0361gm.m8987x1(k46Var.f36118r.f83573d);
+                break;
+        }
     }
 }

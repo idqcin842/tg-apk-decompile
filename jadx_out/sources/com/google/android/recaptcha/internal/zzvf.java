@@ -1,10 +1,10 @@
 package com.google.android.recaptcha.internal;
 
-import p000.im4;
-import p000.p0d;
-import p000.zk7;
+import p000.kp5;
+import p000.omf;
+import p000.xm7;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 final class zzvf {
     static {
@@ -31,7 +31,7 @@ final class zzvf {
             i3 = i6 << 8;
         } else {
             if (i4 != 2) {
-                im4.m11829i();
+                kp5.m14726g();
                 return 0;
             }
             int i7 = bArr[i];
@@ -83,7 +83,7 @@ final class zzvf {
                         if (charAt2 >= 55296 && charAt2 <= 57343 && ((i4 = i6 + 1) == str.length() || !Character.isSurrogatePair(charAt2, str.charAt(i4)))) {
                             throw new zzve(i6, length);
                         }
-                        p0d.m21373k(charAt2, i7);
+                        omf.m18730m(charAt2, i7);
                         return 0;
                     }
                     int i8 = i6 + 1;
@@ -92,7 +92,7 @@ final class zzvf {
                         if (Character.isSurrogatePair(charAt2, charAt3)) {
                             int i9 = i7 + 3;
                             int codePoint = Character.toCodePoint(charAt2, charAt3);
-                            bArr[i7] = (byte) ((codePoint >>> 18) | zk7.f90599O3);
+                            bArr[i7] = (byte) ((codePoint >>> 18) | xm7.f86586P3);
                             bArr[i7 + 1] = (byte) (((codePoint >>> 12) & 63) | 128);
                             bArr[i7 + 2] = (byte) (((codePoint >>> 6) & 63) | 128);
                             i7 += 4;
@@ -153,7 +153,7 @@ final class zzvf {
         if (i2 >= length) {
             return i2;
         }
-        p0d.m21369g(i2 + 4294967296L);
+        omf.m18726i(i2 + 4294967296L);
         return 0;
     }
 
@@ -194,7 +194,7 @@ final class zzvf {
             } else {
                 if (b2 < -32) {
                     if (i7 >= i4) {
-                        p0d.m21374l("Protocol message had invalid UTF-8.");
+                        omf.m18732o("Protocol message had invalid UTF-8.");
                         return null;
                     }
                     i3 = i6 + 1;
@@ -202,7 +202,7 @@ final class zzvf {
                     zzvd.zzc(b2, bArr[i7], cArr, i6);
                 } else if (b2 < -16) {
                     if (i7 >= i4 - 1) {
-                        p0d.m21374l("Protocol message had invalid UTF-8.");
+                        omf.m18732o("Protocol message had invalid UTF-8.");
                         return null;
                     }
                     i3 = i6 + 1;
@@ -211,7 +211,7 @@ final class zzvf {
                     zzvd.zzb(b2, bArr[i7], bArr[i8], cArr, i6);
                 } else {
                     if (i7 >= i4 - 2) {
-                        p0d.m21374l("Protocol message had invalid UTF-8.");
+                        omf.m18732o("Protocol message had invalid UTF-8.");
                         return null;
                     }
                     byte b4 = bArr[i7];
@@ -283,7 +283,7 @@ final class zzvf {
                         if (i7 > -65) {
                             return false;
                         }
-                        if ((((i7 + zk7.f90814v1) + (i4 << 28)) >> 30) != 0) {
+                        if ((((i7 + xm7.f86798v1) + (i4 << 28)) >> 30) != 0) {
                             return false;
                         }
                         int i8 = i + 3;

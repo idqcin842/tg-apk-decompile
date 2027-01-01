@@ -1,21 +1,20 @@
 .class public final Lqka;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Landroid/text/TextWatcher;
-.implements Landroid/text/SpanWatcher;
+.implements Lod7;
 
 
 # instance fields
-.field public final a:Ljava/lang/Object;
+.field public final a:F
 
-.field public final b:Ljava/util/concurrent/atomic/AtomicInteger;
+.field public final b:S
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/Object;)V
-    .locals 2
+.method public constructor <init>(FI)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -23,290 +22,213 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Ljava/util/concurrent/atomic/AtomicInteger;
+    iput p1, p0, Lqka;->a:F
 
     .line 5
     .line 6
-    const/4 v1, 0x0
+    iput-short p2, p0, Lqka;->b:S
 
     .line 7
-    invoke-direct {v0, v1}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>(I)V
-
     .line 8
-    .line 9
-    .line 10
-    iput-object v0, p0, Lqka;->b:Ljava/util/concurrent/atomic/AtomicInteger;
-
-    .line 11
-    .line 12
-    iput-object p1, p0, Lqka;->a:Ljava/lang/Object;
-
-    .line 13
-    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final afterTextChanged(Landroid/text/Editable;)V
+.method public final a()Lnl4;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lqka;->a:Ljava/lang/Object;
+    const/4 p0, 0x0
 
     .line 2
-    .line 3
-    check-cast p0, Landroid/text/TextWatcher;
-
-    .line 4
-    .line 5
-    invoke-interface {p0, p1}, Landroid/text/TextWatcher;->afterTextChanged(Landroid/text/Editable;)V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
+    return-object p0
 .end method
 
-.method public final beforeTextChanged(Ljava/lang/CharSequence;III)V
+.method public final b(Ler6;)V
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lqka;->a:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    check-cast p0, Landroid/text/TextWatcher;
-
-    .line 4
-    .line 5
-    invoke-interface {p0, p1, p2, p3, p4}, Landroid/text/TextWatcher;->beforeTextChanged(Ljava/lang/CharSequence;III)V
-
-    .line 6
-    .line 7
-    .line 8
     return-void
 .end method
 
-.method public final onSpanAdded(Landroid/text/Spannable;Ljava/lang/Object;II)V
-    .locals 1
+.method public final c()[B
+    .locals 0
 
     .line 1
-    iget-object v0, p0, Lqka;->b:Ljava/util/concurrent/atomic/AtomicInteger;
+    const/4 p0, 0x0
 
     .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicInteger;->get()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    if-lez v0, :cond_0
-
-    .line 8
-    .line 9
-    instance-of v0, p2, Lc4c;
-
-    .line 10
-    .line 11
-    if-eqz v0, :cond_0
-
-    .line 12
-    .line 13
-    return-void
-
-    .line 14
-    :cond_0
-    iget-object p0, p0, Lqka;->a:Ljava/lang/Object;
-
-    .line 15
-    .line 16
-    check-cast p0, Landroid/text/SpanWatcher;
-
-    .line 17
-    .line 18
-    invoke-interface {p0, p1, p2, p3, p4}, Landroid/text/SpanWatcher;->onSpanAdded(Landroid/text/Spannable;Ljava/lang/Object;II)V
-
-    .line 19
-    .line 20
-    .line 21
-    return-void
+    return-object p0
 .end method
 
-.method public final onSpanChanged(Landroid/text/Spannable;Ljava/lang/Object;IIII)V
-    .locals 8
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
 
     .line 1
-    iget-object v0, p0, Lqka;->b:Ljava/util/concurrent/atomic/AtomicInteger;
+    if-eq p0, p1, :cond_0
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicInteger;->get()I
+    if-eqz p1, :cond_1
 
     .line 4
     .line 5
-    .line 6
-    move-result v0
+    const-class v0, Lqka;
 
+    .line 6
     .line 7
-    if-lez v0, :cond_0
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 8
     .line 9
-    instance-of v0, p2, Lc4c;
-
     .line 10
+    move-result-object v1
+
     .line 11
-    if-eqz v0, :cond_0
+    if-ne v0, v1, :cond_1
 
     .line 12
     .line 13
-    return-void
+    check-cast p1, Lqka;
 
     .line 14
-    :cond_0
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
-
     .line 15
+    iget v0, p0, Lqka;->a:F
+
     .line 16
-    const/16 v1, 0x1c
-
     .line 17
+    iget v1, p1, Lqka;->a:F
+
     .line 18
-    if-ge v0, v1, :cond_2
-
     .line 19
-    .line 20
-    const/4 v0, 0x0
+    cmpl-float v0, v0, v1
 
+    .line 20
     .line 21
-    if-le p3, p4, :cond_1
+    if-nez v0, :cond_1
 
     .line 22
     .line 23
-    move p3, v0
+    iget-short p0, p0, Lqka;->b:S
 
     .line 24
-    :cond_1
-    if-le p5, p6, :cond_2
-
     .line 25
-    .line 26
-    move v4, p3
+    iget-short p1, p1, Lqka;->b:S
 
+    .line 26
     .line 27
-    move v6, v0
+    if-ne p0, p1, :cond_1
 
     .line 28
-    goto :goto_0
-
     .line 29
-    :cond_2
-    move v4, p3
+    :cond_0
+    const/4 p0, 0x1
 
     .line 30
-    move v6, p5
+    return p0
 
     .line 31
-    :goto_0
-    iget-object p0, p0, Lqka;->a:Ljava/lang/Object;
+    :cond_1
+    const/4 p0, 0x0
 
     .line 32
-    .line 33
-    move-object v1, p0
-
-    .line 34
-    check-cast v1, Landroid/text/SpanWatcher;
-
-    .line 35
-    .line 36
-    move-object v2, p1
-
-    .line 37
-    move-object v3, p2
-
-    .line 38
-    move v5, p4
-
-    .line 39
-    move v7, p6
-
-    .line 40
-    invoke-interface/range {v1 .. v7}, Landroid/text/SpanWatcher;->onSpanChanged(Landroid/text/Spannable;Ljava/lang/Object;IIII)V
-
-    .line 41
-    .line 42
-    .line 43
-    return-void
+    return p0
 .end method
 
-.method public final onSpanRemoved(Landroid/text/Spannable;Ljava/lang/Object;II)V
+.method public final hashCode()I
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lqka;->b:Ljava/util/concurrent/atomic/AtomicInteger;
+    iget v0, p0, Lqka;->a:F
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicInteger;->get()I
+    invoke-static {v0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
     .line 4
     .line 5
     .line 6
-    move-result v0
+    move-result-object v0
 
     .line 7
-    if-lez v0, :cond_0
+    invoke-virtual {v0}, Ljava/lang/Float;->hashCode()I
 
     .line 8
     .line 9
-    instance-of v0, p2, Lc4c;
-
     .line 10
+    move-result v0
+
     .line 11
-    if-eqz v0, :cond_0
+    add-int/lit16 v0, v0, 0x20f
 
     .line 12
     .line 13
-    return-void
+    mul-int/lit8 v0, v0, 0x1f
 
     .line 14
-    :cond_0
-    iget-object p0, p0, Lqka;->a:Ljava/lang/Object;
-
     .line 15
+    iget-short p0, p0, Lqka;->b:S
+
     .line 16
-    check-cast p0, Landroid/text/SpanWatcher;
-
     .line 17
-    .line 18
-    invoke-interface {p0, p1, p2, p3, p4}, Landroid/text/SpanWatcher;->onSpanRemoved(Landroid/text/Spannable;Ljava/lang/Object;II)V
+    add-int/2addr v0, p0
 
-    .line 19
-    .line 20
-    .line 21
-    return-void
+    .line 18
+    return v0
 .end method
 
-.method public final onTextChanged(Ljava/lang/CharSequence;III)V
-    .locals 0
+.method public final toString()Ljava/lang/String;
+    .locals 2
 
     .line 1
-    iget-object p0, p0, Lqka;->a:Ljava/lang/Object;
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 2
     .line 3
-    check-cast p0, Landroid/text/TextWatcher;
+    const-string v1, "smta: captureFrameRate="
 
     .line 4
     .line 5
-    invoke-interface {p0, p1, p2, p3, p4}, Landroid/text/TextWatcher;->onTextChanged(Ljava/lang/CharSequence;III)V
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 6
     .line 7
     .line 8
-    return-void
+    iget v1, p0, Lqka;->a:F
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    .line 13
+    const-string v1, ", svcTemporalLayerCount="
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    iget-short p0, p0, Lqka;->b:S
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 21
+    .line 22
+    .line 23
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object p0
+
+    .line 27
+    return-object p0
 .end method

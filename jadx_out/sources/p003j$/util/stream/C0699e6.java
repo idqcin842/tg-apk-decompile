@@ -3,32 +3,32 @@ package p003j$.util.stream;
 import java.util.Arrays;
 import p003j$.time.C0518g;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.stream.e6 */
 /* loaded from: classes4.dex */
 public final class C0699e6 extends AbstractC0659a6 {
 
     /* renamed from: c */
-    public C0869v6 f32359c;
+    public C0869v6 f32381c;
 
     @Override // p003j$.util.stream.InterfaceC0778m5, p003j$.util.stream.InterfaceC0788n5
     public final void accept(long j) {
-        this.f32359c.accept(j);
+        this.f32381c.accept(j);
     }
 
     @Override // p003j$.util.stream.AbstractC0738i5, p003j$.util.stream.InterfaceC0788n5
     public final void end() {
-        long[] jArr = (long[]) this.f32359c.mo12731b();
+        long[] jArr = (long[]) this.f32381c.mo12679b();
         Arrays.sort(jArr);
         long length = jArr.length;
-        InterfaceC0788n5 interfaceC0788n5 = this.f32404a;
-        interfaceC0788n5.mo12701n(length);
+        InterfaceC0788n5 interfaceC0788n5 = this.f32426a;
+        interfaceC0788n5.mo12649n(length);
         int i = 0;
-        if (this.f32280b) {
+        if (this.f32302b) {
             int length2 = jArr.length;
             while (i < length2) {
                 long j = jArr[i];
-                if (interfaceC0788n5.mo12702q()) {
+                if (interfaceC0788n5.mo12650q()) {
                     break;
                 }
                 interfaceC0788n5.accept(j);
@@ -46,11 +46,11 @@ public final class C0699e6 extends AbstractC0659a6 {
 
     @Override // p003j$.util.stream.AbstractC0738i5, p003j$.util.stream.InterfaceC0788n5
     /* renamed from: n */
-    public final void mo12701n(long j) {
+    public final void mo12649n(long j) {
         if (j < 2147483639) {
-            this.f32359c = j > 0 ? new C0869v6((int) j) : new C0869v6();
+            this.f32381c = j > 0 ? new C0869v6((int) j) : new C0869v6();
         } else {
-            C0518g.m12514c("Stream size exceeds max array size");
+            C0518g.m12462c("Stream size exceeds max array size");
         }
     }
 }

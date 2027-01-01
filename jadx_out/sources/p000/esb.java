@@ -1,39 +1,89 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public enum esb extends vsb {
-    public esb() {
-        super("BeforeDoctypePublicIdentifier", 55);
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class esb extends TLObject {
+    public String action;
+    public int duration_ms;
+    public int event_time;
+    public int flags;
+    public String kind;
+    public int msg_id;
+    public gub peer;
+    public long random_id;
+    public long recommendation_id;
+    public int recommendation_rank;
+    public String recommendation_role;
+    public String surface;
+
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputFeedEvent";
     }
 
-    @Override // p000.vsb
-    /* renamed from: c */
-    public final void mo1735c(fqb fqbVar, fh1 fh1Var) {
-        char m7539d = fh1Var.m7539d();
-        if (m7539d == '\t' || m7539d == '\n' || m7539d == '\f' || m7539d == '\r' || m7539d == ' ') {
-            return;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.peer = gub.m9282a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.msg_id = inputSerializedData.readInt32(z);
+        this.action = inputSerializedData.readString(z);
+        this.surface = inputSerializedData.readString(z);
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        if (TLObject.hasFlag(readInt32, 1)) {
+            this.recommendation_id = inputSerializedData.readInt64(z);
         }
-        if (m7539d == '\"') {
-            fqbVar.f19374c = vsb.f77749u0;
-            return;
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.recommendation_rank = inputSerializedData.readInt32(z);
         }
-        if (m7539d == '\'') {
-            fqbVar.f19374c = vsb.f77750v0;
-            return;
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.recommendation_role = inputSerializedData.readString(z);
         }
-        qqb qqbVar = vsb.f77719a;
-        if (m7539d == '>') {
-            fqbVar.m7779m(this);
-            fqbVar.m7776j();
-            fqbVar.f19374c = qqbVar;
-        } else if (m7539d != 65535) {
-            fqbVar.m7779m(this);
-            fqbVar.f19374c = vsb.f77689D0;
-        } else {
-            fqbVar.m7778l(this);
-            fqbVar.m7776j();
-            fqbVar.f19374c = qqbVar;
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.kind = inputSerializedData.readString(z);
+        }
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.duration_ms = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 32)) {
+            this.event_time = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 64)) {
+            this.random_id = inputSerializedData.readInt64(z);
+        }
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1871255310);
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.msg_id);
+        outputSerializedData.writeString(this.action);
+        outputSerializedData.writeString(this.surface);
+        outputSerializedData.writeInt32(this.flags);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeInt64(this.recommendation_id);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeInt32(this.recommendation_rank);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            outputSerializedData.writeString(this.recommendation_role);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            outputSerializedData.writeString(this.kind);
+        }
+        if (TLObject.hasFlag(this.flags, 16)) {
+            outputSerializedData.writeInt32(this.duration_ms);
+        }
+        if (TLObject.hasFlag(this.flags, 32)) {
+            outputSerializedData.writeInt32(this.event_time);
+        }
+        if (TLObject.hasFlag(this.flags, 64)) {
+            outputSerializedData.writeInt64(this.random_id);
         }
     }
 }

@@ -1,39 +1,24 @@
 package p000;
 
-import android.graphics.Rect;
-import android.view.View;
-import androidx.recyclerview.widget.RecyclerView;
+import android.content.Context;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class bv3 extends s49 {
+public final class bv3 extends tba {
 
-    /* renamed from: a */
-    public final /* synthetic */ xx3 f6869a;
+    /* renamed from: T2 */
+    public final /* synthetic */ lv3 f6453T2;
 
-    public bv3(xx3 xx3Var) {
-        this.f6869a = xx3Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public bv3(lv3 lv3Var, Context context, String str, String str2, s7e s7eVar) {
+        super(context, null, str, false, str2, false, s7eVar);
+        this.f6453T2 = lv3Var;
     }
 
-    @Override // p000.s49
-    /* renamed from: d */
-    public final void mo102d(Rect rect, View view, RecyclerView recyclerView, g59 g59Var) {
-        int m1530S = RecyclerView.m1530S(view);
-        xx3 xx3Var = this.f6869a;
-        m49 adapter = xx3Var.f85186i0.getAdapter();
-        cx3 cx3Var = xx3Var.f85205o0;
-        if (adapter == cx3Var && m1530S == cx3Var.f10419J) {
-            rect.set(0, 0, 0, 0);
-            return;
-        }
-        if (m1530S == 0) {
-            cx3Var.getClass();
-        }
-        rect.left = 0;
-        rect.bottom = 0;
-        rect.top = AbstractC1097nl.m16645M(2.0f);
-        dx3 dx3Var = xx3Var.f85189j0;
-        cx3Var.getClass();
-        rect.right = dx3Var.m25416C1(m1530S) ? 0 : AbstractC1097nl.m16645M(2.0f);
+    @Override // p000.tba
+    /* renamed from: H0 */
+    public final void mo218H0(jg6 jg6Var, int i, TLRPC.TL_forumTopic tL_forumTopic, boolean z) {
+        AbstractC0361gm.m8914i3(new wc7((Object) this, (Object) jg6Var, i, (byte) 23), 100L);
     }
 }

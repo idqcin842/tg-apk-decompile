@@ -1,288 +1,201 @@
-.class public final synthetic Lc85;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.class public final Lc85;
+.super Lk8;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Le85;
+.field public final synthetic p:Lv85;
 
 
 # direct methods
-.method public synthetic constructor <init>(Le85;B)V
+.method public constructor <init>(Lv85;Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lc85;->a:B
+    iput-object p1, p0, Lc85;->p:Lv85;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lc85;->b:Le85;
+    const/4 p1, -0x2
 
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p2, p1, p1}, Lk8;-><init>(Landroid/view/View;II)V
 
+    .line 5
     .line 6
     .line 7
-    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 6
+.method public final dismiss()V
+    .locals 5
 
     .line 1
-    iget-byte v0, p0, Lc85;->a:B
+    const/4 v0, 0x1
 
     .line 2
+    invoke-virtual {p0, v0}, Lk8;->d(Z)V
+
     .line 3
-    const/4 v1, 0x1
-
     .line 4
-    const/4 v2, 0x0
-
     .line 5
-    iget-object p0, p0, Lc85;->b:Le85;
+    iget-object v1, p0, Lc85;->p:Lv85;
 
     .line 6
     .line 7
-    packed-switch v0, :pswitch_data_0
+    iget-object v2, v1, Lv85;->T4:Lc85;
 
     .line 8
     .line 9
-    .line 10
-    invoke-virtual {p0, v1}, Le85;->c(Z)V
+    if-eq v2, p0, :cond_0
 
+    .line 10
     .line 11
-    .line 12
-    .line 13
     return-void
+
+    .line 12
+    :cond_0
+    const/4 v2, 0x0
+
+    .line 13
+    iput-object v2, v1, Lv85;->T4:Lc85;
 
     .line 14
-    :pswitch_0
-    iput-boolean v2, p0, Le85;->e:Z
-
     .line 15
+    iget-object v3, v1, Lv85;->S4:Landroid/animation/AnimatorSet;
+
     .line 16
-    iget-object v0, p0, Le85;->g:Ld85;
-
     .line 17
+    if-eqz v3, :cond_1
+
     .line 18
-    if-eqz v0, :cond_0
-
     .line 19
-    .line 20
-    invoke-interface {v0}, Ld85;->a()V
+    invoke-virtual {v3}, Landroid/animation/AnimatorSet;->cancel()V
 
+    .line 20
     .line 21
     .line 22
+    iput-object v2, v1, Lv85;->S4:Landroid/animation/AnimatorSet;
+
     .line 23
-    :cond_0
-    iput-boolean v2, p0, Le85;->d:Z
-
     .line 24
-    .line 25
-    return-void
+    :cond_1
+    iget-object v2, v1, Lv85;->Q1:Lkb4;
 
+    .line 25
     .line 26
-    :pswitch_1
-    iget-object v0, p0, Le85;->b:Lhz8;
+    iput-boolean v0, v2, Lkb4;->X:Z
 
     .line 27
     .line 28
-    sget-object v3, Lorg/telegram/messenger/Utilities;->b:Ljava/security/SecureRandom;
+    new-instance v0, Landroid/animation/AnimatorSet;
 
     .line 29
     .line 30
-    const/16 v4, 0x64
+    invoke-direct {v0}, Landroid/animation/AnimatorSet;-><init>()V
 
     .line 31
     .line 32
-    invoke-virtual {v3, v4}, Ljava/util/Random;->nextInt(I)I
-
     .line 33
+    iput-object v0, v1, Lv85;->S4:Landroid/animation/AnimatorSet;
+
     .line 34
     .line 35
-    move-result v3
+    new-instance v0, Ljava/util/ArrayList;
 
     .line 36
-    const/16 v4, 0x20
-
     .line 37
-    .line 38
-    const/16 v5, 0x78
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
+    .line 38
     .line 39
     .line 40
-    if-lt v3, v4, :cond_4
+    iget-object v2, v1, Lv85;->K4:Lm75;
 
     .line 41
     .line 42
-    const/16 v2, 0x40
+    sget-object v3, Lyo;->b:Lwo;
 
     .line 43
     .line 44
-    const/16 v4, 0xf0
+    const/4 v4, 0x0
 
     .line 45
-    .line 46
-    if-lt v3, v2, :cond_2
+    filled-new-array {v4}, [I
 
+    .line 46
     .line 47
     .line 48
-    const/16 v2, 0x61
+    move-result-object v4
 
     .line 49
-    .line 50
-    const/16 v5, 0x1a4
+    invoke-static {v2, v3, v4}, Landroid/animation/ObjectAnimator;->ofInt(Ljava/lang/Object;Landroid/util/Property;[I)Landroid/animation/ObjectAnimator;
 
+    .line 50
     .line 51
     .line 52
-    if-ge v3, v2, :cond_1
+    move-result-object v2
 
     .line 53
+    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 54
-    :goto_0
-    move v2, v4
-
     .line 55
-    goto :goto_1
-
     .line 56
-    :cond_1
-    const/16 v2, 0x62
+    iget-object v2, v1, Lv85;->S4:Landroid/animation/AnimatorSet;
 
     .line 57
     .line 58
-    const/16 v4, 0x21c
+    invoke-virtual {v2, v0}, Landroid/animation/AnimatorSet;->playTogether(Ljava/util/Collection;)V
 
     .line 59
     .line 60
-    if-ne v3, v2, :cond_3
-
     .line 61
-    .line 62
-    :cond_2
-    move v2, v5
+    iget-object v0, v1, Lv85;->S4:Landroid/animation/AnimatorSet;
 
+    .line 62
     .line 63
-    move v5, v4
+    const-wide/16 v2, 0xdc
 
     .line 64
-    goto :goto_1
-
     .line 65
-    :cond_3
-    const/16 v5, 0x2d0
+    invoke-virtual {v0, v2, v3}, Landroid/animation/AnimatorSet;->setDuration(J)Landroid/animation/AnimatorSet;
 
     .line 66
     .line 67
-    goto :goto_0
-
     .line 68
-    :cond_4
-    :goto_1
-    invoke-virtual {v0, v5}, Lhz8;->L(I)Z
+    iget-object v0, v1, Lv85;->S4:Landroid/animation/AnimatorSet;
 
     .line 69
     .line 70
+    new-instance v2, Lsb4;
+
     .line 71
-    iget-object v3, p0, Le85;->i:Lc85;
-
     .line 72
-    .line 73
-    sub-int/2addr v5, v1
+    const/16 v3, 0x9
 
+    .line 73
     .line 74
-    invoke-virtual {v0, v5, v3}, Lhz8;->O(ILjava/lang/Runnable;)V
+    invoke-direct {v2, p0, v3}, Lsb4;-><init>(Ljava/lang/Object;B)V
 
     .line 75
     .line 76
     .line 77
-    invoke-virtual {v0, v2}, Lhz8;->I(I)V
+    invoke-virtual {v0, v2}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
     .line 78
     .line 79
     .line 80
-    iget-object v1, p0, Le85;->c:Lkz8;
+    iget-object p0, v1, Lv85;->S4:Landroid/animation/AnimatorSet;
 
     .line 81
     .line 82
-    if-eqz v1, :cond_5
+    invoke-virtual {p0}, Landroid/animation/AnimatorSet;->start()V
 
     .line 83
     .line 84
-    invoke-virtual {v1, v0}, Lkz8;->setAnimation(Lhz8;)V
-
     .line 85
-    .line 86
-    .line 87
-    iget-object p0, p0, Le85;->c:Lkz8;
-
-    .line 88
-    .line 89
-    invoke-virtual {p0}, Lkz8;->d()V
-
-    .line 90
-    .line 91
-    .line 92
-    :cond_5
     return-void
-
-    .line 93
-    :pswitch_2
-    iget-object v0, p0, Le85;->b:Lhz8;
-
-    .line 94
-    .line 95
-    const/4 v1, 0x0
-
-    .line 96
-    invoke-virtual {v0, v2, v1}, Lhz8;->O(ILjava/lang/Runnable;)V
-
-    .line 97
-    .line 98
-    .line 99
-    iget-object v0, p0, Le85;->a:Lhz8;
-
-    .line 100
-    .line 101
-    invoke-virtual {v0, v2, v1}, Lhz8;->O(ILjava/lang/Runnable;)V
-
-    .line 102
-    .line 103
-    .line 104
-    iget-object p0, p0, Le85;->c:Lkz8;
-
-    .line 105
-    .line 106
-    if-eqz p0, :cond_6
-
-    .line 107
-    .line 108
-    invoke-virtual {p0, v0}, Lkz8;->setAnimation(Lhz8;)V
-
-    .line 109
-    .line 110
-    .line 111
-    :cond_6
-    return-void
-
-    .line 112
-    nop
-
-    .line 113
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

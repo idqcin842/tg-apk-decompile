@@ -1,22 +1,39 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class uud implements lo7 {
+public final class uud extends TLMethod {
+    public long hash;
+    public gub peer;
 
-    /* renamed from: a */
-    public static final uud f74360a = new uud();
-
-    static {
-        eqb.m6874x(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, new yjd(1)), 2)), 3)));
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        g4d g4dVar;
+        if (i != -1977011469) {
+            g4dVar = i != -1598402793 ? null : new i4d();
+        } else {
+            h4d h4dVar = new h4d();
+            h4dVar.collections = new ArrayList<>();
+            g4dVar = h4dVar;
+        }
+        return (g4d) TLObject.TLdeserialize("payments.StarGiftCollections", g4dVar, inputSerializedData, i, z);
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
-        }
-        throw null;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "payments.getStarGiftCollections";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1743023651);
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt64(this.hash);
     }
 }

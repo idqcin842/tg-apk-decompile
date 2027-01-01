@@ -1,128 +1,98 @@
 package p000;
 
+import android.net.Uri;
+import android.os.Parcel;
+import android.os.Parcelable;
+import java.util.ArrayList;
 import java.util.Arrays;
-import java.util.Collection;
-import java.util.Iterator;
-import java.util.Map;
-import java.util.Set;
-import java.util.function.BiConsumer;
-import java.util.function.BiFunction;
-import java.util.function.Function;
-import p003j$.util.Map;
+import p003j$.util.DesugarCollections;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: dt */
 /* loaded from: classes.dex */
-public final class C0257dt extends fia implements Map, p003j$.util.Map {
+public final class C0257dt extends AbstractC0005a4 {
+    public static final Parcelable.Creator<C0257dt> CREATOR = new n6g(27);
+
+    /* renamed from: a */
+    public final String f13238a;
+
+    /* renamed from: b */
+    public final String f13239b;
+
+    /* renamed from: c */
+    public final ArrayList f13240c;
 
     /* renamed from: d */
-    public C1811zs f13559d;
+    public final String f13241d;
 
     /* renamed from: e */
-    public C0106bt f13560e;
+    public final Uri f13242e;
 
     /* renamed from: f */
-    public C1736xs f13561f;
+    public final String f13243f;
 
-    @Override // java.util.Map, p003j$.util.Map
-    public final /* synthetic */ Object compute(Object obj, BiFunction biFunction) {
-        return Map.CC.$default$compute(this, obj, biFunction);
+    /* renamed from: h */
+    public final String f13244h;
+
+    /* renamed from: n */
+    public final Boolean f13245n;
+
+    /* renamed from: r */
+    public final Boolean f13246r;
+
+    public C0257dt(String str, String str2, ArrayList arrayList, String str3, Uri uri, String str4, String str5, Boolean bool, Boolean bool2) {
+        this.f13238a = str;
+        this.f13239b = str2;
+        this.f13240c = arrayList;
+        this.f13241d = str3;
+        this.f13242e = uri;
+        this.f13243f = str4;
+        this.f13244h = str5;
+        this.f13245n = bool;
+        this.f13246r = bool2;
     }
 
-    @Override // java.util.Map, p003j$.util.Map
-    public final /* synthetic */ Object computeIfAbsent(Object obj, Function function) {
-        return Map.CC.$default$computeIfAbsent(this, obj, function);
-    }
-
-    @Override // java.util.Map, p003j$.util.Map
-    public final /* synthetic */ Object computeIfPresent(Object obj, BiFunction biFunction) {
-        return Map.CC.$default$computeIfPresent(this, obj, biFunction);
-    }
-
-    @Override // java.util.Map
-    public final Set entrySet() {
-        C1811zs c1811zs = this.f13559d;
-        if (c1811zs != null) {
-            return c1811zs;
+    public final boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
         }
-        C1811zs c1811zs2 = new C1811zs(this, (byte) 0);
-        this.f13559d = c1811zs2;
-        return c1811zs2;
-    }
-
-    @Override // java.util.Map, p003j$.util.Map
-    public final /* synthetic */ void forEach(BiConsumer biConsumer) {
-        Map.CC.$default$forEach(this, biConsumer);
-    }
-
-    /* renamed from: i */
-    public final boolean m5928i(Collection collection) {
-        Iterator it = collection.iterator();
-        while (it.hasNext()) {
-            if (!super.containsKey(it.next())) {
-                return false;
-            }
+        if (!(obj instanceof C0257dt)) {
+            return false;
         }
-        return true;
+        C0257dt c0257dt = (C0257dt) obj;
+        return cb1.m3296d(this.f13238a, c0257dt.f13238a) && cb1.m3296d(this.f13239b, c0257dt.f13239b) && cb1.m3296d(this.f13240c, c0257dt.f13240c) && cb1.m3296d(this.f13241d, c0257dt.f13241d) && cb1.m3296d(this.f13242e, c0257dt.f13242e) && cb1.m3296d(this.f13243f, c0257dt.f13243f) && cb1.m3296d(this.f13244h, c0257dt.f13244h);
     }
 
-    /* renamed from: j */
-    public final boolean m5929j(Collection collection) {
-        int i = this.f18740c;
-        Iterator it = collection.iterator();
-        while (it.hasNext()) {
-            super.remove(it.next());
-        }
-        return i != this.f18740c;
+    public final int hashCode() {
+        return Arrays.hashCode(new Object[]{this.f13238a, this.f13239b, this.f13240c, this.f13241d, this.f13242e, this.f13243f});
     }
 
-    @Override // java.util.Map
-    public final Set keySet() {
-        C0106bt c0106bt = this.f13560e;
-        if (c0106bt != null) {
-            return c0106bt;
-        }
-        C0106bt c0106bt2 = new C0106bt(this);
-        this.f13560e = c0106bt2;
-        return c0106bt2;
+    public final String toString() {
+        ArrayList arrayList = this.f13240c;
+        int size = arrayList == null ? 0 : arrayList.size();
+        String valueOf = String.valueOf(this.f13242e);
+        StringBuilder m15368m = lbb.m15368m("applicationId: ", this.f13238a, ", name: ", this.f13239b, ", namespaces.count: ");
+        m15368m.append(size);
+        m15368m.append(", senderAppIdentifier: ");
+        m15368m.append(this.f13241d);
+        m15368m.append(", senderAppLaunchUrl: ");
+        fk6.m7183w(m15368m, valueOf, ", iconUrl: ", this.f13243f, ", type: ");
+        m15368m.append(this.f13244h);
+        return m15368m.toString();
     }
 
-    @Override // java.util.Map, p003j$.util.Map
-    public final /* synthetic */ Object merge(Object obj, Object obj2, BiFunction biFunction) {
-        return Map.CC.$default$merge(this, obj, obj2, biFunction);
-    }
-
-    @Override // java.util.Map
-    public final void putAll(java.util.Map map) {
-        int size = map.size() + this.f18740c;
-        int i = this.f18740c;
-        int[] iArr = this.f18738a;
-        if (iArr.length < size) {
-            this.f18738a = Arrays.copyOf(iArr, size);
-            this.f18739b = Arrays.copyOf(this.f18739b, size << 1);
-        }
-        if (this.f18740c != i) {
-            C1018lg.m14849d();
-            return;
-        }
-        for (Map.Entry entry : map.entrySet()) {
-            put(entry.getKey(), entry.getValue());
-        }
-    }
-
-    @Override // java.util.Map, p003j$.util.Map
-    public final /* synthetic */ void replaceAll(BiFunction biFunction) {
-        Map.CC.$default$replaceAll(this, biFunction);
-    }
-
-    @Override // java.util.Map
-    public final Collection values() {
-        C1736xs c1736xs = this.f13561f;
-        if (c1736xs != null) {
-            return c1736xs;
-        }
-        C1736xs c1736xs2 = new C1736xs(this);
-        this.f13561f = c1736xs2;
-        return c1736xs2;
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14524l(parcel, 2, this.f13238a);
+        kjh.m14524l(parcel, 3, this.f13239b);
+        kjh.m14526n(parcel, 5, DesugarCollections.unmodifiableList(this.f13240c));
+        kjh.m14524l(parcel, 6, this.f13241d);
+        kjh.m14523k(parcel, 7, this.f13242e, i);
+        kjh.m14524l(parcel, 8, this.f13243f);
+        kjh.m14524l(parcel, 9, this.f13244h);
+        kjh.m14513a(parcel, 10, this.f13245n);
+        kjh.m14513a(parcel, 11, this.f13246r);
+        kjh.m14531s(parcel, m14530r);
     }
 }

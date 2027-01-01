@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_chat_layer92;
-.super Lorg/telegram/tgnet/TLRPC$TL_chat;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lvlb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -23,7 +23,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_chat;-><init>()V
+    invoke-direct {p0}, Lkjb;-><init>()V
 
     .line 2
     .line 3
@@ -45,7 +45,7 @@
     move-result v0
 
     .line 5
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$Chat;->flags:I
+    iput v0, p0, Lkjb;->flags:I
 
     .line 6
     .line 7
@@ -60,11 +60,11 @@
     move-result v0
 
     .line 12
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$Chat;->creator:Z
+    iput-boolean v0, p0, Lkjb;->creator:Z
 
     .line 13
     .line 14
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Chat;->flags:I
+    iget v0, p0, Lkjb;->flags:I
 
     .line 15
     .line 16
@@ -79,11 +79,11 @@
     move-result v0
 
     .line 21
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$Chat;->kicked:Z
+    iput-boolean v0, p0, Lkjb;->kicked:Z
 
     .line 22
     .line 23
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Chat;->flags:I
+    iget v0, p0, Lkjb;->flags:I
 
     .line 24
     .line 25
@@ -98,11 +98,11 @@
     move-result v0
 
     .line 30
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$Chat;->left:Z
+    iput-boolean v0, p0, Lkjb;->left:Z
 
     .line 31
     .line 32
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Chat;->flags:I
+    iget v0, p0, Lkjb;->flags:I
 
     .line 33
     .line 34
@@ -118,7 +118,7 @@
     move-result v0
 
     .line 40
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$Chat;->deactivated:Z
+    iput-boolean v0, p0, Lkjb;->deactivated:Z
 
     .line 41
     .line 42
@@ -133,7 +133,7 @@
     int-to-long v0, v0
 
     .line 47
-    iput-wide v0, p0, Lorg/telegram/tgnet/TLRPC$Chat;->id:J
+    iput-wide v0, p0, Lkjb;->id:J
 
     .line 48
     .line 49
@@ -145,7 +145,7 @@
     move-result-object v0
 
     .line 53
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$Chat;->title:Ljava/lang/String;
+    iput-object v0, p0, Lkjb;->title:Ljava/lang/String;
 
     .line 54
     .line 55
@@ -165,7 +165,7 @@
     move-result-object v0
 
     .line 63
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$Chat;->photo:Lorg/telegram/tgnet/TLRPC$ChatPhoto;
+    iput-object v0, p0, Lkjb;->photo:Lorg/telegram/tgnet/TLRPC$ChatPhoto;
 
     .line 64
     .line 65
@@ -177,7 +177,7 @@
     move-result v0
 
     .line 69
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$Chat;->participants_count:I
+    iput v0, p0, Lkjb;->participants_count:I
 
     .line 70
     .line 71
@@ -189,7 +189,7 @@
     move-result v0
 
     .line 75
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$Chat;->date:I
+    iput v0, p0, Lkjb;->date:I
 
     .line 76
     .line 77
@@ -201,11 +201,11 @@
     move-result v0
 
     .line 81
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$Chat;->version:I
+    iput v0, p0, Lkjb;->version:I
 
     .line 82
     .line 83
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Chat;->flags:I
+    iget v0, p0, Lkjb;->flags:I
 
     .line 84
     .line 85
@@ -233,7 +233,7 @@
     move-result v0
 
     .line 97
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$InputChannel;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$InputChannel;
+    invoke-static {p1, v0, p2}, Lyqb;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lyqb;
 
     .line 98
     .line 99
@@ -241,7 +241,7 @@
     move-result-object p1
 
     .line 101
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$Chat;->migrated_to:Lorg/telegram/tgnet/TLRPC$InputChannel;
+    iput-object p1, p0, Lkjb;->migrated_to:Lyqb;
 
     .line 102
     .line 103
@@ -263,14 +263,14 @@
     .line 5
     .line 6
     .line 7
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Chat;->flags:I
+    iget v0, p0, Lkjb;->flags:I
 
     .line 8
     .line 9
     const/4 v1, 0x1
 
     .line 10
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$Chat;->creator:Z
+    iget-boolean v2, p0, Lkjb;->creator:Z
 
     .line 11
     .line 12
@@ -282,14 +282,14 @@
     move-result v0
 
     .line 16
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$Chat;->flags:I
+    iput v0, p0, Lkjb;->flags:I
 
     .line 17
     .line 18
     const/4 v1, 0x2
 
     .line 19
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$Chat;->kicked:Z
+    iget-boolean v2, p0, Lkjb;->kicked:Z
 
     .line 20
     .line 21
@@ -301,14 +301,14 @@
     move-result v0
 
     .line 25
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$Chat;->flags:I
+    iput v0, p0, Lkjb;->flags:I
 
     .line 26
     .line 27
     const/4 v1, 0x4
 
     .line 28
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$Chat;->left:Z
+    iget-boolean v2, p0, Lkjb;->left:Z
 
     .line 29
     .line 30
@@ -320,7 +320,7 @@
     move-result v0
 
     .line 34
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$Chat;->flags:I
+    iput v0, p0, Lkjb;->flags:I
 
     .line 35
     .line 36
@@ -328,7 +328,7 @@
 
     .line 37
     .line 38
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$Chat;->deactivated:Z
+    iget-boolean v2, p0, Lkjb;->deactivated:Z
 
     .line 39
     .line 40
@@ -340,7 +340,7 @@
     move-result v0
 
     .line 44
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$Chat;->flags:I
+    iput v0, p0, Lkjb;->flags:I
 
     .line 45
     .line 46
@@ -349,7 +349,7 @@
     .line 47
     .line 48
     .line 49
-    iget-wide v0, p0, Lorg/telegram/tgnet/TLRPC$Chat;->id:J
+    iget-wide v0, p0, Lkjb;->id:J
 
     .line 50
     .line 51
@@ -361,7 +361,7 @@
     .line 53
     .line 54
     .line 55
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$Chat;->title:Ljava/lang/String;
+    iget-object v0, p0, Lkjb;->title:Ljava/lang/String;
 
     .line 56
     .line 57
@@ -370,7 +370,7 @@
     .line 58
     .line 59
     .line 60
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$Chat;->photo:Lorg/telegram/tgnet/TLRPC$ChatPhoto;
+    iget-object v0, p0, Lkjb;->photo:Lorg/telegram/tgnet/TLRPC$ChatPhoto;
 
     .line 61
     .line 62
@@ -379,7 +379,7 @@
     .line 63
     .line 64
     .line 65
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Chat;->participants_count:I
+    iget v0, p0, Lkjb;->participants_count:I
 
     .line 66
     .line 67
@@ -388,7 +388,7 @@
     .line 68
     .line 69
     .line 70
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Chat;->date:I
+    iget v0, p0, Lkjb;->date:I
 
     .line 71
     .line 72
@@ -397,7 +397,7 @@
     .line 73
     .line 74
     .line 75
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Chat;->version:I
+    iget v0, p0, Lkjb;->version:I
 
     .line 76
     .line 77
@@ -406,7 +406,7 @@
     .line 78
     .line 79
     .line 80
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Chat;->flags:I
+    iget v0, p0, Lkjb;->flags:I
 
     .line 81
     .line 82
@@ -426,7 +426,7 @@
 
     .line 89
     .line 90
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$Chat;->migrated_to:Lorg/telegram/tgnet/TLRPC$InputChannel;
+    iget-object p0, p0, Lkjb;->migrated_to:Lyqb;
 
     .line 91
     .line 92

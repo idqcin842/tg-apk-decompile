@@ -1,51 +1,42 @@
 package p000;
 
-import android.animation.ValueAnimator;
+import android.content.Context;
+import android.graphics.PorterDuff;
+import android.graphics.PorterDuffColorFilter;
+import android.view.accessibility.AccessibilityNodeInfo;
+import android.widget.ImageView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class sl8 implements ValueAnimator.AnimatorUpdateListener {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class sl8 extends ImageView {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f66959a;
+    public final byte f69846a;
 
     /* renamed from: b */
-    public final /* synthetic */ xl8 f66960b;
+    public final /* synthetic */ ul8 f69847b;
 
-    public /* synthetic */ sl8(xl8 xl8Var, byte b) {
-        this.f66959a = b;
-        this.f66960b = xl8Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    /* JADX WARN: Multi-variable type inference failed */
+    public sl8(ul8 ul8Var, Context context, int i, int i2) {
+        super(context);
+        this.f69847b = ul8Var;
+        this.f69846a = i;
+        setBackground(w7e.m30844d0(1090519039, 1, -1));
+        setScaleType(ImageView.ScaleType.CENTER);
+        setImageResource(i2);
+        setColorFilter(new PorterDuffColorFilter(-1, PorterDuff.Mode.MULTIPLY));
+        setOnClickListener(new ViewOnClickListenerC0313fb(this, i, (byte) 5));
     }
 
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        byte b = this.f66959a;
-        xl8 xl8Var = this.f66960b;
-        switch (b) {
-            case 0:
-                xl8Var.f84189G = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                xl8Var.invalidate();
-                break;
-            case 1:
-                xl8Var.f84187E = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                float m16645M = xl8Var.f84192J + AbstractC1097nl.m16645M(28.0f);
-                float m16645M2 = xl8Var.f84193K + AbstractC1097nl.m16645M(52.0f);
-                float f = xl8Var.f84187E;
-                xl8Var.f84190H = m16645M - (m16645M * f);
-                xl8Var.f84191I = m16645M2 - (f * m16645M2);
-                xl8Var.invalidate();
-                break;
-            case 2:
-                xl8Var.f84188F = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                int m16645M3 = (AbstractC1097nl.f46119q.x - AbstractC1097nl.m16645M(36.0f)) - AbstractC1097nl.m16645M(52.0f);
-                vl8 vl8Var = xl8Var.f84207c;
-                vl8Var.getLayoutParams().width = AbstractC1097nl.m16645M(52.0f) + ((int) (m16645M3 * xl8Var.f84188F));
-                vl8Var.requestLayout();
-                break;
-            default:
-                xl8Var.f84214s = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                xl8Var.m30772e();
-                break;
-        }
+    @Override // android.view.View
+    public final void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo accessibilityNodeInfo) {
+        super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
+        accessibilityNodeInfo.setClassName("android.widget.Button");
+    }
+
+    @Override // android.widget.ImageView, android.view.View
+    public final void onMeasure(int i, int i2) {
+        setMeasuredDimension(AbstractC0361gm.m8796M(40.0f), AbstractC0361gm.m8796M(40.0f));
     }
 }

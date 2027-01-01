@@ -1,125 +1,101 @@
 package p000;
 
-import android.app.Activity;
-import android.content.Context;
+import android.graphics.RectF;
 import android.view.View;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
+import androidx.recyclerview.widget.RecyclerView;
+import java.util.ArrayList;
+import org.telegram.messenger.web.R;
 import org.telegram.p006ui.ProfileActivity;
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_stars;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class do8 extends cz9 {
+public final /* synthetic */ class do8 implements twe {
 
-    /* renamed from: f2 */
-    public final /* synthetic */ sy9[] f13297f2;
+    /* renamed from: a */
+    public final /* synthetic */ byte f12795a;
 
-    /* renamed from: g2 */
-    public final /* synthetic */ ProfileActivity f13298g2;
+    /* renamed from: b */
+    public final /* synthetic */ ProfileActivity f12796b;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public do8(ProfileActivity profileActivity, ProfileActivity profileActivity2, Activity activity, Integer num, int i, ckb ckbVar, int i2, sy9[] sy9VarArr) {
-        super(profileActivity2, activity, true, num, i, true, ckbVar, i2);
-        this.f13298g2 = profileActivity;
-        this.f13297f2 = sy9VarArr;
+    public /* synthetic */ do8(ProfileActivity profileActivity, byte b) {
+        this.f12795a = b;
+        this.f12796b = profileActivity;
     }
 
-    @Override // p000.cz9
-    /* renamed from: F */
-    public final boolean mo4748F(TL_stars.TL_starGiftUnique tL_starGiftUnique) {
-        int i;
-        if (tL_starGiftUnique == null) {
-            return true;
-        }
-        i = ((AbstractC1227e) this.f13298g2).currentAccount;
-        return pta.m22117v(i, false).m22156k(tL_starGiftUnique.f50475id) == null || d97.m5112e1().getInt("statusgiftpage", 0) >= 2;
-    }
-
-    @Override // p000.cz9
-    public final long getDialogId() {
-        return this.f13298g2.m20120a();
-    }
-
-    @Override // p000.cz9
-    /* renamed from: o */
-    public final void mo4758o(View view, Long l, TLRPC.Document document, TL_stars.TL_starGiftUnique tL_starGiftUnique, Integer num) {
-        TLRPC.EmojiStatus emojiStatus;
-        int i;
-        int i2;
-        int i3;
-        sy9[] sy9VarArr = this.f13297f2;
-        ProfileActivity profileActivity = this.f13298g2;
-        if (tL_starGiftUnique != null) {
-            i = ((AbstractC1227e) profileActivity).currentAccount;
-            TL_stars.SavedStarGift m22156k = pta.m22117v(i, false).m22156k(tL_starGiftUnique.f50475id);
-            if (m22156k != null && d97.m5112e1().getInt("statusgiftpage", 0) < 2) {
-                d97.m5112e1().edit().putInt("statusgiftpage", d97.m5112e1().getInt("statusgiftpage", 0) + 1).apply();
-                Context context = getContext();
-                i2 = ((AbstractC1227e) profileActivity).currentAccount;
-                i3 = ((AbstractC1227e) profileActivity).currentAccount;
-                fra fraVar = new fra(context, i2, e7c.m6212h(i3).m6219e(), profileActivity.f53544A0, null);
-                fraVar.m7851i2(m22156k, null);
-                fraVar.m7862n2();
-                fraVar.show();
-                sy9 sy9Var = sy9VarArr[0];
-                if (sy9Var != null) {
-                    profileActivity.f53841k6 = null;
-                    sy9Var.dismiss();
-                    return;
+    @Override // p000.twe
+    /* renamed from: a */
+    public final void mo153a(Object obj) {
+        String m6527r;
+        byte b = this.f12795a;
+        ProfileActivity profileActivity = this.f12796b;
+        switch (b) {
+            case 0:
+                String str = (String) obj;
+                RectF rectF = ProfileActivity.f55423o7;
+                stc m13057d = profileActivity.getMessagesController().m25568E0().m13057d(str);
+                ioc m25713b2 = profileActivity.getMessagesController().m25713b2(Long.valueOf(profileActivity.f55690h1));
+                if (m13057d != null) {
+                    str = m13057d.title;
                 }
-                return;
-            }
-            TLRPC.TL_inputEmojiStatusCollectible tL_inputEmojiStatusCollectible = new TLRPC.TL_inputEmojiStatusCollectible();
-            tL_inputEmojiStatusCollectible.collectible_id = tL_starGiftUnique.f50475id;
-            emojiStatus = tL_inputEmojiStatusCollectible;
-            if (num != null) {
-                tL_inputEmojiStatusCollectible.flags |= 1;
-                tL_inputEmojiStatusCollectible.until = num.intValue();
-                emojiStatus = tL_inputEmojiStatusCollectible;
-            }
-        } else if (l == null) {
-            emojiStatus = new TLRPC.TL_emojiStatusEmpty();
-        } else {
-            TLRPC.TL_emojiStatus tL_emojiStatus = new TLRPC.TL_emojiStatus();
-            tL_emojiStatus.document_id = l.longValue();
-            emojiStatus = tL_emojiStatus;
-            if (num != null) {
-                tL_emojiStatus.flags |= 1;
-                tL_emojiStatus.until = num.intValue();
-                emojiStatus = tL_emojiStatus;
-            }
-        }
-        TLRPC.EmojiStatus emojiStatus2 = emojiStatus;
-        profileActivity.f53580F = tL_starGiftUnique != null ? Long.valueOf(tL_starGiftUnique.f50475id) : null;
-        d97 messagesController = profileActivity.getMessagesController();
-        TLRPC.Chat chat = profileActivity.f53583F2;
-        messagesController.m5428w5(chat == null ? 0L : -chat.f50260id, emojiStatus2, tL_starGiftUnique, null);
-        C0023am c0023am = profileActivity.f53588G;
-        if (c0023am != null) {
-            if (l != null) {
-                c0023am.m1188j(l.longValue(), true);
-            } else if (profileActivity.f53583F2 == null) {
-                c0023am.m1185g(profileActivity.m20171r2(), true);
-            } else {
-                c0023am.m1185g(null, true);
-            }
-            profileActivity.f53588G.m1191m(tL_starGiftUnique != null, true);
-        }
-        if (l != null) {
-            C0988kn c0988kn = profileActivity.f53785e0;
-            b29 b29Var = new b29();
-            long longValue = l.longValue();
-            b29Var.f4318g = longValue;
-            b29Var.f4319h = longValue;
-            c0988kn.m14243a(b29Var);
-        }
-        profileActivity.m20110W3();
-        profileActivity.m20116Y3();
-        sy9 sy9Var2 = sy9VarArr[0];
-        if (sy9Var2 != null) {
-            profileActivity.f53841k6 = null;
-            sy9Var2.dismiss();
+                if (m25713b2 == null || eve.m6525p(m25713b2) == null) {
+                    m6527r = eve.m6527r(m25713b2);
+                } else {
+                    m6527r = "@" + eve.m6525p(m25713b2);
+                }
+                q01.m24279b0(profileActivity).m24295L(R.raw.contact_check, x96.m31752a0(null, null, 2131754267, str), x96.m31752a0(null, null, 2131754266, m6527r), x96.m31732M0(2131754262, null), new n46(profileActivity, (byte) 7)).mo11281j();
+                break;
+            case 1:
+                View view = (View) obj;
+                RectF rectF2 = ProfileActivity.f55423o7;
+                if (view instanceof z4e) {
+                    z4e z4eVar = (z4e) view;
+                    z4eVar.f92329a.setLoading(profileActivity.f55818x5);
+                    z4eVar.f92330b.setLoading(profileActivity.f55818x5);
+                    break;
+                }
+                break;
+            case 2:
+                RectF rectF3 = ProfileActivity.f55423o7;
+                profileActivity.m21123S2((Boolean) obj);
+                break;
+            case 3:
+                View view2 = (View) obj;
+                RectF rectF4 = ProfileActivity.f55423o7;
+                if (view2 instanceof ie5) {
+                    ((ie5) view2).setTextColor(w7e.m30895u0(w7e.f81054F6, profileActivity.f55446D0));
+                } else if (view2 instanceof z4e) {
+                    ((z4e) view2).updateColors();
+                } else if (view2 instanceof p4e) {
+                    ((p4e) view2).updateColors();
+                } else if (view2 instanceof AbstractC1443q1) {
+                    ((AbstractC1443q1) view2).updateColors();
+                } else if (view2 instanceof jo7) {
+                    ((jo7) view2).getCheckBox().invalidate();
+                } else if (view2 instanceof ot8) {
+                    ot8 ot8Var = (ot8) view2;
+                    og2 og2Var = ot8Var.f57160r;
+                    int m8796M = AbstractC0361gm.m8796M(8.0f);
+                    int i = w7e.f81729i6;
+                    s7e s7eVar = ot8Var.f57152a;
+                    int m30884q1 = w7e.m30884q1(0.1f, w7e.m30895u0(i, s7eVar));
+                    int m30884q12 = w7e.m30884q1(0.22f, w7e.m30895u0(i, s7eVar));
+                    og2Var.setBackground(w7e.m30856h0(m8796M, m8796M, m8796M, m8796M, m30884q1, m30884q12, m30884q12));
+                    og2Var.setTextColor(w7e.m30895u0(i, s7eVar));
+                } else if (view2 instanceof ur8) {
+                    ((ur8) view2).updateColors();
+                }
+                uq8 uq8Var = profileActivity.f55653d;
+                profileActivity.f55626a.getClass();
+                uq8Var.mo92d(RecyclerView.m1267U(view2));
+                profileActivity.f55653d.getClass();
+                break;
+            default:
+                RectF rectF5 = ProfileActivity.f55423o7;
+                profileActivity.getClass();
+                ArrayList arrayList = new ArrayList(1);
+                arrayList.add((owb) obj);
+                profileActivity.showDialog(new lv3(profileActivity, profileActivity.getParentActivity(), profileActivity.f55446D0, arrayList));
+                break;
         }
     }
 }

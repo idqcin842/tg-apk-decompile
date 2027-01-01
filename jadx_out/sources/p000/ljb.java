@@ -1,39 +1,36 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class ljb implements Runnable {
+public final class ljb extends TLObject {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f39589a;
+    public static final /* synthetic */ int f40700a = 0;
+    public long admin_id;
+    public int invites_count;
+    public int revoked_invites_count;
 
-    /* renamed from: b */
-    public final /* synthetic */ njb f39590b;
-
-    /* renamed from: c */
-    public final /* synthetic */ mjb f39591c;
-
-    public /* synthetic */ ljb(njb njbVar, mjb mjbVar, byte b) {
-        this.f39589a = b;
-        this.f39590b = njbVar;
-        this.f39591c = mjbVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "chatAdminWithInvites";
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f39589a;
-        mjb mjbVar = this.f39591c;
-        njb njbVar = this.f39590b;
-        switch (b) {
-            case 0:
-                njbVar.m16558a(mjbVar);
-                break;
-            case 1:
-                njbVar.m16558a(mjbVar);
-                break;
-            default:
-                njbVar.m16558a(mjbVar);
-                break;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.admin_id = inputSerializedData.readInt64(z);
+        this.invites_count = inputSerializedData.readInt32(z);
+        this.revoked_invites_count = inputSerializedData.readInt32(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-219353309);
+        outputSerializedData.writeInt64(this.admin_id);
+        outputSerializedData.writeInt32(this.invites_count);
+        outputSerializedData.writeInt32(this.revoked_invites_count);
     }
 }

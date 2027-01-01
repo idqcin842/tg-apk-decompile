@@ -1,62 +1,43 @@
 package p000;
 
-import java.util.concurrent.Callable;
-import java.util.concurrent.RunnableFuture;
-import java.util.concurrent.locks.LockSupport;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class j2c extends oi4 implements RunnableFuture {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class j2c extends zzb {
+    public u6c boost_peer;
+    public int giveaway_msg_id;
+    public long stars;
+    public String transaction_id;
+    public boolean unclaimed;
 
-    /* renamed from: n */
-    public volatile i2c f32978n;
-
-    public j2c(Callable callable) {
-        this.f32978n = new i2c(this, callable);
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messageActionPrizeStars";
     }
 
-    @Override // p000.AbstractC1524s2
-    /* renamed from: d */
-    public final void mo3603d() {
-        i2c i2cVar;
-        Object obj = this.f65211a;
-        if ((obj instanceof C0341g2) && ((C0341g2) obj).f20179a && (i2cVar = this.f32978n) != null) {
-            RunnableC0334fw runnableC0334fw = i2c.f28741e;
-            RunnableC0334fw runnableC0334fw2 = i2c.f28740d;
-            Runnable runnable = (Runnable) i2cVar.get();
-            if (runnable instanceof Thread) {
-                bo5 bo5Var = new bo5(i2cVar);
-                bo5Var.m3100a(Thread.currentThread());
-                if (i2cVar.compareAndSet(runnable, bo5Var)) {
-                    try {
-                        ((Thread) runnable).interrupt();
-                    } finally {
-                        if (((Runnable) i2cVar.getAndSet(runnableC0334fw2)) == runnableC0334fw) {
-                            LockSupport.unpark((Thread) runnable);
-                        }
-                    }
-                }
-            }
-        }
-        this.f32978n = null;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.unclaimed = TLObject.hasFlag(readInt32, 1);
+        this.stars = inputSerializedData.readInt64(z);
+        this.transaction_id = inputSerializedData.readString(z);
+        this.boost_peer = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.giveaway_msg_id = inputSerializedData.readInt32(z);
     }
 
-    @Override // p000.AbstractC1524s2
-    /* renamed from: j */
-    public final String mo3604j() {
-        i2c i2cVar = this.f32978n;
-        if (i2cVar == null) {
-            return super.mo3604j();
-        }
-        return "task=[" + i2cVar + "]";
-    }
-
-    @Override // java.util.concurrent.RunnableFuture, java.lang.Runnable
-    public final void run() {
-        i2c i2cVar = this.f32978n;
-        if (i2cVar != null) {
-            i2cVar.run();
-        }
-        this.f32978n = null;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1341372510);
+        int flag = TLObject.setFlag(this.flags, 1, this.unclaimed);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeInt64(this.stars);
+        outputSerializedData.writeString(this.transaction_id);
+        this.boost_peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.giveaway_msg_id);
     }
 }

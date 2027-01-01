@@ -1,11 +1,25 @@
 package p000;
 
-import android.os.IInterface;
+import android.view.TextureView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public interface ph5 extends IInterface {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public abstract class ph5 extends TextureView {
+    @Override // android.view.View
+    public void invalidate() {
+        if (nh5.f47027c) {
+            nh5.f47026b.add(this);
+        } else {
+            super.invalidate();
+        }
+    }
 
-    /* renamed from: h */
-    public static final String f57138h = "android$support$v4$os$IResultReceiver".replace('$', '.');
+    @Override // android.view.View
+    public final void invalidate(int i, int i2, int i3, int i4) {
+        if (nh5.f47027c) {
+            nh5.f47026b.add(this);
+        } else {
+            super.invalidate(i, i2, i3, i4);
+        }
+    }
 }

@@ -1,118 +1,88 @@
 package p000;
 
-import java.nio.ShortBuffer;
-import org.telegram.messenger.video.AudioBufferConverter;
-import org.telegram.messenger.video.AudioConversions;
-import org.telegram.messenger.video.AudioDecoder;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class gq4 extends g10 {
+public abstract class gq4 extends e71 implements fq4, xv5 {
+    private final int arity;
+    private final int flags;
 
-    /* renamed from: b */
-    public final AudioDecoder f24692b;
-
-    /* renamed from: c */
-    public final AudioBufferConverter f24693c = new AudioBufferConverter();
-
-    /* renamed from: d */
-    public long f24694d;
-
-    /* renamed from: e */
-    public int f24695e;
-
-    /* renamed from: f */
-    public int f24696f;
-
-    /* renamed from: g */
-    public int f24697g;
-
-    /* renamed from: h */
-    public int f24698h;
-
-    /* renamed from: i */
-    public ShortBuffer f24699i;
-
-    /* renamed from: j */
-    public boolean f24700j;
-
-    public gq4(String str) {
-        this.f24692b = new AudioDecoder(str);
+    public gq4(int i, Object obj, Class cls, String str, String str2, int i2) {
+        super(obj, cls, str, str2, (i2 & 1) == 1);
+        this.arity = i;
+        this.flags = 0;
     }
 
-    @Override // p000.g10
-    /* renamed from: a */
-    public final short mo8131a() {
-        if (!this.f24700j) {
-            im4.m11831l("Audio input has no remaining value.");
-            return (short) 0;
+    @Override // p000.e71
+    public vv5 computeReflected() {
+        b79.f4369a.getClass();
+        return this;
+    }
+
+    public boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
         }
-        int i = this.f24696f;
-        if (i < this.f24695e) {
-            this.f24696f = i + 1;
-            return (short) 0;
+        if (obj instanceof gq4) {
+            gq4 gq4Var = (gq4) obj;
+            return getName().equals(gq4Var.getName()) && getSignature().equals(gq4Var.getSignature()) && this.flags == gq4Var.flags && this.arity == gq4Var.arity && xq5.m32173a(getBoundReceiver(), gq4Var.getBoundReceiver()) && xq5.m32173a(getOwner(), gq4Var.getOwner());
         }
-        m9767f();
-        ShortBuffer shortBuffer = this.f24699i;
-        short s = (shortBuffer == null || shortBuffer.remaining() <= 0) ? (short) 0 : this.f24699i.get();
-        m9767f();
-        ShortBuffer shortBuffer2 = this.f24699i;
-        if (shortBuffer2 != null && shortBuffer2.remaining() >= 1) {
-            return s;
+        if (obj instanceof xv5) {
+            return obj.equals(compute());
         }
-        this.f24700j = false;
-        return s;
+        return false;
     }
 
-    @Override // p000.g10
-    /* renamed from: b */
-    public final int mo8132b() {
-        return this.f24692b.getSampleRate();
+    @Override // p000.fq4
+    public int getArity() {
+        return this.arity;
     }
 
-    @Override // p000.g10
-    /* renamed from: c */
-    public final boolean mo8133c() {
-        return this.f24700j;
-    }
-
-    @Override // p000.g10
-    /* renamed from: d */
-    public final void mo8134d() {
-        this.f24699i = null;
-        this.f24700j = false;
-        AudioDecoder audioDecoder = this.f24692b;
-        audioDecoder.stop();
-        audioDecoder.release();
-    }
-
-    @Override // p000.g10
-    /* renamed from: e */
-    public final void mo8135e(int i, int i2) {
-        this.f24697g = i;
-        this.f24698h = i2;
-        this.f24700j = true;
-        this.f24692b.start();
-        this.f24695e = AudioConversions.usToShorts(this.f24694d, this.f24697g, this.f24698h);
-        this.f24696f = 0;
-    }
-
-    /* renamed from: f */
-    public final void m9767f() {
-        ShortBuffer shortBuffer = this.f24699i;
-        if (shortBuffer == null || shortBuffer.remaining() <= 0) {
-            AudioDecoder audioDecoder = this.f24692b;
-            AudioDecoder.DecodedBufferData decode = audioDecoder.decode();
-            if (decode.index < 0) {
-                this.f24699i = null;
-                return;
-            }
-            this.f24699i = this.f24693c.convert(decode.byteBuffer.asShortBuffer(), audioDecoder.getSampleRate(), audioDecoder.getChannelCount(), this.f24697g, this.f24698h);
-            audioDecoder.releaseOutputBuffer(decode.index);
+    @Override // p000.e71
+    public xv5 getReflected() {
+        vv5 compute = compute();
+        if (compute != this) {
+            return (xv5) compute;
         }
+        throw new iv2("Kotlin reflection implementation is not found at runtime. Make sure you have kotlin-reflect.jar in the classpath");
     }
 
-    public gq4(String str, int i) {
-        this.f24692b = new AudioDecoder(str, i);
+    public int hashCode() {
+        return getSignature().hashCode() + ((getName().hashCode() + (getOwner() == null ? 0 : getOwner().hashCode() * 31)) * 31);
+    }
+
+    @Override // p000.xv5
+    public boolean isExternal() {
+        return getReflected().isExternal();
+    }
+
+    @Override // p000.xv5
+    public boolean isInfix() {
+        return getReflected().isInfix();
+    }
+
+    @Override // p000.xv5
+    public boolean isInline() {
+        return getReflected().isInline();
+    }
+
+    @Override // p000.xv5
+    public boolean isOperator() {
+        return getReflected().isOperator();
+    }
+
+    @Override // p000.xv5
+    public boolean isSuspend() {
+        return getReflected().isSuspend();
+    }
+
+    public String toString() {
+        vv5 compute = compute();
+        if (compute != this) {
+            return compute.toString();
+        }
+        if ("<init>".equals(getName())) {
+            return "constructor (Kotlin reflection is not available)";
+        }
+        return "function " + getName() + " (Kotlin reflection is not available)";
     }
 }

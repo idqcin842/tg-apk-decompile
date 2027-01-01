@@ -1,40 +1,30 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class f2b implements Runnable {
+import org.telegram.tgnet.RequestDelegate;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class f2b implements RequestDelegate {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f17190a;
+    public final /* synthetic */ long f17046a;
 
     /* renamed from: b */
-    public final /* synthetic */ i2b f17191b;
+    public final /* synthetic */ twe f17047b;
 
-    public /* synthetic */ f2b(i2b i2bVar, byte b) {
-        this.f17190a = b;
-        this.f17191b = i2bVar;
+    /* renamed from: c */
+    public final /* synthetic */ u2b f17048c;
+
+    public f2b(u2b u2bVar, long j, twe tweVar) {
+        this.f17048c = u2bVar;
+        this.f17046a = j;
+        this.f17047b = tweVar;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f17190a;
-        i2b i2bVar = this.f17191b;
-        switch (b) {
-            case 0:
-                i2bVar.f28734u = false;
-                i2bVar.f28736w = true;
-                zk7.m32464f(i2bVar.f28716c).m32473k(zk7.f90517C5, i2bVar, Boolean.FALSE);
-                break;
-            case 1:
-                i2bVar.f28739z = false;
-                break;
-            case 2:
-                i2bVar.f28724k.clear();
-                i2bVar.m11291d(true);
-                break;
-            default:
-                zk7.m32464f(i2bVar.f28716c).m32473k(zk7.f90517C5, i2bVar);
-                break;
-        }
+    @Override // org.telegram.tgnet.RequestDelegate
+    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
+        AbstractC0361gm.m8909h3(new tz8((Object) this, (Object) tLObject, this.f17046a, (Object) this.f17047b, (byte) 12));
     }
 }

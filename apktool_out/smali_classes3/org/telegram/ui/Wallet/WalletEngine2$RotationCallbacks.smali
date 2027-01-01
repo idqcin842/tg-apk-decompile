@@ -1,6 +1,6 @@
 .class Lorg/telegram/ui/Wallet/WalletEngine2$RotationCallbacks;
 .super Lorg/telegram/ui/Wallet/WalletEngine2$SendCallbacks;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -15,23 +15,23 @@
 
 
 # instance fields
-.field private final onReplacement:Lo8c;
+.field private final onReplacement:Lmwe;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lo8c;"
+            "Lmwe;"
         }
     .end annotation
 .end field
 
 
 # direct methods
-.method public constructor <init>(Lo8c;Lo8c;)V
+.method public constructor <init>(Lmwe;Lmwe;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lo8c;",
-            "Lo8c;",
+            "Lmwe;",
+            "Lmwe;",
             ")V"
         }
     .end annotation
@@ -41,17 +41,17 @@
 
     .line 2
     .line 3
-    invoke-direct {v0, p1}, Lorg/telegram/ui/Wallet/i;-><init>(Lo8c;)V
+    invoke-direct {v0, p1}, Lorg/telegram/ui/Wallet/i;-><init>(Lmwe;)V
 
     .line 4
     .line 5
     .line 6
-    invoke-direct {p0, v0}, Lorg/telegram/ui/Wallet/WalletEngine2$SendCallbacks;-><init>(Lq8c;)V
+    invoke-direct {p0, v0}, Lorg/telegram/ui/Wallet/WalletEngine2$SendCallbacks;-><init>(Lowe;)V
 
     .line 7
     .line 8
     .line 9
-    iput-object p2, p0, Lorg/telegram/ui/Wallet/WalletEngine2$RotationCallbacks;->onReplacement:Lo8c;
+    iput-object p2, p0, Lorg/telegram/ui/Wallet/WalletEngine2$RotationCallbacks;->onReplacement:Lmwe;
 
     .line 10
     .line 11
@@ -73,11 +73,11 @@
     return-object p0
 .end method
 
-.method public static synthetic c(Lo8c;Lorg/telegram/ui/Wallet/WalletEngine2$SendPhase;Ljava/lang/String;Ljava/lang/String;)V
+.method public static synthetic c(Lmwe;Lorg/telegram/ui/Wallet/WalletEngine2$SendPhase;Ljava/lang/String;Ljava/lang/String;)V
     .locals 0
 
     .line 1
-    invoke-static {p0, p1, p2, p3}, Lorg/telegram/ui/Wallet/WalletEngine2$RotationCallbacks;->lambda$new$0(Lo8c;Lorg/telegram/ui/Wallet/WalletEngine2$SendPhase;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, p1, p2, p3}, Lorg/telegram/ui/Wallet/WalletEngine2$RotationCallbacks;->lambda$new$0(Lmwe;Lorg/telegram/ui/Wallet/WalletEngine2$SendPhase;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 2
     .line 3
@@ -85,11 +85,11 @@
     return-void
 .end method
 
-.method private static synthetic lambda$new$0(Lo8c;Lorg/telegram/ui/Wallet/WalletEngine2$SendPhase;Ljava/lang/String;Ljava/lang/String;)V
+.method private static synthetic lambda$new$0(Lmwe;Lorg/telegram/ui/Wallet/WalletEngine2$SendPhase;Ljava/lang/String;Ljava/lang/String;)V
     .locals 0
 
     .line 1
-    invoke-interface {p0, p1, p2}, Lo8c;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p0, p1, p2}, Lmwe;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 2
     .line 3
@@ -97,15 +97,15 @@
     return-void
 .end method
 
-.method private synthetic lambda$replacement$1([BLgz4;)V
+.method private synthetic lambda$replacement$1([BLx25;)V
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/Wallet/WalletEngine2$RotationCallbacks;->onReplacement:Lo8c;
+    iget-object p0, p0, Lorg/telegram/ui/Wallet/WalletEngine2$RotationCallbacks;->onReplacement:Lmwe;
 
     .line 2
     .line 3
-    invoke-interface {p0, p2, p1}, Lo8c;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p0, p2, p1}, Lmwe;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 4
     .line 5
@@ -117,24 +117,24 @@
     .locals 1
 
     .line 1
-    new-instance v0, Lgz4;
+    new-instance v0, Lx25;
 
     .line 2
     .line 3
-    invoke-direct {v0, p1}, Lgz4;-><init>([B)V
+    invoke-direct {v0, p1}, Lx25;-><init>([B)V
 
     .line 4
     .line 5
     .line 6
     :try_start_0
-    invoke-direct {p0, p2, v0}, Lorg/telegram/ui/Wallet/WalletEngine2$RotationCallbacks;->lambda$replacement$1([BLgz4;)V
+    invoke-direct {p0, p2, v0}, Lorg/telegram/ui/Wallet/WalletEngine2$RotationCallbacks;->lambda$replacement$1([BLx25;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 7
     .line 8
     .line 9
-    invoke-virtual {v0}, Lgz4;->close()V
+    invoke-virtual {v0}, Lx25;->close()V
 
     .line 10
     .line 11
@@ -149,7 +149,7 @@
     move-exception p0
 
     .line 15
-    invoke-virtual {v0}, Lgz4;->close()V
+    invoke-virtual {v0}, Lx25;->close()V
 
     .line 16
     .line 17
@@ -183,7 +183,7 @@
     .line 10
     .line 11
     .line 12
-    invoke-static {v1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v1}, Lgm;->h3(Ljava/lang/Runnable;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 

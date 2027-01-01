@@ -5,21 +5,21 @@ import java.util.function.Consumer;
 import p003j$.time.AbstractC0454a;
 import p003j$.util.Spliterator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.concurrent.f */
 /* loaded from: classes4.dex */
 public final class C0577f extends C0586o implements Spliterator {
 
     /* renamed from: i */
-    public final ConcurrentHashMap f32110i;
+    public final ConcurrentHashMap f32132i;
 
     /* renamed from: j */
-    public long f32111j;
+    public long f32133j;
 
     public C0577f(C0582k[] c0582kArr, int i, int i2, int i3, long j, ConcurrentHashMap concurrentHashMap) {
         super(c0582kArr, i, i2, i3);
-        this.f32110i = concurrentHashMap;
-        this.f32111j = j;
+        this.f32132i = concurrentHashMap;
+        this.f32133j = j;
     }
 
     @Override // p003j$.util.Spliterator
@@ -29,18 +29,18 @@ public final class C0577f extends C0586o implements Spliterator {
 
     @Override // p003j$.util.Spliterator
     public final long estimateSize() {
-        return this.f32111j;
+        return this.f32133j;
     }
 
     @Override // p003j$.util.Spliterator
     public final void forEachRemaining(Consumer consumer) {
         consumer.getClass();
         while (true) {
-            C0582k m12626a = m12626a();
-            if (m12626a == null) {
+            C0582k m12574a = m12574a();
+            if (m12574a == null) {
                 return;
             } else {
-                consumer.m12768x(new C0581j(m12626a.f32120b, m12626a.f32121c, this.f32110i));
+                consumer.m12716x(new C0581j(m12574a.f32142b, m12574a.f32143c, this.f32132i));
             }
         }
     }
@@ -52,37 +52,37 @@ public final class C0577f extends C0586o implements Spliterator {
 
     @Override // p003j$.util.Spliterator
     public final /* synthetic */ long getExactSizeIfKnown() {
-        return AbstractC0454a.m12423m(this);
+        return AbstractC0454a.m12371m(this);
     }
 
     @Override // p003j$.util.Spliterator
     public final /* synthetic */ boolean hasCharacteristics(int i) {
-        return AbstractC0454a.m12425o(this, i);
+        return AbstractC0454a.m12373o(this, i);
     }
 
     @Override // p003j$.util.Spliterator
     public final boolean tryAdvance(Consumer consumer) {
         consumer.getClass();
-        C0582k m12626a = m12626a();
-        if (m12626a == null) {
+        C0582k m12574a = m12574a();
+        if (m12574a == null) {
             return false;
         }
-        consumer.m12768x(new C0581j(m12626a.f32120b, m12626a.f32121c, this.f32110i));
+        consumer.m12716x(new C0581j(m12574a.f32142b, m12574a.f32143c, this.f32132i));
         return true;
     }
 
     @Override // p003j$.util.Spliterator
     public final Spliterator trySplit() {
-        int i = this.f32132f;
-        int i2 = this.f32133g;
+        int i = this.f32154f;
+        int i2 = this.f32155g;
         int i3 = (i + i2) >>> 1;
         if (i3 <= i) {
             return null;
         }
-        C0582k[] c0582kArr = this.f32127a;
-        this.f32133g = i3;
-        long j = this.f32111j >>> 1;
-        this.f32111j = j;
-        return new C0577f(c0582kArr, this.f32134h, i3, i2, j, this.f32110i);
+        C0582k[] c0582kArr = this.f32149a;
+        this.f32155g = i3;
+        long j = this.f32133j >>> 1;
+        this.f32133j = j;
+        return new C0577f(c0582kArr, this.f32156h, i3, i2, j, this.f32132i);
     }
 }

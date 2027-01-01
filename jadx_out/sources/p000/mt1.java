@@ -1,88 +1,65 @@
 package p000;
 
-import android.util.Property;
+import android.app.Activity;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import org.telegram.messenger.web.R;
 import org.telegram.p006ui.Components.ChatActivityEnterView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class mt1 extends Property {
+public final class mt1 extends ew1 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f43327a;
-
-    /* renamed from: b */
-    public final /* synthetic */ ChatActivityEnterView f43328b;
+    /* renamed from: J */
+    public final /* synthetic */ ChatActivityEnterView f44950J;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public mt1(ChatActivityEnterView chatActivityEnterView, byte b) {
-        super(Float.class, "attach_scale");
-        this.f43327a = b;
-        switch (b) {
-            case 1:
-                this.f43328b = chatActivityEnterView;
-                super(Float.class, "emoji_button_alpha");
-                break;
-            case 2:
-                this.f43328b = chatActivityEnterView;
-                super(Float.class, "attach_layout_translation_x");
-                break;
-            case 3:
-                this.f43328b = chatActivityEnterView;
-                super(Float.class, "message_text_translation_x");
-                break;
-            case 4:
-                this.f43328b = chatActivityEnterView;
-                super(Float.class, "emoji_button_scale");
-                break;
-            default:
-                this.f43328b = chatActivityEnterView;
-                break;
-        }
+    public mt1(ChatActivityEnterView chatActivityEnterView, Activity activity) {
+        super(activity);
+        this.f44950J = chatActivityEnterView;
     }
 
-    @Override // android.util.Property
-    public final Object get(Object obj) {
-        byte b = this.f43327a;
-        ChatActivityEnterView chatActivityEnterView = this.f43328b;
-        switch (b) {
-            case 0:
-                return Float.valueOf(chatActivityEnterView.f50945F);
-            case 1:
-                return Float.valueOf(chatActivityEnterView.f51237n);
-            case 2:
-                return Float.valueOf(chatActivityEnterView.f51330y);
-            case 3:
-                return Float.valueOf(chatActivityEnterView.f50963H);
-            default:
-                return Float.valueOf(chatActivityEnterView.f51188h);
+    @Override // p000.ew1, android.widget.ImageView, android.view.View
+    public final void onDraw(Canvas canvas) {
+        ChatActivityEnterView chatActivityEnterView = this.f44950J;
+        Paint paint = chatActivityEnterView.f52641I2;
+        float[] fArr = chatActivityEnterView.f52878f7;
+        float[] fArr2 = chatActivityEnterView.f52867e7;
+        float f = ChatActivityEnterView.f52557s9;
+        if (!chatActivityEnterView.m19988t0()) {
+            super.onDraw(canvas);
+            if (getTag() == null || chatActivityEnterView.f52894h2 == null || chatActivityEnterView.f52817a1 || this.f16500x || dq6.m5214e0(chatActivityEnterView.f52758U).f13008y0[0].isEmpty() || paint == null) {
+                return;
+            }
+            canvas.drawCircle(AbstractC0361gm.m8796M(9.0f) + (getWidth() / 2), (getHeight() / 2) - AbstractC0361gm.m8796M(8.0f), AbstractC0361gm.m8796M(5.0f), paint);
+            return;
         }
-    }
-
-    @Override // android.util.Property
-    public final void set(Object obj, Object obj2) {
-        byte b = this.f43327a;
-        ChatActivityEnterView chatActivityEnterView = this.f43328b;
-        switch (b) {
-            case 0:
-                chatActivityEnterView.f50945F = ((Float) obj2).floatValue();
-                chatActivityEnterView.m19026q2();
-                break;
-            case 1:
-                chatActivityEnterView.f51237n = ((Float) obj2).floatValue();
-                chatActivityEnterView.m19045v2();
-                break;
-            case 2:
-                chatActivityEnterView.f51330y = ((Float) obj2).floatValue();
-                chatActivityEnterView.m19026q2();
-                break;
-            case 3:
-                chatActivityEnterView.f50963H = ((Float) obj2).floatValue();
-                chatActivityEnterView.m19060z2();
-                break;
-            default:
-                chatActivityEnterView.f51188h = ((Float) obj2).floatValue();
-                chatActivityEnterView.m19045v2();
-                break;
+        if (chatActivityEnterView.f52856d7 == null) {
+            u09 u09Var = new u09(R.raw.chat_audio_record_delete_outline, AbstractC0361gm.m8796M(28.0f), AbstractC0361gm.m8796M(28.0f), false, null);
+            chatActivityEnterView.f52856d7 = u09Var;
+            u09Var.m28417F(true);
+            chatActivityEnterView.f52856d7.f73949q0 = false;
+            int m19856M0 = chatActivityEnterView.m19856M0(w7e.f81293Pf);
+            u09 u09Var2 = chatActivityEnterView.f52856d7;
+            u09Var2.f73932d0 = true;
+            u09Var2.m28424M(m19856M0, "Cup Grey");
+            chatActivityEnterView.f52856d7.m28424M(m19856M0, "Box_Grey 2");
+            chatActivityEnterView.f52856d7.m28424M(m19856M0, "Box Grey");
+            chatActivityEnterView.f52856d7.m28434j();
+            chatActivityEnterView.f52856d7.m28425N(this);
+            chatActivityEnterView.f52856d7.m28427P(true, 0.0f);
         }
+        u09 u09Var3 = chatActivityEnterView.f52856d7;
+        float width = getWidth() / 2.0f;
+        float height = getHeight() / 2.0f;
+        float scaleX = getScaleX() != 0.0f ? getScaleX() : 1.0f;
+        float scaleY = getScaleY() != 0.0f ? getScaleY() : 1.0f;
+        if (chatActivityEnterView.m19960n0(chatActivityEnterView.f52851d2, fArr2) && chatActivityEnterView.m19960n0(this, fArr)) {
+            width = tc1.m27715x(fArr2[0], fArr[0], scaleX, width);
+        }
+        float m8796M = AbstractC0361gm.m8796M(14.0f) / scaleX;
+        float m8796M2 = AbstractC0361gm.m8796M(14.0f) / scaleY;
+        u09Var3.setBounds(Math.round(width - m8796M), Math.round(height - m8796M2), Math.round(width + m8796M), Math.round(height + m8796M2));
+        u09Var3.draw(canvas);
     }
 }

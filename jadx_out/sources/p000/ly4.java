@@ -1,42 +1,23 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.graphics.Canvas;
+import android.graphics.RectF;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final /* synthetic */ class ly4 implements Runnable {
-
+public interface ly4 {
     /* renamed from: a */
-    public final /* synthetic */ byte f40727a;
+    int mo12202a();
 
-    /* renamed from: b */
-    public final /* synthetic */ o8c f40728b;
+    /* renamed from: d */
+    void mo12203d(float f, float f2, int i, Canvas canvas, RectF rectF);
 
-    /* renamed from: c */
-    public final /* synthetic */ Exception f40729c;
+    /* renamed from: e */
+    int mo12204e();
 
-    public /* synthetic */ ly4(o8c o8cVar, Exception exc, byte b) {
-        this.f40727a = b;
-        this.f40728b = o8cVar;
-        this.f40729c = exc;
-    }
+    /* renamed from: f */
+    int mo12205f();
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f40727a;
-        Exception exc = this.f40729c;
-        o8c o8cVar = this.f40728b;
-        switch (b) {
-            case 0:
-                o8cVar.mo1633a(null, exc.getMessage() != null ? exc.getMessage() : "NULL_ERROR");
-                break;
-            case 1:
-                o8cVar.mo1633a(null, exc.getMessage() != null ? exc.getMessage() : "NULL_ERROR");
-                break;
-            case 2:
-                o8cVar.mo1633a(null, exc.getMessage());
-                break;
-            default:
-                o8cVar.mo1633a(null, exc.getMessage());
-                break;
-        }
-    }
+    /* renamed from: g */
+    boolean mo12206g();
 }

@@ -1,39 +1,28 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class qpd extends l2e {
-    private static final qpd zzb;
-    private int zzd;
-    private uqd zze;
-    private uqd zzf;
-    private int zzg;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-    static {
-        qpd qpdVar = new qpd();
-        zzb = qpdVar;
-        l2e.m14582k(qpd.class, qpdVar);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class qpd extends TLMethod {
+    public String hash;
+
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return kzc.m14997a(inputSerializedData, i, z);
     }
 
-    @Override // p000.l2e
-    /* renamed from: d */
-    public final Object mo3204d(int i) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
-        }
-        if (i2 == 2) {
-            return new ibe(zzb, "\u0004\u0003\u0000\u0001\u0001\u0003\u0003\u0000\u0000\u0000\u0001ဉ\u0000\u0002ဉ\u0001\u0003᠌\u0002", new Object[]{"zzd", "zze", "zzf", "zzg", frd.f19502b});
-        }
-        if (i2 == 3) {
-            return new qpd();
-        }
-        if (i2 == 4) {
-            return new lpd(zzb);
-        }
-        if (i2 == 5) {
-            return zzb;
-        }
-        throw null;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.importChatInvite";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-560905362);
+        outputSerializedData.writeString(this.hash);
     }
 }

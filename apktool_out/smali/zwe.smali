@@ -1,35 +1,55 @@
 .class public final Lzwe;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super La4;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lzwe;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # instance fields
-.field public final a:Ljava/lang/String;
+.field public final a:I
 
-.field public final b:Ljava/lang/String;
+.field public final b:S
 
-.field public final c:Ljava/lang/String;
-
-.field public final d:Ljava/lang/String;
-
-.field public final e:Loff;
-
-.field public final f:Ljava/lang/String;
-
-.field public final g:Ljava/lang/Boolean;
-
-.field public final h:Ljava/lang/Boolean;
-
-.field public final i:Ljava/lang/Boolean;
-
-.field public final j:Ljava/lang/Integer;
-
-.field public final k:Ljava/lang/Integer;
+.field public final c:S
 
 
 # direct methods
-.method public synthetic constructor <init>(Lbte;)V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, Ltzf;
+
+    .line 2
+    .line 3
+    const/16 v1, 0x17
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ltzf;-><init>(B)V
+
+    .line 6
+    .line 7
+    .line 8
+    sput-object v0, Lzwe;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+.method public constructor <init>(ISS)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -37,97 +57,245 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p1, Lbte;->a:Ljava/lang/String;
+    iput p1, p0, Lzwe;->a:I
 
     .line 5
     .line 6
-    iput-object v0, p0, Lzwe;->a:Ljava/lang/String;
+    iput-short p2, p0, Lzwe;->b:S
 
     .line 7
     .line 8
-    iget-object v0, p1, Lbte;->b:Ljava/lang/String;
+    iput-short p3, p0, Lzwe;->c:S
 
     .line 9
     .line 10
-    iput-object v0, p0, Lzwe;->b:Ljava/lang/String;
+    return-void
+.end method
 
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 3
+
+    .line 1
+    instance-of v0, p1, Lzwe;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    if-nez v0, :cond_0
+
+    .line 5
+    .line 6
+    return v1
+
+    .line 7
+    :cond_0
+    check-cast p1, Lzwe;
+
+    .line 8
+    .line 9
+    iget v0, p0, Lzwe;->a:I
+
+    .line 10
+    .line 11
+    iget v2, p1, Lzwe;->a:I
+
+    .line 12
+    .line 13
+    if-ne v0, v2, :cond_1
+
+    .line 14
+    .line 15
+    iget-short v0, p0, Lzwe;->b:S
+
+    .line 16
+    .line 17
+    iget-short v2, p1, Lzwe;->b:S
+
+    .line 18
+    .line 19
+    if-ne v0, v2, :cond_1
+
+    .line 20
+    .line 21
+    iget-short p0, p0, Lzwe;->c:S
+
+    .line 22
+    .line 23
+    iget-short p1, p1, Lzwe;->c:S
+
+    .line 24
+    .line 25
+    if-ne p0, p1, :cond_1
+
+    .line 26
+    .line 27
+    const/4 p0, 0x1
+
+    .line 28
+    return p0
+
+    .line 29
+    :cond_1
+    return v1
+.end method
+
+.method public final hashCode()I
+    .locals 4
+
+    .line 1
+    iget v0, p0, Lzwe;->a:I
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    iget-short v1, p0, Lzwe;->b:S
+
+    .line 8
+    .line 9
+    invoke-static {v1}, Ljava/lang/Short;->valueOf(S)Ljava/lang/Short;
+
+    .line 10
     .line 11
     .line 12
-    iget-object v0, p1, Lbte;->c:Ljava/lang/String;
+    move-result-object v1
 
     .line 13
+    iget-short p0, p0, Lzwe;->c:S
+
     .line 14
-    iput-object v0, p0, Lzwe;->c:Ljava/lang/String;
-
     .line 15
-    .line 16
-    iget-object v0, p1, Lbte;->d:Ljava/lang/String;
+    invoke-static {p0}, Ljava/lang/Short;->valueOf(S)Ljava/lang/Short;
 
+    .line 16
     .line 17
     .line 18
-    iput-object v0, p0, Lzwe;->d:Ljava/lang/String;
+    move-result-object p0
 
     .line 19
+    const/4 v2, 0x3
+
     .line 20
-    iget-object v0, p1, Lbte;->k:Ljava/util/AbstractCollection;
+    new-array v2, v2, [Ljava/lang/Object;
 
     .line 21
     .line 22
-    check-cast v0, Loff;
+    const/4 v3, 0x0
 
     .line 23
-    .line 24
-    iput-object v0, p0, Lzwe;->e:Loff;
+    aput-object v0, v2, v3
 
+    .line 24
     .line 25
+    const/4 v0, 0x1
+
     .line 26
-    iget-object v0, p1, Lbte;->e:Ljava/lang/String;
+    aput-object v1, v2, v0
 
     .line 27
     .line 28
-    iput-object v0, p0, Lzwe;->f:Ljava/lang/String;
+    const/4 v0, 0x2
 
     .line 29
+    aput-object p0, v2, v0
+
     .line 30
-    iget-object v0, p1, Lbte;->f:Ljava/lang/Boolean;
+    .line 31
+    invoke-static {v2}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
+
+    .line 32
+    .line 33
+    .line 34
+    move-result p0
+
+    .line 35
+    return p0
+.end method
+
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 2
+
+    .line 1
+    const/16 p2, 0x4f45
+
+    .line 2
+    .line 3
+    invoke-static {p1, p2}, Lkjh;->r(Landroid/os/Parcel;I)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p2
+
+    .line 7
+    const/4 v0, 0x1
+
+    .line 8
+    const/4 v1, 0x4
+
+    .line 9
+    invoke-static {p1, v0, v1}, Lkjh;->q(Landroid/os/Parcel;II)V
+
+    .line 10
+    .line 11
+    .line 12
+    iget v0, p0, Lzwe;->a:I
+
+    .line 13
+    .line 14
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 15
+    .line 16
+    .line 17
+    const/4 v0, 0x2
+
+    .line 18
+    invoke-static {p1, v0, v1}, Lkjh;->q(Landroid/os/Parcel;II)V
+
+    .line 19
+    .line 20
+    .line 21
+    iget-short v0, p0, Lzwe;->b:S
+
+    .line 22
+    .line 23
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 24
+    .line 25
+    .line 26
+    const/4 v0, 0x3
+
+    .line 27
+    invoke-static {p1, v0, v1}, Lkjh;->q(Landroid/os/Parcel;II)V
+
+    .line 28
+    .line 29
+    .line 30
+    iget-short p0, p0, Lzwe;->c:S
 
     .line 31
     .line 32
-    iput-object v0, p0, Lzwe;->g:Ljava/lang/Boolean;
+    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
 
     .line 33
     .line 34
-    iget-object v0, p1, Lbte;->g:Ljava/lang/Boolean;
-
     .line 35
-    .line 36
-    iput-object v0, p0, Lzwe;->h:Ljava/lang/Boolean;
+    invoke-static {p1, p2}, Lkjh;->s(Landroid/os/Parcel;I)V
 
+    .line 36
     .line 37
     .line 38
-    iget-object v0, p1, Lbte;->h:Ljava/lang/Boolean;
-
-    .line 39
-    .line 40
-    iput-object v0, p0, Lzwe;->i:Ljava/lang/Boolean;
-
-    .line 41
-    .line 42
-    iget-object v0, p1, Lbte;->i:Ljava/lang/Integer;
-
-    .line 43
-    .line 44
-    iput-object v0, p0, Lzwe;->j:Ljava/lang/Integer;
-
-    .line 45
-    .line 46
-    iget-object p1, p1, Lbte;->j:Ljava/lang/Integer;
-
-    .line 47
-    .line 48
-    iput-object p1, p0, Lzwe;->k:Ljava/lang/Integer;
-
-    .line 49
-    .line 50
     return-void
 .end method

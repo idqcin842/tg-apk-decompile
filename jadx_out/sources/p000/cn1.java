@@ -1,38 +1,74 @@
 package p000;
 
-import android.app.Activity;
-import android.view.KeyEvent;
-import android.view.View;
-import android.widget.FrameLayout;
-import org.telegram.tgnet.TLObject;
+import android.text.style.CharacterStyle;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class cn1 extends FrameLayout {
+public final class cn1 extends ay0 {
 
-    /* renamed from: a */
-    public final /* synthetic */ vr1 f9119a;
+    /* renamed from: d */
+    public final /* synthetic */ byte f8968d;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public cn1(vr1 vr1Var, Activity activity) {
-        super(activity);
-        this.f9119a = vr1Var;
+    /* renamed from: e */
+    public final /* synthetic */ int f8969e;
+
+    /* renamed from: f */
+    public final /* synthetic */ g92 f8970f;
+
+    /* renamed from: g */
+    public final /* synthetic */ pr1 f8971g;
+
+    /* renamed from: h */
+    public final /* synthetic */ Object f8972h;
+
+    public /* synthetic */ cn1(pr1 pr1Var, int i, Object obj, g92 g92Var, byte b) {
+        this.f8968d = b;
+        this.f8971g = pr1Var;
+        this.f8969e = i;
+        this.f8972h = obj;
+        this.f8970f = g92Var;
     }
 
-    @Override // android.view.ViewGroup, android.view.View
-    public final boolean dispatchKeyEvent(KeyEvent keyEvent) {
-        if (keyEvent.getKeyCode() == 4 && keyEvent.getRepeatCount() == 0) {
-            this.f9119a.m28136M5(true);
+    @Override // p000.ay0
+    /* renamed from: c */
+    public final void mo1744c(boolean z) {
+        switch (this.f8968d) {
+            case 0:
+                if (!z) {
+                    AbstractC0361gm.m8914i3(new RunnableC1569te((Object) this, this.f8969e, (byte) 15), 240L);
+                    break;
+                }
+                break;
+            default:
+                if (!z) {
+                    AbstractC0361gm.m8914i3(new RunnableC1569te((Object) this, this.f8969e, (byte) 18), 240L);
+                    break;
+                }
+                break;
         }
-        return super.dispatchKeyEvent(keyEvent);
     }
 
-    @Override // android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        int min = Math.min(View.MeasureSpec.getSize(i2), AbstractC1097nl.m16645M(300.0f));
-        if (min == 0) {
-            min = AbstractC1097nl.m16645M(300.0f);
+    @Override // p000.ay0
+    /* renamed from: d */
+    public final void mo1745d() {
+        byte b = this.f8968d;
+        g92 g92Var = this.f8970f;
+        Object obj = this.f8972h;
+        int i = this.f8969e;
+        pr1 pr1Var = this.f8971g;
+        switch (b) {
+            case 0:
+                pr1Var.f60195Gc = i;
+                pr1Var.f60210Hc = 1;
+                pr1Var.f60225Ic = (CharacterStyle) obj;
+                g92Var.invalidate();
+                break;
+            default:
+                pr1Var.f60195Gc = i;
+                pr1Var.f60210Hc = 3;
+                pr1Var.f60240Jc = (String) obj;
+                g92Var.invalidate();
+                break;
         }
-        super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(min, TLObject.FLAG_31));
     }
 }

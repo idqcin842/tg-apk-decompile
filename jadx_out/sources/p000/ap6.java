@@ -1,29 +1,39 @@
 package p000;
 
-import android.net.Uri;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class ap6 {
+public final /* synthetic */ class ap6 implements twe {
 
     /* renamed from: a */
-    public Uri f3133a;
+    public final /* synthetic */ byte f2937a;
 
     /* renamed from: b */
-    public String f3134b;
+    public final /* synthetic */ dq6 f2938b;
 
     /* renamed from: c */
-    public String f3135c;
+    public final /* synthetic */ TLRPC.StickerSet f2939c;
 
-    /* renamed from: d */
-    public int f3136d;
+    public /* synthetic */ ap6(dq6 dq6Var, TLRPC.StickerSet stickerSet, byte b) {
+        this.f2937a = b;
+        this.f2938b = dq6Var;
+        this.f2939c = stickerSet;
+    }
 
-    /* renamed from: e */
-    public int f3137e;
-
-    /* renamed from: f */
-    public String f3138f;
-
-    /* renamed from: g */
-    public String f3139g;
+    @Override // p000.twe
+    /* renamed from: a */
+    public final void mo153a(Object obj) {
+        byte b = this.f2937a;
+        TLRPC.StickerSet stickerSet = this.f2939c;
+        dq6 dq6Var = this.f2938b;
+        switch (b) {
+            case 0:
+                dq6Var.m5327i1(stickerSet.f52128id, false);
+                break;
+            default:
+                dq6Var.m5330j1(stickerSet.f52128id, false);
+                break;
+        }
+    }
 }

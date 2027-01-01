@@ -1,40 +1,36 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class kud extends fvd {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: d */
-    public final int f37802d;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class kud extends TLMethod {
+    private int flags;
+    public ctb invoice;
+    public mmb theme_params;
 
-    public kud(int i, byte[] bArr) {
-        super(bArr);
-        fvd.m8016k(0, i, bArr.length);
-        this.f37802d = i;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (q3d) TLObject.TLdeserialize("payments.PaymentForm", i != -1610250415 ? i != -1272590367 ? i != 2079764828 ? null : new t3d() : new s3d() : new r3d(), inputSerializedData, i, z);
     }
 
-    @Override // p000.fvd
-    /* renamed from: h */
-    public final byte mo8018h(int i) {
-        int i2 = this.f37802d;
-        if (((i2 - (i + 1)) | i) >= 0) {
-            return this.f19845b[i];
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "payments.getPaymentForm";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(924093883);
+        int flag = TLObject.setFlag(this.flags, 1, this.theme_params != null);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        this.invoice.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.theme_params.serializeToStream(outputSerializedData);
         }
-        if (i < 0) {
-            throw new ArrayIndexOutOfBoundsException(ug9.m26550j(i, "Index < 0: "));
-        }
-        throw new ArrayIndexOutOfBoundsException(AbstractC1442pw.m22207j(i, i2, "Index > length: ", ", "));
-    }
-
-    @Override // p000.fvd
-    /* renamed from: i */
-    public final byte mo8019i(int i) {
-        return this.f19845b[i];
-    }
-
-    @Override // p000.fvd
-    /* renamed from: j */
-    public final int mo8020j() {
-        return this.f37802d;
     }
 }

@@ -1,74 +1,70 @@
 package p000;
 
-import android.content.Context;
-import android.text.TextUtils;
-import android.view.View;
-import android.widget.FrameLayout;
-import android.widget.TextView;
-import org.telegram.messenger.web.R;
-import org.telegram.tgnet.p005tl.TL_account;
+import android.view.GestureDetector;
+import android.view.MotionEvent;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class zw7 extends f4c {
+public final class zw7 extends GestureDetector.SimpleOnGestureListener {
+
+    /* renamed from: a */
+    public float f94428a;
 
     /* renamed from: b */
-    public static final /* synthetic */ int f91584b = 0;
+    public boolean f94429b;
 
-    static {
-        f4c.m7194h(new zw7());
-    }
+    /* renamed from: c */
+    public float f94430c;
 
-    @Override // p000.f4c
-    /* renamed from: b */
-    public final void mo477b(View view, g4c g4cVar, boolean z, p5c p5cVar, u5c u5cVar) {
-        ax7 ax7Var = (ax7) view;
-        TL_account.Passkey passkey = (TL_account.Passkey) g4cVar.f20489H;
-        View.OnClickListener onClickListener = g4cVar.f20486E;
-        ckb ckbVar = ax7Var.f3882d;
-        FrameLayout frameLayout = ax7Var.f3883e;
-        qb0 qb0Var = ax7Var.f3884f;
-        ax7Var.f3889w = passkey.f50443id;
-        long j = passkey.software_emoji_id;
-        if (j != 0) {
-            qb0Var.setAnimatedEmojiDrawable(C0135cm.m4228m(ax7Var.f3881c, j, null, 3));
-            frameLayout.setBackground(null);
-            qb0Var.setColorFilter(null);
-            ax7Var.f3879a = false;
-            qb0Var.setScaleX(1.0f);
-            qb0Var.setScaleY(1.0f);
-        } else {
-            int m16645M = AbstractC1097nl.m16645M(4.0f);
-            int i = gkb.f23207G6;
-            elb.m6672A(frameLayout, gkb.m9590b0(m16645M, gkb.m9639r1(0.04f, gkb.m9653w0(i, ckbVar))), elb.m6681J(0.04f, i), ckbVar);
-            ax7Var.m1988a();
-            qb0Var.setImageResource(R.drawable.msg2_permissions);
-            qb0Var.setScaleX(0.666f);
-            qb0Var.setScaleY(0.666f);
-            qb0Var.setAnimatedEmojiDrawable(null);
-        }
-        boolean isEmpty = TextUtils.isEmpty(passkey.name);
-        TextView textView = ax7Var.f3885h;
-        if (isEmpty) {
-            textView.setText(s76.m24195M0(2131747303, null));
-        } else {
-            textView.setText(passkey.name);
-        }
-        int i2 = passkey.last_usage_date;
-        TextView textView2 = ax7Var.f3886n;
-        if (i2 != 0) {
-            textView2.setText(s76.m24215a0(null, null, 2131747309, s76.m24239x(i2, false)));
-        } else {
-            textView2.setText(s76.m24215a0(null, null, 2131747322, s76.m24239x(passkey.date, false)));
-        }
-        ax7Var.f3887r.setOnClickListener(onClickListener);
-        ax7Var.f3888s = z;
-        ax7Var.setWillNotDraw(!z);
-    }
-
-    @Override // p000.f4c
     /* renamed from: d */
-    public final View mo479d(Context context, h49 h49Var, int i, ckb ckbVar) {
-        return new ax7(i, ckbVar, context);
+    public final /* synthetic */ bx7 f94431d;
+
+    public zw7(bx7 bx7Var) {
+        this.f94431d = bx7Var;
+    }
+
+    @Override // android.view.GestureDetector.SimpleOnGestureListener, android.view.GestureDetector.OnGestureListener
+    public final boolean onDown(MotionEvent motionEvent) {
+        bx7 bx7Var = this.f94431d;
+        boolean contains = bx7Var.f6741e.contains(motionEvent.getX(), motionEvent.getY());
+        if (bx7Var.f6742f != contains) {
+            bx7Var.f6742f = contains;
+            bx7Var.invalidate();
+            if (contains) {
+                ax7 ax7Var = bx7Var.f6736O;
+                this.f94428a = ax7Var != null ? ax7Var.get() : bx7Var.f6733L.f15238c;
+                this.f94429b = false;
+            }
+        }
+        return bx7Var.f6742f;
+    }
+
+    @Override // android.view.GestureDetector.SimpleOnGestureListener, android.view.GestureDetector.OnGestureListener
+    public final boolean onScroll(MotionEvent motionEvent, MotionEvent motionEvent2, float f, float f2) {
+        bx7 bx7Var = this.f94431d;
+        if (bx7Var.f6742f) {
+            if (!this.f94429b) {
+                this.f94430c = motionEvent.getY() - motionEvent2.getY();
+                this.f94429b = true;
+            }
+            float f3 = this.f94428a;
+            float y = ((motionEvent.getY() - motionEvent2.getY()) - this.f94430c) / bx7Var.f6741e.height();
+            float f4 = bx7Var.f6732K;
+            float f5 = bx7Var.f6731J;
+            float m8376a = geh.m8376a(hb4.m10316A(f4, f5, y, f3), f5, f4);
+            ax7 ax7Var = bx7Var.f6736O;
+            if (ax7Var != null) {
+                ax7Var.mo1738a1(m8376a);
+            } else {
+                bx7Var.f6733L.f15238c = m8376a;
+            }
+            bx7Var.f6748x.m15744f(true, m8376a);
+            Runnable runnable = bx7Var.f6734M;
+            if (runnable != null) {
+                runnable.run();
+            }
+            bx7Var.invalidate();
+        }
+        return bx7Var.f6742f;
     }
 }

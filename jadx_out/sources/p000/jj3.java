@@ -1,38 +1,32 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.p006ui.Dictation.DictationAsr;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class jj3 implements Runnable {
+public final class jj3 implements kj3 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f34314a;
+    public long f34333a;
 
-    /* renamed from: b */
-    public final /* synthetic */ rj3 f34315b;
-
-    public /* synthetic */ jj3(rj3 rj3Var, byte b) {
-        this.f34314a = b;
-        this.f34315b = rj3Var;
+    @Override // p000.kj3
+    /* renamed from: c */
+    public final int mo10062c(int i, int i2, float[] fArr) {
+        int nativeDecodeRead;
+        long j = this.f34333a;
+        if (j == 0) {
+            return 0;
+        }
+        nativeDecodeRead = DictationAsr.nativeDecodeRead(j, fArr, i, i2);
+        return Math.max(0, nativeDecodeRead);
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f34314a;
-        rj3 rj3Var = this.f34315b;
-        switch (b) {
-            case 0:
-                rj3Var.f63355h = true;
-                rj3Var.m23545d(null);
-                break;
-            case 1:
-                rj3Var.m23545d(null);
-                break;
-            case 2:
-                rj3Var.m23545d(null);
-                break;
-            default:
-                rj3Var.m23547f(2, "I recorded it this morning on my way to the office.");
-                break;
+    @Override // java.lang.AutoCloseable
+    public final synchronized void close() {
+        long j = this.f34333a;
+        if (j != 0) {
+            DictationAsr.nativeDecodeClose(j);
+            this.f34333a = 0L;
         }
     }
 }

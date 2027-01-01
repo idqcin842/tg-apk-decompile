@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll_layer223;
 .super Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -37,38 +37,46 @@
     .locals 1
 
     .line 1
-    invoke-static {p1, p2}, Lorg/telegram/tgnet/TLRPC$Poll;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;Z)Lorg/telegram/tgnet/TLRPC$Poll;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 2
     .line 3
     .line 4
-    move-result-object v0
+    move-result v0
 
     .line 5
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;->poll:Lorg/telegram/tgnet/TLRPC$Poll;
+    invoke-static {p1, v0, p2}, Lg8c;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lg8c;
 
     .line 6
     .line 7
-    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
-
     .line 8
-    .line 9
-    .line 10
-    move-result v0
+    move-result-object v0
 
+    .line 9
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;->poll:Lg8c;
+
+    .line 10
     .line 11
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$PollResults;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$PollResults;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 12
     .line 13
     .line 14
-    move-result-object p1
+    move-result v0
 
     .line 15
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;->results:Lorg/telegram/tgnet/TLRPC$PollResults;
+    invoke-static {p1, v0, p2}, Lj8c;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lj8c;
 
     .line 16
     .line 17
+    .line 18
+    move-result-object p1
+
+    .line 19
+    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;->results:Lj8c;
+
+    .line 20
+    .line 21
     return-void
 .end method
 
@@ -86,7 +94,7 @@
     .line 5
     .line 6
     .line 7
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;->poll:Lorg/telegram/tgnet/TLRPC$Poll;
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;->poll:Lg8c;
 
     .line 8
     .line 9
@@ -95,7 +103,7 @@
     .line 10
     .line 11
     .line 12
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;->results:Lorg/telegram/tgnet/TLRPC$PollResults;
+    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;->results:Lj8c;
 
     .line 13
     .line 14

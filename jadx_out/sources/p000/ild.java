@@ -1,16 +1,31 @@
 package p000;
 
-import java.io.IOException;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLEnumObject;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* loaded from: classes.dex */
-public final class ild extends IOException {
-    /* renamed from: a */
-    public static ild m11822a() {
-        return new ild("While parsing a protocol message, the input ended unexpectedly in the middle of a field.  This could mean either that the input has been truncated or that an embedded message misreported its own length.");
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ild extends TLMethod {
+    public sxb admin_id;
+    public gub peer;
+
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return TLEnumObject.TLdeserialize(inputSerializedData, i, z, new q4d((byte) 25));
     }
 
-    /* renamed from: b */
-    public static ild m11823b() {
-        return new ild("Failed to parse the message.");
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.deleteRevokedExportedChatInvites";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1452833749);
+        this.peer.serializeToStream(outputSerializedData);
+        this.admin_id.serializeToStream(outputSerializedData);
     }
 }

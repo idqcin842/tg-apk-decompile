@@ -4,19 +4,19 @@ import androidx.car.app.messaging.model.ConversationItem;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
-import p000.aq5;
-import p000.bq5;
-import p000.erd;
+import p000.e66;
+import p000.f4e;
+import p000.f66;
+import p000.mjg;
 import p000.nu2;
-import p000.sgb;
-import p000.w36;
-import p000.wdb;
-import p000.x36;
+import p000.rs5;
+import p000.ss5;
+import p000.t1e;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class ListTemplate implements sgb {
+public final class ListTemplate implements f4e {
     static final int MAX_ALLOWED_ITEMS = 100;
     static final int MAX_MESSAGES_PER_CONVERSATION = 10;
     private final ActionStrip mActionStrip;
@@ -27,64 +27,64 @@ public final class ListTemplate implements sgb {
     private final ItemList mSingleList;
     private final CarText mTitle;
 
-    public ListTemplate(w36 w36Var) {
-        this.mIsLoading = w36Var.f79282a;
-        this.mTitle = w36Var.f79285d;
-        this.mHeaderAction = w36Var.f79286e;
-        this.mSingleList = w36Var.f79283b;
-        this.mSectionedLists = erd.m6886a(w36Var.f79284c);
-        this.mActionStrip = w36Var.f79287f;
-        this.mActions = erd.m6886a(w36Var.f79288g);
+    public ListTemplate(e66 e66Var) {
+        this.mIsLoading = e66Var.f14468a;
+        this.mTitle = e66Var.f14471d;
+        this.mHeaderAction = e66Var.f14472e;
+        this.mSingleList = e66Var.f14469b;
+        this.mSectionedLists = mjg.m16777a(e66Var.f14470c);
+        this.mActionStrip = e66Var.f14473f;
+        this.mActions = mjg.m16777a(e66Var.f14474g);
     }
 
     public static List<SectionedItemList> getTruncatedCopy(List<SectionedItemList> list) {
-        x36 x36Var = new x36();
-        x36Var.f82432a = 100;
+        f66 f66Var = new f66();
+        f66Var.f17423a = 100;
         ArrayList arrayList = new ArrayList();
         for (SectionedItemList sectionedItemList : list) {
-            arrayList.add(SectionedItemList.create(truncate(sectionedItemList.getItemList(), x36Var), sectionedItemList.getHeader().toCharSequence()));
-            if (x36Var.f82432a <= 0) {
+            arrayList.add(SectionedItemList.create(truncate(sectionedItemList.getItemList(), f66Var), sectionedItemList.getHeader().toCharSequence()));
+            if (f66Var.f17423a <= 0) {
                 break;
             }
         }
         return arrayList;
     }
 
-    public static ItemList truncate(ItemList itemList, x36 x36Var) {
-        bq5 bq5Var = new bq5(itemList);
-        ArrayList arrayList = bq5Var.f6425a;
+    public static ItemList truncate(ItemList itemList, f66 f66Var) {
+        ss5 ss5Var = new ss5(itemList);
+        ArrayList arrayList = ss5Var.f70368a;
         arrayList.clear();
-        for (aq5 aq5Var : itemList.getItems()) {
-            if (!(aq5Var instanceof ConversationItem)) {
-                if (x36Var.f82432a < 1) {
+        for (rs5 rs5Var : itemList.getItems()) {
+            if (!(rs5Var instanceof ConversationItem)) {
+                if (f66Var.f17423a < 1) {
                     break;
                 }
-                Objects.requireNonNull(aq5Var);
-                arrayList.add(aq5Var);
-                x36Var.f82432a--;
+                Objects.requireNonNull(rs5Var);
+                arrayList.add(rs5Var);
+                f66Var.f17423a--;
             } else {
-                ConversationItem conversationItem = (ConversationItem) aq5Var;
-                if (x36Var.f82432a < 2) {
+                ConversationItem conversationItem = (ConversationItem) rs5Var;
+                if (f66Var.f17423a < 2) {
                     break;
                 }
                 nu2 nu2Var = new nu2(conversationItem);
-                int i = x36Var.f82432a - 1;
-                x36Var.f82432a = i;
+                int i = f66Var.f17423a - 1;
+                f66Var.f17423a = i;
                 int min = Math.min(i, 10);
                 int size = conversationItem.getMessages().size();
                 int min2 = Math.min(size, min);
-                nu2Var.f46963f = conversationItem.getMessages().subList(size - min2, size);
+                nu2Var.f48194f = conversationItem.getMessages().subList(size - min2, size);
                 arrayList.add(new ConversationItem(nu2Var));
-                x36Var.f82432a -= min2;
+                f66Var.f17423a -= min2;
             }
         }
-        if (bq5Var.f6427c != null) {
+        if (ss5Var.f70370c != null) {
             int size2 = arrayList.size();
             if (size2 == 0) {
-                wdb.m29485b("A selectable list cannot be empty");
+                t1e.m27432h("A selectable list cannot be empty");
                 return null;
             }
-            int i2 = bq5Var.f6426b;
+            int i2 = ss5Var.f70369b;
             if (i2 >= size2) {
                 throw new IllegalStateException("The selected item index (" + i2 + ") is larger than the size of the list (" + size2 + ")");
             }
@@ -93,18 +93,18 @@ public final class ListTemplate implements sgb {
             while (i3 < size3) {
                 Object obj = arrayList.get(i3);
                 i3++;
-                aq5 aq5Var2 = (aq5) obj;
-                if (ItemList.getOnClickDelegate(aq5Var2) != null) {
-                    wdb.m29485b("Items that belong to selectable lists can't have an onClickListener. Use the OnSelectedListener of the list instead");
+                rs5 rs5Var2 = (rs5) obj;
+                if (ItemList.getOnClickDelegate(rs5Var2) != null) {
+                    t1e.m27432h("Items that belong to selectable lists can't have an onClickListener. Use the OnSelectedListener of the list instead");
                     return null;
                 }
-                if (ItemList.getToggle(aq5Var2) != null) {
-                    wdb.m29485b("Items that belong to selectable lists can't have a toggle");
+                if (ItemList.getToggle(rs5Var2) != null) {
+                    t1e.m27432h("Items that belong to selectable lists can't have a toggle");
                     return null;
                 }
             }
         }
-        return new ItemList(bq5Var);
+        return new ItemList(ss5Var);
     }
 
     public boolean equals(Object obj) {
@@ -151,8 +151,8 @@ public final class ListTemplate implements sgb {
         return this.mIsLoading;
     }
 
-    public w36 toBuilder() {
-        return new w36(this);
+    public e66 toBuilder() {
+        return new e66(this);
     }
 
     public String toString() {

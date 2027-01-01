@@ -12,34 +12,34 @@ import p003j$.util.C0920w;
 import p003j$.util.InterfaceC0617h0;
 import p003j$.util.InterfaceC0916u0;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.stream.f0 */
 /* loaded from: classes4.dex */
 public interface InterfaceC0703f0 extends BaseStream {
     /* renamed from: a */
-    InterfaceC0703f0 mo12719a();
+    InterfaceC0703f0 mo12667a();
 
     C0567b0 average();
 
     /* renamed from: b */
-    InterfaceC0703f0 mo12720b();
+    InterfaceC0703f0 mo12668b();
 
     Stream boxed();
 
     /* renamed from: c */
-    InterfaceC0703f0 mo12721c();
+    InterfaceC0703f0 mo12669c();
 
     Object collect(Supplier supplier, ObjDoubleConsumer objDoubleConsumer, BiConsumer biConsumer);
 
     long count();
 
     /* renamed from: d */
-    InterfaceC0703f0 mo12722d(C0552v c0552v);
+    InterfaceC0703f0 mo12670d(C0552v c0552v);
 
     InterfaceC0703f0 distinct();
 
     /* renamed from: e */
-    InterfaceC0703f0 mo12723e();
+    InterfaceC0703f0 mo12671e();
 
     C0567b0 findAny();
 
@@ -53,7 +53,7 @@ public interface InterfaceC0703f0 extends BaseStream {
     InterfaceC0617h0 iterator();
 
     /* renamed from: k */
-    boolean mo12724k();
+    boolean mo12672k();
 
     InterfaceC0703f0 limit(long j);
 
@@ -69,10 +69,10 @@ public interface InterfaceC0703f0 extends BaseStream {
     InterfaceC0703f0 peek(DoubleConsumer doubleConsumer);
 
     /* renamed from: q */
-    boolean mo12725q();
+    boolean mo12673q();
 
     /* renamed from: r */
-    LongStream mo12726r();
+    LongStream mo12674r();
 
     double reduce(double d, DoubleBinaryOperator doubleBinaryOperator);
 
@@ -95,8 +95,8 @@ public interface InterfaceC0703f0 extends BaseStream {
     double[] toArray();
 
     /* renamed from: w */
-    IntStream mo12727w();
+    IntStream mo12675w();
 
     /* renamed from: y */
-    boolean mo12728y();
+    boolean mo12676y();
 }

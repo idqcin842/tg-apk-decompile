@@ -1,249 +1,359 @@
 .class public final synthetic Lrk0;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lv8c;
+.implements Lqp7;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lyk0;
+.field public final synthetic b:J
+
+.field public final synthetic c:Ljava/util/Calendar;
+
+.field public final synthetic d:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lyk0;B)V
+.method public synthetic constructor <init>(JLjava/util/Calendar;IB)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lrk0;->a:B
+    iput-byte p5, p0, Lrk0;->a:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Lrk0;->b:Lyk0;
+    iput-wide p1, p0, Lrk0;->b:J
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p3, p0, Lrk0;->c:Ljava/util/Calendar;
 
     .line 6
     .line 7
+    iput p4, p0, Lrk0;->d:I
+
     .line 8
+    .line 9
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 10
+    .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/Object;)V
-    .locals 5
+.method public final d(I)Ljava/lang/String;
+    .locals 9
 
     .line 1
     iget-byte v0, p0, Lrk0;->a:B
 
     .line 2
     .line 3
-    const-wide/16 v1, 0xdc
+    const/4 v1, 0x1
 
     .line 4
+    const-wide/32 v2, 0x5265c00
+
     .line 5
-    const/4 v3, 0x1
-
     .line 6
-    const/4 v4, 0x0
-
     .line 7
-    iget-object p0, p0, Lrk0;->b:Lyk0;
+    const v4, 0x7f0fe54a
 
     .line 8
     .line 9
-    packed-switch v0, :pswitch_data_0
-
     .line 10
+    iget v5, p0, Lrk0;->d:I
+
     .line 11
     .line 12
-    check-cast p1, Lorg/telegram/tgnet/TLRPC$TL_error;
+    iget-object v6, p0, Lrk0;->c:Ljava/util/Calendar;
 
     .line 13
     .line 14
-    iget-object v0, p0, Lyk0;->h2:Ln8;
+    iget-wide v7, p0, Lrk0;->b:J
 
     .line 15
     .line 16
-    invoke-virtual {v0, v4}, Ln8;->b(Z)V
+    packed-switch v0, :pswitch_data_0
 
     .line 17
     .line 18
     .line 19
-    invoke-virtual {p0}, Landroid/app/Dialog;->getContext()Landroid/content/Context;
+    if-nez p1, :cond_0
 
     .line 20
     .line 21
+    const/4 p0, 0x0
+
     .line 22
-    move-result-object p0
+    invoke-static {v4, p0}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 23
-    invoke-static {p0, p1}, Lbk0;->j(Landroid/content/Context;Lorg/telegram/tgnet/TLRPC$TL_error;)V
-
     .line 24
     .line 25
+    move-result-object p0
+
     .line 26
-    return-void
+    goto :goto_0
 
     .line 27
-    :pswitch_0
-    check-cast p1, Ljava/util/List;
+    :cond_0
+    int-to-long p0, p1
 
     .line 28
+    mul-long/2addr p0, v2
+
     .line 29
-    iget-object v0, p0, Lyk0;->W1:Ljava/util/ArrayList;
+    add-long/2addr p0, v7
 
     .line 30
-    .line 31
-    invoke-virtual {v0}, Ljava/util/ArrayList;->clear()V
+    invoke-virtual {v6, p0, p1}, Ljava/util/Calendar;->setTimeInMillis(J)V
 
+    .line 31
     .line 32
     .line 33
-    .line 34
-    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+    invoke-virtual {v6, v1}, Ljava/util/Calendar;->get(I)I
 
+    .line 34
     .line 35
     .line 36
+    move-result v0
+
     .line 37
-    invoke-virtual {p0, v3, v3}, Lyk0;->a1(ZZ)V
+    if-ne v0, v5, :cond_1
 
     .line 38
     .line 39
-    .line 40
-    return-void
+    new-instance v0, Ljava/lang/StringBuilder;
 
+    .line 40
     .line 41
-    :pswitch_1
-    check-cast p1, Lorg/telegram/tgnet/TLRPC$TL_error;
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
     .line 42
     .line 43
-    iget-object v0, p0, Lyk0;->h2:Ln8;
-
     .line 44
-    .line 45
-    invoke-virtual {v0, v4}, Ln8;->b(Z)V
+    invoke-static {}, Lx96;->D0()Lx96;
 
+    .line 45
     .line 46
     .line 47
+    move-result-object v1
+
     .line 48
-    invoke-virtual {p0}, Landroid/app/Dialog;->getContext()Landroid/content/Context;
+    invoke-virtual {v1}, Lx96;->z0()Lorg/telegram/messenger/time/FastDateFormat;
 
     .line 49
     .line 50
     .line 51
-    move-result-object p0
+    move-result-object v1
 
     .line 52
-    invoke-static {p0, p1}, Lbk0;->j(Landroid/content/Context;Lorg/telegram/tgnet/TLRPC$TL_error;)V
+    invoke-virtual {v1, p0, p1}, Lorg/telegram/messenger/time/FastDateFormat;->format(J)Ljava/lang/String;
 
     .line 53
     .line 54
     .line 55
-    return-void
+    move-result-object v1
 
     .line 56
-    :pswitch_2
-    check-cast p1, Ljava/lang/Void;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 57
     .line 58
-    invoke-virtual {p0}, Lyk0;->dismiss()V
-
     .line 59
+    const-string v1, " "
+
     .line 60
     .line 61
-    new-instance p1, Lpk0;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 62
     .line 63
-    invoke-direct {p1, p0, v3}, Lpk0;-><init>(Lyk0;B)V
-
     .line 64
+    invoke-static {}, Lx96;->D0()Lx96;
+
     .line 65
     .line 66
-    invoke-static {p1, v1, v2}, Lnl;->f3(Ljava/lang/Runnable;J)V
-
     .line 67
+    move-result-object v1
+
     .line 68
+    invoke-virtual {v1}, Lx96;->v0()Lorg/telegram/messenger/time/FastDateFormat;
+
     .line 69
-    return-void
-
     .line 70
-    :pswitch_3
-    check-cast p1, Lorg/telegram/tgnet/TLRPC$TL_error;
-
     .line 71
+    move-result-object v1
+
     .line 72
-    iget-object v0, p0, Lyk0;->h2:Ln8;
+    invoke-virtual {v1, p0, p1}, Lorg/telegram/messenger/time/FastDateFormat;->format(J)Ljava/lang/String;
 
     .line 73
     .line 74
-    invoke-virtual {v0, v4}, Ln8;->b(Z)V
-
     .line 75
-    .line 76
-    .line 77
-    invoke-virtual {p0}, Landroid/app/Dialog;->getContext()Landroid/content/Context;
-
-    .line 78
-    .line 79
-    .line 80
     move-result-object p0
 
-    .line 81
-    invoke-static {p0, p1}, Lbk0;->j(Landroid/content/Context;Lorg/telegram/tgnet/TLRPC$TL_error;)V
+    .line 76
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 77
+    .line 78
+    .line 79
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 80
+    .line 81
     .line 82
+    move-result-object p0
+
     .line 83
+    goto :goto_0
+
     .line 84
-    return-void
+    :cond_1
+    invoke-static {}, Lx96;->D0()Lx96;
 
     .line 85
-    :pswitch_4
-    check-cast p1, Ljava/lang/Void;
-
     .line 86
     .line 87
-    invoke-virtual {p0}, Lyk0;->dismiss()V
+    move-result-object v0
 
     .line 88
+    invoke-virtual {v0}, Lx96;->x0()Lorg/telegram/messenger/time/FastDateFormat;
+
     .line 89
     .line 90
-    new-instance p1, Lpk0;
-
     .line 91
+    move-result-object v0
+
     .line 92
-    const/4 v0, 0x2
+    invoke-virtual {v0, p0, p1}, Lorg/telegram/messenger/time/FastDateFormat;->format(J)Ljava/lang/String;
 
     .line 93
-    invoke-direct {p1, p0, v0}, Lpk0;-><init>(Lyk0;B)V
-
     .line 94
     .line 95
+    move-result-object p0
+
     .line 96
-    invoke-static {p1, v1, v2}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    :goto_0
+    return-object p0
 
     .line 97
+    :pswitch_0
+    if-nez p1, :cond_2
+
     .line 98
     .line 99
-    return-void
+    const-string p0, "MessageScheduleToday"
 
     .line 100
+    .line 101
+    invoke-static {v4, p0}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
+
+    .line 102
+    .line 103
+    .line 104
+    move-result-object p0
+
+    .line 105
+    goto :goto_1
+
+    .line 106
+    :cond_2
+    int-to-long p0, p1
+
+    .line 107
+    mul-long/2addr p0, v2
+
+    .line 108
+    add-long/2addr p0, v7
+
+    .line 109
+    invoke-virtual {v6, p0, p1}, Ljava/util/Calendar;->setTimeInMillis(J)V
+
+    .line 110
+    .line 111
+    .line 112
+    invoke-virtual {v6, v1}, Ljava/util/Calendar;->get(I)I
+
+    .line 113
+    .line 114
+    .line 115
+    move-result v0
+
+    .line 116
+    if-ne v0, v5, :cond_3
+
+    .line 117
+    .line 118
+    invoke-static {}, Lx96;->D0()Lx96;
+
+    .line 119
+    .line 120
+    .line 121
+    move-result-object v0
+
+    .line 122
+    invoke-virtual {v0}, Lx96;->v0()Lorg/telegram/messenger/time/FastDateFormat;
+
+    .line 123
+    .line 124
+    .line 125
+    move-result-object v0
+
+    .line 126
+    invoke-virtual {v0, p0, p1}, Lorg/telegram/messenger/time/FastDateFormat;->format(J)Ljava/lang/String;
+
+    .line 127
+    .line 128
+    .line 129
+    move-result-object p0
+
+    .line 130
+    goto :goto_1
+
+    .line 131
+    :cond_3
+    invoke-static {}, Lx96;->D0()Lx96;
+
+    .line 132
+    .line 133
+    .line 134
+    move-result-object v0
+
+    .line 135
+    invoke-virtual {v0}, Lx96;->x0()Lorg/telegram/messenger/time/FastDateFormat;
+
+    .line 136
+    .line 137
+    .line 138
+    move-result-object v0
+
+    .line 139
+    invoke-virtual {v0, p0, p1}, Lorg/telegram/messenger/time/FastDateFormat;->format(J)Ljava/lang/String;
+
+    .line 140
+    .line 141
+    .line 142
+    move-result-object p0
+
+    .line 143
+    :goto_1
+    return-object p0
+
+    .line 144
     nop
 
-    .line 101
+    .line 145
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

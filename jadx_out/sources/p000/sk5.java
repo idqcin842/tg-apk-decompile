@@ -1,91 +1,34 @@
 package p000;
 
-import java.io.OutputStream;
-import java.util.Arrays;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class sk5 extends OutputStream {
+public abstract class sk5 implements od7 {
 
     /* renamed from: a */
-    public byte[] f66886a;
+    public final String f69692a;
 
-    /* renamed from: b */
-    public int f66887b;
-
-    public sk5(int i) {
-        this.f66886a = new byte[i];
+    public sk5(String str) {
+        this.f69692a = str;
     }
 
+    @Override // p000.od7
     /* renamed from: a */
-    public final void m24768a(int i) {
-        byte[] bArr = this.f66886a;
-        if (i - bArr.length > 0) {
-            int length = bArr.length << 1;
-            if (length - i < 0) {
-                length = i;
-            }
-            if (length - 2147483639 > 0) {
-                if (i < 0) {
-                    throw new OutOfMemoryError();
-                }
-                length = i > 2147483639 ? Integer.MAX_VALUE : 2147483639;
-            }
-            this.f66886a = Arrays.copyOf(bArr, length);
-        }
+    public final nl4 mo4792a() {
+        return null;
     }
 
-    /* renamed from: b */
-    public final synchronized void m24769b() {
-        this.f66887b = 0;
-    }
-
+    @Override // p000.od7
     /* renamed from: c */
-    public final void m24770c(int i) {
-        m24768a(this.f66887b + 4);
-        byte[] bArr = this.f66886a;
-        int i2 = this.f66887b;
-        bArr[i2] = (byte) (i >>> 24);
-        bArr[i2 + 1] = (byte) (i >>> 16);
-        bArr[i2 + 2] = (byte) (i >>> 8);
-        bArr[i2 + 3] = (byte) i;
-        this.f66887b = i2 + 4;
+    public final byte[] mo4794c() {
+        return null;
     }
 
-    /* renamed from: d */
-    public final void m24771d(long j) {
-        m24768a(this.f66887b + 8);
-        byte[] bArr = this.f66886a;
-        int i = this.f66887b;
-        bArr[i] = (byte) (j >>> 56);
-        bArr[i + 1] = (byte) (j >>> 48);
-        bArr[i + 2] = (byte) (j >>> 40);
-        bArr[i + 3] = (byte) (j >>> 32);
-        bArr[i + 4] = (byte) (j >>> 24);
-        bArr[i + 5] = (byte) (j >>> 16);
-        bArr[i + 6] = (byte) (j >>> 8);
-        bArr[i + 7] = (byte) j;
-        this.f66887b = i + 8;
+    public String toString() {
+        return this.f69692a;
     }
 
-    @Override // java.io.OutputStream
-    public final synchronized void write(byte[] bArr, int i, int i2) {
-        if (i >= 0) {
-            if (i <= bArr.length && i2 >= 0 && (i + i2) - bArr.length <= 0) {
-                m24768a(this.f66887b + i2);
-                System.arraycopy(bArr, i, this.f66886a, this.f66887b, i2);
-                this.f66887b += i2;
-            }
-        }
-        throw new IndexOutOfBoundsException();
-    }
-
-    @Override // java.io.OutputStream
-    public final synchronized void write(int i) {
-        m24768a(this.f66887b + 1);
-        byte[] bArr = this.f66886a;
-        int i2 = this.f66887b;
-        bArr[i2] = (byte) i;
-        this.f66887b = i2 + 1;
+    @Override // p000.od7
+    /* renamed from: b */
+    public void mo4793b(er6 er6Var) {
     }
 }

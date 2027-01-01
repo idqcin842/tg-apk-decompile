@@ -1,73 +1,35 @@
 package p000;
 
-import android.text.TextUtils;
-import android.view.View;
-import org.telegram.p006ui.Components.EditTextBoldCursor;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class eua implements View.OnClickListener {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class eua implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f16395a = 1;
+    public final /* synthetic */ byte f16437a;
 
     /* renamed from: b */
-    public final /* synthetic */ boolean[] f16396b;
+    public final /* synthetic */ fua f16438b;
 
     /* renamed from: c */
-    public final /* synthetic */ o8c f16397c;
+    public final /* synthetic */ long f16439c;
 
-    /* renamed from: d */
-    public final /* synthetic */ a21 f16398d;
-
-    /* renamed from: e */
-    public final /* synthetic */ EditTextBoldCursor f16399e;
-
-    /* renamed from: f */
-    public final /* synthetic */ lu0[] f16400f;
-
-    public /* synthetic */ eua(boolean[] zArr, o8c o8cVar, a21 a21Var, EditTextBoldCursor editTextBoldCursor, lu0[] lu0VarArr) {
-        this.f16396b = zArr;
-        this.f16397c = o8cVar;
-        this.f16398d = a21Var;
-        this.f16399e = editTextBoldCursor;
-        this.f16400f = lu0VarArr;
+    public /* synthetic */ eua(fua fuaVar, long j, byte b) {
+        this.f16437a = b;
+        this.f16438b = fuaVar;
+        this.f16439c = j;
     }
 
-    @Override // android.view.View.OnClickListener
-    public final void onClick(View view) {
-        byte b = this.f16395a;
-        lu0[] lu0VarArr = this.f16400f;
-        EditTextBoldCursor editTextBoldCursor = this.f16399e;
-        a21 a21Var = this.f16398d;
-        o8c o8cVar = this.f16397c;
-        boolean[] zArr = this.f16396b;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f16437a;
+        fua fuaVar = this.f16438b;
         switch (b) {
             case 0:
-                if (!zArr[0]) {
-                    String obj = editTextBoldCursor.getText().toString();
-                    zArr[0] = true;
-                    a21Var.setLoading(true);
-                    o8cVar.mo1633a(Long.valueOf(TextUtils.isEmpty(obj) ? 0L : Long.parseLong(obj)), new gua(editTextBoldCursor, lu0VarArr, (byte) 2));
-                    break;
-                }
+                fuaVar.f19343q.m11106c0(fuaVar.f19328b, fuaVar.f19329c, this.f16439c, true, true, fuaVar.f19340n);
                 break;
             default:
-                if (!zArr[0]) {
-                    zArr[0] = true;
-                    a21Var.setLoading(true);
-                    o8cVar.mo1633a(0L, new voa(zArr, editTextBoldCursor, lu0VarArr, (byte) 7));
-                    break;
-                }
+                fuaVar.f19343q.m11106c0(fuaVar.f19328b, fuaVar.f19329c, this.f16439c, true, true, fuaVar.f19340n);
                 break;
         }
-    }
-
-    public /* synthetic */ eua(boolean[] zArr, o8c o8cVar, EditTextBoldCursor editTextBoldCursor, a21 a21Var, lu0[] lu0VarArr) {
-        this.f16396b = zArr;
-        this.f16397c = o8cVar;
-        this.f16399e = editTextBoldCursor;
-        this.f16398d = a21Var;
-        this.f16400f = lu0VarArr;
     }
 }

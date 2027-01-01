@@ -1,32 +1,27 @@
 package p000;
 
-import android.os.Bundle;
-import org.telegram.messenger.AbstractApplicationC1159a;
+import android.graphics.drawable.Drawable;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class tw4 implements lw4 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class tw4 extends C1577tm {
 
-    /* renamed from: a */
-    public final /* synthetic */ ag5 f71662a;
+    /* renamed from: Q */
+    public final /* synthetic */ uw4 f73577Q;
 
-    public tw4(ag5 ag5Var) {
-        this.f71662a = ag5Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public tw4(uw4 uw4Var, View view, int i) {
+        super(i, view);
+        this.f73577Q = uw4Var;
     }
 
-    @Override // p000.lw4
-    public final void onConnected(Bundle bundle) {
-        m96 m96Var = (m96) this.f71662a;
-        m96Var.f41670M = true;
-        try {
-            ((ce4) AbstractApplicationC1159a.m18180h()).checkLocationSettings(m96Var.f41672O, new f96(m96Var, (byte) 1));
-        } catch (Throwable th) {
-            f84.m7252g(th);
+    @Override // p000.C1577tm, p000.InterfaceC0252dn
+    public final void invalidate() {
+        super.invalidate();
+        Drawable drawable = this.f73577Q;
+        if (drawable.getCallback() != null) {
+            drawable.getCallback().invalidateDrawable(drawable);
         }
-    }
-
-    @Override // p000.lw4
-    public final void onConnectionSuspended(int i) {
-        this.f71662a.getClass();
     }
 }

@@ -1,64 +1,24 @@
 package p000;
 
-import java.nio.ByteBuffer;
-import java.nio.channels.WritableByteChannel;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class mfc extends AbstractC0081b4 {
-
-    /* renamed from: f */
-    public int f42224f;
-
-    /* renamed from: h */
-    public int f42225h;
-
-    /* renamed from: n */
-    public String f42226n;
-
-    /* renamed from: r */
-    public final long[] f42227r;
-
-    public mfc(String str) {
-        super(str);
-        this.f42226n = "";
-        this.f42227r = new long[3];
-    }
-
-    @Override // p000.AbstractC1783z1, p000.pv0
-    public final void getBox(WritableByteChannel writableByteChannel) {
-        writableByteChannel.write(m31989d());
-        ByteBuffer allocate = ByteBuffer.allocate(78);
-        allocate.position(6);
-        ble.m3000d(1, allocate);
-        ble.m3000d(0, allocate);
-        ble.m3000d(0, allocate);
-        long[] jArr = this.f42227r;
-        allocate.putInt((int) jArr[0]);
-        allocate.putInt((int) jArr[1]);
-        allocate.putInt((int) jArr[2]);
-        ble.m3000d(this.f42224f, allocate);
-        ble.m3000d(this.f42225h, allocate);
-        ble.m2998b(allocate, 72.0d);
-        ble.m2998b(allocate, 72.0d);
-        allocate.putInt(0);
-        ble.m3000d(1, allocate);
-        allocate.put((byte) (fwe.m8053b(this.f42226n) & zk7.f90703d4));
-        allocate.put(fwe.m8052a(this.f42226n));
-        int m8053b = fwe.m8053b(this.f42226n);
-        while (m8053b < 31) {
-            m8053b++;
-            allocate.put((byte) 0);
+public final class mfc extends lfc {
+    @Override // p000.lfc, org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z) & (-241);
+        this.flags = readInt32;
+        this.canceled = TLObject.hasFlag(readInt32, 1);
+        this.can_refulfill = TLObject.hasFlag(this.flags, 2);
+        this.missing_balance = TLObject.hasFlag(this.flags, 4);
+        this.f34057id = inputSerializedData.readString(z);
+        this.peer = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.until_date = inputSerializedData.readInt32(z);
+        this.pricing = kfc.m14413a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.chat_invite_hash = inputSerializedData.readString(z);
         }
-        ble.m3000d(24, allocate);
-        ble.m3000d(65535, allocate);
-        writableByteChannel.write((ByteBuffer) allocate.rewind());
-        m14815c(writableByteChannel);
-    }
-
-    @Override // p000.AbstractC1783z1, p000.pv0
-    public final long getSize() {
-        long m14814b = m14814b();
-        return 78 + m14814b + (m14814b + 86 >= 4294967296L ? 16 : 8);
     }
 }

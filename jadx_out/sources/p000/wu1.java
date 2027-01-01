@@ -1,69 +1,36 @@
 package p000;
 
-import android.view.KeyEvent;
+import android.content.Context;
 import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class wu1 implements View.OnKeyListener {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class wu1 extends View {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f81485a;
+    public final /* synthetic */ byte f83903a;
 
     /* renamed from: b */
-    public final /* synthetic */ as4 f81486b;
+    public final /* synthetic */ y8f f83904b;
 
-    public /* synthetic */ wu1(as4 as4Var, byte b) {
-        this.f81485a = b;
-        this.f81486b = as4Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ wu1(Context context, y8f y8fVar, byte b) {
+        super(context);
+        this.f83903a = b;
+        this.f83904b = y8fVar;
     }
 
-    @Override // android.view.View.OnKeyListener
-    public final boolean onKey(View view, int i, KeyEvent keyEvent) {
-        byte b = this.f81485a;
-        as4 as4Var = this.f81486b;
-        switch (b) {
+    @Override // android.view.View
+    public final void setAlpha(float f) {
+        switch (this.f83903a) {
             case 0:
-                if (i == 4) {
-                    if (keyEvent.getAction() == 1 && !as4Var.m1748d()) {
-                        as4Var.m1747c(null);
-                    }
-                    break;
-                }
-                break;
-            case 1:
-                if (i == 4) {
-                    if (keyEvent.getAction() == 1 && !as4Var.m1748d()) {
-                        as4Var.m1747c(null);
-                    }
-                    break;
-                }
-                break;
-            case 2:
-                if (i == 4) {
-                    if (keyEvent.getAction() == 1 && !as4Var.m1748d()) {
-                        as4Var.m1747c(null);
-                    }
-                    break;
-                }
-                break;
-            case 3:
-                if (i == 4) {
-                    if (keyEvent.getAction() == 1) {
-                        as4Var.m1747c(null);
-                    }
-                    break;
-                }
+                super.setAlpha(f);
+                this.f83904b.setLanguagePillAlpha(f);
                 break;
             default:
-                if (i == 4) {
-                    if (keyEvent.getAction() == 1) {
-                        as4Var.m1747c(null);
-                    }
-                    break;
-                }
+                super.setAlpha(f);
+                this.f83904b.setPillAlpha(f);
                 break;
         }
-        return true;
     }
 }

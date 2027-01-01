@@ -1,43 +1,33 @@
 .class public final Lkwc;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lhwc;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# instance fields
-.field public final a:Ljava/lang/String;
-
-.field public final b:I
-
-.field public final c:Ljava/lang/String;
-
-.field public final d:Ljava/util/Set;
-
-
-# direct methods
-.method public constructor <init>(Ljava/lang/String;ILjava/lang/String;Ljava/util/Set;)V
+# virtual methods
+.method public final getName()Ljava/lang/String;
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-string p0, "contacts.topPeersNotModified"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 0
+
+    .line 1
+    const p0, -0x21d9910b
 
     .line 2
     .line 3
     .line 4
-    iput p2, p0, Lkwc;->b:I
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
     .line 5
     .line 6
-    iput-object p1, p0, Lkwc;->a:Ljava/lang/String;
-
     .line 7
-    .line 8
-    iput-object p3, p0, Lkwc;->c:Ljava/lang/String;
-
-    .line 9
-    .line 10
-    iput-object p4, p0, Lkwc;->d:Ljava/util/Set;
-
-    .line 11
-    .line 12
     return-void
 .end method

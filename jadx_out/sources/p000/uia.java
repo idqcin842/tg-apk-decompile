@@ -1,188 +1,260 @@
 package p000;
 
-import java.util.concurrent.atomic.AtomicInteger;
-import org.telegram.tgnet.TLObject;
+import android.graphics.Rect;
+import android.graphics.RectF;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class uia {
-
-    /* renamed from: a */
-    public final sf7 f73347a = new sf7();
-
-    /* renamed from: b */
-    public final x5d f73348b = new x5d((byte) 6);
-
-    /* renamed from: c */
-    public final yb9 f73349c = new yb9((Object) new tia(2, null), (byte) 4);
-
-    public uia(String str) {
-    }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public class uia implements d07 {
 
     /* renamed from: a */
-    public final Integer m26736a() {
-        return new Integer(((AtomicInteger) this.f73348b.f82638b).get());
-    }
+    public final pia f75695a;
 
-    /* JADX WARN: Code restructure failed: missing block: B:21:0x005a, code lost:
-    
-        if (r8 != r5) goto L23;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:22:0x005c, code lost:
-    
-        return r5;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:24:0x004e, code lost:
-    
-        if (r8 != r5) goto L20;
-     */
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Removed duplicated region for block: B:23:0x003f  */
-    /* JADX WARN: Removed duplicated region for block: B:9:0x0023  */
-    /* JADX WARN: Type inference failed for: r6v0, types: [uia] */
-    /* JADX WARN: Type inference failed for: r6v1 */
-    /* JADX WARN: Type inference failed for: r6v6, types: [sf7] */
     /* renamed from: b */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final Object m26737b(fn4 fn4Var, ju2 ju2Var) {
-        ria riaVar;
-        int i;
-        Object obj;
-        Object obj2;
-        try {
-            if (ju2Var instanceof ria) {
-                riaVar = (ria) ju2Var;
-                int i2 = riaVar.f63311e;
-                if ((i2 & TLObject.FLAG_31) != 0) {
-                    riaVar.f63311e = i2 - TLObject.FLAG_31;
-                    Object obj3 = riaVar.f63309c;
-                    i = riaVar.f63311e;
-                    fv2 fv2Var = fv2.f19799a;
-                    if (i != 0) {
-                        bse.m3238b(obj3);
-                        riaVar.f63307a = fn4Var;
-                        sf7 sf7Var = this.f73347a;
-                        riaVar.f63308b = sf7Var;
-                        riaVar.f63311e = 1;
-                        Object m24682c = sf7Var.m24682c(riaVar);
-                        obj = sf7Var;
-                    } else {
-                        if (i != 1) {
-                            if (i != 2) {
-                                wdb.m29485b("call to 'resume' before 'invoke' with coroutine");
-                                return null;
-                            }
-                            Object obj4 = (qf7) riaVar.f63307a;
-                            bse.m3238b(obj3);
-                            obj2 = obj4;
-                            return obj3;
-                        }
-                        Object obj5 = riaVar.f63308b;
-                        fn4Var = (fn4) riaVar.f63307a;
-                        bse.m3238b(obj3);
-                        obj = obj5;
-                    }
-                    riaVar.f63307a = obj;
-                    riaVar.f63308b = null;
-                    riaVar.f63311e = 2;
-                    obj3 = fn4Var.invoke(riaVar);
-                    obj2 = obj;
-                }
-            }
-            if (i != 0) {
-            }
-            riaVar.f63307a = obj;
-            riaVar.f63308b = null;
-            riaVar.f63311e = 2;
-            obj3 = fn4Var.invoke(riaVar);
-            obj2 = obj;
-        } finally {
-            ((sf7) this).m24684e(null);
-        }
-        riaVar = new ria(this, ju2Var);
-        Object obj32 = riaVar.f63309c;
-        i = riaVar.f63311e;
-        fv2 fv2Var2 = fv2.f19799a;
+    public final me0 f75696b;
+
+    /* renamed from: c */
+    public final s7e f75697c;
+
+    /* renamed from: d */
+    public final sj0 f75698d;
+
+    /* renamed from: e */
+    public View f75699e;
+
+    /* renamed from: f */
+    public boolean f75700f;
+
+    /* renamed from: n */
+    public boolean f75702n;
+
+    /* renamed from: r */
+    public RectF f75703r;
+
+    /* renamed from: s */
+    public int f75704s;
+
+    /* renamed from: w */
+    public int f75705w;
+
+    /* renamed from: h */
+    public int f75701h = 0;
+
+    /* renamed from: x */
+    public final int[] f75706x = new int[2];
+
+    /* renamed from: y */
+    public final Rect f75707y = new Rect();
+
+    public uia(pia piaVar, me0 me0Var, s7e s7eVar) {
+        this.f75695a = piaVar;
+        this.f75696b = me0Var;
+        this.f75697c = s7eVar;
+        this.f75698d = qfg.m24747m(s7eVar);
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:13:0x0054  */
-    /* JADX WARN: Removed duplicated region for block: B:19:0x005f  */
-    /* JADX WARN: Removed duplicated region for block: B:23:0x0032  */
-    /* JADX WARN: Removed duplicated region for block: B:8:0x0020  */
+    @Override // p000.d07
+    /* renamed from: a */
+    public final boolean mo2127a() {
+        return this instanceof via;
+    }
+
+    @Override // p000.d07
+    /* renamed from: b */
+    public final void mo2128b(pia piaVar, C1412p7 c1412p7) {
+        boolean z = piaVar != null;
+        if (this.f75700f == z) {
+            return;
+        }
+        this.f75700f = z;
+        mo29147e(this.f75699e, z);
+    }
+
+    @Override // p000.d07
     /* renamed from: c */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final Object m26738c(tn4 tn4Var, ju2 ju2Var) {
-        sia siaVar;
-        int i;
-        sf7 sf7Var;
-        boolean z;
-        Throwable th;
-        if (ju2Var instanceof sia) {
-            siaVar = (sia) ju2Var;
-            int i2 = siaVar.f66810e;
-            if ((i2 & TLObject.FLAG_31) != 0) {
-                siaVar.f66810e = i2 - TLObject.FLAG_31;
-                Object obj = siaVar.f66808c;
-                i = siaVar.f66810e;
-                if (i != 0) {
-                    bse.m3238b(obj);
-                    sf7 sf7Var2 = this.f73347a;
-                    boolean m24683d = sf7Var2.m24683d();
-                    try {
-                        Object valueOf = Boolean.valueOf(m24683d);
-                        siaVar.f66806a = sf7Var2;
-                        siaVar.f66807b = m24683d;
-                        siaVar.f66810e = 1;
-                        Object invoke = tn4Var.invoke(valueOf, siaVar);
-                        Object obj2 = fv2.f19799a;
-                        if (invoke == obj2) {
-                            return obj2;
-                        }
-                        sf7Var = sf7Var2;
-                        z = m24683d;
-                        obj = invoke;
-                    } catch (Throwable th2) {
-                        sf7Var = sf7Var2;
-                        z = m24683d;
-                        th = th2;
-                        if (z) {
-                            sf7Var.m24684e(null);
-                        }
-                        throw th;
-                    }
-                } else {
-                    if (i != 1) {
-                        wdb.m29485b("call to 'resume' before 'invoke' with coroutine");
-                        return null;
-                    }
-                    z = siaVar.f66807b;
-                    sf7Var = siaVar.f66806a;
-                    try {
-                        bse.m3238b(obj);
-                    } catch (Throwable th3) {
-                        th = th3;
-                        if (z) {
-                        }
-                        throw th;
-                    }
-                }
-                if (z) {
-                    sf7Var.m24684e(null);
-                }
-                return obj;
-            }
+    public boolean mo2129c(C1412p7 c1412p7, RectF rectF) {
+        RectF rectF2 = this.f75703r;
+        if (rectF2 != null) {
+            rectF.set(rectF2);
+            return true;
         }
-        siaVar = new sia(this, ju2Var);
-        Object obj3 = siaVar.f66808c;
-        i = siaVar.f66810e;
-        if (i != 0) {
-        }
+        rectF.set(0.0f, 0.0f, this.f75699e.getWidth(), this.f75699e.getHeight());
+        return true;
+    }
+
+    @Override // p000.d07
+    /* renamed from: d */
+    public final boolean mo2130d() {
+        return false;
+    }
+
+    /* renamed from: e */
+    public void mo29147e(View view, boolean z) {
         if (z) {
+            this.f75701h = view.getVisibility();
+            view.setVisibility(4);
+        } else if (view.getVisibility() == 4) {
+            view.setVisibility(this.f75701h);
         }
-        return obj3;
+    }
+
+    @Override // p000.d07
+    /* renamed from: f */
+    public final boolean mo2131f() {
+        return false;
+    }
+
+    @Override // p000.d07
+    /* renamed from: g */
+    public final boolean mo2132g(C1412p7 c1412p7) {
+        return false;
+    }
+
+    @Override // p000.d07
+    public final int getButtonsGlassBackgroundColor() {
+        sj0 sj0Var = this.f75698d;
+        return sj0Var.m27028a(sj0Var.f69561e);
+    }
+
+    @Override // p000.d07
+    public final fj0 getButtonsGlassColorProvider() {
+        return this.f75698d;
+    }
+
+    @Override // p000.d07
+    public final int getMenuAnchorTint() {
+        return 0;
+    }
+
+    @Override // p000.d07
+    public final int getMenuDimAlpha() {
+        return -1;
+    }
+
+    @Override // p000.d07
+    public int getMenuExtraBelow() {
+        return 0;
+    }
+
+    @Override // p000.d07
+    public final fj0 getMenuGlassColorProvider() {
+        return this.f75698d;
+    }
+
+    @Override // p000.d07
+    public final View getMenuHostView() {
+        return this.f75699e;
+    }
+
+    @Override // p000.d07
+    public int getMenuLiftedClipTop() {
+        return 0;
+    }
+
+    @Override // p000.d07
+    public View getMenuLiftedView() {
+        return null;
+    }
+
+    @Override // p000.d07
+    public final int getMenuMaxHeight() {
+        return 0;
+    }
+
+    @Override // p000.d07
+    public final s7e getMenuResourcesProvider() {
+        return this.f75697c;
+    }
+
+    @Override // p000.d07
+    public final int getMenuRise() {
+        return 0;
+    }
+
+    @Override // p000.d07
+    public final int getMenuShiftX() {
+        return this.f75704s;
+    }
+
+    @Override // p000.d07
+    public int getMenuShiftY() {
+        return this.f75705w;
+    }
+
+    @Override // p000.d07
+    public View getMenuView() {
+        return this.f75699e;
+    }
+
+    @Override // p000.d07
+    public final pia getOpenMenuOverlay() {
+        if (this.f75700f) {
+            return this.f75695a;
+        }
+        return null;
+    }
+
+    @Override // p000.d07
+    /* renamed from: h */
+    public final boolean mo2133h() {
+        return true;
+    }
+
+    @Override // p000.d07
+    /* renamed from: i */
+    public final boolean mo2134i() {
+        return false;
+    }
+
+    @Override // p000.d07
+    /* renamed from: j */
+    public /* synthetic */ float mo2135j(RectF rectF) {
+        fk6.m7161a(this, rectF);
+        return 0.0f;
+    }
+
+    @Override // p000.d07
+    /* renamed from: k */
+    public boolean mo2136k() {
+        View view = this.f75699e;
+        if (view == null || this.f75702n) {
+            return false;
+        }
+        int[] iArr = this.f75706x;
+        view.getLocationOnScreen(iArr);
+        View view2 = this.f75699e;
+        Rect rect = this.f75707y;
+        view2.getWindowVisibleDisplayFrame(rect);
+        return (this.f75699e.getHeight() / 2) + iArr[1] > (rect.height() > 0 ? rect.centerY() : AbstractC0361gm.f23080q.y / 2);
+    }
+
+    @Override // p000.d07
+    /* renamed from: l */
+    public final boolean mo2137l(C1412p7 c1412p7) {
+        return !(this instanceof via);
+    }
+
+    @Override // p000.d07
+    /* renamed from: m */
+    public final nj0 mo2138m(pia piaVar) {
+        nj0 mo23031c = this.f75696b.f43650e.mo23031c(piaVar, null, false);
+        mo23031c.m17690q(this.f75698d);
+        tj8.m27901q(mo23031c, AbstractC0361gm.m8796M(21.0f), 6.0f);
+        return mo23031c;
+    }
+
+    @Override // p000.d07
+    /* renamed from: n */
+    public final boolean mo2139n() {
+        return false;
+    }
+
+    @Override // p000.d07
+    public final void setMenuGlassFrostedProgress(float f) {
+        iz4 iz4Var = this.f75696b.f43651f;
+        if (iz4Var != null) {
+            iz4Var.m12208l(f);
+        }
     }
 }

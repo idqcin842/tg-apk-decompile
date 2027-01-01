@@ -1,73 +1,36 @@
 package p000;
 
-import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.drawable.ShapeDrawable;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class wbf extends l2f {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class wbf extends sg3 {
 
-    /* renamed from: a */
-    public final AtomicReferenceFieldUpdater f80206a;
+    /* renamed from: K */
+    public final ShapeDrawable f82431K;
 
-    /* renamed from: b */
-    public final AtomicReferenceFieldUpdater f80207b;
+    /* renamed from: L */
+    public final /* synthetic */ mcf f82432L;
 
-    /* renamed from: c */
-    public final AtomicReferenceFieldUpdater f80208c;
-
-    /* renamed from: d */
-    public final AtomicReferenceFieldUpdater f80209d;
-
-    /* renamed from: e */
-    public final AtomicReferenceFieldUpdater f80210e;
-
-    public wbf(AtomicReferenceFieldUpdater atomicReferenceFieldUpdater, AtomicReferenceFieldUpdater atomicReferenceFieldUpdater2, AtomicReferenceFieldUpdater atomicReferenceFieldUpdater3, AtomicReferenceFieldUpdater atomicReferenceFieldUpdater4, AtomicReferenceFieldUpdater atomicReferenceFieldUpdater5) {
-        this.f80206a = atomicReferenceFieldUpdater;
-        this.f80207b = atomicReferenceFieldUpdater2;
-        this.f80208c = atomicReferenceFieldUpdater3;
-        this.f80209d = atomicReferenceFieldUpdater4;
-        this.f80210e = atomicReferenceFieldUpdater5;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public wbf(mcf mcfVar, Context context) {
+        super(context);
+        this.f82432L = mcfVar;
+        this.f82431K = w7e.m30832Z(AbstractC0361gm.m8796M(22.0f), mcfVar.getThemedColor(w7e.f81467X5));
     }
 
-    @Override // p000.l2f
-    /* renamed from: a */
-    public final vbf mo14590a(bcf bcfVar) {
-        return (vbf) this.f80209d.getAndSet(bcfVar, vbf.f75688d);
-    }
-
-    @Override // p000.l2f
-    /* renamed from: b */
-    public final zbf mo14591b(bcf bcfVar) {
-        return (zbf) this.f80208c.getAndSet(bcfVar, zbf.f89820c);
-    }
-
-    @Override // p000.l2f
-    /* renamed from: c */
-    public final void mo14592c(zbf zbfVar, zbf zbfVar2) {
-        this.f80207b.lazySet(zbfVar, zbfVar2);
-    }
-
-    @Override // p000.l2f
-    /* renamed from: d */
-    public final void mo14593d(zbf zbfVar, Thread thread) {
-        this.f80206a.lazySet(zbfVar, thread);
-    }
-
-    @Override // p000.l2f
-    /* renamed from: e */
-    public final boolean mo14594e(bcf bcfVar, vbf vbfVar, vbf vbfVar2) {
-        return m2f.m15296a(this.f80209d, bcfVar, vbfVar, vbfVar2);
-    }
-
-    @Override // p000.l2f
-    /* renamed from: f */
-    public final boolean mo14595f(bcf bcfVar, Object obj, Object obj2) {
-        return m2f.m15296a(this.f80210e, bcfVar, obj, obj2);
-    }
-
-    @Override // p000.l2f
-    /* renamed from: g */
-    public final boolean mo14596g(bcf bcfVar, zbf zbfVar, zbf zbfVar2) {
-        return m2f.m15296a(this.f80208c, bcfVar, zbfVar, zbfVar2);
+    @Override // p000.sg3, android.view.ViewGroup, android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        int ceil = (int) Math.ceil(getMetadata().f39702g.f10144a);
+        if (ceil > 0) {
+            ShapeDrawable shapeDrawable = this.f82431K;
+            shapeDrawable.getPaint().setColor(this.f82432L.getThemedColor(w7e.f81467X5));
+            shapeDrawable.setBounds(0, 0, getWidth(), ceil);
+            shapeDrawable.setAlpha((int) (getMetadata().f39698c.f10144a * 255.0f));
+            shapeDrawable.draw(canvas);
+        }
+        super.dispatchDraw(canvas);
     }
 }

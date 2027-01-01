@@ -1,147 +1,88 @@
 .class public final Ljhb;
-.super Lu26;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lvgb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic M:B
+.field public new_value:Ljava/lang/String;
 
-.field public final synthetic N:Lkhb;
-
-
-# direct methods
-.method public synthetic constructor <init>(Lkhb;Landroid/content/Context;Lckb;B)V
-    .locals 0
-
-    .line 1
-    iput-byte p4, p0, Ljhb;->M:B
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Ljhb;->N:Lkhb;
-
-    .line 4
-    .line 5
-    invoke-direct {p0, p2, p3}, Lu26;-><init>(Landroid/content/Context;Lckb;)V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
+.field public prev_value:Ljava/lang/String;
 
 
 # virtual methods
-.method public final c()I
-    .locals 2
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    iget-byte v0, p0, Ljhb;->M:B
+    const-string p0, "channelAdminLogEventActionChangeTitle"
 
     .line 2
     .line 3
-    iget-object v1, p0, Ljhb;->N:Lkhb;
-
-    .line 4
-    .line 5
-    packed-switch v0, :pswitch_data_0
-
-    .line 6
-    .line 7
-    .line 8
-    invoke-super {p0}, Lu26;->c()I
-
-    .line 9
-    .line 10
-    .line 11
-    move-result p0
-
-    .line 12
-    invoke-virtual {v1, p0}, Lkhb;->a(I)I
-
-    .line 13
-    .line 14
-    .line 15
-    move-result p0
-
-    .line 16
-    return p0
-
-    .line 17
-    :pswitch_0
-    invoke-super {p0}, Lu26;->c()I
-
-    .line 18
-    .line 19
-    .line 20
-    move-result p0
-
-    .line 21
-    invoke-virtual {v1, p0}, Lkhb;->a(I)I
-
-    .line 22
-    .line 23
-    .line 24
-    move-result p0
-
-    .line 25
-    return p0
-
-    .line 26
-    nop
-
-    .line 27
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-object p0
 .end method
 
-.method public final d(I)I
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
     .locals 1
 
     .line 1
-    iget-byte v0, p0, Ljhb;->M:B
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
 
     .line 2
     .line 3
-    iget-object p0, p0, Ljhb;->N:Lkhb;
-
     .line 4
+    move-result-object v0
+
     .line 5
-    packed-switch v0, :pswitch_data_0
+    iput-object v0, p0, Ljhb;->prev_value:Ljava/lang/String;
 
     .line 6
     .line 7
-    .line 8
-    invoke-virtual {p0, p1}, Lkhb;->a(I)I
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
 
+    .line 8
     .line 9
     .line 10
+    move-result-object p1
+
     .line 11
-    move-result p0
+    iput-object p1, p0, Ljhb;->new_value:Ljava/lang/String;
 
     .line 12
-    return p0
+    .line 13
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, -0x192047db
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object v0, p0, Ljhb;->prev_value:Ljava/lang/String;
+
+    .line 8
+    .line 9
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
+
+    .line 10
+    .line 11
+    .line 12
+    iget-object p0, p0, Ljhb;->new_value:Ljava/lang/String;
 
     .line 13
-    :pswitch_0
-    invoke-virtual {p0, p1}, Lkhb;->a(I)I
-
     .line 14
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
+
     .line 15
     .line 16
-    move-result p0
-
     .line 17
-    return p0
-
-    .line 18
-    nop
-
-    .line 19
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-void
 .end method

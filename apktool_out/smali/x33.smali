@@ -1,28 +1,26 @@
 .class public final Lx33;
 .super Lku2;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public a:Le43;
+.field public a:Lf43;
 
-.field public b:Lpwa;
+.field public b:I
 
-.field public c:Z
+.field public synthetic c:Ljava/lang/Object;
 
-.field public synthetic d:Ljava/lang/Object;
+.field public final synthetic d:Lf43;
 
-.field public final synthetic e:Le43;
-
-.field public f:I
+.field public e:I
 
 
 # direct methods
-.method public constructor <init>(Le43;Lju2;)V
+.method public constructor <init>(Lf43;Lku2;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lx33;->e:Le43;
+    iput-object p1, p0, Lx33;->d:Lf43;
 
     .line 2
     .line 3
@@ -40,11 +38,11 @@
     .locals 1
 
     .line 1
-    iput-object p1, p0, Lx33;->d:Ljava/lang/Object;
+    iput-object p1, p0, Lx33;->c:Ljava/lang/Object;
 
     .line 2
     .line 3
-    iget p1, p0, Lx33;->f:I
+    iget p1, p0, Lx33;->e:I
 
     .line 4
     .line 5
@@ -55,24 +53,21 @@
     or-int/2addr p1, v0
 
     .line 8
-    iput p1, p0, Lx33;->f:I
+    iput p1, p0, Lx33;->e:I
 
     .line 9
     .line 10
-    iget-object p1, p0, Lx33;->e:Le43;
+    iget-object p1, p0, Lx33;->d:Lf43;
 
     .line 11
     .line 12
-    const/4 v0, 0x0
+    invoke-virtual {p1, p0}, Lf43;->e(Lku2;)Ljava/lang/Object;
 
     .line 13
-    invoke-virtual {p1, v0, p0}, Le43;->f(ZLju2;)Ljava/lang/Object;
-
     .line 14
     .line 15
-    .line 16
     move-result-object p0
 
-    .line 17
+    .line 16
     return-object p0
 .end method

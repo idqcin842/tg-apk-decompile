@@ -1,6 +1,6 @@
 .class Lorg/scilab/forge/jlatexmath/TeXFormulaParser$MethodInvocationParser;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Lorg/scilab/forge/jlatexmath/TeXFormulaParser$ActionParser;
@@ -171,7 +171,7 @@
 
     .line 61
     .line 62
-    invoke-static {v5, v0, v3, v2, v4}, Leqb;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v5, v0, v3, v2, v4}, Llbb;->m(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 63
     .line 64
@@ -243,7 +243,7 @@
 
     .line 98
     .line 99
-    invoke-static {p0, v2, p1}, Lxf4;->x(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v2, p1}, Lfk6;->o(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 100
     .line 101
@@ -255,7 +255,7 @@
 
     .line 104
     .line 105
-    invoke-static {p1, v4, v1, p0}, Lt53;->f(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v4, v1, p0}, Ly53;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 106
     .line 107

@@ -1,73 +1,103 @@
 package p000;
 
-import android.app.Activity;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffColorFilter;
-import android.graphics.drawable.ShapeDrawable;
-import android.widget.FrameLayout;
-import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
+import java.util.ArrayList;
+import org.telegram.tgnet.RequestDelegate;
+import org.telegram.tgnet.TLObject;
 import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_bots;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public abstract class tq0 {
-    /* JADX WARN: Multi-variable type inference failed */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class tq0 implements RequestDelegate {
+
     /* renamed from: a */
-    public static void m26068a(Activity activity, int i, long j, long j2, TL_bots.BotVerifierSettings botVerifierSettings, oq0 oq0Var) {
-        String str;
-        TLRPC.Chat chat;
-        if (j2 >= 0) {
-            TLRPC.User m5272X1 = d97.m5125s1(i).m5272X1(Long.valueOf(j2));
-            str = r7c.m23387l(m5272X1);
-            chat = m5272X1;
-        } else {
-            TLRPC.Chat m5212M0 = d97.m5125s1(i).m5212M0(Long.valueOf(-j2));
-            if (m5212M0 == null) {
-                str = "";
-                chat = m5212M0;
-            } else {
-                str = m5212M0.title;
-                chat = m5212M0;
-            }
+    public final /* synthetic */ byte f72940a;
+
+    /* renamed from: b */
+    public final /* synthetic */ zq0 f72941b;
+
+    public /* synthetic */ tq0(zq0 zq0Var, byte b) {
+        this.f72940a = b;
+        this.f72941b = zq0Var;
+    }
+
+    @Override // org.telegram.tgnet.RequestDelegate
+    public final void run(final TLObject tLObject, TLRPC.TL_error tL_error) {
+        byte b = this.f72940a;
+        final zq0 zq0Var = this.f72941b;
+        switch (b) {
+            case 0:
+                final byte b2 = 1;
+                AbstractC0361gm.m8909h3(new Runnable() { // from class: rq0
+                    @Override // java.lang.Runnable
+                    public final void run() {
+                        byte b3 = b2;
+                        TLObject tLObject2 = tLObject;
+                        zq0 zq0Var2 = zq0Var;
+                        switch (b3) {
+                            case 0:
+                                zq0Var2.f94057j = new ArrayList();
+                                zq0Var2.f94056i = false;
+                                if (tLObject2 instanceof Vector) {
+                                    Vector vector = (Vector) tLObject2;
+                                    for (int i = 0; i < vector.objects.size(); i++) {
+                                        zq0Var2.f94057j.add((ioc) vector.objects.get(i));
+                                    }
+                                    ra7.m25539w1(zq0Var2.f94048a).m25805q4(zq0Var2.f94057j, false);
+                                    break;
+                                }
+                                break;
+                            default:
+                                int i2 = zq0Var2.f94048a;
+                                zq0Var2.f94059l = new ArrayList();
+                                zq0Var2.f94058k = false;
+                                if (tLObject2 instanceof nzc) {
+                                    nzc nzcVar = (nzc) tLObject2;
+                                    ra7.m25539w1(i2).m25764j4(nzcVar.chats, false);
+                                    zq0Var2.f94059l.addAll(nzcVar.chats);
+                                }
+                                xm7.m32092f(i2).m32101k(xm7.f86614T3, new Object[0]);
+                                break;
+                        }
+                    }
+                });
+                break;
+            default:
+                final byte b3 = 0;
+                AbstractC0361gm.m8909h3(new Runnable() { // from class: rq0
+                    @Override // java.lang.Runnable
+                    public final void run() {
+                        byte b32 = b3;
+                        TLObject tLObject2 = tLObject;
+                        zq0 zq0Var2 = zq0Var;
+                        switch (b32) {
+                            case 0:
+                                zq0Var2.f94057j = new ArrayList();
+                                zq0Var2.f94056i = false;
+                                if (tLObject2 instanceof Vector) {
+                                    Vector vector = (Vector) tLObject2;
+                                    for (int i = 0; i < vector.objects.size(); i++) {
+                                        zq0Var2.f94057j.add((ioc) vector.objects.get(i));
+                                    }
+                                    ra7.m25539w1(zq0Var2.f94048a).m25805q4(zq0Var2.f94057j, false);
+                                    break;
+                                }
+                                break;
+                            default:
+                                int i2 = zq0Var2.f94048a;
+                                zq0Var2.f94059l = new ArrayList();
+                                zq0Var2.f94058k = false;
+                                if (tLObject2 instanceof nzc) {
+                                    nzc nzcVar = (nzc) tLObject2;
+                                    ra7.m25539w1(i2).m25764j4(nzcVar.chats, false);
+                                    zq0Var2.f94059l.addAll(nzcVar.chats);
+                                }
+                                xm7.m32092f(i2).m32101k(xm7.f86614T3, new Object[0]);
+                                break;
+                        }
+                    }
+                });
+                break;
         }
-        FrameLayout frameLayout = new FrameLayout(activity);
-        FrameLayout frameLayout2 = new FrameLayout(activity);
-        int m16645M = AbstractC1097nl.m16645M(28.0f);
-        int m16645M2 = AbstractC1097nl.m16645M(28.0f);
-        int i2 = gkb.f23474Ri;
-        ShapeDrawable m9593c0 = gkb.m9593c0(m16645M, m16645M2, gkb.m9656x0(null, i2, false));
-        alb m6683L = elb.m6683L(i2);
-        frameLayout2.setBackground(m9593c0);
-        elb.m6709j(frameLayout2, m9593c0, m6683L, null, null);
-        qb0 qb0Var = new qb0(activity);
-        qb0Var.setRoundRadius(AbstractC1097nl.m16645M(28.0f));
-        e90 e90Var = new e90((ckb) null);
-        e90Var.m6260k(chat);
-        qb0Var.m22579g(chat, e90Var);
-        frameLayout2.addView(qb0Var, ame.m1238e(28, 28, 51));
-        qb0 qb0Var2 = new qb0(activity);
-        qb0Var2.setEmojiColorFilter(new PorterDuffColorFilter(gkb.m9656x0(null, gkb.f24271z9, false), PorterDuff.Mode.SRC_IN));
-        qb0Var2.setAnimatedEmojiDrawable(C0135cm.m4228m(i, botVerifierSettings.icon, null, 3));
-        frameLayout2.addView(qb0Var2, ame.m1237d(20, 20.0f, 19, 34.0f, 0.0f, 0.0f, 0.0f));
-        oia oiaVar = new oia(activity);
-        elb.m6693V(oiaVar, gkb.f23883j5, null);
-        oiaVar.setTextSize(13);
-        oiaVar.setEllipsizeByGradient(true);
-        oiaVar.mo17750l(str, false);
-        oiaVar.setWidthWrapContent(true);
-        frameLayout2.addView(oiaVar, ame.m1237d(-2, -2.0f, 19, 57.0f, 0.0f, 10.0f, 0.0f));
-        frameLayout.addView(frameLayout2, ame.m1237d(-2, -2.0f, 17, 16.0f, 0.0f, 16.0f, 0.0f));
-        boolean[] zArr = new boolean[1];
-        AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(activity);
-        String m24195M0 = s76.m24195M0(2131752971, null);
-        DialogC1536sd dialogC1536sd = alertDialog$Builder.f50649a;
-        dialogC1536sd.f66220S = m24195M0;
-        dialogC1536sd.f66224U = s76.m24195M0(j2 >= 0 ? 2131752972 : 2131752973, null);
-        alertDialog$Builder.m18804n(frameLayout);
-        alertDialog$Builder.m18797g(s76.m24195M0(2131752563, null), null);
-        alertDialog$Builder.m18800j(s76.m24195M0(2131745996, null), new rq0(zArr, i, j, j2, oq0Var));
-        alertDialog$Builder.m18793c(-1);
-        alertDialog$Builder.m18805o();
     }
 }

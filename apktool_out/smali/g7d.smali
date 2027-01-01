@@ -1,96 +1,101 @@
 .class public final Lg7d;
-.super Lnff;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lf7d;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final transient h:[Ljava/lang/Object;
-
-.field public final transient n:Z
-
-.field public final transient r:Z
-
-
-# direct methods
-.method public constructor <init>(I[Ljava/lang/Object;)V
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x3
-
-    .line 2
-    invoke-direct {p0, v0}, Lfad;-><init>(B)V
-
-    .line 3
-    .line 4
-    .line 5
-    iput-object p2, p0, Lg7d;->h:[Ljava/lang/Object;
-
-    .line 6
-    .line 7
-    iput-boolean p1, p0, Lg7d;->n:Z
-
-    .line 8
-    .line 9
-    const/4 p1, 0x1
-
-    .line 10
-    iput-boolean p1, p0, Lg7d;->r:Z
-
-    .line 11
-    .line 12
-    return-void
-.end method
+.field public bytes:Lorg/telegram/tgnet/NativeByteBuffer;
 
 
 # virtual methods
-.method public final get(I)Ljava/lang/Object;
+.method public final freeResources()V
     .locals 1
 
     .line 1
-    iget-boolean v0, p0, Lg7d;->r:Z
+    iget-boolean v0, p0, Lorg/telegram/tgnet/TLObject;->disableFree:Z
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, Lb2f;->a(II)V
+    if-nez v0, :cond_0
 
     .line 4
     .line 5
+    iget-object v0, p0, Lg7d;->bytes:Lorg/telegram/tgnet/NativeByteBuffer;
+
     .line 6
-    shl-int/lit8 p1, p1, 0x1
-
     .line 7
+    if-eqz v0, :cond_0
+
     .line 8
-    iget-boolean v0, p0, Lg7d;->n:Z
-
     .line 9
+    invoke-virtual {v0}, Lorg/telegram/tgnet/NativeByteBuffer;->reuse()V
+
     .line 10
-    add-int/2addr p1, v0
-
     .line 11
-    iget-object p0, p0, Lg7d;->h:[Ljava/lang/Object;
-
     .line 12
+    const/4 v0, 0x0
+
     .line 13
-    aget-object p0, p0, p1
+    iput-object v0, p0, Lg7d;->bytes:Lorg/telegram/tgnet/NativeByteBuffer;
 
     .line 14
     .line 15
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 16
-    .line 17
-    .line 18
-    return-object p0
+    :cond_0
+    return-void
 .end method
 
-.method public final size()I
+.method public final getName()Ljava/lang/String;
     .locals 0
 
     .line 1
-    iget-boolean p0, p0, Lg7d;->r:Z
+    const-string p0, "upload.cdnFile"
 
     .line 2
     .line 3
-    return p0
+    return-object p0
+.end method
+
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 0
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readByteBuffer(Z)Lorg/telegram/tgnet/NativeByteBuffer;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    iput-object p1, p0, Lg7d;->bytes:Lorg/telegram/tgnet/NativeByteBuffer;
+
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, -0x566035b1
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object p0, p0, Lg7d;->bytes:Lorg/telegram/tgnet/NativeByteBuffer;
+
+    .line 8
+    .line 9
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeByteBuffer(Lorg/telegram/tgnet/NativeByteBuffer;)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
 .end method

@@ -1,105 +1,127 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class c83 {
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+import android.view.View;
+import android.view.ViewPropertyAnimator;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class c83 extends AnimatorListenerAdapter {
 
     /* renamed from: a */
-    public final String f7854a;
+    public final /* synthetic */ byte f7755a;
 
     /* renamed from: b */
-    public int f7855b;
+    public final /* synthetic */ o69 f7756b;
 
     /* renamed from: c */
-    public long f7856c;
+    public final /* synthetic */ int f7757c;
 
     /* renamed from: d */
-    public final uv6 f7857d;
+    public final /* synthetic */ View f7758d;
 
     /* renamed from: e */
-    public boolean f7858e;
+    public final /* synthetic */ int f7759e;
 
     /* renamed from: f */
-    public boolean f7859f;
+    public final /* synthetic */ ViewPropertyAnimator f7760f;
 
-    /* renamed from: g */
-    public final /* synthetic */ d83 f7860g;
+    /* renamed from: h */
+    public final /* synthetic */ bja f7761h;
 
-    public c83(d83 d83Var, String str, int i, uv6 uv6Var) {
-        this.f7860g = d83Var;
-        this.f7854a = str;
-        this.f7855b = i;
-        this.f7856c = uv6Var == null ? -1L : uv6Var.f74414d;
-        if (uv6Var == null || !uv6Var.m27097c()) {
-            return;
+    public /* synthetic */ c83(bja bjaVar, o69 o69Var, int i, View view, int i2, ViewPropertyAnimator viewPropertyAnimator, byte b) {
+        this.f7755a = b;
+        this.f7761h = bjaVar;
+        this.f7756b = o69Var;
+        this.f7757c = i;
+        this.f7758d = view;
+        this.f7759e = i2;
+        this.f7760f = viewPropertyAnimator;
+    }
+
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationCancel(Animator animator) {
+        byte b = this.f7755a;
+        int i = this.f7759e;
+        int i2 = this.f7757c;
+        View view = this.f7758d;
+        switch (b) {
+            case 0:
+                if (i2 != 0) {
+                    view.setTranslationX(0.0f);
+                }
+                if (i != 0) {
+                    view.setTranslationY(0.0f);
+                    break;
+                }
+                break;
+            default:
+                if (i2 != 0) {
+                    view.setTranslationX(0.0f);
+                }
+                if (i != 0) {
+                    view.setTranslationY(0.0f);
+                }
+                View view2 = this.f7756b.f49577a;
+                if (!(view2 instanceof mc3)) {
+                    if (view2 instanceof zg3) {
+                        ((zg3) view2).f93343a = false;
+                        break;
+                    }
+                } else {
+                    ((mc3) view2).setMoving(false);
+                    break;
+                }
+                break;
         }
-        this.f7857d = uv6Var;
+    }
+
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        byte b = this.f7755a;
+        o69 o69Var = this.f7756b;
+        bja bjaVar = this.f7761h;
+        ViewPropertyAnimator viewPropertyAnimator = this.f7760f;
+        switch (b) {
+            case 0:
+                viewPropertyAnimator.setListener(null);
+                g83 g83Var = (g83) bjaVar;
+                g83Var.mo1542P(o69Var);
+                g83Var.m2457v(o69Var);
+                g83Var.f20622z.remove(o69Var);
+                g83Var.m7796G();
+                g83Var.mo2464z(o69Var);
+                break;
+            default:
+                viewPropertyAnimator.setListener(null);
+                qe3 qe3Var = (qe3) bjaVar;
+                qe3Var.m2457v(o69Var);
+                qe3Var.f62767w.remove(o69Var);
+                qe3Var.m24691A();
+                View view = o69Var.f49577a;
+                if (view instanceof mc3) {
+                    ((mc3) view).setMoving(false);
+                } else if (view instanceof zg3) {
+                    ((zg3) view).f93343a = false;
+                }
+                View view2 = this.f7758d;
+                view2.setTranslationX(0.0f);
+                view2.setTranslationY(0.0f);
+                break;
+        }
+    }
+
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationStart(Animator animator) {
+        byte b = this.f7755a;
     }
 
     /* renamed from: a */
-    public final boolean m3698a(C0133ck c0133ck) {
-        uv6 uv6Var = c0133ck.f8761d;
-        dob dobVar = c0133ck.f8759b;
-        if (uv6Var == null) {
-            return this.f7855b != c0133ck.f8760c;
-        }
-        long j = this.f7856c;
-        if (j == -1) {
-            return false;
-        }
-        if (uv6Var.f74414d > j) {
-            return true;
-        }
-        uv6 uv6Var2 = this.f7857d;
-        if (uv6Var2 == null) {
-            return false;
-        }
-        int i = uv6Var2.f74412b;
-        int mo3115b = dobVar.mo3115b(uv6Var.f74411a);
-        int mo3115b2 = dobVar.mo3115b(uv6Var2.f74411a);
-        if (uv6Var.f74414d < uv6Var2.f74414d || mo3115b < mo3115b2) {
-            return false;
-        }
-        if (mo3115b > mo3115b2) {
-            return true;
-        }
-        if (!uv6Var.m27097c()) {
-            int i2 = uv6Var.f74415e;
-            return i2 == -1 || i2 > i;
-        }
-        int i3 = uv6Var.f74412b;
-        int i4 = uv6Var.f74413c;
-        if (i3 <= i) {
-            return i3 == i && i4 > uv6Var2.f74413c;
-        }
-        return true;
+    private final void m3230a(Animator animator) {
     }
 
-    /* JADX WARN: Code restructure failed: missing block: B:4:0x000e, code lost:
-    
-        if (r0 < r8.mo3123o()) goto L15;
-     */
     /* renamed from: b */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final boolean m3699b(dob dobVar, dob dobVar2) {
-        uv6 uv6Var;
-        int i = this.f7855b;
-        if (i < dobVar.mo3123o()) {
-            d83 d83Var = this.f7860g;
-            cob cobVar = d83Var.f11639a;
-            dobVar.m5850n(i, cobVar);
-            for (int i2 = cobVar.f9389m; i2 <= cobVar.f9390n; i2++) {
-                int mo3115b = dobVar2.mo3115b(dobVar.mo3121l(i2));
-                if (mo3115b != -1) {
-                    i = dobVar2.mo3118f(mo3115b, d83Var.f11640b, false).f3107c;
-                    break;
-                }
-            }
-            i = -1;
-        }
-        this.f7855b = i;
-        return i != -1 && ((uv6Var = this.f7857d) == null || dobVar2.mo3115b(uv6Var.f74411a) != -1);
+    private final void m3231b(Animator animator) {
     }
 }

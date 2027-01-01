@@ -1,45 +1,41 @@
 .class public final Laf4;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Landroid/widget/FrameLayout;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public a:F
-
-.field public b:F
-
-.field public c:F
-
-.field public d:F
-
-.field public e:F
-
-.field public f:F
-
-.field public g:F
-
-.field public h:F
-
-.field public i:F
-
-.field public j:I
-
-.field public final synthetic k:Lbf4;
+.field public a:Lx09;
 
 
-# direct methods
-.method public constructor <init>(Lbf4;)V
-    .locals 0
+# virtual methods
+.method public final onMeasure(II)V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-static {p1}, Landroid/view/View$MeasureSpec;->getSize(I)I
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Laf4;->k:Lbf4;
+    move-result p1
 
     .line 5
+    const/high16 v0, 0x40000000    # 2.0f
+
     .line 6
+    .line 7
+    invoke-static {p1, v0}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    .line 8
+    .line 9
+    .line 10
+    move-result p1
+
+    .line 11
+    invoke-super {p0, p1, p2}, Landroid/widget/FrameLayout;->onMeasure(II)V
+
+    .line 12
+    .line 13
+    .line 14
     return-void
 .end method

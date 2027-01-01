@@ -1,6 +1,6 @@
 .class public final synthetic Lvm8;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -9,259 +9,177 @@
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lorg/telegram/ui/ProfileActivity;
-
-.field public final synthetic c:Lorg/telegram/tgnet/TLRPC$TL_error;
-
-.field public final synthetic d:Lorg/telegram/tgnet/TLObject;
+.field public final synthetic b:Lym8;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lorg/telegram/ui/ProfileActivity;Lorg/telegram/tgnet/TLRPC$TL_error;Lorg/telegram/tgnet/TLObject;B)V
+.method public synthetic constructor <init>(Lym8;B)V
     .locals 0
 
     .line 1
-    iput-byte p4, p0, Lvm8;->a:B
+    iput-byte p2, p0, Lvm8;->a:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Lvm8;->b:Lorg/telegram/ui/ProfileActivity;
+    iput-object p1, p0, Lvm8;->b:Lym8;
 
     .line 4
     .line 5
-    iput-object p2, p0, Lvm8;->c:Lorg/telegram/tgnet/TLRPC$TL_error;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
     .line 7
-    iput-object p3, p0, Lvm8;->d:Lorg/telegram/tgnet/TLObject;
-
     .line 8
-    .line 9
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 10
-    .line 11
-    .line 12
     return-void
 .end method
 
 
 # virtual methods
 .method public final run()V
-    .locals 5
+    .locals 10
 
     .line 1
     iget-byte v0, p0, Lvm8;->a:B
 
     .line 2
     .line 3
-    const v1, 0x7f0fd2b1
+    iget-object p0, p0, Lvm8;->b:Lym8;
 
     .line 4
     .line 5
-    .line 6
-    const/4 v2, 0x0
-
-    .line 7
-    iget-object v3, p0, Lvm8;->d:Lorg/telegram/tgnet/TLObject;
-
-    .line 8
-    .line 9
-    iget-object v4, p0, Lvm8;->c:Lorg/telegram/tgnet/TLRPC$TL_error;
-
-    .line 10
-    .line 11
-    iget-object p0, p0, Lvm8;->b:Lorg/telegram/ui/ProfileActivity;
-
-    .line 12
-    .line 13
     packed-switch v0, :pswitch_data_0
 
+    .line 6
+    .line 7
+    .line 8
+    iget-object v0, p0, Lym8;->d:Lorg/telegram/ui/PrivacyControlActivity;
+
+    .line 9
+    .line 10
+    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getParentActivity()Landroid/app/Activity;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object v1
+
     .line 14
+    const v2, 0x7f0ff0f9
+
     .line 15
     .line 16
-    sget-object v0, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
-
     .line 17
+    const/4 v3, 0x0
+
     .line 18
-    if-eqz v4, :cond_0
+    invoke-static {v2, v3}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 19
     .line 20
-    invoke-static {v4}, La01;->e0(Lorg/telegram/tgnet/TLRPC$TL_error;)V
-
     .line 21
+    move-result-object v2
+
     .line 22
+    const v4, 0x7f0ff0fe
+
     .line 23
-    goto :goto_0
-
     .line 24
-    :cond_0
-    instance-of v0, v3, Lorg/telegram/tgnet/TLRPC$TL_boolFalse;
-
     .line 25
-    .line 26
-    if-eqz v0, :cond_1
+    invoke-static {v4, v3}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
+    .line 26
     .line 27
     .line 28
-    invoke-static {p0}, La01;->b0(Lorg/telegram/ui/ActionBar/e;)La01;
+    move-result-object v3
 
     .line 29
+    new-instance v5, Lwm8;
+
     .line 30
     .line 31
-    move-result-object p0
+    const/4 v4, 0x1
 
     .line 32
-    invoke-static {v2, v1, p0, v2}, Lbi8;->w(Ljava/lang/String;ILa01;Lckb;)V
+    invoke-direct {v5, p0, v4}, Lwm8;-><init>(Lym8;B)V
 
     .line 33
     .line 34
     .line 35
-    :cond_1
-    :goto_0
-    return-void
+    const/4 v8, 0x0
 
     .line 36
-    :pswitch_0
-    sget-object v0, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
+    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getResourceProvider()Ls7e;
 
     .line 37
     .line 38
-    if-eqz v4, :cond_2
-
     .line 39
+    move-result-object v9
+
     .line 40
-    invoke-static {v4}, La01;->e0(Lorg/telegram/tgnet/TLRPC$TL_error;)V
+    const/4 v4, 0x0
 
     .line 41
+    const/4 v6, 0x0
+
     .line 42
+    const/4 v7, 0x0
+
     .line 43
-    goto :goto_1
+    invoke-static/range {v1 .. v9}, Lmk;->l(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Lxeb;Ltwe;Ljava/lang/Runnable;ZZLs7e;)Lqz4;
 
     .line 44
-    :cond_2
-    instance-of v0, v3, Lorg/telegram/tgnet/TLRPC$TL_boolFalse;
-
     .line 45
     .line 46
-    if-eqz v0, :cond_3
+    move-result-object p0
 
     .line 47
-    .line 48
-    invoke-static {p0}, La01;->b0(Lorg/telegram/ui/ActionBar/e;)La01;
+    iget-object p0, p0, Lqz4;->b:Ljava/lang/Object;
 
+    .line 48
     .line 49
+    check-cast p0, Lbv0;
+
     .line 50
     .line 51
-    move-result-object p0
+    invoke-virtual {v0, p0}, Lorg/telegram/ui/ActionBar/e;->showDialog(Landroid/app/Dialog;)Landroid/app/Dialog;
 
     .line 52
-    invoke-static {v2, v1, p0, v2}, Lbi8;->w(Ljava/lang/String;ILa01;Lckb;)V
-
     .line 53
     .line 54
-    .line 55
-    :cond_3
-    :goto_1
     return-void
+
+    .line 55
+    :pswitch_0
+    iget-object p0, p0, Lym8;->d:Lorg/telegram/ui/PrivacyControlActivity;
 
     .line 56
-    :pswitch_1
-    sget-object v0, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
-
     .line 57
+    new-instance v0, Lorg/telegram/ui/PremiumPreviewFragment;
+
     .line 58
-    if-eqz v4, :cond_4
-
     .line 59
+    const-string v1, "noncontacts"
+
     .line 60
-    invoke-static {v4}, La01;->e0(Lorg/telegram/tgnet/TLRPC$TL_error;)V
-
     .line 61
+    const/4 v2, 0x0
+
     .line 62
+    invoke-direct {v0, v2, v1}, Lorg/telegram/ui/PremiumPreviewFragment;-><init>(ILjava/lang/String;)V
+
     .line 63
-    goto :goto_2
-
     .line 64
-    :cond_4
-    instance-of v0, v3, Lorg/telegram/tgnet/TLRPC$TL_boolFalse;
-
     .line 65
-    .line 66
-    if-eqz v0, :cond_5
+    invoke-virtual {p0, v0}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
 
+    .line 66
     .line 67
     .line 68
-    invoke-static {p0}, La01;->b0(Lorg/telegram/ui/ActionBar/e;)La01;
+    return-void
 
     .line 69
-    .line 70
-    .line 71
-    move-result-object p0
-
-    .line 72
-    invoke-static {v2, v1, p0, v2}, Lbi8;->w(Ljava/lang/String;ILa01;Lckb;)V
-
-    .line 73
-    .line 74
-    .line 75
-    :cond_5
-    :goto_2
-    return-void
-
-    .line 76
-    :pswitch_2
-    sget-object v0, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
-
-    .line 77
-    .line 78
-    if-eqz v4, :cond_6
-
-    .line 79
-    .line 80
-    invoke-static {v4}, La01;->e0(Lorg/telegram/tgnet/TLRPC$TL_error;)V
-
-    .line 81
-    .line 82
-    .line 83
-    goto :goto_3
-
-    .line 84
-    :cond_6
-    instance-of v0, v3, Lorg/telegram/tgnet/TLRPC$TL_boolFalse;
-
-    .line 85
-    .line 86
-    if-eqz v0, :cond_7
-
-    .line 87
-    .line 88
-    invoke-static {p0}, La01;->b0(Lorg/telegram/ui/ActionBar/e;)La01;
-
-    .line 89
-    .line 90
-    .line 91
-    move-result-object p0
-
-    .line 92
-    invoke-static {v2, v1, p0, v2}, Lbi8;->w(Ljava/lang/String;ILa01;Lckb;)V
-
-    .line 93
-    .line 94
-    .line 95
-    :cond_7
-    :goto_3
-    return-void
-
-    .line 96
-    nop
-
-    .line 97
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

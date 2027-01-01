@@ -1,121 +1,155 @@
-.class public final synthetic Lhq5;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public abstract Lhq5;
+.super Landroid/widget/FrameLayout;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
-# interfaces
-.implements Landroid/view/View$OnClickListener;
+
+# static fields
+.field public static final synthetic e:I
 
 
 # instance fields
-.field public final synthetic a:Z
+.field public a:Lcq5;
 
-.field public final synthetic b:Ljava/util/HashSet;
+.field public b:Lgq5;
 
-.field public final synthetic c:I
+.field public c:Lfq5;
 
-.field public final synthetic d:Lv8c;
-
-.field public final synthetic e:Lj2b;
-
-
-# direct methods
-.method public synthetic constructor <init>(ZLjava/util/HashSet;ILv8c;Lj2b;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-boolean p1, p0, Lhq5;->a:Z
-
-    .line 5
-    .line 6
-    iput-object p2, p0, Lhq5;->b:Ljava/util/HashSet;
-
-    .line 7
-    .line 8
-    iput p3, p0, Lhq5;->c:I
-
-    .line 9
-    .line 10
-    iput-object p4, p0, Lhq5;->d:Lv8c;
-
-    .line 11
-    .line 12
-    iput-object p5, p0, Lhq5;->e:Lj2b;
-
-    .line 13
-    .line 14
-    return-void
-.end method
+.field public d:Z
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 2
+.method public final a(Z)V
+    .locals 1
 
     .line 1
-    iget-boolean p1, p0, Lhq5;->a:Z
+    iget-boolean v0, p0, Lhq5;->d:Z
 
     .line 2
     .line 3
-    iget-object v0, p0, Lhq5;->b:Ljava/util/HashSet;
+    if-eq v0, p1, :cond_0
 
     .line 4
     .line 5
-    iget v1, p0, Lhq5;->c:I
+    iput-boolean p1, p0, Lhq5;->d:Z
 
     .line 6
     .line 7
-    if-eqz p1, :cond_0
+    iget-object p0, p0, Lhq5;->c:Lfq5;
 
     .line 8
     .line 9
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    if-eqz p0, :cond_0
 
     .line 10
     .line 11
-    .line 12
-    move-result-object p1
+    check-cast p0, Lqn1;
 
+    .line 12
     .line 13
-    invoke-virtual {v0, p1}, Ljava/util/HashSet;->remove(Ljava/lang/Object;)Z
+    iget-object p0, p0, Lqn1;->a:Lpr1;
 
     .line 14
     .line 15
-    .line 16
-    goto :goto_0
+    iget-object p0, p0, Lpr1;->e0:Ljo1;
 
+    .line 16
     .line 17
-    :cond_0
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    if-eqz p0, :cond_0
 
     .line 18
     .line 19
+    invoke-virtual {p0, p1}, Lorg/telegram/ui/Components/ChatActivityEnterView;->setRoundVideoUiFrameClockActive(Z)V
+
     .line 20
-    move-result-object p1
-
     .line 21
-    invoke-virtual {v0, p1}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
-
     .line 22
-    .line 23
-    .line 24
-    :goto_0
-    iget-object p1, p0, Lhq5;->d:Lv8c;
+    :cond_0
+    return-void
+.end method
 
-    .line 25
-    .line 26
-    iget-object p0, p0, Lhq5;->e:Lj2b;
+.method public abstract getButtonsLayout()Landroid/view/View;
+.end method
 
-    .line 27
-    .line 28
-    invoke-interface {p1, p0}, Lv8c;->a(Ljava/lang/Object;)V
+.method public abstract getCameraContainer()Leq5;
+.end method
 
-    .line 29
-    .line 30
-    .line 31
+.method public abstract getCameraRect()Landroid/graphics/RectF;
+.end method
+
+.method public abstract getMuteImageView()Landroid/view/View;
+.end method
+
+.method public abstract getPaint()Landroid/graphics/Paint;
+.end method
+
+.method public abstract getTextureView()Landroid/view/TextureView;
+.end method
+
+.method public final setAnimationCallback(Lcq5;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lhq5;->a:Lcq5;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public abstract setInternalPadding(I)V
+.end method
+
+.method public abstract setIsMessageTransition(Z)V
+.end method
+
+.method public final setRecordingUiFrameCallback(Lfq5;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lhq5;->c:Lfq5;
+
+    .line 2
+    .line 3
+    if-eqz p1, :cond_0
+
+    .line 4
+    .line 5
+    iget-boolean p0, p0, Lhq5;->d:Z
+
+    .line 6
+    .line 7
+    check-cast p1, Lqn1;
+
+    .line 8
+    .line 9
+    iget-object p1, p1, Lqn1;->a:Lpr1;
+
+    .line 10
+    .line 11
+    iget-object p1, p1, Lpr1;->e0:Ljo1;
+
+    .line 12
+    .line 13
+    if-eqz p1, :cond_0
+
+    .line 14
+    .line 15
+    invoke-virtual {p1, p0}, Lorg/telegram/ui/Components/ChatActivityEnterView;->setRoundVideoUiFrameClockActive(Z)V
+
+    .line 16
+    .line 17
+    .line 18
+    :cond_0
+    return-void
+.end method
+
+.method public final setTrimCallback(Lgq5;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lhq5;->b:Lgq5;
+
+    .line 2
+    .line 3
     return-void
 .end method

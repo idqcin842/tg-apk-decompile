@@ -1,66 +1,50 @@
 package p000;
 
-import android.content.Context;
-import com.google.android.gms.tasks.Task;
-import java.util.HashMap;
+import android.graphics.Point;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class dye {
-
-    /* renamed from: j */
-    public static vhf f14024j;
-
-    /* renamed from: k */
-    public static final p7d f14025k;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class dye implements View.OnLayoutChangeListener {
 
     /* renamed from: a */
-    public final String f14026a;
+    public Boolean f13706a;
 
     /* renamed from: b */
-    public final String f14027b;
+    public boolean f13707b;
 
     /* renamed from: c */
-    public final jxe f14028c;
+    public final /* synthetic */ zl8 f13708c;
 
-    /* renamed from: d */
-    public final tfa f14029d;
-
-    /* renamed from: e */
-    public final Task f14030e;
-
-    /* renamed from: f */
-    public final Task f14031f;
-
-    /* renamed from: g */
-    public final String f14032g;
-
-    /* renamed from: h */
-    public final int f14033h;
-
-    /* renamed from: i */
-    public final HashMap f14034i = new HashMap();
-
-    static {
-        Object[] objArr = {"optional-module-barcode", "com.google.android.gms.vision.barcode"};
-        objArr[0].getClass();
-        objArr[1].getClass();
-        f14025k = new p7d(objArr);
+    public dye(zl8 zl8Var, View view) {
+        this.f13708c = zl8Var;
+        tma tmaVar = new tma((Object) view, (ai4) tma.f72709p, 0.0f);
+        zl8Var.f93639c = tmaVar;
+        tmaVar.f72728m.m29220a(1.0f);
+        ((tma) zl8Var.f93639c).f72728m.m29221b(350.0f);
     }
 
-    public dye(Context context, tfa tfaVar, jxe jxeVar, String str) {
-        this.f14026a = context.getPackageName();
-        this.f14027b = qk2.m22744a(context);
-        this.f14029d = tfaVar;
-        this.f14028c = jxeVar;
-        sze.m25344k();
-        this.f14032g = str;
-        re6.m23462z0();
-        this.f14030e = re6.m23461D0(new yc7(this, (byte) 4));
-        re6.m23462z0();
-        tfaVar.getClass();
-        this.f14031f = re6.m23461D0(new sxe(tfaVar, (byte) 0));
-        p7d p7dVar = f14025k;
-        this.f14033h = p7dVar.containsKey(str) ? fo3.m7739d(context, (String) p7dVar.get(str), false) : -1;
+    @Override // android.view.View.OnLayoutChangeListener
+    public final void onLayoutChange(View view, int i, int i2, int i3, int i4, int i5, int i6, int i7, int i8) {
+        Point point = AbstractC0361gm.f23080q;
+        boolean z = point.x > point.y;
+        Boolean bool = this.f13706a;
+        if (bool == null || bool.booleanValue() != z) {
+            this.f13706a = Boolean.valueOf(z);
+            this.f13707b = true;
+        }
+        if (i6 == 0 || i6 == i2 || this.f13707b) {
+            this.f13707b = false;
+            return;
+        }
+        zl8 zl8Var = this.f13708c;
+        ((tma) zl8Var.f93639c).m27994d();
+        if (view.getVisibility() != 0) {
+            view.setTranslationY(0.0f);
+            return;
+        }
+        ((tma) zl8Var.f93639c).f72728m.f75927i = 0.0d;
+        view.setTranslationY((i6 - i2) + 0.0f);
+        ((tma) zl8Var.f93639c).m27998h();
     }
 }

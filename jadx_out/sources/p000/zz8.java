@@ -1,62 +1,37 @@
 package p000;
 
-import android.media.Rating;
+import android.view.animation.Interpolator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class zz8 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class zz8 implements Interpolator {
+
     /* renamed from: a */
-    public static float m32701a(Rating rating) {
-        return rating.getPercentRating();
-    }
+    public final /* synthetic */ boolean f94679a;
 
     /* renamed from: b */
-    public static int m32702b(Rating rating) {
-        return rating.getRatingStyle();
-    }
+    public final /* synthetic */ float f94680b;
 
     /* renamed from: c */
-    public static float m32703c(Rating rating) {
-        return rating.getStarRating();
-    }
+    public final /* synthetic */ float f94681c;
 
     /* renamed from: d */
-    public static boolean m32704d(Rating rating) {
-        return rating.hasHeart();
+    public final /* synthetic */ Interpolator f94682d;
+
+    public /* synthetic */ zz8(boolean z, float f, float f2, Interpolator interpolator) {
+        this.f94679a = z;
+        this.f94680b = f;
+        this.f94681c = f2;
+        this.f94682d = interpolator;
     }
 
-    /* renamed from: e */
-    public static boolean m32705e(Rating rating) {
-        return rating.isRated();
-    }
-
-    /* renamed from: f */
-    public static boolean m32706f(Rating rating) {
-        return rating.isThumbUp();
-    }
-
-    /* renamed from: g */
-    public static Rating m32707g(boolean z) {
-        return Rating.newHeartRating(z);
-    }
-
-    /* renamed from: h */
-    public static Rating m32708h(float f) {
-        return Rating.newPercentageRating(f);
-    }
-
-    /* renamed from: i */
-    public static Rating m32709i(int i, float f) {
-        return Rating.newStarRating(i, f);
-    }
-
-    /* renamed from: j */
-    public static Rating m32710j(boolean z) {
-        return Rating.newThumbRating(z);
-    }
-
-    /* renamed from: k */
-    public static Rating m32711k(int i) {
-        return Rating.newUnratedRating(i);
+    @Override // android.animation.TimeInterpolator
+    public final float getInterpolation(float f) {
+        boolean z = this.f94679a;
+        float f2 = this.f94680b;
+        float f3 = this.f94681c;
+        Interpolator interpolator = this.f94682d;
+        float f4 = (f - f2) / (f3 - f2);
+        return z ? 1.0f - interpolator.getInterpolation(1.0f - geh.m8376a(f4, 0.0f, 1.0f)) : interpolator.getInterpolation(geh.m8376a(f4, 0.0f, 1.0f));
     }
 }

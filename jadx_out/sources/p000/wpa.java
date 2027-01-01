@@ -1,179 +1,100 @@
 package p000;
 
-import android.animation.ValueAnimator;
-import android.graphics.RectF;
-import android.opengl.Matrix;
+import android.content.Context;
+import android.view.View;
 import java.util.ArrayList;
+import org.telegram.messenger.web.R;
+import org.telegram.p006ui.LaunchActivity;
+import org.telegram.tgnet.ConnectionsManager;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.p005tl.TL_stars;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class wpa {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class wpa extends tba {
 
-    /* renamed from: a */
-    public final xpa f81207a;
+    /* renamed from: T2 */
+    public final /* synthetic */ xra f83532T2;
 
-    /* renamed from: d */
-    public spa f81210d;
-
-    /* renamed from: f */
-    public int f81212f;
-
-    /* renamed from: g */
-    public byte f81213g;
-
-    /* renamed from: j */
-    public float f81216j;
-
-    /* renamed from: k */
-    public float f81217k;
-
-    /* renamed from: b */
-    public final ArrayList f81208b = new ArrayList();
-
-    /* renamed from: c */
-    public int f81209c = 0;
-
-    /* renamed from: e */
-    public boolean f81211e = false;
-
-    /* renamed from: h */
-    public final float[] f81214h = new float[16];
-
-    /* renamed from: i */
-    public float[] f81215i = new float[16];
-
-    /* renamed from: l */
-    public boolean f81218l = false;
-
-    public wpa(xpa xpaVar) {
-        this.f81207a = xpaVar;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public wpa(xra xraVar, Context context, String str, String str2, s7e s7eVar) {
+        super(context, null, null, str, null, false, str2, null, false, false, true, null, s7eVar);
+        this.f83532T2 = xraVar;
+        this.f71794U1 = true;
     }
 
-    /* renamed from: a */
-    public final void m29707a(int i) {
-        this.f81208b.add(new vpa(3, 0.0f, 0.0f, i, -1, 0.0f, null, null));
-    }
-
-    /* renamed from: b */
-    public final void m29708b() {
-        spa spaVar;
-        boolean z = this.f81211e;
-        xpa xpaVar = this.f81207a;
-        if (!z) {
-            int i = this.f81209c;
-            ArrayList arrayList = this.f81208b;
-            if (i < arrayList.size()) {
-                vpa vpaVar = (vpa) arrayList.get(this.f81209c);
-                this.f81209c++;
-                int i2 = vpaVar.f76617a;
-                float f = vpaVar.f76618b;
-                int i3 = vpaVar.f76621e;
-                byte b = vpaVar.f76620d;
-                int m2810F = bi8.m2810F(i2);
-                if (m2810F == 0) {
-                    uq8 uq8Var = vpaVar.f76624h;
-                    if (uq8Var != null) {
-                        uq8Var.run();
+    @Override // p000.tba
+    /* renamed from: H0 */
+    public final void mo218H0(jg6 jg6Var, int i, TLRPC.TL_forumTopic tL_forumTopic, boolean z) {
+        if (z) {
+            q01 mo2686i = mo2686i();
+            if (jg6Var.m13141m() == 1) {
+                long m13138j = jg6Var.m13138j(0);
+                if (m13138j == sue.m27337h(this.f6389a).f70520n) {
+                    j01 m24290G = mo2686i.m24290G(R.raw.saved_messages, 5000, AbstractC0361gm.m8854X2(x96.m31752a0(null, null, 2131748525, new Object[0])));
+                    m24290G.f32730s = false;
+                    m24290G.f32732u = true;
+                    m24290G.mo11281j();
+                } else {
+                    int i2 = this.f6389a;
+                    if (m13138j < 0) {
+                        j01 m24290G2 = mo2686i.m24290G(R.raw.forward, 5000, AbstractC0361gm.m8854X2(x96.m31752a0(null, null, 2131748529, tL_forumTopic != null ? tL_forumTopic.title : ra7.m25539w1(i2).m25636O0(Long.valueOf(-m13138j)).title)));
+                        m24290G2.f32730s = false;
+                        m24290G2.f32732u = true;
+                        m24290G2.mo11281j();
+                    } else {
+                        j01 m24290G3 = mo2686i.m24290G(R.raw.forward, 5000, AbstractC0361gm.m8854X2(x96.m31752a0(null, null, 2131748529, ra7.m25539w1(i2).m25713b2(Long.valueOf(m13138j)).first_name)));
+                        m24290G3.f32730s = false;
+                        m24290G3.f32732u = true;
+                        m24290G3.mo11281j();
                     }
-                    m29708b();
-                    return;
                 }
-                if (m2810F == 1) {
-                    xpaVar.f84582d = (vpaVar.f76619c * 0.01f) + xpaVar.f84582d;
-                    xpaVar.f84583e = (f * 0.01f) + xpaVar.f84583e;
-                    this.f81212f = 1;
-                    this.f81213g = (byte) 1;
-                    return;
-                }
-                if (m2810F == 2) {
-                    this.f81212f = b;
-                    this.f81213g = b;
-                    return;
-                }
-                if (m2810F == 3) {
-                    System.arraycopy(xpaVar.f84581c, 0, this.f81214h, 0, 16);
-                    float f2 = vpaVar.f76622f;
-                    float[] fArr = new float[16];
-                    Matrix.setIdentityM(fArr, 0);
-                    if (f2 != 0.0f) {
-                        Matrix.rotateM(fArr, 0, -f2, 0.0f, 0.0f, 1.0f);
-                    }
-                    if (i3 == 0) {
-                        Matrix.rotateM(fArr, 0, 90.0f, 0.0f, 1.0f, 0.0f);
-                    } else if (i3 == 1) {
-                        Matrix.rotateM(fArr, 0, -90.0f, 0.0f, 1.0f, 0.0f);
-                    } else if (i3 == 2) {
-                        Matrix.rotateM(fArr, 0, 90.0f, 1.0f, 0.0f, 0.0f);
-                    } else if (i3 == 3) {
-                        Matrix.rotateM(fArr, 0, -90.0f, 1.0f, 0.0f, 0.0f);
-                    } else if (i3 == 4) {
-                        Matrix.rotateM(fArr, 0, 180.0f, 0.0f, 1.0f, 0.0f);
-                    }
-                    this.f81215i = fArr;
-                    this.f81213g = b;
-                    this.f81212f = b;
-                    this.f81216j = xpaVar.f84582d;
-                    this.f81217k = xpaVar.f84583e;
-                    return;
-                }
-                if (m2810F != 4) {
-                    if (m2810F == 5) {
-                        xpaVar.f84584f = f > 0.0f;
-                        m29708b();
-                        return;
-                    }
-                    return;
-                }
-                this.f81218l = true;
-                bqa bqaVar = vpaVar.f76623g;
-                int i4 = xpa.f84572K;
-                ValueAnimator valueAnimator = xpaVar.f84576H;
-                if (valueAnimator != null) {
-                    valueAnimator.cancel();
-                    xpaVar.f84576H = null;
-                }
-                RectF rectF = new RectF();
-                rectF.left = bqaVar.getX() - xpaVar.getX();
-                rectF.top = bqaVar.getY() - xpaVar.getY();
-                rectF.right = rectF.left + bqaVar.getWidth();
-                rectF.bottom = rectF.top + bqaVar.getHeight();
-                AbstractC1097nl.m16603D2(bqaVar);
-                int childCount = xpaVar.getChildCount();
-                xpaVar.addView(bqaVar, ame.m1238e(64, 64, 17));
-                xpaVar.f84589w.add(Integer.valueOf(i3));
-                xpaVar.f84590x.put(Integer.valueOf(childCount), Integer.valueOf(i3));
-                xpaVar.f84591y.put(Integer.valueOf(childCount), rectF);
-                xpaVar.f84575G = childCount;
-                xpaVar.f84574F = 0.0f;
-                ValueAnimator ofFloat = ValueAnimator.ofFloat(0.0f, 1.0f);
-                xpaVar.f84576H = ofFloat;
-                ofFloat.addUpdateListener(new p1a(xpaVar, (byte) 12));
-                xpaVar.f84576H.addListener(new sv8(xpaVar, (byte) 24));
-                xpaVar.f84576H.setDuration(b << 4);
-                xpaVar.f84576H.setInterpolator(d03.f10810h);
-                xpaVar.f84576H.start();
-                return;
+            } else {
+                j01 m24300Q = mo2686i.m24300Q(R.raw.forward, 36, AbstractC0361gm.m8854X2(x96.m31720G(jg6Var.m13141m(), "LinkSharedToManyChats", Integer.valueOf(jg6Var.m13141m()))));
+                m24300Q.f32730s = false;
+                m24300Q.f32732u = true;
+                m24300Q.mo11281j();
+            }
+            try {
+                this.f6395c.performHapticFeedback(3);
+            } catch (Exception unused) {
             }
         }
-        xpaVar.f84577I = null;
-        if (this.f81211e || (spaVar = this.f81210d) == null) {
-            return;
+    }
+
+    @Override // p000.tba
+    /* renamed from: I0 */
+    public final void mo3169I0(View view) {
+        LaunchActivity launchActivity = LaunchActivity.f54488L1;
+        if (launchActivity != null) {
+            k8b m16228b = view instanceof wba ? m8b.m16228b((wba) view) : null;
+            ArrayList arrayList = new ArrayList();
+            xra xraVar = this.f83532T2;
+            h27 h27Var = xraVar.f87235E2;
+            byte b = 1;
+            if (h27Var != null) {
+                arrayList.add(h27Var);
+            } else {
+                if (!(xraVar.m32268q1() instanceof TL_stars.TL_starGiftUnique)) {
+                    return;
+                }
+                long m27344e = sue.m27337h(xraVar.f6389a).m27344e();
+                TL_stars.TL_starGiftUnique tL_starGiftUnique = (TL_stars.TL_starGiftUnique) xraVar.m32268q1();
+                TLRPC.TL_messageService tL_messageService = new TLRPC.TL_messageService();
+                tL_messageService.peer_id = ra7.m25539w1(xraVar.f6389a).m25555C1(m27344e);
+                tL_messageService.from_id = ra7.m25539w1(xraVar.f6389a).m25555C1(m27344e);
+                tL_messageService.date = ConnectionsManager.getInstance(xraVar.f6389a).getCurrentTime();
+                x2c x2cVar = new x2c();
+                x2cVar.gift = tL_starGiftUnique;
+                x2cVar.upgrade = true;
+                tL_messageService.action = x2cVar;
+                h27 h27Var2 = new h27(xraVar.f6389a, tL_messageService, false, false);
+                h27Var2.m9886a6();
+                arrayList.add(h27Var2);
+            }
+            r8b m25404D = r8b.m25404D(launchActivity, xraVar.f6389a);
+            m25404D.f65075V = new sq1(xraVar, m25404D, view, b);
+            m25404D.m25427U(m16228b, d5b.m4470x(arrayList));
         }
-        spaVar.run();
-    }
-
-    /* renamed from: c */
-    public final void m29709c(float f, float f2) {
-        this.f81208b.add(new vpa(2, f, f2, 0, -1, 0.0f, null, null));
-    }
-
-    /* renamed from: d */
-    public final void m29710d(boolean z) {
-        this.f81208b.add(new vpa(6, z ? 1.0f : -1.0f, 0.0f, 0, -1, 0.0f, null, null));
-    }
-
-    /* renamed from: e */
-    public final void m29711e(bqa bqaVar, int i, float f) {
-        this.f81208b.add(new vpa(5, 0.0f, 0.0f, 32, i, f, bqaVar, null));
     }
 }

@@ -1,34 +1,54 @@
 package p000;
 
-import android.os.RemoteException;
-import com.google.android.gms.common.api.Status;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class m4d {
-
-    /* renamed from: a */
-    public final byte f41164a;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public m4d(int i) {
-        this.f41164a = i;
-    }
-
-    /* renamed from: e */
-    public static Status m15307e(RemoteException remoteException) {
-        return new Status(19, remoteException.getClass().getSimpleName() + ": " + remoteException.getLocalizedMessage(), null, null);
-    }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class m4d extends TLObject {
+    public byte[] body;
+    public String destination;
+    private int flags;
+    public l4d init_state;
+    public int mode;
+    public long value;
 
     /* renamed from: a */
-    public abstract void mo5000a(Status status);
+    public static m4d m16109a(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (m4d) TLObject.TLdeserialize("payments.starGiftOnchainOfferTxMessage", -2003007979 != i ? null : new m4d(), inputSerializedData, i, z);
+    }
 
-    /* renamed from: b */
-    public abstract void mo5001b(RuntimeException runtimeException);
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "payments.starGiftOnchainOfferTxMessage";
+    }
 
-    /* renamed from: c */
-    public abstract void mo5002c(ylc ylcVar, boolean z);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.destination = inputSerializedData.readString(z);
+        this.value = inputSerializedData.readInt64(z);
+        this.mode = inputSerializedData.readInt32(z);
+        this.body = inputSerializedData.readByteArray(z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            int readInt32 = inputSerializedData.readInt32(z);
+            this.init_state = (l4d) TLObject.TLdeserialize("payments.starGiftOnchainOfferTxInitState", 148300917 != readInt32 ? null : new l4d(), inputSerializedData, readInt32, z);
+        }
+    }
 
-    /* renamed from: d */
-    public abstract void mo5003d(i3d i3dVar);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-2003007979);
+        int flag = TLObject.setFlag(this.flags, 1, this.init_state != null);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeString(this.destination);
+        outputSerializedData.writeInt64(this.value);
+        outputSerializedData.writeInt32(this.mode);
+        outputSerializedData.writeByteArray(this.body);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.init_state.serializeToStream(outputSerializedData);
+        }
+    }
 }

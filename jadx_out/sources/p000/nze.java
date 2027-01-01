@@ -1,22 +1,40 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.hardware.display.DisplayManager;
+import android.view.Choreographer;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class nze implements lo7 {
+public abstract class nze implements DisplayManager.DisplayListener {
 
     /* renamed from: a */
-    public static final nze f47404a = new nze();
+    public final Choreographer f48933a;
 
-    static {
-        eqb.m6874x(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, new ygd(1)), 2)));
+    /* renamed from: b */
+    public final DisplayManager f48934b;
+
+    /* renamed from: c */
+    public volatile long f48935c = -9223372036854775807L;
+
+    /* renamed from: d */
+    public volatile long f48936d = -9223372036854775807L;
+
+    public nze(Choreographer choreographer, DisplayManager displayManager) {
+        this.f48933a = choreographer;
+        this.f48934b = displayManager;
     }
 
-    @Override // p000.uy3
     /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
-        }
-        throw null;
+    public abstract void mo18192a();
+
+    /* renamed from: b */
+    public abstract void mo18193b();
+
+    @Override // android.hardware.display.DisplayManager.DisplayListener
+    public final void onDisplayAdded(int i) {
+    }
+
+    @Override // android.hardware.display.DisplayManager.DisplayListener
+    public final void onDisplayRemoved(int i) {
     }
 }

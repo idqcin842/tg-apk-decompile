@@ -1,95 +1,87 @@
 package p000;
 
-import android.graphics.Bitmap;
-import java.io.BufferedInputStream;
-import java.io.File;
-import java.io.FileInputStream;
-import java.io.RandomAccessFile;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Path;
+import android.graphics.RectF;
+import android.view.MotionEvent;
+import android.view.View;
+import android.widget.FrameLayout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class f10 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class f10 extends xw4 {
 
-    /* renamed from: a */
-    public String f17102a;
+    /* renamed from: B0 */
+    public final RectF f16918B0;
 
-    /* renamed from: b */
-    public long f17103b;
+    /* renamed from: C0 */
+    public final RectF f16919C0;
 
-    /* renamed from: c */
-    public String f17104c;
+    /* renamed from: D0 */
+    Path f16920D0;
 
-    /* renamed from: d */
-    public String f17105d;
+    /* renamed from: E0 */
+    public final /* synthetic */ i10 f16921E0;
 
-    /* renamed from: e */
-    public String f17106e;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public f10(i10 i10Var, Context context, int i, s7e s7eVar) {
+        super(i, s7eVar, context);
+        this.f16921E0 = i10Var;
+        this.f16918B0 = new RectF();
+        this.f16919C0 = new RectF();
+        this.f16920D0 = new Path();
+    }
 
-    /* renamed from: f */
-    public String f17107f;
+    @Override // android.view.ViewGroup, android.view.View
+    public final boolean dispatchTouchEvent(MotionEvent motionEvent) {
+        return false;
+    }
 
-    /* renamed from: g */
-    public short f17108g;
-
-    /* renamed from: h */
-    public String f17109h;
-
-    /* renamed from: i */
-    public String f17110i;
-
-    /* renamed from: j */
-    public short f17111j;
-
-    /* renamed from: k */
-    public short f17112k;
-
-    /* renamed from: l */
-    public String f17113l;
-
-    /* renamed from: m */
-    public String f17114m;
-
-    /* renamed from: n */
-    public String f17115n;
-
-    /* renamed from: o */
-    public Bitmap f17116o;
-
-    /* renamed from: p */
-    public Bitmap f17117p;
-
-    /* renamed from: q */
-    public File f17118q;
-
-    /* renamed from: a */
-    public static f10 m7124a(File file) {
-        byte b;
-        try {
-            byte[] bArr = new byte[12];
-            RandomAccessFile randomAccessFile = new RandomAccessFile(file, "r");
-            randomAccessFile.readFully(bArr, 0, 8);
-            randomAccessFile.close();
-            BufferedInputStream bufferedInputStream = new BufferedInputStream(new FileInputStream(file));
-            if (bArr[4] == 102 && bArr[5] == 116 && bArr[6] == 121 && bArr[7] == 112) {
-                return new le6(bufferedInputStream);
+    @Override // android.view.ViewGroup
+    public final boolean drawChild(Canvas canvas, View view, long j) {
+        i10 i10Var = this.f16921E0;
+        d10 d10Var = i10Var.f28842U1;
+        boolean drawChild = super.drawChild(canvas, view, j);
+        FrameLayout frameLayout = this.f87694d;
+        if (view == frameLayout) {
+            FrameLayout frameLayout2 = d10Var.f73060b;
+            c10 c10Var = i10Var.f28840S1;
+            RectF rectF = this.f16918B0;
+            if (!k4f.m14106c(frameLayout2, c10Var, rectF)) {
+                return true;
             }
-            if (bArr[0] == 102 && bArr[1] == 76 && bArr[2] == 97 && bArr[3] == 99) {
-                tr7 tr7Var = new tr7(file);
-                if (tr7Var.f71309s) {
-                    return null;
-                }
-                return tr7Var;
+            RectF rectF2 = this.f16919C0;
+            if (!k4f.m14106c(frameLayout, this, rectF2)) {
+                return true;
             }
-            if (file.getAbsolutePath().endsWith("mp3") || (((b = bArr[0]) == 73 && bArr[1] == 68 && bArr[2] == 51) || (b == 84 && bArr[1] == 65 && bArr[2] == 71))) {
-                return new ve6(bufferedInputStream, file.length());
+            float centerX = rectF2.centerX() - AbstractC0361gm.m8796M(40.0f);
+            float centerY = rectF2.centerY() - AbstractC0361gm.m8796M(40.0f);
+            if (!rectF.isEmpty()) {
+                canvas.save();
+                canvas.clipPath(this.f16920D0);
+                canvas.scale(0.6f, 0.6f, rectF2.centerX(), rectF2.centerY());
+                kx8.m14956n(d10Var.getHeight(), 2.0f, rectF2.centerY(), rectF2.centerX() - (d10Var.getWidth() / 2.0f), canvas);
+                d10Var.m28115b(d10Var.getWidth() / 2.0f, AbstractC0361gm.m8796M(104.0f), d10Var.getWidth(), d10Var.getHeight(), canvas);
+                d10Var.m28116c(d10Var.getWidth() / 2.0f, AbstractC0361gm.m8796M(104.0f), d10Var.getWidth(), d10Var.getHeight(), canvas);
+                canvas.restore();
+                canvas.save();
+                canvas.translate(centerX, centerY);
+                canvas.scale(AbstractC0361gm.m8796M(80.0f) / rectF.width(), AbstractC0361gm.m8796M(80.0f) / rectF.height());
+                d10Var.f73060b.draw(canvas);
+                canvas.restore();
             }
-            tr7 tr7Var2 = new tr7(file);
-            if (tr7Var2.f71309s) {
-                return null;
-            }
-            return tr7Var2;
-        } catch (Exception unused) {
-            return null;
         }
+        return drawChild;
+    }
+
+    @Override // android.view.View
+    public final void onSizeChanged(int i, int i2, int i3, int i4) {
+        super.onSizeChanged(i, i2, i3, i4);
+        this.f16920D0.rewind();
+        RectF rectF = this.f16918B0;
+        rectF.set(0.0f, 0.0f, i, i2);
+        rectF.inset(AbstractC0361gm.m8796M(3.33f), AbstractC0361gm.m8796M(4.0f));
+        this.f16920D0.addRoundRect(rectF, AbstractC0361gm.m8796M(11.0f), AbstractC0361gm.m8796M(11.0f), Path.Direction.CW);
     }
 }

@@ -1,54 +1,26 @@
 package p000;
 
-import java.util.ArrayList;
+import java.util.concurrent.TimeUnit;
+import java.util.function.LongSupplier;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class bq2 extends tvc {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class bq2 extends kg6 {
 
-    /* renamed from: b */
-    public final /* synthetic */ byte f6395b;
+    /* renamed from: j */
+    public final TimeUnit f5952j;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ bq2(String str, nvc nvcVar, int i, byte b) {
-        super(str, nvcVar, i);
-        this.f6395b = b;
+    public bq2(String str, LongSupplier longSupplier, TimeUnit timeUnit, int i) {
+        super(str, longSupplier, 0L, Long.MAX_VALUE, i);
+        this.f5952j = timeUnit;
     }
 
-    @Override // p000.tvc
-    /* renamed from: a */
-    public final void mo3135a() {
-        byte b = this.f6395b;
-        nvc nvcVar = this.f71644a;
-        switch (b) {
-            case 0:
-                try {
-                    nvcVar.m17075b();
-                    break;
-                } catch (ovc e) {
-                    wd4 wd4Var = nvcVar.f47078d;
-                    wd4Var.m29470d(e);
-                    ArrayList arrayList = (ArrayList) wd4Var.m29477s();
-                    int size = arrayList.size();
-                    int i = 0;
-                    while (i < size) {
-                        Object obj = arrayList.get(i);
-                        i++;
-                        e05 e05Var = (e05) obj;
-                        try {
-                            try {
-                                AbstractC1097nl.m16739e3(new dl6((Object) e05Var.f14119c, wd4Var.f80319b, e05Var.f14117a, (Object) "connect error: ".concat(f05.m7106b(e)), (byte) 26));
-                            } catch (Throwable unused) {
-                            }
-                        } catch (Throwable unused2) {
-                            e05Var.getClass();
-                        }
-                    }
-                    return;
-                }
-            default:
-                nvcVar.m17077d();
-                break;
-        }
+    /* renamed from: g */
+    public final long m2605g(TimeUnit timeUnit) {
+        return timeUnit.convert(m14426f(), this.f5952j);
+    }
+
+    public final String toString() {
+        return this.f51450a + "=" + m14426f() + " " + this.f5952j;
     }
 }

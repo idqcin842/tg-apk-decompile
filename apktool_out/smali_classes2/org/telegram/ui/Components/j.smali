@@ -1,6 +1,6 @@
 .class public final Lorg/telegram/ui/Components/j;
 .super Landroid/animation/AnimatorListenerAdapter;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
@@ -40,7 +40,7 @@
 
     .line 2
     .line 3
-    iget-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->i3:Landroid/animation/AnimatorSet;
+    iget-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->l3:Landroid/animation/AnimatorSet;
 
     .line 4
     .line 5
@@ -67,7 +67,7 @@
 
     .line 15
     .line 16
-    iget-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->F0:Lou1;
+    iget-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->I0:Llu1;
 
     .line 17
     .line 18
@@ -75,7 +75,7 @@
 
     .line 19
     .line 20
-    invoke-static {}, Lnl;->C1()Z
+    invoke-static {}, Lgm;->E1()Z
 
     .line 21
     .line 22
@@ -87,7 +87,7 @@
 
     .line 25
     .line 26
-    iget-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->F0:Lou1;
+    iget-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->I0:Llu1;
 
     .line 27
     .line 28
@@ -97,7 +97,7 @@
     .line 30
     .line 31
     :cond_0
-    invoke-virtual {v0}, Lorg/telegram/ui/Components/ChatActivityEnterView;->F()V
+    invoke-virtual {v0}, Lorg/telegram/ui/Components/ChatActivityEnterView;->H()V
 
     .line 32
     .line 33
@@ -106,7 +106,7 @@
 
     .line 35
     .line 36
-    iget-object p0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->D2:Lorg/telegram/ui/Components/l;
+    iget-object p0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->G2:Lorg/telegram/ui/Components/l;
 
     .line 37
     .line 38
@@ -124,7 +124,7 @@
     .line 44
     .line 45
     :cond_1
-    iget-object p0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->C2:Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;
+    iget-object p0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->F2:Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;
 
     .line 46
     .line 47

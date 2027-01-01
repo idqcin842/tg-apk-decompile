@@ -1,169 +1,191 @@
 package p000;
 
-import android.text.Editable;
-import java.util.ArrayList;
-import java.util.HashMap;
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_stories;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.RadialGradient;
+import android.graphics.Shader;
+import android.graphics.Typeface;
+import android.view.View;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class a38 implements ky1 {
+public class a38 extends View {
+
+    /* renamed from: H */
+    public final Paint f271H;
+
+    /* renamed from: I */
+    public boolean f272I;
+
+    /* renamed from: J */
+    public boolean f273J;
 
     /* renamed from: a */
-    public final /* synthetic */ d48 f256a;
+    public int f274a;
 
-    public a38(d48 d48Var) {
-        this.f256a = d48Var;
+    /* renamed from: b */
+    public final s7e f275b;
+
+    /* renamed from: c */
+    public float f276c;
+
+    /* renamed from: d */
+    public boolean f277d;
+
+    /* renamed from: e */
+    public int f278e;
+
+    /* renamed from: f */
+    public int f279f;
+
+    /* renamed from: h */
+    public final C0987km f280h;
+
+    /* renamed from: n */
+    public final C0987km f281n;
+
+    /* renamed from: r */
+    public int f282r;
+
+    /* renamed from: s */
+    public int f283s;
+
+    /* renamed from: w */
+    public int f284w;
+
+    /* renamed from: x */
+    public int f285x;
+
+    /* renamed from: y */
+    public RadialGradient f286y;
+
+    public a38(Context context, s7e s7eVar) {
+        super(context);
+        this.f276c = 0.0f;
+        b03 b03Var = b03.f3708h;
+        this.f280h = new C0987km(this, 350L, b03Var);
+        this.f281n = new C0987km(this, 350L, b03Var);
+        this.f271H = new Paint(1);
+        this.f275b = s7eVar;
+        this.f274a = w7e.m30895u0(w7e.f81826m8, s7eVar);
+        m166b(-1, -1, false);
     }
 
-    @Override // p000.ky1
-    /* renamed from: K */
-    public final void mo179K() {
-        this.f256a.f11177B1.m18953V();
-    }
-
-    @Override // p000.ky1
-    /* renamed from: Q */
-    public final void mo181Q(ArrayList arrayList, Editable editable, boolean z, int i, int i2, long j, boolean z2, long j2) {
-        C0418i5 accountInstance;
-        d48 d48Var = this.f256a;
-        TL_stories.StoryItem storyItem = d48Var.f11315o1.f7607a;
-        if (storyItem == null || (storyItem instanceof TL_stories.TL_storyItemSkipped)) {
-            return;
+    /* renamed from: b */
+    public final void m166b(int i, int i2, boolean z) {
+        jw0 jw0Var;
+        ia7 ia7Var = null;
+        if (i2 >= 0 && i >= 0 && (jw0Var = ra7.m25539w1(i).f65380L3) != null) {
+            ia7Var = jw0Var.m13752g(i2);
         }
-        accountInstance = d48Var.getAccountInstance();
-        Editable editable2 = editable != null ? editable : null;
-        long j3 = d48Var.f11263b1;
-        hk3 hk3Var = h5a.f26051J;
-        new Thread(new e3a(null, arrayList, j3, accountInstance, editable2, false, null, null, null, null, z, i, i2, storyItem, null, j, z2, j2, null)).start();
-        d48Var.m4947U(j2 <= 0);
+        m167c(ia7Var, z);
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r4v5, types: [java.util.ArrayList] */
-    /* JADX WARN: Type inference failed for: r6v1 */
-    /* JADX WARN: Type inference failed for: r6v2, types: [int] */
-    /* JADX WARN: Type inference failed for: r6v3 */
-    @Override // p000.ky1
-    /* renamed from: m0 */
-    public final void mo183m0(int i, boolean z, boolean z2, int i2, int i3, long j, boolean z3, boolean z4, long j2) {
-        TL_stories.StoryItem storyItem;
-        C0418i5 accountInstance;
-        boolean z5;
-        String str;
-        d48 d48Var = this.f256a;
-        if (!d48Var.f11294j0.f89550n0 || (storyItem = d48Var.f11315o1.f7607a) == null || (storyItem instanceof TL_stories.TL_storyItemSkipped)) {
-            return;
+    /* renamed from: c */
+    public final void m167c(ia7 ia7Var, boolean z) {
+        this.f277d = false;
+        s7e s7eVar = this.f275b;
+        if (ia7Var == null) {
+            this.f277d = true;
+            int m30895u0 = w7e.m30895u0(w7e.f81826m8, s7eVar);
+            this.f279f = m30895u0;
+            this.f278e = m30895u0;
+        } else {
+            boolean mo6978c = s7eVar != null ? s7eVar.mo6978c() : w7e.f81116I.m29867o();
+            this.f278e = ia7Var.m11681c(mo6978c);
+            this.f279f = ia7Var.m11682d(mo6978c);
         }
-        if (i != 8 && i != 7 && (i != 4 || d48Var.f11292i2.f61623p1.getSelectedPhotos().isEmpty())) {
-            d11 d11Var = d48Var.f11292i2;
-            if (d11Var != null) {
-                d11Var.m23044Y(i);
-                return;
-            }
-            return;
+        if (!z) {
+            this.f280h.m14576a(this.f278e, true);
+            this.f281n.m14576a(this.f279f, true);
         }
-        boolean z6 = true;
-        if (i != 8) {
-            d48Var.f11292i2.m23040W(true);
+        invalidate();
+    }
+
+    @Override // android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        Canvas canvas2;
+        int m30895u0;
+        boolean z = this.f277d;
+        C0987km c0987km = this.f281n;
+        C0987km c0987km2 = this.f280h;
+        if (z && (this.f278e != (m30895u0 = w7e.m30895u0(w7e.f81826m8, this.f275b)) || this.f279f != m30895u0)) {
+            this.f279f = m30895u0;
+            this.f278e = m30895u0;
+            c0987km2.m14576a(m30895u0, true);
+            c0987km.m14576a(m30895u0, true);
         }
-        HashMap<Object, Object> selectedPhotos = d48Var.f11292i2.f61623p1.getSelectedPhotos();
-        ArrayList<Object> selectedPhotosOrder = d48Var.f11292i2.f61623p1.getSelectedPhotosOrder();
-        if (selectedPhotos.isEmpty()) {
-            return;
+        int m14576a = c0987km2.m14576a(this.f278e, false);
+        int m14576a2 = c0987km.m14576a(this.f279f, false);
+        RadialGradient radialGradient = this.f286y;
+        Paint paint = this.f271H;
+        if (radialGradient == null || this.f282r != m14576a || this.f283s != m14576a2 || this.f284w != getWidth() || this.f285x != getHeight()) {
+            this.f284w = getWidth();
+            this.f285x = getHeight();
+            float f = this.f284w;
+            float f2 = f / 2.0f;
+            float f3 = this.f285x;
+            float f4 = f3 * 0.4f;
+            Typeface typeface = AbstractC0361gm.f23048a;
+            float f5 = f - 0.0f;
+            float f6 = f3 - 0.0f;
+            float sqrt = ((float) Math.sqrt((f6 * f6) + (f5 * f5))) * 0.75f;
+            this.f283s = m14576a2;
+            this.f282r = m14576a;
+            RadialGradient radialGradient2 = new RadialGradient(f2, f4, sqrt, new int[]{m14576a2, m14576a}, new float[]{0.0f, 1.0f}, Shader.TileMode.CLAMP);
+            this.f286y = radialGradient2;
+            paint.setShader(radialGradient2);
+            mo165a();
         }
-        ?? r6 = 0;
-        int i4 = 0;
-        while (i4 < Math.ceil(selectedPhotos.size() / 10.0f)) {
-            int i5 = i4 * 10;
-            int min = Math.min(10, selectedPhotos.size() - i5);
-            ?? arrayList = new ArrayList();
-            for (int i6 = r6; i6 < min; i6++) {
-                int i7 = i5 + i6;
-                if (i7 < selectedPhotosOrder.size()) {
-                    kk6 kk6Var = (kk6) selectedPhotos.get(selectedPhotosOrder.get(i7));
-                    g5a g5aVar = new g5a();
-                    boolean z7 = kk6Var.f12990b;
-                    if (z7 || (str = kk6Var.f12996h) == null) {
-                        String str2 = kk6Var.f37064I;
-                        if (str2 != null) {
-                            g5aVar.f20565c = str2;
-                        }
-                    } else {
-                        g5aVar.f20565c = str;
-                    }
-                    g5aVar.f20567e = kk6Var.f12991c;
-                    g5aVar.f20568f = kk6Var.f12995g;
-                    g5aVar.f20577o = z7;
-                    CharSequence charSequence = kk6Var.f12989a;
-                    g5aVar.f20566d = charSequence != null ? charSequence.toString() : null;
-                    g5aVar.f20571i = kk6Var.f13002n;
-                    g5aVar.f20572j = kk6Var.f13006r;
-                    g5aVar.f20570h = kk6Var.f13012x;
-                    g5aVar.f20573k = kk6Var.f13007s;
-                    g5aVar.f20580r = kk6Var.f37067L;
-                    g5aVar.f20582t = h5a.m10164h(kk6Var.f12989a);
-                    g5aVar.f20583u = kk6Var.f37068M;
-                    arrayList.add(g5aVar);
-                    kk6Var.mo5758e();
-                }
-            }
-            boolean z8 = i4 == 0 ? ((g5a) arrayList.get(r6)).f20582t : r6;
-            HashMap<Object, Object> hashMap = selectedPhotos;
-            accountInstance = d48Var.getAccountInstance();
-            ArrayList<Object> arrayList2 = selectedPhotosOrder;
-            boolean z9 = r6;
-            long j3 = d48Var.f11263b1;
-            if (i == 4 || z4) {
-                z5 = z9;
-                z9 = true;
-            } else {
-                z5 = z9;
-            }
-            h5a.m10159W(accountInstance, arrayList, j3, null, null, storyItem, null, z9, z, null, null, z2, i2, i3, z8, null, null, 0L, false, 0L, d48Var.f11177B1.getSendMonoForumPeerId(), d48Var.f11177B1.getSendMessageSuggestionParams(), null, false);
-            i4++;
-            z6 = true;
-            selectedPhotos = hashMap;
-            selectedPhotosOrder = arrayList2;
-            r6 = z5;
+        if (this.f276c >= 1.0f || this.f272I) {
+            canvas2 = canvas;
+        } else {
+            canvas2 = canvas;
+            canvas2.drawColor(this.f274a);
         }
-        boolean z10 = z6;
-        boolean z11 = r6;
-        d48Var.f11177B1.setFieldText("");
-        d48Var.m4947U(j2 <= 0 ? z10 : z11);
+        paint.setAlpha(this.f272I ? xm7.f86684d4 : (int) (this.f276c * 255.0f));
+        canvas2.drawRect(0.0f, 0.0f, getWidth(), getHeight(), paint);
     }
 
-    @Override // p000.ky1
-    /* renamed from: q */
-    public final void mo184q(RunnableC1040m1 runnableC1040m1) {
-        zk7.m32464f(this.f256a.f11268c2).m32469d(runnableC1040m1);
+    public int getActionBarButtonColor() {
+        int i = w7e.f81898p8;
+        s7e s7eVar = this.f275b;
+        return jk2.m13434f(this.f276c, w7e.m30895u0(i, s7eVar), this.f277d ? w7e.m30895u0(i, s7eVar) : -1);
     }
 
-    @Override // p000.ky1
-    /* renamed from: x0 */
-    public final boolean mo185x0() {
-        return false;
+    public int getColor() {
+        return jk2.m13434f(this.f276c, w7e.m30895u0(w7e.f81826m8, this.f275b), jk2.m13434f(0.75f, this.f280h.f37931c, this.f281n.f37931c));
     }
 
-    @Override // p000.ky1
-    /* renamed from: z */
-    public final boolean mo186z() {
-        return this.f256a.m4928A0();
+    public int getTabsViewBackgroundColor() {
+        int i = w7e.f81826m8;
+        s7e s7eVar = this.f275b;
+        int m30895u0 = AbstractC0361gm.m8741B(w7e.m30895u0(i, s7eVar)) > 0.721f ? w7e.m30895u0(w7e.f81898p8, s7eVar) : w7e.m30834a(0.08f, -0.08f, w7e.m30895u0(i, s7eVar));
+        C0987km c0987km = this.f280h;
+        int i2 = c0987km.f37931c;
+        C0987km c0987km2 = this.f281n;
+        return jk2.m13434f(this.f276c, m30895u0, AbstractC0361gm.m8741B(jk2.m13434f(0.75f, i2, c0987km2.f37931c)) > 0.721f ? w7e.m30895u0(w7e.f81896p6, s7eVar) : w7e.m30834a(0.08f, -0.08f, jk2.m13434f(0.75f, c0987km.f37931c, c0987km2.f37931c)));
     }
 
-    @Override // p000.ky1
-    /* renamed from: I */
-    public final void mo178I() {
+    @Override // android.view.View
+    public final void onMeasure(int i, int i2) {
+        if (!this.f273J) {
+            i2 = View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(230.0f) + AbstractC0361gm.f23072m, TLObject.FLAG_30);
+        }
+        super.onMeasure(i, i2);
     }
 
-    @Override // p000.ky1
-    /* renamed from: N */
-    public final void mo180N(Object obj) {
+    public void setProgressToGradient(float f) {
+        if (Math.abs(this.f276c - f) > 0.001f) {
+            this.f276c = f;
+            mo165a();
+            invalidate();
+        }
     }
 
-    @Override // p000.ky1
-    /* renamed from: g0 */
-    public final void mo182g0(TLRPC.User user) {
+    /* renamed from: a */
+    public void mo165a() {
     }
 }

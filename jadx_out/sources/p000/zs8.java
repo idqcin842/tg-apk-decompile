@@ -1,99 +1,59 @@
 package p000;
 
-import android.content.Context;
-import android.content.pm.PackageManager;
-import android.os.Build;
-import java.io.File;
-import java.io.IOException;
+import java.util.ArrayList;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.ProfileActivity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class zs8 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class zs8 implements twe {
 
     /* renamed from: a */
-    public static final ta9 f91315a = new ta9();
+    public final /* synthetic */ byte f94200a;
 
     /* renamed from: b */
-    public static final Object f91316b = new Object();
+    public final /* synthetic */ dt8 f94201b;
 
     /* renamed from: c */
-    public static ah2 f91317c = null;
+    public final /* synthetic */ vac f94202c;
 
+    public /* synthetic */ zs8(dt8 dt8Var, vac vacVar, byte b) {
+        this.f94200a = b;
+        this.f94201b = dt8Var;
+        this.f94202c = vacVar;
+    }
+
+    @Override // p000.twe
     /* renamed from: a */
-    public static long m32640a(Context context) {
-        PackageManager packageManager = context.getApplicationContext().getPackageManager();
-        return Build.VERSION.SDK_INT >= 33 ? xs8.m30974a(packageManager, context).lastUpdateTime : packageManager.getPackageInfo(context.getPackageName(), 0).lastUpdateTime;
-    }
-
-    /* renamed from: b */
-    public static ah2 m32641b() {
-        ah2 ah2Var = new ah2((byte) 23);
-        f91317c = ah2Var;
-        f91315a.m32021k(ah2Var);
-        return f91317c;
-    }
-
-    /* renamed from: c */
-    public static void m32642c(Context context, boolean z) {
-        ys8 m31910a;
-        int i;
-        if (z || f91317c == null) {
-            synchronized (f91316b) {
-                if (!z) {
-                    if (f91317c != null) {
-                        return;
-                    }
+    public final void mo153a(Object obj) {
+        byte b = this.f94200a;
+        vac vacVar = this.f94202c;
+        dt8 dt8Var = this.f94201b;
+        byte b2 = 1;
+        switch (b) {
+            case 0:
+                dt8Var.f13305a.f23892e.m32316b(new zs8(dt8Var, vacVar, b2), (String) obj);
+                break;
+            default:
+                bfc bfcVar = (bfc) obj;
+                lda ldaVar = dt8Var.f13305a;
+                xta xtaVar = ldaVar.f23892e;
+                int i = bfcVar.collection_id;
+                xtaVar.getClass();
+                ArrayList arrayList = new ArrayList();
+                arrayList.add(vacVar);
+                xtaVar.m32315a(i, arrayList);
+                ldaVar.m9222f(true);
+                g4f g4fVar = ldaVar.f23895n;
+                int i2 = bfcVar.collection_id;
+                g4fVar.m7738f(i2, ldaVar.f23892e.m32320f(i2) + 1);
+                AbstractC1224e abstractC1224e = ldaVar.f23885a;
+                if (abstractC1224e instanceof ProfileActivity) {
+                    ((ProfileActivity) abstractC1224e).m21097H3(true);
                 }
-                int i2 = Build.VERSION.SDK_INT;
-                if (i2 < 28 || i2 == 30) {
-                    m32641b();
-                    return;
-                }
-                File file = new File(new File("/data/misc/profiles/ref/", context.getPackageName()), "primary.prof");
-                long length = file.length();
-                int i3 = 0;
-                boolean z2 = file.exists() && length > 0;
-                File file2 = new File(new File("/data/misc/profiles/cur/0/", context.getPackageName()), "primary.prof");
-                long length2 = file2.length();
-                boolean z3 = file2.exists() && length2 > 0;
-                try {
-                    long m32640a = m32640a(context);
-                    File file3 = new File(context.getFilesDir(), "profileInstalled");
-                    if (file3.exists()) {
-                        try {
-                            m31910a = ys8.m31910a(file3);
-                        } catch (IOException unused) {
-                            m32641b();
-                            return;
-                        }
-                    } else {
-                        m31910a = null;
-                    }
-                    if (m31910a != null && m31910a.f88197c == m32640a && (i = m31910a.f88196b) != 2) {
-                        i3 = i;
-                    } else if (z2) {
-                        i3 = 1;
-                    } else if (z3) {
-                        i3 = 2;
-                    }
-                    if (z && z3 && i3 != 1) {
-                        i3 = 2;
-                    }
-                    if (m31910a != null && m31910a.f88196b == 2 && i3 == 1 && length < m31910a.f88198d) {
-                        i3 = 3;
-                    }
-                    ys8 ys8Var = new ys8(1, i3, m32640a, length2);
-                    if (m31910a == null || !m31910a.equals(ys8Var)) {
-                        try {
-                            ys8Var.m31911b(file3);
-                        } catch (IOException unused2) {
-                        }
-                    }
-                    m32641b();
-                } catch (PackageManager.NameNotFoundException unused3) {
-                    m32641b();
-                }
-            }
+                ldaVar.m9233r();
+                q01.m24279b0(abstractC1224e).m24301R(vacVar.gift.getDocument(), AbstractC0361gm.m8854X2(x96.m31752a0(null, null, 2131750273, xra.m32204s1(vacVar.gift), bfcVar.title))).mo11281j();
+                break;
         }
     }
 }

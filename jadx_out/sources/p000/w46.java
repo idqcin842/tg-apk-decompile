@@ -1,160 +1,55 @@
 package p000;
 
-import java.io.ByteArrayOutputStream;
-import org.telegram.p006ui.Dictation.DictationLid;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
 public final class w46 {
 
-    /* renamed from: a */
-    public final int f79354a;
-
-    /* renamed from: c */
-    public int f79356c;
-
     /* renamed from: d */
-    public gi3 f79357d;
+    public StringBuilder f80681d;
 
     /* renamed from: e */
-    public long f79358e;
+    public String f80682e;
 
     /* renamed from: f */
-    public long f79359f;
+    public String f80683f;
 
     /* renamed from: g */
-    public int f79360g;
+    public char f80684g;
 
     /* renamed from: h */
-    public int f79361h;
-
-    /* renamed from: i */
-    public boolean f79362i;
-
-    /* renamed from: k */
-    public String f79364k;
-
-    /* renamed from: l */
-    public int f79365l;
-
-    /* renamed from: m */
-    public String f79366m;
-
-    /* renamed from: n */
-    public int f79367n;
-
-    /* renamed from: o */
-    public int f79368o;
-
-    /* renamed from: r */
-    public int f79371r;
-
-    /* renamed from: s */
-    public int f79372s;
-
-    /* renamed from: t */
-    public int f79373t;
-
-    /* renamed from: u */
-    public boolean f79374u;
-
-    /* renamed from: v */
-    public boolean f79375v;
-
-    /* renamed from: w */
-    public int f79376w;
-
-    /* renamed from: x */
-    public final /* synthetic */ x46 f79377x;
-
-    /* renamed from: b */
-    public final byte[] f79355b = new byte[n91.AUDIO_CONTENT_SAMPLING_RATE];
-
-    /* renamed from: j */
-    public String f79363j = "";
-
-    /* renamed from: p */
-    public final ByteArrayOutputStream f79369p = new ByteArrayOutputStream();
-
-    /* renamed from: q */
-    public final ByteArrayOutputStream f79370q = new ByteArrayOutputStream();
-
-    public w46(x46 x46Var, int i) {
-        this.f79377x = x46Var;
-        this.f79354a = i;
-    }
+    public StringBuilder f80685h;
 
     /* renamed from: a */
-    public final void m29260a() {
-        ByteArrayOutputStream byteArrayOutputStream = this.f79369p;
-        if (this.f79372s < 0 || this.f79374u || this.f79357d == null || DictationLid.f52562c == 0) {
-            return;
-        }
-        int size = byteArrayOutputStream.size();
-        if (size - this.f79373t >= 16000) {
-            this.f79373t = size;
-            this.f79374u = true;
-            int i = this.f79371r;
-            DictationLid.m19448i(DictationLid.f52569j[this.f79372s], new C0356gh((Object) this, i, (byte) 12), null, byteArrayOutputStream.toByteArray());
-        }
-    }
+    public int f80678a = 1;
 
     /* renamed from: b */
-    public final void m29261b() {
-        w46 w46Var;
-        if (this.f79363j.isEmpty()) {
-            w46Var = this;
-        } else {
-            w46Var = this;
-            AbstractC1097nl.m16739e3(new g31((Object) w46Var, this.f79359f, (Object) this.f79363j, true, (byte) 2));
-            w46Var.f79363j = "";
-        }
-        x46 x46Var = w46Var.f79377x;
-        long j = x46Var.f82539f;
-        x46Var.f82539f = 1 + j;
-        w46Var.f79359f = j;
-        w46Var.f79370q.reset();
-    }
+    public final StringBuilder f80679b = new StringBuilder();
 
     /* renamed from: c */
-    public final void m29262c(int i, int i2, byte[] bArr) {
-        ByteArrayOutputStream byteArrayOutputStream = this.f79370q;
-        ByteArrayOutputStream byteArrayOutputStream2 = this.f79369p;
-        if (this.f79372s < 0 || DictationLid.f52562c == 0) {
-            return;
-        }
-        if (byteArrayOutputStream2.size() <= 1920000) {
-            byteArrayOutputStream2.write(bArr, i, i2);
-            byteArrayOutputStream.write(bArr, i, i2);
-        } else {
-            this.f79372s = -1;
-            byteArrayOutputStream2.reset();
-            byteArrayOutputStream.reset();
-        }
-    }
+    public final ArrayList f80680c = new ArrayList();
 
-    /* renamed from: d */
-    public final void m29263d(int i, int i2, byte[] bArr) {
-        byte[] bArr2 = this.f79355b;
-        if (i2 >= 16000) {
-            System.arraycopy(bArr, (i + i2) - n91.AUDIO_CONTENT_SAMPLING_RATE, bArr2, 0, n91.AUDIO_CONTENT_SAMPLING_RATE);
-            this.f79356c = n91.AUDIO_CONTENT_SAMPLING_RATE;
-        } else {
-            int min = Math.min(this.f79356c, 16000 - i2);
-            System.arraycopy(bArr2, this.f79356c - min, bArr2, 0, min);
-            System.arraycopy(bArr, i, bArr2, min, i2);
-            this.f79356c = min + i2;
-        }
-    }
+    /* renamed from: i */
+    public boolean f80686i = false;
 
-    /* renamed from: e */
-    public final void m29264e() {
-        this.f79371r++;
-        this.f79369p.reset();
-        this.f79370q.reset();
-        this.f79372s = this.f79377x.f82536c ? 0 : -1;
-        this.f79373t = 0;
-        this.f79368o = 0;
-        this.f79375v = false;
+    /* renamed from: a */
+    public final void m30717a() {
+        if (this.f80686i) {
+            String m11331a = i14.m11331a(this.f80683f);
+            StringBuilder sb = this.f80685h;
+            String m11331a2 = sb != null ? i14.m11331a(sb.toString()) : null;
+            String str = this.f80682e;
+            v46 v46Var = new v46();
+            v46Var.f77511g = str;
+            v46Var.f77512h = m11331a;
+            v46Var.f77513i = m11331a2;
+            this.f80680c.add(v46Var);
+            this.f80681d = null;
+            this.f80686i = false;
+            this.f80682e = null;
+            this.f80683f = null;
+            this.f80685h = null;
+        }
     }
 }

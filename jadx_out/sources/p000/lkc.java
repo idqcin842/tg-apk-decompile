@@ -1,33 +1,34 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
-import android.animation.ValueAnimator;
-import java.security.SecureRandom;
-import org.telegram.messenger.Utilities;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class lkc extends AnimatorListenerAdapter {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class lkc extends rhc {
+    public ArrayList<w3c> extended_media;
+    public int msg_id;
+    public u6c peer;
 
-    /* renamed from: a */
-    public final /* synthetic */ mkc f39700a;
-
-    public lkc(mkc mkcVar) {
-        this.f39700a = mkcVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateMessageExtendedMedia";
     }
 
-    @Override // android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator, boolean z) {
-        mkc mkcVar = this.f39700a;
-        mkcVar.f42654e = mkcVar.f42652c;
-        mkcVar.f42655f = mkcVar.f42653d;
-        SecureRandom secureRandom = Utilities.f50152b;
-        mkcVar.f42652c = AbstractC1097nl.m16645M(12.0f) + secureRandom.nextInt(AbstractC1097nl.m16645M(16.0f));
-        mkcVar.f42653d = AbstractC1097nl.m16645M(12.0f) + secureRandom.nextInt(AbstractC1097nl.m16645M(16.0f));
-        ValueAnimator valueAnimator = mkcVar.f42651b;
-        if (valueAnimator != null) {
-            valueAnimator.start();
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.peer = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.msg_id = inputSerializedData.readInt32(z);
+        this.extended_media = Vector.deserialize(inputSerializedData, new wod((byte) 29), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-710666460);
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.msg_id);
+        Vector.serialize(outputSerializedData, this.extended_media);
     }
 }

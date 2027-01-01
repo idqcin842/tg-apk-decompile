@@ -16,35 +16,35 @@ import p003j$.time.temporal.EnumC0538g;
 import p003j$.time.temporal.InterfaceC0546o;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.time.format.p */
 /* loaded from: classes4.dex */
 public final class C0509p {
 
     /* renamed from: f */
-    public static final C0494a f31937f = new C0494a(0);
+    public static final C0494a f31959f = new C0494a(0);
 
     /* renamed from: a */
-    public C0509p f31938a;
+    public C0509p f31960a;
 
     /* renamed from: b */
-    public final C0509p f31939b;
+    public final C0509p f31961b;
 
     /* renamed from: c */
-    public final List f31940c;
+    public final List f31962c;
 
     /* renamed from: d */
-    public final boolean f31941d;
+    public final boolean f31963d;
 
     /* renamed from: e */
-    public int f31942e;
+    public int f31964e;
 
     static {
         HashMap hashMap = new HashMap();
         hashMap.put('G', EnumC0532a.ERA);
         hashMap.put('y', EnumC0532a.YEAR_OF_ERA);
         hashMap.put('u', EnumC0532a.YEAR);
-        EnumC0538g enumC0538g = AbstractC0540i.f31996a;
+        EnumC0538g enumC0538g = AbstractC0540i.f32018a;
         hashMap.put('Q', enumC0538g);
         hashMap.put('q', enumC0538g);
         EnumC0532a enumC0532a = EnumC0532a.MONTH_OF_YEAR;
@@ -69,165 +69,165 @@ public final class C0509p {
         hashMap.put('A', EnumC0532a.MILLI_OF_DAY);
         hashMap.put('n', enumC0532a3);
         hashMap.put('N', EnumC0532a.NANO_OF_DAY);
-        hashMap.put('g', AbstractC0542k.f32003a);
+        hashMap.put('g', AbstractC0542k.f32025a);
     }
 
     public C0509p() {
-        this.f31938a = this;
-        this.f31940c = new ArrayList();
-        this.f31942e = -1;
-        this.f31939b = null;
-        this.f31941d = false;
+        this.f31960a = this;
+        this.f31962c = new ArrayList();
+        this.f31964e = -1;
+        this.f31961b = null;
+        this.f31963d = false;
     }
 
     /* renamed from: a */
-    public final void m12497a(DateTimeFormatter dateTimeFormatter) {
+    public final void m12445a(DateTimeFormatter dateTimeFormatter) {
         Objects.requireNonNull(dateTimeFormatter, "formatter");
-        C0498e c0498e = dateTimeFormatter.f31903a;
-        if (c0498e.f31914b) {
-            c0498e = new C0498e(c0498e.f31913a, false);
+        C0498e c0498e = dateTimeFormatter.f31925a;
+        if (c0498e.f31936b) {
+            c0498e = new C0498e(c0498e.f31935a, false);
         }
-        m12498b(c0498e);
+        m12446b(c0498e);
     }
 
     /* renamed from: b */
-    public final int m12498b(InterfaceC0499f interfaceC0499f) {
+    public final int m12446b(InterfaceC0499f interfaceC0499f) {
         Objects.requireNonNull(interfaceC0499f, "pp");
-        C0509p c0509p = this.f31938a;
+        C0509p c0509p = this.f31960a;
         c0509p.getClass();
-        ((ArrayList) c0509p.f31940c).add(interfaceC0499f);
-        this.f31938a.f31942e = -1;
-        return ((ArrayList) r1.f31940c).size() - 1;
+        ((ArrayList) c0509p.f31962c).add(interfaceC0499f);
+        this.f31960a.f31964e = -1;
+        return ((ArrayList) r1.f31962c).size() - 1;
     }
 
     /* renamed from: c */
-    public final void m12499c(char c) {
-        m12498b(new C0497d(c));
+    public final void m12447c(char c) {
+        m12446b(new C0497d(c));
     }
 
     /* renamed from: d */
-    public final void m12500d(String str) {
+    public final void m12448d(String str) {
         Objects.requireNonNull(str, "literal");
         if (str.isEmpty()) {
             return;
         }
         if (str.length() == 1) {
-            m12498b(new C0497d(str.charAt(0)));
+            m12446b(new C0497d(str.charAt(0)));
         } else {
-            m12498b(new C0505l(str));
+            m12446b(new C0505l(str));
         }
     }
 
     /* renamed from: e */
-    public final void m12501e(EnumC0532a enumC0532a, Map map) {
+    public final void m12449e(EnumC0532a enumC0532a, Map map) {
         Objects.requireNonNull(enumC0532a, "field");
         Objects.requireNonNull(map, "textLookup");
         LinkedHashMap linkedHashMap = new LinkedHashMap(map);
         TextStyle textStyle = TextStyle.FULL;
-        m12498b(new C0506m(enumC0532a, textStyle, new C0495b(new C0513t(Collections.singletonMap(textStyle, linkedHashMap)))));
+        m12446b(new C0506m(enumC0532a, textStyle, new C0495b(new C0513t(Collections.singletonMap(textStyle, linkedHashMap)))));
     }
 
     /* renamed from: f */
-    public final void m12502f(C0502i c0502i) {
-        C0502i mo12494a;
-        C0509p c0509p = this.f31938a;
-        int i = c0509p.f31942e;
+    public final void m12450f(C0502i c0502i) {
+        C0502i mo12442a;
+        C0509p c0509p = this.f31960a;
+        int i = c0509p.f31964e;
         if (i < 0) {
-            c0509p.f31942e = m12498b(c0502i);
+            c0509p.f31964e = m12446b(c0502i);
             return;
         }
-        C0502i c0502i2 = (C0502i) ((ArrayList) c0509p.f31940c).get(i);
-        byte b = c0502i.f31918b;
-        byte b2 = c0502i.f31919c;
-        if (b == b2 && c0502i.f31920d == EnumC0517x.NOT_NEGATIVE) {
-            mo12494a = c0502i2.mo12495b(b2);
-            m12498b(c0502i.mo12494a());
-            this.f31938a.f31942e = i;
+        C0502i c0502i2 = (C0502i) ((ArrayList) c0509p.f31962c).get(i);
+        byte b = c0502i.f31940b;
+        byte b2 = c0502i.f31941c;
+        if (b == b2 && c0502i.f31942d == EnumC0517x.NOT_NEGATIVE) {
+            mo12442a = c0502i2.mo12443b(b2);
+            m12446b(c0502i.mo12442a());
+            this.f31960a.f31964e = i;
         } else {
-            mo12494a = c0502i2.mo12494a();
-            this.f31938a.f31942e = m12498b(c0502i);
+            mo12442a = c0502i2.mo12442a();
+            this.f31960a.f31964e = m12446b(c0502i);
         }
-        ((ArrayList) this.f31938a.f31940c).set(i, mo12494a);
+        ((ArrayList) this.f31960a.f31962c).set(i, mo12442a);
     }
 
     /* renamed from: g */
-    public final void m12503g(InterfaceC0546o interfaceC0546o, int i) {
+    public final void m12451g(InterfaceC0546o interfaceC0546o, int i) {
         Objects.requireNonNull(interfaceC0546o, "field");
         if (i < 1 || i > 19) {
-            C0518g.m12521j("The width must be from 1 to 19 inclusive but was ", i);
+            C0518g.m12469j("The width must be from 1 to 19 inclusive but was ", i);
         } else {
-            m12502f(new C0502i(interfaceC0546o, i, i, EnumC0517x.NOT_NEGATIVE));
+            m12450f(new C0502i(interfaceC0546o, i, i, EnumC0517x.NOT_NEGATIVE));
         }
     }
 
     /* renamed from: h */
-    public final void m12504h(InterfaceC0546o interfaceC0546o, int i, int i2, EnumC0517x enumC0517x) {
+    public final void m12452h(InterfaceC0546o interfaceC0546o, int i, int i2, EnumC0517x enumC0517x) {
         if (i == i2 && enumC0517x == EnumC0517x.NOT_NEGATIVE) {
-            m12503g(interfaceC0546o, i2);
+            m12451g(interfaceC0546o, i2);
             return;
         }
         Objects.requireNonNull(interfaceC0546o, "field");
         Objects.requireNonNull(enumC0517x, "signStyle");
         if (i < 1 || i > 19) {
-            C0518g.m12521j("The minimum width must be from 1 to 19 inclusive but was ", i);
+            C0518g.m12469j("The minimum width must be from 1 to 19 inclusive but was ", i);
             return;
         }
         if (i2 < 1 || i2 > 19) {
-            C0518g.m12521j("The maximum width must be from 1 to 19 inclusive but was ", i2);
+            C0518g.m12469j("The maximum width must be from 1 to 19 inclusive but was ", i2);
             return;
         }
         if (i2 >= i) {
-            m12502f(new C0502i(interfaceC0546o, i, i2, enumC0517x));
+            m12450f(new C0502i(interfaceC0546o, i, i2, enumC0517x));
             return;
         }
         throw new IllegalArgumentException("The maximum width must exceed or equal the minimum width but " + i2 + " < " + i);
     }
 
     /* renamed from: i */
-    public final void m12505i() {
-        C0509p c0509p = this.f31938a;
-        if (c0509p.f31939b == null) {
+    public final void m12453i() {
+        C0509p c0509p = this.f31960a;
+        if (c0509p.f31961b == null) {
             throw new IllegalStateException("Cannot call optionalEnd() as there was no previous call to optionalStart()");
         }
-        int size = ((ArrayList) c0509p.f31940c).size();
-        C0509p c0509p2 = this.f31938a;
+        int size = ((ArrayList) c0509p.f31962c).size();
+        C0509p c0509p2 = this.f31960a;
         if (size <= 0) {
-            this.f31938a = c0509p2.f31939b;
+            this.f31960a = c0509p2.f31961b;
             return;
         }
-        C0498e c0498e = new C0498e(c0509p2.f31940c, c0509p2.f31941d);
-        this.f31938a = this.f31938a.f31939b;
-        m12498b(c0498e);
+        C0498e c0498e = new C0498e(c0509p2.f31962c, c0509p2.f31963d);
+        this.f31960a = this.f31960a.f31961b;
+        m12446b(c0498e);
     }
 
     /* renamed from: j */
-    public final void m12506j() {
-        C0509p c0509p = this.f31938a;
-        c0509p.f31942e = -1;
-        this.f31938a = new C0509p(c0509p);
+    public final void m12454j() {
+        C0509p c0509p = this.f31960a;
+        c0509p.f31964e = -1;
+        this.f31960a = new C0509p(c0509p);
     }
 
     /* renamed from: k */
-    public final DateTimeFormatter m12507k(EnumC0516w enumC0516w, C0481q c0481q) {
-        return m12508l(Locale.getDefault(), enumC0516w, c0481q);
+    public final DateTimeFormatter m12455k(EnumC0516w enumC0516w, C0481q c0481q) {
+        return m12456l(Locale.getDefault(), enumC0516w, c0481q);
     }
 
     /* renamed from: l */
-    public final DateTimeFormatter m12508l(Locale locale, EnumC0516w enumC0516w, C0481q c0481q) {
+    public final DateTimeFormatter m12456l(Locale locale, EnumC0516w enumC0516w, C0481q c0481q) {
         Objects.requireNonNull(locale, "locale");
-        while (this.f31938a.f31939b != null) {
-            m12505i();
+        while (this.f31960a.f31961b != null) {
+            m12453i();
         }
-        C0498e c0498e = new C0498e(this.f31940c, false);
-        C0515v c0515v = C0515v.f31954a;
+        C0498e c0498e = new C0498e(this.f31962c, false);
+        C0515v c0515v = C0515v.f31976a;
         return new DateTimeFormatter(c0498e, locale, enumC0516w, c0481q);
     }
 
     public C0509p(C0509p c0509p) {
-        this.f31938a = this;
-        this.f31940c = new ArrayList();
-        this.f31942e = -1;
-        this.f31939b = c0509p;
-        this.f31941d = true;
+        this.f31960a = this;
+        this.f31962c = new ArrayList();
+        this.f31964e = -1;
+        this.f31961b = c0509p;
+        this.f31963d = true;
     }
 }

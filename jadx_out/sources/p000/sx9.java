@@ -1,110 +1,83 @@
 package p000;
 
-import android.animation.ValueAnimator;
-import android.content.Context;
-import android.view.View;
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_stars;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class sx9 implements y39 {
-
-    /* renamed from: a */
-    public final /* synthetic */ int f68552a;
-
-    /* renamed from: b */
-    public final /* synthetic */ Context f68553b;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class sx9 {
 
     /* renamed from: c */
-    public final /* synthetic */ ckb f68554c;
+    public static final sx9 f70646c;
 
     /* renamed from: d */
-    public final /* synthetic */ Integer f68555d;
+    public static final sx9 f70647d;
 
     /* renamed from: e */
-    public final /* synthetic */ cz9 f68556e;
+    public static final sx9 f70648e;
 
-    public sx9(cz9 cz9Var, int i, Context context, ckb ckbVar, Integer num) {
-        this.f68556e = cz9Var;
-        this.f68552a = i;
-        this.f68553b = context;
-        this.f68554c = ckbVar;
-        this.f68555d = num;
+    /* renamed from: f */
+    public static final sx9 f70649f;
+
+    /* renamed from: a */
+    public final long f70650a;
+
+    /* renamed from: b */
+    public final long f70651b;
+
+    static {
+        sx9 sx9Var = new sx9(0L, 0L);
+        f70646c = sx9Var;
+        f70647d = new sx9(Long.MAX_VALUE, Long.MAX_VALUE);
+        f70648e = new sx9(Long.MAX_VALUE, 0L);
+        new sx9(0L, Long.MAX_VALUE);
+        f70649f = sx9Var;
     }
 
-    @Override // p000.y39
-    /* renamed from: e */
-    public final boolean mo11231e(float f, float f2, int i, View view) {
-        cz9 cz9Var = this.f68556e;
-        int i2 = cz9Var.f10670W;
-        int i3 = this.f68552a;
-        if (i3 != 11 && i3 != 13 && cz9Var.f10704i1 && (view instanceof ly9)) {
-            if (i3 == 1 || i3 == 8) {
-                cz9Var.m4754k();
-                try {
-                    cz9Var.performHapticFeedback(0);
-                } catch (Exception unused) {
-                }
-                ly9 ly9Var = (ly9) view;
-                if (!ly9Var.f40782s && !e7c.m6212h(i2).m6227p()) {
-                    C1098nm c1098nm = ly9Var.f40777e;
-                    TLRPC.Document document = c1098nm.document;
-                    if (document == null) {
-                        document = C0135cm.m4224e(i2, c1098nm.documentId);
-                    }
-                    cz9Var.mo4758o(ly9Var, Long.valueOf(ly9Var.f40777e.documentId), document, ly9Var.f40783w, null);
-                    return true;
-                }
-                cz9Var.f10662T0 = ly9Var;
-                cz9Var.f10668V0 = 0.0f;
-                cz9Var.f10665U0 = false;
-                if (ly9Var.f40782s) {
-                    cz9Var.setBigReactionAnimatedEmoji(null);
-                    TLRPC.TL_availableReaction tL_availableReaction = (TLRPC.TL_availableReaction) ho6.m10857d0(i2).f27776r.get(cz9Var.f10662T0.f40785y.f4317f);
-                    if (tL_availableReaction != null) {
-                        cz9Var.f10671W0.m17964Z(vj5.m27607b(tL_availableReaction.select_animation), "60_60_pcache", null, null, null, 0L, "tgs", cz9Var.f10662T0.f40785y, 0);
-                    }
-                } else {
-                    cz9Var.setBigReactionAnimatedEmoji(new C0135cm(4, i2, cz9Var.f10662T0.f40777e.documentId));
-                }
-                cz9Var.f10703i0.invalidate();
-                cz9Var.mo4755l();
-                return true;
+    public sx9(long j, long j2) {
+        fhh.m7046f(j >= 0);
+        fhh.m7046f(j2 >= 0);
+        this.f70650a = j;
+        this.f70651b = j2;
+    }
+
+    /* renamed from: a */
+    public final long m27371a(long j, long j2, long j3) {
+        long j4 = this.f70650a;
+        long j5 = this.f70651b;
+        if (j4 == 0 && j5 == 0) {
+            return j;
+        }
+        String str = jwe.f35409a;
+        long j6 = j - j4;
+        long j7 = (((j4 ^ j) > 0L ? 1 : ((j4 ^ j) == 0L ? 0 : -1)) >= 0) | (((j ^ j6) > 0L ? 1 : ((j ^ j6) == 0L ? 0 : -1)) >= 0) ? j6 : ((j6 >>> 63) ^ 1) + Long.MAX_VALUE;
+        if ((j7 == Long.MIN_VALUE && j6 != Long.MIN_VALUE) || (j7 == Long.MAX_VALUE && j6 != Long.MAX_VALUE)) {
+            j7 = Long.MIN_VALUE;
+        }
+        long m13826a = jwe.m13826a(j, j5);
+        boolean z = j7 <= j2 && j2 <= m13826a;
+        boolean z2 = j7 <= j3 && j3 <= m13826a;
+        if (z) {
+            if (!z2 || Math.abs(j2 - j) <= Math.abs(j3 - j)) {
+                return j2;
             }
-            ly9 ly9Var2 = (ly9) view;
-            if (ly9Var2.f40777e != null && (i3 == 0 || i3 == 12 || i3 == 9 || i3 == 10)) {
-                TL_stars.TL_starGiftUnique tL_starGiftUnique = ly9Var2.f40783w;
-                rx9 rx9Var = new rx9(this, this.f68553b, cz9Var.f10669V1, cz9Var, ly9Var2, this.f68554c, view, tL_starGiftUnique);
-                cz9Var.f10675Y0 = rx9Var;
-                rx9Var.show();
-                try {
-                    view.performHapticFeedback(0, 1);
-                } catch (Exception unused2) {
-                }
+        } else if (!z2) {
+            return j7;
+        }
+        return j3;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj != null && sx9.class == obj.getClass()) {
+            sx9 sx9Var = (sx9) obj;
+            if (this.f70650a == sx9Var.f70650a && this.f70651b == sx9Var.f70651b) {
                 return true;
             }
         }
         return false;
     }
 
-    @Override // p000.y39
-    /* renamed from: g */
-    public final void mo11232g() {
-        cz9 cz9Var = this.f68556e;
-        if (cz9Var.f10662T0 != null) {
-            cz9Var.f10665U0 = true;
-            ValueAnimator ofFloat = ValueAnimator.ofFloat(cz9Var.f10668V0, 0.0f);
-            ofFloat.addUpdateListener(new zu8(this, (byte) 25));
-            ofFloat.addListener(new sv8((Object) this, (byte) 12));
-            ofFloat.setDuration(150L);
-            ofFloat.setInterpolator(d03.f10808f);
-            ofFloat.start();
-        }
-    }
-
-    @Override // p000.y39
-    /* renamed from: j */
-    public final void mo11234j(float f) {
+    public final int hashCode() {
+        return (((int) this.f70650a) * 31) + ((int) this.f70651b);
     }
 }

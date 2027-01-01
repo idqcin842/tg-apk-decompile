@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_messageMediaInvoice_layer145;
 .super Lorg/telegram/tgnet/TLRPC$TL_messageMediaInvoice;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -19,7 +19,7 @@
 
 
 # instance fields
-.field public photo:Lorg/telegram/tgnet/TLRPC$WebDocument;
+.field public photo:Lxqc;
 
 
 # direct methods
@@ -139,7 +139,7 @@
     move-result v0
 
     .line 49
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$WebDocument;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$WebDocument;
+    invoke-static {p1, v0, p2}, Lxqc;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lxqc;
 
     .line 50
     .line 51
@@ -147,7 +147,7 @@
     move-result-object v0
 
     .line 53
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageMediaInvoice_layer145;->photo:Lorg/telegram/tgnet/TLRPC$WebDocument;
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageMediaInvoice_layer145;->photo:Lxqc;
 
     .line 54
     .line 55
@@ -322,7 +322,7 @@
 
     .line 49
     .line 50
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageMediaInvoice_layer145;->photo:Lorg/telegram/tgnet/TLRPC$WebDocument;
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageMediaInvoice_layer145;->photo:Lxqc;
 
     .line 51
     .line 52

@@ -1,9 +1,52 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class skd {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: a */
-    public static final a44[] f66911a = {new a44("name_ulr_private", 1), new a44("name_sleep_segment_request", 1), new a44("get_last_activity_feature_id", 1), new a44("support_context_feature_id", 1), new a44("get_current_location", 2), new a44("get_last_location_with_request", 1), new a44("set_mock_mode_with_callback", 1), new a44("set_mock_location_with_callback", 1), new a44("inject_location_with_callback", 1), new a44("location_updates_with_callback", 1), new a44("use_safe_parcelable_in_intents", 1)};
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class skd extends TLMethod {
+    public boolean emojify;
+    private int flags;
+    public boolean proofread;
+    public uvb text;
+    public iqb tone;
+    public String translate_to_lang;
+
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (szc) TLObject.TLdeserialize("messages.composedRichMessageWithAI", 1279604680 != i ? null : new szc(), inputSerializedData, i, z);
+    }
+
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.composeRichMessageWithAI";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1921325393);
+        int flag = TLObject.setFlag(this.flags, 1, this.proofread);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 8, this.emojify);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 16, this.text != null);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 2, this.translate_to_lang != null);
+        this.flags = flag4;
+        int flag5 = TLObject.setFlag(flag4, 4, this.tone != null);
+        this.flags = flag5;
+        outputSerializedData.writeInt32(flag5);
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.text.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeString(this.translate_to_lang);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.tone.serializeToStream(outputSerializedData);
+        }
+    }
 }

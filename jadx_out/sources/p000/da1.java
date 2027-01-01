@@ -1,21 +1,24 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.util.HashSet;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class da1 {
 
-    /* renamed from: a */
-    public final yy6 f12098a;
-
     /* renamed from: b */
-    public final gy6 f12099b;
+    public static final da1 f11547b = new da1(new int[]{0, 1, 2, 3, 4, 5, 6, 7});
 
-    /* renamed from: c */
-    public final int f12100c;
+    /* renamed from: a */
+    public final HashSet f11548a = new HashSet();
 
-    public da1(yy6 yy6Var, gy6 gy6Var, int i) {
-        this.f12098a = yy6Var;
-        this.f12099b = gy6Var;
-        this.f12100c = i;
+    static {
+        new da1(new int[]{1, 2, 3, 4, 5, 6, 7});
+    }
+
+    public da1(int[] iArr) {
+        for (int i : iArr) {
+            this.f11548a.add(Integer.valueOf(i));
+        }
     }
 }

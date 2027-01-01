@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/video/WebmEncoder;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -263,7 +263,7 @@
     move-result-object v0
 
     .line 119
-    invoke-static {v0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->b(Ljava/lang/String;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_2
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
@@ -286,7 +286,7 @@
     .line 129
     :cond_1
     :try_start_1
-    iget-object v14, v1, Lorg/telegram/messenger/video/MediaCodecVideoConvertor$ConvertVideoParams;->callback:Lqk6;
+    iget-object v14, v1, Lorg/telegram/messenger/video/MediaCodecVideoConvertor$ConvertVideoParams;->callback:Lnm6;
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_2
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
@@ -348,11 +348,11 @@
     div-float/2addr v3, v4
 
     .line 155
-    check-cast v14, Lt60;
+    check-cast v14, Ls70;
 
     .line 156
     .line 157
-    invoke-virtual {v14, v9, v10, v3}, Lt60;->l(JF)V
+    invoke-virtual {v14, v9, v10, v3}, Ls70;->r(JF)V
 
     .line 158
     .line 159
@@ -389,7 +389,7 @@
 
     .line 172
     .line 173
-    iget-object v3, v1, Lorg/telegram/messenger/video/MediaCodecVideoConvertor$ConvertVideoParams;->callback:Lqk6;
+    iget-object v3, v1, Lorg/telegram/messenger/video/MediaCodecVideoConvertor$ConvertVideoParams;->callback:Lnm6;
 
     .line 174
     .line 175
@@ -397,19 +397,19 @@
 
     .line 176
     .line 177
-    check-cast v3, Lt60;
+    check-cast v3, Ls70;
 
     .line 178
     .line 179
-    iget-object v3, v3, Lt60;->b:Ljava/lang/Object;
+    iget-object v3, v3, Ls70;->b:Ljava/lang/Object;
 
     .line 180
     .line 181
-    check-cast v3, Lsac;
+    check-cast v3, Lrye;
 
     .line 182
     .line 183
-    iget-boolean v3, v3, Lsac;->V:Z
+    iget-boolean v3, v3, Lrye;->W:Z
     :try_end_3
     .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_1
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
@@ -506,7 +506,7 @@
     .line 221
     :goto_5
     :try_start_4
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_1
 
@@ -664,7 +664,7 @@
     move-result-object v0
 
     .line 301
-    invoke-static {v0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 302
     .line 303
@@ -685,7 +685,7 @@
 
     .line 311
     :cond_6
-    iget-object v0, v1, Lorg/telegram/messenger/video/MediaCodecVideoConvertor$ConvertVideoParams;->callback:Lqk6;
+    iget-object v0, v1, Lorg/telegram/messenger/video/MediaCodecVideoConvertor$ConvertVideoParams;->callback:Lnm6;
 
     .line 312
     .line 313
@@ -697,11 +697,11 @@
 
     .line 316
     .line 317
-    check-cast v0, Lt60;
+    check-cast v0, Ls70;
 
     .line 318
     .line 319
-    invoke-virtual {v0, v3, v4, v5}, Lt60;->l(JF)V
+    invoke-virtual {v0, v3, v4, v5}, Ls70;->r(JF)V
 
     .line 320
     .line 321
@@ -765,7 +765,7 @@
     move-result-object v0
 
     .line 354
-    invoke-static {v0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 355
     .line 356

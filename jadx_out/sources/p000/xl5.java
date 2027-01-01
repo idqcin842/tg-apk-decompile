@@ -1,89 +1,45 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class xl5 implements ow9 {
+public final /* synthetic */ class xl5 implements Runnable {
 
     /* renamed from: a */
-    public final C1089nd f84181a;
+    public final /* synthetic */ byte f86309a;
 
     /* renamed from: b */
-    public final C1089nd f84182b;
+    public final /* synthetic */ zl5 f86310b;
 
     /* renamed from: c */
-    public long f84183c;
+    public final /* synthetic */ Boolean f86311c;
 
-    public xl5(long j, long[] jArr, long[] jArr2) {
-        C1089nd c1089nd;
-        C1089nd c1089nd2;
-        yqe.m31864f(jArr.length == jArr2.length);
-        int length = jArr2.length;
-        if (length <= 0 || jArr2[0] <= 0) {
-            c1089nd = new C1089nd(length, (byte) 11);
-            this.f84181a = c1089nd;
-            c1089nd2 = new C1089nd(length, (byte) 11);
-            this.f84182b = c1089nd2;
-        } else {
-            int i = length + 1;
-            c1089nd = new C1089nd(i, (byte) 11);
-            this.f84181a = c1089nd;
-            c1089nd2 = new C1089nd(i, (byte) 11);
-            this.f84182b = c1089nd2;
-            c1089nd.m16253Y(0L);
-            c1089nd2.m16253Y(0L);
+    public /* synthetic */ xl5(zl5 zl5Var, Boolean bool, byte b) {
+        this.f86309a = b;
+        this.f86310b = zl5Var;
+        this.f86311c = bool;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f86309a;
+        Boolean bool = this.f86311c;
+        zl5 zl5Var = this.f86310b;
+        byte b2 = 1;
+        switch (b) {
+            case 0:
+                zl5Var.f93614h.f15858u.remove(zl5Var.f93607a.f69820e);
+                AbstractC0361gm.m8909h3(new xl5(zl5Var, bool, b2));
+                break;
+            default:
+                boolean booleanValue = bool.booleanValue();
+                sl5 sl5Var = zl5Var.f93607a;
+                if (!booleanValue) {
+                    xm7.m32092f(sl5Var.f69830o).m32101k(xm7.f86661a2, sl5Var.f69820e, 2);
+                    break;
+                } else {
+                    xm7.m32092f(sl5Var.f69830o).m32101k(xm7.f86654Z1, sl5Var.f69820e, sl5Var.f69831p);
+                    break;
+                }
         }
-        c1089nd.m16254Z(jArr);
-        c1089nd2.m16254Z(jArr2);
-        this.f84183c = j;
-    }
-
-    @Override // p000.ow9
-    /* renamed from: d */
-    public final boolean mo472d() {
-        return this.f84182b.f45223b > 0;
-    }
-
-    @Override // p000.ow9
-    /* renamed from: e */
-    public final boolean mo473e() {
-        return false;
-    }
-
-    @Override // p000.ow9
-    /* renamed from: f */
-    public final nw9 mo474f(long j) {
-        C1089nd c1089nd = this.f84182b;
-        if (c1089nd.f45223b == 0) {
-            qw9 qw9Var = qw9.f61315c;
-            return new nw9(qw9Var, qw9Var);
-        }
-        int m15415c = m8c.m15415c(c1089nd, j);
-        long m16263i0 = c1089nd.m16263i0(m15415c);
-        C1089nd c1089nd2 = this.f84181a;
-        qw9 qw9Var2 = new qw9(m16263i0, c1089nd2.m16263i0(m15415c));
-        if (m16263i0 == j || m15415c == c1089nd.f45223b - 1) {
-            return new nw9(qw9Var2, qw9Var2);
-        }
-        int i = m15415c + 1;
-        return new nw9(qw9Var2, new qw9(c1089nd.m16263i0(i), c1089nd2.m16263i0(i)));
-    }
-
-    @Override // p000.ow9
-    /* renamed from: h */
-    public final long mo475h() {
-        return this.f84183c;
-    }
-
-    /* renamed from: i */
-    public final void m30766i(long j, long j2) {
-        C1089nd c1089nd = this.f84182b;
-        int i = c1089nd.f45223b;
-        C1089nd c1089nd2 = this.f84181a;
-        if (i == 0 && j > 0) {
-            c1089nd2.m16253Y(0L);
-            c1089nd.m16253Y(0L);
-        }
-        c1089nd2.m16253Y(j2);
-        c1089nd.m16253Y(j);
     }
 }

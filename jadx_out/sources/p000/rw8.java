@@ -1,364 +1,359 @@
 package p000;
 
-import android.graphics.Bitmap;
-import android.graphics.BitmapShader;
-import android.graphics.Canvas;
-import android.graphics.Matrix;
-import android.graphics.Paint;
-import android.graphics.Path;
-import android.graphics.Rect;
-import android.graphics.RectF;
-import android.graphics.Shader;
-import android.graphics.SweepGradient;
-import android.os.Build;
-import java.util.HashMap;
+import android.util.SparseArray;
+import java.util.List;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public abstract class rw8 {
-
-    /* renamed from: a */
-    public static Bitmap f64664a;
-
-    /* renamed from: b */
-    public static BitmapShader f64665b;
-
-    /* renamed from: c */
-    public static final Paint f64666c = new Paint(2);
-
-    /* renamed from: d */
-    public static final Paint f64667d = new Paint(3);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class rw8 implements y44 {
 
     /* renamed from: e */
-    public static final RectF f64668e = new RectF();
+    public boolean f67318e;
 
     /* renamed from: f */
-    public static final Matrix f64669f = new Matrix();
+    public boolean f67319f;
 
     /* renamed from: g */
-    public static final HashMap f64670g = new HashMap();
+    public boolean f67320g;
 
     /* renamed from: h */
-    public static final SweepGradient[] f64671h = new SweepGradient[4];
+    public long f67321h;
 
     /* renamed from: i */
-    public static int f64672i = -1;
+    public jh4 f67322i;
 
     /* renamed from: j */
-    public static final Paint f64673j = new Paint(2);
+    public a54 f67323j;
 
     /* renamed from: k */
-    public static final Rect f64674k = new Rect();
+    public boolean f67324k;
 
-    /* renamed from: l */
-    public static final RectF f64675l = new RectF();
-
-    /* renamed from: m */
-    public static final int[] f64676m = new int[4];
-
-    /* renamed from: n */
-    public static final int[] f64677n = new int[4];
-
-    /* renamed from: o */
-    public static final float[] f64678o = new float[4];
-
-    /* renamed from: p */
-    public static final float[] f64679p = new float[4];
-
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r12v8 */
-    /* JADX WARN: Type inference failed for: r13v15 */
-    /* JADX WARN: Type inference failed for: r13v2 */
-    /* JADX WARN: Type inference failed for: r13v3 */
-    /* JADX WARN: Type inference failed for: r15v0 */
-    /* JADX WARN: Type inference failed for: r15v1 */
-    /* JADX WARN: Type inference failed for: r15v4 */
-    /* JADX WARN: Type inference failed for: r21v7 */
-    /* JADX WARN: Type inference failed for: r21v8 */
-    /* JADX WARN: Type inference failed for: r22v1 */
-    /* JADX WARN: Type inference failed for: r22v2 */
-    /* JADX WARN: Type inference failed for: r22v3 */
-    /* JADX WARN: Type inference failed for: r33v2 */
-    /* JADX WARN: Type inference failed for: r33v3 */
-    /* JADX WARN: Type inference failed for: r33v4 */
     /* renamed from: a */
-    public static boolean m23940a(float f, float f2, int i, Canvas canvas, RectF rectF) {
-        float f3;
-        float f4;
-        float f5;
-        ?? r33;
-        ?? r22;
-        float f6;
-        float f7;
-        long j;
-        if (Build.VERSION.SDK_INT < 29) {
-            return false;
-        }
-        float f8 = 0.004f;
-        boolean z = true;
-        if (f2 <= 0.004f) {
-            return true;
-        }
-        int i2 = f64672i;
-        SweepGradient[] sweepGradientArr = f64671h;
-        float[][] fArr = mdd.f42113a;
-        int i3 = 4;
-        HashMap hashMap = f64670g;
-        if (i2 != 1) {
-            f64672i = 1;
-            hashMap.clear();
-            int i4 = 0;
-            while (i4 < i3) {
-                float[] fArr2 = fArr[i4];
-                float f9 = f8;
-                int[] iArr = new int[73];
-                float[] fArr3 = new float[73];
-                int i5 = 0;
-                for (int i6 = 73; i5 < i6; i6 = 73) {
-                    boolean z2 = z;
-                    SweepGradient[] sweepGradientArr2 = sweepGradientArr;
-                    double radians = Math.toRadians(i5 * 5);
-                    int i7 = i3;
-                    HashMap hashMap2 = hashMap;
-                    float pow = (float) Math.pow(Math.abs(Math.cos(radians)), fArr2[6]);
-                    float f10 = (((float) Math.sin(radians)) < 0.0f ? fArr2[11] : fArr2[12]) / 100.0f;
-                    iArr[i5] = ((int) ((Math.max(0.0f, Math.min(1.0f, (((fArr2[5] / 100.0f) - f10) * pow) + f10)) * 255.0f) + 0.5f)) << 24;
-                    fArr3[i5] = i5 / 72.0f;
-                    i5++;
-                    z = z2;
-                    sweepGradientArr = sweepGradientArr2;
-                    i3 = i7;
-                    hashMap = hashMap2;
-                }
-                sweepGradientArr[i4] = new SweepGradient(0.0f, 0.0f, iArr, fArr3);
-                i4++;
-                f8 = f9;
-                z = z;
-            }
-        }
-        float f11 = f8;
-        boolean z3 = z;
-        SweepGradient[] sweepGradientArr3 = sweepGradientArr;
-        int i8 = i3;
-        HashMap hashMap3 = hashMap;
-        float[] fArr4 = fArr[i];
-        float m16655O = AbstractC1097nl.m16655O(fArr4[8]);
-        float f12 = rectF.left + m16655O;
-        float f13 = rectF.top + m16655O;
-        float f14 = rectF.right - m16655O;
-        float f15 = rectF.bottom - m16655O;
-        float f16 = f14 - f12;
-        float f17 = f15 - f13;
-        if (f16 >= 1.0f) {
-            if (f17 < 1.0f) {
-                return z3;
-            }
-            float min = Math.min(Math.max(0.0f, f - m16655O), Math.min(f16, f17) / 2.0f);
-            float m16655O2 = AbstractC1097nl.m16655O(fArr4[i8]);
-            float max = Math.max(AbstractC1097nl.m16655O(fArr4[0]), AbstractC1097nl.m16655O(fArr4[2]));
-            int ceil = ((int) Math.ceil(m16655O2)) + 2;
-            int ceil2 = ((int) Math.ceil(max + min)) + 1;
-            int round = Math.round(f16);
-            int round2 = Math.round(f17);
-            int i9 = (ceil2 << 1) + 2;
-            ?? r13 = round >= i9 ? z3 ? 1 : 0 : false;
-            ?? r15 = round2 >= i9 ? z3 ? 1 : 0 : false;
-            if (r13 != false) {
-                round = i9;
-            }
-            if (r15 != false) {
-                round2 = i9;
-            }
-            ?? r12 = r15;
-            long round3 = (((i << 56) ^ (Math.round(4.0f * min) << 32)) ^ (round << 16)) ^ round2;
-            Bitmap bitmap = (Bitmap) hashMap3.get(Long.valueOf(round3));
-            if (bitmap == null) {
-                float[] fArr5 = fArr[i];
-                int i10 = ceil << 1;
-                f3 = f12;
-                bitmap = Bitmap.createBitmap(round + i10, i10 + round2, Bitmap.Config.ARGB_8888);
-                Canvas canvas2 = new Canvas(bitmap);
-                f4 = f13;
-                float f18 = ceil;
-                RectF rectF2 = new RectF(f18, f18, round + ceil, round2 + ceil);
-                float m16655O3 = AbstractC1097nl.m16655O(fArr5[i8]);
-                if (m16655O3 > 0.05f) {
-                    Matrix matrix = new Matrix();
-                    f5 = f14;
-                    matrix.setScale(rectF2.width() / Math.max(1.0f, rectF2.height()), 1.0f);
-                    matrix.postTranslate(rectF2.centerX(), rectF2.centerY());
-                    SweepGradient sweepGradient = sweepGradientArr3[i];
-                    sweepGradient.setLocalMatrix(matrix);
-                    Paint paint = new Paint(z3 ? 1 : 0);
-                    paint.setStyle(Paint.Style.STROKE);
-                    paint.setStrokeWidth(m16655O3);
-                    paint.setShader(sweepGradient);
-                    RectF rectF3 = new RectF(rectF2);
-                    float f19 = (-m16655O3) / 2.0f;
-                    rectF3.inset(f19, f19);
-                    float f20 = (m16655O3 / 2.0f) + min;
-                    canvas2.drawRoundRect(rectF3, f20, f20, paint);
-                } else {
-                    f5 = f14;
-                }
-                Paint paint2 = new Paint(1);
-                paint2.setColor(-1);
-                Path path = new Path();
-                Path path2 = new Path();
-                RectF rectF4 = new RectF();
-                r33 = r12;
-                r22 = r13;
-                int i11 = 0;
-                while (i11 < 2) {
-                    if (i11 == 0) {
-                        float m16655O4 = AbstractC1097nl.m16655O(fArr5[0]);
-                        f7 = fArr5[1];
-                        f6 = m16655O4;
-                    } else {
-                        f6 = -AbstractC1097nl.m16655O(fArr5[2]);
-                        f7 = fArr5[3];
-                    }
-                    int i12 = i11;
-                    float f21 = f7 / 100.0f;
-                    if (f21 <= f11 || Math.abs(f6) < 0.1f) {
-                        j = round3;
-                    } else {
-                        path.rewind();
-                        j = round3;
-                        Path.Direction direction = Path.Direction.CW;
-                        path.addRoundRect(rectF2, min, min, direction);
-                        rectF4.set(rectF2);
-                        rectF4.offset(0.0f, f6);
-                        path2.rewind();
-                        path2.addRoundRect(rectF4, min, min, direction);
-                        canvas2.save();
-                        AbstractC1742xy.m31137f(canvas2, path2);
-                        paint2.setAlpha(Math.round(Math.min(1.0f, f21) * 255.0f));
-                        canvas2.drawPath(path, paint2);
-                        canvas2.restore();
-                    }
-                    i11 = i12 + 1;
-                    round3 = j;
-                }
-                bitmap.prepareToDraw();
-                hashMap3.put(Long.valueOf(round3), bitmap);
-            } else {
-                f3 = f12;
-                f4 = f13;
-                f5 = f14;
-                r33 = r12;
-                r22 = r13;
-            }
-            int width = bitmap.getWidth();
-            int height = bitmap.getHeight();
-            int i13 = r22 != false ? 3 : 1;
-            int i14 = r33 != false ? 3 : 1;
-            int[] iArr2 = f64676m;
-            iArr2[0] = 0;
-            float f22 = ceil;
-            float[] fArr6 = f64678o;
-            fArr6[0] = f3 - f22;
-            if (r22 != false) {
-                iArr2[1] = ceil + ceil2;
-                iArr2[2] = (width - ceil) - ceil2;
-                float f23 = ceil2;
-                fArr6[1] = f3 + f23;
-                fArr6[2] = f5 - f23;
-            }
-            iArr2[i13] = width;
-            fArr6[i13] = f5 + f22;
-            int[] iArr3 = f64677n;
-            iArr3[0] = 0;
-            float[] fArr7 = f64679p;
-            fArr7[0] = f4 - f22;
-            if (r33 != false) {
-                iArr3[1] = ceil + ceil2;
-                iArr3[2] = (height - ceil) - ceil2;
-                float f24 = ceil2;
-                fArr7[1] = f4 + f24;
-                fArr7[2] = f15 - f24;
-            }
-            iArr3[i14] = height;
-            fArr7[i14] = f15 + f22;
-            int min2 = (int) (Math.min(1.0f, f2) * 255.0f);
-            Paint paint3 = f64673j;
-            paint3.setAlpha(min2);
-            int i15 = 0;
-            while (i15 < i14) {
-                int i16 = 0;
-                while (i16 < i13) {
-                    int i17 = iArr2[i16];
-                    int i18 = iArr3[i15];
-                    int i19 = i16 + 1;
-                    int i20 = iArr2[i19];
-                    int i21 = i15 + 1;
-                    int i22 = iArr3[i21];
-                    int i23 = i15;
-                    Rect rect = f64674k;
-                    rect.set(i17, i18, i20, i22);
-                    float f25 = fArr6[i16];
-                    float f26 = fArr7[i23];
-                    float f27 = fArr6[i19];
-                    float f28 = fArr7[i21];
-                    RectF rectF5 = f64675l;
-                    rectF5.set(f25, f26, f27, f28);
-                    canvas.drawBitmap(bitmap, rect, rectF5, paint3);
-                    i16 = i19;
-                    i15 = i23;
-                }
-                i15++;
-            }
-        }
-        return true;
-    }
-
-    /* renamed from: b */
-    public static void m23941b(Canvas canvas, RectF rectF, float f) {
-        float f2 = rectF.left;
-        float f3 = rectF.top;
-        float f4 = rectF.right;
-        float min = Math.min(rectF.height(), AbstractC1097nl.m16645M(40.0f)) + f3;
-        RectF rectF2 = f64668e;
-        rectF2.set(f2, f3, f4, min);
-        int max = (int) (Math.max(0.0f, Math.min(1.0f, f)) * 255.0f * 0.3125f);
-        Paint paint = f64666c;
-        paint.setAlpha(max);
-        canvas.drawBitmap(m23943d(), (Rect) null, rectF2, paint);
-    }
+    public final sce f67314a = new sce(0);
 
     /* renamed from: c */
-    public static void m23942c(Canvas canvas, RectF rectF, float f, float f2) {
-        Bitmap m23943d = m23943d();
-        BitmapShader bitmapShader = f64665b;
-        Paint paint = f64667d;
-        if (bitmapShader == null) {
-            Shader.TileMode tileMode = Shader.TileMode.CLAMP;
-            BitmapShader bitmapShader2 = new BitmapShader(m23943d, tileMode, tileMode);
-            f64665b = bitmapShader2;
-            paint.setShader(bitmapShader2);
-        }
-        float width = rectF.width() / m23943d.getWidth();
-        float min = Math.min(rectF.height(), AbstractC1097nl.m16645M(40.0f)) / m23943d.getHeight();
-        Matrix matrix = f64669f;
-        matrix.setScale(width, min);
-        matrix.postTranslate(rectF.left, rectF.top);
-        f64665b.setLocalMatrix(matrix);
-        paint.setAlpha((int) (Math.max(0.0f, Math.min(1.0f, f2)) * 255.0f * 0.3125f));
-        canvas.drawRoundRect(rectF, f, f, paint);
-    }
+    public final zx7 f67316c = new zx7(TLObject.FLAG_12);
+
+    /* renamed from: b */
+    public final SparseArray f67315b = new SparseArray();
 
     /* renamed from: d */
-    public static Bitmap m23943d() {
-        Bitmap bitmap = f64664a;
-        if (bitmap != null) {
-            return bitmap;
+    public final pw8 f67317d = new pw8((byte) 0);
+
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Type inference failed for: r2v1 */
+    /* JADX WARN: Type inference failed for: r2v2, types: [boolean, int] */
+    /* JADX WARN: Type inference failed for: r2v4 */
+    /* JADX WARN: Type inference failed for: r2v7 */
+    /* JADX WARN: Type inference failed for: r3v1 */
+    /* JADX WARN: Type inference failed for: r3v2, types: [boolean, int] */
+    /* JADX WARN: Type inference failed for: r3v4 */
+    /* JADX WARN: Type inference failed for: r3v5 */
+    @Override // p000.y44
+    /* renamed from: b */
+    public final int mo2103b(z44 z44Var, kz0 kz0Var) {
+        long j;
+        ?? r3;
+        ?? r2;
+        long j2;
+        ds3 ds3Var;
+        pw8 pw8Var = this.f67317d;
+        sce sceVar = pw8Var.f61220b;
+        this.f67323j.getClass();
+        long j3 = ((i73) z44Var).f29434c;
+        long j4 = -9223372036854775807L;
+        if (j3 != -1 && !pw8Var.f61222d) {
+            zx7 zx7Var = pw8Var.f61221c;
+            if (!pw8Var.f61224f) {
+                i73 i73Var = (i73) z44Var;
+                long j5 = i73Var.f29434c;
+                int min = (int) Math.min(20000L, j5);
+                long j6 = j5 - min;
+                if (i73Var.f29435d != j6) {
+                    kz0Var.f39197a = j6;
+                    return 1;
+                }
+                zx7Var.m34369K(min);
+                i73Var.f29437f = 0;
+                i73Var.mo11519i(zx7Var.f94563a, 0, min, false);
+                int i = zx7Var.f94564b;
+                int i2 = zx7Var.f94565c - 4;
+                while (true) {
+                    if (i2 < i) {
+                        break;
+                    }
+                    if (pw8.m24110b(i2, zx7Var.f94563a) == 442) {
+                        zx7Var.m34372N(i2 + 4);
+                        long m24111c = pw8.m24111c(zx7Var);
+                        if (m24111c != -9223372036854775807L) {
+                            j4 = m24111c;
+                            break;
+                        }
+                    }
+                    i2--;
+                }
+                pw8Var.f61226h = j4;
+                pw8Var.f61224f = true;
+                return 0;
+            }
+            if (pw8Var.f61226h == -9223372036854775807L) {
+                pw8Var.m24112a((i73) z44Var);
+                return 0;
+            }
+            if (pw8Var.f61223e) {
+                long j7 = pw8Var.f61225g;
+                if (j7 == -9223372036854775807L) {
+                    pw8Var.m24112a((i73) z44Var);
+                    return 0;
+                }
+                pw8Var.f61227i = sceVar.m26863c(pw8Var.f61226h) - sceVar.m26862b(j7);
+                pw8Var.m24112a((i73) z44Var);
+                return 0;
+            }
+            i73 i73Var2 = (i73) z44Var;
+            int min2 = (int) Math.min(20000L, i73Var2.f29434c);
+            if (i73Var2.f29435d != 0) {
+                kz0Var.f39197a = 0L;
+                return 1;
+            }
+            zx7Var.m34369K(min2);
+            i73Var2.f29437f = 0;
+            i73Var2.mo11519i(zx7Var.f94563a, 0, min2, false);
+            int i3 = zx7Var.f94564b;
+            int i4 = zx7Var.f94565c;
+            while (true) {
+                if (i3 >= i4 - 3) {
+                    break;
+                }
+                if (pw8.m24110b(i3, zx7Var.f94563a) == 442) {
+                    zx7Var.m34372N(i3 + 4);
+                    long m24111c2 = pw8.m24111c(zx7Var);
+                    if (m24111c2 != -9223372036854775807L) {
+                        j4 = m24111c2;
+                        break;
+                    }
+                }
+                i3++;
+            }
+            pw8Var.f61225g = j4;
+            pw8Var.f61223e = true;
+            return 0;
         }
-        int[] iArr = new int[64];
-        for (int i = 0; i < 64; i++) {
-            iArr[i] = (((int) (((1.0f - ((i + 0.5f) / 64.0f)) * 64.0f) + 0.5f)) << 24) | 16777215;
+        if (this.f67324k) {
+            j = 0;
+            r3 = 1;
+            r2 = 0;
+        } else {
+            this.f67324k = true;
+            long j8 = pw8Var.f61227i;
+            if (j8 != -9223372036854775807L) {
+                j = 0;
+                r3 = 1;
+                r2 = 0;
+                jh4 jh4Var = new jh4(new toh(), new s14(sceVar), j8, 1 + j8, 0L, j3, 188L, 1000);
+                this.f67322i = jh4Var;
+                this.f67323j.mo220f1(jh4Var.f34194a);
+            } else {
+                r3 = 1;
+                r2 = 0;
+                j = 0;
+                this.f67323j.mo220f1(new za0(j8));
+            }
         }
-        Bitmap createBitmap = Bitmap.createBitmap(iArr, 1, 64, Bitmap.Config.ARGB_8888);
-        f64664a = createBitmap;
-        return createBitmap;
+        jh4 jh4Var2 = this.f67322i;
+        if (jh4Var2 != null && jh4Var2.f34196c != null) {
+            return jh4Var2.m13327a((i73) z44Var, kz0Var);
+        }
+        i73 i73Var3 = (i73) z44Var;
+        i73Var3.f29437f = r2;
+        long mo11520j = j3 != -1 ? j3 - i73Var3.mo11520j() : -1L;
+        if (mo11520j != -1 && mo11520j < 4) {
+            m26360g();
+            return -1;
+        }
+        zx7 zx7Var2 = this.f67316c;
+        if (!i73Var3.mo11519i(zx7Var2.f94563a, r2, 4, r3)) {
+            m26360g();
+            return -1;
+        }
+        zx7Var2.m34372N(r2);
+        int m34383m = zx7Var2.m34383m();
+        if (m34383m == 441) {
+            m26360g();
+            return -1;
+        }
+        if (m34383m == 442) {
+            i73Var3.mo11519i(zx7Var2.f94563a, r2, 10, r2);
+            zx7Var2.m34372N(9);
+            i73Var3.m11518h((zx7Var2.m34359A() & 7) + 14, r2);
+            return r2;
+        }
+        if (m34383m == 443) {
+            i73Var3.mo11519i(zx7Var2.f94563a, r2, 2, r2);
+            zx7Var2.m34372N(r2);
+            i73Var3.m11518h(zx7Var2.m34366H() + 6, r2);
+            return r2;
+        }
+        if (((m34383m & (-256)) >> 8) != r3) {
+            i73Var3.m11518h(r3, r2);
+            return r2;
+        }
+        int i5 = m34383m & xm7.f86684d4;
+        SparseArray sparseArray = this.f67315b;
+        qw8 qw8Var = (qw8) sparseArray.get(i5);
+        if (!this.f67318e) {
+            if (qw8Var == null) {
+                if (i5 == 189) {
+                    ds3Var = new C0269e4("video/mp2p");
+                    this.f67319f = r3;
+                    this.f67321h = i73Var3.f29435d;
+                } else if ((m34383m & xm7.f86481A3) == 192) {
+                    ds3Var = new wf7(null, r2, "video/mp2p");
+                    this.f67319f = r3;
+                    this.f67321h = i73Var3.f29435d;
+                } else if ((m34383m & xm7.f86586P3) == 224) {
+                    ds3Var = new wc5(null, "video/mp2p");
+                    this.f67320g = r3;
+                    this.f67321h = i73Var3.f29435d;
+                } else {
+                    ds3Var = null;
+                }
+                if (ds3Var != null) {
+                    ds3Var.mo3383g(this.f67323j, new fqe(i5, 256));
+                    qw8Var = new qw8(ds3Var, this.f67314a);
+                    sparseArray.put(i5, qw8Var);
+                }
+            }
+            if (i73Var3.f29435d > ((this.f67319f && this.f67320g) ? this.f67321h + 8192 : 1048576L)) {
+                this.f67318e = r3;
+                this.f67323j.mo221u0();
+            }
+        }
+        i73Var3.mo11519i(zx7Var2.f94563a, r2, 2, r2);
+        zx7Var2.m34372N(r2);
+        int m34366H = zx7Var2.m34366H() + 6;
+        if (qw8Var == null) {
+            i73Var3.m11518h(m34366H, r2);
+            return r2;
+        }
+        zx7Var2.m34369K(m34366H);
+        i73Var3.mo11517g(zx7Var2.f94563a, r2, m34366H, r2);
+        zx7Var2.m34372N(6);
+        ds3 ds3Var2 = qw8Var.f64063a;
+        kb1 kb1Var = qw8Var.f64065c;
+        zx7Var2.m34381k(r2, 3, kb1Var.f36949b);
+        kb1Var.m14310l(r2);
+        kb1Var.m14312n(8);
+        qw8Var.f64066d = kb1Var.m14303e();
+        qw8Var.f64067e = kb1Var.m14303e();
+        kb1Var.m14312n(6);
+        zx7Var2.m34381k(r2, kb1Var.m14304f(8), kb1Var.f36949b);
+        kb1Var.m14310l(r2);
+        sce sceVar2 = qw8Var.f64064b;
+        if (qw8Var.f64066d) {
+            kb1Var.m14312n(4);
+            kb1Var.m14312n(r3);
+            kb1Var.m14312n(r3);
+            long m14304f = (kb1Var.m14304f(3) << 30) | (kb1Var.m14304f(15) << 15) | kb1Var.m14304f(15);
+            kb1Var.m14312n(r3);
+            if (!qw8Var.f64068f && qw8Var.f64067e) {
+                kb1Var.m14312n(4);
+                kb1Var.m14312n(r3);
+                kb1Var.m14312n(r3);
+                kb1Var.m14312n(r3);
+                sceVar2.m26862b((kb1Var.m14304f(3) << 30) | (kb1Var.m14304f(15) << 15) | kb1Var.m14304f(15));
+                qw8Var.f64068f = r3;
+            }
+            j2 = sceVar2.m26862b(m14304f);
+        } else {
+            j2 = j;
+        }
+        ds3Var2.mo3382f(4, j2);
+        ds3Var2.mo3378b(zx7Var2);
+        ds3Var2.mo3380d();
+        zx7Var2.m34371M(zx7Var2.f94563a.length);
+        return r2;
+    }
+
+    @Override // p000.y44
+    /* renamed from: c */
+    public final boolean mo2104c(z44 z44Var) {
+        byte[] bArr = new byte[14];
+        i73 i73Var = (i73) z44Var;
+        i73Var.mo11519i(bArr, 0, 14, false);
+        if (442 == (((bArr[0] & 255) << 24) | ((bArr[1] & 255) << 16) | ((bArr[2] & 255) << 8) | (bArr[3] & 255)) && (bArr[4] & 196) == 68 && (bArr[6] & 4) == 4 && (bArr[8] & 4) == 4 && (bArr[9] & 1) == 1 && (bArr[12] & 3) == 3) {
+            i73Var.m11511a(bArr[13] & 7, false);
+            i73Var.mo11519i(bArr, 0, 3, false);
+            if (1 == (((bArr[0] & 255) << 16) | ((bArr[1] & 255) << 8) | (bArr[2] & 255))) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    @Override // p000.y44
+    /* renamed from: d */
+    public final void mo2105d(long j, long j2) {
+        sce sceVar = this.f67314a;
+        boolean z = sceVar.m26865e() == -9223372036854775807L;
+        if (!z) {
+            long m26864d = sceVar.m26864d();
+            z = (m26864d == -9223372036854775807L || m26864d == 0 || m26864d == j2) ? false : true;
+        }
+        if (z) {
+            sceVar.m26867g(j2);
+        }
+        jh4 jh4Var = this.f67322i;
+        if (jh4Var != null) {
+            jh4Var.m13328d(j2);
+        }
+        int i = 0;
+        while (true) {
+            SparseArray sparseArray = this.f67315b;
+            if (i >= sparseArray.size()) {
+                return;
+            }
+            qw8 qw8Var = (qw8) sparseArray.valueAt(i);
+            qw8Var.f64068f = false;
+            qw8Var.f64063a.mo3379c();
+            i++;
+        }
+    }
+
+    @Override // p000.y44
+    /* renamed from: e */
+    public final List mo2106e() {
+        hk4 hk4Var = kn5.f38170b;
+        return s79.f68631e;
+    }
+
+    @Override // p000.y44
+    /* renamed from: f */
+    public final void mo2107f(a54 a54Var) {
+        this.f67323j = a54Var;
+    }
+
+    /* renamed from: g */
+    public final void m26360g() {
+        int i = 0;
+        while (true) {
+            SparseArray sparseArray = this.f67315b;
+            if (i >= sparseArray.size()) {
+                return;
+            }
+            ((qw8) sparseArray.valueAt(i)).f64063a.mo3381e();
+            i++;
+        }
+    }
+
+    @Override // p000.y44
+    /* renamed from: a */
+    public final y44 mo2102a() {
+        return this;
+    }
+
+    @Override // p000.y44
+    public final void release() {
     }
 }

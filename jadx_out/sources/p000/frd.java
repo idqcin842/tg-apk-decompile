@@ -1,95 +1,77 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLEnumObject;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class frd {
+public final class frd extends TLMethod {
+    public long effect;
+    public ArrayList<TLRPC.MessageEntity> entities;
+    public int flags;
+    public boolean invert_media;
+    public TLRPC.InputMedia media;
+    public String message;
+    public boolean no_webpage;
+    public gub peer;
+    public kvb reply_to;
+    public uvb rich_message;
+    public zgc suggested_post;
 
-    /* renamed from: b */
-    public static final frd f19502b = new frd(0);
-
-    /* renamed from: c */
-    public static final frd f19503c = new frd(1);
-
-    /* renamed from: d */
-    public static final frd f19504d = new frd(2);
-
-    /* renamed from: e */
-    public static final frd f19505e = new frd(3);
-
-    /* renamed from: f */
-    public static final frd f19506f = new frd(4);
-
-    /* renamed from: g */
-    public static final frd f19507g = new frd(5);
-
-    /* renamed from: h */
-    public static final frd f19508h = new frd(6);
-
-    /* renamed from: i */
-    public static final frd f19509i = new frd(7);
-
-    /* renamed from: a */
-    public final /* synthetic */ byte f19510a;
-
-    public /* synthetic */ frd(byte b) {
-        this.f19510a = b;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return TLEnumObject.TLdeserialize(inputSerializedData, i, z, new q4d((byte) 25));
     }
 
-    /* renamed from: a */
-    public final boolean m7884a(int i) {
-        switch (this.f19510a) {
-            case 0:
-                switch (i) {
-                }
-            case 1:
-                switch (i) {
-                    case 0:
-                    case 1:
-                    case 2:
-                    case 3:
-                    case 4:
-                    case 5:
-                    case 6:
-                    case 7:
-                    case 8:
-                    case 9:
-                    case 10:
-                    case 11:
-                    case 12:
-                    case 13:
-                    case 14:
-                    case 15:
-                        break;
-                    default:
-                        switch (i) {
-                        }
-                }
-                break;
-            case 2:
-                if (eqb.m6854d(i) != 0) {
-                    break;
-                }
-                break;
-            case 3:
-                if ((i != 0 ? i != 1 ? i != 2 ? i != 3 ? null : rke.ALTERNATIVE_BILLING_ACTION : rke.LOCAL_PURCHASES_UPDATED_ACTION : rke.PURCHASES_UPDATED_ACTION : rke.BROADCAST_ACTION_UNSPECIFIED) != null) {
-                    break;
-                }
-                break;
-            case 4:
-                if (i == 0 || i == 1 || i == 2 || i == 3) {
-                    break;
-                }
-            case 5:
-                switch (i) {
-                }
-            case 6:
-                switch (i) {
-                }
-            default:
-                if (i == 0 || i == 1) {
-                    break;
-                }
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.saveDraft";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1391484580);
+        int flag = TLObject.setFlag(this.flags, 2, this.no_webpage);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 64, this.invert_media);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 16, this.reply_to != null);
+        this.flags = flag3;
+        ArrayList<TLRPC.MessageEntity> arrayList = this.entities;
+        int flag4 = TLObject.setFlag(flag3, 8, (arrayList == null || arrayList.isEmpty()) ? false : true);
+        this.flags = flag4;
+        int flag5 = TLObject.setFlag(flag4, 32, this.media != null);
+        this.flags = flag5;
+        int flag6 = TLObject.setFlag(flag5, 256, this.suggested_post != null);
+        this.flags = flag6;
+        int flag7 = TLObject.setFlag(flag6, 512, this.rich_message != null);
+        this.flags = flag7;
+        outputSerializedData.writeInt32(flag7);
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.reply_to.serializeToStream(outputSerializedData);
         }
-        return true;
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeString(this.message);
+        if (TLObject.hasFlag(this.flags, 8)) {
+            Vector.serialize(outputSerializedData, this.entities);
+        }
+        if (TLObject.hasFlag(this.flags, 32)) {
+            this.media.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 128)) {
+            outputSerializedData.writeInt64(this.effect);
+        }
+        if (TLObject.hasFlag(this.flags, 256)) {
+            this.suggested_post.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 512)) {
+            this.rich_message.serializeToStream(outputSerializedData);
+        }
     }
 }

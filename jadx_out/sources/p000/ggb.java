@@ -1,33 +1,31 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLRPC;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class ggb extends dgb {
+public class ggb extends fgb {
+    public static final int constructor = -147976487;
 
-    /* renamed from: c */
-    public final Runnable f22706c;
-
-    public ggb(long j, boolean z, Runnable runnable) {
-        super(j, z);
-        this.f22706c = runnable;
+    @Override // org.telegram.tgnet.TLObject
+    public String getName() {
+        return "botVerification";
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        this.f22706c.run();
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.bot_id = inputSerializedData.readInt64(z);
+        this.icon = inputSerializedData.readInt64(z);
+        this.description = TLRPC.TL_textWithEntities.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
     }
 
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("Task[");
-        Runnable runnable = this.f22706c;
-        sb.append(runnable.getClass().getSimpleName());
-        sb.append('@');
-        sb.append(b53.m2262a(runnable));
-        sb.append(", ");
-        sb.append(this.f12596a);
-        sb.append(", ");
-        sb.append(this.f12597b ? "Blocking" : "Non-blocking");
-        sb.append(']');
-        return sb.toString();
+    @Override // org.telegram.tgnet.TLObject
+    public void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(constructor);
+        outputSerializedData.writeInt64(this.bot_id);
+        outputSerializedData.writeInt64(this.icon);
+        this.description.serializeToStream(outputSerializedData);
     }
 }

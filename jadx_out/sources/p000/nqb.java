@@ -1,26 +1,36 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public enum nqb extends vsb {
-    public nqb() {
-        super("ScriptDataLessthanSign", 16);
+public final class nqb extends TLObject {
+    public pyb data;
+    public long peer;
+    public double time;
+    public String type;
+
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputAppEvent";
     }
 
-    @Override // p000.vsb
-    /* renamed from: c */
-    public final void mo1735c(fqb fqbVar, fh1 fh1Var) {
-        char m7539d = fh1Var.m7539d();
-        if (m7539d == '!') {
-            fqbVar.m7774h("<!");
-            fqbVar.f19374c = vsb.f77700J;
-        } else if (m7539d == '/') {
-            fqbVar.m7771e();
-            fqbVar.f19374c = vsb.f77696H;
-        } else {
-            fqbVar.m7774h("<");
-            fh1Var.m7552q();
-            fqbVar.f19374c = vsb.f77729f;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.time = inputSerializedData.readDouble(z);
+        this.type = inputSerializedData.readString(z);
+        this.peer = inputSerializedData.readInt64(z);
+        this.data = pyb.m24163a(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(488313413);
+        outputSerializedData.writeDouble(this.time);
+        outputSerializedData.writeString(this.type);
+        outputSerializedData.writeInt64(this.peer);
+        this.data.serializeToStream(outputSerializedData);
     }
 }

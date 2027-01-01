@@ -1,41 +1,40 @@
 package p000;
 
-import android.content.DialogInterface;
-import java.lang.ref.WeakReference;
+import java.util.Arrays;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class sg0 implements DialogInterface.OnClickListener {
+public final class sg0 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f66537a = 0;
+    public final int f69336a;
 
     /* renamed from: b */
-    public final Object f66538b;
+    public final CharSequence f69337b;
 
-    public sg0(tg0 tg0Var) {
-        this.f66538b = new WeakReference(tg0Var);
+    public sg0(int i, CharSequence charSequence) {
+        this.f69336a = i;
+        this.f69337b = charSequence;
     }
 
-    @Override // android.content.DialogInterface.OnClickListener
-    public final void onClick(DialogInterface dialogInterface, int i) {
-        byte b = this.f66537a;
-        Object obj = this.f66538b;
-        switch (b) {
-            case 0:
-                WeakReference weakReference = (WeakReference) obj;
-                if (weakReference.get() != null) {
-                    ((tg0) weakReference.get()).m25718e(true);
-                    break;
-                }
-                break;
-            default:
-                ((zd4) obj).f89902D0.m25718e(true);
-                break;
+    public final boolean equals(Object obj) {
+        if (!(obj instanceof sg0)) {
+            return false;
         }
+        sg0 sg0Var = (sg0) obj;
+        if (this.f69336a != sg0Var.f69336a) {
+            return false;
+        }
+        CharSequence charSequence = sg0Var.f69337b;
+        CharSequence charSequence2 = this.f69337b;
+        String charSequence3 = charSequence2 != null ? charSequence2.toString() : null;
+        String charSequence4 = charSequence != null ? charSequence.toString() : null;
+        return charSequence3 == null ? charSequence4 == null : charSequence3.equals(charSequence4);
     }
 
-    public sg0(zd4 zd4Var) {
-        this.f66538b = zd4Var;
+    public final int hashCode() {
+        Integer valueOf = Integer.valueOf(this.f69336a);
+        CharSequence charSequence = this.f69337b;
+        return Arrays.hashCode(new Object[]{valueOf, charSequence != null ? charSequence.toString() : null});
     }
 }

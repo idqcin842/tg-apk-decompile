@@ -1,33 +1,59 @@
 package p000;
 
-import android.graphics.PointF;
+import java.util.Locale;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class zv8 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class zv8 implements qp7, sp7 {
 
     /* renamed from: a */
-    public final String f91501a;
+    public final /* synthetic */ byte f94385a;
 
     /* renamed from: b */
-    public final PointF[] f91502b;
+    public final /* synthetic */ bw8 f94386b;
 
-    /* renamed from: c */
-    public final float f91503c;
+    public /* synthetic */ zv8(bw8 bw8Var, byte b) {
+        this.f94385a = b;
+        this.f94386b = bw8Var;
+    }
 
+    @Override // p000.qp7
     /* renamed from: d */
-    public final float f91504d;
-
-    public zv8(String str, PointF[] pointFArr) {
-        this.f91501a = str;
-        this.f91502b = pointFArr;
-        float f = 0.0f;
-        float f2 = 0.0f;
-        for (PointF pointF : pointFArr) {
-            f += pointF.x;
-            f2 += pointF.y;
+    public final String mo4920d(int i) {
+        byte b = this.f94385a;
+        bw8 bw8Var = this.f94386b;
+        switch (b) {
+            case 0:
+                return bw8Var.f6601S ? x96.m31752a0("MilesShort", null, 2131748061, Integer.valueOf(i)) : x96.m31752a0("KMetersShort", null, 2131748703, Integer.valueOf(i));
+            default:
+                if (!bw8Var.f6601S) {
+                    if (i == 1) {
+                        return x96.m31752a0("MetersShort", null, 2131748076, 50);
+                    }
+                    if (i > 1) {
+                        i--;
+                    }
+                    return x96.m31752a0("MetersShort", null, 2131748076, Integer.valueOf(i * 100));
+                }
+                if (i == 1) {
+                    return x96.m31752a0("FootsShort", null, 2131750519, Integer.valueOf(xm7.f86649Y3));
+                }
+                if (i > 1) {
+                    i--;
+                }
+                Locale locale = Locale.US;
+                return kx8.m14955m(i, ".");
         }
-        this.f91503c = f / pointFArr.length;
-        this.f91504d = f2 / pointFArr.length;
+    }
+
+    @Override // p000.sp7
+    /* renamed from: h */
+    public final void mo6018h(up7 up7Var, int i) {
+        bw8 bw8Var = this.f94386b;
+        try {
+            bw8Var.performHapticFeedback(3, 2);
+        } catch (Exception unused) {
+        }
+        bw8Var.m2829c(true);
     }
 }

@@ -1,167 +1,165 @@
-.class public final Lso7;
-.super La4;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lso7;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lso7;",
-            ">;"
-        }
-    .end annotation
-.end field
+# interfaces
+.implements Landroid/media/SoundPool$OnLoadCompleteListener;
 
 
 # instance fields
-.field public final a:I
-
-.field public final b:Ljava/lang/String;
-
-.field public final c:Lcom/google/android/gms/wallet/wobs/CommonWalletObject;
+.field public final synthetic a:B
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Lbgf;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x3
-
-    .line 4
-    invoke-direct {v0, v1}, Lbgf;-><init>(B)V
-
-    .line 5
-    .line 6
-    .line 7
-    sput-object v0, Lso7;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public constructor <init>(ILjava/lang/String;Ljava/lang/String;Lcom/google/android/gms/wallet/wobs/CommonWalletObject;)V
+.method public synthetic constructor <init>(B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p1, p0, Lso7;->a:B
 
     .line 2
     .line 3
-    .line 4
-    iput p1, p0, Lso7;->a:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 4
     .line 5
     .line 6
-    iput-object p3, p0, Lso7;->b:Ljava/lang/String;
-
-    .line 7
-    .line 8
-    const/4 p3, 0x3
-
-    .line 9
-    if-ge p1, p3, :cond_0
-
-    .line 10
-    .line 11
-    new-instance p1, Lcom/google/android/gms/wallet/wobs/CommonWalletObject;
-
-    .line 12
-    .line 13
-    invoke-direct {p1}, Lcom/google/android/gms/wallet/wobs/CommonWalletObject;-><init>()V
-
-    .line 14
-    .line 15
-    .line 16
-    iput-object p2, p1, Lcom/google/android/gms/wallet/wobs/CommonWalletObject;->a:Ljava/lang/String;
-
-    .line 17
-    .line 18
-    iput-object p1, p0, Lso7;->c:Lcom/google/android/gms/wallet/wobs/CommonWalletObject;
-
-    .line 19
-    .line 20
-    return-void
-
-    .line 21
-    :cond_0
-    iput-object p4, p0, Lso7;->c:Lcom/google/android/gms/wallet/wobs/CommonWalletObject;
-
-    .line 22
-    .line 23
     return-void
 .end method
 
 
 # virtual methods
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 4
+.method public final onLoadComplete(Landroid/media/SoundPool;II)V
+    .locals 7
 
     .line 1
-    const/16 v0, 0x4f45
+    iget-byte p0, p0, Lso7;->a:B
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, Lwse;->r(Landroid/os/Parcel;I)I
+    packed-switch p0, :pswitch_data_0
 
     .line 4
     .line 5
     .line 6
-    move-result v0
+    if-nez p3, :cond_0
 
     .line 7
-    const/4 v1, 0x1
-
     .line 8
-    const/4 v2, 0x4
+    const/4 v5, 0x0
 
     .line 9
-    invoke-static {p1, v1, v2}, Lwse;->q(Landroid/os/Parcel;II)V
+    const/high16 v6, 0x3f800000    # 1.0f
 
     .line 10
     .line 11
+    const/high16 v2, 0x3f800000    # 1.0f
+
     .line 12
-    iget v1, p0, Lso7;->a:I
-
     .line 13
-    .line 14
-    invoke-virtual {p1, v1}, Landroid/os/Parcel;->writeInt(I)V
+    const/high16 v3, 0x3f800000    # 1.0f
 
+    .line 14
     .line 15
+    const/4 v4, 0x1
+
     .line 16
+    move-object v0, p1
+
     .line 17
-    const/4 v1, 0x3
+    move v1, p2
 
     .line 18
-    iget-object v3, p0, Lso7;->b:Ljava/lang/String;
+    :try_start_0
+    invoke-virtual/range {v0 .. v6}, Landroid/media/SoundPool;->play(IFFIIF)I
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 19
     .line 20
-    invoke-static {p1, v1, v3}, Lwse;->l(Landroid/os/Parcel;ILjava/lang/String;)V
-
     .line 21
+    goto :goto_0
+
     .line 22
+    :catch_0
+    move-exception v0
+
     .line 23
-    iget-object p0, p0, Lso7;->c:Lcom/google/android/gms/wallet/wobs/CommonWalletObject;
+    move-object p0, v0
 
     .line 24
-    .line 25
-    invoke-static {p1, v2, p0, p2}, Lwse;->k(Landroid/os/Parcel;ILandroid/os/Parcelable;I)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
+    .line 25
     .line 26
     .line 27
+    :cond_0
+    :goto_0
+    return-void
+
     .line 28
-    invoke-static {p1, v0}, Lwse;->s(Landroid/os/Parcel;I)V
+    :pswitch_0
+    move-object v0, p1
 
     .line 29
+    move v1, p2
+
     .line 30
+    if-nez p3, :cond_1
+
     .line 31
+    .line 32
+    const/4 v5, 0x0
+
+    .line 33
+    const/high16 v6, 0x3f800000    # 1.0f
+
+    .line 34
+    .line 35
+    const/high16 v2, 0x3f800000    # 1.0f
+
+    .line 36
+    .line 37
+    const/high16 v3, 0x3f800000    # 1.0f
+
+    .line 38
+    .line 39
+    const/4 v4, 0x1
+
+    .line 40
+    :try_start_1
+    invoke-virtual/range {v0 .. v6}, Landroid/media/SoundPool;->play(IFFIIF)I
+    :try_end_1
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
+
+    .line 41
+    .line 42
+    .line 43
+    goto :goto_1
+
+    .line 44
+    :catch_1
+    move-exception v0
+
+    .line 45
+    move-object p0, v0
+
+    .line 46
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
+
+    .line 47
+    .line 48
+    .line 49
+    :cond_1
+    :goto_1
     return-void
+
+    .line 50
+    nop
+
+    .line 51
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

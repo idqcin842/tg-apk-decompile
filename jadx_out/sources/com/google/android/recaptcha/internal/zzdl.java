@@ -5,12 +5,12 @@ import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.util.Arrays;
-import p000.r24;
-import p000.t53;
-import p000.wpd;
-import p000.zqd;
+import p000.j44;
+import p000.ogg;
+import p000.ru3;
+import p000.zhg;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class zzdl {
     public zzdl(Context context) {
@@ -51,16 +51,16 @@ public final class zzdl {
                 } else {
                     int read2 = fileInputStream.read();
                     if (read2 != -1) {
-                        r24 r24Var = new r24(8193);
-                        r24Var.write(read2);
-                        wpd.m29712a(fileInputStream, r24Var);
-                        int size = r24Var.size() + i;
+                        j44 j44Var = new j44(8193);
+                        j44Var.write(read2);
+                        ogg.m18608a(fileInputStream, j44Var);
+                        int size = j44Var.size() + i;
                         if (size < 0) {
                             throw new OutOfMemoryError("File " + file + " is too big to fit in memory.");
                         }
-                        byte[] m23219a = r24Var.m23219a();
+                        byte[] m12928a = j44Var.m12928a();
                         bArr = Arrays.copyOf(bArr, size);
-                        System.arraycopy(m23219a, 0, bArr, i, r24Var.size());
+                        System.arraycopy(m12928a, 0, bArr, i, j44Var.size());
                     }
                 }
             }
@@ -68,7 +68,7 @@ public final class zzdl {
             try {
                 throw th;
             } catch (Throwable th2) {
-                zqd.m32597a(fileInputStream, th);
+                zhg.m34100a(fileInputStream, th);
                 throw th2;
             }
         }
@@ -76,7 +76,7 @@ public final class zzdl {
 
     public static final void zzb(File file, byte[] bArr) {
         if (file.exists() && !file.delete()) {
-            t53.m25527c("Unable to delete existing encrypted file");
+            ru3.m26345d("Unable to delete existing encrypted file");
             return;
         }
         bArr.getClass();

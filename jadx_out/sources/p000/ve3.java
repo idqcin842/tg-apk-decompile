@@ -1,48 +1,39 @@
 package p000;
 
-import org.telegram.p006ui.FiltersSetupActivity;
+import android.text.SpannableStringBuilder;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class ve3 implements Runnable {
+public final class ve3 extends fx8 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f75836a = 1;
+    /* renamed from: f0 */
+    public final /* synthetic */ byte f78686f0 = 0;
 
-    /* renamed from: b */
-    public final /* synthetic */ xe3 f75837b;
+    /* renamed from: g0 */
+    public final /* synthetic */ Object f78687g0;
 
-    /* renamed from: c */
-    public final /* synthetic */ j87 f75838c;
-
-    /* renamed from: d */
-    public final /* synthetic */ boolean f75839d;
-
-    public /* synthetic */ ve3(xe3 xe3Var, j87 j87Var, boolean z) {
-        this.f75837b = xe3Var;
-        this.f75838c = j87Var;
-        this.f75839d = z;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public ve3(mje mjeVar, SpannableStringBuilder spannableStringBuilder, SpannableStringBuilder spannableStringBuilder2) {
+        super(spannableStringBuilder, spannableStringBuilder2);
+        this.f78687g0 = mjeVar;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f75836a;
-        boolean z = this.f75839d;
-        j87 j87Var = this.f75838c;
-        xe3 xe3Var = this.f75837b;
+    @Override // p000.fx8
+    /* renamed from: d */
+    public final float mo7506d() {
+        byte b = this.f78686f0;
+        Object obj = this.f78687g0;
         switch (b) {
             case 0:
-                xe3Var.f83601b.presentFragment(z ? new FiltersSetupActivity() : new ob4(j87Var, null));
-                break;
+                return ((og3) obj).f50765a.getViewOffset();
             default:
-                xe3Var.f83601b.getMessagesController().m5280Y4(j87Var, !z);
-                break;
+                return ((mje) obj).f44151R.f37731p3;
         }
     }
 
-    public /* synthetic */ ve3(xe3 xe3Var, boolean z, j87 j87Var) {
-        this.f75837b = xe3Var;
-        this.f75839d = z;
-        this.f75838c = j87Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public ve3(String str, String str2, og3 og3Var) {
+        super(str, str2);
+        this.f78687g0 = og3Var;
     }
 }

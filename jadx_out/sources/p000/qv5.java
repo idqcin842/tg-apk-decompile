@@ -1,31 +1,26 @@
 package p000;
 
-import android.view.View;
-import org.telegram.p006ui.LanguageSelectActivity;
+import java.text.SimpleDateFormat;
+import java.util.Date;
+import java.util.Locale;
+import p003j$.util.DesugarTimeZone;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class qv5 extends p73 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class qv5 implements axe {
 
-    /* renamed from: F */
-    public final /* synthetic */ LanguageSelectActivity f61246F;
+    /* renamed from: a */
+    public static final SimpleDateFormat f64021a;
 
-    public qv5(LanguageSelectActivity languageSelectActivity) {
-        this.f61246F = languageSelectActivity;
+    static {
+        SimpleDateFormat simpleDateFormat = new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss.SSS'Z'", Locale.US);
+        f64021a = simpleDateFormat;
+        simpleDateFormat.setTimeZone(DesugarTimeZone.getTimeZone("UTC"));
     }
 
-    @Override // p000.p73
-    /* renamed from: P */
-    public final void mo787P(j59 j59Var) {
-        View view;
-        LanguageSelectActivity languageSelectActivity = this.f61246F;
-        languageSelectActivity.f52598b.invalidate();
-        h49 h49Var = languageSelectActivity.f52598b;
-        int i = h49Var.f25862D1;
-        if (i == -1 || (view = h49Var.f25864E1) == null) {
-            return;
-        }
-        h49Var.m10127s1(i, view);
-        h49Var.invalidate();
+    @Override // p000.zz3
+    /* renamed from: a */
+    public final void mo141a(Object obj, Object obj2) {
+        ((bxe) obj2).mo2879b(f64021a.format((Date) obj));
     }
 }

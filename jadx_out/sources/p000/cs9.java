@@ -1,26 +1,49 @@
 package p000;
 
-import android.view.ScrollFeedbackProvider;
-import androidx.core.widget.NestedScrollView;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class cs9 implements ds9 {
+public final /* synthetic */ class cs9 implements Runnable {
 
     /* renamed from: a */
-    public final ScrollFeedbackProvider f10010a;
+    public final /* synthetic */ byte f9788a;
 
-    public cs9(NestedScrollView nestedScrollView) {
-        this.f10010a = ScrollFeedbackProvider.createProvider(nestedScrollView);
+    /* renamed from: b */
+    public final /* synthetic */ es9 f9789b;
+
+    public /* synthetic */ cs9(es9 es9Var, byte b) {
+        this.f9788a = b;
+        this.f9789b = es9Var;
     }
 
-    @Override // p000.ds9
-    public final void onScrollLimit(int i, int i2, int i3, boolean z) {
-        this.f10010a.onScrollLimit(i, i2, i3, z);
-    }
-
-    @Override // p000.ds9
-    public final void onScrollProgress(int i, int i2, int i3, int i4) {
-        this.f10010a.onScrollProgress(i, i2, i3, i4);
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f9788a;
+        es9 es9Var = this.f9789b;
+        switch (b) {
+            case 0:
+                es9Var.f16222o = false;
+                es9Var.f16219l = false;
+                break;
+            case 1:
+                es9Var.f16222o = false;
+                break;
+            case 2:
+                es9Var.m6402k();
+                break;
+            case 3:
+                es9Var.m6399g(false);
+                break;
+            default:
+                if (!es9Var.f16222o) {
+                    es9Var.f16222o = true;
+                    ArrayList arrayList = new ArrayList(es9Var.f16217j);
+                    hd7 m10382b0 = hd7.m10382b0(es9Var.f16208a);
+                    m10382b0.f26607a.m31119b(new i89((Object) es9Var, (Object) m10382b0, (Object) arrayList, (byte) 16));
+                    break;
+                }
+                break;
+        }
     }
 }

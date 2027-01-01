@@ -1,35 +1,43 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.view.KeyEvent;
+import android.webkit.JsPromptResult;
+import android.widget.TextView;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final /* synthetic */ class vs0 implements jz1, oq4, InterfaceC1423pd {
+public final class vs0 implements TextView.OnEditorActionListener {
 
     /* renamed from: a */
-    public final /* synthetic */ vt0 f77604a;
+    public final /* synthetic */ boolean[] f79750a;
 
-    public /* synthetic */ vs0(vt0 vt0Var) {
-        this.f77604a = vt0Var;
+    /* renamed from: b */
+    public final /* synthetic */ JsPromptResult f79751b;
+
+    /* renamed from: c */
+    public final /* synthetic */ uq3 f79752c;
+
+    /* renamed from: d */
+    public final /* synthetic */ DialogC1643ve f79753d;
+
+    public vs0(boolean[] zArr, JsPromptResult jsPromptResult, uq3 uq3Var, DialogC1643ve dialogC1643ve) {
+        this.f79750a = zArr;
+        this.f79751b = jsPromptResult;
+        this.f79752c = uq3Var;
+        this.f79753d = dialogC1643ve;
     }
 
-    @Override // p000.jz1
-    /* renamed from: i */
-    public final void mo4729i(boolean z) {
-        vt0 vt0Var = this.f77604a;
-        if (vt0Var.f77830f0 && z) {
-            return;
+    @Override // android.widget.TextView.OnEditorActionListener
+    public final boolean onEditorAction(TextView textView, int i, KeyEvent keyEvent) {
+        if (i != 6) {
+            return false;
         }
-        vt0Var.m28589m(true);
-    }
-
-    @Override // p000.oq4
-    /* renamed from: j */
-    public final Object mo4730j(Object obj) {
-        return Boolean.valueOf(this.f77604a.f77829f.getKeyboardHeight() >= AbstractC1097nl.m16645M(20.0f));
-    }
-
-    @Override // p000.InterfaceC1423pd
-    /* renamed from: p */
-    public final void mo879p(DialogC1536sd dialogC1536sd, int i) {
-        this.f77604a.m28589m(false);
+        boolean[] zArr = this.f79750a;
+        if (!zArr[0]) {
+            zArr[0] = true;
+            this.f79751b.confirm(this.f79752c.getText().toString());
+            this.f79753d.dismiss();
+        }
+        return true;
     }
 }

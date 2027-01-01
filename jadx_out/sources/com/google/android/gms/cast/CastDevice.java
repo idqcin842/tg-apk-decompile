@@ -12,106 +12,106 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Locale;
 import p000.AbstractC0005a4;
-import p000.AbstractC1442pw;
-import p000.eif;
-import p000.l0f;
-import p000.pa1;
-import p000.wse;
+import p000.AbstractC0409hx;
+import p000.cb1;
+import p000.f7i;
+import p000.kjh;
+import p000.mph;
 import p003j$.util.DesugarCollections;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class CastDevice extends AbstractC0005a4 implements ReflectedParcelable {
-    public static final Parcelable.Creator<CastDevice> CREATOR = new l0f((byte) 21);
-
-    /* renamed from: E */
-    public final String f9463E;
-
-    /* renamed from: F */
-    public final byte[] f9464F;
-
-    /* renamed from: G */
-    public final String f9465G;
+    public static final Parcelable.Creator<CastDevice> CREATOR = new mph((byte) 21);
 
     /* renamed from: H */
-    public final boolean f9466H;
+    public final String f9147H;
 
     /* renamed from: I */
-    public final eif f9467I;
+    public final byte[] f9148I;
 
     /* renamed from: J */
-    public final Integer f9468J;
+    public final String f9149J;
+
+    /* renamed from: K */
+    public final boolean f9150K;
+
+    /* renamed from: L */
+    public final f7i f9151L;
+
+    /* renamed from: M */
+    public final Integer f9152M;
 
     /* renamed from: a */
-    public final String f9469a;
+    public final String f9153a;
 
     /* renamed from: b */
-    public final String f9470b;
+    public final String f9154b;
 
     /* renamed from: c */
-    public final InetAddress f9471c;
+    public final InetAddress f9155c;
 
     /* renamed from: d */
-    public final String f9472d;
+    public final String f9156d;
 
     /* renamed from: e */
-    public final String f9473e;
+    public final String f9157e;
 
     /* renamed from: f */
-    public final String f9474f;
+    public final String f9158f;
 
     /* renamed from: h */
-    public final int f9475h;
+    public final int f9159h;
 
     /* renamed from: n */
-    public final ArrayList f9476n;
+    public final ArrayList f9160n;
 
     /* renamed from: r */
-    public final int f9477r;
+    public final int f9161r;
 
     /* renamed from: s */
-    public final int f9478s;
+    public final int f9162s;
 
     /* renamed from: w */
-    public final String f9479w;
+    public final String f9163w;
 
     /* renamed from: x */
-    public final String f9480x;
+    public final String f9164x;
 
     /* renamed from: y */
-    public final int f9481y;
+    public final int f9165y;
 
-    public CastDevice(String str, String str2, String str3, String str4, String str5, int i, ArrayList arrayList, int i2, int i3, String str6, String str7, int i4, String str8, byte[] bArr, String str9, boolean z, eif eifVar, Integer num) {
-        this.f9469a = str == null ? "" : str;
+    public CastDevice(String str, String str2, String str3, String str4, String str5, int i, ArrayList arrayList, int i2, int i3, String str6, String str7, int i4, String str8, byte[] bArr, String str9, boolean z, f7i f7iVar, Integer num) {
+        this.f9153a = str == null ? "" : str;
         str2 = str2 == null ? "" : str2;
-        this.f9470b = str2;
+        this.f9154b = str2;
         if (!TextUtils.isEmpty(str2)) {
             try {
-                this.f9471c = InetAddress.getByName(str2);
+                this.f9155c = InetAddress.getByName(str2);
             } catch (UnknownHostException e) {
-                Log.i("CastDevice", "Unable to convert host address (" + this.f9470b + ") to ipaddress: " + e.getMessage());
+                Log.i("CastDevice", "Unable to convert host address (" + this.f9154b + ") to ipaddress: " + e.getMessage());
             }
         }
-        this.f9472d = str3 == null ? "" : str3;
-        this.f9473e = str4 == null ? "" : str4;
-        this.f9474f = str5 == null ? "" : str5;
-        this.f9475h = i;
-        this.f9476n = arrayList == null ? new ArrayList() : arrayList;
-        this.f9477r = i2;
-        this.f9478s = i3;
-        this.f9479w = str6 == null ? "" : str6;
-        this.f9480x = str7;
-        this.f9481y = i4;
-        this.f9463E = str8;
-        this.f9464F = bArr;
-        this.f9465G = str9;
-        this.f9466H = z;
-        this.f9467I = eifVar;
-        this.f9468J = num;
+        this.f9156d = str3 == null ? "" : str3;
+        this.f9157e = str4 == null ? "" : str4;
+        this.f9158f = str5 == null ? "" : str5;
+        this.f9159h = i;
+        this.f9160n = arrayList == null ? new ArrayList() : arrayList;
+        this.f9161r = i2;
+        this.f9162s = i3;
+        this.f9163w = str6 == null ? "" : str6;
+        this.f9164x = str7;
+        this.f9165y = i4;
+        this.f9147H = str8;
+        this.f9148I = bArr;
+        this.f9149J = str9;
+        this.f9150K = z;
+        this.f9151L = f7iVar;
+        this.f9152M = num;
     }
 
     /* renamed from: b */
-    public static CastDevice m4402b(Bundle bundle) {
+    public static CastDevice m3906b(Bundle bundle) {
         ClassLoader classLoader;
         if (bundle == null || (classLoader = CastDevice.class.getClassLoader()) == null) {
             return null;
@@ -120,22 +120,22 @@ public class CastDevice extends AbstractC0005a4 implements ReflectedParcelable {
         return (CastDevice) bundle.getParcelable("com.google.android.gms.cast.EXTRA_CAST_DEVICE");
     }
 
-    /* renamed from: c */
-    public final boolean m4403c(int i) {
-        return (this.f9477r & i) == i;
+    /* renamed from: d */
+    public final boolean m3907d(int i) {
+        return (this.f9161r & i) == i;
     }
 
-    /* renamed from: d */
-    public final eif m4404d() {
-        eif eifVar = this.f9467I;
-        if (eifVar == null) {
-            boolean m4403c = m4403c(32);
-            boolean m4403c2 = m4403c(64);
-            if (m4403c || m4403c2) {
-                return new eif(1, false, false);
+    /* renamed from: e */
+    public final f7i m3908e() {
+        f7i f7iVar = this.f9151L;
+        if (f7iVar == null) {
+            boolean m3907d = m3907d(32);
+            boolean m3907d2 = m3907d(64);
+            if (m3907d || m3907d2) {
+                return new f7i(1, false, false);
             }
         }
-        return eifVar;
+        return f7iVar;
     }
 
     public final boolean equals(Object obj) {
@@ -147,27 +147,27 @@ public class CastDevice extends AbstractC0005a4 implements ReflectedParcelable {
             return false;
         }
         CastDevice castDevice = (CastDevice) obj;
-        byte[] bArr = castDevice.f9464F;
-        int i2 = castDevice.f9475h;
-        String str = castDevice.f9474f;
-        String str2 = castDevice.f9469a;
-        String str3 = this.f9469a;
+        byte[] bArr = castDevice.f9148I;
+        int i2 = castDevice.f9159h;
+        String str = castDevice.f9158f;
+        String str2 = castDevice.f9153a;
+        String str3 = this.f9153a;
         if (str3 == null) {
             return str2 == null;
         }
-        if (!pa1.m21613d(str3, str2) || !pa1.m21613d(this.f9471c, castDevice.f9471c) || !pa1.m21613d(this.f9473e, castDevice.f9473e) || !pa1.m21613d(this.f9472d, castDevice.f9472d)) {
+        if (!cb1.m3296d(str3, str2) || !cb1.m3296d(this.f9155c, castDevice.f9155c) || !cb1.m3296d(this.f9157e, castDevice.f9157e) || !cb1.m3296d(this.f9156d, castDevice.f9156d)) {
             return false;
         }
-        String str4 = this.f9474f;
-        if (!pa1.m21613d(str4, str) || (i = this.f9475h) != i2 || !pa1.m21613d(this.f9476n, castDevice.f9476n) || this.f9477r != castDevice.f9477r || this.f9478s != castDevice.f9478s || !pa1.m21613d(this.f9479w, castDevice.f9479w) || !pa1.m21613d(Integer.valueOf(this.f9481y), Integer.valueOf(castDevice.f9481y)) || !pa1.m21613d(this.f9463E, castDevice.f9463E) || !pa1.m21613d(this.f9480x, castDevice.f9480x) || !pa1.m21613d(str4, str) || i != i2) {
+        String str4 = this.f9158f;
+        if (!cb1.m3296d(str4, str) || (i = this.f9159h) != i2 || !cb1.m3296d(this.f9160n, castDevice.f9160n) || this.f9161r != castDevice.f9161r || this.f9162s != castDevice.f9162s || !cb1.m3296d(this.f9163w, castDevice.f9163w) || !cb1.m3296d(Integer.valueOf(this.f9165y), Integer.valueOf(castDevice.f9165y)) || !cb1.m3296d(this.f9147H, castDevice.f9147H) || !cb1.m3296d(this.f9164x, castDevice.f9164x) || !cb1.m3296d(str4, str) || i != i2) {
             return false;
         }
-        byte[] bArr2 = this.f9464F;
-        return ((bArr2 == null && bArr == null) || Arrays.equals(bArr2, bArr)) && pa1.m21613d(this.f9465G, castDevice.f9465G) && this.f9466H == castDevice.f9466H && pa1.m21613d(m4404d(), castDevice.m4404d());
+        byte[] bArr2 = this.f9148I;
+        return ((bArr2 == null && bArr == null) || Arrays.equals(bArr2, bArr)) && cb1.m3296d(this.f9149J, castDevice.f9149J) && this.f9150K == castDevice.f9150K && cb1.m3296d(m3908e(), castDevice.m3908e());
     }
 
     public final int hashCode() {
-        String str = this.f9469a;
+        String str = this.f9153a;
         if (str == null) {
             return 0;
         }
@@ -176,40 +176,40 @@ public class CastDevice extends AbstractC0005a4 implements ReflectedParcelable {
 
     public final String toString() {
         Locale locale = Locale.ROOT;
-        String str = this.f9472d;
+        String str = this.f9156d;
         if (!TextUtils.isEmpty(str)) {
             int length = str.length();
             str = length <= 2 ? length == 2 ? "xx" : "x" : String.format(locale, "%c%d%c", Character.valueOf(str.charAt(0)), Integer.valueOf(length - 2), Character.valueOf(str.charAt(length - 1)));
         }
-        return AbstractC1442pw.m22209l("\"", str, "\" (", this.f9469a, ")");
+        return AbstractC0409hx.m11230k("\"", str, "\" (", this.f9153a, ")");
     }
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29782l(parcel, 2, this.f9469a);
-        wse.m29782l(parcel, 3, this.f9470b);
-        wse.m29782l(parcel, 4, this.f9472d);
-        wse.m29782l(parcel, 5, this.f9473e);
-        wse.m29782l(parcel, 6, this.f9474f);
-        wse.m29787q(parcel, 7, 4);
-        parcel.writeInt(this.f9475h);
-        wse.m29786p(parcel, 8, DesugarCollections.unmodifiableList(this.f9476n));
-        wse.m29787q(parcel, 9, 4);
-        parcel.writeInt(this.f9477r);
-        wse.m29787q(parcel, 10, 4);
-        parcel.writeInt(this.f9478s);
-        wse.m29782l(parcel, 11, this.f9479w);
-        wse.m29782l(parcel, 12, this.f9480x);
-        wse.m29787q(parcel, 13, 4);
-        parcel.writeInt(this.f9481y);
-        wse.m29782l(parcel, 14, this.f9463E);
-        wse.m29773c(parcel, 15, this.f9464F);
-        wse.m29782l(parcel, 16, this.f9465G);
-        wse.m29787q(parcel, 17, 4);
-        parcel.writeInt(this.f9466H ? 1 : 0);
-        wse.m29781k(parcel, 18, m4404d(), i);
-        wse.m29779i(parcel, 19, this.f9468J);
-        wse.m29789s(parcel, m29788r);
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14524l(parcel, 2, this.f9153a);
+        kjh.m14524l(parcel, 3, this.f9154b);
+        kjh.m14524l(parcel, 4, this.f9156d);
+        kjh.m14524l(parcel, 5, this.f9157e);
+        kjh.m14524l(parcel, 6, this.f9158f);
+        kjh.m14529q(parcel, 7, 4);
+        parcel.writeInt(this.f9159h);
+        kjh.m14528p(parcel, 8, DesugarCollections.unmodifiableList(this.f9160n));
+        kjh.m14529q(parcel, 9, 4);
+        parcel.writeInt(this.f9161r);
+        kjh.m14529q(parcel, 10, 4);
+        parcel.writeInt(this.f9162s);
+        kjh.m14524l(parcel, 11, this.f9163w);
+        kjh.m14524l(parcel, 12, this.f9164x);
+        kjh.m14529q(parcel, 13, 4);
+        parcel.writeInt(this.f9165y);
+        kjh.m14524l(parcel, 14, this.f9147H);
+        kjh.m14515c(parcel, 15, this.f9148I);
+        kjh.m14524l(parcel, 16, this.f9149J);
+        kjh.m14529q(parcel, 17, 4);
+        parcel.writeInt(this.f9150K ? 1 : 0);
+        kjh.m14523k(parcel, 18, m3908e(), i);
+        kjh.m14521i(parcel, 19, this.f9152M);
+        kjh.m14531s(parcel, m14530r);
     }
 }

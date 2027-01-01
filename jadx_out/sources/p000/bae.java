@@ -1,22 +1,22 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class bae implements lo7 {
+import org.telegram.p006ui.Components.EditTextBoldCursor;
 
-    /* renamed from: a */
-    public static final bae f5180a = new bae();
-
-    static {
-        eqb.m6874x(eqb.m6864n(r8d.class, eqb.m6868r(eqb.m6864n(r8d.class, eqb.m6868r(eqb.m6864n(r8d.class, eqb.m6868r(eqb.m6864n(r8d.class, eqb.m6868r(eqb.m6864n(r8d.class, eqb.m6868r(eqb.m6864n(r8d.class, eqb.m6868r(eqb.m6864n(r8d.class, eqb.m6868r(eqb.m6864n(r8d.class, eqb.m6868r(eqb.m6864n(r8d.class, eqb.m6868r(eqb.m6864n(r8d.class, eqb.m6868r(eqb.m6864n(r8d.class, eqb.m6868r(eqb.m6864n(r8d.class, new q7d(1)), 2)), 3)), 4)), 5)), 6)), 7)), 8)), 9)), 10)), 11)), 12)));
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class bae extends AbstractC1009l7 {
+    @Override // p000.AbstractC1009l7
+    /* renamed from: h */
+    public final void mo2099h() {
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
-        }
-        throw null;
+    @Override // p000.AbstractC1009l7
+    /* renamed from: i */
+    public final void mo2100i() {
+    }
+
+    @Override // p000.AbstractC1009l7
+    /* renamed from: l */
+    public final void mo2101l(EditTextBoldCursor editTextBoldCursor) {
     }
 }

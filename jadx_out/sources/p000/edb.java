@@ -1,17 +1,25 @@
 package p000;
 
-import android.os.Handler;
-import android.os.Looper;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
 public final class edb {
 
     /* renamed from: a */
-    public static final edb f15266a = new edb();
+    public int f15236a;
 
-    /* renamed from: a */
-    public final gdb m6445a(Looper looper, Handler.Callback callback) {
-        return new gdb(new Handler(looper, callback));
+    /* renamed from: b */
+    public float f15237b;
+
+    /* renamed from: c */
+    public float f15238c;
+
+    public edb(float f, float f2, int i) {
+        this.f15236a = i;
+        this.f15237b = f;
+        this.f15238c = f2;
+    }
+
+    public final Object clone() {
+        return new edb(this.f15237b, this.f15238c, this.f15236a);
     }
 }

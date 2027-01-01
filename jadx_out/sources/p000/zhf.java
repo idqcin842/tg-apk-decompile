@@ -1,34 +1,38 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-import java.util.Arrays;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.view.View;
+import org.telegram.p006ui.WallpapersListActivity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class zhf extends AbstractC0005a4 {
-    public static final Parcelable.Creator<zhf> CREATOR = new i6d((byte) 7);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class zhf extends View {
 
     /* renamed from: a */
-    public final boolean f90270a;
+    public int f93456a;
 
-    public zhf(boolean z) {
-        this.f90270a = z;
+    /* renamed from: b */
+    public final /* synthetic */ WallpapersListActivity f93457b;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public zhf(WallpapersListActivity wallpapersListActivity, Context context) {
+        super(context);
+        this.f93457b = wallpapersListActivity;
     }
 
-    public final boolean equals(Object obj) {
-        return (obj instanceof zhf) && this.f90270a == ((zhf) obj).f90270a;
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        WallpapersListActivity wallpapersListActivity = this.f93457b;
+        wallpapersListActivity.f56389s.setColor(this.f93456a);
+        canvas.drawCircle(AbstractC0361gm.m8796M(25.0f), AbstractC0361gm.m8796M(31.0f), AbstractC0361gm.m8796M(18.0f), wallpapersListActivity.f56389s);
+        if (this.f93456a == w7e.m30898v0(null, w7e.f81467X5, false)) {
+            canvas.drawCircle(AbstractC0361gm.m8796M(25.0f), AbstractC0361gm.m8796M(31.0f), AbstractC0361gm.m8796M(18.0f), wallpapersListActivity.f56390w);
+        }
     }
 
-    public final int hashCode() {
-        return Arrays.hashCode(new Object[]{Boolean.valueOf(this.f90270a)});
-    }
-
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29787q(parcel, 1, 4);
-        parcel.writeInt(this.f90270a ? 1 : 0);
-        wse.m29789s(parcel, m29788r);
+    @Override // android.view.View
+    public final void onMeasure(int i, int i2) {
+        setMeasuredDimension(AbstractC0361gm.m8796M(50.0f), AbstractC0361gm.m8796M(62.0f));
     }
 }

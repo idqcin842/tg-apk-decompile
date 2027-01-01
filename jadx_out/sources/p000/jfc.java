@@ -1,39 +1,29 @@
 package p000;
 
-import android.graphics.Rect;
-import android.os.Build;
-import android.util.Log;
-import android.view.View;
-import java.lang.reflect.Method;
-import java.util.WeakHashMap;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.p005tl.TL_stars;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class jfc {
+public abstract class jfc extends TLObject {
+    public boolean bot_canceled;
+    public boolean can_refulfill;
+    public boolean canceled;
+    public String chat_invite_hash;
+    public int flags;
 
-    /* renamed from: a */
-    public static final Method f34046a;
+    /* renamed from: id */
+    public String f34057id;
+    public String invoice_slug;
+    public boolean missing_balance;
+    public u6c peer;
+    public xqc photo;
+    public kfc pricing;
+    public String title;
+    public int until_date;
 
-    /* renamed from: b */
-    public static final boolean f34047b;
-
-    static {
-        f34047b = Build.VERSION.SDK_INT >= 27;
-        try {
-            Method declaredMethod = View.class.getDeclaredMethod("computeFitSystemWindows", Rect.class, Rect.class);
-            f34046a = declaredMethod;
-            if (declaredMethod.isAccessible()) {
-                return;
-            }
-            declaredMethod.setAccessible(true);
-        } catch (NoSuchMethodException unused) {
-            Log.d("ViewUtils", "Could not find method computeFitSystemWindows. Oh well.");
-        }
-    }
-
-    /* renamed from: a */
-    public static boolean m13249a(View view) {
-        WeakHashMap weakHashMap = mdc.f42107a;
-        return view.getLayoutDirection() == 1;
+    public static jfc TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (jfc) TLObject.TLdeserialize("StarsSubscription", i != -797707802 ? i != 779004698 ? i != 1401868056 ? null : new mfc() : new lfc() : new TL_stars.TL_starsSubscription_old(), inputSerializedData, i, z);
     }
 }

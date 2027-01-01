@@ -1,19 +1,29 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.graphics.Bitmap;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class wh0 extends j04 {
+public final class wh0 extends p53 {
 
-    /* renamed from: w */
-    public final Thread f80508w;
+    /* renamed from: a */
+    public Bitmap f82872a;
 
-    public wh0(Thread thread) {
-        this.f80508w = thread;
+    /* renamed from: b */
+    public final /* synthetic */ yh0 f82873b;
+
+    public wh0(yh0 yh0Var) {
+        this.f82873b = yh0Var;
     }
 
-    @Override // p000.j04
-    /* renamed from: m */
-    public final Thread mo12874m() {
-        return this.f80508w;
+    @Override // p000.p53, p000.ly0
+    public final void clear() {
+        this.f82872a = null;
+        super.clear();
+    }
+
+    @Override // p000.p53
+    public final void release() {
+        this.f82873b.m32023o(this);
     }
 }

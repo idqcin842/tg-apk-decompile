@@ -1,16 +1,37 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class zl4 extends RuntimeException {
+public abstract class zl4 implements rx9 {
 
     /* renamed from: a */
-    public final qk4 f90900a;
+    public final rx9 f93606a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public zl4(qk4 qk4Var, String str) {
-        super(str);
-        qk4Var.getClass();
-        this.f90900a = qk4Var;
+    public zl4(rx9 rx9Var) {
+        this.f93606a = rx9Var;
+    }
+
+    @Override // p000.rx9
+    /* renamed from: c */
+    public final boolean mo2481c() {
+        return this.f93606a.mo2481c();
+    }
+
+    @Override // p000.rx9
+    /* renamed from: d */
+    public final boolean mo2482d() {
+        return this.f93606a.mo2482d();
+    }
+
+    @Override // p000.rx9
+    /* renamed from: f */
+    public qx9 mo2483f(long j) {
+        return this.f93606a.mo2483f(j);
+    }
+
+    @Override // p000.rx9
+    /* renamed from: h */
+    public long mo2484h() {
+        return this.f93606a.mo2484h();
     }
 }

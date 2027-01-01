@@ -1,24 +1,28 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.util.List;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class ma3 extends RuntimeException {
+public final class ma3 {
 
     /* renamed from: a */
-    public final transient wu2 f41730a;
+    public final byte f42951a;
 
-    public ma3(wu2 wu2Var) {
-        this.f41730a = wu2Var;
-    }
+    /* renamed from: b */
+    public final nl4 f42952b;
 
-    @Override // java.lang.Throwable
-    public final Throwable fillInStackTrace() {
-        setStackTrace(new StackTraceElement[0]);
-        return this;
-    }
+    /* renamed from: c */
+    public final List f42953c;
 
-    @Override // java.lang.Throwable
-    public final String getLocalizedMessage() {
-        return this.f41730a.toString();
+    /* renamed from: d */
+    public final long f42954d;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public ma3(int i, long j, nl4 nl4Var, List list) {
+        this.f42951a = i;
+        this.f42952b = nl4Var;
+        this.f42953c = list;
+        this.f42954d = j;
     }
 }

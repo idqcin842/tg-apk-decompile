@@ -1,77 +1,63 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-import java.util.Arrays;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.widget.FrameLayout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ue0 extends AbstractC0005a4 {
-    public static final Parcelable.Creator<ue0> CREATOR = new p2d((byte) 17);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public abstract class ue0 extends FrameLayout implements ru7 {
 
     /* renamed from: a */
-    public final te0 f72828a;
+    public final s7e f75298a;
 
     /* renamed from: b */
-    public final qe0 f72829b;
+    public final o59 f75299b;
 
     /* renamed from: c */
-    public final String f72830c;
+    public final l36 f75300c;
 
-    /* renamed from: d */
-    public final boolean f72831d;
-
-    /* renamed from: e */
-    public final int f72832e;
-
-    /* renamed from: f */
-    public final se0 f72833f;
-
-    /* renamed from: h */
-    public final re0 f72834h;
-
-    /* renamed from: n */
-    public final boolean f72835n;
-
-    public ue0(te0 te0Var, qe0 qe0Var, String str, boolean z, int i, se0 se0Var, re0 re0Var, boolean z2) {
-        vqe.m27774h(te0Var);
-        this.f72828a = te0Var;
-        vqe.m27774h(qe0Var);
-        this.f72829b = qe0Var;
-        this.f72830c = str;
-        this.f72831d = z;
-        this.f72832e = i;
-        this.f72833f = se0Var == null ? new se0(false, null, null) : se0Var;
-        this.f72834h = re0Var == null ? new re0(null, false) : re0Var;
-        this.f72835n = z2;
+    public ue0(Context context, s7e s7eVar) {
+        super(context);
+        this.f75298a = s7eVar;
+        o59 o59Var = new o59(context, s7eVar);
+        this.f75299b = o59Var;
+        o59Var.setNestedScrollingEnabled(true);
+        o59Var.setAdapter(mo27990a());
+        l36 l36Var = new l36(1, false);
+        this.f75300c = l36Var;
+        o59Var.setLayoutManager(l36Var);
+        o59Var.setClipToPadding(false);
+        addView(o59Var, zch.m33987c(-1.0f, -1));
     }
 
-    public final boolean equals(Object obj) {
-        if (!(obj instanceof ue0)) {
-            return false;
+    /* renamed from: a */
+    public s59 mo27990a() {
+        return new C1491rc(this, (byte) 6);
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        super.dispatchDraw(canvas);
+        Paint m30825V0 = w7e.m30825V0(this.f75298a);
+        if (m30825V0 == null) {
+            m30825V0 = w7e.f81699h0;
         }
-        ue0 ue0Var = (ue0) obj;
-        return aqe.m1694a(this.f72828a, ue0Var.f72828a) && aqe.m1694a(this.f72829b, ue0Var.f72829b) && aqe.m1694a(this.f72833f, ue0Var.f72833f) && aqe.m1694a(this.f72834h, ue0Var.f72834h) && aqe.m1694a(this.f72830c, ue0Var.f72830c) && this.f72831d == ue0Var.f72831d && this.f72832e == ue0Var.f72832e && this.f72835n == ue0Var.f72835n;
+        canvas.drawLine(0.0f, getMeasuredHeight() - 1, getMeasuredWidth(), getMeasuredHeight() - 1, m30825V0);
     }
 
-    public final int hashCode() {
-        return Arrays.hashCode(new Object[]{this.f72828a, this.f72829b, this.f72833f, this.f72834h, this.f72830c, Boolean.valueOf(this.f72831d), Integer.valueOf(this.f72832e), Boolean.valueOf(this.f72835n)});
+    @Override // p000.ru7
+    public void setOffset(float f) {
+        if (Math.abs(f / getMeasuredWidth()) == 1.0f) {
+            o59 o59Var = this.f75299b;
+            if (o59Var.m1297N(0) == null || o59Var.m1297N(0).f49577a.getTop() != o59Var.getPaddingTop()) {
+                o59Var.m1279B0(0);
+            }
+        }
     }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29781k(parcel, 1, this.f72828a, i);
-        wse.m29781k(parcel, 2, this.f72829b, i);
-        wse.m29782l(parcel, 3, this.f72830c);
-        wse.m29787q(parcel, 4, 4);
-        parcel.writeInt(this.f72831d ? 1 : 0);
-        wse.m29787q(parcel, 5, 4);
-        parcel.writeInt(this.f72832e);
-        wse.m29781k(parcel, 6, this.f72833f, i);
-        wse.m29781k(parcel, 7, this.f72834h, i);
-        wse.m29787q(parcel, 8, 4);
-        parcel.writeInt(this.f72835n ? 1 : 0);
-        wse.m29789s(parcel, m29788r);
+    public void setTopOffset(int i) {
+        this.f75299b.setPadding(0, i, 0, 0);
     }
 }

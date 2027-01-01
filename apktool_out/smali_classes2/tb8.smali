@@ -1,123 +1,379 @@
-.class public final synthetic Ltb8;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/view/View$OnClickListener;
+.class public final Ltb8;
+.super Lnx5;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public X1:Z
 
-.field public final synthetic b:Lub8;
-
-.field public final synthetic c:Ljava/lang/Runnable;
+.field public final synthetic Y1:Lorg/telegram/ui/PhotoViewer;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lub8;Ljava/lang/Runnable;B)V
+.method public constructor <init>(Lorg/telegram/ui/PhotoViewer;Landroid/content/Context;Landroid/app/Activity;ILandroid/graphics/Bitmap;Landroid/graphics/Bitmap;ILjava/util/ArrayList;Lzl6;Li98;Ls7e;)V
     .locals 0
 
     .line 1
-    iput-byte p3, p0, Ltb8;->a:B
+    iput-object p1, p0, Ltb8;->Y1:Lorg/telegram/ui/PhotoViewer;
 
     .line 2
     .line 3
-    iput-object p1, p0, Ltb8;->b:Lub8;
+    move-object p1, p2
 
     .line 4
+    move-object p2, p3
+
     .line 5
-    iput-object p2, p0, Ltb8;->c:Ljava/lang/Runnable;
+    move p3, p4
 
     .line 6
+    move-object p4, p5
+
     .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    move-object p5, p6
 
     .line 8
+    move p6, p7
+
     .line 9
+    move-object p7, p8
+
     .line 10
+    move-object p8, p9
+
+    .line 11
+    move-object p9, p10
+
+    .line 12
+    move-object p10, p11
+
+    .line 13
+    invoke-direct/range {p0 .. p10}, Lnx5;-><init>(Landroid/content/Context;Landroid/app/Activity;ILandroid/graphics/Bitmap;Landroid/graphics/Bitmap;ILjava/util/ArrayList;Lzl6;Li98;Ls7e;)V
+
+    .line 14
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 3
+.method public final getCaptionsBulletinContainer()Landroid/widget/FrameLayout;
+    .locals 0
 
     .line 1
-    iget-byte p1, p0, Ltb8;->a:B
+    iget-object p0, p0, Ltb8;->Y1:Lorg/telegram/ui/PhotoViewer;
 
     .line 2
     .line 3
-    const/4 v0, 0x1
+    iget-object p0, p0, Lorg/telegram/ui/PhotoViewer;->i0:Llc8;
 
     .line 4
-    iget-object v1, p0, Ltb8;->c:Ljava/lang/Runnable;
-
     .line 5
+    return-object p0
+.end method
+
+.method public final getCaptionsTrimEnd()J
+    .locals 3
+
+    .line 1
+    iget-object p0, p0, Ltb8;->Y1:Lorg/telegram/ui/PhotoViewer;
+
+    .line 2
+    .line 3
+    iget-object v0, p0, Lorg/telegram/ui/PhotoViewer;->c8:Lwa8;
+
+    .line 4
+    .line 5
+    if-nez v0, :cond_0
+
     .line 6
-    iget-object p0, p0, Ltb8;->b:Lub8;
-
     .line 7
-    .line 8
-    packed-switch p1, :pswitch_data_0
+    const-wide/16 v0, 0x0
 
+    .line 8
     .line 9
+    return-wide v0
+
+    .line 10
+    :cond_0
+    invoke-virtual {v0}, Lz1f;->getRightProgress()F
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v0
+
+    .line 14
+    invoke-virtual {p0}, Lorg/telegram/ui/PhotoViewer;->A0()J
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-wide v1
+
+    .line 18
+    long-to-float p0, v1
+
+    .line 19
+    mul-float/2addr v0, p0
+
+    .line 20
+    float-to-long v0, v0
+
+    .line 21
+    return-wide v0
+.end method
+
+.method public final getCaptionsTrimStart()J
+    .locals 3
+
+    .line 1
+    iget-object p0, p0, Ltb8;->Y1:Lorg/telegram/ui/PhotoViewer;
+
+    .line 2
+    .line 3
+    iget-object v0, p0, Lorg/telegram/ui/PhotoViewer;->c8:Lwa8;
+
+    .line 4
+    .line 5
+    if-nez v0, :cond_0
+
+    .line 6
+    .line 7
+    const-wide/16 v0, 0x0
+
+    .line 8
+    .line 9
+    return-wide v0
+
+    .line 10
+    :cond_0
+    invoke-virtual {v0}, Lz1f;->getLeftProgress()F
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v0
+
+    .line 14
+    invoke-virtual {p0}, Lorg/telegram/ui/PhotoViewer;->A0()J
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-wide v1
+
+    .line 18
+    long-to-float p0, v1
+
+    .line 19
+    mul-float/2addr v0, p0
+
+    .line 20
+    float-to-long v0, v0
+
+    .line 21
+    return-wide v0
+.end method
+
+.method public final getCaptionsVideoFile()Ljava/io/File;
+    .locals 2
+
+    .line 1
+    iget-object p0, p0, Ltb8;->Y1:Lorg/telegram/ui/PhotoViewer;
+
+    .line 2
+    .line 3
+    iget-boolean v0, p0, Lorg/telegram/ui/PhotoViewer;->v1:Z
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    iget-object v0, p0, Lorg/telegram/ui/PhotoViewer;->g5:Ljava/lang/String;
+
+    .line 8
+    .line 9
+    if-eqz v0, :cond_0
+
     .line 10
     .line 11
-    iget-object p1, p0, Lub8;->d:Lcia;
+    iget v0, p0, Lorg/telegram/ui/PhotoViewer;->g2:I
 
     .line 12
     .line 13
-    iget-boolean v2, p1, Lcia;->I:Z
+    const/4 v1, 0x1
+
+    .line 14
+    if-eq v0, v1, :cond_0
+
+    .line 15
+    .line 16
+    const/16 v1, 0xb
+
+    .line 17
+    .line 18
+    if-eq v0, v1, :cond_0
+
+    .line 19
+    .line 20
+    new-instance v0, Ljava/io/File;
+
+    .line 21
+    .line 22
+    iget-object p0, p0, Lorg/telegram/ui/PhotoViewer;->g5:Ljava/lang/String;
+
+    .line 23
+    .line 24
+    invoke-direct {v0, p0}, Ljava/io/File;-><init>(Ljava/lang/String;)V
+
+    .line 25
+    .line 26
+    .line 27
+    return-object v0
+
+    .line 28
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 29
+    return-object p0
+.end method
+
+.method public final getCaptionsVideoPosition()J
+    .locals 2
+
+    .line 1
+    iget-object p0, p0, Ltb8;->Y1:Lorg/telegram/ui/PhotoViewer;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lorg/telegram/ui/PhotoViewer;->J2:Ls0f;
+
+    .line 4
+    .line 5
+    if-eqz p0, :cond_0
+
+    .line 6
+    .line 7
+    invoke-virtual {p0}, Ls0f;->S()J
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-wide v0
+
+    .line 11
+    return-wide v0
+
+    .line 12
+    :cond_0
+    const-wide/16 v0, 0x0
+
+    .line 13
+    .line 14
+    return-wide v0
+.end method
+
+.method public final getPKeyboardHeight()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Ltb8;->Y1:Lorg/telegram/ui/PhotoViewer;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lorg/telegram/ui/PhotoViewer;->O1:Liw5;
+
+    .line 4
+    .line 5
+    if-eqz p0, :cond_0
+
+    .line 6
+    .line 7
+    iget p0, p0, Liw5;->l:I
+
+    .line 8
+    .line 9
+    return p0
+
+    .line 10
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 11
+    return p0
+.end method
+
+.method public final k0(Z)V
+    .locals 1
+
+    .line 1
+    iget-object p0, p0, Ltb8;->Y1:Lorg/telegram/ui/PhotoViewer;
+
+    .line 2
+    .line 3
+    iget-object v0, p0, Lorg/telegram/ui/PhotoViewer;->J2:Ls0f;
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_1
+
+    .line 6
+    .line 7
+    const/4 v0, 0x0
+
+    .line 8
+    iput-boolean v0, p0, Lorg/telegram/ui/PhotoViewer;->K2:Z
+
+    .line 9
+    .line 10
+    invoke-virtual {p0}, Lorg/telegram/ui/PhotoViewer;->n()V
+
+    .line 11
+    .line 12
+    .line 13
+    if-eqz p1, :cond_0
 
     .line 14
     .line 15
-    if-eqz v2, :cond_0
+    iget-object p0, p0, Lorg/telegram/ui/PhotoViewer;->J2:Ls0f;
 
     .line 16
     .line 17
-    iput-object v1, p0, Lub8;->I:Ljava/lang/Runnable;
+    invoke-virtual {p0}, Ls0f;->f0()V
 
     .line 18
     .line 19
-    invoke-virtual {p1, v0}, Lcia;->a(Z)V
-
     .line 20
-    .line 21
-    .line 22
-    :cond_0
     return-void
 
-    .line 23
-    :pswitch_0
-    iget-object p1, p0, Lub8;->d:Lcia;
+    .line 21
+    :cond_0
+    invoke-virtual {p0}, Lorg/telegram/ui/PhotoViewer;->U0()Z
 
+    .line 22
+    .line 23
     .line 24
+    move-result p1
+
     .line 25
-    iget-boolean v2, p1, Lcia;->I:Z
+    if-nez p1, :cond_1
 
     .line 26
     .line 27
-    if-eqz v2, :cond_1
+    iget-object p0, p0, Lorg/telegram/ui/PhotoViewer;->J2:Ls0f;
 
     .line 28
     .line 29
-    iput-object v1, p0, Lub8;->I:Ljava/lang/Runnable;
+    invoke-virtual {p0}, Ls0f;->g0()V
 
     .line 30
     .line 31
-    invoke-virtual {p1, v0}, Lcia;->a(Z)V
-
     .line 32
-    .line 33
-    .line 34
     :cond_1
     return-void
-
-    .line 35
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

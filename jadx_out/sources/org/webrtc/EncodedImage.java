@@ -2,10 +2,10 @@ package org.webrtc;
 
 import java.nio.ByteBuffer;
 import java.util.concurrent.TimeUnit;
-import p000.ix5;
-import p000.ug9;
+import p000.kp5;
+import p000.kx8;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 public class EncodedImage implements RefCounted {
     public final ByteBuffer buffer;
@@ -16,11 +16,11 @@ public class EncodedImage implements RefCounted {
     public final FrameType frameType;
 
     /* renamed from: qp */
-    public final Integer f55095qp;
+    public final Integer f56971qp;
     private final RefCountDelegate refCountDelegate;
     public final int rotation;
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public enum FrameType {
         EmptyFrame(0),
         VideoFrameKey(3),
@@ -38,7 +38,7 @@ public class EncodedImage implements RefCounted {
                     return frameType;
                 }
             }
-            ix5.m12226k(ug9.m26550j(i, "Unknown native frame type: "));
+            kp5.m14729j(kx8.m14955m(i, "Unknown native frame type: "));
             return null;
         }
 
@@ -55,7 +55,7 @@ public class EncodedImage implements RefCounted {
         this.captureTimeNs = j;
         this.frameType = frameType;
         this.rotation = i3;
-        this.f55095qp = num;
+        this.f56971qp = num;
         this.refCountDelegate = new RefCountDelegate(runnable);
     }
 
@@ -84,7 +84,7 @@ public class EncodedImage implements RefCounted {
     }
 
     private Integer getQp() {
-        return this.f55095qp;
+        return this.f56971qp;
     }
 
     private int getRotation() {
@@ -101,7 +101,7 @@ public class EncodedImage implements RefCounted {
         this.refCountDelegate.retain();
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class Builder {
         private ByteBuffer buffer;
         private long captureTimeNs;
@@ -110,7 +110,7 @@ public class EncodedImage implements RefCounted {
         private FrameType frameType;
 
         /* renamed from: qp */
-        private Integer f55096qp;
+        private Integer f56972qp;
         private Runnable releaseCallback;
         private int rotation;
 
@@ -119,7 +119,7 @@ public class EncodedImage implements RefCounted {
         }
 
         public EncodedImage createEncodedImage() {
-            return new EncodedImage(this.buffer, this.releaseCallback, this.encodedWidth, this.encodedHeight, this.captureTimeNs, this.frameType, this.rotation, this.f55096qp, 0);
+            return new EncodedImage(this.buffer, this.releaseCallback, this.encodedWidth, this.encodedHeight, this.captureTimeNs, this.frameType, this.rotation, this.f56972qp, 0);
         }
 
         public Builder setBuffer(ByteBuffer byteBuffer, Runnable runnable) {
@@ -155,7 +155,7 @@ public class EncodedImage implements RefCounted {
         }
 
         public Builder setQp(Integer num) {
-            this.f55096qp = num;
+            this.f56972qp = num;
             return this;
         }
 

@@ -1,12 +1,26 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class et9 {
+import android.view.ScrollFeedbackProvider;
+import androidx.core.widget.NestedScrollView;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class et9 implements ft9 {
 
     /* renamed from: a */
-    public String f16269a;
+    public final ScrollFeedbackProvider f16338a;
 
-    /* renamed from: b */
-    public int f16270b;
+    public et9(NestedScrollView nestedScrollView) {
+        this.f16338a = ScrollFeedbackProvider.createProvider(nestedScrollView);
+    }
+
+    @Override // p000.ft9
+    public final void onScrollLimit(int i, int i2, int i3, boolean z) {
+        this.f16338a.onScrollLimit(i, i2, i3, z);
+    }
+
+    @Override // p000.ft9
+    public final void onScrollProgress(int i, int i2, int i3, int i4) {
+        this.f16338a.onScrollProgress(i, i2, i3, i4);
+    }
 }

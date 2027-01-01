@@ -1,18 +1,18 @@
 .class public final Lorg/telegram/ui/a;
 .super Landroid/widget/FrameLayout;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Lorg/telegram/ui/o;
+.field public final synthetic a:Lorg/telegram/ui/l;
 
 
 # direct methods
-.method public constructor <init>(Lorg/telegram/ui/o;Landroid/app/Activity;)V
+.method public constructor <init>(Lorg/telegram/ui/l;Landroid/app/Activity;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lorg/telegram/ui/a;->a:Lorg/telegram/ui/o;
+    iput-object p1, p0, Lorg/telegram/ui/a;->a:Lorg/telegram/ui/l;
 
     .line 2
     .line 3
@@ -30,11 +30,11 @@
     .locals 13
 
     .line 1
-    iget-object v3, p0, Lorg/telegram/ui/a;->a:Lorg/telegram/ui/o;
+    iget-object v3, p0, Lorg/telegram/ui/a;->a:Lorg/telegram/ui/l;
 
     .line 2
     .line 3
-    iget-object v4, v3, Lorg/telegram/ui/o;->g0:Lorg/telegram/ui/ArticleViewer$WindowView;
+    iget-object v4, v3, Lorg/telegram/ui/l;->j0:Lorg/telegram/ui/ArticleViewer$WindowView;
 
     .line 4
     .line 5
@@ -67,7 +67,7 @@
     move-result v4
 
     .line 19
-    iget-object v5, v3, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object v5, v3, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 20
     .line 21
@@ -89,7 +89,7 @@
     float-to-int v5, v5
 
     .line 29
-    iget-object v7, v3, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object v7, v3, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 30
     .line 31
@@ -168,7 +168,7 @@
 
     .line 64
     .line 65
-    iget-object v10, v3, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object v10, v3, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 66
     .line 67
@@ -193,7 +193,7 @@
 
     .line 75
     .line 76
-    invoke-static {v4}, Lnl;->M(F)I
+    invoke-static {v4}, Lgm;->M(F)I
 
     .line 77
     .line 78
@@ -227,7 +227,7 @@
     move-result v2
 
     .line 92
-    iget-object v4, v3, Lorg/telegram/ui/o;->n0:Landroid/graphics/drawable/Drawable;
+    iget-object v4, v3, Lorg/telegram/ui/l;->q0:Landroid/graphics/drawable/Drawable;
 
     .line 93
     .line 94
@@ -264,7 +264,7 @@
     .line 109
     .line 110
     .line 111
-    iget-object v1, v3, Lorg/telegram/ui/o;->n0:Landroid/graphics/drawable/Drawable;
+    iget-object v1, v3, Lorg/telegram/ui/l;->q0:Landroid/graphics/drawable/Drawable;
 
     .line 112
     .line 113
@@ -283,7 +283,7 @@
     .line 118
     .line 119
     .line 120
-    iget-object v1, v3, Lorg/telegram/ui/o;->n0:Landroid/graphics/drawable/Drawable;
+    iget-object v1, v3, Lorg/telegram/ui/l;->q0:Landroid/graphics/drawable/Drawable;
 
     .line 121
     .line 122
@@ -342,7 +342,7 @@
 
     .line 147
     :cond_4
-    iget-object v1, v3, Lorg/telegram/ui/o;->o0:Landroid/graphics/Paint;
+    iget-object v1, v3, Lorg/telegram/ui/l;->r0:Landroid/graphics/Paint;
 
     .line 148
     .line 149
@@ -382,7 +382,7 @@
     int-to-float v2, v2
 
     .line 165
-    iget-object v5, v3, Lorg/telegram/ui/o;->o0:Landroid/graphics/Paint;
+    iget-object v5, v3, Lorg/telegram/ui/l;->r0:Landroid/graphics/Paint;
 
     .line 166
     .line 167

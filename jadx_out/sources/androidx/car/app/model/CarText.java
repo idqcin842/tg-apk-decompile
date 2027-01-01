@@ -5,12 +5,12 @@ import android.text.Spanned;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
-import p000.erd;
-import p000.ug9;
+import p000.lbb;
+import p000.mjg;
 import p003j$.util.DesugarCollections;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class CarText {
     private final List<SpanWrapper> mSpans;
@@ -18,7 +18,7 @@ public final class CarText {
     private final String mText;
     private final List<String> mTextVariants;
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static final class Builder {
         CharSequence mText;
         List<CharSequence> mTextVariants = new ArrayList();
@@ -51,8 +51,8 @@ public final class CarText {
             arrayList.add(charSequence.toString());
             arrayList2.add(getSpans(charSequence));
         }
-        this.mTextVariants = erd.m6886a(arrayList);
-        this.mSpansForVariants = erd.m6886a(arrayList2);
+        this.mTextVariants = mjg.m16777a(arrayList);
+        this.mSpansForVariants = mjg.m16777a(arrayList2);
     }
 
     public static CarText create(CharSequence charSequence) {
@@ -81,7 +81,7 @@ public final class CarText {
                 }
             }
         }
-        return erd.m6886a(arrayList);
+        return mjg.m16777a(arrayList);
     }
 
     public static boolean isNullOrEmpty(CarText carText) {
@@ -141,7 +141,7 @@ public final class CarText {
         return this.mText;
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class SpanWrapper {
         private final CarSpan mCarSpan;
         private final int mEnd;
@@ -194,7 +194,7 @@ public final class CarText {
             sb.append(", ");
             sb.append(this.mEnd);
             sb.append(", flags: ");
-            return ug9.m26551k(sb, this.mFlags, "]");
+            return lbb.m15365j(sb, this.mFlags, "]");
         }
 
         public SpanWrapper() {

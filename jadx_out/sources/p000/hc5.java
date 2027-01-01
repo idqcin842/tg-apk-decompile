@@ -1,65 +1,89 @@
 package p000;
 
-import android.os.Bundle;
-import p003j$.util.Objects;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import java.util.HashSet;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class hc5 extends yz8 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class hc5 extends LinearLayout implements p7e {
+
+    /* renamed from: a */
+    public final uq3 f26463a;
+
+    /* renamed from: b */
+    public boolean f26464b;
+
+    /* renamed from: c */
+    public int f26465c;
 
     /* renamed from: d */
-    public static final String f26599d;
+    public g55 f26466d;
 
     /* renamed from: e */
-    public static final String f26600e;
+    public String f26467e;
 
-    /* renamed from: b */
-    public final boolean f26601b;
+    /* renamed from: f */
+    public final gc5 f26468f;
 
-    /* renamed from: c */
-    public final boolean f26602c;
+    /* renamed from: h */
+    public final /* synthetic */ kc5 f26469h;
 
-    static {
-        String str = m8c.f41573a;
-        f26599d = "1";
-        f26600e = "2";
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public hc5(kc5 kc5Var, Context context) {
+        super(context);
+        this.f26469h = kc5Var;
+        this.f26468f = new gc5(this);
+        TextView m14953k = kx8.m14953k(context, 1, 16.0f);
+        z8e.m33887W(m14953k, w7e.f81608d5, null);
+        m14953k.setText("t.me/addemoji/");
+        uq3 uq3Var = new uq3(context, null);
+        this.f26463a = uq3Var;
+        uq3Var.setLines(1);
+        uq3Var.setSingleLine(true);
+        uq3Var.setInputType(TLObject.FLAG_14);
+        uq3Var.setTextSize(1, 16.0f);
+        z8e.m33887W(uq3Var, w7e.f81062Fe, null);
+        z8e.m33870F(uq3Var, w7e.f81359Sc, null);
+        z8e.m33866B(uq3Var, w7e.f81667fg, null);
+        int i = w7e.f81085Ge;
+        z8e.m33904l(uq3Var, 34, i, null);
+        z8e.m33867C(uq3Var, i, null);
+        z8e.m33904l(uq3Var, 30, w7e.f81108He, null);
+        z8e.m33904l(uq3Var, 36, w7e.f81691gg, null);
+        uq3Var.setBackground(null);
+        uq3Var.setHint(x96.m31732M0(2131754426, null));
+        addView(m14953k, zch.m34004t(-2, -2, 16, 20, 0, 0, 0));
+        addView(uq3Var, zch.m34004t(-1, -2, 16, -4, 0, 0, 0));
+        z8e.m33900h(w7e.f81467X5, null, this);
+        setPadding(0, AbstractC0361gm.m8796M(5.0f), 0, AbstractC0361gm.m8796M(5.0f));
+        setWillNotDraw(false);
     }
 
-    public hc5() {
-        this.f26601b = false;
-        this.f26602c = false;
-    }
-
-    @Override // p000.yz8
-    /* renamed from: b */
-    public final boolean mo10441b() {
-        return this.f26601b;
-    }
-
-    @Override // p000.yz8
-    /* renamed from: c */
-    public final Bundle mo10442c() {
-        Bundle bundle = new Bundle();
-        bundle.putInt(yz8.f88604a, 0);
-        bundle.putBoolean(f26599d, this.f26601b);
-        bundle.putBoolean(f26600e, this.f26602c);
-        return bundle;
-    }
-
-    public final boolean equals(Object obj) {
-        if (!(obj instanceof hc5)) {
-            return false;
+    @Override // android.widget.LinearLayout, android.view.View
+    public final void onDraw(Canvas canvas) {
+        if (this.f26464b) {
+            canvas.drawLine(AbstractC0361gm.m8796M(20.0f), getHeight() - 1, getWidth() - getPaddingRight(), getHeight() - 1, w7e.f81699h0);
         }
-        hc5 hc5Var = (hc5) obj;
-        return this.f26602c == hc5Var.f26602c && this.f26601b == hc5Var.f26601b;
     }
 
-    public final int hashCode() {
-        return Objects.hash(Boolean.valueOf(this.f26601b), Boolean.valueOf(this.f26602c));
+    @Override // p000.p7e
+    public final void updateColors() {
+        uq3 uq3Var = this.f26463a;
+        try {
+            uq3Var.setHintColor(w7e.m30898v0(null, w7e.f81085Ge, false));
+            uq3Var.setCursorColor(w7e.m30898v0(null, w7e.f81108He, false));
+            uq3Var.setHandlesColor(w7e.m30898v0(null, w7e.f81691gg, false));
+            invalidate();
+        } catch (Exception e) {
+            u94.m28732g(e);
+        }
     }
 
-    public hc5(boolean z) {
-        this.f26601b = true;
-        this.f26602c = z;
+    @Override // p000.p7e
+    public final void addColorKeys(HashSet hashSet) {
     }
 }

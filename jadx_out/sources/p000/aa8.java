@@ -1,19 +1,20 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Bitmap;
+import android.animation.ValueAnimator;
+import android.graphics.drawable.Drawable;
 import org.telegram.p006ui.PhotoViewer;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class aa8 extends gh6 {
-
-    /* renamed from: L */
-    public final /* synthetic */ PhotoViewer f875L;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public aa8(PhotoViewer photoViewer, Context context, int i, Bitmap bitmap, Bitmap bitmap2, int i2, ck6 ck6Var) {
-        super(context, i, bitmap, bitmap2, i2, ck6Var);
-        this.f875L = photoViewer;
+public final /* synthetic */ class aa8 implements ValueAnimator.AnimatorUpdateListener {
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+        oz0 oz0Var;
+        Drawable[] drawableArr = PhotoViewer.f54671i9;
+        j01 j01Var = j01.f32711x;
+        if (j01Var == null || (oz0Var = j01Var.f32716e) == null) {
+            return;
+        }
+        oz0Var.updatePosition();
     }
 }

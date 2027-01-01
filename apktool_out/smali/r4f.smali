@@ -1,349 +1,161 @@
-.class public final Lr4f;
-.super Lzef;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public abstract Lr4f;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
-.field private static final zzb:Lr4f;
+.field public static final a:Ljava/lang/reflect/Method;
 
-
-# instance fields
-.field private zzd:I
-
-.field private zze:I
-
-.field private zzf:I
-
-.field private zzg:I
-
-.field private zzh:Z
+.field public static final b:Z
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 2
+    .locals 6
 
     .line 1
-    new-instance v0, Lr4f;
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 2
     .line 3
-    invoke-direct {v0}, Lzef;-><init>()V
+    const/16 v1, 0x1b
 
     .line 4
     .line 5
+    const/4 v2, 0x0
+
     .line 6
-    sput-object v0, Lr4f;->zzb:Lr4f;
+    const/4 v3, 0x1
 
     .line 7
-    .line 8
-    const-class v1, Lr4f;
+    if-lt v0, v1, :cond_0
 
+    .line 8
     .line 9
+    move v0, v3
+
     .line 10
-    invoke-static {v1, v0}, Lzef;->e(Ljava/lang/Class;Lzef;)V
+    goto :goto_0
 
     .line 11
+    :cond_0
+    move v0, v2
+
     .line 12
-    .line 13
-    return-void
-.end method
-
-.method public static l()Lp4f;
-    .locals 1
-
-    .line 1
-    sget-object v0, Lr4f;->zzb:Lr4f;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Lzef;->j()Lyef;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    check-cast v0, Lp4f;
-
-    .line 8
-    .line 9
-    return-object v0
-.end method
-
-.method public static synthetic m(Lr4f;I)V
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lr4f;->zzd:I
-
-    .line 2
-    .line 3
-    or-int/lit8 v0, v0, 0x2
-
-    .line 4
-    .line 5
-    iput v0, p0, Lr4f;->zzd:I
-
-    .line 6
-    .line 7
-    iput p1, p0, Lr4f;->zzf:I
-
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public static synthetic n(Lr4f;I)V
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lr4f;->zzd:I
-
-    .line 2
-    .line 3
-    or-int/lit8 v0, v0, 0x4
-
-    .line 4
-    .line 5
-    iput v0, p0, Lr4f;->zzd:I
-
-    .line 6
-    .line 7
-    iput p1, p0, Lr4f;->zzg:I
-
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public static synthetic o(Lr4f;Z)V
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lr4f;->zzd:I
-
-    .line 2
-    .line 3
-    or-int/lit8 v0, v0, 0x8
-
-    .line 4
-    .line 5
-    iput v0, p0, Lr4f;->zzd:I
-
-    .line 6
-    .line 7
-    iput-boolean p1, p0, Lr4f;->zzh:Z
-
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public static synthetic p(Lr4f;I)V
-    .locals 0
-
-    .line 1
-    add-int/lit8 p1, p1, -0x1
-
-    .line 2
-    .line 3
-    iput p1, p0, Lr4f;->zze:I
-
-    .line 4
-    .line 5
-    iget p1, p0, Lr4f;->zzd:I
-
-    .line 6
-    .line 7
-    or-int/lit8 p1, p1, 0x1
-
-    .line 8
-    .line 9
-    iput p1, p0, Lr4f;->zzd:I
-
-    .line 10
-    .line 11
-    return-void
-.end method
-
-
-# virtual methods
-.method public final h(ILzef;)Ljava/lang/Object;
-    .locals 5
-
-    .line 1
-    add-int/lit8 p1, p1, -0x1
-
-    .line 2
-    .line 3
-    const/4 p0, 0x1
-
-    .line 4
-    if-eqz p1, :cond_4
-
-    .line 5
-    .line 6
-    const/4 p2, 0x5
-
-    .line 7
-    const/4 v0, 0x4
-
-    .line 8
-    const/4 v1, 0x3
-
-    .line 9
-    const/4 v2, 0x2
-
-    .line 10
-    if-eq p1, v2, :cond_3
-
-    .line 11
-    .line 12
-    if-eq p1, v1, :cond_2
+    :goto_0
+    sput-boolean v0, Lr4f;->b:Z
 
     .line 13
     .line 14
-    if-eq p1, v0, :cond_1
+    :try_start_0
+    const-class v0, Landroid/view/View;
 
     .line 15
     .line 16
-    if-eq p1, p2, :cond_0
+    const-string v1, "computeFitSystemWindows"
 
     .line 17
     .line 18
-    const/4 p0, 0x0
+    const/4 v4, 0x2
 
     .line 19
-    return-object p0
+    new-array v4, v4, [Ljava/lang/Class;
 
     .line 20
-    :cond_0
-    sget-object p0, Lr4f;->zzb:Lr4f;
-
     .line 21
-    .line 22
-    return-object p0
+    const-class v5, Landroid/graphics/Rect;
 
+    .line 22
     .line 23
-    :cond_1
-    new-instance p0, Lp4f;
+    aput-object v5, v4, v2
 
     .line 24
     .line 25
-    sget-object p1, Lr4f;->zzb:Lr4f;
+    aput-object v5, v4, v3
 
     .line 26
     .line 27
-    invoke-direct {p0, p1}, Lyef;-><init>(Lzef;)V
+    invoke-virtual {v0, v1, v4}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     .line 28
     .line 29
     .line 30
-    return-object p0
+    move-result-object v0
 
     .line 31
-    :cond_2
-    new-instance p0, Lr4f;
+    sput-object v0, Lr4f;->a:Ljava/lang/reflect/Method;
 
     .line 32
     .line 33
-    invoke-direct {p0}, Lzef;-><init>()V
+    invoke-virtual {v0}, Ljava/lang/reflect/AccessibleObject;->isAccessible()Z
 
     .line 34
     .line 35
     .line 36
-    return-object p0
+    move-result v1
 
     .line 37
-    :cond_3
-    const/4 p1, 0x6
+    if-nez v1, :cond_1
 
     .line 38
-    new-array p1, p1, [Ljava/lang/Object;
-
     .line 39
-    .line 40
-    const-string v3, "zzd"
+    invoke-virtual {v0, v3}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+    :try_end_0
+    .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_0
 
+    .line 40
     .line 41
     .line 42
-    const/4 v4, 0x0
+    :cond_1
+    return-void
 
     .line 43
-    aput-object v3, p1, v4
+    :catch_0
+    const-string v0, "ViewUtils"
 
     .line 44
     .line 45
-    const-string v3, "zze"
+    const-string v1, "Could not find method computeFitSystemWindows. Oh well."
 
     .line 46
     .line 47
-    aput-object v3, p1, p0
+    invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
     .line 48
     .line 49
-    sget-object p0, Lx5f;->x:Lx5f;
-
     .line 50
-    .line 51
-    aput-object p0, p1, v2
+    return-void
+.end method
 
-    .line 52
-    .line 53
-    const-string p0, "zzf"
+.method public static a(Landroid/view/View;)Z
+    .locals 1
 
-    .line 54
-    .line 55
-    aput-object p0, p1, v1
+    .line 1
+    sget-object v0, Lu2f;->a:Ljava/util/WeakHashMap;
 
-    .line 56
-    .line 57
-    const-string p0, "zzg"
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Landroid/view/View;->getLayoutDirection()I
 
-    .line 58
-    .line 59
-    aput-object p0, p1, v0
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
 
-    .line 60
-    .line 61
-    const-string p0, "zzh"
+    .line 7
+    const/4 v0, 0x1
 
-    .line 62
-    .line 63
-    aput-object p0, p1, p2
+    .line 8
+    if-ne p0, v0, :cond_0
 
-    .line 64
-    .line 65
-    sget-object p0, Lr4f;->zzb:Lr4f;
+    .line 9
+    .line 10
+    return v0
 
-    .line 66
-    .line 67
-    new-instance p2, Lvgf;
+    .line 11
+    :cond_0
+    const/4 p0, 0x0
 
-    .line 68
-    .line 69
-    const-string v0, "\u0001\u0004\u0000\u0001\u0001\u0004\u0004\u0000\u0000\u0000\u0001\u180c\u0000\u0002\u1004\u0001\u0003\u1004\u0002\u0004\u1007\u0003"
-
-    .line 70
-    .line 71
-    invoke-direct {p2, p0, v0, p1}, Lvgf;-><init>(Lodf;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    .line 72
-    .line 73
-    .line 74
-    return-object p2
-
-    .line 75
-    :cond_4
-    invoke-static {p0}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
-
-    .line 76
-    .line 77
-    .line 78
-    move-result-object p0
-
-    .line 79
-    return-object p0
+    .line 12
+    return p0
 .end method

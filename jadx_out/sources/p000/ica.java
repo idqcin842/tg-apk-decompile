@@ -1,33 +1,36 @@
 package p000;
 
-import android.content.Context;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class ica extends kfa {
+public final /* synthetic */ class ica implements Runnable {
 
-    /* renamed from: H */
-    public final /* synthetic */ nfa f29697H;
+    /* renamed from: a */
+    public final /* synthetic */ byte f29875a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ica(nfa nfaVar, Context context) {
-        super(nfaVar, context, 0, true);
-        this.f29697H = nfaVar;
+    /* renamed from: b */
+    public final /* synthetic */ kca f29876b;
+
+    public /* synthetic */ ica(kca kcaVar, byte b) {
+        this.f29875a = b;
+        this.f29876b = kcaVar;
     }
 
-    @Override // p000.kfa, p000.m49
-    /* renamed from: f */
-    public final void mo2207f() {
-        super.mo2207f();
-        nfa nfaVar = this.f29697H;
-        iea m16389R = nfaVar.m16389R(9);
-        if (m16389R != null && m16389R.f29846n.getVisibility() == 0) {
-            nfaVar.f45526i0.mo2207f();
-        }
-        if (m16389R != null) {
-            dda ddaVar = m16389R.f29849w;
-            i2b i2bVar = this.f36727s;
-            ddaVar.mo12285e(i2bVar != null && (i2bVar.mo3580k() || (nfaVar.m16413f0() && this.f36727s.mo3576g() > 0)), true);
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f29875a;
+        byte b2 = 1;
+        kca kcaVar = this.f29876b;
+        switch (b) {
+            case 0:
+                kcaVar.post(new ica(kcaVar, b2));
+                break;
+            default:
+                kcaVar.f37126f0.f25244N0 = true;
+                kcaVar.f37103L.clear();
+                kcaVar.f37104M.clear();
+                kcaVar.f37105N.clear();
+                kcaVar.invalidate();
+                break;
         }
     }
 }

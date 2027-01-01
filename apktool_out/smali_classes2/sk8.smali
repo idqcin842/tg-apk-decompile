@@ -1,261 +1,193 @@
 .class public final synthetic Lsk8;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lz85;
+.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
 
 
 # instance fields
-.field public final synthetic a:Lorg/telegram/ui/PrivacyControlActivity;
+.field public final synthetic a:B
 
-.field public final synthetic b:I
-
-.field public final synthetic c:Z
+.field public final synthetic b:Lvk8;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lorg/telegram/ui/PrivacyControlActivity;IZ)V
+.method public synthetic constructor <init>(Lvk8;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p2, p0, Lsk8;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lsk8;->b:Lvk8;
+
     .line 4
-    iput-object p1, p0, Lsk8;->a:Lorg/telegram/ui/PrivacyControlActivity;
-
     .line 5
-    .line 6
-    iput p2, p0, Lsk8;->b:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    iput-boolean p3, p0, Lsk8;->c:Z
-
-    .line 9
-    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/util/ArrayList;ZZ)V
-    .locals 7
+.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
+    .locals 4
 
     .line 1
-    iget-object v0, p0, Lsk8;->a:Lorg/telegram/ui/PrivacyControlActivity;
+    iget-byte v0, p0, Lsk8;->a:B
 
     .line 2
     .line 3
-    iget-object v1, v0, Lorg/telegram/ui/PrivacyControlActivity;->G:[Z
+    iget-object p0, p0, Lsk8;->b:Lvk8;
 
     .line 4
     .line 5
-    iget v2, v0, Lorg/telegram/ui/PrivacyControlActivity;->V:I
+    packed-switch v0, :pswitch_data_0
 
     .line 6
     .line 7
-    iget v3, p0, Lsk8;->b:I
-
     .line 8
-    .line 9
-    iget-boolean p0, p0, Lsk8;->c:Z
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
+    .line 9
     .line 10
     .line 11
-    const/4 v4, 0x0
+    move-result-object p1
 
     .line 12
-    const/4 v5, 0x1
+    check-cast p1, Ljava/lang/Float;
 
     .line 13
-    if-ne v3, v2, :cond_2
-
     .line 14
-    .line 15
-    iput-object p1, v0, Lorg/telegram/ui/PrivacyControlActivity;->J:Ljava/util/ArrayList;
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
 
+    .line 15
     .line 16
     .line 17
-    iget-byte p1, v0, Lorg/telegram/ui/PrivacyControlActivity;->K:B
+    move-result p1
 
     .line 18
+    iput p1, p0, Lvk8;->A2:F
+
     .line 19
-    if-eqz p0, :cond_0
-
     .line 20
+    iget-object p0, p0, Lbv0;->c:Lsu0;
+
     .line 21
-    if-nez p3, :cond_1
-
     .line 22
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
     .line 23
-    :cond_0
-    move v5, v4
-
     .line 24
-    :cond_1
-    aput-boolean v5, v1, p1
-
     .line 25
+    return-void
+
     .line 26
-    :goto_0
-    iget-object p0, v0, Lorg/telegram/ui/PrivacyControlActivity;->J:Ljava/util/ArrayList;
+    :pswitch_0
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
     .line 27
     .line 28
-    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
-
     .line 29
-    .line 30
-    .line 31
-    move-result p0
+    move-result-object p1
 
+    .line 30
+    check-cast p1, Ljava/lang/Float;
+
+    .line 31
     .line 32
-    if-ge v4, p0, :cond_6
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
 
     .line 33
     .line 34
-    iget-object p0, v0, Lorg/telegram/ui/PrivacyControlActivity;->I:Ljava/util/ArrayList;
-
     .line 35
+    move-result p1
+
     .line 36
-    iget-object p1, v0, Lorg/telegram/ui/PrivacyControlActivity;->J:Ljava/util/ArrayList;
+    iget-object v0, p0, Lvk8;->H2:Landroid/widget/FrameLayout;
 
     .line 37
     .line 38
-    invoke-virtual {p1, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     .line 39
     .line 40
     .line 41
-    move-result-object p1
+    move-result-object v0
 
     .line 42
-    invoke-virtual {p0, p1}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
+    iget-object v1, p0, Lvk8;->I2:[Lc56;
 
     .line 43
     .line 44
+    const/4 v2, 0x0
+
     .line 45
-    add-int/lit8 v4, v4, 0x1
+    aget-object v1, v1, v2
 
     .line 46
     .line 47
-    goto :goto_0
+    invoke-virtual {v1}, Landroid/view/View;->getHeight()I
 
     .line 48
-    :cond_2
-    iget-object v2, v0, Lorg/telegram/ui/PrivacyControlActivity;->F:[Z
-
     .line 49
     .line 50
-    iget-byte v3, v0, Lorg/telegram/ui/PrivacyControlActivity;->K:B
+    move-result v1
 
     .line 51
-    .line 52
-    const/4 v6, 0x2
+    iget-object v2, p0, Lvk8;->I2:[Lc56;
 
+    .line 52
     .line 53
-    if-ne v3, v6, :cond_3
+    const/4 v3, 0x1
 
     .line 54
-    .line 55
-    move v6, v4
+    aget-object v2, v2, v3
 
+    .line 55
     .line 56
-    goto :goto_1
+    invoke-virtual {v2}, Landroid/view/View;->getHeight()I
 
     .line 57
-    :cond_3
-    move v6, v5
-
     .line 58
-    :goto_1
-    aput-boolean p2, v2, v6
-
     .line 59
+    move-result v2
+
     .line 60
-    if-eqz p0, :cond_4
+    invoke-static {p1, v1, v2}, Lgm;->Z1(FII)I
 
     .line 61
     .line 62
-    if-nez p3, :cond_5
-
     .line 63
+    move-result p1
+
     .line 64
-    :cond_4
-    move v5, v4
+    iput p1, v0, Landroid/view/ViewGroup$LayoutParams;->height:I
 
     .line 65
-    :cond_5
-    aput-boolean v5, v1, v3
-
     .line 66
+    iget-object p0, p0, Lvk8;->H2:Landroid/widget/FrameLayout;
+
     .line 67
-    iput-object p1, v0, Lorg/telegram/ui/PrivacyControlActivity;->I:Ljava/util/ArrayList;
-
     .line 68
-    .line 69
-    :goto_2
-    iget-object p0, v0, Lorg/telegram/ui/PrivacyControlActivity;->I:Ljava/util/ArrayList;
+    invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
 
+    .line 69
     .line 70
     .line 71
-    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
+    return-void
 
     .line 72
+    nop
+
     .line 73
-    .line 74
-    move-result p0
-
-    .line 75
-    if-ge v4, p0, :cond_6
-
-    .line 76
-    .line 77
-    iget-object p0, v0, Lorg/telegram/ui/PrivacyControlActivity;->J:Ljava/util/ArrayList;
-
-    .line 78
-    .line 79
-    iget-object p1, v0, Lorg/telegram/ui/PrivacyControlActivity;->I:Ljava/util/ArrayList;
-
-    .line 80
-    .line 81
-    invoke-virtual {p1, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 82
-    .line 83
-    .line 84
-    move-result-object p1
-
-    .line 85
-    invoke-virtual {p0, p1}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
-
-    .line 86
-    .line 87
-    .line 88
-    add-int/lit8 v4, v4, 0x1
-
-    .line 89
-    .line 90
-    goto :goto_2
-
-    .line 91
-    :cond_6
-    invoke-virtual {v0}, Lorg/telegram/ui/PrivacyControlActivity;->O0()V
-
-    .line 92
-    .line 93
-    .line 94
-    iget-object p0, v0, Lorg/telegram/ui/PrivacyControlActivity;->a:Lfl8;
-
-    .line 95
-    .line 96
-    invoke-virtual {p0}, Lm49;->f()V
-
-    .line 97
-    .line 98
-    .line 99
-    return-void
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

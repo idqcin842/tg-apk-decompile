@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_chatParticipants_old;
-.super Lorg/telegram/tgnet/TLRPC$TL_chatParticipants;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ldlb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -23,7 +23,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_chatParticipants;-><init>()V
+    invoke-direct {p0}, Lclb;-><init>()V
 
     .line 2
     .line 3
@@ -48,7 +48,7 @@
     int-to-long v0, v0
 
     .line 6
-    iput-wide v0, p0, Lorg/telegram/tgnet/TLRPC$ChatParticipants;->chat_id:J
+    iput-wide v0, p0, Lclb;->chat_id:J
 
     .line 7
     .line 8
@@ -63,11 +63,11 @@
     int-to-long v0, v0
 
     .line 13
-    iput-wide v0, p0, Lorg/telegram/tgnet/TLRPC$ChatParticipants;->admin_id:J
+    iput-wide v0, p0, Lclb;->admin_id:J
 
     .line 14
     .line 15
-    new-instance v0, Ly6b;
+    new-instance v0, Lwod;
 
     .line 16
     .line 17
@@ -75,7 +75,7 @@
 
     .line 18
     .line 19
-    invoke-direct {v0, v1}, Ly6b;-><init>(B)V
+    invoke-direct {v0, v1}, Lwod;-><init>(B)V
 
     .line 20
     .line 21
@@ -88,7 +88,7 @@
     move-result-object v0
 
     .line 26
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$ChatParticipants;->participants:Ljava/util/ArrayList;
+    iput-object v0, p0, Lclb;->participants:Ljava/util/ArrayList;
 
     .line 27
     .line 28
@@ -100,7 +100,7 @@
     move-result p1
 
     .line 32
-    iput p1, p0, Lorg/telegram/tgnet/TLRPC$ChatParticipants;->version:I
+    iput p1, p0, Lclb;->version:I
 
     .line 33
     .line 34
@@ -121,7 +121,7 @@
     .line 5
     .line 6
     .line 7
-    iget-wide v0, p0, Lorg/telegram/tgnet/TLRPC$ChatParticipants;->chat_id:J
+    iget-wide v0, p0, Lclb;->chat_id:J
 
     .line 8
     .line 9
@@ -133,7 +133,7 @@
     .line 11
     .line 12
     .line 13
-    iget-wide v0, p0, Lorg/telegram/tgnet/TLRPC$ChatParticipants;->admin_id:J
+    iget-wide v0, p0, Lclb;->admin_id:J
 
     .line 14
     .line 15
@@ -145,7 +145,7 @@
     .line 17
     .line 18
     .line 19
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$ChatParticipants;->participants:Ljava/util/ArrayList;
+    iget-object v0, p0, Lclb;->participants:Ljava/util/ArrayList;
 
     .line 20
     .line 21
@@ -154,7 +154,7 @@
     .line 22
     .line 23
     .line 24
-    iget p0, p0, Lorg/telegram/tgnet/TLRPC$ChatParticipants;->version:I
+    iget p0, p0, Lclb;->version:I
 
     .line 25
     .line 26

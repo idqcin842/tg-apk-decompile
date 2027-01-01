@@ -1,56 +1,52 @@
 package p000;
 
-import android.graphics.ColorFilter;
-import android.graphics.Rect;
-import android.graphics.drawable.Drawable;
+import android.os.Bundle;
+import android.os.Parcel;
+import android.os.Parcelable;
+import android.text.TextUtils;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public abstract class ef8 extends Drawable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ef8 implements Parcelable {
+    public static final Parcelable.Creator<ef8> CREATOR = new dv6((byte) 11);
 
     /* renamed from: a */
-    public final tc0 f15391a;
+    public final String f15361a;
 
     /* renamed from: b */
-    public int f15392b;
+    public final CharSequence f15362b;
 
     /* renamed from: c */
-    public int f15393c = zk7.f90703d4;
+    public final int f15363c;
 
-    public ef8(ckb ckbVar) {
-        int m9653w0 = gkb.m9653w0(gkb.f23861i6, ckbVar);
-        this.f15392b = m9653w0;
-        this.f15391a = gkb.m9582Y(m9653w0, 0, 0);
+    /* renamed from: d */
+    public final Bundle f15364d;
+
+    public ef8(Parcel parcel) {
+        String readString = parcel.readString();
+        readString.getClass();
+        this.f15361a = readString;
+        CharSequence charSequence = (CharSequence) TextUtils.CHAR_SEQUENCE_CREATOR.createFromParcel(parcel);
+        charSequence.getClass();
+        this.f15362b = charSequence;
+        this.f15363c = parcel.readInt();
+        this.f15364d = parcel.readBundle(hv6.class.getClassLoader());
     }
 
-    /* renamed from: a */
-    public abstract void mo6523a(int i);
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getAlpha() {
-        return this.f15393c;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getOpacity() {
+    @Override // android.os.Parcelable
+    public final int describeContents() {
         return 0;
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public void onBoundsChange(Rect rect) {
-        super.onBoundsChange(rect);
-        this.f15391a.setBounds(rect);
+    public final String toString() {
+        return "Action:mName='" + ((Object) this.f15362b) + ", mIcon=" + this.f15363c + ", mExtras=" + this.f15364d;
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void setAlpha(int i) {
-        if (this.f15393c != i) {
-            this.f15393c = i;
-            mo6523a(i);
-        }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setColorFilter(ColorFilter colorFilter) {
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        parcel.writeString(this.f15361a);
+        TextUtils.writeToParcel(this.f15362b, parcel, i);
+        parcel.writeInt(this.f15363c);
+        parcel.writeBundle(this.f15364d);
     }
 }

@@ -1,19 +1,9 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class xse {
-    /* renamed from: a */
-    public static dq9 m30975a(byte[] bArr, Parcelable.Creator creator) {
-        vqe.m27774h(creator);
-        Parcel obtain = Parcel.obtain();
-        obtain.unmarshall(bArr, 0, bArr.length);
-        obtain.setDataPosition(0);
-        dq9 dq9Var = (dq9) creator.createFromParcel(obtain);
-        obtain.recycle();
-        return dq9Var;
+public final class xse extends RuntimeException {
+    public xse() {
+        super("Message was missing required fields.  (Lite runtime could not determine which fields were missing).");
     }
 }

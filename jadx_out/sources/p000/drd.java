@@ -1,24 +1,76 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class drd {
-    /* renamed from: a */
-    public static void m5895a(Object obj, Object obj2) {
-        if (obj == null) {
-            throw new NullPointerException("null key in entry: null=" + obj2);
-        }
-        if (obj2 != null) {
-            return;
-        }
-        throw new NullPointerException("null value in entry: " + obj + "=null");
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class drd extends TLMethod {
+    public sxb bot;
+    public boolean compact;
+    private int flags;
+    public boolean from_bot_menu;
+    public boolean fullscreen;
+    public gub peer;
+    public String platform;
+    public kvb reply_to;
+    public gub send_as;
+    public boolean silent;
+    public String start_param;
+    public mmb theme_params;
+    public String url;
+
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return krc.m14786a(inputSerializedData, i, z);
     }
 
-    /* renamed from: b */
-    public static void m5896b(int i, String str) {
-        if (i >= 0) {
-            return;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.requestWebView";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(647873217);
+        int flag = TLObject.setFlag(this.flags, 16, this.from_bot_menu);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 32, this.silent);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 128, this.compact);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 256, this.fullscreen);
+        this.flags = flag4;
+        int flag5 = TLObject.setFlag(flag4, 2, this.url != null);
+        this.flags = flag5;
+        int flag6 = TLObject.setFlag(flag5, 8, this.start_param != null);
+        this.flags = flag6;
+        int flag7 = TLObject.setFlag(flag6, 4, this.theme_params != null);
+        this.flags = flag7;
+        int flag8 = TLObject.setFlag(flag7, 1, this.reply_to != null);
+        this.flags = flag8;
+        int flag9 = TLObject.setFlag(flag8, TLObject.FLAG_13, this.send_as != null);
+        this.flags = flag9;
+        outputSerializedData.writeInt32(flag9);
+        this.peer.serializeToStream(outputSerializedData);
+        this.bot.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeString(this.url);
         }
-        throw new IllegalArgumentException(str + " cannot be negative but was: " + i);
+        if (TLObject.hasFlag(this.flags, 8)) {
+            outputSerializedData.writeString(this.start_param);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.theme_params.serializeToStream(outputSerializedData);
+        }
+        outputSerializedData.writeString(this.platform);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.reply_to.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
+            this.send_as.serializeToStream(outputSerializedData);
+        }
     }
 }

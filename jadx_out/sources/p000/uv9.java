@@ -1,70 +1,42 @@
 package p000;
 
-import org.telegram.messenger.MediaController;
+import android.app.Activity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class uv9 implements Runnable {
+public final class uv9 extends ni3 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f74473a;
+    /* renamed from: M0 */
+    public final /* synthetic */ pg3 f76666M0;
 
-    /* renamed from: b */
-    public final /* synthetic */ zv9 f74474b;
+    /* renamed from: N0 */
+    public final /* synthetic */ Activity f76667N0;
 
-    public /* synthetic */ uv9(zv9 zv9Var, byte b) {
-        this.f74473a = b;
-        this.f74474b = zv9Var;
+    /* renamed from: O0 */
+    public final /* synthetic */ xf3 f76668O0;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public uv9(xf3 xf3Var, Activity activity, pg3 pg3Var, int i, int i2, g83 g83Var, boolean z, pg3 pg3Var2, Activity activity2) {
+        super(activity, pg3Var, i, i2, g83Var, z);
+        this.f76668O0 = xf3Var;
+        this.f76666M0 = pg3Var2;
+        this.f76667N0 = activity2;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f74473a;
-        zv9 zv9Var = this.f74474b;
-        switch (b) {
-            case 0:
-                uv9 uv9Var = zv9Var.f91528a0;
-                if (zv9Var.f91544x != null) {
-                    zv9Var.f91530b0 = r1.m17394S() / zv9Var.f91544x.m17396U();
-                    yv9 yv9Var = zv9Var.f91515O;
-                    if (yv9Var != null) {
-                        yv9Var.f21072Dc = (zv9Var.f91544x.m17396U() - zv9Var.f91544x.m17394S()) / 1000;
-                        zv9Var.f91515O.m8640U3();
-                        mw9 seekBarWaveform = zv9Var.f91515O.getSeekBarWaveform();
-                        if (seekBarWaveform != null) {
-                            float f = zv9Var.f91530b0;
-                            seekBarWaveform.f43654J = true;
-                            seekBarWaveform.f43655K = f;
-                            g92 g92Var = seekBarWaveform.f43671n;
-                            if (g92Var != null) {
-                                g92Var.invalidate();
-                            }
-                        }
-                    }
-                    if (zv9Var.f91544x.m17401c0()) {
-                        AbstractC1097nl.m16800r(uv9Var);
-                        AbstractC1097nl.m16744f3(uv9Var, 16L);
-                        break;
-                    }
-                }
-                break;
-            case 1:
-                zv9Var.m32656c();
-                break;
-            case 2:
-                zv9Var.m32655b();
-                break;
-            default:
-                if (zv9Var.f91533d == null) {
-                    AbstractC1097nl.m16739e3(new uv9(zv9Var, (byte) 2));
-                    g92 g92Var2 = zv9Var.f91516P;
-                    if (g92Var2 != null) {
-                        g92Var2.setVisibility(0);
-                        zv9Var.f91516P.invalidate();
-                    }
-                }
-                MediaController.m18040z().m18058J0();
-                break;
+    @Override // p000.s59
+    /* renamed from: f */
+    public final void mo801f() {
+        v38 v38Var;
+        int i = this.f47069F0;
+        super.mo801f();
+        xf3 xf3Var = this.f76668O0;
+        if (!xf3Var.f6631O0 && (v38Var = xf3Var.f6648e0) != null) {
+            v38Var.m1279B0(0);
+            xf3Var.f6631O0 = true;
         }
+        if (mo91b() != 0 || i == 0 || this.f47072H0 > 0) {
+            return;
+        }
+        xf3Var.f6649f0.mo7539e(false, false);
     }
 }

@@ -1,17 +1,17 @@
 package com.google.android.recaptcha.internal;
 
-import p000.bme;
-import p000.cdb;
-import p000.ny5;
+import p000.adh;
+import p000.qdb;
+import p000.x06;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class zzgr {
     private final zzhk zza;
     private final Integer zzb;
     private final String zzc;
     private final long zzd;
-    private final ny5 zze;
+    private final x06 zze;
     private final int zzf;
 
     public zzgr(zzhk zzhkVar, int i, Integer num) {
@@ -19,7 +19,7 @@ public final class zzgr {
         this.zzf = i;
         this.zzb = num;
         int i2 = zzby.zza;
-        this.zze = bme.m3023a(zzgq.zza);
+        this.zze = adh.m619a(zzgq.zza);
         zzd();
         this.zzc = zzvl.zzc(zzvl.zzb(System.currentTimeMillis()));
         zzd();
@@ -27,7 +27,7 @@ public final class zzgr {
     }
 
     private final zzdk zzd() {
-        return (zzdk) ((cdb) this.zze).m3964a();
+        return (zzdk) ((qdb) this.zze).m24675a();
     }
 
     private final zzwk zze(int i) {

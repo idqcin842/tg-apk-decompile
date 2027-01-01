@@ -1,79 +1,61 @@
 package p000;
 
-import org.telegram.tgnet.RequestDelegate;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.p005tl.TL_stars;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class k3c implements RequestDelegate {
+public final class k3c extends zzb {
+    public boolean balance_too_low;
+    public TL_stars.StarsAmount price;
+    public String reject_comment;
+    public boolean rejected;
+    public int schedule_date;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f35766a;
-
-    /* renamed from: b */
-    public final /* synthetic */ t3c f35767b;
-
-    public /* synthetic */ k3c(t3c t3cVar, byte b) {
-        this.f35766a = b;
-        this.f35767b = t3cVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messageActionSuggestedPostApproval";
     }
 
-    @Override // org.telegram.tgnet.RequestDelegate
-    public final void run(final TLObject tLObject, final TLRPC.TL_error tL_error) {
-        byte b = this.f35766a;
-        final byte b2 = 0;
-        final byte b3 = 1;
-        final t3c t3cVar = this.f35767b;
-        switch (b) {
-            case 0:
-                AbstractC1097nl.m16739e3(new Runnable() { // from class: m3c
-                    @Override // java.lang.Runnable
-                    public final void run() {
-                        byte b4 = b2;
-                        TLObject tLObject2 = tLObject;
-                        TLRPC.TL_error tL_error2 = tL_error;
-                        t3c t3cVar2 = t3cVar;
-                        switch (b4) {
-                            case 0:
-                                t3cVar2.m25475p0(tLObject2, tL_error2);
-                                break;
-                            default:
-                                t3cVar2.m25476q0(tLObject2, tL_error2);
-                                break;
-                        }
-                    }
-                });
-                break;
-            case 1:
-                AbstractC1097nl.m16739e3(new n3c(t3cVar, tL_error, b2));
-                break;
-            case 2:
-                AbstractC1097nl.m16739e3(new n3c(t3cVar, tL_error, b3));
-                break;
-            case 3:
-                AbstractC1097nl.m16739e3(new n3c(t3cVar, tL_error, (byte) 2));
-                break;
-            default:
-                t3cVar.getClass();
-                AbstractC1097nl.m16739e3(new Runnable() { // from class: m3c
-                    @Override // java.lang.Runnable
-                    public final void run() {
-                        byte b4 = b3;
-                        TLObject tLObject2 = tLObject;
-                        TLRPC.TL_error tL_error2 = tL_error;
-                        t3c t3cVar2 = t3cVar;
-                        switch (b4) {
-                            case 0:
-                                t3cVar2.m25475p0(tLObject2, tL_error2);
-                                break;
-                            default:
-                                t3cVar2.m25476q0(tLObject2, tL_error2);
-                                break;
-                        }
-                    }
-                });
-                break;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.rejected = TLObject.hasFlag(readInt32, 1);
+        this.balance_too_low = TLObject.hasFlag(this.flags, 2);
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.reject_comment = inputSerializedData.readString(z);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.schedule_date = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.price = TL_stars.StarsAmount.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-293988970);
+        int flag = TLObject.setFlag(this.flags, 1, this.rejected);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.balance_too_low);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 4, this.reject_comment != null);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 16, this.price != null);
+        this.flags = flag4;
+        outputSerializedData.writeInt32(flag4);
+        if (TLObject.hasFlag(this.flags, 4)) {
+            outputSerializedData.writeString(this.reject_comment);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            outputSerializedData.writeInt32(this.schedule_date);
+        }
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.price.serializeToStream(outputSerializedData);
         }
     }
 }

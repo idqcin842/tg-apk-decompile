@@ -1,41 +1,54 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-import java.util.Arrays;
+import android.graphics.Bitmap;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class v64 extends AbstractC0005a4 {
-    public static final Parcelable.Creator<v64> CREATOR = new bgf((byte) 11);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class v64 {
 
     /* renamed from: a */
-    public final String f75319a;
+    public final View f77715a;
 
-    public v64(String str) {
-        vqe.m27774h(str);
-        this.f75319a = str;
+    /* renamed from: b */
+    public final Bitmap f77716b;
+
+    /* renamed from: c */
+    public boolean f77717c;
+
+    /* renamed from: d */
+    public final Paint f77718d = new Paint(2);
+
+    /* renamed from: e */
+    public float f77719e;
+
+    public v64(View view, Bitmap bitmap) {
+        this.f77715a = view;
+        this.f77716b = bitmap;
     }
 
-    public final boolean equals(Object obj) {
-        if (obj instanceof v64) {
-            return this.f75319a.equals(((v64) obj).f75319a);
+    /* renamed from: a */
+    public static v64 m29809a(View view) {
+        if (view.getVisibility() != 0 || view.getAlpha() <= 0.0f) {
+            return null;
         }
-        return false;
-    }
-
-    public final int hashCode() {
-        return Arrays.hashCode(new Object[]{this.f75319a});
-    }
-
-    public final String toString() {
-        return AbstractC1442pw.m22210m(new StringBuilder("FidoAppIdExtension{appid='"), this.f75319a, "'}");
-    }
-
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29782l(parcel, 2, this.f75319a);
-        wse.m29789s(parcel, m29788r);
+        int width = view.getWidth();
+        int height = view.getHeight();
+        if (width <= 0 || height <= 0 || width * height > 4000000) {
+            return null;
+        }
+        try {
+            Bitmap createBitmap = Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888);
+            Canvas canvas = new Canvas(createBitmap);
+            float alpha = view.getAlpha();
+            view.setAlpha(1.0f);
+            view.draw(canvas);
+            view.setAlpha(alpha);
+            return new v64(view, createBitmap);
+        } catch (Throwable unused) {
+            return null;
+        }
     }
 }

@@ -1,15 +1,11 @@
 package p000;
 
-import org.telegram.p006ui.LaunchActivity;
+import java.io.Closeable;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class xx5 implements vgb {
-
-    /* renamed from: a */
-    public final /* synthetic */ LaunchActivity f85253a;
-
-    public xx5(LaunchActivity launchActivity) {
-        this.f85253a = launchActivity;
-    }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public interface xx5 extends Closeable, w16, rt7 {
+    @Override // java.io.Closeable, java.lang.AutoCloseable
+    @sr7(n16.ON_DESTROY)
+    void close();
 }

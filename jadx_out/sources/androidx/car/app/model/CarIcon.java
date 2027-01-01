@@ -3,7 +3,7 @@ package androidx.car.app.model;
 import androidx.core.graphics.drawable.IconCompat;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class CarIcon {
     public static final int TYPE_ALERT = 4;
@@ -36,19 +36,19 @@ public final class CarIcon {
     }
 
     private boolean iconCompatEquals(IconCompat iconCompat) {
-        int m1434i;
+        int m1169i;
         IconCompat iconCompat2 = this.mIcon;
         if (iconCompat2 == null) {
             return iconCompat == null;
         }
-        if (iconCompat == null || (m1434i = iconCompat2.m1434i()) != iconCompat.m1434i()) {
+        if (iconCompat == null || (m1169i = iconCompat2.m1169i()) != iconCompat.m1169i()) {
             return false;
         }
-        if (m1434i == 2) {
-            return Objects.equals(this.mIcon.m1433h(), iconCompat.m1433h()) && this.mIcon.m1432g() == iconCompat.m1432g();
+        if (m1169i == 2) {
+            return Objects.equals(this.mIcon.m1168h(), iconCompat.m1168h()) && this.mIcon.m1167g() == iconCompat.m1167g();
         }
-        if (m1434i == 4) {
-            return Objects.equals(this.mIcon.m1435j(), iconCompat.m1435j());
+        if (m1169i == 4) {
+            return Objects.equals(this.mIcon.m1170j(), iconCompat.m1170j());
         }
         return true;
     }
@@ -58,11 +58,11 @@ public final class CarIcon {
         if (iconCompat == null) {
             return null;
         }
-        int m1434i = iconCompat.m1434i();
-        if (m1434i != 2) {
-            return m1434i == 4 ? this.mIcon.m1435j() : Integer.valueOf(m1434i);
+        int m1169i = iconCompat.m1169i();
+        if (m1169i != 2) {
+            return m1169i == 4 ? this.mIcon.m1170j() : Integer.valueOf(m1169i);
         }
-        return this.mIcon.m1433h() + this.mIcon.m1432g();
+        return this.mIcon.m1168h() + this.mIcon.m1167g();
     }
 
     private static String typeToString(int i) {

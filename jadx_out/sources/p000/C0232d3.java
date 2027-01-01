@@ -5,26 +5,26 @@ import java.util.Collection;
 import java.util.Iterator;
 import java.util.Map;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: d3 */
 /* loaded from: classes.dex */
-public class C0232d3 extends t7a {
+public class C0232d3 extends t8a {
 
     /* renamed from: b */
-    public final Map f11028b;
+    public final Map f10517b;
 
     /* renamed from: c */
-    public final /* synthetic */ ye7 f11029c;
+    public final /* synthetic */ AbstractC1705x2 f10518c;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C0232d3(ye7 ye7Var, Map map) {
+    public C0232d3(AbstractC1705x2 abstractC1705x2, Map map) {
         super((byte) 0);
-        this.f11029c = ye7Var;
+        this.f10518c = abstractC1705x2;
         map.getClass();
-        this.f11028b = map;
+        this.f10517b = map;
     }
 
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    @Override // p000.t8a, java.util.AbstractCollection, java.util.Collection, java.util.Set
     public final void clear() {
         Iterator it = iterator();
         while (true) {
@@ -39,42 +39,42 @@ public class C0232d3 extends t7a {
 
     @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
     public final boolean contains(Object obj) {
-        return this.f11028b.containsKey(obj);
+        return this.f10517b.containsKey(obj);
     }
 
     @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
     public final boolean containsAll(Collection collection) {
-        return this.f11028b.keySet().containsAll(collection);
+        return this.f10517b.keySet().containsAll(collection);
     }
 
     @Override // java.util.AbstractSet, java.util.Collection, java.util.Set
     public final boolean equals(Object obj) {
-        return this == obj || this.f11028b.keySet().equals(obj);
+        return this == obj || this.f10517b.keySet().equals(obj);
     }
 
     @Override // java.util.AbstractSet, java.util.Collection, java.util.Set
     public final int hashCode() {
-        return this.f11028b.keySet().hashCode();
+        return this.f10517b.keySet().hashCode();
     }
 
     @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
     public final boolean isEmpty() {
-        return this.f11028b.isEmpty();
+        return this.f10517b.isEmpty();
     }
 
     @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.Set
     public final Iterator iterator() {
-        return new C0080b3((AbstractSet) this, this.f11028b.entrySet().iterator(), (byte) 1);
+        return new C0080b3((AbstractSet) this, this.f10517b.entrySet().iterator(), (byte) 1);
     }
 
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    @Override // p000.t8a, java.util.AbstractCollection, java.util.Collection, java.util.Set
     public final boolean remove(Object obj) {
         int i;
-        Collection collection = (Collection) this.f11028b.remove(obj);
+        Collection collection = (Collection) this.f10517b.remove(obj);
         if (collection != null) {
             i = collection.size();
             collection.clear();
-            this.f11029c.f86921f -= i;
+            this.f10518c.f84503f -= i;
         } else {
             i = 0;
         }
@@ -83,6 +83,6 @@ public class C0232d3 extends t7a {
 
     @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
     public final int size() {
-        return this.f11028b.size();
+        return this.f10517b.size();
     }
 }

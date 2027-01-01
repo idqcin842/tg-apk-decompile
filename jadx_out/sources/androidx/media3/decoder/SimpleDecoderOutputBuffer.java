@@ -1,34 +1,34 @@
 package androidx.media3.decoder;
 
 import java.nio.ByteBuffer;
-import p000.k53;
-import p000.nt3;
+import p000.jr3;
+import p000.p53;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class SimpleDecoderOutputBuffer extends k53 {
+public final class SimpleDecoderOutputBuffer extends p53 {
 
     /* renamed from: a */
-    public final nt3 f2843a;
+    public final jr3 f2519a;
 
     /* renamed from: b */
-    public ByteBuffer f2844b;
+    public ByteBuffer f2520b;
 
-    public SimpleDecoderOutputBuffer(nt3 nt3Var) {
-        this.f2843a = nt3Var;
+    public SimpleDecoderOutputBuffer(jr3 jr3Var) {
+        this.f2519a = jr3Var;
     }
 
-    @Override // p000.k53, p000.ux0
+    @Override // p000.p53, p000.ly0
     public final void clear() {
         super.clear();
-        ByteBuffer byteBuffer = this.f2844b;
+        ByteBuffer byteBuffer = this.f2520b;
         if (byteBuffer != null) {
             byteBuffer.clear();
         }
     }
 
-    @Override // p000.k53
+    @Override // p000.p53
     public final void release() {
-        this.f2843a.mo1512b(this);
+        this.f2519a.mo1248a(this);
     }
 }

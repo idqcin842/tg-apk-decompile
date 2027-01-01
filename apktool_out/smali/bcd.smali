@@ -1,75 +1,85 @@
 .class public final Lbcd;
-.super Loed;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# static fields
-.field public static final a:Lbcd;
+# instance fields
+.field public peer:Lttb;
 
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 1
-
-    .line 1
-    new-instance v0, Lbcd;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    sput-object v0, Lbcd;->a:Lbcd;
-
-    .line 7
-    .line 8
-    return-void
-.end method
+.field public settings:Lhub;
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 0
+.method public final deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+    .locals 1
 
     .line 1
-    if-ne p1, p0, :cond_0
+    new-instance p0, Lq4d;
 
     .line 2
     .line 3
-    const/4 p0, 0x1
+    const/16 v0, 0x19
 
     .line 4
-    return p0
-
     .line 5
-    :cond_0
-    const/4 p0, 0x0
+    invoke-direct {p0, v0}, Lq4d;-><init>(B)V
 
     .line 6
-    return p0
+    .line 7
+    .line 8
+    invoke-static {p1, p2, p3, p0}, Lorg/telegram/tgnet/TLEnumObject;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZLorg/telegram/tgnet/Vector$TLDeserializer;)Lorg/telegram/tgnet/TLEnumObject;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p0
+
+    .line 12
+    return-object p0
 .end method
 
-.method public final hashCode()I
+.method public final getName()Ljava/lang/String;
     .locals 0
 
     .line 1
-    const p0, 0x79a31aac
-
-    .line 2
-    .line 3
-    .line 4
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 0
-
-    .line 1
-    const-string p0, "Optional.absent()"
+    const-string p0, "account.updateNotifySettings"
 
     .line 2
     .line 3
     return-object p0
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, -0x7b41a46d
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object v0, p0, Lbcd;->peer:Lttb;
+
+    .line 8
+    .line 9
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 10
+    .line 11
+    .line 12
+    iget-object p0, p0, Lbcd;->settings:Lhub;
+
+    .line 13
+    .line 14
+    invoke-virtual {p0, p1}, Lhub;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 15
+    .line 16
+    .line 17
+    return-void
 .end method

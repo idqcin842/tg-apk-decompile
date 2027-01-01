@@ -1,48 +1,32 @@
 package p000;
 
-import android.graphics.Canvas;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public abstract class axc {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class axc extends ywc {
+    public long amount;
+    public String nft_address;
+    public byte[] payload;
 
-    /* renamed from: a */
-    public final int f3897a;
-
-    /* renamed from: b */
-    public final int f3898b;
-
-    /* renamed from: c */
-    public final int f3899c;
-
-    /* renamed from: d */
-    public final int f3900d;
-
-    public axc(int i, int i2, int i3, int i4) {
-        this.f3897a = i;
-        this.f3898b = i2;
-        this.f3899c = i3;
-        this.f3900d = i4;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "fragment.assignUsernameResultWallet";
     }
 
-    /* renamed from: a */
-    public abstract Canvas mo1989a();
-
-    /* renamed from: b */
-    public abstract void mo1990b();
-
-    /* renamed from: c */
-    public abstract void mo1991c(Canvas canvas, float f);
-
-    /* renamed from: d */
-    public abstract void mo1992d();
-
-    /* renamed from: e */
-    public boolean mo1993e() {
-        return true;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.nft_address = inputSerializedData.readString(z);
+        this.payload = inputSerializedData.readByteArray(z);
+        this.amount = inputSerializedData.readInt64(z);
     }
 
-    /* renamed from: f */
-    public void mo1994f() {
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-150084943);
+        outputSerializedData.writeString(this.nft_address);
+        outputSerializedData.writeByteArray(this.payload);
+        outputSerializedData.writeInt64(this.amount);
     }
 }

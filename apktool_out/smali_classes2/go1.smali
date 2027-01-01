@@ -1,17 +1,17 @@
 .class public final Lgo1;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Lvr1;
+.field public final synthetic a:Lpr1;
 
 
 # direct methods
-.method public constructor <init>(Lvr1;)V
+.method public constructor <init>(Lpr1;)V
     .locals 0
 
     .line 1
@@ -20,7 +20,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lgo1;->a:Lvr1;
+    iput-object p1, p0, Lgo1;->a:Lpr1;
 
     .line 5
     .line 6
@@ -33,11 +33,11 @@
     .locals 5
 
     .line 1
-    iget-object p0, p0, Lgo1;->a:Lvr1;
+    iget-object p0, p0, Lgo1;->a:Lpr1;
 
     .line 2
     .line 3
-    iget-object v0, p0, Lvr1;->v5:Lw07;
+    iget-object v0, p0, Lpr1;->A5:Lh27;
 
     .line 4
     .line 5
@@ -45,7 +45,7 @@
 
     .line 6
     .line 7
-    iget-object v1, p0, Lvr1;->n9:La8;
+    iget-object v1, p0, Lpr1;->u9:Ly7;
 
     .line 8
     .line 9
@@ -53,7 +53,7 @@
 
     .line 10
     .line 11
-    iget-object v0, v0, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v0, v0, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 12
     .line 13
@@ -77,11 +77,11 @@
     move-result v1
 
     .line 23
-    iget-object v2, p0, Lvr1;->v5:Lw07;
+    iget-object v2, p0, Lpr1;->A5:Lh27;
 
     .line 24
     .line 25
-    iget-object v2, v2, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v2, v2, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 26
     .line 27
@@ -118,7 +118,7 @@
 
     .line 41
     .line 42
-    invoke-static {v0, v1, v3}, Lnl;->h0(IZZ)Ljava/lang/String;
+    invoke-static {v0, v1, v3}, Lgm;->h0(IZZ)Ljava/lang/String;
 
     .line 43
     .line 44
@@ -157,7 +157,7 @@
 
     .line 59
     .line 60
-    invoke-static {v0, v4, v2}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v4, v2}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 61
     .line 62
@@ -166,7 +166,7 @@
 
     .line 64
     :goto_0
-    iget-object v2, p0, Lvr1;->n9:La8;
+    iget-object v2, p0, Lpr1;->u9:Ly7;
 
     .line 65
     .line 66
@@ -181,12 +181,12 @@
     const/4 v0, 0x0
 
     .line 71
-    const v1, 0x7f0ffb6e
+    const v1, 0x7f0ffb4f
 
     .line 72
     .line 73
     .line 74
-    invoke-static {v0, v0, v1, v3}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, v1, v3}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 75
     .line 76
@@ -194,12 +194,12 @@
     move-result-object v0
 
     .line 78
-    invoke-virtual {v2, v0}, La8;->setSubtext(Ljava/lang/CharSequence;)V
+    invoke-virtual {v2, v0}, Ly7;->setSubtext(Ljava/lang/CharSequence;)V
 
     .line 79
     .line 80
     .line 81
-    iget-object p0, p0, Lvr1;->o9:Lgo1;
+    iget-object p0, p0, Lpr1;->v9:Lgo1;
 
     .line 82
     .line 83
@@ -207,7 +207,7 @@
 
     .line 84
     .line 85
-    invoke-static {p0, v0, v1}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    invoke-static {p0, v0, v1}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 86
     .line 87

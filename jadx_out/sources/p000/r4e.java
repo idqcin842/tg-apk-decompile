@@ -1,60 +1,43 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class r4e {
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class r4e extends AnimatorListenerAdapter {
 
     /* renamed from: a */
-    public static final char[] f62211a = {'0', '1', '2', '3', '4', '5', '6', '7', '8', '9', 'a', 'b', 'c', 'd', 'e', 'f'};
+    public final /* synthetic */ byte f64767a;
 
-    public final boolean equals(Object obj) {
-        boolean z;
-        if (obj instanceof r4e) {
-            byte[] bArr = ((m4e) this).f41165b;
-            int length = bArr.length << 3;
-            byte[] bArr2 = ((m4e) ((r4e) obj)).f41165b;
-            if (length == (bArr2.length << 3)) {
-                if (bArr.length == bArr2.length) {
-                    z = true;
-                    for (int i = 0; i < bArr.length; i++) {
-                        z &= bArr[i] == bArr2[i];
-                    }
-                } else {
-                    z = false;
-                }
-                if (z) {
-                    return true;
-                }
-            }
-        }
-        return false;
+    /* renamed from: b */
+    public final /* synthetic */ int f64768b;
+
+    /* renamed from: c */
+    public final /* synthetic */ t4e f64769c;
+
+    public /* synthetic */ r4e(t4e t4eVar, int i, byte b) {
+        this.f64767a = b;
+        this.f64769c = t4eVar;
+        this.f64768b = i;
     }
 
-    public final int hashCode() {
-        byte[] bArr = ((m4e) this).f41165b;
-        if ((bArr.length << 3) >= 32) {
-            int length = bArr.length;
-            if (length >= 4) {
-                return (bArr[0] & 255) | ((bArr[1] & 255) << 8) | ((bArr[2] & 255) << 16) | ((bArr[3] & 255) << 24);
-            }
-            wdb.m29485b(mze.m16033a("HashCode#asInt() requires >= 4 bytes (it only has %s bytes).", Integer.valueOf(length)));
-            return 0;
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        byte b = this.f64767a;
+        int i = this.f64768b;
+        t4e t4eVar = this.f64769c;
+        switch (b) {
+            case 0:
+                t4eVar.f71212r = 0;
+                t4eVar.setBackgroundColor(i);
+                t4eVar.invalidate();
+                break;
+            default:
+                t4eVar.setBackgroundColor(i);
+                t4eVar.f71212r = 0;
+                t4eVar.invalidate();
+                break;
         }
-        int i = bArr[0] & 255;
-        for (int i2 = 1; i2 < bArr.length; i2++) {
-            i |= (bArr[i2] & 255) << (i2 << 3);
-        }
-        return i;
-    }
-
-    public final String toString() {
-        byte[] bArr = ((m4e) this).f41165b;
-        StringBuilder sb = new StringBuilder(bArr.length << 1);
-        for (byte b : bArr) {
-            char[] cArr = f62211a;
-            sb.append(cArr[(b >> 4) & 15]);
-            sb.append(cArr[b & 15]);
-        }
-        return sb.toString();
     }
 }

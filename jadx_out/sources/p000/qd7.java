@@ -1,42 +1,37 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.util.Arrays;
+import java.util.List;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class qd7 implements zb7 {
+public final class qd7 {
 
     /* renamed from: a */
-    public final long f59559a;
+    public final od7[] f62644a;
 
     /* renamed from: b */
-    public final long f59560b;
+    public final long f62645b;
 
-    /* renamed from: c */
-    public final long f59561c;
-
-    /* renamed from: d */
-    public final long f59562d;
-
-    /* renamed from: e */
-    public final long f59563e;
-
-    public qd7(long j, long j2, long j3, long j4, long j5) {
-        this.f59559a = j;
-        this.f59560b = j2;
-        this.f59561c = j3;
-        this.f59562d = j4;
-        this.f59563e = j5;
+    public qd7(List list) {
+        this((od7[]) list.toArray(new od7[0]));
     }
 
-    @Override // p000.zb7
     /* renamed from: a */
-    public final uj4 mo1141a() {
-        return null;
+    public final qd7 m24666a(od7... od7VarArr) {
+        if (od7VarArr.length == 0) {
+            return this;
+        }
+        String str = jwe.f35409a;
+        od7[] od7VarArr2 = this.f62644a;
+        Object[] copyOf = Arrays.copyOf(od7VarArr2, od7VarArr2.length + od7VarArr.length);
+        System.arraycopy(od7VarArr, 0, copyOf, od7VarArr2.length, od7VarArr.length);
+        return new qd7(this.f62645b, (od7[]) copyOf);
     }
 
-    @Override // p000.zb7
-    /* renamed from: c */
-    public final byte[] mo1143c() {
-        return null;
+    /* renamed from: b */
+    public final qd7 m24667b(qd7 qd7Var) {
+        return qd7Var == null ? this : m24666a(qd7Var.f62644a);
     }
 
     public final boolean equals(Object obj) {
@@ -45,7 +40,7 @@ public final class qd7 implements zb7 {
         }
         if (obj != null && qd7.class == obj.getClass()) {
             qd7 qd7Var = (qd7) obj;
-            if (this.f59559a == qd7Var.f59559a && this.f59560b == qd7Var.f59560b && this.f59561c == qd7Var.f59561c && this.f59562d == qd7Var.f59562d && this.f59563e == qd7Var.f59563e) {
+            if (Arrays.equals(this.f62644a, qd7Var.f62644a) && this.f62645b == qd7Var.f62645b) {
                 return true;
             }
         }
@@ -53,15 +48,23 @@ public final class qd7 implements zb7 {
     }
 
     public final int hashCode() {
-        return qne.m22788b(this.f59563e) + ((qne.m22788b(this.f59562d) + ((qne.m22788b(this.f59561c) + ((qne.m22788b(this.f59560b) + ((qne.m22788b(this.f59559a) + 527) * 31)) * 31)) * 31)) * 31);
+        return ydh.m32854b(this.f62645b) + (Arrays.hashCode(this.f62644a) * 31);
     }
 
     public final String toString() {
-        return "Motion photo metadata: photoStartPosition=" + this.f59559a + ", photoSize=" + this.f59560b + ", photoPresentationTimestampUs=" + this.f59561c + ", videoStartPosition=" + this.f59562d + ", videoSize=" + this.f59563e;
+        StringBuilder sb = new StringBuilder("entries=");
+        sb.append(Arrays.toString(this.f62644a));
+        long j = this.f62645b;
+        sb.append(j == -9223372036854775807L ? "" : fk6.m7174n(j, ", presentationTimeUs="));
+        return sb.toString();
     }
 
-    @Override // p000.zb7
-    /* renamed from: b */
-    public final void mo1142b(ip6 ip6Var) {
+    public qd7(long j, od7... od7VarArr) {
+        this.f62645b = j;
+        this.f62644a = od7VarArr;
+    }
+
+    public qd7(od7... od7VarArr) {
+        this(-9223372036854775807L, od7VarArr);
     }
 }

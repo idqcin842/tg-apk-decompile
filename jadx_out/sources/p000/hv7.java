@@ -1,355 +1,446 @@
 package p000;
 
-import android.graphics.Bitmap;
-import android.graphics.Color;
-import android.util.SparseBooleanArray;
-import java.util.ArrayList;
+import android.content.Context;
+import android.graphics.PorterDuff;
+import android.graphics.PorterDuffColorFilter;
+import android.graphics.RectF;
+import android.view.View;
+import android.widget.FrameLayout;
+import android.widget.ImageView;
 import java.util.Arrays;
 import java.util.Iterator;
-import java.util.PriorityQueue;
-import java.util.concurrent.TimeoutException;
+import java.util.List;
+import org.telegram.messenger.web.R;
 import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class hv7 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class hv7 extends FrameLayout implements tm7 {
+
+    /* renamed from: x */
+    public static final List f28332x = Arrays.asList(new ev7(0, 1, 20, 0), new ev7(0, 2, 20, 40), new ev7(1, 0, 0, 20), new ev7(1, 2, 60, 40), new ev7(2, 0, 40, 20), new ev7(2, 1, 40, 60));
 
     /* renamed from: a */
-    public final /* synthetic */ byte f28188a = 1;
+    public int f28333a;
 
     /* renamed from: b */
-    public byte f28189b;
+    public final x09 f28334b;
 
     /* renamed from: c */
-    public final Object f28190c;
+    public final ImageView f28335c;
 
     /* renamed from: d */
-    public final Object f28191d;
+    public final ImageView f28336d;
 
     /* renamed from: e */
-    public final Object f28192e;
+    public final View f28337e;
 
-    public hv7(Bitmap bitmap) {
-        ArrayList arrayList = new ArrayList();
-        this.f28191d = arrayList;
-        this.f28189b = (byte) 16;
-        ArrayList arrayList2 = new ArrayList();
-        this.f28192e = arrayList2;
-        if (bitmap.isRecycled()) {
-            ix5.m12226k("Bitmap is not valid");
-            throw null;
-        }
-        arrayList2.add(ivc.f31351f);
-        this.f28190c = bitmap;
-        arrayList.add(cgb.f8427d);
-        arrayList.add(cgb.f8428e);
-        arrayList.add(cgb.f8429f);
-        arrayList.add(cgb.f8430g);
-        arrayList.add(cgb.f8431h);
-        arrayList.add(cgb.f8432i);
+    /* renamed from: f */
+    public final gv7 f28338f;
+
+    /* renamed from: h */
+    public fv7 f28339h;
+
+    /* renamed from: n */
+    public int f28340n;
+
+    /* renamed from: r */
+    public int f28341r;
+
+    /* renamed from: s */
+    public int f28342s;
+
+    /* renamed from: w */
+    public String f28343w;
+
+    public hv7(Context context) {
+        super(context);
+        final byte b = 0;
+        this.f28333a = 0;
+        setWillNotDraw(false);
+        View view = new View(context);
+        this.f28337e = view;
+        view.setOnClickListener(new View.OnClickListener(this) { // from class: dv7
+
+            /* renamed from: b */
+            public final /* synthetic */ hv7 f13452b;
+
+            {
+                this.f13452b = this;
+            }
+
+            @Override // android.view.View.OnClickListener
+            public final void onClick(View view2) {
+                byte b2 = b;
+                hv7 hv7Var = this.f13452b;
+                switch (b2) {
+                    case 0:
+                        hv7Var.f28339h.mo7475a();
+                        break;
+                    case 1:
+                        hv7Var.m11192d((hv7Var.f28333a + 1) % 3, true);
+                        break;
+                    case 2:
+                        hv7Var.f28339h.mo7476b();
+                        break;
+                    case 3:
+                        hv7Var.f28339h.mo7478t();
+                        break;
+                    default:
+                        hv7Var.f28339h.mo7474D();
+                        break;
+                }
+            }
+        });
+        addView(view, zch.m33988d(24, 24.0f, 48, 0.0f, 0.0f, 16.0f, 0.0f));
+        x09 x09Var = new x09(context);
+        this.f28334b = x09Var;
+        x09Var.m31483f(R.raw.photo_text_allign, 24, 24, null);
+        u09 animatedDrawable = x09Var.getAnimatedDrawable();
+        final byte b2 = 1;
+        animatedDrawable.f73938h = true;
+        animatedDrawable.m28423L(20);
+        animatedDrawable.m28420I(20);
+        PorterDuff.Mode mode = PorterDuff.Mode.SRC_IN;
+        x09Var.setColorFilter(new PorterDuffColorFilter(-1, mode));
+        x09Var.setOnClickListener(new View.OnClickListener(this) { // from class: dv7
+
+            /* renamed from: b */
+            public final /* synthetic */ hv7 f13452b;
+
+            {
+                this.f13452b = this;
+            }
+
+            @Override // android.view.View.OnClickListener
+            public final void onClick(View view2) {
+                byte b22 = b2;
+                hv7 hv7Var = this.f13452b;
+                switch (b22) {
+                    case 0:
+                        hv7Var.f28339h.mo7475a();
+                        break;
+                    case 1:
+                        hv7Var.m11192d((hv7Var.f28333a + 1) % 3, true);
+                        break;
+                    case 2:
+                        hv7Var.f28339h.mo7476b();
+                        break;
+                    case 3:
+                        hv7Var.f28339h.mo7478t();
+                        break;
+                    default:
+                        hv7Var.f28339h.mo7474D();
+                        break;
+                }
+            }
+        });
+        x09Var.setPadding(AbstractC0361gm.m8796M(2.0f), AbstractC0361gm.m8796M(2.0f), AbstractC0361gm.m8796M(2.0f), AbstractC0361gm.m8796M(2.0f));
+        addView(x09Var, zch.m33988d(28, 28.0f, 16, 0.0f, 0.0f, 16.0f, 0.0f));
+        ImageView imageView = new ImageView(context);
+        this.f28335c = imageView;
+        imageView.setImageResource(R.drawable.msg_text_outlined);
+        imageView.setPadding(AbstractC0361gm.m8796M(1.0f), AbstractC0361gm.m8796M(1.0f), AbstractC0361gm.m8796M(1.0f), AbstractC0361gm.m8796M(1.0f));
+        final byte b3 = 2;
+        imageView.setOnClickListener(new View.OnClickListener(this) { // from class: dv7
+
+            /* renamed from: b */
+            public final /* synthetic */ hv7 f13452b;
+
+            {
+                this.f13452b = this;
+            }
+
+            @Override // android.view.View.OnClickListener
+            public final void onClick(View view2) {
+                byte b22 = b3;
+                hv7 hv7Var = this.f13452b;
+                switch (b22) {
+                    case 0:
+                        hv7Var.f28339h.mo7475a();
+                        break;
+                    case 1:
+                        hv7Var.m11192d((hv7Var.f28333a + 1) % 3, true);
+                        break;
+                    case 2:
+                        hv7Var.f28339h.mo7476b();
+                        break;
+                    case 3:
+                        hv7Var.f28339h.mo7478t();
+                        break;
+                    default:
+                        hv7Var.f28339h.mo7474D();
+                        break;
+                }
+            }
+        });
+        addView(imageView, zch.m33988d(28, 28.0f, 16, 0.0f, 0.0f, 16.0f, 0.0f));
+        ImageView imageView2 = new ImageView(context);
+        this.f28336d = imageView2;
+        imageView2.setImageResource(R.drawable.msg_add);
+        imageView2.setColorFilter(new PorterDuffColorFilter(-1, mode));
+        imageView2.setBackground(w7e.m30844d0(1090519039, 1, -1));
+        final byte b4 = 3;
+        imageView2.setOnClickListener(new View.OnClickListener(this) { // from class: dv7
+
+            /* renamed from: b */
+            public final /* synthetic */ hv7 f13452b;
+
+            {
+                this.f13452b = this;
+            }
+
+            @Override // android.view.View.OnClickListener
+            public final void onClick(View view2) {
+                byte b22 = b4;
+                hv7 hv7Var = this.f13452b;
+                switch (b22) {
+                    case 0:
+                        hv7Var.f28339h.mo7475a();
+                        break;
+                    case 1:
+                        hv7Var.m11192d((hv7Var.f28333a + 1) % 3, true);
+                        break;
+                    case 2:
+                        hv7Var.f28339h.mo7476b();
+                        break;
+                    case 3:
+                        hv7Var.f28339h.mo7478t();
+                        break;
+                    default:
+                        hv7Var.f28339h.mo7474D();
+                        break;
+                }
+            }
+        });
+        imageView2.setPadding(AbstractC0361gm.m8796M(2.0f), AbstractC0361gm.m8796M(2.0f), AbstractC0361gm.m8796M(2.0f), AbstractC0361gm.m8796M(2.0f));
+        addView(imageView2, zch.m33988d(28, 28.0f, 16, 0.0f, 0.0f, 16.0f, 0.0f));
+        gv7 gv7Var = new gv7(context);
+        this.f28338f = gv7Var;
+        gv7Var.setCurrent(true);
+        final byte b5 = 4;
+        gv7Var.setOnClickListener(new View.OnClickListener(this) { // from class: dv7
+
+            /* renamed from: b */
+            public final /* synthetic */ hv7 f13452b;
+
+            {
+                this.f13452b = this;
+            }
+
+            @Override // android.view.View.OnClickListener
+            public final void onClick(View view2) {
+                byte b22 = b5;
+                hv7 hv7Var = this.f13452b;
+                switch (b22) {
+                    case 0:
+                        hv7Var.f28339h.mo7475a();
+                        break;
+                    case 1:
+                        hv7Var.m11192d((hv7Var.f28333a + 1) % 3, true);
+                        break;
+                    case 2:
+                        hv7Var.f28339h.mo7476b();
+                        break;
+                    case 3:
+                        hv7Var.f28339h.mo7478t();
+                        break;
+                    default:
+                        hv7Var.f28339h.mo7474D();
+                        break;
+                }
+            }
+        });
+        addView(gv7Var, zch.m34000p(-2, -2, 0.0f, 21));
     }
 
     /* renamed from: a */
-    public final ivc m11134a() {
-        int i;
-        char c;
-        jj2 jj2Var;
-        ArrayList arrayList;
-        ivc ivcVar;
-        int i2;
-        ArrayList arrayList2 = (ArrayList) this.f28192e;
-        Bitmap bitmap = (Bitmap) this.f28190c;
-        int height = bitmap.getHeight() * bitmap.getWidth();
-        double sqrt = height > 12544 ? Math.sqrt(12544.0d / height) : -1.0d;
-        Bitmap createScaledBitmap = sqrt <= 0.0d ? bitmap : Bitmap.createScaledBitmap(bitmap, (int) Math.ceil(bitmap.getWidth() * sqrt), (int) Math.ceil(bitmap.getHeight() * sqrt), false);
-        int width = createScaledBitmap.getWidth();
-        int height2 = createScaledBitmap.getHeight();
-        int[] iArr = new int[width * height2];
-        createScaledBitmap.getPixels(iArr, 0, width, 0, 0, width, height2);
-        byte b = this.f28189b;
-        gv7[] gv7VarArr = arrayList2.isEmpty() ? null : (gv7[]) arrayList2.toArray(new gv7[arrayList2.size()]);
-        kj2 kj2Var = new kj2();
-        kj2Var.f36954e = new float[3];
-        kj2Var.f36953d = gv7VarArr;
-        int[] iArr2 = new int[32768];
-        kj2Var.f36951b = iArr2;
-        int i3 = 0;
-        while (true) {
-            i = 1;
-            if (i3 >= iArr.length) {
-                break;
-            }
-            int i4 = iArr[i3];
-            int m14108n = (kj2.m14108n(Color.red(i4), 8, 5) << 10) | (kj2.m14108n(Color.green(i4), 8, 5) << 5) | kj2.m14108n(Color.blue(i4), 8, 5);
-            iArr[i3] = m14108n;
-            iArr2[m14108n] = iArr2[m14108n] + 1;
-            i3++;
+    public final void m11189a(int i) {
+        if (i == 0) {
+            i = R.drawable.msg_add;
         }
-        int i5 = 0;
-        int i6 = 0;
-        while (i5 < 32768) {
-            if (iArr2[i5] > 0) {
-                int rgb = Color.rgb(kj2.m14108n((i5 >> 10) & 31, 5, 8), kj2.m14108n((i5 >> 5) & 31, 5, 8), kj2.m14108n(i5 & 31, 5, 8));
-                float[] fArr = (float[]) kj2Var.f36954e;
-                i2 = i;
-                fk2.m7626c(Color.red(rgb), Color.green(rgb), Color.blue(rgb), fArr);
-                if (kj2Var.m14128z(fArr)) {
-                    iArr2[i5] = 0;
-                }
-            } else {
-                i2 = i;
-            }
-            if (iArr2[i5] > 0) {
-                i6++;
-            }
-            i5++;
-            i = i2;
+        if (this.f28342s != i) {
+            this.f28342s = i;
+            AbstractC0361gm.m8820Q3(this.f28336d, i);
         }
-        int i7 = i;
-        int[] iArr3 = new int[i6];
-        kj2Var.f36950a = iArr3;
-        int i8 = 0;
-        for (int i9 = 0; i9 < 32768; i9++) {
-            if (iArr2[i9] > 0) {
-                iArr3[i8] = i9;
-                i8++;
-            }
-        }
-        if (i6 <= b) {
-            kj2Var.f36952c = new ArrayList();
-            for (int i10 = 0; i10 < i6; i10++) {
-                int i11 = iArr3[i10];
-                ((ArrayList) kj2Var.f36952c).add(new iv7(Color.rgb(kj2.m14108n((i11 >> 10) & 31, 5, 8), kj2.m14108n((i11 >> 5) & 31, 5, 8), kj2.m14108n(i11 & 31, 5, 8)), iArr2[i11]));
-            }
-            c = 2;
-        } else {
-            c = 2;
-            PriorityQueue priorityQueue = new PriorityQueue(b, kj2.f36949f);
-            priorityQueue.offer(new jj2(kj2Var, 0, ((int[]) kj2Var.f36950a).length - 1));
-            while (priorityQueue.size() < b && (jj2Var = (jj2) priorityQueue.poll()) != null) {
-                int i12 = jj2Var.f34305b;
-                int i13 = jj2Var.f34304a;
-                int i14 = i7;
-                if ((i12 + 1) - i13 <= i14) {
-                    break;
-                }
-                kj2 kj2Var2 = jj2Var.f34313j;
-                if ((i12 + 1) - i13 <= i14) {
-                    wdb.m29485b("Can not split a box with only 1 color");
-                    throw null;
-                }
-                int i15 = jj2Var.f34308e - jj2Var.f34307d;
-                int i16 = jj2Var.f34310g - jj2Var.f34309f;
-                int i17 = jj2Var.f34312i - jj2Var.f34311h;
-                int i18 = (i15 < i16 || i15 < i17) ? (i16 < i15 || i16 < i17) ? -1 : -2 : -3;
-                int[] iArr4 = (int[]) kj2Var2.f36950a;
-                int[] iArr5 = (int[]) kj2Var2.f36951b;
-                kj2.m14107m(i18, i13, i12, iArr4);
-                Arrays.sort(iArr4, i13, jj2Var.f34305b + 1);
-                kj2.m14107m(i18, i13, jj2Var.f34305b, iArr4);
-                int i19 = jj2Var.f34306c / 2;
-                int i20 = i13;
-                int i21 = 0;
-                while (true) {
-                    int i22 = jj2Var.f34305b;
-                    if (i20 > i22) {
-                        break;
-                    }
-                    i21 += iArr5[iArr4[i20]];
-                    if (i21 >= i19) {
-                        i13 = Math.min(i22 - 1, i20);
-                        break;
-                    }
-                    i20++;
-                }
-                jj2 jj2Var2 = new jj2(kj2Var2, i13 + 1, jj2Var.f34305b);
-                jj2Var.f34305b = i13;
-                jj2Var.m13369a();
-                priorityQueue.offer(jj2Var2);
-                priorityQueue.offer(jj2Var);
-                i7 = 1;
-            }
-            ArrayList arrayList3 = new ArrayList(priorityQueue.size());
-            Iterator it = priorityQueue.iterator();
-            while (it.hasNext()) {
-                jj2 jj2Var3 = (jj2) it.next();
-                kj2 kj2Var3 = jj2Var3.f34313j;
-                int[] iArr6 = (int[]) kj2Var3.f36950a;
-                int[] iArr7 = (int[]) kj2Var3.f36951b;
-                int i23 = 0;
-                int i24 = 0;
-                int i25 = 0;
-                int i26 = 0;
-                for (int i27 = jj2Var3.f34304a; i27 <= jj2Var3.f34305b; i27++) {
-                    int i28 = iArr6[i27];
-                    int i29 = iArr7[i28];
-                    i24 += i29;
-                    i23 = (((i28 >> 10) & 31) * i29) + i23;
-                    i25 = (((i28 >> 5) & 31) * i29) + i25;
-                    i26 = (i29 * (i28 & 31)) + i26;
-                }
-                float f = i24;
-                iv7 iv7Var = new iv7(Color.rgb(kj2.m14108n(Math.round(i23 / f), 5, 8), kj2.m14108n(Math.round(i25 / f), 5, 8), kj2.m14108n(Math.round(i26 / f), 5, 8)), i24);
-                if (!kj2Var.m14128z(iv7Var.m12170b())) {
-                    arrayList3.add(iv7Var);
-                }
-            }
-            kj2Var.f36952c = arrayList3;
-        }
-        if (createScaledBitmap != bitmap) {
-            createScaledBitmap.recycle();
-        }
-        ArrayList arrayList4 = (ArrayList) kj2Var.f36952c;
-        ArrayList arrayList5 = (ArrayList) this.f28191d;
-        ivc ivcVar2 = new ivc();
-        ivcVar2.f31352a = arrayList4;
-        ivcVar2.f31354c = new SparseBooleanArray();
-        ivcVar2.f31353b = new C0257dt(0);
-        int size = arrayList4.size();
-        int i30 = TLObject.FLAG_31;
-        iv7 iv7Var2 = null;
-        for (int i31 = 0; i31 < size; i31++) {
-            iv7 iv7Var3 = (iv7) arrayList4.get(i31);
-            int i32 = iv7Var3.f31331e;
-            if (i32 > i30) {
-                iv7Var2 = iv7Var3;
-                i30 = i32;
-            }
-        }
-        ivcVar2.f31355d = iv7Var2;
-        SparseBooleanArray sparseBooleanArray = (SparseBooleanArray) ivcVar2.f31354c;
-        int size2 = arrayList5.size();
-        int i33 = 0;
-        while (i33 < size2) {
-            cgb cgbVar = (cgb) arrayList5.get(i33);
-            float[] fArr2 = cgbVar.f8435c;
-            float[] fArr3 = cgbVar.f8433a;
-            float f2 = 0.0f;
-            float f3 = 0.0f;
-            for (float f4 : fArr2) {
-                if (f4 > 0.0f) {
-                    f3 += f4;
-                }
-            }
-            if (f3 != 0.0f) {
-                int length = fArr2.length;
-                for (int i34 = 0; i34 < length; i34++) {
-                    float f5 = fArr2[i34];
-                    if (f5 > 0.0f) {
-                        fArr2[i34] = f5 / f3;
-                    }
-                }
-            }
-            C0257dt c0257dt = (C0257dt) ivcVar2.f31353b;
-            ArrayList arrayList6 = (ArrayList) ivcVar2.f31352a;
-            int size3 = arrayList6.size();
-            float f6 = 0.0f;
-            iv7 iv7Var4 = null;
-            int i35 = 0;
-            while (i35 < size3) {
-                iv7 iv7Var5 = (iv7) arrayList6.get(i35);
-                float[] m12170b = iv7Var5.m12170b();
-                float f7 = m12170b[1];
-                float f8 = f2;
-                float[] fArr4 = cgbVar.f8434b;
-                if (f7 >= fArr3[0] && f7 <= fArr3[c]) {
-                    float f9 = m12170b[c];
-                    if (f9 >= fArr4[0] && f9 <= fArr4[c] && !sparseBooleanArray.get(iv7Var5.f31330d)) {
-                        float[] m12170b2 = iv7Var5.m12170b();
-                        arrayList = arrayList5;
-                        iv7 iv7Var6 = (iv7) ivcVar2.f31355d;
-                        int i36 = iv7Var6 != null ? iv7Var6.f31331e : 1;
-                        ivcVar = ivcVar2;
-                        float[] fArr5 = cgbVar.f8435c;
-                        float f10 = fArr5[0];
-                        float abs = f10 > f8 ? (1.0f - Math.abs(m12170b2[1] - fArr3[1])) * f10 : f8;
-                        float f11 = fArr5[1];
-                        float abs2 = f11 > f8 ? (1.0f - Math.abs(m12170b2[c] - fArr4[1])) * f11 : f8;
-                        float f12 = fArr5[c];
-                        float f13 = abs + abs2 + (f12 > f8 ? (iv7Var5.f31331e / i36) * f12 : f8);
-                        if (iv7Var4 == null || f13 > f6) {
-                            iv7Var4 = iv7Var5;
-                            f6 = f13;
-                        }
-                        i35++;
-                        f2 = f8;
-                        arrayList5 = arrayList;
-                        ivcVar2 = ivcVar;
-                    }
-                }
-                arrayList = arrayList5;
-                ivcVar = ivcVar2;
-                i35++;
-                f2 = f8;
-                arrayList5 = arrayList;
-                ivcVar2 = ivcVar;
-            }
-            ArrayList arrayList7 = arrayList5;
-            ivc ivcVar3 = ivcVar2;
-            if (iv7Var4 != null) {
-                sparseBooleanArray.append(iv7Var4.f31330d, true);
-            }
-            c0257dt.put(cgbVar, iv7Var4);
-            i33++;
-            arrayList5 = arrayList7;
-            ivcVar2 = ivcVar3;
-        }
-        ivc ivcVar4 = ivcVar2;
-        sparseBooleanArray.clear();
-        return ivcVar4;
     }
 
     /* renamed from: b */
-    public final void m11135b(Throwable th) {
-        boolean z = th instanceof TimeoutException;
-        hjd hjdVar = (hjd) this.f28192e;
-        if (z) {
-            hjdVar.m10672w(zk7.f90748l1, 28, hkd.f27353n);
-            uhd.m26591i("BillingClientTesting", "Asynchronous call to Billing Override Service timed out.", th);
-        } else {
-            hjdVar.m10672w(95, 28, hkd.f27353n);
-            uhd.m26591i("BillingClientTesting", "An error occurred while retrieving billing override.", th);
-        }
-        ((Runnable) this.f28191d).run();
+    public final void m11190b(RectF rectF) {
+        gv7 gv7Var = this.f28338f;
+        rectF.set(AbstractC0361gm.m8796M(8.0f) + gv7Var.getLeft(), gv7Var.getTop(), AbstractC0361gm.m8796M(8.0f) + gv7Var.getRight(), gv7Var.getBottom());
     }
 
-    public final String toString() {
-        switch (this.f28188a) {
-            case 1:
-                int[] iArr = (int[]) this.f28190c;
-                StringBuilder sb = new StringBuilder("sim{status=");
-                sb.append((int) this.f28189b);
-                sb.append(", subs=[");
-                for (int i = 0; i < iArr.length; i++) {
-                    if (i > 0) {
-                        sb.append(',');
-                    }
-                    sb.append(iArr[i]);
-                    sb.append(':');
-                    sb.append(((String[]) this.f28191d)[i]);
+    /* renamed from: c */
+    public final void m11191c(View view) {
+        if (view.getVisibility() != 8) {
+            FrameLayout.LayoutParams layoutParams = (FrameLayout.LayoutParams) view.getLayoutParams();
+            int i = this.f28341r + layoutParams.leftMargin;
+            this.f28341r = i;
+            view.layout(i, (getMeasuredHeight() - layoutParams.height) / 2, this.f28341r + layoutParams.width, (getMeasuredHeight() + layoutParams.height) / 2);
+            this.f28341r = layoutParams.width + layoutParams.rightMargin + this.f28341r;
+        }
+    }
+
+    /* renamed from: d */
+    public final void m11192d(int i, boolean z) {
+        int i2 = this.f28333a;
+        this.f28333a = i;
+        List list = f28332x;
+        x09 x09Var = this.f28334b;
+        if (i2 == i) {
+            u09 animatedDrawable = x09Var.getAnimatedDrawable();
+            ev7 ev7Var = (ev7) list.get(0);
+            Iterator it = list.iterator();
+            while (true) {
+                if (!it.hasNext()) {
+                    break;
                 }
-                sb.append("], carrier=");
-                sb.append((String) this.f28192e);
-                sb.append('}');
-                return sb.toString();
-            default:
-                return super.toString();
+                ev7 ev7Var2 = (ev7) it.next();
+                if (this.f28333a == ev7Var2.f16470b) {
+                    ev7Var = ev7Var2;
+                    break;
+                }
+            }
+            animatedDrawable.m28420I(ev7Var.f16472d);
+            animatedDrawable.m28423L(ev7Var.f16472d);
+            if (z) {
+                this.f28339h.mo7477c(i);
+                return;
+            }
+            return;
+        }
+        ev7 ev7Var3 = (ev7) list.get(0);
+        Iterator it2 = list.iterator();
+        while (true) {
+            if (!it2.hasNext()) {
+                break;
+            }
+            ev7 ev7Var4 = (ev7) it2.next();
+            if (i2 == ev7Var4.f16469a && this.f28333a == ev7Var4.f16470b) {
+                ev7Var3 = ev7Var4;
+                break;
+            }
+        }
+        u09 animatedDrawable2 = x09Var.getAnimatedDrawable();
+        animatedDrawable2.m28420I(ev7Var3.f16471c);
+        animatedDrawable2.m28423L(ev7Var3.f16472d);
+        animatedDrawable2.start();
+        if (z) {
+            this.f28339h.mo7477c(i);
         }
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    public hv7(int i, String str, int[] iArr, String[] strArr) {
-        this.f28189b = i;
-        this.f28190c = iArr;
-        this.f28191d = strArr;
-        this.f28192e = str;
+    @Override // p000.tm7
+    public final void didReceivedNotification(int i, int i2, Object... objArr) {
+        String str;
+        if (i != xm7.f86560L5 || (str = this.f28343w) == null) {
+            return;
+        }
+        setTypeface(str);
+        this.f28343w = null;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    public hv7(hjd hjdVar, int i, zq2 zq2Var, Runnable runnable) {
-        this.f28189b = i;
-        this.f28190c = zq2Var;
-        this.f28191d = runnable;
-        this.f28192e = hjdVar;
+    /* renamed from: e */
+    public final void m11193e(int i, boolean z) {
+        if (this.f28340n == i) {
+            return;
+        }
+        this.f28340n = i;
+        int i2 = i != 1 ? i != 2 ? i != 3 ? R.drawable.msg_photo_text_framed : R.drawable.msg_photo_text_regular : R.drawable.msg_photo_text_framed3 : R.drawable.msg_photo_text_framed2;
+        ImageView imageView = this.f28335c;
+        if (z) {
+            AbstractC0361gm.m8820Q3(imageView, i2);
+        } else {
+            imageView.setImageResource(i2);
+        }
+    }
+
+    public View getColorClickableView() {
+        return this.f28337e;
+    }
+
+    public ew1 getEmojiButton() {
+        return null;
+    }
+
+    public gv7 getTypefaceCell() {
+        return this.f28338f;
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public final void onAttachedToWindow() {
+        super.onAttachedToWindow();
+        xm7.m32091e().m32095b(this, xm7.f86560L5);
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public final void onDetachedFromWindow() {
+        super.onDetachedFromWindow();
+        xm7.m32091e().m32104n(this, xm7.f86560L5);
+    }
+
+    @Override // android.widget.FrameLayout, android.view.ViewGroup, android.view.View
+    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
+        this.f28341r = getPaddingLeft();
+        m11191c(this.f28337e);
+        m11191c(this.f28334b);
+        m11191c(this.f28335c);
+        m11191c(this.f28336d);
+        int measuredWidth = getMeasuredWidth() - getPaddingRight();
+        gv7 gv7Var = this.f28338f;
+        gv7Var.layout(measuredWidth - gv7Var.getMeasuredWidth(), (getMeasuredHeight() - gv7Var.getMeasuredHeight()) / 2, getMeasuredWidth() - getPaddingRight(), (gv7Var.getMeasuredHeight() + getMeasuredHeight()) / 2);
+    }
+
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        int size = View.MeasureSpec.getSize(i);
+        int size2 = View.MeasureSpec.getSize(i2);
+        int paddingLeft = (size - getPaddingLeft()) - getPaddingRight();
+        for (int i3 = 0; i3 < getChildCount(); i3++) {
+            View childAt = getChildAt(i3);
+            gv7 gv7Var = this.f28338f;
+            if (childAt == gv7Var) {
+                gv7Var.measure(View.MeasureSpec.makeMeasureSpec(paddingLeft, TLObject.FLAG_31), View.MeasureSpec.makeMeasureSpec(size2, TLObject.FLAG_31));
+            } else {
+                FrameLayout.LayoutParams layoutParams = (FrameLayout.LayoutParams) childAt.getLayoutParams();
+                childAt.measure(View.MeasureSpec.makeMeasureSpec(layoutParams.width, TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(layoutParams.height, TLObject.FLAG_30));
+                paddingLeft -= (childAt.getMeasuredWidth() + layoutParams.leftMargin) + layoutParams.rightMargin;
+            }
+        }
+        setMeasuredDimension(size, size2);
+    }
+
+    public void setAlignment(int i) {
+        m11192d(i, false);
+    }
+
+    public void setDelegate(fv7 fv7Var) {
+        this.f28339h = fv7Var;
+    }
+
+    public void setOutlineType(int i) {
+        m11193e(i, false);
+    }
+
+    public void setTypeface(String str) {
+        this.f28343w = str;
+        gv7 gv7Var = this.f28338f;
+        if (gv7Var != null) {
+            for (qv7 qv7Var : qv7.m25152a()) {
+                if (qv7Var.f64029a.equals(str)) {
+                    gv7Var.setTypeface(qv7Var.m25156b());
+                    String str2 = qv7Var.f64031c;
+                    if (str2 == null) {
+                        str2 = x96.m31734N0(qv7Var.f64030b);
+                    }
+                    gv7Var.setText(str2);
+                    return;
+                }
+            }
+        }
+    }
+
+    public void setTypefaceListView(sv7 sv7Var) {
     }
 }

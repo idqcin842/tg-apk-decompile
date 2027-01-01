@@ -2,35 +2,35 @@ package org.scilab.forge.jlatexmath;
 
 import ru.noties.jlatexmath.awt.Font;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class Char {
 
     /* renamed from: c */
-    private final char f49761c;
+    private final char f51622c;
     private final Font font;
     private final int fontCode;
 
     /* renamed from: m */
-    private final Metrics f49762m;
+    private final Metrics f51623m;
 
     public Char(char c, Font font, int i, Metrics metrics) {
         this.font = font;
         this.fontCode = i;
-        this.f49761c = c;
-        this.f49762m = metrics;
+        this.f51622c = c;
+        this.f51623m = metrics;
     }
 
     public char getChar() {
-        return this.f49761c;
+        return this.f51622c;
     }
 
     public CharFont getCharFont() {
-        return new CharFont(this.f49761c, this.fontCode);
+        return new CharFont(this.f51622c, this.fontCode);
     }
 
     public float getDepth() {
-        return this.f49762m.getDepth();
+        return this.f51623m.getDepth();
     }
 
     public Font getFont() {
@@ -42,18 +42,18 @@ public class Char {
     }
 
     public float getHeight() {
-        return this.f49762m.getHeight();
+        return this.f51623m.getHeight();
     }
 
     public float getItalic() {
-        return this.f49762m.getItalic();
+        return this.f51623m.getItalic();
     }
 
     public Metrics getMetrics() {
-        return this.f49762m;
+        return this.f51623m;
     }
 
     public float getWidth() {
-        return this.f49762m.getWidth();
+        return this.f51623m.getWidth();
     }
 }

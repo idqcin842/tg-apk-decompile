@@ -1,97 +1,105 @@
 package p000;
 
-import java.util.concurrent.atomic.AtomicIntegerFieldUpdater;
-import sun.misc.Unsafe;
+import android.window.BackEvent;
+import android.window.OnBackAnimationCallback;
+import org.telegram.p006ui.ActionBar.ActionBarLayout;
+import org.telegram.p006ui.LaunchActivity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class r06 extends zu2 implements j93 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class r06 implements OnBackAnimationCallback {
 
-    /* renamed from: n */
-    public static final /* synthetic */ AtomicIntegerFieldUpdater f61794n = AtomicIntegerFieldUpdater.newUpdater(r06.class, "runningWorkers$volatile");
-
-    /* renamed from: r */
-    public static final /* synthetic */ long f61795r = AbstractC1556sx.f67886a.objectFieldOffset(r06.class.getDeclaredField("runningWorkers$volatile"));
-
-    /* renamed from: c */
-    public final /* synthetic */ j93 f61796c;
-
-    /* renamed from: d */
-    public final zu2 f61797d;
+    /* renamed from: b */
+    public boolean f64404b;
 
     /* renamed from: e */
-    public final int f61798e;
+    public boolean f64407e;
 
     /* renamed from: f */
-    public final aa6 f61799f;
+    public final /* synthetic */ LaunchActivity f64408f;
 
-    /* renamed from: h */
-    public final Object f61800h;
-    private volatile /* synthetic */ int runningWorkers$volatile;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public r06(zu2 zu2Var, int i) {
-        j93 j93Var = zu2Var instanceof j93 ? (j93) zu2Var : null;
-        this.f61796c = j93Var == null ? r63.f62314a : j93Var;
-        this.f61797d = zu2Var;
-        this.f61798e = i;
-        this.f61799f = new aa6();
-        this.f61800h = new Object();
-    }
-
-    @Override // p000.j93
     /* renamed from: a */
-    public final sk3 mo12869a(long j, qob qobVar, wu2 wu2Var) {
-        return this.f61796c.mo12869a(j, qobVar, wu2Var);
-    }
+    public final C1653vo f64403a = new C1653vo((int[]) null);
 
-    @Override // p000.j93
-    /* renamed from: b */
-    public final void mo12870b(long j, u71 u71Var) {
-        this.f61796c.mo12870b(j, u71Var);
-    }
-
-    @Override // p000.zu2
     /* renamed from: c */
-    public final void mo8440c(wu2 wu2Var, Runnable runnable) {
-        this.f61799f.m635a(runnable);
-        AtomicIntegerFieldUpdater atomicIntegerFieldUpdater = f61794n;
-        Unsafe unsafe = AbstractC1556sx.f67886a;
-        long j = f61795r;
-        if (unsafe.getIntVolatile(this, j) < this.f61798e) {
-            synchronized (this.f61800h) {
-                if (unsafe.getIntVolatile(this, j) >= this.f61798e) {
-                    return;
-                }
-                atomicIntegerFieldUpdater.incrementAndGet(this);
-                Runnable m23165f = m23165f();
-                if (m23165f != null) {
-                    this.f61797d.mo8440c(this, new dmd((Object) this, (Object) m23165f, false, (byte) 6));
-                }
+    public boolean f64405c = false;
+
+    /* renamed from: d */
+    public boolean f64406d = false;
+
+    public r06(LaunchActivity launchActivity) {
+        this.f64408f = launchActivity;
+    }
+
+    public final void onBackCancelled() {
+        ActionBarLayout actionBarLayout;
+        this.f64405c = false;
+        this.f64406d = false;
+        if (this.f64404b) {
+            this.f64403a.m30257e();
+            this.f64404b = false;
+        }
+        if (AbstractC0361gm.m8833T1() || (actionBarLayout = this.f64408f.f54567s0) == null || !actionBarLayout.f52242m1) {
+            return;
+        }
+        actionBarLayout.f52242m1 = false;
+        actionBarLayout.m19690d(true);
+    }
+
+    public final void onBackInvoked() {
+        this.f64406d = true;
+        if (this.f64404b) {
+            this.f64403a.m30257e();
+            this.f64404b = false;
+        }
+        boolean m8833T1 = AbstractC0361gm.m8833T1();
+        LaunchActivity launchActivity = this.f64408f;
+        if (m8833T1) {
+            launchActivity.onBackPressed();
+            return;
+        }
+        if (launchActivity.m20545d0(true)) {
+            ActionBarLayout actionBarLayout = launchActivity.f54567s0;
+            if (actionBarLayout == null) {
+                launchActivity.onBackPressed();
+            } else if (!actionBarLayout.f52242m1) {
+                actionBarLayout.m19663E();
+            } else {
+                actionBarLayout.f52242m1 = false;
+                actionBarLayout.m19690d(false);
             }
         }
     }
 
-    /* renamed from: f */
-    public final Runnable m23165f() {
-        while (true) {
-            Runnable runnable = (Runnable) this.f61799f.m638d();
-            if (runnable != null) {
-                return runnable;
-            }
-            synchronized (this.f61800h) {
-                AtomicIntegerFieldUpdater atomicIntegerFieldUpdater = f61794n;
-                atomicIntegerFieldUpdater.decrementAndGet(this);
-                if (this.f61799f.m637c() == 0) {
-                    return null;
-                }
-                atomicIntegerFieldUpdater.incrementAndGet(this);
+    public final void onBackProgressed(BackEvent backEvent) {
+        ActionBarLayout actionBarLayout;
+        ActionBarLayout actionBarLayout2;
+        if (this.f64405c && this.f64406d) {
+            return;
+        }
+        float progress = backEvent.getProgress();
+        boolean z = this.f64407e;
+        LaunchActivity launchActivity = this.f64408f;
+        if (!z && progress > 0.015f) {
+            this.f64407e = true;
+            if (!AbstractC0361gm.m8833T1() && launchActivity.m20545d0(false) && (actionBarLayout2 = launchActivity.f54567s0) != null && actionBarLayout2.m19664F(backEvent.getTouchX(), backEvent.getTouchY()) && !this.f64404b) {
+                this.f64403a.m30256d();
+                this.f64404b = true;
             }
         }
+        float max = Math.max(0.0f, progress - 0.015f) / 0.985f;
+        if (AbstractC0361gm.m8833T1() || (actionBarLayout = launchActivity.f54567s0) == null || !actionBarLayout.f52242m1) {
+            return;
+        }
+        float interpolation = b03.f3712l.getInterpolation(max) * AbstractC0361gm.m8796M(56.0f);
+        actionBarLayout.f52247o1 = max > 0.0f;
+        actionBarLayout.f52255s.setTranslationX(interpolation);
+        actionBarLayout.setInnerTranslationX(interpolation);
     }
 
-    @Override // p000.zu2
-    public final String toString() {
-        return this.f61797d + ".limitedParallelism(" + this.f61798e + ')';
+    public final void onBackStarted(BackEvent backEvent) {
+        this.f64405c = true;
+        this.f64406d = false;
+        this.f64407e = false;
     }
 }

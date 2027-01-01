@@ -1,42 +1,45 @@
 package p000;
 
-import android.net.Uri;
-import android.text.TextPaint;
-import android.text.style.URLSpan;
-import android.view.View;
-import org.telegram.p006ui.LaunchActivity;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class m4c extends URLSpan {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public class m4c extends l4c {
+    public static final int constructor = 1269016922;
 
-    /* renamed from: a */
-    public final zib f41162a;
-
-    /* renamed from: b */
-    public boolean f41163b;
-
-    public m4c(String str, zib zibVar) {
-        super(str != null ? str.replace((char) 8238, ' ') : str);
-        this.f41162a = zibVar;
+    @Override // org.telegram.tgnet.TLObject
+    public String getName() {
+        return "messageReactor";
     }
 
-    @Override // android.text.style.URLSpan, android.text.style.ClickableSpan
-    public final void onClick(View view) {
-        if (this.f41163b && (view.getContext() instanceof LaunchActivity)) {
-            ((LaunchActivity) view.getContext()).f52646X0 = true;
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.top = TLObject.hasFlag(readInt32, 1);
+        this.f39664my = TLObject.hasFlag(this.flags, 2);
+        this.anonymous = TLObject.hasFlag(this.flags, 4);
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
         }
-        kx0.m14487r(view.getContext(), Uri.parse(getURL()), true, true);
+        this.count = inputSerializedData.readInt32(z);
     }
 
-    @Override // android.text.style.ClickableSpan, android.text.style.CharacterStyle
-    public final void updateDrawState(TextPaint textPaint) {
-        int color = textPaint.getColor();
-        super.updateDrawState(textPaint);
-        zib zibVar = this.f41162a;
-        if (zibVar != null) {
-            zibVar.m32407a(textPaint);
-            textPaint.setUnderlineText(textPaint.linkColor == color);
+    @Override // org.telegram.tgnet.TLObject
+    public void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(constructor);
+        int flag = TLObject.setFlag(this.flags, 1, this.top);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.f39664my);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 4, this.anonymous);
+        this.flags = flag3;
+        outputSerializedData.writeInt32(flag3);
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.peer_id.serializeToStream(outputSerializedData);
         }
+        outputSerializedData.writeInt32(this.count);
     }
 }

@@ -1,49 +1,19 @@
 package p000;
 
-import java.util.Arrays;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class hfe extends gge {
-
-    /* renamed from: a */
-    public final long f26968a;
-
-    public hfe(long j) {
-        this.f26968a = j;
+public enum hfe extends mge {
+    public hfe() {
+        super("BogusComment", 42);
     }
 
-    @Override // java.lang.Comparable
-    public final /* bridge */ /* synthetic */ int compareTo(Object obj) {
-        gge ggeVar = (gge) obj;
-        if (zza() != ggeVar.zza()) {
-            return zza() - ggeVar.zza();
-        }
-        long abs = Math.abs(this.f26968a);
-        long abs2 = Math.abs(((hfe) ggeVar).f26968a);
-        if (abs < abs2) {
-            return -1;
-        }
-        return abs > abs2 ? 1 : 0;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        return obj != null && hfe.class == obj.getClass() && this.f26968a == ((hfe) obj).f26968a;
-    }
-
-    public final int hashCode() {
-        return Arrays.hashCode(new Object[]{Integer.valueOf(zza()), Long.valueOf(this.f26968a)});
-    }
-
-    public final String toString() {
-        return Long.toString(this.f26968a);
-    }
-
-    @Override // p000.gge
-    public final int zza() {
-        return gge.m9418c(this.f26968a >= 0 ? (byte) 0 : (byte) 32);
+    @Override // p000.mge
+    /* renamed from: c */
+    public final void mo649c(wde wdeVar, qh1 qh1Var) {
+        qh1Var.m24830q();
+        mde mdeVar = new mde();
+        mdeVar.f43639e.append(qh1Var.m24819f('>'));
+        wdeVar.m30999g(mdeVar);
+        wdeVar.m30993a(mge.f43861a);
     }
 }

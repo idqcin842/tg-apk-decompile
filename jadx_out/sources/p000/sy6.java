@@ -1,13 +1,14 @@
 package p000;
 
-import android.graphics.Point;
-import android.view.Display;
+import android.graphics.Canvas;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class sy6 {
-    /* renamed from: a */
-    public static void m25153a(Display display, Point point) {
-        display.getRealSize(point);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class sy6 extends da0 {
+    @Override // p000.da0, android.view.View
+    public final void onDraw(Canvas canvas) {
+        if (this.f11529T.getRealCount() > 1) {
+            super.onDraw(canvas);
+        }
     }
 }

@@ -1,16 +1,18 @@
 package p000;
 
-import android.os.IBinder;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class i8d extends s0d {
-    public i8d(IBinder iBinder) {
-        super(iBinder, "com.google.android.gms.cast.internal.ICastDeviceController", (byte) 3);
-    }
-
-    /* renamed from: X */
-    public final void m11545X() {
-        m24019W(m24014R(), 1);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public abstract class i8d {
+    /* renamed from: a */
+    public static TLRPC.Document m11565a(TLRPC.MessageMedia messageMedia) {
+        if (!messageMedia.alt_documents.isEmpty()) {
+            ra7 m25539w1 = ra7.m25539w1(sue.f70479w0);
+            if (!m25539w1.getUserConfig().m27352p() || !m25539w1.f65446W3) {
+                return messageMedia.alt_documents.get(0);
+            }
+        }
+        return messageMedia.document;
     }
 }

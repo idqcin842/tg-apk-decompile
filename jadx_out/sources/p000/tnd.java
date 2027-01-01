@@ -1,22 +1,59 @@
 package p000;
 
-import java.lang.ref.PhantomReference;
-import java.lang.ref.ReferenceQueue;
-import java.util.Set;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class tnd extends PhantomReference {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class tnd extends TLMethod {
+    private int flags;
 
-    /* renamed from: a */
-    public final Set f70918a;
+    /* renamed from: id */
+    public int f72810id;
+    public int limit;
+    public String offset;
+    public gub peer;
+    public TLRPC.Reaction reaction;
 
-    /* renamed from: b */
-    public final RunnableC0334fw f70919b;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        f1d f1dVar;
+        if (834488621 != i) {
+            f1dVar = null;
+        } else {
+            f1dVar = new f1d();
+            f1dVar.reactions = new ArrayList<>();
+            f1dVar.chats = new ArrayList<>();
+            f1dVar.users = new ArrayList<>();
+        }
+        return (f1d) TLObject.TLdeserialize("messages.messageReactionsList", f1dVar, inputSerializedData, i, z);
+    }
 
-    public /* synthetic */ tnd(yf2 yf2Var, ReferenceQueue referenceQueue, Set set, RunnableC0334fw runnableC0334fw) {
-        super(yf2Var, referenceQueue);
-        this.f70918a = set;
-        this.f70919b = runnableC0334fw;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.getMessageReactionsList";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1176190792);
+        int flag = TLObject.setFlag(this.flags, 1, this.reaction != null);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.offset != null);
+        this.flags = flag2;
+        outputSerializedData.writeInt32(flag2);
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.f72810id);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.reaction.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeString(this.offset);
+        }
+        outputSerializedData.writeInt32(this.limit);
     }
 }

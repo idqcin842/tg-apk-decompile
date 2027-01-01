@@ -1,65 +1,93 @@
 .class public final Leq;
-.super Lek4;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Landroidx/appcompat/widget/ContentFrameLayout;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic s:Lnq;
-
-.field public final synthetic w:Lqq;
+.field public final synthetic r:Lgq;
 
 
 # direct methods
-.method public constructor <init>(Lqq;Lqq;Lnq;)V
+.method public constructor <init>(Lgq;Liu2;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Leq;->w:Lqq;
+    iput-object p1, p0, Leq;->r:Lgq;
 
     .line 2
     .line 3
-    iput-object p3, p0, Leq;->s:Lnq;
+    invoke-direct {p0, p2}, Landroidx/appcompat/widget/ContentFrameLayout;-><init>(Landroid/content/Context;)V
 
     .line 4
     .line 5
-    invoke-direct {p0, p2}, Lek4;-><init>(Landroid/view/View;)V
-
     .line 6
-    .line 7
-    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final b()Lrga;
-    .locals 0
+.method public final dispatchKeyEvent(Landroid/view/KeyEvent;)Z
+    .locals 1
 
     .line 1
-    iget-object p0, p0, Leq;->s:Lnq;
+    iget-object v0, p0, Leq;->r:Lgq;
 
     .line 2
     .line 3
-    return-object p0
-.end method
-
-.method public final c()Z
-    .locals 2
-
-    .line 1
-    iget-object p0, p0, Leq;->w:Lqq;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Lqq;->getInternalPopup()Lpq;
+    invoke-virtual {v0, p1}, Lgq;->j(Landroid/view/KeyEvent;)Z
 
     .line 4
     .line 5
     .line 6
-    move-result-object v0
+    move-result v0
 
     .line 7
-    invoke-interface {v0}, Lpq;->a()Z
+    if-nez v0, :cond_0
+
+    .line 8
+    .line 9
+    invoke-super {p0, p1}, Landroid/widget/FrameLayout;->dispatchKeyEvent(Landroid/view/KeyEvent;)Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p0
+
+    .line 13
+    if-nez p0, :cond_0
+
+    .line 14
+    .line 15
+    const/4 p0, 0x0
+
+    .line 16
+    return p0
+
+    .line 17
+    :cond_0
+    const/4 p0, 0x1
+
+    .line 18
+    return p0
+.end method
+
+.method public final onInterceptTouchEvent(Landroid/view/MotionEvent;)Z
+    .locals 3
+
+    .line 1
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getAction()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    if-nez v0, :cond_1
+
+    .line 6
+    .line 7
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getX()F
 
     .line 8
     .line 9
@@ -67,38 +95,126 @@
     move-result v0
 
     .line 11
-    if-nez v0, :cond_0
+    float-to-int v0, v0
 
     .line 12
-    .line 13
-    iget-object v0, p0, Lqq;->f:Lpq;
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getY()F
 
+    .line 13
     .line 14
     .line 15
-    invoke-static {p0}, Lhq;->b(Landroid/view/View;)I
-
-    .line 16
-    .line 17
-    .line 18
     move-result v1
 
-    .line 19
-    invoke-static {p0}, Lhq;->a(Landroid/view/View;)I
+    .line 16
+    float-to-int v1, v1
 
+    .line 17
+    const/4 v2, -0x5
+
+    .line 18
+    if-lt v0, v2, :cond_0
+
+    .line 19
     .line 20
+    if-lt v1, v2, :cond_0
+
     .line 21
     .line 22
-    move-result p0
+    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
 
     .line 23
-    invoke-interface {v0, v1, p0}, Lpq;->m(II)V
-
     .line 24
     .line 25
+    move-result v2
+
     .line 26
-    :cond_0
-    const/4 p0, 0x1
+    add-int/lit8 v2, v2, 0x5
 
     .line 27
+    .line 28
+    if-gt v0, v2, :cond_0
+
+    .line 29
+    .line 30
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    .line 31
+    .line 32
+    .line 33
+    move-result v0
+
+    .line 34
+    add-int/lit8 v0, v0, 0x5
+
+    .line 35
+    .line 36
+    if-le v1, v0, :cond_1
+
+    .line 37
+    .line 38
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 39
+    iget-object p0, p0, Leq;->r:Lgq;
+
+    .line 40
+    .line 41
+    invoke-virtual {p0, p1}, Lgq;->p(I)Lfq;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object p1
+
+    .line 45
+    const/4 v0, 0x1
+
+    .line 46
+    invoke-virtual {p0, p1, v0}, Lgq;->i(Lfq;Z)V
+
+    .line 47
+    .line 48
+    .line 49
+    return v0
+
+    .line 50
+    :cond_1
+    invoke-super {p0, p1}, Landroid/widget/FrameLayout;->onInterceptTouchEvent(Landroid/view/MotionEvent;)Z
+
+    .line 51
+    .line 52
+    .line 53
+    move-result p0
+
+    .line 54
     return p0
+.end method
+
+.method public final setBackgroundResource(I)V
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-static {v0, p1}, Lqcg;->a(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p1
+
+    .line 9
+    invoke-virtual {p0, p1}, Landroid/view/View;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
 .end method

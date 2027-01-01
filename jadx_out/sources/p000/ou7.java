@@ -1,136 +1,185 @@
 package p000;
 
-import android.animation.ValueAnimator;
-import android.content.Context;
-import android.graphics.PorterDuff;
-import android.view.MotionEvent;
-import android.widget.ImageView;
-import android.widget.LinearLayout;
-import android.widget.TextView;
-import org.telegram.messenger.web.R;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Path;
+import android.graphics.RectF;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class ou7 extends LinearLayout {
+public final class ou7 {
 
     /* renamed from: a */
-    public final TextView f55353a;
+    public Paint f57208a;
 
     /* renamed from: b */
-    public final nu7 f55354b;
+    public Paint f57209b;
 
     /* renamed from: c */
-    public ImageView f55355c;
+    public View f57210c;
 
     /* renamed from: d */
-    public ImageView f55356d;
+    public an1 f57211d;
 
     /* renamed from: e */
-    public float f55357e;
+    public long f57212e;
 
     /* renamed from: f */
-    public boolean f55358f;
+    public RectF f57213f;
+
+    /* renamed from: g */
+    public float f57214g;
 
     /* renamed from: h */
-    public ValueAnimator f55359h;
+    public float f57215h;
 
-    /* renamed from: n */
-    public final ImageView f55360n;
+    /* renamed from: i */
+    public float f57216i;
 
-    /* renamed from: r */
-    public final /* synthetic */ qu7 f55361r;
+    /* renamed from: j */
+    private Path f57217j;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ou7(qu7 qu7Var, Context context) {
-        super(context);
-        this.f55361r = qu7Var;
-        setOrientation(0);
-        int i = gkb.f23861i6;
-        hh5 hh5Var = qu7Var.f61180g1;
-        setBackground(gkb.m9602f0(gkb.m9653w0(i, hh5Var), 2, -1));
-        nu7 nu7Var = new nu7(this, context);
-        this.f55354b = nu7Var;
-        addView(nu7Var, ame.m1253t(-2, -2, 19, 16, 0, 16, 0));
-        ImageView imageView = new ImageView(context);
-        this.f55355c = imageView;
-        ImageView.ScaleType scaleType = ImageView.ScaleType.CENTER;
-        imageView.setScaleType(scaleType);
-        ImageView imageView2 = this.f55355c;
-        int i2 = gkb.f23161E8;
-        PorterDuff.Mode mode = PorterDuff.Mode.SRC_ATOP;
-        elb.m6717r(imageView2, i2, hh5Var, mode);
-        nu7Var.addView(this.f55355c, ame.m1238e(-2, -2, 17));
-        ImageView imageView3 = new ImageView(context);
-        this.f55356d = imageView3;
-        imageView3.setScaleType(scaleType);
-        elb.m6717r(this.f55356d, i2, hh5Var, mode);
-        this.f55356d.setVisibility(8);
-        nu7Var.addView(this.f55356d, ame.m1238e(-2, -2, 17));
-        TextView textView = new TextView(context);
-        this.f55353a = textView;
-        elb.m6694W(textView, i2, hh5Var);
-        textView.setTextSize(1, 16.0f);
-        addView(textView, ame.m1253t(-2, -2, 19, 0, 0, 16, 0));
-        ImageView imageView4 = new ImageView(context);
-        this.f55360n = imageView4;
-        imageView4.setImageResource(R.drawable.msg_text_check);
-        imageView4.setScaleType(scaleType);
-        elb.m6717r(imageView4, gkb.f23838h7, hh5Var, PorterDuff.Mode.MULTIPLY);
-        imageView4.setVisibility(8);
-        addView(imageView4, ame.m1248o(50, -1));
-    }
+    /* renamed from: k */
+    public boolean f57218k;
 
+    /* renamed from: l */
+    public boolean f57219l;
+
+    /* JADX WARN: Code restructure failed: missing block: B:14:0x00e3, code lost:
+    
+        if (r27.f57218k != r27.f57219l) goto L20;
+     */
     /* renamed from: a */
-    public final void m21258a(int i, boolean z, boolean z2) {
-        if (!z2) {
-            this.f55355c.setImageResource(i);
-            return;
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final void m22193a(Canvas canvas, int i) {
+        float f;
+        Paint paint = this.f57209b;
+        View view = this.f57210c;
+        RectF rectF = this.f57213f;
+        Paint paint2 = this.f57208a;
+        int m8796M = AbstractC0361gm.m8796M(110.0f);
+        int m8796M2 = AbstractC0361gm.m8796M(gca.f21860l1 ? 78.0f : 72.0f);
+        float measuredWidth = ((view.getMeasuredWidth() + r2) * this.f57215h) - kx8.m14967y(62.0f, 3, m8796M);
+        int i2 = m8796M / 2;
+        paint2.setColor(w7e.m30898v0(null, w7e.f81467X5, false));
+        int i3 = m8796M2 / 2;
+        float f2 = measuredWidth + i2;
+        canvas.drawRect(0.0f, i - i3, f2, i + i3 + 1, paint2);
+        paint2.setColor(-69120);
+        float f3 = m8796M + measuredWidth;
+        rectF.set(measuredWidth, i - i2, f3, r14 + m8796M);
+        float f4 = this.f57214g;
+        int m14964v = (int) (f4 < 0.5f ? kx8.m14964v(f4, 0.5f, 1.0f, 35.0f) : ((f4 - 0.5f) * 35.0f) / 0.5f);
+        float f5 = m14964v;
+        float f6 = 360 - (m14964v << 1);
+        canvas.drawArc(rectF, f5, f6, true, paint);
+        canvas.drawArc(rectF, f5, f6, true, paint2);
+        int i4 = -16777216;
+        paint2.setColor(-16777216);
+        float f7 = 8.0f;
+        canvas.drawCircle(f2 - AbstractC0361gm.m8796M(8.0f), (m8796M / 4) + r14, AbstractC0361gm.m8796M(8.0f), paint2);
+        canvas.save();
+        float f8 = 20.0f;
+        canvas.translate(f3 + AbstractC0361gm.m8796M(20.0f), i - AbstractC0361gm.m8796M(25.0f));
+        int i5 = 0;
+        for (int i6 = 3; i5 < i6; i6 = 3) {
+            Path path = this.f57217j;
+            float f9 = f7;
+            if (path != null) {
+                f = f8;
+            } else {
+                f = f8;
+                path = new Path();
+                this.f57217j = path;
+            }
+            path.reset();
+            boolean z = this.f57218k;
+            this.f57219l = z;
+            Path path2 = this.f57217j;
+            if (z) {
+                path2.moveTo(0.0f, AbstractC0361gm.m8796M(50.0f));
+                this.f57217j.lineTo(0.0f, AbstractC0361gm.m8796M(24.0f));
+                rectF.set(0.0f, 0.0f, AbstractC0361gm.m8796M(42.0f), AbstractC0361gm.m8796M(24.0f));
+                this.f57217j.arcTo(rectF, 180.0f, 180.0f, false);
+                this.f57217j.lineTo(AbstractC0361gm.m8796M(42.0f), AbstractC0361gm.m8796M(50.0f));
+                this.f57217j.lineTo(AbstractC0361gm.m8796M(35.0f), AbstractC0361gm.m8796M(43.0f));
+                this.f57217j.lineTo(AbstractC0361gm.m8796M(28.0f), AbstractC0361gm.m8796M(50.0f));
+                this.f57217j.lineTo(AbstractC0361gm.m8796M(21.0f), AbstractC0361gm.m8796M(43.0f));
+                this.f57217j.lineTo(AbstractC0361gm.m8796M(14.0f), AbstractC0361gm.m8796M(50.0f));
+                this.f57217j.lineTo(AbstractC0361gm.m8796M(7.0f), AbstractC0361gm.m8796M(43.0f));
+            } else {
+                path2.moveTo(0.0f, AbstractC0361gm.m8796M(43.0f));
+                this.f57217j.lineTo(0.0f, AbstractC0361gm.m8796M(24.0f));
+                rectF.set(0.0f, 0.0f, AbstractC0361gm.m8796M(42.0f), AbstractC0361gm.m8796M(24.0f));
+                this.f57217j.arcTo(rectF, 180.0f, 180.0f, false);
+                this.f57217j.lineTo(AbstractC0361gm.m8796M(42.0f), AbstractC0361gm.m8796M(43.0f));
+                this.f57217j.lineTo(AbstractC0361gm.m8796M(35.0f), AbstractC0361gm.m8796M(50.0f));
+                this.f57217j.lineTo(AbstractC0361gm.m8796M(28.0f), AbstractC0361gm.m8796M(43.0f));
+                this.f57217j.lineTo(AbstractC0361gm.m8796M(21.0f), AbstractC0361gm.m8796M(50.0f));
+                this.f57217j.lineTo(AbstractC0361gm.m8796M(14.0f), AbstractC0361gm.m8796M(43.0f));
+                this.f57217j.lineTo(AbstractC0361gm.m8796M(7.0f), AbstractC0361gm.m8796M(50.0f));
+            }
+            this.f57217j.close();
+            canvas.drawPath(this.f57217j, paint);
+            if (i5 == 0) {
+                paint2.setColor(-90112);
+            } else if (i5 == 1) {
+                paint2.setColor(-85326);
+            } else {
+                paint2.setColor(-16720161);
+            }
+            canvas.drawPath(this.f57217j, paint2);
+            paint2.setColor(-1);
+            rectF.set(AbstractC0361gm.m8796M(f9), AbstractC0361gm.m8796M(14.0f), AbstractC0361gm.m8796M(f), AbstractC0361gm.m8796M(28.0f));
+            canvas.drawOval(rectF, paint2);
+            rectF.set(AbstractC0361gm.m8796M(24.0f), AbstractC0361gm.m8796M(14.0f), AbstractC0361gm.m8796M(36.0f), AbstractC0361gm.m8796M(28.0f));
+            canvas.drawOval(rectF, paint2);
+            paint2.setColor(i4);
+            rectF.set(AbstractC0361gm.m8796M(14.0f), AbstractC0361gm.m8796M(18.0f), AbstractC0361gm.m8796M(19.0f), AbstractC0361gm.m8796M(24.0f));
+            canvas.drawOval(rectF, paint2);
+            rectF.set(AbstractC0361gm.m8796M(30.0f), AbstractC0361gm.m8796M(18.0f), AbstractC0361gm.m8796M(35.0f), AbstractC0361gm.m8796M(24.0f));
+            canvas.drawOval(rectF, paint2);
+            canvas.translate(AbstractC0361gm.m8796M(62.0f), 0.0f);
+            i5++;
+            f7 = f9;
+            f8 = f;
+            i4 = -16777216;
         }
-        ValueAnimator valueAnimator = this.f55359h;
-        if (valueAnimator != null) {
-            valueAnimator.cancel();
-            this.f55359h = null;
-            m21258a(i, false, false);
-            return;
+        canvas.restore();
+        if (this.f57215h >= 1.0f) {
+            this.f57211d.run();
         }
-        this.f55358f = z;
-        this.f55356d.setImageResource(i);
-        this.f55356d.setVisibility(0);
-        this.f55356d.setAlpha(1.0f);
-        ValueAnimator ofFloat = ValueAnimator.ofFloat(0.0f, 1.0f);
-        this.f55359h = ofFloat;
-        ofFloat.addUpdateListener(new c30((byte) 7, this, z));
-        this.f55359h.addListener(new cp4((Object) this, (byte) 28));
-        this.f55359h.setInterpolator(d03.f10810h);
-        this.f55359h.setDuration(420L);
-        this.f55359h.start();
-    }
-
-    @Override // android.view.ViewGroup
-    public final boolean onInterceptTouchEvent(MotionEvent motionEvent) {
-        return true;
-    }
-
-    @Override // android.view.View
-    public final boolean performClick() {
-        qu7 qu7Var = this.f55361r;
-        C1047m8 c1047m8 = qu7Var.f61182h1;
-        if (c1047m8 != null && c1047m8.isShowing()) {
-            qu7Var.f61182h1.mo15361d(true);
+        long currentTimeMillis = System.currentTimeMillis();
+        long j = currentTimeMillis - this.f57212e;
+        this.f57212e = currentTimeMillis;
+        if (j > 17) {
+            j = 17;
         }
-        return super.performClick();
-    }
-
-    public void setIcon(int i) {
-        m21258a(i, true, false);
-    }
-
-    @Override // android.view.View
-    public void setSelected(boolean z) {
-        this.f55360n.setVisibility(z ? 0 : 8);
-    }
-
-    public void setText(CharSequence charSequence) {
-        this.f55353a.setText(charSequence);
+        float f10 = this.f57214g;
+        if (f10 >= 1.0f) {
+            this.f57214g = 0.0f;
+            f10 = 0.0f;
+        }
+        float f11 = j;
+        float f12 = (f11 / 400.0f) + f10;
+        this.f57214g = f12;
+        if (f12 > 1.0f) {
+            this.f57214g = 1.0f;
+        }
+        float f13 = (f11 / 2000.0f) + this.f57215h;
+        this.f57215h = f13;
+        if (f13 > 1.0f) {
+            this.f57215h = 1.0f;
+        }
+        float f14 = (f11 / 200.0f) + this.f57216i;
+        this.f57216i = f14;
+        if (f14 >= 1.0f) {
+            this.f57218k = !this.f57218k;
+            this.f57216i = 0.0f;
+        }
+        view.invalidate();
     }
 }

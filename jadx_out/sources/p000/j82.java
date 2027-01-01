@@ -1,60 +1,70 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.content.Context;
+import android.view.View;
+import android.widget.FrameLayout;
+import java.util.HashSet;
+import org.telegram.p006ui.Components.RadialProgressView;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class j82 extends o73 {
+public final class j82 extends FrameLayout implements p7e {
+
+    /* renamed from: a */
+    public final fx9 f33479a;
+
+    /* renamed from: b */
+    public final RadialProgressView f33480b;
+
+    /* renamed from: c */
+    public final s7e f33481c;
+
+    /* renamed from: d */
+    public final k7a f33482d;
+
+    /* renamed from: e */
+    public float f33483e;
 
     /* renamed from: f */
-    public int f33447f;
+    public int f33484f;
 
-    /* renamed from: g */
-    public int f33448g;
+    public j82(Context context, s7e s7eVar) {
+        super(context);
+        this.f33481c = s7eVar;
+        this.f33482d = new k7a(s7eVar);
+        fx9 fx9Var = new fx9(this, context);
+        this.f33479a = fx9Var;
+        fx9Var.setWillNotDraw(false);
+        addView(fx9Var, zch.m33989e(36, 36, 17));
+        RadialProgressView radialProgressView = new RadialProgressView(context, s7eVar);
+        this.f33480b = radialProgressView;
+        radialProgressView.setSize(AbstractC0361gm.m8796M(28.0f));
+        radialProgressView.setProgressColor(w7e.m30895u0(w7e.m30857h1(s7eVar) ? w7e.f81035Ea : w7e.f81382Tc, s7eVar));
+        fx9Var.addView(radialProgressView, zch.m33989e(32, 32, 17));
+    }
 
-    /* renamed from: h */
-    public int f33449h;
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(44.0f), TLObject.FLAG_30));
+    }
 
-    /* renamed from: i */
-    public int f33450i;
+    public void setProgressVisible(boolean z) {
+        this.f33479a.setVisibility(z ? 0 : 4);
+    }
 
-    /* renamed from: j */
-    public boolean f33451j;
+    @Override // p000.p7e
+    public final void updateColors() {
+        s7e s7eVar = this.f33481c;
+        try {
+            this.f33480b.setProgressColor(w7e.m30895u0(w7e.m30857h1(s7eVar) ? w7e.f81035Ea : w7e.f81382Tc, s7eVar));
+            invalidate();
+        } catch (Exception e) {
+            u94.m28732g(e);
+        }
+    }
 
-    /* renamed from: k */
-    public boolean f33452k;
-
-    /* renamed from: l */
-    public boolean f33453l;
-
-    /* renamed from: m */
-    public boolean f33454m;
-
-    /* renamed from: n */
-    public boolean f33455n;
-
-    /* renamed from: o */
-    public float f33456o;
-
-    /* renamed from: p */
-    public float f33457p;
-
-    /* renamed from: q */
-    public float f33458q;
-
-    /* renamed from: r */
-    public float f33459r;
-
-    /* renamed from: s */
-    public int f33460s;
-
-    /* renamed from: t */
-    public int f33461t;
-
-    /* renamed from: u */
-    public int f33462u;
-
-    /* renamed from: v */
-    public int f33463v;
-
-    /* renamed from: w */
-    public boolean f33464w;
+    @Override // p000.p7e
+    public final void addColorKeys(HashSet hashSet) {
+    }
 }

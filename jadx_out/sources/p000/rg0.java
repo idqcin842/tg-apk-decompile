@@ -1,57 +1,51 @@
 package p000;
 
-import java.lang.ref.WeakReference;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class rg0 extends t50 {
+public final class rg0 extends sde {
 
-    /* renamed from: a */
-    public final WeakReference f63166a;
+    /* renamed from: c */
+    public final int f66265c;
 
-    public rg0(tg0 tg0Var) {
-        this.f63166a = new WeakReference(tg0Var);
+    /* renamed from: d */
+    public final int f66266d;
+
+    public rg0(sde sdeVar, int i, int i2) {
+        super(sdeVar);
+        this.f66265c = i;
+        this.f66266d = i2;
     }
 
-    @Override // p000.t50
+    @Override // p000.sde
     /* renamed from: a */
-    public final void mo23514a(int i, CharSequence charSequence) {
-        WeakReference weakReference = this.f63166a;
-        if (weakReference.get() == null || ((tg0) weakReference.get()).f70220m || !((tg0) weakReference.get()).f70219l) {
-            return;
-        }
-        tg0 tg0Var = (tg0) weakReference.get();
-        xf0 xf0Var = new xf0(i, charSequence);
-        lf7 lf7Var = tg0Var.f70224q;
-        if (lf7Var == null) {
-            lf7Var = new lf7();
-            tg0Var.f70224q = lf7Var;
-        }
-        tg0.m25715f(lf7Var, xf0Var);
-    }
-
-    @Override // p000.t50
-    /* renamed from: b */
-    public final void mo23515b(ng0 ng0Var) {
-        WeakReference weakReference = this.f63166a;
-        if (weakReference.get() == null || !((tg0) weakReference.get()).f70219l) {
-            return;
-        }
-        int i = -1;
-        if (ng0Var.f45601b == -1) {
-            og0 og0Var = ng0Var.f45600a;
-            int m25716c = ((tg0) weakReference.get()).m25716c();
-            if ((m25716c & 32767) != 0 && !cnd.m4350b(m25716c)) {
-                i = 2;
+    public final void mo6088a(rh0 rh0Var, byte[] bArr) {
+        int i = 0;
+        while (true) {
+            int i2 = this.f66266d;
+            if (i >= i2) {
+                return;
             }
-            ng0Var = new ng0(og0Var, i);
+            if (i == 0 || (i == 31 && i2 <= 62)) {
+                rh0Var.m26105b(31, 5);
+                if (i2 > 62) {
+                    rh0Var.m26105b(i2 - 31, 16);
+                } else if (i == 0) {
+                    rh0Var.m26105b(Math.min(i2, 31), 5);
+                } else {
+                    rh0Var.m26105b(i2 - 31, 5);
+                }
+            }
+            rh0Var.m26105b(bArr[this.f66265c + i], 8);
+            i++;
         }
-        tg0 tg0Var = (tg0) weakReference.get();
-        lf7 lf7Var = tg0Var.f70223p;
-        if (lf7Var == null) {
-            lf7Var = new lf7();
-            tg0Var.f70223p = lf7Var;
-        }
-        tg0.m25715f(lf7Var, ng0Var);
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("<");
+        sb.append(this.f66265c);
+        sb.append("::");
+        sb.append((r1 + this.f66266d) - 1);
+        sb.append('>');
+        return sb.toString();
     }
 }

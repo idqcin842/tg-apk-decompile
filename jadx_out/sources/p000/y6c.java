@@ -1,42 +1,26 @@
 package p000;
 
-import p003j$.util.Objects;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class y6c extends ki5 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class y6c extends w6c {
+    public int expires;
 
-    /* renamed from: b */
-    public final String f86202b;
-
-    /* renamed from: c */
-    public final String f86203c;
-
-    public y6c(String str, String str2, String str3) {
-        super(str);
-        this.f86202b = str2;
-        this.f86203c = str3;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "peerSelfLocated";
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (obj == null || y6c.class != obj.getClass()) {
-            return false;
-        }
-        y6c y6cVar = (y6c) obj;
-        return this.f36913a.equals(y6cVar.f36913a) && Objects.equals(this.f86202b, y6cVar.f86202b) && this.f86203c.equals(y6cVar.f86203c);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.expires = inputSerializedData.readInt32(z);
     }
 
-    public final int hashCode() {
-        int m17876i = op2.m17876i(527, 31, this.f36913a);
-        String str = this.f86202b;
-        return this.f86203c.hashCode() + ((m17876i + (str != null ? str.hashCode() : 0)) * 31);
-    }
-
-    @Override // p000.ki5
-    public final String toString() {
-        return this.f36913a + ": url=" + this.f86203c;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-118740917);
+        outputSerializedData.writeInt32(this.expires);
     }
 }

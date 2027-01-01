@@ -1,6 +1,6 @@
 .class public abstract Lorg/telegram/ui/Dictation/DictationLid;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -22,7 +22,13 @@
 
 .field public static final i:Ljava/lang/Object;
 
-.field public static final j:[I
+.field public static j:J
+
+.field public static k:J
+
+.field public static l:J
+
+.field public static final m:[I
 
 
 # direct methods
@@ -30,14 +36,14 @@
     .locals 5
 
     .line 1
-    new-instance v0, Lw30;
+    new-instance v0, Lw40;
 
     .line 2
     .line 3
     const/4 v1, 0x2
 
     .line 4
-    invoke-direct {v0, v1}, Lw30;-><init>(B)V
+    invoke-direct {v0, v1}, Lw40;-><init>(B)V
 
     .line 5
     .line 6
@@ -107,7 +113,7 @@
     move-result-object v0
 
     .line 40
-    sput-object v0, Lorg/telegram/ui/Dictation/DictationLid;->j:[I
+    sput-object v0, Lorg/telegram/ui/Dictation/DictationLid;->m:[I
 
     .line 41
     .line 42
@@ -147,7 +153,7 @@
     .line 14
     .line 15
     .line 16
-    invoke-static {}, Ld97;->e1()Landroid/content/SharedPreferences;
+    invoke-static {}, Lra7;->g1()Landroid/content/SharedPreferences;
 
     .line 17
     .line 18
@@ -285,11 +291,11 @@
 
     .line 81
     .line 82
-    new-instance v8, Lxi3;
+    new-instance v8, Ljk3;
 
     .line 83
     .line 84
-    invoke-direct {v8, v5, v4}, Lxi3;-><init>(Ljava/io/File;B)V
+    invoke-direct {v8, v5, v4}, Ljk3;-><init>(Ljava/io/File;B)V
 
     .line 85
     .line 86
@@ -316,7 +322,7 @@
 
     .line 97
     .line 98
-    invoke-static {}, Lej3;->b()Z
+    invoke-static {}, Lsk3;->b()Z
 
     .line 99
     .line 100
@@ -329,7 +335,7 @@
     .line 103
     .line 104
     :cond_2
-    invoke-static {}, Lej3;->a()Ljava/util/ArrayList;
+    invoke-static {}, Lsk3;->a()Ljava/util/ArrayList;
 
     .line 105
     .line 106
@@ -349,7 +355,7 @@
     move-result-object v5
 
     .line 114
-    invoke-static {p1, v5}, Lej3;->f(Ljava/util/ArrayList;[Ljava/lang/String;)Lorg/telegram/tgnet/TLRPC$TL_transcriptionModel;
+    invoke-static {p1, v5}, Lsk3;->f(Ljava/util/ArrayList;[Ljava/lang/String;)Lphc;
 
     .line 115
     .line 116
@@ -357,7 +363,7 @@
     move-result-object p1
 
     .line 118
-    invoke-static {p1, v0}, Lej3;->i(Lorg/telegram/tgnet/TLRPC$TL_transcriptionModel;Ljava/io/File;)Z
+    invoke-static {p1, v0}, Lsk3;->i(Lphc;Ljava/io/File;)Z
 
     .line 119
     .line 120
@@ -471,7 +477,7 @@
     move-result-object p0
 
     .line 171
-    invoke-static {}, Lej3;->a()Ljava/util/ArrayList;
+    invoke-static {}, Lsk3;->a()Ljava/util/ArrayList;
 
     .line 172
     .line 173
@@ -479,7 +485,7 @@
     move-result-object p2
 
     .line 175
-    invoke-static {p2, p0}, Lej3;->f(Ljava/util/ArrayList;[Ljava/lang/String;)Lorg/telegram/tgnet/TLRPC$TL_transcriptionModel;
+    invoke-static {p2, p0}, Lsk3;->f(Ljava/util/ArrayList;[Ljava/lang/String;)Lphc;
 
     .line 176
     .line 177
@@ -491,7 +497,7 @@
 
     .line 180
     .line 181
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_transcriptionModel;->document:Lorg/telegram/tgnet/TLRPC$Document;
+    iget-object p0, p0, Lphc;->document:Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 182
     .line 183
@@ -544,7 +550,7 @@
     .line 204
     .line 205
     .line 206
-    invoke-static {}, Lorg/telegram/ui/Dictation/DictationAsr;->p()V
+    invoke-static {}, Lorg/telegram/ui/Dictation/DictationAsr;->v()V
 
     .line 207
     .line 208
@@ -554,11 +560,11 @@
 
     .line 210
     .line 211
-    new-instance p2, Lxi3;
+    new-instance p2, Ljk3;
 
     .line 212
     .line 213
-    invoke-direct {p2, p1, v3}, Lxi3;-><init>(Ljava/io/File;B)V
+    invoke-direct {p2, p1, v3}, Ljk3;-><init>(Ljava/io/File;B)V
 
     .line 214
     .line 215
@@ -575,7 +581,7 @@
     .locals 2
 
     .line 1
-    invoke-static {}, Ld97;->e1()Landroid/content/SharedPreferences;
+    invoke-static {}, Lra7;->g1()Landroid/content/SharedPreferences;
 
     .line 2
     .line 3
@@ -644,8 +650,8 @@
     return-void
 .end method
 
-.method public static synthetic d(ILzi3;Ljava/lang/String;[B)V
-    .locals 17
+.method public static synthetic d(ILnk3;Ljava/lang/String;[B)V
+    .locals 18
 
     .line 1
     move-object/from16 v0, p2
@@ -677,271 +683,442 @@
     .line 13
     .line 14
     .line 15
-    move-result-wide v8
+    move-result-wide v9
 
     .line 16
-    invoke-static/range {p3 .. p3}, Lorg/telegram/ui/Dictation/DictationLid;->k([B)[B
+    const/4 v3, 0x0
 
     .line 17
+    move-object/from16 v4, p3
+
     .line 18
     .line 19
-    move-result-object v3
+    invoke-static {v1, v2, v4, v3}, Lorg/telegram/ui/Dictation/DictationLid;->k(J[BZ)[B
 
     .line 20
+    .line 21
+    .line 22
+    move-result-object v3
+
+    .line 23
     array-length v4, v3
 
-    .line 21
-    const v5, 0xea600
-
-    .line 22
-    .line 23
     .line 24
-    invoke-static {v4, v5}, Ljava/lang/Math;->min(II)I
+    const v5, 0xea600
 
     .line 25
     .line 26
     .line 27
-    move-result v5
+    invoke-static {v4, v5}, Ljava/lang/Math;->min(II)I
 
     .line 28
-    div-int/lit8 v10, v5, 0x20
-
     .line 29
     .line 30
-    move/from16 v4, p0
+    move-result v5
 
     .line 31
+    div-int/lit8 v11, v5, 0x20
+
     .line 32
-    if-ge v10, v4, :cond_1
-
     .line 33
+    move/from16 v4, p0
+
     .line 34
-    new-instance v0, Ltg3;
-
     .line 35
-    .line 36
-    const/4 v1, 0x3
+    if-ge v11, v4, :cond_1
 
+    .line 36
     .line 37
-    move-object/from16 v11, p1
+    new-instance v0, Lgw2;
 
     .line 38
     .line 39
-    invoke-direct {v0, v11, v10, v1}, Ltg3;-><init>(Ljava/lang/Object;IB)V
+    const/4 v1, 0x3
 
     .line 40
+    move-object/from16 v12, p1
+
     .line 41
     .line 42
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-direct {v0, v12, v11, v1}, Lgw2;-><init>(Ljava/lang/Object;IB)V
 
     .line 43
     .line 44
     .line 45
-    return-void
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 46
-    :cond_1
-    move-object/from16 v11, p1
-
     .line 47
     .line 48
-    sget-object v4, Lorg/telegram/ui/Dictation/DictationLid;->d:[Ljava/lang/String;
+    return-void
 
     .line 49
-    .line 50
-    array-length v4, v4
+    :cond_1
+    move-object/from16 v12, p1
 
+    .line 50
     .line 51
-    new-array v13, v4, [F
+    sget-object v4, Lorg/telegram/ui/Dictation/DictationLid;->d:[Ljava/lang/String;
 
     .line 52
     .line 53
-    const/4 v4, 0x0
+    array-length v4, v4
 
     .line 54
-    const/4 v6, 0x0
+    new-array v14, v4, [F
 
     .line 55
-    move-object v7, v13
-
     .line 56
-    invoke-static/range {v1 .. v7}, Lorg/telegram/ui/Dictation/DictationLid;->nativePredict(J[BIIZ[F)Z
+    const/4 v6, 0x0
 
     .line 57
+    const/4 v7, 0x0
+
     .line 58
+    const/4 v4, 0x0
+
     .line 59
-    move-result v12
+    move-object v8, v14
 
     .line 60
-    if-eqz v12, :cond_2
+    invoke-static/range {v1 .. v8}, Lorg/telegram/ui/Dictation/DictationLid;->nativePredict(J[BIIZZ[F)Z
 
     .line 61
     .line 62
-    if-eqz v0, :cond_2
-
     .line 63
+    move-result v13
+
     .line 64
-    invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
+    if-eqz v13, :cond_2
 
     .line 65
     .line 66
-    .line 67
-    move-result v3
+    if-eqz v0, :cond_2
 
+    .line 67
     .line 68
-    if-nez v3, :cond_2
+    invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
 
     .line 69
     .line 70
-    invoke-static {v1, v2, v13, v0}, Lorg/telegram/ui/Dictation/DictationLid;->nativeRestrict(J[FLjava/lang/String;)Z
-
     .line 71
+    move-result v3
+
     .line 72
+    if-nez v3, :cond_2
+
     .line 73
+    .line 74
+    invoke-static {v1, v2, v14, v0}, Lorg/telegram/ui/Dictation/DictationLid;->nativeRestrict(J[FLjava/lang/String;)Z
+
+    .line 75
+    .line 76
+    .line 77
     :cond_2
     invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
-    .line 74
-    .line 75
-    .line 76
-    move-result-wide v0
-
-    .line 77
-    sub-long v14, v0, v8
-
     .line 78
     .line 79
-    move/from16 v16, v10
-
     .line 80
+    move-result-wide v0
+
     .line 81
-    new-instance v10, Lyi3;
+    sub-long/2addr v0, v9
 
     .line 82
-    .line 83
-    invoke-direct/range {v10 .. v16}, Lyi3;-><init>(Lzi3;Z[FJI)V
+    new-instance v2, Ljava/lang/StringBuilder;
 
+    .line 83
     .line 84
+    const-string v3, "Dictation: tinylid: "
+
     .line 85
     .line 86
-    invoke-static {v10}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 87
     .line 88
     .line 89
+    invoke-virtual {v2, v11}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 90
+    .line 91
+    .line 92
+    const-string v3, " ms of speech heard in "
+
+    .line 93
+    .line 94
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 95
+    .line 96
+    .line 97
+    invoke-virtual {v2, v0, v1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    .line 98
+    .line 99
+    .line 100
+    const-string v3, " ms"
+
+    .line 101
+    .line 102
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 103
+    .line 104
+    .line 105
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 106
+    .line 107
+    .line 108
+    move-result-object v2
+
+    .line 109
+    invoke-static {v2}, Lu94;->b(Ljava/lang/String;)V
+
+    .line 110
+    .line 111
+    .line 112
+    move/from16 v17, v11
+
+    .line 113
+    .line 114
+    new-instance v11, Lkk3;
+
+    .line 115
+    .line 116
+    move-wide v15, v0
+
+    .line 117
+    invoke-direct/range {v11 .. v17}, Lkk3;-><init>(Lnk3;Z[FJI)V
+
+    .line 118
+    .line 119
+    .line 120
+    invoke-static {v11}, Lgm;->h3(Ljava/lang/Runnable;)V
+
+    .line 121
+    .line 122
+    .line 123
     return-void
 .end method
 
-.method public static synthetic e([B[I)[F
-    .locals 7
+.method public static synthetic e([B[ILjava/lang/String;)[F
+    .locals 9
 
     .line 1
-    invoke-static {p0}, Lorg/telegram/ui/Dictation/DictationLid;->k([B)[B
+    sget-wide v0, Lorg/telegram/ui/Dictation/DictationLid;->c:J
 
     .line 2
     .line 3
-    .line 4
-    move-result-object v2
+    const-wide/16 v2, 0x0
 
+    .line 4
     .line 5
-    array-length p0, v2
+    cmp-long v2, v0, v2
 
     .line 6
-    const v0, 0xea600
-
     .line 7
+    if-eqz v2, :cond_0
+
     .line 8
     .line 9
-    invoke-static {p0, v0}, Ljava/lang/Math;->min(II)I
+    const/4 v2, 0x1
 
     .line 10
+    invoke-static {v0, v1, p0, v2}, Lorg/telegram/ui/Dictation/DictationLid;->k(J[BZ)[B
+
     .line 11
     .line 12
-    move-result v4
-
     .line 13
-    div-int/lit8 p0, v4, 0x20
+    move-result-object v2
 
     .line 14
+    array-length p0, v2
+
     .line 15
-    const/4 v0, 0x0
+    const v3, 0xea600
 
     .line 16
-    aput p0, p1, v0
-
     .line 17
     .line 18
-    move p0, v0
+    invoke-static {p0, v3}, Ljava/lang/Math;->min(II)I
 
     .line 19
-    sget-wide v0, Lorg/telegram/ui/Dictation/DictationLid;->c:J
-
     .line 20
     .line 21
-    aget p0, p1, p0
+    move-result v4
 
     .line 22
-    .line 23
-    const/16 p1, 0x1f4
+    div-int/lit8 p0, v4, 0x20
 
+    .line 23
     .line 24
+    const/4 v8, 0x0
+
     .line 25
-    if-lt p0, p1, :cond_0
+    aput p0, p1, v8
 
     .line 26
     .line 27
-    const-wide/16 p0, 0x0
+    const/16 v3, 0x1f4
 
     .line 28
     .line 29
-    cmp-long p0, v0, p0
+    if-lt p0, v3, :cond_0
 
     .line 30
     .line 31
-    if-eqz p0, :cond_0
+    sget-object p0, Lorg/telegram/ui/Dictation/DictationLid;->d:[Ljava/lang/String;
 
     .line 32
     .line 33
-    sget-object p0, Lorg/telegram/ui/Dictation/DictationLid;->d:[Ljava/lang/String;
-
-    .line 34
-    .line 35
     array-length p0, p0
 
+    .line 34
+    new-array v7, p0, [F
+
+    .line 35
     .line 36
-    new-array v6, p0, [F
+    const/4 v5, 0x0
 
     .line 37
+    const/4 v6, 0x1
+
     .line 38
     const/4 v3, 0x0
 
     .line 39
-    const/4 v5, 0x0
+    invoke-static/range {v0 .. v7}, Lorg/telegram/ui/Dictation/DictationLid;->nativePredict(J[BIIZZ[F)Z
 
     .line 40
-    invoke-static/range {v0 .. v6}, Lorg/telegram/ui/Dictation/DictationLid;->nativePredict(J[BIIZ[F)Z
-
     .line 41
     .line 42
-    .line 43
     move-result p0
 
+    .line 43
+    if-nez p0, :cond_1
+
     .line 44
-    if-eqz p0, :cond_0
-
     .line 45
-    .line 46
-    return-object v6
-
-    .line 47
     :cond_0
     const/4 p0, 0x0
 
+    .line 46
+    return-object p0
+
+    .line 47
+    :cond_1
+    aget p0, p1, v8
+
     .line 48
+    .line 49
+    const/16 p1, 0x1388
+
+    .line 50
+    .line 51
+    if-ge p0, p1, :cond_2
+
+    .line 52
+    .line 53
+    if-eqz p2, :cond_2
+
+    .line 54
+    .line 55
+    invoke-virtual {p2}, Ljava/lang/String;->isEmpty()Z
+
+    .line 56
+    .line 57
+    .line 58
+    move-result p0
+
+    .line 59
+    if-nez p0, :cond_2
+
+    .line 60
+    .line 61
+    invoke-static {v0, v1, v7, p2}, Lorg/telegram/ui/Dictation/DictationLid;->nativeRestrict(J[FLjava/lang/String;)Z
+
+    .line 62
+    .line 63
+    .line 64
+    :cond_2
+    return-object v7
+.end method
+
+.method public static synthetic f(I[F)Ljava/lang/Integer;
+    .locals 6
+
+    .line 1
+    sget-wide v0, Lorg/telegram/ui/Dictation/DictationLid;->c:J
+
+    .line 2
+    .line 3
+    const-wide/16 v2, 0x0
+
+    .line 4
+    .line 5
+    cmp-long v2, v0, v2
+
+    .line 6
+    .line 7
+    if-eqz v2, :cond_0
+
+    .line 8
+    .line 9
+    invoke-static {v0, v1}, Lorg/telegram/ui/Dictation/DictationLid;->m(J)Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v2
+
+    .line 13
+    if-eqz v2, :cond_0
+
+    .line 14
+    .line 15
+    const/4 v5, 0x1
+
+    .line 16
+    const/4 v3, 0x0
+
+    .line 17
+    move v4, p0
+
+    .line 18
+    move-object v2, p1
+
+    .line 19
+    invoke-static/range {v0 .. v5}, Lorg/telegram/ui/Dictation/DictationLid;->nativeSpeechMs(J[FIIZ)I
+
+    .line 20
+    .line 21
+    .line 22
+    move-result p0
+
+    .line 23
+    goto :goto_0
+
+    .line 24
+    :cond_0
+    const/4 p0, -0x1
+
+    .line 25
+    :goto_0
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object p0
+
+    .line 29
     return-object p0
 .end method
 
-.method public static f(Ljava/io/File;)V
+.method public static g(Ljava/io/File;)V
     .locals 10
 
     .line 1
@@ -1083,7 +1260,7 @@
     move-result-object p0
 
     .line 67
-    invoke-static {p0}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {p0}, Lu94;->d(Ljava/lang/String;)V
 
     .line 68
     .line 69
@@ -1198,7 +1375,7 @@
     move-result-object p0
 
     .line 126
-    invoke-static {p0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lu94;->b(Ljava/lang/String;)V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -1257,7 +1434,7 @@
 
     .line 145
     .line 146
-    invoke-static {v0, p0}, Lf84;->e(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v0, p0}, Lu94;->e(Ljava/lang/String;Ljava/lang/Throwable;)V
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_3
 
@@ -1269,7 +1446,7 @@
 
     .line 150
     .line 151
-    invoke-static {}, Lorg/telegram/ui/Dictation/DictationLid;->g()V
+    invoke-static {}, Lorg/telegram/ui/Dictation/DictationLid;->h()V
 
     .line 152
     .line 153
@@ -1285,7 +1462,7 @@
 
     .line 157
     .line 158
-    invoke-static {}, Lorg/telegram/ui/Dictation/DictationLid;->g()V
+    invoke-static {}, Lorg/telegram/ui/Dictation/DictationLid;->h()V
 
     .line 159
     .line 160
@@ -1293,7 +1470,7 @@
     throw p0
 .end method
 
-.method public static g()V
+.method public static h()V
     .locals 2
 
     .line 1
@@ -1332,7 +1509,7 @@
     goto :goto_0
 .end method
 
-.method public static h(I)F
+.method public static i(I)F
     .locals 1
 
     .line 1
@@ -1409,7 +1586,7 @@
     return p0
 .end method
 
-.method public static i(ILzi3;Ljava/lang/String;[B)V
+.method public static j(ILnk3;Ljava/lang/String;[B)V
     .locals 7
 
     .line 1
@@ -1437,7 +1614,7 @@
 
     .line 11
     .line 12
-    new-instance v1, Ldl6;
+    new-instance v1, Lbn6;
 
     .line 13
     .line 14
@@ -1457,7 +1634,7 @@
     move-object v2, p3
 
     .line 20
-    invoke-direct/range {v1 .. v6}, Ldl6;-><init>(Ljava/lang/Object;ILjava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct/range {v1 .. v6}, Lbn6;-><init>(Ljava/lang/Object;ILjava/lang/Object;Ljava/lang/Object;B)V
 
     .line 21
     .line 22
@@ -1470,83 +1647,141 @@
     return-void
 .end method
 
-.method public static j(Ljava/lang/String;)V
-    .locals 3
+.method public static k(J[BZ)[B
+    .locals 7
 
     .line 1
-    if-eqz p0, :cond_0
+    const-wide/16 v0, 0x0
 
     .line 2
     .line 3
-    invoke-static {}, Ld97;->e1()Landroid/content/SharedPreferences;
+    cmp-long v0, p0, v0
 
     .line 4
     .line 5
-    .line 6
-    move-result-object v0
+    if-eqz v0, :cond_0
 
+    .line 6
     .line 7
-    const/4 v1, 0x0
+    invoke-static {p0, p1}, Lorg/telegram/ui/Dictation/DictationLid;->m(J)Z
 
     .line 8
-    const-string v2, "tinylid_lang"
-
     .line 9
     .line 10
-    invoke-interface {v0, v2, v1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object v0
-
-    .line 14
-    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    .line 15
-    .line 16
-    .line 17
     move-result v0
 
+    .line 11
+    if-eqz v0, :cond_0
+
+    .line 12
+    .line 13
+    const/4 v4, 0x0
+
+    .line 14
+    array-length v5, p2
+
+    .line 15
+    move-wide v1, p0
+
+    .line 16
+    move-object v3, p2
+
+    .line 17
+    move v6, p3
+
     .line 18
-    if-nez v0, :cond_0
+    invoke-static/range {v1 .. v6}, Lorg/telegram/ui/Dictation/DictationLid;->nativeSpeech(J[BIIZ)[B
 
     .line 19
     .line 20
-    invoke-static {}, Ld97;->e1()Landroid/content/SharedPreferences;
-
     .line 21
+    move-result-object p0
+
     .line 22
+    goto :goto_0
+
     .line 23
-    move-result-object v0
+    :cond_0
+    move-object v3, p2
 
     .line 24
-    invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+    const/4 p0, 0x0
 
     .line 25
+    :goto_0
+    if-eqz p0, :cond_1
+
     .line 26
     .line 27
-    move-result-object v0
+    return-object p0
 
     .line 28
-    invoke-interface {v0, v2, p0}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+    :cond_1
+    const/high16 p0, -0x3da40000    # -55.0f
 
     .line 29
     .line 30
+    invoke-static {v3, p0}, Lorg/telegram/ui/Dictation/DictationLid;->l([BF)[B
+
     .line 31
+    .line 32
+    .line 33
     move-result-object p0
 
-    .line 32
-    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
-
-    .line 33
     .line 34
+    array-length p1, p0
+
     .line 35
-    :cond_0
-    return-void
+    const/16 p2, 0x3e80
+
+    .line 36
+    .line 37
+    if-ge p1, p2, :cond_2
+
+    .line 38
+    .line 39
+    array-length p1, v3
+
+    .line 40
+    const p2, 0xfa00
+
+    .line 41
+    .line 42
+    .line 43
+    if-lt p1, p2, :cond_2
+
+    .line 44
+    .line 45
+    const/high16 p1, -0x3d7e0000    # -65.0f
+
+    .line 46
+    .line 47
+    invoke-static {v3, p1}, Lorg/telegram/ui/Dictation/DictationLid;->l([BF)[B
+
+    .line 48
+    .line 49
+    .line 50
+    move-result-object p1
+
+    .line 51
+    array-length p2, p1
+
+    .line 52
+    array-length p3, p0
+
+    .line 53
+    if-le p2, p3, :cond_2
+
+    .line 54
+    .line 55
+    return-object p1
+
+    .line 56
+    :cond_2
+    return-object p0
 .end method
 
-.method public static k([B)[B
+.method public static l([BF)[B
     .locals 11
 
     .line 1
@@ -1749,179 +1984,539 @@
     add-float/2addr v4, v5
 
     .line 89
-    const/high16 v5, -0x3da40000    # -55.0f
+    invoke-static {v4, p1}, Ljava/lang/Math;->max(FF)F
 
     .line 90
     .line 91
-    invoke-static {v4, v5}, Ljava/lang/Math;->max(FF)F
-
     .line 92
-    .line 93
-    .line 94
-    move-result v4
+    move-result p1
 
+    .line 93
+    new-array v4, v0, [Z
+
+    .line 94
     .line 95
-    new-array v5, v0, [Z
+    move v5, v2
 
     .line 96
-    .line 97
-    move v6, v2
-
-    .line 98
     :goto_2
-    if-ge v6, v0, :cond_4
+    if-ge v5, v0, :cond_4
+
+    .line 97
+    .line 98
+    aget v6, v3, v5
 
     .line 99
     .line 100
-    aget v7, v3, v6
+    cmpg-float v6, v6, p1
 
     .line 101
     .line 102
-    cmpg-float v7, v7, v4
+    if-lez v6, :cond_3
 
     .line 103
     .line 104
-    if-lez v7, :cond_3
+    add-int/lit8 v6, v5, -0x7
 
     .line 105
     .line 106
-    add-int/lit8 v7, v6, -0x7
+    invoke-static {v2, v6}, Ljava/lang/Math;->max(II)I
 
     .line 107
     .line 108
-    invoke-static {v2, v7}, Ljava/lang/Math;->max(II)I
+    .line 109
+    move-result v6
+
+    .line 110
+    :goto_3
+    add-int/lit8 v7, v0, -0x1
+
+    .line 111
+    .line 112
+    add-int/lit8 v8, v5, 0x7
+
+    .line 113
+    .line 114
+    invoke-static {v7, v8}, Ljava/lang/Math;->min(II)I
+
+    .line 115
+    .line 116
+    .line 117
+    move-result v7
+
+    .line 118
+    if-gt v6, v7, :cond_3
+
+    .line 119
+    .line 120
+    const/4 v7, 0x1
+
+    .line 121
+    aput-boolean v7, v4, v6
+
+    .line 122
+    .line 123
+    add-int/lit8 v6, v6, 0x1
+
+    .line 124
+    .line 125
+    goto :goto_3
+
+    .line 126
+    :cond_3
+    add-int/lit8 v5, v5, 0x1
+
+    .line 127
+    .line 128
+    goto :goto_2
+
+    .line 129
+    :cond_4
+    move p1, v2
+
+    .line 130
+    move v3, p1
+
+    .line 131
+    :goto_4
+    if-ge p1, v0, :cond_6
+
+    .line 132
+    .line 133
+    aget-boolean v5, v4, p1
+
+    .line 134
+    .line 135
+    if-eqz v5, :cond_5
+
+    .line 136
+    .line 137
+    add-int/lit8 v3, v3, 0x1
+
+    .line 138
+    .line 139
+    :cond_5
+    add-int/lit8 p1, p1, 0x1
+
+    .line 140
+    .line 141
+    goto :goto_4
+
+    .line 142
+    :cond_6
+    mul-int/2addr v3, v1
+
+    .line 143
+    new-array p1, v3, [B
+
+    .line 144
+    .line 145
+    move v3, v2
+
+    .line 146
+    :goto_5
+    if-ge v2, v0, :cond_8
+
+    .line 147
+    .line 148
+    aget-boolean v5, v4, v2
+
+    .line 149
+    .line 150
+    if-eqz v5, :cond_7
+
+    .line 151
+    .line 152
+    mul-int/lit16 v5, v2, 0x3c0
+
+    .line 153
+    .line 154
+    invoke-static {p0, v5, p1, v3, v1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    .line 155
+    .line 156
+    .line 157
+    add-int/lit16 v3, v3, 0x3c0
+
+    .line 158
+    .line 159
+    :cond_7
+    add-int/lit8 v2, v2, 0x1
+
+    .line 160
+    .line 161
+    goto :goto_5
+
+    .line 162
+    :cond_8
+    return-object p1
+.end method
+
+.method public static m(J)Z
+    .locals 11
+
+    .line 1
+    sget-wide v0, Lorg/telegram/ui/Dictation/DictationLid;->j:J
+
+    .line 2
+    .line 3
+    cmp-long v0, p0, v0
+
+    .line 4
+    .line 5
+    const/4 v1, 0x1
+
+    .line 6
+    if-nez v0, :cond_0
+
+    .line 7
+    .line 8
+    return v1
+
+    .line 9
+    :cond_0
+    sget-object v0, Lorg/telegram/ui/Dictation/DictationAsr;->a:[Lnj3;
+
+    .line 10
+    .line 11
+    new-instance v0, Ljava/io/File;
+
+    .line 12
+    .line 13
+    invoke-static {}, Lorg/telegram/ui/Dictation/DictationAsr;->D()Ljava/io/File;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v2
+
+    .line 17
+    const-string v3, "silero_vad.onnx"
+
+    .line 18
+    .line 19
+    invoke-direct {v0, v2, v3}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+
+    .line 20
+    .line 21
+    .line 22
+    invoke-virtual {v0}, Ljava/io/File;->lastModified()J
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-wide v2
+
+    .line 26
+    invoke-virtual {v0}, Ljava/io/File;->length()J
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-wide v4
+
+    .line 30
+    xor-long/2addr v2, v4
+
+    .line 31
+    invoke-virtual {v0}, Ljava/io/File;->exists()Z
+
+    .line 32
+    .line 33
+    .line 34
+    move-result v4
+
+    .line 35
+    const/4 v5, 0x0
+
+    .line 36
+    if-eqz v4, :cond_7
+
+    .line 37
+    .line 38
+    sget-wide v6, Lorg/telegram/ui/Dictation/DictationLid;->k:J
+
+    .line 39
+    .line 40
+    cmp-long v4, p0, v6
+
+    .line 41
+    .line 42
+    if-nez v4, :cond_1
+
+    .line 43
+    .line 44
+    sget-wide v6, Lorg/telegram/ui/Dictation/DictationLid;->l:J
+
+    .line 45
+    .line 46
+    cmp-long v4, v2, v6
+
+    .line 47
+    .line 48
+    if-eqz v4, :cond_7
+
+    .line 49
+    .line 50
+    :cond_1
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    .line 51
+    .line 52
+    .line 53
+    move-result-wide v6
+
+    .line 54
+    :try_start_0
+    new-instance v4, Ljava/io/FileInputStream;
+
+    .line 55
+    .line 56
+    invoke-direct {v4, v0}, Ljava/io/FileInputStream;-><init>(Ljava/io/File;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_3
+
+    .line 57
+    .line 58
+    .line 59
+    :try_start_1
+    invoke-virtual {v0}, Ljava/io/File;->length()J
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-wide v8
+
+    .line 63
+    long-to-int v0, v8
+
+    .line 64
+    new-array v8, v0, [B
+
+    .line 65
+    .line 66
+    move v9, v5
+
+    .line 67
+    :goto_0
+    if-ge v9, v0, :cond_2
+
+    .line 68
+    .line 69
+    sub-int v10, v0, v9
+
+    .line 70
+    .line 71
+    invoke-virtual {v4, v8, v9, v10}, Ljava/io/InputStream;->read([BII)I
+
+    .line 72
+    .line 73
+    .line 74
+    move-result v10
+
+    .line 75
+    if-lez v10, :cond_2
+
+    .line 76
+    .line 77
+    add-int/2addr v9, v10
+
+    .line 78
+    goto :goto_0
+
+    .line 79
+    :cond_2
+    if-ne v9, v0, :cond_3
+
+    .line 80
+    .line 81
+    invoke-static {p0, p1, v8}, Lorg/telegram/ui/Dictation/DictationLid;->nativeSetVad(J[B)Z
+
+    .line 82
+    .line 83
+    .line 84
+    move-result v0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    .line 85
+    if-nez v0, :cond_4
+
+    .line 86
+    .line 87
+    :cond_3
+    move v1, v5
+
+    .line 88
+    :cond_4
+    :try_start_2
+    invoke-virtual {v4}, Ljava/io/InputStream;->close()V
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
+    .line 89
+    .line 90
+    .line 91
+    goto :goto_3
+
+    .line 92
+    :catchall_0
+    move-exception v0
+
+    .line 93
+    move v5, v1
+
+    .line 94
+    goto :goto_2
+
+    .line 95
+    :catchall_1
+    move-exception v0
+
+    .line 96
+    :try_start_3
+    invoke-virtual {v4}, Ljava/io/InputStream;->close()V
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_2
+
+    .line 97
+    .line 98
+    .line 99
+    goto :goto_1
+
+    .line 100
+    :catchall_2
+    move-exception v1
+
+    .line 101
+    :try_start_4
+    invoke-virtual {v0, v1}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    .line 102
+    .line 103
+    .line 104
+    :goto_1
+    throw v0
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_3
+
+    .line 105
+    :catchall_3
+    move-exception v0
+
+    .line 106
+    :goto_2
+    const-string v1, "Dictation: tinylid: can\'t read Silero VAD"
+
+    .line 107
+    .line 108
+    invoke-static {v1, v0}, Lu94;->e(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 109
     .line 110
     .line 111
-    move-result v7
+    move v1, v5
 
     .line 112
     :goto_3
-    add-int/lit8 v8, v0, -0x1
+    if-eqz v1, :cond_5
 
     .line 113
     .line 114
-    add-int/lit8 v9, v6, 0x7
+    sput-wide p0, Lorg/telegram/ui/Dictation/DictationLid;->j:J
 
     .line 115
     .line 116
-    invoke-static {v8, v9}, Ljava/lang/Math;->min(II)I
+    goto :goto_4
 
     .line 117
+    :cond_5
+    sput-wide p0, Lorg/telegram/ui/Dictation/DictationLid;->k:J
+
     .line 118
     .line 119
-    move-result v8
+    sput-wide v2, Lorg/telegram/ui/Dictation/DictationLid;->l:J
 
     .line 120
-    if-gt v7, v8, :cond_3
-
     .line 121
-    .line 122
-    const/4 v8, 0x1
+    :goto_4
+    new-instance p0, Ljava/lang/StringBuilder;
 
+    .line 122
     .line 123
-    aput-boolean v8, v5, v7
+    const-string p1, "Dictation: tinylid: Silero VAD "
 
     .line 124
     .line 125
-    add-int/lit8 v7, v7, 0x1
+    invoke-direct {p0, p1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 126
     .line 127
-    goto :goto_3
-
     .line 128
-    :cond_3
-    add-int/lit8 v6, v6, 0x1
+    if-eqz v1, :cond_6
 
     .line 129
     .line 130
-    goto :goto_2
+    const-string p1, "set"
 
     .line 131
-    :cond_4
-    move v3, v2
-
     .line 132
-    move v4, v3
+    goto :goto_5
 
     .line 133
-    :goto_4
-    if-ge v3, v0, :cond_6
+    :cond_6
+    const-string p1, "rejected"
 
     .line 134
     .line 135
-    aget-boolean v6, v5, v3
+    :goto_5
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 136
     .line 137
-    if-eqz v6, :cond_5
-
     .line 138
+    const-string p1, " in "
+
     .line 139
-    add-int/lit8 v4, v4, 0x1
-
     .line 140
-    .line 141
-    :cond_5
-    add-int/lit8 v3, v3, 0x1
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 141
     .line 142
     .line 143
-    goto :goto_4
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
     .line 144
-    :cond_6
-    mul-int/2addr v4, v1
-
     .line 145
-    new-array v3, v4, [B
-
     .line 146
+    move-result-wide v2
+
     .line 147
-    move v4, v2
+    sub-long/2addr v2, v6
 
     .line 148
-    :goto_5
-    if-ge v2, v0, :cond_8
+    invoke-virtual {p0, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
     .line 149
     .line 150
-    aget-boolean v6, v5, v2
-
     .line 151
+    const-string p1, " ms"
+
     .line 152
-    if-eqz v6, :cond_7
-
     .line 153
-    .line 154
-    mul-int/lit16 v6, v2, 0x3c0
+    invoke-static {p1, p0}, Lkx8;->s(Ljava/lang/String;Ljava/lang/StringBuilder;)V
 
+    .line 154
     .line 155
     .line 156
-    invoke-static {p0, v6, v3, v4, v1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    return v1
 
     .line 157
-    .line 158
-    .line 159
-    add-int/lit16 v4, v4, 0x3c0
-
-    .line 160
-    .line 161
     :cond_7
-    add-int/lit8 v2, v2, 0x1
-
-    .line 162
-    .line 163
-    goto :goto_5
-
-    .line 164
-    :cond_8
-    return-object v3
+    return v5
 .end method
 
-.method public static l(F[F)Laj3;
+.method public static n(F[F)Lok3;
     .locals 7
 
     .line 1
@@ -2042,7 +2637,7 @@
 
     .line 51
     :goto_1
-    new-instance v5, Laj3;
+    new-instance v5, Lok3;
 
     .line 52
     .line 53
@@ -2066,7 +2661,7 @@
 
     .line 62
     :cond_3
-    invoke-direct {v5, v0, p1, v1}, Laj3;-><init>(Ljava/lang/String;FZ)V
+    invoke-direct {v5, v0, p1, v1}, Lok3;-><init>(Ljava/lang/String;FZ)V
 
     .line 63
     .line 64
@@ -2090,8 +2685,17 @@
 .method private static native nativeLoad([B)J
 .end method
 
-.method private static native nativePredict(J[BIIZ[F)Z
+.method private static native nativePredict(J[BIIZZ[F)Z
 .end method
 
 .method private static native nativeRestrict(J[FLjava/lang/String;)Z
+.end method
+
+.method private static native nativeSetVad(J[B)Z
+.end method
+
+.method private static native nativeSpeech(J[BIIZ)[B
+.end method
+
+.method private static native nativeSpeechMs(J[FIIZ)I
 .end method

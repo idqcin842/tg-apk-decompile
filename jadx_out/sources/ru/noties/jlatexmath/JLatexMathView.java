@@ -9,10 +9,10 @@ import android.util.AttributeSet;
 import android.view.View;
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
-import ru.noties.jlatexmath.android.C1515R;
+import ru.noties.jlatexmath.android.C1511R;
 import ru.noties.jlatexmath.awt.Color;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 public class JLatexMathView extends View {
     public static final int ALIGN_CENTER = 1;
@@ -28,7 +28,7 @@ public class JLatexMathView extends View {
     private int textSize;
     private float top;
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     @Retention(RetentionPolicy.CLASS)
     public @interface Align {
     }
@@ -47,23 +47,23 @@ public class JLatexMathView extends View {
 
     private void init(Context context, AttributeSet attributeSet) {
         Drawable drawable;
-        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, C1515R.styleable.JLatexMathView);
+        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, C1511R.styleable.JLatexMathView);
         try {
-            int resourceId = obtainStyledAttributes.getResourceId(C1515R.styleable.JLatexMathView_jlmv_background, 0);
+            int resourceId = obtainStyledAttributes.getResourceId(C1511R.styleable.JLatexMathView_jlmv_background, 0);
             if (resourceId != 0) {
                 String resourceTypeName = context.getResources().getResourceTypeName(resourceId);
                 if ("drawable".equals(resourceTypeName)) {
-                    drawable = obtainStyledAttributes.getDrawable(C1515R.styleable.JLatexMathView_jlmv_background);
+                    drawable = obtainStyledAttributes.getDrawable(C1511R.styleable.JLatexMathView_jlmv_background);
                 } else {
                     if (!"color".equals(resourceTypeName)) {
                         throw new IllegalStateException("Unexpected background reference: " + context.getResources().getResourceName(resourceId) + " is of type: " + resourceTypeName + ". Supported: drawable, color");
                     }
-                    drawable = new ColorDrawable(obtainStyledAttributes.getColor(C1515R.styleable.JLatexMathView_jlmv_background, 0));
+                    drawable = new ColorDrawable(obtainStyledAttributes.getColor(C1511R.styleable.JLatexMathView_jlmv_background, 0));
                 }
             } else {
                 drawable = null;
             }
-            textSize(obtainStyledAttributes.getDimensionPixelSize(C1515R.styleable.JLatexMathView_jlmv_textSize, 0)).textColor(obtainStyledAttributes.getColor(C1515R.styleable.JLatexMathView_jlmv_textColor, Color.black.getColorInt())).background(drawable).align(obtainStyledAttributes.getInteger(C1515R.styleable.JLatexMathView_jlmv_alignVertical, 0), obtainStyledAttributes.getInteger(C1515R.styleable.JLatexMathView_jlmv_alignHorizontal, 0));
+            textSize(obtainStyledAttributes.getDimensionPixelSize(C1511R.styleable.JLatexMathView_jlmv_textSize, 0)).textColor(obtainStyledAttributes.getColor(C1511R.styleable.JLatexMathView_jlmv_textColor, Color.black.getColorInt())).background(drawable).align(obtainStyledAttributes.getInteger(C1511R.styleable.JLatexMathView_jlmv_alignVertical, 0), obtainStyledAttributes.getInteger(C1511R.styleable.JLatexMathView_jlmv_alignHorizontal, 0));
             obtainStyledAttributes.recycle();
             if (isInEditMode()) {
                 JLatexMathAndroid.init(context);

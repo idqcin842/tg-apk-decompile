@@ -1,71 +1,131 @@
 package p000;
 
-import android.app.Activity;
-import android.graphics.Canvas;
-import android.graphics.drawable.Drawable;
-import android.view.View;
-import java.util.HashSet;
+import android.content.Context;
+import org.telegram.messenger.web.R;
+import org.telegram.tgnet.p005tl.TL_chatlists;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class rc4 extends View implements zjb {
+public final class rc4 extends ad4 {
 
-    /* renamed from: a */
-    public final C1546sn f62806a;
+    /* renamed from: I */
+    public final /* synthetic */ sc4 f65796I;
 
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public rc4(sc4 sc4Var, Context context, int i, int i2) {
+        super(context, null, i, i2);
+        this.f65796I = sc4Var;
+    }
+
+    @Override // p000.ad4
     /* renamed from: b */
-    public ni0 f62807b;
+    public final void mo606b(TL_chatlists.TL_exportedChatlistInvite tL_exportedChatlistInvite) {
+        tc4 tc4Var = this.f65796I.f69043d;
+        tc4Var.f71895T1.remove(tL_exportedChatlistInvite);
+        tc4Var.m27722X0();
+        tc4Var.m27723Y0(true);
+    }
 
+    @Override // p000.ad4
     /* renamed from: c */
-    public String f62808c;
+    public final void mo607c() {
+        ht5 m10993I = ht5.m10993I(this.f65796I.f69043d.f6395c, null, this);
+        final byte b = 0;
+        m10993I.m11023b(R.drawable.msg_copy, x96.m31732M0(2131751685, null), new Runnable(this) { // from class: qc4
 
-    public rc4(Activity activity) {
-        super(activity);
-        C1546sn c1546sn = new C1546sn(true, false, false);
-        this.f62806a = c1546sn;
-        c1546sn.m24840u(-1);
-        c1546sn.f67128b = 17;
-        c1546sn.m24843x(AbstractC1097nl.m16785o());
-        c1546sn.m24842w(AbstractC1097nl.m16645M(14.0f));
-        c1546sn.setCallback(this);
-    }
+            /* renamed from: b */
+            public final /* synthetic */ rc4 f62581b;
 
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        super.onDraw(canvas);
-        C1546sn c1546sn = this.f62806a;
-        int m16655O = (int) (AbstractC1097nl.m16655O(30.0f) + c1546sn.m24823c());
-        int width = (getWidth() - m16655O) / 2;
-        int i = m16655O + width;
-        ni0 ni0Var = this.f62807b;
-        if (ni0Var != null) {
-            ni0Var.setBounds(width, 0, i, getHeight());
-            this.f62807b.draw(canvas);
+            {
+                this.f62581b = this;
+            }
+
+            @Override // java.lang.Runnable
+            public final void run() {
+                byte b2 = b;
+                rc4 rc4Var = this.f62581b;
+                switch (b2) {
+                    case 0:
+                        String str = rc4Var.f1258y;
+                        if (str != null && AbstractC0361gm.m8900g(str)) {
+                            new q01(rc4Var.f65796I.f69043d.f71896U1, null).m24317k(false).mo11281j();
+                            break;
+                        }
+                        break;
+                    case 1:
+                        rc4Var.m608d();
+                        break;
+                    default:
+                        rc4Var.m605a();
+                        break;
+                }
+            }
+        }, false);
+        final byte b2 = 1;
+        m10993I.m11023b(R.drawable.msg_qrcode, x96.m31732M0(2131750352, null), new Runnable(this) { // from class: qc4
+
+            /* renamed from: b */
+            public final /* synthetic */ rc4 f62581b;
+
+            {
+                this.f62581b = this;
+            }
+
+            @Override // java.lang.Runnable
+            public final void run() {
+                byte b22 = b2;
+                rc4 rc4Var = this.f62581b;
+                switch (b22) {
+                    case 0:
+                        String str = rc4Var.f1258y;
+                        if (str != null && AbstractC0361gm.m8900g(str)) {
+                            new q01(rc4Var.f65796I.f69043d.f71896U1, null).m24317k(false).mo11281j();
+                            break;
+                        }
+                        break;
+                    case 1:
+                        rc4Var.m608d();
+                        break;
+                    default:
+                        rc4Var.m605a();
+                        break;
+                }
+            }
+        }, false);
+        final byte b3 = 2;
+        m10993I.m11023b(R.drawable.msg_delete, x96.m31732M0(2131751457, null), new Runnable(this) { // from class: qc4
+
+            /* renamed from: b */
+            public final /* synthetic */ rc4 f62581b;
+
+            {
+                this.f62581b = this;
+            }
+
+            @Override // java.lang.Runnable
+            public final void run() {
+                byte b22 = b3;
+                rc4 rc4Var = this.f62581b;
+                switch (b22) {
+                    case 0:
+                        String str = rc4Var.f1258y;
+                        if (str != null && AbstractC0361gm.m8900g(str)) {
+                            new q01(rc4Var.f65796I.f69043d.f71896U1, null).m24317k(false).mo11281j();
+                            break;
+                        }
+                        break;
+                    case 1:
+                        rc4Var.m608d();
+                        break;
+                    default:
+                        rc4Var.m605a();
+                        break;
+                }
+            }
+        }, true);
+        if (x96.f85302a0) {
+            m10993I.f28072i = (byte) 3;
         }
-        c1546sn.draw(canvas);
-    }
-
-    @Override // android.view.View
-    public final void onSizeChanged(int i, int i2, int i3, int i4) {
-        super.onSizeChanged(i, i2, i3, i4);
-        this.f62806a.setBounds(0, 0, i, i2);
-    }
-
-    @Override // p000.zjb
-    public final void updateColors() {
-        ni0 ni0Var = this.f62807b;
-        if (ni0Var != null) {
-            ni0Var.updateColors();
-            invalidate();
-        }
-    }
-
-    @Override // android.view.View
-    public final boolean verifyDrawable(Drawable drawable) {
-        return super.verifyDrawable(drawable) || drawable == this.f62806a;
-    }
-
-    @Override // p000.zjb
-    public final void addColorKeys(HashSet hashSet) {
+        m10993I.m11026c0();
     }
 }

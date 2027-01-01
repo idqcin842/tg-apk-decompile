@@ -1,42 +1,80 @@
 package p000;
 
-import java.util.Arrays;
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ma5 {
-
-    /* renamed from: f */
-    public static final byte[] f41733f = {0, 0, 1};
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ma5 extends AnimatorListenerAdapter {
 
     /* renamed from: a */
-    public boolean f41734a;
+    public final /* synthetic */ byte f42958a;
 
     /* renamed from: b */
-    public byte f41735b;
+    public final /* synthetic */ u95 f42959b;
 
     /* renamed from: c */
-    public int f41736c;
+    public final /* synthetic */ oa5 f42960c;
 
-    /* renamed from: d */
-    public int f41737d;
+    public /* synthetic */ ma5(oa5 oa5Var, u95 u95Var, byte b) {
+        this.f42958a = b;
+        this.f42960c = oa5Var;
+        this.f42959b = u95Var;
+    }
 
-    /* renamed from: e */
-    public byte[] f41738e;
-
-    /* renamed from: a */
-    public final void m15482a(int i, int i2, byte[] bArr) {
-        if (this.f41734a) {
-            int i3 = i2 - i;
-            byte[] bArr2 = this.f41738e;
-            int length = bArr2.length;
-            int i4 = this.f41736c + i3;
-            if (length < i4) {
-                bArr2 = Arrays.copyOf(bArr2, i4 << 1);
-                this.f41738e = bArr2;
-            }
-            System.arraycopy(bArr, i, bArr2, this.f41736c, i3);
-            this.f41736c += i3;
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        byte b = this.f42958a;
+        oa5 oa5Var = this.f42960c;
+        u95 u95Var = this.f42959b;
+        switch (b) {
+            case 0:
+                oa5Var.f49983R0 = null;
+                u95Var.f74841I = false;
+                u95 u95Var2 = oa5Var.f49964I;
+                if (u95Var2 != null) {
+                    if (u95Var2.getParent() != null) {
+                        oa5Var.removeView(oa5Var.f49964I);
+                        oa5Var.f49964I.m28741e();
+                    }
+                    oa5Var.f49964I = null;
+                    break;
+                }
+                break;
+            case 1:
+                oa5Var.f50027y.m30257e();
+                oa5Var.f50016r = null;
+                u95Var.f74885r = false;
+                if (!oa5Var.f49993b) {
+                    oa5Var.m18423d();
+                    oa5Var.f49962H = null;
+                    oa5Var.f49997d = 0L;
+                }
+                oa5Var.f49995c = oa5Var.f49993b ? 1.0f : 0.0f;
+                oa5Var.mo5805j();
+                oa5Var.mo5804g(false);
+                if (!oa5Var.f49993b) {
+                    oa5Var.f50013o0.setVisibility(8);
+                    oa5Var.f50014p0.setVisibility(8);
+                    oa5Var.f50006i0.setVisibility(8);
+                    oa5Var.f50007j0.setVisibility(8);
+                    break;
+                }
+                break;
+            case 2:
+                if (u95Var.getParent() != null) {
+                    oa5Var.removeView(u95Var);
+                    u95Var.m28741e();
+                    break;
+                }
+                break;
+            default:
+                if (u95Var.getParent() != null) {
+                    oa5Var.removeView(u95Var);
+                    u95Var.m28741e();
+                    break;
+                }
+                break;
         }
     }
 }

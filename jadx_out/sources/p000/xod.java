@@ -1,89 +1,44 @@
 package p000;
 
-import android.content.Context;
-import android.net.ConnectivityManager;
-import android.net.LinkProperties;
-import android.net.Network;
 import java.util.ArrayList;
-import java.util.HashMap;
-import java.util.HashSet;
-import java.util.Iterator;
-import java.util.List;
-import java.util.Map;
-import java.util.Set;
-import p003j$.util.DesugarCollections;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class xod {
+public final class xod extends TLMethod {
+    public ArrayList<s4c> filters = new ArrayList<>();
+    public int flags;
+    public gub peer;
+    public gub saved_peer_id;
+    public int top_msg_id;
 
-    /* renamed from: j */
-    public static final la6 f84510j = new la6("ConnectivityMonitor", null);
-
-    /* renamed from: a */
-    public final tcf f84511a;
-
-    /* renamed from: c */
-    public final ConnectivityManager f84513c;
-
-    /* renamed from: f */
-    public boolean f84516f;
-
-    /* renamed from: g */
-    public final Context f84517g;
-
-    /* renamed from: h */
-    public final Object f84518h = new Object();
-
-    /* renamed from: i */
-    public final Set f84519i = DesugarCollections.synchronizedSet(new HashSet());
-
-    /* renamed from: d */
-    public final Map f84514d = DesugarCollections.synchronizedMap(new HashMap());
-
-    /* renamed from: e */
-    public final List f84515e = DesugarCollections.synchronizedList(new ArrayList());
-
-    /* renamed from: b */
-    public final qod f84512b = new qod(this);
-
-    public xod(Context context, tcf tcfVar) {
-        this.f84511a = tcfVar;
-        this.f84517g = context;
-        this.f84513c = (ConnectivityManager) context.getSystemService("connectivity");
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return Vector.TLDeserialize(inputSerializedData, i, z, new wod((byte) 0));
     }
 
-    /* renamed from: a */
-    public final void m30895a(Network network, LinkProperties linkProperties) {
-        synchronized (this.f84518h) {
-            if (this.f84514d == null || this.f84515e == null) {
-                return;
-            }
-            f84510j.m14717b("a new network is available", new Object[0]);
-            if (this.f84514d.containsKey(network)) {
-                this.f84515e.remove(network);
-            }
-            this.f84514d.put(network, linkProperties);
-            this.f84515e.add(network);
-            m30896b();
-        }
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.getSearchCounters";
     }
 
-    /* renamed from: b */
-    public final void m30896b() {
-        if (this.f84511a == null) {
-            return;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(465367808);
+        int flag = TLObject.setFlag(this.flags, 4, this.saved_peer_id != null);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        this.peer.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.saved_peer_id.serializeToStream(outputSerializedData);
         }
-        synchronized (this.f84519i) {
-            Iterator it = this.f84519i.iterator();
-            while (it.hasNext()) {
-                if (it.next() != null) {
-                    throw new ClassCastException();
-                }
-                if (!this.f84511a.f69949a.isShutdown()) {
-                    this.f84511a.execute(new cga((Object) this, (byte) 29));
-                }
-            }
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeInt32(this.top_msg_id);
         }
+        Vector.serialize(outputSerializedData, this.filters);
     }
 }

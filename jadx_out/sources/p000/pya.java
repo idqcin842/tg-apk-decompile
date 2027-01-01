@@ -1,38 +1,60 @@
 package p000;
 
-import p003j$.util.Objects;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
 public final class pya {
 
     /* renamed from: a */
-    public final String f58507a;
+    public r8c f61383a;
 
     /* renamed from: b */
-    public final String f58508b;
+    public h27 f61384b;
+
+    /* renamed from: a */
+    public final int m24159a() {
+        r8c r8cVar = this.f61383a;
+        if (r8cVar instanceof s8c) {
+            return ((s8c) r8cVar).forwards;
+        }
+        if (r8cVar instanceof t8c) {
+            return ((t8c) r8cVar).forwards;
+        }
+        return 0;
+    }
+
+    /* renamed from: b */
+    public final int m24160b() {
+        r8c r8cVar = this.f61383a;
+        if (r8cVar instanceof s8c) {
+            return ((s8c) r8cVar).msg_id;
+        }
+        if (r8cVar instanceof t8c) {
+            return ((t8c) r8cVar).story_id;
+        }
+        return 0;
+    }
 
     /* renamed from: c */
-    public final qya f58509c;
-
-    public pya(String str, String str2, qya qyaVar) {
-        this.f58507a = str;
-        this.f58508b = str2;
-        this.f58509c = qyaVar;
+    public final int m24161c() {
+        r8c r8cVar = this.f61383a;
+        if (r8cVar instanceof s8c) {
+            return ((s8c) r8cVar).reactions;
+        }
+        if (r8cVar instanceof t8c) {
+            return ((t8c) r8cVar).reactions;
+        }
+        return 0;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    /* renamed from: d */
+    public final int m24162d() {
+        r8c r8cVar = this.f61383a;
+        if (r8cVar instanceof s8c) {
+            return ((s8c) r8cVar).views;
         }
-        if (!(obj instanceof pya)) {
-            return false;
+        if (r8cVar instanceof t8c) {
+            return ((t8c) r8cVar).views;
         }
-        pya pyaVar = (pya) obj;
-        return this.f58507a.equals(pyaVar.f58507a) && this.f58508b.equals(pyaVar.f58508b) && this.f58509c.equals(pyaVar.f58509c);
-    }
-
-    public final int hashCode() {
-        return Objects.hash(this.f58507a, this.f58508b, this.f58509c);
+        return 0;
     }
 }

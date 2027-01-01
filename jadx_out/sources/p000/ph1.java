@@ -1,45 +1,57 @@
 package p000;
 
-import android.animation.ValueAnimator;
+import java.util.Iterator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class ph1 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ph1 implements Iterable {
 
     /* renamed from: a */
-    public final byte f57125a;
+    public final char f59318a;
 
     /* renamed from: b */
-    public int f57126b;
+    public final char f59319b;
 
-    /* renamed from: c */
-    public float f57127c;
-
-    /* renamed from: d */
-    public float f57128d;
-
-    /* renamed from: e */
-    public ValueAnimator f57129e;
-
-    /* renamed from: f */
-    public float f57130f = 0.0f;
-
-    /* renamed from: g */
-    public final /* synthetic */ rh1 f57131g;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public ph1(rh1 rh1Var, int i) {
-        this.f57131g = rh1Var;
-        this.f57125a = i;
+    static {
+        new ph1((char) 1, (char) 0);
     }
 
-    /* renamed from: a */
-    public final void m21834a() {
-        ValueAnimator ofFloat = ValueAnimator.ofFloat(0.0f, 1.0f);
-        this.f57129e = ofFloat;
-        ofFloat.setDuration(600L);
-        this.f57129e.setInterpolator(bd0.f5379D1);
-        this.f57129e.addUpdateListener(new C0339g0(this, (byte) 28));
-        this.f57129e.start();
+    public ph1(char c, char c2) {
+        this.f59318a = c;
+        this.f59319b = (char) ihh.m11872a(c, c2, 1);
+    }
+
+    public final boolean equals(Object obj) {
+        ph1 ph1Var;
+        char c;
+        char c2;
+        if (!(obj instanceof ph1)) {
+            return false;
+        }
+        char c3 = this.f59318a;
+        char c4 = this.f59319b;
+        if (c3 >= c4 && c3 != c4 && (c = (ph1Var = (ph1) obj).f59318a) >= (c2 = ph1Var.f59319b) && c != c2) {
+            return true;
+        }
+        ph1 ph1Var2 = (ph1) obj;
+        return c3 == ph1Var2.f59318a && c4 == ph1Var2.f59319b;
+    }
+
+    public final int hashCode() {
+        char c = this.f59318a;
+        char c2 = this.f59319b;
+        if (c < c2 || c == c2) {
+            return (c * 31) + c2;
+        }
+        return -1;
+    }
+
+    @Override // java.lang.Iterable
+    public final Iterator iterator() {
+        return new oh1(this.f59318a, this.f59319b);
+    }
+
+    public final String toString() {
+        return this.f59318a + ".." + this.f59319b;
     }
 }

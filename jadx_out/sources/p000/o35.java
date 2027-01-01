@@ -1,51 +1,58 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.view.View;
-import androidx.recyclerview.widget.RecyclerView;
-import org.telegram.p006ui.LaunchActivity;
+import android.app.AlertDialog;
+import android.hardware.fingerprint.FingerprintManager;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class o35 extends h49 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class o35 extends FingerprintManager.AuthenticationCallback {
 
-    /* renamed from: g3 */
-    public final /* synthetic */ w55 f47653g3;
+    /* renamed from: a */
+    public final /* synthetic */ p35 f49222a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public o35(w55 w55Var, LaunchActivity launchActivity) {
-        super(launchActivity, null);
-        this.f47653g3 = w55Var;
+    public o35(p35 p35Var) {
+        this.f49222a = p35Var;
     }
 
-    @Override // p000.h49, androidx.recyclerview.widget.RecyclerView, android.view.ViewGroup
-    public final boolean drawChild(Canvas canvas, View view, long j) {
-        b65 b65Var = (b65) view;
-        w55 w55Var = this.f47653g3;
-        f55 f55Var = w55Var.f79448F1;
-        s35 s35Var = w55Var.f79490P3;
-        if (s35Var.f89323r == null && !w55Var.f79642z4.mo7407k()) {
-            b65Var.setAlpha(1.0f);
-            b65Var.setTranslationX(0.0f);
-            b65Var.setTranslationY(0.0f);
+    @Override // android.hardware.fingerprint.FingerprintManager.AuthenticationCallback
+    public final void onAuthenticationError(int i, CharSequence charSequence) {
+        if (this.f49222a.m22316f()) {
+            p35 p35Var = this.f49222a;
+            if (p35Var.f57814f) {
+                return;
+            }
+            if (i == 5) {
+                p35Var.m22313c("AUTH_CANCELED");
+            } else {
+                p35Var.m22311a();
+            }
         }
-        o35 o35Var = w55Var.f79534a4;
-        b65Var.getClass();
-        o35Var.getClass();
-        if (RecyclerView.m1530S(b65Var) == -1 && b65Var.getRenderer() != null) {
-            return true;
+    }
+
+    @Override // android.hardware.fingerprint.FingerprintManager.AuthenticationCallback
+    public final void onAuthenticationFailed() {
+        AlertDialog alertDialog;
+        if (!this.f49222a.m22316f() || (alertDialog = this.f49222a.f57817i) == null) {
+            return;
         }
-        if (b65Var.getTranslationY() == 0.0f || b65Var.getRenderer() == null || b65Var.getRenderer().f82706c == null) {
-            return super.drawChild(canvas, view, j);
+        alertDialog.setMessage(x96.m31732M0(2131742492, null));
+    }
+
+    @Override // android.hardware.fingerprint.FingerprintManager.AuthenticationCallback
+    public final void onAuthenticationHelp(int i, CharSequence charSequence) {
+        AlertDialog alertDialog;
+        if (!this.f49222a.m22316f() || (alertDialog = this.f49222a.f57817i) == null) {
+            return;
         }
-        float top = f55Var.getTop() - getTop();
-        float measuredHeight = f55Var.getMeasuredHeight() + top;
-        float f = s35Var.f89302c;
-        canvas.save();
-        float f2 = 1.0f - f;
-        canvas.clipRect(0.0f, top * f2, getMeasuredWidth(), (getMeasuredHeight() * f) + (measuredHeight * f2));
-        boolean drawChild = super.drawChild(canvas, view, j);
-        canvas.restore();
-        return drawChild;
+        alertDialog.setMessage(charSequence);
+    }
+
+    @Override // android.hardware.fingerprint.FingerprintManager.AuthenticationCallback
+    public final void onAuthenticationSucceeded(FingerprintManager.AuthenticationResult authenticationResult) {
+        p35 p35Var = this.f49222a;
+        if (p35Var.f57814f) {
+            return;
+        }
+        p35Var.m22313c(null);
     }
 }

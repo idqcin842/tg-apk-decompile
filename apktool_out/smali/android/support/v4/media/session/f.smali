@@ -1,6 +1,6 @@
 .class public final Landroid/support/v4/media/session/f;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
@@ -159,7 +159,7 @@
     return-object v0
 .end method
 
-.method public final c(IJF)V
+.method public final c(FIJ)V
     .locals 2
 
     .line 1
@@ -171,11 +171,11 @@
     move-result-wide v0
 
     .line 5
-    iput p1, p0, Landroid/support/v4/media/session/f;->b:I
+    iput p2, p0, Landroid/support/v4/media/session/f;->b:I
 
     .line 6
     .line 7
-    iput-wide p2, p0, Landroid/support/v4/media/session/f;->c:J
+    iput-wide p3, p0, Landroid/support/v4/media/session/f;->c:J
 
     .line 8
     .line 9
@@ -183,7 +183,7 @@
 
     .line 10
     .line 11
-    iput p4, p0, Landroid/support/v4/media/session/f;->d:F
+    iput p1, p0, Landroid/support/v4/media/session/f;->d:F
 
     .line 12
     .line 13

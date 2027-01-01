@@ -1,116 +1,202 @@
 package p000;
 
-import android.content.Context;
+import android.content.DialogInterface;
+import android.os.Bundle;
+import android.view.ViewParent;
+import androidx.recyclerview.widget.RecyclerView;
+import org.telegram.messenger.web.R;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.PhotoViewer;
+import org.telegram.p006ui.ProfileActivity;
+import org.telegram.tgnet.ConnectionsManager;
 import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_payments;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class cd1 implements v8c {
+public final class cd1 implements ei1 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f8131a;
+    public final /* synthetic */ ed1 f8134a;
 
-    /* renamed from: b */
-    public final /* synthetic */ Object f8132b;
-
-    /* renamed from: c */
-    public final /* synthetic */ Context f8133c;
-
-    /* renamed from: d */
-    public final /* synthetic */ int f8134d;
-
-    /* renamed from: e */
-    public final /* synthetic */ long f8135e;
-
-    /* renamed from: f */
-    public final /* synthetic */ ckb f8136f;
-
-    public /* synthetic */ cd1(Object obj, Context context, int i, long j, ckb ckbVar, byte b) {
-        this.f8131a = b;
-        this.f8132b = obj;
-        this.f8133c = context;
-        this.f8134d = i;
-        this.f8135e = j;
-        this.f8136f = ckbVar;
+    public cd1(ed1 ed1Var) {
+        this.f8134a = ed1Var;
     }
 
-    @Override // p000.v8c
-    /* renamed from: a */
-    public final void mo82a(Object obj) {
-        byte b = this.f8131a;
-        Object obj2 = this.f8132b;
-        switch (b) {
-            case 0:
-                final lu0 lu0Var = (lu0) obj2;
-                final TLRPC.UserFull userFull = (TLRPC.UserFull) obj;
-                final byte b2 = 0;
-                final Context context = this.f8133c;
-                final int i = this.f8134d;
-                final long j = this.f8135e;
-                final ckb ckbVar = this.f8136f;
-                AbstractC1097nl.m16739e3(new Runnable() { // from class: dd1
-                    @Override // java.lang.Runnable
-                    public final void run() {
-                        byte b3 = b2;
-                        lu0 lu0Var2 = lu0Var;
-                        TLRPC.UserFull userFull2 = userFull;
-                        switch (b3) {
-                            case 0:
-                                if (userFull2 != null && userFull2.starref_program != null) {
-                                    lu0Var2.dismiss();
-                                    od1.m17432J0(context, i, userFull2.starref_program, j, ckbVar, true);
-                                    break;
-                                }
-                                break;
-                            default:
-                                if (userFull2 != null && userFull2.starref_program != null) {
-                                    lu0Var2.dismiss();
-                                    od1.m17432J0(context, i, userFull2.starref_program, j, ckbVar, true);
-                                    break;
-                                }
-                                break;
-                        }
-                    }
-                });
-                break;
-            case 1:
-                final lu0 lu0Var2 = (lu0) obj2;
-                final TLRPC.UserFull userFull2 = (TLRPC.UserFull) obj;
-                final byte b3 = 1;
-                final Context context2 = this.f8133c;
-                final int i2 = this.f8134d;
-                final long j2 = this.f8135e;
-                final ckb ckbVar2 = this.f8136f;
-                AbstractC1097nl.m16739e3(new Runnable() { // from class: dd1
-                    @Override // java.lang.Runnable
-                    public final void run() {
-                        byte b32 = b3;
-                        lu0 lu0Var22 = lu0Var2;
-                        TLRPC.UserFull userFull22 = userFull2;
-                        switch (b32) {
-                            case 0:
-                                if (userFull22 != null && userFull22.starref_program != null) {
-                                    lu0Var22.dismiss();
-                                    od1.m17432J0(context2, i2, userFull22.starref_program, j2, ckbVar2, true);
-                                    break;
-                                }
-                                break;
-                            default:
-                                if (userFull22 != null && userFull22.starref_program != null) {
-                                    lu0Var22.dismiss();
-                                    od1.m17432J0(context2, i2, userFull22.starref_program, j2, ckbVar2, true);
-                                    break;
-                                }
-                                break;
-                        }
-                    }
-                });
-                break;
-            default:
-                ((lu0[]) obj2)[0].dismiss();
-                od1.m17433K0(this.f8133c, this.f8134d, (TL_payments.connectedBotStarRef) obj, this.f8135e, this.f8136f);
-                break;
+    @Override // p000.ei1
+    /* renamed from: C1 */
+    public final boolean mo3359C1(hi1 hi1Var, float f, float f2) {
+        gd1 gd1Var = this.f8134a.f15190n;
+        int i = gd1.f21935U0;
+        return gd1Var.m8292U0(hi1Var, 0.0f, 0.0f);
+    }
+
+    @Override // p000.ei1
+    /* renamed from: L */
+    public final void mo3363L(hi1 hi1Var) {
+        gd1 gd1Var = this.f8134a.f15190n;
+        h27 messageObject = hi1Var.getMessageObject();
+        if (messageObject.f25203D == 22) {
+            gf1 gf1Var = new gf1(mo3366a());
+            gf1Var.f22245p0 = gd1Var;
+            gd1Var.presentFragment(gf1Var);
+            return;
         }
+        PhotoViewer.m20669s0().m20744U1(null, gd1Var, null);
+        TLRPC.PhotoSize m24569y = q94.m24569y(messageObject.f25371p0, 640, false, null, false);
+        if (m24569y == null) {
+            PhotoViewer.m20669s0().m20805m1(messageObject, null, 0L, 0L, 0L, gd1Var.f21943G0);
+        } else {
+            PhotoViewer.m20669s0().m20801l1(m24569y.location, fm5.m7240i(m24569y, messageObject.f25345k.action.photo), gd1Var.f21943G0);
+        }
+    }
+
+    @Override // p000.ei1
+    /* renamed from: N0 */
+    public final void mo3364N0(long j) {
+        int i;
+        int i2;
+        gd1 gd1Var = this.f8134a.f15190n;
+        if (j < 0) {
+            Bundle bundle = new Bundle();
+            bundle.putLong("chat_id", -j);
+            i2 = ((AbstractC1224e) gd1Var).currentAccount;
+            if (ra7.m25539w1(i2).m25553C(bundle, gd1Var, null, null)) {
+                gd1Var.presentFragment(new pr1(bundle), true);
+                return;
+            }
+            return;
+        }
+        i = ((AbstractC1224e) gd1Var).currentAccount;
+        if (j != sue.m27337h(i).m27344e()) {
+            Bundle m7171k = fk6.m7171k(j, "user_id");
+            gd1Var.m8289R0(m7171k, j);
+            ProfileActivity profileActivity = new ProfileActivity(m7171k, null);
+            profileActivity.m21132V3(0);
+            gd1Var.presentFragment(profileActivity);
+        }
+    }
+
+    @Override // p000.ei1
+    /* renamed from: Q0 */
+    public final void mo3365Q0(oob oobVar) {
+        int i;
+        gd1 gd1Var = this.f8134a.f15190n;
+        if (gd1Var.f21942F0) {
+            return;
+        }
+        Object obj = gd1Var.f21940D0.containsKey(oobVar.link) ? gd1Var.f21940D0.get(oobVar.link) : null;
+        if (obj != null) {
+            if (obj instanceof k0d) {
+                gd1Var.m8308m1((k0d) obj, gd1Var.f21941E0);
+                return;
+            } else {
+                pp2.m23215u(null, 2131748552, q01.m24279b0(gd1Var), R.raw.linkbroken, 36);
+                return;
+            }
+        }
+        end endVar = new end();
+        endVar.peer = gd1Var.getMessagesController().m25785n1(-gd1Var.f21986f.f37727id);
+        endVar.link = oobVar.link;
+        gd1Var.f21942F0 = true;
+        final boolean[] zArr = new boolean[1];
+        DialogC1643ve dialogC1643ve = new DialogC1643ve(3, null, gd1Var.getParentActivity());
+        dialogC1643ve.setOnCancelListener(new DialogInterface.OnCancelListener() { // from class: bd1
+            @Override // android.content.DialogInterface.OnCancelListener
+            public final void onCancel(DialogInterface dialogInterface) {
+                cd1.this.f8134a.f15190n.f21942F0 = false;
+                zArr[0] = true;
+            }
+        });
+        dialogC1643ve.mo2231r(300L);
+        int sendRequest = gd1Var.getConnectionsManager().sendRequest(endVar, new pr0((Object) this, (Object) oobVar, (Object) zArr, (Object) dialogC1643ve, (byte) 2));
+        ConnectionsManager connectionsManager = gd1Var.getConnectionsManager();
+        i = ((AbstractC1224e) gd1Var).classGuid;
+        connectionsManager.bindRequestToGuid(sendRequest, i);
+    }
+
+    @Override // p000.ei1
+    /* renamed from: a */
+    public final long mo3366a() {
+        return -this.f8134a.f15190n.f21986f.f37727id;
+    }
+
+    @Override // p000.ei1
+    /* renamed from: d */
+    public final long mo3367d() {
+        return 0L;
+    }
+
+    @Override // p000.ei1
+    /* renamed from: j */
+    public final boolean mo3369j() {
+        return true;
+    }
+
+    @Override // p000.ei1
+    /* renamed from: j1 */
+    public final void mo3370j1(hi1 hi1Var) {
+        gd1 gd1Var = this.f8134a.f15190n;
+        if (gd1Var.f22008w != null) {
+            ViewParent parent = hi1Var.getParent();
+            C0959jv c0959jv = gd1Var.f22008w;
+            if (parent == c0959jv) {
+                c0959jv.getClass();
+                int m1267U = RecyclerView.m1267U(hi1Var);
+                if (m1267U != -1) {
+                    gd1Var.f21946I.mo4053g(m1267U);
+                }
+            }
+        }
+    }
+
+    @Override // p000.ei1
+    /* renamed from: x0 */
+    public final AbstractC1224e mo3374x0() {
+        return this.f8134a.f15190n;
+    }
+
+    @Override // p000.ei1
+    /* renamed from: d1 */
+    public final void mo3368d1(hi1 hi1Var) {
+    }
+
+    @Override // p000.ei1
+    /* renamed from: k1 */
+    public final void mo3371k1(hi1 hi1Var) {
+    }
+
+    @Override // p000.ei1
+    /* renamed from: l */
+    public final void mo3372l(hi1 hi1Var) {
+    }
+
+    @Override // p000.ei1
+    /* renamed from: D */
+    public final void mo3360D(hi1 hi1Var, String str) {
+    }
+
+    @Override // p000.ei1
+    /* renamed from: F0 */
+    public final void mo3362F0(hi1 hi1Var, int i) {
+    }
+
+    @Override // p000.ei1
+    /* renamed from: E */
+    public final void mo3361E(hi1 hi1Var, int i, int i2) {
+    }
+
+    @Override // p000.ei1
+    /* renamed from: l1 */
+    public final void mo3373l1(g72 g72Var, TLRPC.Document document, TLRPC.VideoSize videoSize) {
+    }
+
+    @Override // p000.ei1
+    /* renamed from: y1 */
+    public final void mo3375y1(hi1 hi1Var, TLRPC.TL_premiumGiftOption tL_premiumGiftOption, String str) {
+    }
+
+    @Override // p000.ei1
+    /* renamed from: C0 */
+    public final void mo3358C0(hi1 hi1Var, TLRPC.ReactionCount reactionCount, boolean z, float f, float f2) {
     }
 }

@@ -1,89 +1,73 @@
 package p000;
 
-import java.nio.ByteBuffer;
-import java.util.ArrayList;
+import android.app.Activity;
+import android.view.MotionEvent;
+import android.view.View;
+import android.widget.FrameLayout;
+import android.widget.TextView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class j30 {
-
-    /* renamed from: a */
-    public final n69 f32981a;
-
-    /* renamed from: b */
-    public final ArrayList f32982b = new ArrayList();
-
-    /* renamed from: c */
-    public ByteBuffer[] f32983c = new ByteBuffer[0];
-
-    /* renamed from: d */
-    public boolean f32984d;
-
-    public j30(n69 n69Var) {
-        this.f32981a = n69Var;
-        k30 k30Var = k30.f35712e;
-        this.f32984d = false;
-    }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class j30 extends FrameLayout {
 
     /* renamed from: a */
-    public final int m12963a() {
-        return this.f32983c.length - 1;
-    }
+    public final /* synthetic */ byte f32938a;
 
     /* renamed from: b */
-    public final boolean m12964b() {
-        return this.f32984d && ((o30) this.f32982b.get(m12963a())).mo7140a() && !this.f32983c[m12963a()].hasRemaining();
+    public final /* synthetic */ g40 f32939b;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ j30(g40 g40Var, Activity activity, byte b) {
+        super(activity);
+        this.f32938a = b;
+        this.f32939b = g40Var;
     }
 
-    /* renamed from: c */
-    public final boolean m12965c() {
-        return !this.f32982b.isEmpty();
-    }
-
-    /* renamed from: d */
-    public final void m12966d(ByteBuffer byteBuffer) {
-        boolean z;
-        for (boolean z2 = true; z2; z2 = z) {
-            z = false;
-            int i = 0;
-            while (i <= m12963a()) {
-                if (!this.f32983c[i].hasRemaining()) {
-                    ArrayList arrayList = this.f32982b;
-                    o30 o30Var = (o30) arrayList.get(i);
-                    if (!o30Var.mo7140a()) {
-                        ByteBuffer byteBuffer2 = i > 0 ? this.f32983c[i - 1] : byteBuffer.hasRemaining() ? byteBuffer : o30.f47640a;
-                        long remaining = byteBuffer2.remaining();
-                        o30Var.mo7142d(byteBuffer2);
-                        this.f32983c[i] = o30Var.mo7141b();
-                        z |= remaining - ((long) byteBuffer2.remaining()) > 0 || this.f32983c[i].hasRemaining();
-                    } else if (!this.f32983c[i].hasRemaining() && i < m12963a()) {
-                        ((o30) arrayList.get(i + 1)).mo17194f();
-                    }
+    @Override // android.widget.FrameLayout, android.view.ViewGroup, android.view.View
+    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
+        TextView textView;
+        byte b = this.f32938a;
+        g40 g40Var = this.f32939b;
+        switch (b) {
+            case 0:
+                View[] viewArr = g40Var.f20093f2;
+                int m27882E = tj8.m27882E(248.0f, i3 - i, 4);
+                for (int i5 = 0; i5 < 5; i5++) {
+                    int m8796M = (m27882E * i5) + AbstractC0361gm.m8796M((i5 * 48) + 4);
+                    int m8796M2 = AbstractC0361gm.m8796M(9.0f);
+                    View view = viewArr[i5];
+                    view.layout(m8796M, m8796M2, view.getMeasuredWidth() + m8796M, viewArr[i5].getMeasuredHeight() + m8796M2);
                 }
-                i++;
-            }
+                break;
+            case 1:
+            default:
+                super.onLayout(z, i, i2, i3, i4);
+                break;
+            case 2:
+                super.onLayout(z, i, i2, i3, i4);
+                C1412p7 c1412p7 = g40Var.f20071N1;
+                if (c1412p7 != null && (textView = g40Var.f20080S1) != null) {
+                    int left = (textView.getLeft() - AbstractC0361gm.m8796M(4.0f)) - c1412p7.getMeasuredWidth();
+                    c1412p7.layout(left, c1412p7.getTop(), c1412p7.getMeasuredWidth() + left, c1412p7.getBottom());
+                    break;
+                }
+                break;
         }
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (obj instanceof j30) {
-            n69 n69Var = ((j30) obj).f32981a;
-            n69 n69Var2 = this.f32981a;
-            if (n69Var2.f44577d == n69Var.f44577d) {
-                for (int i = 0; i < n69Var2.f44577d; i++) {
-                    if (n69Var2.get(i) == n69Var.get(i)) {
-                    }
+    @Override // android.view.View
+    public final boolean onTouchEvent(MotionEvent motionEvent) {
+        switch (this.f32938a) {
+            case 1:
+                g40 g40Var = this.f32939b;
+                if (g40Var.f20088a2.getTag() != null) {
+                    g40Var.m7680M0(false, true);
                 }
                 return true;
-            }
+            case 2:
+                return true;
+            default:
+                return super.onTouchEvent(motionEvent);
         }
-        return false;
-    }
-
-    public final int hashCode() {
-        return this.f32981a.hashCode();
     }
 }

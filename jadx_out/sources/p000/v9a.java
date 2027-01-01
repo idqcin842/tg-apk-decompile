@@ -1,55 +1,56 @@
 package p000;
 
-import android.view.View;
-import androidx.recyclerview.widget.RecyclerView;
+import android.graphics.Color;
+import android.opengl.GLES20;
+import java.util.HashMap;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class v9a extends z49 {
+public final class v9a {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f75535a;
+    public int f78248a;
 
     /* renamed from: b */
-    public final /* synthetic */ saa f75536b;
+    public HashMap f78249b;
 
-    public /* synthetic */ v9a(saa saaVar, byte b) {
-        this.f75535a = b;
-        this.f75536b = saaVar;
+    /* renamed from: a */
+    public static void m29992a(int i, int i2) {
+        GLES20.glUniform4f(i, Color.red(i2) / 255.0f, Color.green(i2) / 255.0f, Color.blue(i2) / 255.0f, Color.alpha(i2) / 255.0f);
     }
 
-    @Override // p000.z49
     /* renamed from: b */
-    public final void mo1931b(RecyclerView recyclerView, int i, int i2) {
-        wy0 wy0Var;
-        byte b = this.f75535a;
-        saa saaVar = this.f75536b;
-        switch (b) {
-            case 0:
-                if (i2 != 0) {
-                    saaVar.m24339P0();
-                    saaVar.f65947h2 = saaVar.f65945g2;
-                }
-                sz0 sz0Var = sz0.f68751x;
-                if (sz0Var != null && (wy0Var = sz0Var.f68756e) != null && (wy0Var.getParent() instanceof View) && ((View) sz0.f68751x.f68756e.getParent()).getParent() == saaVar.f65968s1) {
-                    sz0.m25307e();
-                    break;
-                }
-                break;
-            case 1:
-                if (i2 != 0) {
-                    saaVar.m24339P0();
-                    saaVar.f65947h2 = saaVar.f65945g2;
-                    break;
-                }
-                break;
-            default:
-                if (i2 != 0) {
-                    saaVar.m24339P0();
-                    saaVar.f65947h2 = saaVar.f65945g2;
-                    break;
-                }
-                break;
+    public static pr6 m29993b(int i, String str) {
+        int glCreateShader = GLES20.glCreateShader(i);
+        GLES20.glShaderSource(glCreateShader, str);
+        GLES20.glCompileShader(glCreateShader);
+        int[] iArr = new int[1];
+        GLES20.glGetShaderiv(glCreateShader, 35713, iArr, 0);
+        if (iArr[0] == 0 && uy0.f76835a) {
+            u94.m28729d(GLES20.glGetShaderInfoLog(glCreateShader));
         }
+        int i2 = iArr[0];
+        pr6 pr6Var = new pr6();
+        pr6Var.f60875a = glCreateShader;
+        pr6Var.f60876b = i2;
+        return pr6Var;
+    }
+
+    /* renamed from: c */
+    public static void m29994c(int i, int i2, int i3) {
+        if (i != 0) {
+            GLES20.glDeleteShader(i);
+        }
+        if (i2 != 0) {
+            GLES20.glDeleteShader(i2);
+        }
+        if (i3 != 0) {
+            GLES20.glDeleteProgram(i);
+        }
+    }
+
+    /* renamed from: d */
+    public final int m29995d(String str) {
+        return ((Integer) this.f78249b.get(str)).intValue();
     }
 }

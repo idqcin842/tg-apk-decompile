@@ -1,99 +1,45 @@
 package p000;
 
-import android.content.Context;
-import android.content.Intent;
-import android.os.IBinder;
-import android.os.IInterface;
-import android.os.Looper;
-import com.google.android.gms.auth.api.signin.GoogleSignInOptions;
-import com.google.android.gms.common.api.Scope;
 import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.HashMap;
-import java.util.HashSet;
-import java.util.Set;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class o5d extends fw4 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class o5d extends TLObject {
+    public TLRPC.Photo photo;
+    public ArrayList<ioc> users;
 
-    /* renamed from: F */
-    public final GoogleSignInOptions f47945F;
-
-    public o5d(Context context, Looper looper, do2 do2Var, GoogleSignInOptions googleSignInOptions, lw4 lw4Var, mw4 mw4Var) {
-        super(91, do2Var, lw4Var, mw4Var, context, looper);
-        gx4 gx4Var;
-        Set<Scope> set = (Set) do2Var.f13274b;
-        if (googleSignInOptions != null) {
-            gx4Var = new gx4();
-            gx4Var.f25220a = new HashSet();
-            gx4Var.f25227h = new HashMap();
-            gx4Var.f25220a = new HashSet(googleSignInOptions.f9443b);
-            gx4Var.f25221b = googleSignInOptions.f9446e;
-            gx4Var.f25222c = googleSignInOptions.f9447f;
-            gx4Var.f25223d = googleSignInOptions.f9445d;
-            gx4Var.f25224e = googleSignInOptions.f9448h;
-            gx4Var.f25225f = googleSignInOptions.f9444c;
-            gx4Var.f25226g = googleSignInOptions.f9449n;
-            gx4Var.f25227h = GoogleSignInOptions.m4399c(googleSignInOptions.f9450r);
-            gx4Var.f25228i = googleSignInOptions.f9451s;
+    /* renamed from: a */
+    public static o5d m18303a(InputSerializedData inputSerializedData, int i, boolean z) {
+        o5d o5dVar;
+        if (539045032 != i) {
+            o5dVar = null;
         } else {
-            gx4Var = new gx4();
-            gx4Var.f25220a = new HashSet();
-            gx4Var.f25227h = new HashMap();
+            o5dVar = new o5d();
+            o5dVar.users = new ArrayList<>();
         }
-        gx4Var.f25228i = h5d.m10229a();
-        if (!set.isEmpty()) {
-            for (Scope scope : set) {
-                HashSet hashSet = gx4Var.f25220a;
-                hashSet.add(scope);
-                hashSet.addAll(Arrays.asList(new Scope[0]));
-            }
-        }
-        HashSet hashSet2 = gx4Var.f25220a;
-        if (hashSet2.contains(GoogleSignInOptions.f9437F)) {
-            Scope scope2 = GoogleSignInOptions.f9436E;
-            if (hashSet2.contains(scope2)) {
-                hashSet2.remove(scope2);
-            }
-        }
-        if (gx4Var.f25223d && (gx4Var.f25225f == null || !hashSet2.isEmpty())) {
-            hashSet2.add(GoogleSignInOptions.f9441y);
-        }
-        this.f47945F = new GoogleSignInOptions(3, new ArrayList(hashSet2), gx4Var.f25225f, gx4Var.f25223d, gx4Var.f25221b, gx4Var.f25222c, gx4Var.f25224e, gx4Var.f25226g, gx4Var.f25227h, gx4Var.f25228i);
+        return (o5d) TLObject.TLdeserialize("photos.photo", o5dVar, inputSerializedData, i, z);
     }
 
-    @Override // p000.td0
-    /* renamed from: b */
-    public final IInterface mo940b(IBinder iBinder) {
-        if (iBinder == null) {
-            return null;
-        }
-        IInterface queryLocalInterface = iBinder.queryLocalInterface("com.google.android.gms.auth.api.signin.internal.ISignInService");
-        return queryLocalInterface instanceof y5d ? (y5d) queryLocalInterface : new y5d(iBinder, "com.google.android.gms.auth.api.signin.internal.ISignInService", (byte) 2);
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "photos.photo";
     }
 
-    @Override // p000.td0
-    /* renamed from: i */
-    public final int mo942i() {
-        return 12451000;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.photo = TLRPC.Photo.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.users = Vector.deserialize(inputSerializedData, new wod((byte) 17), z);
     }
 
-    @Override // p000.td0
-    /* renamed from: l */
-    public final String mo943l() {
-        return "com.google.android.gms.auth.api.signin.internal.ISignInService";
-    }
-
-    @Override // p000.td0
-    /* renamed from: m */
-    public final Intent mo17251m() {
-        return w5d.m29339a(this.f69962h, this.f47945F);
-    }
-
-    @Override // p000.td0
-    /* renamed from: n */
-    public final String mo944n() {
-        return "com.google.android.gms.auth.api.signin.service.START";
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(539045032);
+        this.photo.serializeToStream(outputSerializedData);
+        Vector.serialize(outputSerializedData, this.users);
     }
 }

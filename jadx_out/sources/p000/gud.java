@@ -1,27 +1,38 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class gud implements lo7 {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: a */
-    public static final gud f25030a = new gud();
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class gud extends TLMethod {
+    public int flags;
+    public int limit;
+    public int offset_date;
+    public String offset_link;
+    public gub peer;
 
-    /* renamed from: b */
-    public static final w64 f25031b = new w64("identifyLanguageConfidenceThreshold", AbstractC1442pw.m22213p(eqb.m6865o(r9d.class, new m8d(1))));
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return l3d.m15208a(inputSerializedData, i, z);
+    }
 
-    /* renamed from: c */
-    public static final w64 f25032c = new w64("identifyAllLanguagesConfidenceThreshold", AbstractC1442pw.m22213p(eqb.m6865o(r9d.class, new m8d(2))));
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "payments.getConnectedStarRefBots";
+    }
 
-    /* renamed from: d */
-    public static final w64 f25033d = new w64("confidenceThreshold", AbstractC1442pw.m22213p(eqb.m6865o(r9d.class, new m8d(3))));
-
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final void mo111a(Object obj, Object obj2) {
-        mo7 mo7Var = (mo7) obj2;
-        mo7Var.mo6960a(f25031b, null);
-        mo7Var.mo6960a(f25032c, null);
-        mo7Var.mo6960a(f25033d, ((ahe) obj).f1935a);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1483318611);
+        outputSerializedData.writeInt32(this.flags);
+        this.peer.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 4)) {
+            outputSerializedData.writeInt32(this.offset_date);
+            outputSerializedData.writeString(this.offset_link);
+        }
+        outputSerializedData.writeInt32(this.limit);
     }
 }

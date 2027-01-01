@@ -1,25 +1,32 @@
 package p000;
 
-import java.io.Serializable;
+import android.content.Context;
+import android.content.pm.PackageManager;
+import android.util.Log;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class uk2 implements t8c, qb7 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public abstract class uk2 {
 
     /* renamed from: a */
-    public final /* synthetic */ yk2 f73545a;
+    public static final yz4 f75769a = new yz4("CommonUtils", "", (byte) 0);
 
-    @Override // p000.qb7
     /* renamed from: a */
-    public final void mo3344a(String str) {
-        yk2 yk2Var = this.f73545a;
-        yk2Var.getMessagesController().m5212M0(Long.valueOf(-yk2Var.f87533b));
-        yk2Var.showDialog(new rk2(yk2Var.getParentActivity(), null, yk2Var.f87533b, new zw1(yk2Var, str, (byte) 8)));
-    }
-
-    @Override // p000.t8c
-    /* renamed from: k */
-    public final void mo1175k(Object obj, Object obj2, Number number, Serializable serializable, Serializable serializable2) {
-        this.f73545a.m31706b0((g4c) obj);
+    public static String m29172a(Context context) {
+        try {
+            return String.valueOf(context.getPackageManager().getPackageInfo(context.getPackageName(), 0).versionCode);
+        } catch (PackageManager.NameNotFoundException e) {
+            String concat = "Exception thrown when trying to get app version ".concat(e.toString());
+            yz4 yz4Var = f75769a;
+            if (!Log.isLoggable(yz4Var.f91619a, 6)) {
+                return "";
+            }
+            String str = yz4Var.f91620b;
+            if (str != null) {
+                concat = str.concat(concat);
+            }
+            Log.e("CommonUtils", concat);
+            return "";
+        }
     }
 }

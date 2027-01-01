@@ -1,17 +1,17 @@
 package com.google.android.recaptcha.internal;
 
-import p000.bse;
 import p000.fv2;
-import p000.fve;
-import p000.hcb;
-import p000.ib9;
+import p000.hc9;
 import p000.ju2;
-import p000.k5c;
-import p000.tn4;
+import p000.nlh;
+import p000.qih;
+import p000.ucb;
+import p000.vp4;
+import p000.yse;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-final class zzf extends hcb implements tn4 {
+final class zzf extends ucb implements vp4 {
     int zza;
     final /* synthetic */ long zzb;
     final /* synthetic */ zzg zzc;
@@ -26,16 +26,16 @@ final class zzf extends hcb implements tn4 {
         this.zzd = str;
     }
 
-    @Override // p000.cd0
+    @Override // p000.xd0
     public final ju2 create(Object obj, ju2 ju2Var) {
         zzf zzfVar = new zzf(this.zzb, this.zzc, this.zzd, ju2Var);
         zzfVar.zze = obj;
         return zzfVar;
     }
 
-    @Override // p000.tn4
+    @Override // p000.vp4
     public final /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2) {
-        return ((zzf) create((zzgr) obj, (ju2) obj2)).invokeSuspend(k5c.f35904a);
+        return ((zzf) create((zzgr) obj, (ju2) obj2)).invokeSuspend(yse.f90766a);
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:15:0x002f, code lost:
@@ -46,33 +46,33 @@ final class zzf extends hcb implements tn4 {
     
         return r6;
      */
-    @Override // p000.cd0
+    @Override // p000.xd0
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
     public final Object invokeSuspend(Object obj) {
-        Object m8021a;
+        Object m17761a;
         int i = this.zza;
-        fv2 fv2Var = fv2.f19799a;
+        fv2 fv2Var = fv2.f19384a;
         try {
             if (i == 0) {
-                bse.m3238b(obj);
+                qih.m24862b(obj);
                 zzgr zzgrVar = (zzgr) this.zze;
                 long j = this.zzb;
                 zze zzeVar = new zze(zzgrVar, this.zzc, this.zzd, null);
                 this.zza = 1;
-                m8021a = fve.m8021a(j, zzeVar, this);
+                m17761a = nlh.m17761a(j, zzeVar, this);
             } else {
                 if (i != 1) {
                     zzcg zzcgVar = (zzcg) this.zze;
-                    bse.m3238b(obj);
+                    qih.m24862b(obj);
                     throw zzcgVar;
                 }
-                bse.m3238b(obj);
-                m8021a = obj;
+                qih.m24862b(obj);
+                m17761a = obj;
             }
-            Object obj2 = ((ib9) m8021a).f29626a;
-            bse.m3238b(obj2);
+            Object obj2 = ((hc9) m17761a).f26490a;
+            qih.m24862b(obj2);
             return (zzxx) obj2;
         } catch (Exception e) {
             zzcg zza = zzh.zza(e, new zzcg(zzce.zzb, zzcd.zzaa, e.getMessage(), null, 8, null));

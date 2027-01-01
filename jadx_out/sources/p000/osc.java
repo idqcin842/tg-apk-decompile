@@ -1,28 +1,26 @@
 package p000;
 
-import org.telegram.p006ui.WallpapersListActivity;
-import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class osc implements InterfaceC1423pd, vmb {
+public final class osc extends nsc {
+    public int retry_date;
 
-    /* renamed from: a */
-    public final /* synthetic */ WallpapersListActivity f55221a;
-
-    public /* synthetic */ osc(WallpapersListActivity wallpapersListActivity) {
-        this.f55221a = wallpapersListActivity;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "account.resetPasswordFailedWait";
     }
 
-    @Override // p000.vmb
-    /* renamed from: a */
-    public final void mo17344a(TLRPC.WallPaper wallPaper) {
-        this.f55221a.removeSelfFromStack();
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.retry_date = inputSerializedData.readInt32(z);
     }
 
-    @Override // p000.InterfaceC1423pd
-    /* renamed from: p */
-    public final void mo879p(DialogC1536sd dialogC1536sd, int i) {
-        this.f55221a.m20540C0();
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-478701471);
+        outputSerializedData.writeInt32(this.retry_date);
     }
 }

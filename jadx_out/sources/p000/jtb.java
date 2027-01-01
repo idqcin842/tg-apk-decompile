@@ -1,25 +1,50 @@
 package p000;
 
-import android.view.ViewGroup;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class jtb extends ViewGroup.MarginLayoutParams {
+public final class jtb extends ctb {
+    public int flags;
+    public long gift_id;
+    public boolean hide_name;
+    public boolean include_upgrade;
+    public TLRPC.TL_textWithEntities message;
+    public gub peer;
 
-    /* renamed from: a */
-    public int f35109a;
-
-    /* renamed from: b */
-    public byte f35110b;
-
-    public jtb(jtb jtbVar) {
-        super((ViewGroup.MarginLayoutParams) jtbVar);
-        this.f35109a = 0;
-        this.f35109a = jtbVar.f35109a;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputInvoiceStarGift";
     }
 
-    public jtb(ViewGroup.LayoutParams layoutParams) {
-        super(layoutParams);
-        this.f35109a = 0;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.hide_name = TLObject.hasFlag(readInt32, 1);
+        this.include_upgrade = TLObject.hasFlag(this.flags, 4);
+        this.peer = gub.m9282a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.gift_id = inputSerializedData.readInt64(z);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.message = TLRPC.TL_textWithEntities.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-396206446);
+        int flag = TLObject.setFlag(this.flags, 1, this.hide_name);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 4, this.include_upgrade);
+        this.flags = flag2;
+        outputSerializedData.writeInt32(flag2);
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt64(this.gift_id);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.message.serializeToStream(outputSerializedData);
+        }
     }
 }

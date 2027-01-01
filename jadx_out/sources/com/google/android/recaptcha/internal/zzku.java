@@ -4,33 +4,33 @@ import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Iterator;
 import java.util.List;
-import p000.AbstractC0331ft;
-import p000.gy3;
-import p000.ij2;
-import p000.xub;
+import p000.AbstractC1807zt;
+import p000.kj2;
+import p000.kz3;
+import p000.wye;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class zzku {
-    private List zza = gy3.f25318a;
+    private List zza = kz3.f39211a;
 
     public final long zza(long[] jArr) {
         ArrayList arrayList;
         List list = this.zza;
-        List m7964g = AbstractC0331ft.m7964g(jArr);
+        List m34308g = AbstractC1807zt.m34308g(jArr);
         list.getClass();
-        if (m7964g instanceof Collection) {
-            List list2 = m7964g;
+        if (m34308g instanceof Collection) {
+            List list2 = m34308g;
             arrayList = new ArrayList(list2.size() + list.size());
             arrayList.addAll(list);
             arrayList.addAll(list2);
         } else {
             arrayList = new ArrayList(list);
-            ij2.m11772d(arrayList, m7964g);
+            kj2.m14498d(arrayList, m34308g);
         }
         Iterator it = arrayList.iterator();
         if (!it.hasNext()) {
-            xub.m31021i("Empty collection can't be reduced.");
+            wye.m31465e("Empty collection can't be reduced.");
             return 0L;
         }
         Object next = it.next();
@@ -41,6 +41,6 @@ public final class zzku {
     }
 
     public final void zzb(long[] jArr) {
-        this.zza = AbstractC0331ft.m7964g(jArr);
+        this.zza = AbstractC1807zt.m34308g(jArr);
     }
 }

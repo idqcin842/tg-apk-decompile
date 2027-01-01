@@ -1,104 +1,75 @@
 package p000;
 
 import java.util.ArrayList;
-import org.telegram.tgnet.RequestDelegate;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import java.util.HashMap;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class js2 implements RequestDelegate {
+public final /* synthetic */ class js2 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f34993a;
+    public final /* synthetic */ byte f35099a;
 
     /* renamed from: b */
-    public final /* synthetic */ long f34994b;
+    public final /* synthetic */ ws2 f35100b;
 
     /* renamed from: c */
-    public final /* synthetic */ Object f34995c;
+    public final /* synthetic */ HashMap f35101c;
 
-    public /* synthetic */ js2(Object obj, long j, byte b) {
-        this.f34993a = b;
-        this.f34995c = obj;
-        this.f34994b = j;
+    /* renamed from: d */
+    public final /* synthetic */ ArrayList f35102d;
+
+    /* renamed from: e */
+    public final /* synthetic */ HashMap f35103e;
+
+    public /* synthetic */ js2(ws2 ws2Var, ArrayList arrayList, HashMap hashMap, HashMap hashMap2) {
+        this.f35099a = (byte) 4;
+        this.f35100b = ws2Var;
+        this.f35102d = arrayList;
+        this.f35101c = hashMap;
+        this.f35103e = hashMap2;
     }
 
-    @Override // org.telegram.tgnet.RequestDelegate
-    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
-        byte b = this.f34993a;
-        long j = this.f34994b;
-        Object obj = this.f34995c;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f35099a;
+        HashMap hashMap = this.f35103e;
+        HashMap hashMap2 = this.f35101c;
+        ArrayList arrayList = this.f35102d;
+        ws2 ws2Var = this.f35100b;
         switch (b) {
             case 0:
-                vs2 vs2Var = (vs2) obj;
-                ArrayList arrayList = vs2Var.f77658x;
-                if (tL_error == null) {
-                    TLRPC.contacts_Contacts contacts_contacts = (TLRPC.contacts_Contacts) tLObject;
-                    int i = 0;
-                    if (j != 0 && (contacts_contacts instanceof TLRPC.TL_contacts_contactsNotModified)) {
-                        vs2Var.f77646h = true;
-                        if (!arrayList.isEmpty() && vs2Var.f77655r) {
-                            vs2Var.m28551c(arrayList, null, null, null);
-                            arrayList.clear();
-                        }
-                        vs2Var.getUserConfig().f14778r = (int) (System.currentTimeMillis() / 1000);
-                        vs2Var.getUserConfig().m6231u(false);
-                        AbstractC1097nl.m16739e3(new as2(vs2Var, (byte) 7));
-                        if (cy0.f10488a) {
-                            f84.m7247b("load contacts don't change");
-                            break;
-                        }
-                    } else {
-                        vs2Var.getUserConfig().f14766h = contacts_contacts.saved_count;
-                        vs2Var.getUserConfig().m6231u(false);
-                        AbstractC1097nl.m16739e3(new ls2(vs2Var, contacts_contacts.users, i, contacts_contacts.contacts, (byte) 0));
-                        break;
-                    }
-                }
+                ws2Var.m31316E(hashMap2, arrayList, hashMap, true);
+                ws2Var.m31325N();
+                ws2Var.getNotificationCenter().m32101k(25, new Object[0]);
+                ws2Var.getNotificationCenter().m32101k(26, new Object[0]);
                 break;
             case 1:
-                y86 y86Var = (y86) obj;
-                if (tLObject != null) {
-                    AbstractC1097nl.m16739e3(new fc2(y86Var, tLObject, this.f34994b, (byte) 28));
-                    break;
-                }
+                ws2Var.m31316E(hashMap2, arrayList, hashMap, true);
+                ws2Var.m31325N();
+                ws2Var.getNotificationCenter().m32101k(25, new Object[0]);
+                ws2Var.getNotificationCenter().m32101k(26, new Object[0]);
                 break;
             case 2:
-                m96 m96Var = (m96) obj;
-                if (tL_error == null) {
-                    AbstractC1097nl.m16739e3(new fc2(m96Var, this.f34994b, tLObject, (byte) 1));
-                    break;
-                }
+                ws2Var.m31316E(hashMap2, arrayList, hashMap, true);
                 break;
             case 3:
-                AbstractC1097nl.m16739e3(new zl6(obj, (Object) tLObject, this.f34994b, (byte) 24));
-                break;
-            case 4:
-                kv9 kv9Var = (kv9) obj;
-                if (j != 0) {
-                    kv9Var.getMessagesStorage().m24501s1(j);
-                    break;
-                }
-                break;
-            case 5:
-                h5a h5aVar = (h5a) obj;
-                if (tL_error == null) {
-                    h5aVar.getMessagesController().m5284Z3((TLRPC.Updates) tLObject, false);
-                }
-                if (j != 0) {
-                    h5aVar.getMessagesStorage().m24501s1(j);
-                    break;
-                }
-                break;
-            case 6:
-                AbstractC1097nl.m16739e3(new v1b((p2b) obj, this.f34994b, tLObject, (byte) 0));
+                ws2Var.m31316E(hashMap2, arrayList, hashMap, true);
+                ws2Var.getNotificationCenter().m32101k(26, new Object[0]);
                 break;
             default:
-                uub uubVar = (uub) obj;
-                uubVar.getClass();
-                AbstractC1097nl.m16739e3(new v1b(uubVar, this.f34994b, tLObject, (byte) 7));
+                ws2Var.f83790g0 = arrayList;
+                ws2Var.f83792h0 = hashMap2;
+                ws2Var.f83789f0 = hashMap;
                 break;
         }
+    }
+
+    public /* synthetic */ js2(ws2 ws2Var, HashMap hashMap, ArrayList arrayList, HashMap hashMap2, byte b) {
+        this.f35099a = b;
+        this.f35100b = ws2Var;
+        this.f35101c = hashMap;
+        this.f35102d = arrayList;
+        this.f35103e = hashMap2;
     }
 }

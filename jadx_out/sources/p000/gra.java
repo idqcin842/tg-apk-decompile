@@ -1,26 +1,44 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class gra {
+import android.graphics.Matrix;
+import android.graphics.Paint;
+import android.graphics.RadialGradient;
+import android.graphics.Shader;
 
-    /* renamed from: a */
-    public final float f24782a;
-
-    /* renamed from: b */
-    public final xgb f24783b;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class gra extends era {
 
     /* renamed from: c */
-    public final xgb f24784c;
+    public final Paint f23700c;
 
-    public gra(float f, String str, CharSequence charSequence) {
-        this.f24783b = new xgb(str, 12.0f, null);
-        this.f24784c = new xgb(charSequence, 12.0f, AbstractC1097nl.m16785o());
-        this.f24782a = (m9784a() / 2.0f) + f;
-    }
+    /* renamed from: d */
+    public final Matrix f23701d;
 
-    /* renamed from: a */
-    public final float m9784a() {
-        return Math.max(this.f24783b.m30625h(), this.f24784c.m30625h());
+    /* renamed from: e */
+    public final RadialGradient f23702e;
+
+    /* renamed from: f */
+    public final int f23703f;
+
+    /* renamed from: g */
+    public final int f23704g;
+
+    /* renamed from: h */
+    public final int f23705h;
+
+    public gra(kec kecVar) {
+        this.f16138a = kecVar.name;
+        this.f16139b = ykh.m33064a(kecVar);
+        Paint paint = new Paint(1);
+        this.f23700c = paint;
+        this.f23701d = new Matrix();
+        RadialGradient radialGradient = new RadialGradient(0.0f, 0.0f, AbstractC0361gm.m8796M(200.0f), new int[]{kecVar.center_color | (-16777216), kecVar.edge_color | (-16777216)}, new float[]{0.0f, 1.0f}, Shader.TileMode.CLAMP);
+        this.f23702e = radialGradient;
+        paint.setShader(radialGradient);
+        this.f23704g = kecVar.text_color | (-16777216);
+        int i = kecVar.pattern_color;
+        this.f23705h = i | (-16777216);
+        this.f23703f = jk2.m13434f(0.25f, kecVar.edge_color | (-16777216), i | (-16777216));
     }
 }

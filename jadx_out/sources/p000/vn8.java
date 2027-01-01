@@ -1,72 +1,131 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.RectF;
-import org.telegram.p006ui.ProfileActivity;
+import android.text.TextUtils;
+import java.util.ArrayList;
+import org.json.JSONArray;
+import org.json.JSONObject;
+import org.scilab.forge.jlatexmath.TeXSymbolParser;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class vn8 extends AbstractC1468ql {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class vn8 {
 
-    /* renamed from: W0 */
-    public final /* synthetic */ ProfileActivity f76489W0;
+    /* renamed from: a */
+    public final String f79483a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public vn8(ProfileActivity profileActivity, Context context) {
-        super(context);
-        this.f76489W0 = profileActivity;
-    }
+    /* renamed from: b */
+    public final JSONObject f79484b;
 
-    @Override // android.view.View
-    public final void setAlpha(float f) {
-        super.setAlpha(f);
-        RectF rectF = ProfileActivity.f53542s7;
-        this.f76489W0.m20083N1();
-    }
+    /* renamed from: c */
+    public final String f79485c;
 
-    @Override // p000.oia
-    public final void setTextColor(int i) {
-        int m9639r1;
-        ProfileActivity profileActivity = this.f76489W0;
-        profileActivity.f53738Y5 = i;
-        float m20135f2 = profileActivity.m20135f2() * profileActivity.f53626K5;
-        if (m20135f2 > 0.0f) {
-            i = fk2.m7629f(m20135f2, i, profileActivity.f53621K0[0] ? -1 : -855638017);
+    /* renamed from: d */
+    public final String f79486d;
+
+    /* renamed from: e */
+    public final String f79487e;
+
+    /* renamed from: f */
+    public final String f79488f;
+
+    /* renamed from: g */
+    public final String f79489g;
+
+    /* renamed from: h */
+    public final ArrayList f79490h;
+
+    /* renamed from: i */
+    public final ArrayList f79491i;
+
+    public vn8(String str) {
+        this.f79483a = str;
+        JSONObject jSONObject = new JSONObject(str);
+        this.f79484b = jSONObject;
+        String optString = jSONObject.optString("productId");
+        this.f79485c = optString;
+        String optString2 = jSONObject.optString(TeXSymbolParser.TYPE_ATTR);
+        this.f79486d = optString2;
+        if (TextUtils.isEmpty(optString)) {
+            kp5.m14729j("Product id cannot be empty.");
+            throw null;
         }
-        int m7629f = fk2.m7629f(profileActivity.f53706U5, i, profileActivity.m20144i2(gkb.f24244y6));
-        super.setTextColor(m7629f);
-        tp8 tp8Var = profileActivity.f53739Y6;
-        if (tp8Var == null || tp8Var.f71101c == (m9639r1 = gkb.m9639r1(1.4f, gkb.m9586a(-0.02f, 0.15f, m7629f)))) {
+        if (TextUtils.isEmpty(optString2)) {
+            kp5.m14729j("Product type cannot be empty.");
+            throw null;
+        }
+        this.f79487e = jSONObject.optString("title");
+        jSONObject.optString("name");
+        jSONObject.optString("description");
+        jSONObject.optString("packageDisplayName");
+        jSONObject.optString("iconUrl");
+        this.f79488f = jSONObject.optString("skuDetailsToken");
+        this.f79489g = jSONObject.optString("serializedDocid");
+        JSONArray optJSONArray = jSONObject.optJSONArray("subscriptionOfferDetails");
+        if (optJSONArray != null) {
+            ArrayList arrayList = new ArrayList();
+            for (int i = 0; i < optJSONArray.length(); i++) {
+                arrayList.add(new xuh(optJSONArray.getJSONObject(i)));
+            }
+            this.f79490h = arrayList;
+        } else {
+            this.f79490h = (optString2.equals("subs") || optString2.equals("play_pass_subs")) ? new ArrayList() : null;
+        }
+        JSONObject optJSONObject = this.f79484b.optJSONObject("oneTimePurchaseOfferDetails");
+        JSONArray optJSONArray2 = this.f79484b.optJSONArray("oneTimePurchaseOfferDetailsList");
+        ArrayList arrayList2 = new ArrayList();
+        if (optJSONArray2 != null) {
+            for (int i2 = 0; i2 < optJSONArray2.length(); i2++) {
+                arrayList2.add(new un8(optJSONArray2.getJSONObject(i2)));
+            }
+            this.f79491i = arrayList2;
             return;
         }
-        tp8Var.f71101c = m9639r1;
-        tp8Var.invalidateSelf();
-    }
-
-    @Override // android.view.View
-    public final void setTranslationX(float f) {
-        super.setTranslationX(f);
-        RectF rectF = ProfileActivity.f53542s7;
-        ProfileActivity profileActivity = this.f76489W0;
-        profileActivity.m20180u2();
-        rra rraVar = profileActivity.f53692T;
-        if (rraVar != null) {
-            rraVar.setTranslationX(f - profileActivity.m20180u2());
+        if (optJSONObject == null) {
+            this.f79491i = null;
+        } else {
+            arrayList2.add(new un8(optJSONObject));
+            this.f79491i = arrayList2;
         }
     }
 
-    @Override // android.view.View
-    public final void setTranslationY(float f) {
-        super.setTranslationY(f);
-        RectF rectF = ProfileActivity.f53542s7;
-        ProfileActivity profileActivity = this.f76489W0;
-        if (profileActivity.f53692T != null) {
-            AbstractC1097nl.m16645M(3.0f);
-            profileActivity.f53692T.getVisibilityFactor();
+    /* renamed from: a */
+    public final un8 m30246a() {
+        ArrayList arrayList = this.f79491i;
+        if (arrayList == null || arrayList.isEmpty()) {
+            return null;
         }
-        rra rraVar = profileActivity.f53692T;
-        if (rraVar != null) {
-            rraVar.setTranslationY(f - AbstractC1097nl.m16645M(7.0f));
+        return (un8) arrayList.get(0);
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (obj instanceof vn8) {
+            return TextUtils.equals(this.f79483a, ((vn8) obj).f79483a);
+        }
+        return false;
+    }
+
+    public final int hashCode() {
+        return this.f79483a.hashCode();
+    }
+
+    public final String toString() {
+        String obj = this.f79484b.toString();
+        String valueOf = String.valueOf(this.f79490h);
+        StringBuilder sb = new StringBuilder("ProductDetails{jsonString='");
+        fk6.m7183w(sb, this.f79483a, "', parsedJson=", obj, ", productId='");
+        sb.append(this.f79485c);
+        sb.append("', productType='");
+        sb.append(this.f79486d);
+        sb.append("', title='");
+        sb.append(this.f79487e);
+        sb.append("', productDetailsToken='");
+        sb.append(this.f79488f);
+        sb.append("', subscriptionOfferDetails=");
+        sb.append(valueOf);
+        sb.append("}");
+        return sb.toString();
     }
 }

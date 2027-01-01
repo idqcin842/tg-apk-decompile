@@ -1,52 +1,42 @@
 package p000;
 
-import android.view.View;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class q53 implements e46, x39, s39 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class q53 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f58990a;
+    public final String f61970a;
 
     /* renamed from: b */
-    public final /* synthetic */ Object f58991b;
+    public final ArrayList f61971b;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    public /* synthetic */ q53(C0133ck c0133ck, int i, yd8 yd8Var, yd8 yd8Var2) {
-        this.f58991b = c0133ck;
-        this.f58990a = i;
-    }
+    /* renamed from: c */
+    public final String f61972c;
 
-    @Override // p000.x39
+    /* renamed from: d */
+    public Integer f61973d;
+
+    /* renamed from: e */
+    public toh f61974e;
+
+    /* renamed from: f */
+    public final int f61975f;
+
+    /* renamed from: g */
+    public final int f61976g;
+
     /* renamed from: h */
-    public final boolean mo103h(int i, View view) {
-        m19 m19Var;
-        n19 n19Var = (n19) this.f58991b;
-        if (this.f58990a == 5 || (m19Var = n19Var.f44114h0) == null || !(view instanceof l19)) {
-            return false;
-        }
-        m19Var.mo3656B(n19Var, ((l19) view).f38242e, true, false);
-        return true;
-    }
-
-    @Override // p000.e46
-    public final void invoke(Object obj) {
-        C0133ck c0133ck = (C0133ck) this.f58991b;
-        InterfaceC0249dk interfaceC0249dk = (InterfaceC0249dk) obj;
-        interfaceC0249dk.getClass();
-        interfaceC0249dk.mo5748w(c0133ck, this.f58990a);
-    }
-
-    @Override // p000.s39
-    public final int run() {
-        ela elaVar = (ela) this.f58991b;
-        return elaVar.f62290a.m26374H1(this.f58990a);
-    }
+    public final byte f61977h;
 
     /* JADX WARN: Multi-variable type inference failed */
-    public /* synthetic */ q53(Object obj, int i) {
-        this.f58991b = obj;
-        this.f58990a = i;
+    public q53(byte[] bArr, String str, ArrayList arrayList, String str2, int i, int i2, int i3) {
+        this.f61970a = str;
+        this.f61971b = arrayList;
+        this.f61972c = str2;
+        this.f61975f = i2;
+        this.f61976g = i;
+        this.f61977h = i3;
     }
 }

@@ -5,21 +5,21 @@ import androidx.car.app.model.ActionStrip;
 import androidx.car.app.model.CarText;
 import java.util.Collections;
 import java.util.List;
-import p000.dha;
-import p000.eha;
-import p000.sgb;
+import p000.f4e;
+import p000.kha;
+import p000.lha;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class SignInTemplate implements sgb {
+public final class SignInTemplate implements f4e {
     private final List<Action> mActionList;
     private final ActionStrip mActionStrip;
     private final CarText mAdditionalText;
     private final Action mHeaderAction;
     private final CarText mInstructions;
     private final boolean mIsLoading;
-    private final eha mSignInMethod;
+    private final lha mSignInMethod;
     private final CarText mTitle;
 
     private SignInTemplate() {
@@ -65,10 +65,10 @@ public final class SignInTemplate implements sgb {
         return this.mInstructions;
     }
 
-    public eha getSignInMethod() {
-        eha ehaVar = this.mSignInMethod;
-        Objects.requireNonNull(ehaVar);
-        return ehaVar;
+    public lha getSignInMethod() {
+        lha lhaVar = this.mSignInMethod;
+        Objects.requireNonNull(lhaVar);
+        return lhaVar;
     }
 
     public CarText getTitle() {
@@ -87,7 +87,7 @@ public final class SignInTemplate implements sgb {
         return "SignInTemplate";
     }
 
-    public SignInTemplate(dha dhaVar) {
+    public SignInTemplate(kha khaVar) {
         throw null;
     }
 }

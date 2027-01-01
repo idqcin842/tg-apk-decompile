@@ -1,9 +1,9 @@
 .class public Lorg/telegram/ui/Components/GroupCreateCheckBox;
 .super Landroid/view/View;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lzjb;
+.implements Lp7e;
 
 
 # instance fields
@@ -107,7 +107,7 @@
     .line 19
     .line 20
     .line 21
-    sget-object p0, Lnl;->a:Landroid/graphics/Typeface;
+    sget-object p0, Lgm;->a:Landroid/graphics/Typeface;
 
     .line 22
     .line 23
@@ -170,7 +170,7 @@
     const/4 p0, 0x0
 
     .line 2
-    invoke-static {p0}, Lgkb;->v0(I)I
+    invoke-static {p0}, Lw7e;->t0(I)I
 
     .line 3
     .line 4

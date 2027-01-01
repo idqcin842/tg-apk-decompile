@@ -1,28 +1,31 @@
 package p000;
 
-import android.text.InputFilter;
-import android.text.Spanned;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class dz3 extends InputFilter.LengthFilter {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class dz3 implements eo5 {
 
     /* renamed from: a */
-    public final /* synthetic */ fz3 f14055a;
+    public final boolean f13734a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public dz3(fz3 fz3Var) {
-        super(128);
-        this.f14055a = fz3Var;
+    public dz3(boolean z) {
+        this.f13734a = z;
     }
 
-    @Override // android.text.InputFilter.LengthFilter, android.text.InputFilter
-    public final CharSequence filter(CharSequence charSequence, int i, int i2, Spanned spanned, int i3, int i4) {
-        CharSequence filter = super.filter(charSequence, i, i2, spanned, i3, i4);
-        if (filter != null && filter.length() == 0) {
-            AbstractC1097nl.m16594B3(this.f14055a.f20033a);
-            wt0.APP_ERROR.m29790a();
-        }
-        return filter;
+    @Override // p000.eo5
+    /* renamed from: b */
+    public final cm7 mo3846b() {
+        return null;
+    }
+
+    @Override // p000.eo5
+    public final boolean isActive() {
+        return this.f13734a;
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("Empty{");
+        sb.append(this.f13734a ? "Active" : "New");
+        sb.append('}');
+        return sb.toString();
     }
 }

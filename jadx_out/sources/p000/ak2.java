@@ -1,108 +1,134 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Color;
 import android.view.View;
-import android.widget.FrameLayout;
-import android.widget.TextView;
-import org.telegram.p006ui.Components.EditTextBoldCursor;
-import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class ak2 extends FrameLayout {
+public final class ak2 extends z3f {
 
     /* renamed from: a */
-    public final TextView f2213a;
+    public final /* synthetic */ byte f1796a;
 
     /* renamed from: b */
-    public final xj2 f2214b;
+    public final /* synthetic */ Object f1797b;
 
-    /* renamed from: c */
-    public final EditTextBoldCursor f2215c;
+    public /* synthetic */ ak2(Object obj, byte b) {
+        this.f1796a = b;
+        this.f1797b = obj;
+    }
 
+    @Override // p000.z3f
+    /* renamed from: b */
+    public final void mo272b(View view, int i, int i2) {
+        switch (this.f1796a) {
+            case 1:
+                ((hm2) view).getClass();
+                break;
+            case 2:
+                o43 o43Var = (o43) view;
+                o43Var.f49296j3 = i;
+                o43Var.f49303q3.clear();
+                o43Var.f49310x3 = o43Var.m18244I1(6) + o43Var.m18246K1(6) <= 0;
+                o43Var.m18247L1();
+                o43Var.m18248M1(false);
+                o43Var.m1279B0(0);
+                break;
+        }
+    }
+
+    @Override // p000.z3f
     /* renamed from: d */
-    public byte f2216d;
+    public final View mo273d(int i) {
+        byte b = this.f1796a;
+        Object obj = this.f1797b;
+        switch (b) {
+            case 0:
+                fe2 fe2Var = (fe2) obj;
+                return i != 1 ? i != 2 ? (dk2) fe2Var.f18170b : (gk2) fe2Var.f18172d : (ck2) fe2Var.f18171c;
+            case 1:
+                jm2 jm2Var = (jm2) obj;
+                return i == 2 ? jm2Var.f34652v1 : i == 0 ? jm2Var.f34650t1 : jm2Var.f34651u1;
+            case 2:
+                r43 r43Var = (r43) obj;
+                o43 o43Var = new o43(r43Var, r43Var.getParentActivity());
+                r43Var.f64686e.add(o43Var);
+                return o43Var;
+            case 3:
+                return (View) ((ni7) obj).f47138l1.get(i);
+            default:
+                x38 x38Var = (x38) obj;
+                if (i == 1) {
+                    return x38Var.f84674h;
+                }
+                if (i == 0) {
+                    return x38Var.f84676n;
+                }
+                return null;
+        }
+    }
 
+    @Override // p000.z3f
     /* renamed from: e */
-    public boolean f2217e;
-
-    /* renamed from: f */
-    public final /* synthetic */ dk2 f2218f;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ak2(dk2 dk2Var, Context context) {
-        super(context);
-        this.f2218f = dk2Var;
-        TextView textView = new TextView(context);
-        this.f2213a = textView;
-        textView.setTextColor(-1711276033);
-        textView.setTextSize(1, 14.0f);
-        textView.setTypeface(AbstractC1097nl.m16785o());
-        addView(textView, ame.m1237d(-2, -2.0f, 3, 8.0f, 0.0f, 8.0f, 0.0f));
-        xj2 xj2Var = new xj2(dk2Var, context);
-        this.f2214b = xj2Var;
-        addView(xj2Var, ame.m1237d(-1, -1.0f, 3, 0.0f, 16.0f, 78.0f, 0.0f));
-        EditTextBoldCursor editTextBoldCursor = new EditTextBoldCursor(context);
-        this.f2215c = editTextBoldCursor;
-        editTextBoldCursor.setTextSize(1, 16.0f);
-        editTextBoldCursor.setBackground(gkb.m9590b0(AbstractC1097nl.m16645M(10.0f), 436207615));
-        editTextBoldCursor.setPadding(0, 0, 0, 0);
-        editTextBoldCursor.setTextColor(-1);
-        editTextBoldCursor.setGravity(17);
-        editTextBoldCursor.setSingleLine();
-        editTextBoldCursor.setImeOptions(6);
-        editTextBoldCursor.setImeActionLabel(s76.m24195M0(2131751312, null), 6);
-        byte b = 2;
-        editTextBoldCursor.setInputType(2);
-        editTextBoldCursor.setTypeface(AbstractC1097nl.m16785o());
-        editTextBoldCursor.addTextChangedListener(new C1558sz(this));
-        editTextBoldCursor.setOnFocusChangeListener(new rp0(this, b));
-        editTextBoldCursor.setOnEditorActionListener(new C1688wh(b));
-        addView(editTextBoldCursor, ame.m1238e(72, 36, 85));
-    }
-
-    /* JADX WARN: Multi-variable type inference failed */
-    /* renamed from: a */
-    public final void m1088a(int i) {
-        this.f2216d = i;
-        this.f2214b.f83935c = i;
-        TextView textView = this.f2213a;
-        if (i == 0) {
-            textView.setText(s76.m24195M0(2131747339, null).toUpperCase());
-        } else if (i == 1) {
-            textView.setText(s76.m24195M0(2131747341, null).toUpperCase());
-        } else if (i == 2) {
-            textView.setText(s76.m24195M0(2131747342, null).toUpperCase());
+    public final int mo274e() {
+        byte b = this.f1796a;
+        Object obj = this.f1797b;
+        switch (b) {
+            case 0:
+                return 3;
+            case 1:
+                return ((jm2) obj).f34633G1 ? 1 : 3;
+            case 2:
+                return 4;
+            case 3:
+                return ((ni7) obj).f47138l1.size();
+            default:
+                return 2;
         }
-        m1089b();
     }
 
-    /* renamed from: b */
-    public final void m1089b() {
-        this.f2217e = true;
-        xj2 xj2Var = this.f2214b;
-        xj2Var.f83936d = fk2.m7638o(xj2Var.f83937e.f12973l1, zk7.f90703d4);
-        xj2Var.m30705a();
-        xj2Var.invalidate();
-        EditTextBoldCursor editTextBoldCursor = this.f2215c;
-        int selectionStart = editTextBoldCursor.getSelectionStart();
-        int selectionEnd = editTextBoldCursor.getSelectionEnd();
-        byte b = this.f2216d;
-        dk2 dk2Var = this.f2218f;
-        if (b == 0) {
-            editTextBoldCursor.setText(String.valueOf(Color.red(dk2Var.f12973l1)));
-        } else if (b == 1) {
-            editTextBoldCursor.setText(String.valueOf(Color.green(dk2Var.f12973l1)));
-        } else if (b == 2) {
-            editTextBoldCursor.setText(String.valueOf(Color.blue(dk2Var.f12973l1)));
+    @Override // p000.z3f
+    /* renamed from: g */
+    public final CharSequence mo886g(int i) {
+        switch (this.f1796a) {
+            case 0:
+                return i != 1 ? i != 2 ? x96.m31732M0(2131747234, null).toUpperCase() : x96.m31732M0(2131747233, null).toUpperCase() : x96.m31732M0(2131747228, null).toUpperCase();
+            case 1:
+            default:
+                return super.mo886g(i);
+            case 2:
+                return i != 0 ? i != 1 ? i != 2 ? i != 3 ? "" : x96.m31732M0(2131747929, null) : x96.m31732M0(2131747927, null) : x96.m31732M0(2131747930, null) : x96.m31732M0(2131747931, null);
         }
-        editTextBoldCursor.setSelection(selectionStart, selectionEnd);
-        this.f2217e = false;
     }
 
-    @Override // android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(52.0f), TLObject.FLAG_30));
+    @Override // p000.z3f
+    /* renamed from: h */
+    public final int mo275h(int i) {
+        switch (this.f1796a) {
+            case 0:
+                return i;
+            case 1:
+                if (((jm2) this.f1797b).f34633G1 || i == 2) {
+                    return 2;
+                }
+                return i == 0 ? 0 : 1;
+            case 2:
+            default:
+                return super.mo275h(i);
+            case 3:
+            case 4:
+                return i;
+        }
+    }
+
+    /* renamed from: i */
+    private final void m883i(View view, int i, int i2) {
+    }
+
+    /* renamed from: j */
+    private final void m884j(View view, int i, int i2) {
+    }
+
+    /* renamed from: k */
+    private final void m885k(View view, int i, int i2) {
     }
 }

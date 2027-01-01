@@ -1,100 +1,101 @@
 package p000;
 
-import java.util.Iterator;
-import java.util.LinkedList;
-import java.util.ListIterator;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Path;
+import android.text.Layout;
+import android.text.Spanned;
+import android.text.TextPaint;
+import android.text.style.CharacterStyle;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class vma implements ca3 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class vma extends CharacterStyle {
 
     /* renamed from: a */
-    public final char f76382a;
+    public final Paint f79451a;
 
     /* renamed from: b */
-    public int f76383b = 0;
+    private final Path f79452b;
 
-    /* renamed from: c */
-    public final LinkedList f76384c = new LinkedList();
-
-    public vma(char c) {
-        this.f76382a = c;
+    public vma() {
+        Paint paint = new Paint(1);
+        this.f79451a = paint;
+        this.f79452b = new Path();
+        paint.setStyle(Paint.Style.STROKE);
+        paint.setStrokeCap(Paint.Cap.ROUND);
+        paint.setStrokeJoin(Paint.Join.ROUND);
     }
 
-    @Override // p000.ca3
     /* renamed from: a */
-    public final void mo3714a(ygb ygbVar, ygb ygbVar2, int i) {
-        ca3 ca3Var;
-        LinkedList linkedList = this.f76384c;
-        Iterator it = linkedList.iterator();
-        while (true) {
-            if (!it.hasNext()) {
-                ca3Var = (ca3) linkedList.getFirst();
-                break;
-            } else {
-                ca3Var = (ca3) it.next();
-                if (ca3Var.mo3716c() <= i) {
-                    break;
+    public static void m30234a(Canvas canvas, Layout layout) {
+        CharSequence text;
+        Layout layout2 = layout;
+        if (layout2 == null || (text = layout2.getText()) == null || !(text instanceof Spanned)) {
+            return;
+        }
+        Spanned spanned = (Spanned) text;
+        vma[] vmaVarArr = (vma[]) spanned.getSpans(0, spanned.length(), vma.class);
+        if (vmaVarArr == null || vmaVarArr.length == 0) {
+            return;
+        }
+        int i = 0;
+        while (i < vmaVarArr.length) {
+            vma vmaVar = vmaVarArr[i];
+            int spanStart = spanned.getSpanStart(vmaVar);
+            int spanEnd = spanned.getSpanEnd(vmaVar);
+            int lineForOffset = layout2.getLineForOffset(spanStart);
+            int lineForOffset2 = layout2.getLineForOffset(spanEnd);
+            int i2 = lineForOffset;
+            while (i2 <= lineForOffset2) {
+                float lineBottom = layout2.getLineBottom(i2) - AbstractC0361gm.m8796M(1.0f);
+                float primaryHorizontal = layout2.getPrimaryHorizontal(i2 == lineForOffset ? spanStart : layout2.getLineStart(i2));
+                float primaryHorizontal2 = layout2.getPrimaryHorizontal(i2 == lineForOffset2 ? spanEnd : layout2.getLineEnd(i2) - 1);
+                vmaVar.getClass();
+                float m8796M = AbstractC0361gm.m8796M(1.33f);
+                float m8796M2 = AbstractC0361gm.m8796M(10.0f);
+                float m8796M3 = AbstractC0361gm.m8796M(2.0f);
+                Paint paint = vmaVar.f79451a;
+                Spanned spanned2 = spanned;
+                vma[] vmaVarArr2 = vmaVarArr;
+                int i3 = i;
+                paint.setColor(w7e.m30898v0(null, w7e.f82100xi, false));
+                paint.setStrokeWidth(m8796M);
+                vmaVar.f79452b.rewind();
+                vmaVar.f79452b.moveTo(primaryHorizontal, lineBottom);
+                float f = primaryHorizontal;
+                while (f < primaryHorizontal2) {
+                    vmaVar.f79452b.quadTo((m8796M2 / 4.0f) + f, lineBottom - m8796M3, (m8796M2 / 2.0f) + f, lineBottom);
+                    f += m8796M2;
+                    vmaVar.f79452b.quadTo(fk6.m7164d(m8796M2, 3.0f, 4.0f, f), lineBottom + m8796M3, f, lineBottom);
+                    spanStart = spanStart;
+                    spanEnd = spanEnd;
                 }
+                int i4 = spanStart;
+                int i5 = spanEnd;
+                if (f > primaryHorizontal2) {
+                    canvas.save();
+                    float f2 = m8796M / 2.0f;
+                    canvas.clipRect(primaryHorizontal - f2, (lineBottom - m8796M3) - f2, primaryHorizontal2 + f2, lineBottom + m8796M3 + f2);
+                    canvas.drawPath(vmaVar.f79452b, paint);
+                    canvas.restore();
+                } else {
+                    canvas.drawPath(vmaVar.f79452b, paint);
+                }
+                i2++;
+                layout2 = layout;
+                spanned = spanned2;
+                vmaVarArr = vmaVarArr2;
+                i = i3;
+                spanStart = i4;
+                spanEnd = i5;
             }
+            i++;
+            layout2 = layout;
         }
-        ca3Var.mo3714a(ygbVar, ygbVar2, i);
     }
 
-    @Override // p000.ca3
-    /* renamed from: b */
-    public final char mo3715b() {
-        return this.f76382a;
-    }
-
-    @Override // p000.ca3
-    /* renamed from: c */
-    public final int mo3716c() {
-        return this.f76383b;
-    }
-
-    @Override // p000.ca3
-    /* renamed from: d */
-    public final int mo3717d(ba3 ba3Var, ba3 ba3Var2) {
-        ca3 ca3Var;
-        int i = ba3Var.f5144g;
-        LinkedList linkedList = this.f76384c;
-        Iterator it = linkedList.iterator();
-        while (true) {
-            if (!it.hasNext()) {
-                ca3Var = (ca3) linkedList.getFirst();
-                break;
-            }
-            ca3Var = (ca3) it.next();
-            if (ca3Var.mo3716c() <= i) {
-                break;
-            }
-        }
-        return ca3Var.mo3717d(ba3Var, ba3Var2);
-    }
-
-    @Override // p000.ca3
-    /* renamed from: e */
-    public final char mo3718e() {
-        return this.f76382a;
-    }
-
-    /* renamed from: f */
-    public final void m27650f(ca3 ca3Var) {
-        int mo3716c = ca3Var.mo3716c();
-        LinkedList linkedList = this.f76384c;
-        ListIterator listIterator = linkedList.listIterator();
-        while (listIterator.hasNext()) {
-            int mo3716c2 = ((ca3) listIterator.next()).mo3716c();
-            if (mo3716c > mo3716c2) {
-                listIterator.previous();
-                listIterator.add(ca3Var);
-                return;
-            } else if (mo3716c == mo3716c2) {
-                throw new IllegalArgumentException("Cannot add two delimiter processors for char '" + this.f76382a + "' and minimum length " + mo3716c);
-            }
-        }
-        linkedList.add(ca3Var);
-        this.f76383b = mo3716c;
+    @Override // android.text.style.CharacterStyle
+    public final void updateDrawState(TextPaint textPaint) {
     }
 }

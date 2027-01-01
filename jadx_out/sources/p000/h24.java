@@ -1,20 +1,35 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class h24 {
+import java.io.InputStream;
+import org.telegram.tgnet.ConnectionsManager;
 
-    /* renamed from: a */
-    public final vxb f25594a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class h24 extends d24 {
+    public h24(InputStream inputStream) {
+        super(inputStream);
+        if (inputStream.markSupported()) {
+            this.f10435a.mark(ConnectionsManager.DEFAULT_DATACENTER_ID);
+        } else {
+            kp5.m14729j("Cannot create SeekableByteOrderedDataInputStream with stream that does not support mark/reset");
+            throw null;
+        }
+    }
 
     /* renamed from: b */
-    public final int[] f25595b;
-
-    public h24(vxb vxbVar, int... iArr) {
-        if (iArr.length == 0) {
-            pbd.m21633d("ETSDefinition", "Empty tracks are not allowed", new IllegalArgumentException());
+    public final void m9625b(long j) {
+        int i = this.f10437c;
+        if (i > j) {
+            this.f10437c = 0;
+            this.f10435a.reset();
+        } else {
+            j -= i;
         }
-        this.f25594a = vxbVar;
-        this.f25595b = iArr;
+        m4334a((int) j);
+    }
+
+    public h24(byte[] bArr) {
+        super(bArr);
+        this.f10435a.mark(ConnectionsManager.DEFAULT_DATACENTER_ID);
     }
 }

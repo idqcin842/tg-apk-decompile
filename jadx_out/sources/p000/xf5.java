@@ -1,34 +1,23 @@
 package p000;
 
-import android.os.IBinder;
-import android.os.IInterface;
-import android.os.Parcel;
+import android.net.Uri;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class xf5 implements zf5, IInterface {
+public final class xf5 {
 
     /* renamed from: a */
-    public final IBinder f83667a;
+    public final Uri f85798a;
 
-    public xf5(IBinder iBinder) {
-        this.f83667a = iBinder;
-    }
+    /* renamed from: b */
+    public final long f85799b;
 
-    /* renamed from: a */
-    public final void m30596a(Parcel parcel, int i) {
-        Parcel obtain = Parcel.obtain();
-        try {
-            this.f83667a.transact(i, parcel, obtain, 0);
-            obtain.readException();
-        } finally {
-            parcel.recycle();
-            obtain.recycle();
-        }
-    }
+    /* renamed from: c */
+    public final int f85800c;
 
-    @Override // android.os.IInterface
-    public final IBinder asBinder() {
-        return this.f83667a;
+    public xf5(Uri uri, long j, int i) {
+        this.f85798a = uri;
+        this.f85799b = j;
+        this.f85800c = i;
     }
 }

@@ -1,32 +1,33 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public interface f34 extends q23 {
+public final class f34 implements rx6 {
+
+    /* renamed from: a */
+    public final Object f17112a;
+
+    /* renamed from: b */
+    public final sj6 f17113b;
+
     /* renamed from: c */
-    void mo7161c(int i, int i2, byte[] bArr);
+    public ube f17114c;
 
-    /* renamed from: e */
-    boolean mo7162e(byte[] bArr, int i, int i2, boolean z);
+    public f34(Object obj, sj6 sj6Var) {
+        this.f17112a = obj;
+        this.f17113b = sj6Var;
+        this.f17114c = sj6Var.f69605o;
+    }
 
-    /* renamed from: f */
-    boolean mo7163f(byte[] bArr, int i, int i2, boolean z);
+    @Override // p000.rx6
+    /* renamed from: a */
+    public final Object mo6687a() {
+        return this.f17112a;
+    }
 
-    long getLength();
-
-    long getPosition();
-
-    /* renamed from: h */
-    long mo7164h();
-
-    /* renamed from: k */
-    void mo7165k(int i);
-
-    /* renamed from: l */
-    void mo7166l();
-
-    /* renamed from: q */
-    void mo7167q(int i);
-
-    void readFully(byte[] bArr, int i, int i2);
+    @Override // p000.rx6
+    /* renamed from: b */
+    public final ube mo6688b() {
+        return this.f17114c;
+    }
 }

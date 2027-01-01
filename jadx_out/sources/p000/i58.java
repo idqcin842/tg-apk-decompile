@@ -1,56 +1,57 @@
 package p000;
 
-import android.view.KeyEvent;
+import android.graphics.Canvas;
+import android.graphics.RectF;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class i58 implements pp4, InterfaceC0973k8, InterfaceC1503rj {
+public final class i58 implements y29 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f29119a;
+    public final /* synthetic */ d68 f29246a;
 
-    /* renamed from: b */
-    public final /* synthetic */ n58 f29120b;
-
-    public /* synthetic */ i58(n58 n58Var, byte b) {
-        this.f29119a = b;
-        this.f29120b = n58Var;
+    public i58(d68 d68Var) {
+        this.f29246a = d68Var;
     }
 
-    @Override // p000.pp4
-    /* renamed from: e */
-    public final boolean mo7094e(kk6 kk6Var) {
-        byte b = this.f29119a;
-        n58 n58Var = this.f29120b;
-        switch (b) {
-        }
-        return n58Var.f44491b.containsValue(kk6Var);
-    }
-
-    @Override // p000.InterfaceC0973k8
-    /* renamed from: g */
-    public final void mo1766g(KeyEvent keyEvent) {
-        n58 n58Var;
-        C1047m8 c1047m8;
-        if (keyEvent.getKeyCode() == 4 && keyEvent.getRepeatCount() == 0 && (c1047m8 = (n58Var = this.f29120b).f44476L) != null && c1047m8.isShowing()) {
-            n58Var.f44476L.mo15361d(true);
+    @Override // p000.y29
+    /* renamed from: N */
+    public final void mo2312N(View view, m39 m39Var, boolean z, boolean z2) {
+        j08 j08Var = new j08(this, m39Var, view, (byte) 6);
+        if (z) {
+            j08Var.run();
+        } else {
+            this.f29246a.m4584X(j08Var);
         }
     }
 
-    @Override // p000.InterfaceC1503rj
-    /* renamed from: l */
-    public final void mo135l(int i, int i2, boolean z) {
-        byte b = this.f29119a;
-        n58 n58Var = this.f29120b;
-        switch (b) {
-            case 3:
-                n58Var.m16132a0(n58Var.f44491b, n58Var.f44492c, z, i);
-                n58Var.finishFragment();
-                break;
-            default:
-                n58Var.m16132a0(n58Var.f44491b, n58Var.f44492c, z, i);
-                n58Var.finishFragment();
-                break;
-        }
+    @Override // p000.y29
+    /* renamed from: O */
+    public final boolean mo2314O() {
+        return true;
+    }
+
+    @Override // p000.y29
+    /* renamed from: X */
+    public final boolean mo2326X() {
+        ((b9b) this.f29246a.f11232u1).m2042b(false);
+        return false;
+    }
+
+    @Override // p000.y29
+    /* renamed from: z0 */
+    public final boolean mo2365z0() {
+        return false;
+    }
+
+    @Override // p000.y29
+    /* renamed from: r0 */
+    public final void mo2352r0() {
+    }
+
+    @Override // p000.y29
+    /* renamed from: q0 */
+    public final void mo2350q0(Canvas canvas, RectF rectF, float f, float f2, float f3, int i, boolean z) {
     }
 }

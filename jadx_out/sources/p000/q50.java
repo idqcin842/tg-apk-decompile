@@ -1,77 +1,46 @@
 package p000;
 
-import android.hardware.biometrics.BiometricPrompt;
-import android.hardware.biometrics.BiometricPrompt$AuthenticationCallback;
-import android.os.Build;
-import android.security.identity.IdentityCredential;
-import java.lang.ref.WeakReference;
-import java.security.Signature;
-import javax.crypto.Cipher;
-import javax.crypto.Mac;
+import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class q50 extends BiometricPrompt$AuthenticationCallback {
+public final class q50 {
 
     /* renamed from: a */
-    public final /* synthetic */ t50 f58987a;
+    public final nl4 f61957a;
 
-    public q50(t50 t50Var) {
-        this.f58987a = t50Var;
+    /* renamed from: b */
+    public final hn5 f61958b;
+
+    /* renamed from: c */
+    public final ube f61959c;
+
+    /* renamed from: d */
+    public final mx6 f61960d;
+
+    public q50(m7a m7aVar) {
+        this.f61957a = (nl4) m7aVar.f42762b;
+        this.f61958b = (hn5) m7aVar.f42763c;
+        this.f61959c = (ube) m7aVar.f42764d;
+        this.f61960d = (mx6) m7aVar.f42765e;
     }
 
-    public void onAuthenticationError(int i, CharSequence charSequence) {
-        this.f58987a.mo23514a(i, charSequence);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof q50)) {
+            return false;
+        }
+        q50 q50Var = (q50) obj;
+        return this.f61957a.equals(q50Var.f61957a) && Objects.equals(this.f61958b, q50Var.f61958b) && this.f61959c.equals(q50Var.f61959c) && Objects.equals(this.f61960d, q50Var.f61960d);
     }
 
-    public void onAuthenticationFailed() {
-        WeakReference weakReference = ((rg0) this.f58987a).f63166a;
-        if (weakReference.get() == null || !((tg0) weakReference.get()).f70219l) {
-            return;
-        }
-        tg0 tg0Var = (tg0) weakReference.get();
-        lf7 lf7Var = tg0Var.f70226s;
-        if (lf7Var == null) {
-            lf7Var = new lf7();
-            tg0Var.f70226s = lf7Var;
-        }
-        tg0.m25715f(lf7Var, Boolean.TRUE);
-    }
-
-    public void onAuthenticationSucceeded(BiometricPrompt.AuthenticationResult authenticationResult) {
-        BiometricPrompt.CryptoObject cryptoObject;
-        IdentityCredential m3418b;
-        og0 og0Var = null;
-        if (authenticationResult != null && (cryptoObject = authenticationResult.getCryptoObject()) != null) {
-            Cipher m2055d = b03.m2055d(cryptoObject);
-            if (m2055d != null) {
-                og0Var = new og0(m2055d);
-            } else {
-                Signature m2057f = b03.m2057f(cryptoObject);
-                if (m2057f != null) {
-                    og0Var = new og0(m2057f);
-                } else {
-                    Mac m2056e = b03.m2056e(cryptoObject);
-                    if (m2056e != null) {
-                        og0Var = new og0(m2056e);
-                    } else if (Build.VERSION.SDK_INT >= 30 && (m3418b = c03.m3418b(cryptoObject)) != null) {
-                        og0Var = new og0(m3418b);
-                    }
-                }
-            }
-        }
-        int i = Build.VERSION.SDK_INT;
-        int i2 = -1;
-        if (i >= 30) {
-            if (authenticationResult != null) {
-                i2 = s50.m24136a(authenticationResult);
-            }
-        } else if (i != 29) {
-            i2 = 2;
-        }
-        this.f58987a.mo23515b(new ng0(og0Var, i2));
-    }
-
-    public void onAuthenticationHelp(int i, CharSequence charSequence) {
+    public final int hashCode() {
+        int hashCode = this.f61957a.hashCode() * 961;
+        hn5 hn5Var = this.f61958b;
+        int hashCode2 = (this.f61959c.hashCode() + ((hashCode + (hn5Var == null ? 0 : hn5Var.hashCode())) * 31)) * 31;
+        mx6 mx6Var = this.f61960d;
+        return hashCode2 + (mx6Var != null ? mx6Var.hashCode() : 0);
     }
 }

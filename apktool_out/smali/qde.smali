@@ -1,189 +1,173 @@
 .class public final Lqde;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Llo7;
+.super Lrde;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# static fields
-.field public static final a:Lqde;
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 3
+# virtual methods
+.method public final B()Lrde;
+    .locals 1
 
     .line 1
-    new-instance v0, Lqde;
+    invoke-super {p0}, Lrde;->B()Lrde;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    new-instance v0, Lb00;
+
     .line 5
     .line 6
-    sput-object v0, Lqde;->a:Lqde;
+    invoke-direct {v0}, Lb00;-><init>()V
 
     .line 7
     .line 8
-    new-instance v0, Lygd;
-
     .line 9
-    .line 10
-    const/4 v1, 0x1
+    iput-object v0, p0, Lrde;->m:Lb00;
 
+    .line 10
     .line 11
-    invoke-direct {v0, v1}, Lygd;-><init>(I)V
+    return-object p0
+.end method
+
+.method public final bridge synthetic s()Lkt5;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Lqde;->B()Lrde;
+
+    .line 2
+    .line 3
+    .line 4
+    return-object p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lrde;->m:Lb00;
+
+    .line 2
+    .line 3
+    const-string v1, ">"
+
+    .line 4
+    .line 5
+    const-string v2, "<"
+
+    .line 6
+    .line 7
+    if-eqz v0, :cond_0
+
+    .line 8
+    .line 9
+    iget v0, v0, Lb00;->a:I
+
+    .line 10
+    .line 11
+    if-lez v0, :cond_0
 
     .line 12
     .line 13
+    new-instance v0, Ljava/lang/StringBuilder;
+
     .line 14
-    const-class v1, Lcjd;
-
     .line 15
-    .line 16
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
+    invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
+    .line 16
     .line 17
     .line 18
+    invoke-virtual {p0}, Lrde;->z()Ljava/lang/String;
+
     .line 19
-    move-result-object v0
-
     .line 20
-    const/4 v2, 0x2
-
     .line 21
-    invoke-static {v0, v2}, Leqb;->t(Ljava/util/HashMap;I)Lygd;
+    move-result-object v2
 
     .line 22
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 23
     .line 24
-    move-result-object v0
-
     .line 25
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
+    const-string v2, " "
 
     .line 26
     .line 27
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 28
-    move-result-object v0
-
     .line 29
-    const/4 v2, 0x3
-
     .line 30
-    invoke-static {v0, v2}, Leqb;->t(Ljava/util/HashMap;I)Lygd;
+    iget-object p0, p0, Lrde;->m:Lb00;
 
     .line 31
     .line 32
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
     .line 33
-    move-result-object v0
-
     .line 34
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
-
     .line 35
+    move-result-object p0
+
     .line 36
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 37
-    move-result-object v0
-
     .line 38
-    const/4 v2, 0x4
-
     .line 39
-    invoke-static {v0, v2}, Leqb;->t(Ljava/util/HashMap;I)Lygd;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 40
     .line 41
     .line 42
-    move-result-object v0
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 43
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
-
     .line 44
     .line 45
+    move-result-object p0
+
     .line 46
-    move-result-object v0
+    return-object p0
 
     .line 47
-    const/4 v2, 0x5
+    :cond_0
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 48
-    invoke-static {v0, v2}, Leqb;->t(Ljava/util/HashMap;I)Lygd;
-
     .line 49
+    invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
     .line 50
     .line 51
-    move-result-object v0
-
     .line 52
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
+    invoke-virtual {p0}, Lrde;->z()Ljava/lang/String;
 
     .line 53
     .line 54
     .line 55
-    move-result-object v0
+    move-result-object p0
 
     .line 56
-    const/4 v2, 0x6
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 57
-    invoke-static {v0, v2}, Leqb;->t(Ljava/util/HashMap;I)Lygd;
-
     .line 58
     .line 59
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 60
-    move-result-object v0
-
     .line 61
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
-
     .line 62
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
     .line 63
     .line 64
-    move-result-object v0
-
     .line 65
-    invoke-static {v0}, Leqb;->x(Ljava/util/HashMap;)V
+    move-result-object p0
 
     .line 66
-    .line 67
-    .line 68
-    return-void
-.end method
-
-
-# virtual methods
-.method public final synthetic a(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 0
-
-    .line 1
-    if-nez p1, :cond_0
-
-    .line 2
-    .line 3
-    check-cast p2, Lmo7;
-
-    .line 4
-    .line 5
-    const/4 p0, 0x0
-
-    .line 6
-    throw p0
-
-    .line 7
-    :cond_0
-    new-instance p0, Ljava/lang/ClassCastException;
-
-    .line 8
-    .line 9
-    invoke-direct {p0}, Ljava/lang/ClassCastException;-><init>()V
-
-    .line 10
-    .line 11
-    .line 12
-    throw p0
+    return-object p0
 .end method

@@ -1,806 +1,1038 @@
 package p000;
 
-import android.os.Looper;
-import android.os.SystemClock;
-import android.view.SurfaceHolder;
-import java.util.IdentityHashMap;
-import java.util.List;
+import android.graphics.Bitmap;
+import android.graphics.BitmapFactory;
+import android.graphics.Color;
+import android.text.TextUtils;
+import java.io.BufferedInputStream;
+import java.io.ByteArrayOutputStream;
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.IOException;
+import java.nio.ByteBuffer;
+import java.nio.charset.Charset;
+import java.nio.charset.StandardCharsets;
+import java.security.MessageDigest;
+import java.text.DateFormat;
+import java.text.NumberFormat;
+import java.util.Calendar;
+import java.util.Currency;
+import java.util.EnumMap;
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.Iterator;
+import java.util.Locale;
+import java.util.Map;
+import java.util.SimpleTimeZone;
+import java.util.TimeZone;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+import java.util.zip.ZipEntry;
+import java.util.zip.ZipInputStream;
+import org.json.JSONArray;
+import org.json.JSONObject;
+import org.telegram.tgnet.ConnectionsManager;
+import org.telegram.tgnet.TLObject;
+import p003j$.util.DesugarTimeZone;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class ke8 implements zd8 {
+public final class ke8 {
+
+    /* renamed from: e */
+    public static final Pattern f37281e = Pattern.compile("^(?:([A-Za-z0-9_-]{1,24})\\.lproj/)?(icon|logo|strip|thumbnail|background|footer)(@[23]x)?\\.png$");
+
+    /* renamed from: f */
+    public static final Pattern f37282f = Pattern.compile("^([A-Za-z0-9_-]{1,24})\\.lproj/pass\\.strings$");
+
+    /* renamed from: g */
+    public static final Pattern f37283g = Pattern.compile("^(\\d{4})-(\\d{2})-(\\d{2})(?:[T ](\\d{2}):(\\d{2})(?::(\\d{2}))?(?:\\.\\d{1,9})?)?\\s*(Z|[+-]\\d{2}(?::?\\d{2})?)?$");
+
+    /* renamed from: h */
+    public static final Pattern f37284h = Pattern.compile("^rgba?\\(\\s*(\\d{1,3})\\s*,\\s*(\\d{1,3})\\s*,\\s*(\\d{1,3})\\s*(?:,\\s*[0-9.]+\\s*)?\\)$");
 
     /* renamed from: a */
-    public final zd8 f36659a;
+    public final String f37285a;
 
     /* renamed from: b */
-    public final IdentityHashMap f36660b = new IdentityHashMap();
+    public final float f37286b;
 
-    public ke8(zd8 zd8Var) {
-        this.f36659a = zd8Var;
+    /* renamed from: c */
+    public final HashMap f37287c = new HashMap();
+
+    /* renamed from: d */
+    public final HashMap f37288d = new HashMap();
+
+    public ke8(String str, float f) {
+        this.f37285a = str == null ? "en" : str.toLowerCase(Locale.ROOT);
+        this.f37286b = f;
     }
 
-    @Override // p000.zd8
-    /* renamed from: A */
-    public final int mo13924A() {
-        m13967V0();
-        return this.f36659a.mo13924A();
+    /* renamed from: a */
+    public static String m14390a(String str) {
+        if (str == null) {
+            return null;
+        }
+        return str.length() > 512 ? str.substring(0, 512) : str;
     }
 
-    @Override // p000.zd8
-    /* renamed from: A0 */
-    public final void mo13925A0(int i, cp6 cp6Var) {
-        m13967V0();
-        this.f36659a.mo13925A0(i, cp6Var);
-    }
-
-    @Override // p000.zd8
-    /* renamed from: B */
-    public final lcc mo13926B() {
-        m13967V0();
-        return this.f36659a.mo13926B();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: B0 */
-    public final Looper mo13927B0() {
-        return this.f36659a.mo13927B0();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: C */
-    public final void mo13928C() {
-        m13967V0();
-        this.f36659a.mo13928C();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: C0 */
-    public final void mo13929C0() {
-        m13967V0();
-        this.f36659a.mo13929C0();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: D */
-    public final float mo13930D() {
-        m13967V0();
-        return this.f36659a.mo13930D();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: D0 */
-    public final void mo13931D0(cp6 cp6Var) {
-        m13967V0();
-        this.f36659a.mo13931D0(cp6Var);
-    }
-
-    @Override // p000.zd8
-    /* renamed from: E */
-    public final void mo13932E() {
-        m13967V0();
-        this.f36659a.mo13932E();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: E0 */
-    public final void mo13933E0() {
-        m13967V0();
-        this.f36659a.mo13933E0();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: F */
-    public final p00 mo13934F() {
-        m13967V0();
-        return this.f36659a.mo13934F();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: F0 */
-    public final boolean mo13935F0() {
-        m13967V0();
-        return this.f36659a.mo13935F0();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: G */
-    public final void mo13936G(int i, boolean z) {
-        m13967V0();
-        this.f36659a.mo13936G(i, z);
-    }
-
-    @Override // p000.zd8
-    /* renamed from: G0 */
-    public final eyb mo13937G0() {
-        m13967V0();
-        return this.f36659a.mo13937G0();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: H */
-    public final ja3 mo13938H() {
-        m13967V0();
-        return this.f36659a.mo13938H();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: H0 */
-    public final long mo13939H0() {
-        m13967V0();
-        return this.f36659a.mo13939H0();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: I */
-    public final void mo13940I() {
-        m13967V0();
-        this.f36659a.mo13940I();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: I0 */
-    public final void mo13941I0(int i) {
-        m13967V0();
-        this.f36659a.mo13941I0(i);
-    }
-
-    @Override // p000.zd8
-    /* renamed from: J */
-    public final void mo13942J(int i, int i2) {
-        m13967V0();
-        this.f36659a.mo13942J(i, i2);
-    }
-
-    @Override // p000.zd8
-    /* renamed from: J0 */
-    public final void mo13943J0() {
-        m13967V0();
-        this.f36659a.mo13943J0();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: K */
-    public final void mo13944K(int i) {
-        m13967V0();
-        this.f36659a.mo13944K(i);
-    }
-
-    @Override // p000.zd8
-    /* renamed from: K0 */
-    public final void mo13945K0() {
-        m13967V0();
-        this.f36659a.mo13945K0();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: L */
-    public final int mo13946L() {
-        m13967V0();
-        return this.f36659a.mo13946L();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: L0 */
-    public final void mo13947L0() {
-        m13967V0();
-        this.f36659a.mo13947L0();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: M */
-    public final void mo13948M(eyb eybVar) {
-        m13967V0();
-        this.f36659a.mo13948M(eybVar);
-    }
-
-    @Override // p000.zd8
-    /* renamed from: M0 */
-    public final kp6 mo13949M0() {
-        m13967V0();
-        return this.f36659a.mo13949M0();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: N */
-    public final boolean mo13950N() {
-        return this.f36659a.mo13950N();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: N0 */
-    public final void mo13951N0(List list) {
-        m13967V0();
-        this.f36659a.mo13951N0(list);
-    }
-
-    @Override // p000.zd8
-    /* renamed from: O */
-    public final void mo13952O(int i) {
-        m13967V0();
-        this.f36659a.mo13952O(i);
-    }
-
-    @Override // p000.zd8
-    /* renamed from: O0 */
-    public final long mo13953O0() {
-        m13967V0();
-        return this.f36659a.mo13953O0();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: P */
-    public final void mo13954P(int i, int i2) {
-        m13967V0();
-        this.f36659a.mo13954P(i, i2);
-    }
-
-    @Override // p000.zd8
-    /* renamed from: P0 */
-    public final boolean mo13955P0() {
-        m13967V0();
-        return this.f36659a.mo13955P0();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: Q */
-    public final void mo13956Q(SurfaceHolder surfaceHolder) {
-        m13967V0();
-        this.f36659a.mo13956Q(surfaceHolder);
-    }
-
-    /* renamed from: Q0 */
-    public final yd8 m13957Q0() {
-        long j;
-        long j2;
+    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
+    /* renamed from: e */
+    public static de8 m14391e(File file, String str, float f) {
         int i;
         int i2;
-        boolean mo13997m0 = mo13997m0(16);
-        boolean mo13997m02 = mo13997m0(17);
-        int mo13995l0 = mo13997m02 ? mo13995l0() : 0;
-        yqe.m31874p(mo13995l0 >= 0);
-        int mo13924A = mo13997m02 ? mo13924A() : 0;
-        yqe.m31874p(mo13924A >= 0);
-        if (mo13997m02) {
-            dob mo14021y0 = mo14021y0();
-            if (!mo14021y0.m5851p()) {
-                yqe.m31874p(mo13995l0 < mo14021y0.mo3123o());
-                cob mo3122m = mo14021y0.mo3122m(mo13995l0, new cob(), 0L);
-                yqe.m31874p(mo13924A == m8c.m15427i(mo13924A, mo3122m.f9389m, mo3122m.f9390n));
+        int i3;
+        JSONObject jSONObject;
+        int i4;
+        int i5;
+        mpf srhVar;
+        kd0 kd0Var;
+        int i6;
+        String str2;
+        int m14394i;
+        int i7;
+        int i8;
+        if (!file.isFile()) {
+            throw new je8("no file");
+        }
+        if (file.length() > 2097152) {
+            throw new je8("archive too large");
+        }
+        ke8 ke8Var = new ke8(str, f);
+        try {
+            BufferedInputStream bufferedInputStream = new BufferedInputStream(new FileInputStream(file));
+            try {
+                ke8Var.m14398h(bufferedInputStream);
+                bufferedInputStream.close();
+                HashMap hashMap = ke8Var.f37287c;
+                byte[] bArr = (byte[]) hashMap.get("pass.json");
+                if (bArr == null) {
+                    throw new je8("no pass.json");
+                }
+                Iterator it = hashMap.keySet().iterator();
+                String str3 = null;
+                int i9 = ConnectionsManager.DEFAULT_DATACENTER_ID;
+                String str4 = null;
+                while (true) {
+                    i = 0;
+                    i2 = 1;
+                    if (!it.hasNext()) {
+                        break;
+                    }
+                    String str5 = (String) it.next();
+                    Matcher matcher = f37282f.matcher(str5);
+                    if (matcher.matches()) {
+                        String replace = matcher.group(1).toLowerCase(Locale.ROOT).replace('_', '-');
+                        String str6 = ke8Var.f37285a;
+                        if (!replace.equals(str6)) {
+                            StringBuilder sb = new StringBuilder();
+                            sb.append(str6);
+                            sb.append("-");
+                            i = replace.startsWith(sb.toString()) ? 1 : replace.equals("en") ? 2 : replace.startsWith("en-") ? 3 : 4;
+                        }
+                        if (i < i9) {
+                            str4 = str5;
+                            i9 = i;
+                        }
+                    }
+                }
+                int i10 = 2048;
+                if (str4 != null) {
+                    byte[] bArr2 = (byte[]) hashMap.get(str4);
+                    if (bArr2.length >= 2 && (bArr2[0] & 255) == 255 && (bArr2[1] & 255) == 254) {
+                        str2 = new String(bArr2, 2, bArr2.length - 2, Charset.forName("UTF-16LE"));
+                    } else if (bArr2.length >= 2 && (bArr2[0] & 255) == 254 && (bArr2[1] & 255) == 255) {
+                        str2 = new String(bArr2, 2, bArr2.length - 2, Charset.forName("UTF-16BE"));
+                    } else if (bArr2.length >= 2 && bArr2[1] == 0) {
+                        str2 = new String(bArr2, Charset.forName("UTF-16LE"));
+                    } else if (bArr2.length < 2 || bArr2[0] != 0) {
+                        str2 = new String(bArr2, StandardCharsets.UTF_8);
+                        if (str2.length() > 0 && str2.charAt(0) == 65279) {
+                            str2 = str2.substring(1);
+                        }
+                    } else {
+                        str2 = new String(bArr2, Charset.forName("UTF-16BE"));
+                    }
+                    int length = str2.length();
+                    StringBuilder sb2 = new StringBuilder();
+                    StringBuilder sb3 = new StringBuilder();
+                    int i11 = 0;
+                    while (i11 < length) {
+                        HashMap hashMap2 = ke8Var.f37288d;
+                        if (hashMap2.size() < i10) {
+                            char charAt = str2.charAt(i11);
+                            if (charAt == '/' && (i8 = i11 + 1) < length && str2.charAt(i8) == '*') {
+                                int indexOf = str2.indexOf("*/", i11 + 2);
+                                if (indexOf >= 0) {
+                                    m14394i = indexOf + 2;
+                                    i11 = m14394i;
+                                }
+                            } else if (charAt == '/' && (i7 = i11 + 1) < length && str2.charAt(i7) == '/') {
+                                int indexOf2 = str2.indexOf(10, i11 + 2);
+                                if (indexOf2 >= 0) {
+                                    m14394i = indexOf2 + 1;
+                                    i11 = m14394i;
+                                }
+                            } else if (charAt == '\"') {
+                                int m14394i2 = m14394i(i11, TLObject.FLAG_12, str2, sb2);
+                                if (m14394i2 >= 0) {
+                                    i11 = m14394i2;
+                                    while (i11 < str2.length() && Character.isWhitespace(str2.charAt(i11))) {
+                                        i11++;
+                                    }
+                                    if (i11 < length && str2.charAt(i11) == '=') {
+                                        do {
+                                            i11++;
+                                            if (i11 >= str2.length()) {
+                                                break;
+                                            }
+                                        } while (Character.isWhitespace(str2.charAt(i11)));
+                                        if (i11 < length && str2.charAt(i11) == '\"') {
+                                            m14394i = m14394i(i11, TLObject.FLAG_13, str2, sb3);
+                                            if (m14394i >= 0) {
+                                                hashMap2.put(sb2.toString(), sb3.toString());
+                                                i11 = m14394i;
+                                            }
+                                        }
+                                    }
+                                }
+                            } else {
+                                i11++;
+                            }
+                            i10 = 2048;
+                        }
+                    }
+                }
+                try {
+                    JSONObject m14393g = m14393g(bArr);
+                    de8 de8Var = new de8();
+                    byte[] bArr3 = (byte[]) hashMap.get("manifest.json");
+                    if (bArr3 != null) {
+                        try {
+                            JSONObject m14393g2 = m14393g(bArr3);
+                            MessageDigest messageDigest = MessageDigest.getInstance("SHA-1");
+                            for (Map.Entry entry : hashMap.entrySet()) {
+                                if (!"manifest.json".equals(entry.getKey())) {
+                                    String optString = m14393g2.optString((String) entry.getKey(), str3);
+                                    if (optString == null) {
+                                        break;
+                                    }
+                                    messageDigest.reset();
+                                    byte[] digest = messageDigest.digest((byte[]) entry.getValue());
+                                    StringBuilder sb4 = new StringBuilder(digest.length << i2);
+                                    for (byte b : digest) {
+                                        sb4.append(Character.forDigit((b >> 4) & 15, 16));
+                                        sb4.append(Character.forDigit(b & 15, 16));
+                                    }
+                                    if (!optString.equalsIgnoreCase(sb4.toString())) {
+                                        break;
+                                    }
+                                    str3 = null;
+                                    i2 = 1;
+                                }
+                            }
+                        } catch (Exception unused) {
+                        }
+                    }
+                    ke8Var.m14399j("organizationName", m14393g);
+                    ke8Var.m14399j("description", m14393g);
+                    de8Var.f11939e = ke8Var.m14399j("logoText", m14393g);
+                    m14393g.optBoolean("voided", false);
+                    de8Var.f11936b = m14392f(-1, m14393g.optString("backgroundColor", null));
+                    de8Var.f11937c = m14392f(-16777216, m14393g.optString("foregroundColor", null));
+                    de8Var.f11938d = m14392f((de8Var.f11937c & 16777215) | (-1728053248), m14393g.optString("labelColor", null));
+                    String[] strArr = {"boardingPass", "eventTicket", "coupon", "storeCard", "generic"};
+                    int[] iArr = {1, 2, 3, 4, 0};
+                    int i12 = 0;
+                    JSONObject jSONObject2 = null;
+                    while (true) {
+                        if (i12 >= 5) {
+                            break;
+                        }
+                        jSONObject2 = m14393g.optJSONObject(strArr[i12]);
+                        if (jSONObject2 != null) {
+                            de8Var.f11935a = iArr[i12];
+                            break;
+                        }
+                        i12++;
+                    }
+                    if (jSONObject2 == null) {
+                        throw new je8("no pass style");
+                    }
+                    jSONObject2.optString("transitType", null);
+                    de8Var.f11940f = ke8Var.m14395b(jSONObject2.optJSONArray("headerFields"));
+                    de8Var.f11941g = ke8Var.m14395b(jSONObject2.optJSONArray("primaryFields"));
+                    de8Var.f11942h = ke8Var.m14395b(jSONObject2.optJSONArray("secondaryFields"));
+                    de8Var.f11943i = ke8Var.m14395b(jSONObject2.optJSONArray("auxiliaryFields"));
+                    ke8Var.m14395b(jSONObject2.optJSONArray("backFields"));
+                    de8Var.f11944j = ke8Var.m14396c(xm7.f86751o2, "icon");
+                    de8Var.f11945k = ke8Var.m14396c(480, "logo");
+                    de8Var.f11946l = ke8Var.m14396c(1200, "strip");
+                    de8Var.f11947m = ke8Var.m14396c(360, "thumbnail");
+                    de8Var.f11948n = ke8Var.m14396c(480, "background");
+                    de8Var.f11949o = ke8Var.m14396c(1200, "footer");
+                    String str7 = "ISO-8859-1";
+                    JSONArray optJSONArray = m14393g.optJSONArray("barcodes");
+                    if (optJSONArray != null) {
+                        int i13 = 0;
+                        jSONObject = null;
+                        while (true) {
+                            i3 = i;
+                            if (i13 < Math.min(optJSONArray.length(), 8) && jSONObject == null) {
+                                JSONObject optJSONObject = optJSONArray.optJSONObject(i13);
+                                if (optJSONObject != null) {
+                                    String optString2 = optJSONObject.optString("format", "");
+                                    optString2.getClass();
+                                    switch (optString2.hashCode()) {
+                                        case -714226307:
+                                            if (optString2.equals("PKBarcodeFormatQR")) {
+                                                i6 = i3;
+                                                break;
+                                            }
+                                            i6 = -1;
+                                            break;
+                                        case -649575634:
+                                            if (optString2.equals("PKBarcodeFormatCode128")) {
+                                                i6 = 1;
+                                                break;
+                                            }
+                                            i6 = -1;
+                                            break;
+                                        case -261397443:
+                                            if (optString2.equals("PKBarcodeFormatAztec")) {
+                                                i6 = 2;
+                                                break;
+                                            }
+                                            i6 = -1;
+                                            break;
+                                        case 864762020:
+                                            if (optString2.equals("PKBarcodeFormatPDF417")) {
+                                                i6 = 3;
+                                                break;
+                                            }
+                                            i6 = -1;
+                                            break;
+                                        default:
+                                            i6 = -1;
+                                            break;
+                                    }
+                                    switch (i6) {
+                                        case 0:
+                                        case 1:
+                                        case 2:
+                                        case 3:
+                                            jSONObject = optJSONObject;
+                                            break;
+                                    }
+                                }
+                                i13++;
+                                i = i3;
+                            }
+                        }
+                    } else {
+                        i3 = 0;
+                        jSONObject = null;
+                    }
+                    if (jSONObject == null) {
+                        jSONObject = m14393g.optJSONObject("barcode");
+                    }
+                    if (jSONObject != null) {
+                        String optString3 = jSONObject.optString("format", "");
+                        optString3.getClass();
+                        switch (optString3.hashCode()) {
+                            case -714226307:
+                                if (optString3.equals("PKBarcodeFormatQR")) {
+                                    i4 = i3;
+                                    break;
+                                }
+                                i4 = -1;
+                                break;
+                            case -649575634:
+                                if (optString3.equals("PKBarcodeFormatCode128")) {
+                                    i4 = 1;
+                                    break;
+                                }
+                                i4 = -1;
+                                break;
+                            case -261397443:
+                                if (optString3.equals("PKBarcodeFormatAztec")) {
+                                    i4 = 2;
+                                    break;
+                                }
+                                i4 = -1;
+                                break;
+                            case 864762020:
+                                if (optString3.equals("PKBarcodeFormatPDF417")) {
+                                    i4 = 3;
+                                    break;
+                                }
+                                i4 = -1;
+                                break;
+                            default:
+                                i4 = -1;
+                                break;
+                        }
+                        switch (i4) {
+                            case 0:
+                                i5 = 1;
+                                break;
+                            case 1:
+                                i5 = 4;
+                                break;
+                            case 2:
+                                i5 = 3;
+                                break;
+                            case 3:
+                                i5 = 2;
+                                break;
+                            default:
+                                i5 = i3;
+                                break;
+                        }
+                        String optString4 = jSONObject.optString("message", null);
+                        if (i5 != 0 && !TextUtils.isEmpty(optString4) && optString4.length() <= 2048) {
+                            String optString5 = jSONObject.optString("messageEncoding", "iso-8859-1");
+                            try {
+                                if (Charset.isSupported(optString5)) {
+                                    str7 = optString5;
+                                }
+                            } catch (Exception unused2) {
+                            }
+                            EnumMap enumMap = new EnumMap(vz3.class);
+                            enumMap.put((EnumMap) vz3.f80322c, (vz3) Integer.valueOf(i3));
+                            vz3 vz3Var = vz3.f80321b;
+                            enumMap.put((EnumMap) vz3Var, (vz3) str7);
+                            if (i5 == 1) {
+                                srhVar = new srh((byte) 24);
+                                enumMap.put((EnumMap) vz3.f80320a, (vz3) "M");
+                                kd0Var = kd0.f37172d;
+                            } else if (i5 == 2) {
+                                srhVar = new toh();
+                                kd0Var = kd0.f37171c;
+                            } else if (i5 != 3) {
+                                srhVar = new hh2();
+                                enumMap.remove(vz3Var);
+                                kd0Var = kd0.f37170b;
+                            } else {
+                                srhVar = new me5((byte) 14);
+                                kd0Var = kd0.f37169a;
+                            }
+                            try {
+                                sh0 mo10652G = srhVar.mo10652G(optString4, kd0Var, enumMap);
+                                int i14 = mo10652G.f69414a;
+                                int i15 = mo10652G.f69415b;
+                                if (i14 > 0 && i15 > 0 && i14 <= 1024 && i15 <= 1024) {
+                                    Bitmap createBitmap = Bitmap.createBitmap(i14, i15, Bitmap.Config.ALPHA_8);
+                                    int rowBytes = createBitmap.getRowBytes();
+                                    byte[] bArr4 = new byte[rowBytes * i15];
+                                    for (int i16 = i3; i16 < i15; i16++) {
+                                        for (int i17 = i3; i17 < i14; i17++) {
+                                            if (mo10652G.m26967b(i17, i16)) {
+                                                bArr4[(i16 * rowBytes) + i17] = -1;
+                                            }
+                                        }
+                                    }
+                                    createBitmap.copyPixelsFromBuffer(ByteBuffer.wrap(bArr4));
+                                    de8Var.f11951q = createBitmap;
+                                    de8Var.f11950p = i5;
+                                    de8Var.f11952r = m14390a(jSONObject.optString("altText", null));
+                                }
+                            } catch (Throwable th) {
+                                u94.m28732g(th);
+                            }
+                        }
+                    }
+                    hashMap.clear();
+                    return de8Var;
+                } catch (je8 e) {
+                    throw e;
+                } catch (Exception unused3) {
+                    throw new je8("bad pass.json");
+                }
+            } finally {
+            }
+        } catch (IOException e2) {
+            throw new je8("bad archive: " + e2.getMessage());
+        }
+    }
+
+    /* renamed from: f */
+    public static int m14392f(int i, String str) {
+        if (TextUtils.isEmpty(str)) {
+            return i;
+        }
+        String trim = str.trim();
+        Matcher matcher = f37284h.matcher(trim);
+        if (matcher.matches()) {
+            return Color.rgb(Math.min(xm7.f86684d4, Integer.parseInt(matcher.group(1))), Math.min(xm7.f86684d4, Integer.parseInt(matcher.group(2))), Math.min(xm7.f86684d4, Integer.parseInt(matcher.group(3))));
+        }
+        if (!trim.startsWith("#")) {
+            return i;
+        }
+        if (trim.length() != 7 && trim.length() != 4) {
+            return i;
+        }
+        try {
+            if (trim.length() == 4) {
+                trim = "#" + trim.charAt(1) + trim.charAt(1) + trim.charAt(2) + trim.charAt(2) + trim.charAt(3) + trim.charAt(3);
+            }
+            return Integer.parseInt(trim.substring(1), 16) | (-16777216);
+        } catch (NumberFormatException unused) {
+            return i;
+        }
+    }
+
+    /* renamed from: g */
+    public static JSONObject m14393g(byte[] bArr) {
+        String str = new String(bArr, StandardCharsets.UTF_8);
+        if (str.length() > 0 && str.charAt(0) == 65279) {
+            str = str.substring(1);
+        }
+        if (ijh.m11907a(32, str)) {
+            throw new je8("json too deep");
+        }
+        return new JSONObject(str);
+    }
+
+    /* renamed from: i */
+    public static int m14394i(int i, int i2, String str, StringBuilder sb) {
+        sb.setLength(0);
+        int length = str.length();
+        int i3 = i + 1;
+        while (true) {
+            int i4 = -1;
+            if (i3 >= length) {
+                break;
+            }
+            int i5 = i3 + 1;
+            char charAt = str.charAt(i3);
+            if (charAt != '\"') {
+                if (sb.length() >= i2) {
+                    break;
+                }
+                if (charAt != '\\' || i5 >= length) {
+                    sb.append(charAt);
+                    i3 = i5;
+                } else {
+                    int i6 = i3 + 2;
+                    char charAt2 = str.charAt(i5);
+                    if (charAt2 != 'U') {
+                        if (charAt2 == 'n') {
+                            sb.append('\n');
+                        } else if (charAt2 == 'r') {
+                            sb.append('\r');
+                        } else if (charAt2 == 't') {
+                            sb.append('\t');
+                        } else if (charAt2 != 'u') {
+                            sb.append(charAt2);
+                        }
+                        i3 = i6;
+                    }
+                    i3 += 6;
+                    if (i3 <= length) {
+                        int i7 = 0;
+                        int i8 = 0;
+                        while (true) {
+                            if (i7 >= 4) {
+                                i4 = i8;
+                                break;
+                            }
+                            int digit = Character.digit(str.charAt(i6 + i7), 16);
+                            if (digit < 0) {
+                                break;
+                            }
+                            i8 = (i8 << 4) | digit;
+                            i7++;
+                        }
+                        if (i4 >= 0) {
+                            sb.append((char) i4);
+                        }
+                    }
+                    sb.append(charAt2);
+                    i3 = i6;
+                }
+            } else {
+                return i5;
             }
         }
-        cp6 mo14012u = mo13997m0 ? mo14012u() : null;
-        if (mo13997m0) {
-            long mo13992k = mo13992k();
-            long mo13970Y = mo13970Y();
-            int mo13993k0 = mo13993k0();
-            i2 = mo13946L();
-            j = mo13992k;
-            j2 = mo13970Y;
-            i = mo13993k0;
-        } else {
-            j = 0;
-            j2 = 0;
-            i = -1;
-            i2 = -1;
-        }
-        return new yd8(null, mo13995l0, mo14012u, null, mo13924A, j, j2, i, i2);
+        return -1;
     }
 
-    @Override // p000.zd8
-    /* renamed from: R */
-    public final void mo13958R(float f) {
-        m13967V0();
-        this.f36659a.mo13958R(f);
-    }
-
-    /* renamed from: R0 */
-    public final y6a m13959R0() {
-        long j;
-        long j2;
-        long j3;
-        long j4;
+    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
+    /* JADX WARN: Code restructure failed: missing block: B:21:0x01fd, code lost:
+    
+        if (r1 != null) goto L121;
+     */
+    /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue
+    java.lang.NullPointerException
+     */
+    /* JADX WARN: Removed duplicated region for block: B:101:0x01b8  */
+    /* JADX WARN: Removed duplicated region for block: B:104:0x01be  */
+    /* JADX WARN: Removed duplicated region for block: B:107:0x01d5  */
+    /* JADX WARN: Removed duplicated region for block: B:115:0x01e1  */
+    /* JADX WARN: Removed duplicated region for block: B:37:0x0267  */
+    /* JADX WARN: Removed duplicated region for block: B:45:0x0269  */
+    /* JADX WARN: Removed duplicated region for block: B:87:0x01a0  */
+    /* JADX WARN: Removed duplicated region for block: B:91:0x01c6  */
+    /* JADX WARN: Removed duplicated region for block: B:92:0x01c9  */
+    /* JADX WARN: Removed duplicated region for block: B:93:0x01cc  */
+    /* JADX WARN: Removed duplicated region for block: B:94:0x01cf  */
+    /* JADX WARN: Removed duplicated region for block: B:95:0x01a8  */
+    /* JADX WARN: Removed duplicated region for block: B:98:0x01b0  */
+    /* renamed from: b */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final ce8[] m14395b(JSONArray jSONArray) {
+        ce8[] ce8VarArr;
         int i;
+        String str;
+        String str2;
         boolean z;
-        long j5;
-        long j6;
-        long j7;
-        boolean mo13997m0 = mo13997m0(16);
-        yd8 m13957Q0 = m13957Q0();
-        boolean z2 = mo13997m0 && mo13996m();
-        long elapsedRealtime = SystemClock.elapsedRealtime();
-        if (mo13997m0) {
-            long duration = getDuration();
-            long mo13975b0 = mo13975b0();
-            int mo14016w = mo14016w();
-            j3 = mo14000o();
-            j = mo13998n();
-            j2 = mo14022z();
-            j4 = mo13939H0();
-            i = mo14016w;
-            z = z2;
-            j5 = elapsedRealtime;
-            j6 = duration;
-            j7 = mo13975b0;
-        } else {
-            j = -9223372036854775807L;
-            j2 = -9223372036854775807L;
-            j3 = 0;
-            j4 = 0;
-            i = 0;
-            z = z2;
-            j5 = elapsedRealtime;
-            j6 = -9223372036854775807L;
-            j7 = 0;
+        int i2;
+        int i3;
+        DateFormat timeInstance;
+        char c;
+        char c2;
+        JSONArray jSONArray2 = jSONArray;
+        boolean z2 = false;
+        if (jSONArray2 == null) {
+            return new ce8[0];
         }
-        return new y6a(m13957Q0, z, j5, j6, j7, i, j3, j, j2, j4);
+        int min = Math.min(jSONArray2.length(), 16);
+        ce8[] ce8VarArr2 = new ce8[min];
+        int i4 = 0;
+        int i5 = 0;
+        while (i4 < min) {
+            JSONObject optJSONObject = jSONArray2.optJSONObject(i4);
+            if (optJSONObject == null) {
+                ce8VarArr = ce8VarArr2;
+                i = i4;
+            } else {
+                ce8 ce8Var = new ce8();
+                m14390a(optJSONObject.optString("key", ""));
+                ce8Var.f8239b = m14399j("label", optJSONObject);
+                Object opt = optJSONObject.opt("value");
+                String optString = optJSONObject.optString("dateStyle", null);
+                String optString2 = optJSONObject.optString("timeStyle", null);
+                if (!(opt instanceof String) || (optString == null && optString2 == null)) {
+                    ce8VarArr = ce8VarArr2;
+                    i = i4;
+                } else {
+                    boolean optBoolean = optJSONObject.optBoolean("ignoresTimeZone", z2);
+                    Matcher matcher = f37283g.matcher(((String) opt).trim());
+                    if (matcher.matches()) {
+                        TimeZone timeZone = DesugarTimeZone.getTimeZone("UTC");
+                        String group = matcher.group(7);
+                        int i6 = -1;
+                        i = i4;
+                        if (group == null || "Z".equals(group)) {
+                            str2 = group;
+                            z = optBoolean;
+                        } else {
+                            String replace = group.replace(":", "");
+                            str2 = group;
+                            z = optBoolean;
+                            timeZone = new SimpleTimeZone(((Integer.parseInt(replace.substring(1, 3)) * 60) + (replace.length() >= 5 ? Integer.parseInt(replace.substring(3, 5)) : 0)) * 60000 * (replace.charAt(0) == '-' ? -1 : 1), "pass");
+                        }
+                        Calendar calendar = Calendar.getInstance(timeZone);
+                        calendar.clear();
+                        calendar.set(Integer.parseInt(matcher.group(1)), Integer.parseInt(matcher.group(2)) - 1, Integer.parseInt(matcher.group(3)), matcher.group(4) != null ? Integer.parseInt(matcher.group(4)) : 0, matcher.group(5) != null ? Integer.parseInt(matcher.group(5)) : 0, matcher.group(6) != null ? Integer.parseInt(matcher.group(6)) : 0);
+                        TimeZone timeZone2 = timeZone;
+                        if (optString != null) {
+                            switch (optString.hashCode()) {
+                                case -391959948:
+                                    if (optString.equals("PKDateStyleShort")) {
+                                        c2 = 0;
+                                        break;
+                                    }
+                                    c2 = 65535;
+                                    break;
+                                case 559261821:
+                                    if (optString.equals("PKDateStyleMedium")) {
+                                        c2 = 1;
+                                        break;
+                                    }
+                                    c2 = 65535;
+                                    break;
+                                case 1095359895:
+                                    if (optString.equals("PKDateStyleFull")) {
+                                        c2 = 2;
+                                        break;
+                                    }
+                                    c2 = 65535;
+                                    break;
+                                case 1095532932:
+                                    if (optString.equals("PKDateStyleLong")) {
+                                        c2 = 3;
+                                        break;
+                                    }
+                                    c2 = 65535;
+                                    break;
+                                default:
+                                    c2 = 65535;
+                                    break;
+                            }
+                            switch (c2) {
+                                case 0:
+                                    ce8VarArr = ce8VarArr2;
+                                    i3 = 4;
+                                    i2 = 3;
+                                    break;
+                                case 1:
+                                    ce8VarArr = ce8VarArr2;
+                                    i3 = 4;
+                                    i2 = 2;
+                                    break;
+                                case 2:
+                                    ce8VarArr = ce8VarArr2;
+                                    i3 = 4;
+                                    i2 = 0;
+                                    break;
+                                case 3:
+                                    ce8VarArr = ce8VarArr2;
+                                    i3 = 4;
+                                    i2 = 1;
+                                    break;
+                            }
+                            if (matcher.group(i3) != null && optString2 != null) {
+                                switch (optString2.hashCode()) {
+                                    case -391959948:
+                                        if (optString2.equals("PKDateStyleShort")) {
+                                            c = 0;
+                                            break;
+                                        }
+                                        c = 65535;
+                                        break;
+                                    case 559261821:
+                                        if (optString2.equals("PKDateStyleMedium")) {
+                                            c = 1;
+                                            break;
+                                        }
+                                        c = 65535;
+                                        break;
+                                    case 1095359895:
+                                        if (optString2.equals("PKDateStyleFull")) {
+                                            c = 2;
+                                            break;
+                                        }
+                                        c = 65535;
+                                        break;
+                                    case 1095532932:
+                                        if (optString2.equals("PKDateStyleLong")) {
+                                            c = 3;
+                                            break;
+                                        }
+                                        c = 65535;
+                                        break;
+                                    default:
+                                        c = 65535;
+                                        break;
+                                }
+                                switch (c) {
+                                    case 0:
+                                        i6 = 3;
+                                        break;
+                                    case 1:
+                                        i6 = 2;
+                                        break;
+                                    case 2:
+                                        i6 = 0;
+                                        break;
+                                    case 3:
+                                        i6 = 1;
+                                        break;
+                                }
+                            }
+                            int i7 = i6;
+                            if (i2 < 0) {
+                                timeInstance = i7 >= 0 ? DateFormat.getDateTimeInstance(i2, i7) : DateFormat.getDateInstance(i2);
+                            } else if (i7 >= 0) {
+                                timeInstance = DateFormat.getTimeInstance(i7);
+                            }
+                            timeInstance.setTimeZone((!z || str2 == null) ? timeZone2 : TimeZone.getDefault());
+                            str = timeInstance.format(calendar.getTime());
+                        }
+                        ce8VarArr = ce8VarArr2;
+                        i2 = -1;
+                        i3 = 4;
+                        if (matcher.group(i3) != null) {
+                            switch (optString2.hashCode()) {
+                                case -391959948:
+                                    break;
+                                case 559261821:
+                                    break;
+                                case 1095359895:
+                                    break;
+                                case 1095532932:
+                                    break;
+                            }
+                            switch (c) {
+                            }
+                        }
+                        int i72 = i6;
+                        if (i2 < 0) {
+                        }
+                        timeInstance.setTimeZone((!z || str2 == null) ? timeZone2 : TimeZone.getDefault());
+                        str = timeInstance.format(calendar.getTime());
+                    } else {
+                        ce8VarArr = ce8VarArr2;
+                        i = i4;
+                    }
+                    str = null;
+                }
+                if (opt instanceof Number) {
+                    String optString3 = optJSONObject.optString("currencyCode", null);
+                    if (optString3 != null) {
+                        try {
+                            NumberFormat currencyInstance = NumberFormat.getCurrencyInstance();
+                            currencyInstance.setCurrency(Currency.getInstance(optString3));
+                            str = currencyInstance.format(((Number) opt).doubleValue());
+                        } catch (Exception unused) {
+                        }
+                    } else {
+                        str = "PKNumberStylePercent".equals(optJSONObject.optString("numberStyle", "")) ? NumberFormat.getPercentInstance().format(((Number) opt).doubleValue()) : NumberFormat.getInstance().format(((Number) opt).doubleValue());
+                    }
+                    ce8Var.f8240c = str;
+                    String optString4 = optJSONObject.optString("textAlignment", "");
+                    ce8Var.f8238a = !"PKTextAlignmentLeft".equals(optString4) ? (byte) 1 : "PKTextAlignmentCenter".equals(optString4) ? (byte) 2 : "PKTextAlignmentRight".equals(optString4) ? (byte) 3 : (byte) 0;
+                    if (((String) ce8Var.f8240c) == null || ((String) ce8Var.f8239b) != null) {
+                        ce8VarArr[i5] = ce8Var;
+                        i5++;
+                    }
+                }
+                str = m14399j("value", optJSONObject);
+                ce8Var.f8240c = str;
+                String optString42 = optJSONObject.optString("textAlignment", "");
+                ce8Var.f8238a = !"PKTextAlignmentLeft".equals(optString42) ? (byte) 1 : "PKTextAlignmentCenter".equals(optString42) ? (byte) 2 : "PKTextAlignmentRight".equals(optString42) ? (byte) 3 : (byte) 0;
+                if (((String) ce8Var.f8240c) == null) {
+                }
+                ce8VarArr[i5] = ce8Var;
+                i5++;
+            }
+            i4 = i + 1;
+            jSONArray2 = jSONArray;
+            ce8VarArr2 = ce8VarArr;
+            z2 = false;
+        }
+        ce8[] ce8VarArr3 = ce8VarArr2;
+        if (i5 == min) {
+            return ce8VarArr3;
+        }
+        ce8[] ce8VarArr4 = new ce8[i5];
+        System.arraycopy(ce8VarArr3, 0, ce8VarArr4, 0, i5);
+        return ce8VarArr4;
     }
 
-    @Override // p000.zd8
-    /* renamed from: S */
-    public final void mo13960S() {
-        m13967V0();
-        this.f36659a.mo13960S();
-    }
-
-    /* renamed from: S0 */
-    public final cp6 m13961S0() {
-        if (mo13997m0(16)) {
-            return mo14012u();
+    /* renamed from: c */
+    public final Bitmap m14396c(int i, String str) {
+        byte[] bArr;
+        char c;
+        float f = this.f37286b;
+        String[] strArr = f >= 2.5f ? new String[]{"@3x", "@2x", ""} : f >= 1.5f ? new String[]{"@2x", "@3x", ""} : new String[]{"", "@2x", "@3x"};
+        HashMap hashMap = this.f37287c;
+        Iterator it = hashMap.keySet().iterator();
+        char c2 = 65535;
+        String str2 = null;
+        while (it.hasNext()) {
+            Matcher matcher = f37281e.matcher((String) it.next());
+            if (matcher.matches() && matcher.group(1) != null && str.equals(matcher.group(2))) {
+                String replace = matcher.group(1).toLowerCase(Locale.ROOT).replace('_', '-');
+                String str3 = this.f37285a;
+                if (replace.equals(str3)) {
+                    c = 0;
+                } else {
+                    StringBuilder sb = new StringBuilder();
+                    sb.append(str3);
+                    sb.append("-");
+                    c = replace.startsWith(sb.toString()) ? (char) 1 : replace.equals("en") ? (char) 2 : replace.startsWith("en-") ? (char) 3 : (char) 4;
+                }
+                if (c < c2) {
+                    str2 = matcher.group(1);
+                    c2 = c;
+                }
+            }
+        }
+        int length = strArr.length;
+        int i2 = 0;
+        while (true) {
+            if (i2 >= length) {
+                int length2 = strArr.length;
+                int i3 = 0;
+                while (true) {
+                    if (i3 >= length2) {
+                        bArr = null;
+                        break;
+                    }
+                    byte[] bArr2 = (byte[]) hashMap.get(str + strArr[i3] + ".png");
+                    if (bArr2 != null) {
+                        bArr = bArr2;
+                        break;
+                    }
+                    i3++;
+                }
+            } else {
+                String str4 = strArr[i2];
+                if (str2 != null && (bArr = (byte[]) hashMap.get(AbstractC0409hx.m11230k(str2, ".lproj/", str, str4, ".png"))) != null) {
+                    break;
+                }
+                i2++;
+            }
+        }
+        if (bArr != null) {
+            try {
+                BitmapFactory.Options options = new BitmapFactory.Options();
+                options.inJustDecodeBounds = true;
+                BitmapFactory.decodeByteArray(bArr, 0, bArr.length, options);
+                int i4 = options.outWidth;
+                int i5 = options.outHeight;
+                if (i4 > 0 && i5 > 0 && i4 * i5 <= 16777216) {
+                    int i6 = 1;
+                    while (true) {
+                        int i7 = i6 << 1;
+                        if (Math.max(i4, i5) / i7 < i) {
+                            break;
+                        }
+                        i6 = i7;
+                    }
+                    BitmapFactory.Options options2 = new BitmapFactory.Options();
+                    options2.inSampleSize = i6;
+                    Bitmap decodeByteArray = BitmapFactory.decodeByteArray(bArr, 0, bArr.length, options2);
+                    if (decodeByteArray != null) {
+                        int max = Math.max(decodeByteArray.getWidth(), decodeByteArray.getHeight());
+                        if (max <= i) {
+                            return decodeByteArray;
+                        }
+                        float f2 = i / max;
+                        Bitmap createScaledBitmap = Bitmap.createScaledBitmap(decodeByteArray, Math.max(1, Math.round(decodeByteArray.getWidth() * f2)), Math.max(1, Math.round(decodeByteArray.getHeight() * f2)), true);
+                        if (createScaledBitmap != decodeByteArray) {
+                            decodeByteArray.recycle();
+                        }
+                        return createScaledBitmap;
+                    }
+                }
+            } catch (Throwable th) {
+                u94.m28732g(th);
+                return null;
+            }
         }
         return null;
     }
 
-    @Override // p000.zd8
-    /* renamed from: T */
-    public final void mo13962T(List list, int i, long j) {
-        m13967V0();
-        this.f36659a.mo13962T(list, i, j);
-    }
-
-    /* renamed from: T0 */
-    public final dob m13963T0() {
-        return mo13997m0(17) ? mo14021y0() : m13961S0() != null ? new je8(this) : dob.f13309a;
-    }
-
-    @Override // p000.zd8
-    /* renamed from: U */
-    public final i14 mo13964U() {
-        m13967V0();
-        return this.f36659a.mo13964U();
-    }
-
-    /* renamed from: U0 */
-    public final kp6 m13965U0() {
-        return mo13997m0(18) ? mo13949M0() : kp6.f37357M;
-    }
-
-    @Override // p000.zd8
-    /* renamed from: V */
-    public final void mo13966V(boolean z) {
-        m13967V0();
-        this.f36659a.mo13966V(z);
-    }
-
-    /* renamed from: V0 */
-    public final void m13967V0() {
-        yqe.m31874p(Looper.myLooper() == this.f36659a.mo13927B0());
-    }
-
-    @Override // p000.zd8
-    /* renamed from: W */
-    public final void mo13968W(int i) {
-        m13967V0();
-        this.f36659a.mo13968W(i);
-    }
-
-    @Override // p000.zd8
-    /* renamed from: X */
-    public final long mo13969X() {
-        m13967V0();
-        return this.f36659a.mo13969X();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: Y */
-    public final long mo13970Y() {
-        m13967V0();
-        return this.f36659a.mo13970Y();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: Z */
-    public final void mo13971Z(int i, List list) {
-        m13967V0();
-        this.f36659a.mo13971Z(i, list);
-    }
-
-    @Override // p000.zd8
-    /* renamed from: a */
-    public final void mo13972a(kd8 kd8Var) {
-        m13967V0();
-        this.f36659a.mo13972a(kd8Var);
-    }
-
-    @Override // p000.zd8
-    /* renamed from: a0 */
-    public final void mo13973a0() {
-        m13967V0();
-        this.f36659a.mo13973a0();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: b */
-    public final void mo13974b(float f) {
-        m13967V0();
-        this.f36659a.mo13974b(f);
-    }
-
-    @Override // p000.zd8
-    /* renamed from: b0 */
-    public final long mo13975b0() {
-        m13967V0();
-        return this.f36659a.mo13975b0();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: c */
-    public final boolean mo13976c() {
-        m13967V0();
-        return this.f36659a.mo13976c();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: c0 */
-    public final boolean mo13977c0() {
-        m13967V0();
-        return this.f36659a.mo13977c0();
-    }
-
-    @Override // p000.zd8
     /* renamed from: d */
-    public final void mo13978d() {
-        m13967V0();
-        this.f36659a.mo13978d();
+    public final boolean m14397d(String str) {
+        if (str == null) {
+            return true;
+        }
+        String replace = str.toLowerCase(Locale.ROOT).replace('_', '-');
+        String str2 = this.f37285a;
+        if (!replace.equals(str2)) {
+            if (!replace.startsWith(str2 + "-") && !replace.equals("en") && !replace.startsWith("en-") && !replace.equals("base")) {
+                return false;
+            }
+        }
+        return true;
     }
 
-    @Override // p000.zd8
-    /* renamed from: d0 */
-    public final void mo13979d0() {
-        m13967V0();
-        this.f36659a.mo13979d0();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: e */
-    public final kd8 mo13980e() {
-        m13967V0();
-        return this.f36659a.mo13980e();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: e0 */
-    public final void mo13981e0(int i) {
-        m13967V0();
-        this.f36659a.mo13981e0(i);
-    }
-
-    @Override // p000.zd8
-    /* renamed from: f */
-    public final void mo13982f() {
-        m13967V0();
-        this.f36659a.mo13982f();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: f0 */
-    public final hyb mo13983f0() {
-        m13967V0();
-        return this.f36659a.mo13983f0();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: g */
-    public final void mo13984g(long j) {
-        m13967V0();
-        this.f36659a.mo13984g(j);
-    }
-
-    @Override // p000.zd8
-    /* renamed from: g0 */
-    public final kp6 mo13985g0() {
-        m13967V0();
-        return this.f36659a.mo13985g0();
-    }
-
-    @Override // p000.zd8
-    public final long getDuration() {
-        m13967V0();
-        return this.f36659a.getDuration();
-    }
-
-    @Override // p000.zd8
+    /* JADX WARN: Code restructure failed: missing block: B:36:0x00ad, code lost:
+    
+        if (r7 == null) goto L58;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:38:0x00af, code lost:
+    
+        r13.f37287c.put(r8, r7.toByteArray());
+     */
+    /* JADX WARN: Removed duplicated region for block: B:14:0x0079  */
+    /* JADX WARN: Removed duplicated region for block: B:18:0x0087  */
+    /* JADX WARN: Removed duplicated region for block: B:35:0x00ad A[EDGE_INSN: B:35:0x00ad->B:36:0x00ad BREAK  A[LOOP:1: B:16:0x0081->B:26:0x0081], SYNTHETIC] */
+    /* JADX WARN: Removed duplicated region for block: B:42:0x007f  */
     /* renamed from: h */
-    public final int mo13986h() {
-        m13967V0();
-        return this.f36659a.mo13986h();
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final void m14398h(BufferedInputStream bufferedInputStream) {
+        int i;
+        int read;
+        ZipInputStream zipInputStream = new ZipInputStream(bufferedInputStream);
+        HashSet hashSet = new HashSet();
+        byte[] bArr = new byte[TLObject.FLAG_14];
+        long j = 0;
+        int i2 = 0;
+        while (true) {
+            ZipEntry nextEntry = zipInputStream.getNextEntry();
+            if (nextEntry == null) {
+                return;
+            }
+            i2++;
+            if (i2 > 512) {
+                throw new je8("too many entries");
+            }
+            String name = nextEntry.getName();
+            if (!hashSet.add(name)) {
+                throw new je8("duplicate entry");
+            }
+            if (!nextEntry.isDirectory()) {
+                if ("pass.json".equals(name)) {
+                    i = TLObject.FLAG_19;
+                } else if ("manifest.json".equals(name)) {
+                    i = 131072;
+                } else {
+                    Matcher matcher = f37281e.matcher(name);
+                    if (!matcher.matches()) {
+                        Matcher matcher2 = f37282f.matcher(name);
+                        if (matcher2.matches() && m14397d(matcher2.group(1))) {
+                            i = 262144;
+                        }
+                    } else if (m14397d(matcher.group(1))) {
+                        i = TLObject.FLAG_21;
+                    }
+                }
+                ByteArrayOutputStream byteArrayOutputStream = i <= 0 ? new ByteArrayOutputStream() : null;
+                int i3 = 0;
+                while (true) {
+                    read = zipInputStream.read(bArr);
+                    if (read > 0) {
+                        break;
+                    }
+                    j += read;
+                    if (j > 16777216) {
+                        throw new je8("inflated size limit");
+                    }
+                    if (byteArrayOutputStream != null) {
+                        i3 += read;
+                        if (i3 > i) {
+                            throw new je8(AbstractC0409hx.m11229j("entry too large: ", name));
+                        }
+                        byteArrayOutputStream.write(bArr, 0, read);
+                    }
+                }
+            }
+            i = 0;
+            if (i <= 0) {
+            }
+            int i32 = 0;
+            while (true) {
+                read = zipInputStream.read(bArr);
+                if (read > 0) {
+                }
+            }
+        }
     }
 
-    @Override // p000.zd8
-    /* renamed from: h0 */
-    public final g03 mo13987h0() {
-        m13967V0();
-        return this.f36659a.mo13987h0();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: i */
-    public final boolean mo13988i() {
-        m13967V0();
-        return this.f36659a.mo13988i();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: i0 */
-    public final void mo13989i0(p00 p00Var, boolean z) {
-        this.f36659a.mo13989i0(p00Var, z);
-    }
-
-    @Override // p000.zd8
     /* renamed from: j */
-    public final void mo13990j() {
-        m13967V0();
-        this.f36659a.mo13990j();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: j0 */
-    public final void mo13991j0(kp6 kp6Var) {
-        m13967V0();
-        this.f36659a.mo13991j0(kp6Var);
-    }
-
-    @Override // p000.zd8
-    /* renamed from: k */
-    public final long mo13992k() {
-        m13967V0();
-        return this.f36659a.mo13992k();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: k0 */
-    public final int mo13993k0() {
-        m13967V0();
-        return this.f36659a.mo13993k0();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: l */
-    public final int mo13994l() {
-        m13967V0();
-        return this.f36659a.mo13994l();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: l0 */
-    public final int mo13995l0() {
-        m13967V0();
-        return this.f36659a.mo13995l0();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: m */
-    public final boolean mo13996m() {
-        m13967V0();
-        return this.f36659a.mo13996m();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: m0 */
-    public final boolean mo13997m0(int i) {
-        m13967V0();
-        return this.f36659a.mo13997m0(i);
-    }
-
-    @Override // p000.zd8
-    /* renamed from: n */
-    public final long mo13998n() {
-        m13967V0();
-        return this.f36659a.mo13998n();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: n0 */
-    public final void mo13999n0(int i) {
-        m13967V0();
-        this.f36659a.mo13999n0(i);
-    }
-
-    @Override // p000.zd8
-    /* renamed from: o */
-    public final long mo14000o() {
-        m13967V0();
-        return this.f36659a.mo14000o();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: o0 */
-    public final void mo14001o0(boolean z) {
-        m13967V0();
-        this.f36659a.mo14001o0(z);
-    }
-
-    @Override // p000.zd8
-    /* renamed from: p */
-    public final void mo14002p(int i, long j) {
-        m13967V0();
-        this.f36659a.mo14002p(i, j);
-    }
-
-    @Override // p000.zd8
-    /* renamed from: p0 */
-    public final void mo14003p0(xd8 xd8Var) {
-        m13967V0();
-        synchronized (this.f36660b) {
-            xd8 xd8Var2 = (xd8) this.f36660b.remove(xd8Var);
-            zd8 zd8Var = this.f36659a;
-            if (xd8Var2 != null) {
-                xd8Var = xd8Var2;
+    public final String m14399j(String str, JSONObject jSONObject) {
+        Object opt = jSONObject.opt(str);
+        if (!(opt instanceof String)) {
+            if (opt instanceof Number) {
+                return m14390a(String.valueOf(opt));
             }
-            zd8Var.mo14003p0(xd8Var);
+            return null;
         }
-    }
-
-    @Override // p000.zd8
-    /* renamed from: q */
-    public final vd8 mo14004q() {
-        m13967V0();
-        return this.f36659a.mo14004q();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: q0 */
-    public final void mo14005q0(cp6 cp6Var) {
-        m13967V0();
-        this.f36659a.mo14005q0(cp6Var);
-    }
-
-    @Override // p000.zd8
-    /* renamed from: r */
-    public final void mo14006r(cp6 cp6Var, long j) {
-        m13967V0();
-        this.f36659a.mo14006r(cp6Var, j);
-    }
-
-    @Override // p000.zd8
-    /* renamed from: r0 */
-    public final void mo14007r0(List list, int i, int i2) {
-        m13967V0();
-        this.f36659a.mo14007r0(list, i, i2);
-    }
-
-    @Override // p000.zd8
-    /* renamed from: s */
-    public final boolean mo14008s() {
-        m13967V0();
-        return this.f36659a.mo14008s();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: s0 */
-    public final void mo14009s0(int i, int i2) {
-        m13967V0();
-        this.f36659a.mo14009s0(i, i2);
-    }
-
-    @Override // p000.zd8
-    public final void stop() {
-        m13967V0();
-        this.f36659a.stop();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: t */
-    public final void mo14010t() {
-        m13967V0();
-        this.f36659a.mo14010t();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: t0 */
-    public final void mo14011t0(int i, int i2, int i3) {
-        m13967V0();
-        this.f36659a.mo14011t0(i, i2, i3);
-    }
-
-    @Override // p000.zd8
-    /* renamed from: u */
-    public final cp6 mo14012u() {
-        m13967V0();
-        return this.f36659a.mo14012u();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: u0 */
-    public final boolean mo14013u0() {
-        m13967V0();
-        return this.f36659a.mo14013u0();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: v */
-    public final void mo14014v(boolean z) {
-        m13967V0();
-        this.f36659a.mo14014v(z);
-    }
-
-    @Override // p000.zd8
-    /* renamed from: v0 */
-    public final int mo14015v0() {
-        m13967V0();
-        return this.f36659a.mo14015v0();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: w */
-    public final int mo14016w() {
-        m13967V0();
-        return this.f36659a.mo14016w();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: w0 */
-    public final void mo14017w0(List list) {
-        m13967V0();
-        this.f36659a.mo14017w0(list);
-    }
-
-    @Override // p000.zd8
-    /* renamed from: x */
-    public final long mo14018x() {
-        m13967V0();
-        return this.f36659a.mo14018x();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: x0 */
-    public final int mo14019x0() {
-        m13967V0();
-        return this.f36659a.mo14019x0();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: y */
-    public final void mo14020y(xd8 xd8Var) {
-        m13967V0();
-        synchronized (this.f36660b) {
-            fk4 fk4Var = (fk4) this.f36660b.get(xd8Var);
-            if (fk4Var == null) {
-                fk4Var = new fk4(this, xd8Var);
-            }
-            this.f36659a.mo14020y(fk4Var);
-            this.f36660b.put(xd8Var, fk4Var);
+        String str2 = (String) opt;
+        String str3 = (String) this.f37288d.get(str2);
+        if (str3 != null) {
+            str2 = str3;
         }
-    }
-
-    @Override // p000.zd8
-    /* renamed from: y0 */
-    public final dob mo14021y0() {
-        m13967V0();
-        return this.f36659a.mo14021y0();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: z */
-    public final long mo14022z() {
-        m13967V0();
-        return this.f36659a.mo14022z();
-    }
-
-    @Override // p000.zd8
-    /* renamed from: z0 */
-    public final boolean mo14023z0() {
-        m13967V0();
-        return this.f36659a.mo14023z0();
+        return m14390a(str2);
     }
 }

@@ -1,33 +1,30 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class jy7 implements InterfaceC1423pd {
+public final /* synthetic */ class jy7 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f35462a;
+    public final /* synthetic */ byte f35541a;
 
     /* renamed from: b */
-    public final /* synthetic */ oy7 f35463b;
+    public final /* synthetic */ yh2 f35542b;
 
-    public /* synthetic */ jy7(oy7 oy7Var, byte b) {
-        this.f35462a = b;
-        this.f35463b = oy7Var;
+    public /* synthetic */ jy7(yh2 yh2Var, byte b) {
+        this.f35541a = b;
+        this.f35542b = yh2Var;
     }
 
-    @Override // p000.InterfaceC1423pd
-    /* renamed from: p */
-    public final void mo879p(DialogC1536sd dialogC1536sd, int i) {
-        byte b = this.f35462a;
-        oy7 oy7Var = this.f35463b;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f35541a;
+        yh2 yh2Var = this.f35542b;
         switch (b) {
             case 0:
-                oy7Var.mo754c(true);
-                oy7Var.f55646R.m25218N1(null, 0, true);
+                yh2Var.m32954E(1.0f);
                 break;
             default:
-                oy7Var.mo754c(true);
-                oy7Var.f55646R.finishFragment();
+                yh2Var.m32954E(1.0f);
                 break;
         }
     }

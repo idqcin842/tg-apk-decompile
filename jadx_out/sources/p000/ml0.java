@@ -1,96 +1,44 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.view.View;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public abstract class ml0 extends View {
-
-    /* renamed from: a */
-    public final ckb f42673a;
-
-    /* renamed from: b */
-    public final nl0 f42674b;
-
-    /* renamed from: c */
-    public final fub f42675c;
-
+public final class ml0 extends ll0 {
+    @Override // p000.ll0, p000.pd0
     /* renamed from: d */
-    public int f42676d;
-
-    /* renamed from: e */
-    public float f42677e;
-
-    public ml0(int i, ckb ckbVar, Context context) {
-        super(context);
-        this.f42673a = ckbVar;
-        this.f42674b = new nl0(i, ckbVar, context);
-        fub fubVar = new fub(i, this, ckbVar, true);
-        this.f42675c = fubVar;
-        fubVar.f19721e = new xgb("", 14.0f, AbstractC1097nl.m16785o());
+    public final void mo12850d() {
+        this.f58742c.setLayoutParams(zch.m33988d(40, 40.0f, (x96.f85302a0 ? 5 : 3) | 16, 16.0f, 0.0f, 16.0f, 0.0f));
+        boolean z = x96.f85302a0;
+        this.f58743d.setLayoutParams(zch.m33988d(-1, -2.0f, (z ? 5 : 3) | 16, z ? 20.0f : 69.0f, 0.0f, z ? 69.0f : 20.0f, 0.0f));
+        boolean z2 = x96.f85302a0;
+        this.f58744e.setLayoutParams(zch.m33988d(-1, -2.0f, (z2 ? 5 : 3) | 16, z2 ? 20.0f : 69.0f, 0.0f, z2 ? 69.0f : 20.0f, 0.0f));
     }
 
-    /* renamed from: a */
-    public final void m15728a(float f, int i) {
-        this.f42676d = i;
-        this.f42677e = f;
-    }
-
-    public int getSideMenuWidth() {
-        return 0;
-    }
-
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        super.onDraw(canvas);
-        int sideMenuWidth = getSideMenuWidth();
-        int measuredWidth = getMeasuredWidth();
-        nl0 nl0Var = this.f42674b;
-        int i = ((measuredWidth - nl0Var.f46136h) + sideMenuWidth) / 2;
-        int m16645M = AbstractC1097nl.m16645M(34.0f);
-        int measuredWidth2 = getMeasuredWidth();
-        float f = sideMenuWidth;
-        float f2 = f / 2.0f;
-        int i2 = this.f42676d;
-        float f3 = this.f42677e;
-        ckb ckbVar = this.f42673a;
-        if (ckbVar != null) {
-            ckbVar.mo2986c(f2, f3, measuredWidth2, i2);
-        } else {
-            gkb.m9634q(f2, f3, measuredWidth2, i2);
+    public void setGiveaway(y8c y8cVar) {
+        z8e.m33886V(this.f58744e, w7e.f81799l5, this.f58740a);
+        boolean z = y8cVar instanceof a9c;
+        nd0 nd0Var = this.f58743d;
+        ca0 ca0Var = this.f58741b;
+        if (z) {
+            a9c a9cVar = (a9c) y8cVar;
+            ca0Var.m3271f(26);
+            nd0Var.mo4986k(x96.m31721H(',', "BoostingStarsPreparedGiveawaySubscriptionsPlural", (int) a9cVar.stars));
+            setSubtitle(x96.m31720G(a9cVar.quantity, "AmongWinners", new Object[0]));
+        } else if (y8cVar instanceof z8c) {
+            nd0Var.mo4986k(x96.m31732M0(2131753283, null));
+            ca0Var.m3271f(16);
+            z8c z8cVar = (z8c) y8cVar;
+            int i = z8cVar.months;
+            if (i == 12) {
+                ca0Var.m3273h(-31392, -2796986);
+            } else if (i == 6) {
+                ca0Var.m3273h(-10703110, -12481584);
+            } else {
+                ca0Var.m3273h(-6631068, -11945404);
+            }
+            setSubtitle(x96.m31720G(y8cVar.quantity, "BoostingPreparedGiveawaySubscriptionsPlural", x96.m31720G(z8cVar.months, "Months", new Object[0])));
         }
-        this.f42675c.m7996c(canvas, getWidth(), f, 0.0f, 1.0f, 1.0f, false);
-        nl0Var.setBounds(i, m16645M, nl0Var.f46136h + i, nl0Var.f46137i + m16645M);
-        nl0Var.draw(canvas);
-    }
-
-    @Override // android.view.View
-    public final void onMeasure(int i, int i2) {
-        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), bi8.m2805A(40.0f, this.f42674b.f46137i, TLObject.FLAG_30));
-    }
-
-    public void setDialogId(long j) {
-        nl0 nl0Var = this.f42674b;
-        xgb xgbVar = nl0Var.f46132d;
-        TLRPC.User m5272X1 = d97.m5125s1(nl0Var.f46130b).m5272X1(Long.valueOf(j));
-        xgb xgbVar2 = nl0Var.f46133e;
-        xgbVar2.m30629l(1);
-        xgbVar2.m30632o(9999.0f);
-        xgbVar2.m30633p(s76.m24215a0(null, null, 2131753056, r7c.m23393r(m5272X1)));
-        float m30619b = (xgbVar2.m30619b() / 2.0f) * 1.2f;
-        xgbVar2.m30629l(4);
-        float f = (int) (AbstractC1097nl.f46119q.x * 0.95f);
-        xgbVar2.m30632o(Math.min(f, m30619b));
-        if (xgbVar2.f83758b.getLineCount() > 2) {
-            xgbVar2.m30632o(Math.min(f, m30619b * 1.2f));
-        }
-        float min = Math.min(Math.max(Math.max(0.0f, xgbVar2.m30619b()), xgbVar.m30619b()) + AbstractC1097nl.m16645M(32.0f), f);
-        float m30625h = xgbVar2.m30625h() + xgbVar.m30625h() + AbstractC1097nl.m16645M(17.0f) + 0.0f + AbstractC1097nl.m16645M(70.0f) + AbstractC1097nl.m16645M(14.0f) + AbstractC1097nl.m16645M(4.0f) + AbstractC1097nl.m16645M(2.0f) + AbstractC1097nl.m16645M(20.0f) + AbstractC1097nl.m16645M(5.0f);
-        nl0Var.f46136h = (int) min;
-        nl0Var.f46137i = (int) m30625h;
+        mc0 mc0Var = this.f58742c;
+        mc0Var.setImageDrawable(ca0Var);
+        mc0Var.setRoundRadius(AbstractC0361gm.m8796M(20.0f));
     }
 }

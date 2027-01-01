@@ -1,66 +1,117 @@
 .class public final Li0e;
-.super Le1f;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public limit:I
 
+.field public location:Liyb;
 
-# direct methods
-.method public synthetic constructor <init>(B)V
-    .locals 0
-
-    .line 1
-    iput-byte p1, p0, Li0e;->a:B
-
-    .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
+.field public offset:I
 
 
 # virtual methods
-.method public final a(Ljava/lang/Exception;)V
-    .locals 0
+.method public final deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+    .locals 1
 
     .line 1
-    iget-byte p0, p0, Li0e;->a:B
+    const p0, 0x21e753bc
 
     .line 2
     .line 3
-    packed-switch p0, :pswitch_data_0
-
     .line 4
+    if-eq p0, p2, :cond_0
+
     .line 5
     .line 6
-    invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
+    const/4 p0, 0x0
 
     .line 7
-    .line 8
-    .line 9
-    return-void
+    goto :goto_0
 
+    .line 8
+    :cond_0
+    new-instance p0, Ll7d;
+
+    .line 9
     .line 10
-    :pswitch_0
-    invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 11
     .line 12
     .line 13
-    return-void
+    :goto_0
+    const-string v0, "upload.webFile"
 
     .line 14
-    nop
+    .line 15
+    invoke-static {v0, p0, p1, p2, p3}, Lorg/telegram/tgnet/TLObject;->TLdeserialize(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object p0
+
+    .line 19
+    check-cast p0, Ll7d;
+
+    .line 20
+    .line 21
+    return-object p0
+.end method
+
+.method public final getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "upload.getWebFile"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, 0x24e6818d
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object v0, p0, Li0e;->location:Liyb;
+
+    .line 8
+    .line 9
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 10
+    .line 11
+    .line 12
+    iget v0, p0, Li0e;->offset:I
+
+    .line 13
+    .line 14
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
     .line 15
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 16
+    .line 17
+    iget p0, p0, Li0e;->limit:I
+
+    .line 18
+    .line 19
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 20
+    .line 21
+    .line 22
+    return-void
 .end method

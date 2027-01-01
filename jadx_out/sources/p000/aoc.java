@@ -1,25 +1,57 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class aoc {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-    /* renamed from: a */
-    public final float f3111a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class aoc extends wnc {
+    public TLRPC.MessageMedia media;
 
-    /* renamed from: b */
-    public final float f3112b;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateShortSentMessage";
+    }
 
-    /* renamed from: c */
-    public final boolean f3113c;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.out = TLObject.hasFlag(readInt32, 2);
+        this.f83381id = inputSerializedData.readInt32(z);
+        this.pts = inputSerializedData.readInt32(z);
+        this.pts_count = inputSerializedData.readInt32(z);
+        this.date = inputSerializedData.readInt32(z);
+        if (TLObject.hasFlag(this.flags, 512)) {
+            this.media = TLRPC.MessageMedia.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 128)) {
+            this.entities = Vector.deserialize(inputSerializedData, new ax6((byte) 11), z);
+        }
+        if (TLObject.hasFlag(this.flags, 33554432)) {
+            this.ttl_period = inputSerializedData.readInt32(z);
+        }
+    }
 
-    /* renamed from: d */
-    public final boolean f3114d;
-
-    public aoc(float f, float f2, boolean z, boolean z2) {
-        this.f3111a = f;
-        this.f3112b = f2;
-        this.f3113c = z;
-        this.f3114d = z2;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1877614335);
+        outputSerializedData.writeInt32(this.flags);
+        outputSerializedData.writeInt32(this.f83381id);
+        outputSerializedData.writeInt32(this.pts);
+        outputSerializedData.writeInt32(this.pts_count);
+        outputSerializedData.writeInt32(this.date);
+        if (TLObject.hasFlag(this.flags, 512)) {
+            this.media.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 128)) {
+            Vector.serialize(outputSerializedData, this.entities);
+        }
+        if (TLObject.hasFlag(this.flags, 33554432)) {
+            outputSerializedData.writeInt32(this.ttl_period);
+        }
     }
 }

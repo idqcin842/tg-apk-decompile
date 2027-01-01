@@ -1,170 +1,71 @@
 .class public final Lu3e;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Llo7;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# static fields
-.field public static final a:Lu3e;
+# instance fields
+.field public a:Lb89;
+
+.field public b:Z
+
+.field public c:[Lv54;
+
+.field public d:C
 
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 3
+# virtual methods
+.method public final a()Latf;
+    .locals 4
 
     .line 1
-    new-instance v0, Lu3e;
+    iget-object v0, p0, Lu3e;->a:Lb89;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    if-eqz v0, :cond_0
 
     .line 4
     .line 5
+    const/4 v0, 0x1
+
     .line 6
-    sput-object v0, Lu3e;->a:Lu3e;
+    goto :goto_0
 
     .line 7
+    :cond_0
+    const/4 v0, 0x0
+
     .line 8
-    new-instance v0, Lm8d;
+    :goto_0
+    const-string v1, "execute parameter required"
 
     .line 9
     .line 10
-    const/4 v1, 0x1
+    invoke-static {v1, v0}, Lchh;->a(Ljava/lang/String;Z)V
 
     .line 11
-    invoke-direct {v0, v1}, Lm8d;-><init>(I)V
-
     .line 12
     .line 13
+    new-instance v0, Latf;
+
     .line 14
-    const-class v1, Lr9d;
-
     .line 15
-    .line 16
-    invoke-static {v1, v0}, Leqb;->o(Ljava/lang/Class;Lm8d;)Ljava/util/HashMap;
+    iget-object v1, p0, Lu3e;->c:[Lv54;
 
+    .line 16
     .line 17
+    iget-boolean v2, p0, Lu3e;->b:Z
+
     .line 18
     .line 19
-    move-result-object v0
+    iget-char v3, p0, Lu3e;->d:C
 
     .line 20
-    const/4 v2, 0x2
-
     .line 21
-    invoke-static {v0, v2}, Leqb;->s(Ljava/util/HashMap;I)Lm8d;
+    invoke-direct {v0, p0, v1, v2, v3}, Latf;-><init>(Lu3e;[Lv54;ZI)V
 
     .line 22
     .line 23
     .line 24
-    move-result-object v0
-
-    .line 25
-    invoke-static {v1, v0}, Leqb;->o(Ljava/lang/Class;Lm8d;)Ljava/util/HashMap;
-
-    .line 26
-    .line 27
-    .line 28
-    move-result-object v0
-
-    .line 29
-    const/4 v2, 0x3
-
-    .line 30
-    invoke-static {v0, v2}, Leqb;->s(Ljava/util/HashMap;I)Lm8d;
-
-    .line 31
-    .line 32
-    .line 33
-    move-result-object v0
-
-    .line 34
-    invoke-static {v1, v0}, Leqb;->o(Ljava/lang/Class;Lm8d;)Ljava/util/HashMap;
-
-    .line 35
-    .line 36
-    .line 37
-    move-result-object v0
-
-    .line 38
-    const/4 v2, 0x4
-
-    .line 39
-    invoke-static {v0, v2}, Leqb;->s(Ljava/util/HashMap;I)Lm8d;
-
-    .line 40
-    .line 41
-    .line 42
-    move-result-object v0
-
-    .line 43
-    invoke-static {v1, v0}, Leqb;->o(Ljava/lang/Class;Lm8d;)Ljava/util/HashMap;
-
-    .line 44
-    .line 45
-    .line 46
-    move-result-object v0
-
-    .line 47
-    const/4 v2, 0x5
-
-    .line 48
-    invoke-static {v0, v2}, Leqb;->s(Ljava/util/HashMap;I)Lm8d;
-
-    .line 49
-    .line 50
-    .line 51
-    move-result-object v0
-
-    .line 52
-    invoke-static {v1, v0}, Leqb;->o(Ljava/lang/Class;Lm8d;)Ljava/util/HashMap;
-
-    .line 53
-    .line 54
-    .line 55
-    move-result-object v0
-
-    .line 56
-    invoke-static {v0}, Leqb;->x(Ljava/util/HashMap;)V
-
-    .line 57
-    .line 58
-    .line 59
-    return-void
-.end method
-
-
-# virtual methods
-.method public final synthetic a(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 0
-
-    .line 1
-    if-nez p1, :cond_0
-
-    .line 2
-    .line 3
-    check-cast p2, Lmo7;
-
-    .line 4
-    .line 5
-    const/4 p0, 0x0
-
-    .line 6
-    throw p0
-
-    .line 7
-    :cond_0
-    new-instance p0, Ljava/lang/ClassCastException;
-
-    .line 8
-    .line 9
-    invoke-direct {p0}, Ljava/lang/ClassCastException;-><init>()V
-
-    .line 10
-    .line 11
-    .line 12
-    throw p0
+    return-object v0
 .end method

@@ -1,51 +1,47 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
+import java.util.Set;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class c90 implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class c90 {
 
     /* renamed from: a */
-    public final /* synthetic */ a32 f7881a;
+    public final long f7809a;
 
-    public c90(a32 a32Var) {
-        this.f7881a = a32Var;
+    /* renamed from: b */
+    public final long f7810b;
+
+    /* renamed from: c */
+    public final Set f7811c;
+
+    public c90(long j, long j2, Set set) {
+        this.f7809a = j;
+        this.f7810b = j2;
+        this.f7811c = set;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        C1581tl c1581tl;
-        a32 a32Var = this.f7881a;
-        AbstractC1097nl.m16744f3(a32Var.f11708E, 1000L);
-        TLRPC.TL_emojiList tL_emojiList = a32Var.f11716n;
-        if (tL_emojiList == null || tL_emojiList.document_id.isEmpty() || a32Var.f11720x != 1.0f) {
-            return;
+    public final boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
         }
-        if (a32Var.f11721y || ((c1581tl = a32Var.f11710b.f9026k) != null && c1581tl.m17941C())) {
-            int i = a32Var.f11719w + 1;
-            a32Var.f11719w = i;
-            a32Var.f11718s++;
-            if (i > tL_emojiList.document_id.size() - 1) {
-                a32Var.f11719w = 0;
+        if (obj instanceof c90) {
+            c90 c90Var = (c90) obj;
+            if (this.f7809a == c90Var.f7809a && this.f7810b == c90Var.f7810b && this.f7811c.equals(c90Var.f7811c)) {
+                return true;
             }
-            if (a32Var.f11718s > 6) {
-                a32Var.f11718s = 0;
-            }
-            C0135cm c0135cm = new C0135cm(4, a32Var.f11717r, tL_emojiList.document_id.get(a32Var.f11719w).longValue());
-            a32Var.f11709a = c0135cm;
-            a32Var.f11712d.setAnimatedEmojiDrawable(c0135cm);
-            int[] iArr = b90.f5008d0[a32Var.f11718s];
-            int i2 = iArr[0];
-            int i3 = iArr[1];
-            int i4 = iArr[2];
-            int i5 = iArr[3];
-            sx4 sx4Var = new sx4();
-            a32Var.f11714f = sx4Var;
-            sx4Var.m24999d(i2, i3, i4, i5);
-            a32Var.f11720x = 0.0f;
-            a32Var.m5085b();
-            a32Var.invalidate();
         }
+        return false;
+    }
+
+    public final int hashCode() {
+        long j = this.f7809a;
+        int i = (((int) ((j >>> 32) ^ j)) ^ 1000003) * 1000003;
+        long j2 = this.f7810b;
+        return ((i ^ ((int) ((j2 >>> 32) ^ j2))) * 1000003) ^ this.f7811c.hashCode();
+    }
+
+    public final String toString() {
+        return "ConfigValue{delta=" + this.f7809a + ", maxAllowedDelay=" + this.f7810b + ", flags=" + this.f7811c + "}";
     }
 }

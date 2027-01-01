@@ -1,18 +1,34 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.os.Parcel;
+import android.os.Parcelable;
+import java.util.Arrays;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class x60 implements lo7 {
+public final class x60 extends AbstractC0005a4 {
+    public static final Parcelable.Creator<x60> CREATOR = new mfg((byte) 13);
 
     /* renamed from: a */
-    public static final x60 f82657a = new x60();
+    public final boolean f84964a;
 
-    /* renamed from: b */
-    public static final w64 f82658b = new w64("storageMetrics", AbstractC1442pw.m22213p(AbstractC1442pw.m22212o(bu8.class, new C1036ly(1))));
+    public x60(boolean z) {
+        this.f84964a = z;
+    }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final void mo111a(Object obj, Object obj2) {
-        ((mo7) obj2).mo6960a(f82658b, ((dw4) obj).f13777a);
+    public final boolean equals(Object obj) {
+        return (obj instanceof x60) && this.f84964a == ((x60) obj).f84964a;
+    }
+
+    public final int hashCode() {
+        return Arrays.hashCode(new Object[]{Boolean.valueOf(this.f84964a)});
+    }
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14529q(parcel, 1, 4);
+        parcel.writeInt(this.f84964a ? 1 : 0);
+        kjh.m14531s(parcel, m14530r);
     }
 }

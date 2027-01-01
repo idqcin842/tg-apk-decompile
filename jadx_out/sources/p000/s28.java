@@ -1,49 +1,27 @@
 package p000;
 
-import android.graphics.ColorFilter;
-import android.graphics.drawable.Drawable;
+import android.os.Bundle;
+import android.os.Parcel;
+import android.os.Parcelable;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class s28 extends jk2 {
-
-    /* renamed from: E */
-    public final /* synthetic */ byte f65235E;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ s28(Drawable drawable, Drawable drawable2, int i, int i2) {
-        super(drawable, drawable2, i, i2);
-        this.f65235E = (byte) 3;
-    }
-
-    @Override // p000.jk2, android.graphics.drawable.Drawable
-    public final void setColorFilter(ColorFilter colorFilter) {
-        byte b = this.f65235E;
-    }
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ s28(Drawable drawable, Drawable drawable2, byte b) {
-        super(drawable, drawable2);
-        this.f65235E = b;
-    }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class s28 extends AbstractC0005a4 {
+    public static final Parcelable.Creator<s28> CREATOR = new lvf((byte) 15);
 
     /* renamed from: a */
-    private final void m24097a(ColorFilter colorFilter) {
-    }
+    public int f68094a;
 
     /* renamed from: b */
-    private final void m24098b(ColorFilter colorFilter) {
-    }
+    public Bundle f68095b;
 
-    /* renamed from: c */
-    private final void m24099c(ColorFilter colorFilter) {
-    }
-
-    /* renamed from: d */
-    private final void m24100d(ColorFilter colorFilter) {
-    }
-
-    /* renamed from: e */
-    private final void m24101e(ColorFilter colorFilter) {
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int m14530r = kjh.m14530r(parcel, 20293);
+        int i2 = this.f68094a;
+        kjh.m14529q(parcel, 2, 4);
+        parcel.writeInt(i2);
+        kjh.m14514b(parcel, 3, this.f68095b);
+        kjh.m14531s(parcel, m14530r);
     }
 }

@@ -1,40 +1,54 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class xed extends oed {
+public final class xed extends TLMethod {
+    public String about;
+    public String address;
+    public boolean broadcast;
+    public int flags;
+    public boolean for_import;
+    public boolean forum;
+    public wsb geo_point;
+    public boolean megagroup;
+    public String title;
+    public int ttl_period;
 
-    /* renamed from: a */
-    public final lv8 f83647a;
-
-    public xed(lv8 lv8Var) {
-        this.f83647a = lv8Var;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return wnc.m31181a(inputSerializedData, i, z);
     }
 
-    @Override // p000.oed
-    /* renamed from: a */
-    public final Object mo17450a() {
-        return this.f83647a;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "channels.createChannel";
     }
 
-    @Override // p000.oed
-    /* renamed from: b */
-    public final boolean mo17451b() {
-        return true;
-    }
-
-    public final boolean equals(Object obj) {
-        if (obj instanceof xed) {
-            return this.f83647a.equals(((xed) obj).f83647a);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1862244601);
+        int flag = TLObject.setFlag(this.flags, 1, this.broadcast);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.megagroup);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 8, this.for_import);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 32, this.forum);
+        this.flags = flag4;
+        outputSerializedData.writeInt32(flag4);
+        outputSerializedData.writeString(this.title);
+        outputSerializedData.writeString(this.about);
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.geo_point.serializeToStream(outputSerializedData);
+            outputSerializedData.writeString(this.address);
         }
-        return false;
-    }
-
-    public final int hashCode() {
-        return this.f83647a.hashCode() + 1502476572;
-    }
-
-    public final String toString() {
-        return xf4.m30593x("Optional.of(", this.f83647a.toString(), ")");
+        if (TLObject.hasFlag(this.flags, 16)) {
+            outputSerializedData.writeInt32(this.ttl_period);
+        }
     }
 }

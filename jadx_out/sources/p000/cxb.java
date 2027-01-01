@@ -1,40 +1,28 @@
 package p000;
 
-import androidx.recyclerview.widget.RecyclerView;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class cxb extends z49 {
+public final class cxb extends axb {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f10466a;
+    /* renamed from: id */
+    public vub f10143id;
 
-    /* renamed from: b */
-    public final /* synthetic */ nxb f10467b;
-
-    public /* synthetic */ cxb(nxb nxbVar, byte b) {
-        this.f10466a = b;
-        this.f10467b = nxbVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputStickeredMediaPhoto";
     }
 
-    @Override // p000.z49
-    /* renamed from: b */
-    public final void mo1931b(RecyclerView recyclerView, int i, int i2) {
-        byte b = this.f10466a;
-        nxb nxbVar = this.f10467b;
-        switch (b) {
-            case 0:
-                if (nxbVar.m17118i()) {
-                    nxbVar.m17119j();
-                    break;
-                }
-                break;
-            default:
-                if (nxbVar.m17118i()) {
-                    nxbVar.m17119j();
-                    break;
-                }
-                break;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.f10143id = vub.m30396a(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1251549527);
+        this.f10143id.serializeToStream(outputSerializedData);
     }
 }

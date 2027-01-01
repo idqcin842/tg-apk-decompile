@@ -1,31 +1,31 @@
 package com.google.android.recaptcha.internal;
 
-import p000.ix5;
-import p000.sw8;
-import p000.wdb;
+import p000.kp5;
+import p000.t1e;
+import p000.vr8;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class zzmd {
     public static void zza(boolean z) {
         if (z) {
             return;
         }
-        sw8.m24981e();
+        vr8.m30339c();
     }
 
     public static void zzb(boolean z, Object obj) {
         if (z) {
             return;
         }
-        ix5.m12226k((String) obj);
+        kp5.m14729j((String) obj);
     }
 
     public static void zzc(boolean z, String str, char c) {
         if (z) {
             return;
         }
-        ix5.m12226k(zzmg.zza(str, Character.valueOf(c)));
+        kp5.m14729j(zzmg.zza(str, Character.valueOf(c)));
     }
 
     public static void zzd(int i, int i2, int i3) {
@@ -38,7 +38,7 @@ public final class zzmd {
         if (z) {
             return;
         }
-        wdb.m29485b((String) obj);
+        t1e.m27432h((String) obj);
     }
 
     private static String zzf(int i, int i2, String str) {

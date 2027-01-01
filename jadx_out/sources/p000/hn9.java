@@ -1,41 +1,28 @@
 package p000;
 
-import android.view.Surface;
+import java.io.File;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class hn9 implements no9 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class hn9 {
 
     /* renamed from: a */
-    public final in9 f27625a;
+    public final long f27604a;
 
     /* renamed from: b */
-    public final no9 f27626b;
+    public final File f27605b;
 
-    public hn9(in9 in9Var, no9 no9Var) {
-        this.f27625a = in9Var;
-        this.f27626b = no9Var;
-    }
+    /* renamed from: c */
+    public volatile long f27606c;
 
-    @Override // p000.no9
-    /* renamed from: a */
-    public final void mo10841a(int i, int i2) {
-        if (this.f27625a.f30524W != i || this.f27625a.f30525X != i2) {
-            this.f27625a.f30524W = i;
-            this.f27625a.f30525X = i2;
-            AbstractC1097nl.m16739e3(new i19(this, (byte) 26));
-        }
-        this.f27626b.mo10841a(i, i2);
-    }
+    /* renamed from: d */
+    public volatile boolean f27607d;
 
-    @Override // p000.no9
-    /* renamed from: b */
-    public final boolean mo10842b() {
-        return this.f27626b.mo10842b();
-    }
+    /* renamed from: e */
+    public volatile boolean f27608e;
 
-    @Override // p000.no9
-    public final Surface getSurface() {
-        return this.f27626b.getSurface();
+    public hn9(long j, File file) {
+        this.f27604a = j;
+        this.f27605b = file;
     }
 }

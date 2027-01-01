@@ -1,257 +1,570 @@
-.class public final Lm03;
-.super Landroid/database/ContentObserver;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public abstract Lm03;
+.super Landroid/widget/BaseAdapter;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Landroid/widget/Filterable;
 
 
 # instance fields
-.field public final synthetic a:B
+.field public a:Z
 
-.field public final synthetic b:Ljava/lang/Object;
+.field public b:Z
 
+.field public c:Landroid/database/Cursor;
 
-# direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;B)V
-    .locals 0
+.field public d:I
 
-    .line 15
-    iput-byte p2, p0, Lm03;->a:B
+.field public e:Lk03;
 
-    iput-object p1, p0, Lm03;->b:Ljava/lang/Object;
+.field public f:Ll03;
 
-    const/4 p1, 0x0
-
-    invoke-direct {p0, p1}, Landroid/database/ContentObserver;-><init>(Landroid/os/Handler;)V
-
-    return-void
-.end method
-
-.method public constructor <init>(Lpbb;)V
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    iput-byte v0, p0, Lm03;->a:B
-
-    .line 3
-    .line 4
-    iput-object p1, p0, Lm03;->b:Ljava/lang/Object;
-
-    .line 5
-    .line 6
-    new-instance p1, Landroid/os/Handler;
-
-    .line 7
-    .line 8
-    invoke-direct {p1}, Landroid/os/Handler;-><init>()V
-
-    .line 9
-    .line 10
-    .line 11
-    invoke-direct {p0, p1}, Landroid/database/ContentObserver;-><init>(Landroid/os/Handler;)V
-
-    .line 12
-    .line 13
-    .line 14
-    return-void
-.end method
+.field public h:Ln03;
 
 
 # virtual methods
-.method public final deliverSelfNotifications()Z
-    .locals 1
-
-    .line 1
-    iget-byte v0, p0, Lm03;->a:B
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0}, Landroid/database/ContentObserver;->deliverSelfNotifications()Z
-
-    .line 7
-    .line 8
-    .line 9
-    move-result p0
-
-    .line 10
-    return p0
-
-    .line 11
-    :pswitch_0
-    const/4 p0, 0x1
-
-    .line 12
-    return p0
-
-    .line 13
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+.method public abstract a(Landroid/view/View;Landroid/database/Cursor;)V
 .end method
 
-.method public final onChange(Z)V
+.method public b(Landroid/database/Cursor;)V
     .locals 2
 
     .line 1
-    iget-byte p1, p0, Lm03;->a:B
+    iget-object v0, p0, Lm03;->c:Landroid/database/Cursor;
 
     .line 2
     .line 3
-    packed-switch p1, :pswitch_data_0
+    if-ne p1, v0, :cond_0
 
     .line 4
     .line 5
+    const/4 v0, 0x0
+
     .line 6
-    iget-object p1, p0, Lm03;->b:Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    check-cast p1, Ld7d;
-
-    .line 9
-    .line 10
-    iget-object v0, p1, Ld7d;->d:Ljava/lang/Object;
-
-    .line 11
-    .line 12
-    monitor-enter v0
-
-    .line 13
-    const/4 v1, 0x0
-
-    .line 14
-    :try_start_0
-    iput-object v1, p1, Ld7d;->e:Ljava/util/HashMap;
-
-    .line 15
-    .line 16
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 17
-    iget-object p0, p0, Lm03;->b:Ljava/lang/Object;
-
-    .line 18
-    .line 19
-    check-cast p0, Ld7d;
-
-    .line 20
-    .line 21
-    invoke-virtual {p0}, Ld7d;->b()V
-
-    .line 22
-    .line 23
-    .line 24
-    return-void
-
-    .line 25
-    :goto_0
-    :try_start_1
-    monitor-exit v0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 26
-    throw p0
-
-    .line 27
-    :catchall_0
-    move-exception p0
-
-    .line 28
     goto :goto_0
 
+    .line 7
+    :cond_0
+    if-eqz v0, :cond_2
+
+    .line 8
+    .line 9
+    iget-object v1, p0, Lm03;->e:Lk03;
+
+    .line 10
+    .line 11
+    if-eqz v1, :cond_1
+
+    .line 12
+    .line 13
+    invoke-interface {v0, v1}, Landroid/database/Cursor;->unregisterContentObserver(Landroid/database/ContentObserver;)V
+
+    .line 14
+    .line 15
+    .line 16
+    :cond_1
+    iget-object v1, p0, Lm03;->f:Ll03;
+
+    .line 17
+    .line 18
+    if-eqz v1, :cond_2
+
+    .line 19
+    .line 20
+    invoke-interface {v0, v1}, Landroid/database/Cursor;->unregisterDataSetObserver(Landroid/database/DataSetObserver;)V
+
+    .line 21
+    .line 22
+    .line 23
+    :cond_2
+    iput-object p1, p0, Lm03;->c:Landroid/database/Cursor;
+
+    .line 24
+    .line 25
+    if-eqz p1, :cond_5
+
+    .line 26
+    .line 27
+    iget-object v1, p0, Lm03;->e:Lk03;
+
+    .line 28
     .line 29
-    :pswitch_0
-    new-instance p1, Lch4;
+    if-eqz v1, :cond_3
 
     .line 30
     .line 31
-    const/16 v0, 0xb
+    invoke-interface {p1, v1}, Landroid/database/Cursor;->registerContentObserver(Landroid/database/ContentObserver;)V
 
     .line 32
     .line 33
-    invoke-direct {p1, p0, v0}, Lch4;-><init>(Ljava/lang/Object;B)V
-
     .line 34
+    :cond_3
+    iget-object v1, p0, Lm03;->f:Ll03;
+
     .line 35
     .line 36
-    invoke-static {p1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    if-eqz v1, :cond_4
 
     .line 37
     .line 38
+    invoke-interface {p1, v1}, Landroid/database/Cursor;->registerDataSetObserver(Landroid/database/DataSetObserver;)V
+
     .line 39
-    return-void
-
     .line 40
-    :pswitch_1
-    iget-object p0, p0, Lm03;->b:Ljava/lang/Object;
-
     .line 41
+    :cond_4
+    const-string v1, "_id"
+
     .line 42
-    check-cast p0, Lpbb;
-
     .line 43
-    .line 44
-    iget-boolean p1, p0, Lo03;->b:Z
+    invoke-interface {p1, v1}, Landroid/database/Cursor;->getColumnIndexOrThrow(Ljava/lang/String;)I
 
+    .line 44
     .line 45
     .line 46
-    if-eqz p1, :cond_0
+    move-result p1
 
     .line 47
-    .line 48
-    iget-object p1, p0, Lo03;->c:Landroid/database/Cursor;
+    iput p1, p0, Lm03;->d:I
 
+    .line 48
     .line 49
+    const/4 p1, 0x1
+
     .line 50
-    if-eqz p1, :cond_0
+    iput-boolean p1, p0, Lm03;->a:Z
 
     .line 51
     .line 52
-    invoke-interface {p1}, Landroid/database/Cursor;->isClosed()Z
+    invoke-virtual {p0}, Landroid/widget/BaseAdapter;->notifyDataSetChanged()V
 
     .line 53
     .line 54
     .line 55
-    move-result p1
+    goto :goto_0
 
     .line 56
-    if-nez p1, :cond_0
+    :cond_5
+    const/4 p1, -0x1
 
     .line 57
-    .line 58
-    iget-object p1, p0, Lo03;->c:Landroid/database/Cursor;
+    iput p1, p0, Lm03;->d:I
 
+    .line 58
     .line 59
+    const/4 p1, 0x0
+
     .line 60
-    invoke-interface {p1}, Landroid/database/Cursor;->requery()Z
+    iput-boolean p1, p0, Lm03;->a:Z
 
     .line 61
     .line 62
+    invoke-virtual {p0}, Landroid/widget/BaseAdapter;->notifyDataSetInvalidated()V
+
     .line 63
+    .line 64
+    .line 65
+    :goto_0
+    if-eqz v0, :cond_6
+
+    .line 66
+    .line 67
+    invoke-interface {v0}, Landroid/database/Cursor;->close()V
+
+    .line 68
+    .line 69
+    .line 70
+    :cond_6
+    return-void
+.end method
+
+.method public abstract c(Landroid/database/Cursor;)Ljava/lang/String;
+.end method
+
+.method public final getCount()I
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Lm03;->a:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Lm03;->c:Landroid/database/Cursor;
+
+    .line 6
+    .line 7
+    if-eqz p0, :cond_0
+
+    .line 8
+    .line 9
+    invoke-interface {p0}, Landroid/database/Cursor;->getCount()I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p0
+
+    .line 13
+    return p0
+
+    .line 14
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 15
+    return p0
+.end method
+
+.method public getDropDownView(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Lm03;->a:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_1
+
+    .line 4
+    .line 5
+    iget-object v0, p0, Lm03;->c:Landroid/database/Cursor;
+
+    .line 6
+    .line 7
+    invoke-interface {v0, p1}, Landroid/database/Cursor;->moveToPosition(I)Z
+
+    .line 8
+    .line 9
+    .line 10
+    if-nez p2, :cond_0
+
+    .line 11
+    .line 12
+    move-object p1, p0
+
+    .line 13
+    check-cast p1, Lbcb;
+
+    .line 14
+    .line 15
+    iget p2, p1, Lbcb;->r:I
+
+    .line 16
+    .line 17
+    const/4 v0, 0x0
+
+    .line 18
+    iget-object p1, p1, Lbcb;->s:Landroid/view/LayoutInflater;
+
+    .line 19
+    .line 20
+    invoke-virtual {p1, p2, p3, v0}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object p2
+
+    .line 24
+    :cond_0
+    iget-object p1, p0, Lm03;->c:Landroid/database/Cursor;
+
+    .line 25
+    .line 26
+    invoke-virtual {p0, p2, p1}, Lm03;->a(Landroid/view/View;Landroid/database/Cursor;)V
+
+    .line 27
+    .line 28
+    .line 29
+    return-object p2
+
+    .line 30
+    :cond_1
+    const/4 p0, 0x0
+
+    .line 31
+    return-object p0
+.end method
+
+.method public final getFilter()Landroid/widget/Filter;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lm03;->h:Ln03;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    new-instance v0, Ln03;
+
+    .line 6
+    .line 7
+    invoke-direct {v0}, Landroid/widget/Filter;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
+    iput-object p0, v0, Ln03;->a:Lm03;
+
+    .line 11
+    .line 12
+    iput-object v0, p0, Lm03;->h:Ln03;
+
+    .line 13
+    .line 14
+    :cond_0
+    return-object v0
+.end method
+
+.method public final getItem(I)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Lm03;->a:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    iget-object v0, p0, Lm03;->c:Landroid/database/Cursor;
+
+    .line 6
+    .line 7
+    if-eqz v0, :cond_0
+
+    .line 8
+    .line 9
+    invoke-interface {v0, p1}, Landroid/database/Cursor;->moveToPosition(I)Z
+
+    .line 10
+    .line 11
+    .line 12
+    iget-object p0, p0, Lm03;->c:Landroid/database/Cursor;
+
+    .line 13
+    .line 14
+    return-object p0
+
+    .line 15
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 16
+    return-object p0
+.end method
+
+.method public final getItemId(I)J
+    .locals 3
+
+    .line 1
+    iget-boolean v0, p0, Lm03;->a:Z
+
+    .line 2
+    .line 3
+    const-wide/16 v1, 0x0
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    iget-object v0, p0, Lm03;->c:Landroid/database/Cursor;
+
+    .line 8
+    .line 9
+    if-eqz v0, :cond_0
+
+    .line 10
+    .line 11
+    invoke-interface {v0, p1}, Landroid/database/Cursor;->moveToPosition(I)Z
+
+    .line 12
+    .line 13
+    .line 14
     move-result p1
 
-    .line 64
-    iput-boolean p1, p0, Lo03;->a:Z
+    .line 15
+    if-eqz p1, :cond_0
 
-    .line 65
-    .line 66
+    .line 16
+    .line 17
+    iget-object p1, p0, Lm03;->c:Landroid/database/Cursor;
+
+    .line 18
+    .line 19
+    iget p0, p0, Lm03;->d:I
+
+    .line 20
+    .line 21
+    invoke-interface {p1, p0}, Landroid/database/Cursor;->getLong(I)J
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-wide p0
+
+    .line 25
+    return-wide p0
+
+    .line 26
     :cond_0
-    return-void
+    return-wide v1
+.end method
+
+.method public getView(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;
+    .locals 2
+
+    .line 1
+    iget-boolean v0, p0, Lm03;->a:Z
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    if-eqz v0, :cond_2
+
+    .line 5
+    .line 6
+    iget-object v0, p0, Lm03;->c:Landroid/database/Cursor;
+
+    .line 7
+    .line 8
+    invoke-interface {v0, p1}, Landroid/database/Cursor;->moveToPosition(I)Z
+
+    .line 9
+    .line 10
+    .line 11
+    move-result v0
+
+    .line 12
+    if-eqz v0, :cond_1
+
+    .line 13
+    .line 14
+    if-nez p2, :cond_0
+
+    .line 15
+    .line 16
+    move-object p1, p0
+
+    .line 17
+    check-cast p1, Lbcb;
+
+    .line 18
+    .line 19
+    iget p2, p1, Lbcb;->n:I
+
+    .line 20
+    .line 21
+    const/4 v0, 0x0
+
+    .line 22
+    iget-object v1, p1, Lbcb;->s:Landroid/view/LayoutInflater;
+
+    .line 23
+    .line 24
+    invoke-virtual {v1, p2, p3, v0}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object p2
+
+    .line 28
+    new-instance p3, Lacb;
+
+    .line 29
+    .line 30
+    invoke-direct {p3, p2}, Lacb;-><init>(Landroid/view/View;)V
+
+    .line 31
+    .line 32
+    .line 33
+    invoke-virtual {p2, p3}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
+
+    .line 34
+    .line 35
+    .line 36
+    const p3, 0x7f0900a6
+
+    .line 37
+    .line 38
+    .line 39
+    invoke-virtual {p2, p3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object p3
+
+    .line 43
+    check-cast p3, Landroid/widget/ImageView;
+
+    .line 44
+    .line 45
+    iget p1, p1, Lbcb;->I:I
+
+    .line 46
+    .line 47
+    invoke-virtual {p3, p1}, Landroid/widget/ImageView;->setImageResource(I)V
+
+    .line 48
+    .line 49
+    .line 50
+    :cond_0
+    iget-object p1, p0, Lm03;->c:Landroid/database/Cursor;
+
+    .line 51
+    .line 52
+    invoke-virtual {p0, p2, p1}, Lm03;->a(Landroid/view/View;Landroid/database/Cursor;)V
+
+    .line 53
+    .line 54
+    .line 55
+    return-object p2
+
+    .line 56
+    :cond_1
+    const-string p0, "couldn\'t move cursor to position "
+
+    .line 57
+    .line 58
+    invoke-static {p1, p0}, Lkx8;->m(ILjava/lang/String;)Ljava/lang/String;
+
+    .line 59
+    .line 60
+    .line 61
+    move-result-object p0
+
+    .line 62
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
+
+    .line 63
+    .line 64
+    .line 65
+    return-object v1
+
+    .line 66
+    :cond_2
+    const-string p0, "this should only be called when the cursor is valid"
 
     .line 67
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 68
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
+
+    .line 69
+    .line 70
+    .line 71
+    return-object v1
 .end method

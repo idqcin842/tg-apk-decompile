@@ -7,30 +7,30 @@ import p003j$.time.AbstractC0454a;
 import p003j$.time.LocalDateTime;
 import p003j$.time.ZoneOffset;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.time.zone.b */
 /* loaded from: classes4.dex */
 public final class C0556b implements Comparable, Serializable {
     private static final long serialVersionUID = -6946044323557704546L;
 
     /* renamed from: a */
-    public final long f32039a;
+    public final long f32061a;
 
     /* renamed from: b */
-    public final LocalDateTime f32040b;
+    public final LocalDateTime f32062b;
 
     /* renamed from: c */
-    public final ZoneOffset f32041c;
+    public final ZoneOffset f32063c;
 
     /* renamed from: d */
-    public final ZoneOffset f32042d;
+    public final ZoneOffset f32064d;
 
     public C0556b(LocalDateTime localDateTime, ZoneOffset zoneOffset, ZoneOffset zoneOffset2) {
         localDateTime.getClass();
-        this.f32039a = AbstractC0454a.m12432v(localDateTime, zoneOffset);
-        this.f32040b = localDateTime;
-        this.f32041c = zoneOffset;
-        this.f32042d = zoneOffset2;
+        this.f32061a = AbstractC0454a.m12380v(localDateTime, zoneOffset);
+        this.f32062b = localDateTime;
+        this.f32063c = zoneOffset;
+        this.f32064d = zoneOffset2;
     }
 
     private void readObject(ObjectInputStream objectInputStream) {
@@ -43,7 +43,7 @@ public final class C0556b implements Comparable, Serializable {
 
     @Override // java.lang.Comparable
     public final int compareTo(Object obj) {
-        return Long.compare(this.f32039a, ((C0556b) obj).f32039a);
+        return Long.compare(this.f32061a, ((C0556b) obj).f32061a);
     }
 
     public final boolean equals(Object obj) {
@@ -52,7 +52,7 @@ public final class C0556b implements Comparable, Serializable {
         }
         if (obj instanceof C0556b) {
             C0556b c0556b = (C0556b) obj;
-            if (this.f32039a == c0556b.f32039a && this.f32041c.equals(c0556b.f32041c) && this.f32042d.equals(c0556b.f32042d)) {
+            if (this.f32061a == c0556b.f32061a && this.f32063c.equals(c0556b.f32063c) && this.f32064d.equals(c0556b.f32064d)) {
                 return true;
             }
         }
@@ -60,30 +60,30 @@ public final class C0556b implements Comparable, Serializable {
     }
 
     public final int hashCode() {
-        return (this.f32040b.hashCode() ^ this.f32041c.f31829b) ^ Integer.rotateLeft(this.f32042d.f31829b, 16);
+        return (this.f32062b.hashCode() ^ this.f32063c.f31851b) ^ Integer.rotateLeft(this.f32064d.f31851b, 16);
     }
 
     /* renamed from: j */
-    public final boolean m12585j() {
-        return this.f32042d.getTotalSeconds() > this.f32041c.getTotalSeconds();
+    public final boolean m12533j() {
+        return this.f32064d.getTotalSeconds() > this.f32063c.getTotalSeconds();
     }
 
     public final String toString() {
         StringBuilder sb = new StringBuilder("Transition[");
-        sb.append(m12585j() ? "Gap" : "Overlap");
+        sb.append(m12533j() ? "Gap" : "Overlap");
         sb.append(" at ");
-        sb.append(this.f32040b);
-        sb.append(this.f32041c);
+        sb.append(this.f32062b);
+        sb.append(this.f32063c);
         sb.append(" to ");
-        sb.append(this.f32042d);
+        sb.append(this.f32064d);
         sb.append(']');
         return sb.toString();
     }
 
     public C0556b(long j, ZoneOffset zoneOffset, ZoneOffset zoneOffset2) {
-        this.f32039a = j;
-        this.f32040b = LocalDateTime.m12339x(j, 0, zoneOffset);
-        this.f32041c = zoneOffset;
-        this.f32042d = zoneOffset2;
+        this.f32061a = j;
+        this.f32062b = LocalDateTime.m12287x(j, 0, zoneOffset);
+        this.f32063c = zoneOffset;
+        this.f32064d = zoneOffset2;
     }
 }

@@ -1,31 +1,26 @@
 package p000;
 
-import android.content.Context;
-import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class ivb extends uvb {
+public final class ivb extends hvb {
+    public String shortcut;
 
-    /* renamed from: q3 */
-    public final /* synthetic */ wvb f31349q3;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ivb(wvb wvbVar, Context context) {
-        super(wvbVar, context);
-        this.f31349q3 = wvbVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputQuickReplyShortcut";
     }
 
-    @Override // p000.h49
-    /* renamed from: X0 */
-    public final boolean mo10108X0() {
-        ArrayList arrayList = this.f31349q3.f81691b;
-        return (getAdapter() == null || this.f25904W1 || (arrayList == null || arrayList.size() != 1 || arrayList.get(0) == null || ((ovb) arrayList.get(0)).f55441c == null || ((ovb) arrayList.get(0)).f55441c.f50321id != 1 ? getAdapter().mo408b() > 1 : getAdapter().mo408b() > 2)) ? false : true;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.shortcut = inputSerializedData.readString(z);
     }
 
-    @Override // p000.h49, androidx.recyclerview.widget.RecyclerView, android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
-        super.onLayout(z, i, i2, i3, i4);
-        this.f31349q3.m29882z0();
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(609840449);
+        outputSerializedData.writeString(this.shortcut);
     }
 }

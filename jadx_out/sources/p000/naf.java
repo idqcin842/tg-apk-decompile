@@ -1,37 +1,52 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class naf extends zef {
-    private static final naf zzb;
-    private int zzd;
-    private k3f zze;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Path;
+import android.graphics.PorterDuff;
+import android.graphics.PorterDuffXfermode;
+import android.graphics.RectF;
+import android.graphics.Shader;
 
-    static {
-        naf nafVar = new naf();
-        zzb = nafVar;
-        zef.m32316e(naf.class, nafVar);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class naf extends f96 {
+
+    /* renamed from: M */
+    public final Paint f46522M;
+
+    /* renamed from: N */
+    public final /* synthetic */ paf f46523N;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public naf(paf pafVar, s7e s7eVar) {
+        super(s7eVar);
+        this.f46523N = pafVar;
+        Paint paint = new Paint(1);
+        this.f46522M = paint;
+        paint.setXfermode(new PorterDuffXfermode(PorterDuff.Mode.SRC_IN));
     }
 
-    @Override // p000.zef
-    /* renamed from: h */
-    public final Object mo451h(int i, zef zefVar) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
+    @Override // p000.f96
+    /* renamed from: b */
+    public final void mo6827b(Canvas canvas, Path path) {
+        super.mo6827b(canvas, path);
+        paf pafVar = this.f46523N;
+        RectF rectF = pafVar.f58581f;
+        if (pafVar.f58600o0 != null) {
+            canvas.saveLayer(rectF, null);
+            pafVar.f58600o0.m16112c((pafVar.getWidth() - pafVar.f58600o0.m16119j()) / 2.0f, (rectF.bottom - AbstractC0361gm.m8796M(7.0f)) - pafVar.f58600o0.m16117h(), 1.0f, -1, canvas);
+            Shader shader = this.f17835x.getShader();
+            Paint paint = this.f46522M;
+            paint.setShader(shader);
+            canvas.drawRect(rectF, paint);
+            canvas.restore();
         }
-        if (i2 == 2) {
-            return new vgf(zzb, "\u0001\u0001\u0000\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0001ဉ\u0000", new Object[]{"zzd", "zze"});
-        }
-        if (i2 == 3) {
-            return new naf();
-        }
-        if (i2 == 4) {
-            return new d9f(zzb);
-        }
-        if (i2 != 5) {
-            return null;
-        }
-        return zzb;
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void invalidateSelf() {
+        super.invalidateSelf();
+        this.f46523N.f58571a.invalidate();
     }
 }

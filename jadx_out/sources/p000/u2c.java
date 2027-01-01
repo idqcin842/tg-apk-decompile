@@ -1,60 +1,87 @@
 package p000;
 
-import android.graphics.Bitmap;
-import android.graphics.Canvas;
-import android.graphics.Paint;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.p005tl.TL_stars;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class u2c extends fo2 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class u2c extends zzb {
+    public boolean accepted;
+    public boolean buyer;
+    public long buyer_refund;
+    public boolean cancelled;
+    public boolean cancelling;
+    public boolean declined;
+    public boolean expired;
+    public int expires_at;
+    public int fee_bps;
+    public long fine;
+    public TL_stars.StarGift gift;
+    public String offer_address;
+    public long offer_id;
+    public boolean settled;
 
-    /* renamed from: d */
-    public final /* synthetic */ byte f72102d;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ u2c(byte b) {
-        super((byte) 2);
-        this.f72102d = b;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messageActionStarGiftOnchainOffer";
     }
 
-    @Override // p000.ksc
-    /* renamed from: l */
-    public final void mo2878l(Canvas canvas, yrc yrcVar) {
-        byte b = this.f72102d;
-        Object obj = this.f19235b;
-        switch (b) {
-            case 0:
-                Bitmap m31889a = yrcVar.m31889a();
-                Paint paint = (Paint) this.f19234a;
-                paint.setAlpha(yrcVar.f88130a);
-                canvas.save();
-                canvas.concat(yrcVar.f88132c);
-                canvas.drawBitmap(m31889a, 0.0f, 0.0f, paint);
-                canvas.restore();
-                m7731b(canvas, yrcVar.m31891c(), yrcVar);
-                break;
-            case 1:
-                Paint paint2 = (Paint) obj;
-                paint2.setColor(yrcVar.m31890b());
-                paint2.setAlpha(yrcVar.f88130a);
-                canvas.drawRect(yrcVar.f88131b, paint2);
-                m7731b(canvas, yrcVar.m31891c(), yrcVar);
-                break;
-            default:
-                Paint paint3 = (Paint) obj;
-                paint3.setColor(yrcVar.f88139j);
-                paint3.setAlpha(yrcVar.f88130a);
-                canvas.drawRect(yrcVar.f88131b, paint3);
-                Paint paint4 = (Paint) this.f19236c;
-                paint4.setShader(null);
-                paint4.setColor(yrcVar.m31893e());
-                Bitmap bitmap = yrcVar.f88140k;
-                paint4.setAlpha(yrcVar.f88130a);
-                canvas.save();
-                canvas.concat(yrcVar.f88133d);
-                canvas.drawBitmap(bitmap, 0.0f, 0.0f, paint4);
-                canvas.restore();
-                break;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.accepted = TLObject.hasFlag(readInt32, 1);
+        this.declined = TLObject.hasFlag(this.flags, 2);
+        this.cancelled = TLObject.hasFlag(this.flags, 4);
+        this.expired = TLObject.hasFlag(this.flags, 8);
+        this.settled = TLObject.hasFlag(this.flags, 64);
+        this.buyer = TLObject.hasFlag(this.flags, 128);
+        this.cancelling = TLObject.hasFlag(this.flags, 256);
+        this.offer_id = inputSerializedData.readInt64(z);
+        this.gift = TL_stars.StarGift.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.amount = inputSerializedData.readInt64(z);
+        this.fee_bps = inputSerializedData.readInt32(z);
+        this.expires_at = inputSerializedData.readInt32(z);
+        this.offer_address = inputSerializedData.readString(z);
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.buyer_refund = inputSerializedData.readInt64(z);
+        }
+        if (TLObject.hasFlag(this.flags, 32)) {
+            this.fine = inputSerializedData.readInt64(z);
+        }
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1145726312);
+        int flag = TLObject.setFlag(this.flags, 1, this.accepted);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.declined);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 4, this.cancelled);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 8, this.expired);
+        this.flags = flag4;
+        int flag5 = TLObject.setFlag(flag4, 64, this.settled);
+        this.flags = flag5;
+        int flag6 = TLObject.setFlag(flag5, 128, this.buyer);
+        this.flags = flag6;
+        int flag7 = TLObject.setFlag(flag6, 256, this.cancelling);
+        this.flags = flag7;
+        outputSerializedData.writeInt32(flag7);
+        outputSerializedData.writeInt64(this.offer_id);
+        this.gift.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt64(this.amount);
+        outputSerializedData.writeInt32(this.fee_bps);
+        outputSerializedData.writeInt32(this.expires_at);
+        outputSerializedData.writeString(this.offer_address);
+        if (TLObject.hasFlag(this.flags, 16)) {
+            outputSerializedData.writeInt64(this.buyer_refund);
+        }
+        if (TLObject.hasFlag(this.flags, 32)) {
+            outputSerializedData.writeInt64(this.fine);
         }
     }
 }

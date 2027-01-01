@@ -1,536 +1,2102 @@
 package p000;
 
-import java.util.Arrays;
-import org.telegram.tgnet.ConnectionsManager;
+import android.R;
+import android.util.Pair;
+import androidx.car.app.model.Action;
+import java.nio.ByteBuffer;
+import java.util.Locale;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+import org.telegram.tgnet.TLObject;
+import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class di2 extends fi2 {
+public abstract class di2 {
+
+    /* renamed from: a */
+    public static final byte[] f12123a = {0, 0, 0, 1};
+
+    /* renamed from: b */
+    public static final String[] f12124b = {"", "A", "B", "C"};
 
     /* renamed from: c */
-    public final byte[] f12802c;
+    public static final Pattern f12125c = Pattern.compile("^\\D?(\\d+)$");
 
     /* renamed from: d */
-    public int f12803d;
+    public static final byte[] f12126d = {-75, 0, -112, 0, 1};
 
-    /* renamed from: e */
-    public int f12804e;
-
-    /* renamed from: f */
-    public int f12805f;
-
-    /* renamed from: g */
-    public final int f12806g;
-
-    /* renamed from: h */
-    public int f12807h;
-
-    /* renamed from: i */
-    public int f12808i = ConnectionsManager.DEFAULT_DATACENTER_ID;
-
-    public di2(byte[] bArr, int i, int i2, boolean z) {
-        this.f12802c = bArr;
-        this.f12803d = i2 + i;
-        this.f12805f = i;
-        this.f12806g = i;
-    }
-
-    /* renamed from: A */
-    public final long m5680A() {
-        int i = this.f12805f;
-        if (this.f12803d - i < 8) {
-            throw jo5.m13456e();
+    /* renamed from: a */
+    public static String m4921a(int i, int i2, int i3, int i4, boolean z, int[] iArr) {
+        Object[] objArr = {f12124b[i], Integer.valueOf(i2), Integer.valueOf(i3), Character.valueOf(z ? 'H' : 'L'), Integer.valueOf(i4)};
+        String str = jwe.f35409a;
+        StringBuilder sb = new StringBuilder(String.format(Locale.US, "hvc1.%s%d.%X.%c%d", objArr));
+        int length = iArr.length;
+        while (length > 0 && iArr[length - 1] == 0) {
+            length--;
         }
-        this.f12805f = i + 8;
-        byte[] bArr = this.f12802c;
-        return (bArr[i] & 255) | ((bArr[i + 1] & 255) << 8) | ((bArr[i + 2] & 255) << 16) | ((bArr[i + 3] & 255) << 24) | ((bArr[i + 4] & 255) << 32) | ((bArr[i + 5] & 255) << 40) | ((bArr[i + 6] & 255) << 48) | ((bArr[i + 7] & 255) << 56);
+        for (int i5 = 0; i5 < length; i5++) {
+            sb.append(String.format(".%02X", Integer.valueOf(iArr[i5])));
+        }
+        return sb.toString();
     }
 
-    /* JADX WARN: Code restructure failed: missing block: B:33:0x0066, code lost:
+    /* JADX WARN: Code restructure failed: missing block: B:54:0x00b9, code lost:
     
-        if (r3[r2] < 0) goto L32;
+        if (r3 == 0) goto L57;
      */
-    /* renamed from: B */
+    /* JADX WARN: Removed duplicated region for block: B:31:0x008b  */
+    /* JADX WARN: Removed duplicated region for block: B:43:0x00cd  */
+    /* JADX WARN: Removed duplicated region for block: B:58:0x00de  */
+    /* renamed from: b */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
-    public final int m5681B() {
+    public static byte[] m4922b(ByteBuffer byteBuffer) {
+        int m14304f;
+        boolean z;
         int i;
-        int i2 = this.f12805f;
-        int i3 = this.f12803d;
-        if (i3 != i2) {
-            int i4 = i2 + 1;
-            byte[] bArr = this.f12802c;
-            byte b = bArr[i2];
-            if (b >= 0) {
-                this.f12805f = i4;
-                return b;
-            }
-            if (i3 - i4 >= 9) {
-                int i5 = i2 + 2;
-                int i6 = b ^ (bArr[i4] << 7);
-                if (i6 < 0) {
-                    i = i6 ^ (-128);
-                } else {
-                    int i7 = i2 + 3;
-                    int i8 = i6 ^ (bArr[i5] << 14);
-                    if (i8 >= 0) {
-                        i = i8 ^ 16256;
-                    } else {
-                        i5 = i2 + 4;
-                        int i9 = i8 ^ (bArr[i7] << 21);
-                        if (i9 < 0) {
-                            i = i9 ^ (-2080896);
+        int i2;
+        int i3;
+        Pair pair;
+        int min = Math.min(byteBuffer.remaining(), 128);
+        byte[] bArr = new byte[min];
+        byteBuffer.get(bArr, 0, min);
+        kb1 kb1Var = new kb1(min, bArr);
+        fhh.m7057q(byteBuffer.remaining() >= 5);
+        if (kb1Var.m14304f(2) == 2 && (((m14304f = (kb1Var.m14304f(1) << 1) | kb1Var.m14304f(1)) != 3 || (kb1Var.m14300b() >= 1 && !kb1Var.m14303e())) && !kb1Var.m14303e())) {
+            int m14304f2 = kb1Var.m14304f(1);
+            boolean m14303e = kb1Var.m14303e();
+            boolean m14303e2 = kb1Var.m14303e();
+            boolean z2 = m14304f2 == 0;
+            if (!z2) {
+                int m14304f3 = !m14303e ? kb1Var.m14304f(1) : 0;
+                if (!m14303e2) {
+                    kb1Var.m14312n(2);
+                }
+                if (m14304f3 != 0) {
+                    z = m14304f > 0;
+                    z2 = true;
+                    if (z2 && kb1Var.m14304f(24) == 4817730) {
+                        if (z) {
+                            i = 0;
+                            i2 = 8;
                         } else {
-                            i7 = i2 + 5;
-                            byte b2 = bArr[i5];
-                            i = (i9 ^ (b2 << 28)) ^ 266354560;
-                            if (b2 < 0) {
-                                i5 = i2 + 6;
-                                if (bArr[i7] < 0) {
-                                    i7 = i2 + 7;
-                                    if (bArr[i5] < 0) {
-                                        i5 = i2 + 8;
-                                        if (bArr[i7] < 0) {
-                                            i7 = i2 + 9;
-                                            if (bArr[i5] < 0) {
-                                                i5 = i2 + 10;
+                            int i4 = m14304f >= 2 ? kb1Var.m14303e() ? 12 : 10 : 8;
+                            if (kb1Var.m14304f(3) != 7) {
+                                kb1Var.m14312n(1);
+                                if (m14304f == 1 || m14304f == 3) {
+                                    int m14304f4 = kb1Var.m14304f(1);
+                                    int m14304f5 = kb1Var.m14304f(1);
+                                    if (m14304f4 == 1) {
+                                        if (m14304f5 != 1) {
+                                            if (m14304f5 == 0) {
+                                                i3 = 2;
+                                            }
+                                        }
+                                        pair = null;
+                                        if (pair != null) {
+                                            i2 = ((Integer) pair.first).intValue();
+                                            i = ((Integer) pair.second).intValue();
+                                        }
+                                    }
+                                    if (m14304f4 == 0) {
+                                    }
+                                    pair = null;
+                                    if (pair != null) {
+                                    }
+                                } else {
+                                    i3 = 0;
+                                }
+                                pair = Pair.create(Integer.valueOf(i4), Integer.valueOf(i3));
+                                if (pair != null) {
+                                }
+                            }
+                            i3 = 3;
+                            pair = Pair.create(Integer.valueOf(i4), Integer.valueOf(i3));
+                            if (pair != null) {
+                            }
+                        }
+                        return (byte[]) kn5.m14652u(new byte[]{1, 1, (byte) m14304f, 2, 1, 0, 3, 1, (byte) i2, 4, 1, (byte) i}).get(0);
+                    }
+                }
+            }
+            z = z2;
+            if (z2) {
+                if (z) {
+                }
+                return (byte[]) kn5.m14652u(new byte[]{1, 1, (byte) m14304f, 2, 1, 0, 3, 1, (byte) i2, 4, 1, (byte) i}).get(0);
+            }
+        }
+        return null;
+    }
+
+    /* renamed from: c */
+    public static Pair m4923c(nl4 nl4Var) {
+        boolean z;
+        ci2 m4925e = m4925e(nl4Var);
+        if (m4925e == null || !(z = m4925e.f8545c)) {
+            return null;
+        }
+        fhh.m7057q(z);
+        Integer valueOf = Integer.valueOf(m4925e.f8543a);
+        fhh.m7057q(z);
+        return new Pair(valueOf, Integer.valueOf(m4925e.f8544b));
+    }
+
+    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
+    /* JADX WARN: Code restructure failed: missing block: B:105:0x013e, code lost:
+    
+        if (r13.equals("L60") == false) goto L100;
+     */
+    /* renamed from: d */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public static ci2 m4924d(String str, String[] strArr, oj2 oj2Var) {
+        int i;
+        Integer num = null;
+        if (strArr.length < 4) {
+            tc1.m27711t("Ignoring malformed HEVC codec string: ", str, "CodecSpecificDataUtil");
+            return null;
+        }
+        Matcher matcher = f12125c.matcher(strArr[1]);
+        if (!matcher.matches()) {
+            tc1.m27711t("Ignoring malformed HEVC codec string: ", str, "CodecSpecificDataUtil");
+            return null;
+        }
+        String group = matcher.group(1);
+        boolean equals = "1".equals(group);
+        char c = 6;
+        ci2 ci2Var = ci2.f8542d;
+        if (equals) {
+            i = 1;
+        } else {
+            if (!"2".equals(group)) {
+                tc1.m27711t("Unknown HEVC profile string: ", group, "CodecSpecificDataUtil");
+                return ci2Var;
+            }
+            i = (oj2Var == null || oj2Var.f51003c != 6) ? 2 : 4096;
+        }
+        String str2 = strArr[3];
+        str2.getClass();
+        switch (str2.hashCode()) {
+            case 70821:
+                if (str2.equals("H30")) {
+                    c = 0;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 70914:
+                if (str2.equals("H60")) {
+                    c = 1;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 70917:
+                if (str2.equals("H63")) {
+                    c = 2;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 71007:
+                if (str2.equals("H90")) {
+                    c = 3;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 71010:
+                if (str2.equals("H93")) {
+                    c = 4;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 74665:
+                if (str2.equals("L30")) {
+                    c = 5;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 74758:
+                break;
+            case 74761:
+                if (str2.equals("L63")) {
+                    c = 7;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 74851:
+                if (str2.equals("L90")) {
+                    c = '\b';
+                    break;
+                }
+                c = 65535;
+                break;
+            case 74854:
+                if (str2.equals("L93")) {
+                    c = '\t';
+                    break;
+                }
+                c = 65535;
+                break;
+            case 2193639:
+                if (str2.equals("H120")) {
+                    c = '\n';
+                    break;
+                }
+                c = 65535;
+                break;
+            case 2193642:
+                if (str2.equals("H123")) {
+                    c = 11;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 2193732:
+                if (str2.equals("H150")) {
+                    c = '\f';
+                    break;
+                }
+                c = 65535;
+                break;
+            case 2193735:
+                if (str2.equals("H153")) {
+                    c = '\r';
+                    break;
+                }
+                c = 65535;
+                break;
+            case 2193738:
+                if (str2.equals("H156")) {
+                    c = 14;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 2193825:
+                if (str2.equals("H180")) {
+                    c = 15;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 2193828:
+                if (str2.equals("H183")) {
+                    c = 16;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 2193831:
+                if (str2.equals("H186")) {
+                    c = 17;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 2312803:
+                if (str2.equals("L120")) {
+                    c = 18;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 2312806:
+                if (str2.equals("L123")) {
+                    c = 19;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 2312896:
+                if (str2.equals("L150")) {
+                    c = 20;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 2312899:
+                if (str2.equals("L153")) {
+                    c = 21;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 2312902:
+                if (str2.equals("L156")) {
+                    c = 22;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 2312989:
+                if (str2.equals("L180")) {
+                    c = 23;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 2312992:
+                if (str2.equals("L183")) {
+                    c = 24;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 2312995:
+                if (str2.equals("L186")) {
+                    c = 25;
+                    break;
+                }
+                c = 65535;
+                break;
+            default:
+                c = 65535;
+                break;
+        }
+        switch (c) {
+            case 0:
+                num = 2;
+                break;
+            case 1:
+                num = 8;
+                break;
+            case 2:
+                num = 32;
+                break;
+            case 3:
+                num = 128;
+                break;
+            case 4:
+                num = 512;
+                break;
+            case 5:
+                num = 1;
+                break;
+            case 6:
+                num = 4;
+                break;
+            case 7:
+                num = 16;
+                break;
+            case '\b':
+                num = 64;
+                break;
+            case '\t':
+                num = 256;
+                break;
+            case '\n':
+                num = 2048;
+                break;
+            case 11:
+                num = Integer.valueOf(TLObject.FLAG_13);
+                break;
+            case '\f':
+                num = 32768;
+                break;
+            case '\r':
+                num = 131072;
+                break;
+            case 14:
+                num = Integer.valueOf(TLObject.FLAG_19);
+                break;
+            case 15:
+                num = Integer.valueOf(TLObject.FLAG_21);
+                break;
+            case 16:
+                num = Integer.valueOf(TLObject.FLAG_23);
+                break;
+            case 17:
+                num = 33554432;
+                break;
+            case 18:
+                num = 1024;
+                break;
+            case 19:
+                num = Integer.valueOf(TLObject.FLAG_12);
+                break;
+            case 20:
+                num = Integer.valueOf(TLObject.FLAG_14);
+                break;
+            case 21:
+                num = 65536;
+                break;
+            case 22:
+                num = 262144;
+                break;
+            case 23:
+                num = Integer.valueOf(TLObject.FLAG_20);
+                break;
+            case 24:
+                num = Integer.valueOf(TLObject.FLAG_22);
+                break;
+            case 25:
+                num = 16777216;
+                break;
+        }
+        if (num != null) {
+            return new ci2(i, num.intValue(), true);
+        }
+        y0g.m32563g("CodecSpecificDataUtil", "Unknown HEVC level string: ".concat(str2));
+        return ci2Var;
+    }
+
+    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
+    /* JADX WARN: Code restructure failed: missing block: B:237:0x03e7, code lost:
+    
+        if (r1.equals("H83") != false) goto L255;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:420:0x0664, code lost:
+    
+        if (r1.equals("mp4a") == false) goto L464;
+     */
+    /* JADX WARN: Removed duplicated region for block: B:298:0x0532  */
+    /* JADX WARN: Removed duplicated region for block: B:300:0x0538  */
+    /* JADX WARN: Removed duplicated region for block: B:397:0x0625 A[Catch: NumberFormatException -> 0x063d, TryCatch #3 {NumberFormatException -> 0x063d, blocks: (B:381:0x05d8, B:383:0x05ec, B:394:0x060a, B:397:0x0625, B:399:0x0635), top: B:380:0x05d8 }] */
+    /* JADX WARN: Removed duplicated region for block: B:399:0x0635 A[Catch: NumberFormatException -> 0x063d, TRY_LEAVE, TryCatch #3 {NumberFormatException -> 0x063d, blocks: (B:381:0x05d8, B:383:0x05ec, B:394:0x060a, B:397:0x0625, B:399:0x0635), top: B:380:0x05d8 }] */
+    /* renamed from: e */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public static ci2 m4925e(nl4 nl4Var) {
+        char c;
+        int i;
+        int i2;
+        int i3;
+        int i4;
+        int i5;
+        int i6;
+        int parseInt;
+        int parseInt2;
+        int i7;
+        int i8;
+        int i9;
+        int i10;
+        int i11;
+        int i12;
+        int i13;
+        int i14;
+        int i15;
+        char c2;
+        char c3;
+        Integer num;
+        char c4;
+        Integer num2 = 1024;
+        Integer valueOf = Integer.valueOf(TLObject.FLAG_12);
+        String str = nl4Var.f47412l;
+        String str2 = nl4Var.f47412l;
+        if (str == null) {
+            return null;
+        }
+        String[] split = str.split("\\.");
+        boolean equals = "video/dolby-vision".equals(nl4Var.f47420t);
+        ci2 ci2Var = ci2.f8542d;
+        char c5 = 3;
+        if (equals) {
+            if (split.length < 3) {
+                tc1.m27711t("Ignoring malformed Dolby Vision codec string: ", str2, "CodecSpecificDataUtil");
+                return null;
+            }
+            Matcher matcher = f12125c.matcher(split[1]);
+            if (!matcher.matches()) {
+                tc1.m27711t("Ignoring malformed Dolby Vision codec string: ", str2, "CodecSpecificDataUtil");
+                return null;
+            }
+            String group = matcher.group(1);
+            group.getClass();
+            switch (group.hashCode()) {
+                case 1536:
+                    if (group.equals("00")) {
+                        c3 = 0;
+                        break;
+                    }
+                    c3 = 65535;
+                    break;
+                case 1537:
+                    if (group.equals("01")) {
+                        c3 = 1;
+                        break;
+                    }
+                    c3 = 65535;
+                    break;
+                case 1538:
+                    if (group.equals("02")) {
+                        c3 = 2;
+                        break;
+                    }
+                    c3 = 65535;
+                    break;
+                case 1539:
+                    if (group.equals("03")) {
+                        c3 = 3;
+                        break;
+                    }
+                    c3 = 65535;
+                    break;
+                case 1540:
+                    if (group.equals("04")) {
+                        c3 = 4;
+                        break;
+                    }
+                    c3 = 65535;
+                    break;
+                case 1541:
+                    if (group.equals("05")) {
+                        c3 = 5;
+                        break;
+                    }
+                    c3 = 65535;
+                    break;
+                case 1542:
+                    if (group.equals("06")) {
+                        c3 = 6;
+                        break;
+                    }
+                    c3 = 65535;
+                    break;
+                case 1543:
+                    if (group.equals("07")) {
+                        c3 = 7;
+                        break;
+                    }
+                    c3 = 65535;
+                    break;
+                case 1544:
+                    if (group.equals("08")) {
+                        c3 = '\b';
+                        break;
+                    }
+                    c3 = 65535;
+                    break;
+                case 1545:
+                    if (group.equals("09")) {
+                        c3 = '\t';
+                        break;
+                    }
+                    c3 = 65535;
+                    break;
+                case 1567:
+                    if (group.equals("10")) {
+                        c3 = '\n';
+                        break;
+                    }
+                    c3 = 65535;
+                    break;
+                default:
+                    c3 = 65535;
+                    break;
+            }
+            switch (c3) {
+                case 0:
+                    num = 1;
+                    break;
+                case 1:
+                    num = 2;
+                    break;
+                case 2:
+                    num = 4;
+                    break;
+                case 3:
+                    num = 8;
+                    break;
+                case 4:
+                    num = 16;
+                    break;
+                case 5:
+                    num = 32;
+                    break;
+                case 6:
+                    num = 64;
+                    break;
+                case 7:
+                    num = 128;
+                    break;
+                case '\b':
+                    num = 256;
+                    break;
+                case '\t':
+                    num = 512;
+                    break;
+                case '\n':
+                    num = num2;
+                    break;
+                default:
+                    num = null;
+                    break;
+            }
+            if (num == null) {
+                y0g.m32563g("CodecSpecificDataUtil", "Unknown Dolby Vision profile string: ".concat(group));
+                return ci2Var;
+            }
+            String str3 = split[2];
+            str3.getClass();
+            switch (str3.hashCode()) {
+                case 1537:
+                    if (str3.equals("01")) {
+                        c4 = 0;
+                        break;
+                    }
+                    c4 = 65535;
+                    break;
+                case 1538:
+                    if (str3.equals("02")) {
+                        c4 = 1;
+                        break;
+                    }
+                    c4 = 65535;
+                    break;
+                case 1539:
+                    if (str3.equals("03")) {
+                        c4 = 2;
+                        break;
+                    }
+                    c4 = 65535;
+                    break;
+                case 1540:
+                    if (str3.equals("04")) {
+                        c4 = 3;
+                        break;
+                    }
+                    c4 = 65535;
+                    break;
+                case 1541:
+                    if (str3.equals("05")) {
+                        c4 = 4;
+                        break;
+                    }
+                    c4 = 65535;
+                    break;
+                case 1542:
+                    if (str3.equals("06")) {
+                        c4 = 5;
+                        break;
+                    }
+                    c4 = 65535;
+                    break;
+                case 1543:
+                    if (str3.equals("07")) {
+                        c4 = 6;
+                        break;
+                    }
+                    c4 = 65535;
+                    break;
+                case 1544:
+                    if (str3.equals("08")) {
+                        c4 = 7;
+                        break;
+                    }
+                    c4 = 65535;
+                    break;
+                case 1545:
+                    if (str3.equals("09")) {
+                        c4 = '\b';
+                        break;
+                    }
+                    c4 = 65535;
+                    break;
+                case 1567:
+                    if (str3.equals("10")) {
+                        c4 = '\t';
+                        break;
+                    }
+                    c4 = 65535;
+                    break;
+                case 1568:
+                    if (str3.equals("11")) {
+                        c4 = '\n';
+                        break;
+                    }
+                    c4 = 65535;
+                    break;
+                case 1569:
+                    if (str3.equals("12")) {
+                        c4 = 11;
+                        break;
+                    }
+                    c4 = 65535;
+                    break;
+                case 1570:
+                    if (str3.equals("13")) {
+                        c4 = '\f';
+                        break;
+                    }
+                    c4 = 65535;
+                    break;
+                default:
+                    c4 = 65535;
+                    break;
+            }
+            switch (c4) {
+                case 0:
+                    num2 = 1;
+                    break;
+                case 1:
+                    num2 = 2;
+                    break;
+                case 2:
+                    num2 = 4;
+                    break;
+                case 3:
+                    num2 = 8;
+                    break;
+                case 4:
+                    num2 = 16;
+                    break;
+                case 5:
+                    num2 = 32;
+                    break;
+                case 6:
+                    num2 = 64;
+                    break;
+                case 7:
+                    num2 = 128;
+                    break;
+                case '\b':
+                    num2 = 256;
+                    break;
+                case '\t':
+                    num2 = 512;
+                    break;
+                case '\n':
+                    break;
+                case 11:
+                    num2 = 2048;
+                    break;
+                case '\f':
+                    num2 = valueOf;
+                    break;
+                default:
+                    num2 = null;
+                    break;
+            }
+            if (num2 != null) {
+                return new ci2(num.intValue(), num2.intValue(), true);
+            }
+            y0g.m32563g("CodecSpecificDataUtil", "Unknown Dolby Vision level string: ".concat(str3));
+            return null;
+        }
+        String str4 = split[0];
+        str4.getClass();
+        switch (str4.hashCode()) {
+            case 2986313:
+                if (str4.equals("ac-4")) {
+                    c = 0;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 3001066:
+                if (str4.equals("apv1")) {
+                    c = 1;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 3004662:
+                if (str4.equals("av01")) {
+                    c = 2;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 3006243:
+                if (str4.equals("avc1")) {
+                    c = 3;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 3006244:
+                if (str4.equals("avc2")) {
+                    c = 4;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 3199032:
+                if (str4.equals("hev1")) {
+                    c = 5;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 3214780:
+                if (str4.equals("hvc1")) {
+                    c = 6;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 3224753:
+                if (str4.equals("iamf")) {
+                    c = 7;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 3356560:
+                if (str4.equals("mp4a")) {
+                    c = '\b';
+                    break;
+                }
+                c = 65535;
+                break;
+            case 3475740:
+                if (str4.equals("s263")) {
+                    c = '\t';
+                    break;
+                }
+                c = 65535;
+                break;
+            case 3624515:
+                if (str4.equals("vp09")) {
+                    c = '\n';
+                    break;
+                }
+                c = 65535;
+                break;
+            case 3631854:
+                if (str4.equals("vvc1")) {
+                    c = 11;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 3632040:
+                if (str4.equals("vvi1")) {
+                    c = '\f';
+                    break;
+                }
+                c = 65535;
+                break;
+            default:
+                c = 65535;
+                break;
+        }
+        switch (c) {
+            case 0:
+                int i16 = 8;
+                if (split.length != 4) {
+                    tc1.m27711t("Ignoring malformed AC-4 codec string: ", str2, "CodecSpecificDataUtil");
+                    break;
+                } else {
+                    try {
+                        int parseInt3 = Integer.parseInt(split[1]);
+                        int parseInt4 = Integer.parseInt(split[2]);
+                        int parseInt5 = Integer.parseInt(split[3]);
+                        if (parseInt3 == 0) {
+                            if (parseInt4 == 0) {
+                                i = xm7.f86698f4;
+                            }
+                            i = -1;
+                        } else if (parseInt3 != 1) {
+                            if (parseInt3 == 2) {
+                                if (parseInt4 == 1) {
+                                    i = 1026;
+                                } else if (parseInt4 == 2) {
+                                    i = 1028;
+                                }
+                            }
+                            i = -1;
+                        } else if (parseInt4 == 0) {
+                            i = 513;
+                        } else {
+                            if (parseInt4 == 1) {
+                                i = 514;
+                            }
+                            i = -1;
+                        }
+                        if (i != -1) {
+                            if (parseInt5 == 0) {
+                                i16 = 1;
+                            } else if (parseInt5 == 1) {
+                                i16 = 2;
+                            } else if (parseInt5 == 2) {
+                                i16 = 4;
+                            } else if (parseInt5 != 3) {
+                                i16 = parseInt5 != 4 ? -1 : 16;
+                            }
+                            if (i16 != -1) {
+                                break;
+                            } else {
+                                AbstractC0409hx.m11237r(parseInt5, "Unknown AC-4 level: ", "CodecSpecificDataUtil");
+                                break;
+                            }
+                        } else {
+                            y0g.m32563g("CodecSpecificDataUtil", "Unknown AC-4 profile: " + parseInt3 + "." + parseInt4);
+                            break;
+                        }
+                    } catch (NumberFormatException unused) {
+                        tc1.m27711t("Ignoring malformed AC-4 codec string: ", str2, "CodecSpecificDataUtil");
+                        return null;
+                    }
+                }
+            case 1:
+                if (split.length < 4) {
+                    tc1.m27711t("Ignoring malformed APV codec string: ", str2, "CodecSpecificDataUtil");
+                    break;
+                } else {
+                    try {
+                        int parseInt6 = Integer.parseInt(split[1].substring(4));
+                        int parseInt7 = Integer.parseInt(split[2].substring(4));
+                        int parseInt8 = Integer.parseInt(split[3].substring(4));
+                        if (parseInt6 != 33) {
+                            if (parseInt6 != 44) {
+                                AbstractC0409hx.m11237r(parseInt6, "Unrecognized APV profile: ", "CodecSpecificDataUtil");
+                                break;
+                            } else {
+                                i2 = 8192;
+                            }
+                        } else {
+                            i2 = 1;
+                        }
+                        switch (parseInt7) {
+                            case xm7.f86596R /* 30 */:
+                                if (parseInt8 == 0) {
+                                    i3 = xm7.f86698f4;
+                                    break;
+                                } else if (parseInt8 == 1) {
+                                    i3 = xm7.f86705g4;
+                                    break;
+                                } else if (parseInt8 == 2) {
+                                    i3 = xm7.f86717i4;
+                                    break;
+                                } else if (parseInt8 == 3) {
+                                    i3 = xm7.f86741m4;
+                                    break;
+                                } else {
+                                    AbstractC0409hx.m11237r(parseInt8, "Unrecognized APV band: ", "CodecSpecificDataUtil");
+                                    i3 = -1;
+                                    break;
+                                }
+                            case 33:
+                                if (parseInt8 == 0) {
+                                    i3 = 513;
+                                    break;
+                                } else if (parseInt8 == 1) {
+                                    i3 = 514;
+                                    break;
+                                } else if (parseInt8 == 2) {
+                                    i3 = 516;
+                                    break;
+                                } else if (parseInt8 == 3) {
+                                    i3 = 520;
+                                    break;
+                                } else {
+                                    AbstractC0409hx.m11237r(parseInt8, "Unrecognized APV band: ", "CodecSpecificDataUtil");
+                                    i3 = -1;
+                                    break;
+                                }
+                            case xm7.f86797v0 /* 60 */:
+                                if (parseInt8 == 0) {
+                                    i3 = 1025;
+                                    break;
+                                } else if (parseInt8 == 1) {
+                                    i3 = 1026;
+                                    break;
+                                } else if (parseInt8 == 2) {
+                                    i3 = 1028;
+                                    break;
+                                } else if (parseInt8 == 3) {
+                                    i3 = 1032;
+                                    break;
+                                } else {
+                                    AbstractC0409hx.m11237r(parseInt8, "Unrecognized APV band: ", "CodecSpecificDataUtil");
+                                    i3 = -1;
+                                    break;
+                                }
+                            case xm7.f86818y0 /* 63 */:
+                                if (parseInt8 == 0) {
+                                    i3 = 2049;
+                                    break;
+                                } else if (parseInt8 == 1) {
+                                    i3 = 2050;
+                                    break;
+                                } else if (parseInt8 == 2) {
+                                    i3 = 2052;
+                                    break;
+                                } else if (parseInt8 == 3) {
+                                    i3 = 2056;
+                                    break;
+                                } else {
+                                    AbstractC0409hx.m11237r(parseInt8, "Unrecognized APV band: ", "CodecSpecificDataUtil");
+                                    i3 = -1;
+                                    break;
+                                }
+                            case xm7.f86653Z0 /* 90 */:
+                                if (parseInt8 == 0) {
+                                    i3 = 4097;
+                                    break;
+                                } else if (parseInt8 == 1) {
+                                    i3 = 4098;
+                                    break;
+                                } else if (parseInt8 == 2) {
+                                    i3 = 4100;
+                                    break;
+                                } else if (parseInt8 == 3) {
+                                    i3 = 4104;
+                                    break;
+                                } else {
+                                    AbstractC0409hx.m11237r(parseInt8, "Unrecognized APV band: ", "CodecSpecificDataUtil");
+                                    i3 = -1;
+                                    break;
+                                }
+                            case xm7.f86674c1 /* 93 */:
+                                if (parseInt8 == 0) {
+                                    i3 = 8193;
+                                    break;
+                                } else if (parseInt8 == 1) {
+                                    i3 = 8194;
+                                    break;
+                                } else if (parseInt8 == 2) {
+                                    i3 = 8196;
+                                    break;
+                                } else if (parseInt8 == 3) {
+                                    i3 = 8200;
+                                    break;
+                                } else {
+                                    AbstractC0409hx.m11237r(parseInt8, "Unrecognized APV band: ", "CodecSpecificDataUtil");
+                                    i3 = -1;
+                                    break;
+                                }
+                            case xm7.f86500D1 /* 120 */:
+                                if (parseInt8 == 0) {
+                                    i3 = 16385;
+                                    break;
+                                } else if (parseInt8 == 1) {
+                                    i3 = 16386;
+                                    break;
+                                } else if (parseInt8 == 2) {
+                                    i3 = 16388;
+                                    break;
+                                } else if (parseInt8 == 3) {
+                                    i3 = 16392;
+                                    break;
+                                } else {
+                                    AbstractC0409hx.m11237r(parseInt8, "Unrecognized APV band: ", "CodecSpecificDataUtil");
+                                    i3 = -1;
+                                    break;
+                                }
+                            case 123:
+                                if (parseInt8 == 0) {
+                                    i3 = 32769;
+                                    break;
+                                } else if (parseInt8 == 1) {
+                                    i3 = 32770;
+                                    break;
+                                } else if (parseInt8 == 2) {
+                                    i3 = 32772;
+                                    break;
+                                } else if (parseInt8 == 3) {
+                                    i3 = 32776;
+                                    break;
+                                } else {
+                                    AbstractC0409hx.m11237r(parseInt8, "Unrecognized APV band: ", "CodecSpecificDataUtil");
+                                    i3 = -1;
+                                    break;
+                                }
+                            case xm7.f86689e2 /* 150 */:
+                                if (parseInt8 == 0) {
+                                    i3 = 65537;
+                                    break;
+                                } else if (parseInt8 == 1) {
+                                    i3 = 65538;
+                                    break;
+                                } else if (parseInt8 == 2) {
+                                    i3 = Action.TYPE_PAN;
+                                    break;
+                                } else if (parseInt8 == 3) {
+                                    i3 = 65544;
+                                    break;
+                                } else {
+                                    AbstractC0409hx.m11237r(parseInt8, "Unrecognized APV band: ", "CodecSpecificDataUtil");
+                                    i3 = -1;
+                                    break;
+                                }
+                            case xm7.f86709h2 /* 153 */:
+                                if (parseInt8 == 0) {
+                                    i3 = 131073;
+                                    break;
+                                } else if (parseInt8 == 1) {
+                                    i3 = 131074;
+                                    break;
+                                } else if (parseInt8 == 2) {
+                                    i3 = 131076;
+                                    break;
+                                } else if (parseInt8 == 3) {
+                                    i3 = 131080;
+                                    break;
+                                } else {
+                                    AbstractC0409hx.m11237r(parseInt8, "Unrecognized APV band: ", "CodecSpecificDataUtil");
+                                    i3 = -1;
+                                    break;
+                                }
+                            case xm7.f86536I2 /* 180 */:
+                                if (parseInt8 == 0) {
+                                    i3 = 262145;
+                                    break;
+                                } else if (parseInt8 == 1) {
+                                    i3 = 262146;
+                                    break;
+                                } else if (parseInt8 == 2) {
+                                    i3 = 262148;
+                                    break;
+                                } else if (parseInt8 == 3) {
+                                    i3 = 262152;
+                                    break;
+                                } else {
+                                    AbstractC0409hx.m11237r(parseInt8, "Unrecognized APV band: ", "CodecSpecificDataUtil");
+                                    i3 = -1;
+                                    break;
+                                }
+                            case xm7.f86557L2 /* 183 */:
+                                if (parseInt8 == 0) {
+                                    i3 = 524289;
+                                    break;
+                                } else if (parseInt8 == 1) {
+                                    i3 = 524290;
+                                    break;
+                                } else if (parseInt8 == 2) {
+                                    i3 = 524292;
+                                    break;
+                                } else if (parseInt8 == 3) {
+                                    i3 = 524296;
+                                    break;
+                                } else {
+                                    AbstractC0409hx.m11237r(parseInt8, "Unrecognized APV band: ", "CodecSpecificDataUtil");
+                                    i3 = -1;
+                                    break;
+                                }
+                            case xm7.f86740m3 /* 210 */:
+                                if (parseInt8 == 0) {
+                                    i3 = 1048577;
+                                    break;
+                                } else if (parseInt8 == 1) {
+                                    i3 = 1048578;
+                                    break;
+                                } else if (parseInt8 == 2) {
+                                    i3 = 1048580;
+                                    break;
+                                } else if (parseInt8 == 3) {
+                                    i3 = 1048584;
+                                    break;
+                                } else {
+                                    AbstractC0409hx.m11237r(parseInt8, "Unrecognized APV band: ", "CodecSpecificDataUtil");
+                                    i3 = -1;
+                                    break;
+                                }
+                            case xm7.f86758p3 /* 213 */:
+                                if (parseInt8 == 0) {
+                                    i3 = 2097153;
+                                    break;
+                                } else if (parseInt8 == 1) {
+                                    i3 = 2097154;
+                                    break;
+                                } else if (parseInt8 == 2) {
+                                    i3 = 2097156;
+                                    break;
+                                } else if (parseInt8 == 3) {
+                                    i3 = 2097160;
+                                    break;
+                                } else {
+                                    AbstractC0409hx.m11237r(parseInt8, "Unrecognized APV band: ", "CodecSpecificDataUtil");
+                                    i3 = -1;
+                                    break;
+                                }
+                            default:
+                                AbstractC0409hx.m11237r(parseInt7, "Unrecognized APV level index: ", "CodecSpecificDataUtil");
+                                i3 = -1;
+                                break;
+                        }
+                        if (i3 != -1) {
+                            break;
+                        }
+                    } catch (NumberFormatException e) {
+                        y0g.m32564h("CodecSpecificDataUtil", "Ignoring malformed APV codec string: " + str2, e);
+                        return null;
+                    }
+                }
+                break;
+            case 2:
+                oj2 oj2Var = nl4Var.f47387L;
+                if (split.length < 4) {
+                    tc1.m27711t("Ignoring malformed AV1 codec string: ", str2, "CodecSpecificDataUtil");
+                    break;
+                } else {
+                    try {
+                        int parseInt9 = Integer.parseInt(split[1]);
+                        int parseInt10 = Integer.parseInt(split[2].substring(0, 2));
+                        int parseInt11 = Integer.parseInt(split[3]);
+                        if (parseInt9 == 0) {
+                            int i17 = 8;
+                            if (parseInt11 == 8) {
+                                i4 = 1;
+                            } else if (parseInt11 != 10) {
+                                AbstractC0409hx.m11237r(parseInt11, "Unknown AV1 bit depth: ", "CodecSpecificDataUtil");
+                                break;
+                            } else {
+                                i4 = (oj2Var == null || !(oj2Var.f51004d != null || (i5 = oj2Var.f51003c) == 7 || i5 == 6)) ? 2 : TLObject.FLAG_12;
+                            }
+                            switch (parseInt10) {
+                                case 0:
+                                    i17 = 1;
+                                    break;
+                                case 1:
+                                    i17 = 2;
+                                    break;
+                                case 2:
+                                    i17 = 4;
+                                    break;
+                                case 3:
+                                    break;
+                                case 4:
+                                    i17 = 16;
+                                    break;
+                                case 5:
+                                    i17 = 32;
+                                    break;
+                                case 6:
+                                    i17 = 64;
+                                    break;
+                                case 7:
+                                    i17 = 128;
+                                    break;
+                                case 8:
+                                    i17 = 256;
+                                    break;
+                                case 9:
+                                    i17 = 512;
+                                    break;
+                                case 10:
+                                    i17 = 1024;
+                                    break;
+                                case 11:
+                                    i17 = 2048;
+                                    break;
+                                case 12:
+                                    i17 = TLObject.FLAG_12;
+                                    break;
+                                case 13:
+                                    i17 = 8192;
+                                    break;
+                                case 14:
+                                    i17 = 16384;
+                                    break;
+                                case 15:
+                                    i17 = 32768;
+                                    break;
+                                case 16:
+                                    i17 = 65536;
+                                    break;
+                                case 17:
+                                    i17 = 131072;
+                                    break;
+                                case 18:
+                                    i17 = 262144;
+                                    break;
+                                case 19:
+                                    i17 = TLObject.FLAG_19;
+                                    break;
+                                case 20:
+                                    i17 = TLObject.FLAG_20;
+                                    break;
+                                case 21:
+                                    i17 = TLObject.FLAG_21;
+                                    break;
+                                case 22:
+                                    i17 = TLObject.FLAG_22;
+                                    break;
+                                case 23:
+                                    i17 = TLObject.FLAG_23;
+                                    break;
+                                default:
+                                    i17 = -1;
+                                    break;
+                            }
+                            if (i17 != -1) {
+                                break;
+                            } else {
+                                AbstractC0409hx.m11237r(parseInt10, "Unknown AV1 level: ", "CodecSpecificDataUtil");
+                                break;
+                            }
+                        } else {
+                            AbstractC0409hx.m11237r(parseInt9, "Unknown AV1 profile: ", "CodecSpecificDataUtil");
+                            break;
+                        }
+                    } catch (NumberFormatException unused2) {
+                        tc1.m27711t("Ignoring malformed AV1 codec string: ", str2, "CodecSpecificDataUtil");
+                        return null;
+                    }
+                }
+            case 3:
+            case 4:
+                if (split.length < 2) {
+                    tc1.m27711t("Ignoring malformed AVC codec string: ", str2, "CodecSpecificDataUtil");
+                    break;
+                } else {
+                    try {
+                        if (split[1].length() != 6) {
+                            i6 = 16;
+                            if (split.length < 3) {
+                                y0g.m32563g("CodecSpecificDataUtil", "Ignoring malformed AVC codec string: " + str2);
+                                break;
+                            } else {
+                                parseInt = Integer.parseInt(split[1]);
+                                parseInt2 = Integer.parseInt(split[2]);
+                            }
+                        } else {
+                            i6 = 16;
+                            parseInt = Integer.parseInt(split[1].substring(0, 2), 16);
+                            parseInt2 = Integer.parseInt(split[1].substring(4), 16);
+                        }
+                        int i18 = parseInt != 66 ? parseInt != 77 ? parseInt != 88 ? parseInt != 100 ? parseInt != 110 ? parseInt != 122 ? parseInt != 244 ? -1 : 64 : 32 : i6 : 8 : 4 : 2 : 1;
+                        if (i18 != -1) {
+                            switch (parseInt2) {
+                                case 10:
+                                    i6 = 1;
+                                    i7 = -1;
+                                    break;
+                                case 11:
+                                    i7 = -1;
+                                    i6 = 4;
+                                    break;
+                                case 12:
+                                    i7 = -1;
+                                    i6 = 8;
+                                    break;
+                                case 13:
+                                    i7 = -1;
+                                    break;
+                                default:
+                                    switch (parseInt2) {
+                                        case 20:
+                                            i7 = -1;
+                                            i6 = 32;
+                                            break;
+                                        case 21:
+                                            i7 = -1;
+                                            i6 = 64;
+                                            break;
+                                        case 22:
+                                            i7 = -1;
+                                            i6 = 128;
+                                            break;
+                                        default:
+                                            switch (parseInt2) {
+                                                case xm7.f86596R /* 30 */:
+                                                    i7 = -1;
+                                                    i6 = 256;
+                                                    break;
+                                                case 31:
+                                                    i7 = -1;
+                                                    i6 = 512;
+                                                    break;
+                                                case 32:
+                                                    i7 = -1;
+                                                    i6 = 1024;
+                                                    break;
+                                                default:
+                                                    switch (parseInt2) {
+                                                        case 40:
+                                                            i7 = -1;
+                                                            i6 = 2048;
+                                                            break;
+                                                        case 41:
+                                                            i7 = -1;
+                                                            i6 = TLObject.FLAG_12;
+                                                            break;
+                                                        case 42:
+                                                            i6 = 8192;
+                                                            i7 = -1;
+                                                            break;
+                                                        default:
+                                                            switch (parseInt2) {
+                                                                case 50:
+                                                                    i6 = 16384;
+                                                                    i7 = -1;
+                                                                    break;
+                                                                case xm7.f86737m0 /* 51 */:
+                                                                    i6 = 32768;
+                                                                    i7 = -1;
+                                                                    break;
+                                                                case xm7.f86743n0 /* 52 */:
+                                                                    i6 = 65536;
+                                                                    i7 = -1;
+                                                                    break;
+                                                                default:
+                                                                    i7 = -1;
+                                                                    i6 = -1;
+                                                                    break;
+                                                            }
+                                                    }
+                                            }
+                                    }
+                            }
+                            if (i6 != i7) {
+                                break;
+                            } else {
+                                AbstractC0409hx.m11237r(parseInt2, "Unknown AVC level: ", "CodecSpecificDataUtil");
+                                break;
+                            }
+                        } else {
+                            AbstractC0409hx.m11237r(parseInt, "Unknown AVC profile: ", "CodecSpecificDataUtil");
+                            break;
+                        }
+                    } catch (NumberFormatException unused3) {
+                        tc1.m27711t("Ignoring malformed AVC codec string: ", str2, "CodecSpecificDataUtil");
+                        return null;
+                    }
+                }
+            case 7:
+                if (split.length < 4) {
+                    tc1.m27711t("Ignoring malformed IAMF codec string: ", str2, "CodecSpecificDataUtil");
+                    break;
+                } else {
+                    try {
+                        int parseInt12 = Integer.parseInt(split[1]);
+                        String str5 = split[3];
+                        str5.getClass();
+                        switch (str5.hashCode()) {
+                            case 2464863:
+                                if (str5.equals("Opus")) {
+                                    c5 = 0;
+                                    break;
+                                }
+                                c5 = 65535;
+                                break;
+                            case 3114792:
+                                if (str5.equals("fLaC")) {
+                                    c5 = 1;
+                                    break;
+                                }
+                                c5 = 65535;
+                                break;
+                            case 3238865:
+                                if (str5.equals("ipcm")) {
+                                    c5 = 2;
+                                    break;
+                                }
+                                c5 = 65535;
+                                break;
+                            case 3356560:
+                                break;
+                            default:
+                                c5 = 65535;
+                                break;
+                        }
+                        switch (c5) {
+                            case 0:
+                                if (parseInt12 == 0) {
+                                    i8 = R.attr.label;
+                                    break;
+                                } else if (parseInt12 == 1) {
+                                    i8 = R.id.checkbox;
+                                    break;
+                                } else if (parseInt12 == 2) {
+                                    i8 = R.string.copy;
+                                    break;
+                                } else {
+                                    AbstractC0409hx.m11237r(parseInt12, "Unrecognized IAMF Opus profile: ", "CodecSpecificDataUtil");
+                                    i8 = -1;
+                                    break;
+                                }
+                            case 1:
+                                if (parseInt12 == 0) {
+                                    i8 = R.attr.manageSpaceActivity;
+                                    break;
+                                } else if (parseInt12 == 1) {
+                                    i8 = R.id.empty;
+                                    break;
+                                } else if (parseInt12 == 2) {
+                                    i8 = R.string.defaultVoiceMailAlphaTag;
+                                    break;
+                                } else {
+                                    AbstractC0409hx.m11237r(parseInt12, "Unrecognized IAMF FLAC profile: ", "CodecSpecificDataUtil");
+                                    i8 = -1;
+                                    break;
+                                }
+                            case 2:
+                                if (parseInt12 == 0) {
+                                    i8 = R.attr.writePermission;
+                                    break;
+                                } else if (parseInt12 == 1) {
+                                    i8 = R.id.icon2;
+                                    break;
+                                } else if (parseInt12 == 2) {
+                                    i8 = R.string.httpErrorUnsupportedScheme;
+                                    break;
+                                } else {
+                                    AbstractC0409hx.m11237r(parseInt12, "Unrecognized IAMF PCM profile: ", "CodecSpecificDataUtil");
+                                    i8 = -1;
+                                    break;
+                                }
+                            case 3:
+                                if (parseInt12 == 0) {
+                                    i8 = R.attr.icon;
+                                    break;
+                                } else if (parseInt12 == 1) {
+                                    i8 = R.id.content;
+                                    break;
+                                } else if (parseInt12 == 2) {
+                                    i8 = R.string.copyUrl;
+                                    break;
+                                } else {
+                                    AbstractC0409hx.m11237r(parseInt12, "Unrecognized IAMF AAC profile: ", "CodecSpecificDataUtil");
+                                    i8 = -1;
+                                    break;
+                                }
+                            default:
+                                y0g.m32563g("CodecSpecificDataUtil", "Unrecognized codec identifier for IAMF auxiliary profile: ".concat(str5));
+                                i8 = -1;
+                                break;
+                        }
+                        if (i8 != -1) {
+                            break;
+                        }
+                    } catch (NumberFormatException e2) {
+                        y0g.m32564h("CodecSpecificDataUtil", "Ignoring malformed primary profile in IAMF codec string: " + split[1], e2);
+                        return null;
+                    }
+                }
+                break;
+            case '\b':
+                if (split.length == 3) {
+                    try {
+                        if ("audio/mp4a-latm".equals(zd7.m34031e(Integer.parseInt(split[1], 16)))) {
+                            int parseInt13 = Integer.parseInt(split[2]);
+                            int i19 = 17;
+                            if (parseInt13 != 17) {
+                                if (parseInt13 != 20) {
+                                    i19 = 23;
+                                    if (parseInt13 != 23) {
+                                        i19 = 29;
+                                        if (parseInt13 != 29) {
+                                            i19 = 39;
+                                            if (parseInt13 != 39) {
+                                                i19 = 42;
+                                                if (parseInt13 != 42) {
+                                                    switch (parseInt13) {
+                                                        case 1:
+                                                            i19 = 1;
+                                                            break;
+                                                        case 2:
+                                                            i9 = -1;
+                                                            i19 = 2;
+                                                            break;
+                                                        case 3:
+                                                            i19 = 3;
+                                                            break;
+                                                        case 4:
+                                                            i9 = -1;
+                                                            i19 = 4;
+                                                            break;
+                                                        case 5:
+                                                            i19 = 5;
+                                                            break;
+                                                        case 6:
+                                                            i9 = -1;
+                                                            i19 = 6;
+                                                            break;
+                                                        default:
+                                                            i9 = -1;
+                                                            i19 = -1;
+                                                            break;
+                                                    }
+                                                    if (i19 == i9) {
+                                                        break;
+                                                    } else {
+                                                        y0g.m32563g("CodecSpecificDataUtil", "Unrecognized MP4A profile: " + i19);
+                                                        break;
+                                                    }
+                                                }
                                             }
                                         }
                                     }
-                                }
-                            }
-                        }
-                    }
-                    i5 = i7;
-                }
-                this.f12805f = i5;
-                return i;
-            }
-        }
-        return (int) m5683D();
-    }
-
-    /* JADX WARN: Code restructure failed: missing block: B:40:0x00ad, code lost:
-    
-        if (r3[r2] < 0) goto L39;
-     */
-    /* renamed from: C */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final long m5682C() {
-        long j;
-        long j2;
-        long j3;
-        long j4;
-        int i;
-        int i2 = this.f12805f;
-        int i3 = this.f12803d;
-        if (i3 != i2) {
-            int i4 = i2 + 1;
-            byte[] bArr = this.f12802c;
-            byte b = bArr[i2];
-            if (b >= 0) {
-                this.f12805f = i4;
-                return b;
-            }
-            if (i3 - i4 >= 9) {
-                int i5 = i2 + 2;
-                int i6 = b ^ (bArr[i4] << 7);
-                if (i6 >= 0) {
-                    int i7 = i2 + 3;
-                    int i8 = i6 ^ (bArr[i5] << 14);
-                    if (i8 >= 0) {
-                        j4 = i8 ^ 16256;
-                    } else {
-                        i5 = i2 + 4;
-                        int i9 = i8 ^ (bArr[i7] << 21);
-                        if (i9 < 0) {
-                            i = i9 ^ (-2080896);
-                        } else {
-                            i7 = i2 + 5;
-                            long j5 = i9 ^ (bArr[i5] << 28);
-                            if (j5 < 0) {
-                                i5 = i2 + 6;
-                                long j6 = j5 ^ (bArr[i7] << 35);
-                                if (j6 < 0) {
-                                    j2 = -34093383808L;
                                 } else {
-                                    i7 = i2 + 7;
-                                    j5 = j6 ^ (bArr[i5] << 42);
-                                    if (j5 >= 0) {
-                                        j3 = 4363953127296L;
-                                    } else {
-                                        i5 = i2 + 8;
-                                        j6 = j5 ^ (bArr[i7] << 49);
-                                        if (j6 >= 0) {
-                                            long j7 = (j6 ^ (bArr[i5] << 56)) ^ 71499008037633920L;
-                                            i5 = j7 < 0 ? i2 + 10 : i2 + 9;
-                                            j = j7;
-                                            this.f12805f = i5;
-                                            return j;
-                                        }
-                                        j2 = -558586000294016L;
-                                    }
+                                    i19 = 20;
                                 }
-                                j = j2 ^ j6;
-                                this.f12805f = i5;
-                                return j;
                             }
-                            j3 = 266354560;
-                            j4 = j3 ^ j5;
+                            i9 = -1;
+                            if (i19 == i9) {
+                            }
                         }
+                    } catch (NumberFormatException unused4) {
+                        tc1.m27711t("Ignoring malformed MP4A codec string: ", str2, "CodecSpecificDataUtil");
+                        break;
                     }
-                    i5 = i7;
-                    j = j4;
-                    this.f12805f = i5;
-                    return j;
+                } else {
+                    tc1.m27711t("Ignoring malformed MP4A codec string: ", str2, "CodecSpecificDataUtil");
+                    break;
                 }
-                i = i6 ^ (-128);
-                j = i;
-                this.f12805f = i5;
-                return j;
-            }
+                break;
+            case '\t':
+                if (split.length < 3) {
+                    tc1.m27711t("Ignoring malformed H263 codec string: ", str2, "CodecSpecificDataUtil");
+                    break;
+                } else {
+                    try {
+                        int parseInt14 = Integer.parseInt(split[1]);
+                        int parseInt15 = Integer.parseInt(split[2]);
+                        switch (parseInt14) {
+                            case 0:
+                                i10 = 1;
+                                break;
+                            case 1:
+                                i10 = 2;
+                                break;
+                            case 2:
+                                i10 = 4;
+                                break;
+                            case 3:
+                                i10 = 8;
+                                break;
+                            case 4:
+                                i10 = 16;
+                                break;
+                            case 5:
+                                i10 = 32;
+                                break;
+                            case 6:
+                                i10 = 64;
+                                break;
+                            case 7:
+                                i10 = 128;
+                                break;
+                            case 8:
+                                i10 = 256;
+                                break;
+                            default:
+                                i10 = -1;
+                                break;
+                        }
+                        if (i10 != -1) {
+                            if (parseInt15 == 10) {
+                                i11 = 1;
+                                i12 = -1;
+                            } else if (parseInt15 == 20) {
+                                i12 = -1;
+                                i11 = 2;
+                            } else if (parseInt15 == 30) {
+                                i12 = -1;
+                                i11 = 4;
+                            } else if (parseInt15 == 40) {
+                                i12 = -1;
+                                i11 = 8;
+                            } else if (parseInt15 == 45) {
+                                i12 = -1;
+                                i11 = 16;
+                            } else if (parseInt15 == 50) {
+                                i12 = -1;
+                                i11 = 32;
+                            } else if (parseInt15 != 60) {
+                                i12 = -1;
+                                i11 = parseInt15 != 70 ? -1 : 128;
+                            } else {
+                                i12 = -1;
+                                i11 = 64;
+                            }
+                            if (i11 != i12) {
+                                break;
+                            } else {
+                                AbstractC0409hx.m11237r(parseInt15, "Unknown H263 level: ", "CodecSpecificDataUtil");
+                                break;
+                            }
+                        } else {
+                            AbstractC0409hx.m11237r(parseInt14, "Unknown H263 profile: ", "CodecSpecificDataUtil");
+                            break;
+                        }
+                    } catch (NumberFormatException unused5) {
+                        tc1.m27711t("Ignoring malformed H263 codec string: ", str2, "CodecSpecificDataUtil");
+                        return null;
+                    }
+                }
+            case '\n':
+                if (split.length < 3) {
+                    tc1.m27711t("Ignoring malformed VP9 codec string: ", str2, "CodecSpecificDataUtil");
+                    break;
+                } else {
+                    try {
+                        int parseInt16 = Integer.parseInt(split[1]);
+                        int parseInt17 = Integer.parseInt(split[2]);
+                        int i20 = parseInt16 != 0 ? parseInt16 != 1 ? parseInt16 != 2 ? parseInt16 != 3 ? -1 : 8 : 4 : 2 : 1;
+                        if (i20 == -1) {
+                            AbstractC0409hx.m11237r(parseInt16, "Unknown VP9 profile: ", "CodecSpecificDataUtil");
+                            break;
+                        } else {
+                            if (parseInt17 != 10) {
+                                if (parseInt17 == 11) {
+                                    i14 = -1;
+                                    i13 = 2;
+                                } else if (parseInt17 == 20) {
+                                    i14 = -1;
+                                    i13 = 4;
+                                } else if (parseInt17 == 21) {
+                                    i14 = -1;
+                                    i13 = 8;
+                                } else if (parseInt17 == 30) {
+                                    i14 = -1;
+                                    i13 = 16;
+                                } else if (parseInt17 == 31) {
+                                    i14 = -1;
+                                    i13 = 32;
+                                } else if (parseInt17 == 40) {
+                                    i14 = -1;
+                                    i13 = 64;
+                                } else if (parseInt17 == 41) {
+                                    i14 = -1;
+                                    i13 = 128;
+                                } else if (parseInt17 == 50) {
+                                    i14 = -1;
+                                    i13 = 256;
+                                } else if (parseInt17 != 51) {
+                                    switch (parseInt17) {
+                                        case xm7.f86797v0 /* 60 */:
+                                            i14 = -1;
+                                            i13 = 2048;
+                                            break;
+                                        case xm7.f86804w0 /* 61 */:
+                                            i14 = -1;
+                                            i13 = TLObject.FLAG_12;
+                                            break;
+                                        case xm7.f86811x0 /* 62 */:
+                                            i13 = 8192;
+                                            break;
+                                        default:
+                                            i14 = -1;
+                                            i13 = -1;
+                                            break;
+                                    }
+                                } else {
+                                    i14 = -1;
+                                    i13 = 512;
+                                }
+                                if (i13 == i14) {
+                                    break;
+                                } else {
+                                    AbstractC0409hx.m11237r(parseInt17, "Unknown VP9 level: ", "CodecSpecificDataUtil");
+                                    break;
+                                }
+                            } else {
+                                i13 = 1;
+                            }
+                            i14 = -1;
+                            if (i13 == i14) {
+                            }
+                        }
+                    } catch (NumberFormatException unused6) {
+                        tc1.m27711t("Ignoring malformed VP9 codec string: ", str2, "CodecSpecificDataUtil");
+                        return null;
+                    }
+                }
+            case 11:
+            case '\f':
+                oj2 oj2Var2 = nl4Var.f47387L;
+                if (split.length < 3) {
+                    tc1.m27711t("Ignoring malformed VVC codec string: ", str2, "CodecSpecificDataUtil");
+                    break;
+                } else {
+                    try {
+                        int parseInt18 = Integer.parseInt(split[1]);
+                        if (parseInt18 != 1) {
+                            if (parseInt18 != 65) {
+                                y0g.m32563g("CodecSpecificDataUtil", "Unknown VVC profile IDC: " + split[1]);
+                                break;
+                            } else {
+                                i15 = 4;
+                            }
+                        } else {
+                            if (oj2Var2 != null) {
+                                if (oj2Var2.f51003c == 6) {
+                                    i15 = TLObject.FLAG_12;
+                                } else if (oj2Var2.f51005e == 8) {
+                                    i15 = 1;
+                                }
+                            }
+                            i15 = 2;
+                        }
+                        String str6 = split[2];
+                        str6.getClass();
+                        switch (str6.hashCode()) {
+                            case 70918:
+                                if (str6.equals("H64")) {
+                                    c2 = 0;
+                                    break;
+                                }
+                                c2 = 65535;
+                                break;
+                            case 70921:
+                                if (str6.equals("H67")) {
+                                    c2 = 1;
+                                    break;
+                                }
+                                c2 = 65535;
+                                break;
+                            case 70976:
+                                if (str6.equals("H80")) {
+                                    c2 = 2;
+                                    break;
+                                }
+                                c2 = 65535;
+                                break;
+                            case 70979:
+                                break;
+                            case 70982:
+                                if (str6.equals("H86")) {
+                                    c2 = 4;
+                                    break;
+                                }
+                                c2 = 65535;
+                                break;
+                            case 71013:
+                                if (str6.equals("H96")) {
+                                    c2 = 5;
+                                    break;
+                                }
+                                c2 = 65535;
+                                break;
+                            case 74609:
+                                if (str6.equals("L16")) {
+                                    c2 = 6;
+                                    break;
+                                }
+                                c2 = 65535;
+                                break;
+                            case 74667:
+                                if (str6.equals("L32")) {
+                                    c2 = 7;
+                                    break;
+                                }
+                                c2 = 65535;
+                                break;
+                            case 74670:
+                                if (str6.equals("L35")) {
+                                    c2 = '\b';
+                                    break;
+                                }
+                                c2 = 65535;
+                                break;
+                            case 74704:
+                                if (str6.equals("L48")) {
+                                    c2 = '\t';
+                                    break;
+                                }
+                                c2 = 65535;
+                                break;
+                            case 74728:
+                                if (str6.equals("L51")) {
+                                    c2 = '\n';
+                                    break;
+                                }
+                                c2 = 65535;
+                                break;
+                            case 74762:
+                                if (str6.equals("L64")) {
+                                    c2 = 11;
+                                    break;
+                                }
+                                c2 = 65535;
+                                break;
+                            case 74765:
+                                if (str6.equals("L67")) {
+                                    c2 = '\f';
+                                    break;
+                                }
+                                c2 = 65535;
+                                break;
+                            case 74820:
+                                if (str6.equals("L80")) {
+                                    c5 = '\r';
+                                    c2 = c5;
+                                    break;
+                                }
+                                c2 = 65535;
+                                break;
+                            case 74823:
+                                if (str6.equals("L83")) {
+                                    c5 = 14;
+                                    c2 = c5;
+                                    break;
+                                }
+                                c2 = 65535;
+                                break;
+                            case 74826:
+                                if (str6.equals("L86")) {
+                                    c5 = 15;
+                                    c2 = c5;
+                                    break;
+                                }
+                                c2 = 65535;
+                                break;
+                            case 74857:
+                                if (str6.equals("L96")) {
+                                    c2 = 16;
+                                    break;
+                                }
+                                c2 = 65535;
+                                break;
+                            case 2193610:
+                                if (str6.equals("H112")) {
+                                    c5 = 17;
+                                    c2 = c5;
+                                    break;
+                                }
+                                c2 = 65535;
+                                break;
+                            case 2193647:
+                                if (str6.equals("H128")) {
+                                    c5 = 18;
+                                    c2 = c5;
+                                    break;
+                                }
+                                c2 = 65535;
+                                break;
+                            case 2193705:
+                                if (str6.equals("H144")) {
+                                    c5 = 19;
+                                    c2 = c5;
+                                    break;
+                                }
+                                c2 = 65535;
+                                break;
+                            case 2312774:
+                                if (str6.equals("L112")) {
+                                    c2 = 20;
+                                    break;
+                                }
+                                c2 = 65535;
+                                break;
+                            case 2312811:
+                                if (str6.equals("L128")) {
+                                    c5 = 21;
+                                    c2 = c5;
+                                    break;
+                                }
+                                c2 = 65535;
+                                break;
+                            case 2312869:
+                                if (str6.equals("L144")) {
+                                    c5 = 22;
+                                    c2 = c5;
+                                    break;
+                                }
+                                c2 = 65535;
+                                break;
+                            default:
+                                c2 = 65535;
+                                break;
+                        }
+                        switch (c2) {
+                            case 0:
+                                num2 = 64;
+                                break;
+                            case 1:
+                                num2 = 256;
+                                break;
+                            case 2:
+                                break;
+                            case 3:
+                                num2 = valueOf;
+                                break;
+                            case 4:
+                                num2 = Integer.valueOf(TLObject.FLAG_14);
+                                break;
+                            case 5:
+                                num2 = 65536;
+                                break;
+                            case 6:
+                                num2 = 1;
+                                break;
+                            case 7:
+                                num2 = 2;
+                                break;
+                            case '\b':
+                                num2 = 4;
+                                break;
+                            case '\t':
+                                num2 = 8;
+                                break;
+                            case '\n':
+                                num2 = 16;
+                                break;
+                            case 11:
+                                num2 = 32;
+                                break;
+                            case '\f':
+                                num2 = 128;
+                                break;
+                            case '\r':
+                                num2 = 512;
+                                break;
+                            case 14:
+                                num2 = 2048;
+                                break;
+                            case 15:
+                                num2 = Integer.valueOf(TLObject.FLAG_13);
+                                break;
+                            case 16:
+                                num2 = 32768;
+                                break;
+                            case 17:
+                                num2 = 262144;
+                                break;
+                            case 18:
+                                num2 = Integer.valueOf(TLObject.FLAG_20);
+                                break;
+                            case 19:
+                                num2 = Integer.valueOf(TLObject.FLAG_22);
+                                break;
+                            case 20:
+                                num2 = 131072;
+                                break;
+                            case 21:
+                                num2 = Integer.valueOf(TLObject.FLAG_19);
+                                break;
+                            case 22:
+                                num2 = Integer.valueOf(TLObject.FLAG_21);
+                                break;
+                            default:
+                                num2 = null;
+                                break;
+                        }
+                        if (num2 != null) {
+                            break;
+                        } else {
+                            y0g.m32563g("CodecSpecificDataUtil", "Unknown VVC level string: ".concat(str6));
+                            break;
+                        }
+                    } catch (NumberFormatException unused7) {
+                        tc1.m27711t("Ignoring malformed VVC codec string: ", str2, "CodecSpecificDataUtil");
+                        return null;
+                    }
+                }
         }
-        return m5683D();
+        return null;
+        return null;
     }
 
-    /* renamed from: D */
-    public final long m5683D() {
-        long j = 0;
-        for (int i = 0; i < 64; i += 7) {
-            int i2 = this.f12805f;
-            if (i2 == this.f12803d) {
-                throw jo5.m13456e();
-            }
-            this.f12805f = i2 + 1;
-            j |= (r3 & Byte.MAX_VALUE) << i;
-            if ((this.f12802c[i2] & 128) == 0) {
-                return j;
-            }
-        }
-        throw jo5.m13454c();
-    }
-
-    /* renamed from: E */
-    public final void m5684E() {
-        int i = this.f12803d + this.f12804e;
-        this.f12803d = i;
-        int i2 = i - this.f12806g;
-        int i3 = this.f12808i;
-        if (i2 <= i3) {
-            this.f12804e = 0;
-            return;
-        }
-        int i4 = i2 - i3;
-        this.f12804e = i4;
-        this.f12803d = i - i4;
-    }
-
-    /* renamed from: F */
-    public final void m5685F(int i) {
-        if (i < 0) {
-            throw jo5.m13455d();
-        }
-        int i2 = this.f12803d;
-        int i3 = this.f12805f;
-        if (i > i2 - i3) {
-            throw jo5.m13456e();
-        }
-        this.f12805f = i3 + i;
-    }
-
-    @Override // p000.fi2
-    /* renamed from: a */
-    public final void mo5686a(int i) {
-        if (this.f12807h != i) {
-            throw new jo5("Protocol message end-group tag did not match expected tag.");
-        }
-    }
-
-    @Override // p000.fi2
-    /* renamed from: b */
-    public final int mo5687b() {
-        return this.f12805f - this.f12806g;
-    }
-
-    @Override // p000.fi2
-    /* renamed from: c */
-    public final boolean mo5688c() {
-        return this.f12805f == this.f12803d;
-    }
-
-    @Override // p000.fi2
-    /* renamed from: d */
-    public final void mo5689d(int i) {
-        this.f12808i = i;
-        m5684E();
-    }
-
-    @Override // p000.fi2
-    /* renamed from: e */
-    public final int mo5690e(int i) {
-        if (i < 0) {
-            throw jo5.m13455d();
-        }
-        int mo5687b = mo5687b() + i;
-        if (mo5687b < 0) {
-            throw new jo5("Failed to parse the message.");
-        }
-        int i2 = this.f12808i;
-        if (mo5687b > i2) {
-            throw jo5.m13456e();
-        }
-        this.f12808i = mo5687b;
-        m5684E();
-        return i2;
-    }
-
-    @Override // p000.fi2
     /* renamed from: f */
-    public final boolean mo5691f() {
-        return m5682C() != 0;
-    }
-
-    @Override // p000.fi2
-    /* renamed from: g */
-    public final l21 mo5692g() {
-        byte[] bArr;
-        int m5681B = m5681B();
-        byte[] bArr2 = this.f12802c;
-        if (m5681B > 0) {
-            int i = this.f12803d;
-            int i2 = this.f12805f;
-            if (m5681B <= i - i2) {
-                l21 m14576j = l21.m14576j(i2, m5681B, bArr2);
-                this.f12805f += m5681B;
-                return m14576j;
-            }
-        }
-        if (m5681B == 0) {
-            return l21.f38269c;
-        }
-        if (m5681B > 0) {
-            int i3 = this.f12803d;
-            int i4 = this.f12805f;
-            if (m5681B > i3 - i4) {
-                throw jo5.m13456e();
-            }
-            int i5 = m5681B + i4;
-            this.f12805f = i5;
-            bArr = Arrays.copyOfRange(bArr2, i4, i5);
-        } else {
-            if (m5681B != 0) {
-                throw jo5.m13455d();
-            }
-            bArr = xn5.f84385b;
-        }
-        l21 l21Var = l21.f38269c;
-        return new l21(bArr);
-    }
-
-    @Override // p000.fi2
-    /* renamed from: h */
-    public final double mo5693h() {
-        return Double.longBitsToDouble(m5680A());
-    }
-
-    @Override // p000.fi2
-    /* renamed from: i */
-    public final int mo5694i() {
-        return m5681B();
-    }
-
-    @Override // p000.fi2
-    /* renamed from: j */
-    public final int mo5695j() {
-        return m5710z();
-    }
-
-    @Override // p000.fi2
-    /* renamed from: k */
-    public final long mo5696k() {
-        return m5680A();
-    }
-
-    @Override // p000.fi2
-    /* renamed from: l */
-    public final float mo5697l() {
-        return Float.intBitsToFloat(m5710z());
-    }
-
-    @Override // p000.fi2
-    /* renamed from: m */
-    public final int mo5698m() {
-        return m5681B();
-    }
-
-    @Override // p000.fi2
-    /* renamed from: n */
-    public final long mo5699n() {
-        return m5682C();
-    }
-
-    @Override // p000.fi2
-    /* renamed from: o */
-    public final int mo5700o() {
-        return m5710z();
-    }
-
-    @Override // p000.fi2
-    /* renamed from: p */
-    public final long mo5701p() {
-        return m5680A();
-    }
-
-    @Override // p000.fi2
-    /* renamed from: q */
-    public final int mo5702q() {
-        int m5681B = m5681B();
-        return (m5681B >>> 1) ^ (-(m5681B & 1));
-    }
-
-    @Override // p000.fi2
-    /* renamed from: r */
-    public final long mo5703r() {
-        long m5682C = m5682C();
-        return (m5682C >>> 1) ^ (-(m5682C & 1));
-    }
-
-    @Override // p000.fi2
-    /* renamed from: s */
-    public final String mo5704s() {
-        int m5681B = m5681B();
-        if (m5681B > 0) {
-            int i = this.f12803d;
-            int i2 = this.f12805f;
-            if (m5681B <= i - i2) {
-                String str = new String(this.f12802c, i2, m5681B, xn5.f84384a);
-                this.f12805f += m5681B;
-                return str;
-            }
-        }
-        if (m5681B == 0) {
-            return "";
-        }
-        if (m5681B < 0) {
-            throw jo5.m13455d();
-        }
-        throw jo5.m13456e();
-    }
-
-    @Override // p000.fi2
-    /* renamed from: t */
-    public final String mo5705t() {
-        int m5681B = m5681B();
-        if (m5681B > 0) {
-            int i = this.f12803d;
-            int i2 = this.f12805f;
-            if (m5681B <= i - i2) {
-                String m13078a = l8c.f38753a.m13078a(i2, m5681B, this.f12802c);
-                this.f12805f += m5681B;
-                return m13078a;
-            }
-        }
-        if (m5681B == 0) {
-            return "";
-        }
-        if (m5681B <= 0) {
-            throw jo5.m13455d();
-        }
-        throw jo5.m13456e();
-    }
-
-    @Override // p000.fi2
-    /* renamed from: u */
-    public final int mo5706u() {
-        if (mo5688c()) {
-            this.f12807h = 0;
-            return 0;
-        }
-        int m5681B = m5681B();
-        this.f12807h = m5681B;
-        if ((m5681B >>> 3) != 0) {
-            return m5681B;
-        }
-        throw new jo5("Protocol message contained an invalid tag (zero).");
-    }
-
-    @Override // p000.fi2
-    /* renamed from: v */
-    public final int mo5707v() {
-        return m5681B();
-    }
-
-    @Override // p000.fi2
-    /* renamed from: w */
-    public final long mo5708w() {
-        return m5682C();
-    }
-
-    @Override // p000.fi2
-    /* renamed from: x */
-    public final boolean mo5709x(int i) {
-        int i2 = i & 7;
-        int i3 = 0;
-        if (i2 != 0) {
-            if (i2 == 1) {
-                m5685F(8);
-                return true;
-            }
-            if (i2 == 2) {
-                m5685F(m5681B());
-                return true;
-            }
-            if (i2 == 3) {
-                m7592y();
-                mo5686a(((i >>> 3) << 3) | 4);
-                return true;
-            }
-            if (i2 == 4) {
-                return false;
-            }
-            if (i2 != 5) {
-                throw jo5.m13453b();
-            }
-            m5685F(4);
-            return true;
-        }
-        int i4 = this.f12803d - this.f12805f;
-        byte[] bArr = this.f12802c;
-        if (i4 >= 10) {
-            while (i3 < 10) {
-                int i5 = this.f12805f;
-                this.f12805f = i5 + 1;
-                if (bArr[i5] < 0) {
-                    i3++;
+    public static boolean m4926f(nl4 nl4Var) {
+        int i;
+        if (Objects.equals(nl4Var.f47420t, "application/x-itut-t35")) {
+            for (byte[] bArr : nl4Var.f47423w) {
+                int length = bArr.length;
+                byte[] bArr2 = f12126d;
+                if (length >= bArr2.length) {
+                    for (0; i < bArr2.length; i + 1) {
+                        i = bArr[i] == bArr2[i] ? i + 1 : 0;
+                    }
+                    return true;
                 }
             }
-            throw jo5.m13454c();
         }
-        while (i3 < 10) {
-            int i6 = this.f12805f;
-            if (i6 == this.f12803d) {
-                throw jo5.m13456e();
-            }
-            this.f12805f = i6 + 1;
-            if (bArr[i6] < 0) {
-                i3++;
-            }
-        }
-        throw jo5.m13454c();
-        return true;
-    }
-
-    /* renamed from: z */
-    public final int m5710z() {
-        int i = this.f12805f;
-        if (this.f12803d - i < 4) {
-            throw jo5.m13456e();
-        }
-        this.f12805f = i + 4;
-        byte[] bArr = this.f12802c;
-        return (bArr[i] & 255) | ((bArr[i + 1] & 255) << 8) | ((bArr[i + 2] & 255) << 16) | ((bArr[i + 3] & 255) << 24);
+        return false;
     }
 }

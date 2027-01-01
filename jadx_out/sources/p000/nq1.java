@@ -1,25 +1,41 @@
 package p000;
 
-import android.content.Context;
+import android.graphics.RectF;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public abstract class nq1 extends h49 implements v2b {
+public final /* synthetic */ class nq1 implements Runnable {
 
-    /* renamed from: g3 */
-    public final /* synthetic */ vr1 f46632g3;
+    /* renamed from: a */
+    public final /* synthetic */ byte f47806a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public nq1(vr1 vr1Var, Context context, tr1 tr1Var) {
-        super(context, tr1Var);
-        this.f46632g3 = vr1Var;
+    /* renamed from: b */
+    public final /* synthetic */ g92 f47807b;
+
+    /* renamed from: c */
+    public final /* synthetic */ RectF f47808c;
+
+    public /* synthetic */ nq1(g92 g92Var, RectF rectF, byte b) {
+        this.f47806a = b;
+        this.f47807b = g92Var;
+        this.f47808c = rectF;
     }
 
-    @Override // p000.v2b
-    /* renamed from: b */
-    public final void mo4026b(int[] iArr) {
-        vr1 vr1Var = this.f46632g3;
-        iArr[0] = ((int) vr1Var.f76983R9) - AbstractC1097nl.m16645M(4.0f);
-        iArr[1] = ug9.m26546f(3.0f, vr1Var.f76727A0.getPaddingBottom(), vr1Var.f76727A0.getMeasuredHeight());
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f47806a;
+        RectF rectF = this.f47808c;
+        g92 g92Var = this.f47807b;
+        switch (b) {
+            case 0:
+                AbstractC0361gm.m8914i3(new nq1(g92Var, rectF, (byte) 1), 400L);
+                break;
+            default:
+                if (g92Var.getScrimBlockBounds() == rectF) {
+                    g92Var.setScrimBlockBounds(null);
+                    break;
+                }
+                break;
+        }
     }
 }

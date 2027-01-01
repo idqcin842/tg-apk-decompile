@@ -1,43 +1,35 @@
 package p000;
 
-import java.util.Arrays;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class m5d implements InterfaceC0436io {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class m5d extends TLObject {
+    public ArrayList<kjb> chats;
+    public ArrayList<u6c> peers;
+    public ArrayList<ioc> users;
 
-    /* renamed from: c */
-    public static final m5d f41269c;
-
-    /* renamed from: a */
-    public final boolean f41270a;
-
-    /* renamed from: b */
-    public final String f41271b;
-
-    static {
-        ylc ylcVar = new ylc((byte) 6, false);
-        ylcVar.f87667b = Boolean.FALSE;
-        f41269c = new m5d(ylcVar);
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "phone.joinAsPeers";
     }
 
-    public m5d(ylc ylcVar) {
-        this.f41270a = ((Boolean) ylcVar.f87667b).booleanValue();
-        this.f41271b = (String) ylcVar.f87668c;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.peers = Vector.deserialize(inputSerializedData, new ax6((byte) 9), z);
+        this.chats = Vector.deserialize(inputSerializedData, new wod((byte) 24), z);
+        this.users = Vector.deserialize(inputSerializedData, new wod((byte) 17), z);
     }
 
-    public final boolean equals(Object obj) {
-        if (obj == this) {
-            return true;
-        }
-        if (!(obj instanceof m5d)) {
-            return false;
-        }
-        m5d m5dVar = (m5d) obj;
-        return aqe.m1694a(null, null) && this.f41270a == m5dVar.f41270a && aqe.m1694a(this.f41271b, m5dVar.f41271b);
-    }
-
-    public final int hashCode() {
-        return Arrays.hashCode(new Object[]{null, Boolean.valueOf(this.f41270a), this.f41271b});
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1343921601);
+        Vector.serialize(outputSerializedData, this.peers);
+        Vector.serialize(outputSerializedData, this.chats);
+        Vector.serialize(outputSerializedData, this.users);
     }
 }

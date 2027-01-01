@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/video/VideoAds$CloseDrawable;
 .super Landroid/graphics/drawable/Drawable;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -31,15 +31,15 @@
 
 .field private pausedTime:J
 
-.field private final showCrossAnimated:Lsm;
+.field private final showCrossAnimated:Lln;
 
-.field private final showTimerAnimated:Lsm;
+.field private final showTimerAnimated:Lln;
 
 .field private final startTime:J
 
-.field private final timer:Lsn;
+.field private final timer:Lno;
 
-.field private final timerScaleAnimated:Lsm;
+.field private final timerScaleAnimated:Lln;
 
 
 # direct methods
@@ -52,7 +52,7 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lsn;
+    new-instance v0, Lno;
 
     .line 5
     .line 6
@@ -62,12 +62,12 @@
     const/4 v2, 0x1
 
     .line 8
-    invoke-direct {v0, v1, v2, v2}, Lsn;-><init>(ZZZ)V
+    invoke-direct {v0, v1, v2, v2}, Lno;-><init>(ZZZ)V
 
     .line 9
     .line 10
     .line 11
-    iput-object v0, p0, Lorg/telegram/messenger/video/VideoAds$CloseDrawable;->timer:Lsn;
+    iput-object v0, p0, Lorg/telegram/messenger/video/VideoAds$CloseDrawable;->timer:Lno;
 
     .line 12
     .line 13
@@ -183,7 +183,7 @@
 
     .line 68
     .line 69
-    iput p3, v0, Lsn;->b:I
+    iput p3, v0, Lno;->b:I
 
     .line 70
     .line 71
@@ -191,7 +191,7 @@
 
     .line 72
     .line 73
-    invoke-static {p3}, Lnl;->M(F)I
+    invoke-static {p3}, Lgm;->M(F)I
 
     .line 74
     .line 75
@@ -202,7 +202,7 @@
     int-to-float p3, p3
 
     .line 78
-    invoke-virtual {v0, p3}, Lsn;->w(F)V
+    invoke-virtual {v0, p3}, Lno;->w(F)V
 
     .line 79
     .line 80
@@ -211,7 +211,7 @@
 
     .line 82
     .line 83
-    invoke-static {p3}, Lnl;->p1(Ljava/lang/String;)Landroid/graphics/Typeface;
+    invoke-static {p3}, Lgm;->r1(Ljava/lang/String;)Landroid/graphics/Typeface;
 
     .line 84
     .line 85
@@ -219,12 +219,12 @@
     move-result-object p3
 
     .line 87
-    invoke-virtual {v0, p3}, Lsn;->x(Landroid/graphics/Typeface;)V
+    invoke-virtual {v0, p3}, Lno;->x(Landroid/graphics/Typeface;)V
 
     .line 88
     .line 89
     .line 90
-    sget-object p3, Lnl;->q:Landroid/graphics/Point;
+    sget-object p3, Lgm;->q:Landroid/graphics/Point;
 
     .line 91
     .line 92
@@ -232,20 +232,20 @@
 
     .line 93
     .line 94
-    iput p3, v0, Lsn;->N:I
+    iput p3, v0, Lno;->N:I
 
     .line 95
     .line 96
-    invoke-virtual {v0, p2}, Lsn;->u(I)V
+    invoke-virtual {v0, p2}, Lno;->u(I)V
 
     .line 97
     .line 98
     .line 99
-    new-instance v1, Lsm;
+    new-instance v1, Lln;
 
     .line 100
     .line 101
-    sget-object v8, Ld03;->h:Ld03;
+    sget-object v8, Lb03;->h:Lb03;
 
     .line 102
     .line 103
@@ -263,7 +263,7 @@
     move-object v7, v8
 
     .line 109
-    invoke-direct/range {v1 .. v7}, Lsm;-><init>(Landroid/view/View;JJLandroid/view/animation/Interpolator;)V
+    invoke-direct/range {v1 .. v7}, Lln;-><init>(Landroid/view/View;JJLandroid/view/animation/Interpolator;)V
 
     .line 110
     .line 111
@@ -271,11 +271,11 @@
     move-object v3, v2
 
     .line 113
-    iput-object v1, p0, Lorg/telegram/messenger/video/VideoAds$CloseDrawable;->showCrossAnimated:Lsm;
+    iput-object v1, p0, Lorg/telegram/messenger/video/VideoAds$CloseDrawable;->showCrossAnimated:Lln;
 
     .line 114
     .line 115
-    new-instance v2, Lsm;
+    new-instance v2, Lln;
 
     .line 116
     .line 117
@@ -287,25 +287,25 @@
 
     .line 120
     .line 121
-    invoke-direct/range {v2 .. v8}, Lsm;-><init>(Landroid/view/View;JJLandroid/view/animation/Interpolator;)V
+    invoke-direct/range {v2 .. v8}, Lln;-><init>(Landroid/view/View;JJLandroid/view/animation/Interpolator;)V
 
     .line 122
     .line 123
     .line 124
-    iput-object v2, p0, Lorg/telegram/messenger/video/VideoAds$CloseDrawable;->showTimerAnimated:Lsm;
+    iput-object v2, p0, Lorg/telegram/messenger/video/VideoAds$CloseDrawable;->showTimerAnimated:Lln;
 
     .line 125
     .line 126
-    new-instance v2, Lsm;
+    new-instance v2, Lln;
 
     .line 127
     .line 128
-    invoke-direct/range {v2 .. v8}, Lsm;-><init>(Landroid/view/View;JJLandroid/view/animation/Interpolator;)V
+    invoke-direct/range {v2 .. v8}, Lln;-><init>(Landroid/view/View;JJLandroid/view/animation/Interpolator;)V
 
     .line 129
     .line 130
     .line 131
-    iput-object v2, p0, Lorg/telegram/messenger/video/VideoAds$CloseDrawable;->timerScaleAnimated:Lsm;
+    iput-object v2, p0, Lorg/telegram/messenger/video/VideoAds$CloseDrawable;->timerScaleAnimated:Lln;
 
     .line 132
     .line 133
@@ -453,11 +453,11 @@
 
     .line 60
     :goto_1
-    iget-object v3, p0, Lorg/telegram/messenger/video/VideoAds$CloseDrawable;->showTimerAnimated:Lsm;
+    iget-object v3, p0, Lorg/telegram/messenger/video/VideoAds$CloseDrawable;->showTimerAnimated:Lln;
 
     .line 61
     .line 62
-    invoke-virtual {v3, v2}, Lsm;->d(Z)F
+    invoke-virtual {v3, v2}, Lln;->e(Z)F
 
     .line 63
     .line 64
@@ -497,7 +497,7 @@
     move-result-object v2
 
     .line 82
-    iget-object v3, p0, Lorg/telegram/messenger/video/VideoAds$CloseDrawable;->timerScaleAnimated:Lsm;
+    iget-object v3, p0, Lorg/telegram/messenger/video/VideoAds$CloseDrawable;->timerScaleAnimated:Lln;
 
     .line 83
     .line 84
@@ -556,7 +556,7 @@
 
     .line 108
     :goto_2
-    invoke-virtual {v3, v9, v4}, Lsm;->e(ZF)F
+    invoke-virtual {v3, v9, v4}, Lln;->f(ZF)F
 
     .line 109
     .line 110
@@ -574,16 +574,16 @@
     .line 116
     .line 117
     .line 118
-    iget-object v3, p0, Lorg/telegram/messenger/video/VideoAds$CloseDrawable;->timer:Lsn;
+    iget-object v3, p0, Lorg/telegram/messenger/video/VideoAds$CloseDrawable;->timer:Lno;
 
     .line 119
     .line 120
-    invoke-virtual {v3, v2, v10, v10}, Lsn;->t(Ljava/lang/CharSequence;ZZ)V
+    invoke-virtual {v3, v2, v10, v10}, Lno;->t(Ljava/lang/CharSequence;ZZ)V
 
     .line 121
     .line 122
     .line 123
-    iget-object v2, p0, Lorg/telegram/messenger/video/VideoAds$CloseDrawable;->timer:Lsn;
+    iget-object v2, p0, Lorg/telegram/messenger/video/VideoAds$CloseDrawable;->timer:Lno;
 
     .line 124
     .line 125
@@ -603,12 +603,12 @@
 
     .line 132
     .line 133
-    invoke-virtual {v2, v3, v4, v5, v6}, Lsn;->o(FFFF)V
+    invoke-virtual {v2, v3, v4, v5, v6}, Lno;->o(FFFF)V
 
     .line 134
     .line 135
     .line 136
-    iget-object v2, p0, Lorg/telegram/messenger/video/VideoAds$CloseDrawable;->timer:Lsn;
+    iget-object v2, p0, Lorg/telegram/messenger/video/VideoAds$CloseDrawable;->timer:Lno;
 
     .line 137
     .line 138
@@ -625,11 +625,11 @@
     float-to-int v3, v3
 
     .line 143
-    iput v3, v2, Lsn;->C:I
+    iput v3, v2, Lno;->C:I
 
     .line 144
     .line 145
-    invoke-virtual {v2, p1}, Lsn;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {v2, p1}, Lno;->draw(Landroid/graphics/Canvas;)V
 
     .line 146
     .line 147
@@ -669,7 +669,7 @@
 
     .line 164
     .line 165
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 166
     .line 167
@@ -685,7 +685,7 @@
     .line 171
     .line 172
     .line 173
-    sget-object v2, Lnl;->P:Landroid/graphics/RectF;
+    sget-object v2, Lgm;->P:Landroid/graphics/RectF;
 
     .line 174
     .line 175
@@ -693,7 +693,7 @@
 
     .line 176
     .line 177
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 178
     .line 179
@@ -708,7 +708,7 @@
 
     .line 183
     .line 184
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 185
     .line 186
@@ -723,7 +723,7 @@
 
     .line 190
     .line 191
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 192
     .line 193
@@ -737,7 +737,7 @@
     add-float/2addr v6, v7
 
     .line 197
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 198
     .line 199
@@ -783,7 +783,7 @@
     .line 217
     .line 218
     .line 219
-    iget-object v1, p0, Lorg/telegram/messenger/video/VideoAds$CloseDrawable;->showCrossAnimated:Lsm;
+    iget-object v1, p0, Lorg/telegram/messenger/video/VideoAds$CloseDrawable;->showCrossAnimated:Lln;
 
     .line 220
     .line 221
@@ -814,7 +814,7 @@
 
     .line 233
     :cond_4
-    invoke-virtual {v1, v9}, Lsm;->d(Z)F
+    invoke-virtual {v1, v9}, Lln;->e(Z)F
 
     .line 234
     .line 235
@@ -826,7 +826,7 @@
 
     .line 238
     .line 239
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 240
     .line 241
@@ -840,7 +840,7 @@
     add-float/2addr v3, v7
 
     .line 245
-    invoke-static {v7, v3, v12}, Lnl;->U1(FFF)F
+    invoke-static {v7, v3, v12}, Lgm;->W1(FFF)F
 
     .line 246
     .line 247
@@ -848,7 +848,7 @@
     move-result v3
 
     .line 249
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 250
     .line 251
@@ -863,7 +863,7 @@
 
     .line 255
     .line 256
-    invoke-static {v8, v2, v12}, Lnl;->U1(FFF)F
+    invoke-static {v8, v2, v12}, Lgm;->W1(FFF)F
 
     .line 257
     .line 258
@@ -875,7 +875,7 @@
 
     .line 261
     .line 262
-    invoke-static {v4}, Lnl;->M(F)I
+    invoke-static {v4}, Lgm;->M(F)I
 
     .line 263
     .line 264
@@ -887,7 +887,7 @@
 
     .line 267
     .line 268
-    invoke-static {v5}, Lnl;->M(F)I
+    invoke-static {v5}, Lgm;->M(F)I
 
     .line 269
     .line 270
@@ -895,7 +895,7 @@
     move-result v5
 
     .line 272
-    invoke-static {v12, v4, v5}, Lnl;->X1(FII)I
+    invoke-static {v12, v4, v5}, Lgm;->Z1(FII)I
 
     .line 273
     .line 274
@@ -911,7 +911,7 @@
     .line 278
     .line 279
     .line 280
-    invoke-static {v5, v13, v1}, Lnl;->U1(FFF)F
+    invoke-static {v5, v13, v1}, Lgm;->W1(FFF)F
 
     .line 281
     .line 282
@@ -1029,7 +1029,7 @@
 
     .line 2
     .line 3
-    invoke-static {p0}, Lnl;->M(F)I
+    invoke-static {p0}, Lgm;->M(F)I
 
     .line 4
     .line 5
@@ -1048,7 +1048,7 @@
 
     .line 2
     .line 3
-    invoke-static {p0}, Lnl;->M(F)I
+    invoke-static {p0}, Lgm;->M(F)I
 
     .line 4
     .line 5
@@ -1152,11 +1152,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/video/VideoAds$CloseDrawable;->timer:Lsn;
+    iget-object v0, p0, Lorg/telegram/messenger/video/VideoAds$CloseDrawable;->timer:Lno;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1}, Lsn;->u(I)V
+    invoke-virtual {v0, p1}, Lno;->u(I)V
 
     .line 4
     .line 5
@@ -1177,11 +1177,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/video/VideoAds$CloseDrawable;->timer:Lsn;
+    iget-object v0, p0, Lorg/telegram/messenger/video/VideoAds$CloseDrawable;->timer:Lno;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1}, Lsn;->setColorFilter(Landroid/graphics/ColorFilter;)V
+    invoke-virtual {v0, p1}, Lno;->setColorFilter(Landroid/graphics/ColorFilter;)V
 
     .line 4
     .line 5

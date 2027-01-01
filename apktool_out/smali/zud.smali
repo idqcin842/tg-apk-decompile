@@ -1,132 +1,135 @@
 .class public final Lzud;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Llo7;
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# static fields
-.field public static final a:Lzud;
+# instance fields
+.field private flags:I
 
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 3
-
-    .line 1
-    new-instance v0, Lzud;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    sput-object v0, Lzud;->a:Lzud;
-
-    .line 7
-    .line 8
-    new-instance v0, Lygd;
-
-    .line 9
-    .line 10
-    const/4 v1, 0x1
-
-    .line 11
-    invoke-direct {v0, v1}, Lygd;-><init>(I)V
-
-    .line 12
-    .line 13
-    .line 14
-    const-class v1, Lcjd;
-
-    .line 15
-    .line 16
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object v0
-
-    .line 20
-    const/4 v2, 0x2
-
-    .line 21
-    invoke-static {v0, v2}, Leqb;->t(Ljava/util/HashMap;I)Lygd;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object v0
-
-    .line 25
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
-
-    .line 26
-    .line 27
-    .line 28
-    move-result-object v0
-
-    .line 29
-    const/4 v2, 0x3
-
-    .line 30
-    invoke-static {v0, v2}, Leqb;->t(Ljava/util/HashMap;I)Lygd;
-
-    .line 31
-    .line 32
-    .line 33
-    move-result-object v0
-
-    .line 34
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
-
-    .line 35
-    .line 36
-    .line 37
-    move-result-object v0
-
-    .line 38
-    invoke-static {v0}, Leqb;->x(Ljava/util/HashMap;)V
-
-    .line 39
-    .line 40
-    .line 41
-    return-void
-.end method
+.field public user_id:Lsxb;
 
 
 # virtual methods
-.method public final synthetic a(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 0
+.method public final deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+    .locals 1
 
     .line 1
-    if-nez p1, :cond_0
+    new-instance p0, Lwod;
 
     .line 2
     .line 3
-    check-cast p2, Lmo7;
+    const/4 v0, 0x6
 
     .line 4
+    invoke-direct {p0, v0}, Lwod;-><init>(B)V
+
     .line 5
-    const/4 p0, 0x0
-
     .line 6
-    throw p0
-
     .line 7
-    :cond_0
-    new-instance p0, Ljava/lang/ClassCastException;
+    invoke-static {p1, p2, p3, p0}, Lorg/telegram/tgnet/Vector;->TLDeserialize(Lorg/telegram/tgnet/InputSerializedData;IZLorg/telegram/tgnet/Vector$TLDeserializer;)Lorg/telegram/tgnet/Vector;
 
     .line 8
     .line 9
-    invoke-direct {p0}, Ljava/lang/ClassCastException;-><init>()V
+    .line 10
+    move-result-object p0
+
+    .line 11
+    return-object p0
+.end method
+
+.method public final getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "payments.getStarsGiftOptions"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 3
+
+    .line 1
+    const v0, -0x2c369438
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget v0, p0, Lzud;->flags:I
+
+    .line 8
+    .line 9
+    iget-object v1, p0, Lzud;->user_id:Lsxb;
 
     .line 10
     .line 11
+    const/4 v2, 0x1
+
     .line 12
-    throw p0
+    if-eqz v1, :cond_0
+
+    .line 13
+    .line 14
+    move v1, v2
+
+    .line 15
+    goto :goto_0
+
+    .line 16
+    :cond_0
+    const/4 v1, 0x0
+
+    .line 17
+    :goto_0
+    invoke-static {v0, v2, v1}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v0
+
+    .line 21
+    iput v0, p0, Lzud;->flags:I
+
+    .line 22
+    .line 23
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 24
+    .line 25
+    .line 26
+    iget v0, p0, Lzud;->flags:I
+
+    .line 27
+    .line 28
+    invoke-static {v0, v2}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 29
+    .line 30
+    .line 31
+    move-result v0
+
+    .line 32
+    if-eqz v0, :cond_1
+
+    .line 33
+    .line 34
+    iget-object p0, p0, Lzud;->user_id:Lsxb;
+
+    .line 35
+    .line 36
+    invoke-virtual {p0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 37
+    .line 38
+    .line 39
+    :cond_1
+    return-void
 .end method

@@ -1,48 +1,61 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
+import android.content.SharedPreferences;
+import org.telegram.messenger.AbstractApplicationC1159a;
+import org.telegram.messenger.BackupAgent;
+import org.telegram.messenger.Utilities;
+import org.telegram.tgnet.SerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class e77 implements lb7 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class e77 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ d97 f14712a;
+    public final /* synthetic */ byte f14544a;
 
     /* renamed from: b */
-    public final /* synthetic */ long f14713b;
+    public final /* synthetic */ TLObject f14545b;
 
-    /* renamed from: c */
-    public final /* synthetic */ int f14714c;
-
-    /* renamed from: d */
-    public final /* synthetic */ boolean f14715d;
-
-    /* renamed from: e */
-    public final /* synthetic */ TLRPC.InputPeer f14716e;
-
-    /* renamed from: f */
-    public final /* synthetic */ long f14717f;
-
-    public /* synthetic */ e77(d97 d97Var, long j, int i, boolean z, TLRPC.InputPeer inputPeer, long j2) {
-        this.f14712a = d97Var;
-        this.f14713b = j;
-        this.f14714c = i;
-        this.f14715d = z;
-        this.f14716e = inputPeer;
-        this.f14717f = j2;
+    public /* synthetic */ e77(TLObject tLObject, byte b) {
+        this.f14544a = b;
+        this.f14545b = tLObject;
     }
 
-    @Override // p000.lb7
-    /* renamed from: a */
-    public final void mo745a(int i) {
-        d97 d97Var = this.f14712a;
-        long m6219e = d97Var.getUserConfig().m6219e();
-        long j = this.f14713b;
-        if (j == m6219e) {
-            d97Var.m5166F1().m1721b();
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f14544a;
+        TLObject tLObject = this.f14545b;
+        switch (b) {
+            case 0:
+                if (tLObject instanceof huc) {
+                    huc hucVar = (huc) tLObject;
+                    if (hucVar.future_auth_token != null) {
+                        SharedPreferences sharedPreferences = AbstractApplicationC1159a.f52044b.getSharedPreferences("saved_tokens", 0);
+                        int i = sharedPreferences.getInt("count", 0);
+                        SerializedData serializedData = new SerializedData(hucVar.getObjectSize());
+                        hucVar.serializeToStream(serializedData);
+                        sharedPreferences.edit().putString(kx8.m14955m(i, "log_out_token_"), Utilities.m19080f(serializedData.toByteArray())).putInt("count", i + 1).apply();
+                        BackupAgent.m18867a();
+                        break;
+                    }
+                }
+                break;
+            default:
+                if (!(tLObject instanceof sxc)) {
+                    gca.m8230n();
+                    break;
+                } else {
+                    sxc sxcVar = (sxc) tLObject;
+                    String str = sxcVar.countries_langs.data;
+                    int i2 = sxcVar.hash;
+                    gca.f21838e0 = null;
+                    gca.f21835d0 = str;
+                    gca.f21841f0 = i2;
+                    gca.m8198A();
+                    gca.m8230n();
+                    break;
+                }
         }
-        d97Var.m5264W(j, 2, this.f14714c, Math.max(0, i), this.f14715d, this.f14716e, this.f14717f);
-        d97Var.m5177H(1);
     }
 }

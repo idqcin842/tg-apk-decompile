@@ -1,21 +1,21 @@
 package org.telegram.p006ui;
 
 import android.webkit.JavascriptInterface;
-import p000.AbstractC1097nl;
+import p000.AbstractC0361gm;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 class ArticleViewer$BlockEmbedCell$TelegramWebviewProxy {
 
     /* renamed from: a */
-    public final /* synthetic */ C1293j f50790a;
+    public final /* synthetic */ C1286h f52444a;
 
-    public ArticleViewer$BlockEmbedCell$TelegramWebviewProxy(C1293j c1293j) {
-        this.f50790a = c1293j;
+    public ArticleViewer$BlockEmbedCell$TelegramWebviewProxy(C1286h c1286h) {
+        this.f52444a = c1286h;
     }
 
     @JavascriptInterface
     public void postEvent(String str, String str2) {
-        AbstractC1097nl.m16739e3(new RunnableC1291h(this, str, str2, (byte) 0));
+        AbstractC0361gm.m8909h3(new RunnableC1284f(this, str, str2, (byte) 0));
     }
 }

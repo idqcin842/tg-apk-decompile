@@ -1,20 +1,7 @@
-.class public interface abstract Lwn2;
+.class public final Lwn2;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# virtual methods
-.method public abstract a(Ljava/lang/Class;)Ljava/lang/Object;
-.end method
-
-.method public abstract b(Lvx8;)Ljava/util/Set;
-.end method
-
-.method public abstract c(Ljava/lang/Class;)Liu8;
-.end method
-
-.method public abstract e(Lvx8;)Liu8;
-.end method
-
-.method public abstract g(Lvx8;)Ljava/lang/Object;
-.end method
+# instance fields
+.field public a:Ld3f;

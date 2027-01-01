@@ -1,32 +1,55 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public enum zrb extends vsb {
-    public zrb() {
-        super("Doctype", 50);
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class zrb extends yrb {
+
+    /* renamed from: a */
+    public final /* synthetic */ byte f94175a;
+
+    public /* synthetic */ zrb(byte b) {
+        this.f94175a = b;
     }
 
-    @Override // p000.vsb
-    /* renamed from: c */
-    public final void mo1735c(fqb fqbVar, fh1 fh1Var) {
-        char m7539d = fh1Var.m7539d();
-        asb asbVar = vsb.f77742p0;
-        if (m7539d == '\t' || m7539d == '\n' || m7539d == '\f' || m7539d == '\r' || m7539d == ' ') {
-            fqbVar.f19374c = asbVar;
-            return;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        switch (this.f94175a) {
+            case 0:
+                return "inputDocument";
+            default:
+                return "inputDocumentEmpty";
         }
-        if (m7539d != '>') {
-            if (m7539d != 65535) {
-                fqbVar.m7779m(this);
-                fqbVar.f19374c = asbVar;
-                return;
-            }
-            fqbVar.m7778l(this);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        switch (this.f94175a) {
+            case 0:
+                this.f90723id = inputSerializedData.readInt64(z);
+                this.access_hash = inputSerializedData.readInt64(z);
+                this.file_reference = inputSerializedData.readByteArray(z);
+                break;
+            default:
+                super.readParams(inputSerializedData, z);
+                break;
         }
-        fqbVar.m7779m(this);
-        fqbVar.f19384m.mo26043s();
-        fqbVar.m7776j();
-        fqbVar.f19374c = vsb.f77719a;
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        switch (this.f94175a) {
+            case 0:
+                outputSerializedData.writeInt32(448771445);
+                outputSerializedData.writeInt64(this.f90723id);
+                outputSerializedData.writeInt64(this.access_hash);
+                outputSerializedData.writeByteArray(this.file_reference);
+                break;
+            default:
+                outputSerializedData.writeInt32(1928391342);
+                break;
+        }
     }
 }

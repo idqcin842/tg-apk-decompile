@@ -9,286 +9,286 @@ import android.widget.FrameLayout;
 import android.widget.TextView;
 import java.util.ArrayList;
 import org.scilab.forge.jlatexmath.TeXSymbolParser;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import p000.AbstractC1097nl;
-import p000.alb;
-import p000.ame;
-import p000.bk8;
-import p000.c16;
-import p000.ckb;
-import p000.d03;
-import p000.e7c;
-import p000.ehb;
-import p000.elb;
-import p000.gkb;
-import p000.h49;
-import p000.kz8;
-import p000.ll8;
-import p000.p73;
-import p000.qq9;
-import p000.s76;
-import p000.sq9;
-import p000.ta0;
-import p000.tha;
-import p000.tq9;
-import p000.vq9;
-import p000.wq9;
-import p000.xq9;
-import p000.yjb;
-import p000.yse;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import p000.AbstractC0361gm;
+import p000.as9;
+import p000.b03;
+import p000.g83;
+import p000.gia;
+import p000.l36;
+import p000.m43;
+import p000.njh;
+import p000.o59;
+import p000.o7e;
+import p000.pb0;
+import p000.s7e;
+import p000.sh8;
+import p000.sm8;
+import p000.sue;
+import p000.t4e;
+import p000.v8e;
+import p000.vr9;
+import p000.w7e;
+import p000.wr9;
+import p000.x09;
+import p000.x96;
+import p000.yr9;
+import p000.z8e;
+import p000.zch;
+import p000.zr9;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public class SaveToGallerySettingsActivity extends AbstractC1227e {
+public class SaveToGallerySettingsActivity extends AbstractC1224e {
 
     /* renamed from: a */
-    public int f53978a;
+    public int f55852a;
     public int addExceptionRow;
 
     /* renamed from: b */
-    public long f53979b;
+    public long f55853b;
 
     /* renamed from: c */
-    public vq9 f53980c;
+    public yr9 f55854c;
 
     /* renamed from: d */
-    public boolean f53981d;
+    public boolean f55855d;
     public int deleteAllExceptionsRow;
 
     /* renamed from: e */
-    public int f53982e;
+    public int f55856e;
 
     /* renamed from: f */
-    public int f53983f;
+    public int f55857f;
 
     /* renamed from: h */
-    public int f53984h;
+    public int f55858h;
     public int maxVideoSizeRow;
 
     /* renamed from: n */
-    public sq9 f53985n;
+    public m43 f55859n;
 
     /* renamed from: r */
-    public h49 f53986r;
+    public o59 f55860r;
 
     /* renamed from: s */
-    public final ArrayList f53987s;
+    public final ArrayList f55861s;
 
     /* renamed from: w */
-    public LongSparseArray f53988w;
+    public LongSparseArray f55862w;
 
     public SaveToGallerySettingsActivity(Bundle bundle) {
         super(bundle);
-        this.f53987s = new ArrayList();
-        this.f53988w = new LongSparseArray();
+        this.f55861s = new ArrayList();
+        this.f55862w = new LongSparseArray();
     }
 
-    /* renamed from: b0 */
-    public final void m20204b0(ehb ehbVar, int i) {
-        for (int i2 = 0; i2 < ehbVar.getChildCount(); i2++) {
-            View childAt = ehbVar.getChildAt(i2);
-            if ((childAt instanceof kz8) && childAt.getBackground() != null) {
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final View createView(Context context) {
+        setHasOwnBackground(true);
+        FrameLayout frameLayout = new FrameLayout(context);
+        this.fragmentView = frameLayout;
+        this.simpleActionBar.setBackButtonDrawable(new pb0(false));
+        this.simpleActionBar.setActionBarMenuOnItemClick(new sm8(this, (byte) 14));
+        if (this.f55854c != null) {
+            boolean z = this.f55855d;
+            gia giaVar = this.simpleActionBar;
+            if (z) {
+                giaVar.setTitle(x96.m31732M0(2131747460, null));
+            } else {
+                giaVar.setTitle(x96.m31732M0(2131745489, null));
+            }
+        } else {
+            int i = this.f55852a;
+            gia giaVar2 = this.simpleActionBar;
+            if (i == 1) {
+                giaVar2.setTitle(x96.m31732M0(2131745481, null));
+            } else if (i == 2) {
+                giaVar2.setTitle(x96.m31732M0(2131745488, null));
+            } else {
+                giaVar2.setTitle(x96.m31732M0(2131745490, null));
+            }
+        }
+        o59 o59Var = new o59(context, null);
+        this.f55860r = o59Var;
+        o59Var.m18302z1();
+        this.f55860r.setSectionsDrawBackground(true);
+        g83 g83Var = new g83();
+        g83Var.m31606n(400L);
+        g83Var.m31607o(b03.f3708h);
+        g83Var.f20609C = false;
+        g83Var.f5481m = false;
+        this.f55860r.setItemAnimator(g83Var);
+        this.f55860r.setLayoutManager(new l36());
+        o59 o59Var2 = this.f55860r;
+        m43 m43Var = new m43(this, (byte) 6);
+        this.f55859n = m43Var;
+        o59Var2.setAdapter(m43Var);
+        this.f55860r.setOnItemClickListener(new vr9(this));
+        this.f55860r.setOnItemLongClickListener(new vr9(this));
+        frameLayout.addView(this.f55860r);
+        if (this.f55854c != null) {
+            FrameLayout frameLayout2 = new FrameLayout(getParentActivity());
+            frameLayout2.setBackground(o7e.m18390f(w7e.f82100xi, 8.0f));
+            TextView textView = new TextView(getParentActivity());
+            textView.setTextSize(1, 14.0f);
+            textView.setText(x96.m31732M0(this.f55855d ? 2131754425 : 2131745505, null));
+            textView.setGravity(17);
+            textView.setTypeface(AbstractC0361gm.m8940o());
+            z8e.m33887W(textView, w7e.f80973Bi, null);
+            frameLayout2.addView(textView, zch.m33989e(-2, -2, 17));
+            frameLayout2.setOnClickListener(new sh8(this, (byte) 19));
+            frameLayout.addView(frameLayout2, zch.m33988d(-1, 48.0f, 80, 16.0f, 16.0f, 16.0f, 16.0f));
+        }
+        m21235m0();
+        return this.fragmentView;
+    }
+
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final o59 getListViewForSimpleGlass() {
+        return this.f55860r;
+    }
+
+    /* renamed from: i0 */
+    public final void m21232i0(t4e t4eVar, int i) {
+        for (int i2 = 0; i2 < t4eVar.getChildCount(); i2++) {
+            View childAt = t4eVar.getChildAt(i2);
+            if ((childAt instanceof x09) && childAt.getBackground() != null) {
                 Drawable background = childAt.getBackground();
-                alb m6683L = elb.m6683L(i);
-                ckb resourceProvider = getResourceProvider();
+                v8e m33876L = z8e.m33876L(i);
+                s7e resourceProvider = getResourceProvider();
                 childAt.setBackground(background);
-                elb.m6709j(childAt, background, m6683L, null, resourceProvider);
+                z8e.m33902j(childAt, background, m33876L, null, resourceProvider);
                 return;
             }
         }
     }
 
-    /* renamed from: c0 */
-    public final wq9 m20205c0() {
-        vq9 vq9Var = this.f53980c;
-        return vq9Var != null ? vq9Var : yse.m31914a(this.f53978a);
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final boolean isSupportEdgeToEdge() {
+        return true;
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final View createView(Context context) {
-        setHasOwnBackground(true);
-        FrameLayout frameLayout = new FrameLayout(context);
-        this.fragmentView = frameLayout;
-        this.simpleActionBar.setBackButtonDrawable(new ta0(false));
-        this.simpleActionBar.setActionBarMenuOnItemClick(new ll8(this, (byte) 11));
-        if (this.f53980c != null) {
-            boolean z = this.f53981d;
-            tha thaVar = this.simpleActionBar;
-            if (z) {
-                thaVar.setTitle(s76.m24195M0(2131747570, null));
-            } else {
-                thaVar.setTitle(s76.m24195M0(2131745600, null));
-            }
-        } else {
-            int i = this.f53978a;
-            tha thaVar2 = this.simpleActionBar;
-            if (i == 1) {
-                thaVar2.setTitle(s76.m24195M0(2131745592, null));
-            } else if (i == 2) {
-                thaVar2.setTitle(s76.m24195M0(2131745599, null));
-            } else {
-                thaVar2.setTitle(s76.m24195M0(2131745601, null));
-            }
-        }
-        h49 h49Var = new h49(context, null);
-        this.f53986r = h49Var;
-        h49Var.m10133y1();
-        this.f53986r.setSectionsDrawBackground(true);
-        p73 p73Var = new p73();
-        p73Var.m23308n(400L);
-        p73Var.m23309o(d03.f10810h);
-        p73Var.f56389C = false;
-        p73Var.f42473m = false;
-        this.f53986r.setItemAnimator(p73Var);
-        this.f53986r.setLayoutManager(new c16());
-        h49 h49Var2 = this.f53986r;
-        sq9 sq9Var = new sq9(this);
-        this.f53985n = sq9Var;
-        h49Var2.setAdapter(sq9Var);
-        this.f53986r.setOnItemClickListener(new qq9(this));
-        this.f53986r.setOnItemLongClickListener(new qq9(this));
-        frameLayout.addView(this.f53986r);
-        if (this.f53980c != null) {
-            FrameLayout frameLayout2 = new FrameLayout(getParentActivity());
-            frameLayout2.setBackground(yjb.m31687f(gkb.f23147Di, 8.0f));
-            TextView textView = new TextView(getParentActivity());
-            textView.setTextSize(1, 14.0f);
-            textView.setText(s76.m24195M0(this.f53981d ? 2131754425 : 2131745616, null));
-            textView.setGravity(17);
-            textView.setTypeface(AbstractC1097nl.m16785o());
-            elb.m6694W(textView, gkb.f23243Hi, null);
-            frameLayout2.addView(textView, ame.m1238e(-2, -2, 17));
-            frameLayout2.setOnClickListener(new bk8(this, (byte) 14));
-            frameLayout.addView(frameLayout2, ame.m1237d(-1, 48.0f, 80, 16.0f, 16.0f, 16.0f, 16.0f));
-        }
-        m20207e0();
-        return this.fragmentView;
+    /* renamed from: j0 */
+    public final zr9 m21233j0() {
+        yr9 yr9Var = this.f55854c;
+        return yr9Var != null ? yr9Var : njh.m17702a(this.f55852a);
     }
 
-    /* renamed from: d0 */
-    public final void m20206d0() {
-        if (this.f53981d) {
+    /* renamed from: k0 */
+    public final void m21234k0() {
+        if (this.f55855d) {
             return;
         }
-        if (this.f53980c == null) {
-            yse.m31919f(this.f53978a);
+        if (this.f55854c == null) {
+            njh.m17707f(this.f55852a);
             return;
         }
-        LongSparseArray m6224l = getUserConfig().m6224l(this.f53978a);
-        vq9 vq9Var = this.f53980c;
-        m6224l.put(vq9Var.f76671d, vq9Var);
-        getUserConfig().m6236z(this.f53978a, m6224l);
+        LongSparseArray m27349l = getUserConfig().m27349l(this.f55852a);
+        yr9 yr9Var = this.f55854c;
+        m27349l.put(yr9Var.f90719d, yr9Var);
+        getUserConfig().m27361z(this.f55852a, m27349l);
     }
 
-    /* renamed from: e0 */
-    public final void m20207e0() {
+    /* renamed from: m0 */
+    public final void m21235m0() {
         ArrayList arrayList;
-        String m24195M0;
+        String m31732M0;
         this.maxVideoSizeRow = -1;
         this.addExceptionRow = -1;
         this.deleteAllExceptionsRow = -1;
         boolean z = this.isPaused;
-        ArrayList arrayList2 = this.f53987s;
-        if (z || this.f53985n == null) {
+        ArrayList arrayList2 = this.f55861s;
+        if (z || this.f55859n == null) {
             arrayList = null;
         } else {
             arrayList = new ArrayList();
             arrayList.addAll(arrayList2);
         }
         arrayList2.clear();
-        if (this.f53980c != null) {
-            arrayList2.add(new tq9(9));
-            arrayList2.add(new tq9(3));
+        if (this.f55854c != null) {
+            arrayList2.add(new wr9(9));
+            arrayList2.add(new wr9(3));
         }
-        arrayList2.add(new tq9(5, s76.m24195M0(2131745602, null)));
-        this.f53982e = arrayList2.size();
-        arrayList2.add(new tq9(6));
-        this.f53983f = arrayList2.size();
-        arrayList2.add(new tq9(6));
-        if (this.f53980c != null) {
-            m24195M0 = s76.m24195M0(2131745597, null);
+        arrayList2.add(new wr9(5, x96.m31732M0(2131745491, null)));
+        this.f55856e = arrayList2.size();
+        arrayList2.add(new wr9(6));
+        this.f55857f = arrayList2.size();
+        arrayList2.add(new wr9(6));
+        if (this.f55854c != null) {
+            m31732M0 = x96.m31732M0(2131745486, null);
         } else {
-            int i = this.f53978a;
-            m24195M0 = i == 1 ? s76.m24195M0(2131745595, null) : i == 4 ? s76.m24195M0(2131745598, null) : i == 2 ? s76.m24195M0(2131745596, null) : null;
+            int i = this.f55852a;
+            m31732M0 = i == 1 ? x96.m31732M0(2131745484, null) : i == 4 ? x96.m31732M0(2131745487, null) : i == 2 ? x96.m31732M0(2131745485, null) : null;
         }
-        arrayList2.add(new tq9(7, m24195M0));
-        if (m20205c0().f81250b) {
-            arrayList2.add(new tq9(5, s76.m24195M0(2131748412, null)));
+        arrayList2.add(new wr9(7, m31732M0));
+        if (m21233j0().f94125b) {
+            arrayList2.add(new wr9(5, x96.m31732M0(2131748307, null)));
             this.maxVideoSizeRow = arrayList2.size();
-            arrayList2.add(new tq9(8));
-            this.f53984h = arrayList2.size();
-            arrayList2.add(new tq9(7));
+            arrayList2.add(new wr9(8));
+            this.f55858h = arrayList2.size();
+            arrayList2.add(new wr9(7));
         } else {
-            this.f53984h = -1;
+            this.f55858h = -1;
         }
-        if (this.f53980c == null) {
-            this.f53988w = getUserConfig().m6224l(this.f53978a);
+        if (this.f55854c == null) {
+            this.f55862w = getUserConfig().m27349l(this.f55852a);
             this.addExceptionRow = arrayList2.size();
-            arrayList2.add(new tq9(1));
+            arrayList2.add(new wr9(1));
             int i2 = 0;
             boolean z2 = false;
-            while (i2 < this.f53988w.size()) {
-                arrayList2.add(new tq9((vq9) this.f53988w.valueAt(i2)));
+            while (i2 < this.f55862w.size()) {
+                arrayList2.add(new wr9((yr9) this.f55862w.valueAt(i2)));
                 i2++;
                 z2 = true;
             }
             if (z2) {
-                arrayList2.add(new tq9(3));
+                arrayList2.add(new wr9(3));
                 this.deleteAllExceptionsRow = arrayList2.size();
-                arrayList2.add(new tq9(4));
+                arrayList2.add(new wr9(4));
             }
-            arrayList2.add(new tq9(10));
+            arrayList2.add(new wr9(10));
         }
-        sq9 sq9Var = this.f53985n;
-        if (sq9Var != null) {
+        m43 m43Var = this.f55859n;
+        if (m43Var != null) {
             if (arrayList != null) {
-                sq9Var.m13097E(arrayList, arrayList2);
+                m43Var.m11599E(arrayList, arrayList2);
             } else {
-                sq9Var.mo2207f();
+                m43Var.mo801f();
             }
         }
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final h49 getListViewForSimpleGlass() {
-        return this.f53986r;
-    }
-
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final boolean isSupportEdgeToEdge() {
-        return true;
-    }
-
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
     public final boolean onFragmentCreate() {
-        this.f53978a = getArguments().getInt(TeXSymbolParser.TYPE_ATTR);
-        this.f53988w = getUserConfig().m6224l(this.f53978a);
+        this.f55852a = getArguments().getInt(TeXSymbolParser.TYPE_ATTR);
+        this.f55862w = getUserConfig().m27349l(this.f55852a);
         long j = getArguments().getLong("dialog_id");
-        this.f53979b = j;
+        this.f55853b = j;
         if (j != 0) {
-            vq9 vq9Var = (vq9) e7c.m6212h(this.currentAccount).m6224l(this.f53978a).get(this.f53979b);
-            this.f53980c = vq9Var;
-            if (vq9Var == null) {
-                this.f53981d = true;
-                this.f53980c = new vq9();
-                xq9 m31914a = yse.m31914a(this.f53978a);
-                vq9 vq9Var2 = this.f53980c;
-                vq9Var2.f81249a = m31914a.f81249a;
-                vq9Var2.f81250b = m31914a.f81250b;
-                vq9Var2.f81251c = m31914a.f81251c;
-                vq9Var2.f76671d = this.f53979b;
+            yr9 yr9Var = (yr9) sue.m27337h(this.currentAccount).m27349l(this.f55852a).get(this.f55853b);
+            this.f55854c = yr9Var;
+            if (yr9Var == null) {
+                this.f55855d = true;
+                this.f55854c = new yr9();
+                as9 m17702a = njh.m17702a(this.f55852a);
+                yr9 yr9Var2 = this.f55854c;
+                yr9Var2.f94124a = m17702a.f94124a;
+                yr9Var2.f94125b = m17702a.f94125b;
+                yr9Var2.f94126c = m17702a.f94126c;
+                yr9Var2.f90719d = this.f55853b;
             }
         }
         return super.onFragmentCreate();
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
     public final void onResume() {
         super.onResume();
-        m20207e0();
+        m21235m0();
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
     public final boolean useSimpleActionBar() {
         return true;
     }

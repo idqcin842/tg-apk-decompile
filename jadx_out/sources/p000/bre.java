@@ -1,37 +1,42 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class bre extends l2e {
-    private static final bre zzb;
-    private int zzd;
-    private int zze;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class bre implements Runnable {
 
-    static {
-        bre breVar = new bre();
-        zzb = breVar;
-        l2e.m14582k(bre.class, breVar);
+    /* renamed from: a */
+    public final /* synthetic */ byte f6046a;
+
+    /* renamed from: b */
+    public final /* synthetic */ gre f6047b;
+
+    /* renamed from: c */
+    public final /* synthetic */ byte[] f6048c;
+
+    public /* synthetic */ bre(gre greVar, byte[] bArr, byte b) {
+        this.f6046a = b;
+        this.f6047b = greVar;
+        this.f6048c = bArr;
     }
 
-    @Override // p000.l2e
-    /* renamed from: d */
-    public final Object mo3204d(int i) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f6046a;
+        byte[] bArr = this.f6048c;
+        gre greVar = this.f6047b;
+        switch (b) {
+            case 0:
+                greVar.m9196u0(bArr);
+                break;
+            default:
+                greVar.m9174E0();
+                greVar.f23724Y = bArr;
+                greVar.getMessagesController().m25558C4(0L, "VALIDATE_PASSWORD");
+                gre greVar2 = new gre(9, greVar.f23723X);
+                greVar2.f23713N = greVar.f23713N;
+                greVar2.f23712M = greVar.f23712M;
+                greVar.presentFragment(greVar2, true);
+                break;
         }
-        if (i2 == 2) {
-            return new ibe(zzb, "\u0004\u0001\u0000\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0001᠌\u0000", new Object[]{"zzd", "zze", frd.f19509i});
-        }
-        if (i2 == 3) {
-            return new bre();
-        }
-        if (i2 == 4) {
-            return new lpd(zzb);
-        }
-        if (i2 == 5) {
-            return zzb;
-        }
-        throw null;
     }
 }

@@ -1,75 +1,278 @@
 package p000;
 
-import android.app.Activity;
-import android.view.View;
-import android.widget.FrameLayout;
-import android.widget.TextView;
-import org.telegram.messenger.web.R;
-import org.telegram.p006ui.Dictation.DictationAsr;
+import android.graphics.Canvas;
+import android.graphics.Matrix;
+import java.nio.ByteBuffer;
+import java.nio.ShortBuffer;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.BitSet;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class cla implements View.OnClickListener {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class cla implements bla {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f9001a;
+    public int f8912a;
 
     /* renamed from: b */
-    public final /* synthetic */ ela f9002b;
+    public int f8913b;
 
-    public /* synthetic */ cla(ela elaVar, byte b) {
-        this.f9001a = b;
-        this.f9002b = elaVar;
+    /* renamed from: c */
+    public int f8914c;
+
+    /* renamed from: d */
+    public Object f8915d;
+
+    /* renamed from: e */
+    public Object f8916e;
+
+    /* renamed from: f */
+    public Object f8917f;
+
+    /* renamed from: g */
+    public Object f8918g;
+
+    /* renamed from: h */
+    public final Object f8919h;
+
+    public cla(Canvas canvas) {
+        this.f8916e = new BitSet();
+        this.f8917f = new Matrix();
+        this.f8918g = new ArrayList();
+        this.f8919h = new ArrayList();
+        this.f8915d = canvas;
     }
 
-    @Override // android.view.View.OnClickListener
-    public final void onClick(View view) {
-        byte b = this.f9001a;
-        ela elaVar = this.f9002b;
-        switch (b) {
-            case 0:
-                DictationAsr.m19417n0(!DictationAsr.m19364A());
-                elaVar.m6671i0();
-                break;
-            default:
-                Activity parentActivity = elaVar.getParentActivity();
-                ckb resourceProvider = elaVar.getResourceProvider();
-                int i = gkb.f23370N6;
-                C1523s1 c1523s1 = new C1523s1((byte) 14, parentActivity, false);
-                c1523s1.setOrientation(1);
-                c1523s1.addView(new yka(i, resourceProvider, parentActivity), ame.m1253t(-1, zk7.f90520D1, 1, 0, 16, 0, 10));
-                TextView textView = new TextView(parentActivity);
-                textView.setTextSize(1, 20.0f);
-                int i2 = gkb.f23883j5;
-                textView.setTextColor(gkb.m9653w0(i2, resourceProvider));
-                textView.setTypeface(AbstractC1097nl.m16785o());
-                textView.setGravity(1);
-                textView.setText(s76.m24195M0(2131744818, null));
-                c1523s1.addView(textView, ame.m1253t(-1, -2, 1, 32, 0, 32, 9));
-                TextView textView2 = new TextView(parentActivity);
-                textView2.setTextSize(1, 14.0f);
-                textView2.setTextColor(gkb.m9653w0(gkb.f24268z6, resourceProvider));
-                textView2.setGravity(1);
-                textView2.setText(s76.m24195M0(2131744819, null));
-                c1523s1.addView(textView2, ame.m1253t(-1, -2, 1, 32, 0, 32, 25));
-                int m9653w0 = gkb.m9653w0(i2, resourceProvider);
-                c1523s1.addView(cue.m4620a(parentActivity, resourceProvider, R.drawable.speech_privacy_lock, m9653w0, s76.m24195M0(2131744829, null), s76.m24195M0(2131744828, null)), ame.m1253t(-1, -2, 7, 32, 0, 32, 16));
-                c1523s1.addView(cue.m4620a(parentActivity, resourceProvider, R.drawable.speech_privacy_cube, m9653w0, s76.m24195M0(2131744825, null), s76.m24195M0(2131744824, null)), ame.m1253t(-1, -2, 7, 32, 0, 32, 16));
-                c1523s1.addView(cue.m4620a(parentActivity, resourceProvider, R.drawable.speech_privacy_download, m9653w0, s76.m24195M0(2131744827, null), s76.m24195M0(2131744826, null)), ame.m1253t(-1, -2, 7, 32, 0, 32, 16));
-                a21 a21Var = new a21(resourceProvider, parentActivity, true);
-                a21Var.setRoundRadius(24);
-                a21Var.m130i(fra.m7801f2(s76.m24195M0(2131743418, null)), false, true);
-                a21Var.setOnClickListener(new ViewOnClickListenerC0270e5(r1, (byte) 3));
-                c1523s1.addView(a21Var, ame.m1244k(14.0f, 18.0f, 14.0f, 0.0f, -1, 48));
-                FrameLayout frameLayout = new FrameLayout(parentActivity);
-                frameLayout.addView(c1523s1, ame.m1238e(-1, -2, 1));
-                lu0 m2819h = bi8.m2819h(parentActivity, false, 1, resourceProvider);
-                m2819h.f40317N = frameLayout;
-                m2819h.f40328S0 = (byte) 49;
-                m2819h.show();
-                lu0[] lu0VarArr = {m2819h};
-                m2819h.m15145H(gkb.f23836h5);
-                break;
+    @Override // p000.bla
+    /* renamed from: a */
+    public final void mo935a(int i, ByteBuffer byteBuffer) {
+        ShortBuffer asShortBuffer = byteBuffer.asShortBuffer();
+        short[] sArr = (short[]) this.f8916e;
+        dla dlaVar = (dla) this.f8919h;
+        asShortBuffer.get(sArr, dlaVar.f12523j * dlaVar.f12515b, i / 2);
+        byteBuffer.position(byteBuffer.position() + i);
+    }
+
+    @Override // p000.bla
+    /* renamed from: b */
+    public final Object mo936b() {
+        return (short[]) this.f8916e;
+    }
+
+    @Override // p000.bla
+    /* renamed from: c */
+    public final void mo937c(int i, ByteBuffer byteBuffer) {
+        ShortBuffer asShortBuffer = byteBuffer.asShortBuffer();
+        short[] sArr = (short[]) this.f8917f;
+        int i2 = ((dla) this.f8919h).f12515b;
+        asShortBuffer.put(sArr, 0, i * i2);
+        byteBuffer.position(((i << 1) * i2) + byteBuffer.position());
+    }
+
+    @Override // p000.bla
+    /* renamed from: d */
+    public final void mo938d(int i, int i2) {
+        for (int i3 = 0; i3 < ((dla) this.f8919h).f12515b * i2; i3++) {
+            ((short[]) this.f8916e)[i + i3] = 0;
         }
+    }
+
+    @Override // p000.bla
+    /* renamed from: e */
+    public final void mo939e(int i, int i2) {
+        short[] sArr = (short[]) this.f8916e;
+        dla dlaVar = (dla) this.f8919h;
+        int i3 = dlaVar.f12521h / i2;
+        int i4 = dlaVar.f12515b;
+        int i5 = i2 * i4;
+        int i6 = i * i4;
+        for (int i7 = 0; i7 < i3; i7++) {
+            int i8 = 0;
+            for (int i9 = 0; i9 < i5; i9++) {
+                i8 += sArr[(i7 * i5) + i6 + i9];
+            }
+            ((short[]) this.f8915d)[i7] = (short) (i8 / i5);
+        }
+    }
+
+    @Override // p000.bla
+    /* renamed from: f */
+    public final int mo940f(int i, int i2, int i3) {
+        return m3835s((short[]) this.f8916e, i, i2, i3);
+    }
+
+    @Override // p000.bla
+    public final void flush() {
+        this.f8914c = 0;
+        this.f8912a = 0;
+        this.f8913b = 0;
+    }
+
+    @Override // p000.bla
+    /* renamed from: g */
+    public final void mo941g() {
+        this.f8914c = this.f8912a;
+    }
+
+    @Override // p000.bla
+    /* renamed from: h */
+    public final Object mo942h() {
+        return (short[]) this.f8917f;
+    }
+
+    @Override // p000.bla
+    /* renamed from: i */
+    public final void mo943i(int i) {
+        this.f8917f = m3834r((short[]) this.f8917f, ((dla) this.f8919h).f12524k, i);
+    }
+
+    @Override // p000.bla
+    /* renamed from: j */
+    public final boolean mo944j() {
+        int i = this.f8912a;
+        return i != 0 && ((dla) this.f8919h).f12529p != 0 && this.f8913b <= i * 3 && (i << 1) > this.f8914c * 3;
+    }
+
+    @Override // p000.bla
+    /* renamed from: k */
+    public final void mo945k(long j, int i, long j2) {
+        int i2 = 0;
+        while (true) {
+            dla dlaVar = (dla) this.f8919h;
+            int i3 = dlaVar.f12515b;
+            if (i2 >= i3) {
+                return;
+            }
+            short[] sArr = (short[]) this.f8917f;
+            int i4 = (dlaVar.f12524k * i3) + i2;
+            short[] sArr2 = (short[]) this.f8918g;
+            int i5 = (i * i3) + i2;
+            short s = sArr2[i5];
+            short s2 = sArr2[i5 + i3];
+            long j3 = dlaVar.f12527n * j;
+            long j4 = (r1 + 1) * j2;
+            long j5 = j4 - j3;
+            long j6 = j4 - (dlaVar.f12526m * j2);
+            sArr[i4] = (short) ((((j6 - j5) * s2) + (s * j5)) / j6);
+            i2++;
+        }
+    }
+
+    @Override // p000.bla
+    /* renamed from: l */
+    public final Object mo946l() {
+        return (short[]) this.f8918g;
+    }
+
+    @Override // p000.bla
+    /* renamed from: m */
+    public final void mo947m(int i, int i2, int i3, int i4, int i5) {
+        short[] sArr = (short[]) this.f8917f;
+        short[] sArr2 = (short[]) this.f8916e;
+        for (int i6 = 0; i6 < i2; i6++) {
+            int i7 = (i3 * i2) + i6;
+            int i8 = (i5 * i2) + i6;
+            int i9 = (i4 * i2) + i6;
+            for (int i10 = 0; i10 < i; i10++) {
+                sArr[i7] = (short) (((sArr2[i8] * i10) + ((i - i10) * sArr2[i9])) / i);
+                i7 += i2;
+                i9 += i2;
+                i8 += i2;
+            }
+        }
+    }
+
+    @Override // p000.bla
+    /* renamed from: n */
+    public final void mo948n(int i) {
+        this.f8918g = m3834r((short[]) this.f8918g, ((dla) this.f8919h).f12525l, i);
+    }
+
+    @Override // p000.bla
+    /* renamed from: o */
+    public final int mo949o() {
+        return 2;
+    }
+
+    @Override // p000.bla
+    /* renamed from: p */
+    public final void mo950p(int i) {
+        this.f8916e = m3834r((short[]) this.f8916e, ((dla) this.f8919h).f12523j, i);
+    }
+
+    @Override // p000.bla
+    /* renamed from: q */
+    public final int mo951q(int i, int i2) {
+        return m3835s((short[]) this.f8915d, 0, i, i2);
+    }
+
+    /* renamed from: r */
+    public final short[] m3834r(short[] sArr, int i, int i2) {
+        int length = sArr.length;
+        int i3 = ((dla) this.f8919h).f12515b;
+        int i4 = length / i3;
+        return i + i2 <= i4 ? sArr : Arrays.copyOf(sArr, (((i4 * 3) / 2) + i2) * i3);
+    }
+
+    /* renamed from: s */
+    public final int m3835s(short[] sArr, int i, int i2, int i3) {
+        int i4 = i * ((dla) this.f8919h).f12515b;
+        int i5 = xm7.f86684d4;
+        int i6 = 1;
+        int i7 = 0;
+        int i8 = 0;
+        while (i2 <= i3) {
+            int i9 = 0;
+            for (int i10 = 0; i10 < i2; i10++) {
+                i9 += Math.abs(sArr[i4 + i10] - sArr[(i4 + i2) + i10]);
+            }
+            if (i9 * i7 < i6 * i2) {
+                i7 = i2;
+                i6 = i9;
+            }
+            if (i9 * i5 > i8 * i2) {
+                i5 = i2;
+                i8 = i9;
+            }
+            i2++;
+        }
+        this.f8912a = i6 / i7;
+        this.f8913b = i8 / i5;
+        return i7;
+    }
+
+    /* renamed from: t */
+    public final void m3836t() {
+        ((Canvas) this.f8915d).restore();
+        Matrix matrix = (Matrix) this.f8917f;
+        ArrayList arrayList = (ArrayList) this.f8918g;
+        matrix.set((Matrix) hb4.m10331n(1, arrayList));
+        if (((BitSet) this.f8916e).get(arrayList.size())) {
+            this.f8914c--;
+        }
+        this.f8912a--;
+    }
+
+    /* renamed from: u */
+    public final void m3837u(boolean z) {
+        BitSet bitSet = (BitSet) this.f8916e;
+        ArrayList arrayList = (ArrayList) this.f8918g;
+        bitSet.set(arrayList.size(), z);
+        if (z) {
+            this.f8914c++;
+        }
+        arrayList.add(new Matrix((Matrix) this.f8917f));
+        this.f8912a++;
+    }
+
+    public cla(dla dlaVar) {
+        this.f8919h = dlaVar;
+        int i = dlaVar.f12521h;
+        this.f8915d = new short[i];
+        int i2 = i * dlaVar.f12515b;
+        this.f8916e = new short[i2];
+        this.f8917f = new short[i2];
+        this.f8918g = new short[i2];
     }
 }

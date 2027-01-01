@@ -1,69 +1,109 @@
 .class public final synthetic Lgc8;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Landroid/app/AppOpsManager$OnOpChangedListener;
+.implements Lb56;
 
 
 # instance fields
-.field public final synthetic a:Ljava/lang/String;
+.field public final synthetic a:B
 
-.field public final synthetic b:Lmy7;
+.field public final synthetic b:Lhc8;
+
+.field public final synthetic c:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/String;Lmy7;)V
+.method public synthetic constructor <init>(Lhc8;Ljava/lang/Object;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p3, p0, Lgc8;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lgc8;->b:Lhc8;
+
     .line 4
-    iput-object p1, p0, Lgc8;->a:Ljava/lang/String;
-
     .line 5
-    .line 6
-    iput-object p2, p0, Lgc8;->b:Lmy7;
+    iput-object p2, p0, Lgc8;->c:Ljava/lang/Object;
 
+    .line 6
     .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final onOpChanged(Ljava/lang/String;Ljava/lang/String;)V
-    .locals 0
+.method public final a(Landroid/text/style/ClickableSpan;)V
+    .locals 3
 
     .line 1
-    iget-object p1, p0, Lgc8;->a:Ljava/lang/String;
+    iget-byte v0, p0, Lgc8;->a:B
 
     .line 2
     .line 3
-    invoke-virtual {p1, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    iget-object v1, p0, Lgc8;->c:Ljava/lang/Object;
 
     .line 4
     .line 5
-    .line 6
-    move-result p1
+    iget-object p0, p0, Lgc8;->b:Lhc8;
 
+    .line 6
     .line 7
-    if-eqz p1, :cond_0
+    packed-switch v0, :pswitch_data_0
 
     .line 8
     .line 9
-    iget-object p0, p0, Lgc8;->b:Lmy7;
-
     .line 10
-    .line 11
-    invoke-static {p0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    check-cast v1, Lowe;
 
+    .line 11
     .line 12
+    new-instance v0, Ldb8;
+
     .line 13
     .line 14
-    :cond_0
+    const/4 v2, 0x6
+
+    .line 15
+    invoke-direct {v0, p0, v2}, Ldb8;-><init>(Ljava/lang/Object;B)V
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-interface {v1, p1, p0, v0}, Lowe;->a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    .line 19
+    .line 20
+    .line 21
     return-void
+
+    .line 22
+    :pswitch_0
+    check-cast v1, Lmwe;
+
+    .line 23
+    .line 24
+    invoke-interface {v1, p1, p0}, Lmwe;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    .line 25
+    .line 26
+    .line 27
+    return-void
+
+    .line 28
+    nop
+
+    .line 29
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

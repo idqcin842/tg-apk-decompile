@@ -5,47 +5,47 @@ import java.util.Arrays;
 import java.util.List;
 import java.util.concurrent.Executor;
 import java.util.concurrent.ExecutorService;
-import p000.bb0;
-import p000.cc5;
-import p000.da3;
-import p000.dc5;
-import p000.e6a;
-import p000.ie4;
-import p000.jme;
-import p000.jn2;
-import p000.kn2;
-import p000.ln2;
-import p000.me4;
-import p000.ne4;
-import p000.uh0;
-import p000.v04;
-import p000.vx8;
-import p000.wn2;
+import p000.ao2;
+import p000.dg4;
+import p000.f7a;
+import p000.hg4;
+import p000.idh;
+import p000.ig4;
+import p000.jz8;
+import p000.me5;
+import p000.ne5;
+import p000.nn2;
+import p000.on2;
+import p000.pn2;
+import p000.qb3;
+import p000.ru3;
+import p000.ui0;
+import p000.wb0;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class FirebaseInstallationsRegistrar implements ComponentRegistrar {
     private static final String LIBRARY_NAME = "fire-installations";
 
     /* JADX INFO: Access modifiers changed from: private */
-    public static ne4 lambda$getComponents$0(wn2 wn2Var) {
-        return new me4((ie4) wn2Var.mo5831a(ie4.class), wn2Var.mo5833c(dc5.class), (ExecutorService) wn2Var.mo5836g(new vx8(bb0.class, ExecutorService.class)), new e6a((Executor) wn2Var.mo5836g(new vx8(uh0.class, Executor.class))));
+    public static ig4 lambda$getComponents$0(ao2 ao2Var) {
+        return new hg4((dg4) ao2Var.mo1369a(dg4.class), ao2Var.mo1371d(ne5.class), (ExecutorService) ao2Var.mo1373h(new jz8(wb0.class, ExecutorService.class)), new f7a((Executor) ao2Var.mo1373h(new jz8(ui0.class, Executor.class))));
     }
 
     @Override // com.google.firebase.components.ComponentRegistrar
-    public List<ln2> getComponents() {
-        kn2 m15026b = ln2.m15026b(ne4.class);
-        m15026b.f37213a = LIBRARY_NAME;
-        m15026b.m14246a(da3.m5459a(ie4.class));
-        m15026b.m14246a(new da3(0, 1, dc5.class));
-        m15026b.m14246a(new da3(new vx8(bb0.class, ExecutorService.class), 1, 0));
-        m15026b.m14246a(new da3(new vx8(uh0.class, Executor.class), 1, 0));
-        m15026b.f37218f = new v04((byte) 18);
-        ln2 m14247b = m15026b.m14247b();
-        cc5 cc5Var = new cc5((byte) 0);
-        kn2 m15026b2 = ln2.m15026b(cc5.class);
-        m15026b2.f37217e = true;
-        m15026b2.f37218f = new jn2(cc5Var, (byte) 1);
-        return Arrays.asList(m14247b, m15026b2.m14247b(), jme.m13433a(LIBRARY_NAME, "19.1.2"));
+    public List<pn2> getComponents() {
+        on2 m23123b = pn2.m23123b(ig4.class);
+        m23123b.f51316a = LIBRARY_NAME;
+        m23123b.m18743a(qb3.m24646a(dg4.class));
+        m23123b.m18743a(new qb3(0, 1, ne5.class));
+        m23123b.m18743a(new qb3(new jz8(wb0.class, ExecutorService.class), 1, 0));
+        m23123b.m18743a(new qb3(new jz8(ui0.class, Executor.class), 1, 0));
+        m23123b.f51321f = new ru3((byte) 23);
+        pn2 m18744b = m23123b.m18744b();
+        me5 me5Var = new me5((byte) 0);
+        on2 m23123b2 = pn2.m23123b(me5.class);
+        m23123b2.f51320e = true;
+        m23123b2.f51321f = new nn2(me5Var, (byte) 1);
+        return Arrays.asList(m18744b, m23123b2.m18744b(), idh.m11766a(LIBRARY_NAME, "19.1.2"));
     }
 }

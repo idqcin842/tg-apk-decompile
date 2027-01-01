@@ -1,380 +1,304 @@
-.class public final Lcr8;
-.super Landroid/graphics/drawable/Drawable;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lcr8;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final b:Landroid/graphics/drawable/ShapeDrawable;
-
-.field public final c:Landroid/graphics/Rect;
+.field public final synthetic b:Lorg/telegram/ui/ActionBar/e;
 
 
 # direct methods
-.method public constructor <init>(Lkca;)V
-    .locals 2
-
-    const/4 p1, 0x0
-
-    iput-byte p1, p0, Lcr8;->a:B
-
-    .line 54
-    invoke-direct {p0}, Landroid/graphics/drawable/Drawable;-><init>()V
-
-    const/high16 v0, 0x41800000    # 16.0f
-
-    .line 55
-    invoke-static {v0}, Lnl;->M(F)I
-
-    move-result v1
-
-    invoke-static {v0}, Lnl;->M(F)I
-
-    move-result v0
-
-    invoke-static {v1, v0, p1}, Lgkb;->c0(III)Landroid/graphics/drawable/ShapeDrawable;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lcr8;->b:Landroid/graphics/drawable/ShapeDrawable;
-
-    .line 56
-    new-instance p1, Landroid/graphics/Rect;
-
-    invoke-direct {p1}, Landroid/graphics/Rect;-><init>()V
-
-    iput-object p1, p0, Lcr8;->c:Landroid/graphics/Rect;
-
-    return-void
-.end method
-
-.method public constructor <init>(Lmca;)V
-    .locals 4
+.method public synthetic constructor <init>(Lorg/telegram/ui/ActionBar/e;B)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x1
+    iput-byte p2, p0, Lcr8;->a:B
 
     .line 2
-    iput-byte v0, p0, Lcr8;->a:B
-
     .line 3
-    .line 4
-    invoke-direct {p0}, Landroid/graphics/drawable/Drawable;-><init>()V
+    iput-object p1, p0, Lcr8;->b:Lorg/telegram/ui/ActionBar/e;
 
+    .line 4
     .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 6
     .line 7
-    const/high16 v0, 0x41800000    # 16.0f
-
     .line 8
-    .line 9
-    invoke-static {v0}, Lnl;->M(F)I
-
-    .line 10
-    .line 11
-    .line 12
-    move-result v1
-
-    .line 13
-    invoke-static {v0}, Lnl;->M(F)I
-
-    .line 14
-    .line 15
-    .line 16
-    move-result v0
-
-    .line 17
-    iget-object p1, p1, Lmca;->c:Lckb;
-
-    .line 18
-    .line 19
-    invoke-static {p1}, Lgkb;->t0(Lckb;)I
-
-    .line 20
-    .line 21
-    .line 22
-    move-result v2
-
-    .line 23
-    sget v3, Lgkb;->G6:I
-
-    .line 24
-    .line 25
-    invoke-static {v3, p1}, Lgkb;->w0(ILckb;)I
-
-    .line 26
-    .line 27
-    .line 28
-    move-result p1
-
-    .line 29
-    const v3, 0x3d23d70a    # 0.04f
-
-    .line 30
-    .line 31
-    .line 32
-    invoke-static {v3, p1}, Lgkb;->r1(FI)I
-
-    .line 33
-    .line 34
-    .line 35
-    move-result p1
-
-    .line 36
-    invoke-static {v2, p1}, Lgkb;->v(II)I
-
-    .line 37
-    .line 38
-    .line 39
-    move-result p1
-
-    .line 40
-    invoke-static {v1, v0, p1}, Lgkb;->c0(III)Landroid/graphics/drawable/ShapeDrawable;
-
-    .line 41
-    .line 42
-    .line 43
-    move-result-object p1
-
-    .line 44
-    iput-object p1, p0, Lcr8;->b:Landroid/graphics/drawable/ShapeDrawable;
-
-    .line 45
-    .line 46
-    new-instance p1, Landroid/graphics/Rect;
-
-    .line 47
-    .line 48
-    invoke-direct {p1}, Landroid/graphics/Rect;-><init>()V
-
-    .line 49
-    .line 50
-    .line 51
-    iput-object p1, p0, Lcr8;->c:Landroid/graphics/Rect;
-
-    .line 52
-    .line 53
-    return-void
-.end method
-
-.method private final a(Landroid/graphics/ColorFilter;)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method private final b(Landroid/graphics/ColorFilter;)V
-    .locals 0
-
-    .line 1
     return-void
 .end method
 
 
 # virtual methods
-.method public final draw(Landroid/graphics/Canvas;)V
-    .locals 5
+.method public final run()V
+    .locals 4
 
     .line 1
     iget-byte v0, p0, Lcr8;->a:B
 
     .line 2
     .line 3
-    iget-object v1, p0, Lcr8;->b:Landroid/graphics/drawable/ShapeDrawable;
+    const/4 v1, 0x1
 
     .line 4
+    const/4 v2, 0x0
+
     .line 5
-    const/high16 v2, 0x41000000    # 8.0f
+    const/4 v3, 0x0
 
     .line 6
+    iget-object p0, p0, Lcr8;->b:Lorg/telegram/ui/ActionBar/e;
+
     .line 7
-    const/high16 v3, 0x40000000    # 2.0f
-
     .line 8
-    .line 9
-    iget-object v4, p0, Lcr8;->c:Landroid/graphics/Rect;
+    packed-switch v0, :pswitch_data_0
 
+    .line 9
     .line 10
     .line 11
-    packed-switch v0, :pswitch_data_0
+    invoke-static {p0}, Lq01;->a(Lorg/telegram/ui/ActionBar/e;)Z
 
     .line 12
     .line 13
     .line 14
-    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->getBounds()Landroid/graphics/Rect;
+    move-result v0
 
     .line 15
+    if-eqz v0, :cond_0
+
     .line 16
     .line 17
-    move-result-object p0
+    invoke-static {p0}, Lq01;->b0(Lorg/telegram/ui/ActionBar/e;)Lq01;
 
     .line 18
-    invoke-virtual {v4, p0}, Landroid/graphics/Rect;->set(Landroid/graphics/Rect;)V
-
     .line 19
     .line 20
+    move-result-object p0
+
     .line 21
-    invoke-static {v3}, Lnl;->M(F)I
+    const v0, 0x7f0fcf3e
 
     .line 22
     .line 23
     .line 24
-    move-result p0
+    invoke-static {v0, v3}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 25
-    invoke-static {v2}, Lnl;->M(F)I
-
     .line 26
     .line 27
+    move-result-object v0
+
     .line 28
-    move-result v0
+    const v1, 0x7f0fcf3d
 
     .line 29
-    invoke-virtual {v4, p0, v0}, Landroid/graphics/Rect;->inset(II)V
-
     .line 30
     .line 31
-    .line 32
-    invoke-virtual {v1, v4}, Landroid/graphics/drawable/Drawable;->setBounds(Landroid/graphics/Rect;)V
+    invoke-static {v1, v3}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
+    .line 32
     .line 33
     .line 34
+    move-result-object v1
+
     .line 35
-    invoke-virtual {v1, p1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
+    const v2, 0x7f0e0036
 
     .line 36
     .line 37
     .line 38
-    return-void
+    invoke-virtual {p0, v2, v0, v1}, Lq01;->I(ILjava/lang/CharSequence;Ljava/lang/CharSequence;)Lj01;
 
     .line 39
-    :pswitch_0
-    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->getBounds()Landroid/graphics/Rect;
-
     .line 40
     .line 41
-    .line 42
     move-result-object p0
 
-    .line 43
-    invoke-virtual {v4, p0}, Landroid/graphics/Rect;->set(Landroid/graphics/Rect;)V
+    .line 42
+    invoke-virtual {p0}, Lj01;->j()Lj01;
 
+    .line 43
     .line 44
     .line 45
+    :cond_0
+    return-void
+
     .line 46
-    invoke-static {v3}, Lnl;->M(F)I
+    :pswitch_0
+    new-instance v0, Lorg/telegram/ui/PremiumPreviewFragment;
 
     .line 47
     .line 48
-    .line 49
-    move-result p0
+    const-string v1, "summarize_limit"
 
+    .line 49
     .line 50
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-direct {v0, v2, v1}, Lorg/telegram/ui/PremiumPreviewFragment;-><init>(ILjava/lang/String;)V
 
     .line 51
     .line 52
     .line 53
-    move-result v0
+    invoke-virtual {p0, v0}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
 
     .line 54
-    invoke-virtual {v4, p0, v0}, Landroid/graphics/Rect;->inset(II)V
-
     .line 55
     .line 56
+    return-void
+
     .line 57
-    invoke-virtual {v1, v4}, Landroid/graphics/drawable/Drawable;->setBounds(Landroid/graphics/Rect;)V
+    :pswitch_1
+    invoke-static {v1, p0}, Llbb;->t(ILorg/telegram/ui/ActionBar/e;)V
 
     .line 58
     .line 59
     .line 60
-    invoke-virtual {v1, p1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
+    return-void
 
     .line 61
+    :pswitch_2
+    new-instance v0, Lorg/telegram/ui/ThemeActivity;
+
     .line 62
     .line 63
-    return-void
+    invoke-direct {v0, v2}, Lorg/telegram/ui/ThemeActivity;-><init>(I)V
 
     .line 64
-    nop
-
     .line 65
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
+    .line 66
+    iput-boolean v1, v0, Lorg/telegram/ui/ThemeActivity;->b1:Z
 
-.method public final getOpacity()I
-    .locals 0
+    .line 67
+    .line 68
+    invoke-virtual {p0, v0}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
 
-    .line 1
-    iget-byte p0, p0, Lcr8;->a:B
-
-    .line 2
-    .line 3
-    const/4 p0, -0x2
-
-    .line 4
-    return p0
-.end method
-
-.method public final setAlpha(I)V
-    .locals 1
-
-    .line 1
-    iget-byte v0, p0, Lcr8;->a:B
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object p0, p0, Lcr8;->b:Landroid/graphics/drawable/ShapeDrawable;
-
-    .line 7
-    .line 8
-    invoke-virtual {p0, p1}, Landroid/graphics/drawable/Drawable;->setAlpha(I)V
-
-    .line 9
-    .line 10
-    .line 11
+    .line 69
+    .line 70
+    .line 71
     return-void
 
-    .line 12
-    :pswitch_0
-    iget-object p0, p0, Lcr8;->b:Landroid/graphics/drawable/ShapeDrawable;
+    .line 72
+    :pswitch_3
+    const/16 v0, 0x8
 
-    .line 13
-    .line 14
-    invoke-virtual {p0, p1}, Landroid/graphics/drawable/Drawable;->setAlpha(I)V
+    .line 73
+    .line 74
+    invoke-static {v0, v3, p0}, Lmk;->q0(ILs7e;Lorg/telegram/ui/ActionBar/e;)V
 
-    .line 15
-    .line 16
-    .line 17
+    .line 75
+    .line 76
+    .line 77
     return-void
 
-    .line 18
+    .line 78
+    :pswitch_4
+    const/4 v0, 0x7
+
+    .line 79
+    invoke-static {v0, v3, p0}, Lmk;->q0(ILs7e;Lorg/telegram/ui/ActionBar/e;)V
+
+    .line 80
+    .line 81
+    .line 82
+    return-void
+
+    .line 83
+    :pswitch_5
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getContext()Landroid/content/Context;
+
+    .line 84
+    .line 85
+    .line 86
+    move-result-object v0
+
+    .line 87
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getResourceProvider()Ls7e;
+
+    .line 88
+    .line 89
+    .line 90
+    move-result-object p0
+
+    .line 91
+    invoke-static {v0, p0}, Lmcf;->X0(Landroid/content/Context;Ls7e;)V
+
+    .line 92
+    .line 93
+    .line 94
+    return-void
+
+    .line 95
+    :pswitch_6
+    new-instance v0, Lmcf;
+
+    .line 96
+    .line 97
+    invoke-direct {v0}, Lmcf;-><init>()V
+
+    .line 98
+    .line 99
+    .line 100
+    invoke-virtual {p0, v0}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
+
+    .line 101
+    .line 102
+    .line 103
+    return-void
+
+    .line 104
+    :pswitch_7
+    new-instance v0, Ld39;
+
+    .line 105
+    .line 106
+    invoke-direct {v0}, Ld39;-><init>()V
+
+    .line 107
+    .line 108
+    .line 109
+    invoke-virtual {p0, v0}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
+
+    .line 110
+    .line 111
+    .line 112
+    return-void
+
+    .line 113
+    :pswitch_8
+    new-instance v0, Lorg/telegram/ui/DataSettingsActivity;
+
+    .line 114
+    .line 115
+    invoke-direct {v0}, Lorg/telegram/ui/DataSettingsActivity;-><init>()V
+
+    .line 116
+    .line 117
+    .line 118
+    invoke-virtual {p0, v0}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
+
+    .line 119
+    .line 120
+    .line 121
+    return-void
+
+    .line 122
     nop
 
-    .line 19
+    .line 123
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
         :pswitch_0
     .end packed-switch
-.end method
-
-.method public final setColorFilter(Landroid/graphics/ColorFilter;)V
-    .locals 0
-
-    .line 1
-    iget-byte p0, p0, Lcr8;->a:B
-
-    .line 2
-    .line 3
-    return-void
 .end method

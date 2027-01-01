@@ -1,167 +1,162 @@
 package p000;
 
-import android.animation.Animator;
-import android.os.Bundle;
-import android.util.SparseArray;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.p006ui.ActionBar.C1223a;
+import android.graphics.Rect;
+import android.view.View;
+import java.util.ArrayList;
+import org.telegram.messenger.ImageReceiver;
 import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.p005tl.TL_iv;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class kq1 extends kib {
+public final class kq1 extends jc8 {
 
-    /* renamed from: w0 */
-    public vr1 f37464w0;
+    /* renamed from: a */
+    public final ArrayList f38404a;
 
-    @Override // p000.vib
-    /* renamed from: H */
-    public final void mo14303H(int i, int i2, w07 w07Var) {
-        C1223a c1223a;
-        C1223a c1223a2;
-        r07 m28198T6;
-        vr1 vr1Var = this.f37464w0;
-        if (vr1Var != null) {
-            int min = Math.min(i2, vr1Var.getMessagesController().f11979n4.f60618Y1.m16924f() + i);
-            if (w07Var.m29044d1() != 0 && (m28198T6 = this.f37464w0.m28198T6(w07Var.m29044d1())) != null && !m28198T6.f61809i) {
-                w07Var = m28198T6.f61808h;
-            }
-            if (w07Var != null) {
-                kr1 m14363b = kr1.m14363b(i, min, w07Var);
-                if (m14363b.f37574i != null) {
-                    io1 io1Var = this.f37464w0.f77100a0;
-                    if (io1Var != null && io1Var.getVisibility() == 0) {
-                        c1223a = ((AbstractC1227e) this.f37464w0).actionBar;
-                        if (c1223a != null) {
-                            c1223a2 = ((AbstractC1227e) this.f37464w0).actionBar;
-                            if (c1223a2.m18808C()) {
-                                this.f37464w0.m28127L5(false);
+    /* renamed from: b */
+    public final int[] f38405b = new int[2];
+
+    /* renamed from: c */
+    public final /* synthetic */ pr1 f38406c;
+
+    public kq1(pr1 pr1Var, ArrayList arrayList) {
+        this.f38406c = pr1Var;
+        this.f38404a = arrayList;
+    }
+
+    @Override // p000.jc8, p000.pc8
+    /* renamed from: M */
+    public final qc8 mo19M(h27 h27Var, TLRPC.FileLocation fileLocation, int i, boolean z, boolean z2) {
+        char c;
+        char c2;
+        ImageReceiver imageReceiver;
+        g92 g92Var;
+        h27 messageObject;
+        cj9 cj9Var;
+        TL_iv.PageBlock pageBlock;
+        ImageReceiver imageReceiver2;
+        kq1 kq1Var = this;
+        pr1 pr1Var = kq1Var.f38406c;
+        if (pr1Var.f60155E0 == null || i < 0) {
+            return null;
+        }
+        ArrayList arrayList = kq1Var.f38404a;
+        if (i >= arrayList.size()) {
+            return null;
+        }
+        TL_iv.PageBlock pageBlock2 = (TL_iv.PageBlock) arrayList.get(i);
+        int childCount = pr1Var.f60155E0.getChildCount();
+        int i2 = 0;
+        while (i2 < childCount) {
+            View childAt = pr1Var.f60155E0.getChildAt(i2);
+            boolean z3 = childAt instanceof g92;
+            int[] iArr = kq1Var.f38405b;
+            if (!z3 || (messageObject = (g92Var = (g92) childAt).getMessageObject()) == null || (cj9Var = messageObject.f25418z2) == null) {
+                c = 0;
+                c2 = 1;
+                imageReceiver = null;
+            } else {
+                int[] iArr2 = new int[2];
+                ArrayList arrayList2 = cj9Var.f8663g;
+                int i3 = 0;
+                while (true) {
+                    if (i3 >= arrayList2.size()) {
+                        c = 0;
+                        c2 = 1;
+                        imageReceiver = null;
+                        break;
+                    }
+                    yh9 yh9Var = (yh9) arrayList2.get(i3);
+                    if (yh9Var instanceof li9) {
+                        li9 li9Var = (li9) yh9Var;
+                        pageBlock = li9Var.f40624w0;
+                        imageReceiver2 = li9Var.f37621d0;
+                    } else if (yh9Var instanceof xi9) {
+                        xi9 xi9Var = (xi9) yh9Var;
+                        TL_iv.pageBlockVideo pageblockvideo = xi9Var.f86139w0;
+                        imageReceiver2 = xi9Var.f37621d0;
+                        pageBlock = pageblockvideo;
+                    } else if (yh9Var instanceof di9) {
+                        ArrayList arrayList3 = ((di9) yh9Var).f12152d0;
+                        int size = arrayList3.size();
+                        c = 0;
+                        int i4 = 0;
+                        while (i4 < size) {
+                            Object obj = arrayList3.get(i4);
+                            i4++;
+                            c2 = 1;
+                            rh9 rh9Var = (rh9) obj;
+                            if (rh9Var.f66415b == pageBlock2) {
+                                Rect rect = yh9Var.f89843b;
+                                iArr2[0] = rect.left;
+                                iArr2[1] = yh9Var.f89840Z + rect.top;
+                                imageReceiver = rh9Var.f66416c;
+                                break;
                             }
                         }
-                        this.f37464w0.m28305fc(w07Var, m14363b);
-                        io1 io1Var2 = this.f37464w0.f77100a0;
-                        if (io1Var2 != null) {
-                            io1Var2.mo11934n1();
-                            return;
+                        i3++;
+                    } else {
+                        c = 0;
+                        c2 = 1;
+                        if (yh9Var instanceof pi9) {
+                            pi9 pi9Var = (pi9) yh9Var;
+                            ArrayList arrayList4 = pi9Var.f59377d0;
+                            int i5 = pi9Var.f59380g0;
+                            if (i5 >= 0 && i5 < arrayList4.size() && ((rh9) arrayList4.get(i5)).f66415b == pageBlock2) {
+                                Rect rect2 = yh9Var.f89843b;
+                                iArr2[0] = rect2.left;
+                                iArr2[1] = yh9Var.f89840Z + rect2.top;
+                                imageReceiver = ((rh9) arrayList4.get(i5)).f66416c;
+                                break;
+                            }
+                            i3++;
+                        } else {
+                            pageBlock = null;
+                            imageReceiver2 = null;
+                            if (pageBlock == pageBlock2 && imageReceiver2 != null) {
+                                Rect rect3 = yh9Var.f89843b;
+                                iArr2[c] = rect3.left;
+                                iArr2[c2] = yh9Var.f89840Z + rect3.top;
+                                imageReceiver = imageReceiver2;
+                                break;
+                            }
+                            i3++;
                         }
-                        return;
                     }
-                    vr1 vr1Var2 = this.f37464w0;
-                    vr1Var2.f76774D5 = m14363b;
-                    vr1Var2.f76804F5 = w07Var;
-                    vr1Var2.f77438x5 = new a17(vr1Var2.f77203h != null, vr1Var2.m28248Z7(), ha2.m10385p0(this.f37464w0.f77159e));
-                    vr1 vr1Var3 = this.f37464w0;
-                    vr1Var3.f77438x5.m100f(vr1Var3.f76804F5, vr1Var3.m28198T6(w07Var.m29044d1()), this.f37464w0.mo6991a(), this.f37464w0.f76774D5);
-                    Bundle m30579j = xf4.m30579j(3, "onlySelect", "dialogsType", true);
-                    m30579j.putBoolean("quote", true);
-                    m30579j.putInt("messagesCount", 1);
-                    m30579j.putBoolean("canSelectTopics", true);
-                    gf3 gf3Var = new gf3(m30579j);
-                    vr1 vr1Var4 = this.f37464w0;
-                    gf3Var.f22387E2 = vr1Var4;
-                    vr1Var4.presentFragment(gf3Var);
-                }
-            }
-        }
-    }
-
-    @Override // p000.vib
-    /* renamed from: a */
-    public final boolean mo14304a() {
-        vr1 vr1Var;
-        vr1 vr1Var2 = this.f37464w0;
-        if ((vr1Var2 != null && vr1Var2.mo6991a() == 489000) || (vr1Var = this.f37464w0) == null) {
-            return true;
-        }
-        if (!ib3.m11586B(vr1Var.mo6991a()) && this.f37464w0.m28248Z7()) {
-            return false;
-        }
-        qib qibVar = this.f76125W;
-        return qibVar == null || ((g92) qibVar).getMessageObject() == null || ((g92) this.f76125W).getMessageObject().f78764k == null || !((g92) this.f76125W).getMessageObject().f78764k.noforwards;
-    }
-
-    /* renamed from: c0 */
-    public final void m14305c0(vr1 vr1Var) {
-        int i = 0;
-        while (true) {
-            SparseArray sparseArray = this.f36923p0;
-            if (i >= sparseArray.size()) {
-                sparseArray.clear();
-                mo13353e(false);
-                this.f76105C = null;
-                this.f37464w0 = vr1Var;
-                return;
-            }
-            ((Animator) sparseArray.get(sparseArray.keyAt(i))).cancel();
-            i++;
-        }
-    }
-
-    /* JADX WARN: Code restructure failed: missing block: B:33:0x00a6, code lost:
-    
-        if (r3.f77427w9.f36924q0 == false) goto L42;
-     */
-    @Override // p000.vib
-    /* renamed from: d */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final boolean mo14306d() {
-        qib qibVar;
-        vr1 vr1Var;
-        TLRPC.Chat chat;
-        vr1 vr1Var2 = this.f37464w0;
-        if (vr1Var2 == null || vr1Var2.mo6991a() != 489000) {
-            vr1 vr1Var3 = this.f37464w0;
-            boolean z = (vr1Var3 != null && vr1Var3.m28248Z7()) || !((qibVar = this.f76125W) == null || ((g92) qibVar).getMessageObject() == null || ((g92) this.f76125W).getMessageObject().f78764k == null || !((g92) this.f76125W).getMessageObject().f78764k.noforwards);
-            if (!this.f36926s0 && (vr1Var = this.f37464w0) != null && vr1Var.f77203h == null) {
-                qib qibVar2 = this.f76125W;
-                if (qibVar2 != null) {
-                    if (((g92) qibVar2).getMessageObject() != null && ((g92) this.f76125W).getMessageObject().f78622D != 23 && !((g92) this.f76125W).getMessageObject().m29004T4() && !((g92) this.f76125W).getMessageObject().m28920A3() && (((g92) this.f76125W).getMessageObject().f78825y2 == null || li9.m14936c(((g92) this.f76125W).getMessageObject()))) {
-                        vr1Var = this.f37464w0;
+                    c = 0;
+                    c2 = 1;
+                    if (pageBlock == pageBlock2) {
+                        Rect rect32 = yh9Var.f89843b;
+                        iArr2[c] = rect32.left;
+                        iArr2[c2] = yh9Var.f89840Z + rect32.top;
+                        imageReceiver = imageReceiver2;
+                        break;
                     }
+                    continue;
+                    i3++;
                 }
-                if (!vr1Var.getMessagesController().f11966l4.m4849B(this.f37464w0.f77266l6) && !r7c.m23374C(this.f37464w0.f77266l6) && (!z || (chat = this.f37464w0.f77159e) == null || ha2.m10329B(chat))) {
-                    return true;
+                if (imageReceiver != null) {
+                    childAt.getLocationInWindow(iArr);
+                    iArr[c] = g92Var.getTextX() + iArr2[c] + iArr[c];
+                    iArr[c2] = g92Var.getTextY() + iArr2[c2] + iArr[c2];
                 }
             }
-        }
-        return false;
-    }
-
-    @Override // p000.vib
-    /* renamed from: n */
-    public final int mo3711n() {
-        vr1 vr1Var = this.f37464w0;
-        if (vr1Var == null) {
-            return 0;
-        }
-        return vr1Var.f77111ab;
-    }
-
-    @Override // p000.vib
-    /* renamed from: o */
-    public final int mo4034o() {
-        vr1 vr1Var = this.f37464w0;
-        if (vr1Var == null) {
-            return 0;
-        }
-        return (int) vr1Var.f76983R9;
-    }
-
-    @Override // p000.vib
-    /* renamed from: p */
-    public final ckb mo14307p() {
-        vr1 vr1Var = this.f37464w0;
-        if (vr1Var != null) {
-            return vr1Var.f76779Da;
+            if (imageReceiver != null) {
+                qc8 qc8Var = new qc8();
+                qc8Var.f62590b = iArr[c];
+                qc8Var.f62591c = iArr[c2];
+                qc8Var.f62592d = pr1Var.f60155E0;
+                qc8Var.f62589a = imageReceiver;
+                qc8Var.f62593e = imageReceiver.m18927o();
+                qc8Var.f62596h = imageReceiver.m18946y();
+                qc8Var.f62598j = (int) ((pr1Var.f60462Y9 - pr1Var.f60491aa) - AbstractC0361gm.m8796M(4.0f));
+                qc8Var.f62597i = (int) (pr1Var.m23555C7(ble.f5595c) + pr1Var.f60798w.m31247d() + AbstractC0361gm.m8796M(9.0f) + pr1Var.f60638kb + pr1Var.f60241Jd);
+                return qc8Var;
+            }
+            i2++;
+            kq1Var = this;
         }
         return null;
-    }
-
-    @Override // p000.vib
-    /* renamed from: s */
-    public final int mo14308s(int i) {
-        return gkb.m9653w0(i, this.f37464w0.f76779Da);
     }
 }

@@ -1,45 +1,84 @@
 package p000;
 
-import android.content.Context;
-import android.view.View;
+import android.text.Editable;
+import android.text.TextWatcher;
+import org.telegram.p006ui.Components.EditTextBoldCursor;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class ac4 extends d16 {
+public final class ac4 implements TextWatcher {
 
-    /* renamed from: q */
-    public final /* synthetic */ zc2 f1400q;
+    /* renamed from: a */
+    public final /* synthetic */ byte f1175a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ac4(zc2 zc2Var, Context context) {
-        super(context);
-        this.f1400q = zc2Var;
+    /* renamed from: b */
+    public boolean f1176b;
+
+    /* renamed from: c */
+    public final /* synthetic */ EditTextBoldCursor f1177c;
+
+    public /* synthetic */ ac4(EditTextBoldCursor editTextBoldCursor, byte b) {
+        this.f1175a = b;
+        this.f1177c = editTextBoldCursor;
     }
 
-    /* JADX WARN: Code restructure failed: missing block: B:10:0x0032, code lost:
-    
-        if ((p000.AbstractC1097nl.m16645M(21.0f) + r6.getRight()) > ((p000.hc4) r5.f1400q.f89854J).getMeasuredWidth()) goto L12;
-     */
-    @Override // p000.d16, p000.f59
-    /* renamed from: g */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final void mo750g(View view, e59 e59Var) {
-        int m4834j = m4834j(m4838o(), view);
-        if (m4834j > 0 || (m4834j == 0 && view.getLeft() - AbstractC1097nl.m16645M(21.0f) < 0)) {
-            m4834j += AbstractC1097nl.m16645M(60.0f);
-        } else {
-            if (m4834j >= 0) {
-                if (m4834j == 0) {
+    @Override // android.text.TextWatcher
+    public final void afterTextChanged(Editable editable) {
+        byte b = this.f1175a;
+        EditTextBoldCursor editTextBoldCursor = this.f1177c;
+        switch (b) {
+            case 0:
+                if (!this.f1176b && editable.length() > 32) {
+                    this.f1176b = true;
+                    editable.delete(32, editable.length());
+                    AbstractC0361gm.m8760E3(editTextBoldCursor);
+                    try {
+                        editTextBoldCursor.performHapticFeedback(3, 2);
+                    } catch (Exception unused) {
+                    }
+                    this.f1176b = false;
+                    break;
                 }
-            }
-            m4834j -= AbstractC1097nl.m16645M(60.0f);
+                break;
+            default:
+                if (!this.f1176b && editable.length() > 40) {
+                    this.f1176b = true;
+                    editable.delete(40, editable.length());
+                    AbstractC0361gm.m8760E3(editTextBoldCursor);
+                    try {
+                        editTextBoldCursor.performHapticFeedback(3, 2);
+                    } catch (Exception unused2) {
+                    }
+                    this.f1176b = false;
+                    break;
+                }
+                break;
         }
-        int mo4835k = mo4835k(mo4839p(), view);
-        int max = Math.max(zk7.f90556I2, mo4836m((int) Math.sqrt((mo4835k * mo4835k) + (m4834j * m4834j))));
-        if (max > 0) {
-            e59Var.m6161b(-m4834j, -mo4835k, max, this.f10910j);
-        }
+    }
+
+    @Override // android.text.TextWatcher
+    public final void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+        byte b = this.f1175a;
+    }
+
+    @Override // android.text.TextWatcher
+    public final void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+        byte b = this.f1175a;
+    }
+
+    /* renamed from: a */
+    private final void m484a(int i, int i2, int i3, CharSequence charSequence) {
+    }
+
+    /* renamed from: b */
+    private final void m485b(int i, int i2, int i3, CharSequence charSequence) {
+    }
+
+    /* renamed from: c */
+    private final void m486c(int i, int i2, int i3, CharSequence charSequence) {
+    }
+
+    /* renamed from: d */
+    private final void m487d(int i, int i2, int i3, CharSequence charSequence) {
     }
 }

@@ -1,66 +1,30 @@
 .class public final Lhaf;
-.super Lzef;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
-
-# static fields
-.field private static final zzb:Lhaf;
+# interfaces
+.implements Lcp;
 
 
 # instance fields
-.field private zzd:I
-
-.field private zze:J
-
-.field private zzf:J
-
-.field private zzg:Lhff;
+.field public final a:B
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>(Lw10;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lhaf;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Lhaf;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    sput-object v0, Lhaf;->zzb:Lhaf;
-
-    .line 7
-    .line 8
-    const-class v1, Lhaf;
-
-    .line 9
-    .line 10
-    invoke-static {v1, v0}, Lzef;->e(Ljava/lang/Class;Lzef;)V
-
-    .line 11
-    .line 12
-    .line 13
-    return-void
-.end method
-
-.method public constructor <init>()V
-    .locals 1
-
-    .line 1
-    invoke-direct {p0}, Lzef;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    sget-object v0, Lugf;->d:Lugf;
+    iget-byte p1, p1, Lw10;->a:B
 
     .line 5
     .line 6
-    iput-object v0, p0, Lhaf;->zzg:Lhff;
+    iput-byte p1, p0, Lhaf;->a:B
 
     .line 7
     .line 8
@@ -69,169 +33,195 @@
 
 
 # virtual methods
-.method public final h(ILzef;)Ljava/lang/Object;
-    .locals 4
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 3
 
     .line 1
-    add-int/lit8 p1, p1, -0x1
+    const/4 v0, 0x1
 
     .line 2
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
     .line 3
-    const/4 p0, 0x1
-
     .line 4
-    if-eqz p1, :cond_4
-
     .line 5
+    move-result-object v1
+
     .line 6
-    const/4 p2, 0x5
+    instance-of v2, p1, Lhaf;
 
     .line 7
-    const/4 v0, 0x4
-
     .line 8
-    const/4 v1, 0x3
+    if-eqz v2, :cond_0
 
     .line 9
-    const/4 v2, 0x2
-
     .line 10
-    if-eq p1, v2, :cond_3
+    check-cast p1, Lhaf;
 
     .line 11
     .line 12
-    if-eq p1, v1, :cond_2
+    iget-byte p0, p0, Lhaf;->a:B
 
     .line 13
     .line 14
-    if-eq p1, v0, :cond_1
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 15
     .line 16
-    if-eq p1, p2, :cond_0
-
     .line 17
+    move-result-object p0
+
     .line 18
-    const/4 p0, 0x0
+    iget-byte p1, p1, Lhaf;->a:B
 
     .line 19
-    return-object p0
-
     .line 20
-    :cond_0
-    sget-object p0, Lhaf;->zzb:Lhaf;
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 21
     .line 22
-    return-object p0
-
     .line 23
-    :cond_1
-    new-instance p0, Ld9f;
+    move-result-object p1
 
     .line 24
-    .line 25
-    sget-object p1, Lhaf;->zzb:Lhaf;
+    invoke-static {p0, p1}, Lfgh;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
+    .line 25
     .line 26
     .line 27
-    invoke-direct {p0, p1}, Lyef;-><init>(Lzef;)V
+    move-result p0
 
     .line 28
+    if-eqz p0, :cond_0
+
     .line 29
     .line 30
-    return-object p0
+    invoke-static {v1, v1}, Lfgh;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 31
-    :cond_2
-    new-instance p0, Lhaf;
-
     .line 32
     .line 33
-    invoke-direct {p0}, Lhaf;-><init>()V
+    move-result p0
 
     .line 34
+    if-eqz p0, :cond_0
+
     .line 35
     .line 36
-    return-object p0
+    const/4 p0, 0x0
 
     .line 37
-    :cond_3
-    new-array p1, p2, [Ljava/lang/Object;
+    invoke-static {p0, p0}, Lfgh;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 38
     .line 39
-    const-string p2, "zzd"
-
     .line 40
+    move-result p0
+
     .line 41
-    const/4 v3, 0x0
+    if-eqz p0, :cond_0
 
     .line 42
-    aput-object p2, p1, v3
-
     .line 43
+    sget-object p0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
     .line 44
-    const-string p2, "zze"
-
     .line 45
-    .line 46
-    aput-object p2, p1, p0
+    invoke-static {p0, p0}, Lfgh;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
+    .line 46
     .line 47
     .line 48
-    const-string p0, "zzf"
+    move-result p0
 
     .line 49
-    .line 50
-    aput-object p0, p1, v2
+    if-eqz p0, :cond_0
 
+    .line 50
     .line 51
+    return v0
+
     .line 52
-    const-string p0, "zzg"
+    :cond_0
+    const/4 p0, 0x0
 
     .line 53
-    .line 54
-    aput-object p0, p1, v1
+    return p0
+.end method
 
-    .line 55
-    .line 56
-    const-class p0, Lkaf;
+.method public final hashCode()I
+    .locals 4
 
-    .line 57
-    .line 58
-    aput-object p0, p1, v0
+    .line 1
+    iget-byte p0, p0, Lhaf;->a:B
 
-    .line 59
-    .line 60
-    sget-object p0, Lhaf;->zzb:Lhaf;
+    .line 2
+    .line 3
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    .line 61
-    .line 62
-    new-instance p2, Lvgf;
-
-    .line 63
-    .line 64
-    const-string v0, "\u0001\u0003\u0000\u0001\u0001\u0003\u0003\u0000\u0001\u0000\u0001\u1002\u0000\u0002\u1002\u0001\u0003\u001b"
-
-    .line 65
-    .line 66
-    invoke-direct {p2, p0, v0, p1}, Lvgf;-><init>(Lodf;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    .line 67
-    .line 68
-    .line 69
-    return-object p2
-
-    .line 70
-    :cond_4
-    invoke-static {p0}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
-
-    .line 71
-    .line 72
-    .line 73
+    .line 4
+    .line 5
+    .line 6
     move-result-object p0
 
-    .line 74
-    return-object p0
+    .line 7
+    const/4 v0, 0x1
+
+    .line 8
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v1
+
+    .line 12
+    const/4 v2, 0x4
+
+    .line 13
+    new-array v2, v2, [Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    const/4 v3, 0x0
+
+    .line 16
+    aput-object p0, v2, v3
+
+    .line 17
+    .line 18
+    aput-object v1, v2, v0
+
+    .line 19
+    .line 20
+    const/4 p0, 0x0
+
+    .line 21
+    const/4 v0, 0x2
+
+    .line 22
+    aput-object p0, v2, v0
+
+    .line 23
+    .line 24
+    sget-object p0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    .line 25
+    .line 26
+    const/4 v0, 0x3
+
+    .line 27
+    aput-object p0, v2, v0
+
+    .line 28
+    .line 29
+    invoke-static {v2}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
+
+    .line 30
+    .line 31
+    .line 32
+    move-result p0
+
+    .line 33
+    return p0
 .end method

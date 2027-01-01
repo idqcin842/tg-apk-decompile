@@ -1,11 +1,16 @@
 .class public final Lpq8;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljo7;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# instance fields
-.field public a:Z
+# virtual methods
+.method public final a(I)I
+    .locals 0
 
-.field public b:Lqq8;
+    .line 1
+    sget-object p0, Lorg/telegram/ui/ProfileActivity;->o7:Landroid/graphics/RectF;
 
-.field public c:Lnq8;
+    .line 2
+    .line 3
+    return p1
+.end method

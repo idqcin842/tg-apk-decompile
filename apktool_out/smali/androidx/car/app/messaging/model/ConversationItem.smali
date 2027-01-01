@@ -1,9 +1,9 @@
 .class public Landroidx/car/app/messaging/model/ConversationItem;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Laq5;
+.implements Lrs5;
 
 
 # instance fields
@@ -35,7 +35,7 @@
     .end annotation
 .end field
 
-.field private final mSelf:Lr48;
+.field private final mSelf:Lq68;
 
 .field private final mTitle:Landroidx/car/app/model/CarText;
 
@@ -64,35 +64,35 @@
     iput-object v1, p0, Landroidx/car/app/messaging/model/ConversationItem;->mTitle:Landroidx/car/app/model/CarText;
 
     .line 79
-    new-instance v1, Lr48;
+    new-instance v1, Lq68;
 
     .line 80
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
     .line 81
-    iput-object v0, v1, Lr48;->a:Ljava/lang/CharSequence;
+    iput-object v0, v1, Lq68;->a:Ljava/lang/CharSequence;
 
     const/4 v0, 0x0
 
     .line 82
-    iput-object v0, v1, Lr48;->b:Landroidx/core/graphics/drawable/IconCompat;
+    iput-object v0, v1, Lq68;->b:Landroidx/core/graphics/drawable/IconCompat;
 
     .line 83
-    iput-object v0, v1, Lr48;->c:Ljava/lang/String;
+    iput-object v0, v1, Lq68;->c:Ljava/lang/String;
 
     .line 84
-    iput-object v0, v1, Lr48;->d:Ljava/lang/String;
+    iput-object v0, v1, Lq68;->d:Ljava/lang/String;
 
     const/4 v2, 0x0
 
     .line 85
-    iput-boolean v2, v1, Lr48;->e:Z
+    iput-boolean v2, v1, Lq68;->e:Z
 
     .line 86
-    iput-boolean v2, v1, Lr48;->f:Z
+    iput-boolean v2, v1, Lq68;->f:Z
 
     .line 87
-    iput-object v1, p0, Landroidx/car/app/messaging/model/ConversationItem;->mSelf:Lr48;
+    iput-object v1, p0, Landroidx/car/app/messaging/model/ConversationItem;->mSelf:Lq68;
 
     .line 88
     iput-object v0, p0, Landroidx/car/app/messaging/model/ConversationItem;->mIcon:Landroidx/car/app/model/CarIcon;
@@ -110,12 +110,12 @@
     .line 91
     new-instance v0, Landroidx/car/app/messaging/model/ConversationCallbackDelegateImpl;
 
-    new-instance v1, Lx5f;
+    new-instance v1, Lvvg;
 
-    const/16 v2, 0xf
+    const/16 v2, 0x10
 
     .line 92
-    invoke-direct {v1, v2}, Lx5f;-><init>(B)V
+    invoke-direct {v1, v2}, Lvvg;-><init>(B)V
 
     .line 93
     invoke-direct {v0, v1}, Landroidx/car/app/messaging/model/ConversationCallbackDelegateImpl;-><init>(Llu2;)V
@@ -165,11 +165,11 @@
 
     .line 17
     .line 18
-    iget-object v0, p1, Lnu2;->c:Lr48;
+    iget-object v0, p1, Lnu2;->c:Lq68;
 
     .line 19
     .line 20
-    invoke-static {v0}, Landroidx/car/app/messaging/model/ConversationItem;->validateSender(Lr48;)Lr48;
+    invoke-static {v0}, Landroidx/car/app/messaging/model/ConversationItem;->validateSender(Lq68;)Lq68;
 
     .line 21
     .line 22
@@ -177,7 +177,7 @@
     move-result-object v0
 
     .line 24
-    iput-object v0, p0, Landroidx/car/app/messaging/model/ConversationItem;->mSelf:Lr48;
+    iput-object v0, p0, Landroidx/car/app/messaging/model/ConversationItem;->mSelf:Lq68;
 
     .line 25
     .line 26
@@ -201,7 +201,7 @@
 
     .line 35
     .line 36
-    invoke-static {v0}, Lerd;->a(Ljava/util/List;)Ljava/util/List;
+    invoke-static {v0}, Lmjg;->a(Ljava/util/List;)Ljava/util/List;
 
     .line 37
     .line 38
@@ -251,7 +251,7 @@
 
     .line 61
     .line 62
-    invoke-static {p1}, Lerd;->a(Ljava/util/List;)Ljava/util/List;
+    invoke-static {p1}, Lmjg;->a(Ljava/util/List;)Ljava/util/List;
 
     .line 63
     .line 64
@@ -271,7 +271,7 @@
 
     .line 70
     .line 71
-    invoke-static {p0}, Lwdb;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
 
     .line 72
     .line 73
@@ -282,7 +282,7 @@
     throw p0
 .end method
 
-.method public static validateSender(Lr48;)Lr48;
+.method public static validateSender(Lq68;)Lq68;
     .locals 1
 
     .line 1
@@ -291,7 +291,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Lr48;->a:Ljava/lang/CharSequence;
+    iget-object v0, p0, Lq68;->a:Ljava/lang/CharSequence;
 
     .line 5
     .line 6
@@ -300,7 +300,7 @@
     .line 7
     .line 8
     .line 9
-    iget-object v0, p0, Lr48;->d:Ljava/lang/String;
+    iget-object v0, p0, Lq68;->d:Ljava/lang/String;
 
     .line 10
     .line 11
@@ -408,7 +408,7 @@
 
     .line 42
     .line 43
-    invoke-virtual {p0}, Landroidx/car/app/messaging/model/ConversationItem;->getSelf()Lr48;
+    invoke-virtual {p0}, Landroidx/car/app/messaging/model/ConversationItem;->getSelf()Lq68;
 
     .line 44
     .line 45
@@ -416,7 +416,7 @@
     move-result-object v1
 
     .line 47
-    invoke-virtual {p1}, Landroidx/car/app/messaging/model/ConversationItem;->getSelf()Lr48;
+    invoke-virtual {p1}, Landroidx/car/app/messaging/model/ConversationItem;->getSelf()Lq68;
 
     .line 48
     .line 49
@@ -424,7 +424,7 @@
     move-result-object v3
 
     .line 51
-    invoke-static {v1, v3}, Lrqe;->a(Lr48;Lr48;)Z
+    invoke-static {v1, v3}, Lxgh;->a(Lq68;Lq68;)Z
 
     .line 52
     .line 53
@@ -566,11 +566,11 @@
     return-object p0
 .end method
 
-.method public getSelf()Lr48;
+.method public getSelf()Lq68;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Landroidx/car/app/messaging/model/ConversationItem;->mSelf:Lr48;
+    iget-object p0, p0, Landroidx/car/app/messaging/model/ConversationItem;->mSelf:Lq68;
 
     .line 2
     .line 3
@@ -592,7 +592,7 @@
     .locals 8
 
     .line 1
-    invoke-virtual {p0}, Landroidx/car/app/messaging/model/ConversationItem;->getSelf()Lr48;
+    invoke-virtual {p0}, Landroidx/car/app/messaging/model/ConversationItem;->getSelf()Lq68;
 
     .line 2
     .line 3
@@ -600,7 +600,7 @@
     move-result-object v0
 
     .line 5
-    invoke-static {v0}, Lrqe;->b(Lr48;)I
+    invoke-static {v0}, Lxgh;->b(Lq68;)I
 
     .line 6
     .line 7

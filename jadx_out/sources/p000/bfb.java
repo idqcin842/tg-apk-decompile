@@ -1,37 +1,17 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.OutputSerializedData;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class bfb {
-
-    /* renamed from: a */
-    public final int f5673a;
-
-    /* renamed from: b */
-    public final int f5674b;
-
-    public bfb(int i, int i2) {
-        this.f5673a = i;
-        this.f5674b = i2;
+public final class bfb extends zeb {
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "botAppNotModified";
     }
 
-    /* renamed from: a */
-    public final int m2734a() {
-        return this.f5674b - this.f5673a;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (obj == null || bfb.class != obj.getClass()) {
-            return false;
-        }
-        bfb bfbVar = (bfb) obj;
-        return this.f5674b == bfbVar.f5674b && this.f5673a == bfbVar.f5673a;
-    }
-
-    public final int hashCode() {
-        return (this.f5673a * 31) + this.f5674b;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1571189943);
     }
 }

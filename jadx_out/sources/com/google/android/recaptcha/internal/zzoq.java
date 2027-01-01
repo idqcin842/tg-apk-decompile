@@ -1,8 +1,8 @@
 package com.google.android.recaptcha.internal;
 
-import p000.nw6;
+import p000.ax6;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 enum zzoq {
     BOOLEAN,
@@ -23,7 +23,7 @@ enum zzoq {
         if (obj instanceof Double) {
             return DOUBLE;
         }
-        nw6.m17088f("invalid tag type: ".concat(String.valueOf(obj.getClass())));
+        ax6.m1733e("invalid tag type: ".concat(String.valueOf(obj.getClass())));
         return null;
     }
 }

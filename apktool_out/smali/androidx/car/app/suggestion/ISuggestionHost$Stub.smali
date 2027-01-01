@@ -1,6 +1,6 @@
 .class public abstract Landroidx/car/app/suggestion/ISuggestionHost$Stub;
 .super Landroid/os/Binder;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Landroidx/car/app/suggestion/ISuggestionHost;
@@ -184,7 +184,7 @@
 
     .line 31
     :cond_2
-    sget-object p1, Le01;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object p1, Lu01;->CREATOR:Landroid/os/Parcelable$Creator;
 
     .line 32
     .line 33
@@ -216,11 +216,11 @@
 
     .line 45
     :goto_0
-    check-cast p1, Le01;
+    check-cast p1, Lu01;
 
     .line 46
     .line 47
-    invoke-interface {p0, p1}, Landroidx/car/app/suggestion/ISuggestionHost;->updateSuggestions(Le01;)V
+    invoke-interface {p0, p1}, Landroidx/car/app/suggestion/ISuggestionHost;->updateSuggestions(Lu01;)V
 
     .line 48
     .line 49

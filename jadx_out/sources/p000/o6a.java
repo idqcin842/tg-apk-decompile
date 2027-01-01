@@ -1,32 +1,52 @@
 package p000;
 
-import android.view.View;
-import org.telegram.p006ui.Components.Switch;
-import org.telegram.tgnet.TLRPC;
+import android.content.Context;
+import android.text.TextUtils;
+import android.widget.LinearLayout;
+import android.widget.TextView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class o6a implements View.OnClickListener {
+public final class o6a extends LinearLayout {
 
     /* renamed from: a */
-    public final /* synthetic */ wv1 f48000a;
+    public final tia f49597a;
 
     /* renamed from: b */
-    public final /* synthetic */ TLRPC.TL_authorization f48001b;
+    public final TextView f49598b;
 
     /* renamed from: c */
-    public final /* synthetic */ r6a f48002c;
+    public final TextView f49599c;
 
-    public o6a(r6a r6aVar, wv1 wv1Var, TLRPC.TL_authorization tL_authorization) {
-        this.f48002c = r6aVar;
-        this.f48000a = wv1Var;
-        this.f48001b = tL_authorization;
-    }
-
-    @Override // android.view.View.OnClickListener
-    public final void onClick(View view) {
-        ((Switch) this.f48000a.f81570f).m19224c(!r3.f52082h, true);
-        this.f48001b.encrypted_requests_disabled = !r3.f52082h;
-        this.f48002c.m23332z0();
+    public o6a(Context context, s7e s7eVar) {
+        super(context);
+        setLayoutParams(new a69(-1, -2));
+        setOrientation(0);
+        setGravity(16);
+        int m8796M = AbstractC0361gm.m8796M(14.0f);
+        int i = m8796M / 2;
+        setPadding(m8796M, i, m8796M, i);
+        tia tiaVar = new tia(context);
+        this.f49597a = tiaVar;
+        addView(tiaVar, zch.m33987c(40.0f, 40));
+        LinearLayout linearLayout = new LinearLayout(context);
+        linearLayout.setOrientation(1);
+        addView(linearLayout, zch.m33997m(1.0f, 0, -1, 12, 0, 0));
+        TextView textView = new TextView(context);
+        this.f49598b = textView;
+        int i2 = w7e.f82114y8;
+        z8e.m33887W(textView, i2, s7eVar);
+        textView.setTextSize(1, 16.0f);
+        textView.setTag(textView);
+        textView.setMaxLines(1);
+        linearLayout.addView(textView);
+        TextView textView2 = new TextView(context);
+        this.f49599c = textView2;
+        z8e.m33888X(textView2, z8e.m33899g(i2, xm7.f86732l1), s7eVar);
+        textView2.setTextSize(1, 14.0f);
+        textView2.setTag(textView2);
+        textView2.setMaxLines(1);
+        textView2.setEllipsize(TextUtils.TruncateAt.END);
+        linearLayout.addView(textView2);
     }
 }

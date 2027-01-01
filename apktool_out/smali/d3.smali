@@ -1,27 +1,27 @@
 .class public Ld3;
-.super Lt7a;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lt8a;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
 .field public final b:Ljava/util/Map;
 
-.field public final synthetic c:Lye7;
+.field public final synthetic c:Lx2;
 
 
 # direct methods
-.method public constructor <init>(Lye7;Ljava/util/Map;)V
+.method public constructor <init>(Lx2;Ljava/util/Map;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Ld3;->c:Lye7;
+    iput-object p1, p0, Ld3;->c:Lx2;
 
     .line 2
     .line 3
     const/4 p1, 0x0
 
     .line 4
-    invoke-direct {p0, p1}, Lt7a;-><init>(B)V
+    invoke-direct {p0, p1}, Lt8a;-><init>(B)V
 
     .line 5
     .line 6
@@ -309,18 +309,18 @@
     .line 17
     .line 18
     .line 19
-    iget-object p0, p0, Ld3;->c:Lye7;
+    iget-object p0, p0, Ld3;->c:Lx2;
 
     .line 20
     .line 21
-    iget p1, p0, Lye7;->f:I
+    iget p1, p0, Lx2;->f:I
 
     .line 22
     .line 23
     sub-int/2addr p1, v1
 
     .line 24
-    iput p1, p0, Lye7;->f:I
+    iput p1, p0, Lx2;->f:I
 
     .line 25
     .line 26

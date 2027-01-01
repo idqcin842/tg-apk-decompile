@@ -1,11 +1,11 @@
 package com.google.android.recaptcha.internal;
 
-import p000.AbstractC1442pw;
+import p000.AbstractC0409hx;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 final class zzve extends IllegalArgumentException {
     public zzve(int i, int i2) {
-        super(AbstractC1442pw.m22207j(i, i2, "Unpaired surrogate at index ", " of "));
+        super(AbstractC0409hx.m11228i(i, i2, "Unpaired surrogate at index ", " of "));
     }
 }

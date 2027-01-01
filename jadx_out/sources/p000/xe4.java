@@ -1,80 +1,41 @@
 package p000;
 
-import android.os.Bundle;
-import com.google.android.gms.tasks.CancellationToken;
-import com.google.android.gms.tasks.TaskCompletionSource;
-import java.util.concurrent.CancellationException;
-import org.json.JSONObject;
-import org.telegram.tgnet.ConnectionsManager;
-import org.telegram.tgnet.TLRPC;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.FiltersSetupActivity;
+import org.telegram.p006ui.PremiumPreviewFragment;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class xe4 implements zx2 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class xe4 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ CancellationToken f83602a;
+    public final /* synthetic */ byte f85745a;
 
     /* renamed from: b */
-    public final /* synthetic */ TaskCompletionSource f83603b;
+    public final /* synthetic */ FiltersSetupActivity f85746b;
 
-    /* renamed from: c */
-    public final /* synthetic */ e26 f83604c;
-
-    /* renamed from: d */
-    public final /* synthetic */ int f83605d;
-
-    /* renamed from: e */
-    public final /* synthetic */ Runnable[] f83606e;
-
-    public xe4(CancellationToken cancellationToken, TaskCompletionSource taskCompletionSource, e26 e26Var, int i, Runnable[] runnableArr) {
-        this.f83602a = cancellationToken;
-        this.f83603b = taskCompletionSource;
-        this.f83604c = e26Var;
-        this.f83605d = i;
-        this.f83606e = runnableArr;
+    public /* synthetic */ xe4(FiltersSetupActivity filtersSetupActivity, byte b) {
+        this.f85745a = b;
+        this.f85746b = filtersSetupActivity;
     }
 
-    @Override // p000.zx2
-    /* renamed from: n */
-    public final void mo1126n(Object obj) {
-        zq4 zq4Var = (zq4) obj;
-        if (this.f83602a.isCancellationRequested()) {
-            return;
-        }
-        boolean z = zq4Var instanceof ek7;
-        TaskCompletionSource taskCompletionSource = this.f83603b;
-        if (z) {
-            taskCompletionSource.trySetException(new Exception("EMPTY"));
-        } else if ((zq4Var instanceof wq4) || (zq4Var instanceof ar4)) {
-            taskCompletionSource.trySetException(new CancellationException());
-        } else {
-            taskCompletionSource.trySetException(zq4Var);
-        }
-    }
-
-    @Override // p000.zx2
-    public final void onResult(Object obj) {
-        cr4 cr4Var = (cr4) obj;
-        TaskCompletionSource taskCompletionSource = this.f83603b;
-        CancellationToken cancellationToken = this.f83602a;
-        if (cancellationToken.isCancellationRequested()) {
-            return;
-        }
-        try {
-            String string = new JSONObject(((Bundle) cr4Var.f9966a.f81948a).getString("androidx.credentials.BUNDLE_KEY_REQUEST_JSON")).getJSONObject("data").getJSONObject("vp_token").getJSONArray("firebase").getString(0);
-            this.f83604c.run();
-            TLRPC.TL_auth_finishFirebasePnvLogin tL_auth_finishFirebasePnvLogin = new TLRPC.TL_auth_finishFirebasePnvLogin();
-            tL_auth_finishFirebasePnvLogin.google_token = string;
-            int i = this.f83605d;
-            kq2 kq2Var = new kq2(i, ConnectionsManager.getInstance(i).sendRequestTyped(tL_auth_finishFirebasePnvLogin, new ExecutorC1125oc((byte) 0), new bc2(cancellationToken, taskCompletionSource, (byte) 13), 8), (byte) 3);
-            Runnable[] runnableArr = this.f83606e;
-            runnableArr[0] = kq2Var;
-            if (cancellationToken.isCancellationRequested()) {
-                runnableArr[0].run();
-            }
-        } catch (Exception e) {
-            taskCompletionSource.trySetException(e);
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f85745a;
+        FiltersSetupActivity filtersSetupActivity = this.f85746b;
+        switch (b) {
+            case 0:
+                filtersSetupActivity.presentFragment(new PremiumPreviewFragment(0, "settings"));
+                break;
+            case 1:
+                filtersSetupActivity.f54461a.m18288k1(new jr3(filtersSetupActivity, (byte) 20));
+                break;
+            case 2:
+                filtersSetupActivity.showDialog(new jk8((AbstractC1224e) filtersSetupActivity, 9, true));
+                break;
+            default:
+                filtersSetupActivity.getMessagesController().m25799p3(true, null);
+                break;
         }
     }
 }

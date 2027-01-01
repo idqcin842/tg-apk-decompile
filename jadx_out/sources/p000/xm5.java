@@ -1,77 +1,149 @@
 package p000;
 
-import android.graphics.Insets;
+import android.animation.AnimatorSet;
+import android.animation.ObjectAnimator;
+import android.animation.ValueAnimator;
+import android.app.Activity;
+import android.graphics.Canvas;
+import android.util.Property;
+import android.view.View;
+import android.widget.FrameLayout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class xm5 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class xm5 extends FrameLayout {
+
+    /* renamed from: a */
+    public final wm5 f86471a;
+
+    /* renamed from: b */
+    public final mc0 f86472b;
+
+    /* renamed from: c */
+    public AnimatorSet f86473c;
+
+    /* renamed from: d */
+    public boolean f86474d;
 
     /* renamed from: e */
-    public static final xm5 f84283e = new xm5(0, 0, 0, 0);
+    public boolean f86475e;
+
+    /* renamed from: f */
+    public final boolean f86476f;
+
+    public xm5(Activity activity) {
+        super(activity);
+        wm5 wm5Var = new wm5(AbstractC0361gm.m8796M(104.0f), AbstractC0361gm.m8796M(111.0f), AbstractC0361gm.m8796M(12.0f), 8);
+        this.f86471a = wm5Var;
+        wm5Var.m31160b(3.0d);
+        if (!wm5Var.f83261e) {
+            invalidate();
+        }
+        wm5Var.f83261e = true;
+        mc0 mc0Var = new mc0(activity);
+        this.f86472b = mc0Var;
+        addView(mc0Var, zch.m33989e(xm7.f86598R1, xm7.f86598R1, 17));
+        setWillNotDraw(false);
+        AnimatorSet animatorSet = new AnimatorSet();
+        this.f86473c = animatorSet;
+        animatorSet.playTogether(ObjectAnimator.ofFloat(this, (Property<xm5, Float>) View.SCALE_X, 1.0f, 1.05f, 1.0f, 1.05f, 1.0f), ObjectAnimator.ofFloat(this, (Property<xm5, Float>) View.SCALE_Y, 1.0f, 1.05f, 1.0f, 1.05f, 1.0f));
+        this.f86473c.setInterpolator(b03.f3707g);
+        this.f86473c.setDuration(3000L);
+        boolean m25977e = rdh.m25977e(512);
+        this.f86476f = m25977e;
+        if (m25977e) {
+            this.f86473c.start();
+        }
+        setClipChildren(false);
+    }
 
     /* renamed from: a */
-    public final int f84284a;
-
-    /* renamed from: b */
-    public final int f84285b;
-
-    /* renamed from: c */
-    public final int f84286c;
-
-    /* renamed from: d */
-    public final int f84287d;
-
-    public xm5(int i, int i2, int i3, int i4) {
-        this.f84284a = i;
-        this.f84285b = i2;
-        this.f84286c = i3;
-        this.f84287d = i4;
-    }
-
-    /* renamed from: a */
-    public static xm5 m30780a(xm5 xm5Var, xm5 xm5Var2) {
-        return m30781b(Math.max(xm5Var.f84284a, xm5Var2.f84284a), Math.max(xm5Var.f84285b, xm5Var2.f84285b), Math.max(xm5Var.f84286c, xm5Var2.f84286c), Math.max(xm5Var.f84287d, xm5Var2.f84287d));
+    public final void m32089a() {
+        if (this.f86474d) {
+            return;
+        }
+        AnimatorSet animatorSet = this.f86473c;
+        if (animatorSet != null) {
+            animatorSet.cancel();
+        }
+        this.f86474d = true;
+        AnimatorSet animatorSet2 = new AnimatorSet();
+        this.f86473c = animatorSet2;
+        animatorSet2.playTogether(ObjectAnimator.ofFloat(this, (Property<xm5, Float>) View.SCALE_X, getScaleX(), 1.05f, 1.0f), ObjectAnimator.ofFloat(this, (Property<xm5, Float>) View.SCALE_Y, getScaleY(), 1.05f, 1.0f));
+        this.f86473c.setInterpolator(b03.f3707g);
+        this.f86473c.setDuration(400L);
+        this.f86473c.start();
     }
 
     /* renamed from: b */
-    public static xm5 m30781b(int i, int i2, int i3, int i4) {
-        return (i == 0 && i2 == 0 && i3 == 0 && i4 == 0) ? f84283e : new xm5(i, i2, i3, i4);
-    }
-
-    /* renamed from: c */
-    public static xm5 m30782c(Insets insets) {
-        int i;
-        int i2;
-        int i3;
-        int i4;
-        i = insets.left;
-        i2 = insets.top;
-        i3 = insets.right;
-        i4 = insets.bottom;
-        return m30781b(i, i2, i3, i4);
-    }
-
-    /* renamed from: d */
-    public final Insets m30783d() {
-        return AbstractC0105bs.m3217m(this.f84284a, this.f84285b, this.f84286c, this.f84287d);
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    public final void m32090b(boolean z, boolean z2) {
+        ValueAnimator ofFloat;
+        if (this.f86475e != z) {
+            this.f86475e = z;
+            wm5 wm5Var = this.f86471a;
+            if (z) {
+                wm5Var.m31160b(3.0d);
+            }
+            if (wm5Var.f83264h != z) {
+                wm5Var.f83264h = z;
+                ValueAnimator valueAnimator = wm5Var.f83266j;
+                if (valueAnimator != null) {
+                    valueAnimator.removeAllUpdateListeners();
+                    wm5Var.f83266j.cancel();
+                }
+                if (z) {
+                    ofFloat = ValueAnimator.ofFloat(wm5Var.f83265i, 0.0f);
+                    wm5Var.f83266j = ofFloat;
+                    wm5Var.f83267k = (int) (2000.0f / AbstractC0361gm.f23083t);
+                } else {
+                    wm5Var.f83267k = 0;
+                    ofFloat = ValueAnimator.ofFloat(wm5Var.f83265i, 1.0f);
+                    wm5Var.f83266j = ofFloat;
+                }
+                ofFloat.addUpdateListener(new q64((Object) wm5Var, (byte) 24));
+                ValueAnimator valueAnimator2 = wm5Var.f83266j;
+                if (z2) {
+                    valueAnimator2.setDuration(150L);
+                } else {
+                    valueAnimator2.setDuration(1000L);
+                }
+                wm5Var.f83266j.start();
+                invalidate();
+            }
         }
-        if (obj == null || xm5.class != obj.getClass()) {
-            return false;
+    }
+
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        if (this.f86476f) {
+            wm5 wm5Var = this.f86471a;
+            wm5Var.m31161c();
+            wm5Var.m31159a(canvas, getWidth() / 2, getHeight() / 2, this);
         }
-        xm5 xm5Var = (xm5) obj;
-        return this.f84287d == xm5Var.f84287d && this.f84284a == xm5Var.f84284a && this.f84286c == xm5Var.f84286c && this.f84285b == xm5Var.f84285b;
+        super.onDraw(canvas);
     }
 
-    public final int hashCode() {
-        return (((((this.f84284a * 31) + this.f84285b) * 31) + this.f84286c) * 31) + this.f84287d;
+    public void setAmplitude(double d) {
+        if (this.f86475e) {
+            return;
+        }
+        wm5 wm5Var = this.f86471a;
+        if (d > 1.5d) {
+            wm5Var.m31160b(d);
+        } else {
+            wm5Var.m31160b(0.0d);
+        }
     }
 
-    public final String toString() {
-        return "Insets{left=" + this.f84284a + ", top=" + this.f84285b + ", right=" + this.f84286c + ", bottom=" + this.f84287d + '}';
+    public void setRoundRadius(int i) {
+        this.f86472b.setRoundRadius(i);
+    }
+
+    public void setShowWaves(boolean z) {
+        wm5 wm5Var = this.f86471a;
+        if (wm5Var.f83261e != z) {
+            invalidate();
+        }
+        wm5Var.f83261e = z;
     }
 }

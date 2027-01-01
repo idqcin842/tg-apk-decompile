@@ -1,21 +1,21 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class qo2 {
 
     /* renamed from: a */
-    public int f60303a;
+    public final af0 f63535a;
 
     /* renamed from: b */
-    public final int f60304b;
+    public final oo2 f63536b;
 
-    public qo2(int i, int i2) {
-        this.f60303a = i;
-        this.f60304b = i2;
-    }
+    /* renamed from: c */
+    public final po2 f63537c;
 
-    public final String toString() {
-        return "Entry{count=" + this.f60303a + ", offset=" + this.f60304b + '}';
+    public qo2(af0 af0Var, oo2 oo2Var, po2 po2Var) {
+        this.f63535a = af0Var;
+        this.f63536b = oo2Var;
+        this.f63537c = po2Var;
     }
 }

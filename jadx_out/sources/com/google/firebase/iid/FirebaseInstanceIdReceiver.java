@@ -9,23 +9,23 @@ import android.util.Log;
 import java.lang.ref.SoftReference;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
-import p000.RunnableC1082n6;
-import p000.voe;
-import p000.xn7;
+import p000.RunnableC1045m6;
+import p000.reh;
+import p000.wp7;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class FirebaseInstanceIdReceiver extends BroadcastReceiver {
 
     /* renamed from: a */
-    public static SoftReference f9826a;
+    public static SoftReference f9510a;
 
     /* renamed from: b */
-    public static SoftReference f9827b;
+    public static SoftReference f9511b;
 
     /* renamed from: a */
-    public static int m4494a(Intent intent) {
+    public static int m4000a(Intent intent) {
         PendingIntent pendingIntent = (PendingIntent) intent.getParcelableExtra("pending_intent");
         if (pendingIntent != null) {
             try {
@@ -45,10 +45,10 @@ public final class FirebaseInstanceIdReceiver extends BroadcastReceiver {
             return 500;
         }
         Intent putExtras = new Intent("com.google.firebase.messaging.NOTIFICATION_DISMISS").putExtras(extras);
-        if (!voe.m27689d(putExtras)) {
+        if (!reh.m26057d(putExtras)) {
             return -1;
         }
-        voe.m27688c("_nd", putExtras.getExtras());
+        reh.m26056c("_nd", putExtras.getExtras());
         return -1;
     }
 
@@ -61,14 +61,14 @@ public final class FirebaseInstanceIdReceiver extends BroadcastReceiver {
         boolean isOrderedBroadcast = isOrderedBroadcast();
         BroadcastReceiver.PendingResult goAsync = goAsync();
         synchronized (FirebaseInstanceIdReceiver.class) {
-            SoftReference softReference = f9826a;
+            SoftReference softReference = f9510a;
             ExecutorService executorService2 = softReference != null ? (ExecutorService) softReference.get() : null;
             if (executorService2 == null) {
-                executorService2 = Executors.unconfigurableExecutorService(Executors.newCachedThreadPool(new xn7("firebase-iid-executor")));
-                f9826a = new SoftReference(executorService2);
+                executorService2 = Executors.unconfigurableExecutorService(Executors.newCachedThreadPool(new wp7("firebase-iid-executor")));
+                f9510a = new SoftReference(executorService2);
             }
             executorService = executorService2;
         }
-        executorService.execute(new RunnableC1082n6(this, intent, context, isOrderedBroadcast, goAsync));
+        executorService.execute(new RunnableC1045m6(this, intent, context, isOrderedBroadcast, goAsync));
     }
 }

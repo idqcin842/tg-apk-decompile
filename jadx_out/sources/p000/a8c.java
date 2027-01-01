@@ -1,49 +1,45 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public enum a8c implements Parcelable {
-    /* JADX INFO: Fake field, exist only in values array */
-    USER_VERIFICATION_REQUIRED("required"),
-    /* JADX INFO: Fake field, exist only in values array */
-    USER_VERIFICATION_PREFERRED("preferred"),
-    /* JADX INFO: Fake field, exist only in values array */
-    USER_VERIFICATION_DISCOURAGED("discouraged");
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class a8c extends o7c {
+    private int flags;
 
-    public static final Parcelable.Creator<a8c> CREATOR = new pad((byte) 21);
-
-    /* renamed from: a */
-    public final String f762a;
-
-    a8c(String str) {
-        this.f762a = str;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "phoneCallRequested";
     }
 
-    /* renamed from: a */
-    public static a8c m484a(String str) {
-        for (a8c a8cVar : values()) {
-            if (str.equals(a8cVar.f762a)) {
-                return a8cVar;
-            }
-        }
-        throw new hdd(xf4.m30593x("User verification requirement ", str, " not supported"));
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.video = TLObject.hasFlag(readInt32, 64);
+        this.f49692id = inputSerializedData.readInt64(z);
+        this.access_hash = inputSerializedData.readInt64(z);
+        this.date = inputSerializedData.readInt32(z);
+        this.admin_id = inputSerializedData.readInt64(z);
+        this.participant_id = inputSerializedData.readInt64(z);
+        this.g_a_hash = inputSerializedData.readByteArray(z);
+        this.protocol = u7c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
     }
 
-    @Override // android.os.Parcelable
-    public final int describeContents() {
-        return 0;
-    }
-
-    @Override // java.lang.Enum
-    public final String toString() {
-        return this.f762a;
-    }
-
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        parcel.writeString(this.f762a);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(347139340);
+        int flag = TLObject.setFlag(this.flags, 64, this.video);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeInt64(this.f49692id);
+        outputSerializedData.writeInt64(this.access_hash);
+        outputSerializedData.writeInt32(this.date);
+        outputSerializedData.writeInt64(this.admin_id);
+        outputSerializedData.writeInt64(this.participant_id);
+        outputSerializedData.writeByteArray(this.g_a_hash);
+        this.protocol.serializeToStream(outputSerializedData);
     }
 }

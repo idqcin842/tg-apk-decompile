@@ -1,44 +1,65 @@
 package p000;
 
-import android.graphics.drawable.Drawable;
-import org.telegram.p006ui.ActionBar.ActionBarPopupWindow$ActionBarPopupWindowLayout;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class bia {
+public final /* synthetic */ class bia implements View.OnClickListener {
 
     /* renamed from: a */
-    public final ActionBarPopupWindow$ActionBarPopupWindowLayout f5901a;
+    public final /* synthetic */ byte f5410a;
 
     /* renamed from: b */
-    public final Drawable f5902b;
+    public final /* synthetic */ gia f5411b;
 
-    /* renamed from: c */
-    public final Drawable f5903c;
+    public /* synthetic */ bia(gia giaVar, byte b) {
+        this.f5410a = b;
+        this.f5411b = giaVar;
+    }
 
-    /* renamed from: d */
-    public final int f5904d;
-
-    /* renamed from: e */
-    public final int f5905e;
-
-    /* renamed from: f */
-    public final int f5906f;
-
-    /* renamed from: g */
-    public final int f5907g;
-
-    /* renamed from: h */
-    public final int f5908h;
-
-    public bia(ActionBarPopupWindow$ActionBarPopupWindowLayout actionBarPopupWindow$ActionBarPopupWindowLayout) {
-        this.f5901a = actionBarPopupWindow$ActionBarPopupWindowLayout;
-        this.f5902b = actionBarPopupWindow$ActionBarPopupWindowLayout.getBackground();
-        this.f5903c = actionBarPopupWindow$ActionBarPopupWindowLayout.getBackgroundDrawable();
-        this.f5904d = actionBarPopupWindow$ActionBarPopupWindowLayout.getBackgroundColor();
-        this.f5905e = actionBarPopupWindow$ActionBarPopupWindowLayout.getPaddingLeft();
-        this.f5906f = actionBarPopupWindow$ActionBarPopupWindowLayout.getPaddingTop();
-        this.f5907g = actionBarPopupWindow$ActionBarPopupWindowLayout.getPaddingRight();
-        this.f5908h = actionBarPopupWindow$ActionBarPopupWindowLayout.getPaddingBottom();
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        byte b = this.f5410a;
+        gia giaVar = this.f5411b;
+        switch (b) {
+            case 0:
+                if (!giaVar.f22609R && giaVar.f22607Q) {
+                    giaVar.m8609y(true);
+                    break;
+                } else {
+                    AbstractC0007a6 abstractC0007a6 = giaVar.f22638n0;
+                    if (abstractC0007a6 != null) {
+                        abstractC0007a6.mo52b(-1);
+                        break;
+                    }
+                }
+                break;
+            case 1:
+                if (giaVar.f22644s.length() != 0) {
+                    giaVar.f22644s.setText("");
+                } else if (giaVar.m8580L()) {
+                    while (giaVar.m8580L()) {
+                        giaVar.m8591W();
+                    }
+                } else if (giaVar.m8585Q()) {
+                    giaVar.m8606v();
+                }
+                giaVar.f22644s.requestFocus();
+                AbstractC0361gm.m8785J3(giaVar.f22644s);
+                break;
+            default:
+                if (giaVar.f22644s.length() == 0) {
+                    if (!giaVar.m8585Q()) {
+                        giaVar.m8609y(true);
+                        break;
+                    } else {
+                        giaVar.m8606v();
+                        break;
+                    }
+                } else {
+                    giaVar.f22644s.setText("");
+                    break;
+                }
+        }
     }
 }

@@ -1,13 +1,40 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class rea extends w07 {
-    @Override // p000.w07
-    /* renamed from: s */
-    public final boolean mo6882s(TLRPC.Chat chat, boolean z) {
-        return false;
+public abstract class rea extends o59 implements a3b {
+
+    /* renamed from: i3 */
+    public int f66023i3;
+
+    /* renamed from: j3 */
+    public int f66024j3;
+
+    /* renamed from: k3 */
+    public int f66025k3;
+
+    /* renamed from: l3 */
+    public int f66026l3;
+
+    /* renamed from: m3 */
+    public boolean f66027m3;
+
+    @Override // p000.a3b
+    /* renamed from: b */
+    public final void mo170b(int[] iArr) {
+        if (this.f66027m3) {
+            iArr[0] = getPaddingTop() - AbstractC0361gm.m8796M(2.0f);
+            iArr[1] = getMeasuredHeight() - getPaddingBottom();
+        } else {
+            iArr[0] = (getPaddingTop() - AbstractC0361gm.m8796M(2.0f)) - this.f66025k3;
+            iArr[1] = (getMeasuredHeight() - getPaddingBottom()) - this.f66026l3;
+        }
+    }
+
+    @Override // android.view.View
+    public final void setPadding(int i, int i2, int i3, int i4) {
+        this.f66023i3 = i2;
+        this.f66024j3 = i4;
+        super.setPadding(i, i2, i3, i4);
     }
 }

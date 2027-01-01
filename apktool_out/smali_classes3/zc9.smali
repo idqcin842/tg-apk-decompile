@@ -1,19 +1,19 @@
 .class public final synthetic Lzc9;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Led9;
+.field public final synthetic b:Ldd9;
 
 
 # direct methods
-.method public synthetic constructor <init>(Led9;B)V
+.method public synthetic constructor <init>(Ldd9;B)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lzc9;->b:Led9;
+    iput-object p1, p0, Lzc9;->b:Ldd9;
 
     .line 4
     .line 5
@@ -35,120 +35,137 @@
 
 
 # virtual methods
-.method public final run()V
-    .locals 3
+.method public final onClick(Landroid/view/View;)V
+    .locals 4
 
     .line 1
     iget-byte v0, p0, Lzc9;->a:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Lzc9;->b:Led9;
+    const/4 v1, -0x1
 
     .line 4
+    const/4 v2, 0x0
+
     .line 5
-    packed-switch v0, :pswitch_data_0
+    iget-object p0, p0, Lzc9;->b:Ldd9;
 
     .line 6
     .line 7
-    .line 8
-    invoke-virtual {p0}, Led9;->Q()V
+    packed-switch v0, :pswitch_data_0
 
+    .line 8
     .line 9
     .line 10
-    .line 11
-    return-void
+    iget-object v0, p0, Ldd9;->I:Lbd9;
 
+    .line 11
     .line 12
-    :pswitch_0
-    invoke-virtual {p0}, Led9;->L()V
+    if-eqz v0, :cond_0
 
     .line 13
     .line 14
-    .line 15
-    return-void
+    iget-object p0, p0, Lxc9;->a:Lsi0;
 
+    .line 15
     .line 16
-    :pswitch_1
-    iget-object v0, p0, Led9;->M2:Lcg9;
+    if-eqz p0, :cond_0
 
     .line 17
     .line 18
-    if-eqz v0, :cond_0
+    check-cast v0, Lbg9;
 
     .line 19
     .line 20
-    iget-object v1, p0, Led9;->g2:Lcd9;
+    iget-object v0, v0, Lbg9;->a:Ljg9;
 
     .line 21
     .line 22
-    if-eqz v1, :cond_0
+    invoke-virtual {v0, v2}, Ljg9;->t3(Z)V
 
     .line 23
     .line 24
-    const/4 v1, 0x1
-
     .line 25
-    iput-boolean v1, p0, Led9;->N2:Z
+    iget-object v2, v0, Ljg9;->s3:Lhg9;
 
     .line 26
     .line 27
-    invoke-virtual {v0}, Lcg9;->b()Lgh9;
+    new-instance v3, Lgg9;
 
     .line 28
     .line 29
+    invoke-direct {v3, v0, p0, v1}, Lgg9;-><init>(Ljg9;Lsi0;I)V
+
     .line 30
-    move-result-object v0
-
     .line 31
-    iget-object v0, v0, Lgh9;->a:Leh9;
-
     .line 32
+    invoke-interface {v2, v3, p1}, Lhg9;->o2(Lgg9;Landroid/view/View;)V
+
     .line 33
-    const/4 v2, 0x0
-
     .line 34
-    invoke-virtual {v0, v2}, Leh9;->m(Z)V
-
     .line 35
-    .line 36
-    .line 37
-    :try_start_0
-    invoke-virtual {p0, v2}, Landroid/view/View;->performHapticFeedback(I)Z
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 38
-    .line 39
-    .line 40
-    :catch_0
-    iget-object v0, p0, Led9;->g2:Lcd9;
-
-    .line 41
-    .line 42
-    iget-object v2, p0, Led9;->M2:Lcg9;
-
-    .line 43
-    .line 44
-    check-cast v0, Lpe9;
-
-    .line 45
-    .line 46
-    invoke-virtual {v0, p0, v2, v1}, Lpe9;->a(Led9;Lcg9;Z)V
-
-    .line 47
-    .line 48
-    .line 49
     :cond_0
     return-void
 
+    .line 36
+    :pswitch_0
+    iget-object v0, p0, Ldd9;->I:Lbd9;
+
+    .line 37
+    .line 38
+    if-eqz v0, :cond_1
+
+    .line 39
+    .line 40
+    iget-object p0, p0, Lxc9;->a:Lsi0;
+
+    .line 41
+    .line 42
+    if-eqz p0, :cond_1
+
+    .line 43
+    .line 44
+    check-cast v0, Lbg9;
+
+    .line 45
+    .line 46
+    iget-object v0, v0, Lbg9;->a:Ljg9;
+
+    .line 47
+    .line 48
+    invoke-virtual {v0, v2}, Ljg9;->t3(Z)V
+
+    .line 49
     .line 50
+    .line 51
+    iget-object v2, v0, Ljg9;->s3:Lhg9;
+
+    .line 52
+    .line 53
+    new-instance v3, Lgg9;
+
+    .line 54
+    .line 55
+    invoke-direct {v3, v0, p0, v1}, Lgg9;-><init>(Ljg9;Lsi0;I)V
+
+    .line 56
+    .line 57
+    .line 58
+    invoke-interface {v2, v3, p1}, Lhg9;->o2(Lgg9;Landroid/view/View;)V
+
+    .line 59
+    .line 60
+    .line 61
+    :cond_1
+    return-void
+
+    .line 62
     nop
 
-    .line 51
+    .line 63
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

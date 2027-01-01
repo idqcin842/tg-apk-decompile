@@ -1,224 +1,270 @@
 package p000;
 
+import android.content.Context;
 import android.graphics.Canvas;
-import android.graphics.ColorFilter;
 import android.graphics.Rect;
 import android.graphics.RectF;
 import android.graphics.drawable.Drawable;
+import android.view.MotionEvent;
 import android.view.View;
-import java.util.ArrayList;
-import java.util.Iterator;
-import java.util.List;
 import org.telegram.messenger.ImageReceiver;
 import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class y90 extends Drawable {
+public final class y90 extends mc0 {
 
-    /* renamed from: a */
-    public final View f86427a;
+    /* renamed from: K */
+    public final /* synthetic */ byte f89035K;
 
-    /* renamed from: b */
-    public final int f86428b;
+    /* renamed from: L */
+    public final /* synthetic */ Object f89036L;
 
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public y90(et0 et0Var, Context context) {
+        super(context);
+        this.f89035K = (byte) 1;
+        this.f89036L = et0Var;
+        this.f43110a = new C1061mm(this, this, (byte) 1);
+    }
+
+    @Override // p000.mc0
     /* renamed from: d */
-    public boolean f86430d;
-
-    /* renamed from: e */
-    public final int f86431e;
-
-    /* renamed from: f */
-    public final int f86432f;
-
-    /* renamed from: g */
-    public final float f86433g;
-
-    /* renamed from: c */
-    public final e36 f86429c = new e36(new yv4(this, (byte) 9), d03.f10810h, 380);
-
-    /* renamed from: h */
-    public final ArrayList f86434h = new ArrayList();
-
-    /* renamed from: i */
-    public int f86435i = zk7.f90703d4;
-
-    public y90(int i, View view, int i2, int i3, float f) {
-        this.f86428b = i;
-        this.f86427a = view;
-        this.f86431e = i2;
-        this.f86432f = i3;
-        this.f86433g = f;
-    }
-
-    /* renamed from: a */
-    public final void m31384a() {
-        if (this.f86430d) {
-            return;
-        }
-        this.f86430d = true;
-        ArrayList arrayList = this.f86434h;
-        int size = arrayList.size();
-        int i = 0;
-        while (i < size) {
-            Object obj = arrayList.get(i);
-            i++;
-            x90 x90Var = (x90) obj;
-            if (x90Var.f82918c != 0 && !x90Var.f82919d) {
-                x90Var.f82919d = true;
-                x90Var.f82916a.m17947I();
-            }
+    public final ImageReceiver mo16309d() {
+        switch (this.f89035K) {
+            case 6:
+                return new C1061mm(this, this, (byte) 3);
+            default:
+                return super.mo16309d();
         }
     }
 
-    /* renamed from: b */
-    public final void m31385b() {
-        if (this.f86430d) {
-            this.f86430d = false;
-            ArrayList arrayList = this.f86434h;
-            int size = arrayList.size();
-            int i = 0;
-            while (i < size) {
-                Object obj = arrayList.get(i);
-                i++;
-                x90 x90Var = (x90) obj;
-                if (x90Var.f82919d) {
-                    x90Var.f82919d = false;
-                    x90Var.f82916a.m17949K();
+    @Override // android.view.View
+    public final void invalidate() {
+        byte b = this.f89035K;
+        Object obj = this.f89036L;
+        switch (b) {
+            case 0:
+                super.invalidate();
+                ((z90) obj).invalidate();
+                break;
+            case 1:
+            case 6:
+            default:
+                super.invalidate();
+                break;
+            case 2:
+                p51 p51Var = ((rf1) obj).f66185f;
+                if (p51Var != null) {
+                    p51Var.invalidate();
                 }
-            }
-        }
-    }
-
-    /* renamed from: c */
-    public final void m31386c(Canvas canvas) {
-        Rect bounds = getBounds();
-        if (bounds.isEmpty() || this.f86435i == 0) {
-            return;
-        }
-        float f = bounds.left;
-        float f2 = bounds.top;
-        e36 e36Var = this.f86429c;
-        canvas.saveLayer(f, f2, f + e36Var.f14342d.f11061f.f14978a, f2 + this.f86431e, null);
-        for (int size = e36Var.f14340b.size() - 1; size >= 0; size--) {
-            b36 m6118i = e36Var.m6118i(size);
-            RectF m2211b = m6118i.m2211b();
-            Object obj = m6118i.f4365a;
-            float f3 = m6118i.f4370f.f14978a;
-            float m2212c = m6118i.m2212c();
-            float f4 = m2211b.left + f3;
-            float width = m2211b.width() - f3;
-            float f5 = f + f4;
-            float f6 = width / 2.0f;
-            float f7 = f5 + f6;
-            float f8 = f2 + f6;
-            canvas.save();
-            canvas.scale(m2212c, m2212c, f7, f8);
-            canvas.drawCircle(f7, f8, f6 + this.f86433g, gkb.f23175Em);
-            x90 x90Var = (x90) obj;
-            x90Var.f82916a.m17981i0(f5, f2, width, width);
-            x90Var.f82916a.setAlpha((this.f86435i / 255.0f) * m6118i.m2212c());
-            x90Var.f82916a.m17979h(canvas, null);
-            canvas.restore();
-        }
-        canvas.restore();
-    }
-
-    /* renamed from: d */
-    public final void m31387d(List list, boolean z) {
-        x90 x90Var;
-        e36 e36Var = this.f86429c;
-        if (list == null || list.isEmpty()) {
-            e36Var.m6122m(null, z);
-            return;
-        }
-        if (!z) {
-            e36Var.m6122m(null, false);
-        }
-        ArrayList arrayList = new ArrayList(list.size());
-        Iterator it = list.iterator();
-        while (it.hasNext()) {
-            long m11606n = ib3.m11606n((TLRPC.Peer) it.next());
-            ArrayList arrayList2 = this.f86434h;
-            int size = arrayList2.size();
-            int i = 0;
-            while (true) {
-                if (i >= size) {
-                    x90Var = null;
+                super.invalidate();
+                break;
+            case 3:
+                p51 p51Var2 = ((s62) obj).f68436f;
+                if (p51Var2 != null) {
+                    p51Var2.invalidate();
+                }
+                super.invalidate();
+                break;
+            case 4:
+                if (!mh5.m16639b(this)) {
+                    super.invalidate();
+                    ((uv3) obj).m29433f();
                     break;
                 }
-                Object obj = arrayList2.get(i);
-                i++;
-                x90Var = (x90) obj;
-                if (x90Var.f82918c == m11606n) {
-                    break;
+                break;
+            case 5:
+                p51 p51Var3 = ((wb5) obj).f82368e;
+                if (p51Var3 != null) {
+                    p51Var3.invalidate();
                 }
-            }
-            if (x90Var == null) {
-                int size2 = arrayList2.size();
-                int i2 = 0;
-                while (true) {
-                    if (i2 >= size2) {
-                        x90Var = null;
+                super.invalidate();
+                break;
+            case 7:
+                p51 p51Var4 = ((le6) obj).f40407h;
+                if (p51Var4 != null) {
+                    p51Var4.invalidate();
+                }
+                super.invalidate();
+                break;
+        }
+    }
+
+    @Override // p000.mc0, android.view.View
+    public final void onDraw(Canvas canvas) {
+        byte b = this.f89035K;
+        Object obj = this.f89036L;
+        switch (b) {
+            case 1:
+                if (!((et0) obj).f16314w) {
+                    if (this.f43110a.m18935s() != null) {
+                        this.f43110a.m18912g0(0.0f, 0.0f, getWidth(), (getWidth() / r2.getIntrinsicWidth()) * r2.getIntrinsicHeight());
+                        this.f43110a.m18911g(canvas);
                         break;
                     }
-                    Object obj2 = arrayList2.get(i2);
-                    i2++;
-                    x90Var = (x90) obj2;
-                    if (x90Var.f82918c == 0) {
-                        break;
-                    }
-                }
-            }
-            if (x90Var == null) {
-                x90Var = new x90(this, this.f86427a);
-                arrayList2.add(x90Var);
-            }
-            x90 x90Var2 = x90Var;
-            ImageReceiver imageReceiver = x90Var2.f82916a;
-            e90 e90Var = x90Var2.f82917b;
-            if (x90Var2.f82918c != m11606n) {
-                x90Var2.f82918c = m11606n;
-                TLObject m5296b2 = d97.m5125s1(this.f86428b).m5296b2(m11606n);
-                if (m5296b2 != null) {
-                    e90Var.m6264o(m5296b2);
-                    imageReceiver.m17959U(m5296b2, e90Var, null);
                 } else {
-                    e90Var.m6259j(m11606n, "", "", null);
-                    imageReceiver.m17975f();
+                    super.onDraw(canvas);
+                    break;
                 }
-            }
-            arrayList.add(x90Var2);
-            if (this.f86430d && !x90Var2.f82919d) {
-                x90Var2.f82919d = true;
-                imageReceiver.m17947I();
-            }
+                break;
+            case 8:
+                if (this.f43110a.f51760U0) {
+                    RectF rectF = AbstractC0361gm.f23037P;
+                    rectF.set(0.0f, 0.0f, getMeasuredWidth(), getMeasuredHeight());
+                    ((a68) obj).m269a(1.0f, canvas, rectF, true);
+                }
+                super.onDraw(canvas);
+                break;
+            case 9:
+                hca hcaVar = (hca) obj;
+                y90 y90Var = hcaVar.f26507b;
+                float f = y90Var.getImageReceiver().m18874A() ? 1.0f - y90Var.getImageReceiver().f51801l1 : 1.0f;
+                hcaVar.f26509d.setAlpha(f);
+                hcaVar.f26506a.setAlpha(f);
+                super.onDraw(canvas);
+                break;
+            case 10:
+                pue pueVar = (pue) obj;
+                i52 i52Var = pueVar.f61092a0;
+                if (!pueVar.f61077J) {
+                    super.onDraw(canvas);
+                    break;
+                } else {
+                    i52Var.f25542F.set(0.0f, 0.0f, getMeasuredWidth(), getMeasuredHeight());
+                    k3b.m14031h(pueVar.f61094b0, canvas, this.f43110a, i52Var);
+                    break;
+                }
+            case 11:
+                super.onDraw(canvas);
+                dhf dhfVar = (dhf) obj;
+                ehf ehfVar = dhfVar.f12113s;
+                Object obj2 = dhfVar.f12110h;
+                if ((obj2 instanceof aif) || (obj2 instanceof bif)) {
+                    canvas.drawLine(1.0f, 0.0f, getMeasuredWidth() - 1, 0.0f, ehfVar.f15471n);
+                    canvas.drawLine(0.0f, 0.0f, 0.0f, getMeasuredHeight(), ehfVar.f15471n);
+                    canvas.drawLine(getMeasuredWidth() - 1, 0.0f, getMeasuredWidth() - 1, getMeasuredHeight(), ehfVar.f15471n);
+                    canvas.drawLine(1.0f, getMeasuredHeight() - 1, getMeasuredWidth() - 1, getMeasuredHeight() - 1, ehfVar.f15471n);
+                }
+                if (dhfVar.f12108e) {
+                    ehfVar.f15472r.setColor(w7e.f81507Z);
+                    int measuredWidth = getMeasuredWidth() / 2;
+                    int measuredHeight = getMeasuredHeight() / 2;
+                    canvas.drawCircle(measuredWidth, measuredHeight, AbstractC0361gm.m8796M(20.0f), ehfVar.f15472r);
+                    Drawable drawable = ehfVar.f15474w;
+                    drawable.setBounds(tc1.m27717z(2, measuredWidth, drawable), tc1.m27716y(2, measuredHeight, ehfVar.f15474w), tc1.m27714w(2, measuredWidth, ehfVar.f15474w), tc1.m27700i(2, measuredHeight, ehfVar.f15474w));
+                    ehfVar.f15474w.draw(canvas);
+                    break;
+                }
+                break;
+            default:
+                super.onDraw(canvas);
+                break;
         }
-        e36Var.m6122m(arrayList, z);
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void draw(Canvas canvas) {
-        m31386c(canvas);
+    @Override // android.view.View
+    public final void onMeasure(int i, int i2) {
+        switch (this.f89035K) {
+            case 6:
+                super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(240.0f), TLObject.FLAG_30));
+                break;
+            default:
+                super.onMeasure(i, i2);
+                break;
+        }
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final int getAlpha() {
-        return this.f86435i;
+    @Override // android.view.View
+    public final boolean onTouchEvent(MotionEvent motionEvent) {
+        switch (this.f89035K) {
+            case 10:
+                if (!((pue) this.f89036L).f61092a0.m10041a(this, motionEvent)) {
+                    break;
+                }
+                break;
+        }
+        return super.onTouchEvent(motionEvent);
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final int getOpacity() {
-        return 0;
+    @Override // p000.mc0, android.view.View
+    public final boolean verifyDrawable(Drawable drawable) {
+        switch (this.f89035K) {
+            case 6:
+                return drawable == ((cb6) this.f89036L).f8001n || super.verifyDrawable(drawable);
+            default:
+                return super.verifyDrawable(drawable);
+        }
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void setAlpha(int i) {
-        this.f86435i = i;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ y90(byte b, Context context, Object obj) {
+        super(context);
+        this.f89035K = b;
+        this.f89036L = obj;
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void setColorFilter(ColorFilter colorFilter) {
+    @Override // android.view.View
+    public final void invalidate(Rect rect) {
+        switch (this.f89035K) {
+            case 0:
+                super.invalidate(rect);
+                ((z90) this.f89036L).invalidate();
+                break;
+            default:
+                super.invalidate(rect);
+                break;
+        }
+    }
+
+    @Override // android.view.View
+    public final void invalidate(int i, int i2, int i3, int i4) {
+        byte b = this.f89035K;
+        Object obj = this.f89036L;
+        switch (b) {
+            case 0:
+                super.invalidate(i, i2, i3, i4);
+                ((z90) obj).invalidate();
+                break;
+            case 1:
+            case 6:
+            default:
+                super.invalidate(i, i2, i3, i4);
+                break;
+            case 2:
+                p51 p51Var = ((rf1) obj).f66185f;
+                if (p51Var != null) {
+                    p51Var.invalidate();
+                }
+                super.invalidate(i, i2, i3, i4);
+                break;
+            case 3:
+                p51 p51Var2 = ((s62) obj).f68436f;
+                if (p51Var2 != null) {
+                    p51Var2.invalidate();
+                }
+                super.invalidate(i, i2, i3, i4);
+                break;
+            case 4:
+                if (!mh5.m16639b(this)) {
+                    super.invalidate(i, i2, i3, i4);
+                    break;
+                }
+                break;
+            case 5:
+                p51 p51Var3 = ((wb5) obj).f82368e;
+                if (p51Var3 != null) {
+                    p51Var3.invalidate();
+                }
+                super.invalidate(i, i2, i3, i4);
+                break;
+            case 7:
+                p51 p51Var4 = ((le6) obj).f40407h;
+                if (p51Var4 != null) {
+                    p51Var4.invalidate();
+                }
+                super.invalidate(i, i2, i3, i4);
+                break;
+        }
     }
 }

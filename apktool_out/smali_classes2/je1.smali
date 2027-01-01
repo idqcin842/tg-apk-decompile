@@ -1,19 +1,19 @@
 .class public final synthetic Lje1;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lv8c;
+.implements Ltwe;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lke1;
+.field public final synthetic b:Lgf1;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lke1;B)V
+.method public synthetic constructor <init>(Lgf1;B)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lje1;->b:Lke1;
+    iput-object p1, p0, Lje1;->b:Lgf1;
 
     .line 4
     .line 5
@@ -36,206 +36,104 @@
 
 # virtual methods
 .method public final a(Ljava/lang/Object;)V
-    .locals 5
+    .locals 1
 
     .line 1
     iget-byte v0, p0, Lje1;->a:B
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    iget-object p0, p0, Lje1;->b:Lgf1;
 
     .line 4
-    const/4 v2, 0x1
-
     .line 5
-    iget-object p0, p0, Lje1;->b:Lke1;
+    packed-switch v0, :pswitch_data_0
 
     .line 6
     .line 7
-    packed-switch v0, :pswitch_data_0
-
     .line 8
+    check-cast p1, Lkqc;
+
     .line 9
     .line 10
-    check-cast p1, Ljava/lang/Integer;
+    iput-object p1, p0, Lgf1;->I:Lkqc;
 
     .line 11
     .line 12
-    iget-object p0, p0, Lke1;->c:Lxe1;
+    iput-object p1, p0, Lgf1;->J:Lkqc;
 
     .line 13
     .line 14
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+    iput-object p1, p0, Lgf1;->K:Lkqc;
 
     .line 15
     .line 16
+    const/4 p1, 0x0
+
     .line 17
-    move-result p1
+    invoke-virtual {p0, p1}, Lgf1;->m1(Z)V
 
     .line 18
-    iput p1, p0, Lxe1;->s:I
-
     .line 19
     .line 20
-    iget-object p1, p0, Lxe1;->E:Lorg/telegram/tgnet/TLRPC$EmojiStatus;
+    invoke-virtual {p0, p1}, Lgf1;->p1(Z)V
 
     .line 21
     .line 22
-    instance-of p1, p1, Lorg/telegram/tgnet/TLRPC$TL_emojiStatusCollectible;
-
     .line 23
+    new-instance v0, Lke1;
+
     .line 24
-    if-eqz p1, :cond_0
-
     .line 25
-    .line 26
-    iput-object v1, p0, Lxe1;->E:Lorg/telegram/tgnet/TLRPC$EmojiStatus;
+    invoke-direct {v0, p0, p1}, Lke1;-><init>(Lgf1;B)V
 
+    .line 26
     .line 27
     .line 28
-    :cond_0
-    invoke-virtual {p0, v2}, Lxe1;->e1(Z)V
+    const-wide/16 p0, 0x15e
 
     .line 29
     .line 30
-    .line 31
-    invoke-virtual {p0}, Lxe1;->i1()V
+    invoke-static {v0, p0, p1}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
+    .line 31
     .line 32
     .line 33
+    return-void
+
     .line 34
-    invoke-virtual {p0, v2}, Lxe1;->g1(Z)V
+    :pswitch_0
+    check-cast p1, Lt5d;
 
     .line 35
     .line 36
+    invoke-virtual {p0, p1}, Lgf1;->l1(Lt5d;)V
+
     .line 37
+    .line 38
+    .line 39
     return-void
 
-    .line 38
-    :pswitch_0
-    check-cast p1, Ljava/lang/String;
-
-    .line 39
     .line 40
-    iget-object p0, p0, Lke1;->c:Lxe1;
+    :pswitch_1
+    check-cast p1, Lge1;
 
     .line 41
     .line 42
-    if-nez p1, :cond_1
+    invoke-virtual {p0, p1}, Lgf1;->f1(Lge1;)V
 
     .line 43
     .line 44
-    iget-object p1, p0, Lxe1;->H:Lorg/telegram/tgnet/TLRPC$WallPaper;
-
     .line 45
-    .line 46
-    iput-object p1, p0, Lxe1;->G:Lorg/telegram/tgnet/TLRPC$WallPaper;
-
-    .line 47
-    .line 48
-    goto :goto_0
-
-    .line 49
-    :cond_1
-    const-string v0, "\u274c"
-
-    .line 50
-    .line 51
-    invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    .line 52
-    .line 53
-    .line 54
-    move-result v0
-
-    .line 55
-    if-eqz v0, :cond_2
-
-    .line 56
-    .line 57
-    iput-object v1, p0, Lxe1;->G:Lorg/telegram/tgnet/TLRPC$WallPaper;
-
-    .line 58
-    .line 59
-    goto :goto_0
-
-    .line 60
-    :cond_2
-    new-instance v0, Lorg/telegram/tgnet/TLRPC$TL_wallPaperNoFile;
-
-    .line 61
-    .line 62
-    invoke-direct {v0}, Lorg/telegram/tgnet/TLRPC$TL_wallPaperNoFile;-><init>()V
-
-    .line 63
-    .line 64
-    .line 65
-    iput-object v0, p0, Lxe1;->G:Lorg/telegram/tgnet/TLRPC$WallPaper;
-
-    .line 66
-    .line 67
-    const-wide/16 v3, 0x0
-
-    .line 68
-    .line 69
-    iput-wide v3, v0, Lorg/telegram/tgnet/TLRPC$WallPaper;->id:J
-
-    .line 70
-    .line 71
-    iget v1, v0, Lorg/telegram/tgnet/TLRPC$WallPaper;->flags:I
-
-    .line 72
-    .line 73
-    or-int/lit8 v1, v1, 0x4
-
-    .line 74
-    .line 75
-    iput v1, v0, Lorg/telegram/tgnet/TLRPC$WallPaper;->flags:I
-
-    .line 76
-    .line 77
-    new-instance v1, Lorg/telegram/tgnet/TLRPC$TL_wallPaperSettings;
-
-    .line 78
-    .line 79
-    invoke-direct {v1}, Lorg/telegram/tgnet/TLRPC$TL_wallPaperSettings;-><init>()V
-
-    .line 80
-    .line 81
-    .line 82
-    iput-object v1, v0, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
-
-    .line 83
-    .line 84
-    iget-object v0, p0, Lxe1;->G:Lorg/telegram/tgnet/TLRPC$WallPaper;
-
-    .line 85
-    .line 86
-    iget-object v0, v0, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
-
-    .line 87
-    .line 88
-    iput-object p1, v0, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->emoticon:Ljava/lang/String;
-
-    .line 89
-    .line 90
-    :goto_0
-    invoke-virtual {p0, v2}, Lxe1;->e1(Z)V
-
-    .line 91
-    .line 92
-    .line 93
-    invoke-virtual {p0, v2}, Lxe1;->h1(Z)V
-
-    .line 94
-    .line 95
-    .line 96
     return-void
 
-    .line 97
+    .line 46
+    nop
+
+    .line 47
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

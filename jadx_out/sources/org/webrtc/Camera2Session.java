@@ -15,11 +15,11 @@ import java.util.Arrays;
 import java.util.List;
 import org.webrtc.CameraEnumerationAndroid;
 import org.webrtc.CameraSession;
-import p000.AbstractC1442pw;
-import p000.ug9;
-import p000.wdb;
+import p000.AbstractC0409hx;
+import p000.kx8;
+import p000.t1e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 class Camera2Session implements CameraSession {
     private static final String TAG = "Camera2Session";
@@ -48,14 +48,14 @@ class Camera2Session implements CameraSession {
     private static final Histogram camera2StopTimeMsHistogram = Histogram.createCounts("WebRTC.Android.Camera2.StopTimeMs", 1, 10000, 50);
     private static final Histogram camera2ResolutionHistogram = Histogram.createEnumeration("WebRTC.Android.Camera2.Resolution", CameraEnumerationAndroid.COMMON_RESOLUTIONS.size());
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     private enum SessionState {
         RUNNING,
         STOPPED
     }
 
     private Camera2Session(CameraSession.CreateSessionCallback createSessionCallback, CameraSession.Events events, Context context, CameraManager cameraManager, SurfaceTextureHelper surfaceTextureHelper, String str, int i, int i2, int i3) {
-        Logging.m20926d(TAG, "Create new camera2 session on camera " + str);
+        Logging.m21928d(TAG, "Create new camera2 session on camera " + str);
         this.constructionTimeNs = System.nanoTime();
         this.cameraThreadHandler = new Handler();
         this.callback = createSessionCallback;
@@ -75,7 +75,7 @@ class Camera2Session implements CameraSession {
         if (Thread.currentThread() == this.cameraThreadHandler.getLooper().getThread()) {
             return;
         }
-        wdb.m29485b("Wrong thread");
+        t1e.m27432h("Wrong thread");
     }
 
     public static void create(CameraSession.CreateSessionCallback createSessionCallback, CameraSession.Events events, Context context, CameraManager cameraManager, SurfaceTextureHelper surfaceTextureHelper, String str, int i, int i2, int i3) {
@@ -89,8 +89,8 @@ class Camera2Session implements CameraSession {
         this.fpsUnitFactor = fpsUnitFactor;
         List<CameraEnumerationAndroid.CaptureFormat.FramerateRange> convertFramerates = Camera2Enumerator.convertFramerates(rangeArr, fpsUnitFactor);
         List<Size> supportedSizes = Camera2Enumerator.getSupportedSizes(this.cameraCharacteristics);
-        Logging.m20926d(TAG, "Available preview sizes: " + supportedSizes);
-        Logging.m20926d(TAG, "Available fps ranges: " + convertFramerates);
+        Logging.m21928d(TAG, "Available preview sizes: " + supportedSizes);
+        Logging.m21928d(TAG, "Available fps ranges: " + convertFramerates);
         if (convertFramerates.isEmpty() || supportedSizes.isEmpty()) {
             reportError("No supported capture formats.");
             return;
@@ -99,21 +99,21 @@ class Camera2Session implements CameraSession {
         Size closestSupportedSize = CameraEnumerationAndroid.getClosestSupportedSize(supportedSizes, this.width, this.height);
         CameraEnumerationAndroid.reportCameraResolution(camera2ResolutionHistogram, closestSupportedSize);
         this.captureFormat = new CameraEnumerationAndroid.CaptureFormat(closestSupportedSize.width, closestSupportedSize.height, closestSupportedFramerateRange);
-        Logging.m20926d(TAG, "Using capture format: " + this.captureFormat);
+        Logging.m21928d(TAG, "Using capture format: " + this.captureFormat);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public int getFrameOrientation() {
-        int m22200c = AbstractC1442pw.m22200c(this.applicationContext);
+        int m11222c = AbstractC0409hx.m11222c(this.applicationContext);
         if (!this.isCameraFrontFacing) {
-            m22200c = 360 - m22200c;
+            m11222c = 360 - m11222c;
         }
-        return (this.cameraOrientation + m22200c) % 360;
+        return (this.cameraOrientation + m11222c) % 360;
     }
 
     private void openCamera() {
         checkIsOnCameraThread();
-        Logging.m20926d(TAG, "Opening camera " + this.cameraId);
+        Logging.m21928d(TAG, "Opening camera " + this.cameraId);
         this.events.onCameraOpening();
         try {
             this.cameraManager.openCamera(this.cameraId, new CameraStateCallback(this, 0), this.cameraThreadHandler);
@@ -125,7 +125,7 @@ class Camera2Session implements CameraSession {
     /* JADX INFO: Access modifiers changed from: private */
     public void reportError(String str) {
         checkIsOnCameraThread();
-        Logging.m20927e(TAG, "Error: " + str);
+        Logging.m21929e(TAG, "Error: " + str);
         boolean z = this.captureSession == null && this.state != SessionState.STOPPED;
         this.state = SessionState.STOPPED;
         stopInternal();
@@ -138,7 +138,7 @@ class Camera2Session implements CameraSession {
 
     private void start() {
         checkIsOnCameraThread();
-        Logging.m20926d(TAG, "start");
+        Logging.m21928d(TAG, "start");
         try {
             CameraCharacteristics cameraCharacteristics = this.cameraManager.getCameraCharacteristics(this.cameraId);
             this.cameraCharacteristics = cameraCharacteristics;
@@ -156,7 +156,7 @@ class Camera2Session implements CameraSession {
 
     /* JADX INFO: Access modifiers changed from: private */
     public void stopInternal() {
-        Logging.m20926d(TAG, "Stop internal");
+        Logging.m21928d(TAG, "Stop internal");
         checkIsOnCameraThread();
         this.surfaceTextureHelper.stopListening();
         CameraCaptureSession cameraCaptureSession = this.captureSession;
@@ -174,12 +174,12 @@ class Camera2Session implements CameraSession {
             cameraDevice.close();
             this.cameraDevice = null;
         }
-        Logging.m20926d(TAG, "Stop done");
+        Logging.m21928d(TAG, "Stop done");
     }
 
     @Override // org.webrtc.CameraSession
     public void stop() {
-        Logging.m20926d(TAG, "Stop camera2 session on camera " + this.cameraId);
+        Logging.m21928d(TAG, "Stop camera2 session on camera " + this.cameraId);
         checkIsOnCameraThread();
         SessionState sessionState = this.state;
         SessionState sessionState2 = SessionState.STOPPED;
@@ -191,7 +191,7 @@ class Camera2Session implements CameraSession {
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     private static class CameraCaptureCallback extends CameraCaptureSession.CaptureCallback {
         public /* synthetic */ CameraCaptureCallback(int i) {
             this();
@@ -199,26 +199,26 @@ class Camera2Session implements CameraSession {
 
         @Override // android.hardware.camera2.CameraCaptureSession.CaptureCallback
         public void onCaptureFailed(CameraCaptureSession cameraCaptureSession, CaptureRequest captureRequest, CaptureFailure captureFailure) {
-            Logging.m20926d(Camera2Session.TAG, "Capture failed: " + captureFailure);
+            Logging.m21928d(Camera2Session.TAG, "Capture failed: " + captureFailure);
         }
 
         private CameraCaptureCallback() {
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     private class CameraStateCallback extends CameraDevice.StateCallback {
         private CameraStateCallback() {
         }
 
         private String getErrorDescription(int i) {
-            return i != 1 ? i != 2 ? i != 3 ? i != 4 ? i != 5 ? ug9.m26550j(i, "Unknown camera error: ") : "Camera service has encountered a fatal error." : "Camera device has encountered a fatal error." : "Camera device could not be opened due to a device policy." : "Camera device could not be opened because there are too many other open camera devices." : "Camera device is in use already.";
+            return i != 1 ? i != 2 ? i != 3 ? i != 4 ? i != 5 ? kx8.m14955m(i, "Unknown camera error: ") : "Camera service has encountered a fatal error." : "Camera device has encountered a fatal error." : "Camera device could not be opened due to a device policy." : "Camera device could not be opened because there are too many other open camera devices." : "Camera device is in use already.";
         }
 
         @Override // android.hardware.camera2.CameraDevice.StateCallback
         public void onClosed(CameraDevice cameraDevice) {
             Camera2Session.this.checkIsOnCameraThread();
-            Logging.m20926d(Camera2Session.TAG, "Camera device closed.");
+            Logging.m21928d(Camera2Session.TAG, "Camera device closed.");
             Camera2Session.this.events.onCameraClosed(Camera2Session.this);
         }
 
@@ -245,7 +245,7 @@ class Camera2Session implements CameraSession {
         @Override // android.hardware.camera2.CameraDevice.StateCallback
         public void onOpened(CameraDevice cameraDevice) {
             Camera2Session.this.checkIsOnCameraThread();
-            Logging.m20926d(Camera2Session.TAG, "Camera opened.");
+            Logging.m21928d(Camera2Session.TAG, "Camera opened.");
             Camera2Session.this.cameraDevice = cameraDevice;
             Camera2Session.this.surfaceTextureHelper.setTextureSize(Camera2Session.this.captureFormat.width, Camera2Session.this.captureFormat.height);
             Camera2Session.this.surface = new Surface(Camera2Session.this.surfaceTextureHelper.getSurfaceTexture());
@@ -262,7 +262,7 @@ class Camera2Session implements CameraSession {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     class CaptureSessionCallback extends CameraCaptureSession.StateCallback {
         private CaptureSessionCallback() {
         }
@@ -271,11 +271,11 @@ class Camera2Session implements CameraSession {
             for (int i : (int[]) Camera2Session.this.cameraCharacteristics.get(CameraCharacteristics.CONTROL_AF_AVAILABLE_MODES)) {
                 if (i == 3) {
                     builder.set(CaptureRequest.CONTROL_AF_MODE, 3);
-                    Logging.m20926d(Camera2Session.TAG, "Using continuous video auto-focus.");
+                    Logging.m21928d(Camera2Session.TAG, "Using continuous video auto-focus.");
                     return;
                 }
             }
-            Logging.m20926d(Camera2Session.TAG, "Auto-focus is not available.");
+            Logging.m21928d(Camera2Session.TAG, "Auto-focus is not available.");
         }
 
         private void chooseStabilizationMode(CaptureRequest.Builder builder) {
@@ -285,7 +285,7 @@ class Camera2Session implements CameraSession {
                     if (i == 1) {
                         builder.set(CaptureRequest.LENS_OPTICAL_STABILIZATION_MODE, 1);
                         builder.set(CaptureRequest.CONTROL_VIDEO_STABILIZATION_MODE, 0);
-                        Logging.m20926d(Camera2Session.TAG, "Using optical stabilization.");
+                        Logging.m21928d(Camera2Session.TAG, "Using optical stabilization.");
                         return;
                     }
                 }
@@ -296,26 +296,26 @@ class Camera2Session implements CameraSession {
                     if (i2 == 1) {
                         builder.set(CaptureRequest.CONTROL_VIDEO_STABILIZATION_MODE, 1);
                         builder.set(CaptureRequest.LENS_OPTICAL_STABILIZATION_MODE, 0);
-                        Logging.m20926d(Camera2Session.TAG, "Using video stabilization.");
+                        Logging.m21928d(Camera2Session.TAG, "Using video stabilization.");
                         return;
                     }
                 }
             }
-            Logging.m20926d(Camera2Session.TAG, "Stabilization not available.");
+            Logging.m21928d(Camera2Session.TAG, "Stabilization not available.");
         }
 
         /* JADX INFO: Access modifiers changed from: private */
         public /* synthetic */ void lambda$onConfigured$0(VideoFrame videoFrame) {
             Camera2Session.this.checkIsOnCameraThread();
             if (Camera2Session.this.state != SessionState.RUNNING) {
-                Logging.m20926d(Camera2Session.TAG, "Texture frame captured but camera is no longer running.");
+                Logging.m21928d(Camera2Session.TAG, "Texture frame captured but camera is no longer running.");
                 return;
             }
             if (!Camera2Session.this.firstFrameReported) {
                 Camera2Session.this.firstFrameReported = true;
                 Camera2Session.camera2StartTimeMsHistogram.addSample((int) ((System.nanoTime() - Camera2Session.this.constructionTimeNs) / 1000000));
             }
-            VideoFrame videoFrame2 = new VideoFrame(AbstractC1442pw.m22199b((TextureBufferImpl) videoFrame.getBuffer(), Camera2Session.this.isCameraFrontFacing, -Camera2Session.this.cameraOrientation), Camera2Session.this.getFrameOrientation(), videoFrame.getTimestampNs());
+            VideoFrame videoFrame2 = new VideoFrame(AbstractC0409hx.m11221b((TextureBufferImpl) videoFrame.getBuffer(), Camera2Session.this.isCameraFrontFacing, -Camera2Session.this.cameraOrientation), Camera2Session.this.getFrameOrientation(), videoFrame.getTimestampNs());
             Camera2Session.this.events.onFrameCaptured(Camera2Session.this, videoFrame2);
             videoFrame2.release();
         }
@@ -330,7 +330,7 @@ class Camera2Session implements CameraSession {
         @Override // android.hardware.camera2.CameraCaptureSession.StateCallback
         public void onConfigured(CameraCaptureSession cameraCaptureSession) {
             Camera2Session.this.checkIsOnCameraThread();
-            Logging.m20926d(Camera2Session.TAG, "Camera capture session configured.");
+            Logging.m21928d(Camera2Session.TAG, "Camera capture session configured.");
             Camera2Session.this.captureSession = cameraCaptureSession;
             try {
                 CaptureRequest.Builder createCaptureRequest = Camera2Session.this.cameraDevice.createCaptureRequest(3);
@@ -342,8 +342,8 @@ class Camera2Session implements CameraSession {
                 chooseFocusMode(createCaptureRequest);
                 createCaptureRequest.addTarget(Camera2Session.this.surface);
                 cameraCaptureSession.setRepeatingRequest(createCaptureRequest.build(), new CameraCaptureCallback(0), Camera2Session.this.cameraThreadHandler);
-                Camera2Session.this.surfaceTextureHelper.startListening(new C1388a(this, b));
-                Logging.m20926d(Camera2Session.TAG, "Camera device successfully started.");
+                Camera2Session.this.surfaceTextureHelper.startListening(new C1383a(this, b));
+                Logging.m21928d(Camera2Session.TAG, "Camera device successfully started.");
                 Camera2Session.this.callback.onDone(Camera2Session.this);
             } catch (CameraAccessException | IllegalStateException | SecurityException e) {
                 Camera2Session.this.reportError("Failed to start capture request. " + e);

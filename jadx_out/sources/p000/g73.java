@@ -1,38 +1,32 @@
 package p000;
 
-import java.util.concurrent.Executor;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class g73 extends s04 implements Executor {
+public abstract class g73 {
 
-    /* renamed from: c */
-    public static final g73 f20703c = new g73();
-
-    /* renamed from: d */
-    public static final zu2 f20704d;
+    /* renamed from: a */
+    public static final va3 f20509a;
 
     static {
-        y5c y5cVar = y5c.f85854c;
-        int i = ldb.f39129a;
-        if (64 >= i) {
-            i = 64;
+        String str;
+        va3 va3Var;
+        int i = zdb.f93203a;
+        try {
+            str = System.getProperty("kotlinx.coroutines.main.delay");
+        } catch (SecurityException unused) {
+            str = null;
         }
-        f20704d = y5cVar.mo31303e(que.m22946b(i, 12, "kotlinx.coroutines.io.parallelism"));
-    }
-
-    @Override // java.io.Closeable, java.lang.AutoCloseable
-    public final void close() {
-        throw new IllegalStateException("Cannot be invoked on Dispatchers.IO");
-    }
-
-    @Override // java.util.concurrent.Executor
-    public final void execute(Runnable runnable) {
-        mo8440c(dy3.f13886a, runnable);
-    }
-
-    @Override // p000.zu2
-    public final String toString() {
-        return "Dispatchers.IO";
+        if (str != null ? Boolean.parseBoolean(str) : false) {
+            z83 z83Var = em3.f15818a;
+            id5 id5Var = jh6.f34200a;
+            id5 id5Var2 = id5Var.f30082e;
+            va3Var = id5Var;
+            if (id5Var == null) {
+                va3Var = f73.f17691w;
+            }
+        } else {
+            va3Var = f73.f17691w;
+        }
+        f20509a = va3Var;
     }
 }

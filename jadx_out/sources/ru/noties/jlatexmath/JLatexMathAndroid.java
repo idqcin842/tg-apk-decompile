@@ -4,10 +4,10 @@ import android.content.Context;
 import android.graphics.Typeface;
 import java.io.IOException;
 import java.io.InputStream;
-import p000.rwc;
-import p000.xub;
+import p000.omf;
+import p000.t1e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public abstract class JLatexMathAndroid {
     private static final String BASE = "org/scilab/forge/jlatexmath/";
@@ -21,7 +21,7 @@ public abstract class JLatexMathAndroid {
         if (context != null) {
             return context;
         }
-        rwc.m23952c("Please call `#init(Context)` method to initialize jLatexMath");
+        omf.m18727j("Please call `#init(Context)` method to initialize jLatexMath");
         return null;
     }
 
@@ -29,7 +29,7 @@ public abstract class JLatexMathAndroid {
         try {
             return context().getAssets().open(BASE + str);
         } catch (IOException e) {
-            xub.m31024m(e);
+            t1e.m27433i(e);
             return null;
         }
     }

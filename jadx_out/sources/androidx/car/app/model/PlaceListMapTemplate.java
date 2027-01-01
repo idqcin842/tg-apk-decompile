@@ -1,19 +1,19 @@
 package androidx.car.app.model;
 
-import p000.np7;
-import p000.sgb;
-import p000.vc8;
+import p000.f4e;
+import p000.me8;
+import p000.or7;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class PlaceListMapTemplate implements sgb {
+public final class PlaceListMapTemplate implements f4e {
     private final ActionStrip mActionStrip;
     private final Place mAnchor;
     private final Action mHeaderAction;
     private final boolean mIsLoading;
     private final ItemList mItemList;
-    private final np7 mOnContentRefreshDelegate;
+    private final or7 mOnContentRefreshDelegate;
     private final boolean mShowCurrentLocation;
     private final CarText mTitle;
 
@@ -60,7 +60,7 @@ public final class PlaceListMapTemplate implements sgb {
         return this.mItemList;
     }
 
-    public np7 getOnContentRefreshDelegate() {
+    public or7 getOnContentRefreshDelegate() {
         return this.mOnContentRefreshDelegate;
     }
 
@@ -84,7 +84,7 @@ public final class PlaceListMapTemplate implements sgb {
         return "PlaceListMapTemplate";
     }
 
-    public PlaceListMapTemplate(vc8 vc8Var) {
+    public PlaceListMapTemplate(me8 me8Var) {
         throw null;
     }
 }

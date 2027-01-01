@@ -1,99 +1,122 @@
 package p000;
 
-import android.content.Context;
-import android.widget.LinearLayout;
-import android.widget.TextView;
-import java.util.ArrayList;
-import java.util.regex.Pattern;
-import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
-import org.telegram.tgnet.TLRPC;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class t93 extends v93 implements Comparable {
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class t93 implements Runnable {
+    /* renamed from: H */
+    public final boolean f71566H;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f69683a;
+    /* renamed from: e */
+    public final boolean f71567e;
 
-    /* renamed from: b */
-    public final /* synthetic */ z93 f69684b;
+    /* renamed from: f */
+    public final boolean f71568f;
 
-    public /* synthetic */ t93(z93 z93Var, byte b) {
-        this.f69683a = b;
-        this.f69684b = z93Var;
+    /* renamed from: h */
+    public final boolean f71569h;
+
+    /* renamed from: n */
+    public final boolean f71570n;
+
+    /* renamed from: r */
+    public final int f71571r;
+
+    /* renamed from: s */
+    public final int f71572s;
+
+    /* renamed from: w */
+    public final int f71573w;
+
+    /* renamed from: x */
+    public final int f71574x;
+
+    /* renamed from: y */
+    public final int f71575y;
+
+    public t93(int i, ole oleVar, int i2, s93 s93Var, int i3, String str, String str2) {
+        super(i, oleVar, i2);
+        int i4;
+        boolean z = false;
+        this.f71568f = kx8.m14945c(i3, false);
+        int i5 = this.f78209d.f47405e;
+        int i6 = s93Var.f86383C;
+        s79 s79Var = s93Var.f86414y;
+        int i7 = i5 & (~i6);
+        this.f71569h = (i7 & 1) != 0;
+        this.f71570n = (i7 & 2) != 0;
+        s79 m14652u = str2 != null ? kn5.m14652u(str2) : s79Var.isEmpty() ? kn5.m14652u("") : s79Var;
+        int i8 = 0;
+        while (true) {
+            if (i8 >= m14652u.f68633d) {
+                i4 = 0;
+                i8 = Integer.MAX_VALUE;
+                break;
+            } else {
+                i4 = x93.m31704g(this.f78209d, (String) m14652u.get(i8), s93Var.f86384D);
+                if (i4 > 0) {
+                    break;
+                } else {
+                    i8++;
+                }
+            }
+        }
+        this.f71571r = i8;
+        this.f71572s = i4;
+        int i9 = str2 != null ? 1088 : s93Var.f86381A;
+        int i10 = this.f78209d.f47406f;
+        xt7 xt7Var = x93.f85283l;
+        int bitCount = (i10 == 0 || i10 != i9) ? Integer.bitCount(i10 & i9) : Integer.MAX_VALUE;
+        this.f71573w = bitCount;
+        nl4 nl4Var = this.f78209d;
+        this.f71566H = (nl4Var.f47406f & 1088) != 0;
+        int m31703f = x93.m31703f(nl4Var, s93Var.f86415z);
+        this.f71574x = m31703f;
+        int m31704g = x93.m31704g(this.f78209d, str, x93.m31705h(str) == null);
+        this.f71575y = m31704g;
+        boolean z2 = i4 > 0 || (s79Var.isEmpty() && bitCount > 0) || ((s79Var.isEmpty() && m31703f != Integer.MAX_VALUE) || this.f71569h || ((this.f71570n && m31704g > 0) || s93Var.f86413x));
+        if (kx8.m14945c(i3, s93Var.f68812B0) && z2) {
+            z = true;
+        }
+        this.f71567e = z;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        Context context;
-        boolean z;
-        CharSequence charSequence;
-        byte b = this.f69683a;
-        z93 z93Var = this.f69684b;
-        boolean z2 = false;
-        switch (b) {
-            case 0:
-                z93Var.m32207Y0(false);
-                break;
-            default:
-                Context context2 = z93Var.getContext();
-                ckb ckbVar = z93Var.f40306H0;
-                int i = z93Var.f40343a;
-                long j = z93Var.f89623h2;
-                ArrayList<Long> arrayList = z93Var.f89624i2.joined_chat_ids;
-                u93 u93Var = new u93(z93Var, (byte) 5);
-                Pattern pattern = AbstractC1579tj.f70610a;
-                LinearLayout m26549i = ug9.m26549i(context2, 1);
-                DialogC1536sd[] dialogC1536sdArr = new DialogC1536sd[1];
-                AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(0, ckbVar, context2);
-                String m24195M0 = s76.m24195M0(2131751917, null);
-                DialogC1536sd dialogC1536sd = alertDialog$Builder.f50649a;
-                dialogC1536sd.f66220S = m24195M0;
-                dialogC1536sd.f66224U = AbstractC1097nl.m16688U2(s76.m24183G(arrayList.size(), "CommunityBanWillRemoveFromChats", ib3.m11610r(i, j)));
-                alertDialog$Builder.m18800j(s76.m24195M0(2131747506, null), null);
-                alertDialog$Builder.m18797g(s76.m24195M0(2131752563, null), null);
-                alertDialog$Builder.m18804n(m26549i);
-                int size = arrayList.size();
-                int i2 = 0;
-                while (i2 < size) {
-                    Long l = arrayList.get(i2);
-                    i2++;
-                    Long l2 = l;
-                    DialogC1536sd dialogC1536sd2 = dialogC1536sd;
-                    long longValue = l2.longValue();
-                    TLRPC.Chat m5212M0 = d97.m5125s1(i).m5212M0(l2);
-                    TLRPC.ChatFull m5218N0 = d97.m5125s1(i).m5218N0(longValue);
-                    if (m5212M0 == null) {
-                        dialogC1536sd = dialogC1536sd2;
-                    } else {
-                        z41 z41Var = new z41(ckbVar, context2, z2);
-                        int i3 = size;
-                        ((TextView) z41Var.f89021c).setText(ib3.m11604l(m5212M0));
-                        TextView textView = (TextView) z41Var.f89022d;
-                        if (m5218N0 != null) {
-                            context = context2;
-                            z = false;
-                            charSequence = s76.m24183G(m5218N0.participants_count, "Members", new Object[0]);
-                        } else {
-                            context = context2;
-                            z = false;
-                            charSequence = null;
-                        }
-                        textView.setText(charSequence);
-                        ((qb0) z41Var.f89020b).m22579g(m5212M0, new e90(m5212M0));
-                        z41Var.setBackground(gkb.m9556M0(z));
-                        z41Var.setOnClickListener(new ViewOnClickListenerC1092ng(dialogC1536sdArr, u93Var, longValue, (byte) 1));
-                        m26549i.addView(z41Var, ame.m1248o(-1, -2));
-                        dialogC1536sd = dialogC1536sd2;
-                        z2 = z;
-                        context2 = context;
-                        size = i3;
-                    }
-                }
-                DialogC1536sd dialogC1536sd3 = dialogC1536sd;
-                dialogC1536sdArr[z2 ? 1 : 0] = dialogC1536sd3;
-                dialogC1536sd3.show();
-                break;
+    @Override // p000.v93
+    /* renamed from: a */
+    public final int mo18403a() {
+        return this.f71567e ? 1 : 0;
+    }
+
+    @Override // p000.v93
+    /* renamed from: b */
+    public final boolean mo18404b(v93 v93Var) {
+        return false;
+    }
+
+    @Override // java.lang.Comparable
+    /* renamed from: c, reason: merged with bridge method [inline-methods] */
+    public final int compareTo(t93 t93Var) {
+        bn2 mo1006d = bn2.f5821a.mo1006d(this.f71568f, t93Var.f71568f);
+        Integer valueOf = Integer.valueOf(this.f71571r);
+        Integer valueOf2 = Integer.valueOf(t93Var.f71571r);
+        ki7 ki7Var = ki7.f37613b;
+        ki7 ki7Var2 = ki7.f37614c;
+        bn2 mo1005c = mo1006d.mo1005c(valueOf, valueOf2, ki7Var2);
+        int i = t93Var.f71572s;
+        int i2 = this.f71572s;
+        bn2 mo1003a = mo1005c.mo1003a(i2, i);
+        int i3 = t93Var.f71573w;
+        int i4 = this.f71573w;
+        bn2 mo1006d2 = mo1003a.mo1003a(i4, i3).mo1005c(Integer.valueOf(this.f71574x), Integer.valueOf(t93Var.f71574x), ki7Var2).mo1006d(this.f71569h, t93Var.f71569h);
+        Boolean valueOf3 = Boolean.valueOf(this.f71570n);
+        Boolean valueOf4 = Boolean.valueOf(t93Var.f71570n);
+        if (i2 != 0) {
+            ki7Var = ki7Var2;
         }
+        bn2 mo1003a2 = mo1006d2.mo1005c(valueOf3, valueOf4, ki7Var).mo1003a(this.f71575y, t93Var.f71575y);
+        if (i4 == 0) {
+            mo1003a2 = mo1003a2.mo1007e(this.f71566H, t93Var.f71566H);
+        }
+        return mo1003a2.mo1008f();
     }
 }

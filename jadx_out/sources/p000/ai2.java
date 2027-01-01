@@ -1,29 +1,46 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.os.IBinder;
+import android.os.RemoteException;
+import android.util.Log;
+import java.util.HashMap;
+import java.util.Map;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class ai2 {
 
-    /* renamed from: d */
-    public static final ai2 f2100d = new ai2(0, 0 == true ? 1 : 0, 0 == true ? 1 : 0);
-
     /* renamed from: a */
-    public final int f2101a;
+    public final HashMap f1701a;
 
-    /* renamed from: b */
-    public final int f2102b;
-
-    /* renamed from: c */
-    public final boolean f2103c;
-
-    public /* synthetic */ ai2(int i, int i2, boolean z) {
-        this.f2103c = z;
-        this.f2101a = i;
-        this.f2102b = i2;
+    public ai2(byte b) {
+        switch (b) {
+            case 1:
+                this.f1701a = new HashMap();
+                break;
+            default:
+                this.f1701a = new HashMap();
+                break;
+        }
     }
 
     /* renamed from: a */
-    public static ai2 m1020a(int i) {
-        return new ai2(i, -1, false);
+    public final void m834a(IBinder iBinder) {
+        synchronized (this.f1701a) {
+            if (iBinder != null) {
+                iBinder.queryLocalInterface("com.google.android.gms.wearable.internal.IWearableService");
+            }
+            new w7h();
+            for (Map.Entry entry : this.f1701a.entrySet()) {
+                if (entry.getValue() != null) {
+                    throw new ClassCastException();
+                }
+                try {
+                    throw null;
+                } catch (RemoteException unused) {
+                    Log.w("WearableClient", "onPostInitHandler: Didn't add: " + String.valueOf(entry.getKey()) + "/null");
+                }
+            }
+        }
     }
 }

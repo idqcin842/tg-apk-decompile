@@ -1,22 +1,46 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class r0e implements lo7 {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: a */
-    public static final r0e f61823a = new r0e();
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class r0e extends TLMethod {
+    private int flags;
+    public byte[] new_public_key;
+    public nrb password;
+    public qqc proof;
 
-    static {
-        eqb.m6874x(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, new yjd(1)), 2)), 3)));
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return sqc.m27297a(inputSerializedData, i, z);
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "wallet.disableBackup";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(185331930);
+        int flag = TLObject.setFlag(this.flags, 1, this.password != null);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.new_public_key != null);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 4, this.proof != null);
+        this.flags = flag3;
+        outputSerializedData.writeInt32(flag3);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.password.serializeToStream(outputSerializedData);
         }
-        throw null;
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeByteArray(this.new_public_key);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.proof.serializeToStream(outputSerializedData);
+        }
     }
 }

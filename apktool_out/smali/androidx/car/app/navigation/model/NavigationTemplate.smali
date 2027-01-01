@@ -1,9 +1,9 @@
 .class public final Landroidx/car/app/navigation/model/NavigationTemplate;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lsgb;
+.implements Lf4e;
 
 
 # instance fields
@@ -15,9 +15,9 @@
 
 .field private final mMapActionStrip:Landroidx/car/app/model/ActionStrip;
 
-.field private final mNavigationInfo:Lqg7;
+.field private final mNavigationInfo:Lpi7;
 
-.field private final mPanModeDelegate:Ljv7;
+.field private final mPanModeDelegate:Lrx7;
 
 .field private final mPanModeToggle:Landroidx/car/app/model/Toggle;
 
@@ -35,7 +35,7 @@
     const/4 v0, 0x0
 
     .line 5
-    iput-object v0, p0, Landroidx/car/app/navigation/model/NavigationTemplate;->mNavigationInfo:Lqg7;
+    iput-object v0, p0, Landroidx/car/app/navigation/model/NavigationTemplate;->mNavigationInfo:Lpi7;
 
     .line 6
     .line 7
@@ -59,14 +59,14 @@
 
     .line 16
     .line 17
-    iput-object v0, p0, Landroidx/car/app/navigation/model/NavigationTemplate;->mPanModeDelegate:Ljv7;
+    iput-object v0, p0, Landroidx/car/app/navigation/model/NavigationTemplate;->mPanModeDelegate:Lrx7;
 
     .line 18
     .line 19
     return-void
 .end method
 
-.method public constructor <init>(Lpg7;)V
+.method public constructor <init>(Loi7;)V
     .locals 0
 
     .line 20
@@ -114,11 +114,11 @@
 
     .line 12
     .line 13
-    iget-object v1, p0, Landroidx/car/app/navigation/model/NavigationTemplate;->mNavigationInfo:Lqg7;
+    iget-object v1, p0, Landroidx/car/app/navigation/model/NavigationTemplate;->mNavigationInfo:Lpi7;
 
     .line 14
     .line 15
-    iget-object v3, p1, Landroidx/car/app/navigation/model/NavigationTemplate;->mNavigationInfo:Lqg7;
+    iget-object v3, p1, Landroidx/car/app/navigation/model/NavigationTemplate;->mNavigationInfo:Lpi7;
 
     .line 16
     .line 17
@@ -234,7 +234,7 @@
 
     .line 72
     .line 73
-    iget-object p0, p0, Landroidx/car/app/navigation/model/NavigationTemplate;->mPanModeDelegate:Ljv7;
+    iget-object p0, p0, Landroidx/car/app/navigation/model/NavigationTemplate;->mPanModeDelegate:Lrx7;
 
     .line 74
     .line 75
@@ -261,7 +261,7 @@
     move-result-object p0
 
     .line 84
-    iget-object p1, p1, Landroidx/car/app/navigation/model/NavigationTemplate;->mPanModeDelegate:Ljv7;
+    iget-object p1, p1, Landroidx/car/app/navigation/model/NavigationTemplate;->mPanModeDelegate:Lrx7;
 
     .line 85
     .line 86
@@ -356,22 +356,22 @@
     return-object p0
 .end method
 
-.method public getNavigationInfo()Lqg7;
+.method public getNavigationInfo()Lpi7;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Landroidx/car/app/navigation/model/NavigationTemplate;->mNavigationInfo:Lqg7;
+    iget-object p0, p0, Landroidx/car/app/navigation/model/NavigationTemplate;->mNavigationInfo:Lpi7;
 
     .line 2
     .line 3
     return-object p0
 .end method
 
-.method public getPanModeDelegate()Ljv7;
+.method public getPanModeDelegate()Lrx7;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Landroidx/car/app/navigation/model/NavigationTemplate;->mPanModeDelegate:Ljv7;
+    iget-object p0, p0, Landroidx/car/app/navigation/model/NavigationTemplate;->mPanModeDelegate:Lrx7;
 
     .line 2
     .line 3
@@ -395,7 +395,7 @@
     .locals 9
 
     .line 1
-    iget-object v0, p0, Landroidx/car/app/navigation/model/NavigationTemplate;->mNavigationInfo:Lqg7;
+    iget-object v0, p0, Landroidx/car/app/navigation/model/NavigationTemplate;->mNavigationInfo:Lpi7;
 
     .line 2
     .line 3
@@ -419,7 +419,7 @@
 
     .line 12
     .line 13
-    iget-object p0, p0, Landroidx/car/app/navigation/model/NavigationTemplate;->mPanModeDelegate:Ljv7;
+    iget-object p0, p0, Landroidx/car/app/navigation/model/NavigationTemplate;->mPanModeDelegate:Lrx7;
 
     .line 14
     .line 15

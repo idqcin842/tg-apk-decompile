@@ -1,44 +1,25 @@
 package p000;
 
-import android.graphics.drawable.GradientDrawable;
+import java.util.Iterator;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public abstract /* synthetic */ class jb0 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class jb0 extends ku2 {
 
     /* renamed from: a */
-    public static final /* synthetic */ int[] f33640a;
+    public Iterator f33760a;
 
-    static {
-        int[] iArr = new int[GradientDrawable.Orientation.values().length];
-        f33640a = iArr;
-        try {
-            iArr[GradientDrawable.Orientation.TOP_BOTTOM.ordinal()] = 1;
-        } catch (NoSuchFieldError unused) {
-        }
-        try {
-            f33640a[GradientDrawable.Orientation.TR_BL.ordinal()] = 2;
-        } catch (NoSuchFieldError unused2) {
-        }
-        try {
-            f33640a[GradientDrawable.Orientation.RIGHT_LEFT.ordinal()] = 3;
-        } catch (NoSuchFieldError unused3) {
-        }
-        try {
-            f33640a[GradientDrawable.Orientation.BR_TL.ordinal()] = 4;
-        } catch (NoSuchFieldError unused4) {
-        }
-        try {
-            f33640a[GradientDrawable.Orientation.BOTTOM_TOP.ordinal()] = 5;
-        } catch (NoSuchFieldError unused5) {
-        }
-        try {
-            f33640a[GradientDrawable.Orientation.BL_TR.ordinal()] = 6;
-        } catch (NoSuchFieldError unused6) {
-        }
-        try {
-            f33640a[GradientDrawable.Orientation.LEFT_RIGHT.ordinal()] = 7;
-        } catch (NoSuchFieldError unused7) {
-        }
+    /* renamed from: b */
+    public /* synthetic */ Object f33761b;
+
+    /* renamed from: c */
+    public int f33762c;
+
+    @Override // p000.xd0
+    public final Object invokeSuspend(Object obj) {
+        this.f33761b = obj;
+        this.f33762c |= TLObject.FLAG_31;
+        return deg.m4822b(null, this);
     }
 }

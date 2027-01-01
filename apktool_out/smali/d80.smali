@@ -1,281 +1,173 @@
 .class public final Ld80;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljq7;
 
 
-# instance fields
-.field public final a:J
+# static fields
+.field public static final a:Ld80;
 
-.field public final b:J
+.field public static final b:Lm84;
 
-.field public final c:Ljava/util/Set;
+.field public static final c:Lm84;
 
 
 # direct methods
-.method public constructor <init>(JJLjava/util/Set;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 4
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Ld80;
 
     .line 2
     .line 3
-    .line 4
-    iput-wide p1, p0, Ld80;->a:J
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
+    .line 4
     .line 5
     .line 6
-    iput-wide p3, p0, Ld80;->b:J
+    sput-object v0, Ld80;->a:Ld80;
 
     .line 7
     .line 8
-    iput-object p5, p0, Ld80;->c:Ljava/util/Set;
+    new-instance v0, Lez;
 
     .line 9
     .line 10
+    const/4 v1, 0x1
+
+    .line 11
+    invoke-direct {v0, v1}, Lez;-><init>(I)V
+
+    .line 12
+    .line 13
+    .line 14
+    const-class v1, Lrv8;
+
+    .line 15
+    .line 16
+    invoke-static {v1, v0}, Lhx;->o(Ljava/lang/Class;Lez;)Ljava/util/HashMap;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v0
+
+    .line 20
+    new-instance v2, Lm84;
+
+    .line 21
+    .line 22
+    invoke-static {v0}, Lhx;->p(Ljava/util/HashMap;)Ljava/util/Map;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object v0
+
+    .line 26
+    const-string v3, "currentCacheSizeBytes"
+
+    .line 27
+    .line 28
+    invoke-direct {v2, v3, v0}, Lm84;-><init>(Ljava/lang/String;Ljava/util/Map;)V
+
+    .line 29
+    .line 30
+    .line 31
+    sput-object v2, Ld80;->b:Lm84;
+
+    .line 32
+    .line 33
+    new-instance v0, Lez;
+
+    .line 34
+    .line 35
+    const/4 v2, 0x2
+
+    .line 36
+    invoke-direct {v0, v2}, Lez;-><init>(I)V
+
+    .line 37
+    .line 38
+    .line 39
+    invoke-static {v1, v0}, Lhx;->o(Ljava/lang/Class;Lez;)Ljava/util/HashMap;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object v0
+
+    .line 43
+    new-instance v1, Lm84;
+
+    .line 44
+    .line 45
+    invoke-static {v0}, Lhx;->p(Ljava/util/HashMap;)Ljava/util/Map;
+
+    .line 46
+    .line 47
+    .line 48
+    move-result-object v0
+
+    .line 49
+    const-string v2, "maxCacheSizeBytes"
+
+    .line 50
+    .line 51
+    invoke-direct {v1, v2, v0}, Lm84;-><init>(Ljava/lang/String;Ljava/util/Map;)V
+
+    .line 52
+    .line 53
+    .line 54
+    sput-object v1, Ld80;->c:Lm84;
+
+    .line 55
+    .line 56
     return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 7
+.method public final a(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 2
 
     .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    if-ne p1, p0, :cond_0
-
-    .line 3
-    .line 4
-    return v0
-
-    .line 5
-    :cond_0
-    instance-of v1, p1, Ld80;
-
-    .line 6
-    .line 7
-    const/4 v2, 0x0
-
-    .line 8
-    if-eqz v1, :cond_1
-
-    .line 9
-    .line 10
-    check-cast p1, Ld80;
-
-    .line 11
-    .line 12
-    iget-wide v3, p0, Ld80;->a:J
-
-    .line 13
-    .line 14
-    iget-wide v5, p1, Ld80;->a:J
-
-    .line 15
-    .line 16
-    cmp-long v1, v3, v5
-
-    .line 17
-    .line 18
-    if-nez v1, :cond_1
-
-    .line 19
-    .line 20
-    iget-wide v3, p0, Ld80;->b:J
-
-    .line 21
-    .line 22
-    iget-wide v5, p1, Ld80;->b:J
-
-    .line 23
-    .line 24
-    cmp-long v1, v3, v5
-
-    .line 25
-    .line 26
-    if-nez v1, :cond_1
-
-    .line 27
-    .line 28
-    iget-object p0, p0, Ld80;->c:Ljava/util/Set;
-
-    .line 29
-    .line 30
-    iget-object p1, p1, Ld80;->c:Ljava/util/Set;
-
-    .line 31
-    .line 32
-    invoke-interface {p0, p1}, Ljava/util/Set;->equals(Ljava/lang/Object;)Z
-
-    .line 33
-    .line 34
-    .line 35
-    move-result p0
-
-    .line 36
-    if-eqz p0, :cond_1
-
-    .line 37
-    .line 38
-    return v0
-
-    .line 39
-    :cond_1
-    return v2
-.end method
-
-.method public final hashCode()I
-    .locals 7
-
-    .line 1
-    iget-wide v0, p0, Ld80;->a:J
+    check-cast p1, Lv1b;
 
     .line 2
     .line 3
-    const/16 v2, 0x20
+    check-cast p2, Lkq7;
 
     .line 4
     .line 5
-    ushr-long v3, v0, v2
+    sget-object p0, Ld80;->b:Lm84;
 
     .line 6
     .line 7
-    xor-long/2addr v3, v0
+    iget-wide v0, p1, Lv1b;->a:J
 
     .line 8
-    long-to-int v0, v3
-
     .line 9
-    const v1, 0xf4243
+    invoke-interface {p2, p0, v0, v1}, Lkq7;->e(Lm84;J)Lkq7;
 
     .line 10
     .line 11
     .line 12
-    xor-int/2addr v0, v1
+    sget-object p0, Ld80;->c:Lm84;
 
     .line 13
-    mul-int/2addr v0, v1
-
     .line 14
-    iget-wide v3, p0, Ld80;->b:J
+    iget-wide v0, p1, Lv1b;->b:J
 
     .line 15
     .line 16
-    ushr-long v5, v3, v2
+    invoke-interface {p2, p0, v0, v1}, Lkq7;->e(Lm84;J)Lkq7;
 
     .line 17
     .line 18
-    xor-long/2addr v5, v3
-
     .line 19
-    long-to-int v2, v5
-
-    .line 20
-    xor-int/2addr v0, v2
-
-    .line 21
-    mul-int/2addr v0, v1
-
-    .line 22
-    iget-object p0, p0, Ld80;->c:Ljava/util/Set;
-
-    .line 23
-    .line 24
-    invoke-interface {p0}, Ljava/util/Set;->hashCode()I
-
-    .line 25
-    .line 26
-    .line 27
-    move-result p0
-
-    .line 28
-    xor-int/2addr v0, p0
-
-    .line 29
-    return v0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 3
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "ConfigValue{delta="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-wide v1, p0, Ld80;->a:J
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string v1, ", maxAllowedDelay="
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    iget-wide v1, p0, Ld80;->b:J
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    .line 23
-    const-string v1, ", flags="
-
-    .line 24
-    .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 26
-    .line 27
-    .line 28
-    iget-object p0, p0, Ld80;->c:Ljava/util/Set;
-
-    .line 29
-    .line 30
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 31
-    .line 32
-    .line 33
-    const-string p0, "}"
-
-    .line 34
-    .line 35
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 36
-    .line 37
-    .line 38
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 39
-    .line 40
-    .line 41
-    move-result-object p0
-
-    .line 42
-    return-object p0
+    return-void
 .end method

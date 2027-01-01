@@ -8,22 +8,22 @@ import java.util.Iterator;
 import java.util.Map;
 import java.util.Set;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.concurrent.b */
 /* loaded from: classes4.dex */
 public abstract class AbstractC0573b implements Collection, Serializable {
     private static final long serialVersionUID = 7249069246763182397L;
 
     /* renamed from: a */
-    public final ConcurrentHashMap f32109a;
+    public final ConcurrentHashMap f32131a;
 
     public AbstractC0573b(ConcurrentHashMap concurrentHashMap) {
-        this.f32109a = concurrentHashMap;
+        this.f32131a = concurrentHashMap;
     }
 
     @Override // java.util.Collection
     public final void clear() {
-        this.f32109a.clear();
+        this.f32131a.clear();
     }
 
     @Override // java.util.Collection, java.util.Set
@@ -32,7 +32,7 @@ public abstract class AbstractC0573b implements Collection, Serializable {
         Object key;
         Object obj2;
         Object value;
-        if (!(obj instanceof Map.Entry) || (key = (entry = (Map.Entry) obj).getKey()) == null || (obj2 = this.f32109a.get(key)) == null || (value = entry.getValue()) == null) {
+        if (!(obj instanceof Map.Entry) || (key = (entry = (Map.Entry) obj).getKey()) == null || (obj2 = this.f32131a.get(key)) == null || (value = entry.getValue()) == null) {
             return false;
         }
         return value == obj2 || value.equals(obj2);
@@ -53,13 +53,13 @@ public abstract class AbstractC0573b implements Collection, Serializable {
 
     @Override // java.util.Collection
     public final boolean isEmpty() {
-        return this.f32109a.isEmpty();
+        return this.f32131a.isEmpty();
     }
 
     @Override // java.util.Collection, java.lang.Iterable, java.util.Set
     public Iterator iterator() {
-        ConcurrentHashMap concurrentHashMap = this.f32109a;
-        C0582k[] c0582kArr = concurrentHashMap.f32093a;
+        ConcurrentHashMap concurrentHashMap = this.f32131a;
+        C0582k[] c0582kArr = concurrentHashMap.f32115a;
         int length = c0582kArr == null ? 0 : c0582kArr.length;
         return new C0575d(c0582kArr, length, length, concurrentHashMap);
     }
@@ -69,13 +69,13 @@ public abstract class AbstractC0573b implements Collection, Serializable {
         Map.Entry entry;
         Object key;
         Object value;
-        return (obj instanceof Map.Entry) && (key = (entry = (Map.Entry) obj).getKey()) != null && (value = entry.getValue()) != null && this.f32109a.remove(key, value);
+        return (obj instanceof Map.Entry) && (key = (entry = (Map.Entry) obj).getKey()) != null && (value = entry.getValue()) != null && this.f32131a.remove(key, value);
     }
 
     @Override // java.util.Collection
     public boolean removeAll(Collection collection) {
         collection.getClass();
-        C0582k[] c0582kArr = this.f32109a.f32093a;
+        C0582k[] c0582kArr = this.f32131a.f32115a;
         boolean z = false;
         if (c0582kArr == null) {
             return false;
@@ -113,19 +113,19 @@ public abstract class AbstractC0573b implements Collection, Serializable {
 
     @Override // java.util.Collection
     public final int size() {
-        return this.f32109a.size();
+        return this.f32131a.size();
     }
 
     @Override // java.util.Collection
     public final Object[] toArray(Object[] objArr) {
-        long m12614j = this.f32109a.m12614j();
-        if (m12614j < 0) {
-            m12614j = 0;
+        long m12562j = this.f32131a.m12562j();
+        if (m12562j < 0) {
+            m12562j = 0;
         }
-        if (m12614j > 2147483639) {
+        if (m12562j > 2147483639) {
             throw new OutOfMemoryError("Required array size too large");
         }
-        int i = (int) m12614j;
+        int i = (int) m12562j;
         Object[] objArr2 = objArr.length >= i ? objArr : (Object[]) Array.newInstance(objArr.getClass().getComponentType(), i);
         int length = objArr2.length;
         Iterator it = iterator();
@@ -172,12 +172,12 @@ public abstract class AbstractC0573b implements Collection, Serializable {
 
     @Override // java.util.Collection
     public final Object[] toArray() {
-        long m12614j = this.f32109a.m12614j();
-        if (m12614j < 0) {
-            m12614j = 0;
+        long m12562j = this.f32131a.m12562j();
+        if (m12562j < 0) {
+            m12562j = 0;
         }
-        if (m12614j <= 2147483639) {
-            int i = (int) m12614j;
+        if (m12562j <= 2147483639) {
+            int i = (int) m12562j;
             Object[] objArr = new Object[i];
             Iterator it = iterator();
             int i2 = 0;

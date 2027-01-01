@@ -6,33 +6,32 @@ import java.io.File;
 import java.util.concurrent.atomic.AtomicReference;
 import org.telegram.messenger.MediaController;
 import org.telegram.messenger.web.R;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.p006ui.Components.C1253l;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.Components.C1253n;
 import org.telegram.p006ui.Components.ChatActivityEnterView;
 import org.telegram.p006ui.Components.ChatAttachAlertPhotoLayout;
 import org.telegram.p006ui.PhotoViewer;
 import org.telegram.p006ui.ProfileActivity;
-import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 public final /* synthetic */ class fl1 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f18996a;
+    public final /* synthetic */ byte f18625a;
 
     /* renamed from: b */
-    public final /* synthetic */ Object f18997b;
+    public final /* synthetic */ Object f18626b;
 
     public /* synthetic */ fl1(Object obj, byte b) {
-        this.f18996a = b;
-        this.f18997b = obj;
+        this.f18625a = b;
+        this.f18626b = obj;
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:102:0x01a2  */
-    /* JADX WARN: Removed duplicated region for block: B:76:0x013d  */
-    /* JADX WARN: Removed duplicated region for block: B:85:0x0171  */
-    /* JADX WARN: Removed duplicated region for block: B:99:0x019f  */
+    /* JADX WARN: Removed duplicated region for block: B:72:0x012f  */
+    /* JADX WARN: Removed duplicated region for block: B:81:0x0163  */
+    /* JADX WARN: Removed duplicated region for block: B:95:0x0191  */
+    /* JADX WARN: Removed duplicated region for block: B:98:0x0194  */
     @Override // java.lang.Runnable
     /*
         Code decompiled incorrectly, please refer to instructions dump.
@@ -42,237 +41,225 @@ public final /* synthetic */ class fl1 implements Runnable {
         int i2;
         int i3;
         boolean z;
-        r64 r64Var;
-        w07 w07Var;
-        g64 g64Var;
-        g64 g64Var2;
-        vr1 vr1Var;
-        C0389hd c0389hd;
-        byte b = this.f18996a;
+        h84 h84Var;
+        h27 h27Var;
+        w74 w74Var;
+        w74 w74Var2;
+        pr1 pr1Var;
+        C0279ee c0279ee;
+        byte b = this.f18625a;
         boolean z2 = true;
-        Object obj = this.f18997b;
+        byte b2 = 0;
+        Object obj = this.f18626b;
         switch (b) {
             case 0:
+                ((C1747y7) obj).performClick();
+                break;
+            case 1:
                 AtomicReference atomicReference = (AtomicReference) obj;
                 if (atomicReference.get() != null) {
                     ((Runnable) atomicReference.getAndSet(null)).run();
                     break;
                 }
                 break;
-            case 1:
-                ((C1409p) obj).mo1633a(Boolean.FALSE, null);
-                break;
             case 2:
-                an1 an1Var = (an1) obj;
-                i = ((AbstractC1227e) ((vr1) an1Var.f2406d)).currentAccount;
-                zk7.m32464f(i).m32472j(an1Var.f2404b);
+                ((C1404p) obj).mo80a(Boolean.FALSE, null);
                 break;
             case 3:
-                bn1 bn1Var = (bn1) obj;
-                i2 = ((AbstractC1227e) ((vr1) bn1Var.f6219e)).currentAccount;
-                zk7.m32464f(i2).m32472j(bn1Var.f6217c);
+                en1 en1Var = (en1) obj;
+                i = ((AbstractC1224e) ((pr1) en1Var.f15900d)).currentAccount;
+                xm7.m32092f(i).m32100j(en1Var.f15898b);
                 break;
             case 4:
-                ((rn1) obj).f63994H3.m28079G4();
+                fn1 fn1Var = (fn1) obj;
+                i2 = ((AbstractC1224e) fn1Var.f18828d).currentAccount;
+                xm7.m32092f(i2).m32100j(fn1Var.f18825a);
                 break;
             case 5:
-                ((un1) obj).f73771T.f76769D0.m6822J(false);
+                ((un1) obj).f75988J3.m23652M4();
                 break;
             case 6:
-                Bundle bundle = new Bundle();
-                eq1 eq1Var = ((yp1) obj).f87916c.f91091a;
-                i3 = ((AbstractC1227e) eq1Var.f16114R).currentAccount;
-                bundle.putLong("user_id", e7c.m6212h(i3).f14773n);
-                eq1Var.f16114R.presentFragment(new ProfileActivity(bundle, null));
+                ((xn1) obj).f86878T.f60198H0.m4047J(false);
                 break;
             case 7:
-                ((gq1) obj).f24677b.m28053D7(true);
+                Bundle bundle = new Bundle();
+                cq1 cq1Var = ((vp1) obj).f79568c.f83511a;
+                i3 = ((AbstractC1224e) cq1Var.f9600U).currentAccount;
+                bundle.putLong("user_id", sue.m27337h(i3).f70520n);
+                cq1Var.f9600U.presentFragment(new ProfileActivity(bundle, null));
                 break;
             case 8:
-                ((zm1) obj).mo3157c(false);
+                ((eq1) obj).f16042b.m23654M7(true);
                 break;
             case 9:
-                vr1 vr1Var2 = ((gr1) obj).f24749h;
-                vr1Var2.getNotificationCenter().m32472j(vr1Var2.f77214ha);
+                ((dn1) obj).mo1744c(false);
                 break;
             case 10:
-                vr1 vr1Var3 = ((mr1) obj).f43221b;
-                vr1Var3.f77246k0.getSearchField().requestFocus();
-                AbstractC1097nl.m16619G3(vr1Var3.f77246k0.getSearchField());
-                if (vr1Var3.f76942Oa > 0) {
-                    dj1 dj1Var = new dj1(vr1Var3, (byte) 29);
-                    vr1Var3.f76956Pa = dj1Var;
-                    AbstractC1097nl.m16744f3(dj1Var, 200L);
-                    break;
-                }
+                pr1 pr1Var2 = ((cr1) obj).f9652h;
+                pr1Var2.getNotificationCenter().m32100j(pr1Var2.f60737ra);
                 break;
             case 11:
-                int i4 = ChatActivityEnterView.f50903W7;
-                ((xs1) obj).mo812a(Boolean.FALSE, 0, 0);
-                break;
-            case 12:
-                ((Dialog) obj).dismiss();
-                break;
-            case 13:
-                ChatActivityEnterView chatActivityEnterView = (ChatActivityEnterView) ((ru1) obj).f64533c;
-                int i5 = ChatActivityEnterView.f50903W7;
-                chatActivityEnterView.m18981d2(true);
-                break;
-            case 14:
-                ChatActivityEnterView chatActivityEnterView2 = ((su1) obj).f67636f;
-                int i6 = ChatActivityEnterView.f50903W7;
-                chatActivityEnterView2.m18984e2();
-                break;
-            case 15:
-                AbstractC1097nl.m16603D2((akc) obj);
-                break;
-            case 16:
-                ChatActivityEnterView chatActivityEnterView3 = ((C1253l) obj).f52260W0;
-                if (!MediaController.m18040z().m18057J()) {
-                    d97.m5112e1().edit().putInt("voicepausehint", 3).apply();
-                }
-                if (chatActivityEnterView3.f51210j5) {
-                    chatActivityEnterView3.f51326x4 = true;
-                }
-                MediaController.m18040z().m18054H0(chatActivityEnterView3.f51035P);
-                chatActivityEnterView3.f51030O3.mo7907a0(0);
-                ChatActivityEnterView.SlideTextView slideTextView = chatActivityEnterView3.f51120Z1;
-                if (slideTextView != null) {
-                    slideTextView.setEnabled(false);
+                pr1 pr1Var3 = ((ir1) obj).f31081b;
+                pr1Var3.f60684o0.getSearchField().requestFocus();
+                AbstractC0361gm.m8785J3(pr1Var3.f60684o0.getSearchField());
+                if (pr1Var3.f60463Ya > 0) {
+                    jk1 jk1Var = new jk1(pr1Var3, b2);
+                    pr1Var3.f60477Za = jk1Var;
+                    AbstractC0361gm.m8914i3(jk1Var, 200L);
                     break;
                 }
                 break;
+            case 12:
+                float f = ChatActivityEnterView.f52557s9;
+                ((vs1) obj).mo4335a(Boolean.FALSE, 0, 0);
+                break;
+            case 13:
+                ((Dialog) obj).dismiss();
+                break;
+            case 14:
+                ChatActivityEnterView chatActivityEnterView = (ChatActivityEnterView) ((ou1) obj).f57192c;
+                float f2 = ChatActivityEnterView.f52557s9;
+                chatActivityEnterView.m19949k2(true);
+                break;
+            case 15:
+                ChatActivityEnterView chatActivityEnterView2 = ((pu1) obj).f61048f;
+                float f3 = ChatActivityEnterView.f52557s9;
+                chatActivityEnterView2.m19952l2();
+                break;
+            case 16:
+                AbstractC0361gm.m8764F2((i9f) obj);
+                break;
             case 17:
-                ((cw1) obj).f10258s = null;
+                ((pv1) obj).mo685J();
                 break;
             case 18:
-                mw1 mw1Var = (mw1) obj;
-                mw1Var.f43562I = false;
-                boolean m10253e = h64.m10253e(mw1Var.f43572r);
-                if (m10253e && (((c0389hd = (vr1Var = mw1Var.f43572r).f77089Z3) == null || c0389hd.getVisibility() != 0 || vr1Var.f77089Z3.getAlpha() < 0.5f) && h64.m10252d(mw1Var.f43559F))) {
-                    vr1 vr1Var4 = mw1Var.f43572r;
-                    if (!vr1Var4.f76752Bb || !vr1Var4.f76766Cb) {
+                ((C1253n) obj).invalidate();
+                break;
+            case 19:
+                ((ew1) obj).f16498s = null;
+                break;
+            case 20:
+                ow1 ow1Var = (ow1) obj;
+                ow1Var.f57301L = false;
+                boolean m31652e = x74.m31652e(ow1Var.f57311r);
+                if (m31652e && (((c0279ee = (pr1Var = ow1Var.f57311r).f60530d4) == null || c0279ee.getVisibility() != 0 || pr1Var.f60530d4.getAlpha() < 0.5f) && x74.m31651d(ow1Var.f57298I))) {
+                    pr1 pr1Var4 = ow1Var.f57311r;
+                    if (!pr1Var4.f60269Lb || !pr1Var4.f60284Mb) {
                         z = true;
-                        MediaController m18040z = MediaController.m18040z();
-                        r64Var = mw1Var.f43570h;
-                        if (r64Var.f62316b == null) {
-                            mw1Var.f43573s = null;
+                        MediaController m18971x = MediaController.m18971x();
+                        h84Var = ow1Var.f57309h;
+                        if (h84Var.f26151b == null) {
+                            ow1Var.f57312s = null;
                         }
-                        w07Var = mw1Var.f43573s;
-                        if (w07Var != null ? !PhotoViewer.m19633C0() || !PhotoViewer.m19647r0().m19723V0() : !m18040z.m18053H(w07Var) || m18040z.m18051G()) {
+                        h27Var = ow1Var.f57312s;
+                        if (h27Var != null ? !PhotoViewer.m20655D0() || !PhotoViewer.m20669s0().m20749W0() : !m18971x.m18983H(h27Var) || m18971x.m18982G()) {
                         }
-                        r64Var.m23328c(m10253e, m10253e, z2, h64.m10260l(mw1Var.f43572r));
-                        mw1Var.m15974e();
-                        g64Var = mw1Var.f43560G;
-                        if (g64Var != null) {
-                            g64Var.f20619a.m21541b(z);
-                            mw1Var.f43560G.f20619a.m21542c();
+                        h84Var.m10222c(m31652e, m31652e, z2, x74.m31659l(ow1Var.f57311r));
+                        ow1Var.m22234e();
+                        w74Var = ow1Var.f57299J;
+                        if (w74Var != null) {
+                            w74Var.f80889a.m6818b(z);
+                            ow1Var.f57299J.f80889a.m6819c();
                         }
-                        if (!mw1Var.f43575x || mw1Var.f43568e.size() > 0 || mw1Var.f43570h.f62316b != null || ((g64Var2 = mw1Var.f43560G) != null && !g64Var2.f20619a.f56325c.isEmpty())) {
-                            mw1Var.m15977h(!z ? 100L : 400L);
+                        if (!ow1Var.f57314x || ow1Var.f57307e.size() > 0 || ow1Var.f57309h.f26151b != null || ((w74Var2 = ow1Var.f57299J) != null && !w74Var2.f80889a.f17743c.isEmpty())) {
+                            ow1Var.m22237h(!z ? 100L : 400L);
                             break;
                         }
                     }
                 }
                 z = false;
-                MediaController m18040z2 = MediaController.m18040z();
-                r64Var = mw1Var.f43570h;
-                if (r64Var.f62316b == null) {
+                MediaController m18971x2 = MediaController.m18971x();
+                h84Var = ow1Var.f57309h;
+                if (h84Var.f26151b == null) {
                 }
-                w07Var = mw1Var.f43573s;
-                z2 = w07Var != null ? false : false;
-                r64Var.m23328c(m10253e, m10253e, z2, h64.m10260l(mw1Var.f43572r));
-                mw1Var.m15974e();
-                g64Var = mw1Var.f43560G;
-                if (g64Var != null) {
+                h27Var = ow1Var.f57312s;
+                z2 = h27Var != null ? false : false;
+                h84Var.m10222c(m31652e, m31652e, z2, x74.m31659l(ow1Var.f57311r));
+                ow1Var.m22234e();
+                w74Var = ow1Var.f57299J;
+                if (w74Var != null) {
                 }
-                if (!mw1Var.f43575x) {
+                if (!ow1Var.f57314x) {
                 }
-                mw1Var.m15977h(!z ? 100L : 400L);
-                break;
-            case 19:
-                ((zx1) obj).f91637a0.f61468E2.mo2207f();
-                break;
-            case 20:
-                kz1 kz1Var = (kz1) obj;
-                kz1Var.f38073R = kz1Var.f38089r;
+                ow1Var.m22237h(!z ? 100L : 400L);
                 break;
             case 21:
-                w02 w02Var = (w02) ((C0396hk) obj).f27242b;
-                try {
-                    File file = w02Var.f78564d0;
-                    if (file == null) {
-                        w02Var.m28773g0();
-                    } else {
-                        w02Var.m28772f0(file);
-                    }
-                    w02Var.m28780n0();
-                    break;
-                } catch (Exception e) {
-                    f84.m7252g(e);
-                    return;
-                }
+                ((xx1) obj).f87774e0.f48584H2.mo801f();
+                break;
             case 22:
-                ChatAttachAlertPhotoLayout chatAttachAlertPhotoLayout = ((p22) obj).f55940b;
-                boolean z3 = ChatAttachAlertPhotoLayout.f51411J1;
-                chatAttachAlertPhotoLayout.m19088I0(-1, true);
+                gz1 gz1Var = (gz1) obj;
+                gz1Var.f24355U = gz1Var.f24371r;
                 break;
             case 23:
-                ChatAttachAlertPhotoLayout chatAttachAlertPhotoLayout2 = ((n22) obj).f44199c;
-                w22 w22Var = chatAttachAlertPhotoLayout2.f51474e0;
-                if (w22Var != null && !chatAttachAlertPhotoLayout2.f16819d.f91691N) {
-                    w22Var.setSystemUiVisibility(1028);
+                t02 t02Var = (t02) ((C1798zk) obj).f93553b;
+                try {
+                    File file = t02Var.f70833g0;
+                    if (file == null) {
+                        t02Var.m27405g0();
+                    } else {
+                        t02Var.m27404f0(file);
+                    }
+                    t02Var.m27412o0();
+                    break;
+                } catch (Exception e) {
+                    u94.m28732g(e);
+                    return;
+                }
+            case 24:
+                ChatAttachAlertPhotoLayout chatAttachAlertPhotoLayout = ((l22) obj).f39485b;
+                boolean z3 = ChatAttachAlertPhotoLayout.f53147T1;
+                chatAttachAlertPhotoLayout.m20048O0(-1, true);
+                break;
+            case 25:
+                ChatAttachAlertPhotoLayout chatAttachAlertPhotoLayout2 = ((j22) obj).f32869c;
+                t22 t22Var = chatAttachAlertPhotoLayout2.f53223h0;
+                if (t22Var != null && !chatAttachAlertPhotoLayout2.f6810d.f73745Q) {
+                    t22Var.setSystemUiVisibility(1028);
                     break;
                 }
                 break;
-            case 24:
-                j32 j32Var = (j32) obj;
-                qy1 qy1Var = j32Var.f16819d;
-                if (j32Var.f33007f0) {
-                    ey1 ey1Var = qy1Var.f61482H1;
-                    ChatAttachAlertPhotoLayout chatAttachAlertPhotoLayout3 = qy1Var.f61623p1;
-                    if (ey1Var == j32Var && chatAttachAlertPhotoLayout3 != null) {
-                        C0009a8 c0009a8 = chatAttachAlertPhotoLayout3.f51501r1;
-                        c0009a8.setIcon(R.drawable.ic_ab_back);
-                        c0009a8.setText(s76.m24195M0(2131753741, null));
-                        c0009a8.setRightIcon(0);
+            case 26:
+                g32 g32Var = (g32) obj;
+                ny1 ny1Var = g32Var.f6810d;
+                if (g32Var.f19961i0) {
+                    by1 by1Var = ny1Var.f48598K1;
+                    ChatAttachAlertPhotoLayout chatAttachAlertPhotoLayout3 = ny1Var.f48739s1;
+                    if (by1Var == g32Var && chatAttachAlertPhotoLayout3 != null) {
+                        C1747y7 c1747y7 = chatAttachAlertPhotoLayout3.f53154A1;
+                        c1747y7.setIcon(R.drawable.ic_ab_back);
+                        c1747y7.setText(x96.m31732M0(2131753710, null));
+                        c1747y7.setRightIcon(0);
                         break;
                     }
                 }
                 break;
-            case 25:
-                i42 i42Var = (i42) obj;
-                i42Var.f28943y1 = -1;
-                i42Var.f28939w1 = null;
-                break;
-            case 26:
-                p62 p62Var = ((m62) obj).f41302a;
-                p62Var.f56291e.setImageDrawable(p62Var.f56308r);
-                p62Var.f56288c0.m960o(R.drawable.msg_addphoto, s76.m24195M0(2131752170, "ChatSetPhotoOrVideo"), true);
-                TLRPC.User user = p62Var.f56244D0;
-                if (user != null) {
-                    user.photo = null;
-                    p62Var.getMessagesController().m5347j4(p62Var.f56244D0, true, false);
-                }
-                p62Var.f56268P0 = true;
-                if (p62Var.f56274S0 == null) {
-                    p62Var.f56274S0 = new hz8(R.raw.camera_outline, AbstractC1097nl.m16645M(50.0f), AbstractC1097nl.m16645M(50.0f), false, null);
-                }
-                p62Var.f56288c0.f1920e.setTranslationX(-AbstractC1097nl.m16645M(8.0f));
-                p62Var.f56288c0.f1920e.setAnimation(p62Var.f56274S0);
-                break;
             case 27:
-                a92 a92Var = ((o92) obj).f48253e;
-                if (a92Var != null) {
-                    a92Var.mo544f();
-                    break;
-                }
+                g42 g42Var = (g42) obj;
+                g42Var.f20135B1 = -1;
+                g42Var.f20227z1 = null;
                 break;
             case 28:
-                ((x92) obj).mo4270m();
+                s62 s62Var = ((o62) obj).f49554a;
+                s62Var.f68434e.setImageDrawable(s62Var.f68451r);
+                s62Var.f68438g0.m22395o(R.drawable.msg_addphoto, x96.m31732M0(2131752136, "ChatSetPhotoOrVideo"), true);
+                ioc iocVar = s62Var.f68391H0;
+                if (iocVar != null) {
+                    iocVar.photo = null;
+                    s62Var.getMessagesController().m25800p4(s62Var.f68391H0, true, false);
+                }
+                s62Var.f68415T0 = true;
+                if (s62Var.f68421W0 == null) {
+                    s62Var.f68421W0 = new u09(R.raw.camera_outline, AbstractC0361gm.m8796M(50.0f), AbstractC0361gm.m8796M(50.0f), false, null);
+                }
+                s62Var.f68438g0.f58046e.setTranslationX(-AbstractC0361gm.m8796M(8.0f));
+                s62Var.f68438g0.f58046e.setAnimation(s62Var.f68421W0);
                 break;
             default:
-                ((qa2) obj).setVisibility(8);
+                z82 z82Var = ((o92) obj).f49793e;
+                if (z82Var != null) {
+                    z82Var.mo570m();
+                    break;
+                }
                 break;
         }
     }

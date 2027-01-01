@@ -9,22 +9,22 @@ import java.util.regex.Pattern;
 import p003j$.time.temporal.ChronoUnit;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes4.dex */
 public final class Period implements Serializable {
 
     /* renamed from: d */
-    public static final Period f31817d = new Period(0, 0, 0);
+    public static final Period f31839d = new Period(0, 0, 0);
     private static final long serialVersionUID = -3587258372562876L;
 
     /* renamed from: a */
-    public final int f31818a;
+    public final int f31840a;
 
     /* renamed from: b */
-    public final int f31819b;
+    public final int f31841b;
 
     /* renamed from: c */
-    public final int f31820c;
+    public final int f31842c;
 
     static {
         Pattern.compile("([-+]?)P(?:([-+]?[0-9]+)Y)?(?:([-+]?[0-9]+)M)?(?:([-+]?[0-9]+)W)?(?:([-+]?[0-9]+)D)?", 2);
@@ -37,28 +37,28 @@ public final class Period implements Serializable {
     }
 
     public Period(int i, int i2, int i3) {
-        this.f31818a = i;
-        this.f31819b = i2;
-        this.f31820c = i3;
+        this.f31840a = i;
+        this.f31841b = i2;
+        this.f31842c = i3;
     }
 
     public static Period between(LocalDate localDate, LocalDate localDate2) {
         localDate.getClass();
-        LocalDate m12316v = LocalDate.m12316v(localDate2);
-        long m12320F = m12316v.m12320F() - localDate.m12320F();
-        int i = m12316v.f31809c - localDate.f31809c;
-        if (m12320F > 0 && i < 0) {
-            m12320F--;
-            i = (int) (m12316v.mo12336z() - localDate.m12326M(m12320F).mo12336z());
-        } else if (m12320F < 0 && i > 0) {
-            m12320F++;
-            i -= m12316v.m12323I();
+        LocalDate m12264v = LocalDate.m12264v(localDate2);
+        long m12268F = m12264v.m12268F() - localDate.m12268F();
+        int i = m12264v.f31831c - localDate.f31831c;
+        if (m12268F > 0 && i < 0) {
+            m12268F--;
+            i = (int) (m12264v.mo12284z() - localDate.m12274M(m12268F).mo12284z());
+        } else if (m12268F < 0 && i > 0) {
+            m12268F++;
+            i -= m12264v.m12271I();
         }
-        long j = m12320F / 12;
-        int i2 = (int) (m12320F % 12);
+        long j = m12268F / 12;
+        int i2 = (int) (m12268F % 12);
         int i3 = (int) j;
         if (j == i3) {
-            return ((i3 | i2) | i) == 0 ? f31817d : new Period(i3, i2, i);
+            return ((i3 | i2) | i) == 0 ? f31839d : new Period(i3, i2, i);
         }
         throw new ArithmeticException();
     }
@@ -77,7 +77,7 @@ public final class Period implements Serializable {
         }
         if (obj instanceof Period) {
             Period period = (Period) obj;
-            if (this.f31818a == period.f31818a && this.f31819b == period.f31819b && this.f31820c == period.f31820c) {
+            if (this.f31840a == period.f31840a && this.f31841b == period.f31841b && this.f31842c == period.f31842c) {
                 return true;
             }
         }
@@ -85,29 +85,29 @@ public final class Period implements Serializable {
     }
 
     public int getYears() {
-        return this.f31818a;
+        return this.f31840a;
     }
 
     public final int hashCode() {
-        return Integer.rotateLeft(this.f31820c, 16) + Integer.rotateLeft(this.f31819b, 8) + this.f31818a;
+        return Integer.rotateLeft(this.f31842c, 16) + Integer.rotateLeft(this.f31841b, 8) + this.f31840a;
     }
 
     public final String toString() {
-        if (this == f31817d) {
+        if (this == f31839d) {
             return "P0D";
         }
         StringBuilder sb = new StringBuilder("P");
-        int i = this.f31818a;
+        int i = this.f31840a;
         if (i != 0) {
             sb.append(i);
             sb.append('Y');
         }
-        int i2 = this.f31819b;
+        int i2 = this.f31841b;
         if (i2 != 0) {
             sb.append(i2);
             sb.append('M');
         }
-        int i3 = this.f31820c;
+        int i3 = this.f31842c;
         if (i3 != 0) {
             sb.append(i3);
             sb.append('D');

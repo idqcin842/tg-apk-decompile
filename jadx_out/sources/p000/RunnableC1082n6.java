@@ -1,129 +1,89 @@
 package p000;
 
-import android.content.BroadcastReceiver;
-import android.content.Context;
-import android.content.Intent;
-import android.os.Parcelable;
-import android.util.Log;
-import com.google.android.gms.tasks.Tasks;
-import com.google.firebase.iid.FirebaseInstanceIdReceiver;
-import java.lang.ref.SoftReference;
-import java.util.concurrent.CountDownLatch;
-import java.util.concurrent.ExecutionException;
-import java.util.concurrent.Executor;
-import java.util.concurrent.Executors;
-import java.util.concurrent.LinkedBlockingQueue;
-import java.util.concurrent.ThreadPoolExecutor;
-import java.util.concurrent.TimeUnit;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
+import java.io.IOException;
+import java.io.InputStream;
+import java.net.InetSocketAddress;
+import java.net.Socket;
+import java.util.ArrayList;
+import java.util.logging.Level;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
 import org.telegram.p006ui.ActionBar.ActionBarLayout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: n6 */
 /* loaded from: classes.dex */
 public final class RunnableC1082n6 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f44523a = 1;
+    public final /* synthetic */ byte f45904a;
 
     /* renamed from: b */
-    public final /* synthetic */ boolean f44524b;
+    public boolean f45905b;
 
     /* renamed from: c */
-    public final /* synthetic */ Object f44525c;
+    public Object f45906c;
 
     /* renamed from: d */
-    public final /* synthetic */ Object f44526d;
+    public final /* synthetic */ Object f45907d;
 
-    /* renamed from: e */
-    public final /* synthetic */ Object f44527e;
-
-    public /* synthetic */ RunnableC1082n6(FirebaseInstanceIdReceiver firebaseInstanceIdReceiver, Intent intent, Context context, boolean z, BroadcastReceiver.PendingResult pendingResult) {
-        this.f44525c = intent;
-        this.f44526d = context;
-        this.f44524b = z;
-        this.f44527e = pendingResult;
+    public /* synthetic */ RunnableC1082n6(Object obj, Object obj2, boolean z, byte b) {
+        this.f45904a = b;
+        this.f45907d = obj;
+        this.f45906c = obj2;
+        this.f45905b = z;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        int i;
-        Executor executor;
-        switch (this.f44523a) {
+        int i = 0;
+        switch (this.f45904a) {
             case 0:
-                ActionBarLayout actionBarLayout = (ActionBarLayout) this.f44527e;
-                if (actionBarLayout.f50572e == this) {
-                    actionBarLayout.f50572e = null;
-                    AbstractC1227e abstractC1227e = (AbstractC1227e) this.f44525c;
-                    if (abstractC1227e != null) {
-                        abstractC1227e.onTransitionAnimationStart(false, false);
-                    }
-                    ((AbstractC1227e) this.f44526d).onTransitionAnimationStart(true, false);
-                    actionBarLayout.m18765f0(true, true, this.f44524b);
-                    return;
+                ActionBarLayout actionBarLayout = (ActionBarLayout) this.f45907d;
+                if (actionBarLayout.f52222e == this) {
+                    actionBarLayout.f52222e = null;
+                    ((AbstractC1224e) this.f45906c).onTransitionAnimationStart(true, false);
+                    actionBarLayout.m19694f0(true, true, this.f45905b);
+                    break;
                 }
-                return;
+                break;
+            case 1:
+                i82 i82Var = (i82) this.f45907d;
+                ArrayList arrayList = (ArrayList) this.f45906c;
+                int size = arrayList.size();
+                while (i < size) {
+                    Object obj = arrayList.get(i);
+                    i++;
+                    f83 f83Var = (f83) obj;
+                    i82Var.m11541S(f83Var.f17735a, f83Var, this.f45905b);
+                }
+                arrayList.clear();
+                i82Var.f20617u.remove(arrayList);
+                break;
             default:
-                Intent intent = (Intent) this.f44525c;
-                Context context = (Context) this.f44526d;
-                boolean z = this.f44524b;
-                BroadcastReceiver.PendingResult pendingResult = (BroadcastReceiver.PendingResult) this.f44527e;
                 try {
-                    Parcelable parcelableExtra = intent.getParcelableExtra("wrapped_intent");
-                    Intent intent2 = parcelableExtra instanceof Intent ? (Intent) parcelableExtra : null;
-                    if (intent2 != null) {
-                        i = FirebaseInstanceIdReceiver.m4494a(intent2);
-                    } else {
-                        int i2 = 500;
-                        if (intent.getExtras() != null) {
-                            fh2 fh2Var = new fh2(intent);
-                            CountDownLatch countDownLatch = new CountDownLatch(1);
-                            synchronized (FirebaseInstanceIdReceiver.class) {
-                                SoftReference softReference = FirebaseInstanceIdReceiver.f9827b;
-                                executor = softReference != null ? (Executor) softReference.get() : null;
-                                if (executor == null) {
-                                    ThreadPoolExecutor threadPoolExecutor = new ThreadPoolExecutor(1, 1, 60L, TimeUnit.SECONDS, new LinkedBlockingQueue(), new xn7("pscm-ack-executor"));
-                                    threadPoolExecutor.allowCoreThreadTimeOut(true);
-                                    executor = Executors.unconfigurableExecutorService(threadPoolExecutor);
-                                    FirebaseInstanceIdReceiver.f9827b = new SoftReference(executor);
-                                }
-                            }
-                            executor.execute(new pv1(context, fh2Var, countDownLatch, false, (byte) 7));
-                            try {
-                                i2 = ((Integer) Tasks.await(new nt6(context).m17015B(intent))).intValue();
-                            } catch (InterruptedException | ExecutionException e) {
-                                Log.e("FirebaseMessaging", "Failed to send message to service.", e);
-                            }
-                            try {
-                                if (!countDownLatch.await(1000L, TimeUnit.MILLISECONDS)) {
-                                    Log.w("CloudMessagingReceiver", "Message ack timed out");
-                                }
-                            } catch (InterruptedException e2) {
-                                Log.w("CloudMessagingReceiver", "Message ack failed: ".concat(e2.toString()));
-                            }
+                    ((ii7) this.f45907d).f30550a.bind(new InetSocketAddress(61578));
+                    this.f45905b = true;
+                    do {
+                        try {
+                            Socket accept = ((ii7) this.f45907d).f30550a.accept();
+                            accept.setSoTimeout(5000);
+                            InputStream inputStream = accept.getInputStream();
+                            ii7 ii7Var = (ii7) this.f45907d;
+                            ii7Var.f30552c.m16464B(new ci7(ii7Var, inputStream, accept));
+                        } catch (IOException e) {
+                            ii7.f30549d.log(Level.FINE, "Communication with the client broken", (Throwable) e);
                         }
-                        i = i2;
-                    }
-                    if (z && pendingResult != null) {
-                        pendingResult.setResultCode(i);
-                    }
-                    if (pendingResult != null) {
-                        return;
-                    } else {
-                        return;
-                    }
-                } finally {
-                    if (pendingResult != null) {
-                        pendingResult.finish();
-                    }
+                    } while (!((ii7) this.f45907d).f30550a.isClosed());
+                } catch (IOException e2) {
+                    this.f45906c = e2;
+                    return;
                 }
         }
     }
 
-    public RunnableC1082n6(ActionBarLayout actionBarLayout, AbstractC1227e abstractC1227e, AbstractC1227e abstractC1227e2, boolean z) {
-        this.f44527e = actionBarLayout;
-        this.f44525c = abstractC1227e;
-        this.f44526d = abstractC1227e2;
-        this.f44524b = z;
+    public RunnableC1082n6(ii7 ii7Var) {
+        this.f45904a = (byte) 2;
+        this.f45907d = ii7Var;
+        this.f45905b = false;
     }
 }

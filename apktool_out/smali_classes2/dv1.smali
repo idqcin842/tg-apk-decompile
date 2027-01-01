@@ -1,54 +1,57 @@
 .class public final Ldv1;
-.super Landroid/animation/AnimatorListenerAdapter;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Z
+.field public final synthetic a:Lh27;
 
-.field public final synthetic b:F
+.field public final synthetic b:J
 
-.field public final synthetic c:F
+.field public final synthetic c:Lorg/telegram/tgnet/tl/TL_keyboard$KeyboardButtonProto;
 
-.field public final synthetic d:F
+.field public final synthetic d:Lh27;
 
-.field public final synthetic e:F
+.field public final synthetic e:Lioc;
 
 .field public final synthetic f:Lorg/telegram/ui/Components/ChatActivityEnterView;
 
 
 # direct methods
-.method public constructor <init>(Lorg/telegram/ui/Components/ChatActivityEnterView;ZFFFF)V
+.method public constructor <init>(Lorg/telegram/ui/Components/ChatActivityEnterView;Lh27;JLorg/telegram/tgnet/tl/TL_keyboard$KeyboardButtonProto;Lh27;Lioc;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Ldv1;->f:Lorg/telegram/ui/Components/ChatActivityEnterView;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-boolean p2, p0, Ldv1;->a:Z
-
     .line 4
+    iput-object p1, p0, Ldv1;->f:Lorg/telegram/ui/Components/ChatActivityEnterView;
+
     .line 5
-    iput p3, p0, Ldv1;->b:F
-
     .line 6
+    iput-object p2, p0, Ldv1;->a:Lh27;
+
     .line 7
-    iput p4, p0, Ldv1;->c:F
-
     .line 8
+    iput-wide p3, p0, Ldv1;->b:J
+
     .line 9
-    iput p5, p0, Ldv1;->d:F
-
     .line 10
+    iput-object p5, p0, Ldv1;->c:Lorg/telegram/tgnet/tl/TL_keyboard$KeyboardButtonProto;
+
     .line 11
-    iput p6, p0, Ldv1;->e:F
-
     .line 12
-    .line 13
-    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+    iput-object p6, p0, Ldv1;->d:Lh27;
 
+    .line 13
     .line 14
+    iput-object p7, p0, Ldv1;->e:Lioc;
+
     .line 15
     .line 16
     return-void
@@ -56,327 +59,405 @@
 
 
 # virtual methods
-.method public final onAnimationCancel(Landroid/animation/Animator;)V
-    .locals 2
+.method public final run()V
+    .locals 24
 
     .line 1
-    iget-object p1, p0, Ldv1;->f:Lorg/telegram/ui/Components/ChatActivityEnterView;
+    move-object/from16 v0, p0
 
     .line 2
     .line 3
-    iget-boolean v0, p0, Ldv1;->a:Z
+    iget-object v1, v0, Ldv1;->f:Lorg/telegram/ui/Components/ChatActivityEnterView;
 
     .line 4
     .line 5
-    if-eqz v0, :cond_0
+    iget-object v2, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->H3:Lpr1;
 
     .line 6
     .line 7
-    sget v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->W7:I
+    iget-object v3, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->e2:Lvja;
 
     .line 8
     .line 9
-    invoke-virtual {p1}, Lorg/telegram/ui/Components/ChatActivityEnterView;->i0()V
+    invoke-virtual {v3}, Lvja;->J()I
 
     .line 10
     .line 11
     .line 12
-    :cond_0
-    iget-object v1, p1, Lorg/telegram/ui/Components/ChatActivityEnterView;->q0:Lt5a;
+    move-result v3
 
     .line 13
+    const/high16 v4, 0x41a00000    # 20.0f
+
     .line 14
-    if-eqz v1, :cond_2
-
     .line 15
-    .line 16
-    if-eqz v0, :cond_1
+    invoke-static {v4}, Lgm;->M(F)I
 
+    .line 16
     .line 17
     .line 18
-    const/4 v0, 0x0
+    move-result v4
 
     .line 19
-    goto :goto_0
+    const/4 v5, 0x0
 
     .line 20
-    :cond_1
-    const/16 v0, 0x8
+    if-gt v3, v4, :cond_6
 
     .line 21
     .line 22
-    :goto_0
-    invoke-virtual {v1, v0}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {v1}, Lorg/telegram/ui/Components/ChatActivityEnterView;->Z0()Z
 
     .line 23
     .line 24
     .line 25
-    iget-object v0, p1, Lorg/telegram/ui/Components/ChatActivityEnterView;->q0:Lt5a;
+    move-result v3
 
     .line 26
+    if-nez v3, :cond_6
+
     .line 27
-    iget v1, p0, Ldv1;->d:F
-
     .line 28
-    .line 29
-    invoke-virtual {v0, v1}, Landroid/view/View;->setAlpha(F)V
+    if-eqz v2, :cond_2
 
+    .line 29
     .line 30
+    iget v6, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->U:I
+
     .line 31
     .line 32
-    iget-object v0, p1, Lorg/telegram/ui/Components/ChatActivityEnterView;->q0:Lt5a;
+    iget-object v3, v0, Ldv1;->a:Lh27;
 
     .line 33
     .line 34
-    iget p0, p0, Ldv1;->e:F
+    iget-object v3, v3, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 35
     .line 36
-    invoke-virtual {v0, p0}, Landroid/view/View;->setTranslationX(F)V
+    iget-wide v7, v3, Lorg/telegram/tgnet/TLRPC$Message;->dialog_id:J
 
     .line 37
     .line 38
+    iget-object v3, v0, Ldv1;->c:Lorg/telegram/tgnet/tl/TL_keyboard$KeyboardButtonProto;
+
     .line 39
-    iget-object p0, p1, Lorg/telegram/ui/Components/ChatActivityEnterView;->q0:Lt5a;
-
     .line 40
-    .line 41
-    invoke-virtual {p0}, Landroid/view/View;->getTranslationX()F
-
-    .line 42
-    .line 43
-    .line 44
-    move-result p0
-
-    .line 45
-    goto :goto_1
-
-    .line 46
-    :cond_2
-    const/4 p0, 0x0
-
-    .line 47
-    :goto_1
-    iget-object v0, p1, Lorg/telegram/ui/Components/ChatActivityEnterView;->R0:Lpt1;
-
-    .line 48
-    .line 49
-    invoke-virtual {v0, p0}, Landroid/view/View;->setTranslationX(F)V
-
-    .line 50
-    .line 51
-    .line 52
-    iput p0, p1, Lorg/telegram/ui/Components/ChatActivityEnterView;->H:F
-
-    .line 53
-    .line 54
-    invoke-virtual {p1}, Lorg/telegram/ui/Components/ChatActivityEnterView;->z2()V
-
-    .line 55
-    .line 56
-    .line 57
-    invoke-virtual {p1}, Landroid/view/View;->requestLayout()V
-
-    .line 58
-    .line 59
-    .line 60
-    return-void
-.end method
-
-.method public final onAnimationEnd(Landroid/animation/Animator;)V
-    .locals 1
-
-    .line 1
-    iget-boolean p1, p0, Ldv1;->a:Z
-
-    .line 2
-    .line 3
-    if-nez p1, :cond_1
-
-    .line 4
-    .line 5
-    iget-object p0, p0, Ldv1;->f:Lorg/telegram/ui/Components/ChatActivityEnterView;
-
-    .line 6
-    .line 7
-    iget-object p1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->q0:Lt5a;
-
-    .line 8
-    .line 9
-    if-eqz p1, :cond_0
-
-    .line 10
-    .line 11
-    const/16 v0, 0x8
-
-    .line 12
-    .line 13
-    invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
-
-    .line 14
-    .line 15
-    .line 16
-    :cond_0
-    iget-object p1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->R0:Lpt1;
-
-    .line 17
-    .line 18
-    const/4 v0, 0x0
-
-    .line 19
-    invoke-virtual {p1, v0}, Landroid/view/View;->setTranslationX(F)V
-
-    .line 20
-    .line 21
-    .line 22
-    iput v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->H:F
-
-    .line 23
-    .line 24
-    invoke-virtual {p0}, Lorg/telegram/ui/Components/ChatActivityEnterView;->z2()V
-
-    .line 25
-    .line 26
-    .line 27
-    :cond_1
-    return-void
-.end method
-
-.method public final onAnimationStart(Landroid/animation/Animator;)V
-    .locals 2
-
-    .line 1
-    iget-boolean p1, p0, Ldv1;->a:Z
-
-    .line 2
-    .line 3
-    iget-object v0, p0, Ldv1;->f:Lorg/telegram/ui/Components/ChatActivityEnterView;
-
-    .line 4
-    .line 5
-    if-eqz p1, :cond_0
-
-    .line 6
-    .line 7
-    sget p1, Lorg/telegram/ui/Components/ChatActivityEnterView;->W7:I
-
-    .line 8
-    .line 9
-    invoke-virtual {v0}, Lorg/telegram/ui/Components/ChatActivityEnterView;->i0()V
-
-    .line 10
-    .line 11
-    .line 12
-    iget-object p1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->q0:Lt5a;
-
-    .line 13
-    .line 14
-    const/4 v1, 0x0
-
-    .line 15
-    invoke-virtual {p1, v1}, Landroid/view/View;->setVisibility(I)V
-
-    .line 16
-    .line 17
-    .line 18
-    :cond_0
-    iget-object p1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->q0:Lt5a;
-
-    .line 19
-    .line 20
-    if-eqz p1, :cond_1
-
-    .line 21
-    .line 22
-    iget v1, p0, Ldv1;->b:F
-
-    .line 23
-    .line 24
-    invoke-virtual {p1, v1}, Landroid/view/View;->setAlpha(F)V
-
-    .line 25
-    .line 26
-    .line 27
-    iget-object p1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->q0:Lt5a;
-
-    .line 28
-    .line 29
-    iget p0, p0, Ldv1;->c:F
-
-    .line 30
-    .line 31
-    invoke-virtual {p1, p0}, Landroid/view/View;->setTranslationX(F)V
-
-    .line 32
-    .line 33
-    .line 34
-    iget-object p0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->q0:Lt5a;
-
-    .line 35
-    .line 36
-    invoke-virtual {p0}, Landroid/view/View;->getTranslationX()F
-
-    .line 37
-    .line 38
-    .line 39
-    move-result p0
-
-    .line 40
-    goto :goto_0
+    invoke-interface {v3}, Lorg/telegram/tgnet/tl/TL_keyboard$KeyboardButtonProto;->getText()Ljava/lang/String;
 
     .line 41
-    :cond_1
-    const/4 p0, 0x0
-
     .line 42
-    :goto_0
-    iget-object p1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->R0:Lpt1;
-
     .line 43
+    move-result-object v11
+
     .line 44
-    invoke-virtual {p1, p0}, Landroid/view/View;->setTranslationX(F)V
+    invoke-interface {v3}, Lorg/telegram/tgnet/tl/TL_keyboard$KeyboardButtonProto;->getUrl()Ljava/lang/String;
 
     .line 45
     .line 46
     .line 47
-    iput p0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->H:F
+    move-result-object v12
 
     .line 48
-    .line 49
-    invoke-virtual {v0}, Lorg/telegram/ui/Components/ChatActivityEnterView;->z2()V
+    const-class v4, Lorg/telegram/tgnet/tl/TL_keyboard$TL_buttonTypeSimpleWebView;
 
+    .line 49
     .line 50
+    invoke-static {v3, v4}, Lh8d;->c(Lorg/telegram/tgnet/tl/TL_keyboard$KeyboardButtonProto;Ljava/lang/Class;)Z
+
     .line 51
     .line 52
-    iget-object p0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->m0:Lcm0;
-
     .line 53
+    move-result v13
+
     .line 54
-    if-eqz p0, :cond_2
+    iget-object v3, v0, Ldv1;->d:Lh27;
 
     .line 55
     .line 56
-    invoke-virtual {p0}, Landroid/view/View;->getTag()Ljava/lang/Object;
+    if-eqz v3, :cond_0
 
     .line 57
     .line 58
-    .line 59
-    move-result-object p0
+    iget-object v3, v3, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
+    .line 59
     .line 60
-    if-nez p0, :cond_2
+    iget v3, v3, Lorg/telegram/tgnet/TLRPC$Message;->id:I
 
     .line 61
     .line 62
-    iget-object p0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->C0:Ljava/util/HashMap;
+    move v14, v3
 
     .line 63
+    goto :goto_0
+
     .line 64
-    invoke-virtual {p0}, Ljava/util/HashMap;->clear()V
+    :cond_0
+    move v14, v5
 
     .line 65
+    :goto_0
+    if-nez v2, :cond_1
+
     .line 66
     .line 67
+    const-wide/16 v3, 0x0
+
+    .line 68
+    .line 69
+    :goto_1
+    move-wide v15, v3
+
+    .line 70
+    goto :goto_2
+
+    .line 71
+    :cond_1
+    invoke-virtual {v2}, Lpr1;->t7()J
+
+    .line 72
+    .line 73
+    .line 74
+    move-result-wide v3
+
+    .line 75
+    goto :goto_1
+
+    .line 76
+    :goto_2
+    const/16 v22, 0x0
+
+    .line 77
+    .line 78
+    const/16 v23, 0x0
+
+    .line 79
+    .line 80
+    iget-wide v9, v0, Ldv1;->b:J
+
+    .line 81
+    .line 82
+    const/16 v17, 0x0
+
+    .line 83
+    .line 84
+    const/16 v18, 0x0
+
+    .line 85
+    .line 86
+    const/16 v19, 0x0
+
+    .line 87
+    .line 88
+    const/16 v20, 0x0
+
+    .line 89
+    .line 90
+    const/16 v21, 0x0
+
+    .line 91
+    .line 92
+    invoke-static/range {v6 .. v23}, Lhlf;->b(IJJLjava/lang/String;Ljava/lang/String;IIJLzeb;ZLjava/lang/String;Lioc;IZZ)Lhlf;
+
+    .line 93
+    .line 94
+    .line 95
+    move-result-object v3
+
+    .line 96
+    sget-object v4, Lorg/telegram/ui/LaunchActivity;->L1:Lorg/telegram/ui/LaunchActivity;
+
+    .line 97
+    .line 98
+    if-eqz v4, :cond_3
+
+    .line 99
+    .line 100
+    invoke-virtual {v4}, Lorg/telegram/ui/LaunchActivity;->O()Lmv0;
+
+    .line 101
+    .line 102
+    .line 103
+    move-result-object v4
+
+    .line 104
+    if-eqz v4, :cond_3
+
+    .line 105
+    .line 106
+    sget-object v4, Lorg/telegram/ui/LaunchActivity;->L1:Lorg/telegram/ui/LaunchActivity;
+
+    .line 107
+    .line 108
+    invoke-virtual {v4}, Lorg/telegram/ui/LaunchActivity;->O()Lmv0;
+
+    .line 109
+    .line 110
+    .line 111
+    move-result-object v4
+
+    .line 112
+    invoke-virtual {v4, v3}, Lmv0;->m(Lhlf;)Llv0;
+
+    .line 113
+    .line 114
+    .line 115
+    move-result-object v4
+
+    .line 116
+    if-eqz v4, :cond_3
+
+    .line 117
+    .line 118
+    iget-object v0, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->p0:Lym0;
+
+    .line 119
+    .line 120
+    if-eqz v0, :cond_2
+
+    .line 121
+    .line 122
+    invoke-virtual {v0, v5}, Lym0;->setOpened(Z)V
+
+    .line 123
+    .line 124
+    .line 125
     :cond_2
+    return-void
+
+    .line 126
+    :cond_3
+    iget-object v0, v0, Ldv1;->e:Lioc;
+
+    .line 127
+    .line 128
+    if-nez v0, :cond_4
+
+    .line 129
+    .line 130
+    const/4 v0, 0x0
+
+    .line 131
+    goto :goto_3
+
+    .line 132
+    :cond_4
+    iget v4, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->U:I
+
+    .line 133
+    .line 134
+    invoke-static {v4}, Lra7;->w1(I)Lra7;
+
+    .line 135
+    .line 136
+    .line 137
+    move-result-object v4
+
+    .line 138
+    iget-object v0, v0, Lioc;->restriction_reason:Ljava/util/ArrayList;
+
+    .line 139
+    .line 140
+    invoke-virtual {v4, v0}, Lra7;->I1(Ljava/util/ArrayList;)Ljava/lang/String;
+
+    .line 141
+    .line 142
+    .line 143
+    move-result-object v0
+
+    .line 144
+    :goto_3
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    .line 145
+    .line 146
+    .line 147
+    move-result v4
+
+    .line 148
+    if-nez v4, :cond_5
+
+    .line 149
+    .line 150
+    iget v1, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->U:I
+
+    .line 151
+    .line 152
+    invoke-static {v1}, Lra7;->w1(I)Lra7;
+
+    .line 153
+    .line 154
+    .line 155
+    invoke-static {v0, v2}, Lra7;->n5(Ljava/lang/String;Lorg/telegram/ui/ActionBar/e;)V
+
+    .line 156
+    .line 157
+    .line 158
+    return-void
+
+    .line 159
+    :cond_5
+    new-instance v0, Llu0;
+
+    .line 160
+    .line 161
+    invoke-virtual {v1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 162
+    .line 163
+    .line 164
+    move-result-object v4
+
+    .line 165
+    iget-object v5, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->N4:Ls7e;
+
+    .line 166
+    .line 167
+    invoke-direct {v0, v4, v5}, Llu0;-><init>(Landroid/content/Context;Ls7e;)V
+
+    .line 168
+    .line 169
+    .line 170
+    iget-object v1, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->G3:Landroid/app/Activity;
+
+    .line 171
+    .line 172
+    iput-object v1, v0, Llu0;->p0:Landroid/app/Activity;
+
+    .line 173
+    .line 174
+    invoke-virtual {v0, v2, v3}, Llu0;->x(Lorg/telegram/ui/ActionBar/e;Lhlf;)V
+
+    .line 175
+    .line 176
+    .line 177
+    invoke-virtual {v0}, Llu0;->show()V
+
+    .line 178
+    .line 179
+    .line 180
+    return-void
+
+    .line 181
+    :cond_6
+    invoke-virtual {v1, v5}, Lorg/telegram/ui/Components/ChatActivityEnterView;->Q0(Z)V
+
+    .line 182
+    .line 183
+    .line 184
+    invoke-static {v1}, Lgm;->x1(Landroid/view/View;)V
+
+    .line 185
+    .line 186
+    .line 187
+    const-wide/16 v1, 0x96
+
+    .line 188
+    .line 189
+    invoke-static {v0, v1, v2}, Lgm;->i3(Ljava/lang/Runnable;J)V
+
+    .line 190
+    .line 191
+    .line 192
     return-void
 .end method

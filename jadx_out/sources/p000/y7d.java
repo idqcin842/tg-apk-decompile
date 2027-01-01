@@ -1,53 +1,42 @@
 package p000;
 
-import android.content.Context;
-import android.os.IBinder;
-import android.os.IInterface;
-import android.os.Looper;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
+import org.telegram.tgnet.p005tl.TL_wallet;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class y7d extends fw4 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class y7d extends TLObject {
+    private int flags;
+    public ArrayList<TL_wallet.nftItem> items;
+    public String next_offset;
 
-    /* renamed from: F */
-    public final Context f86275F;
-
-    public y7d(do2 do2Var, lw4 lw4Var, mw4 mw4Var, Context context, Looper looper) {
-        super(45, do2Var, lw4Var, mw4Var, context, looper);
-        this.f86275F = context;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "wallet.nftItems";
     }
 
-    @Override // p000.td0
-    /* renamed from: b */
-    public final /* bridge */ /* synthetic */ IInterface mo940b(IBinder iBinder) {
-        if (iBinder == null) {
-            return null;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.items = Vector.deserialize(inputSerializedData, new q4d((byte) 20), z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.next_offset = inputSerializedData.readString(z);
         }
-        IInterface queryLocalInterface = iBinder.queryLocalInterface("com.google.android.gms.safetynet.internal.ISafetyNetService");
-        return queryLocalInterface instanceof tce ? (tce) queryLocalInterface : new tce(iBinder);
     }
 
-    @Override // p000.td0
-    /* renamed from: i */
-    public final int mo942i() {
-        return 12200000;
-    }
-
-    @Override // p000.td0
-    /* renamed from: l */
-    public final String mo943l() {
-        return "com.google.android.gms.safetynet.internal.ISafetyNetService";
-    }
-
-    @Override // p000.td0
-    /* renamed from: n */
-    public final String mo944n() {
-        return "com.google.android.gms.safetynet.service.START";
-    }
-
-    @Override // p000.td0
-    /* renamed from: x */
-    public final boolean mo3126x() {
-        return true;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(2035107951);
+        int flag = TLObject.setFlag(this.flags, 1, this.next_offset != null);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        Vector.serialize(outputSerializedData, this.items);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeString(this.next_offset);
+        }
     }
 }

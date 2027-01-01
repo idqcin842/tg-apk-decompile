@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_replyInlineMarkup;
 .super Lorg/telegram/tgnet/TLRPC$ReplyMarkup;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -90,15 +90,15 @@
 
     .line 14
     .line 15
-    new-instance v0, Lsdb;
+    new-instance v0, Lr1e;
 
     .line 16
     .line 17
-    const/16 v1, 0xc
+    const/16 v1, 0x8
 
     .line 18
     .line 19
-    invoke-direct {v0, v1}, Lsdb;-><init>(B)V
+    invoke-direct {v0, v1}, Lr1e;-><init>(B)V
 
     .line 20
     .line 21

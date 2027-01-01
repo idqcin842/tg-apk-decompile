@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
 .super Lorg/telegram/tgnet/TLObject;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Lorg/telegram/tgnet/json/TLJsonBuilder$Serializable;
@@ -128,7 +128,7 @@
     move-exception p0
 
     .line 25
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 26
     .line 27
@@ -211,7 +211,7 @@
 
     .line 8
     .line 9
-    new-instance v0, Lqb;
+    new-instance v0, Lpb;
 
     .line 10
     .line 11
@@ -219,7 +219,7 @@
 
     .line 12
     .line 13
-    invoke-direct {v0, v1}, Lqb;-><init>(B)V
+    invoke-direct {v0, v1}, Lpb;-><init>(B)V
 
     .line 14
     .line 15
@@ -228,7 +228,7 @@
 
     .line 17
     .line 18
-    invoke-virtual {p1, v1, v0}, Lorg/telegram/tgnet/json/TLJsonParser;->readVector(Ljava/lang/String;Lw8c;)Ljava/util/ArrayList;
+    invoke-virtual {p1, v1, v0}, Lorg/telegram/tgnet/json/TLJsonParser;->readVector(Ljava/lang/String;Luwe;)Ljava/util/ArrayList;
 
     .line 19
     .line 20
@@ -244,7 +244,7 @@
 
     .line 25
     .line 26
-    invoke-static {p0, p1}, Lepb;->i(Ljava/lang/String;Ljava/util/ArrayList;)V
+    invoke-static {p0, p1}, Lyce;->i(Ljava/lang/String;Ljava/util/ArrayList;)V
 
     .line 27
     .line 28
@@ -310,7 +310,7 @@
 
     .line 25
     .line 26
-    invoke-static {p0, p1}, Lho6;->M(Ljava/util/ArrayList;Ljava/util/ArrayList;)Z
+    invoke-static {p0, p1}, Ldq6;->N(Ljava/util/ArrayList;Ljava/util/ArrayList;)Z
 
     .line 27
     .line 28
@@ -397,39 +397,40 @@
 
     .line 6
     .line 7
-    new-instance v0, Lnw6;
+    new-instance v0, Lax6;
 
     .line 8
     .line 9
-    const/4 v1, 0x6
+    const/16 v1, 0xb
 
     .line 10
-    invoke-direct {v0, v1}, Lnw6;-><init>(B)V
-
     .line 11
+    invoke-direct {v0, v1}, Lax6;-><init>(B)V
+
     .line 12
     .line 13
+    .line 14
     invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
 
-    .line 14
     .line 15
     .line 16
+    .line 17
     move-result-object p1
 
-    .line 17
+    .line 18
     iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;->entities:Ljava/util/ArrayList;
 
-    .line 18
     .line 19
+    .line 20
     iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;->text:Ljava/lang/String;
 
-    .line 20
     .line 21
-    invoke-static {p0, p1}, Lepb;->i(Ljava/lang/String;Ljava/util/ArrayList;)V
-
     .line 22
+    invoke-static {p0, p1}, Lyce;->i(Ljava/lang/String;Ljava/util/ArrayList;)V
+
     .line 23
     .line 24
+    .line 25
     return-void
 .end method
 

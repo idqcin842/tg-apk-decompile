@@ -1,17 +1,20 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.content.ClipData;
+import android.view.ContentInfo;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class lt2 {
-
+public interface lt2 {
     /* renamed from: a */
-    public final kt2 f40267a;
+    int mo13706a();
 
-    public lt2(kt2 kt2Var) {
-        this.f40267a = kt2Var;
-    }
+    /* renamed from: b */
+    ClipData mo13707b();
 
-    public final String toString() {
-        return this.f40267a.toString();
-    }
+    /* renamed from: e */
+    ContentInfo mo13708e();
+
+    /* renamed from: f */
+    int mo13709f();
 }

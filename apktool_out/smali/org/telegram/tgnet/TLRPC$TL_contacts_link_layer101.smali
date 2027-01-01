@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_contacts_link_layer101;
 .super Lorg/telegram/tgnet/TLObject;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -23,7 +23,7 @@
 
 .field public my_link:Lorg/telegram/tgnet/TLRPC$ContactLink_layer101;
 
-.field public user:Lorg/telegram/tgnet/TLRPC$User;
+.field public user:Lioc;
 
 
 # direct methods
@@ -142,7 +142,7 @@
     move-result v0
 
     .line 25
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$User;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$User;
+    invoke-static {p1, v0, p2}, Lioc;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lioc;
 
     .line 26
     .line 27
@@ -150,7 +150,7 @@
     move-result-object p1
 
     .line 29
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$TL_contacts_link_layer101;->user:Lorg/telegram/tgnet/TLRPC$User;
+    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$TL_contacts_link_layer101;->user:Lioc;
 
     .line 30
     .line 31
@@ -189,7 +189,7 @@
     .line 15
     .line 16
     .line 17
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_contacts_link_layer101;->user:Lorg/telegram/tgnet/TLRPC$User;
+    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_contacts_link_layer101;->user:Lioc;
 
     .line 18
     .line 19

@@ -1,42 +1,56 @@
 package p000;
 
-import android.content.Context;
-import android.view.MenuItem;
+import android.app.Activity;
+import android.graphics.Canvas;
+import android.graphics.Matrix;
 import android.view.View;
-import android.view.ViewGroup;
-import android.widget.ArrayAdapter;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class sh4 extends ArrayAdapter {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class sh4 extends View {
 
     /* renamed from: a */
-    public final /* synthetic */ yh4 f66710a;
+    public final /* synthetic */ byte f69426a;
+
+    /* renamed from: b */
+    public final /* synthetic */ wh4 f69427b;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public sh4(yh4 yh4Var, Context context) {
-        super(context, 0);
-        this.f66710a = yh4Var;
+    public /* synthetic */ sh4(wh4 wh4Var, Activity activity, byte b) {
+        super(activity);
+        this.f69426a = b;
+        this.f69427b = wh4Var;
     }
 
-    @Override // android.widget.ArrayAdapter, android.widget.Adapter
-    public final View getView(int i, View view, ViewGroup viewGroup) {
-        yh4 yh4Var = this.f66710a;
-        xh4 xh4Var = yh4Var.f87242q;
-        MenuItem menuItem = (MenuItem) getItem(i);
-        int width = yh4Var.f87217I.getWidth();
-        if (view != null) {
-            int i2 = xh4Var.f83807b;
-            ai4.m1023e(view, menuItem, xh4Var.f83810e.f87225Q.f2116j != null);
-        } else {
-            ai4 ai4Var = xh4Var.f83810e.f87225Q;
-            Context context = xh4Var.f83809d;
-            mh4 mh4Var = ai4.f2104p;
-            view = ai4Var.m1024b(context, menuItem, true, false, false);
-            int i3 = xh4Var.f83808c;
-            view.setPadding(i3, 0, i3, 0);
+    @Override // android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        byte b = this.f69426a;
+        wh4 wh4Var = this.f69427b;
+        switch (b) {
+            case 0:
+                wh4Var.f82908q.reset();
+                wh4Var.m31064b(canvas, true);
+                break;
+            default:
+                Matrix matrix = wh4Var.f82908q;
+                matrix.reset();
+                matrix.postTranslate(-getX(), (-getY()) + AbstractC0361gm.f23072m);
+                matrix.postScale(1.0f / getScaleX(), 1.0f / getScaleY(), getPivotX(), getPivotY());
+                wh4Var.m31064b(canvas, false);
+                break;
         }
-        view.setMinimumWidth(width);
-        return view;
+    }
+
+    @Override // android.view.View
+    public final void onMeasure(int i, int i2) {
+        switch (this.f69426a) {
+            case 0:
+                super.onMeasure(i, i2);
+                this.f69427b.m31068g();
+                break;
+            default:
+                super.onMeasure(i, i2);
+                break;
+        }
     }
 }

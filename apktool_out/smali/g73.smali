@@ -1,131 +1,101 @@
-.class public final Lg73;
-.super Ls04;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/util/concurrent/Executor;
+.class public abstract Lg73;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
-.field public static final c:Lg73;
-
-.field public static final d:Lzu2;
+.field public static final a:Lva3;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 4
+    .locals 2
 
     .line 1
-    new-instance v0, Lg73;
+    const-string v0, "kotlinx.coroutines.main.delay"
 
     .line 2
     .line 3
-    invoke-direct {v0}, Lzu2;-><init>()V
+    sget v1, Lzdb;->a:I
 
     .line 4
     .line 5
-    .line 6
-    sput-object v0, Lg73;->c:Lg73;
+    :try_start_0
+    invoke-static {v0}, Ljava/lang/System;->getProperty(Ljava/lang/String;)Ljava/lang/String;
 
+    .line 6
     .line 7
     .line 8
-    sget-object v0, Ly5c;->c:Ly5c;
+    move-result-object v0
+    :try_end_0
+    .catch Ljava/lang/SecurityException; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 9
+    goto :goto_0
+
     .line 10
-    sget v1, Lldb;->a:I
+    :catch_0
+    const/4 v0, 0x0
 
     .line 11
+    :goto_0
+    if-eqz v0, :cond_0
+
     .line 12
-    const/16 v2, 0x40
-
     .line 13
-    .line 14
-    if-lt v2, v1, :cond_0
+    invoke-static {v0}, Ljava/lang/Boolean;->parseBoolean(Ljava/lang/String;)Z
 
+    .line 14
     .line 15
     .line 16
-    move v1, v2
+    move-result v0
 
     .line 17
-    :cond_0
-    const/16 v2, 0xc
+    goto :goto_1
 
     .line 18
+    :cond_0
+    const/4 v0, 0x0
+
     .line 19
-    const-string v3, "kotlinx.coroutines.io.parallelism"
+    :goto_1
+    if-nez v0, :cond_1
 
     .line 20
     .line 21
-    invoke-static {v1, v2, v3}, Lque;->b(IILjava/lang/String;)I
+    sget-object v0, Lf73;->w:Lf73;
 
     .line 22
     .line 23
+    goto :goto_2
+
     .line 24
-    move-result v1
+    :cond_1
+    sget-object v0, Lem3;->a:Lz83;
 
     .line 25
-    invoke-virtual {v0, v1}, Ly5c;->e(I)Lzu2;
-
     .line 26
+    sget-object v0, Ljh6;->a:Lid5;
+
     .line 27
     .line 28
-    move-result-object v0
+    iget-object v1, v0, Lid5;->e:Lid5;
 
     .line 29
-    sput-object v0, Lg73;->d:Lzu2;
-
     .line 30
+    if-nez v0, :cond_2
+
     .line 31
+    .line 32
+    sget-object v0, Lf73;->w:Lf73;
+
+    .line 33
+    .line 34
+    :cond_2
+    :goto_2
+    sput-object v0, Lg73;->a:Lva3;
+
+    .line 35
+    .line 36
     return-void
-.end method
-
-
-# virtual methods
-.method public final close()V
-    .locals 1
-
-    .line 1
-    new-instance p0, Ljava/lang/IllegalStateException;
-
-    .line 2
-    .line 3
-    const-string v0, "Cannot be invoked on Dispatchers.IO"
-
-    .line 4
-    .line 5
-    invoke-direct {p0, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    throw p0
-.end method
-
-.method public final execute(Ljava/lang/Runnable;)V
-    .locals 1
-
-    .line 1
-    sget-object v0, Ldy3;->a:Ldy3;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, v0, p1}, Lzu2;->c(Lwu2;Ljava/lang/Runnable;)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 0
-
-    .line 1
-    const-string p0, "Dispatchers.IO"
-
-    .line 2
-    .line 3
-    return-object p0
 .end method

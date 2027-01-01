@@ -1,25 +1,28 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.media.AudioTrack;
+import android.media.AudioTrack$StreamEventCallback;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class h60 implements lo7 {
+public final class h60 extends AudioTrack$StreamEventCallback {
 
     /* renamed from: a */
-    public static final h60 f26097a = new h60();
+    public final /* synthetic */ i60 f25945a;
 
-    /* renamed from: b */
-    public static final w64 f26098b = w64.m29346c("clientType");
+    public h60(i60 i60Var) {
+        this.f25945a = i60Var;
+    }
 
-    /* renamed from: c */
-    public static final w64 f26099c = w64.m29346c("androidClientInfo");
+    public final void onDataRequest(AudioTrack audioTrack, int i) {
+        this.f25945a.f29309c.f33338i.m22463e(-1, new e00((byte) 5));
+    }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final void mo111a(Object obj, Object obj2) {
-        qg2 qg2Var = (qg2) obj;
-        mo7 mo7Var = (mo7) obj2;
-        ((l70) qg2Var).getClass();
-        mo7Var.mo6960a(f26098b, pg2.f57083a);
-        mo7Var.mo6960a(f26099c, ((l70) qg2Var).f38545a);
+    public final void onPresentationEnded(AudioTrack audioTrack) {
+        this.f25945a.f29309c.f33338i.m22463e(-1, new e00((byte) 6));
+    }
+
+    public final void onTearDown(AudioTrack audioTrack) {
+        this.f25945a.f29309c.f33338i.m22463e(-1, new e00((byte) 5));
     }
 }

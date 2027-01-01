@@ -1,23 +1,46 @@
 package p000;
 
-import android.os.SystemClock;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class ecd {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ecd extends TLMethod {
+    public String about;
+    public String first_name;
+    private int flags;
+    public String last_name;
 
-    /* renamed from: a */
-    public static final qbd f15195a;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return ioc.TLdeserialize(inputSerializedData, i, z);
+    }
 
-    static {
-        qbd qbdVar;
-        try {
-            SystemClock.elapsedRealtimeNanos();
-            qbdVar = new qbd((byte) 0);
-        } catch (Throwable unused) {
-            SystemClock.elapsedRealtime();
-            qbdVar = new qbd((byte) 1);
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "account.updateProfile";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(2018596725);
+        int flag = TLObject.setFlag(this.flags, 1, this.first_name != null);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.last_name != null);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 4, this.about != null);
+        this.flags = flag3;
+        outputSerializedData.writeInt32(flag3);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeString(this.first_name);
         }
-        f15195a = qbdVar;
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeString(this.last_name);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            outputSerializedData.writeString(this.about);
+        }
     }
 }

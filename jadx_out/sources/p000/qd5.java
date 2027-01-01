@@ -1,64 +1,58 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class qd5 implements Comparable {
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class qd5 extends AnimatorListenerAdapter {
 
     /* renamed from: a */
-    public final String f59545a;
+    public final /* synthetic */ byte f62637a;
 
     /* renamed from: b */
-    public final pd5 f59546b;
+    public final /* synthetic */ boolean f62638b;
 
     /* renamed from: c */
-    public final long f59547c;
+    public final /* synthetic */ rd5 f62639c;
 
-    /* renamed from: d */
-    public final int f59548d;
-
-    /* renamed from: e */
-    public final long f59549e;
-
-    /* renamed from: f */
-    public final um3 f59550f;
-
-    /* renamed from: h */
-    public final String f59551h;
-
-    /* renamed from: n */
-    public final String f59552n;
-
-    /* renamed from: r */
-    public final long f59553r;
-
-    /* renamed from: s */
-    public final long f59554s;
-
-    /* renamed from: w */
-    public final boolean f59555w;
-
-    public qd5(String str, pd5 pd5Var, long j, int i, long j2, um3 um3Var, String str2, String str3, long j3, long j4, boolean z) {
-        this.f59545a = str;
-        this.f59546b = pd5Var;
-        this.f59547c = j;
-        this.f59548d = i;
-        this.f59549e = j2;
-        this.f59550f = um3Var;
-        this.f59551h = str2;
-        this.f59552n = str3;
-        this.f59553r = j3;
-        this.f59554s = j4;
-        this.f59555w = z;
+    public /* synthetic */ qd5(rd5 rd5Var, boolean z, byte b) {
+        this.f62637a = b;
+        this.f62639c = rd5Var;
+        this.f62638b = z;
     }
 
-    @Override // java.lang.Comparable
-    public final int compareTo(Object obj) {
-        Long l = (Long) obj;
-        long longValue = l.longValue();
-        long j = this.f59549e;
-        if (j > longValue) {
-            return 1;
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        float f;
+        sd1 sd1Var;
+        C0959jv c0959jv;
+        byte b = this.f62637a;
+        boolean z = this.f62638b;
+        rd5 rd5Var = this.f62639c;
+        switch (b) {
+            case 0:
+                f = z ? 1.0f : 0.0f;
+                rd5Var.f65878x = f;
+                rd5Var.f65871e.setTranslationY(f * AbstractC0361gm.m8796M(48.0f));
+                rd5Var.f65871e.setPadding(0, 0, 0, (int) (rd5Var.f65878x * AbstractC0361gm.m8796M(48.0f)));
+                break;
+            default:
+                f = z ? 1.0f : 0.0f;
+                rd5Var.f65865I = f;
+                rd5Var.f65874n.setScaleX(AbstractC0361gm.m8848W1(0.95f, 1.0f, f));
+                rd5Var.f65874n.setScaleY(AbstractC0361gm.m8848W1(0.95f, 1.0f, rd5Var.f65865I));
+                fo1 fo1Var = rd5Var.f65872f;
+                if (fo1Var != null && (sd1Var = fo1Var.f87172a) != null && (c0959jv = sd1Var.f60545e4) != null) {
+                    c0959jv.setScaleX(AbstractC0361gm.m8848W1(1.0f, 0.95f, rd5Var.f65865I));
+                    rd5Var.f65872f.f87172a.f60545e4.setScaleY(AbstractC0361gm.m8848W1(1.0f, 0.95f, rd5Var.f65865I));
+                }
+                rd5Var.f65873h.setAlpha(rd5Var.f65865I);
+                if (!z) {
+                    rd5Var.f65873h.setVisibility(8);
+                    break;
+                }
+                break;
         }
-        return j < l.longValue() ? -1 : 0;
     }
 }

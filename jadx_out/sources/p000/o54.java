@@ -1,57 +1,148 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.text.Layout;
-import android.text.Spanned;
-import android.text.TextPaint;
-import android.text.style.LeadingMarginSpan;
-import android.text.style.LineHeightSpan;
-import android.text.style.MetricAffectingSpan;
+import android.animation.ValueAnimator;
+import android.os.Build;
+import android.os.Looper;
+import android.util.Log;
+import android.view.animation.DecelerateInterpolator;
+import android.view.animation.Interpolator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class o54 extends MetricAffectingSpan implements LeadingMarginSpan, LineHeightSpan {
+public final class o54 {
 
     /* renamed from: a */
-    public final float f47933a;
+    public final byte f49367a;
 
-    public o54(float f) {
-        this.f47933a = f;
+    /* renamed from: b */
+    public final n54 f49368b;
+
+    /* renamed from: c */
+    public Interpolator f49369c;
+
+    /* renamed from: d */
+    public long f49370d;
+
+    /* renamed from: e */
+    public byte f49371e;
+
+    /* renamed from: f */
+    public float f49372f;
+
+    /* renamed from: g */
+    public float f49373g;
+
+    /* renamed from: h */
+    public boolean f49374h;
+
+    /* renamed from: i */
+    public ValueAnimator f49375i;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public o54(int i, n54 n54Var, Interpolator interpolator, long j, float f) {
+        this.f49367a = i;
+        this.f49368b = n54Var;
+        this.f49369c = interpolator;
+        this.f49370d = j;
+        this.f49372f = f;
     }
 
-    @Override // android.text.style.LineHeightSpan
-    public final void chooseHeight(CharSequence charSequence, int i, int i2, int i3, int i4, Paint.FontMetricsInt fontMetricsInt) {
-        if (charSequence instanceof Spanned) {
-            Spanned spanned = (Spanned) charSequence;
-            if (i <= spanned.getSpanStart(this)) {
-                fontMetricsInt.ascent -= AbstractC1097nl.m16645M(10.0f);
-                fontMetricsInt.top -= AbstractC1097nl.m16645M(10.0f);
+    /* renamed from: a */
+    public final void m18251a(float f) {
+        if (Looper.myLooper() != Looper.getMainLooper()) {
+            kp5.m14726g();
+            return;
+        }
+        if (this.f49374h) {
+            m18252b();
+        }
+        float f2 = this.f49372f;
+        byte b = this.f49367a;
+        n54 n54Var = this.f49368b;
+        if (f2 == f) {
+            n54Var.mo12l0(f2, b);
+            return;
+        }
+        if (!this.f49374h) {
+            this.f49374h = true;
+        }
+        float f3 = f - f2;
+        long j = this.f49370d;
+        if (Build.VERSION.SDK_INT >= 26 && !ValueAnimator.areAnimatorsEnabled()) {
+            j = 0;
+        }
+        byte b2 = 0;
+        if (j <= 0) {
+            m18254d(f, 1.0f);
+            if (this.f49374h) {
+                this.f49374h = false;
             }
-            if (i2 >= spanned.getSpanEnd(this)) {
-                fontMetricsInt.descent = AbstractC1097nl.m16645M(10.0f) + fontMetricsInt.descent;
-                fontMetricsInt.bottom = AbstractC1097nl.m16645M(10.0f) + fontMetricsInt.bottom;
-            }
+            n54Var.mo12l0(f, b);
+            return;
+        }
+        this.f49373g = f;
+        DecelerateInterpolator decelerateInterpolator = AbstractC0065ap.f2893a;
+        ValueAnimator ofFloat = ValueAnimator.ofFloat(0.0f, 1.0f);
+        this.f49375i = ofFloat;
+        ofFloat.setDuration(j);
+        this.f49375i.setInterpolator(this.f49369c);
+        this.f49375i.addUpdateListener(new zu1(this, f2, f3, (byte) 3));
+        this.f49375i.addListener(new m54(this, f2, f3, b2));
+        long j2 = this.f49371e;
+        if (j2 != 0) {
+            this.f49375i.setStartDelay(j2);
+        }
+        try {
+            this.f49375i.start();
+        } catch (Throwable th) {
+            Log.e("tgx", "Cannot start animation", th);
+            m18253c(f);
         }
     }
 
-    @Override // android.text.style.LeadingMarginSpan
-    public final int getLeadingMargin(boolean z) {
-        return AbstractC1097nl.m16645M(2.0f);
+    /* renamed from: b */
+    public final boolean m18252b() {
+        if (this.f49374h) {
+            if (Looper.myLooper() == Looper.getMainLooper()) {
+                if (this.f49374h) {
+                    this.f49374h = false;
+                }
+                ValueAnimator valueAnimator = this.f49375i;
+                if (valueAnimator == null) {
+                    return true;
+                }
+                valueAnimator.cancel();
+                this.f49375i = null;
+                return true;
+            }
+            kp5.m14726g();
+        }
+        return false;
     }
 
-    @Override // android.text.style.CharacterStyle
-    public final void updateDrawState(TextPaint textPaint) {
-        textPaint.setTextSize(this.f47933a);
+    /* renamed from: c */
+    public final void m18253c(float f) {
+        boolean m18252b = m18252b();
+        if (m18254d(f, 1.0f) || m18252b) {
+            this.f49368b.mo12l0(f, this.f49367a);
+        }
     }
 
-    @Override // android.text.style.MetricAffectingSpan
-    public final void updateMeasureState(TextPaint textPaint) {
-        textPaint.setTextSize(this.f47933a);
-        textPaint.setTextScaleX(1.0f);
+    /* renamed from: d */
+    public final boolean m18254d(float f, float f2) {
+        if (this.f49372f == f) {
+            return false;
+        }
+        this.f49372f = f;
+        this.f49368b.mo1A(this.f49367a, f, f2, this);
+        return true;
     }
 
-    @Override // android.text.style.LeadingMarginSpan
-    public final void drawLeadingMargin(Canvas canvas, Paint paint, int i, int i2, int i3, int i4, int i5, CharSequence charSequence, int i6, int i7, boolean z, Layout layout) {
+    /* JADX WARN: Multi-variable type inference failed */
+    public o54(int i, n54 n54Var, Interpolator interpolator, long j) {
+        this.f49367a = i;
+        this.f49368b = n54Var;
+        this.f49369c = interpolator;
+        this.f49370d = j;
     }
 }

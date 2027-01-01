@@ -1,25 +1,38 @@
-.class public final Lmc7;
+.class public final synthetic Lmc7;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final a:Lvc7;
+.field public final synthetic a:Lhd7;
 
-.field public final b:I
+.field public final synthetic b:Lyzc;
 
-.field public final c:I
+.field public final synthetic c:Lyzc;
 
-.field public final d:B
+.field public final synthetic d:Ljava/util/ArrayList;
 
-.field public final e:Lmc7;
+.field public final synthetic e:Ljava/util/ArrayList;
 
-.field public final f:I
+.field public final synthetic f:Ljava/util/ArrayList;
+
+.field public final synthetic h:Landroid/util/SparseArray;
+
+.field public final synthetic n:Ljava/util/ArrayList;
+
+.field public final synthetic r:Ljava/util/HashMap;
+
+.field public final synthetic s:Ljava/util/HashSet;
+
+.field public final synthetic w:Ljava/lang/Runnable;
 
 
 # direct methods
-.method public constructor <init>(Lwd4;Lvc7;IIILmc7;Lbac;)V
-    .locals 5
+.method public synthetic constructor <init>(Lhd7;Lyzc;Lyzc;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Landroid/util/SparseArray;Ljava/util/ArrayList;Ljava/util/HashMap;Ljava/util/HashSet;Ljava/lang/Runnable;)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -27,293 +40,107 @@
     .line 2
     .line 3
     .line 4
-    iput-object p2, p0, Lmc7;->a:Lvc7;
+    iput-object p1, p0, Lmc7;->a:Lhd7;
 
     .line 5
     .line 6
-    iput p3, p0, Lmc7;->b:I
+    iput-object p2, p0, Lmc7;->b:Lyzc;
 
     .line 7
     .line 8
-    sget-object v0, Lvc7;->h:Lvc7;
+    iput-object p3, p0, Lmc7;->c:Lyzc;
 
     .line 9
     .line 10
-    if-eq p2, v0, :cond_0
+    iput-object p4, p0, Lmc7;->d:Ljava/util/ArrayList;
 
     .line 11
     .line 12
-    if-eqz p6, :cond_0
+    iput-object p5, p0, Lmc7;->e:Ljava/util/ArrayList;
 
     .line 13
     .line 14
-    iget v1, p6, Lmc7;->c:I
+    iput-object p6, p0, Lmc7;->f:Ljava/util/ArrayList;
 
     .line 15
     .line 16
-    goto :goto_0
+    iput-object p7, p0, Lmc7;->h:Landroid/util/SparseArray;
 
     .line 17
-    :cond_0
-    move v1, p4
-
     .line 18
-    :goto_0
-    iput v1, p0, Lmc7;->c:I
+    iput-object p8, p0, Lmc7;->n:Ljava/util/ArrayList;
 
     .line 19
     .line 20
-    iput-byte p5, p0, Lmc7;->d:B
+    iput-object p9, p0, Lmc7;->r:Ljava/util/HashMap;
 
     .line 21
     .line 22
-    iput-object p6, p0, Lmc7;->e:Lmc7;
+    iput-object p10, p0, Lmc7;->s:Ljava/util/HashSet;
 
     .line 23
     .line 24
-    const/4 v2, 0x0
+    iput-object p11, p0, Lmc7;->w:Ljava/lang/Runnable;
 
     .line 25
-    if-eqz p6, :cond_1
-
     .line 26
-    .line 27
-    iget v3, p6, Lmc7;->f:I
+    return-void
+.end method
 
-    .line 28
-    .line 29
-    goto :goto_1
 
-    .line 30
-    :cond_1
-    move v3, v2
+# virtual methods
+.method public final run()V
+    .locals 11
 
-    .line 31
-    :goto_1
-    const/4 v4, 0x1
+    .line 1
+    iget-object v9, p0, Lmc7;->s:Ljava/util/HashSet;
 
-    .line 32
-    if-ne p2, v0, :cond_2
+    .line 2
+    .line 3
+    iget-object v10, p0, Lmc7;->w:Ljava/lang/Runnable;
 
-    .line 33
-    .line 34
-    if-nez p6, :cond_2
+    .line 4
+    .line 5
+    iget-object v0, p0, Lmc7;->a:Lhd7;
 
-    .line 35
-    .line 36
-    if-nez v1, :cond_3
+    .line 6
+    .line 7
+    iget-object v1, p0, Lmc7;->b:Lyzc;
 
-    .line 37
-    .line 38
-    :cond_2
-    if-eqz p6, :cond_4
+    .line 8
+    .line 9
+    iget-object v2, p0, Lmc7;->c:Lyzc;
 
-    .line 39
-    .line 40
-    iget v0, p6, Lmc7;->c:I
+    .line 10
+    .line 11
+    iget-object v3, p0, Lmc7;->d:Ljava/util/ArrayList;
 
-    .line 41
-    .line 42
-    if-eq v1, v0, :cond_4
+    .line 12
+    .line 13
+    iget-object v4, p0, Lmc7;->e:Ljava/util/ArrayList;
 
-    .line 43
-    .line 44
-    :cond_3
-    move v2, v4
+    .line 14
+    .line 15
+    iget-object v5, p0, Lmc7;->f:Ljava/util/ArrayList;
 
-    .line 45
-    :cond_4
-    const/4 v0, 0x4
+    .line 16
+    .line 17
+    iget-object v6, p0, Lmc7;->h:Landroid/util/SparseArray;
 
-    .line 46
-    if-eqz p6, :cond_5
+    .line 18
+    .line 19
+    iget-object v7, p0, Lmc7;->n:Ljava/util/ArrayList;
 
-    .line 47
-    .line 48
-    iget-object p6, p6, Lmc7;->a:Lvc7;
+    .line 20
+    .line 21
+    iget-object v8, p0, Lmc7;->r:Ljava/util/HashMap;
 
-    .line 49
-    .line 50
-    if-ne p2, p6, :cond_5
+    .line 22
+    .line 23
+    invoke-virtual/range {v0 .. v10}, Lhd7;->d1(Lyzc;Lyzc;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Landroid/util/SparseArray;Ljava/util/ArrayList;Ljava/util/HashMap;Ljava/util/HashSet;Ljava/lang/Runnable;)V
 
-    .line 51
-    .line 52
-    if-eqz v2, :cond_6
-
-    .line 53
-    .line 54
-    :cond_5
-    invoke-virtual {p2, p7}, Lvc7;->a(Lbac;)I
-
-    .line 55
-    .line 56
-    .line 57
-    move-result p6
-
-    .line 58
-    add-int/2addr p6, v0
-
-    .line 59
-    add-int/2addr v3, p6
-
-    .line 60
-    :cond_6
-    invoke-virtual {p2}, Ljava/lang/Enum;->ordinal()I
-
-    .line 61
-    .line 62
-    .line 63
-    move-result p2
-
-    .line 64
-    const/4 p6, 0x2
-
-    .line 65
-    if-eq p2, v4, :cond_a
-
-    .line 66
-    .line 67
-    const/4 p7, 0x6
-
-    .line 68
-    if-eq p2, p6, :cond_8
-
-    .line 69
-    .line 70
-    if-eq p2, v0, :cond_7
-
-    .line 71
-    .line 72
-    if-ne p2, p7, :cond_d
-
-    .line 73
-    .line 74
-    add-int/lit8 v3, v3, 0xd
-
-    .line 75
-    .line 76
-    goto :goto_3
-
-    .line 77
-    :cond_7
-    iget-object p2, p1, Lwd4;->c:Ljava/lang/Object;
-
-    .line 78
-    .line 79
-    check-cast p2, Lho3;
-
-    .line 80
-    .line 81
-    iget-object p1, p1, Lwd4;->b:Ljava/lang/Object;
-
-    .line 82
-    .line 83
-    check-cast p1, Ljava/lang/String;
-
-    .line 84
-    .line 85
-    add-int/2addr p5, p3
-
-    .line 86
-    invoke-virtual {p1, p3, p5}, Ljava/lang/String;->substring(II)Ljava/lang/String;
-
-    .line 87
-    .line 88
-    .line 89
-    move-result-object p1
-
-    .line 90
-    iget-object p2, p2, Lho3;->a:[Ljava/nio/charset/CharsetEncoder;
-
-    .line 91
-    .line 92
-    aget-object p2, p2, p4
-
-    .line 93
-    .line 94
-    invoke-virtual {p2}, Ljava/nio/charset/CharsetEncoder;->charset()Ljava/nio/charset/Charset;
-
-    .line 95
-    .line 96
-    .line 97
-    move-result-object p2
-
-    .line 98
-    invoke-virtual {p1, p2}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
-
-    .line 99
-    .line 100
-    .line 101
-    move-result-object p1
-
-    .line 102
-    array-length p1, p1
-
-    .line 103
-    shl-int/lit8 p1, p1, 0x3
-
-    .line 104
-    .line 105
-    add-int/2addr v3, p1
-
-    .line 106
-    if-eqz v2, :cond_d
-
-    .line 107
-    .line 108
-    add-int/lit8 v3, v3, 0xc
-
-    .line 109
-    .line 110
-    goto :goto_3
-
-    .line 111
-    :cond_8
-    if-eq p5, v4, :cond_9
-
-    .line 112
-    .line 113
-    const/16 p7, 0xb
-
-    .line 114
-    .line 115
-    :cond_9
-    add-int/2addr v3, p7
-
-    .line 116
-    goto :goto_3
-
-    .line 117
-    :cond_a
-    if-eq p5, v4, :cond_c
-
-    .line 118
-    .line 119
-    if-ne p5, p6, :cond_b
-
-    .line 120
-    .line 121
-    const/4 v0, 0x7
-
-    .line 122
-    goto :goto_2
-
-    .line 123
-    :cond_b
-    const/16 v0, 0xa
-
-    .line 124
-    .line 125
-    :cond_c
-    :goto_2
-    add-int/2addr v3, v0
-
-    .line 126
-    :cond_d
-    :goto_3
-    iput v3, p0, Lmc7;->f:I
-
-    .line 127
-    .line 128
+    .line 24
+    .line 25
+    .line 26
     return-void
 .end method

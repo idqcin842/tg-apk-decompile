@@ -1,18 +1,41 @@
 .class public final Lf24;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Ldob;
+.field public final a:C
 
-.field public final b:I
+.field public final b:Ljava/lang/String;
 
-.field public final c:J
+.field public final c:B
+
+.field public final d:I
 
 
 # direct methods
-.method public constructor <init>(Ldob;IJ)V
+.method public constructor <init>(IIILjava/lang/String;)V
+    .locals 0
+
+    .line 14
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 15
+    iput-object p4, p0, Lf24;->b:Ljava/lang/String;
+
+    .line 16
+    iput-char p1, p0, Lf24;->a:C
+
+    .line 17
+    iput-byte p2, p0, Lf24;->c:B
+
+    .line 18
+    iput p3, p0, Lf24;->d:I
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;II)V
     .locals 0
 
     .line 1
@@ -21,17 +44,24 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lf24;->a:Ldob;
+    iput-object p1, p0, Lf24;->b:Ljava/lang/String;
 
     .line 5
     .line 6
-    iput p2, p0, Lf24;->b:I
+    iput-char p2, p0, Lf24;->a:C
 
     .line 7
     .line 8
-    iput-wide p3, p0, Lf24;->c:J
+    iput-byte p3, p0, Lf24;->c:B
 
     .line 9
     .line 10
+    const/4 p1, -0x1
+
+    .line 11
+    iput p1, p0, Lf24;->d:I
+
+    .line 12
+    .line 13
     return-void
 .end method

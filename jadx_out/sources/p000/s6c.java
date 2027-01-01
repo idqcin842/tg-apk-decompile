@@ -1,54 +1,62 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class s6c implements uu2 {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class s6c extends TLObject {
+    public String email;
+    public int flags;
+    public String name;
+    public String phone;
+    public q8c shipping_address;
 
     /* renamed from: a */
-    public final s6c f65590a;
-
-    /* renamed from: b */
-    public final e43 f65591b;
-
-    public s6c(s6c s6cVar, e43 e43Var) {
-        this.f65590a = s6cVar;
-        this.f65591b = e43Var;
+    public static s6c m26741a(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (s6c) TLObject.TLdeserialize("paymentRequestedInfo", -1868808300 != i ? null : new s6c(), inputSerializedData, i, z);
     }
 
-    /* renamed from: a */
-    public final void m24170a(e43 e43Var) {
-        if (this.f65591b == e43Var) {
-            wdb.m29485b("Calling updateData inside updateData on the same DataStore instance is not supported\nsince updates made in the parent updateData call will not be visible to the nested\nupdateData call. See https://issuetracker.google.com/issues/241760537 for details.");
-            return;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "paymentRequestedInfo";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        if (TLObject.hasFlag(readInt32, 1)) {
+            this.name = inputSerializedData.readString(z);
         }
-        s6c s6cVar = this.f65590a;
-        if (s6cVar != null) {
-            s6cVar.m24170a(e43Var);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.phone = inputSerializedData.readString(z);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.email = inputSerializedData.readString(z);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            int readInt322 = inputSerializedData.readInt32(z);
+            this.shipping_address = (q8c) TLObject.TLdeserialize("postAddress", 512535275 != readInt322 ? null : new q8c(), inputSerializedData, readInt322, z);
         }
     }
 
-    @Override // p000.wu2
-    public final Object fold(Object obj, tn4 tn4Var) {
-        return tn4Var.invoke(obj, this);
-    }
-
-    @Override // p000.wu2
-    public final uu2 get(vu2 vu2Var) {
-        return ksd.m14386a(this, vu2Var);
-    }
-
-    @Override // p000.uu2
-    public final vu2 getKey() {
-        return gff.f22664d;
-    }
-
-    @Override // p000.wu2
-    public final wu2 minusKey(vu2 vu2Var) {
-        return ksd.m14387b(this, vu2Var);
-    }
-
-    @Override // p000.wu2
-    public final wu2 plus(wu2 wu2Var) {
-        return ksd.m14388c(this, wu2Var);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1868808300);
+        outputSerializedData.writeInt32(this.flags);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeString(this.name);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeString(this.phone);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            outputSerializedData.writeString(this.email);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.shipping_address.serializeToStream(outputSerializedData);
+        }
     }
 }

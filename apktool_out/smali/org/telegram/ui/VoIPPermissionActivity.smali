@@ -1,6 +1,6 @@
 .class public Lorg/telegram/ui/VoIPPermissionActivity;
 .super Landroid/app/Activity;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # direct methods
@@ -42,7 +42,7 @@
 
     .line 10
     .line 11
-    iget-object p1, p1, Lorg/telegram/messenger/voip/VoIPService;->privateCall:Lorg/telegram/tgnet/tl/TL_phone$PhoneCall;
+    iget-object p1, p1, Lorg/telegram/messenger/voip/VoIPService;->privateCall:Lo7c;
 
     .line 12
     .line 13
@@ -50,7 +50,7 @@
 
     .line 14
     .line 15
-    iget-boolean p1, p1, Lorg/telegram/tgnet/tl/TL_phone$PhoneCall;->video:Z
+    iget-boolean p1, p1, Lo7c;->video:Z
 
     .line 16
     .line 17
@@ -198,7 +198,7 @@
     move-exception p0
 
     .line 82
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 83
     .line 84
@@ -404,31 +404,32 @@
     .line 90
     .line 91
     :goto_2
-    new-instance p2, Ljgc;
+    new-instance p2, Laoe;
 
     .line 92
     .line 93
-    const/4 p3, 0x5
+    const/16 p3, 0x1d
 
     .line 94
-    invoke-direct {p2, p0, p3}, Ljgc;-><init>(Ljava/lang/Object;B)V
-
     .line 95
+    invoke-direct {p2, p0, p3}, Laoe;-><init>(Ljava/lang/Object;B)V
+
     .line 96
     .line 97
-    invoke-static {p0, p2, p1}, Ldhc;->g(Landroid/app/Activity;Ljava/lang/Runnable;I)V
-
     .line 98
+    invoke-static {p0, p2, p1}, Lj6f;->g(Landroid/app/Activity;Ljava/lang/Runnable;I)V
+
     .line 99
     .line 100
+    .line 101
     return-void
 
-    .line 101
+    .line 102
     :cond_6
     invoke-virtual {p0}, Landroid/app/Activity;->finish()V
 
-    .line 102
     .line 103
     .line 104
+    .line 105
     return-void
 .end method

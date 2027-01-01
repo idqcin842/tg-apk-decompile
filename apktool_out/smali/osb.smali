@@ -1,148 +1,96 @@
-.class public final enum Losb;
-.super Lvsb;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Losb;
+.super Lhsb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# direct methods
-.method public constructor <init>()V
-    .locals 2
+# instance fields
+.field public stickerset:Lowb;
 
-    .line 1
-    const-string v0, "AfterDoctypeSystemIdentifier"
-
-    .line 2
-    .line 3
-    const/16 v1, 0x40
-
-    .line 4
-    .line 5
-    invoke-direct {p0, v0, v1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
+.field public thumb_version:I
 
 
 # virtual methods
-.method public final c(Lfqb;Lfh1;)V
-    .locals 2
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    invoke-virtual {p2}, Lfh1;->d()C
+    const-string p0, "inputStickerSetThumb"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 1
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 2
     .line 3
     .line 4
-    move-result p2
+    move-result v0
 
     .line 5
-    const/16 v0, 0x9
+    invoke-static {p1, v0, p2}, Lowb;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lowb;
 
     .line 6
     .line 7
-    if-eq p2, v0, :cond_2
-
     .line 8
+    move-result-object v0
+
     .line 9
-    const/16 v0, 0xa
+    iput-object v0, p0, Losb;->stickerset:Lowb;
 
     .line 10
     .line 11
-    if-eq p2, v0, :cond_2
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 12
     .line 13
-    const/16 v0, 0xc
-
     .line 14
+    move-result p1
+
     .line 15
-    if-eq p2, v0, :cond_2
+    iput p1, p0, Losb;->thumb_version:I
 
     .line 16
     .line 17
-    const/16 v0, 0xd
-
-    .line 18
-    .line 19
-    if-eq p2, v0, :cond_2
-
-    .line 20
-    .line 21
-    const/16 v0, 0x20
-
-    .line 22
-    .line 23
-    if-eq p2, v0, :cond_2
-
-    .line 24
-    .line 25
-    const/16 v0, 0x3e
-
-    .line 26
-    .line 27
-    sget-object v1, Lvsb;->a:Lqqb;
-
-    .line 28
-    .line 29
-    if-eq p2, v0, :cond_1
-
-    .line 30
-    .line 31
-    const v0, 0xffff
-
-    .line 32
-    .line 33
-    .line 34
-    if-eq p2, v0, :cond_0
-
-    .line 35
-    .line 36
-    invoke-virtual {p1, p0}, Lfqb;->m(Lvsb;)V
-
-    .line 37
-    .line 38
-    .line 39
-    sget-object p0, Lvsb;->D0:Lpsb;
-
-    .line 40
-    .line 41
-    iput-object p0, p1, Lfqb;->c:Lvsb;
-
-    .line 42
-    .line 43
     return-void
+.end method
 
-    .line 44
-    :cond_0
-    invoke-virtual {p1, p0}, Lfqb;->l(Lvsb;)V
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
 
-    .line 45
-    .line 46
-    .line 47
-    invoke-virtual {p1}, Lfqb;->j()V
+    .line 1
+    const v0, -0x627b0c25
 
-    .line 48
-    .line 49
-    .line 50
-    iput-object v1, p1, Lfqb;->c:Lvsb;
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
-    .line 51
-    .line 52
-    return-void
+    .line 5
+    .line 6
+    .line 7
+    iget-object v0, p0, Losb;->stickerset:Lowb;
 
-    .line 53
-    :cond_1
-    invoke-virtual {p1}, Lfqb;->j()V
+    .line 8
+    .line 9
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
-    .line 54
-    .line 55
-    .line 56
-    iput-object v1, p1, Lfqb;->c:Lvsb;
+    .line 10
+    .line 11
+    .line 12
+    iget p0, p0, Losb;->thumb_version:I
 
-    .line 57
-    .line 58
-    :cond_2
+    .line 13
+    .line 14
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 15
+    .line 16
+    .line 17
     return-void
 .end method

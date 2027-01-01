@@ -1,23 +1,19 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class z89 {
+import java.util.ArrayList;
 
-    /* renamed from: a */
-    public final boolean f89453a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class z89 implements Comparable {
 
     /* renamed from: b */
-    public final CharSequence f89454b;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public z89(int i, CharSequence charSequence) {
-        this.f89454b = charSequence;
-        this.f89453a = i;
-    }
+    public long f92794b = -9223372036854775807L;
 
     /* renamed from: a */
-    public static z89 m32156a(CharSequence charSequence) {
-        return new z89(0, charSequence);
+    public final ArrayList f92793a = new ArrayList();
+
+    @Override // java.lang.Comparable
+    public final int compareTo(Object obj) {
+        return Long.compare(this.f92794b, ((z89) obj).f92794b);
     }
 }

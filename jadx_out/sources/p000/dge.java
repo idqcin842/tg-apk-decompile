@@ -1,44 +1,39 @@
 package p000;
 
-import java.util.Arrays;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class dge {
-    /* renamed from: a */
-    public static bc7 m5617a(s63 s63Var, boolean z, boolean z2) {
-        bc7 m12157Y = new iu3((byte) 9).m12157Y(s63Var, !z ? ji5.f34256b : z2 ? ji5.f34257c : null, 0);
-        if (m12157Y == null || m12157Y.f5314a.length == 0) {
-            return null;
-        }
-        return m12157Y;
+public enum dge extends mge {
+    public dge() {
+        super("DoctypeSystemIdentifier_doubleQuoted", 62);
     }
 
-    /* renamed from: b */
-    public static nt6 m5618b(rv7 rv7Var) {
-        rv7Var.m23913O(1);
-        int m23902D = rv7Var.m23902D();
-        long j = rv7Var.f64610b + m23902D;
-        int i = m23902D / 18;
-        long[] jArr = new long[i];
-        long[] jArr2 = new long[i];
-        int i2 = 0;
-        while (true) {
-            if (i2 >= i) {
-                break;
-            }
-            long m23931u = rv7Var.m23931u();
-            if (m23931u == -1) {
-                jArr = Arrays.copyOf(jArr, i2);
-                jArr2 = Arrays.copyOf(jArr2, i2);
-                break;
-            }
-            jArr[i2] = m23931u;
-            jArr2[i2] = rv7Var.m23931u();
-            rv7Var.m23913O(2);
-            i2++;
+    @Override // p000.mge
+    /* renamed from: c */
+    public final void mo649c(wde wdeVar, qh1 qh1Var) {
+        nde ndeVar = wdeVar.f82676m;
+        char m24817d = qh1Var.m24817d();
+        if (m24817d == 0) {
+            wdeVar.m31005m(this);
+            ndeVar.f46852g.append((char) 65533);
+            return;
         }
-        rv7Var.m23913O((int) (j - rv7Var.f64610b));
-        return new nt6(jArr, jArr2, (byte) 26);
+        if (m24817d == '\"') {
+            wdeVar.f82666c = mge.f43833F0;
+            return;
+        }
+        hee heeVar = mge.f43861a;
+        if (m24817d == '>') {
+            wdeVar.m31005m(this);
+            wdeVar.m31002j();
+            wdeVar.f82666c = heeVar;
+        } else {
+            if (m24817d != 65535) {
+                ndeVar.f46852g.append(m24817d);
+                return;
+            }
+            wdeVar.m31004l(this);
+            wdeVar.m31002j();
+            wdeVar.f82666c = heeVar;
+        }
     }
 }

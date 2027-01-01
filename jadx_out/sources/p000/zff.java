@@ -1,49 +1,42 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class zff extends AbstractC0005a4 {
-    public static final Parcelable.Creator<zff> CREATOR = new bgf((byte) 0);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class zff {
 
     /* renamed from: a */
-    public final boolean f90139a;
+    public float f93325a;
 
     /* renamed from: b */
-    public final boolean f90140b;
+    public float f93326b;
 
     /* renamed from: c */
-    public final boolean f90141c;
+    public float f93327c;
 
     /* renamed from: d */
-    public final boolean f90142d;
+    public float f93328d;
 
     /* renamed from: e */
-    public final boolean f90143e;
+    public float f93329e;
 
-    public zff(boolean z, boolean z2, boolean z3, boolean z4, boolean z5) {
-        this.f90139a = z;
-        this.f90140b = z2;
-        this.f90141c = z3;
-        this.f90142d = z4;
-        this.f90143e = z5;
-    }
+    /* renamed from: f */
+    public float f93330f;
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29787q(parcel, 1, 4);
-        parcel.writeInt(this.f90139a ? 1 : 0);
-        wse.m29787q(parcel, 2, 4);
-        parcel.writeInt(this.f90140b ? 1 : 0);
-        wse.m29787q(parcel, 3, 4);
-        parcel.writeInt(this.f90141c ? 1 : 0);
-        wse.m29787q(parcel, 4, 4);
-        parcel.writeInt(this.f90142d ? 1 : 0);
-        wse.m29787q(parcel, 5, 4);
-        parcel.writeInt(this.f90143e ? 1 : 0);
-        wse.m29789s(parcel, m29788r);
-    }
+    /* renamed from: g */
+    public float f93331g;
+
+    /* renamed from: h */
+    public float f93332h;
+
+    /* renamed from: i */
+    public float f93333i;
+
+    /* renamed from: j */
+    public float f93334j;
+
+    /* renamed from: k */
+    public int f93335k;
+
+    /* renamed from: l */
+    public float f93336l;
 }

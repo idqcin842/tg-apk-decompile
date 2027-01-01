@@ -1,20 +1,26 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.RequestDelegate;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class u5a implements ci4 {
+public final class u5a implements RequestDelegate {
 
     /* renamed from: a */
-    public final e2a f72309a;
+    public final /* synthetic */ rpd f74446a;
 
-    public u5a(e2a e2aVar) {
-        this.f72309a = e2aVar;
+    /* renamed from: b */
+    public final /* synthetic */ x5a f74447b;
+
+    public u5a(x5a x5aVar, rpd rpdVar) {
+        this.f74447b = x5aVar;
+        this.f74446a = rpdVar;
     }
 
-    @Override // p000.ci4
-    /* renamed from: c */
-    public final Object mo4106c(Object obj, ju2 ju2Var) {
-        Object mo1686a = this.f72309a.mo1686a(ju2Var, obj);
-        return mo1686a == fv2.f19799a ? mo1686a : k5c.f35904a;
+    @Override // org.telegram.tgnet.RequestDelegate
+    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
+        AbstractC0361gm.m8909h3(new wo8((Object) this, (Object) tLObject, (Object) this.f74446a, (Object) tL_error, (byte) 16));
     }
 }

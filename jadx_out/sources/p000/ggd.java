@@ -1,27 +1,31 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ggd {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLEnumObject;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: a */
-    public final Object f22721a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ggd extends TLMethod {
+    public yqb broadcast;
+    public yqb group;
 
-    /* renamed from: b */
-    public final Object f22722b;
-
-    /* renamed from: c */
-    public final Object f22723c;
-
-    public ggd(Object obj, Object obj2, Object obj3) {
-        this.f22721a = obj;
-        this.f22722b = obj2;
-        this.f22723c = obj3;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return TLEnumObject.TLdeserialize(inputSerializedData, i, z, new q4d((byte) 25));
     }
 
-    /* renamed from: a */
-    public final IllegalArgumentException m9417a() {
-        Object obj = this.f22721a;
-        return new IllegalArgumentException(ws6.m29757o(String.valueOf(obj), "=", String.valueOf(this.f22723c), eqb.m6862l("Multiple entries with same key: ", String.valueOf(obj), "=", String.valueOf(this.f22722b), " and ")));
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "channels.setDiscussionGroup";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1079520178);
+        this.broadcast.serializeToStream(outputSerializedData);
+        this.group.serializeToStream(outputSerializedData);
     }
 }

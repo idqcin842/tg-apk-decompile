@@ -1,55 +1,43 @@
 package p000;
 
-import android.util.SparseIntArray;
-import org.telegram.messenger.AbstractApplicationC1159a;
-import org.telegram.tgnet.ConnectionsManager;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final /* synthetic */ class k94 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f36208a;
+    public final /* synthetic */ byte f36572a;
 
     /* renamed from: b */
-    public final /* synthetic */ o94 f36209b;
+    public final /* synthetic */ q94 f36573b;
 
-    public /* synthetic */ k94(o94 o94Var, byte b) {
-        this.f36208a = b;
-        this.f36209b = o94Var;
+    public /* synthetic */ k94(q94 q94Var, byte b) {
+        this.f36572a = b;
+        this.f36573b = q94Var;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        byte b = this.f36208a;
-        int i = 0;
-        o94 o94Var = this.f36209b;
+        byte b = this.f36572a;
+        q94 q94Var = this.f36573b;
         switch (b) {
             case 0:
-                o94Var.f48269L = AbstractApplicationC1159a.f50188b.getSharedPreferences("uploadinfo", 0);
-                o94Var.f48286i = AbstractApplicationC1159a.m18187o();
-                if (cy0.f10488a) {
-                    f84.m7247b("start upload on slow network = " + o94Var.f48286i);
+                s94[] s94VarArr = q94Var.f62319c;
+                s94[] s94VarArr2 = q94Var.f62318b;
+                for (int i = 0; i < s94VarArr2.length; i++) {
+                    if (((ArrayList) s94VarArr2[i].f68823d).size() > 0 || ((ArrayList) s94VarArr[i].f68823d).size() > 0) {
+                        u94.m28727b("download queue: dc" + (i + 1) + " account=" + q94Var.currentAccount + " small_operations=" + ((ArrayList) s94VarArr2[i].f68823d).size() + " large_operations=" + ((ArrayList) s94VarArr[i].f68823d).size());
+                    }
                 }
-                int i2 = o94Var.f48286i ? 1 : 8;
-                while (i < i2) {
-                    o94Var.m17308d();
-                    i++;
+                if (uy0.f76835a) {
+                    q94.f62308N.m31118a(q94Var.f62316L);
+                    q94.f62308N.m31120c(q94Var.f62316L, 10000L);
+                    break;
                 }
-                o94Var.m17309e();
-                break;
-            case 1:
-                SparseIntArray sparseIntArray = o94Var.f48293p;
-                while (i < sparseIntArray.size()) {
-                    ConnectionsManager.getInstance(o94Var.f48278a).cancelRequest(sparseIntArray.valueAt(i), true);
-                    i++;
-                }
-                break;
-            case 2:
-                o94Var.f48294q.clear();
                 break;
             default:
-                o94Var.m17309e();
+                q94Var.getNotificationCenter().m32101k(xm7.f86730k5, new Object[0]);
                 break;
         }
     }

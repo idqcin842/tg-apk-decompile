@@ -4,12 +4,12 @@ import android.os.SystemClock;
 import java.nio.ByteBuffer;
 import org.telegram.tgnet.NativeByteBuffer;
 import org.telegram.tgnet.TLObject;
-import p000.cy0;
-import p000.f84;
-import p000.sw8;
-import p000.ug9;
+import p000.kx8;
+import p000.u94;
+import p000.uy0;
+import p000.vr8;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class SQLitePreparedStatement {
     private boolean isFinalized = false;
@@ -19,7 +19,7 @@ public class SQLitePreparedStatement {
 
     public SQLitePreparedStatement(SQLiteDatabase sQLiteDatabase, String str) {
         this.sqliteStatementHandle = prepare(sQLiteDatabase.getSQLiteHandle(), str);
-        if (cy0.f10488a) {
+        if (uy0.f76835a) {
             this.query = str;
             this.startTime = SystemClock.elapsedRealtime();
         }
@@ -87,22 +87,22 @@ public class SQLitePreparedStatement {
         if (this.isFinalized) {
             return;
         }
-        if (cy0.f10488a) {
+        if (uy0.f76835a) {
             long elapsedRealtime = SystemClock.elapsedRealtime() - this.startTime;
             if (elapsedRealtime > 500) {
                 StringBuilder sb = new StringBuilder("sqlite query ");
                 sb.append(this.query);
                 sb.append(" took ");
                 sb.append(elapsedRealtime);
-                ug9.m26558r("ms", sb);
+                kx8.m14961s("ms", sb);
             }
         }
         try {
             this.isFinalized = true;
             finalize(this.sqliteStatementHandle);
         } catch (SQLiteException e) {
-            if (cy0.f10488a) {
-                f84.m7250e(e.getMessage(), e);
+            if (uy0.f76835a) {
+                u94.m28730e(e.getMessage(), e);
             }
         }
     }
@@ -116,7 +116,7 @@ public class SQLitePreparedStatement {
     public SQLiteCursor query(Object[] objArr) {
         SQLitePreparedStatement sQLitePreparedStatement;
         if (objArr == null) {
-            sw8.m24981e();
+            vr8.m30339c();
             return null;
         }
         checkFinalized();
@@ -139,7 +139,7 @@ public class SQLitePreparedStatement {
                         sQLitePreparedStatement.bindString(sQLitePreparedStatement.sqliteStatementHandle, i2, (String) obj);
                     } else {
                         if (!(obj instanceof Long)) {
-                            sw8.m24981e();
+                            vr8.m30339c();
                             return null;
                         }
                         sQLitePreparedStatement.bindLong(sQLitePreparedStatement.sqliteStatementHandle, i2, ((Long) obj).longValue());

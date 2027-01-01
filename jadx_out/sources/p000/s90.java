@@ -1,29 +1,44 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
+import android.app.Activity;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Path;
+import android.graphics.RectF;
+import android.widget.FrameLayout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class s90 extends n90 {
-    @Override // p000.n90
+public final class s90 extends FrameLayout {
+
     /* renamed from: a */
-    public final void mo16178a() {
-        d97.m5125s1(e7c.f14729t0).m5377o3(this.f44717d, (TLRPC.User) this.f44716c, false);
+    private Path f68774a;
+
+    /* renamed from: b */
+    public final Paint f68775b;
+
+    /* renamed from: c */
+    public final /* synthetic */ aa0 f68776c;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public s90(aa0 aa0Var, Activity activity) {
+        super(activity);
+        this.f68776c = aa0Var;
+        this.f68774a = new Path();
+        this.f68775b = new Paint(1);
     }
 
-    @Override // p000.n90
-    /* renamed from: b */
-    public final void mo16179b(Object... objArr) {
-        if (((Long) objArr[0]).longValue() == ((TLRPC.User) this.f44716c).f50426id) {
-            TLRPC.UserFull userFull = (TLRPC.UserFull) objArr[1];
-            boolean z = this.f44720g;
-            if (z) {
-                if (z) {
-                    this.f44720g = false;
-                    this.f44715b.m32476n(this.f44714a, this.f44718e);
-                }
-                this.f44719f.accept(userFull);
-            }
-        }
+    @Override // android.view.ViewGroup, android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        Paint paint = this.f68775b;
+        w7e.m30870m(paint);
+        paint.setColor(w7e.m30895u0(w7e.f80939A8, this.f68776c.getResourceProvider()));
+        paint.setAlpha((int) (getAlpha() * 255.0f));
+        RectF rectF = AbstractC0361gm.f23037P;
+        rectF.set(0.0f, 0.0f, getMeasuredWidth(), getMeasuredHeight());
+        this.f68774a.rewind();
+        this.f68774a.addRoundRect(rectF, AbstractC0361gm.m8796M(12.0f), AbstractC0361gm.m8796M(12.0f), Path.Direction.CW);
+        canvas.drawPath(this.f68774a, paint);
+        super.dispatchDraw(canvas);
     }
 }

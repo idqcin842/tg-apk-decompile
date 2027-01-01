@@ -1,59 +1,59 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class u1e extends aoe {
-    private static final u1e zzj;
-    private static volatile owe zzk;
-    private int zzc;
-    private int zzd;
-    private int zze;
-    private int zzf;
-    private boolean zzg;
-    private boolean zzh;
-    private float zzi;
+public final /* synthetic */ class u1e implements cha, n54 {
 
-    static {
-        u1e u1eVar = new u1e();
-        zzj = u1eVar;
-        aoe.m1648g(u1e.class, u1eVar);
+    /* renamed from: a */
+    public final /* synthetic */ byte f74057a;
+
+    /* renamed from: b */
+    public final /* synthetic */ y1e f74058b;
+
+    public /* synthetic */ u1e(y1e y1eVar, byte b) {
+        this.f74057a = b;
+        this.f74058b = y1eVar;
     }
 
-    /* JADX WARN: Type inference failed for: r2v12, types: [java.lang.Object, owe] */
-    @Override // p000.aoe
-    /* renamed from: d */
-    public final Object mo160d(int i) {
-        owe oweVar;
-        switch (u2e.f72107a[i - 1]) {
+    @Override // p000.n54
+    /* renamed from: A */
+    public final void mo1A(int i, float f, float f2, o54 o54Var) {
+        byte b = this.f74057a;
+        y1e y1eVar = this.f74058b;
+        switch (b) {
             case 1:
-                return new u1e();
+                y1eVar.m32576P0();
+                break;
             case 2:
-                return new i1e(zzj);
-            case 3:
-                return new cxe(zzj, "\u0001\u0006\u0000\u0001\u0001\u0006\u0006\u0000\u0000\u0000\u0001ဌ\u0000\u0002ဌ\u0001\u0003ဌ\u0002\u0004ဇ\u0003\u0005ဇ\u0004\u0006ခ\u0005", new Object[]{"zzc", "zzd", m3e.f41080f, "zze", m3e.f41079e, "zzf", m3e.f41078d, "zzg", "zzh", "zzi"});
-            case 4:
-                return zzj;
-            case 5:
-                owe oweVar2 = zzk;
-                if (oweVar2 != null) {
-                    return oweVar2;
-                }
-                synchronized (u1e.class) {
-                    owe oweVar3 = zzk;
-                    oweVar = oweVar3;
-                    if (oweVar3 == null) {
-                        ?? wneVar = new wne();
-                        zzk = wneVar;
-                        oweVar = wneVar;
-                    }
-                }
-                return oweVar;
-            case 6:
-                return (byte) 1;
+                y1eVar.m32576P0();
+                break;
             default:
-                p0d.m21363a();
-            case 7:
-                return null;
+                y1eVar.f88179a0.setAlpha(f);
+                break;
         }
+    }
+
+    @Override // p000.cha
+    /* renamed from: b */
+    public final int mo3689b() {
+        return this.f74058b.f88183e0;
+    }
+
+    @Override // p000.n54
+    /* renamed from: l0 */
+    public final void mo12l0(float f, int i) {
+        byte b = this.f74057a;
+    }
+
+    /* renamed from: a */
+    private final void m28474a(float f, int i) {
+    }
+
+    /* renamed from: c */
+    private final void m28475c(float f, int i) {
+    }
+
+    /* renamed from: d */
+    private final void m28476d(float f, int i) {
     }
 }

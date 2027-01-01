@@ -1,6 +1,6 @@
 .class public final Landroidx/car/app/model/DurationSpan;
 .super Landroidx/car/app/model/CarSpan;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
@@ -60,7 +60,7 @@
     .locals 0
 
     .line 7
-    invoke-static {p0}, Lpn3;->a(Lj$/time/Duration;)Landroidx/car/app/model/DurationSpan;
+    invoke-static {p0}, Lcp3;->a(Lj$/time/Duration;)Landroidx/car/app/model/DurationSpan;
 
     move-result-object p0
 
@@ -187,7 +187,7 @@
 
     .line 11
     .line 12
-    invoke-static {v0, v1, v2, p0}, Lws6;->p(Ljava/lang/StringBuilder;JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1, v2, p0}, Lfk6;->q(Ljava/lang/StringBuilder;JLjava/lang/String;)Ljava/lang/String;
 
     .line 13
     .line 14

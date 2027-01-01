@@ -1,8 +1,8 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 public interface tv2 {
-    /* renamed from: S */
-    void mo15206S(qv2 qv2Var);
+    /* renamed from: u0 */
+    void mo15458u0(qv2 qv2Var);
 }

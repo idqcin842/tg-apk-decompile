@@ -1,26 +1,29 @@
 package p000;
 
-import java.util.HashMap;
+import android.media.VolumeProvider;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class v9f {
+public final class v9f extends VolumeProvider {
 
     /* renamed from: a */
-    public static final String[] f75547a = {"text1", "text2", "icon", "intent_action", "intent_data", "intent_data_id", "intent_extra_data", "suggest_large_icon", "intent_activity", "thing_proto"};
+    public final /* synthetic */ ov3 f78253a;
 
-    /* renamed from: b */
-    public static final HashMap f75548b = new HashMap(10);
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public v9f(ov3 ov3Var, int i, int i2, int i3, String str) {
+        super(i, i2, i3, str);
+        this.f78253a = ov3Var;
+    }
 
-    static {
-        int i = 0;
-        while (true) {
-            String[] strArr = f75547a;
-            if (i >= 10) {
-                return;
-            }
-            f75548b.put(strArr[i], Integer.valueOf(i));
-            i++;
-        }
+    @Override // android.media.VolumeProvider
+    public final void onAdjustVolume(int i) {
+        ov3 ov3Var = this.f78253a;
+        ((uz4) ((iq2) ov3Var.f57257f).f31049d).f76950a.post(new sz4(ov3Var, i, (byte) 1));
+    }
+
+    @Override // android.media.VolumeProvider
+    public final void onSetVolumeTo(int i) {
+        ov3 ov3Var = this.f78253a;
+        ((uz4) ((iq2) ov3Var.f57257f).f31049d).f76950a.post(new sz4(ov3Var, i, (byte) 0));
     }
 }

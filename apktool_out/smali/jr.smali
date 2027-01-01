@@ -1,57 +1,44 @@
-.class public abstract Ljr;
+.class public interface abstract Ljr;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-
-# direct methods
-.method public constructor <init>()V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # virtual methods
-.method public abstract a(Landroid/text/StaticLayout$Builder;Landroid/widget/TextView;)V
+.method public abstract a()Z
 .end method
 
-.method public b(Landroid/widget/TextView;)Z
-    .locals 1
+.method public abstract b()I
+.end method
 
-    .line 1
-    const-string p0, "getHorizontallyScrolling"
+.method public abstract c(I)V
+.end method
 
-    .line 2
-    .line 3
-    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+.method public abstract d()Ljava/lang/CharSequence;
+.end method
 
-    .line 4
-    .line 5
-    invoke-static {p1, v0, p0}, Lkr;->e(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+.method public abstract dismiss()V
+.end method
 
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
+.method public abstract e()Landroid/graphics/drawable/Drawable;
+.end method
 
-    .line 9
-    check-cast p0, Ljava/lang/Boolean;
+.method public abstract i(Ljava/lang/CharSequence;)V
+.end method
 
-    .line 10
-    .line 11
-    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
+.method public abstract j(Landroid/graphics/drawable/Drawable;)V
+.end method
 
-    .line 12
-    .line 13
-    .line 14
-    move-result p0
+.method public abstract k(I)V
+.end method
 
-    .line 15
-    return p0
+.method public abstract l(I)V
+.end method
+
+.method public abstract n(II)V
+.end method
+
+.method public abstract o()I
+.end method
+
+.method public abstract p(Landroid/widget/ListAdapter;)V
 .end method

@@ -1,12 +1,28 @@
 package p000;
 
-import java.util.List;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* loaded from: classes.dex */
-public interface zmd extends List {
-    /* renamed from: c */
-    List mo16881c();
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class zmd extends TLMethod {
+    public int hash;
 
-    /* renamed from: g */
-    zmd mo16882g();
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return g0d.m7544a(inputSerializedData, i, z);
+    }
+
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.getEmojiProfilePhotoGroups";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(564480243);
+        outputSerializedData.writeInt32(this.hash);
+    }
 }

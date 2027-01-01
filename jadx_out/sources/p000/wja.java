@@ -1,232 +1,76 @@
 package p000;
 
-import java.util.AbstractMap;
-import java.util.AbstractSet;
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.Iterator;
-import java.util.List;
-import java.util.Map;
-import java.util.Set;
-import java.util.SortedMap;
-import java.util.TreeMap;
+import android.app.Activity;
+import android.content.Context;
+import android.graphics.Point;
+import android.graphics.Rect;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class wja extends AbstractMap {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public abstract class wja extends vja {
 
-    /* renamed from: f */
-    public static final /* synthetic */ int f80707f = 0;
+    /* renamed from: a0 */
+    public Activity f83072a0;
 
-    /* renamed from: a */
-    public List f80708a;
+    /* renamed from: b0 */
+    public final Rect f83073b0;
 
-    /* renamed from: b */
-    public Map f80709b;
+    /* renamed from: c0 */
+    public int f83074c0;
 
-    /* renamed from: c */
-    public boolean f80710c;
+    /* renamed from: d0 */
+    public boolean f83075d0;
 
-    /* renamed from: d */
-    public volatile C1811zs f80711d;
-
-    /* renamed from: e */
-    public Map f80712e;
-
-    /* renamed from: f */
-    public static wja m29583f() {
-        wja wjaVar = new wja();
-        wjaVar.f80708a = Collections.EMPTY_LIST;
-        Map map = Collections.EMPTY_MAP;
-        wjaVar.f80709b = map;
-        wjaVar.f80712e = map;
-        return wjaVar;
+    public wja(Context context, Activity activity) {
+        super(context, null);
+        this.f83073b0 = new Rect();
+        setActivity(activity);
     }
 
-    /* renamed from: a */
-    public final int m29584a(Comparable comparable) {
-        int i;
-        int size = this.f80708a.size();
-        int i2 = size - 1;
-        if (i2 >= 0) {
-            int compareTo = comparable.compareTo(((xja) this.f80708a.get(i2)).f84006a);
-            if (compareTo > 0) {
-                i = size + 1;
-                return -i;
-            }
-            if (compareTo == 0) {
-                return i2;
-            }
+    @Override // p000.vja
+    /* renamed from: J */
+    public int mo10915J() {
+        View rootView = getRootView();
+        Rect rect = this.f83073b0;
+        getWindowVisibleDisplayFrame(rect);
+        if (this.f83075d0) {
+            return ((rootView.getHeight() - (rect.top != 0 ? AbstractC0361gm.f23072m : 0)) - AbstractC0361gm.m8962s1(rootView)) - (rect.bottom - rect.top);
         }
-        int i3 = 0;
-        while (i3 <= i2) {
-            int i4 = (i3 + i2) / 2;
-            int compareTo2 = comparable.compareTo(((xja) this.f80708a.get(i4)).f84006a);
-            if (compareTo2 < 0) {
-                i2 = i4 - 1;
-            } else {
-                if (compareTo2 <= 0) {
-                    return i4;
-                }
-                i3 = i4 + 1;
-            }
+        int height = (this.f83072a0.getWindow().getDecorView().getHeight() - AbstractC0361gm.m8962s1(rootView)) - rootView.getBottom();
+        if (height <= Math.max(AbstractC0361gm.m8796M(10.0f), AbstractC0361gm.f23072m)) {
+            return 0;
         }
-        i = i3 + 1;
-        return -i;
+        return height;
     }
 
-    /* renamed from: b */
-    public final void m29585b() {
-        if (this.f80710c) {
-            p0d.m21363a();
-        }
-    }
-
-    /* renamed from: c */
-    public final Map.Entry m29586c(int i) {
-        return (Map.Entry) this.f80708a.get(i);
-    }
-
-    @Override // java.util.AbstractMap, java.util.Map
-    public final void clear() {
-        m29585b();
-        if (!this.f80708a.isEmpty()) {
-            this.f80708a.clear();
-        }
-        if (this.f80709b.isEmpty()) {
+    @Override // p000.vja
+    /* renamed from: K */
+    public void mo15408K() {
+        if (this.f79172n == null && this.f79173r.isEmpty()) {
             return;
         }
-        this.f80709b.clear();
+        this.f83074c0 = mo10915J();
+        Point point = AbstractC0361gm.f23080q;
+        post(new g38((byte) 13, (Object) this, point.x > point.y));
     }
 
-    @Override // java.util.AbstractMap, java.util.Map
-    public final boolean containsKey(Object obj) {
-        Comparable comparable = (Comparable) obj;
-        return m29584a(comparable) >= 0 || this.f80709b.containsKey(comparable);
+    @Override // p000.vja
+    public int getKeyboardHeight() {
+        return this.f83074c0;
     }
 
-    /* renamed from: d */
-    public final Set m29587d() {
-        return this.f80709b.isEmpty() ? Collections.EMPTY_SET : this.f80709b.entrySet();
+    @Override // p000.vja, android.widget.FrameLayout, android.view.ViewGroup, android.view.View
+    public void onLayout(boolean z, int i, int i2, int i3, int i4) {
+        super.onLayout(z, i, i2, i3, i4);
+        mo15408K();
     }
 
-    /* renamed from: e */
-    public final SortedMap m29588e() {
-        m29585b();
-        if (this.f80709b.isEmpty() && !(this.f80709b instanceof TreeMap)) {
-            TreeMap treeMap = new TreeMap();
-            this.f80709b = treeMap;
-            this.f80712e = treeMap.descendingMap();
-        }
-        return (SortedMap) this.f80709b;
+    public void setActivity(Activity activity) {
+        this.f83072a0 = activity;
     }
 
-    @Override // java.util.AbstractMap, java.util.Map
-    public final Set entrySet() {
-        if (this.f80711d == null) {
-            this.f80711d = new C1811zs(this, (byte) 1);
-        }
-        return this.f80711d;
-    }
-
-    @Override // java.util.AbstractMap, java.util.Map
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof wja)) {
-            return super.equals(obj);
-        }
-        wja wjaVar = (wja) obj;
-        int size = size();
-        if (size == wjaVar.size()) {
-            int size2 = this.f80708a.size();
-            if (size2 != wjaVar.f80708a.size()) {
-                return ((AbstractSet) entrySet()).equals(wjaVar.entrySet());
-            }
-            for (int i = 0; i < size2; i++) {
-                if (m29586c(i).equals(wjaVar.m29586c(i))) {
-                }
-            }
-            if (size2 != size) {
-                return this.f80709b.equals(wjaVar.f80709b);
-            }
-            return true;
-        }
-        return false;
-    }
-
-    @Override // java.util.AbstractMap, java.util.Map
-    /* renamed from: g, reason: merged with bridge method [inline-methods] */
-    public final Object put(Comparable comparable, Object obj) {
-        m29585b();
-        int m29584a = m29584a(comparable);
-        if (m29584a >= 0) {
-            return ((xja) this.f80708a.get(m29584a)).setValue(obj);
-        }
-        m29585b();
-        if (this.f80708a.isEmpty() && !(this.f80708a instanceof ArrayList)) {
-            this.f80708a = new ArrayList(16);
-        }
-        int i = -(m29584a + 1);
-        if (i >= 16) {
-            return m29588e().put(comparable, obj);
-        }
-        if (this.f80708a.size() == 16) {
-            xja xjaVar = (xja) this.f80708a.remove(15);
-            m29588e().put(xjaVar.f84006a, xjaVar.f84007b);
-        }
-        this.f80708a.add(i, new xja(this, comparable, obj));
-        return null;
-    }
-
-    @Override // java.util.AbstractMap, java.util.Map
-    public final Object get(Object obj) {
-        Comparable comparable = (Comparable) obj;
-        int m29584a = m29584a(comparable);
-        return m29584a >= 0 ? ((xja) this.f80708a.get(m29584a)).f84007b : this.f80709b.get(comparable);
-    }
-
-    /* renamed from: h */
-    public final Object m29590h(int i) {
-        m29585b();
-        Object obj = ((xja) this.f80708a.remove(i)).f84007b;
-        if (!this.f80709b.isEmpty()) {
-            Iterator it = m29588e().entrySet().iterator();
-            List list = this.f80708a;
-            Map.Entry entry = (Map.Entry) it.next();
-            list.add(new xja(this, (Comparable) entry.getKey(), entry.getValue()));
-            it.remove();
-        }
-        return obj;
-    }
-
-    @Override // java.util.AbstractMap, java.util.Map
-    public final int hashCode() {
-        int size = this.f80708a.size();
-        int i = 0;
-        for (int i2 = 0; i2 < size; i2++) {
-            i += ((xja) this.f80708a.get(i2)).hashCode();
-        }
-        return this.f80709b.size() > 0 ? this.f80709b.hashCode() + i : i;
-    }
-
-    @Override // java.util.AbstractMap, java.util.Map
-    public final Object remove(Object obj) {
-        m29585b();
-        Comparable comparable = (Comparable) obj;
-        int m29584a = m29584a(comparable);
-        if (m29584a >= 0) {
-            return m29590h(m29584a);
-        }
-        if (this.f80709b.isEmpty()) {
-            return null;
-        }
-        return this.f80709b.remove(comparable);
-    }
-
-    @Override // java.util.AbstractMap, java.util.Map
-    public final int size() {
-        return this.f80709b.size() + this.f80708a.size();
+    public void setWithoutWindow(boolean z) {
+        this.f83075d0 = z;
     }
 }

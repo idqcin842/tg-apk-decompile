@@ -1,156 +1,86 @@
 package p000;
 
-import android.content.Context;
+import android.media.MediaMetadata;
 import android.os.Bundle;
-import android.os.SystemClock;
-import android.view.ContextThemeWrapper;
-import android.view.View;
-import android.widget.ImageButton;
-import androidx.recyclerview.widget.RecyclerView;
-import java.util.ArrayList;
-import java.util.Collections;
-import org.telegram.messenger.web.R;
+import android.os.Parcel;
+import android.os.Parcelable;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class ir6 extends AbstractDialogC1138op {
+public final class ir6 implements Parcelable {
+    public static final Parcelable.Creator<ir6> CREATOR;
 
-    /* renamed from: E */
-    public fs6 f31066E;
+    /* renamed from: c */
+    public static final C1732xt f31095c;
 
-    /* renamed from: F */
-    public final long f31067F;
+    /* renamed from: d */
+    public static final String[] f31096d;
 
-    /* renamed from: G */
-    public long f31068G;
+    /* renamed from: a */
+    public final Bundle f31097a;
 
-    /* renamed from: H */
-    public final HandlerC0410hy f31069H;
+    /* renamed from: b */
+    public MediaMetadata f31098b;
 
-    /* renamed from: f */
-    public final hs6 f31070f;
-
-    /* renamed from: h */
-    public final jq6 f31071h;
-
-    /* renamed from: n */
-    public final Context f31072n;
-
-    /* renamed from: r */
-    public zr6 f31073r;
-
-    /* renamed from: s */
-    public ArrayList f31074s;
-
-    /* renamed from: w */
-    public hr6 f31075w;
-
-    /* renamed from: x */
-    public RecyclerView f31076x;
-
-    /* renamed from: y */
-    public boolean f31077y;
-
-    /* JADX WARN: Illegal instructions before constructor call */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public ir6(Context context) {
-        super(r3, r0 == 0 ? poe.m21985e(r3) : r0);
-        ContextThemeWrapper m21981a = poe.m21981a(context, false);
-        int m21987g = poe.m21987g(m21981a, R.attr.mediaRouteTheme);
-        this.f31073r = zr6.f91238c;
-        this.f31069H = new HandlerC0410hy(this, (byte) 7);
-        Context context2 = getContext();
-        this.f31070f = hs6.m11109d(context2);
-        this.f31071h = new jq6(this, (byte) 2);
-        this.f31072n = context2;
-        this.f31067F = context2.getResources().getInteger(R.integer.mr_update_routes_delay_ms);
+    static {
+        C1732xt c1732xt = new C1732xt(0);
+        f31095c = c1732xt;
+        c1732xt.put("android.media.metadata.TITLE", 1);
+        c1732xt.put("android.media.metadata.ARTIST", 1);
+        c1732xt.put("android.media.metadata.DURATION", 0);
+        c1732xt.put("android.media.metadata.ALBUM", 1);
+        c1732xt.put("android.media.metadata.AUTHOR", 1);
+        c1732xt.put("android.media.metadata.WRITER", 1);
+        c1732xt.put("android.media.metadata.COMPOSER", 1);
+        c1732xt.put("android.media.metadata.COMPILATION", 1);
+        c1732xt.put("android.media.metadata.DATE", 1);
+        c1732xt.put("android.media.metadata.YEAR", 0);
+        c1732xt.put("android.media.metadata.GENRE", 1);
+        c1732xt.put("android.media.metadata.TRACK_NUMBER", 0);
+        c1732xt.put("android.media.metadata.NUM_TRACKS", 0);
+        c1732xt.put("android.media.metadata.DISC_NUMBER", 0);
+        c1732xt.put("android.media.metadata.ALBUM_ARTIST", 1);
+        c1732xt.put("android.media.metadata.ART", 2);
+        c1732xt.put("android.media.metadata.ART_URI", 1);
+        c1732xt.put("android.media.metadata.ALBUM_ART", 2);
+        c1732xt.put("android.media.metadata.ALBUM_ART_URI", 1);
+        c1732xt.put("android.media.metadata.USER_RATING", 3);
+        c1732xt.put("android.media.metadata.RATING", 3);
+        c1732xt.put("android.media.metadata.DISPLAY_TITLE", 1);
+        c1732xt.put("android.media.metadata.DISPLAY_SUBTITLE", 1);
+        c1732xt.put("android.media.metadata.DISPLAY_DESCRIPTION", 1);
+        c1732xt.put("android.media.metadata.DISPLAY_ICON", 2);
+        c1732xt.put("android.media.metadata.DISPLAY_ICON_URI", 1);
+        c1732xt.put("android.media.metadata.MEDIA_ID", 1);
+        c1732xt.put("android.media.metadata.BT_FOLDER_TYPE", 0);
+        c1732xt.put("android.media.metadata.MEDIA_URI", 1);
+        c1732xt.put("android.media.metadata.ADVERTISEMENT", 0);
+        c1732xt.put("android.media.metadata.DOWNLOAD_STATUS", 0);
+        f31096d = new String[]{"android.media.metadata.TITLE", "android.media.metadata.ARTIST", "android.media.metadata.ALBUM", "android.media.metadata.ALBUM_ARTIST", "android.media.metadata.WRITER", "android.media.metadata.AUTHOR", "android.media.metadata.COMPOSER", "android.media.metadata.DISPLAY_SUBTITLE", "android.media.metadata.DISPLAY_DESCRIPTION"};
+        CREATOR = new t01((byte) 28);
     }
 
-    /* renamed from: e */
-    public final void m12114e() {
-        if (this.f31066E == null && this.f31077y) {
-            this.f31070f.getClass();
-            hs6.m11107b();
-            ArrayList arrayList = new ArrayList(hs6.m11108c().f10294j);
-            int size = arrayList.size();
-            while (true) {
-                int i = size - 1;
-                if (size <= 0) {
-                    break;
-                }
-                fs6 fs6Var = (fs6) arrayList.get(i);
-                if (fs6Var.m7936d() || !fs6Var.f19548g || !fs6Var.m7940h(this.f31073r)) {
-                    arrayList.remove(i);
-                }
-                size = i;
-            }
-            Collections.sort(arrayList, lq6.f40020c);
-            long uptimeMillis = SystemClock.uptimeMillis() - this.f31068G;
-            long j = this.f31067F;
-            if (uptimeMillis < j) {
-                HandlerC0410hy handlerC0410hy = this.f31069H;
-                handlerC0410hy.removeMessages(1);
-                handlerC0410hy.sendMessageAtTime(handlerC0410hy.obtainMessage(1, arrayList), this.f31068G + j);
-            } else {
-                this.f31068G = SystemClock.uptimeMillis();
-                this.f31074s.clear();
-                this.f31074s.addAll(arrayList);
-                this.f31075w.m11074D();
-            }
-        }
+    public ir6(Bundle bundle) {
+        Bundle bundle2 = new Bundle(bundle);
+        this.f31097a = bundle2;
+        ClassLoader classLoader = hv6.class.getClassLoader();
+        classLoader.getClass();
+        bundle2.setClassLoader(classLoader);
     }
 
-    /* renamed from: f */
-    public final void m12115f(zr6 zr6Var) {
-        if (zr6Var == null) {
-            ix5.m12226k("selector must not be null");
-            return;
-        }
-        if (this.f31073r.equals(zr6Var)) {
-            return;
-        }
-        this.f31073r = zr6Var;
-        if (this.f31077y) {
-            hs6 hs6Var = this.f31070f;
-            jq6 jq6Var = this.f31071h;
-            hs6Var.m11116h(jq6Var);
-            hs6Var.m11115a(zr6Var, jq6Var, 1);
-        }
-        m12114e();
+    @Override // android.os.Parcelable
+    public final int describeContents() {
+        return 0;
     }
 
-    @Override // android.app.Dialog, android.view.Window.Callback
-    public final void onAttachedToWindow() {
-        super.onAttachedToWindow();
-        this.f31077y = true;
-        this.f31070f.m11115a(this.f31073r, this.f31071h, 1);
-        m12114e();
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        parcel.writeBundle(this.f31097a);
     }
 
-    @Override // p000.AbstractDialogC1138op, p000.xn2, android.app.Dialog
-    public final void onCreate(Bundle bundle) {
-        super.onCreate(bundle);
-        setContentView(R.layout.mr_picker_dialog);
-        View decorView = getWindow().getDecorView();
-        Context context = this.f31072n;
-        decorView.setBackgroundColor(context.getColor(poe.m21988h(context) ? R.color.mr_dynamic_dialog_background_light : R.color.mr_dynamic_dialog_background_dark));
-        this.f31074s = new ArrayList();
-        ((ImageButton) findViewById(R.id.mr_picker_close_button)).setOnClickListener(new ViewOnClickListenerC0308f6(this, (byte) 9));
-        this.f31075w = new hr6(this);
-        RecyclerView recyclerView = (RecyclerView) findViewById(R.id.mr_picker_list);
-        this.f31076x = recyclerView;
-        recyclerView.setAdapter(this.f31075w);
-        this.f31076x.setLayoutManager(new c16());
-        getWindow().setLayout(!context.getResources().getBoolean(R.bool.is_tablet) ? -1 : moe.m15801a(context), context.getResources().getBoolean(R.bool.is_tablet) ? -2 : -1);
-    }
-
-    @Override // android.app.Dialog, android.view.Window.Callback
-    public final void onDetachedFromWindow() {
-        super.onDetachedFromWindow();
-        this.f31077y = false;
-        this.f31070f.m11116h(this.f31071h);
-        this.f31069H.removeMessages(1);
+    public ir6(Parcel parcel) {
+        Bundle readBundle = parcel.readBundle(hv6.class.getClassLoader());
+        readBundle.getClass();
+        this.f31097a = readBundle;
     }
 }

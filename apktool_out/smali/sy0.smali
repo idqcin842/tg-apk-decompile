@@ -1,323 +1,288 @@
-.class public final Lsy0;
+.class public abstract Lsy0;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lvy0;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# instance fields
-.field public a:J
+# static fields
+.field public static final synthetic a:I
 
 
 # direct methods
-.method public constructor <init>(Lw07;)V
+.method static constructor <clinit>()V
     .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 2
     .line 3
+    const/16 v1, 0x1e
+
     .line 4
-    iget-object v0, p1, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
-
     .line 5
-    .line 6
-    invoke-static {v0}, Lw07;->B0(Lorg/telegram/tgnet/TLRPC$Message;)J
+    if-lt v0, v1, :cond_0
 
+    .line 6
     .line 7
+    invoke-static {v1}, Luga;->g(I)V
+
     .line 8
     .line 9
-    move-result-wide v0
-
     .line 10
-    iput-wide v0, p0, Lsy0;->a:J
+    const/16 v0, 0x1f
 
     .line 11
     .line 12
-    invoke-virtual {p1}, Lw07;->f1()I
+    invoke-static {v0}, Luga;->g(I)V
 
     .line 13
     .line 14
     .line 15
-    return-void
-.end method
+    const/16 v0, 0x21
 
-
-# virtual methods
-.method public final H(Lwy0;Lgy0;Lhy0;Luw;)V
-    .locals 3
-
-    .line 1
-    sget-object p0, Lwy0;->IN_OUT_OFFSET_Y2:Landroid/util/Property;
-
-    .line 2
-    .line 3
-    invoke-virtual {p1}, Landroid/view/View;->getHeight()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    int-to-float v0, v0
-
-    .line 8
-    const/4 v1, 0x1
-
-    .line 9
-    new-array v1, v1, [F
-
-    .line 10
-    .line 11
-    const/4 v2, 0x0
-
-    .line 12
-    aput v0, v1, v2
-
-    .line 13
-    .line 14
-    invoke-static {p1, p0, v1}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
-
-    .line 15
     .line 16
     .line 17
-    move-result-object p0
+    invoke-static {v0}, Luga;->g(I)V
 
     .line 18
-    const-wide/16 v0, 0xaf
-
     .line 19
     .line 20
-    invoke-virtual {p0, v0, v1}, Landroid/animation/ObjectAnimator;->setDuration(J)Landroid/animation/ObjectAnimator;
+    const v0, 0xf4240
 
     .line 21
     .line 22
     .line 23
-    sget-object v0, Lmo3;->c:Ld03;
+    invoke-static {v0}, Luga;->g(I)V
 
     .line 24
     .line 25
-    invoke-virtual {p0, v0}, Landroid/animation/Animator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
-
     .line 26
-    .line 27
-    .line 28
-    new-instance v0, Lt5;
-
-    .line 29
-    .line 30
-    const/4 v1, 0x7
-
-    .line 31
-    invoke-direct {v0, p2, p3, v2, v1}, Lt5;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZB)V
-
-    .line 32
-    .line 33
-    .line 34
-    invoke-virtual {p0, v0}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
-
-    .line 35
-    .line 36
-    .line 37
-    new-instance p2, Lsk;
-
-    .line 38
-    .line 39
-    const/4 p3, 0x4
-
-    .line 40
-    invoke-direct {p2, p4, p1, p3}, Lsk;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
-
-    .line 41
-    .line 42
-    .line 43
-    invoke-virtual {p0, p2}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
-
-    .line 44
-    .line 45
-    .line 46
-    invoke-virtual {p0}, Landroid/animation/ObjectAnimator;->start()V
-
-    .line 47
-    .line 48
-    .line 49
-    return-void
-.end method
-
-.method public final a(Lwe6;)Z
-    .locals 4
-
-    .line 1
-    iget-wide v0, p1, Lg21;->b:J
-
-    .line 2
-    .line 3
-    iget-wide v2, p0, Lsy0;->a:J
-
-    .line 4
-    .line 5
-    cmp-long p0, v0, v2
-
-    .line 6
-    .line 7
-    if-nez p0, :cond_0
-
-    .line 8
-    .line 9
-    invoke-static {p1}, Lpf5;->c(Ljava/io/InputStream;)Z
-
-    .line 10
-    .line 11
-    .line 12
-    move-result p0
-
-    .line 13
-    if-eqz p0, :cond_0
-
-    .line 14
-    .line 15
-    const/4 p0, 0x1
-
-    .line 16
-    return p0
-
-    .line 17
     :cond_0
-    const/4 p0, 0x0
-
-    .line 18
-    return p0
+    return-void
 .end method
 
-.method public final e(Lwy0;Lgy0;Lcs0;Ld22;)V
-    .locals 5
+.method public static final a()Z
+    .locals 9
 
     .line 1
-    invoke-virtual {p1}, Landroid/view/View;->getMeasuredHeight()I
+    const/4 v0, 0x0
 
     .line 2
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
     .line 3
     .line 4
-    move-result v0
-
     .line 5
-    int-to-float v0, v0
+    move-result-object v1
 
     .line 6
-    invoke-static {p1, v0}, Lwy0;->b(Lwy0;F)V
+    sget v2, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 7
     .line 8
-    .line 9
-    invoke-virtual {p1}, Landroid/view/View;->getTranslationY()F
+    const/16 v3, 0x21
 
+    .line 9
     .line 10
+    if-ge v2, v3, :cond_4
+
     .line 11
     .line 12
-    move-result v0
+    const/16 v3, 0x20
 
     .line 13
-    invoke-static {v0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
     .line 14
+    if-lt v2, v3, :cond_3
+
     .line 15
     .line 16
-    move-result-object v0
+    sget-object v2, Landroid/os/Build$VERSION;->CODENAME:Ljava/lang/String;
 
     .line 17
-    invoke-virtual {p4, v0}, Ld22;->accept(Ljava/lang/Object;)V
-
     .line 18
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 19
     .line 20
-    sget-object v0, Lwy0;->IN_OUT_OFFSET_Y2:Landroid/util/Property;
-
     .line 21
-    .line 22
-    const/4 v1, 0x1
+    const-string v3, "REL"
 
+    .line 22
     .line 23
-    new-array v1, v1, [F
+    invoke-virtual {v3, v2}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     .line 24
     .line 25
-    const/4 v2, 0x0
-
     .line 26
-    const/4 v3, 0x0
+    move-result v3
 
     .line 27
-    aput v3, v1, v2
+    if-nez v3, :cond_3
 
     .line 28
     .line 29
-    invoke-static {p1, v0, v1}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+    sget-object v3, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
 
     .line 30
     .line 31
+    invoke-virtual {v2, v3}, Ljava/lang/String;->toUpperCase(Ljava/util/Locale;)Ljava/lang/String;
+
     .line 32
-    move-result-object v0
-
     .line 33
-    iget-wide v3, p0, Lsy0;->a:J
-
     .line 34
+    move-result-object v4
+
     .line 35
-    invoke-virtual {v0, v3, v4}, Landroid/animation/ObjectAnimator;->setDuration(J)Landroid/animation/ObjectAnimator;
+    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 36
     .line 37
     .line 38
-    sget-object p0, Lmo3;->d:Ld03;
+    const-string v5, "BAKLAVA"
 
     .line 39
     .line 40
-    invoke-virtual {v0, p0}, Landroid/animation/Animator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+    invoke-virtual {v4, v5}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     .line 41
     .line 42
     .line 43
-    new-instance p0, Lt5;
+    move-result v4
 
     .line 44
+    const/4 v6, 0x0
+
     .line 45
-    const/4 v1, 0x6
+    if-eqz v4, :cond_0
 
     .line 46
-    invoke-direct {p0, p2, p3, v2, v1}, Lt5;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZB)V
-
     .line 47
+    move-object v4, v1
+
     .line 48
+    goto :goto_0
+
     .line 49
-    invoke-virtual {v0, p0}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+    :cond_0
+    move-object v4, v6
 
     .line 50
+    :goto_0
+    const-string v7, "Tiramisu"
+
     .line 51
     .line 52
-    new-instance p0, Lsk;
+    invoke-virtual {v7, v3}, Ljava/lang/String;->toUpperCase(Ljava/util/Locale;)Ljava/lang/String;
 
     .line 53
     .line 54
-    const/4 p2, 0x5
-
     .line 55
-    invoke-direct {p0, p4, p1, p2}, Lsk;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    move-result-object v8
 
     .line 56
+    invoke-virtual {v8}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 57
     .line 58
-    invoke-virtual {v0, p0}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
-
     .line 59
+    invoke-virtual {v8, v5}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
     .line 60
     .line 61
-    invoke-virtual {v0}, Landroid/animation/ObjectAnimator;->start()V
-
     .line 62
+    move-result v5
+
     .line 63
+    if-nez v5, :cond_1
+
     .line 64
-    return-void
+    .line 65
+    move-object v1, v6
+
+    .line 66
+    :cond_1
+    if-eqz v4, :cond_2
+
+    .line 67
+    .line 68
+    if-eqz v1, :cond_4
+
+    .line 69
+    .line 70
+    invoke-virtual {v4}, Ljava/lang/Integer;->intValue()I
+
+    .line 71
+    .line 72
+    .line 73
+    move-result v2
+
+    .line 74
+    invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
+
+    .line 75
+    .line 76
+    .line 77
+    move-result v1
+
+    .line 78
+    if-lt v2, v1, :cond_3
+
+    .line 79
+    .line 80
+    goto :goto_1
+
+    .line 81
+    :cond_2
+    if-nez v1, :cond_3
+
+    .line 82
+    .line 83
+    invoke-virtual {v2, v3}, Ljava/lang/String;->toUpperCase(Ljava/util/Locale;)Ljava/lang/String;
+
+    .line 84
+    .line 85
+    .line 86
+    move-result-object v1
+
+    .line 87
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 88
+    .line 89
+    .line 90
+    invoke-virtual {v7, v3}, Ljava/lang/String;->toUpperCase(Ljava/util/Locale;)Ljava/lang/String;
+
+    .line 91
+    .line 92
+    .line 93
+    move-result-object v2
+
+    .line 94
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 95
+    .line 96
+    .line 97
+    invoke-virtual {v1, v2}, Ljava/lang/String;->compareTo(Ljava/lang/String;)I
+
+    .line 98
+    .line 99
+    .line 100
+    move-result v1
+
+    .line 101
+    if-gez v1, :cond_4
+
+    .line 102
+    .line 103
+    :cond_3
+    return v0
+
+    .line 104
+    :cond_4
+    :goto_1
+    const/4 v0, 0x1
+
+    .line 105
+    return v0
 .end method

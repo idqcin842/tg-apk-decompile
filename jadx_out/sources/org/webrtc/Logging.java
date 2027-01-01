@@ -4,9 +4,9 @@ import java.io.PrintWriter;
 import java.io.StringWriter;
 import java.util.logging.Level;
 import java.util.logging.Logger;
-import p000.ix5;
+import p000.kp5;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 public class Logging {
     private static final Logger fallbackLogger = createFallbackLogger();
@@ -14,9 +14,9 @@ public class Logging {
     private static Severity loggableSeverity;
     private static volatile boolean loggingEnabled;
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     /* renamed from: org.webrtc.Logging$1 */
-    static /* synthetic */ class C13631 {
+    static /* synthetic */ class C13581 {
         static final /* synthetic */ int[] $SwitchMap$org$webrtc$Logging$Severity;
 
         static {
@@ -37,7 +37,7 @@ public class Logging {
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     interface Natives {
         void enableLogThreads();
 
@@ -48,7 +48,7 @@ public class Logging {
         void log(int i, String str, String str2);
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public enum Severity {
         LS_VERBOSE,
         LS_INFO,
@@ -64,7 +64,7 @@ public class Logging {
     }
 
     /* renamed from: d */
-    public static void m20926d(String str, String str2) {
+    public static void m21928d(String str, String str2) {
         log(Severity.LS_INFO, str, str2);
     }
 
@@ -73,7 +73,7 @@ public class Logging {
     }
 
     /* renamed from: e */
-    public static void m20928e(String str, String str2, Throwable th) {
+    public static void m21930e(String str, String str2, Throwable th) {
         Severity severity = Severity.LS_ERROR;
         log(severity, str, str2);
         log(severity, str, th.toString());
@@ -116,7 +116,7 @@ public class Logging {
 
     public static void log(Severity severity, String str, String str2) {
         if (str == null || str2 == null) {
-            ix5.m12226k("Logging tag or message may not be null.");
+            kp5.m14729j("Logging tag or message may not be null.");
             return;
         }
         if (loggable != null) {
@@ -129,19 +129,19 @@ public class Logging {
                 LoggingJni.get().log(severity.ordinal(), str, str2);
                 return;
             }
-            int i = C13631.$SwitchMap$org$webrtc$Logging$Severity[severity.ordinal()];
+            int i = C13581.$SwitchMap$org$webrtc$Logging$Severity[severity.ordinal()];
             Level level = i != 1 ? i != 2 ? i != 3 ? Level.FINE : Level.INFO : Level.WARNING : Level.SEVERE;
             fallbackLogger.log(level, str + ": " + str2);
         }
     }
 
     /* renamed from: v */
-    public static void m20929v(String str, String str2) {
+    public static void m21931v(String str, String str2) {
         log(Severity.LS_VERBOSE, str, str2);
     }
 
     /* renamed from: w */
-    public static void m20931w(String str, String str2, Throwable th) {
+    public static void m21933w(String str, String str2, Throwable th) {
         Severity severity = Severity.LS_WARNING;
         log(severity, str, str2);
         log(severity, str, th.toString());
@@ -149,12 +149,12 @@ public class Logging {
     }
 
     /* renamed from: e */
-    public static void m20927e(String str, String str2) {
+    public static void m21929e(String str, String str2) {
         log(Severity.LS_ERROR, str, str2);
     }
 
     /* renamed from: w */
-    public static void m20930w(String str, String str2) {
+    public static void m21932w(String str, String str2) {
         log(Severity.LS_WARNING, str, str2);
     }
 }

@@ -1,226 +1,288 @@
 package p000;
 
-import android.app.Activity;
-import android.content.Context;
-import android.graphics.RectF;
-import android.util.SparseArray;
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+import android.animation.AnimatorSet;
 import android.view.View;
-import android.widget.FrameLayout;
-import java.util.ArrayList;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.p006ui.ProfileActivity;
-import org.telegram.tgnet.TLRPC;
+import android.view.ViewGroup;
+import android.widget.HorizontalScrollView;
+import org.telegram.p006ui.SecretMediaViewer;
+import org.telegram.p006ui.Stories.ProfileStoriesView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class in8 extends nfa {
+public final class in8 extends AnimatorListenerAdapter {
 
-    /* renamed from: C2 */
-    public boolean f30512C2;
+    /* renamed from: a */
+    public final /* synthetic */ byte f30883a;
 
-    /* renamed from: D2 */
-    public final /* synthetic */ ProfileActivity f30513D2;
+    /* renamed from: b */
+    public final /* synthetic */ Object f30884b;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public in8(ProfileActivity profileActivity, Context context, long j, ffa ffaVar, int i, ArrayList arrayList, TLRPC.ChatFull chatFull, TLRPC.UserFull userFull, int i2, int i3, ProfileActivity profileActivity2, ProfileActivity profileActivity3, uo8 uo8Var, pi0 pi0Var) {
-        super(context, j, ffaVar, i, arrayList, chatFull, userFull, i2, i3, profileActivity2, profileActivity3, 1, uo8Var, pi0Var);
-        this.f30513D2 = profileActivity;
+    public in8(dea deaVar, z59 z59Var) {
+        this.f30883a = (byte) 26;
+        this.f30884b = deaVar;
     }
 
-    @Override // p000.nfa
-    /* renamed from: N0 */
-    public final void mo2795N0(SparseArray sparseArray) {
-        ProfileActivity profileActivity = this.f30513D2;
-        if (profileActivity.f53903s1) {
-            int size = sparseArray.size();
-            int selectedTab = getSelectedTab();
-            char c = (nfa.m16341x0(selectedTab) || selectedTab == 8) ? (char) 0 : selectedTab == 9 ? (char) 1 : (char) 65535;
-            if (c >= 0) {
-                if (c == 0) {
-                    profileActivity.m20089P1(size);
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationCancel(Animator animator) {
+        switch (this.f30883a) {
+            case 27:
+                vfa vfaVar = (vfa) this.f30884b;
+                AnimatorSet animatorSet = vfaVar.f78802h;
+                if (animatorSet != null && animatorSet.equals(animator)) {
+                    vfaVar.f78802h = null;
+                    break;
                 }
-                profileActivity.f53563C5[c].m124c(size, true);
-            }
+                break;
+            default:
+                super.onAnimationCancel(animator);
+                break;
         }
     }
 
-    @Override // p000.nfa
-    /* renamed from: O0 */
-    public final void mo11893O0() {
-        FrameLayout frameLayout;
-        in8 in8Var;
-        ProfileActivity profileActivity = this.f30513D2;
-        if (!profileActivity.f53903s1 || (frameLayout = profileActivity.f53959z5[0]) == null || (in8Var = profileActivity.f53652O) == null) {
-            return;
-        }
-        ProfileActivity.m20049z3(frameLayout, 1.0f - in8Var.getBottomButtonStoriesVisibility());
-    }
-
-    @Override // p000.nfa
-    /* renamed from: S0 */
-    public final boolean mo11894S0(TLRPC.ChatParticipant chatParticipant, boolean z, View view) {
-        return this.f30513D2.mo1032g(chatParticipant, z, false, view);
-    }
-
-    @Override // p000.nfa
-    /* renamed from: S1 */
-    public final void mo11895S1(boolean z) {
-        int i;
-        int i2;
-        super.mo11895S1(z);
-        ProfileActivity profileActivity = this.f30513D2;
-        boolean z2 = profileActivity.f53910t1;
-        kca kcaVar = this.f45500b0;
-        if (z2 && !profileActivity.f53932w1 && this.f45454L0.m19216d(14)) {
-            if (!this.f30512C2 && (i2 = profileActivity.f53917u1) > 0 && kcaVar != null) {
-                this.f30512C2 = true;
-                kcaVar.f71324R = i2;
-                kcaVar.m26105e();
-            }
-            profileActivity.f53932w1 = true;
-            m16425j1(14);
-            return;
-        }
-        if (!profileActivity.f53910t1 || !profileActivity.f53932w1 || this.f30512C2 || (i = profileActivity.f53917u1) <= 0 || kcaVar == null) {
-            return;
-        }
-        this.f30512C2 = true;
-        kcaVar.f71324R = i;
-        kcaVar.m26105e();
-    }
-
-    @Override // p000.nfa
-    /* renamed from: U0 */
-    public final void mo11896U0() {
-        RectF rectF = ProfileActivity.f53542s7;
-        ProfileActivity profileActivity = this.f30513D2;
-        profileActivity.m20143h4(true);
-        in8 in8Var = profileActivity.f53652O;
-        boolean z = in8Var != null && in8Var.m16437r0();
-        if (profileActivity.f53643M6 != z) {
-            profileActivity.f53643M6 = z;
-            if (z) {
-                profileActivity.m20181u3(false);
-                AbstractC1097nl.m16739e3(new d26(profileActivity, (byte) 4));
-            }
-        }
-    }
-
-    @Override // p000.nfa
-    /* renamed from: V0 */
-    public final void mo2796V0(boolean z) {
-        int i;
-        ProfileActivity profileActivity = this.f30513D2;
-        Activity parentActivity = profileActivity.getParentActivity();
-        i = ((AbstractC1227e) profileActivity).classGuid;
-        AbstractC1097nl.m16588A2(parentActivity, i);
-        profileActivity.f53748a.mo1552G0();
-        profileActivity.f53740Z.setPivotY((profileActivity.f53732Y.getMeasuredHeight() / 2.0f) + profileActivity.f53732Y.getPivotY());
-        profileActivity.f53740Z.setPivotX(r0.getMeasuredWidth() / 2.0f);
-        AbstractC1097nl.m16694V3(profileActivity.f53740Z, !z, 0.95f, true, true);
-        profileActivity.m20176s4(false);
-    }
-
-    @Override // p000.nfa
-    /* renamed from: W0 */
-    public final void mo2797W0() {
-        this.f30513D2.mo1028W();
-    }
-
-    @Override // p000.nfa
-    /* renamed from: X0 */
-    public final void mo2798X0(float f) {
-        mo11893O0();
-        ProfileActivity profileActivity = this.f30513D2;
-        in8 in8Var = profileActivity.f53652O;
-        if (in8Var == null || !profileActivity.f53903s1) {
-            return;
-        }
-        if (profileActivity.f53959z5[0] != null) {
-            profileActivity.f53959z5[0].setTranslationX(in8Var.m16406c0(8, true));
-        }
-        if (profileActivity.f53959z5[1] != null) {
-            profileActivity.f53959z5[1].setTranslationX(profileActivity.f53652O.m16406c0(9, false));
-        }
-        profileActivity.m20089P1(profileActivity.f53792e7);
-        profileActivity.m20103T3();
-    }
-
-    @Override // p000.nfa
-    /* renamed from: g1 */
-    public final int mo11897g1(int i) {
-        RectF rectF = ProfileActivity.f53542s7;
-        return i;
-    }
-
-    @Override // p000.nfa
-    public final int getInitialTab() {
-        return 8;
-    }
-
-    @Override // p000.nfa
-    /* renamed from: k0 */
-    public final boolean mo2799k0() {
-        ProfileActivity profileActivity = this.f30513D2;
-        return profileActivity.f53820i1 == profileActivity.getUserConfig().m6219e() && !profileActivity.f53812h1;
-    }
-
-    @Override // android.view.ViewGroup, android.view.View
-    public final void onAttachedToWindow() {
-        super.onAttachedToWindow();
-        AbstractC1097nl.m16739e3(new hc8(this, (byte) 11));
-    }
-
-    /* JADX WARN: Code restructure failed: missing block: B:13:0x0031, code lost:
-    
-        if (p000.d97.m5125s1(r6).m5366m5() != false) goto L15;
-     */
-    /* JADX WARN: Removed duplicated region for block: B:16:0x003e  */
-    /* JADX WARN: Removed duplicated region for block: B:19:0x0049  */
-    /* JADX WARN: Removed duplicated region for block: B:23:0x0042  */
-    @Override // p000.nfa
-    /* renamed from: p1 */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final void mo2802p1(boolean z) {
-        int i;
-        super.mo2802p1(z);
-        ProfileActivity profileActivity = this.f30513D2;
-        if (profileActivity.f53903s1) {
-            if (z) {
-                m16447w1(null);
-            }
-            this.f45473R1 = z;
-            int selectedTab = getSelectedTab() - 8;
-            if (selectedTab >= 0) {
-                boolean z2 = true;
-                if (selectedTab <= 1) {
-                    FrameLayout frameLayout = profileActivity.f53959z5[selectedTab];
-                    if (!z) {
-                        if (selectedTab == 0) {
-                            i = ((AbstractC1227e) profileActivity).currentAccount;
-                        }
-                        frameLayout.setVisibility(0);
-                        frameLayout.animate().translationY(!z2 ? ProfileActivity.f53543t7 : 0.0f).alpha(z2 ? 0.0f : 1.0f).setDuration(320L).setInterpolator(d03.f10810h).setUpdateListener(new i56(this, (byte) 23)).withEndAction(new i18((byte) 3, (Object) frameLayout, z2)).start();
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        int i = 0;
+        switch (this.f30883a) {
+            case 0:
+                super.onAnimationEnd(animator);
+                jn8 jn8Var = (jn8) this.f30884b;
+                if (jn8Var.getParent() != null) {
+                    ((ViewGroup) jn8Var.getParent()).removeView(jn8Var);
+                    break;
+                }
+                break;
+            case 1:
+                u5f u5fVar = (u5f) this.f30884b;
+                if (!u5fVar.f59807a) {
+                    u5fVar.f74472c0.f88525w.f33582W = true;
+                    u5fVar.f74472c0.f88525w.invalidate();
+                    break;
+                }
+                break;
+            case 2:
+                ((op8) this.f30884b).f51488b.f55695h6 = null;
+                break;
+            case 3:
+                vq8 vq8Var = (vq8) this.f30884b;
+                if (!vq8Var.f79665I) {
+                    vq8Var.setVisibility(8);
+                    break;
+                }
+                break;
+            case 4:
+                eu8 eu8Var = (eu8) this.f30884b;
+                if (animator.equals(eu8Var.f16422d)) {
+                    eu8Var.f16422d = null;
+                    break;
+                }
+                break;
+            case 5:
+                ProfileStoriesView profileStoriesView = (ProfileStoriesView) this.f30884b;
+                lp8 lp8Var = profileStoriesView.f56055h;
+                profileStoriesView.f56029K = 1.0f;
+                lp8Var.f23514V = 1.0f;
+                lp8Var.invalidate();
+                profileStoriesView.invalidate();
+                break;
+            case 6:
+                ((fx8) this.f30884b).m7504b();
+                break;
+            case 7:
+                ((h29) this.f30884b).f25433h.setVisibility(8);
+                break;
+            case 8:
+                ((Runnable) this.f30884b).run();
+                break;
+            case 9:
+                ((f39) this.f30884b).f17146y.m11432c();
+                break;
+            case 10:
+                o59 o59Var = (o59) this.f30884b;
+                View view = o59Var.f49456e1;
+                if (view != null) {
+                    view.setVisibility(8);
+                }
+                if (o59Var.m18285h1()) {
+                    o59Var.invalidate();
+                    break;
+                }
+                break;
+            case 11:
+                mb9 mb9Var = (mb9) this.f30884b;
+                if (!mb9Var.f43086x) {
+                    mb9Var.f43085w.setVisibility(8);
+                    break;
+                }
+                break;
+            case 12:
+                super.onAnimationEnd(animator);
+                ((zh9) this.f30884b).f93447w = null;
+                break;
+            case 13:
+                sm9 sm9Var = (sm9) this.f30884b;
+                if (sm9Var.getParent() instanceof ViewGroup) {
+                    ((ViewGroup) sm9Var.getParent()).removeView(sm9Var);
+                    break;
+                }
+                break;
+            case 14:
+                nt9 nt9Var = (nt9) this.f30884b;
+                if (nt9Var.f48157s != null) {
+                    nt9Var.mo17966j();
+                    nt9Var.f48157s.invalidate();
+                    nt9Var.f48138e.invalidate();
+                    nt9Var.invalidate();
+                    nt9Var.f48157s = null;
+                    break;
+                }
+                break;
+            case 15:
+                ((st9) this.f30884b).f70429d = false;
+                break;
+            case 16:
+                ((bw9) this.f30884b).f6635S0.setVisibility(8);
+                break;
+            case 17:
+                ((nw9) this.f30884b).f48375d.f55916c0.f18042n0 = 1.0f;
+                break;
+            case 18:
+                SecretMediaViewer secretMediaViewer = ((nw9) this.f30884b).f48375d;
+                secretMediaViewer.f55916c0.setVisibility(4);
+                secretMediaViewer.f55916c0.f18042n0 = 1.0f;
+                break;
+            case 19:
+                f0a f0aVar = ((wy9) this.f30884b).f84268e;
+                f0aVar.f16826W0.f61503I = 0.0f;
+                f0aVar.f16826W0 = null;
+                f0aVar.f16867l0.invalidate();
+                break;
+            case 20:
+                mh5.m16638a();
+                f0a f0aVar2 = (f0a) this.f30884b;
+                dz9 dz9Var = f0aVar2.f16867l0;
+                dz9 dz9Var2 = f0aVar2.f16867l0;
+                dz9Var.setLayerType(0, null);
+                xy9 xy9Var = f0aVar2.f16863j0;
+                xy9Var.setLayerType(0, null);
+                f0aVar2.f16861i0.setLayerType(0, null);
+                f0aVar2.f16854f0.setLayerType(0, null);
+                y32 y32Var = f0aVar2.f16881r0;
+                if (y32Var != null) {
+                    y32Var.setLayerType(0, null);
+                }
+                View view2 = f0aVar2.f16878q0;
+                if (view2 != null) {
+                    view2.setLayerType(0, null);
+                }
+                xy9Var.m32545a();
+                f0aVar2.f16859h0.m32497m(false);
+                xm7.m32091e().m32101k(xm7.f86732l1, 512);
+                f0aVar2.f16841b2.m30257e();
+                AbstractC0361gm.m8909h3(new om7(xm7.m32091e(), (byte) 3));
+                f0aVar2.m6616f();
+                f0aVar2.m6612D(1.0f);
+                for (int i2 = 0; i2 < dz9Var2.getChildCount(); i2++) {
+                    View childAt = dz9Var2.getChildAt(i2);
+                    childAt.setScaleX(1.0f);
+                    childAt.setScaleY(1.0f);
+                }
+                while (true) {
+                    int childCount = f0aVar2.f16859h0.f70427b.getChildCount();
+                    xv3 xv3Var = f0aVar2.f16859h0;
+                    if (i >= childCount) {
+                        xv3Var.f70427b.invalidate();
+                        f0aVar2.f16874o0.invalidate();
+                        dz9Var2.invalidate();
+                        break;
+                    } else {
+                        View childAt2 = xv3Var.f70427b.getChildAt(i);
+                        childAt2.setScaleX(1.0f);
+                        childAt2.setScaleY(1.0f);
+                        i++;
                     }
-                    z2 = false;
-                    frameLayout.setVisibility(0);
-                    frameLayout.animate().translationY(!z2 ? ProfileActivity.f53543t7 : 0.0f).alpha(z2 ? 0.0f : 1.0f).setDuration(320L).setInterpolator(d03.f10810h).setUpdateListener(new i56(this, (byte) 23)).withEndAction(new i18((byte) 3, (Object) frameLayout, z2)).start();
                 }
-            }
+            case 21:
+                ((w1a) this.f30884b).f80472Q = null;
+                break;
+            case 22:
+                g2a g2aVar = (g2a) this.f30884b;
+                g2aVar.f19919x = null;
+                g2aVar.f19916r = 1.0f;
+                g2aVar.invalidate();
+                break;
+            case 23:
+                r6a r6aVar = (r6a) this.f30884b;
+                if (animator == r6aVar.f64881h) {
+                    r6aVar.f64881h = null;
+                    break;
+                }
+                break;
+            case 24:
+                ((hba) this.f30884b).f26424f = null;
+                break;
+            case 25:
+                cd8 cd8Var = (cd8) this.f30884b;
+                if (cd8Var.getParent() != null) {
+                    ((ViewGroup) cd8Var.getParent()).removeView(cd8Var);
+                    break;
+                }
+                break;
+            case 26:
+                dea deaVar = (dea) this.f30884b;
+                yh4 yh4Var = deaVar.f11957c;
+                yh4Var.setAlpha(1.0f);
+                z59.m33772w0(yh4Var);
+                deaVar.f11955a.removeView(yh4Var);
+                break;
+            case 27:
+                vfa vfaVar = (vfa) this.f30884b;
+                AnimatorSet animatorSet = vfaVar.f78802h;
+                if (animatorSet != null && animatorSet.equals(animator)) {
+                    vfaVar.f78802h = null;
+                    break;
+                }
+                break;
+            case 28:
+                xfa xfaVar = (xfa) this.f30884b;
+                xfaVar.f85862n.f25252P0 = true;
+                xfaVar.invalidate();
+                break;
+            default:
+                tia tiaVar = (tia) this.f30884b;
+                if (tiaVar.f72370f == animator) {
+                    tiaVar.f72370f = null;
+                    break;
+                }
+                break;
         }
     }
 
-    @Override // p000.nfa
-    /* renamed from: v0 */
-    public final boolean mo11898v0() {
-        return this.f30513D2.f53903s1;
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationStart(Animator animator) {
+        byte b = this.f30883a;
+        Object obj = this.f30884b;
+        switch (b) {
+            case 3:
+                ((vq8) obj).setVisibility(0);
+                break;
+            case 15:
+                st9 st9Var = (st9) obj;
+                st9Var.f70429d = true;
+                if (st9Var.getParent() instanceof HorizontalScrollView) {
+                    ((HorizontalScrollView) st9Var.getParent()).requestDisallowInterceptTouchEvent(false);
+                    break;
+                }
+                break;
+            default:
+                super.onAnimationStart(animator);
+                break;
+        }
     }
 
-    @Override // p000.nfa
-    /* renamed from: w0 */
-    public final boolean mo2804w0() {
-        return this.f30513D2.f53903s1;
+    public /* synthetic */ in8(Object obj, byte b) {
+        this.f30883a = b;
+        this.f30884b = obj;
     }
 }

@@ -1,152 +1,171 @@
 package p000;
 
 import android.app.Activity;
-import java.util.ArrayList;
-import org.telegram.tgnet.ConnectionsManager;
+import android.graphics.Typeface;
+import org.telegram.messenger.ImageReceiver;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.ActionBar.C1220a;
+import org.telegram.p006ui.PhotoViewer;
 import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public abstract class ag3 extends p5c {
+public final class ag3 implements um5 {
 
-    /* renamed from: Q */
-    public final int f1803Q;
+    /* renamed from: a */
+    public final /* synthetic */ pg3 f1534a;
 
-    /* renamed from: R */
-    public final int f1804R;
+    public ag3(pg3 pg3Var) {
+        this.f1534a = pg3Var;
+    }
 
-    /* renamed from: S */
-    public final ArrayList f1805S;
+    @Override // p000.um5
+    /* renamed from: C */
+    public final boolean mo764C() {
+        return true;
+    }
 
-    /* renamed from: T */
-    public final ArrayList f1806T;
+    @Override // p000.um5
+    /* renamed from: N */
+    public final void mo765N(float f) {
+        j01 j01Var = this.f1534a.f59201n4;
+        if (j01Var != null) {
+            ((a01) j01Var.f32716e).setProgress(f * 0.9f);
+        }
+    }
 
-    /* renamed from: U */
-    public final ArrayList f1807U;
-
+    @Override // p000.um5
     /* renamed from: V */
-    public final ArrayList f1808V;
-
-    /* renamed from: W */
-    public boolean f1809W;
-
-    /* renamed from: X */
-    public boolean f1810X;
-
-    /* renamed from: Y */
-    public final ArrayList f1811Y;
-
-    /* renamed from: Z */
-    public boolean f1812Z;
-
-    /* renamed from: a0 */
-    public boolean f1813a0;
-
-    /* renamed from: b0 */
-    public boolean f1814b0;
-
-    /* renamed from: c0 */
-    public int f1815c0;
-
-    /* renamed from: d0 */
-    public int f1816d0;
-
-    /* renamed from: e0 */
-    public String f1817e0;
-
-    /* renamed from: f0 */
-    public final mc3 f1818f0;
-
-    public ag3(h49 h49Var, Activity activity, int i, int i2) {
-        super(h49Var, activity, i, 0, false, null, null);
-        this.f1805S = new ArrayList();
-        this.f1806T = new ArrayList();
-        this.f1807U = new ArrayList();
-        this.f1808V = new ArrayList();
-        this.f1811Y = new ArrayList();
-        wu9 wu9Var = (wu9) this;
-        this.f1818f0 = new mc3(wu9Var, (byte) 10);
-        this.f56202w = new v52(wu9Var, (byte) 20);
-        this.f1803Q = i;
-        this.f1804R = i2;
-        mo21494O(false);
+    public final void mo766V(boolean z, boolean z2) {
+        s7e s7eVar;
+        s7e s7eVar2;
+        pg3 pg3Var = this.f1534a;
+        j01 j01Var = pg3Var.f59201n4;
+        if (j01Var != null) {
+            j01Var.m12822b();
+            pg3Var.f59201n4 = null;
+        }
+        Activity parentActivity = pg3Var.getParentActivity();
+        s7eVar = ((AbstractC1224e) pg3Var).resourceProvider;
+        a01 a01Var = new a01(parentActivity, s7eVar);
+        zz0 zz0Var = new zz0(a01Var, parentActivity);
+        a01Var.f8b = zz0Var;
+        zz0Var.setWillNotDraw(false);
+        a01Var.addView(zz0Var, zch.m33993i(32.0f, 32.0f, 8388627, 12.0f, 8.0f, 12.0f, 8.0f));
+        mc0 mc0Var = new mc0(parentActivity);
+        a01Var.f9c = mc0Var;
+        mc0Var.setRoundRadius(AbstractC0361gm.m8796M(14.0f));
+        zz0Var.addView(mc0Var, zch.m33989e(28, 28, 17));
+        C1137oo c1137oo = new C1137oo(parentActivity, false, false, false);
+        a01Var.f10d = c1137oo;
+        c1137oo.setTypeface(Typeface.SANS_SERIF);
+        c1137oo.setTextSize(AbstractC0361gm.m8796M(15.0f));
+        c1137oo.setPadding(0, AbstractC0361gm.m8796M(8.0f), 0, AbstractC0361gm.m8796M(8.0f));
+        a01Var.addView(c1137oo, zch.m33993i(-2.0f, 18.0f, 8388627, 56.0f, 0.0f, 8.0f, 0.0f));
+        a01Var.setTextColor(a01Var.getThemedColor(w7e.f81933qj));
+        a01Var.setBackground(a01Var.getThemedColor(w7e.f81885oj));
+        if (z) {
+            mc0Var.setImageBitmap(pg3Var.f59185k4.f79421r);
+        } else {
+            mc0Var.setImageBitmap(PhotoViewer.m20669s0().f54719E4.m18923m());
+        }
+        Activity parentActivity2 = pg3Var.getParentActivity();
+        s7eVar2 = ((AbstractC1224e) pg3Var).resourceProvider;
+        h01 h01Var = new h01(s7eVar2, parentActivity2, true);
+        h01Var.m9535e(x96.m31732M0(2131742942, null));
+        h01Var.f24988b = new m93(this, (byte) 10);
+        a01Var.setButton(h01Var);
+        a01Var.getButton().setVisibility(8);
+        c1137oo.m18762c(x96.m31732M0(z2 ? 2131742071 : 2131742073, null), true, true);
+        j01 m24307b = q01.m24279b0(pg3Var).m24307b(a01Var, -1);
+        pg3Var.f59201n4 = m24307b;
+        m24307b.f32730s = false;
+        m24307b.m12824i(false);
+        j01 j01Var2 = pg3Var.f59201n4;
+        j01Var2.f32731t = true;
+        j01Var2.mo11281j();
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:13:0x0079  */
-    /* JADX WARN: Removed duplicated region for block: B:16:0x0083  */
-    /* JADX WARN: Removed duplicated region for block: B:19:? A[RETURN, SYNTHETIC] */
-    /* JADX WARN: Removed duplicated region for block: B:20:0x007c  */
-    /* renamed from: W */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final void m867W(boolean z) {
-        this.f1812Z = true;
-        int i = this.f1816d0 + 1;
-        this.f1816d0 = i;
-        TLRPC.TL_messages_searchGlobal tL_messages_searchGlobal = new TLRPC.TL_messages_searchGlobal();
-        tL_messages_searchGlobal.broadcasts_only = true;
-        int i2 = this.f1804R;
-        if (i2 != 0) {
-            tL_messages_searchGlobal.flags |= 1;
-            tL_messages_searchGlobal.folder_id = i2;
+    @Override // p000.um5
+    /* renamed from: c */
+    public final boolean mo768c() {
+        return true;
+    }
+
+    @Override // p000.um5
+    public final qc8 getCloseIntoObject() {
+        pg3 pg3Var = this.f1534a;
+        j01 j01Var = pg3Var.f59201n4;
+        if (j01Var == null) {
+            return null;
         }
-        tL_messages_searchGlobal.f50388q = this.f1817e0;
-        tL_messages_searchGlobal.limit = 25;
-        tL_messages_searchGlobal.filter = new TLRPC.TL_inputMessagesFilterEmpty();
-        int i3 = this.f1803Q;
-        if (z) {
-            ArrayList arrayList = this.f1805S;
-            if (!arrayList.isEmpty()) {
-                w07 w07Var = (w07) AbstractC1442pw.m22206i(1, arrayList);
-                tL_messages_searchGlobal.offset_rate = this.f1815c0;
-                tL_messages_searchGlobal.offset_id = w07Var.m29052f1();
-                if (w07Var.f78764k.peer_id == null) {
-                    tL_messages_searchGlobal.offset_peer = new TLRPC.TL_inputPeerEmpty();
+        a01 a01Var = (a01) j01Var.f32716e;
+        qc8 qc8Var = new qc8();
+        int[] iArr = new int[2];
+        mc0 mc0Var = a01Var.f9c;
+        mc0 mc0Var2 = a01Var.f9c;
+        mc0Var.getLocationInWindow(iArr);
+        qc8Var.f62590b = iArr[0];
+        qc8Var.f62591c = iArr[1];
+        qc8Var.f62592d = pg3Var.fragmentView;
+        ImageReceiver imageReceiver = mc0Var2.getImageReceiver();
+        qc8Var.f62589a = imageReceiver;
+        qc8Var.f62593e = imageReceiver.m18927o();
+        qc8Var.f62597i = 0;
+        qc8Var.f62596h = qc8Var.f62589a.f51773a1;
+        qc8Var.f62599k = mc0Var2.getScaleX();
+        return qc8Var;
+    }
+
+    @Override // p000.um5
+    public final String getInitialSearchString() {
+        return null;
+    }
+
+    @Override // p000.um5
+    /* renamed from: p */
+    public final void mo769p(final gsb gsbVar, final gsb gsbVar2, final double d, final String str, final TLRPC.PhotoSize photoSize, final TLRPC.PhotoSize photoSize2, final boolean z, final TLRPC.VideoSize videoSize) {
+        AbstractC0361gm.m8909h3(new Runnable() { // from class: zf3
+            @Override // java.lang.Runnable
+            public final void run() {
+                C1220a c1220a;
+                ag3 ag3Var = ag3.this;
+                pg3 pg3Var = ag3Var.f1534a;
+                gsb gsbVar3 = gsbVar;
+                gsb gsbVar4 = gsbVar2;
+                TLRPC.VideoSize videoSize2 = videoSize;
+                if (gsbVar3 == null && gsbVar4 == null && videoSize2 == null) {
+                    pg3Var.f59190l4 = photoSize2.location;
+                    pg3Var.f59195m4 = photoSize.location;
                 } else {
-                    tL_messages_searchGlobal.offset_peer = d97.m5125s1(i3).m5362m1(w07Var.f78764k.peer_id);
+                    if (pg3Var.f59190l4 == null) {
+                        return;
+                    }
+                    yxd yxdVar = new yxd();
+                    if (gsbVar3 != null) {
+                        yxdVar.file = gsbVar3;
+                        yxdVar.flags |= 1;
+                    }
+                    if (gsbVar4 != null) {
+                        yxdVar.video = gsbVar4;
+                        int i = yxdVar.flags;
+                        yxdVar.video_start_ts = d;
+                        yxdVar.flags = i | 6;
+                    }
+                    if (videoSize2 != null) {
+                        yxdVar.video_emoji_markup = videoSize2;
+                        yxdVar.flags |= 16;
+                    }
+                    pg3Var.getConnectionsManager().sendRequest(yxdVar, new ig1(ag3Var, str, z, (byte) 2));
                 }
-                AbstractC1097nl.m16744f3(new kp1(this, i, tL_messages_searchGlobal, z, (byte) 4), !z ? 800L : 0L);
-                if (z) {
-                    this.f1813a0 = true;
-                    TLRPC.TL_contacts_search tL_contacts_search = new TLRPC.TL_contacts_search();
-                    tL_contacts_search.limit = 20;
-                    tL_contacts_search.broadcasts = true;
-                    tL_contacts_search.f50315q = this.f1817e0;
-                    ConnectionsManager.getInstance(i3).sendRequestTyped(tL_contacts_search, new ExecutorC1125oc((byte) 0), new bc2(this, tL_contacts_search, (byte) 12));
-                    return;
-                }
-                return;
+                c1220a = ((AbstractC1224e) pg3Var).actionBar;
+                c1220a.m19768y().requestLayout();
             }
-        }
-        tL_messages_searchGlobal.offset_rate = 0;
-        tL_messages_searchGlobal.offset_id = 0;
-        tL_messages_searchGlobal.offset_peer = new TLRPC.TL_inputPeerEmpty();
-        AbstractC1097nl.m16744f3(new kp1(this, i, tL_messages_searchGlobal, z, (byte) 4), !z ? 800L : 0L);
-        if (z) {
-        }
+        });
     }
 
-    /* renamed from: X */
-    public final void m868X() {
-        ArrayList arrayList = new ArrayList();
-        int i = this.f1803Q;
-        ArrayList arrayList2 = d97.m5125s1(i).f12041y;
-        int size = arrayList2.size();
-        int i2 = 0;
-        while (i2 < size) {
-            Object obj = arrayList2.get(i2);
-            i2++;
-            TLRPC.Chat m5212M0 = d97.m5125s1(i).m5212M0(Long.valueOf(-((TLRPC.Dialog) obj).f50266id));
-            if (m5212M0 != null && ha2.m10349V(m5212M0) && ha2.m10393t0(m5212M0) && !ha2.m10389r0(m5212M0)) {
-                arrayList.add(m5212M0);
-                if (arrayList.size() >= 100) {
-                    break;
-                }
-            }
-        }
-        ArrayList arrayList3 = this.f1811Y;
-        arrayList3.clear();
-        arrayList3.addAll(arrayList);
+    @Override // p000.um5
+    /* renamed from: b0 */
+    public final void mo767b0() {
     }
 }

@@ -1,44 +1,26 @@
 package p000;
 
-import android.content.Intent;
-import android.net.Uri;
-import android.view.View;
-import java.io.Serializable;
-import org.telegram.messenger.AbstractApplicationC1159a;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class llc implements InterfaceC1423pd, t8c, u8c {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class llc extends rhc {
+    public o7c phone_call;
 
-    /* renamed from: a */
-    public final /* synthetic */ cnc f39741a;
-
-    public /* synthetic */ llc(cnc cncVar) {
-        this.f39741a = cncVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updatePhoneCall";
     }
 
-    @Override // p000.u8c
-    /* renamed from: d */
-    public final Boolean mo4207d(g4c g4cVar, View view, Integer num, Float f, Float f2) {
-        return Boolean.valueOf(this.f39741a.mo393c0(g4cVar, view));
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.phone_call = o7c.m18384a(inputSerializedData, inputSerializedData.readInt32(z), z);
     }
 
-    @Override // p000.t8c
-    /* renamed from: k */
-    public final void mo1175k(Object obj, Object obj2, Number number, Serializable serializable, Serializable serializable2) {
-        this.f39741a.mo392b0((g4c) obj, (View) obj2);
-    }
-
-    @Override // p000.InterfaceC1423pd
-    /* renamed from: p */
-    public final void mo879p(DialogC1536sd dialogC1536sd, int i) {
-        cnc cncVar = this.f39741a;
-        try {
-            Intent intent = new Intent("android.settings.APPLICATION_DETAILS_SETTINGS");
-            intent.setData(Uri.parse("package:" + AbstractApplicationC1159a.f50188b.getPackageName()));
-            cncVar.getParentActivity().startActivity(intent);
-        } catch (Exception e) {
-            f84.m7252g(e);
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1425052898);
+        this.phone_call.serializeToStream(outputSerializedData);
     }
 }

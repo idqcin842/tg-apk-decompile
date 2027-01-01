@@ -1,82 +1,55 @@
 package p000;
 
-import android.graphics.Bitmap;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.Path;
-import android.graphics.RectF;
-import java.io.Serializable;
-import org.telegram.messenger.Utilities;
+import org.telegram.messenger.MediaController;
 import org.telegram.tgnet.ConnectionsManager;
+import p003j$.util.concurrent.ConcurrentHashMap;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final /* synthetic */ class sq2 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f67334a;
+    public final /* synthetic */ byte f70256a;
 
     /* renamed from: b */
-    public final /* synthetic */ int f67335b;
+    public final /* synthetic */ int f70257b;
 
     /* renamed from: c */
-    public final /* synthetic */ int f67336c;
+    public final /* synthetic */ int f70258c;
 
-    /* renamed from: d */
-    public final /* synthetic */ int f67337d;
-
-    /* renamed from: e */
-    public final /* synthetic */ Serializable f67338e;
-
-    /* renamed from: f */
-    public final /* synthetic */ Object f67339f;
-
-    public /* synthetic */ sq2(int i, int i2, int i3, Serializable serializable, Object obj, byte b) {
-        this.f67334a = b;
-        this.f67335b = i;
-        this.f67336c = i2;
-        this.f67337d = i3;
-        this.f67338e = serializable;
-        this.f67339f = obj;
+    public /* synthetic */ sq2(int i, int i2, byte b) {
+        this.f70256a = b;
+        this.f70257b = i;
+        this.f70258c = i2;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        byte b = this.f67334a;
-        Object obj = this.f67339f;
-        Object obj2 = this.f67338e;
-        int i = this.f67337d;
-        int i2 = this.f67336c;
-        int i3 = this.f67335b;
+        byte b = this.f70256a;
+        int i = this.f70258c;
+        int i2 = this.f70257b;
         switch (b) {
             case 0:
-                ConnectionsManager.lambda$onCaptchaCheck$28(i3, i2, i, (String) obj2, (String) obj);
+                ConnectionsManager.lambda$onRequestNewServerIpAndPort$17(i2, i);
+                break;
+            case 1:
+                ConnectionsManager.lambda$onConnectionStateChanged$14(i2, i);
+                break;
+            case 2:
+                ConnectionsManager.getInstance(i2).cancelRequest(i, true);
+                break;
+            case 3:
+                ConnectionsManager.getInstance(i2).cancelRequest(i, true);
+                break;
+            case 4:
+                ConnectionsManager.getInstance(i2).cancelRequest(i, true);
+                break;
+            case 5:
+                ConcurrentHashMap concurrentHashMap = MediaController.f51845N1;
+                xm7.m32092f(i2).m32101k(xm7.f86745n2, Integer.valueOf(i));
                 break;
             default:
-                Bitmap[] bitmapArr = (Bitmap[]) obj2;
-                v8c v8cVar = (v8c) obj;
-                Bitmap createBitmap = Bitmap.createBitmap(i3, i2, Bitmap.Config.ARGB_8888);
-                Canvas canvas = new Canvas(createBitmap);
-                Path path = new Path();
-                RectF rectF = new RectF();
-                rectF.set(0.0f, 0.0f, createBitmap.getWidth(), createBitmap.getHeight());
-                float f = i;
-                path.addRoundRect(rectF, f, f, Path.Direction.CW);
-                canvas.clipPath(path);
-                for (int i4 = 0; i4 < bitmapArr.length; i4++) {
-                    if (bitmapArr[i4] != null) {
-                        canvas.save();
-                        canvas.translate(createBitmap.getWidth() / 2.0f, createBitmap.getHeight() / 2.0f);
-                        float max = Math.max(createBitmap.getWidth() / bitmapArr[i4].getWidth(), createBitmap.getHeight() / bitmapArr[i4].getHeight());
-                        canvas.scale(max, max);
-                        canvas.translate((-bitmapArr[i4].getWidth()) / 2.0f, (-bitmapArr[i4].getHeight()) / 2.0f);
-                        canvas.drawBitmap(bitmapArr[i4], 0.0f, 0.0f, (Paint) null);
-                        canvas.restore();
-                        AbstractC1097nl.m16838y2(bitmapArr[i4]);
-                    }
-                }
-                Utilities.stackBlurBitmap(createBitmap, 1);
-                AbstractC1097nl.m16739e3(new zg8(v8cVar, createBitmap, (byte) 2));
+                ConnectionsManager.getInstance(i2).cancelRequest(i, true);
                 break;
         }
     }

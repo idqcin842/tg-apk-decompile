@@ -1,9 +1,9 @@
 package com.google.android.recaptcha.internal;
 
-import p000.ix5;
-import p000.zk7;
+import p000.kp5;
+import p000.xm7;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class zzyt extends zzsn implements zztt {
     private static final zzyt zzb;
@@ -30,7 +30,7 @@ public final class zzyt extends zzsn implements zztt {
         if (i != 1) {
             zzytVar.zzh = i - 2;
         } else {
-            ix5.m12226k("Can't get the number of an unknown enum value.");
+            kp5.m14729j("Can't get the number of an unknown enum value.");
         }
     }
 
@@ -38,7 +38,7 @@ public final class zzyt extends zzsn implements zztt {
         if (i != 1) {
             zzytVar.zzf = i - 2;
         } else {
-            ix5.m12226k("Can't get the number of an unknown enum value.");
+            kp5.m14729j("Can't get the number of an unknown enum value.");
         }
     }
 
@@ -176,7 +176,7 @@ public final class zzyt extends zzsn implements zztt {
             case 29:
                 i = 31;
                 break;
-            case zk7.f90616R /* 30 */:
+            case xm7.f86596R /* 30 */:
                 i = 32;
                 break;
             case 31:
@@ -239,25 +239,25 @@ public final class zzyt extends zzsn implements zztt {
             case 50:
                 i = 52;
                 break;
-            case zk7.f90753m0 /* 51 */:
+            case xm7.f86737m0 /* 51 */:
                 i = 53;
                 break;
-            case zk7.f90759n0 /* 52 */:
+            case xm7.f86743n0 /* 52 */:
                 i = 54;
                 break;
-            case zk7.f90765o0 /* 53 */:
+            case xm7.f86749o0 /* 53 */:
                 i = 55;
                 break;
-            case zk7.f90771p0 /* 54 */:
+            case xm7.f86755p0 /* 54 */:
                 i = 56;
                 break;
-            case zk7.f90778q0 /* 55 */:
+            case xm7.f86762q0 /* 55 */:
                 i = 57;
                 break;
             case 56:
                 i = 58;
                 break;
-            case zk7.f90792s0 /* 57 */:
+            case xm7.f86776s0 /* 57 */:
                 i = 59;
                 break;
             default:

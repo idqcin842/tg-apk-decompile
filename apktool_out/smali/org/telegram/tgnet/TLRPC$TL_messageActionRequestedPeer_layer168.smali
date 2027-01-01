@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_messageActionRequestedPeer_layer168;
-.super Lorg/telegram/tgnet/TLRPC$TL_messageActionRequestedPeer;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lk2c;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -19,7 +19,7 @@
 
 
 # instance fields
-.field public peer:Lorg/telegram/tgnet/TLRPC$Peer;
+.field public peer:Lu6c;
 
 
 # direct methods
@@ -27,7 +27,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_messageActionRequestedPeer;-><init>()V
+    invoke-direct {p0}, Lk2c;-><init>()V
 
     .line 2
     .line 3
@@ -49,7 +49,7 @@
     move-result v0
 
     .line 5
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionRequestedPeer;->button_id:I
+    iput v0, p0, Lk2c;->button_id:I
 
     .line 6
     .line 7
@@ -61,7 +61,7 @@
     move-result v0
 
     .line 11
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$Peer;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$Peer;
+    invoke-static {p1, v0, p2}, Lu6c;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lu6c;
 
     .line 12
     .line 13
@@ -69,7 +69,7 @@
     move-result-object p1
 
     .line 15
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionRequestedPeer_layer168;->peer:Lorg/telegram/tgnet/TLRPC$Peer;
+    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionRequestedPeer_layer168;->peer:Lu6c;
 
     .line 16
     .line 17
@@ -81,7 +81,7 @@
 
     .line 20
     :cond_0
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionRequestedPeer;->peers:Ljava/util/ArrayList;
+    iget-object p0, p0, Lk2c;->peers:Ljava/util/ArrayList;
 
     .line 21
     .line 22
@@ -107,7 +107,7 @@
     .line 5
     .line 6
     .line 7
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionRequestedPeer;->button_id:I
+    iget v0, p0, Lk2c;->button_id:I
 
     .line 8
     .line 9
@@ -116,7 +116,7 @@
     .line 10
     .line 11
     .line 12
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionRequestedPeer_layer168;->peer:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionRequestedPeer_layer168;->peer:Lu6c;
 
     .line 13
     .line 14

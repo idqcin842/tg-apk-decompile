@@ -1,34 +1,63 @@
 package p000;
 
-import android.util.Pair;
-import java.lang.reflect.Array;
-import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLEnum;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLParseException;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class web extends ArrayList {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public enum web implements TLEnum {
+    baseThemeArctic(1527845466),
+    baseThemeClassic(-1012849566),
+    baseThemeDay(-69724536),
+    baseThemeNight(-1212997976),
+    baseThemeTinted(1834973166);
 
-    /* renamed from: a */
-    public final Class f80374a;
+    private final int constructor;
 
-    /* renamed from: b */
-    public final Class f80375b;
-
-    public web(Class cls, Class cls2) {
-        this.f80374a = cls;
-        this.f80375b = cls2;
+    web(int i) {
+        this.constructor = i;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    /* renamed from: h */
-    public final efb m29492h() {
-        int size = size();
-        Object[] objArr = (Object[]) Array.newInstance((Class<?>) this.f80374a, size);
-        Object[] objArr2 = (Object[]) Array.newInstance((Class<?>) this.f80375b, size);
-        for (int i = 0; i < size; i++) {
-            objArr[i] = ((Pair) get(i)).first;
-            objArr2[i] = ((Pair) get(i)).second;
+    /* renamed from: a */
+    public static web m31021a(InputSerializedData inputSerializedData, int i, boolean z) {
+        web webVar;
+        switch (i) {
+            case -1212997976:
+                webVar = baseThemeNight;
+                break;
+            case -1012849566:
+                webVar = baseThemeClassic;
+                break;
+            case -69724536:
+                webVar = baseThemeDay;
+                break;
+            case 1527845466:
+                webVar = baseThemeArctic;
+                break;
+            case 1834973166:
+                webVar = baseThemeTinted;
+                break;
+            default:
+                webVar = null;
+                break;
         }
-        return new efb(objArr, objArr2);
+        if (webVar == null) {
+            TLParseException.doThrowOrLog(inputSerializedData, "BaseTheme", i, z);
+        }
+        return webVar;
+    }
+
+    @Override // org.telegram.tgnet.TLEnum
+    /* renamed from: is */
+    public final /* synthetic */ boolean mo2051is(TLObject tLObject) {
+        return lbb.m15359d(this, tLObject);
+    }
+
+    @Override // org.telegram.tgnet.TLEnum
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(this.constructor);
     }
 }

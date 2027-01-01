@@ -1,30 +1,40 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.animation.ValueAnimator;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class f26 implements Runnable {
+public final /* synthetic */ class f26 implements ValueAnimator.AnimatorUpdateListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f17174a;
+    public final /* synthetic */ byte f17027a;
 
     /* renamed from: b */
-    public final /* synthetic */ j26 f17175b;
+    public final /* synthetic */ i26 f17028b;
 
-    public /* synthetic */ f26(j26 j26Var, byte b) {
-        this.f17174a = b;
-        this.f17175b = j26Var;
+    /* renamed from: c */
+    public final /* synthetic */ h26 f17029c;
+
+    public /* synthetic */ f26(i26 i26Var, h26 h26Var, byte b) {
+        this.f17027a = b;
+        this.f17028b = i26Var;
+        this.f17029c = h26Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f17174a;
-        j26 j26Var = this.f17175b;
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+        byte b = this.f17027a;
+        h26 h26Var = this.f17029c;
+        i26 i26Var = this.f17028b;
         switch (b) {
             case 0:
-                j26Var.m12942b();
+                h26Var.f25179c = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                i26Var.invalidate();
                 break;
             default:
-                j26Var.m12943c();
+                i26Var.getClass();
+                h26Var.f25179c = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                i26Var.invalidate();
                 break;
         }
     }

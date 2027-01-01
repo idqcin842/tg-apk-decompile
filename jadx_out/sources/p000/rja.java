@@ -1,45 +1,51 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class rja implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class rja {
+
+    /* renamed from: c */
+    public static final rja f66602c = new rja(-1, -1);
 
     /* renamed from: a */
-    public final /* synthetic */ byte f63415a;
+    public final int f66603a;
 
     /* renamed from: b */
-    public final /* synthetic */ tja f63416b;
+    public final int f66604b;
 
-    public /* synthetic */ rja(tja tjaVar, byte b) {
-        this.f63415a = b;
-        this.f63416b = tjaVar;
+    static {
+        new rja(0, 0);
+        String str = jwe.f35409a;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f63415a;
-        tja tjaVar = this.f63416b;
-        switch (b) {
-            case 0:
-                tjaVar.f25423W0 = false;
-                if (!tjaVar.f25426Z0 && tjaVar.f25424X0) {
-                    tjaVar.mo9987y(true);
-                    break;
-                }
-                break;
-            case 1:
-                tjaVar.f25423W0 = false;
-                break;
-            case 2:
-                tjaVar.f25426Z0 = false;
-                if (!tjaVar.f25423W0 && tjaVar.f25424X0) {
-                    tjaVar.mo9987y(true);
-                    break;
-                }
-                break;
-            default:
-                tjaVar.f25426Z0 = false;
-                break;
+    public rja(int i, int i2) {
+        fhh.m7046f((i == -1 || i >= 0) && (i2 == -1 || i2 >= 0));
+        this.f66603a = i;
+        this.f66604b = i2;
+    }
+
+    public final boolean equals(Object obj) {
+        if (obj == null) {
+            return false;
         }
+        if (this == obj) {
+            return true;
+        }
+        if (obj instanceof rja) {
+            rja rjaVar = (rja) obj;
+            if (this.f66603a == rjaVar.f66603a && this.f66604b == rjaVar.f66604b) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public final int hashCode() {
+        int i = this.f66603a;
+        return this.f66604b ^ ((i << 16) | (i >>> 16));
+    }
+
+    public final String toString() {
+        return this.f66603a + "x" + this.f66604b;
     }
 }

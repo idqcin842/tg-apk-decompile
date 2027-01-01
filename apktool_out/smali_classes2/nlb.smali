@@ -1,137 +1,117 @@
-.class public final synthetic Lnlb;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lv8c;
+.class public final Lnlb;
+.super Lllb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public gift:Lorg/telegram/tgnet/tl/TL_stars$StarGift;
 
-.field public final synthetic b:Lwmb;
-
-
-# direct methods
-.method public synthetic constructor <init>(Lwmb;B)V
-    .locals 0
-
-    .line 1
-    iput-byte p2, p0, Lnlb;->a:B
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lnlb;->b:Lwmb;
-
-    .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
+.field public theme_settings:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Lahc;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # virtual methods
-.method public final a(Ljava/lang/Object;)V
-    .locals 1
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    iget-byte v0, p0, Lnlb;->a:B
+    const-string p0, "chatThemeUniqueGift"
 
     .line 2
     .line 3
-    iget-object p0, p0, Lnlb;->b:Lwmb;
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 2
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 2
+    .line 3
     .line 4
+    move-result v0
+
     .line 5
-    packed-switch v0, :pswitch_data_0
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/tl/TL_stars$StarGift;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/tl/TL_stars$StarGift;
 
     .line 6
     .line 7
     .line 8
-    check-cast p1, Lxd1;
+    move-result-object v0
 
     .line 9
-    .line 10
-    invoke-virtual {p0, p1}, Lwmb;->Y0(Lxd1;)V
+    iput-object v0, p0, Lnlb;->gift:Lorg/telegram/tgnet/tl/TL_stars$StarGift;
 
+    .line 10
     .line 11
+    new-instance v0, Lr1e;
+
     .line 12
     .line 13
-    return-void
+    const/16 v1, 0xa
 
     .line 14
-    :pswitch_0
-    check-cast p1, Lorg/telegram/tgnet/tl/TL_stories$TL_premium_boostsStatus;
+    .line 15
+    invoke-direct {v0, v1}, Lr1e;-><init>(B)V
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object p1
+
+    .line 22
+    iput-object p1, p0, Lnlb;->theme_settings:Ljava/util/ArrayList;
+
+    .line 23
+    .line 24
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, 0x3458f9c8
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object v0, p0, Lnlb;->gift:Lorg/telegram/tgnet/tl/TL_stars$StarGift;
+
+    .line 8
+    .line 9
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 10
+    .line 11
+    .line 12
+    iget-object p0, p0, Lnlb;->theme_settings:Ljava/util/ArrayList;
+
+    .line 13
+    .line 14
+    invoke-static {p1, p0}, Lorg/telegram/tgnet/Vector;->serialize(Lorg/telegram/tgnet/OutputSerializedData;Ljava/util/ArrayList;)V
 
     .line 15
     .line 16
-    iput-object p1, p0, Lwmb;->X1:Lorg/telegram/tgnet/tl/TL_stories$TL_premium_boostsStatus;
-
     .line 17
-    .line 18
-    const/4 p1, 0x1
-
-    .line 19
-    iput-boolean p1, p0, Lwmb;->W1:Z
-
-    .line 20
-    .line 21
-    invoke-virtual {p0, p1}, Lwmb;->m1(Z)V
-
-    .line 22
-    .line 23
-    .line 24
-    const/4 p1, 0x0
-
-    .line 25
-    iput-boolean p1, p0, Lwmb;->V1:Z
-
-    .line 26
-    .line 27
     return-void
-
-    .line 28
-    :pswitch_1
-    check-cast p1, Ljava/lang/Float;
-
-    .line 29
-    .line 30
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
-
-    .line 31
-    .line 32
-    .line 33
-    move-result p1
-
-    .line 34
-    iput p1, p0, Lwmb;->p1:F
-
-    .line 35
-    .line 36
-    iget-object p1, p0, Lwmb;->z0:Lmmb;
-
-    .line 37
-    .line 38
-    invoke-virtual {p1}, Landroid/view/View;->invalidate()V
-
-    .line 39
-    .line 40
-    .line 41
-    invoke-virtual {p0}, Lwmb;->X0()V
-
-    .line 42
-    .line 43
-    .line 44
-    return-void
-
-    .line 45
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

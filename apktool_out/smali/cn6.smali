@@ -1,39 +1,39 @@
 .class public final synthetic Lcn6;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Lorg/telegram/tgnet/RequestDelegate;
 
 
 # instance fields
-.field public final synthetic a:Lho6;
+.field public final synthetic a:B
 
-.field public final synthetic b:J
+.field public final synthetic b:Ldq6;
 
-.field public final synthetic c:B
+.field public final synthetic c:Landroid/content/SharedPreferences;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lho6;JI)V
+.method public synthetic constructor <init>(Ldq6;Landroid/content/SharedPreferences;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p3, p0, Lcn6;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lcn6;->b:Ldq6;
+
     .line 4
-    iput-object p1, p0, Lcn6;->a:Lho6;
-
     .line 5
+    iput-object p2, p0, Lcn6;->c:Landroid/content/SharedPreferences;
+
     .line 6
-    iput-wide p2, p0, Lcn6;->b:J
-
     .line 7
-    .line 8
-    iput-byte p4, p0, Lcn6;->c:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 8
     .line 9
     .line 10
     return-void
@@ -41,113 +41,115 @@
 
 
 # virtual methods
-.method public final run()V
-    .locals 5
+.method public final run(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
+    .locals 9
 
     .line 1
-    iget-object v0, p0, Lcn6;->a:Lho6;
+    iget-byte v0, p0, Lcn6;->a:B
 
     .line 2
     .line 3
-    iget-wide v1, p0, Lcn6;->b:J
+    iget-object v1, p0, Lcn6;->c:Landroid/content/SharedPreferences;
 
     .line 4
     .line 5
-    iget-byte p0, p0, Lcn6;->c:B
+    iget-object v2, p0, Lcn6;->b:Ldq6;
 
     .line 6
     .line 7
-    const-string v3, "DELETE FROM chat_hints WHERE did = "
+    packed-switch v0, :pswitch_data_0
 
     .line 8
     .line 9
-    :try_start_0
-    invoke-virtual {v0}, Ldd0;->getMessagesStorage()Lsb7;
-
     .line 10
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 11
     .line 12
-    move-result-object v0
-
     .line 13
-    iget-object v0, v0, Lsb7;->b:Lorg/telegram/SQLite/SQLiteDatabase;
+    new-instance p0, Ldo6;
 
     .line 14
     .line 15
-    sget-object v4, Ljava/util/Locale;->US:Ljava/util/Locale;
+    const/4 p2, 0x0
 
     .line 16
-    .line 17
-    new-instance v4, Ljava/lang/StringBuilder;
+    invoke-direct {p0, v2, p1, v1, p2}, Ldo6;-><init>(Ldq6;Lorg/telegram/tgnet/TLObject;Landroid/content/SharedPreferences;B)V
 
+    .line 17
     .line 18
     .line 19
-    invoke-direct {v4, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 20
     .line 21
     .line 22
-    invoke-virtual {v4, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    return-void
 
     .line 23
+    :pswitch_0
+    new-instance p0, Ldo6;
+
     .line 24
     .line 25
-    const-string v1, " AND type = "
+    const/4 p2, 0x1
 
     .line 26
-    .line 27
-    invoke-virtual {v4, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-direct {p0, v2, p1, v1, p2}, Ldo6;-><init>(Ldq6;Lorg/telegram/tgnet/TLObject;Landroid/content/SharedPreferences;B)V
 
+    .line 27
     .line 28
     .line 29
-    .line 30
-    invoke-virtual {v4, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
+    .line 30
     .line 31
     .line 32
+    return-void
+
     .line 33
-    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    :pswitch_1
+    new-instance v3, Lu65;
 
     .line 34
     .line 35
-    .line 36
-    move-result-object p0
+    const/16 v4, 0x17
 
+    .line 36
     .line 37
-    invoke-virtual {v0, p0}, Lorg/telegram/SQLite/SQLiteDatabase;->executeFast(Ljava/lang/String;)Lorg/telegram/SQLite/SQLitePreparedStatement;
+    iget-object v5, p0, Lcn6;->b:Ldq6;
 
     .line 38
     .line 39
-    .line 40
-    move-result-object p0
+    iget-object v7, p0, Lcn6;->c:Landroid/content/SharedPreferences;
 
+    .line 40
     .line 41
-    invoke-virtual {p0}, Lorg/telegram/SQLite/SQLitePreparedStatement;->stepThis()Lorg/telegram/SQLite/SQLitePreparedStatement;
+    move-object v8, p1
 
     .line 42
+    move-object v6, p2
+
     .line 43
+    invoke-direct/range {v3 .. v8}, Lu65;-><init>(BLjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Lorg/telegram/tgnet/TLObject;)V
+
     .line 44
-    move-result-object p0
-
     .line 45
-    invoke-virtual {p0}, Lorg/telegram/SQLite/SQLitePreparedStatement;->dispose()V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
     .line 46
+    invoke-static {v3}, Lgm;->h3(Ljava/lang/Runnable;)V
+
     .line 47
     .line 48
-    return-void
-
     .line 49
-    :catch_0
-    move-exception p0
+    return-void
 
     .line 50
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    nop
 
     .line 51
-    .line 52
-    .line 53
-    return-void
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -1,10 +1,10 @@
 .class public final Lvq1;
-.super Lw07;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lh27;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # virtual methods
-.method public final s(Lorg/telegram/tgnet/TLRPC$Chat;Z)Z
+.method public final s(Lkjb;Z)Z
     .locals 0
 
     .line 1

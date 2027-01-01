@@ -1,39 +1,36 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class le2 implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class le2 extends nu5 implements ke2 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f39155a;
+    /* renamed from: e */
+    public final ne2 f40375e;
 
-    /* renamed from: b */
-    public final /* synthetic */ me2 f39156b;
-
-    public /* synthetic */ le2(me2 me2Var, byte b) {
-        this.f39155a = b;
-        this.f39156b = me2Var;
+    public le2(ne2 ne2Var) {
+        this.f40375e = ne2Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f39155a;
-        me2 me2Var = this.f39156b;
-        switch (b) {
-            case 0:
-                C1607ua c1607ua = me2Var.f62290a;
-                if (c1607ua != null) {
-                    c1607ua.f72326h3.mo21494O(true);
-                    break;
-                }
-                break;
-            default:
-                C1607ua c1607ua2 = me2Var.f62290a;
-                if (c1607ua2 != null) {
-                    c1607ua2.f72326h3.mo21494O(true);
-                    break;
-                }
-                break;
-        }
+    @Override // p000.ke2
+    /* renamed from: a */
+    public final boolean mo5079a(Throwable th) {
+        return m17981j().mo8243m(th);
+    }
+
+    @Override // p000.ke2
+    public final ju5 getParent() {
+        return m17981j();
+    }
+
+    @Override // p000.nu5
+    /* renamed from: k */
+    public final boolean mo11942k() {
+        return true;
+    }
+
+    @Override // p000.nu5
+    /* renamed from: l */
+    public final void mo6870l(Throwable th) {
+        ((xu5) this.f40375e).m32348i(m17981j());
     }
 }

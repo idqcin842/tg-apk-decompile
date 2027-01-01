@@ -1,69 +1,92 @@
 .class public final Lr6c;
-.super La21;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lorg/telegram/tgnet/TLObject;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+
+# static fields
+.field public static final synthetic a:I
 
 
 # instance fields
-.field public m0:Landroid/text/SpannableStringBuilder;
+.field public title:Ljava/lang/String;
+
+.field public url:Ljava/lang/String;
 
 
 # virtual methods
-.method public setLvlRequiredState(I)V
-    .locals 4
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    new-instance v0, Landroid/text/SpannableStringBuilder;
+    const-string p0, "paymentFormMethod"
 
     .line 2
     .line 3
-    invoke-direct {v0}, Landroid/text/SpannableStringBuilder;-><init>()V
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 1
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
+
+    .line 2
+    .line 3
     .line 4
+    move-result-object v0
+
     .line 5
+    iput-object v0, p0, Lr6c;->url:Ljava/lang/String;
+
     .line 6
-    iget-object v1, p0, Lr6c;->m0:Landroid/text/SpannableStringBuilder;
-
     .line 7
-    .line 8
-    invoke-virtual {v0, v1}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
 
+    .line 8
     .line 9
     .line 10
-    .line 11
-    move-result-object v1
-
-    .line 12
-    const/4 v2, 0x0
-
-    .line 13
-    new-array v2, v2, [Ljava/lang/Object;
-
-    .line 14
-    .line 15
-    const-string v3, "ReactionLevelRequiredBtn"
-
-    .line 16
-    .line 17
-    invoke-static {p1, v3, v2}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
-    .line 18
-    .line 19
-    .line 20
     move-result-object p1
 
-    .line 21
-    invoke-virtual {v1, p1}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
+    .line 11
+    iput-object p1, p0, Lr6c;->title:Ljava/lang/String;
 
-    .line 22
-    .line 23
-    .line 24
-    const/4 p1, 0x1
+    .line 12
+    .line 13
+    return-void
+.end method
 
-    .line 25
-    invoke-virtual {p0, v0, p1}, La21;->g(Ljava/lang/CharSequence;Z)V
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
 
-    .line 26
-    .line 27
-    .line 28
+    .line 1
+    const v0, -0x77070de5
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object v0, p0, Lr6c;->url:Ljava/lang/String;
+
+    .line 8
+    .line 9
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
+
+    .line 10
+    .line 11
+    .line 12
+    iget-object p0, p0, Lr6c;->title:Ljava/lang/String;
+
+    .line 13
+    .line 14
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
+
+    .line 15
+    .line 16
+    .line 17
     return-void
 .end method

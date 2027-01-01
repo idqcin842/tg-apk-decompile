@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_inputMediaGeoLive;
 .super Lorg/telegram/tgnet/TLRPC$InputMedia;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -72,7 +72,7 @@
     move-result v0
 
     .line 18
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$InputGeoPoint;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$InputGeoPoint;
+    invoke-static {p1, v0, p2}, Lwsb;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lwsb;
 
     .line 19
     .line 20
@@ -80,7 +80,7 @@
     move-result-object v0
 
     .line 22
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$InputMedia;->geo_point:Lorg/telegram/tgnet/TLRPC$InputGeoPoint;
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$InputMedia;->geo_point:Lwsb;
 
     .line 23
     .line 24
@@ -226,7 +226,7 @@
     .line 19
     .line 20
     .line 21
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$InputMedia;->geo_point:Lorg/telegram/tgnet/TLRPC$InputGeoPoint;
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$InputMedia;->geo_point:Lwsb;
 
     .line 22
     .line 23

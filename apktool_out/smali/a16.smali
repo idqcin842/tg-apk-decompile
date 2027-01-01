@@ -1,280 +1,52 @@
 .class public final La16;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Lyv8;
 
 
 # instance fields
-.field public a:Z
+.field public volatile a:Ljava/util/Set;
 
-.field public b:I
-
-.field public c:I
-
-.field public d:I
-
-.field public e:I
-
-.field public f:I
-
-.field public g:I
-
-.field public h:I
-
-.field public i:I
-
-.field public j:I
-
-.field public k:Ljava/util/List;
-
-.field public l:Z
+.field public volatile b:Ljava/util/Set;
 
 
 # virtual methods
-.method public final a(Landroid/view/View;)V
-    .locals 7
+.method public final declared-synchronized a()V
+    .locals 3
 
     .line 1
-    iget-object v0, p0, La16;->k:Ljava/util/List;
+    monitor-enter p0
 
     .line 2
-    .line 3
-    invoke-interface {v0}, Ljava/util/List;->size()I
+    :try_start_0
+    iget-object v0, p0, La16;->a:Ljava/util/Set;
 
+    .line 3
     .line 4
+    invoke-interface {v0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
     .line 5
     .line 6
-    move-result v0
-
     .line 7
-    const/4 v1, 0x0
+    move-result-object v0
 
     .line 8
-    const v2, 0x7fffffff
-
-    .line 9
-    .line 10
-    .line 11
-    const/4 v3, 0x0
-
-    .line 12
     :goto_0
-    if-ge v3, v0, :cond_1
-
-    .line 13
-    .line 14
-    iget-object v4, p0, La16;->k:Ljava/util/List;
-
-    .line 15
-    .line 16
-    invoke-interface {v4, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object v4
-
-    .line 20
-    check-cast v4, Lj59;
-
-    .line 21
-    .line 22
-    iget-object v4, v4, Lj59;->a:Landroid/view/View;
-
-    .line 23
-    .line 24
-    invoke-virtual {v4}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    .line 25
-    .line 26
-    .line 27
-    move-result-object v5
-
-    .line 28
-    check-cast v5, Lv49;
-
-    .line 29
-    .line 30
-    if-eq v4, p1, :cond_0
-
-    .line 31
-    .line 32
-    iget-object v6, v5, Lv49;->a:Lj59;
-
-    .line 33
-    .line 34
-    invoke-virtual {v6}, Lj59;->j()Z
-
-    .line 35
-    .line 36
-    .line 37
-    move-result v6
-
-    .line 38
-    if-nez v6, :cond_0
-
-    .line 39
-    .line 40
-    invoke-virtual {v5}, Lv49;->b()I
-
-    .line 41
-    .line 42
-    .line 43
-    move-result v5
-
-    .line 44
-    iget v6, p0, La16;->d:I
-
-    .line 45
-    .line 46
-    sub-int/2addr v5, v6
-
-    .line 47
-    iget v6, p0, La16;->e:I
-
-    .line 48
-    .line 49
-    mul-int/2addr v5, v6
-
-    .line 50
-    if-ltz v5, :cond_0
-
-    .line 51
-    .line 52
-    if-ge v5, v2, :cond_0
-
-    .line 53
-    .line 54
-    move-object v1, v4
-
-    .line 55
-    if-eqz v5, :cond_1
-
-    .line 56
-    .line 57
-    move v2, v5
-
-    .line 58
-    :cond_0
-    add-int/lit8 v3, v3, 0x1
-
-    .line 59
-    .line 60
-    goto :goto_0
-
-    .line 61
-    :cond_1
-    if-nez v1, :cond_2
-
-    .line 62
-    .line 63
-    const/4 p1, -0x1
-
-    .line 64
-    iput p1, p0, La16;->d:I
-
-    .line 65
-    .line 66
-    return-void
-
-    .line 67
-    :cond_2
-    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    .line 68
-    .line 69
-    .line 70
-    move-result-object p1
-
-    .line 71
-    check-cast p1, Lv49;
-
-    .line 72
-    .line 73
-    invoke-virtual {p1}, Lv49;->b()I
-
-    .line 74
-    .line 75
-    .line 76
-    move-result p1
-
-    .line 77
-    iput p1, p0, La16;->d:I
-
-    .line 78
-    .line 79
-    return-void
-.end method
-
-.method public final b(Lg59;)Z
-    .locals 0
-
-    .line 1
-    iget p0, p0, La16;->d:I
-
-    .line 2
-    .line 3
-    if-ltz p0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-virtual {p1}, Lg59;->b()I
-
-    .line 6
-    .line 7
-    .line 8
-    move-result p1
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
     .line 9
-    if-ge p0, p1, :cond_0
-
     .line 10
     .line 11
-    const/4 p0, 0x1
+    move-result v1
 
     .line 12
-    return p0
-
-    .line 13
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 14
-    return p0
-.end method
-
-.method public final c(Lye2;)Landroid/view/View;
-    .locals 4
-
-    .line 1
-    iget-object v0, p0, La16;->k:Ljava/util/List;
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_2
-
-    .line 4
-    .line 5
-    invoke-interface {v0}, Ljava/util/List;->size()I
-
-    .line 6
-    .line 7
-    .line 8
-    move-result p1
-
-    .line 9
-    const/4 v0, 0x0
-
-    .line 10
-    :goto_0
-    if-ge v0, p1, :cond_1
-
-    .line 11
-    .line 12
-    iget-object v1, p0, La16;->k:Ljava/util/List;
+    if-eqz v1, :cond_0
 
     .line 13
     .line 14
-    invoke-interface {v1, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     .line 15
     .line 16
@@ -282,119 +54,149 @@
     move-result-object v1
 
     .line 18
-    check-cast v1, Lj59;
+    check-cast v1, Lyv8;
 
     .line 19
     .line 20
-    iget-object v1, v1, Lj59;->a:Landroid/view/View;
+    iget-object v2, p0, La16;->b:Ljava/util/Set;
 
     .line 21
     .line 22
-    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    invoke-interface {v1}, Lyv8;->get()Ljava/lang/Object;
 
     .line 23
     .line 24
     .line 25
-    move-result-object v2
+    move-result-object v1
 
     .line 26
-    check-cast v2, Lv49;
+    invoke-interface {v2, v1}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
 
     .line 27
     .line 28
-    iget-object v3, v2, Lv49;->a:Lj59;
+    .line 29
+    goto :goto_0
+
+    .line 30
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 31
+    iput-object v0, p0, La16;->a:Ljava/util/Set;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 32
+    .line 33
+    monitor-exit p0
+
+    .line 34
+    return-void
+
+    .line 35
+    :goto_1
+    :try_start_1
+    monitor-exit p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 36
+    throw v0
+
+    .line 37
+    :catchall_0
+    move-exception v0
+
+    .line 38
+    goto :goto_1
+.end method
+
+.method public final get()Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, La16;->b:Ljava/util/Set;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_1
+
+    .line 4
+    .line 5
+    monitor-enter p0
+
+    .line 6
+    :try_start_0
+    iget-object v0, p0, La16;->b:Ljava/util/Set;
+
+    .line 7
+    .line 8
+    if-nez v0, :cond_0
+
+    .line 9
+    .line 10
+    new-instance v0, Lj$/util/concurrent/ConcurrentHashMap;
+
+    .line 11
+    .line 12
+    invoke-direct {v0}, Lj$/util/concurrent/ConcurrentHashMap;-><init>()V
+
+    .line 13
+    .line 14
+    .line 15
+    invoke-static {v0}, Ljava/util/Collections;->newSetFromMap(Ljava/util/Map;)Ljava/util/Set;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v0
+
+    .line 19
+    iput-object v0, p0, La16;->b:Ljava/util/Set;
+
+    .line 20
+    .line 21
+    invoke-virtual {p0}, La16;->a()V
+
+    .line 22
+    .line 23
+    .line 24
+    :cond_0
+    monitor-exit p0
+
+    .line 25
+    goto :goto_1
+
+    .line 26
+    :goto_0
+    monitor-exit p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 27
+    throw v0
+
+    .line 28
+    :catchall_0
+    move-exception v0
 
     .line 29
+    goto :goto_0
+
     .line 30
-    invoke-virtual {v3}, Lj59;->j()Z
+    :cond_1
+    :goto_1
+    iget-object p0, p0, La16;->b:Ljava/util/Set;
 
     .line 31
     .line 32
+    invoke-static {p0}, Lj$/util/DesugarCollections;->unmodifiableSet(Ljava/util/Set;)Ljava/util/Set;
+
     .line 33
-    move-result v3
-
     .line 34
-    if-nez v3, :cond_0
-
     .line 35
+    move-result-object p0
+
     .line 36
-    iget v3, p0, La16;->d:I
-
-    .line 37
-    .line 38
-    invoke-virtual {v2}, Lv49;->b()I
-
-    .line 39
-    .line 40
-    .line 41
-    move-result v2
-
-    .line 42
-    if-ne v3, v2, :cond_0
-
-    .line 43
-    .line 44
-    invoke-virtual {p0, v1}, La16;->a(Landroid/view/View;)V
-
-    .line 45
-    .line 46
-    .line 47
-    return-object v1
-
-    .line 48
-    :cond_0
-    add-int/lit8 v0, v0, 0x1
-
-    .line 49
-    .line 50
-    goto :goto_0
-
-    .line 51
-    :cond_1
-    const/4 p0, 0x0
-
-    .line 52
     return-object p0
-
-    .line 53
-    :cond_2
-    iget v0, p0, La16;->d:I
-
-    .line 54
-    .line 55
-    const-wide v1, 0x7fffffffffffffffL
-
-    .line 56
-    .line 57
-    .line 58
-    .line 59
-    .line 60
-    invoke-virtual {p1, v0, v1, v2}, Lye2;->k(IJ)Lj59;
-
-    .line 61
-    .line 62
-    .line 63
-    move-result-object p1
-
-    .line 64
-    iget-object p1, p1, Lj59;->a:Landroid/view/View;
-
-    .line 65
-    .line 66
-    iget v0, p0, La16;->d:I
-
-    .line 67
-    .line 68
-    iget v1, p0, La16;->e:I
-
-    .line 69
-    .line 70
-    add-int/2addr v0, v1
-
-    .line 71
-    iput v0, p0, La16;->d:I
-
-    .line 72
-    .line 73
-    return-object p1
 .end method

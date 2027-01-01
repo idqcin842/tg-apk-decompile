@@ -1,74 +1,80 @@
 package p000;
 
-import android.graphics.Paint;
-import android.util.Pair;
-import java.util.Arrays;
+import java.util.Iterator;
 import java.util.List;
+import org.json.JSONArray;
+import org.json.JSONException;
+import org.json.JSONObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public abstract class uo2 {
-
-    /* renamed from: a */
-    public static final List f73828a = Arrays.asList("🏻", "🏼", "🏽", "🏾", "🏿");
-
-    /* renamed from: b */
-    public static final Paint f73829b = new Paint(2);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class uo2 {
 
     /* renamed from: a */
-    public static so2 m26949a(String str, Integer num, Integer num2) {
-        Pair m26951c;
-        if (str == null || (m26951c = m26951c(str)) == null) {
-            return null;
-        }
-        if (num == null) {
-            num = (Integer) m26951c.first;
-        }
-        to2 to2Var = new to2(num.intValue(), 0);
-        if (num2 == null) {
-            num2 = (Integer) m26951c.second;
-        }
-        to2 to2Var2 = new to2(num2.intValue(), 1);
-        so2 so2Var = new so2();
-        so2Var.f67204c = to2Var;
-        so2Var.f67205d = to2Var2;
-        return so2Var;
-    }
+    public final /* synthetic */ byte f76078a = 0;
 
     /* renamed from: b */
-    public static int m26950b(String str) {
-        if (str == null) {
-            return -1;
-        }
-        return f73828a.indexOf(str.substring(str.length() - 2));
-    }
+    public kn5 f76079b;
 
     /* renamed from: c */
-    public static Pair m26951c(String str) {
-        int i;
-        String[] split;
-        if (str.startsWith("🤝")) {
-            if (str.length() != 2) {
-                if (str.length() == 4) {
-                    i = m26950b(str);
-                    r3 = i >= 0 ? i : -1;
-                    split = str.split("\u200d");
-                    if (split.length == 2 || !split[0].startsWith("🫱") || !split[1].startsWith("🫲")) {
-                        return null;
-                    }
-                    if (split[0].length() != 2 && (split[0].length() != 4 || (i = m26950b(split[0])) < 0)) {
-                        return null;
-                    }
-                    if (split[1].length() == 2 || (split[1].length() == 4 && (r3 = m26950b(split[1])) >= 0)) {
-                        return new Pair(Integer.valueOf(i), Integer.valueOf(r3));
-                    }
-                    return null;
-                }
-            }
-            return new Pair(Integer.valueOf(r3), Integer.valueOf(r3));
+    public me7 f76080c;
+
+    /* renamed from: d */
+    public xr3 f76081d;
+
+    /* renamed from: e */
+    public boolean f76082e;
+
+    /* renamed from: f */
+    public boolean f76083f;
+
+    public uo2(List list, me7 me7Var, xr3 xr3Var, boolean z, boolean z2) {
+        boolean z3 = true;
+        Iterator it = list.iterator();
+        if (it.hasNext()) {
+            ((rr3) it.next()).getClass();
+        } else {
+            z3 = false;
         }
-        i = -1;
-        split = str.split("\u200d");
-        return split.length == 2 ? null : null;
+        fhh.m7045e("Composition must have at least one non-looping sequence.", z3);
+        this.f76079b = kn5.m14649q(list);
+        this.f76080c = me7Var;
+        this.f76081d = xr3Var;
+        this.f76082e = z;
+        this.f76083f = z2;
+    }
+
+    /* renamed from: a */
+    public final uo2 m29263a() {
+        return new uo2(this.f76079b, this.f76080c, this.f76081d, this.f76082e, this.f76083f);
+    }
+
+    public final String toString() {
+        switch (this.f76078a) {
+            case 1:
+                kn5 kn5Var = this.f76079b;
+                JSONObject jSONObject = new JSONObject();
+                try {
+                    JSONArray jSONArray = new JSONArray();
+                    for (int i = 0; i < kn5Var.size(); i++) {
+                        jSONArray.put(((rr3) kn5Var.get(i)).m26312b());
+                    }
+                    jSONObject.put("sequences", jSONArray);
+                    jSONObject.put("effects", this.f76081d.m32181a());
+                    jSONObject.put("transmuxAudio", false);
+                    jSONObject.put("transmuxVideo", this.f76082e);
+                    jSONObject.put("hdrMode", 0);
+                    jSONObject.put("retainHdrFromUltraHdrImage", this.f76083f);
+                } catch (JSONException e) {
+                    y0g.m32564h("Composition", "JSON conversion failed.", e);
+                    jSONObject = new JSONObject();
+                }
+                return jSONObject.toString();
+            default:
+                return super.toString();
+        }
+    }
+
+    public /* synthetic */ uo2() {
     }
 }

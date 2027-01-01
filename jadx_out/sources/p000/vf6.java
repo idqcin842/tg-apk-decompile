@@ -1,62 +1,285 @@
 package p000;
 
-import android.content.Context;
-import android.widget.LinearLayout;
+import android.os.Bundle;
+import android.text.TextUtils;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+import org.telegram.messenger.Utilities;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.TwoStepVerificationActivity;
+import org.telegram.tgnet.RequestDelegate;
+import org.telegram.tgnet.SerializedData;
+import org.telegram.tgnet.TLObject;
 import org.telegram.tgnet.TLRPC;
+import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class vf6 extends LinearLayout implements vk7 {
+public final /* synthetic */ class vf6 implements RequestDelegate {
 
     /* renamed from: a */
-    public final qb0 f75899a;
+    public final /* synthetic */ byte f78776a;
 
     /* renamed from: b */
-    public final int f75900b;
+    public final /* synthetic */ bg6 f78777b;
 
-    public vf6(Context context) {
-        super(context);
-        this.f75900b = e7c.f14729t0;
-        setPadding(0, AbstractC1097nl.m16645M(12.0f), 0, AbstractC1097nl.m16645M(12.0f));
-        setOrientation(1);
-        qb0 qb0Var = new qb0(context);
-        this.f75899a = qb0Var;
-        addView(qb0Var, ame.m1253t(zk7.f90760n1, zk7.f90760n1, 49, 0, 2, 0, 0));
+    public /* synthetic */ vf6(bg6 bg6Var, byte b) {
+        this.f78776a = b;
+        this.f78777b = bg6Var;
     }
 
-    /* renamed from: a */
-    public final void m27504a() {
-        int i = this.f75900b;
-        TLRPC.TL_messages_stickerSet m10996q0 = ho6.m10857d0(i).m10996q0("tg_placeholders_android");
-        if (m10996q0 == null) {
-            m10996q0 = ho6.m10857d0(i).m10990o0("tg_placeholders_android");
+    @Override // org.telegram.tgnet.RequestDelegate
+    public final void run(final TLObject tLObject, final TLRPC.TL_error tL_error) {
+        byte b = this.f78776a;
+        final bg6 bg6Var = this.f78777b;
+        switch (b) {
+            case 0:
+                final byte b2 = 0;
+                AbstractC0361gm.m8909h3(new Runnable() { // from class: xf6
+                    @Override // java.lang.Runnable
+                    public final void run() {
+                        int i;
+                        qv2 qv2Var;
+                        byte b3 = b2;
+                        TLObject tLObject2 = tLObject;
+                        TLRPC.TL_error tL_error2 = tL_error;
+                        bg6 bg6Var2 = bg6Var;
+                        switch (b3) {
+                            case 0:
+                                zf6 zf6Var = bg6Var2.f5240a;
+                                HashMap hashMap = bg6Var2.f5229M;
+                                ArrayList arrayList = bg6Var2.f5227K;
+                                HashMap hashMap2 = bg6Var2.f5228L;
+                                if (tL_error2 == null) {
+                                    arrayList.clear();
+                                    hashMap2.clear();
+                                    hashMap.clear();
+                                    jxc jxcVar = (jxc) tLObject2;
+                                    for (int i2 = 0; i2 < jxcVar.countries.size(); i2++) {
+                                        lxc lxcVar = jxcVar.countries.get(i2);
+                                        for (int i3 = 0; i3 < lxcVar.country_codes.size(); i3++) {
+                                            mxc mxcVar = lxcVar.country_codes.get(i3);
+                                            if (mxcVar != null) {
+                                                qv2 qv2Var2 = new qv2();
+                                                String str = lxcVar.name;
+                                                qv2Var2.f64007a = str;
+                                                String str2 = lxcVar.default_name;
+                                                qv2Var2.f64008b = str2;
+                                                if (str == null && str2 != null) {
+                                                    qv2Var2.f64007a = str2;
+                                                }
+                                                qv2Var2.f64009c = mxcVar.country_code;
+                                                qv2Var2.f64010d = lxcVar.iso2;
+                                                arrayList.add(qv2Var2);
+                                                List list = (List) hashMap2.get(mxcVar.country_code);
+                                                if (list == null) {
+                                                    String str3 = mxcVar.country_code;
+                                                    ArrayList arrayList2 = new ArrayList();
+                                                    hashMap2.put(str3, arrayList2);
+                                                    list = arrayList2;
+                                                }
+                                                list.add(qv2Var2);
+                                                if (mxcVar.patterns.size() > 0) {
+                                                    hashMap.put(mxcVar.country_code, mxcVar.patterns);
+                                                }
+                                            }
+                                        }
+                                    }
+                                    cg6 cg6Var = bg6Var2.f5259m0;
+                                    if (cg6Var.f8387J == 2) {
+                                        i = ((AbstractC1224e) cg6Var).currentAccount;
+                                        String m28641i = u68.m28641i(sue.m27337h(i).m27343d(), false);
+                                        if (!TextUtils.isEmpty(m28641i)) {
+                                            if (m28641i.length() > 4) {
+                                                for (int i4 = 4; i4 >= 1; i4--) {
+                                                    String substring = m28641i.substring(0, i4);
+                                                    List list2 = (List) hashMap2.get(substring);
+                                                    if (list2 == null) {
+                                                        qv2Var = null;
+                                                    } else if (list2.size() > 1) {
+                                                        String string = ra7.m25522g1().getString("phone_code_last_matched_".concat(substring), null);
+                                                        Object m27704m = tc1.m27704m(1, list2);
+                                                        if (string != null) {
+                                                            qv2Var = (qv2) m27704m;
+                                                            int size = arrayList.size();
+                                                            int i5 = 0;
+                                                            while (true) {
+                                                                if (i5 < size) {
+                                                                    Object obj = arrayList.get(i5);
+                                                                    i5++;
+                                                                    qv2 qv2Var3 = (qv2) obj;
+                                                                    if (Objects.equals(qv2Var3.f64010d, string)) {
+                                                                        qv2Var = qv2Var3;
+                                                                    }
+                                                                }
+                                                            }
+                                                        } else {
+                                                            qv2Var = (qv2) m27704m;
+                                                        }
+                                                    } else {
+                                                        qv2Var = (qv2) list2.get(0);
+                                                    }
+                                                    if (qv2Var != null) {
+                                                        zf6Var.setText(substring);
+                                                        break;
+                                                    }
+                                                }
+                                                zf6Var.setText(m28641i.substring(0, 1));
+                                                break;
+                                            }
+                                        }
+                                    }
+                                }
+                                break;
+                            default:
+                                bg6Var2.f5233Q = false;
+                                cg6 cg6Var2 = bg6Var2.f5259m0;
+                                cg6Var2.m3574Y1(false, true);
+                                if (tL_error2 == null) {
+                                    hsc hscVar = (hsc) tLObject2;
+                                    if (TwoStepVerificationActivity.m21337i0(hscVar, true)) {
+                                        Bundle bundle = new Bundle();
+                                        SerializedData serializedData = new SerializedData(hscVar.getObjectSize());
+                                        hscVar.serializeToStream(serializedData);
+                                        bundle.putString("password", Utilities.m19080f(serializedData.toByteArray()));
+                                        cg6Var2.m3573X1(6, true, bundle, false);
+                                        break;
+                                    } else {
+                                        AbstractC1059mk.m16846u0(cg6Var2.getParentActivity(), x96.m31732M0(2131743202, "UpdateAppAlert"), true);
+                                        break;
+                                    }
+                                } else {
+                                    cg6Var2.m3565M1(x96.m31732M0(2131745632, null), tL_error2.text);
+                                    break;
+                                }
+                        }
+                    }
+                });
+                break;
+            default:
+                final byte b3 = 1;
+                AbstractC0361gm.m8909h3(new Runnable() { // from class: xf6
+                    @Override // java.lang.Runnable
+                    public final void run() {
+                        int i;
+                        qv2 qv2Var;
+                        byte b32 = b3;
+                        TLObject tLObject2 = tLObject;
+                        TLRPC.TL_error tL_error2 = tL_error;
+                        bg6 bg6Var2 = bg6Var;
+                        switch (b32) {
+                            case 0:
+                                zf6 zf6Var = bg6Var2.f5240a;
+                                HashMap hashMap = bg6Var2.f5229M;
+                                ArrayList arrayList = bg6Var2.f5227K;
+                                HashMap hashMap2 = bg6Var2.f5228L;
+                                if (tL_error2 == null) {
+                                    arrayList.clear();
+                                    hashMap2.clear();
+                                    hashMap.clear();
+                                    jxc jxcVar = (jxc) tLObject2;
+                                    for (int i2 = 0; i2 < jxcVar.countries.size(); i2++) {
+                                        lxc lxcVar = jxcVar.countries.get(i2);
+                                        for (int i3 = 0; i3 < lxcVar.country_codes.size(); i3++) {
+                                            mxc mxcVar = lxcVar.country_codes.get(i3);
+                                            if (mxcVar != null) {
+                                                qv2 qv2Var2 = new qv2();
+                                                String str = lxcVar.name;
+                                                qv2Var2.f64007a = str;
+                                                String str2 = lxcVar.default_name;
+                                                qv2Var2.f64008b = str2;
+                                                if (str == null && str2 != null) {
+                                                    qv2Var2.f64007a = str2;
+                                                }
+                                                qv2Var2.f64009c = mxcVar.country_code;
+                                                qv2Var2.f64010d = lxcVar.iso2;
+                                                arrayList.add(qv2Var2);
+                                                List list = (List) hashMap2.get(mxcVar.country_code);
+                                                if (list == null) {
+                                                    String str3 = mxcVar.country_code;
+                                                    ArrayList arrayList2 = new ArrayList();
+                                                    hashMap2.put(str3, arrayList2);
+                                                    list = arrayList2;
+                                                }
+                                                list.add(qv2Var2);
+                                                if (mxcVar.patterns.size() > 0) {
+                                                    hashMap.put(mxcVar.country_code, mxcVar.patterns);
+                                                }
+                                            }
+                                        }
+                                    }
+                                    cg6 cg6Var = bg6Var2.f5259m0;
+                                    if (cg6Var.f8387J == 2) {
+                                        i = ((AbstractC1224e) cg6Var).currentAccount;
+                                        String m28641i = u68.m28641i(sue.m27337h(i).m27343d(), false);
+                                        if (!TextUtils.isEmpty(m28641i)) {
+                                            if (m28641i.length() > 4) {
+                                                for (int i4 = 4; i4 >= 1; i4--) {
+                                                    String substring = m28641i.substring(0, i4);
+                                                    List list2 = (List) hashMap2.get(substring);
+                                                    if (list2 == null) {
+                                                        qv2Var = null;
+                                                    } else if (list2.size() > 1) {
+                                                        String string = ra7.m25522g1().getString("phone_code_last_matched_".concat(substring), null);
+                                                        Object m27704m = tc1.m27704m(1, list2);
+                                                        if (string != null) {
+                                                            qv2Var = (qv2) m27704m;
+                                                            int size = arrayList.size();
+                                                            int i5 = 0;
+                                                            while (true) {
+                                                                if (i5 < size) {
+                                                                    Object obj = arrayList.get(i5);
+                                                                    i5++;
+                                                                    qv2 qv2Var3 = (qv2) obj;
+                                                                    if (Objects.equals(qv2Var3.f64010d, string)) {
+                                                                        qv2Var = qv2Var3;
+                                                                    }
+                                                                }
+                                                            }
+                                                        } else {
+                                                            qv2Var = (qv2) m27704m;
+                                                        }
+                                                    } else {
+                                                        qv2Var = (qv2) list2.get(0);
+                                                    }
+                                                    if (qv2Var != null) {
+                                                        zf6Var.setText(substring);
+                                                        break;
+                                                    }
+                                                }
+                                                zf6Var.setText(m28641i.substring(0, 1));
+                                                break;
+                                            }
+                                        }
+                                    }
+                                }
+                                break;
+                            default:
+                                bg6Var2.f5233Q = false;
+                                cg6 cg6Var2 = bg6Var2.f5259m0;
+                                cg6Var2.m3574Y1(false, true);
+                                if (tL_error2 == null) {
+                                    hsc hscVar = (hsc) tLObject2;
+                                    if (TwoStepVerificationActivity.m21337i0(hscVar, true)) {
+                                        Bundle bundle = new Bundle();
+                                        SerializedData serializedData = new SerializedData(hscVar.getObjectSize());
+                                        hscVar.serializeToStream(serializedData);
+                                        bundle.putString("password", Utilities.m19080f(serializedData.toByteArray()));
+                                        cg6Var2.m3573X1(6, true, bundle, false);
+                                        break;
+                                    } else {
+                                        AbstractC1059mk.m16846u0(cg6Var2.getParentActivity(), x96.m31732M0(2131743202, "UpdateAppAlert"), true);
+                                        break;
+                                    }
+                                } else {
+                                    cg6Var2.m3565M1(x96.m31732M0(2131745632, null), tL_error2.text);
+                                    break;
+                                }
+                        }
+                    }
+                });
+                break;
         }
-        TLRPC.TL_messages_stickerSet tL_messages_stickerSet = m10996q0;
-        if (tL_messages_stickerSet == null || tL_messages_stickerSet.documents.size() < 4) {
-            ho6.m10857d0(i).m10960e1("tg_placeholders_android", false, tL_messages_stickerSet == null);
-        } else {
-            TLRPC.Document document = tL_messages_stickerSet.documents.get(3);
-            this.f75899a.m22585o(vj5.m27607b(document), "104_104", "tgs", zk3.m32462f(document, gkb.f23670a7, 1.0f, null), tL_messages_stickerSet);
-        }
-    }
-
-    @Override // p000.vk7
-    public final void didReceivedNotification(int i, int i2, Object... objArr) {
-        if (i == zk7.f90841z0 && "tg_placeholders_android".equals((String) objArr[0])) {
-            m27504a();
-        }
-    }
-
-    @Override // android.view.ViewGroup, android.view.View
-    public final void onAttachedToWindow() {
-        super.onAttachedToWindow();
-        m27504a();
-        zk7.m32464f(this.f75900b).m32467b(this, zk7.f90841z0);
-    }
-
-    @Override // android.view.ViewGroup, android.view.View
-    public final void onDetachedFromWindow() {
-        super.onDetachedFromWindow();
-        zk7.m32464f(this.f75900b).m32476n(this, zk7.f90841z0);
     }
 }

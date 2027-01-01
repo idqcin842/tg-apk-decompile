@@ -1,63 +1,44 @@
-.class public final Llwc;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/lang/Comparable;
+.class public abstract Llwc;
+.super Lorg/telegram/tgnet/TLObject;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:I
+.field public hash:J
 
-.field public final b:Lhwc;
+.field public messages:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Lkob;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # direct methods
-.method public constructor <init>(ILhwc;)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Llwc;->a:I
+    new-instance v0, Ljava/util/ArrayList;
 
     .line 5
     .line 6
-    iput-object p2, p0, Llwc;->b:Lhwc;
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
     .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final compareTo(Ljava/lang/Object;)I
-    .locals 0
-
-    .line 1
-    check-cast p1, Llwc;
-
-    .line 2
-    .line 3
-    iget p0, p0, Llwc;->a:I
-
-    .line 4
-    .line 5
-    iget p1, p1, Llwc;->a:I
-
-    .line 6
-    .line 7
-    invoke-static {p0, p1}, Ljava/lang/Integer;->compare(II)I
-
     .line 8
     .line 9
-    .line 10
-    move-result p0
+    iput-object v0, p0, Llwc;->messages:Ljava/util/ArrayList;
 
+    .line 10
     .line 11
-    return p0
+    return-void
 .end method

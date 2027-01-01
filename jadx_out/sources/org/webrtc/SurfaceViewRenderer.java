@@ -10,10 +10,10 @@ import android.view.SurfaceView;
 import org.webrtc.EglBase;
 import org.webrtc.EglRenderer;
 import org.webrtc.RendererCommon;
-import p000.RunnableC1402ot;
-import p000.op2;
+import p000.RunnableC0406hu;
+import p000.pp2;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 public class SurfaceViewRenderer extends SurfaceView implements SurfaceHolder.Callback, VideoSink, RendererCommon.RendererEvents {
     private static final String TAG = "SurfaceViewRenderer";
@@ -55,7 +55,7 @@ public class SurfaceViewRenderer extends SurfaceView implements SurfaceHolder.Ca
     }
 
     private void logD(String str) {
-        Logging.m20926d(TAG, this.resourceName + ": " + str);
+        Logging.m21928d(TAG, this.resourceName + ": " + str);
     }
 
     private void postOrRun(Runnable runnable) {
@@ -91,7 +91,7 @@ public class SurfaceViewRenderer extends SurfaceView implements SurfaceHolder.Ca
         sb.append(", frame size: ");
         sb.append(this.rotatedFrameWidth);
         sb.append("x");
-        op2.m17889v(sb, this.rotatedFrameHeight, ", requested surface size: ", min, "x");
+        pp2.m23216v(sb, this.rotatedFrameHeight, ", requested surface size: ", min, "x");
         sb.append(min2);
         sb.append(", old surface size: ");
         sb.append(this.surfaceWidth);
@@ -149,7 +149,7 @@ public class SurfaceViewRenderer extends SurfaceView implements SurfaceHolder.Ca
         if (i3 == 0 || i3 == 180) {
             i = i2;
         }
-        postOrRun(new RunnableC1402ot((Object) this, i4, i, (byte) 15));
+        postOrRun(new RunnableC0406hu((Object) this, i4, i, (byte) 16));
     }
 
     @Override // android.view.View

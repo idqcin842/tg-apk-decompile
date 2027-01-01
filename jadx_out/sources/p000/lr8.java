@@ -1,37 +1,46 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.graphics.drawable.Drawable;
+import org.telegram.messenger.ImageReceiver;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class lr8 extends p73 {
+public final class lr8 implements km5 {
 
-    /* renamed from: F */
-    public final /* synthetic */ kca f40095F;
+    /* renamed from: a */
+    public final /* synthetic */ Runnable[] f41402a;
 
-    public lr8(kca kcaVar) {
-        this.f40095F = kcaVar;
+    public lr8(Runnable[] runnableArr) {
+        this.f41402a = runnableArr;
     }
 
-    @Override // p000.p73
-    /* renamed from: M */
-    public final void mo4248M() {
-        this.f40095F.m26118s();
+    @Override // p000.km5
+    /* renamed from: S */
+    public final void mo2860S(ImageReceiver imageReceiver, boolean z, boolean z2, boolean z3) {
+        if (imageReceiver.m18874A()) {
+            Runnable[] runnableArr = this.f41402a;
+            if (runnableArr[0] != null) {
+                u09 m18945x = imageReceiver.m18945x();
+                if (m18945x == null) {
+                    runnableArr[0].run();
+                    runnableArr[0] = null;
+                } else if (m18945x.m28442u()) {
+                    m18945x.f73891C0 = new jr8(runnableArr, (byte) 1);
+                } else {
+                    runnableArr[0].run();
+                    runnableArr[0] = null;
+                }
+            }
+        }
     }
 
-    @Override // p000.p73
-    /* renamed from: O */
-    public final void mo786O() {
-        this.f40095F.m26118s();
+    @Override // p000.km5
+    /* renamed from: I */
+    public final void mo2859I(ImageReceiver imageReceiver) {
     }
 
-    @Override // p000.p73
-    /* renamed from: P */
-    public final void mo787P(j59 j59Var) {
-        this.f40095F.m26118s();
-    }
-
-    @Override // p000.p73
-    /* renamed from: Q */
-    public final void mo4249Q() {
-        this.f40095F.m26118s();
+    @Override // p000.km5
+    /* renamed from: c0 */
+    public final void mo2864c0(int i, Drawable drawable) {
     }
 }

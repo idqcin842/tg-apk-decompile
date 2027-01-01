@@ -1,55 +1,44 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
-import android.widget.FrameLayout;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class emb extends AnimatorListenerAdapter {
+public final class emb extends TLObject {
 
     /* renamed from: a */
-    public final /* synthetic */ boolean f15880a;
+    public static final /* synthetic */ int f15882a = 0;
+    public int date;
+    private int flags;
+    public u6c peer;
+    public long requested_by;
+    public boolean visible;
 
-    /* renamed from: b */
-    public final /* synthetic */ boolean f15881b;
-
-    /* renamed from: c */
-    public final /* synthetic */ int f15882c;
-
-    /* renamed from: d */
-    public final /* synthetic */ boolean f15883d;
-
-    /* renamed from: e */
-    public final /* synthetic */ wmb f15884e;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public emb(wmb wmbVar, boolean z, int i, int i2, boolean z2) {
-        this.f15884e = wmbVar;
-        this.f15880a = z;
-        this.f15881b = i;
-        this.f15882c = i2;
-        this.f15883d = z2;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "communityPeerRequest";
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        wmb wmbVar = this.f15884e;
-        wmbVar.f81032t1 = null;
-        FrameLayout[] frameLayoutArr = wmbVar.f80933N0;
-        int i = this.f15882c;
-        boolean z = this.f15881b;
-        if (!this.f15880a) {
-            frameLayoutArr[i].setVisibility(4);
-        } else if (frameLayoutArr[z ? 1 : 0].getVisibility() == 0) {
-            frameLayoutArr[z ? 1 : 0].setAlpha(1.0f);
-            frameLayoutArr[z ? 1 : 0].setVisibility(4);
-        }
-        byte b = wmbVar.f80975b;
-        if (b == 1 || b == 2) {
-            wmbVar.f80927L0[this.f15883d ? (char) 0 : (char) 2].setVisibility(4);
-        } else if (i == 1) {
-            frameLayoutArr[z ? 1 : 0].setAlpha(0.0f);
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.visible = TLObject.hasFlag(readInt32, 1);
+        this.peer = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.requested_by = inputSerializedData.readInt64(z);
+        this.date = inputSerializedData.readInt32(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(2078997125);
+        int flag = TLObject.setFlag(this.flags, 1, this.visible);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt64(this.requested_by);
+        outputSerializedData.writeInt32(this.date);
     }
 }

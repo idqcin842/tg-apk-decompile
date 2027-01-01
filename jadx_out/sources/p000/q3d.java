@@ -1,14 +1,25 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class q3d extends m4d {
-    /* renamed from: f */
-    public abstract a44[] mo10137f(i3d i3dVar);
+import java.util.ArrayList;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: g */
-    public abstract boolean mo10138g(i3d i3dVar);
-
-    /* renamed from: h */
-    public abstract int mo10139h(i3d i3dVar);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public abstract class q3d extends TLObject {
+    public long bot_id;
+    public boolean can_save_credentials;
+    public String description;
+    public long form_id;
+    public lyb invoice;
+    public mmb native_params;
+    public String native_provider;
+    public boolean password_missing;
+    public xqc photo;
+    public long provider_id;
+    public s6c saved_info;
+    public String title;
+    public String url;
+    public ArrayList<r6c> additional_methods = new ArrayList<>();
+    public ArrayList<t6c> saved_credentials = new ArrayList<>();
+    public ArrayList<ioc> users = new ArrayList<>();
 }

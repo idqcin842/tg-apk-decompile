@@ -6,12 +6,12 @@ import ru.noties.jlatexmath.awt.Graphics2D;
 import ru.noties.jlatexmath.awt.Stroke;
 import ru.noties.jlatexmath.awt.geom.Rectangle2D;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class FramedBox extends Box {
 
     /* renamed from: bg */
-    private Color f49772bg;
+    private Color f51633bg;
     protected Box box;
     private Color line;
     protected float space;
@@ -33,9 +33,9 @@ public class FramedBox extends Box {
         Stroke stroke = graphics2D.getStroke();
         graphics2D.setStroke(new BasicStroke(this.thickness, 0, 0));
         float f3 = this.thickness / 2.0f;
-        if (this.f49772bg != null) {
+        if (this.f51633bg != null) {
             Color color = graphics2D.getColor();
-            graphics2D.setColor(this.f49772bg);
+            graphics2D.setColor(this.f51633bg);
             float f4 = this.height;
             float f5 = this.width;
             float f6 = this.thickness;
@@ -72,6 +72,6 @@ public class FramedBox extends Box {
     public FramedBox(Box box, float f, float f2, Color color, Color color2) {
         this(box, f, f2);
         this.line = color;
-        this.f49772bg = color2;
+        this.f51633bg = color2;
     }
 }

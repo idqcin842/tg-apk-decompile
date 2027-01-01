@@ -1,26 +1,26 @@
 package p000;
 
-import android.os.Handler;
-import java.util.concurrent.Executor;
+import java.nio.ShortBuffer;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class g50 implements Executor {
+public interface g50 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f20518a;
+    /* renamed from: i */
+    public static final k3i f20334i = new k3i(18);
 
-    /* renamed from: b */
-    public final /* synthetic */ Handler f20519b;
+    /* renamed from: j */
+    public static final k3i f20335j = new k3i(27);
 
-    public /* synthetic */ g50(Handler handler, byte b) {
-        this.f20518a = b;
-        this.f20519b = handler;
-    }
+    /* renamed from: k */
+    public static final k3i f20336k = new k3i(22);
 
-    @Override // java.util.concurrent.Executor
-    public final void execute(Runnable runnable) {
-        byte b = this.f20518a;
-        this.f20519b.post(runnable);
-    }
+    /* renamed from: l */
+    public static final xuh f20337l = new xuh((byte) 26);
+
+    /* renamed from: i */
+    void mo7744i(ShortBuffer shortBuffer, int i, ShortBuffer shortBuffer2, int i2);
+
+    /* renamed from: n */
+    int mo7745n(int i, int i2, int i3);
 }

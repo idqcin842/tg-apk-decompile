@@ -1,71 +1,36 @@
 package p000;
 
-import android.os.Handler;
-import java.util.ArrayList;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Paint;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class gdb {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class gdb extends up7 {
 
-    /* renamed from: b */
-    public static final ArrayList f22169b = new ArrayList(50);
+    /* renamed from: C0 */
+    public final /* synthetic */ hdb f22074C0;
 
-    /* renamed from: a */
-    public final Handler f22170a;
-
-    public gdb(Handler handler) {
-        this.f22170a = handler;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public gdb(hdb hdbVar, Context context) {
+        super(13, null, context);
+        this.f22074C0 = hdbVar;
     }
 
-    /* renamed from: d */
-    public static fdb m8929d() {
-        fdb fdbVar;
-        ArrayList arrayList = f22169b;
-        synchronized (arrayList) {
-            fdbVar = arrayList.isEmpty() ? new fdb() : (fdb) arrayList.remove(arrayList.size() - 1);
+    @Override // p000.up7, android.widget.LinearLayout, android.view.View
+    public final void onDraw(Canvas canvas) {
+        int m30898v0 = w7e.m30898v0(null, w7e.f81608d5, false);
+        hdb hdbVar = this.f22074C0;
+        Paint paint = hdbVar.f26661e;
+        if (m30898v0 != hdbVar.f26657a) {
+            hdbVar.f26657a = m30898v0;
+            setTextColor(m30898v0);
         }
-        return fdbVar;
-    }
-
-    /* renamed from: a */
-    public final fdb m8930a(int i) {
-        fdb m8929d = m8929d();
-        m8929d.f18217a = this.f22170a.obtainMessage(i);
-        return m8929d;
-    }
-
-    /* renamed from: b */
-    public final fdb m8931b(int i, int i2, int i3) {
-        fdb m8929d = m8929d();
-        m8929d.f18217a = this.f22170a.obtainMessage(i, i2, i3);
-        return m8929d;
-    }
-
-    /* renamed from: c */
-    public final fdb m8932c(int i, Object obj) {
-        fdb m8929d = m8929d();
-        m8929d.f18217a = this.f22170a.obtainMessage(i, obj);
-        return m8929d;
-    }
-
-    /* renamed from: e */
-    public final void m8933e(Runnable runnable) {
-        this.f22170a.post(runnable);
-    }
-
-    /* renamed from: f */
-    public final void m8934f() {
-        this.f22170a.removeCallbacksAndMessages(null);
-    }
-
-    /* renamed from: g */
-    public final void m8935g(int i) {
-        yqe.m31864f(i != 0);
-        this.f22170a.removeMessages(i);
-    }
-
-    /* renamed from: h */
-    public final void m8936h(int i) {
-        this.f22170a.sendEmptyMessage(i);
+        super.onDraw(canvas);
+        float m8796M = AbstractC0361gm.m8796M(31.0f);
+        paint.setColor(w7e.m30898v0(null, w7e.f81562b7, false));
+        canvas.drawLine(AbstractC0361gm.m8796M(2.0f), m8796M, getMeasuredWidth() - AbstractC0361gm.m8796M(2.0f), m8796M, paint);
+        float measuredHeight = getMeasuredHeight() - AbstractC0361gm.m8796M(31.0f);
+        canvas.drawLine(AbstractC0361gm.m8796M(2.0f), measuredHeight, getMeasuredWidth() - AbstractC0361gm.m8796M(2.0f), measuredHeight, paint);
     }
 }

@@ -1,102 +1,123 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.graphics.Canvas;
+import android.graphics.ColorFilter;
+import android.graphics.Path;
+import android.graphics.Rect;
+import android.graphics.RectF;
+import android.graphics.drawable.Drawable;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class tg2 implements mq9 {
+public final class tg2 extends Drawable {
 
     /* renamed from: a */
-    public final mq9 f70237a;
+    public final Drawable f72190a;
 
     /* renamed from: b */
-    public final boolean f70238b;
+    private Path f72191b;
 
     /* renamed from: c */
-    public boolean f70239c;
+    public final RectF f72192c;
 
     /* renamed from: d */
-    public final /* synthetic */ ug2 f70240d;
+    public final RectF f72193d;
 
-    public tg2(ug2 ug2Var, mq9 mq9Var, boolean z) {
-        this.f70240d = ug2Var;
-        this.f70237a = mq9Var;
-        this.f70238b = z;
+    /* renamed from: e */
+    public boolean f72194e;
+
+    /* renamed from: f */
+    public final float[] f72195f;
+
+    public tg2(Drawable drawable) {
+        C1429po c1429po = new C1429po(this, (byte) 3);
+        this.f72192c = new RectF();
+        this.f72193d = new RectF();
+        this.f72194e = false;
+        this.f72195f = new float[8];
+        Drawable drawable2 = this.f72190a;
+        if (drawable2 != null) {
+            drawable2.setCallback(null);
+        }
+        this.f72190a = drawable;
+        if (drawable != null) {
+            drawable.setBounds(getBounds());
+            this.f72190a.setCallback(c1429po);
+        }
     }
 
-    @Override // p000.mq9
     /* renamed from: a */
-    public final void mo7432a() {
-        this.f70237a.mo7432a();
-    }
-
-    @Override // p000.mq9
-    /* renamed from: b */
-    public final int mo7433b() {
-        int mo7433b = this.f70237a.mo7433b();
-        if (this.f70240d.f72958r != Long.MIN_VALUE) {
-            mo7433b |= 1;
-        }
-        return this.f70238b ? (mo7433b & (-3)) | 4 : mo7433b;
-    }
-
-    @Override // p000.mq9
-    /* renamed from: i */
-    public final boolean mo7436i() {
-        return !this.f70240d.m26539a() && this.f70237a.mo7436i();
-    }
-
-    @Override // p000.mq9
-    /* renamed from: m */
-    public final int mo7437m(long j) {
-        if (this.f70240d.m26539a()) {
-            return -3;
-        }
-        return this.f70237a.mo7437m(j);
-    }
-
-    @Override // p000.mq9
-    /* renamed from: n */
-    public final int mo7438n(nt6 nt6Var, i53 i53Var, int i) {
-        ug2 ug2Var = this.f70240d;
-        if (ug2Var.m26539a()) {
-            return -3;
-        }
-        if (this.f70239c) {
-            i53Var.setFlags(4);
-            return -4;
-        }
-        long mo8973u = ug2Var.mo8973u();
-        int mo7438n = this.f70237a.mo7438n(nt6Var, i53Var, i);
-        if (ug2Var.f72956h != -9223372036854775807L && mo7438n != -3) {
-            ug2Var.f72956h = -9223372036854775807L;
-        }
-        if (mo7438n != -5) {
-            long j = ug2Var.f72958r;
-            if (j == Long.MIN_VALUE || ((mo7438n != -4 || i53Var.f29031e < j) && !(mo7438n == -3 && mo8973u == Long.MIN_VALUE && !i53Var.f29030d))) {
-                return mo7438n;
+    public final void m27812a() {
+        if (this.f72194e) {
+            Path path = this.f72191b;
+            if (path == null) {
+                this.f72191b = new Path();
+            } else {
+                path.rewind();
             }
-            i53Var.clear();
-            i53Var.setFlags(4);
-            this.f70239c = true;
-            return -4;
+            Rect bounds = getBounds();
+            RectF rectF = this.f72192c;
+            rectF.set(bounds);
+            float f = rectF.left;
+            RectF rectF2 = this.f72193d;
+            rectF.left = f + rectF2.left;
+            rectF.top += rectF2.top;
+            rectF.right -= rectF2.right;
+            rectF.bottom -= rectF2.bottom;
+            this.f72191b.addRoundRect(rectF, this.f72195f, Path.Direction.CW);
         }
-        long j2 = ug2Var.f72957n;
-        long j3 = ug2Var.f72958r;
-        uj4 uj4Var = (uj4) nt6Var.f46893c;
-        uj4Var.getClass();
-        int i2 = uj4Var.f73431S;
-        int i3 = uj4Var.f73430R;
-        if (i3 != 0 || i2 != 0) {
-            if (j2 != 0) {
-                i3 = 0;
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void draw(Canvas canvas) {
+        Drawable drawable = this.f72190a;
+        if (drawable != null) {
+            drawable.setBounds(getBounds());
+            if (!this.f72194e) {
+                canvas.save();
+                canvas.clipRect(getBounds());
+                drawable.draw(canvas);
+                canvas.restore();
+                return;
             }
-            if (j3 != Long.MIN_VALUE) {
-                i2 = 0;
-            }
-            tj4 m26749a = uj4Var.m26749a();
-            m26749a.f70648Q = i3;
-            m26749a.f70649R = i2;
-            nt6Var.f46893c = new uj4(m26749a);
+            canvas.save();
+            m27812a();
+            canvas.clipPath(this.f72191b);
+            drawable.draw(canvas);
+            canvas.restore();
         }
-        return -5;
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final int getIntrinsicHeight() {
+        Drawable drawable = this.f72190a;
+        return drawable != null ? drawable.getIntrinsicHeight() : super.getIntrinsicHeight();
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final int getIntrinsicWidth() {
+        Drawable drawable = this.f72190a;
+        return drawable != null ? drawable.getIntrinsicWidth() : super.getIntrinsicWidth();
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final int getOpacity() {
+        return -2;
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void setAlpha(int i) {
+        Drawable drawable = this.f72190a;
+        if (drawable != null) {
+            drawable.setAlpha(i);
+        }
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void setColorFilter(ColorFilter colorFilter) {
+        Drawable drawable = this.f72190a;
+        if (drawable != null) {
+            drawable.setColorFilter(colorFilter);
+        }
     }
 }

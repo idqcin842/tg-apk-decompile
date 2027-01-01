@@ -7,20 +7,20 @@ import android.os.Process;
 import android.service.media.MediaBrowserService;
 import android.widget.Toast;
 import java.util.HashSet;
-import p000.bt6;
-import p000.cs7;
-import p000.lgb;
-import p000.pt6;
-import p000.s76;
+import p000.nu7;
+import p000.rh6;
+import p000.vu6;
+import p000.x96;
+import p000.z3e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class MusicBrowserService extends MediaBrowserService {
     @Override // android.service.media.MediaBrowserService, android.app.Service
     public final void onCreate() {
         super.onCreate();
-        AbstractApplicationC1159a.m18191u();
-        setSessionToken((MediaSession.Token) ((bt6) lgb.m14864a(this).f39319b.f55248b).f6687c.f2477b);
+        AbstractApplicationC1159a.m19120u();
+        setSessionToken((MediaSession.Token) ((vu6) z3e.m33487a(this).f92227b.f31339b).f79898c.f2153b);
     }
 
     @Override // android.service.media.MediaBrowserService
@@ -29,8 +29,8 @@ public class MusicBrowserService extends MediaBrowserService {
             return null;
         }
         if (1000 != i && Process.myUid() != i) {
-            HashSet hashSet = cs7.f10009a;
-            if (i != 1000 && i != Process.myUid() && !cs7.f10009a.contains(str)) {
+            HashSet hashSet = nu7.f48202a;
+            if (i != 1000 && i != Process.myUid() && !nu7.f48202a.contains(str)) {
                 PackageManager packageManager = getPackageManager();
                 try {
                     if (packageManager.checkPermission("android.permission.MEDIA_CONTENT_CONTROL", str) != 0) {
@@ -43,11 +43,11 @@ public class MusicBrowserService extends MediaBrowserService {
                 }
             }
         }
-        lgb.m14864a(this).getClass();
-        if (lgb.m14865b()) {
+        z3e.m33487a(this).getClass();
+        if (z3e.m33488b()) {
             return null;
         }
-        lgb.m14864a(this).getClass();
+        z3e.m33487a(this).getClass();
         Bundle bundle2 = new Bundle();
         bundle2.putBoolean("android.media.browse.CONTENT_STYLE_SUPPORTED", true);
         bundle2.putInt("android.media.browse.CONTENT_STYLE_BROWSABLE_HINT", 2);
@@ -57,13 +57,13 @@ public class MusicBrowserService extends MediaBrowserService {
 
     @Override // android.service.media.MediaBrowserService
     public final void onLoadChildren(String str, MediaBrowserService.Result result) {
-        lgb m14864a = lgb.m14864a(this);
-        m14864a.getClass();
-        if (!lgb.m14865b()) {
+        z3e m33487a = z3e.m33487a(this);
+        m33487a.getClass();
+        if (!z3e.m33488b()) {
             result.detach();
-            m14864a.m14866c(str, new pt6(result, (byte) 13));
+            m33487a.m33489c(str, new rh6(result, (byte) 17));
         } else {
-            Toast.makeText(getApplicationContext(), s76.m24195M0(2131751068, null), 1).show();
+            Toast.makeText(getApplicationContext(), x96.m31732M0(2131751033, null), 1).show();
             stopSelf();
             result.detach();
         }

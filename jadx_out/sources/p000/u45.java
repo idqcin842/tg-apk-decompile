@@ -1,40 +1,57 @@
 package p000;
 
-import android.view.ViewTreeObserver;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class u45 implements ViewTreeObserver.OnPreDrawListener {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class u45 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f72183a;
+    public final /* synthetic */ byte f74306a;
 
     /* renamed from: b */
-    public final /* synthetic */ w55 f72184b;
+    public final /* synthetic */ boolean[] f74307b;
 
-    public /* synthetic */ u45(w55 w55Var, byte b) {
-        this.f72183a = b;
-        this.f72184b = w55Var;
+    /* renamed from: c */
+    public final /* synthetic */ w45 f74308c;
+
+    /* renamed from: d */
+    public final /* synthetic */ ni7 f74309d;
+
+    public /* synthetic */ u45(boolean[] zArr, w45 w45Var, ni7 ni7Var, byte b) {
+        this.f74306a = b;
+        this.f74307b = zArr;
+        this.f74308c = w45Var;
+        this.f74309d = ni7Var;
     }
 
-    @Override // android.view.ViewTreeObserver.OnPreDrawListener
-    public final boolean onPreDraw() {
-        byte b = this.f72183a;
-        w55 w55Var = this.f72184b;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f74306a;
+        ni7 ni7Var = this.f74309d;
+        w45 w45Var = this.f74308c;
+        boolean[] zArr = this.f74307b;
         switch (b) {
             case 0:
-                w55Var.f79448F1.getViewTreeObserver().removeOnPreDrawListener(this);
-                w55Var.f79490P3.m32130h(null);
-                AbstractC1097nl.m16704X3(w55Var.f79534a4);
-                w55Var.f40346b.requestLayout();
+                if (!zArr[0]) {
+                    if (!w45Var.f80672m) {
+                        ni7Var.dismiss();
+                        break;
+                    } else {
+                        AbstractC0361gm.m8914i3(this, 1000L);
+                        break;
+                    }
+                }
                 break;
             default:
-                w55Var.f79448F1.getViewTreeObserver().removeOnPreDrawListener(this);
-                w55Var.f79490P3.m32130h(null);
-                AbstractC1097nl.m16704X3(w55Var.f79534a4);
-                w55Var.f40346b.requestLayout();
+                if (!zArr[0]) {
+                    if (!w45Var.f80672m) {
+                        ni7Var.dismiss();
+                        break;
+                    } else {
+                        AbstractC0361gm.m8914i3(this, 1000L);
+                        break;
+                    }
+                }
                 break;
         }
-        return false;
     }
 }

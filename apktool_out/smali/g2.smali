@@ -1,99 +1,138 @@
 .class public final Lg2;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-
-# static fields
-.field public static final c:Lg2;
-
-.field public static final d:Lg2;
+.super Ljava/lang/Throwable;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Z
-
-.field public final b:Ljava/lang/RuntimeException;
+.field public final synthetic a:B
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public synthetic constructor <init>(Ljava/lang/String;B)V
+    .locals 0
 
     .line 1
-    sget-boolean v0, Ls2;->d:Z
+    iput-byte p2, p0, Lg2;->a:B
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    invoke-direct {p0, p1}, Ljava/lang/Throwable;-><init>(Ljava/lang/String;)V
 
     .line 4
-    if-eqz v0, :cond_0
-
     .line 5
     .line 6
-    sput-object v1, Lg2;->d:Lg2;
+    return-void
+.end method
+
+.method private final declared-synchronized a()Ljava/lang/Throwable;
+    .locals 0
+
+    .line 1
+    monitor-enter p0
+
+    .line 2
+    monitor-exit p0
+
+    .line 3
+    return-object p0
+.end method
+
+.method private final declared-synchronized b()Ljava/lang/Throwable;
+    .locals 0
+
+    .line 1
+    monitor-enter p0
+
+    .line 2
+    monitor-exit p0
+
+    .line 3
+    return-object p0
+.end method
+
+.method private final declared-synchronized c()Ljava/lang/Throwable;
+    .locals 0
+
+    .line 1
+    monitor-enter p0
+
+    .line 2
+    monitor-exit p0
+
+    .line 3
+    return-object p0
+.end method
+
+.method private final declared-synchronized d()Ljava/lang/Throwable;
+    .locals 0
+
+    .line 1
+    monitor-enter p0
+
+    .line 2
+    monitor-exit p0
+
+    .line 3
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public final declared-synchronized fillInStackTrace()Ljava/lang/Throwable;
+    .locals 1
+
+    .line 1
+    iget-byte v0, p0, Lg2;->a:B
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-direct {p0}, Lg2;->d()Ljava/lang/Throwable;
 
     .line 7
     .line 8
-    sput-object v1, Lg2;->c:Lg2;
-
     .line 9
+    return-object p0
+
     .line 10
-    return-void
+    :pswitch_0
+    invoke-direct {p0}, Lg2;->c()Ljava/lang/Throwable;
 
     .line 11
-    :cond_0
-    new-instance v0, Lg2;
-
     .line 12
     .line 13
-    const/4 v2, 0x0
+    return-object p0
 
     .line 14
-    invoke-direct {v0, v2, v1}, Lg2;-><init>(ZLjava/lang/RuntimeException;)V
+    :pswitch_1
+    invoke-direct {p0}, Lg2;->b()Ljava/lang/Throwable;
 
     .line 15
     .line 16
     .line 17
-    sput-object v0, Lg2;->d:Lg2;
+    return-object p0
 
     .line 18
-    .line 19
-    new-instance v0, Lg2;
+    :pswitch_2
+    invoke-direct {p0}, Lg2;->a()Ljava/lang/Throwable;
 
+    .line 19
     .line 20
     .line 21
-    const/4 v2, 0x1
+    return-object p0
 
     .line 22
-    invoke-direct {v0, v2, v1}, Lg2;-><init>(ZLjava/lang/RuntimeException;)V
+    nop
 
     .line 23
-    .line 24
-    .line 25
-    sput-object v0, Lg2;->c:Lg2;
-
-    .line 26
-    .line 27
-    return-void
-.end method
-
-.method public constructor <init>(ZLjava/lang/RuntimeException;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-boolean p1, p0, Lg2;->a:Z
-
-    .line 5
-    .line 6
-    iput-object p2, p0, Lg2;->b:Ljava/lang/RuntimeException;
-
-    .line 7
-    .line 8
-    return-void
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

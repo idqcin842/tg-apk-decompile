@@ -1,90 +1,68 @@
 package p000;
 
-import java.util.ArrayList;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import android.animation.AnimatorSet;
+import android.animation.ObjectAnimator;
+import android.util.Property;
+import android.view.KeyEvent;
+import android.view.View;
+import android.view.ViewTreeObserver;
+import androidx.recyclerview.widget.RecyclerView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class eea implements ft9, kf6 {
+public final class eea implements ViewTreeObserver.OnPreDrawListener {
 
     /* renamed from: a */
-    public final /* synthetic */ gea f15318a;
+    public final /* synthetic */ byte f15301a;
 
-    public /* synthetic */ eea(gea geaVar) {
-        this.f15318a = geaVar;
-    }
+    /* renamed from: b */
+    public final /* synthetic */ int f15302b;
 
-    @Override // p000.ft9
-    /* renamed from: L0 */
-    public final zd6 mo3720L0() {
-        return null;
-    }
-
-    @Override // p000.ft9
-    /* renamed from: Q1 */
-    public final boolean mo3721Q1(int i) {
-        return true;
-    }
-
-    @Override // p000.kf6
     /* renamed from: c */
-    public final boolean mo3346c(lf6 lf6Var, boolean z) {
-        int intValue = ((Integer) lf6Var.getTag()).intValue();
-        gea geaVar = this.f15318a;
-        TLObject m8951E = geaVar.m8951E(intValue);
-        if (!(m8951E instanceof TLRPC.ChannelParticipant)) {
-            return false;
-        }
-        TLRPC.ChannelParticipant channelParticipant = (TLRPC.ChannelParticipant) m8951E;
-        TLRPC.TL_chatChannelParticipant tL_chatChannelParticipant = new TLRPC.TL_chatChannelParticipant();
-        tL_chatChannelParticipant.channelParticipant = channelParticipant;
-        tL_chatChannelParticipant.user_id = w07.m28785C1(channelParticipant.peer);
-        tL_chatChannelParticipant.inviter_id = channelParticipant.inviter_id;
-        tL_chatChannelParticipant.date = channelParticipant.date;
-        return geaVar.f22315s.f45440G1.mo1032g(tL_chatChannelParticipant, true, !z, lf6Var);
+    public final /* synthetic */ KeyEvent.Callback f15303c;
+
+    public /* synthetic */ eea(KeyEvent.Callback callback, int i, byte b) {
+        this.f15301a = b;
+        this.f15303c = callback;
+        this.f15302b = i;
     }
 
-    @Override // p000.ft9
-    /* renamed from: n1 */
-    public final zd6 mo3723n1() {
-        return null;
-    }
-
-    @Override // p000.ft9
-    /* renamed from: o */
-    public final void mo3724o(int i) {
-        gea geaVar = this.f15318a;
-        geaVar.mo2207f();
-        if (i != 1) {
-            return;
-        }
-        int i2 = geaVar.f22314r - 1;
-        geaVar.f22314r = i2;
-        if (i2 != 0) {
-            return;
-        }
-        int i3 = 0;
-        while (true) {
-            nfa nfaVar = geaVar.f22315s;
-            iea[] ieaVarArr = nfaVar.f45542n0;
-            if (i3 >= ieaVarArr.length) {
-                return;
-            }
-            iea ieaVar = ieaVarArr[i3];
-            if (ieaVar.f29828F == 7) {
-                if (geaVar.f22312h == 0) {
-                    ieaVar.f29849w.mo12285e(false, true);
-                } else {
-                    nfaVar.m16423j(ieaVar.f29845h, 0, null);
+    @Override // android.view.ViewTreeObserver.OnPreDrawListener
+    public final boolean onPreDraw() {
+        byte b = this.f15301a;
+        int i = this.f15302b;
+        KeyEvent.Callback callback = this.f15303c;
+        switch (b) {
+            case 0:
+                ufa ufaVar = (ufa) callback;
+                ufaVar.f75480b0[i].getViewTreeObserver().removeOnPreDrawListener(this);
+                ufaVar.m29002O(i);
+                break;
+            default:
+                awe aweVar = (awe) callback;
+                v38 v38Var = aweVar.f3434m1;
+                v38Var.getViewTreeObserver().removeOnPreDrawListener(this);
+                int childCount = v38Var.getChildCount();
+                AnimatorSet animatorSet = new AnimatorSet();
+                for (int i2 = 0; i2 < childCount; i2++) {
+                    View childAt = v38Var.getChildAt(i2);
+                    v38Var.getClass();
+                    int m1267U = RecyclerView.m1267U(childAt);
+                    if (m1267U >= i) {
+                        if (m1267U == 1 && v38Var.getAdapter() == aweVar.f3435n1 && (childAt instanceof q55)) {
+                            childAt = ((q55) childAt).getTextView();
+                        }
+                        childAt.setAlpha(0.0f);
+                        int min = (int) ((Math.min(v38Var.getMeasuredHeight(), Math.max(0, childAt.getTop())) / v38Var.getMeasuredHeight()) * 100.0f);
+                        ObjectAnimator ofFloat = ObjectAnimator.ofFloat(childAt, (Property<View, Float>) View.ALPHA, 0.0f, 1.0f);
+                        ofFloat.setStartDelay(min);
+                        ofFloat.setDuration(200L);
+                        animatorSet.playTogether(ofFloat);
+                    }
                 }
-            }
-            i3++;
+                animatorSet.start();
+                break;
         }
-    }
-
-    @Override // p000.ft9
-    /* renamed from: k2 */
-    public final void mo3722k2(ArrayList arrayList) {
+        return true;
     }
 }

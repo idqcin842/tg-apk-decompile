@@ -1,122 +1,61 @@
 package p000;
 
-import android.app.Activity;
-import android.graphics.Bitmap;
-import android.graphics.BitmapFactory;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.Path;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffColorFilter;
-import android.graphics.PorterDuffXfermode;
-import android.graphics.Rect;
-import android.graphics.Region;
-import android.graphics.drawable.Drawable;
-import android.view.View;
-import org.telegram.messenger.web.R;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class rpb extends View implements cg4 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public abstract class rpb extends TLObject {
+    public long access_hash;
+    public boolean can_change_join_muted;
+    public boolean can_change_messages_enabled;
+    public boolean can_start_video;
+    public boolean creator;
+    public u6c default_send_as;
+    public int flags;
 
-    /* renamed from: a */
-    public final Drawable f64157a;
+    /* renamed from: id */
+    public long f67000id;
+    public String invite_link;
+    public boolean join_date_asc;
+    public boolean join_muted;
+    public boolean messages_enabled;
+    public int participants_count;
+    public int record_start_date;
+    public boolean record_video_active;
+    public boolean rtmp_stream;
+    public int schedule_date;
+    public boolean schedule_start_subscribed;
+    public long send_paid_messages_stars;
+    public int stream_dc_id;
+    public String title;
+    public int unmuted_video_count;
+    public int unmuted_video_limit;
+    public int version;
 
-    /* renamed from: b */
-    public final int f64158b;
-
-    /* renamed from: c */
-    public Bitmap f64159c;
-
-    /* renamed from: d */
-    public final Paint f64160d;
-
-    /* renamed from: e */
-    public final Paint f64161e;
-
-    /* renamed from: f */
-    public float f64162f;
-
-    /* renamed from: h */
-    public final C1545sm f64163h;
-
-    /* renamed from: n */
-    private final Path f64164n;
-
-    public rpb(Activity activity) {
-        super(activity);
-        Paint paint = new Paint(1);
-        this.f64160d = paint;
-        Paint paint2 = new Paint(3);
-        this.f64161e = paint2;
-        this.f64163h = new C1545sm(this, 0L, 350L, d03.f10810h);
-        this.f64164n = new Path();
-        this.f64157a = activity.getResources().getDrawable(R.drawable.media_dual_camera2_shadow).mutate();
-        this.f64158b = R.drawable.media_dual_camera2;
-        paint.setColor(-1);
-        paint2.setXfermode(new PorterDuffXfermode(PorterDuff.Mode.DST_OUT));
-    }
-
-    @Override // android.view.View
-    public final void onAttachedToWindow() {
-        super.onAttachedToWindow();
-        if (this.f64159c == null) {
-            this.f64159c = BitmapFactory.decodeResource(getResources(), this.f64158b);
+    public static rpb TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
+        TLObject tL_groupCall_layer201;
+        switch (i) {
+            case TLRPC.TL_groupCall_layer201.constructor /* -839330845 */:
+                tL_groupCall_layer201 = new TLRPC.TL_groupCall_layer201();
+                break;
+            case TLRPC.TL_groupCall_layer201_2.constructor /* -711498484 */:
+                tL_groupCall_layer201 = new TLRPC.TL_groupCall_layer201_2();
+                break;
+            case aqb.constructor /* -273500649 */:
+                tL_groupCall_layer201 = new aqb();
+                break;
+            case 1429932961:
+                tL_groupCall_layer201 = new cqb();
+                break;
+            case 2004925620:
+                tL_groupCall_layer201 = new bqb();
+                break;
+            default:
+                tL_groupCall_layer201 = null;
+                break;
         }
-    }
-
-    @Override // android.view.View
-    public final void onDetachedFromWindow() {
-        super.onDetachedFromWindow();
-        Bitmap bitmap = this.f64159c;
-        if (bitmap != null) {
-            bitmap.recycle();
-            this.f64159c = null;
-        }
-    }
-
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        super.onDraw(canvas);
-        float m24800e = this.f64163h.m24800e(false, this.f64162f);
-        Drawable drawable = this.f64157a;
-        int intrinsicWidth = drawable.getIntrinsicWidth();
-        int intrinsicHeight = drawable.getIntrinsicHeight();
-        Rect rect = AbstractC1097nl.f46077Q;
-        rect.set((getWidth() - intrinsicWidth) / 2, (getHeight() - intrinsicHeight) / 2, (getWidth() + intrinsicWidth) / 2, (getHeight() + intrinsicHeight) / 2);
-        if (m24800e <= 0.0f) {
-            drawable.setBounds(rect);
-            drawable.draw(canvas);
-        } else if (m24800e < 1.0f) {
-            canvas.save();
-            this.f64164n.rewind();
-            this.f64164n.addCircle(getWidth() / 2.0f, getHeight() / 2.0f, AbstractC1097nl.m16645M(16.0f) * m24800e, Path.Direction.CW);
-            canvas.clipPath(this.f64164n, Region.Op.DIFFERENCE);
-            drawable.setBounds(rect);
-            drawable.draw(canvas);
-            canvas.restore();
-        }
-        if (m24800e > 0.0f) {
-            canvas.saveLayerAlpha(0.0f, 0.0f, getWidth(), getHeight(), zk7.f90703d4, 31);
-            canvas.drawCircle(getWidth() / 2.0f, getHeight() / 2.0f, AbstractC1097nl.m16645M(16.0f) * m24800e, this.f64160d);
-            canvas.save();
-            Bitmap bitmap = this.f64159c;
-            if (bitmap != null) {
-                canvas.drawBitmap(bitmap, (Rect) null, rect, this.f64161e);
-            }
-            canvas.restore();
-            canvas.restore();
-        }
-    }
-
-    @Override // p000.cg4
-    public void setInvert(float f) {
-        this.f64157a.setColorFilter(new PorterDuffColorFilter(fk2.m7629f(f, -1, -16777216), PorterDuff.Mode.MULTIPLY));
-        this.f64160d.setColor(fk2.m7629f(f, -1, -16777216));
-    }
-
-    public void setValue(boolean z) {
-        this.f64162f = z ? 1.0f : 0.0f;
-        invalidate();
+        return (rpb) TLObject.TLdeserialize("GroupCall", tL_groupCall_layer201, inputSerializedData, i, z);
     }
 }

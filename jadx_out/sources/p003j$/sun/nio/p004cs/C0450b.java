@@ -6,23 +6,23 @@ import java.nio.charset.CharsetEncoder;
 import java.nio.charset.CoderResult;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.sun.nio.cs.b */
 /* loaded from: classes4.dex */
 public final class C0450b extends CharsetEncoder {
 
     /* renamed from: a */
-    public final C0453e f31792a;
+    public final C0453e f31814a;
 
     public C0450b(C0451c c0451c) {
         super(c0451c, 1.0f, 1.0f);
         C0453e c0453e = new C0453e();
-        c0453e.f31795a = CoderResult.UNDERFLOW;
-        this.f31792a = c0453e;
+        c0453e.f31817a = CoderResult.UNDERFLOW;
+        this.f31814a = c0453e;
     }
 
     /* renamed from: a */
-    public static int m12289a(char[] cArr, int i, byte[] bArr, int i2, int i3) {
+    public static int m12237a(char[] cArr, int i, byte[] bArr, int i2, int i3) {
         int i4 = 0;
         if (i3 <= 0) {
             return 0;
@@ -76,12 +76,12 @@ public final class C0450b extends CharsetEncoder {
                     }
                     char c = charBuffer.get();
                     if (c > 255) {
-                        int m12290a = this.f31792a.m12290a(c, charBuffer);
-                        C0453e c0453e = this.f31792a;
-                        if (m12290a < 0) {
-                            coderResult = c0453e.f31795a;
+                        int m12238a = this.f31814a.m12238a(c, charBuffer);
+                        C0453e c0453e = this.f31814a;
+                        if (m12238a < 0) {
+                            coderResult = c0453e.f31817a;
                         } else {
-                            coderResult = CoderResult.unmappableForLength(c0453e.f31796b ? 2 : 1);
+                            coderResult = CoderResult.unmappableForLength(c0453e.f31818b ? 2 : 1);
                         }
                     } else {
                         if (!byteBuffer.hasRemaining()) {
@@ -116,16 +116,16 @@ public final class C0450b extends CharsetEncoder {
             i = i2;
         }
         try {
-            int m12289a = m12289a(array, position2, array2, position3, i);
-            int i3 = position2 + m12289a;
-            int i4 = position3 + m12289a;
-            if (m12289a != i) {
-                int m12291b = this.f31792a.m12291b(array[i3], array, i3, limit);
-                C0453e c0453e2 = this.f31792a;
-                if (m12291b < 0) {
-                    coderResult2 = c0453e2.f31795a;
+            int m12237a = m12237a(array, position2, array2, position3, i);
+            int i3 = position2 + m12237a;
+            int i4 = position3 + m12237a;
+            if (m12237a != i) {
+                int m12239b = this.f31814a.m12239b(array[i3], array, i3, limit);
+                C0453e c0453e2 = this.f31814a;
+                if (m12239b < 0) {
+                    coderResult2 = c0453e2.f31817a;
                 } else {
-                    coderResult2 = CoderResult.unmappableForLength(c0453e2.f31796b ? 2 : 1);
+                    coderResult2 = CoderResult.unmappableForLength(c0453e2.f31818b ? 2 : 1);
                 }
             } else {
                 coderResult2 = i < i2 ? CoderResult.OVERFLOW : CoderResult.UNDERFLOW;

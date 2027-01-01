@@ -1,107 +1,110 @@
 package p000;
 
-import android.graphics.SurfaceTexture;
-import android.view.Surface;
-import android.view.SurfaceHolder;
-import android.view.TextureView;
-import java.util.ArrayList;
+import java.util.Arrays;
+import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class r14 implements acc, n40, SurfaceHolder.Callback, TextureView.SurfaceTextureListener {
+public final class r14 implements od7 {
+
+    /* renamed from: g */
+    public static final nl4 f64469g;
+
+    /* renamed from: h */
+    public static final nl4 f64470h;
 
     /* renamed from: a */
-    public final /* synthetic */ w14 f61884a;
+    public final String f64471a;
 
-    public r14(w14 w14Var) {
-        this.f61884a = w14Var;
+    /* renamed from: b */
+    public final String f64472b;
+
+    /* renamed from: c */
+    public final long f64473c;
+
+    /* renamed from: d */
+    public final long f64474d;
+
+    /* renamed from: e */
+    public final byte[] f64475e;
+
+    /* renamed from: f */
+    public int f64476f;
+
+    static {
+        ml4 ml4Var = new ml4();
+        ml4Var.f44384s = zd7.m34040n("application/id3");
+        f64469g = new nl4(ml4Var);
+        ml4 ml4Var2 = new ml4();
+        ml4Var2.f44384s = zd7.m34040n("application/x-scte35");
+        f64470h = new nl4(ml4Var2);
     }
 
-    @Override // android.view.TextureView.SurfaceTextureListener
-    public final void onSurfaceTextureAvailable(SurfaceTexture surfaceTexture, int i, int i2) {
-        w14 w14Var = this.f61884a;
-        ac2 ac2Var = w14Var.f79031s0;
-        if (ac2Var != null) {
-            ac2Var.execute(new wm1((Object) this, (Object) surfaceTexture, i, i2, (byte) 5));
-            return;
-        }
-        Surface surface = new Surface(surfaceTexture);
-        w14Var.m29206q1(surface);
-        w14Var.f78988U = surface;
-        w14Var.m29195f1(i, i2);
+    public r14(String str, String str2, long j, long j2, byte[] bArr) {
+        this.f64471a = str;
+        this.f64472b = str2;
+        this.f64473c = j;
+        this.f64474d = j2;
+        this.f64475e = bArr;
     }
 
-    @Override // android.view.TextureView.SurfaceTextureListener
-    public final boolean onSurfaceTextureDestroyed(SurfaceTexture surfaceTexture) {
-        w14 w14Var = this.f61884a;
-        ArrayList arrayList = w14Var.f79033t0;
-        int size = arrayList.size();
-        int i = 0;
-        while (i < size) {
-            Object obj = arrayList.get(i);
-            i++;
-            if (((obc) ((gbc) obj)).f48561K.onSurfaceDestroyed(surfaceTexture)) {
-                return false;
-            }
+    @Override // p000.od7
+    /* renamed from: a */
+    public final nl4 mo4792a() {
+        String str = this.f64471a;
+        str.getClass();
+        switch (str) {
+            case "urn:scte:scte35:2014:bin":
+                return f64470h;
+            case "https://aomedia.org/emsg/ID3":
+            case "https://developer.apple.com/streaming/emsg-id3":
+                return f64469g;
+            default:
+                return null;
         }
-        ac2 ac2Var = w14Var.f79031s0;
-        if (ac2Var != null) {
-            ac2Var.execute(new tr3(this, surfaceTexture));
+    }
+
+    @Override // p000.od7
+    /* renamed from: c */
+    public final byte[] mo4794c() {
+        if (mo4792a() != null) {
+            return this.f64475e;
+        }
+        return null;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
             return true;
         }
-        w14Var.m29206q1(null);
-        w14Var.m29195f1(0, 0);
-        return true;
+        if (obj == null || r14.class != obj.getClass()) {
+            return false;
+        }
+        r14 r14Var = (r14) obj;
+        return this.f64473c == r14Var.f64473c && this.f64474d == r14Var.f64474d && Objects.equals(this.f64471a, r14Var.f64471a) && this.f64472b.equals(r14Var.f64472b) && Arrays.equals(this.f64475e, r14Var.f64475e);
     }
 
-    @Override // android.view.TextureView.SurfaceTextureListener
-    public final void onSurfaceTextureSizeChanged(SurfaceTexture surfaceTexture, int i, int i2) {
-        w14 w14Var = this.f61884a;
-        ac2 ac2Var = w14Var.f79031s0;
-        if (ac2Var != null) {
-            ac2Var.execute(new RunnableC1402ot(this, surfaceTexture, i, i2));
-        } else {
-            w14Var.m29195f1(i, i2);
+    public final int hashCode() {
+        int i = this.f64476f;
+        if (i != 0) {
+            return i;
         }
+        String str = this.f64471a;
+        int m23205k = pp2.m23205k((527 + (str != null ? str.hashCode() : 0)) * 31, 31, this.f64472b);
+        long j = this.f64473c;
+        int i2 = (m23205k + ((int) (j ^ (j >>> 32)))) * 31;
+        long j2 = this.f64474d;
+        int hashCode = Arrays.hashCode(this.f64475e) + ((i2 + ((int) (j2 ^ (j2 >>> 32)))) * 31);
+        this.f64476f = hashCode;
+        return hashCode;
     }
 
-    @Override // android.view.TextureView.SurfaceTextureListener
-    public final void onSurfaceTextureUpdated(SurfaceTexture surfaceTexture) {
-        w14 w14Var = this.f61884a;
-        ac2 ac2Var = w14Var.f79031s0;
-        if (ac2Var != null) {
-            ac2Var.execute(new ow3(this, surfaceTexture, (byte) 7));
-            return;
-        }
-        ArrayList arrayList = w14Var.f79033t0;
-        int size = arrayList.size();
-        int i = 0;
-        while (i < size) {
-            Object obj = arrayList.get(i);
-            i++;
-            ((obc) ((gbc) obj)).f48561K.onSurfaceTextureUpdated(surfaceTexture);
-        }
+    public final String toString() {
+        return "EMSG: scheme=" + this.f64471a + ", id=" + this.f64474d + ", durationMs=" + this.f64473c + ", value=" + this.f64472b;
     }
 
-    @Override // android.view.SurfaceHolder.Callback
-    public final void surfaceChanged(SurfaceHolder surfaceHolder, int i, int i2, int i3) {
-        this.f61884a.m29195f1(i2, i3);
-    }
-
-    @Override // android.view.SurfaceHolder.Callback
-    public final void surfaceCreated(SurfaceHolder surfaceHolder) {
-        w14 w14Var = this.f61884a;
-        if (w14Var.f78990W) {
-            w14Var.m29206q1(surfaceHolder.getSurface());
-        }
-    }
-
-    @Override // android.view.SurfaceHolder.Callback
-    public final void surfaceDestroyed(SurfaceHolder surfaceHolder) {
-        w14 w14Var = this.f61884a;
-        if (w14Var.f78990W) {
-            w14Var.m29206q1(null);
-        }
-        w14Var.m29195f1(0, 0);
+    @Override // p000.od7
+    /* renamed from: b */
+    public final void mo4793b(er6 er6Var) {
     }
 }

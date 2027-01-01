@@ -8,12 +8,12 @@ import java.util.Arrays;
 import java.util.List;
 import org.webrtc.CameraSession;
 import org.webrtc.CameraVideoCapturer;
-import p000.AbstractC1442pw;
-import p000.im4;
-import p000.ix5;
-import p000.op2;
+import p000.AbstractC0409hx;
+import p000.kp5;
+import p000.pp2;
+import p000.ui4;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 abstract class CameraCapturer implements CameraVideoCapturer {
     private static final int MAX_OPEN_CAMERA_ATTEMPTS = 3;
@@ -42,7 +42,7 @@ abstract class CameraCapturer implements CameraVideoCapturer {
         @Override // org.webrtc.CameraSession.CreateSessionCallback
         public void onDone(CameraSession cameraSession) {
             CameraCapturer.this.checkIsOnCameraThread();
-            Logging.m20926d(CameraCapturer.TAG, "Create session done. Switch state: " + CameraCapturer.this.switchState);
+            Logging.m21928d(CameraCapturer.TAG, "Create session done. Switch state: " + CameraCapturer.this.switchState);
             CameraCapturer.this.uiThreadHandler.removeCallbacks(CameraCapturer.this.openCameraTimeoutRunnable);
             synchronized (CameraCapturer.this.stateLock) {
                 CameraCapturer.this.capturerObserver.onCapturerStarted(true);
@@ -80,7 +80,7 @@ abstract class CameraCapturer implements CameraVideoCapturer {
                 CameraCapturer cameraCapturer = CameraCapturer.this;
                 cameraCapturer.openAttemptsRemaining--;
                 if (CameraCapturer.this.openAttemptsRemaining <= 0) {
-                    Logging.m20930w(CameraCapturer.TAG, "Opening camera failed, passing: " + str);
+                    Logging.m21932w(CameraCapturer.TAG, "Opening camera failed, passing: " + str);
                     CameraCapturer.this.sessionOpening = false;
                     CameraCapturer.this.stateLock.notifyAll();
                     SwitchState switchState = CameraCapturer.this.switchState;
@@ -100,7 +100,7 @@ abstract class CameraCapturer implements CameraVideoCapturer {
                         cameraCapturer2.eventsHandler.onCameraError(str);
                     }
                 } else {
-                    Logging.m20930w(CameraCapturer.TAG, "Opening camera failed, retry: " + str);
+                    Logging.m21932w(CameraCapturer.TAG, "Opening camera failed, retry: " + str);
                     CameraCapturer.this.createSessionInternal(CameraCapturer.OPEN_CAMERA_DELAY_MS);
                 }
             }
@@ -114,7 +114,7 @@ abstract class CameraCapturer implements CameraVideoCapturer {
                 if (cameraSession == CameraCapturer.this.currentSession || CameraCapturer.this.currentSession == null) {
                     CameraCapturer.this.eventsHandler.onCameraClosed();
                 } else {
-                    Logging.m20926d(CameraCapturer.TAG, "onCameraClosed from another session.");
+                    Logging.m21928d(CameraCapturer.TAG, "onCameraClosed from another session.");
                 }
             }
         }
@@ -124,7 +124,7 @@ abstract class CameraCapturer implements CameraVideoCapturer {
             CameraCapturer.this.checkIsOnCameraThread();
             synchronized (CameraCapturer.this.stateLock) {
                 if (cameraSession != CameraCapturer.this.currentSession) {
-                    Logging.m20930w(CameraCapturer.TAG, "onCameraDisconnected from another session.");
+                    Logging.m21932w(CameraCapturer.TAG, "onCameraDisconnected from another session.");
                 } else {
                     CameraCapturer.this.eventsHandler.onCameraDisconnected();
                     CameraCapturer.this.stopCapture();
@@ -140,7 +140,7 @@ abstract class CameraCapturer implements CameraVideoCapturer {
                     CameraCapturer.this.eventsHandler.onCameraError(str);
                     CameraCapturer.this.stopCapture();
                 } else {
-                    Logging.m20930w(CameraCapturer.TAG, "onCameraError from another session: " + str);
+                    Logging.m21932w(CameraCapturer.TAG, "onCameraError from another session: " + str);
                 }
             }
         }
@@ -150,7 +150,7 @@ abstract class CameraCapturer implements CameraVideoCapturer {
             CameraCapturer.this.checkIsOnCameraThread();
             synchronized (CameraCapturer.this.stateLock) {
                 if (CameraCapturer.this.currentSession != null) {
-                    Logging.m20930w(CameraCapturer.TAG, "onCameraOpening while session was open.");
+                    Logging.m21932w(CameraCapturer.TAG, "onCameraOpening while session was open.");
                 } else {
                     CameraCapturer.this.eventsHandler.onCameraOpening(CameraCapturer.this.cameraName);
                 }
@@ -162,7 +162,7 @@ abstract class CameraCapturer implements CameraVideoCapturer {
             CameraCapturer.this.checkIsOnCameraThread();
             synchronized (CameraCapturer.this.stateLock) {
                 if (cameraSession != CameraCapturer.this.currentSession) {
-                    Logging.m20930w(CameraCapturer.TAG, "onFrameCaptured from another session.");
+                    Logging.m21932w(CameraCapturer.TAG, "onFrameCaptured from another session.");
                     return;
                 }
                 if (!CameraCapturer.this.firstFrameObserved) {
@@ -183,7 +183,7 @@ abstract class CameraCapturer implements CameraVideoCapturer {
     private final Object stateLock = new Object();
     private SwitchState switchState = SwitchState.IDLE;
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     enum SwitchState {
         IDLE,
         PENDING,
@@ -221,13 +221,13 @@ abstract class CameraCapturer implements CameraVideoCapturer {
         List asList = Arrays.asList(cameraEnumerator.getDeviceNames());
         this.uiThreadHandler = new Handler(Looper.getMainLooper());
         if (asList.isEmpty()) {
-            im4.m11831l("No cameras attached.");
+            ui4.m29127n("No cameras attached.");
             throw null;
         }
         if (asList.contains(this.cameraName)) {
             return;
         }
-        ix5.m12226k(AbstractC1442pw.m22210m(new StringBuilder("Camera name "), this.cameraName, " does not match any known camera device."));
+        kp5.m14729j(AbstractC0409hx.m11231l(new StringBuilder("Camera name "), this.cameraName, " does not match any known camera device."));
         throw null;
     }
 
@@ -236,8 +236,8 @@ abstract class CameraCapturer implements CameraVideoCapturer {
         if (Thread.currentThread() == this.cameraThreadHandler.getLooper().getThread()) {
             return;
         }
-        Logging.m20927e(TAG, "Check is on camera thread failed.");
-        im4.m11831l("Not on camera thread.");
+        Logging.m21929e(TAG, "Check is on camera thread failed.");
+        ui4.m29127n("Not on camera thread.");
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -254,7 +254,7 @@ abstract class CameraCapturer implements CameraVideoCapturer {
 
     /* JADX INFO: Access modifiers changed from: private */
     public void reportCameraSwitchError(String str, CameraVideoCapturer.CameraSwitchHandler cameraSwitchHandler) {
-        Logging.m20927e(TAG, str);
+        Logging.m21929e(TAG, str);
         if (cameraSwitchHandler != null) {
             cameraSwitchHandler.onCameraSwitchError(str);
         }
@@ -262,9 +262,9 @@ abstract class CameraCapturer implements CameraVideoCapturer {
 
     /* JADX INFO: Access modifiers changed from: private */
     public void switchCameraInternal(CameraVideoCapturer.CameraSwitchHandler cameraSwitchHandler, String str) {
-        Logging.m20926d(TAG, "switchCamera internal");
+        Logging.m21928d(TAG, "switchCamera internal");
         if (!Arrays.asList(this.cameraEnumerator.getDeviceNames()).contains(str)) {
-            reportCameraSwitchError(AbstractC1442pw.m22208k("Attempted to switch to unknown camera device ", str), cameraSwitchHandler);
+            reportCameraSwitchError(AbstractC0409hx.m11229j("Attempted to switch to unknown camera device ", str), cameraSwitchHandler);
             return;
         }
         synchronized (this.stateLock) {
@@ -284,7 +284,7 @@ abstract class CameraCapturer implements CameraVideoCapturer {
                 return;
             }
             this.switchState = SwitchState.IN_PROGRESS;
-            Logging.m20926d(TAG, "switchCamera: Stopping session");
+            Logging.m21928d(TAG, "switchCamera: Stopping session");
             this.cameraStatistics.release();
             this.cameraStatistics = null;
             final CameraSession cameraSession = this.currentSession;
@@ -299,7 +299,7 @@ abstract class CameraCapturer implements CameraVideoCapturer {
             this.sessionOpening = true;
             this.openAttemptsRemaining = 1;
             createSessionInternal(0);
-            Logging.m20926d(TAG, "switchCamera done");
+            Logging.m21928d(TAG, "switchCamera done");
         }
     }
 
@@ -310,9 +310,9 @@ abstract class CameraCapturer implements CameraVideoCapturer {
 
     @Override // org.webrtc.VideoCapturer
     public void changeCaptureFormat(int i, int i2, int i3) {
-        StringBuilder m17881n = op2.m17881n("changeCaptureFormat: ", i, "x", i2, "@");
-        m17881n.append(i3);
-        Logging.m20926d(TAG, m17881n.toString());
+        StringBuilder m23209o = pp2.m23209o("changeCaptureFormat: ", i, "x", i2, "@");
+        m23209o.append(i3);
+        Logging.m21928d(TAG, m23209o.toString());
         synchronized (this.stateLock) {
             stopCapture();
             startCapture(i, i2, i3);
@@ -323,7 +323,7 @@ abstract class CameraCapturer implements CameraVideoCapturer {
 
     @Override // org.webrtc.VideoCapturer
     public void dispose() {
-        Logging.m20926d(TAG, "dispose");
+        Logging.m21928d(TAG, "dispose");
         stopCapture();
     }
 
@@ -363,9 +363,9 @@ abstract class CameraCapturer implements CameraVideoCapturer {
         if (thread != null) {
             StackTraceElement[] stackTrace = thread.getStackTrace();
             if (stackTrace.length > 0) {
-                Logging.m20926d(TAG, "CameraCapturer stack trace:");
+                Logging.m21928d(TAG, "CameraCapturer stack trace:");
                 for (StackTraceElement stackTraceElement : stackTrace) {
-                    Logging.m20926d(TAG, stackTraceElement.toString());
+                    Logging.m21928d(TAG, stackTraceElement.toString());
                 }
             }
         }
@@ -378,16 +378,16 @@ abstract class CameraCapturer implements CameraVideoCapturer {
 
     @Override // org.webrtc.VideoCapturer
     public void startCapture(int i, int i2, int i3) {
-        StringBuilder m17881n = op2.m17881n("startCapture: ", i, "x", i2, "@");
-        m17881n.append(i3);
-        Logging.m20926d(TAG, m17881n.toString());
+        StringBuilder m23209o = pp2.m23209o("startCapture: ", i, "x", i2, "@");
+        m23209o.append(i3);
+        Logging.m21928d(TAG, m23209o.toString());
         if (this.applicationContext == null) {
-            im4.m11831l("CameraCapturer must be initialized before calling startCapture.");
+            ui4.m29127n("CameraCapturer must be initialized before calling startCapture.");
             return;
         }
         synchronized (this.stateLock) {
             if (this.sessionOpening || this.currentSession != null) {
-                Logging.m20930w(TAG, "Session already open");
+                Logging.m21932w(TAG, "Session already open");
                 return;
             }
             this.width = i;
@@ -401,20 +401,20 @@ abstract class CameraCapturer implements CameraVideoCapturer {
 
     @Override // org.webrtc.VideoCapturer
     public void stopCapture() {
-        Logging.m20926d(TAG, "Stop capture");
+        Logging.m21928d(TAG, "Stop capture");
         synchronized (this.stateLock) {
             while (this.sessionOpening) {
-                Logging.m20926d(TAG, "Stop capture: Waiting for session to open");
+                Logging.m21928d(TAG, "Stop capture: Waiting for session to open");
                 try {
                     this.stateLock.wait();
                 } catch (InterruptedException unused) {
-                    Logging.m20930w(TAG, "Stop capture interrupted while waiting for the session to open.");
+                    Logging.m21932w(TAG, "Stop capture interrupted while waiting for the session to open.");
                     Thread.currentThread().interrupt();
                     return;
                 }
             }
             if (this.currentSession != null) {
-                Logging.m20926d(TAG, "Stop capture: Nulling session");
+                Logging.m21928d(TAG, "Stop capture: Nulling session");
                 this.cameraStatistics.release();
                 this.cameraStatistics = null;
                 final CameraSession cameraSession = this.currentSession;
@@ -427,15 +427,15 @@ abstract class CameraCapturer implements CameraVideoCapturer {
                 this.currentSession = null;
                 this.capturerObserver.onCapturerStopped();
             } else {
-                Logging.m20926d(TAG, "Stop capture: No session open");
+                Logging.m21928d(TAG, "Stop capture: No session open");
             }
         }
-        Logging.m20926d(TAG, "Stop capture done");
+        Logging.m21928d(TAG, "Stop capture done");
     }
 
     @Override // org.webrtc.CameraVideoCapturer
     public void switchCamera(final CameraVideoCapturer.CameraSwitchHandler cameraSwitchHandler) {
-        Logging.m20926d(TAG, "switchCamera");
+        Logging.m21928d(TAG, "switchCamera");
         this.cameraThreadHandler.post(new Runnable() { // from class: org.webrtc.CameraCapturer.7
             @Override // java.lang.Runnable
             public void run() {
@@ -453,7 +453,7 @@ abstract class CameraCapturer implements CameraVideoCapturer {
 
     @Override // org.webrtc.CameraVideoCapturer
     public void switchCamera(final CameraVideoCapturer.CameraSwitchHandler cameraSwitchHandler, final String str) {
-        Logging.m20926d(TAG, "switchCamera");
+        Logging.m21928d(TAG, "switchCamera");
         this.cameraThreadHandler.post(new Runnable() { // from class: org.webrtc.CameraCapturer.8
             @Override // java.lang.Runnable
             public void run() {

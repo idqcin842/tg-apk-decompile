@@ -1,24 +1,21 @@
 package p000;
 
-import android.content.Intent;
-import android.os.Bundle;
-import android.view.KeyEvent;
+import android.os.Handler;
+import android.os.Looper;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public abstract class ebe {
+
     /* renamed from: a */
-    public static KeyEvent m6395a(Intent intent) {
-        Bundle extras = intent.getExtras();
-        if (extras != null) {
-            try {
-                if (extras.containsKey("android.intent.extra.KEY_EVENT")) {
-                    return (KeyEvent) extras.getParcelable("android.intent.extra.KEY_EVENT");
-                }
-            } catch (RuntimeException e) {
-                pbd.m21636g("DefaultActionFactory", "Failed to get parcelable key event", e);
-            }
+    public static final Handler f15029a = new Handler(Looper.getMainLooper());
+
+    /* renamed from: a */
+    public static void m5940a(Runnable runnable) {
+        if (Looper.getMainLooper() == Looper.myLooper()) {
+            runnable.run();
+        } else {
+            f15029a.post(runnable);
         }
-        return null;
     }
 }

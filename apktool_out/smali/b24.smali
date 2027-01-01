@@ -1,20 +1,14 @@
 .class public final Lb24;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Ljava/util/ArrayList;
-
-.field public final b:Lsga;
-
-.field public final c:I
-
-.field public final d:J
+.field public final a:Lyv8;
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/ArrayList;Lsga;IJ)V
+.method public constructor <init>(Lyv8;)V
     .locals 0
 
     .line 1
@@ -23,21 +17,9 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lb24;->a:Ljava/util/ArrayList;
+    iput-object p1, p0, Lb24;->a:Lyv8;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lb24;->b:Lsga;
-
-    .line 7
-    .line 8
-    iput p3, p0, Lb24;->c:I
-
-    .line 9
-    .line 10
-    iput-wide p4, p0, Lb24;->d:J
-
-    .line 11
-    .line 12
     return-void
 .end method

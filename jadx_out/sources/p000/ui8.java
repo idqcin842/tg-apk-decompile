@@ -1,134 +1,239 @@
 package p000;
 
-import android.graphics.Bitmap;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffColorFilter;
-import android.graphics.PorterDuffXfermode;
-import android.graphics.drawable.Drawable;
-import org.telegram.messenger.AbstractApplicationC1159a;
+import android.content.Context;
+import android.view.MotionEvent;
+import android.view.View;
+import android.widget.FrameLayout;
+import org.telegram.messenger.Utilities;
 import org.telegram.messenger.web.R;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class ui8 {
-
-    /* renamed from: j */
-    public static ui8 f73337j;
+public final class ui8 extends AbstractC1224e {
 
     /* renamed from: a */
-    public final ti8 f73338a;
+    public final long f75680a;
 
     /* renamed from: b */
-    public final Paint f73339b;
+    public aka f75681b;
 
     /* renamed from: c */
-    public Paint f73340c;
+    public x36 f75682c;
 
     /* renamed from: d */
-    public final Drawable f73341d;
+    public ite f75683d;
 
     /* renamed from: e */
-    public final Drawable f73342e;
+    public jia f75684e;
 
     /* renamed from: f */
-    public si8 f73343f;
-
-    /* renamed from: g */
-    public si8 f73344g;
+    public final boolean f75685f;
 
     /* renamed from: h */
-    public final si8 f73345h;
+    public final long f75686h;
 
-    /* renamed from: i */
-    public int f73346i;
+    /* renamed from: n */
+    public boolean f75687n;
 
-    public ui8() {
-        ti8 ti8Var = new ti8(gkb.f23077Ak, gkb.f23101Bk, gkb.f23125Ck, gkb.f23149Dk, null);
-        this.f73338a = ti8Var;
-        ti8 ti8Var2 = new ti8(gkb.f23545Uk, gkb.f23568Vk, -1, -1, null);
-        this.f73339b = ti8Var.f70585f;
-        this.f73342e = AbstractApplicationC1159a.f50188b.getDrawable(R.drawable.msg_premium_liststar).mutate();
-        this.f73343f = m26730c(AbstractApplicationC1159a.f50188b.getDrawable(R.drawable.msg_settings_premium), ti8Var);
-        this.f73345h = m26730c(AbstractApplicationC1159a.f50188b.getDrawable(R.drawable.msg_settings_premium), ti8Var2);
-        this.f73344g = m26730c(AbstractApplicationC1159a.f50188b.getDrawable(R.drawable.msg_premium_normal), ti8Var);
-        this.f73341d = AbstractApplicationC1159a.f50188b.getDrawable(R.drawable.msg_premium_liststar).mutate();
-        ti8Var.m25823a();
-        m26733b();
-    }
+    /* renamed from: r */
+    public long f75688r;
 
-    /* renamed from: c */
-    public static si8 m26730c(Drawable drawable, ti8 ti8Var) {
-        if (drawable == null) {
-            return null;
+    /* renamed from: s */
+    public k62 f75689s;
+
+    /* renamed from: w */
+    public boolean f75690w;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public ui8(long j) {
+        super(null);
+        kjb kjbVar = null;
+        this.f75690w = true;
+        this.f75680a = j;
+        kjb m25636O0 = getMessagesController().m25636O0(Long.valueOf(j));
+        if (m25636O0 != null && m25636O0.linked_monoforum_id != 0) {
+            kjbVar = getMessagesController().m25636O0(Long.valueOf(m25636O0.linked_monoforum_id));
         }
-        int intrinsicWidth = drawable.getIntrinsicWidth();
-        int minimumHeight = drawable.getMinimumHeight();
-        Bitmap createBitmap = Bitmap.createBitmap(intrinsicWidth, minimumHeight, Bitmap.Config.ARGB_8888);
-        Canvas canvas = new Canvas(createBitmap);
-        drawable.setBounds(0, 0, intrinsicWidth, minimumHeight);
-        drawable.draw(canvas);
-        ti8Var.f70585f.setXfermode(new PorterDuffXfermode(PorterDuff.Mode.SRC_IN));
-        ti8Var.m25825d(0, -intrinsicWidth, 0, intrinsicWidth, 0.0f, minimumHeight);
-        canvas.drawRect(0.0f, 0.0f, intrinsicWidth, minimumHeight, ti8Var.f70585f);
-        ti8Var.f70585f.setXfermode(null);
-        int[] iArr = ti8Var.f70591l;
-        si8 si8Var = new si8(AbstractApplicationC1159a.f50188b.getResources(), createBitmap);
-        si8Var.f66801b = drawable;
-        int[] iArr2 = new int[iArr.length];
-        si8Var.f66800a = iArr2;
-        System.arraycopy(iArr, 0, iArr2, 0, iArr.length);
-        return si8Var;
+        long j2 = kjbVar != null ? kjbVar.send_paid_messages_stars : 0L;
+        boolean z = m25636O0 != null && m25636O0.broadcast_messages_allowed;
+        this.f75685f = z;
+        long m19085k = Utilities.m19085k(z ? j2 : getMessagesController().f65581r4.f38641c.m28055f(), getMessagesController().f65581r4.f38625Y1.m14426f(), 0L);
+        this.f75686h = m19085k;
+        this.f75687n = z;
+        this.f75688r = m19085k;
     }
 
-    /* renamed from: d */
-    public static ui8 m26731d() {
-        ui8 ui8Var = f73337j;
-        if (ui8Var != null) {
-            return ui8Var;
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final View createView(Context context) {
+        this.simpleActionBar.setBackButtonImage(R.drawable.ic_ab_back);
+        this.simpleActionBar.setTitle(x96.m31732M0(2131746660, null));
+        this.simpleActionBar.setActionBarMenuOnItemClick(new gr5(this, (byte) 27));
+        this.f75684e = this.simpleActionBar.m8574E(1, x96.m31732M0(2131745508, null), null, null);
+        m29140g0(false);
+        FrameLayout frameLayout = new FrameLayout(context);
+        this.fragmentView = frameLayout;
+        z8e.m33900h(w7e.f81399U6, null, frameLayout);
+        FrameLayout frameLayout2 = (FrameLayout) this.fragmentView;
+        aka akaVar = new aka(context, this.resourceProvider);
+        this.f75681b = akaVar;
+        int i = w7e.f81467X5;
+        z8e.m33900h(i, getResourceProvider(), akaVar);
+        x36 x36Var = new x36(context, this, null, true, true);
+        this.f75682c = x36Var;
+        x36Var.setPadding(AbstractC0361gm.m8796M(16.0f), AbstractC0361gm.m8796M(12.0f), AbstractC0361gm.m8796M(16.0f), 0);
+        z8e.m33900h(i, getResourceProvider(), this.f75682c);
+        this.f75682c.m31525b(true);
+        this.f75682c.m31528e(0, null, false);
+        byte b = 2;
+        ite iteVar = new ite(context, this.currentAccount, this.classGuid, false, new xh8(this, b), new ti8(this, b), null, this.resourceProvider);
+        this.f75683d = iteVar;
+        iteVar.m18302z1();
+        frameLayout2.addView(this.f75683d, zch.m33989e(-1, -1, 51));
+        return this.fragmentView;
+    }
+
+    /* renamed from: g0 */
+    public final void m29140g0(boolean z) {
+        boolean m29142i0;
+        if (this.f75684e == null || this.f75690w == (m29142i0 = m29142i0())) {
+            return;
         }
-        ui8 ui8Var2 = new ui8();
-        f73337j = ui8Var2;
-        return ui8Var2;
+        this.f75690w = m29142i0;
+        this.f75684e.m13387a(m29142i0, z);
     }
 
-    /* renamed from: a */
-    public final si8 m26732a(si8 si8Var) {
-        ti8 ti8Var = this.f73338a;
-        int[] iArr = ti8Var.f70591l;
-        int i = iArr[0];
-        int[] iArr2 = si8Var.f66800a;
-        return (i == iArr2[0] && iArr[1] == iArr2[1] && iArr[2] == iArr2[2] && iArr[3] == iArr2[3]) ? si8Var : m26730c(si8Var.f66801b, ti8Var);
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final o59 getListViewForSimpleGlass() {
+        return this.f75683d;
     }
 
-    /* renamed from: b */
-    public final void m26733b() {
-        int i = gkb.f24271z9;
-        if (gkb.m9656x0(null, i, false) != this.f73346i) {
-            this.f73346i = gkb.m9656x0(null, i, false);
-            this.f73342e.setColorFilter(new PorterDuffColorFilter(this.f73346i, PorterDuff.Mode.MULTIPLY));
+    /* renamed from: h0 */
+    public final String m29141h0() {
+        return x96.m31752a0(null, null, 2131746639, C1789zb.m33936R0(getMessagesController().f65581r4.f38629Z1.m28055f()), String.valueOf(((int) (((this.f75688r * (r0 / 1000.0f)) / 1000.0d) * getMessagesController().f65581r4.f38557K3.f47766i)) / 100.0d));
+    }
+
+    /* renamed from: i0 */
+    public final boolean m29142i0() {
+        return (this.f75688r == this.f75686h && this.f75687n == this.f75685f) ? false : true;
+    }
+
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final boolean isSupportEdgeToEdge() {
+        return true;
+    }
+
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final boolean isSwipeBackEnabled(MotionEvent motionEvent) {
+        return !m29142i0();
+    }
+
+    /* renamed from: j0 */
+    public final /* synthetic */ void m29143j0(TLRPC.TL_error tL_error, TLObject tLObject, xgd xgdVar) {
+        if (tL_error != null) {
+            this.f75684e.m13388b(false);
+            q01.m24283e0(tL_error);
+            return;
         }
-        this.f73343f = m26732a(this.f73343f);
-        this.f73344g = m26732a(this.f73344g);
+        wnc wncVar = (wnc) tLObject;
+        getMessagesController().m25764j4(wncVar.chats, false);
+        getMessagesController().m25740f4(wncVar, false);
+        if (this.isFinished || this.finishing) {
+            return;
+        }
+        k62 k62Var = this.f75689s;
+        if (k62Var != null) {
+            k62Var.run(xgdVar.broadcast_messages_allowed ? xgdVar.send_paid_messages_stars : -1L);
+        }
+        finishFragment();
     }
 
-    /* renamed from: e */
-    public final Paint m26734e() {
-        if (!d97.m5125s1(e7c.f14729t0).m5221N3()) {
-            return this.f73339b;
+    /* renamed from: k0 */
+    public final void m29144k0() {
+        if (this.f75684e.f34313y.f30665f) {
+            return;
         }
-        Paint paint = this.f73340c;
-        if (paint == null) {
-            paint = new Paint(1);
-            this.f73340c = paint;
+        if (!m29142i0()) {
+            finishFragment();
+            return;
         }
-        paint.setColor(gkb.m9656x0(null, gkb.f23147Di, false));
-        return this.f73340c;
+        this.f75684e.m13388b(true);
+        xgd xgdVar = new xgd();
+        ra7 messagesController = getMessagesController();
+        long j = this.f75680a;
+        xgdVar.channel = messagesController.m25761j1(j);
+        boolean z = this.f75687n;
+        xgdVar.send_paid_messages_stars = z ? this.f75688r : 0L;
+        xgdVar.broadcast_messages_allowed = z;
+        getConnectionsManager().sendRequest(xgdVar, new o87(this, xgdVar, (byte) 11));
+        kjb m25636O0 = getMessagesController().m25636O0(Long.valueOf(j));
+        if (m25636O0 != null) {
+            boolean z2 = this.f75687n;
+            int i = m25636O0.flags2;
+            if (z2) {
+                m25636O0.flags2 = i | 65536;
+                m25636O0.broadcast_messages_allowed = true;
+            } else {
+                m25636O0.flags2 = i & (-65537);
+                m25636O0.broadcast_messages_allowed = false;
+            }
+            getMessagesController().m25751h4(m25636O0, true);
+            kjb m25636O02 = getMessagesController().m25636O0(Long.valueOf(m25636O0.linked_monoforum_id));
+            if (m25636O02 != null) {
+                boolean z3 = this.f75687n;
+                int i2 = m25636O02.flags2;
+                if (z3) {
+                    m25636O02.flags2 = i2 | TLObject.FLAG_14;
+                    m25636O02.send_paid_messages_stars = this.f75688r;
+                } else {
+                    m25636O02.flags2 = i2 & (-16385);
+                    m25636O02.send_paid_messages_stars = 0L;
+                }
+                getMessagesController().m25751h4(m25636O02, true);
+            }
+        }
+        k62 k62Var = this.f75689s;
+        if (k62Var != null) {
+            k62Var.run(this.f75687n ? this.f75688r : -1L);
+        }
     }
 
-    /* renamed from: f */
-    public final void m26735f(float f, float f2, int i, int i2) {
-        this.f73338a.m25825d(0, f, 0, i, f2, i2);
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final boolean onBackPressed(boolean z) {
+        if (!m29142i0()) {
+            return super.onBackPressed(z);
+        }
+        byte b = 0;
+        if (z) {
+            AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(getParentActivity());
+            String m31732M0 = x96.m31732M0(2131743217, null);
+            DialogC1643ve dialogC1643ve = alertDialog$Builder.f52302a;
+            dialogC1643ve.f78612V = m31732M0;
+            dialogC1643ve.f78616X = x96.m31732M0(2131748104, null);
+            alertDialog$Builder.m19728j(x96.m31732M0(2131754169, null), new ti8(this, b));
+            alertDialog$Builder.m19725g(x96.m31732M0(2131751329, null), new ti8(this, (byte) 1));
+            showDialog(dialogC1643ve);
+        }
+        return false;
+    }
+
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final boolean onFragmentCreate() {
+        dte dteVar;
+        super.onFragmentCreate();
+        ite iteVar = this.f75683d;
+        if (iteVar == null || (dteVar = iteVar.f31238j3) == null) {
+            return true;
+        }
+        dteVar.mo5498O(false);
+        return true;
+    }
+
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final boolean useSimpleActionBar() {
+        return true;
     }
 }

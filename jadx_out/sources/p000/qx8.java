@@ -1,30 +1,60 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.graphics.Bitmap;
+import android.graphics.Rect;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 public final class qx8 {
 
     /* renamed from: a */
-    public byte f61385a;
+    public Bitmap f64115a;
 
     /* renamed from: b */
-    public int f61386b;
+    public int f64116b;
 
     /* renamed from: c */
-    public int f61387c;
+    public final Rect f64117c = new Rect();
 
     /* renamed from: d */
-    public int f61388d;
+    public int f64118d;
 
     /* renamed from: e */
-    public int f61389e;
+    public int f64119e;
 
     /* renamed from: f */
-    public int f61390f;
+    public float f64120f;
 
     /* renamed from: g */
-    public int f61391g;
+    public boolean[] f64121g;
 
     /* renamed from: h */
-    public int f61392h;
+    public float[] f64122h;
+
+    /* renamed from: i */
+    public int f64123i;
+
+    /* renamed from: j */
+    public int f64124j;
+
+    /* renamed from: k */
+    public int f64125k;
+
+    /* renamed from: l */
+    public int f64126l;
+
+    /* renamed from: m */
+    public float[] f64127m;
+
+    /* renamed from: n */
+    public float[] f64128n;
+
+    /* renamed from: o */
+    public float[] f64129o;
+
+    /* renamed from: p */
+    public boolean[] f64130p;
+
+    /* renamed from: q */
+    public int[] f64131q;
 }

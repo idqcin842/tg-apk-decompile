@@ -1,23 +1,44 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.os.SystemClock;
+import java.util.LinkedHashMap;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public interface d53 {
+public abstract class d53 {
+
     /* renamed from: a */
-    void mo3747a(long j);
+    public static final LinkedHashMap f10760a = new LinkedHashMap();
+
+    static {
+        SystemClock.elapsedRealtime();
+    }
+
+    /* renamed from: a */
+    public static synchronized void m4441a(boolean z, boolean z2) {
+        synchronized (d53.class) {
+            m4442b();
+        }
+    }
+
+    /* renamed from: b */
+    public static synchronized void m4442b() {
+        synchronized (d53.class) {
+        }
+    }
 
     /* renamed from: c */
-    Object mo3749c();
+    public static synchronized void m4443c() {
+        synchronized (d53.class) {
+            m4442b();
+        }
+    }
 
     /* renamed from: d */
-    Object mo3750d();
-
-    /* renamed from: e */
-    void mo3751e(Object obj);
-
-    void flush();
-
-    String getName();
-
-    void release();
+    public static synchronized void m4444d() {
+        synchronized (d53.class) {
+            f10760a.clear();
+            SystemClock.elapsedRealtime();
+        }
+    }
 }

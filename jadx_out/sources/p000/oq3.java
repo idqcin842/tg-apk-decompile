@@ -1,113 +1,153 @@
 package p000;
 
-import android.net.Uri;
-import java.util.HashMap;
-import java.util.Locale;
-import org.telegram.messenger.Utilities;
-import org.telegram.p006ui.Components.RadialProgressView;
+import android.graphics.Rect;
+import android.view.ActionMode;
+import android.view.Menu;
+import android.view.MenuItem;
+import android.view.View;
+import java.lang.reflect.Field;
+import org.telegram.p006ui.Components.EditTextBoldCursor;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class oq3 extends vod {
+public final class oq3 extends ActionMode.Callback2 {
 
     /* renamed from: a */
-    public final /* synthetic */ boolean f49707a;
+    public final /* synthetic */ byte f51533a;
 
     /* renamed from: b */
-    public final /* synthetic */ qq3 f49708b;
+    public final ActionMode.Callback f51534b;
 
-    public oq3(qq3 qq3Var, boolean z) {
-        this.f49708b = qq3Var;
-        this.f49707a = z;
+    /* renamed from: c */
+    public final /* synthetic */ Object f51535c;
+
+    public oq3(EditTextBoldCursor editTextBoldCursor, ActionMode.Callback callback) {
+        this.f51533a = (byte) 0;
+        this.f51535c = editTextBoldCursor;
+        this.f51534b = callback;
     }
 
-    @Override // p000.vod, p000.gu0
-    /* renamed from: a */
-    public final void mo9849a() {
-        String valueOf;
-        int intValue;
-        qq3 qq3Var = this.f49708b;
-        RadialProgressView radialProgressView = qq3Var.f60452n1;
-        mq3 mq3Var = qq3Var.f60446h1;
-        evc evcVar = qq3Var.f60447i1;
-        if (this.f49707a && qq3Var.f60447i1.m6979g(qq3Var.f60433A1, null, null, qq3Var.f60463y1, true)) {
-            radialProgressView.setVisibility(4);
-            mq3Var.setVisibility(4);
-            evcVar.setVisibility(0);
-            return;
+    @Override // android.view.ActionMode.Callback
+    public final boolean onActionItemClicked(ActionMode actionMode, MenuItem menuItem) {
+        byte b = this.f51533a;
+        ActionMode.Callback callback = this.f51534b;
+        switch (b) {
+            case 0:
+                return callback.onActionItemClicked(actionMode, menuItem);
+            case 1:
+                return ((rq3) this.f51535c).onActionItemClicked(actionMode, menuItem);
+            default:
+                ((rq3) callback).onActionItemClicked(actionMode, menuItem);
+                return true;
         }
-        radialProgressView.setVisibility(0);
-        mq3Var.setVisibility(0);
-        qq3Var.f60454p1.setVisibility(0);
-        qq3Var.f60455q1.setVisibility(4);
-        mq3Var.setKeepScreenOn(true);
-        evcVar.setVisibility(4);
-        evcVar.getControlsView().setVisibility(4);
-        evcVar.getTextureView().setVisibility(4);
-        if (evcVar.getTextureImageView() != null) {
-            evcVar.getTextureImageView().setVisibility(4);
+    }
+
+    @Override // android.view.ActionMode.Callback
+    public final boolean onCreateActionMode(ActionMode actionMode, Menu menu) {
+        byte b = this.f51533a;
+        ActionMode.Callback callback = this.f51534b;
+        switch (b) {
+            case 0:
+                return callback.onCreateActionMode(actionMode, menu);
+            case 1:
+                return ((rq3) this.f51535c).onCreateActionMode(actionMode, menu);
+            default:
+                ((rq3) callback).onCreateActionMode(actionMode, menu);
+                return true;
         }
-        qq3Var.f60447i1.m6979g(null, null, null, null, false);
-        HashMap hashMap = new HashMap();
-        hashMap.put("Referer", "messenger.telegram.org");
-        try {
-            String youtubeId = evcVar.getYoutubeId();
-            if (youtubeId == null) {
-                mq3Var.loadUrl(qq3Var.f60433A1, hashMap);
-                return;
-            }
-            qq3Var.f60451m1.setVisibility(0);
-            qq3Var.f60458t1 = true;
-            mq3Var.addJavascriptInterface(new pq3(qq3Var), "YoutubeProxy");
-            String str = qq3Var.f60463y1;
-            if (str != null) {
-                try {
-                    Uri parse = Uri.parse(str);
-                    int i = qq3Var.f60439G1;
-                    valueOf = i > 0 ? String.valueOf(i) : null;
-                    if (valueOf == null && (valueOf = parse.getQueryParameter("t")) == null) {
-                        valueOf = parse.getQueryParameter("time_continue");
-                    }
-                } catch (Exception e) {
-                    f84.m7252g(e);
+    }
+
+    @Override // android.view.ActionMode.Callback
+    public final void onDestroyActionMode(ActionMode actionMode) {
+        byte b = this.f51533a;
+        Object obj = this.f51535c;
+        switch (b) {
+            case 0:
+                this.f51534b.onDestroyActionMode(actionMode);
+                EditTextBoldCursor editTextBoldCursor = (EditTextBoldCursor) obj;
+                Field field = EditTextBoldCursor.f53418I1;
+                editTextBoldCursor.m20110m();
+                editTextBoldCursor.f53462c1 = null;
+                break;
+            case 1:
+                ((rq3) obj).onDestroyActionMode(actionMode);
+                break;
+        }
+    }
+
+    @Override // android.view.ActionMode.Callback2
+    public final void onGetContentRect(ActionMode actionMode, View view, Rect rect) {
+        int i;
+        byte b = this.f51533a;
+        ActionMode.Callback callback = this.f51534b;
+        switch (b) {
+            case 0:
+                if (!(callback instanceof ActionMode.Callback2)) {
+                    super.onGetContentRect(actionMode, view, rect);
+                    break;
+                } else {
+                    ((ActionMode.Callback2) callback).onGetContentRect(actionMode, view, rect);
+                    break;
                 }
-                if (valueOf != null) {
-                    if (valueOf.contains("m")) {
-                        String[] split = valueOf.split("m");
-                        intValue = (Utilities.m18171z(split[0]).intValue() * 60) + Utilities.m18171z(split[1]).intValue();
+            case 1:
+                if (!(callback instanceof ActionMode.Callback2)) {
+                    super.onGetContentRect(actionMode, view, rect);
+                    break;
+                } else {
+                    ((ActionMode.Callback2) callback).onGetContentRect(actionMode, view, rect);
+                    break;
+                }
+            default:
+                k6e k6eVar = (k6e) this.f51535c;
+                if (k6eVar.m14159w()) {
+                    k6eVar.mo14138N();
+                    int[] m14152k = k6eVar.m14152k();
+                    int i2 = 1;
+                    if (k6eVar.f36285W != null) {
+                        int i3 = -k6eVar.mo10188l();
+                        int[] m14126A = k6eVar.m14126A(k6eVar.f36324u);
+                        i = m14126A[0] + k6eVar.f36289a;
+                        int m8796M = ((i3 / 2) + ((m14126A[1] + k6eVar.f36291b) + m14152k[1])) - AbstractC0361gm.m8796M(4.0f);
+                        if (m8796M >= 1) {
+                            i2 = m8796M;
+                        }
                     } else {
-                        intValue = Utilities.m18171z(valueOf).intValue();
+                        i = 0;
                     }
-                    qq3Var.f60446h1.loadDataWithBaseURL("https://messenger.telegram.org/", String.format(Locale.US, "<!DOCTYPE html><html><head><style>body { margin: 0; width:100%%; height:100%%;  background-color:#000; }html { width:100%%; height:100%%; background-color:#000; }.embed-container iframe,.embed-container object,   .embed-container embed {       position: absolute;       top: 0;       left: 0;       width: 100%% !important;       height: 100%% !important;   }   </style></head><body>   <div class=\"embed-container\">       <div id=\"player\"></div>   </div>   <script src=\"https://www.youtube.com/iframe_api\"></script>   <script>   var player;   var observer;   var videoEl;   var playing;   var posted = false;   YT.ready(function() {       player = new YT.Player(\"player\", {                              \"width\" : \"100%%\",                              \"events\" : {                              \"onReady\" : \"onReady\",                              \"onError\" : \"onError\",                              \"onStateChange\" : \"onStateChange\",                              },                              \"videoId\" : \"%1$s\",                              \"height\" : \"100%%\",                              \"playerVars\" : {                              \"start\" : %2$d,                              \"rel\" : 1,                              \"showinfo\" : 0,                              \"modestbranding\" : 0,                              \"iv_load_policy\" : 3,                              \"autohide\" : 1,                              \"autoplay\" : 1,                              \"cc_load_policy\" : 1,                              \"playsinline\" : 1,                              \"controls\" : 1                              }                            });        player.setSize(window.innerWidth, window.innerHeight);    });    function hideControls() {        playing = !videoEl.paused;       videoEl.controls = 0;       observer.observe(videoEl, {attributes: true});    }    function showControls() {        playing = !videoEl.paused;       observer.disconnect();       videoEl.controls = 1;    }    function onError(event) {       if (!posted) {            if (window.YoutubeProxy !== undefined) {                   YoutubeProxy.postEvent(\"loaded\", null);             }            posted = true;       }    }    function onStateChange(event) {       if (event.data == YT.PlayerState.PLAYING && !posted) {            if (window.YoutubeProxy !== undefined) {                   YoutubeProxy.postEvent(\"loaded\", null);             }            posted = true;       }    }    function onReady(event) {       player.playVideo();    }    window.onresize = function() {       player.setSize(window.innerWidth, window.innerHeight);       player.playVideo();    }    </script></body></html>", youtubeId, Integer.valueOf(intValue)), "text/html", "UTF-8", "https://youtube.com");
+                    int width = k6eVar.f36268F.getWidth();
+                    k6eVar.mo14137M();
+                    if (k6eVar.f36285W != null) {
+                        width = k6eVar.m14126A(k6eVar.f36325v)[0] + k6eVar.f36289a;
+                    }
+                    rect.set(Math.min(i, width), i2, Math.max(i, width), i2 + 1);
+                    break;
                 }
-            }
-            intValue = 0;
-            qq3Var.f60446h1.loadDataWithBaseURL("https://messenger.telegram.org/", String.format(Locale.US, "<!DOCTYPE html><html><head><style>body { margin: 0; width:100%%; height:100%%;  background-color:#000; }html { width:100%%; height:100%%; background-color:#000; }.embed-container iframe,.embed-container object,   .embed-container embed {       position: absolute;       top: 0;       left: 0;       width: 100%% !important;       height: 100%% !important;   }   </style></head><body>   <div class=\"embed-container\">       <div id=\"player\"></div>   </div>   <script src=\"https://www.youtube.com/iframe_api\"></script>   <script>   var player;   var observer;   var videoEl;   var playing;   var posted = false;   YT.ready(function() {       player = new YT.Player(\"player\", {                              \"width\" : \"100%%\",                              \"events\" : {                              \"onReady\" : \"onReady\",                              \"onError\" : \"onError\",                              \"onStateChange\" : \"onStateChange\",                              },                              \"videoId\" : \"%1$s\",                              \"height\" : \"100%%\",                              \"playerVars\" : {                              \"start\" : %2$d,                              \"rel\" : 1,                              \"showinfo\" : 0,                              \"modestbranding\" : 0,                              \"iv_load_policy\" : 3,                              \"autohide\" : 1,                              \"autoplay\" : 1,                              \"cc_load_policy\" : 1,                              \"playsinline\" : 1,                              \"controls\" : 1                              }                            });        player.setSize(window.innerWidth, window.innerHeight);    });    function hideControls() {        playing = !videoEl.paused;       videoEl.controls = 0;       observer.observe(videoEl, {attributes: true});    }    function showControls() {        playing = !videoEl.paused;       observer.disconnect();       videoEl.controls = 1;    }    function onError(event) {       if (!posted) {            if (window.YoutubeProxy !== undefined) {                   YoutubeProxy.postEvent(\"loaded\", null);             }            posted = true;       }    }    function onStateChange(event) {       if (event.data == YT.PlayerState.PLAYING && !posted) {            if (window.YoutubeProxy !== undefined) {                   YoutubeProxy.postEvent(\"loaded\", null);             }            posted = true;       }    }    function onReady(event) {       player.playVideo();    }    window.onresize = function() {       player.setSize(window.innerWidth, window.innerHeight);       player.playVideo();    }    </script></body></html>", youtubeId, Integer.valueOf(intValue)), "text/html", "UTF-8", "https://youtube.com");
-        } catch (Exception e2) {
-            f84.m7252g(e2);
+                break;
         }
     }
 
-    @Override // p000.vod, p000.gu0
-    /* renamed from: b */
-    public final boolean mo7127b() {
-        qq3 qq3Var = this.f49708b;
-        evc evcVar = qq3Var.f60447i1;
-        boolean z = evcVar.f16500U;
-        if (z) {
-            if (z) {
-                evcVar.f16500U = false;
-                evcVar.m6985m();
-                evcVar.m6984l(false);
-            }
-            return false;
+    @Override // android.view.ActionMode.Callback
+    public final boolean onPrepareActionMode(ActionMode actionMode, Menu menu) {
+        byte b = this.f51533a;
+        ActionMode.Callback callback = this.f51534b;
+        switch (b) {
+            case 0:
+                return callback.onPrepareActionMode(actionMode, menu);
+            case 1:
+                return ((ActionMode.Callback) ((rq3) this.f51535c).f67049b).onPrepareActionMode(actionMode, menu);
+            default:
+                ((rq3) callback).onPrepareActionMode(actionMode, menu);
+                return true;
         }
-        try {
-            qq3Var.f60453o1.getWindow().clearFlags(128);
-            return true;
-        } catch (Exception e) {
-            f84.m7252g(e);
-            return true;
-        }
+    }
+
+    public /* synthetic */ oq3(Object obj, ActionMode.Callback callback, byte b) {
+        this.f51533a = b;
+        this.f51535c = obj;
+        this.f51534b = callback;
+    }
+
+    /* renamed from: a */
+    private final void m18813a(ActionMode actionMode) {
     }
 }

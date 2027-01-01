@@ -1,65 +1,115 @@
 .class public final Lr95;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Lorg/webrtc/RendererCommon$RendererEvents;
 
 
 # instance fields
-.field public a:Ljava/util/ArrayList;
-
-.field public b:Ljava/util/ArrayList;
-
-.field public c:Ljava/util/HashMap;
-
-.field public d:I
-
-.field public e:I
-
-.field public f:I
-
-.field public g:F
-
-.field public h:S
-
-.field public i:F
+.field public final synthetic a:Lu95;
 
 
-# virtual methods
-.method public final a(II[F)F
-    .locals 2
+# direct methods
+.method public constructor <init>(Lu95;)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    :goto_0
-    if-ge p1, p2, :cond_0
-
     .line 3
     .line 4
-    aget v1, p3, p1
+    iput-object p1, p0, Lr95;->a:Lu95;
 
     .line 5
     .line 6
-    add-float/2addr v0, v1
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onFirstFrameRendered()V
+    .locals 2
+
+    .line 1
+    iget-object p0, p0, Lr95;->a:Lu95;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lu95;->p0:Ljava/util/ArrayList;
+
+    .line 4
+    .line 5
+    const/4 v0, 0x0
+
+    .line 6
+    :goto_0
+    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
 
     .line 7
-    add-int/lit8 p1, p1, 0x1
-
     .line 8
     .line 9
-    goto :goto_0
+    move-result v1
 
     .line 10
-    :cond_0
-    iget-short p0, p0, Lr95;->h:S
+    if-ge v0, v1, :cond_0
 
     .line 11
     .line 12
-    int-to-float p0, p0
+    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     .line 13
-    div-float/2addr p0, v0
-
     .line 14
-    return p0
+    .line 15
+    move-result-object v1
+
+    .line 16
+    check-cast v1, Ljava/lang/Runnable;
+
+    .line 17
+    .line 18
+    invoke-static {v1}, Lgm;->r(Ljava/lang/Runnable;)V
+
+    .line 19
+    .line 20
+    .line 21
+    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v1
+
+    .line 25
+    check-cast v1, Ljava/lang/Runnable;
+
+    .line 26
+    .line 27
+    invoke-interface {v1}, Ljava/lang/Runnable;->run()V
+
+    .line 28
+    .line 29
+    .line 30
+    add-int/lit8 v0, v0, 0x1
+
+    .line 31
+    .line 32
+    goto :goto_0
+
+    .line 33
+    :cond_0
+    invoke-virtual {p0}, Ljava/util/ArrayList;->clear()V
+
+    .line 34
+    .line 35
+    .line 36
+    return-void
+.end method
+
+.method public final onFrameResolutionChanged(III)V
+    .locals 0
+
+    .line 1
+    return-void
 .end method

@@ -1,338 +1,290 @@
 .class public final Ljb8;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lbi4;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Lha8;
+.field public final synthetic e:Lld4;
+
+.field public final synthetic f:Lorg/telegram/ui/PhotoViewer;
 
 
 # direct methods
-.method public constructor <init>(Lha8;)V
+.method public constructor <init>(Lorg/telegram/ui/PhotoViewer;Lld4;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Ljb8;->f:Lorg/telegram/ui/PhotoViewer;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Ljb8;->a:Lha8;
+    iput-object p2, p0, Ljb8;->e:Lld4;
 
+    .line 4
     .line 5
+    const/4 p1, 0x0
+
     .line 6
+    invoke-direct {p0, p1}, Lbi4;-><init>(Z)V
+
+    .line 7
+    .line 8
+    .line 9
     return-void
 .end method
 
 
 # virtual methods
-.method public onPlayerError(Ljava/lang/String;)V
-    .locals 2
-    .annotation runtime Landroid/webkit/JavascriptInterface;
-    .end annotation
+.method public final d()Ljava/lang/CharSequence;
+    .locals 9
 
     .line 1
-    invoke-static {p1}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 2
     .line 3
-    .line 4
-    move-result p1
+    iget-object p0, p0, Ljb8;->f:Lorg/telegram/ui/PhotoViewer;
 
+    .line 4
     .line 5
-    new-instance v0, Lqa7;
+    iget-object v1, p0, Lorg/telegram/ui/PhotoViewer;->p3:[I
 
     .line 6
     .line 7
-    const/16 v1, 0xa
-
-    .line 8
-    .line 9
-    invoke-direct {v0, p0, p1, v1}, Lqa7;-><init>(Ljava/lang/Object;IB)V
-
-    .line 10
-    .line 11
-    .line 12
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
-
-    .line 13
-    .line 14
-    .line 15
-    return-void
-.end method
-
-.method public onPlayerLoaded()V
-    .locals 2
-    .annotation runtime Landroid/webkit/JavascriptInterface;
-    .end annotation
-
-    .line 1
-    new-instance v0, Lhb8;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    invoke-direct {v0, p0, v1}, Lhb8;-><init>(Ljb8;B)V
-
-    .line 5
-    .line 6
-    .line 7
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
-
-    .line 8
-    .line 9
-    .line 10
-    return-void
-.end method
-
-.method public onPlayerNotifyBufferedPosition(F)V
-    .locals 0
-    .annotation runtime Landroid/webkit/JavascriptInterface;
-    .end annotation
-
-    .line 1
-    iget-object p0, p0, Ljb8;->a:Lha8;
-
-    .line 2
-    .line 3
-    iput p1, p0, Lkb8;->K:F
-
-    .line 4
-    .line 5
-    return-void
-.end method
-
-.method public onPlayerNotifyCurrentPosition(I)V
-    .locals 0
-    .annotation runtime Landroid/webkit/JavascriptInterface;
-    .end annotation
-
-    .line 1
-    mul-int/lit16 p1, p1, 0x3e8
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Ljb8;->a:Lha8;
-
-    .line 4
-    .line 5
-    iput p1, p0, Lkb8;->J:I
-
-    .line 6
-    .line 7
-    return-void
-.end method
-
-.method public onPlayerNotifyDuration(I)V
-    .locals 0
-    .annotation runtime Landroid/webkit/JavascriptInterface;
-    .end annotation
-
-    .line 1
-    mul-int/lit16 p1, p1, 0x3e8
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Ljb8;->a:Lha8;
-
-    .line 4
-    .line 5
-    iput p1, p0, Lkb8;->I:I
-
-    .line 6
-    .line 7
-    iget-object p1, p0, Lkb8;->s:Ljava/lang/String;
-
-    .line 8
-    .line 9
-    if-eqz p1, :cond_0
-
-    .line 10
-    .line 11
-    invoke-virtual {p0, p1}, Lkb8;->g(Ljava/lang/String;)V
-
-    .line 12
-    .line 13
-    .line 14
-    const/4 p1, 0x0
-
-    .line 15
-    iput-object p1, p0, Lkb8;->s:Ljava/lang/String;
-
-    .line 16
-    .line 17
-    :cond_0
-    return-void
-.end method
-
-.method public onPlayerStateChange(Ljava/lang/String;)V
-    .locals 6
-    .annotation runtime Landroid/webkit/JavascriptInterface;
-    .end annotation
-
-    .line 1
-    invoke-static {p1}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p1
-
-    .line 5
-    iget-object v0, p0, Ljb8;->a:Lha8;
-
-    .line 6
-    .line 7
-    iget-boolean v1, v0, Lkb8;->H:Z
-
-    .line 8
-    .line 9
     const/4 v2, 0x0
 
+    .line 8
+    aget v3, v1, v2
+
+    .line 9
     .line 10
-    const/4 v3, 0x3
+    new-array v4, v2, [Ljava/lang/Object;
 
     .line 11
-    const/4 v4, 0x1
-
     .line 12
-    if-eq p1, v4, :cond_0
+    const-string v5, "Minutes"
 
     .line 13
     .line 14
-    if-eq p1, v3, :cond_0
+    invoke-static {v3, v5, v4}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 15
     .line 16
-    move v5, v2
-
     .line 17
-    goto :goto_0
+    move-result-object v3
 
     .line 18
-    :cond_0
-    move v5, v4
+    invoke-direct {v0, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 19
-    :goto_0
-    iput-boolean v5, v0, Lkb8;->H:Z
-
     .line 20
     .line 21
-    invoke-virtual {v0, v1}, Lkb8;->a(Z)V
+    const/16 v3, 0x20
 
     .line 22
     .line 23
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
     .line 24
-    const/4 v1, 0x4
-
     .line 25
-    if-eqz p1, :cond_4
-
     .line 26
+    const/4 v4, 0x1
+
     .line 27
-    if-eq p1, v4, :cond_3
+    aget v1, v1, v4
 
     .line 28
     .line 29
-    const/4 v5, 0x2
+    new-array v6, v2, [Ljava/lang/Object;
 
     .line 30
-    if-eq p1, v5, :cond_2
-
     .line 31
+    const-string v7, "Seconds"
+
     .line 32
-    if-eq p1, v3, :cond_1
-
     .line 33
+    invoke-static {v1, v7, v6}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
     .line 34
-    move v5, v4
-
     .line 35
-    goto :goto_2
-
     .line 36
-    :cond_1
-    :goto_1
-    move v2, v4
+    move-result-object v1
 
     .line 37
-    goto :goto_2
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 38
-    :cond_2
-    move v5, v3
-
     .line 39
-    goto :goto_2
-
     .line 40
-    :cond_3
-    move v5, v3
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 41
-    goto :goto_1
-
     .line 42
-    :cond_4
-    move v5, v1
-
     .line 43
-    :goto_2
-    if-ne v5, v3, :cond_5
+    move-result-object v0
 
     .line 44
+    new-instance v1, Ljava/lang/StringBuilder;
+
     .line 45
-    iget-object p1, v0, Lkb8;->h:Lrb;
-
     .line 46
-    .line 47
-    invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
+    iget-object p0, p0, Lorg/telegram/ui/PhotoViewer;->q3:[I
 
+    .line 47
     .line 48
+    aget v6, p0, v2
+
     .line 49
     .line 50
-    move-result p1
+    new-array v8, v2, [Ljava/lang/Object;
 
     .line 51
-    if-eq p1, v1, :cond_5
-
     .line 52
-    .line 53
-    new-instance p1, Lhb8;
+    invoke-static {v6, v5, v8}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
+    .line 53
     .line 54
     .line 55
-    invoke-direct {p1, p0, v4}, Lhb8;-><init>(Ljb8;B)V
+    move-result-object v5
 
     .line 56
+    invoke-direct {v1, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
     .line 57
     .line 58
-    const-wide/16 v0, 0x12c
-
     .line 59
-    .line 60
-    invoke-static {p1, v0, v1}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
+    .line 60
     .line 61
     .line 62
+    aget p0, p0, v4
+
     .line 63
-    :cond_5
-    new-instance p1, Lsn6;
-
     .line 64
-    .line 65
-    invoke-direct {p1, p0, v2, v5, v4}, Lsn6;-><init>(Ljava/lang/Object;ZIB)V
+    new-array v3, v2, [Ljava/lang/Object;
 
+    .line 65
     .line 66
+    invoke-static {p0, v7, v3}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
     .line 67
     .line 68
-    invoke-static {p1}, Lnl;->e3(Ljava/lang/Runnable;)V
-
     .line 69
+    move-result-object p0
+
     .line 70
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 71
+    .line 72
+    .line 73
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 74
+    .line 75
+    .line 76
+    move-result-object p0
+
+    .line 77
+    const/4 v1, 0x2
+
+    .line 78
+    new-array v1, v1, [Ljava/lang/Object;
+
+    .line 79
+    .line 80
+    aput-object v0, v1, v2
+
+    .line 81
+    .line 82
+    aput-object p0, v1, v4
+
+    .line 83
+    .line 84
+    const/4 p0, 0x0
+
+    .line 85
+    const-string v0, "AccDescrPlayerDuration"
+
+    .line 86
+    .line 87
+    const v2, 0x7f0fff31
+
+    .line 88
+    .line 89
+    .line 90
+    invoke-static {v0, p0, v2, v1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 91
+    .line 92
+    .line 93
+    move-result-object p0
+
+    .line 94
+    return-object p0
+.end method
+
+.method public final k()F
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Ljb8;->f:Lorg/telegram/ui/PhotoViewer;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lorg/telegram/ui/PhotoViewer;->t3:Lb1f;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Lb1f;->c()F
+
+    .line 6
+    .line 7
+    .line 8
+    move-result p0
+
+    .line 9
+    return p0
+.end method
+
+.method public final l(F)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Ljb8;->e:Lld4;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1}, Lld4;->g(F)V
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object p0, p0, Ljb8;->f:Lorg/telegram/ui/PhotoViewer;
+
+    .line 7
+    .line 8
+    iget-object v0, p0, Lorg/telegram/ui/PhotoViewer;->t3:Lb1f;
+
+    .line 9
+    .line 10
+    const/4 v1, 0x0
+
+    .line 11
+    invoke-virtual {v0, v1, p1}, Lb1f;->h(ZF)V
+
+    .line 12
+    .line 13
+    .line 14
+    iget-object p0, p0, Lorg/telegram/ui/PhotoViewer;->u3:Lqb;
+
+    .line 15
+    .line 16
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    .line 17
+    .line 18
+    .line 19
     return-void
 .end method

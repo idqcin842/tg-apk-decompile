@@ -1,22 +1,22 @@
 .class public final Lzl0;
-.super Liy6;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Luh6;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic p:Lcm0;
+.field public final synthetic n:B
 
 
 # direct methods
-.method public constructor <init>(Lcm0;)V
+.method public synthetic constructor <init>(Landroid/content/Context;Ls7e;B)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lzl0;->p:Lcm0;
+    iput-byte p3, p0, Lzl0;->n:B
 
     .line 2
     .line 3
-    invoke-direct {p0}, Liy6;-><init>()V
+    invoke-direct {p0, p1, p2}, Luh6;-><init>(Landroid/content/Context;Ls7e;)V
 
     .line 4
     .line 5
@@ -26,23 +26,55 @@
 
 
 # virtual methods
-.method public final invalidateSelf()V
+.method public final getFullHeight()I
     .locals 0
 
     .line 1
-    invoke-super {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
+    iget-byte p0, p0, Lzl0;->n:B
 
     .line 2
     .line 3
-    .line 4
-    iget-object p0, p0, Lzl0;->p:Lcm0;
+    packed-switch p0, :pswitch_data_0
 
+    .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+    const/high16 p0, 0x42480000    # 50.0f
 
     .line 7
     .line 8
+    invoke-static {p0}, Lgm;->M(F)I
+
     .line 9
-    return-void
+    .line 10
+    .line 11
+    move-result p0
+
+    .line 12
+    return p0
+
+    .line 13
+    :pswitch_0
+    const/high16 p0, 0x42480000    # 50.0f
+
+    .line 14
+    .line 15
+    invoke-static {p0}, Lgm;->M(F)I
+
+    .line 16
+    .line 17
+    .line 18
+    move-result p0
+
+    .line 19
+    return p0
+
+    .line 20
+    nop
+
+    .line 21
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

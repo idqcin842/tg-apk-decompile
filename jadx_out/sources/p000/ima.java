@@ -1,58 +1,51 @@
 package p000;
 
-import android.graphics.PointF;
-import java.util.Locale;
-import java.util.regex.Matcher;
-import java.util.regex.Pattern;
+import android.view.View;
+import android.view.ViewGroup;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ima {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class ima implements Runnable {
 
     /* renamed from: a */
-    public static final Pattern f30469a = Pattern.compile("\\{([^}]*)\\}");
+    public final /* synthetic */ byte f30847a;
 
     /* renamed from: b */
-    public static final Pattern f30470b;
+    public final /* synthetic */ kma f30848b;
 
-    /* renamed from: c */
-    public static final Pattern f30471c;
-
-    /* renamed from: d */
-    public static final Pattern f30472d;
-
-    static {
-        String str = m8c.f41573a;
-        Locale locale = Locale.US;
-        f30470b = Pattern.compile(String.format(locale, "\\\\pos\\((%1$s),(%1$s)\\)", "\\s*\\d+(?:\\.\\d+)?\\s*"));
-        f30471c = Pattern.compile(String.format(locale, "\\\\move\\(%1$s,%1$s,(%1$s),(%1$s)(?:,%1$s,%1$s)?\\)", "\\s*\\d+(?:\\.\\d+)?\\s*"));
-        f30472d = Pattern.compile("\\\\an(\\d+)");
+    public /* synthetic */ ima(kma kmaVar, byte b) {
+        this.f30847a = b;
+        this.f30848b = kmaVar;
     }
 
-    /* renamed from: a */
-    public static PointF m11886a(String str) {
-        String group;
-        String group2;
-        Matcher matcher = f30470b.matcher(str);
-        Matcher matcher2 = f30471c.matcher(str);
-        boolean find = matcher.find();
-        boolean find2 = matcher2.find();
-        if (find) {
-            if (find2) {
-                pbd.m21634e("SsaStyle.Overrides", "Override has both \\pos(x,y) and \\move(x1,y1,x2,y2); using \\pos values. override='" + str + "'");
-            }
-            group = matcher.group(1);
-            group2 = matcher.group(2);
-        } else {
-            if (!find2) {
-                return null;
-            }
-            group = matcher2.group(1);
-            group2 = matcher2.group(2);
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f30847a;
+        kma kmaVar = this.f30848b;
+        switch (b) {
+            case 0:
+                if (kmaVar.f38019j.isEmpty()) {
+                    kmaVar.f38018i = true;
+                    kma.f38009n = null;
+                    jma jmaVar = kmaVar.f38015f;
+                    if (jmaVar != null) {
+                        jmaVar.f34736a = false;
+                        kmaVar.f38015f = null;
+                    }
+                    kmaVar.f38013d.removeView(kmaVar.f38014e);
+                    if (kmaVar.f38013d.getParent() instanceof ViewGroup) {
+                        ((ViewGroup) kmaVar.f38013d.getParent()).removeView(kmaVar.f38013d);
+                        break;
+                    }
+                }
+                break;
+            default:
+                ArrayList arrayList = kmaVar.f38019j;
+                for (int i = 0; i < arrayList.size(); i++) {
+                    ((View) arrayList.get(i)).invalidate();
+                }
+                break;
         }
-        group.getClass();
-        float parseFloat = Float.parseFloat(group.trim());
-        group2.getClass();
-        return new PointF(parseFloat, Float.parseFloat(group2.trim()));
     }
 }

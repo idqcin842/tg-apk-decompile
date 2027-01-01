@@ -1,56 +1,151 @@
 package p000;
 
-import java.io.Serializable;
+import android.content.Context;
+import android.view.MotionEvent;
+import android.view.accessibility.AccessibilityNodeInfo;
+import android.widget.Button;
+import java.util.ArrayList;
+import org.telegram.messenger.voip.VoIPService;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class nf1 implements vga, InterfaceC1423pd, t8c {
+public final class nf1 extends x09 {
 
-    /* renamed from: a */
-    public final /* synthetic */ jg1 f45392a;
+    /* renamed from: r */
+    public final /* synthetic */ byte f46887r;
 
-    public /* synthetic */ nf1(jg1 jg1Var) {
-        this.f45392a = jg1Var;
+    /* renamed from: s */
+    public final /* synthetic */ Object f46888s;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ nf1(byte b, Context context, Object obj) {
+        super(context);
+        this.f46887r = b;
+        this.f46888s = obj;
     }
 
-    @Override // p000.vga
-    /* renamed from: b */
-    public final int mo3591b() {
-        return this.f45392a.f34078R0;
-    }
-
-    @Override // p000.t8c
-    /* renamed from: k */
-    public final void mo1175k(Object obj, Object obj2, Number number, Serializable serializable, Serializable serializable2) {
-        jg1 jg1Var = this.f45392a;
-        of1 of1Var = jg1Var.f34112s1;
-        int i = jg1Var.f34103o0;
-        long j = jg1Var.f34105p0;
-        int i2 = ((g4c) obj).f20493d;
-        if (i2 != 1) {
-            if (i2 == 4) {
-                jg1Var.f34099m0.presentFragment(new od1(j));
-            }
-        } else {
-            if (jg1Var.f34109r0 >= d97.m5125s1(i).f11979n4.f60647e2.m16924f()) {
-                jg1Var.f34096j1 = !jg1Var.f34096j1;
-                AbstractC1097nl.m16800r(of1Var);
-                AbstractC1097nl.m16744f3(of1Var, 1000L);
-                jg1Var.f34084X0.f72326h3.mo21494O(true);
-                return;
-            }
-            if (jg1Var.f34107q0 != null) {
-                q06 q06Var = new q06(30, jg1Var.f34103o0, jg1Var.f34101n0, jg1Var.getContext(), jg1Var.f34099m0);
-                q06Var.m22378n1(j);
-                q06Var.m22376l1(jg1Var.f34107q0, true);
-                d97.m5125s1(i).m5171G0().m31486b(j, jg1Var.f34107q0, new C1745y0(jg1Var, q06Var, (byte) 15));
-            }
+    @Override // android.view.View
+    public final void invalidate() {
+        byte b = this.f46887r;
+        Object obj = this.f46888s;
+        switch (b) {
+            case 0:
+                super.invalidate();
+                ((rf1) obj).f66185f.invalidate();
+                break;
+            case 1:
+            case 2:
+            default:
+                super.invalidate();
+                break;
+            case 3:
+                super.invalidate();
+                ((z85) obj).invalidate();
+                break;
+            case 4:
+                super.invalidate();
+                ((wb5) obj).f82368e.invalidate();
+                break;
+            case 5:
+                super.invalidate();
+                ((le6) obj).f40407h.invalidate();
+                break;
         }
     }
 
-    @Override // p000.InterfaceC1423pd
-    /* renamed from: p */
-    public final void mo879p(DialogC1536sd dialogC1536sd, int i) {
-        this.f45392a.f34099m0.presentFragment(new t3c(6, null));
+    @Override // android.view.View
+    public final void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo accessibilityNodeInfo) {
+        byte b = this.f46887r;
+        Object obj = this.f46888s;
+        switch (b) {
+            case 1:
+                super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
+                if (!((ac2) obj).f1132F1) {
+                    accessibilityNodeInfo.setText(x96.m31732M0(2131754745, null));
+                    break;
+                } else {
+                    accessibilityNodeInfo.setText(x96.m31732M0(2131754746, null));
+                    break;
+                }
+            case 2:
+                super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
+                accessibilityNodeInfo.setClassName(Button.class.getName());
+                v85 v85Var = (v85) obj;
+                byte b2 = v85Var.f78153y3;
+                accessibilityNodeInfo.setEnabled(b2 == 0 || b2 == 1);
+                if (v85Var.f78153y3 == 1) {
+                    accessibilityNodeInfo.addAction(new AccessibilityNodeInfo.AccessibilityAction(16, x96.m31732M0(2131742671, null)));
+                    break;
+                }
+                break;
+            default:
+                super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
+                break;
+        }
+    }
+
+    @Override // android.view.View
+    public final boolean onTouchEvent(MotionEvent motionEvent) {
+        switch (this.f46887r) {
+            case 2:
+                v85 v85Var = (v85) this.f46888s;
+                i65 i65Var = v85Var.f78116p4;
+                ArrayList arrayList = v85Var.f78014R3;
+                if (motionEvent.getAction() == 0 && v85Var.f78153y3 == 0 && v85Var.f78017S2 != null) {
+                    AbstractC0361gm.m8914i3(i65Var, 300L);
+                    v85Var.f77982J3 = true;
+                } else if (motionEvent.getAction() == 1 || motionEvent.getAction() == 3) {
+                    if (v85Var.f77982J3) {
+                        AbstractC0361gm.m8955r(i65Var);
+                        v85Var.f77982J3 = false;
+                    } else if (v85Var.f77986K3) {
+                        AbstractC0361gm.m8955r(v85Var.f78111o4);
+                        v85Var.m29907D1(0, true);
+                        if (VoIPService.getSharedInstance() != null) {
+                            VoIPService.getSharedInstance().setMicMute(true, true, false);
+                            try {
+                                v85Var.f78135u1.performHapticFeedback(3, 2);
+                            } catch (Exception unused) {
+                            }
+                        }
+                        arrayList.clear();
+                        arrayList.addAll(v85Var.f78010Q3);
+                        for (int i = 0; i < arrayList.size(); i++) {
+                            ((u95) arrayList.get(i)).m28746j(true);
+                        }
+                        v85Var.f77986K3 = false;
+                        MotionEvent obtain = MotionEvent.obtain(0L, 0L, 3, 0.0f, 0.0f, 0);
+                        super.onTouchEvent(obtain);
+                        obtain.recycle();
+                        return true;
+                    }
+                }
+                return super.onTouchEvent(motionEvent);
+            default:
+                return super.onTouchEvent(motionEvent);
+        }
+    }
+
+    @Override // android.view.View
+    public final void invalidate(int i, int i2, int i3, int i4) {
+        byte b = this.f46887r;
+        Object obj = this.f46888s;
+        switch (b) {
+            case 0:
+                super.invalidate(i, i2, i3, i4);
+                ((rf1) obj).f66185f.invalidate();
+                break;
+            case 4:
+                super.invalidate(i, i2, i3, i4);
+                ((wb5) obj).f82368e.invalidate();
+                break;
+            case 5:
+                super.invalidate(i, i2, i3, i4);
+                ((le6) obj).f40407h.invalidate();
+                break;
+            default:
+                super.invalidate(i, i2, i3, i4);
+                break;
+        }
     }
 }

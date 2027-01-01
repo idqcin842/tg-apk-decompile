@@ -1,15 +1,23 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class dy0 extends f36 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class dy0 extends ky0 {
+    @Override // p000.ky0
+    /* renamed from: b */
+    public final int mo5561b() {
+        return -30208;
+    }
 
-    /* renamed from: g */
-    public char f13883g;
+    @Override // p000.ky0
+    /* renamed from: c */
+    public final float mo5562c() {
+        return 0.25f;
+    }
 
-    @Override // p000.f36, p000.ye6
-    /* renamed from: a */
-    public final void mo751a(mld mldVar) {
-        mldVar.mo15745b(this);
+    @Override // p000.ky0
+    /* renamed from: i */
+    public final float mo5563i() {
+        return 0.25f;
     }
 }

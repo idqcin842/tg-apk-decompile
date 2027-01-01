@@ -1,26 +1,50 @@
 package p000;
 
-import org.telegram.p006ui.ActionBar.ActionBarPopupWindow$ActionBarPopupWindowLayout;
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class l52 extends C1047m8 {
+public final class l52 extends AnimatorListenerAdapter {
 
-    /* renamed from: p */
-    public final /* synthetic */ n52 f38448p;
+    /* renamed from: a */
+    public final /* synthetic */ byte f39683a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public l52(n52 n52Var, ActionBarPopupWindow$ActionBarPopupWindowLayout actionBarPopupWindow$ActionBarPopupWindowLayout) {
-        super(actionBarPopupWindow$ActionBarPopupWindowLayout, -2, -2);
-        this.f38448p = n52Var;
+    /* renamed from: b */
+    public final /* synthetic */ m52 f39684b;
+
+    public /* synthetic */ l52(m52 m52Var, byte b) {
+        this.f39683a = b;
+        this.f39684b = m52Var;
     }
 
-    @Override // p000.C1047m8, android.widget.PopupWindow
-    public final void dismiss() {
-        mo15361d(true);
-        vr1 vr1Var = this.f38448p.f44387H;
-        if (vr1Var != null) {
-            vr1Var.m28470y6(false, true, 0.0f);
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationCancel(Animator animator) {
+        switch (this.f39683a) {
+            case 0:
+                this.f39684b.f42513U = null;
+                break;
+            default:
+                super.onAnimationCancel(animator);
+                break;
+        }
+    }
+
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        byte b = this.f39683a;
+        m52 m52Var = this.f39684b;
+        switch (b) {
+            case 0:
+                if (m52Var.f42513U == animator) {
+                    m52Var.getSubtitleTextView().setVisibility(4);
+                    m52Var.f42513U = null;
+                    break;
+                }
+                break;
+            default:
+                m52Var.f42513U = null;
+                break;
         }
     }
 }

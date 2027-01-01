@@ -1,51 +1,25 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class mi7 {
+import android.content.Context;
+import android.widget.FrameLayout;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class mi7 extends FrameLayout {
 
     /* renamed from: a */
-    public float f42450a;
+    public final FrameLayout f44012a;
 
-    /* renamed from: b */
-    public float f42451b;
+    public mi7(Context context) {
+        super(context);
+        setClipChildren(false);
+        setClipToPadding(false);
+        FrameLayout frameLayout = new FrameLayout(context);
+        this.f44012a = frameLayout;
+        addView(frameLayout, zch.m33989e(-1, -2, 80));
+    }
 
-    /* renamed from: c */
-    public boolean f42452c;
-
-    /* renamed from: d */
-    public boolean f42453d;
-
-    /* renamed from: e */
-    public int f42454e;
-
-    /* renamed from: f */
-    public float f42455f;
-
-    /* renamed from: g */
-    public float f42456g;
-
-    /* renamed from: h */
-    public boolean f42457h;
-
-    /* renamed from: i */
-    public float f42458i;
-
-    /* renamed from: j */
-    public float f42459j;
-
-    /* renamed from: k */
-    public float f42460k;
-
-    /* renamed from: l */
-    public float f42461l;
-
-    /* renamed from: m */
-    public float f42462m;
-
-    /* renamed from: n */
-    public float f42463n;
-
-    /* renamed from: o */
-    public float f42464o;
+    public FrameLayout getContent() {
+        return this.f44012a;
+    }
 }

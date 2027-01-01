@@ -1,42 +1,67 @@
 package p000;
 
-import java.io.FileOutputStream;
-import java.io.OutputStream;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class t4c extends OutputStream {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class t4c extends s4c {
 
     /* renamed from: a */
-    public final FileOutputStream f69392a;
+    public final /* synthetic */ byte f71196a;
 
-    public t4c(FileOutputStream fileOutputStream) {
-        this.f69392a = fileOutputStream;
+    public /* synthetic */ t4c(byte b) {
+        this.f71196a = b;
     }
 
-    @Override // java.io.OutputStream, java.io.Flushable
-    public final void flush() {
-        this.f69392a.flush();
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        switch (this.f71196a) {
+            case 0:
+                return "inputMessagesFilterChatPhotos";
+            case 1:
+                return "inputMessagesFilterContacts";
+            case 2:
+                return "inputMessagesFilterEmpty";
+            case 3:
+                return "inputMessagesFilterGeo";
+            case 4:
+                return "inputMessagesFilterMyMentions";
+            case 5:
+                return "inputMessagesFilterPinned";
+            case 6:
+                return "inputMessagesFilterRoundVideo";
+            default:
+                return "inputMessagesFilterVoice";
+        }
     }
 
-    @Override // java.io.OutputStream
-    public final void write(byte[] bArr) {
-        bArr.getClass();
-        this.f69392a.write(bArr);
-    }
-
-    @Override // java.io.OutputStream
-    public final void write(int i) {
-        this.f69392a.write(i);
-    }
-
-    @Override // java.io.OutputStream
-    public final void write(byte[] bArr, int i, int i2) {
-        bArr.getClass();
-        this.f69392a.write(bArr, i, i2);
-    }
-
-    @Override // java.io.OutputStream, java.io.Closeable, java.lang.AutoCloseable
-    public final void close() {
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        switch (this.f71196a) {
+            case 0:
+                outputSerializedData.writeInt32(975236280);
+                break;
+            case 1:
+                outputSerializedData.writeInt32(-530392189);
+                break;
+            case 2:
+                outputSerializedData.writeInt32(1474492012);
+                break;
+            case 3:
+                outputSerializedData.writeInt32(-419271411);
+                break;
+            case 4:
+                outputSerializedData.writeInt32(-1040652646);
+                break;
+            case 5:
+                outputSerializedData.writeInt32(464520273);
+                break;
+            case 6:
+                outputSerializedData.writeInt32(-1253451181);
+                break;
+            default:
+                outputSerializedData.writeInt32(1358283666);
+                break;
+        }
     }
 }

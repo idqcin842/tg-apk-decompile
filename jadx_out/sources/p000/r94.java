@@ -1,143 +1,107 @@
 package p000;
 
-import android.content.res.ColorStateList;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.RectF;
-import android.graphics.drawable.Drawable;
-import android.graphics.drawable.GradientDrawable;
-import android.graphics.drawable.InsetDrawable;
-import android.graphics.drawable.RippleDrawable;
-import android.view.View;
-import java.io.File;
-import java.nio.file.CopyOption;
-import java.nio.file.Files;
-import java.nio.file.LinkOption;
-import java.nio.file.Path;
-import java.util.WeakHashMap;
-import java.util.function.Consumer;
-import org.telegram.messenger.FilesMigrationService;
-import p003j$.util.function.Consumer$CC;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class r94 implements Consumer {
+public final /* synthetic */ class r94 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f62599a;
+    public final /* synthetic */ byte f65213a;
 
     /* renamed from: b */
-    public final /* synthetic */ Object f62600b;
+    public final /* synthetic */ s94 f65214b;
 
-    /* renamed from: c */
-    public final /* synthetic */ Object f62601c;
-
-    public /* synthetic */ r94(Object obj, Object obj2, byte b) {
-        this.f62599a = b;
-        this.f62600b = obj;
-        this.f62601c = obj2;
+    public /* synthetic */ r94(s94 s94Var, byte b) {
+        this.f65213a = b;
+        this.f65214b = s94Var;
     }
 
-    @Override // java.util.function.Consumer
-    /* renamed from: accept */
-    public final void m12768x(Object obj) {
+    /* JADX WARN: Code restructure failed: missing block: B:25:0x0066, code lost:
+    
+        if (r6 < r8) goto L28;
+     */
+    /* JADX WARN: Removed duplicated region for block: B:30:0x008f  */
+    /* JADX WARN: Removed duplicated region for block: B:83:0x0117 A[LOOP:1: B:81:0x010d->B:83:0x0117, LOOP_END] */
+    @Override // java.lang.Runnable
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final void run() {
+        b94 b94Var;
         int i;
-        kw8 kw8Var;
-        float f;
-        float f2;
-        float[] fArr;
-        byte b = this.f62599a;
-        int i2 = 0;
-        Object obj2 = this.f62601c;
-        Object obj3 = this.f62600b;
+        int i2;
+        byte b = this.f65213a;
+        s94 s94Var = this.f65214b;
         switch (b) {
             case 0:
-                FilesMigrationService filesMigrationService = (FilesMigrationService) obj3;
-                Path path = (Path) obj;
-                boolean z = FilesMigrationService.f49842c;
-                File file = new File((File) obj2, path.getFileName().toString());
-                if (!Files.isDirectory(path, new LinkOption[0])) {
-                    try {
-                        Files.move(path, file.toPath(), new CopyOption[0]);
-                    } catch (Exception e) {
-                        f84.m7252g(e);
-                        try {
-                            path.toFile().delete();
-                        } catch (Exception e2) {
-                            f84.m7252g(e2);
-                        }
-                    }
-                    filesMigrationService.f49847b++;
-                    if (System.currentTimeMillis() > 20 || filesMigrationService.f49847b >= filesMigrationService.f49846a - 1) {
-                        AbstractC1097nl.m16739e3(new tg3((Object) filesMigrationService, filesMigrationService.f49847b, (byte) 9));
-                        break;
-                    }
-                } else {
-                    filesMigrationService.m17938c(path.toFile(), file);
-                    break;
-                }
+                s94Var.m26805b(false);
                 break;
             default:
-                ex8 ex8Var = (ex8) obj3;
-                kw8 kw8Var2 = (kw8) obj2;
-                Canvas canvas = (Canvas) obj;
-                vt3 vt3Var = ex8Var.f16794y;
-                RectF rectF = vt3Var.f77872N;
-                WeakHashMap weakHashMap = vt3Var.f77873O;
-                Paint paint = vt3Var.f77886c;
-                long currentTimeMillis = System.currentTimeMillis() - vt3.f77861g0;
-                while (i2 < kw8Var2.getChildCount()) {
-                    View childAt = kw8Var2.getChildAt(i2);
-                    if ((childAt instanceof jw8) && childAt.getVisibility() == 0) {
-                        if (weakHashMap.containsKey(childAt)) {
-                            f = 10.0f;
-                            f2 = 2.5f;
-                        } else {
-                            weakHashMap.put(childAt, Boolean.TRUE);
-                            GradientDrawable gradientDrawable = new GradientDrawable();
-                            gradientDrawable.setColor(-1);
-                            gradientDrawable.setCornerRadius(AbstractC1097nl.m16645M(10.0f));
-                            f2 = 2.5f;
-                            f = 10.0f;
-                            childAt.setBackground(new RippleDrawable(ColorStateList.valueOf(788529151), null, new InsetDrawable((Drawable) gradientDrawable, (int) AbstractC1097nl.m16655O(2.5f))));
-                        }
-                        String key = ((jw8) childAt).getKey();
-                        if (key != null && (fArr = (float[]) vt3Var.f77895n.get(key)) != null) {
-                            float m28602b = vt3.m28602b(fArr, currentTimeMillis);
-                            if (m28602b > 0.004f) {
-                                float translationX = childAt.getTranslationX() + childAt.getLeft();
-                                float translationY = childAt.getTranslationY() + childAt.getTop();
-                                float width = childAt.getWidth();
-                                float height = childAt.getHeight();
-                                i = i2;
-                                float m16655O = (int) AbstractC1097nl.m16655O(f2);
-                                kw8Var = kw8Var2;
-                                rectF.set(translationX + m16655O, translationY + m16655O, (translationX + width) - m16655O, (translationY + height) - m16655O);
-                                if (!childAt.isPressed()) {
-                                    paint.setColor(788529151);
-                                    paint.setAlpha((int) (46.0f * m28602b));
-                                    canvas.drawRoundRect(rectF, AbstractC1097nl.m16645M(f), AbstractC1097nl.m16645M(f), paint);
-                                }
-                                i2 = i + 1;
-                                kw8Var2 = kw8Var;
+                boolean z = s94Var.f68821b;
+                int i3 = s94Var.f68820a;
+                int m28055f = (z ? ra7.m25539w1(i3).f65581r4.f38750x3 : ra7.m25539w1(i3).f65581r4.f38755y3).m28055f();
+                ((ArrayList) s94Var.f68824e).clear();
+                if (s94Var.f68821b && !((ArrayList) s94Var.f68823d).isEmpty()) {
+                    b94Var = (b94) ((ArrayList) s94Var.f68823d).get(0);
+                    if (b94Var.f4561j && b94Var.f4523T0 >= 1048576 && !b94Var.f4536a && b94Var.f4530X != 3) {
+                        if (b94Var.f4563k) {
+                            long j = b94Var.f4534Z;
+                            int i4 = b94Var.f4502J;
+                            if (i4 <= 0) {
+                                i4 = 1048576;
                             }
+                            break;
                         }
+                        ((wl3) s94Var.f68825f).m31118a((r94) s94Var.f68826g);
+                        ((wl3) s94Var.f68825f).m31120c((r94) s94Var.f68826g, 250L);
+                        i = 0;
+                        boolean z2 = false;
+                        int i5 = 0;
+                        while (i < ((ArrayList) s94Var.f68823d).size()) {
+                            b94 b94Var2 = i > 0 ? (b94) ((ArrayList) s94Var.f68823d).get(i - 1) : null;
+                            b94 b94Var3 = (b94) ((ArrayList) s94Var.f68823d).get(i);
+                            if (b94Var == null || b94Var3 == b94Var || (b94Var3.f4572o0 == b94Var.f4572o0 && qn3.m24974a() >= 3000000)) {
+                                if (i > 0 && !z2) {
+                                    if (s94Var.f68821b && b94Var2 != null && b94Var2.f4561j && b94Var2.f4523T0 >= 1048576 && b94Var3.f4523T0 <= 0) {
+                                        z2 = true;
+                                    }
+                                    if (i5 > 0 && b94Var3.f4523T0 == 0) {
+                                        z2 = true;
+                                    }
+                                }
+                                if (b94Var3.f4536a) {
+                                    m28055f++;
+                                } else {
+                                    if (!z2 && i < m28055f) {
+                                        ((ArrayList) s94Var.f68824e).add(b94Var3);
+                                    } else if (b94Var3.f4518R && !b94Var3.f4532Y) {
+                                        b94Var3.m2032m();
+                                    }
+                                    i5 = b94Var3.f4523T0;
+                                }
+                            } else if (b94Var3.f4518R && !b94Var3.f4532Y) {
+                                b94Var3.m2032m();
+                            }
+                            i++;
+                        }
+                        for (i2 = 0; i2 < ((ArrayList) s94Var.f68824e).size(); i2++) {
+                            ((b94) ((ArrayList) s94Var.f68824e).get(i2)).m2036r();
+                        }
+                        s94Var.f68822c = false;
+                        break;
                     }
-                    i = i2;
-                    kw8Var = kw8Var2;
-                    i2 = i + 1;
-                    kw8Var2 = kw8Var;
                 }
-                if (!ex8Var.f16769d.f68112J.isEmpty()) {
-                    ex8Var.f16794y.invalidate();
-                    break;
+                b94Var = null;
+                i = 0;
+                boolean z22 = false;
+                int i52 = 0;
+                while (i < ((ArrayList) s94Var.f68823d).size()) {
                 }
+                while (i2 < ((ArrayList) s94Var.f68824e).size()) {
+                }
+                s94Var.f68822c = false;
                 break;
         }
-    }
-
-    public final /* synthetic */ Consumer andThen(Consumer consumer) {
-        byte b = this.f62599a;
-        return Consumer$CC.$default$andThen(this, consumer);
     }
 }

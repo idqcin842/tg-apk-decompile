@@ -1,23 +1,26 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class aac {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-    /* renamed from: a */
-    public final byte f884a;
-
-    /* renamed from: b */
-    public final byte f885b;
-
-    public aac(int i) {
-        this.f884a = (byte) (i & zk7.f90501A3);
-        this.f885b = (byte) (i & 31);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class aac extends x9c {
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "recentMeUrlStickerSet";
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    public aac(int i, int i2) {
-        this.f884a = i;
-        this.f885b = i2;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.url = inputSerializedData.readString(z);
+        this.set = kgc.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1140172836);
+        outputSerializedData.writeString(this.url);
+        this.set.serializeToStream(outputSerializedData);
     }
 }

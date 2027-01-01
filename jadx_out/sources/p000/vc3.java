@@ -1,66 +1,48 @@
 package p000;
 
-import java.util.Collections;
-import org.telegram.tgnet.TLRPC;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class vc3 implements Runnable {
+public final /* synthetic */ class vc3 implements jg3, yr2 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f75705a;
+    public final /* synthetic */ zc3 f78449a;
 
-    /* renamed from: b */
-    public final /* synthetic */ gf3 f75706b;
-
-    /* renamed from: c */
-    public final /* synthetic */ long f75707c;
-
-    /* renamed from: d */
-    public final /* synthetic */ boolean f75708d;
-
-    public /* synthetic */ vc3(gf3 gf3Var, long j, boolean z, byte b) {
-        this.f75705a = b;
-        this.f75706b = gf3Var;
-        this.f75707c = j;
-        this.f75708d = z;
+    public /* synthetic */ vc3(zc3 zc3Var) {
+        this.f78449a = zc3Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        String str;
-        TLRPC.Chat chat;
-        byte b = this.f75705a;
-        boolean z = this.f75708d;
-        long j = this.f75707c;
-        gf3 gf3Var = this.f75706b;
-        switch (b) {
-            case 0:
-                gf3 gf3Var2 = this.f75706b;
-                p2b m5225O1 = gf3Var2.getMessagesController().m5225O1();
-                long j2 = this.f75707c;
-                boolean z2 = this.f75708d;
-                m5225O1.m21441l0(j2, z2, false);
-                ve2 ve2Var = new ve2((byte) 9, false);
-                ve2Var.f75834b = new vc3(gf3Var2, j2, z2, (byte) 1);
-                ve2Var.f75835c = new vc3(gf3Var2, j2, z2, (byte) 2);
-                if (j2 >= 0) {
-                    TLRPC.User m5272X1 = gf3Var2.getMessagesController().m5272X1(Long.valueOf(j2));
-                    str = vs2.m28526m(15, m5272X1.first_name, null);
-                    chat = m5272X1;
-                } else {
-                    TLRPC.Chat m5212M0 = gf3Var2.getMessagesController().m5212M0(Long.valueOf(-j2));
-                    str = m5212M0.title;
-                    chat = m5212M0;
-                }
-                gf3Var2.f22460T = a01.m7Y().m35V(Collections.singletonList(chat), gf3Var2.m9132F3() ? AbstractC1097nl.m16688U2(s76.m24215a0("StoriesMovedToDialogs", null, 2131744290, str)) : AbstractC1097nl.m16688U2(s76.m24215a0("StoriesMovedToContacts", null, 2131744291, vs2.m28526m(15, str, null))), null, ve2Var).mo22340j();
-                break;
-            case 1:
-                gf3Var.getMessagesController().m5225O1().m21441l0(j, !z, false);
-                break;
-            default:
-                gf3Var.getMessagesController().m5225O1().m21441l0(j, z, true);
-                break;
+    @Override // p000.jg3
+    /* renamed from: K */
+    public final boolean mo1492K() {
+        return false;
+    }
+
+    @Override // p000.yr2
+    /* renamed from: b */
+    public final void mo6039b(ioc iocVar) {
+        this.f78449a.m33982y0(iocVar);
+    }
+
+    @Override // p000.jg3
+    /* renamed from: t */
+    public final boolean mo1494t(pg3 pg3Var, ArrayList arrayList, CharSequence charSequence, boolean z, boolean z2, int i, int i2, mje mjeVar) {
+        if (arrayList.isEmpty()) {
+            return true;
         }
+        long j = ((gd7) arrayList.get(0)).f22063a;
+        if (!uc3.m28828D(j)) {
+            return true;
+        }
+        zc3 zc3Var = this.f78449a;
+        zc3Var.m33982y0(zc3Var.getMessagesController().m25713b2(Long.valueOf(j)));
+        return true;
+    }
+
+    @Override // p000.jg3
+    /* renamed from: x */
+    public final boolean mo1495x(pg3 pg3Var) {
+        return false;
     }
 }

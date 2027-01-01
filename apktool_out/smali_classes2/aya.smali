@@ -1,227 +1,254 @@
 .class public final Laya;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Landroid/animation/AnimatorListenerAdapter;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public a:Lorg/telegram/tgnet/tl/TL_stats$PostInteractionCounters;
+.field public final synthetic a:B
 
-.field public b:Lw07;
+.field public final synthetic b:Lcya;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcya;B)V
+    .locals 0
+
+    .line 1
+    iput-byte p2, p0, Laya;->a:B
+
+    .line 2
+    .line 3
+    iput-object p1, p0, Laya;->b:Lcya;
+
+    .line 4
+    .line 5
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
 
 
 # virtual methods
-.method public final a()I
-    .locals 1
+.method public final onAnimationEnd(Landroid/animation/Animator;)V
+    .locals 4
 
     .line 1
-    iget-object p0, p0, Laya;->a:Lorg/telegram/tgnet/tl/TL_stats$PostInteractionCounters;
+    iget-byte p1, p0, Laya;->a:B
 
     .line 2
     .line 3
-    instance-of v0, p0, Lorg/telegram/tgnet/tl/TL_stats$TL_postInteractionCountersMessage;
+    const/16 v0, 0x10
 
     .line 4
     .line 5
-    if-eqz v0, :cond_0
+    const/4 v1, 0x1
 
     .line 6
+    const/4 v2, 0x4
+
     .line 7
-    check-cast p0, Lorg/telegram/tgnet/tl/TL_stats$TL_postInteractionCountersMessage;
+    const/4 v3, 0x0
 
     .line 8
+    iget-object p0, p0, Laya;->b:Lcya;
+
     .line 9
-    iget p0, p0, Lorg/telegram/tgnet/tl/TL_stats$TL_postInteractionCountersMessage;->forwards:I
-
     .line 10
+    packed-switch p1, :pswitch_data_0
+
     .line 11
-    return p0
-
     .line 12
-    :cond_0
-    instance-of v0, p0, Lorg/telegram/tgnet/tl/TL_stats$TL_postInteractionCountersStory;
-
     .line 13
+    iget-object p1, p0, Lcya;->b:Lwd0;
+
     .line 14
-    if-eqz v0, :cond_1
-
     .line 15
+    iput-byte v3, p1, Lwd0;->C0:B
+
     .line 16
-    check-cast p0, Lorg/telegram/tgnet/tl/TL_stats$TL_postInteractionCountersStory;
-
     .line 17
+    iget-object p0, p0, Lcya;->e:Lorg/telegram/ui/Components/RadialProgressView;
+
     .line 18
-    iget p0, p0, Lorg/telegram/tgnet/tl/TL_stats$TL_postInteractionCountersStory;->forwards:I
-
     .line 19
-    .line 20
-    return p0
+    const/16 p1, 0x8
 
+    .line 20
     .line 21
-    :cond_1
-    const/4 p0, 0x0
+    invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
 
     .line 22
-    return p0
-.end method
+    .line 23
+    .line 24
+    return-void
 
-.method public final b()I
-    .locals 1
+    .line 25
+    :pswitch_0
+    iget-object p1, p0, Lcya;->c:Lwd0;
 
-    .line 1
-    iget-object p0, p0, Laya;->a:Lorg/telegram/tgnet/tl/TL_stats$PostInteractionCounters;
+    .line 26
+    .line 27
+    invoke-virtual {p1, v2}, Landroid/view/View;->setVisibility(I)V
 
-    .line 2
-    .line 3
-    instance-of v0, p0, Lorg/telegram/tgnet/tl/TL_stats$TL_postInteractionCountersMessage;
+    .line 28
+    .line 29
+    .line 30
+    iget-object v2, p0, Lcya;->b:Lwd0;
 
-    .line 4
-    .line 5
-    if-eqz v0, :cond_0
+    .line 31
+    .line 32
+    iput-byte v3, v2, Lwd0;->C0:B
 
-    .line 6
-    .line 7
-    check-cast p0, Lorg/telegram/tgnet/tl/TL_stats$TL_postInteractionCountersMessage;
+    .line 33
+    .line 34
+    iput-byte v3, p1, Lwd0;->C0:B
 
-    .line 8
-    .line 9
-    iget p0, p0, Lorg/telegram/tgnet/tl/TL_stats$TL_postInteractionCountersMessage;->msg_id:I
+    .line 35
+    .line 36
+    iput-boolean v1, v2, Lwd0;->N:Z
 
-    .line 10
-    .line 11
-    return p0
+    .line 37
+    .line 38
+    iput-boolean v3, p1, Lwd0;->N:Z
 
-    .line 12
+    .line 39
+    .line 40
+    instance-of p1, v2, Lhna;
+
+    .line 41
+    .line 42
+    if-nez p1, :cond_0
+
+    .line 43
+    .line 44
+    iput-boolean v1, v2, Lwd0;->y0:Z
+
+    .line 45
+    .line 46
+    iget p1, v2, Lwd0;->K0:F
+
+    .line 47
+    .line 48
+    iget-object v3, v2, Lwd0;->k0:Lci1;
+
+    .line 49
+    .line 50
+    iget v3, v3, Lci1;->k:F
+
+    .line 51
+    .line 52
+    mul-float/2addr p1, v3
+
+    .line 53
+    sget v3, Lwd0;->o1:F
+
+    .line 54
+    .line 55
+    sub-float/2addr p1, v3
+
+    .line 56
+    invoke-virtual {v2, p1}, Lwd0;->x(F)V
+
+    .line 57
+    .line 58
+    .line 59
+    invoke-virtual {v2, v1}, Lwd0;->c(Z)V
+
+    .line 60
+    .line 61
+    .line 62
+    invoke-virtual {v2}, Landroid/view/View;->invalidate()V
+
+    .line 63
+    .line 64
+    .line 65
+    goto :goto_0
+
+    .line 66
     :cond_0
-    instance-of v0, p0, Lorg/telegram/tgnet/tl/TL_stats$TL_postInteractionCountersStory;
+    iput-boolean v3, v2, Lwd0;->y0:Z
 
-    .line 13
-    .line 14
-    if-eqz v0, :cond_1
+    .line 67
+    .line 68
+    invoke-virtual {v2}, Lwd0;->d()V
 
-    .line 15
-    .line 16
-    check-cast p0, Lorg/telegram/tgnet/tl/TL_stats$TL_postInteractionCountersStory;
+    .line 69
+    .line 70
+    .line 71
+    :goto_0
+    iget-object p0, p0, Lcya;->a:Landroid/view/Window;
 
-    .line 17
-    .line 18
-    iget p0, p0, Lorg/telegram/tgnet/tl/TL_stats$TL_postInteractionCountersStory;->story_id:I
+    .line 72
+    .line 73
+    if-eqz p0, :cond_1
 
-    .line 19
-    .line 20
-    return p0
+    .line 74
+    .line 75
+    invoke-virtual {p0, v0}, Landroid/view/Window;->clearFlags(I)V
 
-    .line 21
+    .line 76
+    .line 77
+    .line 78
     :cond_1
-    const/4 p0, 0x0
+    return-void
 
-    .line 22
-    return p0
-.end method
+    .line 79
+    :pswitch_1
+    iget-object p1, p0, Lcya;->b:Lwd0;
 
-.method public final c()I
-    .locals 1
+    .line 80
+    .line 81
+    invoke-virtual {p1, v2}, Landroid/view/View;->setVisibility(I)V
 
-    .line 1
-    iget-object p0, p0, Laya;->a:Lorg/telegram/tgnet/tl/TL_stats$PostInteractionCounters;
+    .line 82
+    .line 83
+    .line 84
+    iput-boolean v3, p1, Lwd0;->N:Z
 
-    .line 2
-    .line 3
-    instance-of v0, p0, Lorg/telegram/tgnet/tl/TL_stats$TL_postInteractionCountersMessage;
+    .line 85
+    .line 86
+    iget-object v2, p0, Lcya;->c:Lwd0;
 
-    .line 4
-    .line 5
-    if-eqz v0, :cond_0
+    .line 87
+    .line 88
+    iput-boolean v1, v2, Lwd0;->N:Z
 
-    .line 6
-    .line 7
-    check-cast p0, Lorg/telegram/tgnet/tl/TL_stats$TL_postInteractionCountersMessage;
+    .line 89
+    .line 90
+    iput-byte v3, p1, Lwd0;->C0:B
 
-    .line 8
-    .line 9
-    iget p0, p0, Lorg/telegram/tgnet/tl/TL_stats$TL_postInteractionCountersMessage;->reactions:I
+    .line 91
+    .line 92
+    iput-byte v3, v2, Lwd0;->C0:B
 
-    .line 10
-    .line 11
-    return p0
+    .line 93
+    .line 94
+    iget-object p0, p0, Lcya;->a:Landroid/view/Window;
 
-    .line 12
-    :cond_0
-    instance-of v0, p0, Lorg/telegram/tgnet/tl/TL_stats$TL_postInteractionCountersStory;
+    .line 95
+    .line 96
+    if-eqz p0, :cond_2
 
-    .line 13
-    .line 14
-    if-eqz v0, :cond_1
+    .line 97
+    .line 98
+    invoke-virtual {p0, v0}, Landroid/view/Window;->clearFlags(I)V
 
-    .line 15
-    .line 16
-    check-cast p0, Lorg/telegram/tgnet/tl/TL_stats$TL_postInteractionCountersStory;
+    .line 99
+    .line 100
+    .line 101
+    :cond_2
+    return-void
 
-    .line 17
-    .line 18
-    iget p0, p0, Lorg/telegram/tgnet/tl/TL_stats$TL_postInteractionCountersStory;->reactions:I
+    .line 102
+    nop
 
-    .line 19
-    .line 20
-    return p0
-
-    .line 21
-    :cond_1
-    const/4 p0, 0x0
-
-    .line 22
-    return p0
-.end method
-
-.method public final d()I
-    .locals 1
-
-    .line 1
-    iget-object p0, p0, Laya;->a:Lorg/telegram/tgnet/tl/TL_stats$PostInteractionCounters;
-
-    .line 2
-    .line 3
-    instance-of v0, p0, Lorg/telegram/tgnet/tl/TL_stats$TL_postInteractionCountersMessage;
-
-    .line 4
-    .line 5
-    if-eqz v0, :cond_0
-
-    .line 6
-    .line 7
-    check-cast p0, Lorg/telegram/tgnet/tl/TL_stats$TL_postInteractionCountersMessage;
-
-    .line 8
-    .line 9
-    iget p0, p0, Lorg/telegram/tgnet/tl/TL_stats$TL_postInteractionCountersMessage;->views:I
-
-    .line 10
-    .line 11
-    return p0
-
-    .line 12
-    :cond_0
-    instance-of v0, p0, Lorg/telegram/tgnet/tl/TL_stats$TL_postInteractionCountersStory;
-
-    .line 13
-    .line 14
-    if-eqz v0, :cond_1
-
-    .line 15
-    .line 16
-    check-cast p0, Lorg/telegram/tgnet/tl/TL_stats$TL_postInteractionCountersStory;
-
-    .line 17
-    .line 18
-    iget p0, p0, Lorg/telegram/tgnet/tl/TL_stats$TL_postInteractionCountersStory;->views:I
-
-    .line 19
-    .line 20
-    return p0
-
-    .line 21
-    :cond_1
-    const/4 p0, 0x0
-
-    .line 22
-    return p0
+    .line 103
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -1,32 +1,31 @@
 package p000;
 
-import android.content.BroadcastReceiver;
-import android.content.Context;
-import android.content.Intent;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class r00 extends BroadcastReceiver {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class r00 implements Runnable {
 
     /* renamed from: a */
-    public final r14 f61768a;
+    public final /* synthetic */ byte f64387a;
 
     /* renamed from: b */
-    public final gdb f61769b;
+    public final /* synthetic */ b10 f64388b;
 
-    /* renamed from: c */
-    public final /* synthetic */ wd4 f61770c;
-
-    public r00(wd4 wd4Var, gdb gdbVar, r14 r14Var) {
-        this.f61770c = wd4Var;
-        this.f61769b = gdbVar;
-        this.f61768a = r14Var;
+    public /* synthetic */ r00(b10 b10Var, byte b) {
+        this.f64387a = b;
+        this.f64388b = b10Var;
     }
 
-    @Override // android.content.BroadcastReceiver
-    public final void onReceive(Context context, Intent intent) {
-        if ("android.media.AUDIO_BECOMING_NOISY".equals(intent.getAction())) {
-            this.f61769b.m8933e(new q00(this, (byte) 1));
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f64387a;
+        b10 b10Var = this.f64388b;
+        switch (b) {
+            case 0:
+                b10Var.onBackPressed();
+                break;
+            default:
+                b10Var.m1847W0();
+                break;
         }
     }
 }

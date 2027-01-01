@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/video/MediaCodecVideoConvertor$ConvertVideoParams;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -27,21 +27,21 @@
 
 .field cacheFile:Ljava/io/File;
 
-.field callback:Lqk6;
+.field callback:Lnm6;
 
-.field collage:Lki2;
+.field collage:Lmi2;
 
 .field collageParts:Ljava/util/ArrayList;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/ArrayList<",
-            "Lrac;",
+            "Lqye;",
             ">;"
         }
     .end annotation
 .end field
 
-.field cropState:Lck6;
+.field cropState:Lzl6;
 
 .field duration:J
 
@@ -53,7 +53,7 @@
 
 .field gradientTopColor:Ljava/lang/Integer;
 
-.field hdrInfo:Ln4b;
+.field hdrInfo:Lc5b;
 
 .field isDark:Z
 
@@ -71,7 +71,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/ArrayList<",
-            "Lqac;",
+            "Lpye;",
             ">;"
         }
     .end annotation
@@ -99,7 +99,7 @@
 
 .field rotationValue:I
 
-.field savedFilterState:Lmk6;
+.field savedFilterState:Lim6;
 
 .field public soundInfos:Ljava/util/ArrayList;
     .annotation system Ldalvik/annotation/Signature;
@@ -148,7 +148,7 @@
     return-void
 .end method
 
-.method public static of(Ljava/lang/String;Ljava/io/File;JIZIIIIIIIJJJZJLqk6;Lsac;)Lorg/telegram/messenger/video/MediaCodecVideoConvertor$ConvertVideoParams;
+.method public static of(Ljava/lang/String;Ljava/io/File;JIZIIIIIIIJJJZJLnm6;Lrye;)Lorg/telegram/messenger/video/MediaCodecVideoConvertor$ConvertVideoParams;
     .locals 2
 
     .line 1
@@ -252,15 +252,15 @@
 
     .line 50
     .line 51
-    iget-object p0, v0, Lsac;->A:Lmk6;
+    iget-object p0, v0, Lrye;->B:Lim6;
 
     .line 52
     .line 53
-    iput-object p0, v1, Lorg/telegram/messenger/video/MediaCodecVideoConvertor$ConvertVideoParams;->savedFilterState:Lmk6;
+    iput-object p0, v1, Lorg/telegram/messenger/video/MediaCodecVideoConvertor$ConvertVideoParams;->savedFilterState:Lim6;
 
     .line 54
     .line 55
-    iget-object p0, v0, Lsac;->B:Ljava/lang/String;
+    iget-object p0, v0, Lrye;->C:Ljava/lang/String;
 
     .line 56
     .line 57
@@ -268,7 +268,7 @@
 
     .line 58
     .line 59
-    iget-object p0, v0, Lsac;->C:Ljava/lang/String;
+    iget-object p0, v0, Lrye;->D:Ljava/lang/String;
 
     .line 60
     .line 61
@@ -276,7 +276,7 @@
 
     .line 62
     .line 63
-    iget-object p0, v0, Lsac;->G:Ljava/util/ArrayList;
+    iget-object p0, v0, Lrye;->H:Ljava/util/ArrayList;
 
     .line 64
     .line 65
@@ -284,7 +284,7 @@
 
     .line 66
     .line 67
-    iget-boolean p0, v0, Lsac;->I:Z
+    iget-boolean p0, v0, Lrye;->J:Z
 
     .line 68
     .line 69
@@ -292,15 +292,15 @@
 
     .line 70
     .line 71
-    iget-object p0, v0, Lsac;->H:Lck6;
+    iget-object p0, v0, Lrye;->I:Lzl6;
 
     .line 72
     .line 73
-    iput-object p0, v1, Lorg/telegram/messenger/video/MediaCodecVideoConvertor$ConvertVideoParams;->cropState:Lck6;
+    iput-object p0, v1, Lorg/telegram/messenger/video/MediaCodecVideoConvertor$ConvertVideoParams;->cropState:Lzl6;
 
     .line 74
     .line 75
-    iget-boolean p0, v0, Lsac;->s:Z
+    iget-boolean p0, v0, Lrye;->s:Z
 
     .line 76
     .line 77
@@ -312,11 +312,11 @@
 
     .line 80
     .line 81
-    iput-object p0, v1, Lorg/telegram/messenger/video/MediaCodecVideoConvertor$ConvertVideoParams;->callback:Lqk6;
+    iput-object p0, v1, Lorg/telegram/messenger/video/MediaCodecVideoConvertor$ConvertVideoParams;->callback:Lnm6;
 
     .line 82
     .line 83
-    iget-object p0, v0, Lsac;->P:Ljava/lang/Integer;
+    iget-object p0, v0, Lrye;->Q:Ljava/lang/Integer;
 
     .line 84
     .line 85
@@ -324,7 +324,7 @@
 
     .line 86
     .line 87
-    iget-object p0, v0, Lsac;->Q:Ljava/lang/Integer;
+    iget-object p0, v0, Lrye;->R:Ljava/lang/Integer;
 
     .line 88
     .line 89
@@ -332,7 +332,7 @@
 
     .line 90
     .line 91
-    iget-boolean p0, v0, Lsac;->t:Z
+    iget-boolean p0, v0, Lrye;->u:Z
 
     .line 92
     .line 93
@@ -340,7 +340,7 @@
 
     .line 94
     .line 95
-    iget p0, v0, Lsac;->u:F
+    iget p0, v0, Lrye;->v:F
 
     .line 96
     .line 97
@@ -348,7 +348,7 @@
 
     .line 98
     .line 99
-    iget-boolean p0, v0, Lsac;->J:Z
+    iget-boolean p0, v0, Lrye;->K:Z
 
     .line 100
     .line 101
@@ -356,15 +356,15 @@
 
     .line 102
     .line 103
-    iget-object p0, v0, Lsac;->K:Ln4b;
+    iget-object p0, v0, Lrye;->L:Lc5b;
 
     .line 104
     .line 105
-    iput-object p0, v1, Lorg/telegram/messenger/video/MediaCodecVideoConvertor$ConvertVideoParams;->hdrInfo:Ln4b;
+    iput-object p0, v1, Lorg/telegram/messenger/video/MediaCodecVideoConvertor$ConvertVideoParams;->hdrInfo:Lc5b;
 
     .line 106
     .line 107
-    iget-boolean p0, v0, Lsac;->S:Z
+    iget-boolean p0, v0, Lrye;->T:Z
 
     .line 108
     .line 109
@@ -372,7 +372,7 @@
 
     .line 110
     .line 111
-    iget-wide p0, v0, Lsac;->T:J
+    iget-wide p0, v0, Lrye;->U:J
 
     .line 112
     .line 113
@@ -380,7 +380,7 @@
 
     .line 114
     .line 115
-    iget p0, v0, Lsac;->R:I
+    iget p0, v0, Lrye;->S:I
 
     .line 116
     .line 117
@@ -388,7 +388,7 @@
 
     .line 118
     .line 119
-    iget-object p0, v0, Lsac;->D:Ljava/lang/String;
+    iget-object p0, v0, Lrye;->E:Ljava/lang/String;
 
     .line 120
     .line 121
@@ -396,7 +396,7 @@
 
     .line 122
     .line 123
-    iget-object p0, v0, Lsac;->E:Ljava/lang/String;
+    iget-object p0, v0, Lrye;->F:Ljava/lang/String;
 
     .line 124
     .line 125
@@ -404,7 +404,7 @@
 
     .line 126
     .line 127
-    iget-object p0, v0, Lsac;->F:Ljava/lang/String;
+    iget-object p0, v0, Lrye;->G:Ljava/lang/String;
 
     .line 128
     .line 129
@@ -412,7 +412,7 @@
 
     .line 130
     .line 131
-    iget-boolean p0, v0, Lsac;->N:Z
+    iget-boolean p0, v0, Lrye;->O:Z
 
     .line 132
     .line 133
@@ -420,15 +420,15 @@
 
     .line 134
     .line 135
-    iget-object p0, v0, Lsac;->L:Lki2;
+    iget-object p0, v0, Lrye;->M:Lmi2;
 
     .line 136
     .line 137
-    iput-object p0, v1, Lorg/telegram/messenger/video/MediaCodecVideoConvertor$ConvertVideoParams;->collage:Lki2;
+    iput-object p0, v1, Lorg/telegram/messenger/video/MediaCodecVideoConvertor$ConvertVideoParams;->collage:Lmi2;
 
     .line 138
     .line 139
-    iget-object p0, v0, Lsac;->M:Ljava/util/ArrayList;
+    iget-object p0, v0, Lrye;->N:Ljava/util/ArrayList;
 
     .line 140
     .line 141

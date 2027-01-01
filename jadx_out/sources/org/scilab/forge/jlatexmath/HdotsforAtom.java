@@ -1,6 +1,6 @@
 package org.scilab.forge.jlatexmath;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class HdotsforAtom extends MulticolumnAtom {
     private static final Atom ldotp = SymbolAtom.get("ldotp");
@@ -18,9 +18,9 @@ public class HdotsforAtom extends MulticolumnAtom {
         HorizontalBox horizontalBox = new HorizontalBox(strutBox);
         horizontalBox.add(ldotp.createBox(teXEnvironment));
         horizontalBox.add(strutBox);
-        if (this.f49783w != 0.0f) {
+        if (this.f51644w != 0.0f) {
             float width = horizontalBox.getWidth();
-            float f = this.f49783w;
+            float f = this.f51644w;
             if (width <= 0.0f || Float.isInfinite(width) || Float.isNaN(width) || f > 65536.0f) {
                 f = 0.0f;
             }

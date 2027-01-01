@@ -1,35 +1,13 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class znb extends dob {
-    @Override // p000.dob
-    /* renamed from: b */
-    public final int mo3115b(Object obj) {
-        return -1;
-    }
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-    @Override // p000.dob
-    /* renamed from: f */
-    public final aob mo3118f(int i, aob aobVar, boolean z) {
-        throw new IndexOutOfBoundsException();
-    }
-
-    @Override // p000.dob
-    /* renamed from: h */
-    public final int mo3119h() {
-        return 0;
-    }
-
-    @Override // p000.dob
-    /* renamed from: l */
-    public final Object mo3121l(int i) {
-        throw new IndexOutOfBoundsException();
-    }
-
-    @Override // p000.dob
-    /* renamed from: o */
-    public final int mo3123o() {
-        return 0;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public abstract class znb extends TLObject {
+    /* renamed from: a */
+    public static znb m34226a(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (znb) TLObject.TLdeserialize("EmojiList", i != 1209970170 ? i != 2048790993 ? null : new aob() : new bob(), inputSerializedData, i, z);
     }
 }

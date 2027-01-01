@@ -1,153 +1,204 @@
-.class public final synthetic Lmq2;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Lmq2;
+.super La4;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
-# interfaces
-.implements Ljava/lang/Runnable;
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lmq2;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final a:Lwk9;
 
-.field public final synthetic b:Z
+.field public final b:Z
 
-.field public final synthetic c:I
+.field public final c:Z
 
-.field public final synthetic d:I
+.field public final d:[I
+
+.field public final e:I
+
+.field public final f:[I
 
 
 # direct methods
-.method public synthetic constructor <init>(IZIB)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
-    .line 14
-    iput-byte p4, p0, Lmq2;->a:B
+    .line 1
+    new-instance v0, Lh7h;
 
-    iput p1, p0, Lmq2;->c:I
+    .line 2
+    .line 3
+    const/16 v1, 0x18
 
-    iput-boolean p2, p0, Lmq2;->b:Z
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Lh7h;-><init>(B)V
 
-    iput p3, p0, Lmq2;->d:I
+    .line 6
+    .line 7
+    .line 8
+    sput-object v0, Lmq2;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
+    .line 9
+    .line 10
     return-void
 .end method
 
-.method public synthetic constructor <init>(ZII)V
-    .locals 1
+.method public constructor <init>(Lwk9;ZZ[II[I)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    iput-byte v0, p0, Lmq2;->a:B
-
     .line 3
     .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lmq2;->a:Lwk9;
 
     .line 5
     .line 6
+    iput-boolean p2, p0, Lmq2;->b:Z
+
     .line 7
-    iput-boolean p1, p0, Lmq2;->b:Z
-
     .line 8
+    iput-boolean p3, p0, Lmq2;->c:Z
+
     .line 9
-    iput p2, p0, Lmq2;->c:I
-
     .line 10
-    .line 11
-    iput p3, p0, Lmq2;->d:I
+    iput-object p4, p0, Lmq2;->d:[I
 
+    .line 11
     .line 12
+    iput p5, p0, Lmq2;->e:I
+
     .line 13
+    .line 14
+    iput-object p6, p0, Lmq2;->f:[I
+
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 2
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 3
 
     .line 1
-    iget-byte v0, p0, Lmq2;->a:B
+    const/16 v0, 0x4f45
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    invoke-static {p1, v0}, Lkjh;->r(Landroid/os/Parcel;I)I
 
     .line 4
     .line 5
     .line 6
-    iget-boolean v0, p0, Lmq2;->b:Z
+    move-result v0
 
     .line 7
+    const/4 v1, 0x1
+
     .line 8
-    iget v1, p0, Lmq2;->d:I
+    iget-object v2, p0, Lmq2;->a:Lwk9;
 
     .line 9
     .line 10
-    iget p0, p0, Lmq2;->c:I
+    invoke-static {p1, v1, v2, p2}, Lkjh;->k(Landroid/os/Parcel;ILandroid/os/Parcelable;I)V
 
     .line 11
     .line 12
-    invoke-static {p0, v1, v0}, Lorg/telegram/tgnet/ConnectionsManager;->l(IIZ)V
-
     .line 13
+    const/4 p2, 0x2
+
     .line 14
+    const/4 v1, 0x4
+
     .line 15
-    return-void
+    invoke-static {p1, p2, v1}, Lkjh;->q(Landroid/os/Parcel;II)V
 
     .line 16
-    :pswitch_0
-    iget v0, p0, Lmq2;->c:I
-
     .line 17
     .line 18
-    iget v1, p0, Lmq2;->d:I
+    iget-boolean p2, p0, Lmq2;->b:Z
 
     .line 19
     .line 20
-    iget-boolean p0, p0, Lmq2;->b:Z
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
 
     .line 21
     .line 22
-    invoke-static {v0, v1, p0}, Lorg/telegram/tgnet/ConnectionsManager;->m(IIZ)V
-
     .line 23
+    const/4 p2, 0x3
+
     .line 24
+    invoke-static {p1, p2, v1}, Lkjh;->q(Landroid/os/Parcel;II)V
+
     .line 25
-    return-void
-
     .line 26
-    :pswitch_1
-    iget-boolean v0, p0, Lmq2;->b:Z
-
     .line 27
+    iget-boolean p2, p0, Lmq2;->c:Z
+
     .line 28
-    iget v1, p0, Lmq2;->d:I
-
     .line 29
-    .line 30
-    iget p0, p0, Lmq2;->c:I
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
 
+    .line 30
     .line 31
     .line 32
-    invoke-static {p0, v1, v0}, Lorg/telegram/tgnet/ConnectionsManager;->h(IIZ)V
+    iget-object p2, p0, Lmq2;->d:[I
 
     .line 33
     .line 34
+    invoke-static {p1, v1, p2}, Lkjh;->g(Landroid/os/Parcel;I[I)V
+
     .line 35
-    return-void
-
     .line 36
-    nop
-
     .line 37
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    const/4 p2, 0x5
+
+    .line 38
+    invoke-static {p1, p2, v1}, Lkjh;->q(Landroid/os/Parcel;II)V
+
+    .line 39
+    .line 40
+    .line 41
+    iget p2, p0, Lmq2;->e:I
+
+    .line 42
+    .line 43
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 44
+    .line 45
+    .line 46
+    const/4 p2, 0x6
+
+    .line 47
+    iget-object p0, p0, Lmq2;->f:[I
+
+    .line 48
+    .line 49
+    invoke-static {p1, p2, p0}, Lkjh;->g(Landroid/os/Parcel;I[I)V
+
+    .line 50
+    .line 51
+    .line 52
+    invoke-static {p1, v0}, Lkjh;->s(Landroid/os/Parcel;I)V
+
+    .line 53
+    .line 54
+    .line 55
+    return-void
 .end method

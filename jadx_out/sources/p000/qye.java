@@ -1,72 +1,141 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.graphics.SurfaceTexture;
+import java.nio.FloatBuffer;
+import java.util.ArrayList;
+import org.telegram.messenger.video.MediaCodecPlayer;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class qye implements lo7 {
+public final class qye extends TLObject {
+
+    /* renamed from: C */
+    public static final /* synthetic */ int f64203C = 0;
+
+    /* renamed from: B */
+    public MediaCodecPlayer f64204B;
 
     /* renamed from: a */
-    public static final qye f61711a = new qye();
+    public int f64205a;
 
     /* renamed from: b */
-    public static final w64 f61712b = new w64("appId", AbstractC1442pw.m22213p(eqb.m6866p(cjd.class, new ygd(1))));
+    public boolean f64206b;
 
     /* renamed from: c */
-    public static final w64 f61713c = new w64("appVersion", AbstractC1442pw.m22213p(eqb.m6866p(cjd.class, new ygd(2))));
+    public boolean f64207c;
 
     /* renamed from: d */
-    public static final w64 f61714d = new w64("firebaseProjectId", AbstractC1442pw.m22213p(eqb.m6866p(cjd.class, new ygd(3))));
+    public String f64208d;
 
     /* renamed from: e */
-    public static final w64 f61715e = new w64("mlSdkVersion", AbstractC1442pw.m22213p(eqb.m6866p(cjd.class, new ygd(4))));
+    public float f64209e = 1.0f;
 
     /* renamed from: f */
-    public static final w64 f61716f = new w64("tfliteSchemaVersion", AbstractC1442pw.m22213p(eqb.m6866p(cjd.class, new ygd(5))));
-
-    /* renamed from: g */
-    public static final w64 f61717g = new w64("gcmSenderId", AbstractC1442pw.m22213p(eqb.m6866p(cjd.class, new ygd(6))));
-
-    /* renamed from: h */
-    public static final w64 f61718h = new w64("apiKey", AbstractC1442pw.m22213p(eqb.m6866p(cjd.class, new ygd(7))));
+    public long f64210f = 0;
 
     /* renamed from: i */
-    public static final w64 f61719i = new w64("languages", AbstractC1442pw.m22213p(eqb.m6866p(cjd.class, new ygd(8))));
+    public boolean f64211i = true;
 
     /* renamed from: j */
-    public static final w64 f61720j = new w64("mlSdkInstanceId", AbstractC1442pw.m22213p(eqb.m6866p(cjd.class, new ygd(9))));
+    public float f64212j;
 
     /* renamed from: k */
-    public static final w64 f61721k = new w64("isClearcutClient", AbstractC1442pw.m22213p(eqb.m6866p(cjd.class, new ygd(10))));
+    public float f64213k;
 
     /* renamed from: l */
-    public static final w64 f61722l = new w64("isStandaloneMlkit", AbstractC1442pw.m22213p(eqb.m6866p(cjd.class, new ygd(11))));
+    public int f64214l;
 
     /* renamed from: m */
-    public static final w64 f61723m = new w64("isJsonLogging", AbstractC1442pw.m22213p(eqb.m6866p(cjd.class, new ygd(12))));
-
-    /* renamed from: n */
-    public static final w64 f61724n = new w64("buildLevel", AbstractC1442pw.m22213p(eqb.m6866p(cjd.class, new ygd(13))));
+    public int f64215m;
 
     /* renamed from: o */
-    public static final w64 f61725o = new w64("optionalModuleVersion", AbstractC1442pw.m22213p(eqb.m6866p(cjd.class, new ygd(14))));
+    public long f64216o;
 
-    @Override // p000.uy3
+    /* renamed from: r */
+    public li2 f64217r;
+
+    /* renamed from: s */
+    public FloatBuffer f64218s;
+
+    /* renamed from: t */
+    public FloatBuffer f64219t;
+
+    /* renamed from: u */
+    public C0988kn f64220u;
+
+    /* renamed from: v */
+    public float f64221v;
+
+    /* renamed from: z */
+    public SurfaceTexture f64222z;
+
     /* renamed from: a */
-    public final void mo111a(Object obj, Object obj2) {
-        gdf gdfVar = (gdf) obj;
-        mo7 mo7Var = (mo7) obj2;
-        mo7Var.mo6960a(f61712b, gdfVar.f22187a);
-        mo7Var.mo6960a(f61713c, gdfVar.f22188b);
-        mo7Var.mo6960a(f61714d, null);
-        mo7Var.mo6960a(f61715e, gdfVar.f22189c);
-        mo7Var.mo6960a(f61716f, gdfVar.f22190d);
-        mo7Var.mo6960a(f61717g, null);
-        mo7Var.mo6960a(f61718h, null);
-        mo7Var.mo6960a(f61719i, gdfVar.f22191e);
-        mo7Var.mo6960a(f61720j, gdfVar.f22192f);
-        mo7Var.mo6960a(f61721k, gdfVar.f22193g);
-        mo7Var.mo6960a(f61722l, gdfVar.f22194h);
-        mo7Var.mo6960a(f61723m, gdfVar.f22195i);
-        mo7Var.mo6960a(f61724n, gdfVar.f22196j);
-        mo7Var.mo6960a(f61725o, gdfVar.f22197k);
+    public static ArrayList m25166a(d5b d5bVar) {
+        if (d5bVar == null || d5bVar.f10849T == null) {
+            return null;
+        }
+        ArrayList arrayList = new ArrayList();
+        for (int i = 0; i < d5bVar.f10849T.size(); i++) {
+            d5b d5bVar2 = (d5b) d5bVar.f10849T.get(i);
+            qye qyeVar = new qye();
+            qyeVar.f64209e = 1.0f;
+            qyeVar.f64210f = 0L;
+            qyeVar.f64211i = true;
+            qyeVar.f64206b = d5bVar2.f10831K;
+            qyeVar.f64207c = d5bVar2.f10859Y;
+            qyeVar.f64208d = d5bVar2.f10833L.getAbsolutePath();
+            qyeVar.f64209e = d5bVar2.f10841P;
+            qyeVar.f64211i = d5bVar2.f10851U;
+            qyeVar.f64210f = d5bVar2.f10857X;
+            qyeVar.f64212j = d5bVar2.f10853V;
+            qyeVar.f64213k = d5bVar2.f10855W;
+            qyeVar.f64214l = d5bVar2.f10889k0;
+            qyeVar.f64215m = d5bVar2.f10891l0;
+            qyeVar.f64216o = d5bVar2.f10883h0;
+            qyeVar.f64217r = (li2) d5bVar.f10847S.f44004e.get(i);
+            arrayList.add(qyeVar);
+        }
+        return arrayList;
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.f64205a = readInt32;
+        this.f64206b = (readInt32 & 1) != 0;
+        this.f64211i = (readInt32 & 2) != 0;
+        this.f64207c = (readInt32 & 4) != 0;
+        this.f64208d = inputSerializedData.readString(z);
+        this.f64209e = inputSerializedData.readFloat(z);
+        this.f64210f = inputSerializedData.readInt64(z);
+        this.f64212j = inputSerializedData.readFloat(z);
+        this.f64213k = inputSerializedData.readFloat(z);
+        this.f64214l = inputSerializedData.readInt32(z);
+        this.f64215m = inputSerializedData.readInt32(z);
+        this.f64216o = inputSerializedData.readInt64(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        boolean z = this.f64206b;
+        int i = this.f64205a;
+        int i2 = z ? i | 1 : i & (-2);
+        this.f64205a = i2;
+        int i3 = this.f64211i ? i2 | 2 : i2 & (-3);
+        this.f64205a = i3;
+        int i4 = this.f64207c ? i3 | 4 : i3 & (-5);
+        this.f64205a = i4;
+        outputSerializedData.writeInt32(i4);
+        outputSerializedData.writeString(this.f64208d);
+        outputSerializedData.writeFloat(this.f64209e);
+        outputSerializedData.writeInt64(this.f64210f);
+        outputSerializedData.writeFloat(this.f64212j);
+        outputSerializedData.writeFloat(this.f64213k);
+        outputSerializedData.writeInt32(this.f64214l);
+        outputSerializedData.writeInt32(this.f64215m);
+        outputSerializedData.writeInt64(this.f64216o);
     }
 }

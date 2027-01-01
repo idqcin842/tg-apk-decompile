@@ -1,45 +1,30 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLEnum;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class rqc implements v8c {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public enum rqc implements TLEnum {
+    walletStakingActionDeposit(1438248251),
+    walletStakingActionWithdraw(253279603),
+    walletStakingActionWithdrawPending(887385256);
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f64293a;
+    private final int constructor;
 
-    /* renamed from: b */
-    public final /* synthetic */ vqc f64294b;
-
-    public /* synthetic */ rqc(vqc vqcVar, byte b) {
-        this.f64293a = b;
-        this.f64294b = vqcVar;
+    rqc(int i) {
+        this.constructor = i;
     }
 
-    @Override // p000.v8c
-    /* renamed from: a */
-    public final void mo82a(Object obj) {
-        C1009l7 c1009l7;
-        byte b = this.f64293a;
-        vqc vqcVar = this.f64294b;
-        switch (b) {
-            case 0:
-                vqcVar.m27757f0((String) obj);
-                break;
-            default:
-                TLRPC.User user = (TLRPC.User) obj;
-                if (!vqcVar.isFinished && (c1009l7 = vqcVar.f76689O) != null) {
-                    if (user != null) {
-                        AbstractC1097nl.m16822v1(c1009l7);
-                        vqcVar.m27763m0(null, user);
-                        break;
-                    } else {
-                        AbstractC1097nl.m16739e3(new sqc(vqcVar, (byte) 1));
-                        break;
-                    }
-                }
-                break;
-        }
+    @Override // org.telegram.tgnet.TLEnum
+    /* renamed from: is */
+    public final /* synthetic */ boolean mo2051is(TLObject tLObject) {
+        return lbb.m15359d(this, tLObject);
+    }
+
+    @Override // org.telegram.tgnet.TLEnum
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(this.constructor);
     }
 }

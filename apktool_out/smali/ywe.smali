@@ -1,6 +1,6 @@
 .class public final Lywe;
 .super La4;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -16,7 +16,7 @@
 
 
 # instance fields
-.field public final a:I
+.field public final a:Ljava/util/ArrayList;
 
 
 # direct methods
@@ -24,26 +24,27 @@
     .locals 2
 
     .line 1
-    new-instance v0, Ll0f;
+    new-instance v0, Ltzf;
 
     .line 2
     .line 3
-    const/4 v1, 0x3
+    const/16 v1, 0x16
 
     .line 4
-    invoke-direct {v0, v1}, Ll0f;-><init>(B)V
-
     .line 5
+    invoke-direct {v0, v1}, Ltzf;-><init>(B)V
+
     .line 6
     .line 7
+    .line 8
     sput-object v0, Lywe;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    .line 8
     .line 9
+    .line 10
     return-void
 .end method
 
-.method public constructor <init>(I)V
+.method public constructor <init>(Ljava/util/ArrayList;)V
     .locals 0
 
     .line 1
@@ -52,7 +53,7 @@
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Lywe;->a:I
+    iput-object p1, p0, Lywe;->a:Ljava/util/ArrayList;
 
     .line 5
     .line 6
@@ -61,15 +62,277 @@
 
 
 # virtual methods
-.method public final writeToParcel(Landroid/os/Parcel;I)V
+.method public final b()Lorg/json/JSONArray;
+    .locals 5
+
+    .line 1
+    :try_start_0
+    new-instance v0, Lorg/json/JSONArray;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lorg/json/JSONArray;-><init>()V
+    :try_end_0
+    .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object p0, p0, Lywe;->a:Ljava/util/ArrayList;
+
+    .line 7
+    .line 8
+    if-eqz p0, :cond_0
+
+    .line 9
+    .line 10
+    const/4 v1, 0x0
+
+    .line 11
+    :goto_0
+    :try_start_1
+    invoke-interface {p0}, Ljava/util/List;->size()I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v2
+
+    .line 15
+    if-ge v1, v2, :cond_0
+
+    .line 16
+    .line 17
+    invoke-interface {p0, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object v2
+
+    .line 21
+    check-cast v2, Lzwe;
+
+    .line 22
+    .line 23
+    new-instance v3, Lorg/json/JSONArray;
+
+    .line 24
+    .line 25
+    invoke-direct {v3}, Lorg/json/JSONArray;-><init>()V
+
+    .line 26
+    .line 27
+    .line 28
+    iget-short v4, v2, Lzwe;->c:S
+
+    .line 29
+    .line 30
+    invoke-virtual {v3, v4}, Lorg/json/JSONArray;->put(I)Lorg/json/JSONArray;
+
+    .line 31
+    .line 32
+    .line 33
+    iget-short v4, v2, Lzwe;->b:S
+
+    .line 34
+    .line 35
+    invoke-virtual {v3, v4}, Lorg/json/JSONArray;->put(I)Lorg/json/JSONArray;
+
+    .line 36
+    .line 37
+    .line 38
+    iget-short v2, v2, Lzwe;->c:S
+
+    .line 39
+    .line 40
+    invoke-virtual {v3, v2}, Lorg/json/JSONArray;->put(I)Lorg/json/JSONArray;
+
+    .line 41
+    .line 42
+    .line 43
+    invoke-virtual {v0, v1, v3}, Lorg/json/JSONArray;->put(ILjava/lang/Object;)Lorg/json/JSONArray;
+    :try_end_1
+    .catch Lorg/json/JSONException; {:try_start_1 .. :try_end_1} :catch_0
+
+    .line 44
+    .line 45
+    .line 46
+    add-int/lit8 v1, v1, 0x1
+
+    .line 47
+    .line 48
+    goto :goto_0
+
+    .line 49
+    :cond_0
+    return-object v0
+
+    .line 50
+    :catch_0
+    move-exception p0
+
+    .line 51
+    const-string v0, "Error encoding UvmEntries to JSON object"
+
+    .line 52
+    .line 53
+    invoke-static {v0, p0}, Lwye;->f(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 54
+    .line 55
+    .line 56
+    const/4 p0, 0x0
+
+    .line 57
+    return-object p0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 1
+
+    .line 1
+    instance-of v0, p1, Lywe;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_2
+
+    .line 4
+    .line 5
+    check-cast p1, Lywe;
+
+    .line 6
+    .line 7
+    iget-object p1, p1, Lywe;->a:Ljava/util/ArrayList;
+
+    .line 8
+    .line 9
+    iget-object p0, p0, Lywe;->a:Ljava/util/ArrayList;
+
+    .line 10
+    .line 11
+    if-nez p0, :cond_0
+
+    .line 12
+    .line 13
+    if-eqz p1, :cond_1
+
+    .line 14
+    .line 15
+    goto :goto_0
+
+    .line 16
+    :cond_0
+    if-eqz p1, :cond_2
+
+    .line 17
+    .line 18
+    invoke-interface {p0, p1}, Ljava/util/List;->containsAll(Ljava/util/Collection;)Z
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v0
+
+    .line 22
+    if-eqz v0, :cond_2
+
+    .line 23
+    .line 24
+    invoke-interface {p1, p0}, Ljava/util/List;->containsAll(Ljava/util/Collection;)Z
+
+    .line 25
+    .line 26
+    .line 27
+    move-result p0
+
+    .line 28
+    if-eqz p0, :cond_2
+
+    .line 29
+    .line 30
+    :cond_1
+    const/4 p0, 0x1
+
+    .line 31
+    return p0
+
+    .line 32
+    :cond_2
+    :goto_0
+    const/4 p0, 0x0
+
+    .line 33
+    return p0
+.end method
+
+.method public final hashCode()I
     .locals 2
+
+    .line 1
+    iget-object p0, p0, Lywe;->a:Ljava/util/ArrayList;
+
+    .line 2
+    .line 3
+    if-nez p0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 p0, 0x0
+
+    .line 6
+    goto :goto_0
+
+    .line 7
+    :cond_0
+    new-instance v0, Ljava/util/HashSet;
+
+    .line 8
+    .line 9
+    invoke-direct {v0, p0}, Ljava/util/HashSet;-><init>(Ljava/util/Collection;)V
+
+    .line 10
+    .line 11
+    .line 12
+    move-object p0, v0
+
+    .line 13
+    :goto_0
+    const/4 v0, 0x1
+
+    .line 14
+    new-array v0, v0, [Ljava/lang/Object;
+
+    .line 15
+    .line 16
+    const/4 v1, 0x0
+
+    .line 17
+    aput-object p0, v0, v1
+
+    .line 18
+    .line 19
+    invoke-static {v0}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
+
+    .line 20
+    .line 21
+    .line 22
+    move-result p0
+
+    .line 23
+    return p0
+.end method
+
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 1
 
     .line 1
     const/16 p2, 0x4f45
 
     .line 2
     .line 3
-    invoke-static {p1, p2}, Lwse;->r(Landroid/os/Parcel;I)I
+    invoke-static {p1, p2}, Lkjh;->r(Landroid/os/Parcel;I)I
 
     .line 4
     .line 5
@@ -77,30 +340,22 @@
     move-result p2
 
     .line 7
-    const/4 v0, 0x2
+    const/4 v0, 0x1
 
     .line 8
-    const/4 v1, 0x4
+    iget-object p0, p0, Lywe;->a:Ljava/util/ArrayList;
 
     .line 9
-    invoke-static {p1, v0, v1}, Lwse;->q(Landroid/os/Parcel;II)V
-
     .line 10
+    invoke-static {p1, v0, p0}, Lkjh;->p(Landroid/os/Parcel;ILjava/util/List;)V
+
     .line 11
     .line 12
-    iget p0, p0, Lywe;->a:I
-
     .line 13
-    .line 14
-    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-static {p1, p2}, Lkjh;->s(Landroid/os/Parcel;I)V
 
+    .line 14
     .line 15
     .line 16
-    .line 17
-    invoke-static {p1, p2}, Lwse;->s(Landroid/os/Parcel;I)V
-
-    .line 18
-    .line 19
-    .line 20
     return-void
 .end method

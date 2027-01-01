@@ -1,37 +1,32 @@
 package p000;
 
-import android.content.Context;
-import com.google.firebase.messaging.FirebaseMessaging;
-import com.google.firebase.messaging.FirebaseMessagingRegistrar;
-import java.util.concurrent.Executor;
+import android.os.Handler;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class v63 implements zn2 {
+public final class v63 implements oo3 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f75317a;
+    public final mo3 f77711a;
 
     /* renamed from: b */
-    public final /* synthetic */ vx8 f75318b;
+    public jo3 f77712b;
 
-    public /* synthetic */ v63(vx8 vx8Var, byte b) {
-        this.f75317a = b;
-        this.f75318b = vx8Var;
+    /* renamed from: c */
+    public boolean f77713c;
+
+    /* renamed from: d */
+    public final /* synthetic */ w63 f77714d;
+
+    public v63(w63 w63Var, mo3 mo3Var) {
+        this.f77714d = w63Var;
+        this.f77711a = mo3Var;
     }
 
-    @Override // p000.zn2
-    /* renamed from: g */
-    public final Object mo3404g(g6a g6aVar) {
-        FirebaseMessaging lambda$getComponents$0;
-        byte b = this.f75317a;
-        vx8 vx8Var = this.f75318b;
-        switch (b) {
-            case 0:
-                return new x63((Context) g6aVar.mo5831a(Context.class), ((ie4) g6aVar.mo5831a(ie4.class)).m11658d(), g6aVar.m8395Y(cc5.class), g6aVar.mo5833c(b93.class), (Executor) g6aVar.mo5836g(vx8Var));
-            default:
-                lambda$getComponents$0 = FirebaseMessagingRegistrar.lambda$getComponents$0(vx8Var, g6aVar);
-                return lambda$getComponents$0;
-        }
+    @Override // p000.oo3
+    public final void release() {
+        Handler handler = this.f77714d.f80815N;
+        handler.getClass();
+        jwe.m13831c0(handler, new x92(this, (byte) 28));
     }
 }

@@ -1,23 +1,18 @@
 package p000;
 
-import android.media.MediaDescription;
-import android.media.session.MediaSession;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class kt6 {
+public final class kt6 {
+
     /* renamed from: a */
-    public static MediaSession.QueueItem m14391a(MediaDescription mediaDescription, long j) {
-        return new MediaSession.QueueItem(mediaDescription, j);
-    }
+    public final Object f38808a;
 
     /* renamed from: b */
-    public static MediaDescription m14392b(MediaSession.QueueItem queueItem) {
-        return queueItem.getDescription();
-    }
+    public final byte f38809b;
 
-    /* renamed from: c */
-    public static long m14393c(MediaSession.QueueItem queueItem) {
-        return queueItem.getQueueId();
+    /* JADX WARN: Multi-variable type inference failed */
+    public kt6(Object obj, int i) {
+        this.f38808a = obj;
+        this.f38809b = i;
     }
 }

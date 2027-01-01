@@ -1,19 +1,13 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class wo1 extends p62 {
+public final class wo1 {
 
-    /* renamed from: U0 */
-    public boolean f81094U0;
+    /* renamed from: a */
+    public final /* synthetic */ pr1 f83394a;
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final void onBecomeFullyVisible() {
-        super.onBecomeFullyVisible();
-        if (this.f81094U0) {
-            return;
-        }
-        m21528n0();
-        this.f81094U0 = true;
+    public wo1(pr1 pr1Var) {
+        this.f83394a = pr1Var;
     }
 }

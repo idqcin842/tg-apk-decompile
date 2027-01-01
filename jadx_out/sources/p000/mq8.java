@@ -1,83 +1,58 @@
 package p000;
 
+import android.text.TextPaint;
+import android.text.style.ClickableSpan;
 import android.view.View;
-import org.telegram.messenger.ImageReceiver;
-import org.telegram.tgnet.TLRPC;
+import org.telegram.p006ui.ProfileActivity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class mq8 implements gec {
+public final class mq8 extends ClickableSpan {
 
     /* renamed from: a */
-    public final /* synthetic */ un8 f43168a;
+    public final /* synthetic */ ypc f44732a;
 
-    public mq8(un8 un8Var) {
-        this.f43168a = un8Var;
-    }
-
-    @Override // p000.gec
-    /* renamed from: a */
-    public final void mo8953a(int i) {
-        un8 un8Var = this.f43168a;
-        int i2 = un8Var.f67428p1;
-        boolean z = i >= i2;
-        if (i != i2) {
-            un8Var.f67428p1 = i;
-        }
-        m87 m87Var = un8Var.f67406T0;
-        if (m87Var != null) {
-            rq8 rq8Var = un8Var.f67391E0;
-            m87Var.m15376b(i - (rq8Var != null ? rq8Var.mo22648j() : 0), z);
-        }
-    }
-
-    @Override // p000.gec
     /* renamed from: b */
-    public final void mo8954b(float f, int i, int i2) {
-        vj5 vj5Var;
-        un8 un8Var = this.f43168a;
-        un8Var.m24893B(f, i);
-        if (i2 == 0) {
-            int m22649k = un8Var.f67391E0.m22649k(i);
-            un8Var.getCurrentItemView();
-            int childCount = un8Var.getChildCount();
-            for (int i3 = 0; i3 < childCount; i3++) {
-                View childAt = un8Var.getChildAt(i3);
-                if (childAt instanceof qb0) {
-                    rq8 rq8Var = un8Var.f67391E0;
-                    int m22649k2 = rq8Var.m22649k(rq8Var.f64284d.indexOf(childAt));
-                    ImageReceiver imageReceiver = ((qb0) childAt).getImageReceiver();
-                    boolean z = imageReceiver.f49957u0;
-                    if (m22649k2 >= 0 && m22649k2 < un8Var.f67410X0.size()) {
-                        if (m22649k2 == m22649k) {
-                            if (!z) {
-                                imageReceiver.f49957u0 = true;
-                                imageReceiver.m18009w0(false);
-                            }
-                            vj5 vj5Var2 = (vj5) un8Var.f67410X0.get(m22649k2);
-                            if (vj5Var2 != null) {
-                                b84 m2447H = b84.m2447H(un8Var.f67399M0);
-                                TLRPC.TL_fileLocationToBeDeprecated tL_fileLocationToBeDeprecated = vj5Var2.f76192f;
-                                if (tL_fileLocationToBeDeprecated != null) {
-                                    b84.f4872K.m10678b(new ow3(m2447H, tL_fileLocationToBeDeprecated, (byte) 17));
-                                }
-                            }
-                        } else if (z) {
-                            C1506rm m17988m = imageReceiver.m17988m();
-                            if (m17988m != null && (vj5Var = (vj5) un8Var.f67410X0.get(m22649k2)) != null) {
-                                m17988m.m23676y(vj5Var.f76196j, false, true);
-                            }
-                            imageReceiver.f49957u0 = false;
-                            imageReceiver.m18011x0();
-                        }
-                    }
-                }
+    public final /* synthetic */ String f44733b;
+
+    /* renamed from: c */
+    public final /* synthetic */ uq8 f44734c;
+
+    public mq8(uq8 uq8Var, ypc ypcVar, String str) {
+        this.f44734c = uq8Var;
+        this.f44732a = ypcVar;
+        this.f44733b = str;
+    }
+
+    @Override // android.text.style.ClickableSpan
+    public final void onClick(View view) {
+        ypc ypcVar = this.f44732a;
+        boolean z = ypcVar.editable;
+        ProfileActivity profileActivity = this.f44734c.f76255e;
+        if (!z) {
+            if (profileActivity.f55818x5 != this) {
+                profileActivity.m21126T3(this);
+                ljd ljdVar = new ljd();
+                srb srbVar = new srb();
+                srbVar.username = ypcVar.username;
+                ljdVar.collectible = srbVar;
+                profileActivity.getConnectionsManager().bindRequestToGuid(profileActivity.getConnectionsManager().sendRequest(ljdVar, new o87(this, ypcVar, (byte) 17)), profileActivity.getClassGuid());
+                return;
             }
+            return;
+        }
+        profileActivity.m21126T3(null);
+        String str = profileActivity.getMessagesController().f65421S2 + "/" + this.f44733b;
+        kjb kjbVar = profileActivity.f55485I2;
+        if (kjbVar == null || !kjbVar.noforwards) {
+            AbstractC0361gm.m8900g(str);
+            profileActivity.f55538P.m20206j(56, 0L, null);
         }
     }
 
-    @Override // p000.gec
-    /* renamed from: c */
-    public final void mo8955c(int i) {
+    @Override // android.text.style.ClickableSpan, android.text.style.CharacterStyle
+    public final void updateDrawState(TextPaint textPaint) {
+        textPaint.setUnderlineText(false);
+        textPaint.setColor(textPaint.linkColor);
     }
 }

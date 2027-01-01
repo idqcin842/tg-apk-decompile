@@ -1,58 +1,38 @@
 package p000;
 
-import android.os.Bundle;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class zj4 implements Runnable {
+/* loaded from: classes.dex */
+public final class zj4 extends ku2 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f90403a;
+    public /* synthetic */ Object f93515a;
 
     /* renamed from: b */
-    public final /* synthetic */ wvb f90404b;
+    public int f93516b;
 
-    public /* synthetic */ zj4(wvb wvbVar, byte b) {
-        this.f90403a = b;
-        this.f90404b = wvbVar;
+    /* renamed from: c */
+    public final /* synthetic */ ue4 f93517c;
+
+    /* renamed from: d */
+    public ue4 f93518d;
+
+    /* renamed from: e */
+    public uj4 f93519e;
+
+    /* renamed from: f */
+    public wq9 f93520f;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public zj4(ue4 ue4Var, ju2 ju2Var) {
+        super(ju2Var);
+        this.f93517c = ue4Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f90403a;
-        wvb wvbVar = this.f90404b;
-        switch (b) {
-            case 0:
-                if (wvbVar.getParentLayout() != null) {
-                    wvbVar.f81652I = true;
-                    Bundle bundle = new Bundle();
-                    bundle.putLong("chat_id", wvbVar.f81688a);
-                    vr1 vr1Var = new vr1(bundle);
-                    vr1Var.f76854Ia = true;
-                    wvbVar.presentFragment(vr1Var);
-                    break;
-                }
-                break;
-            case 1:
-                wvbVar.m29881y0();
-                wvbVar.m29859C0();
-                break;
-            case 2:
-                wvbVar.m29881y0();
-                break;
-            case 3:
-                wvbVar.m29872S0(true);
-                break;
-            case 4:
-                wvbVar.f81641B0 = null;
-                wvbVar.m29879Z0(true, false);
-                break;
-            case 5:
-                wvbVar.finishPreviewFragment();
-                break;
-            default:
-                wvbVar.f81664O.postOnAnimation(new zj4(wvbVar, (byte) 2));
-                break;
-        }
+    @Override // p000.xd0
+    public final Object invokeSuspend(Object obj) {
+        this.f93515a = obj;
+        this.f93516b |= TLObject.FLAG_31;
+        return this.f93517c.mo11249j(null, this);
     }
 }

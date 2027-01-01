@@ -1,10 +1,27 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class of8 {
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public interface of8 {
     /* renamed from: a */
-    void mo11230a(TLRPC.MessageMedia messageMedia);
+    public final qh4 f50736a;
+
+    public of8(qh4 qh4Var) {
+        this.f50736a = qh4Var;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj instanceof of8) {
+            return this.f50736a.equals(((of8) obj).f50736a);
+        }
+        return false;
+    }
+
+    public final int hashCode() {
+        return this.f50736a.hashCode();
+    }
 }

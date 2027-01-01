@@ -12,95 +12,95 @@ import android.view.MotionEvent;
 import android.view.View;
 import android.widget.Button;
 import org.telegram.tgnet.TLObject;
-import p000.AbstractC1716x8;
-import p000.C0255dr;
-import p000.C1679w8;
-import p000.InterfaceC0122c9;
-import p000.cz6;
-import p000.cz8;
-import p000.fy6;
-import p000.gy6;
-import p000.ky6;
-import p000.lve;
+import p000.AbstractC1674w8;
+import p000.C1637v8;
+import p000.C1730xr;
+import p000.InterfaceC0086b9;
+import p000.omh;
+import p000.p09;
+import p000.q07;
+import p000.tz6;
+import p000.uz6;
+import p000.yz6;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public class ActionMenuItemView extends C0255dr implements cz6, View.OnClickListener, InterfaceC0122c9 {
-
-    /* renamed from: E */
-    public boolean f2519E;
-
-    /* renamed from: F */
-    public boolean f2520F;
-
-    /* renamed from: G */
-    public final int f2521G;
+public class ActionMenuItemView extends C1730xr implements q07, View.OnClickListener, InterfaceC0086b9 {
 
     /* renamed from: H */
-    public int f2522H;
+    public boolean f2195H;
 
     /* renamed from: I */
-    public final int f2523I;
+    public boolean f2196I;
+
+    /* renamed from: J */
+    public final int f2197J;
+
+    /* renamed from: K */
+    public int f2198K;
+
+    /* renamed from: L */
+    public final int f2199L;
 
     /* renamed from: n */
-    public ky6 f2524n;
+    public yz6 f2200n;
 
     /* renamed from: r */
-    public CharSequence f2525r;
+    public CharSequence f2201r;
 
     /* renamed from: s */
-    public Drawable f2526s;
+    public Drawable f2202s;
 
     /* renamed from: w */
-    public fy6 f2527w;
+    public tz6 f2203w;
 
     /* renamed from: x */
-    public C1679w8 f2528x;
+    public C1637v8 f2204x;
 
     /* renamed from: y */
-    public AbstractC1716x8 f2529y;
+    public AbstractC1674w8 f2205y;
 
     public ActionMenuItemView(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, 0);
         Resources resources = context.getResources();
-        this.f2519E = m1309f();
-        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, cz8.f10580c, 0, 0);
-        this.f2521G = obtainStyledAttributes.getDimensionPixelSize(0, 0);
+        this.f2195H = m1044f();
+        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, p09.f57649c, 0, 0);
+        this.f2197J = obtainStyledAttributes.getDimensionPixelSize(0, 0);
         obtainStyledAttributes.recycle();
-        this.f2523I = (int) ((resources.getDisplayMetrics().density * 32.0f) + 0.5f);
+        this.f2199L = (int) ((resources.getDisplayMetrics().density * 32.0f) + 0.5f);
         setOnClickListener(this);
-        this.f2522H = -1;
+        this.f2198K = -1;
         setSaveEnabled(false);
     }
 
-    @Override // p000.cz6
+    @Override // p000.q07
     /* renamed from: a */
-    public final void mo1308a(ky6 ky6Var) {
-        this.f2524n = ky6Var;
-        setIcon(ky6Var.getIcon());
-        setTitle(ky6Var.getTitleCondensed());
-        setId(ky6Var.f38016a);
-        setVisibility(ky6Var.isVisible() ? 0 : 8);
-        setEnabled(ky6Var.isEnabled());
-        if (ky6Var.hasSubMenu() && this.f2528x == null) {
-            this.f2528x = new C1679w8(this);
+    public final void mo1041a(yz6 yz6Var) {
+        this.f2200n = yz6Var;
+        setIcon(yz6Var.getIcon());
+        setTitle(yz6Var.getTitleCondensed());
+        setId(yz6Var.f91627a);
+        setVisibility(yz6Var.isVisible() ? 0 : 8);
+        setEnabled(yz6Var.isEnabled());
+        if (yz6Var.hasSubMenu() && this.f2204x == null) {
+            this.f2204x = new C1637v8(this);
         }
     }
 
-    @Override // p000.InterfaceC0122c9
+    @Override // p000.InterfaceC0086b9
     /* renamed from: b */
-    public final boolean mo486b() {
+    public final boolean mo1042b() {
         return !TextUtils.isEmpty(getText());
     }
 
-    @Override // p000.InterfaceC0122c9
+    @Override // p000.InterfaceC0086b9
     /* renamed from: c */
-    public final boolean mo487c() {
-        return !TextUtils.isEmpty(getText()) && this.f2524n.getIcon() == null;
+    public final boolean mo1043c() {
+        return !TextUtils.isEmpty(getText()) && this.f2200n.getIcon() == null;
     }
 
     /* renamed from: f */
-    public final boolean m1309f() {
+    public final boolean m1044f() {
         Configuration configuration = getContext().getResources().getConfiguration();
         int i = configuration.screenWidthDp;
         int i2 = configuration.screenHeightDp;
@@ -111,25 +111,25 @@ public class ActionMenuItemView extends C0255dr implements cz6, View.OnClickList
     }
 
     /* renamed from: g */
-    public final void m1310g() {
+    public final void m1045g() {
         boolean z = true;
-        boolean z2 = !TextUtils.isEmpty(this.f2525r);
-        if (this.f2526s != null && ((this.f2524n.f38040y & 4) != 4 || (!this.f2519E && !this.f2520F))) {
+        boolean z2 = !TextUtils.isEmpty(this.f2201r);
+        if (this.f2202s != null && ((this.f2200n.f91651y & 4) != 4 || (!this.f2195H && !this.f2196I))) {
             z = false;
         }
         boolean z3 = z2 & z;
-        setText(z3 ? this.f2525r : null);
-        CharSequence charSequence = this.f2524n.f38032q;
+        setText(z3 ? this.f2201r : null);
+        CharSequence charSequence = this.f2200n.f91643q;
         if (TextUtils.isEmpty(charSequence)) {
-            setContentDescription(z3 ? null : this.f2524n.f38020e);
+            setContentDescription(z3 ? null : this.f2200n.f91631e);
         } else {
             setContentDescription(charSequence);
         }
-        CharSequence charSequence2 = this.f2524n.f38033r;
+        CharSequence charSequence2 = this.f2200n.f91644r;
         if (TextUtils.isEmpty(charSequence2)) {
-            lve.m15182a(this, z3 ? null : this.f2524n.f38020e);
+            omh.m18733a(this, z3 ? null : this.f2200n.f91631e);
         } else {
-            lve.m15182a(this, charSequence2);
+            omh.m18733a(this, charSequence2);
         }
     }
 
@@ -138,46 +138,46 @@ public class ActionMenuItemView extends C0255dr implements cz6, View.OnClickList
         return Button.class.getName();
     }
 
-    @Override // p000.cz6
-    public ky6 getItemData() {
-        return this.f2524n;
+    @Override // p000.q07
+    public yz6 getItemData() {
+        return this.f2200n;
     }
 
     @Override // android.view.View.OnClickListener
     public final void onClick(View view) {
-        fy6 fy6Var = this.f2527w;
-        if (fy6Var != null) {
-            fy6Var.mo1311a(this.f2524n);
+        tz6 tz6Var = this.f2203w;
+        if (tz6Var != null) {
+            tz6Var.mo1046a(this.f2200n);
         }
     }
 
     @Override // android.widget.TextView, android.view.View
     public final void onConfigurationChanged(Configuration configuration) {
         super.onConfigurationChanged(configuration);
-        this.f2519E = m1309f();
-        m1310g();
+        this.f2195H = m1044f();
+        m1045g();
     }
 
-    @Override // p000.C0255dr, android.widget.TextView, android.view.View
+    @Override // p000.C1730xr, android.widget.TextView, android.view.View
     public final void onMeasure(int i, int i2) {
         int i3;
         boolean isEmpty = TextUtils.isEmpty(getText());
-        if (!isEmpty && (i3 = this.f2522H) >= 0) {
+        if (!isEmpty && (i3 = this.f2198K) >= 0) {
             super.setPadding(i3, getPaddingTop(), getPaddingRight(), getPaddingBottom());
         }
         super.onMeasure(i, i2);
         int mode = View.MeasureSpec.getMode(i);
         int size = View.MeasureSpec.getSize(i);
         int measuredWidth = getMeasuredWidth();
-        int i4 = this.f2521G;
+        int i4 = this.f2197J;
         int min = mode == Integer.MIN_VALUE ? Math.min(size, i4) : i4;
         if (mode != 1073741824 && i4 > 0 && measuredWidth < min) {
             super.onMeasure(View.MeasureSpec.makeMeasureSpec(min, TLObject.FLAG_30), i2);
         }
-        if (!isEmpty || this.f2526s == null) {
+        if (!isEmpty || this.f2202s == null) {
             return;
         }
-        super.setPadding((getMeasuredWidth() - this.f2526s.getBounds().width()) / 2, getPaddingTop(), getPaddingRight(), getPaddingBottom());
+        super.setPadding((getMeasuredWidth() - this.f2202s.getBounds().width()) / 2, getPaddingTop(), getPaddingRight(), getPaddingBottom());
     }
 
     @Override // android.widget.TextView, android.view.View
@@ -187,31 +187,31 @@ public class ActionMenuItemView extends C0255dr implements cz6, View.OnClickList
 
     @Override // android.widget.TextView, android.view.View
     public final boolean onTouchEvent(MotionEvent motionEvent) {
-        C1679w8 c1679w8;
-        if (this.f2524n.hasSubMenu() && (c1679w8 = this.f2528x) != null && c1679w8.onTouch(this, motionEvent)) {
+        C1637v8 c1637v8;
+        if (this.f2200n.hasSubMenu() && (c1637v8 = this.f2204x) != null && c1637v8.onTouch(this, motionEvent)) {
             return true;
         }
         return super.onTouchEvent(motionEvent);
     }
 
     public void setExpandedFormat(boolean z) {
-        if (this.f2520F != z) {
-            this.f2520F = z;
-            ky6 ky6Var = this.f2524n;
-            if (ky6Var != null) {
-                gy6 gy6Var = ky6Var.f38029n;
-                gy6Var.f25338k = true;
-                gy6Var.m9941p(true);
+        if (this.f2196I != z) {
+            this.f2196I = z;
+            yz6 yz6Var = this.f2200n;
+            if (yz6Var != null) {
+                uz6 uz6Var = yz6Var.f91640n;
+                uz6Var.f76999k = true;
+                uz6Var.m29506p(true);
             }
         }
     }
 
     public void setIcon(Drawable drawable) {
-        this.f2526s = drawable;
+        this.f2202s = drawable;
         if (drawable != null) {
             int intrinsicWidth = drawable.getIntrinsicWidth();
             int intrinsicHeight = drawable.getIntrinsicHeight();
-            int i = this.f2523I;
+            int i = this.f2199L;
             if (intrinsicWidth > i) {
                 intrinsicHeight = (int) (intrinsicHeight * (i / intrinsicWidth));
                 intrinsicWidth = i;
@@ -224,26 +224,26 @@ public class ActionMenuItemView extends C0255dr implements cz6, View.OnClickList
             drawable.setBounds(0, 0, intrinsicWidth, i);
         }
         setCompoundDrawables(drawable, null, null, null);
-        m1310g();
+        m1045g();
     }
 
-    public void setItemInvoker(fy6 fy6Var) {
-        this.f2527w = fy6Var;
+    public void setItemInvoker(tz6 tz6Var) {
+        this.f2203w = tz6Var;
     }
 
     @Override // android.widget.TextView, android.view.View
     public final void setPadding(int i, int i2, int i3, int i4) {
-        this.f2522H = i;
+        this.f2198K = i;
         super.setPadding(i, i2, i3, i4);
     }
 
-    public void setPopupCallback(AbstractC1716x8 abstractC1716x8) {
-        this.f2529y = abstractC1716x8;
+    public void setPopupCallback(AbstractC1674w8 abstractC1674w8) {
+        this.f2205y = abstractC1674w8;
     }
 
     public void setTitle(CharSequence charSequence) {
-        this.f2525r = charSequence;
-        m1310g();
+        this.f2201r = charSequence;
+        m1045g();
     }
 
     public void setCheckable(boolean z) {

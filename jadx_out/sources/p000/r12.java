@@ -1,32 +1,54 @@
 package p000;
 
-import android.content.Context;
-import android.view.View;
+import android.graphics.SurfaceTexture;
+import android.view.TextureView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class r12 extends d16 {
+public final class r12 implements TextureView.SurfaceTextureListener {
 
-    /* renamed from: q */
-    public final /* synthetic */ sz1 f61881q;
+    /* renamed from: a */
+    public final TextureView.SurfaceTextureListener f64461a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public r12(sz1 sz1Var, Context context) {
-        super(context);
-        this.f61881q = sz1Var;
+    /* renamed from: b */
+    public final /* synthetic */ s12 f64462b;
+
+    public r12(s12 s12Var, TextureView.SurfaceTextureListener surfaceTextureListener) {
+        this.f64462b = s12Var;
+        this.f64461a = surfaceTextureListener;
     }
 
-    @Override // p000.d16
-    /* renamed from: k */
-    public final int mo4835k(int i, View view) {
-        int mo4835k = super.mo4835k(i, view);
-        w12 w12Var = (w12) this.f61881q.f68776V;
-        return mo4835k - (w12Var.f78918g0.getPaddingTop() - (w12Var.f78879I0 - w12Var.f78878H0));
+    @Override // android.view.TextureView.SurfaceTextureListener
+    public final void onSurfaceTextureAvailable(SurfaceTexture surfaceTexture, int i, int i2) {
+        TextureView.SurfaceTextureListener surfaceTextureListener = this.f64461a;
+        if (surfaceTextureListener != null) {
+            surfaceTextureListener.onSurfaceTextureAvailable(surfaceTexture, i, i2);
+        }
     }
 
-    @Override // p000.d16
-    /* renamed from: m */
-    public final int mo4836m(int i) {
-        return super.mo4836m(i) << 2;
+    @Override // android.view.TextureView.SurfaceTextureListener
+    public final boolean onSurfaceTextureDestroyed(SurfaceTexture surfaceTexture) {
+        TextureView.SurfaceTextureListener surfaceTextureListener = this.f64461a;
+        return surfaceTextureListener == null || surfaceTextureListener.onSurfaceTextureDestroyed(surfaceTexture);
+    }
+
+    @Override // android.view.TextureView.SurfaceTextureListener
+    public final void onSurfaceTextureSizeChanged(SurfaceTexture surfaceTexture, int i, int i2) {
+        TextureView.SurfaceTextureListener surfaceTextureListener = this.f64461a;
+        if (surfaceTextureListener != null) {
+            surfaceTextureListener.onSurfaceTextureSizeChanged(surfaceTexture, i, i2);
+        }
+    }
+
+    @Override // android.view.TextureView.SurfaceTextureListener
+    public final void onSurfaceTextureUpdated(SurfaceTexture surfaceTexture) {
+        TextureView.SurfaceTextureListener surfaceTextureListener = this.f64461a;
+        if (surfaceTextureListener != null) {
+            surfaceTextureListener.onSurfaceTextureUpdated(surfaceTexture);
+        }
+        s12 s12Var = this.f64462b;
+        if (s12Var.f67893V && ky4.m14975f().f7054a) {
+            s12Var.m2944o();
+        }
     }
 }

@@ -1,27 +1,14 @@
 package p000;
 
-import android.os.Parcel;
-import com.google.android.gms.common.api.Status;
+import android.graphics.Canvas;
+import android.graphics.RectF;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class th5 extends r0d {
-    public th5() {
-        super("com.google.android.gms.common.api.internal.IStatusCallback", (byte) 1);
-    }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public interface th5 {
+    /* renamed from: a */
+    void mo231a(nbb nbbVar, RectF rectF);
 
-    /* renamed from: T */
-    public abstract void mo6167T(Status status);
-
-    @Override // p000.r0d
-    /* renamed from: b */
-    public final boolean mo16086b(int i, Parcel parcel, Parcel parcel2) {
-        if (i != 1) {
-            return false;
-        }
-        Status status = (Status) s3d.m24113a(parcel, Status.CREATOR);
-        s3d.m24116d(parcel);
-        mo6167T(status);
-        return true;
-    }
+    /* renamed from: e */
+    void mo233e(Canvas canvas, RectF rectF);
 }

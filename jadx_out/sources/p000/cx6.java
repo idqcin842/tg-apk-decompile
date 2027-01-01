@@ -1,109 +1,207 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
-import android.view.KeyEvent;
-import android.view.View;
+import android.os.Bundle;
+import android.os.Parcel;
+import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class cx6 extends AnimatorListenerAdapter {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class cx6 implements nu6 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f10450a;
+    public final bj5 f10113a;
 
     /* renamed from: b */
-    public final /* synthetic */ boolean f10451b;
+    public final int f10114b;
 
-    /* renamed from: c */
-    public final /* synthetic */ float f10452c;
-
-    /* renamed from: d */
-    public final /* synthetic */ KeyEvent.Callback f10453d;
-
-    public /* synthetic */ cx6(KeyEvent.Callback callback, boolean z, float f, byte b) {
-        this.f10450a = b;
-        this.f10453d = callback;
-        this.f10451b = z;
-        this.f10452c = f;
+    public cx6(bj5 bj5Var, int i) {
+        this.f10113a = bj5Var;
+        this.f10114b = i;
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        byte b = this.f10450a;
-        boolean z = this.f10451b;
-        KeyEvent.Callback callback = this.f10453d;
-        switch (b) {
-            case 0:
-                super.onAnimationEnd(animator);
-                if (!z) {
-                    super/*android.app.Dialog*/.dismiss();
-                    break;
-                }
-                break;
-            default:
-                ls9 ls9Var = (ls9) callback;
-                ukb ukbVar = ls9Var.f40218e;
-                ls9Var.f40225i0 = null;
-                ls9Var.f40226j0 = z ? 1.0f : 0.0f;
-                for (int i = 0; i < ukbVar.getChildCount(); i++) {
-                    ukbVar.getChildAt(i).invalidate();
-                }
-                ukbVar.invalidate();
-                ls9Var.mo13576p();
-                if (!z) {
-                    float childCount = ls9Var.f40228l0 * ukbVar.getChildCount();
-                    float scrollX = ls9Var.getScrollX();
-                    float f = this.f10452c;
-                    float childCount2 = (scrollX + f) / (ls9Var.f40227k0 * ukbVar.getChildCount());
-                    float measuredWidth = (childCount - ls9Var.getMeasuredWidth()) / childCount;
-                    if (childCount2 > measuredWidth) {
-                        f = 0.0f;
-                        childCount2 = measuredWidth;
-                    }
-                    float f2 = childCount * childCount2;
-                    if (f2 - f < 0.0f) {
-                        f2 = f;
-                    }
-                    ls9Var.f40229m0 = (ls9Var.getScrollX() + f) - f2;
-                    int i2 = (int) (f2 - f);
-                    ls9Var.f40231n0 = i2;
-                    if (i2 < 0) {
-                        ls9Var.f40231n0 = 0;
-                    }
-                    for (int i3 = 0; i3 < ukbVar.getChildCount(); i3++) {
-                        View childAt = ukbVar.getChildAt(i3);
-                        if (childAt instanceof e0b) {
-                            ((e0b) childAt).setExpanded(false);
-                        }
-                        childAt.getLayoutParams().width = AbstractC1097nl.m16645M(33.0f);
-                    }
-                    ls9Var.f40224h0 = false;
-                    ls9Var.getLayoutParams().height = AbstractC1097nl.m16645M(36.0f);
-                    ukbVar.requestLayout();
-                    break;
-                }
-                break;
+    @Override // p000.nu6
+    /* renamed from: a */
+    public final void mo4199a(int i, u7a u7aVar) {
+        Bundle bundle = Bundle.EMPTY;
+        Bundle m28696a = u7aVar.m28696a();
+        aj5 aj5Var = (aj5) this.f10113a;
+        Parcel obtain = Parcel.obtain();
+        try {
+            obtain.writeInterfaceToken("androidx.media3.session.IMediaController");
+            obtain.writeInt(i);
+            v9h.m29996a(obtain, m28696a);
+            v9h.m29996a(obtain, bundle);
+            aj5Var.f1768a.transact(3005, obtain, null, 1);
+        } finally {
+            obtain.recycle();
         }
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationStart(Animator animator) {
-        switch (this.f10450a) {
-            case 0:
-                super.onAnimationStart(animator);
-                dx6 dx6Var = ((ex6) this.f10453d).f16723E;
-                dx6Var.setVisibility(0);
-                if (this.f10451b) {
-                    float f = this.f10452c;
-                    dx6Var.setScaleX(f);
-                    dx6Var.setScaleY(f);
-                    break;
-                }
-                break;
-            default:
-                super.onAnimationStart(animator);
-                break;
+    @Override // p000.nu6
+    /* renamed from: b */
+    public final void mo4200b(int i) {
+        aj5 aj5Var = (aj5) this.f10113a;
+        Parcel obtain = Parcel.obtain();
+        try {
+            obtain.writeInterfaceToken("androidx.media3.session.IMediaController");
+            obtain.writeInt(i);
+            aj5Var.f1768a.transact(3011, obtain, null, 1);
+        } finally {
+            obtain.recycle();
+        }
+    }
+
+    @Override // p000.nu6
+    /* renamed from: c */
+    public final void mo4201c(int i, int i2, int i3) {
+        aj5 aj5Var = (aj5) this.f10113a;
+        Parcel obtain = Parcel.obtain();
+        try {
+            obtain.writeInterfaceToken("androidx.media3.session.IMediaController");
+            obtain.writeInt(i);
+            obtain.writeInt(i2);
+            obtain.writeInt(i3);
+            aj5Var.f1768a.transact(3018, obtain, null, 1);
+        } finally {
+            obtain.recycle();
+        }
+    }
+
+    @Override // p000.nu6
+    /* renamed from: e */
+    public final void mo4202e(int i, j16 j16Var) {
+        Bundle bundle = new Bundle();
+        bundle.putInt(j16.f32803d, j16Var.f32807a);
+        bundle.putLong(j16.f32804e, j16Var.f32808b);
+        bundle.putBundle(j16.f32806g, j16Var.f32809c.m30766a());
+        bundle.putInt(j16.f32805f, 4);
+        aj5 aj5Var = (aj5) this.f10113a;
+        Parcel obtain = Parcel.obtain();
+        try {
+            obtain.writeInterfaceToken("androidx.media3.session.IMediaController");
+            obtain.writeInt(i);
+            v9h.m29996a(obtain, bundle);
+            aj5Var.f1768a.transact(3003, obtain, null, 1);
+        } finally {
+            obtain.recycle();
+        }
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj == null || obj.getClass() != cx6.class) {
+            return false;
+        }
+        return Objects.equals(this.f10113a.asBinder(), ((cx6) obj).f10113a.asBinder());
+    }
+
+    @Override // p000.nu6
+    /* renamed from: f */
+    public final void mo4203f() {
+        vjh.m30146a(this.f10113a);
+    }
+
+    @Override // p000.nu6
+    /* renamed from: h */
+    public final void mo4204h(int i, nf8 nf8Var) {
+        Bundle m17577b = nf8Var.m17577b();
+        aj5 aj5Var = (aj5) this.f10113a;
+        Parcel obtain = Parcel.obtain();
+        try {
+            obtain.writeInterfaceToken("androidx.media3.session.IMediaController");
+            obtain.writeInt(i);
+            v9h.m29996a(obtain, m17577b);
+            aj5Var.f1768a.transact(3009, obtain, null, 1);
+        } finally {
+            obtain.recycle();
+        }
+    }
+
+    public final int hashCode() {
+        return Objects.hash(this.f10113a.asBinder());
+    }
+
+    @Override // p000.nu6
+    /* renamed from: j */
+    public final void mo4205j(int i, a8a a8aVar) {
+        Bundle bundle = new Bundle();
+        bundle.putInt(a8a.f705e, a8aVar.f709a);
+        bundle.putBundle(a8a.f706f, a8aVar.f710b);
+        bundle.putLong(a8a.f707g, a8aVar.f711c);
+        w7a w7aVar = a8aVar.f712d;
+        if (w7aVar != null) {
+            bundle.putBundle(a8a.f708h, w7aVar.m30766a());
+        }
+        aj5 aj5Var = (aj5) this.f10113a;
+        Parcel obtain = Parcel.obtain();
+        try {
+            obtain.writeInterfaceToken("androidx.media3.session.IMediaController");
+            obtain.writeInt(i);
+            v9h.m29996a(obtain, bundle);
+            aj5Var.f1768a.transact(3002, obtain, null, 1);
+        } finally {
+            obtain.recycle();
+        }
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Type inference failed for: r3v2 */
+    /* JADX WARN: Type inference failed for: r3v3, types: [boolean, int] */
+    /* JADX WARN: Type inference failed for: r3v6 */
+    @Override // p000.nu6
+    /* renamed from: m */
+    public final void mo4206m(int i, yf8 yf8Var, nf8 nf8Var, boolean z, boolean z2) {
+        Parcel obtain;
+        int i2 = this.f10114b;
+        fhh.m7057q(i2 != 0);
+        ?? r3 = (z || !nf8Var.m17576a(17)) ? 1 : 0;
+        boolean z3 = z2 || !nf8Var.m17576a(30);
+        bj5 bj5Var = this.f10113a;
+        if (i2 < 2) {
+            Bundle m32890f = yf8Var.m32889e(nf8Var, z, true).m32890f(i2);
+            aj5 aj5Var = (aj5) bj5Var;
+            obtain = Parcel.obtain();
+            try {
+                obtain.writeInterfaceToken("androidx.media3.session.IMediaController");
+                obtain.writeInt(i);
+                v9h.m29996a(obtain, m32890f);
+                obtain.writeInt(r3);
+                aj5Var.f1768a.transact(3007, obtain, null, 1);
+                return;
+            } finally {
+            }
+        }
+        Bundle m32890f2 = yf8Var.m32889e(nf8Var, z, z2).m32890f(i2);
+        Bundle bundle = new Bundle();
+        bundle.putBoolean(xf8.f85812a, r3);
+        bundle.putBoolean(xf8.f85813b, z3);
+        aj5 aj5Var2 = (aj5) bj5Var;
+        obtain = Parcel.obtain();
+        try {
+            obtain.writeInterfaceToken("androidx.media3.session.IMediaController");
+            obtain.writeInt(i);
+            v9h.m29996a(obtain, m32890f2);
+            v9h.m29996a(obtain, bundle);
+            aj5Var2.f1768a.transact(3013, obtain, null, 1);
+        } finally {
+        }
+    }
+
+    @Override // p000.nu6
+    /* renamed from: o */
+    public final void mo4207o(int i, z7a z7aVar, boolean z, boolean z2, int i2) {
+        Bundle m33850b = z7aVar.m33849a(z, z2).m33850b(i2);
+        aj5 aj5Var = (aj5) this.f10113a;
+        Parcel obtain = Parcel.obtain();
+        try {
+            obtain.writeInterfaceToken("androidx.media3.session.IMediaController");
+            obtain.writeInt(i);
+            v9h.m29996a(obtain, m33850b);
+            aj5Var.f1768a.transact(3008, obtain, null, 1);
+        } finally {
+            obtain.recycle();
         }
     }
 }

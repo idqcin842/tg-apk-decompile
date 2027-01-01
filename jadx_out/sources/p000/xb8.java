@@ -1,237 +1,147 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.Path;
-import android.graphics.RectF;
-import android.view.TextureView;
-import android.widget.FrameLayout;
-import org.telegram.messenger.ImageReceiver;
+import android.animation.Animator;
+import android.animation.ObjectAnimator;
+import android.animation.ValueAnimator;
+import android.transition.Transition;
+import android.transition.TransitionValues;
+import android.util.Property;
+import android.view.View;
+import android.view.ViewGroup;
+import org.telegram.p006ui.PhotoViewer;
+import org.telegram.p006ui.SecretMediaViewer;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class xb8 extends FrameLayout {
+public final class xb8 extends Transition {
 
     /* renamed from: a */
-    public final FrameLayout f83110a;
+    public final /* synthetic */ byte f85487a;
 
     /* renamed from: b */
-    public final TextureView f83111b;
+    public final /* synthetic */ Object f85488b;
 
-    /* renamed from: c */
-    public final C1704wx f83112c;
+    public /* synthetic */ xb8(Object obj, byte b) {
+        this.f85487a = b;
+        this.f85488b = obj;
+    }
 
-    /* renamed from: d */
-    public final qb0 f83113d;
+    @Override // android.transition.Transition
+    public final void captureEndValues(TransitionValues transitionValues) {
+        byte b = this.f85487a;
+        Object obj = this.f85488b;
+        switch (b) {
+            case 0:
+                PhotoViewer photoViewer = (PhotoViewer) obj;
+                if (transitionValues.view == photoViewer.f54874U1) {
+                    transitionValues.values.put("translationY", Integer.valueOf(photoViewer.f54904X1.getPendingMarginTopDiff()));
+                    break;
+                }
+                break;
+            case 1:
+                break;
+            case 2:
+                SecretMediaViewer secretMediaViewer = (SecretMediaViewer) obj;
+                if (transitionValues.view == secretMediaViewer.f55913b0) {
+                    transitionValues.values.put("translationY", Integer.valueOf(secretMediaViewer.f55916c0.getPendingMarginTopDiff()));
+                    break;
+                }
+                break;
+            default:
+                transitionValues.values.put("start", Boolean.FALSE);
+                l1b l1bVar = (l1b) obj;
+                transitionValues.values.put("offset", Integer.valueOf(l1bVar.f6392b.getTop() + l1bVar.f39390X1));
+                break;
+        }
+    }
 
-    /* renamed from: e */
-    private Path f83114e;
+    @Override // android.transition.Transition
+    public final void captureStartValues(TransitionValues transitionValues) {
+        byte b = this.f85487a;
+        Object obj = this.f85488b;
+        switch (b) {
+            case 0:
+                View view = transitionValues.view;
+                ub8 ub8Var = ((PhotoViewer) obj).f54904X1;
+                if (view == ub8Var) {
+                    transitionValues.values.put("scrollY", Integer.valueOf(ub8Var.getScrollY()));
+                    break;
+                }
+                break;
+            case 1:
+                break;
+            case 2:
+                View view2 = transitionValues.view;
+                ub8 ub8Var2 = ((SecretMediaViewer) obj).f55916c0;
+                if (view2 == ub8Var2) {
+                    transitionValues.values.put("scrollY", Integer.valueOf(ub8Var2.getScrollY()));
+                    break;
+                }
+                break;
+            default:
+                transitionValues.values.put("start", Boolean.TRUE);
+                l1b l1bVar = (l1b) obj;
+                transitionValues.values.put("offset", Integer.valueOf(l1bVar.f6392b.getTop() + l1bVar.f39390X1));
+                break;
+        }
+    }
 
-    /* renamed from: f */
-    public final /* synthetic */ yb8 f83115f;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public xb8(yb8 yb8Var, Context context) {
-        super(context);
-        this.f83115f = yb8Var;
-        this.f83114e = new Path();
-        new Paint(1);
-        FrameLayout frameLayout = new FrameLayout(context);
-        this.f83110a = frameLayout;
-        frameLayout.setOutlineProvider(new C0431ij((byte) 10));
-        frameLayout.setClipToOutline(true);
-        qb0 qb0Var = new qb0(context);
-        this.f83113d = qb0Var;
-        frameLayout.addView(qb0Var);
-        frameLayout.setWillNotDraw(false);
-        C1704wx c1704wx = new C1704wx(context);
-        this.f83112c = c1704wx;
-        c1704wx.setBackgroundColor(0);
-        frameLayout.addView(c1704wx, ame.m1238e(-1, -1, 17));
-        TextureView textureView = new TextureView(context);
-        this.f83111b = textureView;
-        textureView.setOpaque(false);
-        c1704wx.addView(textureView, ame.m1236c(-1.0f, -1));
-        addView(frameLayout, ame.m1236c(-2.0f, -2));
-        setWillNotDraw(false);
+    @Override // android.transition.Transition
+    public final Animator createAnimator(ViewGroup viewGroup, TransitionValues transitionValues, TransitionValues transitionValues2) {
+        int intValue;
+        int intValue2;
+        byte b = this.f85487a;
+        Object obj = this.f85488b;
+        byte b2 = 1;
+        byte b3 = 0;
+        switch (b) {
+            case 0:
+                PhotoViewer photoViewer = (PhotoViewer) obj;
+                if (transitionValues.view == photoViewer.f54904X1) {
+                    ValueAnimator ofInt = ValueAnimator.ofInt(((Integer) transitionValues.values.get("scrollY")).intValue(), 0);
+                    ofInt.addListener(new wb8(this, b3));
+                    ofInt.addUpdateListener(new d26(this, (byte) 19));
+                    return ofInt;
+                }
+                if (transitionValues2.view != photoViewer.f54874U1 || (intValue = ((Integer) transitionValues2.values.get("translationY")).intValue()) == 0) {
+                    return null;
+                }
+                ObjectAnimator ofFloat = ObjectAnimator.ofFloat(photoViewer.f54874U1, (Property<ic8, Float>) View.TRANSLATION_Y, 0.0f, intValue);
+                ofFloat.addListener(new wb8(this, b2));
+                return ofFloat;
+            case 1:
+                ValueAnimator ofFloat2 = ValueAnimator.ofFloat(0.0f, 1.0f);
+                ofFloat2.addUpdateListener(new dp8(this, (byte) 24));
+                return ofFloat2;
+            case 2:
+                SecretMediaViewer secretMediaViewer = (SecretMediaViewer) obj;
+                if (transitionValues.view == secretMediaViewer.f55916c0) {
+                    ValueAnimator ofInt2 = ValueAnimator.ofInt(((Integer) transitionValues.values.get("scrollY")).intValue(), 0);
+                    ofInt2.addListener(new ow9(this, b3));
+                    ofInt2.addUpdateListener(new dp8(this, (byte) 29));
+                    return ofInt2;
+                }
+                if (transitionValues2.view != secretMediaViewer.f55913b0 || (intValue2 = ((Integer) transitionValues2.values.get("translationY")).intValue()) == 0) {
+                    return null;
+                }
+                ObjectAnimator ofFloat3 = ObjectAnimator.ofFloat(secretMediaViewer.f55913b0, (Property<ic8, Float>) View.TRANSLATION_Y, 0.0f, intValue2);
+                ofFloat3.addListener(new ow9(this, b2));
+                return ofFloat3;
+            default:
+                int i = ((l1b) obj).f39390X1;
+                int intValue3 = ((Integer) transitionValues.values.get("offset")).intValue() - ((Integer) transitionValues2.values.get("offset")).intValue();
+                ValueAnimator ofFloat4 = ValueAnimator.ofFloat(0.0f, 1.0f);
+                ofFloat4.setDuration(250L);
+                ofFloat4.addUpdateListener(new C0436io(this, intValue3, i, (byte) 5));
+                return ofFloat4;
+        }
     }
 
     /* renamed from: a */
-    public final void m30351a(Canvas canvas) {
-        float f;
-        Path path;
-        Path path2;
-        Path path3;
-        yb8 yb8Var = this.f83115f;
-        float[] fArr = yb8Var.f86642m;
-        vla vlaVar = yb8Var.f86639j;
-        if (!yb8Var.f86643n || yb8Var.f86634e == null || yb8Var.f86630a == null) {
-            return;
-        }
-        yb8Var.m31462i();
-        float left = yb8Var.f86644o - getLeft();
-        float top = yb8Var.f86645p - getTop();
-        canvas.save();
-        float f2 = yb8Var.f86625O;
-        float f3 = yb8Var.f86611A;
-        float f4 = ((f2 * f3) + 1.0f) - f3;
-        canvas.scale(f4, f4, yb8Var.f86648s + left, yb8Var.f86649t + top);
-        float f5 = yb8Var.f86620J;
-        float f6 = yb8Var.f86611A;
-        canvas.translate((f5 * f6) + left, (yb8Var.f86621K * f6) + top);
-        ImageReceiver imageReceiver = yb8Var.f86636g;
-        if (imageReceiver != null && imageReceiver.m17943E()) {
-            float f7 = yb8Var.f86612B;
-            if (f7 != 1.0f) {
-                float f8 = f7 + 0.10666667f;
-                yb8Var.f86612B = f8;
-                if (f8 > 1.0f) {
-                    yb8Var.f86612B = 1.0f;
-                } else {
-                    yb8Var.mo15300f();
-                }
-            }
-            yb8Var.f86636g.setAlpha(yb8Var.f86612B);
-        }
-        float f9 = yb8Var.f86650u;
-        float f10 = yb8Var.f86651v;
-        float f11 = yb8Var.f86652w;
-        float f12 = yb8Var.f86654y;
-        if (f11 == f12 && yb8Var.f86653x == yb8Var.f86655z) {
-            f = 1.0f;
-        } else {
-            float f13 = f4 < 1.0f ? 0.0f : f4 < 1.4f ? (f4 - 1.0f) / 0.4f : 1.0f;
-            float f14 = yb8Var.f86655z;
-            f = 1.0f;
-            float f15 = yb8Var.f86653x;
-            float f16 = ((f14 - f15) / 2.0f) * f13;
-            f9 -= f16;
-            float f17 = ((f12 - f11) / 2.0f) * f13;
-            f10 -= f17;
-            ImageReceiver imageReceiver2 = yb8Var.f86635f;
-            if (imageReceiver2 != null) {
-                imageReceiver2.m17981i0(f9, f10, (f16 * 2.0f) + f15, (f17 * 2.0f) + f11);
-            }
-        }
-        if (yb8Var.f86628R) {
-            float f18 = yb8Var.f86648s - yb8Var.f86650u;
-            FrameLayout frameLayout = this.f83110a;
-            frameLayout.setPivotX(f18);
-            frameLayout.setPivotY(yb8Var.f86649t - yb8Var.f86651v);
-            frameLayout.setScaleY(f4);
-            frameLayout.setScaleX(f4);
-            frameLayout.setTranslationX((yb8Var.f86620J * f4 * yb8Var.f86611A) + f9 + left);
-            frameLayout.setTranslationY((yb8Var.f86621K * f4 * yb8Var.f86611A) + f10 + top);
-        } else {
-            ImageReceiver imageReceiver3 = yb8Var.f86635f;
-            if (imageReceiver3 != null) {
-                if (yb8Var.f86612B != f) {
-                    if (imageReceiver3.m18012y() != null || yb8Var.f86635f.m17988m() != null || yb8Var.f86636g.m18012y() != null || yb8Var.f86636g.m17988m() != null) {
-                        invalidate();
-                    }
-                    yb8Var.f86635f.m17979h(canvas, null);
-                    ImageReceiver imageReceiver4 = yb8Var.f86636g;
-                    ImageReceiver imageReceiver5 = yb8Var.f86635f;
-                    imageReceiver4.m17981i0(imageReceiver5.f49878L0, imageReceiver5.f49880M0, imageReceiver5.f49882N0, imageReceiver5.f49884O0);
-                    yb8Var.f86636g.m17979h(canvas, null);
-                } else {
-                    yb8Var.f86636g.m17981i0(imageReceiver3.f49878L0, imageReceiver3.f49880M0, imageReceiver3.f49882N0, imageReceiver3.f49884O0);
-                    yb8Var.f86636g.m17979h(canvas, null);
-                    if (yb8Var.f86636g.m18012y() != null || yb8Var.f86636g.m17988m() != null) {
-                        invalidate();
-                    }
-                }
-            }
-        }
-        if (yb8Var.f86638i) {
-            yb8Var.f86637h.setAlpha(yb8Var.f86635f.getAlpha());
-            yb8Var.f86637h.mo18001s0(yb8Var.f86635f.m18014z());
-            ImageReceiver imageReceiver6 = yb8Var.f86637h;
-            ImageReceiver imageReceiver7 = yb8Var.f86635f;
-            imageReceiver6.m17981i0(imageReceiver7.f49878L0, imageReceiver7.f49880M0, imageReceiver7.f49882N0, imageReceiver7.f49884O0);
-            yb8Var.f86637h.m17979h(canvas, null);
-            int[] m18014z = yb8Var.f86635f.m18014z();
-            float f19 = m18014z[0];
-            fArr[1] = f19;
-            fArr[0] = f19;
-            float f20 = m18014z[1];
-            fArr[3] = f20;
-            fArr[2] = f20;
-            float f21 = m18014z[2];
-            fArr[5] = f21;
-            fArr[4] = f21;
-            float f22 = m18014z[3];
-            fArr[7] = f22;
-            fArr[6] = f22;
-            RectF rectF = AbstractC1097nl.f46076P;
-            ImageReceiver imageReceiver8 = yb8Var.f86635f;
-            rectF.set(imageReceiver8.f49878L0, imageReceiver8.f49880M0, imageReceiver8.m18008w(), yb8Var.f86635f.m18010x());
-            path = yb8Var.f86641l;
-            path.rewind();
-            path2 = yb8Var.f86641l;
-            path2.addRoundRect(rectF, fArr, Path.Direction.CW);
-            canvas.save();
-            path3 = yb8Var.f86641l;
-            canvas.clipPath(path3);
-            if (yb8Var.f86640k != null) {
-                ImageReceiver imageReceiver9 = yb8Var.f86635f;
-                canvas.translate(imageReceiver9.f49878L0, imageReceiver9.f49880M0);
-                ula ulaVar = yb8Var.f86640k;
-                xb8 xb8Var = yb8Var.f86633d;
-                ImageReceiver imageReceiver10 = yb8Var.f86635f;
-                ulaVar.m26913c(canvas, xb8Var, (int) imageReceiver10.f49882N0, (int) imageReceiver10.f49884O0, 1.0f, false);
-            } else {
-                vlaVar.m27636h(fk2.m7638o(-1, (int) (yb8Var.f86635f.getAlpha() * 82.875f)));
-                ImageReceiver imageReceiver11 = yb8Var.f86635f;
-                vlaVar.setBounds((int) imageReceiver11.f49878L0, (int) imageReceiver11.f49880M0, (int) imageReceiver11.m18008w(), (int) yb8Var.f86635f.m18010x());
-                vlaVar.draw(canvas);
-            }
-            canvas.restore();
-            invalidate();
-        }
-        canvas.restore();
+    private final void m31842a(TransitionValues transitionValues) {
     }
 
-    @Override // android.view.ViewGroup, android.view.View
-    public final void dispatchDraw(Canvas canvas) {
-        float f;
-        float f2;
-        wb8 wb8Var;
-        yb8 yb8Var = this.f83115f;
-        float[] fArr = yb8Var.f86627Q;
-        if (yb8Var.f86613C == null) {
-            float f3 = yb8Var.f86626P;
-            if (f3 != 1.0f) {
-                float f4 = f3 + 0.07272727f;
-                yb8Var.f86626P = f4;
-                if (f4 > 1.0f) {
-                    yb8Var.f86626P = 1.0f;
-                } else {
-                    yb8Var.mo15300f();
-                }
-            }
-        }
-        float interpolation = d03.f10808f.getInterpolation(yb8Var.f86626P) * yb8Var.f86611A;
-        float measuredHeight = getMeasuredHeight();
-        if (interpolation == 1.0f || (wb8Var = yb8Var.f86616F) == null) {
-            m30351a(canvas);
-            super.dispatchDraw(canvas);
-            f = 0.0f;
-            f2 = measuredHeight;
-        } else {
-            wb8Var.mo14389b(fArr);
-            canvas.save();
-            float f5 = 1.0f - interpolation;
-            float f6 = fArr[0] * f5;
-            float measuredHeight2 = (fArr[1] * f5) + (getMeasuredHeight() * interpolation);
-            canvas.clipRect(0.0f, f6, getMeasuredWidth(), measuredHeight2);
-            m30351a(canvas);
-            super.dispatchDraw(canvas);
-            canvas.restore();
-            f2 = measuredHeight2;
-            f = f6;
-        }
-        yb8Var.mo15299d(canvas, 1.0f - interpolation, yb8Var.f86644o - getLeft(), yb8Var.f86645p - getTop(), f, f2);
+    /* renamed from: b */
+    private final void m31843b(TransitionValues transitionValues) {
     }
 }

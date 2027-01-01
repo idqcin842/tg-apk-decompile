@@ -6,54 +6,52 @@ import java.util.Collections;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.List;
-import p000.em5;
-import p000.gj4;
-import p000.m13;
-import p000.nz5;
-import p000.os3;
-import p000.ot6;
-import p000.ps3;
-import p000.pz5;
+import p000.hu3;
+import p000.iu3;
+import p000.iv6;
+import p000.po5;
+import p000.x16;
+import p000.xh0;
+import p000.z16;
+import p000.zk4;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public class EmojiCompatInitializer implements em5 {
-    @Override // p000.em5
+public class EmojiCompatInitializer implements po5 {
+    @Override // p000.po5
     /* renamed from: a */
-    public final List mo1459a() {
+    public final List mo1195a() {
         return Collections.singletonList(ProcessLifecycleInitializer.class);
     }
 
-    @Override // p000.em5
+    @Override // p000.po5
     /* renamed from: b */
-    public final Object mo1460b(Context context) {
-        m13 m13Var = new m13();
-        m13Var.f40906a = context.getApplicationContext();
-        gj4 gj4Var = new gj4(m13Var);
-        gj4Var.f22968b = true;
-        if (os3.f55151j == null) {
-            synchronized (os3.f55150i) {
-                if (os3.f55151j == null) {
-                    os3.f55151j = new os3(gj4Var);
+    public final Object mo1196b(Context context) {
+        zk4 zk4Var = new zk4(new xh0(context, (byte) 1));
+        zk4Var.f93572b = true;
+        if (hu3.f28179j == null) {
+            synchronized (hu3.f28178i) {
+                if (hu3.f28179j == null) {
+                    hu3.f28179j = new hu3(zk4Var);
                 }
             }
         }
-        m1461c(context);
+        m1197c(context);
         return Boolean.TRUE;
     }
 
     /* renamed from: c */
-    public final void m1461c(Context context) {
+    public final void m1197c(Context context) {
         Object obj;
-        ot6 m21169S = ot6.m21169S(context);
-        m21169S.getClass();
-        synchronized (ot6.f55242h) {
-            obj = ((HashMap) m21169S.f55248b).get(ProcessLifecycleInitializer.class);
+        iv6 m12102M = iv6.m12102M(context);
+        m12102M.getClass();
+        synchronized (iv6.f31333h) {
+            obj = ((HashMap) m12102M.f31339b).get(ProcessLifecycleInitializer.class);
             if (obj == null) {
-                obj = m21169S.m21215s(ProcessLifecycleInitializer.class, new HashSet());
+                obj = m12102M.m12145z(ProcessLifecycleInitializer.class, new HashSet());
             }
         }
-        pz5 mo3014m = ((nz5) obj).mo3014m();
-        mo3014m.mo8106a(new ps3(this, mo3014m));
+        z16 mo2566m = ((x16) obj).mo2566m();
+        mo2566m.mo22282a(new iu3(this, mo2566m));
     }
 }

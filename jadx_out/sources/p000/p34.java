@@ -1,22 +1,25 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class p34 {
 
     /* renamed from: a */
-    public final int f56044a;
+    public final int f57805a;
 
     /* renamed from: b */
-    public final long f56045b;
+    public final int f57806b;
 
-    public p34(long j, int i, long j2) {
-        this.f56044a = i;
-        this.f56045b = j2;
-    }
+    /* renamed from: c */
+    public final int f57807c;
 
-    public final int hashCode() {
-        long j = this.f56045b;
-        return (int) (j ^ (j >>> 32));
+    /* renamed from: d */
+    public final yga f57808d;
+
+    public p34(int i, int i2, int i3, yga ygaVar) {
+        this.f57805a = i;
+        this.f57806b = i2;
+        this.f57807c = i3;
+        this.f57808d = ygaVar;
     }
 }

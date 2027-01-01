@@ -1,373 +1,178 @@
 .class public final Lmfc;
-.super Lb4;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-
-# instance fields
-.field public f:I
-
-.field public h:I
-
-.field public n:Ljava/lang/String;
-
-.field public final r:[J
-
-
-# direct methods
-.method public constructor <init>(Ljava/lang/String;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0, p1}, Lz1;-><init>(Ljava/lang/String;)V
-
-    .line 2
-    .line 3
-    .line 4
-    const-string p1, ""
-
-    .line 5
-    .line 6
-    iput-object p1, p0, Lmfc;->n:Ljava/lang/String;
-
-    .line 7
-    .line 8
-    const/4 p1, 0x3
-
-    .line 9
-    new-array p1, p1, [J
-
-    .line 10
-    .line 11
-    iput-object p1, p0, Lmfc;->r:[J
-
-    .line 12
-    .line 13
-    return-void
-.end method
+.super Llfc;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # virtual methods
-.method public final getBox(Ljava/nio/channels/WritableByteChannel;)V
-    .locals 6
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 2
 
     .line 1
-    invoke-virtual {p0}, Lz1;->d()Ljava/nio/ByteBuffer;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 2
     .line 3
     .line 4
-    move-result-object v0
+    move-result v0
 
     .line 5
-    invoke-interface {p1, v0}, Ljava/nio/channels/WritableByteChannel;->write(Ljava/nio/ByteBuffer;)I
+    and-int/lit16 v0, v0, -0xf1
 
     .line 6
     .line 7
-    .line 8
-    const/16 v0, 0x4e
+    iput v0, p0, Ljfc;->flags:I
 
+    .line 8
     .line 9
+    const/4 v1, 0x1
+
     .line 10
-    invoke-static {v0}, Ljava/nio/ByteBuffer;->allocate(I)Ljava/nio/ByteBuffer;
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 11
     .line 12
     .line 13
-    move-result-object v0
+    move-result v0
 
     .line 14
-    const/4 v1, 0x6
+    iput-boolean v0, p0, Ljfc;->canceled:Z
 
     .line 15
-    invoke-virtual {v0, v1}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
-
     .line 16
+    iget v0, p0, Ljfc;->flags:I
+
     .line 17
     .line 18
-    const/4 v1, 0x1
+    const/4 v1, 0x2
 
     .line 19
-    invoke-static {v1, v0}, Lble;->d(ILjava/nio/ByteBuffer;)V
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 20
     .line 21
     .line 22
-    const/4 v2, 0x0
+    move-result v0
 
     .line 23
-    invoke-static {v2, v0}, Lble;->d(ILjava/nio/ByteBuffer;)V
+    iput-boolean v0, p0, Ljfc;->can_refulfill:Z
 
     .line 24
     .line 25
+    iget v0, p0, Ljfc;->flags:I
+
     .line 26
-    invoke-static {v2, v0}, Lble;->d(ILjava/nio/ByteBuffer;)V
-
     .line 27
-    .line 28
-    .line 29
-    iget-object v3, p0, Lmfc;->r:[J
+    const/4 v1, 0x4
 
+    .line 28
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 29
     .line 30
     .line 31
-    aget-wide v4, v3, v2
+    move-result v0
 
     .line 32
-    .line 33
-    long-to-int v4, v4
+    iput-boolean v0, p0, Ljfc;->missing_balance:Z
 
+    .line 33
     .line 34
-    invoke-virtual {v0, v4}, Ljava/nio/ByteBuffer;->putInt(I)Ljava/nio/ByteBuffer;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
 
     .line 35
     .line 36
     .line 37
-    aget-wide v4, v3, v1
+    move-result-object v0
 
     .line 38
-    .line 39
-    long-to-int v4, v4
+    iput-object v0, p0, Ljfc;->id:Ljava/lang/String;
 
+    .line 39
     .line 40
-    invoke-virtual {v0, v4}, Ljava/nio/ByteBuffer;->putInt(I)Ljava/nio/ByteBuffer;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 41
     .line 42
     .line 43
-    const/4 v4, 0x2
+    move-result v0
 
     .line 44
-    aget-wide v4, v3, v4
+    invoke-static {p1, v0, p2}, Lu6c;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lu6c;
 
     .line 45
     .line 46
-    long-to-int v3, v4
-
     .line 47
-    invoke-virtual {v0, v3}, Ljava/nio/ByteBuffer;->putInt(I)Ljava/nio/ByteBuffer;
+    move-result-object v0
 
     .line 48
+    iput-object v0, p0, Ljfc;->peer:Lu6c;
+
     .line 49
     .line 50
-    iget v3, p0, Lmfc;->f:I
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 51
     .line 52
-    invoke-static {v3, v0}, Lble;->d(ILjava/nio/ByteBuffer;)V
-
     .line 53
+    move-result v0
+
     .line 54
+    iput v0, p0, Ljfc;->until_date:I
+
     .line 55
-    iget v3, p0, Lmfc;->h:I
-
     .line 56
-    .line 57
-    invoke-static {v3, v0}, Lble;->d(ILjava/nio/ByteBuffer;)V
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
+    .line 57
     .line 58
     .line 59
+    move-result v0
+
     .line 60
-    const-wide/high16 v3, 0x4052000000000000L    # 72.0
+    invoke-static {p1, v0, p2}, Lkfc;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lkfc;
 
     .line 61
     .line 62
-    invoke-static {v0, v3, v4}, Lble;->b(Ljava/nio/ByteBuffer;D)V
-
     .line 63
-    .line 64
-    .line 65
-    invoke-static {v0, v3, v4}, Lble;->b(Ljava/nio/ByteBuffer;D)V
+    move-result-object v0
 
+    .line 64
+    iput-object v0, p0, Ljfc;->pricing:Lkfc;
+
+    .line 65
     .line 66
+    iget v0, p0, Ljfc;->flags:I
+
     .line 67
     .line 68
-    invoke-virtual {v0, v2}, Ljava/nio/ByteBuffer;->putInt(I)Ljava/nio/ByteBuffer;
+    const/16 v1, 0x8
 
     .line 69
     .line 70
-    .line 71
-    invoke-static {v1, v0}, Lble;->d(ILjava/nio/ByteBuffer;)V
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
+    .line 71
     .line 72
     .line 73
+    move-result v0
+
     .line 74
-    iget-object v1, p0, Lmfc;->n:Ljava/lang/String;
+    if-eqz v0, :cond_0
 
     .line 75
     .line 76
-    invoke-static {v1}, Lfwe;->b(Ljava/lang/String;)I
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
 
     .line 77
     .line 78
     .line 79
-    move-result v1
+    move-result-object p1
 
     .line 80
-    and-int/lit16 v1, v1, 0xff
+    iput-object p1, p0, Ljfc;->chat_invite_hash:Ljava/lang/String;
 
     .line 81
     .line 82
-    int-to-byte v1, v1
-
-    .line 83
-    invoke-virtual {v0, v1}, Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;
-
-    .line 84
-    .line 85
-    .line 86
-    iget-object v1, p0, Lmfc;->n:Ljava/lang/String;
-
-    .line 87
-    .line 88
-    invoke-static {v1}, Lfwe;->a(Ljava/lang/String;)[B
-
-    .line 89
-    .line 90
-    .line 91
-    move-result-object v1
-
-    .line 92
-    invoke-virtual {v0, v1}, Ljava/nio/ByteBuffer;->put([B)Ljava/nio/ByteBuffer;
-
-    .line 93
-    .line 94
-    .line 95
-    iget-object v1, p0, Lmfc;->n:Ljava/lang/String;
-
-    .line 96
-    .line 97
-    invoke-static {v1}, Lfwe;->b(Ljava/lang/String;)I
-
-    .line 98
-    .line 99
-    .line 100
-    move-result v1
-
-    .line 101
-    :goto_0
-    const/16 v3, 0x1f
-
-    .line 102
-    .line 103
-    if-lt v1, v3, :cond_0
-
-    .line 104
-    .line 105
-    const/16 v1, 0x18
-
-    .line 106
-    .line 107
-    invoke-static {v1, v0}, Lble;->d(ILjava/nio/ByteBuffer;)V
-
-    .line 108
-    .line 109
-    .line 110
-    const v1, 0xffff
-
-    .line 111
-    .line 112
-    .line 113
-    invoke-static {v1, v0}, Lble;->d(ILjava/nio/ByteBuffer;)V
-
-    .line 114
-    .line 115
-    .line 116
-    invoke-virtual {v0}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
-
-    .line 117
-    .line 118
-    .line 119
-    move-result-object v0
-
-    .line 120
-    check-cast v0, Ljava/nio/ByteBuffer;
-
-    .line 121
-    .line 122
-    invoke-interface {p1, v0}, Ljava/nio/channels/WritableByteChannel;->write(Ljava/nio/ByteBuffer;)I
-
-    .line 123
-    .line 124
-    .line 125
-    invoke-virtual {p0, p1}, Lle0;->c(Ljava/nio/channels/WritableByteChannel;)V
-
-    .line 126
-    .line 127
-    .line 128
+    :cond_0
     return-void
-
-    .line 129
-    :cond_0
-    add-int/lit8 v1, v1, 0x1
-
-    .line 130
-    .line 131
-    invoke-virtual {v0, v2}, Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;
-
-    .line 132
-    .line 133
-    .line 134
-    goto :goto_0
-.end method
-
-.method public final getSize()J
-    .locals 6
-
-    .line 1
-    invoke-virtual {p0}, Lle0;->b()J
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-wide v0
-
-    .line 5
-    const-wide/16 v2, 0x4e
-
-    .line 6
-    .line 7
-    add-long/2addr v2, v0
-
-    .line 8
-    const-wide/16 v4, 0x56
-
-    .line 9
-    .line 10
-    add-long/2addr v0, v4
-
-    .line 11
-    const-wide v4, 0x100000000L
-
-    .line 12
-    .line 13
-    .line 14
-    .line 15
-    .line 16
-    cmp-long p0, v0, v4
-
-    .line 17
-    .line 18
-    if-ltz p0, :cond_0
-
-    .line 19
-    .line 20
-    const/16 p0, 0x10
-
-    .line 21
-    .line 22
-    goto :goto_0
-
-    .line 23
-    :cond_0
-    const/16 p0, 0x8
-
-    .line 24
-    .line 25
-    :goto_0
-    int-to-long v0, p0
-
-    .line 26
-    add-long/2addr v2, v0
-
-    .line 27
-    return-wide v2
 .end method

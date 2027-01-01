@@ -1,22 +1,23 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class yxe implements lo7 {
+public final class yxe {
 
     /* renamed from: a */
-    public static final yxe f88508a = new yxe();
+    public final byte f91496a;
 
-    static {
-        eqb.m6874x(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, new ygd(1)), 2)));
+    /* renamed from: b */
+    public final byte f91497b;
+
+    public yxe(int i) {
+        this.f91496a = (byte) (i & xm7.f86481A3);
+        this.f91497b = (byte) (i & 31);
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
-        }
-        throw null;
+    /* JADX WARN: Multi-variable type inference failed */
+    public yxe(int i, int i2) {
+        this.f91496a = i;
+        this.f91497b = i2;
     }
 }

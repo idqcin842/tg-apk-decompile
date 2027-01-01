@@ -1,53 +1,76 @@
 package p000;
 
-import java.util.ArrayList;
-import java.util.HashSet;
+import android.os.Parcel;
+import android.os.Parcelable;
+import java.util.Arrays;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class v54 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class v54 extends AbstractC0005a4 {
+    public static final Parcelable.Creator<v54> CREATOR = new tzf(18);
 
     /* renamed from: a */
-    public final String f75238a;
+    public final String f77627a;
 
     /* renamed from: b */
-    public final String f75239b;
+    public final int f77628b;
 
     /* renamed from: c */
-    public String f75240c;
+    public final long f77629c;
 
     /* renamed from: d */
-    public boolean f75241d;
+    public final boolean f77630d;
 
-    /* renamed from: e */
-    public gi7 f75242e;
+    public v54(String str, int i, long j, boolean z) {
+        this.f77627a = str;
+        this.f77628b = i;
+        this.f77629c = j;
+        this.f77630d = z;
+    }
 
-    /* renamed from: f */
-    public Boolean f75243f;
+    /* renamed from: b */
+    public final long m29776b() {
+        long j = this.f77629c;
+        return j == -1 ? this.f77628b : j;
+    }
 
-    /* renamed from: g */
-    public String f75244g;
+    public final boolean equals(Object obj) {
+        if (obj instanceof v54) {
+            v54 v54Var = (v54) obj;
+            if (fgh.m7029a(this.f77627a, v54Var.f77627a) && m29776b() == v54Var.m29776b() && this.f77630d == v54Var.f77630d) {
+                return true;
+            }
+        }
+        return false;
+    }
 
-    /* renamed from: h */
-    public vh7 f75245h;
+    public final int hashCode() {
+        return Arrays.hashCode(new Object[]{this.f77627a, Long.valueOf(m29776b()), Boolean.valueOf(this.f77630d)});
+    }
 
-    /* renamed from: k */
-    public v8c f75248k;
+    public final String toString() {
+        s14 s14Var = new s14(this);
+        s14Var.m26555i(this.f77627a, "name");
+        s14Var.m26555i(Long.valueOf(m29776b()), "version");
+        s14Var.m26555i(Boolean.valueOf(this.f77630d), "is_fully_rolled_out");
+        return s14Var.toString();
+    }
 
-    /* renamed from: m */
-    public Runnable f75250m;
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14524l(parcel, 1, this.f77627a);
+        kjh.m14529q(parcel, 2, 4);
+        parcel.writeInt(this.f77628b);
+        long m29776b = m29776b();
+        kjh.m14529q(parcel, 3, 8);
+        parcel.writeLong(m29776b);
+        kjh.m14529q(parcel, 4, 4);
+        parcel.writeInt(this.f77630d ? 1 : 0);
+        kjh.m14531s(parcel, m14530r);
+    }
 
-    /* renamed from: i */
-    public final ArrayList f75246i = new ArrayList();
-
-    /* renamed from: j */
-    public final HashSet f75247j = new HashSet();
-
-    /* renamed from: l */
-    public final ArrayList f75249l = new ArrayList();
-
-    public v54(String str, String str2) {
-        this.f75238a = str;
-        this.f75239b = str2;
+    public v54(String str, long j) {
+        this(str, -1, j, false);
     }
 }

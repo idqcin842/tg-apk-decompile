@@ -1,149 +1,103 @@
 package p000;
 
-import java.util.ArrayList;
-import org.telegram.tgnet.RequestDelegate;
+import java.util.Locale;
+import org.telegram.SQLite.SQLiteDatabase;
+import org.telegram.messenger.AbstractApplicationC1159a;
+import org.telegram.messenger.MediaController;
 import org.telegram.tgnet.TLObject;
 import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.Vector;
+import p003j$.util.concurrent.ConcurrentHashMap;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class ll6 implements RequestDelegate {
+public final /* synthetic */ class ll6 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f39727a;
+    public final /* synthetic */ byte f40827a;
 
     /* renamed from: b */
-    public final /* synthetic */ Object f39728b;
+    public final /* synthetic */ int f40828b;
 
     /* renamed from: c */
-    public final /* synthetic */ long f39729c;
+    public final /* synthetic */ long f40829c;
 
     /* renamed from: d */
-    public final /* synthetic */ long f39730d;
+    public final /* synthetic */ int f40830d;
 
     /* renamed from: e */
-    public final /* synthetic */ Object f39731e;
+    public final /* synthetic */ Object f40831e;
 
-    public /* synthetic */ ll6(ho6 ho6Var, long j, long j2, TLRPC.TL_channels_getMessages tL_channels_getMessages) {
-        this.f39727a = (byte) 1;
-        this.f39728b = ho6Var;
-        this.f39729c = j;
-        this.f39730d = j2;
-        this.f39731e = tL_channels_getMessages;
+    public /* synthetic */ ll6(Object obj, int i, long j, int i2, byte b) {
+        this.f40827a = b;
+        this.f40831e = obj;
+        this.f40828b = i;
+        this.f40829c = j;
+        this.f40830d = i2;
     }
 
-    @Override // org.telegram.tgnet.RequestDelegate
-    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
-        long j;
-        long j2;
-        int i;
-        int i2;
-        byte b = this.f39727a;
-        Object obj = this.f39731e;
-        Object obj2 = this.f39728b;
-        switch (b) {
+    @Override // java.lang.Runnable
+    public final void run() {
+        switch (this.f40827a) {
             case 0:
-                ho6 ho6Var = (ho6) obj2;
-                int[] iArr = (int[]) obj;
-                ho6Var.getClass();
-                for (int i3 = 0; i3 < 9; i3++) {
-                    if (iArr[i3] < 0) {
-                        iArr[i3] = 0;
-                    }
-                }
-                boolean z = tLObject instanceof Vector;
-                long j3 = this.f39729c;
-                long j4 = this.f39730d;
-                if (z) {
-                    Vector vector = (Vector) tLObject;
-                    int size = vector.objects.size();
-                    int i4 = 0;
-                    while (i4 < size) {
-                        TLRPC.TL_messages_searchCounter tL_messages_searchCounter = (TLRPC.TL_messages_searchCounter) vector.objects.get(i4);
-                        TLRPC.MessagesFilter messagesFilter = tL_messages_searchCounter.filter;
-                        if (messagesFilter instanceof TLRPC.TL_inputMessagesFilterPhotoVideo) {
-                            i2 = 0;
-                        } else if (messagesFilter instanceof TLRPC.TL_inputMessagesFilterDocument) {
-                            i2 = 1;
-                        } else {
-                            if (messagesFilter instanceof TLRPC.TL_inputMessagesFilterRoundVoice) {
-                                i = 2;
-                            } else if (messagesFilter instanceof TLRPC.TL_inputMessagesFilterUrl) {
-                                i = 3;
-                            } else if (messagesFilter instanceof TLRPC.TL_inputMessagesFilterMusic) {
-                                i = 4;
-                            } else if (messagesFilter instanceof TLRPC.TL_inputMessagesFilterGif) {
-                                i = 5;
-                            } else if (messagesFilter instanceof TLRPC.TL_inputMessagesFilterPhotos) {
-                                i = 6;
-                            } else if (messagesFilter instanceof TLRPC.TL_inputMessagesFilterVideo) {
-                                i = 7;
-                            } else if (messagesFilter instanceof TLRPC.TL_inputMessagesFilterPoll) {
-                                i = 8;
-                            } else {
-                                j = j3;
-                                j2 = j4;
-                                i4++;
-                                j3 = j;
-                                j4 = j2;
-                            }
-                            i2 = i;
+                MediaController mediaController = (MediaController) this.f40831e;
+                int i = this.f40828b;
+                long j = this.f40829c;
+                int i2 = this.f40830d;
+                ConcurrentHashMap concurrentHashMap = MediaController.f51845N1;
+                mediaController.f51850A1 = null;
+                if (mediaController.f51852B1) {
+                    MediaController.m18964h0(true);
+                    TLRPC.TL_document tL_document = new TLRPC.TL_document();
+                    mediaController.f51929h1 = tL_document;
+                    tL_document.file_reference = new byte[0];
+                    tL_document.dc_id = TLObject.FLAG_31;
+                    tL_document.f52117id = gca.m8232p();
+                    mediaController.f51929h1.user_id = sue.m27337h(i).m27344e();
+                    mediaController.f51929h1.mime_type = "audio/ogg";
+                    gca.m8198A();
+                    try {
+                        mediaController.f51971z1 = new s40(AbstractApplicationC1159a.f52044b, q94.m24541B(1), new sl6(mediaController));
+                        f50 f50Var = mediaController.f51971z1.f68205b;
+                        f50Var.getClass();
+                        f50.m6746s();
+                        if (f50Var.f17291G != 1 || !f50Var.m6754g()) {
+                            throw new IllegalStateException("Unable to start AudioRecorderV2");
                         }
-                        int i5 = tL_messages_searchCounter.count;
-                        iArr[i2] = i5;
-                        long j5 = j3;
-                        long j6 = j4;
-                        ho6Var.m10908L1(i2, i5, j5, j6);
-                        j = j5;
-                        j2 = j6;
-                        i4++;
-                        j3 = j;
-                        j4 = j2;
+                        f50Var.f17299h.m18243b("start requested");
+                        f50Var.m6751d();
+                        f50Var.m6766u(2);
+                        f50Var.m6768w(0L, -1L, null);
+                        if (uy0.f76835a) {
+                            u94.m28727b("AudioRecorderV2 selected: account=" + i + ", dialog=" + j + ", guid=" + i2);
+                            return;
+                        }
+                        return;
+                    } catch (Exception e) {
+                        u94.m28730e("AudioRecorderV2 failed", e);
+                        xm7.m32092f(mediaController.f51933j1).m32101k(xm7.f86745n2, Integer.valueOf(mediaController.f51931i1));
+                        mediaController.m19026s(false);
+                        return;
                     }
                 }
-                AbstractC1097nl.m16739e3(new kl6(ho6Var, j3, j4, iArr, (byte) 2));
-                break;
+                return;
             case 1:
-                ho6 ho6Var2 = (ho6) obj2;
-                TLRPC.TL_channels_getMessages tL_channels_getMessages = (TLRPC.TL_channels_getMessages) obj;
-                long j7 = this.f39730d;
-                if (tL_error == null) {
-                    TLRPC.messages_Messages messages_messages = (TLRPC.messages_Messages) tLObject;
-                    ho6.m10851O1(messages_messages.messages);
-                    if (!messages_messages.messages.isEmpty()) {
-                        ho6Var2.getMessagesController().m5212M0(Long.valueOf(this.f39729c));
-                        uj5.m26759T(messages_messages.messages);
-                        ho6Var2.m10981m(messages_messages.messages, messages_messages.users, messages_messages.chats, false, false);
-                        ho6Var2.getMessagesStorage().m24489o1(messages_messages.users, messages_messages.chats, true, true);
-                        ArrayList<TLRPC.Message> arrayList = messages_messages.messages;
-                        if (!arrayList.isEmpty()) {
-                            ho6Var2.getMessagesStorage().f66098a.m10678b(new zl6((Object) ho6Var2, (Object) arrayList, j7, (byte) 1));
-                            break;
-                        }
-                    }
+                hd7 hd7Var = (hd7) this.f40831e;
+                int i3 = this.f40828b;
+                long j2 = this.f40829c;
+                int i4 = this.f40830d;
+                try {
+                    SQLiteDatabase sQLiteDatabase = hd7Var.f26609b;
+                    Locale locale = Locale.US;
+                    sQLiteDatabase.executeFast("UPDATE OR REPLACE widget_state SET mid = " + i3 + " WHERE uid = " + j2 + " AND mid = " + i4).stepThis().dispose();
+                    hd7Var.f26609b.executeFast("UPDATE OR REPLACE widget_heights SET mid = " + i3 + " WHERE uid = " + j2 + " AND mid = " + i4).stepThis().dispose();
+                    return;
+                } catch (Exception e2) {
+                    hd7Var.m10520p(e2);
+                    return;
                 }
-                ho6Var2.getMessagesStorage().m24454f2(j7, tL_channels_getMessages.f50307id, false, -1, 0, false, null);
-                break;
-            case 2:
-                fra fraVar = (fra) obj2;
-                v8c v8cVar = (v8c) obj;
-                if (tLObject instanceof TLRPC.Updates) {
-                    d97.m5125s1(fraVar.f40343a).m5284Z3((TLRPC.Updates) tLObject, false);
-                }
-                AbstractC1097nl.m16739e3(new tz4(fraVar, v8cVar, tL_error, tLObject, this.f39729c, this.f39730d));
-                break;
             default:
-                AbstractC1097nl.m16739e3(new ir4(obj2, tLObject, (TLObject) obj, this.f39729c, this.f39730d, (byte) 1));
-                break;
+                ((wbe) this.f40831e).m30955e(this.f40828b, this.f40830d, this.f40829c);
+                return;
         }
-    }
-
-    public /* synthetic */ ll6(Object obj, Object obj2, long j, long j2, byte b) {
-        this.f39727a = b;
-        this.f39728b = obj;
-        this.f39731e = obj2;
-        this.f39729c = j;
-        this.f39730d = j2;
     }
 }

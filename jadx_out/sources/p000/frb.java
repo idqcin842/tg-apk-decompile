@@ -1,15 +1,28 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public enum frb extends vsb {
-    public frb() {
-        super("ScriptDataDoubleEscapeEnd", 32);
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class frb extends erb {
+
+    /* renamed from: id */
+    public vub f19123id;
+
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputChatPhoto";
     }
 
-    @Override // p000.vsb
-    /* renamed from: c */
-    public final void mo1735c(fqb fqbVar, fh1 fh1Var) {
-        vsb.m28568a(fqbVar, fh1Var, vsb.f77704L, vsb.f77711S);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.f19123id = vub.m30396a(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1991004873);
+        this.f19123id.serializeToStream(outputSerializedData);
     }
 }

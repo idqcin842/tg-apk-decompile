@@ -1,19 +1,31 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class nde {
-    /* renamed from: a */
-    public boolean mo2264a(int i, int i2) {
-        return true;
+public final class nde extends kt5 {
+
+    /* renamed from: e */
+    public final StringBuilder f46850e;
+
+    /* renamed from: f */
+    public final StringBuilder f46851f;
+
+    /* renamed from: g */
+    public final StringBuilder f46852g;
+
+    public nde() {
+        super(1, (byte) 2);
+        this.f46850e = new StringBuilder();
+        this.f46851f = new StringBuilder();
+        this.f46852g = new StringBuilder();
     }
 
-    /* renamed from: b */
-    public abstract boolean mo2265b(int i, int i2);
-
-    /* renamed from: c */
-    public abstract int mo2266c();
-
-    /* renamed from: d */
-    public abstract int mo2267d();
+    @Override // p000.kt5
+    /* renamed from: s */
+    public final kt5 mo14843s() {
+        kt5.m14831t(this.f46850e);
+        kt5.m14831t(this.f46851f);
+        kt5.m14831t(this.f46852g);
+        return this;
+    }
 }

@@ -1,129 +1,73 @@
 .class public final Lltb;
-.super Lv1;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lltb;",
-            ">;"
-        }
-    .end annotation
-.end field
+.super Lctb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public c:I
-
-.field public d:Z
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Lu1;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x3
-
-    .line 4
-    invoke-direct {v0, v1}, Lu1;-><init>(B)V
-
-    .line 5
-    .line 6
-    .line 7
-    sput-object v0, Lltb;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0, p1, p2}, Lv1;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
-
-    .line 5
-    .line 6
-    .line 7
-    move-result p2
-
-    .line 8
-    iput p2, p0, Lltb;->c:I
-
-    .line 9
-    .line 10
-    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
-
-    .line 11
-    .line 12
-    .line 13
-    move-result p1
-
-    .line 14
-    if-eqz p1, :cond_0
-
-    .line 15
-    .line 16
-    const/4 p1, 0x1
-
-    .line 17
-    goto :goto_0
-
-    .line 18
-    :cond_0
-    const/4 p1, 0x0
-
-    .line 19
-    :goto_0
-    iput-boolean p1, p0, Lltb;->d:Z
-
-    .line 20
-    .line 21
-    return-void
-.end method
+.field public stargift:Lwvb;
 
 
 # virtual methods
-.method public final writeToParcel(Landroid/os/Parcel;I)V
+.method public final getName()Ljava/lang/String;
     .locals 0
 
     .line 1
-    invoke-super {p0, p1, p2}, Lv1;->writeToParcel(Landroid/os/Parcel;I)V
+    const-string p0, "inputInvoiceStarGiftDropOriginalDetails"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 1
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 2
     .line 3
     .line 4
-    iget p2, p0, Lltb;->c:I
+    move-result v0
 
     .line 5
-    .line 6
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-static {p1, v0, p2}, Lwvb;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lwvb;
 
+    .line 6
     .line 7
     .line 8
+    move-result-object p1
+
     .line 9
-    iget-boolean p0, p0, Lltb;->d:Z
+    iput-object p1, p0, Lltb;->stargift:Lwvb;
 
     .line 10
     .line 11
-    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
+    return-void
+.end method
 
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, 0x923d8d1
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object p0, p0, Lltb;->stargift:Lwvb;
+
+    .line 8
+    .line 9
+    invoke-virtual {p0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 10
+    .line 11
     .line 12
-    .line 13
-    .line 14
     return-void
 .end method

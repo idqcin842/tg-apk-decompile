@@ -1,6 +1,6 @@
 .class public Lorg/telegram/ui/Components/CheckBoxSquare;
 .super Landroid/view/View;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
@@ -28,11 +28,11 @@
 
 .field public x:I
 
-.field public final y:Lckb;
+.field public final y:Ls7e;
 
 
 # direct methods
-.method public constructor <init>(Lckb;Landroid/content/Context;Z)V
+.method public constructor <init>(Ls7e;Landroid/content/Context;Z)V
     .locals 1
 
     .line 1
@@ -41,11 +41,11 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lorg/telegram/ui/Components/CheckBoxSquare;->y:Lckb;
+    iput-object p1, p0, Lorg/telegram/ui/Components/CheckBoxSquare;->y:Ls7e;
 
     .line 5
     .line 6
-    sget-object p1, Lgkb;->o0:Landroid/graphics/Paint;
+    sget-object p1, Lw7e;->m0:Landroid/graphics/Paint;
 
     .line 7
     .line 8
@@ -53,7 +53,7 @@
 
     .line 9
     .line 10
-    invoke-static {p2}, Lgkb;->Q(Landroid/content/Context;)V
+    invoke-static {p2}, Lw7e;->O(Landroid/content/Context;)V
 
     .line 11
     .line 12
@@ -67,7 +67,7 @@
 
     .line 16
     .line 17
-    sget p2, Lgkb;->y5:I
+    sget p2, Lw7e;->s5:I
 
     .line 18
     .line 19
@@ -75,7 +75,7 @@
 
     .line 20
     :cond_1
-    sget p2, Lgkb;->Y6:I
+    sget p2, Lw7e;->S6:I
 
     .line 21
     .line 22
@@ -88,7 +88,7 @@
 
     .line 25
     .line 26
-    sget p2, Lgkb;->w5:I
+    sget p2, Lw7e;->q5:I
 
     .line 27
     .line 28
@@ -96,7 +96,7 @@
 
     .line 29
     :cond_2
-    sget p2, Lgkb;->W6:I
+    sget p2, Lw7e;->Q6:I
 
     .line 30
     .line 31
@@ -109,7 +109,7 @@
 
     .line 34
     .line 35
-    sget p1, Lgkb;->x5:I
+    sget p1, Lw7e;->r5:I
 
     .line 36
     .line 37
@@ -117,7 +117,7 @@
 
     .line 38
     :cond_3
-    sget p1, Lgkb;->X6:I
+    sget p1, Lw7e;->R6:I
 
     .line 39
     .line 40
@@ -143,7 +143,7 @@
 
     .line 50
     .line 51
-    invoke-static {p1}, Lnl;->M(F)I
+    invoke-static {p1}, Lgm;->M(F)I
 
     .line 52
     .line 53
@@ -151,7 +151,7 @@
     move-result p2
 
     .line 55
-    invoke-static {p1}, Lnl;->M(F)I
+    invoke-static {p1}, Lgm;->M(F)I
 
     .line 56
     .line 57
@@ -403,11 +403,11 @@
 
     .line 11
     .line 12
-    iget-object v2, v0, Lorg/telegram/ui/Components/CheckBoxSquare;->y:Lckb;
+    iget-object v2, v0, Lorg/telegram/ui/Components/CheckBoxSquare;->y:Ls7e;
 
     .line 13
     .line 14
-    invoke-static {v1, v2}, Lgkb;->w0(ILckb;)I
+    invoke-static {v1, v2}, Lw7e;->u0(ILs7e;)I
 
     .line 15
     .line 16
@@ -419,7 +419,7 @@
 
     .line 19
     .line 20
-    invoke-static {v3, v2}, Lgkb;->w0(ILckb;)I
+    invoke-static {v3, v2}, Lw7e;->u0(ILs7e;)I
 
     .line 21
     .line 22
@@ -575,7 +575,7 @@
     move-result v1
 
     .line 90
-    sget-object v3, Lgkb;->o0:Landroid/graphics/Paint;
+    sget-object v3, Lw7e;->m0:Landroid/graphics/Paint;
 
     .line 91
     .line 92
@@ -602,7 +602,7 @@
 
     .line 101
     .line 102
-    sget-object v1, Lgkb;->o0:Landroid/graphics/Paint;
+    sget-object v1, Lw7e;->m0:Landroid/graphics/Paint;
 
     .line 103
     .line 104
@@ -626,7 +626,7 @@
 
     .line 112
     .line 113
-    sget-object v3, Lgkb;->o0:Landroid/graphics/Paint;
+    sget-object v3, Lw7e;->m0:Landroid/graphics/Paint;
 
     .line 114
     .line 115
@@ -638,7 +638,7 @@
 
     .line 118
     .line 119
-    sget v6, Lgkb;->z5:I
+    sget v6, Lw7e;->t5:I
 
     .line 120
     .line 121
@@ -646,12 +646,12 @@
 
     .line 122
     :cond_2
-    sget v6, Lgkb;->Z6:I
+    sget v6, Lw7e;->T6:I
 
     .line 123
     .line 124
     :goto_1
-    invoke-static {v6, v2}, Lgkb;->w0(ILckb;)I
+    invoke-static {v6, v2}, Lw7e;->u0(ILs7e;)I
 
     .line 125
     .line 126
@@ -665,7 +665,7 @@
     .line 130
     .line 131
     :cond_3
-    invoke-static {v7}, Lnl;->M(F)I
+    invoke-static {v7}, Lgm;->M(F)I
 
     .line 132
     .line 133
@@ -683,7 +683,7 @@
 
     .line 138
     .line 139
-    invoke-static {v6}, Lnl;->M(F)I
+    invoke-static {v6}, Lgm;->M(F)I
 
     .line 140
     .line 141
@@ -697,7 +697,7 @@
     sub-float/2addr v8, v3
 
     .line 145
-    invoke-static {v6}, Lnl;->M(F)I
+    invoke-static {v6}, Lgm;->M(F)I
 
     .line 146
     .line 147
@@ -736,7 +736,7 @@
 
     .line 163
     .line 164
-    invoke-static {v6}, Lnl;->M(F)I
+    invoke-static {v6}, Lgm;->M(F)I
 
     .line 165
     .line 166
@@ -747,7 +747,7 @@
     int-to-float v10, v10
 
     .line 169
-    invoke-static {v6}, Lnl;->M(F)I
+    invoke-static {v6}, Lgm;->M(F)I
 
     .line 170
     .line 171
@@ -758,7 +758,7 @@
     int-to-float v6, v6
 
     .line 174
-    sget-object v11, Lgkb;->o0:Landroid/graphics/Paint;
+    sget-object v11, Lw7e;->m0:Landroid/graphics/Paint;
 
     .line 175
     .line 176
@@ -787,7 +787,7 @@
 
     .line 188
     .line 189
-    invoke-static {v11}, Lnl;->M(F)I
+    invoke-static {v11}, Lgm;->M(F)I
 
     .line 190
     .line 191
@@ -798,7 +798,7 @@
     int-to-float v6, v6
 
     .line 194
-    invoke-static {v11}, Lnl;->M(F)I
+    invoke-static {v11}, Lgm;->M(F)I
 
     .line 195
     .line 196
@@ -828,7 +828,7 @@
     .line 206
     .line 207
     .line 208
-    invoke-static {v4}, Lnl;->M(F)I
+    invoke-static {v4}, Lgm;->M(F)I
 
     .line 209
     .line 210
@@ -842,7 +842,7 @@
     add-float/2addr v6, v3
 
     .line 214
-    invoke-static {v4}, Lnl;->M(F)I
+    invoke-static {v4}, Lgm;->M(F)I
 
     .line 215
     .line 216
@@ -861,7 +861,7 @@
     .line 221
     .line 222
     .line 223
-    invoke-static {v13}, Lnl;->M(F)I
+    invoke-static {v13}, Lgm;->M(F)I
 
     .line 224
     .line 225
@@ -875,7 +875,7 @@
     sub-float/2addr v14, v3
 
     .line 229
-    invoke-static {v13}, Lnl;->M(F)I
+    invoke-static {v13}, Lgm;->M(F)I
 
     .line 230
     .line 231
@@ -894,7 +894,7 @@
     .line 236
     .line 237
     .line 238
-    invoke-static {v10}, Lnl;->M(F)I
+    invoke-static {v10}, Lgm;->M(F)I
 
     .line 239
     .line 240
@@ -905,7 +905,7 @@
     int-to-float v3, v3
 
     .line 243
-    invoke-static {v10}, Lnl;->M(F)I
+    invoke-static {v10}, Lgm;->M(F)I
 
     .line 244
     .line 245
@@ -916,7 +916,7 @@
     int-to-float v4, v4
 
     .line 248
-    sget-object v6, Lgkb;->m0:Landroid/graphics/Paint;
+    sget-object v6, Lw7e;->k0:Landroid/graphics/Paint;
 
     .line 249
     .line 250
@@ -938,7 +938,7 @@
 
     .line 258
     .line 259
-    sget-object v3, Lgkb;->n0:Landroid/graphics/Paint;
+    sget-object v3, Lw7e;->l0:Landroid/graphics/Paint;
 
     .line 260
     .line 261
@@ -946,7 +946,7 @@
 
     .line 262
     .line 263
-    invoke-static {v0, v2}, Lgkb;->w0(ILckb;)I
+    invoke-static {v0, v2}, Lw7e;->u0(ILs7e;)I
 
     .line 264
     .line 265
@@ -959,7 +959,7 @@
     .line 268
     .line 269
     .line 270
-    invoke-static {v11}, Lnl;->M(F)I
+    invoke-static {v11}, Lgm;->M(F)I
 
     .line 271
     .line 272
@@ -970,7 +970,7 @@
     int-to-float v0, v0
 
     .line 275
-    invoke-static {v10}, Lnl;->M(F)I
+    invoke-static {v10}, Lgm;->M(F)I
 
     .line 276
     .line 277
@@ -997,7 +997,7 @@
 
     .line 285
     .line 286
-    invoke-static {v1}, Lnl;->O(F)F
+    invoke-static {v1}, Lgm;->O(F)F
 
     .line 287
     .line 288
@@ -1005,7 +1005,7 @@
     move-result v2
 
     .line 290
-    invoke-static {v10}, Lnl;->M(F)I
+    invoke-static {v10}, Lgm;->M(F)I
 
     .line 291
     .line 292
@@ -1025,7 +1025,7 @@
     float-to-int v2, v2
 
     .line 298
-    invoke-static {v11}, Lnl;->M(F)I
+    invoke-static {v11}, Lgm;->M(F)I
 
     .line 299
     .line 300
@@ -1036,7 +1036,7 @@
     int-to-float v13, v3
 
     .line 303
-    invoke-static {v1}, Lnl;->O(F)F
+    invoke-static {v1}, Lgm;->O(F)F
 
     .line 304
     .line 305
@@ -1056,7 +1056,7 @@
     int-to-float v0, v2
 
     .line 311
-    sget-object v17, Lgkb;->n0:Landroid/graphics/Paint;
+    sget-object v17, Lw7e;->l0:Landroid/graphics/Paint;
 
     .line 312
     .line 313
@@ -1069,7 +1069,7 @@
     .line 316
     .line 317
     .line 318
-    invoke-static {v11}, Lnl;->O(F)F
+    invoke-static {v11}, Lgm;->O(F)F
 
     .line 319
     .line 320
@@ -1077,7 +1077,7 @@
     move-result v0
 
     .line 322
-    invoke-static {v11}, Lnl;->M(F)I
+    invoke-static {v11}, Lgm;->M(F)I
 
     .line 323
     .line 324
@@ -1097,7 +1097,7 @@
     float-to-int v0, v2
 
     .line 330
-    invoke-static {v1}, Lnl;->O(F)F
+    invoke-static {v1}, Lgm;->O(F)F
 
     .line 331
     .line 332
@@ -1105,7 +1105,7 @@
     move-result v2
 
     .line 334
-    invoke-static {v11}, Lnl;->M(F)I
+    invoke-static {v11}, Lgm;->M(F)I
 
     .line 335
     .line 336
@@ -1125,7 +1125,7 @@
     float-to-int v2, v2
 
     .line 342
-    invoke-static {v11}, Lnl;->O(F)F
+    invoke-static {v11}, Lgm;->O(F)F
 
     .line 343
     .line 344
@@ -1139,7 +1139,7 @@
     int-to-float v13, v3
 
     .line 348
-    invoke-static {v1}, Lnl;->O(F)F
+    invoke-static {v1}, Lgm;->O(F)F
 
     .line 349
     .line 350
@@ -1159,7 +1159,7 @@
     int-to-float v0, v2
 
     .line 356
-    sget-object v17, Lgkb;->n0:Landroid/graphics/Paint;
+    sget-object v17, Lw7e;->l0:Landroid/graphics/Paint;
 
     .line 357
     .line 358

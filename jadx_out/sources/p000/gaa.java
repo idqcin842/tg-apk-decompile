@@ -1,170 +1,183 @@
 package p000;
 
-import android.animation.AnimatorSet;
-import android.animation.ObjectAnimator;
-import android.content.Context;
-import android.graphics.Paint;
-import android.graphics.RectF;
-import android.graphics.drawable.Drawable;
-import android.util.Property;
-import android.view.View;
-import android.widget.FrameLayout;
-import org.telegram.messenger.web.R;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class gaa extends FrameLayout {
-
-    /* renamed from: a */
-    public final View f21826a;
-
-    /* renamed from: b */
-    public final oia f21827b;
-
-    /* renamed from: c */
-    public final oia f21828c;
-
-    /* renamed from: d */
-    public final bo8 f21829d;
-
-    /* renamed from: e */
-    public boolean f21830e;
+public final class gaa extends jaa {
 
     /* renamed from: f */
-    public AnimatorSet f21831f;
+    public final /* synthetic */ byte f21650f;
 
-    /* renamed from: h */
-    public final Paint f21832h;
-
-    /* renamed from: n */
-    public final RectF f21833n;
-
-    /* renamed from: r */
-    public final /* synthetic */ saa f21834r;
+    /* renamed from: g */
+    public final /* synthetic */ kaa f21651g;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public gaa(saa saaVar, Context context) {
-        super(context);
-        this.f21834r = saaVar;
-        final byte b = 1;
-        this.f21832h = new Paint(1);
-        this.f21833n = new RectF();
-        View view = new View(context);
-        this.f21826a = view;
-        int m16645M = AbstractC1097nl.m16645M(18.0f);
-        int i = gkb.f23392O5;
-        int i2 = saa.f65897P2;
-        Drawable m9590b0 = gkb.m9590b0(m16645M, gkb.m9653w0(i, saaVar.f40306H0));
-        alb m6683L = elb.m6683L(i);
-        ckb ckbVar = saaVar.f40306H0;
-        view.setBackground(m9590b0);
-        elb.m6709j(view, m9590b0, m6683L, null, ckbVar);
-        addView(view, ame.m1237d(-1, 36.0f, 51, 14.0f, 0.0f, 14.0f, 0.0f));
-        bo8 bo8Var = new bo8((byte) 8, context, this);
-        this.f21829d = bo8Var;
-        addView(bo8Var, ame.m1237d(-1, 36.0f, 51, 14.0f, 0.0f, 14.0f, 0.0f));
-        oia oiaVar = new oia(context);
-        this.f21828c = oiaVar;
-        int i3 = gkb.f23728ch;
-        elb.m6693V(oiaVar, i3, saaVar.f40306H0);
-        oiaVar.setTextSize(13);
-        oiaVar.setLeftDrawable(R.drawable.msg_tabs_mic1);
-        final byte b2 = 0;
-        oiaVar.mo17750l(s76.m24195M0(2131742902, null), false);
-        oiaVar.setGravity(17);
-        addView(oiaVar, ame.m1237d(-1, -1.0f, 51, 14.0f, 0.0f, 0.0f, 0.0f));
-        oiaVar.setOnClickListener(new View.OnClickListener(this) { // from class: raa
-
-            /* renamed from: b */
-            public final /* synthetic */ gaa f62702b;
-
-            {
-                this.f62702b = this;
-            }
-
-            @Override // android.view.View.OnClickListener
-            public final void onClick(View view2) {
-                byte b3 = b2;
-                gaa gaaVar = this.f62702b;
-                switch (b3) {
-                    case 0:
-                        gaaVar.m8795a(0);
-                        break;
-                    default:
-                        gaaVar.m8795a(1);
-                        break;
-                }
-            }
-        });
-        oia oiaVar2 = new oia(context);
-        this.f21827b = oiaVar2;
-        elb.m6693V(oiaVar2, i3, saaVar.f40306H0);
-        oiaVar2.setTextSize(13);
-        oiaVar2.setLeftDrawable(R.drawable.msg_tabs_mic2);
-        oiaVar2.mo17750l(s76.m24195M0(2131742901, null), false);
-        oiaVar2.setGravity(17);
-        addView(oiaVar2, ame.m1237d(-1, -1.0f, 51, 0.0f, 0.0f, 14.0f, 0.0f));
-        oiaVar2.setOnClickListener(new View.OnClickListener(this) { // from class: raa
-
-            /* renamed from: b */
-            public final /* synthetic */ gaa f62702b;
-
-            {
-                this.f62702b = this;
-            }
-
-            @Override // android.view.View.OnClickListener
-            public final void onClick(View view2) {
-                byte b3 = b;
-                gaa gaaVar = this.f62702b;
-                switch (b3) {
-                    case 0:
-                        gaaVar.m8795a(0);
-                        break;
-                    default:
-                        gaaVar.m8795a(1);
-                        break;
-                }
-            }
-        });
+    public /* synthetic */ gaa(kaa kaaVar, byte b, boolean z) {
+        super(0);
+        this.f21650f = b;
+        this.f21651g = kaaVar;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
+    @Override // p000.jaa
     /* renamed from: a */
-    public final void m8795a(int i) {
-        if (this.f21830e == i) {
-            return;
+    public final void mo8154a() {
+        byte b = this.f21650f;
+        kaa kaaVar = this.f21651g;
+        switch (b) {
+            case 0:
+                aaa aaaVar = kaaVar.f36927h;
+                double atan2 = Math.atan2(aaaVar.f1050c - aaaVar.f1057j, aaaVar.f1049b - aaaVar.f1056i) + 3.141592653589793d;
+                aaa aaaVar2 = kaaVar.f36927h;
+                double d = aaaVar2.f1058k / 5.5f;
+                float cos = aaaVar2.f1049b + ((float) (Math.cos(atan2) * d));
+                float sin = kaaVar.f36927h.f1050c + ((float) (Math.sin(atan2) * d));
+                this.f33730d = cos;
+                this.f33731e = sin;
+                break;
+            case 1:
+                aaa aaaVar3 = kaaVar.f36927h;
+                float f = aaaVar3.f1049b + aaaVar3.f1051d;
+                float f2 = aaaVar3.f1050c;
+                this.f33730d = f;
+                this.f33731e = f2;
+                break;
+            case 2:
+                aaa aaaVar4 = kaaVar.f36927h;
+                float min = Math.min(aaaVar4.f1051d, aaaVar4.f1052e);
+                aaa aaaVar5 = kaaVar.f36927h;
+                float f3 = (0.95105654f * min) + aaaVar5.f1049b;
+                float f4 = ((-0.309017f) * min) + aaaVar5.f1050c;
+                this.f33730d = f3;
+                this.f33731e = f4;
+                break;
+            case 3:
+                aaa aaaVar6 = kaaVar.f36927h;
+                float f5 = aaaVar6.f1049b;
+                float abs = aaaVar6.f1050c - Math.abs(aaaVar6.f1052e);
+                this.f33730d = f5;
+                this.f33731e = abs;
+                break;
+            case 4:
+                aaa aaaVar7 = kaaVar.f36927h;
+                float f6 = aaaVar7.f1056i;
+                float f7 = aaaVar7.f1057j;
+                aaaVar7.f1056i = f6;
+                aaaVar7.f1057j = f7;
+                this.f33730d = f6;
+                this.f33731e = f7;
+                break;
+            default:
+                aaa aaaVar8 = kaaVar.f36927h;
+                this.f33730d = aaaVar8.f1049b;
+                this.f33731e = aaaVar8.f1050c;
+                break;
         }
-        this.f21830e = i;
-        AnimatorSet animatorSet = this.f21831f;
-        if (animatorSet != null) {
-            animatorSet.cancel();
-        }
-        AnimatorSet animatorSet2 = new AnimatorSet();
-        this.f21831f = animatorSet2;
-        boolean z = this.f21830e;
-        animatorSet2.playTogether(ObjectAnimator.ofFloat(this.f21829d, (Property<bo8, Float>) View.TRANSLATION_X, !z ? 0.0f : r1.getMeasuredWidth()));
-        this.f21831f.setDuration(180L);
-        this.f21831f.setInterpolator(d03.f10809g);
-        this.f21831f.addListener(new sv8(this, (byte) 17));
-        this.f21831f.start();
-        this.f21834r.m24340Q0();
     }
 
-    @Override // android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        int size = (View.MeasureSpec.getSize(i) - AbstractC1097nl.m16645M(28.0f)) / 2;
-        ((FrameLayout.LayoutParams) this.f21828c.getLayoutParams()).width = size;
-        FrameLayout.LayoutParams layoutParams = (FrameLayout.LayoutParams) this.f21827b.getLayoutParams();
-        layoutParams.width = size;
-        layoutParams.leftMargin = AbstractC1097nl.m16645M(14.0f) + size;
-        bo8 bo8Var = this.f21829d;
-        ((FrameLayout.LayoutParams) bo8Var.getLayoutParams()).width = size;
-        AnimatorSet animatorSet = this.f21831f;
-        if (animatorSet != null) {
-            animatorSet.cancel();
+    @Override // p000.jaa
+    /* renamed from: b */
+    public final void mo8155b(float f, float f2) {
+        byte b = this.f21650f;
+        int i = 0;
+        kaa kaaVar = this.f21651g;
+        switch (b) {
+            case 0:
+                aaa aaaVar = kaaVar.f36927h;
+                double atan2 = Math.atan2(aaaVar.f1050c - aaaVar.f1057j, aaaVar.f1049b - aaaVar.f1056i) + 1.5707963267948966d;
+                aaa aaaVar2 = kaaVar.f36927h;
+                float m6976a = (feh.m6976a(aaaVar2.f1049b, aaaVar2.f1050c, aaaVar2.f1056i, aaaVar2.f1057j) * 5.5f) / 2.0f;
+                aaa aaaVar3 = kaaVar.f36927h;
+                float f3 = aaaVar3.f1049b;
+                float f4 = aaaVar3.f1050c;
+                kaaVar.getClass();
+                aaaVar3.f1058k = Math.min(m6976a, Math.max(100.0f, (-((float) ((Math.cos(atan2) * (f4 - f2)) - (Math.sin(atan2) * (f3 - f))))) * 5.5f));
+                mo8154a();
+                return;
+            case 1:
+                this.f33730d = f;
+                this.f33731e = f2;
+                aaa aaaVar4 = kaaVar.f36927h;
+                float m6976a2 = feh.m6976a(aaaVar4.f1049b, aaaVar4.f1050c, f, f2);
+                aaaVar4.f1052e = m6976a2;
+                aaaVar4.f1051d = m6976a2;
+                return;
+            case 2:
+                aaa aaaVar5 = kaaVar.f36927h;
+                float m6976a3 = feh.m6976a(aaaVar5.f1049b, aaaVar5.f1050c, f, f2);
+                aaaVar5.f1052e = m6976a3;
+                aaaVar5.f1051d = m6976a3;
+                kaaVar.f36927h.f1055h = (float) ((((float) Math.atan2(r0.f1050c - f2, f - r0.f1049b)) - 0.3141592653589793d) + r0.f1055h);
+                mo8154a();
+                return;
+            case 3:
+                kaaVar.f36927h.f1055h = (float) ((((float) Math.atan2(r12.f1050c - f2, f - r12.f1049b)) - 1.5707963267948966d) + r12.f1055h);
+                while (i < kaaVar.f36932m.size()) {
+                    jaa jaaVar = (jaa) kaaVar.f36932m.get(i);
+                    if (jaaVar instanceof iaa) {
+                        jaaVar.mo8154a();
+                    }
+                    i++;
+                }
+                return;
+            case 4:
+                aaa aaaVar6 = kaaVar.f36927h;
+                aaaVar6.f1056i = f;
+                aaaVar6.f1057j = f2;
+                this.f33730d = f;
+                this.f33731e = f2;
+                float f5 = aaaVar6.f1050c;
+                float f6 = aaaVar6.f1052e;
+                float f7 = f5 - f6;
+                if (f2 > f7 && f2 < f5 + f6) {
+                    float f8 = aaaVar6.f1049b;
+                    if (f <= f8) {
+                        float f9 = f8 - aaaVar6.f1051d;
+                        if (f > f9) {
+                            this.f33730d = f9;
+                            f = f9;
+                        }
+                    }
+                    if (f > f5) {
+                        float f10 = f8 + aaaVar6.f1051d;
+                        if (f < f10) {
+                            this.f33730d = f10;
+                            f = f10;
+                        }
+                    }
+                }
+                float f11 = aaaVar6.f1049b;
+                float f12 = aaaVar6.f1051d;
+                if (f > f11 - f12 && f < f11 + f12) {
+                    if (f2 <= f5 && f2 > f7) {
+                        this.f33731e = f7;
+                        f2 = f7;
+                    } else if (f2 > f5) {
+                        float f13 = f5 + f6;
+                        if (f2 < f13) {
+                            this.f33731e = f13;
+                            f2 = f13;
+                        }
+                    }
+                }
+                aaaVar6.f1056i = f;
+                aaaVar6.f1057j = f2;
+                return;
         }
-        bo8Var.setTranslationX(!this.f21830e ? 0.0f : r2.width);
-        super.onMeasure(i, i2);
+        while (i < kaaVar.f36932m.size()) {
+            jaa jaaVar2 = (jaa) kaaVar.f36932m.get(i);
+            if (jaaVar2 != this) {
+                jaaVar2.mo8154a();
+            }
+            i++;
+        }
+        aaa aaaVar7 = kaaVar.f36927h;
+        aaaVar7.f1049b = f;
+        aaaVar7.f1050c = f2;
+        this.f33730d = f;
+        this.f33731e = f2;
+    }
+
+    public /* synthetic */ gaa(kaa kaaVar, byte b) {
+        this.f21650f = b;
+        this.f21651g = kaaVar;
     }
 }

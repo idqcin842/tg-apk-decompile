@@ -5,11 +5,11 @@ import java.util.Arrays;
 import java.util.Collection;
 import java.util.RandomAccess;
 import org.telegram.tgnet.ConnectionsManager;
-import p000.AbstractC1442pw;
-import p000.sw8;
-import p000.t53;
+import p000.AbstractC0409hx;
+import p000.ru3;
+import p000.vr8;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 final class zzso extends zzpz implements RandomAccess, zzss, zzub {
     private static final int[] zza;
@@ -36,12 +36,12 @@ final class zzso extends zzpz implements RandomAccess, zzss, zzub {
     }
 
     private final String zzk(int i) {
-        return AbstractC1442pw.m22207j(i, this.zzd, "Index:", ", Size:");
+        return AbstractC0409hx.m11228i(i, this.zzd, "Index:", ", Size:");
     }
 
     private final void zzl(int i) {
         if (i < 0 || i >= this.zzd) {
-            t53.m25530i(zzk(i));
+            ru3.m26347i(zzk(i));
         }
     }
 
@@ -51,7 +51,7 @@ final class zzso extends zzpz implements RandomAccess, zzss, zzub {
         int intValue = ((Integer) obj).intValue();
         zza();
         if (i < 0 || i > (i2 = this.zzd)) {
-            t53.m25530i(zzk(i));
+            ru3.m26347i(zzk(i));
             return;
         }
         int i3 = i + 1;
@@ -173,7 +173,7 @@ final class zzso extends zzpz implements RandomAccess, zzss, zzub {
     public final void removeRange(int i, int i2) {
         zza();
         if (i2 < i) {
-            t53.m25530i("toIndex < fromIndex");
+            ru3.m26347i("toIndex < fromIndex");
             return;
         }
         int[] iArr = this.zzc;
@@ -209,7 +209,7 @@ final class zzso extends zzpz implements RandomAccess, zzss, zzub {
         if (i >= this.zzd) {
             return new zzso(i == 0 ? zza : Arrays.copyOf(this.zzc, i), this.zzd, true);
         }
-        sw8.m24981e();
+        vr8.m30339c();
         return null;
     }
 

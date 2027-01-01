@@ -1,190 +1,190 @@
 .class public Lorg/telegram/ui/Components/EditTextBoldCursor;
-.super Lkp3;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lyq3;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
-.field public static F1:Ljava/lang/reflect/Field;
+.field public static I1:Ljava/lang/reflect/Field;
 
-.field public static G1:Ljava/lang/reflect/Field;
+.field public static J1:Ljava/lang/reflect/Field;
 
-.field public static H1:Ljava/lang/reflect/Field;
+.field public static K1:Ljava/lang/reflect/Field;
 
-.field public static I1:Z
-
-.field public static J1:Ljava/lang/reflect/Method;
-
-.field public static K1:Ljava/lang/Class;
-
-.field public static L1:Ljava/lang/reflect/Field;
+.field public static L1:Z
 
 .field public static M1:Ljava/lang/reflect/Method;
 
+.field public static N1:Ljava/lang/Class;
+
+.field public static O1:Ljava/lang/reflect/Field;
+
+.field public static P1:Ljava/lang/reflect/Method;
+
 
 # instance fields
-.field public A0:Z
+.field public A0:Ljava/lang/CharSequence;
 
-.field public A1:Z
+.field public A1:Landroid/graphics/PorterDuffColorFilter;
 
-.field public B0:F
+.field public B0:I
 
-.field public B1:Landroid/graphics/Paint;
+.field public B1:I
 
-.field public C0:J
+.field public C0:I
 
-.field public C1:Landroid/graphics/LinearGradient;
+.field public C1:Ljava/lang/Runnable;
 
 .field public D0:Z
 
-.field public D1:Landroid/graphics/Matrix;
+.field public D1:Z
 
-.field public E0:Z
+.field public E0:F
 
-.field public E1:I
+.field public E1:Landroid/graphics/Paint;
 
-.field public F0:F
+.field public F0:J
+
+.field public F1:Landroid/graphics/LinearGradient;
 
 .field public G0:Z
 
+.field public G1:Landroid/graphics/Matrix;
+
 .field public H0:Z
 
-.field public I0:Z
+.field public H1:I
 
-.field public J0:I
+.field public I0:F
 
-.field public K0:I
+.field public J0:Z
 
-.field public L0:I
+.field public K0:Z
 
-.field public M0:F
+.field public L0:Z
 
-.field public N0:Z
+.field public M0:I
 
-.field public O0:F
+.field public N0:I
 
-.field public P0:J
+.field public O0:I
 
-.field public Q0:F
+.field public P0:F
+
+.field public Q0:Z
 
 .field public R0:F
 
-.field public S0:Z
+.field public S0:J
 
-.field public T0:Z
+.field public T0:F
 
-.field public U0:Z
+.field public U0:F
 
 .field public V0:Z
 
-.field public W0:Landroid/animation/AnimatorSet;
+.field public W0:Z
 
-.field public X0:F
+.field public X0:Z
 
-.field public Y0:Lai4;
+.field public Y0:Z
 
-.field public Z0:Log4;
+.field public Z0:Landroid/animation/AnimatorSet;
 
-.field public a1:Lkd;
+.field public a1:F
 
-.field public b0:Ljava/lang/Object;
+.field public b1:Lsj4;
 
-.field public b1:Landroid/view/View;
+.field public c1:Lhi4;
 
-.field public final c0:Landroid/graphics/drawable/GradientDrawable;
+.field public d1:Lac;
 
-.field public c1:Landroid/view/View;
+.field public e0:Ljava/lang/Object;
 
-.field public d0:Lqab;
+.field public e1:Landroid/view/View;
 
-.field public d1:I
+.field public final f0:Landroid/graphics/drawable/GradientDrawable;
 
-.field public e0:F
+.field public f1:Landroid/view/View;
 
-.field public e1:Z
+.field public g0:Lbbb;
 
-.field public final f0:Lqm;
+.field public g1:I
 
-.field public final f1:Lzo3;
-
-.field public final g0:Landroid/graphics/Paint;
-
-.field public final g1:Ljava/util/ArrayList;
-
-.field public final h0:Landroid/graphics/Paint;
+.field public h0:F
 
 .field public h1:Z
 
-.field public final i0:Landroid/text/TextPaint;
+.field public final i0:Ljn;
 
-.field public i1:I
+.field public final i1:Lnq3;
 
-.field public j0:I
+.field public final j0:Landroid/graphics/Paint;
 
-.field public final j1:Landroid/graphics/Rect;
+.field public final j1:Ljava/util/ArrayList;
 
-.field public k0:I
+.field public final k0:Landroid/graphics/Paint;
 
-.field public k1:I
+.field public k1:Z
 
-.field public l0:I
+.field public final l0:Landroid/text/TextPaint;
 
 .field public l1:I
 
 .field public m0:I
 
-.field public m1:Landroid/graphics/LinearGradient;
+.field public final m1:Landroid/graphics/Rect;
 
-.field public n0:F
+.field public n0:I
 
-.field public n1:Lfy;
+.field public n1:I
 
-.field public final o0:Landroid/graphics/Rect;
+.field public o0:I
 
-.field public o1:Z
+.field public o1:I
 
-.field public p0:Landroid/text/StaticLayout;
+.field public p0:I
 
-.field public p1:F
+.field public p1:Landroid/graphics/LinearGradient;
 
 .field public q0:F
 
-.field public q1:F
+.field public q1:Lyy;
 
-.field public r0:Z
+.field public final r0:Landroid/graphics/Rect;
 
-.field public r1:J
+.field public r1:Z
 
-.field public s0:Z
+.field public s0:Landroid/text/StaticLayout;
 
-.field public s1:Landroid/graphics/Rect;
+.field public s1:F
 
-.field public t0:Lc;
+.field public t0:F
 
-.field public t1:Lpi0;
+.field public t1:F
 
-.field public u0:Lyo3;
+.field public u0:Z
 
-.field public u1:Landroid/graphics/drawable/Drawable;
+.field public u1:J
 
-.field public v0:Lyo3;
+.field public v0:Z
 
-.field public v1:Landroid/graphics/drawable/Drawable;
+.field public v1:Landroid/graphics/Rect;
 
-.field public w0:Ljava/lang/CharSequence;
+.field public w0:Ld;
 
-.field public w1:Landroid/graphics/drawable/Drawable;
+.field public w1:Lpj0;
 
-.field public x0:Ljava/lang/CharSequence;
+.field public x0:Lmq3;
 
-.field public x1:Landroid/graphics/PorterDuffColorFilter;
+.field public x1:Landroid/graphics/drawable/Drawable;
 
-.field public y0:I
+.field public y0:Lmq3;
 
-.field public y1:I
+.field public y1:Landroid/graphics/drawable/Drawable;
 
-.field public z0:I
+.field public z0:Ljava/lang/CharSequence;
 
-.field public z1:Ljava/lang/Runnable;
+.field public z1:Landroid/graphics/drawable/Drawable;
 
 
 # direct methods
@@ -192,24 +192,24 @@
     .locals 7
 
     .line 1
-    invoke-direct {p0, p1}, Lkp3;-><init>(Landroid/content/Context;)V
+    invoke-direct {p0, p1}, Lyq3;-><init>(Landroid/content/Context;)V
 
     .line 2
     .line 3
     .line 4
-    new-instance p1, Lqm;
+    new-instance p1, Ljn;
 
     .line 5
     .line 6
     const/4 v0, 0x1
 
     .line 7
-    invoke-direct {p1, p0, v0}, Lqm;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {p1, p0, v0}, Ljn;-><init>(Ljava/lang/Object;B)V
 
     .line 8
     .line 9
     .line 10
-    iput-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->f0:Lqm;
+    iput-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->i0:Ljn;
 
     .line 11
     .line 12
@@ -222,11 +222,11 @@
     .line 15
     .line 16
     .line 17
-    iput-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->o0:Landroid/graphics/Rect;
+    iput-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->r0:Landroid/graphics/Rect;
 
     .line 18
     .line 19
-    iput-boolean v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->A0:Z
+    iput-boolean v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->D0:Z
 
     .line 20
     .line 21
@@ -234,18 +234,18 @@
 
     .line 22
     .line 23
-    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B0:F
+    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->E0:F
 
     .line 24
     .line 25
-    iput-boolean v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->D0:Z
+    iput-boolean v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->G0:Z
 
     .line 26
     .line 27
     const/4 p1, 0x0
 
     .line 28
-    iput-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->E0:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->H0:Z
 
     .line 29
     .line 30
@@ -253,34 +253,34 @@
 
     .line 31
     .line 32
-    iput v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->F0:F
+    iput v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->I0:F
 
     .line 33
     .line 34
-    iput-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->I0:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->L0:Z
 
     .line 35
     .line 36
-    iput-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->N0:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->Q0:Z
 
     .line 37
     .line 38
     const/4 v1, 0x0
 
     .line 39
-    iput v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->O0:F
+    iput v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->R0:F
 
     .line 40
     .line 41
-    iput v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->Q0:F
+    iput v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->T0:F
 
     .line 42
     .line 43
-    iput v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->R0:F
+    iput v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->U0:F
 
     .line 44
     .line 45
-    iput-boolean v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->U0:Z
+    iput-boolean v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->X0:Z
 
     .line 46
     .line 47
@@ -293,11 +293,11 @@
     .line 50
     .line 51
     .line 52
-    iput-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->g1:Ljava/util/ArrayList;
+    iput-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->j1:Ljava/util/ArrayList;
 
     .line 53
     .line 54
-    iput-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->h1:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->k1:Z
 
     .line 55
     .line 56
@@ -310,14 +310,14 @@
     .line 59
     .line 60
     .line 61
-    iput-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->j1:Landroid/graphics/Rect;
+    iput-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->m1:Landroid/graphics/Rect;
 
     .line 62
     .line 63
     const/4 v1, -0x1
 
     .line 64
-    iput v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->k1:I
+    iput v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->n1:I
 
     .line 65
     .line 66
@@ -325,7 +325,7 @@
 
     .line 67
     .line 68
-    iput v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p1:F
+    iput v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s1:F
 
     .line 69
     .line 70
@@ -363,7 +363,7 @@
     .line 85
     .line 86
     .line 87
-    iput-object v5, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->g0:Landroid/graphics/Paint;
+    iput-object v5, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->j0:Landroid/graphics/Paint;
 
     .line 88
     .line 89
@@ -376,7 +376,7 @@
     .line 92
     .line 93
     .line 94
-    iput-object v5, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->h0:Landroid/graphics/Paint;
+    iput-object v5, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->k0:Landroid/graphics/Paint;
 
     .line 95
     .line 96
@@ -389,7 +389,7 @@
     .line 99
     .line 100
     .line 101
-    iput-object v5, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->i0:Landroid/text/TextPaint;
+    iput-object v5, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->l0:Landroid/text/TextPaint;
 
     .line 102
     .line 103
@@ -397,7 +397,7 @@
 
     .line 104
     .line 105
-    invoke-static {v6}, Lnl;->M(F)I
+    invoke-static {v6}, Lgm;->M(F)I
 
     .line 106
     .line 107
@@ -436,16 +436,16 @@
 
     .line 124
     .line 125
-    new-instance v1, Lzo3;
+    new-instance v1, Lnq3;
 
     .line 126
     .line 127
-    invoke-direct {v1, p0}, Lzo3;-><init>(Lorg/telegram/ui/Components/EditTextBoldCursor;)V
+    invoke-direct {v1, p0}, Lnq3;-><init>(Lorg/telegram/ui/Components/EditTextBoldCursor;)V
 
     .line 128
     .line 129
     .line 130
-    iput-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->f1:Lzo3;
+    iput-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->i1:Lnq3;
 
     .line 131
     .line 132
@@ -484,11 +484,11 @@
     .line 149
     .line 150
     .line 151
-    iput-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->c0:Landroid/graphics/drawable/GradientDrawable;
+    iput-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->f0:Landroid/graphics/drawable/GradientDrawable;
 
     .line 152
     .line 153
-    iget-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->f1:Lzo3;
+    iget-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->i1:Lnq3;
 
     .line 154
     .line 155
@@ -499,7 +499,7 @@
     .line 158
     :cond_2
     :try_start_0
-    sget-boolean v1, Lorg/telegram/ui/Components/EditTextBoldCursor;->I1:Z
+    sget-boolean v1, Lorg/telegram/ui/Components/EditTextBoldCursor;->L1:Z
 
     .line 159
     .line 160
@@ -507,7 +507,7 @@
 
     .line 161
     .line 162
-    sget-object v1, Lorg/telegram/ui/Components/EditTextBoldCursor;->H1:Ljava/lang/reflect/Field;
+    sget-object v1, Lorg/telegram/ui/Components/EditTextBoldCursor;->K1:Ljava/lang/reflect/Field;
 
     .line 163
     .line 164
@@ -515,7 +515,7 @@
 
     .line 165
     .line 166
-    sput-boolean v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->I1:Z
+    sput-boolean v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->L1:Z
 
     .line 167
     .line 168
@@ -535,7 +535,7 @@
     move-result-object v1
 
     .line 176
-    sput-object v1, Lorg/telegram/ui/Components/EditTextBoldCursor;->H1:Ljava/lang/reflect/Field;
+    sput-object v1, Lorg/telegram/ui/Components/EditTextBoldCursor;->K1:Ljava/lang/reflect/Field;
 
     .line 177
     .line 178
@@ -549,7 +549,7 @@
     :catchall_0
     :cond_3
     :try_start_1
-    sget-object v1, Lorg/telegram/ui/Components/EditTextBoldCursor;->K1:Ljava/lang/Class;
+    sget-object v1, Lorg/telegram/ui/Components/EditTextBoldCursor;->N1:Ljava/lang/Class;
 
     .line 182
     .line 183
@@ -569,7 +569,7 @@
     move-result-object v1
 
     .line 191
-    sput-object v1, Lorg/telegram/ui/Components/EditTextBoldCursor;->F1:Ljava/lang/reflect/Field;
+    sput-object v1, Lorg/telegram/ui/Components/EditTextBoldCursor;->I1:Ljava/lang/reflect/Field;
 
     .line 192
     .line 193
@@ -590,7 +590,7 @@
     move-result-object v1
 
     .line 202
-    sput-object v1, Lorg/telegram/ui/Components/EditTextBoldCursor;->K1:Ljava/lang/Class;
+    sput-object v1, Lorg/telegram/ui/Components/EditTextBoldCursor;->N1:Ljava/lang/Class;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
@@ -609,7 +609,7 @@
     move-result-object v1
 
     .line 210
-    sput-object v1, Lorg/telegram/ui/Components/EditTextBoldCursor;->G1:Ljava/lang/reflect/Field;
+    sput-object v1, Lorg/telegram/ui/Components/EditTextBoldCursor;->J1:Ljava/lang/reflect/Field;
 
     .line 211
     .line 212
@@ -623,7 +623,7 @@
     .line 215
     :catch_0
     :try_start_3
-    sget-object v1, Lorg/telegram/ui/Components/EditTextBoldCursor;->K1:Ljava/lang/Class;
+    sget-object v1, Lorg/telegram/ui/Components/EditTextBoldCursor;->N1:Ljava/lang/Class;
 
     .line 216
     .line 217
@@ -642,7 +642,7 @@
     move-result-object v1
 
     .line 224
-    sput-object v1, Lorg/telegram/ui/Components/EditTextBoldCursor;->M1:Ljava/lang/reflect/Method;
+    sput-object v1, Lorg/telegram/ui/Components/EditTextBoldCursor;->P1:Ljava/lang/reflect/Method;
 
     .line 225
     .line 226
@@ -680,7 +680,7 @@
     move-result-object p1
 
     .line 241
-    sput-object p1, Lorg/telegram/ui/Components/EditTextBoldCursor;->J1:Ljava/lang/reflect/Method;
+    sput-object p1, Lorg/telegram/ui/Components/EditTextBoldCursor;->M1:Ljava/lang/reflect/Method;
 
     .line 242
     .line 243
@@ -698,14 +698,14 @@
     move-exception p1
 
     .line 248
-    invoke-static {p1}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p1}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 249
     .line 250
     .line 251
     :cond_4
     :goto_0
-    iget-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->f1:Lzo3;
+    iget-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->i1:Lnq3;
 
     .line 252
     .line 253
@@ -735,7 +735,7 @@
     .line 264
     .line 265
     .line 266
-    iput-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->c0:Landroid/graphics/drawable/GradientDrawable;
+    iput-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->f0:Landroid/graphics/drawable/GradientDrawable;
 
     .line 267
     .line 268
@@ -753,7 +753,7 @@
     .line 274
     .line 275
     :cond_5
-    sget-object p1, Lorg/telegram/ui/Components/EditTextBoldCursor;->F1:Ljava/lang/reflect/Field;
+    sget-object p1, Lorg/telegram/ui/Components/EditTextBoldCursor;->I1:Ljava/lang/reflect/Field;
 
     .line 276
     .line 277
@@ -765,7 +765,7 @@
     move-result-object p1
 
     .line 281
-    iput-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->b0:Ljava/lang/Object;
+    iput-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->e0:Ljava/lang/Object;
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_2
 
@@ -773,7 +773,7 @@
     .line 283
     :catchall_2
     :try_start_6
-    sget-object p1, Lorg/telegram/ui/Components/EditTextBoldCursor;->L1:Ljava/lang/reflect/Field;
+    sget-object p1, Lorg/telegram/ui/Components/EditTextBoldCursor;->O1:Ljava/lang/reflect/Field;
 
     .line 284
     .line 285
@@ -793,7 +793,7 @@
     move-result-object p1
 
     .line 293
-    sput-object p1, Lorg/telegram/ui/Components/EditTextBoldCursor;->L1:Ljava/lang/reflect/Field;
+    sput-object p1, Lorg/telegram/ui/Components/EditTextBoldCursor;->O1:Ljava/lang/reflect/Field;
 
     .line 294
     .line 295
@@ -803,7 +803,7 @@
     .line 297
     .line 298
     :cond_6
-    sget-object p1, Lorg/telegram/ui/Components/EditTextBoldCursor;->L1:Ljava/lang/reflect/Field;
+    sget-object p1, Lorg/telegram/ui/Components/EditTextBoldCursor;->O1:Ljava/lang/reflect/Field;
 
     .line 299
     .line 300
@@ -811,7 +811,7 @@
 
     .line 301
     .line 302
-    const v0, 0x7f080162
+    const v0, 0x7f080163
 
     .line 303
     .line 304
@@ -837,7 +837,7 @@
 
     .line 313
     .line 314
-    invoke-static {p1}, Lnl;->M(F)I
+    invoke-static {p1}, Lgm;->M(F)I
 
     .line 315
     .line 316
@@ -845,7 +845,7 @@
     move-result p1
 
     .line 318
-    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->j0:I
+    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->m0:I
 
     .line 319
     .line 320
@@ -875,7 +875,7 @@
 
     .line 9
     :cond_0
-    iget-object p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->x1:Landroid/graphics/PorterDuffColorFilter;
+    iget-object p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->A1:Landroid/graphics/PorterDuffColorFilter;
 
     .line 10
     .line 11
@@ -896,7 +896,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->g1:Ljava/util/ArrayList;
+    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->j1:Ljava/util/ArrayList;
 
     .line 2
     .line 3
@@ -905,7 +905,7 @@
     .line 4
     .line 5
     .line 6
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->h1:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->k1:Z
 
     .line 7
     .line 8
@@ -939,7 +939,7 @@
     .locals 0
 
     .line 1
-    iget p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->K0:I
+    iget p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->N0:I
 
     .line 2
     .line 3
@@ -960,7 +960,7 @@
     .locals 0
 
     .line 1
-    iget p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->i1:I
+    iget p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->l1:I
 
     .line 2
     .line 3
@@ -971,7 +971,7 @@
     .locals 0
 
     .line 1
-    iget p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->L0:I
+    iget p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->O0:I
 
     .line 2
     .line 3
@@ -982,7 +982,7 @@
     .locals 1
 
     .line 1
-    iget v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->l0:I
+    iget v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->o0:I
 
     .line 2
     .line 3
@@ -994,11 +994,11 @@
 
     .line 6
     .line 7
-    iput v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->l0:I
+    iput v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->o0:I
 
     .line 8
     .line 9
-    iget p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->m0:I
+    iget p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p0:I
 
     .line 10
     .line 11
@@ -1040,7 +1040,7 @@
     .locals 1
 
     .line 1
-    iget v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->k0:I
+    iget v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->n0:I
 
     .line 2
     .line 3
@@ -1052,7 +1052,7 @@
 
     .line 6
     .line 7
-    iput v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->k0:I
+    iput v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->n0:I
 
     .line 8
     .line 9
@@ -1078,7 +1078,7 @@
     .locals 0
 
     .line 1
-    iget p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->y1:I
+    iget p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B1:I
 
     .line 2
     .line 3
@@ -1089,7 +1089,7 @@
     .locals 0
 
     .line 1
-    iget p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->X0:F
+    iget p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->a1:F
 
     .line 2
     .line 3
@@ -1100,7 +1100,7 @@
     .locals 0
 
     .line 1
-    iget p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->z0:I
+    iget p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->C0:I
 
     .line 2
     .line 3
@@ -1111,7 +1111,7 @@
     .locals 0
 
     .line 1
-    iget p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->y0:I
+    iget p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B0:I
 
     .line 2
     .line 3
@@ -1122,7 +1122,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p0:Landroid/text/StaticLayout;
+    iget-object p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s0:Landroid/text/StaticLayout;
 
     .line 2
     .line 3
@@ -1133,7 +1133,7 @@
     .locals 0
 
     .line 1
-    iget p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->J0:I
+    iget p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->M0:I
 
     .line 2
     .line 3
@@ -1159,7 +1159,7 @@
     .locals 0
 
     .line 1
-    iget p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->M0:F
+    iget p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->P0:F
 
     .line 2
     .line 3
@@ -1170,14 +1170,14 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->z1:Ljava/lang/Runnable;
+    iget-object p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->C1:Ljava/lang/Runnable;
 
     .line 2
     .line 3
     return-object p0
 .end method
 
-.method public getResourcesProvider()Lckb;
+.method public getResourcesProvider()Ls7e;
     .locals 0
 
     .line 1
@@ -1191,7 +1191,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->f1:Lzo3;
+    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->i1:Lnq3;
 
     .line 2
     .line 3
@@ -1211,7 +1211,7 @@
 
     .line 10
     :cond_0
-    new-instance v0, Lzo3;
+    new-instance v0, Lnq3;
 
     .line 11
     .line 12
@@ -1224,7 +1224,7 @@
     .line 15
     .line 16
     .line 17
-    invoke-direct {v0, p0, v1}, Lzo3;-><init>(Lorg/telegram/ui/Components/EditTextBoldCursor;Landroid/graphics/drawable/shapes/RectShape;)V
+    invoke-direct {v0, p0, v1}, Lnq3;-><init>(Lorg/telegram/ui/Components/EditTextBoldCursor;Landroid/graphics/drawable/shapes/RectShape;)V
 
     .line 18
     .line 19
@@ -1252,7 +1252,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->w1:Landroid/graphics/drawable/Drawable;
+    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->z1:Landroid/graphics/drawable/Drawable;
 
     .line 2
     .line 3
@@ -1279,7 +1279,7 @@
     move-result-object v0
 
     .line 14
-    iput-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->w1:Landroid/graphics/drawable/Drawable;
+    iput-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->z1:Landroid/graphics/drawable/Drawable;
 
     .line 15
     .line 16
@@ -1291,7 +1291,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->u1:Landroid/graphics/drawable/Drawable;
+    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->x1:Landroid/graphics/drawable/Drawable;
 
     .line 2
     .line 3
@@ -1318,7 +1318,7 @@
     move-result-object v0
 
     .line 14
-    iput-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->u1:Landroid/graphics/drawable/Drawable;
+    iput-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->x1:Landroid/graphics/drawable/Drawable;
 
     .line 15
     .line 16
@@ -1330,7 +1330,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->v1:Landroid/graphics/drawable/Drawable;
+    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->y1:Landroid/graphics/drawable/Drawable;
 
     .line 2
     .line 3
@@ -1357,7 +1357,7 @@
     move-result-object v0
 
     .line 14
-    iput-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->v1:Landroid/graphics/drawable/Drawable;
+    iput-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->y1:Landroid/graphics/drawable/Drawable;
 
     .line 15
     .line 16
@@ -1369,7 +1369,7 @@
     .locals 5
 
     .line 1
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->T0:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->W0:Z
 
     .line 2
     .line 3
@@ -1403,7 +1403,7 @@
 
     .line 16
     .line 17
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->U0:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->X0:Z
 
     .line 18
     .line 19
@@ -1435,7 +1435,7 @@
 
     .line 30
     :goto_0
-    iget-boolean v3, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->V0:Z
+    iget-boolean v3, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->Y0:Z
 
     .line 31
     .line 32
@@ -1443,7 +1443,7 @@
 
     .line 33
     .line 34
-    iget-object v3, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->W0:Landroid/animation/AnimatorSet;
+    iget-object v3, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->Z0:Landroid/animation/AnimatorSet;
 
     .line 35
     .line 36
@@ -1459,12 +1459,12 @@
     const/4 v3, 0x0
 
     .line 42
-    iput-object v3, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->W0:Landroid/animation/AnimatorSet;
+    iput-object v3, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->Z0:Landroid/animation/AnimatorSet;
 
     .line 43
     .line 44
     :cond_2
-    iput-boolean v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->V0:Z
+    iput-boolean v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->Y0:Z
 
     .line 45
     .line 46
@@ -1488,7 +1488,7 @@
     .line 54
     .line 55
     .line 56
-    iput-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->W0:Landroid/animation/AnimatorSet;
+    iput-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->Z0:Landroid/animation/AnimatorSet;
 
     .line 57
     .line 58
@@ -1533,7 +1533,7 @@
     .line 76
     .line 77
     .line 78
-    iget-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->W0:Landroid/animation/AnimatorSet;
+    iget-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->Z0:Landroid/animation/AnimatorSet;
 
     .line 79
     .line 80
@@ -1546,11 +1546,11 @@
     .line 83
     .line 84
     .line 85
-    iget-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->W0:Landroid/animation/AnimatorSet;
+    iget-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->Z0:Landroid/animation/AnimatorSet;
 
     .line 86
     .line 87
-    sget-object v0, Ld03;->h:Ld03;
+    sget-object v0, Lb03;->h:Lb03;
 
     .line 88
     .line 89
@@ -1559,7 +1559,7 @@
     .line 90
     .line 91
     .line 92
-    iget-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->W0:Landroid/animation/AnimatorSet;
+    iget-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->Z0:Landroid/animation/AnimatorSet;
 
     .line 93
     .line 94
@@ -1580,7 +1580,7 @@
 
     .line 101
     :cond_5
-    iput v3, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->X0:F
+    iput v3, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->a1:F
 
     .line 102
     .line 103
@@ -1598,7 +1598,7 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->Y0:Lai4;
+    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->b1:Lsj4;
 
     .line 2
     .line 3
@@ -1609,11 +1609,11 @@
 
     .line 5
     .line 6
-    iget-object v2, v0, Lai4;->a:Landroid/view/View;
+    iget-object v2, v0, Lsj4;->a:Landroid/view/View;
 
     .line 7
     .line 8
-    iget-object v3, v0, Lai4;->l:Lnh4;
+    iget-object v3, v0, Lsj4;->l:Lfj4;
 
     .line 9
     .line 10
@@ -1622,11 +1622,11 @@
     .line 11
     .line 12
     .line 13
-    iget-object v0, v0, Lai4;->b:Lyh4;
+    iget-object v0, v0, Lsj4;->b:Lqj4;
 
     .line 14
     .line 15
-    iget-boolean v2, v0, Lyh4;->F:Z
+    iget-boolean v2, v0, Lqj4;->F:Z
 
     .line 16
     .line 17
@@ -1637,18 +1637,18 @@
     const/4 v2, 0x0
 
     .line 20
-    iput-boolean v2, v0, Lyh4;->G:Z
+    iput-boolean v2, v0, Lqj4;->G:Z
 
     .line 21
     .line 22
     const/4 v2, 0x1
 
     .line 23
-    iput-boolean v2, v0, Lyh4;->F:Z
+    iput-boolean v2, v0, Lqj4;->F:Z
 
     .line 24
     .line 25
-    iget-object v2, v0, Lyh4;->x:Landroid/animation/AnimatorSet;
+    iget-object v2, v0, Lqj4;->x:Landroid/animation/AnimatorSet;
 
     .line 26
     .line 27
@@ -1657,7 +1657,7 @@
     .line 28
     .line 29
     .line 30
-    iget-object v2, v0, Lyh4;->w:Landroid/animation/AnimatorSet;
+    iget-object v2, v0, Lqj4;->w:Landroid/animation/AnimatorSet;
 
     .line 31
     .line 32
@@ -1666,7 +1666,7 @@
     .line 33
     .line 34
     .line 35
-    iget-object v0, v0, Lyh4;->D:Landroid/graphics/Region;
+    iget-object v0, v0, Lqj4;->D:Landroid/graphics/Region;
 
     .line 36
     .line 37
@@ -1676,12 +1676,12 @@
     .line 39
     .line 40
     :cond_0
-    iput-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->Y0:Lai4;
+    iput-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->b1:Lsj4;
 
     .line 41
     .line 42
     :cond_1
-    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->a1:Lkd;
+    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->d1:Lac;
 
     .line 43
     .line 44
@@ -1697,7 +1697,7 @@
     move-result-object v0
 
     .line 50
-    iget-object v2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->a1:Lkd;
+    iget-object v2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->d1:Lac;
 
     .line 51
     .line 52
@@ -1706,7 +1706,7 @@
     .line 53
     .line 54
     .line 55
-    iput-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->a1:Lkd;
+    iput-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->d1:Lac;
 
     .line 56
     .line 57
@@ -1738,7 +1738,7 @@
 
     .line 1
     :try_start_0
-    invoke-super {p0}, Lkp3;->onAttachedToWindow()V
+    invoke-super {p0}, Lyq3;->onAttachedToWindow()V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -1752,7 +1752,7 @@
     move-exception v0
 
     .line 6
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 7
     .line 8
@@ -1766,7 +1766,7 @@
     move-result-object v0
 
     .line 13
-    iput-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->c1:Landroid/view/View;
+    iput-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->f1:Landroid/view/View;
 
     .line 14
     .line 15
@@ -1782,7 +1782,7 @@
 
     .line 20
     .line 21
-    invoke-static {}, Lte2;->c()Lte2;
+    invoke-static {}, Lwe2;->d()Lwe2;
 
     .line 22
     .line 23
@@ -1790,14 +1790,14 @@
     move-result-object v0
 
     .line 25
-    iget-object p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->f0:Lqm;
+    iget-object p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->i0:Ljn;
 
     .line 26
     .line 27
     const/4 v1, 0x2
 
     .line 28
-    invoke-virtual {v0, p0, v1}, Lte2;->b(Lqm;I)V
+    invoke-virtual {v0, p0, v1}, Lwe2;->b(Ljn;I)V
 
     .line 29
     .line 30
@@ -1810,7 +1810,7 @@
     .locals 2
 
     .line 1
-    invoke-super {p0}, Lkp3;->onDetachedFromWindow()V
+    invoke-super {p0}, Lyq3;->onDetachedFromWindow()V
 
     .line 2
     .line 3
@@ -1818,7 +1818,7 @@
     const/4 v0, 0x0
 
     .line 5
-    iput-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->c1:Landroid/view/View;
+    iput-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->f1:Landroid/view/View;
 
     .line 6
     .line 7
@@ -1834,7 +1834,7 @@
 
     .line 12
     .line 13
-    invoke-static {}, Lte2;->c()Lte2;
+    invoke-static {}, Lwe2;->d()Lwe2;
 
     .line 14
     .line 15
@@ -1842,11 +1842,11 @@
     move-result-object v0
 
     .line 17
-    iget-object p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->f0:Lqm;
+    iget-object p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->i0:Ljn;
 
     .line 18
     .line 19
-    invoke-virtual {v0, p0}, Lte2;->e(Lqm;)V
+    invoke-virtual {v0, p0}, Lwe2;->f(Ljn;)V
 
     .line 20
     .line 21
@@ -1893,7 +1893,7 @@
 
     .line 16
     .line 17
-    iget-boolean v1, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->T0:Z
+    iget-boolean v1, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->W0:Z
 
     .line 18
     .line 19
@@ -1910,7 +1910,7 @@
     .line 24
     .line 25
     :cond_0
-    iget-object v1, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->n1:Lfy;
+    iget-object v1, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->q1:Lyy;
 
     .line 26
     .line 27
@@ -1929,19 +1929,19 @@
 
     .line 33
     :cond_1
-    iget-object v2, v1, Lfy;->d:Ljava/lang/Object;
+    iget-object v2, v1, Lyy;->d:Ljava/lang/Object;
 
     .line 34
     .line 35
-    check-cast v2, Lsm;
+    check-cast v2, Lln;
 
     .line 36
     .line 37
-    iget-boolean v1, v1, Lfy;->b:Z
+    iget-boolean v1, v1, Lyy;->b:Z
 
     .line 38
     .line 39
-    invoke-virtual {v2, v1}, Lsm;->d(Z)F
+    invoke-virtual {v2, v1}, Lln;->e(Z)F
 
     .line 40
     .line 41
@@ -1957,7 +1957,7 @@
 
     .line 46
     .line 47
-    iget-boolean v1, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->A0:Z
+    iget-boolean v1, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->D0:Z
 
     .line 48
     .line 49
@@ -1965,7 +1965,7 @@
 
     .line 50
     .line 51
-    iget v1, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B0:F
+    iget v1, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->E0:F
 
     .line 52
     .line 53
@@ -1978,7 +1978,7 @@
     .line 56
     .line 57
     :cond_2
-    iget-object v1, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->n1:Lfy;
+    iget-object v1, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->q1:Lyy;
 
     .line 58
     .line 59
@@ -2068,11 +2068,11 @@
     move-result v6
 
     .line 99
-    iget v7, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->y0:I
+    iget v7, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B0:I
 
     .line 100
     .line 101
-    iget-object v8, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->m1:Landroid/graphics/LinearGradient;
+    iget-object v8, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p1:Landroid/graphics/LinearGradient;
 
     .line 102
     .line 103
@@ -2087,7 +2087,7 @@
     int-to-float v2, v2
 
     .line 108
-    iget v9, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B0:F
+    iget v9, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->E0:F
 
     .line 109
     .line 110
@@ -2101,7 +2101,7 @@
 
     .line 113
     .line 114
-    invoke-virtual/range {v1 .. v9}, Lfy;->c(Landroid/graphics/Canvas;FFFFILandroid/graphics/Shader;I)V
+    invoke-virtual/range {v1 .. v9}, Lyy;->d(Landroid/graphics/Canvas;FFFFILandroid/graphics/Shader;I)V
 
     .line 115
     .line 116
@@ -2118,11 +2118,11 @@
     .line 120
     .line 121
     :goto_0
-    iget-boolean v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->A0:Z
+    iget-boolean v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->D0:Z
 
     .line 122
     .line 123
-    iget v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B0:F
+    iget v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->E0:F
 
     .line 124
     .line 125
@@ -2159,7 +2159,7 @@
     move-result-wide v2
 
     .line 140
-    iget-wide v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->C0:J
+    iget-wide v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->F0:J
 
     .line 141
     .line 142
@@ -2196,15 +2196,15 @@
 
     .line 157
     :cond_7
-    iput-wide v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->C0:J
+    iput-wide v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->F0:J
 
     .line 158
     .line 159
-    iget-boolean v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->A0:Z
+    iget-boolean v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->D0:Z
 
     .line 160
     .line 161
-    iget v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B0:F
+    iget v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->E0:F
 
     .line 162
     .line 163
@@ -2221,7 +2221,7 @@
     add-float/2addr v2, v3
 
     .line 168
-    iput v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B0:F
+    iput v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->E0:F
 
     .line 169
     .line 170
@@ -2233,7 +2233,7 @@
 
     .line 173
     .line 174
-    iput v13, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B0:F
+    iput v13, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->E0:F
 
     .line 175
     .line 176
@@ -2250,7 +2250,7 @@
     sub-float/2addr v3, v2
 
     .line 180
-    iput v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B0:F
+    iput v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->E0:F
 
     .line 181
     .line 182
@@ -2262,7 +2262,7 @@
 
     .line 185
     .line 186
-    iput v14, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B0:F
+    iput v14, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->E0:F
 
     .line 187
     .line 188
@@ -2275,7 +2275,7 @@
     .line 191
     :cond_a
     :goto_2
-    iget v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B0:F
+    iget v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->E0:F
 
     .line 192
     .line 193
@@ -2294,7 +2294,7 @@
 
     .line 199
     .line 200
-    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->u0:Lyo3;
+    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->x0:Lmq3;
 
     .line 201
     .line 202
@@ -2302,7 +2302,7 @@
 
     .line 203
     .line 204
-    iget-object v2, v2, Lsn;->i:Ljava/lang/CharSequence;
+    iget-object v2, v2, Lno;->i:Ljava/lang/CharSequence;
 
     .line 205
     .line 206
@@ -2318,7 +2318,7 @@
 
     .line 211
     .line 212
-    iget-boolean v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->A0:Z
+    iget-boolean v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->D0:Z
 
     .line 213
     .line 214
@@ -2326,7 +2326,7 @@
 
     .line 215
     .line 216
-    iget v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B0:F
+    iget v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->E0:F
 
     .line 217
     .line 218
@@ -2339,11 +2339,11 @@
     .line 221
     .line 222
     :cond_b
-    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->v0:Lyo3;
+    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->y0:Lmq3;
 
     .line 223
     .line 224
-    iget-object v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->u0:Lyo3;
+    iget-object v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->x0:Lmq3;
 
     .line 225
     .line 226
@@ -2351,7 +2351,7 @@
 
     .line 227
     .line 228
-    invoke-virtual {v4}, Lsn;->c()F
+    invoke-virtual {v4}, Lno;->c()F
 
     .line 229
     .line 230
@@ -2359,11 +2359,11 @@
     move-result v2
 
     .line 232
-    iget-object v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->v0:Lyo3;
+    iget-object v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->y0:Lmq3;
 
     .line 233
     .line 234
-    invoke-virtual {v4}, Lsn;->c()F
+    invoke-virtual {v4}, Lno;->c()F
 
     .line 235
     .line 236
@@ -2398,11 +2398,11 @@
     .line 249
     .line 250
     .line 251
-    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->v0:Lyo3;
+    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->y0:Lmq3;
 
     .line 252
     .line 253
-    invoke-virtual {v2}, Lsn;->c()F
+    invoke-virtual {v2}, Lno;->c()F
 
     .line 254
     .line 255
@@ -2424,11 +2424,11 @@
     sub-float/2addr v2, v4
 
     .line 263
-    iget-object v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->u0:Lyo3;
+    iget-object v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->x0:Lmq3;
 
     .line 264
     .line 265
-    invoke-virtual {v4}, Lsn;->c()F
+    invoke-virtual {v4}, Lno;->c()F
 
     .line 266
     .line 267
@@ -2444,11 +2444,11 @@
     .line 271
     .line 272
     .line 273
-    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->v0:Lyo3;
+    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->y0:Lmq3;
 
     .line 274
     .line 275
-    iget v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->y0:I
+    iget v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B0:I
 
     .line 276
     .line 277
@@ -2469,15 +2469,15 @@
     float-to-int v4, v4
 
     .line 284
-    iput v4, v2, Lsn;->C:I
+    iput v4, v2, Lno;->C:I
 
     .line 285
     .line 286
-    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->v0:Lyo3;
+    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->y0:Lmq3;
 
     .line 287
     .line 288
-    invoke-virtual {v2, v1}, Lsn;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {v2, v1}, Lno;->draw(Landroid/graphics/Canvas;)V
 
     .line 289
     .line 290
@@ -2487,15 +2487,15 @@
     .line 292
     .line 293
     .line 294
-    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->u0:Lyo3;
+    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->x0:Lmq3;
 
     .line 295
     .line 296
-    iput v14, v2, Lsn;->O:F
+    iput v14, v2, Lno;->O:F
 
     .line 297
     .line 298
-    invoke-virtual {v2}, Lyo3;->invalidateSelf()V
+    invoke-virtual {v2}, Lmq3;->invalidateSelf()V
 
     .line 299
     .line 300
@@ -2509,7 +2509,7 @@
     .line 303
     .line 304
     .line 305
-    iget v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->e0:F
+    iget v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->h0:F
 
     .line 306
     .line 307
@@ -2518,11 +2518,11 @@
     .line 308
     .line 309
     .line 310
-    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->v0:Lyo3;
+    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->y0:Lmq3;
 
     .line 311
     .line 312
-    iget v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->y0:I
+    iget v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B0:I
 
     .line 313
     .line 314
@@ -2543,15 +2543,15 @@
     float-to-int v4, v4
 
     .line 321
-    iput v4, v2, Lsn;->C:I
+    iput v4, v2, Lno;->C:I
 
     .line 322
     .line 323
-    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->v0:Lyo3;
+    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->y0:Lmq3;
 
     .line 324
     .line 325
-    invoke-virtual {v2, v1}, Lsn;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {v2, v1}, Lno;->draw(Landroid/graphics/Canvas;)V
 
     .line 326
     .line 327
@@ -2561,15 +2561,15 @@
     .line 329
     .line 330
     .line 331
-    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->u0:Lyo3;
+    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->x0:Lmq3;
 
     .line 332
     .line 333
-    iget-object v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->v0:Lyo3;
+    iget-object v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->y0:Lmq3;
 
     .line 334
     .line 335
-    invoke-virtual {v4}, Lsn;->c()F
+    invoke-virtual {v4}, Lno;->c()F
 
     .line 336
     .line 337
@@ -2577,7 +2577,7 @@
     move-result v4
 
     .line 339
-    invoke-static {v11}, Lnl;->M(F)I
+    invoke-static {v11}, Lgm;->M(F)I
 
     .line 340
     .line 341
@@ -2591,18 +2591,18 @@
     add-float/2addr v4, v5
 
     .line 345
-    iget v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->e0:F
+    iget v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->h0:F
 
     .line 346
     .line 347
     sub-float/2addr v4, v5
 
     .line 348
-    iput v4, v2, Lsn;->O:F
+    iput v4, v2, Lno;->O:F
 
     .line 349
     .line 350
-    invoke-virtual {v2}, Lyo3;->invalidateSelf()V
+    invoke-virtual {v2}, Lmq3;->invalidateSelf()V
 
     .line 351
     .line 352
@@ -2611,21 +2611,21 @@
 
     .line 354
     :cond_d
-    iput v14, v4, Lsn;->O:F
+    iput v14, v4, Lno;->O:F
 
     .line 355
     .line 356
-    invoke-virtual {v4}, Lyo3;->invalidateSelf()V
+    invoke-virtual {v4}, Lmq3;->invalidateSelf()V
 
     .line 357
     .line 358
     .line 359
     :goto_3
-    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->u0:Lyo3;
+    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->x0:Lmq3;
 
     .line 360
     .line 361
-    iget v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->y0:I
+    iget v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B0:I
 
     .line 362
     .line 363
@@ -2646,15 +2646,15 @@
     float-to-int v3, v4
 
     .line 370
-    iput v3, v2, Lsn;->C:I
+    iput v3, v2, Lno;->C:I
 
     .line 371
     .line 372
-    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->u0:Lyo3;
+    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->x0:Lmq3;
 
     .line 373
     .line 374
-    iget-object v2, v2, Lsn;->a:Landroid/text/TextPaint;
+    iget-object v2, v2, Lno;->a:Landroid/text/TextPaint;
 
     .line 375
     .line 376
@@ -2666,7 +2666,7 @@
     move-result-object v2
 
     .line 380
-    iget-object v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->m1:Landroid/graphics/LinearGradient;
+    iget-object v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p1:Landroid/graphics/LinearGradient;
 
     .line 381
     .line 382
@@ -2674,11 +2674,11 @@
 
     .line 383
     .line 384
-    iget-object v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->u0:Lyo3;
+    iget-object v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->x0:Lmq3;
 
     .line 385
     .line 386
-    iget-object v4, v4, Lsn;->a:Landroid/text/TextPaint;
+    iget-object v4, v4, Lno;->a:Landroid/text/TextPaint;
 
     .line 387
     .line 388
@@ -2688,16 +2688,16 @@
     .line 390
     .line 391
     :cond_e
-    iget-object v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->u0:Lyo3;
+    iget-object v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->x0:Lmq3;
 
     .line 392
     .line 393
-    invoke-virtual {v3, v1}, Lsn;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {v3, v1}, Lno;->draw(Landroid/graphics/Canvas;)V
 
     .line 394
     .line 395
     .line 396
-    iget-object v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->m1:Landroid/graphics/LinearGradient;
+    iget-object v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p1:Landroid/graphics/LinearGradient;
 
     .line 397
     .line 398
@@ -2705,11 +2705,11 @@
 
     .line 399
     .line 400
-    iget-object v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->u0:Lyo3;
+    iget-object v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->x0:Lmq3;
 
     .line 401
     .line 402
-    iget-object v3, v3, Lsn;->a:Landroid/text/TextPaint;
+    iget-object v3, v3, Lno;->a:Landroid/text/TextPaint;
 
     .line 403
     .line 404
@@ -2733,7 +2733,7 @@
     .line 412
     .line 413
     :cond_10
-    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p0:Landroid/text/StaticLayout;
+    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s0:Landroid/text/StaticLayout;
 
     .line 414
     .line 415
@@ -2741,7 +2741,7 @@
 
     .line 416
     .line 417
-    iget-boolean v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->A0:Z
+    iget-boolean v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->D0:Z
 
     .line 418
     .line 419
@@ -2749,7 +2749,7 @@
 
     .line 420
     .line 421
-    iget v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B0:F
+    iget v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->E0:F
 
     .line 422
     .line 423
@@ -2783,7 +2783,7 @@
     .line 436
     .line 437
     .line 438
-    iget-object v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p0:Landroid/text/StaticLayout;
+    iget-object v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s0:Landroid/text/StaticLayout;
 
     .line 439
     .line 440
@@ -2795,7 +2795,7 @@
     move-result v4
 
     .line 444
-    iget-object v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p0:Landroid/text/StaticLayout;
+    iget-object v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s0:Landroid/text/StaticLayout;
 
     .line 445
     .line 446
@@ -2830,7 +2830,7 @@
 
     .line 459
     :goto_5
-    iget-boolean v8, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->G0:Z
+    iget-boolean v8, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->J0:Z
 
     .line 460
     .line 461
@@ -2842,7 +2842,7 @@
 
     .line 464
     .line 465
-    sget-boolean v8, Ls76;->a0:Z
+    sget-boolean v8, Lx96;->a0:Z
 
     .line 466
     .line 467
@@ -2881,15 +2881,15 @@
     add-float/2addr v7, v8
 
     .line 482
-    iput v7, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->q0:F
+    iput v7, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->t0:F
 
     .line 483
     .line 484
-    iget v8, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->M0:F
+    iget v8, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->P0:F
 
     .line 485
     .line 486
-    iget-object v15, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p0:Landroid/text/StaticLayout;
+    iget-object v15, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s0:Landroid/text/StaticLayout;
 
     .line 487
     .line 488
@@ -2907,7 +2907,7 @@
     sub-float/2addr v8, v15
 
     .line 494
-    invoke-static {v9}, Lnl;->M(F)I
+    invoke-static {v9}, Lgm;->M(F)I
 
     .line 495
     .line 496
@@ -2941,7 +2941,7 @@
     add-int/2addr v8, v7
 
     .line 509
-    iget v7, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->l1:I
+    iget v7, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->o1:I
 
     .line 510
     .line 511
@@ -2951,15 +2951,15 @@
     int-to-float v7, v8
 
     .line 513
-    iput v7, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->q0:F
+    iput v7, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->t0:F
 
     .line 514
     .line 515
-    iget v8, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->M0:F
+    iget v8, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->P0:F
 
     .line 516
     .line 517
-    iget-object v15, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p0:Landroid/text/StaticLayout;
+    iget-object v15, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s0:Landroid/text/StaticLayout;
 
     .line 518
     .line 519
@@ -2977,7 +2977,7 @@
     sub-float/2addr v8, v15
 
     .line 525
-    invoke-static {v9}, Lnl;->N(F)I
+    invoke-static {v9}, Lgm;->N(F)I
 
     .line 526
     .line 527
@@ -2997,7 +2997,7 @@
     .line 533
     .line 534
     :goto_6
-    iget-boolean v7, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->T0:Z
+    iget-boolean v7, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->W0:Z
 
     .line 535
     .line 536
@@ -3010,7 +3010,7 @@
     .line 539
     .line 540
     .line 541
-    iget v7, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->X0:F
+    iget v7, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->a1:F
 
     .line 542
     .line 543
@@ -3021,7 +3021,7 @@
 
     .line 545
     .line 546
-    iget-boolean v7, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->G0:Z
+    iget-boolean v7, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->J0:Z
 
     .line 547
     .line 548
@@ -3029,7 +3029,7 @@
 
     .line 549
     .line 550
-    sget-boolean v7, Ls76;->a0:Z
+    sget-boolean v7, Lx96;->a0:Z
 
     .line 551
     .line 552
@@ -3083,7 +3083,7 @@
 
     .line 574
     .line 575
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 576
     .line 577
@@ -3097,7 +3097,7 @@
     int-to-float v3, v3
 
     .line 581
-    iget v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->X0:F
+    iget v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->a1:F
 
     .line 582
     .line 583
@@ -3117,19 +3117,19 @@
     move-result-object v3
 
     .line 591
-    iget v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->y0:I
+    iget v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B0:I
 
     .line 592
     .line 593
-    iget v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->z0:I
+    iget v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->C0:I
 
     .line 594
     .line 595
-    iget v6, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->X0:F
+    iget v6, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->a1:F
 
     .line 596
     .line 597
-    invoke-static {v6, v4, v5}, Lfk2;->f(FII)I
+    invoke-static {v6, v4, v5}, Ljk2;->f(FII)I
 
     .line 598
     .line 599
@@ -3154,7 +3154,7 @@
     move-result-object v4
 
     .line 609
-    iget v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->y0:I
+    iget v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B0:I
 
     .line 610
     .line 611
@@ -3178,7 +3178,7 @@
     mul-float/2addr v3, v5
 
     .line 621
-    iget v6, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->y0:I
+    iget v6, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B0:I
 
     .line 622
     .line 623
@@ -3224,7 +3224,7 @@
     move-result-object v3
 
     .line 642
-    iget-object v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->m1:Landroid/graphics/LinearGradient;
+    iget-object v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p1:Landroid/graphics/LinearGradient;
 
     .line 643
     .line 644
@@ -3232,7 +3232,7 @@
 
     .line 645
     .line 646
-    iget-boolean v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->T0:Z
+    iget-boolean v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->W0:Z
 
     .line 647
     .line 648
@@ -3248,7 +3248,7 @@
     move-result-object v4
 
     .line 654
-    iget-object v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->m1:Landroid/graphics/LinearGradient;
+    iget-object v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p1:Landroid/graphics/LinearGradient;
 
     .line 655
     .line 656
@@ -3258,7 +3258,7 @@
     .line 658
     .line 659
     :cond_17
-    iget-object v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->d0:Lqab;
+    iget-object v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->g0:Lbbb;
 
     .line 660
     .line 661
@@ -3266,7 +3266,7 @@
 
     .line 662
     .line 663
-    iget-boolean v4, v4, Lqab;->e:Z
+    iget-boolean v4, v4, Lbbb;->e:Z
 
     .line 664
     .line 665
@@ -3300,7 +3300,7 @@
     .line 679
     .line 680
     .line 681
-    iget-object v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->d0:Lqab;
+    iget-object v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->g0:Lbbb;
 
     .line 682
     .line 683
@@ -3312,11 +3312,11 @@
     move-result-object v5
 
     .line 687
-    iget-object v6, v4, Lqab;->a:Lorg/telegram/ui/Components/EditTextBoldCursor;
+    iget-object v6, v4, Lbbb;->a:Lorg/telegram/ui/Components/EditTextBoldCursor;
 
     .line 688
     .line 689
-    iget-boolean v7, v4, Lqab;->e:Z
+    iget-boolean v7, v4, Lbbb;->e:Z
 
     .line 690
     .line 691
@@ -3324,15 +3324,15 @@
 
     .line 692
     .line 693
-    iget v7, v4, Lqab;->h:F
+    iget v7, v4, Lbbb;->h:F
 
     .line 694
     .line 695
-    iget-boolean v8, v4, Lqab;->f:Z
+    iget-boolean v8, v4, Lbbb;->f:Z
 
     .line 696
     .line 697
-    iget v9, v4, Lqab;->i:F
+    iget v9, v4, Lbbb;->i:F
 
     .line 698
     .line 699
@@ -3356,7 +3356,7 @@
     move-result v8
 
     .line 708
-    iget-object v9, v4, Lqab;->d:Landroid/text/StaticLayout;
+    iget-object v9, v4, Lbbb;->d:Landroid/text/StaticLayout;
 
     .line 709
     .line 710
@@ -3374,7 +3374,7 @@
     .line 716
     .line 717
     .line 718
-    iget-object v9, v4, Lqab;->d:Landroid/text/StaticLayout;
+    iget-object v9, v4, Lbbb;->d:Landroid/text/StaticLayout;
 
     .line 719
     .line 720
@@ -3389,7 +3389,7 @@
     .line 725
     .line 726
     :cond_19
-    iget-object v9, v4, Lqab;->b:Landroid/text/StaticLayout;
+    iget-object v9, v4, Lbbb;->b:Landroid/text/StaticLayout;
 
     .line 727
     .line 728
@@ -3407,7 +3407,7 @@
 
     .line 735
     .line 736
-    iget-boolean v9, v4, Lqab;->f:Z
+    iget-boolean v9, v4, Lbbb;->f:Z
 
     .line 737
     .line 738
@@ -3415,7 +3415,7 @@
 
     .line 739
     .line 740
-    iget v10, v4, Lqab;->i:F
+    iget v10, v4, Lbbb;->i:F
 
     .line 741
     .line 742
@@ -3452,7 +3452,7 @@
     .line 756
     .line 757
     .line 758
-    iget-boolean v9, v4, Lqab;->g:Z
+    iget-boolean v9, v4, Lbbb;->g:Z
 
     .line 759
     .line 760
@@ -3487,7 +3487,7 @@
     .line 773
     .line 774
     :cond_1b
-    iget-object v9, v4, Lqab;->b:Landroid/text/StaticLayout;
+    iget-object v9, v4, Lbbb;->b:Landroid/text/StaticLayout;
 
     .line 775
     .line 776
@@ -3515,7 +3515,7 @@
     .line 787
     .line 788
     :goto_9
-    iget-object v9, v4, Lqab;->c:Landroid/text/StaticLayout;
+    iget-object v9, v4, Lbbb;->c:Landroid/text/StaticLayout;
 
     .line 789
     .line 790
@@ -3523,11 +3523,11 @@
 
     .line 791
     .line 792
-    iget-boolean v9, v4, Lqab;->f:Z
+    iget-boolean v9, v4, Lbbb;->f:Z
 
     .line 793
     .line 794
-    iget v10, v4, Lqab;->i:F
+    iget v10, v4, Lbbb;->i:F
 
     .line 795
     .line 796
@@ -3552,7 +3552,7 @@
 
     .line 805
     .line 806
-    iget-boolean v11, v4, Lqab;->f:Z
+    iget-boolean v11, v4, Lbbb;->f:Z
 
     .line 807
     .line 808
@@ -3560,7 +3560,7 @@
 
     .line 809
     .line 810
-    iget v15, v4, Lqab;->i:F
+    iget v15, v4, Lbbb;->i:F
 
     .line 811
     .line 812
@@ -3589,7 +3589,7 @@
     .line 822
     .line 823
     .line 824
-    iget-boolean v9, v4, Lqab;->g:Z
+    iget-boolean v9, v4, Lbbb;->g:Z
 
     .line 825
     .line 826
@@ -3626,7 +3626,7 @@
     .line 841
     .line 842
     :cond_1f
-    iget-object v4, v4, Lqab;->c:Landroid/text/StaticLayout;
+    iget-object v4, v4, Lbbb;->c:Landroid/text/StaticLayout;
 
     .line 843
     .line 844
@@ -3683,7 +3683,7 @@
 
     .line 867
     .line 868
-    iget-object v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->t0:Lc;
+    iget-object v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->w0:Ld;
 
     .line 869
     .line 870
@@ -3691,20 +3691,20 @@
 
     .line 871
     .line 872
-    new-instance v5, Ldd3;
+    new-instance v5, Lxd3;
 
     .line 873
     .line 874
-    const/16 v6, 0x16
+    const/16 v6, 0x18
 
     .line 875
     .line 876
-    invoke-direct {v5, v0, v1, v6}, Ldd3;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v5, v0, v1, v6}, Lxd3;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 877
     .line 878
     .line 879
-    invoke-virtual {v4, v1, v5}, Lc;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-virtual {v4, v1, v5}, Ld;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 880
     .line 881
@@ -3713,7 +3713,7 @@
 
     .line 883
     :cond_23
-    iget-object v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p0:Landroid/text/StaticLayout;
+    iget-object v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s0:Landroid/text/StaticLayout;
 
     .line 884
     .line 885
@@ -3723,7 +3723,7 @@
     .line 887
     .line 888
     :goto_c
-    iget-object v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->m1:Landroid/graphics/LinearGradient;
+    iget-object v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p1:Landroid/graphics/LinearGradient;
 
     .line 889
     .line 890
@@ -3764,7 +3764,7 @@
     .line 908
     .line 909
     :goto_d
-    iget-boolean v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->A1:Z
+    iget-boolean v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->D1:Z
 
     .line 910
     .line 911
@@ -3791,7 +3791,7 @@
     add-int/2addr v3, v2
 
     .line 922
-    iget v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->E1:I
+    iget v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->H1:I
 
     .line 923
     .line 924
@@ -3831,7 +3831,7 @@
     sub-int/2addr v4, v3
 
     .line 940
-    iget v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->E1:I
+    iget v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->H1:I
 
     .line 941
     .line 942
@@ -3882,12 +3882,12 @@
     .line 962
     .line 963
     .line 964
-    iput v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->m0:I
+    iput v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p0:I
 
     .line 965
     .line 966
     :try_start_0
-    sget-object v4, Lorg/telegram/ui/Components/EditTextBoldCursor;->H1:Ljava/lang/reflect/Field;
+    sget-object v4, Lorg/telegram/ui/Components/EditTextBoldCursor;->K1:Ljava/lang/reflect/Field;
 
     .line 967
     .line 968
@@ -3903,11 +3903,11 @@
     move-result v4
 
     .line 974
-    iput v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->m0:I
+    iput v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p0:I
 
     .line 975
     .line 976
-    sget-object v4, Lorg/telegram/ui/Components/EditTextBoldCursor;->H1:Ljava/lang/reflect/Field;
+    sget-object v4, Lorg/telegram/ui/Components/EditTextBoldCursor;->K1:Ljava/lang/reflect/Field;
 
     .line 977
     .line 978
@@ -3936,7 +3936,7 @@
     move-result v4
 
     .line 990
-    iput v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->m0:I
+    iput v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p0:I
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -3946,7 +3946,7 @@
 
     .line 993
     :catch_0
-    sget-boolean v4, Lcy0;->a:Z
+    sget-boolean v4, Luy0;->a:Z
 
     .line 994
     .line 995
@@ -3954,11 +3954,11 @@
     const/4 v4, 0x1
 
     .line 996
-    iput v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->k0:I
+    iput v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->n0:I
 
     .line 997
     .line 998
-    iput v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->l0:I
+    iput v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->o0:I
 
     .line 999
     .line 1000
@@ -3976,16 +3976,16 @@
     .line 1006
     .line 1007
     :try_start_1
-    iput-boolean v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->e1:Z
+    iput-boolean v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->h1:Z
 
     .line 1008
     .line 1009
-    invoke-super/range {p0 .. p1}, Lkp3;->onDraw(Landroid/graphics/Canvas;)V
+    invoke-super/range {p0 .. p1}, Lyq3;->onDraw(Landroid/graphics/Canvas;)V
 
     .line 1010
     .line 1011
     .line 1012
-    iput-boolean v12, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->e1:Z
+    iput-boolean v12, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->h1:Z
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 
@@ -3995,12 +3995,12 @@
 
     .line 1015
     :catch_1
-    sget-boolean v2, Lcy0;->a:Z
+    sget-boolean v2, Luy0;->a:Z
 
     .line 1016
     .line 1017
     :goto_f
-    sget-object v2, Lorg/telegram/ui/Components/EditTextBoldCursor;->H1:Ljava/lang/reflect/Field;
+    sget-object v2, Lorg/telegram/ui/Components/EditTextBoldCursor;->K1:Ljava/lang/reflect/Field;
 
     .line 1018
     .line 1019
@@ -4008,7 +4008,7 @@
 
     .line 1020
     .line 1021
-    iget v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->m0:I
+    iget v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p0:I
 
     .line 1022
     .line 1023
@@ -4036,7 +4036,7 @@
 
     .line 1033
     :catch_2
-    sget-boolean v2, Lcy0;->a:Z
+    sget-boolean v2, Luy0;->a:Z
 
     .line 1034
     .line 1035
@@ -4047,11 +4047,11 @@
     .line 1036
     .line 1037
     .line 1038
-    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->f1:Lzo3;
+    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->i1:Lnq3;
 
     .line 1039
     .line 1040
-    iget-object v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->c0:Landroid/graphics/drawable/GradientDrawable;
+    iget-object v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->f0:Landroid/graphics/drawable/GradientDrawable;
 
     .line 1041
     .line 1042
@@ -4059,7 +4059,7 @@
 
     .line 1043
     .line 1044
-    iget-object v6, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->o0:Landroid/graphics/Rect;
+    iget-object v6, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->r0:Landroid/graphics/Rect;
 
     .line 1045
     .line 1046
@@ -4068,7 +4068,7 @@
     .line 1047
     .line 1048
     :try_start_3
-    sget-object v2, Lorg/telegram/ui/Components/EditTextBoldCursor;->G1:Ljava/lang/reflect/Field;
+    sget-object v2, Lorg/telegram/ui/Components/EditTextBoldCursor;->J1:Ljava/lang/reflect/Field;
 
     .line 1049
     .line 1050
@@ -4076,7 +4076,7 @@
 
     .line 1051
     .line 1052
-    iget-object v7, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->b0:Ljava/lang/Object;
+    iget-object v7, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->e0:Ljava/lang/Object;
 
     .line 1053
     .line 1054
@@ -4148,16 +4148,16 @@
 
     .line 1084
     :cond_29
-    iget-boolean v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->H0:Z
+    iget-boolean v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->K0:Z
 
     .line 1085
     .line 1086
-    iput-boolean v12, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->H0:Z
+    iput-boolean v12, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->K0:Z
 
     .line 1087
     .line 1088
     :goto_11
-    iget-boolean v7, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->D0:Z
+    iget-boolean v7, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->G0:Z
 
     .line 1089
     .line 1090
@@ -4174,7 +4174,7 @@
     .line 1095
     .line 1096
     .line 1097
-    sget-object v2, Lorg/telegram/ui/Components/EditTextBoldCursor;->J1:Ljava/lang/reflect/Method;
+    sget-object v2, Lorg/telegram/ui/Components/EditTextBoldCursor;->M1:Ljava/lang/reflect/Method;
 
     .line 1098
     .line 1099
@@ -4198,7 +4198,7 @@
 
     .line 1108
     .line 1109
-    sget-object v2, Lorg/telegram/ui/Components/EditTextBoldCursor;->J1:Ljava/lang/reflect/Method;
+    sget-object v2, Lorg/telegram/ui/Components/EditTextBoldCursor;->M1:Ljava/lang/reflect/Method;
 
     .line 1110
     .line 1111
@@ -4368,11 +4368,11 @@
 
     .line 1189
     .line 1190
-    iget v9, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->F0:F
+    iget v9, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->I0:F
 
     .line 1191
     .line 1192
-    invoke-static {v9}, Lnl;->M(F)I
+    invoke-static {v9}, Lgm;->M(F)I
 
     .line 1193
     .line 1194
@@ -4403,7 +4403,7 @@
 
     .line 1206
     .line 1207
-    iget v7, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->n0:F
+    iget v7, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->q0:F
 
     .line 1208
     .line 1209
@@ -4444,7 +4444,7 @@
     move-result v2
 
     .line 1225
-    iget v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->j0:I
+    iget v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->m0:I
 
     .line 1226
     .line 1227
@@ -4493,7 +4493,7 @@
     .line 1248
     .line 1249
     :catchall_0
-    sget-boolean v2, Lcy0;->a:Z
+    sget-boolean v2, Luy0;->a:Z
 
     .line 1250
     .line 1251
@@ -4502,7 +4502,7 @@
     .line 1252
     .line 1253
     :cond_2d
-    iget-boolean v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->H0:Z
+    iget-boolean v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->K0:Z
 
     .line 1254
     .line 1255
@@ -4510,7 +4510,7 @@
 
     .line 1256
     .line 1257
-    iget-boolean v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->D0:Z
+    iget-boolean v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->G0:Z
 
     .line 1258
     .line 1259
@@ -4524,7 +4524,7 @@
     .line 1262
     .line 1263
     .line 1264
-    sget-object v2, Lorg/telegram/ui/Components/EditTextBoldCursor;->J1:Ljava/lang/reflect/Method;
+    sget-object v2, Lorg/telegram/ui/Components/EditTextBoldCursor;->M1:Ljava/lang/reflect/Method;
 
     .line 1265
     .line 1266
@@ -4548,7 +4548,7 @@
 
     .line 1275
     .line 1276
-    sget-object v2, Lorg/telegram/ui/Components/EditTextBoldCursor;->J1:Ljava/lang/reflect/Method;
+    sget-object v2, Lorg/telegram/ui/Components/EditTextBoldCursor;->M1:Ljava/lang/reflect/Method;
 
     .line 1277
     .line 1278
@@ -4718,11 +4718,11 @@
 
     .line 1356
     .line 1357
-    iget v9, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->F0:F
+    iget v9, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->I0:F
 
     .line 1358
     .line 1359
-    invoke-static {v9}, Lnl;->M(F)I
+    invoke-static {v9}, Lgm;->M(F)I
 
     .line 1360
     .line 1361
@@ -4753,7 +4753,7 @@
 
     .line 1373
     .line 1374
-    iget v7, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->n0:F
+    iget v7, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->q0:F
 
     .line 1375
     .line 1376
@@ -4794,7 +4794,7 @@
     move-result v2
 
     .line 1392
-    iget v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->j0:I
+    iget v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->m0:I
 
     .line 1393
     .line 1394
@@ -4836,7 +4836,7 @@
     .line 1412
     .line 1413
     .line 1414
-    iput-boolean v12, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->H0:Z
+    iput-boolean v12, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->K0:Z
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_1
 
@@ -4846,13 +4846,13 @@
 
     .line 1417
     :catchall_1
-    sget-boolean v2, Lcy0;->a:Z
+    sget-boolean v2, Luy0;->a:Z
 
     .line 1418
     .line 1419
     :cond_31
     :goto_14
-    iget-boolean v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->I0:Z
+    iget-boolean v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->L0:Z
 
     .line 1420
     .line 1421
@@ -4860,7 +4860,7 @@
 
     .line 1422
     .line 1423
-    iget v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->J0:I
+    iget v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->M0:I
 
     .line 1424
     .line 1425
@@ -4868,7 +4868,7 @@
 
     .line 1426
     .line 1427
-    invoke-static {v13}, Lnl;->M(F)I
+    invoke-static {v13}, Lgm;->M(F)I
 
     .line 1428
     .line 1429
@@ -4876,11 +4876,11 @@
     move-result v2
 
     .line 1431
-    iget-boolean v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->N0:Z
+    iget-boolean v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->Q0:Z
 
     .line 1432
     .line 1433
-    iget-object v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->x0:Ljava/lang/CharSequence;
+    iget-object v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->A0:Ljava/lang/CharSequence;
 
     .line 1434
     .line 1435
@@ -4892,7 +4892,7 @@
     move-result v5
 
     .line 1439
-    iget-object v6, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->g0:Landroid/graphics/Paint;
+    iget-object v6, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->j0:Landroid/graphics/Paint;
 
     .line 1440
     .line 1441
@@ -4900,7 +4900,7 @@
 
     .line 1442
     .line 1443
-    iget v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->L0:I
+    iget v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->O0:I
 
     .line 1444
     .line 1445
@@ -4909,7 +4909,7 @@
     .line 1446
     .line 1447
     .line 1448
-    invoke-static/range {v18 .. v18}, Lnl;->M(F)I
+    invoke-static/range {v18 .. v18}, Lgm;->M(F)I
 
     .line 1449
     .line 1450
@@ -4917,7 +4917,7 @@
     move-result v2
 
     .line 1452
-    iput-boolean v12, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->N0:Z
+    iput-boolean v12, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->Q0:Z
 
     .line 1453
     .line 1454
@@ -4941,7 +4941,7 @@
 
     .line 1461
     .line 1462
-    iput-boolean v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->N0:Z
+    iput-boolean v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->Q0:Z
 
     .line 1463
     .line 1464
@@ -4952,7 +4952,7 @@
 
     .line 1466
     :cond_33
-    iget v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->J0:I
+    iget v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->M0:I
 
     .line 1467
     .line 1468
@@ -4961,7 +4961,7 @@
     .line 1469
     .line 1470
     .line 1471
-    iput-boolean v12, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->N0:Z
+    iput-boolean v12, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->Q0:Z
 
     .line 1472
     .line 1473
@@ -4981,15 +4981,15 @@
     move-result-wide v5
 
     .line 1480
-    iput-wide v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->P0:J
+    iput-wide v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->S0:J
 
     .line 1481
     .line 1482
-    iget v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->O0:F
+    iget v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->R0:F
 
     .line 1483
     .line 1484
-    iput v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->Q0:F
+    iput v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->T0:F
 
     .line 1485
     .line 1486
@@ -5002,7 +5002,7 @@
     move-result-wide v5
 
     .line 1490
-    iget-wide v7, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->P0:J
+    iget-wide v7, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->S0:J
 
     .line 1491
     .line 1492
@@ -5024,11 +5024,11 @@
 
     .line 1499
     .line 1500
-    iget-boolean v6, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->N0:Z
+    iget-boolean v6, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->Q0:Z
 
     .line 1501
     .line 1502
-    iget v7, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->O0:F
+    iget v7, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->R0:F
 
     .line 1503
     .line 1504
@@ -5057,11 +5057,11 @@
     .line 1514
     .line 1515
     :cond_36
-    iget v6, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->Q0:F
+    iget v6, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->T0:F
 
     .line 1516
     .line 1517
-    iget-boolean v7, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->N0:Z
+    iget-boolean v7, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->Q0:Z
 
     .line 1518
     .line 1519
@@ -5096,7 +5096,7 @@
     move-result v3
 
     .line 1532
-    invoke-static {v6, v7, v3}, Lnl;->U1(FFF)F
+    invoke-static {v6, v7, v3}, Lgm;->W1(FFF)F
 
     .line 1533
     .line 1534
@@ -5104,7 +5104,7 @@
     move-result v3
 
     .line 1536
-    iput v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->O0:F
+    iput v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->R0:F
 
     .line 1537
     .line 1538
@@ -5188,7 +5188,7 @@
     add-int/2addr v3, v5
 
     .line 1574
-    iget-boolean v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s0:Z
+    iget-boolean v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->v0:Z
 
     .line 1575
     .line 1576
@@ -5204,7 +5204,7 @@
     move-result v3
 
     .line 1582
-    invoke-static/range {v18 .. v18}, Lnl;->M(F)I
+    invoke-static/range {v18 .. v18}, Lgm;->M(F)I
 
     .line 1583
     .line 1584
@@ -5223,7 +5223,7 @@
 
     .line 1589
     :cond_3a
-    iget v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->M0:F
+    iget v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->P0:F
 
     .line 1590
     .line 1591
@@ -5260,7 +5260,7 @@
     move-result v3
 
     .line 1606
-    invoke-static/range {v18 .. v18}, Lnl;->M(F)I
+    invoke-static/range {v18 .. v18}, Lgm;->M(F)I
 
     .line 1607
     .line 1608
@@ -5283,7 +5283,7 @@
 
     .line 1616
     :goto_1b
-    iget v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->k1:I
+    iget v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->n1:I
 
     .line 1617
     .line 1618
@@ -5330,7 +5330,7 @@
 
     .line 1637
     .line 1638
-    iget v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->O0:F
+    iget v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->R0:F
 
     .line 1639
     .line 1640
@@ -5385,7 +5385,7 @@
     int-to-float v5, v7
 
     .line 1663
-    iget-object v6, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->g0:Landroid/graphics/Paint;
+    iget-object v6, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->j0:Landroid/graphics/Paint;
 
     .line 1664
     .line 1665
@@ -5406,7 +5406,7 @@
     .line 1672
     .line 1673
     :cond_3c
-    iget v1, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->O0:F
+    iget v1, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->R0:F
 
     .line 1674
     .line 1675
@@ -5418,11 +5418,11 @@
 
     .line 1678
     .line 1679
-    sget-object v2, Ld03;->j:Ld03;
+    sget-object v2, Lb03;->j:Lb03;
 
     .line 1680
     .line 1681
-    invoke-virtual {v2, v1}, Ld03;->getInterpolation(F)F
+    invoke-virtual {v2, v1}, Lb03;->getInterpolation(F)F
 
     .line 1682
     .line 1683
@@ -5430,7 +5430,7 @@
     move-result v1
 
     .line 1685
-    iget-boolean v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->N0:Z
+    iget-boolean v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->Q0:Z
 
     .line 1686
     .line 1687
@@ -5444,7 +5444,7 @@
     mul-float/2addr v2, v1
 
     .line 1691
-    iput v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->R0:F
+    iput v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->U0:F
 
     .line 1692
     .line 1693
@@ -5452,7 +5452,7 @@
 
     .line 1694
     :cond_3d
-    invoke-static/range {v18 .. v18}, Lnl;->M(F)I
+    invoke-static/range {v18 .. v18}, Lgm;->M(F)I
 
     .line 1695
     .line 1696
@@ -5483,7 +5483,7 @@
     int-to-float v3, v8
 
     .line 1707
-    iget v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->R0:F
+    iget v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->U0:F
 
     .line 1708
     .line 1709
@@ -5524,7 +5524,7 @@
     int-to-float v4, v4
 
     .line 1726
-    iget v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->R0:F
+    iget v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->U0:F
 
     .line 1727
     .line 1728
@@ -5560,7 +5560,7 @@
     int-to-float v5, v7
 
     .line 1742
-    iget-object v6, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->h0:Landroid/graphics/Paint;
+    iget-object v6, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->k0:Landroid/graphics/Paint;
 
     .line 1743
     .line 1744
@@ -5586,7 +5586,7 @@
     .line 1753
     :cond_3f
     :goto_1c
-    iget-boolean v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->A1:Z
+    iget-boolean v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->D1:Z
 
     .line 1754
     .line 1755
@@ -5615,7 +5615,7 @@
     .line 1766
     .line 1767
     .line 1768
-    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B1:Landroid/graphics/Paint;
+    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->E1:Landroid/graphics/Paint;
 
     .line 1769
     .line 1770
@@ -5637,7 +5637,7 @@
     .line 1778
     .line 1779
     .line 1780
-    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->D1:Landroid/graphics/Matrix;
+    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->G1:Landroid/graphics/Matrix;
 
     .line 1781
     .line 1782
@@ -5646,11 +5646,11 @@
     .line 1783
     .line 1784
     .line 1785
-    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->C1:Landroid/graphics/LinearGradient;
+    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->F1:Landroid/graphics/LinearGradient;
 
     .line 1786
     .line 1787
-    iget-object v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->D1:Landroid/graphics/Matrix;
+    iget-object v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->G1:Landroid/graphics/Matrix;
 
     .line 1788
     .line 1789
@@ -5667,7 +5667,7 @@
     move-result v2
 
     .line 1796
-    iget v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->E1:I
+    iget v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->H1:I
 
     .line 1797
     .line 1798
@@ -5699,7 +5699,7 @@
     int-to-float v5, v3
 
     .line 1810
-    iget-object v6, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B1:Landroid/graphics/Paint;
+    iget-object v6, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->E1:Landroid/graphics/Paint;
 
     .line 1811
     .line 1812
@@ -5711,7 +5711,7 @@
     .line 1814
     .line 1815
     .line 1816
-    iget-object v1, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->D1:Landroid/graphics/Matrix;
+    iget-object v1, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->G1:Landroid/graphics/Matrix;
 
     .line 1817
     .line 1818
@@ -5720,11 +5720,11 @@
     .line 1819
     .line 1820
     .line 1821
-    iget-object v1, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->D1:Landroid/graphics/Matrix;
+    iget-object v1, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->G1:Landroid/graphics/Matrix;
 
     .line 1822
     .line 1823
-    iget v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->E1:I
+    iget v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->H1:I
 
     .line 1824
     .line 1825
@@ -5744,7 +5744,7 @@
     .line 1831
     .line 1832
     .line 1833
-    iget-object v1, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->D1:Landroid/graphics/Matrix;
+    iget-object v1, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->G1:Landroid/graphics/Matrix;
 
     .line 1834
     .line 1835
@@ -5775,11 +5775,11 @@
     .line 1846
     .line 1847
     .line 1848
-    iget-object v1, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->C1:Landroid/graphics/LinearGradient;
+    iget-object v1, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->F1:Landroid/graphics/LinearGradient;
 
     .line 1849
     .line 1850
-    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->D1:Landroid/graphics/Matrix;
+    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->G1:Landroid/graphics/Matrix;
 
     .line 1851
     .line 1852
@@ -5829,7 +5829,7 @@
     sub-int/2addr v2, v3
 
     .line 1874
-    iget v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->E1:I
+    iget v3, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->H1:I
 
     .line 1875
     .line 1876
@@ -5850,7 +5850,7 @@
     int-to-float v4, v2
 
     .line 1883
-    iget-object v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B1:Landroid/graphics/Paint;
+    iget-object v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->E1:Landroid/graphics/Paint;
 
     .line 1884
     .line 1885
@@ -5899,7 +5899,7 @@
     move-exception p1
 
     .line 6
-    invoke-static {p1}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p1}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 7
     .line 8
@@ -5934,7 +5934,7 @@
     .line 7
     .line 8
     .line 9
-    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p0:Landroid/text/StaticLayout;
+    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s0:Landroid/text/StaticLayout;
 
     .line 10
     .line 11
@@ -5962,7 +5962,7 @@
 
     .line 22
     .line 23
-    iget-object p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p0:Landroid/text/StaticLayout;
+    iget-object p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s0:Landroid/text/StaticLayout;
 
     .line 24
     .line 25
@@ -5992,7 +5992,7 @@
     .line 36
     .line 37
     .line 38
-    iget-object p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p0:Landroid/text/StaticLayout;
+    iget-object p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s0:Landroid/text/StaticLayout;
 
     .line 39
     .line 40
@@ -6045,7 +6045,7 @@
     add-int/2addr p1, p2
 
     .line 15
-    iget-object p2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->u0:Lyo3;
+    iget-object p2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->x0:Lmq3;
 
     .line 16
     .line 17
@@ -6107,13 +6107,13 @@
     sub-int/2addr v3, v4
 
     .line 45
-    invoke-virtual {p2, v0, v1, v2, v3}, Lsn;->setBounds(IIII)V
+    invoke-virtual {p2, v0, v1, v2, v3}, Lno;->setBounds(IIII)V
 
     .line 46
     .line 47
     .line 48
     :cond_0
-    iget-object p2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->v0:Lyo3;
+    iget-object p2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->y0:Lmq3;
 
     .line 49
     .line 50
@@ -6175,13 +6175,13 @@
     sub-int/2addr v3, v4
 
     .line 78
-    invoke-virtual {p2, v0, v1, v2, v3}, Lsn;->setBounds(IIII)V
+    invoke-virtual {p2, v0, v1, v2, v3}, Lno;->setBounds(IIII)V
 
     .line 79
     .line 80
     .line 81
     :cond_1
-    iget-object p2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p0:Landroid/text/StaticLayout;
+    iget-object p2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s0:Landroid/text/StaticLayout;
 
     .line 82
     .line 83
@@ -6193,7 +6193,7 @@
 
     .line 86
     .line 87
-    iget-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->u0:Lyo3;
+    iget-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->x0:Lmq3;
 
     .line 88
     .line 89
@@ -6201,7 +6201,7 @@
 
     .line 90
     .line 91
-    iget v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->d1:I
+    iget v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->g1:I
 
     .line 92
     .line 93
@@ -6209,7 +6209,7 @@
 
     .line 94
     .line 95
-    iget-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->w0:Ljava/lang/CharSequence;
+    iget-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->z0:Ljava/lang/CharSequence;
 
     .line 96
     .line 97
@@ -6230,7 +6230,7 @@
     .line 104
     .line 105
     :cond_2
-    iget-boolean p2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->r0:Z
+    iget-boolean p2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->u0:Z
 
     .line 106
     .line 107
@@ -6290,7 +6290,7 @@
     sub-int/2addr v1, v2
 
     .line 133
-    iget-object v2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p0:Landroid/text/StaticLayout;
+    iget-object v2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s0:Landroid/text/StaticLayout;
 
     .line 134
     .line 135
@@ -6314,7 +6314,7 @@
     add-float/2addr v1, p2
 
     .line 143
-    iget-object p2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p0:Landroid/text/StaticLayout;
+    iget-object p2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s0:Landroid/text/StaticLayout;
 
     .line 144
     .line 145
@@ -6336,7 +6336,7 @@
 
     .line 152
     .line 153
-    invoke-static {p2}, Lnl;->M(F)I
+    invoke-static {p2}, Lgm;->M(F)I
 
     .line 154
     .line 155
@@ -6350,7 +6350,7 @@
     sub-float/2addr v1, p2
 
     .line 159
-    iput v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->M0:F
+    iput v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->P0:F
 
     .line 160
     .line 161
@@ -6366,7 +6366,7 @@
     move-result p2
 
     .line 166
-    iget-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p0:Landroid/text/StaticLayout;
+    iget-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s0:Landroid/text/StaticLayout;
 
     .line 167
     .line 168
@@ -6387,7 +6387,7 @@
     div-float/2addr p2, v0
 
     .line 175
-    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p0:Landroid/text/StaticLayout;
+    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s0:Landroid/text/StaticLayout;
 
     .line 176
     .line 177
@@ -6409,7 +6409,7 @@
 
     .line 184
     .line 185
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 186
     .line 187
@@ -6423,7 +6423,7 @@
     add-float/2addr p2, v0
 
     .line 191
-    iput p2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->M0:F
+    iput p2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->P0:F
 
     .line 192
     .line 193
@@ -6439,7 +6439,7 @@
     move-result p2
 
     .line 198
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 199
     .line 200
@@ -6453,12 +6453,12 @@
     int-to-float p2, p2
 
     .line 204
-    iput p2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->M0:F
+    iput p2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->P0:F
 
     .line 205
     .line 206
     :goto_0
-    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->d1:I
+    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->g1:I
 
     .line 207
     .line 208
@@ -6502,12 +6502,12 @@
     .locals 0
 
     .line 1
-    invoke-super {p0, p1, p2, p3, p4}, Lkp3;->onTextChanged(Ljava/lang/CharSequence;III)V
+    invoke-super {p0, p1, p2, p3, p4}, Lyq3;->onTextChanged(Ljava/lang/CharSequence;III)V
 
     .line 2
     .line 3
     .line 4
-    iget-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->T0:Z
+    iget-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->W0:Z
 
     .line 5
     .line 6
@@ -6515,7 +6515,7 @@
 
     .line 7
     .line 8
-    iget-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->U0:Z
+    iget-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->X0:Z
 
     .line 9
     .line 10
@@ -6562,7 +6562,7 @@
     float-to-int v0, v0
 
     .line 12
-    iput v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->k1:I
+    iput v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->n1:I
 
     .line 13
     .line 14
@@ -6582,7 +6582,7 @@
     .locals 8
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->x0:Ljava/lang/CharSequence;
+    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->A0:Ljava/lang/CharSequence;
 
     .line 2
     .line 3
@@ -6609,7 +6609,7 @@
 
     .line 12
     .line 13
-    iget-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->x0:Ljava/lang/CharSequence;
+    iget-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->A0:Ljava/lang/CharSequence;
 
     .line 14
     .line 15
@@ -6623,7 +6623,7 @@
     const/4 v7, 0x0
 
     .line 19
-    iget-object v2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->i0:Landroid/text/TextPaint;
+    iget-object v2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->l0:Landroid/text/TextPaint;
 
     .line 20
     .line 21
@@ -6654,11 +6654,11 @@
 
     .line 4
     .line 5
-    if-lt v0, v1, :cond_1
+    if-lt v0, v1, :cond_0
 
     .line 6
     .line 7
-    if-eqz p1, :cond_1
+    if-eqz p1, :cond_0
 
     .line 8
     .line 9
@@ -6670,7 +6670,7 @@
 
     .line 12
     .line 13
-    if-nez v0, :cond_1
+    if-nez v0, :cond_0
 
     .line 14
     .line 15
@@ -6702,7 +6702,7 @@
     move-result v0
 
     .line 29
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_0
 
     .line 30
     .line 31
@@ -6722,11 +6722,11 @@
     move-result-object v1
 
     .line 39
-    if-ne v0, v1, :cond_1
+    if-ne v0, v1, :cond_0
 
     .line 40
     .line 41
-    invoke-static {}, Lte2;->c()Lte2;
+    invoke-static {}, Lwe2;->d()Lwe2;
 
     .line 42
     .line 43
@@ -6734,67 +6734,29 @@
     move-result-object p0
 
     .line 45
-    invoke-virtual {p0, p1}, Lte2;->g(Ljava/lang/Runnable;)V
-
-    .line 46
-    .line 47
-    .line 48
     const/4 p2, 0x2
 
+    .line 46
+    invoke-virtual {p0, p2, p1}, Lwe2;->c(ILjava/lang/Runnable;)V
+
+    .line 47
+    .line 48
     .line 49
-    invoke-virtual {p0, p2}, Lte2;->d(I)Lse2;
-
-    .line 50
-    .line 51
-    .line 52
-    move-result-object p0
-
-    .line 53
-    iget-object p2, p0, Lse2;->d:Lv59;
-
-    .line 54
-    .line 55
-    if-nez p2, :cond_0
-
-    .line 56
-    .line 57
-    new-instance p2, Lv59;
-
-    .line 58
-    .line 59
-    const/4 p3, 0x0
-
-    .line 60
-    invoke-direct {p2, p3, p3}, Lv59;-><init>(IZ)V
-
-    .line 61
-    .line 62
-    .line 63
-    iput-object p2, p0, Lse2;->d:Lv59;
-
-    .line 64
-    .line 65
-    :cond_0
-    invoke-virtual {p2, p1}, Lv59;->add(Ljava/lang/Object;)Z
-
-    .line 66
-    .line 67
-    .line 68
     const/4 p0, 0x1
 
-    .line 69
+    .line 50
     return p0
 
-    .line 70
-    :cond_1
+    .line 51
+    :cond_0
     invoke-super {p0, p1, p2, p3}, Landroid/widget/EditText;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    .line 71
-    .line 72
-    .line 73
+    .line 52
+    .line 53
+    .line 54
     move-result p0
 
-    .line 74
+    .line 55
     return p0
 .end method
 
@@ -6820,7 +6782,7 @@
     .line 9
     .line 10
     :try_start_0
-    sget-object v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->M1:Ljava/lang/reflect/Method;
+    sget-object v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->P1:Ljava/lang/reflect/Method;
 
     .line 11
     .line 12
@@ -6828,7 +6790,7 @@
 
     .line 13
     .line 14
-    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->b0:Ljava/lang/Object;
+    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->e0:Ljava/lang/Object;
 
     .line 15
     .line 16
@@ -6836,7 +6798,7 @@
 
     .line 17
     .line 18
-    sget-object v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->F1:Ljava/lang/reflect/Field;
+    sget-object v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->I1:Ljava/lang/reflect/Field;
 
     .line 19
     .line 20
@@ -6848,7 +6810,7 @@
     move-result-object v0
 
     .line 24
-    iput-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->b0:Ljava/lang/Object;
+    iput-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->e0:Ljava/lang/Object;
 
     .line 25
     .line 26
@@ -6857,7 +6819,7 @@
 
     .line 27
     .line 28
-    sget-object p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->M1:Ljava/lang/reflect/Method;
+    sget-object p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->P1:Ljava/lang/reflect/Method;
 
     .line 29
     .line 30
@@ -6880,7 +6842,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->n1:Lfy;
+    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->q1:Lyy;
 
     .line 2
     .line 3
@@ -6904,7 +6866,7 @@
 
     .line 12
     :cond_0
-    new-instance v0, Lfy;
+    new-instance v0, Lyy;
 
     .line 13
     .line 14
@@ -6924,12 +6886,12 @@
     move-result v1
 
     .line 22
-    invoke-direct {v0, p0, v1}, Lfy;-><init>(Landroid/view/View;F)V
+    invoke-direct {v0, p0, v1}, Lyy;-><init>(Landroid/view/View;F)V
 
     .line 23
     .line 24
     .line 25
-    iput-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->n1:Lfy;
+    iput-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->q1:Lyy;
 
     .line 26
     .line 27
@@ -6937,7 +6899,7 @@
     const/4 p0, 0x1
 
     .line 28
-    invoke-virtual {v0, p1, p0}, Lfy;->i(Ljava/lang/CharSequence;Z)V
+    invoke-virtual {v0, p1, p0}, Lyy;->i(Ljava/lang/CharSequence;Z)V
 
     .line 29
     .line 30
@@ -6969,7 +6931,7 @@
 
     .line 10
     .line 11
-    invoke-static {}, Lte2;->c()Lte2;
+    invoke-static {}, Lwe2;->d()Lwe2;
 
     .line 12
     .line 13
@@ -6977,7 +6939,7 @@
     move-result-object v0
 
     .line 15
-    invoke-virtual {v0, p1}, Lte2;->g(Ljava/lang/Runnable;)V
+    invoke-virtual {v0, p1}, Lwe2;->h(Ljava/lang/Runnable;)V
 
     .line 16
     .line 17
@@ -6998,7 +6960,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->g1:Ljava/util/ArrayList;
+    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->j1:Ljava/util/ArrayList;
 
     .line 2
     .line 3
@@ -7007,7 +6969,7 @@
     .line 4
     .line 5
     .line 6
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->h1:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->k1:Z
 
     .line 7
     .line 8
@@ -7051,11 +7013,11 @@
     .locals 1
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->K0:I
+    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->N0:I
 
     .line 2
     .line 3
-    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->h0:Landroid/graphics/Paint;
+    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->k0:Landroid/graphics/Paint;
 
     .line 4
     .line 5
@@ -7076,7 +7038,7 @@
     .locals 0
 
     .line 1
-    iput-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->D0:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->G0:Z
 
     .line 2
     .line 3
@@ -7088,11 +7050,11 @@
     return-void
 .end method
 
-.method public setBlurredBackgroundDrawableViewFactory(Lpi0;)V
+.method public setBlurredBackgroundDrawableViewFactory(Lpj0;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->t1:Lpi0;
+    iput-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->w1:Lpj0;
 
     .line 2
     .line 3
@@ -7103,11 +7065,11 @@
     .locals 1
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->i1:I
+    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->l1:I
 
     .line 2
     .line 3
-    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->f1:Lzo3;
+    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->i1:Lnq3;
 
     .line 4
     .line 5
@@ -7129,7 +7091,7 @@
     .line 13
     .line 14
     :cond_0
-    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->c0:Landroid/graphics/drawable/GradientDrawable;
+    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->f0:Landroid/graphics/drawable/GradientDrawable;
 
     .line 15
     .line 16
@@ -7155,7 +7117,7 @@
     .locals 0
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->j0:I
+    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->m0:I
 
     .line 2
     .line 3
@@ -7166,7 +7128,7 @@
     .locals 0
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->F0:F
+    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->I0:F
 
     .line 2
     .line 3
@@ -7177,7 +7139,7 @@
     .locals 9
 
     .line 1
-    iput-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->A1:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->D1:Z
 
     .line 2
     .line 3
@@ -7189,7 +7151,7 @@
 
     .line 6
     .line 7
-    invoke-static {p1}, Lnl;->M(F)I
+    invoke-static {p1}, Lgm;->M(F)I
 
     .line 8
     .line 9
@@ -7197,7 +7159,7 @@
     move-result p1
 
     .line 11
-    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->E1:I
+    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->H1:I
 
     .line 12
     .line 13
@@ -7213,7 +7175,7 @@
     .line 17
     .line 18
     .line 19
-    iput-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B1:Landroid/graphics/Paint;
+    iput-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->E1:Landroid/graphics/Paint;
 
     .line 20
     .line 21
@@ -7221,7 +7183,7 @@
 
     .line 22
     .line 23
-    iget p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->E1:I
+    iget p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->H1:I
 
     .line 24
     .line 25
@@ -7274,11 +7236,11 @@
     .line 46
     .line 47
     .line 48
-    iput-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->C1:Landroid/graphics/LinearGradient;
+    iput-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->F1:Landroid/graphics/LinearGradient;
 
     .line 49
     .line 50
-    iget-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B1:Landroid/graphics/Paint;
+    iget-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->E1:Landroid/graphics/Paint;
 
     .line 51
     .line 52
@@ -7296,7 +7258,7 @@
     .line 58
     .line 59
     .line 60
-    iput-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->D1:Landroid/graphics/Matrix;
+    iput-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->G1:Landroid/graphics/Matrix;
 
     .line 61
     .line 62
@@ -7315,11 +7277,11 @@
     .locals 1
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->L0:I
+    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->O0:I
 
     .line 2
     .line 3
-    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->i0:Landroid/text/TextPaint;
+    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->l0:Landroid/text/TextPaint;
 
     .line 4
     .line 5
@@ -7340,7 +7302,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->x0:Ljava/lang/CharSequence;
+    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->A0:Ljava/lang/CharSequence;
 
     .line 2
     .line 3
@@ -7360,7 +7322,7 @@
 
     .line 10
     :cond_0
-    iput-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->x0:Ljava/lang/CharSequence;
+    iput-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->A0:Ljava/lang/CharSequence;
 
     .line 11
     .line 12
@@ -7376,7 +7338,7 @@
     .locals 0
 
     .line 1
-    iput-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->E0:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->H0:Z
 
     .line 2
     .line 3
@@ -7404,7 +7366,7 @@
 
     .line 6
     .line 7
-    invoke-static {}, Lxxe;->b()Z
+    invoke-static {}, Lpoh;->b()Z
 
     .line 8
     .line 9
@@ -7416,7 +7378,7 @@
 
     .line 12
     .line 13
-    iget v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->y1:I
+    iget v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B1:I
 
     .line 14
     .line 15
@@ -7424,7 +7386,7 @@
 
     .line 16
     .line 17
-    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->y1:I
+    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B1:I
 
     .line 18
     .line 19
@@ -7441,11 +7403,11 @@
     .line 24
     .line 25
     .line 26
-    iput-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->x1:Landroid/graphics/PorterDuffColorFilter;
+    iput-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->A1:Landroid/graphics/PorterDuffColorFilter;
 
     .line 27
     .line 28
-    iget-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->u1:Landroid/graphics/drawable/Drawable;
+    iget-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->x1:Landroid/graphics/drawable/Drawable;
 
     .line 29
     .line 30
@@ -7457,7 +7419,7 @@
     .line 32
     .line 33
     .line 34
-    iget-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->v1:Landroid/graphics/drawable/Drawable;
+    iget-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->y1:Landroid/graphics/drawable/Drawable;
 
     .line 35
     .line 36
@@ -7466,7 +7428,7 @@
     .line 37
     .line 38
     .line 39
-    iget-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->w1:Landroid/graphics/drawable/Drawable;
+    iget-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->z1:Landroid/graphics/drawable/Drawable;
 
     .line 40
     .line 41
@@ -7483,7 +7445,7 @@
     .locals 0
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->X0:F
+    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->a1:F
 
     .line 2
     .line 3
@@ -7499,7 +7461,7 @@
     .locals 0
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->z0:I
+    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->C0:I
 
     .line 2
     .line 3
@@ -7515,11 +7477,11 @@
     .locals 1
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->y0:I
+    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B0:I
 
     .line 2
     .line 3
-    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->u0:Lyo3;
+    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->x0:Lmq3;
 
     .line 4
     .line 5
@@ -7527,13 +7489,13 @@
 
     .line 6
     .line 7
-    invoke-virtual {v0, p1}, Lsn;->u(I)V
+    invoke-virtual {v0, p1}, Lno;->u(I)V
 
     .line 8
     .line 9
     .line 10
     :cond_0
-    iget-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->v0:Lyo3;
+    iget-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->y0:Lmq3;
 
     .line 11
     .line 12
@@ -7541,11 +7503,11 @@
 
     .line 13
     .line 14
-    iget v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->y0:I
+    iget v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B0:I
 
     .line 15
     .line 16
-    invoke-virtual {p1, v0}, Lsn;->u(I)V
+    invoke-virtual {p1, v0}, Lno;->u(I)V
 
     .line 17
     .line 18
@@ -7563,7 +7525,7 @@
     .locals 1
 
     .line 1
-    iget v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->e0:F
+    iget v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->h0:F
 
     .line 2
     .line 3
@@ -7582,7 +7544,7 @@
 
     .line 9
     :cond_0
-    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->e0:F
+    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->h0:F
 
     .line 10
     .line 11
@@ -7621,7 +7583,7 @@
     .locals 0
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->J0:I
+    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->M0:I
 
     .line 2
     .line 3
@@ -7642,7 +7604,7 @@
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->n0:F
+    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->q0:F
 
     .line 5
     .line 6
@@ -7653,7 +7615,7 @@
     .locals 0
 
     .line 1
-    iput-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->S0:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->V0:Z
 
     .line 2
     .line 3
@@ -7664,7 +7626,7 @@
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->z1:Ljava/lang/Runnable;
+    iput-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->C1:Ljava/lang/Runnable;
 
     .line 2
     .line 3
@@ -7686,7 +7648,7 @@
     move-exception p0
 
     .line 11
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     return-void
 .end method
@@ -7710,7 +7672,7 @@
     move-exception p0
 
     .line 6
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 7
     .line 8
@@ -7722,7 +7684,7 @@
     .locals 0
 
     .line 1
-    iput-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->G0:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->J0:Z
 
     .line 2
     .line 3
@@ -7733,12 +7695,12 @@
     .locals 0
 
     .line 1
-    invoke-super {p0, p1, p2}, Lkp3;->setText(Ljava/lang/CharSequence;Landroid/widget/TextView$BufferType;)V
+    invoke-super {p0, p1, p2}, Lyq3;->setText(Ljava/lang/CharSequence;Landroid/widget/TextView$BufferType;)V
 
     .line 2
     .line 3
     .line 4
-    iget-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->S0:Z
+    iget-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->V0:Z
 
     .line 5
     .line 6
@@ -7750,7 +7712,7 @@
     const/4 p1, 0x0
 
     .line 10
-    iput-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->S0:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->V0:Z
 
     .line 11
     .line 12
@@ -7772,7 +7734,7 @@
     move-result-object p1
 
     .line 6
-    iput-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->w1:Landroid/graphics/drawable/Drawable;
+    iput-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->z1:Landroid/graphics/drawable/Drawable;
 
     .line 7
     .line 8
@@ -7799,7 +7761,7 @@
     move-result-object p1
 
     .line 6
-    iput-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->u1:Landroid/graphics/drawable/Drawable;
+    iput-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->x1:Landroid/graphics/drawable/Drawable;
 
     .line 7
     .line 8
@@ -7826,7 +7788,7 @@
     move-result-object p1
 
     .line 6
-    iput-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->v1:Landroid/graphics/drawable/Drawable;
+    iput-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->y1:Landroid/graphics/drawable/Drawable;
 
     .line 7
     .line 8
@@ -7842,7 +7804,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->u0:Lyo3;
+    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->x0:Lmq3;
 
     .line 2
     .line 3
@@ -7850,7 +7812,7 @@
 
     .line 4
     .line 5
-    invoke-static {p2}, Lnl;->M(F)I
+    invoke-static {p2}, Lgm;->M(F)I
 
     .line 6
     .line 7
@@ -7861,13 +7823,13 @@
     int-to-float v1, v1
 
     .line 10
-    invoke-virtual {v0, v1}, Lsn;->w(F)V
+    invoke-virtual {v0, v1}, Lno;->w(F)V
 
     .line 11
     .line 12
     .line 13
     :cond_0
-    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->v0:Lyo3;
+    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->y0:Lmq3;
 
     .line 14
     .line 15
@@ -7875,7 +7837,7 @@
 
     .line 16
     .line 17
-    invoke-static {p2}, Lnl;->M(F)I
+    invoke-static {p2}, Lgm;->M(F)I
 
     .line 18
     .line 19
@@ -7886,7 +7848,7 @@
     int-to-float v1, v1
 
     .line 22
-    invoke-virtual {v0, v1}, Lsn;->w(F)V
+    invoke-virtual {v0, v1}, Lno;->w(F)V
 
     .line 23
     .line 24
@@ -7904,7 +7866,7 @@
     .locals 1
 
     .line 1
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->T0:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->W0:Z
 
     .line 2
     .line 3
@@ -7912,11 +7874,11 @@
 
     .line 4
     .line 5
-    iput-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->T0:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->W0:Z
 
     .line 6
     .line 7
-    iget-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->W0:Landroid/animation/AnimatorSet;
+    iget-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->Z0:Landroid/animation/AnimatorSet;
 
     .line 8
     .line 9
@@ -7932,7 +7894,7 @@
     const/4 p1, 0x0
 
     .line 15
-    iput-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->W0:Landroid/animation/AnimatorSet;
+    iput-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->Z0:Landroid/animation/AnimatorSet;
 
     .line 16
     .line 17
@@ -7944,7 +7906,7 @@
     .locals 1
 
     .line 1
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->U0:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->X0:Z
 
     .line 2
     .line 3
@@ -7956,7 +7918,7 @@
 
     .line 6
     :cond_0
-    iput-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->U0:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->X0:Z
 
     .line 7
     .line 8
@@ -7975,7 +7937,7 @@
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->b1:Landroid/view/View;
+    iput-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->e1:Landroid/view/View;
 
     .line 2
     .line 3
@@ -7986,7 +7948,7 @@
     .locals 7
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->b1:Landroid/view/View;
+    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->e1:Landroid/view/View;
 
     .line 2
     .line 3
@@ -7994,7 +7956,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->c1:Landroid/view/View;
+    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->f1:Landroid/view/View;
 
     .line 6
     .line 7
@@ -8014,7 +7976,7 @@
 
     .line 14
     :cond_0
-    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->Z0:Log4;
+    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->c1:Lhi4;
 
     .line 15
     .line 16
@@ -8022,7 +7984,7 @@
 
     .line 17
     .line 18
-    invoke-virtual {v0}, Log4;->finish()V
+    invoke-virtual {v0}, Lhi4;->finish()V
 
     .line 19
     .line 20
@@ -8033,7 +7995,7 @@
     .line 22
     .line 23
     .line 24
-    new-instance v1, Lai4;
+    new-instance v1, Lsj4;
 
     .line 25
     .line 26
@@ -8045,7 +8007,7 @@
     move-result-object v2
 
     .line 30
-    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->b1:Landroid/view/View;
+    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->e1:Landroid/view/View;
 
     .line 31
     .line 32
@@ -8061,7 +8023,7 @@
 
     .line 36
     :cond_2
-    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->c1:Landroid/view/View;
+    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->f1:Landroid/view/View;
 
     .line 37
     .line 38
@@ -8077,7 +8039,7 @@
     move-result v4
 
     .line 43
-    invoke-virtual {p0}, Lorg/telegram/ui/Components/EditTextBoldCursor;->getResourcesProvider()Lckb;
+    invoke-virtual {p0}, Lorg/telegram/ui/Components/EditTextBoldCursor;->getResourcesProvider()Ls7e;
 
     .line 44
     .line 45
@@ -8085,44 +8047,44 @@
     move-result-object v5
 
     .line 47
-    iget-object v6, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->t1:Lpi0;
+    iget-object v6, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->w1:Lpj0;
 
     .line 48
     .line 49
-    invoke-direct/range {v1 .. v6}, Lai4;-><init>(Landroid/content/Context;Landroid/view/View;ILckb;Lpi0;)V
+    invoke-direct/range {v1 .. v6}, Lsj4;-><init>(Landroid/content/Context;Landroid/view/View;ILs7e;Lpj0;)V
 
     .line 50
     .line 51
     .line 52
-    iput-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->Y0:Lai4;
+    iput-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->b1:Lsj4;
 
     .line 53
     .line 54
-    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->z1:Ljava/lang/Runnable;
+    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->C1:Ljava/lang/Runnable;
 
     .line 55
     .line 56
-    iput-object v0, v1, Lai4;->j:Ljava/lang/Runnable;
+    iput-object v0, v1, Lsj4;->j:Ljava/lang/Runnable;
 
     .line 57
     .line 58
-    new-instance v0, Lkd0;
+    new-instance v0, Lfe0;
 
     .line 59
     .line 60
     const/4 v2, 0x2
 
     .line 61
-    invoke-direct {v0, p0, v2}, Lkd0;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, v2}, Lfe0;-><init>(Ljava/lang/Object;B)V
 
     .line 62
     .line 63
     .line 64
-    iput-object v0, v1, Lai4;->k:Lkd0;
+    iput-object v0, v1, Lsj4;->k:Lfe0;
 
     .line 65
     .line 66
-    new-instance v0, Log4;
+    new-instance v0, Lhi4;
 
     .line 67
     .line 68
@@ -8134,45 +8096,45 @@
     move-result-object v1
 
     .line 72
-    new-instance v2, Lap3;
+    new-instance v2, Loq3;
 
     .line 73
     .line 74
-    invoke-direct {v2, p0, p1}, Lap3;-><init>(Lorg/telegram/ui/Components/EditTextBoldCursor;Landroid/view/ActionMode$Callback;)V
+    invoke-direct {v2, p0, p1}, Loq3;-><init>(Lorg/telegram/ui/Components/EditTextBoldCursor;Landroid/view/ActionMode$Callback;)V
 
     .line 75
     .line 76
     .line 77
-    iget-object v3, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->Y0:Lai4;
+    iget-object v3, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->b1:Lsj4;
 
     .line 78
     .line 79
-    invoke-direct {v0, v1, v2, p0, v3}, Log4;-><init>(Landroid/content/Context;Landroid/view/ActionMode$Callback2;Landroid/view/View;Lai4;)V
+    invoke-direct {v0, v1, v2, p0, v3}, Lhi4;-><init>(Landroid/content/Context;Landroid/view/ActionMode$Callback2;Landroid/view/View;Lsj4;)V
 
     .line 80
     .line 81
     .line 82
-    iput-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->Z0:Log4;
+    iput-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->c1:Lhi4;
 
     .line 83
     .line 84
-    new-instance v1, Lkd;
+    new-instance v1, Lac;
 
     .line 85
     .line 86
-    const/4 v2, 0x4
+    const/4 v2, 0x7
 
     .line 87
-    invoke-direct {v1, p0, v2}, Lkd;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v1, p0, v2}, Lac;-><init>(Ljava/lang/Object;B)V
 
     .line 88
     .line 89
     .line 90
-    iput-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->a1:Lkd;
+    iput-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->d1:Lac;
 
     .line 91
     .line 92
-    iget-object v1, v0, Log4;->c:Landroid/view/Menu;
+    iget-object v1, v0, Lhi4;->c:Landroid/view/Menu;
 
     .line 93
     .line 94
@@ -8181,11 +8143,11 @@
     .line 95
     .line 96
     .line 97
-    iget-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->Z0:Log4;
+    iget-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->c1:Lhi4;
 
     .line 98
     .line 99
-    iget-object v0, p1, Log4;->c:Landroid/view/Menu;
+    iget-object v0, p1, Lhi4;->c:Landroid/view/Menu;
 
     .line 100
     .line 101
@@ -8194,11 +8156,11 @@
     .line 102
     .line 103
     .line 104
-    iget-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->Z0:Log4;
+    iget-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->c1:Lhi4;
 
     .line 105
     .line 106
-    invoke-virtual {p1}, Log4;->invalidate()V
+    invoke-virtual {p1}, Lhi4;->invalidate()V
 
     .line 107
     .line 108
@@ -8211,7 +8173,7 @@
     move-result-object p1
 
     .line 113
-    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->a1:Lkd;
+    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->d1:Lac;
 
     .line 114
     .line 115
@@ -8225,7 +8187,7 @@
     .line 119
     .line 120
     .line 121
-    iget-object p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->Z0:Log4;
+    iget-object p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->c1:Lhi4;
 
     .line 122
     .line 123
@@ -8236,11 +8198,11 @@
     .locals 1
 
     .line 124
-    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->b1:Landroid/view/View;
+    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->e1:Landroid/view/View;
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->c1:Landroid/view/View;
+    iget-object v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->f1:Landroid/view/View;
 
     if-nez v0, :cond_0
 
@@ -8272,7 +8234,7 @@
 
     .line 4
     .line 5
-    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->u0:Lyo3;
+    iget-object v2, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->x0:Lmq3;
 
     .line 6
     .line 7
@@ -8283,14 +8245,14 @@
 
     .line 9
     .line 10
-    sget-boolean v0, Ls76;->a0:Z
+    sget-boolean v0, Lx96;->a0:Z
 
     .line 11
     .line 12
     xor-int/2addr v0, v3
 
     .line 13
-    invoke-virtual {v2, v1, v0, v3}, Lsn;->t(Ljava/lang/CharSequence;ZZ)V
+    invoke-virtual {v2, v1, v0, v3}, Lno;->t(Ljava/lang/CharSequence;ZZ)V
 
     .line 14
     .line 15
@@ -8338,7 +8300,7 @@
     .line 32
     .line 33
     :goto_0
-    iget-object v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->d0:Lqab;
+    iget-object v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->g0:Lbbb;
 
     .line 34
     .line 35
@@ -8350,16 +8312,16 @@
 
     .line 38
     .line 39
-    new-instance v4, Lqab;
+    new-instance v4, Lbbb;
 
     .line 40
     .line 41
-    invoke-direct {v4, v0}, Lqab;-><init>(Lorg/telegram/ui/Components/EditTextBoldCursor;)V
+    invoke-direct {v4, v0}, Lbbb;-><init>(Lorg/telegram/ui/Components/EditTextBoldCursor;)V
 
     .line 42
     .line 43
     .line 44
-    iput-object v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->d0:Lqab;
+    iput-object v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->g0:Lbbb;
 
     .line 45
     .line 46
@@ -8367,11 +8329,11 @@
     move-object v1, v4
 
     .line 47
-    iget-object v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p0:Landroid/text/StaticLayout;
+    iget-object v4, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s0:Landroid/text/StaticLayout;
 
     .line 48
     .line 49
-    iget-object v12, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->w0:Ljava/lang/CharSequence;
+    iget-object v12, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->z0:Ljava/lang/CharSequence;
 
     .line 50
     .line 51
@@ -8391,7 +8353,7 @@
 
     .line 58
     .line 59
-    iget-object v4, v1, Lqab;->j:Landroid/animation/ValueAnimator;
+    iget-object v4, v1, Lbbb;->j:Landroid/animation/ValueAnimator;
 
     .line 60
     .line 61
@@ -8613,7 +8575,7 @@
 
     .line 167
     .line 168
-    invoke-static {v13}, Lnl;->M(F)I
+    invoke-static {v13}, Lgm;->M(F)I
 
     .line 169
     .line 170
@@ -8654,7 +8616,7 @@
 
     .line 188
     .line 189
-    iput-object v4, v1, Lqab;->b:Landroid/text/StaticLayout;
+    iput-object v4, v1, Lbbb;->b:Landroid/text/StaticLayout;
 
     .line 190
     .line 191
@@ -8662,7 +8624,7 @@
 
     .line 192
     .line 193
-    invoke-static {v13}, Lnl;->M(F)I
+    invoke-static {v13}, Lgm;->M(F)I
 
     .line 194
     .line 195
@@ -8683,15 +8645,15 @@
 
     .line 203
     .line 204
-    iput-object v4, v1, Lqab;->d:Landroid/text/StaticLayout;
+    iput-object v4, v1, Lbbb;->d:Landroid/text/StaticLayout;
 
     .line 205
     .line 206
-    iput-boolean v3, v1, Lqab;->e:Z
+    iput-boolean v3, v1, Lbbb;->e:Z
 
     .line 207
     .line 208
-    iput-boolean v7, v1, Lqab;->f:Z
+    iput-boolean v7, v1, Lbbb;->f:Z
 
     .line 209
     .line 210
@@ -8718,15 +8680,15 @@
 
     .line 219
     :goto_2
-    iput v3, v1, Lqab;->h:F
+    iput v3, v1, Lbbb;->h:F
 
     .line 220
     .line 221
-    iput-object v14, v1, Lqab;->c:Landroid/text/StaticLayout;
+    iput-object v14, v1, Lbbb;->c:Landroid/text/StaticLayout;
 
     .line 222
     .line 223
-    iput-boolean v2, v1, Lqab;->g:Z
+    iput-boolean v2, v1, Lbbb;->g:Z
 
     .line 224
     .line 225
@@ -8738,7 +8700,7 @@
 
     .line 227
     .line 228
-    invoke-static {v13}, Lnl;->M(F)I
+    invoke-static {v13}, Lgm;->M(F)I
 
     .line 229
     .line 230
@@ -8769,7 +8731,7 @@
     .line 241
     .line 242
     .line 243
-    iput-object v4, v1, Lqab;->b:Landroid/text/StaticLayout;
+    iput-object v4, v1, Lbbb;->b:Landroid/text/StaticLayout;
 
     .line 244
     .line 245
@@ -8777,7 +8739,7 @@
 
     .line 246
     .line 247
-    invoke-static {v13}, Lnl;->M(F)I
+    invoke-static {v13}, Lgm;->M(F)I
 
     .line 248
     .line 249
@@ -8810,28 +8772,28 @@
     .line 260
     .line 261
     .line 262
-    iput-object v6, v1, Lqab;->c:Landroid/text/StaticLayout;
+    iput-object v6, v1, Lbbb;->c:Landroid/text/StaticLayout;
 
     .line 263
     .line 264
-    iput-object v14, v1, Lqab;->d:Landroid/text/StaticLayout;
+    iput-object v14, v1, Lbbb;->d:Landroid/text/StaticLayout;
 
     .line 265
     .line 266
-    iput-boolean v3, v1, Lqab;->e:Z
+    iput-boolean v3, v1, Lbbb;->e:Z
 
     .line 267
     .line 268
-    iput-boolean v3, v1, Lqab;->g:Z
+    iput-boolean v3, v1, Lbbb;->g:Z
 
     .line 269
     .line 270
-    iput v15, v1, Lqab;->h:F
+    iput v15, v1, Lbbb;->h:F
 
     .line 271
     .line 272
     :goto_3
-    iput v15, v1, Lqab;->i:F
+    iput v15, v1, Lbbb;->i:F
 
     .line 273
     .line 274
@@ -8855,40 +8817,40 @@
     move-result-object v2
 
     .line 284
-    iput-object v2, v1, Lqab;->j:Landroid/animation/ValueAnimator;
+    iput-object v2, v1, Lbbb;->j:Landroid/animation/ValueAnimator;
 
     .line 285
     .line 286
-    new-instance v3, Lp1a;
+    new-instance v3, Lh5b;
 
     .line 287
     .line 288
-    const/16 v4, 0x1c
+    const/4 v4, 0x4
 
     .line 289
-    .line 290
-    invoke-direct {v3, v1, v4}, Lp1a;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v3, v1, v4}, Lh5b;-><init>(Ljava/lang/Object;B)V
 
+    .line 290
     .line 291
     .line 292
-    .line 293
     invoke-virtual {v2, v3}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
+    .line 293
     .line 294
     .line 295
+    iget-object v2, v1, Lbbb;->j:Landroid/animation/ValueAnimator;
+
     .line 296
-    iget-object v2, v1, Lqab;->j:Landroid/animation/ValueAnimator;
-
     .line 297
+    new-instance v3, Lfma;
+
     .line 298
-    new-instance v3, Lm1b;
-
     .line 299
-    .line 300
-    const/4 v4, 0x5
+    const/16 v4, 0xc
 
+    .line 300
     .line 301
-    invoke-direct {v3, v1, v4}, Lm1b;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v3, v1, v4}, Lfma;-><init>(Ljava/lang/Object;B)V
 
     .line 302
     .line 303
@@ -8898,7 +8860,7 @@
     .line 305
     .line 306
     .line 307
-    iget-object v2, v1, Lqab;->j:Landroid/animation/ValueAnimator;
+    iget-object v2, v1, Lbbb;->j:Landroid/animation/ValueAnimator;
 
     .line 308
     .line 309
@@ -8911,11 +8873,11 @@
     .line 312
     .line 313
     .line 314
-    iget-object v2, v1, Lqab;->j:Landroid/animation/ValueAnimator;
+    iget-object v2, v1, Lbbb;->j:Landroid/animation/ValueAnimator;
 
     .line 315
     .line 316
-    sget-object v3, Ld03;->f:Ld03;
+    sget-object v3, Lb03;->f:Lb03;
 
     .line 317
     .line 318
@@ -8924,7 +8886,7 @@
     .line 319
     .line 320
     .line 321
-    iget-object v1, v1, Lqab;->j:Landroid/animation/ValueAnimator;
+    iget-object v1, v1, Lbbb;->j:Landroid/animation/ValueAnimator;
 
     .line 322
     .line 323
@@ -8941,7 +8903,7 @@
 
     .line 328
     .line 329
-    iget-object v1, v4, Lqab;->j:Landroid/animation/ValueAnimator;
+    iget-object v1, v4, Lbbb;->j:Landroid/animation/ValueAnimator;
 
     .line 330
     .line 331
@@ -8955,13 +8917,13 @@
     .line 335
     .line 336
     :cond_b
-    iput-boolean v2, v4, Lqab;->e:Z
+    iput-boolean v2, v4, Lbbb;->e:Z
 
     .line 337
     .line 338
     :cond_c
     :goto_4
-    iput-object v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->w0:Ljava/lang/CharSequence;
+    iput-object v5, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->z0:Ljava/lang/CharSequence;
 
     .line 339
     .line 340
@@ -9004,7 +8966,7 @@
     move-result-object v5
 
     .line 359
-    iget-object v1, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p0:Landroid/text/StaticLayout;
+    iget-object v1, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s0:Landroid/text/StaticLayout;
 
     .line 360
     .line 361
@@ -9061,7 +9023,7 @@
 
     .line 383
     .line 384
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 385
     .line 386
@@ -9098,7 +9060,7 @@
 
     .line 402
     .line 403
-    iput-object v1, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p0:Landroid/text/StaticLayout;
+    iput-object v1, v0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s0:Landroid/text/StaticLayout;
 
     .line 404
     .line 405
@@ -9121,7 +9083,7 @@
     .locals 2
 
     .line 1
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->A0:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->D0:Z
 
     .line 2
     .line 3
@@ -9141,11 +9103,11 @@
     move-result-wide v0
 
     .line 10
-    iput-wide v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->C0:J
+    iput-wide v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->F0:J
 
     .line 11
     .line 12
-    iput-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->A0:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->D0:Z
 
     .line 13
     .line 14
@@ -9169,7 +9131,7 @@
 
     .line 22
     :goto_0
-    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->B0:F
+    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->E0:F
 
     .line 23
     .line 24
@@ -9189,7 +9151,7 @@
     const/4 v0, 0x1
 
     .line 2
-    iput-boolean v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->I0:Z
+    iput-boolean v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->L0:Z
 
     .line 3
     .line 4
@@ -9209,7 +9171,7 @@
     move-result-object v0
 
     .line 12
-    const v1, 0x7f0807c9
+    const v1, 0x7f0807d0
 
     .line 13
     .line 14
@@ -9222,7 +9184,7 @@
     move-result-object v0
 
     .line 19
-    iget-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->j1:Landroid/graphics/Rect;
+    iget-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->m1:Landroid/graphics/Rect;
 
     .line 20
     .line 21
@@ -9252,15 +9214,15 @@
     .line 33
     .line 34
     .line 35
-    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->J0:I
+    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->M0:I
 
     .line 36
     .line 37
-    iput p2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->K0:I
+    iput p2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->N0:I
 
     .line 38
     .line 39
-    iget-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->h0:Landroid/graphics/Paint;
+    iget-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->k0:Landroid/graphics/Paint;
 
     .line 40
     .line 41
@@ -9269,11 +9231,11 @@
     .line 42
     .line 43
     .line 44
-    iput p3, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->L0:I
+    iput p3, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->O0:I
 
     .line 45
     .line 46
-    iget-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->i0:Landroid/text/TextPaint;
+    iget-object p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->l0:Landroid/text/TextPaint;
 
     .line 47
     .line 48
@@ -9294,7 +9256,7 @@
     .locals 7
 
     .line 1
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->h1:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->k1:Z
 
     .line 2
     .line 3
@@ -9302,14 +9264,14 @@
 
     .line 4
     .line 5
-    iput-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->h1:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->k1:Z
 
     .line 6
     .line 7
     const/4 v0, 0x0
 
     .line 8
-    iget-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->g1:Ljava/util/ArrayList;
+    iget-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->j1:Ljava/util/ArrayList;
 
     .line 9
     .line 10
@@ -9566,7 +9528,7 @@
     move-result p0
 
     .line 45
-    const-class v3, Lwy8;
+    const-class v3, Lj09;
 
     .line 46
     .line 47
@@ -9578,7 +9540,7 @@
     move-result-object p0
 
     .line 51
-    check-cast p0, [Lwy8;
+    check-cast p0, [Lj09;
 
     .line 52
     .line 53
@@ -9611,7 +9573,7 @@
     .locals 7
 
     .line 1
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->o1:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->r1:Z
 
     .line 2
     .line 3
@@ -9623,7 +9585,7 @@
 
     .line 6
     .line 7
-    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p1:F
+    iput p1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s1:F
 
     .line 8
     .line 9
@@ -9639,7 +9601,7 @@
     move-result-wide v0
 
     .line 14
-    iget v2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p1:F
+    iget v2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s1:F
 
     .line 15
     .line 16
@@ -9662,7 +9624,7 @@
     int-to-float v2, v2
 
     .line 25
-    iput v2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p1:F
+    iput v2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s1:F
 
     .line 26
     .line 27
@@ -9673,7 +9635,7 @@
     int-to-float v2, v2
 
     .line 30
-    iput v2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->q1:F
+    iput v2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->t1:F
 
     .line 31
     .line 32
@@ -9681,7 +9643,7 @@
 
     .line 33
     :cond_1
-    iget-wide v2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->r1:J
+    iget-wide v2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->u1:J
 
     .line 34
     .line 35
@@ -9735,7 +9697,7 @@
     sub-float/2addr v3, v2
 
     .line 57
-    iget v2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p1:F
+    iget v2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s1:F
 
     .line 58
     .line 59
@@ -9746,7 +9708,7 @@
     int-to-float v4, v4
 
     .line 62
-    invoke-static {v4, v2, v3, v2}, Lxf4;->z(FFFF)F
+    invoke-static {v4, v2, v3, v2}, Lhb4;->A(FFFF)F
 
     .line 63
     .line 64
@@ -9754,11 +9716,11 @@
     move-result v2
 
     .line 66
-    iput v2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p1:F
+    iput v2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s1:F
 
     .line 67
     .line 68
-    iget v5, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->q1:F
+    iget v5, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->t1:F
 
     .line 69
     .line 70
@@ -9769,7 +9731,7 @@
     int-to-float v6, v6
 
     .line 73
-    invoke-static {v6, v5, v3, v5}, Lxf4;->z(FFFF)F
+    invoke-static {v6, v5, v3, v5}, Lhb4;->A(FFFF)F
 
     .line 74
     .line 75
@@ -9777,7 +9739,7 @@
     move-result v3
 
     .line 77
-    iput v3, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->q1:F
+    iput v3, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->t1:F
 
     .line 78
     .line 79
@@ -9811,7 +9773,7 @@
     int-to-float v2, v2
 
     .line 93
-    iget v4, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->q1:F
+    iget v4, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->t1:F
 
     .line 94
     .line 95
@@ -9841,7 +9803,7 @@
     int-to-float v2, v2
 
     .line 107
-    iput v2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p1:F
+    iput v2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s1:F
 
     .line 108
     .line 109
@@ -9852,7 +9814,7 @@
     int-to-float v2, v2
 
     .line 112
-    iput v2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->q1:F
+    iput v2, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->t1:F
 
     .line 113
     .line 114
@@ -9866,11 +9828,11 @@
     .line 117
     .line 118
     :goto_0
-    iput-wide v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->r1:J
+    iput-wide v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->u1:J
 
     .line 119
     .line 120
-    iget v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->p1:F
+    iget v0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s1:F
 
     .line 121
     .line 122
@@ -9884,7 +9846,7 @@
     sub-float/2addr v0, v1
 
     .line 126
-    iget p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->q1:F
+    iget p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->t1:F
 
     .line 127
     .line 128
@@ -9918,7 +9880,7 @@
     move-result-object v0
 
     .line 5
-    iget-boolean v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->E0:Z
+    iget-boolean v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->H0:Z
 
     .line 6
     .line 7
@@ -10006,7 +9968,7 @@
     move-result v1
 
     .line 47
-    iget-object v4, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s1:Landroid/graphics/Rect;
+    iget-object v4, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->v1:Landroid/graphics/Rect;
 
     .line 48
     .line 49
@@ -10023,12 +9985,12 @@
     .line 54
     .line 55
     .line 56
-    iput-object v4, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s1:Landroid/graphics/Rect;
+    iput-object v4, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->v1:Landroid/graphics/Rect;
 
     .line 57
     .line 58
     :cond_1
-    iget-object v5, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->c0:Landroid/graphics/drawable/GradientDrawable;
+    iget-object v5, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->f0:Landroid/graphics/drawable/GradientDrawable;
 
     .line 59
     .line 60
@@ -10129,7 +10091,7 @@
     add-int/2addr v8, v6
 
     .line 105
-    iget-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s1:Landroid/graphics/Rect;
+    iget-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->v1:Landroid/graphics/Rect;
 
     .line 106
     .line 107
@@ -10216,7 +10178,7 @@
     float-to-int v1, v1
 
     .line 144
-    iget-object v4, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s1:Landroid/graphics/Rect;
+    iget-object v4, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->v1:Landroid/graphics/Rect;
 
     .line 145
     .line 146
@@ -10232,7 +10194,7 @@
 
     .line 151
     :cond_5
-    iget-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s1:Landroid/graphics/Rect;
+    iget-object v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->v1:Landroid/graphics/Rect;
 
     .line 152
     .line 153
@@ -10245,11 +10207,11 @@
     .line 156
     .line 157
     :goto_2
-    iget v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->F0:F
+    iget v1, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->I0:F
 
     .line 158
     .line 159
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 160
     .line 161
@@ -10257,7 +10219,7 @@
     move-result v1
 
     .line 163
-    iget-object p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->s1:Landroid/graphics/Rect;
+    iget-object p0, p0, Lorg/telegram/ui/Components/EditTextBoldCursor;->v1:Landroid/graphics/Rect;
 
     .line 164
     .line 165

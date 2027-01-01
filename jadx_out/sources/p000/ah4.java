@@ -1,67 +1,45 @@
 package p000;
 
-import android.widget.ImageView;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class ah4 implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ah4 extends C1100no {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f1879a;
+    /* renamed from: e0 */
+    public final /* synthetic */ byte f1602e0;
 
-    /* renamed from: b */
-    public final /* synthetic */ lh4 f1880b;
+    /* renamed from: f0 */
+    public final /* synthetic */ Object f1603f0;
 
-    public /* synthetic */ ah4(lh4 lh4Var, byte b) {
-        this.f1879a = b;
-        this.f1880b = lh4Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public ah4(Runnable runnable) {
+        super(false, true, true, true, false);
+        this.f1602e0 = (byte) 1;
+        this.f1603f0 = runnable;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f1879a;
-        Object[] objArr = 0;
-        byte b2 = 1;
-        lh4 lh4Var = this.f1880b;
+    @Override // android.graphics.drawable.Drawable
+    public final void invalidateSelf() {
+        byte b = this.f1602e0;
+        Object obj = this.f1603f0;
         switch (b) {
             case 0:
-                ImageView imageView = lh4Var.f39423n;
-                if (imageView != null) {
-                    imageView.setVisibility(8);
-                    lh4Var.f39423n.setImageDrawable(null);
-                    break;
-                }
+                ((View) obj).invalidate();
                 break;
             case 1:
-                ImageView imageView2 = lh4Var.f39423n;
-                if (imageView2 != null) {
-                    imageView2.setVisibility(8);
-                    lh4Var.f39423n.setImageDrawable(null);
-                    break;
-                }
-                break;
-            case 2:
-                if (lh4Var.m14892b() && lh4Var.m14893c()) {
-                    float f = lh4Var.f39406S[0];
-                    if (lh4Var.f39411b.mo6430v(f >= ((float) lh4Var.f39388A) * 0.5f, f, lh4Var.f39397J) && !lh4Var.f39433x) {
-                        lh4Var.f39433x = true;
-                        lh4Var.m14902q(true);
-                        if (!lh4Var.f39435z) {
-                            lh4Var.f39435z = true;
-                            AbstractC1097nl.m16744f3(lh4Var.f39409V, 1500L);
-                            break;
-                        }
-                    }
-                }
-                break;
-            case 3:
-                AbstractC1097nl.m16739e3(new ah4(lh4Var, objArr == true ? 1 : 0));
+                ((Runnable) obj).run();
                 break;
             default:
-                lh4Var.getClass();
-                AbstractC1097nl.m16739e3(new ah4(lh4Var, b2));
+                ((sla) obj).invalidate();
                 break;
         }
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ ah4(View view, byte b) {
+        super(false, false, false, true, true);
+        this.f1602e0 = b;
+        this.f1603f0 = view;
     }
 }

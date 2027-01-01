@@ -1,105 +1,175 @@
-.class public final synthetic Lbp9;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lorg/telegram/tgnet/RequestDelegate;
+.class public final Lbp9;
+.super Ltba;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Lkp9;
+.field public final synthetic T2:Lgp9;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lkp9;B)V
-    .locals 0
+.method public constructor <init>(Lgp9;Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+    .locals 9
 
     .line 1
-    iput-byte p2, p0, Lbp9;->a:B
+    iput-object p1, p0, Lbp9;->T2:Lgp9;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lbp9;->b:Lkp9;
+    const/4 v2, 0x0
 
     .line 4
+    const/4 v4, 0x0
+
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v5, 0x0
 
     .line 6
+    const/4 v7, 0x0
+
     .line 7
+    const/4 v8, 0x1
+
     .line 8
+    move-object v0, p0
+
+    .line 9
+    move-object v1, p2
+
+    .line 10
+    move-object v3, p3
+
+    .line 11
+    move-object v6, p4
+
+    .line 12
+    invoke-direct/range {v0 .. v8}, Ltba;-><init>(Landroid/content/Context;Ljava/util/ArrayList;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;Ljava/lang/String;Z)V
+
+    .line 13
+    .line 14
+    .line 15
     return-void
 .end method
 
 
 # virtual methods
-.method public final run(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
-    .locals 2
+.method public final H0(Ljg6;ILorg/telegram/tgnet/TLRPC$TL_forumTopic;Z)V
+    .locals 8
 
     .line 1
-    iget-byte v0, p0, Lbp9;->a:B
+    if-nez p4, :cond_0
 
     .line 2
     .line 3
-    iget-object p0, p0, Lbp9;->b:Lkp9;
+    return-void
 
     .line 4
-    .line 5
-    packed-switch v0, :pswitch_data_0
+    :cond_0
+    invoke-virtual {p1}, Ljg6;->m()I
 
+    .line 5
     .line 6
     .line 7
+    move-result p3
+
     .line 8
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-object p0, p0, Lbp9;->T2:Lgp9;
 
     .line 9
     .line 10
-    .line 11
-    new-instance v0, Lcp9;
+    iget-object v0, p0, Lgp9;->M:Lorg/telegram/ui/Components/UndoView;
 
+    .line 11
     .line 12
+    const/4 p0, 0x1
+
     .line 13
-    const/4 v1, 0x0
+    if-ne p3, p0, :cond_1
 
     .line 14
-    invoke-direct {v0, p0, p2, p1, v1}, Lcp9;-><init>(Lkp9;Lorg/telegram/tgnet/TLRPC$TL_error;Lorg/telegram/tgnet/TLObject;B)V
-
     .line 15
-    .line 16
-    .line 17
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    const/4 p0, 0x0
 
+    .line 16
+    invoke-virtual {p1, p0}, Ljg6;->n(I)Ljava/lang/Object;
+
+    .line 17
     .line 18
     .line 19
+    move-result-object p0
+
     .line 20
-    return-void
+    check-cast p0, Lpmb;
 
     .line 21
-    :pswitch_0
-    new-instance v0, Lcp9;
-
     .line 22
-    .line 23
-    const/4 v1, 0x1
+    iget-wide p0, p0, Lpmb;->id:J
 
+    .line 23
     .line 24
-    invoke-direct {v0, p0, p2, p1, v1}, Lcp9;-><init>(Lkp9;Lorg/telegram/tgnet/TLRPC$TL_error;Lorg/telegram/tgnet/TLObject;B)V
+    const/16 p3, 0x29
 
     .line 25
     .line 26
-    .line 27
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
+    .line 27
     .line 28
     .line 29
+    move-result-object p2
+
     .line 30
-    return-void
+    invoke-virtual {v0, p0, p1, p2, p3}, Lorg/telegram/ui/Components/UndoView;->m(JLjava/lang/Object;I)V
 
     .line 31
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 32
+    .line 33
+    return-void
+
+    .line 34
+    :cond_1
+    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object v4
+
+    .line 38
+    invoke-virtual {p1}, Ljg6;->m()I
+
+    .line 39
+    .line 40
+    .line 41
+    move-result p0
+
+    .line 42
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 43
+    .line 44
+    .line 45
+    move-result-object v5
+
+    .line 46
+    const/4 v6, 0x0
+
+    .line 47
+    const/4 v7, 0x0
+
+    .line 48
+    const-wide/16 v1, 0x0
+
+    .line 49
+    .line 50
+    const/16 v3, 0x29
+
+    .line 51
+    .line 52
+    invoke-virtual/range {v0 .. v7}, Lorg/telegram/ui/Components/UndoView;->k(JILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Runnable;Ljava/lang/Runnable;)V
+
+    .line 53
+    .line 54
+    .line 55
+    return-void
 .end method

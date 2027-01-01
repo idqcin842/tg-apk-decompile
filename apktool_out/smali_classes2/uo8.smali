@@ -1,397 +1,266 @@
-.class public final Luo8;
+.class public final synthetic Luo8;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lckb;
+.implements Lyc7;
+.implements Lpr2;
 
 
 # instance fields
 .field public final synthetic a:Lorg/telegram/ui/ProfileActivity;
 
+.field public final synthetic b:Lioc;
+
 
 # direct methods
-.method public constructor <init>(Lorg/telegram/ui/ProfileActivity;)V
+.method public synthetic constructor <init>(Lorg/telegram/ui/ProfileActivity;Lioc;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Luo8;->a:Lorg/telegram/ui/ProfileActivity;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Luo8;->a:Lorg/telegram/ui/ProfileActivity;
+    iput-object p2, p0, Luo8;->b:Lioc;
 
+    .line 4
     .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 6
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final b()Z
-    .locals 0
+.method public final b()V
+    .locals 1
 
     .line 1
-    iget-object p0, p0, Luo8;->a:Lorg/telegram/ui/ProfileActivity;
+    sget-object v0, Lorg/telegram/ui/ProfileActivity;->o7:Landroid/graphics/RectF;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lorg/telegram/ui/ProfileActivity;->A0:Lckb;
+    iget-object v0, p0, Luo8;->a:Lorg/telegram/ui/ProfileActivity;
 
     .line 4
     .line 5
-    if-eqz p0, :cond_0
+    iget-object p0, p0, Luo8;->b:Lioc;
 
     .line 6
     .line 7
-    invoke-interface {p0}, Lckb;->b()Z
-
-    .line 8
-    .line 9
-    .line 10
-    move-result p0
-
-    .line 11
-    return p0
-
-    .line 12
-    :cond_0
-    sget-object p0, Lgkb;->I:Lfkb;
-
-    .line 13
-    .line 14
-    invoke-virtual {p0}, Lfkb;->o()Z
-
-    .line 15
-    .line 16
-    .line 17
-    move-result p0
-
-    .line 18
-    return p0
-.end method
-
-.method public final c(FFII)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Luo8;->a:Lorg/telegram/ui/ProfileActivity;
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lorg/telegram/ui/ProfileActivity;->A0:Lckb;
-
-    .line 4
-    .line 5
-    if-eqz p0, :cond_0
-
-    .line 6
-    .line 7
-    invoke-interface {p0, p1, p2, p3, p4}, Lckb;->c(FFII)V
+    invoke-virtual {v0, p0}, Lorg/telegram/ui/ProfileActivity;->d3(Lioc;)V
 
     .line 8
     .line 9
     .line 10
     return-void
-
-    .line 11
-    :cond_0
-    invoke-static {p1, p2, p3, p4}, Lgkb;->q(FFII)V
-
-    .line 12
-    .line 13
-    .line 14
-    return-void
 .end method
 
-.method public final d()Landroid/graphics/ColorFilter;
-    .locals 0
+.method public final j(Z)V
+    .locals 7
 
     .line 1
-    iget-object p0, p0, Luo8;->a:Lorg/telegram/ui/ProfileActivity;
+    sget-object v0, Lorg/telegram/ui/ProfileActivity;->o7:Landroid/graphics/RectF;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lorg/telegram/ui/ProfileActivity;->A0:Lckb;
+    iget-object v0, p0, Luo8;->a:Lorg/telegram/ui/ProfileActivity;
 
     .line 4
     .line 5
-    if-eqz p0, :cond_0
+    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getParentLayout()Lrj5;
 
     .line 6
     .line 7
-    invoke-interface {p0}, Lckb;->d()Landroid/graphics/ColorFilter;
-
     .line 8
-    .line 9
-    .line 10
-    move-result-object p0
-
-    .line 11
-    return-object p0
-
-    .line 12
-    :cond_0
-    sget-object p0, Lgkb;->v3:Landroid/graphics/PorterDuffColorFilter;
-
-    .line 13
-    .line 14
-    return-object p0
-.end method
-
-.method public final e(Ljava/lang/String;)Landroid/graphics/Paint;
-    .locals 3
-
-    .line 1
-    iget-object p0, p0, Luo8;->a:Lorg/telegram/ui/ProfileActivity;
-
-    .line 2
-    .line 3
-    iget-object v0, p0, Lorg/telegram/ui/ProfileActivity;->N5:Landroid/graphics/Paint;
-
-    .line 4
-    .line 5
-    iget v1, p0, Lorg/telegram/ui/ProfileActivity;->K5:F
-
-    .line 6
-    .line 7
-    const/4 v2, 0x0
-
-    .line 8
-    cmpl-float v1, v1, v2
+    move-result-object v1
 
     .line 9
+    const/4 v2, 0x2
+
     .line 10
-    if-lez v1, :cond_0
+    if-eqz v1, :cond_1
 
     .line 11
     .line 12
-    const-string v1, "paintDivider"
+    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getParentLayout()Lrj5;
 
     .line 13
     .line 14
-    invoke-virtual {v1, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
     .line 15
+    move-result-object v1
+
     .line 16
+    invoke-interface {v1}, Lrj5;->getFragmentStack()Ljava/util/List;
+
     .line 17
-    move-result v1
-
     .line 18
-    if-eqz v1, :cond_0
-
     .line 19
+    move-result-object v1
+
     .line 20
-    sget p1, Lgkb;->d7:I
+    if-eqz v1, :cond_0
 
     .line 21
     .line 22
-    invoke-virtual {p0, p1}, Lorg/telegram/ui/ProfileActivity;->i2(I)I
+    invoke-interface {v1}, Ljava/util/List;->size()I
 
     .line 23
     .line 24
     .line 25
-    move-result p0
+    move-result v3
 
     .line 26
-    invoke-virtual {v0, p0}, Landroid/graphics/Paint;->setColor(I)V
+    if-lt v3, v2, :cond_0
 
     .line 27
     .line 28
+    invoke-static {v2, v1}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
+
     .line 29
-    return-object v0
-
     .line 30
-    :cond_0
-    iget-object p0, p0, Lorg/telegram/ui/ProfileActivity;->A0:Lckb;
-
     .line 31
+    move-result-object v3
+
     .line 32
-    if-eqz p0, :cond_1
+    check-cast v3, Lorg/telegram/ui/ActionBar/e;
 
     .line 33
     .line 34
-    invoke-interface {p0, p1}, Lckb;->e(Ljava/lang/String;)Landroid/graphics/Paint;
+    goto :goto_0
 
     .line 35
-    .line 36
-    .line 37
-    move-result-object p0
+    :cond_0
+    const/4 v3, 0x0
 
+    .line 36
+    :goto_0
+    instance-of v3, v3, Lpr1;
+
+    .line 37
     .line 38
-    return-object p0
+    if-eqz v3, :cond_1
 
     .line 39
-    :cond_1
-    invoke-static {p1}, Lgkb;->U0(Ljava/lang/String;)Landroid/graphics/Paint;
-
     .line 40
+    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getParentLayout()Lrj5;
+
     .line 41
     .line 42
-    move-result-object p0
-
     .line 43
-    return-object p0
-.end method
+    move-result-object v3
 
-.method public final f()Z
-    .locals 0
+    .line 44
+    invoke-interface {v1}, Ljava/util/List;->size()I
 
-    .line 1
-    sget-boolean p0, Lgba;->C0:Z
+    .line 45
+    .line 46
+    .line 47
+    move-result v1
 
-    .line 2
-    .line 3
-    return p0
-.end method
+    .line 48
+    sub-int/2addr v1, v2
 
-.method public final g(I)I
-    .locals 0
+    .line 49
+    check-cast v3, Lorg/telegram/ui/ActionBar/ActionBarLayout;
 
-    .line 1
-    invoke-virtual {p0, p1}, Luo8;->j(I)I
+    .line 50
+    .line 51
+    invoke-virtual {v3, v1}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Z(I)V
 
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
+    .line 52
+    .line 53
+    .line 54
+    :cond_1
+    const/4 v1, 0x1
 
-    .line 5
-    return p0
-.end method
+    .line 55
+    iput-boolean v1, v0, Lorg/telegram/ui/ProfileActivity;->Q1:Z
 
-.method public final getDrawable(Ljava/lang/String;)Landroid/graphics/drawable/Drawable;
-    .locals 0
+    .line 56
+    .line 57
+    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->finishFragment()V
 
-    .line 1
-    iget-object p0, p0, Luo8;->a:Lorg/telegram/ui/ProfileActivity;
+    .line 58
+    .line 59
+    .line 60
+    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getNotificationCenter()Lxm7;
 
-    .line 2
-    .line 3
-    iget-object p0, p0, Lorg/telegram/ui/ProfileActivity;->A0:Lckb;
+    .line 61
+    .line 62
+    .line 63
+    move-result-object v3
 
-    .line 4
-    .line 5
-    if-eqz p0, :cond_0
+    .line 64
+    iget-wide v4, v0, Lorg/telegram/ui/ProfileActivity;->l1:J
 
-    .line 6
-    .line 7
-    invoke-interface {p0, p1}, Lckb;->getDrawable(Ljava/lang/String;)Landroid/graphics/drawable/Drawable;
+    .line 65
+    .line 66
+    invoke-static {v4, v5}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
-    .line 8
-    .line 9
-    .line 10
-    move-result-object p0
+    .line 67
+    .line 68
+    .line 69
+    move-result-object v4
 
-    .line 11
-    return-object p0
+    .line 70
+    iget-object v0, v0, Lorg/telegram/ui/ProfileActivity;->I2:Lkjb;
 
-    .line 12
-    :cond_0
-    const/4 p0, 0x0
+    .line 71
+    .line 72
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
-    .line 13
-    return-object p0
-.end method
+    .line 73
+    .line 74
+    .line 75
+    move-result-object p1
 
-.method public final h()Z
-    .locals 0
+    .line 76
+    const/4 v5, 0x4
 
-    .line 1
-    iget-object p0, p0, Luo8;->a:Lorg/telegram/ui/ProfileActivity;
+    .line 77
+    new-array v5, v5, [Ljava/lang/Object;
 
-    .line 2
-    .line 3
-    iget-object p0, p0, Lorg/telegram/ui/ProfileActivity;->A0:Lckb;
+    .line 78
+    .line 79
+    const/4 v6, 0x0
 
-    .line 4
-    .line 5
-    if-eqz p0, :cond_0
+    .line 80
+    aput-object v4, v5, v6
 
-    .line 6
-    .line 7
-    invoke-interface {p0}, Lckb;->h()Z
+    .line 81
+    .line 82
+    iget-object p0, p0, Luo8;->b:Lioc;
 
-    .line 8
-    .line 9
-    .line 10
-    move-result p0
+    .line 83
+    .line 84
+    aput-object p0, v5, v1
 
-    .line 11
-    if-eqz p0, :cond_0
+    .line 85
+    .line 86
+    aput-object v0, v5, v2
 
-    .line 12
-    .line 13
-    const/4 p0, 0x1
+    .line 87
+    .line 88
+    const/4 p0, 0x3
 
-    .line 14
-    return p0
+    .line 89
+    aput-object p1, v5, p0
 
-    .line 15
-    :cond_0
-    const/4 p0, 0x0
+    .line 90
+    .line 91
+    sget p0, Lxm7;->K2:I
 
-    .line 16
-    return p0
-.end method
+    .line 92
+    .line 93
+    invoke-virtual {v3, p0, v5}, Lxm7;->k(I[Ljava/lang/Object;)V
 
-.method public final i()Lckb;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Luo8;->a:Lorg/telegram/ui/ProfileActivity;
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lorg/telegram/ui/ProfileActivity;->A0:Lckb;
-
-    .line 4
-    .line 5
-    return-object p0
-.end method
-
-.method public final j(I)I
-    .locals 1
-
-    .line 1
-    sget-object v0, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Luo8;->a:Lorg/telegram/ui/ProfileActivity;
-
-    .line 4
-    .line 5
-    invoke-virtual {p0, p1}, Lorg/telegram/ui/ProfileActivity;->i2(I)I
-
-    .line 6
-    .line 7
-    .line 8
-    move-result p0
-
-    .line 9
-    return p0
-.end method
-
-.method public final k(II)V
-    .locals 0
-
-    .line 1
+    .line 94
+    .line 95
+    .line 96
     return-void
-.end method
-
-.method public final l(I)I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Luo8;->j(I)I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
 .end method

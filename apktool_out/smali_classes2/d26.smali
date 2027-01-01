@@ -1,19 +1,19 @@
 .class public final synthetic Ld26;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lorg/telegram/ui/ProfileActivity;
+.field public final synthetic b:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lorg/telegram/ui/ProfileActivity;B)V
+.method public synthetic constructor <init>(Ljava/lang/Object;B)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Ld26;->b:Lorg/telegram/ui/ProfileActivity;
+    iput-object p1, p0, Ld26;->b:Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -35,932 +35,1420 @@
 
 
 # virtual methods
-.method public final run()V
-    .locals 17
+.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
+    .locals 5
 
     .line 1
-    move-object/from16 v0, p0
+    iget-byte v0, p0, Ld26;->a:B
 
     .line 2
     .line 3
-    iget-byte v1, v0, Ld26;->a:B
+    const/high16 v1, 0x3f000000    # 0.5f
 
     .line 4
     .line 5
-    const-wide/16 v2, 0xc8
+    const/high16 v2, 0x437f0000    # 255.0f
 
     .line 6
     .line 7
-    const/4 v4, 0x3
+    const/4 v3, 0x0
 
     .line 8
-    const-string v5, "user_id"
+    const/high16 v4, 0x3f800000    # 1.0f
 
     .line 9
     .line 10
-    const/4 v6, 0x0
+    iget-object p0, p0, Ld26;->b:Ljava/lang/Object;
 
     .line 11
-    const/16 v7, 0xe
-
     .line 12
+    packed-switch v0, :pswitch_data_0
+
     .line 13
-    const/4 v8, 0x1
-
     .line 14
-    const/4 v9, 0x0
-
     .line 15
-    iget-object v0, v0, Ld26;->b:Lorg/telegram/ui/ProfileActivity;
+    check-cast p0, Lap8;
 
     .line 16
     .line 17
-    packed-switch v1, :pswitch_data_0
+    iget-object p0, p0, Lap8;->o2:Lorg/telegram/ui/ProfileActivity;
 
     .line 18
     .line 19
+    sget-object p1, Lorg/telegram/ui/ProfileActivity;->o7:Landroid/graphics/RectF;
+
     .line 20
-    iget-object v1, v0, Lorg/telegram/ui/ProfileActivity;->O:Lin8;
-
     .line 21
-    .line 22
-    if-eqz v1, :cond_0
+    invoke-virtual {p0}, Lorg/telegram/ui/ProfileActivity;->g4()V
 
+    .line 22
     .line 23
     .line 24
-    invoke-virtual {v1, v7}, Lnfa;->j1(I)V
+    return-void
 
     .line 25
+    :pswitch_0
+    check-cast p0, Lu5f;
+
     .line 26
     .line 27
-    invoke-virtual {v0, v9}, Lorg/telegram/ui/ProfileActivity;->u3(Z)V
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
     .line 28
     .line 29
     .line 30
-    :cond_0
-    return-void
+    move-result-object p1
 
     .line 31
-    :pswitch_0
-    sget-object v1, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
+    check-cast p1, Ljava/lang/Float;
 
     .line 32
     .line 33
-    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getSendMessagesHelper()Lh5a;
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
 
     .line 34
     .line 35
     .line 36
-    move-result-object v1
+    move-result p1
 
     .line 37
-    iget-wide v3, v0, Lorg/telegram/ui/ProfileActivity;->e1:J
+    iput p1, p0, Lpn8;->I:F
 
     .line 38
     .line 39
-    const/4 v15, 0x0
+    sget-object p1, Lgm;->q:Landroid/graphics/Point;
 
     .line 40
-    const/16 v16, 0x0
-
     .line 41
+    iget p1, p1, Landroid/graphics/Point;->x:I
+
     .line 42
-    const-string v2, "/start"
-
     .line 43
-    .line 44
-    const/4 v5, 0x0
+    const/high16 v0, 0x42100000    # 36.0f
 
+    .line 44
     .line 45
-    const/4 v6, 0x0
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 46
-    const/4 v7, 0x0
-
     .line 47
-    const/4 v8, 0x0
-
     .line 48
-    const/4 v9, 0x0
+    move-result v0
 
     .line 49
-    const/4 v10, 0x0
+    sub-int/2addr p1, v0
 
     .line 50
-    const/4 v11, 0x0
+    const/high16 v0, 0x42500000    # 52.0f
 
     .line 51
-    const/4 v12, 0x1
-
     .line 52
-    const/4 v13, 0x0
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 53
-    const/4 v14, 0x0
-
     .line 54
-    invoke-static/range {v2 .. v16}, Lf5a;->b(Ljava/lang/String;JLw07;Lw07;Lorg/telegram/tgnet/TLRPC$WebPage;ZLjava/util/ArrayList;Lorg/telegram/tgnet/TLRPC$ReplyMarkup;Ljava/util/HashMap;ZIILs07;Z)Lf5a;
-
     .line 55
+    move-result v1
+
     .line 56
+    sub-int/2addr p1, v1
+
     .line 57
-    move-result-object v0
+    iget-object v1, p0, Lpn8;->c:Lnn8;
 
     .line 58
-    invoke-virtual {v1, v0}, Lh5a;->q0(Lf5a;)V
-
     .line 59
+    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
     .line 60
     .line 61
-    return-void
-
     .line 62
-    :pswitch_1
-    sget-object v1, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
+    move-result-object v2
 
     .line 63
-    .line 64
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-static {v0}, Lgm;->M(F)I
 
+    .line 64
     .line 65
     .line 66
+    move-result v0
+
     .line 67
-    new-instance v1, Lvb1;
+    int-to-float p1, p1
 
     .line 68
-    .line 69
-    invoke-direct {v1, v6}, Lvb1;-><init>(Landroid/os/Bundle;)V
+    iget p0, p0, Lpn8;->I:F
 
+    .line 69
     .line 70
+    mul-float/2addr p1, p0
+
     .line 71
+    float-to-int p0, p1
+
     .line 72
-    invoke-virtual {v0, v1}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
+    add-int/2addr v0, p0
 
     .line 73
+    iput v0, v2, Landroid/view/ViewGroup$LayoutParams;->width:I
+
     .line 74
     .line 75
-    return-void
+    invoke-virtual {v1}, Landroid/view/View;->requestLayout()V
 
     .line 76
-    :pswitch_2
-    sget-object v1, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
-
     .line 77
     .line 78
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    return-void
 
     .line 79
+    :pswitch_1
+    check-cast p0, Ltl8;
+
     .line 80
     .line 81
-    new-instance v1, Landroid/os/Bundle;
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
     .line 82
     .line 83
-    invoke-direct {v1}, Landroid/os/Bundle;-><init>()V
-
     .line 84
+    move-result-object p1
+
     .line 85
+    check-cast p1, Ljava/lang/Float;
+
     .line 86
-    const-string v2, "chat_id"
-
     .line 87
-    .line 88
-    iget-wide v3, v0, Lorg/telegram/ui/ProfileActivity;->f1:J
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
 
+    .line 88
     .line 89
     .line 90
-    invoke-virtual {v1, v2, v3, v4}, Landroid/os/BaseBundle;->putLong(Ljava/lang/String;J)V
+    move-result p1
 
     .line 91
+    iput p1, p0, Ltl8;->w:F
+
     .line 92
     .line 93
-    iget-wide v2, v0, Lorg/telegram/ui/ProfileActivity;->e1:J
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
     .line 94
     .line 95
-    invoke-virtual {v1, v5, v2, v3}, Landroid/os/BaseBundle;->putLong(Ljava/lang/String;J)V
-
     .line 96
+    return-void
+
     .line 97
+    :pswitch_2
+    check-cast p0, Lul8;
+
     .line 98
-    new-instance v2, Lex8;
-
     .line 99
-    .line 100
-    invoke-direct {v2, v1}, Lex8;-><init>(Landroid/os/Bundle;)V
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 100
     .line 101
     .line 102
-    .line 103
-    invoke-virtual {v0, v2}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
+    .line 103
     .line 104
     .line 105
+    move-result-object p1
+
     .line 106
-    return-void
+    check-cast p1, Ljava/lang/Float;
 
     .line 107
-    :pswitch_3
-    sget-object v1, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
-
     .line 108
-    .line 109
-    invoke-virtual {v0}, Lorg/telegram/ui/ProfileActivity;->Q2()V
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
 
+    .line 109
     .line 110
     .line 111
+    move-result p1
+
     .line 112
-    return-void
+    iput p1, p0, Lul8;->n:F
 
     .line 113
-    :pswitch_4
-    sget-object v1, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
-
     .line 114
-    .line 115
-    invoke-virtual {v0, v9, v9}, Lorg/telegram/ui/ProfileActivity;->j4(ZZ)V
+    invoke-virtual {p0}, Lul8;->e()V
 
+    .line 115
     .line 116
     .line 117
-    .line 118
     return-void
+
+    .line 118
+    :pswitch_3
+    check-cast p0, Lak8;
 
     .line 119
-    :pswitch_5
-    sget-object v1, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
-
     .line 120
-    .line 121
-    invoke-virtual {v0}, Lorg/telegram/ui/ProfileActivity;->E1()V
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
+    .line 121
     .line 122
     .line 123
+    move-result-object p1
+
     .line 124
-    return-void
+    check-cast p1, Ljava/lang/Float;
 
     .line 125
-    :pswitch_6
-    sget-object v1, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
-
     .line 126
-    .line 127
-    iget-object v1, v0, Lorg/telegram/ui/ProfileActivity;->a:Lkn8;
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
 
+    .line 127
     .line 128
     .line 129
-    invoke-virtual {v1}, Landroidx/recyclerview/widget/RecyclerView;->e0()Z
+    move-result p1
 
     .line 130
+    iput p1, p0, Lak8;->U:F
+
     .line 131
     .line 132
-    move-result v1
+    iget-object p1, p0, Lak8;->n:Lyj8;
 
     .line 133
-    if-nez v1, :cond_1
-
     .line 134
-    .line 135
-    iget-object v0, v0, Lorg/telegram/ui/ProfileActivity;->d:Lip8;
+    invoke-virtual {p1}, Landroid/view/View;->invalidate()V
 
+    .line 135
     .line 136
     .line 137
-    if-eqz v0, :cond_1
+    iget-object p0, p0, Lak8;->r:Lyj8;
 
     .line 138
     .line 139
-    invoke-virtual {v0}, Lm49;->f()V
+    if-eqz p0, :cond_0
 
     .line 140
     .line 141
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
     .line 142
-    :cond_1
+    .line 143
+    .line 144
+    :cond_0
     return-void
 
-    .line 143
-    :pswitch_7
-    sget-object v1, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
-
-    .line 144
     .line 145
-    iget-object v1, v0, Lorg/telegram/ui/ProfileActivity;->O:Lin8;
+    :pswitch_4
+    check-cast p0, Lwj2;
 
     .line 146
     .line 147
-    if-eqz v1, :cond_2
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
     .line 148
     .line 149
-    invoke-virtual {v1, v8}, Lin8;->S1(Z)V
-
     .line 150
+    move-result-object p1
+
     .line 151
+    check-cast p1, Ljava/lang/Float;
+
     .line 152
-    iget-object v0, v0, Lorg/telegram/ui/ProfileActivity;->O:Lin8;
-
     .line 153
-    .line 154
-    invoke-virtual {v0}, Lnfa;->H1()V
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
 
+    .line 154
     .line 155
     .line 156
+    move-result p1
+
     .line 157
-    :cond_2
-    return-void
+    iput p1, p0, Lbe8;->y:F
 
     .line 158
-    :pswitch_8
-    sget-object v1, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
-
     .line 159
-    .line 160
-    invoke-virtual {v0}, Lorg/telegram/ui/ProfileActivity;->S1()V
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
+    .line 160
     .line 161
     .line 162
-    .line 163
     return-void
+
+    .line 163
+    :pswitch_5
+    check-cast p0, Lbe8;
 
     .line 164
-    :pswitch_9
-    sget-object v1, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
-
     .line 165
-    .line 166
-    invoke-virtual {v0, v9, v9}, Lorg/telegram/ui/ProfileActivity;->j4(ZZ)V
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
+    .line 166
     .line 167
     .line 168
+    move-result-object p1
+
     .line 169
-    return-void
+    check-cast p1, Ljava/lang/Float;
 
     .line 170
-    :pswitch_a
-    sget-object v1, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
-
     .line 171
-    .line 172
-    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getMessagesController()Ld97;
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
 
+    .line 172
     .line 173
     .line 174
+    move-result p1
+
     .line 175
-    move-result-object v1
+    iput p1, p0, Lbe8;->y:F
 
     .line 176
-    invoke-virtual {v0}, Lorg/telegram/ui/ProfileActivity;->a()J
-
     .line 177
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
     .line 178
     .line 179
-    move-result-wide v2
-
     .line 180
-    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    return-void
 
     .line 181
+    :pswitch_6
+    check-cast p0, Lqd8;
+
     .line 182
     .line 183
-    new-instance v0, Lorg/telegram/tgnet/TLRPC$TL_users_getUsers;
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
     .line 184
     .line 185
-    invoke-direct {v0}, Lorg/telegram/tgnet/TLRPC$TL_users_getUsers;-><init>()V
-
     .line 186
-    .line 187
-    .line 188
-    invoke-virtual {v1, v2, v3}, Ld97;->o1(J)Lorg/telegram/tgnet/TLRPC$InputUser;
+    move-result-object p1
 
+    .line 187
+    check-cast p1, Ljava/lang/Float;
+
+    .line 188
     .line 189
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+
     .line 190
     .line 191
-    move-result-object v2
-
     .line 192
-    iget-object v3, v0, Lorg/telegram/tgnet/TLRPC$TL_users_getUsers;->id:Ljava/util/ArrayList;
+    move-result p1
 
     .line 193
-    .line 194
-    invoke-virtual {v3, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    iput p1, p0, Lqd8;->A:F
 
+    .line 194
     .line 195
+    invoke-virtual {p0}, Lqd8;->f()V
+
     .line 196
     .line 197
-    iget v2, v1, Ldd0;->currentAccount:I
-
     .line 198
+    return-void
+
     .line 199
-    invoke-static {v2}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
+    :pswitch_7
+    check-cast p0, Lkc8;
 
     .line 200
     .line 201
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+
     .line 202
-    move-result-object v2
-
     .line 203
-    new-instance v3, Lp37;
-
     .line 204
+    move-result-object p1
+
     .line 205
-    invoke-direct {v3, v1, v4}, Lp37;-><init>(Ld97;B)V
+    check-cast p1, Ljava/lang/Float;
 
     .line 206
     .line 207
-    .line 208
-    invoke-virtual {v2, v0, v3}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/RequestDelegate;)I
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
 
+    .line 208
     .line 209
     .line 210
+    move-result p1
+
     .line 211
-    return-void
+    invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
 
     .line 212
-    :pswitch_b
-    sget-object v1, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
-
     .line 213
     .line 214
-    iget-object v0, v0, Lorg/telegram/ui/ProfileActivity;->E5:Landroid/widget/FrameLayout;
-
-    .line 215
-    .line 216
-    const/16 v1, 0x8
-
-    .line 217
-    .line 218
-    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
-
-    .line 219
-    .line 220
-    .line 221
     return-void
 
+    .line 215
+    :pswitch_8
+    check-cast p0, Lorg/telegram/ui/s;
+
+    .line 216
+    .line 217
+    iget-object p0, p0, Lorg/telegram/ui/s;->r:Lorg/telegram/ui/PhotoViewer;
+
+    .line 218
+    .line 219
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+
+    .line 220
+    .line 221
     .line 222
-    :pswitch_c
-    sget-object v1, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
+    move-result-object p1
 
     .line 223
-    .line 224
-    invoke-virtual {v0, v8}, Lorg/telegram/ui/ProfileActivity;->Y2(Z)V
+    check-cast p1, Ljava/lang/Float;
 
+    .line 224
     .line 225
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+
     .line 226
     .line 227
-    iget-object v1, v0, Lorg/telegram/ui/ProfileActivity;->k2:Landroid/animation/ValueAnimator;
-
     .line 228
+    move-result p1
+
     .line 229
-    invoke-virtual {v1}, Landroid/animation/ValueAnimator;->isRunning()Z
+    sub-float/2addr v4, p1
 
     .line 230
+    iput v4, p0, Lorg/telegram/ui/PhotoViewer;->o6:F
+
     .line 231
     .line 232
-    move-result v1
+    invoke-virtual {p0}, Lorg/telegram/ui/PhotoViewer;->I0()V
 
     .line 233
-    if-eqz v1, :cond_3
-
     .line 234
     .line 235
-    iget-object v1, v0, Lorg/telegram/ui/ProfileActivity;->k2:Landroid/animation/ValueAnimator;
+    return-void
 
     .line 236
-    .line 237
-    invoke-virtual {v1}, Landroid/animation/ValueAnimator;->cancel()V
+    :pswitch_9
+    check-cast p0, Lxb8;
 
+    .line 237
     .line 238
+    iget-object p0, p0, Lxb8;->b:Ljava/lang/Object;
+
     .line 239
     .line 240
-    :cond_3
-    const/high16 v1, 0x3f800000    # 1.0f
+    check-cast p0, Lorg/telegram/ui/PhotoViewer;
 
     .line 241
     .line 242
-    invoke-virtual {v0, v1}, Lorg/telegram/ui/ProfileActivity;->y3(F)V
+    iget-object p0, p0, Lorg/telegram/ui/PhotoViewer;->X1:Lub8;
 
     .line 243
     .line 244
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+
     .line 245
-    return-void
-
     .line 246
-    :pswitch_d
-    sget-object v1, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
-
     .line 247
+    move-result-object p1
+
     .line 248
-    new-instance v1, Lnd0;
+    check-cast p1, Ljava/lang/Integer;
 
     .line 249
     .line 250
-    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
 
     .line 251
     .line 252
     .line 253
-    iput-boolean v8, v1, Lnd0;->a:Z
+    move-result p1
 
     .line 254
-    .line 255
-    new-instance v2, Lorg/telegram/ui/PrivacyControlActivity;
+    invoke-virtual {p0, v3, p1}, Landroidx/core/widget/NestedScrollView;->scrollTo(II)V
 
+    .line 255
     .line 256
     .line 257
-    const/16 v3, 0xb
+    return-void
 
     .line 258
-    .line 259
-    invoke-direct {v2, v3, v9}, Lorg/telegram/ui/PrivacyControlActivity;-><init>(IZ)V
+    :pswitch_a
+    check-cast p0, Lvb8;
 
+    .line 259
     .line 260
+    iget-object p0, p0, Lvb8;->d:Lorg/telegram/ui/PhotoViewer;
+
     .line 261
     .line 262
-    invoke-virtual {v0, v2, v1}, Lorg/telegram/ui/ActionBar/e;->showAsSheet(Lorg/telegram/ui/ActionBar/e;Lnd0;)[Ljh5;
+    iget-object v0, p0, Lorg/telegram/ui/PhotoViewer;->X1:Lub8;
 
     .line 263
     .line 264
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+
     .line 265
-    return-void
-
     .line 266
-    :pswitch_e
-    sget-object v1, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
-
     .line 267
+    move-result-object p1
+
     .line 268
-    new-instance v1, Lu8;
+    check-cast p1, Ljava/lang/Float;
 
     .line 269
     .line 270
-    invoke-direct {v1, v4}, Lu8;-><init>(I)V
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
 
     .line 271
     .line 272
     .line 273
-    invoke-virtual {v0, v1}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
+    move-result p1
 
     .line 274
+    iput p1, v0, Lfc8;->n0:F
+
     .line 275
     .line 276
-    return-void
+    iget-object p0, p0, Lorg/telegram/ui/PhotoViewer;->X1:Lub8;
 
     .line 277
-    :pswitch_f
-    sget-object v1, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
-
     .line 278
-    .line 279
-    new-instance v1, Lorg/telegram/ui/UserInfoActivity;
+    invoke-virtual {p0}, Lub8;->invalidate()V
 
+    .line 279
     .line 280
     .line 281
-    invoke-direct {v1}, Lorg/telegram/ui/UserInfoActivity;-><init>()V
+    return-void
 
     .line 282
+    :pswitch_b
+    check-cast p0, Lvb8;
+
     .line 283
     .line 284
-    invoke-virtual {v0, v1}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
+    iget-object p0, p0, Lvb8;->d:Lorg/telegram/ui/PhotoViewer;
 
     .line 285
     .line 286
-    .line 287
-    return-void
+    iget-object v0, p0, Lorg/telegram/ui/PhotoViewer;->X1:Lub8;
 
+    .line 287
     .line 288
-    :pswitch_10
-    sget-object v1, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
     .line 289
     .line 290
-    new-instance v1, Lvb1;
-
     .line 291
+    move-result-object p1
+
     .line 292
-    invoke-direct {v1, v6}, Lvb1;-><init>(Landroid/os/Bundle;)V
+    check-cast p1, Ljava/lang/Float;
 
     .line 293
     .line 294
-    .line 295
-    invoke-virtual {v0, v1}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
 
+    .line 295
     .line 296
     .line 297
+    move-result p1
+
     .line 298
-    return-void
+    iput p1, v0, Lfc8;->n0:F
 
     .line 299
-    :pswitch_11
-    sget-object v1, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
-
     .line 300
+    iget-object p0, p0, Lorg/telegram/ui/PhotoViewer;->X1:Lub8;
+
     .line 301
-    new-instance v1, Lx86;
-
     .line 302
-    .line 303
-    invoke-direct {v1}, Lx86;-><init>()V
+    invoke-virtual {p0}, Lub8;->invalidate()V
 
+    .line 303
     .line 304
     .line 305
+    return-void
+
     .line 306
-    invoke-virtual {v0, v1}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
+    :pswitch_c
+    check-cast p0, Ln78;
 
     .line 307
     .line 308
+    invoke-virtual {p0}, Ln78;->c()V
+
     .line 309
+    .line 310
+    .line 311
     return-void
 
-    .line 310
-    :pswitch_12
-    sget-object v1, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
-
-    .line 311
     .line 312
-    new-instance v1, Lhr7;
+    :pswitch_d
+    check-cast p0, La68;
 
     .line 313
     .line 314
-    invoke-direct {v1}, Lhr7;-><init>()V
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
     .line 315
     .line 316
     .line 317
-    invoke-virtual {v0, v1}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
+    move-result-object p1
 
     .line 318
+    check-cast p1, Ljava/lang/Float;
+
     .line 319
     .line 320
-    return-void
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
 
     .line 321
-    :pswitch_13
-    sget-object v1, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
-
     .line 322
     .line 323
-    invoke-virtual {v0, v8}, Lorg/telegram/ui/ProfileActivity;->n3(Z)V
+    move-result p1
 
     .line 324
+    iget-object p0, p0, La68;->c:[Landroid/widget/TextView;
+
     .line 325
     .line 326
-    return-void
+    aget-object v0, p0, v3
 
     .line 327
-    :pswitch_14
-    sget-object v1, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
-
     .line 328
-    .line 329
-    new-instance v1, Lorg/telegram/ui/UserInfoActivity;
+    invoke-virtual {v0, p1}, Landroid/view/View;->setAlpha(F)V
 
+    .line 329
     .line 330
     .line 331
-    invoke-direct {v1}, Lorg/telegram/ui/UserInfoActivity;-><init>()V
+    aget-object v0, p0, v3
 
     .line 332
     .line 333
+    sub-float/2addr v4, p1
+
     .line 334
-    invoke-virtual {v0, v1}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
+    const/high16 v1, 0x40800000    # 4.0f
 
     .line 335
     .line 336
+    invoke-static {v1}, Lgm;->M(F)I
+
     .line 337
-    return-void
-
     .line 338
-    :pswitch_15
-    sget-object v1, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
-
     .line 339
+    move-result v2
+
     .line 340
-    invoke-virtual {v0, v9}, Lorg/telegram/ui/ProfileActivity;->n3(Z)V
+    neg-int v2, v2
 
     .line 341
+    int-to-float v2, v2
+
     .line 342
+    mul-float/2addr v2, v4
+
     .line 343
-    return-void
+    invoke-virtual {v0, v2}, Landroid/view/View;->setTranslationY(F)V
 
     .line 344
-    :pswitch_16
-    sget-object v1, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
-
     .line 345
     .line 346
-    new-instance v1, Landroid/os/Bundle;
+    const/4 v0, 0x1
 
     .line 347
-    .line 348
-    invoke-direct {v1}, Landroid/os/Bundle;-><init>()V
+    aget-object v2, p0, v0
 
+    .line 348
     .line 349
+    invoke-virtual {v2, v4}, Landroid/view/View;->setAlpha(F)V
+
     .line 350
     .line 351
-    iget-wide v2, v0, Lorg/telegram/ui/ProfileActivity;->e1:J
-
     .line 352
-    .line 353
-    invoke-virtual {v1, v5, v2, v3}, Landroid/os/BaseBundle;->putLong(Ljava/lang/String;J)V
+    aget-object p0, p0, v0
 
+    .line 353
     .line 354
+    invoke-static {v1}, Lgm;->M(F)I
+
     .line 355
     .line 356
-    const-string v2, "focus_notes"
-
     .line 357
+    move-result v0
+
     .line 358
-    invoke-virtual {v1, v2, v8}, Landroid/os/BaseBundle;->putBoolean(Ljava/lang/String;Z)V
+    int-to-float v0, v0
 
     .line 359
-    .line 360
-    .line 361
-    new-instance v2, Lnr2;
+    mul-float/2addr p1, v0
 
+    .line 360
+    invoke-virtual {p0, p1}, Landroid/view/View;->setTranslationY(F)V
+
+    .line 361
     .line 362
     .line 363
-    iget-object v3, v0, Lorg/telegram/ui/ProfileActivity;->A0:Lckb;
+    return-void
 
     .line 364
-    .line 365
-    invoke-direct {v2, v1, v3}, Lnr2;-><init>(Landroid/os/Bundle;Lckb;)V
+    :pswitch_e
+    check-cast p0, Luy7;
 
+    .line 365
     .line 366
+    iget-object p0, p0, Luy7;->d:Lbz7;
+
     .line 367
     .line 368
-    invoke-virtual {v0, v2}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
     .line 369
     .line 370
     .line 371
-    return-void
+    move-result-object p1
 
     .line 372
-    :pswitch_17
-    sget-object v1, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
+    check-cast p1, Ljava/lang/Float;
 
     .line 373
     .line 374
-    iget-object v1, v0, Lorg/telegram/ui/ProfileActivity;->w2:Lorg/telegram/tgnet/TLRPC$UserFull;
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
 
     .line 375
     .line 376
-    if-eqz v1, :cond_4
-
     .line 377
+    move-result p1
+
     .line 378
-    iget-object v1, v1, Lorg/telegram/tgnet/TLRPC$UserFull;->note:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
+    iput p1, p0, Lbz7;->e0:F
 
     .line 379
     .line 380
-    invoke-static {v1, v9}, Lw07;->h0(Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;Z)Ljava/lang/CharSequence;
+    invoke-virtual {p0, p1}, Lbz7;->h(F)V
 
     .line 381
     .line 382
     .line 383
-    move-result-object v1
+    return-void
 
     .line 384
-    invoke-static {v1}, Lnl;->g(Ljava/lang/CharSequence;)Z
+    :pswitch_f
+    check-cast p0, Lorg/telegram/ui/PasscodeActivity;
 
     .line 385
     .line 386
-    .line 387
-    invoke-static {v0}, La01;->b0(Lorg/telegram/ui/ActionBar/e;)La01;
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
+    .line 387
     .line 388
     .line 389
+    move-result-object p1
+
     .line 390
-    move-result-object v0
+    check-cast p1, Ljava/lang/Float;
 
     .line 391
-    const v1, 0x7f0fd3ea
-
     .line 392
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+
     .line 393
     .line 394
-    invoke-static {v1, v6}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
-
     .line 395
-    .line 396
-    .line 397
-    move-result-object v1
+    move-result p1
 
+    .line 396
+    iget-object v0, p0, Lorg/telegram/ui/PasscodeActivity;->w:Lb13;
+
+    .line 397
     .line 398
-    invoke-virtual {v0, v1}, La01;->i(Ljava/lang/String;)Lsz0;
+    invoke-virtual {v0, p1}, Landroid/view/View;->setAlpha(F)V
 
     .line 399
     .line 400
     .line 401
-    move-result-object v0
+    iget-object v0, p0, Lorg/telegram/ui/PasscodeActivity;->w:Lb13;
 
     .line 402
-    invoke-virtual {v0}, Lsz0;->j()Lsz0;
-
     .line 403
-    .line 404
-    .line 405
-    :cond_4
-    return-void
+    sub-float/2addr v4, p1
 
+    .line 404
+    const/high16 p1, 0x43660000    # 230.0f
+
+    .line 405
     .line 406
-    :pswitch_18
-    sget-object v1, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
+    invoke-static {p1}, Lgm;->M(F)I
 
     .line 407
     .line 408
-    invoke-virtual {v0, v8}, Lorg/telegram/ui/ProfileActivity;->u3(Z)V
-
     .line 409
+    move-result p1
+
     .line 410
+    int-to-float p1, p1
+
     .line 411
-    return-void
+    mul-float/2addr v4, p1
 
     .line 412
-    :pswitch_19
-    new-instance v1, Ld26;
+    const/high16 p1, 0x3f400000    # 0.75f
 
     .line 413
     .line 414
-    invoke-direct {v1, v0, v8}, Ld26;-><init>(Lorg/telegram/ui/ProfileActivity;B)V
+    mul-float/2addr v4, p1
 
     .line 415
+    invoke-virtual {v0, v4}, Landroid/view/View;->setTranslationY(F)V
+
     .line 416
     .line 417
-    invoke-static {v1, v2, v3}, Lnl;->f3(Ljava/lang/Runnable;J)V
-
     .line 418
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/e;->fragmentView:Landroid/view/View;
+
     .line 419
     .line 420
-    return-void
+    invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
 
     .line 421
-    :pswitch_1a
-    new-instance v1, Ld26;
-
     .line 422
     .line 423
-    invoke-direct {v1, v0, v9}, Ld26;-><init>(Lorg/telegram/ui/ProfileActivity;B)V
+    return-void
 
     .line 424
+    :pswitch_10
+    check-cast p0, Lkv7;
+
     .line 425
     .line 426
-    invoke-static {v1, v2, v3}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
     .line 427
     .line 428
     .line 429
-    return-void
+    move-result-object p1
 
     .line 430
-    :pswitch_1b
-    iget-object v1, v0, Lorg/telegram/ui/ProfileActivity;->O:Lin8;
+    check-cast p1, Ljava/lang/Float;
 
     .line 431
     .line 432
-    if-eqz v1, :cond_5
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
 
     .line 433
     .line 434
-    invoke-virtual {v1, v7}, Lnfa;->j1(I)V
-
     .line 435
-    .line 436
-    .line 437
-    invoke-virtual {v0, v9}, Lorg/telegram/ui/ProfileActivity;->u3(Z)V
+    move-result p1
 
+    .line 436
+    iput p1, p0, Lkv7;->n:F
+
+    .line 437
     .line 438
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
     .line 439
     .line 440
-    :cond_5
+    .line 441
     return-void
 
-    .line 441
-    :pswitch_1c
-    iget-object v1, v0, Lorg/telegram/ui/ProfileActivity;->O:Lin8;
-
     .line 442
+    :pswitch_11
+    check-cast p0, Lwu7;
+
     .line 443
-    if-eqz v1, :cond_6
-
     .line 444
-    .line 445
-    invoke-virtual {v1, v7}, Lnfa;->j1(I)V
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
+    .line 445
     .line 446
     .line 447
+    move-result-object p1
+
     .line 448
-    invoke-virtual {v0, v9}, Lorg/telegram/ui/ProfileActivity;->u3(Z)V
+    check-cast p1, Ljava/lang/Float;
 
     .line 449
     .line 450
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+
     .line 451
-    :cond_6
+    .line 452
+    .line 453
+    move-result p1
+
+    .line 454
+    iput p1, p0, Lwu7;->n:F
+
+    .line 455
+    .line 456
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    .line 457
+    .line 458
+    .line 459
     return-void
 
-    .line 452
+    .line 460
+    :pswitch_12
+    check-cast p0, Lgo7;
+
+    .line 461
+    .line 462
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+
+    .line 463
+    .line 464
+    .line 465
+    move-result-object p1
+
+    .line 466
+    check-cast p1, Ljava/lang/Float;
+
+    .line 467
+    .line 468
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+
+    .line 469
+    .line 470
+    .line 471
+    move-result p1
+
+    .line 472
+    invoke-static {v4, p1}, Ljava/lang/Math;->max(FF)F
+
+    .line 473
+    .line 474
+    .line 475
+    move-result p1
+
+    .line 476
+    iput p1, p0, Lgo7;->f:F
+
+    .line 477
+    .line 478
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    .line 479
+    .line 480
+    .line 481
+    return-void
+
+    .line 482
+    :pswitch_13
+    check-cast p0, Lch7;
+
+    .line 483
+    .line 484
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    .line 485
+    .line 486
+    .line 487
+    return-void
+
+    .line 488
+    :pswitch_14
+    check-cast p0, Lp47;
+
+    .line 489
+    .line 490
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+
+    .line 491
+    .line 492
+    .line 493
+    move-result-object p1
+
+    .line 494
+    check-cast p1, Ljava/lang/Float;
+
+    .line 495
+    .line 496
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+
+    .line 497
+    .line 498
+    .line 499
+    move-result p1
+
+    .line 500
+    iput p1, p0, Lp47;->L:F
+
+    .line 501
+    .line 502
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    .line 503
+    .line 504
+    .line 505
+    return-void
+
+    .line 506
+    :pswitch_15
+    check-cast p0, Lsb8;
+
+    .line 507
+    .line 508
+    iget-object p0, p0, Lsb8;->O:Lorg/telegram/ui/PhotoViewer;
+
+    .line 509
+    .line 510
+    iget-object p0, p0, Lorg/telegram/ui/PhotoViewer;->i0:Llc8;
+
+    .line 511
+    .line 512
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    .line 513
+    .line 514
+    .line 515
+    return-void
+
+    .line 516
+    :pswitch_16
+    check-cast p0, Ldb6;
+
+    .line 517
+    .line 518
+    invoke-virtual {p0}, Ldb6;->D0()V
+
+    .line 519
+    .line 520
+    .line 521
+    return-void
+
+    .line 522
+    :pswitch_17
+    check-cast p0, Lsb4;
+
+    .line 523
+    .line 524
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+
+    .line 525
+    .line 526
+    .line 527
+    move-result-object p1
+
+    .line 528
+    check-cast p1, Ljava/lang/Float;
+
+    .line 529
+    .line 530
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+
+    .line 531
+    .line 532
+    .line 533
+    move-result p1
+
+    .line 534
+    iget-object p0, p0, Lsb4;->b:Ljava/lang/Object;
+
+    .line 535
+    .line 536
+    check-cast p0, Ls76;
+
+    .line 537
+    .line 538
+    iget-object v0, p0, Ls76;->e:Landroid/graphics/drawable/Drawable;
+
+    .line 539
+    .line 540
+    if-eqz v0, :cond_1
+
+    .line 541
+    .line 542
+    iget v1, p0, Ls76;->f:F
+
+    .line 543
+    .line 544
+    invoke-static {v4, v1, p1}, Lgm;->W1(FFF)F
+
+    .line 545
+    .line 546
+    .line 547
+    move-result p1
+
+    .line 548
+    mul-float/2addr p1, v2
+
+    .line 549
+    float-to-int p1, p1
+
+    .line 550
+    invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->setAlpha(I)V
+
+    .line 551
+    .line 552
+    .line 553
+    iget-object p0, p0, Ls76;->h:Lo76;
+
+    .line 554
+    .line 555
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    .line 556
+    .line 557
+    .line 558
+    :cond_1
+    return-void
+
+    .line 559
+    :pswitch_18
+    check-cast p0, Ls76;
+
+    .line 560
+    .line 561
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+
+    .line 562
+    .line 563
+    .line 564
+    move-result-object p1
+
+    .line 565
+    check-cast p1, Ljava/lang/Float;
+
+    .line 566
+    .line 567
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+
+    .line 568
+    .line 569
+    .line 570
+    move-result p1
+
+    .line 571
+    iget-object v0, p0, Ls76;->e:Landroid/graphics/drawable/Drawable;
+
+    .line 572
+    .line 573
+    if-eqz v0, :cond_2
+
+    .line 574
+    .line 575
+    iget v1, p0, Ls76;->f:F
+
+    .line 576
+    .line 577
+    invoke-static {v1, v4, p1}, Lgm;->W1(FFF)F
+
+    .line 578
+    .line 579
+    .line 580
+    move-result p1
+
+    .line 581
+    mul-float/2addr p1, v2
+
+    .line 582
+    float-to-int p1, p1
+
+    .line 583
+    invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->setAlpha(I)V
+
+    .line 584
+    .line 585
+    .line 586
+    iget-object p0, p0, Ls76;->h:Lo76;
+
+    .line 587
+    .line 588
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    .line 589
+    .line 590
+    .line 591
+    :cond_2
+    return-void
+
+    .line 592
+    :pswitch_19
+    check-cast p0, Lz76;
+
+    .line 593
+    .line 594
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    .line 595
+    .line 596
+    .line 597
+    return-void
+
+    .line 598
+    :pswitch_1a
+    check-cast p0, Lr48;
+
+    .line 599
+    .line 600
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+
+    .line 601
+    .line 602
+    .line 603
+    move-result-object p1
+
+    .line 604
+    check-cast p1, Ljava/lang/Float;
+
+    .line 605
+    .line 606
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+
+    .line 607
+    .line 608
+    .line 609
+    move-result p1
+
+    .line 610
+    iget-object v0, p0, Lz76;->c:Ljv;
+
+    .line 611
+    .line 612
+    invoke-virtual {v0, p1}, Landroid/view/View;->setAlpha(F)V
+
+    .line 613
+    .line 614
+    .line 615
+    iget-object v0, p0, Lz76;->a:Landroid/view/View;
+
+    .line 616
+    .line 617
+    const/4 v2, 0x0
+
+    .line 618
+    invoke-static {v2, v1, p1}, Lgm;->W1(FFF)F
+
+    .line 619
+    .line 620
+    .line 621
+    move-result p1
+
+    .line 622
+    invoke-virtual {v0, p1}, Landroid/view/View;->setAlpha(F)V
+
+    .line 623
+    .line 624
+    .line 625
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    .line 626
+    .line 627
+    .line 628
+    return-void
+
+    .line 629
+    :pswitch_1b
+    check-cast p0, Lf76;
+
+    .line 630
+    .line 631
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+
+    .line 632
+    .line 633
+    .line 634
+    move-result-object p1
+
+    .line 635
+    check-cast p1, Ljava/lang/Float;
+
+    .line 636
+    .line 637
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+
+    .line 638
+    .line 639
+    .line 640
+    move-result p1
+
+    .line 641
+    iput p1, p0, Lf76;->d:F
+
+    .line 642
+    .line 643
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
+
+    .line 644
+    .line 645
+    .line 646
+    return-void
+
+    .line 647
+    :pswitch_1c
+    check-cast p0, Lorg/telegram/ui/Components/Premium/LimitPreviewView;
+
+    .line 648
+    .line 649
+    sget v0, Lorg/telegram/ui/Components/Premium/LimitPreviewView;->s0:I
+
+    .line 650
+    .line 651
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+
+    .line 652
+    .line 653
+    .line 654
+    move-result-object p1
+
+    .line 655
+    check-cast p1, Ljava/lang/Float;
+
+    .line 656
+    .line 657
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+
+    .line 658
+    .line 659
+    .line 660
+    move-result p1
+
+    .line 661
+    cmpg-float v0, p1, v1
+
+    .line 662
+    .line 663
+    const/high16 v2, -0x3f200000    # -7.0f
+
+    .line 664
+    .line 665
+    if-gez v0, :cond_3
+
+    .line 666
+    .line 667
+    div-float/2addr p1, v1
+
+    .line 668
+    mul-float/2addr p1, v2
+
+    .line 669
+    goto :goto_0
+
+    .line 670
+    :cond_3
+    sub-float/2addr p1, v1
+
+    .line 671
+    div-float/2addr p1, v1
+
+    .line 672
+    sub-float/2addr v4, p1
+
+    .line 673
+    mul-float p1, v4, v2
+
+    .line 674
+    .line 675
+    :goto_0
+    iput p1, p0, Lorg/telegram/ui/Components/Premium/LimitPreviewView;->f0:F
+
+    .line 676
+    .line 677
+    return-void
+
+    .line 678
     nop
 
-    .line 453
+    .line 679
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_1c

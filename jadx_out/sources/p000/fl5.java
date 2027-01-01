@@ -1,208 +1,69 @@
 package p000;
 
-import java.io.Serializable;
-import java.util.Map;
-import java.util.Set;
-import java.util.SortedMap;
-import java.util.function.BiConsumer;
-import java.util.function.BiFunction;
-import java.util.function.Function;
-import p003j$.util.Map;
+import java.util.Arrays;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class fl5 implements Map, Serializable, p003j$.util.Map {
+public final class fl5 {
 
     /* renamed from: a */
-    public transient nl5 f19023a;
+    public final String f18629a;
 
     /* renamed from: b */
-    public transient nl5 f19024b;
+    public final float f18630b;
 
     /* renamed from: c */
-    public transient vk5 f19025c;
-
-    /* renamed from: a */
-    public static fl5 m7684a(Map map) {
-        if ((map instanceof fl5) && !(map instanceof SortedMap)) {
-            return (fl5) map;
-        }
-        Set entrySet = map.entrySet();
-        C1659vp c1659vp = new C1659vp(entrySet != null ? entrySet.size() : 4);
-        c1659vp.mo22772x(entrySet);
-        return c1659vp.m27696c(true);
-    }
-
-    /* renamed from: b */
-    public abstract p69 mo7685b();
-
-    /* renamed from: c */
-    public abstract q69 mo7686c();
-
-    @Override // java.util.Map
-    public final void clear() {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.Map, p003j$.util.Map
-    public final /* synthetic */ Object compute(Object obj, BiFunction biFunction) {
-        return Map.CC.$default$compute(this, obj, biFunction);
-    }
-
-    @Override // java.util.Map, p003j$.util.Map
-    public final /* synthetic */ Object computeIfAbsent(Object obj, Function function) {
-        return Map.CC.$default$computeIfAbsent(this, obj, function);
-    }
-
-    @Override // java.util.Map, p003j$.util.Map
-    public final /* synthetic */ Object computeIfPresent(Object obj, BiFunction biFunction) {
-        return Map.CC.$default$computeIfPresent(this, obj, biFunction);
-    }
-
-    @Override // java.util.Map
-    public final boolean containsKey(Object obj) {
-        return get(obj) != null;
-    }
-
-    @Override // java.util.Map
-    public final boolean containsValue(Object obj) {
-        return values().contains(obj);
-    }
+    public final int f18631c;
 
     /* renamed from: d */
-    public vk5 mo7687d() {
-        throw new AssertionError("should never be called");
+    public final String f18632d;
+
+    public fl5(float f, int i, String str, String str2) {
+        int i2 = v1h.f77332a;
+        this.f18629a = str == null ? "" : str;
+        this.f18630b = f;
+        this.f18631c = i;
+        this.f18632d = str2;
     }
 
-    @Override // java.util.Map
-    /* renamed from: e, reason: merged with bridge method [inline-methods] */
-    public vk5 values() {
-        vk5 vk5Var = this.f19025c;
-        if (vk5Var != null) {
-            return vk5Var;
-        }
-        vk5 mo7687d = mo7687d();
-        this.f19025c = mo7687d;
-        return mo7687d;
-    }
-
-    @Override // java.util.Map
-    public final Set entrySet() {
-        nl5 nl5Var = this.f19023a;
-        if (nl5Var != null) {
-            return nl5Var;
-        }
-        p69 mo7685b = mo7685b();
-        this.f19023a = mo7685b;
-        return mo7685b;
-    }
-
-    @Override // java.util.Map
     public final boolean equals(Object obj) {
-        return rne.m23706b(this, obj);
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof fl5)) {
+            return false;
+        }
+        fl5 fl5Var = (fl5) obj;
+        return fgh.m7029a(this.f18629a, fl5Var.f18629a) && Float.compare(this.f18630b, fl5Var.f18630b) == 0 && this.f18631c == fl5Var.f18631c && fgh.m7029a(this.f18632d, fl5Var.f18632d);
     }
 
-    @Override // java.util.Map, p003j$.util.Map
-    public final /* synthetic */ void forEach(BiConsumer biConsumer) {
-        Map.CC.$default$forEach(this, biConsumer);
-    }
-
-    @Override // java.util.Map
-    public abstract Object get(Object obj);
-
-    @Override // java.util.Map, p003j$.util.Map
-    public final Object getOrDefault(Object obj, Object obj2) {
-        Object obj3 = get(obj);
-        return obj3 != null ? obj3 : obj2;
-    }
-
-    @Override // java.util.Map
     public final int hashCode() {
-        nl5 nl5Var = this.f19023a;
-        if (nl5Var == null) {
-            nl5Var = mo7685b();
-            this.f19023a = nl5Var;
-        }
-        return ote.m21239c(nl5Var);
-    }
-
-    @Override // java.util.Map
-    public final boolean isEmpty() {
-        return size() == 0;
-    }
-
-    @Override // java.util.Map
-    public final Set keySet() {
-        nl5 nl5Var = this.f19024b;
-        if (nl5Var != null) {
-            return nl5Var;
-        }
-        q69 mo7686c = mo7686c();
-        this.f19024b = mo7686c;
-        return mo7686c;
-    }
-
-    @Override // java.util.Map, p003j$.util.Map
-    public final /* synthetic */ Object merge(Object obj, Object obj2, BiFunction biFunction) {
-        return Map.CC.$default$merge(this, obj, obj2, biFunction);
-    }
-
-    @Override // java.util.Map
-    public final Object put(Object obj, Object obj2) {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.Map
-    public final void putAll(java.util.Map map) {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.Map, p003j$.util.Map
-    public final /* synthetic */ Object putIfAbsent(Object obj, Object obj2) {
-        return Map.CC.$default$putIfAbsent(this, obj, obj2);
-    }
-
-    @Override // java.util.Map
-    public final Object remove(Object obj) {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.Map, p003j$.util.Map
-    public final /* synthetic */ Object replace(Object obj, Object obj2) {
-        return Map.CC.$default$replace(this, obj, obj2);
-    }
-
-    @Override // java.util.Map, p003j$.util.Map
-    public final /* synthetic */ void replaceAll(BiFunction biFunction) {
-        Map.CC.$default$replaceAll(this, biFunction);
+        return Arrays.hashCode(new Object[]{this.f18629a, Float.valueOf(this.f18630b), Integer.valueOf(this.f18631c), this.f18632d});
     }
 
     public final String toString() {
-        int size = size();
-        drd.m5896b(size, "size");
-        StringBuilder sb = new StringBuilder((int) Math.min(size << 3, 1073741824L));
-        sb.append('{');
-        boolean z = true;
-        for (Map.Entry entry : entrySet()) {
-            if (!z) {
-                sb.append(", ");
-            }
-            sb.append(entry.getKey());
-            sb.append('=');
-            sb.append(entry.getValue());
-            z = false;
-        }
-        sb.append('}');
-        return sb.toString();
-    }
-
-    @Override // java.util.Map, p003j$.util.Map
-    public final /* synthetic */ boolean replace(Object obj, Object obj2, Object obj3) {
-        return Map.CC.$default$replace(this, obj, obj2, obj3);
-    }
-
-    @Override // java.util.Map, p003j$.util.Map
-    public final /* synthetic */ boolean remove(Object obj, Object obj2) {
-        return Map.CC.$default$remove(this, obj, obj2);
+        d3g d3gVar = new d3g(fl5.class.getSimpleName(), (byte) 5);
+        d3g d3gVar2 = new d3g((byte) 2);
+        ((d3g) d3gVar.f10642c).f10642c = d3gVar2;
+        d3gVar.f10642c = d3gVar2;
+        d3gVar2.f10643d = this.f18629a;
+        d3gVar2.f10641b = "text";
+        String valueOf = String.valueOf(this.f18630b);
+        m1g m1gVar = new m1g((byte) 2);
+        ((d3g) d3gVar.f10642c).f10642c = m1gVar;
+        d3gVar.f10642c = m1gVar;
+        m1gVar.f10643d = valueOf;
+        m1gVar.f10641b = "confidence";
+        String valueOf2 = String.valueOf(this.f18631c);
+        m1g m1gVar2 = new m1g((byte) 2);
+        ((d3g) d3gVar.f10642c).f10642c = m1gVar2;
+        m1gVar2.f10643d = valueOf2;
+        m1gVar2.f10641b = "index";
+        d3g d3gVar3 = new d3g((byte) 2);
+        m1gVar2.f10642c = d3gVar3;
+        d3gVar.f10642c = d3gVar3;
+        d3gVar3.f10643d = this.f18632d;
+        d3gVar3.f10641b = "mid";
+        return d3gVar.toString();
     }
 }

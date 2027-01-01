@@ -1,44 +1,44 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class hc0 extends AbstractC0005a4 {
-    public static final Parcelable.Creator<hc0> CREATOR = new fie((byte) 2);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class hc0 implements Runnable {
 
     /* renamed from: a */
-    public String f26520a;
+    public final /* synthetic */ byte f26438a;
 
     /* renamed from: b */
-    public String f26521b;
+    public final /* synthetic */ ds4 f26439b;
 
     /* renamed from: c */
-    public String f26522c;
+    public final /* synthetic */ Object f26440c;
 
-    /* renamed from: d */
-    public String f26523d;
+    public /* synthetic */ hc0(ds4 ds4Var, Object obj, byte b) {
+        this.f26438a = b;
+        this.f26439b = ds4Var;
+        this.f26440c = obj;
+    }
 
-    /* renamed from: e */
-    public String f26524e;
-
-    /* renamed from: f */
-    public String f26525f;
-
-    /* renamed from: h */
-    public String f26526h;
-
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29782l(parcel, 2, this.f26520a);
-        wse.m29782l(parcel, 3, this.f26521b);
-        wse.m29782l(parcel, 4, this.f26522c);
-        wse.m29782l(parcel, 5, this.f26523d);
-        wse.m29782l(parcel, 6, this.f26524e);
-        wse.m29782l(parcel, 7, this.f26525f);
-        wse.m29782l(parcel, 8, this.f26526h);
-        wse.m29789s(parcel, m29788r);
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f26438a;
+        Object obj = this.f26440c;
+        ds4 ds4Var = this.f26439b;
+        switch (b) {
+            case 0:
+                if (ds4Var.f13135a == 0) {
+                    ds4Var.m5416F(obj);
+                    break;
+                }
+                break;
+            default:
+                int i = ds4Var.f13135a - 1;
+                ds4Var.f13135a = i;
+                if (i == 0) {
+                    ds4Var.m5416F(obj);
+                    break;
+                }
+                break;
+        }
     }
 }

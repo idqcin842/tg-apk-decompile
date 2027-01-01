@@ -1,160 +1,96 @@
 package p000;
 
-import android.graphics.ColorMatrixColorFilter;
-import android.graphics.Rect;
-import android.graphics.RectF;
-import android.graphics.RenderEffect;
-import android.graphics.RenderNode;
-import android.graphics.Shader;
+import android.content.Context;
+import android.graphics.PorterDuff;
+import android.graphics.PorterDuffColorFilter;
+import android.graphics.drawable.Drawable;
+import android.text.TextUtils;
+import android.view.View;
+import android.widget.FrameLayout;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class iu4 {
-
-    /* renamed from: e */
-    public final RenderNode f31259e;
-
-    /* renamed from: f */
-    public final RenderNode f31260f;
-
-    /* renamed from: g */
-    public final RenderNode f31261g;
-
-    /* renamed from: h */
-    public final RenderNode f31262h;
-
-    /* renamed from: i */
-    public final RenderNode f31263i;
-
-    /* renamed from: j */
-    public ColorMatrixColorFilter f31264j;
-
-    /* renamed from: k */
-    public int f31265k;
-
-    /* renamed from: l */
-    public int f31266l;
-
-    /* renamed from: m */
-    public int f31267m;
-
-    /* renamed from: n */
-    public int f31268n;
-
-    /* renamed from: o */
-    public byte f31269o;
-
-    /* renamed from: p */
-    public byte f31270p;
-
-    /* renamed from: s */
-    public float f31273s;
-
-    /* renamed from: t */
-    public float f31274t;
-
-    /* renamed from: u */
-    public int f31275u;
-
-    /* renamed from: v */
-    public int f31276v;
-
-    /* renamed from: w */
-    public int f31277w;
-
-    /* renamed from: x */
-    public int f31278x;
+public final class iu4 extends LinearLayout {
 
     /* renamed from: a */
-    public final RectF f31255a = new RectF();
+    public final du4 f31258a;
 
     /* renamed from: b */
-    public final Rect f31256b = new Rect();
+    public final mc0 f31259b;
 
     /* renamed from: c */
-    public final RectF f31257c = new RectF();
+    public final C1641vc f31260c;
 
     /* renamed from: d */
-    public final RectF f31258d = new RectF();
+    public final TextView f31261d;
 
-    /* renamed from: q */
-    public int f31271q = 1;
+    /* renamed from: e */
+    public final TextView f31262e;
 
-    /* renamed from: r */
-    public final RectF f31272r = new RectF();
+    /* renamed from: f */
+    public final TextView f31263f;
 
-    public iu4(int i) {
-        sh1.m24752n();
-        RenderNode renderNode = new RenderNode("cap-" + i);
-        this.f31259e = renderNode;
-        renderNode.setUseCompositingLayer(true, null);
-        sh1.m24752n();
-        RenderNode renderNode2 = new RenderNode("glass-" + i);
-        this.f31260f = renderNode2;
-        renderNode2.setRenderEffect(AbstractC1742xy.m31146o());
-        sh1.m24752n();
-        this.f31261g = new RenderNode("glass-frosted-" + i);
-        sh1.m24752n();
-        RenderNode renderNode3 = new RenderNode("filtered-" + i);
-        this.f31262h = renderNode3;
-        renderNode3.setRenderEffect(RenderEffect.createColorFilterEffect(ku4.f37764v));
-        sh1.m24752n();
-        this.f31263i = new RenderNode("frosted-filtered-" + i);
-    }
+    /* renamed from: h */
+    public final /* synthetic */ ku4 f31264h;
 
-    /* renamed from: a */
-    public final RenderNode m12166a(int i) {
-        int m2810F = bi8.m2810F(i);
-        if (m2810F == 0) {
-            return this.f31259e;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public iu4(ku4 ku4Var, Context context) {
+        super(context);
+        this.f31264h = ku4Var;
+        setOrientation(0);
+        setGravity(16);
+        setOutlineProvider(null);
+        int i = ku4.f38863U1;
+        s7e s7eVar = ku4Var.f6358K0;
+        int i2 = ku4Var.f38897x1;
+        du4 du4Var = new du4(context, s7eVar);
+        this.f31258a = du4Var;
+        addView(du4Var, zch.m34004t(18, 18, 16, 20, 0, 0, 0));
+        FrameLayout frameLayout = new FrameLayout(context);
+        mc0 mc0Var = new mc0(context);
+        this.f31259b = mc0Var;
+        byte b = ku4Var.f38884k1;
+        int i3 = b == 3 ? 24 : 28;
+        frameLayout.addView(mc0Var, zch.m33989e(i3, i3, 17));
+        C1641vc c1641vc = new C1641vc(context, (byte) 4);
+        this.f31260c = c1641vc;
+        frameLayout.addView(c1641vc, zch.m33989e(24, 24, 17));
+        if (b == 3) {
+            mc0Var.setColorFilter(new PorterDuffColorFilter(i2, PorterDuff.Mode.SRC_IN));
         }
-        if (m2810F == 1) {
-            return this.f31260f;
+        addView(frameLayout, zch.m34004t(28, 28, 16, 14, 0, 0, 0));
+        TextView textView = new TextView(context);
+        this.f31261d = textView;
+        textView.setTextSize(1, 15.0f);
+        textView.setTextColor(i2);
+        textView.setSingleLine();
+        textView.setEllipsize(TextUtils.TruncateAt.END);
+        if (b == 0) {
+            textView.setTypeface(AbstractC0361gm.m8940o());
         }
-        if (m2810F == 2) {
-            return this.f31261g;
-        }
-        if (m2810F == 3) {
-            return this.f31263i;
-        }
-        ix5.m12226k("Unknown source index: ".concat(xf4.m30569B(i)));
-        return null;
-    }
-
-    /* JADX WARN: Multi-variable type inference failed */
-    /* renamed from: b */
-    public final void m12167b(int i, int i2, int i3) {
-        if (this.f31269o != i) {
-            this.f31269o = i;
-            float m16655O = AbstractC1097nl.m16655O(7.0f);
-            float max = m16655O <= 0.0f ? 0.0f : Math.max(0.0f, ((((m16655O * 0.57735f) + 0.5f) / i) - 0.5f) / 0.57735f);
-            this.f31273s = max;
-            this.f31259e.setRenderEffect(RenderEffect.createBlurEffect(max, max, Shader.TileMode.CLAMP));
-        }
-        if (this.f31270p != i2) {
-            this.f31270p = i2;
-            float m16655O2 = AbstractC1097nl.m16655O(36.0f);
-            float max2 = m16655O2 > 0.0f ? Math.max(0.0f, ((((m16655O2 * 0.57735f) + 0.5f) / i2) - 0.5f) / 0.57735f) : 0.0f;
-            this.f31274t = max2;
-            RenderNode renderNode = this.f31261g;
-            Shader.TileMode tileMode = Shader.TileMode.CLAMP;
-            renderNode.setRenderEffect(RenderEffect.createBlurEffect(max2, max2, tileMode));
-            RenderNode renderNode2 = this.f31263i;
-            float f = this.f31274t;
-            renderNode2.setRenderEffect(RenderEffect.createBlurEffect(f, f, tileMode));
-        }
-        this.f31271q = i3;
-    }
-
-    /* renamed from: c */
-    public final void m12168c(ColorMatrixColorFilter colorMatrixColorFilter) {
-        if (this.f31264j != colorMatrixColorFilter) {
-            this.f31264j = colorMatrixColorFilter;
-            RenderNode renderNode = this.f31262h;
-            if (colorMatrixColorFilter == null) {
-                colorMatrixColorFilter = ku4.f37764v;
-            }
-            renderNode.setRenderEffect(RenderEffect.createColorFilterEffect(colorMatrixColorFilter));
-        }
+        addView(textView, zch.m34001q(-2, -2, 0.0f, 16, 10, 0, 0, 0));
+        TextView textView2 = new TextView(context);
+        this.f31262e = textView2;
+        textView2.setTextSize(1, 10.0f);
+        textView2.setTextColor(-14509328);
+        textView2.setGravity(17);
+        textView2.setPadding(AbstractC0361gm.m8796M(5.0f), 0, AbstractC0361gm.m8796M(5.0f), 0);
+        textView2.setBackground(w7e.m30832Z(AbstractC0361gm.m8796M(7.0f), w7e.m30884q1(0.1f, -14509328)));
+        addView(textView2, zch.m34001q(-2, 15, 0.0f, 16, 6, 0, 0, 0));
+        addView(new View(context), zch.m33996l(1.0f, 0, 1));
+        TextView textView3 = new TextView(context);
+        this.f31263f = textView3;
+        textView3.setTextSize(1, 15.0f);
+        textView3.setTypeface(AbstractC0361gm.m8940o());
+        textView3.setTextColor(i2);
+        textView3.setSingleLine();
+        Drawable mutate = context.getResources().getDrawable(R.drawable.mini_gram_14_color).mutate();
+        mutate.setBounds(0, 0, AbstractC0361gm.m8796M(13.0f), AbstractC0361gm.m8796M(13.0f));
+        textView3.setCompoundDrawables(mutate, null, null, null);
+        textView3.setCompoundDrawablePadding(AbstractC0361gm.m8796M(3.0f));
+        addView(textView3, zch.m34001q(-2, -2, 0.0f, 16, 8, 0, 20, 0));
     }
 }

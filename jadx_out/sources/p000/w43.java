@@ -1,24 +1,24 @@
 package p000;
 
-import java.lang.annotation.Retention;
-import java.lang.annotation.RetentionPolicy;
+import androidx.car.app.model.DateTimeWithZone;
+import java.util.Locale;
+import java.util.concurrent.TimeUnit;
+import p003j$.time.LocalDateTime;
+import p003j$.time.ZoneId;
+import p003j$.time.ZoneOffset;
+import p003j$.time.ZonedDateTime;
+import p003j$.time.format.TextStyle;
+import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-@Retention(RetentionPolicy.RUNTIME)
-/* loaded from: classes.dex */
-public @interface w43 {
-    /* renamed from: c */
-    String m29255c() default "";
-
-    /* renamed from: f */
-    String m29256f() default "";
-
-    /* renamed from: l */
-    int[] m29257l() default {};
-
-    /* renamed from: m */
-    String m29258m() default "";
-
-    /* renamed from: v */
-    int m29259v() default 1;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public abstract class w43 {
+    /* renamed from: a */
+    public static DateTimeWithZone m30716a(ZonedDateTime zonedDateTime) {
+        Objects.requireNonNull(zonedDateTime);
+        LocalDateTime mo12334p = zonedDateTime.mo12334p();
+        ZoneId zone = zonedDateTime.getZone();
+        ZoneOffset offset = zone.getRules().getOffset(mo12334p);
+        return DateTimeWithZone.create(TimeUnit.SECONDS.toMillis(mo12334p.toEpochSecond(offset)), offset.getTotalSeconds(), zone.getDisplayName(TextStyle.SHORT, Locale.getDefault()));
+    }
 }

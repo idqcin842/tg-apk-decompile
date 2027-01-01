@@ -1,157 +1,416 @@
-.class public final synthetic Lvya;
+.class public final Lvya;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final a:Ltm;
 
-.field public final synthetic b:Lyya;
+.field public b:Lnk2;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lyya;B)V
-    .locals 0
+.method public constructor <init>(ILandroid/view/View;)V
+    .locals 1
 
     .line 1
-    iput-byte p2, p0, Lvya;->a:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lvya;->b:Lyya;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Ltm;
 
+    .line 5
     .line 6
+    int-to-float p1, p1
+
     .line 7
+    invoke-static {p1}, Lgm;->M(F)I
+
     .line 8
+    .line 9
+    .line 10
+    move-result p1
+
+    .line 11
+    invoke-direct {v0, p1, p2}, Ltm;-><init>(ILandroid/view/View;)V
+
+    .line 12
+    .line 13
+    .line 14
+    iput-object v0, p0, Lvya;->a:Ltm;
+
+    .line 15
+    .line 16
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/widget/FrameLayout;)V
+    .locals 1
+
+    const/16 v0, 0x12
+
+    .line 17
+    invoke-direct {p0, v0, p1}, Lvya;-><init>(ILandroid/view/View;)V
+
     return-void
 .end method
 
 
 # virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 1
+.method public final a(Lioc;Lkjb;IZ)Ltm;
+    .locals 6
 
     .line 1
-    iget-byte v0, p0, Lvya;->a:B
+    const-wide/16 v0, 0x0
 
     .line 2
     .line 3
-    iget-object p0, p0, Lvya;->b:Lyya;
+    const/4 v2, 0x0
 
     .line 4
-    .line 5
-    packed-switch v0, :pswitch_data_0
+    iget-object v3, p0, Lvya;->a:Ltm;
 
+    .line 5
     .line 6
+    if-eqz p2, :cond_2
+
     .line 7
     .line 8
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    iget-boolean v4, p2, Lkjb;->verified:Z
 
     .line 9
     .line 10
-    .line 11
-    move-result-object p1
+    if-eqz v4, :cond_1
 
+    .line 11
     .line 12
-    check-cast p1, Ljava/lang/Float;
+    iget-object p1, p0, Lvya;->b:Lnk2;
 
     .line 13
     .line 14
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    if-nez p1, :cond_0
 
     .line 15
     .line 16
-    .line 17
-    move-result p1
+    new-instance p1, Lnk2;
 
+    .line 17
     .line 18
-    iput p1, p0, Lyya;->E:F
+    sget-object p2, Lw7e;->c1:Landroid/graphics/drawable/Drawable;
 
     .line 19
     .line 20
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+    sget-object p3, Lw7e;->g1:Landroid/graphics/drawable/Drawable;
 
     .line 21
     .line 22
+    invoke-direct {p1, p2, p3}, Lnk2;-><init>(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
+
     .line 23
-    return-void
-
     .line 24
-    :pswitch_0
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
-
     .line 25
+    :cond_0
+    iput-object p1, p0, Lvya;->b:Lnk2;
+
     .line 26
     .line 27
-    move-result-object p1
+    invoke-virtual {v3, p1, p4}, Ltm;->g(Landroid/graphics/drawable/Drawable;Z)V
 
     .line 28
-    check-cast p1, Ljava/lang/Float;
-
     .line 29
     .line 30
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    invoke-virtual {v3, v2}, Ltm;->k(Ljava/lang/Integer;)V
 
     .line 31
     .line 32
     .line 33
-    move-result p1
+    return-object v3
 
     .line 34
-    invoke-virtual {p0, p1}, Lyya;->m(F)V
+    :cond_1
+    iget-object v4, p2, Lkjb;->emoji_status:Lorg/telegram/tgnet/TLRPC$EmojiStatus;
 
     .line 35
     .line 36
+    invoke-static {v4}, Luc3;->f(Lorg/telegram/tgnet/TLRPC$EmojiStatus;)J
+
     .line 37
-    return-void
-
     .line 38
-    :pswitch_1
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
-
     .line 39
-    .line 40
-    .line 41
-    move-result-object p1
+    move-result-wide v4
 
+    .line 40
+    cmp-long v4, v4, v0
+
+    .line 41
     .line 42
-    check-cast p1, Ljava/lang/Float;
+    if-eqz v4, :cond_2
 
     .line 43
     .line 44
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    iget-object p0, p2, Lkjb;->emoji_status:Lorg/telegram/tgnet/TLRPC$EmojiStatus;
 
     .line 45
     .line 46
+    invoke-static {p0}, Luc3;->f(Lorg/telegram/tgnet/TLRPC$EmojiStatus;)J
+
     .line 47
-    move-result p1
-
     .line 48
-    iput p1, p0, Lyya;->F:F
-
     .line 49
+    move-result-wide p0
+
     .line 50
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+    invoke-virtual {v3, p0, p1, p4}, Ltm;->j(JZ)Z
 
     .line 51
     .line 52
     .line 53
-    return-void
+    invoke-static {p3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 54
-    nop
-
     .line 55
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 56
+    move-result-object p0
+
+    .line 57
+    invoke-virtual {v3, p0}, Ltm;->k(Ljava/lang/Integer;)V
+
+    .line 58
+    .line 59
+    .line 60
+    return-object v3
+
+    .line 61
+    :cond_2
+    if-eqz p1, :cond_6
+
+    .line 62
+    .line 63
+    iget-boolean p2, p1, Lioc;->verified:Z
+
+    .line 64
+    .line 65
+    if-eqz p2, :cond_4
+
+    .line 66
+    .line 67
+    iget-object p1, p0, Lvya;->b:Lnk2;
+
+    .line 68
+    .line 69
+    if-nez p1, :cond_3
+
+    .line 70
+    .line 71
+    new-instance p1, Lnk2;
+
+    .line 72
+    .line 73
+    sget-object p2, Lw7e;->c1:Landroid/graphics/drawable/Drawable;
+
+    .line 74
+    .line 75
+    sget-object p3, Lw7e;->g1:Landroid/graphics/drawable/Drawable;
+
+    .line 76
+    .line 77
+    invoke-direct {p1, p2, p3}, Lnk2;-><init>(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
+
+    .line 78
+    .line 79
+    .line 80
+    :cond_3
+    iput-object p1, p0, Lvya;->b:Lnk2;
+
+    .line 81
+    .line 82
+    invoke-virtual {v3, p1, p4}, Ltm;->g(Landroid/graphics/drawable/Drawable;Z)V
+
+    .line 83
+    .line 84
+    .line 85
+    invoke-virtual {v3, v2}, Ltm;->k(Ljava/lang/Integer;)V
+
+    .line 86
+    .line 87
+    .line 88
+    return-object v3
+
+    .line 89
+    :cond_4
+    iget-object p0, p1, Lioc;->emoji_status:Lorg/telegram/tgnet/TLRPC$EmojiStatus;
+
+    .line 90
+    .line 91
+    invoke-static {p0}, Luc3;->f(Lorg/telegram/tgnet/TLRPC$EmojiStatus;)J
+
+    .line 92
+    .line 93
+    .line 94
+    move-result-wide v4
+
+    .line 95
+    cmp-long p0, v4, v0
+
+    .line 96
+    .line 97
+    if-eqz p0, :cond_5
+
+    .line 98
+    .line 99
+    iget-object p0, p1, Lioc;->emoji_status:Lorg/telegram/tgnet/TLRPC$EmojiStatus;
+
+    .line 100
+    .line 101
+    invoke-static {p0}, Luc3;->f(Lorg/telegram/tgnet/TLRPC$EmojiStatus;)J
+
+    .line 102
+    .line 103
+    .line 104
+    move-result-wide p0
+
+    .line 105
+    invoke-virtual {v3, p0, p1, p4}, Ltm;->j(JZ)Z
+
+    .line 106
+    .line 107
+    .line 108
+    invoke-static {p3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 109
+    .line 110
+    .line 111
+    move-result-object p0
+
+    .line 112
+    invoke-virtual {v3, p0}, Ltm;->k(Ljava/lang/Integer;)V
+
+    .line 113
+    .line 114
+    .line 115
+    return-object v3
+
+    .line 116
+    :cond_5
+    iget-boolean p0, p1, Lioc;->premium:Z
+
+    .line 117
+    .line 118
+    if-eqz p0, :cond_6
+
+    .line 119
+    .line 120
+    invoke-static {}, Lnk8;->d()Lnk8;
+
+    .line 121
+    .line 122
+    .line 123
+    move-result-object p0
+
+    .line 124
+    iget-object p0, p0, Lnk8;->e:Landroid/graphics/drawable/Drawable;
+
+    .line 125
+    .line 126
+    invoke-virtual {v3, p0, p4}, Ltm;->g(Landroid/graphics/drawable/Drawable;Z)V
+
+    .line 127
+    .line 128
+    .line 129
+    invoke-static {p3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 130
+    .line 131
+    .line 132
+    move-result-object p0
+
+    .line 133
+    invoke-virtual {v3, p0}, Ltm;->k(Ljava/lang/Integer;)V
+
+    .line 134
+    .line 135
+    .line 136
+    return-object v3
+
+    .line 137
+    :cond_6
+    invoke-virtual {v3, v2, p4}, Ltm;->g(Landroid/graphics/drawable/Drawable;Z)V
+
+    .line 138
+    .line 139
+    .line 140
+    invoke-virtual {v3, v2}, Ltm;->k(Ljava/lang/Integer;)V
+
+    .line 141
+    .line 142
+    .line 143
+    return-object v3
+.end method
+
+.method public final b(Lorg/telegram/tgnet/TLObject;IZ)Ltm;
+    .locals 2
+
+    .line 1
+    instance-of v0, p1, Lioc;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    if-eqz v0, :cond_0
+
+    .line 5
+    .line 6
+    check-cast p1, Lioc;
+
+    .line 7
+    .line 8
+    invoke-virtual {p0, p1, v1, p2, p3}, Lvya;->a(Lioc;Lkjb;IZ)Ltm;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p0
+
+    .line 12
+    return-object p0
+
+    .line 13
+    :cond_0
+    instance-of v0, p1, Lkjb;
+
+    .line 14
+    .line 15
+    if-eqz v0, :cond_1
+
+    .line 16
+    .line 17
+    check-cast p1, Lkjb;
+
+    .line 18
+    .line 19
+    invoke-virtual {p0, v1, p1, p2, p3}, Lvya;->a(Lioc;Lkjb;IZ)Ltm;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object p0
+
+    .line 23
+    return-object p0
+
+    .line 24
+    :cond_1
+    invoke-virtual {p0, v1, v1, p2, p3}, Lvya;->a(Lioc;Lkjb;IZ)Ltm;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object p0
+
+    .line 28
+    return-object p0
 .end method

@@ -1,10 +1,10 @@
 .class public final Landroidx/credentials/playservices/CredentialProviderMetadataHolder;
 .super Landroid/app/Service;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Luy2;
+.field public final a:Lsy2;
 
 
 # direct methods
@@ -17,7 +17,7 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Luy2;
+    new-instance v0, Lsy2;
 
     .line 5
     .line 6
@@ -26,7 +26,7 @@
     .line 7
     .line 8
     .line 9
-    iput-object v0, p0, Landroidx/credentials/playservices/CredentialProviderMetadataHolder;->a:Luy2;
+    iput-object v0, p0, Landroidx/credentials/playservices/CredentialProviderMetadataHolder;->a:Lsy2;
 
     .line 10
     .line 11
@@ -44,7 +44,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object p0, p0, Landroidx/credentials/playservices/CredentialProviderMetadataHolder;->a:Luy2;
+    iget-object p0, p0, Landroidx/credentials/playservices/CredentialProviderMetadataHolder;->a:Lsy2;
 
     .line 5
     .line 6

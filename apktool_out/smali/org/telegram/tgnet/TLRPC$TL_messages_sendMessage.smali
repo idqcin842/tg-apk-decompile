@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_messages_sendMessage;
-.super Lorg/telegram/tgnet/TLObject;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -11,6 +11,14 @@
 .annotation system Ldalvik/annotation/InnerClass;
     accessFlags = 0x9
     name = "TL_messages_sendMessage"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lorg/telegram/tgnet/TLMethod<",
+        "Lwnc;",
+        ">;"
+    }
 .end annotation
 
 
@@ -51,27 +59,27 @@
 
 .field public noforwards:Z
 
-.field public peer:Lorg/telegram/tgnet/TLRPC$InputPeer;
+.field public peer:Lgub;
 
-.field public quick_reply_shortcut:Lorg/telegram/tgnet/TLRPC$InputQuickReplyShortcut;
+.field public quick_reply_shortcut:Lhvb;
 
 .field public random_id:J
 
 .field public reply_markup:Lorg/telegram/tgnet/TLRPC$ReplyMarkup;
 
-.field public reply_to:Lorg/telegram/tgnet/TLRPC$InputReplyTo;
+.field public reply_to:Lkvb;
 
-.field public rich_message:Lorg/telegram/tgnet/tl/TL_iv$TL_inputRichMessage;
+.field public rich_message:Luvb;
 
 .field public schedule_date:I
 
 .field public schedule_repeat_period:I
 
-.field public send_as:Lorg/telegram/tgnet/TLRPC$InputPeer;
+.field public send_as:Lgub;
 
 .field public silent:Z
 
-.field public suggested_post:Lorg/telegram/tgnet/TLRPC$SuggestedPost;
+.field public suggested_post:Lzgc;
 
 .field public update_stickersets_order:Z
 
@@ -81,7 +89,7 @@
     .locals 1
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLObject;-><init>()V
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLMethod;-><init>()V
 
     .line 2
     .line 3
@@ -104,11 +112,11 @@
 
 
 # virtual methods
-.method public deserializeResponse(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+.method public bridge synthetic deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
     .locals 0
 
     .line 1
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$Updates;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$Updates;
+    invoke-virtual {p0, p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$TL_messages_sendMessage;->deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lwnc;
 
     .line 2
     .line 3
@@ -116,6 +124,28 @@
     move-result-object p0
 
     .line 5
+    return-object p0
+.end method
+
+.method public deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lwnc;
+    .locals 0
+
+    .line 6
+    invoke-static {p1, p2, p3}, Lwnc;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lwnc;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "messages.sendMessage"
+
+    .line 2
+    .line 3
     return-object p0
 .end method
 
@@ -139,16 +169,16 @@
 
     .line 8
     .line 9
-    new-instance v0, Lorg/telegram/tgnet/TLRPC$TL_inputPeerEmpty;
+    new-instance v0, Loub;
 
     .line 10
     .line 11
-    invoke-direct {v0}, Lorg/telegram/tgnet/TLRPC$TL_inputPeerEmpty;-><init>()V
+    invoke-direct {v0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 12
     .line 13
     .line 14
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_sendMessage;->peer:Lorg/telegram/tgnet/TLRPC$InputPeer;
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_sendMessage;->peer:Lgub;
 
     .line 15
     .line 16
@@ -327,7 +357,7 @@
 
     .line 103
     .line 104
-    iget-object v1, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_sendMessage;->suggested_post:Lorg/telegram/tgnet/TLRPC$SuggestedPost;
+    iget-object v1, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_sendMessage;->suggested_post:Lzgc;
 
     .line 105
     .line 106
@@ -368,7 +398,7 @@
 
     .line 120
     .line 121
-    iget-object v1, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_sendMessage;->rich_message:Lorg/telegram/tgnet/tl/TL_iv$TL_inputRichMessage;
+    iget-object v1, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_sendMessage;->rich_message:Luvb;
 
     .line 122
     .line 123
@@ -401,7 +431,7 @@
     .line 135
     .line 136
     .line 137
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_sendMessage;->peer:Lorg/telegram/tgnet/TLRPC$InputPeer;
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_sendMessage;->peer:Lgub;
 
     .line 138
     .line 139
@@ -426,7 +456,7 @@
 
     .line 149
     .line 150
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_sendMessage;->reply_to:Lorg/telegram/tgnet/TLRPC$InputReplyTo;
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_sendMessage;->reply_to:Lkvb;
 
     .line 151
     .line 152
@@ -593,7 +623,7 @@
 
     .line 233
     .line 234
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_sendMessage;->send_as:Lorg/telegram/tgnet/TLRPC$InputPeer;
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_sendMessage;->send_as:Lgub;
 
     .line 235
     .line 236
@@ -623,7 +653,7 @@
 
     .line 248
     .line 249
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_sendMessage;->quick_reply_shortcut:Lorg/telegram/tgnet/TLRPC$InputQuickReplyShortcut;
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_sendMessage;->quick_reply_shortcut:Lhvb;
 
     .line 250
     .line 251
@@ -709,11 +739,11 @@
 
     .line 291
     .line 292
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_sendMessage;->suggested_post:Lorg/telegram/tgnet/TLRPC$SuggestedPost;
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_sendMessage;->suggested_post:Lzgc;
 
     .line 293
     .line 294
-    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLRPC$SuggestedPost;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    invoke-virtual {v0, p1}, Lzgc;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
     .line 295
     .line 296
@@ -735,11 +765,11 @@
 
     .line 304
     .line 305
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_sendMessage;->rich_message:Lorg/telegram/tgnet/tl/TL_iv$TL_inputRichMessage;
+    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_sendMessage;->rich_message:Luvb;
 
     .line 306
     .line 307
-    invoke-virtual {p0, p1}, Lorg/telegram/tgnet/tl/TL_iv$TL_inputRichMessage;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    invoke-virtual {p0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
     .line 308
     .line 309

@@ -1,44 +1,42 @@
 package p000;
 
-import org.telegram.messenger.ImageReceiver;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.view.MotionEvent;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class w19 {
+public final class w19 extends mc0 {
 
-    /* renamed from: a */
-    public ImageReceiver f79070a;
+    /* renamed from: K */
+    public final /* synthetic */ boolean f80461K;
 
-    /* renamed from: b */
-    public int f79071b;
+    /* renamed from: L */
+    public final /* synthetic */ x19 f80462L;
 
-    /* renamed from: c */
-    public float f79072c;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    /* JADX WARN: Multi-variable type inference failed */
+    public w19(x19 x19Var, Context context, int i) {
+        super(context);
+        this.f80462L = x19Var;
+        this.f80461K = i;
+    }
 
-    /* renamed from: d */
-    public float f79073d;
+    @Override // p000.mc0, android.view.View
+    public final void onDraw(Canvas canvas) {
+        x19 x19Var = this.f80462L;
+        i52 i52Var = x19Var.f84450I;
+        j37 j37Var = x19.f84445L;
+        if (!this.f80461K) {
+            super.onDraw(canvas);
+        } else {
+            i52Var.f25542F.set(0.0f, 0.0f, getMeasuredWidth(), getMeasuredHeight());
+            k3b.m14031h(x19Var.f84449H, canvas, getImageReceiver(), i52Var);
+        }
+    }
 
-    /* renamed from: e */
-    public float f79074e;
-
-    /* renamed from: f */
-    public float f79075f;
-
-    /* renamed from: g */
-    public float f79076g;
-
-    /* renamed from: h */
-    public float f79077h;
-
-    /* renamed from: i */
-    public float f79078i;
-
-    /* renamed from: j */
-    public float f79079j;
-
-    /* renamed from: k */
-    public boolean f79080k;
-
-    /* renamed from: l */
-    public float f79081l;
+    @Override // android.view.View
+    public final boolean onTouchEvent(MotionEvent motionEvent) {
+        return this.f80462L.f84450I.m10041a(this, motionEvent);
+    }
 }

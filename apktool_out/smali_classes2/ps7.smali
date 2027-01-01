@@ -1,186 +1,247 @@
-.class public final Lps7;
-.super Lm49;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lps7;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ltwe;
 
 
 # instance fields
-.field public final synthetic c:Landroid/content/Context;
+.field public final synthetic a:B
 
-.field public final synthetic d:Lrs7;
+.field public final synthetic b:Landroid/content/Context;
+
+.field public final synthetic c:I
+
+.field public final synthetic d:Ls7e;
+
+.field public final synthetic e:Lbs7;
+
+.field public final synthetic f:Ljava/lang/Boolean;
 
 
 # direct methods
-.method public constructor <init>(Lrs7;Landroid/content/Context;)V
+.method public synthetic constructor <init>(Landroid/content/Context;ILs7e;Lbs7;Ljava/lang/Boolean;B)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lps7;->d:Lrs7;
+    iput-byte p6, p0, Lps7;->a:B
 
     .line 2
     .line 3
-    iput-object p2, p0, Lps7;->c:Landroid/content/Context;
+    iput-object p1, p0, Lps7;->b:Landroid/content/Context;
 
     .line 4
     .line 5
-    invoke-direct {p0}, Lm49;-><init>()V
+    iput p2, p0, Lps7;->c:I
 
     .line 6
     .line 7
+    iput-object p3, p0, Lps7;->d:Ls7e;
+
     .line 8
+    .line 9
+    iput-object p4, p0, Lps7;->e:Lbs7;
+
+    .line 10
+    .line 11
+    iput-object p5, p0, Lps7;->f:Ljava/lang/Boolean;
+
+    .line 12
+    .line 13
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 14
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final t(Lj59;I)V
-    .locals 3
+.method public final a(Ljava/lang/Object;)V
+    .locals 14
 
     .line 1
-    iget-object p1, p1, Lj59;->a:Landroid/view/View;
+    iget-byte v0, p0, Lps7;->a:B
 
     .line 2
     .line 3
-    check-cast p1, Lqs7;
+    iget-object v1, p0, Lps7;->e:Lbs7;
 
     .line 4
     .line 5
-    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    packed-switch v0, :pswitch_data_0
 
     .line 6
     .line 7
     .line 8
-    move-result-object v0
+    move-object v6, p1
 
     .line 9
-    iget-object p0, p0, Lps7;->d:Lrs7;
+    check-cast v6, Ljava/lang/String;
 
     .line 10
     .line 11
-    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v1}, Lbs7;->i()Lq01;
 
     .line 12
     .line 13
     .line 14
-    move-result v1
+    move-result-object v5
 
     .line 15
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
+    iget-object v2, p0, Lps7;->b:Landroid/content/Context;
 
     .line 16
     .line 17
-    .line 18
-    move-result v2
+    iget v3, p0, Lps7;->c:I
 
+    .line 18
     .line 19
-    sub-int/2addr v1, v2
+    iget-object v4, p0, Lps7;->d:Ls7e;
 
     .line 20
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
-
     .line 21
+    iget-object v7, p0, Lps7;->f:Ljava/lang/Boolean;
+
     .line 22
     .line 23
-    move-result v2
+    invoke-static/range {v2 .. v7}, Lct7;->v(Landroid/content/Context;ILs7e;Lq01;Ljava/lang/String;Ljava/lang/Boolean;)V
 
     .line 24
-    sub-int/2addr v1, v2
-
     .line 25
-    div-int/lit8 v1, v1, 0x2
-
     .line 26
+    return-void
+
     .line 27
-    iput v1, v0, Landroid/view/ViewGroup$LayoutParams;->height:I
+    :pswitch_0
+    move-object v12, p1
 
     .line 28
+    check-cast v12, Ljava/lang/String;
+
     .line 29
-    iget-object v0, p0, Lrs7;->j3:Lq48;
-
     .line 30
-    .line 31
-    if-eqz v0, :cond_1
+    invoke-virtual {v1}, Lbs7;->i()Lq01;
 
+    .line 31
     .line 32
     .line 33
-    invoke-virtual {v0, p2}, Lq48;->b(I)I
+    move-result-object v11
 
     .line 34
+    iget-object v8, p0, Lps7;->b:Landroid/content/Context;
+
     .line 35
     .line 36
-    move-result v0
+    iget v9, p0, Lps7;->c:I
 
     .line 37
-    iput v0, p1, Lqs7;->a:I
-
     .line 38
-    .line 39
-    invoke-virtual {p1}, Landroid/view/View;->invalidate()V
+    iget-object v10, p0, Lps7;->d:Ls7e;
 
+    .line 39
     .line 40
+    iget-object v13, p0, Lps7;->f:Ljava/lang/Boolean;
+
     .line 41
     .line 42
-    iget p0, p0, Lrs7;->i3:I
+    invoke-static/range {v8 .. v13}, Lct7;->v(Landroid/content/Context;ILs7e;Lq01;Ljava/lang/String;Ljava/lang/Boolean;)V
 
     .line 43
     .line 44
-    if-ne p0, p2, :cond_0
-
     .line 45
+    return-void
+
     .line 46
-    const/high16 p0, 0x3f800000    # 1.0f
+    :pswitch_1
+    move-object v4, p1
 
     .line 47
-    .line 48
-    goto :goto_0
+    check-cast v4, Ljava/lang/String;
 
+    .line 48
     .line 49
-    :cond_0
-    const/4 p0, 0x0
+    invoke-virtual {v1}, Lbs7;->i()Lq01;
 
     .line 50
-    :goto_0
-    iput p0, p1, Lqs7;->b:F
-
     .line 51
     .line 52
-    invoke-virtual {p1}, Landroid/view/View;->invalidate()V
+    move-result-object v3
 
     .line 53
+    iget-object v0, p0, Lps7;->b:Landroid/content/Context;
+
     .line 54
     .line 55
-    :cond_1
+    iget v1, p0, Lps7;->c:I
+
+    .line 56
+    .line 57
+    iget-object v2, p0, Lps7;->d:Ls7e;
+
+    .line 58
+    .line 59
+    iget-object v5, p0, Lps7;->f:Ljava/lang/Boolean;
+
+    .line 60
+    .line 61
+    invoke-static/range {v0 .. v5}, Lct7;->v(Landroid/content/Context;ILs7e;Lq01;Ljava/lang/String;Ljava/lang/Boolean;)V
+
+    .line 62
+    .line 63
+    .line 64
     return-void
-.end method
 
-.method public final x(Landroid/view/ViewGroup;I)Lj59;
-    .locals 1
+    .line 65
+    :pswitch_2
+    move-object v10, p1
 
-    .line 1
-    new-instance p1, Lr39;
+    .line 66
+    check-cast v10, Ljava/lang/String;
 
-    .line 2
-    .line 3
-    new-instance p2, Lqs7;
+    .line 67
+    .line 68
+    invoke-virtual {v1}, Lbs7;->i()Lq01;
 
-    .line 4
-    .line 5
-    iget-object v0, p0, Lps7;->d:Lrs7;
+    .line 69
+    .line 70
+    .line 71
+    move-result-object v9
 
-    .line 6
-    .line 7
-    iget-object p0, p0, Lps7;->c:Landroid/content/Context;
+    .line 72
+    iget-object v6, p0, Lps7;->b:Landroid/content/Context;
 
-    .line 8
-    .line 9
-    invoke-direct {p2, v0, p0}, Lqs7;-><init>(Lrs7;Landroid/content/Context;)V
+    .line 73
+    .line 74
+    iget v7, p0, Lps7;->c:I
 
-    .line 10
-    .line 11
-    .line 12
-    invoke-direct {p1, p2}, Lj59;-><init>(Landroid/view/View;)V
+    .line 75
+    .line 76
+    iget-object v8, p0, Lps7;->d:Ls7e;
 
-    .line 13
-    .line 14
-    .line 15
-    return-object p1
+    .line 77
+    .line 78
+    iget-object v11, p0, Lps7;->f:Ljava/lang/Boolean;
+
+    .line 79
+    .line 80
+    invoke-static/range {v6 .. v11}, Lct7;->v(Landroid/content/Context;ILs7e;Lq01;Ljava/lang/String;Ljava/lang/Boolean;)V
+
+    .line 81
+    .line 82
+    .line 83
+    return-void
+
+    .line 84
+    nop
+
+    .line 85
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

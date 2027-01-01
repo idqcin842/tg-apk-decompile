@@ -1,29 +1,31 @@
 package p000;
 
-import android.content.Context;
-import android.hardware.biometrics.BiometricManager;
-import android.hardware.biometrics.BiometricPrompt;
-import java.lang.reflect.Method;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class jg0 {
+public final class jg0 {
+
     /* renamed from: a */
-    public static int m13251a(BiometricManager biometricManager) {
-        return biometricManager.canAuthenticate();
-    }
+    public int f34066a;
 
     /* renamed from: b */
-    public static BiometricManager m13252b(Context context) {
-        return (BiometricManager) context.getSystemService(BiometricManager.class);
-    }
+    public int f34067b;
 
     /* renamed from: c */
-    public static Method m13253c() {
-        try {
-            return BiometricManager.class.getMethod("canAuthenticate", BiometricPrompt.CryptoObject.class);
-        } catch (NoSuchMethodException unused) {
-            return null;
-        }
+    public String f34068c;
+
+    /* renamed from: a */
+    public static C0230d1 m13126a() {
+        C0230d1 c0230d1 = new C0230d1();
+        c0230d1.f10370b = 0;
+        c0230d1.f10371c = "";
+        return c0230d1;
+    }
+
+    public final String toString() {
+        int i = this.f34066a;
+        int i2 = c7g.f7743a;
+        v8g v8gVar = n1g.f45538c;
+        Integer valueOf = Integer.valueOf(i);
+        return hb4.m10336s("Response Code: ", (!v8gVar.containsKey(valueOf) ? n1g.RESPONSE_CODE_UNSPECIFIED : (n1g) v8gVar.get(valueOf)).toString(), ", Debug Message: ", this.f34068c);
     }
 }

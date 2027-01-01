@@ -1,25 +1,9 @@
 package p000;
 
-import java.util.Arrays;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class uxe {
+public abstract class uxe extends zb9 {
 
     /* renamed from: a */
-    public final Float f74696a;
-
-    public final boolean equals(Object obj) {
-        if (obj == this) {
-            return true;
-        }
-        if (obj instanceof uxe) {
-            return aqe.m1694a(null, null) && aqe.m1694a(this.f74696a, ((uxe) obj).f74696a) && aqe.m1694a(null, null);
-        }
-        return false;
-    }
-
-    public final int hashCode() {
-        return Arrays.hashCode(new Object[]{null, this.f74696a, null});
-    }
+    public static final /* synthetic */ int f76833a = 0;
 }

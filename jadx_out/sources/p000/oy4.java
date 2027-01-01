@@ -1,141 +1,189 @@
 package p000;
 
-import java.util.ArrayList;
-import org.telegram.p006ui.Wallet.C1269b;
-import org.telegram.p006ui.Wallet.C1270c;
-import org.telegram.tgnet.ConnectionsManager;
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_wallet;
+import android.graphics.BlendMode;
+import android.graphics.Canvas;
+import android.graphics.LinearGradient;
+import android.graphics.Matrix;
+import android.graphics.Paint;
+import android.graphics.RecordingCanvas;
+import android.graphics.Rect;
+import android.graphics.RectF;
+import android.graphics.RenderNode;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final /* synthetic */ class oy4 implements q8c {
+public final class oy4 extends x8h {
 
     /* renamed from: a */
-    public final /* synthetic */ C1270c f55618a;
+    public final RenderNode f57421a = new RenderNode("glass-fade-content");
 
     /* renamed from: b */
-    public final /* synthetic */ yk1 f55619b;
+    public final RenderNode f57422b = new RenderNode("glass-fade-overlay");
 
     /* renamed from: c */
-    public final /* synthetic */ h5a f55620c;
+    public final Paint f57423c;
 
     /* renamed from: d */
-    public final /* synthetic */ w07 f55621d;
+    public final Paint f57424d;
 
     /* renamed from: e */
-    public final /* synthetic */ TL_wallet.walletTransaction f55622e;
+    public final Matrix f57425e;
 
     /* renamed from: f */
-    public final /* synthetic */ String f55623f;
+    public LinearGradient f57426f;
 
     /* renamed from: g */
-    public final /* synthetic */ C1269b f55624g;
+    public int f57427g;
 
     /* renamed from: h */
-    public final /* synthetic */ long f55625h;
+    public int f57428h;
 
     /* renamed from: i */
-    public final /* synthetic */ TLRPC.User f55626i;
+    public int f57429i;
 
     /* renamed from: j */
-    public final /* synthetic */ ez4 f55627j;
+    public final /* synthetic */ qy4 f57430j;
 
-    public /* synthetic */ oy4(C1270c c1270c, yk1 yk1Var, h5a h5aVar, w07 w07Var, TL_wallet.walletTransaction wallettransaction, String str, C1269b c1269b, long j, TLRPC.User user, ez4 ez4Var) {
-        this.f55618a = c1270c;
-        this.f55619b = yk1Var;
-        this.f55620c = h5aVar;
-        this.f55621d = w07Var;
-        this.f55622e = wallettransaction;
-        this.f55623f = str;
-        this.f55624g = c1269b;
-        this.f55625h = j;
-        this.f55626i = user;
-        this.f55627j = ez4Var;
+    public oy4(qy4 qy4Var) {
+        BlendMode blendMode;
+        this.f57430j = qy4Var;
+        Paint paint = new Paint();
+        this.f57423c = paint;
+        this.f57424d = new Paint(1);
+        this.f57425e = new Matrix();
+        this.f57427g = -1;
+        this.f57428h = -1;
+        blendMode = BlendMode.DST_IN;
+        paint.setBlendMode(blendMode);
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:22:0x00b1  */
-    /* JADX WARN: Removed duplicated region for block: B:25:0x00dd  */
-    /* JADX WARN: Removed duplicated region for block: B:28:0x00b3  */
-    @Override // p000.q8c
+    @Override // p000.x8h
     /* renamed from: a */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final void mo812a(Object obj, Object obj2, Object obj3) {
-        boolean z;
-        C1270c c1270c = this.f55618a;
-        yk1 yk1Var = this.f55619b;
-        h5a h5aVar = this.f55620c;
-        w07 w07Var = this.f55621d;
-        TL_wallet.walletTransaction wallettransaction = this.f55622e;
-        String str = this.f55623f;
-        C1269b c1269b = this.f55624g;
-        long j = this.f55625h;
-        TLRPC.User user = this.f55626i;
-        ez4 ez4Var = this.f55627j;
-        TL_wallet.sendTransfer sendtransfer = (TL_wallet.sendTransfer) obj;
-        String str2 = (String) obj2;
-        String str3 = (String) obj3;
-        if (sendtransfer == null) {
-            yk1Var.run();
-            h5aVar.m10204k(w07Var, null, false);
-            if (str3 == null) {
-                str3 = "NULL_ERROR";
-            }
-            C1270c.m20443m("failed sending: ".concat(str3));
-            return;
+    public final void mo18186a(Rect rect, RectF rectF) {
+        float f;
+        float f2;
+        int i;
+        int i2;
+        float f3;
+        int i3;
+        int i4;
+        float f4;
+        float f5;
+        qy4 qy4Var = this.f57430j;
+        ly4 ly4Var = qy4Var.f64174h;
+        int i5 = (ly4Var == null || !ly4Var.mo12206g() || ly4Var.mo12204e() <= 0) ? 0 : 1;
+        if (i5 != 0) {
+            int mo12204e = ly4Var.mo12204e();
+            float f6 = i5 * mo12204e;
+            f = qy4.m25163k(rectF.left, ly4Var.mo12205f(), mo12204e) - f6;
+            f2 = qy4.m25163k(rectF.top, ly4Var.mo12202a(), mo12204e) - f6;
+            i = mo12204e;
+        } else {
+            f = rectF.left;
+            f2 = rectF.top;
+            i = 1;
         }
-        if (str2 != null) {
-            wallettransaction.comment = str2;
-            wallettransaction.comment_encrypted = true;
+        float f7 = f - rectF.left;
+        float f8 = f2 - rectF.top;
+        float f9 = i;
+        int ceil = ((int) Math.ceil((rectF.right - f) / f9)) + i5;
+        int ceil2 = ((int) Math.ceil((rectF.bottom - f2) / f9)) + i5;
+        int ceil3 = (int) Math.ceil(rect.width() / f9);
+        int ceil4 = (int) Math.ceil(rect.height() / f9);
+        boolean z = qy4Var.f64178w;
+        Paint paint = this.f57423c;
+        if (!z && this.f57427g == rect.width() && this.f57428h == rect.height() && this.f57429i == i) {
+            f3 = f2;
+            i2 = i5;
+            f4 = f;
+            i4 = ceil;
+            i3 = ceil2;
+            f5 = 0.0f;
+        } else {
+            int i6 = qy4Var.f64180y;
+            float height = (i6 == 1 || i6 == 4) ? rect.height() : rect.width();
+            ry4 ry4Var = qy4Var.f64164H;
+            ry4Var.getClass();
+            i2 = i5;
+            f3 = f2;
+            i3 = ceil2;
+            i4 = ceil;
+            f4 = f;
+            f5 = 0.0f;
+            LinearGradient m25164l = qy4Var.m25164l(ry4Var, height, 0.0f, -1, i);
+            this.f57426f = m25164l;
+            paint.setShader(m25164l);
+            ry4 ry4Var2 = qy4Var.f64165I;
+            ry4Var2.getClass();
+            LinearGradient m25164l2 = qy4Var.m25164l(ry4Var2, height, 0.0f, qy4Var.f64168L, i);
+            this.f57422b.setPosition(0, 0, ceil3, ceil4);
+            this.f57422b.setPivotX(0.0f);
+            this.f57422b.setPivotY(0.0f);
+            this.f57422b.setScaleX(f9);
+            this.f57422b.setScaleY(f9);
+            Paint paint2 = this.f57424d;
+            paint2.setShader(m25164l2);
+            this.f57422b.beginRecording().drawRect(0.0f, 0.0f, ceil3, ceil4, paint2);
+            this.f57422b.endRecording();
+            paint2.setShader(null);
+            this.f57427g = rect.width();
+            this.f57428h = rect.height();
+            this.f57429i = i;
         }
-        if (C1270c.m20437b(c1270c.m20508y(), str)) {
-            sendtransfer.data_gasless = null;
+        Matrix matrix = this.f57425e;
+        matrix.setTranslate((-f7) / f9, (-f8) / f9);
+        this.f57426f.setLocalMatrix(matrix);
+        this.f57421a.setPosition(0, 0, i4, i3);
+        this.f57421a.setPivotX(f5);
+        this.f57421a.setPivotY(f5);
+        this.f57421a.setScaleX(f9);
+        this.f57421a.setScaleY(f9);
+        this.f57421a.setTranslationX(f7);
+        this.f57421a.setTranslationY(f8);
+        RecordingCanvas beginRecording = this.f57421a.beginRecording();
+        float f10 = i4;
+        float f11 = i3;
+        beginRecording.saveLayer(0.0f, 0.0f, f10, f11, null);
+        beginRecording.drawColor((qy4Var.f64168L & 16777215) | (-16777216));
+        if (i2 != 0) {
+            qy4Var.f64174h.mo12203d(f4, f3, i, beginRecording, rectF);
+        } else {
+            beginRecording.save();
+            beginRecording.translate(-rectF.left, -rectF.top);
+            qy4Var.f64173f.mo4250i(rectF.left, rectF.top, rectF.right, rectF.bottom, beginRecording);
+            beginRecording.restore();
         }
-        wallettransaction.comment_encrypted_preparing = false;
-        String str4 = wallettransaction.comment;
-        boolean z2 = wallettransaction.comment_encrypted;
-        if (w07Var != null) {
-            TLRPC.MessageAction messageAction = w07Var.f78764k.action;
-            if (messageAction instanceof TLRPC.TL_messageActionGramTransfer) {
-                TLRPC.TL_messageActionGramTransfer tL_messageActionGramTransfer = (TLRPC.TL_messageActionGramTransfer) messageAction;
-                tL_messageActionGramTransfer.comment = str4;
-                tL_messageActionGramTransfer.comment_encrypted = z2;
-                tL_messageActionGramTransfer.comment_encrypted_preparing = false;
-                w07Var.f78660M1 = true;
-                ArrayList arrayList = new ArrayList();
-                arrayList.add(w07Var.f78764k);
-                h5aVar.getMessagesStorage().m24477l1(arrayList, false, true, false, 0, false, 0, 0L);
-                z = false;
-                h5aVar.getNotificationCenter().m32473k(zk7.f90759n0, Long.valueOf(w07.m28783B0(w07Var.f78764k)), xf4.m30589t(w07Var));
-                wallettransaction.gasless = sendtransfer.data_gasless == null ? true : z;
-                wallettransaction.gaslessMessageBodyHash = sendtransfer.gaslessMessageBodyHash;
-                wallettransaction.normalMessageBodyHash = sendtransfer.normalMessageBodyHash;
-                c1269b.m20427l();
-                c1269b.m20426j();
-                sendtransfer.random_id = j;
-                sendtransfer.user_id = d97.m5125s1(c1270c.f54428a).m5387q1(user);
-                c1270c.m20487d0();
-                C1270c.m20434S("prepared sendTransfer, sending");
-                if (ez4Var != null) {
-                    ez4Var.f16961m = true;
-                }
-                ConnectionsManager.getInstance(c1270c.f54428a).sendRequestTyped(sendtransfer, new ExecutorC1125oc(z ? (byte) 1 : (byte) 0), new mj1(c1270c, wallettransaction, h5aVar, w07Var, yk1Var, (byte) 4));
-            }
-        }
-        z = false;
-        wallettransaction.gasless = sendtransfer.data_gasless == null ? true : z;
-        wallettransaction.gaslessMessageBodyHash = sendtransfer.gaslessMessageBodyHash;
-        wallettransaction.normalMessageBodyHash = sendtransfer.normalMessageBodyHash;
-        c1269b.m20427l();
-        c1269b.m20426j();
-        sendtransfer.random_id = j;
-        sendtransfer.user_id = d97.m5125s1(c1270c.f54428a).m5387q1(user);
-        c1270c.m20487d0();
-        C1270c.m20434S("prepared sendTransfer, sending");
-        if (ez4Var != null) {
-        }
-        ConnectionsManager.getInstance(c1270c.f54428a).sendRequestTyped(sendtransfer, new ExecutorC1125oc(z ? (byte) 1 : (byte) 0), new mj1(c1270c, wallettransaction, h5aVar, w07Var, yk1Var, (byte) 4));
+        beginRecording.drawRect(0.0f, 0.0f, f10, f11, paint);
+        beginRecording.restore();
+        this.f57421a.endRecording();
+        qy4Var.f64178w = false;
+    }
+
+    @Override // p000.x8h
+    /* renamed from: b */
+    public final void mo17201b() {
+        this.f57421a.discardDisplayList();
+        this.f57422b.discardDisplayList();
+        this.f57427g = -1;
+    }
+
+    @Override // p000.x8h
+    /* renamed from: c */
+    public final void mo17202c(Canvas canvas) {
+        canvas.drawRenderNode(this.f57421a);
+        canvas.drawRenderNode(this.f57422b);
+    }
+
+    @Override // p000.x8h
+    /* renamed from: d */
+    public final boolean mo18187d() {
+        return this.f57421a.hasDisplayList() && this.f57422b.hasDisplayList();
+    }
+
+    @Override // p000.x8h
+    /* renamed from: e */
+    public final void mo17203e(float f) {
+        this.f57421a.setAlpha(f);
+        this.f57422b.setAlpha(f);
     }
 }

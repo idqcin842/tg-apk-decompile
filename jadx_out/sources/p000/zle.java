@@ -1,112 +1,72 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.util.Arrays;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class zle extends l2e {
-    private static final zle zzb;
-    private int zzd;
-    private String zze = "";
-    private String zzf = "";
-    private String zzg = "";
-    private int zzh;
-    private long zzi;
-    private long zzj;
-    private boolean zzk;
-    private int zzl;
-    private int zzm;
-    private long zzn;
+public final class zle {
+
+    /* renamed from: f */
+    public static final String f93649f;
+
+    /* renamed from: g */
+    public static final String f93650g;
+
+    /* renamed from: h */
+    public static final String f93651h;
+
+    /* renamed from: i */
+    public static final String f93652i;
+
+    /* renamed from: a */
+    public final int f93653a;
+
+    /* renamed from: b */
+    public final ole f93654b;
+
+    /* renamed from: c */
+    public final boolean f93655c;
+
+    /* renamed from: d */
+    public final int[] f93656d;
+
+    /* renamed from: e */
+    public final boolean[] f93657e;
 
     static {
-        zle zleVar = new zle();
-        zzb = zleVar;
-        l2e.m14582k(zle.class, zleVar);
+        String str = jwe.f35409a;
+        f93649f = "0";
+        f93650g = "1";
+        f93651h = "3";
+        f93652i = "4";
     }
 
-    /* renamed from: n */
-    public static /* synthetic */ void m32486n(zle zleVar, int i) {
-        zleVar.zzd |= 128;
-        zleVar.zzl = i;
-    }
-
-    /* renamed from: o */
-    public static /* synthetic */ void m32487o(zle zleVar, int i) {
-        zleVar.zzd |= 256;
-        zleVar.zzm = i;
-    }
-
-    /* renamed from: p */
-    public static /* synthetic */ void m32488p(zle zleVar, int i) {
-        zleVar.zzd |= 8;
-        zleVar.zzh = i;
-    }
-
-    /* renamed from: q */
-    public static /* synthetic */ void m32489q(zle zleVar, long j) {
-        zleVar.zzd |= 16;
-        zleVar.zzi = j;
-    }
-
-    /* renamed from: r */
-    public static /* synthetic */ void m32490r(zle zleVar, long j) {
-        zleVar.zzd |= 32;
-        zleVar.zzj = j;
-    }
-
-    /* renamed from: s */
-    public static /* synthetic */ void m32491s(zle zleVar) {
-        zleVar.zzd |= 512;
-        zleVar.zzn = 772604006L;
-    }
-
-    /* renamed from: t */
-    public static /* synthetic */ void m32492t(zle zleVar, String str) {
-        str.getClass();
-        zleVar.zzd |= 4;
-        zleVar.zzg = str;
-    }
-
-    /* renamed from: u */
-    public static /* synthetic */ void m32493u(zle zleVar) {
-        zleVar.zzd |= 64;
-        zleVar.zzk = false;
-    }
-
-    /* renamed from: v */
-    public static /* synthetic */ void m32494v(zle zleVar) {
-        zleVar.zzd |= 1;
-        zleVar.zze = "8.0.0";
-    }
-
-    /* renamed from: w */
-    public static /* synthetic */ void m32495w(zle zleVar, String str) {
-        zleVar.zzd |= 2;
-        zleVar.zzf = str;
-    }
-
-    /* renamed from: x */
-    public static ole m32496x() {
-        return (ole) zzb.m14585f();
-    }
-
-    @Override // p000.l2e
-    /* renamed from: d */
-    public final Object mo3204d(int i) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
+    public zle(ole oleVar, boolean z, int[] iArr, boolean[] zArr) {
+        int i = oleVar.f51229a;
+        this.f93653a = i;
+        boolean z2 = false;
+        fhh.m7046f(i == iArr.length && i == zArr.length);
+        this.f93654b = oleVar;
+        if (z && i > 1) {
+            z2 = true;
         }
-        if (i2 == 2) {
-            return new ibe(zzb, "\u0004\n\u0000\u0001\u0001\n\n\u0000\u0000\u0000\u0001ဈ\u0000\u0002ဈ\u0002\u0003င\u0003\u0004ဂ\u0004\u0005ဈ\u0001\u0006ဂ\u0005\u0007ဇ\u0006\bင\u0007\tင\b\nဂ\t", new Object[]{"zzd", "zze", "zzg", "zzh", "zzi", "zzf", "zzj", "zzk", "zzl", "zzm", "zzn"});
+        this.f93655c = z2;
+        this.f93656d = (int[]) iArr.clone();
+        this.f93657e = (boolean[]) zArr.clone();
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        if (i2 == 3) {
-            return new zle();
+        if (obj == null || zle.class != obj.getClass()) {
+            return false;
         }
-        if (i2 == 4) {
-            return new ole(zzb);
-        }
-        if (i2 == 5) {
-            return zzb;
-        }
-        throw null;
+        zle zleVar = (zle) obj;
+        return this.f93655c == zleVar.f93655c && this.f93654b.equals(zleVar.f93654b) && Arrays.equals(this.f93656d, zleVar.f93656d) && Arrays.equals(this.f93657e, zleVar.f93657e);
+    }
+
+    public final int hashCode() {
+        return Arrays.hashCode(this.f93657e) + ((Arrays.hashCode(this.f93656d) + (((this.f93654b.hashCode() * 31) + (this.f93655c ? 1 : 0)) * 31)) * 31);
     }
 }

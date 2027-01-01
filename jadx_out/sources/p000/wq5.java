@@ -1,17 +1,28 @@
 package p000;
 
-import androidx.recyclerview.widget.RecyclerView;
+import java.util.concurrent.locks.AbstractOwnableSynchronizer;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public abstract class wq5 extends uq5 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class wq5 extends AbstractOwnableSynchronizer implements Runnable {
 
-    /* renamed from: e */
-    public byte f81230e;
+    /* renamed from: a */
+    public final bqe f83588a;
 
-    @Override // p000.uq5
-    /* renamed from: f */
-    public final int mo6504f(RecyclerView recyclerView, j59 j59Var) {
-        return uq5.m26975m(j59Var.f33193f == 3 ? (byte) 0 : ((v0b) this).f81230e, 0);
+    public wq5(bqe bqeVar) {
+        this.f83588a = bqeVar;
+    }
+
+    /* renamed from: a */
+    public final void m31266a(Thread thread) {
+        setExclusiveOwnerThread(thread);
+    }
+
+    public final String toString() {
+        return this.f83588a.toString();
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
     }
 }

@@ -1,49 +1,26 @@
 package p000;
 
-import java.util.concurrent.Callable;
-import java.util.concurrent.Executors;
-import java.util.concurrent.ScheduledExecutorService;
-import java.util.concurrent.ScheduledFuture;
-import java.util.concurrent.TimeUnit;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class id7 extends fd7 implements ScheduledExecutorService {
+public enum id7 implements pv8 {
+    /* JADX INFO: Fake field, exist only in values array */
+    UNKNOWN_EVENT(0),
+    MESSAGE_DELIVERED(1),
+    /* JADX INFO: Fake field, exist only in values array */
+    MESSAGE_OPEN(2);
 
-    /* renamed from: b */
-    public final ScheduledExecutorService f29744b;
 
-    public id7(ScheduledExecutorService scheduledExecutorService) {
-        super(scheduledExecutorService);
-        this.f29744b = scheduledExecutorService;
+    /* renamed from: a */
+    public final byte f30088a;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    id7(int i) {
+        this.f30088a = i;
     }
 
-    @Override // p000.fd7, java.lang.AutoCloseable
-    public final /* synthetic */ void close() {
-        AbstractC1747y2.m31283g(this);
-    }
-
-    @Override // java.util.concurrent.ScheduledExecutorService
-    public final ScheduledFuture schedule(Runnable runnable, long j, TimeUnit timeUnit) {
-        j2c j2cVar = new j2c(Executors.callable(runnable, null));
-        return new gd7(j2cVar, this.f29744b.schedule(j2cVar, j, timeUnit));
-    }
-
-    @Override // java.util.concurrent.ScheduledExecutorService
-    public final ScheduledFuture scheduleAtFixedRate(Runnable runnable, long j, long j2, TimeUnit timeUnit) {
-        hd7 hd7Var = new hd7(runnable);
-        return new gd7(hd7Var, this.f29744b.scheduleAtFixedRate(hd7Var, j, j2, timeUnit));
-    }
-
-    @Override // java.util.concurrent.ScheduledExecutorService
-    public final ScheduledFuture scheduleWithFixedDelay(Runnable runnable, long j, long j2, TimeUnit timeUnit) {
-        hd7 hd7Var = new hd7(runnable);
-        return new gd7(hd7Var, this.f29744b.scheduleWithFixedDelay(hd7Var, j, j2, timeUnit));
-    }
-
-    @Override // java.util.concurrent.ScheduledExecutorService
-    public final ScheduledFuture schedule(Callable callable, long j, TimeUnit timeUnit) {
-        j2c j2cVar = new j2c(callable);
-        return new gd7(j2cVar, this.f29744b.schedule(j2cVar, j, timeUnit));
+    @Override // p000.pv8
+    /* renamed from: a */
+    public final int mo11754a() {
+        return this.f30088a;
     }
 }

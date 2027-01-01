@@ -1,25 +1,24 @@
 package p000;
 
-import java.nio.ByteBuffer;
+import android.os.Parcel;
+import android.os.Parcelable;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class fd0 {
+public final class fd0 extends AbstractC0005a4 {
+    public static final Parcelable.Creator<fd0> CREATOR = new h7h((byte) 15);
 
     /* renamed from: a */
-    public int f18136a;
+    public String f18071a;
 
     /* renamed from: b */
-    public int f18137b;
+    public String f18072b;
 
-    /* renamed from: c */
-    public int f18138c;
-
-    /* renamed from: a */
-    public final int m7399a() {
-        return this.f18137b + 1 + this.f18138c;
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14524l(parcel, 2, this.f18071a);
+        kjh.m14524l(parcel, 3, this.f18072b);
+        kjh.m14531s(parcel, m14530r);
     }
-
-    /* renamed from: b */
-    public abstract void mo6158b(ByteBuffer byteBuffer);
 }

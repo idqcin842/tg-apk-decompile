@@ -1,100 +1,68 @@
 package p000;
 
-import android.graphics.Paint;
-import android.graphics.Path;
-import android.graphics.RectF;
+import android.os.Parcel;
+import android.os.Parcelable;
+import com.google.android.gms.maps.model.LatLng;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class mf2 {
+public final class mf2 extends AbstractC0005a4 {
+    public static final Parcelable.Creator<mf2> CREATOR = new n6g((byte) 2);
 
     /* renamed from: a */
-    public final RectF f42182a = new RectF();
+    public LatLng f43736a;
 
     /* renamed from: b */
-    public final Paint f42183b;
+    public double f43737b;
 
     /* renamed from: c */
-    public final Paint f42184c;
+    public float f43738c;
 
     /* renamed from: d */
-    public final Paint f42185d;
+    public int f43739d;
 
     /* renamed from: e */
-    public float f42186e;
+    public int f43740e;
 
     /* renamed from: f */
-    public float f42187f;
-
-    /* renamed from: g */
-    public float f42188g;
+    public float f43741f;
 
     /* renamed from: h */
-    public float f42189h;
-
-    /* renamed from: i */
-    public int[] f42190i;
-
-    /* renamed from: j */
-    public int f42191j;
-
-    /* renamed from: k */
-    public float f42192k;
-
-    /* renamed from: l */
-    public float f42193l;
-
-    /* renamed from: m */
-    public float f42194m;
+    public boolean f43742h;
 
     /* renamed from: n */
-    public boolean f42195n;
-
-    /* renamed from: o */
-    Path f42196o;
-
-    /* renamed from: p */
-    public float f42197p;
-
-    /* renamed from: q */
-    public float f42198q;
+    public boolean f43743n;
 
     /* renamed from: r */
-    public int f42199r;
+    public ArrayList f43744r;
 
-    /* renamed from: s */
-    public int f42200s;
-
-    /* renamed from: t */
-    public int f42201t;
-
-    /* renamed from: u */
-    public int f42202u;
-
-    public mf2() {
-        Paint paint = new Paint();
-        this.f42183b = paint;
-        Paint paint2 = new Paint();
-        this.f42184c = paint2;
-        Paint paint3 = new Paint();
-        this.f42185d = paint3;
-        this.f42186e = 0.0f;
-        this.f42187f = 0.0f;
-        this.f42188g = 0.0f;
-        this.f42189h = 5.0f;
-        this.f42197p = 1.0f;
-        this.f42201t = zk7.f90703d4;
-        paint.setStrokeCap(Paint.Cap.SQUARE);
-        paint.setAntiAlias(true);
-        paint.setStyle(Paint.Style.STROKE);
-        paint2.setStyle(Paint.Style.FILL);
-        paint2.setAntiAlias(true);
-        paint3.setColor(0);
-    }
-
-    /* renamed from: a */
-    public final void m15596a(int i) {
-        this.f42191j = i;
-        this.f42202u = this.f42190i[i];
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14523k(parcel, 2, this.f43736a, i);
+        double d = this.f43737b;
+        kjh.m14529q(parcel, 3, 8);
+        parcel.writeDouble(d);
+        float f = this.f43738c;
+        kjh.m14529q(parcel, 4, 4);
+        parcel.writeFloat(f);
+        int i2 = this.f43739d;
+        kjh.m14529q(parcel, 5, 4);
+        parcel.writeInt(i2);
+        int i3 = this.f43740e;
+        kjh.m14529q(parcel, 6, 4);
+        parcel.writeInt(i3);
+        float f2 = this.f43741f;
+        kjh.m14529q(parcel, 7, 4);
+        parcel.writeFloat(f2);
+        boolean z = this.f43742h;
+        kjh.m14529q(parcel, 8, 4);
+        parcel.writeInt(z ? 1 : 0);
+        boolean z2 = this.f43743n;
+        kjh.m14529q(parcel, 9, 4);
+        parcel.writeInt(z2 ? 1 : 0);
+        kjh.m14528p(parcel, 10, this.f43744r);
+        kjh.m14531s(parcel, m14530r);
     }
 }

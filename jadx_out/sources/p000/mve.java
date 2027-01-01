@@ -1,24 +1,34 @@
 package p000;
 
-import android.graphics.Bitmap;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.Rect;
+import android.os.Parcel;
+import android.os.Parcelable;
+import java.util.Arrays;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public abstract class mve {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class mve extends AbstractC0005a4 {
+    public static final Parcelable.Creator<mve> CREATOR = new tzf((byte) 20);
+
     /* renamed from: a */
-    public static int m15965a(xc7 xc7Var) {
-        xc7Var.getClass();
-        return Math.max(1, (int) Math.ceil(0.5f * AbstractC1097nl.f46117p)) + (((int) Math.ceil(1.9f * AbstractC1097nl.f46117p)) << 1);
+    public final boolean f45137a;
+
+    public mve(boolean z) {
+        this.f45137a = z;
     }
 
-    /* renamed from: b */
-    public static void m15966b(Canvas canvas, Bitmap bitmap, int i, float f, float f2, int i2, int i3, Paint paint) {
-        int min = Math.min(i, bitmap.getWidth());
-        int i4 = (int) f;
-        int i5 = (int) f2;
-        canvas.drawBitmap(bitmap, new Rect(0, i2, min, i2 + i3), new Rect(i4, i5, min + i4, i3 + i5), paint);
+    public final boolean equals(Object obj) {
+        return (obj instanceof mve) && this.f45137a == ((mve) obj).f45137a;
+    }
+
+    public final int hashCode() {
+        return Arrays.hashCode(new Object[]{Boolean.valueOf(this.f45137a)});
+    }
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14529q(parcel, 1, 4);
+        parcel.writeInt(this.f45137a ? 1 : 0);
+        kjh.m14531s(parcel, m14530r);
     }
 }

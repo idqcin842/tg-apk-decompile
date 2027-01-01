@@ -1,14 +1,10 @@
 package p000;
 
-import android.animation.AnimatorSet;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class rw7 {
-
-    /* renamed from: a */
-    public AnimatorSet f64662a;
-
-    /* renamed from: b */
-    public float f64663b;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class rw7 extends p0b {
+    @Override // p000.p0b
+    /* renamed from: q */
+    public final void mo5549q(u09 u09Var) {
+    }
 }

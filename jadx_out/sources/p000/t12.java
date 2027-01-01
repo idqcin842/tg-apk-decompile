@@ -1,61 +1,49 @@
 package p000;
 
-import android.content.Context;
-import android.widget.TextView;
+import android.view.View;
+import org.telegram.p006ui.Components.ChatAttachAlertPhotoLayout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class t12 extends a96 {
+public final /* synthetic */ class t12 implements dr2 {
 
-    /* renamed from: E */
-    public final /* synthetic */ byte f68992E = 0;
+    /* renamed from: a */
+    public final /* synthetic */ byte f70893a;
 
-    /* renamed from: F */
-    public final /* synthetic */ vk7 f68993F;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public t12(y86 y86Var, Context context, ckb ckbVar, boolean z) {
-        super(ckbVar, context, false, z);
-        this.f68993F = y86Var;
+    public /* synthetic */ t12(byte b) {
+        this.f70893a = b;
     }
 
-    @Override // p000.m49
-    /* renamed from: f */
-    public final void mo2207f() {
-        byte b = this.f68992E;
-        vk7 vk7Var = this.f68993F;
-        switch (b) {
+    @Override // p000.dr2
+    public final void accept(Object obj) {
+        switch (this.f70893a) {
             case 0:
-                w12 w12Var = (w12) vk7Var;
-                t12 t12Var = w12Var.f78920i0;
-                aia aiaVar = w12Var.f78888N;
-                if (aiaVar != null) {
-                    aiaVar.setShowSearchProgress(t12Var.f1579w);
+                View view = (View) obj;
+                boolean z = ChatAttachAlertPhotoLayout.f53147T1;
+                if (view instanceof n78) {
+                    n78 n78Var = (n78) view;
+                    n78Var.m17442g(n78Var.getPhotoEntry() != null && n78Var.getPhotoEntry().f23112M, Float.valueOf(250.0f));
+                    n78Var.setHighQuality(n78Var.getPhotoEntry() != null && n78Var.getPhotoEntry().m973c());
+                    n78Var.m17445j(n78Var.getPhotoEntry() != null ? n78Var.getPhotoEntry().f23113N : 0L, ChatAttachAlertPhotoLayout.f53149V1.size() > 1);
+                    break;
                 }
-                TextView textView = w12Var.f78886M;
-                if (textView != null) {
-                    textView.setText(s76.m24215a0(null, null, 2131747844, t12Var.f1575h));
+                break;
+            case 1:
+                break;
+            case 2:
+                View view2 = (View) obj;
+                if (view2 instanceof cv9) {
+                    ((cv9) view2).m4177a(false, true);
+                    break;
                 }
-                super.mo2207f();
                 break;
             default:
-                y86 y86Var = (y86) vk7Var;
-                aia aiaVar2 = y86Var.f86383r;
-                if (aiaVar2 != null) {
-                    aiaVar2.setShowSearchProgress(y86Var.f86347T.f1579w);
+                View view3 = (View) obj;
+                if (view3 instanceof cv9) {
+                    ((cv9) view3).m4177a(false, true);
+                    break;
                 }
-                TextView textView2 = y86Var.f86378n;
-                if (textView2 != null) {
-                    textView2.setText(s76.m24215a0(null, null, 2131747844, y86Var.f86347T.f1575h));
-                }
-                super.mo2207f();
                 break;
         }
-    }
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public t12(w12 w12Var, Context context, ckb ckbVar, boolean z) {
-        super(ckbVar, context, z, false);
-        this.f68993F = w12Var;
     }
 }

@@ -1,6 +1,6 @@
 .class Landroidx/car/app/navigation/INavigationHost$Stub$Proxy;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Landroidx/car/app/navigation/INavigationHost;
@@ -226,7 +226,7 @@
     throw p0
 .end method
 
-.method public updateTrip(Le01;)V
+.method public updateTrip(Lu01;)V
     .locals 4
 
     .line 1
@@ -271,7 +271,7 @@
     .line 19
     .line 20
     .line 21
-    iget-object p1, p1, Le01;->a:Landroid/os/Bundle;
+    iget-object p1, p1, Lu01;->a:Landroid/os/Bundle;
 
     .line 22
     .line 23

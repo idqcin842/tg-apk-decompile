@@ -1,22 +1,52 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class bxd implements lo7 {
+public final class bxd extends TLMethod {
+    public byte[] block;
+    public ysb call;
+    public int flags;
+    public String invite_hash;
+    public gub join_as;
+    public boolean muted;
+    public mmb params;
+    public byte[] public_key;
+    public boolean video_stopped;
 
-    /* renamed from: a */
-    public static final bxd f7146a = new bxd();
-
-    static {
-        eqb.m6874x(eqb.m6865o(r9d.class, new m8d(1)));
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return wnc.m31181a(inputSerializedData, i, z);
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "phone.joinGroupCall";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1883951017);
+        int flag = TLObject.setFlag(this.flags, 1, this.muted);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 4, this.video_stopped);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 2, this.invite_hash != null);
+        this.flags = flag3;
+        outputSerializedData.writeInt32(flag3);
+        this.call.serializeToStream(outputSerializedData);
+        this.join_as.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeString(this.invite_hash);
         }
-        throw null;
+        if (TLObject.hasFlag(this.flags, 8)) {
+            outputSerializedData.writeBytes(this.public_key);
+            outputSerializedData.writeByteArray(this.block);
+        }
+        this.params.serializeToStream(outputSerializedData);
     }
 }

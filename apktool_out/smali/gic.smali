@@ -1,89 +1,111 @@
-.class public final synthetic Lgic;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.class public final Lgic;
+.super Lrhc;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public channel_id:J
 
-.field public final synthetic b:Lorg/telegram/messenger/voip/VoIPService;
+.field public id:I
 
-.field public final synthetic c:Landroid/media/AudioManager;
-
-
-# direct methods
-.method public synthetic constructor <init>(Lorg/telegram/messenger/voip/VoIPService;Landroid/media/AudioManager;B)V
-    .locals 0
-
-    .line 1
-    iput-byte p3, p0, Lgic;->a:B
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lgic;->b:Lorg/telegram/messenger/voip/VoIPService;
-
-    .line 4
-    .line 5
-    iput-object p2, p0, Lgic;->c:Landroid/media/AudioManager;
-
-    .line 6
-    .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 8
-    .line 9
-    .line 10
-    return-void
-.end method
+.field public views:I
 
 
 # virtual methods
-.method public final run()V
-    .locals 2
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    iget-byte v0, p0, Lgic;->a:B
+    const-string p0, "updateChannelMessageViews"
 
     .line 2
     .line 3
-    iget-object v1, p0, Lgic;->c:Landroid/media/AudioManager;
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 2
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
+
+    .line 2
+    .line 3
     .line 4
+    move-result-wide v0
+
     .line 5
-    iget-object p0, p0, Lgic;->b:Lorg/telegram/messenger/voip/VoIPService;
+    iput-wide v0, p0, Lgic;->channel_id:J
 
     .line 6
     .line 7
-    packed-switch v0, :pswitch_data_0
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 8
     .line 9
     .line 10
-    invoke-static {p0, v1}, Lorg/telegram/messenger/voip/VoIPService;->Z(Lorg/telegram/messenger/voip/VoIPService;Landroid/media/AudioManager;)V
+    move-result v0
 
     .line 11
+    iput v0, p0, Lgic;->id:I
+
     .line 12
     .line 13
-    return-void
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 14
-    :pswitch_0
-    invoke-static {p0, v1}, Lorg/telegram/messenger/voip/VoIPService;->P(Lorg/telegram/messenger/voip/VoIPService;Landroid/media/AudioManager;)V
+    .line 15
+    .line 16
+    move-result p1
+
+    .line 17
+    iput p1, p0, Lgic;->views:I
+
+    .line 18
+    .line 19
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 2
+
+    .line 1
+    const v0, -0xdd953f8
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-wide v0, p0, Lgic;->channel_id:J
+
+    .line 8
+    .line 9
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
+
+    .line 10
+    .line 11
+    .line 12
+    iget v0, p0, Lgic;->id:I
+
+    .line 13
+    .line 14
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
     .line 15
     .line 16
     .line 17
-    return-void
+    iget p0, p0, Lgic;->views:I
 
     .line 18
-    nop
-
     .line 19
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 20
+    .line 21
+    .line 22
+    return-void
 .end method

@@ -1,10 +1,10 @@
 .class public Lorg/telegram/ui/web/BotWebViewContainer$BotWebViewProxy;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public a:Lps0;
+.field public a:Let0;
 
 
 # virtual methods
@@ -15,7 +15,7 @@
 
     .line 1
     :try_start_0
-    iget-object v0, p0, Lorg/telegram/ui/web/BotWebViewContainer$BotWebViewProxy;->a:Lps0;
+    iget-object v0, p0, Lorg/telegram/ui/web/BotWebViewContainer$BotWebViewProxy;->a:Let0;
 
     .line 2
     .line 3
@@ -27,7 +27,7 @@
 
     .line 6
     .line 7
-    invoke-static {p0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 8
     .line 9
@@ -36,20 +36,20 @@
 
     .line 11
     :cond_0
-    new-instance v0, Lao6;
+    new-instance v0, Lup6;
 
     .line 12
     .line 13
-    const/16 v1, 0x1d
+    const/16 v1, 0x1c
 
     .line 14
     .line 15
-    invoke-direct {v0, p0, p1, p2, v1}, Lao6;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, p1, p2, v1}, Lup6;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 16
     .line 17
     .line 18
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -63,7 +63,7 @@
     move-exception p0
 
     .line 23
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 24
     .line 25

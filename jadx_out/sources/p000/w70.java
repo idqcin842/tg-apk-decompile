@@ -1,51 +1,18 @@
 package p000;
 
-import android.util.JsonReader;
-import android.util.JsonToken;
-import java.io.BufferedReader;
-import java.io.IOException;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class w70 {
+public final class w70 implements jq7 {
 
     /* renamed from: a */
-    public final long f79778a;
+    public static final w70 f80873a = new w70();
 
-    public w70(long j) {
-        this.f79778a = j;
-    }
+    /* renamed from: b */
+    public static final m84 f80874b = new m84("storageMetrics", AbstractC0409hx.m11235p(AbstractC0409hx.m11234o(rv8.class, new C0300ez(1))));
 
+    @Override // p000.zz3
     /* renamed from: a */
-    public static w70 m29359a(BufferedReader bufferedReader) {
-        JsonReader jsonReader = new JsonReader(bufferedReader);
-        try {
-            jsonReader.beginObject();
-            while (jsonReader.hasNext()) {
-                if (jsonReader.nextName().equals("nextRequestWaitMillis")) {
-                    return jsonReader.peek() == JsonToken.STRING ? new w70(Long.parseLong(jsonReader.nextString())) : new w70(jsonReader.nextLong());
-                }
-                jsonReader.skipValue();
-            }
-            throw new IOException("Response is missing nextRequestWaitMillis field.");
-        } finally {
-            jsonReader.close();
-        }
-    }
-
-    public final boolean equals(Object obj) {
-        if (obj == this) {
-            return true;
-        }
-        return (obj instanceof w70) && this.f79778a == ((w70) obj).f79778a;
-    }
-
-    public final int hashCode() {
-        long j = this.f79778a;
-        return 1000003 ^ ((int) ((j >>> 32) ^ j));
-    }
-
-    public final String toString() {
-        return ws6.m29758p(new StringBuilder("LogResponse{nextRequestWaitMillis="), this.f79778a, "}");
+    public final void mo141a(Object obj, Object obj2) {
+        ((kq7) obj2).mo1799a(f80874b, ((vz4) obj).f80333a);
     }
 }

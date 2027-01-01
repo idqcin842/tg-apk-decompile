@@ -1,56 +1,67 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class afe implements lo7 {
+public enum afe extends mge {
+    public afe() {
+        super("BeforeAttributeValue", 36);
+    }
 
-    /* renamed from: a */
-    public static final afe f1775a = new afe();
-
-    /* renamed from: b */
-    public static final w64 f1776b = new w64("durationMs", AbstractC1442pw.m22213p(eqb.m6866p(cjd.class, new ygd(1))));
-
+    @Override // p000.mge
     /* renamed from: c */
-    public static final w64 f1777c = new w64("errorCode", AbstractC1442pw.m22213p(eqb.m6866p(cjd.class, new ygd(2))));
-
-    /* renamed from: d */
-    public static final w64 f1778d = new w64("isColdCall", AbstractC1442pw.m22213p(eqb.m6866p(cjd.class, new ygd(3))));
-
-    /* renamed from: e */
-    public static final w64 f1779e = new w64("autoManageModelOnBackground", AbstractC1442pw.m22213p(eqb.m6866p(cjd.class, new ygd(4))));
-
-    /* renamed from: f */
-    public static final w64 f1780f = new w64("autoManageModelOnLowMemory", AbstractC1442pw.m22213p(eqb.m6866p(cjd.class, new ygd(5))));
-
-    /* renamed from: g */
-    public static final w64 f1781g = new w64("isNnApiEnabled", AbstractC1442pw.m22213p(eqb.m6866p(cjd.class, new ygd(6))));
-
-    /* renamed from: h */
-    public static final w64 f1782h = new w64("eventsCount", AbstractC1442pw.m22213p(eqb.m6866p(cjd.class, new ygd(7))));
-
-    /* renamed from: i */
-    public static final w64 f1783i = new w64("otherErrors", AbstractC1442pw.m22213p(eqb.m6866p(cjd.class, new ygd(8))));
-
-    /* renamed from: j */
-    public static final w64 f1784j = new w64("remoteConfigValueForAcceleration", AbstractC1442pw.m22213p(eqb.m6866p(cjd.class, new ygd(9))));
-
-    /* renamed from: k */
-    public static final w64 f1785k = new w64("isAccelerated", AbstractC1442pw.m22213p(eqb.m6866p(cjd.class, new ygd(10))));
-
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final void mo111a(Object obj, Object obj2) {
-        k4f k4fVar = (k4f) obj;
-        mo7 mo7Var = (mo7) obj2;
-        mo7Var.mo6960a(f1776b, k4fVar.f35845a);
-        mo7Var.mo6960a(f1777c, k4fVar.f35846b);
-        mo7Var.mo6960a(f1778d, k4fVar.f35847c);
-        mo7Var.mo6960a(f1779e, null);
-        mo7Var.mo6960a(f1780f, null);
-        mo7Var.mo6960a(f1781g, null);
-        mo7Var.mo6960a(f1782h, null);
-        mo7Var.mo6960a(f1783i, null);
-        mo7Var.mo6960a(f1784j, null);
-        mo7Var.mo6960a(f1785k, null);
+    public final void mo649c(wde wdeVar, qh1 qh1Var) {
+        char m24817d = qh1Var.m24817d();
+        efe efeVar = mge.f43873g0;
+        if (m24817d == 0) {
+            wdeVar.m31005m(this);
+            wdeVar.f82672i.m25955v((char) 65533);
+            wdeVar.f82666c = efeVar;
+            return;
+        }
+        if (m24817d != ' ') {
+            if (m24817d == '\"') {
+                wdeVar.f82666c = mge.f43870e0;
+                return;
+            }
+            if (m24817d != '`') {
+                hee heeVar = mge.f43861a;
+                if (m24817d == 65535) {
+                    wdeVar.m31004l(this);
+                    wdeVar.m31003k();
+                    wdeVar.f82666c = heeVar;
+                    return;
+                }
+                if (m24817d == '\t' || m24817d == '\n' || m24817d == '\f' || m24817d == '\r') {
+                    return;
+                }
+                if (m24817d == '&') {
+                    qh1Var.m24830q();
+                    wdeVar.f82666c = efeVar;
+                    return;
+                }
+                if (m24817d == '\'') {
+                    wdeVar.f82666c = mge.f43872f0;
+                    return;
+                }
+                switch (m24817d) {
+                    case xm7.f86797v0 /* 60 */:
+                    case xm7.f86804w0 /* 61 */:
+                        break;
+                    case xm7.f86811x0 /* 62 */:
+                        wdeVar.m31005m(this);
+                        wdeVar.m31003k();
+                        wdeVar.f82666c = heeVar;
+                        break;
+                    default:
+                        qh1Var.m24830q();
+                        wdeVar.f82666c = efeVar;
+                        break;
+                }
+                return;
+            }
+            wdeVar.m31005m(this);
+            wdeVar.f82672i.m25955v(m24817d);
+            wdeVar.f82666c = efeVar;
+        }
     }
 }

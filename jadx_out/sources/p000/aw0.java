@@ -1,57 +1,42 @@
 package p000;
 
-import android.content.Context;
-import android.view.MotionEvent;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class aw0 extends jw9 {
+public final class aw0 {
 
-    /* renamed from: n0 */
-    public final /* synthetic */ byte f3805n0;
+    /* renamed from: a */
+    public boolean f3391a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public aw0(Context context, ylb ylbVar) {
-        super(ylbVar, context, false);
-        this.f3805n0 = (byte) 3;
+    /* renamed from: b */
+    public int f3392b;
+
+    /* renamed from: c */
+    public boolean f3393c;
+
+    /* renamed from: d */
+    public boolean f3394d;
+
+    /* renamed from: e */
+    public boolean f3395e;
+
+    /* renamed from: f */
+    public int f3396f;
+
+    /* renamed from: g */
+    public s7e f3397g;
+
+    public aw0(aw0 aw0Var) {
+        this.f3391a = aw0Var.f3391a;
+        this.f3392b = aw0Var.f3392b;
+        this.f3393c = aw0Var.f3393c;
+        this.f3394d = aw0Var.f3394d;
+        this.f3395e = aw0Var.f3395e;
+        this.f3396f = aw0Var.f3396f;
+        this.f3397g = aw0Var.f3397g;
     }
 
-    @Override // p000.jw9, android.view.View
-    public final boolean onTouchEvent(MotionEvent motionEvent) {
-        switch (this.f3805n0) {
-            case 0:
-                if (motionEvent.getAction() == 0) {
-                    getParent().requestDisallowInterceptTouchEvent(true);
-                }
-                break;
-            case 1:
-                if (motionEvent.getAction() == 0) {
-                    getParent().requestDisallowInterceptTouchEvent(true);
-                }
-                break;
-            case 2:
-                if (motionEvent.getAction() == 0) {
-                    getParent().requestDisallowInterceptTouchEvent(true);
-                }
-                break;
-            default:
-                if (motionEvent.getAction() == 0) {
-                    getParent().requestDisallowInterceptTouchEvent(true);
-                }
-                break;
-        }
-        return mo13602d(motionEvent);
-    }
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ aw0(Context context, boolean z, ckb ckbVar, byte b) {
-        super(ckbVar, context, z);
-        this.f3805n0 = b;
-    }
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ aw0(Context context) {
-        super(context);
-        this.f3805n0 = (byte) 1;
+    public aw0() {
+        this.f3392b = 1;
+        this.f3396f = 1;
     }
 }

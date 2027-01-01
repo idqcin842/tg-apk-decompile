@@ -1,83 +1,68 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.graphics.Canvas;
+import android.graphics.ColorFilter;
+import android.graphics.Paint;
+import android.graphics.Rect;
+import android.graphics.drawable.Drawable;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class pgf implements wgf {
+public final class pgf extends Drawable {
 
     /* renamed from: a */
-    public final odf f57122a;
+    public final Paint f59306a = new Paint(1);
 
     /* renamed from: b */
-    public final ghf f57123b;
+    public final boolean f59307b;
 
-    public pgf(ghf ghfVar, sef sefVar, odf odfVar) {
-        this.f57123b = ghfVar;
-        this.f57122a = odfVar;
-    }
-
-    @Override // p000.wgf
-    /* renamed from: a */
-    public final void mo17674a(Object obj) {
-        this.f57123b.getClass();
-        fhf fhfVar = ((zef) obj).zzc;
-        if (fhfVar.f18692d) {
-            fhfVar.f18692d = false;
-        }
-        obj.getClass();
-        throw new ClassCastException();
-    }
-
-    @Override // p000.wgf
-    /* renamed from: b */
-    public final boolean mo17675b(zef zefVar, zef zefVar2) {
-        this.f57123b.getClass();
-        return zefVar.zzc.equals(zefVar2.zzc);
-    }
-
-    @Override // p000.wgf
     /* renamed from: c */
-    public final void mo17676c(Object obj, Object obj2) {
-        xgf.m30649o(this.f57123b, obj, obj2);
+    public final int f59308c;
+
+    public pgf(int i, boolean z) {
+        this.f59307b = z;
+        this.f59308c = i;
     }
 
-    @Override // p000.wgf
-    /* renamed from: d */
-    public final int mo17677d(zef zefVar) {
-        this.f57123b.getClass();
-        fhf fhfVar = zefVar.zzc;
-        int i = fhfVar.f18691c;
-        if (i != -1) {
-            return i;
+    @Override // android.graphics.drawable.Drawable
+    public final void draw(Canvas canvas) {
+        Rect bounds = getBounds();
+        float exactCenterX = bounds.exactCenterX();
+        float exactCenterY = bounds.exactCenterY();
+        float min = Math.min(bounds.width(), bounds.height()) / 2.0f;
+        Paint paint = this.f59306a;
+        paint.setColor(-1);
+        canvas.drawCircle(exactCenterX, exactCenterY, min, paint);
+        paint.setColor(this.f59308c);
+        float f = 0.5927778f * min;
+        float f2 = min * 0.14833334f;
+        canvas.drawRoundRect(exactCenterX - f, exactCenterY - f2, exactCenterX + f, exactCenterY + f2, f2, f2, paint);
+        if (this.f59307b) {
+            canvas.drawRoundRect(exactCenterX - f2, exactCenterY - f, exactCenterX + f2, exactCenterY + f, f2, f2, paint);
         }
-        fhfVar.f18691c = 0;
-        return 0;
     }
 
-    @Override // p000.wgf
-    /* renamed from: e */
-    public final void mo17678e(Object obj, m7e m7eVar) {
-        op2.m17887t(obj);
-        throw null;
+    @Override // android.graphics.drawable.Drawable
+    public final int getIntrinsicHeight() {
+        return AbstractC0361gm.m8796M(18.0f);
     }
 
-    @Override // p000.wgf
-    /* renamed from: f */
-    public final int mo17679f(zef zefVar) {
-        this.f57123b.getClass();
-        zefVar.zzc.getClass();
-        return 506991;
+    @Override // android.graphics.drawable.Drawable
+    public final int getIntrinsicWidth() {
+        return AbstractC0361gm.m8796M(18.0f);
     }
 
-    @Override // p000.wgf
-    /* renamed from: g */
-    public final boolean mo17680g(Object obj) {
-        op2.m17887t(obj);
-        throw null;
+    @Override // android.graphics.drawable.Drawable
+    public final int getOpacity() {
+        return -3;
     }
 
-    @Override // p000.wgf
-    public final zef zzc() {
-        odf odfVar = this.f57122a;
-        return odfVar instanceof zef ? (zef) ((zef) odfVar).mo451h(4, null) : ((yef) ((zef) odfVar).mo451h(5, null)).m31563b();
+    @Override // android.graphics.drawable.Drawable
+    public final void setAlpha(int i) {
+        this.f59306a.setAlpha(i);
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void setColorFilter(ColorFilter colorFilter) {
     }
 }

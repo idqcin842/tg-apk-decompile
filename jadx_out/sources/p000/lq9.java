@@ -1,86 +1,123 @@
 package p000;
 
-import java.nio.ByteBuffer;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.RectF;
+import android.view.View;
+import android.widget.FrameLayout;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class lq9 extends AbstractC0304f2 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class lq9 extends FrameLayout {
 
-    /* renamed from: n */
-    public static final /* synthetic */ bj4 f40031n;
+    /* renamed from: a */
+    public final C1480r1 f41337a;
 
-    /* renamed from: r */
-    public static final /* synthetic */ bj4 f40032r;
+    /* renamed from: b */
+    public final TextView f41338b;
 
-    /* renamed from: s */
-    public static final /* synthetic */ bj4 f40033s;
+    /* renamed from: c */
+    public final TextView f41339c;
 
-    /* renamed from: w */
-    public static final /* synthetic */ bj4 f40034w;
+    /* renamed from: d */
+    public final TextView f41340d;
 
     /* renamed from: e */
-    public long f40035e;
+    public final TextView f41341e;
 
     /* renamed from: f */
-    public long[] f40036f;
+    public final TextView f41342f;
 
     /* renamed from: h */
-    public int f40037h;
+    public boolean f41343h;
 
-    static {
-        u34 u34Var = new u34(lq9.class, "SampleSizeBox.java");
-        f40031n = u34Var.m26294e(u34Var.m26293d("getSampleSize", "com.coremedia.iso.boxes.SampleSizeBox", "", "", "long"));
-        u34Var.m26294e(u34Var.m26293d("setSampleSize", "com.coremedia.iso.boxes.SampleSizeBox", "long", "sampleSize", "void"));
-        u34Var.m26294e(u34Var.m26293d("getSampleSizeAtIndex", "com.coremedia.iso.boxes.SampleSizeBox", "int", "index", "long"));
-        f40032r = u34Var.m26294e(u34Var.m26293d("getSampleCount", "com.coremedia.iso.boxes.SampleSizeBox", "", "", "long"));
-        u34Var.m26294e(u34Var.m26293d("getSampleSizes", "com.coremedia.iso.boxes.SampleSizeBox", "", "", "[J"));
-        f40033s = u34Var.m26294e(u34Var.m26293d("setSampleSizes", "com.coremedia.iso.boxes.SampleSizeBox", "[J", "sampleSizes", "void"));
-        f40034w = u34Var.m26294e(u34Var.m26293d("toString", "com.coremedia.iso.boxes.SampleSizeBox", "", "", "java.lang.String"));
+    /* renamed from: n */
+    public final /* synthetic */ mq9 f41344n;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public lq9(mq9 mq9Var, Context context) {
+        super(context);
+        this.f41344n = mq9Var;
+        C1480r1 c1480r1 = new C1480r1((byte) 13, context, false);
+        this.f41337a = c1480r1;
+        c1480r1.setOrientation(1);
+        addView(c1480r1, zch.m33988d(-1, -2.0f, 1, 14.0f, 0.0f, 14.0f, 0.0f));
+        LinearLayout linearLayout = new LinearLayout(context);
+        linearLayout.setOrientation(0);
+        linearLayout.setMinimumHeight(AbstractC0361gm.m8796M(50.0f));
+        c1480r1.addView(linearLayout, zch.m34002r(-1, -2, 23));
+        LinearLayout linearLayout2 = new LinearLayout(context);
+        linearLayout2.setOrientation(1);
+        linearLayout2.setGravity(16);
+        TextView textView = new TextView(context);
+        this.f41338b = textView;
+        int i = w7e.f81608d5;
+        textView.setTextColor(w7e.m30898v0(null, i, false));
+        textView.setTextSize(1, 14.0f);
+        textView.setPadding(AbstractC0361gm.m8796M(13.0f), 0, AbstractC0361gm.m8796M(4.0f), 0);
+        TextView m14954l = kx8.m14954l(linearLayout2, textView, zch.m33995k(0.0f, 0.0f, 0.0f, 2.0f, -1, -2), context);
+        this.f41339c = m14954l;
+        xm7.m32093i(m14954l);
+        m14954l.setTextColor(w7e.m30888s(w7e.m30898v0(null, w7e.f81560b5, false), w7e.m30884q1(0.55f, w7e.m30898v0(null, i, false))));
+        m14954l.setTextSize(1, 13.0f);
+        m14954l.setPadding(AbstractC0361gm.m8796M(13.0f), 0, AbstractC0361gm.m8796M(4.0f), 0);
+        linearLayout2.addView(m14954l, zch.m33999o(-1, -2));
+        linearLayout.addView(linearLayout2, zch.m34000p(-1, -2, 45.0f, 23));
+        LinearLayout linearLayout3 = new LinearLayout(context);
+        linearLayout3.setPadding(0, AbstractC0361gm.m8796M(6.0f), 0, AbstractC0361gm.m8796M(6.0f));
+        linearLayout3.setOrientation(1);
+        linearLayout3.setGravity(16);
+        TextView textView2 = new TextView(context);
+        this.f41340d = textView2;
+        textView2.setGravity(16);
+        textView2.setTypeface(AbstractC0361gm.m8940o());
+        textView2.setTextSize(1, 14.0f);
+        textView2.setPadding(AbstractC0361gm.m8796M(4.0f), 0, AbstractC0361gm.m8796M(13.0f), 0);
+        TextView m14954l2 = kx8.m14954l(linearLayout3, textView2, zch.m34000p(-1, -2, 55.0f, xm7.f86493C1), context);
+        this.f41341e = m14954l2;
+        m14954l2.setGravity(16);
+        m14954l2.setTextSize(1, 10.0f);
+        m14954l2.setAlpha(0.7f);
+        m14954l2.setPadding(AbstractC0361gm.m8796M(4.0f), 0, AbstractC0361gm.m8796M(13.0f), 0);
+        m14954l2.setVisibility(8);
+        int i2 = w7e.f81753j7;
+        m14954l2.setTextColor(w7e.m30898v0(null, i2, false));
+        linearLayout3.addView(m14954l2, zch.m34000p(-1, -2, 55.0f, xm7.f86493C1));
+        linearLayout.addView(linearLayout3, zch.m34000p(-1, -2, 55.0f, xm7.f86493C1));
+        TextView textView3 = new TextView(context);
+        this.f41342f = textView3;
+        textView3.setVisibility(8);
+        textView3.setPadding(AbstractC0361gm.m8796M(13.0f), AbstractC0361gm.m8796M(2.0f), AbstractC0361gm.m8796M(13.0f), AbstractC0361gm.m8796M(6.0f));
+        textView3.setTextSize(1, 11.0f);
+        textView3.setTextColor(w7e.m30898v0(null, i2, false));
+        textView3.setGravity(17);
+        c1480r1.addView(textView3, zch.m34002r(-1, -2, xm7.f86493C1));
     }
 
-    @Override // p000.AbstractC0304f2, p000.AbstractC1709x1
-    public final void _parseDetails(ByteBuffer byteBuffer) {
-        m7135f(byteBuffer);
-        this.f40035e = uke.m26840g(byteBuffer);
-        int m13513a = jqd.m13513a(uke.m26840g(byteBuffer));
-        this.f40037h = m13513a;
-        if (this.f40035e == 0) {
-            this.f40036f = new long[m13513a];
-            for (int i = 0; i < this.f40037h; i++) {
-                this.f40036f[i] = uke.m26840g(byteBuffer);
-            }
+    @Override // android.view.ViewGroup, android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        Canvas canvas2;
+        Paint paint = this.f41344n.f44736S1;
+        boolean z = this.f41343h;
+        C1480r1 c1480r1 = this.f41337a;
+        if (z) {
+            RectF rectF = AbstractC0361gm.f23037P;
+            rectF.set(c1480r1.getX() - AbstractC0361gm.m8806O(0.5f), -AbstractC0361gm.m8796M(6.0f), AbstractC0361gm.m8806O(0.5f) + c1480r1.getX() + c1480r1.getMeasuredWidth(), c1480r1.getMeasuredHeight() - AbstractC0361gm.m8806O(0.5f));
+            canvas.drawRoundRect(rectF, AbstractC0361gm.m8796M(5.0f), AbstractC0361gm.m8796M(5.0f), paint);
+            canvas2 = canvas;
+        } else {
+            canvas2 = canvas;
+            canvas2.drawRect(c1480r1.getX() - AbstractC0361gm.m8806O(0.5f), -AbstractC0361gm.m8796M(1.0f), c1480r1.getX() + c1480r1.getMeasuredWidth() + AbstractC0361gm.m8806O(0.5f), c1480r1.getMeasuredHeight() - AbstractC0361gm.m8806O(0.5f), paint);
         }
+        super.dispatchDraw(canvas2);
     }
 
-    @Override // p000.AbstractC0304f2, p000.AbstractC1709x1
-    public final void getContent(ByteBuffer byteBuffer) {
-        m7138i(byteBuffer);
-        byteBuffer.putInt((int) this.f40035e);
-        if (this.f40035e != 0) {
-            byteBuffer.putInt(this.f40037h);
-            return;
-        }
-        byteBuffer.putInt(this.f40036f.length);
-        long[] jArr = this.f40036f;
-        for (long j : jArr) {
-            byteBuffer.putInt((int) j);
-        }
-    }
-
-    @Override // p000.AbstractC1709x1
-    public final long getContentSize() {
-        return (this.f40035e == 0 ? this.f40036f.length << 2 : 0) + 12;
-    }
-
-    public final String toString() {
-        g6a m26291b = u34.m26291b(f40034w, this, this);
-        a99.m624a().getClass();
-        a99.m625b(m26291b);
-        StringBuilder sb = new StringBuilder("SampleSizeBox[sampleSize=");
-        gc1.m8878s(u34.m26291b(f40031n, this, this));
-        sb.append(this.f40035e);
-        sb.append(";sampleCount=");
-        gc1.m8878s(u34.m26291b(f40032r, this, this));
-        return ws6.m29758p(sb, this.f40035e > 0 ? this.f40037h : this.f40036f.length, "]");
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), i2);
     }
 }

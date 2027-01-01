@@ -1,33 +1,31 @@
-.class public final synthetic Lty4;
+.class public final Lty4;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lo8c;
+.implements Ld07;
 
 
 # instance fields
-.field public final synthetic a:Lorg/telegram/ui/Wallet/c;
+.field public final a:Lme0;
 
-.field public final synthetic b:[Z
+.field public final b:Lfj0;
 
-.field public final synthetic c:I
+.field public final c:Ls7e;
 
-.field public final synthetic d:[Lorg/telegram/tgnet/tl/TL_wallet$encryptedSecretPhrasePart;
+.field public final d:I
 
-.field public final synthetic e:[Lorg/telegram/tgnet/TLRPC$TL_error;
+.field public e:Landroid/widget/FrameLayout;
 
-.field public final synthetic f:I
+.field public f:Landroid/view/View;
 
-.field public final synthetic g:J
+.field public h:Lpia;
 
-.field public final synthetic h:Lny4;
-
-.field public final synthetic i:Lsd;
+.field public n:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(Lorg/telegram/ui/Wallet/c;[ZI[Lorg/telegram/tgnet/tl/TL_wallet$encryptedSecretPhrasePart;[Lorg/telegram/tgnet/TLRPC$TL_error;IJLny4;Lsd;)V
+.method public constructor <init>(Lme0;Lfj0;Ls7e;I)V
     .locals 0
 
     .line 1
@@ -36,460 +34,656 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lty4;->a:Lorg/telegram/ui/Wallet/c;
+    iput-object p1, p0, Lty4;->a:Lme0;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lty4;->b:[Z
+    iput-object p2, p0, Lty4;->b:Lfj0;
 
     .line 7
     .line 8
-    iput p3, p0, Lty4;->c:I
+    iput-object p3, p0, Lty4;->c:Ls7e;
 
     .line 9
     .line 10
-    iput-object p4, p0, Lty4;->d:[Lorg/telegram/tgnet/tl/TL_wallet$encryptedSecretPhrasePart;
+    iput p4, p0, Lty4;->d:I
 
     .line 11
     .line 12
-    iput-object p5, p0, Lty4;->e:[Lorg/telegram/tgnet/TLRPC$TL_error;
-
-    .line 13
-    .line 14
-    iput p6, p0, Lty4;->f:I
-
-    .line 15
-    .line 16
-    iput-wide p7, p0, Lty4;->g:J
-
-    .line 17
-    .line 18
-    iput-object p9, p0, Lty4;->h:Lny4;
-
-    .line 19
-    .line 20
-    iput-object p10, p0, Lty4;->i:Lsd;
-
-    .line 21
-    .line 22
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 10
+.method public final a()Z
+    .locals 0
 
     .line 1
-    iget-object v1, p0, Lty4;->a:Lorg/telegram/ui/Wallet/c;
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final b(Lpia;Lp7;)V
+    .locals 0
+
+    .line 1
+    const/4 p2, 0x0
+
+    .line 2
+    if-eqz p1, :cond_0
+
+    .line 3
+    .line 4
+    const/4 p1, 0x1
+
+    .line 5
+    goto :goto_0
+
+    .line 6
+    :cond_0
+    move p1, p2
+
+    .line 7
+    :goto_0
+    iput-boolean p1, p0, Lty4;->n:Z
+
+    .line 8
+    .line 9
+    iget-object p0, p0, Lty4;->e:Landroid/widget/FrameLayout;
+
+    .line 10
+    .line 11
+    if-eqz p1, :cond_1
+
+    .line 12
+    .line 13
+    const/4 p2, 0x4
+
+    .line 14
+    :cond_1
+    invoke-virtual {p0, p2}, Landroid/view/View;->setVisibility(I)V
+
+    .line 15
+    .line 16
+    .line 17
+    return-void
+.end method
+
+.method public final c(Lp7;Landroid/graphics/RectF;)Z
+    .locals 3
+
+    .line 1
+    iget p1, p0, Lty4;->d:I
 
     .line 2
     .line 3
-    iget-object v0, p0, Lty4;->b:[Z
+    int-to-float v0, p1
 
     .line 4
+    int-to-float v1, p1
+
     .line 5
-    iget v2, p0, Lty4;->c:I
+    iget-object v2, p0, Lty4;->e:Landroid/widget/FrameLayout;
 
     .line 6
     .line 7
-    move v3, v2
+    invoke-virtual {v2}, Landroid/view/View;->getWidth()I
 
     .line 8
-    iget-object v2, p0, Lty4;->d:[Lorg/telegram/tgnet/tl/TL_wallet$encryptedSecretPhrasePart;
+    .line 9
+    .line 10
+    move-result v2
+
+    .line 11
+    sub-int/2addr v2, p1
+
+    .line 12
+    int-to-float v2, v2
+
+    .line 13
+    iget-object p0, p0, Lty4;->e:Landroid/widget/FrameLayout;
+
+    .line 14
+    .line 15
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    .line 16
+    .line 17
+    .line 18
+    move-result p0
+
+    .line 19
+    sub-int/2addr p0, p1
+
+    .line 20
+    int-to-float p0, p0
+
+    .line 21
+    invoke-virtual {p2, v0, v1, v2, p0}, Landroid/graphics/RectF;->set(FFFF)V
+
+    .line 22
+    .line 23
+    .line 24
+    const/4 p0, 0x1
+
+    .line 25
+    return p0
+.end method
+
+.method public final d()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final e(Landroid/widget/FrameLayout;Landroid/view/View;Lpia;Lht5;)Z
+    .locals 2
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    if-eqz p3, :cond_1
+
+    .line 3
+    .line 4
+    iget-boolean v1, p3, Lpia;->L:Z
+
+    .line 5
+    .line 6
+    if-nez v1, :cond_1
+
+    .line 7
+    .line 8
+    invoke-virtual {p1}, Landroid/view/View;->isAttachedToWindow()Z
 
     .line 9
     .line 10
-    iget-object v4, p0, Lty4;->e:[Lorg/telegram/tgnet/TLRPC$TL_error;
-
     .line 11
+    move-result v1
+
     .line 12
-    iget v5, p0, Lty4;->f:I
+    if-eqz v1, :cond_1
 
     .line 13
     .line 14
-    move v6, v3
+    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
 
     .line 15
-    move-object v7, v4
-
     .line 16
-    iget-wide v3, p0, Lty4;->g:J
-
     .line 17
+    move-result v1
+
     .line 18
-    iget-object v8, p0, Lty4;->h:Lny4;
+    if-lez v1, :cond_1
 
     .line 19
     .line 20
-    iget-object p0, p0, Lty4;->i:Lsd;
+    iget-object v1, p4, Lht5;->H:Landroid/view/ViewGroup;
 
     .line 21
     .line 22
-    check-cast p1, Lorg/telegram/tgnet/tl/TL_wallet$encryptedSecretPhrasePart;
+    instance-of v1, v1, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;
 
     .line 23
     .line 24
-    check-cast p2, Lorg/telegram/tgnet/TLRPC$TL_error;
+    if-eqz v1, :cond_1
 
     .line 25
     .line 26
-    const/4 v9, 0x1
+    iget-boolean v1, p0, Lty4;->n:Z
 
     .line 27
-    aput-boolean v9, v0, v6
-
     .line 28
+    if-eqz v1, :cond_0
+
     .line 29
-    aput-object p1, v2, v6
-
     .line 30
+    iget-object v1, p0, Lty4;->e:Landroid/widget/FrameLayout;
+
     .line 31
-    aput-object p2, v7, v6
-
     .line 32
+    if-eqz v1, :cond_0
+
     .line 33
-    new-instance p1, Ljava/lang/StringBuilder;
-
     .line 34
+    if-eq v1, p1, :cond_0
+
     .line 35
-    const-string p2, "getSecretPhrase: received "
-
     .line 36
-    .line 37
-    invoke-direct {p1, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v1, v0}, Landroid/view/View;->setVisibility(I)V
 
+    .line 37
     .line 38
     .line 39
-    .line 40
-    invoke-virtual {p1, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    :cond_0
+    iput-object p1, p0, Lty4;->e:Landroid/widget/FrameLayout;
 
+    .line 40
     .line 41
+    iput-object p2, p0, Lty4;->f:Landroid/view/View;
+
     .line 42
     .line 43
-    const-string p2, " part from dc"
+    iput-object p3, p0, Lty4;->h:Lpia;
 
     .line 44
     .line 45
-    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    new-instance p1, Lqu0;
 
     .line 46
     .line 47
+    const/4 p2, 0x2
+
     .line 48
-    invoke-virtual {p1, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-direct {p1, p3, p2}, Lqu0;-><init>(Lpia;B)V
 
     .line 49
     .line 50
     .line 51
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    iput-object p1, p4, Lht5;->p:Ljava/lang/Runnable;
 
     .line 52
     .line 53
-    .line 54
-    move-result-object p1
+    iget-object p1, p4, Lht5;->H:Landroid/view/ViewGroup;
 
+    .line 54
     .line 55
-    invoke-static {p1}, Lorg/telegram/ui/Wallet/c;->S(Ljava/lang/String;)V
+    check-cast p1, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;
 
     .line 56
     .line 57
-    .line 58
-    const/4 p1, 0x0
-
-    .line 59
-    move p2, p1
-
-    .line 60
-    :goto_0
-    array-length v5, v0
-
-    .line 61
-    if-ge p2, v5, :cond_1
-
-    .line 62
-    .line 63
-    aget-boolean v5, v0, p2
-
-    .line 64
-    .line 65
-    if-nez v5, :cond_0
-
-    .line 66
-    .line 67
-    move v9, p1
-
-    .line 68
-    :cond_0
-    add-int/lit8 p2, p2, 0x1
-
-    .line 69
-    .line 70
-    goto :goto_0
-
-    .line 71
-    :cond_1
-    if-nez v9, :cond_2
-
-    .line 72
-    .line 73
-    return-void
-
-    .line 74
-    :cond_2
-    const-string p2, "getSecretPhrase: received all parts"
-
-    .line 75
-    .line 76
-    invoke-static {p2}, Lorg/telegram/ui/Wallet/c;->S(Ljava/lang/String;)V
-
-    .line 77
-    .line 78
-    .line 79
-    new-instance v5, Lp;
-
-    .line 80
-    .line 81
-    const/16 p2, 0x13
-
-    .line 82
-    .line 83
-    invoke-direct {v5, v1, p0, v8, p2}, Lp;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
-
-    .line 84
-    .line 85
-    .line 86
-    :goto_1
-    array-length p0, v2
-
-    .line 87
-    if-ge p1, p0, :cond_7
-
-    .line 88
-    .line 89
-    aget-object p0, v2, p1
-
-    .line 90
-    .line 91
     const/4 p2, 0x0
 
-    .line 92
-    const-string v0, "getSecretPhrase: part "
+    .line 58
+    invoke-virtual {p3, p0, p2, p1}, Lpia;->h(Ld07;Lp7;Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;)V
 
-    .line 93
-    .line 94
-    if-nez p0, :cond_5
+    .line 59
+    .line 60
+    .line 61
+    const/4 p0, 0x1
 
-    .line 95
-    .line 96
-    aget-object p0, v7, p1
+    .line 62
+    return p0
 
-    .line 97
-    .line 98
-    const-string v1, ": "
+    .line 63
+    :cond_1
+    return v0
+.end method
 
-    .line 99
-    .line 100
-    invoke-static {p1, v0, v1}, Lug9;->l(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+.method public final f()Z
+    .locals 0
 
-    .line 101
-    .line 102
-    .line 103
+    .line 1
+    const/4 p0, 0x1
+
+    .line 2
+    return p0
+.end method
+
+.method public final g(Lp7;)Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final getButtonsGlassBackgroundColor()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lty4;->b:Lfj0;
+
+    .line 2
+    .line 3
+    invoke-interface {p0}, Lfj0;->k()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final getButtonsGlassColorProvider()Lfj0;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lty4;->b:Lfj0;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final getMenuAnchorTint()I
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final getMenuDimAlpha()I
+    .locals 0
+
+    .line 1
+    const/4 p0, -0x1
+
+    .line 2
+    return p0
+.end method
+
+.method public final getMenuExtraBelow()I
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final getMenuGlassColorProvider()Lfj0;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lty4;->b:Lfj0;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final getMenuHostView()Landroid/view/View;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lty4;->e:Landroid/widget/FrameLayout;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final getMenuLiftedClipTop()I
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final getMenuLiftedView()Landroid/view/View;
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return-object p0
+.end method
+
+.method public final getMenuMaxHeight()I
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final getMenuResourcesProvider()Ls7e;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lty4;->c:Ls7e;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final getMenuRise()I
+    .locals 0
+
+    .line 1
+    const/high16 p0, 0x41000000    # 8.0f
+
+    .line 2
+    .line 3
+    invoke-static {p0}, Lgm;->M(F)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final getMenuShiftX()I
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final getMenuShiftY()I
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final getMenuView()Landroid/view/View;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lty4;->f:Landroid/view/View;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final getOpenMenuOverlay()Lpia;
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Lty4;->n:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Lty4;->h:Lpia;
+
+    .line 6
+    .line 7
+    return-object p0
+
+    .line 8
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 9
+    return-object p0
+.end method
+
+.method public final h()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x1
+
+    .line 2
+    return p0
+.end method
+
+.method public final i()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x1
+
+    .line 2
+    return p0
+.end method
+
+.method public final synthetic j(Landroid/graphics/RectF;)F
+    .locals 0
+
+    .line 1
+    invoke-static {p0, p1}, Lfk6;->a(Ld07;Landroid/graphics/RectF;)V
+
+    .line 2
+    .line 3
+    .line 4
+    const/4 p0, 0x0
+
+    .line 5
+    return p0
+.end method
+
+.method public final k()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final l(Lp7;)Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x1
+
+    .line 2
+    return p0
+.end method
+
+.method public final m(Lpia;)Lnj0;
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lty4;->a:Lme0;
+
+    .line 2
+    .line 3
+    iget-object v0, v0, Lme0;->e:Lpj0;
+
+    .line 4
+    .line 5
+    const/4 v1, 0x0
+
+    .line 6
+    const/4 v2, 0x0
+
+    .line 7
+    invoke-virtual {v0, p1, v1, v2}, Lpj0;->c(Landroid/view/View;Lfj0;Z)Lnj0;
+
+    .line 8
+    .line 9
+    .line 10
     move-result-object p1
 
-    .line 104
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_error;->text:Ljava/lang/String;
+    .line 11
+    iget-object p0, p0, Lty4;->b:Lfj0;
 
-    .line 105
-    .line 106
-    const-string v1, "NULL_ERROR"
+    .line 12
+    .line 13
+    invoke-virtual {p1, p0}, Lnj0;->q(Lfj0;)V
 
-    .line 107
-    .line 108
-    if-nez v0, :cond_3
+    .line 14
+    .line 15
+    .line 16
+    const/high16 p0, 0x41b80000    # 23.0f
 
-    .line 109
-    .line 110
-    move-object v0, v1
+    .line 17
+    .line 18
+    invoke-static {p0}, Lgm;->M(F)I
 
-    .line 111
-    :cond_3
-    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 19
+    .line 20
+    .line 21
+    move-result p0
 
-    .line 112
-    .line 113
-    .line 114
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    .line 22
+    int-to-float p0, p0
 
-    .line 115
-    .line 116
-    .line 117
-    move-result-object p1
+    .line 23
+    const/high16 v0, 0x40c00000    # 6.0f
 
-    .line 118
-    invoke-static {p1}, Lorg/telegram/ui/Wallet/c;->m(Ljava/lang/String;)V
+    .line 24
+    .line 25
+    invoke-static {p1, p0, v0}, Ltj8;->q(Lnj0;FF)V
 
-    .line 119
-    .line 120
-    .line 121
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_error;->text:Ljava/lang/String;
+    .line 26
+    .line 27
+    .line 28
+    return-object p1
+.end method
 
-    .line 122
-    .line 123
-    if-eqz p0, :cond_4
+.method public final n()Z
+    .locals 0
 
-    .line 124
-    .line 125
-    move-object v1, p0
+    .line 1
+    const/4 p0, 0x0
 
-    .line 126
-    :cond_4
-    invoke-virtual {v5, p2, v1}, Lp;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+    .line 2
+    return p0
+.end method
 
-    .line 127
-    .line 128
-    .line 129
-    return-void
+.method public final setMenuGlassFrostedProgress(F)V
+    .locals 0
 
-    .line 130
-    :cond_5
-    iget-object p0, p0, Lorg/telegram/tgnet/tl/TL_wallet$encryptedSecretPhrasePart;->data:[B
+    .line 1
+    iget-object p0, p0, Lty4;->a:Lme0;
 
-    .line 131
-    .line 132
-    array-length p0, p0
+    .line 2
+    .line 3
+    iget-object p0, p0, Lme0;->f:Liz4;
 
-    .line 133
-    const/16 v6, 0x21
+    .line 4
+    .line 5
+    if-eqz p0, :cond_0
 
-    .line 134
-    .line 135
-    if-ge p0, v6, :cond_6
+    .line 6
+    .line 7
+    invoke-virtual {p0, p1}, Liz4;->l(F)V
 
-    .line 136
-    .line 137
-    const-string p0, " length < 33 (len="
-
-    .line 138
-    .line 139
-    invoke-static {p1, v0, p0}, Lug9;->l(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 140
-    .line 141
-    .line 142
-    move-result-object p0
-
-    .line 143
-    aget-object v0, v2, p1
-
-    .line 144
-    .line 145
-    iget-object v0, v0, Lorg/telegram/tgnet/tl/TL_wallet$encryptedSecretPhrasePart;->data:[B
-
-    .line 146
-    .line 147
-    array-length v0, v0
-
-    .line 148
-    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 149
-    .line 150
-    .line 151
-    const-string v0, ")"
-
-    .line 152
-    .line 153
-    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 154
-    .line 155
-    .line 156
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 157
-    .line 158
-    .line 159
-    move-result-object p0
-
-    .line 160
-    invoke-static {p0}, Lorg/telegram/ui/Wallet/c;->m(Ljava/lang/String;)V
-
-    .line 161
-    .line 162
-    .line 163
-    new-instance p0, Ljava/lang/StringBuilder;
-
-    .line 164
-    .line 165
-    const-string v0, "WALLET_PART_"
-
-    .line 166
-    .line 167
-    invoke-direct {p0, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 168
-    .line 169
-    .line 170
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 171
-    .line 172
-    .line 173
-    const-string p1, "_INVALID"
-
-    .line 174
-    .line 175
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 176
-    .line 177
-    .line 178
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 179
-    .line 180
-    .line 181
-    move-result-object p0
-
-    .line 182
-    invoke-virtual {v5, p2, p0}, Lp;->a(Ljava/lang/Object;Ljava/lang/Object;)V
-
-    .line 183
-    .line 184
-    .line 185
-    return-void
-
-    .line 186
-    :cond_6
-    add-int/lit8 p1, p1, 0x1
-
-    .line 187
-    .line 188
-    goto :goto_1
-
-    .line 189
-    :cond_7
-    sget-object p0, Lorg/telegram/messenger/Utilities;->d:Lhk3;
-
-    .line 190
-    .line 191
-    new-instance v0, Lk67;
-
-    .line 192
-    .line 193
-    const/16 v6, 0x8
-
-    .line 194
-    .line 195
-    invoke-direct/range {v0 .. v6}, Lk67;-><init>(Ljava/lang/Object;Ljava/lang/Object;JLjava/lang/Object;B)V
-
-    .line 196
-    .line 197
-    .line 198
-    invoke-virtual {p0, v0}, Lhk3;->b(Ljava/lang/Runnable;)V
-
-    .line 199
-    .line 200
-    .line 201
+    .line 8
+    .line 9
+    .line 10
+    :cond_0
     return-void
 .end method

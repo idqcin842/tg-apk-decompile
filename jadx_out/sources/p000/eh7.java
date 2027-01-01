@@ -1,24 +1,24 @@
 package p000;
 
-import java.lang.ref.WeakReference;
-import java.util.concurrent.Executor;
+import java.util.LinkedHashMap;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class eh7 {
+public final class eh7 extends ux2 {
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public eh7(ux2 ux2Var) {
+        super((byte) 0);
+        ux2Var.getClass();
+        ((LinkedHashMap) this.f76779a).putAll((LinkedHashMap) ux2Var.f76779a);
+    }
 
-    /* renamed from: a */
-    public final WeakReference f15498a;
-
+    @Override // p000.ux2
     /* renamed from: b */
-    public final Executor f15499b;
+    public final Object mo6029b(tx2 tx2Var) {
+        return ((LinkedHashMap) this.f76779a).get(tx2Var);
+    }
 
-    /* renamed from: c */
-    public final /* synthetic */ it2 f15500c;
-
-    public eh7(it2 it2Var, a63 a63Var, Executor executor) {
-        this.f15500c = it2Var;
-        this.f15498a = new WeakReference(a63Var);
-        this.f15499b = executor;
+    public eh7() {
+        this(sx2.f70639b);
     }
 }

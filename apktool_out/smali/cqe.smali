@@ -1,455 +1,315 @@
-.class public final enum Lcqe;
-.super Ljava/lang/Enum;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Lcqe;
+.super Lgk4;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
-
-# static fields
-.field public static final enum b:Lcqe;
-
-.field public static final enum c:Lcqe;
-
-.field public static final enum d:Lcqe;
-
-.field public static final enum e:Lcqe;
-
-.field public static final enum f:Lcqe;
-
-.field public static final enum h:Lcqe;
-
-.field public static final enum n:Lcqe;
-
-.field public static final enum r:Lcqe;
-
-.field public static final enum s:Lcqe;
-
-.field public static final enum w:Lcqe;
-
-.field public static final synthetic x:[Lcqe;
+# interfaces
+.implements Ljava/util/concurrent/RunnableFuture;
 
 
 # instance fields
-.field public final a:Ljava/lang/Class;
+.field public volatile n:Lbqe;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 23
+.method public constructor <init>(Ljava/util/concurrent/Callable;)V
+    .locals 1
 
     .line 1
-    new-instance v0, Lcqe;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const-string v1, "VOID"
-
     .line 4
-    .line 5
-    const/4 v2, 0x0
+    new-instance v0, Lbqe;
 
+    .line 5
     .line 6
-    const-class v3, Ljava/lang/Void;
+    invoke-direct {v0, p0, p1}, Lbqe;-><init>(Lcqe;Ljava/util/concurrent/Callable;)V
 
     .line 7
     .line 8
-    const/4 v4, 0x0
-
     .line 9
-    invoke-direct {v0, v1, v2, v3, v4}, Lcqe;-><init>(Ljava/lang/String;ILjava/lang/Class;Ljava/io/Serializable;)V
+    iput-object v0, p0, Lcqe;->n:Lbqe;
 
     .line 10
     .line 11
+    return-void
+.end method
+
+
+# virtual methods
+.method public final d()V
+    .locals 6
+
+    .line 1
+    iget-object v0, p0, Lr2;->a:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    instance-of v1, v0, Lf2;
+
+    .line 4
+    .line 5
+    if-eqz v1, :cond_1
+
+    .line 6
+    .line 7
+    check-cast v0, Lf2;
+
+    .line 8
+    .line 9
+    iget-boolean v0, v0, Lf2;->a:Z
+
+    .line 10
+    .line 11
+    if-eqz v0, :cond_1
+
     .line 12
-    sput-object v0, Lcqe;->b:Lcqe;
-
     .line 13
+    iget-object v0, p0, Lcqe;->n:Lbqe;
+
     .line 14
-    new-instance v1, Lcqe;
-
     .line 15
-    .line 16
-    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    if-eqz v0, :cond_1
 
+    .line 16
     .line 17
+    sget-object v1, Lbqe;->e:Lww;
+
     .line 18
     .line 19
-    move-result-object v3
+    sget-object v2, Lbqe;->d:Lww;
 
     .line 20
-    const-string v5, "INT"
-
     .line 21
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
+
     .line 22
-    const/4 v6, 0x1
-
     .line 23
-    const-class v7, Ljava/lang/Integer;
-
     .line 24
+    move-result-object v3
+
     .line 25
-    invoke-direct {v1, v5, v6, v7, v3}, Lcqe;-><init>(Ljava/lang/String;ILjava/lang/Class;Ljava/io/Serializable;)V
+    check-cast v3, Ljava/lang/Runnable;
 
     .line 26
     .line 27
+    instance-of v4, v3, Ljava/lang/Thread;
+
     .line 28
-    sput-object v1, Lcqe;->c:Lcqe;
-
     .line 29
+    if-eqz v4, :cond_1
+
     .line 30
-    new-instance v3, Lcqe;
-
     .line 31
+    new-instance v4, Lwq5;
+
     .line 32
-    const-wide/16 v8, 0x0
-
     .line 33
-    .line 34
-    invoke-static {v8, v9}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-direct {v4, v0}, Lwq5;-><init>(Lbqe;)V
 
+    .line 34
     .line 35
     .line 36
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
     .line 37
+    .line 38
+    .line 39
     move-result-object v5
 
-    .line 38
-    const-string v8, "LONG"
-
-    .line 39
     .line 40
-    const/4 v9, 0x2
+    invoke-virtual {v4, v5}, Lwq5;->a(Ljava/lang/Thread;)V
 
     .line 41
-    const-class v10, Ljava/lang/Long;
-
     .line 42
     .line 43
-    invoke-direct {v3, v8, v9, v10, v5}, Lcqe;-><init>(Ljava/lang/String;ILjava/lang/Class;Ljava/io/Serializable;)V
+    invoke-virtual {v0, v3, v4}, Ljava/util/concurrent/atomic/AtomicReference;->compareAndSet(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 44
     .line 45
     .line 46
-    sput-object v3, Lcqe;->d:Lcqe;
+    move-result v4
 
     .line 47
-    .line 48
-    new-instance v5, Lcqe;
+    if-eqz v4, :cond_1
 
+    .line 48
     .line 49
+    :try_start_0
+    move-object v4, v3
+
     .line 50
-    const/4 v8, 0x0
+    check-cast v4, Ljava/lang/Thread;
 
     .line 51
-    invoke-static {v8}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
     .line 52
+    invoke-virtual {v4}, Ljava/lang/Thread;->interrupt()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
     .line 53
     .line 54
-    move-result-object v8
-
     .line 55
-    const-string v10, "FLOAT"
+    invoke-virtual {v0, v2}, Ljava/util/concurrent/atomic/AtomicReference;->getAndSet(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 56
     .line 57
-    const/4 v11, 0x3
-
     .line 58
-    const-class v12, Ljava/lang/Float;
+    move-result-object v0
 
     .line 59
-    .line 60
-    invoke-direct {v5, v10, v11, v12, v8}, Lcqe;-><init>(Ljava/lang/String;ILjava/lang/Class;Ljava/io/Serializable;)V
+    check-cast v0, Ljava/lang/Runnable;
 
+    .line 60
     .line 61
+    if-ne v0, v1, :cond_1
+
     .line 62
     .line 63
-    sput-object v5, Lcqe;->e:Lcqe;
+    check-cast v3, Ljava/lang/Thread;
 
     .line 64
     .line 65
-    new-instance v8, Lcqe;
+    invoke-static {v3}, Ljava/util/concurrent/locks/LockSupport;->unpark(Ljava/lang/Thread;)V
 
     .line 66
     .line 67
-    const-wide/16 v12, 0x0
-
     .line 68
+    goto :goto_0
+
     .line 69
-    invoke-static {v12, v13}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
+    :catchall_0
+    move-exception p0
 
     .line 70
+    invoke-virtual {v0, v2}, Ljava/util/concurrent/atomic/AtomicReference;->getAndSet(Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 71
     .line 72
-    move-result-object v10
-
     .line 73
-    const-string v12, "DOUBLE"
+    move-result-object v0
 
     .line 74
-    .line 75
-    const/4 v13, 0x4
+    check-cast v0, Ljava/lang/Runnable;
 
+    .line 75
     .line 76
-    const-class v14, Ljava/lang/Double;
+    if-ne v0, v1, :cond_0
 
     .line 77
     .line 78
-    invoke-direct {v8, v12, v13, v14, v10}, Lcqe;-><init>(Ljava/lang/String;ILjava/lang/Class;Ljava/io/Serializable;)V
+    check-cast v3, Ljava/lang/Thread;
 
     .line 79
     .line 80
-    .line 81
-    sput-object v8, Lcqe;->f:Lcqe;
+    invoke-static {v3}, Ljava/util/concurrent/locks/LockSupport;->unpark(Ljava/lang/Thread;)V
 
+    .line 81
     .line 82
     .line 83
-    new-instance v10, Lcqe;
+    :cond_0
+    throw p0
 
     .line 84
+    :cond_1
+    :goto_0
+    const/4 v0, 0x0
+
     .line 85
-    const-class v12, Ljava/lang/Boolean;
+    iput-object v0, p0, Lcqe;->n:Lbqe;
 
     .line 86
     .line 87
-    sget-object v14, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
-
-    .line 88
-    .line 89
-    const-string v15, "BOOLEAN"
-
-    .line 90
-    .line 91
-    move/from16 v16, v2
-
-    .line 92
-    .line 93
-    const/4 v2, 0x5
-
-    .line 94
-    invoke-direct {v10, v15, v2, v12, v14}, Lcqe;-><init>(Ljava/lang/String;ILjava/lang/Class;Ljava/io/Serializable;)V
-
-    .line 95
-    .line 96
-    .line 97
-    sput-object v10, Lcqe;->h:Lcqe;
-
-    .line 98
-    .line 99
-    new-instance v12, Lcqe;
-
-    .line 100
-    .line 101
-    const-class v14, Ljava/lang/String;
-
-    .line 102
-    .line 103
-    const-string v15, ""
-
-    .line 104
-    .line 105
-    move/from16 v17, v2
-
-    .line 106
-    .line 107
-    const-string v2, "STRING"
-
-    .line 108
-    .line 109
-    move/from16 v18, v6
-
-    .line 110
-    .line 111
-    const/4 v6, 0x6
-
-    .line 112
-    invoke-direct {v12, v2, v6, v14, v15}, Lcqe;-><init>(Ljava/lang/String;ILjava/lang/Class;Ljava/io/Serializable;)V
-
-    .line 113
-    .line 114
-    .line 115
-    sput-object v12, Lcqe;->n:Lcqe;
-
-    .line 116
-    .line 117
-    new-instance v2, Lcqe;
-
-    .line 118
-    .line 119
-    const-class v14, Lgje;
-
-    .line 120
-    .line 121
-    sget-object v15, Lgje;->c:Lgje;
-
-    .line 122
-    .line 123
-    move/from16 v19, v6
-
-    .line 124
-    .line 125
-    const-string v6, "BYTE_STRING"
-
-    .line 126
-    .line 127
-    move/from16 v20, v9
-
-    .line 128
-    .line 129
-    const/4 v9, 0x7
-
-    .line 130
-    invoke-direct {v2, v6, v9, v14, v15}, Lcqe;-><init>(Ljava/lang/String;ILjava/lang/Class;Ljava/io/Serializable;)V
-
-    .line 131
-    .line 132
-    .line 133
-    sput-object v2, Lcqe;->r:Lcqe;
-
-    .line 134
-    .line 135
-    new-instance v6, Lcqe;
-
-    .line 136
-    .line 137
-    const-string v14, "ENUM"
-
-    .line 138
-    .line 139
-    const/16 v15, 0x8
-
-    .line 140
-    .line 141
-    invoke-direct {v6, v14, v15, v7, v4}, Lcqe;-><init>(Ljava/lang/String;ILjava/lang/Class;Ljava/io/Serializable;)V
-
-    .line 142
-    .line 143
-    .line 144
-    sput-object v6, Lcqe;->s:Lcqe;
-
-    .line 145
-    .line 146
-    new-instance v7, Lcqe;
-
-    .line 147
-    .line 148
-    const-class v14, Ljava/lang/Object;
-
-    .line 149
-    .line 150
-    move/from16 v21, v9
-
-    .line 151
-    .line 152
-    const-string v9, "MESSAGE"
-
-    .line 153
-    .line 154
-    move/from16 v22, v11
-
-    .line 155
-    .line 156
-    const/16 v11, 0x9
-
-    .line 157
-    .line 158
-    invoke-direct {v7, v9, v11, v14, v4}, Lcqe;-><init>(Ljava/lang/String;ILjava/lang/Class;Ljava/io/Serializable;)V
-
-    .line 159
-    .line 160
-    .line 161
-    sput-object v7, Lcqe;->w:Lcqe;
-
-    .line 162
-    .line 163
-    const/16 v4, 0xa
-
-    .line 164
-    .line 165
-    new-array v4, v4, [Lcqe;
-
-    .line 166
-    .line 167
-    aput-object v0, v4, v16
-
-    .line 168
-    .line 169
-    aput-object v1, v4, v18
-
-    .line 170
-    .line 171
-    aput-object v3, v4, v20
-
-    .line 172
-    .line 173
-    aput-object v5, v4, v22
-
-    .line 174
-    .line 175
-    aput-object v8, v4, v13
-
-    .line 176
-    .line 177
-    aput-object v10, v4, v17
-
-    .line 178
-    .line 179
-    aput-object v12, v4, v19
-
-    .line 180
-    .line 181
-    aput-object v2, v4, v21
-
-    .line 182
-    .line 183
-    aput-object v6, v4, v15
-
-    .line 184
-    .line 185
-    aput-object v7, v4, v11
-
-    .line 186
-    .line 187
-    sput-object v4, Lcqe;->x:[Lcqe;
-
-    .line 188
-    .line 189
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/String;ILjava/lang/Class;Ljava/io/Serializable;)V
-    .locals 0
+.method public final j()Ljava/lang/String;
+    .locals 2
 
     .line 1
-    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    iget-object v0, p0, Lcqe;->n:Lbqe;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p3, p0, Lcqe;->a:Ljava/lang/Class;
-
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public static values()[Lcqe;
-    .locals 1
-
-    .line 1
-    sget-object v0, Lcqe;->x:[Lcqe;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, [Lcqe;->clone()Ljava/lang/Object;
+    if-eqz v0, :cond_0
 
     .line 4
     .line 5
-    .line 6
-    move-result-object v0
+    new-instance p0, Ljava/lang/StringBuilder;
 
+    .line 6
     .line 7
-    check-cast v0, [Lcqe;
+    const-string v1, "task=["
 
     .line 8
     .line 9
-    return-object v0
+    invoke-direct {p0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 13
+    .line 14
+    .line 15
+    const-string v0, "]"
+
+    .line 16
+    .line 17
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 18
+    .line 19
+    .line 20
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object p0
+
+    .line 24
+    return-object p0
+
+    .line 25
+    :cond_0
+    invoke-super {p0}, Lr2;->j()Ljava/lang/String;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object p0
+
+    .line 29
+    return-object p0
+.end method
+
+.method public final run()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcqe;->n:Lbqe;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lbqe;->run()V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 9
+    iput-object v0, p0, Lcqe;->n:Lbqe;
+
+    .line 10
+    .line 11
+    return-void
 .end method

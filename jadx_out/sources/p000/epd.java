@@ -1,29 +1,26 @@
 package p000;
 
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class epd implements wqd {
-
-    /* renamed from: a */
-    public wqd[] f16095a;
-
-    @Override // p000.wqd
-    public final boolean zza(Class cls) {
-        for (wqd wqdVar : this.f16095a) {
-            if (wqdVar.zza(cls)) {
-                return true;
-            }
-        }
-        return false;
+public final class epd extends TLMethod {
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return Vector.TLDeserialize(inputSerializedData, i, z, new wod((byte) 1));
     }
 
-    @Override // p000.wqd
-    public final lud zzb(Class cls) {
-        for (wqd wqdVar : this.f16095a) {
-            if (wqdVar.zza(cls)) {
-                return wqdVar.zzb(cls);
-            }
-        }
-        String name = cls.getName();
-        throw new UnsupportedOperationException(name.length() != 0 ? "No factory is available for message type: ".concat(name) : new String("No factory is available for message type: "));
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.getSuggestedDialogFilters";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1566780372);
     }
 }

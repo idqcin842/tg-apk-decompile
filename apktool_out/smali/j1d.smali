@@ -1,8 +1,218 @@
-.class public interface abstract Lj1d;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public Lj1d;
+.super Lh1d;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+
+# static fields
+.field public static final constructor:I = 0x1d73e7ea
+
+
+# instance fields
+.field public topics:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Lorg/telegram/tgnet/TLRPC$TL_forumTopic;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Lh1d;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 5
+    .line 6
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 7
+    .line 8
+    .line 9
+    iput-object v0, p0, Lj1d;->topics:Ljava/util/ArrayList;
+
+    .line 10
+    .line 11
+    return-void
+.end method
 
 
 # virtual methods
-.method public abstract a()Ljava/lang/Object;
+.method public getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "messages.messages"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 2
+
+    .line 1
+    new-instance v0, Lr1e;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x4
+
+    .line 4
+    invoke-direct {v0, v1}, Lr1e;-><init>(B)V
+
+    .line 5
+    .line 6
+    .line 7
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v0
+
+    .line 11
+    iput-object v0, p0, Lh1d;->messages:Ljava/util/ArrayList;
+
+    .line 12
+    .line 13
+    new-instance v0, Lvyc;
+
+    .line 14
+    .line 15
+    const/16 v1, 0x9
+
+    .line 16
+    .line 17
+    invoke-direct {v0, v1}, Lvyc;-><init>(B)V
+
+    .line 18
+    .line 19
+    .line 20
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object v0
+
+    .line 24
+    iput-object v0, p0, Lj1d;->topics:Ljava/util/ArrayList;
+
+    .line 25
+    .line 26
+    new-instance v0, Lwod;
+
+    .line 27
+    .line 28
+    const/16 v1, 0x18
+
+    .line 29
+    .line 30
+    invoke-direct {v0, v1}, Lwod;-><init>(B)V
+
+    .line 31
+    .line 32
+    .line 33
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object v0
+
+    .line 37
+    iput-object v0, p0, Lh1d;->chats:Ljava/util/ArrayList;
+
+    .line 38
+    .line 39
+    new-instance v0, Lwod;
+
+    .line 40
+    .line 41
+    const/16 v1, 0x11
+
+    .line 42
+    .line 43
+    invoke-direct {v0, v1}, Lwod;-><init>(B)V
+
+    .line 44
+    .line 45
+    .line 46
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
+
+    .line 47
+    .line 48
+    .line 49
+    move-result-object p1
+
+    .line 50
+    iput-object p1, p0, Lh1d;->users:Ljava/util/ArrayList;
+
+    .line 51
+    .line 52
+    return-void
+.end method
+
+.method public serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, 0x1d73e7ea
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object v0, p0, Lh1d;->messages:Ljava/util/ArrayList;
+
+    .line 8
+    .line 9
+    invoke-static {p1, v0}, Lorg/telegram/tgnet/Vector;->serialize(Lorg/telegram/tgnet/OutputSerializedData;Ljava/util/ArrayList;)V
+
+    .line 10
+    .line 11
+    .line 12
+    iget-object v0, p0, Lj1d;->topics:Ljava/util/ArrayList;
+
+    .line 13
+    .line 14
+    invoke-static {p1, v0}, Lorg/telegram/tgnet/Vector;->serialize(Lorg/telegram/tgnet/OutputSerializedData;Ljava/util/ArrayList;)V
+
+    .line 15
+    .line 16
+    .line 17
+    iget-object v0, p0, Lh1d;->chats:Ljava/util/ArrayList;
+
+    .line 18
+    .line 19
+    invoke-static {p1, v0}, Lorg/telegram/tgnet/Vector;->serialize(Lorg/telegram/tgnet/OutputSerializedData;Ljava/util/ArrayList;)V
+
+    .line 20
+    .line 21
+    .line 22
+    iget-object p0, p0, Lh1d;->users:Ljava/util/ArrayList;
+
+    .line 23
+    .line 24
+    invoke-static {p1, p0}, Lorg/telegram/tgnet/Vector;->serialize(Lorg/telegram/tgnet/OutputSerializedData;Ljava/util/ArrayList;)V
+
+    .line 25
+    .line 26
+    .line 27
+    return-void
 .end method

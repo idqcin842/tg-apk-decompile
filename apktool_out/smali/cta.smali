@@ -1,0 +1,173 @@
+.class public final synthetic Lcta;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Lorg/telegram/tgnet/RequestDelegate;
+
+
+# instance fields
+.field public final synthetic a:Lhua;
+
+.field public final synthetic b:Le3a;
+
+.field public final synthetic c:Landroid/content/Context;
+
+.field public final synthetic d:Ls7e;
+
+.field public final synthetic e:J
+
+.field public final synthetic f:Ljava/lang/String;
+
+.field public final synthetic g:Lorg/telegram/tgnet/tl/TL_stars$StarGift;
+
+.field public final synthetic h:Z
+
+.field public final synthetic i:Z
+
+.field public final synthetic j:J
+
+.field public final synthetic k:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lhua;Le3a;Landroid/content/Context;Ls7e;JLjava/lang/String;Lorg/telegram/tgnet/tl/TL_stars$StarGift;ZZJLorg/telegram/tgnet/TLRPC$TL_textWithEntities;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lcta;->a:Lhua;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Lcta;->b:Le3a;
+
+    .line 7
+    .line 8
+    iput-object p3, p0, Lcta;->c:Landroid/content/Context;
+
+    .line 9
+    .line 10
+    iput-object p4, p0, Lcta;->d:Ls7e;
+
+    .line 11
+    .line 12
+    iput-wide p5, p0, Lcta;->e:J
+
+    .line 13
+    .line 14
+    iput-object p7, p0, Lcta;->f:Ljava/lang/String;
+
+    .line 15
+    .line 16
+    iput-object p8, p0, Lcta;->g:Lorg/telegram/tgnet/tl/TL_stars$StarGift;
+
+    .line 17
+    .line 18
+    iput-boolean p9, p0, Lcta;->h:Z
+
+    .line 19
+    .line 20
+    iput-boolean p10, p0, Lcta;->i:Z
+
+    .line 21
+    .line 22
+    iput-wide p11, p0, Lcta;->j:J
+
+    .line 23
+    .line 24
+    iput-object p13, p0, Lcta;->k:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
+
+    .line 25
+    .line 26
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
+    .locals 16
+
+    .line 1
+    move-object/from16 v0, p0
+
+    .line 2
+    .line 3
+    new-instance v1, Lpta;
+
+    .line 4
+    .line 5
+    move-object v2, v1
+
+    .line 6
+    iget-object v1, v0, Lcta;->a:Lhua;
+
+    .line 7
+    .line 8
+    iget-object v4, v0, Lcta;->b:Le3a;
+
+    .line 9
+    .line 10
+    iget-object v5, v0, Lcta;->c:Landroid/content/Context;
+
+    .line 11
+    .line 12
+    iget-object v6, v0, Lcta;->d:Ls7e;
+
+    .line 13
+    .line 14
+    iget-wide v7, v0, Lcta;->e:J
+
+    .line 15
+    .line 16
+    iget-object v9, v0, Lcta;->f:Ljava/lang/String;
+
+    .line 17
+    .line 18
+    iget-object v10, v0, Lcta;->g:Lorg/telegram/tgnet/tl/TL_stars$StarGift;
+
+    .line 19
+    .line 20
+    iget-boolean v11, v0, Lcta;->h:Z
+
+    .line 21
+    .line 22
+    iget-boolean v12, v0, Lcta;->i:Z
+
+    .line 23
+    .line 24
+    iget-wide v13, v0, Lcta;->j:J
+
+    .line 25
+    .line 26
+    iget-object v15, v0, Lcta;->k:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
+
+    .line 27
+    .line 28
+    move-object/from16 v3, p2
+
+    .line 29
+    .line 30
+    move-object v0, v2
+
+    .line 31
+    move-object/from16 v2, p1
+
+    .line 32
+    .line 33
+    invoke-direct/range {v0 .. v15}, Lpta;-><init>(Lhua;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;Le3a;Landroid/content/Context;Ls7e;JLjava/lang/String;Lorg/telegram/tgnet/tl/TL_stars$StarGift;ZZJLorg/telegram/tgnet/TLRPC$TL_textWithEntities;)V
+
+    .line 34
+    .line 35
+    .line 36
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
+
+    .line 37
+    .line 38
+    .line 39
+    return-void
+.end method

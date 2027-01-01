@@ -1,6 +1,6 @@
 .class Lorg/telegram/messenger/voip/VideoCapturerDevice$2;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Lorg/webrtc/CameraVideoCapturer$CameraEventsHandler;
@@ -136,7 +136,7 @@
     .line 5
     .line 6
     .line 7
-    invoke-static {p0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 8
     .line 9

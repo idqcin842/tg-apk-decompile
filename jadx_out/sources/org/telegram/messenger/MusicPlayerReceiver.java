@@ -4,9 +4,9 @@ import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
 import android.view.KeyEvent;
-import p000.gba;
+import p000.gca;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class MusicPlayerReceiver extends BroadcastReceiver {
     @Override // android.content.BroadcastReceiver
@@ -18,27 +18,27 @@ public class MusicPlayerReceiver extends BroadcastReceiver {
             }
             int keyCode = keyEvent.getKeyCode();
             if (keyCode == 79 || keyCode == 85) {
-                if (MediaController.m18040z().m18051G()) {
-                    MediaController.m18040z().m18069V(MediaController.m18040z().f50107v0);
+                if (MediaController.m18971x().m18982G()) {
+                    MediaController.m18971x().m18989Q(MediaController.m18971x().f51968y0);
                     return;
                 } else {
-                    MediaController.m18040z().m18068U(MediaController.m18040z().f50107v0, true);
+                    MediaController.m18971x().m18988P(MediaController.m18971x().f51968y0, true);
                     return;
                 }
             }
             if (keyCode == 87) {
-                MediaController.m18040z().m18071X(false);
+                MediaController.m18971x().m18991S(false);
                 return;
             }
             if (keyCode == 88) {
-                MediaController.m18040z().m18072Y();
+                MediaController.m18971x().m18992T();
                 return;
             } else if (keyCode == 126) {
-                MediaController.m18040z().m18069V(MediaController.m18040z().f50107v0);
+                MediaController.m18971x().m18989Q(MediaController.m18971x().f51968y0);
                 return;
             } else {
                 if (keyCode == 127) {
-                    MediaController.m18040z().m18068U(MediaController.m18040z().f50107v0, true);
+                    MediaController.m18971x().m18988P(MediaController.m18971x().f51968y0, true);
                 }
                 return;
             }
@@ -47,30 +47,30 @@ public class MusicPlayerReceiver extends BroadcastReceiver {
         action.getClass();
         switch (action) {
             case "org.telegram.android.musicplayer.repeat":
-                gba.m8820E((gba.f21950N0 + 1) % 3);
+                gca.m8204G((gca.f21802O0 + 1) % 3);
                 break;
             case "org.telegram.android.musicplayer.close":
-                MediaController.m18040z().m18092m(true, true, false, false);
+                MediaController.m18971x().m19016l(true, true, false, false);
                 break;
             case "org.telegram.android.musicplayer.pause":
             case "android.media.AUDIO_BECOMING_NOISY":
-                MediaController.m18040z().m18068U(MediaController.m18040z().f50107v0, true);
+                MediaController.m18971x().m18988P(MediaController.m18971x().f51968y0, true);
                 break;
             case "org.telegram.android.musicplayer.next":
-                MediaController.m18040z().m18071X(false);
+                MediaController.m18971x().m18991S(false);
                 break;
             case "org.telegram.android.musicplayer.play":
-                MediaController.m18040z().m18069V(MediaController.m18040z().f50107v0);
+                MediaController.m18971x().m18989Q(MediaController.m18971x().f51968y0);
                 break;
             case "org.telegram.android.musicplayer.previous":
-                MediaController.m18040z().m18072Y();
+                MediaController.m18971x().m18992T();
                 break;
             case "org.telegram.android.musicplayer.shuffle":
-                if (!gba.f21940I0) {
-                    MediaController.m18040z().m18095n0(2);
+                if (!gca.f21792J0) {
+                    MediaController.m18971x().m19013j0(2);
                     break;
                 } else {
-                    MediaController.m18040z().m18095n0(0);
+                    MediaController.m18971x().m19013j0(0);
                     break;
                 }
         }

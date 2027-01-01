@@ -2,18 +2,18 @@ package androidx.car.app.model;
 
 import java.util.Collections;
 import java.util.List;
-import p000.deb;
-import p000.feb;
-import p000.sgb;
+import p000.a2e;
+import p000.c2e;
+import p000.f4e;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public class TabTemplate implements sgb {
+public class TabTemplate implements f4e {
     private final String mActiveTabContentId;
     private final Action mHeaderAction;
     private final boolean mIsLoading;
-    private final deb mTabCallbackDelegate;
+    private final a2e mTabCallbackDelegate;
     private final TabContents mTabContents;
     private final List<Tab> mTabs;
 
@@ -49,10 +49,10 @@ public class TabTemplate implements sgb {
         return action;
     }
 
-    public deb getTabCallbackDelegate() {
-        deb debVar = this.mTabCallbackDelegate;
-        Objects.requireNonNull(debVar);
-        return debVar;
+    public a2e getTabCallbackDelegate() {
+        a2e a2eVar = this.mTabCallbackDelegate;
+        Objects.requireNonNull(a2eVar);
+        return a2eVar;
     }
 
     public TabContents getTabContents() {
@@ -78,7 +78,7 @@ public class TabTemplate implements sgb {
         return "TabTemplate";
     }
 
-    public TabTemplate(feb febVar) {
+    public TabTemplate(c2e c2eVar) {
         throw null;
     }
 }

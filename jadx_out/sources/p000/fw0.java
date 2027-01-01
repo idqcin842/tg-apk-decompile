@@ -1,154 +1,393 @@
 package p000;
 
-import java.util.ArrayList;
-import java.util.TreeMap;
+import java.io.File;
+import java.io.RandomAccessFile;
+import java.nio.ByteBuffer;
+import org.xmlpull.v1.XmlPullParserException;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class fw0 implements Runnable {
+public final class fw0 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f19848a;
+    public long f19430a;
 
     /* renamed from: b */
-    public final /* synthetic */ ww0 f19849b;
+    public long f19431b;
 
-    public /* synthetic */ fw0(ww0 ww0Var, byte b) {
-        this.f19848a = b;
-        this.f19849b = ww0Var;
+    public fw0() {
+        this.f19430a = -9223372036854775807L;
+        this.f19431b = -9223372036854775807L;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f19848a;
-        int i = 0;
-        ww0 ww0Var = this.f19849b;
-        switch (b) {
-            case 0:
-                ww0Var.f81777m = null;
-                if (ww0Var.f81767c == 1) {
-                    ww0Var.m29914y();
+    /* renamed from: a */
+    public static boolean m7484a(int i) {
+        return i == 0 || i == 4 || i == 8;
+    }
+
+    /* JADX WARN: Code restructure failed: missing block: B:123:0x009e, code lost:
+    
+        r23 = r10;
+        r25 = 8;
+        r19 = null;
+        r20 = 0;
+     */
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Removed duplicated region for block: B:45:0x00e2 A[ADDED_TO_REGION] */
+    /* JADX WARN: Removed duplicated region for block: B:49:0x00ed  */
+    /* JADX WARN: Removed duplicated region for block: B:64:0x0110  */
+    /* JADX WARN: Removed duplicated region for block: B:71:0x012a  */
+    /* JADX WARN: Removed duplicated region for block: B:85:0x013f  */
+    /* JADX WARN: Removed duplicated region for block: B:91:0x00d1 A[EXC_TOP_SPLITTER, SYNTHETIC] */
+    /* renamed from: b */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public static fw0 m7485b(File file) {
+        long j;
+        long j2;
+        long j3;
+        fw0 fw0Var;
+        long j4;
+        long j5;
+        String str;
+        me2 me2Var;
+        long j6;
+        RandomAccessFile randomAccessFile;
+        s79 s79Var;
+        int i;
+        int i2;
+        long length = file.length();
+        RandomAccessFile randomAccessFile2 = new RandomAccessFile(file, "r");
+        int i3 = 0;
+        long j7 = 0;
+        ByteBuffer byteBuffer = null;
+        while (true) {
+            if (i3 >= 64 || j7 + 8 > length) {
+                break;
+            }
+            try {
+                randomAccessFile2.seek(j7);
+                fw0Var = null;
+                j4 = 0;
+                long readInt = randomAccessFile2.readInt() & 4294967295L;
+                int readInt2 = randomAccessFile2.readInt();
+                if (readInt != 1) {
+                    if (readInt == 0) {
+                        readInt = length - j7;
+                    }
+                    i2 = 8;
+                } else {
+                    if (16 + j7 > length) {
+                        j2 = j7;
+                        break;
+                    }
+                    readInt = randomAccessFile2.readLong();
+                    i2 = 16;
+                }
+                if (j7 == 0 && readInt2 != 1718909296) {
                     break;
                 }
-                break;
-            case 1:
-                ww0Var.f81763O = null;
-                ww0Var.m29910u();
-                break;
-            case 2:
-                ww0Var.f81763O = null;
-                ww0Var.m29910u();
-                break;
-            case 3:
-                ww0Var.f81763O = null;
-                ww0Var.m29910u();
-                break;
-            case 4:
-                ww0 ww0Var2 = this.f19849b;
-                p04[] p04VarArr = ww0Var2.f81790z;
-                ww0Var2.f81778n = null;
-                byte b2 = ww0Var2.f81767c;
-                if (b2 != 4) {
-                    TreeMap treeMap = ww0Var2.f81768d;
-                    if (b2 == 2 && ww0Var2.f81784t) {
-                        p04 p04Var = p04VarArr[ww0Var2.f81789y ? 1 : 0];
-                        if (ww0Var2.m29904o(p04Var)) {
-                            long mo8061h = ww0Var2.f81765a.mo8061h();
-                            if (ww0Var2.f81754F) {
-                                ArrayList arrayList = new ArrayList(treeMap.values());
-                                int size = arrayList.size();
-                                int i2 = 0;
-                                while (i2 < size) {
-                                    Object obj = arrayList.get(i2);
-                                    i2++;
-                                    mw0 mw0Var = (mw0) obj;
-                                    ArrayList arrayList2 = new ArrayList();
-                                    for (uw0 uw0Var : mw0Var.f43556k.values()) {
-                                        tw0 m29902l = ww0Var2.m29902l(uw0Var.f74516a);
-                                        if (uw0Var.f74519d != null && m29902l != null && uw0Var.f74518c > 0) {
-                                            arrayList2.add(uw0Var);
-                                        }
-                                    }
-                                    int size2 = arrayList2.size();
-                                    int i3 = i;
-                                    while (i3 < size2) {
-                                        int i4 = i3 + 1;
-                                        uw0 uw0Var2 = (uw0) arrayList2.get(i3);
-                                        tw0 m29902l2 = ww0Var2.m29902l(uw0Var2.f74516a);
-                                        p04 p04Var2 = p04VarArr[ww0Var2.f81789y ? 1 : 0];
-                                        long j = uw0Var2.f74522g;
-                                        int i5 = size2;
-                                        int i6 = uw0Var2.f74518c;
-                                        m29902l2.getClass();
-                                        int m29892a = ww0Var2.m29892a(p04Var2, mo8061h, j, i6, 0, mw0Var.f43546a);
-                                        if (m29892a >= 0) {
-                                            ww0Var2.m29897g(uw0Var2);
-                                            uw0Var2.f74518c = m29892a;
-                                            ww0Var2.m29907r(mw0Var, uw0Var2);
-                                        }
-                                        i3 = i4;
-                                        size2 = i5;
-                                        i = 0;
-                                    }
-                                }
-                            } else {
-                                ArrayList arrayList3 = new ArrayList();
-                                for (mw0 mw0Var2 : treeMap.values()) {
-                                    if (mw0Var2.f43548c != null && mw0Var2.f43547b > 1) {
-                                        arrayList3.add(mw0Var2);
-                                    }
-                                }
-                                int size3 = arrayList3.size();
-                                while (i < size3) {
-                                    Object obj2 = arrayList3.get(i);
-                                    i++;
-                                    mw0 mw0Var3 = (mw0) obj2;
-                                    int m29892a2 = ww0Var2.m29892a(p04Var, mo8061h, mw0Var3.f43551f, mw0Var3.f43547b, 1, mw0Var3.f43546a);
-                                    if (m29892a2 >= 0) {
-                                        mw0Var3.f43548c.cancel();
-                                        mw0Var3.f43548c = null;
-                                        ww0Var2.f81786v--;
-                                        mw0Var3.f43547b = m29892a2;
-                                        ww0Var2.m29905p(mw0Var3);
-                                    }
+                j2 = j7;
+                long j8 = i2;
+                if (readInt < j8 || readInt > length - j2) {
+                    break;
+                }
+                if (readInt2 == 1835365473 && byteBuffer == null) {
+                    j3 = 8;
+                    long j9 = readInt - j8;
+                    if (j9 <= 1048576) {
+                        byte[] bArr = new byte[(int) j9];
+                        randomAccessFile2.readFully(bArr);
+                        byteBuffer = ByteBuffer.wrap(bArr);
+                        j7 = j2 + readInt;
+                        i3++;
+                    }
+                } else {
+                    j3 = 8;
+                }
+                if (readInt2 != 1836086884) {
+                    j7 = j2 + readInt;
+                    i3++;
+                } else if (readInt > j8) {
+                    j5 = j2 + j8;
+                }
+            } finally {
+            }
+        }
+        j3 = 8;
+        j5 = -1;
+        if (j2 != j4) {
+            if (byteBuffer != null) {
+                try {
+                    str = m7487d(randomAccessFile2, byteBuffer, length);
+                } catch (Exception e) {
+                    u94.m28732g(e);
+                }
+                randomAccessFile2.close();
+                if (str != 0) {
+                    try {
+                        me2Var = b4g.m1922a(str);
+                    } catch (dy7 | NumberFormatException | XmlPullParserException unused) {
+                        y0g.m32563g("MotionPhotoXmpParser", "Ignoring unexpected XMP metadata");
+                    }
+                    if (j5 <= j4 && me2Var != 0) {
+                        s79Var = (s79) me2Var.f43667c;
+                        for (i = 0; i < s79Var.f68633d; i++) {
+                            df7 df7Var = (df7) s79Var.get(i);
+                            if ("MotionPhoto".equalsIgnoreCase(df7Var.f12001b)) {
+                                long j10 = df7Var.f12002c;
+                                if (j10 > j4 && j10 < length) {
+                                    j5 = length - j10;
                                 }
                             }
                         }
                     }
-                    ww0Var2.m29888B();
-                    break;
+                    if (j5 > j4 && j5 + j3 <= length) {
+                        randomAccessFile = new RandomAccessFile(file, "r");
+                        try {
+                            randomAccessFile.seek(4 + j5);
+                            j = randomAccessFile.readInt() == 1718909296 ? j5 : -1L;
+                            randomAccessFile.close();
+                        } finally {
+                        }
+                    }
+                    long j11 = j;
+                    if (me2Var != 0) {
+                        long j12 = me2Var.f43666b;
+                        if (j12 >= j4) {
+                            j6 = j12;
+                            return new fw0(j11, j6);
+                        }
+                    }
+                    j6 = j4;
+                    return new fw0(j11, j6);
                 }
-                break;
-            case 5:
-                ww0Var.f81776l = null;
-                ww0Var.m29912w();
-                break;
-            case 6:
-                if (ww0Var.f81767c == 0) {
-                    ww0Var.f81765a.mo8056c("start");
-                    ww0Var.m29914y();
-                    break;
-                }
-                break;
-            default:
-                lw0 lw0Var = ww0Var.f81765a;
-                if (ww0Var.f81767c == 3) {
-                    long mo8061h2 = lw0Var.mo8061h() - ww0Var.f81779o;
-                    lw0Var.mo8056c("rejoined after " + mo8061h2 + " ms");
-                    if (mo8061h2 > 30000) {
-                        ww0Var.m29895e(false);
-                        ww0.m29885d(ww0Var.f81776l);
-                        ww0Var.f81776l = null;
-                        ww0Var.m29914y();
-                        break;
-                    } else {
-                        ww0Var.f81767c = (byte) 2;
-                        ww0Var.f81769e = ww0Var.m29893b();
-                        ww0Var.m29912w();
-                        break;
+                me2Var = fw0Var;
+                if (j5 <= j4) {
+                    s79Var = (s79) me2Var.f43667c;
+                    while (i < s79Var.f68633d) {
                     }
                 }
-                break;
+                if (j5 > j4) {
+                    randomAccessFile = new RandomAccessFile(file, "r");
+                    randomAccessFile.seek(4 + j5);
+                    if (randomAccessFile.readInt() == 1718909296) {
+                    }
+                    randomAccessFile.close();
+                }
+                long j112 = j;
+                if (me2Var != 0) {
+                }
+                j6 = j4;
+                return new fw0(j112, j6);
+            }
+            str = fw0Var;
+            randomAccessFile2.close();
+            if (str != 0) {
+            }
+            me2Var = fw0Var;
+            if (j5 <= j4) {
+            }
+            if (j5 > j4) {
+            }
+            long j1122 = j;
+            if (me2Var != 0) {
+            }
+            j6 = j4;
+            return new fw0(j1122, j6);
         }
+        randomAccessFile2.close();
+        return fw0Var;
+    }
+
+    /* renamed from: c */
+    public static long m7486c(int i, ByteBuffer byteBuffer) {
+        if (i == 4) {
+            return byteBuffer.getInt() & 4294967295L;
+        }
+        if (i != 8) {
+            return 0L;
+        }
+        return byteBuffer.getLong();
+    }
+
+    /* renamed from: d */
+    public static String m7487d(RandomAccessFile randomAccessFile, ByteBuffer byteBuffer, long j) {
+        long j2;
+        int i;
+        String str;
+        long j3;
+        int i2;
+        int i3;
+        long j4;
+        char c = 4;
+        byteBuffer.position(4);
+        int i4 = -1;
+        ByteBuffer byteBuffer2 = null;
+        while (true) {
+            char c2 = c;
+            int i5 = 2;
+            if (byteBuffer.remaining() < 8) {
+                j2 = 4294967295L;
+                i = 0;
+                str = null;
+                j3 = 1;
+                break;
+            }
+            int position = byteBuffer.position();
+            str = null;
+            j3 = 1;
+            long j5 = byteBuffer.getInt() & 4294967295L;
+            int i6 = byteBuffer.getInt();
+            if (j5 < 8) {
+                j2 = 4294967295L;
+                break;
+            }
+            j2 = 4294967295L;
+            if (j5 > byteBuffer.limit() - position) {
+                break;
+            }
+            ByteBuffer byteBuffer3 = (ByteBuffer) byteBuffer.duplicate().position(position + 8);
+            int i7 = position + ((int) j5);
+            ByteBuffer byteBuffer4 = (ByteBuffer) byteBuffer3.limit(i7);
+            if (i6 == 1768517222) {
+                int i8 = byteBuffer4.get() & 255;
+                byteBuffer4.position(byteBuffer4.position() + 3);
+                long j6 = i8 == 0 ? byteBuffer4.getShort() & 65535 : byteBuffer4.getInt() & 4294967295L;
+                long j7 = 0;
+                for (int i9 = 8; j7 < j6 && byteBuffer4.remaining() >= i9 && i4 < 0; i9 = 8) {
+                    int position2 = byteBuffer4.position();
+                    long j8 = j7;
+                    long j9 = byteBuffer4.getInt() & 4294967295L;
+                    int i10 = byteBuffer4.getInt();
+                    if (j9 < 8 || j9 > byteBuffer4.limit() - position2) {
+                        break;
+                    }
+                    if (i10 == 1768842853 && byteBuffer4.remaining() >= 12) {
+                        int i11 = byteBuffer4.get() & 255;
+                        byteBuffer4.position(byteBuffer4.position() + 3);
+                        if (i11 >= i5) {
+                            int i12 = i11 == i5 ? byteBuffer4.getShort() & 65535 : byteBuffer4.getInt();
+                            byteBuffer4.getShort();
+                            if (byteBuffer4.getInt() == 1835625829) {
+                                int i13 = ((int) j9) + position2;
+                                String[] strArr = new String[i5];
+                                int i14 = 0;
+                                while (i14 < i5 && byteBuffer4.position() < i13) {
+                                    int position3 = byteBuffer4.position();
+                                    while (byteBuffer4.position() < i13 && byteBuffer4.get() != 0) {
+                                    }
+                                    strArr[i14] = new String(byteBuffer4.array(), byteBuffer4.arrayOffset() + position3, Math.max(0, (byteBuffer4.position() - position3) - (byteBuffer4.get(byteBuffer4.position() + (-1)) == 0 ? 1 : 0)));
+                                    i14++;
+                                    i4 = i4;
+                                    position2 = position2;
+                                    j6 = j6;
+                                    i5 = 2;
+                                }
+                                i2 = i4;
+                                i3 = position2;
+                                j4 = j6;
+                                if ("application/rdf+xml".equalsIgnoreCase(strArr[1])) {
+                                    i4 = i12;
+                                    byteBuffer4.position(i3 + ((int) j9));
+                                    j7 = j8 + 1;
+                                    j6 = j4;
+                                    i5 = 2;
+                                }
+                                i4 = i2;
+                                byteBuffer4.position(i3 + ((int) j9));
+                                j7 = j8 + 1;
+                                j6 = j4;
+                                i5 = 2;
+                            }
+                        }
+                    }
+                    i2 = i4;
+                    i3 = position2;
+                    j4 = j6;
+                    i4 = i2;
+                    byteBuffer4.position(i3 + ((int) j9));
+                    j7 = j8 + 1;
+                    j6 = j4;
+                    i5 = 2;
+                }
+                i4 = i4;
+            } else if (i6 == 1768714083) {
+                byteBuffer2 = byteBuffer4;
+            }
+            byteBuffer.position(i7);
+            c = c2;
+        }
+        i = 0;
+        if (i4 >= 0 && byteBuffer2 != null) {
+            int i15 = byteBuffer2.get() & 255;
+            byteBuffer2.position(byteBuffer2.position() + 3);
+            short s = byteBuffer2.getShort();
+            int i16 = s & 65535;
+            int i17 = (i16 >> 12) & 15;
+            int i18 = (i16 >> 8) & 15;
+            int i19 = (i16 >> 4) & 15;
+            int i20 = (i15 == 1 || i15 == 2) ? s & 15 : i;
+            if (m7484a(i17) && m7484a(i18) && m7484a(i19) && m7484a(i20)) {
+                int i21 = i20 + i17 + i18;
+                long j10 = i15 < 2 ? byteBuffer2.getShort() & 65535 : byteBuffer2.getInt() & j2;
+                long j11 = 0;
+                while (true) {
+                    if (j11 >= j10) {
+                        break;
+                    }
+                    int i22 = i15 < 2 ? byteBuffer2.getShort() & 65535 : byteBuffer2.getInt();
+                    int i23 = (i15 == 1 || i15 == 2) ? byteBuffer2.getShort() & 15 : 0;
+                    byteBuffer2.getShort();
+                    long m7486c = m7486c(i19, byteBuffer2);
+                    int i24 = byteBuffer2.getShort() & 65535;
+                    long j12 = j11;
+                    long j13 = j10;
+                    if (i24 * i21 > byteBuffer2.remaining()) {
+                        break;
+                    }
+                    if (i22 != i4) {
+                        byteBuffer2.position((i24 * i21) + byteBuffer2.position());
+                        j11 = j12 + j3;
+                        j10 = j13;
+                    } else if (i23 == 0 && i24 != 0 && i24 <= 64) {
+                        long[] jArr = new long[i24];
+                        long[] jArr2 = new long[i24];
+                        long j14 = 0;
+                        int i25 = 0;
+                        while (true) {
+                            if (i25 < i24) {
+                                m7486c(i20, byteBuffer2);
+                                jArr[i25] = m7486c(i17, byteBuffer2) + m7486c;
+                                long m7486c2 = m7486c(i18, byteBuffer2);
+                                jArr2[i25] = m7486c2;
+                                long j15 = jArr[i25];
+                                if (j15 < 0 || m7486c2 <= 0 || m7486c2 > j - j15) {
+                                    break;
+                                }
+                                j14 += m7486c2;
+                                i25++;
+                            } else if (j14 <= 1048576) {
+                                byte[] bArr = new byte[(int) j14];
+                                int i26 = 0;
+                                for (int i27 = 0; i27 < i24; i27++) {
+                                    randomAccessFile.seek(jArr[i27]);
+                                    randomAccessFile.readFully(bArr, i26, (int) jArr2[i27]);
+                                    i26 += (int) jArr2[i27];
+                                }
+                                return new String(bArr, "UTF-8");
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        return str;
+    }
+
+    public /* synthetic */ fw0(long j, long j2) {
+        this.f19430a = j;
+        this.f19431b = j2;
     }
 }

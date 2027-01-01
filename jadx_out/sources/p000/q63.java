@@ -1,161 +1,224 @@
 package p000;
 
-import java.util.concurrent.RejectedExecutionException;
-import java.util.concurrent.TimeUnit;
-import java.util.concurrent.locks.LockSupport;
-import sun.misc.Unsafe;
+import android.content.Context;
+import android.net.Uri;
+import android.text.TextUtils;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.Map;
+import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class q63 extends j04 implements Runnable {
-    private static volatile Thread _thread;
-    private static volatile int debugStatus;
+public final class q63 implements z23 {
+
+    /* renamed from: a */
+    public final Context f62020a;
+
+    /* renamed from: b */
+    public final ArrayList f62021b;
+
+    /* renamed from: c */
+    public final z23 f62022c;
+
+    /* renamed from: d */
+    public q84 f62023d;
+
+    /* renamed from: e */
+    public C1439py f62024e;
+
+    /* renamed from: f */
+    public et2 f62025f;
+
+    /* renamed from: h */
+    public z23 f62026h;
+
+    /* renamed from: n */
+    public cse f62027n;
+
+    /* renamed from: r */
+    public s23 f62028r;
+
+    /* renamed from: s */
+    public r19 f62029s;
 
     /* renamed from: w */
-    public static final q63 f59047w;
+    public z23 f62030w;
 
-    /* renamed from: x */
-    public static final long f59048x;
-
-    static {
-        Long l;
-        q63 q63Var = new q63();
-        f59047w = q63Var;
-        q63Var.m6059g(false);
-        try {
-            l = Long.getLong("kotlinx.coroutines.DefaultExecutor.keepAlive", 1000L);
-        } catch (SecurityException unused) {
-            l = 1000L;
-        }
-        f59048x = TimeUnit.MILLISECONDS.toNanos(l.longValue());
+    public q63(Context context, z23 z23Var) {
+        this.f62020a = context.getApplicationContext();
+        z23Var.getClass();
+        this.f62022c = z23Var;
+        this.f62021b = new ArrayList();
     }
 
-    @Override // p000.j04, p000.j93
+    /* renamed from: b */
+    public static void m24450b(z23 z23Var, qme qmeVar) {
+        if (z23Var != null) {
+            z23Var.addTransferListener(qmeVar);
+        }
+    }
+
     /* renamed from: a */
-    public final sk3 mo12869a(long j, qob qobVar, wu2 wu2Var) {
-        long j2 = j > 0 ? j >= 9223372036854L ? Long.MAX_VALUE : 1000000 * j : 0L;
-        if (j2 >= 4611686018427387903L) {
-            return hk7.f27264a;
+    public final void m24451a(z23 z23Var) {
+        int i = 0;
+        while (true) {
+            ArrayList arrayList = this.f62021b;
+            if (i >= arrayList.size()) {
+                return;
+            }
+            z23Var.addTransferListener((qme) arrayList.get(i));
+            i++;
         }
-        long nanoTime = System.nanoTime();
-        g04 g04Var = new g04(j2 + nanoTime, qobVar);
-        m12877p(nanoTime, g04Var);
-        return g04Var;
     }
 
-    @Override // p000.j04
-    /* renamed from: j */
-    public final void mo12871j(Runnable runnable) {
-        if (debugStatus == 4) {
-            throw new RejectedExecutionException("DefaultExecutor was shut down. This error indicates that Dispatchers.shutdown() was invoked prior to completion of exiting coroutines, leaving coroutines in incomplete state. Please refer to Dispatchers.shutdown documentation for more details");
-        }
-        super.mo12871j(runnable);
+    @Override // p000.z23
+    public final void addTransferListener(qme qmeVar) {
+        qmeVar.getClass();
+        this.f62022c.addTransferListener(qmeVar);
+        this.f62021b.add(qmeVar);
+        m24450b(this.f62023d, qmeVar);
+        m24450b(this.f62024e, qmeVar);
+        m24450b(this.f62025f, qmeVar);
+        m24450b(this.f62026h, qmeVar);
+        m24450b(this.f62027n, qmeVar);
+        m24450b(this.f62028r, qmeVar);
+        m24450b(this.f62029s, qmeVar);
     }
 
-    @Override // p000.j04
-    /* renamed from: m */
-    public final Thread mo12874m() {
-        Thread thread;
-        Thread thread2 = _thread;
-        if (thread2 != null) {
-            return thread2;
-        }
-        synchronized (this) {
-            thread = _thread;
-            if (thread == null) {
-                thread = new Thread(this, "kotlinx.coroutines.DefaultExecutor");
-                _thread = thread;
-                thread.setContextClassLoader(f59047w.getClass().getClassLoader());
-                thread.setDaemon(true);
-                thread.start();
+    @Override // p000.z23
+    public final void close() {
+        z23 z23Var = this.f62030w;
+        if (z23Var != null) {
+            try {
+                z23Var.close();
+            } finally {
+                this.f62030w = null;
             }
         }
-        return thread;
     }
 
-    @Override // p000.j04
-    /* renamed from: o */
-    public final void mo12876o(long j, h04 h04Var) {
-        throw new RejectedExecutionException("DefaultExecutor was shut down. This error indicates that Dispatchers.shutdown() was invoked prior to completion of exiting coroutines, leaving coroutines in incomplete state. Please refer to Dispatchers.shutdown documentation for more details");
+    @Override // p000.z23
+    public final Map getResponseHeaders() {
+        z23 z23Var = this.f62030w;
+        return z23Var == null ? Collections.EMPTY_MAP : z23Var.getResponseHeaders();
     }
 
-    /* renamed from: q */
-    public final synchronized void m22490q() {
-        int i = debugStatus;
-        if (i == 2 || i == 3) {
-            debugStatus = 3;
-            Unsafe unsafe = AbstractC1556sx.f67886a;
-            unsafe.putObjectVolatile(this, j04.f32706r, (Object) null);
-            unsafe.putObjectVolatile(this, j04.f32704h, (Object) null);
-            notifyAll();
+    @Override // p000.z23
+    public final Uri getUri() {
+        z23 z23Var = this.f62030w;
+        if (z23Var == null) {
+            return null;
         }
+        return z23Var.getUri();
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        boolean m12875n;
-        lnb.f39860a.set(this);
-        try {
-            synchronized (this) {
-                int i = debugStatus;
-                if (i == 2 || i == 3) {
-                    _thread = null;
-                    m22490q();
-                    if (m12875n()) {
-                    }
-                } else {
-                    debugStatus = 1;
-                    notifyAll();
-                    long j = Long.MAX_VALUE;
-                    while (true) {
-                        Thread.interrupted();
-                        long mo6060h = mo6060h();
-                        if (mo6060h == Long.MAX_VALUE) {
-                            long nanoTime = System.nanoTime();
-                            if (j == Long.MAX_VALUE) {
-                                j = f59048x + nanoTime;
-                            }
-                            long j2 = j - nanoTime;
-                            if (j2 <= 0) {
-                                _thread = null;
-                                m22490q();
-                                if (m12875n()) {
-                                    return;
-                                }
-                            } else if (mo6060h > j2) {
-                                mo6060h = j2;
-                            }
-                        } else {
-                            j = Long.MAX_VALUE;
-                        }
-                        if (mo6060h > 0) {
-                            int i2 = debugStatus;
-                            if (!(i2 == 2 || i2 == 3)) {
-                                LockSupport.parkNanos(this, mo6060h);
-                            } else if (m12875n) {
-                                return;
-                            }
-                        }
-                    }
+    @Override // p000.z23
+    public final long open(f33 f33Var) {
+        z23 z23Var;
+        fhh.m7057q(this.f62030w == null);
+        Uri uri = f33Var.f17104a;
+        String scheme = uri.getScheme();
+        String str = jwe.f35409a;
+        String scheme2 = uri.getScheme();
+        boolean isEmpty = TextUtils.isEmpty(scheme2);
+        Context context = this.f62020a;
+        if (isEmpty || Objects.equals(scheme2, "file")) {
+            String path = uri.getPath();
+            if (path == null || !path.startsWith("/android_asset/")) {
+                if (this.f62023d == null) {
+                    q84 q84Var = new q84(false);
+                    this.f62023d = q84Var;
+                    m24451a(q84Var);
                 }
+                z23Var = this.f62023d;
+                this.f62030w = z23Var;
+            } else {
+                if (this.f62024e == null) {
+                    C1439py c1439py = new C1439py(context);
+                    this.f62024e = c1439py;
+                    m24451a(c1439py);
+                }
+                z23Var = this.f62024e;
+                this.f62030w = z23Var;
             }
-        } finally {
-            _thread = null;
-            m22490q();
-            if (!m12875n()) {
-                mo12874m();
+        } else if ("asset".equals(scheme)) {
+            if (this.f62024e == null) {
+                C1439py c1439py2 = new C1439py(context);
+                this.f62024e = c1439py2;
+                m24451a(c1439py2);
+            }
+            z23Var = this.f62024e;
+            this.f62030w = z23Var;
+        } else if ("content".equals(scheme)) {
+            if (this.f62025f == null) {
+                et2 et2Var = new et2(context);
+                this.f62025f = et2Var;
+                m24451a(et2Var);
+            }
+            z23Var = this.f62025f;
+            this.f62030w = z23Var;
+        } else {
+            boolean equals = "rtmp".equals(scheme);
+            z23 z23Var2 = this.f62022c;
+            if (equals) {
+                z23Var = this.f62026h;
+                if (z23Var == null) {
+                    try {
+                        z23 z23Var3 = (z23) Class.forName("androidx.media3.datasource.rtmp.RtmpDataSource").getConstructor(null).newInstance(null);
+                        this.f62026h = z23Var3;
+                        m24451a(z23Var3);
+                    } catch (ClassNotFoundException unused) {
+                        y0g.m32563g("DefaultDataSource", "Attempting to play RTMP stream without depending on the RTMP extension");
+                    } catch (Exception e) {
+                        wye.m31466f("Error instantiating RTMP extension", e);
+                        return 0L;
+                    }
+                    z23 z23Var4 = this.f62026h;
+                    if (z23Var4 == null) {
+                        this.f62026h = z23Var2;
+                    } else {
+                        z23Var2 = z23Var4;
+                    }
+                    z23Var = z23Var2;
+                }
+                this.f62030w = z23Var;
+            } else if ("udp".equals(scheme)) {
+                if (this.f62027n == null) {
+                    cse cseVar = new cse();
+                    this.f62027n = cseVar;
+                    m24451a(cseVar);
+                }
+                z23Var = this.f62027n;
+                this.f62030w = z23Var;
+            } else if ("data".equals(scheme)) {
+                if (this.f62028r == null) {
+                    s23 s23Var = new s23(false);
+                    this.f62028r = s23Var;
+                    m24451a(s23Var);
+                }
+                z23Var = this.f62028r;
+                this.f62030w = z23Var;
+            } else if ("rawresource".equals(scheme) || "android.resource".equals(scheme)) {
+                if (this.f62029s == null) {
+                    r19 r19Var = new r19(context);
+                    this.f62029s = r19Var;
+                    m24451a(r19Var);
+                }
+                z23Var = this.f62029s;
+                this.f62030w = z23Var;
+            } else {
+                this.f62030w = z23Var2;
+                z23Var = z23Var2;
             }
         }
+        return z23Var.open(f33Var);
     }
 
-    @Override // p000.j04, p000.e04
-    public final void shutdown() {
-        debugStatus = 4;
-        super.shutdown();
-    }
-
-    @Override // p000.zu2
-    public final String toString() {
-        return "DefaultExecutor";
+    @Override // p000.r23
+    public final int read(byte[] bArr, int i, int i2) {
+        z23 z23Var = this.f62030w;
+        z23Var.getClass();
+        return z23Var.read(bArr, i, i2);
     }
 }

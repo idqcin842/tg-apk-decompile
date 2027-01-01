@@ -1,17 +1,17 @@
 package com.google.android.recaptcha.internal;
 
 import com.google.android.recaptcha.RecaptchaAction;
-import p000.bse;
-import p000.co5;
 import p000.fv2;
-import p000.hcb;
 import p000.ju2;
-import p000.k5c;
-import p000.tn4;
+import p000.qih;
+import p000.ucb;
+import p000.vp4;
+import p000.xq5;
+import p000.yse;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-final class zzgc extends hcb implements tn4 {
+final class zzgc extends ucb implements vp4 {
     Object zza;
     double zzb;
     int zzc;
@@ -30,16 +30,16 @@ final class zzgc extends hcb implements tn4 {
         this.zzg = recaptchaAction;
     }
 
-    @Override // p000.cd0
+    @Override // p000.xd0
     public final ju2 create(Object obj, ju2 ju2Var) {
         zzgc zzgcVar = new zzgc(this.zzd, this.zze, this.zzf, this.zzg, ju2Var);
         zzgcVar.zzh = obj;
         return zzgcVar;
     }
 
-    @Override // p000.tn4
+    @Override // p000.vp4
     public final /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2) {
-        return ((zzgc) create((zzhk) obj, (ju2) obj2)).invokeSuspend(k5c.f35904a);
+        return ((zzgc) create((zzhk) obj, (ju2) obj2)).invokeSuspend(yse.f90766a);
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:25:0x0101, code lost:
@@ -52,7 +52,7 @@ final class zzgc extends hcb implements tn4 {
      */
     /* JADX WARN: Removed duplicated region for block: B:36:0x00ca  */
     /* JADX WARN: Removed duplicated region for block: B:39:0x00e0  */
-    @Override // p000.cd0
+    @Override // p000.xd0
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
@@ -77,15 +77,15 @@ final class zzgc extends hcb implements tn4 {
         Object zzo;
         zzyg zzygVar2;
         int i = this.zzc;
-        fv2 fv2Var = fv2.f19799a;
+        fv2 fv2Var = fv2.f19384a;
         try {
             if (i == 0) {
-                bse.m3238b(obj);
+                qih.m24862b(obj);
                 zzhkVar = (zzhk) this.zzh;
                 zzge zzgeVar = this.zzd;
                 zzdvVar = zzgeVar.zzb;
                 zzdsVar = zzdv.zzb;
-                if (!co5.m4355a(zzdvVar, zzdsVar)) {
+                if (!xq5.m32173a(zzdvVar, zzdsVar)) {
                     throw new zzcg(zzce.zzb, zzcd.zzas, null, null, 12, null);
                 }
                 double d3 = this.zze;
@@ -108,14 +108,14 @@ final class zzgc extends hcb implements tn4 {
                 d = this.zzb;
                 zzhkVar = (zzhk) this.zza;
                 zzhk zzhkVar4 = (zzhk) this.zzh;
-                bse.m3238b(obj);
+                qih.m24862b(obj);
                 zzhkVar2 = zzhkVar4;
                 zzl = obj;
             } else {
                 if (i == 2) {
                     d2 = this.zzb;
                     zzhk zzhkVar5 = (zzhk) this.zzh;
-                    bse.m3238b(obj);
+                    qih.m24862b(obj);
                     zzhkVar2 = zzhkVar5;
                     zza = obj;
                     zzxx zzxxVar = (zzxx) zza;
@@ -144,7 +144,7 @@ final class zzgc extends hcb implements tn4 {
                 if (i == 3) {
                     zzhk zzhkVar6 = (zzhk) this.zza;
                     zzhkVar3 = (zzhk) this.zzh;
-                    bse.m3238b(obj);
+                    qih.m24862b(obj);
                     zzhkVar2 = zzhkVar6;
                     zzm = obj;
                     this.zzh = zzhkVar3;
@@ -155,12 +155,12 @@ final class zzgc extends hcb implements tn4 {
                     if (i != 4) {
                         if (i != 5) {
                             zzygVar2 = (zzyg) this.zzh;
-                            bse.m3238b(obj);
+                            qih.m24862b(obj);
                             return zzygVar2.zzj();
                         }
                         zzhk zzhkVar7 = (zzhk) this.zza;
                         zzyg zzygVar3 = (zzyg) this.zzh;
-                        bse.m3238b(obj);
+                        qih.m24862b(obj);
                         zzhkVar3 = zzhkVar7;
                         zzygVar = zzygVar3;
                         zzo = obj;
@@ -174,7 +174,7 @@ final class zzgc extends hcb implements tn4 {
                         return fv2Var;
                     }
                     zzhk zzhkVar8 = (zzhk) this.zzh;
-                    bse.m3238b(obj);
+                    qih.m24862b(obj);
                     zzhkVar3 = zzhkVar8;
                     zza2 = obj;
                     zzygVar = (zzyg) zza2;

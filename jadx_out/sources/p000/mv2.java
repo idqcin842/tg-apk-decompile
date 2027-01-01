@@ -10,81 +10,81 @@ import android.graphics.drawable.Drawable;
 import android.text.TextPaint;
 import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 public final class mv2 extends Drawable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f43485a = 0;
+    public final /* synthetic */ byte f45103a = 0;
 
     /* renamed from: b */
-    public final TextPaint f43486b;
+    public final TextPaint f45104b;
 
     /* renamed from: c */
-    public String f43487c;
+    public String f45105c;
 
     /* renamed from: d */
-    public final RectF f43488d;
+    public final RectF f45106d;
 
     /* renamed from: e */
-    public float f43489e;
+    public float f45107e;
 
     /* renamed from: f */
-    public final Paint f43490f;
+    public final Paint f45108f;
 
     /* renamed from: g */
-    public final Object f43491g;
+    public final Object f45109g;
 
-    public mv2(co9 co9Var) {
-        this.f43491g = co9Var;
+    public mv2(gp9 gp9Var) {
+        this.f45109g = gp9Var;
         TextPaint textPaint = new TextPaint(1);
-        this.f43486b = textPaint;
-        this.f43490f = new Paint(1);
-        String m24195M0 = s76.m24195M0(2131743001, null);
-        this.f43487c = m24195M0;
-        this.f43488d = new RectF();
-        textPaint.setTextSize(AbstractC1097nl.m16645M(11.0f));
-        textPaint.setTypeface(AbstractC1097nl.m16785o());
+        this.f45104b = textPaint;
+        this.f45108f = new Paint(1);
+        String m31732M0 = x96.m31732M0(2131742852, null);
+        this.f45105c = m31732M0;
+        this.f45106d = new RectF();
+        textPaint.setTextSize(AbstractC0361gm.m8796M(11.0f));
+        textPaint.setTypeface(AbstractC0361gm.m8940o());
         textPaint.setColor(-1);
-        this.f43489e = textPaint.measureText(m24195M0);
+        this.f45107e = textPaint.measureText(m31732M0);
     }
 
     @Override // android.graphics.drawable.Drawable
     public final void draw(Canvas canvas) {
-        byte b = this.f43485a;
-        TextPaint textPaint = this.f43486b;
-        Object obj = this.f43491g;
-        Paint paint = this.f43490f;
-        RectF rectF = this.f43488d;
+        byte b = this.f45103a;
+        TextPaint textPaint = this.f45104b;
+        Object obj = this.f45109g;
+        Paint paint = this.f45108f;
+        RectF rectF = this.f45106d;
         switch (b) {
             case 0:
                 Rect bounds = getBounds();
                 rectF.set(bounds.left, bounds.top, bounds.right, bounds.bottom);
-                canvas.drawRoundRect(rectF, AbstractC1097nl.m16645M(12.0f), AbstractC1097nl.m16645M(12.0f), (TextPaint) paint);
+                canvas.drawRoundRect(rectF, AbstractC0361gm.m8796M(12.0f), AbstractC0361gm.m8796M(12.0f), (TextPaint) paint);
                 Drawable drawable = (Drawable) obj;
-                drawable.setBounds(AbstractC1097nl.m16645M(2.0f) + bounds.left, AbstractC1097nl.m16645M(1.0f) + bounds.top, drawable.getIntrinsicWidth() + AbstractC1097nl.m16645M(2.0f) + bounds.left, drawable.getIntrinsicHeight() + AbstractC1097nl.m16645M(1.0f) + getBounds().top);
+                drawable.setBounds(AbstractC0361gm.m8796M(2.0f) + bounds.left, AbstractC0361gm.m8796M(1.0f) + bounds.top, drawable.getIntrinsicWidth() + AbstractC0361gm.m8796M(2.0f) + bounds.left, drawable.getIntrinsicHeight() + AbstractC0361gm.m8796M(1.0f) + getBounds().top);
                 drawable.draw(canvas);
-                String str = this.f43487c;
+                String str = this.f45105c;
                 if (str != null) {
-                    canvas.drawText(str, AbstractC1097nl.m16645M(16.5f) + bounds.left, AbstractC1097nl.m16645M(13.0f) + bounds.top, textPaint);
+                    canvas.drawText(str, AbstractC0361gm.m8796M(16.5f) + bounds.left, AbstractC0361gm.m8796M(13.0f) + bounds.top, textPaint);
                     break;
                 }
                 break;
             default:
                 Rect bounds2 = getBounds();
-                float m16645M = AbstractC1097nl.m16645M(6.0f) + bounds2.left;
+                float m8796M = AbstractC0361gm.m8796M(6.0f) + bounds2.left;
                 float f = bounds2.top;
-                int m16645M2 = AbstractC1097nl.m16645M(6.0f) + bounds2.left;
-                float f2 = this.f43489e;
-                rectF.set(m16645M, f, ug9.m26562v(16.0f, (int) Math.ceil(f2), m16645M2), bounds2.bottom);
-                co9 co9Var = (co9) obj;
-                paint.setColor(fk2.m7629f(co9Var.f9352x0, -12761513, -1163700));
-                canvas.drawRoundRect(rectF, AbstractC1097nl.m16645M(9.0f), AbstractC1097nl.m16645M(9.0f), paint);
+                int m8796M2 = AbstractC0361gm.m8796M(6.0f) + bounds2.left;
+                float f2 = this.f45107e;
+                rectF.set(m8796M, f, kx8.m14965w(16.0f, (int) Math.ceil(f2), m8796M2), bounds2.bottom);
+                gp9 gp9Var = (gp9) obj;
+                paint.setColor(jk2.m13434f(gp9Var.f23334A0, -12761513, -1163700));
+                canvas.drawRoundRect(rectF, AbstractC0361gm.m8796M(9.0f), AbstractC0361gm.m8796M(9.0f), paint);
                 Paint.FontMetrics fontMetrics = textPaint.getFontMetrics();
-                canvas.drawText(this.f43487c, rectF.centerX() - (f2 / 2.0f), op2.m17865A(fontMetrics.ascent, fontMetrics.descent, 2.0f, rectF.centerY()), textPaint);
-                if (co9Var.f9350w0) {
+                canvas.drawText(this.f45105c, rectF.centerX() - (f2 / 2.0f), pp2.m23192A(fontMetrics.ascent, fontMetrics.descent, 2.0f, rectF.centerY()), textPaint);
+                if (gp9Var.f23410z0) {
                     paint.setColor(-1163700);
-                    canvas.drawCircle(rectF.right + AbstractC1097nl.m16645M(10.0f), rectF.centerY(), AbstractC1097nl.m16645M(4.0f), paint);
+                    canvas.drawCircle(rectF.right + AbstractC0361gm.m8796M(10.0f), rectF.centerY(), AbstractC0361gm.m8796M(4.0f), paint);
                     break;
                 }
                 break;
@@ -93,24 +93,24 @@ public final class mv2 extends Drawable {
 
     @Override // android.graphics.drawable.Drawable
     public final int getIntrinsicHeight() {
-        switch (this.f43485a) {
+        switch (this.f45103a) {
         }
-        return AbstractC1097nl.m16645M(18.0f);
+        return AbstractC0361gm.m8796M(18.0f);
     }
 
     @Override // android.graphics.drawable.Drawable
     public final int getIntrinsicWidth() {
-        switch (this.f43485a) {
+        switch (this.f45103a) {
             case 0:
-                return (int) (AbstractC1097nl.m16645M(23.0f) + this.f43489e);
+                return (int) (AbstractC0361gm.m8796M(23.0f) + this.f45107e);
             default:
-                return ug9.m26562v(16.0f, (int) Math.ceil(this.f43489e), AbstractC1097nl.m16645M(6.0f)) + (((co9) this.f43491g).f9350w0 ? AbstractC1097nl.m16645M(14.0f) : 0);
+                return kx8.m14965w(16.0f, (int) Math.ceil(this.f45107e), AbstractC0361gm.m8796M(6.0f)) + (((gp9) this.f45109g).f23410z0 ? AbstractC0361gm.m8796M(14.0f) : 0);
         }
     }
 
     @Override // android.graphics.drawable.Drawable
     public final int getOpacity() {
-        switch (this.f43485a) {
+        switch (this.f45103a) {
             case 0:
                 return -1;
             default:
@@ -120,40 +120,40 @@ public final class mv2 extends Drawable {
 
     @Override // android.graphics.drawable.Drawable
     public final void setAlpha(int i) {
-        byte b = this.f43485a;
+        byte b = this.f45103a;
     }
 
     @Override // android.graphics.drawable.Drawable
     public final void setColorFilter(ColorFilter colorFilter) {
-        byte b = this.f43485a;
+        byte b = this.f45103a;
     }
 
     /* renamed from: a */
-    private final void m15932a(int i) {
+    private final void m17147a(int i) {
     }
 
     /* renamed from: b */
-    private final void m15933b(int i) {
+    private final void m17148b(int i) {
     }
 
     /* renamed from: c */
-    private final void m15934c(ColorFilter colorFilter) {
+    private final void m17149c(ColorFilter colorFilter) {
     }
 
     /* renamed from: d */
-    private final void m15935d(ColorFilter colorFilter) {
+    private final void m17150d(ColorFilter colorFilter) {
     }
 
     public mv2(Context context) {
         TextPaint textPaint = new TextPaint(1);
-        this.f43486b = textPaint;
+        this.f45104b = textPaint;
         TextPaint textPaint2 = new TextPaint(1);
-        this.f43490f = textPaint2;
-        this.f43488d = new RectF();
+        this.f45108f = textPaint2;
+        this.f45106d = new RectF();
         textPaint.setColor(-1);
-        textPaint.setTypeface(AbstractC1097nl.m16785o());
-        textPaint.setTextSize(AbstractC1097nl.m16645M(12.0f));
+        textPaint.setTypeface(AbstractC0361gm.m8940o());
+        textPaint.setTextSize(AbstractC0361gm.m8796M(12.0f));
         textPaint2.setColor(-6915073);
-        this.f43491g = context.getDrawable(R.drawable.mini_boost_badge);
+        this.f45109g = context.getDrawable(R.drawable.mini_boost_badge);
     }
 }

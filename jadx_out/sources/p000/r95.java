@@ -1,46 +1,30 @@
 package p000;
 
 import java.util.ArrayList;
-import java.util.HashMap;
+import org.webrtc.RendererCommon;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class r95 {
+public final class r95 implements RendererCommon.RendererEvents {
 
     /* renamed from: a */
-    public ArrayList f62602a;
+    public final /* synthetic */ u95 f65215a;
 
-    /* renamed from: b */
-    public ArrayList f62603b;
+    public r95(u95 u95Var) {
+        this.f65215a = u95Var;
+    }
 
-    /* renamed from: c */
-    public HashMap f62604c;
-
-    /* renamed from: d */
-    public int f62605d;
-
-    /* renamed from: e */
-    public int f62606e;
-
-    /* renamed from: f */
-    public int f62607f;
-
-    /* renamed from: g */
-    public float f62608g;
-
-    /* renamed from: h */
-    public short f62609h;
-
-    /* renamed from: i */
-    public float f62610i;
-
-    /* renamed from: a */
-    public final float m23410a(int i, int i2, float[] fArr) {
-        float f = 0.0f;
-        while (i < i2) {
-            f += fArr[i];
-            i++;
+    @Override // org.webrtc.RendererCommon.RendererEvents
+    public final void onFirstFrameRendered() {
+        ArrayList arrayList = this.f65215a.f74883p0;
+        for (int i = 0; i < arrayList.size(); i++) {
+            AbstractC0361gm.m8955r((Runnable) arrayList.get(i));
+            ((Runnable) arrayList.get(i)).run();
         }
-        return this.f62609h / f;
+        arrayList.clear();
+    }
+
+    @Override // org.webrtc.RendererCommon.RendererEvents
+    public final void onFrameResolutionChanged(int i, int i2, int i3) {
     }
 }

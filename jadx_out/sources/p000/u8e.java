@@ -1,22 +1,27 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class u8e implements lo7 {
+import android.graphics.drawable.Drawable;
+import java.util.ArrayList;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class u8e {
 
     /* renamed from: a */
-    public static final u8e f72499a = new u8e();
+    public final t8e[] f74790a = new t8e[6];
 
-    static {
-        eqb.m6874x(eqb.m6865o(r9d.class, eqb.m6869s(eqb.m6865o(r9d.class, new m8d(1)), 2)));
-    }
+    /* renamed from: b */
+    public ArrayList f74791b;
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
-        }
-        throw null;
-    }
+    /* renamed from: c */
+    public ArrayList f74792c;
+
+    /* renamed from: d */
+    public Drawable f74793d;
+
+    /* renamed from: e */
+    public t8e f74794e;
+
+    /* renamed from: f */
+    public t8e f74795f;
 }

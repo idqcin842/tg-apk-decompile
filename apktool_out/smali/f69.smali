@@ -1,74 +1,60 @@
-.class public Lf69;
-.super Landroid/os/Handler;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Lf69;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+
+# instance fields
+.field public final a:Ljava/util/ArrayList;
+
+.field public b:B
+
+.field public c:J
+
+.field public d:J
 
 
 # direct methods
-.method public constructor <init>(Landroid/os/Looper;B)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 2
 
     .line 1
-    packed-switch p2, :pswitch_data_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    invoke-direct {p0, p1}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+    new-instance v0, Ljava/util/ArrayList;
 
     .line 5
     .line 6
-    .line 7
-    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
+    .line 7
     .line 8
     .line 9
-    .line 10
-    return-void
+    iput-object v0, p0, Lf69;->a:Ljava/util/ArrayList;
 
+    .line 10
     .line 11
-    :pswitch_0
-    invoke-direct {p0, p1}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+    const/16 v0, 0x14
 
     .line 12
     .line 13
-    .line 14
-    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+    iput-byte v0, p0, Lf69;->b:B
 
+    .line 14
     .line 15
+    const-wide/16 v0, 0x0
+
     .line 16
     .line 17
-    return-void
+    iput-wide v0, p0, Lf69;->c:J
 
     .line 18
-    :pswitch_1
-    invoke-direct {p0, p1}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
-
     .line 19
+    iput-wide v0, p0, Lf69;->d:J
+
     .line 20
     .line 21
-    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
-
-    .line 22
-    .line 23
-    .line 24
-    return-void
-
-    .line 25
-    :pswitch_data_0
-    .packed-switch 0x3
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public constructor <init>(Landroid/os/Looper;Landroid/os/Handler$Callback;)V
-    .locals 0
-
-    .line 25
-    invoke-direct {p0, p1, p2}, Landroid/os/Handler;-><init>(Landroid/os/Looper;Landroid/os/Handler$Callback;)V
-
-    .line 26
-    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
-
     return-void
 .end method

@@ -1,22 +1,32 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class i0e extends e1f {
+public final class i0e extends TLMethod {
+    public int limit;
+    public iyb location;
+    public int offset;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f28617a;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (l7d) TLObject.TLdeserialize("upload.webFile", 568808380 != i ? null : new l7d(), inputSerializedData, i, z);
+    }
 
-    @Override // p000.e1f
-    /* renamed from: a */
-    public final void mo6087a(Exception exc) {
-        switch (this.f28617a) {
-            case 0:
-                exc.printStackTrace();
-                break;
-            default:
-                exc.printStackTrace();
-                break;
-        }
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "upload.getWebFile";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(619086221);
+        this.location.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.offset);
+        outputSerializedData.writeInt32(this.limit);
     }
 }

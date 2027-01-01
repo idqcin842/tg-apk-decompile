@@ -1,61 +1,137 @@
 package p000;
 
-import android.widget.EditText;
-import androidx.recyclerview.widget.RecyclerView;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLParseException;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class jwb extends z49 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class jwb extends TLObject {
 
     /* renamed from: a */
-    public final /* synthetic */ int f35340a;
+    public static final /* synthetic */ int f35408a = 0;
+    public int active_subscription_count;
+    public boolean ambiguous;
+    public int check_date;
+    public gwb env;
+    public int flags;
+    public boolean fresh;
+    public String ios_auth_status;
+    public String ios_hint;
+    public int matched_subscription_id;
+    public boolean permission_prompted;
+    public long seq;
+    public ArrayList<iwb> slots;
+    public sdc status;
+    public String trigger;
 
-    /* renamed from: b */
-    public final /* synthetic */ long f35341b;
-
-    /* renamed from: c */
-    public final /* synthetic */ pwb f35342c;
-
-    public jwb(pwb pwbVar, int i, long j) {
-        this.f35342c = pwbVar;
-        this.f35340a = i;
-        this.f35341b = j;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputSimStatus";
     }
 
-    @Override // p000.z49
-    /* renamed from: a */
-    public final void mo1967a(RecyclerView recyclerView, int i) {
-        EditText editText = this.f35342c.f58247w;
-        if (i == 1 && editText.hasFocus()) {
-            AbstractC1097nl.m16822v1(editText);
-            editText.clearFocus();
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        sdc sdcVar;
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.fresh = TLObject.hasFlag(readInt32, 1);
+        this.ambiguous = TLObject.hasFlag(this.flags, 4);
+        this.permission_prompted = TLObject.hasFlag(this.flags, 256);
+        int readInt322 = inputSerializedData.readInt32(z);
+        switch (readInt322) {
+            case -2102227530:
+                sdcVar = sdc.simMatchStatusSimMissing;
+                break;
+            case 49415304:
+                sdcVar = sdc.simMatchStatusNoNumberOnSim;
+                break;
+            case 199010177:
+                sdcVar = sdc.simMatchStatusNoPermission;
+                break;
+            case 924559884:
+                sdcVar = sdc.simMatchStatusUnsupported;
+                break;
+            case 1386872376:
+                sdcVar = sdc.simMatchStatusMatched;
+                break;
+            case 1682022436:
+                sdcVar = sdc.simMatchStatusNumberMismatch;
+                break;
+            default:
+                sdcVar = null;
+                break;
+        }
+        if (sdcVar == null) {
+            TLParseException.doThrowOrLog(inputSerializedData, "SimMatchStatus", readInt322, z);
+        }
+        this.status = sdcVar;
+        this.trigger = inputSerializedData.readString(z);
+        this.seq = inputSerializedData.readInt64(z);
+        this.check_date = inputSerializedData.readInt32(z);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.matched_subscription_id = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.slots = Vector.deserialize(inputSerializedData, new vpa((byte) 24), z);
+        }
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.active_subscription_count = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 32)) {
+            int readInt323 = inputSerializedData.readInt32(z);
+            this.env = (gwb) TLObject.TLdeserialize("inputSimEnvironment", 1799126836 == readInt323 ? new gwb() : null, inputSerializedData, readInt323, z);
+        }
+        if (TLObject.hasFlag(this.flags, 64)) {
+            this.ios_auth_status = inputSerializedData.readString(z);
+        }
+        if (TLObject.hasFlag(this.flags, 128)) {
+            this.ios_hint = inputSerializedData.readString(z);
         }
     }
 
-    @Override // p000.z49
-    /* renamed from: b */
-    public final void mo1931b(RecyclerView recyclerView, int i, int i2) {
-        pwb pwbVar = this.f35342c;
-        pwbVar.m22254o();
-        c16 c16Var = (c16) recyclerView.getLayoutManager();
-        if (c16Var == null || c16Var.m3466M0() < pwbVar.f58246s.f37926c.size() - 3) {
-            return;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1093926184);
+        int flag = TLObject.setFlag(this.flags, 1, this.fresh);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 4, this.ambiguous);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 256, this.permission_prompted);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 8, this.slots != null);
+        this.flags = flag4;
+        int flag5 = TLObject.setFlag(flag4, 32, this.env != null);
+        this.flags = flag5;
+        int flag6 = TLObject.setFlag(flag5, 64, this.ios_auth_status != null);
+        this.flags = flag6;
+        int flag7 = TLObject.setFlag(flag6, 128, this.ios_hint != null);
+        this.flags = flag7;
+        outputSerializedData.writeInt32(flag7);
+        this.status.serializeToStream(outputSerializedData);
+        outputSerializedData.writeString(this.trigger);
+        outputSerializedData.writeInt64(this.seq);
+        outputSerializedData.writeInt32(this.check_date);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeInt32(this.matched_subscription_id);
         }
-        if (pwbVar.m22248i()) {
-            pwbVar.m22249j();
-            return;
+        if (TLObject.hasFlag(this.flags, 8)) {
+            Vector.serialize(outputSerializedData, this.slots);
         }
-        boolean z = pwbVar.f58226d;
-        int i3 = this.f35340a;
-        if (z) {
-            d97.m5125s1(i3).m5166F1().m1725g(false);
-            return;
+        if (TLObject.hasFlag(this.flags, 16)) {
+            outputSerializedData.writeInt32(this.active_subscription_count);
         }
-        uub uubVar = d97.m5125s1(i3).f11954j4;
-        long j = -this.f35341b;
-        if (uubVar.m27057e(j)) {
-            return;
+        if (TLObject.hasFlag(this.flags, 32)) {
+            this.env.serializeToStream(outputSerializedData);
         }
-        uubVar.m27067o(j);
+        if (TLObject.hasFlag(this.flags, 64)) {
+            outputSerializedData.writeString(this.ios_auth_status);
+        }
+        if (TLObject.hasFlag(this.flags, 128)) {
+            outputSerializedData.writeString(this.ios_hint);
+        }
     }
 }

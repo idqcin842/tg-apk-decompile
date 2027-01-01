@@ -7,19 +7,19 @@ import java.net.URL;
 import java.net.URLConnection;
 import java.util.zip.GZIPInputStream;
 import org.telegram.tgnet.TLObject;
-import p000.bme;
-import p000.cdb;
-import p000.co5;
-import p000.ny5;
+import p000.adh;
+import p000.qdb;
+import p000.x06;
+import p000.xq5;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class zzhp implements zzhn {
-    private final ny5 zza;
+    private final x06 zza;
 
     public zzhp() {
         int i = zzby.zza;
-        this.zza = bme.m3023a(zzho.zza);
+        this.zza = adh.m619a(zzho.zza);
     }
 
     @Override // com.google.android.recaptcha.internal.zzhn
@@ -27,7 +27,7 @@ public final class zzhp implements zzhn {
         zzhl zzhlVar = null;
         try {
             try {
-                zzhlVar = ((zzhm) ((cdb) this.zza).m3964a()).zza(str);
+                zzhlVar = ((zzhm) ((qdb) this.zza).m24675a()).zza(str);
                 zzhlVar.zzc();
                 zzhlVar.zze(zzzdVar.zzd());
                 zzts zza = zzhlVar.zza(zzxn.zzj());
@@ -39,7 +39,7 @@ public final class zzhp implements zzhn {
                 if (zzhlVar == null) {
                     throw e;
                 }
-                if (!co5.m4355a(e.zza(), zzcd.zzax)) {
+                if (!xq5.m32173a(e.zza(), zzcd.zzax)) {
                     throw e;
                 }
                 try {

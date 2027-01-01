@@ -1,52 +1,107 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
-import android.view.View;
-import java.util.ArrayList;
+import android.transition.Transition;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: g7 */
 /* loaded from: classes2.dex */
-public final class C0346g7 extends AnimatorListenerAdapter {
+public final class C0346g7 implements Transition.TransitionListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f20692a;
+    public final /* synthetic */ byte f20503a;
 
     /* renamed from: b */
-    public final /* synthetic */ ArrayList f20693b;
+    public final /* synthetic */ Object f20504b;
 
-    /* renamed from: c */
-    public final /* synthetic */ C1491r7 f20694c;
-
-    public /* synthetic */ C0346g7(C1491r7 c1491r7, ArrayList arrayList, byte b) {
-        this.f20692a = b;
-        this.f20694c = c1491r7;
-        this.f20693b = arrayList;
+    public /* synthetic */ C0346g7(Object obj, byte b) {
+        this.f20503a = b;
+        this.f20504b = obj;
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        byte b = this.f20692a;
-        int i = 0;
-        C1491r7 c1491r7 = this.f20694c;
-        ArrayList arrayList = this.f20693b;
+    @Override // android.transition.Transition.TransitionListener
+    public final void onTransitionCancel(Transition transition) {
+        byte b = this.f20503a;
+        Object obj = this.f20504b;
         switch (b) {
             case 0:
-                c1491r7.f62361G.setAlpha(0.0f);
-                while (i < arrayList.size()) {
-                    ((View) arrayList.get(i)).setAlpha(1.0f);
-                    i++;
-                }
-                c1491r7.f62361G.setVisibility(8);
+                ((C1412p7) obj).f58306m0.m30257e();
                 break;
-            default:
-                c1491r7.f62361G.setAlpha(1.0f);
-                while (i < arrayList.size()) {
-                    ((View) arrayList.get(i)).setAlpha(0.0f);
-                    i++;
-                }
+            case 1:
+                ((tn4) obj).f72772J.m30257e();
                 break;
         }
+    }
+
+    @Override // android.transition.Transition.TransitionListener
+    public final void onTransitionEnd(Transition transition) {
+        byte b = this.f20503a;
+        Object obj = this.f20504b;
+        switch (b) {
+            case 0:
+                ((C1412p7) obj).f58306m0.m30257e();
+                break;
+            case 1:
+                ((tn4) obj).f72772J.m30257e();
+                break;
+            default:
+                ((dc7) obj).run();
+                break;
+        }
+    }
+
+    @Override // android.transition.Transition.TransitionListener
+    public final void onTransitionPause(Transition transition) {
+        byte b = this.f20503a;
+    }
+
+    @Override // android.transition.Transition.TransitionListener
+    public final void onTransitionResume(Transition transition) {
+        byte b = this.f20503a;
+    }
+
+    @Override // android.transition.Transition.TransitionListener
+    public final void onTransitionStart(Transition transition) {
+        byte b = this.f20503a;
+        Object obj = this.f20504b;
+        switch (b) {
+            case 0:
+                ((C1412p7) obj).f58306m0.m30256d();
+                break;
+            case 1:
+                ((tn4) obj).f72772J.m30256d();
+                break;
+        }
+    }
+
+    /* renamed from: a */
+    private final void m7775a(Transition transition) {
+    }
+
+    /* renamed from: b */
+    private final void m7776b(Transition transition) {
+    }
+
+    /* renamed from: c */
+    private final void m7777c(Transition transition) {
+    }
+
+    /* renamed from: d */
+    private final void m7778d(Transition transition) {
+    }
+
+    /* renamed from: e */
+    private final void m7779e(Transition transition) {
+    }
+
+    /* renamed from: f */
+    private final void m7780f(Transition transition) {
+    }
+
+    /* renamed from: g */
+    private final void m7781g(Transition transition) {
+    }
+
+    /* renamed from: h */
+    private final void m7782h(Transition transition) {
     }
 }

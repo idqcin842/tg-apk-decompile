@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/secretmedia/EncryptedFileInputStream;
 .super Ljava/io/FileInputStream;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -20,7 +20,7 @@
 
 
 # direct methods
-.method public constructor <init>(Ljava/io/File;Lew9;)V
+.method public constructor <init>(Ljava/io/File;Lex9;)V
     .locals 3
 
     .line 40
@@ -46,14 +46,14 @@
     iput v1, p0, Lorg/telegram/messenger/secretmedia/EncryptedFileInputStream;->currentMode:I
 
     .line 44
-    iget-object v1, p2, Lew9;->a:[B
+    iget-object v1, p2, Lex9;->a:[B
 
     const/4 v2, 0x0
 
     invoke-static {v1, v2, v0, v2, p1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
     .line 45
-    iget-object p1, p2, Lew9;->b:[B
+    iget-object p1, p2, Lex9;->b:[B
 
     iget-object p0, p0, Lorg/telegram/messenger/secretmedia/EncryptedFileInputStream;->iv:[B
 
@@ -143,13 +143,13 @@
     return-void
 .end method
 
-.method public static decryptBytesWithKeyFile([BIILew9;)V
+.method public static decryptBytesWithKeyFile([BIILex9;)V
     .locals 7
 
     .line 34
-    iget-object v1, p3, Lew9;->a:[B
+    iget-object v1, p3, Lex9;->a:[B
 
-    iget-object v2, p3, Lew9;->b:[B
+    iget-object v2, p3, Lex9;->b:[B
 
     const/4 v5, 0x0
 

@@ -1,43 +1,50 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final /* synthetic */ class ex2 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f16704a;
+    public final /* synthetic */ byte f16573a;
 
     /* renamed from: b */
-    public final /* synthetic */ kx2 f16705b;
+    public final /* synthetic */ ix2 f16574b;
 
-    public /* synthetic */ ex2(kx2 kx2Var, byte b) {
-        this.f16704a = b;
-        this.f16705b = kx2Var;
+    /* renamed from: c */
+    public final /* synthetic */ ow2 f16575c;
+
+    public /* synthetic */ ex2(ix2 ix2Var, ow2 ow2Var, byte b) {
+        this.f16573a = b;
+        this.f16574b = ix2Var;
+        this.f16575c = ow2Var;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        byte b = this.f16704a;
-        kx2 kx2Var = this.f16705b;
+        byte b = this.f16573a;
+        Object obj = this.f16575c;
+        ix2 ix2Var = this.f16574b;
         switch (b) {
             case 0:
-                zx2 zx2Var = kx2Var.f37949f;
-                if (zx2Var != null) {
-                    zx2Var.mo1126n(new nw2("Failed to launch the selector UI. Hint: ensure the `context` parameter is an Activity-based context.", (byte) 2));
+                xx2 xx2Var = ix2Var.f31440f;
+                if (xx2Var != null) {
+                    xx2Var.mo1694w(obj);
                     return;
                 } else {
-                    co5.m4357c("callback");
+                    xq5.m32175c("callback");
                     throw null;
                 }
             default:
-                zx2 zx2Var2 = kx2Var.f37949f;
-                if (zx2Var2 != null) {
-                    zx2Var2.mo1126n(new nw2("No provider data returned.", (byte) 2));
-                    return;
-                } else {
-                    co5.m4357c("callback");
+                xx2 xx2Var2 = ix2Var.f31440f;
+                if (xx2Var2 == null) {
+                    xq5.m32175c("callback");
                     throw null;
                 }
+                if (obj == null) {
+                    obj = new nw2("No provider data returned", (byte) 2);
+                }
+                xx2Var2.mo1694w(obj);
+                return;
         }
     }
 }

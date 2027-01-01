@@ -1,33 +1,51 @@
 package p000;
 
-import android.content.Context;
+import androidx.recyclerview.widget.RecyclerView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class wda extends kfa {
+public final class wda extends e69 {
 
-    /* renamed from: H */
-    public final /* synthetic */ nfa f80339H;
+    /* renamed from: a */
+    public final /* synthetic */ oda f82658a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public wda(nfa nfaVar, Context context) {
-        super(nfaVar, context, 0, false);
-        this.f80339H = nfaVar;
+    /* renamed from: b */
+    public final /* synthetic */ pda f82659b;
+
+    /* renamed from: c */
+    public final /* synthetic */ ufa f82660c;
+
+    public wda(ufa ufaVar, oda odaVar, pda pdaVar) {
+        this.f82660c = ufaVar;
+        this.f82658a = odaVar;
+        this.f82659b = pdaVar;
     }
 
-    @Override // p000.kfa, p000.m49
-    /* renamed from: f */
-    public final void mo2207f() {
-        super.mo2207f();
-        nfa nfaVar = this.f80339H;
-        iea m16389R = nfaVar.m16389R(8);
-        if (m16389R != null && m16389R.f29846n.getVisibility() == 0) {
-            nfaVar.f45519g0.mo2207f();
+    @Override // p000.e69
+    /* renamed from: a */
+    public final void mo908a(RecyclerView recyclerView, int i) {
+        this.f82660c.f75461U0 = i != 0;
+    }
+
+    @Override // p000.e69
+    /* renamed from: b */
+    public final void mo909b(RecyclerView recyclerView, int i, int i2) {
+        int i3;
+        int i4;
+        ufa ufaVar = this.f82660c;
+        kfa[] kfaVarArr = ufaVar.f75507i1;
+        pda pdaVar = this.f82659b;
+        oda odaVar = this.f82658a;
+        ufaVar.m28964A(odaVar, (o59) recyclerView, pdaVar);
+        if (i2 != 0 && ((i4 = ufaVar.f75480b0[0].f69252y) == 0 || i4 == 5)) {
+            kfaVarArr[0].f37357a.isEmpty();
         }
-        if (m16389R != null) {
-            dda ddaVar = m16389R.f29849w;
-            i2b i2bVar = this.f36727s;
-            ddaVar.mo12285e(i2bVar != null && (i2bVar.mo3580k() || (nfaVar.m16413f0() && this.f36727s.mo3576g() > 0)), true);
+        if (i2 != 0 && ((i3 = odaVar.f69252y) == 0 || ufa.m28960n0(i3))) {
+            ufa.m28963t1(odaVar, kfaVarArr, true);
+        }
+        odaVar.f69246h.m18271S0(true);
+        if (odaVar.f69228H != null) {
+            odaVar.invalidate();
         }
     }
 }

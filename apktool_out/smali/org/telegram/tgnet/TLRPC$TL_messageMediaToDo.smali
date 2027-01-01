@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_messageMediaToDo;
 .super Lorg/telegram/tgnet/TLRPC$MessageMedia;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -23,13 +23,13 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/ArrayList<",
-            "Lorg/telegram/tgnet/TLRPC$TodoCompletion;",
+            "Lehc;",
             ">;"
         }
     .end annotation
 .end field
 
-.field public todo:Lorg/telegram/tgnet/TLRPC$TodoList;
+.field public todo:Lhhc;
 
 
 # direct methods
@@ -61,7 +61,7 @@
 
 # virtual methods
 .method public readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
-    .locals 2
+    .locals 3
 
     .line 1
     invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
@@ -84,63 +84,96 @@
     move-result v0
 
     .line 11
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$TodoList;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TodoList;
+    const v1, 0x49b92a26    # 1516868.8f
 
     .line 12
     .line 13
     .line 14
-    move-result-object v0
+    if-eq v1, v0, :cond_0
 
     .line 15
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageMediaToDo;->todo:Lorg/telegram/tgnet/TLRPC$TodoList;
-
     .line 16
+    const/4 v1, 0x0
+
     .line 17
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageMedia;->flags:I
+    goto :goto_0
 
     .line 18
-    .line 19
-    const/4 v1, 0x1
+    :cond_0
+    new-instance v1, Lhhc;
 
+    .line 19
     .line 20
-    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+    invoke-direct {v1}, Lhhc;-><init>()V
 
     .line 21
     .line 22
     .line 23
-    move-result v0
+    :goto_0
+    const-string v2, "todoList"
 
     .line 24
-    if-eqz v0, :cond_0
-
     .line 25
-    .line 26
-    new-instance v0, Lodb;
+    invoke-static {v2, v1, p1, v0, p2}, Lorg/telegram/tgnet/TLObject;->TLdeserialize(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
 
+    .line 26
     .line 27
     .line 28
-    const/16 v1, 0x19
+    move-result-object v0
 
     .line 29
-    .line 30
-    invoke-direct {v0, v1}, Lodb;-><init>(B)V
+    check-cast v0, Lhhc;
 
+    .line 30
     .line 31
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageMediaToDo;->todo:Lhhc;
+
     .line 32
     .line 33
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
+    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageMedia;->flags:I
 
     .line 34
     .line 35
+    const/4 v1, 0x1
+
     .line 36
-    move-result-object p1
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 37
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$TL_messageMediaToDo;->completions:Ljava/util/ArrayList;
-
     .line 38
     .line 39
-    :cond_0
+    move-result v0
+
+    .line 40
+    if-eqz v0, :cond_1
+
+    .line 41
+    .line 42
+    new-instance v0, Lr1e;
+
+    .line 43
+    .line 44
+    const/4 v1, 0x0
+
+    .line 45
+    invoke-direct {v0, v1}, Lr1e;-><init>(B)V
+
+    .line 46
+    .line 47
+    .line 48
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
+
+    .line 49
+    .line 50
+    .line 51
+    move-result-object p1
+
+    .line 52
+    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$TL_messageMediaToDo;->completions:Ljava/util/ArrayList;
+
+    .line 53
+    .line 54
+    :cond_1
     return-void
 .end method
 
@@ -167,11 +200,11 @@
     .line 10
     .line 11
     .line 12
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageMediaToDo;->todo:Lorg/telegram/tgnet/TLRPC$TodoList;
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageMediaToDo;->todo:Lhhc;
 
     .line 13
     .line 14
-    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLRPC$TodoList;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    invoke-virtual {v0, p1}, Lhhc;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
     .line 15
     .line 16

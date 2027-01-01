@@ -12,15 +12,15 @@ import java.util.function.Predicate;
 import p003j$.util.stream.AbstractC0876w3;
 import p003j$.util.stream.Stream;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes4.dex */
 public interface Collection<E> {
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     /* renamed from: j$.util.Collection$-CC, reason: invalid class name */
     public final /* synthetic */ class CC {
         public static Stream $default$parallelStream(java.util.Collection collection) {
-            return AbstractC0876w3.m12827a0(EL.m12592c(collection), true);
+            return AbstractC0876w3.m12775a0(EL.m12540c(collection), true);
         }
 
         public static boolean $default$removeIf(java.util.Collection collection, Predicate predicate) {
@@ -37,15 +37,15 @@ public interface Collection<E> {
         }
 
         public static Stream $default$stream(java.util.Collection collection) {
-            return AbstractC0876w3.m12827a0(EL.m12592c(collection), false);
+            return AbstractC0876w3.m12775a0(EL.m12540c(collection), false);
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     /* renamed from: j$.util.Collection$-EL, reason: invalid class name */
     public final /* synthetic */ class EL {
         /* renamed from: a */
-        public static void m12590a(java.util.Collection collection, Consumer consumer) {
+        public static void m12538a(java.util.Collection collection, Consumer consumer) {
             if (collection instanceof Collection) {
                 ((Collection) collection).forEach(consumer);
                 return;
@@ -58,12 +58,12 @@ public interface Collection<E> {
         }
 
         /* renamed from: b */
-        public static /* synthetic */ Stream m12591b(java.util.Collection collection) {
+        public static /* synthetic */ Stream m12539b(java.util.Collection collection) {
             return collection instanceof Collection ? ((Collection) collection).parallelStream() : CC.$default$parallelStream(collection);
         }
 
         /* renamed from: c */
-        public static Spliterator m12592c(java.util.Collection collection) {
+        public static Spliterator m12540c(java.util.Collection collection) {
             if (collection instanceof Collection) {
                 return ((Collection) collection).spliterator();
             }

@@ -1,24 +1,31 @@
 package p000;
 
-import java.util.function.IntUnaryOperator;
-import p003j$.util.function.IntUnaryOperator$CC;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class kvc implements IntUnaryOperator {
-    public final /* synthetic */ IntUnaryOperator andThen(IntUnaryOperator intUnaryOperator) {
-        return IntUnaryOperator$CC.$default$andThen(this, intUnaryOperator);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class kvc extends ivc {
+    public ArrayList<vdc> options;
+    public String title;
+
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "channels.sponsoredMessageReportResultChooseOption";
     }
 
-    @Override // java.util.function.IntUnaryOperator
-    public final int applyAsInt(int i) {
-        if (i >= 16777215) {
-            return 1;
-        }
-        return i + 1;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.title = inputSerializedData.readString(z);
+        this.options = Vector.deserialize(inputSerializedData, new ltc((byte) 10), z);
     }
 
-    public final /* synthetic */ IntUnaryOperator compose(IntUnaryOperator intUnaryOperator) {
-        return IntUnaryOperator$CC.$default$compose(this, intUnaryOperator);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-2073059774);
+        outputSerializedData.writeString(this.title);
+        Vector.serialize(outputSerializedData, this.options);
     }
 }

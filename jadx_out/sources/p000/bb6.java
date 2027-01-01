@@ -1,110 +1,158 @@
 package p000;
 
-import android.widget.FrameLayout;
+import android.content.Context;
+import android.view.View;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class bb6 implements Runnable {
+public final class bb6 extends vja implements wi7 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f5201a;
+    /* renamed from: a0 */
+    public final pr6 f4818a0;
 
-    /* renamed from: b */
-    public final /* synthetic */ hb6 f5202b;
+    /* renamed from: b0 */
+    public boolean f4819b0;
 
-    public /* synthetic */ bb6(hb6 hb6Var, byte b) {
-        this.f5201a = b;
-        this.f5202b = hb6Var;
+    /* renamed from: c0 */
+    public final /* synthetic */ db6 f4820c0;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public bb6(db6 db6Var, Context context) {
+        super(context, null);
+        this.f4820c0 = db6Var;
+        this.f4819b0 = true;
+        this.f4818a0 = new pr6();
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f5201a;
-        int i = 0;
-        int i2 = 0;
-        r4 = false;
-        r4 = false;
-        boolean z = false;
-        hb6 hb6Var = this.f5202b;
-        switch (b) {
-            case 0:
-                hb6Var.m10414o();
-                break;
-            case 1:
-                hb6Var.postDelayed(new bb6(hb6Var, (byte) 2), 150L);
-                bb6 bb6Var = hb6Var.f26453T;
-                hb6Var.removeCallbacks(bb6Var);
-                hb6Var.postDelayed(bb6Var, 3000L);
-                hb6Var.f26452S = true;
-                break;
-            case 2:
-                fb6 fb6Var = hb6Var.f26457a;
-                fb6Var.f36844e = false;
-                fb6Var.f36845f[0].requestFocus();
-                while (true) {
-                    yh2[] yh2VarArr = fb6Var.f36845f;
-                    if (i >= yh2VarArr.length) {
-                        break;
-                    } else {
-                        yh2VarArr[i].m31594B(0.0f);
-                        i++;
-                    }
+    @Override // p000.vi7
+    /* renamed from: k */
+    public final void mo1063k(int i, View view) {
+        this.f4818a0.f60875a = 0;
+    }
+
+    @Override // p000.wi7
+    /* renamed from: l */
+    public final void mo1064l(View view, int i, int i2, int i3, int i4, int i5, int[] iArr) {
+        wa6 wa6Var;
+        db6 db6Var = this.f4820c0;
+        try {
+            if (view == db6Var.f11643U && (wa6Var = db6Var.f11644U0) != null && wa6Var.isAttachedToWindow()) {
+                o59 currentListView = db6Var.f11644U0.getCurrentListView();
+                int top = db6Var.f11644U0.getTop();
+                if (currentListView == null || top != 0) {
+                    return;
                 }
-            case 3:
-                hb6Var.postDelayed(new bb6(hb6Var, (byte) 5), 150L);
-                break;
-            case 4:
-                gb6 gb6Var = hb6Var.f26451R;
-                hb6Var.f26452S = false;
-                int i3 = 0;
-                while (true) {
-                    yh2[] yh2VarArr2 = hb6Var.f26457a.f36845f;
-                    if (i3 >= yh2VarArr2.length) {
-                        if (gb6Var.getCurrentView() != hb6Var.f26462e) {
-                            gb6Var.showNext();
-                            FrameLayout frameLayout = hb6Var.f26464h;
-                            if (hb6Var.f26463f.getVisibility() != 0 && hb6Var.f26458a0.f66340G != 3 && !hb6Var.f26450Q) {
-                                z = true;
-                            }
-                            AbstractC1097nl.m16694V3(frameLayout, z, 1.0f, true, true);
-                            break;
-                        }
-                    } else {
-                        yh2VarArr2[i3].m31594B(0.0f);
-                        i3++;
-                    }
-                }
-                break;
-            case 5:
-                fb6 fb6Var2 = hb6Var.f26457a;
-                fb6Var2.f36844e = false;
-                fb6Var2.f36845f[0].requestFocus();
-                while (true) {
-                    yh2[] yh2VarArr3 = fb6Var2.f36845f;
-                    if (i2 >= yh2VarArr3.length) {
-                        break;
-                    } else {
-                        yh2VarArr3[i2].m31594B(0.0f);
-                        i2++;
-                    }
-                }
-            case 6:
-                hb6Var.m10415p(true);
-                break;
-            case 7:
-                hb6Var.m10416q();
-                break;
-            default:
-                kz8 kz8Var = hb6Var.f26469x;
-                kz8Var.getAnimatedDrawable().m11201J(0, false, false);
-                kz8Var.m14529d();
-                fb6 fb6Var3 = hb6Var.f26457a;
-                if (fb6Var3 != null && fb6Var3.f36845f != null) {
-                    fb6Var3.setText("");
-                    fb6Var3.f36845f[0].requestFocus();
-                    break;
-                }
-                break;
+                iArr[1] = i4;
+                currentListView.scrollBy(0, i4);
+            }
+        } catch (Throwable th) {
+            u94.m28732g(th);
+            AbstractC0361gm.m8909h3(new fu5(this, (byte) 13));
         }
+    }
+
+    @Override // p000.vi7
+    /* renamed from: n */
+    public final boolean mo1066n(View view, View view2, int i, int i2) {
+        return this.f4820c0.f11644U0 != null && i == 2;
+    }
+
+    @Override // p000.vja, android.widget.FrameLayout, android.view.ViewGroup, android.view.View
+    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
+        super.onLayout(z, i, i2, i3, i4);
+        db6 db6Var = this.f4820c0;
+        if (!z) {
+            db6Var.m4733V0(true);
+        } else {
+            db6Var.m4748v0(this.f4819b0);
+            this.f4819b0 = false;
+        }
+    }
+
+    @Override // p000.vi7
+    /* renamed from: q */
+    public final void mo1067q(View view, View view2, int i, int i2) {
+        this.f4818a0.f60875a = i;
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:14:0x002b  */
+    /* JADX WARN: Removed duplicated region for block: B:38:0x0076  */
+    @Override // p000.vi7
+    /* renamed from: r */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final void mo1068r(View view, int i, int i2, int[] iArr, int i3) {
+        wa6 wa6Var;
+        gia giaVar;
+        boolean z;
+        int i4;
+        o59 currentListView;
+        gia giaVar2;
+        db6 db6Var = this.f4820c0;
+        if (view != db6Var.f11643U || (wa6Var = db6Var.f11644U0) == null || !wa6Var.isAttachedToWindow()) {
+            return;
+        }
+        giaVar = ((AbstractC1224e) db6Var).simpleActionBar;
+        boolean z2 = false;
+        if (giaVar != null) {
+            giaVar2 = ((AbstractC1224e) db6Var).simpleActionBar;
+            if (giaVar2.f22607Q) {
+                z = true;
+                int top = db6Var.f11644U0.getTop();
+                if (i2 < 0) {
+                    if (z) {
+                        o59 currentListView2 = db6Var.f11644U0.getCurrentListView();
+                        iArr[1] = i2;
+                        if (top > 0) {
+                            iArr[1] = 0;
+                        }
+                        if (currentListView2 == null || (i4 = iArr[1]) <= 0) {
+                            return;
+                        }
+                        currentListView2.scrollBy(0, i4);
+                        return;
+                    }
+                    return;
+                }
+                if (top <= 0 && (currentListView = db6Var.f11644U0.getCurrentListView()) != null) {
+                    int m15170K0 = ((l36) currentListView.getLayoutManager()).m15170K0();
+                    if (m15170K0 != -1) {
+                        o69 m1297N = currentListView.m1297N(m15170K0);
+                        int top2 = m1297N != null ? m1297N.f49577a.getTop() : -1;
+                        int paddingTop = currentListView.getPaddingTop();
+                        if (top2 != paddingTop || m15170K0 != 0) {
+                            iArr[1] = m15170K0 != 0 ? i2 : Math.max(i2, top2 - paddingTop);
+                            currentListView.scrollBy(0, i2);
+                            z2 = true;
+                        }
+                    }
+                }
+                if (z) {
+                    if (z2 || top >= 0) {
+                        iArr[1] = i2;
+                        return;
+                    } else {
+                        iArr[1] = i2 - Math.max(top, i2);
+                        return;
+                    }
+                }
+                return;
+            }
+        }
+        z = false;
+        int top3 = db6Var.f11644U0.getTop();
+        if (i2 < 0) {
+        }
+    }
+
+    @Override // android.view.ViewGroup, android.view.ViewParent
+    public final void onStopNestedScroll(View view) {
+    }
+
+    @Override // p000.vi7
+    /* renamed from: m */
+    public final void mo1065m(View view, int i, int i2, int i3, int i4, int i5) {
     }
 }

@@ -1,138 +1,162 @@
 package p000;
 
-import java.util.List;
+import java.io.IOException;
+import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class po2 implements z5a {
+public final class po2 implements qx6, no3 {
 
     /* renamed from: a */
-    public final n69 f57615a;
+    public final Integer f59875a;
 
     /* renamed from: b */
-    public long f57616b;
+    public C1431pq f59876b;
 
-    public po2(List list, List list2) {
-        yk5 m2952p = bl5.m2952p();
-        yqe.m31864f(list.size() == list2.size());
-        for (int i = 0; i < list.size(); i++) {
-            m2952p.m25924c(new oo2((z5a) list.get(i), (List) list2.get(i)));
-        }
-        this.f57615a = m2952p.m31707f();
-        this.f57616b = -9223372036854775807L;
+    /* renamed from: c */
+    public mo3 f59877c;
+
+    /* renamed from: d */
+    public final /* synthetic */ ro2 f59878d;
+
+    public po2(ro2 ro2Var, Integer num) {
+        this.f59878d = ro2Var;
+        this.f59876b = ro2Var.m653b(null);
+        this.f59877c = new mo3(ro2Var.f1464d.f44625c, 0, null);
+        this.f59875a = num;
     }
 
-    @Override // p000.z5a
+    @Override // p000.no3
+    /* renamed from: I */
+    public final void mo17850I(int i, mx6 mx6Var) {
+        if (m23178d(i, mx6Var)) {
+            this.f59877c.m17019e();
+        }
+    }
+
+    @Override // p000.no3
+    /* renamed from: N */
+    public final void mo17851N(int i, mx6 mx6Var, bh2 bh2Var) {
+        if (m23178d(i, mx6Var)) {
+            this.f59877c.m17015a(bh2Var);
+        }
+    }
+
+    @Override // p000.qx6
+    /* renamed from: O */
+    public final void mo23175O(int i, mx6 mx6Var, t86 t86Var, cr6 cr6Var, int i2) {
+        if (m23178d(i, mx6Var)) {
+            C1431pq c1431pq = this.f59876b;
+            c1431pq.m23238h(new C0363go((Object) c1431pq, (Object) t86Var, (Object) m23179e(cr6Var, mx6Var), i2, (byte) 4));
+        }
+    }
+
+    @Override // p000.no3
+    /* renamed from: a */
+    public final void mo17852a(int i, mx6 mx6Var, Exception exc) {
+        if (m23178d(i, mx6Var)) {
+            this.f59877c.m17018d(exc);
+        }
+    }
+
+    @Override // p000.qx6
+    /* renamed from: b */
+    public final void mo23176b(int i, mx6 mx6Var, cr6 cr6Var) {
+        if (m23178d(i, mx6Var)) {
+            C1431pq c1431pq = this.f59876b;
+            c1431pq.m23238h(new tf6(c1431pq, m23179e(cr6Var, mx6Var), (byte) 10));
+        }
+    }
+
+    @Override // p000.qx6
     /* renamed from: c */
-    public final boolean mo8968c() {
-        int i = 0;
-        while (true) {
-            n69 n69Var = this.f57615a;
-            if (i >= n69Var.f44577d) {
+    public final void mo23177c(int i, mx6 mx6Var, cr6 cr6Var) {
+        if (m23178d(i, mx6Var)) {
+            C1431pq c1431pq = this.f59876b;
+            cr6 m23179e = m23179e(cr6Var, mx6Var);
+            mx6 mx6Var2 = (mx6) c1431pq.f59956c;
+            mx6Var2.getClass();
+            c1431pq.m23238h(new tr2((Object) c1431pq, (Object) mx6Var2, (Object) m23179e, (byte) 17));
+        }
+    }
+
+    /* renamed from: d */
+    public final boolean m23178d(int i, mx6 mx6Var) {
+        mx6 mx6Var2;
+        Integer num = this.f59875a;
+        ro2 ro2Var = this.f59878d;
+        if (mx6Var != null) {
+            mx6Var2 = ro2Var.mo14754u(num, mx6Var);
+            if (mx6Var2 == null) {
                 return false;
             }
-            if (((oo2) n69Var.get(i)).f49619a.mo8968c()) {
-                return true;
-            }
-            i++;
+        } else {
+            mx6Var2 = null;
+        }
+        int mo14756w = ro2Var.mo14756w(i, num);
+        C1431pq c1431pq = this.f59876b;
+        if (c1431pq.f59955b != mo14756w || !Objects.equals((mx6) c1431pq.f59956c, mx6Var2)) {
+            this.f59876b = new C1431pq(ro2Var.f1463c.f59957d, mo14756w, (Object) mx6Var2, (byte) 9);
+        }
+        mo3 mo3Var = this.f59877c;
+        if (mo3Var.f44623a == mo14756w && Objects.equals(mo3Var.f44624b, mx6Var2)) {
+            return true;
+        }
+        this.f59877c = new mo3(ro2Var.f1464d.f44625c, mo14756w, mx6Var2);
+        return true;
+    }
+
+    /* renamed from: e */
+    public final cr6 m23179e(cr6 cr6Var, mx6 mx6Var) {
+        long j = cr6Var.f9664f;
+        ro2 ro2Var = this.f59878d;
+        Integer num = this.f59875a;
+        long mo14755v = ro2Var.mo14755v(j, num);
+        long j2 = cr6Var.f9665g;
+        long mo14755v2 = ro2Var.mo14755v(j2, num);
+        return (mo14755v == j && mo14755v2 == j2) ? cr6Var : new cr6(cr6Var.f9659a, cr6Var.f9660b, cr6Var.f9661c, cr6Var.f9662d, cr6Var.f9663e, mo14755v, mo14755v2);
+    }
+
+    @Override // p000.no3
+    /* renamed from: n */
+    public final void mo17853n(int i, mx6 mx6Var, int i2) {
+        if (m23178d(i, mx6Var)) {
+            this.f59877c.m17017c(i2);
         }
     }
 
-    @Override // p000.z5a
-    /* renamed from: g */
-    public final long mo8970g() {
-        int i = 0;
-        long j = Long.MAX_VALUE;
-        while (true) {
-            n69 n69Var = this.f57615a;
-            if (i >= n69Var.f44577d) {
-                break;
-            }
-            long mo8970g = ((oo2) n69Var.get(i)).f49619a.mo8970g();
-            if (mo8970g != Long.MIN_VALUE) {
-                j = Math.min(j, mo8970g);
-            }
-            i++;
+    @Override // p000.qx6
+    /* renamed from: s */
+    public final void mo23180s(int i, mx6 mx6Var, t86 t86Var, cr6 cr6Var) {
+        if (m23178d(i, mx6Var)) {
+            C1431pq c1431pq = this.f59876b;
+            c1431pq.m23238h(new ox6(c1431pq, t86Var, m23179e(cr6Var, mx6Var), (byte) 1));
         }
-        if (j == Long.MAX_VALUE) {
-            return Long.MIN_VALUE;
-        }
-        return j;
     }
 
-    @Override // p000.z5a
-    /* renamed from: t */
-    public final boolean mo8972t(c76 c76Var) {
-        boolean z;
-        boolean z2 = false;
-        do {
-            long mo8970g = mo8970g();
-            if (mo8970g == Long.MIN_VALUE) {
-                return z2;
-            }
-            int i = 0;
-            z = false;
-            while (true) {
-                n69 n69Var = this.f57615a;
-                if (i >= n69Var.f44577d) {
-                    break;
-                }
-                long mo8970g2 = ((oo2) n69Var.get(i)).f49619a.mo8970g();
-                boolean z3 = mo8970g2 != Long.MIN_VALUE && mo8970g2 <= c76Var.f7809a;
-                if (mo8970g2 == mo8970g || z3) {
-                    z |= ((oo2) n69Var.get(i)).f49619a.mo8972t(c76Var);
-                }
-                i++;
-            }
-            z2 |= z;
-        } while (z);
-        return z2;
-    }
-
-    @Override // p000.z5a
+    @Override // p000.qx6
     /* renamed from: u */
-    public final long mo8973u() {
-        int i = 0;
-        long j = Long.MAX_VALUE;
-        long j2 = Long.MAX_VALUE;
-        while (true) {
-            n69 n69Var = this.f57615a;
-            if (i >= n69Var.f44577d) {
-                break;
-            }
-            oo2 oo2Var = (oo2) n69Var.get(i);
-            long mo8973u = oo2Var.f49619a.mo8973u();
-            bl5 bl5Var = oo2Var.f49620b;
-            if ((bl5Var.contains(1) || bl5Var.contains(2) || bl5Var.contains(4)) && mo8973u != Long.MIN_VALUE) {
-                j = Math.min(j, mo8973u);
-            }
-            if (mo8973u != Long.MIN_VALUE) {
-                j2 = Math.min(j2, mo8973u);
-            }
-            i++;
+    public final void mo23181u(int i, mx6 mx6Var, t86 t86Var, cr6 cr6Var) {
+        if (m23178d(i, mx6Var)) {
+            C1431pq c1431pq = this.f59876b;
+            c1431pq.m23238h(new ox6(c1431pq, t86Var, m23179e(cr6Var, mx6Var), (byte) 0));
         }
-        if (j != Long.MAX_VALUE) {
-            this.f57616b = j;
-            return j;
-        }
-        if (j2 == Long.MAX_VALUE) {
-            return Long.MIN_VALUE;
-        }
-        long j3 = this.f57616b;
-        return j3 != -9223372036854775807L ? j3 : j2;
     }
 
-    @Override // p000.z5a
-    /* renamed from: v */
-    public final void mo8974v(long j) {
-        int i = 0;
-        while (true) {
-            n69 n69Var = this.f57615a;
-            if (i >= n69Var.f44577d) {
-                return;
-            }
-            ((oo2) n69Var.get(i)).mo8974v(j);
-            i++;
+    @Override // p000.qx6
+    /* renamed from: w */
+    public final void mo23182w(int i, mx6 mx6Var, t86 t86Var, cr6 cr6Var, IOException iOException, boolean z) {
+        if (m23178d(i, mx6Var)) {
+            C1431pq c1431pq = this.f59876b;
+            c1431pq.m23238h(new C0356gh(c1431pq, t86Var, m23179e(cr6Var, mx6Var), iOException, z));
+        }
+    }
+
+    @Override // p000.no3
+    /* renamed from: y */
+    public final void mo17854y(int i, mx6 mx6Var) {
+        if (m23178d(i, mx6Var)) {
+            this.f59877c.m17016b();
         }
     }
 }

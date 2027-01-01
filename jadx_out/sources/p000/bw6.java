@@ -1,46 +1,36 @@
 package p000;
 
-import android.util.Pair;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final /* synthetic */ class bw6 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f7037a;
+    public final /* synthetic */ byte f6585a;
 
     /* renamed from: b */
-    public final /* synthetic */ ew6 f7038b;
+    public final /* synthetic */ gw6 f6586b;
 
     /* renamed from: c */
-    public final /* synthetic */ Pair f7039c;
+    public final /* synthetic */ cg8 f6587c;
 
-    /* renamed from: d */
-    public final /* synthetic */ gp6 f7040d;
-
-    public /* synthetic */ bw6(ew6 ew6Var, Pair pair, gp6 gp6Var, byte b) {
-        this.f7037a = b;
-        this.f7038b = ew6Var;
-        this.f7039c = pair;
-        this.f7040d = gp6Var;
+    public /* synthetic */ bw6(gw6 gw6Var, cg8 cg8Var, byte b) {
+        this.f6585a = b;
+        this.f6586b = gw6Var;
+        this.f6587c = cg8Var;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        byte b = this.f7037a;
-        gp6 gp6Var = this.f7040d;
-        Pair pair = this.f7039c;
-        ew6 ew6Var = this.f7038b;
+        byte b = this.f6585a;
+        cg8 cg8Var = this.f6587c;
+        gw6 gw6Var = this.f6586b;
         switch (b) {
             case 0:
-                u53 u53Var = ew6Var.f16627b.f28292i;
-                int intValue = ((Integer) pair.first).intValue();
-                uv6 uv6Var = (uv6) pair.second;
-                uv6Var.getClass();
-                u53Var.mo7002k(intValue, uv6Var, gp6Var);
+                gw6Var.f24163p.m11180W(gw6Var.m9349f0(cg8Var));
+                gw6Var.f24159l.m26754N(cg8Var.mo3661q().m17576a(17) ? cg8Var.mo3678y0() : ube.f75117a);
                 break;
             default:
-                ew6Var.f16627b.f28292i.mo7001c(((Integer) pair.first).intValue(), (uv6) pair.second, gp6Var);
+                gw6Var.f24163p.m11180W(gw6Var.m9349f0(cg8Var));
                 break;
         }
     }

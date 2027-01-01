@@ -1,53 +1,65 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class vgf {
+import android.content.Context;
+import android.view.View;
+import android.widget.FrameLayout;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import java.util.HashSet;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class vgf extends FrameLayout implements p7e {
 
     /* renamed from: a */
-    public final odf f76000a;
+    public final s7e f78965a;
 
     /* renamed from: b */
-    public final String f76001b;
+    public final mc0 f78966b;
 
     /* renamed from: c */
-    public final Object[] f76002c;
+    public final TextView f78967c;
 
     /* renamed from: d */
-    public final int f76003d;
+    public final TextView f78968d;
 
-    public vgf(odf odfVar, String str, Object[] objArr) {
-        this.f76000a = odfVar;
-        this.f76001b = str;
-        this.f76002c = objArr;
-        char charAt = str.charAt(0);
-        if (charAt < 55296) {
-            this.f76003d = charAt;
-            return;
-        }
-        int i = charAt & 8191;
-        int i2 = 1;
-        int i3 = 13;
-        while (true) {
-            int i4 = i2 + 1;
-            char charAt2 = str.charAt(i2);
-            if (charAt2 < 55296) {
-                this.f76003d = i | (charAt2 << i3);
-                return;
-            } else {
-                i |= (charAt2 & 8191) << i3;
-                i3 += 13;
-                i2 = i4;
-            }
-        }
+    public vgf(Context context, s7e s7eVar) {
+        super(context);
+        this.f78965a = s7eVar;
+        mc0 mc0Var = new mc0(context);
+        this.f78966b = mc0Var;
+        mc0Var.setRoundRadius(AbstractC0361gm.m8796M(10.0f));
+        addView(mc0Var, zch.m33988d(28, 28.0f, 19, 18.0f, 0.0f, 0.0f, 0.0f));
+        LinearLayout linearLayout = new LinearLayout(context);
+        linearLayout.setOrientation(1);
+        addView(linearLayout, zch.m33988d(-1, -2.0f, 23, 62.0f, 0.0f, 20.0f, 0.0f));
+        TextView textView = new TextView(context);
+        this.f78967c = textView;
+        textView.setTextSize(1, 16.0f);
+        TextView m14954l = kx8.m14954l(linearLayout, textView, zch.m33995k(0.0f, 0.0f, 0.0f, 2.0f, -1, -2), context);
+        this.f78968d = m14954l;
+        m14954l.setTextSize(1, 14.0f);
+        linearLayout.addView(m14954l, zch.m33995k(0.0f, 0.0f, 0.0f, 0.0f, -1, -2));
+        updateColors();
     }
 
-    /* renamed from: a */
-    public final int m27569a() {
-        int i = this.f76003d;
-        if ((i & 1) != 0) {
-            return 1;
-        }
-        return (i & 4) == 4 ? 3 : 2;
+    @Override // p000.p7e
+    public final void addColorKeys(HashSet hashSet) {
+        hashSet.add(Integer.valueOf(w7e.f80937A6));
+        hashSet.add(Integer.valueOf(w7e.f81992t6));
+    }
+
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(58.0f), TLObject.FLAG_30));
+    }
+
+    @Override // p000.p7e
+    public final void updateColors() {
+        int i = w7e.f80937A6;
+        s7e s7eVar = this.f78965a;
+        this.f78967c.setTextColor(w7e.m30895u0(i, s7eVar));
+        this.f78968d.setTextColor(w7e.m30895u0(w7e.f81992t6, s7eVar));
     }
 }

@@ -1,17 +1,21 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class z84 {
 
     /* renamed from: a */
-    public final String f89421a;
+    public long f92746a;
 
     /* renamed from: b */
-    public final String f89422b;
+    public long f92747b;
 
-    public z84(String str, String str2) {
-        this.f89421a = str;
-        this.f89422b = str2;
+    public z84(long j, long j2) {
+        this.f92746a = j;
+        this.f92747b = j2;
+    }
+
+    public final String toString() {
+        return "Range{start=" + this.f92746a + ", end=" + this.f92747b + '}';
     }
 }

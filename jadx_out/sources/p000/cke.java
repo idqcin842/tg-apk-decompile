@@ -1,22 +1,35 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class cke implements lo7 {
+import org.telegram.tgnet.TLRPC;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class cke {
 
     /* renamed from: a */
-    public static final cke f8979a = new cke();
+    public TLRPC.TL_forumTopic f8872a;
 
-    static {
-        eqb.m6874x(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, new yjd(1)), 2)));
+    /* renamed from: b */
+    public ds9 f8873b;
+
+    /* renamed from: c */
+    public final /* synthetic */ gke f8874c;
+
+    public cke(gke gkeVar) {
+        this.f8874c = gkeVar;
     }
 
-    @Override // p000.uy3
     /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    public final long m3829a() {
+        ds9 ds9Var = this.f8873b;
+        if (ds9Var != null) {
+            return ds9Var.f13151a;
         }
-        throw null;
+        TLRPC.TL_forumTopic tL_forumTopic = this.f8872a;
+        if (tL_forumTopic == null) {
+            return 0L;
+        }
+        int i = gke.f22800u0;
+        return this.f8874c.f22821c ? uc3.m28846n(tL_forumTopic.from_id) : tL_forumTopic.f52129id;
     }
 }

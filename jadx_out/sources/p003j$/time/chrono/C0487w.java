@@ -14,47 +14,47 @@ import p003j$.time.temporal.EnumC0532a;
 import p003j$.time.temporal.InterfaceC0546o;
 import p003j$.time.temporal.Temporal;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.time.chrono.w */
 /* loaded from: classes4.dex */
 public final class C0487w implements InterfaceC0475k, Serializable {
 
     /* renamed from: d */
-    public static final C0487w f31890d;
+    public static final C0487w f31912d;
 
     /* renamed from: e */
-    public static final C0487w[] f31891e;
+    public static final C0487w[] f31913e;
     private static final long serialVersionUID = 1466499369062886794L;
 
     /* renamed from: a */
-    public final transient int f31892a;
+    public final transient int f31914a;
 
     /* renamed from: b */
-    public final transient LocalDate f31893b;
+    public final transient LocalDate f31915b;
 
     /* renamed from: c */
-    public final transient String f31894c;
+    public final transient String f31916c;
 
     static {
-        C0487w c0487w = new C0487w(-1, LocalDate.m12314of(1868, 1, 1), "Meiji");
-        f31890d = c0487w;
-        f31891e = new C0487w[]{c0487w, new C0487w(0, LocalDate.m12314of(1912, 7, 30), "Taisho"), new C0487w(1, LocalDate.m12314of(1926, 12, 25), "Showa"), new C0487w(2, LocalDate.m12314of(1989, 1, 8), "Heisei"), new C0487w(3, LocalDate.m12314of(2019, 5, 1), "Reiwa")};
+        C0487w c0487w = new C0487w(-1, LocalDate.m12262of(1868, 1, 1), "Meiji");
+        f31912d = c0487w;
+        f31913e = new C0487w[]{c0487w, new C0487w(0, LocalDate.m12262of(1912, 7, 30), "Taisho"), new C0487w(1, LocalDate.m12262of(1926, 12, 25), "Showa"), new C0487w(2, LocalDate.m12262of(1989, 1, 8), "Heisei"), new C0487w(3, LocalDate.m12262of(2019, 5, 1), "Reiwa")};
     }
 
     public C0487w(int i, LocalDate localDate, String str) {
-        this.f31892a = i;
-        this.f31893b = localDate;
-        this.f31894c = str;
+        this.f31914a = i;
+        this.f31915b = localDate;
+        this.f31916c = str;
     }
 
     /* renamed from: o */
-    public static C0487w m12484o(LocalDate localDate) {
-        if (localDate.m12321G(C0486v.f31886d)) {
+    public static C0487w m12432o(LocalDate localDate) {
+        if (localDate.m12269G(C0486v.f31908d)) {
             throw new C0456c("JapaneseDate before Meiji 6 are not supported");
         }
-        for (int length = f31891e.length - 1; length >= 0; length--) {
-            C0487w c0487w = f31891e[length];
-            if (localDate.compareTo(c0487w.f31893b) >= 0) {
+        for (int length = f31913e.length - 1; length >= 0; length--) {
+            C0487w c0487w = f31913e[length];
+            if (localDate.compareTo(c0487w.f31915b) >= 0) {
                 return c0487w;
             }
         }
@@ -66,15 +66,15 @@ public final class C0487w implements InterfaceC0475k, Serializable {
     }
 
     /* renamed from: v */
-    public static C0487w m12485v(int i) {
+    public static C0487w m12433v(int i) {
         int i2 = i + 1;
         if (i2 >= 0) {
-            C0487w[] c0487wArr = f31891e;
+            C0487w[] c0487wArr = f31913e;
             if (i2 < c0487wArr.length) {
                 return c0487wArr[i2];
             }
         }
-        C0518g.m12515d("Invalid era: ", i);
+        C0518g.m12463d("Invalid era: ", i);
         return null;
     }
 
@@ -84,55 +84,55 @@ public final class C0487w implements InterfaceC0475k, Serializable {
 
     @Override // p003j$.time.temporal.InterfaceC0543l
     /* renamed from: e */
-    public final /* synthetic */ boolean mo12293e(InterfaceC0546o interfaceC0546o) {
-        return AbstractC0454a.m12427q(this, interfaceC0546o);
+    public final /* synthetic */ boolean mo12241e(InterfaceC0546o interfaceC0546o) {
+        return AbstractC0454a.m12375q(this, interfaceC0546o);
     }
 
     @Override // p003j$.time.chrono.InterfaceC0475k
     public final int getValue() {
-        return this.f31892a;
+        return this.f31914a;
     }
 
     @Override // p003j$.time.temporal.InterfaceC0543l
     /* renamed from: j */
-    public final /* synthetic */ int mo12294j(InterfaceC0546o interfaceC0546o) {
-        return AbstractC0454a.m12422l(this, (EnumC0532a) interfaceC0546o);
+    public final /* synthetic */ int mo12242j(InterfaceC0546o interfaceC0546o) {
+        return AbstractC0454a.m12370l(this, (EnumC0532a) interfaceC0546o);
     }
 
     @Override // p003j$.time.temporal.InterfaceC0543l
     /* renamed from: l */
-    public final C0550s mo12295l(InterfaceC0546o interfaceC0546o) {
+    public final C0550s mo12243l(InterfaceC0546o interfaceC0546o) {
         EnumC0532a enumC0532a = EnumC0532a.ERA;
-        return interfaceC0546o == enumC0532a ? C0484t.f31884c.mo12444r(enumC0532a) : AbstractC0547p.m12564d(this, interfaceC0546o);
+        return interfaceC0546o == enumC0532a ? C0484t.f31906c.mo12392r(enumC0532a) : AbstractC0547p.m12512d(this, interfaceC0546o);
     }
 
     @Override // p003j$.time.temporal.InterfaceC0544m
     /* renamed from: n */
-    public final Temporal mo12296n(Temporal temporal) {
-        return temporal.mo12305c(getValue(), EnumC0532a.ERA);
+    public final Temporal mo12244n(Temporal temporal) {
+        return temporal.mo12253c(getValue(), EnumC0532a.ERA);
     }
 
     /* renamed from: q */
-    public final C0487w m12486q() {
-        if (this == f31891e[r0.length - 1]) {
+    public final C0487w m12434q() {
+        if (this == f31913e[r0.length - 1]) {
             return null;
         }
-        return m12485v(this.f31892a + 1);
+        return m12433v(this.f31914a + 1);
     }
 
     @Override // p003j$.time.temporal.InterfaceC0543l
     /* renamed from: r */
-    public final /* synthetic */ Object mo12297r(C0494a c0494a) {
-        return AbstractC0454a.m12431u(this, c0494a);
+    public final /* synthetic */ Object mo12245r(C0494a c0494a) {
+        return AbstractC0454a.m12379u(this, c0494a);
     }
 
     public final String toString() {
-        return this.f31894c;
+        return this.f31916c;
     }
 
     @Override // p003j$.time.temporal.InterfaceC0543l
     /* renamed from: y */
-    public final /* synthetic */ long mo12298y(InterfaceC0546o interfaceC0546o) {
-        return AbstractC0454a.m12424n(this, interfaceC0546o);
+    public final /* synthetic */ long mo12246y(InterfaceC0546o interfaceC0546o) {
+        return AbstractC0454a.m12372n(this, interfaceC0546o);
     }
 }

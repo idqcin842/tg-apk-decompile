@@ -1,37 +1,46 @@
 package p000;
 
-import android.content.Context;
-import android.text.TextPaint;
-import android.view.View;
-import android.widget.TextView;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class jpa extends TextView {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class jpa implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ float f34828a;
+    public final /* synthetic */ byte f34931a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public jpa(Context context, float f) {
-        super(context);
-        this.f34828a = f;
+    /* renamed from: b */
+    public final /* synthetic */ C1404p f34932b;
+
+    /* renamed from: c */
+    public final /* synthetic */ o21[] f34933c;
+
+    /* renamed from: d */
+    public final /* synthetic */ d5d f34934d;
+
+    /* renamed from: e */
+    public final /* synthetic */ String f34935e;
+
+    public /* synthetic */ jpa(C1404p c1404p, o21[] o21VarArr, d5d d5dVar, String str, byte b) {
+        this.f34931a = b;
+        this.f34932b = c1404p;
+        this.f34933c = o21VarArr;
+        this.f34934d = d5dVar;
+        this.f34935e = str;
     }
 
-    @Override // android.widget.TextView, android.view.View
-    public final void onMeasure(int i, int i2) {
-        if (View.MeasureSpec.getMode(i) != 0) {
-            int size = (View.MeasureSpec.getSize(i) - getPaddingLeft()) - getPaddingRight();
-            TextPaint textPaint = new TextPaint(getPaint());
-            float f = this.f34828a;
-            textPaint.setTextSize(f);
-            if (textPaint.measureText("0000 0000 0000 0000") > size && size > 0) {
-                f = (float) Math.floor((f * r3) / r1);
-            }
-            if (getTextSize() != f) {
-                setTextSize(0, f);
-            }
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f34931a;
+        String str = this.f34935e;
+        d5d d5dVar = this.f34934d;
+        o21[] o21VarArr = this.f34933c;
+        C1404p c1404p = this.f34932b;
+        switch (b) {
+            case 0:
+                c1404p.mo80a(o21VarArr[0], x96.m31752a0(null, null, 2131749239, fg0.m6995e().m6998b(d5dVar.floor_price, d5dVar.currency), str));
+                break;
+            default:
+                c1404p.mo80a(o21VarArr[0], x96.m31752a0(null, null, 2131749247, fg0.m6995e().m6998b(d5dVar.average_price, d5dVar.currency), str));
+                break;
         }
-        super.onMeasure(i, i2);
     }
 }

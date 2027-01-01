@@ -1,332 +1,575 @@
 package p000;
 
 import android.content.Context;
-import android.text.TextUtils;
+import android.graphics.Canvas;
+import android.graphics.LinearGradient;
+import android.graphics.Matrix;
+import android.graphics.Paint;
+import android.graphics.Shader;
+import android.os.SystemClock;
 import android.view.MotionEvent;
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.HashSet;
-import org.telegram.tgnet.ConnectionsManager;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import android.view.View;
+import android.view.accessibility.AccessibilityNodeInfo;
+import android.view.animation.OvershootInterpolator;
+import android.widget.FrameLayout;
+import android.widget.ImageView;
+import org.telegram.messenger.voip.VoIPService;
+import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class ea5 extends d8c {
+public final class ea5 extends FrameLayout implements tm7, VoIPService.StateListener {
 
-    /* renamed from: J1 */
-    public final da5 f15021J1;
+    /* renamed from: H */
+    public float f14764H;
 
-    /* renamed from: K1 */
-    public int f15022K1;
+    /* renamed from: I */
+    public final int f14765I;
 
-    /* renamed from: L1 */
-    public final TLRPC.Chat f15023L1;
+    /* renamed from: J */
+    public final x09 f14766J;
 
-    /* renamed from: M1 */
-    public final TLRPC.ChatFull f15024M1;
+    /* renamed from: K */
+    public final u09 f14767K;
 
-    /* renamed from: N1 */
-    public final ArrayList f15025N1;
+    /* renamed from: L */
+    public boolean f14768L;
 
-    /* renamed from: O1 */
-    public final ArrayList f15026O1;
+    /* renamed from: M */
+    public final da5[] f14769M;
 
-    /* renamed from: P1 */
-    public boolean f15027P1;
+    /* renamed from: N */
+    public boolean f14770N;
 
-    /* renamed from: Q1 */
-    public final zd6 f15028Q1;
+    /* renamed from: O */
+    public float f14771O;
 
-    /* renamed from: R1 */
-    public final zd6 f15029R1;
+    /* renamed from: P */
+    public float f14772P;
 
-    /* renamed from: S1 */
-    public boolean f15030S1;
+    /* renamed from: Q */
+    public final OvershootInterpolator f14773Q;
 
-    /* renamed from: T1 */
-    public boolean f15031T1;
+    /* renamed from: R */
+    public float f14774R;
 
-    /* renamed from: U1 */
-    public final zd6 f15032U1;
+    /* renamed from: a */
+    public final Paint f14775a;
 
-    /* renamed from: V1 */
-    public final HashSet f15033V1;
+    /* renamed from: b */
+    public final mi0 f14776b;
 
-    /* renamed from: W1 */
-    public b35 f15034W1;
+    /* renamed from: c */
+    public final mi0 f14777c;
 
-    /* renamed from: X1 */
-    public boolean f15035X1;
+    /* renamed from: d */
+    public float f14778d;
 
-    /* renamed from: Y1 */
-    public int f15036Y1;
+    /* renamed from: e */
+    public float f14779e;
 
-    /* renamed from: Z1 */
-    public int f15037Z1;
+    /* renamed from: f */
+    public float f14780f;
 
-    /* renamed from: a2 */
-    public int f15038a2;
+    /* renamed from: h */
+    public da5 f14781h;
 
-    /* renamed from: b2 */
-    public int f15039b2;
+    /* renamed from: n */
+    public da5 f14782n;
 
-    /* renamed from: c2 */
-    public int f15040c2;
+    /* renamed from: r */
+    public float f14783r;
 
-    /* renamed from: d2 */
-    public int f15041d2;
+    /* renamed from: s */
+    public boolean f14784s;
 
-    /* renamed from: e2 */
-    public int f15042e2;
+    /* renamed from: w */
+    public float f14785w;
 
-    /* renamed from: f2 */
-    public int f15043f2;
+    /* renamed from: x */
+    public final LinearGradient f14786x;
 
-    /* renamed from: g2 */
-    public int f15044g2;
+    /* renamed from: y */
+    public final Matrix f14787y;
 
-    /* renamed from: h2 */
-    public int f15045h2;
-
-    public ea5(Context context, int i, TLRPC.Chat chat, TLRPC.ChatFull chatFull, zd6 zd6Var, HashSet hashSet) {
-        super(i, null, context);
-        this.f15025N1 = new ArrayList();
-        this.f15026O1 = new ArrayList();
-        this.f15028Q1 = new zd6();
-        this.f15029R1 = new zd6();
-        this.f40371o0 = (byte) 75;
-        this.f15023L1 = chat;
-        this.f15024M1 = chatFull;
-        this.f15032U1 = zd6Var;
-        this.f15033V1 = hashSet;
-        this.f11683j1.setOnItemClickListener(new bd4(this, (byte) 5));
-        da5 da5Var = new da5(this, context);
-        this.f15021J1 = da5Var;
-        this.f11684k1 = da5Var;
-        vt9 vt9Var = this.f11683j1;
-        aa5 aa5Var = new aa5(this, context);
-        this.f11685l1 = aa5Var;
-        vt9Var.setAdapter(aa5Var);
-        if (!this.f15030S1) {
-            this.f15027P1 = false;
-            m6355I0();
+    public ea5(Context context, int i) {
+        super(context);
+        this.f14775a = new Paint(1);
+        this.f14776b = new mi0(8);
+        this.f14777c = new mi0(9);
+        this.f14783r = 1.0f;
+        this.f14787y = new Matrix();
+        this.f14764H = 0.0f;
+        this.f14769M = new da5[4];
+        this.f14773Q = new OvershootInterpolator();
+        this.f14765I = i;
+        for (int i2 = 0; i2 < 4; i2++) {
+            this.f14769M[i2] = new da5(i2);
         }
-        m6356J0();
-        m5077C0(0.0f);
+        this.f14776b.f43977b = AbstractC0361gm.m8796M(37.0f);
+        this.f14776b.f43976a = AbstractC0361gm.m8796M(32.0f);
+        this.f14777c.f43977b = AbstractC0361gm.m8796M(37.0f);
+        this.f14777c.f43976a = AbstractC0361gm.m8796M(32.0f);
+        this.f14776b.m16655b();
+        this.f14777c.m16655b();
+        u09 u09Var = new u09(R.raw.voice_outlined, AbstractC0361gm.m8796M(22.0f), AbstractC0361gm.m8796M(30.0f), true, null);
+        this.f14767K = u09Var;
+        setWillNotDraw(false);
+        x09 x09Var = new x09(context);
+        this.f14766J = x09Var;
+        x09Var.setAnimation(u09Var);
+        x09Var.setScaleType(ImageView.ScaleType.CENTER);
+        addView(x09Var);
+        this.f14786x = new LinearGradient(0.0f, 0.0f, AbstractC0361gm.m8796M(350.0f), 0.0f, new int[]{-2801343, -561538, 0}, new float[]{0.0f, 0.4f, 1.0f}, Shader.TileMode.CLAMP);
     }
 
-    @Override // p000.d8c
-    /* renamed from: B0 */
-    public final void mo5076B0(String str) {
-        da5 da5Var = this.f15021J1;
-        gt9 gt9Var = da5Var.f12120d;
-        ea5 ea5Var = da5Var.f12128x;
-        ba5 ba5Var = da5Var.f12121e;
-        if (ba5Var != null) {
-            AbstractC1097nl.m16800r(ba5Var);
-            da5Var.f12121e = null;
-        }
-        gt9Var.m9829f(null, null);
-        TLRPC.Chat chat = ea5Var.f15023L1;
-        vt9 vt9Var = ea5Var.f11683j1;
-        gt9Var.m9830g(null, true, false, true, false, chat.f50260id, false, 2, -1);
-        if (TextUtils.isEmpty(str)) {
-            da5Var.f12124n = -1;
+    private void setAmplitude(double d) {
+        float min = (float) (Math.min(8500.0d, d) / 8500.0d);
+        this.f14779e = min;
+        this.f14780f = (min - this.f14778d) / 265.0f;
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    /* renamed from: a */
+    public final void m5879a() {
+        VoIPService sharedInstance = VoIPService.getSharedInstance();
+        if (sharedInstance == null || sharedInstance.groupCall == null) {
             return;
         }
-        ea5Var.f11689p1.mo12285e(true, true);
-        vt9Var.f25907X1 = false;
-        vt9Var.f25910Y1 = false;
-        da5Var.mo2207f();
-        vt9Var.f25907X1 = true;
-        vt9Var.f25910Y1 = false;
-        da5Var.f12123h = true;
-        int i = da5Var.f12124n + 1;
-        da5Var.f12124n = i;
-        ba5 ba5Var2 = new ba5(da5Var, str, i, (byte) 0);
-        da5Var.f12121e = ba5Var2;
-        AbstractC1097nl.m16744f3(ba5Var2, 300L);
-        m49 adapter = vt9Var.getAdapter();
-        g49 g49Var = ea5Var.f11684k1;
-        if (adapter != g49Var) {
-            vt9Var.setAdapter(g49Var);
+        int callState = sharedInstance.getCallState();
+        if (callState == 1 || callState == 2 || callState == 6 || callState == 5) {
+            setState(2);
+            return;
+        }
+        upb upbVar = (upb) sharedInstance.groupCall.f21595d.m13134f(sharedInstance.getSelfId());
+        if (upbVar == null || upbVar.can_self_unmute || !upbVar.muted || ia2.m11670w(14, sharedInstance.getChat())) {
+            setState(sharedInstance.isMicMute() ? 1 : 0);
+            return;
+        }
+        if (!sharedInstance.isMicMute()) {
+            sharedInstance.setMicMute(true, false, false);
+        }
+        setState(3);
+        long uptimeMillis = SystemClock.uptimeMillis();
+        MotionEvent obtain = MotionEvent.obtain(uptimeMillis, uptimeMillis, 3, 0.0f, 0.0f, 0);
+        if (getParent() != null) {
+            ((View) getParent()).dispatchTouchEvent(obtain);
         }
     }
 
-    @Override // p000.d8c
-    /* renamed from: F0 */
-    public final void mo5080F0() {
-        this.f11698y1 = gkb.f23170Eh;
-        this.f11699z1 = gkb.f23518Tg;
-        this.f11672A1 = gkb.f23541Ug;
-        this.f11673B1 = gkb.f23871ih;
-        this.f11674C1 = gkb.f23728ch;
-        this.f11675D1 = gkb.f23752dh;
-        this.f11676E1 = gkb.f23680ah;
-        this.f11677F1 = gkb.f23824gh;
-        this.f11678G1 = gkb.f23704bh;
+    @Override // p000.tm7
+    public final void didReceivedNotification(int i, int i2, Object... objArr) {
+        if (i == xm7.f86636W4) {
+            setAmplitude(((Float) objArr[0]).floatValue() * 4000.0f);
+        } else if (i == xm7.f86806w2) {
+            m5879a();
+        }
     }
 
-    /* renamed from: H0 */
-    public final void m6354H0() {
-        if (this.f15035X1) {
-            ArrayList arrayList = vs2.m28531r(this.f40343a).f77644f0;
-            ArrayList arrayList2 = this.f15026O1;
-            arrayList2.addAll(arrayList);
-            long j = e7c.m6212h(this.f40343a).f14773n;
-            int size = arrayList2.size();
-            int i = 0;
-            while (i < size) {
-                TLObject tLObject = (TLObject) arrayList2.get(i);
-                if (tLObject instanceof TLRPC.TL_contact) {
-                    long j2 = ((TLRPC.TL_contact) tLObject).user_id;
-                    if (j2 == j || this.f15032U1.m32279h(j2) >= 0 || this.f15033V1.contains(Long.valueOf(j2))) {
-                        arrayList2.remove(i);
-                        i--;
-                        size--;
+    @Override // android.view.ViewGroup, android.view.View
+    public final void onAttachedToWindow() {
+        super.onAttachedToWindow();
+        setAmplitude(0.0d);
+        xm7.m32091e().m32095b(this, xm7.f86636W4);
+        xm7.m32092f(this.f14765I).m32095b(this, xm7.f86806w2);
+        boolean z = VoIPService.getSharedInstance() != null && VoIPService.getSharedInstance().isMicMute();
+        if (VoIPService.getSharedInstance() != null) {
+            VoIPService.getSharedInstance().registerStateListener(this);
+        }
+        int i = z ? 13 : 24;
+        u09 u09Var = this.f14767K;
+        u09Var.m28423L(i);
+        u09Var.m28421J(u09Var.f73935f - 1, false, true);
+        m5879a();
+    }
+
+    @Override // org.telegram.messenger.voip.VoIPService.StateListener
+    public final void onAudioSettingsChanged() {
+        boolean z = VoIPService.getSharedInstance() != null && VoIPService.getSharedInstance().isMicMute();
+        int i = z ? 13 : 24;
+        u09 u09Var = this.f14767K;
+        if (u09Var.m28423L(i)) {
+            if (z) {
+                u09Var.m28420I(0);
+            } else {
+                u09Var.m28420I(12);
+            }
+        }
+        this.f14766J.m31481d();
+        m5879a();
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public final void onDetachedFromWindow() {
+        super.onDetachedFromWindow();
+        xm7.m32091e().m32104n(this, xm7.f86636W4);
+        xm7.m32092f(this.f14765I).m32104n(this, xm7.f86806w2);
+        if (VoIPService.getSharedInstance() != null) {
+            VoIPService.getSharedInstance().unregisterStateListener(this);
+        }
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Removed duplicated region for block: B:62:0x01df  */
+    /* JADX WARN: Removed duplicated region for block: B:65:0x01f6  */
+    /* JADX WARN: Removed duplicated region for block: B:68:0x0245  */
+    /* JADX WARN: Removed duplicated region for block: B:71:0x024e  */
+    /* JADX WARN: Removed duplicated region for block: B:75:0x023c  */
+    /* JADX WARN: Removed duplicated region for block: B:76:0x01e8  */
+    /* JADX WARN: Type inference failed for: r10v1 */
+    /* JADX WARN: Type inference failed for: r10v18 */
+    /* JADX WARN: Type inference failed for: r10v2, types: [android.graphics.Shader, boolean[]] */
+    @Override // android.view.View
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final void onDraw(Canvas canvas) {
+        float f;
+        int i;
+        float f2;
+        int i2;
+        float f3;
+        super.onDraw(canvas);
+        if (getAlpha() != 0.0f) {
+            int i3 = 1;
+            float measuredWidth = getMeasuredWidth() >> 1;
+            float measuredHeight = getMeasuredHeight() >> 1;
+            boolean z = this.f14770N;
+            float f4 = this.f14771O;
+            if (z) {
+                if (f4 != 1.0f) {
+                    f4 += 0.10666667f;
+                    this.f14771O = f4;
+                    if (f4 > 1.0f) {
+                        this.f14771O = 1.0f;
+                        f4 = 1.0f;
                     }
                 }
-                i++;
+            } else if (f4 != 0.0f) {
+                f4 -= 0.10666667f;
+                this.f14771O = f4;
+                if (f4 < 0.0f) {
+                    this.f14771O = 0.0f;
+                    f4 = 0.0f;
+                }
             }
-            Collections.sort(arrayList2, new xr2(d97.m5125s1(this.f40343a), ConnectionsManager.getInstance(this.f40343a).getCurrentTime(), (byte) 2));
-        }
-    }
-
-    /* renamed from: I0 */
-    public final void m6355I0() {
-        zd6 zd6Var;
-        TLRPC.Chat chat = this.f15023L1;
-        boolean m10347T = ha2.m10347T(chat);
-        TLRPC.ChatFull chatFull = this.f15024M1;
-        if (m10347T) {
-            this.f15030S1 = true;
-            iza izaVar = this.f11689p1;
-            if (izaVar != null) {
-                izaVar.mo12285e(true, false);
+            float interpolation = b03.f3706f.getInterpolation(f4) * 0.1f;
+            float f5 = interpolation + 1.0f;
+            x09 x09Var = this.f14766J;
+            x09Var.setScaleY(f5);
+            x09Var.setScaleX(f5);
+            float f6 = this.f14779e;
+            float f7 = this.f14778d;
+            if (f6 != f7) {
+                float f8 = this.f14780f;
+                float f9 = (16.0f * f8) + f7;
+                this.f14778d = f9;
+                if (f8 > 0.0f) {
+                    if (f9 > f6) {
+                        this.f14778d = f6;
+                    }
+                } else if (f9 < f6) {
+                    this.f14778d = f6;
+                }
             }
-            g49 g49Var = this.f11685l1;
-            if (g49Var != null) {
-                g49Var.mo2207f();
+            ?? r10 = 0;
+            if (this.f14782n != null) {
+                float f10 = this.f14783r + 0.064f;
+                this.f14783r = f10;
+                if (f10 > 1.0f) {
+                    this.f14783r = 1.0f;
+                    this.f14782n = null;
+                }
             }
-            TLRPC.TL_channels_getParticipants tL_channels_getParticipants = new TLRPC.TL_channels_getParticipants();
-            tL_channels_getParticipants.channel = d97.m5116i1(chat);
-            if (chatFull != null && chatFull.participants_count <= 200) {
-                tL_channels_getParticipants.filter = new TLRPC.TL_channelParticipantsRecent();
-            } else if (this.f15027P1) {
-                tL_channels_getParticipants.filter = new TLRPC.TL_channelParticipantsRecent();
-            } else {
-                this.f15022K1 = 2;
-                tL_channels_getParticipants.filter = new TLRPC.TL_channelParticipantsContacts();
-                this.f15027P1 = true;
-                m6355I0();
-            }
-            tL_channels_getParticipants.filter.f50259q = "";
-            tL_channels_getParticipants.offset = 0;
-            tL_channels_getParticipants.limit = zk7.f90696c3;
-            ConnectionsManager.getInstance(this.f40343a).sendRequest(tL_channels_getParticipants, new ur3(this, tL_channels_getParticipants, (byte) 11));
-            return;
-        }
-        this.f15030S1 = false;
-        ArrayList arrayList = this.f15025N1;
-        arrayList.clear();
-        this.f15026O1.clear();
-        zd6 zd6Var2 = this.f15028Q1;
-        zd6Var2.m32273b();
-        this.f15029R1.m32273b();
-        if (chatFull != null) {
-            long j = e7c.m6212h(this.f40343a).f14773n;
-            int size = chatFull.participants.participants.size();
-            for (int i = 0; i < size; i++) {
-                TLRPC.ChatParticipant chatParticipant = chatFull.participants.participants.get(i);
-                long j2 = chatParticipant.user_id;
-                if (j2 != j && ((zd6Var = this.f15032U1) == null || zd6Var.m32279h(j2) < 0)) {
-                    TLRPC.User m5272X1 = d97.m5125s1(this.f40343a).m5272X1(Long.valueOf(chatParticipant.user_id));
-                    if (!r7c.m23401z(m5272X1) && !m5272X1.bot) {
-                        arrayList.add(chatParticipant);
-                        zd6Var2.m32282k(chatParticipant.user_id, chatParticipant);
+            boolean z2 = this.f14784s;
+            float f11 = this.f14785w;
+            if (z2) {
+                if (f11 != 1.0f) {
+                    float f12 = f11 + 0.045714285f;
+                    this.f14785w = f12;
+                    if (f12 > 1.0f) {
+                        this.f14785w = 1.0f;
+                    }
+                    if (this.f14768L) {
+                        invalidate();
                     }
                 }
-            }
-            if (arrayList.isEmpty()) {
-                this.f15035X1 = true;
-                m6354H0();
-            }
-        }
-        m6356J0();
-        g49 g49Var2 = this.f11685l1;
-        if (g49Var2 != null) {
-            g49Var2.mo2207f();
-        }
-    }
-
-    /* renamed from: J0 */
-    public final void m6356J0() {
-        this.f15036Y1 = -1;
-        this.f15038a2 = -1;
-        this.f15039b2 = -1;
-        this.f15040c2 = -1;
-        this.f15041d2 = -1;
-        this.f15042e2 = -1;
-        this.f15043f2 = -1;
-        this.f15037Z1 = -1;
-        boolean z = true;
-        this.f15045h2 = 1;
-        TLRPC.Chat chat = this.f15023L1;
-        if (ha2.m10393t0(chat) || ha2.m10401y(3, chat)) {
-            int i = this.f15045h2;
-            this.f15045h2 = i + 1;
-            this.f15036Y1 = i;
-        }
-        if (!this.f15030S1 || this.f15031T1) {
-            ArrayList arrayList = this.f15026O1;
-            if (arrayList.isEmpty()) {
-                z = false;
-            } else {
-                int i2 = this.f15045h2;
-                int i3 = i2 + 1;
-                this.f15045h2 = i3;
-                this.f15040c2 = i2;
-                this.f15041d2 = i3;
-                int size = arrayList.size() + i3;
-                this.f15045h2 = size;
-                this.f15042e2 = size;
-            }
-            ArrayList arrayList2 = this.f15025N1;
-            if (!arrayList2.isEmpty()) {
-                if (z) {
-                    int i4 = this.f15045h2;
-                    this.f15045h2 = i4 + 1;
-                    this.f15043f2 = i4;
+            } else if (f11 != 0.0f) {
+                float f13 = f11 - 0.045714285f;
+                this.f14785w = f13;
+                if (f13 < 0.0f) {
+                    this.f14785w = 0.0f;
                 }
-                int i5 = this.f15045h2;
-                this.f15038a2 = i5;
-                int size2 = arrayList2.size() + i5;
-                this.f15045h2 = size2;
-                this.f15039b2 = size2;
             }
+            int i4 = this.f14781h.f11567i;
+            int i5 = 3;
+            int i6 = 2;
+            boolean z3 = (i4 == 3 || i4 == 2) ? false : true;
+            float f14 = this.f14764H;
+            if (z3) {
+                if (f14 != 1.0f) {
+                    f14 += 0.045714285f;
+                    this.f14764H = f14;
+                    if (f14 > 1.0f) {
+                        this.f14764H = 1.0f;
+                        f14 = 1.0f;
+                    }
+                }
+            } else if (f14 != 0.0f) {
+                f14 -= 0.045714285f;
+                this.f14764H = f14;
+                if (f14 < 0.0f) {
+                    this.f14764H = 0.0f;
+                    f14 = 0.0f;
+                }
+            }
+            float interpolation2 = (this.f14773Q.getInterpolation(f14) * 0.35f) + 0.65f;
+            float f15 = this.f14778d;
+            mi0 mi0Var = this.f14776b;
+            float f16 = 1.0f;
+            mi0Var.m16658e(f15, 0.8f);
+            float f17 = this.f14778d;
+            float f18 = 0.0f;
+            mi0 mi0Var2 = this.f14777c;
+            mi0Var2.m16658e(f17, 0.8f);
+            int i7 = 0;
+            while (i7 < i5) {
+                Paint paint = this.f14775a;
+                if (i7 == 0) {
+                    da5 da5Var = this.f14782n;
+                    if (da5Var == null) {
+                        i = i6;
+                        f2 = f16;
+                        i2 = i3;
+                    } else {
+                        if (this.f14785w != f16) {
+                            f = f16 - this.f14783r;
+                            da5Var.m4691a(this.f14778d);
+                            da5 da5Var2 = this.f14782n;
+                            if (da5Var2.f11567i == i6) {
+                                paint.setShader(r10);
+                                paint.setColor(w7e.m30898v0(r10, w7e.f81180Kh, false));
+                            } else {
+                                paint.setShader(da5Var2.f11565g);
+                            }
+                            mi0Var.f43977b = AbstractC0361gm.m8796M(40.0f);
+                            mi0Var.f43976a = AbstractC0361gm.m8796M(32.0f);
+                            mi0Var2.f43977b = AbstractC0361gm.m8796M(38.0f);
+                            mi0Var2.f43976a = AbstractC0361gm.m8796M(33.0f);
+                            float f19 = this.f14785w;
+                            float f20 = 76.0f * f;
+                            if (i7 != i6) {
+                                paint.setAlpha((int) ((f16 - f19) * f20));
+                            } else {
+                                paint.setAlpha((int) (f19 * f20));
+                            }
+                            if (this.f14764H != 0.0f) {
+                                f3 = 32.0f;
+                                f2 = f16;
+                                float min = Math.min((f2 - this.f14772P) * pp2.m23203i(this.f14778d, 0.3f, f2, interpolation), 1.3f) * interpolation2;
+                                canvas.save();
+                                canvas.scale(min, min, measuredWidth, measuredHeight);
+                                mi0Var.m16654a(measuredWidth, measuredHeight, canvas, paint);
+                                canvas.restore();
+                                float min2 = Math.min((f2 - this.f14772P) * pp2.m23203i(this.f14778d, 0.26f, f2, interpolation), 1.3f) * interpolation2;
+                                canvas.save();
+                                canvas.scale(min2, min2, measuredWidth, measuredHeight);
+                                mi0Var2.m16654a(measuredWidth, measuredHeight, canvas, paint);
+                                canvas.restore();
+                            } else {
+                                f3 = 32.0f;
+                                f2 = f16;
+                            }
+                            i = 2;
+                            if (i7 == 2) {
+                                paint.setAlpha((int) (this.f14785w * 255.0f));
+                                i2 = 1;
+                            } else {
+                                i2 = 1;
+                                if (i7 == 1) {
+                                    paint.setAlpha((int) (f * 255.0f));
+                                } else {
+                                    paint.setAlpha(xm7.f86684d4);
+                                }
+                            }
+                            canvas.save();
+                            canvas.scale(f5, f5, measuredWidth, measuredHeight);
+                            canvas.drawCircle(measuredWidth, measuredHeight, AbstractC0361gm.m8796M(f3), paint);
+                            canvas.restore();
+                        }
+                        i = i6;
+                        f2 = f16;
+                        i2 = 1;
+                    }
+                } else if (i7 == i3) {
+                    da5 da5Var3 = this.f14781h;
+                    if (da5Var3 == null) {
+                        return;
+                    }
+                    if (this.f14785w != f16) {
+                        float f21 = this.f14782n != null ? this.f14783r : f16;
+                        da5Var3.m4691a(this.f14778d);
+                        da5 da5Var4 = this.f14781h;
+                        if (da5Var4.f11567i == i6) {
+                            paint.setShader(r10);
+                            paint.setColor(w7e.m30898v0(r10, w7e.f81180Kh, false));
+                        } else {
+                            paint.setShader(da5Var4.f11565g);
+                        }
+                        f = f21;
+                        mi0Var.f43977b = AbstractC0361gm.m8796M(40.0f);
+                        mi0Var.f43976a = AbstractC0361gm.m8796M(32.0f);
+                        mi0Var2.f43977b = AbstractC0361gm.m8796M(38.0f);
+                        mi0Var2.f43976a = AbstractC0361gm.m8796M(33.0f);
+                        float f192 = this.f14785w;
+                        float f202 = 76.0f * f;
+                        if (i7 != i6) {
+                        }
+                        if (this.f14764H != 0.0f) {
+                        }
+                        i = 2;
+                        if (i7 == 2) {
+                        }
+                        canvas.save();
+                        canvas.scale(f5, f5, measuredWidth, measuredHeight);
+                        canvas.drawCircle(measuredWidth, measuredHeight, AbstractC0361gm.m8796M(f3), paint);
+                        canvas.restore();
+                    }
+                    i = i6;
+                    f2 = f16;
+                    i2 = 1;
+                } else {
+                    if (this.f14785w != f18) {
+                        paint.setColor(-65536);
+                        Matrix matrix = this.f14787y;
+                        matrix.reset();
+                        matrix.postTranslate((f16 - this.f14785w) * (-AbstractC0361gm.m8796M(250.0f)), f18);
+                        matrix.postRotate(this.f14774R, measuredWidth, measuredHeight);
+                        LinearGradient linearGradient = this.f14786x;
+                        linearGradient.setLocalMatrix(matrix);
+                        paint.setShader(linearGradient);
+                        f = f16;
+                        mi0Var.f43977b = AbstractC0361gm.m8796M(40.0f);
+                        mi0Var.f43976a = AbstractC0361gm.m8796M(32.0f);
+                        mi0Var2.f43977b = AbstractC0361gm.m8796M(38.0f);
+                        mi0Var2.f43976a = AbstractC0361gm.m8796M(33.0f);
+                        float f1922 = this.f14785w;
+                        float f2022 = 76.0f * f;
+                        if (i7 != i6) {
+                        }
+                        if (this.f14764H != 0.0f) {
+                        }
+                        i = 2;
+                        if (i7 == 2) {
+                        }
+                        canvas.save();
+                        canvas.scale(f5, f5, measuredWidth, measuredHeight);
+                        canvas.drawCircle(measuredWidth, measuredHeight, AbstractC0361gm.m8796M(f3), paint);
+                        canvas.restore();
+                    }
+                    i = i6;
+                    f2 = f16;
+                    i2 = 1;
+                }
+                i7++;
+                f16 = f2;
+                i3 = i2;
+                r10 = 0;
+                i5 = 3;
+                f18 = 0.0f;
+                i6 = i;
+            }
+            if (this.f14768L || this.f14764H <= 0.0f) {
+                return;
+            }
+            invalidate();
         }
-        if (this.f15030S1) {
-            int i6 = this.f15045h2;
-            this.f15045h2 = i6 + 1;
-            this.f15044g2 = i6;
-        }
-        int i7 = this.f15045h2;
-        this.f15045h2 = i7 + 1;
-        this.f15037Z1 = i7;
     }
 
-    @Override // p000.d8c
-    /* renamed from: z0 */
-    public final void mo5083z0(MotionEvent motionEvent, C1009l7 c1009l7) {
-        w55 w55Var = this.f15034W1.f4364a;
-        if (w55Var.f79586m2) {
-            return;
+    @Override // android.view.View
+    public final void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo accessibilityNodeInfo) {
+        super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
+        aa5 aa5Var = aa5.f997i0;
+        if (aa5Var != null) {
+            accessibilityNodeInfo.addAction(new AccessibilityNodeInfo.AccessibilityAction(16, x96.m31732M0(aa5Var.f1038y ? 2131754897 : 2131754811, null)));
         }
-        if (motionEvent.getX() <= c1009l7.getLeft() || motionEvent.getX() >= c1009l7.getRight() || motionEvent.getY() <= c1009l7.getTop() || motionEvent.getY() >= c1009l7.getBottom()) {
-            w55Var.m29313f1(w55Var.f79621u3, null, c1009l7, false);
-        } else {
-            w55Var.m29313f1(w55Var.f79621u3, null, c1009l7, true);
+    }
+
+    @Override // org.telegram.messenger.voip.VoIPService.StateListener
+    public final void onStateChanged(int i) {
+        m5879a();
+    }
+
+    public void setPinnedProgress(float f) {
+        this.f14772P = f;
+    }
+
+    public void setPressedState(boolean z) {
+        this.f14770N = z;
+    }
+
+    public void setRemoveAngle(double d) {
+        this.f14774R = (float) d;
+    }
+
+    public void setState(int i) {
+        da5 da5Var = this.f14781h;
+        if (da5Var == null || da5Var.f11567i != i) {
+            this.f14782n = da5Var;
+            da5 da5Var2 = this.f14769M[i];
+            this.f14781h = da5Var2;
+            float f = 0.0f;
+            if (da5Var != null) {
+                this.f14783r = 0.0f;
+            } else {
+                this.f14783r = 1.0f;
+                int i2 = da5Var2.f11567i;
+                if (i2 != 3 && i2 != 2) {
+                    f = 1.0f;
+                }
+                this.f14764H = f;
+            }
+            VoIPService sharedInstance = VoIPService.getSharedInstance();
+            String m31732M0 = (sharedInstance == null || !ia2.m11622W(sharedInstance.getChat())) ? x96.m31732M0(2131742684, null) : x96.m31732M0(2131742825, null);
+            if (i == 0) {
+                StringBuilder m11232m = AbstractC0409hx.m11232m(m31732M0, ", ");
+                m11232m.append(x96.m31732M0(2131742611, null));
+                m31732M0 = m11232m.toString();
+            } else if (i == 2) {
+                StringBuilder m11232m2 = AbstractC0409hx.m11232m(m31732M0, ", ");
+                m11232m2.append(x96.m31732M0(2131751732, null));
+                m31732M0 = m11232m2.toString();
+            } else if (i == 3) {
+                StringBuilder m11232m3 = AbstractC0409hx.m11232m(m31732M0, ", ");
+                m11232m3.append(x96.m31732M0(2131742670, null));
+                m31732M0 = m11232m3.toString();
+            }
+            setContentDescription(m31732M0);
+            invalidate();
         }
+    }
+
+    @Override // org.telegram.messenger.voip.VoIPService.StateListener
+    public final void onCameraFirstFrameAvailable() {
+    }
+
+    @Override // org.telegram.messenger.voip.VoIPService.StateListener
+    public final void onCameraSwitch(boolean z) {
+    }
+
+    @Override // org.telegram.messenger.voip.VoIPService.StateListener
+    public final void onScreenOnChange(boolean z) {
+    }
+
+    @Override // org.telegram.messenger.voip.VoIPService.StateListener
+    public final void onSignalBarsCountChanged(int i) {
+    }
+
+    @Override // org.telegram.messenger.voip.VoIPService.StateListener
+    public final void onVideoAvailableChange(boolean z) {
+    }
+
+    @Override // org.telegram.messenger.voip.VoIPService.StateListener
+    public final void onMediaStateUpdated(int i, int i2) {
     }
 }

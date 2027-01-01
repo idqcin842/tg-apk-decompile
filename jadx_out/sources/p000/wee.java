@@ -1,33 +1,15 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class wee {
-
-    /* renamed from: a */
-    public static final Class f80394a;
-
-    /* renamed from: b */
-    public static final boolean f80395b;
-
-    static {
-        Class<?> cls;
-        Class<?> cls2 = null;
-        try {
-            cls = Class.forName("libcore.io.Memory");
-        } catch (Throwable unused) {
-            cls = null;
-        }
-        f80394a = cls;
-        try {
-            cls2 = Class.forName("org.robolectric.Robolectric");
-        } catch (Throwable unused2) {
-        }
-        f80395b = cls2 != null;
+public enum wee extends mge {
+    public wee() {
+        super("ScriptDataDoubleEscapeEnd", 32);
     }
 
-    /* renamed from: a */
-    public static boolean m29496a() {
-        return (f80394a == null || f80395b) ? false : true;
+    @Override // p000.mge
+    /* renamed from: c */
+    public final void mo649c(wde wdeVar, qh1 qh1Var) {
+        mge.m16629a(wdeVar, qh1Var, mge.f43849O, mge.f43856V);
     }
 }

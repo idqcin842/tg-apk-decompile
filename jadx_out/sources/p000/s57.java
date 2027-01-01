@@ -1,84 +1,49 @@
 package p000;
 
-import android.util.SparseArray;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final /* synthetic */ class s57 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f65448a;
+    public final /* synthetic */ byte f68311a;
 
     /* renamed from: b */
-    public final /* synthetic */ d97 f65449b;
+    public final /* synthetic */ ra7 f68312b;
 
     /* renamed from: c */
-    public final /* synthetic */ SparseArray f65450c;
+    public final /* synthetic */ kjb f68313c;
 
-    public /* synthetic */ s57(d97 d97Var, SparseArray sparseArray, byte b) {
-        this.f65448a = b;
-        this.f65449b = d97Var;
-        this.f65450c = sparseArray;
+    public /* synthetic */ s57(ra7 ra7Var, kjb kjbVar, byte b) {
+        this.f68311a = b;
+        this.f68312b = ra7Var;
+        this.f68313c = kjbVar;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        byte b = this.f65448a;
-        SparseArray sparseArray = this.f65450c;
-        d97 d97Var = this.f65449b;
-        char c = 2;
+        byte b = this.f68311a;
+        kjb kjbVar = this.f68313c;
+        ra7 ra7Var = this.f68312b;
         switch (b) {
             case 0:
-                int i = 0;
-                while (i < sparseArray.size()) {
-                    int keyAt = sparseArray.keyAt(i);
-                    long[] jArr = (long[]) sparseArray.valueAt(i);
-                    d97Var.getSendMessagesHelper().m10192c0((int) jArr[1]);
-                    zk7 notificationCenter = d97Var.getNotificationCenter();
-                    Integer valueOf = Integer.valueOf((int) jArr[1]);
-                    Integer valueOf2 = Integer.valueOf(keyAt);
-                    Long valueOf3 = Long.valueOf(jArr[0]);
-                    Boolean bool = Boolean.FALSE;
-                    char c2 = c;
-                    Object[] objArr = new Object[7];
-                    objArr[0] = valueOf;
-                    objArr[1] = valueOf2;
-                    objArr[c2] = null;
-                    objArr[3] = valueOf3;
-                    objArr[4] = 0L;
-                    objArr[5] = -1;
-                    objArr[6] = bool;
-                    notificationCenter.m32473k(21, objArr);
-                    zk7 notificationCenter2 = d97Var.getNotificationCenter();
-                    Integer valueOf4 = Integer.valueOf((int) jArr[1]);
-                    Integer valueOf5 = Integer.valueOf(keyAt);
-                    Long valueOf6 = Long.valueOf(jArr[0]);
-                    Object[] objArr2 = new Object[7];
-                    objArr2[0] = valueOf4;
-                    objArr2[1] = valueOf5;
-                    objArr2[c2] = null;
-                    objArr2[3] = valueOf6;
-                    objArr2[4] = 0L;
-                    objArr2[5] = -1;
-                    objArr2[6] = bool;
-                    notificationCenter2.m32473k(22, objArr2);
-                    i++;
-                    c = c2;
-                }
+                ra7Var.m25742g(kjbVar);
+                break;
+            case 1:
+                ra7Var.getNotificationCenter().m32101k(93, kjbVar);
+                break;
+            case 2:
+                ra7Var.m25567E(kjbVar.f37727id, true);
+                break;
+            case 3:
+                ra7Var.getNotificationCenter().m32101k(93, kjbVar);
+                break;
+            case 4:
+                ra7Var.getNotificationCenter().m32101k(xm7.f86483A5, Long.valueOf(kjbVar.f37727id), Boolean.valueOf(kjbVar.forum), Boolean.valueOf(kjbVar.forum_tabs), Boolean.valueOf(kjbVar.forum_sidebar));
                 break;
             default:
-                for (int i2 = 0; i2 < sparseArray.size(); i2++) {
-                    int keyAt2 = sparseArray.keyAt(i2);
-                    long[] jArr2 = (long[]) sparseArray.valueAt(i2);
-                    d97Var.getSendMessagesHelper().m10192c0((int) jArr2[1]);
-                    zk7 notificationCenter3 = d97Var.getNotificationCenter();
-                    Integer valueOf7 = Integer.valueOf((int) jArr2[1]);
-                    Integer valueOf8 = Integer.valueOf(keyAt2);
-                    Long valueOf9 = Long.valueOf(jArr2[0]);
-                    Boolean bool2 = Boolean.FALSE;
-                    notificationCenter3.m32473k(21, valueOf7, valueOf8, null, valueOf9, 0L, -1, bool2);
-                    d97Var.getNotificationCenter().m32473k(22, Integer.valueOf((int) jArr2[1]), Integer.valueOf(keyAt2), null, Long.valueOf(jArr2[0]), 0L, -1, bool2);
-                }
+                ra7Var.m25801p5(null);
+                ra7Var.getNotificationCenter().m32101k(xm7.f86679c6, Long.valueOf(kjbVar.f37727id), Boolean.valueOf(kjbVar.collapsed_in_dialogs));
+                ra7Var.getNotificationCenter().m32101k(3, new Object[0]);
                 break;
         }
     }

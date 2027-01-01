@@ -1,42 +1,46 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class pra {
+import android.text.Spanned;
+import android.text.style.ClickableSpan;
+import android.view.View;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class pra implements View.OnClickListener {
 
     /* renamed from: a */
-    public t87 f57793a;
+    public final /* synthetic */ byte f60920a;
 
     /* renamed from: b */
-    public ckb f57794b;
+    public final /* synthetic */ tra f60921b;
 
-    /* renamed from: c */
-    public int f57795c;
+    public /* synthetic */ pra(tra traVar, byte b) {
+        this.f60920a = b;
+        this.f60921b = traVar;
+    }
 
-    /* renamed from: d */
-    public int f57796d;
-
-    /* renamed from: e */
-    public float f57797e;
-
-    /* renamed from: a */
-    public final void m22053a(t87 t87Var) {
-        this.f57793a = t87Var;
-        if (t87Var == null) {
-            this.f57795c = gkb.m9653w0(gkb.f23065A8, this.f57794b);
-            this.f57796d = gkb.m9653w0(gkb.f24102s8, this.f57794b);
-            this.f57795c = fk2.m7629f(this.f57797e, this.f57795c, 603979776);
-            this.f57796d = fk2.m7629f(this.f57797e, this.f57796d, -1);
-            return;
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        View.OnClickListener onClickListener;
+        byte b = this.f60920a;
+        tra traVar = this.f60921b;
+        switch (b) {
+            case 0:
+                CharSequence text = traVar.f73090w.getText();
+                if (text instanceof Spanned) {
+                    ClickableSpan[] clickableSpanArr = (ClickableSpan[]) ((Spanned) text).getSpans(0, text.length(), ClickableSpan.class);
+                    if (clickableSpanArr.length > 0) {
+                        clickableSpanArr[0].onClick(view);
+                        break;
+                    }
+                }
+                break;
+            default:
+                if (traVar.f73054T.getVisibility() == 0 && (onClickListener = traVar.f73067e0) != null) {
+                    onClickListener.onClick(view);
+                    break;
+                }
+                break;
         }
-        int m25586c = t87Var.m25586c(gkb.f23248I.m7660o());
-        int m25587d = t87Var.m25587d(gkb.f23248I.m7660o());
-        ckb ckbVar = this.f57794b;
-        int m7629f = fk2.m7629f(0.75f, m25587d, m25586c);
-        int m9653w0 = AbstractC1097nl.m16590B(m7629f) > 0.721f ? gkb.m9653w0(gkb.f24172v6, ckbVar) : gkb.m9586a(0.08f, -0.08f, m7629f);
-        this.f57795c = m9653w0;
-        this.f57796d = AbstractC1097nl.m16590B(m9653w0) > 0.721f ? -16777216 : -1;
-        this.f57795c = fk2.m7629f(this.f57797e, this.f57795c, 603979776);
-        this.f57796d = fk2.m7629f(this.f57797e, this.f57796d, -1);
     }
 }

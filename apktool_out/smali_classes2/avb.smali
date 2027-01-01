@@ -1,28 +1,24 @@
 .class public final Lavb;
-.super Lz49;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lyub;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public a:I
-
-.field public b:I
-
-.field public final synthetic c:Lwvb;
+.field public final synthetic b:B
 
 
 # direct methods
-.method public constructor <init>(Lwvb;)V
+.method public synthetic constructor <init>(B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p1, p0, Lavb;->b:B
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lavb;->c:Lwvb;
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
+    .line 4
     .line 5
     .line 6
     return-void
@@ -30,176 +26,154 @@
 
 
 # virtual methods
-.method public final b(Landroidx/recyclerview/widget/RecyclerView;II)V
-    .locals 4
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    iget-object p2, p0, Lavb;->c:Lwvb;
+    iget-byte p0, p0, Lavb;->b:B
 
     .line 2
     .line 3
-    iget-object p3, p2, Lwvb;->G:Lzub;
+    packed-switch p0, :pswitch_data_0
 
     .line 4
     .line 5
-    invoke-virtual {p3}, Lc16;->K0()I
-
     .line 6
+    const-string p0, "inputPrivacyValueDisallowContacts"
+
     .line 7
     .line 8
-    move-result p3
+    return-object p0
 
     .line 9
-    const/4 v0, -0x1
+    :pswitch_0
+    const-string p0, "inputPrivacyValueDisallowBots"
 
     .line 10
-    if-eq p3, v0, :cond_8
-
     .line 11
+    return-object p0
+
     .line 12
-    invoke-virtual {p1, p3}, Landroidx/recyclerview/widget/RecyclerView;->L(I)Lj59;
+    :pswitch_1
+    const-string p0, "inputPrivacyValueDisallowAll"
 
     .line 13
     .line 14
+    return-object p0
+
     .line 15
-    move-result-object p1
+    :pswitch_2
+    const-string p0, "inputPrivacyValueAllowPremium"
 
     .line 16
-    const/4 v0, 0x0
-
     .line 17
-    if-eqz p1, :cond_0
+    return-object p0
 
     .line 18
+    :pswitch_3
+    const-string p0, "inputPrivacyValueAllowBots"
+
     .line 19
-    iget-object p1, p1, Lj59;->a:Landroid/view/View;
+    .line 20
+    return-object p0
+
+    .line 21
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 0
+
+    .line 1
+    iget-byte p0, p0, Lavb;->b:B
+
+    .line 2
+    .line 3
+    packed-switch p0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    const p0, 0xba52007
+
+    .line 7
+    .line 8
+    .line 9
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
+
+    .line 13
+    :pswitch_0
+    const p0, -0x3b1a86eb
+
+    .line 14
+    .line 15
+    .line 16
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 17
+    .line 18
+    .line 19
+    return-void
 
     .line 20
-    .line 21
-    invoke-virtual {p1}, Landroid/view/View;->getTop()I
+    :pswitch_1
+    const p0, -0x29949937
 
+    .line 21
     .line 22
     .line 23
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
     .line 24
-    move-result p1
-
     .line 25
-    goto :goto_0
-
     .line 26
-    :cond_0
-    move p1, v0
+    return-void
 
     .line 27
-    :goto_0
-    iget v1, p0, Lavb;->a:I
+    :pswitch_2
+    const p0, 0x77cdc9f1
 
     .line 28
     .line 29
-    const/4 v2, 0x1
-
     .line 30
-    if-ne v1, p3, :cond_2
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
     .line 31
     .line 32
-    iget v1, p0, Lavb;->b:I
-
     .line 33
+    return-void
+
     .line 34
-    sub-int v3, v1, p1
+    :pswitch_3
+    const p0, 0x5a4fcce5
 
     .line 35
     .line 36
-    if-ge p1, v1, :cond_1
-
     .line 37
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
     .line 38
-    move v1, v2
-
     .line 39
-    goto :goto_1
-
     .line 40
-    :cond_1
-    move v1, v0
+    return-void
 
     .line 41
-    :goto_1
-    invoke-static {v3}, Ljava/lang/Math;->abs(I)I
-
-    .line 42
-    .line 43
-    .line 44
-    move-result v3
-
-    .line 45
-    if-gt v3, v2, :cond_4
-
-    .line 46
-    .line 47
-    move v3, v0
-
-    .line 48
-    goto :goto_3
-
-    .line 49
-    :cond_2
-    if-le p3, v1, :cond_3
-
-    .line 50
-    .line 51
-    move v1, v2
-
-    .line 52
-    goto :goto_2
-
-    .line 53
-    :cond_3
-    move v1, v0
-
-    .line 54
-    :cond_4
-    :goto_2
-    move v3, v2
-
-    .line 55
-    :goto_3
-    if-eqz v3, :cond_7
-
-    .line 56
-    .line 57
-    if-nez v1, :cond_5
-
-    .line 58
-    .line 59
-    iget-boolean v1, p2, Lwvb;->L:Z
-
-    .line 60
-    .line 61
-    if-nez v1, :cond_6
-
-    .line 62
-    .line 63
-    :cond_5
-    move v0, v2
-
-    .line 64
-    :cond_6
-    invoke-virtual {p2, v0, v2}, Lwvb;->H0(ZZ)V
-
-    .line 65
-    .line 66
-    .line 67
-    :cond_7
-    iput p3, p0, Lavb;->a:I
-
-    .line 68
-    .line 69
-    iput p1, p0, Lavb;->b:I
-
-    .line 70
-    .line 71
-    :cond_8
-    return-void
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

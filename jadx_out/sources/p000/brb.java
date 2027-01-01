@@ -1,21 +1,31 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public enum brb extends vsb {
-    public brb() {
-        super("CharacterReferenceInData", 1);
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public class brb extends yqb {
+    public int msg_id;
+    public gub peer;
+
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputChannelFromMessage";
     }
 
-    @Override // p000.vsb
-    /* renamed from: c */
-    public final void mo1735c(fqb fqbVar, fh1 fh1Var) {
-        int[] m7769c = fqbVar.m7769c(null, false);
-        if (m7769c == null) {
-            fqbVar.m7772f('&');
-        } else {
-            fqbVar.m7774h(new String(m7769c, 0, m7769c.length));
-        }
-        fqbVar.f19374c = vsb.f77719a;
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.peer = gub.m9282a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.msg_id = inputSerializedData.readInt32(z);
+        this.channel_id = inputSerializedData.readInt64(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1536380829);
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.msg_id);
+        outputSerializedData.writeInt64(this.channel_id);
     }
 }

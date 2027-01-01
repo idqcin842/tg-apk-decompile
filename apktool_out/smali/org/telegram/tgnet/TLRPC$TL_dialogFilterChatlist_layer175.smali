@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_dialogFilterChatlist_layer175;
-.super Lorg/telegram/tgnet/TLRPC$TL_dialogFilterChatlist;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ltmb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -23,7 +23,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_dialogFilterChatlist;-><init>()V
+    invoke-direct {p0}, Lqmb;-><init>()V
 
     .line 2
     .line 3
@@ -45,7 +45,7 @@
     move-result v0
 
     .line 5
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$DialogFilter;->flags:I
+    iput v0, p0, Lqmb;->flags:I
 
     .line 6
     .line 7
@@ -61,7 +61,7 @@
     move-result v0
 
     .line 13
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$DialogFilter;->has_my_invites:Z
+    iput-boolean v0, p0, Lqmb;->has_my_invites:Z
 
     .line 14
     .line 15
@@ -73,7 +73,7 @@
     move-result v0
 
     .line 19
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$DialogFilter;->id:I
+    iput v0, p0, Lqmb;->id:I
 
     .line 20
     .line 21
@@ -86,7 +86,7 @@
     .line 24
     .line 25
     .line 26
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$DialogFilter;->title:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
+    iput-object v0, p0, Lqmb;->title:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
 
     .line 27
     .line 28
@@ -102,7 +102,7 @@
 
     .line 33
     .line 34
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$DialogFilter;->flags:I
+    iget v0, p0, Lqmb;->flags:I
 
     .line 35
     .line 36
@@ -130,56 +130,57 @@
     move-result-object v0
 
     .line 48
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$DialogFilter;->emoticon:Ljava/lang/String;
+    iput-object v0, p0, Ltmb;->emoticon:Ljava/lang/String;
 
     .line 49
     .line 50
     :cond_0
-    new-instance v0, Lodb;
+    new-instance v0, Lwod;
 
     .line 51
     .line 52
-    const/4 v1, 0x1
+    const/16 v1, 0x14
 
     .line 53
-    invoke-direct {v0, v1}, Lodb;-><init>(B)V
-
     .line 54
+    invoke-direct {v0, v1}, Lwod;-><init>(B)V
+
     .line 55
     .line 56
+    .line 57
     invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
 
-    .line 57
     .line 58
     .line 59
+    .line 60
     move-result-object v0
 
-    .line 60
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$DialogFilter;->pinned_peers:Ljava/util/ArrayList;
-
     .line 61
+    iput-object v0, p0, Lqmb;->pinned_peers:Ljava/util/ArrayList;
+
     .line 62
-    new-instance v0, Lodb;
-
     .line 63
-    .line 64
-    invoke-direct {v0, v1}, Lodb;-><init>(B)V
+    new-instance v0, Lwod;
 
+    .line 64
     .line 65
+    invoke-direct {v0, v1}, Lwod;-><init>(B)V
+
     .line 66
     .line 67
+    .line 68
     invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
 
-    .line 68
     .line 69
     .line 70
+    .line 71
     move-result-object p1
 
-    .line 71
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$DialogFilter;->include_peers:Ljava/util/ArrayList;
-
     .line 72
+    iput-object p1, p0, Lqmb;->include_peers:Ljava/util/ArrayList;
+
     .line 73
+    .line 74
     return-void
 .end method
 
@@ -197,7 +198,7 @@
     .line 5
     .line 6
     .line 7
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$DialogFilter;->flags:I
+    iget v0, p0, Lqmb;->flags:I
 
     .line 8
     .line 9
@@ -205,7 +206,7 @@
 
     .line 10
     .line 11
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$DialogFilter;->has_my_invites:Z
+    iget-boolean v2, p0, Lqmb;->has_my_invites:Z
 
     .line 12
     .line 13
@@ -217,7 +218,7 @@
     move-result v0
 
     .line 17
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$DialogFilter;->flags:I
+    iput v0, p0, Lqmb;->flags:I
 
     .line 18
     .line 19
@@ -226,7 +227,7 @@
     .line 20
     .line 21
     .line 22
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$DialogFilter;->id:I
+    iget v0, p0, Lqmb;->id:I
 
     .line 23
     .line 24
@@ -235,7 +236,7 @@
     .line 25
     .line 26
     .line 27
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$DialogFilter;->title:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
+    iget-object v0, p0, Lqmb;->title:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
 
     .line 28
     .line 29
@@ -261,7 +262,7 @@
     .line 37
     .line 38
     .line 39
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$DialogFilter;->flags:I
+    iget v0, p0, Lqmb;->flags:I
 
     .line 40
     .line 41
@@ -281,7 +282,7 @@
 
     .line 48
     .line 49
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$DialogFilter;->emoticon:Ljava/lang/String;
+    iget-object v0, p0, Ltmb;->emoticon:Ljava/lang/String;
 
     .line 50
     .line 51
@@ -291,7 +292,7 @@
     .line 53
     .line 54
     :cond_1
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$DialogFilter;->pinned_peers:Ljava/util/ArrayList;
+    iget-object v0, p0, Lqmb;->pinned_peers:Ljava/util/ArrayList;
 
     .line 55
     .line 56
@@ -300,7 +301,7 @@
     .line 57
     .line 58
     .line 59
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$DialogFilter;->include_peers:Ljava/util/ArrayList;
+    iget-object p0, p0, Lqmb;->include_peers:Ljava/util/ArrayList;
 
     .line 60
     .line 61

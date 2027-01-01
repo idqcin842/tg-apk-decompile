@@ -1,48 +1,92 @@
 package p000;
 
-import org.telegram.p006ui.Wallet.WalletEngine2;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class roc implements Runnable {
-
-    /* renamed from: a */
-    public final /* synthetic */ byte f64127a = 0;
-
-    /* renamed from: b */
-    public final /* synthetic */ WalletEngine2 f64128b;
-
-    /* renamed from: c */
-    public final /* synthetic */ v8c f64129c;
-
-    /* renamed from: d */
-    public final /* synthetic */ String f64130d;
-
-    public /* synthetic */ roc(WalletEngine2 walletEngine2, v8c v8cVar, String str) {
-        this.f64128b = walletEngine2;
-        this.f64129c = v8cVar;
-        this.f64130d = str;
-    }
-
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f64127a;
-        String str = this.f64130d;
-        v8c v8cVar = this.f64129c;
-        WalletEngine2 walletEngine2 = this.f64128b;
-        switch (b) {
-            case 0:
-                walletEngine2.lambda$getTransactionByHash$42(str, v8cVar);
-                break;
-            default:
-                walletEngine2.lambda$previewSignMessage$10(v8cVar, str);
-                break;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class roc extends koc {
+    @Override // p000.koc, org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.blocked = TLObject.hasFlag(readInt32, 1);
+        this.phone_calls_available = TLObject.hasFlag(this.flags, 16);
+        this.phone_calls_private = TLObject.hasFlag(this.flags, 32);
+        this.can_pin_message = TLObject.hasFlag(this.flags, 128);
+        this.has_scheduled = TLObject.hasFlag(this.flags, TLObject.FLAG_12);
+        this.video_calls_available = TLObject.hasFlag(this.flags, TLObject.FLAG_13);
+        this.voice_messages_forbidden = TLObject.hasFlag(this.flags, TLObject.FLAG_20);
+        this.translations_disabled = TLObject.hasFlag(this.flags, TLObject.FLAG_23);
+        this.stories_pinned_available = TLObject.hasFlag(this.flags, 67108864);
+        this.blocked_my_stories_from = TLObject.hasFlag(this.flags, TLObject.FLAG_27);
+        this.wallpaper_overridden = TLObject.hasFlag(this.flags, TLObject.FLAG_28);
+        this.contact_require_premium = TLObject.hasFlag(this.flags, TLObject.FLAG_29);
+        this.read_dates_private = TLObject.hasFlag(this.flags, TLObject.FLAG_30);
+        this.flags2 = inputSerializedData.readInt32(z) & (-536862705);
+        this.f34859id = inputSerializedData.readInt64(z);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.about = inputSerializedData.readString(z);
         }
-    }
-
-    public /* synthetic */ roc(WalletEngine2 walletEngine2, String str, v8c v8cVar) {
-        this.f64128b = walletEngine2;
-        this.f64130d = str;
-        this.f64129c = v8cVar;
+        this.settings = c7c.m3215a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_21)) {
+            this.personal_photo = TLRPC.Photo.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.profile_photo = TLRPC.Photo.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_22)) {
+            this.fallback_photo = TLRPC.Photo.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        this.notify_settings = z6c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.bot_info = ffb.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 64)) {
+            this.pinned_msg_id = inputSerializedData.readInt32(z);
+        }
+        this.common_chats_count = inputSerializedData.readInt32(z);
+        if (TLObject.hasFlag(this.flags, 2048)) {
+            this.folder_id = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_14)) {
+            this.ttl_period = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 32768)) {
+            this.theme = vkh.m30168a(inputSerializedData.readString(z));
+        }
+        if (TLObject.hasFlag(this.flags, 65536)) {
+            this.private_forward_name = inputSerializedData.readString(z);
+        }
+        if (TLObject.hasFlag(this.flags, 131072)) {
+            this.bot_group_admin_rights = TLRPC.TL_chatAdminRights.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 262144)) {
+            this.bot_broadcast_admin_rights = TLRPC.TL_chatAdminRights.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_19)) {
+            Vector.deserialize(inputSerializedData, new r1e((byte) 11), z);
+            this.flags &= -524289;
+        }
+        if (TLObject.hasFlag(this.flags, 16777216)) {
+            this.wallpaper = kqc.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 33554432)) {
+            this.stories = f7c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags2, 1)) {
+            this.business_work_hours = tgb.m27838a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags2, 2)) {
+            this.business_location = qgb.m24795a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags2, 4)) {
+            this.business_greeting_message = ogb.m18606a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags2, 8)) {
+            this.business_away_message = hgb.m10645a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
     }
 }

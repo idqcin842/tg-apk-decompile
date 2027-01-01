@@ -1,24 +1,59 @@
 package p000;
 
-import android.app.Activity;
-import org.telegram.p006ui.ActionBar.C1223a;
+import android.content.Intent;
+import java.util.ArrayList;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.tgnet.p005tl.TL_stories;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class b58 extends C1223a {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class b58 implements j02 {
 
-    /* renamed from: I1 */
-    public final /* synthetic */ h58 f4573I1;
+    /* renamed from: a */
+    public final /* synthetic */ d68 f4193a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public b58(h58 h58Var, Activity activity) {
-        super(activity, null);
-        this.f4573I1 = h58Var;
+    public b58(d68 d68Var) {
+        this.f4193a = d68Var;
     }
 
-    @Override // android.view.View
-    public final void setAlpha(float f) {
-        super.setAlpha(f);
-        this.f4573I1.f40346b.invalidate();
+    @Override // p000.j02
+    /* renamed from: F */
+    public final void mo1951F() {
+        try {
+            Intent intent = new Intent("android.intent.action.GET_CONTENT");
+            intent.putExtra("android.intent.extra.ALLOW_MULTIPLE", true);
+            intent.setType("*/*");
+            AbstractC1224e abstractC1224e = this.f4193a.f11203n0.f36670f;
+            if (abstractC1224e.getParentActivity() == null) {
+                return;
+            }
+            abstractC1224e.getParentActivity().startActivityForResult(intent, 21);
+        } catch (Exception e) {
+            u94.m28732g(e);
+        }
+    }
+
+    @Override // p000.j02
+    /* renamed from: m */
+    public final void mo1953m(ArrayList arrayList, String str, ArrayList arrayList2, ArrayList arrayList3, boolean z, int i, long j, boolean z2, long j2) {
+        C0381h5 accountInstance;
+        d68 d68Var = this.f4193a;
+        TL_stories.StoryItem storyItem = d68Var.f11224s1.f7612a;
+        if (storyItem == null || (storyItem instanceof TL_stories.TL_storyItemSkipped)) {
+            return;
+        }
+        accountInstance = d68Var.getAccountInstance();
+        h6a.m10117U(i, d68Var.f11172f1, 0L, j2, 0L, accountInstance, null, null, null, null, null, null, null, null, str, null, arrayList, arrayList, null, null, null, null, storyItem, z, false);
+        d68Var.m4578U(j2 <= 0);
+    }
+
+    @Override // p000.j02
+    /* renamed from: Z */
+    public final void mo1952Z() {
+    }
+
+    @Override // p000.j02
+    /* renamed from: o */
+    public final void mo1954o(ArrayList arrayList, boolean z, int i, long j) {
     }
 }

@@ -1,20 +1,42 @@
 package p000;
 
-import android.view.MotionEvent;
+import android.animation.AnimatorSet;
+import android.animation.ValueAnimator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public interface rq4 {
-    /* renamed from: E */
-    void mo11799E();
+public final class rq4 implements Runnable {
 
-    boolean onDown(MotionEvent motionEvent);
+    /* renamed from: a */
+    public final /* synthetic */ byte f67051a;
 
-    boolean onFling(MotionEvent motionEvent, MotionEvent motionEvent2, float f, float f2);
+    /* renamed from: b */
+    public final /* synthetic */ vq4 f67052b;
 
-    void onLongPress(MotionEvent motionEvent);
+    public /* synthetic */ rq4(vq4 vq4Var, byte b) {
+        this.f67051a = b;
+        this.f67052b = vq4Var;
+    }
 
-    boolean onScroll(MotionEvent motionEvent, MotionEvent motionEvent2, float f, float f2);
-
-    boolean onSingleTapUp(MotionEvent motionEvent);
+    @Override // java.lang.Runnable
+    public final void run() {
+        ValueAnimator valueAnimator;
+        byte b = this.f67051a;
+        vq4 vq4Var = this.f67052b;
+        switch (b) {
+            case 0:
+                AnimatorSet animatorSet = vq4Var.f79646h0;
+                if ((animatorSet != null && animatorSet.isRunning()) || ((valueAnimator = vq4Var.f79644g0) != null && valueAnimator.isRunning())) {
+                    vq4Var.m30294j(vq4Var.f79624P);
+                    break;
+                } else {
+                    vq4Var.mo1961n();
+                    break;
+                }
+                break;
+            default:
+                vq4Var.m30296l();
+                break;
+        }
+    }
 }

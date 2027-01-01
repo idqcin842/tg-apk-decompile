@@ -1,249 +1,276 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.LinearGradient;
-import android.graphics.Matrix;
-import android.graphics.Paint;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffColorFilter;
-import android.graphics.RectF;
-import android.graphics.Shader;
-import android.graphics.drawable.Drawable;
-import android.view.View;
-import org.telegram.messenger.web.R;
+import java.nio.ByteBuffer;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class pha extends View implements s34 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class pha extends md0 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f57170a = 1;
+    /* renamed from: i */
+    public int f59332i;
 
+    /* renamed from: j */
+    public boolean f59333j;
+
+    /* renamed from: k */
+    public boolean f59334k;
+
+    /* renamed from: l */
+    public long f59335l;
+
+    /* renamed from: m */
+    public int f59336m;
+
+    /* renamed from: n */
+    public byte[] f59337n;
+
+    /* renamed from: o */
+    public int f59338o;
+
+    /* renamed from: p */
+    public int f59339p;
+
+    /* renamed from: q */
+    public byte[] f59340q;
+
+    @Override // p000.md0
     /* renamed from: b */
-    public Object f57171b;
-
-    /* renamed from: c */
-    public Object f57172c;
-
-    /* renamed from: d */
-    public final Object f57173d;
-
-    /* renamed from: e */
-    public final Object f57174e;
-
-    /* renamed from: f */
-    public final Object f57175f;
-
-    /* renamed from: h */
-    public final /* synthetic */ Object f57176h;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public pha(Context context, ckb ckbVar) {
-        super(context);
-        this.f57176h = ckbVar;
-        this.f57171b = new LinearGradient(0.0f, 0.0f, 255.0f, 0.0f, new int[]{-1135603, -404714}, new float[]{0.0f, 1.0f}, Shader.TileMode.CLAMP);
-        this.f57172c = new Matrix();
-        this.f57173d = new Paint(1);
-        this.f57174e = new Paint(1);
-        this.f57175f = new xgb(s76.m24195M0(2131744568, null), 14.16f, AbstractC1097nl.m16785o());
-    }
-
-    /* renamed from: a */
-    public static void m21843a(Canvas canvas, Drawable drawable, float f, float f2, float f3, float f4) {
-        int intrinsicWidth = drawable.getIntrinsicWidth();
-        int intrinsicHeight = drawable.getIntrinsicHeight();
-        if (intrinsicWidth <= 0 || intrinsicHeight <= 0) {
-            intrinsicWidth = AbstractC1097nl.m16645M(24.0f);
-            intrinsicHeight = intrinsicWidth;
-        }
-        drawable.setBounds(0, 0, intrinsicWidth, intrinsicHeight);
-        drawable.setAlpha((int) (255.0f * f3));
-        canvas.save();
-        canvas.rotate(f4, f, f2);
-        float m16687U1 = AbstractC1097nl.m16687U1(0.6f, 1.0f, f3);
-        canvas.scale(m16687U1, m16687U1, f, f2);
-        ug9.m26553m(intrinsicHeight, 2.0f, f2, f - (intrinsicWidth / 2.0f), canvas);
-        drawable.draw(canvas);
-        canvas.restore();
-    }
-
-    @Override // p000.s34
-    /* renamed from: O */
-    public final void mo791O(float f, int i) {
-        if (i == 1 && f == 1.0f) {
-            this.f57172c = null;
-        }
-    }
-
-    /* renamed from: b */
-    public final void m21844b(boolean z, boolean z2) {
-        jj0 jj0Var = (jj0) this.f57174e;
-        Drawable drawable = (Drawable) this.f57171b;
-        if (drawable == null) {
-            if (z) {
-                jj0Var.m13368a(true, false);
-            }
-        } else if (drawable instanceof ta0) {
-            ((ta0) drawable).m25625c(z2, z ? 1.0f : 0.0f);
-        } else {
-            jj0Var.m13368a(z, z2);
-        }
-    }
-
-    /* renamed from: c */
-    public final void m21845c(Drawable drawable) {
-        t34 t34Var = (t34) this.f57175f;
-        t34Var.m25425b();
-        t34Var.m25426c(1.0f);
-        this.f57172c = null;
-        Drawable drawable2 = (Drawable) this.f57171b;
-        if (drawable2 != null) {
-            drawable2.setCallback(null);
-        }
-        this.f57171b = drawable;
-        if (drawable != null) {
-            drawable.setCallback(this);
-            if (!((tha) this.f57176h).f70374O) {
-                ((jj0) this.f57174e).m13368a(false, false);
+    public final void mo16438b() {
+        if (isActive()) {
+            int i = this.f43539b.f33072b << 1;
+            this.f59332i = i;
+            int i2 = ((((((int) ((100000 * r0.f33071a) / 1000000)) * i) / 2) / i) * i) << 1;
+            if (this.f59337n.length != i2) {
+                this.f59337n = new byte[i2];
+                this.f59340q = new byte[i2];
             }
         }
-        m21846d();
-        invalidate();
+        this.f59334k = false;
+        this.f59335l = 0L;
+        this.f59336m = 0;
+        this.f59338o = 0;
+        this.f59339p = 0;
     }
 
-    /* renamed from: d */
-    public final void m21846d() {
-        tha thaVar = (tha) this.f57176h;
-        setBackground(gkb.m9602f0(thaVar.f70414t0, 1, -1));
-        Drawable drawable = (Drawable) this.f57171b;
-        if (drawable instanceof ta0) {
-            ((ta0) drawable).m25623a(thaVar.f70411r0);
-            ((ta0) ((Drawable) this.f57171b)).m25624b(thaVar.f70413s0);
-        } else if (drawable instanceof iy6) {
-            ((iy6) drawable).f31702j = thaVar.f70411r0;
-        } else if (drawable != null) {
-            drawable.setColorFilter(new PorterDuffColorFilter(thaVar.f70411r0, PorterDuff.Mode.SRC_IN));
-        }
-        ((Drawable) this.f57173d).setColorFilter(new PorterDuffColorFilter(thaVar.f70413s0, PorterDuff.Mode.SRC_IN));
-        invalidate();
-    }
-
-    @Override // android.view.View
-    public final void dispatchDraw(Canvas canvas) {
-        switch (this.f57170a) {
-            case 1:
-                Matrix matrix = (Matrix) this.f57172c;
-                matrix.reset();
-                matrix.postTranslate(AbstractC1097nl.m16645M(14.0f), 0.0f);
-                matrix.postScale((getWidth() - AbstractC1097nl.m16645M(28.0f)) / 255.0f, 1.0f);
-                LinearGradient linearGradient = (LinearGradient) this.f57171b;
-                linearGradient.setLocalMatrix(matrix);
-                Paint paint = (Paint) this.f57173d;
-                paint.setShader(linearGradient);
-                Object obj = this.f57175f;
-                xgb xgbVar = (xgb) obj;
-                float m16645M = xgbVar.f83759c + AbstractC1097nl.m16645M(30.0f);
-                Paint paint2 = (Paint) this.f57174e;
-                paint2.setColor(gkb.m9653w0(gkb.f23742d7, (ckb) this.f57176h));
-                canvas.drawRect(AbstractC1097nl.m16645M(24.0f), (getHeight() / 2.0f) - 1.0f, ((getWidth() - m16645M) / 2.0f) - AbstractC1097nl.m16645M(8.0f), getHeight() / 2.0f, paint2);
-                canvas.drawRect(AbstractC1097nl.m16645M(8.0f) + ((getWidth() + m16645M) / 2.0f), (getHeight() / 2.0f) - 1.0f, getWidth() - AbstractC1097nl.m16645M(24.0f), getHeight() / 2.0f, paint2);
-                RectF rectF = AbstractC1097nl.f46076P;
-                rectF.set((getWidth() - m16645M) / 2.0f, 0.0f, (getWidth() + m16645M) / 2.0f, getHeight());
-                canvas.drawRoundRect(rectF, getHeight() / 2.0f, getHeight() / 2.0f, paint);
-                ((xgb) obj).m30620c((getWidth() - xgbVar.f83759c) / 2.0f, getHeight() / 2.0f, 1.0f, -1, canvas);
-                break;
-            default:
-                super.dispatchDraw(canvas);
-                break;
+    @Override // p000.md0
+    /* renamed from: c */
+    public final void mo16439c() {
+        if (this.f59339p > 0) {
+            m23009n(true);
+            this.f59336m = 0;
         }
     }
 
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        Canvas canvas2;
-        switch (this.f57170a) {
-            case 0:
-                float width = getWidth() / 2.0f;
-                float height = getHeight() / 2.0f;
-                float f = ((jj0) this.f57174e).f34297e;
-                float f2 = ((t34) this.f57175f).f69204f;
-                Drawable drawable = (Drawable) this.f57172c;
-                if (drawable == null || f2 >= 0.5f) {
-                    Drawable drawable2 = (Drawable) this.f57171b;
-                    if (drawable2 == null || f >= 1.0f) {
-                        canvas2 = canvas;
-                    } else {
-                        float f3 = (f2 - 0.5f) * 2.0f;
-                        canvas2 = canvas;
-                        m21843a(canvas2, drawable2, width, height, Math.min(1.0f, f3 + (drawable == null ? 1.0f : 0.0f)) * (1.0f - f), (-90.0f) * f);
+    @Override // p000.n40
+    /* renamed from: g */
+    public final void mo6188g(ByteBuffer byteBuffer) {
+        int limit;
+        int position;
+        while (byteBuffer.hasRemaining() && !this.f43544g.hasRemaining()) {
+            boolean z = this.f59334k;
+            if (!z) {
+                int limit2 = byteBuffer.limit();
+                byteBuffer.limit(Math.min(limit2, byteBuffer.position() + this.f59337n.length));
+                int limit3 = byteBuffer.limit() - 1;
+                while (true) {
+                    if (limit3 < byteBuffer.position()) {
+                        position = byteBuffer.position();
+                        break;
                     }
+                    if (Math.abs((byteBuffer.get(limit3 - 1) & 255) | (byteBuffer.get(limit3) << 8)) > 1024) {
+                        int i = this.f59332i;
+                        position = ((limit3 / i) * i) + i;
+                        break;
+                    }
+                    limit3 -= 2;
+                }
+                if (position == byteBuffer.position()) {
+                    this.f59334k = true;
                 } else {
-                    float m6875y = eqb.m6875y(f2, 2.0f, 1.0f, 1.0f - f);
-                    canvas2 = canvas;
-                    m21843a(canvas2, drawable, width, height, m6875y, 0.0f);
+                    byteBuffer.limit(Math.min(position, byteBuffer.capacity()));
+                    m16441l(byteBuffer.remaining()).put(byteBuffer).flip();
                 }
-                if (f > 0.0f) {
-                    m21843a(canvas2, (Drawable) this.f57173d, width, height, f, (1.0f - f) * 90.0f);
-                    break;
+                byteBuffer.limit(limit2);
+            } else {
+                if (!z) {
+                    t1e.m27430d();
+                    return;
                 }
-                break;
-            default:
-                super.onDraw(canvas);
-                break;
+                fhh.m7057q(this.f59338o < this.f59337n.length);
+                int limit4 = byteBuffer.limit();
+                int position2 = byteBuffer.position() + 1;
+                while (true) {
+                    if (position2 >= byteBuffer.limit()) {
+                        limit = byteBuffer.limit();
+                        break;
+                    }
+                    if (Math.abs((byteBuffer.get(position2 - 1) & 255) | (byteBuffer.get(position2) << 8)) > 1024) {
+                        int i2 = this.f59332i;
+                        limit = (position2 / i2) * i2;
+                        break;
+                    }
+                    position2 += 2;
+                }
+                int position3 = limit - byteBuffer.position();
+                int i3 = this.f59338o;
+                int i4 = this.f59339p;
+                int i5 = i3 + i4;
+                byte[] bArr = this.f59337n;
+                if (i5 < bArr.length) {
+                    i3 = bArr.length;
+                } else {
+                    i5 = i4 - (bArr.length - i3);
+                }
+                int i6 = i3 - i5;
+                boolean z2 = limit < limit4;
+                int min = Math.min(position3, i6);
+                byteBuffer.limit(byteBuffer.position() + min);
+                byteBuffer.get(this.f59337n, i5, min);
+                int i7 = this.f59339p + min;
+                this.f59339p = i7;
+                fhh.m7057q(i7 <= this.f59337n.length);
+                boolean z3 = z2 && position3 < i6;
+                m23009n(z3);
+                if (z3) {
+                    this.f59334k = false;
+                    this.f59336m = 0;
+                }
+                byteBuffer.limit(limit4);
+            }
         }
     }
 
-    @Override // android.view.View
-    public final void setAlpha(float f) {
-        switch (this.f57170a) {
-            case 0:
-                super.setAlpha(f);
-                ((tha) this.f57176h).invalidate();
-                break;
-            default:
-                super.setAlpha(f);
-                break;
+    @Override // p000.md0, p000.n40
+    public final boolean isActive() {
+        return super.isActive() && this.f59333j;
+    }
+
+    @Override // p000.md0
+    /* renamed from: k */
+    public final void mo16440k() {
+        this.f59333j = false;
+        byte[] bArr = jwe.f35410b;
+        this.f59337n = bArr;
+        this.f59340q = bArr;
+    }
+
+    /* renamed from: m */
+    public final int m23008m(int i) {
+        int length = ((((int) ((2000000 * this.f43539b.f33071a) / 1000000)) - this.f59336m) * this.f59332i) - (this.f59337n.length / 2);
+        fhh.m7057q(length >= 0);
+        int min = (int) Math.min((i * 0.2f) + 0.5f, length);
+        int i2 = this.f59332i;
+        return (min / i2) * i2;
+    }
+
+    /* renamed from: n */
+    public final void m23009n(boolean z) {
+        int length;
+        int m23008m;
+        int i = this.f59339p;
+        byte[] bArr = this.f59337n;
+        if (i == bArr.length || z) {
+            if (this.f59336m == 0) {
+                if (z) {
+                    m23010o(i, 3);
+                    length = i;
+                } else {
+                    fhh.m7057q(i >= bArr.length / 2);
+                    length = this.f59337n.length / 2;
+                    m23010o(length, 0);
+                }
+                m23008m = length;
+            } else if (z) {
+                int length2 = i - (bArr.length / 2);
+                int length3 = (bArr.length / 2) + length2;
+                int m23008m2 = m23008m(length2) + (this.f59337n.length / 2);
+                m23010o(m23008m2, 2);
+                m23008m = m23008m2;
+                length = length3;
+            } else {
+                length = i - (bArr.length / 2);
+                m23008m = m23008m(length);
+                m23010o(m23008m, 1);
+            }
+            fhh.m7055o(length, "bytesConsumed is not aligned to frame size: %s", length % this.f59332i == 0);
+            fhh.m7057q(i >= m23008m);
+            this.f59339p -= length;
+            int i2 = this.f59338o + length;
+            this.f59338o = i2;
+            this.f59338o = i2 % this.f59337n.length;
+            this.f59336m = (m23008m / this.f59332i) + this.f59336m;
+            this.f59335l += (length - m23008m) / r2;
         }
     }
 
-    @Override // android.view.View
-    public final void setTranslationX(float f) {
-        switch (this.f57170a) {
-            case 0:
-                super.setTranslationX(f);
-                ((tha) this.f57176h).invalidate();
-                break;
-            default:
-                super.setTranslationX(f);
-                break;
+    /* renamed from: o */
+    public final void m23010o(int i, int i2) {
+        if (i == 0) {
+            return;
         }
-    }
-
-    @Override // android.view.View
-    public final boolean verifyDrawable(Drawable drawable) {
-        switch (this.f57170a) {
-            case 0:
-                return drawable == ((Drawable) this.f57171b) || drawable == ((Drawable) this.f57172c) || super.verifyDrawable(drawable);
-            default:
-                return super.verifyDrawable(drawable);
+        fhh.m7046f(this.f59339p >= i);
+        int i3 = this.f59338o;
+        if (i2 == 2) {
+            int i4 = this.f59339p;
+            int i5 = i3 + i4;
+            byte[] bArr = this.f59337n;
+            if (i5 <= bArr.length) {
+                System.arraycopy(bArr, i5 - i, this.f59340q, 0, i);
+            } else {
+                int length = i4 - (bArr.length - i3);
+                byte[] bArr2 = this.f59340q;
+                if (length >= i) {
+                    System.arraycopy(bArr, length - i, bArr2, 0, i);
+                } else {
+                    int i6 = i - length;
+                    System.arraycopy(bArr, bArr.length - i6, bArr2, 0, i6);
+                    System.arraycopy(this.f59337n, 0, this.f59340q, i6, length);
+                }
+            }
+        } else {
+            int i7 = i3 + i;
+            byte[] bArr3 = this.f59337n;
+            int length2 = bArr3.length;
+            byte[] bArr4 = this.f59340q;
+            if (i7 <= length2) {
+                System.arraycopy(bArr3, i3, bArr4, 0, i);
+            } else {
+                int length3 = bArr3.length - i3;
+                System.arraycopy(bArr3, i3, bArr4, 0, length3);
+                System.arraycopy(this.f59337n, 0, this.f59340q, length3, i - length3);
+            }
         }
-    }
-
-    @Override // p000.s34
-    /* renamed from: x */
-    public final void mo800x(int i, float f, float f2, t34 t34Var) {
-        invalidate();
-    }
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public pha(tha thaVar, Context context) {
-        super(context);
-        this.f57176h = thaVar;
-        d03 d03Var = d03.f10810h;
-        this.f57174e = new jj0(0, this, d03Var, 380L, false);
-        this.f57175f = new t34(1, this, d03Var, 380L, 1.0f);
-        this.f57173d = context.getDrawable(R.drawable.ic_ab_close).mutate();
-        m21846d();
+        fhh.m7043c(i, "sizeToOutput is not aligned to frame size: %s", i % this.f59332i == 0);
+        fhh.m7057q(this.f59338o < this.f59337n.length);
+        byte[] bArr5 = this.f59340q;
+        fhh.m7043c(i, "byteOutput size is not aligned to frame size %s", i % this.f59332i == 0);
+        if (i2 != 3) {
+            int i8 = (i / this.f59332i) - 1;
+            for (int i9 = 0; i9 < i; i9 += 2) {
+                int i10 = i9 + 1;
+                int i11 = (bArr5[i9] & 255) | (bArr5[i10] << 8);
+                int i12 = 10;
+                if (i2 == 0) {
+                    int i13 = i9 / this.f59332i;
+                    if (i8 != 0) {
+                        i12 = ((((i13 * 1000) / i8) * (-90)) / 1000) + 100;
+                    }
+                } else if (i2 == 2) {
+                    i12 = i8 == 0 ? 100 : ((((i9 / this.f59332i) * 90000) / i8) / 1000) + 10;
+                }
+                int i14 = (i11 * i12) / 100;
+                if (i14 >= 32767) {
+                    bArr5[i9] = -1;
+                    bArr5[i10] = Byte.MAX_VALUE;
+                } else if (i14 <= -32768) {
+                    bArr5[i9] = 0;
+                    bArr5[i10] = Byte.MIN_VALUE;
+                } else {
+                    bArr5[i9] = (byte) (i14 & xm7.f86684d4);
+                    bArr5[i10] = (byte) (i14 >> 8);
+                }
+            }
+        }
+        m16441l(i).put(bArr5, 0, i).flip();
     }
 }

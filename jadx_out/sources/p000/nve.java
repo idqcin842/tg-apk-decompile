@@ -1,53 +1,49 @@
 package p000;
 
-import android.os.Build;
-import android.os.Trace;
-import android.util.Log;
-import java.lang.reflect.InvocationTargetException;
-import java.lang.reflect.Method;
+import android.os.Parcel;
+import android.os.Parcelable;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class nve {
+public enum nve implements Parcelable {
+    /* JADX INFO: Fake field, exist only in values array */
+    USER_VERIFICATION_REQUIRED("required"),
+    /* JADX INFO: Fake field, exist only in values array */
+    USER_VERIFICATION_PREFERRED("preferred"),
+    /* JADX INFO: Fake field, exist only in values array */
+    USER_VERIFICATION_DISCOURAGED("discouraged");
+
+    public static final Parcelable.Creator<nve> CREATOR = new tzf((byte) 21);
 
     /* renamed from: a */
-    public static long f47097a;
+    public final String f48321a;
 
-    /* renamed from: b */
-    public static Method f47098b;
-
-    /* renamed from: a */
-    public static void m17084a(String str) {
-        if (str.length() > 127) {
-            str = str.substring(0, zk7.f90562J1);
-        }
-        Trace.beginSection(str);
+    nve(String str) {
+        this.f48321a = str;
     }
 
-    /* renamed from: b */
-    public static boolean m17085b() {
-        if (Build.VERSION.SDK_INT >= 29) {
-            return oxb.m21306a();
+    /* renamed from: a */
+    public static nve m17995a(String str) {
+        for (nve nveVar : values()) {
+            if (str.equals(nveVar.f48321a)) {
+                return nveVar;
+            }
         }
-        try {
-            Method method = f47098b;
-            if (method == null) {
-                f47097a = Trace.class.getField("TRACE_TAG_APP").getLong(null);
-                method = Trace.class.getMethod("isTagEnabled", Long.TYPE);
-                f47098b = method;
-            }
-            return ((Boolean) method.invoke(null, Long.valueOf(f47097a))).booleanValue();
-        } catch (Exception e) {
-            if (!(e instanceof InvocationTargetException)) {
-                Log.v("Trace", "Unable to call isTagEnabled via reflection", e);
-                return false;
-            }
-            Throwable cause = e.getCause();
-            if (cause instanceof RuntimeException) {
-                throw ((RuntimeException) cause);
-            }
-            xub.m31024m(cause);
-            return false;
-        }
+        throw new m2g(fk6.m7175o("User verification requirement ", str, " not supported"));
+    }
+
+    @Override // android.os.Parcelable
+    public final int describeContents() {
+        return 0;
+    }
+
+    @Override // java.lang.Enum
+    public final String toString() {
+        return this.f48321a;
+    }
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        parcel.writeString(this.f48321a);
     }
 }

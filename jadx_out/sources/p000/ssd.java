@@ -1,56 +1,42 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ssd implements lo7 {
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLEnumObject;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-    /* renamed from: a */
-    public static final ssd f67550a = new ssd();
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ssd extends TLMethod {
+    public boolean archive;
+    private int flags;
+    public ArrayList<owb> stickersets;
+    public boolean unarchive;
+    public boolean uninstall;
 
-    /* renamed from: b */
-    public static final w64 f67551b = new w64("durationMs", AbstractC1442pw.m22213p(eqb.m6865o(r9d.class, new m8d(1))));
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return TLEnumObject.TLdeserialize(inputSerializedData, i, z, new q4d((byte) 25));
+    }
 
-    /* renamed from: c */
-    public static final w64 f67552c = new w64("errorCode", AbstractC1442pw.m22213p(eqb.m6865o(r9d.class, new m8d(2))));
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.toggleStickerSets";
+    }
 
-    /* renamed from: d */
-    public static final w64 f67553d = new w64("isColdCall", AbstractC1442pw.m22213p(eqb.m6865o(r9d.class, new m8d(3))));
-
-    /* renamed from: e */
-    public static final w64 f67554e = new w64("autoManageModelOnBackground", AbstractC1442pw.m22213p(eqb.m6865o(r9d.class, new m8d(4))));
-
-    /* renamed from: f */
-    public static final w64 f67555f = new w64("autoManageModelOnLowMemory", AbstractC1442pw.m22213p(eqb.m6865o(r9d.class, new m8d(5))));
-
-    /* renamed from: g */
-    public static final w64 f67556g = new w64("isNnApiEnabled", AbstractC1442pw.m22213p(eqb.m6865o(r9d.class, new m8d(6))));
-
-    /* renamed from: h */
-    public static final w64 f67557h = new w64("eventsCount", AbstractC1442pw.m22213p(eqb.m6865o(r9d.class, new m8d(7))));
-
-    /* renamed from: i */
-    public static final w64 f67558i = new w64("otherErrors", AbstractC1442pw.m22213p(eqb.m6865o(r9d.class, new m8d(8))));
-
-    /* renamed from: j */
-    public static final w64 f67559j = new w64("remoteConfigValueForAcceleration", AbstractC1442pw.m22213p(eqb.m6865o(r9d.class, new m8d(9))));
-
-    /* renamed from: k */
-    public static final w64 f67560k = new w64("isAccelerated", AbstractC1442pw.m22213p(eqb.m6865o(r9d.class, new m8d(10))));
-
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final void mo111a(Object obj, Object obj2) {
-        xfe xfeVar = (xfe) obj;
-        mo7 mo7Var = (mo7) obj2;
-        mo7Var.mo6960a(f67551b, xfeVar.f83689a);
-        mo7Var.mo6960a(f67552c, xfeVar.f83690b);
-        mo7Var.mo6960a(f67553d, xfeVar.f83691c);
-        mo7Var.mo6960a(f67554e, null);
-        mo7Var.mo6960a(f67555f, null);
-        mo7Var.mo6960a(f67556g, null);
-        mo7Var.mo6960a(f67557h, null);
-        mo7Var.mo6960a(f67558i, null);
-        mo7Var.mo6960a(f67559j, null);
-        mo7Var.mo6960a(f67560k, null);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1257951254);
+        int flag = TLObject.setFlag(this.flags, 1, this.uninstall);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.archive);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 4, this.unarchive);
+        this.flags = flag3;
+        outputSerializedData.writeInt32(flag3);
+        Vector.serialize(outputSerializedData, this.stickersets);
     }
 }

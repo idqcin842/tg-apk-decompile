@@ -1,40 +1,36 @@
 package p000;
 
-import org.telegram.tgnet.p005tl.TL_wallet;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class eqc implements v8c {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class eqc extends dqc {
+    private int flags;
+    public boolean pip;
+    public boolean swapped;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f16178a;
-
-    /* renamed from: b */
-    public final /* synthetic */ nqc f16179b;
-
-    public /* synthetic */ eqc(nqc nqcVar, byte b) {
-        this.f16178a = b;
-        this.f16179b = nqcVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "videoMessageTrackEventDataLayout";
     }
 
-    @Override // p000.v8c
-    /* renamed from: a */
-    public final void mo82a(Object obj) {
-        byte b = this.f16178a;
-        nqc nqcVar = this.f16179b;
-        switch (b) {
-            case 0:
-                nqcVar.m16966r0((String) obj);
-                break;
-            case 1:
-                nqcVar.f46735r0 = (TL_wallet.walletTransaction) obj;
-                break;
-            case 2:
-                nqcVar.f46735r0 = (TL_wallet.walletTransaction) obj;
-                break;
-            default:
-                nqcVar.f46735r0 = (TL_wallet.walletTransaction) obj;
-                break;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.swapped = TLObject.hasFlag(readInt32, 1);
+        this.pip = TLObject.hasFlag(this.flags, 2);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1444392330);
+        int flag = TLObject.setFlag(this.flags, 1, this.swapped);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.pip);
+        this.flags = flag2;
+        outputSerializedData.writeInt32(flag2);
     }
 }

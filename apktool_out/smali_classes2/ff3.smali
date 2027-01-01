@@ -1,472 +1,172 @@
-.class public final Lff3;
-.super Landroid/widget/FrameLayout;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-
-# static fields
-.field public static final synthetic M:I
+.class public final synthetic Lff3;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public E:Ll39;
+.field public final synthetic a:B
 
-.field public F:Z
+.field public final synthetic b:Lgf3;
 
-.field public G:Lwd3;
-
-.field public H:Lrf3;
-
-.field public I:Z
-
-.field public final J:Lgd3;
-
-.field public final K:Lgd3;
-
-.field public final synthetic L:Lgf3;
-
-.field public a:Lcf3;
-
-.field public b:Lvp;
-
-.field public c:Lhd3;
-
-.field public d:Lld3;
-
-.field public e:Lxq5;
-
-.field public f:Lef3;
-
-.field public h:I
-
-.field public n:Lkd3;
-
-.field public r:Lds6;
-
-.field public s:I
-
-.field public w:B
-
-.field public x:Lfg4;
-
-.field public y:Lfd3;
+.field public final synthetic c:Landroid/view/View;
 
 
 # direct methods
-.method public constructor <init>(Lgf3;Landroid/content/Context;)V
+.method public synthetic constructor <init>(Lgf3;Landroid/view/View;B)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lff3;->L:Lgf3;
+    iput-byte p3, p0, Lff3;->a:B
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
+    iput-object p1, p0, Lff3;->b:Lgf3;
 
     .line 4
     .line 5
+    iput-object p2, p0, Lff3;->c:Landroid/view/View;
+
     .line 6
-    new-instance p1, Lgd3;
-
     .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 8
-    const/4 p2, 0x1
-
     .line 9
-    invoke-direct {p1, p0, p2}, Lgd3;-><init>(Lff3;B)V
-
     .line 10
-    .line 11
-    .line 12
-    iput-object p1, p0, Lff3;->J:Lgd3;
-
-    .line 13
-    .line 14
-    new-instance p1, Lgd3;
-
-    .line 15
-    .line 16
-    const/4 p2, 0x2
-
-    .line 17
-    invoke-direct {p1, p0, p2}, Lgd3;-><init>(Lff3;B)V
-
-    .line 18
-    .line 19
-    .line 20
-    iput-object p1, p0, Lff3;->K:Lgd3;
-
-    .line 21
-    .line 22
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Z
-    .locals 1
+.method public final a(Z)V
+    .locals 6
 
     .line 1
-    iget p0, p0, Lff3;->s:I
+    iget-byte v0, p0, Lff3;->a:B
 
     .line 2
     .line 3
-    if-eqz p0, :cond_0
+    const-wide/16 v1, 0x1f4
 
     .line 4
     .line 5
-    const/4 v0, 0x7
+    const/16 v3, 0x1b
 
     .line 6
-    if-eq p0, v0, :cond_0
-
     .line 7
+    const/4 v4, 0x0
+
     .line 8
-    const/16 v0, 0x8
+    iget-object v5, p0, Lff3;->c:Landroid/view/View;
 
     .line 9
     .line 10
-    if-eq p0, v0, :cond_0
+    iget-object p0, p0, Lff3;->b:Lgf3;
 
     .line 11
     .line 12
-    const/4 p0, 0x0
+    packed-switch v0, :pswitch_data_0
 
     .line 13
-    return p0
-
-    .line 14
-    :cond_0
-    const/4 p0, 0x1
-
-    .line 15
-    return p0
-.end method
-
-.method public final b(Z)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lff3;->L:Lgf3;
-
-    .line 2
-    .line 3
-    invoke-static {v0}, Lgf3;->U0(Lgf3;)Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    if-nez v0, :cond_1
-
-    .line 8
-    .line 9
-    iget-object v0, p0, Lff3;->K:Lgd3;
-
-    .line 10
-    .line 11
-    if-eqz p1, :cond_0
-
-    .line 12
-    .line 13
-    invoke-static {v0}, Lnl;->r(Ljava/lang/Runnable;)V
-
     .line 14
     .line 15
+    instance-of v0, v5, Lnd3;
+
     .line 16
-    iget-object p1, p0, Lff3;->a:Lcf3;
-
     .line 17
-    .line 18
-    iget-object p0, p0, Lff3;->y:Lfd3;
-
-    .line 19
-    .line 20
-    invoke-virtual {p1, p0}, Lh49;->setItemAnimator(Lr49;)V
-
-    .line 21
-    .line 22
-    .line 23
-    invoke-virtual {v0}, Lgd3;->run()V
-
-    .line 24
-    .line 25
-    .line 26
-    return-void
-
-    .line 27
-    :cond_0
-    iget-boolean p1, p0, Lff3;->I:Z
-
-    .line 28
-    .line 29
-    if-eqz p1, :cond_2
-
-    .line 30
-    .line 31
-    :cond_1
-    return-void
-
-    .line 32
-    :cond_2
-    const/4 p1, 0x1
-
-    .line 33
-    iput-boolean p1, p0, Lff3;->I:Z
-
-    .line 34
-    .line 35
-    iget-object p1, p0, Lff3;->y:Lfd3;
-
-    .line 36
-    .line 37
-    invoke-virtual {p1}, Lfd3;->k()Z
-
-    .line 38
-    .line 39
-    .line 40
-    move-result p1
-
-    .line 41
-    if-nez p1, :cond_3
-
-    .line 42
-    .line 43
-    iget-object p0, p0, Lff3;->a:Lcf3;
-
-    .line 44
-    .line 45
-    const/4 p1, 0x0
-
-    .line 46
-    invoke-virtual {p0, p1}, Lh49;->setItemAnimator(Lr49;)V
-
-    .line 47
-    .line 48
-    .line 49
-    :cond_3
-    const-wide/16 p0, 0x24
-
-    .line 50
-    .line 51
-    invoke-static {v0, p0, p1}, Lnl;->f3(Ljava/lang/Runnable;J)V
-
-    .line 52
-    .line 53
-    .line 54
-    return-void
-.end method
-
-.method public final onMeasure(II)V
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lff3;->a:Lcf3;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    check-cast v0, Landroid/widget/FrameLayout$LayoutParams;
-
-    .line 8
-    .line 9
-    const/4 v1, 0x0
-
-    .line 10
-    iput v1, v0, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
-
-    .line 11
-    .line 12
-    invoke-super {p0, p1, p2}, Landroid/widget/FrameLayout;->onMeasure(II)V
-
-    .line 13
-    .line 14
-    .line 15
-    return-void
-.end method
-
-.method public setTranslationX(F)V
-    .locals 3
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/View;->getTranslationX()F
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    cmpl-float v0, v0, p1
-
-    .line 6
-    .line 7
-    if-eqz v0, :cond_1
-
-    .line 8
-    .line 9
-    invoke-super {p0, p1}, Landroid/widget/FrameLayout;->setTranslationX(F)V
-
-    .line 10
-    .line 11
-    .line 12
-    iget-object p1, p0, Lff3;->L:Lgf3;
-
-    .line 13
-    .line 14
-    iget-boolean v0, p1, Lgf3;->j3:Z
-
-    .line 15
-    .line 16
     if-eqz v0, :cond_0
 
-    .line 17
     .line 18
-    iget-object v0, p1, Lgf3;->f0:[Lff3;
-
     .line 19
-    .line 20
-    const/4 v1, 0x0
+    iget-object p0, p0, Lgf3;->S0:Lpg3;
 
+    .line 20
     .line 21
-    aget-object v0, v0, v1
+    iget-object p0, p0, Lpg3;->I0:Lgf3;
 
     .line 22
     .line 23
-    if-ne v0, p0, :cond_0
+    check-cast v5, Lnd3;
 
     .line 24
     .line 25
-    invoke-virtual {v0}, Landroid/view/View;->getTranslationX()F
+    invoke-virtual {p0, v5, v4}, Lod3;->i(Lnd3;Z)V
 
     .line 26
     .line 27
     .line 28
-    move-result p0
+    if-eqz p1, :cond_0
 
     .line 29
-    invoke-static {p0}, Ljava/lang/Math;->abs(F)F
-
     .line 30
+    new-instance p0, Lod;
+
     .line 31
     .line 32
-    move-result p0
+    invoke-direct {p0, v3}, Lod;-><init>(B)V
 
     .line 33
-    iget-object v0, p1, Lgf3;->f0:[Lff3;
-
     .line 34
     .line 35
-    aget-object v0, v0, v1
+    invoke-static {p0, v1, v2}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 36
     .line 37
-    invoke-virtual {v0}, Landroid/view/View;->getMeasuredWidth()I
-
     .line 38
-    .line 39
-    .line 40
-    move-result v0
+    :cond_0
+    return-void
 
+    .line 39
+    :pswitch_0
+    instance-of v0, v5, Lnd3;
+
+    .line 40
     .line 41
-    int-to-float v0, v0
+    if-eqz v0, :cond_1
 
     .line 42
-    div-float/2addr p0, v0
-
     .line 43
-    iget-object v0, p1, Lgf3;->A0:Lue3;
+    iget-object p0, p0, Lgf3;->S0:Lpg3;
 
     .line 44
     .line 45
-    iget-object v1, p1, Lgf3;->f0:[Lff3;
+    iget-object p0, p0, Lpg3;->I0:Lgf3;
 
     .line 46
     .line 47
-    const/4 v2, 0x1
+    check-cast v5, Lnd3;
 
     .line 48
-    aget-object v1, v1, v2
-
     .line 49
-    .line 50
-    iget v1, v1, Lff3;->h:I
+    invoke-virtual {p0, v5, v4}, Lod3;->i(Lnd3;Z)V
 
+    .line 50
     .line 51
     .line 52
-    invoke-virtual {v0, p0, v1}, Lhc4;->j(FI)V
+    if-eqz p1, :cond_1
 
     .line 53
     .line 54
-    .line 55
-    :cond_0
-    invoke-static {p1}, Lgf3;->a0(Lgf3;)Lwu4;
+    new-instance p0, Lod;
 
+    .line 55
     .line 56
+    invoke-direct {p0, v3}, Lod;-><init>(B)V
+
     .line 57
     .line 58
-    move-result-object p0
-
     .line 59
-    invoke-virtual {p0}, Lwu4;->g()V
+    invoke-static {p0, v1, v2}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 60
     .line 61
     .line 62
     :cond_1
     return-void
-.end method
 
-.method public setTranslationY(F)V
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/View;->getTranslationY()F
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    cmpl-float v0, v0, p1
-
-    .line 6
-    .line 7
-    if-eqz v0, :cond_0
-
-    .line 8
-    .line 9
-    iget-object v0, p0, Lff3;->L:Lgf3;
-
-    .line 10
-    .line 11
-    invoke-static {v0}, Lgf3;->Z(Lgf3;)Lwu4;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object v0
-
-    .line 15
-    invoke-virtual {v0}, Lwu4;->g()V
-
-    .line 16
-    .line 17
-    .line 18
-    :cond_0
-    invoke-super {p0, p1}, Landroid/widget/FrameLayout;->setTranslationY(F)V
-
-    .line 19
-    .line 20
-    .line 21
-    return-void
+    .line 63
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

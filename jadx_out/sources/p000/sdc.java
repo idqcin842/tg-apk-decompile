@@ -1,32 +1,33 @@
 package p000;
 
-import java.util.LinkedHashMap;
-import java.util.LinkedHashSet;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLEnum;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class sdc {
+public enum sdc implements TLEnum {
+    simMatchStatusMatched(1386872376),
+    simMatchStatusNoNumberOnSim(49415304),
+    simMatchStatusNoPermission(199010177),
+    simMatchStatusNumberMismatch(1682022436),
+    simMatchStatusSimMissing(-2102227530),
+    simMatchStatusUnsupported(924559884);
 
-    /* renamed from: a */
-    public final r2f f66434a = new r2f(25);
+    private final int constructor;
 
-    /* renamed from: b */
-    public final LinkedHashMap f66435b = new LinkedHashMap();
+    sdc(int i) {
+        this.constructor = i;
+    }
 
-    /* renamed from: c */
-    public final LinkedHashSet f66436c = new LinkedHashSet();
+    @Override // org.telegram.tgnet.TLEnum
+    /* renamed from: is */
+    public final /* synthetic */ boolean mo2051is(TLObject tLObject) {
+        return lbb.m15359d(this, tLObject);
+    }
 
-    /* renamed from: d */
-    public volatile boolean f66437d;
-
-    /* renamed from: a */
-    public static void m24649a(AutoCloseable autoCloseable) {
-        if (autoCloseable != null) {
-            try {
-                eqb.m6873w(autoCloseable);
-            } catch (Exception e) {
-                xub.m31024m(e);
-            }
-        }
+    @Override // org.telegram.tgnet.TLEnum
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(this.constructor);
     }
 }

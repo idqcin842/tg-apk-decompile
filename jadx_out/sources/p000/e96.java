@@ -1,50 +1,32 @@
 package p000;
 
-import org.telegram.tgnet.RequestDelegate;
+import android.content.Context;
+import android.view.View;
+import android.widget.FrameLayout;
+import org.telegram.p006ui.Components.RadialProgressView;
 import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class e96 implements RequestDelegate {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class e96 extends FrameLayout {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f14961a;
+    public final int f14715a;
 
-    /* renamed from: b */
-    public final /* synthetic */ m96 f14962b;
-
-    public /* synthetic */ e96(m96 m96Var, byte b) {
-        this.f14961a = b;
-        this.f14962b = m96Var;
+    public e96(Context context, int i, int i2) {
+        super(context);
+        this.f14715a = i2;
+        RadialProgressView radialProgressView = new RadialProgressView(context, null);
+        radialProgressView.setSize(i);
+        addView(radialProgressView, zch.m33989e(-2, -2, 17));
     }
 
-    @Override // org.telegram.tgnet.RequestDelegate
-    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
-        byte b = this.f14961a;
-        m96 m96Var = this.f14962b;
-        switch (b) {
-            case 0:
-                if (tL_error == null) {
-                    m96Var.getMessagesController().m5284Z3((TLRPC.Updates) tLObject, false);
-                    break;
-                }
-                break;
-            case 1:
-                if (tL_error == null) {
-                    m96Var.getMessagesController().m5284Z3((TLRPC.Updates) tLObject, false);
-                    break;
-                }
-                break;
-            default:
-                if (!(tLObject instanceof TLRPC.TL_messages_affectedMessages)) {
-                    m96Var.getClass();
-                    break;
-                } else {
-                    TLRPC.TL_messages_affectedMessages tL_messages_affectedMessages = (TLRPC.TL_messages_affectedMessages) tLObject;
-                    m96Var.getMessagesController().m5273X3(tL_messages_affectedMessages.pts, -1, tL_messages_affectedMessages.pts_count);
-                    break;
-                }
-        }
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(this.f14715a, TLObject.FLAG_30));
+    }
+
+    public e96(Context context) {
+        this(context, AbstractC0361gm.m8796M(40.0f), AbstractC0361gm.m8796M(54.0f));
     }
 }

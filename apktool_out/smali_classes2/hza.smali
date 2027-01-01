@@ -1,6 +1,6 @@
 .class public final Lhza;
 .super Landroid/animation/AnimatorListenerAdapter;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
@@ -33,67 +33,95 @@
 
 # virtual methods
 .method public final onAnimationEnd(Landroid/animation/Animator;)V
-    .locals 1
+    .locals 3
 
     .line 1
-    iget-byte p1, p0, Lhza;->a:B
+    iget-byte v0, p0, Lhza;->a:B
 
     .line 2
     .line 3
-    const/16 v0, 0x8
+    const/4 v1, 0x0
 
     .line 4
+    iget-object v2, p0, Lhza;->b:Liza;
+
     .line 5
-    iget-object p0, p0, Lhza;->b:Liza;
-
     .line 6
-    .line 7
-    packed-switch p1, :pswitch_data_0
+    packed-switch v0, :pswitch_data_0
 
+    .line 7
     .line 8
     .line 9
-    .line 10
-    iget-object p0, p0, Liza;->s:Landroid/view/View;
+    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationEnd(Landroid/animation/Animator;)V
 
+    .line 10
     .line 11
     .line 12
-    invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
+    iput-object v1, v2, Liza;->J:Landroid/animation/ValueAnimator;
 
     .line 13
     .line 14
-    .line 15
     return-void
+
+    .line 15
+    :pswitch_0
+    iget-object p0, v2, Liza;->w:Landroid/animation/ValueAnimator;
 
     .line 16
-    :pswitch_0
-    iget-object p0, p0, Liza;->s:Landroid/view/View;
-
     .line 17
-    .line 18
-    invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {p0}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
+    .line 18
     .line 19
     .line 20
+    move-result-object p0
+
     .line 21
-    return-void
+    check-cast p0, Ljava/lang/Float;
 
     .line 22
-    :pswitch_1
-    iget-object p0, p0, Liza;->s:Landroid/view/View;
-
     .line 23
-    .line 24
-    invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {p0}, Ljava/lang/Float;->floatValue()F
 
+    .line 24
     .line 25
     .line 26
+    move-result p0
+
     .line 27
-    return-void
+    invoke-virtual {v2, p0}, Liza;->m(F)V
 
     .line 28
-    nop
-
     .line 29
+    .line 30
+    iput-object v1, v2, Liza;->w:Landroid/animation/ValueAnimator;
+
+    .line 31
+    .line 32
+    return-void
+
+    .line 33
+    :pswitch_1
+    const/high16 p0, 0x3f800000    # 1.0f
+
+    .line 34
+    .line 35
+    iput p0, v2, Liza;->H:F
+
+    .line 36
+    .line 37
+    invoke-virtual {v2}, Landroid/view/View;->invalidate()V
+
+    .line 38
+    .line 39
+    .line 40
+    iput-object v1, v2, Liza;->K:Landroid/animation/ValueAnimator;
+
+    .line 41
+    .line 42
+    return-void
+
+    .line 43
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_1

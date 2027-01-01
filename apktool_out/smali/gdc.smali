@@ -1,32 +1,33 @@
-.class public abstract Lgdc;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Lgdc;
+.super Llcc;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# direct methods
-.method public static a(Landroid/view/View;)I
+# virtual methods
+.method public final getName()Ljava/lang/String;
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Landroid/view/View;->getImportantForAutofill()I
+    const-string p0, "speakingInGroupCallAction"
 
     .line 2
     .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
+    return-object p0
 .end method
 
-.method public static b(Landroid/view/View;I)V
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
     .locals 0
 
     .line 1
-    invoke-virtual {p0, p1}, Landroid/view/View;->setImportantForAutofill(I)V
+    const p0, -0x26d3dd7b
 
     .line 2
     .line 3
     .line 4
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
     return-void
 .end method

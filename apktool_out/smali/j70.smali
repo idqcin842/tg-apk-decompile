@@ -1,293 +1,122 @@
 .class public final Lj70;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljq7;
 
 
-# instance fields
-.field public final a:I
+# static fields
+.field public static final a:Lj70;
 
-.field public final b:J
+.field public static final b:Lm84;
+
+.field public static final c:Lm84;
 
 
 # direct methods
-.method public constructor <init>(IJ)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lj70;
 
     .line 2
     .line 3
-    .line 4
-    if-eqz p1, :cond_0
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
+    .line 4
     .line 5
     .line 6
-    iput p1, p0, Lj70;->a:I
+    sput-object v0, Lj70;->a:Lj70;
 
     .line 7
     .line 8
-    iput-wide p2, p0, Lj70;->b:J
+    const-string v0, "networkType"
 
     .line 9
     .line 10
-    return-void
+    invoke-static {v0}, Lm84;->c(Ljava/lang/String;)Lm84;
 
     .line 11
-    :cond_0
-    const-string p0, "Null status"
-
     .line 12
     .line 13
-    invoke-static {p0}, Lrwc;->c(Ljava/lang/String;)V
+    move-result-object v0
 
     .line 14
+    sput-object v0, Lj70;->b:Lm84;
+
     .line 15
     .line 16
-    const/4 p0, 0x0
+    const-string v0, "mobileSubtype"
 
     .line 17
-    throw p0
+    .line 18
+    invoke-static {v0}, Lm84;->c(Ljava/lang/String;)Lm84;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object v0
+
+    .line 22
+    sput-object v0, Lj70;->c:Lm84;
+
+    .line 23
+    .line 24
+    return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 2
+.method public final a(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 1
 
     .line 1
-    if-eq p1, p0, :cond_0
+    check-cast p1, Lbj7;
 
     .line 2
     .line 3
-    instance-of v0, p1, Lj70;
+    check-cast p2, Lkq7;
 
     .line 4
     .line 5
-    if-eqz v0, :cond_1
+    move-object p0, p1
 
     .line 6
+    check-cast p0, Lw80;
+
     .line 7
-    check-cast p1, Lj70;
-
     .line 8
+    iget-object p0, p0, Lw80;->a:Laj7;
+
     .line 9
-    iget v0, p0, Lj70;->a:I
-
     .line 10
+    sget-object v0, Lj70;->b:Lm84;
+
     .line 11
-    iget v1, p1, Lj70;->a:I
-
     .line 12
-    .line 13
-    invoke-static {v0, v1}, Lbi8;->b(II)Z
+    invoke-interface {p2, v0, p0}, Lkq7;->a(Lm84;Ljava/lang/Object;)Lkq7;
 
+    .line 13
     .line 14
     .line 15
-    .line 16
-    move-result v0
+    check-cast p1, Lw80;
 
+    .line 16
     .line 17
-    if-eqz v0, :cond_1
+    iget-object p0, p1, Lw80;->b:Lzi7;
 
     .line 18
     .line 19
-    iget-wide v0, p0, Lj70;->b:J
+    sget-object p1, Lj70;->c:Lm84;
 
     .line 20
     .line 21
-    iget-wide p0, p1, Lj70;->b:J
+    invoke-interface {p2, p1, p0}, Lkq7;->a(Lm84;Ljava/lang/Object;)Lkq7;
 
     .line 22
     .line 23
-    cmp-long p0, v0, p0
-
     .line 24
-    .line 25
-    if-nez p0, :cond_1
-
-    .line 26
-    .line 27
-    :cond_0
-    const/4 p0, 0x1
-
-    .line 28
-    return p0
-
-    .line 29
-    :cond_1
-    const/4 p0, 0x0
-
-    .line 30
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 6
-
-    .line 1
-    iget v0, p0, Lj70;->a:I
-
-    .line 2
-    .line 3
-    invoke-static {v0}, Lbi8;->F(I)I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    const v1, 0xf4243
-
-    .line 8
-    .line 9
-    .line 10
-    xor-int/2addr v0, v1
-
-    .line 11
-    mul-int/2addr v0, v1
-
-    .line 12
-    const/16 v1, 0x20
-
-    .line 13
-    .line 14
-    iget-wide v2, p0, Lj70;->b:J
-
-    .line 15
-    .line 16
-    ushr-long v4, v2, v1
-
-    .line 17
-    .line 18
-    xor-long/2addr v4, v2
-
-    .line 19
-    long-to-int p0, v4
-
-    .line 20
-    xor-int/2addr v0, p0
-
-    .line 21
-    return v0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 3
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "BackendResponse{status="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    const/4 v1, 0x1
-
-    .line 9
-    iget v2, p0, Lj70;->a:I
-
-    .line 10
-    .line 11
-    if-eq v2, v1, :cond_3
-
-    .line 12
-    .line 13
-    const/4 v1, 0x2
-
-    .line 14
-    if-eq v2, v1, :cond_2
-
-    .line 15
-    .line 16
-    const/4 v1, 0x3
-
-    .line 17
-    if-eq v2, v1, :cond_1
-
-    .line 18
-    .line 19
-    const/4 v1, 0x4
-
-    .line 20
-    if-eq v2, v1, :cond_0
-
-    .line 21
-    .line 22
-    const-string v1, "null"
-
-    .line 23
-    .line 24
-    goto :goto_0
-
-    .line 25
-    :cond_0
-    const-string v1, "INVALID_PAYLOAD"
-
-    .line 26
-    .line 27
-    goto :goto_0
-
-    .line 28
-    :cond_1
-    const-string v1, "FATAL_ERROR"
-
-    .line 29
-    .line 30
-    goto :goto_0
-
-    .line 31
-    :cond_2
-    const-string v1, "TRANSIENT_ERROR"
-
-    .line 32
-    .line 33
-    goto :goto_0
-
-    .line 34
-    :cond_3
-    const-string v1, "OK"
-
-    .line 35
-    .line 36
-    :goto_0
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 37
-    .line 38
-    .line 39
-    const-string v1, ", nextRequestWaitMillis="
-
-    .line 40
-    .line 41
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 42
-    .line 43
-    .line 44
-    iget-wide v1, p0, Lj70;->b:J
-
-    .line 45
-    .line 46
-    const-string p0, "}"
-
-    .line 47
-    .line 48
-    invoke-static {v0, v1, v2, p0}, Lws6;->p(Ljava/lang/StringBuilder;JLjava/lang/String;)Ljava/lang/String;
-
-    .line 49
-    .line 50
-    .line 51
-    move-result-object p0
-
-    .line 52
-    return-object p0
+    return-void
 .end method

@@ -1,112 +1,96 @@
 .class public final Lmtb;
-.super Lhfc;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lctb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public a:Z
+.field public hash:Ljava/lang/String;
 
-.field public final synthetic b:B
-
-.field public final synthetic c:Lntb;
-
-
-# direct methods
-.method public constructor <init>(Lntb;I)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lmtb;->c:Lntb;
-
-    .line 5
-    .line 6
-    iput-byte p2, p0, Lmtb;->b:B
-
-    .line 7
-    .line 8
-    const/4 p1, 0x0
-
-    .line 9
-    iput-boolean p1, p0, Lmtb;->a:Z
-
-    .line 10
-    .line 11
-    return-void
-.end method
+.field public peer:Lgub;
 
 
 # virtual methods
-.method public final a()V
-    .locals 1
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    const/4 v0, 0x1
+    const-string p0, "inputInvoiceStarGiftPrepaidUpgrade"
 
     .line 2
-    iput-boolean v0, p0, Lmtb;->a:Z
-
     .line 3
-    .line 4
-    return-void
+    return-object p0
 .end method
 
-.method public final b()V
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lmtb;->c:Lntb;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 2
     .line 3
-    iget-object p0, p0, Lntb;->a:Landroidx/appcompat/widget/Toolbar;
-
     .line 4
+    move-result v0
+
     .line 5
-    const/4 v0, 0x0
-
-    .line 6
-    invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public final c()V
-    .locals 1
-
-    .line 1
-    iget-boolean v0, p0, Lmtb;->a:Z
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    iget-object v0, p0, Lmtb;->c:Lntb;
+    invoke-static {p1, v0, p2}, Lgub;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lgub;
 
     .line 6
     .line 7
-    iget-object v0, v0, Lntb;->a:Landroidx/appcompat/widget/Toolbar;
-
     .line 8
+    move-result-object v0
+
     .line 9
-    iget-byte p0, p0, Lmtb;->b:B
+    iput-object v0, p0, Lmtb;->peer:Lgub;
 
     .line 10
     .line 11
-    invoke-virtual {v0, p0}, Landroid/view/View;->setVisibility(I)V
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
 
     .line 12
     .line 13
     .line 14
-    :cond_0
+    move-result-object p1
+
+    .line 15
+    iput-object p1, p0, Lmtb;->hash:Ljava/lang/String;
+
+    .line 16
+    .line 17
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, -0x65f4b748
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object v0, p0, Lmtb;->peer:Lgub;
+
+    .line 8
+    .line 9
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 10
+    .line 11
+    .line 12
+    iget-object p0, p0, Lmtb;->hash:Ljava/lang/String;
+
+    .line 13
+    .line 14
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
+
+    .line 15
+    .line 16
+    .line 17
     return-void
 .end method

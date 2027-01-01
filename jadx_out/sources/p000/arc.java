@@ -1,88 +1,48 @@
 package p000;
 
-import android.view.KeyEvent;
-import android.widget.EditText;
-import android.widget.TextView;
-import org.telegram.p006ui.Wallet.WalletEngine2;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final /* synthetic */ class arc implements TextView.OnEditorActionListener {
+public final class arc extends TLObject {
+    public String domain;
+    public long favicon;
+    private int flags;
+    public String title;
+    public String url;
 
     /* renamed from: a */
-    public final /* synthetic */ byte f3297a;
-
-    /* renamed from: b */
-    public final /* synthetic */ Object f3298b;
-
-    public /* synthetic */ arc(Object obj, byte b) {
-        this.f3297a = b;
-        this.f3298b = obj;
+    public static arc m1489a(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (arc) TLObject.TLdeserialize("webDomainException", -1824741993 != i ? null : new arc(), inputSerializedData, i, z);
     }
 
-    @Override // android.widget.TextView.OnEditorActionListener
-    public final boolean onEditorAction(TextView textView, int i, KeyEvent keyEvent) {
-        byte b = this.f3297a;
-        Object obj = this.f3298b;
-        switch (b) {
-            case 0:
-                drc drcVar = (drc) obj;
-                if (i != 6) {
-                    return false;
-                }
-                drcVar.m5890n0();
-                return true;
-            default:
-                qrc qrcVar = (qrc) obj;
-                EditText editText = qrcVar.f60809a;
-                boolean z = keyEvent != null && (keyEvent.getKeyCode() == 66 || keyEvent.getKeyCode() == 160);
-                if (i != 5 && !z) {
-                    return false;
-                }
-                if (keyEvent != null && (keyEvent.getAction() != 1 || keyEvent.isCanceled())) {
-                    return true;
-                }
-                String lowerCase = editText.getText().toString().trim().toLowerCase();
-                if (!lowerCase.isEmpty() && qrcVar.m22844b()) {
-                    qrcVar.setError(false);
-                    qrcVar.m22843a();
-                    Runnable runnable = qrcVar.f60817r;
-                    if (runnable == null) {
-                        return true;
-                    }
-                    editText.post(runnable);
-                    return true;
-                }
-                String str = null;
-                if (!lowerCase.isEmpty()) {
-                    String[] mnemonicWordlist = WalletEngine2.getMnemonicWordlist();
-                    int length = mnemonicWordlist.length;
-                    int i2 = 0;
-                    while (true) {
-                        if (i2 < length) {
-                            String str2 = mnemonicWordlist[i2];
-                            if (str2.startsWith(lowerCase)) {
-                                str = str2;
-                            } else {
-                                i2++;
-                            }
-                        }
-                    }
-                }
-                if (str == null) {
-                    qrcVar.setError(true);
-                    return true;
-                }
-                editText.setText(str);
-                editText.setSelection(str.length());
-                qrcVar.setError(false);
-                qrcVar.m22843a();
-                Runnable runnable2 = qrcVar.f60817r;
-                if (runnable2 == null) {
-                    return true;
-                }
-                editText.post(runnable2);
-                return true;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "webDomainException";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.domain = inputSerializedData.readString(z);
+        this.url = inputSerializedData.readString(z);
+        this.title = inputSerializedData.readString(z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.favicon = inputSerializedData.readInt64(z);
+        }
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1824741993);
+        outputSerializedData.writeInt32(this.flags);
+        outputSerializedData.writeString(this.domain);
+        outputSerializedData.writeString(this.url);
+        outputSerializedData.writeString(this.title);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeInt64(this.favicon);
         }
     }
 }

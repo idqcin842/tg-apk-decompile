@@ -1,21 +1,35 @@
 package p000;
 
-import android.os.Build;
-import android.util.Log;
-import p003j$.util.Objects;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class zhd extends ClassLoader {
-    @Override // java.lang.ClassLoader
-    public final Class loadClass(String str, boolean z) {
-        if (!Objects.equals(str, "com.google.android.gms.iid.MessengerCompat")) {
-            return super.loadClass(str, z);
-        }
-        if (!Log.isLoggable("CloudMessengerCompat", 3) && (Build.VERSION.SDK_INT != 23 || !Log.isLoggable("CloudMessengerCompat", 3))) {
-            return snd.class;
-        }
-        Log.d("CloudMessengerCompat", "Using renamed FirebaseIidMessengerCompat class");
-        return snd.class;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class zhd extends TLMethod {
+    private int flags;
+    public int limit;
+    public boolean my_stories_from;
+    public int offset;
+
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (uvc) TLObject.TLdeserialize("contacts.Blocked", i != -513392236 ? i != 182326673 ? null : new vvc() : new wvc(), inputSerializedData, i, z);
+    }
+
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "contacts.getBlocked";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1702457472);
+        int flag = TLObject.setFlag(this.flags, 1, this.my_stories_from);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeInt32(this.offset);
+        outputSerializedData.writeInt32(this.limit);
     }
 }

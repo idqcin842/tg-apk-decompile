@@ -1,38 +1,102 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class o04 {
+import android.content.Context;
+import android.graphics.Canvas;
+import android.view.MotionEvent;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.FrameLayout;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public abstract class o04 extends FrameLayout {
 
     /* renamed from: a */
-    public final double f47423a;
+    public boolean f48968a;
 
     /* renamed from: b */
-    public double f47424b;
+    public final n04 f48969b;
 
     /* renamed from: c */
-    public double f47425c;
+    public boolean f48970c;
 
-    public o04(double d) {
-        this.f47423a = d != 0.0d ? Math.exp((-0.6931471805599453d) / d) : 0.0d;
+    /* renamed from: d */
+    public float f48971d;
+
+    /* renamed from: e */
+    public float f48972e;
+
+    /* renamed from: f */
+    public boolean f48973f;
+
+    public o04(Context context, n04 n04Var) {
+        super(context);
+        this.f48969b = n04Var;
     }
 
-    /* renamed from: a */
-    public final double m17157a() {
-        double d = this.f47423a;
-        if (d != 0.0d) {
-            double pow = 1.0d - Math.pow(d, this.f47425c);
-            if (pow != 0.0d) {
-                return this.f47424b / pow;
-            }
+    @Override // android.view.ViewGroup
+    public final boolean drawChild(Canvas canvas, View view, long j) {
+        if (this.f48968a && (view instanceof l29)) {
+            return true;
         }
-        return this.f47424b;
+        return super.drawChild(canvas, view, j);
     }
 
-    /* renamed from: b */
-    public final void m17158b(double d, double d2) {
-        double pow = Math.pow(this.f47423a, d);
-        this.f47424b = (pow * this.f47424b) + ((1.0d - pow) * d2);
-        this.f47425c += d;
+    @Override // android.view.ViewGroup
+    public final void measureChildWithMargins(View view, int i, int i2, int i3, int i4) {
+        if (!(view instanceof p5e)) {
+            super.measureChildWithMargins(view, i, i2, i3, i4);
+            return;
+        }
+        ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) view.getLayoutParams();
+        view.measure(ViewGroup.getChildMeasureSpec(i, getPaddingRight() + getPaddingLeft() + marginLayoutParams.leftMargin + marginLayoutParams.rightMargin + i2, marginLayoutParams.width), 0);
+    }
+
+    @Override // android.view.View
+    public final boolean onTouchEvent(MotionEvent motionEvent) {
+        n04 n04Var = this.f48969b;
+        v04 mo5100O = n04Var.mo5100O();
+        if (mo5100O == null) {
+            return false;
+        }
+        if (motionEvent.getPointerCount() != 1) {
+            mo5100O.f77113n = false;
+            mo5100O.f77118r = true;
+            this.f48970c = false;
+            this.f48973f = true;
+            invalidate();
+            return true;
+        }
+        int actionMasked = motionEvent.getActionMasked();
+        if (actionMasked == 0) {
+            this.f48970c = false;
+            mo5100O.f77113n = false;
+            mo5100O.f77118r = false;
+            this.f48971d = motionEvent.getX();
+            this.f48972e = motionEvent.getY();
+            this.f48973f = false;
+            return true;
+        }
+        if (!this.f48973f && actionMasked == 2) {
+            float x = motionEvent.getX();
+            float y = motionEvent.getY();
+            if (this.f48970c || feh.m6976a(x, y, this.f48971d, this.f48972e) > AbstractC0361gm.f23056e) {
+                this.f48970c = true;
+                mo5100O.f77113n = true;
+                mo5100O.m29531e(x - this.f48971d, y - this.f48972e);
+                this.f48971d = x;
+                this.f48972e = y;
+                return true;
+            }
+        } else if (actionMasked == 1 || actionMasked == 3) {
+            mo5100O.f77113n = false;
+            mo5100O.f77118r = true;
+            if (!this.f48970c) {
+                n04Var.mo5125m();
+            }
+            invalidate();
+            return false;
+        }
+        return true;
     }
 }

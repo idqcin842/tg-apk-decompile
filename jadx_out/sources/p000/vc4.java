@@ -1,190 +1,107 @@
 package p000;
 
 import android.content.Context;
-import android.view.View;
-import android.view.ViewGroup;
-import android.widget.FrameLayout;
-import java.util.ArrayList;
+import android.view.ViewPropertyAnimator;
+import android.widget.TextView;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class vc4 extends c49 {
+public final class vc4 extends ie5 {
+
+    /* renamed from: H */
+    public final /* synthetic */ gd4 f78450H;
 
     /* renamed from: r */
-    public final Context f75709r;
+    public final TextView f78451r;
 
     /* renamed from: s */
-    public final byte f75710s;
+    public final uc4 f78452s;
 
     /* renamed from: w */
-    public final /* synthetic */ ad4 f75711w;
+    public int f78453w;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    public vc4(ad4 ad4Var, Context context, int i) {
-        this.f75711w = ad4Var;
-        this.f75709r = context;
-        this.f75710s = i;
-    }
-
-    @Override // p000.p39
-    /* renamed from: F */
-    public final String mo850F(int i) {
-        return null;
-    }
-
-    @Override // p000.p39
-    /* renamed from: G */
-    public final void mo851G(h49 h49Var, float f, int[] iArr) {
-        iArr[0] = 0;
-        iArr[1] = 0;
-    }
-
-    @Override // p000.c49
-    /* renamed from: M */
-    public final int mo2727M(int i) {
-        ad4 ad4Var = this.f75711w;
-        ArrayList arrayList = ad4Var.f1527n;
-        if (i < arrayList.size()) {
-            return ((ArrayList) ad4Var.f1532r.get(arrayList.get(i))).size() + (i == 0 ? 0 : 1);
-        }
-        return 1;
-    }
-
-    @Override // p000.c49
-    /* renamed from: P */
-    public final int mo2729P(int i, int i2) {
-        if (i >= this.f75711w.f1527n.size()) {
-            return 2;
-        }
-        if (i != 0 && i2 == 0) {
-            return 0;
-        }
-        byte b = this.f75710s;
-        return (b == 2 || b == 4) ? 3 : 1;
-    }
-
-    @Override // p000.c49
-    /* renamed from: R */
-    public final int mo2730R() {
-        ad4 ad4Var = this.f75711w;
-        ArrayList arrayList = ad4Var.f1527n;
-        int i = 0;
-        if (arrayList.isEmpty()) {
-            return 0;
-        }
-        int size = arrayList.size();
-        if (!arrayList.isEmpty() && !ad4Var.f1498O) {
-            i = 1;
-        }
-        return size + i;
-    }
-
-    @Override // p000.c49
-    /* renamed from: T */
-    public final View mo2731T(int i, View view) {
-        ArrayList arrayList = this.f75711w.f1527n;
-        if (view == null) {
-            view = new b25(this.f75709r, null);
-            view.setBackgroundColor(gkb.m9656x0(null, gkb.f23766e7, false) & (-218103809));
-        }
-        if (i == 0) {
-            view.setAlpha(0.0f);
-            return view;
-        }
-        if (i < arrayList.size()) {
-            view.setAlpha(1.0f);
-            ((b25) view).setText(s76.m24219e0(((w07) ((ArrayList) r0.f1532r.get((String) arrayList.get(i))).get(0)).f78764k.date, false));
-        }
-        return view;
-    }
-
-    @Override // p000.c49
-    /* renamed from: V */
-    public final boolean mo2732V(int i, int i2, j59 j59Var) {
-        return i == 0 || i2 != 0;
-    }
-
-    @Override // p000.c49
-    /* renamed from: W */
-    public final void mo2733W(int i, int i2, j59 j59Var) {
-        boolean z;
-        ad4 ad4Var = this.f75711w;
-        ArrayList arrayList = ad4Var.f1527n;
-        int i3 = j59Var.f33193f;
-        View view = j59Var.f33188a;
-        if (i3 != 2) {
-            ArrayList arrayList2 = (ArrayList) ad4Var.f1532r.get((String) arrayList.get(i));
-            int i4 = j59Var.f33193f;
-            boolean z2 = false;
-            if (i4 == 0) {
-                ((b25) view).setText(s76.m24219e0(((w07) arrayList2.get(0)).f78764k.date, false));
-                return;
-            }
-            if (i4 != 1) {
-                if (i4 == 3) {
-                    if (i != 0) {
-                        i2--;
-                    }
-                    dba dbaVar = (dba) view;
-                    w07 w07Var = (w07) arrayList2.get(i2);
-                    boolean z3 = dbaVar.getMessage() != null && dbaVar.getMessage().m29052f1() == w07Var.m29052f1();
-                    if (i2 != arrayList2.size() - 1 || (i == arrayList.size() - 1 && ad4Var.f1497N)) {
-                        z2 = true;
-                    }
-                    dbaVar.m5485f(w07Var, z2);
-                    dbaVar.getViewTreeObserver().addOnPreDrawListener(new u02(this, dbaVar, w07Var, z3, (byte) 3));
-                    return;
-                }
-                return;
-            }
-            if (i != 0) {
-                i2--;
-            }
-            hba hbaVar = (hba) view;
-            w07 w07Var2 = (w07) arrayList2.get(i2);
-            if (hbaVar.getMessage() == null || hbaVar.getMessage().m29052f1() != w07Var2.m29052f1()) {
-                z = false;
-            } else {
-                z = false;
-                z2 = true;
-            }
-            if (i2 != arrayList2.size() - 1 || (i == arrayList.size() - 1 && ad4Var.f1497N)) {
-                z = true;
-            }
-            hbaVar.m10419c(w07Var2, z);
-            hbaVar.getViewTreeObserver().addOnPreDrawListener(new u02(this, hbaVar, w07Var2, z2, (byte) 2));
-        }
-    }
-
-    /* JADX WARN: Multi-variable type inference failed */
-    @Override // p000.m49
     /* renamed from: x */
-    public final j59 mo411x(ViewGroup viewGroup, int i) {
-        FrameLayout b25Var;
-        FrameLayout frameLayout;
-        Context context = this.f75709r;
-        if (i == 0) {
-            b25Var = new b25(context, null);
-        } else {
-            if (i != 1) {
-                if (i != 2) {
-                    frameLayout = new uc4(this, context);
-                } else {
-                    fg4 fg4Var = new fg4(context, null);
-                    byte b = this.f75710s;
-                    if (b == 2 || b == 4) {
-                        fg4Var.setViewType(4);
-                    } else {
-                        fg4Var.setViewType(3);
-                    }
-                    fg4Var.setIsSingleCell(true);
-                    frameLayout = fg4Var;
-                }
-                return ws6.m29750h(frameLayout, frameLayout, -1, -2);
-            }
-            b25Var = new hba(2, null, context);
+    public final C0987km f78454x;
+
+    /* renamed from: y */
+    public boolean f78455y;
+
+    /* JADX WARN: Illegal instructions before constructor call */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public vc4(gd4 gd4Var, Context context) {
+        super(context, r2, 22, 15, false, r6);
+        s7e s7eVar;
+        this.f78450H = gd4Var;
+        int i = w7e.f81054F6;
+        s7eVar = ((AbstractC1224e) gd4Var).resourceProvider;
+        TextView textView = new TextView(getContext());
+        this.f78451r = textView;
+        textView.setTextSize(1, 14.0f);
+        z8e.m33887W(textView, w7e.f81992t6, gd4Var.getResourceProvider());
+        textView.setText(x96.m31732M0(gd4Var.getUserConfig().m27352p() ? 2131750538 : 2131750537, null));
+        textView.setGravity(5);
+        int i2 = (x96.f85302a0 ? 3 : 5) | 48;
+        float f = this.f30153b;
+        addView(textView, zch.m33988d(-1, -1.0f, i2, f, 16.66f, f, this.f30154c));
+        textView.setAlpha(0.0f);
+        uc4 uc4Var = new uc4(this, getContext());
+        this.f78452s = uc4Var;
+        this.f78454x = new C0987km(uc4Var, 320L, b03.f3708h, 0);
+        uc4Var.setTextSize(AbstractC0361gm.m8796M(10.0f));
+        uc4Var.setTypeface(AbstractC0361gm.m8940o());
+        uc4Var.setGravity(5);
+        uc4Var.setPadding(AbstractC0361gm.m8796M(4.66f), 0, AbstractC0361gm.m8796M(4.66f), 0);
+        int i3 = x96.f85302a0 ? 3 : 5;
+        float f2 = this.f30153b;
+        addView(uc4Var, zch.m33988d(-1, -1.0f, i3 | 48, f2, 16.66f, f2, this.f30154c));
+    }
+
+    /* renamed from: d */
+    public final void m30019d(int i, boolean z) {
+        gd4 gd4Var = this.f78450H;
+        String m31732M0 = x96.m31732M0(gd4Var.getUserConfig().m27352p() ? 2131750538 : 2131750537, null);
+        TextView textView = this.f78451r;
+        textView.setText(m31732M0);
+        int i2 = 0;
+        boolean z2 = i < 0;
+        if (!z2) {
+            int[] iArr = w7e.f81802l8;
+            i2 = gd4Var.getThemedColor(iArr[i % iArr.length]);
         }
-        frameLayout = b25Var;
-        return ws6.m29750h(frameLayout, frameLayout, -1, -2);
+        this.f78453w = i2;
+        uc4 uc4Var = this.f78452s;
+        if (!z2) {
+            uc4Var.setEmojiColor(i2);
+        }
+        if (!z) {
+            this.f78454x.m14576a(this.f78453w, true);
+        }
+        if (z2 != this.f78455y) {
+            this.f78455y = z2;
+            ViewPropertyAnimator duration = textView.animate().alpha(z2 ? 1.0f : 0.0f).setDuration(320L);
+            b03 b03Var = b03.f3708h;
+            duration.setInterpolator(b03Var).start();
+            uc4Var.animate().alpha(z2 ? 0.0f : 1.0f).setDuration(320L).setInterpolator(b03Var).start();
+        }
+    }
+
+    /* renamed from: e */
+    public final void m30020e(CharSequence charSequence, boolean z) {
+        if (charSequence == null) {
+            charSequence = "";
+        }
+        boolean z2 = false;
+        if (charSequence.length() > 12) {
+            charSequence = charSequence.subSequence(0, 12);
+        }
+        uc4 uc4Var = this.f78452s;
+        CharSequence m28181m = ts3.m28181m(charSequence, uc4Var.getPaint().getFontMetricsInt(), false, null, 0);
+        if (z && !x96.f85302a0) {
+            z2 = true;
+        }
+        uc4Var.m18762c(m28181m, z2, true);
     }
 }

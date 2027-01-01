@@ -1,76 +1,63 @@
 package p000;
 
-import android.content.DialogInterface;
-import android.view.KeyEvent;
-import android.view.View;
-import android.view.Window;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class hy6 implements DialogInterface.OnKeyListener, DialogInterface.OnClickListener, DialogInterface.OnDismissListener, zy6 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class hy6 {
 
     /* renamed from: a */
-    public gy6 f28382a;
+    public byte f28517a = 0;
 
     /* renamed from: b */
-    public DialogInterfaceC1573td f28383b;
+    public boolean f28518b;
 
     /* renamed from: c */
-    public p36 f28384c;
+    public boolean f28519c;
 
-    @Override // p000.zy6
-    /* renamed from: I */
-    public final boolean mo1103I(gy6 gy6Var) {
-        return false;
+    /* renamed from: d */
+    public boolean f28520d;
+
+    /* renamed from: e */
+    public String f28521e;
+
+    /* renamed from: f */
+    public float f28522f;
+
+    /* renamed from: g */
+    public TLRPC.Photo f28523g;
+
+    /* renamed from: h */
+    public TLRPC.Document f28524h;
+
+    /* renamed from: i */
+    public TLRPC.Document f28525i;
+
+    /* renamed from: j */
+    public int f28526j;
+
+    /* renamed from: k */
+    public int f28527k;
+
+    /* renamed from: l */
+    public int f28528l;
+
+    /* renamed from: m */
+    public int f28529m;
+
+    /* renamed from: n */
+    public boolean f28530n;
+
+    /* renamed from: a */
+    public final boolean m11266a() {
+        return this.f28517a == 1;
     }
 
-    @Override // p000.zy6
     /* renamed from: b */
-    public final void mo1113b(gy6 gy6Var, boolean z) {
-        DialogInterfaceC1573td dialogInterfaceC1573td;
-        if ((z || gy6Var == this.f28382a) && (dialogInterfaceC1573td = this.f28383b) != null) {
-            dialogInterfaceC1573td.dismiss();
+    public final boolean m11267b() {
+        if (this.f28517a == 2) {
+            return (this.f28518b || this.f28519c || this.f28520d) ? this.f28524h != null : this.f28523g != null;
         }
-    }
-
-    @Override // android.content.DialogInterface.OnClickListener
-    public final void onClick(DialogInterface dialogInterface, int i) {
-        gy6 gy6Var = this.f28382a;
-        p36 p36Var = this.f28384c;
-        o36 o36Var = p36Var.f56052f;
-        if (o36Var == null) {
-            o36Var = new o36(p36Var);
-            p36Var.f56052f = o36Var;
-        }
-        gy6Var.m9942q(o36Var.getItem(i), null, 0);
-    }
-
-    @Override // android.content.DialogInterface.OnDismissListener
-    public final void onDismiss(DialogInterface dialogInterface) {
-        this.f28384c.mo2028b(this.f28382a, true);
-    }
-
-    @Override // android.content.DialogInterface.OnKeyListener
-    public final boolean onKey(DialogInterface dialogInterface, int i, KeyEvent keyEvent) {
-        Window window;
-        View decorView;
-        KeyEvent.DispatcherState keyDispatcherState;
-        View decorView2;
-        KeyEvent.DispatcherState keyDispatcherState2;
-        gy6 gy6Var = this.f28382a;
-        if (i == 82 || i == 4) {
-            if (keyEvent.getAction() == 0 && keyEvent.getRepeatCount() == 0) {
-                Window window2 = this.f28383b.getWindow();
-                if (window2 != null && (decorView2 = window2.getDecorView()) != null && (keyDispatcherState2 = decorView2.getKeyDispatcherState()) != null) {
-                    keyDispatcherState2.startTracking(keyEvent, this);
-                    return true;
-                }
-            } else if (keyEvent.getAction() == 1 && !keyEvent.isCanceled() && (window = this.f28383b.getWindow()) != null && (decorView = window.getDecorView()) != null && (keyDispatcherState = decorView.getKeyDispatcherState()) != null && keyDispatcherState.isTracking(keyEvent)) {
-                gy6Var.m9928c(true);
-                dialogInterface.dismiss();
-                return true;
-            }
-        }
-        return gy6Var.performShortcut(i, keyEvent, 0);
+        return false;
     }
 }

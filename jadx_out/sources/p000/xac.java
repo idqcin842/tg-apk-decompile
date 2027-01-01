@@ -1,9 +1,47 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public interface xac {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.p005tl.TL_stars;
 
-    /* renamed from: a */
-    public static final n69 f83043a = bl5.m2956u(new ah2((byte) 27));
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class xac extends wac {
+    @Override // p000.wac, org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z) & (-2088961);
+        this.flags = readInt32;
+        this.name_hidden = TLObject.hasFlag(readInt32, 1);
+        this.unsaved = TLObject.hasFlag(this.flags, 32);
+        this.refunded = TLObject.hasFlag(this.flags, 512);
+        this.can_upgrade = TLObject.hasFlag(this.flags, 1024);
+        this.pinned_to_top = TLObject.hasFlag(this.flags, TLObject.FLAG_12);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.from_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        this.date = inputSerializedData.readInt32(z);
+        this.gift = TL_stars.StarGift.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.message = TLRPC.TL_textWithEntities.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.msg_id = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 2048)) {
+            this.saved_id = inputSerializedData.readInt64(z);
+        }
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.convert_stars = inputSerializedData.readInt64(z);
+        }
+        if (TLObject.hasFlag(this.flags, 64)) {
+            this.upgrade_stars = inputSerializedData.readInt64(z);
+        }
+        if (TLObject.hasFlag(this.flags, 128)) {
+            this.can_export_at = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 256)) {
+            this.transfer_stars = inputSerializedData.readInt64(z);
+        }
+    }
 }

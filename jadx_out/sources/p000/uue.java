@@ -1,22 +1,52 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class uue implements lo7 {
+import org.telegram.messenger.web.R;
+import org.telegram.p006ui.UserInfoActivity;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class uue implements twe {
 
     /* renamed from: a */
-    public static final uue f74361a = new uue();
+    public final /* synthetic */ byte f76587a;
 
-    static {
-        eqb.m6874x(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, new ygd(1)), 2)), 3)), 4)));
+    /* renamed from: b */
+    public final /* synthetic */ UserInfoActivity f76588b;
+
+    public /* synthetic */ uue(UserInfoActivity userInfoActivity, byte b) {
+        this.f76587a = b;
+        this.f76588b = userInfoActivity;
     }
 
-    @Override // p000.uy3
+    @Override // p000.twe
     /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    public final void mo153a(Object obj) {
+        byte b = this.f76587a;
+        UserInfoActivity userInfoActivity = this.f76588b;
+        switch (b) {
+            case 0:
+                userInfoActivity.f56218N = (xeb) obj;
+                C1565ta c1565ta = userInfoActivity.f56234y;
+                if (c1565ta != null) {
+                    c1565ta.f31238j3.mo5498O(true);
+                }
+                userInfoActivity.m21368n0(true);
+                break;
+            default:
+                kjb kjbVar = (kjb) obj;
+                if (userInfoActivity.f56219O != kjbVar) {
+                    userInfoActivity.f56219O = kjbVar;
+                    if (kjbVar != null) {
+                        pp2.m23215u(null, 2131751156, q01.m24279b0(userInfoActivity), R.raw.contact_check, 36);
+                    }
+                    userInfoActivity.m21368n0(true);
+                    C1565ta c1565ta2 = userInfoActivity.f56234y;
+                    if (c1565ta2 != null) {
+                        c1565ta2.f31238j3.mo5498O(true);
+                        break;
+                    }
+                }
+                break;
         }
-        throw null;
     }
 }

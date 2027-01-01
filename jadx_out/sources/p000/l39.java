@@ -1,103 +1,66 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorSet;
-import android.animation.ObjectAnimator;
-import android.animation.ValueAnimator;
-import android.util.Property;
-import android.util.SparseArray;
-import android.view.View;
-import android.view.ViewTreeObserver;
-import androidx.recyclerview.widget.RecyclerView;
-import java.util.ArrayList;
-import java.util.HashSet;
+import org.telegram.messenger.ImageReceiver;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class l39 {
+public final class l39 extends k39 {
 
-    /* renamed from: a */
-    public final h49 f38342a;
+    /* renamed from: g0 */
+    public final /* synthetic */ n39 f39604g0;
 
-    /* renamed from: d */
-    public boolean f38345d;
-
-    /* renamed from: e */
-    public final boolean f38346e;
-
-    /* renamed from: b */
-    public final SparseArray f38343b = new SparseArray();
-
-    /* renamed from: c */
-    public final HashSet f38344c = new HashSet();
-
-    /* renamed from: f */
-    public final boolean f38347f = true;
-
-    /* renamed from: g */
-    public final ArrayList f38348g = new ArrayList();
-
-    /* renamed from: h */
-    public final ArrayList f38349h = new ArrayList();
-
-    public l39(h49 h49Var, boolean z) {
-        this.f38342a = h49Var;
-        this.f38346e = z;
-        h49Var.setItemsEnterAnimator(this);
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public l39(n39 n39Var, k39 k39Var, TLRPC.ReactionCount reactionCount, boolean z) {
+        super(k39Var, n39Var.f45699l, n39Var.f45710w, reactionCount, z, n39Var.f45712y);
+        this.f39604g0 = n39Var;
     }
 
-    /* renamed from: a */
-    public final void m14604a() {
-        ArrayList arrayList = this.f38348g;
-        int i = 0;
-        if (!arrayList.isEmpty()) {
-            ArrayList arrayList2 = new ArrayList(arrayList);
-            for (int i2 = 0; i2 < arrayList2.size(); i2++) {
-                ((AnimatorSet) arrayList2.get(i2)).end();
-                ((AnimatorSet) arrayList2.get(i2)).cancel();
-            }
-        }
-        arrayList.clear();
-        while (true) {
-            ArrayList arrayList3 = this.f38349h;
-            int size = arrayList3.size();
-            h49 h49Var = this.f38342a;
-            if (i >= size) {
-                arrayList3.clear();
-                this.f38343b.clear();
-                h49Var.invalidate();
-                this.f38345d = true;
-                return;
-            }
-            h49Var.getViewTreeObserver().removeOnPreDrawListener((ViewTreeObserver.OnPreDrawListener) arrayList3.get(i));
-            i++;
-        }
+    @Override // p000.k39
+    /* renamed from: j */
+    public final float mo14014j() {
+        return this.f39604g0.f45688a;
     }
 
-    /* renamed from: b */
-    public final void m14605b(int i) {
-        h49 h49Var = this.f38342a;
-        int childCount = h49Var.getChildCount();
-        View view = null;
-        for (int i2 = 0; i2 < childCount; i2++) {
-            View childAt = h49Var.getChildAt(i2);
-            if (RecyclerView.m1530S(childAt) >= 0 && (childAt instanceof fg4)) {
-                view = childAt;
-            }
+    @Override // p000.k39
+    /* renamed from: k */
+    public final ImageReceiver mo14015k() {
+        return (ImageReceiver) this.f39604g0.f45673E.get(this.f36003r);
+    }
+
+    @Override // p000.k39
+    /* renamed from: l */
+    public final k7a mo14016l() {
+        return this.f39604g0.f45679K;
+    }
+
+    @Override // p000.k39
+    /* renamed from: m */
+    public final boolean mo14017m() {
+        return this.f39604g0.f45711x.mo1467b4();
+    }
+
+    @Override // p000.k39
+    /* renamed from: n */
+    public final boolean mo14018n() {
+        n39 n39Var = this.f39604g0;
+        int m9922j1 = n39Var.f45711x.m9922j1();
+        long m9914h1 = n39Var.f45711x.m9914h1();
+        i39 i39Var = i39.f29088B;
+        if (i39Var == null) {
+            return false;
         }
-        u49 layoutManager = h49Var.getLayoutManager();
-        if (view != null && layoutManager != null) {
-            h49Var.removeView(view);
-            this.f38344c.add(view);
-            h49Var.addView(view);
-            layoutManager.m26321L(view);
-            Animator ofFloat = this.f38347f ? ObjectAnimator.ofFloat(view, (Property<View, Float>) View.ALPHA, view.getAlpha(), 0.0f) : ValueAnimator.ofFloat(0.0f, 1.0f);
-            ofFloat.addListener(new n98(this, (fg4) view, layoutManager));
-            ofFloat.start();
-            i--;
+        int i = i39Var.f29093a;
+        if (i != 2 && i != 0) {
+            return false;
         }
-        t02 t02Var = new t02(this, (fg4) view, i, (byte) 3);
-        this.f38349h.add(t02Var);
-        h49Var.getViewTreeObserver().addOnPreDrawListener(t02Var);
+        long j = i39Var.f29107o;
+        return ((j != 0 && m9914h1 == j) || m9922j1 == i39Var.f29106n) && i39Var.f29108p.equals(this.f36003r);
+    }
+
+    @Override // p000.k39
+    /* renamed from: o */
+    public final void mo14019o() {
+        this.f39604g0.f45673E.remove(this.f36003r);
     }
 }

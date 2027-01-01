@@ -1,32 +1,52 @@
 package p000;
 
-import java.io.FilterOutputStream;
+import android.content.Context;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class gg7 extends FilterOutputStream {
-    /* renamed from: a */
-    public final void m9412a() {
-        ((FilterOutputStream) this).out.write("0\r\n\r\n".getBytes());
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class gg7 extends s21 {
+
+    /* renamed from: p0 */
+    public final /* synthetic */ byte f22368p0;
+
+    /* renamed from: q0 */
+    public final /* synthetic */ bw0 f22369q0;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ gg7(bw0 bw0Var, Context context, s7e s7eVar, byte b) {
+        super(s7eVar, context, true);
+        this.f22368p0 = b;
+        this.f22369q0 = bw0Var;
     }
 
-    @Override // java.io.FilterOutputStream, java.io.OutputStream
-    public final void write(byte[] bArr, int i, int i2) {
-        if (i2 == 0) {
-            return;
+    @Override // p000.s21
+    /* renamed from: b */
+    public final float mo8466b(float f, float f2) {
+        boolean z;
+        byte b = this.f22368p0;
+        bw0 bw0Var = this.f22369q0;
+        switch (b) {
+            case 0:
+                ig7 ig7Var = (ig7) bw0Var;
+                z = ig7Var.f30410h2 == 0.0f;
+                ig7Var.f30410h2 = f;
+                if (z) {
+                    ig7Var.f30411i2 = new he2(ig7Var, (byte) 2);
+                    ig7Var.m11844V0(false);
+                    break;
+                }
+                break;
+            default:
+                lve lveVar = (lve) bw0Var;
+                z = lveVar.f41833m2 == 0.0f;
+                lveVar.f41833m2 = f;
+                if (z) {
+                    lveVar.f41834n2 = new he2(lveVar, (byte) 4);
+                    lveVar.m15970a1(false);
+                    break;
+                }
+                break;
         }
-        ((FilterOutputStream) this).out.write(String.format("%x\r\n", Integer.valueOf(i2)).getBytes());
-        ((FilterOutputStream) this).out.write(bArr, i, i2);
-        ((FilterOutputStream) this).out.write("\r\n".getBytes());
-    }
-
-    @Override // java.io.FilterOutputStream, java.io.OutputStream
-    public final void write(byte[] bArr) {
-        write(bArr, 0, bArr.length);
-    }
-
-    @Override // java.io.FilterOutputStream, java.io.OutputStream
-    public final void write(int i) {
-        write(new byte[]{(byte) i}, 0, 1);
+        return f;
     }
 }

@@ -1,69 +1,53 @@
 package p000;
 
-import java.util.concurrent.CountDownLatch;
-import org.telegram.tgnet.TLRPC;
+import java.util.ArrayList;
+import java.util.HashSet;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class n74 implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class n74 {
 
     /* renamed from: a */
-    public final /* synthetic */ b84 f44603a;
+    public final String f46013a;
 
     /* renamed from: b */
-    public final /* synthetic */ l74[] f44604b;
+    public final String f46014b;
 
     /* renamed from: c */
-    public final /* synthetic */ TLRPC.Document f44605c;
+    public String f46015c;
 
     /* renamed from: d */
-    public final /* synthetic */ vj5 f44606d;
+    public boolean f46016d;
 
     /* renamed from: e */
-    public final /* synthetic */ Object f44607e;
+    public dk7 f46017e;
 
     /* renamed from: f */
-    public final /* synthetic */ int f44608f;
+    public Boolean f46018f;
+
+    /* renamed from: g */
+    public String f46019g;
 
     /* renamed from: h */
-    public final /* synthetic */ m74 f44609h;
+    public rj7 f46020h;
 
-    /* renamed from: n */
-    public final /* synthetic */ long f44610n;
+    /* renamed from: k */
+    public twe f46023k;
 
-    /* renamed from: r */
-    public final /* synthetic */ boolean f44611r;
+    /* renamed from: m */
+    public Runnable f46025m;
 
-    /* renamed from: s */
-    public final /* synthetic */ int f44612s;
+    /* renamed from: i */
+    public final ArrayList f46021i = new ArrayList();
 
-    /* renamed from: w */
-    public final /* synthetic */ CountDownLatch f44613w;
+    /* renamed from: j */
+    public final HashSet f46022j = new HashSet();
 
-    public /* synthetic */ n74(b84 b84Var, l74[] l74VarArr, TLRPC.Document document, vj5 vj5Var, Object obj, int i, m74 m74Var, long j, boolean z, int i2, CountDownLatch countDownLatch) {
-        this.f44603a = b84Var;
-        this.f44604b = l74VarArr;
-        this.f44605c = document;
-        this.f44606d = vj5Var;
-        this.f44607e = obj;
-        this.f44608f = i;
-        this.f44609h = m74Var;
-        this.f44610n = j;
-        this.f44611r = z;
-        this.f44612s = i2;
-        this.f44613w = countDownLatch;
-    }
+    /* renamed from: l */
+    public final ArrayList f46024l = new ArrayList();
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        TLRPC.Document document = this.f44605c;
-        vj5 vj5Var = this.f44606d;
-        String str = null;
-        TLRPC.TL_fileLocationToBeDeprecated tL_fileLocationToBeDeprecated = (document != null || vj5Var == null) ? null : vj5Var.f76192f;
-        if (document == null && vj5Var != null) {
-            str = "mp4";
-        }
-        this.f44604b[0] = this.f44603a.m2479a0(document, null, null, tL_fileLocationToBeDeprecated, vj5Var, this.f44607e, str, (document != null || vj5Var == null) ? 0L : vj5Var.f76204r, this.f44608f, this.f44609h, this.f44610n, this.f44611r, this.f44612s);
-        this.f44613w.countDown();
+    public n74(String str, String str2) {
+        this.f46013a = str;
+        this.f46014b = str2;
     }
 }

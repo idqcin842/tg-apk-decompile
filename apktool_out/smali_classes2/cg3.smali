@@ -1,179 +1,134 @@
-.class public final synthetic Lcg3;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+.class public final Lcg3;
+.super Ltn4;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Leg3;
+.field public final synthetic O:B
 
 
 # direct methods
-.method public synthetic constructor <init>(Leg3;B)V
+.method public synthetic constructor <init>(Landroid/content/Context;Ls7e;B)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lcg3;->a:B
+    iput-byte p3, p0, Lcg3;->O:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Lcg3;->b:Leg3;
+    invoke-direct {p0, p1, p2}, Ltn4;-><init>(Landroid/content/Context;Ls7e;)V
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 6
-    .line 7
-    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 1
+.method public final dispatchTouchEvent(Landroid/view/MotionEvent;)Z
+    .locals 3
 
     .line 1
-    iget-byte v0, p0, Lcg3;->a:B
+    iget-byte v0, p0, Lcg3;->O:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Lcg3;->b:Leg3;
+    const/4 v1, 0x0
 
     .line 4
+    const/high16 v2, 0x3e800000    # 0.25f
+
     .line 5
+    .line 6
     packed-switch v0, :pswitch_data_0
 
-    .line 6
     .line 7
     .line 8
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 9
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getAction()I
+
     .line 10
     .line 11
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
-
     .line 12
-    .line 13
-    .line 14
-    move-result-object p1
+    move-result v0
 
+    .line 13
+    if-nez v0, :cond_0
+
+    .line 14
     .line 15
-    check-cast p1, Ljava/lang/Float;
+    invoke-virtual {p0}, Landroid/view/View;->getAlpha()F
 
     .line 16
     .line 17
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
-
     .line 18
-    .line 19
-    .line 20
-    move-result p1
+    move-result v0
 
+    .line 19
+    cmpg-float v0, v0, v2
+
+    .line 20
     .line 21
-    iput p1, p0, Leg3;->a:F
+    if-ltz v0, :cond_1
 
     .line 22
     .line 23
-    invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
+    :cond_0
+    invoke-super {p0, p1}, Landroid/widget/FrameLayout;->dispatchTouchEvent(Landroid/view/MotionEvent;)Z
 
     .line 24
     .line 25
     .line 26
-    iget-object p1, p0, Leg3;->c:Lzq2;
+    move-result v1
 
     .line 27
+    :cond_1
+    return v1
+
     .line 28
-    if-eqz p1, :cond_0
+    :pswitch_0
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getAction()I
 
     .line 29
     .line 30
-    iget p0, p0, Leg3;->a:F
-
     .line 31
+    move-result v0
+
     .line 32
-    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+    if-nez v0, :cond_2
 
     .line 33
     .line 34
+    invoke-virtual {p0}, Landroid/view/View;->getAlpha()F
+
     .line 35
-    move-result-object p0
-
     .line 36
-    invoke-interface {p1, p0}, Lzq2;->accept(Ljava/lang/Object;)V
-
     .line 37
-    .line 38
-    .line 39
-    :cond_0
-    return-void
+    move-result v0
 
+    .line 38
+    cmpg-float v0, v0, v2
+
+    .line 39
     .line 40
-    :pswitch_0
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    if-ltz v0, :cond_3
 
     .line 41
     .line 42
+    :cond_2
+    invoke-super {p0, p1}, Landroid/widget/FrameLayout;->dispatchTouchEvent(Landroid/view/MotionEvent;)Z
+
     .line 43
-    move-result-object p1
-
     .line 44
-    check-cast p1, Ljava/lang/Float;
-
     .line 45
+    move-result v1
+
     .line 46
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    :cond_3
+    return v1
 
     .line 47
-    .line 48
-    .line 49
-    move-result p1
-
-    .line 50
-    iput p1, p0, Leg3;->a:F
-
-    .line 51
-    .line 52
-    invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
-
-    .line 53
-    .line 54
-    .line 55
-    iget-object p1, p0, Leg3;->c:Lzq2;
-
-    .line 56
-    .line 57
-    if-eqz p1, :cond_1
-
-    .line 58
-    .line 59
-    iget p0, p0, Leg3;->a:F
-
-    .line 60
-    .line 61
-    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    .line 62
-    .line 63
-    .line 64
-    move-result-object p0
-
-    .line 65
-    invoke-interface {p1, p0}, Lzq2;->accept(Ljava/lang/Object;)V
-
-    .line 66
-    .line 67
-    .line 68
-    :cond_1
-    return-void
-
-    .line 69
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

@@ -1,6 +1,6 @@
 .class public interface abstract Lorg/telegram/messenger/ILocationServiceProvider;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -20,12 +20,12 @@
 
 
 # virtual methods
-.method public abstract checkLocationSettings(Ldg5;Lzq2;)V
+.method public abstract checkLocationSettings(Lli5;Ldr2;)V
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ldg5;",
-            "Lzq2;",
+            "Lli5;",
+            "Ldr2;",
             ")V"
         }
     .end annotation
@@ -34,11 +34,11 @@
 .method public abstract checkServices()Z
 .end method
 
-.method public abstract getLastLocation(Lzq2;)V
+.method public abstract getLastLocation(Ldr2;)V
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzq2;",
+            "Ldr2;",
             ")V"
         }
     .end annotation
@@ -47,14 +47,14 @@
 .method public abstract init(Landroid/content/Context;)V
 .end method
 
-.method public abstract onCreateLocationRequest()Ldg5;
+.method public abstract onCreateLocationRequest()Lli5;
 .end method
 
-.method public abstract onCreateLocationServicesAPI(Landroid/content/Context;Lag5;Lbg5;)Leg5;
+.method public abstract onCreateLocationServicesAPI(Landroid/content/Context;Lii5;Lji5;)Lmi5;
 .end method
 
-.method public abstract removeLocationUpdates(Lcg5;)V
+.method public abstract removeLocationUpdates(Lki5;)V
 .end method
 
-.method public abstract requestLocationUpdates(Ldg5;Lcg5;)V
+.method public abstract requestLocationUpdates(Lli5;Lki5;)V
 .end method

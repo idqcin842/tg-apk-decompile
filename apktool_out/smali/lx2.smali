@@ -1,67 +1,62 @@
 .class public final Llx2;
-.super Low2;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-
-# static fields
-.field public static final synthetic b:I
-
-.field public static final synthetic c:I
+.super Lvw2;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # direct methods
-.method public constructor <init>(Lf1;Ljava/lang/String;)V
+.method public constructor <init>(Ljava/lang/String;Landroid/os/Bundle;)V
     .locals 1
 
     .line 1
-    iget-object p1, p1, Lf1;->a:Ljava/lang/String;
+    const-string v0, "androidx.credentials.TYPE_PUBLIC_KEY_CREDENTIAL"
 
     .line 2
     .line 3
-    const-string v0, "androidx.credentials.TYPE_CREATE_PUBLIC_KEY_CREDENTIAL_DOM_EXCEPTION/"
+    invoke-direct {p0, v0, p2}, Lvw2;-><init>(Ljava/lang/String;Landroid/os/Bundle;)V
 
     .line 4
     .line 5
-    invoke-virtual {v0, p1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
     .line 6
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
     .line 7
     .line 8
-    move-result-object p1
-
     .line 9
-    invoke-direct {p0, p2, p1}, Low2;-><init>(Ljava/lang/CharSequence;Ljava/lang/String;)V
+    move-result p0
 
     .line 10
+    if-eqz p0, :cond_0
+
     .line 11
     .line 12
-    invoke-virtual {p1}, Ljava/lang/String;->length()I
+    :try_start_0
+    new-instance p0, Lorg/json/JSONObject;
 
     .line 13
     .line 14
+    invoke-direct {p0, p1}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
     .line 15
-    move-result p0
-
     .line 16
-    if-lez p0, :cond_0
-
     .line 17
-    .line 18
     return-void
 
-    .line 19
+    .line 18
+    :catch_0
     :cond_0
-    const-string p0, "type must not be empty"
+    const-string p0, "registrationResponseJson must not be empty, and must be a valid JSON"
 
+    .line 19
     .line 20
-    .line 21
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
+    .line 21
     .line 22
     .line 23
-    .line 24
     const/4 p0, 0x0
 
-    .line 25
+    .line 24
     throw p0
 .end method

@@ -1,293 +1,269 @@
 .class public Lorg/telegram/messenger/MediaController;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Landroid/media/AudioManager$OnAudioFocusChangeListener;
-.implements Lvk7;
+.implements Ltm7;
 .implements Landroid/hardware/SensorEventListener;
 
 
 # static fields
-.field public static final W1:Lj$/util/concurrent/ConcurrentHashMap;
+.field public static final N1:Lj$/util/concurrent/ConcurrentHashMap;
 
-.field public static volatile X1:Lorg/telegram/messenger/MediaController;
+.field public static volatile O1:Lorg/telegram/messenger/MediaController;
 
-.field public static Y1:J
+.field public static P1:J
 
-.field public static Z1:Z
+.field public static Q1:Z
 
 
 # instance fields
-.field public final A0:Ljava/lang/Object;
+.field public A0:Lem6;
 
-.field public A1:I
+.field public volatile A1:Lll6;
 
 .field public B0:Z
 
-.field public B1:C
+.field public B1:Z
 
-.field public C0:Z
+.field public C0:Ljava/util/Timer;
 
-.field public C1:B
+.field public C1:Z
 
-.field public D0:Llk6;
+.field public final D0:Ljava/lang/Object;
 
 .field public D1:Z
 
-.field public E:B
+.field public E0:Z
 
-.field public E0:Lf10;
+.field public E1:Lk40;
 
-.field public E1:I
+.field public F0:Z
 
-.field public F:I
+.field public F1:Lyp6;
 
-.field public F0:Lobc;
+.field public G0:Lhm6;
 
-.field public F1:Z
+.field public G1:F
 
-.field public G:I
+.field public H:B
 
-.field public G0:Z
+.field public H0:Le20;
 
-.field public G1:Lt30;
+.field public H1:Landroid/animation/ValueAnimator;
 
-.field public H:J
+.field public I:I
 
-.field public H0:Landroid/view/TextureView;
+.field public I0:Ls0f;
 
-.field public H1:Ldj6;
+.field public final I1:Llc0;
 
-.field public I:J
+.field public J:I
 
-.field public I0:Lil9;
+.field public J0:Z
 
-.field public I1:Z
+.field public J1:Lww;
 
-.field public J:Z
+.field public K:J
 
-.field public J0:Landroid/widget/ImageView;
-
-.field public J1:Z
-
-.field public K:Z
-
-.field public K0:Lorg/telegram/ui/LaunchActivity;
+.field public K0:Landroid/view/TextureView;
 
 .field public K1:Z
 
-.field public L:F
+.field public L:J
 
-.field public L0:Landroid/view/ViewGroup;
+.field public L0:Llm9;
 
-.field public L1:Ll30;
+.field public L1:Lsf4;
 
 .field public M:Z
 
-.field public M0:Lwx;
+.field public M0:Landroid/widget/ImageView;
 
-.field public M1:Lbj6;
+.field public M1:Ljm6;
 
 .field public N:Z
 
-.field public N0:Z
+.field public N0:Lorg/telegram/ui/LaunchActivity;
 
-.field public final N1:Lhk3;
+.field public O:F
 
-.field public O:Z
-
-.field public O0:Landroid/widget/FrameLayout;
-
-.field public final O1:Lhk3;
+.field public O0:Landroid/view/ViewGroup;
 
 .field public P:Z
 
-.field public P0:F
-
-.field public final P1:Lmp3;
+.field public P0:Lny;
 
 .field public Q:Z
 
 .field public Q0:Z
 
-.field public Q1:F
+.field public R:Z
 
-.field public R:F
+.field public R0:Landroid/widget/FrameLayout;
 
-.field public R0:Ly87;
+.field public S:Z
 
-.field public R1:Landroid/animation/ValueAnimator;
+.field public S0:F
 
-.field public final S:[F
+.field public T:Z
 
-.field public final S0:Ljava/util/ArrayList;
+.field public T0:Z
 
-.field public final S1:Lpb0;
+.field public U:F
 
-.field public final T:[F
+.field public U0:Lma7;
 
-.field public final T0:Ljava/util/HashMap;
+.field public final V:[F
 
-.field public T1:Lfw;
+.field public final V0:Ljava/util/ArrayList;
 
-.field public final U:[F
+.field public final W:[F
 
-.field public final U0:Ljava/util/ArrayList;
+.field public final W0:Ljava/util/HashMap;
 
-.field public U1:Z
+.field public final X:[F
 
-.field public V:B
-
-.field public V0:I
-
-.field public V1:Lnk6;
-
-.field public W:Z
-
-.field public W0:Z
-
-.field public X:Z
-
-.field public final X0:[Z
+.field public final X0:Ljava/util/ArrayList;
 
 .field public Y:B
 
-.field public Y0:Z
+.field public Y0:I
 
 .field public Z:Z
 
-.field public Z0:J
+.field public Z0:Z
 
-.field public final a:Lz00;
+.field public final a:Lt10;
 
-.field public final a0:Ljava/util/ArrayList;
+.field public a0:Z
 
-.field public a1:I
+.field public final a1:[Z
 
 .field public final b:Ljava/lang/Object;
 
-.field public b0:Lpk6;
+.field public b0:B
 
-.field public b1:J
+.field public b1:Z
 
 .field public c:Landroid/hardware/SensorManager;
 
-.field public final c0:Ljava/util/ArrayList;
+.field public c0:Z
 
-.field public final c1:[I
+.field public c1:J
 
 .field public d:Landroid/os/PowerManager$WakeLock;
 
-.field public final d0:Ljava/util/HashMap;
+.field public final d0:Ljava/util/ArrayList;
 
-.field public final d1:Lvj6;
+.field public d1:I
 
 .field public e:Landroid/hardware/Sensor;
 
-.field public e0:Z
+.field public e0:Llm6;
 
-.field public e1:Z
+.field public e1:J
 
 .field public f:Landroid/hardware/Sensor;
 
-.field public f0:Ljava/util/ArrayList;
+.field public final f0:Ljava/util/ArrayList;
 
-.field public f1:Landroid/media/AudioRecord;
+.field public final f1:[I
 
-.field public g0:Landroid/util/SparseArray;
+.field public final g0:Ljava/util/HashMap;
 
-.field public g1:Lorg/telegram/tgnet/TLRPC$TL_document;
+.field public final g1:Ltl6;
 
 .field public h:Landroid/hardware/Sensor;
 
 .field public h0:Z
 
-.field public h1:I
+.field public h1:Lorg/telegram/tgnet/TLRPC$TL_document;
 
-.field public i0:Z
+.field public i0:Ljava/util/ArrayList;
 
 .field public i1:I
 
-.field public j0:Lobc;
+.field public j0:Landroid/util/SparseArray;
 
-.field public j1:Ljava/io/File;
+.field public j1:I
 
-.field public k0:Lobc;
+.field public k0:Z
 
 .field public k1:Ljava/io/File;
 
-.field public l0:I
+.field public l0:Z
 
 .field public l1:J
 
-.field public m0:Z
+.field public m0:Ls0f;
 
-.field public m1:I
+.field public m1:J
 
 .field public n:Landroid/hardware/Sensor;
 
-.field public n0:I
+.field public n0:Ls0f;
 
 .field public n1:J
 
-.field public o0:Ljava/lang/String;
+.field public o0:I
 
 .field public o1:J
 
-.field public p0:J
+.field public p0:Z
 
-.field public p1:J
+.field public p1:Lr47;
 
-.field public q0:F
+.field public q0:I
 
-.field public q1:Li37;
+.field public q1:Lh27;
 
 .field public r:Z
 
-.field public r0:F
+.field public r0:Ljava/lang/String;
 
-.field public r1:Lw07;
+.field public r1:Lh27;
 
-.field public s:Lvr1;
+.field public s:Lpr1;
 
-.field public s0:F
+.field public s0:J
 
-.field public s1:Lw07;
+.field public s1:Lorg/telegram/tgnet/tl/TL_stories$StoryItem;
 
 .field public t0:F
 
-.field public t1:Lorg/telegram/tgnet/tl/TL_stories$StoryItem;
+.field public t1:Lr3a;
 
 .field public u0:F
 
-.field public u1:Ls2a;
+.field public final u1:Ljava/lang/Object;
 
-.field public v0:Lw07;
+.field public v0:F
 
-.field public v1:[S
+.field public v1:B
 
 .field public w:Z
 
-.field public w0:Lw07;
+.field public w0:F
 
-.field public w1:J
+.field public w1:Z
 
 .field public x:J
 
-.field public x0:Lik6;
+.field public x0:F
 
-.field public final x1:Ljava/lang/Object;
+.field public x1:I
 
 .field public y:I
 
-.field public y0:Z
+.field public y0:Lh27;
 
-.field public final y1:Ljava/util/ArrayList;
+.field public y1:Z
 
-.field public z0:Ljava/util/Timer;
+.field public z0:Lh27;
 
-.field public final z1:Ljava/nio/ByteBuffer;
+.field public volatile z1:Ls40;
 
 
 # direct methods
@@ -304,7 +280,7 @@
     .line 4
     .line 5
     .line 6
-    sput-object v0, Lorg/telegram/messenger/MediaController;->W1:Lj$/util/concurrent/ConcurrentHashMap;
+    sput-object v0, Lorg/telegram/messenger/MediaController;->N1:Lj$/util/concurrent/ConcurrentHashMap;
 
     .line 7
     .line 8
@@ -312,7 +288,7 @@
 .end method
 
 .method public constructor <init>()V
-    .locals 7
+    .locals 4
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -320,19 +296,19 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lz00;
+    new-instance v0, Lt10;
 
     .line 5
     .line 6
     const/4 v1, 0x1
 
     .line 7
-    invoke-direct {v0, p0, v1}, Lz00;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, v1}, Lt10;-><init>(Ljava/lang/Object;B)V
 
     .line 8
     .line 9
     .line 10
-    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->a:Lz00;
+    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->a:Lt10;
 
     .line 11
     .line 12
@@ -353,7 +329,7 @@
 
     .line 20
     .line 21
-    iput-wide v2, p0, Lorg/telegram/messenger/MediaController;->I:J
+    iput-wide v2, p0, Lorg/telegram/messenger/MediaController;->L:J
 
     .line 22
     .line 23
@@ -361,7 +337,7 @@
 
     .line 24
     .line 25
-    iput v0, p0, Lorg/telegram/messenger/MediaController;->L:F
+    iput v0, p0, Lorg/telegram/messenger/MediaController;->O:F
 
     .line 26
     .line 27
@@ -372,7 +348,7 @@
 
     .line 29
     .line 30
-    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->S:[F
+    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->V:[F
 
     .line 31
     .line 32
@@ -380,7 +356,7 @@
 
     .line 33
     .line 34
-    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->T:[F
+    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->W:[F
 
     .line 35
     .line 36
@@ -388,14 +364,14 @@
 
     .line 37
     .line 38
-    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->U:[F
+    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->X:[F
 
     .line 39
     .line 40
     const/4 v0, 0x0
 
     .line 41
-    iput-byte v0, p0, Lorg/telegram/messenger/MediaController;->Y:B
+    iput-byte v0, p0, Lorg/telegram/messenger/MediaController;->b0:B
 
     .line 42
     .line 43
@@ -408,7 +384,7 @@
     .line 46
     .line 47
     .line 48
-    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->a0:Ljava/util/ArrayList;
+    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->d0:Ljava/util/ArrayList;
 
     .line 49
     .line 50
@@ -421,7 +397,7 @@
     .line 53
     .line 54
     .line 55
-    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->c0:Ljava/util/ArrayList;
+    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
 
     .line 56
     .line 57
@@ -434,30 +410,30 @@
     .line 60
     .line 61
     .line 62
-    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->d0:Ljava/util/HashMap;
+    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->g0:Ljava/util/HashMap;
 
     .line 63
     .line 64
-    iput-boolean v0, p0, Lorg/telegram/messenger/MediaController;->h0:Z
+    iput-boolean v0, p0, Lorg/telegram/messenger/MediaController;->k0:Z
 
     .line 65
     .line 66
-    iput-boolean v0, p0, Lorg/telegram/messenger/MediaController;->i0:Z
+    iput-boolean v0, p0, Lorg/telegram/messenger/MediaController;->l0:Z
 
     .line 67
     .line 68
     const/4 v2, 0x0
 
     .line 69
-    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->j0:Lobc;
+    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
 
     .line 70
     .line 71
-    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->k0:Lobc;
+    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->n0:Ls0f;
 
     .line 72
     .line 73
-    iput v0, p0, Lorg/telegram/messenger/MediaController;->l0:I
+    iput v0, p0, Lorg/telegram/messenger/MediaController;->o0:I
 
     .line 74
     .line 75
@@ -465,23 +441,23 @@
 
     .line 76
     .line 77
-    iput v3, p0, Lorg/telegram/messenger/MediaController;->q0:F
+    iput v3, p0, Lorg/telegram/messenger/MediaController;->t0:F
 
     .line 78
     .line 79
-    iput v3, p0, Lorg/telegram/messenger/MediaController;->r0:F
+    iput v3, p0, Lorg/telegram/messenger/MediaController;->u0:F
 
     .line 80
     .line 81
-    iput v3, p0, Lorg/telegram/messenger/MediaController;->s0:F
+    iput v3, p0, Lorg/telegram/messenger/MediaController;->v0:F
 
     .line 82
     .line 83
-    iput v3, p0, Lorg/telegram/messenger/MediaController;->t0:F
+    iput v3, p0, Lorg/telegram/messenger/MediaController;->w0:F
 
     .line 84
     .line 85
-    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->z0:Ljava/util/Timer;
+    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->C0:Ljava/util/Timer;
 
     .line 86
     .line 87
@@ -494,7 +470,7 @@
     .line 90
     .line 91
     .line 92
-    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->A0:Ljava/lang/Object;
+    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->D0:Ljava/lang/Object;
 
     .line 93
     .line 94
@@ -507,7 +483,7 @@
     .line 97
     .line 98
     .line 99
-    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->S0:Ljava/util/ArrayList;
+    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->V0:Ljava/util/ArrayList;
 
     .line 100
     .line 101
@@ -520,7 +496,7 @@
     .line 104
     .line 105
     .line 106
-    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->T0:Ljava/util/HashMap;
+    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->W0:Ljava/util/HashMap;
 
     .line 107
     .line 108
@@ -533,268 +509,130 @@
     .line 111
     .line 112
     .line 113
-    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->U0:Ljava/util/ArrayList;
+    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->X0:Ljava/util/ArrayList;
 
     .line 114
     .line 115
     const/4 v2, 0x2
 
     .line 116
-    new-array v3, v2, [Z
+    new-array v2, v2, [Z
 
     .line 117
     .line 118
-    fill-array-data v3, :array_0
+    fill-array-data v2, :array_0
 
     .line 119
     .line 120
     .line 121
-    iput-object v3, p0, Lorg/telegram/messenger/MediaController;->X0:[Z
+    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->a1:[Z
 
     .line 122
     .line 123
-    const v3, 0x7fffffff
+    const v2, 0x7fffffff
 
     .line 124
     .line 125
     .line 126
-    filled-new-array {v3, v3}, [I
+    filled-new-array {v2, v2}, [I
 
     .line 127
     .line 128
     .line 129
-    move-result-object v3
+    move-result-object v2
 
     .line 130
-    iput-object v3, p0, Lorg/telegram/messenger/MediaController;->c1:[I
+    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->f1:[I
 
     .line 131
     .line 132
-    new-instance v3, Lvj6;
+    new-instance v2, Ltl6;
 
     .line 133
     .line 134
-    invoke-direct {v3, p0}, Lvj6;-><init>(Lorg/telegram/messenger/MediaController;)V
+    invoke-direct {v2, p0}, Ltl6;-><init>(Lorg/telegram/messenger/MediaController;)V
 
     .line 135
     .line 136
     .line 137
-    iput-object v3, p0, Lorg/telegram/messenger/MediaController;->d1:Lvj6;
+    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->g1:Ltl6;
 
     .line 138
     .line 139
-    const/4 v3, -0x1
+    const/4 v2, -0x1
 
     .line 140
-    iput v3, p0, Lorg/telegram/messenger/MediaController;->h1:I
+    iput v2, p0, Lorg/telegram/messenger/MediaController;->i1:I
 
     .line 141
     .line 142
-    const/16 v3, 0x400
+    new-instance v2, Ljava/lang/Object;
 
     .line 143
     .line 144
-    new-array v3, v3, [S
+    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
 
     .line 145
     .line 146
-    iput-object v3, p0, Lorg/telegram/messenger/MediaController;->v1:[S
-
     .line 147
+    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->u1:Ljava/lang/Object;
+
     .line 148
-    new-instance v3, Ljava/lang/Object;
-
     .line 149
+    new-instance v2, Llc0;
+
     .line 150
-    invoke-direct {v3}, Ljava/lang/Object;-><init>()V
-
     .line 151
-    .line 152
-    .line 153
-    iput-object v3, p0, Lorg/telegram/messenger/MediaController;->x1:Ljava/lang/Object;
+    const/4 v3, 0x7
 
+    .line 152
+    invoke-direct {v2, p0, v3}, Llc0;-><init>(Ljava/lang/Object;B)V
+
+    .line 153
     .line 154
     .line 155
-    new-instance v3, Ljava/util/ArrayList;
+    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->I1:Llc0;
 
     .line 156
     .line 157
-    invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
+    sget-object v2, Lorg/telegram/messenger/Utilities;->e:Lwl3;
 
     .line 158
     .line 159
+    new-instance v3, Lkl6;
+
     .line 160
-    iput-object v3, p0, Lorg/telegram/messenger/MediaController;->y1:Ljava/util/ArrayList;
-
     .line 161
-    .line 162
-    const/16 v3, 0x500
+    invoke-direct {v3, p0, v0}, Lkl6;-><init>(Lorg/telegram/messenger/MediaController;B)V
 
+    .line 162
     .line 163
     .line 164
-    iput v3, p0, Lorg/telegram/messenger/MediaController;->A1:I
+    invoke-virtual {v2, v3}, Lwl3;->b(Ljava/lang/Runnable;)V
 
     .line 165
     .line 166
-    const v3, 0xbb80
-
     .line 167
+    new-instance v0, Lkl6;
+
     .line 168
     .line 169
-    iput-char v3, p0, Lorg/telegram/messenger/MediaController;->B1:C
+    invoke-direct {v0, p0, v1}, Lkl6;-><init>(Lorg/telegram/messenger/MediaController;B)V
 
     .line 170
     .line 171
-    new-instance v3, Lmp3;
-
     .line 172
-    .line 173
-    const/16 v4, 0x1a
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
+    .line 173
     .line 174
     .line 175
-    invoke-direct {v3, p0, v4}, Lmp3;-><init>(Ljava/lang/Object;B)V
-
-    .line 176
-    .line 177
-    .line 178
-    iput-object v3, p0, Lorg/telegram/messenger/MediaController;->P1:Lmp3;
-
-    .line 179
-    .line 180
-    new-instance v3, Lpb0;
-
-    .line 181
-    .line 182
-    const/16 v4, 0x8
-
-    .line 183
-    .line 184
-    invoke-direct {v3, p0, v4}, Lpb0;-><init>(Ljava/lang/Object;B)V
-
-    .line 185
-    .line 186
-    .line 187
-    iput-object v3, p0, Lorg/telegram/messenger/MediaController;->S1:Lpb0;
-
-    .line 188
-    .line 189
-    new-instance v3, Lhk3;
-
-    .line 190
-    .line 191
-    const-string v4, "recordQueue"
-
-    .line 192
-    .line 193
-    invoke-direct {v3, v4}, Lhk3;-><init>(Ljava/lang/String;)V
-
-    .line 194
-    .line 195
-    .line 196
-    iput-object v3, p0, Lorg/telegram/messenger/MediaController;->N1:Lhk3;
-
-    .line 197
-    .line 198
-    const/16 v4, 0xa
-
-    .line 199
-    .line 200
-    invoke-virtual {v3, v4}, Ljava/lang/Thread;->setPriority(I)V
-
-    .line 201
-    .line 202
-    .line 203
-    new-instance v5, Lhk3;
-
-    .line 204
-    .line 205
-    const-string v6, "fileEncodingQueue"
-
-    .line 206
-    .line 207
-    invoke-direct {v5, v6}, Lhk3;-><init>(Ljava/lang/String;)V
-
-    .line 208
-    .line 209
-    .line 210
-    iput-object v5, p0, Lorg/telegram/messenger/MediaController;->O1:Lhk3;
-
-    .line 211
-    .line 212
-    invoke-virtual {v5, v4}, Ljava/lang/Thread;->setPriority(I)V
-
-    .line 213
-    .line 214
-    .line 215
-    new-instance v4, Lzi6;
-
-    .line 216
-    .line 217
-    invoke-direct {v4, p0, v0}, Lzi6;-><init>(Lorg/telegram/messenger/MediaController;B)V
-
-    .line 218
-    .line 219
-    .line 220
-    invoke-virtual {v3, v4}, Lhk3;->b(Ljava/lang/Runnable;)V
-
-    .line 221
-    .line 222
-    .line 223
-    sget-object v0, Lorg/telegram/messenger/Utilities;->e:Lhk3;
-
-    .line 224
-    .line 225
-    new-instance v3, Lzi6;
-
-    .line 226
-    .line 227
-    invoke-direct {v3, p0, v1}, Lzi6;-><init>(Lorg/telegram/messenger/MediaController;B)V
-
-    .line 228
-    .line 229
-    .line 230
-    invoke-virtual {v0, v3}, Lhk3;->b(Ljava/lang/Runnable;)V
-
-    .line 231
-    .line 232
-    .line 233
-    const/16 v0, 0x780
-
-    .line 234
-    .line 235
-    invoke-static {v0}, Ljava/nio/ByteBuffer;->allocateDirect(I)Ljava/nio/ByteBuffer;
-
-    .line 236
-    .line 237
-    .line 238
-    move-result-object v0
-
-    .line 239
-    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->z1:Ljava/nio/ByteBuffer;
-
-    .line 240
-    .line 241
-    new-instance v0, Lzi6;
-
-    .line 242
-    .line 243
-    invoke-direct {v0, p0, v2}, Lzi6;-><init>(Lorg/telegram/messenger/MediaController;B)V
-
-    .line 244
-    .line 245
-    .line 246
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
-
-    .line 247
-    .line 248
-    .line 249
     return-void
 
-    .line 250
+    .line 176
     nop
 
-    .line 251
+    .line 177
     :array_0
     .array-data 1
         0x0t
@@ -802,7 +640,7 @@
     .end array-data
 .end method
 
-.method public static C(Ljava/lang/String;)I
+.method public static B(Ljava/lang/String;)I
     .locals 1
 
     .line 1
@@ -850,7 +688,7 @@
     move-exception p0
 
     .line 21
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 22
     .line 23
@@ -874,7 +712,7 @@
     move-exception v0
 
     .line 30
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 31
     .line 32
@@ -979,7 +817,7 @@
     move-exception v0
 
     .line 41
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 42
     .line 43
@@ -1004,7 +842,7 @@
 
     .line 50
     :try_start_3
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
@@ -1030,7 +868,7 @@
     move-exception p0
 
     .line 60
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 61
     .line 62
@@ -1063,7 +901,7 @@
     move-exception v0
 
     .line 72
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 73
     .line 74
@@ -1073,222 +911,7 @@
     throw p0
 .end method
 
-.method public static L(Landroid/net/Uri;)Z
-    .locals 4
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    const/4 v1, 0x0
-
-    .line 3
-    :try_start_0
-    sget-object v2, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
-
-    .line 4
-    .line 5
-    invoke-virtual {v2}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object v2
-
-    .line 9
-    invoke-virtual {v2, p0}, Landroid/content/ContentResolver;->openInputStream(Landroid/net/Uri;)Ljava/io/InputStream;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object v1
-
-    .line 13
-    const/16 p0, 0xc
-
-    .line 14
-    .line 15
-    new-array v2, p0, [B
-
-    .line 16
-    .line 17
-    invoke-virtual {v1, v2, v0, p0}, Ljava/io/InputStream;->read([BII)I
-
-    .line 18
-    .line 19
-    .line 20
-    move-result v3
-
-    .line 21
-    if-ne v3, p0, :cond_0
-
-    .line 22
-    .line 23
-    new-instance p0, Ljava/lang/String;
-
-    .line 24
-    .line 25
-    invoke-direct {p0, v2}, Ljava/lang/String;-><init>([B)V
-
-    .line 26
-    .line 27
-    .line 28
-    invoke-virtual {p0}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
-
-    .line 29
-    .line 30
-    .line 31
-    move-result-object p0
-
-    .line 32
-    const-string v2, "riff"
-
-    .line 33
-    .line 34
-    invoke-virtual {p0, v2}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
-
-    .line 35
-    .line 36
-    .line 37
-    move-result v2
-
-    .line 38
-    if-eqz v2, :cond_0
-
-    .line 39
-    .line 40
-    const-string v2, "webp"
-
-    .line 41
-    .line 42
-    invoke-virtual {p0, v2}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
-
-    .line 43
-    .line 44
-    .line 45
-    move-result p0
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_1
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 46
-    if-eqz p0, :cond_0
-
-    .line 47
-    .line 48
-    const/4 p0, 0x1
-
-    .line 49
-    :try_start_1
-    invoke-virtual {v1}, Ljava/io/InputStream;->close()V
-    :try_end_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
-
-    .line 50
-    .line 51
-    .line 52
-    return p0
-
-    .line 53
-    :catch_0
-    move-exception v0
-
-    .line 54
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
-
-    .line 55
-    .line 56
-    .line 57
-    return p0
-
-    .line 58
-    :cond_0
-    :try_start_2
-    invoke-virtual {v1}, Ljava/io/InputStream;->close()V
-    :try_end_2
-    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_2
-
-    .line 59
-    .line 60
-    .line 61
-    return v0
-
-    .line 62
-    :catch_1
-    move-exception p0
-
-    .line 63
-    :try_start_3
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_0
-
-    .line 64
-    .line 65
-    .line 66
-    if-eqz v1, :cond_1
-
-    .line 67
-    .line 68
-    :try_start_4
-    invoke-virtual {v1}, Ljava/io/InputStream;->close()V
-    :try_end_4
-    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_2
-
-    .line 69
-    .line 70
-    .line 71
-    goto :goto_0
-
-    .line 72
-    :catch_2
-    move-exception p0
-
-    .line 73
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
-
-    .line 74
-    .line 75
-    .line 76
-    :cond_1
-    :goto_0
-    return v0
-
-    .line 77
-    :catchall_0
-    move-exception p0
-
-    .line 78
-    if-eqz v1, :cond_2
-
-    .line 79
-    .line 80
-    :try_start_5
-    invoke-virtual {v1}, Ljava/io/InputStream;->close()V
-    :try_end_5
-    .catch Ljava/lang/Exception; {:try_start_5 .. :try_end_5} :catch_3
-
-    .line 81
-    .line 82
-    .line 83
-    goto :goto_1
-
-    .line 84
-    :catch_3
-    move-exception v0
-
-    .line 85
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
-
-    .line 86
-    .line 87
-    .line 88
-    :cond_2
-    :goto_1
-    throw p0
-.end method
-
-.method public static M0(Ljava/io/File;Ljava/io/File;Ljava/io/OutputStream;[Z)V
+.method public static G0(Ljava/io/File;Ljava/io/File;Ljava/io/OutputStream;[Z)V
     .locals 8
 
     .line 1
@@ -1312,7 +935,7 @@
 
     .line 10
     .line 11
-    invoke-static {v1, v2, v3, v4}, Lbi8;->l(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2, v3, v4}, Ltj8;->m(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 12
     .line 13
@@ -1684,7 +1307,7 @@
 
     .line 182
     .line 183
-    invoke-static {v3, p0}, Lug9;->j(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v3, p0}, Lkx8;->m(ILjava/lang/String;)Ljava/lang/String;
 
     .line 184
     .line 185
@@ -1692,7 +1315,7 @@
     move-result-object p0
 
     .line 187
-    invoke-static {p0}, Lt53;->c(Ljava/lang/String;)V
+    invoke-static {p0}, Lru3;->d(Ljava/lang/String;)V
 
     .line 188
     .line 189
@@ -1700,7 +1323,222 @@
     return-void
 .end method
 
-.method public static R()V
+.method public static L(Landroid/net/Uri;)Z
+    .locals 4
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    const/4 v1, 0x0
+
+    .line 3
+    :try_start_0
+    sget-object v2, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
+
+    .line 4
+    .line 5
+    invoke-virtual {v2}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v2
+
+    .line 9
+    invoke-virtual {v2, p0}, Landroid/content/ContentResolver;->openInputStream(Landroid/net/Uri;)Ljava/io/InputStream;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v1
+
+    .line 13
+    const/16 p0, 0xc
+
+    .line 14
+    .line 15
+    new-array v2, p0, [B
+
+    .line 16
+    .line 17
+    invoke-virtual {v1, v2, v0, p0}, Ljava/io/InputStream;->read([BII)I
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v3
+
+    .line 21
+    if-ne v3, p0, :cond_0
+
+    .line 22
+    .line 23
+    new-instance p0, Ljava/lang/String;
+
+    .line 24
+    .line 25
+    invoke-direct {p0, v2}, Ljava/lang/String;-><init>([B)V
+
+    .line 26
+    .line 27
+    .line 28
+    invoke-virtual {p0}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object p0
+
+    .line 32
+    const-string v2, "riff"
+
+    .line 33
+    .line 34
+    invoke-virtual {p0, v2}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    .line 35
+    .line 36
+    .line 37
+    move-result v2
+
+    .line 38
+    if-eqz v2, :cond_0
+
+    .line 39
+    .line 40
+    const-string v2, "webp"
+
+    .line 41
+    .line 42
+    invoke-virtual {p0, v2}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    .line 43
+    .line 44
+    .line 45
+    move-result p0
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_1
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 46
+    if-eqz p0, :cond_0
+
+    .line 47
+    .line 48
+    const/4 p0, 0x1
+
+    .line 49
+    :try_start_1
+    invoke-virtual {v1}, Ljava/io/InputStream;->close()V
+    :try_end_1
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
+
+    .line 50
+    .line 51
+    .line 52
+    return p0
+
+    .line 53
+    :catch_0
+    move-exception v0
+
+    .line 54
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
+
+    .line 55
+    .line 56
+    .line 57
+    return p0
+
+    .line 58
+    :cond_0
+    :try_start_2
+    invoke-virtual {v1}, Ljava/io/InputStream;->close()V
+    :try_end_2
+    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_2
+
+    .line 59
+    .line 60
+    .line 61
+    return v0
+
+    .line 62
+    :catch_1
+    move-exception p0
+
+    .line 63
+    :try_start_3
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_0
+
+    .line 64
+    .line 65
+    .line 66
+    if-eqz v1, :cond_1
+
+    .line 67
+    .line 68
+    :try_start_4
+    invoke-virtual {v1}, Ljava/io/InputStream;->close()V
+    :try_end_4
+    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_2
+
+    .line 69
+    .line 70
+    .line 71
+    goto :goto_0
+
+    .line 72
+    :catch_2
+    move-exception p0
+
+    .line 73
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
+
+    .line 74
+    .line 75
+    .line 76
+    :cond_1
+    :goto_0
+    return v0
+
+    .line 77
+    :catchall_0
+    move-exception p0
+
+    .line 78
+    if-eqz v1, :cond_2
+
+    .line 79
+    .line 80
+    :try_start_5
+    invoke-virtual {v1}, Ljava/io/InputStream;->close()V
+    :try_end_5
+    .catch Ljava/lang/Exception; {:try_start_5 .. :try_end_5} :catch_3
+
+    .line 81
+    .line 82
+    .line 83
+    goto :goto_1
+
+    .line 84
+    :catch_3
+    move-exception v0
+
+    .line 85
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
+
+    .line 86
+    .line 87
+    .line 88
+    :cond_2
+    :goto_1
+    throw p0
+.end method
+
+.method public static M()V
     .locals 2
 
     .line 1
@@ -1724,19 +1562,19 @@
 
     .line 10
     .line 11
-    new-instance v0, Lwb6;
+    new-instance v0, Lcf6;
 
     .line 12
     .line 13
-    const/4 v1, 0x4
+    const/4 v1, 0x2
 
     .line 14
-    invoke-direct {v0, v1}, Lwb6;-><init>(B)V
+    invoke-direct {v0, v1}, Lcf6;-><init>(B)V
 
     .line 15
     .line 16
     .line 17
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 18
     .line 19
@@ -1745,7 +1583,7 @@
 
     .line 21
     :cond_0
-    invoke-static {}, Lbq4;->a()Lbq4;
+    invoke-static {}, Lcs4;->a()Lcs4;
 
     .line 22
     .line 23
@@ -1756,7 +1594,7 @@
     const/4 v1, 0x0
 
     .line 26
-    invoke-virtual {v0, v1}, Lbq4;->b(I)V
+    invoke-virtual {v0, v1}, Lcs4;->b(I)V
 
     .line 27
     .line 28
@@ -1764,7 +1602,7 @@
     return-void
 .end method
 
-.method public static T(IIIII)I
+.method public static O(IIIII)I
     .locals 5
 
     .line 1
@@ -1933,7 +1771,7 @@
 
     .line 76
     .line 77
-    invoke-static {v1, v3, p1, v2}, Leqb;->B(FFFF)F
+    invoke-static {v1, v3, p1, v2}, Llbb;->C(FFFF)F
 
     .line 78
     .line 79
@@ -1993,25 +1831,7 @@
     return p0
 .end method
 
-.method public static bridge synthetic a(Lorg/telegram/messenger/MediaController;Ljava/nio/ByteBuffer;I)I
-    .locals 0
-
-    .line 1
-    invoke-direct {p0, p1, p2}, Lorg/telegram/messenger/MediaController;->writeFrame(Ljava/nio/ByteBuffer;I)I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static native cropOpusFile(Ljava/lang/String;Ljava/lang/String;JJ)Z
-.end method
-
-.method public static f0(Ljava/lang/String;Ljava/lang/String;Landroid/content/Context;Lv8c;)V
+.method public static a0(Ljava/lang/String;Ljava/lang/String;Landroid/content/Context;Ltwe;)V
     .locals 8
 
     .line 1
@@ -2096,7 +1916,7 @@
     const/4 p1, 0x0
 
     .line 42
-    invoke-static {p0, p1}, Lnl;->J1(Landroid/net/Uri;I)Z
+    invoke-static {p0, p1}, Lgm;->L1(Landroid/net/Uri;I)Z
 
     .line 43
     .line 44
@@ -2116,7 +1936,7 @@
     move-result-object p0
 
     .line 52
-    invoke-static {p0, p1}, Lnl;->J1(Landroid/net/Uri;I)Z
+    invoke-static {p0, p1}, Lgm;->L1(Landroid/net/Uri;I)Z
 
     .line 53
     .line 54
@@ -2147,24 +1967,24 @@
 
     .line 66
     :try_start_0
-    new-instance v0, Lsd;
+    new-instance v0, Lve;
 
     .line 67
     .line 68
     const/4 v5, 0x2
 
     .line 69
-    invoke-direct {v0, v5, v1, p2}, Lsd;-><init>(ILckb;Landroid/content/Context;)V
+    invoke-direct {v0, v5, v1, p2}, Lve;-><init>(ILs7e;Landroid/content/Context;)V
 
     .line 70
     .line 71
     .line 72
-    const p2, 0x7f0fe6ab    # 1.912773E38f
+    const p2, 0x7f0fe642
 
     .line 73
     .line 74
     .line 75
-    invoke-static {p2, v1}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, v1}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 76
     .line 77
@@ -2172,43 +1992,43 @@
     move-result-object p2
 
     .line 79
-    invoke-virtual {v0, p2}, Lsd;->p(Ljava/lang/String;)V
+    invoke-virtual {v0, p2}, Lve;->n(Ljava/lang/String;)V
 
     .line 80
     .line 81
     .line 82
-    invoke-virtual {v0, p1}, Landroid/app/Dialog;->setCanceledOnTouchOutside(Z)V
+    invoke-virtual {v0, p1}, Lve;->setCanceledOnTouchOutside(Z)V
 
     .line 83
     .line 84
     .line 85
-    invoke-virtual {v0, p0}, Landroid/app/Dialog;->setCancelable(Z)V
+    invoke-virtual {v0, p0}, Lve;->setCancelable(Z)V
 
     .line 86
     .line 87
     .line 88
-    new-instance p1, Lxk1;
+    new-instance p1, Ldl1;
 
     .line 89
     .line 90
     const/4 p2, 0x3
 
     .line 91
-    invoke-direct {p1, v4, p2}, Lxk1;-><init>([ZB)V
+    invoke-direct {p1, v4, p2}, Ldl1;-><init>([ZB)V
 
     .line 92
     .line 93
     .line 94
-    invoke-virtual {v0, p1}, Lsd;->setOnCancelListener(Landroid/content/DialogInterface$OnCancelListener;)V
+    invoke-virtual {v0, p1}, Lve;->setOnCancelListener(Landroid/content/DialogInterface$OnCancelListener;)V
 
     .line 95
     .line 96
     .line 97
-    new-instance p1, Lgj6;
+    new-instance p1, Lml6;
 
     .line 98
     .line 99
-    invoke-direct {p1, v7, v0, p0}, Lgj6;-><init>([ZLsd;B)V
+    invoke-direct {p1, v7, v0, p0}, Lml6;-><init>([ZLve;B)V
 
     .line 100
     .line 101
@@ -2217,7 +2037,7 @@
 
     .line 103
     .line 104
-    invoke-static {p1, v5, v6}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    invoke-static {p1, v5, v6}, Lgm;->i3(Ljava/lang/Runnable;J)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -2237,7 +2057,7 @@
     move-object p0, v0
 
     .line 111
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 112
     .line 113
@@ -2250,14 +2070,14 @@
 
     .line 116
     .line 117
-    new-instance v1, Lr57;
+    new-instance v1, Lu67;
 
     .line 118
     .line 119
     move-object v5, p3
 
     .line 120
-    invoke-direct/range {v1 .. v7}, Lr57;-><init>(Ljava/io/File;Ljava/io/File;[ZLv8c;Lsd;[Z)V
+    invoke-direct/range {v1 .. v7}, Lu67;-><init>(Ljava/io/File;Ljava/io/File;[ZLtwe;Lve;[Z)V
 
     .line 121
     .line 122
@@ -2294,7 +2114,7 @@
     move-object v3, p2
 
     .line 136
-    invoke-static/range {v2 .. v7}, Lorg/telegram/messenger/MediaController;->g0(Ljava/lang/String;Landroid/content/Context;ILjava/lang/String;Ljava/lang/String;Lv8c;)V
+    invoke-static/range {v2 .. v7}, Lorg/telegram/messenger/MediaController;->b0(Ljava/lang/String;Landroid/content/Context;ILjava/lang/String;Ljava/lang/String;Ltwe;)V
 
     .line 137
     .line 138
@@ -2303,8 +2123,8 @@
     return-void
 .end method
 
-.method public static g0(Ljava/lang/String;Landroid/content/Context;ILjava/lang/String;Ljava/lang/String;Lv8c;)V
-    .locals 12
+.method public static b0(Ljava/lang/String;Landroid/content/Context;ILjava/lang/String;Ljava/lang/String;Ltwe;)V
+    .locals 14
 
     .line 1
     if-eqz p0, :cond_2
@@ -2320,29 +2140,29 @@
     .line 6
     .line 7
     .line 8
-    move-result v0
+    move-result v1
 
     .line 9
-    const/4 v1, 0x0
-
-    .line 10
     const/4 v2, 0x0
 
+    .line 10
+    const/4 v3, 0x0
+
     .line 11
-    if-nez v0, :cond_0
+    if-nez v1, :cond_0
 
     .line 12
     .line 13
-    new-instance v0, Ljava/io/File;
+    new-instance v1, Ljava/io/File;
 
     .line 14
     .line 15
-    invoke-direct {v0, p0}, Ljava/io/File;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, p0}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
     .line 16
     .line 17
     .line 18
-    invoke-virtual {v0}, Ljava/io/File;->exists()Z
+    invoke-virtual {v1}, Ljava/io/File;->exists()Z
 
     .line 19
     .line 20
@@ -2354,7 +2174,7 @@
 
     .line 23
     .line 24
-    invoke-static {v0}, Landroid/net/Uri;->fromFile(Ljava/io/File;)Landroid/net/Uri;
+    invoke-static {v1}, Landroid/net/Uri;->fromFile(Ljava/io/File;)Landroid/net/Uri;
 
     .line 25
     .line 26
@@ -2362,7 +2182,7 @@
     move-result-object p0
 
     .line 28
-    invoke-static {p0, v1}, Lnl;->J1(Landroid/net/Uri;I)Z
+    invoke-static {p0, v2}, Lgm;->L1(Landroid/net/Uri;I)Z
 
     .line 29
     .line 30
@@ -2374,45 +2194,45 @@
 
     .line 33
     .line 34
-    move-object v5, v0
+    move-object v6, v1
 
     .line 35
     goto :goto_0
 
     .line 36
     :cond_0
-    move-object v5, v2
+    move-object v6, v3
 
     .line 37
     :goto_0
-    if-eqz v5, :cond_2
+    if-eqz v6, :cond_2
 
     .line 38
     .line 39
     const/4 p0, 0x1
 
     .line 40
-    new-array v8, p0, [Z
+    new-array v9, p0, [Z
 
     .line 41
     .line 42
-    aput-boolean v1, v8, v1
+    aput-boolean v2, v9, v2
 
     .line 43
     .line 44
-    invoke-virtual {v5}, Ljava/io/File;->exists()Z
+    invoke-virtual {v6}, Ljava/io/File;->exists()Z
 
     .line 45
     .line 46
     .line 47
-    move-result v0
+    move-result v1
 
     .line 48
-    if-eqz v0, :cond_2
+    if-eqz v1, :cond_2
 
     .line 49
     .line 50
-    new-array v11, p0, [Z
+    new-array v12, p0, [Z
 
     .line 51
     .line 52
@@ -2421,81 +2241,81 @@
     .line 53
     .line 54
     :try_start_0
-    new-instance v0, Lsd;
+    new-instance v1, Lve;
 
     .line 55
     .line 56
-    const/4 v3, 0x2
+    const/4 v4, 0x2
 
     .line 57
-    invoke-direct {v0, v3, v2, p1}, Lsd;-><init>(ILckb;Landroid/content/Context;)V
+    invoke-direct {v1, v4, v3, p1}, Lve;-><init>(ILs7e;Landroid/content/Context;)V
 
     .line 58
     .line 59
     .line 60
-    const p1, 0x7f0fe6ab    # 1.912773E38f
+    const v0, 0x7f0fe642
 
     .line 61
     .line 62
     .line 63
-    invoke-static {p1, v2}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v3}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 64
     .line 65
     .line 66
-    move-result-object p1
+    move-result-object v0
 
     .line 67
-    invoke-virtual {v0, p1}, Lsd;->p(Ljava/lang/String;)V
+    invoke-virtual {v1, v0}, Lve;->n(Ljava/lang/String;)V
 
     .line 68
     .line 69
     .line 70
-    invoke-virtual {v0, v1}, Landroid/app/Dialog;->setCanceledOnTouchOutside(Z)V
+    invoke-virtual {v1, v2}, Lve;->setCanceledOnTouchOutside(Z)V
 
     .line 71
     .line 72
     .line 73
-    invoke-virtual {v0, p0}, Landroid/app/Dialog;->setCancelable(Z)V
+    invoke-virtual {v1, p0}, Lve;->setCancelable(Z)V
 
     .line 74
     .line 75
     .line 76
-    new-instance p0, Lxk1;
+    new-instance p0, Ldl1;
 
     .line 77
     .line 78
-    invoke-direct {p0, v8, v3}, Lxk1;-><init>([ZB)V
+    invoke-direct {p0, v9, v4}, Ldl1;-><init>([ZB)V
 
     .line 79
     .line 80
     .line 81
-    invoke-virtual {v0, p0}, Lsd;->setOnCancelListener(Landroid/content/DialogInterface$OnCancelListener;)V
+    invoke-virtual {v1, p0}, Lve;->setOnCancelListener(Landroid/content/DialogInterface$OnCancelListener;)V
 
     .line 82
     .line 83
     .line 84
-    new-instance p0, Lgj6;
+    new-instance p0, Lml6;
 
     .line 85
     .line 86
-    invoke-direct {p0, v11, v0, v1}, Lgj6;-><init>([ZLsd;B)V
+    invoke-direct {p0, v12, v1, v2}, Lml6;-><init>([ZLve;B)V
 
     .line 87
     .line 88
     .line 89
-    const-wide/16 v3, 0xfa
+    const-wide/16 v4, 0xfa
 
     .line 90
     .line 91
-    invoke-static {p0, v3, v4}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    invoke-static {p0, v4, v5}, Lgm;->i3(Ljava/lang/Runnable;J)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 92
     .line 93
     .line 94
-    move-object v7, v0
+    move-object v8, v1
 
     .line 95
     goto :goto_1
@@ -2508,13 +2328,13 @@
     move-object p0, v0
 
     .line 98
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 99
     .line 100
     .line 101
     :cond_1
-    move-object v7, v2
+    move-object v8, v3
 
     .line 102
     :goto_1
@@ -2522,47 +2342,49 @@
 
     .line 103
     .line 104
-    new-instance v3, Lgh0;
+    new-instance v4, Lfi0;
 
     .line 105
     .line 106
-    move v4, p2
+    const/4 v13, 0x4
 
     .line 107
-    move-object v6, p3
+    move/from16 v5, p2
 
     .line 108
-    move-object/from16 v9, p4
-
     .line 109
+    move-object/from16 v7, p3
+
     .line 110
-    move-object/from16 v10, p5
-
     .line 111
-    .line 112
-    invoke-direct/range {v3 .. v11}, Lgh0;-><init>(ILjava/io/File;Ljava/lang/String;Lsd;[ZLjava/lang/String;Lv8c;[Z)V
+    move-object/from16 v10, p4
 
+    .line 112
     .line 113
+    move-object/from16 v11, p5
+
     .line 114
     .line 115
-    invoke-direct {p0, v3}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
+    invoke-direct/range {v4 .. v13}, Lfi0;-><init>(ILjava/lang/Object;Ljava/io/Serializable;Landroid/app/Dialog;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 116
     .line 117
     .line 118
-    invoke-virtual {p0}, Ljava/lang/Thread;->start()V
+    invoke-direct {p0, v4}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
 
     .line 119
     .line 120
     .line 121
+    invoke-virtual {p0}, Ljava/lang/Thread;->start()V
+
+    .line 122
+    .line 123
+    .line 124
     :cond_2
     return-void
 .end method
 
-.method public static native getWaveform(Ljava/lang/String;)[B
-.end method
-
-.method public static h0(ILjava/io/File;Ljava/lang/String;)Landroid/net/Uri;
+.method public static c0(ILjava/io/File;Ljava/lang/String;)Landroid/net/Uri;
     .locals 10
 
     .line 1
@@ -2576,7 +2398,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-static {p1}, Lb84;->E(Ljava/io/File;)Ljava/lang/String;
+    invoke-static {p1}, Lq94;->F(Ljava/io/File;)Ljava/lang/String;
 
     .line 7
     .line 8
@@ -2690,7 +2512,7 @@
     .line 57
     .line 58
     :try_start_1
-    invoke-static {v3, v1}, Lnl;->q0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v3, v1}, Lgm;->q0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 59
     .line 60
@@ -2779,7 +2601,7 @@
 
     .line 104
     .line 105
-    invoke-static {v4, v1}, Lnl;->q0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v1}, Lgm;->q0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 106
     .line 107
@@ -3074,7 +2896,7 @@
     move-result-object p1
 
     .line 258
-    invoke-static {p2, p1}, Lnl;->D(Ljava/io/InputStream;Ljava/io/OutputStream;)V
+    invoke-static {p2, p1}, Lgm;->D(Ljava/io/InputStream;Ljava/io/OutputStream;)V
 
     .line 259
     .line 260
@@ -3094,7 +2916,7 @@
     move-exception p0
 
     .line 266
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 267
     .line 268
@@ -3105,8 +2927,11 @@
     return-object p0
 .end method
 
-.method public static i0(Landroid/content/Context;Li5;Ljava/util/ArrayList;Llb7;)V
-    .locals 2
+.method public static native cropOpusFile(Ljava/lang/String;Ljava/lang/String;JJ)Z
+.end method
+
+.method public static d0(Landroid/content/Context;Lh5;Ljava/util/ArrayList;Lad7;)V
+    .locals 1
 
     .line 1
     invoke-virtual {p2}, Ljava/util/ArrayList;->isEmpty()Z
@@ -3125,277 +2950,69 @@
 
     .line 8
     :cond_0
-    new-instance v0, Lgk6;
+    new-instance v0, Ldm6;
 
     .line 9
     .line 10
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v0, p0, p1, p2, p3}, Ldm6;-><init>(Landroid/content/Context;Lh5;Ljava/util/ArrayList;Lad7;)V
 
     .line 11
     .line 12
     .line 13
-    new-instance v1, Ljava/util/HashMap;
+    new-instance p0, Lcm6;
 
     .line 14
     .line 15
-    invoke-direct {v1}, Ljava/util/HashMap;-><init>()V
+    const/4 p1, 0x2
 
     .line 16
+    invoke-direct {p0, v0, p1}, Lcm6;-><init>(Ldm6;B)V
+
     .line 17
     .line 18
-    iput-object v1, v0, Lgk6;->d:Ljava/util/HashMap;
-
     .line 19
+    const-wide/16 p1, 0xfa
+
     .line 20
-    iput-object p1, v0, Lgk6;->a:Li5;
-
     .line 21
-    .line 22
-    iput-object p2, v0, Lgk6;->c:Ljava/util/ArrayList;
+    invoke-static {p0, p1, p2}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
+    .line 22
     .line 23
     .line 24
-    iput-object p3, v0, Lgk6;->s:Llb7;
+    new-instance p0, Ljava/lang/Thread;
 
     .line 25
     .line 26
-    const/4 p3, 0x0
+    new-instance p1, Lcm6;
 
     .line 27
-    invoke-virtual {p2, p3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
     .line 28
+    const/4 p2, 0x3
+
     .line 29
+    invoke-direct {p1, v0, p2}, Lcm6;-><init>(Ldm6;B)V
+
     .line 30
-    move-result-object p2
-
     .line 31
-    check-cast p2, Lw07;
-
     .line 32
-    .line 33
-    invoke-virtual {p2}, Lw07;->J3()Z
-
-    .line 34
-    .line 35
-    .line 36
-    move-result p2
-
-    .line 37
-    iput-boolean p2, v0, Lgk6;->w:Z
-
-    .line 38
-    .line 39
-    iget p1, p1, Li5;->a:I
-
-    .line 40
-    .line 41
-    invoke-static {p1}, Lzk7;->f(I)Lzk7;
-
-    .line 42
-    .line 43
-    .line 44
-    move-result-object p2
-
-    .line 45
-    sget p3, Lzk7;->Z1:I
-
-    .line 46
-    .line 47
-    invoke-virtual {p2, v0, p3}, Lzk7;->a(Lvk7;I)V
-
-    .line 48
-    .line 49
-    .line 50
-    invoke-static {p1}, Lzk7;->f(I)Lzk7;
-
-    .line 51
-    .line 52
-    .line 53
-    move-result-object p2
-
-    .line 54
-    sget p3, Lzk7;->Y1:I
-
-    .line 55
-    .line 56
-    invoke-virtual {p2, v0, p3}, Lzk7;->a(Lvk7;I)V
-
-    .line 57
-    .line 58
-    .line 59
-    invoke-static {p1}, Lzk7;->f(I)Lzk7;
-
-    .line 60
-    .line 61
-    .line 62
-    move-result-object p1
-
-    .line 63
-    sget p2, Lzk7;->a2:I
-
-    .line 64
-    .line 65
-    invoke-virtual {p1, v0, p2}, Lzk7;->a(Lvk7;I)V
-
-    .line 66
-    .line 67
-    .line 68
-    invoke-static {}, Lorg/telegram/ui/PhotoViewer;->r0()Lorg/telegram/ui/PhotoViewer;
-
-    .line 69
-    .line 70
-    .line 71
-    move-result-object p1
-
-    .line 72
-    invoke-virtual {p1}, Lorg/telegram/ui/PhotoViewer;->V0()Z
-
-    .line 73
-    .line 74
-    .line 75
-    move-result p1
-
-    .line 76
-    const/4 p2, 0x0
-
-    .line 77
-    if-eqz p1, :cond_1
-
-    .line 78
-    .line 79
-    new-instance p1, Lq13;
-
-    .line 80
-    .line 81
-    invoke-direct {p1}, Lq13;-><init>()V
-
-    .line 82
-    .line 83
-    .line 84
-    goto :goto_0
-
-    .line 85
-    :cond_1
-    move-object p1, p2
-
-    .line 86
-    :goto_0
-    new-instance p3, Lsd;
-
-    .line 87
-    .line 88
-    const/4 v1, 0x2
-
-    .line 89
-    invoke-direct {p3, v1, p1, p0}, Lsd;-><init>(ILckb;Landroid/content/Context;)V
-
-    .line 90
-    .line 91
-    .line 92
-    iput-object p3, v0, Lgk6;->b:Lsd;
-
-    .line 93
-    .line 94
-    const p0, 0x7f0fe6ab    # 1.912773E38f
-
-    .line 95
-    .line 96
-    .line 97
-    invoke-static {p0, p2}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
-
-    .line 98
-    .line 99
-    .line 100
-    move-result-object p0
-
-    .line 101
-    invoke-virtual {p3, p0}, Lsd;->p(Ljava/lang/String;)V
-
-    .line 102
-    .line 103
-    .line 104
-    const/4 p0, 0x1
-
-    .line 105
-    invoke-virtual {p3, p0}, Landroid/app/Dialog;->setCancelable(Z)V
-
-    .line 106
-    .line 107
-    .line 108
-    iput-boolean p0, p3, Lsd;->I:Z
-
-    .line 109
-    .line 110
-    new-instance p1, Lap0;
-
-    .line 111
-    .line 112
-    const/16 p2, 0xd
-
-    .line 113
-    .line 114
-    invoke-direct {p1, v0, p2}, Lap0;-><init>(Ljava/lang/Object;B)V
-
-    .line 115
-    .line 116
-    .line 117
-    invoke-virtual {p3, p1}, Lsd;->setOnCancelListener(Landroid/content/DialogInterface$OnCancelListener;)V
-
-    .line 118
-    .line 119
-    .line 120
-    new-instance p1, Lfk6;
-
-    .line 121
-    .line 122
-    invoke-direct {p1, v0, p0}, Lfk6;-><init>(Lgk6;B)V
-
-    .line 123
-    .line 124
-    .line 125
-    const-wide/16 p2, 0xfa
-
-    .line 126
-    .line 127
-    invoke-static {p1, p2, p3}, Lnl;->f3(Ljava/lang/Runnable;J)V
-
-    .line 128
-    .line 129
-    .line 130
-    new-instance p0, Ljava/lang/Thread;
-
-    .line 131
-    .line 132
-    new-instance p1, Lfk6;
-
-    .line 133
-    .line 134
-    invoke-direct {p1, v0, v1}, Lfk6;-><init>(Lgk6;B)V
-
-    .line 135
-    .line 136
-    .line 137
     invoke-direct {p0, p1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
 
-    .line 138
-    .line 139
-    .line 140
+    .line 33
+    .line 34
+    .line 35
     invoke-virtual {p0}, Ljava/lang/Thread;->start()V
 
-    .line 141
-    .line 142
-    .line 143
+    .line 36
+    .line 37
+    .line 38
     return-void
 .end method
 
-.method public static native isOpusFile(Ljava/lang/String;)I
+.method public static native getWaveform(Ljava/lang/String;)[B
 .end method
 
-.method public static native joinOpusFiles(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Z
-.end method
-
-.method public static l0(Z)V
+.method public static h0(Z)V
     .locals 3
 
     .line 1
@@ -3419,7 +3036,7 @@
 
     .line 10
     .line 11
-    sget-boolean v1, Lgba;->q0:Z
+    sget-boolean v1, Lgca;->p0:Z
 
     .line 12
     .line 13
@@ -3431,7 +3048,7 @@
 
     .line 16
     .line 17
-    invoke-static {v1}, Lpqe;->d(Ljava/lang/String;)Z
+    invoke-static {v1}, Lugh;->d(Ljava/lang/String;)Z
 
     .line 18
     .line 19
@@ -3446,11 +3063,11 @@
     const/4 v1, 0x0
 
     .line 24
-    sput-boolean v1, Lgba;->q0:Z
+    sput-boolean v1, Lgca;->p0:Z
 
     .line 25
     .line 26
-    invoke-static {}, Lgba;->y()V
+    invoke-static {}, Lgca;->A()V
 
     .line 27
     .line 28
@@ -3468,7 +3085,7 @@
 
     .line 34
     .line 35
-    sget-boolean v1, Lgba;->q0:Z
+    sget-boolean v1, Lgca;->p0:Z
 
     .line 36
     .line 37
@@ -3571,7 +3188,7 @@
     move-exception p0
 
     .line 80
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 81
     .line 82
@@ -3581,7 +3198,10 @@
     return-void
 .end method
 
-.method public static q(JLandroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
+.method public static native isOpusFile(Ljava/lang/String;)I
+.end method
+
+.method public static o(JLandroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
     .locals 14
 
     .line 1
@@ -3596,7 +3216,7 @@
 
     .line 5
     :try_start_0
-    invoke-static/range {p2 .. p2}, Lorg/telegram/messenger/MediaController;->y(Landroid/net/Uri;)Ljava/lang/String;
+    invoke-static/range {p2 .. p2}, Lorg/telegram/messenger/MediaController;->w(Landroid/net/Uri;)Ljava/lang/String;
 
     .line 6
     .line 7
@@ -3604,7 +3224,7 @@
     move-result-object v0
 
     .line 9
-    invoke-static {v0}, Lb84;->r(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0}, Lq94;->s(Ljava/lang/String;)Ljava/lang/String;
 
     .line 10
     .line 11
@@ -3624,7 +3244,7 @@
     .line 16
     .line 17
     :try_start_1
-    invoke-static {}, Lgba;->p()I
+    invoke-static {}, Lgca;->p()I
 
     .line 18
     .line 19
@@ -3632,7 +3252,7 @@
     move-result v0
 
     .line 21
-    invoke-static {}, Lgba;->y()V
+    invoke-static {}, Lgca;->A()V
 
     .line 22
     .line 23
@@ -3714,7 +3334,7 @@
     .line 58
     :cond_0
     :goto_3
-    invoke-static {}, Lnl;->h1()Ljava/io/File;
+    invoke-static {}, Lgm;->j1()Ljava/io/File;
 
     .line 59
     .line 60
@@ -3739,7 +3359,7 @@
     move-result-object v7
 
     .line 69
-    invoke-static {v7, v4}, Lnl;->J1(Landroid/net/Uri;I)Z
+    invoke-static {v7, v4}, Lgm;->L1(Landroid/net/Uri;I)Z
 
     .line 70
     .line 71
@@ -3784,7 +3404,7 @@
     .line 88
     :cond_2
     :try_start_3
-    invoke-static {}, Lnl;->h1()Ljava/io/File;
+    invoke-static {}, Lgm;->j1()Ljava/io/File;
 
     .line 89
     .line 90
@@ -4065,7 +3685,7 @@
     move-result v0
 
     .line 225
-    invoke-static {v3, v0}, Lnl;->J1(Landroid/net/Uri;I)Z
+    invoke-static {v3, v0}, Lgm;->L1(Landroid/net/Uri;I)Z
 
     .line 226
     .line 227
@@ -4094,7 +3714,7 @@
     move-exception v0
 
     .line 236
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 237
     .line 238
@@ -4125,7 +3745,7 @@
 
     .line 250
     :try_start_8
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 251
     .line 252
@@ -4223,7 +3843,7 @@
     move-object p0, v0
 
     .line 289
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 290
     .line 291
@@ -4247,7 +3867,7 @@
     move-object p0, v0
 
     .line 298
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 299
     .line 300
@@ -4293,7 +3913,7 @@
     move-exception v0
 
     .line 316
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 317
     .line 318
@@ -4314,7 +3934,7 @@
     move-exception v0
 
     .line 324
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 325
     .line 326
@@ -4444,7 +4064,7 @@
     .line 371
     :goto_b
     :try_start_10
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
     :try_end_10
     .catchall {:try_start_10 .. :try_end_10} :catchall_5
 
@@ -4470,7 +4090,7 @@
     move-exception v0
 
     .line 381
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 382
     .line 383
@@ -4496,7 +4116,7 @@
     move-exception v0
 
     .line 391
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 392
     .line 393
@@ -4560,7 +4180,7 @@
     move-exception v0
 
     .line 417
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 418
     .line 419
@@ -4586,7 +4206,7 @@
     move-exception v0
 
     .line 427
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 428
     .line 429
@@ -4621,7 +4241,7 @@
     throw v3
 .end method
 
-.method public static r(Ljava/lang/String;)Ljava/io/File;
+.method public static p(Ljava/lang/String;)Ljava/io/File;
     .locals 10
 
     .line 1
@@ -4629,7 +4249,7 @@
 
     .line 2
     :try_start_0
-    invoke-static {}, Lnl;->h1()Ljava/io/File;
+    invoke-static {}, Lgm;->j1()Ljava/io/File;
 
     .line 3
     .line 4
@@ -4653,7 +4273,7 @@
     const/4 v2, 0x0
 
     .line 14
-    invoke-static {v1, v2}, Lnl;->J1(Landroid/net/Uri;I)Z
+    invoke-static {v1, v2}, Lgm;->L1(Landroid/net/Uri;I)Z
 
     .line 15
     .line 16
@@ -4673,7 +4293,7 @@
 
     .line 22
     :cond_1
-    invoke-static {}, Lnl;->h1()Ljava/io/File;
+    invoke-static {}, Lgm;->j1()Ljava/io/File;
 
     .line 23
     .line 24
@@ -4871,7 +4491,7 @@
     move-exception p0
 
     .line 121
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 122
     .line 123
@@ -4879,7 +4499,7 @@
     return-object v0
 .end method
 
-.method public static s(IIIZ)I
+.method public static q(IIIZ)I
     .locals 5
 
     .line 1
@@ -4933,7 +4553,7 @@
     move-result-object v1
 
     .line 29
-    sget-object v2, Lorg/telegram/messenger/MediaController;->W1:Lj$/util/concurrent/ConcurrentHashMap;
+    sget-object v2, Lorg/telegram/messenger/MediaController;->N1:Lj$/util/concurrent/ConcurrentHashMap;
 
     .line 30
     .line 31
@@ -5123,13 +4743,7 @@
     return p2
 .end method
 
-.method private native startRecord(Ljava/lang/String;I)I
-.end method
-
-.method private native stopRecord()V
-.end method
-
-.method public static t(Landroid/media/MediaExtractor;Z)I
+.method public static r(Landroid/media/MediaExtractor;Z)I
     .locals 4
 
     .line 1
@@ -5228,7 +4842,7 @@
     return p0
 .end method
 
-.method public static v()Z
+.method public static t()Z
     .locals 7
 
     .line 1
@@ -5236,7 +4850,7 @@
 
     .line 2
     :try_start_0
-    sget-object v1, Lxm7;->p0:Landroid/media/AudioManager;
+    sget-object v1, Lwo7;->s0:Landroid/media/AudioManager;
 
     .line 3
     .line 4
@@ -5356,7 +4970,7 @@
     move-exception v1
 
     .line 53
-    invoke-static {v1}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v1}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 54
     .line 55
@@ -5364,81 +4978,7 @@
     return v0
 .end method
 
-.method public static v0(I)Z
-    .locals 2
-
-    .line 1
-    sget-object v0, Ltdd;->a:Llj0;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Llj0;->a()V
-
-    .line 4
-    .line 5
-    .line 6
-    iget-boolean v1, v0, Llj0;->d:Z
-
-    .line 7
-    .line 8
-    if-eqz v1, :cond_0
-
-    .line 9
-    .line 10
-    invoke-virtual {v0}, Llj0;->a()V
-
-    .line 11
-    .line 12
-    .line 13
-    iget-boolean p0, v0, Llj0;->e:Z
-
-    .line 14
-    .line 15
-    return p0
-
-    .line 16
-    :cond_0
-    invoke-static {p0}, Ld97;->s1(I)Ld97;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object p0
-
-    .line 20
-    iget-object p0, p0, Ld97;->n4:Lqr;
-
-    .line 21
-    .line 22
-    iget-object p0, p0, Lqr;->u0:Lfp2;
-
-    .line 23
-    .line 24
-    iget-boolean p0, p0, Lfp2;->f:Z
-
-    .line 25
-    .line 26
-    if-nez p0, :cond_1
-
-    .line 27
-    .line 28
-    const/4 p0, 0x1
-
-    .line 29
-    return p0
-
-    .line 30
-    :cond_1
-    const/4 p0, 0x0
-
-    .line 31
-    return p0
-.end method
-
-.method private native writeFrame(Ljava/nio/ByteBuffer;I)I
-.end method
-
-.method public static y(Landroid/net/Uri;)Ljava/lang/String;
+.method public static w(Landroid/net/Uri;)Ljava/lang/String;
     .locals 10
 
     .line 1
@@ -5642,7 +5182,7 @@
     .line 77
     :goto_2
     :try_start_7
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 78
     .line 79
@@ -5711,7 +5251,7 @@
     move-object p0, v0
 
     .line 106
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 107
     .line 108
@@ -5719,11 +5259,11 @@
     return-object v1
 .end method
 
-.method public static z()Lorg/telegram/messenger/MediaController;
+.method public static x()Lorg/telegram/messenger/MediaController;
     .locals 2
 
     .line 1
-    sget-object v0, Lorg/telegram/messenger/MediaController;->X1:Lorg/telegram/messenger/MediaController;
+    sget-object v0, Lorg/telegram/messenger/MediaController;->O1:Lorg/telegram/messenger/MediaController;
 
     .line 2
     .line 3
@@ -5739,7 +5279,7 @@
 
     .line 8
     :try_start_0
-    sget-object v0, Lorg/telegram/messenger/MediaController;->X1:Lorg/telegram/messenger/MediaController;
+    sget-object v0, Lorg/telegram/messenger/MediaController;->O1:Lorg/telegram/messenger/MediaController;
 
     .line 9
     .line 10
@@ -5756,7 +5296,7 @@
     .line 15
     .line 16
     .line 17
-    sput-object v0, Lorg/telegram/messenger/MediaController;->X1:Lorg/telegram/messenger/MediaController;
+    sput-object v0, Lorg/telegram/messenger/MediaController;->O1:Lorg/telegram/messenger/MediaController;
 
     .line 18
     .line 19
@@ -5789,952 +5329,1127 @@
 
 
 # virtual methods
-.method public final A(Z)F
-    .locals 0
+.method public final A(Lh27;)J
+    .locals 13
 
     .line 1
-    if-eqz p1, :cond_0
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 2
     .line 3
-    iget p0, p0, Lorg/telegram/messenger/MediaController;->r0:F
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
 
     .line 4
     .line 5
-    return p0
-
-    .line 6
-    :cond_0
-    iget p0, p0, Lorg/telegram/messenger/MediaController;->q0:F
-
-    .line 7
-    .line 8
-    return p0
-.end method
-
-.method public final A0(Lvr1;)V
-    .locals 6
-
-    .line 1
-    if-eqz p1, :cond_2
-
-    .line 2
-    .line 3
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->f:Landroid/hardware/Sensor;
-
-    .line 4
-    .line 5
-    if-nez v0, :cond_0
+    if-eqz v1, :cond_4
 
     .line 6
     .line 7
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->n:Landroid/hardware/Sensor;
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
 
     .line 8
     .line 9
-    if-eqz v0, :cond_2
+    if-nez v1, :cond_4
 
     .line 10
     .line 11
-    :cond_0
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->e:Landroid/hardware/Sensor;
+    if-eqz p1, :cond_4
 
     .line 12
     .line 13
-    if-eqz v0, :cond_2
-
-    .line 14
-    .line 15
-    const/4 v0, 0x0
-
-    .line 16
-    invoke-static {v0}, Lgba;->k(Z)Z
-
-    .line 17
-    .line 18
-    .line 19
-    move-result v1
-
-    .line 20
-    if-nez v1, :cond_1
-
-    .line 21
-    .line 22
-    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 23
-    .line 24
-    if-eqz v1, :cond_2
-
-    .line 25
-    .line 26
-    iget-object v1, v1, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
-
-    .line 27
-    .line 28
-    invoke-static {v1}, Lw07;->R4(Lorg/telegram/tgnet/TLRPC$Message;)Z
-
-    .line 29
-    .line 30
-    .line 31
-    move-result v1
-
-    .line 32
-    if-nez v1, :cond_1
-
-    .line 33
-    .line 34
-    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 35
-    .line 36
-    invoke-virtual {v1}, Lw07;->h4()Z
-
-    .line 37
-    .line 38
-    .line 39
-    move-result v1
-
-    .line 40
-    if-eqz v1, :cond_2
-
-    .line 41
-    .line 42
-    :cond_1
-    iput-object p1, p0, Lorg/telegram/messenger/MediaController;->s:Lvr1;
-
-    .line 43
-    .line 44
-    iget-boolean p1, p0, Lorg/telegram/messenger/MediaController;->Q:Z
-
-    .line 45
-    .line 46
-    if-nez p1, :cond_2
-
-    .line 47
-    .line 48
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->S:[F
-
-    .line 49
-    .line 50
-    const/4 v1, 0x2
-
-    .line 51
-    const/4 v2, 0x0
-
-    .line 52
-    aput v2, p1, v1
-
-    .line 53
-    .line 54
-    const/4 v3, 0x1
-
-    .line 55
-    aput v2, p1, v3
-
-    .line 56
-    .line 57
-    aput v2, p1, v0
-
-    .line 58
-    .line 59
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->U:[F
-
-    .line 60
-    .line 61
-    aput v2, p1, v1
-
-    .line 62
-    .line 63
-    aput v2, p1, v3
-
-    .line 64
-    .line 65
-    aput v2, p1, v0
-
-    .line 66
-    .line 67
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->T:[F
-
-    .line 68
-    .line 69
-    aput v2, p1, v1
-
-    .line 70
-    .line 71
-    aput v2, p1, v3
-
-    .line 72
-    .line 73
-    aput v2, p1, v0
-
-    .line 74
-    .line 75
-    const-wide/16 v4, 0x0
-
-    .line 76
-    .line 77
-    iput-wide v4, p0, Lorg/telegram/messenger/MediaController;->I:J
-
-    .line 78
-    .line 79
-    iput v2, p0, Lorg/telegram/messenger/MediaController;->R:F
-
-    .line 80
-    .line 81
-    iput v0, p0, Lorg/telegram/messenger/MediaController;->y:I
-
-    .line 82
-    .line 83
-    iput-byte v0, p0, Lorg/telegram/messenger/MediaController;->E:B
-
-    .line 84
-    .line 85
-    iput v0, p0, Lorg/telegram/messenger/MediaController;->G:I
-
-    .line 86
-    .line 87
-    iput v0, p0, Lorg/telegram/messenger/MediaController;->F:I
-
-    .line 88
-    .line 89
-    sget-object p1, Lorg/telegram/messenger/Utilities;->e:Lhk3;
-
-    .line 90
-    .line 91
-    new-instance v0, Lzi6;
-
-    .line 92
-    .line 93
-    const/4 v1, 0x4
-
-    .line 94
-    invoke-direct {v0, p0, v1}, Lzi6;-><init>(Lorg/telegram/messenger/MediaController;B)V
-
-    .line 95
-    .line 96
-    .line 97
-    invoke-virtual {p1, v0}, Lhk3;->b(Ljava/lang/Runnable;)V
-
-    .line 98
-    .line 99
-    .line 100
-    iput-boolean v3, p0, Lorg/telegram/messenger/MediaController;->Q:Z
-
-    .line 101
-    .line 102
-    :cond_2
-    return-void
-.end method
-
-.method public final B(Lw07;)J
-    .locals 4
-
-    .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 2
-    .line 3
-    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->j0:Lobc;
-
-    .line 4
-    .line 5
-    const-wide/16 v2, -0x1
-
-    .line 6
-    .line 7
-    if-nez v1, :cond_0
-
-    .line 8
-    .line 9
-    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->F0:Lobc;
-
-    .line 10
-    .line 11
-    if-eqz v1, :cond_2
-
-    .line 12
-    .line 13
-    :cond_0
-    if-eqz p1, :cond_2
-
-    .line 14
-    .line 15
-    if-eqz v0, :cond_2
-
-    .line 16
-    .line 17
-    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->K(Lw07;)Z
-
-    .line 18
-    .line 19
-    .line 20
-    move-result p1
-
-    .line 21
-    if-eqz p1, :cond_2
-
-    .line 22
-    .line 23
-    :try_start_0
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->j0:Lobc;
-
-    .line 24
-    .line 25
-    if-eqz p1, :cond_1
-
-    .line 26
-    .line 27
-    invoke-virtual {p1}, Lobc;->S()J
-
-    .line 28
-    .line 29
-    .line 30
-    move-result-wide p0
-
-    .line 31
-    return-wide p0
-
-    .line 32
-    :cond_1
-    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->F0:Lobc;
-
-    .line 33
-    .line 34
-    if-eqz p0, :cond_2
-
-    .line 35
-    .line 36
-    invoke-virtual {p0}, Lobc;->S()J
-
-    .line 37
-    .line 38
-    .line 39
-    move-result-wide p0
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 40
-    return-wide p0
-
-    .line 41
-    :catch_0
-    :cond_2
-    return-wide v2
-.end method
-
-.method public final B0(IJLw07;Lw07;Lorg/telegram/tgnet/tl/TL_stories$StoryItem;IZLs2a;JLi37;)V
-    .locals 22
-
-    .line 1
-    move-object/from16 v1, p0
-
-    .line 2
-    .line 3
-    move/from16 v2, p1
-
-    .line 4
-    .line 5
-    move-wide/from16 v3, p2
-
-    .line 6
-    .line 7
-    move-object/from16 v9, p5
-
-    .line 8
-    .line 9
-    move/from16 v5, p7
-
-    .line 10
-    .line 11
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 12
-    .line 13
-    const/4 v6, 0x1
-
-    .line 14
-    const/4 v7, 0x0
-
-    .line 15
-    if-eqz v0, :cond_0
-
-    .line 16
-    .line 17
-    invoke-virtual {v1, v0}, Lorg/telegram/messenger/MediaController;->H(Lw07;)Z
-
-    .line 18
-    .line 19
-    .line 20
-    move-result v0
-
-    .line 21
-    if-eqz v0, :cond_0
-
-    .line 22
-    .line 23
-    invoke-virtual {v1}, Lorg/telegram/messenger/MediaController;->G()Z
-
-    .line 24
-    .line 25
-    .line 26
-    move-result v0
-
-    .line 27
-    if-nez v0, :cond_0
-
-    .line 28
-    .line 29
-    move v13, v6
-
-    .line 30
-    :goto_0
-    move/from16 v0, p8
-
-    .line 31
-    .line 32
-    goto :goto_1
-
-    .line 33
-    :cond_0
-    move v13, v7
-
-    .line 34
-    goto :goto_0
-
-    .line 35
-    :goto_1
-    iput-boolean v0, v1, Lorg/telegram/messenger/MediaController;->y0:Z
-
-    .line 36
-    .line 37
-    invoke-virtual {v1, v6}, Lorg/telegram/messenger/MediaController;->b0(Z)V
-
-    .line 38
-    .line 39
-    .line 40
-    :try_start_0
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->L0:Landroid/view/ViewGroup;
-
-    .line 41
-    .line 42
-    const/4 v8, 0x3
-
-    .line 43
-    const/4 v10, 0x2
-
-    .line 44
-    invoke-virtual {v0, v8, v10}, Landroid/view/View;->performHapticFeedback(II)Z
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 45
-    .line 46
-    .line 47
-    :catch_0
-    iget-boolean v0, v1, Lorg/telegram/messenger/MediaController;->I1:Z
-
-    .line 48
-    .line 49
-    if-eqz v0, :cond_1
-
-    .line 50
-    .line 51
-    invoke-virtual {v1}, Lorg/telegram/messenger/MediaController;->a0()Z
-
-    .line 52
-    .line 53
-    .line 54
-    move-result v0
-
-    .line 55
-    if-nez v0, :cond_1
-
-    .line 56
-    .line 57
-    new-instance v0, Lkq2;
-
-    .line 58
-    .line 59
-    const/4 v1, 0x5
-
-    .line 60
-    invoke-direct {v0, v2, v5, v1}, Lkq2;-><init>(IIB)V
-
-    .line 61
-    .line 62
-    .line 63
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
-
-    .line 64
-    .line 65
-    .line 66
-    return-void
-
-    .line 67
-    :cond_1
-    invoke-static {v2}, Lorg/telegram/messenger/MediaController;->v0(I)Z
-
-    .line 68
-    .line 69
-    .line 70
-    move-result v0
-
-    .line 71
-    const-wide/16 v16, 0x1f4
-
-    .line 72
-    .line 73
     if-eqz v0, :cond_4
 
-    .line 74
-    .line 75
-    iput-boolean v6, v1, Lorg/telegram/messenger/MediaController;->I1:Z
+    .line 14
+    .line 15
+    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->K(Lh27;)Z
 
+    .line 16
+    .line 17
+    .line 18
+    move-result v0
+
+    .line 19
+    if-eqz v0, :cond_4
+
+    .line 20
+    .line 21
+    const-wide/16 v0, -0x1
+
+    .line 22
+    .line 23
+    :try_start_0
+    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
+
+    .line 24
+    .line 25
+    invoke-virtual {p0}, Ls0f;->S()J
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-wide v2
+
+    .line 29
+    iget-object p0, p0, Ls0f;->j0:Lxga;
+
+    .line 30
+    .line 31
+    if-eqz p0, :cond_3
+
+    .line 32
+    .line 33
+    invoke-static {}, Ljava/lang/System;->nanoTime()J
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-wide v4
+
+    .line 37
+    monitor-enter p0
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 38
+    const-wide/high16 v6, -0x8000000000000000L
+
+    .line 39
+    .line 40
+    const/4 p1, 0x0
+
+    .line 41
+    move-wide v8, v0
+
+    .line 42
+    :goto_0
+    :try_start_1
+    iget v10, p0, Lxga;->d:I
+
+    .line 43
+    .line 44
+    if-ge p1, v10, :cond_1
+
+    .line 45
+    .line 46
+    iget-object v10, p0, Lxga;->a:[J
+
+    .line 47
+    .line 48
+    aget-wide v11, v10, p1
+
+    .line 49
+    .line 50
+    cmp-long v10, v11, v4
+
+    .line 51
+    .line 52
+    if-gtz v10, :cond_0
+
+    .line 53
+    .line 54
+    cmp-long v10, v11, v6
+
+    .line 55
+    .line 56
+    if-lez v10, :cond_0
+
+    .line 57
+    .line 58
+    iget-object v6, p0, Lxga;->b:[J
+
+    .line 59
+    .line 60
+    aget-wide v8, v6, p1
+
+    .line 61
+    .line 62
+    move-wide v6, v11
+
+    .line 63
+    :cond_0
+    add-int/lit8 p1, p1, 0x1
+
+    .line 64
+    .line 65
+    goto :goto_0
+
+    .line 66
+    :cond_1
+    const-wide/16 v4, 0x0
+
+    .line 67
+    .line 68
+    cmp-long p1, v8, v4
+
+    .line 69
+    .line 70
+    if-gez p1, :cond_2
+
+    .line 71
+    .line 72
+    move-wide v8, v0
+
+    .line 73
+    goto :goto_1
+
+    .line 74
+    :cond_2
+    const-wide/16 v6, 0x3e8
+
+    .line 75
     .line 76
+    div-long/2addr v8, v6
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
     .line 77
-    iput-boolean v7, v1, Lorg/telegram/messenger/MediaController;->J1:Z
+    :goto_1
+    :try_start_2
+    monitor-exit p0
 
     .line 78
+    cmp-long p0, v8, v4
+
     .line 79
-    iput-boolean v7, v1, Lorg/telegram/messenger/MediaController;->K1:Z
-
     .line 80
+    if-ltz p0, :cond_3
+
     .line 81
-    iput v2, v1, Lorg/telegram/messenger/MediaController;->i1:I
-
     .line 82
+    sub-long p0, v8, v2
+
     .line 83
-    iput v5, v1, Lorg/telegram/messenger/MediaController;->h1:I
-
     .line 84
-    .line 85
-    iput-wide v3, v1, Lorg/telegram/messenger/MediaController;->n1:J
+    invoke-static {p0, p1}, Ljava/lang/Math;->abs(J)J
 
+    .line 85
     .line 86
     .line 87
-    move-wide/from16 v10, p10
+    move-result-wide p0
+    :try_end_2
+    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_0
 
     .line 88
+    const-wide/16 v0, 0x1f4
+
     .line 89
-    iput-wide v10, v1, Lorg/telegram/messenger/MediaController;->p1:J
-
     .line 90
+    cmp-long p0, p0, v0
+
     .line 91
-    move-object/from16 v8, p12
-
     .line 92
-    .line 93
-    iput-object v8, v1, Lorg/telegram/messenger/MediaController;->q1:Li37;
+    if-gtz p0, :cond_3
 
+    .line 93
     .line 94
+    return-wide v8
+
     .line 95
-    const-wide/16 v10, 0x0
+    :cond_3
+    return-wide v2
 
     .line 96
+    :goto_2
+    :try_start_3
+    monitor-exit p0
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_0
+
     .line 97
-    if-nez v9, :cond_2
+    :try_start_4
+    throw p1
+    :try_end_4
+    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_0
 
     .line 98
-    .line 99
-    move-wide v14, v10
+    :catchall_0
+    move-exception p1
 
-    .line 100
+    .line 99
     goto :goto_2
 
+    .line 100
+    :catch_0
+    return-wide v0
+
     .line 101
-    :cond_2
-    iget-object v0, v9, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    :cond_4
+    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->z(Lh27;)J
 
     .line 102
     .line 103
-    invoke-static {v2, v0, v7, v7}, Lw07;->c2(ILorg/telegram/tgnet/TLRPC$Message;ZZ)J
+    .line 104
+    move-result-wide p0
+
+    .line 105
+    return-wide p0
+.end method
+
+.method public final A0(IIZZ)V
+    .locals 5
+
+    .line 1
+    iget-boolean v0, p0, Lorg/telegram/messenger/MediaController;->B1:Z
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    if-eqz v0, :cond_b
+
+    .line 5
+    .line 6
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->E1:Lk40;
+
+    .line 7
+    .line 8
+    const/4 v2, 0x0
+
+    .line 9
+    if-eqz v0, :cond_1
+
+    .line 10
+    .line 11
+    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->E1:Lk40;
+
+    .line 12
+    .line 13
+    if-nez p1, :cond_0
+
+    .line 14
+    .line 15
+    invoke-virtual {p0, v1}, Lorg/telegram/messenger/MediaController;->s(Z)V
+
+    .line 16
+    .line 17
+    .line 18
+    return-void
+
+    .line 19
+    :cond_0
+    iput-byte p1, p0, Lorg/telegram/messenger/MediaController;->v1:B
+
+    .line 20
+    .line 21
+    iput-boolean p3, p0, Lorg/telegram/messenger/MediaController;->w1:Z
+
+    .line 22
+    .line 23
+    iput p2, p0, Lorg/telegram/messenger/MediaController;->x1:I
+
+    .line 24
+    .line 25
+    iput-boolean p4, p0, Lorg/telegram/messenger/MediaController;->y1:Z
+
+    .line 26
+    .line 27
+    invoke-virtual {p0, v0}, Lorg/telegram/messenger/MediaController;->n(Lk40;)V
+
+    .line 28
+    .line 29
+    .line 30
+    return-void
+
+    .line 31
+    :cond_1
+    iget-boolean v0, p0, Lorg/telegram/messenger/MediaController;->C1:Z
+
+    .line 32
+    .line 33
+    const/4 v3, 0x3
+
+    .line 34
+    if-eqz v0, :cond_4
+
+    .line 35
+    .line 36
+    iget-byte v0, p0, Lorg/telegram/messenger/MediaController;->v1:B
+
+    .line 37
+    .line 38
+    if-ne v0, v3, :cond_3
+
+    .line 39
+    .line 40
+    iput-byte p1, p0, Lorg/telegram/messenger/MediaController;->v1:B
+
+    .line 41
+    .line 42
+    iput-boolean p3, p0, Lorg/telegram/messenger/MediaController;->w1:Z
+
+    .line 43
+    .line 44
+    iput p2, p0, Lorg/telegram/messenger/MediaController;->x1:I
+
+    .line 45
+    .line 46
+    iput-boolean p4, p0, Lorg/telegram/messenger/MediaController;->y1:Z
+
+    .line 47
+    .line 48
+    if-nez p1, :cond_3
+
+    .line 49
+    .line 50
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->z1:Ls40;
+
+    .line 51
+    .line 52
+    if-eqz p1, :cond_2
+
+    .line 53
+    .line 54
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->z1:Ls40;
+
+    .line 55
+    .line 56
+    iput-boolean v1, p1, Ls40;->h:Z
+
+    .line 57
+    .line 58
+    iget-object p1, p1, Ls40;->b:Lf50;
+
+    .line 59
+    .line 60
+    invoke-virtual {p1}, Lf50;->b()V
+
+    .line 61
+    .line 62
+    .line 63
+    :cond_2
+    invoke-virtual {p0, v1}, Lorg/telegram/messenger/MediaController;->s(Z)V
+
+    .line 64
+    .line 65
+    .line 66
+    :cond_3
+    return-void
+
+    .line 67
+    :cond_4
+    const/4 v0, 0x2
+
+    .line 68
+    if-ne p1, v0, :cond_5
+
+    .line 69
+    .line 70
+    iget-object v4, p0, Lorg/telegram/messenger/MediaController;->z1:Ls40;
+
+    .line 71
+    .line 72
+    if-eqz v4, :cond_5
+
+    .line 73
+    .line 74
+    iget-object v4, p0, Lorg/telegram/messenger/MediaController;->z1:Ls40;
+
+    .line 75
+    .line 76
+    invoke-virtual {v4}, Ls40;->b()Z
+
+    .line 77
+    .line 78
+    .line 79
+    move-result v4
+
+    .line 80
+    if-eqz v4, :cond_5
+
+    .line 81
+    .line 82
+    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->B0:Z
+
+    .line 83
+    .line 84
+    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->r:Z
+
+    .line 85
+    .line 86
+    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->S:Z
+
+    .line 87
+    .line 88
+    return-void
+
+    .line 89
+    :cond_5
+    iget-object v4, p0, Lorg/telegram/messenger/MediaController;->A1:Lll6;
+
+    .line 90
+    .line 91
+    if-eqz v4, :cond_6
+
+    .line 92
+    .line 93
+    iget-object v4, p0, Lorg/telegram/messenger/MediaController;->A1:Lll6;
+
+    .line 94
+    .line 95
+    invoke-static {v4}, Lgm;->r(Ljava/lang/Runnable;)V
+
+    .line 96
+    .line 97
+    .line 98
+    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->A1:Lll6;
+
+    .line 99
+    .line 100
+    :cond_6
+    const/4 v2, 0x1
+
+    .line 101
+    iput-boolean v2, p0, Lorg/telegram/messenger/MediaController;->C1:Z
+
+    .line 102
+    .line 103
+    iput-byte p1, p0, Lorg/telegram/messenger/MediaController;->v1:B
 
     .line 104
     .line 105
-    .line 106
-    move-result-wide v18
+    iput-boolean p3, p0, Lorg/telegram/messenger/MediaController;->w1:Z
 
+    .line 106
     .line 107
-    move-wide/from16 v14, v18
+    iput p2, p0, Lorg/telegram/messenger/MediaController;->x1:I
 
     .line 108
     .line 109
-    :goto_2
-    iput-wide v14, v1, Lorg/telegram/messenger/MediaController;->o1:J
+    iput-boolean p4, p0, Lorg/telegram/messenger/MediaController;->y1:Z
 
     .line 110
     .line 111
-    move-object/from16 v0, p4
+    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->z1:Ls40;
 
     .line 112
     .line 113
-    iput-object v0, v1, Lorg/telegram/messenger/MediaController;->r1:Lw07;
+    if-nez p2, :cond_7
 
     .line 114
     .line 115
-    iput-object v9, v1, Lorg/telegram/messenger/MediaController;->s1:Lw07;
+    invoke-virtual {p0, v1}, Lorg/telegram/messenger/MediaController;->s(Z)V
 
     .line 116
     .line 117
-    move-object/from16 v6, p6
-
     .line 118
+    goto :goto_0
+
     .line 119
-    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->t1:Lorg/telegram/tgnet/tl/TL_stories$StoryItem;
+    :cond_7
+    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->z1:Ls40;
 
     .line 120
     .line 121
-    move-object/from16 v12, p9
+    if-nez p1, :cond_8
 
     .line 122
     .line 123
-    iput-object v12, v1, Lorg/telegram/messenger/MediaController;->u1:Ls2a;
+    iput-boolean v1, p2, Ls40;->h:Z
 
     .line 124
     .line 125
-    const/4 v0, 0x0
+    iget-object p2, p2, Ls40;->b:Lf50;
 
     .line 126
-    iput-object v0, v1, Lorg/telegram/messenger/MediaController;->j1:Ljava/io/File;
-
     .line 127
-    .line 128
-    iput-object v0, v1, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
+    invoke-virtual {p2}, Lf50;->b()V
 
+    .line 128
     .line 129
     .line 130
-    iput-wide v10, v1, Lorg/telegram/messenger/MediaController;->l1:J
+    invoke-virtual {p0, v1}, Lorg/telegram/messenger/MediaController;->s(Z)V
 
     .line 131
     .line 132
-    iput v7, v1, Lorg/telegram/messenger/MediaController;->m1:I
-
     .line 133
+    goto :goto_0
+
     .line 134
-    iput-wide v10, v1, Lorg/telegram/messenger/MediaController;->w1:J
+    :cond_8
+    iput-boolean v2, p2, Ls40;->h:Z
 
     .line 135
     .line 136
-    iput-byte v7, v1, Lorg/telegram/messenger/MediaController;->C1:B
+    iget-object p3, p2, Ls40;->b:Lf50;
 
     .line 137
     .line 138
-    new-instance v0, Ldj6;
+    invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 139
     .line 140
-    const/4 v6, 0x0
-
     .line 141
-    invoke-direct/range {v0 .. v6}, Ldj6;-><init>(Ljava/lang/Object;IJIB)V
+    invoke-static {}, Lf50;->s()V
 
     .line 142
     .line 143
     .line 144
-    iput-object v0, v1, Lorg/telegram/messenger/MediaController;->H1:Ldj6;
+    invoke-virtual {p3}, Lf50;->e()Le50;
 
     .line 145
     .line 146
-    if-eqz v13, :cond_3
-
     .line 147
+    move-result-object p3
+
     .line 148
-    move-wide/from16 v14, v16
+    iget p3, p3, Le50;->a:I
 
     .line 149
     .line 150
-    goto :goto_3
+    iget-boolean p4, p2, Ls40;->h:Z
 
     .line 151
-    :cond_3
-    const-wide/16 v14, 0x32
-
     .line 152
-    .line 153
-    :goto_3
-    invoke-static {v0, v14, v15}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    if-eqz p4, :cond_a
 
+    .line 153
     .line 154
+    if-eq p3, v3, :cond_9
+
     .line 155
     .line 156
-    return-void
+    const/4 p4, 0x5
 
     .line 157
-    :cond_4
-    move-object/from16 v6, p6
+    if-ne p3, p4, :cond_a
 
     .line 158
     .line 159
-    move-object/from16 v12, p9
+    :cond_9
+    iput-boolean v1, p2, Ls40;->h:Z
 
     .line 160
     .line 161
-    move-wide/from16 v10, p10
+    iget-object p2, p2, Ls40;->b:Lf50;
 
     .line 162
     .line 163
-    move-object/from16 v8, p12
+    invoke-virtual {p2}, Lf50;->i()V
 
     .line 164
     .line 165
-    sget-boolean v7, Lcy0;->a:Z
-
     .line 166
+    :cond_a
+    :goto_0
+    :try_start_0
+    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->O0:Landroid/view/ViewGroup;
+
     .line 167
-    if-eqz v7, :cond_5
-
     .line 168
-    .line 169
-    new-instance v7, Ljava/lang/StringBuilder;
+    invoke-virtual {p2, v3, v0}, Landroid/view/View;->performHapticFeedback(II)Z
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
+    .line 169
     .line 170
     .line 171
-    const-string v14, "AudioRecorder legacy selected: account="
+    :catch_0
+    iget p2, p0, Lorg/telegram/messenger/MediaController;->j1:I
 
     .line 172
     .line 173
-    invoke-direct {v7, v14}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    iget p0, p0, Lorg/telegram/messenger/MediaController;->i1:I
 
     .line 174
     .line 175
-    .line 176
-    invoke-virtual {v7, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    new-instance p3, Lol6;
 
+    .line 176
     .line 177
+    invoke-direct {p3, p2, p0, p1}, Lol6;-><init>(III)V
+
     .line 178
     .line 179
-    const-string v14, ", dialog="
+    .line 180
+    invoke-static {p3}, Lgm;->h3(Ljava/lang/Runnable;)V
+
+    .line 181
+    .line 182
+    .line 183
+    return-void
+
+    .line 184
+    :cond_b
+    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->B0:Z
+
+    .line 185
+    .line 186
+    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->r:Z
+
+    .line 187
+    .line 188
+    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->S:Z
+
+    .line 189
+    .line 190
+    return-void
+.end method
+
+.method public final B0(Z)V
+    .locals 11
+
+    .line 1
+    iget-boolean v0, p0, Lorg/telegram/messenger/MediaController;->B1:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_6
+
+    .line 4
+    .line 5
+    iput-boolean p1, p0, Lorg/telegram/messenger/MediaController;->D1:Z
+
+    .line 6
+    .line 7
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->z1:Ls40;
+
+    .line 8
+    .line 9
+    if-eqz p1, :cond_6
+
+    .line 10
+    .line 11
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->z1:Ls40;
+
+    .line 12
+    .line 13
+    invoke-virtual {p1}, Ls40;->b()Z
+
+    .line 14
+    .line 15
+    .line 16
+    move-result p1
+
+    .line 17
+    const/4 v0, 0x1
+
+    .line 18
+    if-eqz p1, :cond_0
+
+    .line 19
+    .line 20
+    invoke-virtual {p0, v0}, Lorg/telegram/messenger/MediaController;->W(Z)V
+
+    .line 21
+    .line 22
+    .line 23
+    invoke-static {v0}, Lorg/telegram/messenger/MediaController;->h0(Z)V
+
+    .line 24
+    .line 25
+    .line 26
+    :cond_0
+    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->z1:Ls40;
+
+    .line 27
+    .line 28
+    iget-object p1, p0, Ls40;->b:Lf50;
+
+    .line 29
+    .line 30
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 31
+    .line 32
+    .line 33
+    invoke-static {}, Lf50;->s()V
+
+    .line 34
+    .line 35
+    .line 36
+    invoke-virtual {p1}, Lf50;->e()Le50;
+
+    .line 37
+    .line 38
+    .line 39
+    move-result-object p1
+
+    .line 40
+    iget p1, p1, Le50;->a:I
+
+    .line 41
+    .line 42
+    const/4 v1, 0x6
+
+    .line 43
+    if-ne p1, v1, :cond_1
+
+    .line 44
+    .line 45
+    iget-boolean p1, p0, Ls40;->j:Z
+
+    .line 46
+    .line 47
+    xor-int/2addr p1, v0
+
+    .line 48
+    iput-boolean p1, p0, Ls40;->j:Z
+
+    .line 49
+    .line 50
+    return-void
+
+    .line 51
+    :cond_1
+    const/4 v2, 0x0
+
+    .line 52
+    iput-boolean v2, p0, Ls40;->j:Z
+
+    .line 53
+    .line 54
+    const/4 v3, 0x3
+
+    .line 55
+    if-ne p1, v3, :cond_2
+
+    .line 56
+    .line 57
+    iget-object p0, p0, Ls40;->b:Lf50;
+
+    .line 58
+    .line 59
+    invoke-virtual {p0}, Lf50;->o()Z
+
+    .line 60
+    .line 61
+    .line 62
+    return-void
+
+    .line 63
+    :cond_2
+    const/4 v3, 0x5
+
+    .line 64
+    if-ne p1, v3, :cond_6
+
+    .line 65
+    .line 66
+    iget-object v4, p0, Ls40;->b:Lf50;
+
+    .line 67
+    .line 68
+    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 69
+    .line 70
+    .line 71
+    invoke-static {}, Lf50;->s()V
+
+    .line 72
+    .line 73
+    .line 74
+    iget p0, v4, Lf50;->G:I
+
+    .line 75
+    .line 76
+    if-ne p0, v3, :cond_6
+
+    .line 77
+    .line 78
+    iget-object p0, v4, Lf50;->h:Lo40;
+
+    .line 79
+    .line 80
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    .line 81
+    .line 82
+    const-string v3, "resume requested: trim="
+
+    .line 83
+    .line 84
+    invoke-direct {p1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 85
+    .line 86
+    .line 87
+    iget-wide v5, v4, Lf50;->r:J
+
+    .line 88
+    .line 89
+    invoke-virtual {p1, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    .line 90
+    .line 91
+    .line 92
+    const-string v3, ".."
+
+    .line 93
+    .line 94
+    invoke-virtual {p1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 95
+    .line 96
+    .line 97
+    iget-wide v5, v4, Lf50;->s:J
+
+    .line 98
+    .line 99
+    invoke-virtual {p1, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    .line 100
+    .line 101
+    .line 102
+    const-string v5, ", sourceDurationMs="
+
+    .line 103
+    .line 104
+    invoke-virtual {p1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 105
+    .line 106
+    .line 107
+    invoke-virtual {v4}, Lf50;->k()J
+
+    .line 108
+    .line 109
+    .line 110
+    move-result-wide v5
+
+    .line 111
+    invoke-virtual {p1, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    .line 112
+    .line 113
+    .line 114
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 115
+    .line 116
+    .line 117
+    move-result-object p1
+
+    .line 118
+    invoke-virtual {p0, p1}, Lo40;->b(Ljava/lang/String;)V
+
+    .line 119
+    .line 120
+    .line 121
+    invoke-virtual {v4}, Lf50;->r()V
+
+    .line 122
+    .line 123
+    .line 124
+    invoke-virtual {v4, v1}, Lf50;->u(I)V
+
+    .line 125
+    .line 126
+    .line 127
+    iget-object p0, v4, Lf50;->z:Ld50;
+
+    .line 128
+    .line 129
+    if-nez p0, :cond_3
+
+    .line 130
+    .line 131
+    new-instance p0, Ljava/lang/IllegalStateException;
+
+    .line 132
+    .line 133
+    const-string p1, "Output generation is missing"
+
+    .line 134
+    .line 135
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 136
+    .line 137
+    .line 138
+    invoke-virtual {v4, p0}, Lf50;->h(Ljava/lang/Exception;)V
+
+    .line 139
+    .line 140
+    .line 141
+    return-void
+
+    .line 142
+    :cond_3
+    iget-wide v5, v4, Lf50;->r:J
+
+    .line 143
+    .line 144
+    iget-wide v7, v4, Lf50;->s:J
+
+    .line 145
+    .line 146
+    iget-wide v9, v4, Lf50;->p:J
+
+    .line 147
+    .line 148
+    invoke-static {v9, v10}, Lf50;->t(J)J
+
+    .line 149
+    .line 150
+    .line 151
+    move-result-wide v9
+
+    .line 152
+    cmp-long p1, v7, v9
+
+    .line 153
+    .line 154
+    if-ltz p1, :cond_4
+
+    .line 155
+    .line 156
+    move v2, v0
+
+    .line 157
+    :cond_4
+    invoke-virtual {v4, v0}, Lf50;->l(I)V
+
+    .line 158
+    .line 159
+    .line 160
+    sub-long v0, v7, v5
+
+    .line 161
+    .line 162
+    const-wide/32 v9, 0xbb80
+
+    .line 163
+    .line 164
+    .line 165
+    mul-long/2addr v0, v9
+
+    .line 166
+    const-wide/16 v9, 0x3e8
+
+    .line 167
+    .line 168
+    div-long/2addr v0, v9
+
+    .line 169
+    iput-wide v0, v4, Lf50;->p:J
+
+    .line 170
+    .line 171
+    const-wide/16 v9, 0x0
+
+    .line 172
+    .line 173
+    iput-wide v9, v4, Lf50;->r:J
+
+    .line 174
+    .line 175
+    invoke-static {v0, v1}, Lf50;->t(J)J
+
+    .line 176
+    .line 177
+    .line 178
+    move-result-wide v0
+
+    .line 179
+    iput-wide v0, v4, Lf50;->s:J
 
     .line 180
     .line 181
-    invoke-virtual {v7, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4}, Lf50;->d()Ld50;
 
     .line 182
     .line 183
     .line 184
-    invoke-virtual {v7, v3, v4}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    iget-object p1, v4, Lf50;->h:Lo40;
 
     .line 185
     .line 186
+    new-instance v0, Ljava/lang/StringBuilder;
+
     .line 187
-    const-string v14, ", guid="
-
     .line 188
-    .line 189
-    invoke-virtual {v7, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const-string v1, "resume prefix selected: source="
 
+    .line 189
     .line 190
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
     .line 191
     .line 192
-    invoke-virtual {v7, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
     .line 193
+    iget-object v1, p0, Ld50;->b:Ljava/io/File;
+
     .line 194
     .line 195
-    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v1}, Ljava/io/File;->getName()Ljava/lang/String;
 
     .line 196
     .line 197
     .line 198
-    move-result-object v7
+    move-result-object v1
 
     .line 199
-    invoke-static {v7}, Lf84;->b(Ljava/lang/String;)V
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 200
     .line 201
     .line 202
-    :cond_5
-    new-instance v0, Lbj6;
+    const-string v1, ", trim="
 
     .line 203
     .line 204
-    move-wide/from16 v20, v10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 205
     .line 206
-    move-object v11, v6
-
     .line 207
-    move-wide/from16 v6, v20
+    invoke-virtual {v0, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
     .line 208
     .line 209
-    move-wide/from16 v20, v3
-
     .line 210
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 211
-    move v3, v5
-
     .line 212
-    move-wide/from16 v4, v20
-
     .line 213
-    .line 214
-    move-object/from16 v10, p4
+    invoke-virtual {v0, v7, v8}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
+    .line 214
     .line 215
     .line 216
-    invoke-direct/range {v0 .. v12}, Lbj6;-><init>(Lorg/telegram/messenger/MediaController;IIJJLi37;Lw07;Lw07;Lorg/telegram/tgnet/tl/TL_stories$StoryItem;Ls2a;)V
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 217
     .line 218
     .line 219
-    iput-object v0, v1, Lorg/telegram/messenger/MediaController;->M1:Lbj6;
+    move-result-object v0
 
     .line 220
-    .line 221
-    if-eqz v13, :cond_6
+    invoke-virtual {p1, v0}, Lo40;->b(Ljava/lang/String;)V
 
+    .line 221
     .line 222
     .line 223
-    move-wide/from16 v14, v16
+    iget-object v9, p0, Ld50;->b:Ljava/io/File;
 
     .line 224
     .line 225
-    goto :goto_4
+    if-eqz v2, :cond_5
 
     .line 226
-    :cond_6
-    const-wide/16 v14, 0x32
-
     .line 227
+    const-wide/16 v7, -0x1
+
     .line 228
-    :goto_4
-    iget-object v1, v1, Lorg/telegram/messenger/MediaController;->N1:Lhk3;
-
     .line 229
-    .line 230
-    invoke-virtual {v1, v0, v14, v15}, Lhk3;->c(Ljava/lang/Runnable;J)Z
+    :cond_5
+    invoke-virtual/range {v4 .. v9}, Lf50;->w(JJLjava/io/File;)V
 
+    .line 230
     .line 231
     .line 232
-    .line 233
+    :cond_6
     return-void
 .end method
 
-.method public final C0()V
+.method public final C()Z
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->c0:Ljava/util/ArrayList;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/util/ArrayList;->isEmpty()Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    if-nez v0, :cond_1
-
-    .line 8
-    .line 9
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->c0:Ljava/util/ArrayList;
-
-    .line 10
-    .line 11
-    const/4 v1, 0x0
-
-    .line 12
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-object v0
-
-    .line 16
-    check-cast v0, Lpk6;
-
-    .line 17
-    .line 18
-    iget-object v2, v0, Lpk6;->b:Lsac;
-
-    .line 19
-    .line 20
-    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->b:Ljava/lang/Object;
-
-    .line 21
-    .line 22
-    monitor-enter p0
-
-    .line 23
-    if-eqz v2, :cond_0
-
-    .line 24
-    .line 25
-    :try_start_0
-    iput-boolean v1, v2, Lsac;->V:Z
-
-    .line 26
-    .line 27
-    :cond_0
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 28
-    new-instance p0, Ljava/lang/Thread;
-
-    .line 29
-    .line 30
-    new-instance v1, Le66;
-
-    .line 31
-    .line 32
-    const/16 v2, 0xe
-
-    .line 33
-    .line 34
-    invoke-direct {v1, v0, v2}, Le66;-><init>(Ljava/lang/Object;B)V
-
-    .line 35
-    .line 36
-    .line 37
-    invoke-direct {p0, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
-
-    .line 38
-    .line 39
-    .line 40
-    invoke-virtual {p0}, Ljava/lang/Thread;->start()V
-
-    .line 41
-    .line 42
-    .line 43
-    return-void
-
-    .line 44
-    :goto_0
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 45
-    throw v0
-
-    .line 46
-    :catchall_0
-    move-exception v0
-
-    .line 47
-    goto :goto_0
-
-    .line 48
-    :cond_1
-    return-void
-.end method
-
-.method public final D()Z
-    .locals 3
-
-    .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 2
     .line 3
@@ -6745,11 +6460,11 @@
 
     .line 5
     .line 6
-    iget-object v0, v0, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v0, v0, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 7
     .line 8
-    invoke-static {v0}, Lw07;->R4(Lorg/telegram/tgnet/TLRPC$Message;)Z
+    invoke-static {v0}, Lh27;->e5(Lorg/telegram/tgnet/TLRPC$Message;)Z
 
     .line 9
     .line 10
@@ -6761,11 +6476,11 @@
 
     .line 13
     .line 14
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 15
     .line 16
-    invoke-virtual {v0}, Lw07;->h4()Z
+    invoke-virtual {v0}, Lh27;->t4()Z
 
     .line 17
     .line 18
@@ -6778,7 +6493,7 @@
     .line 21
     .line 22
     :cond_0
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->i0:Ljava/util/ArrayList;
 
     .line 23
     .line 24
@@ -6798,11 +6513,11 @@
 
     .line 31
     .line 32
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->i0:Ljava/util/ArrayList;
 
     .line 33
     .line 34
-    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 35
     .line 36
@@ -6818,11 +6533,11 @@
 
     .line 41
     .line 42
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->i0:Ljava/util/ArrayList;
 
     .line 43
     .line 44
-    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 45
     .line 46
@@ -6834,7 +6549,7 @@
     move-result v0
 
     .line 50
-    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
+    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->i0:Ljava/util/ArrayList;
 
     .line 51
     .line 52
@@ -6863,1630 +6578,15 @@
     return v1
 .end method
 
-.method public final D0()V
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->A0:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    monitor-enter v0
-
-    .line 4
-    :try_start_0
-    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->z0:Ljava/util/Timer;
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 5
-    .line 6
-    if-eqz v1, :cond_0
-
-    .line 7
-    .line 8
-    :try_start_1
-    invoke-virtual {v1}, Ljava/util/Timer;->cancel()V
-
-    .line 9
-    .line 10
-    .line 11
-    const/4 v1, 0x0
-
-    .line 12
-    iput-object v1, p0, Lorg/telegram/messenger/MediaController;->z0:Ljava/util/Timer;
-    :try_end_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 13
-    .line 14
-    goto :goto_0
-
-    .line 15
-    :catch_0
-    move-exception p0
-
-    .line 16
-    :try_start_2
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
-
-    .line 17
-    .line 18
-    .line 19
-    :cond_0
-    :goto_0
-    monitor-exit v0
-
-    .line 20
-    return-void
-
-    .line 21
-    :goto_1
-    monitor-exit v0
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
-
-    .line 22
-    throw p0
-
-    .line 23
-    :catchall_0
-    move-exception p0
-
-    .line 24
-    goto :goto_1
-.end method
-
-.method public final E()V
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->J0:Landroid/widget/ImageView;
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-static {v0}, Lnl;->D2(Landroid/view/View;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->J0:Landroid/widget/ImageView;
-
-    .line 9
-    .line 10
-    const/4 v1, 0x0
-
-    .line 11
-    invoke-virtual {v0, v1}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
-
-    .line 12
-    .line 13
-    .line 14
-    iput-object v1, p0, Lorg/telegram/messenger/MediaController;->J0:Landroid/widget/ImageView;
-
-    .line 15
-    .line 16
-    :cond_0
-    return-void
-.end method
-
-.method public final E0(Lvr1;ZZ)V
-    .locals 2
-
-    .line 1
-    iget-boolean v0, p0, Lorg/telegram/messenger/MediaController;->P:Z
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    if-eqz v0, :cond_0
-
-    .line 5
-    .line 6
-    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->P:Z
-
-    .line 7
-    .line 8
-    return-void
-
-    .line 9
-    :cond_0
-    if-eqz p3, :cond_3
-
-    .line 10
-    .line 11
-    iget-object p3, p0, Lorg/telegram/messenger/MediaController;->g1:Lorg/telegram/tgnet/TLRPC$TL_document;
-
-    .line 12
-    .line 13
-    if-eqz p3, :cond_1
-
-    .line 14
-    .line 15
-    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->J()Z
-
-    .line 16
-    .line 17
-    .line 18
-    move-result p3
-
-    .line 19
-    if-nez p3, :cond_1
-
-    .line 20
-    .line 21
-    invoke-virtual {p0, v1}, Lorg/telegram/messenger/MediaController;->H0(Z)V
-
-    .line 22
-    .line 23
-    .line 24
-    goto :goto_1
-
-    .line 25
-    :cond_1
-    if-eqz p2, :cond_2
-
-    .line 26
-    .line 27
-    const/4 p2, 0x2
-
-    .line 28
-    goto :goto_0
-
-    .line 29
-    :cond_2
-    move p2, v1
-
-    .line 30
-    :goto_0
-    invoke-virtual {p0, p2, v1, v1, v1}, Lorg/telegram/messenger/MediaController;->F0(IIZZ)V
-
-    .line 31
-    .line 32
-    .line 33
-    :cond_3
-    :goto_1
-    iget-boolean p2, p0, Lorg/telegram/messenger/MediaController;->Q:Z
-
-    .line 34
-    .line 35
-    if-eqz p2, :cond_5
-
-    .line 36
-    .line 37
-    iget-boolean p2, p0, Lorg/telegram/messenger/MediaController;->P:Z
-
-    .line 38
-    .line 39
-    if-nez p2, :cond_5
-
-    .line 40
-    .line 41
-    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->f:Landroid/hardware/Sensor;
-
-    .line 42
-    .line 43
-    if-nez p2, :cond_4
-
-    .line 44
-    .line 45
-    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->n:Landroid/hardware/Sensor;
-
-    .line 46
-    .line 47
-    if-eqz p2, :cond_5
-
-    .line 48
-    .line 49
-    :cond_4
-    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->e:Landroid/hardware/Sensor;
-
-    .line 50
-    .line 51
-    if-eqz p2, :cond_5
-
-    .line 52
-    .line 53
-    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->s:Lvr1;
-
-    .line 54
-    .line 55
-    if-ne p2, p1, :cond_5
-
-    .line 56
-    .line 57
-    const/4 p1, 0x0
-
-    .line 58
-    iput-object p1, p0, Lorg/telegram/messenger/MediaController;->s:Lvr1;
-
-    .line 59
-    .line 60
-    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->Q:Z
-
-    .line 61
-    .line 62
-    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->w:Z
-
-    .line 63
-    .line 64
-    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->J:Z
-
-    .line 65
-    .line 66
-    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->r:Z
-
-    .line 67
-    .line 68
-    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->M:Z
-
-    .line 69
-    .line 70
-    sget-object p1, Lorg/telegram/messenger/Utilities;->e:Lhk3;
-
-    .line 71
-    .line 72
-    new-instance p2, Lzi6;
-
-    .line 73
-    .line 74
-    const/4 p3, 0x3
-
-    .line 75
-    invoke-direct {p2, p0, p3}, Lzi6;-><init>(Lorg/telegram/messenger/MediaController;B)V
-
-    .line 76
-    .line 77
-    .line 78
-    invoke-virtual {p1, p2}, Lhk3;->b(Ljava/lang/Runnable;)V
-
-    .line 79
-    .line 80
-    .line 81
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->d:Landroid/os/PowerManager$WakeLock;
-
-    .line 82
-    .line 83
-    if-eqz p1, :cond_5
-
-    .line 84
-    .line 85
-    invoke-virtual {p1}, Landroid/os/PowerManager$WakeLock;->isHeld()Z
-
-    .line 86
-    .line 87
-    .line 88
-    move-result p1
-
-    .line 89
-    if-eqz p1, :cond_5
-
-    .line 90
-    .line 91
-    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->d:Landroid/os/PowerManager$WakeLock;
-
-    .line 92
-    .line 93
-    invoke-virtual {p0}, Landroid/os/PowerManager$WakeLock;->release()V
-
-    .line 94
-    .line 95
-    .line 96
-    :cond_5
-    return-void
-.end method
-
-.method public final F0(IIZZ)V
-    .locals 9
-
-    .line 1
-    iget-boolean v0, p0, Lorg/telegram/messenger/MediaController;->I1:Z
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    if-eqz v0, :cond_b
-
-    .line 5
-    .line 6
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->L1:Ll30;
-
-    .line 7
-    .line 8
-    const/4 v2, 0x0
-
-    .line 9
-    if-eqz v0, :cond_1
-
-    .line 10
-    .line 11
-    iput-object v1, p0, Lorg/telegram/messenger/MediaController;->L1:Ll30;
-
-    .line 12
-    .line 13
-    if-nez p1, :cond_0
-
-    .line 14
-    .line 15
-    invoke-virtual {p0, v2}, Lorg/telegram/messenger/MediaController;->u(Z)V
-
-    .line 16
-    .line 17
-    .line 18
-    return-void
-
-    .line 19
-    :cond_0
-    iput-byte p1, p0, Lorg/telegram/messenger/MediaController;->C1:B
-
-    .line 20
-    .line 21
-    iput-boolean p3, p0, Lorg/telegram/messenger/MediaController;->D1:Z
-
-    .line 22
-    .line 23
-    iput p2, p0, Lorg/telegram/messenger/MediaController;->E1:I
-
-    .line 24
-    .line 25
-    iput-boolean p4, p0, Lorg/telegram/messenger/MediaController;->F1:Z
-
-    .line 26
-    .line 27
-    invoke-virtual {p0, v0}, Lorg/telegram/messenger/MediaController;->p(Ll30;)V
-
-    .line 28
-    .line 29
-    .line 30
-    return-void
-
-    .line 31
-    :cond_1
-    iget-boolean v0, p0, Lorg/telegram/messenger/MediaController;->J1:Z
-
-    .line 32
-    .line 33
-    const/4 v3, 0x3
-
-    .line 34
-    if-eqz v0, :cond_4
-
-    .line 35
-    .line 36
-    iget-byte v0, p0, Lorg/telegram/messenger/MediaController;->C1:B
-
-    .line 37
-    .line 38
-    if-ne v0, v3, :cond_3
-
-    .line 39
-    .line 40
-    iput-byte p1, p0, Lorg/telegram/messenger/MediaController;->C1:B
-
-    .line 41
-    .line 42
-    iput-boolean p3, p0, Lorg/telegram/messenger/MediaController;->D1:Z
-
-    .line 43
-    .line 44
-    iput p2, p0, Lorg/telegram/messenger/MediaController;->E1:I
-
-    .line 45
-    .line 46
-    iput-boolean p4, p0, Lorg/telegram/messenger/MediaController;->F1:Z
-
-    .line 47
-    .line 48
-    if-nez p1, :cond_3
-
-    .line 49
-    .line 50
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->G1:Lt30;
-
-    .line 51
-    .line 52
-    if-eqz p1, :cond_2
-
-    .line 53
-    .line 54
-    iput-boolean v2, p1, Lt30;->g:Z
-
-    .line 55
-    .line 56
-    iget-object p1, p1, Lt30;->b:Lg40;
-
-    .line 57
-    .line 58
-    invoke-virtual {p1}, Lg40;->b()V
-
-    .line 59
-    .line 60
-    .line 61
-    :cond_2
-    invoke-virtual {p0, v2}, Lorg/telegram/messenger/MediaController;->u(Z)V
-
-    .line 62
-    .line 63
-    .line 64
-    :cond_3
-    return-void
-
-    .line 65
-    :cond_4
-    const/4 v0, 0x2
-
-    .line 66
-    if-ne p1, v0, :cond_5
-
-    .line 67
-    .line 68
-    iget-object v4, p0, Lorg/telegram/messenger/MediaController;->G1:Lt30;
-
-    .line 69
-    .line 70
-    if-eqz v4, :cond_5
-
-    .line 71
-    .line 72
-    invoke-virtual {v4}, Lt30;->b()Z
-
-    .line 73
-    .line 74
-    .line 75
-    move-result v4
-
-    .line 76
-    if-eqz v4, :cond_5
-
-    .line 77
-    .line 78
-    iput-boolean v2, p0, Lorg/telegram/messenger/MediaController;->y0:Z
-
-    .line 79
-    .line 80
-    iput-boolean v2, p0, Lorg/telegram/messenger/MediaController;->r:Z
-
-    .line 81
-    .line 82
-    iput-boolean v2, p0, Lorg/telegram/messenger/MediaController;->P:Z
-
-    .line 83
-    .line 84
-    return-void
-
-    .line 85
-    :cond_5
-    iget-object v4, p0, Lorg/telegram/messenger/MediaController;->H1:Ldj6;
-
-    .line 86
-    .line 87
-    if-eqz v4, :cond_6
-
-    .line 88
-    .line 89
-    invoke-static {v4}, Lnl;->r(Ljava/lang/Runnable;)V
-
-    .line 90
-    .line 91
-    .line 92
-    iput-object v1, p0, Lorg/telegram/messenger/MediaController;->H1:Ldj6;
-
-    .line 93
-    .line 94
-    :cond_6
-    const/4 v1, 0x1
-
-    .line 95
-    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->J1:Z
-
-    .line 96
-    .line 97
-    iput-byte p1, p0, Lorg/telegram/messenger/MediaController;->C1:B
-
-    .line 98
-    .line 99
-    iput-boolean p3, p0, Lorg/telegram/messenger/MediaController;->D1:Z
-
-    .line 100
-    .line 101
-    iput p2, p0, Lorg/telegram/messenger/MediaController;->E1:I
-
-    .line 102
-    .line 103
-    iput-boolean p4, p0, Lorg/telegram/messenger/MediaController;->F1:Z
-
-    .line 104
-    .line 105
-    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->G1:Lt30;
-
-    .line 106
-    .line 107
-    if-nez p2, :cond_7
-
-    .line 108
-    .line 109
-    invoke-virtual {p0, v2}, Lorg/telegram/messenger/MediaController;->u(Z)V
-
-    .line 110
-    .line 111
-    .line 112
-    goto :goto_0
-
-    .line 113
-    :cond_7
-    iget-object p3, p2, Lt30;->b:Lg40;
-
-    .line 114
-    .line 115
-    if-nez p1, :cond_8
-
-    .line 116
-    .line 117
-    iput-boolean v2, p2, Lt30;->g:Z
-
-    .line 118
-    .line 119
-    invoke-virtual {p3}, Lg40;->b()V
-
-    .line 120
-    .line 121
-    .line 122
-    invoke-virtual {p0, v2}, Lorg/telegram/messenger/MediaController;->u(Z)V
-
-    .line 123
-    .line 124
-    .line 125
-    goto :goto_0
-
-    .line 126
-    :cond_8
-    iput-boolean v1, p2, Lt30;->g:Z
-
-    .line 127
-    .line 128
-    invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 129
-    .line 130
-    .line 131
-    invoke-static {}, Lg40;->q()V
-
-    .line 132
-    .line 133
-    .line 134
-    invoke-virtual {p3}, Lg40;->e()Lf40;
-
-    .line 135
-    .line 136
-    .line 137
-    move-result-object p4
-
-    .line 138
-    iget p4, p4, Lf40;->a:I
-
-    .line 139
-    .line 140
-    iget-boolean v1, p2, Lt30;->g:Z
-
-    .line 141
-    .line 142
-    if-eqz v1, :cond_a
-
-    .line 143
-    .line 144
-    if-eq p4, v3, :cond_9
-
-    .line 145
-    .line 146
-    const/4 v1, 0x5
-
-    .line 147
-    if-ne p4, v1, :cond_a
-
-    .line 148
-    .line 149
-    :cond_9
-    iput-boolean v2, p2, Lt30;->g:Z
-
-    .line 150
-    .line 151
-    invoke-virtual {p3}, Lg40;->h()V
-
-    .line 152
-    .line 153
-    .line 154
-    :cond_a
-    :goto_0
-    :try_start_0
-    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->L0:Landroid/view/ViewGroup;
-
-    .line 155
-    .line 156
-    invoke-virtual {p2, v3, v0}, Landroid/view/View;->performHapticFeedback(II)Z
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 157
-    .line 158
-    .line 159
-    :catch_0
-    iget p2, p0, Lorg/telegram/messenger/MediaController;->i1:I
-
-    .line 160
-    .line 161
-    iget p0, p0, Lorg/telegram/messenger/MediaController;->h1:I
-
-    .line 162
-    .line 163
-    new-instance p3, Lcj6;
-
-    .line 164
-    .line 165
-    invoke-direct {p3, p2, p0, p1}, Lcj6;-><init>(III)V
-
-    .line 166
-    .line 167
-    .line 168
-    invoke-static {p3}, Lnl;->e3(Ljava/lang/Runnable;)V
-
-    .line 169
-    .line 170
-    .line 171
-    return-void
-
-    .line 172
-    :cond_b
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->M1:Lbj6;
-
-    .line 173
-    .line 174
-    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->N1:Lhk3;
-
-    .line 175
-    .line 176
-    if-eqz v0, :cond_c
-
-    .line 177
-    .line 178
-    invoke-virtual {v2, v0}, Lhk3;->a(Ljava/lang/Runnable;)V
-
-    .line 179
-    .line 180
-    .line 181
-    iput-object v1, p0, Lorg/telegram/messenger/MediaController;->M1:Lbj6;
-
-    .line 182
-    .line 183
-    :cond_c
-    new-instance v3, Lnj6;
-
-    .line 184
-    .line 185
-    move-object v4, p0
-
-    .line 186
-    move v5, p1
-
-    .line 187
-    move v7, p2
-
-    .line 188
-    move v6, p3
-
-    .line 189
-    move v8, p4
-
-    .line 190
-    invoke-direct/range {v3 .. v8}, Lnj6;-><init>(Lorg/telegram/messenger/MediaController;IZIZ)V
-
-    .line 191
-    .line 192
-    .line 193
-    invoke-virtual {v2, v3}, Lhk3;->b(Ljava/lang/Runnable;)V
-
-    .line 194
-    .line 195
-    .line 196
-    return-void
-.end method
-
-.method public final G()Z
-    .locals 1
-
-    .line 1
-    iget-boolean v0, p0, Lorg/telegram/messenger/MediaController;->h0:Z
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    iget-boolean p0, p0, Lorg/telegram/messenger/MediaController;->B0:Z
-
-    .line 6
-    .line 7
-    if-nez p0, :cond_0
-
-    .line 8
-    .line 9
-    const/4 p0, 0x0
-
-    .line 10
-    return p0
-
-    .line 11
-    :cond_0
-    const/4 p0, 0x1
-
-    .line 12
-    return p0
-.end method
-
-.method public final G0(IIZZ)V
-    .locals 11
-
-    .line 1
-    const/4 v1, 0x0
-
-    .line 2
-    if-eqz p1, :cond_1
-
-    .line 3
-    .line 4
-    iget-object v5, p0, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
-
-    .line 5
-    .line 6
-    if-eqz v5, :cond_1
-
-    .line 7
-    .line 8
-    iget-object v6, p0, Lorg/telegram/messenger/MediaController;->g1:Lorg/telegram/tgnet/TLRPC$TL_document;
-
-    .line 9
-    .line 10
-    iget-object v4, p0, Lorg/telegram/messenger/MediaController;->j1:Ljava/io/File;
-
-    .line 11
-    .line 12
-    sget-boolean v0, Lcy0;->a:Z
-
-    .line 13
-    .line 14
-    if-eqz v0, :cond_0
-
-    .line 15
-    .line 16
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 17
-    .line 18
-    const-string v2, "stop recording internal filename "
-
-    .line 19
-    .line 20
-    invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 21
-    .line 22
-    .line 23
-    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
-
-    .line 24
-    .line 25
-    invoke-virtual {v2}, Ljava/io/File;->getPath()Ljava/lang/String;
-
-    .line 26
-    .line 27
-    .line 28
-    move-result-object v2
-
-    .line 29
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 30
-    .line 31
-    .line 32
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 33
-    .line 34
-    .line 35
-    move-result-object v0
-
-    .line 36
-    invoke-static {v0}, Lf84;->b(Ljava/lang/String;)V
-
-    .line 37
-    .line 38
-    .line 39
-    :cond_0
-    new-instance v2, Lhj6;
-
-    .line 40
-    .line 41
-    move-object v3, p0
-
-    .line 42
-    move v7, p1
-
-    .line 43
-    move v9, p2
-
-    .line 44
-    move v8, p3
-
-    .line 45
-    move v10, p4
-
-    .line 46
-    invoke-direct/range {v2 .. v10}, Lhj6;-><init>(Lorg/telegram/messenger/MediaController;Ljava/io/File;Ljava/io/File;Lorg/telegram/tgnet/TLRPC$TL_document;IZIZ)V
-
-    .line 47
-    .line 48
-    .line 49
-    iget-object p0, v3, Lorg/telegram/messenger/MediaController;->O1:Lhk3;
-
-    .line 50
-    .line 51
-    invoke-virtual {p0, v2}, Lhk3;->b(Ljava/lang/Runnable;)V
-
-    .line 52
-    .line 53
-    .line 54
-    goto :goto_0
-
-    .line 55
-    :cond_1
-    move-object v3, p0
-
-    .line 56
-    iget-object p0, v3, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
-
-    .line 57
-    .line 58
-    invoke-static {p0}, Lm60;->b(Ljava/io/File;)V
-
-    .line 59
-    .line 60
-    .line 61
-    iget-object p0, v3, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
-
-    .line 62
-    .line 63
-    if-eqz p0, :cond_2
-
-    .line 64
-    .line 65
-    invoke-virtual {p0}, Ljava/io/File;->delete()Z
-
-    .line 66
-    .line 67
-    .line 68
-    :cond_2
-    invoke-virtual {v3, v1}, Lorg/telegram/messenger/MediaController;->b0(Z)V
-
-    .line 69
-    .line 70
-    .line 71
-    :goto_0
-    const/4 p0, 0x0
-
-    .line 72
-    :try_start_0
-    iget-object p1, v3, Lorg/telegram/messenger/MediaController;->f1:Landroid/media/AudioRecord;
-
-    .line 73
-    .line 74
-    if-eqz p1, :cond_3
-
-    .line 75
-    .line 76
-    invoke-virtual {p1}, Landroid/media/AudioRecord;->release()V
-
-    .line 77
-    .line 78
-    .line 79
-    iput-object p0, v3, Lorg/telegram/messenger/MediaController;->f1:Landroid/media/AudioRecord;
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 80
-    .line 81
-    goto :goto_1
-
-    .line 82
-    :catch_0
-    move-exception v0
-
-    .line 83
-    move-object p1, v0
-
-    .line 84
-    invoke-static {p1}, Lf84;->g(Ljava/lang/Throwable;)V
-
-    .line 85
-    .line 86
-    .line 87
-    :cond_3
-    :goto_1
-    iput-object p0, v3, Lorg/telegram/messenger/MediaController;->g1:Lorg/telegram/tgnet/TLRPC$TL_document;
-
-    .line 88
-    .line 89
-    iput-object p0, v3, Lorg/telegram/messenger/MediaController;->j1:Ljava/io/File;
-
-    .line 90
-    .line 91
-    iput-object p0, v3, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
-
-    .line 92
-    .line 93
-    iput-boolean v1, v3, Lorg/telegram/messenger/MediaController;->y0:Z
-
-    .line 94
-    .line 95
-    iput-boolean v1, v3, Lorg/telegram/messenger/MediaController;->r:Z
-
-    .line 96
-    .line 97
-    iput-boolean v1, v3, Lorg/telegram/messenger/MediaController;->P:Z
-
-    .line 98
-    .line 99
-    return-void
-.end method
-
-.method public final H(Lw07;)Z
-    .locals 4
-
-    .line 1
-    if-eqz p1, :cond_0
-
-    .line 2
-    .line 3
-    iget-boolean v0, p1, Lw07;->j2:Z
-
-    .line 4
-    .line 5
-    if-nez v0, :cond_3
-
-    .line 6
-    .line 7
-    :cond_0
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->j0:Lobc;
-
-    .line 8
-    .line 9
-    if-nez v0, :cond_1
-
-    .line 10
-    .line 11
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->F0:Lobc;
-
-    .line 12
-    .line 13
-    if-eqz v0, :cond_3
-
-    .line 14
-    .line 15
-    :cond_1
-    if-eqz p1, :cond_3
-
-    .line 16
-    .line 17
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 18
-    .line 19
-    if-eqz v0, :cond_3
-
-    .line 20
-    .line 21
-    iget-wide v0, v0, Lw07;->T:J
-
-    .line 22
-    .line 23
-    const-wide/16 v2, 0x0
-
-    .line 24
-    .line 25
-    cmp-long v2, v0, v2
-
-    .line 26
-    .line 27
-    if-eqz v2, :cond_2
-
-    .line 28
-    .line 29
-    iget-wide v2, p1, Lw07;->T:J
-
-    .line 30
-    .line 31
-    cmp-long v0, v0, v2
-
-    .line 32
-    .line 33
-    if-nez v0, :cond_2
-
-    .line 34
-    .line 35
-    iget-boolean p0, p0, Lorg/telegram/messenger/MediaController;->B0:Z
-
-    .line 36
-    .line 37
-    :goto_0
-    xor-int/lit8 p0, p0, 0x1
-
-    .line 38
-    .line 39
-    return p0
-
-    .line 40
-    :cond_2
-    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->K(Lw07;)Z
-
-    .line 41
-    .line 42
-    .line 43
-    move-result p1
-
-    .line 44
-    if-eqz p1, :cond_3
-
-    .line 45
-    .line 46
-    iget-boolean p0, p0, Lorg/telegram/messenger/MediaController;->B0:Z
-
-    .line 47
-    .line 48
-    goto :goto_0
-
-    .line 49
-    :cond_3
-    const/4 p0, 0x0
-
-    .line 50
-    return p0
-.end method
-
-.method public final H0(Z)V
-    .locals 13
-
-    .line 1
-    iget-boolean v0, p0, Lorg/telegram/messenger/MediaController;->I1:Z
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    if-eqz v0, :cond_7
-
-    .line 5
-    .line 6
-    iput-boolean p1, p0, Lorg/telegram/messenger/MediaController;->K1:Z
-
-    .line 7
-    .line 8
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->G1:Lt30;
-
-    .line 9
-    .line 10
-    if-eqz p1, :cond_6
-
-    .line 11
-    .line 12
-    invoke-virtual {p1}, Lt30;->b()Z
-
-    .line 13
-    .line 14
-    .line 15
-    move-result p1
-
-    .line 16
-    const/4 v0, 0x1
-
-    .line 17
-    if-eqz p1, :cond_0
-
-    .line 18
-    .line 19
-    invoke-virtual {p0, v0}, Lorg/telegram/messenger/MediaController;->b0(Z)V
-
-    .line 20
-    .line 21
-    .line 22
-    invoke-static {v0}, Lorg/telegram/messenger/MediaController;->l0(Z)V
-
-    .line 23
-    .line 24
-    .line 25
-    :cond_0
-    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->G1:Lt30;
-
-    .line 26
-    .line 27
-    iget-object p1, p0, Lt30;->b:Lg40;
-
-    .line 28
-    .line 29
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 30
-    .line 31
-    .line 32
-    invoke-static {}, Lg40;->q()V
-
-    .line 33
-    .line 34
-    .line 35
-    invoke-virtual {p1}, Lg40;->e()Lf40;
-
-    .line 36
-    .line 37
-    .line 38
-    move-result-object p1
-
-    .line 39
-    iget p1, p1, Lf40;->a:I
-
-    .line 40
-    .line 41
-    const/4 v2, 0x6
-
-    .line 42
-    if-ne p1, v2, :cond_1
-
-    .line 43
-    .line 44
-    iget-boolean p1, p0, Lt30;->i:Z
-
-    .line 45
-    .line 46
-    xor-int/2addr p1, v0
-
-    .line 47
-    iput-boolean p1, p0, Lt30;->i:Z
-
-    .line 48
-    .line 49
-    return-void
-
-    .line 50
-    :cond_1
-    iput-boolean v1, p0, Lt30;->i:Z
-
-    .line 51
-    .line 52
-    const/4 v3, 0x3
-
-    .line 53
-    if-ne p1, v3, :cond_2
-
-    .line 54
-    .line 55
-    iget-object p0, p0, Lt30;->b:Lg40;
-
-    .line 56
-    .line 57
-    invoke-virtual {p0}, Lg40;->n()Z
-
-    .line 58
-    .line 59
-    .line 60
-    return-void
-
-    .line 61
-    :cond_2
-    const/4 v3, 0x5
-
-    .line 62
-    if-ne p1, v3, :cond_6
-
-    .line 63
-    .line 64
-    iget-object v4, p0, Lt30;->b:Lg40;
-
-    .line 65
-    .line 66
-    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 67
-    .line 68
-    .line 69
-    invoke-static {}, Lg40;->q()V
-
-    .line 70
-    .line 71
-    .line 72
-    iget p0, v4, Lg40;->G:I
-
-    .line 73
-    .line 74
-    if-ne p0, v3, :cond_6
-
-    .line 75
-    .line 76
-    iget-object p0, v4, Lg40;->h:Lp30;
-
-    .line 77
-    .line 78
-    new-instance p1, Ljava/lang/StringBuilder;
-
-    .line 79
-    .line 80
-    const-string v3, "resume requested: trim="
-
-    .line 81
-    .line 82
-    invoke-direct {p1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 83
-    .line 84
-    .line 85
-    iget-wide v5, v4, Lg40;->r:J
-
-    .line 86
-    .line 87
-    invoke-virtual {p1, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    .line 88
-    .line 89
-    .line 90
-    const-string v3, ".."
-
-    .line 91
-    .line 92
-    invoke-virtual {p1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 93
-    .line 94
-    .line 95
-    iget-wide v5, v4, Lg40;->s:J
-
-    .line 96
-    .line 97
-    invoke-virtual {p1, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    .line 98
-    .line 99
-    .line 100
-    const-string v5, ", sourceDurationMs="
-
-    .line 101
-    .line 102
-    invoke-virtual {p1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 103
-    .line 104
-    .line 105
-    invoke-virtual {v4}, Lg40;->j()J
-
-    .line 106
-    .line 107
-    .line 108
-    move-result-wide v5
-
-    .line 109
-    invoke-virtual {p1, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    .line 110
-    .line 111
-    .line 112
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 113
-    .line 114
-    .line 115
-    move-result-object p1
-
-    .line 116
-    invoke-virtual {p0, p1}, Lp30;->b(Ljava/lang/String;)V
-
-    .line 117
-    .line 118
-    .line 119
-    invoke-virtual {v4}, Lg40;->p()V
-
-    .line 120
-    .line 121
-    .line 122
-    invoke-virtual {v4, v2}, Lg40;->s(I)V
-
-    .line 123
-    .line 124
-    .line 125
-    iget-object p0, v4, Lg40;->z:Le40;
-
-    .line 126
-    .line 127
-    if-nez p0, :cond_3
-
-    .line 128
-    .line 129
-    new-instance p0, Ljava/lang/IllegalStateException;
-
-    .line 130
-    .line 131
-    const-string p1, "Output generation is missing"
-
-    .line 132
-    .line 133
-    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    .line 134
-    .line 135
-    .line 136
-    invoke-virtual {v4, p0}, Lg40;->g(Ljava/lang/Exception;)V
-
-    .line 137
-    .line 138
-    .line 139
-    return-void
-
-    .line 140
-    :cond_3
-    iget-wide v5, v4, Lg40;->r:J
-
-    .line 141
-    .line 142
-    iget-wide v7, v4, Lg40;->s:J
-
-    .line 143
-    .line 144
-    iget-wide v9, v4, Lg40;->p:J
-
-    .line 145
-    .line 146
-    invoke-static {v9, v10}, Lg40;->r(J)J
-
-    .line 147
-    .line 148
-    .line 149
-    move-result-wide v9
-
-    .line 150
-    cmp-long p1, v7, v9
-
-    .line 151
-    .line 152
-    if-ltz p1, :cond_4
-
-    .line 153
-    .line 154
-    move v1, v0
-
-    .line 155
-    :cond_4
-    invoke-virtual {v4, v0}, Lg40;->k(I)V
-
-    .line 156
-    .line 157
-    .line 158
-    sub-long v9, v7, v5
-
-    .line 159
-    .line 160
-    const-wide/32 v11, 0xbb80
-
-    .line 161
-    .line 162
-    .line 163
-    mul-long/2addr v9, v11
-
-    .line 164
-    const-wide/16 v11, 0x3e8
-
-    .line 165
-    .line 166
-    div-long/2addr v9, v11
-
-    .line 167
-    iput-wide v9, v4, Lg40;->p:J
-
-    .line 168
-    .line 169
-    const-wide/16 v11, 0x0
-
-    .line 170
-    .line 171
-    iput-wide v11, v4, Lg40;->r:J
-
-    .line 172
-    .line 173
-    invoke-static {v9, v10}, Lg40;->r(J)J
-
-    .line 174
-    .line 175
-    .line 176
-    move-result-wide v9
-
-    .line 177
-    iput-wide v9, v4, Lg40;->s:J
-
-    .line 178
-    .line 179
-    invoke-virtual {v4}, Lg40;->d()Le40;
-
-    .line 180
-    .line 181
-    .line 182
-    iget-object p1, v4, Lg40;->h:Lp30;
-
-    .line 183
-    .line 184
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 185
-    .line 186
-    const-string v2, "resume prefix selected: source="
-
-    .line 187
-    .line 188
-    invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 189
-    .line 190
-    .line 191
-    iget-object v2, p0, Le40;->b:Ljava/io/File;
-
-    .line 192
-    .line 193
-    invoke-virtual {v2}, Ljava/io/File;->getName()Ljava/lang/String;
-
-    .line 194
-    .line 195
-    .line 196
-    move-result-object v2
-
-    .line 197
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 198
-    .line 199
-    .line 200
-    const-string v2, ", trim="
-
-    .line 201
-    .line 202
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 203
-    .line 204
-    .line 205
-    invoke-virtual {v0, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    .line 206
-    .line 207
-    .line 208
-    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 209
-    .line 210
-    .line 211
-    invoke-virtual {v0, v7, v8}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    .line 212
-    .line 213
-    .line 214
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 215
-    .line 216
-    .line 217
-    move-result-object v0
-
-    .line 218
-    invoke-virtual {p1, v0}, Lp30;->b(Ljava/lang/String;)V
-
-    .line 219
-    .line 220
-    .line 221
-    iget-object v9, p0, Le40;->b:Ljava/io/File;
-
-    .line 222
-    .line 223
-    if-eqz v1, :cond_5
-
-    .line 224
-    .line 225
-    const-wide/16 v7, -0x1
-
-    .line 226
-    .line 227
-    :cond_5
-    invoke-virtual/range {v4 .. v9}, Lg40;->u(JJLjava/io/File;)V
-
-    .line 228
-    .line 229
-    .line 230
-    :cond_6
-    return-void
-
-    .line 231
-    :cond_7
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->N1:Lhk3;
-
-    .line 232
-    .line 233
-    new-instance v2, Laj6;
-
-    .line 234
-    .line 235
-    invoke-direct {v2, p0, p1, v1}, Laj6;-><init>(Lorg/telegram/messenger/MediaController;ZB)V
-
-    .line 236
-    .line 237
-    .line 238
-    invoke-virtual {v0, v2}, Lhk3;->b(Ljava/lang/Runnable;)V
-
-    .line 239
-    .line 240
-    .line 241
-    return-void
-.end method
-
-.method public final I()Z
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->M1:Lbj6;
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->H1:Ldj6;
-
-    .line 6
-    .line 7
-    if-nez v0, :cond_0
-
-    .line 8
-    .line 9
-    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->g1:Lorg/telegram/tgnet/TLRPC$TL_document;
-
-    .line 10
-    .line 11
-    if-nez p0, :cond_0
-
-    .line 12
-    .line 13
-    const/4 p0, 0x0
-
-    .line 14
-    return p0
-
-    .line 15
-    :cond_0
-    const/4 p0, 0x1
-
-    .line 16
-    return p0
-.end method
-
-.method public final I0(ILjava/util/ArrayList;)Z
+.method public final C0(ILjava/util/ArrayList;)Z
     .locals 6
 
     .line 1
-    iget v0, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iget v0, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 2
     .line 3
-    sget v1, Le7c;->t0:I
+    sget v1, Lsue;->w0:I
 
     .line 4
     .line 5
@@ -8530,14 +6630,14 @@
 
     .line 21
     :goto_0
-    iget v2, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iget v2, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 22
     .line 23
     add-int/2addr v2, p1
 
     .line 24
-    iput v2, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iput v2, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 25
     .line 26
@@ -8546,7 +6646,7 @@
     .line 27
     .line 28
     :goto_1
-    iget v2, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iget v2, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 29
     .line 30
@@ -8562,7 +6662,7 @@
 
     .line 35
     .line 36
-    iget v2, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iget v2, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 37
     .line 38
@@ -8578,7 +6678,7 @@
     move-result-object v2
 
     .line 44
-    check-cast v2, Lw07;
+    check-cast v2, Lh27;
 
     .line 45
     .line 46
@@ -8586,7 +6686,7 @@
 
     .line 47
     .line 48
-    iget-boolean v2, v2, Lw07;->z0:Z
+    iget-boolean v2, v2, Lh27;->z0:Z
 
     .line 49
     .line 50
@@ -8595,14 +6695,14 @@
     .line 51
     .line 52
     :cond_1
-    iget v2, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iget v2, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 53
     .line 54
     add-int/2addr v2, p1
 
     .line 55
-    iput v2, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iput v2, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 56
     .line 57
@@ -8610,7 +6710,7 @@
 
     .line 58
     :cond_2
-    iget v2, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iget v2, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 59
     .line 60
@@ -8626,7 +6726,7 @@
 
     .line 65
     .line 66
-    iget v2, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iget v2, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 67
     .line 68
@@ -8638,7 +6738,7 @@
 
     .line 71
     :cond_3
-    iget v2, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iget v2, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 72
     .line 73
@@ -8673,7 +6773,7 @@
 
     .line 86
     :goto_2
-    iput v2, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iput v2, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 87
     .line 88
@@ -8682,7 +6782,7 @@
     .line 89
     .line 90
     :goto_3
-    iget v1, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iget v1, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 91
     .line 92
@@ -8702,7 +6802,7 @@
 
     .line 99
     .line 100
-    iget v1, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iget v1, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 101
     .line 102
@@ -8731,7 +6831,7 @@
     move-result-object v1
 
     .line 113
-    check-cast v1, Lw07;
+    check-cast v1, Lh27;
 
     .line 114
     .line 115
@@ -8739,7 +6839,7 @@
 
     .line 116
     .line 117
-    iget-boolean v1, v1, Lw07;->z0:Z
+    iget-boolean v1, v1, Lh27;->z0:Z
 
     .line 118
     .line 119
@@ -8748,14 +6848,14 @@
     .line 120
     .line 121
     :cond_6
-    iget v1, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iget v1, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 122
     .line 123
     add-int/2addr v1, p1
 
     .line 124
-    iput v1, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iput v1, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 125
     .line 126
@@ -8763,7 +6863,7 @@
 
     .line 127
     :cond_7
-    iget p1, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iget p1, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 128
     .line 129
@@ -8779,7 +6879,7 @@
 
     .line 134
     .line 135
-    iget p1, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iget p1, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 136
     .line 137
@@ -8788,7 +6888,7 @@
     .line 138
     .line 139
     :cond_8
-    iget p1, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iget p1, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 140
     .line 141
@@ -8817,7 +6917,7 @@
     .line 152
     .line 153
     :cond_9
-    iput v4, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iput v4, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 154
     .line 155
@@ -8825,11 +6925,11 @@
     return v3
 .end method
 
-.method public final J()Z
+.method public final D()Z
     .locals 1
 
     .line 1
-    iget-boolean v0, p0, Lorg/telegram/messenger/MediaController;->I1:Z
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->h1:Lorg/telegram/tgnet/TLRPC$TL_document;
 
     .line 2
     .line 3
@@ -8837,52 +6937,61 @@
 
     .line 4
     .line 5
-    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->G1:Lt30;
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->J()Z
 
     .line 6
     .line 7
-    if-eqz p0, :cond_0
-
     .line 8
+    move-result v0
+
     .line 9
-    invoke-virtual {p0}, Lt30;->b()Z
+    if-eqz v0, :cond_0
 
     .line 10
     .line 11
-    .line 12
-    move-result p0
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->s:Lpr1;
 
+    .line 12
     .line 13
-    if-eqz p0, :cond_0
+    if-eqz v0, :cond_1
 
     .line 14
     .line 15
-    const/4 p0, 0x1
+    iget p0, p0, Lorg/telegram/messenger/MediaController;->i1:I
 
     .line 16
-    return p0
-
     .line 17
-    :cond_0
-    const/4 p0, 0x0
+    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getClassGuid()I
 
     .line 18
+    .line 19
+    .line 20
+    move-result v0
+
+    .line 21
+    if-ne p0, v0, :cond_1
+
+    .line 22
+    .line 23
+    :cond_0
+    const/4 p0, 0x1
+
+    .line 24
     return p0
 
-    .line 19
+    .line 25
     :cond_1
-    iget-boolean p0, p0, Lorg/telegram/messenger/MediaController;->e1:Z
+    const/4 p0, 0x0
 
-    .line 20
-    .line 21
+    .line 26
     return p0
 .end method
 
-.method public final J0()V
+.method public final D0()V
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 2
     .line 3
@@ -8902,7 +7011,7 @@
 
     .line 10
     .line 11
-    iget-boolean v1, p0, Lorg/telegram/messenger/MediaController;->i0:Z
+    iget-boolean v1, p0, Lorg/telegram/messenger/MediaController;->l0:Z
 
     .line 12
     .line 13
@@ -8910,11 +7019,11 @@
 
     .line 14
     .line 15
-    iget-object v1, v0, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v1, v0, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 16
     .line 17
-    invoke-static {v1}, Lw07;->R4(Lorg/telegram/tgnet/TLRPC$Message;)Z
+    invoke-static {v1}, Lh27;->e5(Lorg/telegram/tgnet/TLRPC$Message;)Z
 
     .line 18
     .line 19
@@ -8926,7 +7035,7 @@
 
     .line 22
     .line 23
-    invoke-virtual {v0}, Lw07;->J3()Z
+    invoke-virtual {v0}, Lh27;->V3()Z
 
     .line 24
     .line 25
@@ -8939,7 +7048,7 @@
     .line 28
     .line 29
     :cond_0
-    invoke-virtual {p0, v0}, Lorg/telegram/messenger/MediaController;->V(Lw07;)Z
+    invoke-virtual {p0, v0}, Lorg/telegram/messenger/MediaController;->Q(Lh27;)Z
 
     .line 30
     .line 31
@@ -8948,157 +7057,55 @@
     const/4 v0, 0x0
 
     .line 33
-    iput-boolean v0, p0, Lorg/telegram/messenger/MediaController;->i0:Z
+    iput-boolean v0, p0, Lorg/telegram/messenger/MediaController;->l0:Z
 
     .line 34
     .line 35
     return-void
 .end method
 
-.method public final K(Lw07;)Z
-    .locals 6
+.method public final E()V
+    .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->M0:Landroid/widget/ImageView;
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    if-eqz v0, :cond_0
 
     .line 4
-    if-eqz v0, :cond_2
-
     .line 5
-    .line 6
-    iget-object v0, v0, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    invoke-static {v0}, Lgm;->F2(Landroid/view/View;)V
 
+    .line 6
     .line 7
     .line 8
-    invoke-static {v0}, Lw07;->B0(Lorg/telegram/tgnet/TLRPC$Message;)J
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->M0:Landroid/widget/ImageView;
 
     .line 9
     .line 10
+    const/4 v1, 0x0
+
     .line 11
-    move-result-wide v2
+    invoke-virtual {v0, v1}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
     .line 12
-    iget-object v0, p1, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
-
     .line 13
     .line 14
-    invoke-static {v0}, Lw07;->B0(Lorg/telegram/tgnet/TLRPC$Message;)J
+    iput-object v1, p0, Lorg/telegram/messenger/MediaController;->M0:Landroid/widget/ImageView;
 
     .line 15
     .line 16
-    .line 17
-    move-result-wide v4
-
-    .line 18
-    cmp-long v0, v2, v4
-
-    .line 19
-    .line 20
-    if-nez v0, :cond_2
-
-    .line 21
-    .line 22
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 23
-    .line 24
-    invoke-virtual {v0}, Lw07;->f1()I
-
-    .line 25
-    .line 26
-    .line 27
-    move-result v0
-
-    .line 28
-    invoke-virtual {p1}, Lw07;->f1()I
-
-    .line 29
-    .line 30
-    .line 31
-    move-result v2
-
-    .line 32
-    if-ne v0, v2, :cond_2
-
-    .line 33
-    .line 34
-    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 35
-    .line 36
-    iget-wide v2, p0, Lw07;->T:J
-
-    .line 37
-    .line 38
-    const-wide/16 v4, 0x0
-
-    .line 39
-    .line 40
-    cmp-long p0, v2, v4
-
-    .line 41
-    .line 42
-    const/4 v0, 0x1
-
-    .line 43
-    if-nez p0, :cond_0
-
-    .line 44
-    .line 45
-    move p0, v0
-
-    .line 46
-    goto :goto_0
-
-    .line 47
     :cond_0
-    move p0, v1
-
-    .line 48
-    :goto_0
-    iget-wide v2, p1, Lw07;->T:J
-
-    .line 49
-    .line 50
-    cmp-long p1, v2, v4
-
-    .line 51
-    .line 52
-    if-nez p1, :cond_1
-
-    .line 53
-    .line 54
-    move p1, v0
-
-    .line 55
-    goto :goto_1
-
-    .line 56
-    :cond_1
-    move p1, v1
-
-    .line 57
-    :goto_1
-    if-ne p0, p1, :cond_2
-
-    .line 58
-    .line 59
-    return v0
-
-    .line 60
-    :cond_2
-    return v1
+    return-void
 .end method
 
-.method public final K0(Ljava/io/File;J[B)V
+.method public final E0(Ljava/io/File;J[B)V
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->g1:Lorg/telegram/tgnet/TLRPC$TL_document;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->h1:Lorg/telegram/tgnet/TLRPC$TL_document;
 
     .line 2
     .line 3
@@ -9110,7 +7117,7 @@
 
     .line 6
     :cond_0
-    iget v1, p0, Lorg/telegram/messenger/MediaController;->i1:I
+    iget v1, p0, Lorg/telegram/messenger/MediaController;->j1:I
 
     .line 7
     .line 8
@@ -9134,7 +7141,7 @@
 
     .line 17
     .line 18
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->g1:Lorg/telegram/tgnet/TLRPC$TL_document;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->h1:Lorg/telegram/tgnet/TLRPC$TL_document;
 
     .line 19
     .line 20
@@ -9210,7 +7217,7 @@
 
     .line 54
     .line 55
-    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->g1:Lorg/telegram/tgnet/TLRPC$TL_document;
+    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->h1:Lorg/telegram/tgnet/TLRPC$TL_document;
 
     .line 56
     .line 57
@@ -9223,7 +7230,7 @@
     .line 60
     .line 61
     .line 62
-    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->g1:Lorg/telegram/tgnet/TLRPC$TL_document;
+    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->h1:Lorg/telegram/tgnet/TLRPC$TL_document;
 
     .line 63
     .line 64
@@ -9239,11 +7246,11 @@
     return-void
 .end method
 
-.method public final L0(Lw07;[IZZI)V
+.method public final F0(Lh27;[IZZI)V
     .locals 5
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->F0:Lobc;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
 
     .line 2
     .line 3
@@ -9270,7 +7277,7 @@
     .line 12
     .line 13
     :try_start_0
-    iget-object v3, p0, Lorg/telegram/messenger/MediaController;->K0:Lorg/telegram/ui/LaunchActivity;
+    iget-object v3, p0, Lorg/telegram/messenger/MediaController;->N0:Lorg/telegram/ui/LaunchActivity;
 
     .line 14
     .line 15
@@ -9296,7 +7303,7 @@
     move-exception v0
 
     .line 24
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 25
     .line 26
@@ -9306,7 +7313,7 @@
     .line 28
     :cond_0
     :try_start_1
-    iget-object v3, p0, Lorg/telegram/messenger/MediaController;->K0:Lorg/telegram/ui/LaunchActivity;
+    iget-object v3, p0, Lorg/telegram/messenger/MediaController;->N0:Lorg/telegram/ui/LaunchActivity;
 
     .line 29
     .line 30
@@ -9332,7 +7339,7 @@
     move-exception v0
 
     .line 39
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 40
     .line 41
@@ -9341,7 +7348,7 @@
     const/4 v0, 0x3
 
     .line 43
-    iget-object v3, p0, Lorg/telegram/messenger/MediaController;->d1:Lvj6;
+    iget-object v3, p0, Lorg/telegram/messenger/MediaController;->g1:Ltl6;
 
     .line 44
     .line 45
@@ -9352,11 +7359,11 @@
 
     .line 47
     .line 48
-    iput-boolean v2, p0, Lorg/telegram/messenger/MediaController;->G0:Z
+    iput-boolean v2, p0, Lorg/telegram/messenger/MediaController;->J0:Z
 
     .line 49
     .line 50
-    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 51
     .line 52
@@ -9364,11 +7371,11 @@
 
     .line 53
     .line 54
-    iget-object p2, p2, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object p2, p2, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 55
     .line 56
-    invoke-static {p2}, Lw07;->L4(Lorg/telegram/tgnet/TLRPC$Message;)Z
+    invoke-static {p2}, Lh27;->Y4(Lorg/telegram/tgnet/TLRPC$Message;)Z
 
     .line 57
     .line 58
@@ -9380,11 +7387,11 @@
 
     .line 61
     .line 62
-    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 63
     .line 64
-    invoke-virtual {p2}, Lw07;->h4()Z
+    invoke-virtual {p2}, Lh27;->t4()Z
 
     .line 65
     .line 66
@@ -9397,16 +7404,16 @@
     .line 69
     .line 70
     :cond_1
-    invoke-static {v3}, Lnl;->r(Ljava/lang/Runnable;)V
+    invoke-static {v3}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 71
     .line 72
     .line 73
-    iget p1, p1, Lw07;->K1:I
+    iget p1, p1, Lh27;->K1:I
 
     .line 74
     .line 75
-    invoke-static {p1}, Lb84;->H(I)Lb84;
+    invoke-static {p1}, Lq94;->I(I)Lq94;
 
     .line 76
     .line 77
@@ -9414,11 +7421,11 @@
     move-result-object p1
 
     .line 79
-    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 80
     .line 81
-    invoke-virtual {p2}, Lw07;->F0()Lorg/telegram/tgnet/TLRPC$Document;
+    invoke-virtual {p2}, Lh27;->I0()Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 82
     .line 83
@@ -9426,13 +7433,13 @@
     move-result-object p2
 
     .line 85
-    invoke-virtual {p1, p2, v2, v4}, Lb84;->b0(Lorg/telegram/tgnet/TLRPC$Document;ZZ)V
+    invoke-virtual {p1, p2, v2, v4}, Lq94;->c0(Lorg/telegram/tgnet/TLRPC$Document;ZZ)V
 
     .line 86
     .line 87
     .line 88
     :cond_2
-    iput-boolean v2, p0, Lorg/telegram/messenger/MediaController;->Q0:Z
+    iput-boolean v2, p0, Lorg/telegram/messenger/MediaController;->T0:Z
 
     .line 89
     .line 90
@@ -9451,7 +7458,7 @@
 
     .line 95
     .line 96
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 97
     .line 98
@@ -9459,11 +7466,11 @@
 
     .line 99
     .line 100
-    iget-object p1, p1, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object p1, p1, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 101
     .line 102
-    invoke-static {p1}, Lw07;->L4(Lorg/telegram/tgnet/TLRPC$Message;)Z
+    invoke-static {p1}, Lh27;->Y4(Lorg/telegram/tgnet/TLRPC$Message;)Z
 
     .line 103
     .line 104
@@ -9475,11 +7482,11 @@
 
     .line 107
     .line 108
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 109
     .line 110
-    invoke-virtual {p1}, Lw07;->h4()Z
+    invoke-virtual {p1}, Lh27;->t4()Z
 
     .line 111
     .line 112
@@ -9492,7 +7499,7 @@
     .line 115
     .line 116
     :cond_4
-    iget-boolean p0, p0, Lorg/telegram/messenger/MediaController;->G0:Z
+    iget-boolean p0, p0, Lorg/telegram/messenger/MediaController;->J0:Z
 
     .line 117
     .line 118
@@ -9500,7 +7507,7 @@
 
     .line 119
     .line 120
-    invoke-virtual {v3}, Lvj6;->run()V
+    invoke-virtual {v3}, Ltl6;->run()V
 
     .line 121
     .line 122
@@ -9513,7 +7520,7 @@
 
     .line 125
     .line 126
-    invoke-static {v3, p0, p1}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    invoke-static {v3, p0, p1}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 127
     .line 128
@@ -9522,11 +7529,11 @@
 
     .line 130
     :cond_6
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->F0:Lobc;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
 
     .line 131
     .line 132
-    invoke-virtual {p1}, Lobc;->c0()Z
+    invoke-virtual {p1}, Ls0f;->c0()Z
 
     .line 133
     .line 134
@@ -9542,7 +7549,7 @@
 
     .line 139
     .line 140
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 141
     .line 142
@@ -9550,11 +7557,11 @@
 
     .line 143
     .line 144
-    iget-object p1, p1, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object p1, p1, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 145
     .line 146
-    invoke-static {p1}, Lw07;->L4(Lorg/telegram/tgnet/TLRPC$Message;)Z
+    invoke-static {p1}, Lh27;->Y4(Lorg/telegram/tgnet/TLRPC$Message;)Z
 
     .line 147
     .line 148
@@ -9583,7 +7590,7 @@
     .line 159
     .line 160
     :cond_7
-    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->F0:Lobc;
+    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
 
     .line 161
     .line 162
@@ -9591,7 +7598,7 @@
 
     .line 163
     .line 164
-    invoke-virtual {p0, p3, p4}, Lobc;->o0(J)V
+    invoke-virtual {p0, p3, p4}, Ls0f;->o0(J)V
 
     .line 165
     .line 166
@@ -9615,7 +7622,7 @@
 
     .line 175
     :cond_8
-    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->d0()Z
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->Y()Z
 
     .line 176
     .line 177
@@ -9627,7 +7634,7 @@
 
     .line 180
     .line 181
-    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->D()Z
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->C()Z
 
     .line 182
     .line 183
@@ -9635,7 +7642,7 @@
     move-result p1
 
     .line 185
-    invoke-virtual {p0, v2, p1, v2, v4}, Lorg/telegram/messenger/MediaController;->m(ZZZZ)V
+    invoke-virtual {p0, v2, p1, v2, v4}, Lorg/telegram/messenger/MediaController;->l(ZZZZ)V
 
     .line 186
     .line 187
@@ -9645,1286 +7652,374 @@
     return-void
 .end method
 
-.method public final M(Ljava/io/File;Ljava/io/File;Lorg/telegram/tgnet/TLRPC$TL_document;)Ljava/io/File;
-    .locals 5
+.method public final G()Z
+    .locals 1
 
     .line 1
-    if-eqz p1, :cond_2
+    iget-boolean v0, p0, Lorg/telegram/messenger/MediaController;->k0:Z
 
     .line 2
     .line 3
-    if-eqz p2, :cond_2
+    if-nez v0, :cond_0
 
     .line 4
     .line 5
-    new-instance v0, Lsj6;
+    iget-boolean p0, p0, Lorg/telegram/messenger/MediaController;->E0:Z
 
     .line 6
     .line 7
-    const/4 v1, 0x1
+    if-nez p0, :cond_0
 
     .line 8
-    invoke-static {v1}, Lb84;->A(I)Ljava/io/File;
-
     .line 9
+    const/4 p0, 0x0
+
     .line 10
+    return p0
+
     .line 11
-    move-result-object v1
+    :cond_0
+    const/4 p0, 0x1
 
     .line 12
-    new-instance v2, Ljava/lang/StringBuilder;
-
-    .line 13
-    .line 14
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
-
-    .line 15
-    .line 16
-    .line 17
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
-
-    .line 18
-    .line 19
-    .line 20
-    move-result-wide v3
-
-    .line 21
-    invoke-virtual {v2, v3, v4}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    .line 22
-    .line 23
-    .line 24
-    const-string v3, "_"
-
-    .line 25
-    .line 26
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 27
-    .line 28
-    .line 29
-    const/4 v3, 0x0
-
-    .line 30
-    invoke-static {v3, p3}, Lb84;->s(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;)Ljava/lang/String;
-
-    .line 31
-    .line 32
-    .line 33
-    move-result-object p3
-
-    .line 34
-    invoke-virtual {v2, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 35
-    .line 36
-    .line 37
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 38
-    .line 39
-    .line 40
-    move-result-object p3
-
-    .line 41
-    invoke-direct {v0, v1, p3}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
-
-    .line 42
-    .line 43
-    .line 44
-    invoke-virtual {p1}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
-
-    .line 45
-    .line 46
-    .line 47
-    move-result-object p3
-
-    .line 48
-    invoke-virtual {p2}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
-
-    .line 49
-    .line 50
-    .line 51
-    move-result-object v1
-
-    .line 52
-    invoke-virtual {v0}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
-
-    .line 53
-    .line 54
-    .line 55
-    move-result-object v2
-
-    .line 56
-    invoke-static {p3, v1, v2}, Lorg/telegram/messenger/MediaController;->joinOpusFiles(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Z
-
-    .line 57
-    .line 58
-    .line 59
-    move-result p3
-
-    .line 60
-    if-eqz p3, :cond_1
-
-    .line 61
-    .line 62
-    invoke-virtual {p2}, Ljava/io/File;->delete()Z
-
-    .line 63
-    .line 64
-    .line 65
-    iget-object p3, p0, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
-
-    .line 66
-    .line 67
-    if-ne p2, p3, :cond_0
-
-    .line 68
-    .line 69
-    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
-
-    .line 70
-    .line 71
-    :cond_0
-    move-object p2, v0
-
-    .line 72
-    :cond_1
-    invoke-virtual {p1}, Ljava/io/File;->delete()Z
-
-    .line 73
-    .line 74
-    .line 75
-    iget-object p3, p0, Lorg/telegram/messenger/MediaController;->j1:Ljava/io/File;
-
-    .line 76
-    .line 77
-    if-ne p1, p3, :cond_2
-
-    .line 78
-    .line 79
-    iput-object v3, p0, Lorg/telegram/messenger/MediaController;->j1:Ljava/io/File;
-
-    .line 80
-    .line 81
-    :cond_2
-    return-object p2
+    return p0
 .end method
 
-.method public final N(IIJJLi37;Lw07;Lw07;Lorg/telegram/tgnet/tl/TL_stories$StoryItem;Ls2a;)V
-    .locals 17
+.method public final H(Lh27;)Z
+    .locals 4
 
     .line 1
-    move-object/from16 v1, p0
+    if-eqz p1, :cond_0
 
     .line 2
     .line 3
-    move/from16 v2, p1
+    iget-boolean v0, p1, Lh27;->k2:Z
 
     .line 4
     .line 5
-    move/from16 v3, p2
+    if-nez v0, :cond_3
 
     .line 6
     .line 7
-    move-object/from16 v0, p8
-
-    .line 8
-    .line 9
-    iget-object v4, v1, Lorg/telegram/messenger/MediaController;->f1:Landroid/media/AudioRecord;
-
-    .line 10
-    .line 11
-    const/4 v5, 0x0
-
-    .line 12
-    if-eqz v4, :cond_0
-
-    .line 13
-    .line 14
-    new-instance v0, Lfj6;
-
-    .line 15
-    .line 16
-    invoke-direct {v0, v1, v2, v3, v5}, Lfj6;-><init>(Lorg/telegram/messenger/MediaController;IIB)V
-
-    .line 17
-    .line 18
-    .line 19
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
-
-    .line 20
-    .line 21
-    .line 22
-    return-void
-
-    .line 23
     :cond_0
-    const/4 v4, 0x1
-
-    .line 24
-    invoke-static {v4}, Lorg/telegram/messenger/MediaController;->l0(Z)V
-
-    .line 25
-    .line 26
-    .line 27
-    iput-byte v5, v1, Lorg/telegram/messenger/MediaController;->C1:B
-
-    .line 28
-    .line 29
-    new-instance v6, Lorg/telegram/tgnet/TLRPC$TL_document;
-
-    .line 30
-    .line 31
-    invoke-direct {v6}, Lorg/telegram/tgnet/TLRPC$TL_document;-><init>()V
-
-    .line 32
-    .line 33
-    .line 34
-    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->g1:Lorg/telegram/tgnet/TLRPC$TL_document;
-
-    .line 35
-    .line 36
-    iput v3, v1, Lorg/telegram/messenger/MediaController;->h1:I
-
-    .line 37
-    .line 38
-    new-array v7, v5, [B
-
-    .line 39
-    .line 40
-    iput-object v7, v6, Lorg/telegram/tgnet/TLRPC$Document;->file_reference:[B
-
-    .line 41
-    .line 42
-    const/high16 v7, -0x80000000
-
-    .line 43
-    .line 44
-    iput v7, v6, Lorg/telegram/tgnet/TLRPC$Document;->dc_id:I
-
-    .line 45
-    .line 46
-    invoke-static {}, Lgba;->p()I
-
-    .line 47
-    .line 48
-    .line 49
-    move-result v7
-
-    .line 50
-    int-to-long v7, v7
-
-    .line 51
-    iput-wide v7, v6, Lorg/telegram/tgnet/TLRPC$Document;->id:J
-
-    .line 52
-    .line 53
-    iget-object v6, v1, Lorg/telegram/messenger/MediaController;->g1:Lorg/telegram/tgnet/TLRPC$TL_document;
-
-    .line 54
-    .line 55
-    invoke-static {v2}, Le7c;->h(I)Le7c;
-
-    .line 56
-    .line 57
-    .line 58
-    move-result-object v7
-
-    .line 59
-    invoke-virtual {v7}, Le7c;->e()J
-
-    .line 60
-    .line 61
-    .line 62
-    move-result-wide v7
-
-    .line 63
-    iput-wide v7, v6, Lorg/telegram/tgnet/TLRPC$Document;->user_id:J
-
-    .line 64
-    .line 65
-    iget-object v6, v1, Lorg/telegram/messenger/MediaController;->g1:Lorg/telegram/tgnet/TLRPC$TL_document;
-
-    .line 66
-    .line 67
-    const-string v7, "audio/ogg"
-
-    .line 68
-    .line 69
-    iput-object v7, v6, Lorg/telegram/tgnet/TLRPC$Document;->mime_type:Ljava/lang/String;
-
-    .line 70
-    .line 71
-    new-array v7, v5, [B
-
-    .line 72
-    .line 73
-    iput-object v7, v6, Lorg/telegram/tgnet/TLRPC$Document;->file_reference:[B
-
-    .line 74
-    .line 75
-    invoke-static {}, Lgba;->y()V
-
-    .line 76
-    .line 77
-    .line 78
-    new-instance v6, Luj6;
-
-    .line 79
-    .line 80
-    invoke-static {v4}, Lb84;->A(I)Ljava/io/File;
-
-    .line 81
-    .line 82
-    .line 83
-    move-result-object v7
-
-    .line 84
-    new-instance v8, Ljava/lang/StringBuilder;
-
-    .line 85
-    .line 86
-    invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
-
-    .line 87
-    .line 88
-    .line 89
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
-
-    .line 90
-    .line 91
-    .line 92
-    move-result-wide v9
-
-    .line 93
-    invoke-virtual {v8, v9, v10}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    .line 94
-    .line 95
-    .line 96
-    const-string v9, "_"
-
-    .line 97
-    .line 98
-    invoke-virtual {v8, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 99
-    .line 100
-    .line 101
-    iget-object v9, v1, Lorg/telegram/messenger/MediaController;->g1:Lorg/telegram/tgnet/TLRPC$TL_document;
-
-    .line 102
-    .line 103
-    const/4 v10, 0x0
-
-    .line 104
-    invoke-static {v10, v9}, Lb84;->s(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;)Ljava/lang/String;
-
-    .line 105
-    .line 106
-    .line 107
-    move-result-object v9
-
-    .line 108
-    invoke-virtual {v8, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 109
-    .line 110
-    .line 111
-    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 112
-    .line 113
-    .line 114
-    move-result-object v8
-
-    .line 115
-    invoke-direct {v6, v7, v8}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
-
-    .line 116
-    .line 117
-    .line 118
-    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
-
-    .line 119
-    .line 120
-    const/4 v6, 0x4
-
-    .line 121
-    invoke-static {v6}, Lb84;->A(I)Ljava/io/File;
-
-    .line 122
-    .line 123
-    .line 124
-    move-result-object v6
-
-    .line 125
-    invoke-virtual {v6}, Ljava/io/File;->mkdirs()Z
-
-    .line 126
-    .line 127
-    .line 128
-    sget-boolean v6, Lcy0;->a:Z
-
-    .line 129
-    .line 130
-    if-eqz v6, :cond_1
-
-    .line 131
-    .line 132
-    new-instance v6, Ljava/lang/StringBuilder;
-
-    .line 133
-    .line 134
-    const-string v7, "start recording internal "
-
-    .line 135
-    .line 136
-    invoke-direct {v6, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 137
-    .line 138
-    .line 139
-    iget-object v7, v1, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
-
-    .line 140
-    .line 141
-    invoke-virtual {v7}, Ljava/io/File;->getPath()Ljava/lang/String;
-
-    .line 142
-    .line 143
-    .line 144
-    move-result-object v7
-
-    .line 145
-    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 146
-    .line 147
-    .line 148
-    const-string v7, " "
-
-    .line 149
-    .line 150
-    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 151
-    .line 152
-    .line 153
-    iget-object v7, v1, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
-
-    .line 154
-    .line 155
-    invoke-virtual {v7}, Ljava/io/File;->exists()Z
-
-    .line 156
-    .line 157
-    .line 158
-    move-result v7
-
-    .line 159
-    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    .line 160
-    .line 161
-    .line 162
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 163
-    .line 164
-    .line 165
-    move-result-object v6
-
-    .line 166
-    invoke-static {v6}, Lf84;->b(Ljava/lang/String;)V
-
-    .line 167
-    .line 168
-    .line 169
-    :cond_1
-    iget-object v6, v1, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
-
-    .line 170
-    .line 171
-    sget-object v7, Lm60;->a:Ljava/util/Set;
-
-    .line 172
-    .line 173
-    if-eqz v6, :cond_2
-
-    .line 174
-    .line 175
-    invoke-virtual {v6}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
-
-    .line 176
-    .line 177
-    .line 178
-    move-result-object v6
-
-    .line 179
-    if-eqz v6, :cond_2
-
-    .line 180
-    .line 181
-    sget-object v7, Lm60;->a:Ljava/util/Set;
-
-    .line 182
-    .line 183
-    invoke-interface {v7, v6}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
-
-    .line 184
-    .line 185
-    .line 186
-    :cond_2
-    :try_start_0
-    iget-object v6, v1, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
-
-    .line 187
-    .line 188
-    invoke-virtual {v6}, Ljava/io/File;->getPath()Ljava/lang/String;
-
-    .line 189
-    .line 190
-    .line 191
-    move-result-object v6
-
-    .line 192
-    iget-char v7, v1, Lorg/telegram/messenger/MediaController;->B1:C
-
-    .line 193
-    .line 194
-    invoke-direct {v1, v6, v7}, Lorg/telegram/messenger/MediaController;->startRecord(Ljava/lang/String;I)I
-
-    .line 195
-    .line 196
-    .line 197
-    move-result v6
-
-    .line 198
-    if-nez v6, :cond_4
-
-    .line 199
-    .line 200
-    new-instance v0, Lfj6;
-
-    .line 201
-    .line 202
-    invoke-direct {v0, v1, v2, v3, v4}, Lfj6;-><init>(Lorg/telegram/messenger/MediaController;IIB)V
-
-    .line 203
-    .line 204
-    .line 205
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
-
-    .line 206
-    .line 207
-    .line 208
-    sget-boolean v0, Lcy0;->a:Z
-
-    .line 209
-    .line 210
-    if-eqz v0, :cond_3
-
-    .line 211
-    .line 212
-    const-string v0, "cant init encoder"
-
-    .line 213
-    .line 214
-    invoke-static {v0}, Lf84;->b(Ljava/lang/String;)V
-
-    .line 215
-    .line 216
-    .line 217
-    :cond_3
-    return-void
-
-    .line 218
-    :cond_4
-    iput-boolean v5, v1, Lorg/telegram/messenger/MediaController;->e1:Z
-
-    .line 219
-    .line 220
-    new-instance v11, Landroid/media/AudioRecord;
-
-    .line 221
-    .line 222
-    iget-char v13, v1, Lorg/telegram/messenger/MediaController;->B1:C
-
-    .line 223
-    .line 224
-    iget v4, v1, Lorg/telegram/messenger/MediaController;->A1:I
-
-    .line 225
-    .line 226
-    const/4 v12, 0x0
-
-    .line 227
-    const/16 v14, 0x10
-
-    .line 228
-    .line 229
-    const/4 v15, 0x2
-
-    .line 230
-    move/from16 v16, v4
-
-    .line 231
-    .line 232
-    invoke-direct/range {v11 .. v16}, Landroid/media/AudioRecord;-><init>(IIIII)V
-
-    .line 233
-    .line 234
-    .line 235
-    iput-object v11, v1, Lorg/telegram/messenger/MediaController;->f1:Landroid/media/AudioRecord;
-
-    .line 236
-    .line 237
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
-
-    .line 238
-    .line 239
-    .line 240
-    const-wide/16 v6, 0x0
-
-    .line 241
-    .line 242
-    iput-wide v6, v1, Lorg/telegram/messenger/MediaController;->l1:J
-
-    .line 243
-    .line 244
-    iput v5, v1, Lorg/telegram/messenger/MediaController;->m1:I
-
-    .line 245
-    .line 246
-    iput-wide v6, v1, Lorg/telegram/messenger/MediaController;->w1:J
-
-    .line 247
-    .line 248
-    move-wide/from16 v8, p3
-
-    .line 249
-    .line 250
-    iput-wide v8, v1, Lorg/telegram/messenger/MediaController;->n1:J
-
-    .line 251
-    .line 252
-    move-wide/from16 v8, p5
-
-    .line 253
-    .line 254
-    iput-wide v8, v1, Lorg/telegram/messenger/MediaController;->p1:J
-
-    .line 255
-    .line 256
-    move-object/from16 v4, p7
-
-    .line 257
-    .line 258
-    iput-object v4, v1, Lorg/telegram/messenger/MediaController;->q1:Li37;
-
-    .line 259
-    .line 260
-    if-eqz v0, :cond_5
-
-    .line 261
-    .line 262
-    iget v4, v1, Lorg/telegram/messenger/MediaController;->i1:I
-
-    .line 263
-    .line 264
-    iget-object v6, v0, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
-
-    .line 265
-    .line 266
-    invoke-static {v4, v6, v5, v5}, Lw07;->c2(ILorg/telegram/tgnet/TLRPC$Message;ZZ)J
-
-    .line 267
-    .line 268
-    .line 269
-    move-result-wide v6
-
-    .line 270
-    :cond_5
-    iput-wide v6, v1, Lorg/telegram/messenger/MediaController;->o1:J
-
-    .line 271
-    .line 272
-    iput v2, v1, Lorg/telegram/messenger/MediaController;->i1:I
-
-    .line 273
-    .line 274
-    move-object/from16 v4, p9
-
-    .line 275
-    .line 276
-    iput-object v4, v1, Lorg/telegram/messenger/MediaController;->r1:Lw07;
-
-    .line 277
-    .line 278
-    iput-object v0, v1, Lorg/telegram/messenger/MediaController;->s1:Lw07;
-
-    .line 279
-    .line 280
-    move-object/from16 v0, p10
-
-    .line 281
-    .line 282
-    iput-object v0, v1, Lorg/telegram/messenger/MediaController;->t1:Lorg/telegram/tgnet/tl/TL_stories$StoryItem;
-
-    .line 283
-    .line 284
-    move-object/from16 v0, p11
-
-    .line 285
-    .line 286
-    iput-object v0, v1, Lorg/telegram/messenger/MediaController;->u1:Ls2a;
-
-    .line 287
-    .line 288
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->z1:Ljava/nio/ByteBuffer;
-
-    .line 289
-    .line 290
-    invoke-virtual {v0}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
-
-    .line 291
-    .line 292
-    .line 293
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->f1:Landroid/media/AudioRecord;
-
-    .line 294
-    .line 295
-    invoke-virtual {v0}, Landroid/media/AudioRecord;->startRecording()V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 296
-    .line 297
-    .line 298
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->N1:Lhk3;
-
-    .line 299
-    .line 300
-    iget-object v4, v1, Lorg/telegram/messenger/MediaController;->P1:Lmp3;
-
-    .line 301
-    .line 302
-    invoke-virtual {v0, v4}, Lhk3;->b(Ljava/lang/Runnable;)V
-
-    .line 303
-    .line 304
-    .line 305
-    new-instance v0, Lfj6;
-
-    .line 306
-    .line 307
-    const/4 v4, 0x3
-
-    .line 308
-    invoke-direct {v0, v1, v2, v3, v4}, Lfj6;-><init>(Lorg/telegram/messenger/MediaController;IIB)V
-
-    .line 309
-    .line 310
-    .line 311
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
-
-    .line 312
-    .line 313
-    .line 314
-    return-void
-
-    .line 315
-    :catch_0
-    move-exception v0
-
-    .line 316
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
-
-    .line 317
-    .line 318
-    .line 319
-    iput-object v10, v1, Lorg/telegram/messenger/MediaController;->g1:Lorg/telegram/tgnet/TLRPC$TL_document;
-
-    .line 320
-    .line 321
-    invoke-direct {v1}, Lorg/telegram/messenger/MediaController;->stopRecord()V
-
-    .line 322
-    .line 323
-    .line 324
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
-
-    .line 325
-    .line 326
-    invoke-static {v0}, Lm60;->b(Ljava/io/File;)V
-
-    .line 327
-    .line 328
-    .line 329
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
-
-    .line 330
-    .line 331
-    invoke-virtual {v0}, Ljava/io/File;->delete()Z
-
-    .line 332
-    .line 333
-    .line 334
-    iput-object v10, v1, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
-
-    .line 335
-    .line 336
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->j1:Ljava/io/File;
-
-    .line 337
-    .line 338
-    if-eqz v0, :cond_6
-
-    .line 339
-    .line 340
-    invoke-virtual {v0}, Ljava/io/File;->delete()Z
-
-    .line 341
-    .line 342
-    .line 343
-    iput-object v10, v1, Lorg/telegram/messenger/MediaController;->j1:Ljava/io/File;
-
-    .line 344
-    .line 345
-    :cond_6
-    :try_start_1
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->f1:Landroid/media/AudioRecord;
-
-    .line 346
-    .line 347
-    invoke-virtual {v0}, Landroid/media/AudioRecord;->release()V
-
-    .line 348
-    .line 349
-    .line 350
-    iput-object v10, v1, Lorg/telegram/messenger/MediaController;->f1:Landroid/media/AudioRecord;
-    :try_end_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
-
-    .line 351
-    .line 352
-    goto :goto_0
-
-    .line 353
-    :catch_1
-    move-exception v0
-
-    .line 354
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
-
-    .line 355
-    .line 356
-    .line 357
-    :goto_0
-    invoke-static {v5}, Lorg/telegram/messenger/MediaController;->l0(Z)V
-
-    .line 358
-    .line 359
-    .line 360
-    new-instance v0, Lfj6;
-
-    .line 361
-    .line 362
-    const/4 v4, 0x2
-
-    .line 363
-    invoke-direct {v0, v1, v2, v3, v4}, Lfj6;-><init>(Lorg/telegram/messenger/MediaController;IIB)V
-
-    .line 364
-    .line 365
-    .line 366
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
-
-    .line 367
-    .line 368
-    .line 369
-    return-void
-.end method
-
-.method public final synthetic O(Ljava/io/File;Ljava/io/File;Lorg/telegram/tgnet/TLRPC$TL_document;IZIZ)V
-    .locals 2
-
-    .line 1
-    invoke-direct {p0}, Lorg/telegram/messenger/MediaController;->stopRecord()V
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-virtual {p0, p1, p2, p3}, Lorg/telegram/messenger/MediaController;->M(Ljava/io/File;Ljava/io/File;Lorg/telegram/tgnet/TLRPC$TL_document;)Ljava/io/File;
-
-    .line 5
-    .line 6
-    .line 7
-    move-result-object p2
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
 
     .line 8
-    if-nez p2, :cond_1
-
     .line 9
-    .line 10
-    sget-boolean p0, Lcy0;->a:Z
-
-    .line 11
-    .line 12
-    if-eqz p0, :cond_0
-
-    .line 13
-    .line 14
-    const-string p0, "stop recording recordingAudioFileToSend == null in queue"
-
-    .line 15
-    .line 16
-    invoke-static {p0}, Lf84;->b(Ljava/lang/String;)V
-
-    .line 17
-    .line 18
-    .line 19
-    :cond_0
-    return-void
-
-    .line 20
-    :cond_1
-    sget-boolean p1, Lcy0;->a:Z
-
-    .line 21
-    .line 22
-    if-eqz p1, :cond_2
-
-    .line 23
-    .line 24
-    new-instance p1, Ljava/lang/StringBuilder;
-
-    .line 25
-    .line 26
-    const-string v0, "stop recording internal in queue "
-
-    .line 27
-    .line 28
-    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 29
-    .line 30
-    .line 31
-    invoke-virtual {p2}, Ljava/io/File;->exists()Z
-
-    .line 32
-    .line 33
-    .line 34
-    move-result v0
-
-    .line 35
-    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    .line 36
-    .line 37
-    .line 38
-    const-string v0, " "
-
-    .line 39
-    .line 40
-    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 41
-    .line 42
-    .line 43
-    invoke-virtual {p2}, Ljava/io/File;->length()J
-
-    .line 44
-    .line 45
-    .line 46
-    move-result-wide v0
-
-    .line 47
-    invoke-virtual {p1, v0, v1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    .line 48
-    .line 49
-    .line 50
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 51
-    .line 52
-    .line 53
-    move-result-object p1
-
-    .line 54
-    invoke-static {p1}, Lf84;->b(Ljava/lang/String;)V
-
-    .line 55
-    .line 56
-    .line 57
-    :cond_2
-    move-object p1, p0
-
-    .line 58
-    new-instance p0, Lkj6;
-
-    .line 59
-    .line 60
-    invoke-direct/range {p0 .. p7}, Lkj6;-><init>(Lorg/telegram/messenger/MediaController;Ljava/io/File;Lorg/telegram/tgnet/TLRPC$TL_document;IZIZ)V
-
-    .line 61
-    .line 62
-    .line 63
-    invoke-static {p0}, Lnl;->e3(Ljava/lang/Runnable;)V
-
-    .line 64
-    .line 65
-    .line 66
-    return-void
-.end method
-
-.method public final synthetic P(Z)V
-    .locals 6
-
-    .line 1
-    invoke-direct {p0}, Lorg/telegram/messenger/MediaController;->stopRecord()V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object v4, p0, Lorg/telegram/messenger/MediaController;->g1:Lorg/telegram/tgnet/TLRPC$TL_document;
-
-    .line 5
-    .line 6
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->j1:Ljava/io/File;
-
-    .line 7
-    .line 8
-    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
-
-    .line 9
-    .line 10
-    invoke-virtual {p0, v0, v1, v4}, Lorg/telegram/messenger/MediaController;->M(Ljava/io/File;Ljava/io/File;Lorg/telegram/tgnet/TLRPC$TL_document;)Ljava/io/File;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object v2
-
-    .line 14
-    if-eqz v4, :cond_0
-
-    .line 15
-    .line 16
-    if-eqz v2, :cond_0
-
-    .line 17
-    .line 18
-    new-instance v0, Lvg;
-
-    .line 19
-    .line 20
-    const/16 v5, 0x18
-
-    .line 21
-    .line 22
-    move-object v1, p0
-
-    .line 23
-    move v3, p1
-
-    .line 24
-    invoke-direct/range {v0 .. v5}, Lvg;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZLjava/lang/Object;B)V
-
-    .line 25
-    .line 26
-    .line 27
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
-
-    .line 28
-    .line 29
-    .line 30
-    :cond_0
-    return-void
-.end method
-
-.method public final Q()V
-    .locals 6
-
-    .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
-
-    .line 2
-    .line 3
-    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->j1:Ljava/io/File;
-
-    .line 4
-    .line 5
-    new-instance v0, Ltj6;
-
-    .line 6
-    .line 7
-    const/4 v1, 0x1
-
-    .line 8
-    invoke-static {v1}, Lb84;->A(I)Ljava/io/File;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object v2
-
-    .line 12
-    new-instance v3, Ljava/lang/StringBuilder;
-
-    .line 13
-    .line 14
-    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
-
-    .line 15
-    .line 16
-    .line 17
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
-
-    .line 18
-    .line 19
-    .line 20
-    move-result-wide v4
-
-    .line 21
-    invoke-virtual {v3, v4, v5}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    .line 22
-    .line 23
-    .line 24
-    const-string v4, "_"
-
-    .line 25
-    .line 26
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 27
-    .line 28
-    .line 29
-    iget-object v4, p0, Lorg/telegram/messenger/MediaController;->g1:Lorg/telegram/tgnet/TLRPC$TL_document;
-
-    .line 30
-    .line 31
-    const/4 v5, 0x0
-
-    .line 32
-    invoke-static {v5, v4}, Lb84;->s(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;)Ljava/lang/String;
-
-    .line 33
-    .line 34
-    .line 35
-    move-result-object v4
-
-    .line 36
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 37
-    .line 38
-    .line 39
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 40
-    .line 41
-    .line 42
-    move-result-object v3
-
-    .line 43
-    invoke-direct {v0, v2, v3, v1}, Ltj6;-><init>(Ljava/io/File;Ljava/lang/String;B)V
-
-    .line 44
-    .line 45
-    .line 46
-    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
-
-    .line 47
-    .line 48
-    invoke-virtual {v0}, Ljava/io/File;->getPath()Ljava/lang/String;
-
-    .line 49
-    .line 50
-    .line 51
-    move-result-object v0
-
-    .line 52
-    iget-char v1, p0, Lorg/telegram/messenger/MediaController;->B1:C
-
-    .line 53
-    .line 54
-    invoke-direct {p0, v0, v1}, Lorg/telegram/messenger/MediaController;->startRecord(Ljava/lang/String;I)I
-
-    .line 55
-    .line 56
-    .line 57
-    move-result v0
-
-    .line 58
     if-nez v0, :cond_1
 
-    .line 59
-    .line 60
-    new-instance v0, Lzi6;
+    .line 10
+    .line 11
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
 
-    .line 61
-    .line 62
-    const/4 v1, 0x6
+    .line 12
+    .line 13
+    if-eqz v0, :cond_3
 
-    .line 63
-    invoke-direct {v0, p0, v1}, Lzi6;-><init>(Lorg/telegram/messenger/MediaController;B)V
-
-    .line 64
-    .line 65
-    .line 66
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
-
-    .line 67
-    .line 68
-    .line 69
-    sget-boolean p0, Lcy0;->a:Z
-
-    .line 70
-    .line 71
-    if-eqz p0, :cond_0
-
-    .line 72
-    .line 73
-    const-string p0, "cant resume audio encoder"
-
-    .line 74
-    .line 75
-    invoke-static {p0}, Lf84;->b(Ljava/lang/String;)V
-
-    .line 76
-    .line 77
-    .line 78
-    :cond_0
-    return-void
-
-    .line 79
+    .line 14
+    .line 15
     :cond_1
-    new-instance v0, Lzi6;
+    if-eqz p1, :cond_3
 
-    .line 80
-    .line 81
-    const/4 v1, 0x7
+    .line 16
+    .line 17
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
-    .line 82
-    invoke-direct {v0, p0, v1}, Lzi6;-><init>(Lorg/telegram/messenger/MediaController;B)V
+    .line 18
+    .line 19
+    if-eqz v0, :cond_3
 
-    .line 83
-    .line 84
-    .line 85
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    .line 20
+    .line 21
+    iget-wide v0, v0, Lh27;->T:J
 
-    .line 86
-    .line 87
-    .line 88
-    return-void
+    .line 22
+    .line 23
+    const-wide/16 v2, 0x0
+
+    .line 24
+    .line 25
+    cmp-long v2, v0, v2
+
+    .line 26
+    .line 27
+    if-eqz v2, :cond_2
+
+    .line 28
+    .line 29
+    iget-wide v2, p1, Lh27;->T:J
+
+    .line 30
+    .line 31
+    cmp-long v0, v0, v2
+
+    .line 32
+    .line 33
+    if-nez v0, :cond_2
+
+    .line 34
+    .line 35
+    iget-boolean p0, p0, Lorg/telegram/messenger/MediaController;->E0:Z
+
+    .line 36
+    .line 37
+    :goto_0
+    xor-int/lit8 p0, p0, 0x1
+
+    .line 38
+    .line 39
+    return p0
+
+    .line 40
+    :cond_2
+    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->K(Lh27;)Z
+
+    .line 41
+    .line 42
+    .line 43
+    move-result p1
+
+    .line 44
+    if-eqz p1, :cond_3
+
+    .line 45
+    .line 46
+    iget-boolean p0, p0, Lorg/telegram/messenger/MediaController;->E0:Z
+
+    .line 47
+    .line 48
+    goto :goto_0
+
+    .line 49
+    :cond_3
+    const/4 p0, 0x0
+
+    .line 50
+    return p0
 .end method
 
-.method public final S()V
+.method public final I()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->A1:Lll6;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->h1:Lorg/telegram/tgnet/TLRPC$TL_document;
+
+    .line 6
+    .line 7
+    if-nez p0, :cond_0
+
+    .line 8
+    .line 9
+    const/4 p0, 0x0
+
+    .line 10
+    return p0
+
+    .line 11
+    :cond_0
+    const/4 p0, 0x1
+
+    .line 12
+    return p0
+.end method
+
+.method public final J()Z
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Lorg/telegram/messenger/MediaController;->B1:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->z1:Ls40;
+
+    .line 6
+    .line 7
+    if-eqz v0, :cond_0
+
+    .line 8
+    .line 9
+    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->z1:Ls40;
+
+    .line 10
+    .line 11
+    invoke-virtual {p0}, Ls40;->b()Z
+
+    .line 12
+    .line 13
+    .line 14
+    move-result p0
+
+    .line 15
+    if-eqz p0, :cond_0
+
+    .line 16
+    .line 17
+    const/4 p0, 0x1
+
+    .line 18
+    return p0
+
+    .line 19
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 20
+    return p0
+.end method
+
+.method public final K(Lh27;)Z
+    .locals 6
+
+    .line 1
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    if-eqz v0, :cond_2
+
+    .line 5
+    .line 6
+    iget-object v0, v0, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
+
+    .line 7
+    .line 8
+    invoke-static {v0}, Lh27;->E0(Lorg/telegram/tgnet/TLRPC$Message;)J
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-wide v2
+
+    .line 12
+    iget-object v0, p1, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
+
+    .line 13
+    .line 14
+    invoke-static {v0}, Lh27;->E0(Lorg/telegram/tgnet/TLRPC$Message;)J
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-wide v4
+
+    .line 18
+    cmp-long v0, v2, v4
+
+    .line 19
+    .line 20
+    if-nez v0, :cond_2
+
+    .line 21
+    .line 22
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 23
+    .line 24
+    invoke-virtual {v0}, Lh27;->j1()I
+
+    .line 25
+    .line 26
+    .line 27
+    move-result v0
+
+    .line 28
+    invoke-virtual {p1}, Lh27;->j1()I
+
+    .line 29
+    .line 30
+    .line 31
+    move-result v2
+
+    .line 32
+    if-ne v0, v2, :cond_2
+
+    .line 33
+    .line 34
+    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 35
+    .line 36
+    iget-wide v2, p0, Lh27;->T:J
+
+    .line 37
+    .line 38
+    const-wide/16 v4, 0x0
+
+    .line 39
+    .line 40
+    cmp-long p0, v2, v4
+
+    .line 41
+    .line 42
+    const/4 v0, 0x1
+
+    .line 43
+    if-nez p0, :cond_0
+
+    .line 44
+    .line 45
+    move p0, v0
+
+    .line 46
+    goto :goto_0
+
+    .line 47
+    :cond_0
+    move p0, v1
+
+    .line 48
+    :goto_0
+    iget-wide v2, p1, Lh27;->T:J
+
+    .line 49
+    .line 50
+    cmp-long p1, v2, v4
+
+    .line 51
+    .line 52
+    if-nez p1, :cond_1
+
+    .line 53
+    .line 54
+    move p1, v0
+
+    .line 55
+    goto :goto_1
+
+    .line 56
+    :cond_1
+    move p1, v1
+
+    .line 57
+    :goto_1
+    if-ne p0, p1, :cond_2
+
+    .line 58
+    .line 59
+    return v0
+
+    .line 60
+    :cond_2
+    return v1
+.end method
+
+.method public final N()V
     .locals 22
 
     .line 1
@@ -10932,7 +8027,7 @@
 
     .line 2
     .line 3
-    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->R0:Ly87;
+    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->U0:Lma7;
 
     .line 4
     .line 5
@@ -10940,7 +8035,7 @@
 
     .line 6
     .line 7
-    invoke-virtual {v1}, Ly87;->b()V
+    invoke-virtual {v1}, Lma7;->b()V
 
     .line 8
     .line 9
@@ -10949,7 +8044,7 @@
 
     .line 11
     :cond_0
-    iget-boolean v1, v0, Lorg/telegram/messenger/MediaController;->Y0:Z
+    iget-boolean v1, v0, Lorg/telegram/messenger/MediaController;->b1:Z
 
     .line 12
     .line 13
@@ -10957,7 +8052,7 @@
 
     .line 14
     .line 15
-    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 16
     .line 17
@@ -10965,7 +8060,7 @@
 
     .line 18
     .line 19
-    iget-boolean v2, v1, Lw07;->r1:Z
+    iget-boolean v2, v1, Lh27;->r1:Z
 
     .line 20
     .line 21
@@ -10973,11 +8068,11 @@
 
     .line 22
     .line 23
-    iget-object v1, v1, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v1, v1, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 24
     .line 25
-    invoke-static {v1}, Lw07;->B0(Lorg/telegram/tgnet/TLRPC$Message;)J
+    invoke-static {v1}, Lh27;->E0(Lorg/telegram/tgnet/TLRPC$Message;)J
 
     .line 26
     .line 27
@@ -10985,7 +8080,7 @@
     move-result-wide v1
 
     .line 29
-    invoke-static {v1, v2}, Lib3;->B(J)Z
+    invoke-static {v1, v2}, Luc3;->B(J)Z
 
     .line 30
     .line 31
@@ -10997,7 +8092,7 @@
 
     .line 34
     .line 35
-    iget v1, v0, Lorg/telegram/messenger/MediaController;->a1:I
+    iget v1, v0, Lorg/telegram/messenger/MediaController;->d1:I
 
     .line 36
     .line 37
@@ -11005,7 +8100,7 @@
 
     .line 38
     .line 39
-    iget-object v2, v0, Lorg/telegram/messenger/MediaController;->D0:Llk6;
+    iget-object v2, v0, Lorg/telegram/messenger/MediaController;->G0:Lhm6;
 
     .line 40
     .line 41
@@ -11023,7 +8118,7 @@
 
     .line 46
     .line 47
-    iget-boolean v2, v2, Llk6;->g:Z
+    iget-boolean v2, v2, Lhm6;->g:Z
 
     .line 48
     .line 49
@@ -11031,7 +8126,7 @@
 
     .line 50
     .line 51
-    iget-object v2, v0, Lorg/telegram/messenger/MediaController;->S0:Ljava/util/ArrayList;
+    iget-object v2, v0, Lorg/telegram/messenger/MediaController;->V0:Ljava/util/ArrayList;
 
     .line 52
     .line 53
@@ -11055,19 +8150,19 @@
     move-result-object v7
 
     .line 63
-    check-cast v7, Lw07;
+    check-cast v7, Lh27;
 
     .line 64
     .line 65
-    iget v7, v7, Lw07;->K1:I
+    iget v7, v7, Lh27;->K1:I
 
     .line 66
     .line 67
-    iget-object v8, v0, Lorg/telegram/messenger/MediaController;->D0:Llk6;
+    iget-object v8, v0, Lorg/telegram/messenger/MediaController;->G0:Lhm6;
 
     .line 68
     .line 69
-    iget-wide v8, v8, Llk6;->c:J
+    iget-wide v8, v8, Lhm6;->c:J
 
     .line 70
     .line 71
@@ -11087,32 +8182,32 @@
 
     .line 78
     .line 79
-    new-instance v8, Lorg/telegram/tgnet/TLRPC$TL_messages_search;
+    new-instance v8, Lird;
 
     .line 80
     .line 81
-    invoke-direct {v8}, Lorg/telegram/tgnet/TLRPC$TL_messages_search;-><init>()V
+    invoke-direct {v8}, Lird;-><init>()V
 
     .line 82
     .line 83
     .line 84
-    iget-object v12, v0, Lorg/telegram/messenger/MediaController;->D0:Llk6;
+    iget-object v12, v0, Lorg/telegram/messenger/MediaController;->G0:Lhm6;
 
     .line 85
     .line 86
-    iget-object v13, v12, Llk6;->a:Ljava/lang/String;
+    iget-object v13, v12, Lhm6;->a:Ljava/lang/String;
 
     .line 87
     .line 88
-    iput-object v13, v8, Lorg/telegram/tgnet/TLRPC$TL_messages_search;->q:Ljava/lang/String;
+    iput-object v13, v8, Lird;->q:Ljava/lang/String;
 
     .line 89
     .line 90
-    iput v9, v8, Lorg/telegram/tgnet/TLRPC$TL_messages_search;->limit:I
+    iput v9, v8, Lird;->limit:I
 
     .line 91
     .line 92
-    iget-object v9, v12, Llk6;->b:Lqd4;
+    iget-object v9, v12, Lhm6;->b:Lkf4;
 
     .line 93
     .line 94
@@ -11120,613 +8215,616 @@
 
     .line 95
     .line 96
-    new-instance v9, Lorg/telegram/tgnet/TLRPC$TL_inputMessagesFilterEmpty;
+    new-instance v9, Lt4c;
 
     .line 97
     .line 98
-    invoke-direct {v9}, Lorg/telegram/tgnet/TLRPC$TL_inputMessagesFilterEmpty;-><init>()V
+    const/4 v12, 0x2
 
     .line 99
+    invoke-direct {v9, v12}, Lt4c;-><init>(B)V
+
     .line 100
     .line 101
+    .line 102
     goto :goto_0
 
-    .line 102
-    :cond_1
-    iget-object v9, v9, Lqd4;->e:Lorg/telegram/tgnet/TLRPC$MessagesFilter;
-
     .line 103
+    :cond_1
+    iget-object v9, v9, Lkf4;->e:Ls4c;
+
     .line 104
-    :goto_0
-    iput-object v9, v8, Lorg/telegram/tgnet/TLRPC$TL_messages_search;->filter:Lorg/telegram/tgnet/TLRPC$MessagesFilter;
-
     .line 105
-    .line 106
-    invoke-static {v7}, Li5;->a(I)Li5;
+    :goto_0
+    iput-object v9, v8, Lird;->filter:Ls4c;
 
+    .line 106
     .line 107
+    invoke-static {v7}, Lh5;->a(I)Lh5;
+
     .line 108
     .line 109
-    move-result-object v9
-
     .line 110
-    iget v9, v9, Li5;->a:I
+    move-result-object v9
 
     .line 111
-    .line 112
-    invoke-static {v9}, Ld97;->s1(I)Ld97;
+    iget v9, v9, Lh5;->a:I
 
+    .line 112
     .line 113
+    invoke-static {v9}, Lra7;->w1(I)Lra7;
+
     .line 114
     .line 115
-    move-result-object v9
-
     .line 116
-    iget-object v12, v0, Lorg/telegram/messenger/MediaController;->D0:Llk6;
+    move-result-object v9
 
     .line 117
+    iget-object v12, v0, Lorg/telegram/messenger/MediaController;->G0:Lhm6;
+
     .line 118
-    iget-wide v12, v12, Llk6;->c:J
-
     .line 119
-    .line 120
-    invoke-virtual {v9, v12, v13}, Ld97;->j1(J)Lorg/telegram/tgnet/TLRPC$InputPeer;
+    iget-wide v12, v12, Lhm6;->c:J
 
+    .line 120
     .line 121
+    invoke-virtual {v9, v12, v13}, Lra7;->n1(J)Lgub;
+
     .line 122
     .line 123
+    .line 124
     move-result-object v9
 
-    .line 124
-    iput-object v9, v8, Lorg/telegram/tgnet/TLRPC$TL_messages_search;->peer:Lorg/telegram/tgnet/TLRPC$InputPeer;
-
     .line 125
-    .line 126
-    invoke-static {v4, v2}, Lpw;->i(ILjava/util/ArrayList;)Ljava/lang/Object;
+    iput-object v9, v8, Lird;->peer:Lgub;
 
+    .line 126
     .line 127
+    invoke-static {v4, v2}, Lhx;->h(ILjava/util/ArrayList;)Ljava/lang/Object;
+
     .line 128
     .line 129
-    move-result-object v2
-
     .line 130
-    check-cast v2, Lw07;
+    move-result-object v2
 
     .line 131
-    .line 132
-    invoke-virtual {v2}, Lw07;->f1()I
+    check-cast v2, Lh27;
 
+    .line 132
     .line 133
+    invoke-virtual {v2}, Lh27;->j1()I
+
     .line 134
     .line 135
+    .line 136
     move-result v2
 
-    .line 136
-    iput v2, v8, Lorg/telegram/tgnet/TLRPC$TL_messages_search;->offset_id:I
-
     .line 137
+    iput v2, v8, Lird;->offset_id:I
+
     .line 138
-    iget-object v2, v0, Lorg/telegram/messenger/MediaController;->D0:Llk6;
-
     .line 139
-    .line 140
-    iget-wide v12, v2, Llk6;->d:J
+    iget-object v2, v0, Lorg/telegram/messenger/MediaController;->G0:Lhm6;
 
+    .line 140
     .line 141
+    iget-wide v12, v2, Lhm6;->d:J
+
     .line 142
+    .line 143
     cmp-long v9, v12, v5
 
-    .line 143
     .line 144
+    .line 145
     if-lez v9, :cond_2
 
-    .line 145
     .line 146
-    div-long/2addr v12, v10
-
     .line 147
-    long-to-int v9, v12
+    div-long/2addr v12, v10
 
     .line 148
-    iput v9, v8, Lorg/telegram/tgnet/TLRPC$TL_messages_search;->min_date:I
+    long-to-int v9, v12
 
     .line 149
-    .line 150
-    :cond_2
-    iget-wide v12, v2, Llk6;->e:J
+    iput v9, v8, Lird;->min_date:I
 
+    .line 150
     .line 151
+    :cond_2
+    iget-wide v12, v2, Lhm6;->e:J
+
     .line 152
+    .line 153
     cmp-long v2, v12, v5
 
-    .line 153
     .line 154
+    .line 155
     if-lez v2, :cond_7
 
-    .line 155
     .line 156
+    .line 157
     div-long/2addr v12, v10
 
-    .line 157
+    .line 158
     long-to-int v2, v12
 
-    .line 158
-    iput v2, v8, Lorg/telegram/tgnet/TLRPC$TL_messages_search;->min_date:I
-
     .line 159
+    iput v2, v8, Lird;->min_date:I
+
     .line 160
+    .line 161
     goto :goto_2
 
-    .line 161
-    :cond_3
-    new-instance v8, Lorg/telegram/tgnet/TLRPC$TL_messages_searchGlobal;
-
     .line 162
-    .line 163
-    invoke-direct {v8}, Lorg/telegram/tgnet/TLRPC$TL_messages_searchGlobal;-><init>()V
+    :cond_3
+    new-instance v8, Llrd;
 
+    .line 163
     .line 164
+    invoke-direct {v8}, Lorg/telegram/tgnet/TLMethod;-><init>()V
+
     .line 165
     .line 166
-    iput v9, v8, Lorg/telegram/tgnet/TLRPC$TL_messages_searchGlobal;->limit:I
-
     .line 167
+    iput v9, v8, Llrd;->limit:I
+
     .line 168
-    iget-object v9, v0, Lorg/telegram/messenger/MediaController;->D0:Llk6;
-
     .line 169
+    iget-object v9, v0, Lorg/telegram/messenger/MediaController;->G0:Lhm6;
+
     .line 170
-    iget-object v12, v9, Llk6;->a:Ljava/lang/String;
-
     .line 171
+    iget-object v12, v9, Lhm6;->a:Ljava/lang/String;
+
     .line 172
-    iput-object v12, v8, Lorg/telegram/tgnet/TLRPC$TL_messages_searchGlobal;->q:Ljava/lang/String;
-
     .line 173
+    iput-object v12, v8, Llrd;->q:Ljava/lang/String;
+
     .line 174
-    iget-object v9, v9, Llk6;->b:Lqd4;
-
     .line 175
+    iget-object v9, v9, Lhm6;->b:Lkf4;
+
     .line 176
-    iget-object v9, v9, Lqd4;->e:Lorg/telegram/tgnet/TLRPC$MessagesFilter;
-
     .line 177
+    iget-object v9, v9, Lkf4;->e:Ls4c;
+
     .line 178
-    iput-object v9, v8, Lorg/telegram/tgnet/TLRPC$TL_messages_searchGlobal;->filter:Lorg/telegram/tgnet/TLRPC$MessagesFilter;
-
     .line 179
-    .line 180
-    invoke-static {v4, v2}, Lpw;->i(ILjava/util/ArrayList;)Ljava/lang/Object;
+    iput-object v9, v8, Llrd;->filter:Ls4c;
 
+    .line 180
     .line 181
+    invoke-static {v4, v2}, Lhx;->h(ILjava/util/ArrayList;)Ljava/lang/Object;
+
     .line 182
     .line 183
+    .line 184
     move-result-object v2
 
-    .line 184
-    check-cast v2, Lw07;
-
     .line 185
-    .line 186
-    invoke-virtual {v2}, Lw07;->f1()I
+    check-cast v2, Lh27;
 
+    .line 186
     .line 187
+    invoke-virtual {v2}, Lh27;->j1()I
+
     .line 188
     .line 189
+    .line 190
     move-result v9
 
-    .line 190
-    iput v9, v8, Lorg/telegram/tgnet/TLRPC$TL_messages_searchGlobal;->offset_id:I
-
     .line 191
+    iput v9, v8, Llrd;->offset_id:I
+
     .line 192
-    iget-object v9, v0, Lorg/telegram/messenger/MediaController;->D0:Llk6;
-
     .line 193
+    iget-object v9, v0, Lorg/telegram/messenger/MediaController;->G0:Lhm6;
+
     .line 194
-    iget v12, v9, Llk6;->h:I
-
     .line 195
+    iget v12, v9, Lhm6;->h:I
+
     .line 196
-    iput v12, v8, Lorg/telegram/tgnet/TLRPC$TL_messages_searchGlobal;->offset_rate:I
-
     .line 197
-    .line 198
-    iget v12, v8, Lorg/telegram/tgnet/TLRPC$TL_messages_searchGlobal;->flags:I
+    iput v12, v8, Llrd;->offset_rate:I
 
+    .line 198
     .line 199
+    iget v12, v8, Llrd;->flags:I
+
     .line 200
+    .line 201
     or-int/2addr v12, v4
 
-    .line 201
-    iput v12, v8, Lorg/telegram/tgnet/TLRPC$TL_messages_searchGlobal;->flags:I
-
     .line 202
+    iput v12, v8, Llrd;->flags:I
+
     .line 203
-    iget-boolean v9, v9, Llk6;->i:Z
-
     .line 204
+    iget-boolean v9, v9, Lhm6;->i:Z
+
     .line 205
-    iput v9, v8, Lorg/telegram/tgnet/TLRPC$TL_messages_searchGlobal;->folder_id:I
-
     .line 206
+    iput v9, v8, Llrd;->folder_id:I
+
     .line 207
-    iget-object v2, v2, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
-
     .line 208
+    iget-object v2, v2, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
+
     .line 209
-    iget-object v2, v2, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lorg/telegram/tgnet/TLRPC$Peer;
-
     .line 210
-    .line 211
-    iget-wide v12, v2, Lorg/telegram/tgnet/TLRPC$Peer;->channel_id:J
+    iget-object v2, v2, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lu6c;
 
+    .line 211
     .line 212
+    iget-wide v12, v2, Lu6c;->channel_id:J
+
     .line 213
+    .line 214
     cmp-long v9, v12, v5
 
-    .line 214
     .line 215
+    .line 216
     if-nez v9, :cond_4
 
-    .line 216
     .line 217
-    iget-wide v12, v2, Lorg/telegram/tgnet/TLRPC$Peer;->chat_id:J
-
     .line 218
+    iget-wide v12, v2, Lu6c;->chat_id:J
+
     .line 219
+    .line 220
     cmp-long v9, v12, v5
 
-    .line 220
     .line 221
+    .line 222
     if-eqz v9, :cond_5
 
-    .line 222
     .line 223
+    .line 224
     :cond_4
     neg-long v12, v12
 
-    .line 224
+    .line 225
     goto :goto_1
 
-    .line 225
-    :cond_5
-    iget-wide v12, v2, Lorg/telegram/tgnet/TLRPC$Peer;->user_id:J
-
     .line 226
-    .line 227
-    :goto_1
-    invoke-static {v7}, Ld97;->s1(I)Ld97;
+    :cond_5
+    iget-wide v12, v2, Lu6c;->user_id:J
 
+    .line 227
     .line 228
+    :goto_1
+    invoke-static {v7}, Lra7;->w1(I)Lra7;
+
     .line 229
     .line 230
-    move-result-object v2
-
     .line 231
-    invoke-virtual {v2, v12, v13}, Ld97;->j1(J)Lorg/telegram/tgnet/TLRPC$InputPeer;
+    move-result-object v2
 
     .line 232
+    invoke-virtual {v2, v12, v13}, Lra7;->n1(J)Lgub;
+
     .line 233
     .line 234
-    move-result-object v2
-
     .line 235
-    iput-object v2, v8, Lorg/telegram/tgnet/TLRPC$TL_messages_searchGlobal;->offset_peer:Lorg/telegram/tgnet/TLRPC$InputPeer;
+    move-result-object v2
 
     .line 236
+    iput-object v2, v8, Llrd;->offset_peer:Lgub;
+
     .line 237
-    iget-object v2, v0, Lorg/telegram/messenger/MediaController;->D0:Llk6;
-
     .line 238
-    .line 239
-    iget-wide v12, v2, Llk6;->d:J
+    iget-object v2, v0, Lorg/telegram/messenger/MediaController;->G0:Lhm6;
 
+    .line 239
     .line 240
+    iget-wide v12, v2, Lhm6;->d:J
+
     .line 241
+    .line 242
     cmp-long v9, v12, v5
 
-    .line 242
     .line 243
+    .line 244
     if-lez v9, :cond_6
 
-    .line 244
     .line 245
-    div-long/2addr v12, v10
-
     .line 246
-    long-to-int v9, v12
+    div-long/2addr v12, v10
 
     .line 247
-    iput v9, v8, Lorg/telegram/tgnet/TLRPC$TL_messages_searchGlobal;->min_date:I
+    long-to-int v9, v12
 
     .line 248
-    .line 249
-    :cond_6
-    iget-wide v12, v2, Llk6;->e:J
+    iput v9, v8, Llrd;->min_date:I
 
+    .line 249
     .line 250
+    :cond_6
+    iget-wide v12, v2, Lhm6;->e:J
+
     .line 251
+    .line 252
     cmp-long v2, v12, v5
 
-    .line 252
     .line 253
+    .line 254
     if-lez v2, :cond_7
 
-    .line 254
     .line 255
+    .line 256
     div-long/2addr v12, v10
 
-    .line 256
+    .line 257
     long-to-int v2, v12
 
-    .line 257
-    iput v2, v8, Lorg/telegram/tgnet/TLRPC$TL_messages_searchGlobal;->min_date:I
-
     .line 258
+    iput v2, v8, Llrd;->min_date:I
+
     .line 259
+    .line 260
     :cond_7
     :goto_2
-    iput-boolean v4, v0, Lorg/telegram/messenger/MediaController;->Y0:Z
+    iput-boolean v4, v0, Lorg/telegram/messenger/MediaController;->b1:Z
 
-    .line 260
     .line 261
+    .line 262
     invoke-static {v7}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
 
-    .line 262
     .line 263
     .line 264
+    .line 265
     move-result-object v2
 
-    .line 265
-    new-instance v4, Ljj6;
-
     .line 266
-    .line 267
-    invoke-direct {v4, v0, v1, v7, v3}, Ljj6;-><init>(Lvk7;IIB)V
+    new-instance v4, Lpl6;
 
+    .line 267
     .line 268
+    invoke-direct {v4, v0, v1, v7, v3}, Lpl6;-><init>(Ltm7;IIB)V
+
     .line 269
     .line 270
-    invoke-virtual {v2, v8, v4}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/RequestDelegate;)I
-
     .line 271
+    invoke-virtual {v2, v8, v4}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLMethod;Lorg/telegram/tgnet/RequestDelegate;)I
+
     .line 272
     .line 273
-    return-void
-
     .line 274
-    :cond_8
-    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->X0:[Z
+    return-void
 
     .line 275
+    :cond_8
+    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->a1:[Z
+
     .line 276
+    .line 277
     aget-boolean v2, v1, v3
 
-    .line 277
     .line 278
-    iget-object v7, v0, Lorg/telegram/messenger/MediaController;->c1:[I
-
     .line 279
+    iget-object v7, v0, Lorg/telegram/messenger/MediaController;->f1:[I
+
     .line 280
+    .line 281
     if-nez v2, :cond_9
 
-    .line 281
     .line 282
-    iput-boolean v4, v0, Lorg/telegram/messenger/MediaController;->Y0:Z
-
     .line 283
+    iput-boolean v4, v0, Lorg/telegram/messenger/MediaController;->b1:Z
+
     .line 284
-    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
     .line 285
+    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
     .line 286
-    iget v1, v1, Lw07;->K1:I
-
     .line 287
-    .line 288
-    invoke-static {v1}, Li5;->a(I)Li5;
+    iget v1, v1, Lh27;->K1:I
 
+    .line 288
     .line 289
+    invoke-static {v1}, Lh5;->a(I)Lh5;
+
     .line 290
     .line 291
-    move-result-object v1
-
     .line 292
-    iget v1, v1, Li5;->a:I
+    move-result-object v1
 
     .line 293
-    .line 294
-    invoke-static {v1}, Lho6;->d0(I)Lho6;
+    iget v1, v1, Lh5;->a:I
 
+    .line 294
     .line 295
+    invoke-static {v1}, Ldq6;->e0(I)Ldq6;
+
     .line 296
     .line 297
-    move-result-object v8
-
     .line 298
-    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    move-result-object v8
 
     .line 299
+    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
     .line 300
-    iget-object v1, v1, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
-
     .line 301
-    .line 302
-    invoke-static {v1}, Lw07;->B0(Lorg/telegram/tgnet/TLRPC$Message;)J
+    iget-object v1, v1, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
+    .line 302
     .line 303
+    invoke-static {v1}, Lh27;->E0(Lorg/telegram/tgnet/TLRPC$Message;)J
+
     .line 304
     .line 305
+    .line 306
     move-result-wide v9
 
-    .line 306
+    .line 307
     aget v12, v7, v3
 
-    .line 307
     .line 308
-    iget-wide v1, v0, Lorg/telegram/messenger/MediaController;->b1:J
-
     .line 309
-    .line 310
-    iget v0, v0, Lorg/telegram/messenger/MediaController;->a1:I
+    iget-wide v1, v0, Lorg/telegram/messenger/MediaController;->e1:J
 
+    .line 310
     .line 311
+    iget v0, v0, Lorg/telegram/messenger/MediaController;->d1:I
+
     .line 312
+    .line 313
     const/16 v20, 0x0
 
-    .line 313
     .line 314
+    .line 315
     const/16 v21, 0x0
 
-    .line 315
     .line 316
+    .line 317
     const/16 v11, 0x32
 
-    .line 317
     .line 318
-    const/4 v13, 0x0
-
     .line 319
-    const/4 v14, 0x4
+    const/4 v13, 0x0
 
     .line 320
-    const/16 v17, 0x1
-
-    .line 321
-    .line 322
-    const/16 v19, 0x0
-
-    .line 323
-    .line 324
-    move/from16 v18, v0
-
-    .line 325
-    .line 326
-    move-wide v15, v1
-
-    .line 327
-    invoke-virtual/range {v8 .. v21}, Lho6;->Q0(JIIIIJIIILb29;Ljava/lang/String;)V
-
-    .line 328
-    .line 329
-    .line 330
-    return-void
-
-    .line 331
-    :cond_9
-    iget-wide v8, v0, Lorg/telegram/messenger/MediaController;->Z0:J
-
-    .line 332
-    .line 333
-    cmp-long v2, v8, v5
-
-    .line 334
-    .line 335
-    if-eqz v2, :cond_a
-
-    .line 336
-    .line 337
-    aget-boolean v1, v1, v4
-
-    .line 338
-    .line 339
-    if-nez v1, :cond_a
-
-    .line 340
-    .line 341
-    iput-boolean v4, v0, Lorg/telegram/messenger/MediaController;->Y0:Z
-
-    .line 342
-    .line 343
-    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 344
-    .line 345
-    iget v1, v1, Lw07;->K1:I
-
-    .line 346
-    .line 347
-    invoke-static {v1}, Li5;->a(I)Li5;
-
-    .line 348
-    .line 349
-    .line 350
-    move-result-object v1
-
-    .line 351
-    iget v1, v1, Li5;->a:I
-
-    .line 352
-    .line 353
-    invoke-static {v1}, Lho6;->d0(I)Lho6;
-
-    .line 354
-    .line 355
-    .line 356
-    move-result-object v8
-
-    .line 357
-    iget-wide v9, v0, Lorg/telegram/messenger/MediaController;->Z0:J
-
-    .line 358
-    .line 359
-    aget v12, v7, v3
-
-    .line 360
-    .line 361
-    iget v0, v0, Lorg/telegram/messenger/MediaController;->a1:I
-
-    .line 362
-    .line 363
-    const/16 v20, 0x0
-
-    .line 364
-    .line 365
-    const/16 v21, 0x0
-
-    .line 366
-    .line 367
-    const/16 v11, 0x32
-
-    .line 368
-    .line 369
-    const/4 v13, 0x0
-
-    .line 370
     const/4 v14, 0x4
 
-    .line 371
-    const-wide/16 v15, 0x0
-
-    .line 372
-    .line 373
+    .line 321
     const/16 v17, 0x1
 
-    .line 374
-    .line 375
+    .line 322
+    .line 323
     const/16 v19, 0x0
 
-    .line 376
-    .line 377
+    .line 324
+    .line 325
     move/from16 v18, v0
 
-    .line 378
-    .line 379
-    invoke-virtual/range {v8 .. v21}, Lho6;->Q0(JIIIIJIIILb29;Ljava/lang/String;)V
+    .line 326
+    .line 327
+    move-wide v15, v1
 
+    .line 328
+    invoke-virtual/range {v8 .. v21}, Ldq6;->R0(JIIIIJIIILm39;Ljava/lang/String;)V
+
+    .line 329
+    .line 330
+    .line 331
+    return-void
+
+    .line 332
+    :cond_9
+    iget-wide v8, v0, Lorg/telegram/messenger/MediaController;->c1:J
+
+    .line 333
+    .line 334
+    cmp-long v2, v8, v5
+
+    .line 335
+    .line 336
+    if-eqz v2, :cond_a
+
+    .line 337
+    .line 338
+    aget-boolean v1, v1, v4
+
+    .line 339
+    .line 340
+    if-nez v1, :cond_a
+
+    .line 341
+    .line 342
+    iput-boolean v4, v0, Lorg/telegram/messenger/MediaController;->b1:Z
+
+    .line 343
+    .line 344
+    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 345
+    .line 346
+    iget v1, v1, Lh27;->K1:I
+
+    .line 347
+    .line 348
+    invoke-static {v1}, Lh5;->a(I)Lh5;
+
+    .line 349
+    .line 350
+    .line 351
+    move-result-object v1
+
+    .line 352
+    iget v1, v1, Lh5;->a:I
+
+    .line 353
+    .line 354
+    invoke-static {v1}, Ldq6;->e0(I)Ldq6;
+
+    .line 355
+    .line 356
+    .line 357
+    move-result-object v8
+
+    .line 358
+    iget-wide v9, v0, Lorg/telegram/messenger/MediaController;->c1:J
+
+    .line 359
+    .line 360
+    aget v12, v7, v3
+
+    .line 361
+    .line 362
+    iget v0, v0, Lorg/telegram/messenger/MediaController;->d1:I
+
+    .line 363
+    .line 364
+    const/16 v20, 0x0
+
+    .line 365
+    .line 366
+    const/16 v21, 0x0
+
+    .line 367
+    .line 368
+    const/16 v11, 0x32
+
+    .line 369
+    .line 370
+    const/4 v13, 0x0
+
+    .line 371
+    const/4 v14, 0x4
+
+    .line 372
+    const-wide/16 v15, 0x0
+
+    .line 373
+    .line 374
+    const/16 v17, 0x1
+
+    .line 375
+    .line 376
+    const/16 v19, 0x0
+
+    .line 377
+    .line 378
+    move/from16 v18, v0
+
+    .line 379
     .line 380
+    invoke-virtual/range {v8 .. v21}, Ldq6;->R0(JIIIIJIIILm39;Ljava/lang/String;)V
+
     .line 381
     .line 382
+    .line 383
     :cond_a
     return-void
 .end method
 
-.method public final U(Lw07;Z)Z
+.method public final P(Lh27;Z)Z
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->j0:Lobc;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
 
     .line 2
     .line 3
@@ -11737,7 +8835,7 @@
 
     .line 5
     .line 6
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->F0:Lobc;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
 
     .line 7
     .line 8
@@ -11750,7 +8848,7 @@
 
     .line 11
     .line 12
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 13
     .line 14
@@ -11758,7 +8856,7 @@
 
     .line 15
     .line 16
-    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->K(Lw07;)Z
+    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->K(Lh27;)Z
 
     .line 17
     .line 18
@@ -11770,13 +8868,13 @@
 
     .line 21
     .line 22
-    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->D0()V
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->y0()V
 
     .line 23
     .line 24
     .line 25
     :try_start_0
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->j0:Lobc;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
 
     .line 26
     .line 27
@@ -11788,7 +8886,7 @@
 
     .line 30
     .line 31
-    invoke-static {}, Lro;->w()Z
+    invoke-static {}, Llp;->w()Z
 
     .line 32
     .line 33
@@ -11800,15 +8898,15 @@
 
     .line 36
     .line 37
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 38
     .line 39
-    iget-object p1, p1, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object p1, p1, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 40
     .line 41
-    invoke-static {p1}, Lw07;->R4(Lorg/telegram/tgnet/TLRPC$Message;)Z
+    invoke-static {p1}, Lh27;->e5(Lorg/telegram/tgnet/TLRPC$Message;)Z
 
     .line 42
     .line 43
@@ -11820,11 +8918,11 @@
 
     .line 46
     .line 47
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 48
     .line 49
-    invoke-virtual {p1}, Lw07;->M0()D
+    invoke-virtual {p1}, Lh27;->P0()D
 
     .line 50
     .line 51
@@ -11832,11 +8930,11 @@
     move-result-wide p1
 
     .line 53
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 54
     .line 55
-    iget v0, v0, Lw07;->b0:F
+    iget v0, v0, Lh27;->b0:F
 
     .line 56
     .line 57
@@ -11865,7 +8963,7 @@
 
     .line 67
     .line 68
-    sget-boolean p1, Lorg/telegram/ui/LaunchActivity;->E1:Z
+    sget-boolean p1, Lorg/telegram/ui/LaunchActivity;->K1:Z
 
     .line 69
     .line 70
@@ -11873,7 +8971,7 @@
 
     .line 71
     .line 72
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->R1:Landroid/animation/ValueAnimator;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->H1:Landroid/animation/ValueAnimator;
 
     .line 73
     .line 74
@@ -11886,7 +8984,7 @@
     .line 77
     .line 78
     .line 79
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->R1:Landroid/animation/ValueAnimator;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->H1:Landroid/animation/ValueAnimator;
 
     .line 80
     .line 81
@@ -11916,11 +9014,11 @@
     move-result-object p1
 
     .line 94
-    iput-object p1, p0, Lorg/telegram/messenger/MediaController;->R1:Landroid/animation/ValueAnimator;
+    iput-object p1, p0, Lorg/telegram/messenger/MediaController;->H1:Landroid/animation/ValueAnimator;
 
     .line 95
     .line 96
-    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->S1:Lpb0;
+    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->I1:Llc0;
 
     .line 97
     .line 98
@@ -11929,7 +9027,7 @@
     .line 99
     .line 100
     .line 101
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->R1:Landroid/animation/ValueAnimator;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->H1:Landroid/animation/ValueAnimator;
 
     .line 102
     .line 103
@@ -11942,19 +9040,19 @@
     .line 106
     .line 107
     .line 108
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->R1:Landroid/animation/ValueAnimator;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->H1:Landroid/animation/ValueAnimator;
 
     .line 109
     .line 110
-    new-instance p2, Lcp4;
+    new-instance p2, Lsb4;
 
     .line 111
     .line 112
-    const/16 v0, 0x14
+    const/16 v0, 0x1a
 
     .line 113
     .line 114
-    invoke-direct {p2, p0, v0}, Lcp4;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {p2, p0, v0}, Lsb4;-><init>(Ljava/lang/Object;B)V
 
     .line 115
     .line 116
@@ -11964,7 +9062,7 @@
     .line 118
     .line 119
     .line 120
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->R1:Landroid/animation/ValueAnimator;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->H1:Landroid/animation/ValueAnimator;
 
     .line 121
     .line 122
@@ -11977,11 +9075,11 @@
 
     .line 126
     :cond_2
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->j0:Lobc;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
 
     .line 127
     .line 128
-    invoke-virtual {p1}, Lobc;->f0()V
+    invoke-virtual {p1}, Ls0f;->f0()V
 
     .line 129
     .line 130
@@ -11990,7 +9088,7 @@
 
     .line 132
     :cond_3
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->F0:Lobc;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
 
     .line 133
     .line 134
@@ -11998,7 +9096,7 @@
 
     .line 135
     .line 136
-    invoke-virtual {p1}, Lobc;->f0()V
+    invoke-virtual {p1}, Ls0f;->f0()V
 
     .line 137
     .line 138
@@ -12008,19 +9106,19 @@
     const/4 p1, 0x1
 
     .line 140
-    iput-boolean p1, p0, Lorg/telegram/messenger/MediaController;->h0:Z
+    iput-boolean p1, p0, Lorg/telegram/messenger/MediaController;->k0:Z
 
     .line 141
     .line 142
-    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 143
     .line 144
-    iget p2, p2, Lw07;->K1:I
+    iget p2, p2, Lh27;->K1:I
 
     .line 145
     .line 146
-    invoke-static {p2}, Lzk7;->f(I)Lzk7;
+    invoke-static {p2}, Lxm7;->f(I)Lxm7;
 
     .line 147
     .line 148
@@ -12028,15 +9126,15 @@
     move-result-object p2
 
     .line 150
-    sget v0, Lzk7;->h2:I
+    sget v0, Lxm7;->h2:I
 
     .line 151
     .line 152
-    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 153
     .line 154
-    invoke-virtual {v2}, Lw07;->f1()I
+    invoke-virtual {v2}, Lh27;->j1()I
 
     .line 155
     .line 156
@@ -12060,7 +9158,7 @@
 
     .line 165
     .line 166
-    invoke-virtual {p2, v0, v3}, Lzk7;->k(I[Ljava/lang/Object;)V
+    invoke-virtual {p2, v0, v3}, Lxm7;->k(I[Ljava/lang/Object;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_1
 
@@ -12068,12 +9166,12 @@
     .line 168
     .line 169
     :try_start_1
-    invoke-static {p1}, Lro;->b(I)V
+    invoke-static {p1}, Llp;->b(I)V
 
     .line 170
     .line 171
     .line 172
-    iget-boolean p2, p0, Lorg/telegram/messenger/MediaController;->U1:Z
+    iget-boolean p2, p0, Lorg/telegram/messenger/MediaController;->K1:Z
 
     .line 173
     .line 174
@@ -12081,7 +9179,7 @@
 
     .line 175
     .line 176
-    invoke-static {}, Lve2;->H()Lve2;
+    invoke-static {}, Lye2;->O()Lye2;
 
     .line 177
     .line 178
@@ -12089,7 +9187,7 @@
     move-result-object p2
 
     .line 180
-    invoke-virtual {p2}, Lve2;->J()Z
+    invoke-virtual {p2}, Lye2;->P()Z
 
     .line 181
     .line 182
@@ -12101,7 +9199,7 @@
 
     .line 185
     .line 186
-    invoke-static {}, Lve2;->H()Lve2;
+    invoke-static {}, Lye2;->O()Lye2;
 
     .line 187
     .line 188
@@ -12109,7 +9207,7 @@
     move-result-object p2
 
     .line 190
-    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->x()Laf2;
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->v()Ldf2;
 
     .line 191
     .line 192
@@ -12117,13 +9215,13 @@
     move-result-object p0
 
     .line 194
-    invoke-virtual {p2, p0}, Lve2;->Q(Laf2;)V
+    invoke-virtual {p2, p0}, Lye2;->b0(Ldf2;)V
 
     .line 195
     .line 196
     .line 197
     :cond_5
-    invoke-static {v1}, Lro;->z(Z)V
+    invoke-static {v1}, Llp;->z(Z)V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
 
@@ -12138,7 +9236,7 @@
     move-exception p0
 
     .line 202
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 203
     .line 204
@@ -12150,12 +9248,12 @@
     move-exception p1
 
     .line 207
-    invoke-static {p1}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p1}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 208
     .line 209
     .line 210
-    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->h0:Z
+    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->k0:Z
 
     .line 211
     .line 212
@@ -12170,8 +9268,8 @@
     .end array-data
 .end method
 
-.method public final V(Lw07;)Z
-    .locals 43
+.method public final Q(Lh27;)Z
+    .locals 41
 
     .line 1
     move-object/from16 v1, p0
@@ -12182,65 +9280,65 @@
 
     .line 4
     .line 5
-    sget v6, Lzk7;->f2:I
+    sget v7, Lxm7;->f2:I
 
     .line 6
     .line 7
-    sget v2, Lzk7;->h2:I
+    sget v2, Lxm7;->h2:I
 
     .line 8
     .line 9
-    const/4 v7, 0x0
+    const/4 v8, 0x0
 
     .line 10
-    invoke-static {v7}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v8}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 11
     .line 12
     .line 13
-    move-result-object v8
+    move-result-object v9
 
     .line 14
     if-nez v3, :cond_0
 
     .line 15
     .line 16
-    move v11, v7
+    move v2, v8
 
     .line 17
-    goto/16 :goto_14
+    goto/16 :goto_17
 
     .line 18
     .line 19
     :cond_0
-    invoke-virtual {v1}, Lorg/telegram/messenger/MediaController;->i()V
+    invoke-virtual {v1}, Lorg/telegram/messenger/MediaController;->h()V
 
     .line 20
     .line 21
     .line 22
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->j0:Lobc;
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
 
     .line 23
     .line 24
-    const/4 v9, 0x2
+    const/4 v10, 0x2
 
     .line 25
     const-wide/16 v4, 0x12c
 
     .line 26
     .line 27
-    const/high16 v10, 0x3f800000    # 1.0f
+    const/high16 v11, 0x3f800000    # 1.0f
 
     .line 28
     .line 29
-    const/4 v11, 0x1
+    const/4 v12, 0x1
 
     .line 30
     if-nez v0, :cond_1
 
     .line 31
     .line 32
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->F0:Lobc;
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
 
     .line 33
     .line 34
@@ -12249,7 +9347,7 @@
     .line 35
     .line 36
     :cond_1
-    invoke-virtual/range {p0 .. p1}, Lorg/telegram/messenger/MediaController;->K(Lw07;)Z
+    invoke-virtual/range {p0 .. p1}, Lorg/telegram/messenger/MediaController;->K(Lh27;)Z
 
     .line 37
     .line 38
@@ -12261,7 +9359,7 @@
 
     .line 41
     .line 42
-    iget-boolean v0, v1, Lorg/telegram/messenger/MediaController;->h0:Z
+    iget-boolean v0, v1, Lorg/telegram/messenger/MediaController;->k0:Z
 
     .line 43
     .line 44
@@ -12269,7 +9367,7 @@
 
     .line 45
     .line 46
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->j0:Lobc;
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
 
     .line 47
     .line 48
@@ -12277,7 +9375,7 @@
 
     .line 49
     .line 50
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->F0:Lobc;
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
 
     .line 51
     .line 52
@@ -12286,7 +9384,7 @@
     .line 53
     .line 54
     :cond_2
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 55
     .line 56
@@ -12294,7 +9392,7 @@
 
     .line 57
     .line 58
-    invoke-virtual/range {p0 .. p1}, Lorg/telegram/messenger/MediaController;->K(Lw07;)Z
+    invoke-virtual/range {p0 .. p1}, Lorg/telegram/messenger/MediaController;->K(Lh27;)Z
 
     .line 59
     .line 60
@@ -12307,16 +9405,16 @@
     .line 63
     .line 64
     :try_start_0
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 65
     .line 66
-    invoke-virtual {v1, v0}, Lorg/telegram/messenger/MediaController;->z0(Lw07;)V
+    invoke-virtual {v1, v0}, Lorg/telegram/messenger/MediaController;->u0(Lh27;)V
 
     .line 67
     .line 68
     .line 69
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->R1:Landroid/animation/ValueAnimator;
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->H1:Landroid/animation/ValueAnimator;
 
     .line 70
     .line 71
@@ -12329,7 +9427,7 @@
     .line 74
     .line 75
     .line 76
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->R1:Landroid/animation/ValueAnimator;
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->H1:Landroid/animation/ValueAnimator;
 
     .line 77
     .line 78
@@ -12339,11 +9437,11 @@
     .line 80
     .line 81
     :cond_3
-    iget-object v0, v3, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v0, v3, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 82
     .line 83
-    invoke-static {v0}, Lw07;->R4(Lorg/telegram/tgnet/TLRPC$Message;)Z
+    invoke-static {v0}, Lh27;->e5(Lorg/telegram/tgnet/TLRPC$Message;)Z
 
     .line 84
     .line 85
@@ -12355,7 +9453,7 @@
 
     .line 88
     .line 89
-    invoke-virtual {v3}, Lw07;->h4()Z
+    invoke-virtual {v3}, Lh27;->t4()Z
 
     .line 90
     .line 91
@@ -12367,19 +9465,19 @@
 
     .line 94
     .line 95
-    iget v0, v1, Lorg/telegram/messenger/MediaController;->Q1:F
+    iget v0, v1, Lorg/telegram/messenger/MediaController;->G1:F
 
     .line 96
     .line 97
-    new-array v6, v9, [F
+    new-array v6, v10, [F
 
     .line 98
     .line 99
-    aput v0, v6, v7
+    aput v0, v6, v8
 
     .line 100
     .line 101
-    aput v10, v6, v11
+    aput v11, v6, v12
 
     .line 102
     .line 103
@@ -12391,11 +9489,11 @@
     move-result-object v0
 
     .line 107
-    iput-object v0, v1, Lorg/telegram/messenger/MediaController;->R1:Landroid/animation/ValueAnimator;
+    iput-object v0, v1, Lorg/telegram/messenger/MediaController;->H1:Landroid/animation/ValueAnimator;
 
     .line 108
     .line 109
-    iget-object v6, v1, Lorg/telegram/messenger/MediaController;->S1:Lpb0;
+    iget-object v6, v1, Lorg/telegram/messenger/MediaController;->I1:Llc0;
 
     .line 110
     .line 111
@@ -12404,7 +9502,7 @@
     .line 112
     .line 113
     .line 114
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->R1:Landroid/animation/ValueAnimator;
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->H1:Landroid/animation/ValueAnimator;
 
     .line 115
     .line 116
@@ -12413,7 +9511,7 @@
     .line 117
     .line 118
     .line 119
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->R1:Landroid/animation/ValueAnimator;
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->H1:Landroid/animation/ValueAnimator;
 
     .line 120
     .line 121
@@ -12426,17 +9524,17 @@
 
     .line 125
     :cond_4
-    iput v10, v1, Lorg/telegram/messenger/MediaController;->Q1:F
+    iput v11, v1, Lorg/telegram/messenger/MediaController;->G1:F
 
     .line 126
     .line 127
-    invoke-virtual {v1}, Lorg/telegram/messenger/MediaController;->p0()V
+    invoke-virtual {v1}, Lorg/telegram/messenger/MediaController;->l0()V
 
     .line 128
     .line 129
     .line 130
     :goto_0
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->j0:Lobc;
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
 
     .line 131
     .line 132
@@ -12444,7 +9542,7 @@
 
     .line 133
     .line 134
-    invoke-virtual {v0}, Lobc;->g0()V
+    invoke-virtual {v0}, Ls0f;->g0()V
 
     .line 135
     .line 136
@@ -12453,7 +9551,7 @@
 
     .line 138
     :cond_5
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->F0:Lobc;
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
 
     .line 139
     .line 140
@@ -12461,31 +9559,31 @@
 
     .line 141
     .line 142
-    invoke-virtual {v0}, Lobc;->g0()V
+    invoke-virtual {v0}, Ls0f;->g0()V
 
     .line 143
     .line 144
     .line 145
     :cond_6
     :goto_1
-    invoke-virtual/range {p0 .. p1}, Lorg/telegram/messenger/MediaController;->e(Lw07;)V
+    invoke-virtual/range {p0 .. p1}, Lorg/telegram/messenger/MediaController;->d(Lh27;)V
 
     .line 146
     .line 147
     .line 148
-    iput-boolean v7, v1, Lorg/telegram/messenger/MediaController;->h0:Z
+    iput-boolean v8, v1, Lorg/telegram/messenger/MediaController;->k0:Z
 
     .line 149
     .line 150
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 151
     .line 152
-    iget v0, v0, Lw07;->K1:I
+    iget v0, v0, Lh27;->K1:I
 
     .line 153
     .line 154
-    invoke-static {v0}, Lzk7;->f(I)Lzk7;
+    invoke-static {v0}, Lxm7;->f(I)Lxm7;
 
     .line 155
     .line 156
@@ -12493,11 +9591,11 @@
     move-result-object v0
 
     .line 158
-    iget-object v3, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v3, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 159
     .line 160
-    invoke-virtual {v3}, Lw07;->f1()I
+    invoke-virtual {v3}, Lh27;->j1()I
 
     .line 161
     .line 162
@@ -12513,15 +9611,15 @@
     move-result-object v3
 
     .line 168
-    new-array v4, v11, [Ljava/lang/Object;
+    new-array v4, v12, [Ljava/lang/Object;
 
     .line 169
     .line 170
-    aput-object v3, v4, v7
+    aput-object v3, v4, v8
 
     .line 171
     .line 172
-    invoke-virtual {v0, v2, v4}, Lzk7;->k(I[Ljava/lang/Object;)V
+    invoke-virtual {v0, v2, v4}, Lxm7;->k(I[Ljava/lang/Object;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_1
 
@@ -12529,12 +9627,12 @@
     .line 174
     .line 175
     :try_start_1
-    invoke-static {v11}, Lro;->b(I)V
+    invoke-static {v12}, Llp;->b(I)V
 
     .line 176
     .line 177
     .line 178
-    iget-boolean v0, v1, Lorg/telegram/messenger/MediaController;->U1:Z
+    iget-boolean v0, v1, Lorg/telegram/messenger/MediaController;->K1:Z
 
     .line 179
     .line 180
@@ -12542,7 +9640,7 @@
 
     .line 181
     .line 182
-    invoke-static {v11}, Lro;->z(Z)V
+    invoke-static {v12}, Llp;->z(Z)V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
 
@@ -12557,7 +9655,7 @@
 
     .line 187
     :try_start_2
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
     :try_end_2
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_1
 
@@ -12571,14 +9669,14 @@
     move-exception v0
 
     .line 192
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 193
     .line 194
     .line 195
     :cond_7
     :goto_2
-    invoke-static {v11}, Lgba;->k(Z)Z
+    invoke-static {v12}, Lgca;->k(Z)Z
 
     .line 196
     .line 197
@@ -12590,26 +9688,26 @@
 
     .line 200
     .line 201
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->s:Lvr1;
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->s:Lpr1;
 
     .line 202
     .line 203
-    invoke-virtual {v1, v0}, Lorg/telegram/messenger/MediaController;->A0(Lvr1;)V
+    invoke-virtual {v1, v0}, Lorg/telegram/messenger/MediaController;->v0(Lpr1;)V
 
     .line 204
     .line 205
     .line 206
     :cond_8
-    move/from16 v26, v11
+    move/from16 v24, v12
 
     .line 207
     .line 208
-    goto/16 :goto_20
+    goto/16 :goto_23
 
     .line 209
     .line 210
     :cond_9
-    invoke-virtual {v3}, Lw07;->O3()Z
+    invoke-virtual {v3}, Lh27;->a4()Z
 
     .line 211
     .line 212
@@ -12621,23 +9719,23 @@
 
     .line 215
     .line 216
-    iget-object v0, v3, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    invoke-virtual {v3}, Lh27;->e3()Z
 
     .line 217
     .line 218
-    iget-boolean v0, v0, Lorg/telegram/tgnet/TLRPC$Message;->media_unread:Z
-
     .line 219
+    move-result v0
+
     .line 220
     if-eqz v0, :cond_a
 
     .line 221
     .line 222
-    iget v0, v3, Lw07;->K1:I
+    iget v0, v3, Lh27;->K1:I
 
     .line 223
     .line 224
-    invoke-static {v0}, Ld97;->s1(I)Ld97;
+    invoke-static {v0}, Lra7;->w1(I)Lra7;
 
     .line 225
     .line 226
@@ -12645,28 +9743,28 @@
     move-result-object v0
 
     .line 228
-    invoke-virtual {v0, v3}, Ld97;->z3(Lw07;)V
+    invoke-virtual {v0, v3}, Lra7;->E3(Lh27;)V
 
     .line 229
     .line 230
     .line 231
     :cond_a
-    iget-boolean v0, v1, Lorg/telegram/messenger/MediaController;->C0:Z
+    iget-boolean v0, v1, Lorg/telegram/messenger/MediaController;->F0:Z
 
     .line 232
     .line 233
-    xor-int/2addr v0, v11
+    xor-int/2addr v0, v12
 
     .line 234
-    iget-object v12, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v13, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 235
     .line 236
-    if-eqz v12, :cond_11
+    if-eqz v13, :cond_11
 
     .line 237
     .line 238
-    invoke-virtual {v12}, Lw07;->J3()Z
+    invoke-virtual {v13}, Lh27;->V3()Z
 
     .line 239
     .line 240
@@ -12678,772 +9776,766 @@
 
     .line 243
     .line 244
-    iget-object v0, v3, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    invoke-virtual {v3}, Lh27;->c5()Z
 
     .line 245
     .line 246
-    invoke-static {v0}, Lw07;->R4(Lorg/telegram/tgnet/TLRPC$Message;)Z
-
     .line 247
-    .line 248
-    .line 249
     move-result v0
 
-    .line 250
+    .line 248
     if-nez v0, :cond_c
+
+    .line 249
+    .line 250
+    :cond_b
+    invoke-virtual {v3}, Lh27;->t4()Z
 
     .line 251
     .line 252
-    :cond_b
-    invoke-virtual {v3}, Lw07;->h4()Z
-
     .line 253
-    .line 254
-    .line 255
     move-result v0
 
-    .line 256
+    .line 254
     if-nez v0, :cond_c
+
+    .line 255
+    .line 256
+    invoke-virtual {v3}, Lh27;->U4()Z
 
     .line 257
     .line 258
-    iget-object v0, v3, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
-
     .line 259
+    move-result v0
+
     .line 260
-    invoke-static {v0}, Lw07;->L4(Lorg/telegram/tgnet/TLRPC$Message;)Z
+    if-eqz v0, :cond_f
 
     .line 261
     .line 262
-    .line 263
-    move-result v0
+    :cond_c
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
+    .line 263
     .line 264
-    if-eqz v0, :cond_f
+    if-eqz v0, :cond_e
 
     .line 265
     .line 266
-    :cond_c
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    invoke-virtual {v0}, Lh27;->V3()Z
 
     .line 267
     .line 268
-    if-eqz v0, :cond_e
-
     .line 269
+    move-result v0
+
     .line 270
-    invoke-virtual {v0}, Lw07;->J3()Z
+    if-eqz v0, :cond_e
 
     .line 271
     .line 272
-    .line 273
-    move-result v0
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->V0:Ljava/util/ArrayList;
 
+    .line 273
     .line 274
-    if-eqz v0, :cond_e
+    invoke-virtual {v0}, Ljava/util/ArrayList;->isEmpty()Z
 
     .line 275
     .line 276
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->S0:Ljava/util/ArrayList;
-
     .line 277
+    move-result v0
+
     .line 278
-    invoke-virtual {v0}, Ljava/util/ArrayList;->isEmpty()Z
+    if-nez v0, :cond_e
 
     .line 279
     .line 280
-    .line 281
-    move-result v0
+    new-instance v0, Ljm6;
 
+    .line 281
     .line 282
-    if-nez v0, :cond_e
+    iget-object v6, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 283
     .line 284
-    new-instance v0, Lnk6;
+    invoke-direct {v0, v6}, Ljm6;-><init>(Lh27;)V
 
     .line 285
     .line 286
-    iget-object v13, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
     .line 287
-    .line 288
-    invoke-direct {v0, v13}, Lnk6;-><init>(Lw07;)V
+    iput-object v0, v1, Lorg/telegram/messenger/MediaController;->M1:Ljm6;
 
+    .line 288
     .line 289
+    :cond_d
+    move v0, v12
+
     .line 290
+    goto :goto_3
+
     .line 291
-    iput-object v0, v1, Lorg/telegram/messenger/MediaController;->V1:Lnk6;
+    :cond_e
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->M1:Ljm6;
 
     .line 292
     .line 293
-    :cond_d
-    move v0, v11
-
-    .line 294
-    goto :goto_3
-
-    .line 295
-    :cond_e
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->V1:Lnk6;
-
-    .line 296
-    .line 297
     if-nez v0, :cond_d
 
-    .line 298
-    .line 299
+    .line 294
+    .line 295
     :cond_f
-    move v0, v7
+    move v0, v8
 
-    .line 300
+    .line 296
     :goto_3
-    iget-boolean v13, v1, Lorg/telegram/messenger/MediaController;->C0:Z
+    iget-boolean v6, v1, Lorg/telegram/messenger/MediaController;->F0:Z
+
+    .line 297
+    .line 298
+    if-nez v6, :cond_10
+
+    .line 299
+    .line 300
+    iget-object v6, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 301
     .line 302
-    if-nez v13, :cond_10
+    invoke-virtual {v6}, Lh27;->U5()V
 
     .line 303
     .line 304
-    iget-object v13, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
     .line 305
-    .line 306
-    invoke-virtual {v13}, Lw07;->H5()V
+    iget-object v6, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
+    .line 306
     .line 307
+    iget v6, v6, Lh27;->K1:I
+
     .line 308
     .line 309
-    iget-object v13, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    invoke-static {v6}, Lxm7;->f(I)Lxm7;
 
     .line 310
     .line 311
-    iget v13, v13, Lw07;->K1:I
-
     .line 312
+    move-result-object v6
+
     .line 313
-    invoke-static {v13}, Lzk7;->f(I)Lzk7;
+    iget-object v14, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 314
     .line 315
+    invoke-virtual {v14}, Lh27;->j1()I
+
     .line 316
-    move-result-object v13
-
     .line 317
-    iget-object v14, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
     .line 318
+    move-result v14
+
     .line 319
-    invoke-virtual {v14}, Lw07;->f1()I
+    invoke-static {v14}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 320
     .line 321
     .line 322
-    move-result v14
+    move-result-object v14
 
     .line 323
-    invoke-static {v14}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    new-array v15, v10, [Ljava/lang/Object;
 
     .line 324
     .line 325
-    .line 326
-    move-result-object v14
+    aput-object v14, v15, v8
 
+    .line 326
     .line 327
-    new-array v15, v9, [Ljava/lang/Object;
+    aput-object v9, v15, v12
 
     .line 328
     .line 329
-    aput-object v14, v15, v7
+    invoke-virtual {v6, v7, v15}, Lxm7;->k(I[Ljava/lang/Object;)V
 
     .line 330
     .line 331
-    aput-object v8, v15, v11
-
     .line 332
+    :cond_10
+    move v6, v0
+
     .line 333
-    invoke-virtual {v13, v6, v15}, Lzk7;->k(I[Ljava/lang/Object;)V
+    move v0, v8
 
     .line 334
-    .line 335
-    .line 336
-    :cond_10
-    move v13, v0
-
-    .line 337
-    move v0, v7
-
-    .line 338
     goto :goto_4
 
-    .line 339
+    .line 335
     :cond_11
-    move v13, v7
+    move v6, v8
+
+    .line 336
+    :goto_4
+    invoke-virtual {v1, v0, v8}, Lorg/telegram/messenger/MediaController;->k(ZZ)V
+
+    .line 337
+    .line 338
+    .line 339
+    const/4 v14, 0x0
 
     .line 340
-    :goto_4
-    invoke-virtual {v1, v0, v7, v7, v7}, Lorg/telegram/messenger/MediaController;->m(ZZZZ)V
+    iput-object v14, v1, Lorg/telegram/messenger/MediaController;->r0:Ljava/lang/String;
 
     .line 341
     .line 342
-    .line 343
-    const/4 v14, 0x0
+    const-wide/16 v4, 0x0
 
+    .line 343
     .line 344
-    iput-object v14, v1, Lorg/telegram/messenger/MediaController;->o0:Ljava/lang/String;
+    iput-wide v4, v1, Lorg/telegram/messenger/MediaController;->s0:J
 
     .line 345
     .line 346
-    const-wide/16 v4, 0x0
+    iput-boolean v8, v1, Lorg/telegram/messenger/MediaController;->F0:Z
 
     .line 347
     .line 348
-    iput-wide v4, v1, Lorg/telegram/messenger/MediaController;->p0:J
-
-    .line 349
-    .line 350
-    iput-boolean v7, v1, Lorg/telegram/messenger/MediaController;->C0:Z
-
-    .line 351
-    .line 352
     const/4 v15, 0x0
 
+    .line 349
+    iput v15, v1, Lorg/telegram/messenger/MediaController;->x0:F
+
+    .line 350
+    .line 351
+    iget-object v0, v3, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
+
+    .line 352
     .line 353
-    iput v15, v1, Lorg/telegram/messenger/MediaController;->u0:F
+    iget-object v0, v0, Lorg/telegram/tgnet/TLRPC$Message;->attachPath:Ljava/lang/String;
 
     .line 354
     .line 355
-    iget-object v0, v3, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    if-eqz v0, :cond_12
 
     .line 356
     .line 357
-    iget-object v0, v0, Lorg/telegram/tgnet/TLRPC$Message;->attachPath:Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/String;->length()I
 
     .line 358
     .line 359
-    if-eqz v0, :cond_12
-
     .line 360
+    move-result v0
+
     .line 361
-    invoke-virtual {v0}, Ljava/lang/String;->length()I
+    if-lez v0, :cond_12
 
     .line 362
     .line 363
-    .line 364
-    move-result v0
+    new-instance v0, Ljava/io/File;
 
+    .line 364
     .line 365
-    if-lez v0, :cond_12
+    move-wide/from16 v19, v4
 
     .line 366
     .line 367
-    new-instance v0, Ljava/io/File;
+    iget-object v4, v3, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 368
     .line 369
-    move-wide/from16 v19, v4
+    iget-object v4, v4, Lorg/telegram/tgnet/TLRPC$Message;->attachPath:Ljava/lang/String;
 
     .line 370
     .line 371
-    iget-object v4, v3, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    invoke-direct {v0, v4}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
     .line 372
     .line 373
-    iget-object v4, v4, Lorg/telegram/tgnet/TLRPC$Message;->attachPath:Ljava/lang/String;
-
     .line 374
-    .line 375
-    invoke-direct {v0, v4}, Ljava/io/File;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v0}, Ljava/io/File;->exists()Z
 
+    .line 375
     .line 376
     .line 377
+    move-result v4
+
     .line 378
-    invoke-virtual {v0}, Ljava/io/File;->exists()Z
+    if-nez v4, :cond_13
 
     .line 379
     .line 380
-    .line 381
-    move-result v4
-
-    .line 382
-    if-nez v4, :cond_13
-
-    .line 383
-    .line 384
     :goto_5
     move-object v0, v14
 
-    .line 385
+    .line 381
     goto :goto_6
 
-    .line 386
+    .line 382
     :cond_12
     move-wide/from16 v19, v4
 
-    .line 387
-    .line 388
-    move v4, v7
+    .line 383
+    .line 384
+    move v4, v8
 
-    .line 389
+    .line 385
     goto :goto_5
 
-    .line 390
+    .line 386
     :cond_13
     :goto_6
     if-eqz v0, :cond_14
 
-    .line 391
-    .line 392
+    .line 387
+    .line 388
     move-object v5, v0
 
-    .line 393
+    .line 389
     goto :goto_7
 
-    .line 394
+    .line 390
     :cond_14
-    iget v5, v3, Lw07;->K1:I
+    iget v5, v3, Lh27;->K1:I
 
+    .line 391
+    .line 392
+    invoke-static {v5}, Lq94;->I(I)Lq94;
+
+    .line 393
+    .line 394
     .line 395
-    .line 396
-    invoke-static {v5}, Lb84;->H(I)Lb84;
+    iget-object v5, v3, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
+    .line 396
     .line 397
+    invoke-static {v5}, Lq94;->O(Lorg/telegram/tgnet/TLRPC$Message;)Ljava/io/File;
+
     .line 398
     .line 399
-    iget-object v5, v3, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
-
     .line 400
+    move-result-object v5
+
     .line 401
-    invoke-static {v5, v7, v11}, Lb84;->O(Lorg/telegram/tgnet/TLRPC$Message;ZZ)Ljava/io/File;
+    :goto_7
+    sget-boolean v16, Lgca;->v0:Z
 
     .line 402
     .line 403
-    .line 404
-    move-result-object v5
+    if-eqz v16, :cond_16
 
+    .line 404
     .line 405
-    :goto_7
-    sget-boolean v16, Lgba;->w0:Z
+    invoke-virtual {v3}, Lh27;->V3()Z
 
     .line 406
     .line 407
-    if-eqz v16, :cond_16
-
     .line 408
+    move-result v16
+
     .line 409
-    invoke-virtual {v3}, Lw07;->J3()Z
+    if-nez v16, :cond_15
 
     .line 410
     .line 411
+    invoke-virtual {v3}, Lh27;->t4()Z
+
     .line 412
+    .line 413
+    .line 414
     move-result v16
 
-    .line 413
-    if-nez v16, :cond_15
-
-    .line 414
     .line 415
-    invoke-virtual {v3}, Lw07;->h4()Z
+    if-nez v16, :cond_15
 
     .line 416
     .line 417
+    invoke-virtual {v3}, Lh27;->U4()Z
+
     .line 418
+    .line 419
+    .line 420
     move-result v16
 
-    .line 419
-    if-nez v16, :cond_15
-
-    .line 420
     .line 421
-    move/from16 v16, v15
+    if-eqz v16, :cond_16
 
     .line 422
     .line 423
-    iget-object v15, v3, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    invoke-virtual {v3}, Lh27;->B()Z
 
     .line 424
     .line 425
-    invoke-static {v15}, Lw07;->L4(Lorg/telegram/tgnet/TLRPC$Message;)Z
-
     .line 426
-    .line 427
-    .line 428
-    move-result v15
+    move-result v16
 
+    .line 427
+    if-eqz v16, :cond_16
+
+    .line 428
     .line 429
-    if-eqz v15, :cond_17
+    :cond_15
+    invoke-virtual {v3}, Lh27;->f6()Z
 
     .line 430
     .line 431
-    invoke-virtual {v3}, Lw07;->B()Z
-
     .line 432
-    .line 433
-    .line 434
-    move-result v15
+    move-result v16
 
+    .line 433
+    if-nez v16, :cond_16
+
+    .line 434
     .line 435
-    if-eqz v15, :cond_17
+    invoke-virtual {v3}, Lh27;->D0()J
 
     .line 436
     .line 437
-    goto :goto_8
-
     .line 438
-    :cond_15
-    move/from16 v16, v15
-
-    .line 439
-    .line 440
-    :goto_8
-    invoke-virtual {v3}, Lw07;->R5()Z
-
-    .line 441
-    .line 442
-    .line 443
-    move-result v15
-
-    .line 444
-    if-nez v15, :cond_17
-
-    .line 445
-    .line 446
-    invoke-virtual {v3}, Lw07;->A0()J
-
-    .line 447
-    .line 448
-    .line 449
     move-result-wide v21
 
+    .line 439
+    invoke-static/range {v21 .. v22}, Luc3;->B(J)Z
+
+    .line 440
+    .line 441
+    .line 442
+    move-result v16
+
+    .line 443
+    if-nez v16, :cond_16
+
+    .line 444
+    .line 445
+    move/from16 v16, v12
+
+    .line 446
+    .line 447
+    :goto_8
+    move/from16 v21, v15
+
+    .line 448
+    .line 449
+    goto :goto_9
+
     .line 450
-    invoke-static/range {v21 .. v22}, Lib3;->B(J)Z
+    :cond_16
+    move/from16 v16, v8
 
     .line 451
     .line 452
+    goto :goto_8
+
     .line 453
-    move-result v15
+    :goto_9
+    const-class v15, Lorg/telegram/messenger/MusicPlayerService;
 
     .line 454
-    if-nez v15, :cond_17
-
     .line 455
-    .line 456
-    move v15, v11
+    if-eq v5, v0, :cond_19
 
+    .line 456
     .line 457
-    :goto_9
-    move/from16 v21, v10
+    invoke-virtual {v5}, Ljava/io/File;->exists()Z
 
     .line 458
     .line 459
-    goto :goto_a
-
     .line 460
-    :cond_16
-    move/from16 v16, v15
-
-    .line 461
-    .line 462
-    :cond_17
-    move v15, v7
-
-    .line 463
-    goto :goto_9
-
-    .line 464
-    :goto_a
-    const-class v10, Lorg/telegram/messenger/MusicPlayerService;
-
-    .line 465
-    .line 466
-    if-eq v5, v0, :cond_1a
-
-    .line 467
-    .line 468
-    invoke-virtual {v5}, Ljava/io/File;->exists()Z
-
-    .line 469
-    .line 470
-    .line 471
     move-result v4
 
-    .line 472
-    if-nez v4, :cond_1a
+    .line 461
+    if-nez v4, :cond_19
 
-    .line 473
-    .line 474
-    if-nez v15, :cond_1a
+    .line 462
+    .line 463
+    if-nez v16, :cond_19
 
-    .line 475
-    .line 476
-    iget v0, v3, Lw07;->K1:I
+    .line 464
+    .line 465
+    iget v0, v3, Lh27;->K1:I
 
-    .line 477
-    .line 478
-    invoke-static {v0}, Lb84;->H(I)Lb84;
+    .line 466
+    .line 467
+    invoke-static {v0}, Lq94;->I(I)Lq94;
 
-    .line 479
-    .line 480
-    .line 481
+    .line 468
+    .line 469
+    .line 470
     move-result-object v0
 
+    .line 471
+    invoke-virtual {v3}, Lh27;->I0()Lorg/telegram/tgnet/TLRPC$Document;
+
+    .line 472
+    .line 473
+    .line 474
+    move-result-object v4
+
+    .line 475
+    invoke-virtual {v3}, Lh27;->f6()Z
+
+    .line 476
+    .line 477
+    .line 478
+    move-result v5
+
+    .line 479
+    if-nez v5, :cond_17
+
+    .line 480
+    .line 481
+    move v10, v8
+
     .line 482
-    invoke-virtual {v3}, Lw07;->F0()Lorg/telegram/tgnet/TLRPC$Document;
+    :cond_17
+    invoke-virtual {v0, v4, v3, v8, v10}, Lq94;->a0(Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/Object;II)V
 
     .line 483
     .line 484
     .line 485
-    move-result-object v4
+    iput-boolean v12, v1, Lorg/telegram/messenger/MediaController;->E0:Z
 
     .line 486
-    invoke-virtual {v3}, Lw07;->R5()Z
-
     .line 487
+    iput-boolean v8, v1, Lorg/telegram/messenger/MediaController;->k0:Z
+
     .line 488
     .line 489
-    move-result v5
+    iput-object v14, v1, Lorg/telegram/messenger/MediaController;->H0:Le20;
 
     .line 490
-    if-nez v5, :cond_18
-
     .line 491
-    .line 492
-    move v9, v7
+    iput-object v3, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
+    .line 492
     .line 493
-    :cond_18
-    invoke-virtual {v0, v4, v3, v7, v9}, Lb84;->Z(Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/Object;II)V
+    invoke-virtual {v1}, Lorg/telegram/messenger/MediaController;->b()Z
 
     .line 494
     .line 495
     .line 496
-    iput-boolean v11, v1, Lorg/telegram/messenger/MediaController;->B0:Z
-
-    .line 497
-    .line 498
-    iput-boolean v7, v1, Lorg/telegram/messenger/MediaController;->h0:Z
-
-    .line 499
-    .line 500
-    iput-object v14, v1, Lorg/telegram/messenger/MediaController;->E0:Lf10;
-
-    .line 501
-    .line 502
-    iput-object v3, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 503
-    .line 504
-    invoke-virtual {v1}, Lorg/telegram/messenger/MediaController;->c()Z
-
-    .line 505
-    .line 506
-    .line 507
     move-result v0
 
-    .line 508
-    if-eqz v0, :cond_19
+    .line 497
+    if-eqz v0, :cond_18
 
-    .line 509
-    .line 510
+    .line 498
+    .line 499
     new-instance v0, Landroid/content/Intent;
 
-    .line 511
-    .line 512
+    .line 500
+    .line 501
     sget-object v3, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
 
-    .line 513
-    .line 514
-    invoke-direct {v0, v3, v10}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+    .line 502
+    .line 503
+    invoke-direct {v0, v3, v15}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
 
-    .line 515
-    .line 516
-    .line 517
+    .line 504
+    .line 505
+    .line 506
     :try_start_3
     sget-object v3, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
 
-    .line 518
-    .line 519
+    .line 507
+    .line 508
     invoke-virtual {v3, v0}, Landroid/content/Context;->startService(Landroid/content/Intent;)Landroid/content/ComponentName;
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
-    .line 520
-    .line 521
-    .line 522
-    goto :goto_b
+    .line 509
+    .line 510
+    .line 511
+    goto :goto_a
 
-    .line 523
+    .line 512
     :catchall_0
     move-exception v0
 
+    .line 513
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
+
+    .line 514
+    .line 515
+    .line 516
+    goto :goto_a
+
+    .line 517
+    :cond_18
+    new-instance v0, Landroid/content/Intent;
+
+    .line 518
+    .line 519
+    sget-object v3, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
+
+    .line 520
+    .line 521
+    invoke-direct {v0, v3, v15}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+
+    .line 522
+    .line 523
     .line 524
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    sget-object v3, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
 
     .line 525
     .line 526
+    invoke-virtual {v3, v0}, Landroid/content/Context;->stopService(Landroid/content/Intent;)Z
+
     .line 527
-    goto :goto_b
-
     .line 528
-    :cond_19
-    new-instance v0, Landroid/content/Intent;
-
     .line 529
+    :goto_a
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
     .line 530
-    sget-object v3, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
-
     .line 531
-    .line 532
-    invoke-direct {v0, v3, v10}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+    iget v0, v0, Lh27;->K1:I
 
+    .line 532
     .line 533
+    invoke-static {v0}, Lxm7;->f(I)Lxm7;
+
     .line 534
     .line 535
-    sget-object v3, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
-
     .line 536
+    move-result-object v0
+
     .line 537
-    invoke-virtual {v3, v0}, Landroid/content/Context;->stopService(Landroid/content/Intent;)Z
+    iget-object v1, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 538
     .line 539
-    .line 540
-    :goto_b
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    invoke-virtual {v1}, Lh27;->j1()I
 
+    .line 540
     .line 541
     .line 542
-    iget v0, v0, Lw07;->K1:I
-
-    .line 543
-    .line 544
-    invoke-static {v0}, Lzk7;->f(I)Lzk7;
-
-    .line 545
-    .line 546
-    .line 547
-    move-result-object v0
-
-    .line 548
-    iget-object v1, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 549
-    .line 550
-    invoke-virtual {v1}, Lw07;->f1()I
-
-    .line 551
-    .line 552
-    .line 553
     move-result v1
 
-    .line 554
+    .line 543
     invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    .line 555
-    .line 556
-    .line 557
+    .line 544
+    .line 545
+    .line 546
     move-result-object v1
 
+    .line 547
+    new-array v3, v12, [Ljava/lang/Object;
+
+    .line 548
+    .line 549
+    aput-object v1, v3, v8
+
+    .line 550
+    .line 551
+    invoke-virtual {v0, v2, v3}, Lxm7;->k(I[Ljava/lang/Object;)V
+
+    .line 552
+    .line 553
+    .line 554
+    return v12
+
+    .line 555
+    :cond_19
+    move/from16 v16, v4
+
+    .line 556
+    .line 557
+    iput-boolean v8, v1, Lorg/telegram/messenger/MediaController;->E0:Z
+
     .line 558
-    new-array v3, v11, [Ljava/lang/Object;
-
     .line 559
-    .line 560
-    aput-object v1, v3, v7
+    invoke-virtual {v3}, Lh27;->V3()Z
 
+    .line 560
     .line 561
     .line 562
-    invoke-virtual {v0, v2, v3}, Lzk7;->k(I[Ljava/lang/Object;)V
+    move-result v4
 
     .line 563
+    move/from16 v22, v11
+
     .line 564
     .line 565
-    return v11
+    iget v11, v3, Lh27;->K1:I
 
     .line 566
-    :cond_1a
-    move v15, v4
-
     .line 567
-    iput-boolean v7, v1, Lorg/telegram/messenger/MediaController;->B0:Z
+    if-eqz v4, :cond_1a
 
     .line 568
     .line 569
-    invoke-virtual {v3}, Lw07;->J3()Z
+    invoke-virtual {v1, v11}, Lorg/telegram/messenger/MediaController;->f(I)V
 
     .line 570
     .line 571
     .line 572
-    move-result v4
+    goto :goto_b
 
     .line 573
-    iget v9, v3, Lw07;->K1:I
+    :cond_1a
+    invoke-virtual {v1, v11}, Lorg/telegram/messenger/MediaController;->g(I)V
 
     .line 574
     .line 575
+    .line 576
+    :goto_b
+    iget-object v4, v1, Lorg/telegram/messenger/MediaController;->P0:Lny;
+
+    .line 577
+    .line 578
     if-eqz v4, :cond_1b
 
-    .line 576
-    .line 577
-    invoke-virtual {v1, v9}, Lorg/telegram/messenger/MediaController;->g(I)V
-
-    .line 578
     .line 579
     .line 580
-    goto :goto_c
+    iput-boolean v8, v1, Lorg/telegram/messenger/MediaController;->Q0:Z
 
     .line 581
-    :cond_1b
-    invoke-virtual {v1, v9}, Lorg/telegram/messenger/MediaController;->h(I)V
-
     .line 582
+    invoke-virtual {v4, v8}, Lny;->setDrawingReady(Z)V
+
     .line 583
     .line 584
-    :goto_c
-    iget-object v4, v1, Lorg/telegram/messenger/MediaController;->M0:Lwx;
-
     .line 585
-    .line 586
-    if-eqz v4, :cond_1c
+    :cond_1b
+    invoke-virtual {v3}, Lh27;->U4()Z
 
+    .line 586
     .line 587
     .line 588
-    iput-boolean v7, v1, Lorg/telegram/messenger/MediaController;->N0:Z
+    move-result v4
 
     .line 589
-    .line 590
-    invoke-virtual {v4, v7}, Lwx;->setDrawingReady(Z)V
+    invoke-virtual {v3}, Lh27;->t4()Z
 
+    .line 590
     .line 591
     .line 592
+    move-result v11
+
     .line 593
-    :cond_1c
-    invoke-virtual {v3}, Lw07;->H4()Z
+    const-string v10, "&reference="
 
     .line 594
     .line 595
-    .line 596
-    move-result v4
+    const-string v8, "&name="
 
+    .line 596
     .line 597
-    invoke-virtual {v3}, Lw07;->h4()Z
+    move/from16 v24, v12
 
     .line 598
     .line 599
-    .line 600
-    move-result v9
+    const-string v12, "&rid="
 
+    .line 600
     .line 601
-    move/from16 v23, v15
+    const-string v14, "&mime="
 
     .line 602
     .line 603
-    const-string v14, "&reference="
+    move-object/from16 v25, v9
 
     .line 604
     .line 605
-    const-string v15, "&name="
+    const-string v9, "&size="
 
     .line 606
     .line 607
@@ -13451,3129 +10543,3215 @@
 
     .line 608
     .line 609
-    const-string v11, "&rid="
+    const-string v11, "&dc="
 
     .line 610
     .line 611
-    const-string v7, "&mime="
+    move-object/from16 v27, v13
 
     .line 612
     .line 613
-    move-object/from16 v28, v8
+    const-string v13, "&hash="
 
     .line 614
     .line 615
-    const-string v8, "&size="
+    move-object/from16 v28, v15
 
     .line 616
     .line 617
-    move/from16 v29, v9
+    const-string v15, "&id="
 
     .line 618
     .line 619
-    const-string v9, "&dc="
+    move/from16 v29, v7
 
     .line 620
     .line 621
-    move-object/from16 v30, v12
+    const v30, 0x3a83126f    # 0.001f
 
     .line 622
     .line 623
-    const-string v12, "&hash="
-
     .line 624
+    const-string v7, "UTF-8"
+
     .line 625
-    move/from16 v31, v13
-
     .line 626
+    move/from16 v31, v4
+
     .line 627
-    const-string v13, "&id="
-
     .line 628
+    const-string v4, "other"
+
     .line 629
-    move-object/from16 v32, v10
-
     .line 630
-    .line 631
-    const v33, 0x3a83126f    # 0.001f
+    const/high16 v32, 0x41200000    # 10.0f
 
+    .line 631
     .line 632
+    move/from16 v33, v6
+
     .line 633
     .line 634
-    const-string v10, "UTF-8"
+    const-string v6, "tg://"
 
     .line 635
     .line 636
-    move/from16 v34, v6
+    move/from16 v34, v2
 
     .line 637
     .line 638
-    const-string v6, "other"
+    const-string v2, "?account="
 
     .line 639
     .line 640
-    const/high16 v35, 0x41200000    # 10.0f
+    if-nez v26, :cond_33
 
     .line 641
     .line 642
-    move/from16 v36, v4
+    if-nez v31, :cond_33
 
     .line 643
     .line 644
-    const-string v4, "tg://"
+    move-object/from16 v26, v6
 
     .line 645
     .line 646
-    move/from16 v37, v2
+    iget-object v6, v1, Lorg/telegram/messenger/MediaController;->L0:Llm9;
 
     .line 647
     .line 648
-    const-string v2, "?account="
+    if-eqz v6, :cond_1c
 
     .line 649
     .line 650
-    if-nez v29, :cond_34
+    move-object/from16 v19, v6
 
     .line 651
     .line 652
-    if-nez v36, :cond_34
+    const/4 v6, 0x0
 
     .line 653
-    .line 654
-    invoke-virtual {v1}, Lorg/telegram/messenger/MediaController;->o()V
+    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->L0:Llm9;
 
+    .line 654
     .line 655
+    invoke-virtual/range {v19 .. v19}, Llm9;->a()V
+
     .line 656
     .line 657
-    move-object/from16 v29, v4
-
     .line 658
-    .line 659
+    :cond_1c
     :try_start_4
-    new-instance v4, Lobc;
+    new-instance v6, Ls0f;
 
+    .line 659
     .line 660
-    .line 661
-    invoke-direct {v4}, Lobc;-><init>()V
+    invoke-direct {v6}, Ls0f;-><init>()V
 
+    .line 661
     .line 662
     .line 663
+    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
+
     .line 664
-    iput-object v4, v1, Lorg/telegram/messenger/MediaController;->j0:Lobc;
-
     .line 665
+    move-object/from16 v35, v10
+
     .line 666
-    move-object/from16 v38, v14
-
     .line 667
+    iget v10, v1, Lorg/telegram/messenger/MediaController;->q0:I
+
     .line 668
-    iget v14, v1, Lorg/telegram/messenger/MediaController;->n0:I
-
     .line 669
+    add-int/lit8 v10, v10, 0x1
+
     .line 670
-    add-int/lit8 v14, v14, 0x1
-
     .line 671
+    iput v10, v1, Lorg/telegram/messenger/MediaController;->q0:I
+
     .line 672
-    iput v14, v1, Lorg/telegram/messenger/MediaController;->n0:I
-
     .line 673
+    move-object/from16 v36, v8
+
     .line 674
-    move-object/from16 v39, v15
-
     .line 675
+    new-instance v8, Lwl6;
+
     .line 676
-    new-instance v15, Lpj6;
-
     .line 677
+    move-object/from16 v37, v12
+
     .line 678
-    move-object/from16 v40, v11
-
     .line 679
-    .line 680
-    const/4 v11, 0x0
+    move/from16 v12, v24
 
+    .line 680
     .line 681
-    invoke-direct {v15, v1, v14, v3, v11}, Lpj6;-><init>(Lorg/telegram/messenger/MediaController;ILw07;B)V
+    invoke-direct {v8, v1, v10, v3, v12}, Lwl6;-><init>(Lorg/telegram/messenger/MediaController;ILh27;B)V
 
     .line 682
     .line 683
     .line 684
-    iput-object v15, v4, Lobc;->K:Lmbc;
+    iput-object v8, v6, Ls0f;->N:Lq0f;
 
     .line 685
     .line 686
-    new-instance v11, Lsze;
+    sget-object v8, Lyt8;->x:Lyt8;
 
     .line 687
     .line 688
-    const/16 v14, 0x14
+    iput-object v8, v6, Ls0f;->P:Lyt8;
 
     .line 689
     .line 690
-    invoke-direct {v11, v14}, Lsze;-><init>(B)V
+    new-instance v8, Lxuh;
 
     .line 691
     .line 692
+    const/16 v10, 0x15
+
     .line 693
-    iput-object v11, v4, Lobc;->L:Libc;
-
     .line 694
-    .line 695
-    if-eqz v23, :cond_1e
+    invoke-direct {v8, v10}, Lxuh;-><init>(B)V
 
+    .line 695
     .line 696
     .line 697
-    iget-boolean v2, v3, Lw07;->z0:Z
+    iput-object v8, v6, Ls0f;->O:Lm0f;
 
     .line 698
     .line 699
-    if-nez v2, :cond_1d
+    if-eqz v16, :cond_1e
 
     .line 700
     .line 701
-    if-eq v5, v0, :cond_1d
+    iget-boolean v2, v3, Lh27;->z0:Z
 
     .line 702
     .line 703
-    new-instance v0, Lmj6;
+    if-nez v2, :cond_1d
 
     .line 704
     .line 705
-    move/from16 v2, v26
+    if-eq v5, v0, :cond_1d
 
     .line 706
     .line 707
-    invoke-direct {v0, v3, v5, v2}, Lmj6;-><init>(Lw07;Ljava/io/File;B)V
+    new-instance v0, Lrl6;
 
     .line 708
     .line 709
+    const/4 v12, 0x1
+
     .line 710
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-direct {v0, v3, v5, v12}, Lrl6;-><init>(Lh27;Ljava/io/File;B)V
 
     .line 711
     .line 712
     .line 713
-    :cond_1d
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->j0:Lobc;
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 714
     .line 715
-    invoke-static {v5}, Landroid/net/Uri;->fromFile(Ljava/io/File;)Landroid/net/Uri;
-
     .line 716
+    :cond_1d
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
+
     .line 717
     .line 718
-    move-result-object v2
+    invoke-static {v5}, Landroid/net/Uri;->fromFile(Ljava/io/File;)Landroid/net/Uri;
 
     .line 719
-    invoke-virtual {v0, v2, v6}, Lobc;->i0(Landroid/net/Uri;Ljava/lang/String;)V
-
     .line 720
     .line 721
+    move-result-object v2
+
     .line 722
-    const/4 v11, 0x0
+    invoke-virtual {v0, v2, v4}, Ls0f;->i0(Landroid/net/Uri;Ljava/lang/String;)V
 
     .line 723
-    iput-boolean v11, v1, Lorg/telegram/messenger/MediaController;->m0:Z
-
     .line 724
     .line 725
-    goto/16 :goto_d
+    const/4 v2, 0x0
 
     .line 726
+    iput-boolean v2, v1, Lorg/telegram/messenger/MediaController;->p0:Z
+
     .line 727
-    :cond_1e
-    iget v0, v3, Lw07;->K1:I
-
     .line 728
-    .line 729
-    invoke-static {v0}, Lb84;->H(I)Lb84;
+    goto/16 :goto_c
 
+    .line 729
     .line 730
+    :cond_1e
+    iget v0, v3, Lh27;->K1:I
+
     .line 731
     .line 732
-    move-result-object v0
+    invoke-static {v0}, Lq94;->I(I)Lq94;
 
     .line 733
-    invoke-virtual {v0, v3}, Lb84;->G(Ljava/lang/Object;)I
-
     .line 734
     .line 735
+    move-result-object v0
+
     .line 736
-    move-result v0
+    invoke-virtual {v0, v3}, Lq94;->H(Ljava/lang/Object;)I
 
     .line 737
-    invoke-virtual {v3}, Lw07;->F0()Lorg/telegram/tgnet/TLRPC$Document;
-
     .line 738
     .line 739
+    move-result v0
+
     .line 740
-    move-result-object v4
+    invoke-virtual {v3}, Lh27;->I0()Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 741
-    new-instance v11, Ljava/lang/StringBuilder;
-
     .line 742
     .line 743
-    invoke-direct {v11, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    move-result-object v6
 
     .line 744
+    new-instance v8, Ljava/lang/StringBuilder;
+
     .line 745
     .line 746
-    iget v2, v3, Lw07;->K1:I
+    invoke-direct {v8, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 747
     .line 748
-    invoke-virtual {v11, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
     .line 749
+    iget v2, v3, Lh27;->K1:I
+
     .line 750
     .line 751
-    invoke-virtual {v11, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v8, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 752
     .line 753
     .line 754
-    iget-wide v13, v4, Lorg/telegram/tgnet/TLRPC$Document;->id:J
+    invoke-virtual {v8, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    :try_end_4
+    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_5
 
     .line 755
     .line 756
-    invoke-virtual {v11, v13, v14}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
     .line 757
+    :try_start_5
+    iget-wide v2, v6, Lorg/telegram/tgnet/TLRPC$Document;->id:J
+
     .line 758
     .line 759
-    invoke-virtual {v11, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v8, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
     .line 760
     .line 761
     .line 762
-    iget-wide v12, v4, Lorg/telegram/tgnet/TLRPC$Document;->access_hash:J
+    invoke-virtual {v8, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 763
     .line 764
-    invoke-virtual {v11, v12, v13}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
     .line 765
+    iget-wide v2, v6, Lorg/telegram/tgnet/TLRPC$Document;->access_hash:J
+
     .line 766
     .line 767
-    invoke-virtual {v11, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v8, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
     .line 768
     .line 769
     .line 770
-    iget v2, v4, Lorg/telegram/tgnet/TLRPC$Document;->dc_id:I
+    invoke-virtual {v8, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 771
     .line 772
-    invoke-virtual {v11, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
     .line 773
+    iget v2, v6, Lorg/telegram/tgnet/TLRPC$Document;->dc_id:I
+
     .line 774
     .line 775
-    invoke-virtual {v11, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v8, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 776
     .line 777
     .line 778
-    iget-wide v8, v4, Lorg/telegram/tgnet/TLRPC$Document;->size:J
+    invoke-virtual {v8, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 779
     .line 780
-    invoke-virtual {v11, v8, v9}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
     .line 781
+    iget-wide v2, v6, Lorg/telegram/tgnet/TLRPC$Document;->size:J
+
     .line 782
     .line 783
-    invoke-virtual {v11, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v8, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
     .line 784
     .line 785
     .line 786
-    iget-object v2, v4, Lorg/telegram/tgnet/TLRPC$Document;->mime_type:Ljava/lang/String;
+    invoke-virtual {v8, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 787
     .line 788
-    invoke-static {v2, v10}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
     .line 789
+    iget-object v2, v6, Lorg/telegram/tgnet/TLRPC$Document;->mime_type:Ljava/lang/String;
+
     .line 790
     .line 791
-    move-result-object v2
+    invoke-static {v2, v7}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 792
-    invoke-virtual {v11, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 793
     .line 794
+    move-result-object v2
+
     .line 795
-    move-object/from16 v14, v40
+    invoke-virtual {v8, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 796
     .line 797
-    invoke-virtual {v11, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 798
+    move-object/from16 v10, v37
+
     .line 799
     .line 800
-    invoke-virtual {v11, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v8, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 801
     .line 802
     .line 803
-    move-object/from16 v15, v39
+    invoke-virtual {v8, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 804
     .line 805
-    invoke-virtual {v11, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 806
+    move-object/from16 v12, v36
+
     .line 807
     .line 808
-    invoke-static {v4}, Lb84;->C(Lorg/telegram/tgnet/TLRPC$Document;)Ljava/lang/String;
+    invoke-virtual {v8, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 809
     .line 810
     .line 811
-    move-result-object v0
+    invoke-static {v6}, Lq94;->D(Lorg/telegram/tgnet/TLRPC$Document;)Ljava/lang/String;
 
     .line 812
-    invoke-static {v0, v10}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
     .line 813
     .line 814
-    .line 815
     move-result-object v0
 
-    .line 816
-    invoke-virtual {v11, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 815
+    invoke-static {v0, v7}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
+    .line 816
     .line 817
     .line 818
+    move-result-object v0
+
     .line 819
-    move-object/from16 v0, v38
+    invoke-virtual {v8, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 820
     .line 821
-    invoke-virtual {v11, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 822
+    move-object/from16 v3, v35
+
     .line 823
     .line 824
-    iget-object v0, v4, Lorg/telegram/tgnet/TLRPC$Document;->file_reference:[B
+    invoke-virtual {v8, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 825
     .line 826
-    if-nez v0, :cond_1f
-
     .line 827
-    .line 828
-    const/4 v2, 0x0
+    iget-object v0, v6, Lorg/telegram/tgnet/TLRPC$Document;->file_reference:[B
 
+    .line 828
     .line 829
-    new-array v0, v2, [B
+    if-nez v0, :cond_1f
 
     .line 830
     .line 831
+    const/4 v2, 0x0
+
+    .line 832
+    new-array v0, v2, [B
+
+    .line 833
+    .line 834
     :cond_1f
     invoke-static {v0}, Lorg/telegram/messenger/Utilities;->f([B)Ljava/lang/String;
 
-    .line 832
-    .line 833
-    .line 834
-    move-result-object v0
-
     .line 835
-    invoke-virtual {v11, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 836
     .line 837
+    move-result-object v0
+
     .line 838
-    invoke-virtual {v11}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v8, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 839
     .line 840
     .line 841
-    move-result-object v0
+    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 842
-    new-instance v2, Ljava/lang/StringBuilder;
-
     .line 843
     .line 844
-    move-object/from16 v4, v29
+    move-result-object v0
 
     .line 845
-    .line 846
-    invoke-direct {v2, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    new-instance v2, Ljava/lang/StringBuilder;
 
+    .line 846
     .line 847
+    move-object/from16 v6, v26
+
     .line 848
     .line 849
-    invoke-virtual {v3}, Lw07;->T0()Ljava/lang/String;
+    invoke-direct {v2, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 850
     .line 851
     .line 852
-    move-result-object v4
+    invoke-virtual/range {p1 .. p1}, Lh27;->W0()Ljava/lang/String;
 
     .line 853
-    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 854
     .line 855
+    move-result-object v3
+
     .line 856
-    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 857
     .line 858
     .line 859
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 860
     .line 861
     .line 862
-    move-result-object v0
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 863
-    invoke-static {v0}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
-
     .line 864
     .line 865
-    .line 866
     move-result-object v0
+
+    .line 866
+    invoke-static {v0}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
 
     .line 867
-    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->j0:Lobc;
-
     .line 868
     .line 869
-    invoke-virtual {v2, v0, v6}, Lobc;->i0(Landroid/net/Uri;Ljava/lang/String;)V
-
-    .line 870
-    .line 871
-    .line 872
-    const/4 v2, 0x1
-
-    .line 873
-    iput-boolean v2, v1, Lorg/telegram/messenger/MediaController;->m0:Z
-
-    .line 874
-    .line 875
-    :goto_d
-    invoke-virtual {v3}, Lw07;->P4()Z
-
-    .line 876
-    .line 877
-    .line 878
-    move-result v0
-    :try_end_4
-    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_3
-
-    .line 879
-    const-string v2, "media_saved_pos"
-
-    .line 880
-    .line 881
-    if-eqz v0, :cond_23
-
-    .line 882
-    .line 883
-    :try_start_5
-    invoke-virtual {v3}, Lw07;->T0()Ljava/lang/String;
-
-    .line 884
-    .line 885
-    .line 886
     move-result-object v0
 
-    .line 887
-    if-eqz v0, :cond_21
+    .line 870
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
 
+    .line 871
+    .line 872
+    invoke-virtual {v2, v0, v4}, Ls0f;->i0(Landroid/net/Uri;Ljava/lang/String;)V
+
+    .line 873
+    .line 874
+    .line 875
+    const/4 v12, 0x1
+
+    .line 876
+    iput-boolean v12, v1, Lorg/telegram/messenger/MediaController;->p0:Z
+
+    .line 877
+    .line 878
+    :goto_c
+    invoke-virtual/range {p1 .. p1}, Lh27;->c5()Z
+
+    .line 879
+    .line 880
+    .line 881
+    move-result v0
+    :try_end_5
+    .catch Ljava/lang/Exception; {:try_start_5 .. :try_end_5} :catch_4
+
+    .line 882
+    const-string v2, "media_saved_pos"
+
+    .line 883
+    .line 884
+    if-eqz v0, :cond_23
+
+    .line 885
+    .line 886
+    :try_start_6
+    invoke-virtual/range {p1 .. p1}, Lh27;->W0()Ljava/lang/String;
+
+    .line 887
     .line 888
     .line 889
-    invoke-virtual {v3}, Lw07;->M0()D
+    move-result-object v0
 
     .line 890
+    if-eqz v0, :cond_21
+
     .line 891
     .line 892
-    move-result-wide v4
+    invoke-virtual/range {p1 .. p1}, Lh27;->P0()D
 
     .line 893
-    const-wide v6, 0x4072c00000000000L    # 300.0
-
     .line 894
     .line 895
+    move-result-wide v3
+
     .line 896
+    const-wide v5, 0x4072c00000000000L    # 300.0
+
     .line 897
     .line 898
-    cmpl-double v4, v4, v6
-
     .line 899
     .line 900
-    if-ltz v4, :cond_21
-
     .line 901
+    cmpl-double v3, v3, v5
+
     .line 902
-    sget-object v4, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
-
     .line 903
-    .line 904
-    const/4 v11, 0x0
+    if-ltz v3, :cond_21
 
+    .line 904
     .line 905
-    invoke-virtual {v4, v2, v11}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+    sget-object v3, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
 
     .line 906
     .line 907
+    const/4 v4, 0x0
+
     .line 908
-    move-result-object v2
+    invoke-virtual {v3, v2, v4}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
 
     .line 909
-    const/high16 v4, -0x40800000    # -1.0f
-
     .line 910
     .line 911
-    invoke-interface {v2, v0, v4}, Landroid/content/SharedPreferences;->getFloat(Ljava/lang/String;F)F
+    move-result-object v2
 
     .line 912
+    const/high16 v3, -0x40800000    # -1.0f
+
     .line 913
     .line 914
-    move-result v2
+    invoke-interface {v2, v0, v3}, Landroid/content/SharedPreferences;->getFloat(Ljava/lang/String;F)F
 
     .line 915
-    cmpl-float v4, v2, v16
-
     .line 916
     .line 917
-    if-lez v4, :cond_20
+    move-result v2
 
     .line 918
-    .line 919
-    const v4, 0x3f7d70a4    # 0.99f
+    cmpl-float v3, v2, v21
 
+    .line 919
     .line 920
+    if-lez v3, :cond_20
+
     .line 921
     .line 922
-    cmpg-float v4, v2, v4
+    const v3, 0x3f7d70a4    # 0.99f
 
     .line 923
     .line 924
-    if-gez v4, :cond_20
-
     .line 925
+    cmpg-float v3, v2, v3
+
     .line 926
-    iput v2, v1, Lorg/telegram/messenger/MediaController;->u0:F
-
     .line 927
+    if-gez v3, :cond_20
+
     .line 928
-    iput v2, v3, Lw07;->b0:F
-
     .line 929
+    iput v2, v1, Lorg/telegram/messenger/MediaController;->x0:F
+    :try_end_6
+    .catch Ljava/lang/Exception; {:try_start_6 .. :try_end_6} :catch_4
+
     .line 930
-    :cond_20
-    iput-object v0, v1, Lorg/telegram/messenger/MediaController;->o0:Ljava/lang/String;
-
     .line 931
+    move-object/from16 v8, p1
+
     .line 932
-    :cond_21
-    iget v0, v1, Lorg/telegram/messenger/MediaController;->q0:F
-
     .line 933
-    .line 934
-    sub-float v0, v0, v21
+    :try_start_7
+    iput v2, v8, Lh27;->b0:F
 
+    .line 934
     .line 935
+    goto :goto_d
+
     .line 936
-    invoke-static {v0}, Ljava/lang/Math;->abs(F)F
+    :cond_20
+    move-object/from16 v8, p1
 
     .line 937
     .line 938
-    .line 939
-    move-result v0
+    :goto_d
+    iput-object v0, v1, Lorg/telegram/messenger/MediaController;->r0:Ljava/lang/String;
 
+    .line 939
     .line 940
-    cmpl-float v0, v0, v33
+    goto :goto_e
 
     .line 941
+    :cond_21
+    move-object/from16 v8, p1
+
     .line 942
-    if-lez v0, :cond_22
-
     .line 943
+    :goto_e
+    iget v0, v1, Lorg/telegram/messenger/MediaController;->t0:F
+
     .line 944
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->j0:Lobc;
-
     .line 945
+    sub-float v0, v0, v22
+
     .line 946
-    iget v2, v1, Lorg/telegram/messenger/MediaController;->q0:F
-
     .line 947
-    .line 948
-    mul-float v2, v2, v35
+    invoke-static {v0}, Ljava/lang/Math;->abs(F)F
 
+    .line 948
     .line 949
     .line 950
-    invoke-static {v2}, Ljava/lang/Math;->round(F)I
+    move-result v0
 
     .line 951
+    cmpl-float v0, v0, v30
+
     .line 952
     .line 953
-    move-result v2
+    if-lez v0, :cond_22
 
     .line 954
-    int-to-float v2, v2
-
     .line 955
-    div-float v2, v2, v35
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
 
     .line 956
     .line 957
-    invoke-virtual {v0, v2}, Lobc;->u0(F)V
+    iget v2, v1, Lorg/telegram/messenger/MediaController;->t0:F
 
     .line 958
     .line 959
-    .line 960
-    :cond_22
-    const/4 v2, 0x0
+    mul-float v2, v2, v32
 
+    .line 960
     .line 961
-    iput-object v2, v1, Lorg/telegram/messenger/MediaController;->E0:Lf10;
+    invoke-static {v2}, Ljava/lang/Math;->round(F)I
 
     .line 962
     .line 963
-    if-nez v31, :cond_25
-
     .line 964
+    move-result v2
+
     .line 965
-    invoke-virtual {v1}, Lorg/telegram/messenger/MediaController;->n()V
-    :try_end_5
-    .catch Ljava/lang/Exception; {:try_start_5 .. :try_end_5} :catch_3
+    int-to-float v2, v2
 
     .line 966
+    div-float v2, v2, v32
+
     .line 967
     .line 968
-    goto :goto_f
+    invoke-virtual {v0, v2}, Ls0f;->u0(F)V
 
     .line 969
-    :cond_23
-    :try_start_6
-    invoke-static {v5}, Lf10;->a(Ljava/io/File;)Lf10;
-
     .line 970
     .line 971
+    :cond_22
+    const/4 v6, 0x0
+
     .line 972
-    move-result-object v0
+    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->H0:Le20;
 
     .line 973
-    iput-object v0, v1, Lorg/telegram/messenger/MediaController;->E0:Lf10;
-    :try_end_6
-    .catch Ljava/lang/Exception; {:try_start_6 .. :try_end_6} :catch_2
-
     .line 974
-    .line 975
-    goto :goto_e
+    if-nez v33, :cond_25
 
+    .line 975
     .line 976
-    :catch_2
-    move-exception v0
+    invoke-virtual {v1}, Lorg/telegram/messenger/MediaController;->m()V
+    :try_end_7
+    .catch Ljava/lang/Exception; {:try_start_7 .. :try_end_7} :catch_3
 
     .line 977
-    :try_start_7
-    invoke-static {v0}, Lf84;->f(Ljava/lang/Throwable;)V
-
     .line 978
     .line 979
+    goto :goto_10
+
     .line 980
-    :goto_e
-    invoke-virtual {v3}, Lw07;->T0()Ljava/lang/String;
+    :cond_23
+    move-object/from16 v8, p1
 
     .line 981
     .line 982
+    :try_start_8
+    invoke-static {v5}, Le20;->a(Ljava/io/File;)Le20;
+
     .line 983
+    .line 984
+    .line 985
     move-result-object v0
 
-    .line 984
-    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    .line 985
     .line 986
-    .line 987
-    move-result v4
+    iput-object v0, v1, Lorg/telegram/messenger/MediaController;->H0:Le20;
+    :try_end_8
+    .catch Ljava/lang/Exception; {:try_start_8 .. :try_end_8} :catch_2
 
+    .line 987
     .line 988
-    if-nez v4, :cond_25
+    goto :goto_f
 
     .line 989
+    :catch_2
+    move-exception v0
+
     .line 990
-    invoke-virtual {v3}, Lw07;->M0()D
+    :try_start_9
+    invoke-static {v0}, Lu94;->f(Ljava/lang/Throwable;)V
 
     .line 991
     .line 992
     .line 993
-    move-result-wide v4
+    :goto_f
+    invoke-virtual {v8}, Lh27;->W0()Ljava/lang/String;
 
     .line 994
-    const-wide v6, 0x4082c00000000000L    # 600.0
-
     .line 995
     .line 996
+    move-result-object v0
+
     .line 997
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
     .line 998
     .line 999
-    cmpl-double v4, v4, v6
-
     .line 1000
+    move-result v3
+
     .line 1001
-    if-ltz v4, :cond_25
+    if-nez v3, :cond_25
 
     .line 1002
     .line 1003
-    sget-object v4, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
+    invoke-virtual {v8}, Lh27;->P0()D
 
     .line 1004
     .line 1005
-    const/4 v11, 0x0
-
     .line 1006
-    invoke-virtual {v4, v2, v11}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+    move-result-wide v3
 
     .line 1007
+    const-wide v5, 0x4082c00000000000L    # 600.0
+
     .line 1008
     .line 1009
-    move-result-object v2
-
     .line 1010
-    const/high16 v4, -0x40800000    # -1.0f
-
     .line 1011
     .line 1012
-    invoke-interface {v2, v0, v4}, Landroid/content/SharedPreferences;->getFloat(Ljava/lang/String;F)F
+    cmpl-double v3, v3, v5
 
     .line 1013
     .line 1014
-    .line 1015
-    move-result v2
+    if-ltz v3, :cond_25
 
+    .line 1015
     .line 1016
-    cmpl-float v4, v2, v16
+    sget-object v3, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
 
     .line 1017
     .line 1018
-    if-lez v4, :cond_24
+    const/4 v4, 0x0
 
     .line 1019
-    .line 1020
-    const v4, 0x3f7fbe77    # 0.999f
+    invoke-virtual {v3, v2, v4}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
 
+    .line 1020
     .line 1021
     .line 1022
+    move-result-object v2
+
     .line 1023
-    cmpg-float v4, v2, v4
+    const/high16 v3, -0x40800000    # -1.0f
 
     .line 1024
     .line 1025
-    if-gez v4, :cond_24
+    invoke-interface {v2, v0, v3}, Landroid/content/SharedPreferences;->getFloat(Ljava/lang/String;F)F
 
     .line 1026
     .line 1027
-    iput v2, v1, Lorg/telegram/messenger/MediaController;->u0:F
-
     .line 1028
+    move-result v2
+
     .line 1029
-    iput v2, v3, Lw07;->b0:F
+    cmpl-float v3, v2, v21
 
     .line 1030
     .line 1031
-    :cond_24
-    iput-object v0, v1, Lorg/telegram/messenger/MediaController;->o0:Ljava/lang/String;
+    if-lez v3, :cond_24
 
     .line 1032
     .line 1033
-    iget v0, v1, Lorg/telegram/messenger/MediaController;->r0:F
+    const v3, 0x3f7fbe77    # 0.999f
 
     .line 1034
     .line 1035
-    sub-float v0, v0, v21
-
     .line 1036
-    .line 1037
-    invoke-static {v0}, Ljava/lang/Math;->abs(F)F
+    cmpg-float v3, v2, v3
 
+    .line 1037
     .line 1038
+    if-gez v3, :cond_24
+
     .line 1039
     .line 1040
-    move-result v0
+    iput v2, v1, Lorg/telegram/messenger/MediaController;->x0:F
 
     .line 1041
-    cmpl-float v0, v0, v33
-
     .line 1042
+    iput v2, v8, Lh27;->b0:F
+
     .line 1043
-    if-lez v0, :cond_25
-
     .line 1044
+    :cond_24
+    iput-object v0, v1, Lorg/telegram/messenger/MediaController;->r0:Ljava/lang/String;
+
     .line 1045
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->j0:Lobc;
-
     .line 1046
+    iget v0, v1, Lorg/telegram/messenger/MediaController;->u0:F
+
     .line 1047
-    iget v2, v1, Lorg/telegram/messenger/MediaController;->r0:F
-
     .line 1048
+    sub-float v0, v0, v22
+
     .line 1049
-    mul-float v2, v2, v35
-
     .line 1050
-    .line 1051
-    invoke-static {v2}, Ljava/lang/Math;->round(F)I
+    invoke-static {v0}, Ljava/lang/Math;->abs(F)F
 
+    .line 1051
     .line 1052
     .line 1053
+    move-result v0
+
     .line 1054
-    move-result v2
+    cmpl-float v0, v0, v30
 
     .line 1055
-    int-to-float v2, v2
-
     .line 1056
-    div-float v2, v2, v35
+    if-lez v0, :cond_25
 
     .line 1057
     .line 1058
-    invoke-virtual {v0, v2}, Lobc;->u0(F)V
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
 
     .line 1059
     .line 1060
+    iget v2, v1, Lorg/telegram/messenger/MediaController;->u0:F
+
     .line 1061
-    :cond_25
-    :goto_f
-    iget v0, v3, Lw07;->c0:F
-
     .line 1062
+    mul-float v2, v2, v32
+
     .line 1063
-    cmpl-float v2, v0, v16
-
     .line 1064
-    .line 1065
-    if-ltz v2, :cond_26
+    invoke-static {v2}, Ljava/lang/Math;->round(F)I
 
+    .line 1065
     .line 1066
     .line 1067
-    iput v0, v1, Lorg/telegram/messenger/MediaController;->u0:F
+    move-result v2
 
     .line 1068
+    int-to-float v2, v2
+
     .line 1069
-    iput v0, v3, Lw07;->b0:F
+    div-float v2, v2, v32
 
     .line 1070
     .line 1071
-    const/high16 v4, -0x40800000    # -1.0f
+    invoke-virtual {v0, v2}, Ls0f;->u0(F)V
 
     .line 1072
     .line 1073
-    iput v4, v3, Lw07;->c0:F
-
     .line 1074
-    .line 1075
-    :cond_26
-    invoke-virtual {v3}, Lw07;->J3()Z
+    :cond_25
+    :goto_10
+    iget v0, v8, Lh27;->c0:F
 
+    .line 1075
     .line 1076
+    cmpl-float v2, v0, v21
+
     .line 1077
     .line 1078
-    move-result v0
+    if-ltz v2, :cond_26
 
     .line 1079
-    if-eqz v0, :cond_2b
-
     .line 1080
-    .line 1081
-    invoke-virtual {v3}, Lw07;->F0()Lorg/telegram/tgnet/TLRPC$Document;
+    iput v0, v1, Lorg/telegram/messenger/MediaController;->x0:F
 
+    .line 1081
     .line 1082
+    iput v0, v8, Lh27;->b0:F
+
     .line 1083
     .line 1084
-    move-result-object v0
+    const/high16 v3, -0x40800000    # -1.0f
 
     .line 1085
-    if-eqz v0, :cond_2b
-
     .line 1086
-    .line 1087
-    invoke-virtual {v3}, Lw07;->A0()J
+    iput v3, v8, Lh27;->c0:F
 
+    .line 1087
     .line 1088
+    :cond_26
+    invoke-virtual {v8}, Lh27;->V3()Z
+
     .line 1089
     .line 1090
-    move-result-wide v4
-
     .line 1091
-    invoke-static {v4, v5}, Lib3;->B(J)Z
-
-    .line 1092
-    .line 1093
-    .line 1094
     move-result v0
 
-    .line 1095
-    if-nez v0, :cond_2b
+    .line 1092
+    if-eqz v0, :cond_2a
 
+    .line 1093
+    .line 1094
+    invoke-virtual {v8}, Lh27;->I0()Lorg/telegram/tgnet/TLRPC$Document;
+
+    .line 1095
     .line 1096
     .line 1097
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->x0:Lik6;
+    move-result-object v0
 
     .line 1098
+    if-eqz v0, :cond_2a
+
     .line 1099
-    if-eqz v0, :cond_27
-
     .line 1100
-    .line 1101
-    iget v2, v0, Lik6;->a:I
+    invoke-virtual {v8}, Lh27;->D0()J
 
+    .line 1101
     .line 1102
     .line 1103
-    iget v4, v3, Lw07;->K1:I
+    move-result-wide v2
 
     .line 1104
-    .line 1105
-    if-eq v2, v4, :cond_28
+    invoke-static {v2, v3}, Luc3;->B(J)Z
 
+    .line 1105
     .line 1106
     .line 1107
-    invoke-virtual {v0}, Lik6;->a()V
+    move-result v0
 
     .line 1108
+    if-nez v0, :cond_2a
+
     .line 1109
     .line 1110
-    :cond_27
-    new-instance v0, Lik6;
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->A0:Lem6;
 
     .line 1111
     .line 1112
-    iget v2, v3, Lw07;->K1:I
+    if-eqz v0, :cond_27
 
     .line 1113
     .line 1114
-    invoke-direct {v0, v2}, Lik6;-><init>(I)V
+    iget v2, v0, Lem6;->a:I
 
     .line 1115
     .line 1116
+    iget v3, v8, Lh27;->K1:I
+
     .line 1117
-    iput-object v0, v1, Lorg/telegram/messenger/MediaController;->x0:Lik6;
-
     .line 1118
-    .line 1119
-    :cond_28
-    invoke-virtual {v3}, Lw07;->F0()Lorg/telegram/tgnet/TLRPC$Document;
+    if-eq v2, v3, :cond_28
 
+    .line 1119
     .line 1120
+    invoke-virtual {v0}, Lem6;->a()V
+
     .line 1121
     .line 1122
-    move-result-object v0
-
     .line 1123
-    new-instance v2, Lorg/telegram/tgnet/TLRPC$TL_inputDocument;
+    :cond_27
+    new-instance v0, Lem6;
 
     .line 1124
     .line 1125
-    invoke-direct {v2}, Lorg/telegram/tgnet/TLRPC$TL_inputDocument;-><init>()V
+    iget v2, v8, Lh27;->K1:I
 
     .line 1126
     .line 1127
-    .line 1128
-    iget-wide v4, v0, Lorg/telegram/tgnet/TLRPC$Document;->id:J
+    invoke-direct {v0, v2}, Lem6;-><init>(I)V
 
+    .line 1128
     .line 1129
     .line 1130
-    iput-wide v4, v2, Lorg/telegram/tgnet/TLRPC$InputDocument;->id:J
+    iput-object v0, v1, Lorg/telegram/messenger/MediaController;->A0:Lem6;
 
     .line 1131
     .line 1132
-    iget-wide v4, v0, Lorg/telegram/tgnet/TLRPC$Document;->access_hash:J
+    :cond_28
+    invoke-virtual {v8}, Lh27;->I0()Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 1133
     .line 1134
-    iput-wide v4, v2, Lorg/telegram/tgnet/TLRPC$InputDocument;->access_hash:J
-
     .line 1135
+    move-result-object v0
+
     .line 1136
-    iget-object v0, v0, Lorg/telegram/tgnet/TLRPC$Document;->file_reference:[B
+    new-instance v2, Lzrb;
 
     .line 1137
     .line 1138
-    iput-object v0, v2, Lorg/telegram/tgnet/TLRPC$InputDocument;->file_reference:[B
+    const/4 v4, 0x0
 
     .line 1139
-    .line 1140
-    if-nez v0, :cond_29
+    invoke-direct {v2, v4}, Lzrb;-><init>(B)V
 
+    .line 1140
     .line 1141
     .line 1142
-    const/4 v11, 0x0
+    iget-wide v3, v0, Lorg/telegram/tgnet/TLRPC$Document;->id:J
 
     .line 1143
-    new-array v0, v11, [B
-
     .line 1144
+    iput-wide v3, v2, Lyrb;->id:J
+
     .line 1145
-    iput-object v0, v2, Lorg/telegram/tgnet/TLRPC$InputDocument;->file_reference:[B
-
     .line 1146
+    iget-wide v3, v0, Lorg/telegram/tgnet/TLRPC$Document;->access_hash:J
+
     .line 1147
-    :cond_29
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->x0:Lik6;
-
     .line 1148
+    iput-wide v3, v2, Lyrb;->access_hash:J
+
     .line 1149
-    iget-object v4, v0, Lik6;->e:Le66;
-
     .line 1150
-    .line 1151
-    invoke-static {v4}, Lnl;->r(Ljava/lang/Runnable;)V
+    iget-object v0, v0, Lorg/telegram/tgnet/TLRPC$Document;->file_reference:[B
 
+    .line 1151
     .line 1152
+    iput-object v0, v2, Lyrb;->file_reference:[B
+
     .line 1153
     .line 1154
-    iget-wide v4, v2, Lorg/telegram/tgnet/TLRPC$InputDocument;->id:J
+    if-nez v0, :cond_29
 
     .line 1155
     .line 1156
-    cmp-long v4, v4, v19
+    const/4 v4, 0x0
 
     .line 1157
+    new-array v0, v4, [B
+
     .line 1158
-    if-nez v4, :cond_2a
-
     .line 1159
-    .line 1160
-    const/4 v2, 0x0
+    iput-object v0, v2, Lyrb;->file_reference:[B
 
+    .line 1160
     .line 1161
-    :cond_2a
-    iput-object v2, v0, Lik6;->b:Lorg/telegram/tgnet/TLRPC$TL_inputDocument;
+    :cond_29
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->A0:Lem6;
 
     .line 1162
     .line 1163
-    const-wide v4, -0x7fffffffffffffffL    # -4.9E-324
+    invoke-virtual {v0, v2}, Lem6;->f(Lzrb;)V
 
     .line 1164
     .line 1165
     .line 1166
+    goto :goto_11
+
     .line 1167
+    :cond_2a
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->A0:Lem6;
+
     .line 1168
-    iput-wide v4, v0, Lik6;->c:J
-
     .line 1169
+    if-eqz v0, :cond_2b
+
     .line 1170
-    iget-object v0, v0, Lik6;->d:Ljava/util/ArrayList;
-
     .line 1171
-    .line 1172
-    invoke-virtual {v0}, Ljava/util/ArrayList;->clear()V
+    invoke-virtual {v0}, Lem6;->a()V
 
+    .line 1172
     .line 1173
     .line 1174
+    const/4 v6, 0x0
+
     .line 1175
-    goto :goto_10
+    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->A0:Lem6;
 
     .line 1176
-    :cond_2b
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->x0:Lik6;
-
     .line 1177
+    :cond_2b
+    :goto_11
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
+
     .line 1178
+    .line 1179
+    iget-object v0, v0, Ls0f;->d:Lj34;
+
+    .line 1180
+    .line 1181
     if-eqz v0, :cond_2c
 
-    .line 1179
-    .line 1180
-    invoke-virtual {v0}, Lik6;->a()V
-
-    .line 1181
     .line 1182
     .line 1183
-    const/4 v2, 0x0
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->A0:Lem6;
 
     .line 1184
-    iput-object v2, v1, Lorg/telegram/messenger/MediaController;->x0:Lik6;
-
     .line 1185
+    if-eqz v2, :cond_2c
+
     .line 1186
-    :cond_2c
-    :goto_10
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->j0:Lobc;
-
     .line 1187
-    .line 1188
-    iget-object v0, v0, Lobc;->d:Lw14;
+    invoke-virtual {v2, v0}, Lem6;->b(Lj34;)Lv24;
 
+    .line 1188
     .line 1189
     .line 1190
-    if-eqz v0, :cond_2d
+    move-result-object v2
 
     .line 1191
-    .line 1192
-    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->x0:Lik6;
+    invoke-virtual {v0, v2}, Lj34;->y(Lpf8;)V
 
+    .line 1192
     .line 1193
     .line 1194
-    if-eqz v2, :cond_2d
+    :cond_2c
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
 
     .line 1195
     .line 1196
-    new-instance v4, Lhk6;
+    iget-boolean v2, v1, Lorg/telegram/messenger/MediaController;->P:Z
 
     .line 1197
     .line 1198
-    invoke-direct {v4, v2, v0}, Lhk6;-><init>(Lik6;Lw14;)V
+    if-eqz v2, :cond_2d
 
     .line 1199
     .line 1200
+    const/4 v2, 0x0
+
     .line 1201
-    invoke-virtual {v0, v4}, Lw14;->y(Lxd8;)V
+    goto :goto_12
 
     .line 1202
-    .line 1203
-    .line 1204
     :cond_2d
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->j0:Lobc;
+    const/4 v2, 0x3
 
+    .line 1203
+    :goto_12
+    invoke-virtual {v0, v2}, Ls0f;->w0(I)V
+
+    .line 1204
     .line 1205
     .line 1206
-    iget-boolean v2, v1, Lorg/telegram/messenger/MediaController;->M:Z
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
 
     .line 1207
     .line 1208
-    if-eqz v2, :cond_2e
+    invoke-virtual {v0}, Ls0f;->g0()V
 
     .line 1209
     .line 1210
-    const/4 v2, 0x0
-
     .line 1211
-    goto :goto_11
+    invoke-virtual {v8}, Lh27;->c5()Z
 
     .line 1212
-    :cond_2e
-    const/4 v2, 0x3
-
     .line 1213
-    :goto_11
-    invoke-virtual {v0, v2}, Lobc;->w0(I)V
-
     .line 1214
+    move-result v0
+
     .line 1215
+    if-nez v0, :cond_2f
+
     .line 1216
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->j0:Lobc;
-
     .line 1217
-    .line 1218
-    invoke-virtual {v0}, Lobc;->g0()V
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->H1:Landroid/animation/ValueAnimator;
 
+    .line 1218
     .line 1219
+    if-eqz v0, :cond_2e
+
     .line 1220
     .line 1221
-    invoke-virtual {v3}, Lw07;->P4()Z
+    invoke-virtual {v0}, Landroid/animation/Animator;->removeAllListeners()V
 
     .line 1222
     .line 1223
     .line 1224
-    move-result v0
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->H1:Landroid/animation/ValueAnimator;
 
     .line 1225
-    if-nez v0, :cond_30
-
     .line 1226
-    .line 1227
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->R1:Landroid/animation/ValueAnimator;
+    invoke-virtual {v0}, Landroid/animation/ValueAnimator;->cancel()V
 
+    .line 1227
     .line 1228
     .line 1229
-    if-eqz v0, :cond_2f
+    :cond_2e
+    iget v0, v1, Lorg/telegram/messenger/MediaController;->G1:F
 
     .line 1230
     .line 1231
-    invoke-virtual {v0}, Landroid/animation/Animator;->removeAllListeners()V
+    const/4 v2, 0x2
 
     .line 1232
+    new-array v3, v2, [F
+
     .line 1233
     .line 1234
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->R1:Landroid/animation/ValueAnimator;
+    const/16 v23, 0x0
 
     .line 1235
     .line 1236
-    invoke-virtual {v0}, Landroid/animation/ValueAnimator;->cancel()V
+    aput v0, v3, v23
 
     .line 1237
     .line 1238
+    const/16 v24, 0x1
+
     .line 1239
-    :cond_2f
-    iget v0, v1, Lorg/telegram/messenger/MediaController;->Q1:F
-
     .line 1240
-    .line 1241
-    const/4 v2, 0x2
+    aput v22, v3, v24
 
+    .line 1241
     .line 1242
-    new-array v4, v2, [F
+    invoke-static {v3}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
 
     .line 1243
     .line 1244
-    const/16 v27, 0x0
-
     .line 1245
+    move-result-object v0
+
     .line 1246
-    aput v0, v4, v27
+    iput-object v0, v1, Lorg/telegram/messenger/MediaController;->H1:Landroid/animation/ValueAnimator;
 
     .line 1247
     .line 1248
-    const/16 v26, 0x1
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->I1:Llc0;
 
     .line 1249
     .line 1250
-    aput v21, v4, v26
+    invoke-virtual {v0, v2}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
     .line 1251
     .line 1252
-    invoke-static {v4}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
-
     .line 1253
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->H1:Landroid/animation/ValueAnimator;
+
     .line 1254
     .line 1255
-    move-result-object v0
+    const-wide/16 v2, 0x12c
 
     .line 1256
-    iput-object v0, v1, Lorg/telegram/messenger/MediaController;->R1:Landroid/animation/ValueAnimator;
-
     .line 1257
-    .line 1258
-    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->S1:Lpb0;
+    invoke-virtual {v0, v2, v3}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
 
+    .line 1258
     .line 1259
     .line 1260
-    invoke-virtual {v0, v2}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->H1:Landroid/animation/ValueAnimator;
 
     .line 1261
     .line 1262
-    .line 1263
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->R1:Landroid/animation/ValueAnimator;
+    invoke-virtual {v0}, Landroid/animation/ValueAnimator;->start()V
 
+    .line 1263
     .line 1264
     .line 1265
-    const-wide/16 v4, 0x12c
+    goto :goto_13
 
     .line 1266
-    .line 1267
-    invoke-virtual {v0, v4, v5}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+    :cond_2f
+    move/from16 v2, v22
 
+    .line 1267
     .line 1268
+    iput v2, v1, Lorg/telegram/messenger/MediaController;->G1:F
+
     .line 1269
     .line 1270
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->R1:Landroid/animation/ValueAnimator;
+    invoke-virtual {v1}, Lorg/telegram/messenger/MediaController;->l0()V
+    :try_end_9
+    .catch Ljava/lang/Exception; {:try_start_9 .. :try_end_9} :catch_3
 
     .line 1271
     .line 1272
-    invoke-virtual {v0}, Landroid/animation/ValueAnimator;->start()V
-
     .line 1273
+    :goto_13
+    move-object v3, v8
+
     .line 1274
+    goto/16 :goto_1d
+
     .line 1275
-    goto/16 :goto_1a
-
     .line 1276
-    .line 1277
-    :cond_30
-    move/from16 v2, v21
-
-    .line 1278
-    .line 1279
-    iput v2, v1, Lorg/telegram/messenger/MediaController;->Q1:F
-
-    .line 1280
-    .line 1281
-    invoke-virtual {v1}, Lorg/telegram/messenger/MediaController;->p0()V
-    :try_end_7
-    .catch Ljava/lang/Exception; {:try_start_7 .. :try_end_7} :catch_3
-
-    .line 1282
-    .line 1283
-    .line 1284
-    goto/16 :goto_1a
-
-    .line 1285
-    .line 1286
     :catch_3
     move-exception v0
 
+    .line 1277
+    goto :goto_14
+
+    .line 1278
+    :catch_4
+    move-exception v0
+
+    .line 1279
+    move-object/from16 v8, p1
+
+    .line 1280
+    .line 1281
+    goto :goto_14
+
+    .line 1282
+    :catch_5
+    move-exception v0
+
+    .line 1283
+    move-object v8, v3
+
+    .line 1284
+    :goto_14
+    invoke-static {v0}, Lu94;->f(Ljava/lang/Throwable;)V
+
+    .line 1285
+    .line 1286
     .line 1287
-    invoke-static {v0}, Lf84;->f(Ljava/lang/Throwable;)V
+    iget v0, v8, Lh27;->K1:I
 
     .line 1288
     .line 1289
-    .line 1290
-    iget v0, v3, Lw07;->K1:I
+    invoke-static {v0}, Lxm7;->f(I)Lxm7;
 
+    .line 1290
     .line 1291
     .line 1292
-    invoke-static {v0}, Lzk7;->f(I)Lzk7;
-
-    .line 1293
-    .line 1294
-    .line 1295
     move-result-object v0
 
+    .line 1293
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 1294
+    .line 1295
+    if-eqz v2, :cond_30
+
     .line 1296
-    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
     .line 1297
-    .line 1298
-    if-eqz v2, :cond_31
+    invoke-virtual {v2}, Lh27;->j1()I
 
+    .line 1298
     .line 1299
     .line 1300
-    invoke-virtual {v2}, Lw07;->f1()I
-
-    .line 1301
-    .line 1302
-    .line 1303
     move-result v2
 
-    .line 1304
-    goto :goto_12
+    .line 1301
+    goto :goto_15
 
-    .line 1305
-    :cond_31
+    .line 1302
+    :cond_30
     const/4 v2, 0x0
 
-    .line 1306
-    :goto_12
+    .line 1303
+    :goto_15
     invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    .line 1307
-    .line 1308
-    .line 1309
+    .line 1304
+    .line 1305
+    .line 1306
     move-result-object v2
 
+    .line 1307
+    const/4 v12, 0x1
+
+    .line 1308
+    new-array v3, v12, [Ljava/lang/Object;
+
+    .line 1309
     .line 1310
-    const/4 v3, 0x1
+    const/16 v23, 0x0
 
     .line 1311
-    new-array v3, v3, [Ljava/lang/Object;
-
     .line 1312
+    aput-object v2, v3, v23
+
     .line 1313
-    const/16 v27, 0x0
-
     .line 1314
+    move/from16 v2, v34
+
     .line 1315
-    aput-object v2, v3, v27
-
     .line 1316
-    .line 1317
-    move/from16 v2, v37
+    invoke-virtual {v0, v2, v3}, Lxm7;->k(I[Ljava/lang/Object;)V
 
+    .line 1317
     .line 1318
     .line 1319
-    invoke-virtual {v0, v2, v3}, Lzk7;->k(I[Ljava/lang/Object;)V
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
 
     .line 1320
     .line 1321
-    .line 1322
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->j0:Lobc;
-
-    .line 1323
-    .line 1324
-    if-eqz v0, :cond_33
-
-    .line 1325
-    .line 1326
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->x0:Lik6;
-
-    .line 1327
-    .line 1328
     if-eqz v0, :cond_32
 
+    .line 1322
+    .line 1323
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->A0:Lem6;
+
+    .line 1324
+    .line 1325
+    if-eqz v0, :cond_31
+
+    .line 1326
+    .line 1327
+    invoke-virtual {v0}, Lem6;->a()V
+
+    .line 1328
     .line 1329
     .line 1330
-    invoke-virtual {v0}, Lik6;->a()V
+    const/4 v6, 0x0
 
     .line 1331
+    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->A0:Lem6;
+
     .line 1332
     .line 1333
-    const/4 v2, 0x0
+    goto :goto_16
 
     .line 1334
-    iput-object v2, v1, Lorg/telegram/messenger/MediaController;->x0:Lik6;
+    :cond_31
+    const/4 v6, 0x0
 
     .line 1335
-    .line 1336
-    goto :goto_13
+    :goto_16
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
 
+    .line 1336
     .line 1337
-    :cond_32
-    const/4 v2, 0x0
+    invoke-virtual {v0}, Ls0f;->l0()V
 
     .line 1338
-    :goto_13
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->j0:Lobc;
-
     .line 1339
     .line 1340
-    invoke-virtual {v0}, Lobc;->l0()V
+    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
 
     .line 1341
     .line 1342
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
     .line 1343
-    iput-object v2, v1, Lorg/telegram/messenger/MediaController;->j0:Lobc;
-
     .line 1344
-    .line 1345
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    invoke-static {v0}, Lw7e;->N1(Lh27;)V
 
+    .line 1345
     .line 1346
     .line 1347
-    invoke-static {v0}, Lgkb;->N1(Lw07;)V
+    const/4 v2, 0x0
 
     .line 1348
+    iput-boolean v2, v1, Lorg/telegram/messenger/MediaController;->k0:Z
+
     .line 1349
     .line 1350
-    const/4 v11, 0x0
+    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 1351
-    iput-boolean v11, v1, Lorg/telegram/messenger/MediaController;->h0:Z
-
     .line 1352
-    .line 1353
-    iput-object v2, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iput-boolean v2, v1, Lorg/telegram/messenger/MediaController;->E0:Z
 
+    .line 1353
     .line 1354
+    goto :goto_17
+
     .line 1355
-    iput-boolean v11, v1, Lorg/telegram/messenger/MediaController;->B0:Z
+    :cond_32
+    const/4 v2, 0x0
 
     .line 1356
+    :goto_17
+    return v2
+
     .line 1357
-    goto :goto_14
+    :cond_33
+    move-object/from16 v17, v8
 
     .line 1358
-    :cond_33
-    const/4 v11, 0x0
-
     .line 1359
-    :goto_14
-    return v11
+    move-object v8, v3
 
     .line 1360
-    :cond_34
-    move-object/from16 v41, v14
+    move-object v3, v10
 
     .line 1361
+    move-object v10, v12
+
     .line 1362
-    move-object v14, v11
+    move-object/from16 v12, v17
 
     .line 1363
-    iget v11, v3, Lw07;->K1:I
-
     .line 1364
-    .line 1365
-    invoke-static {v11}, Lb84;->H(I)Lb84;
+    move-object/from16 v17, v2
 
+    .line 1365
     .line 1366
+    iget v2, v8, Lh27;->K1:I
+
     .line 1367
     .line 1368
-    move-result-object v11
+    invoke-static {v2}, Lq94;->I(I)Lq94;
 
     .line 1369
-    move-object/from16 v17, v0
-
     .line 1370
     .line 1371
-    invoke-virtual {v3}, Lw07;->F0()Lorg/telegram/tgnet/TLRPC$Document;
+    move-result-object v2
 
     .line 1372
+    move-object/from16 v18, v0
+
     .line 1373
     .line 1374
-    move-result-object v0
+    invoke-virtual {v8}, Lh27;->I0()Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 1375
-    move-object/from16 v18, v2
-
     .line 1376
     .line 1377
-    const/4 v2, 0x1
+    move-result-object v0
 
     .line 1378
-    invoke-virtual {v11, v0, v2}, Lb84;->e0(Lorg/telegram/tgnet/TLRPC$Document;Z)V
+    move-object/from16 v35, v3
 
     .line 1379
     .line 1380
+    const/4 v3, 0x1
+
     .line 1381
-    const/4 v11, 0x0
+    invoke-virtual {v2, v0, v3}, Lq94;->f0(Lorg/telegram/tgnet/TLRPC$Document;Z)V
 
     .line 1382
-    iput-boolean v11, v1, Lorg/telegram/messenger/MediaController;->G0:Z
-
     .line 1383
     .line 1384
-    if-eqz v36, :cond_36
+    const/4 v2, 0x0
 
     .line 1385
+    iput-boolean v2, v1, Lorg/telegram/messenger/MediaController;->J0:Z
+
     .line 1386
-    iget-object v0, v3, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
-
     .line 1387
+    if-eqz v31, :cond_35
+
     .line 1388
-    iget-object v0, v0, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lorg/telegram/tgnet/TLRPC$Peer;
-
     .line 1389
+    iget-object v0, v8, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
+
     .line 1390
-    move-object/from16 v29, v4
-
     .line 1391
-    .line 1392
-    move-object v2, v5
+    iget-object v0, v0, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lu6c;
 
+    .line 1392
     .line 1393
-    iget-wide v4, v0, Lorg/telegram/tgnet/TLRPC$Peer;->channel_id:J
+    iget-wide v2, v0, Lu6c;->channel_id:J
 
     .line 1394
     .line 1395
-    cmp-long v0, v4, v19
+    cmp-long v0, v2, v19
 
     .line 1396
     .line 1397
-    if-nez v0, :cond_35
+    if-nez v0, :cond_34
 
     .line 1398
     .line 1399
-    iget v0, v3, Lw07;->b0:F
+    iget v0, v8, Lh27;->b0:F
 
     .line 1400
     .line 1401
-    const v4, 0x3dcccccd    # 0.1f
+    const v2, 0x3dcccccd    # 0.1f
 
     .line 1402
     .line 1403
     .line 1404
-    cmpg-float v0, v0, v4
+    cmpg-float v0, v0, v2
 
     .line 1405
     .line 1406
-    if-lez v0, :cond_37
+    if-lez v0, :cond_35
 
     .line 1407
     .line 1408
-    :cond_35
-    const/4 v5, 0x0
+    :cond_34
+    const/4 v0, 0x0
 
     .line 1409
-    goto :goto_15
+    goto :goto_18
 
     .line 1410
-    :cond_36
-    move-object/from16 v29, v4
+    :cond_35
+    const/4 v0, 0x1
 
     .line 1411
-    .line 1412
-    move-object v2, v5
+    :goto_18
+    if-eqz v31, :cond_36
 
+    .line 1412
     .line 1413
-    :cond_37
-    const/4 v5, 0x1
+    invoke-virtual {v8}, Lh27;->P0()D
 
     .line 1414
-    :goto_15
-    if-eqz v36, :cond_38
-
     .line 1415
     .line 1416
-    invoke-virtual {v3}, Lw07;->M0()D
+    move-result-wide v2
 
     .line 1417
+    const-wide/high16 v19, 0x403e000000000000L    # 30.0
+
     .line 1418
     .line 1419
-    move-result-wide v19
+    cmpg-double v2, v2, v19
 
     .line 1420
-    const-wide/high16 v36, 0x403e000000000000L    # 30.0
-
     .line 1421
-    .line 1422
-    cmpg-double v0, v19, v36
+    if-gtz v2, :cond_36
 
+    .line 1422
     .line 1423
+    const/4 v3, 0x1
+
     .line 1424
-    if-gtz v0, :cond_38
+    new-array v2, v3, [I
 
     .line 1425
     .line 1426
-    const/4 v4, 0x1
+    const/16 v23, 0x0
 
     .line 1427
-    new-array v0, v4, [I
-
     .line 1428
+    aput v3, v2, v23
+
     .line 1429
-    const/16 v27, 0x0
-
     .line 1430
-    .line 1431
-    aput v4, v0, v27
+    move-object/from16 v40, v4
 
+    .line 1431
     .line 1432
+    move-object v4, v2
+
     .line 1433
-    move-object v4, v0
+    move-object/from16 v2, v40
 
     .line 1434
-    goto :goto_16
-
     .line 1435
-    :cond_38
-    const/4 v4, 0x0
+    goto :goto_19
 
     .line 1436
-    :goto_16
-    if-nez v31, :cond_39
+    :cond_36
+    move-object v2, v4
 
     .line 1437
+    const/4 v4, 0x0
+
     .line 1438
-    invoke-virtual {v1}, Lorg/telegram/messenger/MediaController;->n()V
+    :goto_19
+    if-nez v33, :cond_37
 
     .line 1439
     .line 1440
-    .line 1441
-    :cond_39
-    new-instance v0, Lobc;
+    invoke-virtual {v1}, Lorg/telegram/messenger/MediaController;->m()V
 
+    .line 1441
     .line 1442
     .line 1443
-    invoke-direct {v0}, Lobc;-><init>()V
+    :cond_37
+    new-instance v3, Ls0f;
 
     .line 1444
     .line 1445
-    .line 1446
-    iput-object v0, v1, Lorg/telegram/messenger/MediaController;->F0:Lobc;
+    invoke-direct {v3}, Ls0f;-><init>()V
 
+    .line 1446
     .line 1447
     .line 1448
-    const/4 v11, 0x0
+    iput-object v3, v1, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
 
     .line 1449
-    invoke-virtual {v0, v11}, Lobc;->r0(Z)V
-
     .line 1450
+    move-object/from16 v19, v2
+
     .line 1451
     .line 1452
-    iget v0, v1, Lorg/telegram/messenger/MediaController;->n0:I
+    const/4 v2, 0x0
 
     .line 1453
-    .line 1454
-    const/16 v26, 0x1
+    invoke-virtual {v3, v2}, Ls0f;->r0(Z)V
 
+    .line 1454
     .line 1455
     .line 1456
-    add-int/lit8 v0, v0, 0x1
+    move-object/from16 v26, v6
 
     .line 1457
     .line 1458
-    iput v0, v1, Lorg/telegram/messenger/MediaController;->n0:I
+    invoke-static {v8, v5}, Lsl9;->h(Lh27;Ljava/io/File;)Lsl9;
 
     .line 1459
     .line 1460
-    iget-object v11, v1, Lorg/telegram/messenger/MediaController;->F0:Lobc;
-
     .line 1461
+    move-result-object v6
+
     .line 1462
-    move-object/from16 v19, v2
+    if-eqz v6, :cond_38
 
     .line 1463
     .line 1464
-    move v2, v0
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
 
     .line 1465
-    new-instance v0, Lzj6;
-
     .line 1466
-    .line 1467
-    move-object/from16 v40, v14
+    invoke-static {v6}, Ljava/util/Collections;->singletonList(Ljava/lang/Object;)Ljava/util/List;
 
+    .line 1467
     .line 1468
     .line 1469
-    move-object/from16 v39, v15
+    move-result-object v3
 
     .line 1470
-    .line 1471
-    move-object/from16 v15, v17
+    invoke-virtual {v2, v3}, Ls0f;->A0(Ljava/util/List;)V
 
+    .line 1471
     .line 1472
     .line 1473
-    move-object/from16 v14, v19
+    :cond_38
+    iget v2, v1, Lorg/telegram/messenger/MediaController;->q0:I
 
     .line 1474
     .line 1475
-    move-object/from16 v42, v29
+    const/16 v24, 0x1
 
     .line 1476
     .line 1477
-    move-object/from16 v17, v10
+    add-int/lit8 v2, v2, 0x1
 
     .line 1478
     .line 1479
-    move-object/from16 v10, v18
+    iput v2, v1, Lorg/telegram/messenger/MediaController;->q0:I
 
     .line 1480
     .line 1481
-    invoke-direct/range {v0 .. v5}, Lzj6;-><init>(Lorg/telegram/messenger/MediaController;ILw07;[IZ)V
+    iget-object v3, v1, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
 
     .line 1482
     .line 1483
-    .line 1484
-    iput-object v0, v11, Lobc;->K:Lmbc;
+    move-object/from16 v20, v5
 
+    .line 1484
     .line 1485
+    move v5, v0
+
     .line 1486
-    const/4 v11, 0x0
+    new-instance v0, Lpc0;
 
     .line 1487
-    iput-boolean v11, v1, Lorg/telegram/messenger/MediaController;->Q0:Z
-
     .line 1488
+    move-object/from16 v37, v10
+
     .line 1489
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->I0:Lil9;
-
     .line 1490
+    move-object/from16 v36, v12
+
     .line 1491
-    if-nez v0, :cond_3a
-
     .line 1492
+    move-object/from16 v12, v20
+
     .line 1493
-    iget v0, v3, Lw07;->K1:I
-
     .line 1494
-    .line 1495
-    invoke-static {v0}, Ld97;->s1(I)Ld97;
+    move-object/from16 v39, v26
 
+    .line 1495
     .line 1496
+    move-object/from16 v38, v35
+
     .line 1497
     .line 1498
-    move-result-object v0
+    move-object v10, v3
 
     .line 1499
-    invoke-virtual {v3}, Lw07;->A0()J
+    move-object v3, v8
 
     .line 1500
+    move-object/from16 v8, v18
+
     .line 1501
     .line 1502
-    move-result-wide v4
+    move-object/from16 v18, v14
 
     .line 1503
-    iget-boolean v2, v3, Lw07;->r1:Z
-
     .line 1504
-    .line 1505
-    invoke-virtual {v0, v4, v5, v2}, Ld97;->t2(JZ)Z
+    move-object/from16 v14, v17
 
+    .line 1505
     .line 1506
+    move-object/from16 v17, v7
+
     .line 1507
     .line 1508
-    move-result v0
+    move-object/from16 v7, v19
 
     .line 1509
-    if-eqz v0, :cond_3a
-
     .line 1510
-    .line 1511
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->H0:Landroid/view/TextureView;
+    invoke-direct/range {v0 .. v6}, Lpc0;-><init>(Lorg/telegram/messenger/MediaController;ILh27;[IZLsl9;)V
 
+    .line 1511
     .line 1512
     .line 1513
-    if-eqz v0, :cond_3b
+    iput-object v0, v10, Ls0f;->N:Lq0f;
 
     .line 1514
     .line 1515
-    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->F0:Lobc;
-
-    .line 1516
-    .line 1517
-    invoke-virtual {v2, v0}, Lobc;->z0(Landroid/view/TextureView;)V
-
-    .line 1518
-    .line 1519
-    .line 1520
-    goto :goto_17
-
-    .line 1521
-    :cond_3a
     const/4 v2, 0x0
 
+    .line 1516
+    iput-boolean v2, v1, Lorg/telegram/messenger/MediaController;->T0:Z
+
+    .line 1517
+    .line 1518
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->L0:Llm9;
+
+    .line 1519
+    .line 1520
+    if-nez v0, :cond_39
+
+    .line 1521
     .line 1522
-    invoke-virtual {v1, v2}, Lorg/telegram/messenger/MediaController;->w0(Landroid/graphics/Bitmap;)V
+    iget v0, v3, Lh27;->K1:I
 
     .line 1523
     .line 1524
-    .line 1525
-    :cond_3b
-    :goto_17
-    if-eqz v23, :cond_3d
+    invoke-static {v0}, Lra7;->w1(I)Lra7;
 
+    .line 1525
     .line 1526
     .line 1527
-    iget-boolean v0, v3, Lw07;->z0:Z
+    move-result-object v0
 
     .line 1528
-    .line 1529
-    if-nez v0, :cond_3c
+    invoke-virtual {v3}, Lh27;->D0()J
 
+    .line 1529
     .line 1530
     .line 1531
-    if-eq v14, v15, :cond_3c
+    move-result-wide v4
 
     .line 1532
+    iget-boolean v2, v3, Lh27;->r1:Z
+
     .line 1533
-    new-instance v0, Lmj6;
-
     .line 1534
+    invoke-virtual {v0, v4, v5, v2}, Lra7;->x2(JZ)Z
+
     .line 1535
-    const/4 v11, 0x0
-
     .line 1536
-    invoke-direct {v0, v3, v14, v11}, Lmj6;-><init>(Lw07;Ljava/io/File;B)V
-
     .line 1537
-    .line 1538
-    .line 1539
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    move-result v0
 
+    .line 1538
+    if-eqz v0, :cond_39
+
+    .line 1539
     .line 1540
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->K0:Landroid/view/TextureView;
+
     .line 1541
     .line 1542
-    :cond_3c
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->F0:Lobc;
+    if-eqz v0, :cond_3a
 
     .line 1543
     .line 1544
-    invoke-static {v14}, Landroid/net/Uri;->fromFile(Ljava/io/File;)Landroid/net/Uri;
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
 
     .line 1545
     .line 1546
+    invoke-virtual {v2, v0}, Ls0f;->z0(Landroid/view/TextureView;)V
+
     .line 1547
-    move-result-object v2
-
     .line 1548
-    invoke-virtual {v0, v2, v6}, Lobc;->i0(Landroid/net/Uri;Ljava/lang/String;)V
-
     .line 1549
+    goto :goto_1a
+
     .line 1550
+    :cond_39
+    const/4 v6, 0x0
+
     .line 1551
-    goto/16 :goto_18
+    invoke-virtual {v1, v6}, Lorg/telegram/messenger/MediaController;->r0(Landroid/graphics/Bitmap;)V
 
     .line 1552
     .line 1553
-    :cond_3d
-    :try_start_8
-    iget v0, v3, Lw07;->K1:I
-
     .line 1554
-    .line 1555
-    invoke-static {v0}, Lb84;->H(I)Lb84;
+    :cond_3a
+    :goto_1a
+    if-eqz v16, :cond_3c
 
+    .line 1555
     .line 1556
+    iget-boolean v0, v3, Lh27;->z0:Z
+
     .line 1557
     .line 1558
-    move-result-object v0
+    if-nez v0, :cond_3b
 
     .line 1559
-    invoke-virtual {v0, v3}, Lb84;->G(Ljava/lang/Object;)I
-
     .line 1560
+    if-eq v12, v8, :cond_3b
+
     .line 1561
     .line 1562
-    move-result v0
+    new-instance v0, Lrl6;
 
     .line 1563
-    invoke-virtual {v3}, Lw07;->F0()Lorg/telegram/tgnet/TLRPC$Document;
-
     .line 1564
+    const/4 v2, 0x0
+
     .line 1565
+    invoke-direct {v0, v3, v12, v2}, Lrl6;-><init>(Lh27;Ljava/io/File;B)V
+
     .line 1566
-    move-result-object v2
-
     .line 1567
-    new-instance v4, Ljava/lang/StringBuilder;
-
     .line 1568
-    .line 1569
-    invoke-direct {v4, v10}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
+    .line 1569
     .line 1570
     .line 1571
+    :cond_3b
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
+
     .line 1572
-    iget v5, v3, Lw07;->K1:I
-
     .line 1573
-    .line 1574
-    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-static {v12}, Landroid/net/Uri;->fromFile(Ljava/io/File;)Landroid/net/Uri;
 
+    .line 1574
     .line 1575
     .line 1576
+    move-result-object v2
+
     .line 1577
-    invoke-virtual {v4, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v2, v7}, Ls0f;->i0(Landroid/net/Uri;Ljava/lang/String;)V
 
     .line 1578
     .line 1579
     .line 1580
-    iget-wide v10, v2, Lorg/telegram/tgnet/TLRPC$Document;->id:J
+    goto/16 :goto_1b
 
     .line 1581
     .line 1582
-    invoke-virtual {v4, v10, v11}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    :cond_3c
+    :try_start_a
+    iget v0, v3, Lh27;->K1:I
 
     .line 1583
     .line 1584
-    .line 1585
-    invoke-virtual {v4, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0}, Lq94;->I(I)Lq94;
 
+    .line 1585
     .line 1586
     .line 1587
+    move-result-object v0
+
     .line 1588
-    iget-wide v10, v2, Lorg/telegram/tgnet/TLRPC$Document;->access_hash:J
+    invoke-virtual {v0, v3}, Lq94;->H(Ljava/lang/Object;)I
 
     .line 1589
     .line 1590
-    invoke-virtual {v4, v10, v11}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
     .line 1591
-    .line 1592
-    .line 1593
-    invoke-virtual {v4, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result v0
 
+    .line 1592
+    invoke-virtual {v3}, Lh27;->I0()Lorg/telegram/tgnet/TLRPC$Document;
+
+    .line 1593
     .line 1594
     .line 1595
+    move-result-object v2
+
     .line 1596
-    iget v5, v2, Lorg/telegram/tgnet/TLRPC$Document;->dc_id:I
+    new-instance v4, Ljava/lang/StringBuilder;
 
     .line 1597
     .line 1598
-    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-direct {v4, v14}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 1599
     .line 1600
     .line 1601
-    invoke-virtual {v4, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iget v5, v3, Lh27;->K1:I
 
     .line 1602
     .line 1603
-    .line 1604
-    iget-wide v8, v2, Lorg/telegram/tgnet/TLRPC$Document;->size:J
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
+    .line 1604
     .line 1605
     .line 1606
-    invoke-virtual {v4, v8, v9}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 1607
     .line 1608
     .line 1609
-    invoke-virtual {v4, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iget-wide v5, v2, Lorg/telegram/tgnet/TLRPC$Document;->id:J
 
     .line 1610
     .line 1611
-    .line 1612
-    iget-object v5, v2, Lorg/telegram/tgnet/TLRPC$Document;->mime_type:Ljava/lang/String;
+    invoke-virtual {v4, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
+    .line 1612
     .line 1613
     .line 1614
-    move-object/from16 v7, v17
+    invoke-virtual {v4, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 1615
     .line 1616
-    invoke-static {v5, v7}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
     .line 1617
+    iget-wide v5, v2, Lorg/telegram/tgnet/TLRPC$Document;->access_hash:J
+
     .line 1618
     .line 1619
-    move-result-object v5
+    invoke-virtual {v4, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
     .line 1620
-    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 1621
     .line 1622
-    .line 1623
-    move-object/from16 v14, v40
+    invoke-virtual {v4, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 1623
     .line 1624
     .line 1625
-    invoke-virtual {v4, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iget v5, v2, Lorg/telegram/tgnet/TLRPC$Document;->dc_id:I
 
     .line 1626
     .line 1627
-    .line 1628
-    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
+    .line 1628
     .line 1629
     .line 1630
-    .line 1631
-    move-object/from16 v15, v39
+    invoke-virtual {v4, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 1631
     .line 1632
     .line 1633
-    invoke-virtual {v4, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iget-wide v5, v2, Lorg/telegram/tgnet/TLRPC$Document;->size:J
 
     .line 1634
     .line 1635
-    .line 1636
-    invoke-static {v2}, Lb84;->C(Lorg/telegram/tgnet/TLRPC$Document;)Ljava/lang/String;
+    invoke-virtual {v4, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
+    .line 1636
     .line 1637
     .line 1638
-    .line 1639
-    move-result-object v0
+    move-object/from16 v5, v18
 
+    .line 1639
     .line 1640
-    invoke-static {v0, v7}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 1641
     .line 1642
     .line 1643
-    move-result-object v0
+    iget-object v5, v2, Lorg/telegram/tgnet/TLRPC$Document;->mime_type:Ljava/lang/String;
 
     .line 1644
-    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 1645
+    move-object/from16 v6, v17
+
     .line 1646
     .line 1647
-    move-object/from16 v0, v41
+    invoke-static {v5, v6}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 1648
     .line 1649
-    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 1650
-    .line 1651
-    .line 1652
-    iget-object v0, v2, Lorg/telegram/tgnet/TLRPC$Document;->file_reference:[B
+    move-result-object v5
 
+    .line 1651
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 1652
     .line 1653
     .line 1654
-    if-nez v0, :cond_3e
+    move-object/from16 v10, v37
 
     .line 1655
     .line 1656
-    const/4 v11, 0x0
+    invoke-virtual {v4, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 1657
-    new-array v0, v11, [B
-
     .line 1658
     .line 1659
-    :cond_3e
-    invoke-static {v0}, Lorg/telegram/messenger/Utilities;->f([B)Ljava/lang/String;
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 1660
     .line 1661
     .line 1662
-    move-result-object v0
+    move-object/from16 v12, v36
 
     .line 1663
-    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 1664
+    invoke-virtual {v4, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 1665
     .line 1666
-    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
     .line 1667
+    invoke-static {v2}, Lq94;->D(Lorg/telegram/tgnet/TLRPC$Document;)Ljava/lang/String;
+
     .line 1668
     .line 1669
-    move-result-object v0
-
     .line 1670
-    new-instance v2, Ljava/lang/StringBuilder;
+    move-result-object v0
 
     .line 1671
-    .line 1672
-    move-object/from16 v4, v42
+    invoke-static {v0, v6}, Ljava/net/URLEncoder;->encode(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
+    .line 1672
     .line 1673
     .line 1674
-    invoke-direct {v2, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    move-result-object v0
 
     .line 1675
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 1676
     .line 1677
-    invoke-virtual {v3}, Lw07;->T0()Ljava/lang/String;
-
     .line 1678
+    move-object/from16 v0, v38
+
     .line 1679
     .line 1680
-    move-result-object v4
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 1681
-    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 1682
     .line 1683
-    .line 1684
-    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iget-object v0, v2, Lorg/telegram/tgnet/TLRPC$Document;->file_reference:[B
 
+    .line 1684
     .line 1685
+    if-nez v0, :cond_3d
+
     .line 1686
     .line 1687
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    const/4 v2, 0x0
 
     .line 1688
+    new-array v0, v2, [B
+
     .line 1689
     .line 1690
-    move-result-object v0
+    :cond_3d
+    invoke-static {v0}, Lorg/telegram/messenger/Utilities;->f([B)Ljava/lang/String;
 
     .line 1691
-    invoke-static {v0}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
-
     .line 1692
     .line 1693
-    .line 1694
     move-result-object v0
 
-    .line 1695
-    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->F0:Lobc;
+    .line 1694
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 1695
     .line 1696
     .line 1697
-    invoke-virtual {v2, v0, v6}, Lobc;->i0(Landroid/net/Uri;Ljava/lang/String;)V
-    :try_end_8
-    .catch Ljava/lang/Exception; {:try_start_8 .. :try_end_8} :catch_4
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 1698
     .line 1699
     .line 1700
-    goto :goto_18
+    move-result-object v0
 
     .line 1701
-    :catch_4
-    move-exception v0
+    new-instance v2, Ljava/lang/StringBuilder;
 
     .line 1702
-    invoke-static {v0}, Lf84;->f(Ljava/lang/Throwable;)V
-
     .line 1703
+    move-object/from16 v6, v39
+
     .line 1704
     .line 1705
-    :goto_18
-    invoke-virtual {v3}, Lw07;->h4()Z
+    invoke-direct {v2, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 1706
     .line 1707
     .line 1708
-    move-result v0
+    invoke-virtual {v3}, Lh27;->W0()Ljava/lang/String;
 
     .line 1709
-    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->F0:Lobc;
-
     .line 1710
     .line 1711
-    if-eqz v0, :cond_41
+    move-result-object v4
 
     .line 1712
-    .line 1713
-    iget-boolean v0, v1, Lorg/telegram/messenger/MediaController;->M:Z
+    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 1713
     .line 1714
     .line 1715
-    if-eqz v0, :cond_3f
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 1716
     .line 1717
-    const/4 v0, 0x0
-
     .line 1718
-    goto :goto_19
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 1719
-    :cond_3f
-    const/4 v0, 0x3
-
     .line 1720
-    :goto_19
-    invoke-virtual {v2, v0}, Lobc;->w0(I)V
-
     .line 1721
-    .line 1722
-    .line 1723
-    iget v0, v1, Lorg/telegram/messenger/MediaController;->q0:F
+    move-result-object v0
 
+    .line 1722
+    invoke-static {v0}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
+
+    .line 1723
     .line 1724
     .line 1725
-    const/high16 v21, 0x3f800000    # 1.0f
+    move-result-object v0
 
     .line 1726
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
+
     .line 1727
-    sub-float v0, v0, v21
-
     .line 1728
-    .line 1729
-    invoke-static {v0}, Ljava/lang/Math;->abs(F)F
+    invoke-virtual {v2, v0, v7}, Ls0f;->i0(Landroid/net/Uri;Ljava/lang/String;)V
+    :try_end_a
+    .catch Ljava/lang/Exception; {:try_start_a .. :try_end_a} :catch_6
 
+    .line 1729
     .line 1730
     .line 1731
+    goto :goto_1b
+
     .line 1732
-    move-result v0
+    :catch_6
+    move-exception v0
 
     .line 1733
-    cmpl-float v0, v0, v33
+    invoke-static {v0}, Lu94;->f(Ljava/lang/Throwable;)V
 
     .line 1734
     .line 1735
-    if-lez v0, :cond_40
-
     .line 1736
-    .line 1737
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->F0:Lobc;
+    :goto_1b
+    invoke-virtual {v3}, Lh27;->t4()Z
 
+    .line 1737
     .line 1738
     .line 1739
-    iget v2, v1, Lorg/telegram/messenger/MediaController;->q0:F
+    move-result v0
 
     .line 1740
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
+
     .line 1741
-    mul-float v2, v2, v35
-
     .line 1742
-    .line 1743
-    invoke-static {v2}, Ljava/lang/Math;->round(F)I
+    if-eqz v0, :cond_40
 
+    .line 1743
     .line 1744
+    iget-boolean v0, v1, Lorg/telegram/messenger/MediaController;->P:Z
+
     .line 1745
     .line 1746
-    move-result v2
+    if-eqz v0, :cond_3e
 
     .line 1747
-    int-to-float v2, v2
-
     .line 1748
-    div-float v2, v2, v35
+    const/4 v0, 0x0
 
     .line 1749
+    goto :goto_1c
+
     .line 1750
-    invoke-virtual {v0, v2}, Lobc;->u0(F)V
+    :cond_3e
+    const/4 v0, 0x3
 
     .line 1751
+    :goto_1c
+    invoke-virtual {v2, v0}, Ls0f;->w0(I)V
+
     .line 1752
     .line 1753
-    :cond_40
-    iget v0, v3, Lw07;->c0:F
-
     .line 1754
+    iget v0, v1, Lorg/telegram/messenger/MediaController;->t0:F
+
     .line 1755
-    cmpl-float v2, v0, v16
-
     .line 1756
+    const/high16 v22, 0x3f800000    # 1.0f
+
     .line 1757
-    if-ltz v2, :cond_42
-
     .line 1758
+    sub-float v0, v0, v22
+
     .line 1759
-    iput v0, v1, Lorg/telegram/messenger/MediaController;->u0:F
-
     .line 1760
-    .line 1761
-    iput v0, v3, Lw07;->b0:F
+    invoke-static {v0}, Ljava/lang/Math;->abs(F)F
 
+    .line 1761
     .line 1762
     .line 1763
-    const/high16 v4, -0x40800000    # -1.0f
+    move-result v0
 
     .line 1764
+    cmpl-float v0, v0, v30
+
     .line 1765
-    iput v4, v3, Lw07;->c0:F
-
     .line 1766
-    .line 1767
-    goto :goto_1a
+    if-lez v0, :cond_3f
 
+    .line 1767
     .line 1768
-    :cond_41
-    const/4 v4, 0x3
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
 
     .line 1769
-    invoke-virtual {v2, v4}, Lobc;->w0(I)V
-
     .line 1770
+    iget v2, v1, Lorg/telegram/messenger/MediaController;->t0:F
+
     .line 1771
     .line 1772
-    :cond_42
-    :goto_1a
-    invoke-virtual/range {p0 .. p1}, Lorg/telegram/messenger/MediaController;->e(Lw07;)V
+    mul-float v2, v2, v32
 
     .line 1773
     .line 1774
-    .line 1775
-    invoke-virtual {v1}, Lorg/telegram/messenger/MediaController;->p0()V
+    invoke-static {v2}, Ljava/lang/Math;->round(F)I
 
+    .line 1775
     .line 1776
     .line 1777
+    move-result v2
+
     .line 1778
-    const/4 v11, 0x0
+    int-to-float v2, v2
 
     .line 1779
-    iput-boolean v11, v1, Lorg/telegram/messenger/MediaController;->h0:Z
+    div-float v2, v2, v32
 
     .line 1780
     .line 1781
-    iput-object v3, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    invoke-virtual {v0, v2}, Ls0f;->u0(F)V
 
     .line 1782
     .line 1783
-    const/16 v26, 0x1
-
     .line 1784
-    .line 1785
-    invoke-static/range {v26 .. v26}, Lgba;->k(Z)Z
+    :cond_3f
+    iget v0, v3, Lh27;->c0:F
 
+    .line 1785
     .line 1786
+    cmpl-float v2, v0, v21
+
     .line 1787
     .line 1788
-    move-result v0
+    if-ltz v2, :cond_41
 
     .line 1789
-    if-nez v0, :cond_43
-
     .line 1790
+    iput v0, v1, Lorg/telegram/messenger/MediaController;->x0:F
+
     .line 1791
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->s:Lvr1;
-
     .line 1792
-    .line 1793
-    invoke-virtual {v1, v0}, Lorg/telegram/messenger/MediaController;->A0(Lvr1;)V
+    iput v0, v3, Lh27;->b0:F
 
+    .line 1793
     .line 1794
+    const/high16 v2, -0x40800000    # -1.0f
+
     .line 1795
     .line 1796
-    :cond_43
-    sget-boolean v0, Lorg/telegram/messenger/a;->x:Z
+    iput v2, v3, Lh27;->c0:F
 
     .line 1797
     .line 1798
-    if-nez v0, :cond_44
+    goto :goto_1d
 
     .line 1799
+    :cond_40
+    const/4 v4, 0x3
+
     .line 1800
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->d:Landroid/os/PowerManager$WakeLock;
+    invoke-virtual {v2, v4}, Ls0f;->w0(I)V
 
     .line 1801
     .line 1802
-    if-eqz v0, :cond_44
-
     .line 1803
-    .line 1804
-    invoke-virtual {v0}, Landroid/os/PowerManager$WakeLock;->isHeld()Z
+    :cond_41
+    :goto_1d
+    invoke-virtual/range {p0 .. p1}, Lorg/telegram/messenger/MediaController;->d(Lh27;)V
 
+    .line 1804
     .line 1805
     .line 1806
+    invoke-virtual {v1}, Lorg/telegram/messenger/MediaController;->l0()V
+
     .line 1807
-    move-result v0
-
     .line 1808
-    if-nez v0, :cond_44
-
     .line 1809
+    const/4 v2, 0x0
+
     .line 1810
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iput-boolean v2, v1, Lorg/telegram/messenger/MediaController;->k0:Z
 
     .line 1811
     .line 1812
-    invoke-virtual {v0}, Lw07;->P4()Z
+    iput-object v3, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 1813
     .line 1814
-    .line 1815
-    move-result v0
+    const/16 v24, 0x1
 
+    .line 1815
     .line 1816
-    if-nez v0, :cond_44
+    invoke-static/range {v24 .. v24}, Lgca;->k(Z)Z
 
     .line 1817
     .line 1818
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
     .line 1819
+    move-result v0
+
     .line 1820
-    invoke-virtual {v0}, Lw07;->h4()Z
+    if-nez v0, :cond_42
 
     .line 1821
     .line 1822
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->s:Lpr1;
+
     .line 1823
-    :cond_44
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
     .line 1824
-    .line 1825
-    invoke-virtual {v1, v0}, Lorg/telegram/messenger/MediaController;->z0(Lw07;)V
+    invoke-virtual {v1, v0}, Lorg/telegram/messenger/MediaController;->v0(Lpr1;)V
 
+    .line 1825
     .line 1826
     .line 1827
+    :cond_42
+    sget-boolean v0, Lorg/telegram/messenger/a;->x:Z
+
     .line 1828
-    iget v0, v3, Lw07;->K1:I
-
     .line 1829
-    .line 1830
-    invoke-static {v0}, Lzk7;->f(I)Lzk7;
+    if-nez v0, :cond_43
 
+    .line 1830
     .line 1831
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->d:Landroid/os/PowerManager$WakeLock;
+
     .line 1832
     .line 1833
-    move-result-object v0
+    if-eqz v0, :cond_43
 
     .line 1834
-    sget v2, Lzk7;->i2:I
-
     .line 1835
+    invoke-virtual {v0}, Landroid/os/PowerManager$WakeLock;->isHeld()Z
+
     .line 1836
-    const/4 v4, 0x2
-
     .line 1837
-    new-array v5, v4, [Ljava/lang/Object;
-
     .line 1838
+    move-result v0
+
     .line 1839
-    const/16 v27, 0x0
+    if-nez v0, :cond_43
 
     .line 1840
     .line 1841
-    aput-object v3, v5, v27
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 1842
     .line 1843
-    const/16 v26, 0x1
+    invoke-virtual {v0}, Lh27;->c5()Z
 
     .line 1844
     .line 1845
-    aput-object v30, v5, v26
-
     .line 1846
+    move-result v0
+
     .line 1847
-    invoke-virtual {v0, v2, v5}, Lzk7;->k(I[Ljava/lang/Object;)V
+    if-nez v0, :cond_43
 
     .line 1848
     .line 1849
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
     .line 1850
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->F0:Lobc;
-
     .line 1851
-    .line 1852
-    const-wide/16 v4, 0x3e8
+    invoke-virtual {v0}, Lh27;->t4()Z
 
+    .line 1852
     .line 1853
     .line 1854
-    if-eqz v0, :cond_48
+    :cond_43
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 1855
     .line 1856
-    :try_start_9
-    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    invoke-virtual {v1, v0}, Lorg/telegram/messenger/MediaController;->u0(Lh27;)V
 
     .line 1857
     .line 1858
-    iget v2, v2, Lw07;->b0:F
-
     .line 1859
+    iget v0, v3, Lh27;->K1:I
+
     .line 1860
-    cmpl-float v2, v2, v16
-
     .line 1861
-    .line 1862
-    if-eqz v2, :cond_47
+    invoke-static {v0}, Lxm7;->f(I)Lxm7;
 
+    .line 1862
     .line 1863
     .line 1864
-    invoke-virtual {v0}, Lobc;->U()J
+    move-result-object v0
 
     .line 1865
+    sget v2, Lxm7;->i2:I
+
     .line 1866
     .line 1867
-    move-result-wide v6
+    const/4 v4, 0x2
 
     .line 1868
-    const-wide v24, -0x7fffffffffffffffL    # -4.9E-324
+    new-array v5, v4, [Ljava/lang/Object;
 
     .line 1869
     .line 1870
+    const/16 v23, 0x0
+
     .line 1871
     .line 1872
+    aput-object v3, v5, v23
+
     .line 1873
-    cmp-long v0, v6, v24
-
     .line 1874
+    const/16 v24, 0x1
+
     .line 1875
-    if-nez v0, :cond_45
-
     .line 1876
+    aput-object v27, v5, v24
+
     .line 1877
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
     .line 1878
-    .line 1879
-    invoke-virtual {v0}, Lw07;->M0()D
+    invoke-virtual {v0, v2, v5}, Lxm7;->k(I[Ljava/lang/Object;)V
 
+    .line 1879
     .line 1880
     .line 1881
-    .line 1882
-    move-result-wide v6
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
 
+    .line 1882
     .line 1883
-    double-to-long v6, v6
+    const-wide/16 v4, 0x3e8
 
     .line 1884
-    mul-long/2addr v6, v4
-
     .line 1885
-    :cond_45
-    long-to-float v0, v6
+    const-wide v6, -0x7fffffffffffffffL    # -4.9E-324
 
     .line 1886
-    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
     .line 1887
     .line 1888
-    iget v4, v2, Lw07;->b0:F
-
     .line 1889
     .line 1890
-    mul-float/2addr v0, v4
+    if-eqz v0, :cond_47
 
     .line 1891
-    float-to-int v0, v0
-
     .line 1892
-    iget v4, v2, Lw07;->d0:I
+    :try_start_b
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 1893
     .line 1894
-    if-eqz v4, :cond_46
+    iget v2, v2, Lh27;->b0:F
 
     .line 1895
     .line 1896
-    const/4 v11, 0x0
+    cmpl-float v2, v2, v21
 
     .line 1897
-    iput v11, v2, Lw07;->d0:I
-
     .line 1898
-    .line 1899
-    move v0, v4
+    if-eqz v2, :cond_46
 
+    .line 1899
     .line 1900
-    :cond_46
-    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->F0:Lobc;
+    invoke-virtual {v0}, Ls0f;->U()J
 
     .line 1901
     .line 1902
-    int-to-long v4, v0
-
     .line 1903
-    invoke-virtual {v2, v4, v5}, Lobc;->o0(J)V
-    :try_end_9
-    .catch Ljava/lang/Exception; {:try_start_9 .. :try_end_9} :catch_5
+    move-result-wide v8
 
     .line 1904
+    cmp-long v0, v8, v6
+
     .line 1905
     .line 1906
-    goto :goto_1b
+    if-nez v0, :cond_44
 
     .line 1907
-    :catch_5
-    move-exception v0
-
     .line 1908
-    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 1909
     .line 1910
-    move/from16 v4, v16
+    invoke-virtual {v0}, Lh27;->P0()D
 
     .line 1911
     .line 1912
-    iput v4, v2, Lw07;->b0:F
-
     .line 1913
+    move-result-wide v6
+
     .line 1914
-    const/4 v11, 0x0
+    double-to-long v6, v6
 
     .line 1915
-    iput v11, v2, Lw07;->i0:I
+    mul-long v8, v6, v4
 
     .line 1916
     .line 1917
-    iget v2, v3, Lw07;->K1:I
+    :cond_44
+    long-to-float v0, v8
 
     .line 1918
-    .line 1919
-    invoke-static {v2}, Lzk7;->f(I)Lzk7;
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
+    .line 1919
     .line 1920
+    iget v4, v2, Lh27;->b0:F
+
     .line 1921
     .line 1922
-    move-result-object v2
+    mul-float/2addr v0, v4
 
     .line 1923
-    iget-object v3, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    float-to-int v0, v0
 
     .line 1924
-    .line 1925
-    invoke-virtual {v3}, Lw07;->f1()I
+    iget v4, v2, Lh27;->d0:I
 
+    .line 1925
     .line 1926
+    if-eqz v4, :cond_45
+
     .line 1927
     .line 1928
-    move-result v3
+    const/4 v5, 0x0
 
     .line 1929
-    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    iput v5, v2, Lh27;->d0:I
 
     .line 1930
     .line 1931
+    move v0, v4
+
     .line 1932
-    move-result-object v3
+    :cond_45
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
 
     .line 1933
-    const/4 v4, 0x2
-
     .line 1934
-    new-array v4, v4, [Ljava/lang/Object;
+    int-to-long v4, v0
 
     .line 1935
-    .line 1936
-    aput-object v3, v4, v11
+    invoke-virtual {v2, v4, v5}, Ls0f;->o0(J)V
+    :try_end_b
+    .catch Ljava/lang/Exception; {:try_start_b .. :try_end_b} :catch_7
 
+    .line 1936
     .line 1937
     .line 1938
-    const/16 v26, 0x1
+    goto :goto_1e
 
     .line 1939
+    :catch_7
+    move-exception v0
+
     .line 1940
-    aput-object v28, v4, v26
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 1941
     .line 1942
-    move/from16 v6, v34
+    move/from16 v4, v21
 
     .line 1943
     .line 1944
-    invoke-virtual {v2, v6, v4}, Lzk7;->k(I[Ljava/lang/Object;)V
+    iput v4, v2, Lh27;->b0:F
 
     .line 1945
     .line 1946
+    const/4 v4, 0x0
+
     .line 1947
-    invoke-static {v0}, Lf84;->f(Ljava/lang/Throwable;)V
+    iput v4, v2, Lh27;->i0:I
 
     .line 1948
     .line 1949
+    iget v2, v3, Lh27;->K1:I
+
     .line 1950
-    :cond_47
-    :goto_1b
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->F0:Lobc;
-
     .line 1951
-    .line 1952
-    invoke-virtual {v0}, Lobc;->g0()V
+    invoke-static {v2}, Lxm7;->f(I)Lxm7;
 
+    .line 1952
     .line 1953
     .line 1954
+    move-result-object v2
+
     .line 1955
-    goto :goto_1c
+    iget-object v3, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 1956
-    :cond_48
-    move/from16 v6, v34
-
     .line 1957
-    .line 1958
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->j0:Lobc;
+    invoke-virtual {v3}, Lh27;->j1()I
 
+    .line 1958
     .line 1959
     .line 1960
-    if-eqz v0, :cond_4a
+    move-result v3
 
     .line 1961
-    .line 1962
-    :try_start_a
-    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
+    .line 1962
     .line 1963
     .line 1964
-    iget v2, v2, Lw07;->b0:F
+    move-result-object v3
 
     .line 1965
+    const/4 v5, 0x2
+
     .line 1966
-    const/16 v16, 0x0
+    new-array v5, v5, [Ljava/lang/Object;
 
     .line 1967
     .line 1968
-    cmpl-float v2, v2, v16
+    aput-object v3, v5, v4
 
     .line 1969
     .line 1970
-    if-eqz v2, :cond_4a
+    const/16 v24, 0x1
 
     .line 1971
     .line 1972
-    invoke-virtual {v0}, Lobc;->U()J
+    aput-object v25, v5, v24
 
     .line 1973
     .line 1974
-    .line 1975
-    move-result-wide v7
+    move/from16 v8, v29
 
+    .line 1975
     .line 1976
-    const-wide v24, -0x7fffffffffffffffL    # -4.9E-324
+    invoke-virtual {v2, v8, v5}, Lxm7;->k(I[Ljava/lang/Object;)V
 
     .line 1977
     .line 1978
     .line 1979
+    invoke-static {v0}, Lu94;->f(Ljava/lang/Throwable;)V
+
     .line 1980
     .line 1981
-    cmp-long v0, v7, v24
-
     .line 1982
+    :cond_46
+    :goto_1e
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
+
     .line 1983
-    if-nez v0, :cond_49
-
     .line 1984
-    .line 1985
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    invoke-virtual {v0}, Ls0f;->g0()V
 
+    .line 1985
     .line 1986
     .line 1987
-    invoke-virtual {v0}, Lw07;->M0()D
+    goto :goto_1f
 
     .line 1988
+    :cond_47
+    move/from16 v8, v29
+
     .line 1989
     .line 1990
-    move-result-wide v7
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
 
     .line 1991
-    double-to-long v7, v7
-
     .line 1992
-    mul-long/2addr v7, v4
+    if-eqz v0, :cond_49
 
     .line 1993
-    :cond_49
-    long-to-float v0, v7
-
     .line 1994
-    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    :try_start_c
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 1995
     .line 1996
-    iget v2, v2, Lw07;->b0:F
+    iget v2, v2, Lh27;->b0:F
 
     .line 1997
     .line 1998
-    mul-float/2addr v0, v2
+    const/16 v21, 0x0
 
     .line 1999
-    float-to-int v0, v0
-
     .line 2000
-    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->j0:Lobc;
+    cmpl-float v2, v2, v21
 
     .line 2001
     .line 2002
-    int-to-long v4, v0
+    if-eqz v2, :cond_49
 
     .line 2003
-    invoke-virtual {v2, v4, v5}, Lobc;->o0(J)V
-
     .line 2004
+    invoke-virtual {v0}, Ls0f;->U()J
+
     .line 2005
     .line 2006
-    iget-boolean v0, v1, Lorg/telegram/messenger/MediaController;->U1:Z
-
     .line 2007
+    move-result-wide v9
+
     .line 2008
-    if-nez v0, :cond_4a
+    cmp-long v0, v9, v6
 
     .line 2009
     .line 2010
-    invoke-static {v4, v5}, Lro;->x(J)V
-    :try_end_a
-    .catch Ljava/lang/Exception; {:try_start_a .. :try_end_a} :catch_6
+    if-nez v0, :cond_48
 
     .line 2011
     .line 2012
-    .line 2013
-    goto :goto_1c
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
+    .line 2013
     .line 2014
-    :catch_6
-    move-exception v0
+    invoke-virtual {v0}, Lh27;->P0()D
 
     .line 2015
-    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
     .line 2016
     .line 2017
-    invoke-virtual {v2}, Lw07;->H5()V
+    move-result-wide v6
 
     .line 2018
-    .line 2019
-    .line 2020
-    iget v2, v3, Lw07;->K1:I
+    double-to-long v6, v6
 
+    .line 2019
+    mul-long v9, v6, v4
+
+    .line 2020
     .line 2021
+    :cond_48
+    long-to-float v0, v9
+
     .line 2022
-    invoke-static {v2}, Lzk7;->f(I)Lzk7;
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 2023
     .line 2024
-    .line 2025
-    move-result-object v2
+    iget v2, v2, Lh27;->b0:F
 
+    .line 2025
     .line 2026
-    iget-object v3, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    mul-float/2addr v0, v2
 
     .line 2027
+    float-to-int v0, v0
+
     .line 2028
-    invoke-virtual {v3}, Lw07;->f1()I
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
 
     .line 2029
     .line 2030
+    int-to-long v4, v0
+
     .line 2031
-    move-result v3
+    invoke-virtual {v2, v4, v5}, Ls0f;->o0(J)V
 
     .line 2032
-    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
     .line 2033
     .line 2034
-    .line 2035
-    move-result-object v3
+    iget-boolean v0, v1, Lorg/telegram/messenger/MediaController;->K1:Z
 
+    .line 2035
     .line 2036
-    const/4 v4, 0x2
+    if-nez v0, :cond_49
 
     .line 2037
-    new-array v4, v4, [Ljava/lang/Object;
-
     .line 2038
-    .line 2039
-    const/16 v27, 0x0
+    invoke-static {v4, v5}, Llp;->x(J)V
+    :try_end_c
+    .catch Ljava/lang/Exception; {:try_start_c .. :try_end_c} :catch_8
 
+    .line 2039
     .line 2040
     .line 2041
-    aput-object v3, v4, v27
+    goto :goto_1f
 
     .line 2042
+    :catch_8
+    move-exception v0
+
     .line 2043
-    const/16 v26, 0x1
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 2044
     .line 2045
-    aput-object v28, v4, v26
+    invoke-virtual {v2}, Lh27;->U5()V
 
     .line 2046
     .line 2047
-    invoke-virtual {v2, v6, v4}, Lzk7;->k(I[Ljava/lang/Object;)V
-
     .line 2048
+    iget v2, v3, Lh27;->K1:I
+
     .line 2049
     .line 2050
-    invoke-static {v0}, Lf84;->f(Ljava/lang/Throwable;)V
+    invoke-static {v2}, Lxm7;->f(I)Lxm7;
 
     .line 2051
     .line 2052
     .line 2053
-    :cond_4a
-    :goto_1c
-    invoke-virtual {v1}, Lorg/telegram/messenger/MediaController;->c()Z
+    move-result-object v2
 
     .line 2054
+    iget-object v3, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
     .line 2055
     .line 2056
-    move-result v0
+    invoke-virtual {v3}, Lh27;->j1()I
 
     .line 2057
-    if-eqz v0, :cond_4b
-
     .line 2058
     .line 2059
-    new-instance v0, Landroid/content/Intent;
+    move-result v3
 
     .line 2060
-    .line 2061
-    sget-object v2, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
+    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
+    .line 2061
     .line 2062
     .line 2063
-    move-object/from16 v3, v32
+    move-result-object v3
 
     .line 2064
+    const/4 v4, 0x2
+
     .line 2065
-    invoke-direct {v0, v2, v3}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+    new-array v4, v4, [Ljava/lang/Object;
 
     .line 2066
     .line 2067
+    const/16 v23, 0x0
+
     .line 2068
-    :try_start_b
-    sget-object v2, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
-
     .line 2069
-    .line 2070
-    invoke-virtual {v2, v0}, Landroid/content/Context;->startService(Landroid/content/Intent;)Landroid/content/ComponentName;
-    :try_end_b
-    .catchall {:try_start_b .. :try_end_b} :catchall_1
+    aput-object v3, v4, v23
 
+    .line 2070
     .line 2071
+    const/16 v24, 0x1
+
     .line 2072
     .line 2073
-    goto :goto_1d
+    aput-object v25, v4, v24
 
     .line 2074
-    :catchall_1
-    move-exception v0
-
     .line 2075
-    invoke-static {v0}, Lf84;->f(Ljava/lang/Throwable;)V
+    invoke-virtual {v2, v8, v4}, Lxm7;->k(I[Ljava/lang/Object;)V
 
     .line 2076
     .line 2077
     .line 2078
-    :goto_1d
-    const/16 v26, 0x1
+    invoke-static {v0}, Lu94;->f(Ljava/lang/Throwable;)V
 
     .line 2079
     .line 2080
-    goto :goto_1e
-
     .line 2081
-    :cond_4b
-    move-object/from16 v3, v32
+    :cond_49
+    :goto_1f
+    invoke-virtual {v1}, Lorg/telegram/messenger/MediaController;->b()Z
 
     .line 2082
     .line 2083
-    new-instance v0, Landroid/content/Intent;
-
     .line 2084
+    move-result v0
+
     .line 2085
-    sget-object v2, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
+    if-eqz v0, :cond_4a
 
     .line 2086
     .line 2087
-    invoke-direct {v0, v2, v3}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+    new-instance v0, Landroid/content/Intent;
 
     .line 2088
     .line 2089
-    .line 2090
     sget-object v2, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
 
+    .line 2090
     .line 2091
-    .line 2092
-    invoke-virtual {v2, v0}, Landroid/content/Context;->stopService(Landroid/content/Intent;)Z
+    move-object/from16 v3, v28
 
+    .line 2092
     .line 2093
+    invoke-direct {v0, v2, v3}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+
     .line 2094
     .line 2095
-    goto :goto_1d
-
     .line 2096
-    :goto_1e
-    :try_start_c
-    invoke-static/range {v26 .. v26}, Lro;->b(I)V
+    :try_start_d
+    sget-object v2, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
 
     .line 2097
     .line 2098
-    .line 2099
-    iget-boolean v0, v1, Lorg/telegram/messenger/MediaController;->U1:Z
+    invoke-virtual {v2, v0}, Landroid/content/Context;->startService(Landroid/content/Intent;)Landroid/content/ComponentName;
+    :try_end_d
+    .catchall {:try_start_d .. :try_end_d} :catchall_1
 
+    .line 2099
     .line 2100
     .line 2101
-    if-nez v0, :cond_4d
+    goto :goto_20
 
     .line 2102
+    :catchall_1
+    move-exception v0
+
     .line 2103
-    invoke-static {}, Lve2;->H()Lve2;
+    invoke-static {v0}, Lu94;->f(Ljava/lang/Throwable;)V
 
     .line 2104
     .line 2105
     .line 2106
-    move-result-object v0
+    :goto_20
+    const/16 v24, 0x1
 
     .line 2107
-    invoke-virtual {v0}, Lve2;->J()Z
-
     .line 2108
-    .line 2109
-    .line 2110
-    move-result v0
+    goto :goto_21
 
+    .line 2109
+    :cond_4a
+    move-object/from16 v3, v28
+
+    .line 2110
     .line 2111
-    if-eqz v0, :cond_4c
+    new-instance v0, Landroid/content/Intent;
 
     .line 2112
     .line 2113
-    invoke-static {}, Lve2;->H()Lve2;
+    sget-object v2, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
 
     .line 2114
     .line 2115
+    invoke-direct {v0, v2, v3}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+
     .line 2116
-    move-result-object v0
-
     .line 2117
-    invoke-virtual {v1}, Lorg/telegram/messenger/MediaController;->x()Laf2;
-
     .line 2118
+    sget-object v2, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
+
     .line 2119
     .line 2120
-    move-result-object v1
+    invoke-virtual {v2, v0}, Landroid/content/Context;->stopService(Landroid/content/Intent;)Z
 
     .line 2121
-    invoke-virtual {v0, v1}, Lve2;->Q(Laf2;)V
-
     .line 2122
     .line 2123
+    goto :goto_20
+
     .line 2124
-    :cond_4c
-    const/16 v26, 0x1
+    :goto_21
+    :try_start_e
+    invoke-static/range {v24 .. v24}, Llp;->b(I)V
 
     .line 2125
     .line 2126
-    invoke-static/range {v26 .. v26}, Lro;->z(Z)V
-    :try_end_c
-    .catch Ljava/lang/Exception; {:try_start_c .. :try_end_c} :catch_7
-
     .line 2127
+    iget-boolean v0, v1, Lorg/telegram/messenger/MediaController;->K1:Z
+
     .line 2128
     .line 2129
-    :cond_4d
-    :goto_1f
-    const/16 v26, 0x1
+    if-nez v0, :cond_4c
 
     .line 2130
     .line 2131
-    goto :goto_20
+    invoke-static {}, Lye2;->O()Lye2;
 
     .line 2132
-    :catch_7
+    .line 2133
+    .line 2134
+    move-result-object v0
+
+    .line 2135
+    invoke-virtual {v0}, Lye2;->P()Z
+
+    .line 2136
+    .line 2137
+    .line 2138
+    move-result v0
+
+    .line 2139
+    if-eqz v0, :cond_4b
+
+    .line 2140
+    .line 2141
+    invoke-static {}, Lye2;->O()Lye2;
+
+    .line 2142
+    .line 2143
+    .line 2144
+    move-result-object v0
+
+    .line 2145
+    invoke-virtual {v1}, Lorg/telegram/messenger/MediaController;->v()Ldf2;
+
+    .line 2146
+    .line 2147
+    .line 2148
+    move-result-object v1
+
+    .line 2149
+    invoke-virtual {v0, v1}, Lye2;->b0(Ldf2;)V
+
+    .line 2150
+    .line 2151
+    .line 2152
+    :cond_4b
+    const/16 v24, 0x1
+
+    .line 2153
+    .line 2154
+    invoke-static/range {v24 .. v24}, Llp;->z(Z)V
+    :try_end_e
+    .catch Ljava/lang/Exception; {:try_start_e .. :try_end_e} :catch_9
+
+    .line 2155
+    .line 2156
+    .line 2157
+    :cond_4c
+    :goto_22
+    const/16 v24, 0x1
+
+    .line 2158
+    .line 2159
+    goto :goto_23
+
+    .line 2160
+    :catch_9
     move-exception v0
 
-    .line 2133
-    invoke-static {v0}, Lf84;->f(Ljava/lang/Throwable;)V
+    .line 2161
+    invoke-static {v0}, Lu94;->f(Ljava/lang/Throwable;)V
 
-    .line 2134
-    .line 2135
-    .line 2136
-    goto :goto_1f
+    .line 2162
+    .line 2163
+    .line 2164
+    goto :goto_22
 
-    .line 2137
-    :goto_20
-    return v26
+    .line 2165
+    :goto_23
+    return v24
 .end method
 
-.method public final W(I)V
+.method public final R(I)V
     .locals 3
 
     .line 1
-    iget v0, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iget v0, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 2
     .line 3
@@ -16581,7 +13759,7 @@
 
     .line 4
     .line 5
-    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->S0:Ljava/util/ArrayList;
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->V0:Ljava/util/ArrayList;
 
     .line 6
     .line 7
@@ -16597,14 +13775,14 @@
 
     .line 12
     .line 13
-    iput p1, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iput p1, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 14
     .line 15
     const/4 v0, 0x1
 
     .line 16
-    iput-boolean v0, p0, Lorg/telegram/messenger/MediaController;->C0:Z
+    iput-boolean v0, p0, Lorg/telegram/messenger/MediaController;->F0:Z
 
     .line 17
     .line 18
@@ -16616,11 +13794,11 @@
     move-result-object p1
 
     .line 22
-    check-cast p1, Lw07;
+    check-cast p1, Lh27;
 
     .line 23
     .line 24
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 25
     .line 26
@@ -16628,7 +13806,7 @@
 
     .line 27
     .line 28
-    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->K(Lw07;)Z
+    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->K(Lh27;)Z
 
     .line 29
     .line 30
@@ -16640,17 +13818,17 @@
 
     .line 33
     .line 34
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 35
     .line 36
-    invoke-virtual {v0}, Lw07;->H5()V
+    invoke-virtual {v0}, Lh27;->U5()V
 
     .line 37
     .line 38
     .line 39
     :cond_0
-    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->V(Lw07;)Z
+    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->Q(Lh27;)Z
 
     .line 40
     .line 41
@@ -16659,11 +13837,11 @@
     return-void
 .end method
 
-.method public final X(Z)V
+.method public final S(Z)V
     .locals 6
 
     .line 1
-    sget-boolean v0, Lgba;->I0:Z
+    sget-boolean v0, Lgca;->J0:Z
 
     .line 2
     .line 3
@@ -16671,7 +13849,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->U0:Ljava/util/ArrayList;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->X0:Ljava/util/ArrayList;
 
     .line 6
     .line 7
@@ -16679,7 +13857,7 @@
 
     .line 8
     :cond_0
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->S0:Ljava/util/ArrayList;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->V0:Ljava/util/ArrayList;
 
     .line 9
     .line 10
@@ -16700,7 +13878,7 @@
 
     .line 15
     .line 16
-    sget v5, Lgba;->N0:I
+    sget v5, Lgca;->O0:I
 
     .line 17
     .line 18
@@ -16725,7 +13903,7 @@
     .line 27
     .line 28
     :cond_1
-    iget-boolean v5, p0, Lorg/telegram/messenger/MediaController;->W0:Z
+    iget-boolean v5, p0, Lorg/telegram/messenger/MediaController;->Z0:Z
 
     .line 29
     .line 30
@@ -16733,12 +13911,12 @@
 
     .line 31
     .line 32
-    invoke-virtual {p0, v3, v3, v3, v3}, Lorg/telegram/messenger/MediaController;->m(ZZZZ)V
+    invoke-virtual {p0, v3, v3, v3, v3}, Lorg/telegram/messenger/MediaController;->l(ZZZZ)V
 
     .line 33
     .line 34
     .line 35
-    iget p1, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iget p1, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 36
     .line 37
@@ -16758,7 +13936,7 @@
 
     .line 44
     .line 45
-    iget p1, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iget p1, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 46
     .line 47
@@ -16770,19 +13948,19 @@
     move-result-object p1
 
     .line 51
-    check-cast p1, Lw07;
+    check-cast p1, Lh27;
 
     .line 52
     .line 53
-    iput v2, p1, Lw07;->b0:F
+    iput v2, p1, Lh27;->b0:F
 
     .line 54
     .line 55
-    iput v3, p1, Lw07;->i0:I
+    iput v3, p1, Lh27;->i0:I
 
     .line 56
     .line 57
-    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->V(Lw07;)Z
+    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->Q(Lh27;)Z
 
     .line 58
     .line 59
@@ -16791,7 +13969,7 @@
 
     .line 61
     :cond_2
-    iget-object v5, p0, Lorg/telegram/messenger/MediaController;->R0:Ly87;
+    iget-object v5, p0, Lorg/telegram/messenger/MediaController;->U0:Lma7;
 
     .line 62
     .line 63
@@ -16799,7 +13977,7 @@
 
     .line 64
     .line 65
-    sget-boolean v5, Lgba;->J0:Z
+    sget-boolean v5, Lgca;->K0:Z
 
     .line 66
     .line 67
@@ -16821,7 +13999,7 @@
 
     .line 73
     :cond_4
-    sget-boolean v5, Lgba;->J0:Z
+    sget-boolean v5, Lgca;->K0:Z
 
     .line 74
     .line 75
@@ -16841,7 +14019,7 @@
 
     .line 80
     :goto_2
-    invoke-virtual {p0, v5, v0}, Lorg/telegram/messenger/MediaController;->I0(ILjava/util/ArrayList;)Z
+    invoke-virtual {p0, v5, v0}, Lorg/telegram/messenger/MediaController;->C0(ILjava/util/ArrayList;)Z
 
     .line 81
     .line 82
@@ -16857,7 +14035,7 @@
 
     .line 87
     .line 88
-    sget p1, Lgba;->N0:I
+    sget p1, Lgca;->O0:I
 
     .line 89
     .line 90
@@ -16865,7 +14043,7 @@
 
     .line 91
     .line 92
-    iget-boolean p1, p0, Lorg/telegram/messenger/MediaController;->W0:Z
+    iget-boolean p1, p0, Lorg/telegram/messenger/MediaController;->Z0:Z
 
     .line 93
     .line 94
@@ -16873,7 +14051,7 @@
 
     .line 95
     .line 96
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->j0:Lobc;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
 
     .line 97
     .line 98
@@ -16884,7 +14062,7 @@
 
     .line 100
     .line 101
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->F0:Lobc;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
 
     .line 102
     .line 103
@@ -16897,37 +14075,37 @@
     .line 106
     .line 107
     .line 108
-    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->M0:Lwx;
+    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->P0:Lny;
 
     .line 109
     .line 110
-    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->O0:Landroid/widget/FrameLayout;
+    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->R0:Landroid/widget/FrameLayout;
 
     .line 111
     .line 112
-    iput-boolean v3, p0, Lorg/telegram/messenger/MediaController;->Q0:Z
+    iput-boolean v3, p0, Lorg/telegram/messenger/MediaController;->T0:Z
 
     .line 113
     .line 114
-    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->H0:Landroid/view/TextureView;
+    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->K0:Landroid/view/TextureView;
 
     .line 115
     .line 116
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->F0:Lobc;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
 
     .line 117
     .line 118
-    invoke-virtual {p1}, Lobc;->l0()V
+    invoke-virtual {p1}, Ls0f;->l0()V
 
     .line 119
     .line 120
     .line 121
-    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->F0:Lobc;
+    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
 
     .line 122
     .line 123
     :try_start_0
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->K0:Lorg/telegram/ui/LaunchActivity;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->N0:Lorg/telegram/ui/LaunchActivity;
 
     .line 124
     .line 125
@@ -16957,30 +14135,30 @@
     move-exception p1
 
     .line 136
-    invoke-static {p1}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p1}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 137
     .line 138
     .line 139
     :goto_3
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->d1:Lvj6;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->g1:Ltl6;
 
     .line 140
     .line 141
-    invoke-static {p1}, Lnl;->r(Ljava/lang/Runnable;)V
+    invoke-static {p1}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 142
     .line 143
     .line 144
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 145
     .line 146
-    iget p1, p1, Lw07;->K1:I
+    iget p1, p1, Lh27;->K1:I
 
     .line 147
     .line 148
-    invoke-static {p1}, Lb84;->H(I)Lb84;
+    invoke-static {p1}, Lq94;->I(I)Lq94;
 
     .line 149
     .line 150
@@ -16988,11 +14166,11 @@
     move-result-object p1
 
     .line 152
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 153
     .line 154
-    invoke-virtual {v0}, Lw07;->F0()Lorg/telegram/tgnet/TLRPC$Document;
+    invoke-virtual {v0}, Lh27;->I0()Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 155
     .line 156
@@ -17000,7 +14178,7 @@
     move-result-object v0
 
     .line 158
-    invoke-virtual {p1, v0, v4, v3}, Lb84;->b0(Lorg/telegram/tgnet/TLRPC$Document;ZZ)V
+    invoke-virtual {p1, v0, v4, v3}, Lq94;->c0(Lorg/telegram/tgnet/TLRPC$Document;ZZ)V
 
     .line 159
     .line 160
@@ -17009,7 +14187,7 @@
 
     .line 162
     :cond_6
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->x0:Lik6;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->A0:Lem6;
 
     .line 163
     .line 164
@@ -17017,22 +14195,22 @@
 
     .line 165
     .line 166
-    invoke-virtual {p1}, Lik6;->a()V
+    invoke-virtual {p1}, Lem6;->a()V
 
     .line 167
     .line 168
     .line 169
-    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->x0:Lik6;
+    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->A0:Lem6;
 
     .line 170
     .line 171
     :cond_7
     :try_start_1
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->j0:Lobc;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
 
     .line 172
     .line 173
-    invoke-virtual {p1}, Lobc;->l0()V
+    invoke-virtual {p1}, Ls0f;->l0()V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 
@@ -17046,52 +14224,52 @@
     move-exception p1
 
     .line 178
-    invoke-static {p1}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p1}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 179
     .line 180
     .line 181
     :goto_4
-    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->j0:Lobc;
+    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
 
     .line 182
     .line 183
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 184
     .line 185
-    invoke-static {p1}, Lgkb;->N1(Lw07;)V
+    invoke-static {p1}, Lw7e;->N1(Lh27;)V
 
     .line 186
     .line 187
     .line 188
     :goto_5
-    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->D0()V
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->y0()V
 
     .line 189
     .line 190
     .line 191
-    iput-boolean v4, p0, Lorg/telegram/messenger/MediaController;->h0:Z
+    iput-boolean v4, p0, Lorg/telegram/messenger/MediaController;->k0:Z
 
     .line 192
     .line 193
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 194
     .line 195
-    iput v2, p1, Lw07;->b0:F
+    iput v2, p1, Lh27;->b0:F
 
     .line 196
     .line 197
-    iput v3, p1, Lw07;->i0:I
+    iput v3, p1, Lh27;->i0:I
 
     .line 198
     .line 199
-    iget p1, p1, Lw07;->K1:I
+    iget p1, p1, Lh27;->K1:I
 
     .line 200
     .line 201
-    invoke-static {p1}, Lzk7;->f(I)Lzk7;
+    invoke-static {p1}, Lxm7;->f(I)Lxm7;
 
     .line 202
     .line 203
@@ -17099,11 +14277,11 @@
     move-result-object p1
 
     .line 205
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 206
     .line 207
-    invoke-virtual {v0}, Lw07;->f1()I
+    invoke-virtual {v0}, Lh27;->j1()I
 
     .line 208
     .line 209
@@ -17139,24 +14317,24 @@
 
     .line 224
     .line 225
-    sget v0, Lzk7;->f2:I
+    sget v0, Lxm7;->f2:I
 
     .line 226
     .line 227
-    invoke-virtual {p1, v0, v1}, Lzk7;->k(I[Ljava/lang/Object;)V
+    invoke-virtual {p1, v0, v1}, Lxm7;->k(I[Ljava/lang/Object;)V
 
     .line 228
     .line 229
     .line 230
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 231
     .line 232
-    iget p1, p1, Lw07;->K1:I
+    iget p1, p1, Lh27;->K1:I
 
     .line 233
     .line 234
-    invoke-static {p1}, Lzk7;->f(I)Lzk7;
+    invoke-static {p1}, Lxm7;->f(I)Lxm7;
 
     .line 235
     .line 236
@@ -17164,11 +14342,11 @@
     move-result-object p1
 
     .line 238
-    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 239
     .line 240
-    invoke-virtual {p0}, Lw07;->f1()I
+    invoke-virtual {p0}, Lh27;->j1()I
 
     .line 241
     .line 242
@@ -17192,11 +14370,11 @@
 
     .line 251
     .line 252
-    sget p0, Lzk7;->h2:I
+    sget p0, Lxm7;->h2:I
 
     .line 253
     .line 254
-    invoke-virtual {p1, p0, v0}, Lzk7;->k(I[Ljava/lang/Object;)V
+    invoke-virtual {p1, p0, v0}, Lxm7;->k(I[Ljava/lang/Object;)V
 
     .line 255
     .line 256
@@ -17205,7 +14383,7 @@
 
     .line 258
     :cond_8
-    iget p1, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iget p1, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 259
     .line 260
@@ -17225,7 +14403,7 @@
 
     .line 267
     .line 268
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 269
     .line 270
@@ -17233,17 +14411,17 @@
 
     .line 271
     .line 272
-    invoke-virtual {p1}, Lw07;->H5()V
+    invoke-virtual {p1}, Lh27;->U5()V
 
     .line 273
     .line 274
     .line 275
     :cond_9
-    iput-boolean v4, p0, Lorg/telegram/messenger/MediaController;->C0:Z
+    iput-boolean v4, p0, Lorg/telegram/messenger/MediaController;->F0:Z
 
     .line 276
     .line 277
-    iget p1, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iget p1, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 278
     .line 279
@@ -17255,11 +14433,11 @@
     move-result-object p1
 
     .line 283
-    check-cast p1, Lw07;
+    check-cast p1, Lh27;
 
     .line 284
     .line 285
-    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->V(Lw07;)Z
+    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->Q(Lh27;)Z
 
     .line 286
     .line 287
@@ -17268,11 +14446,11 @@
     return-void
 .end method
 
-.method public final Y()V
+.method public final T()V
     .locals 4
 
     .line 1
-    sget-boolean v0, Lgba;->I0:Z
+    sget-boolean v0, Lgca;->J0:Z
 
     .line 2
     .line 3
@@ -17280,7 +14458,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->U0:Ljava/util/ArrayList;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->X0:Ljava/util/ArrayList;
 
     .line 6
     .line 7
@@ -17288,7 +14466,7 @@
 
     .line 8
     :cond_0
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->S0:Ljava/util/ArrayList;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->V0:Ljava/util/ArrayList;
 
     .line 9
     .line 10
@@ -17305,7 +14483,7 @@
 
     .line 15
     .line 16
-    iget v1, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iget v1, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 17
     .line 18
@@ -17325,7 +14503,7 @@
 
     .line 25
     .line 26
-    iget v1, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iget v1, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 27
     .line 28
@@ -17337,11 +14515,11 @@
     move-result-object v1
 
     .line 32
-    check-cast v1, Lw07;
+    check-cast v1, Lh27;
 
     .line 33
     .line 34
-    iget v2, v1, Lw07;->i0:I
+    iget v2, v1, Lh27;->i0:I
 
     .line 35
     .line 36
@@ -17356,7 +14534,7 @@
     const/4 v0, 0x0
 
     .line 41
-    invoke-virtual {p0, v1, v0}, Lorg/telegram/messenger/MediaController;->k0(Lw07;F)V
+    invoke-virtual {p0, v1, v0}, Lorg/telegram/messenger/MediaController;->f0(Lh27;F)V
 
     .line 42
     .line 43
@@ -17365,7 +14543,7 @@
 
     .line 45
     :cond_1
-    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->R0:Ly87;
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->U0:Lma7;
 
     .line 46
     .line 47
@@ -17376,7 +14554,7 @@
 
     .line 49
     .line 50
-    sget-boolean v1, Lgba;->J0:Z
+    sget-boolean v1, Lgca;->K0:Z
 
     .line 51
     .line 52
@@ -17398,7 +14576,7 @@
 
     .line 58
     :cond_3
-    sget-boolean v1, Lgba;->J0:Z
+    sget-boolean v1, Lgca;->K0:Z
 
     .line 59
     .line 60
@@ -17418,12 +14596,12 @@
 
     .line 65
     :goto_2
-    invoke-virtual {p0, v1, v0}, Lorg/telegram/messenger/MediaController;->I0(ILjava/util/ArrayList;)Z
+    invoke-virtual {p0, v1, v0}, Lorg/telegram/messenger/MediaController;->C0(ILjava/util/ArrayList;)Z
 
     .line 66
     .line 67
     .line 68
-    iget v1, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iget v1, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 69
     .line 70
@@ -17439,11 +14617,11 @@
 
     .line 75
     .line 76
-    iput-boolean v2, p0, Lorg/telegram/messenger/MediaController;->C0:Z
+    iput-boolean v2, p0, Lorg/telegram/messenger/MediaController;->F0:Z
 
     .line 77
     .line 78
-    iget v1, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iget v1, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 79
     .line 80
@@ -17455,11 +14633,11 @@
     move-result-object v0
 
     .line 84
-    check-cast v0, Lw07;
+    check-cast v0, Lh27;
 
     .line 85
     .line 86
-    invoke-virtual {p0, v0}, Lorg/telegram/messenger/MediaController;->V(Lw07;)Z
+    invoke-virtual {p0, v0}, Lorg/telegram/messenger/MediaController;->Q(Lh27;)Z
 
     .line 87
     .line 88
@@ -17468,196 +14646,224 @@
     return-void
 .end method
 
-.method public final Z(Z)V
+.method public final U(Z)V
     .locals 13
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->g1:Lorg/telegram/tgnet/TLRPC$TL_document;
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->D()Z
 
     .line 2
     .line 3
-    const/4 v1, 0x0
-
     .line 4
-    if-eqz v0, :cond_0
+    move-result v0
 
     .line 5
+    const/4 v1, 0x0
+
     .line 6
-    invoke-virtual {p0, v1}, Lorg/telegram/messenger/MediaController;->H0(Z)V
+    if-eqz v0, :cond_0
 
     .line 7
     .line 8
+    invoke-virtual {p0, v1}, Lorg/telegram/messenger/MediaController;->B0(Z)V
+
     .line 9
+    .line 10
+    .line 11
     return-void
 
-    .line 10
+    .line 12
     :cond_0
     if-eqz p1, :cond_4
 
-    .line 11
-    .line 12
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->s:Lvr1;
-
     .line 13
     .line 14
-    invoke-virtual {p1}, Lorg/telegram/ui/ActionBar/e;->getCurrentAccount()I
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->s:Lpr1;
 
     .line 15
     .line 16
+    invoke-virtual {p1}, Lorg/telegram/ui/ActionBar/e;->getCurrentAccount()I
+
     .line 17
+    .line 18
+    .line 19
     move-result v1
 
-    .line 18
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->s:Lvr1;
-
-    .line 19
     .line 20
-    invoke-virtual {p1}, Lvr1;->a()J
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->s:Lpr1;
 
     .line 21
     .line 22
+    invoke-virtual {p1}, Lpr1;->a()J
+
     .line 23
+    .line 24
+    .line 25
     move-result-wide v2
 
-    .line 24
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->s:Lvr1;
-
-    .line 25
     .line 26
-    iget-object v5, p1, Lvr1;->m4:Lw07;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->s:Lpr1;
 
     .line 27
     .line 28
-    invoke-virtual {p1}, Lorg/telegram/ui/ActionBar/e;->getClassGuid()I
+    iget-object v5, p1, Lpr1;->q4:Lh27;
 
     .line 29
     .line 30
+    invoke-virtual {p1}, Lorg/telegram/ui/ActionBar/e;->getClassGuid()I
+
     .line 31
+    .line 32
+    .line 33
     move-result v7
 
-    .line 32
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->s:Lvr1;
-
-    .line 33
     .line 34
-    const/4 v0, 0x0
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->s:Lpr1;
 
     .line 35
-    if-eqz p1, :cond_1
-
     .line 36
+    const/4 v0, 0x0
+
     .line 37
-    invoke-virtual {p1}, Lvr1;->X6()Ls2a;
+    if-eqz p1, :cond_1
 
     .line 38
     .line 39
+    invoke-virtual {p1}, Lpr1;->h7()Lr3a;
+
     .line 40
+    .line 41
+    .line 42
     move-result-object p1
 
-    .line 41
+    .line 43
     move-object v9, p1
 
-    .line 42
+    .line 44
     goto :goto_0
 
-    .line 43
+    .line 45
     :cond_1
     move-object v9, v0
 
-    .line 44
-    :goto_0
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->s:Lvr1;
-
-    .line 45
     .line 46
-    if-eqz p1, :cond_2
+    :goto_0
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->s:Lpr1;
 
     .line 47
     .line 48
-    invoke-virtual {p1}, Lvr1;->j7()J
+    if-eqz p1, :cond_2
 
     .line 49
     .line 50
+    invoke-virtual {p1}, Lpr1;->t7()J
+
     .line 51
+    .line 52
+    .line 53
     move-result-wide v10
 
-    .line 52
+    .line 54
     goto :goto_1
 
-    .line 53
+    .line 55
     :cond_2
     const-wide/16 v10, 0x0
 
-    .line 54
-    .line 55
-    :goto_1
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->s:Lvr1;
-
     .line 56
     .line 57
-    if-eqz p1, :cond_3
+    :goto_1
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->s:Lpr1;
 
     .line 58
     .line 59
-    iget-object v0, p1, Lvr1;->y5:Li37;
+    if-eqz p1, :cond_3
 
     .line 60
     .line 61
+    iget-object v0, p1, Lpr1;->D5:Lr47;
+
+    .line 62
+    .line 63
     :cond_3
     move-object v12, v0
 
-    .line 62
+    .line 64
     const/4 v4, 0x0
 
-    .line 63
+    .line 65
     const/4 v6, 0x0
 
-    .line 64
+    .line 66
     const/4 v8, 0x0
 
-    .line 65
+    .line 67
     move-object v0, p0
 
-    .line 66
-    invoke-virtual/range {v0 .. v12}, Lorg/telegram/messenger/MediaController;->B0(IJLw07;Lw07;Lorg/telegram/tgnet/tl/TL_stories$StoryItem;IZLs2a;JLi37;)V
-
-    .line 67
     .line 68
+    invoke-virtual/range {v0 .. v12}, Lorg/telegram/messenger/MediaController;->w0(IJLh27;Lh27;Lorg/telegram/tgnet/tl/TL_stories$StoryItem;IZLr3a;JLr47;)V
+
     .line 69
+    .line 70
+    .line 71
     return-void
 
-    .line 70
+    .line 72
     :cond_4
     move-object v0, p0
 
-    .line 71
-    const/4 p0, 0x2
-
-    .line 72
-    invoke-virtual {v0, p0, v1, v1, v1}, Lorg/telegram/messenger/MediaController;->F0(IIZZ)V
-
     .line 73
+    iget-object p0, v0, Lorg/telegram/messenger/MediaController;->h1:Lorg/telegram/tgnet/TLRPC$TL_document;
+
     .line 74
     .line 75
+    if-eqz p0, :cond_5
+
+    .line 76
+    .line 77
+    invoke-virtual {v0}, Lorg/telegram/messenger/MediaController;->D()Z
+
+    .line 78
+    .line 79
+    .line 80
+    move-result p0
+
+    .line 81
+    if-nez p0, :cond_5
+
+    .line 82
+    .line 83
+    return-void
+
+    .line 84
+    :cond_5
+    const/4 p0, 0x2
+
+    .line 85
+    invoke-virtual {v0, p0, v1, v1, v1}, Lorg/telegram/messenger/MediaController;->A0(IIZZ)V
+
+    .line 86
+    .line 87
+    .line 88
     return-void
 .end method
 
-.method public final a0()Z
-    .locals 3
+.method public final V()Z
+    .locals 4
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->L1:Ll30;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->E1:Lk40;
 
     .line 2
     .line 3
     const/4 v1, 0x1
 
     .line 4
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     .line 5
     .line 6
-    iget-object v0, v0, Ll30;->b:Ljava/lang/Object;
+    iget-object v0, v0, Lk40;->b:Ljava/lang/Object;
 
     .line 7
     .line 8
@@ -17665,98 +14871,517 @@
 
     .line 9
     .line 10
-    invoke-static {v0}, Lm60;->b(Ljava/io/File;)V
+    sget-object v2, Ll70;->a:Ljava/util/Set;
 
     .line 11
     .line 12
-    .line 13
-    invoke-virtual {v0}, Ljava/io/File;->delete()Z
+    invoke-virtual {v0}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
 
+    .line 13
     .line 14
     .line 15
+    move-result-object v2
+
     .line 16
-    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->c0()V
+    if-eqz v2, :cond_0
 
     .line 17
     .line 18
-    .line 19
-    return v1
+    sget-object v3, Ll70;->a:Ljava/util/Set;
 
+    .line 19
     .line 20
-    :cond_0
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->G1:Lt30;
+    invoke-interface {v3, v2}, Ljava/util/Set;->remove(Ljava/lang/Object;)Z
 
     .line 21
     .line 22
-    if-eqz v0, :cond_2
-
     .line 23
-    .line 24
-    invoke-virtual {v0}, Lt30;->b()Z
+    :cond_0
+    invoke-virtual {v0}, Ljava/io/File;->delete()Z
 
+    .line 24
     .line 25
     .line 26
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->X()V
+
     .line 27
-    move-result v2
-
     .line 28
-    if-eqz v2, :cond_2
-
     .line 29
+    return v1
+
     .line 30
-    const/4 v2, 0x0
+    :cond_1
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->z1:Ls40;
 
     .line 31
-    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->G1:Lt30;
-
     .line 32
-    .line 33
-    invoke-virtual {v0}, Lt30;->a()Z
+    if-eqz v0, :cond_3
 
+    .line 33
     .line 34
+    invoke-virtual {v0}, Ls40;->b()Z
+
     .line 35
     .line 36
+    .line 37
     move-result v2
 
-    .line 37
-    if-nez v2, :cond_1
-
     .line 38
-    .line 39
-    iget-object v2, v0, Lt30;->b:Lg40;
+    if-eqz v2, :cond_3
 
+    .line 39
     .line 40
+    const/4 v2, 0x0
+
     .line 41
-    invoke-virtual {v2}, Lg40;->o()V
+    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->z1:Ls40;
 
     .line 42
     .line 43
-    .line 44
-    iput-boolean v1, v0, Lt30;->h:Z
+    invoke-virtual {v0}, Ls40;->a()Z
 
+    .line 44
     .line 45
     .line 46
-    :cond_1
-    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->c0()V
+    move-result v2
 
     .line 47
+    if-nez v2, :cond_2
+
     .line 48
     .line 49
-    return v1
+    iget-object v2, v0, Ls40;->b:Lf50;
 
     .line 50
+    .line 51
+    invoke-virtual {v2}, Lf50;->q()V
+
+    .line 52
+    .line 53
+    .line 54
+    iput-boolean v1, v0, Ls40;->i:Z
+
+    .line 55
+    .line 56
     :cond_2
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->X()V
+
+    .line 57
+    .line 58
+    .line 59
+    return v1
+
+    .line 60
+    :cond_3
     const/4 p0, 0x0
 
-    .line 51
+    .line 61
     return p0
 .end method
 
-.method public final b()V
+.method public final W(Z)V
+    .locals 3
+
+    .line 1
+    iget-boolean v0, p0, Lorg/telegram/messenger/MediaController;->Z:Z
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->a:Lt10;
+
+    .line 4
+    .line 5
+    if-eqz p1, :cond_0
+
+    .line 6
+    .line 7
+    if-nez v0, :cond_1
+
+    .line 8
+    .line 9
+    sget-boolean p1, Lgca;->z0:Z
+
+    .line 10
+    .line 11
+    if-eqz p1, :cond_1
+
+    .line 12
+    .line 13
+    sget-object p1, Lwo7;->s0:Landroid/media/AudioManager;
+
+    .line 14
+    .line 15
+    const/4 v0, 0x3
+
+    .line 16
+    const/4 v2, 0x2
+
+    .line 17
+    invoke-virtual {p1, v1, v0, v2}, Landroid/media/AudioManager;->requestAudioFocus(Landroid/media/AudioManager$OnAudioFocusChangeListener;II)I
+
+    .line 18
+    .line 19
+    .line 20
+    move-result p1
+
+    .line 21
+    const/4 v0, 0x1
+
+    .line 22
+    if-ne p1, v0, :cond_1
+
+    .line 23
+    .line 24
+    iput-boolean v0, p0, Lorg/telegram/messenger/MediaController;->Z:Z
+
+    .line 25
+    .line 26
+    return-void
+
+    .line 27
+    :cond_0
+    if-eqz v0, :cond_1
+
+    .line 28
+    .line 29
+    sget-object p1, Lwo7;->s0:Landroid/media/AudioManager;
+
+    .line 30
+    .line 31
+    invoke-virtual {p1, v1}, Landroid/media/AudioManager;->abandonAudioFocus(Landroid/media/AudioManager$OnAudioFocusChangeListener;)I
+
+    .line 32
+    .line 33
+    .line 34
+    const/4 p1, 0x0
+
+    .line 35
+    iput-boolean p1, p0, Lorg/telegram/messenger/MediaController;->Z:Z
+
+    .line 36
+    .line 37
+    :cond_1
+    return-void
+.end method
+
+.method public final X()V
+    .locals 2
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->h1:Lorg/telegram/tgnet/TLRPC$TL_document;
+
+    .line 3
+    .line 4
+    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
+
+    .line 5
+    .line 6
+    const/4 v1, 0x0
+
+    .line 7
+    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->B1:Z
+
+    .line 8
+    .line 9
+    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->C1:Z
+
+    .line 10
+    .line 11
+    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->D1:Z
+
+    .line 12
+    .line 13
+    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->E1:Lk40;
+
+    .line 14
+    .line 15
+    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->F1:Lyp6;
+
+    .line 16
+    .line 17
+    iput-byte v1, p0, Lorg/telegram/messenger/MediaController;->v1:B
+
+    .line 18
+    .line 19
+    return-void
+.end method
+
+.method public final Y()Z
+    .locals 8
+
+    .line 1
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->M1:Ljm6;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    if-eqz v0, :cond_1
+
+    .line 5
+    .line 6
+    iget-object v2, v0, Ljm6;->a:Lh27;
+
+    .line 7
+    .line 8
+    const/4 v3, 0x0
+
+    .line 9
+    iput-object v3, p0, Lorg/telegram/messenger/MediaController;->M1:Ljm6;
+
+    .line 10
+    .line 11
+    sget-boolean v3, Lgca;->J0:Z
+
+    .line 12
+    .line 13
+    if-eqz v3, :cond_0
+
+    .line 14
+    .line 15
+    iget-object v3, p0, Lorg/telegram/messenger/MediaController;->X0:Ljava/util/ArrayList;
+
+    .line 16
+    .line 17
+    goto :goto_0
+
+    .line 18
+    :cond_0
+    iget-object v3, p0, Lorg/telegram/messenger/MediaController;->V0:Ljava/util/ArrayList;
+
+    .line 19
+    .line 20
+    :goto_0
+    if-eqz v3, :cond_1
+
+    .line 21
+    .line 22
+    iget v4, p0, Lorg/telegram/messenger/MediaController;->Y0:I
+
+    .line 23
+    .line 24
+    if-ltz v4, :cond_1
+
+    .line 25
+    .line 26
+    invoke-virtual {v3}, Ljava/util/ArrayList;->size()I
+
+    .line 27
+    .line 28
+    .line 29
+    move-result v5
+
+    .line 30
+    if-ge v4, v5, :cond_1
+
+    .line 31
+    .line 32
+    iget v4, p0, Lorg/telegram/messenger/MediaController;->Y0:I
+
+    .line 33
+    .line 34
+    invoke-virtual {v3, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object v3
+
+    .line 38
+    check-cast v3, Lh27;
+
+    .line 39
+    .line 40
+    if-eqz v3, :cond_1
+
+    .line 41
+    .line 42
+    iget-object v4, v3, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
+
+    .line 43
+    .line 44
+    invoke-static {v4}, Lh27;->E0(Lorg/telegram/tgnet/TLRPC$Message;)J
+
+    .line 45
+    .line 46
+    .line 47
+    move-result-wide v4
+
+    .line 48
+    iget-object v6, v2, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
+
+    .line 49
+    .line 50
+    invoke-static {v6}, Lh27;->E0(Lorg/telegram/tgnet/TLRPC$Message;)J
+
+    .line 51
+    .line 52
+    .line 53
+    move-result-wide v6
+
+    .line 54
+    cmp-long v4, v4, v6
+
+    .line 55
+    .line 56
+    if-nez v4, :cond_1
+
+    .line 57
+    .line 58
+    invoke-virtual {v3}, Lh27;->j1()I
+
+    .line 59
+    .line 60
+    .line 61
+    move-result v4
+
+    .line 62
+    invoke-virtual {v2}, Lh27;->j1()I
+
+    .line 63
+    .line 64
+    .line 65
+    move-result v2
+
+    .line 66
+    if-ne v4, v2, :cond_1
+
+    .line 67
+    .line 68
+    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->F0:Z
+
+    .line 69
+    .line 70
+    iget v2, v0, Ljm6;->b:F
+
+    .line 71
+    .line 72
+    iput v2, v3, Lh27;->c0:F
+
+    .line 73
+    .line 74
+    iput v2, v3, Lh27;->b0:F
+
+    .line 75
+    .line 76
+    iget v2, v0, Ljm6;->c:I
+
+    .line 77
+    .line 78
+    iput v2, v3, Lh27;->d0:I
+
+    .line 79
+    .line 80
+    iget v0, v0, Ljm6;->d:I
+
+    .line 81
+    .line 82
+    iput v0, v3, Lh27;->i0:I
+
+    .line 83
+    .line 84
+    invoke-virtual {p0, v3}, Lorg/telegram/messenger/MediaController;->Q(Lh27;)Z
+
+    .line 85
+    .line 86
+    .line 87
+    invoke-virtual {p0, v3, v1}, Lorg/telegram/messenger/MediaController;->P(Lh27;Z)Z
+
+    .line 88
+    .line 89
+    .line 90
+    const/4 p0, 0x1
+
+    .line 91
+    return p0
+
+    .line 92
+    :cond_1
+    return v1
+.end method
+
+.method public final Z()V
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_1
+
+    .line 4
+    .line 5
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 6
+    .line 7
+    if-eqz v1, :cond_1
+
+    .line 8
+    .line 9
+    iget-boolean v2, p0, Lorg/telegram/messenger/MediaController;->k0:Z
+
+    .line 10
+    .line 11
+    if-nez v2, :cond_1
+
+    .line 12
+    .line 13
+    iget-object v2, v0, Ls0f;->d:Lj34;
+
+    .line 14
+    .line 15
+    if-eqz v2, :cond_0
+
+    .line 16
+    .line 17
+    iget v2, v0, Ls0f;->Q:I
+
+    .line 18
+    .line 19
+    const/4 v3, 0x2
+
+    .line 20
+    if-ne v2, v3, :cond_0
+
+    .line 21
+    .line 22
+    const/4 v0, 0x0
+
+    .line 23
+    invoke-virtual {p0, v0, v0, v0, v0}, Lorg/telegram/messenger/MediaController;->l(ZZZZ)V
+
+    .line 24
+    .line 25
+    .line 26
+    invoke-virtual {p0, v1}, Lorg/telegram/messenger/MediaController;->Q(Lh27;)Z
+
+    .line 27
+    .line 28
+    .line 29
+    return-void
+
+    .line 30
+    :cond_0
+    invoke-virtual {v0}, Ls0f;->g0()V
+
+    .line 31
+    .line 32
+    .line 33
+    :cond_1
+    return-void
+.end method
+
+.method public final a()V
     .locals 7
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->S0:Ljava/util/ArrayList;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->V0:Ljava/util/ArrayList;
 
     .line 2
     .line 3
@@ -17781,7 +15406,7 @@
     .line 12
     .line 13
     .line 14
-    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->U0:Ljava/util/ArrayList;
+    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->X0:Ljava/util/ArrayList;
 
     .line 15
     .line 16
@@ -17790,7 +15415,7 @@
     .line 17
     .line 18
     .line 19
-    iget v3, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iget v3, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 20
     .line 21
@@ -17810,7 +15435,7 @@
 
     .line 28
     .line 29
-    iget v3, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iget v3, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 30
     .line 31
@@ -17822,11 +15447,11 @@
     move-result-object v0
 
     .line 35
-    check-cast v0, Lw07;
+    check-cast v0, Lh27;
 
     .line 36
     .line 37
-    iget v3, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iget v3, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 38
     .line 39
@@ -17887,7 +15512,7 @@
     move-result-object v6
 
     .line 65
-    check-cast v6, Lw07;
+    check-cast v6, Lh27;
 
     .line 66
     .line 67
@@ -17930,7 +15555,7 @@
 
     .line 86
     .line 87
-    iput v0, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iput v0, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 88
     .line 89
@@ -17938,96 +15563,11 @@
     return-void
 .end method
 
-.method public final b0(Z)V
-    .locals 3
-
-    .line 1
-    iget-boolean v0, p0, Lorg/telegram/messenger/MediaController;->W:Z
-
-    .line 2
-    .line 3
-    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->a:Lz00;
-
-    .line 4
-    .line 5
-    if-eqz p1, :cond_0
-
-    .line 6
-    .line 7
-    if-nez v0, :cond_1
-
-    .line 8
-    .line 9
-    sget-boolean p1, Lgba;->A0:Z
-
-    .line 10
-    .line 11
-    if-eqz p1, :cond_1
-
-    .line 12
-    .line 13
-    sget-object p1, Lxm7;->p0:Landroid/media/AudioManager;
-
-    .line 14
-    .line 15
-    const/4 v0, 0x3
-
-    .line 16
-    const/4 v2, 0x2
-
-    .line 17
-    invoke-virtual {p1, v1, v0, v2}, Landroid/media/AudioManager;->requestAudioFocus(Landroid/media/AudioManager$OnAudioFocusChangeListener;II)I
-
-    .line 18
-    .line 19
-    .line 20
-    move-result p1
-
-    .line 21
-    const/4 v0, 0x1
-
-    .line 22
-    if-ne p1, v0, :cond_1
-
-    .line 23
-    .line 24
-    iput-boolean v0, p0, Lorg/telegram/messenger/MediaController;->W:Z
-
-    .line 25
-    .line 26
-    return-void
-
-    .line 27
-    :cond_0
-    if-eqz v0, :cond_1
-
-    .line 28
-    .line 29
-    sget-object p1, Lxm7;->p0:Landroid/media/AudioManager;
-
-    .line 30
-    .line 31
-    invoke-virtual {p1, v1}, Landroid/media/AudioManager;->abandonAudioFocus(Landroid/media/AudioManager$OnAudioFocusChangeListener;)I
-
-    .line 32
-    .line 33
-    .line 34
-    const/4 p1, 0x0
-
-    .line 35
-    iput-boolean p1, p0, Lorg/telegram/messenger/MediaController;->W:Z
-
-    .line 36
-    .line 37
-    :cond_1
-    return-void
-.end method
-
-.method public final c()Z
+.method public final b()Z
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 2
     .line 3
@@ -18035,7 +15575,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {v0}, Lw07;->J3()Z
+    invoke-virtual {v0}, Lh27;->V3()Z
 
     .line 6
     .line 7
@@ -18047,15 +15587,15 @@
 
     .line 10
     .line 11
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 12
     .line 13
-    iget-object v0, v0, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v0, v0, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 14
     .line 15
-    invoke-static {v0}, Lw07;->R4(Lorg/telegram/tgnet/TLRPC$Message;)Z
+    invoke-static {v0}, Lh27;->e5(Lorg/telegram/tgnet/TLRPC$Message;)Z
 
     .line 16
     .line 17
@@ -18067,11 +15607,11 @@
 
     .line 20
     .line 21
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 22
     .line 23
-    invoke-virtual {v0}, Lw07;->h4()Z
+    invoke-virtual {v0}, Lh27;->t4()Z
 
     .line 24
     .line 25
@@ -18084,11 +15624,11 @@
     .line 28
     .line 29
     :cond_0
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 30
     .line 31
-    invoke-virtual {v0}, Lw07;->S4()Z
+    invoke-virtual {v0}, Lh27;->f5()Z
 
     .line 32
     .line 33
@@ -18100,11 +15640,11 @@
 
     .line 36
     .line 37
-    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 38
     .line 39
-    invoke-virtual {p0}, Lw07;->g4()Z
+    invoke-virtual {p0}, Lh27;->s4()Z
 
     .line 40
     .line 41
@@ -18129,52 +15669,7 @@
     return p0
 .end method
 
-.method public final c0()V
-    .locals 2
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->g1:Lorg/telegram/tgnet/TLRPC$TL_document;
-
-    .line 3
-    .line 4
-    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->j1:Ljava/io/File;
-
-    .line 5
-    .line 6
-    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
-
-    .line 7
-    .line 8
-    const/4 v1, 0x0
-
-    .line 9
-    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->I1:Z
-
-    .line 10
-    .line 11
-    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->J1:Z
-
-    .line 12
-    .line 13
-    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->K1:Z
-
-    .line 14
-    .line 15
-    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->L1:Ll30;
-
-    .line 16
-    .line 17
-    iput-byte v1, p0, Lorg/telegram/messenger/MediaController;->C1:B
-
-    .line 18
-    .line 19
-    return-void
-.end method
-
-.method public final d(Lw07;)V
+.method public final c(Lh27;)V
     .locals 4
 
     .line 1
@@ -18182,7 +15677,7 @@
 
     .line 2
     .line 3
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->c0:Ljava/util/ArrayList;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
 
     .line 4
     .line 5
@@ -18202,7 +15697,7 @@
 
     .line 12
     :goto_0
-    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->c0:Ljava/util/ArrayList;
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
 
     .line 13
     .line 14
@@ -18218,7 +15713,7 @@
 
     .line 19
     .line 20
-    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->c0:Ljava/util/ArrayList;
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
 
     .line 21
     .line 22
@@ -18230,15 +15725,15 @@
     move-result-object v1
 
     .line 26
-    check-cast v1, Lpk6;
+    check-cast v1, Llm6;
 
     .line 27
     .line 28
-    iget-object v2, v1, Lpk6;->a:Lw07;
+    iget-object v2, v1, Llm6;->a:Lh27;
 
     .line 29
     .line 30
-    invoke-virtual {v2, p1}, Lw07;->T(Lw07;)Z
+    invoke-virtual {v2, p1}, Lh27;->U(Lh27;)Z
 
     .line 31
     .line 32
@@ -18250,11 +15745,11 @@
 
     .line 35
     .line 36
-    iget v2, v2, Lw07;->K1:I
+    iget v2, v2, Lh27;->K1:I
 
     .line 37
     .line 38
-    iget v3, p1, Lw07;->K1:I
+    iget v3, p1, Lh27;->K1:I
 
     .line 39
     .line 40
@@ -18277,11 +15772,11 @@
 
     .line 48
     :try_start_0
-    iget-object p0, v1, Lpk6;->b:Lsac;
+    iget-object p0, v1, Llm6;->b:Lrye;
 
     .line 49
     .line 50
-    iput-boolean p1, p0, Lsac;->V:Z
+    iput-boolean p1, p0, Lrye;->W:Z
 
     .line 51
     .line 52
@@ -18308,7 +15803,7 @@
 
     .line 58
     :cond_0
-    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->c0:Ljava/util/ArrayList;
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
 
     .line 59
     .line 60
@@ -18320,11 +15815,11 @@
     move-result-object v0
 
     .line 64
-    check-cast v0, Lpk6;
+    check-cast v0, Llm6;
 
     .line 65
     .line 66
-    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->a0:Ljava/util/ArrayList;
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->d0:Ljava/util/ArrayList;
 
     .line 67
     .line 68
@@ -18333,7 +15828,7 @@
     .line 69
     .line 70
     .line 71
-    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->f(Z)V
+    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->e(Z)V
 
     .line 72
     .line 73
@@ -18353,206 +15848,161 @@
     return-void
 .end method
 
-.method public final d0()Z
-    .locals 8
+.method public final d(Lh27;)V
+    .locals 4
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->V1:Lnk6;
+    iget-object v0, p1, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    invoke-static {v0}, Lh27;->e5(Lorg/telegram/tgnet/TLRPC$Message;)Z
 
     .line 4
-    if-eqz v0, :cond_1
-
     .line 5
     .line 6
-    iget-object v2, v0, Lnk6;->a:Lw07;
+    move-result v0
 
     .line 7
+    const/4 v1, 0x2
+
     .line 8
-    const/4 v3, 0x0
+    const/4 v2, 0x3
 
     .line 9
-    iput-object v3, p0, Lorg/telegram/messenger/MediaController;->V1:Lnk6;
+    const/4 v3, 0x1
 
     .line 10
+    if-nez v0, :cond_0
+
     .line 11
-    sget-boolean v3, Lgba;->I0:Z
-
     .line 12
-    .line 13
-    if-eqz v3, :cond_0
+    invoke-virtual {p1}, Lh27;->t4()Z
 
+    .line 13
     .line 14
     .line 15
-    iget-object v3, p0, Lorg/telegram/messenger/MediaController;->U0:Ljava/util/ArrayList;
+    move-result p1
 
     .line 16
-    .line 17
-    goto :goto_0
+    if-nez p1, :cond_0
 
+    .line 17
     .line 18
-    :cond_0
-    iget-object v3, p0, Lorg/telegram/messenger/MediaController;->S0:Ljava/util/ArrayList;
+    move p1, v3
 
     .line 19
+    goto :goto_0
+
     .line 20
-    :goto_0
-    if-eqz v3, :cond_1
+    :cond_0
+    iget-boolean p1, p0, Lorg/telegram/messenger/MediaController;->P:Z
 
     .line 21
     .line 22
-    iget v4, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    if-eqz p1, :cond_1
 
     .line 23
     .line 24
-    if-ltz v4, :cond_1
+    move p1, v2
 
     .line 25
+    goto :goto_0
+
     .line 26
-    invoke-virtual {v3}, Ljava/util/ArrayList;->size()I
+    :cond_1
+    move p1, v1
 
     .line 27
+    :goto_0
+    iget-byte v0, p0, Lorg/telegram/messenger/MediaController;->Y:B
+
     .line 28
     .line 29
-    move-result v5
+    if-eq v0, p1, :cond_4
 
     .line 30
-    if-ge v4, v5, :cond_1
-
     .line 31
+    iput-byte p1, p0, Lorg/telegram/messenger/MediaController;->Y:B
+
     .line 32
-    iget v4, p0, Lorg/telegram/messenger/MediaController;->V0:I
-
     .line 33
-    .line 34
-    invoke-virtual {v3, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    if-ne p1, v2, :cond_2
 
+    .line 34
     .line 35
+    sget-object p1, Lwo7;->s0:Landroid/media/AudioManager;
+
     .line 36
     .line 37
-    move-result-object v3
+    const/4 v0, 0x0
 
     .line 38
-    check-cast v3, Lw07;
+    invoke-virtual {p1, p0, v0, v3}, Landroid/media/AudioManager;->requestAudioFocus(Landroid/media/AudioManager$OnAudioFocusChangeListener;II)I
 
     .line 39
     .line 40
-    if-eqz v3, :cond_1
-
     .line 41
+    move-result p1
+
     .line 42
-    iget-object v4, v3, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    goto :goto_2
 
     .line 43
-    .line 44
-    invoke-static {v4}, Lw07;->B0(Lorg/telegram/tgnet/TLRPC$Message;)J
+    :cond_2
+    sget-object v0, Lwo7;->s0:Landroid/media/AudioManager;
 
+    .line 44
     .line 45
+    if-ne p1, v1, :cond_3
+
     .line 46
     .line 47
-    move-result-wide v4
+    sget-boolean p1, Lgca;->A0:Z
 
     .line 48
-    iget-object v6, v2, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
-
     .line 49
-    .line 50
-    invoke-static {v6}, Lw07;->B0(Lorg/telegram/tgnet/TLRPC$Message;)J
+    if-nez p1, :cond_3
 
+    .line 50
     .line 51
+    move p1, v2
+
     .line 52
+    goto :goto_1
+
     .line 53
-    move-result-wide v6
+    :cond_3
+    move p1, v3
 
     .line 54
-    cmp-long v4, v4, v6
+    :goto_1
+    invoke-virtual {v0, p0, v2, p1}, Landroid/media/AudioManager;->requestAudioFocus(Landroid/media/AudioManager$OnAudioFocusChangeListener;II)I
 
     .line 55
     .line 56
-    if-nez v4, :cond_1
-
     .line 57
+    move-result p1
+
     .line 58
-    invoke-virtual {v3}, Lw07;->f1()I
+    :goto_2
+    if-ne p1, v3, :cond_4
 
     .line 59
     .line 60
+    iput-byte v1, p0, Lorg/telegram/messenger/MediaController;->b0:B
+
     .line 61
-    move-result v4
-
     .line 62
-    invoke-virtual {v2}, Lw07;->f1()I
-
-    .line 63
-    .line 64
-    .line 65
-    move-result v2
-
-    .line 66
-    if-ne v4, v2, :cond_1
-
-    .line 67
-    .line 68
-    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->C0:Z
-
-    .line 69
-    .line 70
-    iget v2, v0, Lnk6;->b:F
-
-    .line 71
-    .line 72
-    iput v2, v3, Lw07;->c0:F
-
-    .line 73
-    .line 74
-    iput v2, v3, Lw07;->b0:F
-
-    .line 75
-    .line 76
-    iget v2, v0, Lnk6;->c:I
-
-    .line 77
-    .line 78
-    iput v2, v3, Lw07;->d0:I
-
-    .line 79
-    .line 80
-    iget v0, v0, Lnk6;->d:I
-
-    .line 81
-    .line 82
-    iput v0, v3, Lw07;->i0:I
-
-    .line 83
-    .line 84
-    invoke-virtual {p0, v3}, Lorg/telegram/messenger/MediaController;->V(Lw07;)Z
-
-    .line 85
-    .line 86
-    .line 87
-    invoke-virtual {p0, v3, v1}, Lorg/telegram/messenger/MediaController;->U(Lw07;Z)Z
-
-    .line 88
-    .line 89
-    .line 90
-    const/4 p0, 0x1
-
-    .line 91
-    return p0
-
-    .line 92
-    :cond_1
-    return v1
+    :cond_4
+    return-void
 .end method
 
 .method public final varargs didReceivedNotification(II[Ljava/lang/Object;)V
     .locals 11
 
     .line 1
-    sget v0, Lzk7;->Z1:I
+    sget v0, Lxm7;->Z1:I
 
     .line 2
     .line 3
@@ -18566,7 +16016,7 @@
 
     .line 6
     .line 7
-    sget v0, Lzk7;->S1:I
+    sget v0, Lxm7;->S1:I
 
     .line 8
     .line 9
@@ -18574,7 +16024,7 @@
 
     .line 10
     .line 11
-    sget p2, Lzk7;->u:I
+    sget p2, Lxm7;->u:I
 
     .line 12
     .line 13
@@ -18629,7 +16079,7 @@
 
     .line 37
     .line 38
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 39
     .line 40
@@ -18637,15 +16087,15 @@
 
     .line 41
     .line 42
-    iget-object v3, v0, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v3, v0, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 43
     .line 44
-    iget-object v3, v3, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object v3, v3, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lu6c;
 
     .line 45
     .line 46
-    iget-wide v3, v3, Lorg/telegram/tgnet/TLRPC$Peer;->channel_id:J
+    iget-wide v3, v3, Lu6c;->channel_id:J
 
     .line 47
     .line 48
@@ -18657,7 +16107,7 @@
 
     .line 51
     .line 52
-    invoke-virtual {v0}, Lw07;->f1()I
+    invoke-virtual {v0}, Lh27;->j1()I
 
     .line 53
     .line 54
@@ -18685,13 +16135,13 @@
 
     .line 65
     .line 66
-    invoke-virtual {p0, v1, v1, v2, v2}, Lorg/telegram/messenger/MediaController;->m(ZZZZ)V
+    invoke-virtual {p0, v1, v1, v2, v2}, Lorg/telegram/messenger/MediaController;->l(ZZZZ)V
 
     .line 67
     .line 68
     .line 69
     :cond_0
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->i0:Ljava/util/ArrayList;
 
     .line 70
     .line 71
@@ -18711,7 +16161,7 @@
 
     .line 78
     .line 79
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->i0:Ljava/util/ArrayList;
 
     .line 80
     .line 81
@@ -18723,19 +16173,19 @@
     move-result-object v0
 
     .line 85
-    check-cast v0, Lw07;
+    check-cast v0, Lh27;
 
     .line 86
     .line 87
-    iget-object v0, v0, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v0, v0, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 88
     .line 89
-    iget-object v0, v0, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object v0, v0, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lu6c;
 
     .line 90
     .line 91
-    iget-wide v0, v0, Lorg/telegram/tgnet/TLRPC$Peer;->channel_id:J
+    iget-wide v0, v0, Lu6c;->channel_id:J
 
     .line 92
     .line 93
@@ -18772,7 +16222,7 @@
 
     .line 108
     .line 109
-    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->g0:Landroid/util/SparseArray;
+    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->j0:Landroid/util/SparseArray;
 
     .line 110
     .line 111
@@ -18792,11 +16242,11 @@
     move-result-object p2
 
     .line 119
-    check-cast p2, Lw07;
+    check-cast p2, Lh27;
 
     .line 120
     .line 121
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->g0:Landroid/util/SparseArray;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->j0:Landroid/util/SparseArray;
 
     .line 122
     .line 123
@@ -18817,7 +16267,7 @@
 
     .line 131
     .line 132
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->i0:Ljava/util/ArrayList;
 
     .line 133
     .line 134
@@ -18835,7 +16285,7 @@
 
     .line 140
     :cond_2
-    sget p2, Lzk7;->f0:I
+    sget p2, Lxm7;->f0:I
 
     .line 141
     .line 142
@@ -18859,7 +16309,7 @@
     move-result-wide p1
 
     .line 152
-    iget-object p3, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p3, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 153
     .line 154
@@ -18867,11 +16317,11 @@
 
     .line 155
     .line 156
-    iget-object p3, p3, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object p3, p3, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 157
     .line 158
-    invoke-static {p3}, Lw07;->B0(Lorg/telegram/tgnet/TLRPC$Message;)J
+    invoke-static {p3}, Lh27;->E0(Lorg/telegram/tgnet/TLRPC$Message;)J
 
     .line 159
     .line 160
@@ -18887,7 +16337,7 @@
 
     .line 165
     .line 166
-    invoke-virtual {p0, v2, v1, v2, v2}, Lorg/telegram/messenger/MediaController;->m(ZZZZ)V
+    invoke-virtual {p0, v2, v1, v2, v2}, Lorg/telegram/messenger/MediaController;->l(ZZZZ)V
 
     .line 167
     .line 168
@@ -18896,22 +16346,22 @@
 
     .line 170
     :cond_3
-    sget p2, Lzk7;->L0:I
+    sget p2, Lxm7;->L0:I
 
     .line 171
     .line 172
-    iget-object v3, p0, Lorg/telegram/messenger/MediaController;->c1:[I
+    iget-object v3, p0, Lorg/telegram/messenger/MediaController;->f1:[I
 
     .line 173
     .line 174
     const/4 v4, 0x3
 
     .line 175
-    iget-object v5, p0, Lorg/telegram/messenger/MediaController;->T0:Ljava/util/HashMap;
+    iget-object v5, p0, Lorg/telegram/messenger/MediaController;->W0:Ljava/util/HashMap;
 
     .line 176
     .line 177
-    iget-object v6, p0, Lorg/telegram/messenger/MediaController;->S0:Ljava/util/ArrayList;
+    iget-object v6, p0, Lorg/telegram/messenger/MediaController;->V0:Ljava/util/ArrayList;
 
     .line 178
     .line 179
@@ -18951,7 +16401,7 @@
     move-result-wide v7
 
     .line 197
-    iget-object v4, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v4, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 198
     .line 199
@@ -18959,7 +16409,7 @@
 
     .line 200
     .line 201
-    invoke-virtual {v4}, Lw07;->J3()Z
+    invoke-virtual {v4}, Lh27;->V3()Z
 
     .line 202
     .line 203
@@ -18971,15 +16421,15 @@
 
     .line 206
     .line 207
-    iget-object v4, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v4, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 208
     .line 209
-    iget-object v4, v4, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v4, v4, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 210
     .line 211
-    invoke-static {v4}, Lw07;->B0(Lorg/telegram/tgnet/TLRPC$Message;)J
+    invoke-static {v4}, Lh27;->E0(Lorg/telegram/tgnet/TLRPC$Message;)J
 
     .line 212
     .line 213
@@ -18995,7 +16445,7 @@
 
     .line 218
     .line 219
-    iget-wide p1, p0, Lorg/telegram/messenger/MediaController;->b1:J
+    iget-wide p1, p0, Lorg/telegram/messenger/MediaController;->e1:J
 
     .line 220
     .line 221
@@ -19007,11 +16457,11 @@
 
     .line 224
     .line 225
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 226
     .line 227
-    iget-boolean p1, p1, Lw07;->r1:Z
+    iget-boolean p1, p1, Lh27;->r1:Z
 
     .line 228
     .line 229
@@ -19069,11 +16519,11 @@
     move-result-object p3
 
     .line 256
-    check-cast p3, Lw07;
+    check-cast p3, Lh27;
 
     .line 257
     .line 258
-    invoke-virtual {p3}, Lw07;->f1()I
+    invoke-virtual {p3}, Lh27;->j1()I
 
     .line 259
     .line 260
@@ -19098,7 +16548,7 @@
 
     .line 270
     .line 271
-    invoke-virtual {p3}, Lw07;->f1()I
+    invoke-virtual {p3}, Lh27;->j1()I
 
     .line 272
     .line 273
@@ -19126,12 +16576,12 @@
 
     .line 284
     :cond_4
-    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->x0()V
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->s0()V
 
     .line 285
     .line 286
     .line 287
-    sget-boolean p1, Lgba;->I0:Z
+    sget-boolean p1, Lgca;->J0:Z
 
     .line 288
     .line 289
@@ -19139,7 +16589,7 @@
 
     .line 290
     .line 291
-    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->b()V
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->a()V
 
     .line 292
     .line 293
@@ -19148,7 +16598,7 @@
 
     .line 295
     :cond_5
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 296
     .line 297
@@ -19168,7 +16618,7 @@
 
     .line 304
     .line 305
-    iput p1, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iput p1, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 306
     .line 307
@@ -19182,7 +16632,7 @@
     move-result p1
 
     .line 311
-    iput p1, p0, Lorg/telegram/messenger/MediaController;->a1:I
+    iput p1, p0, Lorg/telegram/messenger/MediaController;->d1:I
 
     .line 312
     .line 313
@@ -19190,11 +16640,11 @@
 
     .line 314
     :cond_7
-    sget p2, Lzk7;->W:I
+    sget p2, Lxm7;->W:I
 
     .line 315
     .line 316
-    sget v7, Lzk7;->M0:I
+    sget v7, Lxm7;->M0:I
 
     .line 317
     .line 318
@@ -19218,7 +16668,7 @@
     move-result p1
 
     .line 328
-    iget p2, p0, Lorg/telegram/messenger/MediaController;->a1:I
+    iget p2, p0, Lorg/telegram/messenger/MediaController;->d1:I
 
     .line 329
     .line 330
@@ -19226,7 +16676,7 @@
 
     .line 331
     .line 332
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 333
     .line 334
@@ -19274,7 +16724,7 @@
 
     .line 355
     .line 356
-    iget-wide v8, p0, Lorg/telegram/messenger/MediaController;->Z0:J
+    iget-wide v8, p0, Lorg/telegram/messenger/MediaController;->c1:J
 
     .line 357
     .line 358
@@ -19328,7 +16778,7 @@
     move-result p2
 
     .line 380
-    iget-object p3, p0, Lorg/telegram/messenger/MediaController;->X0:[Z
+    iget-object p3, p0, Lorg/telegram/messenger/MediaController;->a1:[Z
 
     .line 381
     .line 382
@@ -19364,11 +16814,11 @@
     move-result-object v4
 
     .line 396
-    check-cast v4, Lw07;
+    check-cast v4, Lh27;
 
     .line 397
     .line 398
-    invoke-virtual {v4}, Lw07;->S4()Z
+    invoke-virtual {v4}, Lh27;->f5()Z
 
     .line 399
     .line 400
@@ -19380,7 +16830,7 @@
 
     .line 403
     .line 404
-    invoke-virtual {v4}, Lw07;->f1()I
+    invoke-virtual {v4}, Lh27;->j1()I
 
     .line 405
     .line 406
@@ -19417,7 +16867,7 @@
     .line 421
     .line 422
     .line 423
-    invoke-virtual {v4}, Lw07;->f1()I
+    invoke-virtual {v4}, Lh27;->j1()I
 
     .line 424
     .line 425
@@ -19442,7 +16892,7 @@
 
     .line 435
     .line 436
-    invoke-virtual {v4}, Lw07;->f1()I
+    invoke-virtual {v4}, Lh27;->j1()I
 
     .line 437
     .line 438
@@ -19471,12 +16921,12 @@
 
     .line 449
     :cond_b
-    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->x0()V
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->s0()V
 
     .line 450
     .line 451
     .line 452
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 453
     .line 454
@@ -19492,16 +16942,16 @@
 
     .line 459
     .line 460
-    iput p1, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iput p1, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 461
     .line 462
     :cond_c
-    iput-boolean v2, p0, Lorg/telegram/messenger/MediaController;->Y0:Z
+    iput-boolean v2, p0, Lorg/telegram/messenger/MediaController;->b1:Z
 
     .line 463
     .line 464
-    sget-boolean p1, Lgba;->I0:Z
+    sget-boolean p1, Lgca;->J0:Z
 
     .line 465
     .line 466
@@ -19509,7 +16959,7 @@
 
     .line 467
     .line 468
-    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->b()V
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->a()V
 
     .line 469
     .line 470
@@ -19519,15 +16969,15 @@
 
     .line 472
     .line 473
-    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 474
     .line 475
-    iget p0, p0, Lw07;->K1:I
+    iget p0, p0, Lh27;->K1:I
 
     .line 476
     .line 477
-    invoke-static {p0}, Lzk7;->f(I)Lzk7;
+    invoke-static {p0}, Lxm7;->f(I)Lxm7;
 
     .line 478
     .line 479
@@ -19551,7 +17001,7 @@
 
     .line 488
     .line 489
-    invoke-virtual {p0, v7, p2}, Lzk7;->k(I[Ljava/lang/Object;)V
+    invoke-virtual {p0, v7, p2}, Lxm7;->k(I[Ljava/lang/Object;)V
 
     .line 490
     .line 491
@@ -19584,7 +17034,7 @@
 
     .line 504
     .line 505
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->i0:Ljava/util/ArrayList;
 
     .line 506
     .line 507
@@ -19604,7 +17054,7 @@
 
     .line 514
     .line 515
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->i0:Ljava/util/ArrayList;
 
     .line 516
     .line 517
@@ -19616,7 +17066,7 @@
     move-result-object p1
 
     .line 521
-    check-cast p1, Lw07;
+    check-cast p1, Lh27;
 
     .line 522
     .line 523
@@ -19636,11 +17086,11 @@
     move-result-wide v3
 
     .line 531
-    iget-object p1, p1, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object p1, p1, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 532
     .line 533
-    invoke-static {p1}, Lw07;->B0(Lorg/telegram/tgnet/TLRPC$Message;)J
+    invoke-static {p1}, Lh27;->E0(Lorg/telegram/tgnet/TLRPC$Message;)J
 
     .line 534
     .line 535
@@ -19685,15 +17135,15 @@
     move-result-object p2
 
     .line 555
-    check-cast p2, Lw07;
+    check-cast p2, Lh27;
 
     .line 556
     .line 557
-    iget-object p3, p2, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object p3, p2, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 558
     .line 559
-    invoke-static {p3}, Lw07;->R4(Lorg/telegram/tgnet/TLRPC$Message;)Z
+    invoke-static {p3}, Lh27;->e5(Lorg/telegram/tgnet/TLRPC$Message;)Z
 
     .line 560
     .line 561
@@ -19705,7 +17155,7 @@
 
     .line 564
     .line 565
-    invoke-virtual {p2}, Lw07;->h4()Z
+    invoke-virtual {p2}, Lh27;->t4()Z
 
     .line 566
     .line 567
@@ -19718,7 +17168,7 @@
     .line 570
     .line 571
     :cond_f
-    invoke-virtual {p2}, Lw07;->S4()Z
+    invoke-virtual {p2}, Lh27;->f5()Z
 
     .line 572
     .line 573
@@ -19730,7 +17180,7 @@
 
     .line 576
     .line 577
-    invoke-virtual {p2}, Lw07;->g4()Z
+    invoke-virtual {p2}, Lh27;->s4()Z
 
     .line 578
     .line 579
@@ -19742,7 +17192,7 @@
 
     .line 582
     .line 583
-    iget-boolean p3, p0, Lorg/telegram/messenger/MediaController;->e0:Z
+    iget-boolean p3, p0, Lorg/telegram/messenger/MediaController;->h0:Z
 
     .line 584
     .line 585
@@ -19750,7 +17200,7 @@
 
     .line 586
     .line 587
-    iget-object p3, p2, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object p3, p2, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 588
     .line 589
@@ -19762,7 +17212,7 @@
 
     .line 592
     .line 593
-    invoke-virtual {p2}, Lw07;->O3()Z
+    invoke-virtual {p2}, Lh27;->a4()Z
 
     .line 594
     .line 595
@@ -19775,7 +17225,7 @@
     .line 598
     .line 599
     :cond_10
-    iget-object p3, p0, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
+    iget-object p3, p0, Lorg/telegram/messenger/MediaController;->i0:Ljava/util/ArrayList;
 
     .line 600
     .line 601
@@ -19784,11 +17234,11 @@
     .line 602
     .line 603
     .line 604
-    iget-object p3, p0, Lorg/telegram/messenger/MediaController;->g0:Landroid/util/SparseArray;
+    iget-object p3, p0, Lorg/telegram/messenger/MediaController;->j0:Landroid/util/SparseArray;
 
     .line 605
     .line 606
-    invoke-virtual {p2}, Lw07;->f1()I
+    invoke-virtual {p2}, Lh27;->j1()I
 
     .line 607
     .line 608
@@ -19810,7 +17260,7 @@
 
     .line 616
     :cond_12
-    sget p2, Lzk7;->M4:I
+    sget p2, Lxm7;->Q4:I
 
     .line 617
     .line 618
@@ -19822,11 +17272,11 @@
 
     .line 621
     .line 622
-    check-cast p1, Lobc;
+    check-cast p1, Ls0f;
 
     .line 623
     .line 624
-    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->F0:Lobc;
+    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
 
     .line 625
     .line 626
@@ -19834,7 +17284,7 @@
 
     .line 627
     .line 628
-    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->j0:Lobc;
+    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
 
     .line 629
     .line 630
@@ -19842,7 +17292,7 @@
 
     .line 631
     .line 632
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 633
     .line 634
@@ -19850,7 +17300,7 @@
 
     .line 635
     .line 636
-    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->H(Lw07;)Z
+    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->H(Lh27;)Z
 
     .line 637
     .line 638
@@ -19874,7 +17324,7 @@
 
     .line 647
     .line 648
-    invoke-virtual {p1}, Lw07;->J3()Z
+    invoke-virtual {p1}, Lh27;->V3()Z
 
     .line 649
     .line 650
@@ -19886,11 +17336,11 @@
 
     .line 653
     .line 654
-    iget-object p2, p1, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object p2, p1, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 655
     .line 656
-    invoke-static {p2}, Lw07;->R4(Lorg/telegram/tgnet/TLRPC$Message;)Z
+    invoke-static {p2}, Lh27;->e5(Lorg/telegram/tgnet/TLRPC$Message;)Z
 
     .line 657
     .line 658
@@ -19903,12 +17353,12 @@
     .line 661
     .line 662
     :cond_13
-    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->i0:Z
+    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->l0:Z
 
     .line 663
     .line 664
     :cond_14
-    invoke-virtual {p0, p1, v1}, Lorg/telegram/messenger/MediaController;->U(Lw07;Z)Z
+    invoke-virtual {p0, p1, v1}, Lorg/telegram/messenger/MediaController;->P(Lh27;Z)Z
 
     .line 665
     .line 666
@@ -19917,7 +17367,7 @@
 
     .line 668
     :cond_15
-    sget p2, Lzk7;->X3:I
+    sget p2, Lxm7;->a4:I
 
     .line 669
     .line 670
@@ -19925,7 +17375,7 @@
 
     .line 671
     .line 672
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->R0:Ly87;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->U0:Lma7;
 
     .line 673
     .line 674
@@ -19941,7 +17391,7 @@
 
     .line 679
     .line 680
-    iget-object p1, p1, Ly87;->c:Ljava/util/ArrayList;
+    iget-object p1, p1, Lma7;->c:Ljava/util/ArrayList;
 
     .line 681
     .line 682
@@ -19969,11 +17419,11 @@
     .line 692
     .line 693
     .line 694
-    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->R0:Ly87;
+    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->U0:Lma7;
 
     .line 695
     .line 696
-    iget-object p2, p2, Ly87;->c:Ljava/util/ArrayList;
+    iget-object p2, p2, Lma7;->c:Ljava/util/ArrayList;
 
     .line 697
     .line 698
@@ -19982,12 +17432,12 @@
     .line 699
     .line 700
     .line 701
-    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->x0()V
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->s0()V
 
     .line 702
     .line 703
     .line 704
-    sget-boolean p2, Lgba;->I0:Z
+    sget-boolean p2, Lgca;->J0:Z
 
     .line 705
     .line 706
@@ -19995,7 +17445,7 @@
 
     .line 707
     .line 708
-    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->b()V
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->a()V
 
     .line 709
     .line 710
@@ -20004,7 +17454,7 @@
 
     .line 712
     :cond_16
-    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 713
     .line 714
@@ -20024,7 +17474,7 @@
 
     .line 721
     .line 722
-    iput p2, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iput p2, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 723
     .line 724
@@ -20032,7 +17482,7 @@
 
     .line 725
     :cond_17
-    iget p2, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iget p2, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 726
     .line 727
@@ -20053,7 +17503,7 @@
     .line 734
     .line 735
     :cond_18
-    iput v2, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iput v2, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 736
     .line 737
@@ -20070,7 +17520,7 @@
 
     .line 742
     .line 743
-    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->k()V
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->j()V
 
     .line 744
     .line 745
@@ -20087,11 +17537,11 @@
     move-result-object p2
 
     .line 751
-    check-cast p2, Lw07;
+    check-cast p2, Lh27;
 
     .line 752
     .line 753
-    invoke-virtual {p0, p2}, Lorg/telegram/messenger/MediaController;->V(Lw07;)Z
+    invoke-virtual {p0, p2}, Lorg/telegram/messenger/MediaController;->Q(Lh27;)Z
 
     .line 754
     .line 755
@@ -20102,7 +17552,7 @@
 
     .line 757
     .line 758
-    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 759
     .line 760
@@ -20110,11 +17560,11 @@
 
     .line 761
     .line 762
-    iget p0, p0, Lw07;->K1:I
+    iget p0, p0, Lh27;->K1:I
 
     .line 763
     .line 764
-    invoke-static {p0}, Lzk7;->f(I)Lzk7;
+    invoke-static {p0}, Lxm7;->f(I)Lxm7;
 
     .line 765
     .line 766
@@ -20138,7 +17588,7 @@
 
     .line 775
     .line 776
-    invoke-virtual {p0, v7, p2}, Lzk7;->k(I[Ljava/lang/Object;)V
+    invoke-virtual {p0, v7, p2}, Lxm7;->k(I[Ljava/lang/Object;)V
 
     .line 777
     .line 778
@@ -20155,7 +17605,7 @@
 
     .line 783
     .line 784
-    iget-object p3, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p3, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 785
     .line 786
@@ -20163,7 +17613,7 @@
 
     .line 787
     .line 788
-    iget v0, p3, Lw07;->K1:I
+    iget v0, p3, Lh27;->K1:I
 
     .line 789
     .line 790
@@ -20171,7 +17621,7 @@
 
     .line 791
     .line 792
-    invoke-virtual {p3}, Lw07;->F0()Lorg/telegram/tgnet/TLRPC$Document;
+    invoke-virtual {p3}, Lh27;->I0()Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 793
     .line 794
@@ -20182,7 +17632,7 @@
     const/4 p3, 0x0
 
     .line 797
-    invoke-static {p3, p2}, Lb84;->s(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;)Ljava/lang/String;
+    invoke-static {p3, p2}, Lq94;->t(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;)Ljava/lang/String;
 
     .line 798
     .line 799
@@ -20202,7 +17652,7 @@
 
     .line 806
     .line 807
-    iget-boolean p1, p0, Lorg/telegram/messenger/MediaController;->B0:Z
+    iget-boolean p1, p0, Lorg/telegram/messenger/MediaController;->E0:Z
 
     .line 808
     .line 809
@@ -20210,15 +17660,15 @@
 
     .line 810
     .line 811
-    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->C0:Z
+    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->F0:Z
 
     .line 812
     .line 813
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 814
     .line 815
-    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->V(Lw07;)Z
+    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->Q(Lh27;)Z
 
     .line 816
     .line 817
@@ -20227,7 +17677,7 @@
 
     .line 819
     :cond_1d
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->E0:Lf10;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->H0:Le20;
 
     .line 820
     .line 821
@@ -20236,24 +17686,24 @@
     .line 822
     .line 823
     :try_start_0
-    sget p1, Le7c;->t0:I
+    sget p1, Lsue;->w0:I
 
     .line 824
     .line 825
-    invoke-static {p1}, Lb84;->H(I)Lb84;
+    invoke-static {p1}, Lq94;->I(I)Lq94;
 
     .line 826
     .line 827
     .line 828
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 829
     .line 830
-    iget-object p1, p1, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object p1, p1, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 831
     .line 832
-    invoke-static {p1, v2, v1}, Lb84;->O(Lorg/telegram/tgnet/TLRPC$Message;ZZ)Ljava/io/File;
+    invoke-static {p1, v2, v1}, Lq94;->P(Lorg/telegram/tgnet/TLRPC$Message;ZZ)Ljava/io/File;
 
     .line 833
     .line 834
@@ -20261,7 +17711,7 @@
     move-result-object p1
 
     .line 836
-    invoke-static {p1}, Lf10;->a(Ljava/io/File;)Lf10;
+    invoke-static {p1}, Le20;->a(Ljava/io/File;)Le20;
 
     .line 837
     .line 838
@@ -20269,7 +17719,7 @@
     move-result-object p1
 
     .line 840
-    iput-object p1, p0, Lorg/telegram/messenger/MediaController;->E0:Lf10;
+    iput-object p1, p0, Lorg/telegram/messenger/MediaController;->H0:Le20;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -20282,7 +17732,7 @@
     move-exception p0
 
     .line 844
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 845
     .line 846
@@ -20291,234 +17741,11 @@
     return-void
 .end method
 
-.method public final e(Lw07;)V
-    .locals 4
-
-    .line 1
-    iget-object v0, p1, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
-
-    .line 2
-    .line 3
-    invoke-static {v0}, Lw07;->R4(Lorg/telegram/tgnet/TLRPC$Message;)Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    const/4 v1, 0x2
-
-    .line 8
-    const/4 v2, 0x3
-
-    .line 9
-    const/4 v3, 0x1
-
-    .line 10
-    if-nez v0, :cond_0
-
-    .line 11
-    .line 12
-    invoke-virtual {p1}, Lw07;->h4()Z
-
-    .line 13
-    .line 14
-    .line 15
-    move-result p1
-
-    .line 16
-    if-nez p1, :cond_0
-
-    .line 17
-    .line 18
-    move p1, v3
-
-    .line 19
-    goto :goto_0
-
-    .line 20
-    :cond_0
-    iget-boolean p1, p0, Lorg/telegram/messenger/MediaController;->M:Z
-
-    .line 21
-    .line 22
-    if-eqz p1, :cond_1
-
-    .line 23
-    .line 24
-    move p1, v2
-
-    .line 25
-    goto :goto_0
-
-    .line 26
-    :cond_1
-    move p1, v1
-
-    .line 27
-    :goto_0
-    iget-byte v0, p0, Lorg/telegram/messenger/MediaController;->V:B
-
-    .line 28
-    .line 29
-    if-eq v0, p1, :cond_4
-
-    .line 30
-    .line 31
-    iput-byte p1, p0, Lorg/telegram/messenger/MediaController;->V:B
-
-    .line 32
-    .line 33
-    if-ne p1, v2, :cond_2
-
-    .line 34
-    .line 35
-    sget-object p1, Lxm7;->p0:Landroid/media/AudioManager;
-
-    .line 36
-    .line 37
-    const/4 v0, 0x0
-
-    .line 38
-    invoke-virtual {p1, p0, v0, v3}, Landroid/media/AudioManager;->requestAudioFocus(Landroid/media/AudioManager$OnAudioFocusChangeListener;II)I
-
-    .line 39
-    .line 40
-    .line 41
-    move-result p1
-
-    .line 42
-    goto :goto_2
-
-    .line 43
-    :cond_2
-    sget-object v0, Lxm7;->p0:Landroid/media/AudioManager;
-
-    .line 44
-    .line 45
-    if-ne p1, v1, :cond_3
-
-    .line 46
-    .line 47
-    sget-boolean p1, Lgba;->B0:Z
-
-    .line 48
-    .line 49
-    if-nez p1, :cond_3
-
-    .line 50
-    .line 51
-    move p1, v2
-
-    .line 52
-    goto :goto_1
-
-    .line 53
-    :cond_3
-    move p1, v3
-
-    .line 54
-    :goto_1
-    invoke-virtual {v0, p0, v2, p1}, Landroid/media/AudioManager;->requestAudioFocus(Landroid/media/AudioManager$OnAudioFocusChangeListener;II)I
-
-    .line 55
-    .line 56
-    .line 57
-    move-result p1
-
-    .line 58
-    :goto_2
-    if-ne p1, v3, :cond_4
-
-    .line 59
-    .line 60
-    iput-byte v1, p0, Lorg/telegram/messenger/MediaController;->Y:B
-
-    .line 61
-    .line 62
-    :cond_4
-    return-void
-.end method
-
-.method public final e0()V
-    .locals 4
-
-    .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->j0:Lobc;
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_1
-
-    .line 4
-    .line 5
-    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 6
-    .line 7
-    if-eqz v1, :cond_1
-
-    .line 8
-    .line 9
-    iget-boolean v2, p0, Lorg/telegram/messenger/MediaController;->h0:Z
-
-    .line 10
-    .line 11
-    if-nez v2, :cond_1
-
-    .line 12
-    .line 13
-    iget-object v2, v0, Lobc;->d:Lw14;
-
-    .line 14
-    .line 15
-    if-eqz v2, :cond_0
-
-    .line 16
-    .line 17
-    iget v2, v0, Lobc;->M:I
-
-    .line 18
-    .line 19
-    const/4 v3, 0x2
-
-    .line 20
-    if-ne v2, v3, :cond_0
-
-    .line 21
-    .line 22
-    const/4 v0, 0x0
-
-    .line 23
-    invoke-virtual {p0, v0, v0, v0, v0}, Lorg/telegram/messenger/MediaController;->m(ZZZZ)V
-
-    .line 24
-    .line 25
-    .line 26
-    invoke-virtual {p0, v1}, Lorg/telegram/messenger/MediaController;->V(Lw07;)Z
-
-    .line 27
-    .line 28
-    .line 29
-    return-void
-
-    .line 30
-    :cond_0
-    invoke-virtual {v0}, Lobc;->g0()V
-
-    .line 31
-    .line 32
-    .line 33
-    :cond_1
-    return-void
-.end method
-
-.method public final f(Z)V
+.method public final e(Z)V
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->a0:Ljava/util/ArrayList;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->d0:Ljava/util/ArrayList;
 
     .line 2
     .line 3
@@ -20534,7 +17761,7 @@
 
     .line 8
     .line 9
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->a0:Ljava/util/ArrayList;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->d0:Ljava/util/ArrayList;
 
     .line 10
     .line 11
@@ -20549,11 +17776,11 @@
     move-result-object v0
 
     .line 16
-    check-cast v0, Lpk6;
+    check-cast v0, Llm6;
 
     .line 17
     .line 18
-    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->b0:Lpk6;
+    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->e0:Llm6;
 
     .line 19
     .line 20
@@ -20564,7 +17791,7 @@
     const/4 v0, 0x0
 
     .line 22
-    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->b0:Lpk6;
+    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->e0:Llm6;
 
     .line 23
     .line 24
@@ -20622,7 +17849,7 @@
     move-exception p0
 
     .line 48
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 49
     .line 50
@@ -20635,7 +17862,7 @@
 
     .line 53
     .line 54
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 55
     .line 56
@@ -20643,7 +17870,7 @@
     move-result-object p0
 
     .line 58
-    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->b0:Lpk6;
+    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->e0:Llm6;
 
     .line 59
     .line 60
@@ -20651,7 +17878,7 @@
 
     .line 61
     .line 62
-    iget-object v0, p1, Lorg/telegram/messenger/VideoEncodingService;->b:Lpk6;
+    iget-object v0, p1, Lorg/telegram/messenger/VideoEncodingService;->b:Llm6;
 
     .line 63
     .line 64
@@ -20663,7 +17890,7 @@
 
     .line 67
     .line 68
-    invoke-virtual {p1, p0}, Lorg/telegram/messenger/VideoEncodingService;->a(Lpk6;)V
+    invoke-virtual {p1, p0}, Lorg/telegram/messenger/VideoEncodingService;->a(Llm6;)V
 
     .line 69
     .line 70
@@ -20681,11 +17908,166 @@
     return-void
 .end method
 
-.method public final g(I)V
+.method public final e0(Lh27;ZZZ)Z
+    .locals 4
+
+    .line 1
+    if-eqz p1, :cond_0
+
+    .line 2
+    .line 3
+    iget-object v0, p1, Lh27;->r0:Lrye;
+
+    .line 4
+    .line 5
+    goto :goto_0
+
+    .line 6
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 7
+    :goto_0
+    const/4 v1, 0x0
+
+    .line 8
+    if-eqz p1, :cond_4
+
+    .line 9
+    .line 10
+    if-eqz v0, :cond_4
+
+    .line 11
+    .line 12
+    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
+
+    .line 13
+    .line 14
+    if-eqz p2, :cond_1
+
+    .line 15
+    .line 16
+    invoke-virtual {v2}, Ljava/util/ArrayList;->isEmpty()Z
+
+    .line 17
+    .line 18
+    .line 19
+    move-result p2
+
+    .line 20
+    if-eqz p2, :cond_4
+
+    .line 21
+    .line 22
+    new-instance p2, Ljava/io/File;
+
+    .line 23
+    .line 24
+    iget-object v3, p1, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
+
+    .line 25
+    .line 26
+    iget-object v3, v3, Lorg/telegram/tgnet/TLRPC$Message;->attachPath:Ljava/lang/String;
+
+    .line 27
+    .line 28
+    invoke-direct {p2, v3}, Ljava/io/File;-><init>(Ljava/lang/String;)V
+
+    .line 29
+    .line 30
+    .line 31
+    invoke-virtual {p2}, Ljava/io/File;->delete()Z
+
+    .line 32
+    .line 33
+    .line 34
+    :cond_1
+    new-instance p2, Llm6;
+
+    .line 35
+    .line 36
+    invoke-direct {p2}, Ljava/lang/Object;-><init>()V
+
+    .line 37
+    .line 38
+    .line 39
+    iput-object p1, p2, Llm6;->a:Lh27;
+
+    .line 40
+    .line 41
+    iget p1, p1, Lh27;->K1:I
+
+    .line 42
+    .line 43
+    iput p1, p2, Llm6;->c:I
+
+    .line 44
+    .line 45
+    iput-object v0, p2, Llm6;->b:Lrye;
+
+    .line 46
+    .line 47
+    iput-boolean p4, p2, Llm6;->d:Z
+
+    .line 48
+    .line 49
+    invoke-virtual {v2, p2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 50
+    .line 51
+    .line 52
+    if-eqz p3, :cond_2
+
+    .line 53
+    .line 54
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->d0:Ljava/util/ArrayList;
+
+    .line 55
+    .line 56
+    invoke-virtual {p1, p2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 57
+    .line 58
+    .line 59
+    invoke-virtual {p0, v1}, Lorg/telegram/messenger/MediaController;->e(Z)V
+
+    .line 60
+    .line 61
+    .line 62
+    :cond_2
+    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
+
+    .line 63
+    .line 64
+    .line 65
+    move-result p1
+
+    .line 66
+    const/4 p2, 0x1
+
+    .line 67
+    if-ne p1, p2, :cond_3
+
+    .line 68
+    .line 69
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->x0()V
+
+    .line 70
+    .line 71
+    .line 72
+    :cond_3
+    return p2
+
+    .line 73
+    :cond_4
+    return v1
+.end method
+
+.method public final f(I)V
     .locals 6
 
     .line 1
-    invoke-static {p1}, Lyl3;->q(I)Lyl3;
+    invoke-static {p1}, Lmn3;->q(I)Lmn3;
 
     .line 2
     .line 3
@@ -20711,11 +18093,11 @@
 
     .line 12
     .line 13
-    iget-object v1, v0, Lyl3;->O:Lxl3;
+    iget-object v1, v0, Lmn3;->R:Lln3;
 
     .line 14
     .line 15
-    iget-boolean v1, v1, Lxl3;->g:Z
+    iget-boolean v1, v1, Lln3;->g:Z
 
     .line 16
     .line 17
@@ -20723,7 +18105,7 @@
 
     .line 18
     .line 19
-    invoke-virtual {v0}, Lyl3;->p()Lxl3;
+    invoke-virtual {v0}, Lmn3;->p()Lln3;
 
     .line 20
     .line 21
@@ -20731,7 +18113,7 @@
     move-result-object v0
 
     .line 23
-    iget-boolean v0, v0, Lxl3;->d:Z
+    iget-boolean v0, v0, Lln3;->d:Z
 
     .line 24
     .line 25
@@ -20747,11 +18129,11 @@
 
     .line 29
     .line 30
-    iget-object v1, v0, Lyl3;->P:Lxl3;
+    iget-object v1, v0, Lmn3;->S:Lln3;
 
     .line 31
     .line 32
-    iget-boolean v1, v1, Lxl3;->g:Z
+    iget-boolean v1, v1, Lln3;->g:Z
 
     .line 33
     .line 34
@@ -20759,7 +18141,7 @@
 
     .line 35
     .line 36
-    invoke-virtual {v0}, Lyl3;->o()Lxl3;
+    invoke-virtual {v0}, Lmn3;->o()Lln3;
 
     .line 37
     .line 38
@@ -20767,7 +18149,7 @@
     move-result-object v0
 
     .line 40
-    iget-boolean v0, v0, Lxl3;->d:Z
+    iget-boolean v0, v0, Lln3;->d:Z
 
     .line 41
     .line 42
@@ -20779,11 +18161,11 @@
 
     .line 45
     :cond_1
-    iget-object v1, v0, Lyl3;->N:Lxl3;
+    iget-object v1, v0, Lmn3;->Q:Lln3;
 
     .line 46
     .line 47
-    iget-boolean v1, v1, Lxl3;->g:Z
+    iget-boolean v1, v1, Lln3;->g:Z
 
     .line 48
     .line 49
@@ -20791,7 +18173,7 @@
 
     .line 50
     .line 51
-    invoke-virtual {v0}, Lyl3;->n()Lxl3;
+    invoke-virtual {v0}, Lmn3;->n()Lln3;
 
     .line 52
     .line 53
@@ -20799,7 +18181,7 @@
     move-result-object v0
 
     .line 55
-    iget-boolean v0, v0, Lxl3;->d:Z
+    iget-boolean v0, v0, Lln3;->d:Z
 
     .line 56
     .line 57
@@ -20808,7 +18190,7 @@
     .line 58
     .line 59
     :goto_0
-    sget-boolean v0, Lgba;->I0:Z
+    sget-boolean v0, Lgca;->J0:Z
 
     .line 60
     .line 61
@@ -20816,7 +18198,7 @@
 
     .line 62
     .line 63
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->U0:Ljava/util/ArrayList;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->X0:Ljava/util/ArrayList;
 
     .line 64
     .line 65
@@ -20824,7 +18206,7 @@
 
     .line 66
     :cond_2
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->S0:Ljava/util/ArrayList;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->V0:Ljava/util/ArrayList;
 
     .line 67
     .line 68
@@ -20845,7 +18227,7 @@
 
     .line 75
     .line 76
-    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->R0:Ly87;
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->U0:Lma7;
 
     .line 77
     .line 78
@@ -20856,7 +18238,7 @@
 
     .line 80
     .line 81
-    sget-boolean v1, Lgba;->J0:Z
+    sget-boolean v1, Lgca;->K0:Z
 
     .line 82
     .line 83
@@ -20878,12 +18260,12 @@
 
     .line 89
     :cond_4
-    sget-boolean v1, Lgba;->J0:Z
+    sget-boolean v1, Lgca;->K0:Z
 
     .line 90
     .line 91
     :goto_2
-    iget p0, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iget p0, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 92
     .line 93
@@ -20957,11 +18339,11 @@
     move-result-object p0
 
     .line 124
-    check-cast p0, Lw07;
+    check-cast p0, Lh27;
 
     .line 125
     .line 126
-    iget-object v0, p0, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v0, p0, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 127
     .line 128
@@ -20988,7 +18370,7 @@
 
     .line 138
     .line 139
-    iget-object v5, p0, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v5, p0, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 140
     .line 141
@@ -21028,16 +18410,16 @@
 
     .line 157
     :cond_8
-    invoke-static {p1}, Lb84;->H(I)Lb84;
+    invoke-static {p1}, Lq94;->I(I)Lq94;
 
     .line 158
     .line 159
     .line 160
-    iget-object v0, p0, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v0, p0, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 161
     .line 162
-    invoke-static {v0, v4, v3}, Lb84;->O(Lorg/telegram/tgnet/TLRPC$Message;ZZ)Ljava/io/File;
+    invoke-static {v0, v4, v3}, Lq94;->P(Lorg/telegram/tgnet/TLRPC$Message;ZZ)Ljava/io/File;
 
     .line 163
     .line 164
@@ -21067,7 +18449,7 @@
 
     .line 176
     .line 177
-    invoke-virtual {p0}, Lw07;->J3()Z
+    invoke-virtual {p0}, Lh27;->V3()Z
 
     .line 178
     .line 179
@@ -21079,7 +18461,7 @@
 
     .line 182
     .line 183
-    invoke-static {p1}, Lb84;->H(I)Lb84;
+    invoke-static {p1}, Lq94;->I(I)Lq94;
 
     .line 184
     .line 185
@@ -21087,7 +18469,7 @@
     move-result-object p1
 
     .line 187
-    invoke-virtual {p0}, Lw07;->F0()Lorg/telegram/tgnet/TLRPC$Document;
+    invoke-virtual {p0}, Lh27;->I0()Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 188
     .line 189
@@ -21095,11 +18477,11 @@
     move-result-object v0
 
     .line 191
-    iget-object v1, p0, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v1, p0, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 192
     .line 193
-    invoke-static {v1}, Lw07;->S5(Lorg/telegram/tgnet/TLRPC$Message;)Z
+    invoke-static {v1}, Lh27;->g6(Lorg/telegram/tgnet/TLRPC$Message;)Z
 
     .line 194
     .line 195
@@ -21115,7 +18497,7 @@
 
     .line 200
     :cond_9
-    invoke-virtual {p1, v0, p0, v4, v2}, Lb84;->Z(Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/Object;II)V
+    invoke-virtual {p1, v0, p0, v4, v2}, Lq94;->a0(Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/Object;II)V
 
     .line 201
     .line 202
@@ -21124,14 +18506,292 @@
     return-void
 .end method
 
-.method public native getWaveform2([SI)[B
+.method public final f0(Lh27;F)V
+    .locals 7
+
+    .line 1
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
+
+    .line 4
+    .line 5
+    if-nez v1, :cond_0
+
+    .line 6
+    .line 7
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
+
+    .line 8
+    .line 9
+    if-eqz v1, :cond_4
+
+    .line 10
+    .line 11
+    :cond_0
+    if-eqz p1, :cond_4
+
+    .line 12
+    .line 13
+    if-eqz v0, :cond_4
+
+    .line 14
+    .line 15
+    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->K(Lh27;)Z
+
+    .line 16
+    .line 17
+    .line 18
+    move-result v1
+
+    .line 19
+    if-eqz v1, :cond_4
+
+    .line 20
+    .line 21
+    :try_start_0
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
+
+    .line 22
+    .line 23
+    const/4 v2, 0x0
+
+    .line 24
+    if-eqz v1, :cond_2
+
+    .line 25
+    .line 26
+    invoke-virtual {v1}, Ls0f;->U()J
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-wide v3
+
+    .line 30
+    const-wide v5, -0x7fffffffffffffffL    # -4.9E-324
+
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    cmp-long v1, v3, v5
+
+    .line 36
+    .line 37
+    if-nez v1, :cond_1
+
+    .line 38
+    .line 39
+    iput p2, p0, Lorg/telegram/messenger/MediaController;->x0:F
+
+    .line 40
+    .line 41
+    goto :goto_0
+
+    .line 42
+    :cond_1
+    iput p2, v0, Lh27;->b0:F
+
+    .line 43
+    .line 44
+    long-to-float v1, v3
+
+    .line 45
+    mul-float/2addr v1, p2
+
+    .line 46
+    float-to-int v1, v1
+
+    .line 47
+    iget-object v3, p0, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
+
+    .line 48
+    .line 49
+    int-to-long v4, v1
+
+    .line 50
+    invoke-virtual {v3, v4, v5, v2}, Ls0f;->p0(JZ)V
+
+    .line 51
+    .line 52
+    .line 53
+    iput-wide v4, v0, Lh27;->e0:J
+
+    .line 54
+    .line 55
+    iget-boolean p0, p0, Lorg/telegram/messenger/MediaController;->K1:Z
+
+    .line 56
+    .line 57
+    if-nez p0, :cond_3
+
+    .line 58
+    .line 59
+    invoke-static {v4, v5}, Llp;->x(J)V
+
+    .line 60
+    .line 61
+    .line 62
+    goto :goto_0
+
+    .line 63
+    :cond_2
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
+
+    .line 64
+    .line 65
+    if-eqz v1, :cond_3
+
+    .line 66
+    .line 67
+    invoke-virtual {v1}, Ls0f;->U()J
+
+    .line 68
+    .line 69
+    .line 70
+    move-result-wide v3
+
+    .line 71
+    long-to-float v3, v3
+
+    .line 72
+    mul-float/2addr v3, p2
+
+    .line 73
+    float-to-long v3, v3
+
+    .line 74
+    invoke-virtual {v1, v3, v4}, Ls0f;->o0(J)V
+
+    .line 75
+    .line 76
+    .line 77
+    iget-boolean v1, p0, Lorg/telegram/messenger/MediaController;->K1:Z
+
+    .line 78
+    .line 79
+    if-nez v1, :cond_3
+
+    .line 80
+    .line 81
+    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
+
+    .line 82
+    .line 83
+    invoke-virtual {p0}, Ls0f;->U()J
+
+    .line 84
+    .line 85
+    .line 86
+    move-result-wide v3
+
+    .line 87
+    long-to-float p0, v3
+
+    .line 88
+    mul-float/2addr p0, p2
+
+    .line 89
+    float-to-long v3, p0
+
+    .line 90
+    invoke-static {v3, v4}, Llp;->x(J)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 91
+    .line 92
+    .line 93
+    :cond_3
+    :goto_0
+    iget p0, p1, Lh27;->K1:I
+
+    .line 94
+    .line 95
+    invoke-static {p0}, Lxm7;->f(I)Lxm7;
+
+    .line 96
+    .line 97
+    .line 98
+    move-result-object p0
+
+    .line 99
+    invoke-virtual {v0}, Lh27;->j1()I
+
+    .line 100
+    .line 101
+    .line 102
+    move-result p1
+
+    .line 103
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 104
+    .line 105
+    .line 106
+    move-result-object p1
+
+    .line 107
+    invoke-static {p2}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    .line 108
+    .line 109
+    .line 110
+    move-result-object p2
+
+    .line 111
+    const/4 v0, 0x2
+
+    .line 112
+    new-array v0, v0, [Ljava/lang/Object;
+
+    .line 113
+    .line 114
+    aput-object p1, v0, v2
+
+    .line 115
+    .line 116
+    const/4 p1, 0x1
+
+    .line 117
+    aput-object p2, v0, p1
+
+    .line 118
+    .line 119
+    sget p1, Lxm7;->j2:I
+
+    .line 120
+    .line 121
+    invoke-virtual {p0, p1, v0}, Lxm7;->k(I[Ljava/lang/Object;)V
+
+    .line 122
+    .line 123
+    .line 124
+    return-void
+
+    .line 125
+    :catch_0
+    move-exception p0
+
+    .line 126
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
+
+    .line 127
+    .line 128
+    .line 129
+    :cond_4
+    return-void
 .end method
 
-.method public final h(I)V
+.method public final g(I)V
     .locals 5
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->i0:Ljava/util/ArrayList;
 
     .line 2
     .line 3
@@ -21154,7 +18814,7 @@
 
     .line 11
     .line 12
-    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
+    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->i0:Ljava/util/ArrayList;
 
     .line 13
     .line 14
@@ -21169,11 +18829,11 @@
     move-result-object p0
 
     .line 19
-    check-cast p0, Lw07;
+    check-cast p0, Lh27;
 
     .line 20
     .line 21
-    iget-object v2, p0, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v2, p0, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 22
     .line 23
@@ -21204,7 +18864,7 @@
 
     .line 35
     .line 36
-    iget-object v4, p0, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v4, p0, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 37
     .line 38
@@ -21247,16 +18907,16 @@
 
     .line 55
     :cond_1
-    invoke-static {p1}, Lb84;->H(I)Lb84;
+    invoke-static {p1}, Lq94;->I(I)Lq94;
 
     .line 56
     .line 57
     .line 58
-    iget-object v4, p0, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v4, p0, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 59
     .line 60
-    invoke-static {v4, v2, v0}, Lb84;->O(Lorg/telegram/tgnet/TLRPC$Message;ZZ)Ljava/io/File;
+    invoke-static {v4, v2, v0}, Lq94;->P(Lorg/telegram/tgnet/TLRPC$Message;ZZ)Ljava/io/File;
 
     .line 61
     .line 62
@@ -21286,7 +18946,7 @@
 
     .line 74
     .line 75
-    invoke-static {p1}, Lb84;->H(I)Lb84;
+    invoke-static {p1}, Lq94;->I(I)Lq94;
 
     .line 76
     .line 77
@@ -21294,7 +18954,7 @@
     move-result-object p1
 
     .line 79
-    invoke-virtual {p0}, Lw07;->F0()Lorg/telegram/tgnet/TLRPC$Document;
+    invoke-virtual {p0}, Lh27;->I0()Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 80
     .line 81
@@ -21302,11 +18962,11 @@
     move-result-object v0
 
     .line 83
-    iget-object v3, p0, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v3, p0, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 84
     .line 85
-    invoke-static {v3}, Lw07;->S5(Lorg/telegram/tgnet/TLRPC$Message;)Z
+    invoke-static {v3}, Lh27;->g6(Lorg/telegram/tgnet/TLRPC$Message;)Z
 
     .line 86
     .line 87
@@ -21322,7 +18982,7 @@
 
     .line 92
     :cond_2
-    invoke-virtual {p1, v0, p0, v2, v1}, Lb84;->Z(Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/Object;II)V
+    invoke-virtual {p1, v0, p0, v2, v1}, Lq94;->a0(Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/Object;II)V
 
     .line 93
     .line 94
@@ -21331,7 +18991,377 @@
     return-void
 .end method
 
-.method public final i()V
+.method public final g0(Lh27;J)V
+    .locals 7
+
+    .line 1
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
+
+    .line 4
+    .line 5
+    if-nez v1, :cond_0
+
+    .line 6
+    .line 7
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
+
+    .line 8
+    .line 9
+    if-eqz v1, :cond_5
+
+    .line 10
+    .line 11
+    :cond_0
+    if-eqz p1, :cond_5
+
+    .line 12
+    .line 13
+    iget v1, p1, Lh27;->K1:I
+
+    .line 14
+    .line 15
+    if-eqz v0, :cond_5
+
+    .line 16
+    .line 17
+    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->K(Lh27;)Z
+
+    .line 18
+    .line 19
+    .line 20
+    move-result p1
+
+    .line 21
+    if-eqz p1, :cond_5
+
+    .line 22
+    .line 23
+    :try_start_0
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
+
+    .line 24
+    .line 25
+    const/4 v2, 0x0
+
+    .line 26
+    if-eqz p1, :cond_2
+
+    .line 27
+    .line 28
+    invoke-virtual {p1}, Ls0f;->U()J
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-wide v3
+
+    .line 32
+    const-wide v5, -0x7fffffffffffffffL    # -4.9E-324
+
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    cmp-long p1, v3, v5
+
+    .line 38
+    .line 39
+    if-eqz p1, :cond_1
+
+    .line 40
+    .line 41
+    long-to-float p1, p2
+
+    .line 42
+    long-to-float v5, v3
+
+    .line 43
+    div-float/2addr p1, v5
+
+    .line 44
+    invoke-static {p1}, Lorg/telegram/messenger/Utilities;->l(F)F
+
+    .line 45
+    .line 46
+    .line 47
+    move-result p1
+
+    .line 48
+    iput p1, v0, Lh27;->b0:F
+
+    .line 49
+    .line 50
+    :cond_1
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
+
+    .line 51
+    .line 52
+    invoke-virtual {p1, p2, p3, v2}, Ls0f;->p0(JZ)V
+
+    .line 53
+    .line 54
+    .line 55
+    iput-wide p2, v0, Lh27;->e0:J
+
+    .line 56
+    .line 57
+    const-wide/16 v5, 0x3e8
+
+    .line 58
+    .line 59
+    div-long v5, p2, v5
+
+    .line 60
+    .line 61
+    long-to-int p1, v5
+
+    .line 62
+    iput p1, v0, Lh27;->i0:I
+
+    .line 63
+    .line 64
+    iget-boolean p1, p0, Lorg/telegram/messenger/MediaController;->K1:Z
+
+    .line 65
+    .line 66
+    if-nez p1, :cond_4
+
+    .line 67
+    .line 68
+    invoke-static {p2, p3}, Llp;->x(J)V
+
+    .line 69
+    .line 70
+    .line 71
+    goto :goto_0
+
+    .line 72
+    :cond_2
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
+
+    .line 73
+    .line 74
+    if-eqz p1, :cond_3
+
+    .line 75
+    .line 76
+    invoke-virtual {p1}, Ls0f;->U()J
+
+    .line 77
+    .line 78
+    .line 79
+    move-result-wide v3
+
+    .line 80
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
+
+    .line 81
+    .line 82
+    invoke-virtual {p1, p2, p3}, Ls0f;->o0(J)V
+
+    .line 83
+    .line 84
+    .line 85
+    iget-boolean p1, p0, Lorg/telegram/messenger/MediaController;->K1:Z
+
+    .line 86
+    .line 87
+    if-nez p1, :cond_4
+
+    .line 88
+    .line 89
+    invoke-static {p2, p3}, Llp;->x(J)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 90
+    .line 91
+    .line 92
+    goto :goto_0
+
+    .line 93
+    :cond_3
+    const-wide/16 v3, 0x1
+
+    .line 94
+    .line 95
+    :cond_4
+    :goto_0
+    const-wide/16 v5, 0x0
+
+    .line 96
+    .line 97
+    cmp-long p1, v3, v5
+
+    .line 98
+    .line 99
+    if-eqz p1, :cond_5
+
+    .line 100
+    .line 101
+    invoke-static {v1}, Lxm7;->f(I)Lxm7;
+
+    .line 102
+    .line 103
+    .line 104
+    move-result-object p1
+
+    .line 105
+    invoke-virtual {v0}, Lh27;->j1()I
+
+    .line 106
+    .line 107
+    .line 108
+    move-result v5
+
+    .line 109
+    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 110
+    .line 111
+    .line 112
+    move-result-object v5
+
+    .line 113
+    long-to-float p2, p2
+
+    .line 114
+    long-to-float p3, v3
+
+    .line 115
+    div-float/2addr p2, p3
+
+    .line 116
+    invoke-static {p2}, Lorg/telegram/messenger/Utilities;->l(F)F
+
+    .line 117
+    .line 118
+    .line 119
+    move-result p2
+
+    .line 120
+    invoke-static {p2}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    .line 121
+    .line 122
+    .line 123
+    move-result-object p2
+
+    .line 124
+    const/4 p3, 0x2
+
+    .line 125
+    new-array v3, p3, [Ljava/lang/Object;
+
+    .line 126
+    .line 127
+    aput-object v5, v3, v2
+
+    .line 128
+    .line 129
+    const/4 v4, 0x1
+
+    .line 130
+    aput-object p2, v3, v4
+
+    .line 131
+    .line 132
+    sget p2, Lxm7;->j2:I
+
+    .line 133
+    .line 134
+    invoke-virtual {p1, p2, v3}, Lxm7;->k(I[Ljava/lang/Object;)V
+
+    .line 135
+    .line 136
+    .line 137
+    iget-boolean p0, p0, Lorg/telegram/messenger/MediaController;->k0:Z
+
+    .line 138
+    .line 139
+    if-eqz p0, :cond_5
+
+    .line 140
+    .line 141
+    invoke-static {v1}, Lxm7;->f(I)Lxm7;
+
+    .line 142
+    .line 143
+    .line 144
+    move-result-object p0
+
+    .line 145
+    invoke-virtual {v0}, Lh27;->j1()I
+
+    .line 146
+    .line 147
+    .line 148
+    move-result p1
+
+    .line 149
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 150
+    .line 151
+    .line 152
+    move-result-object p1
+
+    .line 153
+    iget p2, v0, Lh27;->b0:F
+
+    .line 154
+    .line 155
+    invoke-static {p2}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    .line 156
+    .line 157
+    .line 158
+    move-result-object p2
+
+    .line 159
+    new-array p3, p3, [Ljava/lang/Object;
+
+    .line 160
+    .line 161
+    aput-object p1, p3, v2
+
+    .line 162
+    .line 163
+    aput-object p2, p3, v4
+
+    .line 164
+    .line 165
+    sget p1, Lxm7;->f2:I
+
+    .line 166
+    .line 167
+    invoke-virtual {p0, p1, p3}, Lxm7;->k(I[Ljava/lang/Object;)V
+
+    .line 168
+    .line 169
+    .line 170
+    return-void
+
+    .line 171
+    :catch_0
+    move-exception p0
+
+    .line 172
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
+
+    .line 173
+    .line 174
+    .line 175
+    :cond_5
+    return-void
+.end method
+
+.method public final h()V
     .locals 6
 
     .line 1
@@ -21344,7 +19374,7 @@
     move-result-wide v0
 
     .line 5
-    sget-wide v2, Lorg/telegram/messenger/MediaController;->Y1:J
+    sget-wide v2, Lorg/telegram/messenger/MediaController;->P1:J
 
     .line 6
     .line 7
@@ -21392,7 +19422,7 @@
 
     .line 28
     .line 29
-    iget-boolean p0, p0, Lorg/telegram/messenger/MediaController;->M:Z
+    iget-boolean p0, p0, Lorg/telegram/messenger/MediaController;->P:Z
 
     .line 30
     .line 31
@@ -21431,7 +19461,7 @@
     .line 44
     .line 45
     .line 46
-    sput-wide v0, Lorg/telegram/messenger/MediaController;->Y1:J
+    sput-wide v0, Lorg/telegram/messenger/MediaController;->P1:J
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -21442,371 +19472,491 @@
     return-void
 .end method
 
-.method public final j(Z)V
+.method public final i(Z)V
     .locals 3
 
     .line 1
-    iget-boolean v0, p0, Lorg/telegram/messenger/MediaController;->I1:Z
+    iget-boolean v0, p0, Lorg/telegram/messenger/MediaController;->B1:Z
 
     .line 2
     .line 3
     const/4 v1, 0x0
 
     .line 4
-    const/4 v2, 0x0
-
-    .line 5
     if-eqz v0, :cond_4
 
+    .line 5
     .line 6
-    .line 7
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->H1:Ldj6;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->A1:Lll6;
 
+    .line 7
     .line 8
-    .line 9
     if-eqz v0, :cond_0
 
+    .line 9
     .line 10
-    .line 11
-    invoke-static {v0}, Lnl;->r(Ljava/lang/Runnable;)V
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->A1:Lll6;
 
+    .line 11
     .line 12
+    invoke-static {v0}, Lgm;->r(Ljava/lang/Runnable;)V
+
     .line 13
     .line 14
-    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->H1:Ldj6;
-
     .line 15
+    const/4 v0, 0x0
+
     .line 16
+    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->A1:Lll6;
+
+    .line 17
+    .line 18
     :cond_0
     if-nez p1, :cond_1
 
-    .line 17
-    .line 18
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->G1:Lt30;
-
     .line 19
     .line 20
-    if-eqz v0, :cond_1
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->z1:Ls40;
 
     .line 21
     .line 22
-    invoke-virtual {v0}, Lt30;->a()Z
+    if-eqz v0, :cond_1
 
     .line 23
     .line 24
-    .line 25
-    move-result v0
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->z1:Ls40;
 
+    .line 25
     .line 26
-    goto :goto_0
+    invoke-virtual {v0}, Ls40;->a()Z
 
     .line 27
+    .line 28
+    .line 29
+    move-result v0
+
+    .line 30
+    goto :goto_0
+
+    .line 31
     :cond_1
     move v0, v1
 
-    .line 28
+    .line 32
     :goto_0
     if-nez v0, :cond_2
 
-    .line 29
-    .line 30
-    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->G1:Lt30;
-
-    .line 31
-    .line 32
-    if-eqz v2, :cond_2
-
     .line 33
     .line 34
-    iput-boolean v1, v2, Lt30;->g:Z
+    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->z1:Ls40;
 
     .line 35
     .line 36
-    iget-object v1, v2, Lt30;->b:Lg40;
+    if-eqz v2, :cond_2
 
     .line 37
     .line 38
-    invoke-virtual {v1}, Lg40;->b()V
+    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->z1:Ls40;
 
     .line 39
     .line 40
+    iput-boolean v1, v2, Ls40;->h:Z
+
     .line 41
+    .line 42
+    iget-object v1, v2, Ls40;->b:Lf50;
+
+    .line 43
+    .line 44
+    invoke-virtual {v1}, Lf50;->b()V
+
+    .line 45
+    .line 46
+    .line 47
     :cond_2
     if-eqz v0, :cond_3
 
-    .line 42
-    .line 43
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
-
-    .line 44
-    .line 45
-    if-eqz v0, :cond_3
-
-    .line 46
-    .line 47
-    invoke-static {v0}, Lm60;->b(Ljava/io/File;)V
-
     .line 48
     .line 49
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
+
     .line 50
+    .line 51
+    if-eqz v0, :cond_3
+
+    .line 52
+    .line 53
+    sget-object v1, Ll70;->a:Ljava/util/Set;
+
+    .line 54
+    .line 55
+    invoke-virtual {v0}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
+
+    .line 56
+    .line 57
+    .line 58
+    move-result-object v0
+
+    .line 59
+    if-eqz v0, :cond_3
+
+    .line 60
+    .line 61
+    sget-object v1, Ll70;->a:Ljava/util/Set;
+
+    .line 62
+    .line 63
+    invoke-interface {v1, v0}, Ljava/util/Set;->remove(Ljava/lang/Object;)Z
+
+    .line 64
+    .line 65
+    .line 66
     :cond_3
     xor-int/lit8 p1, p1, 0x1
 
-    .line 51
-    .line 52
-    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->u(Z)V
-
-    .line 53
-    .line 54
-    .line 55
-    return-void
-
-    .line 56
-    :cond_4
-    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->g1:Lorg/telegram/tgnet/TLRPC$TL_document;
-
-    .line 57
-    .line 58
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
-
-    .line 59
-    .line 60
-    invoke-static {v0}, Lm60;->b(Ljava/io/File;)V
-
-    .line 61
-    .line 62
-    .line 63
-    if-eqz p1, :cond_5
-
-    .line 64
-    .line 65
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
-
-    .line 66
     .line 67
-    if-eqz v0, :cond_5
-
     .line 68
-    .line 69
-    :try_start_0
-    invoke-virtual {v0}, Ljava/io/File;->delete()Z
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->s(Z)V
 
+    .line 69
     .line 70
     .line 71
+    return-void
+
     .line 72
-    goto :goto_1
+    :cond_4
+    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->B0:Z
 
     .line 73
-    :catch_0
-    move-exception v0
-
     .line 74
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->r:Z
 
     .line 75
     .line 76
+    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->S:Z
+
     .line 77
-    :cond_5
-    :goto_1
-    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
-
     .line 78
-    .line 79
-    if-eqz p1, :cond_6
-
-    .line 80
-    .line 81
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->j1:Ljava/io/File;
-
-    .line 82
-    .line 83
-    if-eqz p1, :cond_6
-
-    .line 84
-    .line 85
-    invoke-virtual {p1}, Ljava/io/File;->delete()Z
-
-    .line 86
-    .line 87
-    .line 88
-    :cond_6
-    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->j1:Ljava/io/File;
-
-    .line 89
-    .line 90
-    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->y0:Z
-
-    .line 91
-    .line 92
-    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->r:Z
-
-    .line 93
-    .line 94
-    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->P:Z
-
-    .line 95
-    .line 96
     return-void
 .end method
 
-.method public final j0(Lw07;ZZZ)Z
-    .locals 4
+.method public final i0(Z)V
+    .locals 5
 
     .line 1
-    if-eqz p1, :cond_0
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->P0:Lny;
 
     .line 2
     .line 3
-    iget-object v0, p1, Lw07;->r0:Lsac;
+    if-eqz v0, :cond_7
 
     .line 4
     .line 5
-    goto :goto_0
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
 
     .line 6
-    :cond_0
-    const/4 v0, 0x0
-
     .line 7
-    :goto_0
-    const/4 v1, 0x0
+    if-eqz v0, :cond_7
 
     .line 8
-    if-eqz p1, :cond_4
-
     .line 9
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->L0:Llm9;
+
     .line 10
-    if-eqz v0, :cond_4
-
     .line 11
-    .line 12
-    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->c0:Ljava/util/ArrayList;
+    if-eqz p1, :cond_5
 
+    .line 12
     .line 13
+    const/4 p1, 0x0
+
     .line 14
-    if-eqz p2, :cond_1
+    if-eqz v0, :cond_0
 
     .line 15
     .line 16
-    invoke-virtual {v2}, Ljava/util/ArrayList;->isEmpty()Z
+    iget-object v0, v0, Llm9;->a:Lzd8;
 
     .line 17
     .line 18
+    invoke-virtual {v0}, Lzd8;->d()Landroid/graphics/Bitmap;
+
     .line 19
-    move-result p2
-
     .line 20
-    if-eqz p2, :cond_4
-
     .line 21
+    move-result-object v0
+
     .line 22
-    new-instance p2, Ljava/io/File;
+    goto :goto_0
 
     .line 23
+    :cond_0
+    move-object v0, p1
+
     .line 24
-    iget-object v3, p1, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    :goto_0
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->L0:Llm9;
 
     .line 25
     .line 26
-    iget-object v3, v3, Lorg/telegram/tgnet/TLRPC$Message;->attachPath:Ljava/lang/String;
+    const/4 v2, 0x1
 
     .line 27
-    .line 28
-    invoke-direct {p2, v3}, Ljava/io/File;-><init>(Ljava/lang/String;)V
+    if-eqz v1, :cond_1
 
+    .line 28
     .line 29
+    move v1, v2
+
     .line 30
+    goto :goto_1
+
     .line 31
-    invoke-virtual {p2}, Ljava/io/File;->delete()Z
+    :cond_1
+    const/4 v1, 0x0
 
     .line 32
+    :goto_1
+    iget-object v3, p0, Lorg/telegram/messenger/MediaController;->P0:Lny;
+
     .line 33
     .line 34
-    :cond_1
-    new-instance p2, Lpk6;
+    invoke-virtual {v3}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     .line 35
     .line 36
-    invoke-direct {p2}, Ljava/lang/Object;-><init>()V
-
     .line 37
+    move-result-object v3
+
     .line 38
+    if-nez v3, :cond_2
+
     .line 39
-    iput-object p1, p2, Lpk6;->a:Lw07;
-
     .line 40
+    iget-object v3, p0, Lorg/telegram/messenger/MediaController;->R0:Landroid/widget/FrameLayout;
+
     .line 41
-    iget p1, p1, Lw07;->K1:I
-
     .line 42
+    iget-object v4, p0, Lorg/telegram/messenger/MediaController;->P0:Lny;
+
     .line 43
-    iput p1, p2, Lpk6;->c:I
-
     .line 44
-    .line 45
-    iput-object v0, p2, Lpk6;->b:Lsac;
+    invoke-virtual {v3, v4}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
+    .line 45
     .line 46
     .line 47
-    iput-boolean p4, p2, Lpk6;->d:Z
+    :cond_2
+    iget-boolean v3, p0, Lorg/telegram/messenger/MediaController;->Q0:Z
 
     .line 48
     .line 49
-    invoke-virtual {v2, p2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    if-eqz v3, :cond_3
 
     .line 50
     .line 51
+    iget-object v3, p0, Lorg/telegram/messenger/MediaController;->P0:Lny;
+
     .line 52
-    if-eqz p3, :cond_2
-
     .line 53
-    .line 54
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->a0:Ljava/util/ArrayList;
+    invoke-virtual {v3, v2}, Lny;->setDrawingReady(Z)V
 
+    .line 54
     .line 55
     .line 56
-    invoke-virtual {p1, p2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    :cond_3
+    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
 
     .line 57
     .line 58
-    .line 59
-    invoke-virtual {p0, v1}, Lorg/telegram/messenger/MediaController;->f(Z)V
+    iget-object v3, p0, Lorg/telegram/messenger/MediaController;->K0:Landroid/view/TextureView;
 
+    .line 59
     .line 60
+    invoke-virtual {v2, v3}, Ls0f;->z0(Landroid/view/TextureView;)V
+
     .line 61
     .line 62
-    :cond_2
-    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
-
     .line 63
+    if-eqz v1, :cond_7
+
     .line 64
     .line 65
-    move-result p1
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->E()V
 
     .line 66
-    const/4 p2, 0x1
-
     .line 67
-    if-ne p1, p2, :cond_3
-
     .line 68
-    .line 69
-    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->C0()V
+    if-eqz v0, :cond_4
 
+    .line 69
     .line 70
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->P0:Lny;
+
     .line 71
     .line 72
-    :cond_3
-    return p2
+    if-eqz v1, :cond_4
 
     .line 73
+    .line 74
+    new-instance v1, Landroid/widget/ImageView;
+
+    .line 75
+    .line 76
+    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->P0:Lny;
+
+    .line 77
+    .line 78
+    invoke-virtual {v2}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 79
+    .line 80
+    .line 81
+    move-result-object v2
+
+    .line 82
+    invoke-direct {v1, v2}, Landroid/widget/ImageView;-><init>(Landroid/content/Context;)V
+
+    .line 83
+    .line 84
+    .line 85
+    iput-object v1, p0, Lorg/telegram/messenger/MediaController;->M0:Landroid/widget/ImageView;
+
+    .line 86
+    .line 87
+    sget-object v2, Landroid/widget/ImageView$ScaleType;->FIT_XY:Landroid/widget/ImageView$ScaleType;
+
+    .line 88
+    .line 89
+    invoke-virtual {v1, v2}, Landroid/widget/ImageView;->setScaleType(Landroid/widget/ImageView$ScaleType;)V
+
+    .line 90
+    .line 91
+    .line 92
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->M0:Landroid/widget/ImageView;
+
+    .line 93
+    .line 94
+    invoke-virtual {v1, v0}, Landroid/widget/ImageView;->setImageBitmap(Landroid/graphics/Bitmap;)V
+
+    .line 95
+    .line 96
+    .line 97
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->P0:Lny;
+
+    .line 98
+    .line 99
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->M0:Landroid/widget/ImageView;
+
+    .line 100
+    .line 101
+    const/4 v2, -0x1
+
+    .line 102
+    const/high16 v3, -0x40800000    # -1.0f
+
+    .line 103
+    .line 104
+    invoke-static {v3, v2}, Lzch;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
+
+    .line 105
+    .line 106
+    .line 107
+    move-result-object v2
+
+    .line 108
+    invoke-virtual {v0, v1, v2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 109
+    .line 110
+    .line 111
     :cond_4
-    return v1
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->L0:Llm9;
+
+    .line 112
+    .line 113
+    if-eqz v0, :cond_7
+
+    .line 114
+    .line 115
+    iput-object p1, p0, Lorg/telegram/messenger/MediaController;->L0:Llm9;
+
+    .line 116
+    .line 117
+    invoke-virtual {v0}, Llm9;->a()V
+
+    .line 118
+    .line 119
+    .line 120
+    return-void
+
+    .line 121
+    :cond_5
+    if-nez v0, :cond_6
+
+    .line 122
+    .line 123
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->u()Landroid/graphics/Bitmap;
+
+    .line 124
+    .line 125
+    .line 126
+    move-result-object p1
+
+    .line 127
+    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->r0(Landroid/graphics/Bitmap;)V
+
+    .line 128
+    .line 129
+    .line 130
+    :cond_6
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->L0:Llm9;
+
+    .line 131
+    .line 132
+    if-eqz p1, :cond_7
+
+    .line 133
+    .line 134
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->P0:Lny;
+
+    .line 135
+    .line 136
+    invoke-virtual {p1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    .line 137
+    .line 138
+    .line 139
+    move-result-object p1
+
+    .line 140
+    if-eqz p1, :cond_7
+
+    .line 141
+    .line 142
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->E()V
+
+    .line 143
+    .line 144
+    .line 145
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->R0:Landroid/widget/FrameLayout;
+
+    .line 146
+    .line 147
+    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->P0:Lny;
+
+    .line 148
+    .line 149
+    invoke-virtual {p1, p0}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+
+    .line 150
+    .line 151
+    .line 152
+    :cond_7
+    return-void
 .end method
 
-.method public final k()V
+.method public final j()V
     .locals 4
 
     .line 1
@@ -21816,7 +19966,7 @@
     const/4 v1, 0x0
 
     .line 3
-    invoke-virtual {p0, v0, v0, v1, v1}, Lorg/telegram/messenger/MediaController;->m(ZZZZ)V
+    invoke-virtual {p0, v0, v0, v1, v1}, Lorg/telegram/messenger/MediaController;->l(ZZZZ)V
 
     .line 4
     .line 5
@@ -21824,11 +19974,11 @@
     const/4 v0, 0x0
 
     .line 7
-    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->E0:Lf10;
+    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->H0:Le20;
 
     .line 8
     .line 9
-    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->C0:Z
+    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->F0:Z
 
     .line 10
     .line 11
@@ -21840,7 +19990,7 @@
 
     .line 13
     .line 14
-    invoke-static {v1}, Lyl3;->q(I)Lyl3;
+    invoke-static {v1}, Lmn3;->q(I)Lmn3;
 
     .line 15
     .line 16
@@ -21848,7 +19998,7 @@
     move-result-object v2
 
     .line 18
-    iget-object v3, v2, Lyl3;->b:Ljava/util/ArrayList;
+    iget-object v3, v2, Lmn3;->b:Ljava/util/ArrayList;
 
     .line 19
     .line 20
@@ -21857,7 +20007,7 @@
     .line 21
     .line 22
     .line 23
-    iget-object v3, v2, Lyl3;->c:Ljava/util/ArrayList;
+    iget-object v3, v2, Lmn3;->c:Ljava/util/ArrayList;
 
     .line 24
     .line 25
@@ -21866,7 +20016,7 @@
     .line 26
     .line 27
     .line 28
-    iget-object v3, v2, Lyl3;->d:Ljava/util/ArrayList;
+    iget-object v3, v2, Lmn3;->d:Ljava/util/ArrayList;
 
     .line 29
     .line 30
@@ -21875,7 +20025,7 @@
     .line 31
     .line 32
     .line 33
-    iget-object v3, v2, Lyl3;->e:Ljava/util/ArrayList;
+    iget-object v3, v2, Lmn3;->e:Ljava/util/ArrayList;
 
     .line 34
     .line 35
@@ -21884,7 +20034,7 @@
     .line 36
     .line 37
     .line 38
-    iget-object v3, v2, Lyl3;->f:Ljava/util/HashMap;
+    iget-object v3, v2, Lmn3;->f:Ljava/util/HashMap;
 
     .line 39
     .line 40
@@ -21893,7 +20043,7 @@
     .line 41
     .line 42
     .line 43
-    iget-object v3, v2, Lyl3;->h:Ljava/util/HashMap;
+    iget-object v3, v2, Lmn3;->h:Ljava/util/HashMap;
 
     .line 44
     .line 45
@@ -21902,11 +20052,11 @@
     .line 46
     .line 47
     .line 48
-    iget-object v2, v2, Lyl3;->G:Lzd6;
+    iget-object v2, v2, Lmn3;->J:Ljg6;
 
     .line 49
     .line 50
-    invoke-virtual {v2}, Lzd6;->b()V
+    invoke-virtual {v2}, Ljg6;->b()V
 
     .line 51
     .line 52
@@ -21919,7 +20069,7 @@
 
     .line 56
     :cond_0
-    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->c0:Ljava/util/ArrayList;
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
 
     .line 57
     .line 58
@@ -21928,7 +20078,7 @@
     .line 59
     .line 60
     .line 61
-    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->d0:Ljava/util/HashMap;
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->g0:Ljava/util/HashMap;
 
     .line 62
     .line 63
@@ -21937,19 +20087,19 @@
     .line 64
     .line 65
     .line 66
-    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->V1:Lnk6;
+    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->M1:Ljm6;
 
     .line 67
     .line 68
-    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
+    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->i0:Ljava/util/ArrayList;
 
     .line 69
     .line 70
-    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->g0:Landroid/util/SparseArray;
+    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->j0:Landroid/util/SparseArray;
 
     .line 71
     .line 72
-    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->n()V
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->m()V
 
     .line 73
     .line 74
@@ -21957,2044 +20107,11 @@
     return-void
 .end method
 
-.method public final k0(Lw07;F)V
-    .locals 7
-
-    .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 2
-    .line 3
-    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->j0:Lobc;
-
-    .line 4
-    .line 5
-    if-nez v1, :cond_0
-
-    .line 6
-    .line 7
-    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->F0:Lobc;
-
-    .line 8
-    .line 9
-    if-eqz v1, :cond_4
-
-    .line 10
-    .line 11
-    :cond_0
-    if-eqz p1, :cond_4
-
-    .line 12
-    .line 13
-    if-eqz v0, :cond_4
-
-    .line 14
-    .line 15
-    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->K(Lw07;)Z
-
-    .line 16
-    .line 17
-    .line 18
-    move-result v1
-
-    .line 19
-    if-eqz v1, :cond_4
-
-    .line 20
-    .line 21
-    :try_start_0
-    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->j0:Lobc;
-
-    .line 22
-    .line 23
-    const/4 v2, 0x0
-
-    .line 24
-    if-eqz v1, :cond_2
-
-    .line 25
-    .line 26
-    invoke-virtual {v1}, Lobc;->U()J
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-wide v3
-
-    .line 30
-    const-wide v5, -0x7fffffffffffffffL    # -4.9E-324
-
-    .line 31
-    .line 32
-    .line 33
-    .line 34
-    .line 35
-    cmp-long v1, v3, v5
-
-    .line 36
-    .line 37
-    if-nez v1, :cond_1
-
-    .line 38
-    .line 39
-    iput p2, p0, Lorg/telegram/messenger/MediaController;->u0:F
-
-    .line 40
-    .line 41
-    goto :goto_0
-
-    .line 42
-    :cond_1
-    iput p2, v0, Lw07;->b0:F
-
-    .line 43
-    .line 44
-    long-to-float v1, v3
-
-    .line 45
-    mul-float/2addr v1, p2
-
-    .line 46
-    float-to-int v1, v1
-
-    .line 47
-    iget-object v3, p0, Lorg/telegram/messenger/MediaController;->j0:Lobc;
-
-    .line 48
-    .line 49
-    int-to-long v4, v1
-
-    .line 50
-    invoke-virtual {v3, v4, v5, v2}, Lobc;->p0(JZ)V
-
-    .line 51
-    .line 52
-    .line 53
-    iput-wide v4, v0, Lw07;->e0:J
-
-    .line 54
-    .line 55
-    iget-boolean p0, p0, Lorg/telegram/messenger/MediaController;->U1:Z
-
-    .line 56
-    .line 57
-    if-nez p0, :cond_3
-
-    .line 58
-    .line 59
-    invoke-static {v4, v5}, Lro;->x(J)V
-
-    .line 60
-    .line 61
-    .line 62
-    goto :goto_0
-
-    .line 63
-    :cond_2
-    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->F0:Lobc;
-
-    .line 64
-    .line 65
-    if-eqz v1, :cond_3
-
-    .line 66
-    .line 67
-    invoke-virtual {v1}, Lobc;->U()J
-
-    .line 68
-    .line 69
-    .line 70
-    move-result-wide v3
-
-    .line 71
-    long-to-float v3, v3
-
-    .line 72
-    mul-float/2addr v3, p2
-
-    .line 73
-    float-to-long v3, v3
-
-    .line 74
-    invoke-virtual {v1, v3, v4}, Lobc;->o0(J)V
-
-    .line 75
-    .line 76
-    .line 77
-    iget-boolean v1, p0, Lorg/telegram/messenger/MediaController;->U1:Z
-
-    .line 78
-    .line 79
-    if-nez v1, :cond_3
-
-    .line 80
-    .line 81
-    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->F0:Lobc;
-
-    .line 82
-    .line 83
-    invoke-virtual {p0}, Lobc;->U()J
-
-    .line 84
-    .line 85
-    .line 86
-    move-result-wide v3
-
-    .line 87
-    long-to-float p0, v3
-
-    .line 88
-    mul-float/2addr p0, p2
-
-    .line 89
-    float-to-long v3, p0
-
-    .line 90
-    invoke-static {v3, v4}, Lro;->x(J)V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 91
-    .line 92
-    .line 93
-    :cond_3
-    :goto_0
-    iget p0, p1, Lw07;->K1:I
-
-    .line 94
-    .line 95
-    invoke-static {p0}, Lzk7;->f(I)Lzk7;
-
-    .line 96
-    .line 97
-    .line 98
-    move-result-object p0
-
-    .line 99
-    invoke-virtual {v0}, Lw07;->f1()I
-
-    .line 100
-    .line 101
-    .line 102
-    move-result p1
-
-    .line 103
-    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 104
-    .line 105
-    .line 106
-    move-result-object p1
-
-    .line 107
-    invoke-static {p2}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    .line 108
-    .line 109
-    .line 110
-    move-result-object p2
-
-    .line 111
-    const/4 v0, 0x2
-
-    .line 112
-    new-array v0, v0, [Ljava/lang/Object;
-
-    .line 113
-    .line 114
-    aput-object p1, v0, v2
-
-    .line 115
-    .line 116
-    const/4 p1, 0x1
-
-    .line 117
-    aput-object p2, v0, p1
-
-    .line 118
-    .line 119
-    sget p1, Lzk7;->j2:I
-
-    .line 120
-    .line 121
-    invoke-virtual {p0, p1, v0}, Lzk7;->k(I[Ljava/lang/Object;)V
-
-    .line 122
-    .line 123
-    .line 124
-    return-void
-
-    .line 125
-    :catch_0
-    move-exception p0
-
-    .line 126
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
-
-    .line 127
-    .line 128
-    .line 129
-    :cond_4
-    return-void
-.end method
-
-.method public final l(ZZ)V
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    invoke-virtual {p0, p1, p2, v0, v0}, Lorg/telegram/messenger/MediaController;->m(ZZZZ)V
-
-    .line 3
-    .line 4
-    .line 5
-    return-void
-.end method
-
-.method public final m(ZZZZ)V
-    .locals 19
-
-    .line 1
-    move-object/from16 v1, p0
-
-    .line 2
-    .line 3
-    sget v0, Lzk7;->k2:I
-
-    .line 4
-    .line 5
-    if-eqz p2, :cond_0
-
-    .line 6
-    .line 7
-    invoke-virtual {v1}, Lorg/telegram/messenger/MediaController;->d0()Z
-
-    .line 8
-    .line 9
-    .line 10
-    move-result v2
-
-    .line 11
-    if-nez v2, :cond_17
-
-    .line 12
-    .line 13
-    :cond_0
-    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->j0:Lobc;
-
-    .line 14
-    .line 15
-    const/4 v14, 0x2
-
-    .line 16
-    const-wide/16 v3, 0x0
-
-    .line 17
-    .line 18
-    const/4 v15, 0x1
-
-    .line 19
-    const/4 v5, 0x0
-
-    .line 20
-    const/4 v6, 0x0
-
-    .line 21
-    if-eqz v2, :cond_4
-
-    .line 22
-    .line 23
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->x0:Lik6;
-
-    .line 24
-    .line 25
-    if-eqz v0, :cond_1
-
-    .line 26
-    .line 27
-    invoke-virtual {v0}, Lik6;->a()V
-
-    .line 28
-    .line 29
-    .line 30
-    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->x0:Lik6;
-
-    .line 31
-    .line 32
-    :cond_1
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->R1:Landroid/animation/ValueAnimator;
-
-    .line 33
-    .line 34
-    if-eqz v0, :cond_2
-
-    .line 35
-    .line 36
-    invoke-virtual {v0}, Landroid/animation/ValueAnimator;->removeAllUpdateListeners()V
-
-    .line 37
-    .line 38
-    .line 39
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->R1:Landroid/animation/ValueAnimator;
-
-    .line 40
-    .line 41
-    invoke-virtual {v0}, Landroid/animation/ValueAnimator;->cancel()V
-
-    .line 42
-    .line 43
-    .line 44
-    :cond_2
-    invoke-static {}, Lro;->w()Z
-
-    .line 45
-    .line 46
-    .line 47
-    move-result v0
-
-    .line 48
-    if-nez v0, :cond_3
-
-    .line 49
-    .line 50
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->j0:Lobc;
-
-    .line 51
-    .line 52
-    invoke-virtual {v0}, Lobc;->c0()Z
-
-    .line 53
-    .line 54
-    .line 55
-    move-result v0
-
-    .line 56
-    if-eqz v0, :cond_3
-
-    .line 57
-    .line 58
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 59
-    .line 60
-    if-eqz v0, :cond_3
-
-    .line 61
-    .line 62
-    iget-object v0, v0, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
-
-    .line 63
-    .line 64
-    invoke-static {v0}, Lw07;->R4(Lorg/telegram/tgnet/TLRPC$Message;)Z
-
-    .line 65
-    .line 66
-    .line 67
-    move-result v0
-
-    .line 68
-    if-nez v0, :cond_3
-
-    .line 69
-    .line 70
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->j0:Lobc;
-
-    .line 71
-    .line 72
-    iget v2, v1, Lorg/telegram/messenger/MediaController;->Q1:F
-
-    .line 73
-    .line 74
-    new-array v7, v14, [F
-
-    .line 75
-    .line 76
-    aput v2, v7, v5
-
-    .line 77
-    .line 78
-    const/4 v2, 0x0
-
-    .line 79
-    aput v2, v7, v15
-
-    .line 80
-    .line 81
-    invoke-static {v7}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
-
-    .line 82
-    .line 83
-    .line 84
-    move-result-object v2
-
-    .line 85
-    new-instance v7, Lsk;
-
-    .line 86
-    .line 87
-    const/16 v8, 0x14
-
-    .line 88
-    .line 89
-    invoke-direct {v7, v1, v0, v8}, Lsk;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
-
-    .line 90
-    .line 91
-    .line 92
-    invoke-virtual {v2, v7}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
-
-    .line 93
-    .line 94
-    .line 95
-    new-instance v7, Lcp4;
-
-    .line 96
-    .line 97
-    const/16 v8, 0x15
-
-    .line 98
-    .line 99
-    invoke-direct {v7, v0, v8}, Lcp4;-><init>(Ljava/lang/Object;B)V
-
-    .line 100
-    .line 101
-    .line 102
-    invoke-virtual {v2, v7}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
-
-    .line 103
-    .line 104
-    .line 105
-    const-wide/16 v7, 0x12c
-
-    .line 106
-    .line 107
-    invoke-virtual {v2, v7, v8}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
-
-    .line 108
-    .line 109
-    .line 110
-    invoke-virtual {v2}, Landroid/animation/ValueAnimator;->start()V
-
-    .line 111
-    .line 112
-    .line 113
-    goto :goto_0
-
-    .line 114
-    :cond_3
-    :try_start_0
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->j0:Lobc;
-
-    .line 115
-    .line 116
-    invoke-virtual {v0}, Lobc;->l0()V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 117
-    .line 118
-    .line 119
-    goto :goto_0
-
-    .line 120
-    :catch_0
-    move-exception v0
-
-    .line 121
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
-
-    .line 122
-    .line 123
-    .line 124
-    :goto_0
-    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->j0:Lobc;
-
-    .line 125
-    .line 126
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 127
-    .line 128
-    invoke-static {v0}, Lgkb;->N1(Lw07;)V
-
-    .line 129
-    .line 130
-    .line 131
-    goto/16 :goto_3
-
-    .line 132
-    .line 133
-    :cond_4
-    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->F0:Lobc;
-
-    .line 134
-    .line 135
-    if-eqz v2, :cond_7
-
-    .line 136
-    .line 137
-    invoke-virtual {v1}, Lorg/telegram/messenger/MediaController;->E()V
-
-    .line 138
-    .line 139
-    .line 140
-    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->M0:Lwx;
-
-    .line 141
-    .line 142
-    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->O0:Landroid/widget/FrameLayout;
-
-    .line 143
-    .line 144
-    iput-boolean v5, v1, Lorg/telegram/messenger/MediaController;->Q0:Z
-
-    .line 145
-    .line 146
-    iput-boolean v5, v1, Lorg/telegram/messenger/MediaController;->N0:Z
-
-    .line 147
-    .line 148
-    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->H0:Landroid/view/TextureView;
-
-    .line 149
-    .line 150
-    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->w0:Lw07;
-
-    .line 151
-    .line 152
-    if-eqz p4, :cond_5
-
-    .line 153
-    .line 154
-    invoke-static {}, Lorg/telegram/ui/PhotoViewer;->r0()Lorg/telegram/ui/PhotoViewer;
-
-    .line 155
-    .line 156
-    .line 157
-    move-result-object v2
-
-    .line 158
-    iget-object v7, v1, Lorg/telegram/messenger/MediaController;->F0:Lobc;
-
-    .line 159
-    .line 160
-    iput-object v7, v2, Lorg/telegram/ui/PhotoViewer;->S2:Lobc;
-
-    .line 161
-    .line 162
-    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 163
-    .line 164
-    iput-object v2, v1, Lorg/telegram/messenger/MediaController;->w0:Lw07;
-
-    .line 165
-    .line 166
-    iget v2, v2, Lw07;->K1:I
-
-    .line 167
-    .line 168
-    invoke-static {v2}, Lzk7;->f(I)Lzk7;
-
-    .line 169
-    .line 170
-    .line 171
-    move-result-object v2
-
-    .line 172
-    iget-object v7, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 173
-    .line 174
-    new-array v8, v14, [Ljava/lang/Object;
-
-    .line 175
-    .line 176
-    aput-object v7, v8, v5
-
-    .line 177
-    .line 178
-    sget-object v7, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-
-    .line 179
-    .line 180
-    aput-object v7, v8, v15
-
-    .line 181
-    .line 182
-    invoke-virtual {v2, v0, v8}, Lzk7;->k(I[Ljava/lang/Object;)V
-
-    .line 183
-    .line 184
-    .line 185
-    goto :goto_1
-
-    .line 186
-    :cond_5
-    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->F0:Lobc;
-
-    .line 187
-    .line 188
-    invoke-virtual {v2}, Lobc;->S()J
-
-    .line 189
-    .line 190
-    .line 191
-    move-result-wide v7
-
-    .line 192
-    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 193
-    .line 194
-    if-eqz v2, :cond_6
-
-    .line 195
-    .line 196
-    iget-object v2, v2, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
-
-    .line 197
-    .line 198
-    invoke-static {v2}, Lw07;->L4(Lorg/telegram/tgnet/TLRPC$Message;)Z
-
-    .line 199
-    .line 200
-    .line 201
-    move-result v2
-
-    .line 202
-    if-eqz v2, :cond_6
-
-    .line 203
-    .line 204
-    cmp-long v2, v7, v3
-
-    .line 205
-    .line 206
-    if-lez v2, :cond_6
-
-    .line 207
-    .line 208
-    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 209
-    .line 210
-    long-to-int v7, v7
-
-    .line 211
-    iput v7, v2, Lw07;->d0:I
-
-    .line 212
-    .line 213
-    iget v2, v2, Lw07;->K1:I
-
-    .line 214
-    .line 215
-    invoke-static {v2}, Lzk7;->f(I)Lzk7;
-
-    .line 216
-    .line 217
-    .line 218
-    move-result-object v2
-
-    .line 219
-    iget-object v7, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 220
-    .line 221
-    new-array v8, v14, [Ljava/lang/Object;
-
-    .line 222
-    .line 223
-    aput-object v7, v8, v5
-
-    .line 224
-    .line 225
-    sget-object v7, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
-
-    .line 226
-    .line 227
-    aput-object v7, v8, v15
-
-    .line 228
-    .line 229
-    invoke-virtual {v2, v0, v8}, Lzk7;->k(I[Ljava/lang/Object;)V
-
-    .line 230
-    .line 231
-    .line 232
-    :cond_6
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->F0:Lobc;
-
-    .line 233
-    .line 234
-    invoke-virtual {v0}, Lobc;->l0()V
-
-    .line 235
-    .line 236
-    .line 237
-    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->F0:Lobc;
-
-    .line 238
-    .line 239
-    :goto_1
-    :try_start_1
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->K0:Lorg/telegram/ui/LaunchActivity;
-
-    .line 240
-    .line 241
-    invoke-virtual {v0}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
-
-    .line 242
-    .line 243
-    .line 244
-    move-result-object v0
-
-    .line 245
-    const/16 v2, 0x80
-
-    .line 246
-    .line 247
-    invoke-virtual {v0, v2}, Landroid/view/Window;->clearFlags(I)V
-    :try_end_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
-
-    .line 248
-    .line 249
-    .line 250
-    goto :goto_2
-
-    .line 251
-    :catch_1
-    move-exception v0
-
-    .line 252
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
-
-    .line 253
-    .line 254
-    .line 255
-    :goto_2
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 256
-    .line 257
-    if-eqz v0, :cond_7
-
-    .line 258
-    .line 259
-    if-nez p4, :cond_7
-
-    .line 260
-    .line 261
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->d1:Lvj6;
-
-    .line 262
-    .line 263
-    invoke-static {v0}, Lnl;->r(Ljava/lang/Runnable;)V
-
-    .line 264
-    .line 265
-    .line 266
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 267
-    .line 268
-    iget v0, v0, Lw07;->K1:I
-
-    .line 269
-    .line 270
-    invoke-static {v0}, Lb84;->H(I)Lb84;
-
-    .line 271
-    .line 272
-    .line 273
-    move-result-object v0
-
-    .line 274
-    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 275
-    .line 276
-    invoke-virtual {v2}, Lw07;->F0()Lorg/telegram/tgnet/TLRPC$Document;
-
-    .line 277
-    .line 278
-    .line 279
-    move-result-object v2
-
-    .line 280
-    invoke-virtual {v0, v2, v15, v5}, Lb84;->b0(Lorg/telegram/tgnet/TLRPC$Document;ZZ)V
-
-    .line 281
-    .line 282
-    .line 283
-    :cond_7
-    :goto_3
-    invoke-virtual {v1}, Lorg/telegram/messenger/MediaController;->D0()V
-
-    .line 284
-    .line 285
-    .line 286
-    iput-boolean v5, v1, Lorg/telegram/messenger/MediaController;->h0:Z
-
-    .line 287
-    .line 288
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 289
-    .line 290
-    if-eqz v0, :cond_14
-
-    .line 291
-    .line 292
-    iget-boolean v2, v1, Lorg/telegram/messenger/MediaController;->B0:Z
-
-    .line 293
-    .line 294
-    if-eqz v2, :cond_8
-
-    .line 295
-    .line 296
-    iget v0, v0, Lw07;->K1:I
-
-    .line 297
-    .line 298
-    invoke-static {v0}, Lb84;->H(I)Lb84;
-
-    .line 299
-    .line 300
-    .line 301
-    move-result-object v0
-
-    .line 302
-    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 303
-    .line 304
-    invoke-virtual {v2}, Lw07;->F0()Lorg/telegram/tgnet/TLRPC$Document;
-
-    .line 305
-    .line 306
-    .line 307
-    move-result-object v2
-
-    .line 308
-    invoke-virtual {v0, v2}, Lb84;->g(Lorg/telegram/tgnet/TLRPC$Document;)V
-
-    .line 309
-    .line 310
-    .line 311
-    :cond_8
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 312
-    .line 313
-    if-eqz p1, :cond_9
-
-    .line 314
-    .line 315
-    invoke-virtual {v0}, Lw07;->H5()V
-
-    .line 316
-    .line 317
-    .line 318
-    iget v2, v0, Lw07;->K1:I
-
-    .line 319
-    .line 320
-    invoke-static {v2}, Lzk7;->f(I)Lzk7;
-
-    .line 321
-    .line 322
-    .line 323
-    move-result-object v2
-
-    .line 324
-    sget v7, Lzk7;->f2:I
-
-    .line 325
-    .line 326
-    iget-object v8, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 327
-    .line 328
-    invoke-virtual {v8}, Lw07;->f1()I
-
-    .line 329
-    .line 330
-    .line 331
-    move-result v8
-
-    .line 332
-    invoke-static {v8}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 333
-    .line 334
-    .line 335
-    move-result-object v8
-
-    .line 336
-    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 337
-    .line 338
-    .line 339
-    move-result-object v9
-
-    .line 340
-    new-array v10, v14, [Ljava/lang/Object;
-
-    .line 341
-    .line 342
-    aput-object v8, v10, v5
-
-    .line 343
-    .line 344
-    aput-object v9, v10, v15
-
-    .line 345
-    .line 346
-    invoke-virtual {v2, v7, v10}, Lzk7;->k(I[Ljava/lang/Object;)V
-
-    .line 347
-    .line 348
-    .line 349
-    :cond_9
-    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 350
-    .line 351
-    iput-boolean v5, v1, Lorg/telegram/messenger/MediaController;->B0:Z
-
-    .line 352
-    .line 353
-    if-eqz p1, :cond_13
-
-    .line 354
-    .line 355
-    sget-object v2, Lxm7;->p0:Landroid/media/AudioManager;
-
-    .line 356
-    .line 357
-    invoke-virtual {v2, v1}, Landroid/media/AudioManager;->abandonAudioFocus(Landroid/media/AudioManager$OnAudioFocusChangeListener;)I
-
-    .line 358
-    .line 359
-    .line 360
-    iput-byte v5, v1, Lorg/telegram/messenger/MediaController;->V:B
-
-    .line 361
-    .line 362
-    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
-
-    .line 363
-    .line 364
-    const/4 v7, -0x1
-
-    .line 365
-    if-eqz v2, :cond_b
-
-    .line 366
-    .line 367
-    if-eqz p3, :cond_a
-
-    .line 368
-    .line 369
-    invoke-virtual {v2, v0}, Ljava/util/ArrayList;->indexOf(Ljava/lang/Object;)I
-
-    .line 370
-    .line 371
-    .line 372
-    move-result v7
-
-    .line 373
-    if-ltz v7, :cond_a
-
-    .line 374
-    .line 375
-    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
-
-    .line 376
-    .line 377
-    invoke-virtual {v2, v7}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
-
-    .line 378
-    .line 379
-    .line 380
-    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->g0:Landroid/util/SparseArray;
-
-    .line 381
-    .line 382
-    invoke-virtual {v0}, Lw07;->f1()I
-
-    .line 383
-    .line 384
-    .line 385
-    move-result v8
-
-    .line 386
-    invoke-virtual {v2, v8}, Landroid/util/SparseArray;->remove(I)V
-
-    .line 387
-    .line 388
-    .line 389
-    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
-
-    .line 390
-    .line 391
-    invoke-virtual {v2}, Ljava/util/ArrayList;->isEmpty()Z
-
-    .line 392
-    .line 393
-    .line 394
-    move-result v2
-
-    .line 395
-    if-eqz v2, :cond_b
-
-    .line 396
-    .line 397
-    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
-
-    .line 398
-    .line 399
-    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->g0:Landroid/util/SparseArray;
-
-    .line 400
-    .line 401
-    goto :goto_4
-
-    .line 402
-    :cond_a
-    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
-
-    .line 403
-    .line 404
-    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->g0:Landroid/util/SparseArray;
-
-    .line 405
-    .line 406
-    :cond_b
-    :goto_4
-    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
-
-    .line 407
-    .line 408
-    if-eqz v2, :cond_d
-
-    .line 409
-    .line 410
-    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
-
-    .line 411
-    .line 412
-    .line 413
-    move-result v2
-
-    .line 414
-    if-ge v7, v2, :cond_d
-
-    .line 415
-    .line 416
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
-
-    .line 417
-    .line 418
-    invoke-virtual {v0, v7}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 419
-    .line 420
-    .line 421
-    move-result-object v0
-
-    .line 422
-    check-cast v0, Lw07;
-
-    .line 423
-    .line 424
-    invoke-virtual {v1, v0}, Lorg/telegram/messenger/MediaController;->V(Lw07;)Z
-
-    .line 425
-    .line 426
-    .line 427
-    invoke-virtual {v0}, Lw07;->h4()Z
-
-    .line 428
-    .line 429
-    .line 430
-    move-result v0
-
-    .line 431
-    if-nez v0, :cond_c
-
-    .line 432
-    .line 433
-    invoke-virtual {v1}, Lorg/telegram/messenger/MediaController;->o()V
-
-    .line 434
-    .line 435
-    .line 436
-    :cond_c
-    move v8, v5
-
-    .line 437
-    move v5, v15
-
-    .line 438
-    goto/16 :goto_7
-
-    .line 439
-    .line 440
-    :cond_d
-    iget-object v2, v0, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
-
-    .line 441
-    .line 442
-    invoke-static {v2}, Lw07;->R4(Lorg/telegram/tgnet/TLRPC$Message;)Z
-
-    .line 443
-    .line 444
-    .line 445
-    move-result v2
-
-    .line 446
-    if-nez v2, :cond_e
-
-    .line 447
-    .line 448
-    invoke-virtual {v0}, Lw07;->h4()Z
-
-    .line 449
-    .line 450
-    .line 451
-    move-result v2
-
-    .line 452
-    if-eqz v2, :cond_12
-
-    .line 453
-    .line 454
-    :cond_e
-    invoke-virtual {v0}, Lw07;->f1()I
-
-    .line 455
-    .line 456
-    .line 457
-    move-result v2
-
-    .line 458
-    if-eqz v2, :cond_12
-
-    .line 459
-    .line 460
-    iget-boolean v2, v1, Lorg/telegram/messenger/MediaController;->M:Z
-
-    .line 461
-    .line 462
-    if-eqz v2, :cond_12
-
-    .line 463
-    .line 464
-    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->s:Lvr1;
-
-    .line 465
-    .line 466
-    if-eqz v2, :cond_12
-
-    .line 467
-    .line 468
-    iget-boolean v2, v1, Lorg/telegram/messenger/MediaController;->O:Z
-
-    .line 469
-    .line 470
-    if-eqz v2, :cond_12
-
-    .line 471
-    .line 472
-    invoke-static {v15}, Lgba;->k(Z)Z
-
-    .line 473
-    .line 474
-    .line 475
-    move-result v2
-
-    .line 476
-    if-eqz v2, :cond_12
-
-    .line 477
-    .line 478
-    iput-boolean v15, v1, Lorg/telegram/messenger/MediaController;->r:Z
-
-    .line 479
-    .line 480
-    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->s:Lvr1;
-
-    .line 481
-    .line 482
-    invoke-virtual {v2}, Lorg/telegram/ui/ActionBar/e;->getCurrentAccount()I
-
-    .line 483
-    .line 484
-    .line 485
-    move-result v2
-
-    .line 486
-    iget-object v7, v1, Lorg/telegram/messenger/MediaController;->s:Lvr1;
-
-    .line 487
-    .line 488
-    invoke-virtual {v7}, Lvr1;->a()J
-
-    .line 489
-    .line 490
-    .line 491
-    move-result-wide v7
-
-    .line 492
-    iget-object v9, v1, Lorg/telegram/messenger/MediaController;->s:Lvr1;
-
-    .line 493
-    .line 494
-    move-object v10, v6
-
-    .line 495
-    iget-object v6, v9, Lvr1;->m4:Lw07;
-
-    .line 496
-    .line 497
-    invoke-virtual {v9}, Lorg/telegram/ui/ActionBar/e;->getClassGuid()I
-
-    .line 498
-    .line 499
-    .line 500
-    move-result v9
-
-    .line 501
-    iget-object v11, v1, Lorg/telegram/messenger/MediaController;->s:Lvr1;
-
-    .line 502
-    .line 503
-    if-eqz v11, :cond_f
-
-    .line 504
-    .line 505
-    invoke-virtual {v11}, Lvr1;->X6()Ls2a;
-
-    .line 506
-    .line 507
-    .line 508
-    move-result-object v11
-
-    .line 509
-    goto :goto_5
-
-    .line 510
-    :cond_f
-    move-object v11, v10
-
-    .line 511
-    :goto_5
-    iget-object v12, v1, Lorg/telegram/messenger/MediaController;->s:Lvr1;
-
-    .line 512
-    .line 513
-    if-eqz v12, :cond_10
-
-    .line 514
-    .line 515
-    invoke-virtual {v12}, Lvr1;->j7()J
-
-    .line 516
-    .line 517
-    .line 518
-    move-result-wide v3
-
-    .line 519
-    :cond_10
-    iget-object v12, v1, Lorg/telegram/messenger/MediaController;->s:Lvr1;
-
-    .line 520
-    .line 521
-    if-eqz v12, :cond_11
-
-    .line 522
-    .line 523
-    iget-object v10, v12, Lvr1;->y5:Li37;
-
-    .line 524
-    .line 525
-    :cond_11
-    move-object v13, v10
-
-    .line 526
-    const/4 v5, 0x0
-
-    .line 527
-    move-wide/from16 v17, v7
-
-    .line 528
-    .line 529
-    move-object v10, v11
-
-    .line 530
-    move-wide v11, v3
-
-    .line 531
-    move-wide/from16 v3, v17
-
-    .line 532
-    .line 533
-    const/4 v7, 0x0
-
-    .line 534
-    move v8, v9
-
-    .line 535
-    const/4 v9, 0x0
-
-    .line 536
-    invoke-virtual/range {v1 .. v13}, Lorg/telegram/messenger/MediaController;->B0(IJLw07;Lw07;Lorg/telegram/tgnet/tl/TL_stories$StoryItem;IZLs2a;JLi37;)V
-
-    .line 537
-    .line 538
-    .line 539
-    iput-boolean v15, v1, Lorg/telegram/messenger/MediaController;->P:Z
-
-    .line 540
-    .line 541
-    :cond_12
-    iget v2, v0, Lw07;->K1:I
-
-    .line 542
-    .line 543
-    invoke-static {v2}, Lzk7;->f(I)Lzk7;
-
-    .line 544
-    .line 545
-    .line 546
-    move-result-object v2
-
-    .line 547
-    sget v3, Lzk7;->g2:I
-
-    .line 548
-    .line 549
-    invoke-virtual {v0}, Lw07;->f1()I
-
-    .line 550
-    .line 551
-    .line 552
-    move-result v0
-
-    .line 553
-    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 554
-    .line 555
-    .line 556
-    move-result-object v0
-
-    .line 557
-    invoke-static/range {p2 .. p2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    .line 558
-    .line 559
-    .line 560
-    move-result-object v4
-
-    .line 561
-    new-array v5, v14, [Ljava/lang/Object;
-
-    .line 562
-    .line 563
-    const/4 v8, 0x0
-
-    .line 564
-    aput-object v0, v5, v8
-
-    .line 565
-    .line 566
-    aput-object v4, v5, v15
-
-    .line 567
-    .line 568
-    invoke-virtual {v2, v3, v5}, Lzk7;->k(I[Ljava/lang/Object;)V
-
-    .line 569
-    .line 570
-    .line 571
-    invoke-virtual {v1}, Lorg/telegram/messenger/MediaController;->o()V
-
-    .line 572
-    .line 573
-    .line 574
-    goto :goto_6
-
-    .line 575
-    :cond_13
-    move v8, v5
-
-    .line 576
-    :goto_6
-    move v5, v8
-
-    .line 577
-    :goto_7
-    if-eqz p2, :cond_15
-
-    .line 578
-    .line 579
-    new-instance v0, Landroid/content/Intent;
-
-    .line 580
-    .line 581
-    sget-object v2, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
-
-    .line 582
-    .line 583
-    const-class v3, Lorg/telegram/messenger/MusicPlayerService;
-
-    .line 584
-    .line 585
-    invoke-direct {v0, v2, v3}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
-
-    .line 586
-    .line 587
-    .line 588
-    sget-object v2, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
-
-    .line 589
-    .line 590
-    invoke-virtual {v2, v0}, Landroid/content/Context;->stopService(Landroid/content/Intent;)Z
-
-    .line 591
-    .line 592
-    .line 593
-    goto :goto_8
-
-    .line 594
-    :cond_14
-    move v8, v5
-
-    .line 595
-    :cond_15
-    :goto_8
-    if-nez v5, :cond_16
-
-    .line 596
-    .line 597
-    if-eqz p3, :cond_16
-
-    .line 598
-    .line 599
-    invoke-static {v15}, Lgba;->k(Z)Z
-
-    .line 600
-    .line 601
-    .line 602
-    move-result v0
-
-    .line 603
-    if-nez v0, :cond_16
-
-    .line 604
-    .line 605
-    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->s:Lvr1;
-
-    .line 606
-    .line 607
-    invoke-virtual {v1, v0, v8, v8}, Lorg/telegram/messenger/MediaController;->E0(Lvr1;ZZ)V
-
-    .line 608
-    .line 609
-    .line 610
-    iput-object v0, v1, Lorg/telegram/messenger/MediaController;->s:Lvr1;
-
-    .line 611
-    .line 612
-    :cond_16
-    if-eqz p2, :cond_17
-
-    .line 613
-    .line 614
-    invoke-static {}, Lro;->f()Landroid/content/Context;
-
-    .line 615
-    .line 616
-    .line 617
-    move-result-object v0
-
-    .line 618
-    if-eqz v0, :cond_17
-
-    .line 619
-    .line 620
-    :try_start_2
-    invoke-static {}, Lro;->f()Landroid/content/Context;
-
-    .line 621
-    .line 622
-    .line 623
-    move-result-object v0
-
-    .line 624
-    invoke-static {v0}, Lha1;->c(Landroid/content/Context;)Lha1;
-
-    .line 625
-    .line 626
-    .line 627
-    move-result-object v0
-
-    .line 628
-    if-eqz v0, :cond_17
-
-    .line 629
-    .line 630
-    invoke-virtual {v0}, Lha1;->b()Lw6a;
-
-    .line 631
-    .line 632
-    .line 633
-    move-result-object v0
-
-    .line 634
-    invoke-virtual {v0, v15}, Lw6a;->b(Z)V
-    :try_end_2
-    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_2
-
-    .line 635
-    .line 636
-    .line 637
-    goto :goto_9
-
-    .line 638
-    :catch_2
-    move-exception v0
-
-    .line 639
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
-
-    .line 640
-    .line 641
-    .line 642
-    :cond_17
-    :goto_9
-    return-void
-.end method
-
-.method public final m0(Z)V
-    .locals 4
-
-    .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->M0:Lwx;
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_7
-
-    .line 4
-    .line 5
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->F0:Lobc;
-
-    .line 6
-    .line 7
-    if-eqz v0, :cond_7
-
-    .line 8
-    .line 9
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->I0:Lil9;
-
-    .line 10
-    .line 11
-    if-eqz p1, :cond_5
-
-    .line 12
-    .line 13
-    if-eqz v0, :cond_0
-
-    .line 14
-    .line 15
-    iget-object p1, v0, Lil9;->a:Lic8;
-
-    .line 16
-    .line 17
-    invoke-virtual {p1}, Lic8;->d()Landroid/graphics/Bitmap;
-
-    .line 18
-    .line 19
-    .line 20
-    move-result-object p1
-
-    .line 21
-    goto :goto_0
-
-    .line 22
-    :cond_0
-    const/4 p1, 0x0
-
-    .line 23
-    :goto_0
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->I0:Lil9;
-
-    .line 24
-    .line 25
-    const/4 v1, 0x1
-
-    .line 26
-    if-eqz v0, :cond_1
-
-    .line 27
-    .line 28
-    move v0, v1
-
-    .line 29
-    goto :goto_1
-
-    .line 30
-    :cond_1
-    const/4 v0, 0x0
-
-    .line 31
-    :goto_1
-    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->M0:Lwx;
-
-    .line 32
-    .line 33
-    invoke-virtual {v2}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
-    .line 34
-    .line 35
-    .line 36
-    move-result-object v2
-
-    .line 37
-    if-nez v2, :cond_2
-
-    .line 38
-    .line 39
-    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->O0:Landroid/widget/FrameLayout;
-
-    .line 40
-    .line 41
-    iget-object v3, p0, Lorg/telegram/messenger/MediaController;->M0:Lwx;
-
-    .line 42
-    .line 43
-    invoke-virtual {v2, v3}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
-
-    .line 44
-    .line 45
-    .line 46
-    :cond_2
-    iget-boolean v2, p0, Lorg/telegram/messenger/MediaController;->N0:Z
-
-    .line 47
-    .line 48
-    if-eqz v2, :cond_3
-
-    .line 49
-    .line 50
-    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->M0:Lwx;
-
-    .line 51
-    .line 52
-    invoke-virtual {v2, v1}, Lwx;->setDrawingReady(Z)V
-
-    .line 53
-    .line 54
-    .line 55
-    :cond_3
-    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->F0:Lobc;
-
-    .line 56
-    .line 57
-    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->H0:Landroid/view/TextureView;
-
-    .line 58
-    .line 59
-    invoke-virtual {v1, v2}, Lobc;->z0(Landroid/view/TextureView;)V
-
-    .line 60
-    .line 61
-    .line 62
-    if-eqz v0, :cond_7
-
-    .line 63
-    .line 64
-    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->E()V
-
-    .line 65
-    .line 66
-    .line 67
-    if-eqz p1, :cond_4
-
-    .line 68
-    .line 69
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->M0:Lwx;
-
-    .line 70
-    .line 71
-    if-eqz v0, :cond_4
-
-    .line 72
-    .line 73
-    new-instance v0, Landroid/widget/ImageView;
-
-    .line 74
-    .line 75
-    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->M0:Lwx;
-
-    .line 76
-    .line 77
-    invoke-virtual {v1}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    .line 78
-    .line 79
-    .line 80
-    move-result-object v1
-
-    .line 81
-    invoke-direct {v0, v1}, Landroid/widget/ImageView;-><init>(Landroid/content/Context;)V
-
-    .line 82
-    .line 83
-    .line 84
-    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->J0:Landroid/widget/ImageView;
-
-    .line 85
-    .line 86
-    sget-object v1, Landroid/widget/ImageView$ScaleType;->FIT_XY:Landroid/widget/ImageView$ScaleType;
-
-    .line 87
-    .line 88
-    invoke-virtual {v0, v1}, Landroid/widget/ImageView;->setScaleType(Landroid/widget/ImageView$ScaleType;)V
-
-    .line 89
-    .line 90
-    .line 91
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->J0:Landroid/widget/ImageView;
-
-    .line 92
-    .line 93
-    invoke-virtual {v0, p1}, Landroid/widget/ImageView;->setImageBitmap(Landroid/graphics/Bitmap;)V
-
-    .line 94
-    .line 95
-    .line 96
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->M0:Lwx;
-
-    .line 97
-    .line 98
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->J0:Landroid/widget/ImageView;
-
-    .line 99
-    .line 100
-    const/4 v1, -0x1
-
-    .line 101
-    const/high16 v2, -0x40800000    # -1.0f
-
-    .line 102
-    .line 103
-    invoke-static {v2, v1}, Lame;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
-
-    .line 104
-    .line 105
-    .line 106
-    move-result-object v1
-
-    .line 107
-    invoke-virtual {p1, v0, v1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
-
-    .line 108
-    .line 109
-    .line 110
-    :cond_4
-    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->o()V
-
-    .line 111
-    .line 112
-    .line 113
-    return-void
-
-    .line 114
-    :cond_5
-    if-nez v0, :cond_6
-
-    .line 115
-    .line 116
-    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->w()Landroid/graphics/Bitmap;
-
-    .line 117
-    .line 118
-    .line 119
-    move-result-object p1
-
-    .line 120
-    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->w0(Landroid/graphics/Bitmap;)V
-
-    .line 121
-    .line 122
-    .line 123
-    :cond_6
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->I0:Lil9;
-
-    .line 124
-    .line 125
-    if-eqz p1, :cond_7
-
-    .line 126
-    .line 127
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->M0:Lwx;
-
-    .line 128
-    .line 129
-    invoke-virtual {p1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
-    .line 130
-    .line 131
-    .line 132
-    move-result-object p1
-
-    .line 133
-    if-eqz p1, :cond_7
-
-    .line 134
-    .line 135
-    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->E()V
-
-    .line 136
-    .line 137
-    .line 138
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->O0:Landroid/widget/FrameLayout;
-
-    .line 139
-    .line 140
-    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->M0:Lwx;
-
-    .line 141
-    .line 142
-    invoke-virtual {p1, p0}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
-
-    .line 143
-    .line 144
-    .line 145
-    :cond_7
-    return-void
-.end method
-
-.method public final n()V
-    .locals 6
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->R0:Ly87;
-
-    .line 3
-    .line 4
-    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->S0:Ljava/util/ArrayList;
-
-    .line 5
-    .line 6
-    invoke-virtual {v1}, Ljava/util/ArrayList;->clear()V
-
-    .line 7
-    .line 8
-    .line 9
-    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->T0:Ljava/util/HashMap;
-
-    .line 10
-    .line 11
-    invoke-virtual {v1}, Ljava/util/HashMap;->clear()V
-
-    .line 12
-    .line 13
-    .line 14
-    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->U0:Ljava/util/ArrayList;
-
-    .line 15
-    .line 16
-    invoke-virtual {v1}, Ljava/util/ArrayList;->clear()V
-
-    .line 17
-    .line 18
-    .line 19
-    const/4 v1, 0x0
-
-    .line 20
-    iput v1, p0, Lorg/telegram/messenger/MediaController;->a1:I
-
-    .line 21
-    .line 22
-    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->X0:[Z
-
-    .line 23
-    .line 24
-    const/4 v3, 0x1
-
-    .line 25
-    aput-boolean v1, v2, v3
-
-    .line 26
-    .line 27
-    aput-boolean v1, v2, v1
-
-    .line 28
-    .line 29
-    const-wide/16 v4, 0x0
-
-    .line 30
-    .line 31
-    iput-wide v4, p0, Lorg/telegram/messenger/MediaController;->Z0:J
-
-    .line 32
-    .line 33
-    iput-wide v4, p0, Lorg/telegram/messenger/MediaController;->b1:J
-
-    .line 34
-    .line 35
-    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->c1:[I
-
-    .line 36
-    .line 37
-    const v4, 0x7fffffff
-
-    .line 38
-    .line 39
-    .line 40
-    aput v4, v2, v3
-
-    .line 41
-    .line 42
-    aput v4, v2, v1
-
-    .line 43
-    .line 44
-    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->Y0:Z
-
-    .line 45
-    .line 46
-    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->D0:Llk6;
-
-    .line 47
-    .line 48
-    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->V1:Lnk6;
-
-    .line 49
-    .line 50
-    return-void
-.end method
-
-.method public final n0(I)V
+.method public final j0(I)V
     .locals 5
 
     .line 1
-    sget-boolean v0, Lgba;->I0:Z
+    sget-boolean v0, Lgca;->J0:Z
 
     .line 2
     .line 3
@@ -24011,11 +20128,11 @@
 
     .line 7
     .line 8
-    sput-boolean v2, Lgba;->I0:Z
+    sput-boolean v2, Lgca;->J0:Z
 
     .line 9
     .line 10
-    sput-boolean v3, Lgba;->J0:Z
+    sput-boolean v3, Lgca;->K0:Z
 
     .line 11
     .line 12
@@ -24027,11 +20144,11 @@
 
     .line 14
     .line 15
-    sput-boolean v2, Lgba;->J0:Z
+    sput-boolean v2, Lgca;->K0:Z
 
     .line 16
     .line 17
-    sput-boolean v3, Lgba;->I0:Z
+    sput-boolean v3, Lgca;->J0:Z
 
     .line 18
     .line 19
@@ -24039,16 +20156,16 @@
 
     .line 20
     :cond_1
-    sput-boolean v3, Lgba;->J0:Z
+    sput-boolean v3, Lgca;->K0:Z
 
     .line 21
     .line 22
-    sput-boolean v3, Lgba;->I0:Z
+    sput-boolean v3, Lgca;->J0:Z
 
     .line 23
     .line 24
     :goto_0
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 25
     .line 26
@@ -24056,7 +20173,7 @@
     move-result-object p1
 
     .line 28
-    iget-object v1, p1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v1, p1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 29
     .line 30
@@ -24064,7 +20181,7 @@
 
     .line 31
     .line 32
-    invoke-virtual {v1}, Lw07;->J3()Z
+    invoke-virtual {v1}, Lh27;->V3()Z
 
     .line 33
     .line 34
@@ -24076,21 +20193,21 @@
 
     .line 37
     .line 38
-    iget-object v1, p1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v1, p1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 39
     .line 40
-    iget v1, v1, Lw07;->K1:I
+    iget v1, v1, Lh27;->K1:I
 
     .line 41
     .line 42
-    invoke-virtual {p1, v1}, Lorg/telegram/messenger/MediaController;->g(I)V
+    invoke-virtual {p1, v1}, Lorg/telegram/messenger/MediaController;->f(I)V
 
     .line 43
     .line 44
     .line 45
     :cond_2
-    invoke-static {}, Ld97;->e1()Landroid/content/SharedPreferences;
+    invoke-static {}, Lra7;->g1()Landroid/content/SharedPreferences;
 
     .line 46
     .line 47
@@ -24110,7 +20227,7 @@
 
     .line 54
     .line 55
-    sget-boolean v4, Lgba;->I0:Z
+    sget-boolean v4, Lgca;->J0:Z
 
     .line 56
     .line 57
@@ -24123,7 +20240,7 @@
 
     .line 61
     .line 62
-    sget-boolean v4, Lgba;->J0:Z
+    sget-boolean v4, Lgca;->K0:Z
 
     .line 63
     .line 64
@@ -24137,7 +20254,7 @@
     .line 68
     .line 69
     .line 70
-    sget-boolean p1, Lgba;->I0:Z
+    sget-boolean p1, Lgca;->J0:Z
 
     .line 71
     .line 72
@@ -24149,7 +20266,7 @@
 
     .line 75
     .line 76
-    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->b()V
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->a()V
 
     .line 77
     .line 78
@@ -24158,7 +20275,7 @@
 
     .line 80
     :cond_3
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 81
     .line 82
@@ -24166,7 +20283,7 @@
 
     .line 83
     .line 84
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->S0:Ljava/util/ArrayList;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->V0:Ljava/util/ArrayList;
 
     .line 85
     .line 86
@@ -24178,7 +20295,7 @@
     move-result p1
 
     .line 90
-    iput p1, p0, Lorg/telegram/messenger/MediaController;->V0:I
+    iput p1, p0, Lorg/telegram/messenger/MediaController;->Y0:I
 
     .line 91
     .line 92
@@ -24189,12 +20306,12 @@
 
     .line 94
     .line 95
-    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->n()V
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->m()V
 
     .line 96
     .line 97
     .line 98
-    invoke-virtual {p0, v2, v2, v3, v3}, Lorg/telegram/messenger/MediaController;->m(ZZZZ)V
+    invoke-virtual {p0, v2, v2, v3, v3}, Lorg/telegram/messenger/MediaController;->l(ZZZZ)V
 
     .line 99
     .line 100
@@ -24203,35 +20320,22 @@
     return-void
 .end method
 
-.method public final o()V
-    .locals 2
+.method public final k(ZZ)V
+    .locals 1
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->I0:Lil9;
+    const/4 v0, 0x0
 
     .line 2
-    .line 3
-    if-eqz v0, :cond_0
+    invoke-virtual {p0, p1, p2, v0, v0}, Lorg/telegram/messenger/MediaController;->l(ZZZZ)V
 
+    .line 3
     .line 4
     .line 5
-    const/4 v1, 0x0
-
-    .line 6
-    iput-object v1, p0, Lorg/telegram/messenger/MediaController;->I0:Lil9;
-
-    .line 7
-    .line 8
-    invoke-virtual {v0}, Lil9;->a()V
-
-    .line 9
-    .line 10
-    .line 11
-    :cond_0
     return-void
 .end method
 
-.method public final o0(ZF)V
+.method public final k0(ZF)V
     .locals 6
 
     .line 1
@@ -24248,7 +20352,7 @@
 
     .line 7
     .line 8
-    iget v2, p0, Lorg/telegram/messenger/MediaController;->r0:F
+    iget v2, p0, Lorg/telegram/messenger/MediaController;->u0:F
 
     .line 9
     .line 10
@@ -24272,7 +20376,7 @@
 
     .line 19
     .line 20
-    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 21
     .line 22
@@ -24280,31 +20384,31 @@
 
     .line 23
     .line 24
-    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->j0:Lobc;
+    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
 
     .line 25
     .line 26
-    invoke-virtual {v2}, Lobc;->f0()V
+    invoke-virtual {v2}, Ls0f;->f0()V
 
     .line 27
     .line 28
     .line 29
-    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 30
     .line 31
-    iget v3, v2, Lw07;->b0:F
+    iget v3, v2, Lh27;->b0:F
 
     .line 32
     .line 33
-    new-instance v4, Lqt;
+    new-instance v4, Lju;
 
     .line 34
     .line 35
     const/4 v5, 0x1
 
     .line 36
-    invoke-direct {v4, p0, v2, v3, v5}, Lqt;-><init>(Lvk7;Ljava/lang/Object;FB)V
+    invoke-direct {v4, p0, v2, v3, v5}, Lju;-><init>(Ltm7;Ljava/lang/Object;FB)V
 
     .line 37
     .line 38
@@ -24313,13 +20417,13 @@
 
     .line 40
     .line 41
-    invoke-static {v4, v2, v3}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    invoke-static {v4, v2, v3}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 42
     .line 43
     .line 44
     :cond_0
-    iput p2, p0, Lorg/telegram/messenger/MediaController;->r0:F
+    iput p2, p0, Lorg/telegram/messenger/MediaController;->u0:F
 
     .line 45
     .line 46
@@ -24343,7 +20447,7 @@
 
     .line 55
     .line 56
-    iput p2, p0, Lorg/telegram/messenger/MediaController;->t0:F
+    iput p2, p0, Lorg/telegram/messenger/MediaController;->w0:F
 
     .line 57
     .line 58
@@ -24351,7 +20455,7 @@
 
     .line 59
     :cond_1
-    iput p2, p0, Lorg/telegram/messenger/MediaController;->q0:F
+    iput p2, p0, Lorg/telegram/messenger/MediaController;->t0:F
 
     .line 60
     .line 61
@@ -24375,13 +20479,13 @@
 
     .line 70
     .line 71
-    iput p2, p0, Lorg/telegram/messenger/MediaController;->s0:F
+    iput p2, p0, Lorg/telegram/messenger/MediaController;->v0:F
 
     .line 72
     .line 73
     :cond_2
     :goto_0
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->j0:Lobc;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
 
     .line 74
     .line 75
@@ -24411,7 +20515,7 @@
     div-float/2addr v2, v1
 
     .line 87
-    invoke-virtual {v0, v2}, Lobc;->u0(F)V
+    invoke-virtual {v0, v2}, Ls0f;->u0(F)V
 
     .line 88
     .line 89
@@ -24420,7 +20524,7 @@
 
     .line 91
     :cond_3
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->F0:Lobc;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
 
     .line 92
     .line 93
@@ -24446,14 +20550,14 @@
     div-float/2addr v2, v1
 
     .line 103
-    invoke-virtual {v0, v2}, Lobc;->u0(F)V
+    invoke-virtual {v0, v2}, Ls0f;->u0(F)V
 
     .line 104
     .line 105
     .line 106
     :cond_4
     :goto_1
-    invoke-static {}, Ld97;->e1()Landroid/content/SharedPreferences;
+    invoke-static {}, Lra7;->g1()Landroid/content/SharedPreferences;
 
     .line 107
     .line 108
@@ -24498,7 +20602,7 @@
 
     .line 126
     .line 127
-    iget p1, p0, Lorg/telegram/messenger/MediaController;->t0:F
+    iget p1, p0, Lorg/telegram/messenger/MediaController;->w0:F
 
     .line 128
     .line 129
@@ -24510,7 +20614,7 @@
 
     .line 132
     :cond_6
-    iget p1, p0, Lorg/telegram/messenger/MediaController;->s0:F
+    iget p1, p0, Lorg/telegram/messenger/MediaController;->v0:F
 
     .line 133
     .line 134
@@ -24532,7 +20636,7 @@
     .line 141
     .line 142
     .line 143
-    invoke-static {}, Lzk7;->e()Lzk7;
+    invoke-static {}, Lxm7;->e()Lxm7;
 
     .line 144
     .line 145
@@ -24547,16 +20651,16 @@
 
     .line 149
     .line 150
-    sget v1, Lzk7;->O4:I
+    sget v1, Lxm7;->S4:I
 
     .line 151
     .line 152
-    invoke-virtual {p1, v1, v0}, Lzk7;->k(I[Ljava/lang/Object;)V
+    invoke-virtual {p1, v1, v0}, Lxm7;->k(I[Ljava/lang/Object;)V
 
     .line 153
     .line 154
     .line 155
-    iget-boolean p0, p0, Lorg/telegram/messenger/MediaController;->U1:Z
+    iget-boolean p0, p0, Lorg/telegram/messenger/MediaController;->K1:Z
 
     .line 156
     .line 157
@@ -24564,12 +20668,3067 @@
 
     .line 158
     .line 159
-    invoke-static {p2}, Lro;->B(F)V
+    invoke-static {p2}, Llp;->B(F)V
 
     .line 160
     .line 161
     .line 162
     :cond_7
+    return-void
+.end method
+
+.method public final l(ZZZZ)V
+    .locals 20
+
+    .line 1
+    move-object/from16 v1, p0
+
+    .line 2
+    .line 3
+    sget v0, Lxm7;->k2:I
+
+    .line 4
+    .line 5
+    if-eqz p2, :cond_0
+
+    .line 6
+    .line 7
+    invoke-virtual {v1}, Lorg/telegram/messenger/MediaController;->Y()Z
+
+    .line 8
+    .line 9
+    .line 10
+    move-result v2
+
+    .line 11
+    if-nez v2, :cond_18
+
+    .line 12
+    .line 13
+    :cond_0
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
+
+    .line 14
+    .line 15
+    const/4 v14, 0x2
+
+    .line 16
+    const-wide/16 v3, 0x0
+
+    .line 17
+    .line 18
+    const/4 v15, 0x1
+
+    .line 19
+    const/4 v5, 0x0
+
+    .line 20
+    const/4 v6, 0x0
+
+    .line 21
+    if-eqz v2, :cond_4
+
+    .line 22
+    .line 23
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->A0:Lem6;
+
+    .line 24
+    .line 25
+    if-eqz v0, :cond_1
+
+    .line 26
+    .line 27
+    invoke-virtual {v0}, Lem6;->a()V
+
+    .line 28
+    .line 29
+    .line 30
+    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->A0:Lem6;
+
+    .line 31
+    .line 32
+    :cond_1
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->H1:Landroid/animation/ValueAnimator;
+
+    .line 33
+    .line 34
+    if-eqz v0, :cond_2
+
+    .line 35
+    .line 36
+    invoke-virtual {v0}, Landroid/animation/ValueAnimator;->removeAllUpdateListeners()V
+
+    .line 37
+    .line 38
+    .line 39
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->H1:Landroid/animation/ValueAnimator;
+
+    .line 40
+    .line 41
+    invoke-virtual {v0}, Landroid/animation/ValueAnimator;->cancel()V
+
+    .line 42
+    .line 43
+    .line 44
+    :cond_2
+    invoke-static {}, Llp;->w()Z
+
+    .line 45
+    .line 46
+    .line 47
+    move-result v0
+
+    .line 48
+    if-nez v0, :cond_3
+
+    .line 49
+    .line 50
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
+
+    .line 51
+    .line 52
+    invoke-virtual {v0}, Ls0f;->c0()Z
+
+    .line 53
+    .line 54
+    .line 55
+    move-result v0
+
+    .line 56
+    if-eqz v0, :cond_3
+
+    .line 57
+    .line 58
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 59
+    .line 60
+    if-eqz v0, :cond_3
+
+    .line 61
+    .line 62
+    iget-object v0, v0, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
+
+    .line 63
+    .line 64
+    invoke-static {v0}, Lh27;->e5(Lorg/telegram/tgnet/TLRPC$Message;)Z
+
+    .line 65
+    .line 66
+    .line 67
+    move-result v0
+
+    .line 68
+    if-nez v0, :cond_3
+
+    .line 69
+    .line 70
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
+
+    .line 71
+    .line 72
+    iget v2, v1, Lorg/telegram/messenger/MediaController;->G1:F
+
+    .line 73
+    .line 74
+    new-array v7, v14, [F
+
+    .line 75
+    .line 76
+    aput v2, v7, v5
+
+    .line 77
+    .line 78
+    const/4 v2, 0x0
+
+    .line 79
+    aput v2, v7, v15
+
+    .line 80
+    .line 81
+    invoke-static {v7}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
+
+    .line 82
+    .line 83
+    .line 84
+    move-result-object v2
+
+    .line 85
+    new-instance v7, Lkl;
+
+    .line 86
+    .line 87
+    const/16 v8, 0x14
+
+    .line 88
+    .line 89
+    invoke-direct {v7, v1, v0, v8}, Lkl;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+
+    .line 90
+    .line 91
+    .line 92
+    invoke-virtual {v2, v7}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+
+    .line 93
+    .line 94
+    .line 95
+    new-instance v7, Lsb4;
+
+    .line 96
+    .line 97
+    const/16 v8, 0x1b
+
+    .line 98
+    .line 99
+    invoke-direct {v7, v0, v8}, Lsb4;-><init>(Ljava/lang/Object;B)V
+
+    .line 100
+    .line 101
+    .line 102
+    invoke-virtual {v2, v7}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+
+    .line 103
+    .line 104
+    .line 105
+    const-wide/16 v7, 0x12c
+
+    .line 106
+    .line 107
+    invoke-virtual {v2, v7, v8}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+
+    .line 108
+    .line 109
+    .line 110
+    invoke-virtual {v2}, Landroid/animation/ValueAnimator;->start()V
+
+    .line 111
+    .line 112
+    .line 113
+    goto :goto_0
+
+    .line 114
+    :cond_3
+    :try_start_0
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
+
+    .line 115
+    .line 116
+    invoke-virtual {v0}, Ls0f;->l0()V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 117
+    .line 118
+    .line 119
+    goto :goto_0
+
+    .line 120
+    :catch_0
+    move-exception v0
+
+    .line 121
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
+
+    .line 122
+    .line 123
+    .line 124
+    :goto_0
+    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
+
+    .line 125
+    .line 126
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 127
+    .line 128
+    invoke-static {v0}, Lw7e;->N1(Lh27;)V
+
+    .line 129
+    .line 130
+    .line 131
+    goto/16 :goto_3
+
+    .line 132
+    .line 133
+    :cond_4
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
+
+    .line 134
+    .line 135
+    if-eqz v2, :cond_7
+
+    .line 136
+    .line 137
+    invoke-virtual {v1}, Lorg/telegram/messenger/MediaController;->E()V
+
+    .line 138
+    .line 139
+    .line 140
+    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->P0:Lny;
+
+    .line 141
+    .line 142
+    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->R0:Landroid/widget/FrameLayout;
+
+    .line 143
+    .line 144
+    iput-boolean v5, v1, Lorg/telegram/messenger/MediaController;->T0:Z
+
+    .line 145
+    .line 146
+    iput-boolean v5, v1, Lorg/telegram/messenger/MediaController;->Q0:Z
+
+    .line 147
+    .line 148
+    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->K0:Landroid/view/TextureView;
+
+    .line 149
+    .line 150
+    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->z0:Lh27;
+
+    .line 151
+    .line 152
+    if-eqz p4, :cond_5
+
+    .line 153
+    .line 154
+    invoke-static {}, Lorg/telegram/ui/PhotoViewer;->s0()Lorg/telegram/ui/PhotoViewer;
+
+    .line 155
+    .line 156
+    .line 157
+    move-result-object v2
+
+    .line 158
+    iget-object v7, v1, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
+
+    .line 159
+    .line 160
+    iput-object v7, v2, Lorg/telegram/ui/PhotoViewer;->V2:Ls0f;
+
+    .line 161
+    .line 162
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 163
+    .line 164
+    iput-object v2, v1, Lorg/telegram/messenger/MediaController;->z0:Lh27;
+
+    .line 165
+    .line 166
+    iget v2, v2, Lh27;->K1:I
+
+    .line 167
+    .line 168
+    invoke-static {v2}, Lxm7;->f(I)Lxm7;
+
+    .line 169
+    .line 170
+    .line 171
+    move-result-object v2
+
+    .line 172
+    iget-object v7, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 173
+    .line 174
+    new-array v8, v14, [Ljava/lang/Object;
+
+    .line 175
+    .line 176
+    aput-object v7, v8, v5
+
+    .line 177
+    .line 178
+    sget-object v7, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    .line 179
+    .line 180
+    aput-object v7, v8, v15
+
+    .line 181
+    .line 182
+    invoke-virtual {v2, v0, v8}, Lxm7;->k(I[Ljava/lang/Object;)V
+
+    .line 183
+    .line 184
+    .line 185
+    goto :goto_1
+
+    .line 186
+    :cond_5
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
+
+    .line 187
+    .line 188
+    invoke-virtual {v2}, Ls0f;->S()J
+
+    .line 189
+    .line 190
+    .line 191
+    move-result-wide v7
+
+    .line 192
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 193
+    .line 194
+    if-eqz v2, :cond_6
+
+    .line 195
+    .line 196
+    iget-object v2, v2, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
+
+    .line 197
+    .line 198
+    invoke-static {v2}, Lh27;->Y4(Lorg/telegram/tgnet/TLRPC$Message;)Z
+
+    .line 199
+    .line 200
+    .line 201
+    move-result v2
+
+    .line 202
+    if-eqz v2, :cond_6
+
+    .line 203
+    .line 204
+    cmp-long v2, v7, v3
+
+    .line 205
+    .line 206
+    if-lez v2, :cond_6
+
+    .line 207
+    .line 208
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 209
+    .line 210
+    long-to-int v7, v7
+
+    .line 211
+    iput v7, v2, Lh27;->d0:I
+
+    .line 212
+    .line 213
+    iget v2, v2, Lh27;->K1:I
+
+    .line 214
+    .line 215
+    invoke-static {v2}, Lxm7;->f(I)Lxm7;
+
+    .line 216
+    .line 217
+    .line 218
+    move-result-object v2
+
+    .line 219
+    iget-object v7, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 220
+    .line 221
+    new-array v8, v14, [Ljava/lang/Object;
+
+    .line 222
+    .line 223
+    aput-object v7, v8, v5
+
+    .line 224
+    .line 225
+    sget-object v7, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    .line 226
+    .line 227
+    aput-object v7, v8, v15
+
+    .line 228
+    .line 229
+    invoke-virtual {v2, v0, v8}, Lxm7;->k(I[Ljava/lang/Object;)V
+
+    .line 230
+    .line 231
+    .line 232
+    :cond_6
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
+
+    .line 233
+    .line 234
+    invoke-virtual {v0}, Ls0f;->l0()V
+
+    .line 235
+    .line 236
+    .line 237
+    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
+
+    .line 238
+    .line 239
+    :goto_1
+    :try_start_1
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->N0:Lorg/telegram/ui/LaunchActivity;
+
+    .line 240
+    .line 241
+    invoke-virtual {v0}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
+
+    .line 242
+    .line 243
+    .line 244
+    move-result-object v0
+
+    .line 245
+    const/16 v2, 0x80
+
+    .line 246
+    .line 247
+    invoke-virtual {v0, v2}, Landroid/view/Window;->clearFlags(I)V
+    :try_end_1
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
+
+    .line 248
+    .line 249
+    .line 250
+    goto :goto_2
+
+    .line 251
+    :catch_1
+    move-exception v0
+
+    .line 252
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
+
+    .line 253
+    .line 254
+    .line 255
+    :goto_2
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 256
+    .line 257
+    if-eqz v0, :cond_7
+
+    .line 258
+    .line 259
+    if-nez p4, :cond_7
+
+    .line 260
+    .line 261
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->g1:Ltl6;
+
+    .line 262
+    .line 263
+    invoke-static {v0}, Lgm;->r(Ljava/lang/Runnable;)V
+
+    .line 264
+    .line 265
+    .line 266
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 267
+    .line 268
+    iget v0, v0, Lh27;->K1:I
+
+    .line 269
+    .line 270
+    invoke-static {v0}, Lq94;->I(I)Lq94;
+
+    .line 271
+    .line 272
+    .line 273
+    move-result-object v0
+
+    .line 274
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 275
+    .line 276
+    invoke-virtual {v2}, Lh27;->I0()Lorg/telegram/tgnet/TLRPC$Document;
+
+    .line 277
+    .line 278
+    .line 279
+    move-result-object v2
+
+    .line 280
+    invoke-virtual {v0, v2, v15, v5}, Lq94;->c0(Lorg/telegram/tgnet/TLRPC$Document;ZZ)V
+
+    .line 281
+    .line 282
+    .line 283
+    :cond_7
+    :goto_3
+    invoke-virtual {v1}, Lorg/telegram/messenger/MediaController;->y0()V
+
+    .line 284
+    .line 285
+    .line 286
+    iput-boolean v5, v1, Lorg/telegram/messenger/MediaController;->k0:Z
+
+    .line 287
+    .line 288
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 289
+    .line 290
+    if-eqz v0, :cond_15
+
+    .line 291
+    .line 292
+    iget-boolean v2, v1, Lorg/telegram/messenger/MediaController;->E0:Z
+
+    .line 293
+    .line 294
+    if-eqz v2, :cond_8
+
+    .line 295
+    .line 296
+    iget v0, v0, Lh27;->K1:I
+
+    .line 297
+    .line 298
+    invoke-static {v0}, Lq94;->I(I)Lq94;
+
+    .line 299
+    .line 300
+    .line 301
+    move-result-object v0
+
+    .line 302
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 303
+    .line 304
+    invoke-virtual {v2}, Lh27;->I0()Lorg/telegram/tgnet/TLRPC$Document;
+
+    .line 305
+    .line 306
+    .line 307
+    move-result-object v2
+
+    .line 308
+    invoke-virtual {v0, v2}, Lq94;->g(Lorg/telegram/tgnet/TLRPC$Document;)V
+
+    .line 309
+    .line 310
+    .line 311
+    :cond_8
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 312
+    .line 313
+    if-eqz p1, :cond_9
+
+    .line 314
+    .line 315
+    invoke-virtual {v0}, Lh27;->U5()V
+
+    .line 316
+    .line 317
+    .line 318
+    iget v2, v0, Lh27;->K1:I
+
+    .line 319
+    .line 320
+    invoke-static {v2}, Lxm7;->f(I)Lxm7;
+
+    .line 321
+    .line 322
+    .line 323
+    move-result-object v2
+
+    .line 324
+    sget v7, Lxm7;->f2:I
+
+    .line 325
+    .line 326
+    iget-object v8, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 327
+    .line 328
+    invoke-virtual {v8}, Lh27;->j1()I
+
+    .line 329
+    .line 330
+    .line 331
+    move-result v8
+
+    .line 332
+    invoke-static {v8}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 333
+    .line 334
+    .line 335
+    move-result-object v8
+
+    .line 336
+    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 337
+    .line 338
+    .line 339
+    move-result-object v9
+
+    .line 340
+    new-array v10, v14, [Ljava/lang/Object;
+
+    .line 341
+    .line 342
+    aput-object v8, v10, v5
+
+    .line 343
+    .line 344
+    aput-object v9, v10, v15
+
+    .line 345
+    .line 346
+    invoke-virtual {v2, v7, v10}, Lxm7;->k(I[Ljava/lang/Object;)V
+
+    .line 347
+    .line 348
+    .line 349
+    :cond_9
+    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 350
+    .line 351
+    iput-boolean v5, v1, Lorg/telegram/messenger/MediaController;->E0:Z
+
+    .line 352
+    .line 353
+    if-eqz p1, :cond_13
+
+    .line 354
+    .line 355
+    sget-object v2, Lwo7;->s0:Landroid/media/AudioManager;
+
+    .line 356
+    .line 357
+    invoke-virtual {v2, v1}, Landroid/media/AudioManager;->abandonAudioFocus(Landroid/media/AudioManager$OnAudioFocusChangeListener;)I
+
+    .line 358
+    .line 359
+    .line 360
+    iput-byte v5, v1, Lorg/telegram/messenger/MediaController;->Y:B
+
+    .line 361
+    .line 362
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->i0:Ljava/util/ArrayList;
+
+    .line 363
+    .line 364
+    const/4 v7, -0x1
+
+    .line 365
+    if-eqz v2, :cond_b
+
+    .line 366
+    .line 367
+    if-eqz p3, :cond_a
+
+    .line 368
+    .line 369
+    invoke-virtual {v2, v0}, Ljava/util/ArrayList;->indexOf(Ljava/lang/Object;)I
+
+    .line 370
+    .line 371
+    .line 372
+    move-result v7
+
+    .line 373
+    if-ltz v7, :cond_a
+
+    .line 374
+    .line 375
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->i0:Ljava/util/ArrayList;
+
+    .line 376
+    .line 377
+    invoke-virtual {v2, v7}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
+
+    .line 378
+    .line 379
+    .line 380
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->j0:Landroid/util/SparseArray;
+
+    .line 381
+    .line 382
+    invoke-virtual {v0}, Lh27;->j1()I
+
+    .line 383
+    .line 384
+    .line 385
+    move-result v8
+
+    .line 386
+    invoke-virtual {v2, v8}, Landroid/util/SparseArray;->remove(I)V
+
+    .line 387
+    .line 388
+    .line 389
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->i0:Ljava/util/ArrayList;
+
+    .line 390
+    .line 391
+    invoke-virtual {v2}, Ljava/util/ArrayList;->isEmpty()Z
+
+    .line 392
+    .line 393
+    .line 394
+    move-result v2
+
+    .line 395
+    if-eqz v2, :cond_b
+
+    .line 396
+    .line 397
+    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->i0:Ljava/util/ArrayList;
+
+    .line 398
+    .line 399
+    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->j0:Landroid/util/SparseArray;
+
+    .line 400
+    .line 401
+    goto :goto_4
+
+    .line 402
+    :cond_a
+    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->i0:Ljava/util/ArrayList;
+
+    .line 403
+    .line 404
+    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->j0:Landroid/util/SparseArray;
+
+    .line 405
+    .line 406
+    :cond_b
+    :goto_4
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->i0:Ljava/util/ArrayList;
+
+    .line 407
+    .line 408
+    if-eqz v2, :cond_d
+
+    .line 409
+    .line 410
+    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
+
+    .line 411
+    .line 412
+    .line 413
+    move-result v2
+
+    .line 414
+    if-ge v7, v2, :cond_d
+
+    .line 415
+    .line 416
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->i0:Ljava/util/ArrayList;
+
+    .line 417
+    .line 418
+    invoke-virtual {v0, v7}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 419
+    .line 420
+    .line 421
+    move-result-object v0
+
+    .line 422
+    check-cast v0, Lh27;
+
+    .line 423
+    .line 424
+    invoke-virtual {v1, v0}, Lorg/telegram/messenger/MediaController;->Q(Lh27;)Z
+
+    .line 425
+    .line 426
+    .line 427
+    invoke-virtual {v0}, Lh27;->t4()Z
+
+    .line 428
+    .line 429
+    .line 430
+    move-result v0
+
+    .line 431
+    if-nez v0, :cond_c
+
+    .line 432
+    .line 433
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->L0:Llm9;
+
+    .line 434
+    .line 435
+    if-eqz v0, :cond_c
+
+    .line 436
+    .line 437
+    iput-object v6, v1, Lorg/telegram/messenger/MediaController;->L0:Llm9;
+
+    .line 438
+    .line 439
+    iget-object v0, v0, Llm9;->a:Lzd8;
+
+    .line 440
+    .line 441
+    invoke-virtual {v0}, Lzd8;->b()V
+
+    .line 442
+    .line 443
+    .line 444
+    :cond_c
+    move v12, v5
+
+    .line 445
+    move v5, v15
+
+    .line 446
+    goto/16 :goto_8
+
+    .line 447
+    .line 448
+    :cond_d
+    iget-object v2, v0, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
+
+    .line 449
+    .line 450
+    invoke-static {v2}, Lh27;->e5(Lorg/telegram/tgnet/TLRPC$Message;)Z
+
+    .line 451
+    .line 452
+    .line 453
+    move-result v2
+
+    .line 454
+    if-nez v2, :cond_e
+
+    .line 455
+    .line 456
+    invoke-virtual {v0}, Lh27;->t4()Z
+
+    .line 457
+    .line 458
+    .line 459
+    move-result v2
+
+    .line 460
+    if-eqz v2, :cond_12
+
+    .line 461
+    .line 462
+    :cond_e
+    invoke-virtual {v0}, Lh27;->j1()I
+
+    .line 463
+    .line 464
+    .line 465
+    move-result v2
+
+    .line 466
+    if-eqz v2, :cond_12
+
+    .line 467
+    .line 468
+    iget-boolean v2, v1, Lorg/telegram/messenger/MediaController;->P:Z
+
+    .line 469
+    .line 470
+    if-eqz v2, :cond_12
+
+    .line 471
+    .line 472
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->s:Lpr1;
+
+    .line 473
+    .line 474
+    if-eqz v2, :cond_12
+
+    .line 475
+    .line 476
+    iget-boolean v2, v1, Lorg/telegram/messenger/MediaController;->R:Z
+
+    .line 477
+    .line 478
+    if-eqz v2, :cond_12
+
+    .line 479
+    .line 480
+    invoke-static {v15}, Lgca;->k(Z)Z
+
+    .line 481
+    .line 482
+    .line 483
+    move-result v2
+
+    .line 484
+    if-eqz v2, :cond_12
+
+    .line 485
+    .line 486
+    iput-boolean v15, v1, Lorg/telegram/messenger/MediaController;->r:Z
+
+    .line 487
+    .line 488
+    iget-object v2, v1, Lorg/telegram/messenger/MediaController;->s:Lpr1;
+
+    .line 489
+    .line 490
+    invoke-virtual {v2}, Lorg/telegram/ui/ActionBar/e;->getCurrentAccount()I
+
+    .line 491
+    .line 492
+    .line 493
+    move-result v2
+
+    .line 494
+    iget-object v7, v1, Lorg/telegram/messenger/MediaController;->s:Lpr1;
+
+    .line 495
+    .line 496
+    invoke-virtual {v7}, Lpr1;->a()J
+
+    .line 497
+    .line 498
+    .line 499
+    move-result-wide v7
+
+    .line 500
+    iget-object v9, v1, Lorg/telegram/messenger/MediaController;->s:Lpr1;
+
+    .line 501
+    .line 502
+    move-object v10, v6
+
+    .line 503
+    iget-object v6, v9, Lpr1;->q4:Lh27;
+
+    .line 504
+    .line 505
+    invoke-virtual {v9}, Lorg/telegram/ui/ActionBar/e;->getClassGuid()I
+
+    .line 506
+    .line 507
+    .line 508
+    move-result v9
+
+    .line 509
+    iget-object v11, v1, Lorg/telegram/messenger/MediaController;->s:Lpr1;
+
+    .line 510
+    .line 511
+    if-eqz v11, :cond_f
+
+    .line 512
+    .line 513
+    invoke-virtual {v11}, Lpr1;->h7()Lr3a;
+
+    .line 514
+    .line 515
+    .line 516
+    move-result-object v11
+
+    .line 517
+    goto :goto_5
+
+    .line 518
+    :cond_f
+    move-object v11, v10
+
+    .line 519
+    :goto_5
+    iget-object v12, v1, Lorg/telegram/messenger/MediaController;->s:Lpr1;
+
+    .line 520
+    .line 521
+    if-eqz v12, :cond_10
+
+    .line 522
+    .line 523
+    invoke-virtual {v12}, Lpr1;->t7()J
+
+    .line 524
+    .line 525
+    .line 526
+    move-result-wide v3
+
+    .line 527
+    :cond_10
+    iget-object v12, v1, Lorg/telegram/messenger/MediaController;->s:Lpr1;
+
+    .line 528
+    .line 529
+    if-eqz v12, :cond_11
+
+    .line 530
+    .line 531
+    iget-object v12, v12, Lpr1;->D5:Lr47;
+
+    .line 532
+    .line 533
+    move-object v13, v12
+
+    .line 534
+    goto :goto_6
+
+    .line 535
+    :cond_11
+    move-object v13, v10
+
+    .line 536
+    :goto_6
+    const/4 v5, 0x0
+
+    .line 537
+    move-object v10, v11
+
+    .line 538
+    move-wide/from16 v18, v7
+
+    .line 539
+    .line 540
+    move-wide v11, v3
+
+    .line 541
+    move-wide/from16 v3, v18
+
+    .line 542
+    .line 543
+    const/4 v7, 0x0
+
+    .line 544
+    move v8, v9
+
+    .line 545
+    const/4 v9, 0x0
+
+    .line 546
+    invoke-virtual/range {v1 .. v13}, Lorg/telegram/messenger/MediaController;->w0(IJLh27;Lh27;Lorg/telegram/tgnet/tl/TL_stories$StoryItem;IZLr3a;JLr47;)V
+
+    .line 547
+    .line 548
+    .line 549
+    iput-boolean v15, v1, Lorg/telegram/messenger/MediaController;->S:Z
+
+    .line 550
+    .line 551
+    :cond_12
+    iget v2, v0, Lh27;->K1:I
+
+    .line 552
+    .line 553
+    invoke-static {v2}, Lxm7;->f(I)Lxm7;
+
+    .line 554
+    .line 555
+    .line 556
+    move-result-object v2
+
+    .line 557
+    sget v3, Lxm7;->g2:I
+
+    .line 558
+    .line 559
+    invoke-virtual {v0}, Lh27;->j1()I
+
+    .line 560
+    .line 561
+    .line 562
+    move-result v0
+
+    .line 563
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 564
+    .line 565
+    .line 566
+    move-result-object v0
+
+    .line 567
+    invoke-static/range {p2 .. p2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 568
+    .line 569
+    .line 570
+    move-result-object v4
+
+    .line 571
+    new-array v5, v14, [Ljava/lang/Object;
+
+    .line 572
+    .line 573
+    const/4 v12, 0x0
+
+    .line 574
+    aput-object v0, v5, v12
+
+    .line 575
+    .line 576
+    aput-object v4, v5, v15
+
+    .line 577
+    .line 578
+    invoke-virtual {v2, v3, v5}, Lxm7;->k(I[Ljava/lang/Object;)V
+
+    .line 579
+    .line 580
+    .line 581
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->L0:Llm9;
+
+    .line 582
+    .line 583
+    if-eqz v0, :cond_14
+
+    .line 584
+    .line 585
+    const/4 v10, 0x0
+
+    .line 586
+    iput-object v10, v1, Lorg/telegram/messenger/MediaController;->L0:Llm9;
+
+    .line 587
+    .line 588
+    iget-object v0, v0, Llm9;->a:Lzd8;
+
+    .line 589
+    .line 590
+    invoke-virtual {v0}, Lzd8;->b()V
+
+    .line 591
+    .line 592
+    .line 593
+    goto :goto_7
+
+    .line 594
+    :cond_13
+    move v12, v5
+
+    .line 595
+    :cond_14
+    :goto_7
+    move v5, v12
+
+    .line 596
+    :goto_8
+    if-eqz p2, :cond_16
+
+    .line 597
+    .line 598
+    new-instance v0, Landroid/content/Intent;
+
+    .line 599
+    .line 600
+    sget-object v2, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
+
+    .line 601
+    .line 602
+    const-class v3, Lorg/telegram/messenger/MusicPlayerService;
+
+    .line 603
+    .line 604
+    invoke-direct {v0, v2, v3}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+
+    .line 605
+    .line 606
+    .line 607
+    sget-object v2, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
+
+    .line 608
+    .line 609
+    invoke-virtual {v2, v0}, Landroid/content/Context;->stopService(Landroid/content/Intent;)Z
+
+    .line 610
+    .line 611
+    .line 612
+    goto :goto_9
+
+    .line 613
+    :cond_15
+    move v12, v5
+
+    .line 614
+    :cond_16
+    :goto_9
+    if-nez v5, :cond_17
+
+    .line 615
+    .line 616
+    if-eqz p3, :cond_17
+
+    .line 617
+    .line 618
+    invoke-static {v15}, Lgca;->k(Z)Z
+
+    .line 619
+    .line 620
+    .line 621
+    move-result v0
+
+    .line 622
+    if-nez v0, :cond_17
+
+    .line 623
+    .line 624
+    iget-object v0, v1, Lorg/telegram/messenger/MediaController;->s:Lpr1;
+
+    .line 625
+    .line 626
+    invoke-virtual {v1, v0, v12, v12}, Lorg/telegram/messenger/MediaController;->z0(Lpr1;ZZ)V
+
+    .line 627
+    .line 628
+    .line 629
+    iput-object v0, v1, Lorg/telegram/messenger/MediaController;->s:Lpr1;
+
+    .line 630
+    .line 631
+    :cond_17
+    if-eqz p2, :cond_18
+
+    .line 632
+    .line 633
+    invoke-static {}, Llp;->f()Landroid/content/Context;
+
+    .line 634
+    .line 635
+    .line 636
+    move-result-object v0
+
+    .line 637
+    if-eqz v0, :cond_18
+
+    .line 638
+    .line 639
+    :try_start_2
+    invoke-static {}, Llp;->f()Landroid/content/Context;
+
+    .line 640
+    .line 641
+    .line 642
+    move-result-object v0
+
+    .line 643
+    invoke-static {v0}, Lua1;->c(Landroid/content/Context;)Lua1;
+
+    .line 644
+    .line 645
+    .line 646
+    move-result-object v0
+
+    .line 647
+    if-eqz v0, :cond_18
+
+    .line 648
+    .line 649
+    invoke-virtual {v0}, Lua1;->b()Lx7a;
+
+    .line 650
+    .line 651
+    .line 652
+    move-result-object v0
+
+    .line 653
+    invoke-virtual {v0, v15}, Lx7a;->b(Z)V
+    :try_end_2
+    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_2
+
+    .line 654
+    .line 655
+    .line 656
+    goto :goto_a
+
+    .line 657
+    :catch_2
+    move-exception v0
+
+    .line 658
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
+
+    .line 659
+    .line 660
+    .line 661
+    :cond_18
+    :goto_a
+    return-void
+.end method
+
+.method public final l0()V
+    .locals 4
+
+    .line 1
+    :try_start_0
+    iget-byte v0, p0, Lorg/telegram/messenger/MediaController;->b0:B
+
+    .line 2
+    .line 3
+    const/4 v1, 0x1
+
+    .line 4
+    if-eq v0, v1, :cond_0
+
+    .line 5
+    .line 6
+    const/high16 v0, 0x3f800000    # 1.0f
+
+    .line 7
+    .line 8
+    goto :goto_0
+
+    .line 9
+    :cond_0
+    const v0, 0x3e4ccccd    # 0.2f
+
+    .line 10
+    .line 11
+    .line 12
+    :goto_0
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
+
+    .line 13
+    .line 14
+    const/4 v2, 0x0
+
+    .line 15
+    if-eqz v1, :cond_2
+
+    .line 16
+    .line 17
+    invoke-static {}, Llp;->w()Z
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v3
+
+    .line 21
+    if-nez v3, :cond_1
+
+    .line 22
+    .line 23
+    iget p0, p0, Lorg/telegram/messenger/MediaController;->G1:F
+
+    .line 24
+    .line 25
+    mul-float v2, v0, p0
+
+    .line 26
+    .line 27
+    :cond_1
+    invoke-virtual {v1, v2}, Ls0f;->B0(F)V
+
+    .line 28
+    .line 29
+    .line 30
+    return-void
+
+    .line 31
+    :cond_2
+    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
+
+    .line 32
+    .line 33
+    if-eqz p0, :cond_4
+
+    .line 34
+    .line 35
+    invoke-static {}, Llp;->w()Z
+
+    .line 36
+    .line 37
+    .line 38
+    move-result v1
+
+    .line 39
+    if-eqz v1, :cond_3
+
+    .line 40
+    .line 41
+    move v0, v2
+
+    .line 42
+    :cond_3
+    invoke-virtual {p0, v0}, Ls0f;->B0(F)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 43
+    .line 44
+    .line 45
+    :cond_4
+    return-void
+
+    .line 46
+    :catch_0
+    move-exception p0
+
+    .line 47
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
+
+    .line 48
+    .line 49
+    .line 50
+    return-void
+.end method
+
+.method public final m()V
+    .locals 6
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->U0:Lma7;
+
+    .line 3
+    .line 4
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->V0:Ljava/util/ArrayList;
+
+    .line 5
+    .line 6
+    invoke-virtual {v1}, Ljava/util/ArrayList;->clear()V
+
+    .line 7
+    .line 8
+    .line 9
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->W0:Ljava/util/HashMap;
+
+    .line 10
+    .line 11
+    invoke-virtual {v1}, Ljava/util/HashMap;->clear()V
+
+    .line 12
+    .line 13
+    .line 14
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->X0:Ljava/util/ArrayList;
+
+    .line 15
+    .line 16
+    invoke-virtual {v1}, Ljava/util/ArrayList;->clear()V
+
+    .line 17
+    .line 18
+    .line 19
+    const/4 v1, 0x0
+
+    .line 20
+    iput v1, p0, Lorg/telegram/messenger/MediaController;->d1:I
+
+    .line 21
+    .line 22
+    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->a1:[Z
+
+    .line 23
+    .line 24
+    const/4 v3, 0x1
+
+    .line 25
+    aput-boolean v1, v2, v3
+
+    .line 26
+    .line 27
+    aput-boolean v1, v2, v1
+
+    .line 28
+    .line 29
+    const-wide/16 v4, 0x0
+
+    .line 30
+    .line 31
+    iput-wide v4, p0, Lorg/telegram/messenger/MediaController;->c1:J
+
+    .line 32
+    .line 33
+    iput-wide v4, p0, Lorg/telegram/messenger/MediaController;->e1:J
+
+    .line 34
+    .line 35
+    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->f1:[I
+
+    .line 36
+    .line 37
+    const v4, 0x7fffffff
+
+    .line 38
+    .line 39
+    .line 40
+    aput v4, v2, v3
+
+    .line 41
+    .line 42
+    aput v4, v2, v1
+
+    .line 43
+    .line 44
+    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->b1:Z
+
+    .line 45
+    .line 46
+    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->G0:Lhm6;
+
+    .line 47
+    .line 48
+    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->M1:Ljm6;
+
+    .line 49
+    .line 50
+    return-void
+.end method
+
+.method public final m0(Ljava/util/ArrayList;Lh27;JZLhm6;J)Z
+    .locals 18
+
+    .line 1
+    move-object/from16 v0, p0
+
+    .line 2
+    .line 3
+    move-object/from16 v1, p1
+
+    .line 4
+    .line 5
+    move-object/from16 v2, p2
+
+    .line 6
+    .line 7
+    iget-object v3, v0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 8
+    .line 9
+    iget-object v4, v0, Lorg/telegram/messenger/MediaController;->V0:Ljava/util/ArrayList;
+
+    .line 10
+    .line 11
+    if-ne v3, v2, :cond_1
+
+    .line 12
+    .line 13
+    invoke-virtual {v4, v2}, Ljava/util/ArrayList;->indexOf(Ljava/lang/Object;)I
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v1
+
+    .line 17
+    if-ltz v1, :cond_0
+
+    .line 18
+    .line 19
+    iput v1, v0, Lorg/telegram/messenger/MediaController;->Y0:I
+
+    .line 20
+    .line 21
+    :cond_0
+    invoke-virtual {v0, v2}, Lorg/telegram/messenger/MediaController;->Q(Lh27;)Z
+
+    .line 22
+    .line 23
+    .line 24
+    move-result v0
+
+    .line 25
+    return v0
+
+    .line 26
+    :cond_1
+    xor-int/lit8 v3, p5, 0x1
+
+    .line 27
+    .line 28
+    iput-boolean v3, v0, Lorg/telegram/messenger/MediaController;->Z0:Z
+
+    .line 29
+    .line 30
+    move-wide/from16 v5, p3
+
+    .line 31
+    .line 32
+    iput-wide v5, v0, Lorg/telegram/messenger/MediaController;->c1:J
+
+    .line 33
+    .line 34
+    invoke-virtual {v4}, Ljava/util/ArrayList;->isEmpty()Z
+
+    .line 35
+    .line 36
+    .line 37
+    move-result v3
+
+    .line 38
+    const/4 v5, 0x1
+
+    .line 39
+    xor-int/2addr v3, v5
+
+    .line 40
+    iput-boolean v3, v0, Lorg/telegram/messenger/MediaController;->F0:Z
+
+    .line 41
+    .line 42
+    invoke-virtual {v0}, Lorg/telegram/messenger/MediaController;->m()V
+
+    .line 43
+    .line 44
+    .line 45
+    move-object/from16 v3, p6
+
+    .line 46
+    .line 47
+    iput-object v3, v0, Lorg/telegram/messenger/MediaController;->G0:Lhm6;
+
+    .line 48
+    .line 49
+    move-wide/from16 v6, p7
+
+    .line 50
+    .line 51
+    iput-wide v6, v0, Lorg/telegram/messenger/MediaController;->e1:J
+
+    .line 52
+    .line 53
+    invoke-virtual {v1}, Ljava/util/ArrayList;->isEmpty()Z
+
+    .line 54
+    .line 55
+    .line 56
+    move-result v3
+
+    .line 57
+    const/4 v6, 0x0
+
+    .line 58
+    if-nez v3, :cond_2
+
+    .line 59
+    .line 60
+    invoke-virtual {v1, v6}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 61
+    .line 62
+    .line 63
+    move-result-object v3
+
+    .line 64
+    check-cast v3, Lh27;
+
+    .line 65
+    .line 66
+    iget-object v3, v3, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
+
+    .line 67
+    .line 68
+    invoke-static {v3}, Lh27;->E0(Lorg/telegram/tgnet/TLRPC$Message;)J
+
+    .line 69
+    .line 70
+    .line 71
+    move-result-wide v7
+
+    .line 72
+    invoke-static {v7, v8}, Luc3;->B(J)Z
+
+    .line 73
+    .line 74
+    .line 75
+    move-result v3
+
+    .line 76
+    if-eqz v3, :cond_2
+
+    .line 77
+    .line 78
+    move v6, v5
+
+    .line 79
+    :cond_2
+    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
+
+    .line 80
+    .line 81
+    .line 82
+    move-result v3
+
+    .line 83
+    sub-int/2addr v3, v5
+
+    .line 84
+    const v5, 0x7fffffff
+
+    .line 85
+    .line 86
+    .line 87
+    const/high16 v7, -0x80000000
+
+    .line 88
+    .line 89
+    :goto_0
+    iget-object v8, v0, Lorg/telegram/messenger/MediaController;->W0:Ljava/util/HashMap;
+
+    .line 90
+    .line 91
+    if-ltz v3, :cond_6
+
+    .line 92
+    .line 93
+    invoke-virtual {v1, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 94
+    .line 95
+    .line 96
+    move-result-object v9
+
+    .line 97
+    check-cast v9, Lh27;
+
+    .line 98
+    .line 99
+    invoke-virtual {v9}, Lh27;->V3()Z
+
+    .line 100
+    .line 101
+    .line 102
+    move-result v10
+
+    .line 103
+    if-eqz v10, :cond_5
+
+    .line 104
+    .line 105
+    invoke-virtual {v9}, Lh27;->j1()I
+
+    .line 106
+    .line 107
+    .line 108
+    move-result v10
+
+    .line 109
+    if-gtz v10, :cond_3
+
+    .line 110
+    .line 111
+    if-eqz v6, :cond_4
+
+    .line 112
+    .line 113
+    :cond_3
+    invoke-static {v5, v10}, Ljava/lang/Math;->min(II)I
+
+    .line 114
+    .line 115
+    .line 116
+    move-result v5
+
+    .line 117
+    invoke-static {v7, v10}, Ljava/lang/Math;->max(II)I
+
+    .line 118
+    .line 119
+    .line 120
+    move-result v7
+
+    .line 121
+    :cond_4
+    invoke-virtual {v4, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 122
+    .line 123
+    .line 124
+    invoke-static {v10}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 125
+    .line 126
+    .line 127
+    move-result-object v10
+
+    .line 128
+    invoke-virtual {v8, v10, v9}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 129
+    .line 130
+    .line 131
+    :cond_5
+    add-int/lit8 v3, v3, -0x1
+
+    .line 132
+    .line 133
+    goto :goto_0
+
+    .line 134
+    :cond_6
+    invoke-virtual {v0}, Lorg/telegram/messenger/MediaController;->s0()V
+
+    .line 135
+    .line 136
+    .line 137
+    invoke-virtual {v4, v2}, Ljava/util/ArrayList;->indexOf(Ljava/lang/Object;)I
+
+    .line 138
+    .line 139
+    .line 140
+    move-result v1
+
+    .line 141
+    iput v1, v0, Lorg/telegram/messenger/MediaController;->Y0:I
+
+    .line 142
+    .line 143
+    const/4 v3, -0x1
+
+    .line 144
+    if-ne v1, v3, :cond_7
+
+    .line 145
+    .line 146
+    invoke-virtual {v0}, Lorg/telegram/messenger/MediaController;->m()V
+
+    .line 147
+    .line 148
+    .line 149
+    invoke-virtual {v4}, Ljava/util/ArrayList;->size()I
+
+    .line 150
+    .line 151
+    .line 152
+    move-result v1
+
+    .line 153
+    iput v1, v0, Lorg/telegram/messenger/MediaController;->Y0:I
+
+    .line 154
+    .line 155
+    invoke-virtual {v4, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 156
+    .line 157
+    .line 158
+    invoke-virtual {v2}, Lh27;->j1()I
+
+    .line 159
+    .line 160
+    .line 161
+    move-result v1
+
+    .line 162
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 163
+    .line 164
+    .line 165
+    move-result-object v1
+
+    .line 166
+    invoke-virtual {v8, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 167
+    .line 168
+    .line 169
+    :cond_7
+    invoke-virtual {v2}, Lh27;->V3()Z
+
+    .line 170
+    .line 171
+    .line 172
+    move-result v1
+
+    .line 173
+    if-eqz v1, :cond_a
+
+    .line 174
+    .line 175
+    iget-boolean v1, v2, Lh27;->r1:Z
+
+    .line 176
+    .line 177
+    if-nez v1, :cond_a
+
+    .line 178
+    .line 179
+    sget-boolean v1, Lgca;->J0:Z
+
+    .line 180
+    .line 181
+    if-eqz v1, :cond_8
+
+    .line 182
+    .line 183
+    invoke-virtual {v0}, Lorg/telegram/messenger/MediaController;->a()V
+
+    .line 184
+    .line 185
+    .line 186
+    :cond_8
+    if-eqz p5, :cond_a
+
+    .line 187
+    .line 188
+    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->G0:Lhm6;
+
+    .line 189
+    .line 190
+    if-nez v1, :cond_9
+
+    .line 191
+    .line 192
+    iget v1, v2, Lh27;->K1:I
+
+    .line 193
+    .line 194
+    invoke-static {v1}, Ldq6;->e0(I)Ldq6;
+
+    .line 195
+    .line 196
+    .line 197
+    move-result-object v9
+
+    .line 198
+    iget-object v1, v2, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
+
+    .line 199
+    .line 200
+    invoke-static {v1}, Lh27;->E0(Lorg/telegram/tgnet/TLRPC$Message;)J
+
+    .line 201
+    .line 202
+    .line 203
+    move-result-wide v12
+
+    .line 204
+    iget-wide v10, v0, Lorg/telegram/messenger/MediaController;->e1:J
+
+    .line 205
+    .line 206
+    int-to-long v14, v5
+
+    .line 207
+    int-to-long v3, v7
+
+    .line 208
+    invoke-virtual {v9}, Lyd0;->getMessagesStorage()Lhd7;
+
+    .line 209
+    .line 210
+    .line 211
+    move-result-object v1
+
+    .line 212
+    iget-object v1, v1, Lhd7;->a:Lwl3;
+
+    .line 213
+    .line 214
+    new-instance v8, Llp6;
+
+    .line 215
+    .line 216
+    move-wide/from16 v16, v3
+
+    .line 217
+    .line 218
+    invoke-direct/range {v8 .. v17}, Llp6;-><init>(Ldq6;JJJJ)V
+
+    .line 219
+    .line 220
+    .line 221
+    invoke-virtual {v1, v8}, Lwl3;->b(Ljava/lang/Runnable;)V
+
+    .line 222
+    .line 223
+    .line 224
+    goto :goto_1
+
+    .line 225
+    :cond_9
+    invoke-static {}, Lorg/telegram/tgnet/ConnectionsManager;->generateClassGuid()I
+
+    .line 226
+    .line 227
+    .line 228
+    move-result v1
+
+    .line 229
+    iput v1, v0, Lorg/telegram/messenger/MediaController;->d1:I
+
+    .line 230
+    .line 231
+    :cond_a
+    :goto_1
+    invoke-virtual {v0, v2}, Lorg/telegram/messenger/MediaController;->Q(Lh27;)Z
+
+    .line 232
+    .line 233
+    .line 234
+    move-result v0
+
+    .line 235
+    return v0
+.end method
+
+.method public final n(Lk40;)V
+    .locals 27
+
+    .line 1
+    move-object/from16 v0, p0
+
+    .line 2
+    .line 3
+    move-object/from16 v1, p1
+
+    .line 4
+    .line 5
+    iget-object v2, v1, Lk40;->b:Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    check-cast v2, Ljava/io/File;
+
+    .line 8
+    .line 9
+    iput-object v2, v0, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
+
+    .line 10
+    .line 11
+    iget-wide v3, v1, Lk40;->a:J
+
+    .line 12
+    .line 13
+    iput-wide v3, v0, Lorg/telegram/messenger/MediaController;->l1:J
+
+    .line 14
+    .line 15
+    iget-object v5, v1, Lk40;->c:Ljava/lang/Object;
+
+    .line 16
+    .line 17
+    check-cast v5, [B
+
+    .line 18
+    .line 19
+    const/4 v6, 0x0
+
+    .line 20
+    if-nez v5, :cond_0
+
+    .line 21
+    .line 22
+    move-object v5, v6
+
+    .line 23
+    goto :goto_0
+
+    .line 24
+    :cond_0
+    invoke-virtual {v5}, [B->clone()Ljava/lang/Object;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object v5
+
+    .line 28
+    check-cast v5, [B
+
+    .line 29
+    .line 30
+    :goto_0
+    invoke-virtual {v0, v2, v3, v4, v5}, Lorg/telegram/messenger/MediaController;->E0(Ljava/io/File;J[B)V
+
+    .line 31
+    .line 32
+    .line 33
+    iget-byte v3, v0, Lorg/telegram/messenger/MediaController;->v1:B
+
+    .line 34
+    .line 35
+    const/4 v4, 0x3
+
+    .line 36
+    const/4 v5, 0x1
+
+    .line 37
+    const/4 v7, 0x0
+
+    .line 38
+    if-ne v3, v4, :cond_2
+
+    .line 39
+    .line 40
+    iput-object v1, v0, Lorg/telegram/messenger/MediaController;->E1:Lk40;
+
+    .line 41
+    .line 42
+    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->z1:Ls40;
+
+    .line 43
+    .line 44
+    if-eqz v1, :cond_1
+
+    .line 45
+    .line 46
+    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->z1:Ls40;
+
+    .line 47
+    .line 48
+    iget-object v2, v1, Ls40;->b:Lf50;
+
+    .line 49
+    .line 50
+    invoke-virtual {v2}, Lf50;->q()V
+
+    .line 51
+    .line 52
+    .line 53
+    iput-boolean v5, v1, Ls40;->i:Z
+
+    .line 54
+    .line 55
+    iput-object v6, v0, Lorg/telegram/messenger/MediaController;->z1:Ls40;
+
+    .line 56
+    .line 57
+    :cond_1
+    invoke-virtual {v0, v7}, Lorg/telegram/messenger/MediaController;->W(Z)V
+
+    .line 58
+    .line 59
+    .line 60
+    invoke-static {v7}, Lorg/telegram/messenger/MediaController;->h0(Z)V
+
+    .line 61
+    .line 62
+    .line 63
+    return-void
+
+    .line 64
+    :cond_2
+    iget v1, v0, Lorg/telegram/messenger/MediaController;->j1:I
+
+    .line 65
+    .line 66
+    invoke-static {v1}, Ldq6;->e0(I)Ldq6;
+
+    .line 67
+    .line 68
+    .line 69
+    move-result-object v8
+
+    .line 70
+    iget-wide v9, v0, Lorg/telegram/messenger/MediaController;->m1:J
+
+    .line 71
+    .line 72
+    iget-wide v11, v0, Lorg/telegram/messenger/MediaController;->n1:J
+
+    .line 73
+    .line 74
+    const/4 v13, 0x0
+
+    .line 75
+    invoke-virtual/range {v8 .. v13}, Ldq6;->F1(JJLyp6;)V
+
+    .line 76
+    .line 77
+    .line 78
+    iget-byte v1, v0, Lorg/telegram/messenger/MediaController;->v1:B
+
+    .line 79
+    .line 80
+    if-ne v1, v5, :cond_6
+
+    .line 81
+    .line 82
+    iget-object v8, v0, Lorg/telegram/messenger/MediaController;->h1:Lorg/telegram/tgnet/TLRPC$TL_document;
+
+    .line 83
+    .line 84
+    invoke-virtual {v2}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
+
+    .line 85
+    .line 86
+    .line 87
+    move-result-object v10
+
+    .line 88
+    iget-wide v11, v0, Lorg/telegram/messenger/MediaController;->m1:J
+
+    .line 89
+    .line 90
+    iget-object v13, v0, Lorg/telegram/messenger/MediaController;->q1:Lh27;
+
+    .line 91
+    .line 92
+    iget-object v14, v0, Lorg/telegram/messenger/MediaController;->r1:Lh27;
+
+    .line 93
+    .line 94
+    iget-boolean v1, v0, Lorg/telegram/messenger/MediaController;->w1:Z
+
+    .line 95
+    .line 96
+    iget v3, v0, Lorg/telegram/messenger/MediaController;->x1:I
+
+    .line 97
+    .line 98
+    iget-boolean v9, v0, Lorg/telegram/messenger/MediaController;->y1:Z
+
+    .line 99
+    .line 100
+    if-eqz v9, :cond_3
+
+    .line 101
+    .line 102
+    const v9, 0x7fffffff
+
+    .line 103
+    .line 104
+    .line 105
+    move/from16 v22, v9
+
+    .line 106
+    .line 107
+    goto :goto_1
+
+    .line 108
+    :cond_3
+    move/from16 v22, v7
+
+    .line 109
+    .line 110
+    :goto_1
+    const/16 v24, 0x0
+
+    .line 111
+    .line 112
+    const/16 v25, 0x0
+
+    .line 113
+    .line 114
+    const/4 v9, 0x0
+
+    .line 115
+    const/4 v15, 0x0
+
+    .line 116
+    const/16 v16, 0x0
+
+    .line 117
+    .line 118
+    const/16 v17, 0x0
+
+    .line 119
+    .line 120
+    const/16 v18, 0x0
+
+    .line 121
+    .line 122
+    const/16 v21, 0x0
+
+    .line 123
+    .line 124
+    const/16 v23, 0x0
+
+    .line 125
+    .line 126
+    move/from16 v19, v1
+
+    .line 127
+    .line 128
+    move/from16 v20, v3
+
+    .line 129
+    .line 130
+    invoke-static/range {v8 .. v25}, Lf6a;->g(Lorg/telegram/tgnet/TLRPC$TL_document;Lrye;Ljava/lang/String;JLh27;Lh27;Ljava/lang/String;Ljava/util/ArrayList;Lorg/telegram/tgnet/TLRPC$ReplyMarkup;Ljava/util/HashMap;ZIIILjava/lang/Object;Ld27;Z)Lf6a;
+
+    .line 131
+    .line 132
+    .line 133
+    move-result-object v1
+
+    .line 134
+    iget-wide v8, v0, Lorg/telegram/messenger/MediaController;->o1:J
+
+    .line 135
+    .line 136
+    iput-wide v8, v1, Lf6a;->T:J
+
+    .line 137
+    .line 138
+    iget-object v3, v0, Lorg/telegram/messenger/MediaController;->p1:Lr47;
+
+    .line 139
+    .line 140
+    iput-object v3, v1, Lf6a;->V:Lr47;
+
+    .line 141
+    .line 142
+    iget-object v3, v0, Lorg/telegram/messenger/MediaController;->s1:Lorg/telegram/tgnet/tl/TL_stories$StoryItem;
+
+    .line 143
+    .line 144
+    iput-object v3, v1, Lf6a;->H:Lorg/telegram/tgnet/tl/TL_stories$StoryItem;
+
+    .line 145
+    .line 146
+    iget-object v3, v0, Lorg/telegram/messenger/MediaController;->t1:Lr3a;
+
+    .line 147
+    .line 148
+    iput-object v3, v1, Lf6a;->K:Lr3a;
+
+    .line 149
+    .line 150
+    const-wide/16 v8, 0x0
+
+    .line 151
+    .line 152
+    iput-wide v8, v1, Lf6a;->S:J
+
+    .line 153
+    .line 154
+    iget-object v3, v0, Lorg/telegram/messenger/MediaController;->L1:Lsf4;
+
+    .line 155
+    .line 156
+    iput-object v6, v0, Lorg/telegram/messenger/MediaController;->L1:Lsf4;
+
+    .line 157
+    .line 158
+    iget v8, v0, Lorg/telegram/messenger/MediaController;->j1:I
+
+    .line 159
+    .line 160
+    if-nez v3, :cond_4
+
+    .line 161
+    .line 162
+    invoke-static {v8}, Lh6a;->B(I)Lh6a;
+
+    .line 163
+    .line 164
+    .line 165
+    move-result-object v3
+
+    .line 166
+    invoke-virtual {v3, v1}, Lh6a;->q0(Lf6a;)V
+
+    .line 167
+    .line 168
+    .line 169
+    goto :goto_2
+
+    .line 170
+    :cond_4
+    new-instance v9, Ls35;
+
+    .line 171
+    .line 172
+    const/16 v10, 0x8
+
+    .line 173
+    .line 174
+    invoke-direct {v9, v3, v1, v8, v10}, Ls35;-><init>(Ljava/lang/Object;Ljava/lang/Object;IB)V
+
+    .line 175
+    .line 176
+    .line 177
+    iget-boolean v1, v3, Lsf4;->b:Z
+
+    .line 178
+    .line 179
+    if-eqz v1, :cond_5
+
+    .line 180
+    .line 181
+    invoke-virtual {v9}, Ls35;->run()V
+
+    .line 182
+    .line 183
+    .line 184
+    goto :goto_2
+
+    .line 185
+    :cond_5
+    iput-object v9, v3, Lsf4;->d:Ljava/lang/Object;
+
+    .line 186
+    .line 187
+    new-instance v1, Lfu5;
+
+    .line 188
+    .line 189
+    const/16 v8, 0x18
+
+    .line 190
+    .line 191
+    invoke-direct {v1, v3, v8}, Lfu5;-><init>(Ljava/lang/Object;B)V
+
+    .line 192
+    .line 193
+    .line 194
+    const-wide/16 v8, 0xbb8
+
+    .line 195
+    .line 196
+    invoke-static {v1, v8, v9}, Lgm;->i3(Ljava/lang/Runnable;J)V
+
+    .line 197
+    .line 198
+    .line 199
+    goto :goto_2
+
+    .line 200
+    :cond_6
+    iput-object v6, v0, Lorg/telegram/messenger/MediaController;->L1:Lsf4;
+
+    .line 201
+    .line 202
+    :goto_2
+    iget v1, v0, Lorg/telegram/messenger/MediaController;->j1:I
+
+    .line 203
+    .line 204
+    invoke-static {v1}, Lxm7;->f(I)Lxm7;
+
+    .line 205
+    .line 206
+    .line 207
+    move-result-object v1
+
+    .line 208
+    sget v3, Lxm7;->s2:I
+
+    .line 209
+    .line 210
+    iget v8, v0, Lorg/telegram/messenger/MediaController;->i1:I
+
+    .line 211
+    .line 212
+    invoke-static {v8}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 213
+    .line 214
+    .line 215
+    move-result-object v8
+
+    .line 216
+    iget-byte v9, v0, Lorg/telegram/messenger/MediaController;->v1:B
+
+    .line 217
+    .line 218
+    const/4 v10, 0x2
+
+    .line 219
+    if-ne v9, v10, :cond_7
+
+    .line 220
+    .line 221
+    iget-object v6, v0, Lorg/telegram/messenger/MediaController;->h1:Lorg/telegram/tgnet/TLRPC$TL_document;
+
+    .line 222
+    .line 223
+    invoke-virtual {v2}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
+
+    .line 224
+    .line 225
+    .line 226
+    move-result-object v2
+
+    .line 227
+    move-object/from16 v26, v6
+
+    .line 228
+    .line 229
+    move-object v6, v2
+
+    .line 230
+    move-object/from16 v2, v26
+
+    .line 231
+    .line 232
+    goto :goto_3
+
+    .line 233
+    :cond_7
+    move-object v2, v6
+
+    .line 234
+    :goto_3
+    new-array v4, v4, [Ljava/lang/Object;
+
+    .line 235
+    .line 236
+    aput-object v8, v4, v7
+
+    .line 237
+    .line 238
+    aput-object v2, v4, v5
+
+    .line 239
+    .line 240
+    aput-object v6, v4, v10
+
+    .line 241
+    .line 242
+    invoke-virtual {v1, v3, v4}, Lxm7;->k(I[Ljava/lang/Object;)V
+
+    .line 243
+    .line 244
+    .line 245
+    invoke-virtual {v0, v5}, Lorg/telegram/messenger/MediaController;->s(Z)V
+
+    .line 246
+    .line 247
+    .line 248
+    return-void
+.end method
+
+.method public final n0(Z)V
+    .locals 10
+
+    .line 1
+    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->L0:Llm9;
+
+    .line 2
+    .line 3
+    if-eqz p0, :cond_5
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Llm9;->a:Lzd8;
+
+    .line 6
+    .line 7
+    iget-object p0, p0, Lzd8;->e:Ldj4;
+
+    .line 8
+    .line 9
+    if-eqz p0, :cond_5
+
+    .line 10
+    .line 11
+    iget-boolean v0, p0, Ldj4;->Q:Z
+
+    .line 12
+    .line 13
+    if-eq v0, p1, :cond_5
+
+    .line 14
+    .line 15
+    iget-object v0, p0, Ldj4;->k:Lcj4;
+
+    .line 16
+    .line 17
+    if-eqz v0, :cond_5
+
+    .line 18
+    .line 19
+    iput-boolean p1, p0, Ldj4;->Q:Z
+
+    .line 20
+    .line 21
+    if-eqz p1, :cond_0
+
+    .line 22
+    .line 23
+    invoke-virtual {p0}, Ldj4;->d()V
+
+    .line 24
+    .line 25
+    .line 26
+    :cond_0
+    iget-object v0, p0, Ldj4;->R:Landroid/animation/AnimatorSet;
+
+    .line 27
+    .line 28
+    if-eqz v0, :cond_1
+
+    .line 29
+    .line 30
+    invoke-virtual {v0}, Landroid/animation/AnimatorSet;->cancel()V
+
+    .line 31
+    .line 32
+    .line 33
+    :cond_1
+    new-instance v0, Landroid/animation/AnimatorSet;
+
+    .line 34
+    .line 35
+    invoke-direct {v0}, Landroid/animation/AnimatorSet;-><init>()V
+
+    .line 36
+    .line 37
+    .line 38
+    iput-object v0, p0, Ldj4;->R:Landroid/animation/AnimatorSet;
+
+    .line 39
+    .line 40
+    const-wide/16 v1, 0x96
+
+    .line 41
+    .line 42
+    invoke-virtual {v0, v1, v2}, Landroid/animation/AnimatorSet;->setDuration(J)Landroid/animation/AnimatorSet;
+
+    .line 43
+    .line 44
+    .line 45
+    iget-object v0, p0, Ldj4;->R:Landroid/animation/AnimatorSet;
+
+    .line 46
+    .line 47
+    sget-object v1, Lb03;->f:Lb03;
+
+    .line 48
+    .line 49
+    invoke-virtual {v0, v1}, Landroid/animation/AnimatorSet;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+
+    .line 50
+    .line 51
+    .line 52
+    iget-object v0, p0, Ldj4;->R:Landroid/animation/AnimatorSet;
+
+    .line 53
+    .line 54
+    iget-object v1, p0, Ldj4;->k:Lcj4;
+
+    .line 55
+    .line 56
+    sget-object v2, Landroid/view/View;->ALPHA:Landroid/util/Property;
+
+    .line 57
+    .line 58
+    const/high16 v3, 0x3f800000    # 1.0f
+
+    .line 59
+    .line 60
+    if-eqz p1, :cond_2
+
+    .line 61
+    .line 62
+    const/4 v4, 0x0
+
+    .line 63
+    goto :goto_0
+
+    .line 64
+    :cond_2
+    move v4, v3
+
+    .line 65
+    :goto_0
+    const/4 v5, 0x1
+
+    .line 66
+    new-array v6, v5, [F
+
+    .line 67
+    .line 68
+    const/4 v7, 0x0
+
+    .line 69
+    aput v4, v6, v7
+
+    .line 70
+    .line 71
+    invoke-static {v1, v2, v6}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+
+    .line 72
+    .line 73
+    .line 74
+    move-result-object v1
+
+    .line 75
+    iget-object v2, p0, Ldj4;->k:Lcj4;
+
+    .line 76
+    .line 77
+    sget-object v4, Landroid/view/View;->SCALE_X:Landroid/util/Property;
+
+    .line 78
+    .line 79
+    const v6, 0x3f4ccccd    # 0.8f
+
+    .line 80
+    .line 81
+    .line 82
+    if-eqz p1, :cond_3
+
+    .line 83
+    .line 84
+    move v8, v6
+
+    .line 85
+    goto :goto_1
+
+    .line 86
+    :cond_3
+    move v8, v3
+
+    .line 87
+    :goto_1
+    new-array v9, v5, [F
+
+    .line 88
+    .line 89
+    aput v8, v9, v7
+
+    .line 90
+    .line 91
+    invoke-static {v2, v4, v9}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+
+    .line 92
+    .line 93
+    .line 94
+    move-result-object v2
+
+    .line 95
+    iget-object v4, p0, Ldj4;->k:Lcj4;
+
+    .line 96
+    .line 97
+    sget-object v8, Landroid/view/View;->SCALE_Y:Landroid/util/Property;
+
+    .line 98
+    .line 99
+    if-eqz p1, :cond_4
+
+    .line 100
+    .line 101
+    move v3, v6
+
+    .line 102
+    :cond_4
+    new-array p1, v5, [F
+
+    .line 103
+    .line 104
+    aput v3, p1, v7
+
+    .line 105
+    .line 106
+    invoke-static {v4, v8, p1}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+
+    .line 107
+    .line 108
+    .line 109
+    move-result-object p1
+
+    .line 110
+    const/4 v3, 0x3
+
+    .line 111
+    new-array v3, v3, [Landroid/animation/Animator;
+
+    .line 112
+    .line 113
+    aput-object v1, v3, v7
+
+    .line 114
+    .line 115
+    aput-object v2, v3, v5
+
+    .line 116
+    .line 117
+    const/4 v1, 0x2
+
+    .line 118
+    aput-object p1, v3, v1
+
+    .line 119
+    .line 120
+    invoke-virtual {v0, v3}, Landroid/animation/AnimatorSet;->playTogether([Landroid/animation/Animator;)V
+
+    .line 121
+    .line 122
+    .line 123
+    iget-object p0, p0, Ldj4;->R:Landroid/animation/AnimatorSet;
+
+    .line 124
+    .line 125
+    invoke-virtual {p0}, Landroid/animation/AnimatorSet;->start()V
+
+    .line 126
+    .line 127
+    .line 128
+    :cond_5
+    return-void
+.end method
+
+.method public final o0(Landroid/view/TextureView;Lny;Landroid/widget/FrameLayout;Z)V
+    .locals 1
+
+    .line 1
+    if-eqz p1, :cond_4
+
+    .line 2
+    .line 3
+    if-nez p4, :cond_1
+
+    .line 4
+    .line 5
+    iget-object p4, p0, Lorg/telegram/messenger/MediaController;->K0:Landroid/view/TextureView;
+
+    .line 6
+    .line 7
+    if-ne p4, p1, :cond_1
+
+    .line 8
+    .line 9
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
+
+    .line 10
+    .line 11
+    if-eqz p1, :cond_0
+
+    .line 12
+    .line 13
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->L0:Llm9;
+
+    .line 14
+    .line 15
+    if-nez p1, :cond_0
+
+    .line 16
+    .line 17
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->u()Landroid/graphics/Bitmap;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object p1
+
+    .line 21
+    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->r0(Landroid/graphics/Bitmap;)V
+
+    .line 22
+    .line 23
+    .line 24
+    :cond_0
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->E()V
+
+    .line 25
+    .line 26
+    .line 27
+    const/4 p1, 0x0
+
+    .line 28
+    iput-object p1, p0, Lorg/telegram/messenger/MediaController;->K0:Landroid/view/TextureView;
+
+    .line 29
+    .line 30
+    iput-object p1, p0, Lorg/telegram/messenger/MediaController;->P0:Lny;
+
+    .line 31
+    .line 32
+    iput-object p1, p0, Lorg/telegram/messenger/MediaController;->R0:Landroid/widget/FrameLayout;
+
+    .line 33
+    .line 34
+    return-void
+
+    .line 35
+    :cond_1
+    iget-object p4, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
+
+    .line 36
+    .line 37
+    if-eqz p4, :cond_4
+
+    .line 38
+    .line 39
+    iget-object p4, p0, Lorg/telegram/messenger/MediaController;->K0:Landroid/view/TextureView;
+
+    .line 40
+    .line 41
+    if-eq p1, p4, :cond_4
+
+    .line 42
+    .line 43
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->E()V
+
+    .line 44
+    .line 45
+    .line 46
+    const/4 p4, 0x0
+
+    .line 47
+    if-eqz p2, :cond_2
+
+    .line 48
+    .line 49
+    iget-boolean v0, p2, Lny;->d:Z
+
+    .line 50
+    .line 51
+    if-eqz v0, :cond_2
+
+    .line 52
+    .line 53
+    const/4 v0, 0x1
+
+    .line 54
+    goto :goto_0
+
+    .line 55
+    :cond_2
+    move v0, p4
+
+    .line 56
+    :goto_0
+    iput-boolean v0, p0, Lorg/telegram/messenger/MediaController;->Q0:Z
+
+    .line 57
+    .line 58
+    iput-object p1, p0, Lorg/telegram/messenger/MediaController;->K0:Landroid/view/TextureView;
+
+    .line 59
+    .line 60
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->L0:Llm9;
+
+    .line 61
+    .line 62
+    if-nez v0, :cond_3
+
+    .line 63
+    .line 64
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
+
+    .line 65
+    .line 66
+    invoke-virtual {v0, p1}, Ls0f;->z0(Landroid/view/TextureView;)V
+
+    .line 67
+    .line 68
+    .line 69
+    :cond_3
+    iput-object p2, p0, Lorg/telegram/messenger/MediaController;->P0:Lny;
+
+    .line 70
+    .line 71
+    iput-object p3, p0, Lorg/telegram/messenger/MediaController;->R0:Landroid/widget/FrameLayout;
+
+    .line 72
+    .line 73
+    iget-boolean p1, p0, Lorg/telegram/messenger/MediaController;->T0:Z
+
+    .line 74
+    .line 75
+    if-eqz p1, :cond_4
+
+    .line 76
+    .line 77
+    if-eqz p2, :cond_4
+
+    .line 78
+    .line 79
+    iget p0, p0, Lorg/telegram/messenger/MediaController;->S0:F
+
+    .line 80
+    .line 81
+    invoke-virtual {p2, p0, p4}, Lny;->a(FI)V
+
+    .line 82
+    .line 83
+    .line 84
+    :cond_4
     return-void
 .end method
 
@@ -24584,20 +23743,20 @@
     .locals 2
 
     .line 1
-    new-instance v0, Ltg3;
+    new-instance v0, Lgw2;
 
     .line 2
     .line 3
-    const/16 v1, 0x15
+    const/16 v1, 0x16
 
     .line 4
     .line 5
-    invoke-direct {v0, p0, p1, v1}, Ltg3;-><init>(Ljava/lang/Object;IB)V
+    invoke-direct {v0, p0, p1, v1}, Lgw2;-><init>(Ljava/lang/Object;IB)V
 
     .line 6
     .line 7
     .line 8
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 9
     .line 10
@@ -24617,7 +23776,7 @@
 
     .line 4
     .line 5
-    iget-boolean v2, v0, Lorg/telegram/messenger/MediaController;->Q:Z
+    iget-boolean v2, v0, Lorg/telegram/messenger/MediaController;->T:Z
 
     .line 6
     .line 7
@@ -24667,7 +23826,7 @@
 
     .line 28
     .line 29
-    sget-boolean v2, Lcy0;->a:Z
+    sget-boolean v2, Luy0;->a:Z
 
     .line 30
     .line 31
@@ -24735,13 +23894,13 @@
     move-result-object v2
 
     .line 65
-    invoke-static {v2}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v2}, Lu94;->b(Ljava/lang/String;)V
 
     .line 66
     .line 67
     .line 68
     :cond_0
-    iget v2, v0, Lorg/telegram/messenger/MediaController;->L:F
+    iget v2, v0, Lorg/telegram/messenger/MediaController;->O:F
 
     .line 69
     .line 70
@@ -24761,16 +23920,16 @@
 
     .line 77
     .line 78
-    iput-boolean v7, v0, Lorg/telegram/messenger/MediaController;->K:Z
+    iput-boolean v7, v0, Lorg/telegram/messenger/MediaController;->N:Z
 
     .line 79
     .line 80
     :cond_1
-    iput v3, v0, Lorg/telegram/messenger/MediaController;->L:F
+    iput v3, v0, Lorg/telegram/messenger/MediaController;->O:F
 
     .line 81
     .line 82
-    iget-boolean v2, v0, Lorg/telegram/messenger/MediaController;->K:Z
+    iget-boolean v2, v0, Lorg/telegram/messenger/MediaController;->N:Z
 
     .line 83
     .line 84
@@ -24821,7 +23980,7 @@
 
     .line 105
     :goto_0
-    iput-boolean v2, v0, Lorg/telegram/messenger/MediaController;->J:Z
+    iput-boolean v2, v0, Lorg/telegram/messenger/MediaController;->M:Z
 
     .line 106
     .line 107
@@ -24854,7 +24013,7 @@
 
     .line 119
     .line 120
-    iget-wide v2, v0, Lorg/telegram/messenger/MediaController;->I:J
+    iget-wide v2, v0, Lorg/telegram/messenger/MediaController;->L:J
 
     .line 121
     .line 122
@@ -24913,11 +24072,11 @@
 
     .line 148
     .line 149
-    iput-wide v12, v0, Lorg/telegram/messenger/MediaController;->I:J
+    iput-wide v12, v0, Lorg/telegram/messenger/MediaController;->L:J
 
     .line 150
     .line 151
-    iget-object v9, v0, Lorg/telegram/messenger/MediaController;->S:[F
+    iget-object v9, v0, Lorg/telegram/messenger/MediaController;->V:[F
 
     .line 152
     .line 153
@@ -25029,7 +24188,7 @@
 
     .line 196
     .line 197
-    iget-object v3, v0, Lorg/telegram/messenger/MediaController;->T:[F
+    iget-object v3, v0, Lorg/telegram/messenger/MediaController;->W:[F
 
     .line 198
     .line 199
@@ -25094,7 +24253,7 @@
 
     .line 225
     .line 226
-    iget-object v2, v0, Lorg/telegram/messenger/MediaController;->U:[F
+    iget-object v2, v0, Lorg/telegram/messenger/MediaController;->X:[F
 
     .line 227
     .line 228
@@ -25166,7 +24325,7 @@
 
     .line 258
     .line 259
-    iget-object v2, v0, Lorg/telegram/messenger/MediaController;->U:[F
+    iget-object v2, v0, Lorg/telegram/messenger/MediaController;->X:[F
 
     .line 260
     .line 261
@@ -25210,11 +24369,11 @@
 
     .line 279
     .line 280
-    iget-object v2, v0, Lorg/telegram/messenger/MediaController;->T:[F
+    iget-object v2, v0, Lorg/telegram/messenger/MediaController;->W:[F
 
     .line 281
     .line 282
-    iget-object v3, v0, Lorg/telegram/messenger/MediaController;->S:[F
+    iget-object v3, v0, Lorg/telegram/messenger/MediaController;->V:[F
 
     .line 283
     .line 284
@@ -25292,7 +24451,7 @@
     .line 318
     .line 319
     :cond_9
-    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->S:[F
+    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->V:[F
 
     .line 320
     .line 321
@@ -25300,7 +24459,7 @@
 
     .line 322
     .line 323
-    iget-object v4, v0, Lorg/telegram/messenger/MediaController;->U:[F
+    iget-object v4, v0, Lorg/telegram/messenger/MediaController;->X:[F
 
     .line 324
     .line 325
@@ -25339,7 +24498,7 @@
     add-float/2addr v1, v5
 
     .line 340
-    iget v2, v0, Lorg/telegram/messenger/MediaController;->F:I
+    iget v2, v0, Lorg/telegram/messenger/MediaController;->I:I
 
     .line 341
     .line 342
@@ -25358,7 +24517,7 @@
 
     .line 348
     .line 349
-    iget v6, v0, Lorg/telegram/messenger/MediaController;->R:F
+    iget v6, v0, Lorg/telegram/messenger/MediaController;->U:F
 
     .line 350
     .line 351
@@ -25379,7 +24538,7 @@
 
     .line 358
     .line 359
-    iget v6, v0, Lorg/telegram/messenger/MediaController;->R:F
+    iget v6, v0, Lorg/telegram/messenger/MediaController;->U:F
 
     .line 360
     .line 361
@@ -25456,7 +24615,7 @@
 
     .line 391
     :goto_5
-    iget-byte v6, v0, Lorg/telegram/messenger/MediaController;->E:B
+    iget-byte v6, v0, Lorg/telegram/messenger/MediaController;->H:B
 
     .line 392
     .line 393
@@ -25492,7 +24651,7 @@
 
     .line 408
     .line 409
-    iput v2, v0, Lorg/telegram/messenger/MediaController;->F:I
+    iput v2, v0, Lorg/telegram/messenger/MediaController;->I:I
 
     .line 410
     .line 411
@@ -25504,11 +24663,11 @@
 
     .line 414
     .line 415
-    iput-byte v8, v0, Lorg/telegram/messenger/MediaController;->E:B
+    iput-byte v8, v0, Lorg/telegram/messenger/MediaController;->H:B
 
     .line 416
     .line 417
-    iput v8, v0, Lorg/telegram/messenger/MediaController;->G:I
+    iput v8, v0, Lorg/telegram/messenger/MediaController;->J:I
 
     .line 418
     .line 419
@@ -25520,11 +24679,11 @@
     move-result-wide v4
 
     .line 423
-    iput-wide v4, v0, Lorg/telegram/messenger/MediaController;->H:J
+    iput-wide v4, v0, Lorg/telegram/messenger/MediaController;->K:J
 
     .line 424
     .line 425
-    sget-boolean v2, Lcy0;->a:Z
+    sget-boolean v2, Luy0;->a:Z
 
     .line 426
     .line 427
@@ -25536,7 +24695,7 @@
 
     .line 429
     .line 430
-    iget v4, v0, Lorg/telegram/messenger/MediaController;->G:I
+    iget v4, v0, Lorg/telegram/messenger/MediaController;->J:I
 
     .line 431
     .line 432
@@ -25544,12 +24703,12 @@
 
     .line 433
     .line 434
-    iput v4, v0, Lorg/telegram/messenger/MediaController;->G:I
+    iput v4, v0, Lorg/telegram/messenger/MediaController;->J:I
 
     .line 435
     .line 436
     :cond_10
-    iget v4, v0, Lorg/telegram/messenger/MediaController;->G:I
+    iget v4, v0, Lorg/telegram/messenger/MediaController;->J:I
 
     .line 437
     .line 438
@@ -25570,15 +24729,15 @@
 
     .line 445
     .line 446
-    iput-byte v8, v0, Lorg/telegram/messenger/MediaController;->E:B
+    iput-byte v8, v0, Lorg/telegram/messenger/MediaController;->H:B
 
     .line 447
     .line 448
-    iput v8, v0, Lorg/telegram/messenger/MediaController;->F:I
+    iput v8, v0, Lorg/telegram/messenger/MediaController;->I:I
 
     .line 449
     .line 450
-    iput v8, v0, Lorg/telegram/messenger/MediaController;->G:I
+    iput v8, v0, Lorg/telegram/messenger/MediaController;->J:I
 
     .line 451
     .line 452
@@ -25611,7 +24770,7 @@
 
     .line 464
     .line 465
-    iget-boolean v4, v0, Lorg/telegram/messenger/MediaController;->J:Z
+    iget-boolean v4, v0, Lorg/telegram/messenger/MediaController;->M:Z
 
     .line 466
     .line 467
@@ -25619,7 +24778,7 @@
 
     .line 468
     .line 469
-    iput-byte v5, v0, Lorg/telegram/messenger/MediaController;->E:B
+    iput-byte v5, v0, Lorg/telegram/messenger/MediaController;->H:B
 
     .line 470
     .line 471
@@ -25635,7 +24794,7 @@
 
     .line 476
     .line 477
-    iput v8, v0, Lorg/telegram/messenger/MediaController;->G:I
+    iput v8, v0, Lorg/telegram/messenger/MediaController;->J:I
 
     .line 478
     .line 479
@@ -25647,7 +24806,7 @@
 
     .line 481
     .line 482
-    iget v4, v0, Lorg/telegram/messenger/MediaController;->G:I
+    iget v4, v0, Lorg/telegram/messenger/MediaController;->J:I
 
     .line 483
     .line 484
@@ -25655,7 +24814,7 @@
 
     .line 485
     .line 486
-    iput v4, v0, Lorg/telegram/messenger/MediaController;->G:I
+    iput v4, v0, Lorg/telegram/messenger/MediaController;->J:I
 
     .line 487
     .line 488
@@ -25664,7 +24823,7 @@
 
     .line 489
     .line 490
-    iget v4, v0, Lorg/telegram/messenger/MediaController;->G:I
+    iget v4, v0, Lorg/telegram/messenger/MediaController;->J:I
 
     .line 491
     .line 492
@@ -25685,7 +24844,7 @@
     .line 499
     .line 500
     :cond_16
-    iput v8, v0, Lorg/telegram/messenger/MediaController;->F:I
+    iput v8, v0, Lorg/telegram/messenger/MediaController;->I:I
 
     .line 501
     .line 502
@@ -25693,21 +24852,21 @@
 
     .line 503
     .line 504
-    iput-byte v8, v0, Lorg/telegram/messenger/MediaController;->E:B
+    iput-byte v8, v0, Lorg/telegram/messenger/MediaController;->H:B
 
     .line 505
     .line 506
-    iput v8, v0, Lorg/telegram/messenger/MediaController;->G:I
+    iput v8, v0, Lorg/telegram/messenger/MediaController;->J:I
 
     .line 507
     .line 508
     :cond_17
     :goto_6
-    iput v1, v0, Lorg/telegram/messenger/MediaController;->R:F
+    iput v1, v0, Lorg/telegram/messenger/MediaController;->U:F
 
     .line 509
     .line 510
-    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->T:[F
+    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->W:[F
 
     .line 511
     .line 512
@@ -25751,7 +24910,7 @@
 
     .line 531
     .line 532
-    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->T:[F
+    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->W:[F
 
     .line 533
     .line 534
@@ -25796,7 +24955,7 @@
     .line 551
     .line 552
     :cond_19
-    iget v1, v0, Lorg/telegram/messenger/MediaController;->F:I
+    iget v1, v0, Lorg/telegram/messenger/MediaController;->I:I
 
     .line 553
     .line 554
@@ -25826,7 +24985,7 @@
     .line 565
     .line 566
     :cond_1b
-    iget-boolean v1, v0, Lorg/telegram/messenger/MediaController;->y0:Z
+    iget-boolean v1, v0, Lorg/telegram/messenger/MediaController;->B0:Z
 
     .line 567
     .line 568
@@ -25834,7 +24993,7 @@
 
     .line 569
     .line 570
-    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 571
     .line 572
@@ -25842,7 +25001,7 @@
 
     .line 573
     .line 574
-    invoke-static/range {v18 .. v18}, Lgba;->k(Z)Z
+    invoke-static/range {v18 .. v18}, Lgca;->k(Z)Z
 
     .line 575
     .line 576
@@ -25862,7 +25021,7 @@
 
     .line 583
     .line 584
-    iget-boolean v1, v0, Lorg/telegram/messenger/MediaController;->N:Z
+    iget-boolean v1, v0, Lorg/telegram/messenger/MediaController;->Q:Z
 
     .line 585
     .line 586
@@ -25870,7 +25029,7 @@
 
     .line 587
     .line 588
-    iget-boolean v1, v0, Lorg/telegram/messenger/MediaController;->O:Z
+    iget-boolean v1, v0, Lorg/telegram/messenger/MediaController;->R:Z
 
     .line 589
     .line 590
@@ -25878,7 +25037,7 @@
 
     .line 591
     .line 592
-    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->s:Lvr1;
+    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->s:Lpr1;
 
     .line 593
     .line 594
@@ -25886,7 +25045,7 @@
 
     .line 595
     .line 596
-    iget-boolean v1, v0, Lorg/telegram/messenger/MediaController;->X:Z
+    iget-boolean v1, v0, Lorg/telegram/messenger/MediaController;->a0:Z
 
     .line 597
     .line 598
@@ -25906,7 +25065,7 @@
 
     .line 604
     :goto_8
-    invoke-static {v8}, Lgba;->k(Z)Z
+    invoke-static {v8}, Lgca;->k(Z)Z
 
     .line 605
     .line 606
@@ -25918,7 +25077,7 @@
 
     .line 609
     .line 610
-    iget-object v2, v0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v2, v0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 611
     .line 612
@@ -25926,11 +25085,11 @@
 
     .line 613
     .line 614
-    iget-object v2, v2, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v2, v2, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 615
     .line 616
-    invoke-static {v2}, Lw07;->R4(Lorg/telegram/tgnet/TLRPC$Message;)Z
+    invoke-static {v2}, Lh27;->e5(Lorg/telegram/tgnet/TLRPC$Message;)Z
 
     .line 617
     .line 618
@@ -25942,11 +25101,11 @@
 
     .line 621
     .line 622
-    iget-object v2, v0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v2, v0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 623
     .line 624
-    invoke-virtual {v2}, Lw07;->h4()Z
+    invoke-virtual {v2}, Lh27;->t4()Z
 
     .line 625
     .line 626
@@ -25971,11 +25130,11 @@
 
     .line 634
     :goto_9
-    iget-boolean v4, v0, Lorg/telegram/messenger/MediaController;->J:Z
+    iget-boolean v4, v0, Lorg/telegram/messenger/MediaController;->M:Z
 
     .line 635
     .line 636
-    iget v5, v0, Lorg/telegram/messenger/MediaController;->F:I
+    iget v5, v0, Lorg/telegram/messenger/MediaController;->I:I
 
     .line 637
     .line 638
@@ -26030,7 +25189,7 @@
     .line 660
     .line 661
     :goto_a
-    iget-boolean v6, v0, Lorg/telegram/messenger/MediaController;->M:Z
+    iget-boolean v6, v0, Lorg/telegram/messenger/MediaController;->P:Z
 
     .line 662
     .line 663
@@ -26067,7 +25226,7 @@
     .line 676
     .line 677
     :cond_21
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->v()Z
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->t()Z
 
     .line 678
     .line 679
@@ -26100,7 +25259,7 @@
     .line 692
     .line 693
     :cond_22
-    invoke-static {}, Lorg/telegram/ui/PhotoViewer;->r0()Lorg/telegram/ui/PhotoViewer;
+    invoke-static {}, Lorg/telegram/ui/PhotoViewer;->s0()Lorg/telegram/ui/PhotoViewer;
 
     .line 694
     .line 695
@@ -26108,7 +25267,7 @@
     move-result-object v7
 
     .line 697
-    invoke-virtual {v7}, Lorg/telegram/ui/PhotoViewer;->V0()Z
+    invoke-virtual {v7}, Lorg/telegram/ui/PhotoViewer;->W0()Z
 
     .line 698
     .line 699
@@ -26168,7 +25327,7 @@
 
     .line 724
     .line 725
-    sget-boolean v9, Lcy0;->a:Z
+    sget-boolean v9, Luy0;->a:Z
 
     .line 726
     .line 727
@@ -26227,7 +25386,7 @@
     move-result-object v4
 
     .line 758
-    invoke-static {v4}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v4}, Lu94;->b(Ljava/lang/String;)V
 
     .line 759
     .line 760
@@ -26250,7 +25409,7 @@
 
     .line 768
     .line 769
-    sget-boolean v9, Lcy0;->a:Z
+    sget-boolean v9, Luy0;->a:Z
 
     .line 770
     .line 771
@@ -26309,7 +25468,7 @@
     move-result-object v4
 
     .line 802
-    invoke-static {v4}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v4}, Lu94;->b(Ljava/lang/String;)V
 
     .line 803
     .line 804
@@ -26326,7 +25485,7 @@
     .line 810
     :cond_27
     :goto_d
-    iget-boolean v4, v0, Lorg/telegram/messenger/MediaController;->J:Z
+    iget-boolean v4, v0, Lorg/telegram/messenger/MediaController;->M:Z
 
     .line 811
     .line 812
@@ -26342,7 +25501,7 @@
 
     .line 817
     .line 818
-    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->M1:Lbj6;
+    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->A1:Lll6;
 
     .line 819
     .line 820
@@ -26358,7 +25517,7 @@
 
     .line 825
     .line 826
-    sget-boolean v1, Lcy0;->a:Z
+    sget-boolean v1, Luy0;->a:Z
 
     .line 827
     .line 828
@@ -26370,7 +25529,7 @@
 
     .line 831
     .line 832
-    invoke-static {v1}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v1}, Lu94;->b(Ljava/lang/String;)V
 
     .line 833
     .line 834
@@ -26380,2169 +25539,681 @@
 
     .line 836
     .line 837
-    iput-boolean v1, v0, Lorg/telegram/messenger/MediaController;->M:Z
+    iput-boolean v1, v0, Lorg/telegram/messenger/MediaController;->P:Z
 
     .line 838
     .line 839
-    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->g1:Lorg/telegram/tgnet/TLRPC$TL_document;
+    invoke-virtual {v0}, Lorg/telegram/messenger/MediaController;->D()Z
 
     .line 840
     .line 841
-    if-nez v1, :cond_2e
-
     .line 842
+    move-result v1
+
     .line 843
-    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->s:Lvr1;
+    if-nez v1, :cond_2e
 
     .line 844
     .line 845
-    iget-object v2, v1, Lvr1;->M6:Ljava/util/ArrayList;
+    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->s:Lpr1;
 
     .line 846
     .line 847
-    iget-object v4, v1, Lvr1;->a0:Lio1;
+    iget-object v2, v1, Lpr1;->R6:Ljava/util/ArrayList;
 
     .line 848
     .line 849
-    if-eqz v4, :cond_29
+    iget-object v4, v1, Lpr1;->e0:Ljo1;
 
     .line 850
     .line 851
-    invoke-virtual {v4}, Lorg/telegram/ui/Components/ChatActivityEnterView;->W0()Z
+    if-eqz v4, :cond_29
 
     .line 852
     .line 853
+    invoke-virtual {v4}, Lorg/telegram/ui/Components/ChatActivityEnterView;->c1()Z
+
     .line 854
+    .line 855
+    .line 856
     move-result v4
 
-    .line 855
-    if-nez v4, :cond_2f
-
-    .line 856
     .line 857
-    :cond_29
-    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
+    if-nez v4, :cond_2f
 
     .line 858
     .line 859
+    :cond_29
+    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
+
     .line 860
+    .line 861
+    .line 862
     move-result v4
 
-    .line 861
-    const/16 v18, 0x1
-
-    .line 862
     .line 863
-    add-int/lit8 v4, v4, -0x1
+    const/16 v18, 0x1
 
     .line 864
     .line 865
-    :goto_e
-    if-ltz v4, :cond_2d
+    add-int/lit8 v4, v4, -0x1
 
     .line 866
     .line 867
-    invoke-virtual {v2, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    :goto_e
+    if-ltz v4, :cond_2d
 
     .line 868
     .line 869
+    invoke-virtual {v2, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
     .line 870
+    .line 871
+    .line 872
     move-result-object v5
 
-    .line 871
-    check-cast v5, Lw07;
-
-    .line 872
     .line 873
-    iget-object v6, v5, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    check-cast v5, Lh27;
 
     .line 874
     .line 875
-    invoke-static {v6}, Lw07;->R4(Lorg/telegram/tgnet/TLRPC$Message;)Z
+    iget-object v6, v5, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 876
     .line 877
+    invoke-static {v6}, Lh27;->e5(Lorg/telegram/tgnet/TLRPC$Message;)Z
+
     .line 878
+    .line 879
+    .line 880
     move-result v6
 
-    .line 879
-    if-nez v6, :cond_2a
-
-    .line 880
     .line 881
-    invoke-virtual {v5}, Lw07;->h4()Z
+    if-nez v6, :cond_2a
 
     .line 882
     .line 883
+    invoke-virtual {v5}, Lh27;->t4()Z
+
     .line 884
+    .line 885
+    .line 886
     move-result v6
 
-    .line 885
-    if-eqz v6, :cond_2c
-
-    .line 886
     .line 887
-    :cond_2a
-    iget-object v6, v5, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    if-eqz v6, :cond_2c
 
     .line 888
     .line 889
-    iget-boolean v6, v6, Lorg/telegram/tgnet/TLRPC$Message;->media_unread:Z
+    :cond_2a
+    iget-object v6, v5, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 890
     .line 891
-    if-eqz v6, :cond_2c
+    iget-boolean v6, v6, Lorg/telegram/tgnet/TLRPC$Message;->media_unread:Z
 
     .line 892
     .line 893
-    invoke-virtual {v5}, Lw07;->O3()Z
+    if-eqz v6, :cond_2c
 
     .line 894
     .line 895
+    invoke-virtual {v5}, Lh27;->a4()Z
+
     .line 896
+    .line 897
+    .line 898
     move-result v6
 
-    .line 897
-    if-nez v6, :cond_2c
-
-    .line 898
     .line 899
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    if-nez v6, :cond_2c
 
     .line 900
     .line 901
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
+
     .line 902
+    .line 903
+    .line 904
     move-result-object v2
 
-    .line 903
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
-
-    .line 904
     .line 905
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
+
     .line 906
+    .line 907
+    .line 908
     move-result-object v4
 
-    .line 907
-    invoke-virtual {v4, v5}, Lorg/telegram/messenger/MediaController;->V(Lw07;)Z
-
-    .line 908
     .line 909
+    invoke-virtual {v4, v5}, Lorg/telegram/messenger/MediaController;->Q(Lh27;)Z
+
     .line 910
+    .line 911
+    .line 912
     move-result v4
 
-    .line 911
+    .line 913
     if-eqz v4, :cond_2b
 
-    .line 912
-    .line 913
+    .line 914
+    .line 915
     const/4 v4, 0x1
 
-    .line 914
-    invoke-virtual {v1, v5, v4}, Lvr1;->j6(Lw07;Z)Ljava/util/ArrayList;
-
-    .line 915
     .line 916
+    invoke-virtual {v1, v5, v4}, Lpr1;->p6(Lh27;Z)Ljava/util/ArrayList;
+
     .line 917
+    .line 918
+    .line 919
     move-result-object v1
 
-    .line 918
+    .line 920
     goto :goto_f
 
-    .line 919
+    .line 921
     :cond_2b
     const/4 v4, 0x1
 
-    .line 920
+    .line 922
     const/4 v1, 0x0
 
-    .line 921
-    :goto_f
-    invoke-virtual {v2, v1, v4}, Lorg/telegram/messenger/MediaController;->u0(Ljava/util/ArrayList;Z)V
-
-    .line 922
     .line 923
+    :goto_f
+    invoke-virtual {v2, v1, v4}, Lorg/telegram/messenger/MediaController;->q0(Ljava/util/ArrayList;Z)V
+
     .line 924
+    .line 925
+    .line 926
     goto :goto_10
 
-    .line 925
+    .line 927
     :cond_2c
     add-int/lit8 v4, v4, -0x1
 
-    .line 926
-    .line 927
+    .line 928
+    .line 929
     goto :goto_e
 
-    .line 928
+    .line 930
     :cond_2d
     invoke-virtual {v1}, Lorg/telegram/ui/ActionBar/e;->getParentActivity()Landroid/app/Activity;
 
-    .line 929
-    .line 930
     .line 931
+    .line 932
+    .line 933
     move-result-object v2
 
-    .line 932
-    if-eqz v2, :cond_2e
-
-    .line 933
     .line 934
-    invoke-virtual {v1}, Lorg/telegram/ui/ActionBar/e;->getParentActivity()Landroid/app/Activity;
+    if-eqz v2, :cond_2e
 
     .line 935
     .line 936
+    invoke-virtual {v1}, Lorg/telegram/ui/ActionBar/e;->getParentActivity()Landroid/app/Activity;
+
     .line 937
+    .line 938
+    .line 939
     move-result-object v2
 
-    .line 938
-    const-string v4, "android.permission.RECORD_AUDIO"
-
-    .line 939
     .line 940
-    invoke-virtual {v2, v4}, Landroid/content/Context;->checkSelfPermission(Ljava/lang/String;)I
+    const-string v4, "android.permission.RECORD_AUDIO"
 
     .line 941
     .line 942
+    invoke-virtual {v2, v4}, Landroid/content/Context;->checkSelfPermission(Ljava/lang/String;)I
+
     .line 943
+    .line 944
+    .line 945
     move-result v2
 
-    .line 944
-    if-eqz v2, :cond_2e
-
-    .line 945
     .line 946
-    invoke-virtual {v1}, Lorg/telegram/ui/ActionBar/e;->getParentActivity()Landroid/app/Activity;
+    if-eqz v2, :cond_2e
 
     .line 947
     .line 948
+    invoke-virtual {v1}, Lorg/telegram/ui/ActionBar/e;->getParentActivity()Landroid/app/Activity;
+
     .line 949
+    .line 950
+    .line 951
     move-result-object v1
 
-    .line 950
+    .line 952
     filled-new-array {v4}, [Ljava/lang/String;
 
-    .line 951
-    .line 952
     .line 953
+    .line 954
+    .line 955
     move-result-object v2
 
-    .line 954
+    .line 956
     const/4 v4, 0x3
 
-    .line 955
+    .line 957
     invoke-virtual {v1, v2, v4}, Landroid/app/Activity;->requestPermissions([Ljava/lang/String;I)V
 
-    .line 956
-    .line 957
     .line 958
+    .line 959
+    .line 960
     goto :goto_10
 
-    .line 959
+    .line 961
     :cond_2e
     const/4 v1, 0x1
 
-    .line 960
-    iput-boolean v1, v0, Lorg/telegram/messenger/MediaController;->r:Z
-
-    .line 961
     .line 962
-    iput-boolean v8, v0, Lorg/telegram/messenger/MediaController;->M:Z
+    iput-boolean v1, v0, Lorg/telegram/messenger/MediaController;->r:Z
 
     .line 963
     .line 964
-    invoke-virtual {v0, v1}, Lorg/telegram/messenger/MediaController;->Z(Z)V
+    iput-boolean v8, v0, Lorg/telegram/messenger/MediaController;->P:Z
 
     .line 965
     .line 966
-    .line 967
-    :cond_2f
-    :goto_10
-    iget-boolean v1, v0, Lorg/telegram/messenger/MediaController;->M:Z
+    invoke-virtual {v0, v1}, Lorg/telegram/messenger/MediaController;->U(Z)V
 
+    .line 967
     .line 968
     .line 969
-    if-eqz v1, :cond_32
+    :cond_2f
+    :goto_10
+    iget-boolean v1, v0, Lorg/telegram/messenger/MediaController;->P:Z
 
     .line 970
     .line 971
-    invoke-virtual {v0}, Lorg/telegram/messenger/MediaController;->t0()V
+    if-eqz v1, :cond_32
 
     .line 972
     .line 973
+    invoke-virtual {v0}, Lorg/telegram/messenger/MediaController;->p0()V
+
     .line 974
+    .line 975
+    .line 976
     goto :goto_11
 
-    .line 975
+    .line 977
     :cond_30
     if-eqz v2, :cond_32
 
-    .line 976
-    .line 977
-    iget-boolean v1, v0, Lorg/telegram/messenger/MediaController;->M:Z
-
     .line 978
     .line 979
-    if-nez v1, :cond_32
+    iget-boolean v1, v0, Lorg/telegram/messenger/MediaController;->P:Z
 
     .line 980
     .line 981
-    sget-boolean v1, Lcy0;->a:Z
+    if-nez v1, :cond_32
 
     .line 982
     .line 983
-    if-eqz v1, :cond_31
+    sget-boolean v1, Luy0;->a:Z
 
     .line 984
     .line 985
-    const-string v1, "start listen"
+    if-eqz v1, :cond_31
 
     .line 986
     .line 987
-    invoke-static {v1}, Lf84;->b(Ljava/lang/String;)V
+    const-string v1, "start listen"
 
     .line 988
     .line 989
-    .line 990
-    :cond_31
-    invoke-virtual {v0}, Lorg/telegram/messenger/MediaController;->t0()V
+    invoke-static {v1}, Lu94;->b(Ljava/lang/String;)V
 
+    .line 990
     .line 991
     .line 992
-    .line 993
-    invoke-virtual {v0, v8}, Lorg/telegram/messenger/MediaController;->y0(Z)V
+    :cond_31
+    invoke-virtual {v0}, Lorg/telegram/messenger/MediaController;->p0()V
 
+    .line 993
     .line 994
     .line 995
-    .line 996
-    :cond_32
-    :goto_11
-    iput v8, v0, Lorg/telegram/messenger/MediaController;->F:I
+    invoke-virtual {v0, v8}, Lorg/telegram/messenger/MediaController;->t0(Z)V
 
+    .line 996
     .line 997
     .line 998
-    iput v8, v0, Lorg/telegram/messenger/MediaController;->y:I
+    :cond_32
+    :goto_11
+    iput v8, v0, Lorg/telegram/messenger/MediaController;->I:I
 
     .line 999
     .line 1000
-    iput-byte v8, v0, Lorg/telegram/messenger/MediaController;->E:B
+    iput v8, v0, Lorg/telegram/messenger/MediaController;->y:I
 
     .line 1001
     .line 1002
-    iput v8, v0, Lorg/telegram/messenger/MediaController;->G:I
+    iput-byte v8, v0, Lorg/telegram/messenger/MediaController;->H:B
 
     .line 1003
     .line 1004
-    goto/16 :goto_12
+    iput v8, v0, Lorg/telegram/messenger/MediaController;->J:I
 
     .line 1005
     .line 1006
-    :cond_33
-    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->f:Landroid/hardware/Sensor;
+    goto/16 :goto_12
 
     .line 1007
     .line 1008
-    if-eqz v1, :cond_34
+    :cond_33
+    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->f:Landroid/hardware/Sensor;
 
     .line 1009
     .line 1010
-    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->h:Landroid/hardware/Sensor;
+    if-eqz v1, :cond_34
 
     .line 1011
     .line 1012
-    if-nez v1, :cond_36
+    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->h:Landroid/hardware/Sensor;
 
     .line 1013
     .line 1014
-    :cond_34
-    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->n:Landroid/hardware/Sensor;
+    if-nez v1, :cond_36
 
     .line 1015
     .line 1016
-    if-nez v1, :cond_36
+    :cond_34
+    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->n:Landroid/hardware/Sensor;
 
     .line 1017
     .line 1018
-    invoke-static {}, Lorg/telegram/messenger/voip/VoIPService;->isAnyKindOfCallActive()Z
+    if-nez v1, :cond_36
 
     .line 1019
     .line 1020
+    invoke-static {}, Lorg/telegram/messenger/voip/VoIPService;->isAnyKindOfCallActive()Z
+
     .line 1021
+    .line 1022
+    .line 1023
     move-result v1
 
-    .line 1022
-    if-nez v1, :cond_36
-
-    .line 1023
     .line 1024
-    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    if-nez v1, :cond_36
 
     .line 1025
     .line 1026
-    if-eqz v1, :cond_3a
+    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 1027
     .line 1028
-    sget-boolean v1, Lorg/telegram/messenger/a;->x:Z
+    if-eqz v1, :cond_3a
 
     .line 1029
     .line 1030
-    if-nez v1, :cond_3a
+    sget-boolean v1, Lorg/telegram/messenger/a;->x:Z
 
     .line 1031
     .line 1032
-    if-eqz v2, :cond_3a
+    if-nez v1, :cond_3a
 
     .line 1033
     .line 1034
-    iget-boolean v1, v0, Lorg/telegram/messenger/MediaController;->M:Z
+    if-eqz v2, :cond_3a
 
     .line 1035
     .line 1036
-    if-nez v1, :cond_3a
+    iget-boolean v1, v0, Lorg/telegram/messenger/MediaController;->P:Z
 
     .line 1037
     .line 1038
-    iget-boolean v1, v0, Lorg/telegram/messenger/MediaController;->y0:Z
+    if-nez v1, :cond_3a
 
     .line 1039
     .line 1040
-    if-nez v1, :cond_3a
+    iget-boolean v1, v0, Lorg/telegram/messenger/MediaController;->B0:Z
 
     .line 1041
     .line 1042
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->v()Z
+    if-nez v1, :cond_3a
 
     .line 1043
     .line 1044
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->t()Z
+
     .line 1045
+    .line 1046
+    .line 1047
     move-result v1
 
-    .line 1046
-    if-nez v1, :cond_3a
-
-    .line 1047
     .line 1048
-    sget-boolean v1, Lcy0;->a:Z
+    if-nez v1, :cond_3a
 
     .line 1049
     .line 1050
-    if-eqz v1, :cond_35
+    sget-boolean v1, Luy0;->a:Z
 
     .line 1051
     .line 1052
-    const-string v1, "start listen by proximity only"
+    if-eqz v1, :cond_35
 
     .line 1053
     .line 1054
-    invoke-static {v1}, Lf84;->b(Ljava/lang/String;)V
+    const-string v1, "start listen by proximity only"
 
     .line 1055
     .line 1056
-    .line 1057
-    :cond_35
-    invoke-virtual {v0}, Lorg/telegram/messenger/MediaController;->t0()V
+    invoke-static {v1}, Lu94;->b(Ljava/lang/String;)V
 
+    .line 1057
     .line 1058
     .line 1059
-    .line 1060
-    invoke-virtual {v0, v8}, Lorg/telegram/messenger/MediaController;->y0(Z)V
+    :cond_35
+    invoke-virtual {v0}, Lorg/telegram/messenger/MediaController;->p0()V
 
+    .line 1060
     .line 1061
     .line 1062
+    invoke-virtual {v0, v8}, Lorg/telegram/messenger/MediaController;->t0(Z)V
+
     .line 1063
+    .line 1064
+    .line 1065
     goto :goto_12
 
-    .line 1064
-    :cond_36
-    iget-boolean v1, v0, Lorg/telegram/messenger/MediaController;->J:Z
-
-    .line 1065
     .line 1066
-    if-nez v1, :cond_3a
+    :cond_36
+    iget-boolean v1, v0, Lorg/telegram/messenger/MediaController;->M:Z
 
     .line 1067
     .line 1068
-    iget-boolean v1, v0, Lorg/telegram/messenger/MediaController;->y0:Z
+    if-nez v1, :cond_3a
 
     .line 1069
     .line 1070
-    if-nez v1, :cond_3a
+    iget-boolean v1, v0, Lorg/telegram/messenger/MediaController;->B0:Z
 
     .line 1071
     .line 1072
-    iget-boolean v1, v0, Lorg/telegram/messenger/MediaController;->r:Z
+    if-nez v1, :cond_3a
 
     .line 1073
     .line 1074
-    if-eqz v1, :cond_38
+    iget-boolean v1, v0, Lorg/telegram/messenger/MediaController;->r:Z
 
     .line 1075
     .line 1076
-    sget-boolean v1, Lcy0;->a:Z
+    if-eqz v1, :cond_38
 
     .line 1077
     .line 1078
-    if-eqz v1, :cond_37
+    sget-boolean v1, Luy0;->a:Z
 
     .line 1079
     .line 1080
-    const-string v1, "stop record"
+    if-eqz v1, :cond_37
 
     .line 1081
     .line 1082
-    invoke-static {v1}, Lf84;->b(Ljava/lang/String;)V
+    const-string v1, "stop record"
 
     .line 1083
     .line 1084
-    .line 1085
-    :cond_37
-    invoke-virtual {v0, v8}, Lorg/telegram/messenger/MediaController;->Z(Z)V
+    invoke-static {v1}, Lu94;->b(Ljava/lang/String;)V
 
+    .line 1085
     .line 1086
     .line 1087
-    .line 1088
-    iput-boolean v8, v0, Lorg/telegram/messenger/MediaController;->r:Z
+    :cond_37
+    invoke-virtual {v0, v8}, Lorg/telegram/messenger/MediaController;->U(Z)V
 
+    .line 1088
     .line 1089
     .line 1090
-    iput-boolean v8, v0, Lorg/telegram/messenger/MediaController;->P:Z
+    iput-boolean v8, v0, Lorg/telegram/messenger/MediaController;->r:Z
 
     .line 1091
     .line 1092
-    goto :goto_12
+    iput-boolean v8, v0, Lorg/telegram/messenger/MediaController;->S:Z
 
     .line 1093
-    :cond_38
-    iget-boolean v1, v0, Lorg/telegram/messenger/MediaController;->M:Z
-
     .line 1094
+    goto :goto_12
+
     .line 1095
-    if-eqz v1, :cond_3a
+    :cond_38
+    iget-boolean v1, v0, Lorg/telegram/messenger/MediaController;->P:Z
 
     .line 1096
     .line 1097
-    sget-boolean v1, Lcy0;->a:Z
+    if-eqz v1, :cond_3a
 
     .line 1098
     .line 1099
-    if-eqz v1, :cond_39
+    sget-boolean v1, Luy0;->a:Z
 
     .line 1100
     .line 1101
-    const-string v1, "stop listen"
+    if-eqz v1, :cond_39
 
     .line 1102
     .line 1103
-    invoke-static {v1}, Lf84;->b(Ljava/lang/String;)V
+    const-string v1, "stop listen"
 
     .line 1104
     .line 1105
-    .line 1106
-    :cond_39
-    iput-boolean v8, v0, Lorg/telegram/messenger/MediaController;->M:Z
+    invoke-static {v1}, Lu94;->b(Ljava/lang/String;)V
 
+    .line 1106
     .line 1107
     .line 1108
-    const/4 v1, 0x1
-
-    .line 1109
-    invoke-virtual {v0, v1}, Lorg/telegram/messenger/MediaController;->y0(Z)V
-
-    .line 1110
-    .line 1111
-    .line 1112
+    :cond_39
     iput-boolean v8, v0, Lorg/telegram/messenger/MediaController;->P:Z
 
+    .line 1109
+    .line 1110
+    const/4 v1, 0x1
+
+    .line 1111
+    invoke-virtual {v0, v1}, Lorg/telegram/messenger/MediaController;->t0(Z)V
+
+    .line 1112
     .line 1113
     .line 1114
-    :cond_3a
-    :goto_12
-    iget-wide v1, v0, Lorg/telegram/messenger/MediaController;->H:J
+    iput-boolean v8, v0, Lorg/telegram/messenger/MediaController;->S:Z
 
     .line 1115
     .line 1116
-    cmp-long v1, v1, v16
+    :cond_3a
+    :goto_12
+    iget-wide v1, v0, Lorg/telegram/messenger/MediaController;->K:J
 
     .line 1117
     .line 1118
-    if-eqz v1, :cond_3b
+    cmp-long v1, v1, v16
 
     .line 1119
     .line 1120
-    iget v1, v0, Lorg/telegram/messenger/MediaController;->F:I
+    if-eqz v1, :cond_3b
 
     .line 1121
     .line 1122
-    if-ne v1, v3, :cond_3b
+    iget v1, v0, Lorg/telegram/messenger/MediaController;->I:I
 
     .line 1123
     .line 1124
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    if-ne v1, v3, :cond_3b
 
     .line 1125
     .line 1126
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
     .line 1127
+    .line 1128
+    .line 1129
     move-result-wide v1
 
-    .line 1128
-    iget-wide v3, v0, Lorg/telegram/messenger/MediaController;->H:J
-
-    .line 1129
     .line 1130
-    sub-long/2addr v1, v3
+    iget-wide v3, v0, Lorg/telegram/messenger/MediaController;->K:J
 
     .line 1131
+    .line 1132
+    sub-long/2addr v1, v3
+
+    .line 1133
     invoke-static {v1, v2}, Ljava/lang/Math;->abs(J)J
 
-    .line 1132
-    .line 1133
     .line 1134
+    .line 1135
+    .line 1136
     move-result-wide v1
 
-    .line 1135
-    const-wide/16 v3, 0x3e8
-
-    .line 1136
     .line 1137
-    cmp-long v1, v1, v3
+    const-wide/16 v3, 0x3e8
 
     .line 1138
     .line 1139
-    if-lez v1, :cond_3b
+    cmp-long v1, v1, v3
 
     .line 1140
     .line 1141
-    iput v8, v0, Lorg/telegram/messenger/MediaController;->F:I
+    if-lez v1, :cond_3b
 
     .line 1142
     .line 1143
-    iput v8, v0, Lorg/telegram/messenger/MediaController;->y:I
+    iput v8, v0, Lorg/telegram/messenger/MediaController;->I:I
 
     .line 1144
     .line 1145
-    iput-byte v8, v0, Lorg/telegram/messenger/MediaController;->E:B
+    iput v8, v0, Lorg/telegram/messenger/MediaController;->y:I
 
     .line 1146
     .line 1147
-    iput v8, v0, Lorg/telegram/messenger/MediaController;->G:I
+    iput-byte v8, v0, Lorg/telegram/messenger/MediaController;->H:B
 
     .line 1148
     .line 1149
-    move-wide/from16 v1, v16
+    iput v8, v0, Lorg/telegram/messenger/MediaController;->J:I
 
     .line 1150
     .line 1151
-    iput-wide v1, v0, Lorg/telegram/messenger/MediaController;->H:J
+    move-wide/from16 v1, v16
 
     .line 1152
     .line 1153
+    iput-wide v1, v0, Lorg/telegram/messenger/MediaController;->K:J
+
+    .line 1154
+    .line 1155
     :cond_3b
     return-void
 .end method
 
-.method public final p(Ll30;)V
-    .locals 27
-
-    .line 1
-    move-object/from16 v0, p0
-
-    .line 2
-    .line 3
-    move-object/from16 v1, p1
-
-    .line 4
-    .line 5
-    iget-object v2, v1, Ll30;->b:Ljava/lang/Object;
-
-    .line 6
-    .line 7
-    check-cast v2, Ljava/io/File;
-
-    .line 8
-    .line 9
-    iput-object v2, v0, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
-
-    .line 10
-    .line 11
-    iget-wide v3, v1, Ll30;->a:J
-
-    .line 12
-    .line 13
-    iput-wide v3, v0, Lorg/telegram/messenger/MediaController;->l1:J
-
-    .line 14
-    .line 15
-    iget-object v5, v1, Ll30;->c:Ljava/lang/Object;
-
-    .line 16
-    .line 17
-    check-cast v5, [B
-
-    .line 18
-    .line 19
-    const/4 v6, 0x0
-
-    .line 20
-    if-nez v5, :cond_0
-
-    .line 21
-    .line 22
-    move-object v5, v6
-
-    .line 23
-    goto :goto_0
-
-    .line 24
-    :cond_0
-    invoke-virtual {v5}, [B->clone()Ljava/lang/Object;
-
-    .line 25
-    .line 26
-    .line 27
-    move-result-object v5
-
-    .line 28
-    check-cast v5, [B
-
-    .line 29
-    .line 30
-    :goto_0
-    invoke-virtual {v0, v2, v3, v4, v5}, Lorg/telegram/messenger/MediaController;->K0(Ljava/io/File;J[B)V
-
-    .line 31
-    .line 32
-    .line 33
-    iget-byte v3, v0, Lorg/telegram/messenger/MediaController;->C1:B
-
-    .line 34
-    .line 35
-    const/4 v4, 0x3
-
-    .line 36
-    const/4 v5, 0x1
-
-    .line 37
-    const/4 v7, 0x0
-
-    .line 38
-    if-ne v3, v4, :cond_2
-
-    .line 39
-    .line 40
-    iput-object v1, v0, Lorg/telegram/messenger/MediaController;->L1:Ll30;
-
-    .line 41
-    .line 42
-    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->G1:Lt30;
-
-    .line 43
-    .line 44
-    if-eqz v1, :cond_1
-
-    .line 45
-    .line 46
-    iget-object v2, v1, Lt30;->b:Lg40;
-
-    .line 47
-    .line 48
-    invoke-virtual {v2}, Lg40;->o()V
-
-    .line 49
-    .line 50
-    .line 51
-    iput-boolean v5, v1, Lt30;->h:Z
-
-    .line 52
-    .line 53
-    iput-object v6, v0, Lorg/telegram/messenger/MediaController;->G1:Lt30;
-
-    .line 54
-    .line 55
-    :cond_1
-    invoke-virtual {v0, v7}, Lorg/telegram/messenger/MediaController;->b0(Z)V
-
-    .line 56
-    .line 57
-    .line 58
-    invoke-static {v7}, Lorg/telegram/messenger/MediaController;->l0(Z)V
-
-    .line 59
-    .line 60
-    .line 61
-    return-void
-
-    .line 62
-    :cond_2
-    iget v1, v0, Lorg/telegram/messenger/MediaController;->i1:I
-
-    .line 63
-    .line 64
-    invoke-static {v1}, Lho6;->d0(I)Lho6;
-
-    .line 65
-    .line 66
-    .line 67
-    move-result-object v8
-
-    .line 68
-    iget-wide v9, v0, Lorg/telegram/messenger/MediaController;->n1:J
-
-    .line 69
-    .line 70
-    iget-wide v11, v0, Lorg/telegram/messenger/MediaController;->o1:J
-
-    .line 71
-    .line 72
-    const/4 v13, 0x0
-
-    .line 73
-    invoke-virtual/range {v8 .. v13}, Lho6;->E1(JJLco6;)V
-
-    .line 74
-    .line 75
-    .line 76
-    iget-byte v1, v0, Lorg/telegram/messenger/MediaController;->C1:B
-
-    .line 77
-    .line 78
-    if-ne v1, v5, :cond_4
-
-    .line 79
-    .line 80
-    iget-object v8, v0, Lorg/telegram/messenger/MediaController;->g1:Lorg/telegram/tgnet/TLRPC$TL_document;
-
-    .line 81
-    .line 82
-    invoke-virtual {v2}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
-
-    .line 83
-    .line 84
-    .line 85
-    move-result-object v10
-
-    .line 86
-    iget-wide v11, v0, Lorg/telegram/messenger/MediaController;->n1:J
-
-    .line 87
-    .line 88
-    iget-object v13, v0, Lorg/telegram/messenger/MediaController;->r1:Lw07;
-
-    .line 89
-    .line 90
-    iget-object v14, v0, Lorg/telegram/messenger/MediaController;->s1:Lw07;
-
-    .line 91
-    .line 92
-    iget-boolean v1, v0, Lorg/telegram/messenger/MediaController;->D1:Z
-
-    .line 93
-    .line 94
-    iget v3, v0, Lorg/telegram/messenger/MediaController;->E1:I
-
-    .line 95
-    .line 96
-    iget-boolean v9, v0, Lorg/telegram/messenger/MediaController;->F1:Z
-
-    .line 97
-    .line 98
-    if-eqz v9, :cond_3
-
-    .line 99
-    .line 100
-    const v9, 0x7fffffff
-
-    .line 101
-    .line 102
-    .line 103
-    move/from16 v22, v9
-
-    .line 104
-    .line 105
-    goto :goto_1
-
-    .line 106
-    :cond_3
-    move/from16 v22, v7
-
-    .line 107
-    .line 108
-    :goto_1
-    const/16 v24, 0x0
-
-    .line 109
-    .line 110
-    const/16 v25, 0x0
-
-    .line 111
-    .line 112
-    const/4 v9, 0x0
-
-    .line 113
-    const/4 v15, 0x0
-
-    .line 114
-    const/16 v16, 0x0
-
-    .line 115
-    .line 116
-    const/16 v17, 0x0
-
-    .line 117
-    .line 118
-    const/16 v18, 0x0
-
-    .line 119
-    .line 120
-    const/16 v21, 0x0
-
-    .line 121
-    .line 122
-    const/16 v23, 0x0
-
-    .line 123
-    .line 124
-    move/from16 v19, v1
-
-    .line 125
-    .line 126
-    move/from16 v20, v3
-
-    .line 127
-    .line 128
-    invoke-static/range {v8 .. v25}, Lf5a;->f(Lorg/telegram/tgnet/TLRPC$TL_document;Lsac;Ljava/lang/String;JLw07;Lw07;Ljava/lang/String;Ljava/util/ArrayList;Lorg/telegram/tgnet/TLRPC$ReplyMarkup;Ljava/util/HashMap;ZIIILjava/lang/Object;Ls07;Z)Lf5a;
-
-    .line 129
-    .line 130
-    .line 131
-    move-result-object v1
-
-    .line 132
-    iget-wide v8, v0, Lorg/telegram/messenger/MediaController;->p1:J
-
-    .line 133
-    .line 134
-    iput-wide v8, v1, Lf5a;->R:J
-
-    .line 135
-    .line 136
-    iget-object v3, v0, Lorg/telegram/messenger/MediaController;->q1:Li37;
-
-    .line 137
-    .line 138
-    iput-object v3, v1, Lf5a;->T:Li37;
-
-    .line 139
-    .line 140
-    iget-object v3, v0, Lorg/telegram/messenger/MediaController;->t1:Lorg/telegram/tgnet/tl/TL_stories$StoryItem;
-
-    .line 141
-    .line 142
-    iput-object v3, v1, Lf5a;->H:Lorg/telegram/tgnet/tl/TL_stories$StoryItem;
-
-    .line 143
-    .line 144
-    iget-object v3, v0, Lorg/telegram/messenger/MediaController;->u1:Ls2a;
-
-    .line 145
-    .line 146
-    iput-object v3, v1, Lf5a;->K:Ls2a;
-
-    .line 147
-    .line 148
-    const-wide/16 v8, 0x0
-
-    .line 149
-    .line 150
-    iput-wide v8, v1, Lf5a;->Q:J
-
-    .line 151
-    .line 152
-    iget v3, v0, Lorg/telegram/messenger/MediaController;->i1:I
-
-    .line 153
-    .line 154
-    invoke-static {v3}, Lh5a;->B(I)Lh5a;
-
-    .line 155
-    .line 156
-    .line 157
-    move-result-object v3
-
-    .line 158
-    invoke-virtual {v3, v1}, Lh5a;->q0(Lf5a;)V
-
-    .line 159
-    .line 160
-    .line 161
-    :cond_4
-    iget v1, v0, Lorg/telegram/messenger/MediaController;->i1:I
-
-    .line 162
-    .line 163
-    invoke-static {v1}, Lzk7;->f(I)Lzk7;
-
-    .line 164
-    .line 165
-    .line 166
-    move-result-object v1
-
-    .line 167
-    iget v3, v0, Lorg/telegram/messenger/MediaController;->h1:I
-
-    .line 168
-    .line 169
-    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 170
-    .line 171
-    .line 172
-    move-result-object v3
-
-    .line 173
-    iget-byte v8, v0, Lorg/telegram/messenger/MediaController;->C1:B
-
-    .line 174
-    .line 175
-    const/4 v9, 0x2
-
-    .line 176
-    if-ne v8, v9, :cond_5
-
-    .line 177
-    .line 178
-    iget-object v6, v0, Lorg/telegram/messenger/MediaController;->g1:Lorg/telegram/tgnet/TLRPC$TL_document;
-
-    .line 179
-    .line 180
-    invoke-virtual {v2}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
-
-    .line 181
-    .line 182
-    .line 183
-    move-result-object v2
-
-    .line 184
-    move-object/from16 v26, v6
-
-    .line 185
-    .line 186
-    move-object v6, v2
-
-    .line 187
-    move-object/from16 v2, v26
-
-    .line 188
-    .line 189
-    goto :goto_2
-
-    .line 190
-    :cond_5
-    move-object v2, v6
-
-    .line 191
-    :goto_2
-    new-array v4, v4, [Ljava/lang/Object;
-
-    .line 192
-    .line 193
-    aput-object v3, v4, v7
-
-    .line 194
-    .line 195
-    aput-object v2, v4, v5
-
-    .line 196
-    .line 197
-    aput-object v6, v4, v9
-
-    .line 198
-    .line 199
-    sget v2, Lzk7;->s2:I
-
-    .line 200
-    .line 201
-    invoke-virtual {v1, v2, v4}, Lzk7;->k(I[Ljava/lang/Object;)V
-
-    .line 202
-    .line 203
-    .line 204
-    invoke-virtual {v0, v5}, Lorg/telegram/messenger/MediaController;->u(Z)V
-
-    .line 205
-    .line 206
-    .line 207
-    return-void
-.end method
-
 .method public final p0()V
-    .locals 4
-
-    .line 1
-    :try_start_0
-    iget-byte v0, p0, Lorg/telegram/messenger/MediaController;->Y:B
-
-    .line 2
-    .line 3
-    const/4 v1, 0x1
-
-    .line 4
-    if-eq v0, v1, :cond_0
-
-    .line 5
-    .line 6
-    const/high16 v0, 0x3f800000    # 1.0f
-
-    .line 7
-    .line 8
-    goto :goto_0
-
-    .line 9
-    :cond_0
-    const v0, 0x3e4ccccd    # 0.2f
-
-    .line 10
-    .line 11
-    .line 12
-    :goto_0
-    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->j0:Lobc;
-
-    .line 13
-    .line 14
-    const/4 v2, 0x0
-
-    .line 15
-    if-eqz v1, :cond_2
-
-    .line 16
-    .line 17
-    invoke-static {}, Lro;->w()Z
-
-    .line 18
-    .line 19
-    .line 20
-    move-result v3
-
-    .line 21
-    if-nez v3, :cond_1
-
-    .line 22
-    .line 23
-    iget p0, p0, Lorg/telegram/messenger/MediaController;->Q1:F
-
-    .line 24
-    .line 25
-    mul-float v2, v0, p0
-
-    .line 26
-    .line 27
-    :cond_1
-    invoke-virtual {v1, v2}, Lobc;->A0(F)V
-
-    .line 28
-    .line 29
-    .line 30
-    return-void
-
-    .line 31
-    :cond_2
-    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->F0:Lobc;
-
-    .line 32
-    .line 33
-    if-eqz p0, :cond_4
-
-    .line 34
-    .line 35
-    invoke-static {}, Lro;->w()Z
-
-    .line 36
-    .line 37
-    .line 38
-    move-result v1
-
-    .line 39
-    if-eqz v1, :cond_3
-
-    .line 40
-    .line 41
-    move v0, v2
-
-    .line 42
-    :cond_3
-    invoke-virtual {p0, v0}, Lobc;->A0(F)V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 43
-    .line 44
-    .line 45
-    :cond_4
-    return-void
-
-    .line 46
-    :catch_0
-    move-exception p0
-
-    .line 47
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
-
-    .line 48
-    .line 49
-    .line 50
-    return-void
-.end method
-
-.method public final q0(Ljava/util/ArrayList;Lw07;JZLlk6;J)Z
-    .locals 18
-
-    .line 1
-    move-object/from16 v0, p0
-
-    .line 2
-    .line 3
-    move-object/from16 v1, p1
-
-    .line 4
-    .line 5
-    move-object/from16 v2, p2
-
-    .line 6
-    .line 7
-    iget-object v3, v0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 8
-    .line 9
-    iget-object v4, v0, Lorg/telegram/messenger/MediaController;->S0:Ljava/util/ArrayList;
-
-    .line 10
-    .line 11
-    if-ne v3, v2, :cond_1
-
-    .line 12
-    .line 13
-    invoke-virtual {v4, v2}, Ljava/util/ArrayList;->indexOf(Ljava/lang/Object;)I
-
-    .line 14
-    .line 15
-    .line 16
-    move-result v1
-
-    .line 17
-    if-ltz v1, :cond_0
-
-    .line 18
-    .line 19
-    iput v1, v0, Lorg/telegram/messenger/MediaController;->V0:I
-
-    .line 20
-    .line 21
-    :cond_0
-    invoke-virtual {v0, v2}, Lorg/telegram/messenger/MediaController;->V(Lw07;)Z
-
-    .line 22
-    .line 23
-    .line 24
-    move-result v0
-
-    .line 25
-    return v0
-
-    .line 26
-    :cond_1
-    xor-int/lit8 v3, p5, 0x1
-
-    .line 27
-    .line 28
-    iput-boolean v3, v0, Lorg/telegram/messenger/MediaController;->W0:Z
-
-    .line 29
-    .line 30
-    move-wide/from16 v5, p3
-
-    .line 31
-    .line 32
-    iput-wide v5, v0, Lorg/telegram/messenger/MediaController;->Z0:J
-
-    .line 33
-    .line 34
-    invoke-virtual {v4}, Ljava/util/ArrayList;->isEmpty()Z
-
-    .line 35
-    .line 36
-    .line 37
-    move-result v3
-
-    .line 38
-    const/4 v5, 0x1
-
-    .line 39
-    xor-int/2addr v3, v5
-
-    .line 40
-    iput-boolean v3, v0, Lorg/telegram/messenger/MediaController;->C0:Z
-
-    .line 41
-    .line 42
-    invoke-virtual {v0}, Lorg/telegram/messenger/MediaController;->n()V
-
-    .line 43
-    .line 44
-    .line 45
-    move-object/from16 v3, p6
-
-    .line 46
-    .line 47
-    iput-object v3, v0, Lorg/telegram/messenger/MediaController;->D0:Llk6;
-
-    .line 48
-    .line 49
-    move-wide/from16 v6, p7
-
-    .line 50
-    .line 51
-    iput-wide v6, v0, Lorg/telegram/messenger/MediaController;->b1:J
-
-    .line 52
-    .line 53
-    invoke-virtual {v1}, Ljava/util/ArrayList;->isEmpty()Z
-
-    .line 54
-    .line 55
-    .line 56
-    move-result v3
-
-    .line 57
-    const/4 v6, 0x0
-
-    .line 58
-    if-nez v3, :cond_2
-
-    .line 59
-    .line 60
-    invoke-virtual {v1, v6}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 61
-    .line 62
-    .line 63
-    move-result-object v3
-
-    .line 64
-    check-cast v3, Lw07;
-
-    .line 65
-    .line 66
-    iget-object v3, v3, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
-
-    .line 67
-    .line 68
-    invoke-static {v3}, Lw07;->B0(Lorg/telegram/tgnet/TLRPC$Message;)J
-
-    .line 69
-    .line 70
-    .line 71
-    move-result-wide v7
-
-    .line 72
-    invoke-static {v7, v8}, Lib3;->B(J)Z
-
-    .line 73
-    .line 74
-    .line 75
-    move-result v3
-
-    .line 76
-    if-eqz v3, :cond_2
-
-    .line 77
-    .line 78
-    move v6, v5
-
-    .line 79
-    :cond_2
-    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
-
-    .line 80
-    .line 81
-    .line 82
-    move-result v3
-
-    .line 83
-    sub-int/2addr v3, v5
-
-    .line 84
-    const v5, 0x7fffffff
-
-    .line 85
-    .line 86
-    .line 87
-    const/high16 v7, -0x80000000
-
-    .line 88
-    .line 89
-    :goto_0
-    iget-object v8, v0, Lorg/telegram/messenger/MediaController;->T0:Ljava/util/HashMap;
-
-    .line 90
-    .line 91
-    if-ltz v3, :cond_6
-
-    .line 92
-    .line 93
-    invoke-virtual {v1, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 94
-    .line 95
-    .line 96
-    move-result-object v9
-
-    .line 97
-    check-cast v9, Lw07;
-
-    .line 98
-    .line 99
-    invoke-virtual {v9}, Lw07;->J3()Z
-
-    .line 100
-    .line 101
-    .line 102
-    move-result v10
-
-    .line 103
-    if-eqz v10, :cond_5
-
-    .line 104
-    .line 105
-    invoke-virtual {v9}, Lw07;->f1()I
-
-    .line 106
-    .line 107
-    .line 108
-    move-result v10
-
-    .line 109
-    if-gtz v10, :cond_3
-
-    .line 110
-    .line 111
-    if-eqz v6, :cond_4
-
-    .line 112
-    .line 113
-    :cond_3
-    invoke-static {v5, v10}, Ljava/lang/Math;->min(II)I
-
-    .line 114
-    .line 115
-    .line 116
-    move-result v5
-
-    .line 117
-    invoke-static {v7, v10}, Ljava/lang/Math;->max(II)I
-
-    .line 118
-    .line 119
-    .line 120
-    move-result v7
-
-    .line 121
-    :cond_4
-    invoke-virtual {v4, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 122
-    .line 123
-    .line 124
-    invoke-static {v10}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 125
-    .line 126
-    .line 127
-    move-result-object v10
-
-    .line 128
-    invoke-virtual {v8, v10, v9}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 129
-    .line 130
-    .line 131
-    :cond_5
-    add-int/lit8 v3, v3, -0x1
-
-    .line 132
-    .line 133
-    goto :goto_0
-
-    .line 134
-    :cond_6
-    invoke-virtual {v0}, Lorg/telegram/messenger/MediaController;->x0()V
-
-    .line 135
-    .line 136
-    .line 137
-    invoke-virtual {v4, v2}, Ljava/util/ArrayList;->indexOf(Ljava/lang/Object;)I
-
-    .line 138
-    .line 139
-    .line 140
-    move-result v1
-
-    .line 141
-    iput v1, v0, Lorg/telegram/messenger/MediaController;->V0:I
-
-    .line 142
-    .line 143
-    const/4 v3, -0x1
-
-    .line 144
-    if-ne v1, v3, :cond_7
-
-    .line 145
-    .line 146
-    invoke-virtual {v0}, Lorg/telegram/messenger/MediaController;->n()V
-
-    .line 147
-    .line 148
-    .line 149
-    invoke-virtual {v4}, Ljava/util/ArrayList;->size()I
-
-    .line 150
-    .line 151
-    .line 152
-    move-result v1
-
-    .line 153
-    iput v1, v0, Lorg/telegram/messenger/MediaController;->V0:I
-
-    .line 154
-    .line 155
-    invoke-virtual {v4, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 156
-    .line 157
-    .line 158
-    invoke-virtual {v2}, Lw07;->f1()I
-
-    .line 159
-    .line 160
-    .line 161
-    move-result v1
-
-    .line 162
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 163
-    .line 164
-    .line 165
-    move-result-object v1
-
-    .line 166
-    invoke-virtual {v8, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 167
-    .line 168
-    .line 169
-    :cond_7
-    invoke-virtual {v2}, Lw07;->J3()Z
-
-    .line 170
-    .line 171
-    .line 172
-    move-result v1
-
-    .line 173
-    if-eqz v1, :cond_a
-
-    .line 174
-    .line 175
-    iget-boolean v1, v2, Lw07;->r1:Z
-
-    .line 176
-    .line 177
-    if-nez v1, :cond_a
-
-    .line 178
-    .line 179
-    sget-boolean v1, Lgba;->I0:Z
-
-    .line 180
-    .line 181
-    if-eqz v1, :cond_8
-
-    .line 182
-    .line 183
-    invoke-virtual {v0}, Lorg/telegram/messenger/MediaController;->b()V
-
-    .line 184
-    .line 185
-    .line 186
-    :cond_8
-    if-eqz p5, :cond_a
-
-    .line 187
-    .line 188
-    iget-object v1, v0, Lorg/telegram/messenger/MediaController;->D0:Llk6;
-
-    .line 189
-    .line 190
-    if-nez v1, :cond_9
-
-    .line 191
-    .line 192
-    iget v1, v2, Lw07;->K1:I
-
-    .line 193
-    .line 194
-    invoke-static {v1}, Lho6;->d0(I)Lho6;
-
-    .line 195
-    .line 196
-    .line 197
-    move-result-object v9
-
-    .line 198
-    iget-object v1, v2, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
-
-    .line 199
-    .line 200
-    invoke-static {v1}, Lw07;->B0(Lorg/telegram/tgnet/TLRPC$Message;)J
-
-    .line 201
-    .line 202
-    .line 203
-    move-result-wide v12
-
-    .line 204
-    iget-wide v10, v0, Lorg/telegram/messenger/MediaController;->b1:J
-
-    .line 205
-    .line 206
-    int-to-long v14, v5
-
-    .line 207
-    int-to-long v3, v7
-
-    .line 208
-    invoke-virtual {v9}, Ldd0;->getMessagesStorage()Lsb7;
-
-    .line 209
-    .line 210
-    .line 211
-    move-result-object v1
-
-    .line 212
-    iget-object v1, v1, Lsb7;->a:Lhk3;
-
-    .line 213
-    .line 214
-    new-instance v8, Lnn6;
-
-    .line 215
-    .line 216
-    move-wide/from16 v16, v3
-
-    .line 217
-    .line 218
-    invoke-direct/range {v8 .. v17}, Lnn6;-><init>(Lho6;JJJJ)V
-
-    .line 219
-    .line 220
-    .line 221
-    invoke-virtual {v1, v8}, Lhk3;->b(Ljava/lang/Runnable;)V
-
-    .line 222
-    .line 223
-    .line 224
-    goto :goto_1
-
-    .line 225
-    :cond_9
-    invoke-static {}, Lorg/telegram/tgnet/ConnectionsManager;->generateClassGuid()I
-
-    .line 226
-    .line 227
-    .line 228
-    move-result v1
-
-    .line 229
-    iput v1, v0, Lorg/telegram/messenger/MediaController;->a1:I
-
-    .line 230
-    .line 231
-    :cond_a
-    :goto_1
-    invoke-virtual {v0, v2}, Lorg/telegram/messenger/MediaController;->V(Lw07;)Z
-
-    .line 232
-    .line 233
-    .line 234
-    move-result v0
-
-    .line 235
-    return v0
-.end method
-
-.method public final r0(Z)V
-    .locals 10
-
-    .line 1
-    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->I0:Lil9;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_5
-
-    .line 4
-    .line 5
-    iget-object p0, p0, Lil9;->a:Lic8;
-
-    .line 6
-    .line 7
-    iget-object p0, p0, Lic8;->e:Llh4;
-
-    .line 8
-    .line 9
-    if-eqz p0, :cond_5
-
-    .line 10
-    .line 11
-    iget-boolean v0, p0, Llh4;->P:Z
-
-    .line 12
-    .line 13
-    if-eq v0, p1, :cond_5
-
-    .line 14
-    .line 15
-    iget-object v0, p0, Llh4;->j:Lkh4;
-
-    .line 16
-    .line 17
-    if-eqz v0, :cond_5
-
-    .line 18
-    .line 19
-    iput-boolean p1, p0, Llh4;->P:Z
-
-    .line 20
-    .line 21
-    if-eqz p1, :cond_0
-
-    .line 22
-    .line 23
-    invoke-virtual {p0}, Llh4;->d()V
-
-    .line 24
-    .line 25
-    .line 26
-    :cond_0
-    iget-object v0, p0, Llh4;->Q:Landroid/animation/AnimatorSet;
-
-    .line 27
-    .line 28
-    if-eqz v0, :cond_1
-
-    .line 29
-    .line 30
-    invoke-virtual {v0}, Landroid/animation/AnimatorSet;->cancel()V
-
-    .line 31
-    .line 32
-    .line 33
-    :cond_1
-    new-instance v0, Landroid/animation/AnimatorSet;
-
-    .line 34
-    .line 35
-    invoke-direct {v0}, Landroid/animation/AnimatorSet;-><init>()V
-
-    .line 36
-    .line 37
-    .line 38
-    iput-object v0, p0, Llh4;->Q:Landroid/animation/AnimatorSet;
-
-    .line 39
-    .line 40
-    const-wide/16 v1, 0x96
-
-    .line 41
-    .line 42
-    invoke-virtual {v0, v1, v2}, Landroid/animation/AnimatorSet;->setDuration(J)Landroid/animation/AnimatorSet;
-
-    .line 43
-    .line 44
-    .line 45
-    iget-object v0, p0, Llh4;->Q:Landroid/animation/AnimatorSet;
-
-    .line 46
-    .line 47
-    sget-object v1, Ld03;->f:Ld03;
-
-    .line 48
-    .line 49
-    invoke-virtual {v0, v1}, Landroid/animation/AnimatorSet;->setInterpolator(Landroid/animation/TimeInterpolator;)V
-
-    .line 50
-    .line 51
-    .line 52
-    iget-object v0, p0, Llh4;->Q:Landroid/animation/AnimatorSet;
-
-    .line 53
-    .line 54
-    iget-object v1, p0, Llh4;->j:Lkh4;
-
-    .line 55
-    .line 56
-    sget-object v2, Landroid/view/View;->ALPHA:Landroid/util/Property;
-
-    .line 57
-    .line 58
-    const/high16 v3, 0x3f800000    # 1.0f
-
-    .line 59
-    .line 60
-    if-eqz p1, :cond_2
-
-    .line 61
-    .line 62
-    const/4 v4, 0x0
-
-    .line 63
-    goto :goto_0
-
-    .line 64
-    :cond_2
-    move v4, v3
-
-    .line 65
-    :goto_0
-    const/4 v5, 0x1
-
-    .line 66
-    new-array v6, v5, [F
-
-    .line 67
-    .line 68
-    const/4 v7, 0x0
-
-    .line 69
-    aput v4, v6, v7
-
-    .line 70
-    .line 71
-    invoke-static {v1, v2, v6}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
-
-    .line 72
-    .line 73
-    .line 74
-    move-result-object v1
-
-    .line 75
-    iget-object v2, p0, Llh4;->j:Lkh4;
-
-    .line 76
-    .line 77
-    sget-object v4, Landroid/view/View;->SCALE_X:Landroid/util/Property;
-
-    .line 78
-    .line 79
-    const v6, 0x3f4ccccd    # 0.8f
-
-    .line 80
-    .line 81
-    .line 82
-    if-eqz p1, :cond_3
-
-    .line 83
-    .line 84
-    move v8, v6
-
-    .line 85
-    goto :goto_1
-
-    .line 86
-    :cond_3
-    move v8, v3
-
-    .line 87
-    :goto_1
-    new-array v9, v5, [F
-
-    .line 88
-    .line 89
-    aput v8, v9, v7
-
-    .line 90
-    .line 91
-    invoke-static {v2, v4, v9}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
-
-    .line 92
-    .line 93
-    .line 94
-    move-result-object v2
-
-    .line 95
-    iget-object v4, p0, Llh4;->j:Lkh4;
-
-    .line 96
-    .line 97
-    sget-object v8, Landroid/view/View;->SCALE_Y:Landroid/util/Property;
-
-    .line 98
-    .line 99
-    if-eqz p1, :cond_4
-
-    .line 100
-    .line 101
-    move v3, v6
-
-    .line 102
-    :cond_4
-    new-array p1, v5, [F
-
-    .line 103
-    .line 104
-    aput v3, p1, v7
-
-    .line 105
-    .line 106
-    invoke-static {v4, v8, p1}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
-
-    .line 107
-    .line 108
-    .line 109
-    move-result-object p1
-
-    .line 110
-    const/4 v3, 0x3
-
-    .line 111
-    new-array v3, v3, [Landroid/animation/Animator;
-
-    .line 112
-    .line 113
-    aput-object v1, v3, v7
-
-    .line 114
-    .line 115
-    aput-object v2, v3, v5
-
-    .line 116
-    .line 117
-    const/4 v1, 0x2
-
-    .line 118
-    aput-object p1, v3, v1
-
-    .line 119
-    .line 120
-    invoke-virtual {v0, v3}, Landroid/animation/AnimatorSet;->playTogether([Landroid/animation/Animator;)V
-
-    .line 121
-    .line 122
-    .line 123
-    iget-object p0, p0, Llh4;->Q:Landroid/animation/AnimatorSet;
-
-    .line 124
-    .line 125
-    invoke-virtual {p0}, Landroid/animation/AnimatorSet;->start()V
-
-    .line 126
-    .line 127
-    .line 128
-    :cond_5
-    return-void
-.end method
-
-.method public final s0(Landroid/view/TextureView;Lwx;Landroid/widget/FrameLayout;Z)V
-    .locals 1
-
-    .line 1
-    if-eqz p1, :cond_4
-
-    .line 2
-    .line 3
-    if-nez p4, :cond_1
-
-    .line 4
-    .line 5
-    iget-object p4, p0, Lorg/telegram/messenger/MediaController;->H0:Landroid/view/TextureView;
-
-    .line 6
-    .line 7
-    if-ne p4, p1, :cond_1
-
-    .line 8
-    .line 9
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->F0:Lobc;
-
-    .line 10
-    .line 11
-    if-eqz p1, :cond_0
-
-    .line 12
-    .line 13
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->I0:Lil9;
-
-    .line 14
-    .line 15
-    if-nez p1, :cond_0
-
-    .line 16
-    .line 17
-    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->w()Landroid/graphics/Bitmap;
-
-    .line 18
-    .line 19
-    .line 20
-    move-result-object p1
-
-    .line 21
-    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->w0(Landroid/graphics/Bitmap;)V
-
-    .line 22
-    .line 23
-    .line 24
-    :cond_0
-    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->E()V
-
-    .line 25
-    .line 26
-    .line 27
-    const/4 p1, 0x0
-
-    .line 28
-    iput-object p1, p0, Lorg/telegram/messenger/MediaController;->H0:Landroid/view/TextureView;
-
-    .line 29
-    .line 30
-    iput-object p1, p0, Lorg/telegram/messenger/MediaController;->M0:Lwx;
-
-    .line 31
-    .line 32
-    iput-object p1, p0, Lorg/telegram/messenger/MediaController;->O0:Landroid/widget/FrameLayout;
-
-    .line 33
-    .line 34
-    return-void
-
-    .line 35
-    :cond_1
-    iget-object p4, p0, Lorg/telegram/messenger/MediaController;->F0:Lobc;
-
-    .line 36
-    .line 37
-    if-eqz p4, :cond_4
-
-    .line 38
-    .line 39
-    iget-object p4, p0, Lorg/telegram/messenger/MediaController;->H0:Landroid/view/TextureView;
-
-    .line 40
-    .line 41
-    if-eq p1, p4, :cond_4
-
-    .line 42
-    .line 43
-    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->E()V
-
-    .line 44
-    .line 45
-    .line 46
-    const/4 p4, 0x0
-
-    .line 47
-    if-eqz p2, :cond_2
-
-    .line 48
-    .line 49
-    iget-boolean v0, p2, Lwx;->d:Z
-
-    .line 50
-    .line 51
-    if-eqz v0, :cond_2
-
-    .line 52
-    .line 53
-    const/4 v0, 0x1
-
-    .line 54
-    goto :goto_0
-
-    .line 55
-    :cond_2
-    move v0, p4
-
-    .line 56
-    :goto_0
-    iput-boolean v0, p0, Lorg/telegram/messenger/MediaController;->N0:Z
-
-    .line 57
-    .line 58
-    iput-object p1, p0, Lorg/telegram/messenger/MediaController;->H0:Landroid/view/TextureView;
-
-    .line 59
-    .line 60
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->I0:Lil9;
-
-    .line 61
-    .line 62
-    if-nez v0, :cond_3
-
-    .line 63
-    .line 64
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->F0:Lobc;
-
-    .line 65
-    .line 66
-    invoke-virtual {v0, p1}, Lobc;->z0(Landroid/view/TextureView;)V
-
-    .line 67
-    .line 68
-    .line 69
-    :cond_3
-    iput-object p2, p0, Lorg/telegram/messenger/MediaController;->M0:Lwx;
-
-    .line 70
-    .line 71
-    iput-object p3, p0, Lorg/telegram/messenger/MediaController;->O0:Landroid/widget/FrameLayout;
-
-    .line 72
-    .line 73
-    iget-boolean p1, p0, Lorg/telegram/messenger/MediaController;->Q0:Z
-
-    .line 74
-    .line 75
-    if-eqz p1, :cond_4
-
-    .line 76
-    .line 77
-    if-eqz p2, :cond_4
-
-    .line 78
-    .line 79
-    iget p0, p0, Lorg/telegram/messenger/MediaController;->P0:F
-
-    .line 80
-    .line 81
-    invoke-virtual {p2, p0, p4}, Lwx;->a(FI)V
-
-    .line 82
-    .line 83
-    .line 84
-    :cond_4
-    return-void
-.end method
-
-.method public final t0()V
     .locals 1
 
     .line 1
     const/4 v0, 0x1
 
     .line 2
-    iput-boolean v0, p0, Lorg/telegram/messenger/MediaController;->M:Z
+    iput-boolean v0, p0, Lorg/telegram/messenger/MediaController;->P:Z
 
     .line 3
     .line 4
-    sget-object p0, Lxm7;->p0:Landroid/media/AudioManager;
+    sget-object p0, Lwo7;->s0:Landroid/media/AudioManager;
 
     .line 5
     .line 6
@@ -28562,103 +26233,7 @@
     return-void
 .end method
 
-.method public final u(Z)V
-    .locals 3
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    invoke-virtual {p0, v0}, Lorg/telegram/messenger/MediaController;->b0(Z)V
-
-    .line 3
-    .line 4
-    .line 5
-    invoke-static {v0}, Lorg/telegram/messenger/MediaController;->l0(Z)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->G1:Lt30;
-
-    .line 9
-    .line 10
-    if-eqz v1, :cond_0
-
-    .line 11
-    .line 12
-    iget-object v2, v1, Lt30;->b:Lg40;
-
-    .line 13
-    .line 14
-    invoke-virtual {v2}, Lg40;->o()V
-
-    .line 15
-    .line 16
-    .line 17
-    const/4 v2, 0x1
-
-    .line 18
-    iput-boolean v2, v1, Lt30;->h:Z
-
-    .line 19
-    .line 20
-    const/4 v1, 0x0
-
-    .line 21
-    iput-object v1, p0, Lorg/telegram/messenger/MediaController;->G1:Lt30;
-
-    .line 22
-    .line 23
-    :cond_0
-    if-nez p1, :cond_1
-
-    .line 24
-    .line 25
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
-
-    .line 26
-    .line 27
-    if-eqz p1, :cond_1
-
-    .line 28
-    .line 29
-    invoke-static {p1}, Lm60;->b(Ljava/io/File;)V
-
-    .line 30
-    .line 31
-    .line 32
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
-
-    .line 33
-    .line 34
-    invoke-virtual {p1}, Ljava/io/File;->delete()Z
-
-    .line 35
-    .line 36
-    .line 37
-    :cond_1
-    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->c0()V
-
-    .line 38
-    .line 39
-    .line 40
-    iput-boolean v0, p0, Lorg/telegram/messenger/MediaController;->y0:Z
-
-    .line 41
-    .line 42
-    iput-boolean v0, p0, Lorg/telegram/messenger/MediaController;->r:Z
-
-    .line 43
-    .line 44
-    iput-boolean v0, p0, Lorg/telegram/messenger/MediaController;->P:Z
-
-    .line 45
-    .line 46
-    return-void
-.end method
-
-.method public final u0(Ljava/util/ArrayList;Z)V
+.method public final q0(Ljava/util/ArrayList;Z)V
     .locals 2
 
     .line 1
@@ -28683,7 +26258,7 @@
 
     .line 10
     :goto_0
-    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
+    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->i0:Ljava/util/ArrayList;
 
     .line 11
     .line 12
@@ -28691,7 +26266,7 @@
 
     .line 13
     .line 14
-    iput-boolean p2, p0, Lorg/telegram/messenger/MediaController;->e0:Z
+    iput-boolean p2, p0, Lorg/telegram/messenger/MediaController;->h0:Z
 
     .line 15
     .line 16
@@ -28704,7 +26279,7 @@
     .line 19
     .line 20
     .line 21
-    iput-object p1, p0, Lorg/telegram/messenger/MediaController;->g0:Landroid/util/SparseArray;
+    iput-object p1, p0, Lorg/telegram/messenger/MediaController;->j0:Landroid/util/SparseArray;
 
     .line 22
     .line 23
@@ -28712,7 +26287,7 @@
 
     .line 24
     :goto_1
-    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
+    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->i0:Ljava/util/ArrayList;
 
     .line 25
     .line 26
@@ -28728,7 +26303,7 @@
 
     .line 31
     .line 32
-    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
+    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->i0:Ljava/util/ArrayList;
 
     .line 33
     .line 34
@@ -28740,15 +26315,15 @@
     move-result-object p2
 
     .line 38
-    check-cast p2, Lw07;
+    check-cast p2, Lh27;
 
     .line 39
     .line 40
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->g0:Landroid/util/SparseArray;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->j0:Landroid/util/SparseArray;
 
     .line 41
     .line 42
-    invoke-virtual {p2}, Lw07;->f1()I
+    invoke-virtual {p2}, Lh27;->j1()I
 
     .line 43
     .line 44
@@ -28772,11 +26347,594 @@
     return-void
 .end method
 
-.method public final w()Landroid/graphics/Bitmap;
+.method public final r0(Landroid/graphics/Bitmap;)V
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->L0:Llm9;
+
+    .line 6
+    .line 7
+    if-nez v0, :cond_2
+
+    .line 8
+    .line 9
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->N0:Lorg/telegram/ui/LaunchActivity;
+
+    .line 10
+    .line 11
+    if-nez v0, :cond_1
+
+    .line 12
+    .line 13
+    :cond_0
+    return-void
+
+    .line 14
+    :cond_1
+    new-instance v0, Llm9;
+
+    .line 15
+    .line 16
+    invoke-direct {v0}, Llm9;-><init>()V
+
+    .line 17
+    .line 18
+    .line 19
+    iget-object v1, v0, Llm9;->a:Lzd8;
+
+    .line 20
+    .line 21
+    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->L0:Llm9;
+
+    .line 22
+    .line 23
+    :try_start_0
+    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->N0:Lorg/telegram/ui/LaunchActivity;
+
+    .line 24
+    .line 25
+    const/4 v3, 0x1
+
+    .line 26
+    invoke-virtual {v1, v2, p1, v3}, Lzd8;->i(Landroid/app/Activity;Landroid/graphics/Bitmap;Z)Lae8;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object p1
+
+    .line 30
+    iput-object p1, v0, Llm9;->b:Lae8;
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 31
+    .line 32
+    goto :goto_0
+
+    .line 33
+    :catch_0
+    move-exception p1
+
+    .line 34
+    invoke-static {p1}, Lu94;->g(Ljava/lang/Throwable;)V
+
+    .line 35
+    .line 36
+    .line 37
+    :goto_0
+    iget-object p1, v0, Llm9;->b:Lae8;
+
+    .line 38
+    .line 39
+    if-nez p1, :cond_3
+
+    .line 40
+    .line 41
+    const/4 p1, 0x0
+
+    .line 42
+    iput-object p1, p0, Lorg/telegram/messenger/MediaController;->L0:Llm9;
+
+    .line 43
+    .line 44
+    invoke-virtual {v1}, Lzd8;->b()V
+
+    .line 45
+    .line 46
+    .line 47
+    return-void
+
+    .line 48
+    :cond_2
+    iget-object p1, v0, Llm9;->a:Lzd8;
+
+    .line 49
+    .line 50
+    invoke-virtual {p1}, Lzd8;->e()V
+
+    .line 51
+    .line 52
+    .line 53
+    :cond_3
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->E()V
+
+    .line 54
+    .line 55
+    .line 56
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
+
+    .line 57
+    .line 58
+    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->L0:Llm9;
+
+    .line 59
+    .line 60
+    iget-object p0, p0, Llm9;->b:Lae8;
+
+    .line 61
+    .line 62
+    invoke-virtual {p1, p0}, Ls0f;->z0(Landroid/view/TextureView;)V
+
+    .line 63
+    .line 64
+    .line 65
+    return-void
+.end method
+
+.method public final s(Z)V
+    .locals 3
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-virtual {p0, v0}, Lorg/telegram/messenger/MediaController;->W(Z)V
+
+    .line 3
+    .line 4
+    .line 5
+    invoke-static {v0}, Lorg/telegram/messenger/MediaController;->h0(Z)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->z1:Ls40;
+
+    .line 9
+    .line 10
+    if-eqz v1, :cond_0
+
+    .line 11
+    .line 12
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->z1:Ls40;
+
+    .line 13
+    .line 14
+    iget-object v2, v1, Ls40;->b:Lf50;
+
+    .line 15
+    .line 16
+    invoke-virtual {v2}, Lf50;->q()V
+
+    .line 17
+    .line 18
+    .line 19
+    const/4 v2, 0x1
+
+    .line 20
+    iput-boolean v2, v1, Ls40;->i:Z
+
+    .line 21
+    .line 22
+    const/4 v1, 0x0
+
+    .line 23
+    iput-object v1, p0, Lorg/telegram/messenger/MediaController;->z1:Ls40;
+
+    .line 24
+    .line 25
+    :cond_0
+    if-nez p1, :cond_2
+
+    .line 26
+    .line 27
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
+
+    .line 28
+    .line 29
+    if-eqz p1, :cond_2
+
+    .line 30
+    .line 31
+    sget-object v1, Ll70;->a:Ljava/util/Set;
+
+    .line 32
+    .line 33
+    invoke-virtual {p1}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object p1
+
+    .line 37
+    if-eqz p1, :cond_1
+
+    .line 38
+    .line 39
+    sget-object v1, Ll70;->a:Ljava/util/Set;
+
+    .line 40
+    .line 41
+    invoke-interface {v1, p1}, Ljava/util/Set;->remove(Ljava/lang/Object;)Z
+
+    .line 42
+    .line 43
+    .line 44
+    :cond_1
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
+
+    .line 45
+    .line 46
+    invoke-virtual {p1}, Ljava/io/File;->delete()Z
+
+    .line 47
+    .line 48
+    .line 49
+    :cond_2
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->X()V
+
+    .line 50
+    .line 51
+    .line 52
+    iput-boolean v0, p0, Lorg/telegram/messenger/MediaController;->B0:Z
+
+    .line 53
+    .line 54
+    iput-boolean v0, p0, Lorg/telegram/messenger/MediaController;->r:Z
+
+    .line 55
+    .line 56
+    iput-boolean v0, p0, Lorg/telegram/messenger/MediaController;->S:Z
+
+    .line 57
+    .line 58
+    return-void
+.end method
+
+.method public final s0()V
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->H0:Landroid/view/TextureView;
+    new-instance v0, Llh6;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x2
+
+    .line 4
+    invoke-direct {v0, v1}, Llh6;-><init>(B)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->V0:Ljava/util/ArrayList;
+
+    .line 8
+    .line 9
+    invoke-static {p0, v0}, Ljava/util/Collections;->sort(Ljava/util/List;Ljava/util/Comparator;)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
+.end method
+
+.method public final t0(Z)V
+    .locals 7
+
+    .line 1
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    iget v0, v0, Lh27;->K1:I
+
+    .line 6
+    .line 7
+    invoke-static {v0}, Lxm7;->f(I)Lxm7;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v0
+
+    .line 11
+    iget-boolean v1, p0, Lorg/telegram/messenger/MediaController;->P:Z
+
+    .line 12
+    .line 13
+    invoke-static {v1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v1
+
+    .line 17
+    const/4 v2, 0x1
+
+    .line 18
+    new-array v3, v2, [Ljava/lang/Object;
+
+    .line 19
+    .line 20
+    const/4 v4, 0x0
+
+    .line 21
+    aput-object v1, v3, v4
+
+    .line 22
+    .line 23
+    sget v1, Lxm7;->u2:I
+
+    .line 24
+    .line 25
+    invoke-virtual {v0, v1, v3}, Lxm7;->k(I[Ljava/lang/Object;)V
+
+    .line 26
+    .line 27
+    .line 28
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
+
+    .line 29
+    .line 30
+    if-eqz v0, :cond_3
+
+    .line 31
+    .line 32
+    iget-boolean v1, p0, Lorg/telegram/messenger/MediaController;->P:Z
+
+    .line 33
+    .line 34
+    if-nez v1, :cond_0
+
+    .line 35
+    .line 36
+    const/4 v4, 0x3
+
+    .line 37
+    :cond_0
+    invoke-virtual {v0, v4}, Ls0f;->w0(I)V
+
+    .line 38
+    .line 39
+    .line 40
+    if-nez p1, :cond_2
+
+    .line 41
+    .line 42
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
+
+    .line 43
+    .line 44
+    invoke-virtual {p1}, Ls0f;->S()J
+
+    .line 45
+    .line 46
+    .line 47
+    move-result-wide v0
+
+    .line 48
+    const-wide/16 v2, 0x3e8
+
+    .line 49
+    .line 50
+    cmp-long p1, v0, v2
+
+    .line 51
+    .line 52
+    if-gez p1, :cond_1
+
+    .line 53
+    .line 54
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
+
+    .line 55
+    .line 56
+    const-wide/16 v0, 0x0
+
+    .line 57
+    .line 58
+    invoke-virtual {p1, v0, v1}, Ls0f;->o0(J)V
+
+    .line 59
+    .line 60
+    .line 61
+    :cond_1
+    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
+
+    .line 62
+    .line 63
+    invoke-virtual {p0}, Ls0f;->g0()V
+
+    .line 64
+    .line 65
+    .line 66
+    return-void
+
+    .line 67
+    :cond_2
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 68
+    .line 69
+    invoke-virtual {p0, p1, v2}, Lorg/telegram/messenger/MediaController;->P(Lh27;Z)Z
+
+    .line 70
+    .line 71
+    .line 72
+    return-void
+
+    .line 73
+    :cond_3
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
+
+    .line 74
+    .line 75
+    if-eqz v0, :cond_4
+
+    .line 76
+    .line 77
+    move v1, v2
+
+    .line 78
+    goto :goto_0
+
+    .line 79
+    :cond_4
+    move v1, v4
+
+    .line 80
+    :goto_0
+    iget-object v3, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 81
+    .line 82
+    iget v5, v3, Lh27;->b0:F
+
+    .line 83
+    .line 84
+    iget v6, v3, Lh27;->j0:I
+
+    .line 85
+    .line 86
+    if-nez p1, :cond_5
+
+    .line 87
+    .line 88
+    if-eqz v0, :cond_5
+
+    .line 89
+    .line 90
+    invoke-virtual {v0}, Ls0f;->c0()Z
+
+    .line 91
+    .line 92
+    .line 93
+    move-result v0
+
+    .line 94
+    if-eqz v0, :cond_5
+
+    .line 95
+    .line 96
+    int-to-float v0, v6
+
+    .line 97
+    mul-float/2addr v0, v5
+
+    .line 98
+    const/high16 v6, 0x3f800000    # 1.0f
+
+    .line 99
+    .line 100
+    cmpl-float v0, v0, v6
+
+    .line 101
+    .line 102
+    if-gtz v0, :cond_5
+
+    .line 103
+    .line 104
+    const/4 v0, 0x0
+
+    .line 105
+    iput v0, v3, Lh27;->b0:F
+
+    .line 106
+    .line 107
+    goto :goto_1
+
+    .line 108
+    :cond_5
+    iput v5, v3, Lh27;->b0:F
+
+    .line 109
+    .line 110
+    :goto_1
+    invoke-virtual {p0, v4, v2, v4, v4}, Lorg/telegram/messenger/MediaController;->l(ZZZZ)V
+
+    .line 111
+    .line 112
+    .line 113
+    invoke-virtual {p0, v3}, Lorg/telegram/messenger/MediaController;->Q(Lh27;)Z
+
+    .line 114
+    .line 115
+    .line 116
+    if-eqz p1, :cond_7
+
+    .line 117
+    .line 118
+    if-eqz v1, :cond_6
+
+    .line 119
+    .line 120
+    new-instance p1, Lye6;
+
+    .line 121
+    .line 122
+    const/16 v0, 0xd
+
+    .line 123
+    .line 124
+    invoke-direct {p1, p0, v3, v0}, Lye6;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+
+    .line 125
+    .line 126
+    .line 127
+    const-wide/16 v0, 0x64
+
+    .line 128
+    .line 129
+    invoke-static {p1, v0, v1}, Lgm;->i3(Ljava/lang/Runnable;J)V
+
+    .line 130
+    .line 131
+    .line 132
+    return-void
+
+    .line 133
+    :cond_6
+    invoke-virtual {p0, v3, v2}, Lorg/telegram/messenger/MediaController;->P(Lh27;Z)Z
+
+    .line 134
+    .line 135
+    .line 136
+    :cond_7
+    return-void
+.end method
+
+.method public final u()Landroid/graphics/Bitmap;
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->K0:Landroid/view/TextureView;
 
     .line 2
     .line 3
@@ -28787,7 +26945,7 @@
 
     .line 5
     .line 6
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->M0:Lwx;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->P0:Lny;
 
     .line 7
     .line 8
@@ -28807,7 +26965,7 @@
 
     .line 15
     .line 16
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->H0:Landroid/view/TextureView;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->K0:Landroid/view/TextureView;
 
     .line 17
     .line 18
@@ -28824,7 +26982,7 @@
     .line 23
     .line 24
     :try_start_0
-    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->H0:Landroid/view/TextureView;
+    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->K0:Landroid/view/TextureView;
 
     .line 25
     .line 26
@@ -28845,7 +27003,7 @@
     move-exception p0
 
     .line 32
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 33
     .line 34
@@ -28854,155 +27012,132 @@
     return-object v1
 .end method
 
-.method public final w0(Landroid/graphics/Bitmap;)V
-    .locals 4
+.method public final u0(Lh27;)V
+    .locals 8
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->F0:Lobc;
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->D0:Ljava/lang/Object;
 
     .line 2
     .line 3
-    if-eqz v0, :cond_0
+    monitor-enter v1
 
     .line 4
+    :try_start_0
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->C0:Ljava/util/Timer;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
     .line 5
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->I0:Lil9;
-
     .line 6
+    if-eqz v0, :cond_0
+
     .line 7
-    if-nez v0, :cond_2
-
     .line 8
-    .line 9
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->K0:Lorg/telegram/ui/LaunchActivity;
+    :try_start_1
+    invoke-virtual {v0}, Ljava/util/Timer;->cancel()V
 
+    .line 9
     .line 10
     .line 11
-    if-nez v0, :cond_1
+    const/4 v0, 0x0
 
     .line 12
-    .line 13
-    :cond_0
-    return-void
+    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->C0:Ljava/util/Timer;
+    :try_end_1
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
+    .line 13
     .line 14
-    :cond_1
-    new-instance v0, Lil9;
+    goto :goto_0
 
     .line 15
+    :catch_0
+    move-exception v0
+
     .line 16
-    invoke-direct {v0}, Lil9;-><init>()V
+    :try_start_2
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 17
     .line 18
     .line 19
-    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->I0:Lil9;
+    :cond_0
+    :goto_0
+    invoke-virtual {p1}, Lh27;->W0()Ljava/lang/String;
 
     .line 20
     .line 21
-    :try_start_0
-    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->K0:Lorg/telegram/ui/LaunchActivity;
-
     .line 22
+    new-instance v2, Ljava/util/Timer;
+
     .line 23
-    iget-object v2, v0, Lil9;->a:Lic8;
-
     .line 24
+    invoke-direct {v2}, Ljava/util/Timer;-><init>()V
+
     .line 25
-    const/4 v3, 0x1
-
     .line 26
-    invoke-virtual {v2, v1, p1, v3}, Lic8;->i(Landroid/app/Activity;Landroid/graphics/Bitmap;Z)Ljc8;
-
     .line 27
+    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->C0:Ljava/util/Timer;
+
     .line 28
     .line 29
-    move-result-object p1
+    new-instance v3, Lsv2;
 
     .line 30
-    iput-object p1, v0, Lil9;->b:Ljc8;
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
     .line 31
+    const/4 v0, 0x2
+
     .line 32
-    goto :goto_0
+    invoke-direct {v3, p0, p1, v0}, Lsv2;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 33
-    :catch_0
-    move-exception p1
-
     .line 34
-    invoke-static {p1}, Lf84;->g(Ljava/lang/Throwable;)V
-
     .line 35
+    const-wide/16 v4, 0x0
+
     .line 36
     .line 37
-    :goto_0
-    iget-object p1, v0, Lil9;->b:Ljc8;
+    const-wide/16 v6, 0x11
 
     .line 38
     .line 39
-    if-nez p1, :cond_3
+    invoke-virtual/range {v2 .. v7}, Ljava/util/Timer;->schedule(Ljava/util/TimerTask;JJ)V
 
     .line 40
     .line 41
-    const/4 p1, 0x0
-
     .line 42
-    iput-object p1, p0, Lorg/telegram/messenger/MediaController;->I0:Lil9;
+    monitor-exit v1
 
     .line 43
+    return-void
+
     .line 44
-    invoke-virtual {v0}, Lil9;->a()V
+    :goto_1
+    monitor-exit v1
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
     .line 45
+    throw p0
+
     .line 46
+    :catchall_0
+    move-exception v0
+
     .line 47
-    return-void
+    move-object p0, v0
 
     .line 48
-    :cond_2
-    iget-object p1, v0, Lil9;->a:Lic8;
-
-    .line 49
-    .line 50
-    invoke-virtual {p1}, Lic8;->e()V
-
-    .line 51
-    .line 52
-    .line 53
-    :cond_3
-    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->E()V
-
-    .line 54
-    .line 55
-    .line 56
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->F0:Lobc;
-
-    .line 57
-    .line 58
-    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->I0:Lil9;
-
-    .line 59
-    .line 60
-    iget-object p0, p0, Lil9;->b:Ljc8;
-
-    .line 61
-    .line 62
-    invoke-virtual {p1, p0}, Lobc;->z0(Landroid/view/TextureView;)V
-
-    .line 63
-    .line 64
-    .line 65
-    return-void
+    goto :goto_1
 .end method
 
-.method public final x()Laf2;
+.method public final v()Ldf2;
     .locals 12
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 2
     .line 3
@@ -29016,7 +27151,7 @@
     const/4 v2, 0x1
 
     .line 7
-    invoke-virtual {v0, v2}, Lw07;->z1(Z)Ljava/lang/String;
+    invoke-virtual {v0, v2}, Lh27;->D1(Z)Ljava/lang/String;
 
     .line 8
     .line 9
@@ -29024,11 +27159,11 @@
     move-result-object v0
 
     .line 11
-    iget-object v3, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v3, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 12
     .line 13
-    invoke-virtual {v3, v2}, Lw07;->x1(Z)Ljava/lang/String;
+    invoke-virtual {v3, v2}, Lh27;->B1(Z)Ljava/lang/String;
 
     .line 14
     .line 15
@@ -29036,11 +27171,11 @@
     move-result-object v3
 
     .line 17
-    iget-object v4, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v4, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 18
     .line 19
-    invoke-virtual {v4}, Lw07;->F0()Lorg/telegram/tgnet/TLRPC$Document;
+    invoke-virtual {v4}, Lh27;->I0()Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 20
     .line 21
@@ -29048,11 +27183,11 @@
     move-result-object v4
 
     .line 23
-    iget-object v5, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v5, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 24
     .line 25
-    invoke-virtual {v5}, Lw07;->h4()Z
+    invoke-virtual {v5}, Lh27;->t4()Z
 
     .line 26
     .line 27
@@ -29064,15 +27199,15 @@
 
     .line 30
     .line 31
-    iget-object v5, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v5, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 32
     .line 33
-    iget-object v5, v5, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v5, v5, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 34
     .line 35
-    invoke-static {v5}, Lw07;->L4(Lorg/telegram/tgnet/TLRPC$Message;)Z
+    invoke-static {v5}, Lh27;->Y4(Lorg/telegram/tgnet/TLRPC$Message;)Z
 
     .line 36
     .line 37
@@ -29084,11 +27219,11 @@
 
     .line 40
     .line 41
-    iget-object v5, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v5, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 42
     .line 43
-    invoke-virtual {v5}, Lw07;->J3()Z
+    invoke-virtual {v5}, Lh27;->V3()Z
 
     .line 44
     .line 45
@@ -29101,11 +27236,11 @@
     .line 48
     .line 49
     :cond_0
-    iget-object v5, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v5, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 50
     .line 51
-    iget-boolean v6, v5, Lw07;->y0:Z
+    iget-boolean v6, v5, Lh27;->y0:Z
 
     .line 52
     .line 53
@@ -29113,7 +27248,7 @@
 
     .line 54
     .line 55
-    iget-object v5, v5, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v5, v5, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 56
     .line 57
@@ -29125,11 +27260,11 @@
 
     .line 60
     .line 61
-    iget-object v6, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v6, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 62
     .line 63
-    iget-object v6, v6, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v6, v6, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 64
     .line 65
@@ -29170,28 +27305,28 @@
     .line 80
     .line 81
     :cond_2
-    iget-object v5, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v5, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 82
     .line 83
-    iget v5, v5, Lw07;->K1:I
+    iget v5, v5, Lh27;->K1:I
 
     .line 84
     .line 85
-    invoke-static {v5}, Lb84;->H(I)Lb84;
+    invoke-static {v5}, Lq94;->I(I)Lq94;
 
     .line 86
     .line 87
     .line 88
-    iget-object v5, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v5, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 89
     .line 90
-    iget-object v5, v5, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v5, v5, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 91
     .line 92
-    invoke-static {v5, v6, v2}, Lb84;->O(Lorg/telegram/tgnet/TLRPC$Message;ZZ)Ljava/io/File;
+    invoke-static {v5, v6, v2}, Lq94;->P(Lorg/telegram/tgnet/TLRPC$Message;ZZ)Ljava/io/File;
 
     .line 93
     .line 94
@@ -29216,11 +27351,11 @@
 
     .line 103
     .line 104
-    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 105
     .line 106
-    invoke-virtual {v2}, Lw07;->u1()Ljava/lang/String;
+    invoke-virtual {v2}, Lh27;->y1()Ljava/lang/String;
 
     .line 107
     .line 108
@@ -29270,16 +27405,16 @@
     move-result-object v4
 
     .line 132
-    new-instance v5, Ljp6;
+    new-instance v5, Lfr6;
 
     .line 133
     .line 134
-    invoke-direct {v5, v6}, Ljp6;-><init>(I)V
+    invoke-direct {v5, v6}, Lfr6;-><init>(I)V
 
     .line 135
     .line 136
     .line 137
-    iget-object v7, p0, Lorg/telegram/messenger/MediaController;->E0:Lf10;
+    iget-object v7, p0, Lorg/telegram/messenger/MediaController;->H0:Le20;
 
     .line 138
     .line 139
@@ -29287,7 +27422,7 @@
 
     .line 140
     .line 141
-    iget-object v7, v7, Lf10;->c:Ljava/lang/String;
+    iget-object v7, v7, Le20;->c:Ljava/lang/String;
 
     .line 142
     .line 143
@@ -29303,11 +27438,11 @@
 
     .line 148
     .line 149
-    iget-object v7, p0, Lorg/telegram/messenger/MediaController;->E0:Lf10;
+    iget-object v7, p0, Lorg/telegram/messenger/MediaController;->H0:Le20;
 
     .line 150
     .line 151
-    iget-object v7, v7, Lf10;->c:Ljava/lang/String;
+    iget-object v7, v7, Le20;->c:Ljava/lang/String;
 
     .line 152
     .line 153
@@ -29315,17 +27450,17 @@
 
     .line 154
     .line 155
-    invoke-virtual {v5, v8, v7}, Ljp6;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v5, v8, v7}, Lfr6;->b(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 156
     .line 157
     .line 158
     :cond_4
-    iget-object v7, p0, Lorg/telegram/messenger/MediaController;->E0:Lf10;
+    iget-object v7, p0, Lorg/telegram/messenger/MediaController;->H0:Le20;
 
     .line 159
     .line 160
-    iget-object v7, v7, Lf10;->d:Ljava/lang/String;
+    iget-object v7, v7, Le20;->d:Ljava/lang/String;
 
     .line 161
     .line 162
@@ -29341,11 +27476,11 @@
 
     .line 167
     .line 168
-    iget-object v7, p0, Lorg/telegram/messenger/MediaController;->E0:Lf10;
+    iget-object v7, p0, Lorg/telegram/messenger/MediaController;->H0:Le20;
 
     .line 169
     .line 170
-    iget-object v7, v7, Lf10;->d:Ljava/lang/String;
+    iget-object v7, v7, Le20;->d:Ljava/lang/String;
 
     .line 171
     .line 172
@@ -29353,17 +27488,17 @@
 
     .line 173
     .line 174
-    invoke-virtual {v5, v8, v7}, Ljp6;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v5, v8, v7}, Lfr6;->b(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 175
     .line 176
     .line 177
     :cond_5
-    iget-object v7, p0, Lorg/telegram/messenger/MediaController;->E0:Lf10;
+    iget-object v7, p0, Lorg/telegram/messenger/MediaController;->H0:Le20;
 
     .line 178
     .line 179
-    iget-object v7, v7, Lf10;->f:Ljava/lang/String;
+    iget-object v7, v7, Le20;->f:Ljava/lang/String;
 
     .line 180
     .line 181
@@ -29379,11 +27514,11 @@
 
     .line 186
     .line 187
-    iget-object v7, p0, Lorg/telegram/messenger/MediaController;->E0:Lf10;
+    iget-object v7, p0, Lorg/telegram/messenger/MediaController;->H0:Le20;
 
     .line 188
     .line 189
-    iget-object v7, v7, Lf10;->f:Ljava/lang/String;
+    iget-object v7, v7, Le20;->f:Ljava/lang/String;
 
     .line 190
     .line 191
@@ -29391,17 +27526,17 @@
 
     .line 192
     .line 193
-    invoke-virtual {v5, v8, v7}, Ljp6;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v5, v8, v7}, Lfr6;->b(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 194
     .line 195
     .line 196
     :cond_6
-    iget-object v7, p0, Lorg/telegram/messenger/MediaController;->E0:Lf10;
+    iget-object v7, p0, Lorg/telegram/messenger/MediaController;->H0:Le20;
 
     .line 197
     .line 198
-    iget-object v7, v7, Lf10;->e:Ljava/lang/String;
+    iget-object v7, v7, Le20;->e:Ljava/lang/String;
 
     .line 199
     .line 200
@@ -29417,11 +27552,11 @@
 
     .line 205
     .line 206
-    iget-object v7, p0, Lorg/telegram/messenger/MediaController;->E0:Lf10;
+    iget-object v7, p0, Lorg/telegram/messenger/MediaController;->H0:Le20;
 
     .line 207
     .line 208
-    iget-object v7, v7, Lf10;->e:Ljava/lang/String;
+    iget-object v7, v7, Le20;->e:Ljava/lang/String;
 
     .line 209
     .line 210
@@ -29429,17 +27564,17 @@
 
     .line 211
     .line 212
-    invoke-virtual {v5, v8, v7}, Ljp6;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v5, v8, v7}, Lfr6;->b(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 213
     .line 214
     .line 215
     :cond_7
-    iget-object v7, p0, Lorg/telegram/messenger/MediaController;->E0:Lf10;
+    iget-object v7, p0, Lorg/telegram/messenger/MediaController;->H0:Le20;
 
     .line 216
     .line 217
-    iget-object v7, v7, Lf10;->m:Ljava/lang/String;
+    iget-object v7, v7, Le20;->m:Ljava/lang/String;
 
     .line 218
     .line 219
@@ -29455,11 +27590,11 @@
 
     .line 224
     .line 225
-    iget-object v7, p0, Lorg/telegram/messenger/MediaController;->E0:Lf10;
+    iget-object v7, p0, Lorg/telegram/messenger/MediaController;->H0:Le20;
 
     .line 226
     .line 227
-    iget-object v7, v7, Lf10;->m:Ljava/lang/String;
+    iget-object v7, v7, Le20;->m:Ljava/lang/String;
 
     .line 228
     .line 229
@@ -29467,24 +27602,24 @@
 
     .line 230
     .line 231
-    invoke-virtual {v5, v8, v7}, Ljp6;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v5, v8, v7}, Lfr6;->b(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 232
     .line 233
     .line 234
     :cond_8
-    iget-object v7, p0, Lorg/telegram/messenger/MediaController;->E0:Lf10;
+    iget-object v7, p0, Lorg/telegram/messenger/MediaController;->H0:Le20;
 
     .line 235
     .line 236
-    iget-short v7, v7, Lf10;->k:S
+    iget-short v7, v7, Le20;->k:S
 
     .line 237
     .line 238
     const/4 v8, 0x2
 
     .line 239
-    iget-object v9, v5, Ljp6;->b:Landroid/os/Bundle;
+    iget-object v9, v5, Lfr6;->b:Landroid/os/Bundle;
 
     .line 240
     .line 241
@@ -29496,7 +27631,7 @@
 
     .line 244
     .line 245
-    invoke-static {v8, v10}, Ljp6;->c(ILjava/lang/String;)V
+    invoke-static {v8, v10}, Lfr6;->d(ILjava/lang/String;)V
 
     .line 246
     .line 247
@@ -29507,11 +27642,11 @@
     .line 250
     .line 251
     :cond_9
-    iget-object v7, p0, Lorg/telegram/messenger/MediaController;->E0:Lf10;
+    iget-object v7, p0, Lorg/telegram/messenger/MediaController;->H0:Le20;
 
     .line 252
     .line 253
-    iget-short v7, v7, Lf10;->j:S
+    iget-short v7, v7, Le20;->j:S
 
     .line 254
     .line 255
@@ -29523,7 +27658,7 @@
 
     .line 258
     .line 259
-    invoke-static {v8, v10}, Ljp6;->c(ILjava/lang/String;)V
+    invoke-static {v8, v10}, Lfr6;->d(ILjava/lang/String;)V
 
     .line 260
     .line 261
@@ -29534,11 +27669,11 @@
     .line 264
     .line 265
     :cond_a
-    iget-object v7, p0, Lorg/telegram/messenger/MediaController;->E0:Lf10;
+    iget-object v7, p0, Lorg/telegram/messenger/MediaController;->H0:Le20;
 
     .line 266
     .line 267
-    iget-object v8, v7, Lf10;->o:Landroid/graphics/Bitmap;
+    iget-object v8, v7, Le20;->o:Landroid/graphics/Bitmap;
 
     .line 268
     .line 269
@@ -29546,7 +27681,7 @@
 
     .line 270
     .line 271
-    iget-object v7, v7, Lf10;->q:Ljava/io/File;
+    iget-object v7, v7, Le20;->q:Ljava/io/File;
 
     .line 272
     .line 273
@@ -29567,7 +27702,7 @@
     .line 280
     .line 281
     :cond_b
-    sget v7, Le7c;->t0:I
+    sget v7, Lsue;->w0:I
 
     .line 282
     .line 283
@@ -29575,7 +27710,7 @@
 
     .line 284
     .line 285
-    invoke-static {v7, v8}, Lo4b;->w(ILjava/lang/String;)Ljava/io/File;
+    invoke-static {v7, v8}, Ld5b;->w(ILjava/lang/String;)Ljava/io/File;
 
     .line 286
     .line 287
@@ -29584,11 +27719,11 @@
 
     .line 289
     :try_start_0
-    iget-object v8, p0, Lorg/telegram/messenger/MediaController;->E0:Lf10;
+    iget-object v8, p0, Lorg/telegram/messenger/MediaController;->H0:Le20;
 
     .line 290
     .line 291
-    iget-object v8, v8, Lf10;->o:Landroid/graphics/Bitmap;
+    iget-object v8, v8, Le20;->o:Landroid/graphics/Bitmap;
 
     .line 292
     .line 293
@@ -29636,7 +27771,7 @@
     move-exception v8
 
     .line 310
-    invoke-static {v8}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v8}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 311
     .line 312
@@ -29668,7 +27803,7 @@
     .line 321
     :goto_1
     :try_start_3
-    invoke-static {v7}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v7}, Lu94;->g(Ljava/lang/Throwable;)V
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
@@ -29694,7 +27829,7 @@
     move-exception v7
 
     .line 331
-    invoke-static {v7}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v7}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 332
     .line 333
@@ -29705,11 +27840,11 @@
 
     .line 335
     :goto_3
-    iget-object v8, p0, Lorg/telegram/messenger/MediaController;->E0:Lf10;
+    iget-object v8, p0, Lorg/telegram/messenger/MediaController;->H0:Le20;
 
     .line 336
     .line 337
-    iput-object v7, v8, Lf10;->q:Ljava/io/File;
+    iput-object v7, v8, Le20;->q:Ljava/io/File;
 
     .line 338
     .line 339
@@ -29730,7 +27865,7 @@
 
     .line 346
     .line 347
-    invoke-static {}, Lve2;->H()Lve2;
+    invoke-static {}, Lye2;->O()Lye2;
 
     .line 348
     .line 349
@@ -29738,19 +27873,19 @@
     move-result-object v8
 
     .line 351
-    iget-object v8, v8, Lve2;->b:Ljava/lang/Object;
+    iget-object v8, v8, Lye2;->b:Ljava/lang/Object;
 
     .line 352
     .line 353
-    check-cast v8, Lot6;
+    check-cast v8, Liv6;
 
     .line 354
     .line 355
-    iget-object v9, v8, Lot6;->b:Ljava/lang/Object;
+    iget-object v9, v8, Liv6;->b:Ljava/lang/Object;
 
     .line 356
     .line 357
-    check-cast v9, Lxe2;
+    check-cast v9, Laf2;
 
     .line 358
     .line 359
@@ -29758,7 +27893,7 @@
 
     .line 360
     .line 361
-    iget-object v9, v9, Lxe2;->i:Landroid/util/Pair;
+    iget-object v9, v9, Laf2;->i:Landroid/util/Pair;
 
     .line 362
     .line 363
@@ -29834,15 +27969,15 @@
 
     .line 394
     .line 395
-    iget-object v7, v8, Lot6;->b:Ljava/lang/Object;
+    iget-object v7, v8, Liv6;->b:Ljava/lang/Object;
 
     .line 396
     .line 397
-    check-cast v7, Lxe2;
+    check-cast v7, Laf2;
 
     .line 398
     .line 399
-    iget-object v7, v7, Lxe2;->i:Landroid/util/Pair;
+    iget-object v7, v7, Laf2;->i:Landroid/util/Pair;
 
     .line 400
     .line 401
@@ -29875,11 +28010,11 @@
     .line 413
     .line 414
     .line 415
-    sget-object v9, Lorg/telegram/messenger/Utilities;->c:Ll0d;
+    sget-object v9, Lorg/telegram/messenger/Utilities;->c:Lppf;
 
     .line 416
     .line 417
-    invoke-virtual {v9}, Ll0d;->nextLong()J
+    invoke-virtual {v9}, Lppf;->nextLong()J
 
     .line 418
     .line 419
@@ -29900,11 +28035,11 @@
     move-result-object v1
 
     .line 428
-    iget-object v9, v8, Lot6;->b:Ljava/lang/Object;
+    iget-object v9, v8, Liv6;->b:Ljava/lang/Object;
 
     .line 429
     .line 430
-    check-cast v9, Lxe2;
+    check-cast v9, Laf2;
 
     .line 431
     .line 432
@@ -29912,32 +28047,32 @@
 
     .line 433
     .line 434
-    new-instance v9, Lxe2;
+    new-instance v9, Laf2;
 
     .line 435
     .line 436
-    invoke-direct {v9}, Lxe2;-><init>()V
+    invoke-direct {v9}, Laf2;-><init>()V
 
     .line 437
     .line 438
     .line 439
-    iput-object v9, v8, Lot6;->b:Ljava/lang/Object;
+    iput-object v9, v8, Liv6;->b:Ljava/lang/Object;
 
     .line 440
     .line 441
     :cond_11
-    invoke-virtual {v9, v7, v1}, Lxe2;->k(Ljava/io/File;Ljava/lang/String;)V
+    invoke-virtual {v9, v7, v1}, Laf2;->k(Ljava/io/File;Ljava/lang/String;)V
 
     .line 442
     .line 443
     .line 444
     :cond_12
     :goto_6
-    new-instance v7, Lhuc;
+    new-instance v7, Lkjf;
 
     .line 445
     .line 446
-    invoke-static {}, Lxe2;->h()Ljava/lang/String;
+    invoke-static {}, Laf2;->h()Ljava/lang/String;
 
     .line 447
     .line 448
@@ -29945,7 +28080,7 @@
     move-result-object v8
 
     .line 450
-    invoke-static {v8, v1}, Lxe2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v8, v1}, Laf2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 451
     .line 452
@@ -29961,12 +28096,12 @@
     move-result-object v1
 
     .line 458
-    invoke-direct {v7, v1, v6, v6}, Lhuc;-><init>(Landroid/net/Uri;II)V
+    invoke-direct {v7, v1, v6, v6}, Lkjf;-><init>(Landroid/net/Uri;II)V
 
     .line 459
     .line 460
     .line 461
-    iget-object v1, v5, Ljp6;->a:Ljava/util/ArrayList;
+    iget-object v1, v5, Lfr6;->a:Ljava/util/ArrayList;
 
     .line 462
     .line 463
@@ -30005,7 +28140,7 @@
     move-exception v0
 
     .line 476
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 477
     .line 478
@@ -30030,11 +28165,11 @@
     .line 485
     .line 486
     .line 487
-    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 488
     .line 489
-    invoke-virtual {p0}, Lw07;->f1()I
+    invoke-virtual {p0}, Lh27;->j1()I
 
     .line 490
     .line 491
@@ -30055,41 +28190,41 @@
     move-result-object p0
 
     .line 500
-    new-instance v1, Lye2;
+    new-instance v1, Lbf2;
 
     .line 501
     .line 502
-    invoke-direct {v1, v2, v4, p0}, Lye2;-><init>(Ljava/lang/String;Landroid/net/Uri;Ljava/lang/String;)V
+    invoke-direct {v1, v2, v4, p0}, Lbf2;-><init>(Ljava/lang/String;Landroid/net/Uri;Ljava/lang/String;)V
 
     .line 503
     .line 504
     .line 505
-    iput-object v0, v1, Lye2;->e:Ljava/lang/Object;
+    iput-object v0, v1, Lbf2;->e:Ljava/lang/Object;
 
     .line 506
     .line 507
-    iput-object v3, v1, Lye2;->f:Ljava/lang/Object;
+    iput-object v3, v1, Lbf2;->f:Ljava/lang/Object;
 
     .line 508
     .line 509
-    iput-object v5, v1, Lye2;->h:Ljava/lang/Object;
+    iput-object v5, v1, Lbf2;->h:Ljava/lang/Object;
 
     .line 510
     .line 511
-    new-instance p0, Lze2;
+    new-instance p0, Lcf2;
 
     .line 512
     .line 513
-    invoke-direct {p0, v1}, Lze2;-><init>(Lye2;)V
+    invoke-direct {p0, v1}, Lcf2;-><init>(Lbf2;)V
 
     .line 514
     .line 515
     .line 516
-    new-instance v0, Laf2;
+    new-instance v0, Ldf2;
 
     .line 517
     .line 518
-    invoke-direct {v0, p0}, Laf2;-><init>(Lze2;)V
+    invoke-direct {v0, p0}, Ldf2;-><init>(Lcf2;)V
 
     .line 519
     .line 520
@@ -30098,7 +28233,7 @@
 
     .line 522
     :cond_15
-    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->F0:Lobc;
+    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
 
     .line 523
     .line 524
@@ -30131,11 +28266,11 @@
 
     .line 538
     :cond_16
-    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 539
     .line 540
-    invoke-virtual {p0}, Lw07;->f1()I
+    invoke-virtual {p0}, Lh27;->j1()I
 
     .line 541
     .line 542
@@ -30147,7 +28282,7 @@
 
     .line 545
     :goto_a
-    invoke-static {v1, v6, v7, v5}, Lws6;->p(Ljava/lang/StringBuilder;JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v6, v7, v5}, Lfk6;->q(Ljava/lang/StringBuilder;JLjava/lang/String;)Ljava/lang/String;
 
     .line 546
     .line 547
@@ -30155,7 +28290,7 @@
     move-result-object p0
 
     .line 549
-    invoke-virtual {v2, p0, v0, v3}, Lobc;->Q(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Laf2;
+    invoke-virtual {v2, p0, v0, v3}, Ls0f;->Q(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ldf2;
 
     .line 550
     .line 551
@@ -30167,7 +28302,7 @@
 
     .line 554
     :cond_17
-    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->j0:Lobc;
+    iget-object v2, p0, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
 
     .line 555
     .line 556
@@ -30196,11 +28331,11 @@
 
     .line 568
     :cond_18
-    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 569
     .line 570
-    invoke-virtual {p0}, Lw07;->f1()I
+    invoke-virtual {p0}, Lh27;->j1()I
 
     .line 571
     .line 572
@@ -30212,7 +28347,7 @@
 
     .line 575
     :goto_b
-    invoke-static {v1, v6, v7, v5}, Lws6;->p(Ljava/lang/StringBuilder;JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v6, v7, v5}, Lfk6;->q(Ljava/lang/StringBuilder;JLjava/lang/String;)Ljava/lang/String;
 
     .line 576
     .line 577
@@ -30220,7 +28355,7 @@
     move-result-object p0
 
     .line 579
-    invoke-virtual {v2, p0, v0, v3}, Lobc;->Q(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Laf2;
+    invoke-virtual {v2, p0, v0, v3}, Ls0f;->Q(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ldf2;
 
     .line 580
     .line 581
@@ -30235,352 +28370,707 @@
     return-object v1
 .end method
 
-.method public final x0()V
-    .locals 2
+.method public final v0(Lpr1;)V
+    .locals 6
 
     .line 1
-    new-instance v0, Lej6;
+    if-eqz p1, :cond_2
 
     .line 2
     .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    invoke-direct {v0, v1}, Lej6;-><init>(B)V
-
-    .line 5
-    .line 6
-    .line 7
-    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->S0:Ljava/util/ArrayList;
-
-    .line 8
-    .line 9
-    invoke-static {p0, v0}, Ljava/util/Collections;->sort(Ljava/util/List;Ljava/util/Comparator;)V
-
-    .line 10
-    .line 11
-    .line 12
-    return-void
-.end method
-
-.method public final y0(Z)V
-    .locals 7
-
-    .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_7
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->f:Landroid/hardware/Sensor;
 
     .line 4
     .line 5
-    iget v0, v0, Lw07;->K1:I
+    if-nez v0, :cond_0
 
     .line 6
     .line 7
-    invoke-static {v0}, Lzk7;->f(I)Lzk7;
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->n:Landroid/hardware/Sensor;
 
     .line 8
     .line 9
-    .line 10
-    move-result-object v0
+    if-eqz v0, :cond_2
 
+    .line 10
     .line 11
-    iget-boolean v1, p0, Lorg/telegram/messenger/MediaController;->M:Z
+    :cond_0
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->e:Landroid/hardware/Sensor;
 
     .line 12
     .line 13
-    invoke-static {v1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    if-eqz v0, :cond_2
 
     .line 14
     .line 15
+    const/4 v0, 0x0
+
     .line 16
-    move-result-object v1
+    invoke-static {v0}, Lgca;->k(Z)Z
 
     .line 17
-    const/4 v2, 0x1
-
     .line 18
-    new-array v3, v2, [Ljava/lang/Object;
-
     .line 19
+    move-result v1
+
     .line 20
-    const/4 v4, 0x0
+    if-nez v1, :cond_1
 
     .line 21
-    aput-object v1, v3, v4
-
     .line 22
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
     .line 23
-    sget v1, Lzk7;->u2:I
-
     .line 24
-    .line 25
-    invoke-virtual {v0, v1, v3}, Lzk7;->k(I[Ljava/lang/Object;)V
+    if-eqz v1, :cond_2
 
+    .line 25
     .line 26
+    iget-object v1, v1, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
+
     .line 27
     .line 28
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->F0:Lobc;
+    invoke-static {v1}, Lh27;->e5(Lorg/telegram/tgnet/TLRPC$Message;)Z
 
     .line 29
     .line 30
-    if-eqz v0, :cond_3
-
     .line 31
+    move-result v1
+
     .line 32
-    iget-boolean v1, p0, Lorg/telegram/messenger/MediaController;->M:Z
+    if-nez v1, :cond_1
 
     .line 33
     .line 34
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 35
+    .line 36
+    invoke-virtual {v1}, Lh27;->t4()Z
+
+    .line 37
+    .line 38
+    .line 39
+    move-result v1
+
+    .line 40
+    if-eqz v1, :cond_2
+
+    .line 41
+    .line 42
+    :cond_1
+    iput-object p1, p0, Lorg/telegram/messenger/MediaController;->s:Lpr1;
+
+    .line 43
+    .line 44
+    iget-boolean p1, p0, Lorg/telegram/messenger/MediaController;->T:Z
+
+    .line 45
+    .line 46
+    if-nez p1, :cond_2
+
+    .line 47
+    .line 48
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->V:[F
+
+    .line 49
+    .line 50
+    const/4 v1, 0x2
+
+    .line 51
+    const/4 v2, 0x0
+
+    .line 52
+    aput v2, p1, v1
+
+    .line 53
+    .line 54
+    const/4 v3, 0x1
+
+    .line 55
+    aput v2, p1, v3
+
+    .line 56
+    .line 57
+    aput v2, p1, v0
+
+    .line 58
+    .line 59
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->X:[F
+
+    .line 60
+    .line 61
+    aput v2, p1, v1
+
+    .line 62
+    .line 63
+    aput v2, p1, v3
+
+    .line 64
+    .line 65
+    aput v2, p1, v0
+
+    .line 66
+    .line 67
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->W:[F
+
+    .line 68
+    .line 69
+    aput v2, p1, v1
+
+    .line 70
+    .line 71
+    aput v2, p1, v3
+
+    .line 72
+    .line 73
+    aput v2, p1, v0
+
+    .line 74
+    .line 75
+    const-wide/16 v4, 0x0
+
+    .line 76
+    .line 77
+    iput-wide v4, p0, Lorg/telegram/messenger/MediaController;->L:J
+
+    .line 78
+    .line 79
+    iput v2, p0, Lorg/telegram/messenger/MediaController;->U:F
+
+    .line 80
+    .line 81
+    iput v0, p0, Lorg/telegram/messenger/MediaController;->y:I
+
+    .line 82
+    .line 83
+    iput-byte v0, p0, Lorg/telegram/messenger/MediaController;->H:B
+
+    .line 84
+    .line 85
+    iput v0, p0, Lorg/telegram/messenger/MediaController;->J:I
+
+    .line 86
+    .line 87
+    iput v0, p0, Lorg/telegram/messenger/MediaController;->I:I
+
+    .line 88
+    .line 89
+    sget-object p1, Lorg/telegram/messenger/Utilities;->e:Lwl3;
+
+    .line 90
+    .line 91
+    new-instance v0, Lkl6;
+
+    .line 92
+    .line 93
+    const/4 v1, 0x3
+
+    .line 94
+    invoke-direct {v0, p0, v1}, Lkl6;-><init>(Lorg/telegram/messenger/MediaController;B)V
+
+    .line 95
+    .line 96
+    .line 97
+    invoke-virtual {p1, v0}, Lwl3;->b(Ljava/lang/Runnable;)V
+
+    .line 98
+    .line 99
+    .line 100
+    iput-boolean v3, p0, Lorg/telegram/messenger/MediaController;->T:Z
+
+    .line 101
+    .line 102
+    :cond_2
+    return-void
+.end method
+
+.method public final w0(IJLh27;Lh27;Lorg/telegram/tgnet/tl/TL_stories$StoryItem;IZLr3a;JLr47;)V
+    .locals 14
+
+    .line 1
+    move-object/from16 v0, p5
+
+    .line 2
+    .line 3
+    move/from16 v5, p7
+
+    .line 4
+    .line 5
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 6
+    .line 7
+    const/4 v2, 0x1
+
+    .line 8
+    const/4 v3, 0x0
+
+    .line 9
+    if-eqz v1, :cond_0
+
+    .line 10
+    .line 11
+    invoke-virtual {p0, v1}, Lorg/telegram/messenger/MediaController;->H(Lh27;)Z
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v1
+
+    .line 15
+    if-eqz v1, :cond_0
+
+    .line 16
+    .line 17
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->G()Z
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v1
+
+    .line 21
     if-nez v1, :cond_0
+
+    .line 22
+    .line 23
+    move v7, v2
+
+    .line 24
+    :goto_0
+    move/from16 v1, p8
+
+    .line 25
+    .line 26
+    goto :goto_1
+
+    .line 27
+    :cond_0
+    move v7, v3
+
+    .line 28
+    goto :goto_0
+
+    .line 29
+    :goto_1
+    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->B0:Z
+
+    .line 30
+    .line 31
+    invoke-virtual {p0, v2}, Lorg/telegram/messenger/MediaController;->W(Z)V
+
+    .line 32
+    .line 33
+    .line 34
+    :try_start_0
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->O0:Landroid/view/ViewGroup;
 
     .line 35
     .line 36
     const/4 v4, 0x3
 
     .line 37
+    const/4 v6, 0x2
+
+    .line 38
+    invoke-virtual {v1, v4, v6}, Landroid/view/View;->performHapticFeedback(II)Z
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 39
+    .line 40
+    .line 41
+    :catch_0
+    iget-boolean v1, p0, Lorg/telegram/messenger/MediaController;->B1:Z
+
+    .line 42
+    .line 43
+    if-eqz v1, :cond_1
+
+    .line 44
+    .line 45
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->V()Z
+
+    .line 46
+    .line 47
+    .line 48
+    move-result v1
+
+    .line 49
+    if-nez v1, :cond_1
+
+    .line 50
+    .line 51
+    new-instance p0, Lsq2;
+
+    .line 52
+    .line 53
+    const/4 v0, 0x5
+
+    .line 54
+    invoke-direct {p0, p1, v5, v0}, Lsq2;-><init>(IIB)V
+
+    .line 55
+    .line 56
+    .line 57
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
+
+    .line 58
+    .line 59
+    .line 60
+    return-void
+
+    .line 61
+    :cond_1
+    const/4 v1, 0x0
+
+    .line 62
+    iput-object v1, p0, Lorg/telegram/messenger/MediaController;->L1:Lsf4;
+
+    .line 63
+    .line 64
+    iput-boolean v2, p0, Lorg/telegram/messenger/MediaController;->B1:Z
+
+    .line 65
+    .line 66
+    iput-boolean v3, p0, Lorg/telegram/messenger/MediaController;->C1:Z
+
+    .line 67
+    .line 68
+    iput-boolean v3, p0, Lorg/telegram/messenger/MediaController;->D1:Z
+
+    .line 69
+    .line 70
+    iput p1, p0, Lorg/telegram/messenger/MediaController;->j1:I
+
+    .line 71
+    .line 72
+    iput v5, p0, Lorg/telegram/messenger/MediaController;->i1:I
+
+    .line 73
+    .line 74
+    move-wide/from16 v8, p2
+
+    .line 75
+    .line 76
+    iput-wide v8, p0, Lorg/telegram/messenger/MediaController;->m1:J
+
+    .line 77
+    .line 78
+    move-wide/from16 v10, p10
+
+    .line 79
+    .line 80
+    iput-wide v10, p0, Lorg/telegram/messenger/MediaController;->o1:J
+
+    .line 81
+    .line 82
+    move-object/from16 v2, p12
+
+    .line 83
+    .line 84
+    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->p1:Lr47;
+
+    .line 85
+    .line 86
+    const-wide/16 v10, 0x0
+
+    .line 87
+    .line 88
+    if-nez v0, :cond_2
+
+    .line 89
+    .line 90
+    move-wide v12, v10
+
+    .line 91
+    goto :goto_2
+
+    .line 92
+    :cond_2
+    iget-object v2, v0, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
+
+    .line 93
+    .line 94
+    invoke-static {p1, v2, v3, v3}, Lh27;->j2(ILorg/telegram/tgnet/TLRPC$Message;ZZ)J
+
+    .line 95
+    .line 96
+    .line 97
+    move-result-wide v12
+
+    .line 98
+    :goto_2
+    iput-wide v12, p0, Lorg/telegram/messenger/MediaController;->n1:J
+
+    .line 99
+    .line 100
+    move-object/from16 v2, p4
+
+    .line 101
+    .line 102
+    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->q1:Lh27;
+
+    .line 103
+    .line 104
+    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->r1:Lh27;
+
+    .line 105
+    .line 106
+    move-object/from16 v0, p6
+
+    .line 107
+    .line 108
+    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->s1:Lorg/telegram/tgnet/tl/TL_stories$StoryItem;
+
+    .line 109
+    .line 110
+    move-object/from16 v0, p9
+
+    .line 111
+    .line 112
+    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->t1:Lr3a;
+
+    .line 113
+    .line 114
+    iput-object v1, p0, Lorg/telegram/messenger/MediaController;->k1:Ljava/io/File;
+
+    .line 115
+    .line 116
+    iput-wide v10, p0, Lorg/telegram/messenger/MediaController;->l1:J
+
+    .line 117
+    .line 118
+    iput-byte v3, p0, Lorg/telegram/messenger/MediaController;->v1:B
+
+    .line 119
+    .line 120
+    new-instance v0, Lll6;
+
+    .line 121
+    .line 122
+    const/4 v6, 0x0
+
+    .line 123
+    move-object v1, p0
+
+    .line 124
+    move v2, p1
+
+    .line 125
+    move-wide v3, v8
+
+    .line 126
+    invoke-direct/range {v0 .. v6}, Lll6;-><init>(Ljava/lang/Object;IJIB)V
+
+    .line 127
+    .line 128
+    .line 129
+    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->A1:Lll6;
+
+    .line 130
+    .line 131
+    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->A1:Lll6;
+
+    .line 132
+    .line 133
+    if-eqz v7, :cond_3
+
+    .line 134
+    .line 135
+    const-wide/16 v0, 0x1f4
+
+    .line 136
+    .line 137
+    goto :goto_3
+
+    .line 138
+    :cond_3
+    const-wide/16 v0, 0x32
+
+    .line 139
+    .line 140
+    :goto_3
+    invoke-static {p0, v0, v1}, Lgm;->i3(Ljava/lang/Runnable;J)V
+
+    .line 141
+    .line 142
+    .line 143
+    return-void
+.end method
+
+.method public final x0()V
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/util/ArrayList;->isEmpty()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    if-nez v0, :cond_1
+
+    .line 8
+    .line 9
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->f0:Ljava/util/ArrayList;
+
+    .line 10
+    .line 11
+    const/4 v1, 0x0
+
+    .line 12
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v0
+
+    .line 16
+    check-cast v0, Llm6;
+
+    .line 17
+    .line 18
+    iget-object v2, v0, Llm6;->b:Lrye;
+
+    .line 19
+    .line 20
+    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->b:Ljava/lang/Object;
+
+    .line 21
+    .line 22
+    monitor-enter p0
+
+    .line 23
+    if-eqz v2, :cond_0
+
+    .line 24
+    .line 25
+    :try_start_0
+    iput-boolean v1, v2, Lrye;->W:Z
+
+    .line 26
+    .line 27
     :cond_0
-    invoke-virtual {v0, v4}, Lobc;->w0(I)V
+    monitor-exit p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 28
+    new-instance p0, Ljava/lang/Thread;
+
+    .line 29
+    .line 30
+    new-instance v1, Lfu5;
+
+    .line 31
+    .line 32
+    const/16 v2, 0x19
+
+    .line 33
+    .line 34
+    invoke-direct {v1, v0, v2}, Lfu5;-><init>(Ljava/lang/Object;B)V
+
+    .line 35
+    .line 36
+    .line 37
+    invoke-direct {p0, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
 
     .line 38
     .line 39
     .line 40
-    if-nez p1, :cond_2
+    invoke-virtual {p0}, Ljava/lang/Thread;->start()V
 
     .line 41
     .line 42
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->F0:Lobc;
-
     .line 43
+    return-void
+
     .line 44
-    invoke-virtual {p1}, Lobc;->S()J
+    :goto_0
+    :try_start_1
+    monitor-exit p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     .line 45
+    throw v0
+
     .line 46
+    :catchall_0
+    move-exception v0
+
     .line 47
-    move-result-wide v0
-
-    .line 48
-    const-wide/16 v2, 0x3e8
-
-    .line 49
-    .line 50
-    cmp-long p1, v0, v2
-
-    .line 51
-    .line 52
-    if-gez p1, :cond_1
-
-    .line 53
-    .line 54
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->F0:Lobc;
-
-    .line 55
-    .line 56
-    const-wide/16 v0, 0x0
-
-    .line 57
-    .line 58
-    invoke-virtual {p1, v0, v1}, Lobc;->o0(J)V
-
-    .line 59
-    .line 60
-    .line 61
-    :cond_1
-    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->F0:Lobc;
-
-    .line 62
-    .line 63
-    invoke-virtual {p0}, Lobc;->g0()V
-
-    .line 64
-    .line 65
-    .line 66
-    return-void
-
-    .line 67
-    :cond_2
-    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 68
-    .line 69
-    invoke-virtual {p0, p1, v2}, Lorg/telegram/messenger/MediaController;->U(Lw07;Z)Z
-
-    .line 70
-    .line 71
-    .line 72
-    return-void
-
-    .line 73
-    :cond_3
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->j0:Lobc;
-
-    .line 74
-    .line 75
-    if-eqz v0, :cond_4
-
-    .line 76
-    .line 77
-    move v1, v2
-
-    .line 78
     goto :goto_0
 
-    .line 79
-    :cond_4
-    move v1, v4
-
-    .line 80
-    :goto_0
-    iget-object v3, p0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 81
-    .line 82
-    iget v5, v3, Lw07;->b0:F
-
-    .line 83
-    .line 84
-    iget v6, v3, Lw07;->j0:I
-
-    .line 85
-    .line 86
-    if-nez p1, :cond_5
-
-    .line 87
-    .line 88
-    if-eqz v0, :cond_5
-
-    .line 89
-    .line 90
-    invoke-virtual {v0}, Lobc;->c0()Z
-
-    .line 91
-    .line 92
-    .line 93
-    move-result v0
-
-    .line 94
-    if-eqz v0, :cond_5
-
-    .line 95
-    .line 96
-    int-to-float v0, v6
-
-    .line 97
-    mul-float/2addr v0, v5
-
-    .line 98
-    const/high16 v6, 0x3f800000    # 1.0f
-
-    .line 99
-    .line 100
-    cmpl-float v0, v0, v6
-
-    .line 101
-    .line 102
-    if-gtz v0, :cond_5
-
-    .line 103
-    .line 104
-    const/4 v0, 0x0
-
-    .line 105
-    iput v0, v3, Lw07;->b0:F
-
-    .line 106
-    .line 107
-    goto :goto_1
-
-    .line 108
-    :cond_5
-    iput v5, v3, Lw07;->b0:F
-
-    .line 109
-    .line 110
-    :goto_1
-    invoke-virtual {p0, v4, v2, v4, v4}, Lorg/telegram/messenger/MediaController;->m(ZZZZ)V
-
-    .line 111
-    .line 112
-    .line 113
-    invoke-virtual {p0, v3}, Lorg/telegram/messenger/MediaController;->V(Lw07;)Z
-
-    .line 114
-    .line 115
-    .line 116
-    if-eqz p1, :cond_7
-
-    .line 117
-    .line 118
-    if-eqz v1, :cond_6
-
-    .line 119
-    .line 120
-    new-instance p1, Loj6;
-
-    .line 121
-    .line 122
-    invoke-direct {p1, p0, v3, v4}, Loj6;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
-
-    .line 123
-    .line 124
-    .line 125
-    const-wide/16 v0, 0x64
-
-    .line 126
-    .line 127
-    invoke-static {p1, v0, v1}, Lnl;->f3(Ljava/lang/Runnable;J)V
-
-    .line 128
-    .line 129
-    .line 130
-    return-void
-
-    .line 131
-    :cond_6
-    invoke-virtual {p0, v3, v2}, Lorg/telegram/messenger/MediaController;->U(Lw07;Z)Z
-
-    .line 132
-    .line 133
-    .line 134
-    :cond_7
+    .line 48
+    :cond_1
     return-void
 .end method
 
-.method public final z0(Lw07;)V
-    .locals 8
+.method public final y(Z)F
+    .locals 0
 
     .line 1
-    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->A0:Ljava/lang/Object;
+    if-eqz p1, :cond_0
 
     .line 2
     .line 3
-    monitor-enter v1
+    iget p0, p0, Lorg/telegram/messenger/MediaController;->u0:F
+
+    .line 4
+    .line 5
+    return p0
+
+    .line 6
+    :cond_0
+    iget p0, p0, Lorg/telegram/messenger/MediaController;->t0:F
+
+    .line 7
+    .line 8
+    return p0
+.end method
+
+.method public final y0()V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->D0:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    monitor-enter v0
 
     .line 4
     :try_start_0
-    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->z0:Ljava/util/Timer;
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->C0:Ljava/util/Timer;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 5
     .line 6
-    if-eqz v0, :cond_0
+    if-eqz v1, :cond_0
 
     .line 7
     .line 8
     :try_start_1
-    invoke-virtual {v0}, Ljava/util/Timer;->cancel()V
+    invoke-virtual {v1}, Ljava/util/Timer;->cancel()V
 
     .line 9
     .line 10
     .line 11
-    const/4 v0, 0x0
+    const/4 v1, 0x0
 
     .line 12
-    iput-object v0, p0, Lorg/telegram/messenger/MediaController;->z0:Ljava/util/Timer;
+    iput-object v1, p0, Lorg/telegram/messenger/MediaController;->C0:Ljava/util/Timer;
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
@@ -30591,81 +29081,339 @@
 
     .line 15
     :catch_0
-    move-exception v0
+    move-exception p0
 
     .line 16
     :try_start_2
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 17
     .line 18
     .line 19
     :cond_0
     :goto_0
-    invoke-virtual {p1}, Lw07;->T0()Ljava/lang/String;
+    monitor-exit v0
 
     .line 20
-    .line 21
-    .line 22
-    new-instance v2, Ljava/util/Timer;
-
-    .line 23
-    .line 24
-    invoke-direct {v2}, Ljava/util/Timer;-><init>()V
-
-    .line 25
-    .line 26
-    .line 27
-    iput-object v2, p0, Lorg/telegram/messenger/MediaController;->z0:Ljava/util/Timer;
-
-    .line 28
-    .line 29
-    new-instance v3, Lsv2;
-
-    .line 30
-    .line 31
-    const/4 v0, 0x2
-
-    .line 32
-    invoke-direct {v3, p0, p1, v0}, Lsv2;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
-
-    .line 33
-    .line 34
-    .line 35
-    const-wide/16 v4, 0x0
-
-    .line 36
-    .line 37
-    const-wide/16 v6, 0x11
-
-    .line 38
-    .line 39
-    invoke-virtual/range {v2 .. v7}, Ljava/util/Timer;->schedule(Ljava/util/TimerTask;JJ)V
-
-    .line 40
-    .line 41
-    .line 42
-    monitor-exit v1
-
-    .line 43
     return-void
 
-    .line 44
+    .line 21
     :goto_1
-    monitor-exit v1
+    monitor-exit v0
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    .line 45
+    .line 22
     throw p0
 
-    .line 46
+    .line 23
     :catchall_0
-    move-exception v0
+    move-exception p0
+
+    .line 24
+    goto :goto_1
+.end method
+
+.method public final z(Lh27;)J
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
+
+    .line 4
+    .line 5
+    const-wide/16 v2, -0x1
+
+    .line 6
+    .line 7
+    if-nez v1, :cond_0
+
+    .line 8
+    .line 9
+    iget-object v1, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
+
+    .line 10
+    .line 11
+    if-eqz v1, :cond_2
+
+    .line 12
+    .line 13
+    :cond_0
+    if-eqz p1, :cond_2
+
+    .line 14
+    .line 15
+    if-eqz v0, :cond_2
+
+    .line 16
+    .line 17
+    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->K(Lh27;)Z
+
+    .line 18
+    .line 19
+    .line 20
+    move-result p1
+
+    .line 21
+    if-eqz p1, :cond_2
+
+    .line 22
+    .line 23
+    :try_start_0
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->m0:Ls0f;
+
+    .line 24
+    .line 25
+    if-eqz p1, :cond_1
+
+    .line 26
+    .line 27
+    invoke-virtual {p1}, Ls0f;->S()J
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-wide p0
+
+    .line 31
+    return-wide p0
+
+    .line 32
+    :cond_1
+    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
+
+    .line 33
+    .line 34
+    if-eqz p0, :cond_2
+
+    .line 35
+    .line 36
+    invoke-virtual {p0}, Ls0f;->S()J
+
+    .line 37
+    .line 38
+    .line 39
+    move-result-wide p0
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 40
+    return-wide p0
+
+    .line 41
+    :catch_0
+    :cond_2
+    return-wide v2
+.end method
+
+.method public final z0(Lpr1;ZZ)V
+    .locals 2
+
+    .line 1
+    iget-boolean v0, p0, Lorg/telegram/messenger/MediaController;->S:Z
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    if-eqz v0, :cond_0
+
+    .line 5
+    .line 6
+    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->S:Z
+
+    .line 7
+    .line 8
+    return-void
+
+    .line 9
+    :cond_0
+    const/4 v0, 0x2
+
+    .line 10
+    if-eqz p3, :cond_3
+
+    .line 11
+    .line 12
+    iget-object p3, p0, Lorg/telegram/messenger/MediaController;->h1:Lorg/telegram/tgnet/TLRPC$TL_document;
+
+    .line 13
+    .line 14
+    if-eqz p3, :cond_1
+
+    .line 15
+    .line 16
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->J()Z
+
+    .line 17
+    .line 18
+    .line 19
+    move-result p3
+
+    .line 20
+    if-nez p3, :cond_1
+
+    .line 21
+    .line 22
+    invoke-virtual {p0, v1}, Lorg/telegram/messenger/MediaController;->B0(Z)V
+
+    .line 23
+    .line 24
+    .line 25
+    goto :goto_1
+
+    .line 26
+    :cond_1
+    if-eqz p2, :cond_2
+
+    .line 27
+    .line 28
+    move p2, v0
+
+    .line 29
+    goto :goto_0
+
+    .line 30
+    :cond_2
+    move p2, v1
+
+    .line 31
+    :goto_0
+    invoke-virtual {p0, p2, v1, v1, v1}, Lorg/telegram/messenger/MediaController;->A0(IIZZ)V
+
+    .line 32
+    .line 33
+    .line 34
+    :cond_3
+    :goto_1
+    iget-boolean p2, p0, Lorg/telegram/messenger/MediaController;->T:Z
+
+    .line 35
+    .line 36
+    if-eqz p2, :cond_5
+
+    .line 37
+    .line 38
+    iget-boolean p2, p0, Lorg/telegram/messenger/MediaController;->S:Z
+
+    .line 39
+    .line 40
+    if-nez p2, :cond_5
+
+    .line 41
+    .line 42
+    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->f:Landroid/hardware/Sensor;
+
+    .line 43
+    .line 44
+    if-nez p2, :cond_4
+
+    .line 45
+    .line 46
+    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->n:Landroid/hardware/Sensor;
 
     .line 47
-    move-object p0, v0
-
     .line 48
-    goto :goto_1
+    if-eqz p2, :cond_5
+
+    .line 49
+    .line 50
+    :cond_4
+    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->e:Landroid/hardware/Sensor;
+
+    .line 51
+    .line 52
+    if-eqz p2, :cond_5
+
+    .line 53
+    .line 54
+    iget-object p2, p0, Lorg/telegram/messenger/MediaController;->s:Lpr1;
+
+    .line 55
+    .line 56
+    if-ne p2, p1, :cond_5
+
+    .line 57
+    .line 58
+    const/4 p1, 0x0
+
+    .line 59
+    iput-object p1, p0, Lorg/telegram/messenger/MediaController;->s:Lpr1;
+
+    .line 60
+    .line 61
+    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->T:Z
+
+    .line 62
+    .line 63
+    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->w:Z
+
+    .line 64
+    .line 65
+    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->M:Z
+
+    .line 66
+    .line 67
+    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->r:Z
+
+    .line 68
+    .line 69
+    iput-boolean v1, p0, Lorg/telegram/messenger/MediaController;->P:Z
+
+    .line 70
+    .line 71
+    sget-object p1, Lorg/telegram/messenger/Utilities;->e:Lwl3;
+
+    .line 72
+    .line 73
+    new-instance p2, Lkl6;
+
+    .line 74
+    .line 75
+    invoke-direct {p2, p0, v0}, Lkl6;-><init>(Lorg/telegram/messenger/MediaController;B)V
+
+    .line 76
+    .line 77
+    .line 78
+    invoke-virtual {p1, p2}, Lwl3;->b(Ljava/lang/Runnable;)V
+
+    .line 79
+    .line 80
+    .line 81
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->d:Landroid/os/PowerManager$WakeLock;
+
+    .line 82
+    .line 83
+    if-eqz p1, :cond_5
+
+    .line 84
+    .line 85
+    invoke-virtual {p1}, Landroid/os/PowerManager$WakeLock;->isHeld()Z
+
+    .line 86
+    .line 87
+    .line 88
+    move-result p1
+
+    .line 89
+    if-eqz p1, :cond_5
+
+    .line 90
+    .line 91
+    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->d:Landroid/os/PowerManager$WakeLock;
+
+    .line 92
+    .line 93
+    invoke-virtual {p0}, Landroid/os/PowerManager$WakeLock;->release()V
+
+    .line 94
+    .line 95
+    .line 96
+    :cond_5
+    return-void
 .end method

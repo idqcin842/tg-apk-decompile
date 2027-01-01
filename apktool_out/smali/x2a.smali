@@ -1,147 +1,91 @@
 .class public final synthetic Lx2a;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lhq4;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Lvp4;
 
 
-# instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Lh5a;
-
-.field public final synthetic c:Lorg/telegram/tgnet/tl/TL_update$TL_updateNewMessage;
+# static fields
+.field public static final a:Lx2a;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lh5a;Lorg/telegram/tgnet/tl/TL_update$TL_updateNewMessage;B)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    iput-byte p3, p0, Lx2a;->a:B
+    new-instance v0, Lx2a;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lx2a;->b:Lh5a;
+    const-string v4, "createSegment(JLkotlinx/coroutines/sync/SemaphoreSegment;)Lkotlinx/coroutines/sync/SemaphoreSegment;"
 
     .line 4
     .line 5
-    iput-object p2, p0, Lx2a;->c:Lorg/telegram/tgnet/tl/TL_update$TL_updateNewMessage;
+    const/4 v5, 0x1
 
     .line 6
+    const/4 v1, 0x2
+
     .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-class v2, La3a;
 
     .line 8
     .line 9
+    const-string v3, "createSegment"
+
     .line 10
+    .line 11
+    invoke-direct/range {v0 .. v5}, Lhq4;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    .line 12
+    .line 13
+    .line 14
+    sput-object v0, Lx2a;->a:Lx2a;
+
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 3
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
 
     .line 1
-    iget-byte v0, p0, Lx2a;->a:B
+    check-cast p1, Ljava/lang/Number;
 
     .line 2
     .line 3
-    const/4 v1, -0x1
+    invoke-virtual {p1}, Ljava/lang/Number;->longValue()J
 
     .line 4
-    iget-object v2, p0, Lx2a;->c:Lorg/telegram/tgnet/tl/TL_update$TL_updateNewMessage;
-
     .line 5
     .line 6
-    iget-object p0, p0, Lx2a;->b:Lh5a;
+    move-result-wide p0
 
     .line 7
-    .line 8
-    packed-switch v0, :pswitch_data_0
+    check-cast p2, Lb3a;
 
+    .line 8
     .line 9
+    sget v0, La3a;->a:I
+
     .line 10
     .line 11
-    invoke-virtual {p0}, Ldd0;->getMessagesController()Ld97;
+    new-instance v0, Lb3a;
 
     .line 12
     .line 13
+    const/4 v1, 0x0
+
     .line 14
-    move-result-object p0
+    invoke-direct {v0, p0, p1, p2, v1}, Lb3a;-><init>(JLb3a;I)V
 
     .line 15
-    iget v0, v2, Lorg/telegram/tgnet/tl/TL_update$TL_updateNewMessage;->pts:I
-
     .line 16
     .line 17
-    iget v2, v2, Lorg/telegram/tgnet/tl/TL_update$TL_updateNewMessage;->pts_count:I
-
-    .line 18
-    .line 19
-    invoke-virtual {p0, v0, v1, v2}, Ld97;->X3(III)V
-
-    .line 20
-    .line 21
-    .line 22
-    return-void
-
-    .line 23
-    :pswitch_0
-    invoke-virtual {p0}, Ldd0;->getMessagesController()Ld97;
-
-    .line 24
-    .line 25
-    .line 26
-    move-result-object p0
-
-    .line 27
-    iget v0, v2, Lorg/telegram/tgnet/tl/TL_update$TL_updateNewMessage;->pts:I
-
-    .line 28
-    .line 29
-    iget v2, v2, Lorg/telegram/tgnet/tl/TL_update$TL_updateNewMessage;->pts_count:I
-
-    .line 30
-    .line 31
-    invoke-virtual {p0, v0, v1, v2}, Ld97;->X3(III)V
-
-    .line 32
-    .line 33
-    .line 34
-    return-void
-
-    .line 35
-    :pswitch_1
-    invoke-virtual {p0}, Ldd0;->getMessagesController()Ld97;
-
-    .line 36
-    .line 37
-    .line 38
-    move-result-object p0
-
-    .line 39
-    iget v0, v2, Lorg/telegram/tgnet/tl/TL_update$TL_updateNewMessage;->pts:I
-
-    .line 40
-    .line 41
-    iget v2, v2, Lorg/telegram/tgnet/tl/TL_update$TL_updateNewMessage;->pts_count:I
-
-    .line 42
-    .line 43
-    invoke-virtual {p0, v0, v1, v2}, Ld97;->X3(III)V
-
-    .line 44
-    .line 45
-    .line 46
-    return-void
-
-    .line 47
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    return-object v0
 .end method

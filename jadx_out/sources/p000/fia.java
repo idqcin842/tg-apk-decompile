@@ -1,414 +1,344 @@
 package p000;
 
-import java.util.Arrays;
-import java.util.Map;
+import android.content.Context;
+import android.graphics.PorterDuff;
+import android.graphics.PorterDuffColorFilter;
+import android.graphics.drawable.Drawable;
+import android.graphics.drawable.InsetDrawable;
+import android.text.TextUtils;
+import android.view.MotionEvent;
+import android.view.View;
+import android.widget.FrameLayout;
+import org.telegram.messenger.web.R;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public class fia {
-
-    /* renamed from: a */
-    public int[] f18738a;
-
-    /* renamed from: b */
-    public Object[] f18739b;
-
-    /* renamed from: c */
-    public int f18740c;
-
-    public fia(int i) {
-        this.f18738a = i == 0 ? mk7.f42621a : new int[i];
-        this.f18739b = i == 0 ? mk7.f42623c : new Object[i << 1];
-    }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class fia extends FrameLayout {
 
     /* renamed from: a */
-    public final int m7596a(Object obj) {
-        int i = this.f18740c << 1;
-        Object[] objArr = this.f18739b;
-        if (obj == null) {
-            for (int i2 = 1; i2 < i; i2 += 2) {
-                if (objArr[i2] == null) {
-                    return i2 >> 1;
-                }
-            }
-            return -1;
-        }
-        for (int i3 = 1; i3 < i; i3 += 2) {
-            if (obj.equals(objArr[i3])) {
-                return i3 >> 1;
-            }
-        }
-        return -1;
-    }
+    public final dja[] f18414a;
 
     /* renamed from: b */
-    public final int m7597b(int i, Object obj) {
-        int i2 = this.f18740c;
-        if (i2 == 0) {
-            return -1;
-        }
-        int m15714a = mk7.m15714a(i2, i, this.f18738a);
-        if (m15714a < 0 || co5.m4355a(obj, this.f18739b[m15714a << 1])) {
-            return m15714a;
-        }
-        int i3 = m15714a + 1;
-        while (i3 < i2 && this.f18738a[i3] == i) {
-            if (co5.m4355a(obj, this.f18739b[i3 << 1])) {
-                return i3;
-            }
-            i3++;
-        }
-        for (int i4 = m15714a - 1; i4 >= 0 && this.f18738a[i4] == i; i4--) {
-            if (co5.m4355a(obj, this.f18739b[i4 << 1])) {
-                return i4;
-            }
-        }
-        return ~i3;
-    }
+    public dja f18415b;
 
     /* renamed from: c */
-    public final int m7598c(Object obj) {
-        return obj == null ? m7599d() : m7597b(obj.hashCode(), obj);
-    }
+    public dja f18416c;
 
-    public final void clear() {
-        int i = this.f18740c;
-        if (i > 0) {
-            this.f18738a = mk7.f42621a;
-            this.f18739b = mk7.f42623c;
-            i = 0;
-            this.f18740c = 0;
-        }
-        if (i <= 0) {
-            return;
-        }
-        C1018lg.m14849d();
-    }
+    /* renamed from: d */
+    public CharSequence f18417d;
 
-    public final boolean containsKey(Object obj) {
-        return m7598c(obj) >= 0;
-    }
+    /* renamed from: e */
+    public int f18418e;
 
-    public final boolean containsValue(Object obj) {
-        return m7596a(obj) >= 0;
+    /* renamed from: f */
+    public int f18419f;
+
+    /* renamed from: h */
+    public Runnable f18420h;
+
+    /* renamed from: n */
+    public byte f18421n;
+
+    /* renamed from: r */
+    public final int[] f18422r;
+
+    /* renamed from: s */
+    public boolean f18423s;
+
+    /* renamed from: w */
+    public final /* synthetic */ gia f18424w;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public fia(gia giaVar, Context context) {
+        super(context);
+        this.f18424w = giaVar;
+        this.f18414a = new dja[2];
+        this.f18422r = new int[2];
+        setClipChildren(false);
     }
 
     /* renamed from: d */
-    public final int m7599d() {
-        int i = this.f18740c;
-        if (i == 0) {
-            return -1;
+    public static void m7095d(dja djaVar, int i, int i2) {
+        int makeMeasureSpec = View.MeasureSpec.makeMeasureSpec(i2, TLObject.FLAG_31);
+        djaVar.forceLayout();
+        djaVar.measure(View.MeasureSpec.makeMeasureSpec(i, TLObject.FLAG_31), makeMeasureSpec);
+        int min = Math.min(i, djaVar.getPaddingRight() + djaVar.getSideDrawablesSize() + djaVar.getTextWidth() + djaVar.getPaddingLeft());
+        if (min != djaVar.getMeasuredWidth()) {
+            djaVar.measure(View.MeasureSpec.makeMeasureSpec(min, TLObject.FLAG_30), makeMeasureSpec);
         }
-        int m15714a = mk7.m15714a(i, 0, this.f18738a);
-        if (m15714a < 0 || this.f18739b[m15714a << 1] == null) {
-            return m15714a;
-        }
-        int i2 = m15714a + 1;
-        while (i2 < i && this.f18738a[i2] == 0) {
-            if (this.f18739b[i2 << 1] == null) {
-                return i2;
+    }
+
+    /* renamed from: a */
+    public final void m7096a(int i) {
+        dja djaVar = this.f18414a[i];
+        if (djaVar != null) {
+            this.f18422r[i] = this.f18421n;
+            djaVar.m4984i(null);
+            djaVar.setLeftDrawable((Drawable) null);
+            djaVar.setDrawablePadding(AbstractC0361gm.m8796M(4.0f));
+            byte b = this.f18421n;
+            gia giaVar = this.f18424w;
+            if (b == 1) {
+                Drawable mutate = getContext().getDrawable(R.drawable.ic_arrow_drop_down).mutate();
+                mutate.setColorFilter(new PorterDuffColorFilter(giaVar.f22645s0, PorterDuff.Mode.SRC_IN));
+                djaVar.m4984i(new InsetDrawable(mutate, -AbstractC0361gm.m8796M(7.0f), 0, -AbstractC0361gm.m8796M(7.0f), 0));
+                djaVar.setRightDrawableTopPadding(-AbstractC0361gm.m8796M(1.0f));
+                djaVar.setDrawablePadding(AbstractC0361gm.m8796M(6.0f));
+                return;
             }
-            i2++;
-        }
-        for (int i3 = m15714a - 1; i3 >= 0 && this.f18738a[i3] == 0; i3--) {
-            if (this.f18739b[i3 << 1] == null) {
-                return i3;
+            if (b == 2 || b == 3) {
+                Drawable mutate2 = getContext().getDrawable(this.f18421n == 2 ? R.drawable.attach_arrow_right : R.drawable.attach_arrow_left).mutate();
+                mutate2.setColorFilter(new PorterDuffColorFilter(giaVar.f22645s0, PorterDuff.Mode.SRC_IN));
+                if (this.f18421n == 2) {
+                    djaVar.m4984i(mutate2);
+                    djaVar.setRightDrawableTopPadding(AbstractC0361gm.m8796M(1.0f));
+                } else {
+                    djaVar.setLeftDrawable(mutate2);
+                    djaVar.setLeftDrawableTopPadding(AbstractC0361gm.m8796M(1.0f));
+                }
             }
         }
-        return ~i2;
+    }
+
+    /* renamed from: b */
+    public final dja m7097b() {
+        dja djaVar = new dja(getContext());
+        djaVar.setGravity(17);
+        djaVar.setTextSize(14);
+        djaVar.setTextColor(this.f18424w.f22646t0);
+        addView(djaVar, zch.m33989e(-2, -2, 51));
+        return djaVar;
+    }
+
+    /* renamed from: c */
+    public final void m7098c(int i) {
+        dja[] djaVarArr = this.f18414a;
+        if (djaVarArr[i] != null) {
+            return;
+        }
+        dja djaVar = new dja(getContext());
+        djaVar.setGravity(17);
+        djaVar.setTypeface(AbstractC0361gm.m8940o());
+        djaVar.setTextSize(17);
+        gia giaVar = this.f18424w;
+        djaVar.setTextColor(giaVar.f22645s0);
+        djaVar.setEmojiColor(giaVar.f22645s0);
+        djaVar.setDrawablePadding(AbstractC0361gm.m8796M(4.0f));
+        djaVar.setPadding(0, AbstractC0361gm.m8796M(8.0f), 0, AbstractC0361gm.m8796M(8.0f));
+        djaVar.setRightDrawableTopPadding(-AbstractC0361gm.m8796M(1.0f));
+        djaVarArr[i] = djaVar;
+        if (this.f18421n != 0) {
+            m7096a(i);
+        }
+        addView(djaVar, 0, zch.m33989e(-2, -2, 51));
     }
 
     /* renamed from: e */
-    public final Object m7600e(int i) {
-        if (i >= 0 && i < this.f18740c) {
-            return this.f18739b[i << 1];
+    public final void m7099e(CharSequence charSequence) {
+        this.f18417d = charSequence;
+        dja djaVar = this.f18416c;
+        if (djaVar != null) {
+            djaVar.animate().cancel();
+            this.f18416c.setVisibility(8);
         }
-        sw8.m24982f(ug9.m26550j(i, "Expected index to be within 0..size()-1, but was "));
-        return null;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+        dja djaVar2 = this.f18415b;
+        if (djaVar2 == null) {
+            if (TextUtils.isEmpty(charSequence)) {
+                return;
+            }
+            djaVar2 = m7097b();
+            this.f18415b = djaVar2;
         }
-        try {
-            if (obj instanceof fia) {
-                int i = this.f18740c;
-                if (i != ((fia) obj).f18740c) {
-                    return false;
-                }
-                fia fiaVar = (fia) obj;
-                for (int i2 = 0; i2 < i; i2++) {
-                    Object m7600e = m7600e(i2);
-                    Object m7603h = m7603h(i2);
-                    Object obj2 = fiaVar.get(m7600e);
-                    if (m7603h == null) {
-                        if (obj2 != null || !fiaVar.containsKey(m7600e)) {
-                            return false;
-                        }
-                    } else if (!m7603h.equals(obj2)) {
-                        return false;
-                    }
-                }
-                return true;
-            }
-            if (!(obj instanceof Map) || this.f18740c != ((Map) obj).size()) {
-                return false;
-            }
-            int i3 = this.f18740c;
-            for (int i4 = 0; i4 < i3; i4++) {
-                Object m7600e2 = m7600e(i4);
-                Object m7603h2 = m7603h(i4);
-                Object obj3 = ((Map) obj).get(m7600e2);
-                if (m7603h2 == null) {
-                    if (obj3 != null || !((Map) obj).containsKey(m7600e2)) {
-                        return false;
-                    }
-                } else if (!m7603h2.equals(obj3)) {
-                    return false;
-                }
-            }
-            return true;
-        } catch (ClassCastException | NullPointerException unused) {
-        }
-        return false;
+        djaVar2.animate().cancel();
+        this.f18415b.setAlpha(1.0f);
+        this.f18415b.setTranslationY(0.0f);
+        this.f18415b.mo4986k(charSequence);
+        this.f18415b.setVisibility(TextUtils.isEmpty(charSequence) ? 8 : 0);
+        requestLayout();
     }
 
     /* renamed from: f */
-    public final Object m7601f(int i) {
-        int i2;
-        if (i < 0 || i >= (i2 = this.f18740c)) {
-            sw8.m24982f(ug9.m26550j(i, "Expected index to be within 0..size()-1, but was "));
-            return null;
+    public final void m7100f(CharSequence charSequence, boolean z, long j, b03 b03Var) {
+        m7098c(0);
+        byte b = 1;
+        m7098c(1);
+        dja[] djaVarArr = this.f18414a;
+        dja djaVar = djaVarArr[0];
+        dja djaVar2 = djaVarArr[1];
+        djaVarArr[0] = djaVar2;
+        djaVarArr[1] = djaVar;
+        int[] iArr = this.f18422r;
+        int i = iArr[0];
+        iArr[0] = iArr[1];
+        iArr[1] = i;
+        djaVar2.animate().cancel();
+        djaVar2.mo4986k(charSequence);
+        djaVar2.setVisibility(0);
+        djaVar2.setAlpha(0.0f);
+        int m8796M = AbstractC0361gm.m8796M(16.0f);
+        if (!z) {
+            m8796M = -m8796M;
         }
-        Object[] objArr = this.f18739b;
-        int i3 = i << 1;
-        Object obj = objArr[i3 + 1];
-        if (i2 <= 1) {
-            clear();
-            return obj;
-        }
-        int i4 = i2 - 1;
-        int[] iArr = this.f18738a;
-        if (iArr.length <= 8 || i2 >= iArr.length / 3) {
-            if (i < i4) {
-                int i5 = i + 1;
-                AbstractC0331ft.m7959b(i, i5, i2, iArr, iArr);
-                Object[] objArr2 = this.f18739b;
-                AbstractC0331ft.m7960c(i3, i5 << 1, i2 << 1, objArr2, objArr2);
-            }
-            Object[] objArr3 = this.f18739b;
-            int i6 = i4 << 1;
-            objArr3[i6] = null;
-            objArr3[i6 + 1] = null;
-        } else {
-            int i7 = i2 > 8 ? i2 + (i2 >> 1) : 8;
-            this.f18738a = Arrays.copyOf(iArr, i7);
-            this.f18739b = Arrays.copyOf(this.f18739b, i7 << 1);
-            if (i2 != this.f18740c) {
-                C1018lg.m14849d();
-                return null;
-            }
-            if (i > 0) {
-                AbstractC0331ft.m7959b(0, 0, i, iArr, this.f18738a);
-                AbstractC0331ft.m7960c(0, 0, i3, objArr, this.f18739b);
-            }
-            if (i < i4) {
-                int i8 = i + 1;
-                AbstractC0331ft.m7959b(i, i8, i2, iArr, this.f18738a);
-                AbstractC0331ft.m7960c(i3, i8 << 1, i2 << 1, objArr, this.f18739b);
-            }
-        }
-        if (i2 == this.f18740c) {
-            this.f18740c = i4;
-            return obj;
-        }
-        C1018lg.m14849d();
-        return null;
+        djaVar2.setTranslationY(m8796M);
+        djaVar2.animate().alpha(1.0f).translationY(0.0f).setDuration(j).setInterpolator(b03Var).start();
+        djaVar.animate().cancel();
+        djaVar.animate().alpha(0.0f).translationY(z ? -AbstractC0361gm.m8796M(16.0f) : AbstractC0361gm.m8796M(16.0f)).setDuration(j).setInterpolator(b03Var).withEndAction(new eia(djaVar, b)).start();
+        requestLayout();
     }
 
     /* renamed from: g */
-    public final Object m7602g(int i, Object obj) {
-        if (i < 0 || i >= this.f18740c) {
-            sw8.m24982f(ug9.m26550j(i, "Expected index to be within 0..size()-1, but was "));
-            return null;
-        }
-        int i2 = (i << 1) + 1;
-        Object[] objArr = this.f18739b;
-        Object obj2 = objArr[i2];
-        objArr[i2] = obj;
-        return obj2;
-    }
-
-    public final Object get(Object obj) {
-        int m7598c = m7598c(obj);
-        if (m7598c >= 0) {
-            return this.f18739b[(m7598c << 1) + 1];
-        }
-        return null;
-    }
-
-    public final Object getOrDefault(Object obj, Object obj2) {
-        int m7598c = m7598c(obj);
-        return m7598c >= 0 ? this.f18739b[(m7598c << 1) + 1] : obj2;
-    }
-
-    /* renamed from: h */
-    public final Object m7603h(int i) {
-        if (i >= 0 && i < this.f18740c) {
-            return this.f18739b[(i << 1) + 1];
-        }
-        sw8.m24982f(ug9.m26550j(i, "Expected index to be within 0..size()-1, but was "));
-        return null;
-    }
-
-    public final int hashCode() {
-        int[] iArr = this.f18738a;
-        Object[] objArr = this.f18739b;
-        int i = this.f18740c;
-        int i2 = 1;
-        int i3 = 0;
-        int i4 = 0;
-        while (i3 < i) {
-            Object obj = objArr[i2];
-            i4 += iArr[i3] ^ (obj != null ? obj.hashCode() : 0);
-            i3++;
-            i2 += 2;
-        }
-        return i4;
-    }
-
-    public final boolean isEmpty() {
-        return this.f18740c <= 0;
-    }
-
-    public final Object put(Object obj, Object obj2) {
-        int m7599d;
-        int i;
-        int i2 = this.f18740c;
-        if (obj != null) {
-            i = obj.hashCode();
-            m7599d = m7597b(i, obj);
-        } else {
-            m7599d = m7599d();
-            i = 0;
-        }
-        if (m7599d >= 0) {
-            int i3 = (m7599d << 1) + 1;
-            Object[] objArr = this.f18739b;
-            Object obj3 = objArr[i3];
-            objArr[i3] = obj2;
-            return obj3;
-        }
-        int i4 = ~m7599d;
-        int[] iArr = this.f18738a;
-        if (i2 >= iArr.length) {
-            int i5 = 8;
-            if (i2 >= 8) {
-                i5 = (i2 >> 1) + i2;
-            } else if (i2 < 4) {
-                i5 = 4;
+    public final void m7101g() {
+        gia giaVar;
+        int i = 0;
+        while (true) {
+            dja[] djaVarArr = this.f18414a;
+            int length = djaVarArr.length;
+            giaVar = this.f18424w;
+            if (i >= length) {
+                break;
             }
-            this.f18738a = Arrays.copyOf(iArr, i5);
-            this.f18739b = Arrays.copyOf(this.f18739b, i5 << 1);
-            if (i2 != this.f18740c) {
-                C1018lg.m14849d();
-                return null;
+            dja djaVar = djaVarArr[i];
+            if (djaVar != null) {
+                djaVar.setTextColor(giaVar.f22645s0);
+                djaVar.setEmojiColor(giaVar.f22645s0);
+                int i2 = this.f18422r[i];
+                if (i2 != 0) {
+                    Drawable leftDrawable = i2 == 3 ? djaVar.getLeftDrawable() : djaVar.getRightDrawable();
+                    if (leftDrawable != null) {
+                        leftDrawable.setColorFilter(new PorterDuffColorFilter(giaVar.f22645s0, PorterDuff.Mode.SRC_IN));
+                    }
+                }
+            }
+            i++;
+        }
+        dja djaVar2 = this.f18415b;
+        if (djaVar2 != null) {
+            djaVar2.setTextColor(giaVar.f22646t0);
+        }
+        dja djaVar3 = this.f18416c;
+        if (djaVar3 != null) {
+            djaVar3.setTextColor(giaVar.f22646t0);
+        }
+    }
+
+    @Override // android.widget.FrameLayout, android.view.ViewGroup, android.view.View
+    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
+        int i5 = i3 - i;
+        int i6 = i4 - i2;
+        dja djaVar = this.f18415b;
+        boolean z2 = (djaVar == null || djaVar.getVisibility() == 8) ? false : true;
+        dja[] djaVarArr = this.f18414a;
+        for (dja djaVar2 : djaVarArr) {
+            if (djaVar2 != null && djaVar2.getVisibility() != 8) {
+                int m8796M = z2 ? AbstractC0361gm.m8796M(5.0f) + (((i6 / 2) - djaVar2.getTextHeight()) / 2) : (i6 - djaVar2.getTextHeight()) / 2;
+                int measuredWidth = djaVar2.getMeasuredWidth();
+                int max = Math.max(this.f18418e, Math.min((i5 - measuredWidth) / 2, (i5 - this.f18419f) - measuredWidth));
+                int paddingTop = m8796M - djaVar2.getPaddingTop();
+                djaVar2.layout(max, paddingTop, djaVar2.getMeasuredWidth() + max, djaVar2.getMeasuredHeight() + paddingTop);
             }
         }
-        if (i4 < i2) {
-            int[] iArr2 = this.f18738a;
-            int i6 = i4 + 1;
-            AbstractC0331ft.m7959b(i6, i4, i2, iArr2, iArr2);
-            Object[] objArr2 = this.f18739b;
-            AbstractC0331ft.m7960c(i6 << 1, i4 << 1, this.f18740c << 1, objArr2, objArr2);
-        }
-        int i7 = this.f18740c;
-        if (i2 == i7) {
-            int[] iArr3 = this.f18738a;
-            if (i4 < iArr3.length) {
-                iArr3[i4] = i;
-                Object[] objArr3 = this.f18739b;
-                int i8 = i4 << 1;
-                objArr3[i8] = obj;
-                objArr3[i8 + 1] = obj2;
-                this.f18740c = i7 + 1;
-                return null;
+        if (z2) {
+            dja[] djaVarArr2 = {this.f18415b, this.f18416c};
+            for (int i7 = 0; i7 < 2; i7++) {
+                dja djaVar3 = djaVarArr2[i7];
+                if (djaVar3 != null && djaVar3.getVisibility() != 8) {
+                    int i8 = i6 / 2;
+                    int textHeight = (((i8 - djaVar3.getTextHeight()) / 2) + i8) - AbstractC0361gm.m8796M(2.0f);
+                    int measuredWidth2 = djaVar3.getMeasuredWidth();
+                    int max2 = Math.max(this.f18418e, Math.min((i5 - measuredWidth2) / 2, (i5 - this.f18419f) - measuredWidth2));
+                    djaVar3.layout(max2, textHeight, djaVar3.getMeasuredWidth() + max2, djaVar3.getTextHeight() + textHeight);
+                }
             }
         }
-        C1018lg.m14849d();
-        return null;
+        int childCount = getChildCount();
+        for (int i9 = 0; i9 < childCount; i9++) {
+            View childAt = getChildAt(i9);
+            if (childAt != djaVarArr[0] && childAt != djaVarArr[1] && childAt != this.f18415b && childAt != this.f18416c && childAt.getVisibility() != 8) {
+                FrameLayout.LayoutParams layoutParams = (FrameLayout.LayoutParams) childAt.getLayoutParams();
+                int i10 = layoutParams.leftMargin;
+                int measuredHeight = (((i6 - childAt.getMeasuredHeight()) / 2) + layoutParams.topMargin) - layoutParams.bottomMargin;
+                childAt.layout(i10, measuredHeight, childAt.getMeasuredWidth() + i10, childAt.getMeasuredHeight() + measuredHeight);
+            }
+        }
     }
 
-    public final Object putIfAbsent(Object obj, Object obj2) {
-        Object obj3 = get(obj);
-        return obj3 == null ? put(obj, obj2) : obj3;
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        int size = View.MeasureSpec.getSize(i);
+        int size2 = View.MeasureSpec.getSize(i2);
+        int max = Math.max(0, (size - this.f18418e) - this.f18419f);
+        dja[] djaVarArr = this.f18414a;
+        for (dja djaVar : djaVarArr) {
+            if (djaVar != null && djaVar.getVisibility() != 8) {
+                m7095d(djaVar, max, djaVar.getPaddingBottom() + djaVar.getPaddingTop() + AbstractC0361gm.m8796M(24.0f));
+            }
+        }
+        dja djaVar2 = this.f18415b;
+        if (djaVar2 != null && djaVar2.getVisibility() != 8) {
+            m7095d(this.f18415b, max, AbstractC0361gm.m8796M(20.0f));
+        }
+        dja djaVar3 = this.f18416c;
+        if (djaVar3 != null && djaVar3.getVisibility() != 8) {
+            m7095d(this.f18416c, max, AbstractC0361gm.m8796M(20.0f));
+        }
+        int childCount = getChildCount();
+        for (int i3 = 0; i3 < childCount; i3++) {
+            View childAt = getChildAt(i3);
+            if (childAt != djaVarArr[0] && childAt != djaVarArr[1] && childAt != this.f18415b && childAt != this.f18416c && childAt.getVisibility() != 8) {
+                measureChildWithMargins(childAt, i, 0, i2, 0);
+            }
+        }
+        setMeasuredDimension(size, size2);
     }
 
-    public final boolean remove(Object obj, Object obj2) {
-        int m7598c = m7598c(obj);
-        if (m7598c < 0 || !co5.m4355a(obj2, m7603h(m7598c))) {
+    /* JADX WARN: Removed duplicated region for block: B:17:0x0048  */
+    /* JADX WARN: Removed duplicated region for block: B:31:0x0064  */
+    @Override // android.view.View
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final boolean onTouchEvent(MotionEvent motionEvent) {
+        float titlePillLeft;
+        boolean z;
+        int actionMasked;
+        float titlePillRight;
+        dja djaVar = this.f18414a[0];
+        if (this.f18420h == null || djaVar == null || djaVar.getVisibility() != 0) {
+            this.f18423s = false;
             return false;
         }
-        m7601f(m7598c);
-        return true;
-    }
-
-    public final boolean replace(Object obj, Object obj2, Object obj3) {
-        int m7598c = m7598c(obj);
-        if (m7598c < 0 || !co5.m4355a(obj2, m7603h(m7598c))) {
-            return false;
-        }
-        m7602g(m7598c, obj3);
-        return true;
-    }
-
-    public final int size() {
-        return this.f18740c;
-    }
-
-    public final String toString() {
-        if (isEmpty()) {
-            return "{}";
-        }
-        StringBuilder sb = new StringBuilder(this.f18740c * 28);
-        sb.append('{');
-        int i = this.f18740c;
-        for (int i2 = 0; i2 < i; i2++) {
-            if (i2 > 0) {
-                sb.append(", ");
-            }
-            Object m7600e = m7600e(i2);
-            if (m7600e != sb) {
-                sb.append(m7600e);
-            } else {
-                sb.append("(this Map)");
-            }
-            sb.append('=');
-            Object m7603h = m7603h(i2);
-            if (m7603h != sb) {
-                sb.append(m7603h);
-            } else {
-                sb.append("(this Map)");
+        float x = getX() + motionEvent.getX();
+        float y = motionEvent.getY();
+        gia giaVar = this.f18424w;
+        titlePillLeft = giaVar.getTitlePillLeft();
+        if (x >= titlePillLeft) {
+            titlePillRight = giaVar.getTitlePillRight();
+            if (x <= titlePillRight && y >= 0.0f && y <= getHeight()) {
+                z = true;
+                actionMasked = motionEvent.getActionMasked();
+                if (actionMasked != 0) {
+                    this.f18423s = z;
+                    return z;
+                }
+                if (actionMasked != 1) {
+                    if (actionMasked != 3) {
+                        return this.f18423s;
+                    }
+                    this.f18423s = false;
+                    return true;
+                }
+                if (this.f18423s && z) {
+                    playSoundEffect(0);
+                    this.f18420h.run();
+                }
+                this.f18423s = false;
+                return true;
             }
         }
-        sb.append('}');
-        return sb.toString();
-    }
-
-    public final Object remove(Object obj) {
-        int m7598c = m7598c(obj);
-        if (m7598c >= 0) {
-            return m7601f(m7598c);
+        z = false;
+        actionMasked = motionEvent.getActionMasked();
+        if (actionMasked != 0) {
         }
-        return null;
-    }
-
-    public final Object replace(Object obj, Object obj2) {
-        int m7598c = m7598c(obj);
-        if (m7598c >= 0) {
-            return m7602g(m7598c, obj2);
-        }
-        return null;
     }
 }

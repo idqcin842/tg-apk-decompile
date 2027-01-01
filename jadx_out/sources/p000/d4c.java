@@ -1,62 +1,44 @@
 package p000;
 
-import android.graphics.Typeface;
-import android.text.TextPaint;
-import android.text.style.MetricAffectingSpan;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class d4c extends MetricAffectingSpan {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public class d4c extends c4c {
+    public static final int constructor = -1938180548;
 
-    /* renamed from: a */
-    public Typeface f11404a;
-
-    /* renamed from: b */
-    public int f11405b;
-
-    /* renamed from: c */
-    public int f11406c;
-
-    public d4c() {
-        Typeface typeface = Typeface.DEFAULT;
-        this.f11406c = -1;
-        this.f11404a = typeface;
+    @Override // org.telegram.tgnet.TLObject
+    public String getName() {
+        return "messagePeerReaction";
     }
 
-    @Override // android.text.style.CharacterStyle
-    public final void updateDrawState(TextPaint textPaint) {
-        int i = this.f11406c;
-        if (i >= 0) {
-            this.f11405b = gkb.m9656x0(null, i, false);
-        }
-        Typeface typeface = this.f11404a;
-        if (typeface != null) {
-            textPaint.setTypeface(typeface);
-        }
-        int i2 = this.f11405b;
-        if (i2 != 0) {
-            textPaint.setColor(i2);
-        }
-        textPaint.setFlags(textPaint.getFlags() | 128);
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.big = TLObject.hasFlag(readInt32, 1);
+        this.unread = TLObject.hasFlag(this.flags, 2);
+        this.f7494my = TLObject.hasFlag(this.flags, 4);
+        this.peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.date = inputSerializedData.readInt32(z);
+        this.reaction = TLRPC.Reaction.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
     }
 
-    @Override // android.text.style.MetricAffectingSpan
-    public final void updateMeasureState(TextPaint textPaint) {
-        Typeface typeface = this.f11404a;
-        if (typeface != null) {
-            textPaint.setTypeface(typeface);
-        }
-        textPaint.setFlags(textPaint.getFlags() | 128);
-    }
-
-    public d4c(Typeface typeface) {
-        this.f11406c = -1;
-        this.f11404a = typeface;
-    }
-
-    public d4c(Typeface typeface, int i) {
-        this.f11406c = -1;
-        this.f11404a = typeface;
-        this.f11405b = i;
+    @Override // org.telegram.tgnet.TLObject
+    public void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(constructor);
+        int flag = TLObject.setFlag(this.flags, 1, this.big);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.unread);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 4, this.f7494my);
+        this.flags = flag3;
+        outputSerializedData.writeInt32(flag3);
+        this.peer_id.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.date);
+        this.reaction.serializeToStream(outputSerializedData);
     }
 }

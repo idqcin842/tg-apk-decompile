@@ -1,54 +1,59 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class v56 extends w56 implements kz5 {
+public final class v56 extends AbstractC1630v1 {
 
-    /* renamed from: e */
-    public final nz5 f75260e;
+    /* renamed from: a */
+    public final u56 f77639a = new u56();
 
-    /* renamed from: f */
-    public final /* synthetic */ lf7 f75261f;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public v56(lf7 lf7Var, nz5 nz5Var, oo7 oo7Var) {
-        super(lf7Var, oo7Var);
-        this.f75261f = lf7Var;
-        this.f75260e = nz5Var;
-    }
-
-    @Override // p000.kz5
     /* renamed from: b */
-    public final void mo4574b(nz5 nz5Var, dz5 dz5Var) {
-        nz5 nz5Var2 = this.f75260e;
-        ez5 ez5Var = nz5Var2.mo3014m().f58536b;
-        if (ez5Var == ez5.f16962a) {
-            this.f75261f.mo14839h(this.f79643a);
-            return;
-        }
-        ez5 ez5Var2 = null;
-        while (ez5Var2 != ez5Var) {
-            m29333a(mo27345e());
-            ez5Var2 = ez5Var;
-            ez5Var = nz5Var2.mo3014m().f58536b;
-        }
-    }
+    public final int f77640b;
 
-    @Override // p000.w56
     /* renamed from: c */
-    public final void mo27343c() {
-        this.f75260e.mo3014m().mo8107b(this);
+    public boolean f77641c;
+
+    public v56(int i) {
+        this.f77640b = i;
     }
 
-    @Override // p000.w56
-    /* renamed from: d */
-    public final boolean mo27344d(nz5 nz5Var) {
-        return this.f75260e == nz5Var;
+    @Override // p000.AbstractC1630v1
+    /* renamed from: b */
+    public final boolean mo16912b(ni0 ni0Var) {
+        if (!this.f77641c) {
+            return true;
+        }
+        return true;
     }
 
-    @Override // p000.w56
+    @Override // p000.AbstractC1630v1
     /* renamed from: e */
-    public final boolean mo27345e() {
-        return this.f75260e.mo3014m().f58536b.compareTo(ez5.f16965d) >= 0;
+    public final ni0 mo2294e() {
+        return this.f77639a;
+    }
+
+    @Override // p000.AbstractC1630v1
+    /* renamed from: f */
+    public final boolean mo16913f() {
+        return true;
+    }
+
+    @Override // p000.AbstractC1630v1
+    /* renamed from: h */
+    public final ci2 mo2295h(pm3 pm3Var) {
+        if (pm3Var.f59653h) {
+            if (((ih6) this.f77639a.f30488c) == null) {
+                return null;
+            }
+            ni0 mo2294e = pm3Var.m23080h().mo2294e();
+            this.f77641c = (mo2294e instanceof vx7) || (mo2294e instanceof u56);
+            return ci2.m3704a(pm3Var.f59650e);
+        }
+        int i = pm3Var.f59652g;
+        int i2 = this.f77640b;
+        if (i >= i2) {
+            return new ci2(-1, pm3Var.f59648c + i2, false);
+        }
+        return null;
     }
 }

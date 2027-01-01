@@ -1,15 +1,17 @@
 package p000;
 
-import android.view.KeyboardShortcutGroup;
-import android.view.Menu;
-import android.view.Window;
-import java.util.List;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class kyc {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public abstract class kyc extends TLObject {
+    public int hash;
+    public ArrayList<dhc> timezones = new ArrayList<>();
+
     /* renamed from: a */
-    public static void m14515a(Window.Callback callback, List<KeyboardShortcutGroup> list, Menu menu, int i) {
-        callback.onProvideKeyboardShortcuts(list, menu, i);
+    public static kyc m14984a(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (kyc) TLObject.TLdeserialize("help.TimezonesList", i != -1761146676 ? i != 2071260529 ? null : new lyc() : new myc(), inputSerializedData, i, z);
     }
 }

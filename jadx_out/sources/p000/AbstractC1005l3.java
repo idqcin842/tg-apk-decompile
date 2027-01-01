@@ -2,35 +2,35 @@ package p000;
 
 import java.util.Map;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: l3 */
 /* loaded from: classes.dex */
 public abstract class AbstractC1005l3 implements Map.Entry {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f38304a;
+    public final /* synthetic */ byte f39555a;
 
     @Override // java.util.Map.Entry
     public final boolean equals(Object obj) {
-        switch (this.f38304a) {
+        switch (this.f39555a) {
             case 0:
                 if (obj instanceof Map.Entry) {
                     Map.Entry entry = (Map.Entry) obj;
-                    if (zpe.m32585a(getKey(), entry.getKey()) && zpe.m32585a(getValue(), entry.getValue())) {
+                    if (egh.m6017a(getKey(), entry.getKey()) && egh.m6017a(getValue(), entry.getValue())) {
                     }
                 }
                 break;
             case 1:
                 if (obj instanceof Map.Entry) {
                     Map.Entry entry2 = (Map.Entry) obj;
-                    if (j2f.m12961a(getKey(), entry2.getKey()) && j2f.m12961a(getValue(), entry2.getValue())) {
+                    if (sth.m27333a(getKey(), entry2.getKey()) && sth.m27333a(getValue(), entry2.getValue())) {
                     }
                 }
                 break;
             default:
                 if (obj instanceof Map.Entry) {
                     Map.Entry entry3 = (Map.Entry) obj;
-                    if (v0f.m27254a(getKey(), entry3.getKey()) && v0f.m27254a(getValue(), entry3.getValue())) {
+                    if (crh.m4086a(getKey(), entry3.getKey()) && crh.m4086a(getValue(), entry3.getValue())) {
                     }
                 }
                 break;
@@ -42,7 +42,7 @@ public abstract class AbstractC1005l3 implements Map.Entry {
     public final int hashCode() {
         int hashCode;
         int i = 0;
-        switch (this.f38304a) {
+        switch (this.f39555a) {
             case 0:
                 Object key = getKey();
                 Object value = getValue();
@@ -80,13 +80,13 @@ public abstract class AbstractC1005l3 implements Map.Entry {
     }
 
     public final String toString() {
-        switch (this.f38304a) {
+        switch (this.f39555a) {
             case 0:
                 return getKey() + "=" + getValue();
             case 1:
                 return getKey() + "=" + getValue();
             default:
-                return xf4.m30593x(String.valueOf(getKey()), "=", String.valueOf(getValue()));
+                return fk6.m7175o(String.valueOf(getKey()), "=", String.valueOf(getValue()));
         }
     }
 }

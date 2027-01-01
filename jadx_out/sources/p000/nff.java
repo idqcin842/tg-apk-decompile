@@ -1,152 +1,50 @@
 package p000;
 
-import java.util.Collection;
-import java.util.Iterator;
-import java.util.List;
-import java.util.ListIterator;
-import java.util.RandomAccess;
+import android.view.ViewTreeObserver;
+import org.telegram.p006ui.Components.EditTextBoldCursor;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class nff extends fad implements List, RandomAccess {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class nff implements ViewTreeObserver.OnWindowFocusChangeListener {
 
-    /* renamed from: f */
-    public static final ycf f45595f = new ycf(vhf.f76041r, 0);
+    /* renamed from: a */
+    public final /* synthetic */ byte f46922a;
 
-    @Override // java.util.List
-    public final void add(int i, Object obj) {
-        throw new UnsupportedOperationException();
+    /* renamed from: b */
+    public final /* synthetic */ fte f46923b;
+
+    public /* synthetic */ nff(fte fteVar, byte b) {
+        this.f46922a = b;
+        this.f46923b = fteVar;
     }
 
-    @Override // java.util.List
-    public final boolean addAll(int i, Collection collection) {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
-    public final boolean contains(Object obj) {
-        return indexOf(obj) >= 0;
-    }
-
-    @Override // java.util.Collection, java.util.List
-    public final boolean equals(Object obj) {
-        Object next;
-        Object next2;
-        int i;
-        if (obj == this) {
-            return true;
-        }
-        if (obj instanceof List) {
-            List list = (List) obj;
-            int size = size();
-            if (size == list.size()) {
-                if (list instanceof RandomAccess) {
-                    for (0; i < size; i + 1) {
-                        Object obj2 = get(i);
-                        Object obj3 = list.get(i);
-                        i = (obj2 == obj3 || (obj2 != null && obj2.equals(obj3))) ? i + 1 : 0;
-                    }
-                    return true;
+    @Override // android.view.ViewTreeObserver.OnWindowFocusChangeListener
+    public final void onWindowFocusChanged(boolean z) {
+        EditTextBoldCursor editTextBoldCursor;
+        EditTextBoldCursor editTextBoldCursor2;
+        byte b = this.f46922a;
+        fte fteVar = this.f46923b;
+        switch (b) {
+            case 0:
+                yff yffVar = (yff) fteVar;
+                Runnable runnable = yffVar.f89588N;
+                if (z && yffVar.f89587M && (editTextBoldCursor = yffVar.f89586L) != null) {
+                    editTextBoldCursor.removeCallbacks(runnable);
+                    yffVar.f89586L.post(runnable);
+                    break;
                 }
-                ycf listIterator = listIterator(0);
-                Iterator it = list.iterator();
-                while (true) {
-                    if (listIterator.hasNext()) {
-                        if (!it.hasNext() || ((next = listIterator.next()) != (next2 = it.next()) && (next == null || !next.equals(next2)))) {
-                            break;
-                        }
-                    } else if (!it.hasNext()) {
-                        return true;
+                break;
+            default:
+                ngf ngfVar = (ngf) fteVar;
+                if (z) {
+                    b7f b7fVar = ngfVar.f46994Y;
+                    if (ngfVar.f46993X && (editTextBoldCursor2 = ngfVar.f47000h) != null) {
+                        editTextBoldCursor2.removeCallbacks(b7fVar);
+                        ngfVar.f47000h.post(b7fVar);
+                        break;
                     }
                 }
-            }
+                break;
         }
-        return false;
-    }
-
-    @Override // p000.fad
-    /* renamed from: h */
-    public int mo863h(Object[] objArr) {
-        int size = size();
-        for (int i = 0; i < size; i++) {
-            objArr[i] = get(i);
-        }
-        return size;
-    }
-
-    @Override // java.util.Collection, java.util.List
-    public final int hashCode() {
-        int size = size();
-        int i = 1;
-        for (int i2 = 0; i2 < size; i2++) {
-            i = (i * 31) + get(i2).hashCode();
-        }
-        return i;
-    }
-
-    @Override // java.util.List
-    public final int indexOf(Object obj) {
-        if (obj == null) {
-            return -1;
-        }
-        int size = size();
-        for (int i = 0; i < size; i++) {
-            if (obj.equals(get(i))) {
-                return i;
-            }
-        }
-        return -1;
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.List
-    public final /* synthetic */ Iterator iterator() {
-        return listIterator(0);
-    }
-
-    @Override // java.util.List
-    /* renamed from: l, reason: merged with bridge method [inline-methods] */
-    public nff subList(int i, int i2) {
-        b2f.m2195b(i, i2, size());
-        int i3 = i2 - i;
-        return i3 == size() ? this : i3 == 0 ? vhf.f76041r : new pef(this, i, i3);
-    }
-
-    @Override // java.util.List
-    public final int lastIndexOf(Object obj) {
-        if (obj == null) {
-            return -1;
-        }
-        for (int size = size() - 1; size >= 0; size--) {
-            if (obj.equals(get(size))) {
-                return size;
-            }
-        }
-        return -1;
-    }
-
-    @Override // java.util.List
-    public final /* synthetic */ ListIterator listIterator() {
-        return listIterator(0);
-    }
-
-    @Override // java.util.List
-    /* renamed from: m, reason: merged with bridge method [inline-methods] */
-    public final ycf listIterator(int i) {
-        int size = size();
-        if (i >= 0 && i <= size) {
-            return isEmpty() ? f45595f : new ycf(this, i);
-        }
-        t53.m25530i(b2f.m2196c(i, size, "index"));
-        return null;
-    }
-
-    @Override // java.util.List
-    public final Object remove(int i) {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.List
-    public final Object set(int i, Object obj) {
-        throw new UnsupportedOperationException();
     }
 }

@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/camera/CameraView$CameraGLThread;
-.super Lik3;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lxl3;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -69,7 +69,7 @@
 
 .field private blurVertexMatrixHandle:I
 
-.field private final camera1Appear:Lsm;
+.field private final camera1Appear:Lln;
 
 .field private camera1Appeared:Z
 
@@ -81,7 +81,7 @@
 
 .field private final cameraSurface:[Landroid/graphics/SurfaceTexture;
 
-.field private final crossfade:Lsm;
+.field private final crossfade:Lln;
 
 .field private crossfadeHandle:I
 
@@ -93,7 +93,7 @@
 
 .field private drawProgram:I
 
-.field private final dualAppear:Lsm;
+.field private final dualAppear:Lln;
 
 .field private dualAppeared:Z
 
@@ -141,7 +141,7 @@
 
 .field private scaleHandle:I
 
-.field private final shape:Lsm;
+.field private final shape:Lln;
 
 .field private shapeFromHandle:I
 
@@ -194,7 +194,7 @@
     const/4 v3, 0x1
 
     .line 10
-    invoke-direct {v0, v2, v3}, Lik3;-><init>(Ljava/lang/String;Z)V
+    invoke-direct {v0, v2, v3}, Lxl3;-><init>(Ljava/lang/String;Z)V
 
     .line 11
     .line 12
@@ -336,20 +336,20 @@
 
     .line 77
     .line 78
-    new-instance v8, Lsm;
+    new-instance v8, Lln;
 
     .line 79
     .line 80
-    new-instance v9, Ln71;
+    new-instance v9, La81;
 
     .line 81
     .line 82
-    invoke-direct {v9, v0, v2}, Ln71;-><init>(Lorg/telegram/messenger/camera/CameraView$CameraGLThread;B)V
+    invoke-direct {v9, v0, v2}, La81;-><init>(Lorg/telegram/messenger/camera/CameraView$CameraGLThread;B)V
 
     .line 83
     .line 84
     .line 85
-    sget-object v2, Ld03;->h:Ld03;
+    sget-object v2, Lb03;->h:Lb03;
 
     .line 86
     .line 87
@@ -357,24 +357,24 @@
 
     .line 88
     .line 89
-    invoke-direct {v8, v9, v10, v11, v2}, Lsm;-><init>(Ljava/lang/Runnable;JLd03;)V
+    invoke-direct {v8, v9, v10, v11, v2}, Lln;-><init>(Ljava/lang/Runnable;JLb03;)V
 
     .line 90
     .line 91
     .line 92
-    iput-object v8, v0, Lorg/telegram/messenger/camera/CameraView$CameraGLThread;->crossfade:Lsm;
+    iput-object v8, v0, Lorg/telegram/messenger/camera/CameraView$CameraGLThread;->crossfade:Lln;
 
     .line 93
     .line 94
-    new-instance v10, Lsm;
+    new-instance v10, Lln;
 
     .line 95
     .line 96
-    new-instance v12, Ln71;
+    new-instance v12, La81;
 
     .line 97
     .line 98
-    invoke-direct {v12, v0, v5}, Ln71;-><init>(Lorg/telegram/messenger/camera/CameraView$CameraGLThread;B)V
+    invoke-direct {v12, v0, v5}, La81;-><init>(Lorg/telegram/messenger/camera/CameraView$CameraGLThread;B)V
 
     .line 99
     .line 100
@@ -395,24 +395,24 @@
 
     .line 108
     .line 109
-    invoke-direct/range {v10 .. v17}, Lsm;-><init>(FLjava/lang/Runnable;JJLd03;)V
+    invoke-direct/range {v10 .. v17}, Lln;-><init>(FLjava/lang/Runnable;JJLb03;)V
 
     .line 110
     .line 111
     .line 112
-    iput-object v10, v0, Lorg/telegram/messenger/camera/CameraView$CameraGLThread;->camera1Appear:Lsm;
+    iput-object v10, v0, Lorg/telegram/messenger/camera/CameraView$CameraGLThread;->camera1Appear:Lln;
 
     .line 113
     .line 114
-    new-instance v5, Lsm;
+    new-instance v5, Lln;
 
     .line 115
     .line 116
-    new-instance v8, Ln71;
+    new-instance v8, La81;
 
     .line 117
     .line 118
-    invoke-direct {v8, v0, v6}, Ln71;-><init>(Lorg/telegram/messenger/camera/CameraView$CameraGLThread;B)V
+    invoke-direct {v8, v0, v6}, La81;-><init>(Lorg/telegram/messenger/camera/CameraView$CameraGLThread;B)V
 
     .line 119
     .line 120
@@ -421,38 +421,38 @@
 
     .line 122
     .line 123
-    invoke-direct {v5, v8, v9, v10, v2}, Lsm;-><init>(Ljava/lang/Runnable;JLd03;)V
+    invoke-direct {v5, v8, v9, v10, v2}, Lln;-><init>(Ljava/lang/Runnable;JLb03;)V
 
     .line 124
     .line 125
     .line 126
-    iput-object v5, v0, Lorg/telegram/messenger/camera/CameraView$CameraGLThread;->dualAppear:Lsm;
+    iput-object v5, v0, Lorg/telegram/messenger/camera/CameraView$CameraGLThread;->dualAppear:Lln;
 
     .line 127
     .line 128
-    new-instance v5, Lsm;
+    new-instance v5, Lln;
 
     .line 129
     .line 130
-    new-instance v6, Ln71;
+    new-instance v6, La81;
 
     .line 131
     .line 132
-    invoke-direct {v6, v0, v7}, Ln71;-><init>(Lorg/telegram/messenger/camera/CameraView$CameraGLThread;B)V
+    invoke-direct {v6, v0, v7}, La81;-><init>(Lorg/telegram/messenger/camera/CameraView$CameraGLThread;B)V
 
     .line 133
     .line 134
     .line 135
-    invoke-direct {v5, v6, v9, v10, v2}, Lsm;-><init>(Ljava/lang/Runnable;JLd03;)V
+    invoke-direct {v5, v6, v9, v10, v2}, Lln;-><init>(Ljava/lang/Runnable;JLb03;)V
 
     .line 136
     .line 137
     .line 138
-    iput-object v5, v0, Lorg/telegram/messenger/camera/CameraView$CameraGLThread;->shape:Lsm;
+    iput-object v5, v0, Lorg/telegram/messenger/camera/CameraView$CameraGLThread;->shape:Lln;
 
     .line 139
     .line 140
-    invoke-static {}, Ld97;->e1()Landroid/content/SharedPreferences;
+    invoke-static {}, Lra7;->g1()Landroid/content/SharedPreferences;
 
     .line 141
     .line 142
@@ -1059,7 +1059,7 @@
 
     .line 69
     .line 70
-    sget-boolean v0, Lcy0;->a:Z
+    sget-boolean v0, Luy0;->a:Z
 
     .line 71
     .line 72
@@ -1084,7 +1084,7 @@
 
     .line 82
     .line 83
-    invoke-static {v2, v0}, Lpw;->w(Ljavax/microedition/khronos/egl/EGL10;Ljava/lang/StringBuilder;)V
+    invoke-static {v2, v0}, Lhx;->w(Ljavax/microedition/khronos/egl/EGL10;Ljava/lang/StringBuilder;)V
 
     .line 84
     .line 85
@@ -1129,7 +1129,7 @@
     .line 104
     .line 105
     .line 106
-    invoke-static {v2, v3}, Lnl;->x2(Ljava/io/File;I)Ljava/lang/String;
+    invoke-static {v2, v3}, Lgm;->z2(Ljava/io/File;I)Ljava/lang/String;
 
     .line 107
     .line 108
@@ -1159,7 +1159,7 @@
     .line 120
     .line 121
     .line 122
-    invoke-static {v2, v4}, Lnl;->x2(Ljava/io/File;I)Ljava/lang/String;
+    invoke-static {v2, v4}, Lgm;->z2(Ljava/io/File;I)Ljava/lang/String;
 
     .line 123
     .line 124
@@ -1390,7 +1390,7 @@
 
     .line 238
     :cond_4
-    sget-boolean v0, Lcy0;->a:Z
+    sget-boolean v0, Luy0;->a:Z
 
     .line 239
     .line 240
@@ -1415,7 +1415,7 @@
 
     .line 250
     .line 251
-    invoke-static {v2, v0}, Lpw;->w(Ljavax/microedition/khronos/egl/EGL10;Ljava/lang/StringBuilder;)V
+    invoke-static {v2, v0}, Lhx;->w(Ljavax/microedition/khronos/egl/EGL10;Ljava/lang/StringBuilder;)V
 
     .line 252
     .line 253
@@ -1443,7 +1443,7 @@
 
     .line 263
     .line 264
-    sget-boolean v0, Lcy0;->a:Z
+    sget-boolean v0, Luy0;->a:Z
 
     .line 265
     .line 266
@@ -1468,7 +1468,7 @@
 
     .line 276
     .line 277
-    invoke-static {p0, v0}, Lpw;->w(Ljavax/microedition/khronos/egl/EGL10;Ljava/lang/StringBuilder;)V
+    invoke-static {p0, v0}, Lhx;->w(Ljavax/microedition/khronos/egl/EGL10;Ljava/lang/StringBuilder;)V
 
     .line 278
     .line 279
@@ -1485,7 +1485,7 @@
 
     .line 2
     .line 3
-    sget-boolean v1, Lcy0;->a:Z
+    sget-boolean v1, Luy0;->a:Z
 
     .line 4
     .line 5
@@ -1497,7 +1497,7 @@
 
     .line 8
     .line 9
-    invoke-static {v1}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v1}, Lu94;->b(Ljava/lang/String;)V
 
     .line 10
     .line 11
@@ -1549,7 +1549,7 @@
 
     .line 33
     .line 34
-    sget-boolean v1, Lcy0;->a:Z
+    sget-boolean v1, Luy0;->a:Z
 
     .line 35
     .line 36
@@ -1574,7 +1574,7 @@
 
     .line 46
     .line 47
-    invoke-static {v2, v1}, Lpw;->w(Ljavax/microedition/khronos/egl/EGL10;Ljava/lang/StringBuilder;)V
+    invoke-static {v2, v1}, Lhx;->w(Ljavax/microedition/khronos/egl/EGL10;Ljava/lang/StringBuilder;)V
 
     .line 48
     .line 49
@@ -1616,7 +1616,7 @@
 
     .line 66
     .line 67
-    sget-boolean v1, Lcy0;->a:Z
+    sget-boolean v1, Luy0;->a:Z
 
     .line 68
     .line 69
@@ -1641,7 +1641,7 @@
 
     .line 79
     .line 80
-    invoke-static {v2, v1}, Lpw;->w(Ljavax/microedition/khronos/egl/EGL10;Ljava/lang/StringBuilder;)V
+    invoke-static {v2, v1}, Lhx;->w(Ljavax/microedition/khronos/egl/EGL10;Ljava/lang/StringBuilder;)V
 
     .line 81
     .line 82
@@ -1703,7 +1703,7 @@
 
     .line 109
     .line 110
-    sget-boolean v1, Lcy0;->a:Z
+    sget-boolean v1, Luy0;->a:Z
 
     .line 111
     .line 112
@@ -1728,7 +1728,7 @@
 
     .line 122
     .line 123
-    invoke-static {v2, v1}, Lpw;->w(Ljavax/microedition/khronos/egl/EGL10;Ljava/lang/StringBuilder;)V
+    invoke-static {v2, v1}, Lhx;->w(Ljavax/microedition/khronos/egl/EGL10;Ljava/lang/StringBuilder;)V
 
     .line 124
     .line 125
@@ -1875,7 +1875,7 @@
 
     .line 195
     .line 196
-    sget-boolean v1, Lcy0;->a:Z
+    sget-boolean v1, Luy0;->a:Z
 
     .line 197
     .line 198
@@ -1900,7 +1900,7 @@
 
     .line 208
     .line 209
-    invoke-static {v2, v1}, Lpw;->w(Ljavax/microedition/khronos/egl/EGL10;Ljava/lang/StringBuilder;)V
+    invoke-static {v2, v1}, Lhx;->w(Ljavax/microedition/khronos/egl/EGL10;Ljava/lang/StringBuilder;)V
 
     .line 210
     .line 211
@@ -1945,7 +1945,7 @@
     .line 230
     .line 231
     .line 232
-    invoke-static {v3, v6}, Lnl;->x2(Ljava/io/File;I)Ljava/lang/String;
+    invoke-static {v3, v6}, Lgm;->z2(Ljava/io/File;I)Ljava/lang/String;
 
     .line 233
     .line 234
@@ -1975,7 +1975,7 @@
     .line 246
     .line 247
     .line 248
-    invoke-static {v3, v7}, Lnl;->x2(Ljava/io/File;I)Ljava/lang/String;
+    invoke-static {v3, v7}, Lgm;->z2(Ljava/io/File;I)Ljava/lang/String;
 
     .line 249
     .line 250
@@ -2065,7 +2065,7 @@
 
     .line 295
     .line 296
-    sget-boolean v3, Lcy0;->a:Z
+    sget-boolean v3, Luy0;->a:Z
 
     .line 297
     .line 298
@@ -2077,7 +2077,7 @@
 
     .line 301
     .line 302
-    invoke-static {v3}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {v3}, Lu94;->d(Ljava/lang/String;)V
 
     .line 303
     .line 304
@@ -2561,7 +2561,7 @@
     .line 547
     .line 548
     .line 549
-    sget-boolean v11, Lcy0;->a:Z
+    sget-boolean v11, Luy0;->a:Z
 
     .line 550
     .line 551
@@ -2573,7 +2573,7 @@
 
     .line 554
     .line 555
-    invoke-static {v11}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {v11}, Lu94;->d(Ljava/lang/String;)V
 
     .line 556
     .line 557
@@ -2898,11 +2898,11 @@
 
     .line 714
     .line 715
-    new-instance v11, Lo71;
+    new-instance v11, Lb81;
 
     .line 716
     .line 717
-    invoke-direct {v11, v0, v4}, Lo71;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v11, v0, v4}, Lb81;-><init>(Ljava/lang/Object;B)V
 
     .line 718
     .line 719
@@ -3031,11 +3031,11 @@
 
     .line 785
     .line 786
-    new-instance v3, Lo71;
+    new-instance v3, Lb81;
 
     .line 787
     .line 788
-    invoke-direct {v3, v0, v4}, Lo71;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v3, v0, v4}, Lb81;-><init>(Ljava/lang/Object;B)V
 
     .line 789
     .line 790
@@ -3251,7 +3251,7 @@
 
     .line 897
     :cond_10
-    sget-boolean v1, Lcy0;->a:Z
+    sget-boolean v1, Luy0;->a:Z
 
     .line 898
     .line 899
@@ -3263,7 +3263,7 @@
 
     .line 902
     .line 903
-    invoke-static {v1}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {v1}, Lu94;->d(Ljava/lang/String;)V
 
     .line 904
     .line 905
@@ -3278,7 +3278,7 @@
 
     .line 910
     :cond_12
-    sget-boolean v1, Lcy0;->a:Z
+    sget-boolean v1, Luy0;->a:Z
 
     .line 911
     .line 912
@@ -3303,7 +3303,7 @@
 
     .line 922
     .line 923
-    invoke-static {v2, v1}, Lpw;->w(Ljavax/microedition/khronos/egl/EGL10;Ljava/lang/StringBuilder;)V
+    invoke-static {v2, v1}, Lhx;->w(Ljavax/microedition/khronos/egl/EGL10;Ljava/lang/StringBuilder;)V
 
     .line 924
     .line 925
@@ -3331,7 +3331,7 @@
 
     .line 935
     .line 936
-    sget-boolean v1, Lcy0;->a:Z
+    sget-boolean v1, Luy0;->a:Z
 
     .line 937
     .line 938
@@ -3356,7 +3356,7 @@
 
     .line 948
     .line 949
-    invoke-static {v2, v1}, Lpw;->w(Ljavax/microedition/khronos/egl/EGL10;Ljava/lang/StringBuilder;)V
+    invoke-static {v2, v1}, Lhx;->w(Ljavax/microedition/khronos/egl/EGL10;Ljava/lang/StringBuilder;)V
 
     .line 950
     .line 951
@@ -3371,7 +3371,7 @@
 
     .line 956
     :cond_17
-    sget-boolean v1, Lcy0;->a:Z
+    sget-boolean v1, Luy0;->a:Z
 
     .line 957
     .line 958
@@ -3383,7 +3383,7 @@
 
     .line 961
     .line 962
-    invoke-static {v1}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {v1}, Lu94;->d(Ljava/lang/String;)V
 
     .line 963
     .line 964
@@ -3624,7 +3624,7 @@
 
     .line 52
     .line 53
-    sget-boolean v0, Lcy0;->a:Z
+    sget-boolean v0, Luy0;->a:Z
 
     .line 54
     .line 55
@@ -3649,7 +3649,7 @@
 
     .line 65
     .line 66
-    invoke-static {v1, v0}, Lpw;->w(Ljavax/microedition/khronos/egl/EGL10;Ljava/lang/StringBuilder;)V
+    invoke-static {v1, v0}, Lhx;->w(Ljavax/microedition/khronos/egl/EGL10;Ljava/lang/StringBuilder;)V
 
     .line 67
     .line 68
@@ -3764,7 +3764,7 @@
     move-exception v0
 
     .line 114
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 115
     .line 116
@@ -3806,7 +3806,7 @@
     move-exception v0
 
     .line 132
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 133
     .line 134
@@ -4134,7 +4134,7 @@
 
     .line 290
     .line 291
-    iget-object v10, v1, Lorg/telegram/messenger/camera/CameraView$CameraGLThread;->shape:Lsm;
+    iget-object v10, v1, Lorg/telegram/messenger/camera/CameraView$CameraGLThread;->shape:Lln;
 
     .line 292
     .line 293
@@ -4142,7 +4142,7 @@
 
     .line 294
     .line 295
-    invoke-virtual {v10, v9, v11}, Lsm;->e(ZF)F
+    invoke-virtual {v10, v9, v11}, Lln;->f(ZF)F
 
     .line 296
     .line 297
@@ -4159,11 +4159,11 @@
 
     .line 303
     .line 304
-    iget-object v10, v1, Lorg/telegram/messenger/camera/CameraView$CameraGLThread;->crossfade:Lsm;
+    iget-object v10, v1, Lorg/telegram/messenger/camera/CameraView$CameraGLThread;->crossfade:Lln;
 
     .line 305
     .line 306
-    invoke-virtual {v10, v9, v3}, Lsm;->e(ZF)F
+    invoke-virtual {v10, v9, v3}, Lln;->f(ZF)F
 
     .line 307
     .line 308
@@ -4176,7 +4176,7 @@
     .line 311
     .line 312
     .line 313
-    iget-object v4, v1, Lorg/telegram/messenger/camera/CameraView$CameraGLThread;->dualAppear:Lsm;
+    iget-object v4, v1, Lorg/telegram/messenger/camera/CameraView$CameraGLThread;->dualAppear:Lln;
 
     .line 314
     .line 315
@@ -4199,7 +4199,7 @@
 
     .line 322
     :goto_4
-    invoke-virtual {v4, v9, v11}, Lsm;->e(ZF)F
+    invoke-virtual {v4, v9, v11}, Lln;->f(ZF)F
 
     .line 323
     .line 324
@@ -4207,7 +4207,7 @@
     move-result v4
 
     .line 326
-    iget-object v11, v1, Lorg/telegram/messenger/camera/CameraView$CameraGLThread;->camera1Appear:Lsm;
+    iget-object v11, v1, Lorg/telegram/messenger/camera/CameraView$CameraGLThread;->camera1Appear:Lln;
 
     .line 327
     .line 328
@@ -4215,7 +4215,7 @@
 
     .line 329
     .line 330
-    invoke-virtual {v11, v12}, Lsm;->d(Z)F
+    invoke-virtual {v11, v12}, Lln;->e(Z)F
 
     .line 331
     .line 332
@@ -5046,7 +5046,7 @@
 
     .line 732
     .line 733
-    invoke-static/range {v17 .. v17}, Lnl;->M(F)I
+    invoke-static/range {v17 .. v17}, Lgm;->M(F)I
 
     .line 734
     .line 735
@@ -5211,7 +5211,7 @@
 
     .line 813
     :cond_1d
-    invoke-static/range {v17 .. v17}, Lnl;->M(F)I
+    invoke-static/range {v17 .. v17}, Lgm;->M(F)I
 
     .line 814
     .line 815
@@ -5415,7 +5415,7 @@
 
     .line 913
     .line 914
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 915
     .line 916
@@ -5423,7 +5423,7 @@
     move-result v0
 
     .line 918
-    invoke-static/range {v17 .. v17}, Lnl;->M(F)I
+    invoke-static/range {v17 .. v17}, Lgm;->M(F)I
 
     .line 919
     .line 920
@@ -5431,7 +5431,7 @@
     move-result v9
 
     .line 922
-    invoke-static {v10, v0, v9}, Lnl;->X1(FII)I
+    invoke-static {v10, v0, v9}, Lgm;->Z1(FII)I
 
     .line 923
     .line 924
@@ -5755,7 +5755,7 @@
 
     .line 1087
     .line 1088
-    sget-boolean v0, Lcy0;->a:Z
+    sget-boolean v0, Luy0;->a:Z
 
     .line 1089
     .line 1090
@@ -5780,7 +5780,7 @@
 
     .line 1100
     .line 1101
-    invoke-static {v2, v0}, Lpw;->w(Ljavax/microedition/khronos/egl/EGL10;Ljava/lang/StringBuilder;)V
+    invoke-static {v2, v0}, Lhx;->w(Ljavax/microedition/khronos/egl/EGL10;Ljava/lang/StringBuilder;)V
 
     .line 1102
     .line 1103
@@ -6132,19 +6132,19 @@
 
     .line 1278
     .line 1279
-    new-instance v0, Ln71;
+    new-instance v0, La81;
 
     .line 1280
     .line 1281
     const/4 v12, 0x0
 
     .line 1282
-    invoke-direct {v0, v1, v12}, Ln71;-><init>(Lorg/telegram/messenger/camera/CameraView$CameraGLThread;B)V
+    invoke-direct {v0, v1, v12}, La81;-><init>(Lorg/telegram/messenger/camera/CameraView$CameraGLThread;B)V
 
     .line 1283
     .line 1284
     .line 1285
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 1286
     .line 1287
@@ -6177,16 +6177,16 @@
 
     .line 1300
     .line 1301
-    new-instance v0, Ln71;
+    new-instance v0, La81;
 
     .line 1302
     .line 1303
-    invoke-direct {v0, v1, v9}, Ln71;-><init>(Lorg/telegram/messenger/camera/CameraView$CameraGLThread;B)V
+    invoke-direct {v0, v1, v9}, La81;-><init>(Lorg/telegram/messenger/camera/CameraView$CameraGLThread;B)V
 
     .line 1304
     .line 1305
     .line 1306
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 1307
     .line 1308
@@ -6688,7 +6688,7 @@
     move-result-object p0
 
     .line 136
-    invoke-static {p0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 137
     .line 138
@@ -7136,7 +7136,7 @@
 
     .line 76
     .line 77
-    sget-boolean p1, Lcy0;->a:Z
+    sget-boolean p1, Luy0;->a:Z
 
     .line 78
     .line 79
@@ -7190,7 +7190,7 @@
     move-result-object p0
 
     .line 105
-    invoke-static {p0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 106
     .line 107
@@ -7719,11 +7719,11 @@
     .line 367
     .line 368
     .line 369
-    iget-object p1, p0, Lorg/telegram/messenger/camera/CameraView$CameraGLThread;->crossfade:Lsm;
+    iget-object p1, p0, Lorg/telegram/messenger/camera/CameraView$CameraGLThread;->crossfade:Lln;
 
     .line 370
     .line 371
-    invoke-virtual {p1, v5, v3}, Lsm;->e(ZF)F
+    invoke-virtual {p1, v5, v3}, Lln;->f(ZF)F
 
     .line 372
     .line 373
@@ -7954,7 +7954,7 @@
     move-result p1
 
     .line 486
-    sget-boolean v1, Lcy0;->a:Z
+    sget-boolean v1, Luy0;->a:Z
 
     .line 487
     .line 488
@@ -8002,7 +8002,7 @@
     move-result-object v1
 
     .line 512
-    invoke-static {v1}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v1}, Lu94;->b(Ljava/lang/String;)V
 
     .line 513
     .line 514
@@ -8120,7 +8120,7 @@
 
     .line 565
     .line 566
-    sget-boolean p1, Lcy0;->a:Z
+    sget-boolean p1, Luy0;->a:Z
 
     .line 567
     .line 568
@@ -8174,7 +8174,7 @@
     move-result-object p0
 
     .line 594
-    invoke-static {p0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 595
     .line 596
@@ -8447,11 +8447,11 @@
 
     .line 734
     .line 735
-    new-instance v4, Lo71;
+    new-instance v4, Lb81;
 
     .line 736
     .line 737
-    invoke-direct {v4, p0, v6}, Lo71;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v4, p0, v6}, Lb81;-><init>(Ljava/lang/Object;B)V
 
     .line 738
     .line 739
@@ -8745,14 +8745,14 @@
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 879
-    iget-object p0, p0, Lorg/telegram/messenger/camera/CameraView$CameraGLThread;->dualAppear:Lsm;
+    iget-object p0, p0, Lorg/telegram/messenger/camera/CameraView$CameraGLThread;->dualAppear:Lln;
 
     .line 880
     .line 881
     const/4 p1, 0x0
 
     .line 882
-    invoke-virtual {p0, v5, p1}, Lsm;->e(ZF)F
+    invoke-virtual {p0, v5, p1}, Lln;->f(ZF)F
 
     .line 883
     .line 884
@@ -8954,7 +8954,7 @@
     .locals 4
 
     .line 1
-    invoke-virtual {p0}, Lik3;->getHandler()Landroid/os/Handler;
+    invoke-virtual {p0}, Lxl3;->getHandler()Landroid/os/Handler;
 
     .line 2
     .line 3
@@ -9004,7 +9004,7 @@
     move-result-object v0
 
     .line 25
-    invoke-virtual {p0, v0, v2}, Lik3;->sendMessage(Landroid/os/Message;I)V
+    invoke-virtual {p0, v0, v2}, Lxl3;->sendMessage(Landroid/os/Message;I)V
 
     .line 26
     .line 27
@@ -9071,7 +9071,7 @@
     .line 26
     .line 27
     :cond_1
-    invoke-virtual {p0}, Lik3;->getHandler()Landroid/os/Handler;
+    invoke-virtual {p0}, Lxl3;->getHandler()Landroid/os/Handler;
 
     .line 28
     .line 29
@@ -9217,7 +9217,7 @@
     move-result-object p1
 
     .line 94
-    invoke-virtual {p0, p1, v1}, Lik3;->sendMessage(Landroid/os/Message;I)V
+    invoke-virtual {p0, p1, v1}, Lxl3;->sendMessage(Landroid/os/Message;I)V
 
     .line 95
     .line 96
@@ -9263,7 +9263,7 @@
     .line 16
     .line 17
     :cond_0
-    invoke-super {p0}, Lik3;->run()V
+    invoke-super {p0}, Lxl3;->run()V
 
     .line 18
     .line 19
@@ -9275,7 +9275,7 @@
     .locals 2
 
     .line 1
-    invoke-virtual {p0}, Lik3;->getHandler()Landroid/os/Handler;
+    invoke-virtual {p0}, Lxl3;->getHandler()Landroid/os/Handler;
 
     .line 2
     .line 3
@@ -9302,7 +9302,7 @@
     const/4 v0, 0x0
 
     .line 14
-    invoke-virtual {p0, p1, v0}, Lik3;->sendMessage(Landroid/os/Message;I)V
+    invoke-virtual {p0, p1, v0}, Lxl3;->sendMessage(Landroid/os/Message;I)V
 
     .line 15
     .line 16
@@ -9322,7 +9322,7 @@
     .locals 3
 
     .line 1
-    invoke-virtual {p0}, Lik3;->getHandler()Landroid/os/Handler;
+    invoke-virtual {p0}, Lxl3;->getHandler()Landroid/os/Handler;
 
     .line 2
     .line 3
@@ -9348,7 +9348,7 @@
     move-result-object p1
 
     .line 13
-    invoke-virtual {p0, p1, v2}, Lik3;->sendMessage(Landroid/os/Message;I)V
+    invoke-virtual {p0, p1, v2}, Lxl3;->sendMessage(Landroid/os/Message;I)V
 
     .line 14
     .line 15
@@ -9361,7 +9361,7 @@
     .locals 3
 
     .line 1
-    invoke-virtual {p0}, Lik3;->getHandler()Landroid/os/Handler;
+    invoke-virtual {p0}, Lxl3;->getHandler()Landroid/os/Handler;
 
     .line 2
     .line 3
@@ -9387,7 +9387,7 @@
     move-result-object p1
 
     .line 13
-    invoke-virtual {p0, p1, v2}, Lik3;->sendMessage(Landroid/os/Message;I)V
+    invoke-virtual {p0, p1, v2}, Lxl3;->sendMessage(Landroid/os/Message;I)V
 
     .line 14
     .line 15
@@ -9400,7 +9400,7 @@
     .locals 2
 
     .line 1
-    invoke-virtual {p0}, Lik3;->getHandler()Landroid/os/Handler;
+    invoke-virtual {p0}, Lxl3;->getHandler()Landroid/os/Handler;
 
     .line 2
     .line 3
@@ -9426,7 +9426,7 @@
     const/4 v0, 0x0
 
     .line 13
-    invoke-virtual {p0, p1, v0}, Lik3;->sendMessage(Landroid/os/Message;I)V
+    invoke-virtual {p0, p1, v0}, Lxl3;->sendMessage(Landroid/os/Message;I)V
 
     .line 14
     .line 15
@@ -9445,7 +9445,7 @@
     .locals 2
 
     .line 1
-    invoke-virtual {p0}, Lik3;->getHandler()Landroid/os/Handler;
+    invoke-virtual {p0}, Lxl3;->getHandler()Landroid/os/Handler;
 
     .line 2
     .line 3
@@ -9471,7 +9471,7 @@
     const/4 v1, 0x0
 
     .line 13
-    invoke-virtual {p0, v0, v1}, Lik3;->sendMessage(Landroid/os/Message;I)V
+    invoke-virtual {p0, v0, v1}, Lxl3;->sendMessage(Landroid/os/Message;I)V
 
     .line 14
     .line 15

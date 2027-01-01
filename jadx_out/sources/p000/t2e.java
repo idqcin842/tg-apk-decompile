@@ -1,22 +1,34 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class t2e implements lo7 {
+import android.util.Pair;
+import java.lang.reflect.Array;
+import java.util.ArrayList;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class t2e extends ArrayList {
 
     /* renamed from: a */
-    public static final t2e f69170a = new t2e();
+    public final Class f71007a;
 
-    static {
-        eqb.m6874x(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, new ygd(1)), 2)), 3)), 4)));
+    /* renamed from: b */
+    public final Class f71008b;
+
+    public t2e(Class cls, Class cls2) {
+        this.f71007a = cls;
+        this.f71008b = cls2;
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    /* JADX WARN: Multi-variable type inference failed */
+    /* renamed from: c */
+    public final zl8 m27445c() {
+        int size = size();
+        Object[] objArr = (Object[]) Array.newInstance((Class<?>) this.f71007a, size);
+        Object[] objArr2 = (Object[]) Array.newInstance((Class<?>) this.f71008b, size);
+        for (int i = 0; i < size; i++) {
+            objArr[i] = ((Pair) get(i)).first;
+            objArr2[i] = ((Pair) get(i)).second;
         }
-        throw null;
+        return new zl8(objArr, objArr2);
     }
 }

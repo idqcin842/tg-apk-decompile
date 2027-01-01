@@ -1,10 +1,9 @@
 package p000;
 
-import android.os.Bundle;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public interface hr9 {
-    /* renamed from: c */
-    Bundle mo3597c();
+public abstract class hr9 {
+
+    /* renamed from: a */
+    public static final C0327fp f27888a = new C0327fp("SafetyNet.API", new uq5((byte) 21), new C0253dp());
 }

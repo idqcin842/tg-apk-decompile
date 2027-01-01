@@ -1,33 +1,33 @@
-.class public final synthetic Ldf1;
+.class public final Ldf1;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Lorg/telegram/tgnet/ResultCallback;
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final synthetic a:I
 
-.field public final synthetic b:Lr8;
+.field public final synthetic b:Lef1;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lr8;B)V
+.method public constructor <init>(Lef1;I)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Ldf1;->a:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Ldf1;->b:Lr8;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Ldf1;->b:Lef1;
 
+    .line 5
     .line 6
+    iput p2, p0, Ldf1;->a:I
+
     .line 7
     .line 8
     return-void
@@ -35,113 +35,89 @@
 
 
 # virtual methods
-.method public final run()V
+.method public final onComplete(Ljava/lang/Object;)V
     .locals 3
 
     .line 1
-    iget-byte v0, p0, Ldf1;->a:B
+    check-cast p1, Ljava/util/List;
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    iget v0, p0, Ldf1;->a:I
 
     .line 4
-    iget-object p0, p0, Ldf1;->b:Lr8;
-
     .line 5
-    .line 6
-    packed-switch v0, :pswitch_data_0
+    invoke-static {v0}, Lxm7;->f(I)Lxm7;
 
+    .line 6
     .line 7
     .line 8
+    move-result-object v0
+
     .line 9
-    iget-object p0, p0, Lr8;->b:Ljava/lang/Object;
+    new-instance v1, Lwx0;
 
     .line 10
     .line 11
-    check-cast p0, Lhf1;
+    const/16 v2, 0x1b
 
     .line 12
     .line 13
-    invoke-virtual {p0, v1}, Lhf1;->m0(Z)V
+    invoke-direct {v1, p0, p1, v2}, Lwx0;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 14
     .line 15
     .line 16
-    iget-object v0, p0, Lhf1;->v0:Lo8c;
+    invoke-virtual {v0, v1}, Lxm7;->d(Ljava/lang/Runnable;)V
 
     .line 17
     .line 18
-    if-eqz v0, :cond_0
-
     .line 19
-    .line 20
-    iget-wide v1, p0, Lhf1;->k0:J
-
-    .line 21
-    .line 22
-    invoke-static {v1, v2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    .line 23
-    .line 24
-    .line 25
-    move-result-object v1
-
-    .line 26
-    invoke-interface {v0, p0, v1}, Lo8c;->a(Ljava/lang/Object;Ljava/lang/Object;)V
-
-    .line 27
-    .line 28
-    .line 29
-    :cond_0
     return-void
+.end method
 
-    .line 30
-    :pswitch_0
-    iget-object p0, p0, Lr8;->b:Ljava/lang/Object;
+.method public final onError(Ljava/lang/Throwable;)V
+    .locals 0
 
-    .line 31
-    .line 32
-    check-cast p0, Lhf1;
-
-    .line 33
-    .line 34
-    invoke-virtual {p0, v1}, Lhf1;->m0(Z)V
-
-    .line 35
-    .line 36
-    .line 37
-    iget-object v0, p0, Lhf1;->v0:Lo8c;
-
-    .line 38
-    .line 39
-    if-eqz v0, :cond_1
-
-    .line 40
-    .line 41
-    iget-wide v1, p0, Lhf1;->k0:J
-
-    .line 42
-    .line 43
-    invoke-static {v1, v2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    .line 44
-    .line 45
-    .line 46
-    move-result-object v1
-
-    .line 47
-    invoke-interface {v0, p0, v1}, Lo8c;->a(Ljava/lang/Object;Ljava/lang/Object;)V
-
-    .line 48
-    .line 49
-    .line 50
-    :cond_1
+    .line 18
     return-void
+.end method
 
-    .line 51
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+.method public final onError(Lorg/telegram/tgnet/TLRPC$TL_error;)V
+    .locals 1
+
+    .line 1
+    iget-object p0, p0, Ldf1;->b:Lef1;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    iget-object p1, p1, Lorg/telegram/tgnet/TLRPC$TL_error;->text:Ljava/lang/String;
+
+    .line 8
+    .line 9
+    const/4 v0, 0x0
+
+    .line 10
+    invoke-static {p0, p1, v0}, Landroid/widget/Toast;->makeText(Landroid/content/Context;Ljava/lang/CharSequence;I)Landroid/widget/Toast;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p0
+
+    .line 14
+    invoke-virtual {p0}, Landroid/widget/Toast;->show()V
+
+    .line 15
+    .line 16
+    .line 17
+    return-void
 .end method

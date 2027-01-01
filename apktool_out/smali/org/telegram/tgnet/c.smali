@@ -1,6 +1,6 @@
 .class public final synthetic Lorg/telegram/tgnet/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Lorg/telegram/tgnet/TLClassStore$TLObjectFactory;
@@ -120,11 +120,11 @@
 
     .line 42
     :pswitch_5
-    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_null;
+    new-instance p0, Lt5c;
 
     .line 43
     .line 44
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_null;-><init>()V
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 45
     .line 46

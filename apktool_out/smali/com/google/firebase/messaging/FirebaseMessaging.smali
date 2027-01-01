@@ -1,36 +1,36 @@
 .class public Lcom/google/firebase/messaging/FirebaseMessaging;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
-.field public static l:Lyb9;
+.field public static l:Ld28;
 
-.field public static m:Liu8;
+.field public static m:Lyv8;
 
 .field public static n:Ljava/util/concurrent/ScheduledThreadPoolExecutor;
 
 
 # instance fields
-.field public final a:Lie4;
+.field public final a:Ldg4;
 
 .field public final b:Landroid/content/Context;
 
-.field public final c:Lpp;
+.field public final c:Ljq;
 
-.field public final d:Lkj2;
+.field public final d:Lmj2;
 
-.field public final e:Lud5;
+.field public final e:Ls14;
 
-.field public final f:Lwd4;
+.field public final f:Lsf4;
 
 .field public final g:Ljava/util/concurrent/ScheduledThreadPoolExecutor;
 
 .field public final h:Ljava/util/concurrent/ThreadPoolExecutor;
 
-.field public final i:Lac7;
+.field public final i:Lpd7;
 
-.field public final j:Lne4;
+.field public final j:Lig4;
 
 .field public k:Z
 
@@ -40,26 +40,26 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lbo2;
+    new-instance v0, Lfo2;
 
     .line 2
     .line 3
     const/4 v1, 0x5
 
     .line 4
-    invoke-direct {v0, v1}, Lbo2;-><init>(B)V
+    invoke-direct {v0, v1}, Lfo2;-><init>(B)V
 
     .line 5
     .line 6
     .line 7
-    sput-object v0, Lcom/google/firebase/messaging/FirebaseMessaging;->m:Liu8;
+    sput-object v0, Lcom/google/firebase/messaging/FirebaseMessaging;->m:Lyv8;
 
     .line 8
     .line 9
     return-void
 .end method
 
-.method public constructor <init>(Lie4;Liu8;Liu8;Lne4;Liu8;Lpab;)V
+.method public constructor <init>(Ldg4;Lyv8;Lyv8;Lig4;Lyv8;Labb;)V
     .locals 19
 
     .line 1
@@ -75,16 +75,16 @@
 
     .line 6
     .line 7
-    new-instance v3, Lac7;
+    new-instance v3, Lpd7;
 
     .line 8
     .line 9
-    invoke-virtual {v4}, Lie4;->a()V
+    invoke-virtual {v4}, Ldg4;->a()V
 
     .line 10
     .line 11
     .line 12
-    iget-object v0, v4, Lie4;->a:Landroid/content/Context;
+    iget-object v0, v4, Ldg4;->a:Landroid/content/Context;
 
     .line 13
     .line 14
@@ -96,32 +96,32 @@
     const/4 v8, 0x0
 
     .line 18
-    iput-byte v8, v3, Lac7;->a:B
+    iput-byte v8, v3, Lpd7;->a:B
 
     .line 19
     .line 20
-    iput-object v0, v3, Lac7;->d:Ljava/lang/Object;
+    iput-object v0, v3, Lpd7;->d:Ljava/lang/Object;
 
     .line 21
     .line 22
-    new-instance v0, Lpp;
+    new-instance v0, Ljq;
 
     .line 23
     .line 24
-    new-instance v1, Ltm9;
+    new-instance v1, Lco9;
 
     .line 25
     .line 26
-    invoke-virtual {v4}, Lie4;->a()V
+    invoke-virtual {v4}, Ldg4;->a()V
 
     .line 27
     .line 28
     .line 29
-    iget-object v2, v4, Lie4;->a:Landroid/content/Context;
+    iget-object v2, v4, Ldg4;->a:Landroid/content/Context;
 
     .line 30
     .line 31
-    invoke-direct {v1, v2}, Ltm9;-><init>(Landroid/content/Context;)V
+    invoke-direct {v1, v2}, Lco9;-><init>(Landroid/content/Context;)V
 
     .line 32
     .line 33
@@ -131,15 +131,15 @@
     .line 35
     .line 36
     .line 37
-    iput-object v4, v0, Lpp;->a:Ljava/lang/Object;
+    iput-object v4, v0, Ljq;->a:Ljava/lang/Object;
 
     .line 38
     .line 39
-    iput-object v3, v0, Lpp;->b:Ljava/lang/Object;
+    iput-object v3, v0, Ljq;->b:Ljava/lang/Object;
 
     .line 40
     .line 41
-    iput-object v1, v0, Lpp;->c:Ljava/lang/Object;
+    iput-object v1, v0, Ljq;->c:Ljava/lang/Object;
 
     .line 42
     .line 43
@@ -147,7 +147,7 @@
 
     .line 44
     .line 45
-    iput-object v1, v0, Lpp;->d:Ljava/lang/Object;
+    iput-object v1, v0, Ljq;->d:Ljava/lang/Object;
 
     .line 46
     .line 47
@@ -155,15 +155,15 @@
 
     .line 48
     .line 49
-    iput-object v1, v0, Lpp;->e:Ljava/lang/Object;
+    iput-object v1, v0, Ljq;->e:Ljava/lang/Object;
 
     .line 50
     .line 51
-    iput-object v6, v0, Lpp;->f:Ljava/lang/Object;
+    iput-object v6, v0, Ljq;->f:Ljava/lang/Object;
 
     .line 52
     .line 53
-    new-instance v1, Lxn7;
+    new-instance v1, Lwp7;
 
     .line 54
     .line 55
@@ -171,7 +171,7 @@
 
     .line 56
     .line 57
-    invoke-direct {v1, v2}, Lxn7;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Lwp7;-><init>(Ljava/lang/String;)V
 
     .line 58
     .line 59
@@ -188,7 +188,7 @@
 
     .line 65
     .line 66
-    new-instance v2, Lxn7;
+    new-instance v2, Lwp7;
 
     .line 67
     .line 68
@@ -196,7 +196,7 @@
 
     .line 69
     .line 70
-    invoke-direct {v2, v7}, Lxn7;-><init>(Ljava/lang/String;)V
+    invoke-direct {v2, v7}, Lwp7;-><init>(Ljava/lang/String;)V
 
     .line 71
     .line 72
@@ -230,11 +230,11 @@
     .line 86
     .line 87
     .line 88
-    new-instance v7, Lxn7;
+    new-instance v7, Lwp7;
 
     .line 89
     .line 90
-    invoke-direct {v7, v2}, Lxn7;-><init>(Ljava/lang/String;)V
+    invoke-direct {v7, v2}, Lwp7;-><init>(Ljava/lang/String;)V
 
     .line 91
     .line 92
@@ -267,381 +267,373 @@
 
     .line 106
     .line 107
-    sput-object p5, Lcom/google/firebase/messaging/FirebaseMessaging;->m:Liu8;
+    sput-object p5, Lcom/google/firebase/messaging/FirebaseMessaging;->m:Lyv8;
 
     .line 108
     .line 109
-    iput-object v4, v5, Lcom/google/firebase/messaging/FirebaseMessaging;->a:Lie4;
+    iput-object v4, v5, Lcom/google/firebase/messaging/FirebaseMessaging;->a:Ldg4;
 
     .line 110
     .line 111
-    new-instance v2, Lwd4;
+    new-instance v2, Lsf4;
 
     .line 112
     .line 113
-    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
+    move-object/from16 v7, p6
 
     .line 114
     .line 115
-    .line 116
-    iput-object v5, v2, Lwd4;->d:Ljava/lang/Object;
+    invoke-direct {v2, v5, v7}, Lsf4;-><init>(Lcom/google/firebase/messaging/FirebaseMessaging;Labb;)V
 
+    .line 116
     .line 117
     .line 118
-    move-object/from16 v7, p6
+    iput-object v2, v5, Lcom/google/firebase/messaging/FirebaseMessaging;->f:Lsf4;
 
     .line 119
     .line 120
-    iput-object v7, v2, Lwd4;->b:Ljava/lang/Object;
+    invoke-virtual {v4}, Ldg4;->a()V
 
     .line 121
     .line 122
-    iput-object v2, v5, Lcom/google/firebase/messaging/FirebaseMessaging;->f:Lwd4;
-
     .line 123
-    .line 124
-    invoke-virtual {v4}, Lie4;->a()V
+    iget-object v2, v4, Ldg4;->a:Landroid/content/Context;
 
+    .line 124
     .line 125
+    iput-object v2, v5, Lcom/google/firebase/messaging/FirebaseMessaging;->b:Landroid/content/Context;
+
     .line 126
     .line 127
-    iget-object v2, v4, Lie4;->a:Landroid/content/Context;
+    new-instance v7, Lu54;
 
     .line 128
     .line 129
-    iput-object v2, v5, Lcom/google/firebase/messaging/FirebaseMessaging;->b:Landroid/content/Context;
+    invoke-direct {v7}, Lu54;-><init>()V
 
     .line 130
     .line 131
-    new-instance v7, Lz34;
-
     .line 132
-    .line 133
-    invoke-direct {v7}, Lz34;-><init>()V
+    iput-object v3, v5, Lcom/google/firebase/messaging/FirebaseMessaging;->i:Lpd7;
 
+    .line 133
     .line 134
+    iput-object v0, v5, Lcom/google/firebase/messaging/FirebaseMessaging;->c:Ljq;
+
     .line 135
     .line 136
-    iput-object v3, v5, Lcom/google/firebase/messaging/FirebaseMessaging;->i:Lac7;
+    iput-object v6, v5, Lcom/google/firebase/messaging/FirebaseMessaging;->j:Lig4;
 
     .line 137
     .line 138
-    iput-object v0, v5, Lcom/google/firebase/messaging/FirebaseMessaging;->c:Lpp;
+    new-instance v12, Lmj2;
 
     .line 139
     .line 140
-    iput-object v6, v5, Lcom/google/firebase/messaging/FirebaseMessaging;->j:Lne4;
+    new-instance v13, Lk84;
 
     .line 141
     .line 142
-    new-instance v12, Lkj2;
+    sget-object v14, Lk84;->t:Lfp;
 
     .line 143
     .line 144
-    new-instance v13, Lu64;
+    sget-object v15, Lcp;->g:Lbp;
 
     .line 145
     .line 146
-    sget-object v14, Lu64;->t:Llo;
+    sget-object v10, La05;->c:La05;
 
     .line 147
     .line 148
-    sget-object v15, Lio;->g:Lho;
+    invoke-direct {v13, v2, v14, v15, v10}, Lb05;-><init>(Landroid/content/Context;Lfp;Lcp;La05;)V
 
     .line 149
     .line 150
-    sget-object v10, Lhw4;->c:Lhw4;
-
     .line 151
-    .line 152
-    invoke-direct {v13, v2, v14, v15, v10}, Liw4;-><init>(Landroid/content/Context;Llo;Lio;Lhw4;)V
-
-    .line 153
-    .line 154
-    .line 155
     invoke-direct {v12}, Ljava/lang/Object;-><init>()V
 
+    .line 152
+    .line 153
+    .line 154
+    iput-object v13, v12, Lmj2;->a:Ljava/lang/Object;
+
+    .line 155
     .line 156
+    iput-object v4, v12, Lmj2;->b:Ljava/lang/Object;
+
     .line 157
     .line 158
-    iput-object v13, v12, Lkj2;->a:Ljava/lang/Object;
+    iput-object v6, v12, Lmj2;->c:Ljava/lang/Object;
 
     .line 159
     .line 160
-    iput-object v4, v12, Lkj2;->b:Ljava/lang/Object;
+    iput-object v0, v12, Lmj2;->d:Ljava/lang/Object;
 
     .line 161
     .line 162
-    iput-object v6, v12, Lkj2;->c:Ljava/lang/Object;
+    iput-object v3, v12, Lmj2;->e:Ljava/lang/Object;
 
     .line 163
     .line 164
-    iput-object v0, v12, Lkj2;->d:Ljava/lang/Object;
+    iput-object v12, v5, Lcom/google/firebase/messaging/FirebaseMessaging;->d:Lmj2;
 
     .line 165
     .line 166
-    iput-object v3, v12, Lkj2;->e:Ljava/lang/Object;
+    new-instance v0, Ls14;
 
     .line 167
     .line 168
-    iput-object v12, v5, Lcom/google/firebase/messaging/FirebaseMessaging;->d:Lkj2;
+    invoke-direct {v0, v1}, Ls14;-><init>(Ljava/util/concurrent/ExecutorService;)V
 
     .line 169
     .line 170
-    new-instance v0, Lud5;
-
     .line 171
-    .line 172
-    invoke-direct {v0, v1}, Lud5;-><init>(Ljava/util/concurrent/ExecutorService;)V
+    iput-object v0, v5, Lcom/google/firebase/messaging/FirebaseMessaging;->e:Ls14;
 
+    .line 172
     .line 173
+    iput-object v9, v5, Lcom/google/firebase/messaging/FirebaseMessaging;->g:Ljava/util/concurrent/ScheduledThreadPoolExecutor;
+
     .line 174
     .line 175
-    iput-object v0, v5, Lcom/google/firebase/messaging/FirebaseMessaging;->e:Lud5;
+    iput-object v11, v5, Lcom/google/firebase/messaging/FirebaseMessaging;->h:Ljava/util/concurrent/ThreadPoolExecutor;
 
     .line 176
     .line 177
-    iput-object v9, v5, Lcom/google/firebase/messaging/FirebaseMessaging;->g:Ljava/util/concurrent/ScheduledThreadPoolExecutor;
+    invoke-virtual {v4}, Ldg4;->a()V
 
     .line 178
     .line 179
-    iput-object v11, v5, Lcom/google/firebase/messaging/FirebaseMessaging;->h:Ljava/util/concurrent/ThreadPoolExecutor;
-
     .line 180
-    .line 181
-    invoke-virtual {v4}, Lie4;->a()V
+    iget-object v0, v4, Ldg4;->a:Landroid/content/Context;
 
+    .line 181
     .line 182
+    instance-of v1, v0, Landroid/app/Application;
+
     .line 183
     .line 184
-    iget-object v0, v4, Lie4;->a:Landroid/content/Context;
+    if-eqz v1, :cond_0
 
     .line 185
     .line 186
-    instance-of v1, v0, Landroid/app/Application;
+    check-cast v0, Landroid/app/Application;
 
     .line 187
     .line 188
-    if-eqz v1, :cond_0
+    invoke-virtual {v0, v7}, Landroid/app/Application;->registerActivityLifecycleCallbacks(Landroid/app/Application$ActivityLifecycleCallbacks;)V
 
     .line 189
     .line 190
-    check-cast v0, Landroid/app/Application;
-
     .line 191
-    .line 192
-    invoke-virtual {v0, v7}, Landroid/app/Application;->registerActivityLifecycleCallbacks(Landroid/app/Application$ActivityLifecycleCallbacks;)V
-
-    .line 193
-    .line 194
-    .line 195
     goto :goto_0
 
-    .line 196
+    .line 192
     :cond_0
     const-string v1, "FirebaseMessaging"
 
+    .line 193
+    .line 194
+    new-instance v7, Ljava/lang/StringBuilder;
+
+    .line 195
+    .line 196
+    const-string v10, "Context "
+
     .line 197
     .line 198
-    new-instance v7, Ljava/lang/StringBuilder;
+    invoke-direct {v7, v10}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 199
     .line 200
-    const-string v10, "Context "
-
     .line 201
-    .line 202
-    invoke-direct {v7, v10}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 203
-    .line 204
-    .line 205
     invoke-virtual {v7, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    .line 206
-    .line 207
-    .line 208
+    .line 202
+    .line 203
+    .line 204
     const-string v0, " was not an application, can\'t register for lifecycle callbacks. Some notification events may be dropped as a result."
 
-    .line 209
-    .line 210
+    .line 205
+    .line 206
     invoke-virtual {v7, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 207
+    .line 208
+    .line 209
+    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 210
     .line 211
     .line 212
+    move-result-object v0
+
     .line 213
-    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-static {v1, v0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
     .line 214
     .line 215
     .line 216
-    move-result-object v0
+    :goto_0
+    invoke-virtual {v12}, Lmj2;->j()Z
 
     .line 217
-    invoke-static {v1, v0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
-
     .line 218
     .line 219
+    move-result v0
+
     .line 220
-    :goto_0
-    invoke-virtual {v12}, Lkj2;->k()Z
+    if-eqz v0, :cond_1
 
     .line 221
     .line 222
-    .line 223
-    move-result v0
+    new-instance v0, Llg4;
 
+    .line 223
     .line 224
-    if-eqz v0, :cond_1
+    invoke-direct {v0, v5}, Llg4;-><init>(Lcom/google/firebase/messaging/FirebaseMessaging;)V
 
     .line 225
     .line 226
-    new-instance v0, Lqe4;
-
     .line 227
+    move-object v1, v6
+
     .line 228
-    invoke-direct {v0, v5}, Lqe4;-><init>(Lcom/google/firebase/messaging/FirebaseMessaging;)V
+    check-cast v1, Lhg4;
 
     .line 229
     .line 230
-    .line 231
-    move-object v1, v6
-
-    .line 232
-    check-cast v1, Lme4;
-
-    .line 233
-    .line 234
     monitor-enter v1
 
-    .line 235
+    .line 231
     :try_start_0
-    iget-object v7, v1, Lme4;->j:Ljava/util/HashSet;
+    iget-object v7, v1, Lhg4;->j:Ljava/util/HashSet;
 
-    .line 236
-    .line 237
+    .line 232
+    .line 233
     invoke-virtual {v7, v0}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 238
-    .line 239
-    .line 240
+    .line 234
+    .line 235
+    .line 236
     monitor-exit v1
 
-    .line 241
+    .line 237
     goto :goto_2
 
-    .line 242
+    .line 238
     :goto_1
     :try_start_1
     monitor-exit v1
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 243
+    .line 239
     throw v0
 
-    .line 244
+    .line 240
     :catchall_0
     move-exception v0
 
-    .line 245
+    .line 241
     goto :goto_1
 
-    .line 246
+    .line 242
     :cond_1
     :goto_2
-    new-instance v0, Lre4;
+    new-instance v0, Lmg4;
 
+    .line 243
+    .line 244
+    invoke-direct {v0, v5, v8}, Lmg4;-><init>(Lcom/google/firebase/messaging/FirebaseMessaging;B)V
+
+    .line 245
+    .line 246
     .line 247
-    .line 248
-    invoke-direct {v0, v5, v8}, Lre4;-><init>(Lcom/google/firebase/messaging/FirebaseMessaging;B)V
+    invoke-virtual {v9, v0}, Ljava/util/concurrent/ScheduledThreadPoolExecutor;->execute(Ljava/lang/Runnable;)V
 
+    .line 248
     .line 249
     .line 250
+    move-object v1, v2
+
     .line 251
-    invoke-virtual {v9, v0}, Ljava/util/concurrent/ScheduledThreadPoolExecutor;->execute(Ljava/lang/Runnable;)V
+    new-instance v2, Ljava/util/concurrent/ScheduledThreadPoolExecutor;
 
     .line 252
     .line 253
-    .line 254
-    move-object v1, v2
+    new-instance v0, Lwp7;
 
+    .line 254
     .line 255
-    new-instance v2, Ljava/util/concurrent/ScheduledThreadPoolExecutor;
+    const-string v7, "Firebase-Messaging-Topics-Io"
 
     .line 256
     .line 257
-    new-instance v0, Lxn7;
+    invoke-direct {v0, v7}, Lwp7;-><init>(Ljava/lang/String;)V
 
     .line 258
     .line 259
-    const-string v7, "Firebase-Messaging-Topics-Io"
-
     .line 260
+    const/4 v10, 0x1
+
     .line 261
-    invoke-direct {v0, v7}, Lxn7;-><init>(Ljava/lang/String;)V
+    invoke-direct {v2, v10, v0}, Ljava/util/concurrent/ScheduledThreadPoolExecutor;-><init>(ILjava/util/concurrent/ThreadFactory;)V
 
     .line 262
     .line 263
     .line 264
-    const/4 v10, 0x1
+    new-instance v0, Like;
 
     .line 265
-    invoke-direct {v2, v10, v0}, Ljava/util/concurrent/ScheduledThreadPoolExecutor;-><init>(ILjava/util/concurrent/ThreadFactory;)V
-
     .line 266
-    .line 267
-    .line 268
-    new-instance v0, Lrwb;
-
-    .line 269
-    .line 270
     const/4 v7, 0x0
 
-    .line 271
-    invoke-direct/range {v0 .. v7}, Lrwb;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    .line 267
+    invoke-direct/range {v0 .. v7}, Like;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
+    .line 268
+    .line 269
+    .line 270
+    invoke-static {v2, v0}, Lcom/google/android/gms/tasks/Tasks;->call(Ljava/util/concurrent/Executor;Ljava/util/concurrent/Callable;)Lcom/google/android/gms/tasks/Task;
+
+    .line 271
     .line 272
     .line 273
+    move-result-object v0
+
     .line 274
-    invoke-static {v2, v0}, Lcom/google/android/gms/tasks/Tasks;->call(Ljava/util/concurrent/Executor;Ljava/util/concurrent/Callable;)Lcom/google/android/gms/tasks/Task;
+    new-instance v1, Lng4;
 
     .line 275
     .line 276
+    invoke-direct {v1, v5, v8}, Lng4;-><init>(Lcom/google/firebase/messaging/FirebaseMessaging;B)V
+
     .line 277
-    move-result-object v0
-
     .line 278
-    new-instance v1, Lse4;
-
     .line 279
-    .line 280
-    invoke-direct {v1, v5, v8}, Lse4;-><init>(Lcom/google/firebase/messaging/FirebaseMessaging;B)V
-
-    .line 281
-    .line 282
-    .line 283
     invoke-virtual {v0, v9, v1}, Lcom/google/android/gms/tasks/Task;->addOnSuccessListener(Ljava/util/concurrent/Executor;Lcom/google/android/gms/tasks/OnSuccessListener;)Lcom/google/android/gms/tasks/Task;
 
+    .line 280
+    .line 281
+    .line 282
+    new-instance v0, Lmg4;
+
+    .line 283
     .line 284
+    invoke-direct {v0, v5, v10}, Lmg4;-><init>(Lcom/google/firebase/messaging/FirebaseMessaging;B)V
+
     .line 285
     .line 286
-    new-instance v0, Lre4;
-
     .line 287
-    .line 288
-    invoke-direct {v0, v5, v10}, Lre4;-><init>(Lcom/google/firebase/messaging/FirebaseMessaging;B)V
-
-    .line 289
-    .line 290
-    .line 291
     invoke-virtual {v9, v0}, Ljava/util/concurrent/ScheduledThreadPoolExecutor;->execute(Ljava/lang/Runnable;)V
 
-    .line 292
-    .line 293
-    .line 294
+    .line 288
+    .line 289
+    .line 290
     return-void
 .end method
 
@@ -669,7 +661,7 @@
 
     .line 9
     .line 10
-    new-instance v2, Lxn7;
+    new-instance v2, Lwp7;
 
     .line 11
     .line 12
@@ -677,7 +669,7 @@
 
     .line 13
     .line 14
-    invoke-direct {v2, v3}, Lxn7;-><init>(Ljava/lang/String;)V
+    invoke-direct {v2, v3}, Lwp7;-><init>(Ljava/lang/String;)V
 
     .line 15
     .line 16
@@ -726,7 +718,7 @@
     goto :goto_0
 .end method
 
-.method public static declared-synchronized c(Landroid/content/Context;)Lyb9;
+.method public static declared-synchronized c(Landroid/content/Context;)Ld28;
     .locals 2
 
     .line 1
@@ -738,7 +730,7 @@
 
     .line 4
     :try_start_0
-    sget-object v1, Lcom/google/firebase/messaging/FirebaseMessaging;->l:Lyb9;
+    sget-object v1, Lcom/google/firebase/messaging/FirebaseMessaging;->l:Ld28;
 
     .line 5
     .line 6
@@ -746,16 +738,16 @@
 
     .line 7
     .line 8
-    new-instance v1, Lyb9;
+    new-instance v1, Ld28;
 
     .line 9
     .line 10
-    invoke-direct {v1, p0}, Lyb9;-><init>(Landroid/content/Context;)V
+    invoke-direct {v1, p0}, Ld28;-><init>(Landroid/content/Context;)V
 
     .line 11
     .line 12
     .line 13
-    sput-object v1, Lcom/google/firebase/messaging/FirebaseMessaging;->l:Lyb9;
+    sput-object v1, Lcom/google/firebase/messaging/FirebaseMessaging;->l:Ld28;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -785,7 +777,7 @@
     goto :goto_0
 .end method
 
-.method public static declared-synchronized getInstance(Lie4;)Lcom/google/firebase/messaging/FirebaseMessaging;
+.method public static declared-synchronized getInstance(Ldg4;)Lcom/google/firebase/messaging/FirebaseMessaging;
     .locals 2
     .annotation runtime Ljava/lang/Deprecated;
     .end annotation
@@ -799,7 +791,7 @@
 
     .line 4
     :try_start_0
-    invoke-virtual {p0, v0}, Lie4;->b(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Ldg4;->b(Ljava/lang/Class;)Ljava/lang/Object;
 
     .line 5
     .line 6
@@ -815,7 +807,7 @@
 
     .line 11
     .line 12
-    invoke-static {p0, v1}, Lvqe;->i(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, v1}, Lchh;->i(Ljava/lang/Object;Ljava/lang/String;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -851,7 +843,7 @@
     .locals 8
 
     .line 1
-    invoke-virtual {p0}, Lcom/google/firebase/messaging/FirebaseMessaging;->d()Ll30;
+    invoke-virtual {p0}, Lcom/google/firebase/messaging/FirebaseMessaging;->d()Lk40;
 
     .line 2
     .line 3
@@ -859,7 +851,7 @@
     move-result-object v0
 
     .line 5
-    invoke-virtual {p0, v0}, Lcom/google/firebase/messaging/FirebaseMessaging;->j(Ll30;)Z
+    invoke-virtual {p0, v0}, Lcom/google/firebase/messaging/FirebaseMessaging;->j(Lk40;)Z
 
     .line 6
     .line 7
@@ -871,7 +863,7 @@
 
     .line 10
     .line 11
-    iget-object p0, v0, Ll30;->b:Ljava/lang/Object;
+    iget-object p0, v0, Lk40;->b:Ljava/lang/Object;
 
     .line 12
     .line 13
@@ -883,11 +875,11 @@
 
     .line 16
     :cond_0
-    iget-object v1, p0, Lcom/google/firebase/messaging/FirebaseMessaging;->a:Lie4;
+    iget-object v1, p0, Lcom/google/firebase/messaging/FirebaseMessaging;->a:Ldg4;
 
     .line 17
     .line 18
-    invoke-static {v1}, Lac7;->b(Lie4;)Ljava/lang/String;
+    invoke-static {v1}, Lpd7;->b(Ldg4;)Ljava/lang/String;
 
     .line 19
     .line 20
@@ -895,7 +887,7 @@
     move-result-object v1
 
     .line 22
-    iget-object v2, p0, Lcom/google/firebase/messaging/FirebaseMessaging;->e:Lud5;
+    iget-object v2, p0, Lcom/google/firebase/messaging/FirebaseMessaging;->e:Ls14;
 
     .line 23
     .line 24
@@ -911,15 +903,15 @@
 
     .line 29
     :try_start_0
-    iget-object v5, v2, Lud5;->c:Ljava/lang/Object;
+    iget-object v5, v2, Ls14;->c:Ljava/lang/Object;
 
     .line 30
     .line 31
-    check-cast v5, Ldt;
+    check-cast v5, Lxt;
 
     .line 32
     .line 33
-    invoke-virtual {v5, v1}, Lfia;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v5, v1}, Lsia;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 34
     .line 35
@@ -1044,11 +1036,11 @@
     .line 93
     .line 94
     :cond_3
-    iget-object v3, p0, Lcom/google/firebase/messaging/FirebaseMessaging;->d:Lkj2;
+    iget-object v3, p0, Lcom/google/firebase/messaging/FirebaseMessaging;->d:Lmj2;
 
     .line 95
     .line 96
-    invoke-virtual {v3}, Lkj2;->v()Lcom/google/android/gms/tasks/Task;
+    invoke-virtual {v3}, Lmj2;->B()Lcom/google/android/gms/tasks/Task;
 
     .line 97
     .line 98
@@ -1056,7 +1048,7 @@
     move-result-object v4
 
     .line 100
-    new-instance v5, Lxn7;
+    new-instance v5, Lwp7;
 
     .line 101
     .line 102
@@ -1064,7 +1056,7 @@
 
     .line 103
     .line 104
-    invoke-direct {v5, v6}, Lxn7;-><init>(Ljava/lang/String;)V
+    invoke-direct {v5, v6}, Lwp7;-><init>(Ljava/lang/String;)V
 
     .line 105
     .line 106
@@ -1077,165 +1069,164 @@
     move-result-object v5
 
     .line 111
-    new-instance v6, Lnt3;
+    new-instance v6, Lfx4;
 
     .line 112
     .line 113
-    const/16 v7, 0x1b
+    const/4 v7, 0x1
 
     .line 114
-    .line 115
-    invoke-direct {v6, v3, v7}, Lnt3;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v6, v3, v7}, Lfx4;-><init>(Ljava/lang/Object;B)V
 
+    .line 115
     .line 116
     .line 117
-    .line 118
     invoke-virtual {v4, v5, v6}, Lcom/google/android/gms/tasks/Task;->continueWithTask(Ljava/util/concurrent/Executor;Lcom/google/android/gms/tasks/Continuation;)Lcom/google/android/gms/tasks/Task;
 
+    .line 118
     .line 119
     .line 120
-    .line 121
     move-result-object v3
 
-    .line 122
+    .line 121
     iget-object v4, p0, Lcom/google/firebase/messaging/FirebaseMessaging;->h:Ljava/util/concurrent/ThreadPoolExecutor;
 
+    .line 122
     .line 123
-    .line 124
-    new-instance v5, Lqr2;
+    new-instance v5, Ltr2;
 
+    .line 124
     .line 125
-    .line 126
     const/16 v6, 0xb
 
+    .line 126
     .line 127
-    .line 128
-    invoke-direct {v5, p0, v1, v0, v6}, Lqr2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v5, p0, v1, v0, v6}, Ltr2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
+    .line 128
     .line 129
     .line 130
-    .line 131
     invoke-virtual {v3, v4, v5}, Lcom/google/android/gms/tasks/Task;->onSuccessTask(Ljava/util/concurrent/Executor;Lcom/google/android/gms/tasks/SuccessContinuation;)Lcom/google/android/gms/tasks/Task;
 
+    .line 131
     .line 132
     .line 133
-    .line 134
     move-result-object p0
 
-    .line 135
-    iget-object v0, v2, Lud5;->b:Ljava/lang/Object;
+    .line 134
+    iget-object v0, v2, Ls14;->b:Ljava/lang/Object;
 
+    .line 135
     .line 136
-    .line 137
     check-cast v0, Ljava/util/concurrent/ExecutorService;
 
+    .line 137
     .line 138
+    new-instance v3, Lp48;
+
     .line 139
-    new-instance v3, Lr78;
-
     .line 140
+    const/16 v4, 0x16
+
     .line 141
-    const/16 v4, 0x11
-
     .line 142
-    .line 143
-    invoke-direct {v3, v2, v1, v4}, Lr78;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v3, v2, v1, v4}, Lp48;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
+    .line 143
     .line 144
     .line 145
-    .line 146
     invoke-virtual {p0, v0, v3}, Lcom/google/android/gms/tasks/Task;->continueWithTask(Ljava/util/concurrent/Executor;Lcom/google/android/gms/tasks/Continuation;)Lcom/google/android/gms/tasks/Task;
 
+    .line 146
     .line 147
     .line 148
-    .line 149
     move-result-object v5
 
+    .line 149
+    iget-object p0, v2, Ls14;->c:Ljava/lang/Object;
+
     .line 150
-    iget-object p0, v2, Lud5;->c:Ljava/lang/Object;
-
     .line 151
-    .line 152
-    check-cast p0, Ldt;
+    check-cast p0, Lxt;
 
+    .line 152
     .line 153
-    .line 154
-    invoke-virtual {p0, v1, v5}, Lfia;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p0, v1, v5}, Lsia;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
+    .line 154
     .line 155
     .line 156
-    .line 157
     monitor-exit v2
 
-    .line 158
+    .line 157
     :goto_0
     :try_start_2
     invoke-static {v5}, Lcom/google/android/gms/tasks/Tasks;->await(Lcom/google/android/gms/tasks/Task;)Ljava/lang/Object;
 
+    .line 158
     .line 159
     .line 160
-    .line 161
     move-result-object p0
 
-    .line 162
+    .line 161
     check-cast p0, Ljava/lang/String;
     :try_end_2
     .catch Ljava/util/concurrent/ExecutionException; {:try_start_2 .. :try_end_2} :catch_1
     .catch Ljava/lang/InterruptedException; {:try_start_2 .. :try_end_2} :catch_0
 
+    .line 162
     .line 163
-    .line 164
     return-object p0
 
-    .line 165
+    .line 164
     :catch_0
     move-exception p0
 
-    .line 166
+    .line 165
     goto :goto_1
 
-    .line 167
+    .line 166
     :catch_1
     move-exception p0
 
-    .line 168
+    .line 167
     :goto_1
     new-instance v0, Ljava/io/IOException;
 
+    .line 168
     .line 169
-    .line 170
     const-string v1, "FCM Registration failed!"
 
+    .line 170
     .line 171
-    .line 172
     invoke-direct {v0, v1, p0}, Ljava/io/IOException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
 
+    .line 172
     .line 173
     .line 174
-    .line 175
     throw v0
 
-    .line 176
+    .line 175
     :goto_2
     :try_start_3
     monitor-exit v2
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
-    .line 177
+    .line 176
     throw p0
 
-    .line 178
+    .line 177
     :catchall_0
     move-exception p0
 
-    .line 179
+    .line 178
     goto :goto_2
 .end method
 
-.method public final d()Ll30;
+.method public final d()Lk40;
     .locals 4
 
     .line 1
@@ -1243,7 +1234,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Lcom/google/firebase/messaging/FirebaseMessaging;->c(Landroid/content/Context;)Lyb9;
+    invoke-static {v0}, Lcom/google/firebase/messaging/FirebaseMessaging;->c(Landroid/content/Context;)Ld28;
 
     .line 4
     .line 5
@@ -1255,16 +1246,16 @@
 
     .line 8
     .line 9
-    iget-object v2, p0, Lcom/google/firebase/messaging/FirebaseMessaging;->a:Lie4;
+    iget-object v2, p0, Lcom/google/firebase/messaging/FirebaseMessaging;->a:Ldg4;
 
     .line 10
     .line 11
-    invoke-virtual {v2}, Lie4;->a()V
+    invoke-virtual {v2}, Ldg4;->a()V
 
     .line 12
     .line 13
     .line 14
-    iget-object v3, v2, Lie4;->b:Ljava/lang/String;
+    iget-object v3, v2, Ldg4;->b:Ljava/lang/String;
 
     .line 15
     .line 16
@@ -1288,7 +1279,7 @@
 
     .line 25
     :cond_0
-    invoke-virtual {v2}, Lie4;->d()Ljava/lang/String;
+    invoke-virtual {v2}, Ldg4;->d()Ljava/lang/String;
 
     .line 26
     .line 27
@@ -1297,11 +1288,11 @@
 
     .line 29
     :goto_0
-    iget-object p0, p0, Lcom/google/firebase/messaging/FirebaseMessaging;->a:Lie4;
+    iget-object p0, p0, Lcom/google/firebase/messaging/FirebaseMessaging;->a:Ldg4;
 
     .line 30
     .line 31
-    invoke-static {p0}, Lac7;->b(Lie4;)Ljava/lang/String;
+    invoke-static {p0}, Lpd7;->b(Ldg4;)Ljava/lang/String;
 
     .line 32
     .line 33
@@ -1313,7 +1304,7 @@
 
     .line 36
     :try_start_0
-    iget-object v2, v0, Lyb9;->b:Ljava/lang/Object;
+    iget-object v2, v0, Ld28;->b:Ljava/lang/Object;
 
     .line 37
     .line 38
@@ -1372,7 +1363,7 @@
     move-result-object p0
 
     .line 67
-    invoke-static {p0}, Ll30;->c(Ljava/lang/String;)Ll30;
+    invoke-static {p0}, Lk40;->f(Ljava/lang/String;)Lk40;
 
     .line 68
     .line 69
@@ -1409,23 +1400,23 @@
     .locals 6
 
     .line 1
-    iget-object v0, p0, Lcom/google/firebase/messaging/FirebaseMessaging;->c:Lpp;
+    iget-object v0, p0, Lcom/google/firebase/messaging/FirebaseMessaging;->c:Ljq;
 
     .line 2
     .line 3
-    iget-object v0, v0, Lpp;->c:Ljava/lang/Object;
+    iget-object v0, v0, Ljq;->c:Ljava/lang/Object;
 
     .line 4
     .line 5
-    check-cast v0, Ltm9;
+    check-cast v0, Lco9;
 
     .line 6
     .line 7
-    iget-object v1, v0, Ltm9;->c:Lchf;
+    iget-object v1, v0, Lco9;->c:Ld6i;
 
     .line 8
     .line 9
-    invoke-virtual {v1}, Lchf;->b()I
+    invoke-virtual {v1}, Ld6i;->b()I
 
     .line 10
     .line 11
@@ -1445,11 +1436,11 @@
 
     .line 18
     .line 19
-    iget-object v0, v0, Ltm9;->b:Landroid/content/Context;
+    iget-object v0, v0, Lco9;->b:Landroid/content/Context;
 
     .line 20
     .line 21
-    invoke-static {v0}, Llgf;->g(Landroid/content/Context;)Llgf;
+    invoke-static {v0}, Lm5i;->g(Landroid/content/Context;)Lm5i;
 
     .line 22
     .line 23
@@ -1461,7 +1452,7 @@
 
     .line 26
     .line 27
-    new-instance v2, Llbf;
+    new-instance v2, Lm0i;
 
     .line 28
     .line 29
@@ -1469,7 +1460,7 @@
 
     .line 30
     :try_start_0
-    iget v4, v0, Llgf;->a:I
+    iget v4, v0, Lm5i;->a:I
 
     .line 31
     .line 32
@@ -1477,7 +1468,7 @@
 
     .line 33
     .line 34
-    iput v5, v0, Llgf;->a:I
+    iput v5, v0, Lm5i;->a:I
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -1489,12 +1480,12 @@
     const/4 v5, 0x5
 
     .line 38
-    invoke-direct {v2, v4, v5, v1, v3}, Llbf;-><init>(IILandroid/os/Bundle;B)V
+    invoke-direct {v2, v4, v5, v1, v3}, Lm0i;-><init>(IILandroid/os/Bundle;B)V
 
     .line 39
     .line 40
     .line 41
-    invoke-virtual {v0, v2}, Llgf;->h(Llbf;)Lcom/google/android/gms/tasks/Task;
+    invoke-virtual {v0, v2}, Lm5i;->h(Lm0i;)Lcom/google/android/gms/tasks/Task;
 
     .line 42
     .line 43
@@ -1502,11 +1493,11 @@
     move-result-object v0
 
     .line 45
-    sget-object v1, Lled;->c:Lled;
+    sget-object v1, Lu3g;->c:Lu3g;
 
     .line 46
     .line 47
-    sget-object v2, Lsze;->E:Lsze;
+    sget-object v2, Lxuh;->y:Lxuh;
 
     .line 48
     .line 49
@@ -1565,11 +1556,11 @@
 
     .line 70
     .line 71
-    new-instance v2, Lse4;
+    new-instance v2, Lng4;
 
     .line 72
     .line 73
-    invoke-direct {v2, p0, v3}, Lse4;-><init>(Lcom/google/firebase/messaging/FirebaseMessaging;B)V
+    invoke-direct {v2, p0, v3}, Lng4;-><init>(Lcom/google/firebase/messaging/FirebaseMessaging;B)V
 
     .line 74
     .line 75
@@ -1627,12 +1618,12 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Lbs;->j(Landroid/content/Context;)V
+    invoke-static {v0}, Lle;->n(Landroid/content/Context;)V
 
     .line 4
     .line 5
     .line 6
-    invoke-static {v0}, Lbs;->k(Landroid/content/Context;)Z
+    invoke-static {v0}, Lle;->p(Landroid/content/Context;)Z
 
     .line 7
     .line 8
@@ -1644,15 +1635,15 @@
 
     .line 11
     .line 12
-    iget-object p0, p0, Lcom/google/firebase/messaging/FirebaseMessaging;->a:Lie4;
+    iget-object p0, p0, Lcom/google/firebase/messaging/FirebaseMessaging;->a:Ldg4;
 
     .line 13
     .line 14
-    const-class v0, Lbk;
+    const-class v0, Ltk;
 
     .line 15
     .line 16
-    invoke-virtual {p0, v0}, Lie4;->b(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Ldg4;->b(Ljava/lang/Class;)Ljava/lang/Object;
 
     .line 17
     .line 18
@@ -1664,7 +1655,7 @@
 
     .line 21
     .line 22
-    invoke-static {}, Lvoe;->a()Z
+    invoke-static {}, Lreh;->a()Z
 
     .line 23
     .line 24
@@ -1676,7 +1667,7 @@
 
     .line 27
     .line 28
-    sget-object p0, Lcom/google/firebase/messaging/FirebaseMessaging;->m:Liu8;
+    sget-object p0, Lcom/google/firebase/messaging/FirebaseMessaging;->m:Lyv8;
 
     .line 29
     .line 30
@@ -1788,11 +1779,11 @@
     move-result-wide v0
 
     .line 17
-    new-instance v3, Lno0;
+    new-instance v3, Lgp0;
 
     .line 18
     .line 19
-    invoke-direct {v3, p0, v0, v1}, Lno0;-><init>(Lcom/google/firebase/messaging/FirebaseMessaging;J)V
+    invoke-direct {v3, p0, v0, v1}, Lgp0;-><init>(Lcom/google/firebase/messaging/FirebaseMessaging;J)V
 
     .line 20
     .line 21
@@ -1831,7 +1822,7 @@
     goto :goto_0
 .end method
 
-.method public final j(Ll30;)Z
+.method public final j(Lk40;)Z
     .locals 9
 
     .line 1
@@ -1842,7 +1833,7 @@
 
     .line 3
     .line 4
-    iget-object v1, p1, Ll30;->b:Ljava/lang/Object;
+    iget-object v1, p1, Lk40;->b:Ljava/lang/Object;
 
     .line 5
     .line 6
@@ -1850,11 +1841,11 @@
 
     .line 7
     .line 8
-    iget-object v2, p0, Lcom/google/firebase/messaging/FirebaseMessaging;->i:Lac7;
+    iget-object v2, p0, Lcom/google/firebase/messaging/FirebaseMessaging;->i:Lpd7;
 
     .line 9
     .line 10
-    invoke-virtual {v2}, Lac7;->a()Ljava/lang/String;
+    invoke-virtual {v2}, Lpd7;->a()Ljava/lang/String;
 
     .line 11
     .line 12
@@ -1870,7 +1861,7 @@
     move-result-wide v3
 
     .line 18
-    iget-wide v5, p1, Ll30;->a:J
+    iget-wide v5, p1, Lk40;->a:J
 
     .line 19
     .line 20
@@ -1890,7 +1881,7 @@
 
     .line 27
     .line 28
-    iget-object p1, p1, Ll30;->c:Ljava/lang/Object;
+    iget-object p1, p1, Lk40;->c:Ljava/lang/Object;
 
     .line 29
     .line 30
@@ -1910,11 +1901,11 @@
 
     .line 37
     .line 38
-    iget-object p1, p0, Lcom/google/firebase/messaging/FirebaseMessaging;->d:Lkj2;
+    iget-object p1, p0, Lcom/google/firebase/messaging/FirebaseMessaging;->d:Lmj2;
 
     .line 39
     .line 40
-    invoke-virtual {p1}, Lkj2;->k()Z
+    invoke-virtual {p1}, Lmj2;->j()Z
 
     .line 41
     .line 42
@@ -1927,15 +1918,15 @@
     .line 45
     .line 46
     :try_start_0
-    iget-object p0, p0, Lcom/google/firebase/messaging/FirebaseMessaging;->j:Lne4;
+    iget-object p0, p0, Lcom/google/firebase/messaging/FirebaseMessaging;->j:Lig4;
 
     .line 47
     .line 48
-    check-cast p0, Lme4;
+    check-cast p0, Lhg4;
 
     .line 49
     .line 50
-    invoke-virtual {p0}, Lme4;->e()Lcom/google/android/gms/tasks/Task;
+    invoke-virtual {p0}, Lhg4;->e()Lcom/google/android/gms/tasks/Task;
 
     .line 51
     .line 52

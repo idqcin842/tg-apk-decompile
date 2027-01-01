@@ -1,74 +1,46 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.os.Build;
+import android.view.View;
+import android.view.WindowInsets;
+import java.util.WeakHashMap;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class l2f {
+public final class l2f implements View.OnApplyWindowInsetsListener {
+
     /* renamed from: a */
-    public vbf mo14590a(bcf bcfVar) {
-        vbf vbfVar;
-        vbf vbfVar2 = vbf.f75688d;
-        synchronized (bcfVar) {
-            vbfVar = bcfVar.f5373b;
-            if (vbfVar != vbfVar2) {
-                bcfVar.f5373b = vbfVar2;
-            }
-        }
-        return vbfVar;
-    }
+    public oof f39549a = null;
 
     /* renamed from: b */
-    public zbf mo14591b(bcf bcfVar) {
-        zbf zbfVar;
-        zbf zbfVar2 = zbf.f89820c;
-        synchronized (bcfVar) {
-            zbfVar = bcfVar.f5374c;
-            if (zbfVar != zbfVar2) {
-                bcfVar.f5374c = zbfVar2;
-            }
-        }
-        return zbfVar;
-    }
+    public final /* synthetic */ View f39550b;
 
     /* renamed from: c */
-    public void mo14592c(zbf zbfVar, zbf zbfVar2) {
-        zbfVar.f89822b = zbfVar2;
+    public final /* synthetic */ ar7 f39551c;
+
+    public l2f(View view, ar7 ar7Var) {
+        this.f39550b = view;
+        this.f39551c = ar7Var;
     }
 
-    /* renamed from: d */
-    public void mo14593d(zbf zbfVar, Thread thread) {
-        zbfVar.f89821a = thread;
-    }
-
-    /* renamed from: e */
-    public boolean mo14594e(bcf bcfVar, vbf vbfVar, vbf vbfVar2) {
-        synchronized (bcfVar) {
-            if (bcfVar.f5373b != vbfVar) {
-                return false;
+    @Override // android.view.View.OnApplyWindowInsetsListener
+    public WindowInsets onApplyWindowInsets(View view, WindowInsets windowInsets) {
+        oof m18765h = oof.m18765h(view, windowInsets);
+        int i = Build.VERSION.SDK_INT;
+        ar7 ar7Var = this.f39551c;
+        if (i < 30) {
+            m2f.m16084a(windowInsets, this.f39550b);
+            if (m18765h.equals(this.f39549a)) {
+                return ar7Var.mo1378P1(view, m18765h).m18771g();
             }
-            bcfVar.f5373b = vbfVar2;
-            return true;
         }
-    }
-
-    /* renamed from: f */
-    public boolean mo14595f(bcf bcfVar, Object obj, Object obj2) {
-        synchronized (bcfVar) {
-            if (bcfVar.f5372a != obj) {
-                return false;
-            }
-            bcfVar.f5372a = obj2;
-            return true;
+        this.f39549a = m18765h;
+        oof mo1378P1 = ar7Var.mo1378P1(view, m18765h);
+        if (i >= 30) {
+            return mo1378P1.m18771g();
         }
-    }
-
-    /* renamed from: g */
-    public boolean mo14596g(bcf bcfVar, zbf zbfVar, zbf zbfVar2) {
-        synchronized (bcfVar) {
-            if (bcfVar.f5374c != zbfVar) {
-                return false;
-            }
-            bcfVar.f5374c = zbfVar2;
-            return true;
-        }
+        WeakHashMap weakHashMap = u2f.f74178a;
+        k2f.m13969c(view);
+        return mo1378P1.m18771g();
     }
 }

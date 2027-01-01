@@ -1,49 +1,74 @@
 package p000;
 
-import java.util.Iterator;
+import java.util.Arrays;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class dh1 implements Iterator {
-
-    /* renamed from: a */
-    public final int f12610a;
+public final class dh1 extends sk5 implements ch1 {
 
     /* renamed from: b */
-    public boolean f12611b;
+    public final String f12083b;
 
     /* renamed from: c */
-    public int f12612c;
+    public final int f12084c;
 
-    public dh1(char c, char c2) {
-        this.f12610a = c2;
-        boolean z = c < c2 || c == c2;
-        this.f12611b = z;
-        this.f12612c = z ? c : c2;
-    }
+    /* renamed from: d */
+    public final int f12085d;
 
-    @Override // java.util.Iterator
-    public final boolean hasNext() {
-        return this.f12611b;
-    }
+    /* renamed from: e */
+    public final long f12086e;
 
-    @Override // java.util.Iterator
-    public final Object next() {
-        int i = this.f12612c;
-        if (i != this.f12610a) {
-            this.f12612c = i + 1;
-        } else {
-            if (!this.f12611b) {
-                ix5.m12223g();
-                return null;
+    /* renamed from: f */
+    public final long f12087f;
+
+    /* renamed from: g */
+    public final sk5[] f12088g;
+
+    public dh1(String str, int i, int i2, long j, long j2, sk5[] sk5VarArr) {
+        super("CHAP");
+        String str2;
+        fhh.m7046f(i <= i2);
+        this.f12083b = str;
+        this.f12084c = i;
+        this.f12085d = i2;
+        int length = sk5VarArr.length;
+        int i3 = 0;
+        while (true) {
+            if (i3 >= length) {
+                str2 = null;
+                break;
             }
-            this.f12611b = false;
+            sk5 sk5Var = sk5VarArr[i3];
+            if (sk5Var instanceof g5e) {
+                g5e g5eVar = (g5e) sk5Var;
+                kn5 kn5Var = g5eVar.f20381c;
+                if (g5eVar.f69692a.equals("TIT2") && !kn5Var.isEmpty()) {
+                    str2 = (String) kn5Var.get(0);
+                    break;
+                }
+            }
+            i3++;
         }
-        return Character.valueOf((char) i);
+        if (str2 != null) {
+            new ox5(null, str2);
+        }
+        this.f12086e = j;
+        this.f12087f = j2;
+        this.f12088g = sk5VarArr;
     }
 
-    @Override // java.util.Iterator
-    public final void remove() {
-        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj == null || dh1.class != obj.getClass()) {
+            return false;
+        }
+        dh1 dh1Var = (dh1) obj;
+        return this.f12084c == dh1Var.f12084c && this.f12085d == dh1Var.f12085d && this.f12086e == dh1Var.f12086e && this.f12087f == dh1Var.f12087f && this.f12083b.equals(dh1Var.f12083b) && Arrays.equals(this.f12088g, dh1Var.f12088g);
+    }
+
+    public final int hashCode() {
+        return this.f12083b.hashCode() + ((((((((527 + this.f12084c) * 31) + this.f12085d) * 31) + ((int) this.f12086e)) * 31) + ((int) this.f12087f)) * 31);
     }
 }

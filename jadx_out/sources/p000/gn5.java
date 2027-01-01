@@ -1,29 +1,35 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class gn5 {
+import java.io.Serializable;
 
-    /* renamed from: a */
-    public final boolean f24517a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class gn5 extends AbstractC1005l3 implements Serializable {
 
     /* renamed from: b */
-    public final int f24518b;
+    public final Object f23226b;
 
     /* renamed from: c */
-    public final int f24519c;
+    public final Object f23227c;
 
-    /* renamed from: d */
-    public final long f24520d;
+    public gn5(Object obj, Object obj2) {
+        super((byte) 0, false);
+        this.f23226b = obj;
+        this.f23227c = obj2;
+    }
 
-    /* renamed from: e */
-    public final long f24521e;
+    @Override // java.util.Map.Entry
+    public final Object getKey() {
+        return this.f23226b;
+    }
 
-    public gn5(int i, int i2, long j, long j2, boolean z) {
-        this.f24517a = z;
-        this.f24518b = i;
-        this.f24519c = i2;
-        this.f24520d = j;
-        this.f24521e = j2;
+    @Override // java.util.Map.Entry
+    public final Object getValue() {
+        return this.f23227c;
+    }
+
+    @Override // p000.AbstractC1005l3, java.util.Map.Entry
+    public final Object setValue(Object obj) {
+        throw new UnsupportedOperationException();
     }
 }

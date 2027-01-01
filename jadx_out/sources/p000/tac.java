@@ -1,42 +1,35 @@
 package p000;
 
-import org.telegram.messenger.MediaController;
-import org.telegram.messenger.VideoEncodingService;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class tac implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class tac extends rac {
+    private int flags;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f69812a;
-
-    /* renamed from: b */
-    public final /* synthetic */ VideoEncodingService f69813b;
-
-    public /* synthetic */ tac(VideoEncodingService videoEncodingService, byte b) {
-        this.f69812a = b;
-        this.f69813b = videoEncodingService;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "savedDialog";
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f69812a;
-        VideoEncodingService videoEncodingService = this.f69813b;
-        switch (b) {
-            case 0:
-                VideoEncodingService videoEncodingService2 = VideoEncodingService.f50165e;
-                videoEncodingService.m18173b();
-                break;
-            default:
-                VideoEncodingService videoEncodingService3 = VideoEncodingService.f50165e;
-                pk6 pk6Var = MediaController.m18040z().f50059b0;
-                if (pk6Var == null) {
-                    videoEncodingService.stopSelf();
-                    break;
-                } else {
-                    videoEncodingService.m18172a(pk6Var);
-                    break;
-                }
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.pinned = TLObject.hasFlag(readInt32, 4);
+        this.peer = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.top_message = inputSerializedData.readInt32(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1115174036);
+        int flag = TLObject.setFlag(this.flags, 4, this.pinned);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.top_message);
     }
 }

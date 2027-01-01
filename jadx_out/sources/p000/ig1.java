@@ -1,82 +1,152 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.view.View;
-import android.widget.FrameLayout;
-import android.widget.LinearLayout;
-import android.widget.TextView;
-import java.text.DecimalFormat;
-import java.text.DecimalFormatSymbols;
-import java.util.Locale;
+import java.util.ArrayList;
+import org.telegram.messenger.Utilities;
+import org.telegram.tgnet.RequestDelegate;
 import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class ig1 extends FrameLayout {
+public final /* synthetic */ class ig1 implements RequestDelegate {
 
     /* renamed from: a */
-    public final ckb f29992a;
+    public final /* synthetic */ byte f30289a;
 
     /* renamed from: b */
-    public final C1061mm f29993b;
+    public final /* synthetic */ boolean f30290b;
 
     /* renamed from: c */
-    public final TextView f29994c;
+    public final /* synthetic */ Object f30291c;
 
     /* renamed from: d */
-    public final TextView f29995d;
+    public final /* synthetic */ Object f30292d;
 
-    /* renamed from: e */
-    public final DecimalFormat f29996e;
-
-    /* renamed from: f */
-    public boolean f29997f;
-
-    public ig1(Context context, ckb ckbVar) {
-        super(context);
-        this.f29992a = ckbVar;
-        LinearLayout m26549i = ug9.m26549i(context, 1);
-        addView(m26549i, ame.m1237d(-1, -2.0f, zk7.f90513C1, 17.0f, 9.0f, 130.0f, 9.0f));
-        TextView textView = new TextView(context);
-        this.f29994c = textView;
-        textView.setTextSize(1, 16.0f);
-        elb.m6694W(textView, gkb.f23207G6, ckbVar);
-        m26549i.addView(textView, ame.m1248o(-1, -2));
-        TextView textView2 = new TextView(context);
-        this.f29995d = textView2;
-        textView2.setTextSize(1, 13.0f);
-        elb.m6694W(textView2, gkb.f24244y6, ckbVar);
-        m26549i.addView(textView2, ame.m1244k(0.0f, 4.0f, 0.0f, 0.0f, -1, -2));
-        C1061mm c1061mm = new C1061mm(context);
-        this.f29993b = c1061mm;
-        c1061mm.setTypeface(AbstractC1097nl.m16785o());
-        c1061mm.setTextSize(1, 13.0f);
-        addView(c1061mm, ame.m1237d(-2, -2.0f, 21, 0.0f, 0.0f, 18.0f, 0.0f));
-        DecimalFormatSymbols decimalFormatSymbols = new DecimalFormatSymbols(Locale.US);
-        decimalFormatSymbols.setDecimalSeparator('.');
-        DecimalFormat decimalFormat = new DecimalFormat("#.##", decimalFormatSymbols);
-        this.f29996e = decimalFormat;
-        decimalFormat.setMinimumFractionDigits(2);
-        decimalFormat.setMaximumFractionDigits(12);
-        decimalFormat.setGroupingUsed(false);
+    public /* synthetic */ ig1(Object obj, Object obj2, boolean z, byte b) {
+        this.f30289a = b;
+        this.f30291c = obj;
+        this.f30292d = obj2;
+        this.f30290b = z;
     }
 
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        super.onDraw(canvas);
-        if (this.f29997f) {
-            ckb ckbVar = this.f29992a;
-            Paint mo2988e = ckbVar != null ? ckbVar.mo2988e("paintDivider") : gkb.f23878j0;
-            if (mo2988e != null) {
-                canvas.drawLine(s76.f65639a0 ? 0.0f : AbstractC1097nl.m16645M(17.0f), getMeasuredHeight() - 1, getMeasuredWidth() - (s76.f65639a0 ? AbstractC1097nl.m16645M(17.0f) : 0), getMeasuredHeight() - 1, mo2988e);
-            }
+    @Override // org.telegram.tgnet.RequestDelegate
+    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
+        oob oobVar;
+        int i = 0;
+        switch (this.f30289a) {
+            case 0:
+                AbstractC0361gm.m8909h3(new q87(this.f30291c, (Object) tL_error, (Object) tLObject, this.f30292d, this.f30290b, (byte) 6));
+                break;
+            case 1:
+                AbstractC0361gm.m8909h3(new RunnableC1795zh(this.f30291c, this.f30290b, (Object) tLObject, this.f30292d, (byte) 12));
+                break;
+            case 2:
+                AbstractC0361gm.m8909h3(new q87(this.f30291c, (Object) tL_error, (Object) tLObject, this.f30292d, this.f30290b, (byte) 8));
+                break;
+            case 3:
+                AbstractC0361gm.m8909h3(new RunnableC1795zh(this.f30291c, (Object) tLObject, this.f30292d, this.f30290b, (byte) 16));
+                break;
+            case 4:
+                AbstractC0361gm.m8909h3(new RunnableC1795zh(this.f30291c, (Object) tLObject, this.f30292d, this.f30290b, (byte) 19));
+                break;
+            case 5:
+                ki6 ki6Var = (ki6) this.f30291c;
+                oob oobVar2 = (oob) this.f30292d;
+                boolean z = this.f30290b;
+                if (tL_error == null) {
+                    m0d m0dVar = (m0d) tLObject;
+                    if (m0dVar.invites.size() > 0 && oobVar2 != null) {
+                        while (i < m0dVar.invites.size()) {
+                            if (m0dVar.invites.get(i).link.equals(oobVar2.link)) {
+                                oobVar = m0dVar.invites.remove(i);
+                                AbstractC0361gm.m8909h3(new zh6(ki6Var, oobVar, tL_error, tLObject, z, (byte) 1));
+                                break;
+                            } else {
+                                i++;
+                            }
+                        }
+                    }
+                }
+                oobVar = null;
+                AbstractC0361gm.m8909h3(new zh6(ki6Var, oobVar, tL_error, tLObject, z, (byte) 1));
+            case 6:
+                AbstractC0361gm.m8909h3(new RunnableC1795zh((dq6) this.f30291c, tL_error, tLObject, (String) this.f30292d, this.f30290b));
+                break;
+            case 7:
+                AbstractC0361gm.m8909h3(new RunnableC1795zh(this.f30291c, (Object) tLObject, this.f30292d, this.f30290b, (byte) 26));
+                break;
+            case 8:
+                ra7 ra7Var = (ra7) this.f30291c;
+                boolean z2 = this.f30290b;
+                zhd zhdVar = (zhd) this.f30292d;
+                ra7Var.getClass();
+                AbstractC0361gm.m8909h3(new RunnableC1795zh((Object) ra7Var, (Object) tLObject, z2, (Object) zhdVar, (byte) 28));
+                break;
+            case 9:
+                AbstractC0361gm.m8909h3(new tp6(this.f30291c, this.f30290b, this.f30292d, (byte) 1));
+                break;
+            case 10:
+                AbstractC0361gm.m8909h3(new v97(this.f30291c, this.f30292d, (Object) tLObject, this.f30290b, (byte) 0));
+                break;
+            case 11:
+                AbstractC0361gm.m8909h3(new v97(this.f30291c, this.f30292d, (Object) tLObject, this.f30290b, (byte) 2));
+                break;
+            case 12:
+                gl7 gl7Var = (gl7) this.f30291c;
+                sj1 sj1Var = (sj1) this.f30292d;
+                boolean z3 = this.f30290b;
+                gl7Var.getClass();
+                AbstractC0361gm.m8909h3(new v97((Object) gl7Var, tLObject, (Object) sj1Var, z3, (byte) 4));
+                break;
+            case 13:
+                AbstractC0361gm.m8909h3(new q87(this.f30291c, (Object) tL_error, this.f30290b, (Object) tLObject, this.f30292d, (byte) 16));
+                break;
+            case 14:
+                AbstractC0361gm.m8909h3(new tp6(this.f30291c, this.f30292d, this.f30290b, (byte) 22));
+                break;
+            case 15:
+                hu9 hu9Var = (hu9) this.f30291c;
+                String str = (String) this.f30292d;
+                boolean z4 = this.f30290b;
+                jg6 jg6Var = hu9Var.f28221h;
+                ArrayList arrayList = hu9Var.f28220g;
+                int i2 = hu9Var.f28226m;
+                if (tL_error == null) {
+                    fvc fvcVar = (fvc) tLObject;
+                    hu9Var.f28227n = str.toLowerCase();
+                    ra7.m25539w1(i2).m25805q4(fvcVar.users, false);
+                    ra7.m25539w1(i2).m25764j4(fvcVar.chats, false);
+                    arrayList.clear();
+                    jg6Var.m13130b();
+                    arrayList.addAll(fvcVar.participants);
+                    long m27344e = sue.m27337h(i2).m27344e();
+                    int size = fvcVar.participants.size();
+                    while (i < size) {
+                        TLRPC.ChannelParticipant channelParticipant = fvcVar.participants.get(i);
+                        long m9636G1 = h27.m9636G1(channelParticipant.peer);
+                        if (z4 || m9636G1 != m27344e) {
+                            jg6Var.m13139k(m9636G1, channelParticipant);
+                        } else {
+                            arrayList.remove(channelParticipant);
+                        }
+                        i++;
+                    }
+                    break;
+                }
+                break;
+            case 16:
+                Utilities.f52010d.m31119b(new q87((yha) this.f30291c, this.f30290b, tLObject, tL_error, (tha) this.f30292d));
+                break;
+            default:
+                AbstractC0361gm.m8909h3(new v97((a1b) this.f30291c, tLObject, this.f30290b, (DialogC1643ve) this.f30292d));
+                break;
         }
     }
 
-    @Override // android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), i2);
+    public /* synthetic */ ig1(Object obj, boolean z, Object obj2, byte b) {
+        this.f30289a = b;
+        this.f30291c = obj;
+        this.f30290b = z;
+        this.f30292d = obj2;
     }
 }

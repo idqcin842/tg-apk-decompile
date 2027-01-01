@@ -1,61 +1,97 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class lcc {
-
-    /* renamed from: d */
-    public static final lcc f39062d = new lcc(0, 0);
-
-    /* renamed from: e */
-    public static final String f39063e;
-
-    /* renamed from: f */
-    public static final String f39064f;
-
-    /* renamed from: g */
-    public static final String f39065g;
-
-    /* renamed from: a */
-    public final int f39066a;
-
-    /* renamed from: b */
-    public final int f39067b;
-
-    /* renamed from: c */
-    public final float f39068c;
-
-    static {
-        String str = m8c.f41573a;
-        f39063e = "0";
-        f39064f = "1";
-        f39065g = "3";
-    }
-
-    public lcc(float f, int i, int i2) {
-        this.f39066a = i;
-        this.f39067b = i2;
-        this.f39068c = f;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+public abstract class lcc extends TLObject {
+    public static lcc TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
+        TLObject vccVar;
+        switch (i) {
+            case -1997373508:
+                vccVar = new vcc();
+                break;
+            case TLRPC.TL_sendMessageUploadDocumentAction_old.constructor /* -1884362354 */:
+                vccVar = new TLRPC.TL_sendMessageUploadDocumentAction_old();
+                break;
+            case TLRPC.TL_sendMessageUploadVideoAction_old.constructor /* -1845219337 */:
+                vccVar = new TLRPC.TL_sendMessageUploadVideoAction_old();
+                break;
+            case TLRPC.TL_sendMessageUploadPhotoAction_old.constructor /* -1727382502 */:
+                vccVar = new TLRPC.TL_sendMessageUploadPhotoAction_old();
+                break;
+            case -1584933265:
+                vccVar = new wcc();
+                break;
+            case cdc.constructor /* -1441998364 */:
+                vccVar = new cdc();
+                break;
+            case -1336228175:
+                vccVar = new occ();
+                break;
+            case -1234857938:
+                vccVar = new qcc();
+                break;
+            case TLRPC.TL_sendMessageUploadRoundAction_layer66.constructor /* -1150187996 */:
+                vccVar = new TLRPC.TL_sendMessageUploadRoundAction_layer66();
+                break;
+            case ddc.constructor /* -774682074 */:
+                vccVar = new ddc();
+                break;
+            case -718310409:
+                vccVar = new ucc();
+                break;
+            case -651419003:
+                vccVar = new gdc();
+                break;
+            case -606432698:
+                vccVar = new tcc();
+                break;
+            case -580219064:
+                vccVar = new rcc();
+                break;
+            case TLRPC.TL_sendMessageUploadAudioAction_old.constructor /* -424899985 */:
+                vccVar = new TLRPC.TL_sendMessageUploadAudioAction_old();
+                break;
+            case fdc.constructor /* -378127636 */:
+                vccVar = new fdc();
+                break;
+            case bdc.constructor /* -212740181 */:
+                vccVar = new bdc();
+                break;
+            case -67566928:
+                vccVar = new ycc();
+                break;
+            case -44119819:
+                vccVar = new mcc();
+                break;
+            case 381645902:
+                vccVar = new adc();
+                break;
+            case 393186209:
+                vccVar = new scc();
+                break;
+            case edc.constructor /* 608050278 */:
+                vccVar = new edc();
+                break;
+            case 630664139:
+                vccVar = new pcc();
+                break;
+            case 909162586:
+                vccVar = new zcc();
+                break;
+            case 1381386387:
+                vccVar = new xcc();
+                break;
+            case 1653390447:
+                vccVar = new ncc();
+                break;
+            default:
+                vccVar = null;
+                break;
         }
-        if (obj instanceof lcc) {
-            lcc lccVar = (lcc) obj;
-            if (this.f39066a == lccVar.f39066a && this.f39067b == lccVar.f39067b && this.f39068c == lccVar.f39068c) {
-                return true;
-            }
-        }
-        return false;
-    }
-
-    public final int hashCode() {
-        return Float.floatToRawIntBits(this.f39068c) + ((((zk7.f90802t3 + this.f39066a) * 31) + this.f39067b) * 31);
-    }
-
-    public lcc(int i, int i2) {
-        this(1.0f, i, i2);
+        return (lcc) TLObject.TLdeserialize("SendMessageAction", vccVar, inputSerializedData, i, z);
     }
 }

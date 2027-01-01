@@ -1,46 +1,63 @@
 package p000;
 
-import android.content.Context;
-import android.view.MotionEvent;
-import org.telegram.p006ui.ActionBar.C1223a;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Path;
+import android.graphics.RectF;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class iv0 extends C1223a {
+public final class iv0 {
 
-    /* renamed from: I1 */
-    public final /* synthetic */ fja f31309I1;
+    /* renamed from: a */
+    public final mv0 f31313a;
 
-    /* renamed from: J1 */
-    public final /* synthetic */ mv0 f31310J1;
+    /* renamed from: b */
+    public final RectF f31314b = new RectF();
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public iv0(mv0 mv0Var, Context context, fja fjaVar) {
-        super(context, null);
-        this.f31310J1 = mv0Var;
-        this.f31309I1 = fjaVar;
+    /* renamed from: c */
+    public final float[] f31315c = new float[8];
+
+    /* renamed from: d */
+    private final Path f31316d = new Path();
+
+    /* renamed from: e */
+    public final Paint f31317e = new Paint(1);
+
+    public iv0(mv0 mv0Var) {
+        this.f31313a = mv0Var;
     }
 
-    @Override // org.telegram.p006ui.ActionBar.C1223a, android.view.ViewGroup, android.view.View
-    public final boolean dispatchTouchEvent(MotionEvent motionEvent) {
-        mv0 mv0Var = this.f31310J1;
-        if (mv0Var.f43451B1 && mv0Var.f43452C1) {
-            return false;
+    /* renamed from: a */
+    public final void m12098a(Canvas canvas, boolean z, boolean z2, int i, float f) {
+        mv0 mv0Var = this.f31313a;
+        int i2 = (int) ((z2 ? 0 : (int) mv0Var.f45082K) * f);
+        int m8796M = AbstractC0361gm.m8796M(10.0f) * Math.min(1, i2 / AbstractC0361gm.m8796M(60.0f));
+        if (i2 <= 0) {
+            return;
         }
-        return super.dispatchTouchEvent(motionEvent);
-    }
-
-    @Override // android.view.View
-    public final void setAlpha(float f) {
-        if (getAlpha() != f) {
-            super.setAlpha(f);
-            this.f31309I1.invalidate();
+        float[] fArr = this.f31315c;
+        fArr[3] = 0.0f;
+        fArr[2] = 0.0f;
+        fArr[1] = 0.0f;
+        fArr[0] = 0.0f;
+        float f2 = m8796M;
+        fArr[7] = f2;
+        fArr[6] = f2;
+        fArr[5] = f2;
+        fArr[4] = f2;
+        this.f31316d.rewind();
+        float y = (mv0Var.getY() + mv0Var.getHeight()) - i2;
+        RectF rectF = this.f31314b;
+        rectF.set(0.0f, 0.0f, i, y);
+        this.f31316d.addRoundRect(rectF, fArr, Path.Direction.CW);
+        Paint paint = this.f31317e;
+        paint.setAlpha(0);
+        if (z) {
+            paint.setShadowLayer(AbstractC0361gm.m8796M(2.0f), 0.0f, AbstractC0361gm.m8796M(1.0f), TLObject.FLAG_28);
+            canvas.drawPath(this.f31316d, paint);
         }
-    }
-
-    @Override // android.view.View
-    public final void setTag(Object obj) {
-        super.setTag(obj);
-        this.f31310J1.m15927Q0();
+        canvas.clipPath(this.f31316d);
     }
 }

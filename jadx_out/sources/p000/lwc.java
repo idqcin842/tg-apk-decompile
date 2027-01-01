@@ -1,22 +1,11 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.util.ArrayList;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class lwc implements Comparable {
-
-    /* renamed from: a */
-    public final int f40624a;
-
-    /* renamed from: b */
-    public final hwc f40625b;
-
-    public lwc(int i, hwc hwcVar) {
-        this.f40624a = i;
-        this.f40625b = hwcVar;
-    }
-
-    @Override // java.lang.Comparable
-    public final int compareTo(Object obj) {
-        return Integer.compare(this.f40624a, ((lwc) obj).f40624a);
-    }
+public abstract class lwc extends TLObject {
+    public long hash;
+    public ArrayList<kob> messages = new ArrayList<>();
 }

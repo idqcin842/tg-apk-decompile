@@ -1,144 +1,93 @@
 package p000;
 
 import android.content.Context;
-import android.graphics.PorterDuff;
-import android.graphics.drawable.Drawable;
+import android.graphics.Typeface;
+import android.text.TextUtils;
 import android.widget.ImageView;
 import android.widget.TextView;
-import java.util.HashSet;
-import org.telegram.messenger.web.R;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class qz0 extends my0 implements zjb {
+public class qz0 extends fz0 {
 
     /* renamed from: a */
-    public final ckb f61727a;
+    public final x09 f64242a;
 
     /* renamed from: b */
-    public Runnable f61728b;
+    public TextView f64243b;
 
     /* renamed from: c */
-    public Runnable f61729c;
+    public int f64244c;
 
-    /* renamed from: d */
-    public sz0 f61730d;
+    public qz0(Context context, s7e s7eVar) {
+        super(context, s7eVar);
+        x09 x09Var = new x09(context);
+        this.f64242a = x09Var;
+        x09Var.setScaleType(ImageView.ScaleType.CENTER);
+        addView(x09Var, zch.m33992h(56.0f, 48.0f, 8388627));
+        C0285ek c0285ek = new C0285ek(context, null, (byte) 2);
+        c0285ek.setDisablePaddingsOffset(true);
+        this.f64243b = c0285ek;
+        xm7.m32093i(c0285ek);
+        this.f64243b.setSingleLine();
+        this.f64243b.setTypeface(Typeface.SANS_SERIF);
+        this.f64243b.setTextSize(1, 15.0f);
+        this.f64243b.setEllipsize(TextUtils.TruncateAt.END);
+        this.f64243b.setPadding(0, AbstractC0361gm.m8796M(8.0f), 0, AbstractC0361gm.m8796M(8.0f));
+        addView(this.f64243b, zch.m33993i(-2.0f, -2.0f, 8388627, 56.0f, 0.0f, 16.0f, 0.0f));
+        z8e.m33870F(this.f64243b, w7e.f81909pj, s7eVar);
+        setTextColor(getThemedColor(w7e.f81933qj));
+        setBackground(getThemedColor(w7e.f81885oj));
+    }
 
-    /* renamed from: e */
-    public final TextView f61731e;
+    /* renamed from: g */
+    public final void m25170g(int i, int i2, int i3, String... strArr) {
+        x09 x09Var = this.f64242a;
+        x09Var.m31483f(i, i2, i3, null);
+        for (String str : strArr) {
+            x09Var.m31485h(this.f64244c, str);
+        }
+    }
 
-    /* renamed from: f */
-    public boolean f61732f;
+    @Override // p000.oz0
+    public CharSequence getAccessibilityText() {
+        return this.f64243b.getText();
+    }
 
     /* renamed from: h */
-    public final Drawable f61733h;
-
-    /* renamed from: n */
-    public final Drawable f61734n;
-
-    public qz0(ckb ckbVar, Context context, boolean z, boolean z2) {
-        super(context);
-        float f;
-        this.f61727a = ckbVar;
-        int i = gkb.f24185vj;
-        int mo2993j = ckbVar != null ? ckbVar.mo2993j(i) : gkb.m9656x0(null, i, false);
-        if (z) {
-            TextView textView = new TextView(context);
-            this.f61731e = textView;
-            textView.setBackground(gkb.m9602f0((mo2993j & 16777215) | 419430400, 7, -1));
-            this.f61733h = textView.getBackground();
-            op2.m17885r(textView, 1, 14.0f);
-            bi8.m2833v(textView, i, ckbVar, null, 2131743415);
-            textView.setGravity(16);
-            float f2 = z2 ? 34.0f : 12.0f;
-            if (s76.f65639a0) {
-                f = 12.0f;
-            } else {
-                f = f2;
-                f2 = 12.0f;
-            }
-            hwe.m11153a(textView, f, 8.0f, f2, 8.0f);
-            addView(textView, ame.m1242i(-2.0f, -2.0f, 16, 8.0f, 0.0f, 8.0f, 0.0f));
-        }
-        if (z2) {
-            ImageView imageView = new ImageView(getContext());
-            imageView.setImageResource(R.drawable.chats_undo);
-            elb.m6717r(imageView, i, ckbVar, PorterDuff.Mode.MULTIPLY);
-            if (!z) {
-                imageView.setBackground(gkb.m9602f0((mo2993j & 16777215) | 419430400, 1, -1));
-                this.f61734n = imageView.getBackground();
-            }
-            hwe.m11153a(imageView, 0.0f, 12.0f, 0.0f, 12.0f);
-            addView(imageView, ame.m1241h(56.0f, 48.0f, 16));
-        }
-        setOnClickListener(new ViewOnClickListenerC0377h1(this, (byte) 24));
+    public final void m25171h(int i, String... strArr) {
+        m25170g(i, 32, 32, strArr);
     }
 
-    @Override // p000.ry0
-    /* renamed from: c */
-    public final void mo21484c() {
-        this.f61730d = null;
-        Runnable runnable = this.f61729c;
-        if (runnable == null || this.f61732f) {
-            return;
-        }
-        runnable.run();
-    }
-
-    @Override // p000.ry0
-    /* renamed from: d */
-    public final void mo21485d(sz0 sz0Var) {
-        this.f61730d = sz0Var;
-    }
-
-    /* renamed from: e */
-    public final void m23156e(String str) {
-        TextView textView = this.f61731e;
-        if (textView != null) {
-            textView.setText(str);
+    /* renamed from: i */
+    public final void m25172i(TLRPC.Document document, String... strArr) {
+        x09 x09Var = this.f64242a;
+        x09Var.setAutoRepeat(true);
+        x09Var.m31484g(36, 36, document);
+        for (String str : strArr) {
+            x09Var.m31485h(this.f64244c, str);
         }
     }
 
-    /* renamed from: f */
-    public final void m23157f() {
-        if (this.f61730d != null) {
-            this.f61732f = true;
-            Runnable runnable = this.f61728b;
-            if (runnable != null) {
-                runnable.run();
-            }
-            sz0 sz0Var = this.f61730d;
-            if (sz0Var != null) {
-                sz0Var.m25311b();
-            }
-        }
+    @Override // p000.oz0
+    public final void onShow() {
+        super.onShow();
+        this.f64242a.m31481d();
     }
 
-    @Override // p000.zjb
-    public final void updateColors() {
-        Drawable drawable;
-        try {
-            int i = gkb.f24185vj;
-            ckb ckbVar = this.f61727a;
-            int mo2993j = ((ckbVar != null ? ckbVar.mo2993j(i) : gkb.m9656x0(null, i, false)) & 16777215) | 419430400;
-            TextView textView = this.f61731e;
-            if (textView != null && (drawable = this.f61733h) != null && textView.getBackground() == drawable) {
-                gkb.m9542H1(drawable, mo2993j, true);
-            }
-            Drawable drawable2 = this.f61734n;
-            if (drawable2 != null) {
-                gkb.m9542H1(drawable2, mo2993j, true);
-            }
-        } catch (Exception e) {
-            f84.m7252g(e);
-        }
+    public void setIconPaddingBottom(int i) {
+        this.f64242a.setLayoutParams(zch.m33993i(56.0f, 48 - i, 8388627, 0.0f, 0.0f, 0.0f, i));
     }
 
-    @Override // p000.zjb
-    public final void addColorKeys(HashSet hashSet) {
+    public void setTextColor(int i) {
+        this.f64244c = i;
+        this.f64243b.setTextColor(i);
     }
 
-    public qz0(ckb ckbVar, Context context, boolean z) {
-        this(ckbVar, context, z, !z);
+    public qz0(int i, int i2, s7e s7eVar, Context context) {
+        this(context, s7eVar);
+        setBackground(i);
+        setTextColor(i2);
     }
 }

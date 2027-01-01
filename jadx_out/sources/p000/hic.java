@@ -1,45 +1,75 @@
 package p000;
 
-import org.telegram.messenger.voip.VoIPService;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class hic implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class hic extends rhc {
+    public long actor_id;
+    public long channel_id;
+    public int date;
+    private int flags;
+    public oob invite;
+    public TLRPC.ChannelParticipant new_participant;
+    public TLRPC.ChannelParticipant prev_participant;
+    public int qts;
+    public long user_id;
+    public boolean via_chatlist;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f27189a;
-
-    /* renamed from: b */
-    public final /* synthetic */ VoIPService f27190b;
-
-    public /* synthetic */ hic(VoIPService voIPService, byte b) {
-        this.f27189a = b;
-        this.f27190b = voIPService;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateChannelParticipant";
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f27189a;
-        VoIPService voIPService = this.f27190b;
-        switch (b) {
-            case 0:
-                voIPService.destroyConverting();
-                break;
-            case 1:
-                voIPService.lambda$updateConnectionState$79();
-                break;
-            case 2:
-                voIPService.lambda$updateConnectionState$80();
-                break;
-            case 3:
-                voIPService.lambda$playConnectedSound$85();
-                break;
-            case 4:
-                voIPService.lambda$onConnectionStateChanged$114();
-                break;
-            default:
-                voIPService.lambda$onConnectionStateChanged$115();
-                break;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.via_chatlist = TLObject.hasFlag(readInt32, 8);
+        this.channel_id = inputSerializedData.readInt64(z);
+        this.date = inputSerializedData.readInt32(z);
+        this.actor_id = inputSerializedData.readInt64(z);
+        this.user_id = inputSerializedData.readInt64(z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.prev_participant = TLRPC.ChannelParticipant.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
         }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.new_participant = TLRPC.ChannelParticipant.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.invite = oob.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        this.qts = inputSerializedData.readInt32(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1738720581);
+        int flag = TLObject.setFlag(this.flags, 8, this.via_chatlist);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 1, this.prev_participant != null);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 2, this.new_participant != null);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 4, this.invite != null);
+        this.flags = flag4;
+        outputSerializedData.writeInt32(flag4);
+        outputSerializedData.writeInt64(this.channel_id);
+        outputSerializedData.writeInt32(this.date);
+        outputSerializedData.writeInt64(this.actor_id);
+        outputSerializedData.writeInt64(this.user_id);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.prev_participant.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.new_participant.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.invite.serializeToStream(outputSerializedData);
+        }
+        outputSerializedData.writeInt32(this.qts);
     }
 }

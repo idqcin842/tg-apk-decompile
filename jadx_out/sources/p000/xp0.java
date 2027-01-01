@@ -1,110 +1,177 @@
 package p000;
 
 import android.content.Context;
-import android.widget.FrameLayout;
-import java.util.ArrayList;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.tgnet.ConnectionsManager;
-import org.telegram.tgnet.p005tl.TL_stars;
+import android.graphics.Canvas;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class xp0 extends FrameLayout {
+public final class xp0 extends g92 {
 
-    /* renamed from: a */
-    public final int f84525a;
-
-    /* renamed from: b */
-    public final ArrayList f84526b;
-
-    /* renamed from: c */
-    public final u5c f84527c;
-
-    /* renamed from: d */
-    public String f84528d;
-
-    /* renamed from: e */
-    public boolean f84529e;
-
-    /* renamed from: f */
-    public boolean f84530f;
-
-    /* renamed from: h */
-    public boolean f84531h;
-
-    /* renamed from: n */
-    public final q00 f84532n;
-
-    /* renamed from: r */
-    public final /* synthetic */ yp0 f84533r;
+    /* renamed from: Ke */
+    public final /* synthetic */ byte f87022Ke;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public xp0(yp0 yp0Var, Context context, int i) {
-        super(context);
-        int i2;
-        ckb ckbVar;
-        wu4 wu4Var;
-        this.f84533r = yp0Var;
-        this.f84526b = new ArrayList();
-        this.f84528d = "";
-        this.f84532n = new q00(this, (byte) 29);
-        this.f84525a = i;
-        setClipChildren(false);
-        setClipToPadding(false);
-        i2 = ((AbstractC1227e) yp0Var).currentAccount;
-        int classGuid = yp0Var.getClassGuid();
-        C0112c c0112c = new C0112c(this, (byte) 18);
-        fe0 fe0Var = new fe0(this, (byte) 12);
-        ckbVar = ((AbstractC1227e) yp0Var).resourceProvider;
-        u5c u5cVar = new u5c(context, i2, classGuid, true, c0112c, fe0Var, null, ckbVar);
-        this.f84527c = u5cVar;
-        u5cVar.mo10134z1(AbstractC1097nl.m16645M(12.0f), AbstractC1097nl.m16645M(16.0f), false);
-        u5cVar.f72326h3.f56200r = false;
-        u5cVar.setCaptureSectionsDecoratorAllowed(true);
-        u5cVar.setClipToPadding(false);
-        u5cVar.setOverScrollMode(0);
-        addView(u5cVar, ame.m1236c(-1.0f, -1));
-        wu4Var = ((AbstractC1227e) yp0Var).glassEngine;
-        wu4Var.m29806b(u5cVar);
-        u5cVar.m1578j(new C1744y(this, (byte) 8));
+    public /* synthetic */ xp0(Context context, int i, boolean z, iv6 iv6Var, s7e s7eVar) {
+        super(context, i, z, iv6Var, s7eVar);
+        this.f87022Ke = (byte) 1;
     }
 
-    /* renamed from: a */
-    public final void m30897a() {
-        int i;
-        int i2;
-        int i3;
-        yp0 yp0Var = this.f84533r;
-        if (yp0Var.f87869P || this.f84529e || this.f84530f || this.f84531h) {
-            return;
+    @Override // p000.g92
+    /* renamed from: K2 */
+    public final boolean mo7882K2() {
+        switch (this.f87022Ke) {
+            case 0:
+                return false;
+            default:
+                return super.mo7882K2();
         }
-        this.f84529e = true;
-        TL_stars.TL_payments_getStarsTransactions tL_payments_getStarsTransactions = new TL_stars.TL_payments_getStarsTransactions();
-        tL_payments_getStarsTransactions.ton = true;
-        int i4 = this.f84525a;
-        tL_payments_getStarsTransactions.inbound = i4 == 1;
-        tL_payments_getStarsTransactions.outbound = i4 == 2;
-        i = ((AbstractC1227e) yp0Var).currentAccount;
-        tL_payments_getStarsTransactions.peer = d97.m5125s1(i).m5344j1(yp0Var.f87882b);
-        String str = this.f84528d;
-        tL_payments_getStarsTransactions.offset = str;
-        tL_payments_getStarsTransactions.limit = 20;
-        this.f84527c.f72326h3.mo21494O(false);
-        i2 = ((AbstractC1227e) yp0Var).currentAccount;
-        int sendRequest = ConnectionsManager.getInstance(i2).sendRequest(tL_payments_getStarsTransactions, new C1692wl(this, str, (byte) 6));
-        i3 = ((AbstractC1227e) yp0Var).currentAccount;
-        ConnectionsManager.getInstance(i3).bindRequestToGuid(sendRequest, yp0Var.getClassGuid());
     }
 
-    @Override // android.view.ViewGroup, android.view.View
-    public final void onAttachedToWindow() {
-        super.onAttachedToWindow();
-        post(this.f84532n);
+    @Override // p000.g92
+    /* renamed from: M3 */
+    public final void mo7893M3(h27 h27Var, c27 c27Var, boolean z, boolean z2, boolean z3) {
+        switch (this.f87022Ke) {
+            case 2:
+                gca.m8242z();
+                try {
+                    mo7898N3(h27Var, c27Var, z, z2, z3, false);
+                    return;
+                } finally {
+                }
+            case 3:
+                gca.m8242z();
+                try {
+                    mo7898N3(h27Var, c27Var, z, z2, z3, false);
+                    return;
+                } finally {
+                }
+            default:
+                super.mo7893M3(h27Var, c27Var, z, z2, z3);
+                return;
+        }
     }
 
-    @Override // android.view.ViewGroup, android.view.View
-    public final void onDetachedFromWindow() {
-        removeCallbacks(this.f84532n);
-        super.onDetachedFromWindow();
+    @Override // android.view.View
+    public final void draw(Canvas canvas) {
+        switch (this.f87022Ke) {
+            case 2:
+                gca.m8242z();
+                try {
+                    super.draw(canvas);
+                    return;
+                } finally {
+                }
+            case 3:
+                gca.m8242z();
+                try {
+                    super.draw(canvas);
+                    return;
+                } finally {
+                }
+            default:
+                super.draw(canvas);
+                return;
+        }
+    }
+
+    @Override // p000.g92
+    public final int getParentWidth() {
+        int i;
+        int m8796M;
+        switch (this.f87022Ke) {
+            case 2:
+                if (getMeasuredWidth() != 0) {
+                    i = getMeasuredWidth();
+                    m8796M = AbstractC0361gm.m8796M(24.0f);
+                } else {
+                    i = AbstractC0361gm.f23080q.x;
+                    m8796M = AbstractC0361gm.m8796M(24.0f);
+                }
+                return i - m8796M;
+            case 3:
+                return tj8.m27882E(128.0f, AbstractC0361gm.f23080q.x, 2);
+            default:
+                return super.getParentWidth();
+        }
+    }
+
+    @Override // android.view.View
+    public final boolean isPressed() {
+        switch (this.f87022Ke) {
+            case 1:
+            case 2:
+            case 3:
+                return false;
+            default:
+                return super.isPressed();
+        }
+    }
+
+    @Override // p000.g92, android.view.ViewGroup, android.view.View
+    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
+        switch (this.f87022Ke) {
+            case 2:
+                gca.m8242z();
+                try {
+                    super.onLayout(z, i, i2, i3, i4);
+                    return;
+                } finally {
+                }
+            case 3:
+                gca.m8242z();
+                try {
+                    super.onLayout(z, i, i2, i3, i4);
+                    return;
+                } finally {
+                }
+            default:
+                super.onLayout(z, i, i2, i3, i4);
+                return;
+        }
+    }
+
+    @Override // p000.g92, android.view.View
+    public final void onMeasure(int i, int i2) {
+        switch (this.f87022Ke) {
+            case 2:
+                gca.m8242z();
+                try {
+                    super.onMeasure(i, i2);
+                    return;
+                } finally {
+                }
+            case 3:
+                gca.m8242z();
+                try {
+                    super.onMeasure(i, i2);
+                    return;
+                } finally {
+                }
+            default:
+                super.onMeasure(i, i2);
+                return;
+        }
+    }
+
+    @Override // p000.g92
+    /* renamed from: w4 */
+    public final void mo8062w4() {
+        switch (this.f87022Ke) {
+            case 3:
+                break;
+            default:
+                super.mo8062w4();
+                break;
+        }
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ xp0(Context context, int i, byte b) {
+        super(context, i);
+        this.f87022Ke = b;
+    }
+
+    /* renamed from: A4 */
+    private final void m32137A4() {
     }
 }

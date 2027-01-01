@@ -1,128 +1,121 @@
 package p000;
 
+import android.content.Context;
 import android.content.SharedPreferences;
-import java.util.ArrayList;
+import android.os.Build;
+import java.io.File;
 import java.util.Iterator;
-import java.util.List;
+import java.util.LinkedHashSet;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class p23 extends hcb implements tn4 {
+public final class p23 extends ucb implements hp4 {
 
     /* renamed from: a */
-    public Iterator f55941a;
+    public final /* synthetic */ byte f57768a;
 
     /* renamed from: b */
-    public wfa f55942b;
+    public boolean f57769b;
 
     /* renamed from: c */
-    public Object f55943c;
-
-    /* renamed from: d */
-    public byte f55944d;
-
-    /* renamed from: e */
-    public /* synthetic */ Object f55945e;
-
-    /* renamed from: f */
-    public final /* synthetic */ List f55946f;
-
-    /* renamed from: h */
-    public final /* synthetic */ ArrayList f55947h;
+    public final /* synthetic */ Object f57770c;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public p23(List list, ArrayList arrayList, ju2 ju2Var) {
-        super(2, ju2Var);
-        this.f55946f = list;
-        this.f55947h = arrayList;
+    public /* synthetic */ p23(Object obj, ju2 ju2Var, byte b) {
+        super(1, ju2Var);
+        this.f57768a = b;
+        this.f57770c = obj;
     }
 
-    @Override // p000.cd0
-    public final ju2 create(Object obj, ju2 ju2Var) {
-        p23 p23Var = new p23(this.f55946f, this.f55947h, ju2Var);
-        p23Var.f55945e = obj;
-        return p23Var;
-    }
-
-    @Override // p000.tn4
-    public final Object invoke(Object obj, Object obj2) {
-        return ((p23) create(obj, (ju2) obj2)).invokeSuspend(k5c.f35904a);
-    }
-
-    /* JADX WARN: Removed duplicated region for block: B:13:0x0066  */
-    /* JADX WARN: Removed duplicated region for block: B:16:0x0093  */
-    /* JADX WARN: Removed duplicated region for block: B:20:0x0095 A[RETURN] */
-    /* JADX WARN: Removed duplicated region for block: B:8:0x0043  */
-    @Override // p000.cd0
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final Object invokeSuspend(Object obj) {
-        Iterator it;
-        List list;
-        wfa wfaVar;
-        Iterator it2;
-        Object obj2;
-        byte b = this.f55944d;
-        fv2 fv2Var = fv2.f19799a;
-        if (b == 0) {
-            bse.m3238b(obj);
-            obj = this.f55945e;
-            it = this.f55946f.iterator();
-            list = this.f55947h;
-        } else if (b == 1) {
-            obj2 = this.f55943c;
-            wfa wfaVar2 = this.f55942b;
-            it2 = this.f55941a;
-            List list2 = (List) this.f55945e;
-            bse.m3238b(obj);
-            wfaVar = wfaVar2;
-            list = list2;
-            if (!((Boolean) obj).booleanValue()) {
-                list.add(new o23(wfaVar, null, (byte) 0));
-                this.f55945e = list;
-                this.f55941a = it2;
-                this.f55942b = null;
-                this.f55943c = null;
-                this.f55944d = (byte) 2;
-                obj = wfaVar.f80440b.mo3232a(new aga((SharedPreferences) wfaVar.f80443e.m3964a(), wfaVar.f80444f), obj2, this);
-                if (obj != fv2Var) {
-                    it = it2;
-                }
-                return fv2Var;
-            }
-            obj = obj2;
-            it = it2;
-        } else {
-            if (b != 2) {
-                wdb.m29485b("call to 'resume' before 'invoke' with coroutine");
-                return null;
-            }
-            it = this.f55941a;
-            list = (List) this.f55945e;
-            bse.m3238b(obj);
+    @Override // p000.xd0
+    public final ju2 create(ju2 ju2Var) {
+        byte b = this.f57768a;
+        Object obj = this.f57770c;
+        switch (b) {
+            case 0:
+                return new p23((cga) obj, ju2Var, (byte) 0);
+            default:
+                return new p23((c43) obj, ju2Var, (byte) 1);
         }
-        if (!it.hasNext()) {
-            wfa wfaVar3 = (wfa) it.next();
-            this.f55945e = list;
-            this.f55941a = it;
-            this.f55942b = wfaVar3;
-            this.f55943c = obj;
-            this.f55944d = (byte) 1;
-            Object m29504a = wfaVar3.m29504a(obj, this);
-            if (m29504a != fv2Var) {
-                Iterator it3 = it;
-                obj2 = obj;
-                obj = m29504a;
-                wfaVar = wfaVar3;
-                it2 = it3;
-                if (!((Boolean) obj).booleanValue()) {
+    }
+
+    @Override // p000.hp4
+    public final Object invoke(Object obj) {
+        byte b = this.f57768a;
+        yse yseVar = yse.f90766a;
+        ju2 ju2Var = (ju2) obj;
+        switch (b) {
+        }
+        return ((p23) create(ju2Var)).invokeSuspend(yseVar);
+    }
+
+    @Override // p000.xd0
+    public final Object invokeSuspend(Object obj) {
+        byte b = this.f57768a;
+        Object obj2 = this.f57770c;
+        fv2 fv2Var = fv2.f19384a;
+        switch (b) {
+            case 0:
+                boolean z = this.f57769b;
+                yse yseVar = yse.f90766a;
+                if (z) {
+                    if (z) {
+                        qih.m24862b(obj);
+                        return yseVar;
+                    }
+                    t1e.m27432h("call to 'resume' before 'invoke' with coroutine");
+                    return null;
                 }
-                if (!it.hasNext()) {
+                qih.m24862b(obj);
+                cga cgaVar = (cga) obj2;
+                this.f57769b = true;
+                SharedPreferences.Editor edit = ((SharedPreferences) cgaVar.f8452e.m24675a()).edit();
+                LinkedHashSet linkedHashSet = cgaVar.f8453f;
+                if (linkedHashSet == null) {
+                    edit.clear();
+                } else {
+                    Iterator it = linkedHashSet.iterator();
+                    while (it.hasNext()) {
+                        edit.remove((String) it.next());
+                    }
+                }
+                if (!edit.commit()) {
+                    ru3.m26345d("Unable to delete migrated keys from SharedPreferences.");
+                    return null;
+                }
+                if (((SharedPreferences) cgaVar.f8452e.m24675a()).getAll().isEmpty()) {
+                    Context context = cgaVar.f8450c;
+                    String str = cgaVar.f8451d;
+                    if (Build.VERSION.SDK_INT >= 24) {
+                        aga.m773a(context, str);
+                    } else {
+                        File file = new File(new File(context.getApplicationInfo().dataDir, "shared_prefs"), str.concat(".xml"));
+                        File file2 = new File(file.getPath() + ".bak");
+                        file.delete();
+                        file2.delete();
+                    }
+                }
+                if (linkedHashSet != null) {
+                    linkedHashSet.clear();
+                }
+                if (yseVar == fv2Var) {
+                    return fv2Var;
+                }
+                return yseVar;
+            default:
+                boolean z2 = this.f57769b;
+                if (!z2) {
+                    qih.m24862b(obj);
+                    this.f57769b = true;
+                    Object invoke = ((c43) obj2).invoke(this);
+                    return invoke == fv2Var ? fv2Var : invoke;
+                }
+                if (z2) {
+                    qih.m24862b(obj);
                     return obj;
                 }
-            }
-            return fv2Var;
+                t1e.m27432h("call to 'resume' before 'invoke' with coroutine");
+                return null;
         }
     }
 }

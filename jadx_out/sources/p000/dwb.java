@@ -1,51 +1,83 @@
 package p000;
 
-import android.animation.ValueAnimator;
-import android.view.View;
-import android.widget.FrameLayout;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class dwb implements ValueAnimator.AnimatorUpdateListener {
+public final class dwb extends TLObject {
+    public hbc data;
+    public int flags;
+    public awb front_side;
+    public qbc plain_data;
+    public awb reverse_side;
+    public awb selfie;
+    public jcc type;
+    public ArrayList<awb> translation = new ArrayList<>();
+    public ArrayList<awb> files = new ArrayList<>();
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f13821a;
-
-    /* renamed from: b */
-    public final /* synthetic */ pwb f13822b;
-
-    public /* synthetic */ dwb(pwb pwbVar, byte b) {
-        this.f13821a = b;
-        this.f13822b = pwbVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputSecureValue";
     }
 
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        byte b = this.f13821a;
-        pwb pwbVar = this.f13822b;
-        switch (b) {
-            case 0:
-                pwbVar.m22241b(((Float) valueAnimator.getAnimatedValue()).floatValue());
-                break;
-            case 1:
-                float floatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                pwbVar.f58221a0 = floatValue;
-                wkb wkbVar = pwbVar.f58215S;
-                wkbVar.setVisibility(floatValue > 0.0f ? 0 : 8);
-                wkbVar.setAlpha(floatValue);
-                wkbVar.setTranslationY((1.0f - floatValue) * (-AbstractC1097nl.m16645M(8.0f)));
-                pwbVar.m22241b(floatValue);
-                int m16645M = AbstractC1097nl.m16645M(100.0f) + AbstractC1097nl.f46111m + ((int) (AbstractC1097nl.m16645M(36.0f) * floatValue));
-                ((FrameLayout.LayoutParams) pwbVar.f58245r.getLayoutParams()).topMargin = m16645M;
-                View view = pwbVar.f58202F;
-                if (view != null) {
-                    ((FrameLayout.LayoutParams) view.getLayoutParams()).topMargin = m16645M;
-                }
-                pwbVar.f58233h.requestLayout();
-                break;
-            default:
-                pwbVar.setProgress(((Float) valueAnimator.getAnimatedValue()).floatValue());
-                break;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.type = jcc.m13066a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            int readInt32 = inputSerializedData.readInt32(z);
+            this.data = (hbc) TLObject.TLdeserialize("secureData", -1964327229 != readInt32 ? null : new hbc(), inputSerializedData, readInt32, z);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.front_side = awb.m1710a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.reverse_side = awb.m1710a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.selfie = awb.m1710a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        byte b = 22;
+        if (TLObject.hasFlag(this.flags, 64)) {
+            this.translation = Vector.deserialize(inputSerializedData, new vpa(b), z);
+        }
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.files = Vector.deserialize(inputSerializedData, new vpa(b), z);
+        }
+        if (TLObject.hasFlag(this.flags, 32)) {
+            this.plain_data = qbc.m24649a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-618540889);
+        outputSerializedData.writeInt32(this.flags);
+        this.type.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.data.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.front_side.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.reverse_side.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.selfie.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 64)) {
+            Vector.serialize(outputSerializedData, this.translation);
+        }
+        if (TLObject.hasFlag(this.flags, 16)) {
+            Vector.serialize(outputSerializedData, this.files);
+        }
+        if (TLObject.hasFlag(this.flags, 32)) {
+            this.plain_data.serializeToStream(outputSerializedData);
         }
     }
 }

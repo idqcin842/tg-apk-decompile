@@ -5,28 +5,28 @@ import java.util.function.Consumer;
 import java.util.function.IntConsumer;
 import p003j$.util.function.IntConsumer$CC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.g1 */
 /* loaded from: classes4.dex */
 public final class C0615g1 implements InterfaceC0629l0, IntConsumer, InterfaceC0924y {
 
     /* renamed from: a */
-    public boolean f32195a = false;
+    public boolean f32217a = false;
 
     /* renamed from: b */
-    public int f32196b;
+    public int f32218b;
 
     /* renamed from: c */
-    public final /* synthetic */ InterfaceC0923x0 f32197c;
+    public final /* synthetic */ InterfaceC0923x0 f32219c;
 
     public C0615g1(InterfaceC0923x0 interfaceC0923x0) {
-        this.f32197c = interfaceC0923x0;
+        this.f32219c = interfaceC0923x0;
     }
 
     @Override // java.util.function.IntConsumer
     public final void accept(int i) {
-        this.f32195a = true;
-        this.f32196b = i;
+        this.f32217a = true;
+        this.f32218b = i;
     }
 
     public final /* synthetic */ IntConsumer andThen(IntConsumer intConsumer) {
@@ -40,8 +40,8 @@ public final class C0615g1 implements InterfaceC0629l0, IntConsumer, InterfaceC0
             return;
         }
         Objects.requireNonNull(consumer);
-        if (AbstractC0917u1.f32678a) {
-            AbstractC0917u1.m12859a(C0615g1.class, "{0} calling PrimitiveIterator.OfInt.forEachRemainingInt(action::accept)");
+        if (AbstractC0917u1.f32700a) {
+            AbstractC0917u1.m12807a(C0615g1.class, "{0} calling PrimitiveIterator.OfInt.forEachRemainingInt(action::accept)");
             throw null;
         }
         Objects.requireNonNull(consumer);
@@ -50,28 +50,28 @@ public final class C0615g1 implements InterfaceC0629l0, IntConsumer, InterfaceC0
 
     @Override // java.util.Iterator
     public final boolean hasNext() {
-        if (!this.f32195a) {
-            this.f32197c.tryAdvance((IntConsumer) this);
+        if (!this.f32217a) {
+            this.f32219c.tryAdvance((IntConsumer) this);
         }
-        return this.f32195a;
+        return this.f32217a;
     }
 
     @Override // java.util.Iterator
     public final Integer next() {
-        if (!AbstractC0917u1.f32678a) {
+        if (!AbstractC0917u1.f32700a) {
             return Integer.valueOf(nextInt());
         }
-        AbstractC0917u1.m12859a(C0615g1.class, "{0} calling PrimitiveIterator.OfInt.nextInt()");
+        AbstractC0917u1.m12807a(C0615g1.class, "{0} calling PrimitiveIterator.OfInt.nextInt()");
         throw null;
     }
 
     @Override // p003j$.util.InterfaceC0629l0
     public final int nextInt() {
-        if (!this.f32195a && !hasNext()) {
+        if (!this.f32217a && !hasNext()) {
             throw new NoSuchElementException();
         }
-        this.f32195a = false;
-        return this.f32196b;
+        this.f32217a = false;
+        return this.f32218b;
     }
 
     @Override // p003j$.util.InterfaceC0644q0

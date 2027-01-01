@@ -1,128 +1,307 @@
-.class public final synthetic Lgv6;
+.class public final Lgv6;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lov6;
+.implements Landroid/os/Parcelable;
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lgv6;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final a:Ljava/lang/Object;
 
-.field public final synthetic b:Lov6;
+.field public final b:Landroid/media/session/MediaSession$Token;
+
+.field public c:Lij5;
+
+.field public d:Lcye;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lov6;B)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    iput-byte p2, p0, Lgv6;->a:B
+    new-instance v0, Ldv6;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lgv6;->b:Lov6;
+    const/4 v1, 0x2
 
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v0, v1}, Ldv6;-><init>(B)V
 
+    .line 5
     .line 6
     .line 7
+    sput-object v0, Lgv6;->CREATOR:Landroid/os/Parcelable$Creator;
+
     .line 8
+    .line 9
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/media/session/MediaSession$Token;Lwu6;)V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    new-instance v0, Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 7
+    .line 8
+    .line 9
+    iput-object v0, p0, Lgv6;->a:Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    iput-object p1, p0, Lgv6;->b:Landroid/media/session/MediaSession$Token;
+
+    .line 12
+    .line 13
+    iput-object p2, p0, Lgv6;->c:Lij5;
+
+    .line 14
+    .line 15
+    const/4 p1, 0x0
+
+    .line 16
+    iput-object p1, p0, Lgv6;->d:Lcye;
+
+    .line 17
+    .line 18
     return-void
 .end method
 
 
 # virtual methods
-.method public final q(Lxt6;Lts6;I)Ljava/lang/Object;
-    .locals 2
+.method public final a()Lij5;
+    .locals 1
 
     .line 1
-    iget-byte v0, p0, Lgv6;->a:B
+    iget-object v0, p0, Lgv6;->a:Ljava/lang/Object;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lgv6;->b:Lov6;
+    monitor-enter v0
 
     .line 4
+    :try_start_0
+    iget-object p0, p0, Lgv6;->c:Lij5;
+
     .line 5
-    packed-switch v0, :pswitch_data_0
+    .line 6
+    monitor-exit v0
+
+    .line 7
+    return-object p0
+
+    .line 8
+    :goto_0
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 9
+    throw p0
+
+    .line 10
+    :catchall_0
+    move-exception p0
+
+    .line 11
+    goto :goto_0
+.end method
+
+.method public final b(Lij5;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lgv6;->a:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    monitor-enter v0
+
+    .line 4
+    :try_start_0
+    iput-object p1, p0, Lgv6;->c:Lij5;
+
+    .line 5
+    .line 6
+    monitor-exit v0
+
+    .line 7
+    return-void
+
+    .line 8
+    :goto_0
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 9
+    throw p0
+
+    .line 10
+    :catchall_0
+    move-exception p0
+
+    .line 11
+    goto :goto_0
+.end method
+
+.method public final c(Lcye;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lgv6;->a:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    monitor-enter v0
+
+    .line 4
+    :try_start_0
+    iput-object p1, p0, Lgv6;->d:Lcye;
+
+    .line 5
+    .line 6
+    monitor-exit v0
+
+    .line 7
+    return-void
+
+    .line 8
+    :goto_0
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 9
+    throw p0
+
+    .line 10
+    :catchall_0
+    move-exception p0
+
+    .line 11
+    goto :goto_0
+.end method
+
+.method public final describeContents()I
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 1
+
+    .line 1
+    if-ne p0, p1, :cond_0
+
+    .line 2
+    .line 3
+    const/4 p0, 0x1
+
+    .line 4
+    return p0
+
+    .line 5
+    :cond_0
+    instance-of v0, p1, Lgv6;
 
     .line 6
     .line 7
-    .line 8
-    new-instance v0, Lmf;
+    if-nez v0, :cond_1
 
+    .line 8
     .line 9
+    const/4 p0, 0x0
+
     .line 10
-    const/16 v1, 0x9
+    return p0
 
     .line 11
-    .line 12
-    invoke-direct {v0, p1, p2, p3, v1}, Lmf;-><init>(Ljava/lang/Object;Ljava/lang/Object;IB)V
+    :cond_1
+    check-cast p1, Lgv6;
 
+    .line 12
     .line 13
+    iget-object p0, p0, Lgv6;->b:Landroid/media/session/MediaSession$Token;
+
     .line 14
     .line 15
-    invoke-static {p1, p2, p3, p0, v0}, Lrv6;->e(Lxt6;Lts6;ILov6;Lyq2;)La46;
+    iget-object p1, p1, Lgv6;->b:Landroid/media/session/MediaSession$Token;
 
     .line 16
     .line 17
+    invoke-virtual {p0, p1}, Landroid/media/session/MediaSession$Token;->equals(Ljava/lang/Object;)Z
+
     .line 18
-    move-result-object p0
-
     .line 19
-    return-object p0
-
     .line 20
-    :pswitch_0
-    if-nez p1, :cond_0
+    move-result p0
 
     .line 21
-    .line 22
-    new-instance p1, Lgh;
+    return p0
+.end method
 
-    .line 23
-    .line 24
-    const/16 v0, 0xe
+.method public final hashCode()I
+    .locals 0
 
-    .line 25
-    .line 26
-    invoke-direct {p1, p2, p3, v0}, Lgh;-><init>(Ljava/lang/Object;IB)V
+    .line 1
+    iget-object p0, p0, Lgv6;->b:Landroid/media/session/MediaSession$Token;
 
-    .line 27
-    .line 28
-    .line 29
-    const/4 v0, 0x0
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Landroid/media/session/MediaSession$Token;->hashCode()I
 
-    .line 30
-    invoke-static {v0, p2, p3, p0, p1}, Lrv6;->e(Lxt6;Lts6;ILov6;Lyq2;)La46;
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
 
-    .line 31
-    .line 32
-    .line 33
-    throw v0
+    .line 7
+    return p0
+.end method
 
-    .line 34
-    :cond_0
-    new-instance p0, Ljava/lang/ClassCastException;
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 0
 
-    .line 35
-    .line 36
-    invoke-direct {p0}, Ljava/lang/ClassCastException;-><init>()V
+    .line 1
+    iget-object p0, p0, Lgv6;->b:Landroid/media/session/MediaSession$Token;
 
-    .line 37
-    .line 38
-    .line 39
-    throw p0
+    .line 2
+    .line 3
+    invoke-virtual {p1, p0, p2}, Landroid/os/Parcel;->writeParcelable(Landroid/os/Parcelable;I)V
 
-    .line 40
-    nop
-
-    .line 41
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 4
+    .line 5
+    .line 6
+    return-void
 .end method

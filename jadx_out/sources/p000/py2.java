@@ -1,112 +1,82 @@
 package p000;
 
-import org.webrtc.JniCommon;
-import org.webrtc.NativeLifecycleLock;
+import android.content.Context;
+import android.credentials.CreateCredentialRequest;
+import android.credentials.CredentialManager;
+import android.credentials.CredentialOption;
+import android.credentials.GetCredentialRequest;
+import android.graphics.drawable.Icon;
+import android.os.Build;
+import android.os.Bundle;
+import android.os.CancellationSignal;
+import android.text.TextUtils;
+import java.util.concurrent.Executor;
+import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class py2 implements NativeLifecycleLock.NativeDisposer, e46 {
+public final class py2 implements ay2 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f58478a;
+    public final CredentialManager f61354a;
 
-    public /* synthetic */ py2(C0133ck c0133ck) {
-        this.f58478a = (byte) 28;
+    public py2(Context context) {
+        context.getClass();
+        this.f61354a = (CredentialManager) context.getSystemService("credential");
     }
 
-    @Override // org.webrtc.NativeLifecycleLock.NativeDisposer
-    public final void dispose(long j) {
-        JniCommon.nativeReleaseRef(j);
+    @Override // p000.ay2
+    public final boolean isAvailableOnDevice() {
+        return Build.VERSION.SDK_INT >= 34 && this.f61354a != null;
     }
 
-    @Override // p000.e46
-    public final void invoke(Object obj) {
-        InterfaceC0249dk interfaceC0249dk = (InterfaceC0249dk) obj;
-        switch (this.f58478a) {
-            case 6:
-                interfaceC0249dk.getClass();
-                break;
-            case 7:
-                interfaceC0249dk.getClass();
-                break;
-            case 8:
-                interfaceC0249dk.getClass();
-                break;
-            case 9:
-                interfaceC0249dk.getClass();
-                break;
-            case 10:
-                interfaceC0249dk.getClass();
-                break;
-            case 11:
-                interfaceC0249dk.getClass();
-                break;
-            case 12:
-                interfaceC0249dk.getClass();
-                break;
-            case 13:
-                interfaceC0249dk.getClass();
-                break;
-            case 14:
-                interfaceC0249dk.getClass();
-                break;
-            case 15:
-                interfaceC0249dk.getClass();
-                break;
-            case 16:
-                interfaceC0249dk.getClass();
-                break;
-            case 17:
-                interfaceC0249dk.getClass();
-                break;
-            case 18:
-                interfaceC0249dk.getClass();
-                break;
-            case 19:
-                interfaceC0249dk.getClass();
-                break;
-            case 20:
-                interfaceC0249dk.getClass();
-                break;
-            case 21:
-                interfaceC0249dk.getClass();
-                break;
-            case 22:
-                interfaceC0249dk.getClass();
-                break;
-            case 23:
-                interfaceC0249dk.getClass();
-                break;
-            case 24:
-                interfaceC0249dk.getClass();
-                break;
-            case 25:
-                interfaceC0249dk.getClass();
-                break;
-            case 26:
-                interfaceC0249dk.getClass();
-                break;
-            case 27:
-                interfaceC0249dk.getClass();
-                break;
-            case 28:
-                interfaceC0249dk.getClass();
-                break;
-            default:
-                interfaceC0249dk.getClass();
-                break;
+    @Override // p000.ay2
+    public final void onCreateCredential(Context context, tw2 tw2Var, CancellationSignal cancellationSignal, Executor executor, xx2 xx2Var) {
+        context.getClass();
+        avf avfVar = (avf) xx2Var;
+        CredentialManager credentialManager = this.f61354a;
+        if (credentialManager == null) {
+            avfVar.mo1694w(new nw2("Your device doesn't support credential manager", (byte) 3));
+            return;
         }
+        oy2 oy2Var = new oy2(avfVar, (kx2) tw2Var, this);
+        credentialManager.getClass();
+        Bundle bundle = tw2Var.f73572a;
+        C0344g5 c0344g5 = tw2Var.f73574c;
+        Bundle bundle2 = new Bundle();
+        bundle2.putCharSequence("androidx.credentials.BUNDLE_KEY_USER_ID", c0344g5.f20332b);
+        String str = c0344g5.f20333c;
+        if (!TextUtils.isEmpty(str)) {
+            bundle2.putCharSequence("androidx.credentials.BUNDLE_KEY_USER_DISPLAY_NAME", str);
+        }
+        bundle2.putParcelable("androidx.credentials.BUNDLE_KEY_CREDENTIAL_TYPE_ICON", Icon.createWithResource(context, R.drawable.adx_ic_passkey));
+        bundle.putBundle("androidx.credentials.BUNDLE_KEY_REQUEST_DISPLAY_INFO", bundle2);
+        CreateCredentialRequest.Builder alwaysSendAppInfoToProvider = new CreateCredentialRequest.Builder("androidx.credentials.TYPE_PUBLIC_KEY_CREDENTIAL", bundle, tw2Var.f73573b).setIsSystemProviderRequired(false).setAlwaysSendAppInfoToProvider(true);
+        alwaysSendAppInfoToProvider.getClass();
+        CreateCredentialRequest build = alwaysSendAppInfoToProvider.build();
+        build.getClass();
+        credentialManager.createCredential(context, build, cancellationSignal, executor, oy2Var);
     }
 
-    public /* synthetic */ py2() {
-        this.f58478a = (byte) 5;
-    }
-
-    public /* synthetic */ py2(C0133ck c0133ck, int i, byte b) {
-        this.f58478a = b;
-    }
-
-    public /* synthetic */ py2(C0133ck c0133ck, String str, long j, long j2, byte b) {
-        this.f58478a = b;
+    @Override // p000.ay2
+    public final void onGetCredential(Context context, ct4 ct4Var, CancellationSignal cancellationSignal, Executor executor, xx2 xx2Var) {
+        executor.getClass();
+        CredentialManager credentialManager = this.f61354a;
+        if (credentialManager == null) {
+            xx2Var.mo1694w(new zs4("Your device doesn't support credential manager", (byte) 3));
+            return;
+        }
+        oy2 oy2Var = new oy2(xx2Var, this);
+        credentialManager.getClass();
+        Bundle m23207m = pp2.m23207m("androidx.credentials.BUNDLE_KEY_PREFER_IDENTITY_DOC_UI", false);
+        m23207m.putBoolean("androidx.credentials.BUNDLE_KEY_PREFER_IMMEDIATELY_AVAILABLE_CREDENTIALS", ct4Var.f9849b);
+        m23207m.putParcelable("androidx.credentials.BUNDLE_KEY_PREFER_UI_BRANDING_COMPONENT_NAME", null);
+        GetCredentialRequest.Builder builder = new GetCredentialRequest.Builder(m23207m);
+        for (zx2 zx2Var : ct4Var.f9848a) {
+            builder.addCredentialOption(new CredentialOption.Builder(zx2Var.f94512a, zx2Var.f94513b, zx2Var.f94514c).setIsSystemProviderRequired(false).setAllowedProviders(zx2Var.f94515d).build());
+        }
+        GetCredentialRequest build = builder.build();
+        build.getClass();
+        credentialManager.getCredential(context, build, cancellationSignal, executor, oy2Var);
     }
 }

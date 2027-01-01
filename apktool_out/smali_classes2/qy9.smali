@@ -1,103 +1,121 @@
-.class public final Lqy9;
-.super Lcza;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lqy9;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ltwe;
 
 
 # instance fields
-.field public final synthetic I3:Ltx9;
+.field public final synthetic a:B
+
+.field public final synthetic b:Ljava/util/LinkedHashSet;
+
+.field public final synthetic c:Ljava/lang/Runnable;
 
 
 # direct methods
-.method public constructor <init>(Ltx9;Landroid/content/Context;ILckb;)V
+.method public synthetic constructor <init>(Ljava/util/LinkedHashSet;Ljava/lang/Runnable;B)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lqy9;->I3:Ltx9;
+    iput-byte p3, p0, Lqy9;->a:B
 
     .line 2
     .line 3
-    invoke-direct {p0, p3, p4, p2}, Lcza;-><init>(ILckb;Landroid/content/Context;)V
+    iput-object p1, p0, Lqy9;->b:Ljava/util/LinkedHashSet;
 
     .line 4
     .line 5
+    iput-object p2, p0, Lqy9;->c:Ljava/lang/Runnable;
+
     .line 6
+    .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final I1()Z
-    .locals 1
+.method public final a(Ljava/lang/Object;)V
+    .locals 2
 
     .line 1
-    const/16 v0, 0x4004
+    iget-byte v0, p0, Lqy9;->a:B
 
     .line 2
     .line 3
-    invoke-static {v0}, Ll46;->e(I)Z
+    iget-object v1, p0, Lqy9;->c:Ljava/lang/Runnable;
 
     .line 4
     .line 5
-    .line 6
-    move-result v0
+    iget-object p0, p0, Lqy9;->b:Ljava/util/LinkedHashSet;
 
+    .line 6
     .line 7
-    if-nez v0, :cond_0
+    packed-switch v0, :pswitch_data_0
 
     .line 8
     .line 9
-    iget-object p0, p0, Lqy9;->I3:Ltx9;
-
     .line 10
+    check-cast p1, Laob;
+
     .line 11
-    iget-object p0, p0, Ltx9;->G:Lcz9;
-
     .line 12
+    if-eqz p1, :cond_0
+
     .line 13
-    iget p0, p0, Lcz9;->a0:I
-
     .line 14
-    .line 15
-    const/4 v0, 0x4
+    iget-object p1, p1, Laob;->document_id:Ljava/util/ArrayList;
 
+    .line 15
     .line 16
-    if-eq p0, v0, :cond_0
+    invoke-virtual {p0, p1}, Ljava/util/AbstractCollection;->addAll(Ljava/util/Collection;)Z
 
     .line 17
     .line 18
-    const/4 p0, 0x0
-
     .line 19
-    return p0
+    :cond_0
+    invoke-interface {v1}, Ljava/lang/Runnable;->run()V
 
     .line 20
-    :cond_0
-    const/4 p0, 0x1
-
     .line 21
-    return p0
-.end method
-
-.method public final O1(I)V
-    .locals 0
-
-    .line 1
-    invoke-super {p0, p1}, Lcza;->O1(I)V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lqy9;->I3:Ltx9;
-
-    .line 5
-    .line 6
-    const/4 p1, 0x0
-
-    .line 7
-    invoke-virtual {p0, p1}, Ltx9;->d(Z)V
-
-    .line 8
-    .line 9
-    .line 10
+    .line 22
     return-void
+
+    .line 23
+    :pswitch_0
+    check-cast p1, Ljava/util/ArrayList;
+
+    .line 24
+    .line 25
+    if-eqz p1, :cond_1
+
+    .line 26
+    .line 27
+    invoke-virtual {p0, p1}, Ljava/util/AbstractCollection;->addAll(Ljava/util/Collection;)Z
+
+    .line 28
+    .line 29
+    .line 30
+    :cond_1
+    invoke-interface {v1}, Ljava/lang/Runnable;->run()V
+
+    .line 31
+    .line 32
+    .line 33
+    return-void
+
+    .line 34
+    nop
+
+    .line 35
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

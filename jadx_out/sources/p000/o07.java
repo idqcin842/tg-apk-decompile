@@ -1,75 +1,31 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class o07 {
+import android.content.Context;
 
-    /* renamed from: a */
-    public byte f47435a;
-
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public interface o07 {
     /* renamed from: b */
-    public byte f47436b;
+    boolean mo330b(uab uabVar);
 
     /* renamed from: c */
-    public byte f47437c;
+    boolean mo331c();
 
     /* renamed from: d */
-    public byte f47438d;
+    boolean mo332d(yz6 yz6Var);
 
     /* renamed from: e */
-    public int f47439e;
-
-    /* renamed from: f */
-    public float f47440f;
+    void mo333e(uz6 uz6Var, boolean z);
 
     /* renamed from: g */
-    public float f47441g;
-
-    /* renamed from: h */
-    public boolean f47442h;
+    void mo335g(n07 n07Var);
 
     /* renamed from: i */
-    public int f47443i;
+    boolean mo337i(yz6 yz6Var);
 
     /* renamed from: j */
-    public int f47444j;
+    void mo338j();
 
     /* renamed from: k */
-    public boolean f47445k;
-
-    /* renamed from: l */
-    public int f47446l;
-
-    /* renamed from: m */
-    public float[] f47447m;
-
-    /* renamed from: n */
-    public float f47448n;
-
-    /* renamed from: o */
-    public float f47449o;
-
-    /* renamed from: p */
-    public float f47450p;
-
-    /* renamed from: q */
-    public float f47451q;
-
-    /* renamed from: r */
-    public float f47452r;
-
-    /* renamed from: s */
-    public float f47453s;
-
-    /* renamed from: a */
-    public final void m17159a(float f, int i, int i2, int i3, int i4, int i5, int i6) {
-        this.f47435a = (byte) i;
-        this.f47436b = (byte) i2;
-        this.f47437c = (byte) i3;
-        this.f47438d = (byte) i4;
-        this.f47439e = i5;
-        this.f47443i = i5;
-        this.f47440f = f;
-        this.f47446l = (byte) i6;
-    }
+    void mo339k(Context context, uz6 uz6Var);
 }

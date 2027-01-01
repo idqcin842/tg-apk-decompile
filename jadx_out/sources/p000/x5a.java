@@ -1,102 +1,115 @@
 package p000;
 
+import android.os.SystemClock;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.HashSet;
 import java.util.Iterator;
-import java.util.NoSuchElementException;
+import java.util.Map;
+import org.telegram.tgnet.ConnectionsManager;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class x5a implements Iterator, ju2 {
+public final class x5a {
 
     /* renamed from: a */
-    public byte f82629a;
+    public String f84936a;
+
+    /* renamed from: g */
+    public gub f84942g;
+
+    /* renamed from: h */
+    public long f84943h;
+
+    /* renamed from: i */
+    public long f84944i;
+
+    /* renamed from: j */
+    public long f84945j;
+
+    /* renamed from: k */
+    public long f84946k;
+
+    /* renamed from: l */
+    public int f84947l;
+
+    /* renamed from: m */
+    public double f84948m;
+
+    /* renamed from: n */
+    public long f84949n;
+
+    /* renamed from: o */
+    public long f84950o;
+
+    /* renamed from: q */
+    public final /* synthetic */ h6a f84952q;
 
     /* renamed from: b */
-    public Object f82630b;
+    public ArrayList f84937b = new ArrayList();
 
     /* renamed from: c */
-    public ju2 f82631c;
+    public final HashSet f84938c = new HashSet();
+
+    /* renamed from: d */
+    public final HashMap f84939d = new HashMap();
+
+    /* renamed from: e */
+    public final HashMap f84940e = new HashMap();
+
+    /* renamed from: f */
+    public final ArrayList f84941f = new ArrayList();
+
+    /* renamed from: p */
+    public int f84951p = ConnectionsManager.DEFAULT_DATACENTER_ID;
+
+    public x5a(h6a h6aVar) {
+        this.f84952q = h6aVar;
+    }
 
     /* renamed from: a */
-    public final RuntimeException m30105a() {
-        byte b = this.f82629a;
-        if (b == 4) {
-            return new NoSuchElementException();
+    public final void m31608a(String str, long j, float f) {
+        this.f84939d.put(str, Float.valueOf(f));
+        Long valueOf = Long.valueOf(j);
+        HashMap hashMap = this.f84940e;
+        hashMap.put(str, valueOf);
+        this.f84944i = 0L;
+        Iterator it = hashMap.entrySet().iterator();
+        while (it.hasNext()) {
+            this.f84944i = ((Long) ((Map.Entry) it.next()).getValue()).longValue() + this.f84944i;
         }
-        if (b == 5) {
-            return new IllegalStateException("Iterator has failed.");
-        }
-        return new IllegalStateException("Unexpected state of the iterator: " + ((int) this.f82629a));
-    }
-
-    /* renamed from: c */
-    public final void m30106c(Object obj, gb9 gb9Var) {
-        this.f82630b = obj;
-        this.f82629a = (byte) 3;
-        this.f82631c = gb9Var;
-    }
-
-    @Override // p000.ju2
-    public final wu2 getContext() {
-        return dy3.f13886a;
-    }
-
-    @Override // java.util.Iterator
-    public final boolean hasNext() {
-        byte b;
-        while (true) {
-            b = this.f82629a;
-            if (b != 0) {
-                break;
+        long elapsedRealtime = SystemClock.elapsedRealtime();
+        if (!str.equals(this.f84936a)) {
+            long j2 = this.f84944i;
+            if (j2 != this.f84950o) {
+                if (elapsedRealtime != this.f84949n) {
+                    double d = (j2 - r2) / ((elapsedRealtime - r4) / 1000.0d);
+                    double d2 = this.f84948m;
+                    if (d2 == 0.0d) {
+                        this.f84948m = d;
+                    } else {
+                        d = (d * 0.01d) + (0.99d * d2);
+                        this.f84948m = d;
+                    }
+                    this.f84951p = (int) (((this.f84943h - j2) * 1000) / d);
+                    this.f84950o = j2;
+                    this.f84949n = elapsedRealtime;
+                }
             }
-            this.f82629a = (byte) 5;
-            ju2 ju2Var = this.f82631c;
-            ju2Var.getClass();
-            this.f82631c = null;
-            ju2Var.resumeWith(k5c.f35904a);
         }
-        if (b == 1) {
-            throw null;
+        int i = (int) ((this.f84944i / this.f84943h) * 100.0f);
+        if (this.f84947l != i) {
+            this.f84947l = i;
+            this.f84952q.getNotificationCenter().m32101k(xm7.f86805w1, Long.valueOf(this.f84945j));
         }
-        if (b == 2 || b == 3) {
-            return true;
-        }
-        if (b == 4) {
-            return false;
-        }
-        throw m30105a();
     }
 
-    @Override // java.util.Iterator
-    public final Object next() {
-        byte b = this.f82629a;
-        if (b == 0 || b == 1) {
-            if (hasNext()) {
-                return next();
-            }
-            ix5.m12223g();
-            return null;
+    /* renamed from: b */
+    public final void m31609b(int i) {
+        h6a h6aVar = this.f84952q;
+        if (i == 100) {
+            h6aVar.f25986H.m13140l(this.f84945j);
         }
-        if (b == 2) {
-            this.f82629a = (byte) 1;
-            throw null;
-        }
-        if (b != 3) {
-            throw m30105a();
-        }
-        this.f82629a = (byte) 0;
-        Object obj = this.f82630b;
-        this.f82630b = null;
-        return obj;
-    }
-
-    @Override // java.util.Iterator
-    public final void remove() {
-        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
-    }
-
-    @Override // p000.ju2
-    public final void resumeWith(Object obj) {
-        bse.m3238b(obj);
-        this.f82629a = (byte) 4;
+        h6aVar.getNotificationCenter().m32101k(xm7.f86805w1, Long.valueOf(this.f84945j));
     }
 }

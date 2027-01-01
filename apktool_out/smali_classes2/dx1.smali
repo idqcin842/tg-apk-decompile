@@ -1,13 +1,13 @@
 .class public final synthetic Ldx1;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lv8c;
+.implements Ltwe;
 
 
 # instance fields
-.field public final synthetic a:Lqy1;
+.field public final synthetic a:Lny1;
 
 .field public final synthetic b:Z
 
@@ -21,7 +21,7 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(Lqy1;ZIIJZ)V
+.method public synthetic constructor <init>(Lny1;ZIIJZ)V
     .locals 0
 
     .line 1
@@ -30,7 +30,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Ldx1;->a:Lqy1;
+    iput-object p1, p0, Ldx1;->a:Lny1;
 
     .line 5
     .line 6
@@ -70,15 +70,15 @@
     const/4 v0, 0x1
 
     .line 4
-    iget-object v1, p0, Ldx1;->a:Lqy1;
+    iget-object v1, p0, Ldx1;->a:Lny1;
 
     .line 5
     .line 6
-    iput-boolean v0, v1, Lqy1;->M2:Z
+    iput-boolean v0, v1, Lny1;->P2:Z
 
     .line 7
     .line 8
-    iget-object v2, v1, Lqy1;->d3:Lky1;
+    iget-object v2, v1, Lny1;->g3:Lhy1;
 
     .line 9
     .line 10
@@ -119,7 +119,7 @@
 
     .line 26
     .line 27
-    invoke-interface/range {v2 .. v13}, Lky1;->m0(IZZIIJZZJ)V
+    invoke-interface/range {v2 .. v13}, Lhy1;->R(IZZIIJZZJ)V
 
     .line 28
     .line 29

@@ -1,36 +1,52 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class h7e extends z7e {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class h7e implements twe {
 
-    /* renamed from: e */
-    public final char[] f26242e;
+    /* renamed from: a */
+    public final /* synthetic */ byte f26105a;
 
-    public h7e(a7e a7eVar) {
-        super(a7eVar, (Character) null);
-        this.f26242e = new char[512];
-        if (a7eVar.f663b.length != 16) {
-            sw8.m24981e();
-            throw null;
-        }
-        for (int i = 0; i < 256; i++) {
-            char[] cArr = this.f26242e;
-            char[] cArr2 = a7eVar.f663b;
-            cArr[i] = cArr2[i >>> 4];
-            cArr[i | 256] = cArr2[i & 15];
-        }
+    /* renamed from: b */
+    public final /* synthetic */ boolean f26106b;
+
+    /* renamed from: c */
+    public final /* synthetic */ String f26107c;
+
+    public /* synthetic */ h7e(boolean z, String str, byte b) {
+        this.f26105a = b;
+        this.f26106b = z;
+        this.f26107c = str;
     }
 
-    @Override // p000.z7e
+    @Override // p000.twe
     /* renamed from: a */
-    public final void mo10297a(StringBuilder sb, byte[] bArr, int i) {
-        lze.m15240b(0, i, bArr.length);
-        for (int i2 = 0; i2 < i; i2++) {
-            int i3 = bArr[i2] & 255;
-            char[] cArr = this.f26242e;
-            sb.append(cArr[i3]);
-            sb.append(cArr[i3 | 256]);
+    public final void mo153a(Object obj) {
+        byte b = this.f26105a;
+        String str = this.f26107c;
+        boolean z = this.f26106b;
+        ahf ahfVar = (ahf) obj;
+        switch (b) {
+            case 0:
+                if (ahfVar != null && z && w7e.f82056vm.add(str)) {
+                    v7e v7eVar = w7e.f81116I;
+                    u7e m29861i = v7eVar != null ? v7eVar.m29861i(false) : null;
+                    if (m29861i != null && str.equals(m29861i.f74686o)) {
+                        w7e.m30893t1(true);
+                        break;
+                    }
+                }
+                break;
+            default:
+                if (ahfVar != null && z && w7e.f82056vm.add(str)) {
+                    v7e v7eVar2 = w7e.f81116I;
+                    r7e r7eVar = v7eVar2 != null ? v7eVar2.f77898m0 : null;
+                    if (r7eVar != null && str.equals(r7eVar.f64947c)) {
+                        w7e.m30893t1(true);
+                        break;
+                    }
+                }
+                break;
         }
     }
 }

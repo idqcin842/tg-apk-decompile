@@ -1,79 +1,151 @@
-.class public abstract Lus9;
-.super Landroid/app/Activity;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final enum Lus9;
+.super Ljava/lang/Enum;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# virtual methods
-.method public final onCreate(Landroid/os/Bundle;)V
-    .locals 2
+# static fields
+.field public static final enum a:Lus9;
+
+.field public static final enum b:Lus9;
+
+.field public static final enum c:Lus9;
+
+.field public static final synthetic d:[Lus9;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 7
 
     .line 1
-    invoke-super {p0, p1}, Landroid/app/Activity;->onCreate(Landroid/os/Bundle;)V
+    new-instance v0, Lus9;
 
     .line 2
     .line 3
-    .line 4
-    new-instance p1, Landroid/content/Intent;
+    const-string v1, "NETWORK_UNMETERED"
 
+    .line 4
     .line 5
+    const/4 v2, 0x0
+
     .line 6
-    const-class v0, Lorg/telegram/messenger/GoogleVoiceClientService;
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 7
     .line 8
-    invoke-direct {p1, p0, v0}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
-
     .line 9
+    sput-object v0, Lus9;->a:Lus9;
+
     .line 10
     .line 11
-    const-string v0, "SearchActionVerificationClientExtraIntent"
+    new-instance v1, Lus9;
 
     .line 12
     .line 13
-    invoke-virtual {p0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
+    const-string v3, "DEVICE_IDLE"
 
     .line 14
     .line 15
+    const/4 v4, 0x1
+
     .line 16
-    move-result-object v1
+    invoke-direct {v1, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 17
-    invoke-virtual {p1, v0, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Landroid/os/Parcelable;)Landroid/content/Intent;
-
     .line 18
     .line 19
+    sput-object v1, Lus9;->b:Lus9;
+
     .line 20
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
-
     .line 21
+    new-instance v3, Lus9;
+
     .line 22
-    const/16 v1, 0x1a
-
     .line 23
-    .line 24
-    if-lt v0, v1, :cond_0
+    const-string v5, "DEVICE_CHARGING"
 
+    .line 24
     .line 25
+    const/4 v6, 0x2
+
     .line 26
-    invoke-virtual {p0, p1}, Landroid/app/Activity;->startForegroundService(Landroid/content/Intent;)Landroid/content/ComponentName;
+    invoke-direct {v3, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 27
     .line 28
     .line 29
-    goto :goto_0
+    sput-object v3, Lus9;->c:Lus9;
 
     .line 30
-    :cond_0
-    invoke-virtual {p0, p1}, Landroid/content/Context;->startService(Landroid/content/Intent;)Landroid/content/ComponentName;
-
     .line 31
-    .line 32
-    .line 33
-    :goto_0
-    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
+    const/4 v5, 0x3
 
+    .line 32
+    new-array v5, v5, [Lus9;
+
+    .line 33
     .line 34
+    aput-object v0, v5, v2
+
     .line 35
     .line 36
+    aput-object v1, v5, v4
+
+    .line 37
+    .line 38
+    aput-object v3, v5, v6
+
+    .line 39
+    .line 40
+    sput-object v5, Lus9;->d:[Lus9;
+
+    .line 41
+    .line 42
     return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lus9;
+    .locals 1
+
+    .line 1
+    const-class v0, Lus9;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Lus9;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[Lus9;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lus9;->d:[Lus9;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, [Lus9;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lus9;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

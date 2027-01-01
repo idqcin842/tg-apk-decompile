@@ -1,39 +1,36 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class ke6 {
+import android.view.View;
 
-    /* renamed from: a */
-    public final int f36655a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ke6 implements View.OnAttachStateChangeListener {
 
     /* renamed from: b */
-    public final int f36656b;
+    public boolean f37265b;
 
-    public ke6(int i, int i2) {
-        this.f36655a = i;
-        this.f36656b = i2;
+    /* renamed from: d */
+    public final /* synthetic */ le6 f37267d;
+
+    /* renamed from: a */
+    public long f37264a = System.currentTimeMillis();
+
+    /* renamed from: c */
+    public final je6 f37266c = new je6(this, (byte) 0);
+
+    public ke6(le6 le6Var) {
+        this.f37267d = le6Var;
     }
 
-    /* renamed from: a */
-    public abstract byte[] mo804a();
+    @Override // android.view.View.OnAttachStateChangeListener
+    public final void onViewAttachedToWindow(View view) {
+        this.f37265b = true;
+        view.post(this.f37266c);
+    }
 
-    /* renamed from: b */
-    public abstract byte[] mo805b(int i, byte[] bArr);
-
-    public final String toString() {
-        int i = this.f36655a;
-        byte[] bArr = new byte[i];
-        int i2 = this.f36656b;
-        StringBuilder sb = new StringBuilder((i + 1) * i2);
-        for (int i3 = 0; i3 < i2; i3++) {
-            bArr = mo805b(i3, bArr);
-            for (int i4 = 0; i4 < i; i4++) {
-                int i5 = bArr[i4] & 255;
-                sb.append(i5 < 64 ? '#' : i5 < 128 ? '+' : i5 < 192 ? '.' : ' ');
-            }
-            sb.append('\n');
-        }
-        return sb.toString();
+    @Override // android.view.View.OnAttachStateChangeListener
+    public final void onViewDetachedFromWindow(View view) {
+        this.f37265b = false;
+        view.removeCallbacks(this.f37266c);
     }
 }

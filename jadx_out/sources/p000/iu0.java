@@ -1,56 +1,19 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
-import android.animation.AnimatorSet;
+import android.graphics.Point;
+import android.view.View;
+import org.telegram.p006ui.ActionBar.C1220a;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class iu0 extends AnimatorListenerAdapter {
-
-    /* renamed from: a */
-    public final /* synthetic */ byte f31242a;
-
-    /* renamed from: b */
-    public final /* synthetic */ ju0 f31243b;
-
-    public /* synthetic */ iu0(ju0 ju0Var, byte b) {
-        this.f31242a = b;
-        this.f31243b = ju0Var;
-    }
-
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        byte b = this.f31242a;
-        ju0 ju0Var = this.f31243b;
-        switch (b) {
-            case 0:
-                AnimatorSet animatorSet = ju0Var.f35129h;
-                if (animatorSet != null && animatorSet.equals(animator)) {
-                    ju0Var.f35129h = null;
-                }
-                zk7.m32463e().m32473k(zk7.f90748l1, 512);
-                break;
-            case 1:
-                ju0Var.f35119E = 0.0f;
-                lu0 lu0Var = ju0Var.f35122H;
-                lu0Var.f40346b.setTranslationX(0.0f);
-                lu0Var.f40349c.invalidate();
-                break;
-            case 2:
-                lu0 lu0Var2 = ju0Var.f35122H;
-                lu0Var2.f40316M0 = true;
-                lu0Var2.f40346b.setTranslationX(ju0Var.getMeasuredWidth());
-                lu0Var2.dismiss();
-                lu0Var2.f40349c.invalidate();
-                break;
-            default:
-                lu0 lu0Var3 = ju0Var.f35122H;
-                lu0Var3.f40346b.setTranslationY(0.0f);
-                lu0Var3.mo2094b0();
-                lu0Var3.mo10407j0(lu0Var3.f40346b.getTranslationY());
-                ju0Var.invalidate();
-                break;
+public final class iu0 extends C1220a {
+    @Override // org.telegram.p006ui.ActionBar.C1220a, android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        if (AbstractC0361gm.m8833T1() && !AbstractC0361gm.f23026E && !AbstractC0361gm.m8828S1()) {
+            Point point = AbstractC0361gm.f23080q;
+            i = View.MeasureSpec.makeMeasureSpec((int) (Math.min(point.x, point.y) * 0.8f), TLObject.FLAG_30);
         }
+        super.onMeasure(i, i2);
     }
 }

@@ -1,182 +1,179 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.Path;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffColorFilter;
-import android.graphics.RectF;
-import android.graphics.drawable.Drawable;
-import org.telegram.messenger.web.R;
+import android.text.TextUtils;
+import android.view.View;
+import android.widget.TextView;
+import java.util.ArrayList;
+import org.json.JSONArray;
+import org.json.JSONException;
+import org.json.JSONObject;
+import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
+import org.telegram.p006ui.C1291m;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class t18 {
-
-    /* renamed from: f */
-    public boolean f69028f;
-
-    /* renamed from: g */
-    public boolean f69029g;
-
-    /* renamed from: h */
-    public boolean f69030h;
-
-    /* renamed from: i */
-    private Path f69031i;
-
-    /* renamed from: j */
-    public Paint f69032j;
-
-    /* renamed from: k */
-    public Drawable f69033k;
-
-    /* renamed from: l */
-    public final t11 f69034l;
-
-    /* renamed from: m */
-    public boolean f69035m;
-
-    /* renamed from: n */
-    public final C1545sm f69036n;
-
-    /* renamed from: o */
-    public int f69037o;
-
-    /* renamed from: r */
-    public final /* synthetic */ u18 f69040r;
+public final /* synthetic */ class t18 implements View.OnClickListener {
 
     /* renamed from: a */
-    public final Paint f69023a = new Paint(1);
+    public final /* synthetic */ byte f70918a;
 
     /* renamed from: b */
-    public final Paint f69024b = new Paint(1);
+    public final /* synthetic */ C1291m f70919b;
 
-    /* renamed from: c */
-    public final Paint f69025c = new Paint(1);
-
-    /* renamed from: d */
-    private final Path f69026d = new Path();
-
-    /* renamed from: e */
-    private final Path f69027e = new Path();
-
-    /* renamed from: p */
-    public final RectF f69038p = new RectF();
-
-    /* renamed from: q */
-    public final RectF f69039q = new RectF();
-
-    public t18(u18 u18Var) {
-        this.f69040r = u18Var;
-        this.f69034l = new t11(u18Var);
-        this.f69036n = new C1545sm(u18Var, 0L, 320L, d03.f10810h);
+    public /* synthetic */ t18(C1291m c1291m, byte b) {
+        this.f70918a = b;
+        this.f70919b = c1291m;
     }
 
-    /* renamed from: a */
-    public final void m25404a(Canvas canvas) {
-        u18 u18Var = this.f69040r;
-        Paint paint = u18Var.f71997b;
-        canvas.save();
-        float m25399a = this.f69034l.m25399a(0.05f);
-        RectF rectF = this.f69038p;
-        canvas.scale(m25399a, m25399a, rectF.centerX(), rectF.centerY());
-        canvas.save();
-        this.f69026d.rewind();
-        this.f69026d.addCircle(rectF.centerX(), rectF.centerY(), Math.min(rectF.height() / 2.0f, rectF.width() / 2.0f), Path.Direction.CW);
-        canvas.clipPath(this.f69026d);
-        canvas.drawPaint(this.f69023a);
-        if (this.f69028f) {
-            this.f69027e.rewind();
-            this.f69027e.moveTo(rectF.right, rectF.top);
-            this.f69027e.lineTo(rectF.right, rectF.bottom);
-            this.f69027e.lineTo(rectF.left, rectF.bottom);
-            this.f69027e.close();
-            canvas.drawPath(this.f69027e, this.f69024b);
-        }
-        canvas.restore();
-        if (this.f69029g) {
-            canvas.save();
-            float width = rectF.width() * 0.315f;
-            RectF rectF2 = AbstractC1097nl.f46076P;
-            float f = width / 2.0f;
-            rectF2.set(rectF.centerX() - f, rectF.centerY() - f, rectF.centerX() + f, rectF.centerY() + f);
-            canvas.rotate(45.0f, rectF.centerX(), rectF.centerY());
-            canvas.drawRoundRect(rectF2, AbstractC1097nl.m16645M(2.33f), AbstractC1097nl.m16645M(2.33f), this.f69025c);
-            canvas.restore();
-        }
-        float m24799d = this.f69036n.m24799d(this.f69035m);
-        if (m24799d > 0.0f) {
-            paint.setStrokeWidth(AbstractC1097nl.m16655O(2.0f));
-            paint.setColor(gkb.m9653w0(gkb.f23741d6, u18Var.f71996a));
-            canvas.drawCircle(rectF.centerX(), rectF.centerY(), (AbstractC1097nl.m16687U1(0.5f, -2.0f, m24799d) * paint.getStrokeWidth()) + Math.min(rectF.height() / 2.0f, rectF.width() / 2.0f), paint);
-        }
-        if (this.f69030h) {
-            if (u18Var.f72000e) {
-                if (this.f69033k == null) {
-                    Drawable drawable = u18Var.getContext().getResources().getDrawable(R.drawable.msg_mini_lock3);
-                    this.f69033k = drawable;
-                    drawable.setColorFilter(new PorterDuffColorFilter(-1, PorterDuff.Mode.SRC_IN));
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        byte b = this.f70918a;
+        C1291m c1291m = this.f70919b;
+        switch (b) {
+            case 0:
+                c1291m.f56652z0 = false;
+                c1291m.m21681q0();
+                break;
+            case 1:
+                c1291m.f56619f[0].requestFocus();
+                AbstractC0361gm.m8785J3(c1291m.f56619f[0]);
+                break;
+            case 2:
+                if (c1291m.getParentActivity() != null) {
+                    c1291m.m21668U0(null);
+                    break;
                 }
-                this.f69033k.setBounds((int) ug9.m26563w(this.f69033k.getIntrinsicWidth(), 2.0f, 1.2f, rectF.centerX()), (int) ug9.m26563w(this.f69033k.getIntrinsicHeight(), 2.0f, 1.2f, rectF.centerY()), (int) AbstractC1442pw.m22196B(this.f69033k.getIntrinsicWidth(), 2.0f, 1.2f, rectF.centerX()), (int) AbstractC1442pw.m22196B(this.f69033k.getIntrinsicHeight(), 2.0f, 1.2f, rectF.centerY()));
-                this.f69033k.draw(canvas);
-            } else {
-                if (this.f69031i == null) {
-                    this.f69031i = new Path();
+                break;
+            case 3:
+                C1291m c1291m2 = new C1291m(c1291m.f56621f1, c1291m.f56565G0, c1291m.f56587R0, c1291m.f56589S0, 0, c1291m.f56569I0, c1291m.f56573K0, c1291m.f56575L0, null, c1291m.f56560B0, c1291m.f56577M0, c1291m.f56601Y0, null, c1291m.f56645v0, c1291m.f56606a1);
+                c1291m2.f56623g1 = c1291m.f56623g1;
+                c1291m2.f56626h1 = c1291m.f56626h1;
+                c1291m2.f56598X = new b28(c1291m, (byte) 0);
+                c1291m.presentFragment(c1291m2);
+                break;
+            case 4:
+                C1291m c1291m3 = new C1291m(c1291m.f56621f1, c1291m.f56565G0, c1291m.f56587R0, c1291m.f56589S0, 0, c1291m.f56569I0, c1291m.f56573K0, c1291m.f56575L0, null, c1291m.f56560B0, c1291m.f56577M0, c1291m.f56601Y0, null, c1291m.f56645v0, c1291m.f56606a1);
+                c1291m3.f56623g1 = c1291m.f56623g1;
+                c1291m3.f56626h1 = c1291m.f56626h1;
+                c1291m3.f56598X = new c28(c1291m);
+                c1291m.presentFragment(c1291m3);
+                break;
+            case 5:
+                C1291m c1291m4 = new C1291m(c1291m.f56621f1, c1291m.f56565G0, c1291m.f56587R0, c1291m.f56589S0, 0, c1291m.f56569I0, c1291m.f56573K0, c1291m.f56575L0, null, c1291m.f56560B0, c1291m.f56577M0, c1291m.f56601Y0, null, c1291m.f56645v0, c1291m.f56606a1);
+                c1291m4.f56623g1 = c1291m.f56623g1;
+                c1291m4.f56626h1 = c1291m.f56626h1;
+                c1291m4.f56598X = new d28(c1291m, (byte) 0);
+                c1291m.presentFragment(c1291m4);
+                break;
+            case 6:
+                C1291m c1291m5 = new C1291m(c1291m.f56621f1, c1291m.f56565G0, c1291m.f56587R0, c1291m.f56589S0, 0, c1291m.f56569I0, c1291m.f56573K0, c1291m.f56575L0, null, c1291m.f56560B0, c1291m.f56577M0, c1291m.f56601Y0, null, c1291m.f56645v0, c1291m.f56606a1);
+                c1291m5.f56623g1 = c1291m.f56623g1;
+                c1291m5.f56626h1 = c1291m.f56626h1;
+                c1291m5.f56598X = new dn4(c1291m);
+                c1291m.presentFragment(c1291m5);
+                break;
+            case 7:
+                if (!c1291m.f56591T0) {
+                    boolean z = !c1291m.f56570J;
+                    c1291m.f56570J = z;
+                    c1291m.f56602Z.setChecked(z);
+                    c1291m.f56605a0.m17304a(c1291m.f56570J, true);
+                    break;
                 }
-                if (this.f69032j == null) {
-                    Paint paint2 = new Paint(1);
-                    this.f69032j = paint2;
-                    paint2.setColor(-1);
-                    this.f69032j.setStyle(Paint.Style.STROKE);
-                    this.f69032j.setStrokeCap(Paint.Cap.ROUND);
+                break;
+            case 8:
+                c1291m.m21688x0();
+                break;
+            case 9:
+                AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(c1291m.getParentActivity());
+                String m31732M0 = x96.m31732M0(2131743322, null);
+                if (c1291m.f56617e0.has_secure_values) {
+                    StringBuilder m11232m = AbstractC0409hx.m11232m(m31732M0, "\n\n");
+                    m11232m.append(x96.m31732M0(2131743323, null));
+                    m31732M0 = m11232m.toString();
                 }
-                this.f69032j.setStrokeWidth(AbstractC1097nl.m16645M(2.0f));
-                this.f69031i.rewind();
-                float m16702X1 = AbstractC1097nl.m16702X1(m24799d, AbstractC1097nl.m16645M(5.0f), AbstractC1097nl.m16645M(4.0f));
-                this.f69031i.moveTo(rectF.centerX() - m16702X1, rectF.centerY() - m16702X1);
-                this.f69031i.lineTo(rectF.centerX() + m16702X1, rectF.centerY() + m16702X1);
-                this.f69031i.moveTo(rectF.centerX() + m16702X1, rectF.centerY() - m16702X1);
-                this.f69031i.lineTo(rectF.centerX() - m16702X1, rectF.centerY() + m16702X1);
-                canvas.drawPath(this.f69031i, this.f69032j);
-            }
+                DialogC1643ve dialogC1643ve = alertDialog$Builder.f52302a;
+                dialogC1643ve.f78616X = m31732M0;
+                dialogC1643ve.f78612V = x96.m31732M0(2131743321, null);
+                alertDialog$Builder.m19728j(x96.m31732M0(2131751358, null), new v18(c1291m, (byte) 3));
+                alertDialog$Builder.m19725g(x96.m31732M0(2131752532, null), null);
+                c1291m.showDialog(dialogC1643ve);
+                TextView textView = (TextView) dialogC1643ve.m30057d(-1);
+                if (textView != null) {
+                    z8e.m33887W(textView, w7e.f81777k7, c1291m.f56612c1);
+                    break;
+                }
+                break;
+            case 10:
+                boolean z2 = !c1291m.f56599X0;
+                c1291m.f56599X0 = z2;
+                c1291m.f56582P.setChecked(z2);
+                break;
+            case 11:
+                boolean z3 = !c1291m.f56601Y0;
+                c1291m.f56601Y0 = z3;
+                c1291m.f56582P.setChecked(z3);
+                break;
+            case 12:
+                boolean z4 = !c1291m.f56601Y0;
+                c1291m.f56601Y0 = z4;
+                c1291m.f56582P.setChecked(z4);
+                break;
+            case 13:
+                int intValue = ((Integer) view.getTag()).intValue();
+                int i = 0;
+                while (true) {
+                    b19[] b19VarArr = c1291m.f56624h;
+                    if (i >= b19VarArr.length) {
+                        break;
+                    } else {
+                        b19VarArr[i].m1858a(intValue == i, true);
+                        i++;
+                    }
+                }
+            default:
+                c1291m.f56590T.setClickable(false);
+                try {
+                    JSONObject put = new JSONObject().put("apiVersion", 2).put("apiVersionMinor", 0);
+                    JSONObject m21647k0 = C1291m.m21647k0();
+                    if (c1291m.f56581O0 == null || c1291m.f56585Q0 != null) {
+                        m21647k0.put("tokenizationSpecification", new h28(c1291m, (byte) 3));
+                    } else {
+                        m21647k0.put("tokenizationSpecification", new h28(c1291m, (byte) 1));
+                    }
+                    put.put("allowedPaymentMethods", new JSONArray().put(m21647k0));
+                    JSONObject jSONObject = new JSONObject();
+                    ArrayList arrayList = new ArrayList(c1291m.f56565G0.invoice.prices);
+                    qdc qdcVar = c1291m.f56573K0;
+                    if (qdcVar != null) {
+                        arrayList.addAll(qdcVar.prices);
+                    }
+                    jSONObject.put("totalPrice", c1291m.m21679o0(arrayList));
+                    jSONObject.put("totalPriceStatus", "FINAL");
+                    if (!TextUtils.isEmpty(c1291m.f56583P0)) {
+                        jSONObject.put("countryCode", c1291m.f56583P0);
+                    }
+                    jSONObject.put("currencyCode", c1291m.f56565G0.invoice.currency);
+                    jSONObject.put("checkoutOption", "COMPLETE_IMMEDIATE_PURCHASE");
+                    put.put("transactionInfo", jSONObject);
+                    put.put("merchantInfo", new JSONObject().put("merchantName", c1291m.f56643t0));
+                    String jSONObject2 = put.toString();
+                    p18 p18Var = new p18();
+                    p18Var.f57721r = true;
+                    chh.m3698i(jSONObject2, "paymentDataRequestJson cannot be null!");
+                    p18Var.f57722s = jSONObject2;
+                    k84 k84Var = c1291m.f56616e;
+                    k84Var.getClass();
+                    u3e m29760b = v3e.m29760b();
+                    m29760b.f74266a = new glf(p18Var, (byte) 5);
+                    m29760b.f74268c = new v54[]{hag.f26345a};
+                    m29760b.f74267b = true;
+                    m29760b.f74269d = (char) 23707;
+                    f80.m6813a(k84Var.m1813e(1, m29760b.m28599a()), c1291m.getParentActivity());
+                    break;
+                } catch (JSONException e) {
+                    u94.m28732g(e);
+                }
         }
-        canvas.restore();
-    }
-
-    /* renamed from: b */
-    public final void m25405b(t87 t87Var) {
-        u18 u18Var = this.f69040r;
-        ckb ckbVar = u18Var.f71996a;
-        if (t87Var == null) {
-            return;
-        }
-        int[] iArr = t87Var.f69641g;
-        int[] iArr2 = t87Var.f69642h;
-        boolean m7660o = ckbVar == null ? gkb.f23248I.m7660o() : ckbVar.mo2985b();
-        byte b = u18Var.f71998c;
-        Paint paint = this.f69024b;
-        Paint paint2 = this.f69023a;
-        if (b != 1) {
-            paint2.setColor(t87Var.m25588e(0, ckbVar));
-            paint.setColor(t87Var.m25598o(m7660o) ? t87Var.m25588e(1, ckbVar) : t87Var.m25588e(0, ckbVar));
-            this.f69028f = t87Var.m25598o(m7660o);
-            this.f69029g = false;
-            return;
-        }
-        if (m7660o && t87Var.m25590g() != t87Var.m25589f() && t87Var.m25592i() == t87Var.m25589f()) {
-            paint2.setColor(t87Var.m25588e(1, ckbVar));
-            paint.setColor(t87Var.m25588e(0, ckbVar));
-        } else {
-            paint2.setColor(t87Var.m25588e(0, ckbVar));
-            paint.setColor(t87Var.m25588e(1, ckbVar));
-        }
-        this.f69025c.setColor(t87Var.m25588e(2, ckbVar));
-        this.f69028f = t87Var.m25591h(m7660o) != (m7660o ? iArr2 : iArr)[0];
-        int m25593j = t87Var.m25593j(m7660o);
-        if (m7660o) {
-            iArr = iArr2;
-        }
-        this.f69029g = m25593j != iArr[0];
     }
 }

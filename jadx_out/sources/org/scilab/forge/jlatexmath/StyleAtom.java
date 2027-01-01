@@ -1,23 +1,23 @@
 package org.scilab.forge.jlatexmath;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class StyleAtom extends Atom {
 
     /* renamed from: at */
-    private Atom f49811at;
+    private Atom f51672at;
     private int style;
 
     public StyleAtom(int i, Atom atom) {
         this.style = i;
-        this.f49811at = atom;
+        this.f51672at = atom;
     }
 
     @Override // org.scilab.forge.jlatexmath.Atom
     public Box createBox(TeXEnvironment teXEnvironment) {
         int style = teXEnvironment.getStyle();
         teXEnvironment.setStyle(this.style);
-        Box createBox = this.f49811at.createBox(teXEnvironment);
+        Box createBox = this.f51672at.createBox(teXEnvironment);
         teXEnvironment.setStyle(style);
         return createBox;
     }

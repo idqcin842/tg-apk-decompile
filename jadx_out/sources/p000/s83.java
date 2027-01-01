@@ -1,36 +1,44 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.math.BigInteger;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class s83 extends y83 implements Comparable {
+public final class s83 implements rx9 {
 
-    /* renamed from: e */
-    public final int f65766e;
-
-    /* renamed from: f */
-    public final int f65767f;
-
-    public s83(int i, vxb vxbVar, int i2, v83 v83Var, int i3) {
-        super(i, vxbVar, i2);
-        int i4;
-        this.f65766e = ws6.m29745c(i3, v83Var.f75441B0) ? 1 : 0;
-        uj4 uj4Var = this.f86308d;
-        int i5 = uj4Var.f73413A;
-        int i6 = -1;
-        if (i5 != -1 && (i4 = uj4Var.f73414B) != -1) {
-            i6 = i5 * i4;
-        }
-        this.f65767f = i6;
-    }
-
-    @Override // p000.y83
     /* renamed from: a */
-    public final int mo23406a() {
-        return this.f65766e;
+    public final /* synthetic */ t83 f68657a;
+
+    public s83(t83 t83Var) {
+        this.f68657a = t83Var;
     }
 
-    @Override // java.lang.Comparable
-    public final int compareTo(Object obj) {
-        return Integer.compare(this.f65767f, ((s83) obj).f65767f);
+    @Override // p000.rx9
+    /* renamed from: c */
+    public final boolean mo2481c() {
+        return true;
+    }
+
+    @Override // p000.rx9
+    /* renamed from: d */
+    public final boolean mo2482d() {
+        return false;
+    }
+
+    @Override // p000.rx9
+    /* renamed from: f */
+    public final qx9 mo2483f(long j) {
+        t83 t83Var = this.f68657a;
+        long j2 = t83Var.f71455b;
+        BigInteger valueOf = BigInteger.valueOf((t83Var.f71457d.f74928i * j) / 1000000);
+        long j3 = t83Var.f71456c;
+        tx9 tx9Var = new tx9(j, jwe.m13846k((valueOf.multiply(BigInteger.valueOf(j3 - j2)).divide(BigInteger.valueOf(t83Var.f71459f)).longValue() + j2) - 30000, t83Var.f71455b, j3 - 1));
+        return new qx9(tx9Var, tx9Var);
+    }
+
+    @Override // p000.rx9
+    /* renamed from: h */
+    public final long mo2484h() {
+        return (this.f68657a.f71459f * 1000000) / r5.f71457d.f74928i;
     }
 }

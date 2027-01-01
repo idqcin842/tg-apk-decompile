@@ -1,229 +1,466 @@
 .class public final Lff1;
-.super Lorg/telegram/ui/Components/RadialProgressView;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ls7e;
 
 
 # instance fields
-.field public final synthetic O:B
-
-.field public final synthetic P:Ljava/lang/Object;
+.field public final synthetic a:Lgf1;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lkk5;Landroid/content/Context;B)V
+.method public constructor <init>(Lgf1;)V
     .locals 0
 
     .line 1
-    iput-byte p3, p0, Lff1;->O:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lff1;->P:Ljava/lang/Object;
-
     .line 4
+    iput-object p1, p0, Lff1;->a:Lgf1;
+
     .line 5
-    const/4 p1, 0x0
-
     .line 6
-    invoke-direct {p0, p2, p1}, Lorg/telegram/ui/Components/RadialProgressView;-><init>(Landroid/content/Context;Lckb;)V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public constructor <init>(Lorg/telegram/ui/PhotoViewer;Landroid/view/ContextThemeWrapper;Lckb;)V
-    .locals 1
-
-    const/4 v0, 0x3
-
-    iput-byte v0, p0, Lff1;->O:B
-
-    .line 10
-    iput-object p1, p0, Lff1;->P:Ljava/lang/Object;
-
-    invoke-direct {p0, p2, p3}, Lorg/telegram/ui/Components/RadialProgressView;-><init>(Landroid/content/Context;Lckb;)V
-
     return-void
 .end method
 
 
 # virtual methods
-.method public final invalidate()V
+.method public final c()Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lff1;->a:Lgf1;
+
+    .line 2
+    .line 3
+    iget-boolean p0, p0, Lgf1;->N:Z
+
+    .line 4
+    .line 5
+    return p0
+.end method
+
+.method public final d()Landroid/graphics/ColorFilter;
+    .locals 0
+
+    .line 1
+    sget-object p0, Lw7e;->p3:Landroid/graphics/PorterDuffColorFilter;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final e(Ljava/lang/String;)Landroid/graphics/Paint;
     .locals 1
 
     .line 1
-    iget-byte v0, p0, Lff1;->O:B
+    const-string v0, "paintDivider"
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     .line 4
     .line 5
     .line 6
-    invoke-super {p0}, Landroid/view/View;->invalidate()V
+    move-result v0
 
     .line 7
+    if-eqz v0, :cond_0
+
     .line 8
     .line 9
-    return-void
+    iget-object p0, p0, Lff1;->a:Lgf1;
 
     .line 10
-    :pswitch_0
-    invoke-super {p0}, Landroid/view/View;->invalidate()V
-
     .line 11
+    iget-object p0, p0, Lgf1;->C0:Landroid/graphics/Paint;
+
     .line 12
     .line 13
-    iget-object p0, p0, Lff1;->P:Ljava/lang/Object;
+    return-object p0
 
     .line 14
-    .line 15
-    check-cast p0, Lorg/telegram/ui/PhotoViewer;
+    :cond_0
+    invoke-static {p1}, Lw7e;->W0(Ljava/lang/String;)Landroid/graphics/Paint;
 
+    .line 15
     .line 16
     .line 17
-    iget-object p0, p0, Lorg/telegram/ui/PhotoViewer;->f0:Lua8;
+    move-result-object p0
 
     .line 18
-    .line 19
-    if-eqz p0, :cond_0
-
-    .line 20
-    .line 21
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
-    .line 22
-    .line 23
-    .line 24
-    :cond_0
-    return-void
-
-    .line 25
-    :pswitch_data_0
-    .packed-switch 0x3
-        :pswitch_0
-    .end packed-switch
+    return-object p0
 .end method
 
-.method public final setAlpha(F)V
-    .locals 2
+.method public final f()Li7a;
+    .locals 0
 
     .line 1
-    iget-byte v0, p0, Lff1;->O:B
+    sget-object p0, Lw7e;->X:Li7a;
 
     .line 2
     .line 3
-    iget-object v1, p0, Lff1;->P:Ljava/lang/Object;
+    return-object p0
+.end method
+
+.method public final g()Z
+    .locals 0
+
+    .line 1
+    sget-boolean p0, Lgca;->B0:Z
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public final getDrawable(Ljava/lang/String;)Landroid/graphics/drawable/Drawable;
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lff1;->a:Lgf1;
+
+    .line 2
+    .line 3
+    iget-object v1, v0, Lgf1;->B0:Landroid/graphics/drawable/Drawable;
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
+    iget-object v2, v0, Lgf1;->A0:Landroid/graphics/drawable/Drawable;
 
     .line 6
     .line 7
-    .line 8
-    invoke-super {p0, p1}, Lorg/telegram/ui/Components/RadialProgressView;->setAlpha(F)V
+    const-string v3, "drawableMsgIn"
 
+    .line 8
     .line 9
+    invoke-virtual {p1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
     .line 10
     .line 11
-    check-cast v1, Lorg/telegram/ui/PhotoViewer;
-
     .line 12
+    move-result v3
+
     .line 13
-    iget-object p0, v1, Lorg/telegram/ui/PhotoViewer;->f0:Lua8;
+    if-eqz v3, :cond_0
 
     .line 14
     .line 15
-    if-eqz p0, :cond_0
+    iget-object p0, v0, Lgf1;->w0:Li17;
 
     .line 16
     .line 17
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+    return-object p0
 
     .line 18
+    :cond_0
+    const-string v3, "drawableMsgInSelected"
+
     .line 19
     .line 20
-    :cond_0
-    return-void
+    invoke-virtual {p1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     .line 21
-    :pswitch_0
-    invoke-super {p0, p1}, Lorg/telegram/ui/Components/RadialProgressView;->setAlpha(F)V
-
     .line 22
     .line 23
+    move-result v3
+
     .line 24
-    check-cast v1, Lhc6;
+    if-eqz v3, :cond_1
 
     .line 25
     .line 26
-    iget-object p0, v1, Lhc6;->h:Lx41;
+    iget-object p0, v0, Lgf1;->x0:Li17;
 
     .line 27
     .line 28
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+    return-object p0
 
     .line 29
+    :cond_1
+    const-string v3, "drawableMsgOut"
+
     .line 30
     .line 31
-    return-void
+    invoke-virtual {p1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     .line 32
-    :pswitch_1
-    invoke-super {p0, p1}, Lorg/telegram/ui/Components/RadialProgressView;->setAlpha(F)V
-
     .line 33
     .line 34
+    move-result v3
+
     .line 35
-    check-cast v1, Lk95;
+    if-eqz v3, :cond_2
 
     .line 36
     .line 37
-    iget-object p0, v1, Lk95;->e:Lx41;
+    iget-object p0, v0, Lgf1;->y0:Li17;
 
     .line 38
     .line 39
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+    return-object p0
 
     .line 40
+    :cond_2
+    const-string v3, "drawableMsgOutSelected"
+
     .line 41
     .line 42
-    return-void
+    invoke-virtual {p1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     .line 43
-    :pswitch_2
-    invoke-super {p0, p1}, Lorg/telegram/ui/Components/RadialProgressView;->setAlpha(F)V
-
     .line 44
     .line 45
+    move-result v3
+
     .line 46
-    check-cast v1, Lhf1;
+    if-eqz v3, :cond_3
 
     .line 47
     .line 48
-    iget-object p0, v1, Lhf1;->h:Lx41;
+    iget-object p0, v0, Lgf1;->z0:Li17;
 
     .line 49
     .line 50
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+    return-object p0
 
     .line 51
+    :cond_3
+    const-string v3, "drawableMsgOutCheckRead"
+
     .line 52
     .line 53
-    return-void
+    invoke-virtual {p1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     .line 54
-    nop
-
     .line 55
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 56
+    move-result v3
+
+    .line 57
+    if-eqz v3, :cond_4
+
+    .line 58
+    .line 59
+    sget p1, Lw7e;->wb:I
+
+    .line 60
+    .line 61
+    invoke-virtual {p0, p1}, Lff1;->j(I)I
+
+    .line 62
+    .line 63
+    .line 64
+    move-result p0
+
+    .line 65
+    sget-object p1, Landroid/graphics/PorterDuff$Mode;->MULTIPLY:Landroid/graphics/PorterDuff$Mode;
+
+    .line 66
+    .line 67
+    invoke-virtual {v2, p0, p1}, Landroid/graphics/drawable/Drawable;->setColorFilter(ILandroid/graphics/PorterDuff$Mode;)V
+
+    .line 68
+    .line 69
+    .line 70
+    return-object v2
+
+    .line 71
+    :cond_4
+    const-string v2, "drawableMsgOutHalfCheck"
+
+    .line 72
+    .line 73
+    invoke-virtual {p1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 74
+    .line 75
+    .line 76
+    move-result v2
+
+    .line 77
+    if-eqz v2, :cond_5
+
+    .line 78
+    .line 79
+    sget p1, Lw7e;->wb:I
+
+    .line 80
+    .line 81
+    invoke-virtual {p0, p1}, Lff1;->j(I)I
+
+    .line 82
+    .line 83
+    .line 84
+    move-result p0
+
+    .line 85
+    sget-object p1, Landroid/graphics/PorterDuff$Mode;->MULTIPLY:Landroid/graphics/PorterDuff$Mode;
+
+    .line 86
+    .line 87
+    invoke-virtual {v1, p0, p1}, Landroid/graphics/drawable/Drawable;->setColorFilter(ILandroid/graphics/PorterDuff$Mode;)V
+
+    .line 88
+    .line 89
+    .line 90
+    return-object v1
+
+    .line 91
+    :cond_5
+    iget-object p0, v0, Lgf1;->u0:Ls7e;
+
+    .line 92
+    .line 93
+    if-eqz p0, :cond_6
+
+    .line 94
+    .line 95
+    invoke-interface {p0, p1}, Ls7e;->getDrawable(Ljava/lang/String;)Landroid/graphics/drawable/Drawable;
+
+    .line 96
+    .line 97
+    .line 98
+    move-result-object p0
+
+    .line 99
+    return-object p0
+
+    .line 100
+    :cond_6
+    invoke-static {p1}, Lw7e;->R0(Ljava/lang/String;)Landroid/graphics/drawable/Drawable;
+
+    .line 101
+    .line 102
+    .line 103
+    move-result-object p0
+
+    .line 104
+    return-object p0
+.end method
+
+.method public final h(I)I
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Lff1;->j(I)I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public final i()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final j(I)I
+    .locals 2
+
+    .line 1
+    iget-object p0, p0, Lff1;->a:Lgf1;
+
+    .line 2
+    .line 3
+    iget-object v0, p0, Lgf1;->v0:Landroid/util/SparseIntArray;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Landroid/util/SparseIntArray;->indexOfKey(I)I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v1
+
+    .line 9
+    if-ltz v1, :cond_0
+
+    .line 10
+    .line 11
+    invoke-virtual {v0, v1}, Landroid/util/SparseIntArray;->valueAt(I)I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result p0
+
+    .line 15
+    return p0
+
+    .line 16
+    :cond_0
+    iget-object p0, p0, Lgf1;->u0:Ls7e;
+
+    .line 17
+    .line 18
+    if-eqz p0, :cond_1
+
+    .line 19
+    .line 20
+    invoke-interface {p0, p1}, Ls7e;->j(I)I
+
+    .line 21
+    .line 22
+    .line 23
+    move-result p0
+
+    .line 24
+    return p0
+
+    .line 25
+    :cond_1
+    const/4 p0, 0x0
+
+    .line 26
+    const/4 v0, 0x0
+
+    .line 27
+    invoke-static {p0, p1, v0}, Lw7e;->v0([ZIZ)I
+
+    .line 28
+    .line 29
+    .line 30
+    move-result p0
+
+    .line 31
+    return p0
+.end method
+
+.method public final k(II)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final l(I)I
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Lff1;->j(I)I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
 .end method

@@ -1,41 +1,36 @@
 package p000;
 
-import java.util.ArrayList;
-import java.util.HashMap;
-import java.util.Iterator;
+import android.content.Context;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class eg7 implements Iterable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class eg7 extends l1a {
 
-    /* renamed from: a */
-    public final HashMap f15453a = new HashMap();
+    /* renamed from: n */
+    public final /* synthetic */ byte f15405n;
 
-    /* renamed from: b */
-    public final ArrayList f15454b = new ArrayList();
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ eg7(Context context, s7e s7eVar, byte b) {
+        super(context, s7eVar);
+        this.f15405n = b;
+    }
 
-    public eg7(HashMap hashMap) {
-        String str = (String) hashMap.get("cookie");
-        if (str != null) {
-            for (String str2 : str.split(";")) {
-                String[] split = str2.trim().split("=");
-                if (split.length == 2) {
-                    this.f15453a.put(split[0], split[1]);
+    @Override // p000.l1a
+    public final int getHeaderHeight() {
+        switch (this.f15405n) {
+            case 0:
+                if (getResources().getConfiguration().orientation != 2) {
+                    break;
+                } else {
+                    break;
                 }
-            }
+            default:
+                if (getResources().getConfiguration().orientation != 2) {
+                    break;
+                } else {
+                    break;
+                }
         }
-    }
-
-    /* renamed from: h */
-    public final void m6554h() {
-        Iterator it = this.f15454b.iterator();
-        if (it.hasNext()) {
-            throw ws6.m29754l(it);
-        }
-    }
-
-    @Override // java.lang.Iterable
-    public final Iterator iterator() {
-        return this.f15453a.keySet().iterator();
+        return AbstractC0361gm.m8796M(54.0f);
     }
 }

@@ -1,47 +1,79 @@
 package p000;
 
-import org.json.JSONObject;
+import android.text.TextUtils;
+import java.util.ArrayList;
+import org.telegram.tgnet.ConnectionsManager;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final /* synthetic */ class xq0 implements v8c {
+public final class xq0 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f84607a;
+    public final int f87104a;
 
     /* renamed from: b */
-    public final /* synthetic */ ps0 f84608b;
+    public final long f87105b;
 
     /* renamed from: c */
-    public final /* synthetic */ ms0 f84609c;
+    public int f87106c;
 
-    public /* synthetic */ xq0(ps0 ps0Var, ms0 ms0Var, byte b) {
-        this.f84607a = b;
-        this.f84608b = ps0Var;
-        this.f84609c = ms0Var;
+    /* renamed from: d */
+    public boolean f87107d;
+
+    /* renamed from: f */
+    public long f87109f;
+
+    /* renamed from: h */
+    public boolean f87111h;
+
+    /* renamed from: i */
+    public boolean f87112i;
+
+    /* renamed from: j */
+    public String f87113j;
+
+    /* renamed from: e */
+    public final ArrayList f87108e = new ArrayList();
+
+    /* renamed from: g */
+    public int f87110g = 1;
+
+    public xq0(int i, long j) {
+        this.f87111h = false;
+        this.f87112i = false;
+        this.f87113j = null;
+        this.f87104a = i;
+        this.f87105b = j;
+        if (System.currentTimeMillis() - this.f87109f > 900000) {
+            this.f87106c = 0;
+            this.f87107d = false;
+            this.f87112i = false;
+            this.f87109f = 0L;
+            this.f87113j = null;
+            this.f87111h = false;
+            m32158a();
+        }
     }
 
-    @Override // p000.v8c
     /* renamed from: a */
-    public final void mo82a(Object obj) {
-        byte b = this.f84607a;
-        ms0 ms0Var = this.f84609c;
-        ps0 ps0Var = this.f84608b;
-        switch (b) {
-            case 0:
-                ps0Var.m22097u(ms0Var, "location_requested", (JSONObject) obj);
-                break;
-            case 1:
-                ps0Var.m22097u(ms0Var, "location_requested", (JSONObject) obj);
-                break;
-            default:
-                if (!((Boolean) obj).booleanValue()) {
-                    ps0Var.m22097u(ms0Var, "home_screen_failed", ps0.m22062x("UNSUPPORTED", "error"));
-                    break;
-                } else {
-                    ps0Var.m22097u(ms0Var, "home_screen_added", null);
-                    break;
-                }
+    public final void m32158a() {
+        if (this.f87111h || this.f87112i || this.f87107d) {
+            return;
         }
+        this.f87109f = System.currentTimeMillis();
+        this.f87111h = true;
+        ivd ivdVar = new ivd();
+        int i = this.f87104a;
+        ivdVar.peer = ra7.m25539w1(i).m25785n1(this.f87105b);
+        ivdVar.limit = 20;
+        int i2 = this.f87110g;
+        ivdVar.order_by_date = i2 == 3;
+        ivdVar.order_by_revenue = i2 == 2;
+        if (TextUtils.isEmpty(this.f87113j)) {
+            ivdVar.offset = "";
+        } else {
+            ivdVar.offset = this.f87113j;
+        }
+        ConnectionsManager.getInstance(i).sendRequest(ivdVar, new C0093bg(this, (byte) 8));
     }
 }

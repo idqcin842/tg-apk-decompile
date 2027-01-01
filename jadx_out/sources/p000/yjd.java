@@ -1,51 +1,29 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLEnumObject;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class yjd implements xkd {
+public final class yjd extends TLMethod {
+    public gub peer;
 
-    /* renamed from: a */
-    public final byte f87496a;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public yjd(int i) {
-        this.f87496a = i;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return TLEnumObject.TLdeserialize(inputSerializedData, i, z, new q4d((byte) 25));
     }
 
-    @Override // java.lang.annotation.Annotation
-    public final Class annotationType() {
-        return xkd.class;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "help.hidePromoData";
     }
 
-    @Override // java.lang.annotation.Annotation
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof xkd)) {
-            return false;
-        }
-        xkd xkdVar = (xkd) obj;
-        return this.f87496a == xkdVar.zza() && rkd.f63746a.equals(xkdVar.zzb());
-    }
-
-    @Override // java.lang.annotation.Annotation
-    public final int hashCode() {
-        return (this.f87496a ^ 14552422) + (rkd.f63746a.hashCode() ^ 2041407134);
-    }
-
-    @Override // java.lang.annotation.Annotation
-    public final String toString() {
-        return "@com.google.firebase.encoders.proto.Protobuf(tag=" + ((int) this.f87496a) + "intEncoding=" + rkd.f63746a + ')';
-    }
-
-    @Override // p000.xkd
-    public final int zza() {
-        return this.f87496a;
-    }
-
-    @Override // p000.xkd
-    public final rkd zzb() {
-        return rkd.f63746a;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(505748629);
+        this.peer.serializeToStream(outputSerializedData);
     }
 }

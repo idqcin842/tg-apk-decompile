@@ -1,32 +1,29 @@
-.class public final synthetic Lgz0;
+.class public interface abstract Lgz0;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lao3;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # virtual methods
-.method public final a(Ldma;FF)V
-    .locals 0
+.method public abstract a()Z
+.end method
 
-    .line 1
-    const/4 p0, 0x0
+.method public abstract b(F)V
+.end method
 
-    .line 2
-    cmpg-float p0, p2, p0
+.method public abstract c(Lj01;)V
+.end method
 
-    .line 3
-    .line 4
-    if-gtz p0, :cond_0
+.method public abstract d()Z
+.end method
 
-    .line 5
-    .line 6
-    invoke-virtual {p1}, Ldma;->d()V
+.method public abstract e(I)I
+.end method
 
-    .line 7
-    .line 8
-    .line 9
-    :cond_0
-    return-void
+.method public abstract f(I)Z
+.end method
+
+.method public abstract g(Lj01;)V
+.end method
+
+.method public abstract h(I)I
 .end method

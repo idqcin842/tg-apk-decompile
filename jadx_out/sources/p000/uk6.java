@@ -1,35 +1,30 @@
 package p000;
 
-import android.content.Context;
-import android.media.session.MediaController;
-import java.util.ArrayList;
-import java.util.HashMap;
+import android.media.MediaCodec;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public class uk6 {
+public class uk6 extends l53 {
 
     /* renamed from: a */
-    public final MediaController f73557a;
+    public final int f75808a;
 
-    /* renamed from: b */
-    public final Object f73558b = new Object();
-
-    /* renamed from: c */
-    public final ArrayList f73559c = new ArrayList();
-
-    /* renamed from: d */
-    public final HashMap f73560d = new HashMap();
-
-    /* renamed from: e */
-    public final mt6 f73561e;
-
-    public uk6(Context context, mt6 mt6Var) {
-        this.f73561e = mt6Var;
-        MediaController mediaController = new MediaController(context, mt6Var.f43335b);
-        this.f73557a = mediaController;
-        if (mt6Var.m15903a() == null) {
-            mediaController.sendCommand("android.support.v4.media.session.command.GET_EXTRA_BINDER", null, new jx2(this));
+    /* JADX WARN: Illegal instructions before constructor call */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public uk6(IllegalStateException illegalStateException, vk6 vk6Var) {
+        super(r0.toString(), illegalStateException);
+        int i;
+        StringBuilder sb = new StringBuilder("Decoder failed: ");
+        sb.append(vk6Var == null ? null : vk6Var.f79204a);
+        if (illegalStateException instanceof MediaCodec.CodecException) {
+            MediaCodec.CodecException codecException = (MediaCodec.CodecException) illegalStateException;
+            codecException.getDiagnosticInfo();
+            i = codecException.getErrorCode();
+        } else {
+            i = 0;
         }
+        this.f75808a = i;
     }
 }

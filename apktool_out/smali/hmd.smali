@@ -1,42 +1,61 @@
-.class public abstract Lhmd;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Lhmd;
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# direct methods
-.method public static a(Lcom/google/android/gms/common/api/Status;)Lmo;
-    .locals 1
+# instance fields
+.field public hash:I
+
+
+# virtual methods
+.method public final deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+    .locals 0
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/gms/common/api/Status;->c:Landroid/app/PendingIntent;
+    invoke-static {p1, p2, p3}, Luyc;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Luyc;
 
     .line 2
     .line 3
-    if-eqz v0, :cond_0
-
     .line 4
-    .line 5
-    new-instance v0, Lsa9;
+    move-result-object p0
 
+    .line 5
+    return-object p0
+.end method
+
+.method public final getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "messages.getAvailableEffects"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, -0x215df5c7
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
     .line 6
     .line 7
-    invoke-direct {v0, p0}, Lmo;-><init>(Lcom/google/android/gms/common/api/Status;)V
+    iget p0, p0, Lhmd;->hash:I
 
     .line 8
     .line 9
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
     .line 10
-    return-object v0
-
     .line 11
-    :cond_0
-    new-instance v0, Lmo;
-
     .line 12
-    .line 13
-    invoke-direct {v0, p0}, Lmo;-><init>(Lcom/google/android/gms/common/api/Status;)V
-
-    .line 14
-    .line 15
-    .line 16
-    return-object v0
+    return-void
 .end method

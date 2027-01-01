@@ -5,13 +5,13 @@ import com.google.android.gms.tasks.Task;
 import com.google.android.recaptcha.internal.zzdz;
 import com.google.android.recaptcha.internal.zzeq;
 import org.telegram.tgnet.TLObject;
-import p000.bse;
 import p000.fv2;
-import p000.hb9;
+import p000.gc9;
 import p000.ju2;
-import p000.wdb;
+import p000.qih;
+import p000.t1e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class Recaptcha {
     public static final Recaptcha INSTANCE = new Recaptcha();
@@ -24,11 +24,11 @@ public final class Recaptcha {
     }
 
     /* renamed from: getClient-BWLJW6A$default, reason: not valid java name */
-    public static /* synthetic */ Object m32727getClientBWLJW6A$default(Recaptcha recaptcha, Application application, String str, long j, ju2 ju2Var, int i, Object obj) {
+    public static /* synthetic */ Object m34427getClientBWLJW6A$default(Recaptcha recaptcha, Application application, String str, long j, ju2 ju2Var, int i, Object obj) {
         if ((i & 4) != 0) {
             j = 10000;
         }
-        return recaptcha.m32728getClientBWLJW6A(application, str, j, ju2Var);
+        return recaptcha.m34428getClientBWLJW6A(application, str, j, ju2Var);
     }
 
     public static final Task<RecaptchaTasksClient> getTasksClient(Application application, String str) {
@@ -45,7 +45,7 @@ public final class Recaptcha {
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
-    public final Object m32728getClientBWLJW6A(Application application, String str, long j, ju2 ju2Var) {
+    public final Object m34428getClientBWLJW6A(Application application, String str, long j, ju2 ju2Var) {
         Recaptcha$getClient$1 recaptcha$getClient$1;
         int i;
         try {
@@ -57,19 +57,19 @@ public final class Recaptcha {
                     Object obj = recaptcha$getClient$1.zza;
                     i = recaptcha$getClient$1.zzc;
                     if (i != 0) {
-                        bse.m3238b(obj);
+                        qih.m24862b(obj);
                         recaptcha$getClient$1.zzc = 1;
                         obj = zzdz.zzb(application, str, j, recaptcha$getClient$1);
-                        fv2 fv2Var = fv2.f19799a;
+                        fv2 fv2Var = fv2.f19384a;
                         if (obj == fv2Var) {
                             return fv2Var;
                         }
                     } else {
                         if (i != 1) {
-                            wdb.m29485b("call to 'resume' before 'invoke' with coroutine");
+                            t1e.m27432h("call to 'resume' before 'invoke' with coroutine");
                             return null;
                         }
-                        bse.m3238b(obj);
+                        qih.m24862b(obj);
                     }
                     return (zzeq) obj;
                 }
@@ -78,7 +78,7 @@ public final class Recaptcha {
             }
             return (zzeq) obj;
         } catch (Throwable th) {
-            return new hb9(th);
+            return new gc9(th);
         }
         recaptcha$getClient$1 = new Recaptcha$getClient$1(this, ju2Var);
         Object obj2 = recaptcha$getClient$1.zza;

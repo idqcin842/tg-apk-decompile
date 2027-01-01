@@ -1,86 +1,176 @@
 package p000;
 
+import android.content.Context;
 import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.text.style.ReplacementSpan;
+import android.graphics.drawable.Drawable;
+import android.graphics.drawable.ShapeDrawable;
+import android.view.View;
+import android.widget.FrameLayout;
+import android.widget.TextView;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class ee2 extends ReplacementSpan {
+public final class ee2 extends C1137oo {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f15289a;
+    /* renamed from: s */
+    public final /* synthetic */ byte f15259s;
 
-    /* renamed from: b */
-    public final Object f15290b;
+    /* renamed from: w */
+    public Object f15260w;
 
-    public ee2(hz8 hz8Var) {
-        this.f15289a = (byte) 0;
-        this.f15290b = hz8Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ ee2(FrameLayout frameLayout, Context context, byte b) {
+        super(context, false, false, false);
+        this.f15259s = b;
+        this.f15260w = frameLayout;
     }
 
-    @Override // android.text.style.ReplacementSpan
-    public final void draw(Canvas canvas, CharSequence charSequence, int i, int i2, float f, int i3, int i4, int i5, Paint paint) {
-        switch (this.f15289a) {
-            case 0:
-                Paint.FontMetricsInt fontMetricsInt = paint.getFontMetricsInt();
-                int i6 = ((fontMetricsInt.ascent + fontMetricsInt.descent) / 2) + i4;
-                hz8 hz8Var = (hz8) this.f15290b;
-                int i7 = (int) f;
-                hz8Var.setBounds(i7, i6 - AbstractC1097nl.m16645M(12.0f), AbstractC1097nl.m16645M(24.0f) + i7, AbstractC1097nl.m16645M(12.0f) + i6);
-                hz8Var.setAlpha(paint.getAlpha());
-                hz8Var.draw(canvas);
+    @Override // android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        switch (this.f15259s) {
+            case 4:
+                int measuredWidth = (int) ((getMeasuredWidth() - getDrawable().m17818c()) - AbstractC0361gm.m8796M(20.0f));
+                Drawable drawable = (Drawable) this.f15260w;
+                drawable.setBounds(measuredWidth, tj8.m27882E(17.0f, getMeasuredHeight(), 2), AbstractC0361gm.m8796M(17.0f) + measuredWidth, (AbstractC0361gm.m8796M(17.0f) + getMeasuredHeight()) / 2);
+                drawable.draw(canvas);
+                super.dispatchDraw(canvas);
+                break;
+            default:
+                super.dispatchDraw(canvas);
                 break;
         }
     }
 
-    @Override // android.text.style.ReplacementSpan
-    public final int getSize(Paint paint, CharSequence charSequence, int i, int i2, Paint.FontMetricsInt fontMetricsInt) {
-        byte b = this.f15289a;
-        Object obj = this.f15290b;
-        switch (b) {
-            case 0:
-                if (fontMetricsInt != null) {
-                    Paint.FontMetricsInt fontMetricsInt2 = paint.getFontMetricsInt();
-                    int i3 = fontMetricsInt2.ascent;
-                    int i4 = (fontMetricsInt2.descent + i3) / 2;
-                    int m22223z = AbstractC1442pw.m22223z(12.0f, i4, i3);
-                    fontMetricsInt.top = m22223z;
-                    fontMetricsInt.ascent = m22223z;
-                    int m29747e = ws6.m29747e(12.0f, i4, fontMetricsInt2.descent);
-                    fontMetricsInt.bottom = m29747e;
-                    fontMetricsInt.descent = m29747e;
-                }
-                return AbstractC1097nl.m16645M(32.0f);
-            case 1:
-                return ((rz6) obj).f64969y;
-            case 2:
-                return (int) ((qe7) obj).f59627e2;
+    @Override // android.view.View
+    public final void invalidate() {
+        switch (this.f15259s) {
             case 3:
-                return ((uq3) obj).getSize(paint, charSequence, i, i2, fontMetricsInt);
+                super.invalidate();
+                fi8 fi8Var = (fi8) this.f15260w;
+                hi8 hi8Var = fi8Var.f18412d;
+                if (fi8Var == hi8Var.f27216k1.getPinnedHeader()) {
+                    hi8Var.f27216k1.invalidate();
+                    break;
+                }
+                break;
             default:
-                return (int) ((y7c) obj).f86268j2;
+                super.invalidate();
+                break;
         }
     }
 
-    public /* synthetic */ ee2(Object obj, byte b) {
-        this.f15289a = b;
-        this.f15290b = obj;
+    @Override // p000.C1137oo, android.view.View
+    public final void onDraw(Canvas canvas) {
+        int m30884q1;
+        switch (this.f15259s) {
+            case 0:
+                super.onDraw(canvas);
+                ((ge2) this.f15260w).m8367f();
+                break;
+            case 1:
+                ShapeDrawable shapeDrawable = (ShapeDrawable) this.f15260w;
+                if (shapeDrawable != null && shapeDrawable.getPaint().getColor() != (m30884q1 = w7e.m30884q1(0.15f, w7e.m30898v0(null, w7e.f81054F6, false)))) {
+                    shapeDrawable.getPaint().setColor(m30884q1);
+                }
+                shapeDrawable.setBounds(0, 0, (int) (getDrawable().m17818c() + getPaddingLeft() + getPaddingRight()), getMeasuredHeight());
+                shapeDrawable.draw(canvas);
+                super.onDraw(canvas);
+                break;
+            case 5:
+                fue fueVar = (fue) this.f15260w;
+                fueVar.f19353d.setBounds(0, 0, getMeasuredWidth() - AbstractC0361gm.m8796M(20.0f), getMeasuredHeight());
+                fueVar.f19353d.draw(canvas);
+                canvas.save();
+                canvas.translate(AbstractC0361gm.m8796M(15.0f), 0.0f);
+                super.onDraw(canvas);
+                canvas.translate(((getMeasuredWidth() - m18763d()) / 2.0f) - AbstractC0361gm.m8796M(30.0f), AbstractC0361gm.m8796M(11.0f));
+                fueVar.f19351b.draw(canvas);
+                canvas.restore();
+                break;
+            default:
+                super.onDraw(canvas);
+                break;
+        }
     }
 
-    /* renamed from: a */
-    private final void m6469a(Canvas canvas, CharSequence charSequence, int i, int i2, float f, int i3, int i4, int i5, Paint paint) {
+    @Override // p000.C1137oo, android.view.View
+    public final void onMeasure(int i, int i2) {
+        switch (this.f15259s) {
+            case 2:
+                y66 y66Var = (y66) this.f15260w;
+                TextView textView = y66Var.f88566f;
+                TextView textView2 = y66Var.f88564d;
+                int size = View.MeasureSpec.getSize(i);
+                if (size <= 0) {
+                    size = AbstractC0361gm.f23080q.x - AbstractC0361gm.m8796M(20.0f);
+                }
+                super.onMeasure(View.MeasureSpec.makeMeasureSpec((int) ((size - tj8.m27888d(textView2, textView2.getPaint())) - tj8.m27888d(textView, textView.getPaint())), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(24.0f), TLObject.FLAG_30));
+                break;
+            default:
+                super.onMeasure(i, i2);
+                break;
+        }
     }
 
-    /* renamed from: b */
-    private final void m6470b(Canvas canvas, CharSequence charSequence, int i, int i2, float f, int i3, int i4, int i5, Paint paint) {
+    @Override // android.view.View
+    public final boolean post(Runnable runnable) {
+        switch (this.f15259s) {
+            case 3:
+                hi8 hi8Var = ((fi8) this.f15260w).f18412d;
+                C1615un c1615un = hi8.f27205K1;
+                return hi8Var.f6392b.post(runnable);
+            default:
+                return super.post(runnable);
+        }
     }
 
-    /* renamed from: c */
-    private final void m6471c(Canvas canvas, CharSequence charSequence, int i, int i2, float f, int i3, int i4, int i5, Paint paint) {
+    @Override // android.view.View
+    public final boolean postDelayed(Runnable runnable, long j) {
+        switch (this.f15259s) {
+            case 3:
+                hi8 hi8Var = ((fi8) this.f15260w).f18412d;
+                C1615un c1615un = hi8.f27205K1;
+                return hi8Var.f6392b.postDelayed(runnable, j);
+            default:
+                return super.postDelayed(runnable, j);
+        }
     }
 
-    /* renamed from: d */
-    private final void m6472d(Canvas canvas, CharSequence charSequence, int i, int i2, float f, int i3, int i4, int i5, Paint paint) {
+    @Override // android.view.View
+    public final boolean verifyDrawable(Drawable drawable) {
+        switch (this.f15259s) {
+            case 5:
+                return super.verifyDrawable(drawable) || drawable == ((fue) this.f15260w).f19353d;
+            default:
+                return super.verifyDrawable(drawable);
+        }
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ ee2(Context context, boolean z, boolean z2, boolean z3) {
+        super(context, z, z2, z3);
+        this.f15259s = (byte) 1;
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public ee2(fue fueVar, Context context) {
+        super(context, true, true, true);
+        this.f15259s = (byte) 5;
+        this.f15260w = fueVar;
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public ee2(y66 y66Var, Context context) {
+        super(context, false, true, true);
+        this.f15259s = (byte) 2;
+        this.f15260w = y66Var;
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public ee2(yva yvaVar, Context context, Drawable drawable) {
+        super(context, false, false, false);
+        this.f15259s = (byte) 4;
+        this.f15260w = drawable;
     }
 }

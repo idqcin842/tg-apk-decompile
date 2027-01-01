@@ -1,9 +1,9 @@
 .class public final synthetic Lew2;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lo8c;
+.implements Lmwe;
 
 
 # instance fields
@@ -19,25 +19,25 @@
 
 .field public final synthetic f:Ljava/lang/String;
 
-.field public final synthetic g:La21;
+.field public final synthetic g:Ls21;
 
-.field public final synthetic h:Lgw2;
+.field public final synthetic h:Lcm1;
 
 .field public final synthetic i:I
 
 .field public final synthetic j:Ljava/util/TreeSet;
 
-.field public final synthetic k:Lje;
+.field public final synthetic k:Lgw2;
 
-.field public final synthetic l:Lckb;
+.field public final synthetic l:Ls7e;
 
-.field public final synthetic m:Lqhb;
+.field public final synthetic m:Lf5e;
 
-.field public final synthetic n:Llu0;
+.field public final synthetic n:Lbv0;
 
 
 # direct methods
-.method public synthetic constructor <init>([ZI[I[I[Ljava/lang/String;Ljava/lang/String;La21;Lgw2;ILjava/util/TreeSet;Lje;Lckb;Lqhb;Llu0;)V
+.method public synthetic constructor <init>([ZI[I[I[Ljava/lang/String;Ljava/lang/String;Ls21;Lcm1;ILjava/util/TreeSet;Lgw2;Ls7e;Lf5e;Lbv0;)V
     .locals 0
 
     .line 1
@@ -70,11 +70,11 @@
 
     .line 15
     .line 16
-    iput-object p7, p0, Lew2;->g:La21;
+    iput-object p7, p0, Lew2;->g:Ls21;
 
     .line 17
     .line 18
-    iput-object p8, p0, Lew2;->h:Lgw2;
+    iput-object p8, p0, Lew2;->h:Lcm1;
 
     .line 19
     .line 20
@@ -86,19 +86,19 @@
 
     .line 23
     .line 24
-    iput-object p11, p0, Lew2;->k:Lje;
+    iput-object p11, p0, Lew2;->k:Lgw2;
 
     .line 25
     .line 26
-    iput-object p12, p0, Lew2;->l:Lckb;
+    iput-object p12, p0, Lew2;->l:Ls7e;
 
     .line 27
     .line 28
-    iput-object p13, p0, Lew2;->m:Lqhb;
+    iput-object p13, p0, Lew2;->m:Lf5e;
 
     .line 29
     .line 30
-    iput-object p14, p0, Lew2;->n:Llu0;
+    iput-object p14, p0, Lew2;->n:Lbv0;
 
     .line 31
     .line 32
@@ -111,7 +111,7 @@
     .locals 9
 
     .line 1
-    check-cast p1, Lorg/telegram/tgnet/TLRPC$Bool;
+    check-cast p1, Lorg/telegram/tgnet/TLEnumObject;
 
     .line 2
     .line 3
@@ -161,179 +161,187 @@
 
     .line 24
     .line 25
-    instance-of p1, p1, Lorg/telegram/tgnet/TLRPC$TL_boolTrue;
+    sget-object v0, Lyeb;->b:Lyeb;
 
     .line 26
     .line 27
-    iget-object v3, p0, Lew2;->f:Ljava/lang/String;
+    invoke-static {v0, p1}, Llbb;->d(Lorg/telegram/tgnet/TLEnum;Lorg/telegram/tgnet/TLObject;)Z
 
     .line 28
     .line 29
-    iget-object v0, p0, Lew2;->g:La21;
-
     .line 30
+    move-result p1
+
     .line 31
-    const/4 v8, 0x1
+    iget-object v3, p0, Lew2;->f:Ljava/lang/String;
 
     .line 32
-    if-eqz p1, :cond_0
-
     .line 33
-    .line 34
-    iget-object p1, p0, Lew2;->e:[Ljava/lang/String;
+    iget-object v0, p0, Lew2;->g:Ls21;
 
+    .line 34
     .line 35
+    const/4 v8, 0x1
+
     .line 36
-    aput-object v3, p1, v1
+    if-eqz p1, :cond_0
 
     .line 37
     .line 38
-    invoke-virtual {v0, v8}, La21;->setEnabled(Z)V
+    iget-object p1, p0, Lew2;->e:[Ljava/lang/String;
 
     .line 39
     .line 40
+    aput-object v3, p1, v1
+
     .line 41
-    iget-object p0, p0, Lew2;->h:Lgw2;
-
     .line 42
-    .line 43
-    invoke-virtual {p0}, Lgw2;->run()V
+    invoke-virtual {v0, v8}, Ls21;->setEnabled(Z)V
 
+    .line 43
     .line 44
     .line 45
-    .line 46
-    return-void
+    iget-object p0, p0, Lew2;->h:Lcm1;
 
+    .line 46
     .line 47
-    :cond_0
-    if-nez p2, :cond_1
+    invoke-virtual {p0}, Lcm1;->run()V
 
     .line 48
     .line 49
-    const-string p1, "USERNAME_OCCUPIED"
-
     .line 50
+    return-void
+
     .line 51
-    :goto_0
-    move-object v5, p1
+    :cond_0
+    if-nez p2, :cond_1
 
     .line 52
-    goto :goto_1
-
     .line 53
-    :cond_1
-    iget-object p1, p2, Lorg/telegram/tgnet/TLRPC$TL_error;->text:Ljava/lang/String;
+    const-string p1, "USERNAME_OCCUPIED"
 
     .line 54
     .line 55
-    goto :goto_0
+    :goto_0
+    move-object v5, p1
 
     .line 56
+    goto :goto_1
+
+    .line 57
+    :cond_1
+    iget-object p1, p2, Lorg/telegram/tgnet/TLRPC$TL_error;->text:Ljava/lang/String;
+
+    .line 58
+    .line 59
+    goto :goto_0
+
+    .line 60
     :goto_1
     iget v2, p0, Lew2;->i:I
 
-    .line 57
-    .line 58
-    iget-object v4, p0, Lew2;->j:Ljava/util/TreeSet;
-
-    .line 59
-    .line 60
-    iget-object v6, p0, Lew2;->k:Lje;
-
     .line 61
     .line 62
-    iget-object v7, p0, Lew2;->l:Lckb;
+    iget-object v4, p0, Lew2;->j:Ljava/util/TreeSet;
 
     .line 63
     .line 64
-    invoke-static/range {v2 .. v7}, Llw2;->d(ILjava/lang/String;Ljava/util/TreeSet;Ljava/lang/String;Lje;Lckb;)Ljava/lang/CharSequence;
+    iget-object v6, p0, Lew2;->k:Lgw2;
 
     .line 65
     .line 66
-    .line 67
-    move-result-object p1
+    iget-object v7, p0, Lew2;->l:Ls7e;
 
+    .line 67
     .line 68
-    if-eqz p1, :cond_2
+    invoke-static/range {v2 .. v7}, Llw2;->d(ILjava/lang/String;Ljava/util/TreeSet;Ljava/lang/String;Lgw2;Ls7e;)Ljava/lang/CharSequence;
 
     .line 69
     .line 70
-    move-object v2, p1
-
     .line 71
-    goto :goto_2
+    move-result-object p1
 
     .line 72
-    :cond_2
-    const v2, 0x7f0ff305
+    if-eqz p1, :cond_2
 
     .line 73
     .line 74
+    move-object v2, p1
+
     .line 75
-    const/4 v3, 0x0
+    goto :goto_2
 
     .line 76
-    invoke-static {v2, v3}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    :cond_2
+    const v2, 0x7f0ff2e2
 
     .line 77
     .line 78
     .line 79
-    move-result-object v2
+    const/4 v3, 0x0
 
     .line 80
-    :goto_2
-    iget-object v3, p0, Lew2;->m:Lqhb;
+    invoke-static {v2, v3}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 81
     .line 82
-    invoke-virtual {v3, v2}, Lqhb;->setText(Ljava/lang/CharSequence;)V
-
     .line 83
-    .line 84
-    .line 85
-    invoke-virtual {v3}, Lqhb;->getTextView()Lu26;
-
-    .line 86
-    .line 87
-    .line 88
     move-result-object v2
 
+    .line 84
+    :goto_2
+    iget-object v3, p0, Lew2;->m:Lf5e;
+
+    .line 85
+    .line 86
+    invoke-virtual {v3, v2}, Lf5e;->setText(Ljava/lang/CharSequence;)V
+
+    .line 87
+    .line 88
     .line 89
-    sget v3, Lgkb;->q7:I
+    invoke-virtual {v3}, Lf5e;->getTextView()Lc56;
 
     .line 90
     .line 91
-    invoke-static {v2, v3, v7}, Lelb;->W(Landroid/widget/TextView;ILckb;)V
-
     .line 92
+    move-result-object v2
+
     .line 93
+    sget v3, Lw7e;->k7:I
+
     .line 94
-    if-nez p1, :cond_3
-
     .line 95
-    .line 96
-    if-eqz p2, :cond_3
+    invoke-static {v2, v3, v7}, Lz8e;->W(Landroid/widget/TextView;ILs7e;)V
 
+    .line 96
     .line 97
     .line 98
-    invoke-virtual {v0, v8}, La21;->setEnabled(Z)V
+    if-nez p1, :cond_3
 
     .line 99
     .line 100
+    if-eqz p2, :cond_3
+
     .line 101
-    iget-object p0, p0, Lew2;->n:Llu0;
-
     .line 102
-    .line 103
-    iget-object p0, p0, Llu0;->E:Landroid/widget/FrameLayout;
+    invoke-virtual {v0, v8}, Ls21;->setEnabled(Z)V
 
+    .line 103
     .line 104
     .line 105
-    invoke-static {p0, v7, p2, v1}, Lbi8;->s(Landroid/widget/FrameLayout;Lckb;Lorg/telegram/tgnet/TLRPC$TL_error;Z)V
+    iget-object p0, p0, Lew2;->n:Lbv0;
 
     .line 106
     .line 107
+    iget-object p0, p0, Lbv0;->H:Landroid/widget/FrameLayout;
+
     .line 108
+    .line 109
+    invoke-static {p0, v7, p2, v1}, Ltj8;->t(Landroid/widget/FrameLayout;Ls7e;Lorg/telegram/tgnet/TLRPC$TL_error;Z)V
+
+    .line 110
+    .line 111
+    .line 112
     :cond_3
     return-void
 .end method

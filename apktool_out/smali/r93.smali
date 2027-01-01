@@ -1,92 +1,270 @@
 .class public final Lr93;
-.super Liia;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lsab;
+.super Lwle;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final r:Ljava/lang/String;
+.field public final J:Z
 
-.field public final s:Lbbb;
+.field public final K:Z
+
+.field public final L:Z
+
+.field public final M:Z
+
+.field public N:Z
+
+.field public final O:Z
+
+.field public final P:Z
+
+.field public final Q:Landroid/util/SparseArray;
+
+.field public final R:Landroid/util/SparseBooleanArray;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Lbbb;)V
-    .locals 2
+.method public constructor <init>()V
+    .locals 1
+
+    .line 81
+    invoke-direct {p0}, Lwle;-><init>()V
+
+    .line 82
+    new-instance v0, Landroid/util/SparseArray;
+
+    invoke-direct {v0}, Landroid/util/SparseArray;-><init>()V
+
+    iput-object v0, p0, Lr93;->Q:Landroid/util/SparseArray;
+
+    .line 83
+    new-instance v0, Landroid/util/SparseBooleanArray;
+
+    invoke-direct {v0}, Landroid/util/SparseBooleanArray;-><init>()V
+
+    iput-object v0, p0, Lr93;->R:Landroid/util/SparseBooleanArray;
+
+    const/4 v0, 0x1
+
+    .line 84
+    iput-boolean v0, p0, Lr93;->J:Z
+
+    .line 85
+    iput-boolean v0, p0, Lr93;->K:Z
+
+    .line 86
+    iput-boolean v0, p0, Lr93;->L:Z
+
+    .line 87
+    iput-boolean v0, p0, Lr93;->M:Z
+
+    .line 88
+    iput-boolean v0, p0, Lr93;->N:Z
+
+    .line 89
+    iput-boolean v0, p0, Lr93;->O:Z
+
+    .line 90
+    iput-boolean v0, p0, Lr93;->P:Z
+
+    return-void
+.end method
+
+.method public constructor <init>(Ls93;)V
+    .locals 6
 
     .line 1
-    const/4 v0, 0x2
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    new-array v1, v0, [Lxab;
-
     .line 3
     .line 4
-    new-array v0, v0, [Lyab;
+    invoke-virtual {p0, p1}, Lwle;->d(Lxle;)V
 
     .line 5
     .line 6
-    invoke-direct {p0, v1, v0}, Liia;-><init>([Li53;[Lk53;)V
-
     .line 7
+    iget-boolean v0, p1, Ls93;->w0:Z
+
     .line 8
     .line 9
-    iput-object p1, p0, Lr93;->r:Ljava/lang/String;
+    iput-boolean v0, p0, Lr93;->J:Z
 
     .line 10
     .line 11
-    const/16 p1, 0x400
+    iget-boolean v0, p1, Ls93;->x0:Z
 
     .line 12
     .line 13
-    invoke-virtual {p0, p1}, Liia;->q(I)V
+    iput-boolean v0, p0, Lr93;->K:Z
 
     .line 14
     .line 15
-    .line 16
-    iput-object p2, p0, Lr93;->s:Lbbb;
+    iget-boolean v0, p1, Ls93;->y0:Z
 
+    .line 16
     .line 17
+    iput-boolean v0, p0, Lr93;->L:Z
+
     .line 18
+    .line 19
+    iget-boolean v0, p1, Ls93;->z0:Z
+
+    .line 20
+    .line 21
+    iput-boolean v0, p0, Lr93;->M:Z
+
+    .line 22
+    .line 23
+    iget-boolean v0, p1, Ls93;->A0:Z
+
+    .line 24
+    .line 25
+    iput-boolean v0, p0, Lr93;->N:Z
+
+    .line 26
+    .line 27
+    iget-boolean v0, p1, Ls93;->B0:Z
+
+    .line 28
+    .line 29
+    iput-boolean v0, p0, Lr93;->O:Z
+
+    .line 30
+    .line 31
+    iget-boolean v0, p1, Ls93;->C0:Z
+
+    .line 32
+    .line 33
+    iput-boolean v0, p0, Lr93;->P:Z
+
+    .line 34
+    .line 35
+    iget-object v0, p1, Ls93;->D0:Landroid/util/SparseArray;
+
+    .line 36
+    .line 37
+    new-instance v1, Landroid/util/SparseArray;
+
+    .line 38
+    .line 39
+    invoke-direct {v1}, Landroid/util/SparseArray;-><init>()V
+
+    .line 40
+    .line 41
+    .line 42
+    const/4 v2, 0x0
+
+    .line 43
+    :goto_0
+    invoke-virtual {v0}, Landroid/util/SparseArray;->size()I
+
+    .line 44
+    .line 45
+    .line 46
+    move-result v3
+
+    .line 47
+    if-ge v2, v3, :cond_0
+
+    .line 48
+    .line 49
+    invoke-virtual {v0, v2}, Landroid/util/SparseArray;->keyAt(I)I
+
+    .line 50
+    .line 51
+    .line 52
+    move-result v3
+
+    .line 53
+    new-instance v4, Ljava/util/HashMap;
+
+    .line 54
+    .line 55
+    invoke-virtual {v0, v2}, Landroid/util/SparseArray;->valueAt(I)Ljava/lang/Object;
+
+    .line 56
+    .line 57
+    .line 58
+    move-result-object v5
+
+    .line 59
+    check-cast v5, Ljava/util/Map;
+
+    .line 60
+    .line 61
+    invoke-direct {v4, v5}, Ljava/util/HashMap;-><init>(Ljava/util/Map;)V
+
+    .line 62
+    .line 63
+    .line 64
+    invoke-virtual {v1, v3, v4}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
+
+    .line 65
+    .line 66
+    .line 67
+    add-int/lit8 v2, v2, 0x1
+
+    .line 68
+    .line 69
+    goto :goto_0
+
+    .line 70
+    :cond_0
+    iput-object v1, p0, Lr93;->Q:Landroid/util/SparseArray;
+
+    .line 71
+    .line 72
+    iget-object p1, p1, Ls93;->E0:Landroid/util/SparseBooleanArray;
+
+    .line 73
+    .line 74
+    invoke-virtual {p1}, Landroid/util/SparseBooleanArray;->clone()Landroid/util/SparseBooleanArray;
+
+    .line 75
+    .line 76
+    .line 77
+    move-result-object p1
+
+    .line 78
+    iput-object p1, p0, Lr93;->R:Landroid/util/SparseBooleanArray;
+
+    .line 79
+    .line 80
     return-void
 .end method
 
 
 # virtual methods
-.method public final b(J)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public final f()Li53;
-    .locals 0
-
-    .line 1
-    new-instance p0, Lxab;
-
-    .line 2
-    .line 3
-    invoke-direct {p0}, Lxab;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    return-object p0
-.end method
-
-.method public final g()Lk53;
+.method public final a(Lule;)V
     .locals 1
 
     .line 1
-    new-instance v0, Lnia;
+    iget-object p0, p0, Lwle;->H:Ljava/util/HashMap;
 
     .line 2
     .line 3
-    invoke-direct {v0, p0}, Lnia;-><init>(Lr93;)V
+    iget-object v0, p1, Lule;->a:Lole;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0, v0, p1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public final b()Lxle;
+    .locals 1
+
+    .line 1
+    new-instance v0, Ls93;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p0}, Ls93;-><init>(Lr93;)V
 
     .line 4
     .line 5
@@ -94,154 +272,14 @@
     return-object v0
 .end method
 
-.method public final getName()Ljava/lang/String;
+.method public final c()Lwle;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lr93;->r:Ljava/lang/String;
+    invoke-super {p0}, Lwle;->c()Lwle;
 
     .line 2
     .line 3
-    return-object p0
-.end method
-
-.method public final h(Ljava/lang/Throwable;)Lg53;
-    .locals 1
-
-    .line 1
-    new-instance p0, Ltab;
-
-    .line 2
-    .line 3
-    const-string v0, "Unexpected decode error"
-
     .line 4
-    .line 5
-    invoke-direct {p0, v0, p1}, Ljava/lang/Exception;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    .line 6
-    .line 7
-    .line 8
-    return-object p0
-.end method
-
-.method public final i(Li53;Lk53;Z)Lg53;
-    .locals 4
-
-    .line 1
-    check-cast p1, Lxab;
-
-    .line 2
-    .line 3
-    check-cast p2, Lyab;
-
-    .line 4
-    .line 5
-    :try_start_0
-    iget-object v0, p1, Li53;->c:Ljava/nio/ByteBuffer;
-
-    .line 6
-    .line 7
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 8
-    .line 9
-    .line 10
-    invoke-virtual {v0}, Ljava/nio/ByteBuffer;->array()[B
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object v1
-
-    .line 14
-    invoke-virtual {v0}, Ljava/nio/Buffer;->limit()I
-
-    .line 15
-    .line 16
-    .line 17
-    move-result v0
-
-    .line 18
-    iget-object p0, p0, Lr93;->s:Lbbb;
-
-    .line 19
-    .line 20
-    if-eqz p3, :cond_0
-
-    .line 21
-    .line 22
-    invoke-interface {p0}, Lbbb;->reset()V
-
-    .line 23
-    .line 24
-    .line 25
-    :cond_0
-    const/4 p3, 0x0
-
-    .line 26
-    invoke-interface {p0, p3, v0, v1}, Lbbb;->q(II[B)Lrab;
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-object p0
-
-    .line 30
-    iget-wide v0, p1, Li53;->e:J
-
-    .line 31
-    .line 32
-    iget-wide v2, p1, Lxab;->r:J
-
-    .line 33
-    .line 34
-    iput-wide v0, p2, Lk53;->timeUs:J
-
-    .line 35
-    .line 36
-    iput-object p0, p2, Lyab;->a:Lrab;
-
-    .line 37
-    .line 38
-    const-wide p0, 0x7fffffffffffffffL
-
-    .line 39
-    .line 40
-    .line 41
-    .line 42
-    .line 43
-    cmp-long p0, v2, p0
-
-    .line 44
-    .line 45
-    if-eqz p0, :cond_1
-
-    .line 46
-    .line 47
-    move-wide v0, v2
-
-    .line 48
-    :cond_1
-    iput-wide v0, p2, Lyab;->b:J
-
-    .line 49
-    .line 50
-    iput-boolean p3, p2, Lk53;->shouldBeSkipped:Z
-    :try_end_0
-    .catch Ltab; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 51
-    .line 52
-    const/4 p0, 0x0
-
-    .line 53
-    return-object p0
-
-    .line 54
-    :catch_0
-    move-exception p0
-
-    .line 55
     return-object p0
 .end method

@@ -1,41 +1,59 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class pre extends l2e {
-    private static final pre zzb;
-    private int zzd;
-    private int zze;
-    private boolean zzf;
-    private long zzg;
-    private boolean zzh;
-    private int zzi;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Typeface;
+import android.text.style.ReplacementSpan;
 
-    static {
-        pre preVar = new pre();
-        zzb = preVar;
-        l2e.m14582k(pre.class, preVar);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class pre extends ReplacementSpan {
+
+    /* renamed from: b */
+    public final qu3 f60925b;
+
+    /* renamed from: a */
+    public final Paint.FontMetricsInt f60924a = new Paint.FontMetricsInt();
+
+    /* renamed from: c */
+    public float f60926c = 1.0f;
+
+    public pre(qu3 qu3Var) {
+        hhh.m10726a(qu3Var, "metadata cannot be null");
+        this.f60925b = qu3Var;
     }
 
-    @Override // p000.l2e
-    /* renamed from: d */
-    public final Object mo3204d(int i) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
+    @Override // android.text.style.ReplacementSpan
+    public final void draw(Canvas canvas, CharSequence charSequence, int i, int i2, float f, int i3, int i4, int i5, Paint paint) {
+        hu3.m11052a().getClass();
+        qu3 qu3Var = this.f60925b;
+        lkf lkfVar = qu3Var.f63929b;
+        Typeface typeface = (Typeface) lkfVar.f40789e;
+        Typeface typeface2 = paint.getTypeface();
+        paint.setTypeface(typeface);
+        canvas.drawText((char[]) lkfVar.f40787c, qu3Var.f63928a << 1, 2, f, i4, paint);
+        paint.setTypeface(typeface2);
+    }
+
+    @Override // android.text.style.ReplacementSpan
+    public final int getSize(Paint paint, CharSequence charSequence, int i, int i2, Paint.FontMetricsInt fontMetricsInt) {
+        Paint.FontMetricsInt fontMetricsInt2 = this.f60924a;
+        paint.getFontMetricsInt(fontMetricsInt2);
+        float abs = Math.abs(fontMetricsInt2.descent - fontMetricsInt2.ascent) * 1.0f;
+        qu3 qu3Var = this.f60925b;
+        this.f60926c = abs / (qu3Var.m25079b().m5695a(14) != 0 ? r8.f14160b.getShort(r1 + r8.f14159a) : (short) 0);
+        td7 m25079b = qu3Var.m25079b();
+        int m5695a = m25079b.m5695a(14);
+        if (m5695a != 0) {
+            m25079b.f14160b.getShort(m5695a + m25079b.f14159a);
         }
-        if (i2 == 2) {
-            return new ibe(zzb, "\u0004\u0005\u0000\u0001\u0001\u0005\u0005\u0000\u0000\u0000\u0001င\u0000\u0002ဇ\u0001\u0003ဂ\u0002\u0004ဇ\u0003\u0005င\u0004", new Object[]{"zzd", "zze", "zzf", "zzg", "zzh", "zzi"});
+        short s = (short) ((qu3Var.m25079b().m5695a(12) != 0 ? r5.f14160b.getShort(r7 + r5.f14159a) : (short) 0) * this.f60926c);
+        if (fontMetricsInt != null) {
+            fontMetricsInt.ascent = fontMetricsInt2.ascent;
+            fontMetricsInt.descent = fontMetricsInt2.descent;
+            fontMetricsInt.top = fontMetricsInt2.top;
+            fontMetricsInt.bottom = fontMetricsInt2.bottom;
         }
-        if (i2 == 3) {
-            return new pre();
-        }
-        if (i2 == 4) {
-            return new lpd(zzb);
-        }
-        if (i2 == 5) {
-            return zzb;
-        }
-        throw null;
+        return s;
     }
 }

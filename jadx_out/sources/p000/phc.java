@@ -1,50 +1,39 @@
 package p000;
 
-import org.telegram.messenger.voip.VoIPService;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class phc implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class phc extends TLObject {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f57182a;
+    public static final /* synthetic */ int f59341a = 0;
+    public TLRPC.Document document;
+    public ArrayList<String> languages = new ArrayList<>();
+    public int version;
 
-    /* renamed from: b */
-    public final /* synthetic */ VoIPService f57183b;
-
-    /* renamed from: c */
-    public final /* synthetic */ int f57184c;
-
-    public /* synthetic */ phc(VoIPService voIPService, int i, byte b) {
-        this.f57182a = b;
-        this.f57183b = voIPService;
-        this.f57184c = i;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "transcriptionModel";
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f57182a;
-        int i = this.f57184c;
-        VoIPService voIPService = this.f57183b;
-        switch (b) {
-            case 0:
-                voIPService.lambda$startGroupCall$28(i);
-                break;
-            case 1:
-                voIPService.lambda$onSignalBarCountChanged$119(i);
-                break;
-            case 2:
-                voIPService.lambda$onConnectionStateChanged$116(i);
-                break;
-            case 3:
-                voIPService.lambda$startConferenceGroupCall$39(i);
-                break;
-            case 4:
-                voIPService.lambda$startScreenCapture$60(i);
-                break;
-            default:
-                voIPService.lambda$updateConnectionState$78(i);
-                break;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.document = TLRPC.Document.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.languages = Vector.deserializeString(inputSerializedData, z);
+        this.version = inputSerializedData.readInt32(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(12676885);
+        this.document.serializeToStream(outputSerializedData);
+        Vector.serializeString(outputSerializedData, this.languages);
+        outputSerializedData.writeInt32(this.version);
     }
 }

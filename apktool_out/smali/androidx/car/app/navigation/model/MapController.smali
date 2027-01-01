@@ -1,12 +1,12 @@
 .class public final Landroidx/car/app/navigation/model/MapController;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
 .field private final mMapActionStrip:Landroidx/car/app/model/ActionStrip;
 
-.field private final mPanModeDelegate:Ljv7;
+.field private final mPanModeDelegate:Lrx7;
 
 
 # direct methods
@@ -22,7 +22,7 @@
     const/4 v0, 0x0
 
     .line 5
-    iput-object v0, p0, Landroidx/car/app/navigation/model/MapController;->mPanModeDelegate:Ljv7;
+    iput-object v0, p0, Landroidx/car/app/navigation/model/MapController;->mPanModeDelegate:Lrx7;
 
     .line 6
     .line 7
@@ -33,7 +33,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Leg6;)V
+.method public constructor <init>(Lmi6;)V
     .locals 0
 
     .line 10
@@ -81,7 +81,7 @@
 
     .line 12
     .line 13
-    iget-object v1, p0, Landroidx/car/app/navigation/model/MapController;->mPanModeDelegate:Ljv7;
+    iget-object v1, p0, Landroidx/car/app/navigation/model/MapController;->mPanModeDelegate:Lrx7;
 
     .line 14
     .line 15
@@ -108,7 +108,7 @@
     move-result-object v1
 
     .line 24
-    iget-object v3, p1, Landroidx/car/app/navigation/model/MapController;->mPanModeDelegate:Ljv7;
+    iget-object v3, p1, Landroidx/car/app/navigation/model/MapController;->mPanModeDelegate:Lrx7;
 
     .line 25
     .line 26
@@ -185,11 +185,11 @@
     return-object p0
 .end method
 
-.method public getPanModeDelegate()Ljv7;
+.method public getPanModeDelegate()Lrx7;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Landroidx/car/app/navigation/model/MapController;->mPanModeDelegate:Ljv7;
+    iget-object p0, p0, Landroidx/car/app/navigation/model/MapController;->mPanModeDelegate:Lrx7;
 
     .line 2
     .line 3
@@ -200,7 +200,7 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Landroidx/car/app/navigation/model/MapController;->mPanModeDelegate:Ljv7;
+    iget-object v0, p0, Landroidx/car/app/navigation/model/MapController;->mPanModeDelegate:Lrx7;
 
     .line 2
     .line 3

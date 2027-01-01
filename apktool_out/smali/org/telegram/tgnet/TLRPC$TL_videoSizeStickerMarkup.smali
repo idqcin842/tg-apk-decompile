@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_videoSizeStickerMarkup;
 .super Lorg/telegram/tgnet/TLRPC$VideoSize;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -21,7 +21,7 @@
 # instance fields
 .field public sticker_id:J
 
-.field public stickerset:Lorg/telegram/tgnet/TLRPC$InputStickerSet;
+.field public stickerset:Lowb;
 
 
 # direct methods
@@ -51,7 +51,7 @@
     move-result v0
 
     .line 5
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$InputStickerSet;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$InputStickerSet;
+    invoke-static {p1, v0, p2}, Lowb;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lowb;
 
     .line 6
     .line 7
@@ -59,7 +59,7 @@
     move-result-object v0
 
     .line 9
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_videoSizeStickerMarkup;->stickerset:Lorg/telegram/tgnet/TLRPC$InputStickerSet;
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_videoSizeStickerMarkup;->stickerset:Lowb;
 
     .line 10
     .line 11
@@ -104,7 +104,7 @@
     .line 5
     .line 6
     .line 7
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_videoSizeStickerMarkup;->stickerset:Lorg/telegram/tgnet/TLRPC$InputStickerSet;
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_videoSizeStickerMarkup;->stickerset:Lowb;
 
     .line 8
     .line 9

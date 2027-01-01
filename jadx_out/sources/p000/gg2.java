@@ -1,33 +1,26 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class gg2 implements hja {
+import android.os.Parcel;
+import android.os.Parcelable;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class gg2 extends AbstractC0005a4 {
+    public static final Parcelable.Creator<gg2> CREATOR = new t01((byte) 8);
 
     /* renamed from: a */
-    public final /* synthetic */ eg2 f22690a;
+    public final boolean f22360a;
 
-    /* renamed from: b */
-    public final /* synthetic */ ig2 f22691b;
-
-    public gg2(ig2 ig2Var, eg2 eg2Var) {
-        this.f22691b = ig2Var;
-        this.f22690a = eg2Var;
+    public gg2(boolean z) {
+        this.f22360a = z;
     }
 
-    @Override // p000.hja
-    /* renamed from: j */
-    public final void mo4605j(int i) {
-        ig2 ig2Var = this.f22691b;
-        ig2Var.f30006p1 = i;
-        ig2Var.m11728z0(true);
-    }
-
-    @Override // p000.hja
-    /* renamed from: n */
-    public final void mo4606n() {
-        int measuredHeight = this.f22691b.f30000j1.getMeasuredHeight();
-        eg2 eg2Var = this.f22690a;
-        eg2Var.m1457z(0 - eg2Var.getScrollX(), measuredHeight - eg2Var.getScrollY(), false);
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        parcel.getClass();
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14529q(parcel, 1, 4);
+        parcel.writeInt(this.f22360a ? 1 : 0);
+        kjh.m14531s(parcel, m14530r);
     }
 }

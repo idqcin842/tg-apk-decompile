@@ -1,166 +1,145 @@
 package p000;
 
 import android.content.Context;
-import android.content.SharedPreferences;
-import android.graphics.drawable.Drawable;
-import java.util.ArrayList;
-import java.util.HashMap;
-import java.util.List;
-import org.telegram.tgnet.ConnectionsManager;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import android.graphics.Canvas;
+import android.widget.TextView;
+import org.telegram.p006ui.Components.EditTextBoldCursor;
+import org.telegram.p006ui.Components.UndoView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public abstract /* synthetic */ class gc1 {
-    /* renamed from: A */
-    public static int m8859A(int i, int i2, Drawable drawable) {
-        return i2 - (drawable.getIntrinsicWidth() / i);
+public final class gc1 extends c56 {
+
+    /* renamed from: P */
+    public final /* synthetic */ byte f21737P;
+
+    /* renamed from: Q */
+    public final /* synthetic */ Object f21738Q;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ gc1(byte b, Context context, Object obj) {
+        super(context, null);
+        this.f21737P = b;
+        this.f21738Q = obj;
     }
 
+    @Override // p000.c56
     /* renamed from: a */
-    public static boolean m8860a(w07 w07Var) {
-        return w07Var != null && w07.m28783B0(w07Var.f78764k) == 1271266957;
+    public final int mo3164a() {
+        switch (this.f21737P) {
+            case 4:
+                return ((UndoView) this.f21738Q).f53890a;
+            default:
+                return super.mo3164a();
+        }
     }
 
-    /* renamed from: b */
-    public static ep2 m8861b() {
-        return new ep2();
-    }
-
+    @Override // p000.c56
     /* renamed from: c */
-    public static hp2 m8862c() {
-        hp2 hp2Var = new hp2();
-        hp2Var.f27829e = -1.7976931348623157E308d;
-        hp2Var.f27830f = Double.MAX_VALUE;
-        return hp2Var;
+    public final int mo3166c() {
+        switch (this.f21737P) {
+            case 3:
+                Integer num = ((f5e) this.f21738Q).f17381d;
+                if (num == null) {
+                    break;
+                } else {
+                    break;
+                }
+        }
+        return super.mo3166c();
     }
 
-    /* renamed from: d */
-    public static kp2 m8863d() {
-        return new kp2();
+    @Override // p000.c56, android.widget.TextView, android.view.View
+    public final void onDraw(Canvas canvas) {
+        byte b = this.f21737P;
+        Object obj = this.f21738Q;
+        switch (b) {
+            case 2:
+                super.onDraw(canvas);
+                ((ge2) obj).m8367f();
+                break;
+            case 3:
+                f5e f5eVar = (f5e) obj;
+                f5eVar.mo6770b();
+                super.onDraw(canvas);
+                f5eVar.mo6769a();
+                break;
+            default:
+                super.onDraw(canvas);
+                break;
+        }
     }
 
-    /* renamed from: e */
-    public static mp2 m8864e() {
-        mp2 mp2Var = new mp2();
-        mp2Var.f43030f = TLObject.FLAG_31;
-        mp2Var.f43031g = ConnectionsManager.DEFAULT_DATACENTER_ID;
-        return mp2Var;
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Type inference failed for: r8v0, types: [android.widget.TextView, c56, gc1, java.lang.Object] */
+    /* JADX WARN: Type inference failed for: r9v0, types: [java.lang.CharSequence] */
+    /* JADX WARN: Type inference failed for: r9v1, types: [java.lang.CharSequence] */
+    /* JADX WARN: Type inference failed for: r9v3, types: [android.text.SpannableStringBuilder] */
+    /* JADX WARN: Type inference failed for: r9v4, types: [java.lang.CharSequence] */
+    /* JADX WARN: Type inference failed for: r9v6, types: [android.text.SpannableStringBuilder] */
+    @Override // p000.c56, android.widget.TextView
+    public final void setText(CharSequence charSequence, TextView.BufferType bufferType) {
+        byte b = this.f21737P;
+        Object obj = this.f21738Q;
+        int i = 0;
+        switch (b) {
+            case 0:
+                if (charSequence != 0) {
+                    charSequence = AbstractC0361gm.m8854X2(charSequence.toString());
+                    int indexOf = charSequence.toString().indexOf(10);
+                    if (indexOf >= 0) {
+                        charSequence.replace(indexOf, indexOf + 1, " ");
+                        charSequence.setSpan(new kl4(w7e.f81753j7, ((hc1) obj).f26446e.getResourceProvider()), 0, indexOf, 33);
+                    }
+                    qre[] qreVarArr = (qre[]) charSequence.getSpans(0, charSequence.length(), qre.class);
+                    while (i < qreVarArr.length) {
+                        charSequence.setSpan(new n01(this, (byte) 1), charSequence.getSpanStart(qreVarArr[i]), charSequence.getSpanEnd(qreVarArr[i]), 33);
+                        charSequence.removeSpan(qreVarArr[i]);
+                        i++;
+                    }
+                }
+                super.setText(charSequence, bufferType);
+                break;
+            case 1:
+                rf1 rf1Var = (rf1) obj;
+                if (charSequence != 0) {
+                    charSequence = AbstractC0361gm.m8854X2(charSequence.toString());
+                    int indexOf2 = charSequence.toString().indexOf(10);
+                    if (indexOf2 >= 0) {
+                        charSequence.replace(indexOf2, indexOf2 + 1, " ");
+                        charSequence.setSpan(new kl4(w7e.f81753j7, rf1Var.getResourceProvider()), 0, indexOf2, 33);
+                    }
+                    qre[] qreVarArr2 = (qre[]) charSequence.getSpans(0, charSequence.length(), qre.class);
+                    EditTextBoldCursor editTextBoldCursor = rf1Var.f66209x;
+                    String obj2 = (editTextBoldCursor == null || editTextBoldCursor.getText() == null) ? "" : rf1Var.f66209x.getText().toString();
+                    while (i < qreVarArr2.length) {
+                        charSequence.setSpan(new C1114o1((Object) this, (Object) obj2, (byte) 2), charSequence.getSpanStart(qreVarArr2[i]), charSequence.getSpanEnd(qreVarArr2[i]), 33);
+                        charSequence.removeSpan(qreVarArr2[i]);
+                        i++;
+                    }
+                }
+                super.setText(charSequence, bufferType);
+                break;
+            case 2:
+                super.setText(ts3.m28181m(charSequence, getPaint().getFontMetricsInt(), false, null, 0), bufferType);
+                break;
+            default:
+                super.setText(charSequence, bufferType);
+                break;
+        }
     }
 
-    /* renamed from: f */
-    public static float m8865f(float f, float f2, float f3) {
-        return (AbstractC1097nl.m16655O(f) * f2) + f3;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public gc1(f5e f5eVar, Context context, z46 z46Var, s7e s7eVar) {
+        super(context, z46Var, s7eVar);
+        this.f21737P = (byte) 3;
+        this.f21738Q = f5eVar;
     }
 
-    /* renamed from: g */
-    public static float m8866g(float f, float f2, float f3, float f4) {
-        return f4 - ((f * f2) * f3);
-    }
-
-    /* renamed from: h */
-    public static float m8867h(float f, float f2, float f3, float f4, float f5) {
-        return (((f * f2) + f3) * f4) + f5;
-    }
-
-    /* renamed from: i */
-    public static int m8868i(float f, int i, int i2) {
-        return (i - AbstractC1097nl.m16645M(f)) + i2;
-    }
-
-    /* renamed from: j */
-    public static int m8869j(int i, int i2, int i3, int i4) {
-        return ((i - i2) * i3) + i4;
-    }
-
-    /* renamed from: k */
-    public static int m8870k(int i, int i2, Drawable drawable) {
-        return (drawable.getIntrinsicHeight() / i) + i2;
-    }
-
-    /* renamed from: l */
-    public static ema m8871l(float f, float f2, float f3) {
-        ema emaVar = new ema(f);
-        emaVar.m6744b(f2);
-        emaVar.m6743a(f3);
-        return emaVar;
-    }
-
-    /* renamed from: m */
-    public static SharedPreferences m8872m(StringBuilder sb, int i, Context context, int i2) {
-        sb.append(i);
-        return context.getSharedPreferences(sb.toString(), i2);
-    }
-
-    /* renamed from: n */
-    public static Integer m8873n(int i, ArrayList arrayList, int i2, ArrayList arrayList2, int i3) {
-        arrayList.add(s76.m24195M0(i, null));
-        arrayList2.add(Integer.valueOf(i2));
-        return Integer.valueOf(i3);
-    }
-
-    /* renamed from: o */
-    public static Object m8874o(int i, List list) {
-        return list.get(list.size() - i);
-    }
-
-    /* renamed from: p */
-    public static String m8875p(int i, String str) {
-        return i + str;
-    }
-
-    /* renamed from: q */
-    public static void m8876q(int i, ArrayList arrayList, ArrayList arrayList2, Integer num) {
-        arrayList.add(s76.m24195M0(i, null));
-        arrayList2.add(num);
-    }
-
-    /* renamed from: r */
-    public static void m8877r(int i, HashMap hashMap, String str, int i2, String str2) {
-        hashMap.put(str, Integer.valueOf(i));
-        hashMap.put(str2, Integer.valueOf(i2));
-    }
-
-    /* renamed from: s */
-    public static void m8878s(g6a g6aVar) {
-        a99.m624a().getClass();
-        a99.m625b(g6aVar);
-    }
-
-    /* renamed from: t */
-    public static void m8879t(String str, int i, ArrayList arrayList, int i2, ArrayList arrayList2) {
-        arrayList.add(s76.m24195M0(i, str));
-        arrayList2.add(Integer.valueOf(i2));
-    }
-
-    /* renamed from: u */
-    public static void m8880u(String str, String str2, String str3) {
-        pbd.m21635f(str3, str + str2);
-    }
-
-    /* renamed from: v */
-    public static /* synthetic */ boolean m8881v(TLRPC.TL_game tL_game) {
-        return tL_game != null;
-    }
-
-    /* renamed from: w */
-    public static float m8882w(float f, float f2, float f3, float f4) {
-        return Math.max(f4, f3 - (f / f2));
-    }
-
-    /* renamed from: x */
-    public static int m8883x(int i, int i2, Drawable drawable) {
-        return (drawable.getIntrinsicWidth() / i) + i2;
-    }
-
-    /* renamed from: y */
-    public static float m8884y(float f, float f2, float f3, float f4) {
-        return ((f - f2) / f3) + f4;
-    }
-
-    /* renamed from: z */
-    public static int m8885z(int i, int i2, Drawable drawable) {
-        return i2 - (drawable.getIntrinsicHeight() / i);
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public gc1(UndoView undoView, Context context, s7e s7eVar) {
+        super(context, s7eVar);
+        this.f21737P = (byte) 4;
+        this.f21738Q = undoView;
     }
 }

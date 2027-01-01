@@ -1,84 +1,108 @@
 .class public final Lzyc;
 .super Lyyc;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# direct methods
-.method public constructor <init>()V
-    .locals 0
+# instance fields
+.field public hash:I
 
-    .line 1
-    invoke-direct {p0}, Lyyc;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public constructor <init>(Lkzc;)V
-    .locals 0
-
-    .line 5
-    invoke-direct {p0, p1}, Lyyc;-><init>(Lkzc;)V
-
-    return-void
-.end method
+.field public reactions:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Lueb;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # virtual methods
-.method public c(ILxm5;)V
+.method public final getName()Ljava/lang/String;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lxyc;->c:Landroid/view/WindowInsets$Builder;
+    const-string p0, "messages.availableReactions"
 
     .line 2
     .line 3
-    invoke-static {p1}, Ljzc;->a(I)I
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 2
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 2
+    .line 3
     .line 4
-    .line 5
-    .line 6
-    move-result p1
+    move-result v0
 
+    .line 5
+    iput v0, p0, Lzyc;->hash:I
+
+    .line 6
     .line 7
-    invoke-virtual {p2}, Lxm5;->d()Landroid/graphics/Insets;
+    new-instance v0, Lvyc;
 
     .line 8
     .line 9
+    const/4 v1, 0x1
+
     .line 10
-    move-result-object p2
+    invoke-direct {v0, v1}, Lvyc;-><init>(B)V
 
     .line 11
-    invoke-virtual {p0, p1, p2}, Landroid/view/WindowInsets$Builder;->setInsets(ILandroid/graphics/Insets;)Landroid/view/WindowInsets$Builder;
-
     .line 12
     .line 13
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
+
     .line 14
+    .line 15
+    .line 16
+    move-result-object p1
+
+    .line 17
+    iput-object p1, p0, Lzyc;->reactions:Ljava/util/ArrayList;
+
+    .line 18
+    .line 19
     return-void
 .end method
 
-.method public i(IZ)V
-    .locals 0
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
 
     .line 1
-    iget-object p0, p0, Lxyc;->c:Landroid/view/WindowInsets$Builder;
+    const v0, 0x768e3aad
 
     .line 2
     .line 3
-    invoke-static {p1}, Ljzc;->a(I)I
-
     .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
     .line 5
     .line 6
-    move-result p1
-
     .line 7
-    invoke-virtual {p0, p1, p2}, Landroid/view/WindowInsets$Builder;->setVisible(IZ)Landroid/view/WindowInsets$Builder;
+    iget v0, p0, Lzyc;->hash:I
 
     .line 8
     .line 9
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
     .line 10
+    .line 11
+    .line 12
+    iget-object p0, p0, Lzyc;->reactions:Ljava/util/ArrayList;
+
+    .line 13
+    .line 14
+    invoke-static {p1, p0}, Lorg/telegram/tgnet/Vector;->serialize(Lorg/telegram/tgnet/OutputSerializedData;Ljava/util/ArrayList;)V
+
+    .line 15
+    .line 16
+    .line 17
     return-void
 .end method

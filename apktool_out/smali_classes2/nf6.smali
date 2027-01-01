@@ -1,70 +1,77 @@
 .class public final synthetic Lnf6;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lorg/telegram/tgnet/RequestDelegate;
+.implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lcg6;
+.field public final synthetic b:Lpf6;
+
+.field public final synthetic c:Ldn4;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcg6;B)V
+.method public synthetic constructor <init>(BLdn4;Lpf6;)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lnf6;->a:B
+    iput-byte p1, p0, Lnf6;->a:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Lnf6;->b:Lcg6;
+    iput-object p3, p0, Lnf6;->b:Lpf6;
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p2, p0, Lnf6;->c:Ldn4;
 
     .line 6
     .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final run(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
-    .locals 2
+.method public final onClick(Landroid/view/View;)V
+    .locals 1
 
     .line 1
-    iget-byte v0, p0, Lnf6;->a:B
+    iget-byte p1, p0, Lnf6;->a:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Lnf6;->b:Lcg6;
+    iget-object v0, p0, Lnf6;->c:Ldn4;
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
+    iget-object p0, p0, Lnf6;->b:Lpf6;
 
     .line 6
     .line 7
-    .line 8
-    new-instance v0, Lmf6;
+    packed-switch p1, :pswitch_data_0
 
+    .line 8
     .line 9
     .line 10
-    const/4 v1, 0x1
+    invoke-virtual {v0, p0}, Ldn4;->T(Lpf6;)V
 
     .line 11
-    invoke-direct {v0, p0, p2, p1, v1}, Lmf6;-><init>(Lcg6;Lorg/telegram/tgnet/TLRPC$TL_error;Lorg/telegram/tgnet/TLObject;B)V
-
     .line 12
     .line 13
+    return-void
+
     .line 14
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    :pswitch_0
+    invoke-virtual {v0, p0}, Ldn4;->T(Lpf6;)V
 
     .line 15
     .line 16
@@ -72,28 +79,9 @@
     return-void
 
     .line 18
-    :pswitch_0
-    new-instance p1, Le26;
+    nop
 
     .line 19
-    .line 20
-    const/16 v0, 0x19
-
-    .line 21
-    .line 22
-    invoke-direct {p1, p0, p2, v0}, Le26;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
-
-    .line 23
-    .line 24
-    .line 25
-    invoke-static {p1}, Lnl;->e3(Ljava/lang/Runnable;)V
-
-    .line 26
-    .line 27
-    .line 28
-    return-void
-
-    .line 29
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

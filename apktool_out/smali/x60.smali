@@ -1,113 +1,193 @@
 .class public final Lx60;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Llo7;
+.super La4;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
-.field public static final a:Lx60;
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lx60;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-.field public static final b:Lw64;
+
+# instance fields
+.field public final a:Z
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 3
+    .locals 2
 
     .line 1
-    new-instance v0, Lx60;
+    new-instance v0, Lmfg;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    const/16 v1, 0xd
 
     .line 4
     .line 5
-    .line 6
-    sput-object v0, Lx60;->a:Lx60;
+    invoke-direct {v0, v1}, Lmfg;-><init>(B)V
 
+    .line 6
     .line 7
     .line 8
-    new-instance v0, Lly;
+    sput-object v0, Lx60;->CREATOR:Landroid/os/Parcelable$Creator;
 
     .line 9
     .line 10
-    const/4 v1, 0x1
+    return-void
+.end method
 
-    .line 11
-    invoke-direct {v0, v1}, Lly;-><init>(I)V
+.method public constructor <init>(Z)V
+    .locals 0
 
-    .line 12
-    .line 13
-    .line 14
-    const-class v1, Lbu8;
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 15
-    .line 16
-    invoke-static {v1, v0}, Lpw;->o(Ljava/lang/Class;Lly;)Ljava/util/HashMap;
+    .line 2
+    .line 3
+    .line 4
+    iput-boolean p1, p0, Lx60;->a:Z
 
-    .line 17
-    .line 18
-    .line 19
-    move-result-object v0
-
-    .line 20
-    new-instance v1, Lw64;
-
-    .line 21
-    .line 22
-    invoke-static {v0}, Lpw;->p(Ljava/util/HashMap;)Ljava/util/Map;
-
-    .line 23
-    .line 24
-    .line 25
-    move-result-object v0
-
-    .line 26
-    const-string v2, "storageMetrics"
-
-    .line 27
-    .line 28
-    invoke-direct {v1, v2, v0}, Lw64;-><init>(Ljava/lang/String;Ljava/util/Map;)V
-
-    .line 29
-    .line 30
-    .line 31
-    sput-object v1, Lx60;->b:Lw64;
-
-    .line 32
-    .line 33
+    .line 5
+    .line 6
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 0
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
 
     .line 1
-    check-cast p1, Ldw4;
+    instance-of v0, p1, Lx60;
 
     .line 2
     .line 3
-    check-cast p2, Lmo7;
+    const/4 v1, 0x0
 
     .line 4
-    .line 5
-    sget-object p0, Lx60;->b:Lw64;
+    if-nez v0, :cond_0
 
+    .line 5
     .line 6
+    return v1
+
     .line 7
-    iget-object p1, p1, Ldw4;->a:Lo1b;
+    :cond_0
+    check-cast p1, Lx60;
 
     .line 8
     .line 9
-    invoke-interface {p2, p0, p1}, Lmo7;->a(Lw64;Ljava/lang/Object;)Lmo7;
+    iget-boolean p0, p0, Lx60;->a:Z
+
+    .line 10
+    .line 11
+    iget-boolean p1, p1, Lx60;->a:Z
+
+    .line 12
+    .line 13
+    if-ne p0, p1, :cond_1
+
+    .line 14
+    .line 15
+    const/4 p0, 0x1
+
+    .line 16
+    return p0
+
+    .line 17
+    :cond_1
+    return v1
+.end method
+
+.method public final hashCode()I
+    .locals 2
+
+    .line 1
+    iget-boolean p0, p0, Lx60;->a:Z
+
+    .line 2
+    .line 3
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    const/4 v0, 0x1
+
+    .line 8
+    new-array v0, v0, [Ljava/lang/Object;
+
+    .line 9
+    .line 10
+    const/4 v1, 0x0
+
+    .line 11
+    aput-object p0, v0, v1
+
+    .line 12
+    .line 13
+    invoke-static {v0}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
+
+    .line 14
+    .line 15
+    .line 16
+    move-result p0
+
+    .line 17
+    return p0
+.end method
+
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 2
+
+    .line 1
+    const/16 p2, 0x4f45
+
+    .line 2
+    .line 3
+    invoke-static {p1, p2}, Lkjh;->r(Landroid/os/Parcel;I)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p2
+
+    .line 7
+    const/4 v0, 0x4
+
+    .line 8
+    const/4 v1, 0x1
+
+    .line 9
+    invoke-static {p1, v1, v0}, Lkjh;->q(Landroid/os/Parcel;II)V
 
     .line 10
     .line 11
     .line 12
+    iget-boolean p0, p0, Lx60;->a:Z
+
+    .line 13
+    .line 14
+    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 15
+    .line 16
+    .line 17
+    invoke-static {p1, p2}, Lkjh;->s(Landroid/os/Parcel;I)V
+
+    .line 18
+    .line 19
+    .line 20
     return-void
 .end method

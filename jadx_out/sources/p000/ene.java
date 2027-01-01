@@ -1,43 +1,42 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ene extends AbstractC0005a4 {
-    public static final Parcelable.Creator<ene> CREATOR = new fie((byte) 14);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class ene implements Runnable {
 
     /* renamed from: a */
-    public final int f15995a;
+    public final /* synthetic */ byte f15924a;
 
     /* renamed from: b */
-    public final float f15996b;
+    public final /* synthetic */ mwe f15925b;
 
     /* renamed from: c */
-    public final int f15997c;
+    public final /* synthetic */ String f15926c;
 
-    public ene(int i, int i2, float f, int i3) {
-        if (i != 1) {
-            ix5.m12226k("Unknown language.");
-            throw null;
-        }
-        this.f15995a = i2;
-        this.f15996b = f;
-        this.f15997c = i3;
+    public /* synthetic */ ene(mwe mweVar, String str, byte b) {
+        this.f15924a = b;
+        this.f15925b = mweVar;
+        this.f15926c = str;
     }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29787q(parcel, 2, 4);
-        parcel.writeInt(1);
-        wse.m29787q(parcel, 3, 4);
-        parcel.writeInt(this.f15995a);
-        wse.m29787q(parcel, 4, 4);
-        parcel.writeFloat(this.f15996b);
-        wse.m29787q(parcel, 5, 4);
-        parcel.writeInt(this.f15997c);
-        wse.m29789s(parcel, m29788r);
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f15924a;
+        String str = this.f15926c;
+        mwe mweVar = this.f15925b;
+        switch (b) {
+            case 0:
+                mweVar.mo80a(str, Boolean.FALSE);
+                break;
+            case 1:
+                mweVar.mo80a(null, str);
+                break;
+            case 2:
+                mweVar.mo80a(null, str);
+                break;
+            default:
+                mweVar.mo80a(null, str);
+                break;
+        }
     }
 }

@@ -1,6 +1,6 @@
 .class Lorg/telegram/ui/Wallet/WalletEngine2$SendCallbacks;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -15,10 +15,10 @@
 
 
 # instance fields
-.field final callback:Lq8c;
+.field final callback:Lowe;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lq8c;"
+            "Lowe;"
         }
     .end annotation
 .end field
@@ -31,12 +31,12 @@
 
 
 # direct methods
-.method public constructor <init>(Lq8c;)V
+.method public constructor <init>(Lowe;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lq8c;",
+            "Lowe;",
             ")V"
         }
     .end annotation
@@ -55,7 +55,7 @@
 
     .line 7
     .line 8
-    iput-object p1, p0, Lorg/telegram/ui/Wallet/WalletEngine2$SendCallbacks;->callback:Lq8c;
+    iput-object p1, p0, Lorg/telegram/ui/Wallet/WalletEngine2$SendCallbacks;->callback:Lowe;
 
     .line 9
     .line 10
@@ -78,11 +78,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/Wallet/WalletEngine2$SendCallbacks;->callback:Lq8c;
+    iget-object p0, p0, Lorg/telegram/ui/Wallet/WalletEngine2$SendCallbacks;->callback:Lowe;
 
     .line 2
     .line 3
-    invoke-interface {p0, p1, p2, p3}, Lq8c;->a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p0, p1, p2, p3}, Lowe;->a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 4
     .line 5
@@ -105,7 +105,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 7
     .line 8

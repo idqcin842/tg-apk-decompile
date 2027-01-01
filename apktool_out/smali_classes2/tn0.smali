@@ -1,6 +1,6 @@
 .class public final synthetic Ltn0;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -9,619 +9,191 @@
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lqy1;
+.field public final synthetic b:J
+
+.field public final synthetic c:J
+
+.field public final synthetic d:J
+
+.field public final synthetic e:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lqy1;B)V
-    .locals 0
+.method public synthetic constructor <init>(JJJLx52;)V
+    .locals 1
 
     .line 1
-    iput-byte p2, p0, Ltn0;->a:B
+    const/4 v0, 0x1
 
     .line 2
-    .line 3
-    iput-object p1, p0, Ltn0;->b:Lqy1;
+    iput-byte v0, p0, Ltn0;->a:B
 
+    .line 3
     .line 4
-    .line 5
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 5
     .line 6
     .line 7
+    iput-wide p1, p0, Ltn0;->b:J
+
     .line 8
+    .line 9
+    iput-wide p3, p0, Ltn0;->c:J
+
+    .line 10
+    .line 11
+    iput-wide p5, p0, Ltn0;->d:J
+
+    .line 12
+    .line 13
+    iput-object p7, p0, Ltn0;->e:Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lvn0;JJJ)V
+    .locals 1
+
+    .line 16
+    const/4 v0, 0x0
+
+    iput-byte v0, p0, Ltn0;->a:B
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ltn0;->e:Ljava/lang/Object;
+
+    iput-wide p2, p0, Ltn0;->b:J
+
+    iput-wide p4, p0, Ltn0;->c:J
+
+    iput-wide p6, p0, Ltn0;->d:J
+
     return-void
 .end method
 
 
 # virtual methods
 .method public final run()V
-    .locals 15
+    .locals 10
 
     .line 1
     iget-byte v0, p0, Ltn0;->a:B
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    iget-object v1, p0, Ltn0;->e:Ljava/lang/Object;
 
     .line 4
-    const/4 v2, 0x1
-
     .line 5
-    const/4 v3, 0x0
+    packed-switch v0, :pswitch_data_0
 
     .line 6
-    iget-object v4, p0, Ltn0;->b:Lqy1;
-
     .line 7
     .line 8
-    packed-switch v0, :pswitch_data_0
+    check-cast v1, Lx52;
 
     .line 9
     .line 10
-    .line 11
-    invoke-virtual {v4, v2}, Lqy1;->W(Z)V
+    iget-wide v2, p0, Ltn0;->b:J
 
+    .line 11
     .line 12
+    iget-wide v4, p0, Ltn0;->c:J
+
     .line 13
     .line 14
-    iget-object p0, v4, Lqy1;->k1:Lorg/telegram/ui/ActionBar/e;
+    mul-long/2addr v2, v4
 
     .line 15
-    .line 16
-    if-eqz p0, :cond_0
+    invoke-static {v2, v3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
+    .line 16
     .line 17
     .line 18
-    new-instance v0, Lorg/telegram/ui/PremiumPreviewFragment;
+    move-result-object v0
 
     .line 19
+    sput-object v0, Lp41;->o0:Ljava/lang/Long;
+
     .line 20
-    const-string v1, "caption_limit"
-
     .line 21
+    iget-wide v2, p0, Ltn0;->d:J
+
     .line 22
-    invoke-direct {v0, v3, v1}, Lorg/telegram/ui/PremiumPreviewFragment;-><init>(ILjava/lang/String;)V
-
     .line 23
-    .line 24
-    .line 25
-    invoke-virtual {p0, v0}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
+    mul-long/2addr v2, v4
 
+    .line 24
+    invoke-static {v2, v3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    .line 25
     .line 26
     .line 27
+    move-result-object p0
+
     .line 28
-    :cond_0
-    return-void
+    sput-object p0, Lp41;->p0:Ljava/lang/Long;
 
     .line 29
-    :pswitch_0
-    iput-object v1, v4, Lqy1;->z2:Ljava/lang/Object;
-
     .line 30
+    sget-object v0, Lp41;->o0:Ljava/lang/Long;
+
     .line 31
-    iget-object p0, v4, Lqy1;->H1:Ley1;
-
     .line 32
-    .line 33
-    iget-object v0, v4, Lqy1;->p1:Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;
+    invoke-virtual {v1, v0, p0}, Lx52;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
+    .line 33
     .line 34
     .line 35
-    if-eq p0, v0, :cond_1
+    return-void
 
     .line 36
+    :pswitch_0
+    move-object v2, v1
+
     .line 37
-    iget-object v0, v4, Lqy1;->I1:Ley1;
+    check-cast v2, Lvn0;
 
     .line 38
     .line 39
-    iget-object v5, v4, Lqy1;->w1:Lj32;
+    iget-wide v7, p0, Ltn0;->d:J
 
     .line 40
     .line 41
-    if-eq v0, v5, :cond_1
+    const/4 v9, 0x1
 
     .line 42
+    iget-wide v3, p0, Ltn0;->b:J
+
     .line 43
-    if-eq p0, v0, :cond_1
-
     .line 44
+    iget-wide v5, p0, Ltn0;->c:J
+
     .line 45
-    if-eq p0, v5, :cond_1
-
     .line 46
-    .line 47
-    iget-object v0, v4, Lzy;->d:Lzx1;
+    invoke-virtual/range {v2 .. v9}, Lvn0;->c(JJJZ)V
 
+    .line 47
     .line 48
     .line 49
-    invoke-virtual {v0, p0}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+    iget p0, v2, Lyd0;->currentAccount:I
 
     .line 50
     .line 51
-    .line 52
-    :cond_1
-    iget-object p0, v4, Lqy1;->H1:Ley1;
+    invoke-static {p0, v5, v6}, Lzjh;->c(IJ)V
 
+    .line 52
     .line 53
     .line 54
-    const/16 v0, 0x8
+    return-void
 
     .line 55
-    .line 56
-    invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
-
-    .line 57
-    .line 58
-    .line 59
-    iget-object p0, v4, Lqy1;->H1:Ley1;
-
-    .line 60
-    .line 61
-    invoke-virtual {p0}, Ley1;->B()V
-
-    .line 62
-    .line 63
-    .line 64
-    iget-object p0, v4, Lqy1;->I1:Ley1;
-
-    .line 65
-    .line 66
-    invoke-virtual {p0}, Ley1;->U()V
-
-    .line 67
-    .line 68
-    .line 69
-    iget-object p0, v4, Lqy1;->I1:Ley1;
-
-    .line 70
-    .line 71
-    iput-object p0, v4, Lqy1;->H1:Ley1;
-
-    .line 72
-    .line 73
-    iput-object v1, v4, Lqy1;->I1:Ley1;
-
-    .line 74
-    .line 75
-    iget-object v0, v4, Lqy1;->f3:Laz;
-
-    .line 76
-    .line 77
-    iget-object v0, v0, Laz;->b:[I
-
-    .line 78
-    .line 79
-    aget v1, v0, v2
-
-    .line 80
-    .line 81
-    aput v1, v0, v3
-
-    .line 82
-    .line 83
-    iget-object v0, v4, Lqy1;->A3:Landroid/animation/ValueAnimator;
-
-    .line 84
-    .line 85
-    if-nez v0, :cond_2
-
-    .line 86
-    .line 87
-    iget v0, v4, Lqy1;->z3:F
-
-    .line 88
-    .line 89
-    invoke-static {p0}, Lqy1;->j1(Ley1;)F
-
-    .line 90
-    .line 91
-    .line 92
-    move-result p0
-
-    .line 93
-    cmpl-float p0, v0, p0
-
-    .line 94
-    .line 95
-    if-eqz p0, :cond_2
-
-    .line 96
-    .line 97
-    iget-object p0, v4, Lqy1;->H1:Ley1;
-
-    .line 98
-    .line 99
-    invoke-virtual {v4, p0}, Lqy1;->B(Ley1;)V
-
-    .line 100
-    .line 101
-    .line 102
-    :cond_2
-    invoke-virtual {v4}, Lqy1;->M0()V
-
-    .line 103
-    .line 104
-    .line 105
-    iget-object p0, v4, Lqy1;->H1:Ley1;
-
-    .line 106
-    .line 107
-    invoke-virtual {v4, p0}, Lqy1;->p1(Ley1;)V
-
-    .line 108
-    .line 109
-    .line 110
-    iget-boolean p0, v4, Lqy1;->h1:Z
-
-    .line 111
-    .line 112
-    invoke-virtual {v4, p0, v3}, Lqy1;->T0(ZZ)V
-
-    .line 113
-    .line 114
-    .line 115
-    invoke-virtual {v4, v2}, Lqy1;->E(Z)V
-
-    .line 116
-    .line 117
-    .line 118
-    invoke-virtual {v4}, Lqy1;->V()V
-
-    .line 119
-    .line 120
-    .line 121
-    const p0, 0x7fffffff
-
-    .line 122
-    .line 123
-    .line 124
-    iput p0, v4, Lqy1;->Y3:I
-
-    .line 125
-    .line 126
-    iget-object p0, v4, Lqy1;->H1:Ley1;
-
-    .line 127
-    .line 128
-    invoke-virtual {v4, p0, v3}, Lqy1;->q1(Ley1;I)V
-
-    .line 129
-    .line 130
-    .line 131
-    return-void
-
-    .line 132
-    :pswitch_1
-    iget-object v5, p0, Ltn0;->b:Lqy1;
-
-    .line 133
-    .line 134
-    iget-object p0, v5, Lqy1;->m1:Lku1;
-
-    .line 135
-    .line 136
-    if-eqz p0, :cond_3
-
-    .line 137
-    .line 138
-    invoke-virtual {p0}, Lw27;->i()J
-
-    .line 139
-    .line 140
-    .line 141
-    move-result-wide v6
-
-    .line 142
-    :goto_0
-    move-wide v9, v6
-
-    .line 143
-    goto :goto_1
-
-    .line 144
-    :cond_3
-    const-wide/16 v6, 0x0
-
-    .line 145
-    .line 146
-    goto :goto_0
-
-    .line 147
-    :goto_1
-    iget-object p0, v5, Lqy1;->R1:Lsx1;
-
-    .line 148
-    .line 149
-    iput-wide v9, v5, Lqy1;->W1:J
-
-    .line 150
-    .line 151
-    invoke-virtual {p0, v9, v10}, Lvv1;->setEffect(J)V
-
-    .line 152
-    .line 153
-    .line 154
-    iget-object v8, v5, Lqy1;->H1:Ley1;
-
-    .line 155
-    .line 156
-    iget-object p0, v5, Lqy1;->p1:Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;
-
-    .line 157
-    .line 158
-    if-eq v8, p0, :cond_4
-
-    .line 159
-    .line 160
-    iget-object p0, v5, Lqy1;->w1:Lj32;
-
-    .line 161
-    .line 162
-    if-eq v8, p0, :cond_4
-
-    .line 163
-    .line 164
-    const/4 v11, 0x0
-
-    .line 165
-    invoke-virtual {v5}, Lqy1;->w0()Z
-
-    .line 166
-    .line 167
-    .line 168
-    move-result v14
-
-    .line 169
-    move-wide v12, v9
-
-    .line 170
-    const/4 v9, 0x0
-
-    .line 171
-    const/4 v10, 0x0
-
-    .line 172
-    invoke-virtual/range {v8 .. v14}, Ley1;->W(ZIIJZ)Z
-
-    .line 173
-    .line 174
-    .line 175
-    move-result p0
-
-    .line 176
-    if-nez p0, :cond_5
-
-    .line 177
-    .line 178
-    invoke-virtual {v5}, Lqy1;->dismiss()V
-
-    .line 179
-    .line 180
-    .line 181
-    goto :goto_2
-
-    .line 182
-    :cond_4
-    move-wide v12, v9
-
-    .line 183
-    const/4 v8, 0x0
-
-    .line 184
-    invoke-virtual {v5}, Lqy1;->w0()Z
-
-    .line 185
-    .line 186
-    .line 187
-    move-result v11
-
-    .line 188
-    const/4 v6, 0x0
-
-    .line 189
-    const/4 v7, 0x0
-
-    .line 190
-    move-wide v9, v12
-
-    .line 191
-    invoke-virtual/range {v5 .. v11}, Lqy1;->R0(ZIIJZ)Z
-
-    .line 192
-    .line 193
-    .line 194
-    move-result v3
-
-    .line 195
-    :cond_5
-    :goto_2
-    iget-object p0, v5, Lqy1;->m1:Lku1;
-
-    .line 196
-    .line 197
-    if-eqz p0, :cond_6
-
-    .line 198
-    .line 199
-    xor-int/2addr v3, v2
-
-    .line 200
-    invoke-virtual {p0, v3}, Lw27;->f(Z)V
-
-    .line 201
-    .line 202
-    .line 203
-    iput-object v1, v5, Lqy1;->m1:Lku1;
-
-    .line 204
-    .line 205
-    :cond_6
-    return-void
-
-    .line 206
-    :pswitch_2
-    iput-object v1, v4, Lzy;->y:Landroid/animation/AnimatorSet;
-
-    .line 207
-    .line 208
-    iput-byte v3, v4, Lzy;->E:B
-
-    .line 209
-    .line 210
-    invoke-virtual {v4}, Lqy1;->d()V
-
-    .line 211
-    .line 212
-    .line 213
-    return-void
-
-    .line 214
-    :pswitch_3
-    iput-boolean v3, v4, Lqy1;->s3:Z
-
-    .line 215
-    .line 216
-    invoke-virtual {v4}, Lqy1;->i1()V
-
-    .line 217
-    .line 218
-    .line 219
-    return-void
-
-    .line 220
-    :pswitch_4
-    invoke-virtual {v4, v2}, Lqy1;->s1(Z)V
-
-    .line 221
-    .line 222
-    .line 223
-    return-void
-
-    .line 224
-    :pswitch_5
-    invoke-virtual {v4, v3}, Lqy1;->s1(Z)V
-
-    .line 225
-    .line 226
-    .line 227
-    return-void
-
-    .line 228
-    :pswitch_6
-    iget-boolean p0, v4, Lqy1;->h1:Z
-
-    .line 229
-    .line 230
-    if-eqz p0, :cond_7
-
-    .line 231
-    .line 232
-    iget-object p0, v4, Lqy1;->Y1:Lqx1;
-
-    .line 233
-    .line 234
-    goto :goto_3
-
-    .line 235
-    :cond_7
-    iget-object p0, v4, Lqy1;->N1:Lnx1;
-
-    .line 236
-    .line 237
-    :goto_3
-    invoke-virtual {p0}, Ltp3;->getEditText()Lgp3;
-
-    .line 238
-    .line 239
-    .line 240
-    move-result-object v0
-
-    .line 241
-    invoke-virtual {v0}, Landroid/widget/TextView;->getLineCount()I
-
-    .line 242
-    .line 243
-    .line 244
-    move-result v0
-
-    .line 245
-    const/4 v1, 0x2
-
-    .line 246
-    if-le v0, v1, :cond_8
-
-    .line 247
-    .line 248
-    invoke-virtual {p0}, Ltp3;->getText()Landroid/text/Editable;
-
-    .line 249
-    .line 250
-    .line 251
-    move-result-object p0
-
-    .line 252
-    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    .line 253
-    .line 254
-    .line 255
-    move-result-object p0
-
-    .line 256
-    invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
-
-    .line 257
-    .line 258
-    .line 259
-    move-result-object p0
-
-    .line 260
-    invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    .line 261
-    .line 262
-    .line 263
-    move-result p0
-
-    .line 264
-    if-eqz p0, :cond_9
-
-    .line 265
-    .line 266
-    :cond_8
-    move v2, v3
-
-    .line 267
-    :cond_9
-    invoke-virtual {v4, v2}, Lqy1;->Z0(Z)V
-
-    .line 268
-    .line 269
-    .line 270
-    return-void
-
-    .line 271
-    :pswitch_7
-    invoke-virtual {v4}, Landroid/app/Dialog;->hide()V
-
-    .line 272
-    .line 273
-    .line 274
-    return-void
-
-    .line 275
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

@@ -1,30 +1,79 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class v3d {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-    /* renamed from: a */
-    public final d46 f75183a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class v3d extends u3d {
+    private int flags;
 
-    /* renamed from: b */
-    public final a44[] f75184b;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "payments.paymentReceipt";
+    }
 
-    /* renamed from: c */
-    public final boolean f75185c;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.date = inputSerializedData.readInt32(z);
+        this.bot_id = inputSerializedData.readInt64(z);
+        this.provider_id = inputSerializedData.readInt64(z);
+        this.title = inputSerializedData.readString(z);
+        this.description = inputSerializedData.readString(z);
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.photo = xqc.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        this.invoice = lyb.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.info = s6c.m26741a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            int readInt32 = inputSerializedData.readInt32(z);
+            this.shipping = (qdc) TLObject.TLdeserialize("shippingOption", -1239335713 != readInt32 ? null : new qdc(), inputSerializedData, readInt32, z);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.tip_amount = inputSerializedData.readInt64(z);
+        }
+        this.currency = inputSerializedData.readString(z);
+        this.total_amount = inputSerializedData.readInt64(z);
+        this.credentials_title = inputSerializedData.readString(z);
+        this.users = Vector.deserialize(inputSerializedData, new wod((byte) 17), z);
+    }
 
-    /* renamed from: d */
-    public final short f75186d;
-
-    /* renamed from: e */
-    public final /* synthetic */ k69 f75187e;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public v3d(k69 k69Var, d46 d46Var, a44[] a44VarArr, boolean z, int i) {
-        this.f75187e = k69Var;
-        this.f75183a = d46Var;
-        this.f75184b = a44VarArr;
-        this.f75185c = z;
-        this.f75186d = i;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1891958275);
+        int flag = TLObject.setFlag(this.flags, 4, this.photo != null);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 1, this.info != null);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 2, this.shipping != null);
+        this.flags = flag3;
+        outputSerializedData.writeInt32(flag3);
+        outputSerializedData.writeInt32(this.date);
+        outputSerializedData.writeInt64(this.bot_id);
+        outputSerializedData.writeInt64(this.provider_id);
+        outputSerializedData.writeString(this.title);
+        outputSerializedData.writeString(this.description);
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.photo.serializeToStream(outputSerializedData);
+        }
+        this.invoice.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.info.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.shipping.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            outputSerializedData.writeInt64(this.tip_amount);
+        }
+        outputSerializedData.writeString(this.currency);
+        outputSerializedData.writeInt64(this.total_amount);
+        outputSerializedData.writeString(this.credentials_title);
+        Vector.serialize(outputSerializedData, this.users);
     }
 }

@@ -1,86 +1,291 @@
 .class public final Lai2;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-
-# static fields
-.field public static final d:Lai2;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:I
-
-.field public final b:I
-
-.field public final c:Z
+.field public final a:Ljava/util/HashMap;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Lai2;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    invoke-direct {v0, v1, v1, v1}, Lai2;-><init>(IIZ)V
-
-    .line 5
-    .line 6
-    .line 7
-    sput-object v0, Lai2;->d:Lai2;
-
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public synthetic constructor <init>(IIZ)V
+.method public constructor <init>(B)V
     .locals 0
 
     .line 1
-    iput-boolean p3, p0, Lai2;->c:Z
+    packed-switch p1, :pswitch_data_0
 
     .line 2
     .line 3
-    iput p1, p0, Lai2;->a:I
-
     .line 4
-    .line 5
-    iput p2, p0, Lai2;->b:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 5
     .line 6
     .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance p1, Ljava/util/HashMap;
 
     .line 8
     .line 9
+    invoke-direct {p1}, Ljava/util/HashMap;-><init>()V
+
     .line 10
+    .line 11
+    .line 12
+    iput-object p1, p0, Lai2;->a:Ljava/util/HashMap;
+
+    .line 13
+    .line 14
     return-void
+
+    .line 15
+    :pswitch_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 16
+    .line 17
+    .line 18
+    new-instance p1, Ljava/util/HashMap;
+
+    .line 19
+    .line 20
+    invoke-direct {p1}, Ljava/util/HashMap;-><init>()V
+
+    .line 21
+    .line 22
+    .line 23
+    iput-object p1, p0, Lai2;->a:Ljava/util/HashMap;
+
+    .line 24
+    .line 25
+    return-void
+
+    .line 26
+    nop
+
+    .line 27
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_0
+    .end packed-switch
 .end method
 
-.method public static a(I)Lai2;
-    .locals 3
+
+# virtual methods
+.method public final a(Landroid/os/IBinder;)V
+    .locals 4
 
     .line 1
-    new-instance v0, Lai2;
+    iget-object v0, p0, Lai2;->a:Ljava/util/HashMap;
 
     .line 2
     .line 3
-    const/4 v1, -0x1
+    monitor-enter v0
 
     .line 4
-    const/4 v2, 0x0
+    if-eqz p1, :cond_0
 
     .line 5
-    invoke-direct {v0, p0, v1, v2}, Lai2;-><init>(IIZ)V
-
     .line 6
+    :try_start_0
+    const-string v1, "com.google.android.gms.wearable.internal.IWearableService"
+
     .line 7
     .line 8
-    return-object v0
+    invoke-interface {p1, v1}, Landroid/os/IBinder;->queryLocalInterface(Ljava/lang/String;)Landroid/os/IInterface;
+
+    .line 9
+    .line 10
+    .line 11
+    :cond_0
+    new-instance p1, Lw7h;
+
+    .line 12
+    .line 13
+    invoke-direct {p1}, Lovf;-><init>()V
+
+    .line 14
+    .line 15
+    .line 16
+    iget-object p0, p0, Lai2;->a:Ljava/util/HashMap;
+
+    .line 17
+    .line 18
+    invoke-virtual {p0}, Ljava/util/HashMap;->entrySet()Ljava/util/Set;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object p0
+
+    .line 22
+    invoke-interface {p0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object p0
+
+    .line 26
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 27
+    .line 28
+    .line 29
+    move-result p1
+
+    .line 30
+    if-nez p1, :cond_1
+
+    .line 31
+    .line 32
+    monitor-exit v0
+
+    .line 33
+    return-void
+
+    .line 34
+    :cond_1
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object p1
+
+    .line 38
+    check-cast p1, Ljava/util/Map$Entry;
+
+    .line 39
+    .line 40
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    .line 41
+    .line 42
+    .line 43
+    move-result-object v1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 44
+    if-nez v1, :cond_2
+
+    .line 45
+    .line 46
+    const/4 v1, 0x0
+
+    .line 47
+    :try_start_1
+    throw v1
+    :try_end_1
+    .catch Landroid/os/RemoteException; {:try_start_1 .. :try_end_1} :catch_0
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 48
+    :catch_0
+    :try_start_2
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    .line 49
+    .line 50
+    .line 51
+    move-result-object p1
+
+    .line 52
+    invoke-static {p1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 53
+    .line 54
+    .line 55
+    move-result-object p1
+
+    .line 56
+    const-string v1, "null"
+
+    .line 57
+    .line 58
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    .line 59
+    .line 60
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 61
+    .line 62
+    .line 63
+    const-string v3, "onPostInitHandler: Didn\'t add: "
+
+    .line 64
+    .line 65
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 66
+    .line 67
+    .line 68
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 69
+    .line 70
+    .line 71
+    const-string p1, "/"
+
+    .line 72
+    .line 73
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 74
+    .line 75
+    .line 76
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 77
+    .line 78
+    .line 79
+    const-string p1, "WearableClient"
+
+    .line 80
+    .line 81
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 82
+    .line 83
+    .line 84
+    move-result-object v1
+
+    .line 85
+    invoke-static {p1, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 86
+    .line 87
+    .line 88
+    goto :goto_0
+
+    .line 89
+    :cond_2
+    new-instance p0, Ljava/lang/ClassCastException;
+
+    .line 90
+    .line 91
+    invoke-direct {p0}, Ljava/lang/ClassCastException;-><init>()V
+
+    .line 92
+    .line 93
+    .line 94
+    throw p0
+
+    .line 95
+    :goto_1
+    monitor-exit v0
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
+    .line 96
+    throw p0
+
+    .line 97
+    :catchall_0
+    move-exception p0
+
+    .line 98
+    goto :goto_1
 .end method

@@ -1,9 +1,9 @@
 .class public Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;
 .super La4;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lio;
+.implements Lcp;
 .implements Lcom/google/android/gms/common/internal/ReflectedParcelable;
 
 
@@ -23,11 +23,11 @@
     .end annotation
 .end field
 
-.field public static final E:Lcom/google/android/gms/common/api/Scope;
+.field public static final H:Lcom/google/android/gms/common/api/Scope;
 
-.field public static final F:Lcom/google/android/gms/common/api/Scope;
+.field public static final I:Lcom/google/android/gms/common/api/Scope;
 
-.field public static final G:Llq6;
+.field public static final J:Lhs6;
 
 .field public static final w:Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;
 
@@ -126,7 +126,7 @@
     .line 32
     .line 33
     .line 34
-    sput-object v3, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;->E:Lcom/google/android/gms/common/api/Scope;
+    sput-object v3, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;->H:Lcom/google/android/gms/common/api/Scope;
 
     .line 35
     .line 36
@@ -143,7 +143,7 @@
     .line 41
     .line 42
     .line 43
-    sput-object v4, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;->F:Lcom/google/android/gms/common/api/Scope;
+    sput-object v4, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;->I:Lcom/google/android/gms/common/api/Scope;
 
     .line 44
     .line 45
@@ -175,7 +175,7 @@
     .line 59
     .line 60
     .line 61
-    sget-object v0, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;->F:Lcom/google/android/gms/common/api/Scope;
+    sget-object v0, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;->I:Lcom/google/android/gms/common/api/Scope;
 
     .line 62
     .line 63
@@ -191,7 +191,7 @@
 
     .line 68
     .line 69
-    sget-object v0, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;->E:Lcom/google/android/gms/common/api/Scope;
+    sget-object v0, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;->H:Lcom/google/android/gms/common/api/Scope;
 
     .line 70
     .line 71
@@ -302,7 +302,7 @@
     .line 121
     .line 122
     .line 123
-    sget-object v1, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;->F:Lcom/google/android/gms/common/api/Scope;
+    sget-object v1, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;->I:Lcom/google/android/gms/common/api/Scope;
 
     .line 124
     .line 125
@@ -318,7 +318,7 @@
 
     .line 130
     .line 131
-    sget-object v1, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;->E:Lcom/google/android/gms/common/api/Scope;
+    sget-object v1, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;->H:Lcom/google/android/gms/common/api/Scope;
 
     .line 132
     .line 133
@@ -382,7 +382,7 @@
     .line 158
     .line 159
     .line 160
-    new-instance v0, Lp2d;
+    new-instance v0, Lsrf;
 
     .line 161
     .line 162
@@ -390,7 +390,7 @@
 
     .line 163
     .line 164
-    invoke-direct {v0, v1}, Lp2d;-><init>(B)V
+    invoke-direct {v0, v1}, Lsrf;-><init>(B)V
 
     .line 165
     .line 166
@@ -399,20 +399,20 @@
 
     .line 168
     .line 169
-    new-instance v0, Llq6;
+    new-instance v0, Lhs6;
 
     .line 170
     .line 171
-    const/16 v1, 0xe
+    const/16 v1, 0x10
 
     .line 172
     .line 173
-    invoke-direct {v0, v1}, Llq6;-><init>(B)V
+    invoke-direct {v0, v1}, Lhs6;-><init>(B)V
 
     .line 174
     .line 175
     .line 176
-    sput-object v0, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;->G:Llq6;
+    sput-object v0, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;->J:Lhs6;
 
     .line 177
     .line 178
@@ -798,7 +798,7 @@
     return-object v6
 .end method
 
-.method public static c(Ljava/util/ArrayList;)Ljava/util/HashMap;
+.method public static d(Ljava/util/ArrayList;)Ljava/util/HashMap;
     .locals 5
 
     .line 1
@@ -843,11 +843,11 @@
 
     .line 20
     .line 21
-    check-cast v3, Lhx4;
+    check-cast v3, Ly05;
 
     .line 22
     .line 23
-    iget v4, v3, Lhx4;->b:I
+    iget v4, v3, Ly05;->b:I
 
     .line 24
     .line 25
@@ -1348,7 +1348,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, Lwse;->r(Landroid/os/Parcel;I)I
+    invoke-static {p1, v0}, Lkjh;->r(Landroid/os/Parcel;I)I
 
     .line 4
     .line 5
@@ -1362,7 +1362,7 @@
     const/4 v2, 0x4
 
     .line 9
-    invoke-static {p1, v1, v2}, Lwse;->q(Landroid/os/Parcel;II)V
+    invoke-static {p1, v1, v2}, Lkjh;->q(Landroid/os/Parcel;II)V
 
     .line 10
     .line 11
@@ -1392,7 +1392,7 @@
     const/4 v3, 0x2
 
     .line 25
-    invoke-static {p1, v3, v1}, Lwse;->p(Landroid/os/Parcel;ILjava/util/List;)V
+    invoke-static {p1, v3, v1}, Lkjh;->p(Landroid/os/Parcel;ILjava/util/List;)V
 
     .line 26
     .line 27
@@ -1404,12 +1404,12 @@
 
     .line 30
     .line 31
-    invoke-static {p1, v1, v3, p2}, Lwse;->k(Landroid/os/Parcel;ILandroid/os/Parcelable;I)V
+    invoke-static {p1, v1, v3, p2}, Lkjh;->k(Landroid/os/Parcel;ILandroid/os/Parcelable;I)V
 
     .line 32
     .line 33
     .line 34
-    invoke-static {p1, v2, v2}, Lwse;->q(Landroid/os/Parcel;II)V
+    invoke-static {p1, v2, v2}, Lkjh;->q(Landroid/os/Parcel;II)V
 
     .line 35
     .line 36
@@ -1426,7 +1426,7 @@
     const/4 p2, 0x5
 
     .line 43
-    invoke-static {p1, p2, v2}, Lwse;->q(Landroid/os/Parcel;II)V
+    invoke-static {p1, p2, v2}, Lkjh;->q(Landroid/os/Parcel;II)V
 
     .line 44
     .line 45
@@ -1443,7 +1443,7 @@
     const/4 p2, 0x6
 
     .line 52
-    invoke-static {p1, p2, v2}, Lwse;->q(Landroid/os/Parcel;II)V
+    invoke-static {p1, p2, v2}, Lkjh;->q(Landroid/os/Parcel;II)V
 
     .line 53
     .line 54
@@ -1464,7 +1464,7 @@
 
     .line 62
     .line 63
-    invoke-static {p1, p2, v1}, Lwse;->l(Landroid/os/Parcel;ILjava/lang/String;)V
+    invoke-static {p1, p2, v1}, Lkjh;->l(Landroid/os/Parcel;ILjava/lang/String;)V
 
     .line 64
     .line 65
@@ -1477,7 +1477,7 @@
 
     .line 69
     .line 70
-    invoke-static {p1, p2, v1}, Lwse;->l(Landroid/os/Parcel;ILjava/lang/String;)V
+    invoke-static {p1, p2, v1}, Lkjh;->l(Landroid/os/Parcel;ILjava/lang/String;)V
 
     .line 71
     .line 72
@@ -1490,7 +1490,7 @@
 
     .line 76
     .line 77
-    invoke-static {p1, p2, v1}, Lwse;->p(Landroid/os/Parcel;ILjava/util/List;)V
+    invoke-static {p1, p2, v1}, Lkjh;->p(Landroid/os/Parcel;ILjava/util/List;)V
 
     .line 78
     .line 79
@@ -1503,12 +1503,12 @@
 
     .line 83
     .line 84
-    invoke-static {p1, p2, p0}, Lwse;->l(Landroid/os/Parcel;ILjava/lang/String;)V
+    invoke-static {p1, p2, p0}, Lkjh;->l(Landroid/os/Parcel;ILjava/lang/String;)V
 
     .line 85
     .line 86
     .line 87
-    invoke-static {p1, v0}, Lwse;->s(Landroid/os/Parcel;I)V
+    invoke-static {p1, v0}, Lkjh;->s(Landroid/os/Parcel;I)V
 
     .line 88
     .line 89

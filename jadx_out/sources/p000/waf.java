@@ -1,39 +1,34 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class waf extends zef {
-    private static final waf zzb;
-    private int zzd;
-    private int zze;
-    private int zzf;
-    private k3f zzg;
+import android.animation.ValueAnimator;
 
-    static {
-        waf wafVar = new waf();
-        zzb = wafVar;
-        zef.m32316e(waf.class, wafVar);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class waf implements ValueAnimator.AnimatorUpdateListener {
+
+    /* renamed from: a */
+    public final /* synthetic */ byte f82324a;
+
+    /* renamed from: b */
+    public final /* synthetic */ mcf f82325b;
+
+    public /* synthetic */ waf(mcf mcfVar, byte b) {
+        this.f82324a = b;
+        this.f82325b = mcfVar;
     }
 
-    @Override // p000.zef
-    /* renamed from: h */
-    public final Object mo451h(int i, zef zefVar) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+        byte b = this.f82324a;
+        mcf mcfVar = this.f82325b;
+        switch (b) {
+            case 0:
+                mcfVar.m16404c1(((Float) valueAnimator.getAnimatedValue()).floatValue());
+                break;
+            default:
+                mcfVar.f43474T0 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                mcfVar.m16413m1();
+                break;
         }
-        if (i2 == 2) {
-            return new vgf(zzb, "\u0001\u0003\u0000\u0001\u0001\u0003\u0003\u0000\u0000\u0000\u0001᠌\u0000\u0002ဋ\u0001\u0003ဉ\u0002", new Object[]{"zzd", "zze", sze.f68857w, "zzf", "zzg"});
-        }
-        if (i2 == 3) {
-            return new waf();
-        }
-        if (i2 == 4) {
-            return new d9f(zzb);
-        }
-        if (i2 != 5) {
-            return null;
-        }
-        return zzb;
     }
 }

@@ -1,33 +1,35 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class nn5 extends AbstractC0005a4 {
-    public static final Parcelable.Creator<nn5> CREATOR = new l0f(8);
+public final class nn5 {
 
     /* renamed from: a */
-    public String f46340a;
+    public final Object f47625a;
 
     /* renamed from: b */
-    public String f46341b;
+    public final Object f47626b;
 
     /* renamed from: c */
-    public int f46342c;
+    public final Object f47627c;
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29782l(parcel, 2, this.f46340a);
-        wse.m29782l(parcel, 3, this.f46341b);
-        int i2 = this.f46342c;
-        if (i2 != 1 && i2 != 2 && i2 != 3) {
-            i2 = 0;
-        }
-        wse.m29787q(parcel, 4, 4);
-        parcel.writeInt(i2);
-        wse.m29789s(parcel, m29788r);
+    public nn5(Object obj, Object obj2, Object obj3) {
+        this.f47625a = obj;
+        this.f47626b = obj2;
+        this.f47627c = obj3;
+    }
+
+    /* renamed from: a */
+    public final IllegalArgumentException m17803a() {
+        StringBuilder sb = new StringBuilder("Multiple entries with same key: ");
+        Object obj = this.f47625a;
+        sb.append(obj);
+        sb.append("=");
+        sb.append(this.f47626b);
+        sb.append(" and ");
+        sb.append(obj);
+        sb.append("=");
+        sb.append(this.f47627c);
+        return new IllegalArgumentException(sb.toString());
     }
 }

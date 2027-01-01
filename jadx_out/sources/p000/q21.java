@@ -1,70 +1,49 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-import java.util.Arrays;
+import android.animation.ValueAnimator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class q21 implements Parcelable {
-    public static final Parcelable.Creator<q21> CREATOR = new l0f(15);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class q21 implements ValueAnimator.AnimatorUpdateListener {
 
     /* renamed from: a */
-    public final InterfaceC1616uj f58768a;
+    public final /* synthetic */ byte f61720a;
 
-    public q21(InterfaceC1616uj interfaceC1616uj) {
-        this.f58768a = interfaceC1616uj;
+    /* renamed from: b */
+    public final /* synthetic */ s21 f61721b;
+
+    public /* synthetic */ q21(s21 s21Var, byte b) {
+        this.f61720a = b;
+        this.f61721b = s21Var;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    /* renamed from: a */
-    public static q21 m22406a(int i) {
-        lz8 lz8Var;
-        if (i == -262) {
-            lz8Var = lz8.RS1;
-        } else {
-            lz8[] values = lz8.values();
-            int length = values.length;
-            int i2 = 0;
-            while (true) {
-                if (i2 >= length) {
-                    for (go3 go3Var : go3.values()) {
-                        if (go3Var.f24547a == i) {
-                            lz8Var = go3Var;
-                        }
-                    }
-                    throw new p21(xf4.m30583n(i, "Algorithm with COSE value ", " not supported"));
-                }
-                lz8 lz8Var2 = values[i2];
-                if (lz8Var2.f40848a == i) {
-                    lz8Var = lz8Var2;
-                    break;
-                }
-                i2++;
-            }
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+        byte b = this.f61720a;
+        s21 s21Var = this.f61721b;
+        switch (b) {
+            case 0:
+                s21Var.f68007a0 = Math.max(1.0f, ((Float) valueAnimator.getAnimatedValue()).floatValue());
+                s21Var.invalidate();
+                break;
+            case 1:
+                s21Var.f68018g0 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                s21Var.invalidate();
+                break;
+            case 2:
+                s21Var.f68002T = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                s21Var.invalidate();
+                break;
+            case 3:
+                s21Var.getClass();
+                s21Var.f67997O = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                s21Var.invalidate();
+                break;
+            default:
+                s21Var.getClass();
+                s21Var.f67997O = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                s21Var.invalidate();
+                break;
         }
-        return new q21(lz8Var);
-    }
-
-    @Override // android.os.Parcelable
-    public final int describeContents() {
-        return 0;
-    }
-
-    public final boolean equals(Object obj) {
-        return (obj instanceof q21) && this.f58768a.mo9709a() == ((q21) obj).f58768a.mo9709a();
-    }
-
-    public final int hashCode() {
-        return Arrays.hashCode(new Object[]{this.f58768a});
-    }
-
-    public final String toString() {
-        return xf4.m30593x("COSEAlgorithmIdentifier{algorithm=", String.valueOf(this.f58768a), "}");
-    }
-
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        parcel.writeInt(this.f58768a.mo9709a());
     }
 }

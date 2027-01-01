@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/ContactsWidgetService;
 .super Landroid/widget/RemoteViewsService;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # direct methods
@@ -22,7 +22,7 @@
     .locals 4
 
     .line 1
-    new-instance v0, Lys2;
+    new-instance v0, Lzs2;
 
     .line 2
     .line 3
@@ -48,28 +48,28 @@
     .line 13
     .line 14
     .line 15
-    iput-object v1, v0, Lys2;->a:Ljava/util/ArrayList;
+    iput-object v1, v0, Lzs2;->a:Ljava/util/ArrayList;
 
     .line 16
     .line 17
-    new-instance v1, Lzd6;
+    new-instance v1, Ljg6;
 
     .line 18
     .line 19
-    invoke-direct {v1}, Lzd6;-><init>()V
+    invoke-direct {v1}, Ljg6;-><init>()V
 
     .line 20
     .line 21
     .line 22
-    iput-object v1, v0, Lys2;->g:Lzd6;
+    iput-object v1, v0, Lzs2;->g:Ljg6;
 
     .line 23
     .line 24
-    iput-object p0, v0, Lys2;->b:Landroid/content/Context;
+    iput-object p0, v0, Lzs2;->b:Landroid/content/Context;
 
     .line 25
     .line 26
-    invoke-static {p0}, Lgkb;->S(Landroid/content/Context;)V
+    invoke-static {p0}, Lw7e;->Q(Landroid/content/Context;)V
 
     .line 27
     .line 28
@@ -89,7 +89,7 @@
     move-result p1
 
     .line 36
-    iput p1, v0, Lys2;->c:I
+    iput p1, v0, Lzs2;->c:I
 
     .line 37
     .line 38
@@ -146,7 +146,7 @@
 
     .line 64
     .line 65
-    invoke-static {v1}, Li5;->a(I)Li5;
+    invoke-static {v1}, Lh5;->a(I)Lh5;
 
     .line 66
     .line 67
@@ -154,7 +154,7 @@
     move-result-object v1
 
     .line 69
-    iput-object v1, v0, Lys2;->d:Li5;
+    iput-object v1, v0, Lzs2;->d:Lh5;
 
     .line 70
     .line 71
@@ -197,7 +197,7 @@
 
     .line 90
     .line 91
-    iget-object p0, v0, Lys2;->d:Li5;
+    iget-object p0, v0, Lzs2;->d:Lh5;
 
     .line 92
     .line 93
@@ -210,7 +210,7 @@
 
     .line 96
     :cond_2
-    iput-boolean v2, v0, Lys2;->h:Z
+    iput-boolean v2, v0, Lzs2;->h:Z
 
     .line 97
     .line 98

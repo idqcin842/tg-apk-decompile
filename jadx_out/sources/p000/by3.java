@@ -1,16 +1,27 @@
 package p000;
 
-import android.content.Context;
-import android.view.View;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
+import java.util.LinkedHashSet;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public abstract class by3 extends AbstractC1227e {
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final View createView(Context context) {
-        fja fjaVar = new fja(context, null);
-        this.fragmentView = fjaVar;
-        return fjaVar;
+public final class by3 implements Runnable {
+
+    /* renamed from: a */
+    public final /* synthetic */ cy3 f6820a;
+
+    public by3(cy3 cy3Var) {
+        this.f6820a = cy3Var;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        LinkedHashSet linkedHashSet = new LinkedHashSet();
+        String str = this.f6820a.f10178w;
+        vw3 vw3Var = new vw3(this, str, (byte) 4);
+        if (ts3.m28172d(str)) {
+            mza.f45407J3.m25299c(sue.f70479w0, str, new ft1(linkedHashSet, vw3Var, (byte) 19));
+        } else {
+            vw3Var.run();
+        }
     }
 }

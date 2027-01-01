@@ -1,42 +1,37 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.RectF;
-import android.view.View;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class akc extends View {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class akc extends rhc {
+    public ArrayList<byte[]> blocks;
+    public ysb call;
+    public int next_offset;
+    public int sub_chain_id;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f2258a;
-
-    /* renamed from: b */
-    public final /* synthetic */ ckc f2259b;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ akc(ckc ckcVar, Context context, byte b) {
-        super(context);
-        this.f2258a = b;
-        this.f2259b = ckcVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateGroupCallChainBlocks";
     }
 
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        byte b = this.f2258a;
-        ckc ckcVar = this.f2259b;
-        switch (b) {
-            case 0:
-                RectF rectF = AbstractC1097nl.f46076P;
-                rectF.set(0.0f, 0.0f, getWidth(), getHeight());
-                ckcVar.m4197j(canvas, rectF, ckcVar.f8938j0 ? -1 : ckcVar.f8940k0, 1.0f);
-                break;
-            default:
-                RectF rectF2 = AbstractC1097nl.f46076P;
-                rectF2.set(0.0f, 0.0f, getWidth(), getHeight());
-                ckcVar.m4192e(canvas, rectF2, ckcVar.f8938j0 ? -1 : ckcVar.f8940k0, 1.0f);
-                break;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.call = ysb.m33214a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.sub_chain_id = inputSerializedData.readInt32(z);
+        this.blocks = Vector.deserializeByteArray(inputSerializedData, z);
+        this.next_offset = inputSerializedData.readInt32(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1535694705);
+        this.call.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.sub_chain_id);
+        Vector.serializeByteArray(outputSerializedData, this.blocks);
+        outputSerializedData.writeInt32(this.next_offset);
     }
 }

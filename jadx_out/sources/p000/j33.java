@@ -1,223 +1,178 @@
 package p000;
 
-import java.io.Serializable;
-import java.util.Iterator;
-import java.util.List;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class j33 extends hcb implements fn4 {
+public final class j33 {
 
     /* renamed from: a */
-    public Object f33012a;
+    public final /* synthetic */ lh7 f32945a;
 
     /* renamed from: b */
-    public Serializable f33013b;
+    public final /* synthetic */ v69 f32946b;
 
     /* renamed from: c */
-    public Object f33014c;
+    public final /* synthetic */ y69 f32947c;
 
     /* renamed from: d */
-    public Object f33015d;
+    public final /* synthetic */ f43 f32948d;
 
-    /* renamed from: e */
-    public Iterator f33016e;
-
-    /* renamed from: f */
-    public int f33017f;
-
-    /* renamed from: h */
-    public byte f33018h;
-
-    /* renamed from: n */
-    public final /* synthetic */ e43 f33019n;
-
-    /* renamed from: r */
-    public final /* synthetic */ g6a f33020r;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public j33(e43 e43Var, g6a g6aVar, ju2 ju2Var) {
-        super(1, ju2Var);
-        this.f33019n = e43Var;
-        this.f33020r = g6aVar;
+    public j33(lh7 lh7Var, v69 v69Var, y69 y69Var, f43 f43Var) {
+        this.f32945a = lh7Var;
+        this.f32946b = v69Var;
+        this.f32947c = y69Var;
+        this.f32948d = f43Var;
     }
 
-    @Override // p000.cd0
-    public final ju2 create(ju2 ju2Var) {
-        return new j33(this.f33019n, this.f33020r, ju2Var);
-    }
-
-    @Override // p000.fn4
-    public final Object invoke(Object obj) {
-        return ((j33) create((ju2) obj)).invokeSuspend(k5c.f35904a);
-    }
-
-    /* JADX WARN: Removed duplicated region for block: B:18:0x00e5  */
-    /* JADX WARN: Removed duplicated region for block: B:22:0x0100  */
-    /* JADX WARN: Removed duplicated region for block: B:23:0x00ea  */
-    /* JADX WARN: Removed duplicated region for block: B:32:0x00a5  */
-    /* JADX WARN: Removed duplicated region for block: B:40:0x00d8  */
-    @Override // p000.cd0
+    /* JADX WARN: Code restructure failed: missing block: B:50:0x0084, code lost:
+    
+        if (r10.m17629c(r0) != r6) goto L50;
+     */
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Removed duplicated region for block: B:30:0x00a9 A[Catch: all -> 0x00c9, TRY_LEAVE, TryCatch #2 {all -> 0x00c9, blocks: (B:27:0x004b, B:28:0x00a1, B:30:0x00a9), top: B:26:0x004b }] */
+    /* JADX WARN: Removed duplicated region for block: B:35:0x00be  */
+    /* JADX WARN: Removed duplicated region for block: B:42:0x008a A[Catch: all -> 0x00d4, TRY_LEAVE, TryCatch #0 {all -> 0x00d4, blocks: (B:40:0x0086, B:42:0x008a, B:45:0x00cc, B:46:0x00d3), top: B:39:0x0086 }] */
+    /* JADX WARN: Removed duplicated region for block: B:45:0x00cc A[Catch: all -> 0x00d4, TRY_ENTER, TryCatch #0 {all -> 0x00d4, blocks: (B:40:0x0086, B:42:0x008a, B:45:0x00cc, B:46:0x00d3), top: B:39:0x0086 }] */
+    /* JADX WARN: Removed duplicated region for block: B:49:0x0067  */
+    /* JADX WARN: Removed duplicated region for block: B:8:0x0024  */
+    /* JADX WARN: Type inference failed for: r4v3, types: [lh7] */
+    /* renamed from: a */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
-    public final Object invokeSuspend(Object obj) {
-        qf7 sf7Var;
-        q59 q59Var;
-        t59 t59Var;
-        t59 t59Var2;
-        Iterator it;
-        qf7 qf7Var;
-        q59 q59Var2;
-        t59 t59Var3;
+    public final Object m12880a(q23 q23Var, ku2 ku2Var) {
         i33 i33Var;
-        sf7 sf7Var2;
-        t59 t59Var4;
-        q59 q59Var3;
-        Object obj2;
-        int hashCode;
-        Integer m26736a;
-        Object obj3;
-        byte b = this.f33018h;
-        g6a g6aVar = this.f33020r;
-        e43 e43Var = this.f33019n;
-        fv2 fv2Var = fv2.f19799a;
-        if (b == 0) {
-            bse.m3238b(obj);
-            sf7Var = new sf7();
-            q59Var = new q59();
-            t59Var = new t59();
-            this.f33012a = sf7Var;
-            this.f33013b = q59Var;
-            this.f33014c = t59Var;
-            this.f33015d = t59Var;
-            this.f33018h = (byte) 1;
-            obj = e43Var.m6145g(true, this);
-            if (obj != fv2Var) {
-                t59Var2 = t59Var;
-            }
-            return fv2Var;
-        }
-        if (b != 1) {
-            if (b != 2) {
-                if (b != 3) {
-                    if (b != 4) {
-                        wdb.m29485b("call to 'resume' before 'invoke' with coroutine");
-                        return null;
+        int i;
+        v69 v69Var;
+        y69 y69Var;
+        f43 f43Var;
+        nh7 nh7Var;
+        vp4 vp4Var;
+        lh7 lh7Var;
+        lh7 lh7Var2;
+        y69 y69Var2;
+        Object obj;
+        try {
+            if (ku2Var instanceof i33) {
+                i33Var = (i33) ku2Var;
+                int i2 = i33Var.f29062n;
+                if ((i2 & TLObject.FLAG_31) != 0) {
+                    i33Var.f29062n = i2 - TLObject.FLAG_31;
+                    Object obj2 = i33Var.f29060f;
+                    i = i33Var.f29062n;
+                    fv2 fv2Var = fv2.f19384a;
+                    if (i != 0) {
+                        qih.m24862b(obj2);
+                        i33Var.f29055a = q23Var;
+                        lh7 lh7Var3 = this.f32945a;
+                        i33Var.f29056b = lh7Var3;
+                        v69Var = this.f32946b;
+                        i33Var.f29057c = v69Var;
+                        y69Var = this.f32947c;
+                        i33Var.f29058d = y69Var;
+                        f43Var = this.f32948d;
+                        i33Var.f29059e = f43Var;
+                        i33Var.f29062n = 1;
+                        nh7Var = (nh7) lh7Var3;
+                        vp4Var = q23Var;
+                    } else {
+                        if (i != 1) {
+                            if (i != 2) {
+                                if (i != 3) {
+                                    t1e.m27432h("call to 'resume' before 'invoke' with coroutine");
+                                    return null;
+                                }
+                                obj = i33Var.f29057c;
+                                y69Var2 = (y69) i33Var.f29056b;
+                                lh7Var = (lh7) i33Var.f29055a;
+                                try {
+                                    qih.m24862b(obj2);
+                                    y69Var2.f88595a = obj;
+                                    Object obj3 = y69Var2.f88595a;
+                                    ((nh7) lh7Var).m17631e(null);
+                                    return obj3;
+                                } catch (Throwable th) {
+                                    th = th;
+                                    ((nh7) lh7Var).m17631e(null);
+                                    throw th;
+                                }
+                            }
+                            f43Var = (f43) i33Var.f29057c;
+                            y69Var2 = (y69) i33Var.f29056b;
+                            lh7Var2 = (lh7) i33Var.f29055a;
+                            try {
+                                qih.m24862b(obj2);
+                                if (!xq5.m32173a(obj2, y69Var2.f88595a)) {
+                                    lh7Var = lh7Var2;
+                                    Object obj32 = y69Var2.f88595a;
+                                    ((nh7) lh7Var).m17631e(null);
+                                    return obj32;
+                                }
+                                i33Var.f29055a = lh7Var2;
+                                i33Var.f29056b = y69Var2;
+                                i33Var.f29057c = obj2;
+                                i33Var.f29062n = 3;
+                                if (f43Var.m6704h(obj2, false, i33Var) != fv2Var) {
+                                    obj = obj2;
+                                    lh7Var = lh7Var2;
+                                    y69Var2.f88595a = obj;
+                                    Object obj322 = y69Var2.f88595a;
+                                    ((nh7) lh7Var).m17631e(null);
+                                    return obj322;
+                                }
+                                return fv2Var;
+                            } catch (Throwable th2) {
+                                th = th2;
+                                lh7Var = lh7Var2;
+                                ((nh7) lh7Var).m17631e(null);
+                                throw th;
+                            }
+                        }
+                        f43Var = i33Var.f29059e;
+                        y69 y69Var3 = i33Var.f29058d;
+                        v69Var = (v69) i33Var.f29057c;
+                        ?? r4 = (lh7) i33Var.f29056b;
+                        vp4 vp4Var2 = (vp4) i33Var.f29055a;
+                        qih.m24862b(obj2);
+                        y69Var = y69Var3;
+                        vp4Var = vp4Var2;
+                        nh7Var = r4;
                     }
-                    hashCode = this.f33017f;
-                    obj3 = this.f33012a;
-                    bse.m3238b(obj);
-                    return new d23(hashCode, ((Number) obj).intValue(), obj3);
-                }
-                Object obj4 = (qf7) this.f33014c;
-                t59Var4 = (t59) this.f33013b;
-                q59Var3 = (q59) this.f33012a;
-                bse.m3238b(obj);
-                obj2 = obj4;
-                try {
-                    q59Var3.f59014a = true;
-                    ((sf7) obj2).m24684e(null);
-                    Object obj5 = t59Var4.f69464a;
-                    hashCode = obj5 == null ? obj5.hashCode() : 0;
-                    uia m6140b = e43Var.m6140b();
-                    this.f33012a = obj5;
-                    this.f33013b = null;
-                    this.f33014c = null;
-                    this.f33017f = hashCode;
-                    this.f33018h = (byte) 4;
-                    m26736a = m6140b.m26736a();
-                    if (m26736a != fv2Var) {
-                        obj = m26736a;
-                        obj3 = obj5;
-                        return new d23(hashCode, ((Number) obj).intValue(), obj3);
+                    if (!v69Var.f77733a) {
+                        throw new IllegalStateException("InitializerApi.updateData should not be called after initialization is complete.");
+                    }
+                    Object obj4 = y69Var.f88595a;
+                    i33Var.f29055a = nh7Var;
+                    i33Var.f29056b = y69Var;
+                    i33Var.f29057c = f43Var;
+                    i33Var.f29058d = null;
+                    i33Var.f29059e = null;
+                    i33Var.f29062n = 2;
+                    Object invoke = vp4Var.invoke(obj4, i33Var);
+                    if (invoke != fv2Var) {
+                        lh7Var2 = nh7Var;
+                        obj2 = invoke;
+                        y69Var2 = y69Var;
+                        if (!xq5.m32173a(obj2, y69Var2.f88595a)) {
+                        }
                     }
                     return fv2Var;
-                } catch (Throwable th) {
-                    ((sf7) obj2).m24684e(null);
-                    throw th;
                 }
             }
-            it = this.f33016e;
-            i33Var = (i33) this.f33015d;
-            t59Var3 = (t59) this.f33014c;
-            q59Var2 = (q59) this.f33013b;
-            qf7Var = (qf7) this.f33012a;
-            bse.m3238b(obj);
-            while (it.hasNext()) {
-                tn4 tn4Var = (tn4) it.next();
-                this.f33012a = qf7Var;
-                this.f33013b = q59Var2;
-                this.f33014c = t59Var3;
-                this.f33015d = i33Var;
-                this.f33016e = it;
-                this.f33018h = (byte) 2;
-                if (tn4Var.invoke(i33Var, this) == fv2Var) {
-                    break;
-                }
+            if (!v69Var.f77733a) {
             }
-            t59Var2 = t59Var3;
-            q59Var = q59Var2;
-            sf7Var = qf7Var;
-            g6aVar.f20662d = null;
-            this.f33012a = q59Var;
-            this.f33013b = t59Var2;
-            this.f33014c = sf7Var;
-            this.f33015d = null;
-            this.f33016e = null;
-            this.f33018h = (byte) 3;
-            sf7Var2 = (sf7) sf7Var;
-            if (sf7Var2.m24682c(this) != fv2Var) {
-                t59Var4 = t59Var2;
-                q59Var3 = q59Var;
-                obj2 = sf7Var2;
-                q59Var3.f59014a = true;
-                ((sf7) obj2).m24684e(null);
-                Object obj52 = t59Var4.f69464a;
-                if (obj52 == null) {
-                }
-                uia m6140b2 = e43Var.m6140b();
-                this.f33012a = obj52;
-                this.f33013b = null;
-                this.f33014c = null;
-                this.f33017f = hashCode;
-                this.f33018h = (byte) 4;
-                m26736a = m6140b2.m26736a();
-                if (m26736a != fv2Var) {
-                }
-            }
-            return fv2Var;
+        } catch (Throwable th3) {
+            th = th3;
+            lh7Var = nh7Var;
+            ((nh7) lh7Var).m17631e(null);
+            throw th;
         }
-        t59Var = (t59) this.f33015d;
-        t59Var2 = (t59) this.f33014c;
-        q59Var = (q59) this.f33013b;
-        sf7Var = (qf7) this.f33012a;
-        bse.m3238b(obj);
-        t59Var.f69464a = ((d23) obj).f10972b;
-        i33 i33Var2 = new i33(sf7Var, q59Var, t59Var2, e43Var);
-        List list = (List) g6aVar.f20662d;
-        if (list != null) {
-            it = list.iterator();
-            qf7Var = sf7Var;
-            q59Var2 = q59Var;
-            t59Var3 = t59Var2;
-            i33Var = i33Var2;
-            while (it.hasNext()) {
-            }
-            t59Var2 = t59Var3;
-            q59Var = q59Var2;
-            sf7Var = qf7Var;
+        i33Var = new i33(this, ku2Var);
+        Object obj22 = i33Var.f29060f;
+        i = i33Var.f29062n;
+        fv2 fv2Var2 = fv2.f19384a;
+        if (i != 0) {
         }
-        g6aVar.f20662d = null;
-        this.f33012a = q59Var;
-        this.f33013b = t59Var2;
-        this.f33014c = sf7Var;
-        this.f33015d = null;
-        this.f33016e = null;
-        this.f33018h = (byte) 3;
-        sf7Var2 = (sf7) sf7Var;
-        if (sf7Var2.m24682c(this) != fv2Var) {
-        }
-        return fv2Var;
     }
 }

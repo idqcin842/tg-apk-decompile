@@ -1,79 +1,115 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.ColorFilter;
-import android.graphics.Paint;
-import android.graphics.Path;
-import android.graphics.drawable.Drawable;
+import java.util.AbstractList;
+import java.util.Arrays;
+import java.util.RandomAccess;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class tv8 extends Drawable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class tv8 extends AbstractC1482r3 implements RandomAccess {
 
-    /* renamed from: a */
-    private Path f71614a = new Path();
+    /* renamed from: d */
+    public static final tv8 f73539d = new tv8(new Object[0], 0, false);
 
     /* renamed from: b */
-    public final Paint f71615b = new Paint(1);
+    public Object[] f73540b;
 
     /* renamed from: c */
-    public float f71616c;
+    public int f73541c;
 
-    public tv8() {
-        m26170a();
+    public tv8(Object[] objArr, int i, boolean z) {
+        this.f64595a = z;
+        this.f73540b = objArr;
+        this.f73541c = i;
     }
 
-    /* renamed from: a */
-    public final void m26170a() {
-        int m16645M = AbstractC1097nl.m16645M(18.0f);
-        this.f71614a.reset();
-        float f = m16645M >> 1;
-        this.f71614a.moveTo(f, AbstractC1097nl.m16655O(4.98f));
-        this.f71614a.lineTo(AbstractC1097nl.m16655O(4.95f), AbstractC1097nl.m16655O(9.0f));
-        this.f71614a.lineTo(m16645M - AbstractC1097nl.m16655O(4.95f), AbstractC1097nl.m16655O(9.0f));
-        this.f71614a.lineTo(f, AbstractC1097nl.m16655O(4.98f));
-        Paint.Style style = Paint.Style.FILL_AND_STROKE;
-        Paint paint = this.f71615b;
-        paint.setStyle(style);
-        paint.setStrokeJoin(Paint.Join.ROUND);
-        paint.setStrokeWidth(AbstractC1097nl.m16655O(1.0f));
-        this.f71616c = AbstractC1097nl.f46117p;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void draw(Canvas canvas) {
-        if (this.f71616c != AbstractC1097nl.f46117p) {
-            m26170a();
+    @Override // java.util.AbstractList, java.util.List
+    public final void add(int i, Object obj) {
+        int i2;
+        m25274c();
+        if (i < 0 || i > (i2 = this.f73541c)) {
+            kp5.m14727h(this.f73541c, lbb.m15367l(i, "Index:", ", Size:"));
+            return;
         }
-        canvas.save();
-        canvas.translate(getBounds().left, getBounds().top);
-        Path path = this.f71614a;
-        Paint paint = this.f71615b;
-        canvas.drawPath(path, paint);
-        canvas.drawRect(AbstractC1097nl.m16655O(7.56f), AbstractC1097nl.m16655O(8.0f), AbstractC1097nl.m16645M(18.0f) - AbstractC1097nl.m16655O(7.56f), AbstractC1097nl.m16655O(11.1f), paint);
-        canvas.restore();
+        Object[] objArr = this.f73540b;
+        if (i2 < objArr.length) {
+            System.arraycopy(objArr, i, objArr, i + 1, i2 - i);
+        } else {
+            Object[] objArr2 = new Object[fk6.m7157A(i2, 3, 2, 1)];
+            System.arraycopy(objArr, 0, objArr2, 0, i);
+            System.arraycopy(this.f73540b, i, objArr2, i + 1, this.f73541c - i);
+            this.f73540b = objArr2;
+        }
+        this.f73540b[i] = obj;
+        this.f73541c++;
+        ((AbstractList) this).modCount++;
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final int getIntrinsicHeight() {
-        return AbstractC1097nl.m16645M(18.0f);
+    /* renamed from: g */
+    public final void m28271g(int i) {
+        if (i < 0 || i >= this.f73541c) {
+            kp5.m14727h(this.f73541c, lbb.m15367l(i, "Index:", ", Size:"));
+        }
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final int getIntrinsicWidth() {
-        return AbstractC1097nl.m16645M(18.0f);
+    @Override // java.util.AbstractList, java.util.List
+    public final Object get(int i) {
+        m28271g(i);
+        return this.f73540b[i];
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final int getOpacity() {
-        return 0;
+    /* renamed from: h */
+    public final tv8 m28272h(int i) {
+        if (i >= this.f73541c) {
+            return new tv8(Arrays.copyOf(this.f73540b, i), this.f73541c, true);
+        }
+        vr8.m30339c();
+        return null;
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void setAlpha(int i) {
+    @Override // p000.AbstractC1482r3, java.util.AbstractList, java.util.List
+    public final Object remove(int i) {
+        m25274c();
+        m28271g(i);
+        Object[] objArr = this.f73540b;
+        Object obj = objArr[i];
+        if (i < this.f73541c - 1) {
+            System.arraycopy(objArr, i + 1, objArr, i, (r2 - i) - 1);
+        }
+        this.f73541c--;
+        ((AbstractList) this).modCount++;
+        return obj;
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void setColorFilter(ColorFilter colorFilter) {
+    @Override // java.util.AbstractList, java.util.List
+    public final Object set(int i, Object obj) {
+        m25274c();
+        m28271g(i);
+        Object[] objArr = this.f73540b;
+        Object obj2 = objArr[i];
+        objArr[i] = obj;
+        ((AbstractList) this).modCount++;
+        return obj2;
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final int size() {
+        return this.f73541c;
+    }
+
+    @Override // java.util.AbstractList, java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final boolean add(Object obj) {
+        m25274c();
+        int i = this.f73541c;
+        Object[] objArr = this.f73540b;
+        if (i == objArr.length) {
+            objArr = Arrays.copyOf(objArr, ((i * 3) / 2) + 1);
+            this.f73540b = objArr;
+        }
+        int i2 = this.f73541c;
+        this.f73541c = i2 + 1;
+        objArr[i2] = obj;
+        ((AbstractList) this).modCount++;
+        return true;
     }
 }

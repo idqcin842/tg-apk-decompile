@@ -1,59 +1,52 @@
 package p000;
 
-import org.telegram.tgnet.RequestDelegate;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import android.view.View;
+import android.widget.AdapterView;
+import androidx.appcompat.widget.SearchView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class y56 implements RequestDelegate {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class y56 implements AdapterView.OnItemSelectedListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f85827a;
+    public final /* synthetic */ byte f88390a;
 
     /* renamed from: b */
-    public final /* synthetic */ b66 f85828b;
+    public final /* synthetic */ Object f88391b;
 
-    public /* synthetic */ y56(b66 b66Var, byte b) {
-        this.f85827a = b;
-        this.f85828b = b66Var;
+    public /* synthetic */ y56(Object obj, byte b) {
+        this.f88390a = b;
+        this.f88391b = obj;
     }
 
-    @Override // org.telegram.tgnet.RequestDelegate
-    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
-        byte b = this.f85827a;
-        b66 b66Var = this.f85828b;
+    @Override // android.widget.AdapterView.OnItemSelectedListener
+    public final void onItemSelected(AdapterView adapterView, View view, int i, long j) {
+        vo3 vo3Var;
+        byte b = this.f88390a;
+        Object obj = this.f88391b;
         switch (b) {
             case 0:
-                if (tLObject instanceof TLRPC.Updates) {
-                    d97.m5125s1(b66Var.f4696e).m5284Z3((TLRPC.Updates) tLObject, false);
-                    break;
-                }
-                break;
-            case 1:
-                AbstractC1097nl.m16739e3(new lp5(this.f85828b, tLObject, tL_error, false, (byte) 13));
-                break;
-            case 2:
-                int i = b66Var.f4696e;
-                if (!(tLObject instanceof TLRPC.Updates)) {
-                    if (tL_error != null && "GROUPCALL_ALREADY_DISCARDED".equalsIgnoreCase(tL_error.text)) {
-                        AbstractC1097nl.m16739e3(new z56(b66Var, (byte) 7));
-                        break;
-                    }
-                } else {
-                    TLRPC.Updates updates = (TLRPC.Updates) tLObject;
-                    d97.m5125s1(i).m5352k4(updates.users, false);
-                    d97.m5125s1(i).m5310d4(updates.chats, false);
-                    d97.m5125s1(i).m5284Z3(updates, false);
+                if (i != -1 && (vo3Var = ((d66) obj).f11050c) != null) {
+                    vo3Var.setListSelectionHidden(false);
                     break;
                 }
                 break;
             default:
-                if (tLObject instanceof TLRPC.Updates) {
-                    d97.m5125s1(b66Var.f4696e).m5284Z3((TLRPC.Updates) tLObject, false);
-                    break;
-                }
+                ((SearchView) obj).m1081n(i);
                 break;
         }
+    }
+
+    @Override // android.widget.AdapterView.OnItemSelectedListener
+    public final void onNothingSelected(AdapterView adapterView) {
+        byte b = this.f88390a;
+    }
+
+    /* renamed from: a */
+    private final void m32615a(AdapterView adapterView) {
+    }
+
+    /* renamed from: b */
+    private final void m32616b(AdapterView adapterView) {
     }
 }

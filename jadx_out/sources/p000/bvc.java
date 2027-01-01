@@ -1,36 +1,32 @@
 package p000;
 
-import android.view.TextureView;
-import android.view.View;
-import android.view.ViewGroup;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public interface bvc {
-    /* renamed from: a */
-    void mo3307a(boolean z, xuc xucVar, float f, boolean z2);
+public final class bvc extends TLObject {
+    public ArrayList<String> lang_codes;
+    public ArrayList<dgb> media;
 
-    /* renamed from: b */
-    TextureView mo3308b(View view, boolean z, float f, int i, boolean z2);
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "bots.previewInfo";
+    }
 
-    /* renamed from: c */
-    void mo3309c();
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.media = Vector.deserialize(inputSerializedData, new ltc((byte) 6), z);
+        this.lang_codes = Vector.deserializeString(inputSerializedData, z);
+    }
 
-    /* renamed from: d */
-    void mo3310d(float f);
-
-    /* renamed from: e */
-    void mo3311e();
-
-    /* renamed from: f */
-    TextureView mo3312f(View view, boolean z, int i, int i2, boolean z2);
-
-    /* renamed from: g */
-    void mo3313g(evc evcVar, boolean z);
-
-    /* renamed from: h */
-    ViewGroup mo3314h();
-
-    /* renamed from: i */
-    boolean mo3315i();
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(212278628);
+        Vector.serialize(outputSerializedData, this.media);
+        Vector.serializeString(outputSerializedData, this.lang_codes);
+    }
 }

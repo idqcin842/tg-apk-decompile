@@ -1,6 +1,6 @@
 .class public final Lorg/telegram/ui/Components/f;
 .super Landroid/animation/AnimatorListenerAdapter;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
@@ -34,7 +34,7 @@
 
     .line 2
     .line 3
-    iget-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->i1:Lb39;
+    iget-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->l1:Lj49;
 
     .line 4
     .line 5
@@ -42,7 +42,7 @@
 
     .line 6
     .line 7
-    iget-object v1, v1, Lb39;->S0:Landroid/graphics/Bitmap;
+    iget-object v1, v1, Lj49;->V0:Landroid/graphics/Bitmap;
 
     .line 8
     .line 9
@@ -50,19 +50,19 @@
 
     .line 10
     .line 11
-    new-instance v1, Lyu1;
+    new-instance v1, Lru1;
 
     .line 12
     .line 13
-    const/4 v2, 0x2
+    const/4 v2, 0x3
 
     .line 14
-    invoke-direct {v1, p0, p1, v2}, Lyu1;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v1, p0, p1, v2}, Lru1;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 15
     .line 16
     .line 17
-    iput-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->A5:Lyu1;
+    iput-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->D5:Lru1;
 
     .line 18
     .line 19
@@ -70,7 +70,7 @@
 
     .line 20
     :cond_0
-    iget-object p0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->g1:Lvcc;
+    iget-object p0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->j1:Lwt1;
 
     .line 21
     .line 22
@@ -88,7 +88,7 @@
     .line 28
     .line 29
     :cond_1
-    iget-object p0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->i1:Lb39;
+    iget-object p0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->l1:Lj49;
 
     .line 30
     .line 31
@@ -105,21 +105,21 @@
     const/4 p0, 0x0
 
     .line 37
-    iput p0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->d5:F
+    iput p0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->g5:F
 
     .line 38
     .line 39
-    invoke-virtual {v0}, Lorg/telegram/ui/Components/ChatActivityEnterView;->X0()V
+    invoke-virtual {v0}, Lorg/telegram/ui/Components/ChatActivityEnterView;->d1()V
 
     .line 40
     .line 41
     .line 42
-    invoke-virtual {v0}, Lorg/telegram/ui/Components/ChatActivityEnterView;->P0()V
+    invoke-virtual {v0}, Lorg/telegram/ui/Components/ChatActivityEnterView;->T0()V
 
     .line 43
     .line 44
     .line 45
-    iget-object p0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->C2:Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;
+    iget-object p0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->F2:Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;
 
     .line 46
     .line 47

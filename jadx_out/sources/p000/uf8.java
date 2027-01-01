@@ -1,55 +1,66 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class uf8 implements Runnable {
+import android.os.Handler;
+import android.os.Message;
+import java.util.TreeMap;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class uf8 implements Handler.Callback {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f72925a;
+    public final iq2 f75389a;
 
     /* renamed from: b */
-    public final /* synthetic */ cg8 f72926b;
+    public final vk9 f75390b;
 
-    public /* synthetic */ uf8(cg8 cg8Var, boolean z) {
-        this.f72925a = (byte) 0;
-        this.f72926b = cg8Var;
+    /* renamed from: f */
+    public t13 f75394f;
+
+    /* renamed from: h */
+    public boolean f75395h;
+
+    /* renamed from: n */
+    public boolean f75396n;
+
+    /* renamed from: r */
+    public boolean f75397r;
+
+    /* renamed from: e */
+    public final TreeMap f75393e = new TreeMap();
+
+    /* renamed from: d */
+    public final Handler f75392d = jwe.m13857r(this);
+
+    /* renamed from: c */
+    public final C1620us f75391c = new C1620us((byte) 1);
+
+    public uf8(t13 t13Var, vk9 vk9Var, iq2 iq2Var) {
+        this.f75394f = t13Var;
+        this.f75390b = vk9Var;
+        this.f75389a = iq2Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f72925a;
-        cg8 cg8Var = this.f72926b;
-        switch (b) {
-            case 0:
-                AbstractC1097nl.m16739e3(new uf8(cg8Var, (byte) 3));
-                g92 g92Var = cg8Var.f8385M;
-                if (g92Var != null) {
-                    g92Var.setVisibility(0);
-                    g92 g92Var2 = cg8Var.f8385M;
-                    g92Var2.f21463f6 = null;
-                    g92Var2.invalidate();
-                }
-                oq1 oq1Var = cg8Var.f8410f0;
-                if (oq1Var != null) {
-                    AbstractC1097nl.m16739e3(oq1Var);
-                    cg8Var.f8410f0 = null;
-                    break;
-                }
-                break;
-            case 1:
-                cg8Var.m4064b(false);
-                break;
-            case 2:
-                cg8Var.m4064b(false);
-                break;
-            default:
-                cg8Var.m4065c();
-                break;
+    @Override // android.os.Handler.Callback
+    public final boolean handleMessage(Message message) {
+        if (!this.f75397r) {
+            if (message.what != 1) {
+                return false;
+            }
+            sf8 sf8Var = (sf8) message.obj;
+            long j = sf8Var.f69316a;
+            long j2 = sf8Var.f69317b;
+            Long valueOf = Long.valueOf(j2);
+            TreeMap treeMap = this.f75393e;
+            Long l = (Long) treeMap.get(valueOf);
+            if (l == null) {
+                treeMap.put(Long.valueOf(j2), Long.valueOf(j));
+                return true;
+            }
+            if (l.longValue() > j) {
+                treeMap.put(Long.valueOf(j2), Long.valueOf(j));
+            }
         }
-    }
-
-    public /* synthetic */ uf8(cg8 cg8Var, byte b) {
-        this.f72925a = b;
-        this.f72926b = cg8Var;
+        return true;
     }
 }

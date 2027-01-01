@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/voip/VideoCapturerDevice;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -122,20 +122,20 @@
     .line 33
     .line 34
     .line 35
-    new-instance v0, Li18;
+    new-instance v0, Lg38;
 
     .line 36
     .line 37
-    const/16 v1, 0x17
+    const/16 v1, 0x16
 
     .line 38
     .line 39
-    invoke-direct {v0, v1, p0, p1}, Li18;-><init>(BLjava/lang/Object;Z)V
+    invoke-direct {v0, v1, p0, p1}, Lg38;-><init>(BLjava/lang/Object;Z)V
 
     .line 40
     .line 41
     .line 42
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 43
     .line 44
@@ -259,24 +259,23 @@
 
     .line 36
     .line 37
-    new-instance v3, Lpvb;
+    new-instance v3, Leye;
 
     .line 38
     .line 39
-    const/16 v4, 0x18
+    const/4 v4, 0x3
 
     .line 40
-    .line 41
-    invoke-direct {v3, v1, v0, v4}, Lpvb;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v3, v1, v0, v4}, Leye;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
+    .line 41
     .line 42
     .line 43
-    .line 44
     invoke-virtual {v2, v3}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
+    .line 44
     .line 45
     .line 46
-    .line 47
     return-void
 .end method
 
@@ -860,11 +859,11 @@
     .locals 6
 
     .line 1
-    new-instance v0, Lv1b;
+    new-instance v0, Ldda;
 
     .line 2
     .line 3
-    const/16 v5, 0xb
+    const/16 v5, 0x10
 
     .line 4
     .line 5
@@ -877,12 +876,12 @@
     move-object v4, p3
 
     .line 8
-    invoke-direct/range {v0 .. v5}, Lv1b;-><init>(Ljava/lang/Object;JLjava/lang/Object;B)V
+    invoke-direct/range {v0 .. v5}, Ldda;-><init>(Ljava/lang/Object;JLjava/lang/Object;B)V
 
     .line 9
     .line 10
     .line 11
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 12
     .line 13
@@ -1042,7 +1041,7 @@
     move-result-object p1
 
     .line 49
-    invoke-static {p1}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->b(Ljava/lang/String;)V
 
     .line 50
     .line 51
@@ -1181,7 +1180,7 @@
     move-result-object p1
 
     .line 55
-    invoke-static {p1}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->b(Ljava/lang/String;)V
 
     .line 56
     .line 57
@@ -1375,11 +1374,11 @@
 
     .line 60
     .line 61
-    new-instance v2, Lv1b;
+    new-instance v2, Ldda;
 
     .line 62
     .line 63
-    const/16 v7, 0xc
+    const/16 v7, 0x11
 
     .line 64
     .line 65
@@ -1389,7 +1388,7 @@
     move-wide v4, p1
 
     .line 67
-    invoke-direct/range {v2 .. v7}, Lv1b;-><init>(Ljava/lang/Object;JLjava/lang/Object;B)V
+    invoke-direct/range {v2 .. v7}, Ldda;-><init>(Ljava/lang/Object;JLjava/lang/Object;B)V
 
     .line 68
     .line 69
@@ -1594,18 +1593,18 @@
     move-object v4, v3
 
     .line 162
-    new-instance v3, Lfy8;
+    new-instance v3, Ltz8;
 
     .line 163
     .line 164
-    const/16 v9, 0x12
+    const/16 v9, 0x13
 
     .line 165
     .line 166
     move-object v5, p0
 
     .line 167
-    invoke-direct/range {v3 .. v9}, Lfy8;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;JB)V
+    invoke-direct/range {v3 .. v9}, Ltz8;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;JB)V
 
     .line 168
     .line 169
@@ -1654,7 +1653,7 @@
     move-result-object p1
 
     .line 193
-    invoke-static {p1}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->b(Ljava/lang/String;)V
 
     .line 194
     .line 195
@@ -1671,15 +1670,15 @@
 
     .line 201
     .line 202
-    new-instance p2, Lzn6;
+    new-instance p2, Ltp6;
 
     .line 203
     .line 204
-    const/16 p3, 0x1b
+    const/16 p3, 0x1d
 
     .line 205
     .line 206
-    invoke-direct {p2, v3, p0, v6, p3}, Lzn6;-><init>(Ljava/lang/Object;ZLjava/lang/Object;B)V
+    invoke-direct {p2, v3, p0, v6, p3}, Ltp6;-><init>(Ljava/lang/Object;ZLjava/lang/Object;B)V
 
     .line 207
     .line 208
@@ -1801,7 +1800,7 @@
 
     .line 7
     .line 8
-    invoke-static {v0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -1838,7 +1837,7 @@
     move-exception p0
 
     .line 25
-    invoke-static {p0}, Lxub;->m(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lt1e;->i(Ljava/lang/Throwable;)V
 
     .line 26
     .line 27
@@ -1923,11 +1922,11 @@
 
     .line 20
     .line 21
-    new-instance v2, Llac;
+    new-instance v2, Lkye;
 
     .line 22
     .line 23
-    invoke-direct {v2, p0, v0}, Llac;-><init>(Lorg/telegram/messenger/voip/VideoCapturerDevice;B)V
+    invoke-direct {v2, p0, v0}, Lkye;-><init>(Lorg/telegram/messenger/voip/VideoCapturerDevice;B)V
 
     .line 24
     .line 25
@@ -1956,7 +1955,7 @@
     move-exception p0
 
     .line 36
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 37
     .line 38
@@ -2023,7 +2022,7 @@
 
     .line 28
     .line 29
-    invoke-static {p1, v0}, Lug9;->r(Ljava/lang/String;Ljava/lang/StringBuilder;)V
+    invoke-static {p1, v0}, Lkx8;->s(Ljava/lang/String;Ljava/lang/StringBuilder;)V
 
     .line 30
     .line 31
@@ -2095,7 +2094,7 @@
     move-result-object p1
 
     .line 67
-    invoke-static {p1}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->b(Ljava/lang/String;)V
 
     .line 68
     .line 69
@@ -2118,7 +2117,7 @@
     move-exception p0
 
     .line 77
-    invoke-static {p0}, Lxub;->m(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lt1e;->i(Ljava/lang/Throwable;)V
 
     .line 78
     .line 79
@@ -2150,11 +2149,11 @@
 
     .line 9
     .line 10
-    new-instance v1, Lkac;
+    new-instance v1, Ljye;
 
     .line 11
     .line 12
-    invoke-direct {v1, p0, p3, p1, p2}, Lkac;-><init>(Lorg/telegram/messenger/voip/VideoCapturerDevice;IJ)V
+    invoke-direct {v1, p0, p3, p1, p2}, Ljye;-><init>(Lorg/telegram/messenger/voip/VideoCapturerDevice;IJ)V
 
     .line 13
     .line 14
@@ -2198,7 +2197,7 @@
 
     .line 9
     .line 10
-    invoke-static {v1, v2, v0}, Lbi8;->o(JLjava/lang/StringBuilder;)V
+    invoke-static {v1, v2, v0}, Ltj8;->p(JLjava/lang/StringBuilder;)V
 
     .line 11
     .line 12
@@ -2211,19 +2210,19 @@
 
     .line 16
     .line 17
-    new-instance v0, Llac;
+    new-instance v0, Lkye;
 
     .line 18
     .line 19
     const/4 v1, 0x1
 
     .line 20
-    invoke-direct {v0, p0, v1}, Llac;-><init>(Lorg/telegram/messenger/voip/VideoCapturerDevice;B)V
+    invoke-direct {v0, p0, v1}, Lkye;-><init>(Lorg/telegram/messenger/voip/VideoCapturerDevice;B)V
 
     .line 21
     .line 22
     .line 23
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 24
     .line 25
@@ -2284,21 +2283,21 @@
     move-result-object v0
 
     .line 28
-    invoke-static {v0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 29
     .line 30
     .line 31
-    new-instance v0, Lkac;
+    new-instance v0, Ljye;
 
     .line 32
     .line 33
-    invoke-direct {v0, p0, p1, p2, p3}, Lkac;-><init>(Lorg/telegram/messenger/voip/VideoCapturerDevice;JI)V
+    invoke-direct {v0, p0, p1, p2, p3}, Ljye;-><init>(Lorg/telegram/messenger/voip/VideoCapturerDevice;JI)V
 
     .line 34
     .line 35
     .line 36
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 37
     .line 38

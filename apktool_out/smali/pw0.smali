@@ -1,160 +1,90 @@
 .class public final Lpw0;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final a:Z
 
-.field public b:I
+.field public final b:I
 
-.field public c:J
+.field public c:Z
 
-.field public d:I
+.field public d:Z
+
+.field public final e:Ljava/lang/Object;
+
+.field public final f:Ljava/lang/Object;
+
+.field public final g:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>()V
+.method public constructor <init>(Ln4e;ILpw0;Lob3;Z)V
     .locals 1
 
-    .line 14
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
     const/4 v0, 0x1
 
-    iput-byte v0, p0, Lpw0;->a:B
+    .line 5
+    iput-boolean v0, p0, Lpw0;->c:Z
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
-
-.method public constructor <init>(JII)V
-    .locals 1
-
-    .line 1
+    .line 6
+    .line 7
     const/4 v0, 0x0
 
-    .line 2
-    iput-byte v0, p0, Lpw0;->a:B
-
-    .line 3
-    .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 5
-    .line 6
-    .line 7
-    iput-wide p1, p0, Lpw0;->c:J
-
     .line 8
+    iput-boolean v0, p0, Lpw0;->d:Z
+
     .line 9
-    iput p3, p0, Lpw0;->b:I
-
     .line 10
-    .line 11
-    iput p4, p0, Lpw0;->d:I
-
-    .line 12
-    .line 13
-    return-void
-.end method
-
-
-# virtual methods
-.method public final toString()Ljava/lang/String;
-    .locals 3
-
-    .line 1
-    iget-byte v0, p0, Lpw0;->a:B
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    .line 7
-    .line 8
-    .line 9
-    move-result-object p0
-
-    .line 10
-    return-object p0
+    iput-object p1, p0, Lpw0;->e:Ljava/lang/Object;
 
     .line 11
-    :pswitch_0
-    new-instance v0, Ljava/lang/StringBuilder;
-
     .line 12
-    .line 13
-    const-string v1, "part{"
+    iput p2, p0, Lpw0;->b:I
 
+    .line 13
     .line 14
-    .line 15
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    iput-boolean p5, p0, Lpw0;->a:Z
 
+    .line 15
     .line 16
+    iput-object p3, p0, Lpw0;->f:Ljava/lang/Object;
+
     .line 17
     .line 18
-    iget-wide v1, p0, Lpw0;->c:J
+    iput-object p4, p0, Lpw0;->g:Ljava/lang/Object;
 
     .line 19
     .line 20
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    return-void
+.end method
+
+.method public constructor <init>(ZILjava/lang/String;Ljava/lang/String;Landroid/support/v4/media/session/MediaSessionCompat$Token;ZZ)V
+    .locals 0
 
     .line 21
-    .line 22
-    .line 23
-    const-string v1, ", ch="
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 24
-    .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iput-boolean p1, p0, Lpw0;->a:Z
 
-    .line 26
-    .line 27
-    .line 28
-    iget v1, p0, Lpw0;->b:I
+    iput p2, p0, Lpw0;->b:I
 
-    .line 29
-    .line 30
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    iput-object p3, p0, Lpw0;->f:Ljava/lang/Object;
 
-    .line 31
-    .line 32
-    .line 33
-    const-string v1, ", q="
+    iput-object p4, p0, Lpw0;->g:Ljava/lang/Object;
 
-    .line 34
-    .line 35
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iput-object p5, p0, Lpw0;->e:Ljava/lang/Object;
 
-    .line 36
-    .line 37
-    .line 38
-    iget p0, p0, Lpw0;->d:I
+    iput-boolean p6, p0, Lpw0;->c:Z
 
-    .line 39
-    .line 40
-    const-string v1, "}"
+    iput-boolean p7, p0, Lpw0;->d:Z
 
-    .line 41
-    .line 42
-    invoke-static {v0, p0, v1}, Lug9;->k(Ljava/lang/StringBuilder;ILjava/lang/String;)Ljava/lang/String;
-
-    .line 43
-    .line 44
-    .line 45
-    move-result-object p0
-
-    .line 46
-    return-object p0
-
-    .line 47
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-void
 .end method

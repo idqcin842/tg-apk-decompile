@@ -1,47 +1,38 @@
 package p000;
 
-import org.telegram.messenger.camera.CameraView;
+import org.telegram.messenger.camera.CameraController;
+import org.telegram.messenger.camera.CameraSession;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final /* synthetic */ class m71 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f41382a;
+    public final /* synthetic */ byte f42713a;
 
     /* renamed from: b */
-    public final /* synthetic */ CameraView f41383b;
+    public final /* synthetic */ CameraController f42714b;
 
-    public /* synthetic */ m71(CameraView cameraView, byte b) {
-        this.f41382a = b;
-        this.f41383b = cameraView;
+    /* renamed from: c */
+    public final /* synthetic */ CameraSession f42715c;
+
+    public /* synthetic */ m71(CameraController cameraController, CameraSession cameraSession, byte b) {
+        this.f42713a = b;
+        this.f42714b = cameraController;
+        this.f42715c = cameraSession;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        byte b = this.f41382a;
-        CameraView cameraView = this.f41383b;
+        byte b = this.f42713a;
+        CameraSession cameraSession = this.f42715c;
+        CameraController cameraController = this.f42714b;
         switch (b) {
             case 0:
-                cameraView.lambda$resetCamera$4();
-                break;
-            case 1:
-                cameraView.lambda$new$7();
-                break;
-            case 2:
-                cameraView.lambda$toggleDual$2();
-                break;
-            case 3:
-                cameraView.lambda$switchCamera$3();
-                break;
-            case 4:
-                cameraView.lambda$onSurfaceTextureDestroyed$5();
-                break;
-            case 5:
-                cameraView.onSurfaceTextureUpdatedInternal();
+                cameraController.lambda$stopPreview$8(cameraSession);
                 break;
             default:
-                cameraView.lambda$enableDualInternal$0();
+                cameraController.lambda$startPreview$7(cameraSession);
                 break;
         }
     }

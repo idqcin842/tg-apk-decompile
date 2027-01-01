@@ -1,168 +1,111 @@
 .class public final synthetic Lu23;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Landroid/content/DialogInterface$OnClickListener;
+.implements Lne;
 
 
 # instance fields
-.field public final synthetic a:Lorg/telegram/ui/DataSettingsActivity;
+.field public final synthetic a:B
 
-.field public final synthetic b:Landroid/content/SharedPreferences;
-
-.field public final synthetic c:I
+.field public final synthetic b:Lorg/telegram/ui/DataSettingsActivity;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lorg/telegram/ui/DataSettingsActivity;Landroid/content/SharedPreferences;I)V
+.method public synthetic constructor <init>(Lorg/telegram/ui/DataSettingsActivity;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p2, p0, Lu23;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lu23;->b:Lorg/telegram/ui/DataSettingsActivity;
+
     .line 4
-    iput-object p1, p0, Lu23;->a:Lorg/telegram/ui/DataSettingsActivity;
-
     .line 5
-    .line 6
-    iput-object p2, p0, Lu23;->b:Landroid/content/SharedPreferences;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    iput p3, p0, Lu23;->c:I
-
-    .line 9
-    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/content/DialogInterface;I)V
-    .locals 4
+.method public final u(Lve;I)V
+    .locals 2
 
     .line 1
-    iget-object p1, p0, Lu23;->a:Lorg/telegram/ui/DataSettingsActivity;
+    iget-byte p1, p0, Lu23;->a:B
 
     .line 2
     .line 3
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-object p0, p0, Lu23;->b:Lorg/telegram/ui/DataSettingsActivity;
 
     .line 4
     .line 5
+    packed-switch p1, :pswitch_data_0
+
     .line 6
-    const/4 v0, 0x1
-
     .line 7
-    const/4 v1, -0x1
-
     .line 8
-    if-eqz p2, :cond_2
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 9
     .line 10
-    const/4 v2, 0x3
-
     .line 11
-    if-eq p2, v0, :cond_3
+    new-instance p1, Lokd;
 
     .line 12
     .line 13
-    const/4 v3, 0x2
+    invoke-direct {p1}, Lorg/telegram/tgnet/TLMethod;-><init>()V
 
     .line 14
-    if-eq p2, v3, :cond_1
-
     .line 15
     .line 16
-    if-eq p2, v2, :cond_0
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getConnectionsManager()Lorg/telegram/tgnet/ConnectionsManager;
 
     .line 17
     .line 18
-    move v2, v1
-
     .line 19
-    goto :goto_0
+    move-result-object p2
 
     .line 20
-    :cond_0
-    move v2, v3
+    new-instance v0, Lbg;
 
     .line 21
-    goto :goto_0
-
     .line 22
-    :cond_1
-    move v2, v0
+    const/16 v1, 0x12
 
     .line 23
-    goto :goto_0
-
     .line 24
-    :cond_2
-    const/4 v2, 0x0
+    invoke-direct {v0, p0, v1}, Lbg;-><init>(Ljava/lang/Object;B)V
 
     .line 25
-    :cond_3
-    :goto_0
-    if-eq v2, v1, :cond_4
-
     .line 26
     .line 27
-    iget-object p2, p0, Lu23;->b:Landroid/content/SharedPreferences;
+    invoke-virtual {p2, p1, v0}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLMethod;Lorg/telegram/tgnet/RequestDelegate;)I
 
     .line 28
     .line 29
-    invoke-interface {p2}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
-
     .line 30
-    .line 31
-    .line 32
-    move-result-object p2
-
-    .line 33
-    const-string v1, "VoipDataSaving"
-
-    .line 34
-    .line 35
-    invoke-interface {p2, v1, v2}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
-
-    .line 36
-    .line 37
-    .line 38
-    move-result-object p2
-
-    .line 39
-    invoke-interface {p2}, Landroid/content/SharedPreferences$Editor;->commit()Z
-
-    .line 40
-    .line 41
-    .line 42
-    iput-boolean v0, p1, Lorg/telegram/ui/DataSettingsActivity;->V:Z
-
-    .line 43
-    .line 44
-    :cond_4
-    iget-object p1, p1, Lorg/telegram/ui/DataSettingsActivity;->a:Lr30;
-
-    .line 45
-    .line 46
-    if-eqz p1, :cond_5
-
-    .line 47
-    .line 48
-    iget p0, p0, Lu23;->c:I
-
-    .line 49
-    .line 50
-    invoke-virtual {p1, p0}, Lm49;->g(I)V
-
-    .line 51
-    .line 52
-    .line 53
-    :cond_5
     return-void
+
+    .line 31
+    :pswitch_0
+    invoke-virtual {p0}, Lorg/telegram/ui/DataSettingsActivity;->y0()V
+
+    .line 32
+    .line 33
+    .line 34
+    return-void
+
+    .line 35
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -1,37 +1,51 @@
 package p000;
 
-import android.view.View;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class e41 implements v39 {
+public final /* synthetic */ class e41 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ h49 f14411a;
+    public final /* synthetic */ byte f14264a;
 
     /* renamed from: b */
-    public final /* synthetic */ f41 f14412b;
+    public final /* synthetic */ boolean[] f14265b;
 
-    public e41(f41 f41Var, h49 h49Var) {
-        this.f14412b = f41Var;
-        this.f14411a = h49Var;
+    /* renamed from: c */
+    public final /* synthetic */ fx9 f14266c;
+
+    /* renamed from: d */
+    public final /* synthetic */ long[] f14267d;
+
+    /* renamed from: e */
+    public final /* synthetic */ f41 f14268e;
+
+    public /* synthetic */ e41(boolean[] zArr, fx9 fx9Var, long[] jArr, f41 f41Var, byte b) {
+        this.f14264a = b;
+        this.f14265b = zArr;
+        this.f14266c = fx9Var;
+        this.f14267d = jArr;
+        this.f14268e = f41Var;
     }
 
-    @Override // p000.v39
-    /* renamed from: h */
-    public final void mo1657h(int i, View view) {
-        u41 u41Var = this.f14412b.f17294f;
-        h49 h49Var = this.f14411a;
-        g41 g41Var = (g41) h49Var.getAdapter();
-        n41 n41Var = (n41) g41Var.f20436e.get(i);
-        if (view instanceof rfa) {
-            int i2 = u41.f72160H;
-            u41Var.m26299c(n41Var, (p41) g41Var, h49Var);
-        } else {
-            j41 j41Var = u41Var.f72163G;
-            if (j41Var != null) {
-                j41Var.mo1118f(n41Var.f44279c, n41Var.f44280d, false);
-            }
+    @Override // java.lang.Runnable
+    public final void run() {
+        switch (this.f14264a) {
+            case 0:
+                AbstractC0361gm.m8909h3(new e41(this.f14265b, this.f14266c, this.f14267d, this.f14268e, (byte) 1));
+                break;
+            default:
+                this.f14265b[0] = true;
+                this.f14266c.m7516f(1.0f);
+                long[] jArr = this.f14267d;
+                long j = jArr[0];
+                f41 f41Var = this.f14268e;
+                if (j <= 0) {
+                    f41Var.dismiss();
+                    break;
+                } else {
+                    AbstractC0361gm.m8914i3(new mp0(f41Var, (byte) 15), Math.max(0L, 1000 - (System.currentTimeMillis() - jArr[0])));
+                    break;
+                }
         }
     }
 }

@@ -1,28 +1,36 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public enum prb extends vsb {
-    public prb() {
-        super("SelfClosingStartTag", 41);
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class prb extends nrb {
+
+    /* renamed from: A */
+    public byte[] f60922A;
+
+    /* renamed from: M1 */
+    public byte[] f60923M1;
+    public long srp_id;
+
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputCheckPasswordSRP";
     }
 
-    @Override // p000.vsb
-    /* renamed from: c */
-    public final void mo1735c(fqb fqbVar, fh1 fh1Var) {
-        char m7539d = fh1Var.m7539d();
-        qqb qqbVar = vsb.f77719a;
-        if (m7539d == '>') {
-            fqbVar.f19380i.f91159l = true;
-            fqbVar.m7777k();
-            fqbVar.f19374c = qqbVar;
-        } else if (m7539d == 65535) {
-            fqbVar.m7778l(this);
-            fqbVar.f19374c = qqbVar;
-        } else {
-            fqbVar.m7779m(this);
-            fh1Var.m7552q();
-            fqbVar.f19374c = vsb.f77716X;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.srp_id = inputSerializedData.readInt64(z);
+        this.f60922A = inputSerializedData.readByteArray(z);
+        this.f60923M1 = inputSerializedData.readByteArray(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-763367294);
+        outputSerializedData.writeInt64(this.srp_id);
+        outputSerializedData.writeByteArray(this.f60922A);
+        outputSerializedData.writeByteArray(this.f60923M1);
     }
 }

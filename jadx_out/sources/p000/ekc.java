@@ -1,41 +1,34 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
 import java.util.ArrayList;
-import org.telegram.p006ui.Components.ChatActivityEnterView;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class ekc extends AnimatorListenerAdapter {
+public final class ekc extends rhc {
+    public ysb call;
+    public ArrayList<upb> participants;
+    public int version;
 
-    /* renamed from: a */
-    public final /* synthetic */ g92 f15739a;
-
-    /* renamed from: b */
-    public final /* synthetic */ xz6 f15740b;
-
-    /* renamed from: c */
-    public final /* synthetic */ fkc f15741c;
-
-    public ekc(fkc fkcVar, g92 g92Var, xz6 xz6Var) {
-        this.f15741c = fkcVar;
-        this.f15739a = g92Var;
-        this.f15740b = xz6Var;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateGroupCallParticipants";
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        this.f15739a.setEnterTransitionInProgress(false);
-        xz6 xz6Var = this.f15740b;
-        ArrayList arrayList = xz6Var.f85476a;
-        fkc fkcVar = this.f15741c;
-        arrayList.remove(fkcVar);
-        xz6Var.m31212a();
-        xz6Var.f85478c.invalidate();
-        ChatActivityEnterView.RecordCircle recordCircle = fkcVar.f18985g;
-        if (recordCircle != null) {
-            recordCircle.f51357O = false;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.call = ysb.m33214a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.participants = Vector.deserialize(inputSerializedData, new n3c((byte) 13), z);
+        this.version = inputSerializedData.readInt32(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-219423922);
+        this.call.serializeToStream(outputSerializedData);
+        Vector.serialize(outputSerializedData, this.participants);
+        outputSerializedData.writeInt32(this.version);
     }
 }

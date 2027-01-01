@@ -1,40 +1,25 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.graphics.Canvas;
+import android.graphics.Color;
+import android.widget.FrameLayout;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: oe */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class C1127oe implements InterfaceC1423pd {
+public final class C1127oe extends FrameLayout {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f48714a;
+    public int f50666a;
 
     /* renamed from: b */
-    public final /* synthetic */ v8c f48715b;
+    public float f50667b;
 
-    /* renamed from: c */
-    public final /* synthetic */ boolean[] f48716c;
-
-    public /* synthetic */ C1127oe(byte b, v8c v8cVar, boolean[] zArr) {
-        this.f48714a = b;
-        this.f48715b = v8cVar;
-        this.f48716c = zArr;
-    }
-
-    @Override // p000.InterfaceC1423pd
-    /* renamed from: p */
-    public final void mo879p(DialogC1536sd dialogC1536sd, int i) {
-        byte b = this.f48714a;
-        boolean[] zArr = this.f48716c;
-        v8c v8cVar = this.f48715b;
-        switch (b) {
-            case 0:
-                v8cVar.mo82a(Boolean.valueOf(zArr[0]));
-                break;
-            default:
-                v8cVar.mo82a(Boolean.TRUE);
-                zArr[0] = true;
-                dialogC1536sd.dismiss();
-                break;
+    @Override // android.view.ViewGroup, android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        if (this.f50667b > 0.0f && Color.alpha(this.f50666a) > 0) {
+            canvas.drawColor(w7e.m30884q1(this.f50667b, this.f50666a));
         }
+        super.dispatchDraw(canvas);
     }
 }

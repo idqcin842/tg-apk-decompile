@@ -1,21 +1,21 @@
 .class public final synthetic Leq0;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Landroid/content/DialogInterface$OnCancelListener;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:I
+.field public final synthetic b:Lpq0;
 
-.field public final synthetic c:Ljava/lang/Object;
+.field public final synthetic c:Lorg/telegram/ui/TwoStepVerificationActivity;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;IB)V
+.method public synthetic constructor <init>(Lpq0;Lorg/telegram/ui/TwoStepVerificationActivity;B)V
     .locals 0
 
     .line 1
@@ -23,11 +23,11 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Leq0;->c:Ljava/lang/Object;
+    iput-object p1, p0, Leq0;->b:Lpq0;
 
     .line 4
     .line 5
-    iput p2, p0, Leq0;->b:I
+    iput-object p2, p0, Leq0;->c:Lorg/telegram/ui/TwoStepVerificationActivity;
 
     .line 6
     .line 7
@@ -41,291 +41,67 @@
 
 
 # virtual methods
-.method public final onCancel(Landroid/content/DialogInterface;)V
-    .locals 2
+.method public final run()V
+    .locals 3
 
     .line 1
-    iget-byte p1, p0, Leq0;->a:B
+    iget-byte v0, p0, Leq0;->a:B
 
     .line 2
     .line 3
-    const/4 v0, 0x1
+    const/4 v1, 0x0
 
     .line 4
-    iget v1, p0, Leq0;->b:I
+    iget-object v2, p0, Leq0;->c:Lorg/telegram/ui/TwoStepVerificationActivity;
 
     .line 5
     .line 6
-    iget-object p0, p0, Leq0;->c:Ljava/lang/Object;
+    iget-object p0, p0, Leq0;->b:Lpq0;
 
     .line 7
     .line 8
-    packed-switch p1, :pswitch_data_0
+    packed-switch v0, :pswitch_data_0
 
     .line 9
     .line 10
     .line 11
-    check-cast p0, Lfnb;
+    iget-object v0, p0, Lpq0;->e0:Lrb;
 
     .line 12
     .line 13
-    invoke-virtual {p0, v1}, Lfnb;->d0(I)V
+    invoke-virtual {v0, v1}, Ls21;->setLoading(Z)V
 
     .line 14
     .line 15
     .line 16
-    return-void
+    invoke-virtual {p0, v2}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
 
     .line 17
-    :pswitch_0
-    check-cast p0, Lkv9;
-
     .line 18
     .line 19
-    invoke-virtual {p0}, Ldd0;->getConnectionsManager()Lorg/telegram/tgnet/ConnectionsManager;
+    return-void
 
     .line 20
+    :pswitch_0
+    iget-object v0, p0, Lpq0;->l0:Ls21;
+
     .line 21
     .line 22
-    move-result-object p0
+    invoke-virtual {v0, v1}, Ls21;->setLoading(Z)V
 
     .line 23
-    invoke-virtual {p0, v1, v0}, Lorg/telegram/tgnet/ConnectionsManager;->cancelRequest(IZ)V
-
     .line 24
     .line 25
+    invoke-virtual {p0, v2}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
+
     .line 26
-    return-void
-
     .line 27
-    :pswitch_1
-    check-cast p0, Ly86;
-
     .line 28
+    return-void
+
     .line 29
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getConnectionsManager()Lorg/telegram/tgnet/ConnectionsManager;
-
-    .line 30
-    .line 31
-    .line 32
-    move-result-object p0
-
-    .line 33
-    invoke-virtual {p0, v1, v0}, Lorg/telegram/tgnet/ConnectionsManager;->cancelRequest(IZ)V
-
-    .line 34
-    .line 35
-    .line 36
-    return-void
-
-    .line 37
-    :pswitch_2
-    check-cast p0, Lw55;
-
-    .line 38
-    .line 39
-    iget-object p0, p0, Lw55;->j1:Li5;
-
-    .line 40
-    .line 41
-    iget p0, p0, Li5;->a:I
-
-    .line 42
-    .line 43
-    invoke-static {p0}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
-
-    .line 44
-    .line 45
-    .line 46
-    move-result-object p0
-
-    .line 47
-    invoke-virtual {p0, v1, v0}, Lorg/telegram/tgnet/ConnectionsManager;->cancelRequest(IZ)V
-
-    .line 48
-    .line 49
-    .line 50
-    return-void
-
-    .line 51
-    :pswitch_3
-    check-cast p0, Luw3;
-
-    .line 52
-    .line 53
-    iget-object p0, p0, Luw3;->c:Lf6;
-
-    .line 54
-    .line 55
-    iget-object p0, p0, Lf6;->b:Ljava/lang/Object;
-
-    .line 56
-    .line 57
-    check-cast p0, Lxw3;
-
-    .line 58
-    .line 59
-    iget-object p0, p0, Lxw3;->G:Lxx3;
-
-    .line 60
-    .line 61
-    iget p0, p0, Lxx3;->d1:I
-
-    .line 62
-    .line 63
-    invoke-static {p0}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
-
-    .line 64
-    .line 65
-    .line 66
-    move-result-object p0
-
-    .line 67
-    invoke-virtual {p0, v1, v0}, Lorg/telegram/tgnet/ConnectionsManager;->cancelRequest(IZ)V
-
-    .line 68
-    .line 69
-    .line 70
-    return-void
-
-    .line 71
-    :pswitch_4
-    check-cast p0, Lp62;
-
-    .line 72
-    .line 73
-    const/4 p1, 0x0
-
-    .line 74
-    iput-boolean p1, p0, Lp62;->O0:Z
-
-    .line 75
-    .line 76
-    const/4 p1, 0x0
-
-    .line 77
-    iput-object p1, p0, Lp62;->b:Lsd;
-
-    .line 78
-    .line 79
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getConnectionsManager()Lorg/telegram/tgnet/ConnectionsManager;
-
-    .line 80
-    .line 81
-    .line 82
-    move-result-object p0
-
-    .line 83
-    invoke-virtual {p0, v1, v0}, Lorg/telegram/tgnet/ConnectionsManager;->cancelRequest(IZ)V
-
-    .line 84
-    .line 85
-    .line 86
-    return-void
-
-    .line 87
-    :pswitch_5
-    check-cast p0, Lorg/telegram/ui/Components/ChatActivityEnterView;
-
-    .line 88
-    .line 89
-    sget p1, Lorg/telegram/ui/Components/ChatActivityEnterView;->W7:I
-
-    .line 90
-    .line 91
-    iget-object p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->E3:Lvr1;
-
-    .line 92
-    .line 93
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getConnectionsManager()Lorg/telegram/tgnet/ConnectionsManager;
-
-    .line 94
-    .line 95
-    .line 96
-    move-result-object p0
-
-    .line 97
-    invoke-virtual {p0, v1, v0}, Lorg/telegram/tgnet/ConnectionsManager;->cancelRequest(IZ)V
-
-    .line 98
-    .line 99
-    .line 100
-    return-void
-
-    .line 101
-    :pswitch_6
-    check-cast p0, Lfr1;
-
-    .line 102
-    .line 103
-    iget-object p0, p0, Lfr1;->a:Lvr1;
-
-    .line 104
-    .line 105
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getConnectionsManager()Lorg/telegram/tgnet/ConnectionsManager;
-
-    .line 106
-    .line 107
-    .line 108
-    move-result-object p0
-
-    .line 109
-    invoke-virtual {p0, v1, v0}, Lorg/telegram/tgnet/ConnectionsManager;->cancelRequest(IZ)V
-
-    .line 110
-    .line 111
-    .line 112
-    return-void
-
-    .line 113
-    :pswitch_7
-    check-cast p0, Lvb1;
-
-    .line 114
-    .line 115
-    invoke-virtual {p0, v1}, Lvb1;->h0(I)V
-
-    .line 116
-    .line 117
-    .line 118
-    return-void
-
-    .line 119
-    :pswitch_8
-    check-cast p0, Liq0;
-
-    .line 120
-    .line 121
-    iget p0, p0, Liq0;->a:I
-
-    .line 122
-    .line 123
-    invoke-static {p0}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
-
-    .line 124
-    .line 125
-    .line 126
-    move-result-object p0
-
-    .line 127
-    invoke-virtual {p0, v1, v0}, Lorg/telegram/tgnet/ConnectionsManager;->cancelRequest(IZ)V
-
-    .line 128
-    .line 129
-    .line 130
-    return-void
-
-    .line 131
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_8
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

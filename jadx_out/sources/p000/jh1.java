@@ -1,27 +1,11 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class jh1 {
-
-    /* renamed from: a */
-    public final int f34167a;
-
-    /* renamed from: b */
-    public final int f34168b;
-
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public abstract class jh1 extends nh1 {
+    @Override // p000.nh1
     /* renamed from: c */
-    public final int f34169c;
-
-    /* renamed from: d */
-    public int f34170d;
-
-    /* renamed from: e */
-    public int f34171e = zk7.f90703d4;
-
-    public jh1(int i, int i2, int i3) {
-        this.f34167a = i;
-        this.f34168b = i2;
-        this.f34169c = i3;
+    public nh1 mo10649c() {
+        return new mh1(this);
     }
 }

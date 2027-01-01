@@ -1,55 +1,49 @@
 package p000;
 
-import org.telegram.messenger.voip.OpusDred;
 import org.telegram.tgnet.ConnectionsManager;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final /* synthetic */ class oq2 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f49705a;
+    public final /* synthetic */ byte f51529a;
 
     /* renamed from: b */
-    public final /* synthetic */ Runnable f49706b;
+    public final /* synthetic */ int f51530b;
 
-    public /* synthetic */ oq2(Runnable runnable, byte b) {
-        this.f49705a = b;
-        this.f49706b = runnable;
+    /* renamed from: c */
+    public final /* synthetic */ boolean f51531c;
+
+    /* renamed from: d */
+    public final /* synthetic */ int f51532d;
+
+    public /* synthetic */ oq2(boolean z, int i, int i2) {
+        this.f51529a = (byte) 2;
+        this.f51531c = z;
+        this.f51530b = i;
+        this.f51532d = i2;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        byte b = this.f49705a;
-        Runnable runnable = this.f49706b;
-        switch (b) {
+        switch (this.f51529a) {
             case 0:
-                ConnectionsManager.lambda$cancelRequest$9(runnable);
+                ConnectionsManager.lambda$onPremiumFloodWait$21(this.f51530b, this.f51531c, this.f51532d);
                 break;
             case 1:
-                runnable.run();
-                break;
-            case 2:
-                if (runnable != null) {
-                    runnable.run();
-                    break;
-                }
-                break;
-            case 3:
-                OpusDred.lambda$whenReadyForGroupCall$2(runnable);
-                break;
-            case 4:
-                AbstractC1097nl.m16800r(runnable);
-                AbstractC1097nl.m16739e3(runnable);
-                break;
-            case 5:
-                AbstractC1097nl.m16800r(runnable);
-                AbstractC1097nl.m16739e3(runnable);
+                ConnectionsManager.lambda$onRequestNewServerIpAndPort$16(this.f51530b, this.f51531c, this.f51532d);
                 break;
             default:
-                AbstractC1097nl.m16800r(runnable);
-                AbstractC1097nl.m16739e3(runnable);
+                ConnectionsManager.lambda$onPremiumFloodWait$20(this.f51531c, this.f51530b, this.f51532d);
                 break;
         }
+    }
+
+    public /* synthetic */ oq2(int i, boolean z, int i2, byte b) {
+        this.f51529a = b;
+        this.f51530b = i;
+        this.f51531c = z;
+        this.f51532d = i2;
     }
 }

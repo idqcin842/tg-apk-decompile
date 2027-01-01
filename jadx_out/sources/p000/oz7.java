@@ -1,56 +1,76 @@
 package p000;
 
-import org.telegram.p006ui.C1299p;
+import android.view.MotionEvent;
+import android.view.View;
+import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class oz7 implements Runnable {
+public final /* synthetic */ class oz7 implements View.OnTouchListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f55808a;
+    public final /* synthetic */ byte f57585a;
 
     /* renamed from: b */
-    public final /* synthetic */ C1299p f55809b;
+    public final /* synthetic */ v08 f57586b;
 
-    public /* synthetic */ oz7(C1299p c1299p, byte b) {
-        this.f55808a = b;
-        this.f55809b = c1299p;
+    public /* synthetic */ oz7(v08 v08Var, byte b) {
+        this.f57585a = b;
+        this.f57586b = v08Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f55808a;
-        C1299p c1299p = this.f55809b;
+    @Override // android.view.View.OnTouchListener
+    public final boolean onTouch(View view, MotionEvent motionEvent) {
+        byte b = this.f57585a;
+        byte b2 = 2;
+        byte b3 = 3;
+        v08 v08Var = this.f57586b;
         switch (b) {
             case 0:
-                c1299p.f54752f[0].requestFocus();
-                AbstractC1097nl.m16619G3(c1299p.f54752f[0]);
+                if (v08Var.getParentActivity() != null) {
+                    if (motionEvent.getAction() == 1) {
+                        uv2 uv2Var = new uv2(null, false);
+                        uv2Var.f76622r = new tf6(v08Var, view, (byte) 17);
+                        v08Var.presentFragment(uv2Var);
+                    }
+                    break;
+                }
                 break;
             case 1:
-                if (c1299p.f54750e0 != null) {
-                    c1299p.m20618A0();
-                    c1299p.f54750e0 = null;
+                if (v08Var.getParentActivity() != null) {
+                    if (motionEvent.getAction() == 1) {
+                        AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(v08Var.getParentActivity());
+                        String m31732M0 = x96.m31732M0(2131747031, null);
+                        DialogC1643ve dialogC1643ve = alertDialog$Builder.f52302a;
+                        dialogC1643ve.f78612V = m31732M0;
+                        alertDialog$Builder.m19723e(new CharSequence[]{x96.m31732M0(2131747073, null), x96.m31732M0(2131747134, null)}, new p40(v08Var, b3));
+                        alertDialog$Builder.m19728j(x96.m31732M0(2131752532, null), null);
+                        v08Var.showDialog(dialogC1643ve);
+                    }
                     break;
                 }
                 break;
             case 2:
-                c1299p.m20643i0();
+                if (v08Var.getParentActivity() != null) {
+                    if (motionEvent.getAction() == 1) {
+                        uv2 uv2Var2 = new uv2(null, false);
+                        uv2Var2.f76622r = new qz7(v08Var, b2);
+                        v08Var.presentFragment(uv2Var2);
+                    }
+                    break;
+                }
                 break;
             default:
-                c1299p.getMessagesController().f11922e4 = null;
-                if (c1299p.f54756g1 == 3 && !c1299p.isFinishing()) {
-                    c1299p.f54756g1 = 4;
-                    r08 r08Var = c1299p.f54739a1;
-                    if (r08Var != null) {
-                        r08Var.mo1168c(4);
+                if (v08Var.getParentActivity() != null) {
+                    if (motionEvent.getAction() == 1) {
+                        uv2 uv2Var3 = new uv2(null, false);
+                        uv2Var3.f76622r = new qz7(v08Var, b3);
+                        v08Var.presentFragment(uv2Var3);
                     }
-                    c1299p.finishFragment();
-                    break;
-                } else if (c1299p.f54756g1 == 1 && !c1299p.isFinishing()) {
-                    c1299p.finishFragment();
                     break;
                 }
                 break;
         }
+        return true;
     }
 }

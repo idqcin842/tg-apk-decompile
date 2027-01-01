@@ -1,17 +1,28 @@
 package p000;
 
-import java.util.concurrent.Callable;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class pcd implements Callable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class pcd extends TLMethod {
+    public String provider;
 
-    /* renamed from: a */
-    public static final /* synthetic */ pcd f56825a = new pcd();
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return xtc.m32330a(inputSerializedData, i, z);
+    }
 
-    @Override // java.util.concurrent.Callable
-    public final Object call() {
-        sw2 sw2Var = uc7.f72715e;
-        return null;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "agent.disconnect";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1698892007);
+        outputSerializedData.writeString(this.provider);
     }
 }

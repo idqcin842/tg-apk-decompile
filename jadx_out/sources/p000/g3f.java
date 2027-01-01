@@ -1,49 +1,44 @@
 package p000;
 
-import java.util.Arrays;
+import android.view.View;
+import java.util.ArrayList;
+import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class g3f {
-
-    /* renamed from: a */
-    public final String f20390a;
-
-    /* renamed from: b */
-    public final String f20391b;
-
-    /* renamed from: c */
-    public final boolean f20392c;
-
-    public g3f(String str, String str2, boolean z) {
-        vqe.m27772f(str);
-        this.f20390a = str;
-        vqe.m27772f(str2);
-        this.f20391b = str2;
-        this.f20392c = z;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class g3f implements View.OnAttachStateChangeListener {
+    @Override // android.view.View.OnAttachStateChangeListener
+    public final void onViewAttachedToWindow(View view) {
+        f3f m33125a;
+        h3f h3fVar = (h3f) view.getTag(R.id.tag_view_on_post_draw_state);
+        if (h3fVar == null || (m33125a = ynh.m33125a(view, h3fVar)) == null) {
+            return;
+        }
+        ArrayList arrayList = h3fVar.f25586a;
+        int size = arrayList.size();
+        int i = 0;
+        while (i < size) {
+            Object obj = arrayList.get(i);
+            i++;
+            ((a79) m33125a.f17153a.f78441c).add((cy4) obj);
+        }
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // android.view.View.OnAttachStateChangeListener
+    public final void onViewDetachedFromWindow(View view) {
+        f3f f3fVar;
+        h3f h3fVar = (h3f) view.getTag(R.id.tag_view_on_post_draw_state);
+        if (h3fVar == null || (f3fVar = h3fVar.f25587b) == null) {
+            return;
         }
-        if (!(obj instanceof g3f)) {
-            return false;
+        ArrayList arrayList = h3fVar.f25586a;
+        int size = arrayList.size();
+        int i = 0;
+        while (i < size) {
+            Object obj = arrayList.get(i);
+            i++;
+            ((a79) f3fVar.f17153a.f78441c).remove((cy4) obj);
         }
-        g3f g3fVar = (g3f) obj;
-        return aqe.m1694a(this.f20390a, g3fVar.f20390a) && aqe.m1694a(this.f20391b, g3fVar.f20391b) && aqe.m1694a(null, null) && this.f20392c == g3fVar.f20392c;
-    }
-
-    public final int hashCode() {
-        return Arrays.hashCode(new Object[]{this.f20390a, this.f20391b, null, 4225, Boolean.valueOf(this.f20392c)});
-    }
-
-    public final String toString() {
-        String str = this.f20390a;
-        if (str != null) {
-            return str;
-        }
-        vqe.m27774h(null);
-        throw null;
+        h3fVar.f25587b = null;
     }
 }

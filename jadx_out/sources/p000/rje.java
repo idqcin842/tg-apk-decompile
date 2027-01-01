@@ -1,22 +1,32 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class rje implements lo7 {
+import org.telegram.tgnet.TLRPC;
 
-    /* renamed from: a */
-    public static final rje f63655a = new rje();
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class rje extends AbstractC0386ha {
 
-    static {
-        eqb.m6874x(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, new yjd(1)), 2)));
+    /* renamed from: c */
+    public final TLRPC.TL_forumTopic f66605c;
+
+    public rje(int i, TLRPC.TL_forumTopic tL_forumTopic) {
+        super(i, false);
+        this.f66605c = tL_forumTopic;
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    public final boolean equals(Object obj) {
+        TLRPC.TL_forumTopic tL_forumTopic;
+        if (this == obj) {
+            return true;
         }
-        throw null;
+        if (obj == null || rje.class != obj.getClass()) {
+            return false;
+        }
+        rje rjeVar = (rje) obj;
+        if (this.f26322a != rjeVar.f26322a) {
+            return false;
+        }
+        TLRPC.TL_forumTopic tL_forumTopic2 = this.f66605c;
+        return tL_forumTopic2 == null || (tL_forumTopic = rjeVar.f66605c) == null || tL_forumTopic2.f52129id == tL_forumTopic.f52129id;
     }
 }

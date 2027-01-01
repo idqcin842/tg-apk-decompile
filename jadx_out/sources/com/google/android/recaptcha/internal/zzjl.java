@@ -1,12 +1,12 @@
 package com.google.android.recaptcha.internal;
 
 import java.util.Collection;
-import p000.AbstractC0331ft;
-import p000.cj2;
-import p000.hh1;
-import p000.p0d;
+import p000.AbstractC1807zt;
+import p000.ej2;
+import p000.omf;
+import p000.sh1;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class zzjl implements zzjt {
     public static final zzjl zza = new zzjl();
@@ -16,10 +16,10 @@ public final class zzjl implements zzjt {
 
     @Override // com.google.android.recaptcha.internal.zzjt
     public final void zza(int i, zziz zzizVar, zzzt... zzztVarArr) {
-        String m4168f;
+        String m6060f;
         String str;
         if (zzztVarArr.length != 1) {
-            p0d.m21366d(4, 3, null);
+            omf.m18722e(4, 3, null);
             return;
         }
         int i2 = 0;
@@ -28,7 +28,7 @@ public final class zzjl implements zzjt {
             zza2 = null;
         }
         if (zza2 == null) {
-            p0d.m21366d(4, 5, null);
+            omf.m18722e(4, 5, null);
             return;
         }
         if (zza2 instanceof int[]) {
@@ -47,10 +47,10 @@ public final class zzjl implements zzjt {
                 i2++;
             }
             sb.append((CharSequence) "]");
-            m4168f = sb.toString();
+            m6060f = sb.toString();
         } else {
             if (zza2 instanceof byte[]) {
-                str = new String((byte[]) zza2, hh1.f27028a);
+                str = new String((byte[]) zza2, sh1.f69418a);
             } else if (zza2 instanceof long[]) {
                 long[] jArr = (long[]) zza2;
                 StringBuilder sb2 = new StringBuilder();
@@ -67,7 +67,7 @@ public final class zzjl implements zzjt {
                     i2++;
                 }
                 sb2.append((CharSequence) "]");
-                m4168f = sb2.toString();
+                m6060f = sb2.toString();
             } else if (zza2 instanceof short[]) {
                 short[] sArr = (short[]) zza2;
                 StringBuilder sb3 = new StringBuilder();
@@ -84,7 +84,7 @@ public final class zzjl implements zzjt {
                     i2++;
                 }
                 sb3.append((CharSequence) "]");
-                m4168f = sb3.toString();
+                m6060f = sb3.toString();
             } else if (zza2 instanceof float[]) {
                 float[] fArr = (float[]) zza2;
                 StringBuilder sb4 = new StringBuilder();
@@ -101,7 +101,7 @@ public final class zzjl implements zzjt {
                     i2++;
                 }
                 sb4.append((CharSequence) "]");
-                m4168f = sb4.toString();
+                m6060f = sb4.toString();
             } else if (zza2 instanceof double[]) {
                 double[] dArr = (double[]) zza2;
                 StringBuilder sb5 = new StringBuilder();
@@ -118,20 +118,20 @@ public final class zzjl implements zzjt {
                     i2++;
                 }
                 sb5.append((CharSequence) "]");
-                m4168f = sb5.toString();
+                m6060f = sb5.toString();
             } else if (zza2 instanceof char[]) {
                 str = new String((char[]) zza2);
             } else if (zza2 instanceof Object[]) {
-                m4168f = AbstractC0331ft.m7963f((Object[]) zza2);
+                m6060f = AbstractC1807zt.m34307f((Object[]) zza2);
             } else {
                 if (!(zza2 instanceof Collection)) {
-                    p0d.m21366d(4, 5, null);
+                    omf.m18722e(4, 5, null);
                     return;
                 }
-                m4168f = cj2.m4168f((Iterable) zza2, ",", "[", "]", null, 56);
+                m6060f = ej2.m6060f((Iterable) zza2, ",", "[", "]", null, 56);
             }
-            m4168f = str;
+            m6060f = str;
         }
-        zzizVar.zzc().zze(i, m4168f);
+        zzizVar.zzc().zze(i, m6060f);
     }
 }

@@ -1,491 +1,183 @@
-.class public abstract Lny8;
+.class public final synthetic Lny8;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
-# static fields
-.field public static final a:Landroid/view/animation/DecelerateInterpolator;
+# instance fields
+.field public final synthetic a:B
 
-.field public static final b:Landroid/view/animation/LinearInterpolator;
-
-.field public static final c:Lmy8;
-
-.field public static final d:Lmy8;
-
-.field public static final e:Lmy8;
-
-.field public static final f:Lmy8;
-
-.field public static final g:Lmy8;
-
-.field public static final h:Lmy8;
-
-.field public static final i:Lmy8;
-
-.field public static final j:Lmy8;
-
-.field public static final k:Lmy8;
-
-.field public static final l:Lmy8;
-
-.field public static final m:Lmy8;
-
-.field public static final n:Lmy8;
-
-.field public static final o:Lmy8;
-
-.field public static final p:Lmy8;
-
-.field public static final q:Lmy8;
-
-.field public static final r:Lmy8;
-
-.field public static final s:Lmy8;
-
-.field public static final t:Lmy8;
+.field public final synthetic b:Lry8;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 9
+.method public synthetic constructor <init>(Lry8;B)V
+    .locals 0
 
     .line 1
-    new-instance v0, Landroid/view/animation/DecelerateInterpolator;
+    iput-byte p2, p0, Lny8;->a:B
 
     .line 2
     .line 3
-    invoke-direct {v0}, Landroid/view/animation/DecelerateInterpolator;-><init>()V
+    iput-object p1, p0, Lny8;->b:Lry8;
 
     .line 4
     .line 5
-    .line 6
-    sput-object v0, Lny8;->a:Landroid/view/animation/DecelerateInterpolator;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    new-instance v0, Landroid/view/animation/LinearInterpolator;
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 3
+
+    .line 1
+    iget-byte v0, p0, Lny8;->a:B
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lny8;->b:Lry8;
+
+    .line 4
+    .line 5
+    packed-switch v0, :pswitch_data_0
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-virtual {p0}, Lry8;->t0()V
 
     .line 9
     .line 10
-    invoke-direct {v0}, Landroid/view/animation/LinearInterpolator;-><init>()V
-
     .line 11
+    return-void
+
     .line 12
+    :pswitch_0
+    iget-object v0, p0, Lry8;->y:Lnv3;
+
     .line 13
-    sput-object v0, Lny8;->b:Landroid/view/animation/LinearInterpolator;
-
     .line 14
+    if-eqz v0, :cond_0
+
     .line 15
-    new-instance v1, Landroid/view/animation/DecelerateInterpolator;
-
     .line 16
-    .line 17
-    invoke-direct {v1}, Landroid/view/animation/DecelerateInterpolator;-><init>()V
+    invoke-virtual {v0}, Landroid/view/View;->invalidate()V
 
+    .line 17
     .line 18
     .line 19
+    :cond_0
+    invoke-virtual {p0}, Lry8;->v0()V
+
     .line 20
-    const/4 v2, 0x0
-
     .line 21
-    const/16 v3, 0xf0
-
     .line 22
+    return-void
+
     .line 23
-    invoke-static {v1, v2, v3, v3, v2}, Loy8;->j(Landroid/view/animation/Interpolator;IIIZ)Lmy8;
+    :pswitch_1
+    iget-object v0, p0, Lry8;->h:Lpy8;
 
     .line 24
     .line 25
-    .line 26
-    move-result-object v1
+    if-nez v0, :cond_1
 
+    .line 26
     .line 27
-    sput-object v1, Lny8;->c:Lmy8;
+    iget-object v0, p0, Lry8;->d:Lgz8;
 
     .line 28
     .line 29
-    invoke-static {v0, v2, v3, v3, v2}, Loy8;->j(Landroid/view/animation/Interpolator;IIIZ)Lmy8;
+    if-eqz v0, :cond_1
 
     .line 30
     .line 31
-    .line 32
-    move-result-object v0
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/e;->isFinished:Z
 
+    .line 32
     .line 33
-    sput-object v0, Lny8;->d:Lmy8;
+    if-nez v0, :cond_1
 
     .line 34
     .line 35
-    new-instance v0, Landroid/view/animation/DecelerateInterpolator;
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getParentActivity()Landroid/app/Activity;
 
     .line 36
     .line 37
-    invoke-direct {v0}, Landroid/view/animation/DecelerateInterpolator;-><init>()V
-
     .line 38
+    move-result-object v0
+
     .line 39
+    if-eqz v0, :cond_1
+
     .line 40
-    const/16 v1, 0xdc
-
     .line 41
-    .line 42
-    invoke-static {v0, v1, v3, v3, v2}, Loy8;->j(Landroid/view/animation/Interpolator;IIIZ)Lmy8;
+    iget-object v0, p0, Lry8;->d:Lgz8;
 
+    .line 42
     .line 43
+    invoke-virtual {v0}, Lgz8;->H0()F
+
     .line 44
     .line 45
-    move-result-object v0
-
     .line 46
-    sput-object v0, Lny8;->e:Lmy8;
+    move-result v0
 
     .line 47
+    const/4 v1, 0x0
+
     .line 48
-    new-instance v0, Ld03;
+    const/4 v2, 0x1
 
     .line 49
-    .line 50
-    const v1, 0x3f333333    # 0.7f
+    invoke-virtual {p0, v0, v1, v2}, Lry8;->o0(FFZ)V
 
+    .line 50
     .line 51
     .line 52
+    iget-object v0, p0, Lry8;->h:Lpy8;
+
     .line 53
-    const v3, -0x40e66666    # -0.6f
-
     .line 54
-    .line 55
-    .line 56
-    const v4, 0x3ecccccd    # 0.4f
+    const/4 v1, 0x4
 
+    .line 55
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    .line 56
     .line 57
     .line 58
+    iget-object p0, p0, Lry8;->y:Lnv3;
+
     .line 59
-    const/high16 v5, 0x3f800000    # 1.0f
-
     .line 60
-    .line 61
-    invoke-direct {v0, v1, v3, v4, v5}, Ld03;-><init>(FFFF)V
+    if-eqz p0, :cond_1
 
+    .line 61
     .line 62
+    invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
+
     .line 63
     .line 64
-    const/16 v6, 0xc8
-
     .line 65
+    :cond_1
+    return-void
+
     .line 66
-    const/16 v7, 0x230
+    nop
 
     .line 67
-    .line 68
-    invoke-static {v0, v2, v6, v7, v2}, Loy8;->j(Landroid/view/animation/Interpolator;IIIZ)Lmy8;
-
-    .line 69
-    .line 70
-    .line 71
-    move-result-object v0
-
-    .line 72
-    sput-object v0, Lny8;->f:Lmy8;
-
-    .line 73
-    .line 74
-    new-instance v0, Ld03;
-
-    .line 75
-    .line 76
-    invoke-direct {v0, v1, v3, v4, v5}, Ld03;-><init>(FFFF)V
-
-    .line 77
-    .line 78
-    .line 79
-    const/16 v1, 0x190
-
-    .line 80
-    .line 81
-    const/4 v3, 0x1
-
-    .line 82
-    invoke-static {v0, v6, v1, v7, v3}, Loy8;->j(Landroid/view/animation/Interpolator;IIIZ)Lmy8;
-
-    .line 83
-    .line 84
-    .line 85
-    move-result-object v0
-
-    .line 86
-    sput-object v0, Lny8;->g:Lmy8;
-
-    .line 87
-    .line 88
-    new-instance v0, Landroid/view/animation/DecelerateInterpolator;
-
-    .line 89
-    .line 90
-    invoke-direct {v0}, Landroid/view/animation/DecelerateInterpolator;-><init>()V
-
-    .line 91
-    .line 92
-    .line 93
-    const/16 v1, 0x96
-
-    .line 94
-    .line 95
-    invoke-static {v0, v2, v1, v7, v2}, Loy8;->j(Landroid/view/animation/Interpolator;IIIZ)Lmy8;
-
-    .line 96
-    .line 97
-    .line 98
-    move-result-object v0
-
-    .line 99
-    sput-object v0, Lny8;->h:Lmy8;
-
-    .line 100
-    .line 101
-    new-instance v0, Landroid/view/animation/DecelerateInterpolator;
-
-    .line 102
-    .line 103
-    invoke-direct {v0}, Landroid/view/animation/DecelerateInterpolator;-><init>()V
-
-    .line 104
-    .line 105
-    .line 106
-    const/16 v3, 0xd2
-
-    .line 107
-    .line 108
-    const/16 v4, 0x1a9
-
-    .line 109
-    .line 110
-    invoke-static {v0, v3, v4, v7, v2}, Loy8;->j(Landroid/view/animation/Interpolator;IIIZ)Lmy8;
-
-    .line 111
-    .line 112
-    .line 113
-    move-result-object v0
-
-    .line 114
-    sput-object v0, Lny8;->i:Lmy8;
-
-    .line 115
-    .line 116
-    sget-object v0, Ld03;->h:Ld03;
-
-    .line 117
-    .line 118
-    const/16 v3, 0x140
-
-    .line 119
-    .line 120
-    invoke-static {v0, v2, v3, v7, v2}, Loy8;->j(Landroid/view/animation/Interpolator;IIIZ)Lmy8;
-
-    .line 121
-    .line 122
-    .line 123
-    move-result-object v4
-
-    .line 124
-    sput-object v4, Lny8;->j:Lmy8;
-
-    .line 125
-    .line 126
-    const/16 v4, 0x28
-
-    .line 127
-    .line 128
-    invoke-static {v0, v4, v3, v7, v2}, Loy8;->j(Landroid/view/animation/Interpolator;IIIZ)Lmy8;
-
-    .line 129
-    .line 130
-    .line 131
-    move-result-object v4
-
-    .line 132
-    sput-object v4, Lny8;->k:Lmy8;
-
-    .line 133
-    .line 134
-    new-instance v4, Landroid/view/animation/DecelerateInterpolator;
-
-    .line 135
-    .line 136
-    invoke-direct {v4}, Landroid/view/animation/DecelerateInterpolator;-><init>()V
-
-    .line 137
-    .line 138
-    .line 139
-    const/16 v5, 0xfa
-
-    .line 140
-    .line 141
-    invoke-static {v4, v2, v5, v7, v2}, Loy8;->j(Landroid/view/animation/Interpolator;IIIZ)Lmy8;
-
-    .line 142
-    .line 143
-    .line 144
-    move-result-object v4
-
-    .line 145
-    sput-object v4, Lny8;->l:Lmy8;
-
-    .line 146
-    .line 147
-    const/16 v4, 0x1cc
-
-    .line 148
-    .line 149
-    invoke-static {v0, v2, v4, v7, v2}, Loy8;->j(Landroid/view/animation/Interpolator;IIIZ)Lmy8;
-
-    .line 150
-    .line 151
-    .line 152
-    move-result-object v8
-
-    .line 153
-    sput-object v8, Lny8;->m:Lmy8;
-
-    .line 154
-    .line 155
-    const/16 v8, 0x145
-
-    .line 156
-    .line 157
-    invoke-static {v0, v2, v8, v7, v2}, Loy8;->j(Landroid/view/animation/Interpolator;IIIZ)Lmy8;
-
-    .line 158
-    .line 159
-    .line 160
-    move-result-object v8
-
-    .line 161
-    sput-object v8, Lny8;->n:Lmy8;
-
-    .line 162
-    .line 163
-    new-instance v8, Landroid/view/animation/DecelerateInterpolator;
-
-    .line 164
-    .line 165
-    invoke-direct {v8}, Landroid/view/animation/DecelerateInterpolator;-><init>()V
-
-    .line 166
-    .line 167
-    .line 168
-    invoke-static {v8, v1, v5, v7, v2}, Loy8;->j(Landroid/view/animation/Interpolator;IIIZ)Lmy8;
-
-    .line 169
-    .line 170
-    .line 171
-    move-result-object v1
-
-    .line 172
-    sput-object v1, Lny8;->o:Lmy8;
-
-    .line 173
-    .line 174
-    new-instance v1, Landroid/view/animation/DecelerateInterpolator;
-
-    .line 175
-    .line 176
-    invoke-direct {v1}, Landroid/view/animation/DecelerateInterpolator;-><init>()V
-
-    .line 177
-    .line 178
-    .line 179
-    const/16 v5, 0x1e0
-
-    .line 180
-    .line 181
-    invoke-static {v1, v6, v5, v7, v2}, Loy8;->j(Landroid/view/animation/Interpolator;IIIZ)Lmy8;
-
-    .line 182
-    .line 183
-    .line 184
-    move-result-object v1
-
-    .line 185
-    sput-object v1, Lny8;->p:Lmy8;
-
-    .line 186
-    .line 187
-    const/16 v1, 0x3c
-
-    .line 188
-    .line 189
-    invoke-static {v0, v1, v3, v7, v2}, Loy8;->j(Landroid/view/animation/Interpolator;IIIZ)Lmy8;
-
-    .line 190
-    .line 191
-    .line 192
-    move-result-object v1
-
-    .line 193
-    sput-object v1, Lny8;->q:Lmy8;
-
-    .line 194
-    .line 195
-    const/16 v1, 0x5a
-
-    .line 196
-    .line 197
-    const/16 v3, 0x17c
-
-    .line 198
-    .line 199
-    invoke-static {v0, v1, v3, v7, v2}, Loy8;->j(Landroid/view/animation/Interpolator;IIIZ)Lmy8;
-
-    .line 200
-    .line 201
-    .line 202
-    move-result-object v1
-
-    .line 203
-    sput-object v1, Lny8;->r:Lmy8;
-
-    .line 204
-    .line 205
-    const/16 v1, 0x6e
-
-    .line 206
-    .line 207
-    const/16 v3, 0x1b8
-
-    .line 208
-    .line 209
-    invoke-static {v0, v1, v3, v7, v2}, Loy8;->j(Landroid/view/animation/Interpolator;IIIZ)Lmy8;
-
-    .line 210
-    .line 211
-    .line 212
-    move-result-object v0
-
-    .line 213
-    sput-object v0, Lny8;->s:Lmy8;
-
-    .line 214
-    .line 215
-    new-instance v0, Landroid/view/animation/DecelerateInterpolator;
-
-    .line 216
-    .line 217
-    invoke-direct {v0}, Landroid/view/animation/DecelerateInterpolator;-><init>()V
-
-    .line 218
-    .line 219
-    .line 220
-    invoke-static {v0, v6, v4, v7, v2}, Loy8;->j(Landroid/view/animation/Interpolator;IIIZ)Lmy8;
-
-    .line 221
-    .line 222
-    .line 223
-    move-result-object v0
-
-    .line 224
-    sput-object v0, Lny8;->t:Lmy8;
-
-    .line 225
-    .line 226
-    return-void
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -1,27 +1,16 @@
-.class public final synthetic Lnt7;
+.class public final Lnt7;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lao3;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Lqu7;
+.field public a:I
 
-.field public final synthetic b:Landroid/view/ViewGroup;
-
-.field public final synthetic c:Z
-
-.field public final synthetic d:[Z
-
-.field public final synthetic e:F
-
-.field public final synthetic f:F
+.field public b:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lqu7;Landroid/view/ViewGroup;Z[ZFF)V
+.method public constructor <init>(II)V
     .locals 0
 
     .line 1
@@ -30,414 +19,390 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lnt7;->a:Lqu7;
+    iput p1, p0, Lnt7;->a:I
 
     .line 5
     .line 6
-    iput-object p2, p0, Lnt7;->b:Landroid/view/ViewGroup;
+    iput p2, p0, Lnt7;->b:I
 
     .line 7
     .line 8
-    iput-boolean p3, p0, Lnt7;->c:Z
-
-    .line 9
-    .line 10
-    iput-object p4, p0, Lnt7;->d:[Z
-
-    .line 11
-    .line 12
-    iput p5, p0, Lnt7;->e:F
-
-    .line 13
-    .line 14
-    iput p6, p0, Lnt7;->f:F
-
-    .line 15
-    .line 16
     return-void
 .end method
 
-
-# virtual methods
-.method public final a(Ldma;FF)V
-    .locals 8
+.method public static a(I)Ljava/lang/String;
+    .locals 6
 
     .line 1
-    iget-object p1, p0, Lnt7;->a:Lqu7;
+    rem-int/lit8 v5, p0, 0x3c
 
     .line 2
     .line 3
-    iget-object p3, p1, Lqu7;->t0:Lmu7;
+    sub-int v0, p0, v5
 
     .line 4
     .line 5
-    const/high16 v0, 0x447a0000    # 1000.0f
+    div-int/lit8 v0, v0, 0x3c
 
     .line 6
     .line 7
-    div-float/2addr p2, v0
+    rem-int/lit8 v4, v0, 0x18
 
     .line 8
-    iput p2, p1, Lqu7;->d1:F
-
     .line 9
-    .line 10
-    const/high16 v0, 0x3f800000    # 1.0f
+    invoke-static {}, Ljava/util/Calendar;->getInstance()Ljava/util/Calendar;
 
+    .line 10
     .line 11
     .line 12
-    sub-float p2, v0, p2
+    move-result-object v0
 
     .line 13
+    const/4 v2, 0x0
+
     .line 14
-    const v1, 0x3ecccccd    # 0.4f
+    const/4 v3, 0x0
 
     .line 15
+    const/4 v1, 0x0
+
     .line 16
+    invoke-virtual/range {v0 .. v5}, Ljava/util/Calendar;->set(IIIII)V
+
     .line 17
-    mul-float/2addr p2, v1
-
     .line 18
-    const v1, 0x3f19999a    # 0.6f
-
     .line 19
+    invoke-static {}, Lx96;->D0()Lx96;
+
     .line 20
     .line 21
-    add-float/2addr p2, v1
-
     .line 22
-    iget-object v1, p0, Lnt7;->b:Landroid/view/ViewGroup;
+    move-result-object v1
 
     .line 23
-    .line 24
-    invoke-virtual {v1, p2}, Landroid/view/View;->setScaleX(F)V
+    iget-object v2, v1, Lx96;->c:Lorg/telegram/messenger/time/FastDateFormat;
 
+    .line 24
     .line 25
+    if-nez v2, :cond_6
+
     .line 26
     .line 27
-    invoke-virtual {v1, p2}, Landroid/view/View;->setScaleY(F)V
+    monitor-enter v1
 
     .line 28
+    :try_start_0
+    iget-object v2, v1, Lx96;->c:Lorg/telegram/messenger/time/FastDateFormat;
+
     .line 29
     .line 30
-    const/high16 p2, 0x41800000    # 16.0f
+    if-nez v2, :cond_5
 
     .line 31
     .line 32
-    invoke-static {p2}, Lnl;->M(F)I
+    iget-object v2, v1, Lx96;->y:Ljava/util/Locale;
 
     .line 33
     .line 34
-    .line 35
-    move-result p2
+    if-nez v2, :cond_0
 
+    .line 35
     .line 36
-    int-to-float p2, p2
+    invoke-static {}, Ljava/util/Locale;->getDefault()Ljava/util/Locale;
 
     .line 37
-    iget v2, p1, Lqu7;->d1:F
-
     .line 38
     .line 39
-    const/high16 v3, 0x3e800000    # 0.25f
+    move-result-object v2
 
     .line 40
-    .line 41
-    invoke-static {v2, v3}, Ljava/lang/Math;->min(FF)F
+    :cond_0
+    invoke-virtual {v2}, Ljava/util/Locale;->getLanguage()Ljava/lang/String;
 
+    .line 41
     .line 42
     .line 43
+    move-result-object v3
+
     .line 44
-    move-result v2
+    if-nez v3, :cond_1
 
     .line 45
-    mul-float/2addr v2, p2
-
     .line 46
-    div-float/2addr v2, v3
+    const-string v3, "en"
 
     .line 47
-    invoke-virtual {v1, v2}, Landroid/view/View;->setTranslationY(F)V
-
     .line 48
+    :cond_1
+    invoke-virtual {v3}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+
     .line 49
     .line 50
-    iget p2, p1, Lqu7;->d1:F
-
     .line 51
+    move-result-object v3
+
     .line 52
-    invoke-static {p2, v3}, Ljava/lang/Math;->min(FF)F
+    invoke-virtual {v3}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
 
     .line 53
     .line 54
     .line 55
-    move-result p2
+    move-result-object v4
 
     .line 56
-    div-float/2addr p2, v3
+    const-string v5, "ar"
 
     .line 57
-    sub-float p2, v0, p2
-
     .line 58
-    .line 59
-    invoke-virtual {v1, p2}, Landroid/view/View;->setAlpha(F)V
+    invoke-virtual {v4, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
+    .line 59
     .line 60
     .line 61
+    move-result v4
+
     .line 62
-    iget-object p2, p1, Lqu7;->W0:Lau7;
+    if-nez v4, :cond_2
 
     .line 63
     .line 64
-    iget v2, p1, Lqu7;->d1:F
+    invoke-virtual {v3}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
 
     .line 65
     .line 66
-    iget-boolean v3, p0, Lnt7;->c:Z
-
     .line 67
+    move-result-object v3
+
     .line 68
-    invoke-virtual {p2, v3, v2}, Lrs7;->I1(ZF)V
+    const-string v4, "ko"
 
     .line 69
     .line 70
-    .line 71
-    iget-object p2, p1, Lqu7;->b0:Lts7;
+    invoke-virtual {v3, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
+    .line 71
     .line 72
     .line 73
-    iget v2, p1, Lqu7;->d1:F
+    move-result v3
 
     .line 74
-    .line 75
-    invoke-virtual {p2, v2}, Lts7;->setProgress(F)V
+    if-nez v3, :cond_2
 
+    .line 75
     .line 76
+    sget-object v2, Ljava/util/Locale;->US:Ljava/util/Locale;
+
     .line 77
     .line 78
-    iget-object v2, p1, Lqu7;->a0:Los7;
+    :cond_2
+    sget-boolean v3, Lx96;->c0:Z
 
     .line 79
     .line 80
-    iget v4, p1, Lqu7;->d1:F
+    if-eqz v3, :cond_3
 
     .line 81
     .line 82
-    invoke-virtual {v2, v4}, Los7;->setProgress(F)V
+    const-string v4, "HH:mm"
 
     .line 83
     .line 84
+    goto :goto_0
+
     .line 85
-    iget-object v4, p1, Lqu7;->w0:Lf7;
+    :cond_3
+    const-string v4, "h:mm a"
 
     .line 86
     .line 87
-    const/high16 v5, 0x42000000    # 32.0f
+    :goto_0
+    if-eqz v3, :cond_4
 
     .line 88
     .line 89
-    invoke-static {v5}, Lnl;->M(F)I
+    const-string v3, "HH:mm"
 
     .line 90
     .line 91
+    goto :goto_1
+
     .line 92
-    move-result v5
+    :cond_4
+    const-string v3, "h:mm a"
 
     .line 93
-    int-to-float v5, v5
-
     .line 94
-    iget v6, p1, Lqu7;->d1:F
+    :goto_1
+    invoke-static {v4, v3, v2}, Lx96;->k(Ljava/lang/String;Ljava/lang/String;Ljava/util/Locale;)Lorg/telegram/messenger/time/FastDateFormat;
 
     .line 95
     .line 96
-    mul-float/2addr v5, v6
-
     .line 97
-    invoke-virtual {v4, v5}, Landroid/view/View;->setTranslationY(F)V
+    move-result-object v2
 
     .line 98
+    iput-object v2, v1, Lx96;->c:Lorg/telegram/messenger/time/FastDateFormat;
+
     .line 99
     .line 100
-    iget-object v4, p1, Lqu7;->n1:Landroid/animation/AnimatorSet;
+    :cond_5
+    monitor-exit v1
 
     .line 101
+    goto :goto_3
+
     .line 102
-    iget-object v5, p0, Lnt7;->d:[Z
+    :goto_2
+    monitor-exit v1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 103
+    throw p0
+
     .line 104
-    const/4 v6, 0x0
+    :catchall_0
+    move-exception v0
 
     .line 105
-    if-eqz v4, :cond_0
+    move-object p0, v0
 
     .line 106
+    goto :goto_2
+
     .line 107
-    invoke-virtual {v4}, Landroid/animation/AnimatorSet;->isRunning()Z
+    :cond_6
+    :goto_3
+    iget-object v1, v1, Lx96;->c:Lorg/telegram/messenger/time/FastDateFormat;
 
     .line 108
     .line 109
+    invoke-virtual {v0}, Ljava/util/Calendar;->getTime()Ljava/util/Date;
+
     .line 110
-    move-result v4
-
     .line 111
-    if-eqz v4, :cond_0
-
     .line 112
+    move-result-object v0
+
     .line 113
-    aput-boolean v6, v5, v6
+    invoke-virtual {v1, v0}, Lorg/telegram/messenger/time/FastDateFormat;->format(Ljava/util/Date;)Ljava/lang/String;
 
     .line 114
     .line 115
-    :cond_0
-    aget-boolean v4, v5, v6
-
     .line 116
+    move-result-object v0
+
     .line 117
-    if-eqz v4, :cond_4
+    const/16 v1, 0x5a0
 
     .line 118
     .line 119
-    iget v4, p1, Lqu7;->d1:F
+    if-le p0, v1, :cond_7
 
     .line 120
     .line 121
-    const/4 v5, 0x0
+    const/4 p0, 0x1
 
     .line 122
-    if-eqz v3, :cond_1
+    new-array p0, p0, [Ljava/lang/Object;
 
     .line 123
     .line 124
-    move v6, v0
+    const/4 v1, 0x0
 
     .line 125
-    goto :goto_0
+    aput-object v0, p0, v1
 
     .line 126
-    :cond_1
-    sub-float v4, v0, v4
-
     .line 127
+    const/4 v0, 0x0
+
     .line 128
-    move v6, v5
+    const v1, 0x7f0ff6f3
 
     .line 129
-    :goto_0
-    iget v7, p0, Lnt7;->e:F
-
     .line 130
     .line 131
-    invoke-static {v7, v6, v4}, Lnl;->U1(FFF)F
+    invoke-static {v0, v0, v1, p0}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 132
     .line 133
     .line 134
-    move-result v6
+    move-result-object p0
 
     .line 135
-    invoke-virtual {p2, v6}, Landroid/view/View;->setAlpha(F)V
+    return-object p0
 
     .line 136
-    .line 137
-    .line 138
-    if-nez v3, :cond_2
+    :cond_7
+    return-object v0
+.end method
 
-    .line 139
-    .line 140
-    move v0, v5
 
-    .line 141
-    :cond_2
-    invoke-static {v7, v0, v4}, Lnl;->U1(FFF)F
+# virtual methods
+.method public final toString()Ljava/lang/String;
+    .locals 2
 
-    .line 142
-    .line 143
-    .line 144
-    move-result p2
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    .line 145
-    invoke-virtual {v2, p2}, Landroid/view/View;->setAlpha(F)V
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 146
-    .line 147
-    .line 148
-    const/high16 p2, 0x421c0000    # 39.0f
+    .line 4
+    .line 5
+    .line 6
+    iget v1, p0, Lnt7;->a:I
 
-    .line 149
-    .line 150
-    invoke-static {p2}, Lnl;->M(F)I
+    .line 7
+    .line 8
+    invoke-static {v1}, Lnt7;->a(I)Ljava/lang/String;
 
-    .line 151
-    .line 152
-    .line 153
-    move-result p2
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v1
 
-    .line 154
-    int-to-float p2, p2
+    .line 12
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 155
-    mul-float/2addr p2, v4
+    .line 13
+    .line 14
+    .line 15
+    const-string v1, " - "
 
-    .line 156
-    if-eqz v3, :cond_3
+    .line 16
+    .line 17
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 157
-    .line 158
-    const/4 v0, 0x1
+    .line 18
+    .line 19
+    .line 20
+    iget p0, p0, Lnt7;->b:I
 
-    .line 159
-    goto :goto_1
+    .line 21
+    .line 22
+    invoke-static {p0}, Lnt7;->a(I)Ljava/lang/String;
 
-    .line 160
-    :cond_3
-    const/4 v0, -0x1
+    .line 23
+    .line 24
+    .line 25
+    move-result-object p0
 
-    .line 161
-    :goto_1
-    int-to-float v0, v0
+    .line 26
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 162
-    mul-float/2addr p2, v0
+    .line 27
+    .line 28
+    .line 29
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    .line 163
-    iget p0, p0, Lnt7;->f:F
+    .line 30
+    .line 31
+    .line 32
+    move-result-object p0
 
-    .line 164
-    .line 165
-    sub-float/2addr p0, p2
-
-    .line 166
-    invoke-virtual {p3, p0}, Lmu7;->setTranslationY(F)V
-
-    .line 167
-    .line 168
-    .line 169
-    :cond_4
-    invoke-virtual {p3}, Landroid/view/View;->invalidate()V
-
-    .line 170
-    .line 171
-    .line 172
-    iget-object p0, p1, Lqu7;->L0:Lys7;
-
-    .line 173
-    .line 174
-    if-ne v1, p0, :cond_5
-
-    .line 175
-    .line 176
-    iget-object p0, p1, Lqu7;->u0:Lzt7;
-
-    .line 177
-    .line 178
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
-    .line 179
-    .line 180
-    .line 181
-    :cond_5
-    return-void
+    .line 33
+    return-object p0
 .end method

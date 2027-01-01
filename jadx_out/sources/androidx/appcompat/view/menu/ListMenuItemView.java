@@ -19,95 +19,95 @@ import android.widget.TextView;
 import java.util.WeakHashMap;
 import org.telegram.messenger.web.R;
 import org.telegram.tgnet.TLObject;
-import p000.cz6;
-import p000.cz8;
-import p000.efb;
-import p000.gy6;
-import p000.ky6;
-import p000.mdc;
+import p000.p09;
+import p000.q07;
+import p000.u2f;
+import p000.uz6;
+import p000.yz6;
+import p000.zl8;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public class ListMenuItemView extends LinearLayout implements cz6, AbsListView.SelectionBoundsAdjuster {
-
-    /* renamed from: E */
-    public final Drawable f2532E;
-
-    /* renamed from: F */
-    public final boolean f2533F;
-
-    /* renamed from: G */
-    public LayoutInflater f2534G;
+public class ListMenuItemView extends LinearLayout implements q07, AbsListView.SelectionBoundsAdjuster {
 
     /* renamed from: H */
-    public boolean f2535H;
+    public final Drawable f2208H;
+
+    /* renamed from: I */
+    public final boolean f2209I;
+
+    /* renamed from: J */
+    public LayoutInflater f2210J;
+
+    /* renamed from: K */
+    public boolean f2211K;
 
     /* renamed from: a */
-    public ky6 f2536a;
+    public yz6 f2212a;
 
     /* renamed from: b */
-    public ImageView f2537b;
+    public ImageView f2213b;
 
     /* renamed from: c */
-    public RadioButton f2538c;
+    public RadioButton f2214c;
 
     /* renamed from: d */
-    public TextView f2539d;
+    public TextView f2215d;
 
     /* renamed from: e */
-    public CheckBox f2540e;
+    public CheckBox f2216e;
 
     /* renamed from: f */
-    public TextView f2541f;
+    public TextView f2217f;
 
     /* renamed from: h */
-    public ImageView f2542h;
+    public ImageView f2218h;
 
     /* renamed from: n */
-    public ImageView f2543n;
+    public ImageView f2219n;
 
     /* renamed from: r */
-    public LinearLayout f2544r;
+    public LinearLayout f2220r;
 
     /* renamed from: s */
-    public final Drawable f2545s;
+    public final Drawable f2221s;
 
     /* renamed from: w */
-    public final int f2546w;
+    public final int f2222w;
 
     /* renamed from: x */
-    public final Context f2547x;
+    public final Context f2223x;
 
     /* renamed from: y */
-    public boolean f2548y;
+    public boolean f2224y;
 
     public ListMenuItemView(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
-        efb m6529s = efb.m6529s(getContext(), attributeSet, cz8.f10595r, R.attr.listMenuViewStyle);
-        this.f2545s = m6529s.m6535m(5);
-        TypedArray typedArray = (TypedArray) m6529s.f15401c;
-        this.f2546w = typedArray.getResourceId(1, -1);
-        this.f2548y = typedArray.getBoolean(7, false);
-        this.f2547x = context;
-        this.f2532E = m6529s.m6535m(8);
+        zl8 m34128H = zl8.m34128H(getContext(), attributeSet, p09.f57664r, R.attr.listMenuViewStyle);
+        this.f2221s = m34128H.m34144y(5);
+        TypedArray typedArray = (TypedArray) m34128H.f93639c;
+        this.f2222w = typedArray.getResourceId(1, -1);
+        this.f2224y = typedArray.getBoolean(7, false);
+        this.f2223x = context;
+        this.f2208H = m34128H.m34144y(8);
         TypedArray obtainStyledAttributes = context.getTheme().obtainStyledAttributes(null, new int[]{android.R.attr.divider}, R.attr.dropDownListViewStyle, 0);
-        this.f2533F = obtainStyledAttributes.hasValue(0);
-        m6529s.m6541u();
+        this.f2209I = obtainStyledAttributes.hasValue(0);
+        m34128H.m34140M();
         obtainStyledAttributes.recycle();
     }
 
     private LayoutInflater getInflater() {
-        LayoutInflater layoutInflater = this.f2534G;
+        LayoutInflater layoutInflater = this.f2210J;
         if (layoutInflater != null) {
             return layoutInflater;
         }
         LayoutInflater from = LayoutInflater.from(getContext());
-        this.f2534G = from;
+        this.f2210J = from;
         return from;
     }
 
     private void setSubMenuArrowVisible(boolean z) {
-        ImageView imageView = this.f2542h;
+        ImageView imageView = this.f2218h;
         if (imageView != null) {
             imageView.setVisibility(z ? 0 : 8);
         }
@@ -115,43 +115,43 @@ public class ListMenuItemView extends LinearLayout implements cz6, AbsListView.S
 
     /* JADX WARN: Code restructure failed: missing block: B:18:0x0050, code lost:
     
-        if ((r1.mo9939n() ? r0.f38025j : r0.f38023h) == 0) goto L24;
+        if ((r1.mo28795n() ? r0.f91636j : r0.f91634h) == 0) goto L24;
      */
     /* JADX WARN: Removed duplicated region for block: B:13:0x003b  */
     /* JADX WARN: Removed duplicated region for block: B:20:0x0055  */
     /* JADX WARN: Removed duplicated region for block: B:47:0x0115  */
-    @Override // p000.cz6
+    @Override // p000.q07
     /* renamed from: a */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
-    public final void mo1308a(ky6 ky6Var) {
+    public final void mo1041a(yz6 yz6Var) {
         boolean z;
         String sb;
-        this.f2536a = ky6Var;
-        boolean isVisible = ky6Var.isVisible();
-        gy6 gy6Var = ky6Var.f38029n;
+        this.f2212a = yz6Var;
+        boolean isVisible = yz6Var.isVisible();
+        uz6 uz6Var = yz6Var.f91640n;
         int i = 0;
         setVisibility(isVisible ? 0 : 8);
-        setTitle(ky6Var.f38020e);
-        setCheckable(ky6Var.isCheckable());
-        if (gy6Var.mo9940o()) {
-            if ((gy6Var.mo9939n() ? ky6Var.f38025j : ky6Var.f38023h) != 0) {
+        setTitle(yz6Var.f91631e);
+        setCheckable(yz6Var.isCheckable());
+        if (uz6Var.mo28796o()) {
+            if ((uz6Var.mo28795n() ? yz6Var.f91636j : yz6Var.f91634h) != 0) {
                 z = true;
-                gy6Var.mo9939n();
+                uz6Var.mo28795n();
                 if (z) {
-                    ky6 ky6Var2 = this.f2536a;
-                    gy6 gy6Var2 = ky6Var2.f38029n;
-                    if (gy6Var2.mo9940o()) {
+                    yz6 yz6Var2 = this.f2212a;
+                    uz6 uz6Var2 = yz6Var2.f91640n;
+                    if (uz6Var2.mo28796o()) {
                     }
                 }
                 i = 8;
                 if (i == 0) {
-                    TextView textView = this.f2541f;
-                    ky6 ky6Var3 = this.f2536a;
-                    gy6 gy6Var3 = ky6Var3.f38029n;
-                    Context context = gy6Var3.f25328a;
-                    char c = gy6Var3.mo9939n() ? ky6Var3.f38025j : ky6Var3.f38023h;
+                    TextView textView = this.f2217f;
+                    yz6 yz6Var3 = this.f2212a;
+                    uz6 uz6Var3 = yz6Var3.f91640n;
+                    Context context = uz6Var3.f76989a;
+                    char c = uz6Var3.mo28795n() ? yz6Var3.f91636j : yz6Var3.f91634h;
                     if (c == 0) {
                         sb = "";
                     } else {
@@ -160,13 +160,13 @@ public class ListMenuItemView extends LinearLayout implements cz6, AbsListView.S
                         if (ViewConfiguration.get(context).hasPermanentMenuKey()) {
                             sb2.append(resources.getString(R.string.abc_prepend_shortcut_label));
                         }
-                        int i2 = gy6Var3.mo9939n() ? ky6Var3.f38026k : ky6Var3.f38024i;
-                        ky6.m14510c(i2, 65536, resources.getString(R.string.abc_menu_meta_shortcut_label), sb2);
-                        ky6.m14510c(i2, TLObject.FLAG_12, resources.getString(R.string.abc_menu_ctrl_shortcut_label), sb2);
-                        ky6.m14510c(i2, 2, resources.getString(R.string.abc_menu_alt_shortcut_label), sb2);
-                        ky6.m14510c(i2, 1, resources.getString(R.string.abc_menu_shift_shortcut_label), sb2);
-                        ky6.m14510c(i2, 4, resources.getString(R.string.abc_menu_sym_shortcut_label), sb2);
-                        ky6.m14510c(i2, 8, resources.getString(R.string.abc_menu_function_shortcut_label), sb2);
+                        int i2 = uz6Var3.mo28795n() ? yz6Var3.f91637k : yz6Var3.f91635i;
+                        yz6.m33351c(i2, 65536, resources.getString(R.string.abc_menu_meta_shortcut_label), sb2);
+                        yz6.m33351c(i2, TLObject.FLAG_12, resources.getString(R.string.abc_menu_ctrl_shortcut_label), sb2);
+                        yz6.m33351c(i2, 2, resources.getString(R.string.abc_menu_alt_shortcut_label), sb2);
+                        yz6.m33351c(i2, 1, resources.getString(R.string.abc_menu_shift_shortcut_label), sb2);
+                        yz6.m33351c(i2, 4, resources.getString(R.string.abc_menu_sym_shortcut_label), sb2);
+                        yz6.m33351c(i2, 8, resources.getString(R.string.abc_menu_function_shortcut_label), sb2);
                         if (c == '\b') {
                             sb2.append(resources.getString(R.string.abc_menu_delete_shortcut_label));
                         } else if (c == '\n') {
@@ -180,71 +180,71 @@ public class ListMenuItemView extends LinearLayout implements cz6, AbsListView.S
                     }
                     textView.setText(sb);
                 }
-                if (this.f2541f.getVisibility() != i) {
-                    this.f2541f.setVisibility(i);
+                if (this.f2217f.getVisibility() != i) {
+                    this.f2217f.setVisibility(i);
                 }
-                setIcon(ky6Var.getIcon());
-                setEnabled(ky6Var.isEnabled());
-                setSubMenuArrowVisible(ky6Var.hasSubMenu());
-                setContentDescription(ky6Var.f38032q);
+                setIcon(yz6Var.getIcon());
+                setEnabled(yz6Var.isEnabled());
+                setSubMenuArrowVisible(yz6Var.hasSubMenu());
+                setContentDescription(yz6Var.f91643q);
             }
         }
         z = false;
-        gy6Var.mo9939n();
+        uz6Var.mo28795n();
         if (z) {
         }
         i = 8;
         if (i == 0) {
         }
-        if (this.f2541f.getVisibility() != i) {
+        if (this.f2217f.getVisibility() != i) {
         }
-        setIcon(ky6Var.getIcon());
-        setEnabled(ky6Var.isEnabled());
-        setSubMenuArrowVisible(ky6Var.hasSubMenu());
-        setContentDescription(ky6Var.f38032q);
+        setIcon(yz6Var.getIcon());
+        setEnabled(yz6Var.isEnabled());
+        setSubMenuArrowVisible(yz6Var.hasSubMenu());
+        setContentDescription(yz6Var.f91643q);
     }
 
     @Override // android.widget.AbsListView.SelectionBoundsAdjuster
     public final void adjustListItemSelectionBounds(Rect rect) {
-        ImageView imageView = this.f2543n;
+        ImageView imageView = this.f2219n;
         if (imageView == null || imageView.getVisibility() != 0) {
             return;
         }
-        LinearLayout.LayoutParams layoutParams = (LinearLayout.LayoutParams) this.f2543n.getLayoutParams();
-        rect.top = this.f2543n.getHeight() + layoutParams.topMargin + layoutParams.bottomMargin + rect.top;
+        LinearLayout.LayoutParams layoutParams = (LinearLayout.LayoutParams) this.f2219n.getLayoutParams();
+        rect.top = this.f2219n.getHeight() + layoutParams.topMargin + layoutParams.bottomMargin + rect.top;
     }
 
-    @Override // p000.cz6
-    public ky6 getItemData() {
-        return this.f2536a;
+    @Override // p000.q07
+    public yz6 getItemData() {
+        return this.f2212a;
     }
 
     @Override // android.view.View
     public final void onFinishInflate() {
         super.onFinishInflate();
-        WeakHashMap weakHashMap = mdc.f42107a;
-        setBackground(this.f2545s);
+        WeakHashMap weakHashMap = u2f.f74178a;
+        setBackground(this.f2221s);
         TextView textView = (TextView) findViewById(R.id.title);
-        this.f2539d = textView;
-        int i = this.f2546w;
+        this.f2215d = textView;
+        int i = this.f2222w;
         if (i != -1) {
-            textView.setTextAppearance(this.f2547x, i);
+            textView.setTextAppearance(this.f2223x, i);
         }
-        this.f2541f = (TextView) findViewById(R.id.shortcut);
+        this.f2217f = (TextView) findViewById(R.id.shortcut);
         ImageView imageView = (ImageView) findViewById(R.id.submenuarrow);
-        this.f2542h = imageView;
+        this.f2218h = imageView;
         if (imageView != null) {
-            imageView.setImageDrawable(this.f2532E);
+            imageView.setImageDrawable(this.f2208H);
         }
-        this.f2543n = (ImageView) findViewById(R.id.group_divider);
-        this.f2544r = (LinearLayout) findViewById(R.id.content);
+        this.f2219n = (ImageView) findViewById(R.id.group_divider);
+        this.f2220r = (LinearLayout) findViewById(R.id.content);
     }
 
     @Override // android.widget.LinearLayout, android.view.View
     public final void onMeasure(int i, int i2) {
-        if (this.f2537b != null && this.f2548y) {
+        if (this.f2213b != null && this.f2224y) {
             ViewGroup.LayoutParams layoutParams = getLayoutParams();
-            LinearLayout.LayoutParams layoutParams2 = (LinearLayout.LayoutParams) this.f2537b.getLayoutParams();
+            LinearLayout.LayoutParams layoutParams2 = (LinearLayout.LayoutParams) this.f2213b.getLayoutParams();
             int i3 = layoutParams.height;
             if (i3 > 0 && layoutParams2.width <= 0) {
                 layoutParams2.width = i3;
@@ -257,50 +257,50 @@ public class ListMenuItemView extends LinearLayout implements cz6, AbsListView.S
         CompoundButton compoundButton;
         CompoundButton compoundButton2;
         CompoundButton compoundButton3;
-        if (!z && this.f2538c == null && this.f2540e == null) {
+        if (!z && this.f2214c == null && this.f2216e == null) {
             return;
         }
-        if ((this.f2536a.f38039x & 4) != 0) {
-            if (this.f2538c == null) {
+        if ((this.f2212a.f91650x & 4) != 0) {
+            if (this.f2214c == null) {
                 RadioButton radioButton = (RadioButton) getInflater().inflate(R.layout.abc_list_menu_item_radio, (ViewGroup) this, false);
-                this.f2538c = radioButton;
-                LinearLayout linearLayout = this.f2544r;
+                this.f2214c = radioButton;
+                LinearLayout linearLayout = this.f2220r;
                 if (linearLayout != null) {
                     linearLayout.addView(radioButton, -1);
                 } else {
                     addView(radioButton, -1);
                 }
             }
-            compoundButton = this.f2538c;
-            compoundButton2 = this.f2540e;
+            compoundButton = this.f2214c;
+            compoundButton2 = this.f2216e;
             compoundButton3 = compoundButton2;
         } else {
-            if (this.f2540e == null) {
+            if (this.f2216e == null) {
                 CheckBox checkBox = (CheckBox) getInflater().inflate(R.layout.abc_list_menu_item_checkbox, (ViewGroup) this, false);
-                this.f2540e = checkBox;
-                LinearLayout linearLayout2 = this.f2544r;
+                this.f2216e = checkBox;
+                LinearLayout linearLayout2 = this.f2220r;
                 if (linearLayout2 != null) {
                     linearLayout2.addView(checkBox, -1);
                 } else {
                     addView(checkBox, -1);
                 }
             }
-            compoundButton = this.f2540e;
-            compoundButton2 = this.f2538c;
+            compoundButton = this.f2216e;
+            compoundButton2 = this.f2214c;
             compoundButton3 = compoundButton;
         }
         if (!z) {
             if (compoundButton3 != null) {
                 compoundButton3.setVisibility(8);
             }
-            RadioButton radioButton2 = this.f2538c;
+            RadioButton radioButton2 = this.f2214c;
             if (radioButton2 != null) {
                 radioButton2.setVisibility(8);
                 return;
             }
             return;
         }
-        compoundButton.setChecked(this.f2536a.isChecked());
+        compoundButton.setChecked(this.f2212a.isChecked());
         if (compoundButton.getVisibility() != 0) {
             compoundButton.setVisibility(0);
         }
@@ -312,89 +312,89 @@ public class ListMenuItemView extends LinearLayout implements cz6, AbsListView.S
 
     public void setChecked(boolean z) {
         CompoundButton compoundButton;
-        if ((this.f2536a.f38039x & 4) != 0) {
-            if (this.f2538c == null) {
+        if ((this.f2212a.f91650x & 4) != 0) {
+            if (this.f2214c == null) {
                 RadioButton radioButton = (RadioButton) getInflater().inflate(R.layout.abc_list_menu_item_radio, (ViewGroup) this, false);
-                this.f2538c = radioButton;
-                LinearLayout linearLayout = this.f2544r;
+                this.f2214c = radioButton;
+                LinearLayout linearLayout = this.f2220r;
                 if (linearLayout != null) {
                     linearLayout.addView(radioButton, -1);
                 } else {
                     addView(radioButton, -1);
                 }
             }
-            compoundButton = this.f2538c;
+            compoundButton = this.f2214c;
         } else {
-            if (this.f2540e == null) {
+            if (this.f2216e == null) {
                 CheckBox checkBox = (CheckBox) getInflater().inflate(R.layout.abc_list_menu_item_checkbox, (ViewGroup) this, false);
-                this.f2540e = checkBox;
-                LinearLayout linearLayout2 = this.f2544r;
+                this.f2216e = checkBox;
+                LinearLayout linearLayout2 = this.f2220r;
                 if (linearLayout2 != null) {
                     linearLayout2.addView(checkBox, -1);
                 } else {
                     addView(checkBox, -1);
                 }
             }
-            compoundButton = this.f2540e;
+            compoundButton = this.f2216e;
         }
         compoundButton.setChecked(z);
     }
 
     public void setForceShowIcon(boolean z) {
-        this.f2535H = z;
-        this.f2548y = z;
+        this.f2211K = z;
+        this.f2224y = z;
     }
 
     public void setGroupDividerEnabled(boolean z) {
-        ImageView imageView = this.f2543n;
+        ImageView imageView = this.f2219n;
         if (imageView != null) {
-            imageView.setVisibility((this.f2533F || !z) ? 8 : 0);
+            imageView.setVisibility((this.f2209I || !z) ? 8 : 0);
         }
     }
 
     public void setIcon(Drawable drawable) {
-        gy6 gy6Var = this.f2536a.f38029n;
-        boolean z = this.f2535H;
-        if (z || this.f2548y) {
-            ImageView imageView = this.f2537b;
-            if (imageView == null && drawable == null && !this.f2548y) {
+        uz6 uz6Var = this.f2212a.f91640n;
+        boolean z = this.f2211K;
+        if (z || this.f2224y) {
+            ImageView imageView = this.f2213b;
+            if (imageView == null && drawable == null && !this.f2224y) {
                 return;
             }
             if (imageView == null) {
                 ImageView imageView2 = (ImageView) getInflater().inflate(R.layout.abc_list_menu_item_icon, (ViewGroup) this, false);
-                this.f2537b = imageView2;
-                LinearLayout linearLayout = this.f2544r;
+                this.f2213b = imageView2;
+                LinearLayout linearLayout = this.f2220r;
                 if (linearLayout != null) {
                     linearLayout.addView(imageView2, 0);
                 } else {
                     addView(imageView2, 0);
                 }
             }
-            if (drawable == null && !this.f2548y) {
-                this.f2537b.setVisibility(8);
+            if (drawable == null && !this.f2224y) {
+                this.f2213b.setVisibility(8);
                 return;
             }
-            ImageView imageView3 = this.f2537b;
+            ImageView imageView3 = this.f2213b;
             if (!z) {
                 drawable = null;
             }
             imageView3.setImageDrawable(drawable);
-            if (this.f2537b.getVisibility() != 0) {
-                this.f2537b.setVisibility(0);
+            if (this.f2213b.getVisibility() != 0) {
+                this.f2213b.setVisibility(0);
             }
         }
     }
 
     public void setTitle(CharSequence charSequence) {
-        TextView textView = this.f2539d;
+        TextView textView = this.f2215d;
         if (charSequence == null) {
             if (textView.getVisibility() != 8) {
-                this.f2539d.setVisibility(8);
+                this.f2215d.setVisibility(8);
             }
         } else {
             textView.setText(charSequence);
-            if (this.f2539d.getVisibility() != 0) {
-                this.f2539d.setVisibility(0);
+            if (this.f2215d.getVisibility() != 0) {
+                this.f2215d.setVisibility(0);
             }
         }
     }

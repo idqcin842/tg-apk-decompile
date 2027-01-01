@@ -1,42 +1,38 @@
 package p000;
 
-import p003j$.util.Objects;
+import java.util.Arrays;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class il5 extends z5c {
+public final class il5 {
 
     /* renamed from: b */
-    public int f30314b;
+    public static final il5 f30746b;
 
-    /* renamed from: c */
-    public Object f30315c;
+    /* renamed from: a */
+    public final float f30747a;
 
-    /* renamed from: d */
-    public final /* synthetic */ z5c f30316d;
-
-    public il5(z5c z5cVar) {
-        super((byte) 0);
-        this.f30316d = z5cVar;
+    static {
+        ci4 ci4Var = new ci4();
+        ci4Var.f8552a = 0.5f;
+        f30746b = new il5(ci4Var);
     }
 
-    @Override // java.util.Iterator
-    public final boolean hasNext() {
-        return this.f30314b > 0 || this.f30316d.hasNext();
+    public il5(ci4 ci4Var) {
+        this.f30747a = ci4Var.f8552a;
     }
 
-    @Override // java.util.Iterator
-    public final Object next() {
-        int i = this.f30314b;
-        if (i <= 0) {
-            ho7 ho7Var = (ho7) this.f30316d.next();
-            this.f30315c = ho7Var.f27799a;
-            i = ho7Var.m11020a();
-            this.f30314b = i;
+    public final boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
         }
-        this.f30314b = i - 1;
-        Object obj = this.f30315c;
-        Objects.requireNonNull(obj);
-        return obj;
+        if (obj instanceof il5) {
+            return il5.class.equals(il5.class) && Float.compare(this.f30747a, ((il5) obj).f30747a) == 0 && fgh.m7029a(null, null);
+        }
+        return false;
+    }
+
+    public final int hashCode() {
+        return Arrays.hashCode(new Object[]{il5.class, Float.valueOf(this.f30747a), null});
     }
 }

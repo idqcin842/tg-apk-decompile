@@ -1,145 +1,201 @@
 .class public final Ldwc;
-.super Lb6;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lorg/telegram/tgnet/TLObject;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Lfwc;
+.field public chats:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Lkjb;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public peer:Lu6c;
+
+.field public users:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Lioc;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # direct methods
-.method public constructor <init>(Lfwc;)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Ldwc;->a:Lfwc;
+    new-instance v0, Ljava/util/ArrayList;
 
     .line 5
     .line 6
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 7
+    .line 8
+    .line 9
+    iput-object v0, p0, Ldwc;->chats:Ljava/util/ArrayList;
+
+    .line 10
+    .line 11
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 12
+    .line 13
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 14
+    .line 15
+    .line 16
+    iput-object v0, p0, Ldwc;->users:Ljava/util/ArrayList;
+
+    .line 17
+    .line 18
     return-void
 .end method
 
 
 # virtual methods
-.method public final b(I)V
-    .locals 4
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    iget-object p0, p0, Ldwc;->a:Lfwc;
+    const-string p0, "contacts.resolvedPeer"
 
     .line 2
     .line 3
-    iget-object v0, p0, Lfwc;->n:Lw07;
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 2
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 2
+    .line 3
     .line 4
+    move-result v0
+
     .line 5
-    const/4 v1, -0x1
+    invoke-static {p1, v0, p2}, Lu6c;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lu6c;
 
     .line 6
-    if-ne p1, v1, :cond_0
-
     .line 7
     .line 8
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->finishFragment()V
+    move-result-object v0
 
     .line 9
+    iput-object v0, p0, Ldwc;->peer:Lu6c;
+
     .line 10
     .line 11
-    return-void
+    new-instance v0, Lwod;
 
     .line 12
-    :cond_0
-    const/4 v1, 0x1
-
     .line 13
-    if-ne p1, v1, :cond_1
+    const/16 v1, 0x18
 
     .line 14
     .line 15
-    if-eqz v0, :cond_2
+    invoke-direct {v0, v1}, Lwod;-><init>(B)V
 
     .line 16
     .line 17
-    iget-object p1, v0, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
-
     .line 18
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
+
     .line 19
-    const/4 v1, 0x0
-
     .line 20
-    iput-boolean v1, p1, Lorg/telegram/tgnet/TLRPC$Message;->with_my_score:Z
-
     .line 21
+    move-result-object v0
+
     .line 22
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getParentActivity()Landroid/app/Activity;
+    iput-object v0, p0, Ldwc;->chats:Ljava/util/ArrayList;
 
     .line 23
     .line 24
-    .line 25
-    move-result-object p1
+    new-instance v0, Lwod;
 
+    .line 25
     .line 26
-    const/4 v2, 0x0
+    const/16 v1, 0x11
 
     .line 27
-    iget-object v3, p0, Lfwc;->h:Ljava/lang/String;
-
     .line 28
-    .line 29
-    invoke-static {p1, v0, v2, v1, v3}, Lsaa;->B0(Landroid/content/Context;Lw07;Ljava/lang/String;ZLjava/lang/String;)Lsaa;
+    invoke-direct {v0, v1}, Lwod;-><init>(B)V
 
+    .line 29
     .line 30
     .line 31
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
+
     .line 32
+    .line 33
+    .line 34
     move-result-object p1
 
-    .line 33
-    invoke-virtual {p0, p1}, Lorg/telegram/ui/ActionBar/e;->showDialog(Landroid/app/Dialog;)Landroid/app/Dialog;
-
-    .line 34
     .line 35
+    iput-object p1, p0, Ldwc;->users:Ljava/util/ArrayList;
+
     .line 36
-    return-void
-
     .line 37
-    :cond_1
-    const/4 v1, 0x2
+    return-void
+.end method
 
-    .line 38
-    if-ne p1, v1, :cond_2
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
 
-    .line 39
-    .line 40
-    iget-object p1, p0, Lfwc;->d:Ljava/lang/String;
+    .line 1
+    const v0, 0x7f077ad9
 
-    .line 41
-    .line 42
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getParentActivity()Landroid/app/Activity;
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
-    .line 43
-    .line 44
-    .line 45
-    move-result-object v1
+    .line 5
+    .line 6
+    .line 7
+    iget-object v0, p0, Ldwc;->peer:Lu6c;
 
-    .line 46
-    iget-object v2, p0, Lfwc;->r:Ljava/lang/String;
+    .line 8
+    .line 9
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
-    .line 47
-    .line 48
-    iget-object p0, p0, Lfwc;->e:Ljava/lang/String;
+    .line 10
+    .line 11
+    .line 12
+    iget-object v0, p0, Ldwc;->chats:Ljava/util/ArrayList;
 
-    .line 49
-    .line 50
-    invoke-static {p1, v0, v1, v2, p0}, Lfwc;->a0(Ljava/lang/String;Lw07;Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;)V
+    .line 13
+    .line 14
+    invoke-static {p1, v0}, Lorg/telegram/tgnet/Vector;->serialize(Lorg/telegram/tgnet/OutputSerializedData;Ljava/util/ArrayList;)V
 
-    .line 51
-    .line 52
-    .line 53
-    :cond_2
+    .line 15
+    .line 16
+    .line 17
+    iget-object p0, p0, Ldwc;->users:Ljava/util/ArrayList;
+
+    .line 18
+    .line 19
+    invoke-static {p1, p0}, Lorg/telegram/tgnet/Vector;->serialize(Lorg/telegram/tgnet/OutputSerializedData;Ljava/util/ArrayList;)V
+
+    .line 20
+    .line 21
+    .line 22
     return-void
 .end method

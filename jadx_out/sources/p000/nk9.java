@@ -1,126 +1,83 @@
 package p000;
 
-import android.hardware.camera2.CameraDevice;
-import android.os.HandlerThread;
+import java.util.Iterator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class nk9 extends CameraDevice.StateCallback {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class nk9 implements Iterator {
 
     /* renamed from: a */
-    public final CameraDevice.StateCallback f46034a;
+    public byte f47311a;
 
     /* renamed from: b */
-    public final boolean f46035b;
+    public Object f47312b;
 
     /* renamed from: c */
-    public boolean f46036c;
+    public int f47313c;
 
     /* renamed from: d */
-    public boolean f46037d;
+    public int f47314d;
 
     /* renamed from: e */
-    public boolean f46038e;
+    public final /* synthetic */ ok9 f47315e;
 
-    /* renamed from: f */
-    public final /* synthetic */ ok9 f46039f;
-
-    public nk9(ok9 ok9Var, CameraDevice.StateCallback stateCallback, boolean z) {
-        this.f46039f = ok9Var;
-        this.f46034a = stateCallback;
-        this.f46035b = z;
-        ok9Var.f49447y0++;
+    public nk9(ok9 ok9Var) {
+        this.f47315e = ok9Var;
+        this.f47313c = ok9Var.f51154d;
+        this.f47314d = ok9Var.f51153c;
     }
 
     /* renamed from: a */
-    public final void m16578a() {
-        boolean z = this.f46035b;
-        ok9 ok9Var = this.f46039f;
-        if (z) {
-            if (ok9Var.f49445x0 == this) {
-                ok9Var.f49445x0 = null;
-            }
-        } else if (ok9Var.f49443w0 == this) {
-            ok9Var.f49443w0 = null;
-        }
-    }
-
-    /* renamed from: b */
-    public final boolean m16579b() {
-        if (this.f46039f.f49440v0) {
+    public final boolean m17726a() {
+        this.f47311a = (byte) 3;
+        int i = this.f47313c;
+        if (i == 0) {
+            this.f47311a = (byte) 2;
             return false;
         }
-        boolean z = this.f46035b;
-        ok9 ok9Var = this.f46039f;
-        return (z ? ok9Var.f49445x0 : ok9Var.f49443w0) == this;
+        ok9 ok9Var = this.f47315e;
+        Object[] objArr = ok9Var.f51151a;
+        int i2 = this.f47314d;
+        this.f47312b = objArr[i2];
+        this.f47311a = (byte) 1;
+        this.f47314d = (i2 + 1) % ok9Var.f51152b;
+        this.f47313c = i - 1;
+        return true;
     }
 
-    /* renamed from: c */
-    public final void m16580c() {
-        if (this.f46036c) {
-            return;
+    @Override // java.util.Iterator
+    public final boolean hasNext() {
+        byte b = this.f47311a;
+        if (b == 0) {
+            return m17726a();
         }
-        this.f46036c = true;
-        ok9 ok9Var = this.f46039f;
-        int i = ok9Var.f49447y0 - 1;
-        ok9Var.f49447y0 = i;
-        HandlerThread handlerThread = ok9Var.f49449z0;
-        if (i > 0 || handlerThread == null) {
-            return;
+        if (b == 1) {
+            return true;
         }
-        ok9Var.f49449z0 = null;
-        ok9Var.f49403j.m24773b("camera open results settled after release; quitting thread");
-        handlerThread.quitSafely();
+        if (b == 2) {
+            return false;
+        }
+        kp5.m14729j("hasNext called when the iterator is in the FAILED state.");
+        return false;
     }
 
-    @Override // android.hardware.camera2.CameraDevice.StateCallback
-    public final void onClosed(CameraDevice cameraDevice) {
-        if (!this.f46038e || this.f46039f.f49440v0) {
-            return;
+    @Override // java.util.Iterator
+    public final Object next() {
+        byte b = this.f47311a;
+        if (b == 1) {
+            this.f47311a = (byte) 0;
+            return this.f47312b;
         }
-        this.f46034a.onClosed(cameraDevice);
+        if (b == 2 || !m17726a()) {
+            kp5.m14732m();
+            return null;
+        }
+        this.f47311a = (byte) 0;
+        return this.f47312b;
     }
 
-    @Override // android.hardware.camera2.CameraDevice.StateCallback
-    public final void onDisconnected(CameraDevice cameraDevice) {
-        boolean m16579b = m16579b();
-        m16580c();
-        if (this.f46039f.f49440v0 || !(this.f46037d || m16579b)) {
-            cameraDevice.close();
-            return;
-        }
-        m16578a();
-        this.f46038e = true;
-        this.f46034a.onDisconnected(cameraDevice);
-    }
-
-    @Override // android.hardware.camera2.CameraDevice.StateCallback
-    public final void onError(CameraDevice cameraDevice, int i) {
-        boolean m16579b = m16579b();
-        m16580c();
-        if (!this.f46039f.f49440v0 && (this.f46037d || m16579b)) {
-            m16578a();
-            this.f46038e = true;
-            this.f46034a.onError(cameraDevice, i);
-            return;
-        }
-        this.f46039f.f49403j.m24773b("stale camera error ignored: id=" + cameraDevice.getId() + ", error=" + ok9.m17769e(i) + ", warm=" + this.f46035b);
-        cameraDevice.close();
-    }
-
-    @Override // android.hardware.camera2.CameraDevice.StateCallback
-    public final void onOpened(CameraDevice cameraDevice) {
-        boolean m16579b = m16579b();
-        m16578a();
-        m16580c();
-        if (m16579b) {
-            this.f46037d = true;
-            this.f46038e = true;
-            this.f46039f.f49434t0.add(cameraDevice);
-            this.f46034a.onOpened(cameraDevice);
-            return;
-        }
-        this.f46039f.f49403j.m24773b("stale camera open closed: id=" + cameraDevice.getId() + ", warm=" + this.f46035b + ", released=" + this.f46039f.f49440v0);
-        cameraDevice.close();
+    @Override // java.util.Iterator
+    public final void remove() {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
     }
 }

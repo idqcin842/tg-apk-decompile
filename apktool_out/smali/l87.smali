@@ -1,213 +1,189 @@
 .class public final synthetic Ll87;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lorg/telegram/tgnet/RequestDelegate;
+.implements Ltwe;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lm87;
-
-.field public final synthetic c:I
-
-.field public final synthetic d:I
+.field public final synthetic b:Lra7;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lm87;IIB)V
+.method public synthetic constructor <init>(Lra7;B)V
     .locals 0
 
     .line 1
-    iput-byte p4, p0, Ll87;->a:B
+    iput-byte p2, p0, Ll87;->a:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Ll87;->b:Lm87;
+    iput-object p1, p0, Ll87;->b:Lra7;
 
     .line 4
     .line 5
-    iput p2, p0, Ll87;->c:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
     .line 7
-    iput p3, p0, Ll87;->d:I
-
     .line 8
-    .line 9
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 10
-    .line 11
-    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final run(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
-    .locals 9
+.method public final a(Ljava/lang/Object;)V
+    .locals 3
 
     .line 1
     iget-byte v0, p0, Ll87;->a:B
 
     .line 2
     .line 3
-    const/4 v1, 0x1
+    iget-object p0, p0, Ll87;->b:Lra7;
 
     .line 4
+    .line 5
     packed-switch v0, :pswitch_data_0
 
-    .line 5
     .line 6
     .line 7
-    if-nez p2, :cond_0
-
     .line 8
-    .line 9
-    move-object v4, p1
+    check-cast p1, Lotc;
 
+    .line 9
     .line 10
-    check-cast v4, Lorg/telegram/tgnet/TLRPC$messages_Messages;
+    new-instance v0, Lc67;
 
     .line 11
     .line 12
-    iget-object v3, p0, Ll87;->b:Lm87;
+    const/4 v1, 0x1
 
     .line 13
-    .line 14
-    iget-object p1, v3, Lm87;->h:Ld97;
+    invoke-direct {v0, p0, p1, v1}, Lc67;-><init>(Lra7;Lotc;B)V
 
+    .line 14
     .line 15
     .line 16
-    invoke-virtual {p1}, Ldd0;->getMessagesStorage()Lsb7;
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 17
     .line 18
     .line 19
-    move-result-object p1
+    return-void
 
     .line 20
-    iget-object p2, v4, Lorg/telegram/tgnet/TLRPC$messages_Messages;->users:Ljava/util/ArrayList;
+    :pswitch_0
+    check-cast p1, Ldxc;
 
     .line 21
     .line 22
-    iget-object v0, v4, Lorg/telegram/tgnet/TLRPC$messages_Messages;->chats:Ljava/util/ArrayList;
+    new-instance v0, Lu47;
 
     .line 23
     .line 24
-    invoke-virtual {p1, p2, v0, v1, v1}, Lsb7;->o1(Ljava/util/List;Ljava/util/List;ZZ)V
+    const/16 v1, 0xa
 
     .line 25
     .line 26
-    .line 27
-    new-instance v2, Lwm1;
+    invoke-direct {v0, p0, p1, v1}, Lu47;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
+    .line 27
     .line 28
     .line 29
-    const/16 v7, 0x9
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 30
     .line 31
-    iget v5, p0, Ll87;->c:I
-
     .line 32
+    return-void
+
     .line 33
-    iget v6, p0, Ll87;->d:I
+    :pswitch_1
+    check-cast p1, Luyc;
 
     .line 34
     .line 35
-    invoke-direct/range {v2 .. v7}, Lwm1;-><init>(Ljava/lang/Object;Ljava/lang/Object;IIB)V
+    iget-object v0, p0, Lra7;->f5:Luyc;
 
     .line 36
     .line 37
+    const/4 v1, 0x0
+
     .line 38
-    invoke-static {v2}, Lnl;->e3(Ljava/lang/Runnable;)V
+    if-eq v0, p1, :cond_1
 
     .line 39
     .line 40
-    .line 41
-    :cond_0
-    return-void
+    iput-object p1, p0, Lra7;->f5:Luyc;
 
+    .line 41
     .line 42
-    :pswitch_0
-    if-nez p2, :cond_1
+    if-eqz p1, :cond_0
 
     .line 43
     .line 44
-    move-object v5, p1
+    iget p1, p0, Lyd0;->currentAccount:I
 
     .line 45
-    check-cast v5, Lorg/telegram/tgnet/TLRPC$photos_Photos;
-
     .line 46
-    .line 47
-    iget-object v4, p0, Ll87;->b:Lm87;
+    invoke-static {p1}, Lvm;->g(I)Lrm;
 
+    .line 47
     .line 48
     .line 49
-    iget-object p1, v4, Lm87;->h:Ld97;
-
-    .line 50
-    .line 51
-    invoke-virtual {p1}, Ldd0;->getMessagesStorage()Lsb7;
-
-    .line 52
-    .line 53
-    .line 54
     move-result-object p1
 
-    .line 55
-    iget-object p2, v5, Lorg/telegram/tgnet/TLRPC$photos_Photos;->users:Ljava/util/ArrayList;
+    .line 50
+    iget-object v0, p0, Lra7;->f5:Luyc;
 
+    .line 51
+    .line 52
+    iget-object v0, v0, Luyc;->documents:Ljava/util/ArrayList;
+
+    .line 53
+    .line 54
+    invoke-virtual {p1, v0}, Lrm;->e(Ljava/util/ArrayList;)V
+
+    .line 55
     .line 56
     .line 57
-    const/4 v0, 0x0
+    :cond_0
+    invoke-virtual {p0}, Lyd0;->getNotificationCenter()Lxm7;
 
     .line 58
-    invoke-virtual {p1, p2, v0, v1, v1}, Lsb7;->o1(Ljava/util/List;Ljava/util/List;ZZ)V
-
     .line 59
     .line 60
+    move-result-object p1
+
     .line 61
-    new-instance v3, Lwm1;
+    const/16 v0, 0xe0
 
     .line 62
     .line 63
-    const/16 v8, 0x8
+    new-array v2, v1, [Ljava/lang/Object;
 
     .line 64
     .line 65
-    iget v6, p0, Ll87;->c:I
+    invoke-virtual {p1, v0, v2}, Lxm7;->k(I[Ljava/lang/Object;)V
 
     .line 66
     .line 67
-    iget v7, p0, Ll87;->d:I
-
     .line 68
-    .line 69
-    invoke-direct/range {v3 .. v8}, Lwm1;-><init>(Ljava/lang/Object;Ljava/lang/Object;IIB)V
-
-    .line 70
-    .line 71
-    .line 72
-    invoke-static {v3}, Lnl;->e3(Ljava/lang/Runnable;)V
-
-    .line 73
-    .line 74
-    .line 75
     :cond_1
+    iput-boolean v1, p0, Lra7;->e5:Z
+
+    .line 69
+    .line 70
     return-void
 
-    .line 76
-    nop
-
-    .line 77
+    .line 71
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

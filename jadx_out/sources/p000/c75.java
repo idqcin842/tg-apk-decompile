@@ -1,34 +1,54 @@
 package p000;
 
-import org.telegram.messenger.voip.VoIPService;
-import org.telegram.tgnet.TLRPC;
+import android.content.Context;
+import android.text.TextUtils;
+import android.view.KeyEvent;
+import android.widget.TextView;
+import org.telegram.p006ui.LaunchActivity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class c75 implements Runnable {
+public final class c75 extends a40 {
 
-    /* renamed from: a */
-    public final /* synthetic */ d75 f7808a;
+    /* renamed from: H */
+    public final /* synthetic */ byte f7697H;
 
-    public c75(d75 d75Var) {
-        this.f7808a = d75Var;
+    /* renamed from: I */
+    public final /* synthetic */ Context f7698I;
+
+    /* renamed from: J */
+    public final /* synthetic */ KeyEvent.Callback f7699J;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ c75(KeyEvent.Callback callback, Context context, Context context2, byte b) {
+        super(context);
+        this.f7697H = b;
+        this.f7699J = callback;
+        this.f7698I = context2;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        VoIPService sharedInstance = VoIPService.getSharedInstance();
-        if (sharedInstance == null || !sharedInstance.isMicMute()) {
-            return;
-        }
-        TLRPC.GroupCallParticipant groupCallParticipant = (TLRPC.GroupCallParticipant) sharedInstance.groupCall.f17840d.m32277f(sharedInstance.getSelfId());
-        if (groupCallParticipant == null || groupCallParticipant.can_self_unmute || !groupCallParticipant.muted || ha2.m10398w(14, sharedInstance.getChat())) {
-            d75 d75Var = this.f7808a;
-            AbstractC1097nl.m16744f3(d75Var.f11561f, 90L);
-            try {
-                d75Var.performHapticFeedback(3, 2);
-            } catch (Exception unused) {
-            }
-            d75Var.f11558c = true;
+    @Override // p000.a40
+    /* renamed from: a */
+    public final TextView mo172a() {
+        byte b = this.f7697H;
+        Context context = this.f7698I;
+        switch (b) {
+            case 0:
+                TextView textView = new TextView((LaunchActivity) context);
+                hb4.m10341x(textView, w7e.f81317Qg, null, 1, 20.0f);
+                textView.setGravity(51);
+                textView.setSingleLine(true);
+                textView.setEllipsize(TextUtils.TruncateAt.END);
+                textView.setOnClickListener(new jb3(this, textView, (byte) 27));
+                return textView;
+            default:
+                nj6 nj6Var = new nj6(context);
+                z8e.m33887W(nj6Var, w7e.f80974Bj, ((mx9) this.f7699J).f45277R);
+                nj6Var.setTextSize(1, 12.0f);
+                nj6Var.setEllipsize(TextUtils.TruncateAt.END);
+                nj6Var.setSingleLine(true);
+                nj6Var.setPadding(AbstractC0361gm.m8796M(0.0f), 0, AbstractC0361gm.m8796M(0.0f), AbstractC0361gm.m8796M(0.0f));
+                return nj6Var;
         }
     }
 }

@@ -1,48 +1,70 @@
 package p000;
 
 import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.view.View;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.p005tl.TL_stars;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class qs7 extends View {
+public final /* synthetic */ class qs7 implements Runnable {
 
     /* renamed from: a */
-    public int f60877a;
+    public final /* synthetic */ Context f63831a;
 
     /* renamed from: b */
-    public float f60878b;
+    public final /* synthetic */ int f63832b;
 
     /* renamed from: c */
-    public final /* synthetic */ rs7 f60879c;
+    public final /* synthetic */ TL_stars.TL_starGiftUnique f63833c;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public qs7(rs7 rs7Var, Context context) {
-        super(context);
-        this.f60879c = rs7Var;
-        setPadding(AbstractC1097nl.m16645M(4.0f), AbstractC1097nl.m16645M(4.0f), AbstractC1097nl.m16645M(4.0f), AbstractC1097nl.m16645M(4.0f));
-        setLayoutParams(new v49(-2, 0));
+    /* renamed from: d */
+    public final /* synthetic */ long f63834d;
+
+    /* renamed from: e */
+    public final /* synthetic */ TLRPC.TL_textWithEntities f63835e;
+
+    /* renamed from: f */
+    public final /* synthetic */ boolean f63836f;
+
+    /* renamed from: h */
+    public final /* synthetic */ s7e f63837h;
+
+    /* renamed from: n */
+    public final /* synthetic */ twe f63838n;
+
+    /* renamed from: r */
+    public final /* synthetic */ q01 f63839r;
+
+    /* renamed from: s */
+    public final /* synthetic */ Runnable f63840s;
+
+    /* renamed from: w */
+    public final /* synthetic */ Runnable f63841w;
+
+    /* renamed from: x */
+    public final /* synthetic */ jr8 f63842x;
+
+    /* renamed from: y */
+    public final /* synthetic */ moa f63843y;
+
+    public /* synthetic */ qs7(Context context, int i, TL_stars.TL_starGiftUnique tL_starGiftUnique, long j, TLRPC.TL_textWithEntities tL_textWithEntities, boolean z, s7e s7eVar, twe tweVar, q01 q01Var, Runnable runnable, Runnable runnable2, jr8 jr8Var, moa moaVar) {
+        this.f63831a = context;
+        this.f63832b = i;
+        this.f63833c = tL_starGiftUnique;
+        this.f63834d = j;
+        this.f63835e = tL_textWithEntities;
+        this.f63836f = z;
+        this.f63837h = s7eVar;
+        this.f63838n = tweVar;
+        this.f63839r = q01Var;
+        this.f63840s = runnable;
+        this.f63841w = runnable2;
+        this.f63842x = jr8Var;
+        this.f63843y = moaVar;
     }
 
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        super.onDraw(canvas);
-        rs7 rs7Var = this.f60879c;
-        Paint paint = rs7Var.f64375h3;
-        rs7Var.f64374g3.setColor(this.f60877a);
-        float min = Math.min((getWidth() - getPaddingLeft()) - getPaddingRight(), (getHeight() - getPaddingTop()) - getPaddingBottom()) / 2.0f;
-        if (this.f60878b != 0.0f) {
-            min -= (paint.getStrokeWidth() + AbstractC1097nl.m16645M(3.0f)) * this.f60878b;
-        }
-        float width = ((getWidth() / 2.0f) + getPaddingLeft()) - getPaddingRight();
-        float height = ((getHeight() / 2.0f) + getPaddingTop()) - getPaddingBottom();
-        rs7.m23835H1(width, height, min, this.f60877a, canvas);
-        if (this.f60878b != 0.0f) {
-            paint.setColor(this.f60877a);
-            paint.setAlpha(zk7.f90703d4);
-            canvas.drawCircle(width, height, (Math.min((getWidth() - getPaddingLeft()) - getPaddingRight(), (getHeight() - getPaddingTop()) - getPaddingBottom()) / 2.0f) - AbstractC1097nl.m16645M(2.0f), paint);
-        }
+    @Override // java.lang.Runnable
+    public final void run() {
+        ct7.m4116d(this.f63831a, this.f63832b, this.f63833c, this.f63834d, this.f63835e, this.f63836f, this.f63837h, this.f63838n, this.f63839r, this.f63840s, this.f63841w, this.f63842x, this.f63843y);
     }
 }

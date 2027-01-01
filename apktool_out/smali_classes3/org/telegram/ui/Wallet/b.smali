@@ -1,10 +1,10 @@
 .class public final Lorg/telegram/ui/Wallet/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Lmyb;
+.field public final a:Lfme;
 
 .field public final b:Ljava/util/ArrayList;
 
@@ -47,16 +47,16 @@
 
     .line 5
     .line 6
-    new-instance p1, Lmyb;
+    new-instance p1, Lfme;
 
     .line 7
     .line 8
-    invoke-direct {p1}, Lmyb;-><init>()V
+    invoke-direct {p1}, Lfme;-><init>()V
 
     .line 9
     .line 10
     .line 11
-    iput-object p1, p0, Lorg/telegram/ui/Wallet/b;->a:Lmyb;
+    iput-object p1, p0, Lorg/telegram/ui/Wallet/b;->a:Lfme;
 
     .line 12
     .line 13
@@ -298,7 +298,7 @@
 
     .line 28
     .line 29
-    invoke-static {v0, v1, p0}, Lxf4;->p(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1, p0}, Lhb4;->r(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 30
     .line 31
@@ -600,7 +600,7 @@
 
     .line 62
     .line 63
-    invoke-static {v2, p1}, Lorg/telegram/ui/Wallet/c;->z0(Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;)Z
+    invoke-static {v2, p1}, Lorg/telegram/ui/Wallet/c;->D0(Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;)Z
 
     .line 64
     .line 65
@@ -741,7 +741,7 @@
 
     .line 57
     .line 58
-    invoke-static {v7, p1}, Lorg/telegram/ui/Wallet/c;->z0(Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;)Z
+    invoke-static {v7, p1}, Lorg/telegram/ui/Wallet/c;->D0(Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;)Z
 
     .line 59
     .line 60
@@ -808,7 +808,7 @@
     move-result-object v5
 
     .line 17
-    invoke-virtual {v3}, Lorg/telegram/ui/Wallet/c;->y()Ljava/lang/String;
+    invoke-virtual {v3}, Lorg/telegram/ui/Wallet/c;->A()Ljava/lang/String;
 
     .line 18
     .line 19
@@ -936,7 +936,7 @@
     .line 78
     .line 79
     :cond_0
-    invoke-virtual {v3}, Lorg/telegram/ui/Wallet/c;->y()Ljava/lang/String;
+    invoke-virtual {v3}, Lorg/telegram/ui/Wallet/c;->A()Ljava/lang/String;
 
     .line 80
     .line 81
@@ -1445,7 +1445,7 @@
 
     .line 316
     .line 317
-    invoke-static {v3}, Ld97;->s1(I)Ld97;
+    invoke-static {v3}, Lra7;->w1(I)Lra7;
 
     .line 318
     .line 319
@@ -1453,15 +1453,15 @@
     move-result-object v3
 
     .line 321
-    iget-object v3, v3, Ld97;->n4:Lqr;
+    iget-object v3, v3, Lra7;->r4:Lks;
 
     .line 322
     .line 323
-    iget-object v3, v3, Lqr;->z0:Lrp2;
+    iget-object v3, v3, Lks;->E0:Lwp2;
 
     .line 324
     .line 325
-    invoke-virtual {v3}, Lae6;->f()J
+    invoke-virtual {v3}, Lkg6;->f()J
 
     .line 326
     .line 327
@@ -2018,7 +2018,7 @@
     const/4 v5, 0x0
 
     .line 580
-    invoke-static {v0, v5}, Lorg/telegram/ui/Wallet/c;->i0(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v0, v5}, Lorg/telegram/ui/Wallet/c;->l0(Ljava/lang/String;Z)Ljava/lang/String;
 
     .line 581
     .line 582
@@ -2127,7 +2127,7 @@
 
     .line 625
     .line 626
-    invoke-static {v1, v0}, Lorg/telegram/ui/Wallet/c;->n(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v1, v0}, Lorg/telegram/ui/Wallet/c;->p(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 627
     .line 628
@@ -2218,11 +2218,11 @@
 
     .line 6
     :cond_0
-    new-instance v0, Lorg/telegram/tgnet/tl/TL_wallet$getTransactions;
+    new-instance v0, Ly0e;
 
     .line 7
     .line 8
-    invoke-direct {v0}, Lorg/telegram/tgnet/tl/TL_wallet$getTransactions;-><init>()V
+    invoke-direct {v0}, Lorg/telegram/tgnet/TLMethod;-><init>()V
 
     .line 9
     .line 10
@@ -2230,11 +2230,11 @@
     const/4 v1, 0x1
 
     .line 12
-    iput-boolean v1, v0, Lorg/telegram/tgnet/tl/TL_wallet$getTransactions;->inbound:Z
+    iput-boolean v1, v0, Ly0e;->inbound:Z
 
     .line 13
     .line 14
-    iput-boolean v1, v0, Lorg/telegram/tgnet/tl/TL_wallet$getTransactions;->outbound:Z
+    iput-boolean v1, v0, Ly0e;->outbound:Z
 
     .line 15
     .line 16
@@ -2242,7 +2242,7 @@
 
     .line 17
     .line 18
-    iput v2, v0, Lorg/telegram/tgnet/tl/TL_wallet$getTransactions;->limit:I
+    iput v2, v0, Ly0e;->limit:I
 
     .line 19
     .line 20
@@ -2250,7 +2250,7 @@
 
     .line 21
     .line 22
-    iput-object v2, v0, Lorg/telegram/tgnet/tl/TL_wallet$getTransactions;->offset:Ljava/lang/String;
+    iput-object v2, v0, Ly0e;->offset:Ljava/lang/String;
 
     .line 23
     .line 24
@@ -2274,28 +2274,28 @@
     move-result-object v2
 
     .line 34
-    new-instance v3, Loc;
+    new-instance v3, Lhc;
 
     .line 35
     .line 36
     const/4 v4, 0x0
 
     .line 37
-    invoke-direct {v3, v4}, Loc;-><init>(B)V
+    invoke-direct {v3, v4}, Lhc;-><init>(B)V
 
     .line 38
     .line 39
     .line 40
-    new-instance v4, Lhz4;
+    new-instance v4, Ly25;
 
     .line 41
     .line 42
-    invoke-direct {v4, p0, v0, v1}, Lhz4;-><init>(Lorg/telegram/ui/Wallet/b;Lorg/telegram/tgnet/tl/TL_wallet$getTransactions;B)V
+    invoke-direct {v4, p0, v0, v1}, Ly25;-><init>(Lorg/telegram/ui/Wallet/b;Ly0e;B)V
 
     .line 43
     .line 44
     .line 45
-    invoke-virtual {v2, v0, v3, v4}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequestTyped(Lorg/telegram/tgnet/TLMethod;Ljava/util/concurrent/Executor;Lo8c;)I
+    invoke-virtual {v2, v0, v3, v4}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequestTyped(Lorg/telegram/tgnet/TLMethod;Ljava/util/concurrent/Executor;Lmwe;)I
 
     .line 46
     .line 47
@@ -2335,11 +2335,11 @@
 
     .line 10
     :cond_1
-    new-instance v0, Lorg/telegram/tgnet/tl/TL_wallet$getTransactions;
+    new-instance v0, Ly0e;
 
     .line 11
     .line 12
-    invoke-direct {v0}, Lorg/telegram/tgnet/tl/TL_wallet$getTransactions;-><init>()V
+    invoke-direct {v0}, Lorg/telegram/tgnet/TLMethod;-><init>()V
 
     .line 13
     .line 14
@@ -2347,11 +2347,11 @@
     const/4 v1, 0x1
 
     .line 16
-    iput-boolean v1, v0, Lorg/telegram/tgnet/tl/TL_wallet$getTransactions;->inbound:Z
+    iput-boolean v1, v0, Ly0e;->inbound:Z
 
     .line 17
     .line 18
-    iput-boolean v1, v0, Lorg/telegram/tgnet/tl/TL_wallet$getTransactions;->outbound:Z
+    iput-boolean v1, v0, Ly0e;->outbound:Z
 
     .line 19
     .line 20
@@ -2359,7 +2359,7 @@
 
     .line 21
     .line 22
-    iput v2, v0, Lorg/telegram/tgnet/tl/TL_wallet$getTransactions;->limit:I
+    iput v2, v0, Ly0e;->limit:I
 
     .line 23
     .line 24
@@ -2367,7 +2367,7 @@
 
     .line 25
     .line 26
-    iput-object v2, v0, Lorg/telegram/tgnet/tl/TL_wallet$getTransactions;->offset:Ljava/lang/String;
+    iput-object v2, v0, Ly0e;->offset:Ljava/lang/String;
 
     .line 27
     .line 28
@@ -2391,28 +2391,28 @@
     move-result-object v1
 
     .line 38
-    new-instance v2, Loc;
+    new-instance v2, Lhc;
 
     .line 39
     .line 40
     const/4 v3, 0x0
 
     .line 41
-    invoke-direct {v2, v3}, Loc;-><init>(B)V
+    invoke-direct {v2, v3}, Lhc;-><init>(B)V
 
     .line 42
     .line 43
     .line 44
-    new-instance v4, Lhz4;
+    new-instance v4, Ly25;
 
     .line 45
     .line 46
-    invoke-direct {v4, p0, v0, v3}, Lhz4;-><init>(Lorg/telegram/ui/Wallet/b;Lorg/telegram/tgnet/tl/TL_wallet$getTransactions;B)V
+    invoke-direct {v4, p0, v0, v3}, Ly25;-><init>(Lorg/telegram/ui/Wallet/b;Ly0e;B)V
 
     .line 47
     .line 48
     .line 49
-    invoke-virtual {v1, v0, v2, v4}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequestTyped(Lorg/telegram/tgnet/TLMethod;Ljava/util/concurrent/Executor;Lo8c;)I
+    invoke-virtual {v1, v0, v2, v4}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequestTyped(Lorg/telegram/tgnet/TLMethod;Ljava/util/concurrent/Executor;Lmwe;)I
 
     .line 50
     .line 51
@@ -2439,7 +2439,7 @@
 
     .line 4
     .line 5
-    invoke-static {v1}, Lzk7;->f(I)Lzk7;
+    invoke-static {v1}, Lxm7;->f(I)Lxm7;
 
     .line 6
     .line 7
@@ -2468,11 +2468,11 @@
 
     .line 17
     .line 18
-    sget p0, Lzk7;->f4:I
+    sget p0, Lxm7;->j4:I
 
     .line 19
     .line 20
-    invoke-virtual {v1, p0, v2}, Lzk7;->k(I[Ljava/lang/Object;)V
+    invoke-virtual {v1, p0, v2}, Lxm7;->k(I[Ljava/lang/Object;)V
 
     .line 21
     .line 22
@@ -2484,15 +2484,15 @@
     .locals 13
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Wallet/b;->a:Lmyb;
+    iget-object v0, p0, Lorg/telegram/ui/Wallet/b;->a:Lfme;
 
     .line 2
     .line 3
-    iget-object v1, v0, Lmyb;->b:Ljava/util/HashMap;
+    iget-object v1, v0, Lfme;->b:Ljava/util/HashMap;
 
     .line 4
     .line 5
-    iget-object v2, v0, Lmyb;->a:Ljava/util/HashSet;
+    iget-object v2, v0, Lfme;->a:Ljava/util/HashSet;
 
     .line 6
     .line 7
@@ -2504,7 +2504,7 @@
 
     .line 10
     .line 11
-    invoke-virtual {v3, v4}, Lorg/telegram/ui/Wallet/c;->v0(Ljava/util/ArrayList;)V
+    invoke-virtual {v3, v4}, Lorg/telegram/ui/Wallet/c;->z0(Ljava/util/ArrayList;)V
 
     .line 12
     .line 13
@@ -2513,7 +2513,7 @@
 
     .line 15
     .line 16
-    invoke-virtual {v3, v5}, Lorg/telegram/ui/Wallet/c;->v0(Ljava/util/ArrayList;)V
+    invoke-virtual {v3, v5}, Lorg/telegram/ui/Wallet/c;->z0(Ljava/util/ArrayList;)V
 
     .line 17
     .line 18
@@ -2685,7 +2685,7 @@
 
     .line 99
     .line 100
-    invoke-static {v11, v12}, Lorg/telegram/ui/Wallet/c;->p0(Ljava/lang/String;Ljava/lang/String;)Z
+    invoke-static {v11, v12}, Lorg/telegram/ui/Wallet/c;->t0(Ljava/lang/String;Ljava/lang/String;)Z
 
     .line 101
     .line 102
@@ -2705,7 +2705,7 @@
 
     .line 109
     .line 110
-    invoke-static {v11, v12}, Lorg/telegram/ui/Wallet/c;->p0(Ljava/lang/String;Ljava/lang/String;)Z
+    invoke-static {v11, v12}, Lorg/telegram/ui/Wallet/c;->t0(Ljava/lang/String;Ljava/lang/String;)Z
 
     .line 111
     .line 112
@@ -2785,7 +2785,7 @@
     move-result-object v7
 
     .line 149
-    check-cast v7, Lkz4;
+    check-cast v7, Lb35;
 
     .line 150
     .line 151
@@ -2793,7 +2793,7 @@
 
     .line 152
     .line 153
-    invoke-virtual {v7}, Lkz4;->c()V
+    invoke-virtual {v7}, Lb35;->c()V
 
     .line 154
     .line 155
@@ -2913,15 +2913,15 @@
     .line 210
     .line 211
     .line 212
-    new-instance v3, Lj43;
+    new-instance v3, Lk43;
 
     .line 213
     .line 214
-    const/16 v4, 0x15
+    const/16 v4, 0x17
 
     .line 215
     .line 216
-    invoke-direct {v3, v4}, Lj43;-><init>(B)V
+    invoke-direct {v3, v4}, Lk43;-><init>(B)V
 
     .line 217
     .line 218
@@ -3029,7 +3029,7 @@
     const/4 v1, 0x4
 
     .line 271
-    invoke-virtual {v0, v1, p0}, Lmyb;->b(ILjava/util/ArrayList;)V
+    invoke-virtual {v0, v1, p0}, Lfme;->b(ILjava/util/ArrayList;)V
 
     .line 272
     .line 273

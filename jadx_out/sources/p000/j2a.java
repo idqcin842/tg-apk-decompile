@@ -1,98 +1,31 @@
 package p000;
 
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.tgnet.TLRPC;
+import android.content.Context;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.LaunchActivity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class j2a implements xh1 {
-    @Override // p000.xh1
-    /* renamed from: D0 */
-    public final boolean mo885D0(ai1 ai1Var, float f, float f2) {
-        return false;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class j2a extends x19 {
+
+    /* renamed from: P */
+    public final /* synthetic */ k2a f32906P;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public j2a(int i, r13 r13Var, k2a k2aVar, Context context) {
+        super(1, i, r13Var, context, false, true);
+        this.f32906P = k2aVar;
     }
 
-    @Override // p000.xh1
-    /* renamed from: a */
-    public final long mo894a() {
-        return 0L;
-    }
-
-    @Override // p000.xh1
-    /* renamed from: c */
-    public final long mo896c() {
-        return 0L;
-    }
-
-    @Override // p000.xh1
-    /* renamed from: e */
-    public final boolean mo541e() {
-        return true;
-    }
-
-    @Override // p000.xh1
-    /* renamed from: z */
-    public final AbstractC1227e mo918z() {
-        return null;
-    }
-
-    @Override // p000.xh1
-    /* renamed from: E */
-    public final void mo886E(TLRPC.TL_chatInviteExported tL_chatInviteExported) {
-    }
-
-    @Override // p000.xh1
-    /* renamed from: Q */
-    public final void mo891Q(long j) {
-    }
-
-    @Override // p000.xh1
-    /* renamed from: T */
-    public final void mo892T(ai1 ai1Var) {
-    }
-
-    @Override // p000.xh1
-    /* renamed from: g0 */
-    public final void mo900g0(ai1 ai1Var) {
-    }
-
-    @Override // p000.xh1
-    /* renamed from: i */
-    public final void mo903i(ai1 ai1Var) {
-    }
-
-    @Override // p000.xh1
-    /* renamed from: l */
-    public final void mo907l(ai1 ai1Var) {
-    }
-
-    @Override // p000.xh1
-    /* renamed from: K */
-    public final void mo889K(ai1 ai1Var, int i) {
-    }
-
-    @Override // p000.xh1
-    /* renamed from: j */
-    public final void mo904j(ai1 ai1Var, String str) {
-    }
-
-    @Override // p000.xh1
-    /* renamed from: C0 */
-    public final void mo883C0(ai1 ai1Var, TLRPC.TL_premiumGiftOption tL_premiumGiftOption, String str) {
-    }
-
-    @Override // p000.xh1
-    /* renamed from: k */
-    public final void mo906k(ai1 ai1Var, int i, int i2) {
-    }
-
-    @Override // p000.xh1
-    /* renamed from: s */
-    public final void mo912s(ai1 ai1Var, TLRPC.Document document, TLRPC.VideoSize videoSize) {
-    }
-
-    @Override // p000.xh1
-    /* renamed from: I */
-    public final void mo888I(ai1 ai1Var, TLRPC.ReactionCount reactionCount, boolean z, float f, float f2) {
+    @Override // p000.x19
+    /* renamed from: b */
+    public final void mo12871b(long j) {
+        AbstractC1224e m20503Q = LaunchActivity.m20503Q();
+        if (m20503Q == null) {
+            return;
+        }
+        k9b createOverlayStoryViewer = m20503Q.createOverlayStoryViewer();
+        createOverlayStoryViewer.getClass();
+        createOverlayStoryViewer.m14241H(getContext(), j, c3b.m3135a(this.f32906P.f35898d.f49155r));
     }
 }

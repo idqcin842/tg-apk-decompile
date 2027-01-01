@@ -1,60 +1,65 @@
 package p000;
 
-import android.app.Activity;
-import android.view.View;
-import org.telegram.messenger.AbstractApplicationC1159a;
-import org.telegram.p006ui.LaunchActivity;
-import org.telegram.tgnet.TLRPC;
+import android.content.Context;
+import java.util.concurrent.LinkedBlockingDeque;
+import java.util.concurrent.ThreadPoolExecutor;
+import java.util.concurrent.TimeUnit;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class xh0 implements View.OnClickListener {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class xh0 implements gu3 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f83800a = 0;
+    public final Context f86015a;
 
-    /* renamed from: b */
-    public final /* synthetic */ yh0 f83801b;
-
-    public /* synthetic */ xh0(yh0 yh0Var) {
-        this.f83801b = yh0Var;
-    }
-
-    @Override // android.view.View.OnClickListener
-    public final void onClick(View view) {
-        byte b = this.f83800a;
-        yh0 yh0Var = this.f83801b;
+    public xh0(Context context, byte b) {
         switch (b) {
-            case 0:
-                int i = yh0Var.f87174w + 1;
-                yh0Var.f87174w = i;
-                if (i >= 10) {
-                    yh0Var.setVisibility(8);
-                    gba.f21989e1 = null;
-                    gba.m8857y();
-                    break;
-                }
+            case 1:
+                this.f86015a = context.getApplicationContext();
                 break;
             default:
-                AbstractApplicationC1159a.m18190r();
-                if (AbstractApplicationC1159a.f50187a.m18193a(yh0Var.getContext())) {
-                    TLRPC.TL_help_appUpdate tL_help_appUpdate = yh0Var.f87171n;
-                    if (!(tL_help_appUpdate.document instanceof TLRPC.TL_document)) {
-                        if (tL_help_appUpdate.url != null) {
-                            kx0.m14490u(yh0Var.getContext(), yh0Var.f87171n.url);
-                            break;
-                        }
-                    } else if (!AbstractApplicationC1159a.f50187a.mo17931t((Activity) yh0Var.getContext(), yh0Var.f87171n.document)) {
-                        b84.m2447H(yh0Var.f87173s).m2478Z(yh0Var.f87171n.document, "update", 3, 1);
-                        yh0Var.m31591a(true);
-                        break;
-                    }
-                }
+                context.getClass();
+                this.f86015a = context;
                 break;
         }
     }
 
-    public /* synthetic */ xh0(yh0 yh0Var, LaunchActivity launchActivity) {
-        this.f83801b = yh0Var;
+    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
+    /* JADX WARN: Code restructure failed: missing block: B:30:0x0068, code lost:
+    
+        if (android.os.Build.VERSION.SDK_INT >= 26) goto L37;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:32:0x006f, code lost:
+    
+        if (android.os.Build.VERSION.SDK_INT >= 34) goto L37;
+     */
+    /* renamed from: b */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public static int m31981b(nl4 nl4Var) {
+        String str = nl4Var.f47420t;
+        if (str == null || !zd7.m34037k(str)) {
+            return kx8.m14944b(0, 0, 0, 0);
+        }
+        String str2 = nl4Var.f47420t;
+        str2.getClass();
+        switch (str2) {
+            case "image/jpeg":
+            case "image/webp":
+            case "image/bmp":
+            case "image/png":
+                return kx8.m14944b(4, 0, 0, 0);
+        }
+        return kx8.m14944b(1, 0, 0, 0);
+    }
+
+    @Override // p000.gu3
+    /* renamed from: a */
+    public final void mo9274a(e5h e5hVar) {
+        bp2 bp2Var = new bp2("EmojiCompatInitializer", (byte) 0);
+        ThreadPoolExecutor threadPoolExecutor = new ThreadPoolExecutor(0, 1, 15L, TimeUnit.SECONDS, new LinkedBlockingDeque(), bp2Var);
+        threadPoolExecutor.allowCoreThreadTimeOut(true);
+        threadPoolExecutor.execute(new y83((Object) this, (Object) e5hVar, (Object) threadPoolExecutor, (byte) 18));
     }
 }

@@ -1,17 +1,17 @@
 .class public final Lcom/google/android/play/core/integrity/bu;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lf1d;
+.implements Liqf;
 
 
 # instance fields
-.field private final a:Lj1d;
+.field private final a:Lmqf;
 
 
 # direct methods
-.method public constructor <init>(Lj1d;)V
+.method public constructor <init>(Lmqf;)V
     .locals 0
 
     .line 1
@@ -20,7 +20,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lcom/google/android/play/core/integrity/bu;->a:Lj1d;
+    iput-object p1, p0, Lcom/google/android/play/core/integrity/bu;->a:Lmqf;
 
     .line 5
     .line 6
@@ -33,11 +33,11 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/play/core/integrity/bu;->a:Lj1d;
+    iget-object p0, p0, Lcom/google/android/play/core/integrity/bu;->a:Lmqf;
 
     .line 2
     .line 3
-    invoke-interface {p0}, Lj1d;->a()Ljava/lang/Object;
+    invoke-interface {p0}, Lmqf;->a()Ljava/lang/Object;
 
     .line 4
     .line 5

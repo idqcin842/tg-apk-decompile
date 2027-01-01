@@ -1,120 +1,160 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.text.style.ReplacementSpan;
-import android.view.View;
+import java.io.ByteArrayOutputStream;
+import org.telegram.p006ui.Dictation.DictationLid;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class d76 extends ReplacementSpan {
+public final class d76 {
 
     /* renamed from: a */
-    public final int f11564a;
-
-    /* renamed from: b */
-    public View f11565b;
+    public final int f11284a;
 
     /* renamed from: c */
-    public final a76 f11566c;
+    public int f11286c;
 
     /* renamed from: d */
-    public final int f11567d;
+    public sj3 f11287d;
 
     /* renamed from: e */
-    public float f11568e;
+    public long f11288e;
 
     /* renamed from: f */
-    public float f11569f;
+    public long f11289f;
+
+    /* renamed from: g */
+    public int f11290g;
 
     /* renamed from: h */
-    public float f11570h;
+    public int f11291h;
+
+    /* renamed from: i */
+    public boolean f11292i;
+
+    /* renamed from: k */
+    public String f11294k;
+
+    /* renamed from: l */
+    public int f11295l;
+
+    /* renamed from: m */
+    public String f11296m;
 
     /* renamed from: n */
-    public boolean f11571n;
+    public int f11297n;
+
+    /* renamed from: o */
+    public int f11298o;
 
     /* renamed from: r */
-    public boolean f11572r;
+    public int f11301r;
 
-    public d76(View view, int i, int i2, ckb ckbVar) {
-        this.f11568e = 1.0f;
-        this.f11569f = -1.0f;
-        this.f11570h = 1.0f;
-        this.f11571n = false;
-        this.f11565b = view;
-        this.f11564a = i;
-        this.f11567d = i2;
-        a76 a76Var = new a76(ckbVar);
-        this.f11566c = a76Var;
-        a76Var.m431j(4.0f);
+    /* renamed from: s */
+    public int f11302s;
+
+    /* renamed from: t */
+    public int f11303t;
+
+    /* renamed from: u */
+    public boolean f11304u;
+
+    /* renamed from: v */
+    public boolean f11305v;
+
+    /* renamed from: w */
+    public int f11306w;
+
+    /* renamed from: x */
+    public final /* synthetic */ e76 f11307x;
+
+    /* renamed from: b */
+    public final byte[] f11285b = new byte[aa1.AUDIO_CONTENT_SAMPLING_RATE];
+
+    /* renamed from: j */
+    public String f11293j = "";
+
+    /* renamed from: p */
+    public final ByteArrayOutputStream f11299p = new ByteArrayOutputStream();
+
+    /* renamed from: q */
+    public final ByteArrayOutputStream f11300q = new ByteArrayOutputStream();
+
+    public d76(e76 e76Var, int i) {
+        this.f11307x = e76Var;
+        this.f11284a = i;
     }
 
     /* renamed from: a */
-    public final void m5058a(int i, int i2) {
-        this.f11572r = false;
-        Integer valueOf = Integer.valueOf(i);
-        a76 a76Var = this.f11566c;
-        a76Var.f559o = valueOf;
-        a76Var.f560p = Integer.valueOf(i2);
+    public final void m4630a() {
+        ByteArrayOutputStream byteArrayOutputStream = this.f11299p;
+        if (this.f11302s < 0 || this.f11304u || this.f11287d == null || DictationLid.f54436c == 0) {
+            return;
+        }
+        int size = byteArrayOutputStream.size();
+        if (size - this.f11303t >= 16000) {
+            this.f11303t = size;
+            this.f11304u = true;
+            int i = this.f11301r;
+            DictationLid.m20467j(DictationLid.f54446m[this.f11302s], new C0983ki((Object) this, i, (byte) 12), null, byteArrayOutputStream.toByteArray());
+        }
     }
 
-    @Override // android.text.style.ReplacementSpan
-    public final void draw(Canvas canvas, CharSequence charSequence, int i, int i2, float f, int i3, int i4, int i5, Paint paint) {
-        View view;
-        boolean z = this.f11571n;
-        int i6 = this.f11564a;
-        if (z && (view = this.f11565b) != null && view.getMeasuredWidth() > 0) {
-            i6 = ((this.f11565b.getMeasuredWidth() - this.f11565b.getPaddingLeft()) - this.f11565b.getPaddingRight()) - i6;
-        }
-        float f2 = this.f11569f;
-        a76 a76Var = this.f11566c;
-        if (f2 > 0.0f) {
-            float f3 = (i3 + i5) / 2.0f;
-            int i7 = (int) f;
-            float f4 = f2 / 2.0f;
-            a76Var.setBounds(i7, (int) (f3 - f4), i6 + i7, (int) (f4 + f3));
+    /* renamed from: b */
+    public final void m4631b() {
+        d76 d76Var;
+        if (this.f11293j.isEmpty()) {
+            d76Var = this;
         } else {
-            int i8 = (int) f;
-            float m30595z = xf4.m30595z(1.0f, this.f11568e, ws6.m29766x(2.0f, i5, i3) / 2.0f, i3);
-            float f5 = this.f11567d;
-            a76Var.setBounds(i8, (int) (m30595z + f5), i6 + i8, (int) (((i5 - AbstractC1097nl.m16645M(2.0f)) - ((1.0f - this.f11568e) * (ws6.m29766x(2.0f, i5, i3) / 2.0f))) + f5));
+            d76Var = this;
+            AbstractC0361gm.m8909h3(new x31((Object) d76Var, this.f11289f, (Object) this.f11293j, true, (byte) 2));
+            d76Var.f11293j = "";
         }
-        if (this.f11572r && paint != null) {
-            int color = paint.getColor();
-            a76Var.m427f(gkb.m9639r1(0.1f, color), gkb.m9639r1(0.25f, color));
+        e76 e76Var = d76Var.f11307x;
+        long j = e76Var.f14543f;
+        e76Var.f14543f = 1 + j;
+        d76Var.f11289f = j;
+        d76Var.f11300q.reset();
+    }
+
+    /* renamed from: c */
+    public final void m4632c(int i, int i2, byte[] bArr) {
+        ByteArrayOutputStream byteArrayOutputStream = this.f11300q;
+        ByteArrayOutputStream byteArrayOutputStream2 = this.f11299p;
+        if (this.f11302s < 0 || DictationLid.f54436c == 0) {
+            return;
         }
-        a76Var.setAlpha((int) ((paint == null ? zk7.f90703d4 : paint.getAlpha()) * this.f11570h));
-        a76Var.draw(canvas);
-        View view2 = this.f11565b;
-        if (view2 != null) {
-            view2.invalidate();
+        if (byteArrayOutputStream2.size() <= 1920000) {
+            byteArrayOutputStream2.write(bArr, i, i2);
+            byteArrayOutputStream.write(bArr, i, i2);
+        } else {
+            this.f11302s = -1;
+            byteArrayOutputStream2.reset();
+            byteArrayOutputStream.reset();
         }
     }
 
-    @Override // android.text.style.ReplacementSpan
-    public final int getSize(Paint paint, CharSequence charSequence, int i, int i2, Paint.FontMetricsInt fontMetricsInt) {
-        View view;
-        Paint.FontMetrics fontMetrics = paint.getFontMetrics();
-        if (fontMetricsInt != null) {
-            fontMetricsInt.ascent = (int) fontMetrics.ascent;
-            fontMetricsInt.bottom = (int) fontMetrics.bottom;
-            fontMetricsInt.descent = (int) fontMetrics.descent;
-            fontMetricsInt.leading = (int) fontMetrics.leading;
-            fontMetricsInt.top = (int) fontMetrics.top;
+    /* renamed from: d */
+    public final void m4633d(int i, int i2, byte[] bArr) {
+        byte[] bArr2 = this.f11285b;
+        if (i2 >= 16000) {
+            System.arraycopy(bArr, (i + i2) - aa1.AUDIO_CONTENT_SAMPLING_RATE, bArr2, 0, aa1.AUDIO_CONTENT_SAMPLING_RATE);
+            this.f11286c = aa1.AUDIO_CONTENT_SAMPLING_RATE;
+        } else {
+            int min = Math.min(this.f11286c, 16000 - i2);
+            System.arraycopy(bArr2, this.f11286c - min, bArr2, 0, min);
+            System.arraycopy(bArr, i, bArr2, min, i2);
+            this.f11286c = min + i2;
         }
-        boolean z = this.f11572r;
-        a76 a76Var = this.f11566c;
-        if (z || (a76Var.f559o == null && a76Var.f560p == null)) {
-            this.f11572r = true;
-            int color = paint.getColor();
-            a76Var.m427f(gkb.m9639r1(0.1f, color), gkb.m9639r1(0.25f, color));
-        }
-        boolean z2 = this.f11571n;
-        int i3 = this.f11564a;
-        return (!z2 || (view = this.f11565b) == null || view.getMeasuredWidth() <= 0) ? i3 : ((this.f11565b.getMeasuredWidth() - this.f11565b.getPaddingLeft()) - this.f11565b.getPaddingRight()) - i3;
     }
 
-    public d76(int i, View view) {
-        this(view, i, AbstractC1097nl.m16645M(2.0f), null);
+    /* renamed from: e */
+    public final void m4634e() {
+        this.f11301r++;
+        this.f11299p.reset();
+        this.f11300q.reset();
+        this.f11302s = this.f11307x.f14540c ? 0 : -1;
+        this.f11303t = 0;
+        this.f11298o = 0;
+        this.f11305v = false;
     }
 }

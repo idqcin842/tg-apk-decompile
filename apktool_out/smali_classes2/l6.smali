@@ -1,217 +1,174 @@
 .class public final Ll6;
-.super Landroid/view/ViewOutlineProvider;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field private final a:Landroid/graphics/Path;
+.field public final synthetic a:Z
+
+.field public final synthetic b:Lorg/telegram/ui/ActionBar/e;
+
+.field public final synthetic c:Lorg/telegram/ui/ActionBar/e;
+
+.field public final synthetic d:Z
+
+.field public final synthetic e:Lorg/telegram/ui/ActionBar/ActionBarLayout;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 1
+.method public constructor <init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;ZLorg/telegram/ui/ActionBar/e;Lorg/telegram/ui/ActionBar/e;Z)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Landroid/view/ViewOutlineProvider;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    new-instance v0, Landroid/graphics/Path;
+    iput-object p1, p0, Ll6;->e:Lorg/telegram/ui/ActionBar/ActionBarLayout;
 
     .line 5
     .line 6
-    invoke-direct {v0}, Landroid/graphics/Path;-><init>()V
+    iput-boolean p2, p0, Ll6;->a:Z
 
     .line 7
     .line 8
-    .line 9
-    iput-object v0, p0, Ll6;->a:Landroid/graphics/Path;
+    iput-object p3, p0, Ll6;->b:Lorg/telegram/ui/ActionBar/e;
 
+    .line 9
     .line 10
+    iput-object p4, p0, Ll6;->c:Lorg/telegram/ui/ActionBar/e;
+
     .line 11
+    .line 12
+    iput-boolean p5, p0, Ll6;->d:Z
+
+    .line 13
+    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final getOutline(Landroid/view/View;Landroid/graphics/Outline;)V
-    .locals 10
+.method public final run()V
+    .locals 4
 
     .line 1
-    const/high16 v0, 0x41e80000    # 29.0f
+    iget-object v0, p0, Ll6;->e:Lorg/telegram/ui/ActionBar/ActionBarLayout;
 
     .line 2
     .line 3
-    invoke-static {v0}, Lnl;->M(F)I
+    iget-object v1, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d:Ljava/lang/Runnable;
 
     .line 4
     .line 5
-    .line 6
-    move-result v0
+    if-ne v1, p0, :cond_3
 
+    .line 6
     .line 7
-    int-to-float v0, v0
+    const/4 v1, 0x0
 
     .line 8
-    const/high16 v1, 0x41400000    # 12.0f
+    iput-object v1, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d:Ljava/lang/Runnable;
 
     .line 9
     .line 10
-    invoke-static {v1}, Lnl;->M(F)I
+    iget-boolean v1, p0, Ll6;->a:Z
 
     .line 11
     .line 12
-    .line 13
-    move-result v1
+    if-eqz v1, :cond_1
 
+    .line 13
     .line 14
-    int-to-float v1, v1
+    const/4 v1, 0x0
 
     .line 15
-    const/16 v2, 0x8
+    iget-object v2, p0, Ll6;->b:Lorg/telegram/ui/ActionBar/e;
 
     .line 16
     .line 17
-    new-array v8, v2, [F
+    if-eqz v2, :cond_0
 
     .line 18
     .line 19
-    const/4 v2, 0x0
+    invoke-virtual {v2, v1, v1}, Lorg/telegram/ui/ActionBar/e;->onTransitionAnimationStart(ZZ)V
 
     .line 20
-    aput v0, v8, v2
-
     .line 21
     .line 22
-    const/4 v2, 0x1
+    :cond_0
+    iget-object v2, p0, Ll6;->c:Lorg/telegram/ui/ActionBar/e;
 
     .line 23
-    aput v0, v8, v2
-
     .line 24
+    const/4 v3, 0x1
+
     .line 25
-    const/4 v2, 0x2
+    invoke-virtual {v2, v3, v1}, Lorg/telegram/ui/ActionBar/e;->onTransitionAnimationStart(ZZ)V
 
     .line 26
-    aput v0, v8, v2
-
     .line 27
     .line 28
-    const/4 v2, 0x3
+    iget-boolean p0, p0, Ll6;->d:Z
 
     .line 29
-    aput v0, v8, v2
-
     .line 30
+    invoke-virtual {v0, v3, v3, p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->f0(ZZZ)V
+
     .line 31
-    const/4 v0, 0x4
-
     .line 32
-    aput v1, v8, v0
-
     .line 33
+    return-void
+
     .line 34
-    const/4 v0, 0x5
+    :cond_1
+    iget-object p0, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e:Ljava/lang/Runnable;
 
     .line 35
-    aput v1, v8, v0
-
     .line 36
-    .line 37
-    const/4 v0, 0x6
+    if-eqz p0, :cond_3
 
+    .line 37
     .line 38
-    aput v1, v8, v0
+    invoke-static {p0}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 39
     .line 40
-    const/4 v0, 0x7
-
     .line 41
-    aput v1, v8, v0
+    iget-boolean p0, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b1:Z
 
     .line 42
     .line 43
-    iget-object v0, p0, Ll6;->a:Landroid/graphics/Path;
+    iget-object v0, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e:Ljava/lang/Runnable;
 
     .line 44
     .line 45
-    invoke-virtual {v0}, Landroid/graphics/Path;->rewind()V
+    if-eqz p0, :cond_2
 
     .line 46
     .line 47
-    .line 48
-    iget-object v3, p0, Ll6;->a:Landroid/graphics/Path;
+    invoke-interface {v0}, Ljava/lang/Runnable;->run()V
 
+    .line 48
     .line 49
     .line 50
-    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
-
-    .line 51
-    .line 52
-    .line 53
-    move-result v0
-
-    .line 54
-    int-to-float v6, v0
-
-    .line 55
-    invoke-virtual {p1}, Landroid/view/View;->getHeight()I
-
-    .line 56
-    .line 57
-    .line 58
-    move-result p1
-
-    .line 59
-    int-to-float v7, p1
-
-    .line 60
-    sget-object v9, Landroid/graphics/Path$Direction;->CW:Landroid/graphics/Path$Direction;
-
-    .line 61
-    .line 62
-    const/4 v4, 0x0
-
-    .line 63
-    const/4 v5, 0x0
-
-    .line 64
-    invoke-virtual/range {v3 .. v9}, Landroid/graphics/Path;->addRoundRect(FFFF[FLandroid/graphics/Path$Direction;)V
-
-    .line 65
-    .line 66
-    .line 67
-    sget p1, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    .line 68
-    .line 69
-    iget-object p0, p0, Ll6;->a:Landroid/graphics/Path;
-
-    .line 70
-    .line 71
-    const/16 v0, 0x1e
-
-    .line 72
-    .line 73
-    if-lt p1, v0, :cond_0
-
-    .line 74
-    .line 75
-    invoke-virtual {p2, p0}, Landroid/graphics/Outline;->setPath(Landroid/graphics/Path;)V
-
-    .line 76
-    .line 77
-    .line 78
     return-void
 
-    .line 79
-    :cond_0
-    invoke-virtual {p2, p0}, Landroid/graphics/Outline;->setConvexPath(Landroid/graphics/Path;)V
+    .line 51
+    :cond_2
+    const-wide/16 v1, 0xc8
 
-    .line 80
-    .line 81
-    .line 82
+    .line 52
+    .line 53
+    invoke-static {v0, v1, v2}, Lgm;->i3(Ljava/lang/Runnable;J)V
+
+    .line 54
+    .line 55
+    .line 56
+    :cond_3
     return-void
 .end method

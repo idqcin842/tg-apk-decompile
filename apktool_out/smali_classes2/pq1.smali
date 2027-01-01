@@ -1,6 +1,6 @@
 .class public final synthetic Lpq1;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -9,13 +9,13 @@
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lfr1;
+.field public final synthetic b:Lbr1;
 
-.field public final synthetic c:Lw07;
+.field public final synthetic c:Lh27;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lfr1;Lw07;B)V
+.method public synthetic constructor <init>(Lbr1;Lh27;B)V
     .locals 0
 
     .line 1
@@ -23,11 +23,11 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lpq1;->b:Lfr1;
+    iput-object p1, p0, Lpq1;->b:Lbr1;
 
     .line 4
     .line 5
-    iput-object p2, p0, Lpq1;->c:Lw07;
+    iput-object p2, p0, Lpq1;->c:Lh27;
 
     .line 6
     .line 7
@@ -53,11 +53,11 @@
 
     .line 4
     .line 5
-    iget-object v2, v0, Lpq1;->c:Lw07;
+    iget-object v2, v0, Lpq1;->c:Lh27;
 
     .line 6
     .line 7
-    iget-object v0, v0, Lpq1;->b:Lfr1;
+    iget-object v0, v0, Lpq1;->b:Lbr1;
 
     .line 8
     .line 9
@@ -66,11 +66,11 @@
     .line 10
     .line 11
     .line 12
-    iget-object v0, v0, Lfr1;->a:Lvr1;
+    iget-object v0, v0, Lbr1;->a:Lpr1;
 
     .line 13
     .line 14
-    invoke-virtual {v0}, Lvr1;->r5()Z
+    invoke-virtual {v0}, Lpr1;->y5()Z
 
     .line 15
     .line 16
@@ -82,7 +82,7 @@
 
     .line 19
     .line 20
-    invoke-virtual {v2}, Lw07;->C0()Ljava/lang/String;
+    invoke-virtual {v2}, Lh27;->F0()Ljava/lang/String;
 
     .line 21
     .line 22
@@ -90,15 +90,15 @@
     move-result-object v3
 
     .line 24
-    iget-wide v4, v0, Lvr1;->l6:J
+    iget-wide v4, v0, Lpr1;->q6:J
 
     .line 25
     .line 26
-    iget-object v6, v0, Lvr1;->F5:Lw07;
+    iget-object v6, v0, Lpr1;->K5:Lh27;
 
     .line 27
     .line 28
-    iget-object v7, v0, Lvr1;->m4:Lw07;
+    iget-object v7, v0, Lpr1;->q4:Lh27;
 
     .line 29
     .line 30
@@ -134,7 +134,7 @@
     const/4 v15, 0x0
 
     .line 42
-    invoke-static/range {v3 .. v17}, Lf5a;->b(Ljava/lang/String;JLw07;Lw07;Lorg/telegram/tgnet/TLRPC$WebPage;ZLjava/util/ArrayList;Lorg/telegram/tgnet/TLRPC$ReplyMarkup;Ljava/util/HashMap;ZIILs07;Z)Lf5a;
+    invoke-static/range {v3 .. v17}, Lf6a;->c(Ljava/lang/String;JLh27;Lh27;Lbrc;ZLjava/util/ArrayList;Lorg/telegram/tgnet/TLRPC$ReplyMarkup;Ljava/util/HashMap;ZIILd27;Z)Lf6a;
 
     .line 43
     .line 44
@@ -142,7 +142,7 @@
     move-result-object v1
 
     .line 46
-    invoke-virtual {v0}, Lvr1;->X6()Ls2a;
+    invoke-virtual {v0}, Lpr1;->h7()Lr3a;
 
     .line 47
     .line 48
@@ -150,11 +150,11 @@
     move-result-object v2
 
     .line 50
-    iput-object v2, v1, Lf5a;->K:Ls2a;
+    iput-object v2, v1, Lf6a;->K:Lr3a;
 
     .line 51
     .line 52
-    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getSendMessagesHelper()Lh5a;
+    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getSendMessagesHelper()Lh6a;
 
     .line 53
     .line 54
@@ -162,7 +162,7 @@
     move-result-object v0
 
     .line 56
-    invoke-virtual {v0, v1}, Lh5a;->q0(Lf5a;)V
+    invoke-virtual {v0, v1}, Lh6a;->q0(Lf6a;)V
 
     .line 57
     .line 58
@@ -172,11 +172,11 @@
 
     .line 60
     :pswitch_0
-    iget-object v0, v0, Lfr1;->a:Lvr1;
+    iget-object v0, v0, Lbr1;->a:Lpr1;
 
     .line 61
     .line 62
-    invoke-virtual {v2}, Lw07;->f1()I
+    invoke-virtual {v2}, Lh27;->j1()I
 
     .line 63
     .line 64
@@ -184,14 +184,14 @@
     move-result v1
 
     .line 66
-    iput v1, v0, Lvr1;->uc:I
+    iput v1, v0, Lpr1;->Gc:I
 
     .line 67
     .line 68
     const/4 v1, 0x0
 
     .line 69
-    iput v1, v0, Lvr1;->vc:I
+    iput v1, v0, Lpr1;->Hc:I
 
     .line 70
     .line 71
@@ -199,16 +199,16 @@
 
     .line 72
     :pswitch_1
-    iget-object v1, v0, Lfr1;->a:Lvr1;
+    iget-object v1, v0, Lbr1;->a:Lpr1;
 
     .line 73
     .line 74
-    invoke-virtual {v1}, Lvr1;->i6()V
+    invoke-virtual {v1}, Lpr1;->o6()V
 
     .line 75
     .line 76
     .line 77
-    iget-object v3, v1, Lvr1;->N3:Lorg/telegram/ui/Components/UndoView;
+    iget-object v3, v1, Lpr1;->R3:Lorg/telegram/ui/Components/UndoView;
 
     .line 78
     .line 79
@@ -216,7 +216,7 @@
 
     .line 80
     .line 81
-    iget-object v4, v1, Lvr1;->a0:Lio1;
+    iget-object v4, v1, Lpr1;->e0:Ljo1;
 
     .line 82
     .line 83
@@ -232,7 +232,7 @@
 
     .line 88
     .line 89
-    iget-object v1, v1, Lvr1;->T:Llo1;
+    iget-object v1, v1, Lpr1;->X:Lmo1;
 
     .line 90
     .line 91
@@ -268,7 +268,7 @@
 
     .line 104
     :goto_1
-    invoke-virtual {v2}, Lw07;->C0()Ljava/lang/String;
+    invoke-virtual {v2}, Lh27;->F0()Ljava/lang/String;
 
     .line 105
     .line 106
@@ -283,7 +283,7 @@
     const/4 v1, 0x2
 
     .line 111
-    invoke-direct {v10, v0, v2, v1}, Lpq1;-><init>(Lfr1;Lw07;B)V
+    invoke-direct {v10, v0, v2, v1}, Lpq1;-><init>(Lbr1;Lh27;B)V
 
     .line 112
     .line 113

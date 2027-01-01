@@ -1,113 +1,66 @@
 package p000;
 
-import java.util.Iterator;
+import android.graphics.Canvas;
+import android.graphics.ColorFilter;
+import android.graphics.Path;
+import android.graphics.Rect;
+import android.graphics.RectF;
+import android.graphics.drawable.Drawable;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class t7e extends b5e {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class t7e extends Drawable {
 
-    /* renamed from: F */
-    public static final Object[] f69594F;
+    /* renamed from: b */
+    public final float[] f71419b;
 
-    /* renamed from: G */
-    public static final t7e f69595G;
+    /* renamed from: a */
+    private Path f71418a = new Path();
 
-    /* renamed from: E */
-    public final transient int f69596E;
+    /* renamed from: c */
+    public boolean f71420c = true;
 
-    /* renamed from: s */
-    public final transient Object[] f69597s;
-
-    /* renamed from: w */
-    public final transient int f69598w;
-
-    /* renamed from: x */
-    public final transient Object[] f69599x;
-
-    /* renamed from: y */
-    public final transient int f69600y;
-
-    static {
-        Object[] objArr = new Object[0];
-        f69594F = objArr;
-        f69595G = new t7e(0, 0, 0, objArr, objArr);
+    public t7e(float f, float f2, float f3, float f4) {
+        this.f71419b = new float[]{r2, r2, r2, r2, r2, r2, r2, r2};
+        float m8796M = AbstractC0361gm.m8796M(f);
+        float m8796M2 = AbstractC0361gm.m8796M(f2);
+        float m8796M3 = AbstractC0361gm.m8796M(f3);
+        float m8796M4 = AbstractC0361gm.m8796M(f4);
     }
 
-    public t7e(int i, int i2, int i3, Object[] objArr, Object[] objArr2) {
-        super((byte) 5);
-        this.f69597s = objArr;
-        this.f69598w = i;
-        this.f69599x = objArr2;
-        this.f69600y = i2;
-        this.f69596E = i3;
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final boolean contains(Object obj) {
-        if (obj != null) {
-            Object[] objArr = this.f69599x;
-            if (objArr.length != 0) {
-                int m10016a = h1f.m10016a(obj.hashCode());
-                while (true) {
-                    int i = m10016a & this.f69600y;
-                    Object obj2 = objArr[i];
-                    if (obj2 == null) {
-                        return false;
-                    }
-                    if (obj2.equals(obj)) {
-                        return true;
-                    }
-                    m10016a = i + 1;
-                }
-            }
+    @Override // android.graphics.drawable.Drawable
+    public final void draw(Canvas canvas) {
+        if (this.f71420c) {
+            this.f71420c = false;
+            this.f71418a.reset();
+            RectF rectF = AbstractC0361gm.f23037P;
+            rectF.set(getBounds());
+            this.f71418a.addRoundRect(rectF, this.f71419b, Path.Direction.CW);
         }
-        return false;
+        canvas.drawPath(this.f71418a, w7e.f82129z);
     }
 
-    @Override // p000.b5e, java.util.Collection, java.util.Set
-    public final int hashCode() {
-        return this.f69598w;
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.Set
-    public final Iterator iterator() {
-        f4e f4eVar = this.f4589n;
-        if (f4eVar == null) {
-            f4eVar = f4e.m7196z(this.f69596E, this.f69597s);
-            this.f4589n = f4eVar;
-        }
-        return f4eVar.listIterator(0);
-    }
-
-    @Override // p000.y0d
-    /* renamed from: p */
-    public final int mo3703p(Object[] objArr) {
-        Object[] objArr2 = this.f69597s;
-        int i = this.f69596E;
-        System.arraycopy(objArr2, 0, objArr, 0, i);
-        return i;
-    }
-
-    @Override // p000.y0d
-    /* renamed from: q */
-    public final int mo6749q() {
-        return this.f69596E;
-    }
-
-    @Override // p000.y0d
-    /* renamed from: s */
-    public final int mo2557s() {
+    @Override // android.graphics.drawable.Drawable
+    public final int getOpacity() {
         return 0;
     }
 
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final int size() {
-        return this.f69596E;
+    @Override // android.graphics.drawable.Drawable
+    public final void onBoundsChange(Rect rect) {
+        this.f71420c = true;
     }
 
-    @Override // p000.y0d
-    /* renamed from: x */
-    public final Object[] mo25552x() {
-        return this.f69597s;
+    @Override // android.graphics.drawable.Drawable
+    public final void setAlpha(int i) {
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void setColorFilter(ColorFilter colorFilter) {
+    }
+
+    public t7e(float f, float f2) {
+        this.f71419b = new float[]{r2, r2, r2, r2, r2, r2, r2, r2};
+        float m8796M = AbstractC0361gm.m8796M(f);
+        float m8796M2 = AbstractC0361gm.m8796M(f2);
     }
 }

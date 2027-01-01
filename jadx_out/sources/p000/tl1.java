@@ -1,93 +1,84 @@
 package p000;
 
-import android.content.Context;
-import android.view.View;
-import androidx.recyclerview.widget.RecyclerView;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class tl1 implements n8c {
+public final /* synthetic */ class tl1 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f70749a;
+    public final /* synthetic */ byte f72581a;
 
     /* renamed from: b */
-    public final /* synthetic */ Object f70750b;
+    public final /* synthetic */ pr1 f72582b;
 
     /* renamed from: c */
-    public final /* synthetic */ Object f70751c;
+    public final /* synthetic */ int f72583c;
 
-    public /* synthetic */ tl1(Object obj, Object obj2, byte b) {
-        this.f70749a = b;
-        this.f70750b = obj;
-        this.f70751c = obj2;
+    /* renamed from: d */
+    public final /* synthetic */ TLObject f72584d;
+
+    /* renamed from: e */
+    public final /* synthetic */ TLRPC.TL_error f72585e;
+
+    /* renamed from: f */
+    public final /* synthetic */ int f72586f;
+
+    /* renamed from: h */
+    public final /* synthetic */ h27 f72587h;
+
+    /* renamed from: n */
+    public final /* synthetic */ vmd f72588n;
+
+    /* renamed from: r */
+    public final /* synthetic */ kjb f72589r;
+
+    /* renamed from: s */
+    public final /* synthetic */ int f72590s;
+
+    /* renamed from: w */
+    public final /* synthetic */ h27 f72591w;
+
+    public /* synthetic */ tl1(pr1 pr1Var, int i, TLObject tLObject, TLRPC.TL_error tL_error, int i2, h27 h27Var, vmd vmdVar, kjb kjbVar, int i3, h27 h27Var2, byte b) {
+        this.f72581a = b;
+        this.f72582b = pr1Var;
+        this.f72583c = i;
+        this.f72584d = tLObject;
+        this.f72585e = tL_error;
+        this.f72586f = i2;
+        this.f72587h = h27Var;
+        this.f72588n = vmdVar;
+        this.f72589r = kjbVar;
+        this.f72590s = i3;
+        this.f72591w = h27Var2;
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:20:0x0047  */
-    /* JADX WARN: Removed duplicated region for block: B:23:? A[RETURN, SYNTHETIC] */
-    @Override // p000.n8c
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final Object run() {
-        View view;
-        byte b = this.f70749a;
-        int i = 0;
-        Object obj = this.f70751c;
-        Object obj2 = this.f70750b;
-        switch (b) {
+    @Override // java.lang.Runnable
+    public final void run() {
+        switch (this.f72581a) {
             case 0:
-                return ((vr1) obj2).m28063E8((Context) obj);
-            case 1:
-                dya dyaVar = (dya) obj2;
-                pxa pxaVar = (pxa) obj;
-                int childCount = dyaVar.f13937T.getChildCount();
-                while (true) {
-                    dxa dxaVar = dyaVar.f13937T;
-                    if (i >= childCount) {
-                        dxaVar.setItemAnimator(null);
-                        dyaVar.f13915C0.m22992e();
-                        return null;
-                    }
-                    View childAt = dxaVar.getChildAt(i);
-                    if (childAt instanceof oxa) {
-                        oxa oxaVar = (oxa) childAt;
-                        if (oxaVar.f47193r == pxaVar) {
-                            return oxaVar;
-                        }
-                    }
-                    i++;
-                }
+                pr1 pr1Var = this.f72582b;
+                pr1Var.m23594G6(new tl1(pr1Var, this.f72583c, this.f72584d, this.f72585e, this.f72586f, this.f72587h, this.f72588n, this.f72589r, this.f72590s, this.f72591w, (byte) 1));
+                break;
             default:
-                p5c p5cVar = (p5c) obj2;
-                Object obj3 = ((g4c) obj).f20489H;
-                h49 h49Var = p5cVar.f56195d;
-                int i2 = 0;
-                while (true) {
-                    if (i2 < p5cVar.f56183E.size()) {
-                        g4c m21488G = p5cVar.m21488G(i2);
-                        if (m21488G == null || m21488G.f20489H != obj3) {
-                            i2++;
+                pr1 pr1Var2 = this.f72582b;
+                if (this.f72583c == pr1Var2.f60797vd) {
+                    pr1Var2.f60827xd = -1;
+                    TLObject tLObject = this.f72584d;
+                    if (tLObject == null) {
+                        if ("CHANNEL_PRIVATE".equals(this.f72585e.text)) {
+                            ra7.m25530n5(x96.m31732M0(2131752381, null), pr1Var2);
+                            pr1Var2.f60842yd = 0;
+                            pr1Var2.f60856zd = false;
+                            pr1Var2.f60155E0.mo12228n1();
+                            break;
                         }
                     } else {
-                        i2 = -1;
+                        pr1Var2.f60140Cd = (h1d) tLObject;
                     }
-                }
-                if (i2 != -1) {
-                    while (i < h49Var.getChildCount()) {
-                        view = h49Var.getChildAt(i);
-                        int m1530S = RecyclerView.m1530S(view);
-                        if (m1530S != -1 && m1530S == i2) {
-                            if (view instanceof bya) {
-                                return null;
-                            }
-                            return (bya) view;
-                        }
-                        i++;
-                    }
-                }
-                view = null;
-                if (view instanceof bya) {
+                    pr1Var2.m23795ab(pr1Var2.f60126Bd, pr1Var2.f60140Cd, this.f72586f, this.f72587h, this.f72588n, this.f72589r, this.f72590s, this.f72591w);
+                    break;
                 }
                 break;
         }

@@ -1,41 +1,33 @@
 package p000;
 
-import android.os.Handler;
-import android.os.Looper;
-import java.util.concurrent.Executor;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class q4c implements Executor {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class q4c extends TLObject {
 
     /* renamed from: a */
-    public static final q4c f58980a;
+    public static final /* synthetic */ int f61947a = 0;
+    public byte[] option;
+    public String text;
 
-    /* renamed from: b */
-    public static final Handler f58981b;
-
-    /* renamed from: c */
-    public static final /* synthetic */ q4c[] f58982c;
-
-    static {
-        q4c q4cVar = new q4c("INSTANCE", 0);
-        f58980a = q4cVar;
-        f58982c = new q4c[]{q4cVar};
-        f58981b = new Handler(Looper.getMainLooper());
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messageReportOption";
     }
 
-    public static q4c valueOf(String str) {
-        return (q4c) Enum.valueOf(q4c.class, str);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.text = inputSerializedData.readString(z);
+        this.option = inputSerializedData.readByteArray(z);
     }
 
-    public static q4c[] values() {
-        return (q4c[]) f58982c.clone();
-    }
-
-    @Override // java.util.concurrent.Executor
-    public final void execute(Runnable runnable) {
-        f58981b.post(runnable);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(2030298073);
+        outputSerializedData.writeString(this.text);
+        outputSerializedData.writeByteArray(this.option);
     }
 }

@@ -1,189 +1,409 @@
 .class public final Lmxe;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Llo7;
+.super Lpxe;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# static fields
-.field public static final a:Lmxe;
+# instance fields
+.field public d:Lpq;
+
+.field public e:F
+
+.field public f:Lpq;
+
+.field public g:F
+
+.field public h:F
+
+.field public i:F
+
+.field public j:F
+
+.field public k:F
+
+.field public l:Landroid/graphics/Paint$Cap;
+
+.field public m:Landroid/graphics/Paint$Join;
+
+.field public n:F
 
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 3
+# virtual methods
+.method public final a()Z
+    .locals 1
 
     .line 1
-    new-instance v0, Lmxe;
+    iget-object v0, p0, Lmxe;->f:Lpq;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {v0}, Lpq;->n()Z
 
     .line 4
     .line 5
     .line 6
-    sput-object v0, Lmxe;->a:Lmxe;
+    move-result v0
 
     .line 7
+    if-nez v0, :cond_0
+
     .line 8
-    new-instance v0, Lygd;
-
     .line 9
-    .line 10
-    const/4 v1, 0x1
+    iget-object p0, p0, Lmxe;->d:Lpq;
 
+    .line 10
     .line 11
-    invoke-direct {v0, v1}, Lygd;-><init>(I)V
+    invoke-virtual {p0}, Lpq;->n()Z
 
     .line 12
     .line 13
     .line 14
-    const-class v1, Lcjd;
+    move-result p0
 
     .line 15
-    .line 16
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
+    if-nez p0, :cond_0
 
+    .line 16
     .line 17
+    const/4 p0, 0x0
+
     .line 18
+    return p0
+
     .line 19
-    move-result-object v0
+    :cond_0
+    const/4 p0, 0x1
 
     .line 20
-    const/4 v2, 0x2
+    return p0
+.end method
 
+.method public final b([I)Z
+    .locals 5
+
+    .line 1
+    iget-object v0, p0, Lmxe;->f:Lpq;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lpq;->n()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v1
+
+    .line 7
+    const/4 v2, 0x1
+
+    .line 8
+    const/4 v3, 0x0
+
+    .line 9
+    if-eqz v1, :cond_0
+
+    .line 10
+    .line 11
+    iget-object v1, v0, Lpq;->d:Ljava/lang/Object;
+
+    .line 12
+    .line 13
+    check-cast v1, Landroid/content/res/ColorStateList;
+
+    .line 14
+    .line 15
+    invoke-virtual {v1}, Landroid/content/res/ColorStateList;->getDefaultColor()I
+
+    .line 16
+    .line 17
+    .line 18
+    move-result v4
+
+    .line 19
+    invoke-virtual {v1, p1, v4}, Landroid/content/res/ColorStateList;->getColorForState([II)I
+
+    .line 20
     .line 21
-    invoke-static {v0, v2}, Leqb;->t(Ljava/util/HashMap;I)Lygd;
-
     .line 22
-    .line 23
-    .line 24
-    move-result-object v0
+    move-result v1
 
+    .line 23
+    iget v4, v0, Lpq;->b:I
+
+    .line 24
     .line 25
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
+    if-eq v1, v4, :cond_0
 
     .line 26
     .line 27
-    .line 28
-    move-result-object v0
+    iput v1, v0, Lpq;->b:I
 
+    .line 28
     .line 29
-    const/4 v2, 0x3
+    move v0, v2
 
     .line 30
-    invoke-static {v0, v2}, Leqb;->t(Ljava/util/HashMap;I)Lygd;
+    goto :goto_0
 
     .line 31
-    .line 32
-    .line 33
-    move-result-object v0
+    :cond_0
+    move v0, v3
 
+    .line 32
+    :goto_0
+    iget-object p0, p0, Lmxe;->d:Lpq;
+
+    .line 33
     .line 34
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
+    invoke-virtual {p0}, Lpq;->n()Z
 
     .line 35
     .line 36
     .line 37
-    move-result-object v0
+    move-result v1
 
     .line 38
-    const/4 v2, 0x4
+    if-eqz v1, :cond_1
 
     .line 39
-    invoke-static {v0, v2}, Leqb;->t(Ljava/util/HashMap;I)Lygd;
-
     .line 40
+    iget-object v1, p0, Lpq;->d:Ljava/lang/Object;
+
     .line 41
     .line 42
-    move-result-object v0
+    check-cast v1, Landroid/content/res/ColorStateList;
 
     .line 43
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
-
     .line 44
+    invoke-virtual {v1}, Landroid/content/res/ColorStateList;->getDefaultColor()I
+
     .line 45
     .line 46
-    move-result-object v0
-
     .line 47
-    const/4 v2, 0x5
+    move-result v4
 
     .line 48
-    invoke-static {v0, v2}, Leqb;->t(Ljava/util/HashMap;I)Lygd;
+    invoke-virtual {v1, p1, v4}, Landroid/content/res/ColorStateList;->getColorForState([II)I
 
     .line 49
     .line 50
     .line 51
-    move-result-object v0
+    move-result p1
 
     .line 52
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
+    iget v1, p0, Lpq;->b:I
 
     .line 53
     .line 54
-    .line 55
-    move-result-object v0
+    if-eq p1, v1, :cond_1
 
+    .line 55
     .line 56
-    const/4 v2, 0x6
+    iput p1, p0, Lpq;->b:I
 
     .line 57
-    invoke-static {v0, v2}, Leqb;->t(Ljava/util/HashMap;I)Lygd;
-
     .line 58
+    goto :goto_1
+
     .line 59
+    :cond_1
+    move v2, v3
+
     .line 60
-    move-result-object v0
+    :goto_1
+    or-int/2addr v0, v2
 
     .line 61
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
-
-    .line 62
-    .line 63
-    .line 64
-    move-result-object v0
-
-    .line 65
-    invoke-static {v0}, Leqb;->x(Ljava/util/HashMap;)V
-
-    .line 66
-    .line 67
-    .line 68
-    return-void
+    return v0
 .end method
 
-
-# virtual methods
-.method public final synthetic a(Ljava/lang/Object;Ljava/lang/Object;)V
+.method public getFillAlpha()F
     .locals 0
 
     .line 1
-    if-nez p1, :cond_0
+    iget p0, p0, Lmxe;->h:F
 
     .line 2
     .line 3
-    check-cast p2, Lmo7;
+    return p0
+.end method
+
+.method public getFillColor()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lmxe;->f:Lpq;
+
+    .line 2
+    .line 3
+    iget p0, p0, Lpq;->b:I
 
     .line 4
     .line 5
-    const/4 p0, 0x0
+    return p0
+.end method
 
-    .line 6
-    throw p0
+.method public getStrokeAlpha()F
+    .locals 0
 
-    .line 7
-    :cond_0
-    new-instance p0, Ljava/lang/ClassCastException;
+    .line 1
+    iget p0, p0, Lmxe;->g:F
 
-    .line 8
-    .line 9
-    invoke-direct {p0}, Ljava/lang/ClassCastException;-><init>()V
+    .line 2
+    .line 3
+    return p0
+.end method
 
-    .line 10
-    .line 11
-    .line 12
-    throw p0
+.method public getStrokeColor()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lmxe;->d:Lpq;
+
+    .line 2
+    .line 3
+    iget p0, p0, Lpq;->b:I
+
+    .line 4
+    .line 5
+    return p0
+.end method
+
+.method public getStrokeWidth()F
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lmxe;->e:F
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public getTrimPathEnd()F
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lmxe;->j:F
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public getTrimPathOffset()F
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lmxe;->k:F
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public getTrimPathStart()F
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lmxe;->i:F
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public setFillAlpha(F)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lmxe;->h:F
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setFillColor(I)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lmxe;->f:Lpq;
+
+    .line 2
+    .line 3
+    iput p1, p0, Lpq;->b:I
+
+    .line 4
+    .line 5
+    return-void
+.end method
+
+.method public setStrokeAlpha(F)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lmxe;->g:F
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setStrokeColor(I)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lmxe;->d:Lpq;
+
+    .line 2
+    .line 3
+    iput p1, p0, Lpq;->b:I
+
+    .line 4
+    .line 5
+    return-void
+.end method
+
+.method public setStrokeWidth(F)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lmxe;->e:F
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setTrimPathEnd(F)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lmxe;->j:F
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setTrimPathOffset(F)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lmxe;->k:F
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setTrimPathStart(F)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lmxe;->i:F
+
+    .line 2
+    .line 3
+    return-void
 .end method

@@ -1,6 +1,6 @@
 .class public final Lro1;
-.super Lyb8;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lqd8;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # virtual methods
@@ -19,7 +19,7 @@
 
     .line 5
     .line 6
-    iget-object p0, p0, Lyb8;->e:Landroid/view/ViewGroup;
+    iget-object p0, p0, Lqd8;->e:Landroid/view/ViewGroup;
 
     .line 7
     .line 8
@@ -71,7 +71,7 @@
     float-to-int p6, p6
 
     .line 30
-    sget-object v0, Lnl;->P:Landroid/graphics/RectF;
+    sget-object v0, Lgm;->P:Landroid/graphics/RectF;
 
     .line 31
     .line 32
@@ -141,16 +141,16 @@
     const/4 p2, 0x1
 
     .line 62
-    iput-boolean p2, p0, Lg92;->bc:Z
+    iput-boolean p2, p0, Lg92;->lc:Z
 
     .line 63
     .line 64
-    invoke-virtual {p0, p1}, Lg92;->i1(Landroid/graphics/Canvas;)V
+    invoke-virtual {p0, p1}, Lg92;->l1(Landroid/graphics/Canvas;)V
 
     .line 65
     .line 66
     .line 67
-    invoke-virtual {p0}, Lg92;->G3()Z
+    invoke-virtual {p0}, Lg92;->Z3()Z
 
     .line 68
     .line 69
@@ -165,7 +165,7 @@
 
     .line 73
     .line 74
-    invoke-virtual {p0}, Lg92;->getCurrentMessagesGroup()Lr07;
+    invoke-virtual {p0}, Lg92;->getCurrentMessagesGroup()Lc27;
 
     .line 75
     .line 76
@@ -181,13 +181,13 @@
 
     .line 81
     .line 82
-    invoke-virtual {p0, p2, p1, p3}, Lg92;->z1(FLandroid/graphics/Canvas;Z)V
+    invoke-virtual {p0, p2, p1, p3}, Lg92;->C1(FLandroid/graphics/Canvas;Z)V
 
     .line 83
     .line 84
     .line 85
     :cond_0
-    iput-boolean p3, p0, Lg92;->bc:Z
+    iput-boolean p3, p0, Lg92;->lc:Z
 
     .line 86
     .line 87

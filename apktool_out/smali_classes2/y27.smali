@@ -1,109 +1,155 @@
-.class public final synthetic Ly27;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.class public final Ly27;
+.super Lg92;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Lf37;
-
-.field public final synthetic c:Lorg/telegram/tgnet/TLRPC$TL_error;
-
-.field public final synthetic d:Lorg/telegram/tgnet/TLObject;
+.field public final synthetic Ke:Lns;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lf37;Lorg/telegram/tgnet/TLRPC$TL_error;Lorg/telegram/tgnet/TLObject;B)V
+.method public constructor <init>(Lns;Landroid/content/Context;ILiv6;Ls7e;)V
     .locals 0
 
     .line 1
-    iput-byte p4, p0, Ly27;->a:B
+    iput-object p1, p0, Ly27;->Ke:Lns;
 
     .line 2
     .line 3
-    iput-object p1, p0, Ly27;->b:Lf37;
+    move-object p1, p2
 
     .line 4
+    move p2, p3
+
     .line 5
-    iput-object p2, p0, Ly27;->c:Lorg/telegram/tgnet/TLRPC$TL_error;
+    const/4 p3, 0x0
 
     .line 6
-    .line 7
-    iput-object p3, p0, Ly27;->d:Lorg/telegram/tgnet/TLObject;
+    invoke-direct/range {p0 .. p5}, Lg92;-><init>(Landroid/content/Context;IZLiv6;Ls7e;)V
 
+    .line 7
     .line 8
     .line 9
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 10
-    .line 11
-    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 3
+.method public final N3(Lh27;Lc27;ZZZZ)V
+    .locals 0
 
     .line 1
-    iget-byte v0, p0, Ly27;->a:B
+    invoke-super/range {p0 .. p6}, Lg92;->N3(Lh27;Lc27;ZZZZ)V
 
     .line 2
     .line 3
-    iget-object v1, p0, Ly27;->d:Lorg/telegram/tgnet/TLObject;
-
     .line 4
+    iget-object p1, p0, Ly27;->Ke:Lns;
+
     .line 5
-    iget-object v2, p0, Ly27;->c:Lorg/telegram/tgnet/TLRPC$TL_error;
-
     .line 6
+    iget-object p1, p1, Lns;->d:Ljava/lang/Object;
+
     .line 7
-    iget-object p0, p0, Ly27;->b:Lf37;
-
     .line 8
-    .line 9
-    packed-switch v0, :pswitch_data_0
+    check-cast p1, Lz27;
 
+    .line 9
     .line 10
+    sget p2, Lz27;->h0:I
+
     .line 11
     .line 12
-    invoke-virtual {p0, v1, v2}, Lf37;->f0(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
+    invoke-virtual {p1, p0}, Lz27;->h(Lg92;)V
 
     .line 13
     .line 14
     .line 15
     return-void
+.end method
+
+.method public final invalidate()V
+    .locals 0
+
+    .line 1
+    invoke-super {p0}, Lg92;->invalidate()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Ly27;->Ke:Lns;
+
+    .line 5
+    .line 6
+    iget-object p0, p0, Lns;->d:Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    check-cast p0, Lz27;
+
+    .line 9
+    .line 10
+    iget-object p0, p0, Lz27;->f:Ljv;
+
+    .line 11
+    .line 12
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    .line 13
+    .line 14
+    .line 15
+    return-void
+.end method
+
+.method public final invalidate(IIII)V
+    .locals 0
 
     .line 16
-    :pswitch_0
-    invoke-virtual {p0, v1, v2}, Lf37;->e0(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
+    invoke-super {p0, p1, p2, p3, p4}, Lg92;->invalidate(IIII)V
 
     .line 17
-    .line 18
-    .line 19
+    iget-object p0, p0, Ly27;->Ke:Lns;
+
+    iget-object p0, p0, Lns;->d:Ljava/lang/Object;
+
+    check-cast p0, Lz27;
+
+    iget-object p0, p0, Lz27;->f:Ljv;
+
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
     return-void
+.end method
 
-    .line 20
-    :pswitch_1
-    invoke-virtual {p0, v1, v2}, Lf37;->g0(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
+.method public final onLayout(ZIIII)V
+    .locals 0
 
-    .line 21
-    .line 22
-    .line 23
+    .line 1
+    invoke-super/range {p0 .. p5}, Lg92;->onLayout(ZIIII)V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p1, p0, Ly27;->Ke:Lns;
+
+    .line 5
+    .line 6
+    iget-object p1, p1, Lns;->d:Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    check-cast p1, Lz27;
+
+    .line 9
+    .line 10
+    sget p2, Lz27;->h0:I
+
+    .line 11
+    .line 12
+    invoke-virtual {p1, p0}, Lz27;->h(Lg92;)V
+
+    .line 13
+    .line 14
+    .line 15
     return-void
-
-    .line 24
-    nop
-
-    .line 25
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

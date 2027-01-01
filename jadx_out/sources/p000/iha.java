@@ -1,70 +1,79 @@
 package p000;
 
-import org.telegram.messenger.Utilities;
-import org.telegram.tgnet.p005tl.TL_account;
+import android.net.Uri;
+import android.os.Parcel;
+import android.os.Parcelable;
+import java.util.Arrays;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class iha implements Runnable {
+public final class iha extends AbstractC0005a4 {
+    public static final Parcelable.Creator<iha> CREATOR = new srf((byte) 24);
 
     /* renamed from: a */
-    public final /* synthetic */ byte f30073a;
+    public final String f30509a;
 
     /* renamed from: b */
-    public final /* synthetic */ kha f30074b;
+    public final String f30510b;
 
-    public /* synthetic */ iha(kha khaVar, byte b) {
-        this.f30073a = b;
-        this.f30074b = khaVar;
+    /* renamed from: c */
+    public final String f30511c;
+
+    /* renamed from: d */
+    public final String f30512d;
+
+    /* renamed from: e */
+    public final Uri f30513e;
+
+    /* renamed from: f */
+    public final String f30514f;
+
+    /* renamed from: h */
+    public final String f30515h;
+
+    /* renamed from: n */
+    public final String f30516n;
+
+    /* renamed from: r */
+    public final tw8 f30517r;
+
+    public iha(String str, String str2, String str3, String str4, Uri uri, String str5, String str6, String str7, tw8 tw8Var) {
+        chh.m3697h(str);
+        this.f30509a = str;
+        this.f30510b = str2;
+        this.f30511c = str3;
+        this.f30512d = str4;
+        this.f30513e = uri;
+        this.f30514f = str5;
+        this.f30515h = str6;
+        this.f30516n = str7;
+        this.f30517r = tw8Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f30073a;
-        kha khaVar = this.f30074b;
-        switch (b) {
-            case 0:
-                mha mhaVar = khaVar.f36866a;
-                if (mhaVar.m15645e()) {
-                    TL_account.inputSimBindDiagnosticEvent m14073a = khaVar.m14073a("background");
-                    if (!mhaVar.f42379g && mhaVar.m15645e()) {
-                        mhaVar.m15643c(m14073a);
-                        mhaVar.m15650j();
-                        break;
-                    }
-                }
-                break;
-            case 1:
-                khaVar.f36867b = null;
-                khaVar.f36868c = 0;
-                if (khaVar.f36869d != null) {
-                    Utilities.f50154d.m10677a(khaVar.f36869d);
-                    khaVar.f36869d = null;
-                }
-                mha mhaVar2 = khaVar.f36866a;
-                mhaVar2.f42381i = null;
-                mhaVar2.f42378f = 0;
-                mhaVar2.f42377e = 0;
-                if (!mhaVar2.f42379g) {
-                    mhaVar2.m15641a();
-                    break;
-                }
-                break;
-            case 2:
-                khaVar.f36869d = null;
-                mha mhaVar3 = khaVar.f36866a;
-                if (mhaVar3.m15645e()) {
-                    TL_account.inputSimBindDiagnosticEvent m14073a2 = khaVar.m14073a("subscription_changed");
-                    if (!mhaVar3.f42379g && mhaVar3.m15645e()) {
-                        mhaVar3.m15643c(m14073a2);
-                        mhaVar3.m15650j();
-                        break;
-                    }
-                }
-                break;
-            default:
-                khaVar.f36866a.f42381i = khaVar.m14073a("login");
-                break;
+    public final boolean equals(Object obj) {
+        if (!(obj instanceof iha)) {
+            return false;
         }
+        iha ihaVar = (iha) obj;
+        return fgh.m7029a(this.f30509a, ihaVar.f30509a) && fgh.m7029a(this.f30510b, ihaVar.f30510b) && fgh.m7029a(this.f30511c, ihaVar.f30511c) && fgh.m7029a(this.f30512d, ihaVar.f30512d) && fgh.m7029a(this.f30513e, ihaVar.f30513e) && fgh.m7029a(this.f30514f, ihaVar.f30514f) && fgh.m7029a(this.f30515h, ihaVar.f30515h) && fgh.m7029a(this.f30516n, ihaVar.f30516n) && fgh.m7029a(this.f30517r, ihaVar.f30517r);
+    }
+
+    public final int hashCode() {
+        return Arrays.hashCode(new Object[]{this.f30509a, this.f30510b, this.f30511c, this.f30512d, this.f30513e, this.f30514f, this.f30515h, this.f30516n, this.f30517r});
+    }
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14524l(parcel, 1, this.f30509a);
+        kjh.m14524l(parcel, 2, this.f30510b);
+        kjh.m14524l(parcel, 3, this.f30511c);
+        kjh.m14524l(parcel, 4, this.f30512d);
+        kjh.m14523k(parcel, 5, this.f30513e, i);
+        kjh.m14524l(parcel, 6, this.f30514f);
+        kjh.m14524l(parcel, 7, this.f30515h);
+        kjh.m14524l(parcel, 8, this.f30516n);
+        kjh.m14523k(parcel, 9, this.f30517r, i);
+        kjh.m14531s(parcel, m14530r);
     }
 }

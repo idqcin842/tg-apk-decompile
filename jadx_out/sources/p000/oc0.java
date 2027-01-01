@@ -1,51 +1,147 @@
 package p000;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class oc0 {
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.ColorFilter;
+import android.graphics.PorterDuff;
+import android.graphics.Rect;
+import android.graphics.drawable.Drawable;
+import org.telegram.messenger.web.R;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class oc0 extends Drawable implements Drawable.Callback {
+
+    /* renamed from: s */
+    public static int[] f50319s;
 
     /* renamed from: a */
-    public static final oc0 f48609a;
+    public final Context f50320a;
 
     /* renamed from: b */
-    public static final oc0 f48610b;
+    public final C1100no f50321b;
 
     /* renamed from: c */
-    public static final oc0 f48611c;
+    public Drawable f50322c;
 
     /* renamed from: d */
-    public static final oc0 f48612d;
+    public Drawable f50323d;
 
     /* renamed from: e */
-    public static final /* synthetic */ oc0[] f48613e;
+    public int f50324e;
 
-    static {
-        oc0 oc0Var = new oc0("AZTEC", 0);
-        f48609a = oc0Var;
-        oc0 oc0Var2 = new oc0("CODABAR", 1);
-        oc0 oc0Var3 = new oc0("CODE_39", 2);
-        oc0 oc0Var4 = new oc0("CODE_93", 3);
-        oc0 oc0Var5 = new oc0("CODE_128", 4);
-        f48610b = oc0Var5;
-        oc0 oc0Var6 = new oc0("DATA_MATRIX", 5);
-        oc0 oc0Var7 = new oc0("EAN_8", 6);
-        oc0 oc0Var8 = new oc0("EAN_13", 7);
-        oc0 oc0Var9 = new oc0("ITF", 8);
-        oc0 oc0Var10 = new oc0("MAXICODE", 9);
-        oc0 oc0Var11 = new oc0("PDF_417", 10);
-        f48611c = oc0Var11;
-        oc0 oc0Var12 = new oc0("QR_CODE", 11);
-        f48612d = oc0Var12;
-        f48613e = new oc0[]{oc0Var, oc0Var2, oc0Var3, oc0Var4, oc0Var5, oc0Var6, oc0Var7, oc0Var8, oc0Var9, oc0Var10, oc0Var11, oc0Var12, new oc0("RSS_14", 12), new oc0("RSS_EXPANDED", 13), new oc0("UPC_A", 14), new oc0("UPC_E", 15), new oc0("UPC_EAN_EXTENSION", 16)};
+    /* renamed from: f */
+    public int f50325f;
+
+    /* renamed from: h */
+    public int f50326h;
+
+    /* renamed from: n */
+    public int f50327n;
+
+    /* renamed from: r */
+    public int f50328r;
+
+    public oc0(Context context) {
+        this.f50320a = context;
+        C1100no c1100no = new C1100no(false, false, false);
+        this.f50321b = c1100no;
+        c1100no.m17838x(AbstractC0361gm.m8957r1("fonts/rcondensedbold.ttf"));
+        c1100no.m17828n(0.2f, 160L, b03.f3708h);
+        c1100no.m17837w(AbstractC0361gm.m8796M(10.0f));
+        c1100no.f47692b = 17;
+        c1100no.setCallback(this);
+        c1100no.f47684U = true;
+        if (f50319s != null) {
+            return;
+        }
+        f50319s = new int[]{R.drawable.profile_level1_inner, R.drawable.profile_level1_outer, R.drawable.profile_level2_inner, R.drawable.profile_level2_outer, R.drawable.profile_level3_inner, R.drawable.profile_level3_outer, R.drawable.profile_level4_inner, R.drawable.profile_level4_outer, R.drawable.profile_level5_inner, R.drawable.profile_level5_outer, R.drawable.profile_level6_inner, R.drawable.profile_level6_outer, R.drawable.profile_level7_inner, R.drawable.profile_level7_outer, R.drawable.profile_level8_inner, R.drawable.profile_level8_outer, R.drawable.profile_level9_inner, R.drawable.profile_level9_outer, R.drawable.profile_level10_inner, R.drawable.profile_level10_outer, R.drawable.profile_level20_inner, R.drawable.profile_level20_outer, R.drawable.profile_level30_inner, R.drawable.profile_level30_outer, R.drawable.profile_level40_inner, R.drawable.profile_level40_outer, R.drawable.profile_level50_inner, R.drawable.profile_level50_outer, R.drawable.profile_level60_inner, R.drawable.profile_level60_outer, R.drawable.profile_level70_inner, R.drawable.profile_level70_outer, R.drawable.profile_level80_inner, R.drawable.profile_level80_outer, R.drawable.profile_level90_inner, R.drawable.profile_level90_outer, R.drawable.profile_level_minus_inner, R.drawable.profile_level_minus_outer};
     }
 
-    public static oc0 valueOf(String str) {
-        return (oc0) Enum.valueOf(oc0.class, str);
+    @Override // android.graphics.drawable.Drawable
+    public final void draw(Canvas canvas) {
+        Drawable drawable = this.f50323d;
+        if (drawable == null || this.f50322c == null) {
+            return;
+        }
+        drawable.draw(canvas);
+        this.f50322c.draw(canvas);
+        canvas.save();
+        canvas.translate(getBounds().exactCenterX(), getBounds().exactCenterY());
+        this.f50321b.draw(canvas);
+        canvas.restore();
     }
 
-    public static oc0[] values() {
-        return (oc0[]) f48613e.clone();
+    @Override // android.graphics.drawable.Drawable
+    public final int getIntrinsicHeight() {
+        return AbstractC0361gm.m8796M(24.0f);
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final int getIntrinsicWidth() {
+        return AbstractC0361gm.m8796M(24.0f);
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final int getOpacity() {
+        return 0;
+    }
+
+    @Override // android.graphics.drawable.Drawable.Callback
+    public final void invalidateDrawable(Drawable drawable) {
+        invalidateSelf();
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void onBoundsChange(Rect rect) {
+        Drawable drawable = this.f50322c;
+        if (drawable != null) {
+            drawable.setBounds(getBounds());
+        }
+        Drawable drawable2 = this.f50323d;
+        if (drawable2 != null) {
+            drawable2.setBounds(getBounds());
+        }
+    }
+
+    @Override // android.graphics.drawable.Drawable.Callback
+    public final void scheduleDrawable(Drawable drawable, Runnable runnable, long j) {
+        scheduleSelf(runnable, j);
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void setAlpha(int i) {
+        int m13444p = jk2.m13444p(this.f50324e, i);
+        if (this.f50324e != m13444p) {
+            this.f50324e = m13444p;
+            Drawable drawable = this.f50322c;
+            if (drawable != null) {
+                drawable.setColorFilter(m13444p, PorterDuff.Mode.MULTIPLY);
+                invalidateSelf();
+            }
+        }
+        int m13444p2 = jk2.m13444p(this.f50325f, i);
+        if (this.f50325f != m13444p2) {
+            this.f50325f = m13444p2;
+            if (this.f50322c != null) {
+                this.f50323d.setColorFilter(m13444p2, PorterDuff.Mode.MULTIPLY);
+                invalidateSelf();
+            }
+        }
+        int m13444p3 = jk2.m13444p(this.f50326h, i);
+        if (this.f50326h != m13444p3) {
+            this.f50326h = m13444p3;
+            this.f50321b.m17836v(m13444p3, false);
+            invalidateSelf();
+        }
+    }
+
+    @Override // android.graphics.drawable.Drawable.Callback
+    public final void unscheduleDrawable(Drawable drawable, Runnable runnable) {
+        unscheduleSelf(runnable);
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void setColorFilter(ColorFilter colorFilter) {
     }
 }

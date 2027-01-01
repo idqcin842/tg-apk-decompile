@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/PopupReplyReceiver;
 .super Landroid/content/BroadcastReceiver;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # direct methods
@@ -35,7 +35,7 @@
 
     .line 7
     .line 8
-    sget p1, Le7c;->t0:I
+    sget p1, Lsue;->w0:I
 
     .line 9
     .line 10
@@ -47,7 +47,7 @@
     move-result p0
 
     .line 14
-    invoke-static {p0}, Le7c;->q(I)Z
+    invoke-static {p0}, Lsue;->q(I)Z
 
     .line 15
     .line 16
@@ -64,7 +64,7 @@
 
     .line 21
     :cond_1
-    invoke-static {p0}, Lxm7;->n(I)Lxm7;
+    invoke-static {p0}, Lwo7;->n(I)Lwo7;
 
     .line 22
     .line 23
@@ -72,23 +72,23 @@
     move-result-object p0
 
     .line 25
-    sget-object p1, Lxm7;->l0:Lhk3;
+    sget-object p1, Lwo7;->o0:Lwl3;
 
     .line 26
     .line 27
-    new-instance p2, Llm7;
+    new-instance p2, Lko7;
 
     .line 28
     .line 29
     const/4 v0, 0x0
 
     .line 30
-    invoke-direct {p2, p0, v0}, Llm7;-><init>(Lxm7;B)V
+    invoke-direct {p2, p0, v0}, Lko7;-><init>(Lwo7;B)V
 
     .line 31
     .line 32
     .line 33
-    invoke-virtual {p1, p2}, Lhk3;->b(Ljava/lang/Runnable;)V
+    invoke-virtual {p1, p2}, Lwl3;->b(Ljava/lang/Runnable;)V
 
     .line 34
     .line 35

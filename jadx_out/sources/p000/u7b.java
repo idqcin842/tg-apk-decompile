@@ -1,18 +1,33 @@
 package p000;
 
-import android.app.Activity;
-import android.widget.FrameLayout;
+import android.animation.ValueAnimator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class u7b extends ui2 {
+public final class u7b implements ValueAnimator.AnimatorUpdateListener {
 
-    /* renamed from: y0 */
-    public final /* synthetic */ g8b f72437y0;
+    /* renamed from: a */
+    public final /* synthetic */ byte f74669a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public u7b(g8b g8bVar, Activity activity, yi0 yi0Var, FrameLayout frameLayout, q13 q13Var) {
-        super(activity, yi0Var, frameLayout, q13Var);
-        this.f72437y0 = g8bVar;
+    /* renamed from: b */
+    public final /* synthetic */ r8b f74670b;
+
+    public /* synthetic */ u7b(r8b r8bVar, byte b) {
+        this.f74669a = b;
+        this.f74670b = r8bVar;
+    }
+
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+        byte b = this.f74669a;
+        r8b r8bVar = this.f74670b;
+        switch (b) {
+            case 0:
+                r8bVar.f65115g1.m353m();
+                break;
+            default:
+                r8bVar.m25458n0();
+                break;
+        }
     }
 }

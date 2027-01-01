@@ -1,51 +1,31 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ygd implements cjd {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLEnumObject;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: a */
-    public final short f87153a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ygd extends TLMethod {
+    public yqb channel;
+    public String username;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    public ygd(int i) {
-        this.f87153a = i;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return TLEnumObject.TLdeserialize(inputSerializedData, i, z, new q4d((byte) 25));
     }
 
-    @Override // java.lang.annotation.Annotation
-    public final Class annotationType() {
-        return cjd.class;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "channels.updateUsername";
     }
 
-    @Override // java.lang.annotation.Annotation
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof cjd)) {
-            return false;
-        }
-        cjd cjdVar = (cjd) obj;
-        return this.f87153a == cjdVar.zza() && wid.f80654a.equals(cjdVar.zzb());
-    }
-
-    @Override // java.lang.annotation.Annotation
-    public final int hashCode() {
-        return (this.f87153a ^ 14552422) + (wid.f80654a.hashCode() ^ 2041407134);
-    }
-
-    @Override // java.lang.annotation.Annotation
-    public final String toString() {
-        return "@com.google.firebase.encoders.proto.Protobuf(tag=" + ((int) this.f87153a) + "intEncoding=" + wid.f80654a + ')';
-    }
-
-    @Override // p000.cjd
-    public final int zza() {
-        return this.f87153a;
-    }
-
-    @Override // p000.cjd
-    public final wid zzb() {
-        return wid.f80654a;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(890549214);
+        this.channel.serializeToStream(outputSerializedData);
+        outputSerializedData.writeString(this.username);
     }
 }

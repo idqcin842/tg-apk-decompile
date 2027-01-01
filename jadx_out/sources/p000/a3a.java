@@ -1,38 +1,24 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class a3a implements Runnable {
+public abstract class a3a {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f257a;
+    public static final int f290a = ukh.m29186b(100, 12, "kotlinx.coroutines.semaphore.maxSpinCycles");
 
     /* renamed from: b */
-    public final /* synthetic */ h5a f258b;
+    public static final ldb f291b = new ldb("PERMIT", (byte) 0);
 
     /* renamed from: c */
-    public final /* synthetic */ TLRPC.Updates f259c;
+    public static final ldb f292c = new ldb("TAKEN", (byte) 0);
 
-    public /* synthetic */ a3a(h5a h5aVar, TLRPC.Updates updates, byte b) {
-        this.f257a = b;
-        this.f258b = h5aVar;
-        this.f259c = updates;
-    }
+    /* renamed from: d */
+    public static final ldb f293d = new ldb("BROKEN", (byte) 0);
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f257a;
-        TLRPC.Updates updates = this.f259c;
-        h5a h5aVar = this.f258b;
-        switch (b) {
-            case 0:
-                h5aVar.getMessagesController().m5284Z3(updates, false);
-                break;
-            default:
-                h5aVar.getMessagesController().m5284Z3(updates, false);
-                break;
-        }
-    }
+    /* renamed from: e */
+    public static final ldb f294e = new ldb("CANCELLED", (byte) 0);
+
+    /* renamed from: f */
+    public static final int f295f = ukh.m29186b(16, 12, "kotlinx.coroutines.semaphore.segmentSize");
 }

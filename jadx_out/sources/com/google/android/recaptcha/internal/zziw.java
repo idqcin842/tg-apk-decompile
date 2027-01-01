@@ -3,10 +3,10 @@ package com.google.android.recaptcha.internal;
 import java.lang.reflect.Method;
 import java.util.Arrays;
 import java.util.List;
-import p000.co5;
-import p000.gy3;
+import p000.kz3;
+import p000.xq5;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class zziw extends zzit {
     private final zziv zza;
@@ -21,7 +21,7 @@ public final class zziw extends zzit {
     @Override // com.google.android.recaptcha.internal.zzit
     public final boolean zza(Object obj, Method method, Object[] objArr) {
         List list;
-        if (!co5.m4355a(method.getName(), this.zzb)) {
+        if (!xq5.m32173a(method.getName(), this.zzb)) {
             return false;
         }
         zziv zzivVar = this.zza;
@@ -29,7 +29,7 @@ public final class zziw extends zzit {
             list = Arrays.asList(objArr);
             list.getClass();
         } else {
-            list = gy3.f25318a;
+            list = kz3.f39211a;
         }
         zzivVar.zzb(list);
         return true;

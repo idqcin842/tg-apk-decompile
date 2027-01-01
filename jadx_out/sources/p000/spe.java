@@ -1,22 +1,50 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class spe implements lo7 {
+import java.util.ArrayList;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class spe implements j1b {
 
     /* renamed from: a */
-    public static final spe f67324a = new spe();
+    public final /* synthetic */ owb f70244a;
 
-    static {
-        eqb.m6874x(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, new ygd(1)), 2)), 3)), 4)));
+    /* renamed from: b */
+    public final /* synthetic */ xpe f70245b;
+
+    public spe(xpe xpeVar, owb owbVar) {
+        this.f70245b = xpeVar;
+        this.f70244a = owbVar;
     }
 
-    @Override // p000.uy3
+    @Override // p000.j1b
     /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    public final void mo12852a() {
+        xpe xpeVar = this.f70245b;
+        s59 adapter = xpeVar.f87089n.getAdapter();
+        wpe wpeVar = xpeVar.f87091s;
+        owb owbVar = this.f70244a;
+        int i = 0;
+        if (adapter == wpeVar) {
+            while (i < wpeVar.f83536e.size()) {
+                kgc kgcVar = (kgc) wpeVar.f83536e.get(i);
+                if (kgcVar.set.f52128id == owbVar.f57371id) {
+                    wpeVar.m31257F(kgcVar, null);
+                    return;
+                }
+                i++;
+            }
+            return;
         }
-        throw null;
+        r1b r1bVar = xpeVar.f87092w;
+        ArrayList arrayList = r1bVar.f64498I;
+        while (i < arrayList.size()) {
+            kgc kgcVar2 = (kgc) arrayList.get(i);
+            if (kgcVar2.set.f52128id == owbVar.f57371id) {
+                r1bVar.m25251F(kgcVar2, null);
+                return;
+            }
+            i++;
+        }
     }
 }

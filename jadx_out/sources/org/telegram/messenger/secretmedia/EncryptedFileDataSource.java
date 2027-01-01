@@ -7,22 +7,22 @@ import java.util.Collections;
 import java.util.Map;
 import java.util.regex.Pattern;
 import org.telegram.messenger.AbstractApplicationC1159a;
-import p000.b33;
-import p000.b84;
-import p000.e33;
-import p000.ed0;
-import p000.xf4;
-import p000.yyb;
+import p000.c33;
+import p000.f33;
+import p000.hb4;
+import p000.q94;
+import p000.qme;
+import p000.zd0;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class EncryptedFileDataSource extends ed0 {
+public final class EncryptedFileDataSource extends zd0 {
     private int bytesRemaining;
     EncryptedFileInputStream fileInputStream;
     private boolean opened;
     private Uri uri;
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class EncryptedFileDataSourceException extends IOException {
         public EncryptedFileDataSourceException(Throwable th) {
             super(th);
@@ -30,14 +30,14 @@ public final class EncryptedFileDataSource extends ed0 {
     }
 
     @Deprecated
-    public EncryptedFileDataSource(yyb yybVar) {
+    public EncryptedFileDataSource(qme qmeVar) {
         this();
-        if (yybVar != null) {
-            addTransferListener(yybVar);
+        if (qmeVar != null) {
+            addTransferListener(qmeVar);
         }
     }
 
-    @Override // p000.y23
+    @Override // p000.z23
     public void close() {
         try {
             this.fileInputStream.close();
@@ -52,45 +52,45 @@ public final class EncryptedFileDataSource extends ed0 {
         this.uri = null;
     }
 
-    @Override // p000.ed0, p000.y23
+    @Override // p000.zd0, p000.z23
     public Map getResponseHeaders() {
         return Collections.EMPTY_MAP;
     }
 
-    @Override // p000.y23
+    @Override // p000.z23
     public Uri getUri() {
         return this.uri;
     }
 
-    @Override // p000.y23
-    public long open(e33 e33Var) {
-        this.uri = e33Var.f14330a;
-        File file = new File(e33Var.f14330a.getPath());
+    @Override // p000.z23
+    public long open(f33 f33Var) {
+        this.uri = f33Var.f17104a;
+        File file = new File(f33Var.f17104a.getPath());
         String name = file.getName();
-        Pattern pattern = b84.f4871J;
-        EncryptedFileInputStream encryptedFileInputStream = new EncryptedFileInputStream(file, new File(AbstractApplicationC1159a.f50188b.getCacheDir(), xf4.m30584o(name, ".key")));
+        Pattern pattern = q94.f62307M;
+        EncryptedFileInputStream encryptedFileInputStream = new EncryptedFileInputStream(file, new File(AbstractApplicationC1159a.f52044b.getCacheDir(), hb4.m10334q(name, ".key")));
         this.fileInputStream = encryptedFileInputStream;
-        encryptedFileInputStream.skip(e33Var.f14334e);
+        encryptedFileInputStream.skip(f33Var.f17108e);
         int length = (int) file.length();
-        transferInitializing(e33Var);
-        long j = e33Var.f14334e;
+        transferInitializing(f33Var);
+        long j = f33Var.f17108e;
         long j2 = length;
         if (j > j2) {
-            throw new b33(2008);
+            throw new c33(2008);
         }
         int i = (int) (j2 - j);
         this.bytesRemaining = i;
-        long j3 = e33Var.f14335f;
+        long j3 = f33Var.f17109f;
         if (j3 != -1) {
             this.bytesRemaining = (int) Math.min(i, j3);
         }
         this.opened = true;
-        transferStarted(e33Var);
-        long j4 = e33Var.f14335f;
+        transferStarted(f33Var);
+        long j4 = f33Var.f17109f;
         return j4 != -1 ? j4 : this.bytesRemaining;
     }
 
-    @Override // p000.q23
+    @Override // p000.r23
     public int read(byte[] bArr, int i, int i2) {
         if (i2 == 0) {
             return 0;

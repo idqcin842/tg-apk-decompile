@@ -1,87 +1,38 @@
 package p000;
 
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
+import android.app.Activity;
+import android.view.KeyEvent;
+import android.view.View;
+import android.widget.FrameLayout;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class gn1 extends gi0 {
+public final class gn1 extends FrameLayout {
 
-    /* renamed from: s */
-    public final /* synthetic */ byte f24511s;
-
-    /* renamed from: w */
-    public final /* synthetic */ vr1 f24512w;
+    /* renamed from: a */
+    public final /* synthetic */ pr1 f23210a;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ gn1(vr1 vr1Var, ckb ckbVar, int i, byte b) {
-        super(i, ckbVar);
-        this.f24511s = b;
-        this.f24512w = vr1Var;
+    public gn1(pr1 pr1Var, Activity activity) {
+        super(activity);
+        this.f23210a = pr1Var;
     }
 
-    @Override // p000.gi0, p000.fi0
-    /* renamed from: E0 */
-    public final int mo887E0() {
-        int i;
-        int i2;
-        byte b = this.f24511s;
-        vr1 vr1Var = this.f24512w;
-        switch (b) {
-            case 0:
-                i = ((AbstractC1227e) vr1Var).currentAccount;
-                if (!pod.m21966d(i, vr1Var.f76779Da)) {
-                    return fk2.m7638o(vr1Var.getThemedColor(gkb.f23286Je), zk7.f90703d4);
-                }
-                tr1 tr1Var = vr1Var.f76779Da;
-                if (tr1Var == null || tr1Var.mo2985b()) {
-                    m9452a();
-                    return this.f22857d;
-                }
-                m9452a();
-                return fk2.m7638o(this.f22857d, zk7.f90795s3);
-            case 1:
-                return vr1Var.f77432x.mo887E0();
-            default:
-                i2 = ((AbstractC1227e) vr1Var).currentAccount;
-                if (!pod.m21966d(i2, vr1Var.f76779Da)) {
-                    return fk2.m7638o(vr1Var.getThemedColor(gkb.f23741d6), zk7.f90703d4);
-                }
-                tr1 tr1Var2 = vr1Var.f76779Da;
-                if (tr1Var2 == null || tr1Var2.mo2985b()) {
-                    m9452a();
-                    return this.f22857d;
-                }
-                m9452a();
-                return fk2.m7638o(this.f22857d, zk7.f90795s3);
+    @Override // android.view.ViewGroup, android.view.View
+    public final boolean dispatchKeyEvent(KeyEvent keyEvent) {
+        if (keyEvent.getKeyCode() == 4 && keyEvent.getRepeatCount() == 0) {
+            this.f23210a.m23721T5(true);
         }
+        return super.dispatchKeyEvent(keyEvent);
     }
 
-    @Override // p000.gi0, p000.fi0
-    /* renamed from: a0 */
-    public final int mo895a0() {
-        switch (this.f24511s) {
-            case 1:
-                return 0;
-            default:
-                return super.mo895a0();
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        int min = Math.min(View.MeasureSpec.getSize(i2), AbstractC0361gm.m8796M(300.0f));
+        if (min == 0) {
+            min = AbstractC0361gm.m8796M(300.0f);
         }
-    }
-
-    @Override // p000.gi0, p000.fi0
-    /* renamed from: u */
-    public final int mo914u() {
-        tr1 tr1Var;
-        switch (this.f24511s) {
-            case 0:
-                int mo914u = super.mo914u();
-                if (mo914u == 0 || (tr1Var = this.f24512w.f76779Da) == null || !tr1Var.mo2985b()) {
-                    return mo914u;
-                }
-                return 385875967;
-            case 1:
-                return 0;
-            default:
-                return super.mo914u();
-        }
+        super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(min, TLObject.FLAG_31));
     }
 }

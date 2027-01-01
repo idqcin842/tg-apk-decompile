@@ -1,112 +1,204 @@
 .class public final La14;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-
-# instance fields
-.field public final a:J
-
-.field public final b:J
-
-
-# direct methods
-.method public constructor <init>(JJ)V
-    .locals 3
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    const-wide/16 v0, 0x0
-
-    .line 5
-    .line 6
-    cmp-long v2, p3, v0
-
-    .line 7
-    .line 8
-    if-nez v2, :cond_0
-
-    .line 9
-    .line 10
-    iput-wide v0, p0, La14;->a:J
-
-    .line 11
-    .line 12
-    const-wide/16 p1, 0x1
-
-    .line 13
-    .line 14
-    iput-wide p1, p0, La14;->b:J
-
-    .line 15
-    .line 16
-    return-void
-
-    .line 17
-    :cond_0
-    iput-wide p1, p0, La14;->a:J
-
-    .line 18
-    .line 19
-    iput-wide p3, p0, La14;->b:J
-
-    .line 20
-    .line 21
-    return-void
-.end method
+.super Lz04;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # virtual methods
-.method public final toString()Ljava/lang/String;
-    .locals 3
+.method public final b(ILj$/util/concurrent/ConcurrentHashMap;Lj$/util/concurrent/ConcurrentHashMap;I)V
+    .locals 11
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    iget-object v0, p0, Lz04;->a:Ljava/util/ArrayList;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
 
     .line 4
     .line 5
     .line 6
-    iget-wide v1, p0, La14;->a:J
+    move-result v1
 
     .line 7
+    const/4 v2, 0x0
+
     .line 8
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    :goto_0
+    if-ge v2, v1, :cond_3
 
     .line 9
     .line 10
-    .line 11
-    const-string v1, "/"
+    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
+    .line 11
     .line 12
     .line 13
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object v3
 
     .line 14
+    add-int/lit8 v2, v2, 0x1
+
     .line 15
     .line 16
-    iget-wide v1, p0, La14;->b:J
+    check-cast v3, Lkob;
 
     .line 17
     .line 18
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-static {v3}, Lc14;->b(Lkob;)Lorg/telegram/tgnet/TLRPC$TL_message;
 
     .line 19
     .line 20
     .line 21
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result-object v6
 
     .line 22
+    new-instance v4, Lh27;
+
     .line 23
     .line 24
-    move-result-object p0
+    const/4 v9, 0x1
 
     .line 25
-    return-object p0
+    const/4 v10, 0x1
+
+    .line 26
+    move v5, p1
+
+    .line 27
+    move-object v7, p2
+
+    .line 28
+    move-object v8, p3
+
+    .line 29
+    invoke-direct/range {v4 .. v10}, Lh27;-><init>(ILorg/telegram/tgnet/TLRPC$Message;Ljava/util/AbstractMap;Ljava/util/AbstractMap;ZZ)V
+
+    .line 30
+    .line 31
+    .line 32
+    invoke-static {v6}, Lh27;->E0(Lorg/telegram/tgnet/TLRPC$Message;)J
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-wide p1
+
+    .line 36
+    if-eqz p4, :cond_0
+
+    .line 37
+    .line 38
+    iput p4, v6, Lorg/telegram/tgnet/TLRPC$Message;->edit_date:I
+
+    .line 39
+    .line 40
+    iget p3, v6, Lorg/telegram/tgnet/TLRPC$Message;->flags:I
+
+    .line 41
+    .line 42
+    const v3, 0x8000
+
+    .line 43
+    .line 44
+    .line 45
+    or-int/2addr p3, v3
+
+    .line 46
+    iput p3, v6, Lorg/telegram/tgnet/TLRPC$Message;->flags:I
+
+    .line 47
+    .line 48
+    :cond_0
+    iget-object p3, p0, Lz04;->b:Ljg6;
+
+    .line 49
+    .line 50
+    invoke-virtual {p3, p1, p2}, Ljg6;->f(J)Ljava/lang/Object;
+
+    .line 51
+    .line 52
+    .line 53
+    move-result-object v3
+
+    .line 54
+    check-cast v3, Lj1d;
+
+    .line 55
+    .line 56
+    if-nez v3, :cond_1
+
+    .line 57
+    .line 58
+    new-instance v3, Lj1d;
+
+    .line 59
+    .line 60
+    invoke-direct {v3}, Lj1d;-><init>()V
+
+    .line 61
+    .line 62
+    .line 63
+    invoke-virtual {p3, p1, p2, v3}, Ljg6;->k(JLjava/lang/Object;)V
+
+    .line 64
+    .line 65
+    .line 66
+    :cond_1
+    iget-object p3, v3, Lh1d;->messages:Ljava/util/ArrayList;
+
+    .line 67
+    .line 68
+    invoke-virtual {p3, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 69
+    .line 70
+    .line 71
+    iget-object p3, p0, Lz04;->c:Ljg6;
+
+    .line 72
+    .line 73
+    invoke-virtual {p3, p1, p2}, Ljg6;->f(J)Ljava/lang/Object;
+
+    .line 74
+    .line 75
+    .line 76
+    move-result-object v3
+
+    .line 77
+    check-cast v3, Ljava/util/ArrayList;
+
+    .line 78
+    .line 79
+    if-nez v3, :cond_2
+
+    .line 80
+    .line 81
+    invoke-static {p3, p1, p2}, Lfk6;->r(Ljg6;J)Ljava/util/ArrayList;
+
+    .line 82
+    .line 83
+    .line 84
+    move-result-object v3
+
+    .line 85
+    :cond_2
+    invoke-virtual {v3, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 86
+    .line 87
+    .line 88
+    move p1, v5
+
+    .line 89
+    move-object p2, v7
+
+    .line 90
+    move-object p3, v8
+
+    .line 91
+    goto :goto_0
+
+    .line 92
+    :cond_3
+    return-void
 .end method

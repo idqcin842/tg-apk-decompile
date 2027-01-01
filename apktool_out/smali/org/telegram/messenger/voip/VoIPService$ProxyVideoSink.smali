@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/voip/VoIPService$ProxyVideoSink;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Lorg/webrtc/VideoSink;
@@ -101,7 +101,7 @@
     .locals 1
 
     .line 1
-    instance-of v0, p0, Ljjb;
+    instance-of v0, p0, Lz6e;
 
     .line 2
     .line 3
@@ -109,11 +109,11 @@
 
     .line 4
     .line 5
-    check-cast p0, Ljjb;
+    check-cast p0, Lz6e;
 
     .line 6
     .line 7
-    invoke-virtual {p0, p1}, Ljjb;->setParentSink(Lorg/webrtc/VideoSink;)V
+    invoke-virtual {p0, p1}, Lz6e;->setParentSink(Lorg/webrtc/VideoSink;)V
 
     .line 8
     .line 9

@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/StopLiveLocationReceiver;
 .super Landroid/content/BroadcastReceiver;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # direct methods
@@ -33,7 +33,7 @@
 
     .line 4
     .line 5
-    invoke-static {p0}, Lm96;->f(I)Lm96;
+    invoke-static {p0}, Lrb6;->f(I)Lrb6;
 
     .line 6
     .line 7
@@ -41,23 +41,23 @@
     move-result-object p1
 
     .line 9
-    sget-object p2, Lorg/telegram/messenger/Utilities;->d:Lhk3;
+    sget-object p2, Lorg/telegram/messenger/Utilities;->d:Lwl3;
 
     .line 10
     .line 11
-    new-instance v0, Ld96;
+    new-instance v0, Lib6;
 
     .line 12
     .line 13
     const/4 v1, 0x5
 
     .line 14
-    invoke-direct {v0, p1, v1}, Ld96;-><init>(Lm96;B)V
+    invoke-direct {v0, p1, v1}, Lib6;-><init>(Lrb6;B)V
 
     .line 15
     .line 16
     .line 17
-    invoke-virtual {p2, v0}, Lhk3;->b(Ljava/lang/Runnable;)V
+    invoke-virtual {p2, v0}, Lwl3;->b(Ljava/lang/Runnable;)V
 
     .line 18
     .line 19

@@ -1,260 +1,292 @@
 package p000;
 
-import java.io.ByteArrayInputStream;
-import java.io.Closeable;
-import java.io.EOFException;
-import java.util.ArrayDeque;
+import android.animation.ValueAnimator;
+import android.content.Context;
+import android.graphics.Paint;
+import android.graphics.PorterDuff;
+import android.graphics.PorterDuffColorFilter;
+import android.graphics.drawable.Drawable;
+import android.view.View;
+import android.widget.FrameLayout;
+import android.widget.TextView;
+import java.util.ArrayList;
+import java.util.HashSet;
+import org.scilab.forge.jlatexmath.TeXSymbolParser;
+import org.telegram.messenger.web.R;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.Components.RadialProgressView;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class vge implements Closeable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class vge extends AbstractC1224e {
+
+    /* renamed from: H */
+    public ValueAnimator f78940H;
+
+    /* renamed from: I */
+    public float f78941I;
+
+    /* renamed from: J */
+    public RadialProgressView f78942J;
+
+    /* renamed from: K */
+    public int f78943K;
+
+    /* renamed from: L */
+    public final int f78944L;
+
+    /* renamed from: M */
+    public final f1a f78945M;
+
+    /* renamed from: N */
+    public final tx8 f78946N;
+
+    /* renamed from: O */
+    public final g8e f78947O;
+
+    /* renamed from: P */
+    public PorterDuffColorFilter f78948P;
+
+    /* renamed from: Q */
+    public int f78949Q;
+
+    /* renamed from: R */
+    public int f78950R;
+
+    /* renamed from: S */
+    public boolean f78951S;
 
     /* renamed from: a */
-    public final ByteArrayInputStream f75996a;
+    public o59 f78952a;
 
     /* renamed from: b */
-    public aac f75997b;
+    public o59 f78953b;
 
     /* renamed from: c */
-    public final byte[] f75998c = new byte[8];
+    public TextView f78954c;
 
     /* renamed from: d */
-    public final m7e f75999d;
-
-    public vge(ByteArrayInputStream byteArrayInputStream) {
-        m7e m7eVar = new m7e();
-        m7eVar.f41487a = new ArrayDeque(16);
-        this.f75999d = m7eVar;
-        this.f75996a = byteArrayInputStream;
-    }
-
-    /* renamed from: a */
-    public final long m27559a() {
-        m27566h(Byte.MIN_VALUE);
-        m27565g();
-        long m27564f = m27564f();
-        if (m27564f < 0) {
-            xub.m31021i("the maximum supported array length is 9223372036854775807");
-            return 0L;
-        }
-        if (m27564f > 0) {
-            ((ArrayDeque) this.f75999d.f41487a).push(Long.valueOf(m27564f));
-        }
-        return m27564f;
-    }
-
-    /* renamed from: b */
-    public final long m27560b() {
-        boolean z;
-        m27562d();
-        byte b = this.f75997b.f884a;
-        if (b == 0) {
-            z = true;
-        } else {
-            if (b != 32) {
-                wdb.m29485b(ug9.m26550j((b >> 5) & 7, "expected major type 0 or 1 but found "));
-                return 0L;
-            }
-            z = false;
-        }
-        long m27564f = m27564f();
-        if (m27564f >= 0) {
-            return z ? m27564f : ~m27564f;
-        }
-        xub.m31021i("the maximum supported unsigned/negative integer is 9223372036854775807");
-        return 0L;
-    }
-
-    /* renamed from: c */
-    public final long m27561c() {
-        m27566h((byte) -96);
-        m27565g();
-        long m27564f = m27564f();
-        if (m27564f < 0 || m27564f > 4611686018427387903L) {
-            xub.m31021i("the maximum supported map length is 4611686018427387903L");
-            return 0L;
-        }
-        if (m27564f > 0) {
-            ((ArrayDeque) this.f75999d.f41487a).push(Long.valueOf(m27564f << 1));
-        }
-        return m27564f;
-    }
-
-    @Override // java.io.Closeable, java.lang.AutoCloseable
-    public final void close() {
-        this.f75996a.close();
-        this.f75999d.m15352a();
-    }
-
-    /* JADX WARN: Code restructure failed: missing block: B:52:0x008d, code lost:
-    
-        if (r2 != (-2)) goto L42;
-     */
-    /* renamed from: d */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final aac m27562d() {
-        m7e m7eVar = this.f75999d;
-        ArrayDeque arrayDeque = (ArrayDeque) m7eVar.f41487a;
-        if (this.f75997b == null) {
-            int read = this.f75996a.read();
-            if (read == -1) {
-                m7eVar.m15352a();
-                return null;
-            }
-            aac aacVar = new aac(read);
-            this.f75997b = aacVar;
-            long j = -2;
-            byte b = aacVar.f884a;
-            if (b != Byte.MIN_VALUE && b != -96 && b != -64) {
-                if (b != -32) {
-                    if (b != 0 && b != 32) {
-                        if (b == 64) {
-                            m7eVar.m15353c(-1L);
-                        } else {
-                            if (b != 96) {
-                                wdb.m29485b(ug9.m26550j((b >> 5) & 7, "invalid major type: "));
-                                return null;
-                            }
-                            m7eVar.m15353c(-2L);
-                        }
-                        long m15354d = m7eVar.m15354d();
-                        if (m15354d == 1) {
-                            arrayDeque.pop();
-                        } else if (m15354d > 1) {
-                            arrayDeque.pop();
-                            arrayDeque.push(Long.valueOf(m15354d - 1));
-                        } else if (m15354d == -4) {
-                            arrayDeque.pop();
-                            arrayDeque.push(-5L);
-                        } else if (m15354d == -5) {
-                            arrayDeque.pop();
-                            arrayDeque.push(-4L);
-                        }
-                    }
-                } else if (aacVar.f885b == 31) {
-                    long m15354d2 = m7eVar.m15354d();
-                    if (m15354d2 >= 0) {
-                        t53.m25527c(ws6.m29756n(m15354d2, "expected indefinite length scope but found "));
-                        return null;
-                    }
-                    if (m15354d2 == -5) {
-                        t53.m25527c("expected a value for dangling key in indefinite-length map");
-                        return null;
-                    }
-                    arrayDeque.pop();
-                }
-            }
-            long m15354d3 = m7eVar.m15354d();
-            if (m15354d3 == -1) {
-                j = m15354d3;
-            }
-            t53.m25527c(ws6.m29756n(j, "expected non-string scope but found "));
-            return null;
-        }
-        return this.f75997b;
-    }
+    public tge f78955d;
 
     /* renamed from: e */
-    public final boolean m27563e() {
-        m27566h((byte) -32);
-        if (this.f75997b.f885b > 24) {
-            wdb.m29485b("expected simple value");
-            return false;
-        }
-        int m27564f = (int) m27564f();
-        if (m27564f == 20) {
-            return false;
-        }
-        if (m27564f == 21) {
-            return true;
-        }
-        wdb.m29485b("expected FALSE or TRUE");
-        return false;
-    }
+    public m6a f78956e;
 
     /* renamed from: f */
-    public final long m27564f() {
-        aac aacVar = this.f75997b;
-        byte b = aacVar.f885b;
-        if (b < 24) {
-            long j = b;
-            this.f75997b = null;
-            return j;
-        }
-        if (b == 24) {
-            int read = this.f75996a.read();
-            if (read == -1) {
-                throw new EOFException();
-            }
-            this.f75997b = null;
-            return read & 255;
-        }
-        byte[] bArr = this.f75998c;
-        if (b == 25) {
-            m27567i(2, bArr);
-            return ((bArr[0] & 255) << 8) | (bArr[1] & 255);
-        }
-        if (b == 26) {
-            m27567i(4, bArr);
-            return ((bArr[0] & 255) << 24) | ((bArr[1] & 255) << 16) | ((bArr[2] & 255) << 8) | (bArr[3] & 255);
-        }
-        if (b != 27) {
-            t53.m25527c(AbstractC1442pw.m22207j(b, (aacVar.f884a >> 5) & 7, "invalid additional information ", " for major type "));
-            return 0L;
-        }
-        m27567i(8, bArr);
-        return ((bArr[0] & 255) << 56) | ((bArr[1] & 255) << 48) | ((bArr[2] & 255) << 40) | ((bArr[3] & 255) << 32) | ((bArr[4] & 255) << 24) | ((bArr[5] & 255) << 16) | ((bArr[6] & 255) << 8) | (bArr[7] & 255);
-    }
-
-    /* renamed from: g */
-    public final void m27565g() {
-        m27562d();
-        byte b = this.f75997b.f885b;
-        if (b != 31) {
-            return;
-        }
-        wdb.m29485b(ug9.m26550j(b, "expected definite length but found "));
-    }
+    public final ArrayList f78957f;
 
     /* renamed from: h */
-    public final void m27566h(byte b) {
-        m27562d();
-        byte b2 = this.f75997b.f884a;
-        if (b2 == b) {
-            return;
-        }
-        wdb.m29485b(AbstractC1442pw.m22207j((b >> 5) & 7, (b2 >> 5) & 7, "expected major type ", " but found "));
+    public final ArrayList f78958h;
+
+    /* renamed from: n */
+    public cd8 f78959n;
+
+    /* renamed from: r */
+    public oz3 f78960r;
+
+    /* renamed from: s */
+    public FrameLayout f78961s;
+
+    /* renamed from: w */
+    public int f78962w;
+
+    /* renamed from: x */
+    public final HashSet f78963x;
+
+    /* renamed from: y */
+    public wge f78964y;
+
+    public vge(int i) {
+        super(null);
+        this.f78957f = new ArrayList();
+        this.f78958h = new ArrayList();
+        this.f78963x = new HashSet();
+        this.f78944L = AbstractC0361gm.m8796M(64.0f);
+        this.f78945M = new f1a((Object) this, (byte) 14);
+        this.f78946N = new tx8(this, (byte) 25);
+        this.f78947O = new g8e((Object) this, (byte) 5);
+        this.arguments = kx8.m14951i(i, TeXSymbolParser.TYPE_ATTR);
     }
 
-    /* renamed from: i */
-    public final void m27567i(int i, byte[] bArr) {
-        int i2 = 0;
-        while (i2 != i) {
-            int read = this.f75996a.read(bArr, i2, i - i2);
-            if (read == -1) {
-                throw new EOFException();
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final void addThemeColorKeys(HashSet hashSet) {
+        super.addThemeColorKeys(hashSet);
+        hashSet.add(Integer.valueOf(w7e.f81753j7));
+        hashSet.add(Integer.valueOf(w7e.f82148zi));
+        hashSet.add(Integer.valueOf(w7e.f81262O7));
+        hashSet.add(Integer.valueOf(w7e.f81239N7));
+        hashSet.add(Integer.valueOf(w7e.f81216M7));
+        hashSet.add(Integer.valueOf(w7e.f81193L7));
+        hashSet.add(Integer.valueOf(w7e.f81170K7));
+        hashSet.add(Integer.valueOf(w7e.f81147J7));
+        hashSet.add(Integer.valueOf(w7e.f81124I7));
+        hashSet.add(Integer.valueOf(w7e.f81009D7));
+        hashSet.add(Integer.valueOf(w7e.f81968s6));
+        hashSet.add(Integer.valueOf(w7e.f80937A6));
+        hashSet.add(Integer.valueOf(w7e.f81054F6));
+        hashSet.add(Integer.valueOf(w7e.f81399U6));
+        hashSet.add(Integer.valueOf(w7e.f81422V6));
+        hashSet.add(Integer.valueOf(w7e.f81540a9));
+        hashSet.add(Integer.valueOf(w7e.f81684g9));
+        hashSet.add(Integer.valueOf(w7e.f82018u8));
+        hashSet.add(Integer.valueOf(w7e.f81898p8));
+        hashSet.add(Integer.valueOf(w7e.f81850n8));
+        hashSet.add(Integer.valueOf(w7e.f81826m8));
+    }
+
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final View createView(Context context) {
+        this.f78943K = this.arguments.getInt(TeXSymbolParser.TYPE_ATTR, 0);
+        this.actionBar.setBackButtonImage(R.drawable.ic_ab_back);
+        this.actionBar.setAllowOverlayTitle(true);
+        this.actionBar.setTitle(x96.m31732M0(2131748617, null));
+        this.actionBar.setActionBarMenuOnItemClick(new sm8(this, (byte) 25));
+        C1412p7 m22438a = this.actionBar.m19768y().m22438a(0, R.drawable.outline_header_search);
+        m22438a.mo17666N();
+        m22438a.f58275L = new rge(this);
+        m22438a.setContentDescription(x96.m31732M0(2131745398, null));
+        m22438a.setSearchFieldHint(x96.m31732M0(2131745398, null));
+        FrameLayout frameLayout = new FrameLayout(context);
+        this.fragmentView = frameLayout;
+        o59 o59Var = new o59(context, null);
+        this.f78952a = o59Var;
+        o59Var.setLayoutManager(new l36());
+        o59 o59Var2 = this.f78952a;
+        tge tgeVar = new tge(this);
+        this.f78955d = tgeVar;
+        o59Var2.setAdapter(tgeVar);
+        this.f78952a.setClipToPadding(false);
+        o59 o59Var3 = this.f78952a;
+        tx8 tx8Var = this.f78946N;
+        o59Var3.setOnItemClickListener(tx8Var);
+        o59 o59Var4 = this.f78952a;
+        g8e g8eVar = this.f78947O;
+        o59Var4.setOnItemLongClickListener(g8eVar);
+        o59 o59Var5 = new o59(context, null);
+        this.f78953b = o59Var5;
+        o59Var5.setLayoutManager(new l36());
+        o59 o59Var6 = this.f78953b;
+        m6a m6aVar = new m6a(this);
+        this.f78956e = m6aVar;
+        o59Var6.setAdapter(m6aVar);
+        this.f78953b.setOnItemClickListener(tx8Var);
+        this.f78953b.setOnItemLongClickListener(g8eVar);
+        this.f78953b.setOnScrollListener(new bha(this, (byte) 12));
+        oz3 oz3Var = new oz3(context, null);
+        this.f78960r = oz3Var;
+        oz3Var.setShowAtCenter(true);
+        this.f78960r.setText(x96.m31732M0(2131747736, null));
+        this.f78960r.m22264c();
+        RadialProgressView radialProgressView = new RadialProgressView(context, null);
+        this.f78942J = radialProgressView;
+        frameLayout.addView(radialProgressView, zch.m33987c(-2.0f, -2));
+        this.f78955d.m27839E();
+        this.f78942J.setVisibility(8);
+        frameLayout.addView(this.f78952a);
+        FrameLayout frameLayout2 = new FrameLayout(context);
+        this.f78961s = frameLayout2;
+        frameLayout2.addView(this.f78953b);
+        this.f78961s.addView(this.f78960r);
+        this.f78961s.setVisibility(8);
+        frameLayout.addView(this.f78961s);
+        this.f78955d.mo801f();
+        this.f78941I = 0.0f;
+        AbstractC0361gm.m8914i3(this.f78945M, 500L);
+        getConnectionsManager().sendRequest(new b9d((byte) 19), new i0a(this, (byte) 13));
+        View view = this.fragmentView;
+        int i = w7e.f81467X5;
+        z8e.m33900h(i, null, view);
+        cd8 cd8Var = new cd8(context, (byte) 23);
+        this.f78959n = cd8Var;
+        cd8Var.setWillNotDraw(false);
+        TextView textView = new TextView(context);
+        this.f78954c = textView;
+        z8e.m33887W(textView, w7e.f80973Bi, null);
+        this.f78954c.setGravity(17);
+        this.f78954c.setTextSize(1, 14.0f);
+        this.f78954c.setTypeface(AbstractC0361gm.m8940o());
+        this.f78954c.setBackground(o7e.m18390f(w7e.f82100xi, 4.0f));
+        frameLayout.addView(this.f78959n, zch.m33989e(-1, 64, 80));
+        z8e.m33900h(i, null, this.f78959n);
+        this.f78959n.addView(this.f78954c, zch.m33988d(-1, -1.0f, 0, 16.0f, 12.0f, 16.0f, 12.0f));
+        this.f78959n.setVisibility(8);
+        this.f78954c.setOnClickListener(new pge(this, (byte) 0));
+        return this.fragmentView;
+    }
+
+    /* renamed from: g0 */
+    public final void m30119g0() {
+        int m30898v0;
+        if (this.f78954c != null && ((m30898v0 = w7e.m30898v0(null, w7e.f82100xi, false)) != this.f78950R || this.f78951S != w7e.f81116I.m29867o())) {
+            this.f78951S = w7e.f81116I.m29867o();
+            this.f78950R = m30898v0;
+            w7e.m30787G1(this.f78954c.getBackground(), m30898v0, false);
+            w7e.m30787G1(this.f78954c.getBackground(), o7e.m18386b(m30898v0), true);
+        }
+        RadialProgressView radialProgressView = this.f78942J;
+        if (radialProgressView != null) {
+            radialProgressView.setProgressColor(w7e.m30898v0(null, w7e.f81561b6, false));
+        }
+    }
+
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final ArrayList getThemeDescriptions() {
+        ArrayList arrayList = new ArrayList();
+        s20 s20Var = new s20(this, (byte) 23);
+        arrayList.add(new b9e(this.actionBar, TLObject.FLAG_27, (Class[]) null, (Paint) null, (Drawable[]) null, (a9e) null, w7e.f82066w8));
+        arrayList.add(new b9e(this.actionBar, 67108864, (Class[]) null, (Paint) null, (Drawable[]) null, (a9e) null, w7e.f82090x8));
+        int i = w7e.f81158Ji;
+        arrayList.add(new b9e(this.f78952a, 4, new Class[]{zb5.class}, new String[]{"textView"}, (Drawable[]) null, (a9e) null, i));
+        int i2 = w7e.f81586c7;
+        arrayList.add(new b9e(this.f78952a, 4, new Class[]{zb5.class}, new String[]{"checkBox"}, (Drawable[]) null, (a9e) null, i2));
+        int i3 = w7e.f81610d7;
+        arrayList.add(new b9e(this.f78952a, 4, new Class[]{zb5.class}, new String[]{"checkBox"}, (Drawable[]) null, (a9e) null, i3));
+        int i4 = w7e.f81634e7;
+        arrayList.add(new b9e(this.f78952a, 4, new Class[]{zb5.class}, new String[]{"checkBox"}, (Drawable[]) null, (a9e) null, i4));
+        arrayList.add(new b9e(this.f78953b, 4, new Class[]{zb5.class}, new String[]{"textView"}, (Drawable[]) null, (a9e) null, i));
+        arrayList.add(new b9e(this.f78953b, 4, new Class[]{zb5.class}, new String[]{"checkBox"}, (Drawable[]) null, (a9e) null, i2));
+        arrayList.add(new b9e(this.f78953b, 4, new Class[]{zb5.class}, new String[]{"checkBox"}, (Drawable[]) null, (a9e) null, i3));
+        arrayList.add(new b9e(this.f78953b, 4, new Class[]{zb5.class}, new String[]{"checkBox"}, (Drawable[]) null, (a9e) null, i4));
+        arrayList.add(new b9e(this.f78960r, 4, (Class[]) null, (Paint) null, (Drawable[]) null, (a9e) null, w7e.f81445W6));
+        arrayList.add(new b9e(this.f78954c, 0, (Class[]) null, (Paint) null, (Drawable[]) null, s20Var, w7e.f82100xi));
+        arrayList.add(new b9e(this.f78954c, 0, (Class[]) null, (Paint) null, (Drawable[]) null, s20Var, w7e.f82148zi));
+        return arrayList;
+    }
+
+    /* renamed from: h0 */
+    public final void m30120h0() {
+        try {
+            if (this.f78952a != null) {
+                int m30898v0 = w7e.m30898v0(null, w7e.f81422V6, false);
+                if (this.f78948P == null || this.f78949Q != m30898v0) {
+                    this.f78949Q = m30898v0;
+                    this.f78948P = new PorterDuffColorFilter(m30898v0, PorterDuff.Mode.MULTIPLY);
+                }
+                for (int i = 0; i < this.f78952a.getChildCount(); i++) {
+                    View childAt = this.f78952a.getChildAt(i);
+                    if ((childAt instanceof y9a) && (childAt.getBackground() instanceof nk2)) {
+                        w7e.m30769A1(childAt.getBackground(), w7e.m30898v0(null, w7e.f81399U6, false), false);
+                        Drawable drawable = ((nk2) childAt.getBackground()).f47265b;
+                        if (drawable != null) {
+                            drawable.setColorFilter(this.f78948P);
+                        }
+                        childAt.invalidate();
+                    }
+                }
             }
-            i2 += read;
+        } catch (Exception e) {
+            u94.m28732g(e);
         }
-        this.f75997b = null;
     }
 
-    /* renamed from: j */
-    public final byte[] m27568j() {
-        m27565g();
-        long m27564f = m27564f();
-        if (m27564f < 0 || m27564f > 2147483647L) {
-            xub.m31021i("the maximum supported byte/text string length is 2147483647 bytes");
-            return null;
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final void onThemeColorsChanged() {
+        try {
+            super.onThemeColorsChanged();
+            m30119g0();
+            m30120h0();
+        } catch (Exception e) {
+            u94.m28732g(e);
         }
-        if (this.f75996a.available() < m27564f) {
-            throw new EOFException();
-        }
-        int i = (int) m27564f;
-        byte[] bArr = new byte[i];
-        m27567i(i, bArr);
-        return bArr;
     }
 }

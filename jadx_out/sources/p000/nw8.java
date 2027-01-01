@@ -1,98 +1,103 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffColorFilter;
-import android.graphics.drawable.Drawable;
-import android.view.MotionEvent;
-import android.view.View;
-import org.telegram.messenger.web.R;
-import org.telegram.tgnet.TLRPC;
+import android.text.Editable;
+import android.text.TextWatcher;
+import org.telegram.messenger.Utilities;
+import org.telegram.p006ui.Components.EditTextBoldCursor;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class nw8 extends View {
+public final class nw8 implements TextWatcher {
 
     /* renamed from: a */
-    public final C0135cm f47129a;
+    public final /* synthetic */ byte f48370a;
 
     /* renamed from: b */
-    public final Drawable f47130b;
+    public final /* synthetic */ ow8 f48371b;
+
+    public /* synthetic */ nw8(ow8 ow8Var, byte b) {
+        this.f48370a = b;
+        this.f48371b = ow8Var;
+    }
+
+    @Override // android.text.TextWatcher
+    public final void afterTextChanged(Editable editable) {
+        byte b = this.f48370a;
+        ow8 ow8Var = this.f48371b;
+        switch (b) {
+            case 0:
+                ow8Var.m22246g0(true);
+                break;
+            case 1:
+                if (!ow8Var.f57350O) {
+                    EditTextBoldCursor editTextBoldCursor = ow8Var.f57353a[1];
+                    int selectionStart = editTextBoldCursor.getSelectionStart();
+                    String obj = editTextBoldCursor.getText().toString();
+                    StringBuilder sb = new StringBuilder(obj.length());
+                    int i = 0;
+                    while (i < obj.length()) {
+                        int i2 = i + 1;
+                        String substring = obj.substring(i, i2);
+                        if ("0123456789".contains(substring)) {
+                            sb.append(substring);
+                        }
+                        i = i2;
+                    }
+                    ow8Var.f57350O = true;
+                    int intValue = Utilities.m19069A(sb.toString()).intValue();
+                    if (intValue < 0 || intValue > 65535 || !obj.equals(sb.toString())) {
+                        if (intValue < 0) {
+                            editTextBoldCursor.setText("0");
+                        } else if (intValue > 65535) {
+                            editTextBoldCursor.setText("65535");
+                        } else {
+                            editTextBoldCursor.setText(sb.toString());
+                        }
+                    } else if (selectionStart >= 0) {
+                        editTextBoldCursor.setSelection(Math.min(selectionStart, editTextBoldCursor.length()));
+                    }
+                    ow8Var.f57350O = false;
+                    ow8Var.m22246g0(true);
+                    break;
+                }
+                break;
+            default:
+                ow8Var.m22246g0(true);
+                break;
+        }
+    }
+
+    @Override // android.text.TextWatcher
+    public final void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+        byte b = this.f48370a;
+    }
+
+    @Override // android.text.TextWatcher
+    public final void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+        byte b = this.f48370a;
+    }
+
+    /* renamed from: a */
+    private final void m18009a(int i, int i2, int i3, CharSequence charSequence) {
+    }
+
+    /* renamed from: b */
+    private final void m18010b(int i, int i2, int i3, CharSequence charSequence) {
+    }
 
     /* renamed from: c */
-    public float f47131c;
+    private final void m18011c(int i, int i2, int i3, CharSequence charSequence) {
+    }
 
     /* renamed from: d */
-    public boolean f47132d;
-
-    public nw8(cx8 cx8Var, Context context, int i, TLRPC.Document document) {
-        super(context);
-        if (document != null) {
-            this.f47129a = C0135cm.m4227l(cx8Var.f58180a, 5, document);
-            this.f47130b = null;
-        } else {
-            this.f47129a = null;
-            Drawable mutate = context.getDrawable(i == 0 ? R.drawable.emoji_tabs_faves : R.drawable.msg_emoji_recent).mutate();
-            this.f47130b = mutate;
-            mutate.setColorFilter(new PorterDuffColorFilter(-1711276033, PorterDuff.Mode.SRC_IN));
-        }
+    private final void m18012d(int i, int i2, int i3, CharSequence charSequence) {
     }
 
-    @Override // android.view.View
-    public final void onAttachedToWindow() {
-        super.onAttachedToWindow();
-        C0135cm c0135cm = this.f47129a;
-        if (c0135cm != null) {
-            c0135cm.m4233b(this);
-        }
+    /* renamed from: e */
+    private final void m18013e(int i, int i2, int i3, CharSequence charSequence) {
     }
 
-    @Override // android.view.View
-    public final void onDetachedFromWindow() {
-        super.onDetachedFromWindow();
-        C0135cm c0135cm = this.f47129a;
-        if (c0135cm != null) {
-            c0135cm.m4241o(this);
-        }
-    }
-
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        float f = this.f47132d ? 1.0f : 0.0f;
-        float f2 = this.f47131c;
-        if (f2 != f) {
-            if (Math.abs(f2 - f) >= 0.02f) {
-                float f3 = this.f47131c;
-                f = xf4.m30595z(f, f3, 0.35f, f3);
-            }
-            this.f47131c = f;
-            invalidate();
-        }
-        float interpolation = (1.0f - (d03.f10809g.getInterpolation(this.f47131c) * 0.15f)) * AbstractC1097nl.m16645M(26.0f);
-        float f4 = interpolation / 2.0f;
-        int width = (int) ((getWidth() / 2.0f) - f4);
-        int height = (int) ((getHeight() / 2.0f) - f4);
-        Drawable drawable = this.f47129a;
-        if (drawable == null) {
-            drawable = this.f47130b;
-        }
-        if (drawable != null) {
-            drawable.setBounds(width, height, (int) (width + interpolation), (int) (height + interpolation));
-            pw8.m22233b(canvas, drawable);
-        }
-    }
-
-    @Override // android.view.View
-    public final boolean onTouchEvent(MotionEvent motionEvent) {
-        int actionMasked = motionEvent.getActionMasked();
-        if (actionMasked == 0) {
-            this.f47132d = true;
-            invalidate();
-        } else if (actionMasked == 1 || actionMasked == 3) {
-            this.f47132d = false;
-            invalidate();
-        }
-        return super.onTouchEvent(motionEvent);
+    /* renamed from: f */
+    private final void m18014f(int i, int i2, int i3, CharSequence charSequence) {
     }
 }

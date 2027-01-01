@@ -1,22 +1,25 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class n4e implements lo7 {
+public final class n4e extends ih6 {
 
-    /* renamed from: a */
-    public static final n4e f44353a = new n4e();
+    /* renamed from: g */
+    public String f45820g;
 
-    static {
-        eqb.m6874x(eqb.m6865o(r9d.class, eqb.m6869s(eqb.m6865o(r9d.class, eqb.m6869s(eqb.m6865o(r9d.class, new m8d(1)), 2)), 3)));
+    public n4e(String str) {
+        this.f45820g = str;
     }
 
-    @Override // p000.uy3
+    @Override // p000.ih6
     /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
-        }
-        throw null;
+    public final void mo808a(kbg kbgVar) {
+        kbgVar.mo7110o(this);
+    }
+
+    @Override // p000.ih6
+    /* renamed from: f */
+    public final String mo11859f() {
+        return "literal=" + this.f45820g;
     }
 }

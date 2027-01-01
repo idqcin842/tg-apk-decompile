@@ -1,31 +1,29 @@
 package p000;
 
-import android.os.Bundle;
-import android.os.Parcelable;
-import androidx.versionedparcelable.ParcelImpl;
+import java.io.RandomAccessFile;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class pv7 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class pv7 {
 
     /* renamed from: a */
-    public static final sze f58109a = new sze((byte) 16);
+    public final int f61179a;
 
-    /* renamed from: a */
-    public static eac m22193a(Bundle bundle) {
-        try {
-            Bundle bundle2 = (Bundle) bundle.getParcelable("android.support.v4.media.session.SESSION_TOKEN2");
-            if (bundle2 == null) {
-                return null;
-            }
-            bundle2.setClassLoader(pv7.class.getClassLoader());
-            Parcelable parcelable = bundle2.getParcelable("a");
-            if (parcelable instanceof ParcelImpl) {
-                return ((ParcelImpl) parcelable).f3060a;
-            }
-            throw new IllegalArgumentException("Invalid parcel");
-        } catch (RuntimeException unused) {
-            return null;
-        }
+    /* renamed from: b */
+    public final int f61180b;
+
+    /* renamed from: c */
+    public final int f61181c;
+
+    /* renamed from: d */
+    public final int f61182d;
+
+    public pv7(RandomAccessFile randomAccessFile) {
+        randomAccessFile.readUnsignedShort();
+        this.f61179a = randomAccessFile.readUnsignedShort();
+        randomAccessFile.readUnsignedShort();
+        this.f61180b = randomAccessFile.readUnsignedShort();
+        this.f61181c = randomAccessFile.readUnsignedShort();
+        this.f61182d = randomAccessFile.readUnsignedShort();
     }
 }

@@ -1,24 +1,47 @@
 package p000;
 
-import java.util.LinkedHashMap;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class jf7 extends wx2 {
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public jf7(wx2 wx2Var) {
-        super((byte) 0);
-        wx2Var.getClass();
-        ((LinkedHashMap) this.f81948a).putAll((LinkedHashMap) wx2Var.f81948a);
-    }
+public final class jf7 {
 
-    @Override // p000.wx2
+    /* renamed from: a */
+    public final byte f34050a;
+
     /* renamed from: b */
-    public final Object mo13232b(vx2 vx2Var) {
-        return ((LinkedHashMap) this.f81948a).get(vx2Var);
+    public final byte f34051b;
+
+    /* renamed from: c */
+    public final float f34052c;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public jf7(float f, int i, int i2) {
+        this.f34050a = i;
+        this.f34051b = i2;
+        this.f34052c = f;
     }
 
-    public jf7() {
-        this(ux2.f74616b);
+    /* renamed from: a */
+    public static jf7 m13124a(int i) {
+        int i2 = (i >> 13) & 7;
+        if (i2 == 0) {
+            return null;
+        }
+        return new jf7(((i & 511) * ((i & 512) != 0 ? -1 : 1)) / 10.0f, i2, (i >> 10) & 7);
+    }
+
+    public final boolean equals(Object obj) {
+        if (!(obj instanceof jf7)) {
+            return false;
+        }
+        jf7 jf7Var = (jf7) obj;
+        return this.f34050a == jf7Var.f34050a && this.f34051b == jf7Var.f34051b && Float.compare(this.f34052c, jf7Var.f34052c) == 0;
+    }
+
+    public final int hashCode() {
+        return Float.floatToIntBits(this.f34052c) + (((this.f34050a * 31) + this.f34051b) * 31);
+    }
+
+    public final String toString() {
+        return "GainField{name=" + ((int) this.f34050a) + ", originator=" + ((int) this.f34051b) + ", gain=" + this.f34052c + '}';
     }
 }

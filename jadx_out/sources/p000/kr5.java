@@ -1,110 +1,156 @@
 package p000;
 
-import java.util.Arrays;
+import android.animation.AnimatorSet;
+import android.animation.ObjectAnimator;
+import android.content.Context;
+import android.util.Property;
+import android.view.View;
+import android.view.ViewGroup;
+import java.util.ArrayList;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class kr5 extends hcb implements tn4 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class kr5 extends ViewGroup {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f37594a;
+    public AnimatorSet f38467a;
 
     /* renamed from: b */
-    public boolean f37595b;
+    public boolean f38468b;
 
     /* renamed from: c */
-    public final /* synthetic */ mr5 f37596c;
+    public final ArrayList f38469c;
 
     /* renamed from: d */
-    public final /* synthetic */ sh8 f37597d;
+    public yb5 f38470d;
 
     /* renamed from: e */
-    public final /* synthetic */ Long f37598e;
+    public int f38471e;
+
+    /* renamed from: f */
+    public final /* synthetic */ lr5 f38472f;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ kr5(mr5 mr5Var, sh8 sh8Var, Long l, ju2 ju2Var, byte b) {
-        super(2, ju2Var);
-        this.f37594a = b;
-        this.f37596c = mr5Var;
-        this.f37597d = sh8Var;
-        this.f37598e = l;
+    public kr5(lr5 lr5Var, Context context) {
+        super(context);
+        this.f38472f = lr5Var;
+        this.f38469c = new ArrayList();
     }
 
-    @Override // p000.cd0
-    public final ju2 create(Object obj, ju2 ju2Var) {
-        switch (this.f37594a) {
-            case 0:
-                return new kr5(this.f37596c, this.f37597d, this.f37598e, ju2Var, (byte) 0);
-            default:
-                return new kr5(this.f37596c, this.f37597d, this.f37598e, ju2Var, (byte) 1);
+    /* renamed from: a */
+    public final void m14776a(yb5 yb5Var) {
+        lr5 lr5Var = this.f38472f;
+        lr5Var.f41381H.remove(yb5Var.getKey());
+        lr5Var.f41382I.remove(yb5Var);
+        yb5Var.setOnClickListener(null);
+        AnimatorSet animatorSet = this.f38467a;
+        if (animatorSet != null && animatorSet.isRunning()) {
+            this.f38467a.setupEndValues();
+            this.f38467a.cancel();
+        }
+        this.f38468b = false;
+        AnimatorSet animatorSet2 = new AnimatorSet();
+        this.f38467a = animatorSet2;
+        animatorSet2.addListener(new C1523s5(this, yb5Var, (byte) 28));
+        this.f38467a.setInterpolator(b03.f3708h);
+        this.f38467a.setDuration(320L);
+        this.f38470d = yb5Var;
+        ArrayList arrayList = this.f38469c;
+        arrayList.clear();
+        arrayList.add(ObjectAnimator.ofFloat(this.f38470d, (Property<yb5, Float>) View.SCALE_X, 1.0f, 0.75f));
+        arrayList.add(ObjectAnimator.ofFloat(this.f38470d, (Property<yb5, Float>) View.SCALE_Y, 1.0f, 0.75f));
+        arrayList.add(ObjectAnimator.ofFloat(this.f38470d, (Property<yb5, Float>) View.ALPHA, 1.0f, 0.0f));
+        requestLayout();
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
+        int childCount = getChildCount();
+        for (int i5 = 0; i5 < childCount; i5++) {
+            View childAt = getChildAt(i5);
+            childAt.layout(0, 0, childAt.getMeasuredWidth(), childAt.getMeasuredHeight());
         }
     }
 
-    @Override // p000.tn4
-    public final Object invoke(Object obj, Object obj2) {
-        byte b = this.f37594a;
-        k5c k5cVar = k5c.f35904a;
-        ev2 ev2Var = (ev2) obj;
-        ju2 ju2Var = (ju2) obj2;
-        switch (b) {
+    @Override // android.view.View
+    public final void onMeasure(int i, int i2) {
+        ArrayList arrayList;
+        int i3;
+        int childCount = getChildCount();
+        int size = View.MeasureSpec.getSize(i);
+        int m8796M = AbstractC0361gm.m8796M(8.0f);
+        int i4 = size - (m8796M << 1);
+        int i5 = m8796M;
+        int i6 = i5;
+        int i7 = 0;
+        int i8 = 0;
+        int i9 = 0;
+        int i10 = 0;
+        while (true) {
+            arrayList = this.f38469c;
+            if (i7 >= childCount) {
+                break;
+            }
+            View childAt = getChildAt(i7);
+            if (childAt instanceof yb5) {
+                childAt.measure(View.MeasureSpec.makeMeasureSpec(i4, TLObject.FLAG_31), View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(28.0f), TLObject.FLAG_30));
+                if (childAt != this.f38470d && childAt.getMeasuredWidth() + i9 > i4) {
+                    i6 += AbstractC0361gm.m8796M(34.0f);
+                    i9 = 0;
+                }
+                if (childAt.getMeasuredWidth() + i10 > i4) {
+                    i5 += AbstractC0361gm.m8796M(34.0f);
+                    i10 = 0;
+                }
+                int i11 = m8796M + i9;
+                if (!this.f38468b) {
+                    yb5 yb5Var = this.f38470d;
+                    if (childAt == yb5Var) {
+                        childAt.setTranslationX(m8796M + i10);
+                        childAt.setTranslationY(i5);
+                    } else if (yb5Var != null) {
+                        float f = i11;
+                        if (childAt.getTranslationX() != f) {
+                            i3 = 1;
+                            arrayList.add(ObjectAnimator.ofFloat(childAt, (Property<View, Float>) View.TRANSLATION_X, f));
+                        } else {
+                            i3 = 1;
+                        }
+                        float f2 = i6;
+                        if (childAt.getTranslationY() != f2) {
+                            float[] fArr = new float[i3];
+                            fArr[0] = f2;
+                            arrayList.add(ObjectAnimator.ofFloat(childAt, (Property<View, Float>) View.TRANSLATION_Y, fArr));
+                        }
+                    } else {
+                        childAt.setTranslationX(i11);
+                        childAt.setTranslationY(i6);
+                    }
+                }
+                if (childAt != this.f38470d) {
+                    int m14965w = kx8.m14965w(6.0f, childAt.getMeasuredWidth(), i9);
+                    i8 = Math.max(i8, i6);
+                    i9 = m14965w;
+                }
+                i10 = kx8.m14965w(6.0f, childAt.getMeasuredWidth(), i10);
+            }
+            i7++;
         }
-        return ((kr5) create(ev2Var, ju2Var)).invokeSuspend(k5cVar);
-    }
-
-    @Override // p000.cd0
-    public final Object invokeSuspend(Object obj) {
-        byte b = this.f37594a;
-        Long l = this.f37598e;
-        sh8 sh8Var = this.f37597d;
-        mr5 mr5Var = this.f37596c;
-        fv2 fv2Var = fv2.f19799a;
-        byte b2 = 1;
-        ju2 ju2Var = null;
-        switch (b) {
-            case 0:
-                boolean z = this.f37595b;
-                if (!z) {
-                    bse.m3238b(obj);
-                    bi4 data = ((f33) mr5Var.f43232c.f31254b).getData();
-                    this.f37595b = true;
-                    obj = nge.m16470a(data, this);
-                    if (obj == fv2Var) {
-                        return fv2Var;
-                    }
-                } else {
-                    if (!z) {
-                        wdb.m29485b("call to 'resume' before 'invoke' with coroutine");
-                        return null;
-                    }
-                    bse.m3238b(obj);
-                }
-                mf7 mf7Var = (mf7) obj;
-                if (mf7Var == null) {
-                    return l;
-                }
-                sh8Var.getClass();
-                Object obj2 = mf7Var.f42210a.get(sh8Var);
-                if (obj2 instanceof byte[]) {
-                    byte[] bArr = (byte[]) obj2;
-                    obj2 = Arrays.copyOf(bArr, bArr.length);
-                }
-                return obj2 != null ? obj2 : l;
-            default:
-                boolean z2 = this.f37595b;
-                if (z2) {
-                    if (z2) {
-                        bse.m3238b(obj);
-                        return obj;
-                    }
-                    wdb.m29485b("call to 'resume' before 'invoke' with coroutine");
-                    return null;
-                }
-                bse.m3238b(obj);
-                iu3 iu3Var = mr5Var.f43232c;
-                lr5 lr5Var = new lr5(sh8Var, l, null);
-                this.f37595b = true;
-                Object mo6147y = iu3Var.mo6147y(new qh8(lr5Var, ju2Var, b2), this);
-                return mo6147y == fv2Var ? fv2Var : mo6147y;
+        int m14965w2 = kx8.m14965w(28.0f, i8, m8796M);
+        if (!this.f38468b) {
+            AnimatorSet animatorSet = this.f38467a;
+            if (animatorSet != null) {
+                this.f38471e = m14965w2;
+                animatorSet.playTogether(arrayList);
+                this.f38467a.start();
+                this.f38468b = true;
+            } else {
+                this.f38471e = Math.max(m14965w2, AbstractC0361gm.m8796M(28.0f) + i5 + m8796M);
+            }
         }
+        lr5 lr5Var = this.f38472f;
+        lr5Var.f41387a.m18251a(lr5Var.f41382I.isEmpty() ? 0.0f : Math.min(m14965w2, lr5Var.f41398x));
+        setMeasuredDimension(size, this.f38471e);
     }
 }

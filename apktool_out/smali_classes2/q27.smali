@@ -1,39 +1,39 @@
 .class public final synthetic Lq27;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ln8c;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Lr27;
+.field public final synthetic a:B
 
-.field public final synthetic b:Landroid/graphics/Canvas;
+.field public final synthetic b:Lz27;
 
-.field public final synthetic c:F
+.field public final synthetic c:Landroid/content/Context;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lr27;Landroid/graphics/Canvas;F)V
+.method public synthetic constructor <init>(Lz27;Landroid/content/Context;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p3, p0, Lq27;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lq27;->b:Lz27;
+
     .line 4
-    iput-object p1, p0, Lq27;->a:Lr27;
-
     .line 5
+    iput-object p2, p0, Lq27;->c:Landroid/content/Context;
+
     .line 6
-    iput-object p2, p0, Lq27;->b:Landroid/graphics/Canvas;
-
     .line 7
-    .line 8
-    iput p3, p0, Lq27;->c:F
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 8
     .line 9
     .line 10
     return-void
@@ -41,145 +41,104 @@
 
 
 # virtual methods
-.method public final run()Ljava/lang/Object;
-    .locals 5
+.method public final run()V
+    .locals 3
 
     .line 1
-    iget-object v0, p0, Lq27;->b:Landroid/graphics/Canvas;
+    iget-byte v0, p0, Lq27;->a:B
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Landroid/graphics/Canvas;->save()I
+    iget-object v1, p0, Lq27;->c:Landroid/content/Context;
 
     .line 4
     .line 5
+    iget-object p0, p0, Lq27;->b:Lz27;
+
     .line 6
-    iget-object v1, p0, Lq27;->a:Lr27;
-
     .line 7
-    .line 8
-    iget-object v1, v1, Lr27;->d0:Lw27;
+    packed-switch v0, :pswitch_data_0
 
+    .line 8
     .line 9
     .line 10
-    iget-object v2, v1, Lw27;->S:Lou1;
+    invoke-static {v1}, Lgm;->G1(Landroid/content/Context;)Z
 
     .line 11
     .line 12
-    invoke-virtual {v2}, Landroid/view/View;->getX()F
-
     .line 13
-    .line 14
-    .line 15
-    move-result v2
+    move-result v0
 
+    .line 14
+    if-eqz v0, :cond_0
+
+    .line 15
     .line 16
-    iget-object v3, v1, Lw27;->S:Lou1;
+    new-instance v0, Ljk8;
 
     .line 17
     .line 18
-    invoke-virtual {v3}, Landroid/view/View;->getY()F
+    iget-object p0, p0, Lz27;->g0:Lf37;
 
     .line 19
     .line 20
-    .line 21
-    move-result v3
+    iget-object p0, p0, Lf37;->J:Lb37;
 
+    .line 21
     .line 22
-    iget-object v4, v1, Lw27;->S:Lou1;
+    const/16 v2, 0x2b
 
     .line 23
     .line 24
-    invoke-virtual {v4}, Landroid/view/View;->getScrollY()I
+    invoke-direct {v0, v2, p0, v1}, Ljk8;-><init>(ILs7e;Landroid/content/Context;)V
 
     .line 25
     .line 26
     .line 27
-    move-result v4
+    invoke-virtual {v0}, Ljk8;->show()V
 
     .line 28
-    int-to-float v4, v4
-
     .line 29
-    sub-float/2addr v3, v4
-
     .line 30
-    invoke-virtual {v0, v2, v3}, Landroid/graphics/Canvas;->translate(FF)V
+    :cond_0
+    return-void
 
     .line 31
+    :pswitch_0
+    iget-object v0, p0, Lz27;->g0:Lf37;
+
     .line 32
     .line 33
-    iget-object v2, v1, Lw27;->S:Lou1;
+    const/4 v2, 0x0
 
     .line 34
-    .line 35
-    invoke-virtual {v2}, Landroid/widget/TextView;->getTextSize()F
+    invoke-virtual {v0, v2}, Lf37;->a(Z)V
 
+    .line 35
     .line 36
     .line 37
-    .line 38
-    move-result v2
+    new-instance v0, Lq27;
 
+    .line 38
     .line 39
-    iget p0, p0, Lq27;->c:F
+    const/4 v2, 0x1
 
     .line 40
+    invoke-direct {v0, p0, v1, v2}, Lq27;-><init>(Lz27;Landroid/content/Context;B)V
+
     .line 41
-    div-float/2addr p0, v2
-
     .line 42
-    iget-object v2, v1, Lw27;->S:Lou1;
-
     .line 43
-    .line 44
-    invoke-virtual {v2}, Landroid/view/View;->getPaddingLeft()I
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
+    .line 44
     .line 45
     .line 46
+    return-void
+
     .line 47
-    move-result v2
-
-    .line 48
-    int-to-float v2, v2
-
-    .line 49
-    iget-object v3, v1, Lw27;->S:Lou1;
-
-    .line 50
-    .line 51
-    invoke-virtual {v3}, Landroid/view/View;->getPaddingTop()I
-
-    .line 52
-    .line 53
-    .line 54
-    move-result v3
-
-    .line 55
-    int-to-float v3, v3
-
-    .line 56
-    invoke-virtual {v0, p0, p0, v2, v3}, Landroid/graphics/Canvas;->scale(FFFF)V
-
-    .line 57
-    .line 58
-    .line 59
-    iget-object p0, v1, Lw27;->S:Lou1;
-
-    .line 60
-    .line 61
-    invoke-virtual {p0, v0}, Landroid/view/View;->draw(Landroid/graphics/Canvas;)V
-
-    .line 62
-    .line 63
-    .line 64
-    invoke-virtual {v0}, Landroid/graphics/Canvas;->restore()V
-
-    .line 65
-    .line 66
-    .line 67
-    sget-object p0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-
-    .line 68
-    .line 69
-    return-object p0
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

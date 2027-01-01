@@ -1,18 +1,18 @@
 .class public final Lcb3;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lz3;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Landroid/content/DialogInterface$OnCancelListener;
+.implements Ljava/util/concurrent/ScheduledFuture;
 
 
 # instance fields
-.field public final synthetic a:Lfb3;
+.field public final n:Ljava/util/concurrent/ScheduledFuture;
 
 
 # direct methods
-.method public constructor <init>(Lfb3;)V
-    .locals 0
+.method public constructor <init>(Lbb3;)V
+    .locals 2
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -20,36 +20,124 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lcb3;->a:Lfb3;
+    new-instance v0, Lo73;
 
     .line 5
     .line 6
+    const/4 v1, 0x1
+
+    .line 7
+    invoke-direct {v0, p0, v1}, Lo73;-><init>(Ljava/lang/Object;B)V
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-interface {p1, v0}, Lbb3;->a(Lo73;)Ljava/util/concurrent/ScheduledFuture;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p1
+
+    .line 14
+    iput-object p1, p0, Lcb3;->n:Ljava/util/concurrent/ScheduledFuture;
+
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final onCancel(Landroid/content/DialogInterface;)V
+.method public final compareTo(Ljava/lang/Object;)I
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcb3;->a:Lfb3;
+    check-cast p1, Ljava/util/concurrent/Delayed;
 
     .line 2
     .line 3
-    iget-object p1, p0, Lfb3;->w0:Landroid/app/Dialog;
+    iget-object p0, p0, Lcb3;->n:Ljava/util/concurrent/ScheduledFuture;
 
     .line 4
     .line 5
-    if-eqz p1, :cond_0
+    invoke-interface {p0, p1}, Ljava/lang/Comparable;->compareTo(Ljava/lang/Object;)I
 
     .line 6
     .line 7
-    invoke-virtual {p0, p1}, Lfb3;->onCancel(Landroid/content/DialogInterface;)V
+    .line 8
+    move-result p0
+
+    .line 9
+    return p0
+.end method
+
+.method public final d()V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lcb3;->n:Ljava/util/concurrent/ScheduledFuture;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lz3;->a:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    instance-of v1, p0, Ls3;
+
+    .line 6
+    .line 7
+    if-eqz v1, :cond_0
 
     .line 8
     .line 9
+    check-cast p0, Ls3;
+
     .line 10
+    .line 11
+    iget-boolean p0, p0, Ls3;->a:Z
+
+    .line 12
+    .line 13
+    if-eqz p0, :cond_0
+
+    .line 14
+    .line 15
+    const/4 p0, 0x1
+
+    .line 16
+    goto :goto_0
+
+    .line 17
     :cond_0
+    const/4 p0, 0x0
+
+    .line 18
+    :goto_0
+    invoke-interface {v0, p0}, Ljava/util/concurrent/Future;->cancel(Z)Z
+
+    .line 19
+    .line 20
+    .line 21
     return-void
+.end method
+
+.method public final getDelay(Ljava/util/concurrent/TimeUnit;)J
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcb3;->n:Ljava/util/concurrent/ScheduledFuture;
+
+    .line 2
+    .line 3
+    invoke-interface {p0, p1}, Ljava/util/concurrent/Delayed;->getDelay(Ljava/util/concurrent/TimeUnit;)J
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-wide p0
+
+    .line 7
+    return-wide p0
 .end method

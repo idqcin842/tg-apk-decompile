@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_messageActionLoginUnknownLocation;
-.super Lorg/telegram/tgnet/TLRPC$MessageAction;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lzzb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -23,7 +23,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$MessageAction;-><init>()V
+    invoke-direct {p0}, Lzzb;-><init>()V
 
     .line 2
     .line 3
@@ -45,7 +45,7 @@
     move-result-object v0
 
     .line 5
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->title:Ljava/lang/String;
+    iput-object v0, p0, Lzzb;->title:Ljava/lang/String;
 
     .line 6
     .line 7
@@ -57,7 +57,7 @@
     move-result-object p1
 
     .line 11
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->address:Ljava/lang/String;
+    iput-object p1, p0, Lzzb;->address:Ljava/lang/String;
 
     .line 12
     .line 13
@@ -78,7 +78,7 @@
     .line 5
     .line 6
     .line 7
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->title:Ljava/lang/String;
+    iget-object v0, p0, Lzzb;->title:Ljava/lang/String;
 
     .line 8
     .line 9
@@ -87,7 +87,7 @@
     .line 10
     .line 11
     .line 12
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$MessageAction;->address:Ljava/lang/String;
+    iget-object p0, p0, Lzzb;->address:Ljava/lang/String;
 
     .line 13
     .line 14

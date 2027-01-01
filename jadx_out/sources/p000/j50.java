@@ -1,596 +1,288 @@
 package p000;
 
-import android.media.AudioTimestamp;
-import android.media.AudioTrack;
-import android.media.metrics.LogSessionId;
-import android.os.Build;
-import java.lang.reflect.Method;
-import java.math.RoundingMode;
-import java.nio.ByteBuffer;
-import java.nio.ByteOrder;
-import java.util.HashSet;
-import java.util.concurrent.ScheduledExecutorService;
+import java.util.ArrayList;
+import java.util.Locale;
+import org.telegram.SQLite.SQLiteCursor;
+import org.telegram.SQLite.SQLiteDatabase;
+import org.telegram.tgnet.ConnectionsManager;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class j50 {
-
-    /* renamed from: s */
-    public static final Object f33125s = new Object();
-
-    /* renamed from: t */
-    public static ScheduledExecutorService f33126t;
-
-    /* renamed from: u */
-    public static int f33127u;
+public final /* synthetic */ class j50 implements Runnable {
 
     /* renamed from: a */
-    public final AudioTrack f33128a;
+    public final /* synthetic */ byte f33234a;
 
     /* renamed from: b */
-    public final r10 f33129b;
+    public final /* synthetic */ int f33235b;
 
     /* renamed from: c */
-    public final re6 f33130c;
+    public final /* synthetic */ long f33236c;
 
     /* renamed from: d */
-    public e50 f33131d;
+    public final /* synthetic */ long f33237d;
 
     /* renamed from: e */
-    public final m50 f33132e;
+    public final /* synthetic */ Object f33238e;
 
-    /* renamed from: f */
-    public final boolean f33133f;
-
-    /* renamed from: g */
-    public final int f33134g;
-
-    /* renamed from: h */
-    public final i50 f33135h;
-
-    /* renamed from: i */
-    public final h46 f33136i = new h46(Thread.currentThread());
-
-    /* renamed from: j */
-    public boolean f33137j;
-
-    /* renamed from: k */
-    public long f33138k;
-
-    /* renamed from: l */
-    public long f33139l;
-
-    /* renamed from: m */
-    public long f33140m;
-
-    /* renamed from: n */
-    public ByteBuffer f33141n;
-
-    /* renamed from: o */
-    public int f33142o;
-
-    /* renamed from: p */
-    public int f33143p;
-
-    /* renamed from: q */
-    public int f33144q;
-
-    /* renamed from: r */
-    public boolean f33145r;
-
-    public j50(AudioTrack audioTrack, r10 r10Var, re6 re6Var, edb edbVar) {
-        int i;
-        this.f33128a = audioTrack;
-        this.f33129b = r10Var;
-        this.f33130c = re6Var;
-        int i2 = r10Var.f61867a;
-        boolean m15398N = m8c.m15398N(i2);
-        this.f33133f = m15398N;
-        if (m15398N) {
-            i = m8c.m15440u(i2) * Integer.bitCount(r10Var.f61869c);
-            this.f33134g = i;
-        } else {
-            i = -1;
-            this.f33134g = -1;
-        }
-        this.f33132e = new m50(new yv4(this, (byte) 8), edbVar, audioTrack, r10Var.f61867a, i, r10Var.f61872f);
-        if (Build.VERSION.SDK_INT >= 24 && re6Var != null) {
-            this.f33131d = new e50(audioTrack, re6Var);
-        }
-        this.f33135h = m12989c() ? new i50(this) : null;
+    public /* synthetic */ j50(int i, long j, long j2, String str) {
+        this.f33234a = (byte) 2;
+        this.f33235b = i;
+        this.f33238e = str;
+        this.f33236c = j;
+        this.f33237d = j2;
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:10:0x02fe  */
-    /* JADX WARN: Removed duplicated region for block: B:118:0x02bd  */
-    /* JADX WARN: Removed duplicated region for block: B:132:0x0233  */
-    /* JADX WARN: Removed duplicated region for block: B:135:0x0157  */
-    /* JADX WARN: Removed duplicated region for block: B:136:0x00ec  */
-    /* JADX WARN: Removed duplicated region for block: B:13:0x0305  */
-    /* JADX WARN: Removed duplicated region for block: B:17:0x0331  */
-    /* JADX WARN: Removed duplicated region for block: B:20:0x0339  */
-    /* JADX WARN: Removed duplicated region for block: B:41:0x0324  */
-    /* JADX WARN: Removed duplicated region for block: B:42:0x0300  */
-    /* JADX WARN: Removed duplicated region for block: B:72:0x00e9  */
-    /* JADX WARN: Removed duplicated region for block: B:80:0x0122  */
-    /* JADX WARN: Removed duplicated region for block: B:87:0x015d  */
-    /* JADX WARN: Removed duplicated region for block: B:93:0x0240  */
-    /* renamed from: a */
+    /* JADX WARN: Removed duplicated region for block: B:72:0x0237  */
+    /* JADX WARN: Removed duplicated region for block: B:74:0x023a A[Catch: Exception -> 0x028e, TryCatch #0 {Exception -> 0x028e, blocks: (B:13:0x003b, B:16:0x0094, B:18:0x00d1, B:20:0x00d7, B:25:0x00df, B:31:0x00ee, B:35:0x00fa, B:37:0x00fe, B:39:0x0130, B:40:0x0139, B:42:0x014d, B:43:0x0137, B:47:0x0155, B:49:0x0166, B:51:0x017a, B:53:0x0186, B:54:0x0196, B:57:0x01a3, B:59:0x01a7, B:62:0x0240, B:63:0x01aa, B:65:0x01ae, B:68:0x01ba, B:70:0x0233, B:74:0x023a, B:76:0x023e, B:81:0x01cb, B:83:0x01d8, B:85:0x01e5, B:87:0x01f2, B:88:0x01ff, B:90:0x0204, B:93:0x0215, B:96:0x0222, B:97:0x022b, B:99:0x024c, B:101:0x0254, B:103:0x0274, B:106:0x027e, B:108:0x00b7), top: B:12:0x003b }] */
+    @Override // java.lang.Runnable
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
-    public final long m12987a() {
-        long j;
-        m50 m50Var;
-        edb edbVar;
+    public final void run() {
+        SQLiteCursor queryFinalized;
         int i;
-        AudioTrack audioTrack;
+        int i2;
+        int i3;
+        long j;
         long j2;
-        boolean z;
-        long m15309b;
-        long j3;
-        long m15410Z;
-        byte b;
-        String str;
-        long j4;
-        boolean z2;
-        z40 z40Var;
-        z40 z40Var2;
-        boolean timestamp;
-        boolean z3;
-        long j5;
-        AudioTimestamp audioTimestamp;
-        z40 z40Var3;
-        byte b2;
-        byte b3;
-        Method method;
-        Method method2;
-        long intValue;
-        long m12988b = m12988b();
-        m50 m50Var2 = this.f33132e;
-        edb edbVar2 = m50Var2.f41172b;
-        int i2 = m50Var2.f41175e;
-        a50 a50Var = m50Var2.f41178h;
-        AudioTrack audioTrack2 = m50Var2.f41174d;
-        if (audioTrack2.getPlayState() == 3) {
-            long[] jArr = m50Var2.f41173c;
-            edbVar2.getClass();
-            j2 = 1000;
-            long nanoTime = System.nanoTime() / 1000;
-            if (nanoTime - m50Var2.f41182l >= 30000) {
-                long m15410Z2 = m8c.m15410Z(i2, m50Var2.m15308a());
-                if (m15410Z2 != 0) {
-                    jArr[m50Var2.f41189s] = m8c.m15392H(m15410Z2, m50Var2.f41179i) - nanoTime;
-                    m50Var2.f41189s = (m50Var2.f41189s + 1) % 10;
-                    int i3 = m50Var2.f41190t;
-                    if (i3 < 10) {
-                        m50Var2.f41190t = i3 + 1;
+        dq6 dq6Var;
+        byte b = this.f33234a;
+        int i4 = 0;
+        int i5 = 2;
+        long j3 = this.f33237d;
+        long j4 = this.f33236c;
+        int i6 = this.f33235b;
+        Object obj = this.f33238e;
+        switch (b) {
+            case 0:
+                m50 m50Var = (m50) ((ye2) obj).f89408c;
+                String str = jwe.f35409a;
+                z53 z53Var = ((d34) m50Var).f10577a.f33011s;
+                C1612uk m33760U = z53Var.m33760U();
+                z53Var.m33761V(m33760U, 1011, new w53(m33760U, this.f33235b, this.f33236c, this.f33237d));
+                break;
+            case 1:
+                z53 z53Var2 = ((sc0) obj).f69022b;
+                C0954jq c0954jq = z53Var2.f92410d;
+                C1612uk m33757R = z53Var2.m33757R(((kn5) c0954jq.f34941b).isEmpty() ? null : (mx6) gbh.m8174c((kn5) c0954jq.f34941b));
+                z53Var2.m33761V(m33757R, 1006, new C1757yg(m33757R, this.f33235b, this.f33236c, this.f33237d));
+                break;
+            case 2:
+                xm7.m32092f(i6).m32101k(xm7.f86647Y1, (String) obj, Long.valueOf(j4), Long.valueOf(j3));
+                break;
+            case 3:
+                dq6 dq6Var2 = (dq6) obj;
+                dq6Var2.getClass();
+                try {
+                    int[] iArr = new int[9];
+                    iArr[0] = -1;
+                    iArr[1] = -1;
+                    iArr[2] = -1;
+                    iArr[3] = -1;
+                    iArr[4] = -1;
+                    iArr[5] = -1;
+                    iArr[6] = -1;
+                    iArr[7] = -1;
+                    iArr[8] = -1;
+                    int i7 = 8;
+                    int[] iArr2 = new int[9];
+                    iArr2[0] = -1;
+                    iArr2[1] = -1;
+                    iArr2[2] = -1;
+                    iArr2[3] = -1;
+                    iArr2[4] = -1;
+                    iArr2[5] = -1;
+                    iArr2[6] = -1;
+                    iArr2[7] = -1;
+                    iArr2[8] = -1;
+                    int i8 = 7;
+                    int[] iArr3 = new int[9];
+                    iArr3[0] = 0;
+                    iArr3[1] = 0;
+                    iArr3[2] = 0;
+                    iArr3[3] = 0;
+                    iArr3[4] = 0;
+                    iArr3[5] = 0;
+                    iArr3[6] = 0;
+                    iArr3[7] = 0;
+                    iArr3[8] = 0;
+                    long j5 = this.f33236c;
+                    dq6 dq6Var3 = dq6Var2;
+                    long j6 = this.f33237d;
+                    if (j5 != 0) {
+                        SQLiteDatabase sQLiteDatabase = dq6Var3.getMessagesStorage().f26609b;
+                        Locale locale = Locale.US;
+                        queryFinalized = sQLiteDatabase.queryFinalized("SELECT type, count, old FROM media_counts_topics WHERE uid = " + j6 + " AND topic_id = " + j5, new Object[0]);
+                    } else {
+                        SQLiteDatabase sQLiteDatabase2 = dq6Var3.getMessagesStorage().f26609b;
+                        Locale locale2 = Locale.US;
+                        queryFinalized = sQLiteDatabase2.queryFinalized("SELECT type, count, old FROM media_counts_v2 WHERE uid = " + j6, new Object[0]);
                     }
-                    m50Var2.f41182l = nanoTime;
-                    m50Var2.f41181k = 0L;
-                    int i4 = 0;
-                    while (true) {
-                        int i5 = m50Var2.f41190t;
-                        if (i4 >= i5) {
+                    while (queryFinalized.next()) {
+                        int intValue = queryFinalized.intValue(0);
+                        if (intValue >= 0 && intValue < 9) {
+                            int intValue2 = queryFinalized.intValue(1);
+                            iArr[intValue] = intValue2;
+                            iArr2[intValue] = intValue2;
+                            iArr3[intValue] = queryFinalized.intValue(2);
+                        }
+                    }
+                    queryFinalized.dispose();
+                    if (!uc3.m28826B(j6)) {
+                        long j7 = j5;
+                        xod xodVar = new xod();
+                        xodVar.peer = dq6Var3.getMessagesController().m25785n1(j6);
+                        if (j5 != 0) {
+                            if (j6 == dq6Var3.getUserConfig().m27344e()) {
+                                xodVar.saved_peer_id = dq6Var3.getMessagesController().m25785n1(j7);
+                                xodVar.flags |= 4;
+                            } else {
+                                xodVar.top_msg_id = (int) j7;
+                                xodVar.flags |= 1;
+                            }
+                        }
+                        int i9 = 0;
+                        boolean z = false;
+                        while (i9 < 9) {
+                            if (xodVar.peer == null) {
+                                iArr[i9] = i4;
+                            } else if (iArr[i9] == -1 || iArr3[i9] == 1) {
+                                if (i9 == 0) {
+                                    i = i4;
+                                    xodVar.filters.add(new y4c());
+                                } else {
+                                    i = i4;
+                                    if (i9 == 1) {
+                                        xodVar.filters.add(new u4c());
+                                    } else if (i9 == i5) {
+                                        xodVar.filters.add(new b5c());
+                                    } else if (i9 == 3) {
+                                        xodVar.filters.add(new c5c());
+                                    } else if (i9 == 4) {
+                                        xodVar.filters.add(new w4c());
+                                    } else {
+                                        ArrayList<s4c> arrayList = xodVar.filters;
+                                        if (i9 == 6) {
+                                            i2 = i5;
+                                            arrayList.add(new z4c());
+                                        } else {
+                                            i2 = i5;
+                                            if (i9 == i8) {
+                                                arrayList.add(new d5c());
+                                            } else if (i9 == i7) {
+                                                arrayList.add(new a5c());
+                                            } else {
+                                                arrayList.add(new v4c());
+                                            }
+                                        }
+                                        if (iArr[i9] != -1) {
+                                            z = true;
+                                        } else if (iArr3[i9] == 1) {
+                                            iArr[i9] = -1;
+                                        }
+                                        i9++;
+                                        i5 = i2;
+                                        i4 = i;
+                                        i7 = 8;
+                                        i8 = 7;
+                                    }
+                                }
+                                i2 = i5;
+                                if (iArr[i9] != -1) {
+                                }
+                                i9++;
+                                i5 = i2;
+                                i4 = i;
+                                i7 = 8;
+                                i8 = 7;
+                            }
+                            i = i4;
+                            i2 = i5;
+                            i9++;
+                            i5 = i2;
+                            i4 = i;
+                            i7 = 8;
+                            i8 = 7;
+                        }
+                        if (!xodVar.filters.isEmpty()) {
+                            ConnectionsManager connectionsManager = dq6Var3.getConnectionsManager();
+                            jn6 jn6Var = new jn6(dq6Var3, iArr, j6, j7, (byte) 0);
+                            j7 = j7;
+                            dq6Var3.getConnectionsManager().bindRequestToGuid(connectionsManager.sendRequest(xodVar, jn6Var), i6);
+                        }
+                        if (!z || dq6Var3.getConnectionsManager().getConnectionState() != 3) {
+                            AbstractC0361gm.m8909h3(new in6(dq6Var3, j6, j7, iArr2, (byte) 1));
                             break;
                         }
-                        m50Var2.f41181k = (jArr[i4] / i5) + m50Var2.f41181k;
-                        i4++;
-                    }
-                } else {
-                    j = m12988b;
-                    m50Var = m50Var2;
-                    edbVar = edbVar2;
-                    i = i2;
-                    audioTrack = audioTrack2;
-                }
-            }
-            long j6 = m50Var2.f41184n;
-            if (!m50Var2.f41177g || (method = m50Var2.f41183m) == null) {
-                str = "AudioTrackAudioOutput";
-                j4 = 500000;
-            } else {
-                j4 = 500000;
-                if (nanoTime - m50Var2.f41185o >= 500000) {
-                    try {
-                        Integer num = (Integer) method.invoke(audioTrack2, null);
-                        String str2 = m8c.f41573a;
-                        try {
-                            intValue = (num.intValue() * 1000) - m50Var2.f41176f;
-                            m50Var2.f41184n = intValue;
-                            str = "AudioTrackAudioOutput";
-                        } catch (Exception unused) {
-                            str = "AudioTrackAudioOutput";
-                        }
-                    } catch (Exception unused2) {
-                        str = "AudioTrackAudioOutput";
-                        method2 = null;
-                    }
-                    try {
-                        long max = Math.max(intValue, 0L);
-                        m50Var2.f41184n = max;
-                        if (max > 10000000) {
-                            pbd.m21635f(str, "Ignoring impossibly large audio latency: " + max);
-                            m50Var2.f41184n = 0L;
-                        }
-                    } catch (Exception unused3) {
-                        method2 = null;
-                        m50Var2.f41183m = method2;
-                        m50Var2.f41185o = nanoTime;
-                        if (j6 == m50Var2.f41184n) {
-                        }
-                        float f = m50Var2.f41179i;
-                        long m15309b2 = m50Var2.m15309b(nanoTime);
-                        z40Var = a50Var.f361a;
-                        z40Var2 = a50Var.f361a;
-                        edbVar = edbVar2;
-                        int i6 = a50Var.f362b;
-                        audioTrack = audioTrack2;
-                        if (z2) {
-                        }
-                        a50Var.f367g = nanoTime;
-                        AudioTrack audioTrack3 = z40Var.f89012a;
-                        AudioTimestamp audioTimestamp2 = z40Var.f89013b;
-                        timestamp = audioTrack3.getTimestamp(audioTimestamp2);
-                        j = m12988b;
-                        if (timestamp) {
-                        }
-                        if (z3) {
-                        }
-                        z40Var3 = z40Var2;
-                        b2 = 4;
-                        b3 = a50Var.f364d;
-                        if (b3 == 0) {
-                        }
-                        edbVar.getClass();
-                        long nanoTime2 = System.nanoTime() / j2;
-                        if (a50Var.f364d != 2) {
-                        }
-                        m50 m50Var3 = m50Var;
-                        if (z) {
-                        }
-                        j3 = m15309b;
-                        m15410Z = m8c.m15410Z(i, j);
-                        if (j3 < m15410Z) {
-                        }
-                    }
-                    m50Var2.f41185o = nanoTime;
-                } else {
-                    str = "AudioTrackAudioOutput";
-                }
-            }
-            z2 = j6 == m50Var2.f41184n;
-            float f2 = m50Var2.f41179i;
-            long m15309b22 = m50Var2.m15309b(nanoTime);
-            z40Var = a50Var.f361a;
-            z40Var2 = a50Var.f361a;
-            edbVar = edbVar2;
-            int i62 = a50Var.f362b;
-            audioTrack = audioTrack2;
-            if (!z2 || nanoTime - a50Var.f367g >= a50Var.f366f) {
-                a50Var.f367g = nanoTime;
-                AudioTrack audioTrack32 = z40Var.f89012a;
-                AudioTimestamp audioTimestamp22 = z40Var.f89013b;
-                timestamp = audioTrack32.getTimestamp(audioTimestamp22);
-                j = m12988b;
-                if (timestamp) {
-                    z3 = timestamp;
-                    j5 = m15309b22;
-                } else {
-                    long j7 = audioTimestamp22.framePosition;
-                    j5 = m15309b22;
-                    long j8 = z40Var.f89015d;
-                    if (j8 > j7) {
-                        z3 = timestamp;
-                        if (z40Var.f89017f) {
-                            z40Var.f89018g += j8;
-                            z40Var.f89017f = false;
-                        } else {
-                            z40Var.f89014c++;
-                        }
                     } else {
-                        z3 = timestamp;
-                    }
-                    z40Var.f89015d = j7;
-                    z40Var.f89016e = j7 + z40Var.f89018g + (z40Var.f89014c << 32);
-                }
-                if (z3) {
-                    m50Var = m50Var2;
-                    i = i2;
-                    audioTimestamp = audioTimestamp22;
-                } else {
-                    yv4 yv4Var = a50Var.f363c;
-                    long j9 = audioTimestamp22.nanoTime / 1000;
-                    audioTimestamp = audioTimestamp22;
-                    long m15410Z3 = m8c.m15410Z(i62, z40Var2.f89016e) + m8c.m15388D(nanoTime - (z40Var2.f89013b.nanoTime / 1000), f2);
-                    if (Math.abs(j9 - nanoTime) > 5000000) {
-                        long j10 = z40Var.f89016e;
-                        yv4Var.getClass();
-                        i = i2;
-                        String str3 = "Spurious audio timestamp (system clock mismatch): " + j10 + ", " + j9 + ", " + nanoTime + ", " + j5 + ", " + ((j50) yv4Var.f88364b).m12988b();
-                        HashSet hashSet = dp6.f13328a;
-                        pbd.m21635f(str, str3);
-                        a50Var.m389a(4);
-                        m50Var = m50Var2;
-                    } else {
-                        long j11 = j5;
-                        i = i2;
-                        if (Math.abs(m15410Z3 - j11) > 5000000) {
-                            long j12 = z40Var.f89016e;
-                            yv4Var.getClass();
-                            m50Var = m50Var2;
-                            z40Var3 = z40Var2;
-                            String str4 = "Spurious audio timestamp (frame position mismatch): " + j12 + ", " + j9 + ", " + nanoTime + ", " + j11 + ", " + ((j50) yv4Var.f88364b).m12988b();
-                            HashSet hashSet2 = dp6.f13328a;
-                            pbd.m21635f(str, str4);
-                            b2 = 4;
-                            a50Var.m389a(4);
-                        } else {
-                            m50Var = m50Var2;
-                            z40Var3 = z40Var2;
-                            b2 = 4;
-                            if (a50Var.f364d == 4) {
-                                a50Var.m389a(0);
-                            }
-                        }
-                        b3 = a50Var.f364d;
-                        if (b3 == 0) {
-                            AudioTimestamp audioTimestamp3 = audioTimestamp;
-                            if (z3) {
-                                long j13 = audioTimestamp3.nanoTime;
-                                if (j13 / 1000 >= a50Var.f365e) {
-                                    a50Var.f368h = z40Var.f89016e;
-                                    a50Var.f369i = j13 / 1000;
-                                    a50Var.m389a(1);
+                        int i10 = 0;
+                        while (i10 < 9) {
+                            if (iArr[i10] == -1) {
+                                SQLiteDatabase sQLiteDatabase3 = dq6Var3.getMessagesStorage().f26609b;
+                                Locale locale3 = Locale.US;
+                                SQLiteCursor queryFinalized2 = sQLiteDatabase3.queryFinalized("SELECT COUNT(mid) FROM media_v4 WHERE uid = " + j6 + " AND type = " + i10 + " LIMIT 1", new Object[0]);
+                                if (queryFinalized2.next()) {
+                                    iArr[i10] = queryFinalized2.intValue(0);
+                                } else {
+                                    iArr[i10] = 0;
                                 }
-                            } else if (nanoTime - a50Var.f365e > j4) {
-                                a50Var.m389a(3);
-                            }
-                        } else if (b3 != 1) {
-                            if (b3 != 2) {
-                                if (b3 != 3) {
-                                    if (b3 != b2) {
-                                        wdb.m29484a();
-                                        return 0L;
-                                    }
-                                } else if (z3) {
-                                    a50Var.m389a(0);
-                                }
-                            } else if (!z3) {
-                                a50Var.m389a(0);
-                            }
-                        } else if (z3) {
-                            long j14 = z40Var.f89016e;
-                            long j15 = a50Var.f368h;
-                            if (j14 > j15) {
-                                z40 z40Var4 = z40Var3;
-                                if (Math.abs((m8c.m15388D(nanoTime - (z40Var4.f89013b.nanoTime / 1000), f2) + m8c.m15410Z(i62, z40Var4.f89016e)) - (m8c.m15388D(nanoTime - a50Var.f369i, f2) + m8c.m15410Z(i62, j15))) < 1000) {
-                                    a50Var.m389a(2);
-                                }
-                            }
-                            if (nanoTime - a50Var.f365e > 2000000) {
-                                a50Var.m389a(3);
+                                queryFinalized2.dispose();
+                                dq6 dq6Var4 = dq6Var3;
+                                dq6Var4.m5268M1(i10, iArr[i10], j6, j5);
+                                i3 = i10;
+                                j = j6;
+                                j2 = j5;
+                                dq6Var = dq6Var4;
                             } else {
-                                a50Var.f368h = z40Var.f89016e;
-                                a50Var.f369i = audioTimestamp.nanoTime / 1000;
+                                i3 = i10;
+                                j = j6;
+                                j2 = j5;
+                                dq6Var = dq6Var3;
                             }
-                        } else {
-                            a50Var.m389a(0);
+                            dq6Var3 = dq6Var;
+                            j5 = j2;
+                            i10 = i3 + 1;
+                            j6 = j;
                         }
+                        AbstractC0361gm.m8909h3(new in6(dq6Var3, j6, j5, iArr, (byte) 0));
+                        break;
                     }
+                } catch (Exception e) {
+                    u94.m28732g(e);
+                    return;
                 }
-                z40Var3 = z40Var2;
-                b2 = 4;
-                b3 = a50Var.f364d;
-                if (b3 == 0) {
+                break;
+            case 4:
+                ((ra7) obj).m25796p0(this.f33236c, this.f33235b, this.f33237d);
+                break;
+            default:
+                lie lieVar = (lie) obj;
+                long j8 = -j4;
+                TLRPC.TL_forumTopic m15552g = lieVar.m15552g(j8, j3);
+                if (m15552g != null) {
+                    m15552g.unread_mentions_count = i6;
+                    lieVar.m15570z(j8, true);
+                    break;
                 }
-            } else {
-                j = m12988b;
-                m50Var = m50Var2;
-                i = i2;
-            }
-        } else {
-            j = m12988b;
-            m50Var = m50Var2;
-            edbVar = edbVar2;
-            i = i2;
-            audioTrack = audioTrack2;
-            j2 = 1000;
-        }
-        edbVar.getClass();
-        long nanoTime22 = System.nanoTime() / j2;
-        z = a50Var.f364d != 2;
-        m50 m50Var32 = m50Var;
-        if (z) {
-            m15309b = m50Var32.m15309b(nanoTime22);
-        } else {
-            float f3 = m50Var32.f41179i;
-            z40 z40Var5 = a50Var.f361a;
-            m15309b = m8c.m15388D(nanoTime22 - (z40Var5.f89013b.nanoTime / j2), f3) + m8c.m15410Z(a50Var.f362b, z40Var5.f89016e);
-        }
-        j3 = m15309b;
-        m15410Z = m8c.m15410Z(i, j);
-        if (j3 < m15410Z) {
-            m50Var32.m15312e();
-            a50Var.m389a(0);
-            return m15410Z;
-        }
-        int playState = audioTrack.getPlayState();
-        if (playState == 3) {
-            if (z || ((b = a50Var.f364d) != 0 && b != 1)) {
-                m50Var32.m15311d(j3);
-            }
-            long j16 = m50Var32.f41196z;
-            if (j16 != -9223372036854775807L) {
-                long j17 = j3 - m50Var32.f41195y;
-                long m15388D = m8c.m15388D(nanoTime22 - j16, m50Var32.f41179i);
-                long j18 = m50Var32.f41195y + m15388D;
-                long abs = Math.abs(j18 - j3);
-                if (j17 != 0 && abs < 1000000) {
-                    long j19 = (m15388D * 10) / 100;
-                    j3 = m8c.m15429j(j3, j18 - j19, j18 + j19);
-                }
-            }
-            m50Var32.f41196z = nanoTime22;
-            m50Var32.f41195y = j3;
-        } else if (playState == 1) {
-            m50Var32.m15311d(j3);
-        }
-        return j3;
-    }
-
-    /* renamed from: b */
-    public final long m12988b() {
-        if (!this.f33133f) {
-            return this.f33139l;
-        }
-        long j = this.f33138k;
-        long j2 = this.f33134g;
-        String str = m8c.f41573a;
-        return ((j + j2) - 1) / j2;
-    }
-
-    /* renamed from: c */
-    public final boolean m12989c() {
-        return Build.VERSION.SDK_INT >= 29 && this.f33128a.isOffloadedPlayback();
-    }
-
-    /* renamed from: d */
-    public final void m12990d(int i, int i2) {
-        if (Build.VERSION.SDK_INT < 29) {
-            return;
-        }
-        this.f33128a.setOffloadDelayPadding(i, i2);
-    }
-
-    /* renamed from: e */
-    public final void m12991e() {
-        if (Build.VERSION.SDK_INT >= 29) {
-            AudioTrack audioTrack = this.f33128a;
-            if (audioTrack.getPlayState() != 3) {
-                return;
-            }
-            audioTrack.setOffloadEndOfStream();
-            m50 m50Var = this.f33132e;
-            m50Var.f41169A = true;
-            m50Var.f41178h.f361a.f89017f = true;
+                break;
         }
     }
 
-    /* renamed from: f */
-    public final void m12992f(ee8 ee8Var) {
-        LogSessionId logSessionId;
-        if (Build.VERSION.SDK_INT >= 31) {
-            LogSessionId m6475a = ee8Var.m6475a();
-            logSessionId = LogSessionId.LOG_SESSION_ID_NONE;
-            if (m6475a.equals(logSessionId)) {
-                return;
-            }
-            this.f33128a.setLogSessionId(m6475a);
-        }
+    public /* synthetic */ j50(yd0 yd0Var, long j, long j2, int i, byte b) {
+        this.f33234a = b;
+        this.f33238e = yd0Var;
+        this.f33236c = j;
+        this.f33237d = j2;
+        this.f33235b = i;
     }
 
-    /* renamed from: g */
-    public final boolean m12993g(long j, int i, ByteBuffer byteBuffer) {
-        AudioTrack audioTrack;
-        int write;
-        boolean z;
-        re6 re6Var;
-        l50 l50Var;
-        w00 w00Var;
-        int i2;
-        long j2 = j;
-        r10 r10Var = this.f33129b;
-        boolean z2 = this.f33133f;
-        if (!z2 && this.f33143p == 0) {
-            this.f33143p = z53.m32059k(r10Var.f61867a, byteBuffer);
-        }
-        h46 h46Var = this.f33136i;
-        h46Var.getClass();
-        Thread currentThread = Thread.currentThread();
-        Thread thread = h46Var.f25836a;
-        AudioTrack audioTrack2 = this.f33128a;
-        byte b = 1;
-        if (currentThread == thread) {
-            long m12988b = m12988b();
-            if (Build.VERSION.SDK_INT >= 24) {
-                i2 = audioTrack2.getUnderrunCount();
-                audioTrack = audioTrack2;
-            } else {
-                boolean z3 = this.f33145r;
-                audioTrack = audioTrack2;
-                boolean z4 = m12988b > m8c.m15414b0(m12987a(), (long) audioTrack2.getSampleRate(), 1000000L, RoundingMode.UP);
-                this.f33145r = z4;
-                i2 = (!z3 || z4 || audioTrack.getPlayState() == 1) ? this.f33144q : this.f33144q + 1;
-            }
-            boolean z5 = i2 > this.f33144q;
-            this.f33144q = i2;
-            if (z5) {
-                h46Var.m10088e(-1, new h10(b));
-            }
-        } else {
-            audioTrack = audioTrack2;
-        }
-        int remaining = byteBuffer.remaining();
-        if (r10Var.f61870d) {
-            if (j2 == Long.MIN_VALUE) {
-                j2 = this.f33140m;
-            } else {
-                this.f33140m = j2;
-            }
-            int remaining2 = byteBuffer.remaining();
-            if (Build.VERSION.SDK_INT >= 26) {
-                write = audioTrack.write(byteBuffer, remaining2, 1, j2 * 1000);
-            } else {
-                AudioTrack audioTrack3 = audioTrack;
-                if (this.f33141n == null) {
-                    ByteBuffer allocate = ByteBuffer.allocate(16);
-                    this.f33141n = allocate;
-                    allocate.order(ByteOrder.BIG_ENDIAN);
-                    this.f33141n.putInt(1431633921);
-                }
-                if (this.f33142o == 0) {
-                    this.f33141n.putInt(4, remaining2);
-                    this.f33141n.putLong(8, j2 * 1000);
-                    this.f33141n.position(0);
-                    this.f33142o = remaining2;
-                }
-                int remaining3 = this.f33141n.remaining();
-                if (remaining3 > 0) {
-                    int write2 = audioTrack3.write(this.f33141n, remaining3, 1);
-                    if (write2 < 0) {
-                        this.f33142o = 0;
-                        write = write2;
-                    } else if (write2 < remaining3) {
-                        write = 0;
-                    }
-                }
-                write = audioTrack3.write(byteBuffer, remaining2, 1);
-                if (write < 0) {
-                    this.f33142o = 0;
-                } else {
-                    this.f33142o -= write;
-                }
-            }
-        } else {
-            write = audioTrack.write(byteBuffer, byteBuffer.remaining(), 1);
-        }
-        if (write >= 0) {
-            z = write == remaining;
-            if (z2) {
-                this.f33138k += write;
-                return z;
-            }
-            if (z) {
-                this.f33139l = (this.f33143p * i) + this.f33139l;
-            }
-            return z;
-        }
-        z = (Build.VERSION.SDK_INT >= 24 && write == -6) || write == -32;
-        if (z && (re6Var = this.f33130c) != null && (w00Var = (l50Var = (l50) re6Var.f62989b).f38439h) != null) {
-            t00 t00Var = t00.f68869f;
-            l50Var.f38438g = t00Var;
-            w00Var.m28767n(t00Var);
-        }
-        throw new l10(write, z);
+    public /* synthetic */ j50(Object obj, int i, long j, long j2, byte b) {
+        this.f33234a = b;
+        this.f33238e = obj;
+        this.f33235b = i;
+        this.f33236c = j;
+        this.f33237d = j2;
     }
 }

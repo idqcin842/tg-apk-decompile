@@ -1,35 +1,31 @@
 package p000;
 
-import java.util.AbstractMap;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLEnumObject;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ved extends ebd {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ved extends TLMethod {
+    public yqb channel;
+    public String username;
 
-    /* renamed from: h */
-    public final /* synthetic */ afd f75874h;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ved(afd afdVar) {
-        super((byte) 0);
-        this.f75874h = afdVar;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return TLEnumObject.TLdeserialize(inputSerializedData, i, z, new q4d((byte) 25));
     }
 
-    @Override // java.util.List
-    public final /* bridge */ /* synthetic */ Object get(int i) {
-        afd afdVar = this.f75874h;
-        y1f.m31274a(i, afdVar.f1774r ? 1 : 0);
-        Object[] objArr = afdVar.f1773n;
-        int i2 = i << 1;
-        Object obj = objArr[i2];
-        obj.getClass();
-        Object obj2 = objArr[i2 + 1];
-        obj2.getClass();
-        return new AbstractMap.SimpleImmutableEntry(obj, obj2);
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "channels.checkUsername";
     }
 
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
-    public final int size() {
-        return this.f75874h.f1774r ? 1 : 0;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(283557164);
+        this.channel.serializeToStream(outputSerializedData);
+        outputSerializedData.writeString(this.username);
     }
 }

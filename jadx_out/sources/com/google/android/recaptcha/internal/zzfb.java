@@ -2,23 +2,23 @@ package com.google.android.recaptcha.internal;
 
 import java.util.Iterator;
 import java.util.List;
-import p000.b6a;
-import p000.bse;
-import p000.cc5;
-import p000.dnd;
+import p000.c7a;
+import p000.deg;
 import p000.fv2;
-import p000.hcb;
-import p000.im4;
 import p000.ju2;
-import p000.k5c;
-import p000.qr5;
-import p000.tn4;
-import p000.w5a;
+import p000.ju5;
+import p000.kp5;
+import p000.me7;
+import p000.qih;
+import p000.u6a;
+import p000.ucb;
+import p000.vp4;
 import p000.wu2;
+import p000.yse;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-final class zzfb extends hcb implements tn4 {
+final class zzfb extends ucb implements vp4 {
     int zza;
     final /* synthetic */ zzfp zzb;
     final /* synthetic */ zzxn zzc;
@@ -33,16 +33,16 @@ final class zzfb extends hcb implements tn4 {
         this.zzd = j;
     }
 
-    @Override // p000.cd0
+    @Override // p000.xd0
     public final ju2 create(Object obj, ju2 ju2Var) {
         zzfb zzfbVar = new zzfb(this.zzb, this.zzc, this.zzd, ju2Var);
         zzfbVar.zze = obj;
         return zzfbVar;
     }
 
-    @Override // p000.tn4
+    @Override // p000.vp4
     public final /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2) {
-        return ((zzfb) create((zzhk) obj, (ju2) obj2)).invokeSuspend(k5c.f35904a);
+        return ((zzfb) create((zzhk) obj, (ju2) obj2)).invokeSuspend(yse.f90766a);
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:15:0x0051, code lost:
@@ -57,19 +57,19 @@ final class zzfb extends hcb implements tn4 {
     
         if (r10 != r5) goto L15;
      */
-    @Override // p000.cd0
+    @Override // p000.xd0
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
     public final Object invokeSuspend(Object obj) {
-        w5a children;
+        u6a children;
         zzhk zzhkVar;
-        cc5 cc5Var = cc5.f8069c;
+        me7 me7Var = me7.f43711c;
         int i = this.zza;
-        fv2 fv2Var = fv2.f19799a;
+        fv2 fv2Var = fv2.f19384a;
         try {
             if (i == 0) {
-                bse.m3238b(obj);
+                qih.m24862b(obj);
                 zzhkVar = (zzhk) this.zze;
                 zzfp zzfpVar = this.zzb;
                 zzxn zzxnVar = this.zzc;
@@ -82,37 +82,37 @@ final class zzfb extends hcb implements tn4 {
             } else {
                 if (i != 1) {
                     if (i == 2) {
-                        bse.m3238b(obj);
-                        return k5c.f35904a;
+                        qih.m24862b(obj);
+                        return yse.f90766a;
                     }
                     zzcg zzcgVar = (zzcg) this.zze;
-                    bse.m3238b(obj);
+                    qih.m24862b(obj);
                     throw zzcgVar;
                 }
                 zzhkVar = (zzhk) this.zze;
-                bse.m3238b(obj);
+                qih.m24862b(obj);
             }
             this.zze = null;
             this.zza = 2;
         } catch (zzcg e) {
             zzfp zzfpVar2 = this.zzb;
-            qr5 qr5Var = (qr5) zzfp.zzf(zzfpVar2).zzd().mo119c().get(cc5Var);
-            if (qr5Var != null && (children = qr5Var.getChildren()) != null) {
+            ju5 ju5Var = (ju5) zzfp.zzf(zzfpVar2).zzd().mo6496c().get(me7Var);
+            if (ju5Var != null && (children = ju5Var.getChildren()) != null) {
                 Iterator it = children.iterator();
                 while (it.hasNext()) {
-                    ((qr5) it.next()).cancel(null);
+                    ((ju5) it.next()).cancel(null);
                 }
             }
-            wu2 mo119c = zzfp.zzf(zzfpVar2).zzd().mo119c();
-            qr5 qr5Var2 = (qr5) mo119c.get(cc5Var);
-            if (qr5Var2 == null) {
-                im4.m11834o(mo119c, "Current context doesn't contain Job in it: ");
+            wu2 mo6496c = zzfp.zzf(zzfpVar2).zzd().mo6496c();
+            ju5 ju5Var2 = (ju5) mo6496c.get(me7Var);
+            if (ju5Var2 == null) {
+                kp5.m14728i(mo6496c, "Current context doesn't contain Job in it: ");
                 return null;
             }
-            List m2343a = b6a.m2343a(qr5Var2.getChildren());
+            List m3214a = c7a.m3214a(ju5Var2.getChildren());
             this.zze = e;
             this.zza = 3;
-            if (dnd.m5813b(m2343a, this) != fv2Var) {
+            if (deg.m4822b(m3214a, this) != fv2Var) {
                 throw e;
             }
         }

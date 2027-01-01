@@ -1,207 +1,277 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Paint;
+import android.content.Intent;
+import android.net.Uri;
+import android.os.Bundle;
+import android.os.Process;
 import android.view.View;
+import android.view.ViewGroup;
 import java.util.ArrayList;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.p006ui.ActionBar.C1223a;
+import org.telegram.messenger.AbstractApplicationC1159a;
+import org.telegram.p006ui.Components.UndoView;
+import org.telegram.tgnet.ConnectionsManager;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class yd3 extends rj9 {
+public final /* synthetic */ class yd3 implements d59, e59, ke4, InterfaceC1090ne, gy4, ar7, hy4, aca, s49 {
 
-    /* renamed from: T */
-    public boolean f86778T;
+    /* renamed from: a */
+    public final /* synthetic */ byte f89374a;
 
-    /* renamed from: U */
-    public ff3 f86779U;
+    /* renamed from: b */
+    public final /* synthetic */ pg3 f89375b;
 
-    /* renamed from: V */
-    public final /* synthetic */ ze3 f86780V;
-
-    /* renamed from: W */
-    public final /* synthetic */ Context f86781W;
-
-    /* renamed from: a0 */
-    public final /* synthetic */ gf3 f86782a0;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public yd3(gf3 gf3Var, Context context, ze3 ze3Var, Context context2) {
-        super(context);
-        this.f86782a0 = gf3Var;
-        this.f86780V = ze3Var;
-        this.f86781W = context2;
-        this.f63406e = 0.0f;
-        this.f63409n = new C0064ao((int[]) null);
-        this.f63398N = true;
+    public /* synthetic */ yd3(pg3 pg3Var, byte b) {
+        this.f89374a = b;
+        this.f89375b = pg3Var;
     }
 
-    @Override // p000.rj9
+    @Override // p000.ar7
+    /* renamed from: P1 */
+    public final oof mo1378P1(View view, oof oofVar) {
+        pg3 pg3Var = this.f89375b;
+        pg3Var.f59244w.m31253j(oofVar);
+        lp5 m8782J0 = AbstractC0361gm.m8782J0(oofVar, false);
+        pg3Var.f59206o4 = m8782J0.f41221b;
+        pg3Var.f59211p4 = m8782J0.f41223d;
+        int i = oofVar.f51419a.mo7318f(8).f41223d;
+        if (pg3Var.f59216q4 != i) {
+            pg3Var.f59216q4 = i;
+            pg3Var.fragmentView.requestLayout();
+        }
+        pg3Var.f59040J0.setPadding(0, pg3Var.f59206o4, 0, 0);
+        pg3Var.m22845D5();
+        for (UndoView undoView : pg3Var.f59003C0) {
+            if (undoView != null) {
+                int i2 = pg3Var.f59211p4 + pg3Var.f59222r4;
+                ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) undoView.getLayoutParams();
+                if (marginLayoutParams != null && marginLayoutParams.bottomMargin != i2) {
+                    marginLayoutParams.bottomMargin = i2;
+                    undoView.setLayoutParams(marginLayoutParams);
+                }
+            }
+        }
+        jf3 jf3Var = pg3Var.f59048K3;
+        if (jf3Var != null) {
+            u2f.m28573b(jf3Var, oofVar);
+        }
+        return oof.f51418b;
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:36:0x00b7 A[SYNTHETIC] */
+    /* JADX WARN: Removed duplicated region for block: B:40:0x009b A[SYNTHETIC] */
+    @Override // p000.d59
+    /* renamed from: c */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final void mo196c(float f, float f2, int i, View view) {
+        kjb kjbVar;
+        byte b = this.f89374a;
+        pg3 pg3Var = this.f89375b;
+        switch (b) {
+            case 0:
+                tre m5491G = pg3Var.f59023G0.f6659p0.m5491G(i);
+                Object obj = m5491G != null ? m5491G.f73107H : null;
+                if (!(obj instanceof kjb)) {
+                    if (obj instanceof h27) {
+                        h27 h27Var = (h27) obj;
+                        Bundle bundle = new Bundle();
+                        long m9631E0 = h27.m9631E0(h27Var.f25345k);
+                        TLRPC.Message message = h27Var.f25345k;
+                        if (m9631E0 >= 0) {
+                            bundle.putLong("user_id", h27.m9631E0(message));
+                        } else {
+                            bundle.putLong("chat_id", -h27.m9631E0(message));
+                        }
+                        bundle.putInt("message_id", h27Var.m9922j1());
+                        pr1 pr1Var = new pr1(bundle);
+                        pg3.m22729J3(pr1Var, h27Var);
+                        pg3Var.presentFragment(pr1Var);
+                        break;
+                    }
+                } else {
+                    Bundle bundle2 = new Bundle();
+                    bundle2.putLong("chat_id", ((kjb) obj).f37727id);
+                    pr1 pr1Var2 = new pr1(bundle2);
+                    wv9 wv9Var = pg3Var.f59023G0.f6659p0;
+                    wv9Var.getClass();
+                    ArrayList arrayList = new ArrayList();
+                    while (true) {
+                        i++;
+                        if (i >= wv9Var.f13336H.size()) {
+                            pr1Var2.f60625jc = arrayList;
+                            pg3Var.presentFragment(pr1Var2);
+                            break;
+                        } else {
+                            tre m5491G2 = wv9Var.m5491G(i);
+                            if (m5491G2 != null) {
+                                Object obj2 = m5491G2.f73107H;
+                                if (obj2 instanceof kjb) {
+                                    kjbVar = (kjb) obj2;
+                                    if (kjbVar == null) {
+                                        arrayList.add(kjbVar);
+                                    }
+                                }
+                            }
+                            kjbVar = null;
+                            if (kjbVar == null) {
+                            }
+                        }
+                    }
+                }
+                break;
+            case 1:
+                pg3Var.m22903U3(i);
+                break;
+            default:
+                Object m17643I = pg3Var.f59023G0.f6651h0.m17643I(i);
+                if (!(m17643I instanceof wdc)) {
+                    if (view instanceof gu8) {
+                        gu8 gu8Var = (gu8) view;
+                        if (gu8Var.f23999r0) {
+                            pg3Var.m22973r5(gu8Var.getDialogId(), view);
+                            break;
+                        }
+                    }
+                    int i2 = pg3Var.f59105W0;
+                    xf3 xf3Var = pg3Var.f59023G0;
+                    if (i2 != 10) {
+                        pg3Var.m22871L4(view, i, xf3Var.f6651h0);
+                        break;
+                    } else {
+                        v38 v38Var = xf3Var.f6648e0;
+                        pg3Var.m22875M4(view, i, f, xf3Var.f6651h0);
+                        break;
+                    }
+                } else {
+                    wdc wdcVar = (wdc) m17643I;
+                    pg3Var.presentFragment(pr1.m23493ra(uc3.m28846n(wdcVar.peer)));
+                    uv9 uv9Var = pg3Var.f59023G0.f6651h0;
+                    uv9Var.getClass();
+                    qkd qkdVar = new qkd();
+                    qkdVar.random_id = wdcVar.random_id;
+                    ConnectionsManager.getInstance(uv9Var.f47126w0).sendRequest(qkdVar, null);
+                    break;
+                }
+        }
+    }
+
+    @Override // p000.s49
     /* renamed from: d */
-    public final void mo23561d(boolean z) {
-        ff3 ff3Var = this.f86779U;
-        ff3Var.f18285c.f7359G = true;
-        ff3Var.f18286d.m23478N(this.f86779U.f18283a, m23560c());
-        ff3 ff3Var2 = this.f86779U;
-        ff3Var2.f18286d.f63029H = false;
-        ff3Var2.f18278H.f63029H = false;
-        gf3 gf3Var = this.f86782a0;
-        gf3Var.m9185V4(false, true);
-        this.f86779U.f18283a.setClipChildren(true);
-        this.f86779U.f18283a.invalidate();
-        this.f86779U.f18286d.mo2207f();
-        this.f86779U.f18278H.mo2207f();
-        this.f86779U.f18283a.m4022I1(null, 0.0f, z);
-        gf3Var.f22384E = false;
-        this.f86780V.requestLayout();
-        if (!m23560c()) {
-            gf3Var.f22450R = true;
-            if (gf3Var.f22435O != 0.0f) {
-                gf3Var.f22455S = true;
-            }
-            View view = gf3Var.fragmentView;
-            if (view != null) {
-                view.invalidate();
-            }
-        }
-        ne3 ne3Var = gf3Var.f22379D0;
-        if (ne3Var != null) {
-            ne3Var.m3301S();
-        }
-        gf3Var.m9256t5(false, true);
-        gf3Var.m9192Y2();
-        gf3Var.m9250r5();
+    public final void mo13676d() {
+        pg3 pg3Var = this.f89375b;
+        pg3Var.f59094U = true;
+        pg3Var.fragmentView.invalidate();
     }
 
-    @Override // p000.rj9
+    @Override // p000.e59
+    /* renamed from: f */
+    public final boolean mo152f(int i, View view) {
+        this.f89375b.m22906V3(i);
+        return false;
+    }
+
+    @Override // p000.hy4
+    /* renamed from: g */
+    public final int mo6780g() {
+        return this.f89375b.getThemedColor(w7e.f81467X5);
+    }
+
+    /* renamed from: h */
+    public final void m32841h(int i) {
+        ze3 ze3Var = this.f89375b.f59024G1;
+        if (ze3Var == null) {
+            return;
+        }
+        if (i == 0) {
+            ze3Var.mo13589U0(true);
+        } else {
+            ze3Var.m19985s2(true, false);
+        }
+    }
+
+    /* renamed from: i */
+    public final void m32842i(boolean z, ArrayList arrayList, ArrayList arrayList2, boolean z2) {
+        this.f89375b.m22842C5(z, arrayList, arrayList2, z2, true);
+    }
+
+    @Override // p000.d59
+    /* renamed from: l */
+    public final void mo197l(View view, float f, float f2) {
+        byte b = this.f89374a;
+    }
+
+    @Override // p000.d59
+    /* renamed from: r */
+    public final boolean mo198r(View view) {
+        byte b = this.f89374a;
+        return false;
+    }
+
+    @Override // p000.gy4
+    /* renamed from: s */
+    public final void mo9335s(int i) {
+        this.f89375b.m22866K3(i);
+    }
+
+    @Override // p000.InterfaceC1090ne
+    /* renamed from: u */
+    public final void mo188u(DialogC1643ve dialogC1643ve, int i) {
+        byte b = this.f89374a;
+        pg3 pg3Var = this.f89375b;
+        switch (b) {
+            case 5:
+                pg3Var.m22963o4();
+                break;
+            case 6:
+            case 7:
+            default:
+                pg3Var.getMessagesController().m25768k2();
+                pg3Var.m22855H3(false);
+                break;
+            case 8:
+                Intent intent = new Intent("miui.intent.action.APP_PERM_EDITOR");
+                intent.setPackage("com.miui.securitycenter");
+                intent.putExtra("extra_package_uid", Process.myUid());
+                intent.putExtra("extra_pkgname", AbstractApplicationC1159a.f52044b.getPackageName());
+                try {
+                    try {
+                        pg3Var.getParentActivity().startActivity(intent);
+                        break;
+                    } catch (Exception unused) {
+                        Intent intent2 = new Intent("android.settings.APPLICATION_DETAILS_SETTINGS");
+                        intent2.setData(Uri.parse("package:" + AbstractApplicationC1159a.f52044b.getPackageName()));
+                        pg3Var.getParentActivity().startActivity(intent2);
+                        return;
+                    }
+                } catch (Exception e) {
+                    u94.m28732g(e);
+                    return;
+                }
+            case 9:
+                Intent intent3 = new Intent("android.settings.MANAGE_APP_USE_FULL_SCREEN_INTENT");
+                intent3.setData(Uri.parse("package:" + AbstractApplicationC1159a.f52044b.getPackageName()));
+                try {
+                    pg3Var.getParentActivity().startActivity(intent3);
+                    break;
+                } catch (Exception e2) {
+                    u94.m28732g(e2);
+                    return;
+                }
+        }
+    }
+
+    /* renamed from: a */
+    private final void m32838a(View view, float f, float f2) {
+    }
+
+    /* renamed from: b */
+    private final void m32839b(View view, float f, float f2) {
+    }
+
     /* renamed from: e */
-    public final void mo23562e(boolean z) {
-        wu4 wu4Var;
-        int i;
-        gf3 gf3Var = this.f86782a0;
-        gf3Var.f22384E = true;
-        gf3Var.f22390F = z;
-        this.f86780V.requestLayout();
-        ff3 ff3Var = gf3Var.f22526f0[0];
-        this.f86779U = ff3Var;
-        if (ff3Var.f18277G == null) {
-            ff3Var.f18277G = new wd3(this.f86781W, null);
-            wu4Var = ((AbstractC1227e) gf3Var).glassEngine;
-            wu4Var.m29806b(this.f86779U.f18277G);
-            this.f86779U.f18277G.setLayoutManager(new xd3(this, this.f86779U));
-            ff3 ff3Var2 = this.f86779U;
-            int i2 = this.f86779U.f18292s;
-            int i3 = gf3Var.f22488Y2;
-            boolean z2 = gf3Var.f22570n2;
-            ArrayList arrayList = gf3Var.f22418K2;
-            i = ((AbstractC1227e) gf3Var).currentAccount;
-            ff3Var2.f18278H = new rf3(gf3Var, this.f86781W, i2, i3, z2, arrayList, i, gf3Var.f22400H);
-            ff3 ff3Var3 = this.f86779U;
-            rf3 rf3Var = ff3Var3.f18278H;
-            rf3Var.f63041T = true;
-            ff3Var3.f18277G.setAdapter(rf3Var);
-            ff3 ff3Var4 = this.f86779U;
-            ff3Var4.addView(ff3Var4.f18277G);
-        }
-        if (!z) {
-            gf3Var.f22450R = false;
-            j59 m1557M = this.f86779U.f18283a.m1557M((gf3Var.m9266x3() && this.f86779U.f18292s == 0) ? 1 : 0, false);
-            gf3Var.m9191X4((m1557M == null || m1557M.f33188a.getTop() < this.f86779U.f18283a.getPaddingTop()) ? -gf3Var.m9242p3() : 0.0f);
-        }
-        this.f86779U.f18283a.mo1552G0();
-        ff3 ff3Var5 = this.f86779U;
-        rf3 rf3Var2 = ff3Var5.f18278H;
-        rf3Var2.f63054h = ff3Var5.f18292s;
-        rf3Var2.mo2207f();
-        ff3 ff3Var6 = this.f86779U;
-        ff3Var6.f18286d.m23478N(ff3Var6.f18283a, false);
-        ff3 ff3Var7 = this.f86779U;
-        ff3Var7.f18286d.f63029H = true;
-        ff3Var7.f18278H.f63029H = true;
-        ff3Var7.f18285c.f7360H = false;
-        gf3Var.m9185V4(true, true);
-        gf3Var.m9113A3(this.f86778T);
-        this.f86779U.f18286d.mo2207f();
-        this.f86779U.f18278H.mo2207f();
-        float f = gf3Var.f22435O;
-        if (z) {
-            f = -f;
-        }
-        ff3 ff3Var8 = this.f86779U;
-        ff3Var8.f18283a.m4022I1(ff3Var8.f18277G, f, false);
-        this.f86779U.f18283a.setClipChildren(false);
-        this.f86779U.f18283a.mo1552G0();
-        gf3Var.m9192Y2();
-        gf3Var.m9250r5();
-    }
-
-    @Override // p000.rj9
-    public final boolean getOccupyStatusbar() {
-        C1223a c1223a;
-        C1223a c1223a2;
-        gf3 gf3Var = this.f86782a0;
-        c1223a = ((AbstractC1227e) gf3Var).actionBar;
-        if (c1223a == null) {
-            return false;
-        }
-        c1223a2 = ((AbstractC1227e) gf3Var).actionBar;
-        return c1223a2.getOccupyStatusBar();
-    }
-
-    @Override // p000.rj9
-    public final void setOpenProgress(float f) {
-        C1223a c1223a;
-        C1223a c1223a2;
-        cf3 cf3Var;
-        C1223a c1223a3;
-        C1223a c1223a4;
-        C1223a c1223a5;
-        C1223a c1223a6;
-        boolean z = f > 0.0f;
-        if (this.f86778T != z) {
-            this.f86778T = z;
-        }
-        gf3 gf3Var = this.f86782a0;
-        View view = gf3Var.fragmentView;
-        if (view != null) {
-            view.invalidate();
-        }
-        c1223a = ((AbstractC1227e) gf3Var).actionBar;
-        if (c1223a.getTitleTextView() != null) {
-            c1223a4 = ((AbstractC1227e) gf3Var).actionBar;
-            c1223a4.getTitleTextView().setAlpha(1.0f - f);
-            c1223a5 = ((AbstractC1227e) gf3Var).actionBar;
-            if (c1223a5.getTitleTextView().getAlpha() > 0.0f) {
-                c1223a6 = ((AbstractC1227e) gf3Var).actionBar;
-                c1223a6.getTitleTextView().setVisibility(0);
-            }
-        }
-        c1223a2 = ((AbstractC1227e) gf3Var).actionBar;
-        if (c1223a2.getBackButton() != null) {
-            c1223a3 = ((AbstractC1227e) gf3Var).actionBar;
-            c1223a3.getBackButton().setAlpha(f != 1.0f ? 1.0f : 0.0f);
-        }
-        if (gf3Var.f22488Y2 != 0 || gf3Var.f22499a3 != 0) {
-            Paint paint = gf3Var.f22538h1;
-            int i = gkb.f23741d6;
-            paint.setColor(fk2.m7629f(f, gf3Var.getThemedColor(i), gf3Var.getThemedColor(i)));
-        }
-        ff3 ff3Var = this.f86779U;
-        if (ff3Var != null) {
-            ff3Var.f18283a.setOpenRightFragmentProgress(f);
-        }
-        gf3Var.m9189X2();
-        gf3Var.m9204c3();
-        gf3Var.m9165P2();
-        gf3Var.m9195Z2();
-        ff3 ff3Var2 = gf3Var.f22526f0[0];
-        if (ff3Var2 != null && (cf3Var = ff3Var2.f18283a) != null) {
-            cf3Var.requestLayout();
-        }
-        View view2 = gf3Var.fragmentView;
-        if (view2 != null) {
-            view2.invalidate();
-        }
+    private final void m32840e(View view, float f, float f2) {
     }
 }

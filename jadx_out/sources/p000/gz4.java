@@ -1,111 +1,120 @@
 package p000;
 
-import java.nio.charset.StandardCharsets;
-import java.util.ArrayList;
-import java.util.Arrays;
+import android.graphics.Bitmap;
+import android.graphics.BitmapShader;
+import android.graphics.Canvas;
+import android.graphics.Matrix;
+import android.graphics.Paint;
+import android.graphics.Shader;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class gz4 implements AutoCloseable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class gz4 implements kz4 {
+
+    /* renamed from: s */
+    public static final ui4 f24381s = new ui4((byte) 11);
 
     /* renamed from: a */
-    public final byte[] f25414a;
+    public final Paint f24382a;
 
     /* renamed from: b */
-    public boolean f25415b;
+    public final ez4 f24383b;
 
-    public gz4(byte[] bArr) {
-        if (bArr != null) {
-            this.f25414a = (byte[]) bArr.clone();
-        } else {
-            ix5.m12226k("Missing recovery phrase");
-            throw null;
-        }
-    }
+    /* renamed from: c */
+    public final me2 f24384c;
+
+    /* renamed from: d */
+    public fz4 f24385d;
 
     /* renamed from: e */
-    public static boolean m9954e(byte b) {
-        return b == 32 || b == 9 || b == 10 || b == 13 || b == 12 || b == 11;
+    public BitmapShader f24386e;
+
+    /* renamed from: f */
+    public Bitmap f24387f;
+
+    /* renamed from: h */
+    public int f24388h;
+
+    /* renamed from: n */
+    public int f24389n;
+
+    /* renamed from: r */
+    public Bitmap f24390r;
+
+    public gz4() {
+        Paint paint = new Paint(3);
+        this.f24382a = paint;
+        this.f24383b = new ez4();
+        this.f24384c = new me2((byte) 3);
+        this.f24385d = f24381s;
+        paint.setFilterBitmap(true);
     }
 
     /* renamed from: a */
-    public final void m9955a() {
-        if (this.f25415b) {
-            wdb.m29485b("Recovery phrase is closed");
+    public final Matrix m9389a() {
+        Bitmap bitmap = this.f24387f;
+        ez4 ez4Var = this.f24383b;
+        Matrix matrix = ez4Var.f16674a;
+        if (bitmap != null) {
+            return ez4Var.m6592a(this.f24385d, bitmap, this.f24388h, this.f24389n);
         }
+        matrix.reset();
+        return matrix;
     }
 
     /* renamed from: b */
-    public final synchronized gz4 m9956b() {
-        m9955a();
-        return new gz4(this.f25414a);
+    public final void m9390b(Bitmap bitmap) {
+        if (this.f24387f != bitmap) {
+            this.f24387f = bitmap;
+            Paint paint = this.f24382a;
+            paint.setShader(null);
+            this.f24386e = null;
+            if (bitmap != null) {
+                Shader.TileMode tileMode = Shader.TileMode.CLAMP;
+                BitmapShader bitmapShader = new BitmapShader(bitmap, tileMode, tileMode);
+                this.f24386e = bitmapShader;
+                paint.setShader(bitmapShader);
+            }
+        }
     }
 
     /* renamed from: c */
-    public final synchronized byte[] m9957c() {
-        m9955a();
-        return (byte[]) this.f25414a.clone();
+    public final void m9391c(Matrix matrix) {
+        me2 me2Var = this.f24384c;
+        ((Matrix) me2Var.f43667c).set(matrix);
+        me2Var.f43666b++;
+        this.f24385d = me2Var;
     }
 
-    @Override // java.lang.AutoCloseable
-    public final synchronized void close() {
-        Arrays.fill(this.f25414a, (byte) 0);
-        this.f25415b = true;
-    }
-
-    /* renamed from: d */
-    public final synchronized boolean m9958d() {
-        return m9960g() == 0;
-    }
-
-    /* renamed from: f */
-    public final synchronized ArrayList m9959f() {
-        ArrayList arrayList;
-        m9955a();
-        arrayList = new ArrayList();
-        int i = 0;
-        while (i < this.f25414a.length) {
-            while (true) {
-                byte[] bArr = this.f25414a;
-                if (i >= bArr.length || !m9954e(bArr[i])) {
-                    break;
-                }
-                i++;
-            }
-            int i2 = i;
-            while (true) {
-                byte[] bArr2 = this.f25414a;
-                if (i2 >= bArr2.length || m9954e(bArr2[i2])) {
-                    break;
-                }
-                i2++;
-            }
-            if (i2 > i) {
-                arrayList.add(new String(this.f25414a, i, i2 - i, StandardCharsets.UTF_8));
-            }
-            i = i2;
+    @Override // p000.kz4
+    /* renamed from: h */
+    public final void mo9392h(Paint paint, float f, float f2, float f3, float f4, float f5) {
+        Bitmap bitmap = this.f24387f;
+        if (bitmap == null || bitmap.isRecycled()) {
+            paint.setShader(null);
+            paint.setColor(0);
+            return;
         }
-        return arrayList;
+        dz4 dz4Var = ((paint.getShader() instanceof dz4) && ((dz4) paint.getShader()).f13735a == this.f24387f) ? (dz4) paint.getShader() : new dz4(this.f24387f);
+        Matrix matrix = dz4Var.f13737c;
+        matrix.set(dz4Var.f13736b.m6592a(this.f24385d, this.f24387f, f, f2));
+        matrix.postTranslate(-f3, -f4);
+        dz4Var.setLocalMatrix(matrix);
+        paint.setShader(dz4Var);
+        paint.setFilterBitmap(true);
+        paint.setColor(-16777216);
+        paint.setAlpha(hb4.m10323f(f5, xm7.f86684d4));
     }
 
-    /* renamed from: g */
-    public final synchronized int m9960g() {
-        int i;
-        m9955a();
-        i = 0;
-        boolean z = false;
-        for (byte b : this.f25414a) {
-            if (m9954e(b)) {
-                z = false;
-            } else if (!z) {
-                i++;
-                z = true;
-            }
+    @Override // p000.cz4
+    /* renamed from: i */
+    public final void mo4250i(float f, float f2, float f3, float f4, Canvas canvas) {
+        BitmapShader bitmapShader;
+        Bitmap bitmap = this.f24387f;
+        if (bitmap == null || bitmap.isRecycled() || (bitmapShader = this.f24386e) == null) {
+            return;
         }
-        return i;
-    }
-
-    public final String toString() {
-        return "SecretPhrase[redacted]";
+        bitmapShader.setLocalMatrix(m9389a());
+        canvas.drawRect(f, f2, f3, f4, this.f24382a);
     }
 }

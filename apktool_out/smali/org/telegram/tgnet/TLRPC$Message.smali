@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$Message;
 .super Lorg/telegram/tgnet/TLObject;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -15,7 +15,7 @@
 
 
 # instance fields
-.field public action:Lorg/telegram/tgnet/TLRPC$MessageAction;
+.field public action:Lzzb;
 
 .field public attachPath:Ljava/lang/String;
 
@@ -53,7 +53,7 @@
 
 .field public expire_date:I
 
-.field public factcheck:Lorg/telegram/tgnet/TLRPC$TL_factCheck;
+.field public factcheck:Lxob;
 
 .field public flags:I
 
@@ -63,19 +63,19 @@
 
 .field public from_boosts_applied:I
 
-.field public from_id:Lorg/telegram/tgnet/TLRPC$Peer;
+.field public from_id:Lu6c;
 
 .field public from_rank:Ljava/lang/String;
 
 .field public from_scheduled:Z
 
-.field public fwd_from:Lorg/telegram/tgnet/TLRPC$MessageFwdHeader;
+.field public fwd_from:Lz3c;
 
 .field public fwd_msg_id:I
 
 .field public grouped_id:J
 
-.field public guestchat_via_from:Lorg/telegram/tgnet/TLRPC$Peer;
+.field public guestchat_via_from:Lu6c;
 
 .field public id:I
 
@@ -122,7 +122,7 @@
     .end annotation
 .end field
 
-.field public peer_id:Lorg/telegram/tgnet/TLRPC$Peer;
+.field public peer_id:Lu6c;
 
 .field public pinned:Z
 
@@ -140,21 +140,23 @@
 
 .field public post_author:Ljava/lang/String;
 
+.field public preTranscriptionLayout:Z
+
 .field public premiumEffectWasPlayed:Z
 
-.field public quick_reply_shortcut:Lorg/telegram/tgnet/TLRPC$InputQuickReplyShortcut;
+.field public quick_reply_shortcut:Lhvb;
 
 .field public quick_reply_shortcut_id:I
 
 .field public random_id:J
 
-.field public reactions:Lorg/telegram/tgnet/TLRPC$TL_messageReactions;
+.field public reactions:Li4c;
 
 .field public reactions_are_possible:Z
 
 .field public realId:I
 
-.field public replies:Lorg/telegram/tgnet/TLRPC$MessageReplies;
+.field public replies:Ln4c;
 
 .field public replyMessage:Lorg/telegram/tgnet/TLRPC$Message;
 
@@ -172,15 +174,15 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/ArrayList<",
-            "Lorg/telegram/tgnet/TLRPC$RestrictionReason;",
+            "Loac;",
             ">;"
         }
     .end annotation
 .end field
 
-.field public rich_message:Lorg/telegram/tgnet/tl/TL_iv$RichMessage;
+.field public rich_message:Lqac;
 
-.field public saved_peer_id:Lorg/telegram/tgnet/TLRPC$Peer;
+.field public saved_peer_id:Lu6c;
 
 .field public schedule_repeat_period:I
 
@@ -194,7 +196,7 @@
 
 .field public stickerVerified:I
 
-.field public suggested_post:Lorg/telegram/tgnet/TLRPC$SuggestedPost;
+.field public suggested_post:Lzgc;
 
 .field public summarizedOpen:Z
 
@@ -202,9 +204,21 @@
 
 .field public summary_from_language:Ljava/lang/String;
 
-.field public translatedPoll:La1c;
+.field public transcribed:Z
 
-.field public translatedRichMessage:Lorg/telegram/tgnet/tl/TL_iv$RichMessage;
+.field public transcription_timestamps:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Lqhc;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public translatedPoll:Lxoe;
+
+.field public translatedRichMessage:Lqac;
 
 .field public translatedSummaryLanguage:Ljava/lang/String;
 
@@ -228,11 +242,15 @@
 
 .field public via_business_bot_id:J
 
+.field public videoSpeechLanguage:Ljava/lang/String;
+
 .field public video_processing_pending:Z
 
 .field public views:I
 
 .field public voiceTranscription:Ljava/lang/String;
+
+.field public voiceTranscriptionExpanded:Z
 
 .field public voiceTranscriptionFinal:Z
 
@@ -354,7 +372,7 @@
 
     .line 14
     .line 15
-    iget-object p1, p0, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object p1, p0, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lu6c;
 
     .line 16
     .line 17
@@ -386,16 +404,16 @@
 
     .line 30
     .line 31
-    new-instance p1, Lorg/telegram/tgnet/TLRPC$TL_peerUser;
+    new-instance p1, Ll7c;
 
     .line 32
     .line 33
-    invoke-direct {p1}, Lorg/telegram/tgnet/TLRPC$TL_peerUser;-><init>()V
+    invoke-direct {p1}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 34
     .line 35
     .line 36
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lu6c;
 
     .line 37
     .line 38
@@ -403,11 +421,11 @@
 
     .line 39
     :cond_0
-    iget-object p1, p0, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object p1, p0, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lu6c;
 
     .line 40
     .line 41
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lu6c;
 
     .line 42
     .line 43
@@ -416,7 +434,7 @@
 .end method
 
 .method private static fromConstructor(I)Lorg/telegram/tgnet/TLRPC$Message;
-    .locals 0
+    .locals 1
 
     .line 1
     sparse-switch p0, :sswitch_data_0
@@ -466,604 +484,622 @@
     .line 21
     .line 22
     .line 23
-    return-object p0
+    const/4 v0, 0x1
 
     .line 24
-    :sswitch_3
-    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_message_old7;
+    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->preTranscriptionLayout:Z
 
     .line 25
     .line 26
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message_old7;-><init>()V
-
-    .line 27
-    .line 28
-    .line 29
     return-object p0
 
+    .line 27
+    :sswitch_3
+    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_message_old7;
+
+    .line 28
+    .line 29
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message_old7;-><init>()V
+
     .line 30
+    .line 31
+    .line 32
+    return-object p0
+
+    .line 33
     :sswitch_4
     new-instance p0, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer123;
 
-    .line 31
-    .line 32
-    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer123;-><init>()V
-
-    .line 33
     .line 34
     .line 35
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer123;-><init>()V
 
     .line 36
+    .line 37
+    .line 38
+    return-object p0
+
+    .line 39
     :sswitch_5
     new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_message_old2;
 
-    .line 37
-    .line 38
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message_old2;-><init>()V
-
-    .line 39
     .line 40
     .line 41
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message_old2;-><init>()V
 
     .line 42
+    .line 43
+    .line 44
+    return-object p0
+
+    .line 45
     :sswitch_6
     new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_message_secret;
 
-    .line 43
-    .line 44
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message_secret;-><init>()V
-
-    .line 45
     .line 46
     .line 47
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message_secret;-><init>()V
 
     .line 48
+    .line 49
+    .line 50
+    return-object p0
+
+    .line 51
     :sswitch_7
     new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_message_secret_layer72;
 
-    .line 49
-    .line 50
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message_secret_layer72;-><init>()V
-
-    .line 51
     .line 52
     .line 53
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message_secret_layer72;-><init>()V
 
     .line 54
+    .line 55
+    .line 56
+    return-object p0
+
+    .line 57
     :sswitch_8
     new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_message_secret_old;
 
-    .line 55
-    .line 56
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message_secret_old;-><init>()V
-
-    .line 57
     .line 58
     .line 59
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message_secret_old;-><init>()V
 
     .line 60
+    .line 61
+    .line 62
+    return-object p0
+
+    .line 63
     :sswitch_9
     new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_message_layer117;
 
-    .line 61
-    .line 62
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message_layer117;-><init>()V
-
-    .line 63
     .line 64
     .line 65
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message_layer117;-><init>()V
 
     .line 66
+    .line 67
+    .line 68
+    return-object p0
+
+    .line 69
     :sswitch_a
     new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_message_layer104;
 
-    .line 67
-    .line 68
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message_layer104;-><init>()V
-
-    .line 69
     .line 70
     .line 71
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message_layer104;-><init>()V
 
     .line 72
+    .line 73
+    .line 74
+    return-object p0
+
+    .line 75
     :sswitch_b
     new-instance p0, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer224;
 
-    .line 73
-    .line 74
-    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer224;-><init>()V
-
-    .line 75
     .line 76
     .line 77
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer224;-><init>()V
 
     .line 78
+    .line 79
+    .line 80
+    return-object p0
+
+    .line 81
     :sswitch_c
     new-instance p0, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer169;
 
-    .line 79
-    .line 80
-    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer169;-><init>()V
-
-    .line 81
     .line 82
     .line 83
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer169;-><init>()V
 
     .line 84
+    .line 85
+    .line 86
+    return-object p0
+
+    .line 87
     :sswitch_d
     new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_message_old6;
 
-    .line 85
-    .line 86
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message_old6;-><init>()V
-
-    .line 87
     .line 88
     .line 89
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message_old6;-><init>()V
 
     .line 90
+    .line 91
+    .line 92
+    return-object p0
+
+    .line 93
     :sswitch_e
     new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_messageService_layer195;
 
-    .line 91
-    .line 92
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_messageService_layer195;-><init>()V
-
-    .line 93
     .line 94
     .line 95
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_messageService_layer195;-><init>()V
 
     .line 96
+    .line 97
+    .line 98
+    return-object p0
+
+    .line 99
     :sswitch_f
     new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_messageService_layer123;
 
-    .line 97
-    .line 98
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_messageService_layer123;-><init>()V
-
-    .line 99
     .line 100
     .line 101
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_messageService_layer123;-><init>()V
 
     .line 102
+    .line 103
+    .line 104
+    return-object p0
+
+    .line 105
     :sswitch_10
     new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_message_old;
 
-    .line 103
-    .line 104
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message_old;-><init>()V
-
-    .line 105
     .line 106
     .line 107
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message_old;-><init>()V
 
     .line 108
+    .line 109
+    .line 110
+    return-object p0
+
+    .line 111
     :sswitch_11
     new-instance p0, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer175;
 
-    .line 109
-    .line 110
-    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer175;-><init>()V
-
-    .line 111
     .line 112
     .line 113
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer175;-><init>()V
 
     .line 114
+    .line 115
+    .line 116
+    return-object p0
+
+    .line 117
     :sswitch_12
     new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_messageService_old2;
 
-    .line 115
-    .line 116
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_messageService_old2;-><init>()V
-
-    .line 117
     .line 118
     .line 119
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_messageService_old2;-><init>()V
 
     .line 120
+    .line 121
+    .line 122
+    return-object p0
+
+    .line 123
     :sswitch_13
     new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_messageForwarded_old;
 
-    .line 121
-    .line 122
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_messageForwarded_old;-><init>()V
-
-    .line 123
     .line 124
     .line 125
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_messageForwarded_old;-><init>()V
 
     .line 126
-    :sswitch_14
-    new-instance p0, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer118;
-
     .line 127
     .line 128
-    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer118;-><init>()V
+    return-object p0
 
     .line 129
+    :sswitch_14
+    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_message;
+
     .line 130
     .line 131
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message;-><init>()V
 
     .line 132
-    :sswitch_15
-    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_message_old5;
-
     .line 133
     .line 134
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message_old5;-><init>()V
+    return-object p0
 
     .line 135
+    :sswitch_15
+    new-instance p0, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer118;
+
     .line 136
     .line 137
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer118;-><init>()V
 
     .line 138
-    :sswitch_16
-    new-instance p0, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer205;
-
     .line 139
     .line 140
-    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer205;-><init>()V
+    return-object p0
 
     .line 141
+    :sswitch_16
+    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_message_old5;
+
     .line 142
     .line 143
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message_old5;-><init>()V
 
     .line 144
-    :sswitch_17
-    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_messageService_layer204;
-
     .line 145
     .line 146
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_messageService_layer204;-><init>()V
+    return-object p0
 
     .line 147
+    :sswitch_17
+    new-instance p0, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer205;
+
     .line 148
     .line 149
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer205;-><init>()V
 
     .line 150
-    :sswitch_18
-    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_message_layer47;
-
     .line 151
     .line 152
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message_layer47;-><init>()V
+    return-object p0
 
     .line 153
+    :sswitch_18
+    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_messageService_layer204;
+
     .line 154
     .line 155
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_messageService_layer204;-><init>()V
 
     .line 156
-    :sswitch_19
-    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_message_old4;
-
     .line 157
     .line 158
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message_old4;-><init>()V
+    return-object p0
 
     .line 159
+    :sswitch_19
+    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_message_layer47;
+
     .line 160
     .line 161
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message_layer47;-><init>()V
 
     .line 162
-    :sswitch_1a
-    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_message_layer68;
-
     .line 163
     .line 164
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message_layer68;-><init>()V
+    return-object p0
 
     .line 165
+    :sswitch_1a
+    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_message_old4;
+
     .line 166
     .line 167
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message_old4;-><init>()V
 
     .line 168
-    :sswitch_1b
-    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_messageService_layer48;
-
     .line 169
     .line 170
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_messageService_layer48;-><init>()V
+    return-object p0
 
     .line 171
+    :sswitch_1b
+    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_message_layer68;
+
     .line 172
     .line 173
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message_layer68;-><init>()V
 
     .line 174
-    :sswitch_1c
-    new-instance p0, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer180;
-
     .line 175
     .line 176
-    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer180;-><init>()V
+    return-object p0
 
     .line 177
+    :sswitch_1c
+    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_messageService_layer48;
+
     .line 178
     .line 179
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_messageService_layer48;-><init>()V
 
     .line 180
-    :sswitch_1d
-    new-instance p0, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer131;
-
     .line 181
     .line 182
-    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer131;-><init>()V
+    return-object p0
 
     .line 183
+    :sswitch_1d
+    new-instance p0, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer180;
+
     .line 184
     .line 185
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer180;-><init>()V
 
     .line 186
-    :sswitch_1e
-    new-instance p0, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer220;
-
     .line 187
     .line 188
-    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer220;-><init>()V
+    return-object p0
 
     .line 189
+    :sswitch_1e
+    new-instance p0, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer131;
+
     .line 190
     .line 191
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer131;-><init>()V
 
     .line 192
-    :sswitch_1f
-    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_message_old3;
-
     .line 193
     .line 194
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message_old3;-><init>()V
+    return-object p0
 
     .line 195
+    :sswitch_1f
+    new-instance p0, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer220;
+
     .line 196
     .line 197
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer220;-><init>()V
 
     .line 198
-    :sswitch_20
-    new-instance p0, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer176;
-
     .line 199
     .line 200
-    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer176;-><init>()V
+    return-object p0
 
     .line 201
+    :sswitch_20
+    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_message_old3;
+
     .line 202
     .line 203
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message_old3;-><init>()V
 
     .line 204
-    :sswitch_21
-    new-instance p0, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer179;
-
     .line 205
     .line 206
-    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer179;-><init>()V
+    return-object p0
 
     .line 207
+    :sswitch_21
+    new-instance p0, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer176;
+
     .line 208
     .line 209
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer176;-><init>()V
 
     .line 210
-    :sswitch_22
-    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_messageForwarded_old2;
-
     .line 211
     .line 212
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_messageForwarded_old2;-><init>()V
+    return-object p0
 
     .line 213
+    :sswitch_22
+    new-instance p0, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer179;
+
     .line 214
     .line 215
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer179;-><init>()V
 
     .line 216
-    :sswitch_23
-    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_messageService_old;
-
     .line 217
     .line 218
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_messageService_old;-><init>()V
+    return-object p0
 
     .line 219
+    :sswitch_23
+    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_messageForwarded_old2;
+
     .line 220
     .line 221
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_messageForwarded_old2;-><init>()V
 
     .line 222
-    :sswitch_24
-    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_messageService_layer118;
-
     .line 223
     .line 224
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_messageService_layer118;-><init>()V
+    return-object p0
 
     .line 225
+    :sswitch_24
+    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_messageService_old;
+
     .line 226
     .line 227
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_messageService_old;-><init>()V
 
     .line 228
-    :sswitch_25
-    new-instance p0, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer222;
-
     .line 229
     .line 230
-    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer222;-><init>()V
+    return-object p0
 
     .line 231
+    :sswitch_25
+    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_messageService_layer118;
+
     .line 232
     .line 233
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_messageService_layer118;-><init>()V
 
     .line 234
-    :sswitch_26
-    new-instance p0, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer216;
-
     .line 235
     .line 236
-    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer216;-><init>()V
+    return-object p0
 
     .line 237
+    :sswitch_26
+    new-instance p0, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer222;
+
     .line 238
     .line 239
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer222;-><init>()V
 
     .line 240
-    :sswitch_27
-    new-instance p0, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer199;
-
     .line 241
     .line 242
-    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer199;-><init>()V
+    return-object p0
 
     .line 243
+    :sswitch_27
+    new-instance p0, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer216;
+
     .line 244
     .line 245
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer216;-><init>()V
 
     .line 246
-    :sswitch_28
-    new-instance p0, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer226;
-
     .line 247
     .line 248
-    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer226;-><init>()V
+    return-object p0
 
     .line 249
+    :sswitch_28
+    new-instance p0, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer199;
+
     .line 250
     .line 251
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer199;-><init>()V
 
     .line 252
-    :sswitch_29
-    new-instance p0, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer195;
-
     .line 253
     .line 254
-    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer195;-><init>()V
+    return-object p0
 
     .line 255
+    :sswitch_29
+    new-instance p0, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer226;
+
     .line 256
     .line 257
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer226;-><init>()V
 
     .line 258
-    :sswitch_2a
-    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_message_layer72;
-
     .line 259
     .line 260
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message_layer72;-><init>()V
+    return-object p0
 
     .line 261
+    :sswitch_2a
+    new-instance p0, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer195;
+
     .line 262
     .line 263
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer195;-><init>()V
 
     .line 264
-    :sswitch_2b
-    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_messageEmpty;
-
     .line 265
     .line 266
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_messageEmpty;-><init>()V
+    return-object p0
 
     .line 267
+    :sswitch_2b
+    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_message_layer72;
+
     .line 268
     .line 269
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_message_layer72;-><init>()V
 
     .line 270
-    :sswitch_2c
-    new-instance p0, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer135;
-
     .line 271
     .line 272
-    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer135;-><init>()V
+    return-object p0
 
     .line 273
+    :sswitch_2c
+    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_messageEmpty;
+
     .line 274
     .line 275
-    return-object p0
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_messageEmpty;-><init>()V
 
     .line 276
-    :sswitch_2d
-    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_messageEmpty_layer122;
-
     .line 277
     .line 278
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_messageEmpty_layer122;-><init>()V
-
-    .line 279
-    .line 280
-    .line 281
     return-object p0
 
-    .line 282
-    nop
+    .line 279
+    :sswitch_2d
+    new-instance p0, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer135;
 
+    .line 280
+    .line 281
+    invoke-direct {p0}, Lorg/telegram/tgnet/tl/legacy/TL_legacy_message$TL_message_layer135;-><init>()V
+
+    .line 282
     .line 283
+    .line 284
+    return-object p0
+
+    .line 285
+    :sswitch_2e
+    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_messageEmpty_layer122;
+
+    .line 286
+    .line 287
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_messageEmpty_layer122;-><init>()V
+
+    .line 288
+    .line 289
+    .line 290
+    return-object p0
+
+    .line 291
     :sswitch_data_0
     .sparse-switch
-        -0x7c1a21ac -> :sswitch_2d
-        -0x7a29341e -> :sswitch_2c
-        -0x6f59357c -> :sswitch_2b
-        -0x6f2223ef -> :sswitch_2a
-        -0x6bcbadbe -> :sswitch_29
-        -0x6a1090d5 -> :sswitch_28
-        -0x69024417 -> :sswitch_27
-        -0x67ea3138 -> :sswitch_26
-        -0x634b6f17 -> :sswitch_25
-        -0x61e65e0a -> :sswitch_24
-        -0x60729f45 -> :sswitch_23
-        -0x5c9818ea -> :sswitch_22
-        -0x5b1680c9 -> :sswitch_21
-        -0x59938104 -> :sswitch_20
-        -0x5854e66f -> :sswitch_1f
-        -0x46d08931 -> :sswitch_1e
-        -0x431c7c2e -> :sswitch_1d
-        -0x421f63d2 -> :sswitch_1c
-        -0x3f9469f9 -> :sswitch_1b
-        -0x3f641ba1 -> :sswitch_1a
-        -0x3cf9fcdb -> :sswitch_19
-        -0x366d1ea4 -> :sswitch_18
-        -0x2c2d7ac0 -> :sswitch_17
-        -0x154322b3 -> :sswitch_16
-        -0xf87eb38 -> :sswitch_15
-        -0xad19481 -> :sswitch_14
+        -0x7c1a21ac -> :sswitch_2e
+        -0x7a29341e -> :sswitch_2d
+        -0x6f59357c -> :sswitch_2c
+        -0x6f2223ef -> :sswitch_2b
+        -0x6bcbadbe -> :sswitch_2a
+        -0x6a1090d5 -> :sswitch_29
+        -0x69024417 -> :sswitch_28
+        -0x67ea3138 -> :sswitch_27
+        -0x634b6f17 -> :sswitch_26
+        -0x61e65e0a -> :sswitch_25
+        -0x60729f45 -> :sswitch_24
+        -0x5c9818ea -> :sswitch_23
+        -0x5b1680c9 -> :sswitch_22
+        -0x59938104 -> :sswitch_21
+        -0x5854e66f -> :sswitch_20
+        -0x46d08931 -> :sswitch_1f
+        -0x431c7c2e -> :sswitch_1e
+        -0x421f63d2 -> :sswitch_1d
+        -0x3f9469f9 -> :sswitch_1c
+        -0x3f641ba1 -> :sswitch_1b
+        -0x3cf9fcdb -> :sswitch_1a
+        -0x366d1ea4 -> :sswitch_19
+        -0x2c2d7ac0 -> :sswitch_18
+        -0x154322b3 -> :sswitch_17
+        -0xf87eb38 -> :sswitch_16
+        -0xad19481 -> :sswitch_15
+        -0x6fe5b82 -> :sswitch_14
         0x5f46804 -> :sswitch_13
         0x1d86f70e -> :sswitch_12
         0x1e4c8a69 -> :sswitch_11
         0x22eb6aba -> :sswitch_10
-        0x2357bf25 -> :sswitch_21
+        0x2357bf25 -> :sswitch_22
         0x286fa604 -> :sswitch_f
         0x2b085862 -> :sswitch_e
         0x2bebfa86 -> :sswitch_d
@@ -1241,7 +1277,7 @@
 
     .line 69
     .line 70
-    iget-object v4, p0, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object v4, p0, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lu6c;
 
     .line 71
     .line 72
@@ -1249,7 +1285,7 @@
 
     .line 73
     .line 74
-    iget-object v6, p0, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object v6, p0, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lu6c;
 
     .line 75
     .line 76
@@ -1257,7 +1293,7 @@
 
     .line 77
     .line 78
-    iget-wide v7, v4, Lorg/telegram/tgnet/TLRPC$Peer;->user_id:J
+    iget-wide v7, v4, Lu6c;->user_id:J
 
     .line 79
     .line 80
@@ -1273,7 +1309,7 @@
 
     .line 85
     .line 86
-    iget-wide v9, v6, Lorg/telegram/tgnet/TLRPC$Peer;->user_id:J
+    iget-wide v9, v6, Lu6c;->user_id:J
 
     .line 87
     .line 88
@@ -1690,7 +1726,7 @@
     move-result v5
 
     .line 285
-    invoke-static {p0, v4, v5}, Lbf8;->j(Lorg/telegram/tgnet/TLRPC$Message;Ljava/lang/String;I)V
+    invoke-static {p0, v4, v5}, Ltg8;->j(Lorg/telegram/tgnet/TLRPC$Message;Ljava/lang/String;I)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -1771,7 +1807,7 @@
 
     .line 320
     .line 321
-    invoke-static {p2}, Lorg/telegram/messenger/Utilities;->z(Ljava/lang/CharSequence;)Ljava/lang/Integer;
+    invoke-static {p2}, Lorg/telegram/messenger/Utilities;->A(Ljava/lang/CharSequence;)Ljava/lang/Integer;
 
     .line 322
     .line 323
@@ -1944,7 +1980,7 @@
     .line 44
     .line 45
     :cond_1
-    const/16 v5, 0xed
+    const/16 v5, 0xef
 
     .line 46
     .line 47
@@ -1956,7 +1992,7 @@
 
     .line 50
     .line 51
-    const-string v6, "237"
+    const-string v6, "239"
 
     .line 52
     .line 53
@@ -2255,7 +2291,7 @@
 
     .line 198
     .line 199
-    invoke-static {v5, v3, v0, v6}, Lws6;->o(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v5, v3, v0, v6}, Lfk6;->p(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     .line 200
     .line 201
@@ -2267,7 +2303,7 @@
 
     .line 204
     :cond_7
-    invoke-static {v3, v0}, Lpw;->k(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v3, v0}, Lhx;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 205
     .line 206
@@ -2284,7 +2320,7 @@
 
     .line 211
     .line 212
-    invoke-static {v1, v0}, Lpw;->k(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v0}, Lhx;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 213
     .line 214
@@ -2461,7 +2497,7 @@
 
     .line 299
     .line 300
-    invoke-static {v2, v3, v0, v4}, Lws6;->o(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v2, v3, v0, v4}, Lfk6;->p(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     .line 301
     .line 302

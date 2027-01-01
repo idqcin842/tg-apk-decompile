@@ -1,47 +1,49 @@
 package p000;
 
-import android.location.Address;
-import android.location.Geocoder;
-import java.util.List;
-import java.util.Locale;
-import org.telegram.messenger.AbstractApplicationC1159a;
-import org.telegram.p006ui.ThemeActivity;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class okb implements Runnable {
-
-    /* renamed from: a */
-    public final /* synthetic */ byte f49463a;
-
-    /* renamed from: b */
-    public final /* synthetic */ ThemeActivity f49464b;
-
-    public /* synthetic */ okb(ThemeActivity themeActivity, byte b) {
-        this.f49463a = b;
-        this.f49464b = themeActivity;
-    }
-
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f49463a;
-        byte b2 = 0;
-        ThemeActivity themeActivity = this.f49464b;
-        switch (b) {
-            case 0:
-                themeActivity.f54253b.m10119j1(new pkb(themeActivity, b2));
-                break;
-            default:
-                String str = null;
-                try {
-                    List<Address> fromLocation = new Geocoder(AbstractApplicationC1159a.f50188b, Locale.getDefault()).getFromLocation(gkb.f24213x, gkb.f24237y, 1);
-                    if (fromLocation.size() > 0) {
-                        str = fromLocation.get(0).getLocality();
-                    }
-                } catch (Exception unused) {
-                }
-                AbstractC1097nl.m16739e3(new a3b(themeActivity, str, (byte) 19));
-                break;
+public final class okb extends hkb {
+    @Override // p000.hkb, org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z) & (-4063233);
+        this.flags = readInt32;
+        this.can_set_username = TLObject.hasFlag(readInt32, 128);
+        this.has_scheduled = TLObject.hasFlag(this.flags, 256);
+        this.f44121id = inputSerializedData.readInt64(z);
+        this.about = inputSerializedData.readString(z);
+        this.participants = clb.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.chat_photo = TLRPC.Photo.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        this.notify_settings = z6c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
+            this.exported_invite = oob.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.bot_info = Vector.deserialize(inputSerializedData, new wod((byte) 14), z);
+        }
+        if (TLObject.hasFlag(this.flags, 64)) {
+            this.pinned_msg_id = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 2048)) {
+            this.folder_id = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_12)) {
+            this.call = ysb.m33214a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_14)) {
+            this.ttl_period = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 32768)) {
+            this.groupcall_default_join_as = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 65536)) {
+            this.theme_emoticon = inputSerializedData.readString(z);
         }
     }
 }

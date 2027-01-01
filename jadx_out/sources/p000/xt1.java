@@ -1,91 +1,49 @@
 package p000;
 
-import android.app.Activity;
-import android.content.Context;
-import org.telegram.messenger.web.R;
 import org.telegram.p006ui.Components.ChatActivityEnterView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class xt1 extends vv1 {
+public final class xt1 implements c2f, InterfaceC0985kk {
 
-    /* renamed from: A0 */
-    public final /* synthetic */ ChatActivityEnterView f84776A0;
+    /* renamed from: a */
+    public final /* synthetic */ byte f87415a;
 
-    /* renamed from: z0 */
-    public final /* synthetic */ byte f84777z0 = 0;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public xt1(ChatActivityEnterView chatActivityEnterView, Context context, ckb ckbVar) {
-        super(R.drawable.input_done, ckbVar, context, true);
-        this.f84776A0 = chatActivityEnterView;
-    }
-
-    @Override // p000.vv1
     /* renamed from: b */
-    public final boolean mo9799b() {
-        switch (this.f84777z0) {
-            case 0:
-                return this.f84776A0.mo18975c();
-            default:
-                return super.mo9799b();
-        }
+    public final /* synthetic */ ChatActivityEnterView f87416b;
+
+    public /* synthetic */ xt1(ChatActivityEnterView chatActivityEnterView, byte b) {
+        this.f87415a = b;
+        this.f87416b = chatActivityEnterView;
     }
 
-    @Override // p000.vv1
-    /* renamed from: c */
-    public final boolean mo16081c() {
-        byte b = this.f84777z0;
-        ChatActivityEnterView chatActivityEnterView = this.f84776A0;
-        switch (b) {
-            case 0:
-                return !chatActivityEnterView.mo18975c() && chatActivityEnterView.f50964H0 == Integer.MAX_VALUE;
+    @Override // p000.InterfaceC0985kk
+    /* renamed from: v */
+    public final void mo189v(int i, int i2, boolean z) {
+        switch (this.f87415a) {
+            case 1:
+                this.f87416b.mo19853L1(z, i, 0, 0L, true);
+                break;
+            case 2:
+                ChatActivityEnterView chatActivityEnterView = this.f87416b;
+                boolean mo19853L1 = chatActivityEnterView.mo19853L1(z, i, i2, 0L, true);
+                f47 f47Var = chatActivityEnterView.f52709P0;
+                if (f47Var != null) {
+                    f47Var.m6716f(!mo19853L1);
+                    chatActivityEnterView.f52709P0 = null;
+                    break;
+                }
+                break;
             default:
-                return !chatActivityEnterView.f51176f4;
-        }
-    }
-
-    @Override // p000.vv1
-    /* renamed from: d */
-    public final boolean mo9800d() {
-        switch (this.f84777z0) {
-            case 0:
-                w27 w27Var = this.f84776A0.f51009M0;
-                if ((w27Var == null || w27Var.f79217u0) && this.f78041w <= 0) {
+                ChatActivityEnterView chatActivityEnterView2 = this.f87416b;
+                boolean mo19853L12 = chatActivityEnterView2.mo19853L1(z, i, i2, 0L, true);
+                f47 f47Var2 = chatActivityEnterView2.f52709P0;
+                if (f47Var2 != null) {
+                    f47Var2.m6716f(!mo19853L12);
+                    chatActivityEnterView2.f52709P0 = null;
+                    break;
                 }
                 break;
         }
-        return true;
-    }
-
-    @Override // p000.vv1
-    /* renamed from: j */
-    public final boolean mo9801j() {
-        switch (this.f84777z0) {
-            case 0:
-                return this.f84776A0.f51203i6;
-            default:
-                return super.mo9801j();
-        }
-    }
-
-    @Override // android.view.View
-    public final void setAlpha(float f) {
-        switch (this.f84777z0) {
-            case 0:
-                super.setAlpha(f);
-                int i = ChatActivityEnterView.f50903W7;
-                this.f84776A0.m19023p2();
-                break;
-            default:
-                super.setAlpha(f);
-                break;
-        }
-    }
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public xt1(ChatActivityEnterView chatActivityEnterView, Activity activity, int i, ckb ckbVar) {
-        super(i, ckbVar, activity, true);
-        this.f84776A0 = chatActivityEnterView;
     }
 }

@@ -5,24 +5,24 @@ import android.telecom.Connection;
 import android.telecom.ConnectionRequest;
 import android.telecom.ConnectionService;
 import android.telecom.PhoneAccountHandle;
-import p000.cy0;
-import p000.f84;
+import p000.u94;
+import p000.uy0;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class TelegramConnectionService extends ConnectionService {
     @Override // android.app.Service
     public void onCreate() {
         super.onCreate();
-        if (cy0.f10488a) {
-            f84.m7256l("ConnectionService created");
+        if (uy0.f76835a) {
+            u94.m28736l("ConnectionService created");
         }
     }
 
     @Override // android.telecom.ConnectionService
     public Connection onCreateIncomingConnection(PhoneAccountHandle phoneAccountHandle, ConnectionRequest connectionRequest) {
-        if (cy0.f10488a) {
-            f84.m7247b("onCreateIncomingConnection ");
+        if (uy0.f76835a) {
+            u94.m28727b("onCreateIncomingConnection ");
         }
         Bundle extras = connectionRequest.getExtras();
         if (extras.getInt("call_type") != 1) {
@@ -38,8 +38,8 @@ public class TelegramConnectionService extends ConnectionService {
 
     @Override // android.telecom.ConnectionService
     public void onCreateIncomingConnectionFailed(PhoneAccountHandle phoneAccountHandle, ConnectionRequest connectionRequest) {
-        if (cy0.f10488a) {
-            f84.m7249d("onCreateIncomingConnectionFailed ");
+        if (uy0.f76835a) {
+            u94.m28729d("onCreateIncomingConnectionFailed ");
         }
         if (VoIPService.getSharedInstance() != null) {
             VoIPService.getSharedInstance().callFailedFromConnectionService();
@@ -48,8 +48,8 @@ public class TelegramConnectionService extends ConnectionService {
 
     @Override // android.telecom.ConnectionService
     public Connection onCreateOutgoingConnection(PhoneAccountHandle phoneAccountHandle, ConnectionRequest connectionRequest) {
-        if (cy0.f10488a) {
-            f84.m7247b("onCreateOutgoingConnection ");
+        if (uy0.f76835a) {
+            u94.m28727b("onCreateOutgoingConnection ");
         }
         Bundle extras = connectionRequest.getExtras();
         if (extras.getInt("call_type") != 1) {
@@ -65,8 +65,8 @@ public class TelegramConnectionService extends ConnectionService {
 
     @Override // android.telecom.ConnectionService
     public void onCreateOutgoingConnectionFailed(PhoneAccountHandle phoneAccountHandle, ConnectionRequest connectionRequest) {
-        if (cy0.f10488a) {
-            f84.m7249d("onCreateOutgoingConnectionFailed ");
+        if (uy0.f76835a) {
+            u94.m28729d("onCreateOutgoingConnectionFailed ");
         }
         if (VoIPService.getSharedInstance() != null) {
             VoIPService.getSharedInstance().callFailedFromConnectionService();
@@ -76,8 +76,8 @@ public class TelegramConnectionService extends ConnectionService {
     @Override // android.app.Service
     public void onDestroy() {
         super.onDestroy();
-        if (cy0.f10488a) {
-            f84.m7256l("ConnectionService destroyed");
+        if (uy0.f76835a) {
+            u94.m28736l("ConnectionService destroyed");
         }
     }
 }

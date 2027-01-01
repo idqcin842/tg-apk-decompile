@@ -1,109 +1,53 @@
 package p000;
 
-import android.content.Context;
-import android.os.Build;
-import android.view.Surface;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class dbc {
-
-    /* renamed from: a */
-    public final Context f12262a;
-
-    /* renamed from: b */
-    public boolean f12263b;
-
-    /* renamed from: c */
-    public abc f12264c;
-
-    /* renamed from: d */
-    public boolean f12265d;
-
-    /* renamed from: e */
-    public Surface f12266e;
-
-    /* renamed from: f */
-    public float f12267f;
-
-    /* renamed from: g */
-    public float f12268g;
-
-    /* renamed from: h */
-    public float f12269h = 1.0f;
-
-    /* renamed from: i */
-    public int f12270i = 0;
-
-    /* renamed from: j */
-    public long f12271j;
-
-    /* renamed from: k */
-    public long f12272k;
-
-    /* renamed from: l */
-    public long f12273l;
-
-    /* renamed from: m */
-    public long f12274m;
-
-    /* renamed from: n */
-    public long f12275n;
-
-    /* renamed from: o */
-    public long f12276o;
-
-    /* renamed from: p */
-    public long f12277p;
-
-    /* renamed from: q */
-    public long f12278q;
-
-    public dbc(Context context) {
-        this.f12262a = context;
-    }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class dbc extends TLObject {
+    public int flags;
+    public boolean query_is_free;
+    public int remains;
+    public long stars_amount;
+    public int total_daily;
+    public int wait_till;
 
     /* renamed from: a */
-    public final void m5487a() {
-        Surface surface;
-        if (Build.VERSION.SDK_INT < 30 || (surface = this.f12266e) == null || this.f12270i == Integer.MIN_VALUE || this.f12268g == 0.0f || !surface.isValid()) {
-            return;
-        }
-        this.f12268g = 0.0f;
-        pga.m21825w(this.f12266e, 0.0f);
+    public static dbc m4753a(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (dbc) TLObject.TLdeserialize("searchPostsFlood", 1040931690 != i ? null : new dbc(), inputSerializedData, i, z);
     }
 
-    /* renamed from: b */
-    public final void m5488b() {
-        this.f12276o = -1L;
-        this.f12273l = -1L;
-        this.f12275n = -9223372036854775807L;
-        this.f12271j = 0L;
-        this.f12272k = 0L;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "searchPostsFlood";
     }
 
-    /* renamed from: c */
-    public final void m5489c(boolean z) {
-        Surface surface;
-        float f;
-        if (Build.VERSION.SDK_INT < 30 || (surface = this.f12266e) == null || this.f12270i == Integer.MIN_VALUE || !surface.isValid()) {
-            return;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.query_is_free = TLObject.hasFlag(readInt32, 1);
+        this.total_daily = inputSerializedData.readInt32(z);
+        this.remains = inputSerializedData.readInt32(z);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.wait_till = inputSerializedData.readInt32(z);
         }
-        if (this.f12265d) {
-            float f2 = this.f12267f;
-            if (f2 != -1.0f) {
-                f = f2 * this.f12269h;
-                if (z && this.f12268g == f) {
-                    return;
-                }
-                this.f12268g = f;
-                pga.m21825w(this.f12266e, f);
-            }
+        this.stars_amount = inputSerializedData.readInt64(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1040931690);
+        int flag = TLObject.setFlag(this.flags, 1, this.query_is_free);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeInt32(this.total_daily);
+        outputSerializedData.writeInt32(this.remains);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeInt32(this.wait_till);
         }
-        f = 0.0f;
-        if (z) {
-        }
-        this.f12268g = f;
-        pga.m21825w(this.f12266e, f);
+        outputSerializedData.writeInt64(this.stars_amount);
     }
 }

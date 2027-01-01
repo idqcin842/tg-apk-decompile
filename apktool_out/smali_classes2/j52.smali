@@ -1,42 +1,42 @@
 .class public final Lj52;
-.super Lqb0;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lmc0;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final H:Li52;
+.field public final K:Li52;
 
-.field public final synthetic I:Lorg/telegram/ui/ActionBar/e;
+.field public final synthetic L:Lorg/telegram/ui/ActionBar/e;
 
-.field public final synthetic J:Z
+.field public final synthetic M:Z
 
-.field public final synthetic K:Lckb;
+.field public final synthetic N:Ls7e;
 
-.field public final synthetic L:Ln52;
+.field public final synthetic O:Lm52;
 
 
 # direct methods
-.method public constructor <init>(Ln52;Landroid/content/Context;Lorg/telegram/ui/ActionBar/e;ZLckb;)V
+.method public constructor <init>(Lm52;Landroid/content/Context;Lorg/telegram/ui/ActionBar/e;ZLs7e;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lj52;->L:Ln52;
+    iput-object p1, p0, Lj52;->O:Lm52;
 
     .line 2
     .line 3
-    iput-object p3, p0, Lj52;->I:Lorg/telegram/ui/ActionBar/e;
+    iput-object p3, p0, Lj52;->L:Lorg/telegram/ui/ActionBar/e;
 
     .line 4
     .line 5
-    iput-boolean p4, p0, Lj52;->J:Z
+    iput-boolean p4, p0, Lj52;->M:Z
 
     .line 6
     .line 7
-    iput-object p5, p0, Lj52;->K:Lckb;
+    iput-object p5, p0, Lj52;->N:Ls7e;
 
     .line 8
     .line 9
-    invoke-direct {p0, p2}, Lqb0;-><init>(Landroid/content/Context;)V
+    invoke-direct {p0, p2}, Lmc0;-><init>(Landroid/content/Context;)V
 
     .line 10
     .line 11
@@ -50,7 +50,7 @@
     .line 15
     .line 16
     .line 17
-    iput-object p1, p0, Lj52;->H:Li52;
+    iput-object p1, p0, Lj52;->K:Li52;
 
     .line 18
     .line 19
@@ -63,11 +63,11 @@
     .locals 6
 
     .line 1
-    iget-object v0, p0, Lj52;->L:Ln52;
+    iget-object v0, p0, Lj52;->O:Lm52;
 
     .line 2
     .line 3
-    iget-boolean v1, v0, Ln52;->b:Z
+    iget-boolean v1, v0, Lm52;->b:Z
 
     .line 4
     .line 5
@@ -75,7 +75,7 @@
 
     .line 6
     .line 7
-    iget-object v1, p0, Lqb0;->e:Lcm;
+    iget-object v1, p0, Lmc0;->e:Lvm;
 
     .line 8
     .line 9
@@ -83,11 +83,11 @@
 
     .line 10
     .line 11
-    iget-object v1, p0, Lj52;->H:Li52;
+    iget-object v1, p0, Lj52;->K:Li52;
 
     .line 12
     .line 13
-    iget-object v2, v1, Ld3b;->F:Landroid/graphics/RectF;
+    iget-object v2, v1, Lh3b;->F:Landroid/graphics/RectF;
 
     .line 14
     .line 15
@@ -124,23 +124,23 @@
     const/4 v2, 0x1
 
     .line 30
-    iput-boolean v2, v1, Ld3b;->a:Z
+    iput-boolean v2, v1, Lh3b;->a:Z
 
     .line 31
     .line 32
-    iput-boolean v2, v1, Ld3b;->v:Z
+    iput-boolean v2, v1, Lh3b;->v:Z
 
     .line 33
     .line 34
-    iget-object v2, p0, Lj52;->K:Lckb;
+    iget-object v2, p0, Lj52;->N:Ls7e;
 
     .line 35
     .line 36
-    iput-object v2, v1, Ld3b;->J:Lckb;
+    iput-object v2, v1, Lh3b;->J:Ls7e;
 
     .line 37
     .line 38
-    iget-object v2, v0, Ln52;->c:Ljava/lang/Integer;
+    iget-object v2, v0, Lm52;->c:Ljava/lang/Integer;
 
     .line 39
     .line 40
@@ -156,12 +156,12 @@
     move-result v2
 
     .line 46
-    iput v2, v1, Ld3b;->z:I
+    iput v2, v1, Lh3b;->z:I
 
     .line 47
     .line 48
     :cond_0
-    iget-object v0, v0, Ln52;->H:Lvr1;
+    iget-object v0, v0, Lm52;->K:Lpr1;
 
     .line 49
     .line 50
@@ -169,7 +169,7 @@
 
     .line 51
     .line 52
-    invoke-virtual {v0}, Lvr1;->a()J
+    invoke-virtual {v0}, Lpr1;->a()J
 
     .line 53
     .line 54
@@ -181,11 +181,11 @@
 
     .line 57
     :cond_1
-    iget-object v0, p0, Lj52;->I:Lorg/telegram/ui/ActionBar/e;
+    iget-object v0, p0, Lj52;->L:Lorg/telegram/ui/ActionBar/e;
 
     .line 58
     .line 59
-    instance-of v2, v0, Lwvb;
+    instance-of v2, v0, Lmje;
 
     .line 60
     .line 61
@@ -193,11 +193,11 @@
 
     .line 62
     .line 63
-    check-cast v0, Lwvb;
+    check-cast v0, Lmje;
 
     .line 64
     .line 65
-    iget-wide v2, v0, Lwvb;->a:J
+    iget-wide v2, v0, Lmje;->a:J
 
     .line 66
     .line 67
@@ -213,11 +213,11 @@
     .line 70
     .line 71
     :goto_0
-    iget-object p0, p0, Lqb0;->a:Lorg/telegram/messenger/ImageReceiver;
+    iget-object p0, p0, Lmc0;->a:Lorg/telegram/messenger/ImageReceiver;
 
     .line 72
     .line 73
-    invoke-static {v2, v3, p1, p0, v1}, Lg3b;->h(JLandroid/graphics/Canvas;Lorg/telegram/messenger/ImageReceiver;Ld3b;)V
+    invoke-static {v2, v3, p1, p0, v1}, Lk3b;->h(JLandroid/graphics/Canvas;Lorg/telegram/messenger/ImageReceiver;Lh3b;)V
 
     .line 74
     .line 75
@@ -226,7 +226,7 @@
 
     .line 77
     :cond_3
-    invoke-super {p0, p1}, Lqb0;->onDraw(Landroid/graphics/Canvas;)V
+    invoke-super {p0, p1}, Lmc0;->onDraw(Landroid/graphics/Canvas;)V
 
     .line 78
     .line 79
@@ -243,7 +243,7 @@
     .line 2
     .line 3
     .line 4
-    iget-boolean v0, p0, Lj52;->J:Z
+    iget-boolean v0, p0, Lj52;->M:Z
 
     .line 5
     .line 6
@@ -251,7 +251,7 @@
 
     .line 7
     .line 8
-    invoke-virtual {p0}, Lqb0;->getImageReceiver()Lorg/telegram/messenger/ImageReceiver;
+    invoke-virtual {p0}, Lmc0;->getImageReceiver()Lorg/telegram/messenger/ImageReceiver;
 
     .line 9
     .line 10
@@ -259,7 +259,7 @@
     move-result-object p0
 
     .line 12
-    invoke-virtual {p0}, Lorg/telegram/messenger/ImageReceiver;->E()Z
+    invoke-virtual {p0}, Lorg/telegram/messenger/ImageReceiver;->D()Z
 
     .line 13
     .line 14
@@ -279,7 +279,7 @@
     const/4 v0, 0x0
 
     .line 22
-    invoke-static {p0, v0}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 23
     .line 24
@@ -296,12 +296,12 @@
 
     .line 30
     .line 31
-    const v1, 0x7f0fe2a4
+    const v1, 0x7f0fe236
 
     .line 32
     .line 33
     .line 34
-    invoke-static {v1, v0}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v0}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 35
     .line 36
@@ -342,11 +342,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lj52;->L:Ln52;
+    iget-object v0, p0, Lj52;->O:Lm52;
 
     .line 2
     .line 3
-    iget-boolean v0, v0, Ln52;->b:Z
+    iget-boolean v0, v0, Lm52;->b:Z
 
     .line 4
     .line 5
@@ -354,11 +354,11 @@
 
     .line 6
     .line 7
-    iget-object v0, p0, Lj52;->H:Li52;
+    iget-object v0, p0, Lj52;->K:Li52;
 
     .line 8
     .line 9
-    invoke-virtual {v0, p0, p1}, Ld3b;->a(Landroid/view/View;Landroid/view/MotionEvent;)Z
+    invoke-virtual {v0, p0, p1}, Lh3b;->a(Landroid/view/View;Landroid/view/MotionEvent;)Z
 
     .line 10
     .line 11

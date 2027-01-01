@@ -1,50 +1,95 @@
 package p000;
 
+import android.graphics.Rect;
 import android.view.View;
-import java.util.ArrayList;
-import org.telegram.tgnet.TLRPC;
+import androidx.recyclerview.widget.RecyclerView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class pz1 implements x39, uz1 {
+public final class pz1 extends lb4 {
 
-    /* renamed from: a */
-    public final /* synthetic */ d02 f58526a;
+    /* renamed from: U */
+    public final /* synthetic */ byte f61447U;
 
-    public /* synthetic */ pz1(d02 d02Var) {
-        this.f58526a = d02Var;
+    /* renamed from: V */
+    public final /* synthetic */ by1 f61448V;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public pz1(s12 s12Var, C0959jv c0959jv) {
+        super(0, 0, c0959jv);
+        this.f61447U = (byte) 2;
+        this.f61448V = s12Var;
     }
 
-    @Override // p000.uz1
-    /* renamed from: b */
-    public final void mo15205b(TLRPC.TL_userContact_old2 tL_userContact_old2, boolean z, int i, long j) {
-        d02 d02Var = this.f58526a;
-        d02Var.f16819d.m23040W(true);
-        d02Var.f10806V.mo15205b(tL_userContact_old2, z, i, j);
-    }
-
-    @Override // p000.x39
-    /* renamed from: h */
-    public final boolean mo103h(int i, View view) {
-        Object mo2728O;
-        d02 d02Var = this.f58526a;
-        m49 adapter = d02Var.f10796L.getAdapter();
-        zz1 zz1Var = d02Var.f10802R;
-        if (adapter == zz1Var) {
-            mo2728O = zz1Var.m32700E(i);
-        } else {
-            xz1 xz1Var = d02Var.f10801Q;
-            mo2728O = xz1Var.mo2728O(xz1Var.m3626S(i), xz1Var.m3625Q(i));
+    @Override // p000.z59
+    /* renamed from: t */
+    public final int[] mo24237t(View view, Rect rect) {
+        switch (this.f61447U) {
+            case 3:
+                int m33776B = this.f92439n - m33776B();
+                int top = (view.getTop() + rect.top) - view.getScrollY();
+                int height = rect.height() + top;
+                int min = Math.min(0, top);
+                int max = Math.max(0, height - m33776B);
+                if (min == 0) {
+                    min = Math.min(top, max);
+                }
+                return new int[]{0, min};
+            default:
+                return super.mo24237t(view, rect);
         }
-        if (mo2728O == null) {
-            return false;
-        }
-        d02Var.m4791d0((c02) view, mo2728O);
-        return true;
     }
 
-    @Override // p000.uz1
-    /* renamed from: a */
-    public final void mo15204a(ArrayList arrayList, String str, boolean z, int i, long j, boolean z2) {
+    @Override // p000.z59
+    /* renamed from: u0 */
+    public final void mo2195u0(RecyclerView recyclerView, l69 l69Var, int i) {
+        switch (this.f61447U) {
+            case 0:
+                oz1 oz1Var = new oz1(this, recyclerView.getContext());
+                oz1Var.f36249a = i;
+                m33799v0(oz1Var);
+                break;
+            case 1:
+                i02 i02Var = new i02(this, recyclerView.getContext());
+                i02Var.f36249a = i;
+                m33799v0(i02Var);
+                break;
+            case 2:
+                n12 n12Var = new n12(this, recyclerView.getContext());
+                n12Var.f36249a = i;
+                m33799v0(n12Var);
+                break;
+            case 3:
+                w32 w32Var = new w32(this, recyclerView.getContext());
+                w32Var.f36249a = i;
+                m33799v0(w32Var);
+                break;
+            default:
+                h42 h42Var = new h42(this, recyclerView.getContext());
+                h42Var.f36249a = i;
+                m33799v0(h42Var);
+                break;
+        }
+    }
+
+    @Override // p000.l36
+    /* renamed from: y0 */
+    public final void mo2197y0(l69 l69Var, int[] iArr) {
+        switch (this.f61447U) {
+            case 2:
+                super.mo2197y0(l69Var, iArr);
+                iArr[1] = Math.max(iArr[1], ((s12) this.f61448V).f67913j0.getHeight());
+                break;
+            default:
+                super.mo2197y0(l69Var, iArr);
+                break;
+        }
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ pz1(by1 by1Var, int i, o59 o59Var, byte b) {
+        super(i, 0, o59Var);
+        this.f61447U = b;
+        this.f61448V = by1Var;
     }
 }

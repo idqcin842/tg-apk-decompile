@@ -1,41 +1,25 @@
 package p000;
 
-import java.util.AbstractCollection;
+import android.view.View;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class bte {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class bte extends View {
 
     /* renamed from: a */
-    public String f6747a;
+    public int f6180a;
 
-    /* renamed from: b */
-    public String f6748b;
+    @Override // android.view.View
+    public final void onMeasure(int i, int i2) {
+        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(this.f6180a, TLObject.FLAG_30));
+    }
 
-    /* renamed from: c */
-    public String f6749c;
-
-    /* renamed from: d */
-    public String f6750d;
-
-    /* renamed from: e */
-    public String f6751e;
-
-    /* renamed from: f */
-    public Boolean f6752f;
-
-    /* renamed from: g */
-    public Boolean f6753g;
-
-    /* renamed from: h */
-    public Boolean f6754h;
-
-    /* renamed from: i */
-    public Integer f6755i;
-
-    /* renamed from: j */
-    public Integer f6756j;
-
-    /* renamed from: k */
-    public AbstractCollection f6757k;
+    public void setHeight(int i) {
+        if (this.f6180a == i) {
+            return;
+        }
+        this.f6180a = i;
+        requestLayout();
+    }
 }

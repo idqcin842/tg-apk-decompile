@@ -1,75 +1,49 @@
 package p000;
 
-import android.text.SpannableStringBuilder;
-import java.util.ArrayList;
-import org.telegram.messenger.web.R;
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_bots;
+import android.app.Activity;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class bm0 extends g49 {
+public final class bm0 extends View {
 
-    /* renamed from: c */
-    public ArrayList f6107c;
+    /* renamed from: a */
+    public final /* synthetic */ byte f5604a = 0;
 
-    /* renamed from: d */
-    public ArrayList f6108d;
-
-    /* renamed from: e */
-    public ArrayList f6109e;
-
-    @Override // p000.g49
-    /* renamed from: D */
-    public final boolean mo407D(j59 j59Var) {
-        return true;
-    }
-
-    /* renamed from: E */
-    public final void m3003E(zd6 zd6Var) {
-        ArrayList arrayList = this.f6107c;
-        arrayList.clear();
-        ArrayList arrayList2 = this.f6108d;
-        arrayList2.clear();
-        ArrayList arrayList3 = this.f6109e;
-        arrayList3.clear();
-        for (int i = 0; i < zd6Var.m32284m(); i++) {
-            TL_bots.BotInfo botInfo = (TL_bots.BotInfo) zd6Var.m32285n(i);
-            for (int i2 = 0; i2 < botInfo.commands.size(); i2++) {
-                TLRPC.BotCommand botCommand = botInfo.commands.get(i2);
-                if (botCommand != null && botCommand.command != null) {
-                    arrayList.add("/" + botCommand.command);
-                    arrayList2.add(botCommand.description);
-                    arrayList3.add(Boolean.valueOf(botCommand.ephemeral));
-                }
-            }
-        }
-        mo2207f();
-    }
-
-    @Override // p000.m49
     /* renamed from: b */
-    public final int mo408b() {
-        return this.f6107c.size();
+    public final qf2 f5605b;
+
+    public bm0(Activity activity) {
+        super(activity);
+        this.f5605b = new qf2(AbstractC0361gm.m8796M(30.0f), AbstractC0361gm.m8796M(3.0f), w7e.m30898v0(null, w7e.f81680g5, false));
     }
 
-    @Override // p000.m49
-    /* renamed from: t */
-    public final void mo410t(j59 j59Var, int i) {
-        am0 am0Var = (am0) j59Var.f33188a;
-        String str = (String) this.f6107c.get(i);
-        if (((Boolean) this.f6109e.get(i)).booleanValue()) {
-            gk2 gk2Var = new gk2(R.drawable.mini_ephemeral_hidden_14, 0);
-            gk2Var.m9508a(gkb.f23063A6);
-            gk2Var.f23021n = 1;
-            SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder(str);
-            spannableStringBuilder.append((CharSequence) " *");
-            spannableStringBuilder.setSpan(gk2Var, spannableStringBuilder.length() - 1, spannableStringBuilder.length(), 33);
-            am0Var.f2338a.setText(spannableStringBuilder);
-        } else {
-            am0Var.f2338a.setText(str);
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        byte b = this.f5604a;
+        qf2 qf2Var = this.f5605b;
+        switch (b) {
+            case 0:
+                qf2Var.setBounds(0, 0, getWidth(), getHeight());
+                qf2Var.m24722b(w7e.m30898v0(null, w7e.f81680g5, false));
+                qf2Var.setAlpha(xm7.f86684d4);
+                qf2Var.draw(canvas);
+                invalidate();
+                super.onDraw(canvas);
+                break;
+            default:
+                int m8796M = AbstractC0361gm.m8796M(1.0f);
+                qf2Var.setBounds(m8796M, m8796M, (getWidth() - m8796M) - m8796M, (getHeight() - m8796M) - m8796M);
+                qf2Var.draw(canvas);
+                invalidate();
+                break;
         }
-        am0Var.f2339b.setText((CharSequence) this.f6108d.get(i));
-        am0Var.f2340c = str;
+    }
+
+    public bm0(Context context) {
+        super(context);
+        this.f5605b = new qf2(AbstractC0361gm.m8796M(36.0f), AbstractC0361gm.m8796M(2.0f), -13522392);
     }
 }

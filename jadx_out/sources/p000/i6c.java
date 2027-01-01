@@ -1,18 +1,73 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class i6c extends UnsupportedOperationException {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.p005tl.TL_iv;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class i6c extends TLObject {
 
     /* renamed from: a */
-    public final a44 f29242a;
+    public static final /* synthetic */ int f29396a = 0;
+    public boolean align_center;
+    public boolean align_right;
+    public int colspan;
+    public int flags;
+    public boolean header;
+    public int rowspan;
+    public TL_iv.RichText text;
+    public boolean valign_bottom;
+    public boolean valign_middle;
 
-    public i6c(a44 a44Var) {
-        this.f29242a = a44Var;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "pageTableCell";
     }
 
-    @Override // java.lang.Throwable
-    public final String getMessage() {
-        return "Missing ".concat(String.valueOf(this.f29242a));
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.header = TLObject.hasFlag(readInt32, 1);
+        this.align_center = TLObject.hasFlag(this.flags, 8);
+        this.align_right = TLObject.hasFlag(this.flags, 16);
+        this.valign_middle = TLObject.hasFlag(this.flags, 32);
+        this.valign_bottom = TLObject.hasFlag(this.flags, 64);
+        if (TLObject.hasFlag(this.flags, 128)) {
+            this.text = TL_iv.RichText.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.colspan = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.rowspan = inputSerializedData.readInt32(z);
+        }
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(878078826);
+        int flag = TLObject.setFlag(this.flags, 1, this.header);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 8, this.align_center);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 16, this.align_right);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 32, this.valign_middle);
+        this.flags = flag4;
+        int flag5 = TLObject.setFlag(flag4, 64, this.valign_bottom);
+        this.flags = flag5;
+        outputSerializedData.writeInt32(flag5);
+        if (TLObject.hasFlag(this.flags, 128)) {
+            this.text.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeInt32(this.colspan);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            outputSerializedData.writeInt32(this.rowspan);
+        }
     }
 }

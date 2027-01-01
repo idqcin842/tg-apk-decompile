@@ -11,24 +11,24 @@ import java.util.SortedMap;
 import java.util.SortedSet;
 import p003j$.util.DesugarCollections;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: e3 */
 /* loaded from: classes.dex */
 public final class C0268e3 extends C0379h3 implements NavigableMap {
 
     /* renamed from: n */
-    public final /* synthetic */ ye7 f14319n;
+    public final /* synthetic */ qg7 f14171n;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C0268e3(ye7 ye7Var, NavigableMap navigableMap) {
-        super(ye7Var, navigableMap);
-        this.f14319n = ye7Var;
+    public C0268e3(qg7 qg7Var, NavigableMap navigableMap) {
+        super(qg7Var, navigableMap);
+        this.f14171n = qg7Var;
     }
 
     @Override // p000.C0379h3
     /* renamed from: b */
-    public final SortedSet mo6110b() {
-        return new C0305f3(this.f14319n, mo6112d());
+    public final SortedSet mo5698b() {
+        return new C0305f3(this.f14171n, mo5700d());
     }
 
     @Override // p000.C0379h3
@@ -39,16 +39,16 @@ public final class C0268e3 extends C0379h3 implements NavigableMap {
 
     @Override // java.util.NavigableMap
     public final Map.Entry ceilingEntry(Object obj) {
-        Map.Entry ceilingEntry = mo6112d().ceilingEntry(obj);
+        Map.Entry ceilingEntry = mo5700d().ceilingEntry(obj);
         if (ceilingEntry == null) {
             return null;
         }
-        return m3587a(ceilingEntry);
+        return m3118a(ceilingEntry);
     }
 
     @Override // java.util.NavigableMap
     public final Object ceilingKey(Object obj) {
-        return mo6112d().ceilingKey(obj);
+        return mo5700d().ceilingKey(obj);
     }
 
     @Override // java.util.NavigableMap
@@ -58,67 +58,67 @@ public final class C0268e3 extends C0379h3 implements NavigableMap {
 
     @Override // java.util.NavigableMap
     public final NavigableMap descendingMap() {
-        return new C0268e3(this.f14319n, mo6112d().descendingMap());
+        return new C0268e3(this.f14171n, mo5700d().descendingMap());
     }
 
     /* renamed from: e */
-    public final wk5 m6113e(Iterator it) {
+    public final gn5 m5701e(Iterator it) {
         if (!it.hasNext()) {
             return null;
         }
         Map.Entry entry = (Map.Entry) it.next();
-        Collection m31547m = this.f14319n.m31547m();
-        m31547m.addAll((Collection) entry.getValue());
+        Collection mo24756m = this.f14171n.mo24756m();
+        mo24756m.addAll((Collection) entry.getValue());
         it.remove();
-        return new wk5(entry.getKey(), DesugarCollections.unmodifiableList((List) m31547m));
+        return new gn5(entry.getKey(), DesugarCollections.unmodifiableList((List) mo24756m));
     }
 
     @Override // p000.C0379h3
     /* renamed from: f, reason: merged with bridge method [inline-methods] */
-    public final NavigableMap mo6112d() {
-        return (NavigableMap) ((SortedMap) this.f7556d);
+    public final NavigableMap mo5700d() {
+        return (NavigableMap) ((SortedMap) this.f7380d);
     }
 
     @Override // java.util.NavigableMap
     public final Map.Entry firstEntry() {
-        Map.Entry firstEntry = mo6112d().firstEntry();
+        Map.Entry firstEntry = mo5700d().firstEntry();
         if (firstEntry == null) {
             return null;
         }
-        return m3587a(firstEntry);
+        return m3118a(firstEntry);
     }
 
     @Override // java.util.NavigableMap
     public final Map.Entry floorEntry(Object obj) {
-        Map.Entry floorEntry = mo6112d().floorEntry(obj);
+        Map.Entry floorEntry = mo5700d().floorEntry(obj);
         if (floorEntry == null) {
             return null;
         }
-        return m3587a(floorEntry);
+        return m3118a(floorEntry);
     }
 
     @Override // java.util.NavigableMap
     public final Object floorKey(Object obj) {
-        return mo6112d().floorKey(obj);
+        return mo5700d().floorKey(obj);
     }
 
     @Override // java.util.NavigableMap
     public final NavigableMap headMap(Object obj, boolean z) {
-        return new C0268e3(this.f14319n, mo6112d().headMap(obj, z));
+        return new C0268e3(this.f14171n, mo5700d().headMap(obj, z));
     }
 
     @Override // java.util.NavigableMap
     public final Map.Entry higherEntry(Object obj) {
-        Map.Entry higherEntry = mo6112d().higherEntry(obj);
+        Map.Entry higherEntry = mo5700d().higherEntry(obj);
         if (higherEntry == null) {
             return null;
         }
-        return m3587a(higherEntry);
+        return m3118a(higherEntry);
     }
 
     @Override // java.util.NavigableMap
     public final Object higherKey(Object obj) {
-        return mo6112d().higherKey(obj);
+        return mo5700d().higherKey(obj);
     }
 
     @Override // p000.C0379h3, p000.C0116c3, java.util.AbstractMap, java.util.Map
@@ -128,25 +128,25 @@ public final class C0268e3 extends C0379h3 implements NavigableMap {
 
     @Override // java.util.NavigableMap
     public final Map.Entry lastEntry() {
-        Map.Entry lastEntry = mo6112d().lastEntry();
+        Map.Entry lastEntry = mo5700d().lastEntry();
         if (lastEntry == null) {
             return null;
         }
-        return m3587a(lastEntry);
+        return m3118a(lastEntry);
     }
 
     @Override // java.util.NavigableMap
     public final Map.Entry lowerEntry(Object obj) {
-        Map.Entry lowerEntry = mo6112d().lowerEntry(obj);
+        Map.Entry lowerEntry = mo5700d().lowerEntry(obj);
         if (lowerEntry == null) {
             return null;
         }
-        return m3587a(lowerEntry);
+        return m3118a(lowerEntry);
     }
 
     @Override // java.util.NavigableMap
     public final Object lowerKey(Object obj) {
-        return mo6112d().lowerKey(obj);
+        return mo5700d().lowerKey(obj);
     }
 
     @Override // java.util.NavigableMap
@@ -156,22 +156,22 @@ public final class C0268e3 extends C0379h3 implements NavigableMap {
 
     @Override // java.util.NavigableMap
     public final Map.Entry pollFirstEntry() {
-        return m6113e(((C0004a3) entrySet()).iterator());
+        return m5701e(((C0004a3) entrySet()).iterator());
     }
 
     @Override // java.util.NavigableMap
     public final Map.Entry pollLastEntry() {
-        return m6113e(((C0004a3) ((C0116c3) descendingMap()).entrySet()).iterator());
+        return m5701e(((C0004a3) ((C0116c3) descendingMap()).entrySet()).iterator());
     }
 
     @Override // java.util.NavigableMap
     public final NavigableMap subMap(Object obj, boolean z, Object obj2, boolean z2) {
-        return new C0268e3(this.f14319n, mo6112d().subMap(obj, z, obj2, z2));
+        return new C0268e3(this.f14171n, mo5700d().subMap(obj, z, obj2, z2));
     }
 
     @Override // java.util.NavigableMap
     public final NavigableMap tailMap(Object obj, boolean z) {
-        return new C0268e3(this.f14319n, mo6112d().tailMap(obj, z));
+        return new C0268e3(this.f14171n, mo5700d().tailMap(obj, z));
     }
 
     @Override // p000.C0379h3, java.util.SortedMap, java.util.NavigableMap

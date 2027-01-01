@@ -1,931 +1,242 @@
-.class public final Ljy;
+.class public abstract synthetic Ljy;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lji6;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
-.field public static final h:Ljava/util/ArrayDeque;
-
-.field public static final n:Ljava/lang/Object;
-
-
-# instance fields
-.field public final a:Landroid/media/MediaCodec;
-
-.field public final b:Landroid/os/HandlerThread;
-
-.field public c:Lhy;
-
-.field public final d:Ljava/util/concurrent/atomic/AtomicReference;
-
-.field public final e:Lzo2;
-
-.field public f:Z
+.field public static final synthetic a:Lsun/misc/Unsafe;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method static synthetic constructor <clinit>()V
+    .locals 8
 
     .line 1
-    new-instance v0, Ljava/util/ArrayDeque;
+    const-class v0, Lsun/misc/Unsafe;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/util/ArrayDeque;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    sput-object v0, Ljy;->h:Ljava/util/ArrayDeque;
-
-    .line 7
-    .line 8
-    new-instance v0, Ljava/lang/Object;
-
-    .line 9
-    .line 10
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 11
-    .line 12
-    .line 13
-    sput-object v0, Ljy;->n:Ljava/lang/Object;
-
-    .line 14
-    .line 15
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/media/MediaCodec;Landroid/os/HandlerThread;)V
-    .locals 1
-
-    .line 1
-    new-instance v0, Lzo2;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Lzo2;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 7
-    .line 8
-    .line 9
-    iput-object p1, p0, Ljy;->a:Landroid/media/MediaCodec;
-
-    .line 10
-    .line 11
-    iput-object p2, p0, Ljy;->b:Landroid/os/HandlerThread;
-
-    .line 12
-    .line 13
-    iput-object v0, p0, Ljy;->e:Lzo2;
-
-    .line 14
-    .line 15
-    new-instance p1, Ljava/util/concurrent/atomic/AtomicReference;
-
-    .line 16
-    .line 17
-    invoke-direct {p1}, Ljava/util/concurrent/atomic/AtomicReference;-><init>()V
-
-    .line 18
-    .line 19
-    .line 20
-    iput-object p1, p0, Ljy;->d:Ljava/util/concurrent/atomic/AtomicReference;
-
-    .line 21
-    .line 22
-    return-void
-.end method
-
-.method public static a()Liy;
-    .locals 2
-
-    .line 1
-    sget-object v0, Ljy;->h:Ljava/util/ArrayDeque;
-
-    .line 2
-    .line 3
-    monitor-enter v0
+    const/4 v1, 0x0
 
     .line 4
     :try_start_0
-    invoke-virtual {v0}, Ljava/util/ArrayDeque;->isEmpty()Z
+    const-string v2, "theUnsafe"
 
     .line 5
     .line 6
-    .line 7
-    move-result v1
+    invoke-virtual {v0, v2}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
 
+    .line 7
     .line 8
-    if-eqz v1, :cond_0
-
     .line 9
-    .line 10
-    new-instance v1, Liy;
-
-    .line 11
-    .line 12
-    invoke-direct {v1}, Liy;-><init>()V
-
-    .line 13
-    .line 14
-    .line 15
-    monitor-exit v0
-
-    .line 16
-    return-object v1
-
-    .line 17
-    :cond_0
-    invoke-virtual {v0}, Ljava/util/ArrayDeque;->removeFirst()Ljava/lang/Object;
-
-    .line 18
-    .line 19
-    .line 20
-    move-result-object v1
-
-    .line 21
-    check-cast v1, Liy;
-
-    .line 22
-    .line 23
-    monitor-exit v0
-
-    .line 24
-    return-object v1
-
-    .line 25
-    :goto_0
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 26
-    throw v1
-
-    .line 27
-    :catchall_0
-    move-exception v1
-
-    .line 28
-    goto :goto_0
-.end method
-
-.method public static b(Liy;)V
-    .locals 1
-
-    .line 1
-    sget-object v0, Ljy;->h:Ljava/util/ArrayDeque;
-
-    .line 2
-    .line 3
-    monitor-enter v0
-
-    .line 4
-    :try_start_0
-    invoke-virtual {v0, p0}, Ljava/util/ArrayDeque;->add(Ljava/lang/Object;)Z
-
-    .line 5
-    .line 6
-    .line 7
-    monitor-exit v0
-
-    .line 8
-    return-void
-
-    .line 9
-    :goto_0
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 10
-    throw p0
-
-    .line 11
-    :catchall_0
-    move-exception p0
-
-    .line 12
-    goto :goto_0
-.end method
-
-
-# virtual methods
-.method public final d(ILzz2;JI)V
-    .locals 3
-
-    .line 1
-    invoke-virtual {p0}, Ljy;->g()V
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-static {}, Ljy;->a()Liy;
-
-    .line 5
-    .line 6
-    .line 7
     move-result-object v0
+    :try_end_0
+    .catch Ljava/lang/NoSuchFieldException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 8
-    iput p1, v0, Liy;->a:I
-
-    .line 9
     .line 10
-    const/4 p1, 0x0
+    goto :goto_2
 
     .line 11
-    iput p1, v0, Liy;->b:I
+    :catch_0
+    move-exception v2
 
     .line 12
-    .line 13
-    iput-wide p3, v0, Liy;->d:J
+    invoke-virtual {v0}, Ljava/lang/Class;->getDeclaredFields()[Ljava/lang/reflect/Field;
 
+    .line 13
     .line 14
     .line 15
-    iput p5, v0, Liy;->e:I
+    move-result-object v3
 
     .line 16
+    array-length v4, v3
+
     .line 17
-    iget-object p3, v0, Liy;->c:Landroid/media/MediaCodec$CryptoInfo;
+    const/4 v5, 0x0
 
     .line 18
+    :goto_0
+    if-ge v5, v4, :cond_1
+
     .line 19
-    iget p4, p2, Lzz2;->f:I
-
     .line 20
+    aget-object v6, v3, v5
+
     .line 21
-    iput p4, p3, Landroid/media/MediaCodec$CryptoInfo;->numSubSamples:I
-
     .line 22
-    .line 23
-    iget-object p4, p2, Lzz2;->d:[I
+    invoke-virtual {v6}, Ljava/lang/reflect/Field;->getModifiers()I
 
+    .line 23
     .line 24
     .line 25
-    iget-object p5, p3, Landroid/media/MediaCodec$CryptoInfo;->numBytesOfClearData:[I
+    move-result v7
 
     .line 26
-    .line 27
-    if-eqz p4, :cond_1
+    invoke-static {v7}, Ljava/lang/reflect/Modifier;->isStatic(I)Z
 
+    .line 27
     .line 28
     .line 29
-    if-eqz p5, :cond_0
+    move-result v7
 
     .line 30
-    .line 31
-    array-length v1, p5
+    if-eqz v7, :cond_0
 
+    .line 31
     .line 32
-    array-length v2, p4
+    invoke-virtual {v6}, Ljava/lang/reflect/Field;->getType()Ljava/lang/Class;
 
     .line 33
-    if-lt v1, v2, :cond_0
-
     .line 34
     .line 35
-    array-length v1, p4
+    move-result-object v7
 
     .line 36
-    invoke-static {p4, p1, p5, p1, v1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    invoke-virtual {v0, v7}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
 
     .line 37
     .line 38
     .line 39
-    goto :goto_0
+    move-result v7
 
     .line 40
-    :cond_0
-    array-length p5, p4
+    if-eqz v7, :cond_0
 
     .line 41
-    invoke-static {p4, p5}, Ljava/util/Arrays;->copyOf([II)[I
-
     .line 42
+    move-object v0, v6
+
     .line 43
+    goto :goto_1
+
     .line 44
-    move-result-object p5
+    :cond_0
+    add-int/lit8 v5, v5, 0x1
 
     .line 45
-    :cond_1
-    :goto_0
-    iput-object p5, p3, Landroid/media/MediaCodec$CryptoInfo;->numBytesOfClearData:[I
-
     .line 46
+    goto :goto_0
+
     .line 47
-    iget-object p4, p2, Lzz2;->e:[I
+    :cond_1
+    move-object v0, v1
 
     .line 48
-    .line 49
-    iget-object p5, p3, Landroid/media/MediaCodec$CryptoInfo;->numBytesOfEncryptedData:[I
+    :goto_1
+    if-nez v0, :cond_2
 
+    .line 49
     .line 50
+    :goto_2
+    const/4 v2, 0x1
+
     .line 51
-    if-eqz p4, :cond_3
+    invoke-virtual {v0, v2}, Ljava/lang/reflect/Field;->setAccessible(Z)V
 
     .line 52
     .line 53
-    if-eqz p5, :cond_2
-
     .line 54
+    :try_start_1
+    invoke-virtual {v0, v1}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 55
-    array-length v1, p5
-
     .line 56
-    array-length v2, p4
-
     .line 57
-    if-lt v1, v2, :cond_2
+    move-result-object v0
 
     .line 58
-    .line 59
-    array-length v1, p4
+    check-cast v0, Lsun/misc/Unsafe;
 
+    .line 59
     .line 60
-    invoke-static {p4, p1, p5, p1, v1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    sput-object v0, Ljy;->a:Lsun/misc/Unsafe;
+    :try_end_1
+    .catch Ljava/lang/IllegalAccessException; {:try_start_1 .. :try_end_1} :catch_1
 
     .line 61
     .line 62
+    return-void
+
     .line 63
-    goto :goto_1
+    :catch_1
+    move-exception v0
 
     .line 64
-    :cond_2
-    array-length p5, p4
+    invoke-static {v0}, Lt1e;->i(Ljava/lang/Throwable;)V
 
     .line 65
-    invoke-static {p4, p5}, Ljava/util/Arrays;->copyOf([II)[I
-
     .line 66
     .line 67
+    return-void
+
     .line 68
-    move-result-object p5
+    :cond_2
+    new-instance v0, Ljava/lang/UnsupportedOperationException;
 
     .line 69
-    :cond_3
-    :goto_1
-    iput-object p5, p3, Landroid/media/MediaCodec$CryptoInfo;->numBytesOfEncryptedData:[I
-
     .line 70
+    const-string v1, "Couldn\'t find the Unsafe"
+
     .line 71
-    iget-object p4, p2, Lzz2;->b:[B
-
     .line 72
-    .line 73
-    iget-object p5, p3, Landroid/media/MediaCodec$CryptoInfo;->key:[B
+    invoke-direct {v0, v1, v2}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
 
+    .line 73
     .line 74
     .line 75
-    if-eqz p4, :cond_5
-
-    .line 76
-    .line 77
-    if-eqz p5, :cond_4
-
-    .line 78
-    .line 79
-    array-length v1, p5
-
-    .line 80
-    array-length v2, p4
-
-    .line 81
-    if-lt v1, v2, :cond_4
-
-    .line 82
-    .line 83
-    array-length v1, p4
-
-    .line 84
-    invoke-static {p4, p1, p5, p1, v1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
-
-    .line 85
-    .line 86
-    .line 87
-    goto :goto_2
-
-    .line 88
-    :cond_4
-    array-length p5, p4
-
-    .line 89
-    invoke-static {p4, p5}, Ljava/util/Arrays;->copyOf([BI)[B
-
-    .line 90
-    .line 91
-    .line 92
-    move-result-object p5
-
-    .line 93
-    :cond_5
-    :goto_2
-    invoke-virtual {p5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 94
-    .line 95
-    .line 96
-    iput-object p5, p3, Landroid/media/MediaCodec$CryptoInfo;->key:[B
-
-    .line 97
-    .line 98
-    iget-object p4, p2, Lzz2;->a:[B
-
-    .line 99
-    .line 100
-    iget-object p5, p3, Landroid/media/MediaCodec$CryptoInfo;->iv:[B
-
-    .line 101
-    .line 102
-    if-eqz p4, :cond_7
-
-    .line 103
-    .line 104
-    if-eqz p5, :cond_6
-
-    .line 105
-    .line 106
-    array-length v1, p5
-
-    .line 107
-    array-length v2, p4
-
-    .line 108
-    if-lt v1, v2, :cond_6
-
-    .line 109
-    .line 110
-    array-length v1, p4
-
-    .line 111
-    invoke-static {p4, p1, p5, p1, v1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
-
-    .line 112
-    .line 113
-    .line 114
-    goto :goto_3
-
-    .line 115
-    :cond_6
-    array-length p1, p4
-
-    .line 116
-    invoke-static {p4, p1}, Ljava/util/Arrays;->copyOf([BI)[B
-
-    .line 117
-    .line 118
-    .line 119
-    move-result-object p5
-
-    .line 120
-    :cond_7
-    :goto_3
-    invoke-virtual {p5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 121
-    .line 122
-    .line 123
-    iput-object p5, p3, Landroid/media/MediaCodec$CryptoInfo;->iv:[B
-
-    .line 124
-    .line 125
-    iget-byte p1, p2, Lzz2;->c:B
-
-    .line 126
-    .line 127
-    iput p1, p3, Landroid/media/MediaCodec$CryptoInfo;->mode:I
-
-    .line 128
-    .line 129
-    sget p1, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    .line 130
-    .line 131
-    const/16 p4, 0x18
-
-    .line 132
-    .line 133
-    if-lt p1, p4, :cond_8
-
-    .line 134
-    .line 135
-    new-instance p1, Landroid/media/MediaCodec$CryptoInfo$Pattern;
-
-    .line 136
-    .line 137
-    iget p1, p2, Lzz2;->g:I
-
-    .line 138
-    .line 139
-    iget p2, p2, Lzz2;->h:I
-
-    .line 140
-    .line 141
-    new-instance p4, Landroid/media/MediaCodec$CryptoInfo$Pattern;
-
-    .line 142
-    .line 143
-    invoke-direct {p4, p1, p2}, Landroid/media/MediaCodec$CryptoInfo$Pattern;-><init>(II)V
-
-    .line 144
-    .line 145
-    .line 146
-    invoke-virtual {p3, p4}, Landroid/media/MediaCodec$CryptoInfo;->setPattern(Landroid/media/MediaCodec$CryptoInfo$Pattern;)V
-
-    .line 147
-    .line 148
-    .line 149
-    :cond_8
-    iget-object p0, p0, Ljy;->c:Lhy;
-
-    .line 150
-    .line 151
-    sget-object p1, Lm8c;->a:Ljava/lang/String;
-
-    .line 152
-    .line 153
-    const/4 p1, 0x2
-
-    .line 154
-    invoke-virtual {p0, p1, v0}, Landroid/os/Handler;->obtainMessage(ILjava/lang/Object;)Landroid/os/Message;
-
-    .line 155
-    .line 156
-    .line 157
-    move-result-object p0
-
-    .line 158
-    invoke-virtual {p0}, Landroid/os/Message;->sendToTarget()V
-
-    .line 159
-    .line 160
-    .line 161
-    return-void
+    throw v0
 .end method
 
-.method public final e(IIIJ)V
-    .locals 1
+.method public static synthetic a(JLjava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 6
 
     .line 1
-    invoke-virtual {p0}, Ljy;->g()V
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-static {}, Ljy;->a()Liy;
-
-    .line 5
-    .line 6
-    .line 7
-    move-result-object v0
-
-    .line 8
-    iput p1, v0, Liy;->a:I
-
-    .line 9
-    .line 10
-    iput p2, v0, Liy;->b:I
-
-    .line 11
-    .line 12
-    iput-wide p4, v0, Liy;->d:J
-
-    .line 13
-    .line 14
-    iput p3, v0, Liy;->e:I
-
-    .line 15
-    .line 16
-    iget-object p0, p0, Ljy;->c:Lhy;
-
-    .line 17
-    .line 18
-    sget-object p1, Lm8c;->a:Ljava/lang/String;
-
-    .line 19
-    .line 20
-    const/4 p1, 0x1
-
-    .line 21
-    invoke-virtual {p0, p1, v0}, Landroid/os/Handler;->obtainMessage(ILjava/lang/Object;)Landroid/os/Message;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object p0
-
-    .line 25
-    invoke-virtual {p0}, Landroid/os/Message;->sendToTarget()V
-
-    .line 26
-    .line 27
-    .line 28
-    return-void
-.end method
-
-.method public final flush()V
-    .locals 2
-
-    .line 1
-    iget-boolean v0, p0, Ljy;->f:Z
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    :try_start_0
-    iget-object v0, p0, Ljy;->c:Lhy;
-
-    .line 6
-    .line 7
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 8
-    .line 9
-    .line 10
-    const/4 v1, 0x0
-
-    .line 11
-    invoke-virtual {v0, v1}, Landroid/os/Handler;->removeCallbacksAndMessages(Ljava/lang/Object;)V
-
-    .line 12
-    .line 13
-    .line 14
-    iget-object v0, p0, Ljy;->e:Lzo2;
-
-    .line 15
-    .line 16
-    monitor-enter v0
-    :try_end_0
-    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 17
-    const/4 v1, 0x0
-
-    .line 18
-    :try_start_1
-    iput-boolean v1, v0, Lzo2;->b:Z
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 19
-    .line 20
-    :try_start_2
-    monitor-exit v0
-
-    .line 21
-    iget-object p0, p0, Ljy;->c:Lhy;
-
-    .line 22
-    .line 23
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 24
-    .line 25
-    .line 26
-    const/4 v1, 0x3
-
-    .line 27
-    invoke-virtual {p0, v1}, Landroid/os/Handler;->obtainMessage(I)Landroid/os/Message;
-
-    .line 28
-    .line 29
-    .line 30
-    move-result-object p0
-
-    .line 31
-    invoke-virtual {p0}, Landroid/os/Message;->sendToTarget()V
-
-    .line 32
-    .line 33
-    .line 34
-    invoke-virtual {v0}, Lzo2;->a()V
-    :try_end_2
-    .catch Ljava/lang/InterruptedException; {:try_start_2 .. :try_end_2} :catch_0
-
-    .line 35
-    .line 36
-    .line 37
-    return-void
-
-    .line 38
     :goto_0
-    :try_start_3
-    monitor-exit v0
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_0
-
-    .line 39
-    :try_start_4
-    throw p0
-    :try_end_4
-    .catch Ljava/lang/InterruptedException; {:try_start_4 .. :try_end_4} :catch_0
-
-    .line 40
-    :catchall_0
-    move-exception p0
-
-    .line 41
-    goto :goto_0
-
-    .line 42
-    :catch_0
-    move-exception p0
-
-    .line 43
-    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
-
-    .line 44
-    .line 45
-    .line 46
-    move-result-object v0
-
-    .line 47
-    invoke-virtual {v0}, Ljava/lang/Thread;->interrupt()V
-
-    .line 48
-    .line 49
-    .line 50
-    invoke-static {p0}, Lso9;->m(Ljava/lang/Throwable;)V
-
-    .line 51
-    .line 52
-    .line 53
-    :cond_0
-    return-void
-.end method
-
-.method public final g()V
-    .locals 1
-
-    .line 1
-    iget-object p0, p0, Ljy;->d:Ljava/util/concurrent/atomic/AtomicReference;
+    sget-object v0, Ljy;->a:Lsun/misc/Unsafe;
 
     .line 2
     .line 3
-    const/4 v0, 0x0
+    invoke-virtual {v0, p2, p0, p1}, Lsun/misc/Unsafe;->getObjectVolatile(Ljava/lang/Object;J)Ljava/lang/Object;
 
     .line 4
-    invoke-virtual {p0, v0}, Ljava/util/concurrent/atomic/AtomicReference;->getAndSet(Ljava/lang/Object;)Ljava/lang/Object;
-
     .line 5
     .line 6
+    move-result-object v4
+
     .line 7
-    move-result-object p0
+    move-wide v2, p0
 
     .line 8
-    check-cast p0, Ljava/lang/RuntimeException;
+    move-object v1, p2
 
     .line 9
+    move-object v5, p3
+
     .line 10
-    if-nez p0, :cond_0
+    invoke-virtual/range {v0 .. v5}, Lsun/misc/Unsafe;->compareAndSwapObject(Ljava/lang/Object;JLjava/lang/Object;Ljava/lang/Object;)Z
 
     .line 11
     .line 12
-    return-void
-
     .line 13
-    :cond_0
-    throw p0
-.end method
-
-.method public final setParameters(Landroid/os/Bundle;)V
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, Ljy;->g()V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Ljy;->c:Lhy;
-
-    .line 5
-    .line 6
-    sget-object v0, Lm8c;->a:Ljava/lang/String;
-
-    .line 7
-    .line 8
-    const/4 v0, 0x4
-
-    .line 9
-    invoke-virtual {p0, v0, p1}, Landroid/os/Handler;->obtainMessage(ILjava/lang/Object;)Landroid/os/Message;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object p0
-
-    .line 13
-    invoke-virtual {p0}, Landroid/os/Message;->sendToTarget()V
+    move-result p0
 
     .line 14
-    .line 15
-    .line 16
-    return-void
-.end method
-
-.method public final shutdown()V
-    .locals 1
-
-    .line 1
-    iget-boolean v0, p0, Ljy;->f:Z
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-virtual {p0}, Ljy;->flush()V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object v0, p0, Ljy;->b:Landroid/os/HandlerThread;
-
-    .line 9
-    .line 10
-    invoke-virtual {v0}, Landroid/os/HandlerThread;->quit()Z
-
-    .line 11
-    .line 12
-    .line 13
-    :cond_0
-    const/4 v0, 0x0
-
-    .line 14
-    iput-boolean v0, p0, Ljy;->f:Z
+    if-eqz p0, :cond_0
 
     .line 15
     .line 16
-    return-void
-.end method
-
-.method public final start()V
-    .locals 3
-
-    .line 1
-    iget-boolean v0, p0, Ljy;->f:Z
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    iget-object v0, p0, Ljy;->b:Landroid/os/HandlerThread;
-
-    .line 6
-    .line 7
-    invoke-virtual {v0}, Ljava/lang/Thread;->start()V
-
-    .line 8
-    .line 9
-    .line 10
-    new-instance v1, Lhy;
-
-    .line 11
-    .line 12
-    invoke-virtual {v0}, Landroid/os/HandlerThread;->getLooper()Landroid/os/Looper;
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-object v0
-
-    .line 16
-    const/4 v2, 0x0
+    return-object v4
 
     .line 17
-    invoke-direct {v1, p0, v0, v2}, Lhy;-><init>(Ljava/lang/Object;Landroid/os/Looper;B)V
+    :cond_0
+    move-object p2, v1
 
     .line 18
+    move-wide p0, v2
+
     .line 19
+    move-object p3, v5
+
     .line 20
-    iput-object v1, p0, Ljy;->c:Lhy;
-
-    .line 21
-    .line 22
-    const/4 v0, 0x1
-
-    .line 23
-    iput-boolean v0, p0, Ljy;->f:Z
-
-    .line 24
-    .line 25
-    :cond_0
-    return-void
+    goto :goto_0
 .end method

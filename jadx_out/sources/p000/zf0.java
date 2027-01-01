@@ -1,37 +1,32 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.content.Context;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class zf0 implements Runnable {
+public final class zf0 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f90048a;
+    public final Object f93275a;
 
     /* renamed from: b */
-    public final /* synthetic */ ig0 f90049b;
+    public volatile Object f93276b;
 
-    public /* synthetic */ zf0(ig0 ig0Var, byte b) {
-        this.f90048a = b;
-        this.f90049b = ig0Var;
+    /* renamed from: c */
+    public volatile Object f93277c;
+
+    public /* synthetic */ zf0(Object obj) {
+        this.f93275a = obj;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f90048a;
-        ig0 ig0Var = this.f90049b;
-        switch (b) {
-            case 0:
-                tg0 tg0Var = ig0Var.f29991m0;
-                fod fodVar = tg0Var.f70210c;
-                if (fodVar == null) {
-                    fodVar = new qg0();
-                    tg0Var.f70210c = fodVar;
-                }
-                fodVar.mo7751b();
-                break;
-            default:
-                ig0Var.f29991m0.f70228u = false;
-                break;
+    /* renamed from: a */
+    public final boolean m34062a() {
+        try {
+            Context context = (Context) this.f93275a;
+            return context.getPackageManager().getApplicationInfo(context.getPackageName(), 128).metaData.getBoolean("com.google.android.play.billingclient.enableBillingOverridesTesting", false);
+        } catch (Exception e) {
+            c7g.m3227i("BillingClient", "Unable to retrieve metadata value for enableBillingOverridesTesting.", e);
+            return false;
         }
     }
 }

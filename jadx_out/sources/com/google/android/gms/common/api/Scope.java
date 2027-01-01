@@ -4,25 +4,25 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import com.google.android.gms.common.internal.ReflectedParcelable;
 import p000.AbstractC0005a4;
-import p000.fhd;
-import p000.vqe;
-import p000.wse;
+import p000.chh;
+import p000.kjh;
+import p000.n6g;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class Scope extends AbstractC0005a4 implements ReflectedParcelable {
-    public static final Parcelable.Creator<Scope> CREATOR = new fhd(25);
+    public static final Parcelable.Creator<Scope> CREATOR = new n6g(25);
 
     /* renamed from: a */
-    public final int f9526a;
+    public final int f9210a;
 
     /* renamed from: b */
-    public final String f9527b;
+    public final String f9211b;
 
     public Scope(int i, String str) {
-        vqe.m27773g(str, "scopeUri must not be null or empty");
-        this.f9526a = i;
-        this.f9527b = str;
+        chh.m3696g(str, "scopeUri must not be null or empty");
+        this.f9210a = i;
+        this.f9211b = str;
     }
 
     public final boolean equals(Object obj) {
@@ -32,23 +32,23 @@ public final class Scope extends AbstractC0005a4 implements ReflectedParcelable 
         if (!(obj instanceof Scope)) {
             return false;
         }
-        return this.f9527b.equals(((Scope) obj).f9527b);
+        return this.f9211b.equals(((Scope) obj).f9211b);
     }
 
     public final int hashCode() {
-        return this.f9527b.hashCode();
+        return this.f9211b.hashCode();
     }
 
     public final String toString() {
-        return this.f9527b;
+        return this.f9211b;
     }
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29787q(parcel, 1, 4);
-        parcel.writeInt(this.f9526a);
-        wse.m29782l(parcel, 2, this.f9527b);
-        wse.m29789s(parcel, m29788r);
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14529q(parcel, 1, 4);
+        parcel.writeInt(this.f9210a);
+        kjh.m14524l(parcel, 2, this.f9211b);
+        kjh.m14531s(parcel, m14530r);
     }
 }

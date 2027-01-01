@@ -1,426 +1,242 @@
-.class public final Lx5c;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public abstract Lx5c;
+.super Lorg/telegram/tgnet/TLObject;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+
+# instance fields
+.field public blocks:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Lorg/telegram/tgnet/tl/TL_iv$PageBlock;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public documents:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Lorg/telegram/tgnet/TLRPC$Document;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public flags:I
+
+.field public local:Ljava/io/File;
+
+.field public part:Z
+
+.field public photos:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Lorg/telegram/tgnet/TLRPC$Photo;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public rtl:Z
+
+.field public url:Ljava/lang/String;
+
+.field public v2:Z
+
+.field public views:I
+
+.field public web:Z
 
 
 # direct methods
-.method public static a(Ljava/lang/Object;)Lw5c;
-    .locals 5
+.method public constructor <init>()V
+    .locals 1
 
     .line 1
-    check-cast p0, Llq4;
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 2
     .line 3
-    iget-object v0, p0, Llq4;->unknownFields:Lw5c;
-
     .line 4
+    new-instance v0, Ljava/util/ArrayList;
+
     .line 5
-    sget-object v1, Lw5c;->f:Lw5c;
-
     .line 6
-    .line 7
-    if-ne v0, v1, :cond_0
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
+    .line 7
     .line 8
     .line 9
-    new-instance v0, Lw5c;
+    iput-object v0, p0, Lx5c;->blocks:Ljava/util/ArrayList;
 
     .line 10
     .line 11
-    const/16 v1, 0x8
+    new-instance v0, Ljava/util/ArrayList;
 
     .line 12
     .line 13
-    new-array v2, v1, [I
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
     .line 14
     .line 15
-    new-array v1, v1, [Ljava/lang/Object;
-
     .line 16
-    .line 17
-    const/4 v3, 0x1
+    iput-object v0, p0, Lx5c;->photos:Ljava/util/ArrayList;
 
+    .line 17
     .line 18
-    const/4 v4, 0x0
+    new-instance v0, Ljava/util/ArrayList;
 
     .line 19
-    invoke-direct {v0, v4, v2, v1, v3}, Lw5c;-><init>(I[I[Ljava/lang/Object;Z)V
-
     .line 20
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
     .line 21
     .line 22
-    iput-object v0, p0, Llq4;->unknownFields:Lw5c;
-
     .line 23
+    iput-object v0, p0, Lx5c;->documents:Ljava/util/ArrayList;
+
     .line 24
-    :cond_0
-    return-object v0
+    .line 25
+    return-void
 .end method
 
-.method public static b(ILpc0;Ljava/lang/Object;)Z
-    .locals 8
+.method public static TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lx5c;
+    .locals 2
 
     .line 1
-    iget-object v0, p1, Lpc0;->d:Ljava/lang/Object;
+    sparse-switch p1, :sswitch_data_0
 
     .line 2
     .line 3
-    check-cast v0, Lfi2;
-
     .line 4
+    const/4 v0, 0x0
+
     .line 5
-    iget v1, p1, Lpc0;->a:I
+    goto :goto_0
 
     .line 6
+    :sswitch_0
+    new-instance v0, Lorg/telegram/tgnet/tl/TL_iv$TL_pageFull_layer82;
+
     .line 7
-    ushr-int/lit8 v2, v1, 0x3
-
     .line 8
-    .line 9
-    and-int/lit8 v1, v1, 0x7
+    invoke-direct {v0}, Lorg/telegram/tgnet/tl/TL_iv$TL_pageFull_layer82;-><init>()V
 
+    .line 9
     .line 10
     .line 11
-    const/4 v3, 0x0
+    goto :goto_0
 
     .line 12
-    const/4 v4, 0x1
+    :sswitch_1
+    new-instance v0, Lorg/telegram/tgnet/tl/TL_iv$TL_page_layer88;
 
     .line 13
-    const/4 v5, 0x3
-
     .line 14
-    if-eqz v1, :cond_a
+    invoke-direct {v0}, Lorg/telegram/tgnet/tl/TL_iv$TL_page_layer88;-><init>()V
 
     .line 15
     .line 16
-    if-eq v1, v4, :cond_9
-
     .line 17
+    goto :goto_0
+
     .line 18
-    const/4 v6, 0x2
+    :sswitch_2
+    new-instance v0, Lorg/telegram/tgnet/tl/TL_iv$TL_pageFull_layer67;
 
     .line 19
-    if-eq v1, v6, :cond_8
-
     .line 20
-    .line 21
-    if-eq v1, v5, :cond_2
+    invoke-direct {v0}, Lorg/telegram/tgnet/tl/TL_iv$TL_pageFull_layer67;-><init>()V
 
+    .line 21
     .line 22
     .line 23
-    const/4 p0, 0x4
+    goto :goto_0
 
     .line 24
-    if-eq v1, p0, :cond_1
+    :sswitch_3
+    new-instance v0, Ll6c;
 
     .line 25
     .line 26
-    const/4 p0, 0x5
+    invoke-direct {v0}, Lx5c;-><init>()V
 
     .line 27
-    if-ne v1, p0, :cond_0
-
     .line 28
     .line 29
-    invoke-virtual {p1, p0}, Lpc0;->B(I)V
+    goto :goto_0
 
     .line 30
+    :sswitch_4
+    new-instance v0, Lk6c;
+
     .line 31
     .line 32
-    invoke-virtual {v0}, Lfi2;->j()I
+    invoke-direct {v0}, Lx5c;-><init>()V
 
     .line 33
     .line 34
     .line 35
-    move-result p1
+    goto :goto_0
 
     .line 36
-    check-cast p2, Lw5c;
+    :sswitch_5
+    new-instance v0, Lorg/telegram/tgnet/tl/TL_iv$TL_pagePart_layer82;
 
     .line 37
     .line 38
-    shl-int/2addr v2, v5
+    invoke-direct {v0}, Lorg/telegram/tgnet/tl/TL_iv$TL_pagePart_layer82;-><init>()V
 
     .line 39
-    or-int/2addr v2, p0
-
     .line 40
-    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
     .line 41
-    .line 42
-    .line 43
-    move-result-object p0
+    goto :goto_0
 
+    .line 42
+    :sswitch_6
+    new-instance v0, Lorg/telegram/tgnet/tl/TL_iv$TL_pagePart_layer67;
+
+    .line 43
     .line 44
-    invoke-virtual {p2, v2, p0}, Lw5c;->c(ILjava/lang/Object;)V
+    invoke-direct {v0}, Lorg/telegram/tgnet/tl/TL_iv$TL_pagePart_layer67;-><init>()V
 
     .line 45
     .line 46
     .line 47
-    return v4
+    :goto_0
+    const-string v1, "Page"
 
     .line 48
-    :cond_0
-    invoke-static {}, Ljo5;->b()Lio5;
-
     .line 49
+    invoke-static {v1, v0, p0, p1, p2}, Lorg/telegram/tgnet/TLObject;->TLdeserialize(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+
     .line 50
     .line 51
-    move-result-object p0
-
     .line 52
-    throw p0
+    move-result-object p0
 
     .line 53
-    :cond_1
-    return v3
+    check-cast p0, Lx5c;
 
     .line 54
-    :cond_2
-    new-instance v0, Lw5c;
-
     .line 55
+    return-object p0
+
     .line 56
-    const/16 v1, 0x8
+    nop
 
     .line 57
-    .line 58
-    new-array v6, v1, [I
-
-    .line 59
-    .line 60
-    new-array v1, v1, [Ljava/lang/Object;
-
-    .line 61
-    .line 62
-    invoke-direct {v0, v3, v6, v1, v4}, Lw5c;-><init>(I[I[Ljava/lang/Object;Z)V
-
-    .line 63
-    .line 64
-    .line 65
-    shl-int/2addr v2, v5
-
-    .line 66
-    or-int/lit8 v1, v2, 0x4
-
-    .line 67
-    .line 68
-    add-int/2addr p0, v4
-
-    .line 69
-    const/16 v6, 0x64
-
-    .line 70
-    .line 71
-    if-ge p0, v6, :cond_7
-
-    .line 72
-    .line 73
-    :cond_3
-    invoke-virtual {p1}, Lpc0;->c()I
-
-    .line 74
-    .line 75
-    .line 76
-    move-result v6
-
-    .line 77
-    const v7, 0x7fffffff
-
-    .line 78
-    .line 79
-    .line 80
-    if-eq v6, v7, :cond_4
-
-    .line 81
-    .line 82
-    invoke-static {p0, p1, v0}, Lx5c;->b(ILpc0;Ljava/lang/Object;)Z
-
-    .line 83
-    .line 84
-    .line 85
-    move-result v6
-
-    .line 86
-    if-nez v6, :cond_3
-
-    .line 87
-    .line 88
-    :cond_4
-    iget p0, p1, Lpc0;->a:I
-
-    .line 89
-    .line 90
-    if-ne v1, p0, :cond_6
-
-    .line 91
-    .line 92
-    iget-boolean p0, v0, Lw5c;->e:Z
-
-    .line 93
-    .line 94
-    if-eqz p0, :cond_5
-
-    .line 95
-    .line 96
-    iput-boolean v3, v0, Lw5c;->e:Z
-
-    .line 97
-    .line 98
-    :cond_5
-    check-cast p2, Lw5c;
-
-    .line 99
-    .line 100
-    or-int/2addr v2, v5
-
-    .line 101
-    invoke-virtual {p2, v2, v0}, Lw5c;->c(ILjava/lang/Object;)V
-
-    .line 102
-    .line 103
-    .line 104
-    return v4
-
-    .line 105
-    :cond_6
-    new-instance p0, Ljo5;
-
-    .line 106
-    .line 107
-    const-string p1, "Protocol message end-group tag did not match expected tag."
-
-    .line 108
-    .line 109
-    invoke-direct {p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
-
-    .line 110
-    .line 111
-    .line 112
-    throw p0
-
-    .line 113
-    :cond_7
-    new-instance p0, Ljo5;
-
-    .line 114
-    .line 115
-    const-string p1, "Protocol message had too many levels of nesting.  May be malicious.  Use setRecursionLimit() to increase the recursion depth limit."
-
-    .line 116
-    .line 117
-    invoke-direct {p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
-
-    .line 118
-    .line 119
-    .line 120
-    throw p0
-
-    .line 121
-    :cond_8
-    invoke-virtual {p1}, Lpc0;->h()Ll21;
-
-    .line 122
-    .line 123
-    .line 124
-    move-result-object p0
-
-    .line 125
-    check-cast p2, Lw5c;
-
-    .line 126
-    .line 127
-    shl-int/2addr v2, v5
-
-    .line 128
-    or-int/2addr v2, v6
-
-    .line 129
-    invoke-virtual {p2, v2, p0}, Lw5c;->c(ILjava/lang/Object;)V
-
-    .line 130
-    .line 131
-    .line 132
-    return v4
-
-    .line 133
-    :cond_9
-    invoke-virtual {p1, v4}, Lpc0;->B(I)V
-
-    .line 134
-    .line 135
-    .line 136
-    invoke-virtual {v0}, Lfi2;->k()J
-
-    .line 137
-    .line 138
-    .line 139
-    move-result-wide p0
-
-    .line 140
-    check-cast p2, Lw5c;
-
-    .line 141
-    .line 142
-    shl-int/2addr v2, v5
-
-    .line 143
-    or-int/2addr v2, v4
-
-    .line 144
-    invoke-static {p0, p1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    .line 145
-    .line 146
-    .line 147
-    move-result-object p0
-
-    .line 148
-    invoke-virtual {p2, v2, p0}, Lw5c;->c(ILjava/lang/Object;)V
-
-    .line 149
-    .line 150
-    .line 151
-    return v4
-
-    .line 152
-    :cond_a
-    invoke-virtual {p1, v3}, Lpc0;->B(I)V
-
-    .line 153
-    .line 154
-    .line 155
-    invoke-virtual {v0}, Lfi2;->n()J
-
-    .line 156
-    .line 157
-    .line 158
-    move-result-wide p0
-
-    .line 159
-    check-cast p2, Lw5c;
-
-    .line 160
-    .line 161
-    shl-int/2addr v2, v5
-
-    .line 162
-    invoke-static {p0, p1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    .line 163
-    .line 164
-    .line 165
-    move-result-object p0
-
-    .line 166
-    invoke-virtual {p2, v2, p0}, Lw5c;->c(ILjava/lang/Object;)V
-
-    .line 167
-    .line 168
-    .line 169
-    return v4
+    :sswitch_data_0
+    .sparse-switch
+        -0x721193bc -> :sswitch_6
+        -0x71c06142 -> :sswitch_5
+        -0x679a80f3 -> :sswitch_4
+        -0x5176e414 -> :sswitch_3
+        -0x285e6297 -> :sswitch_2
+        -0xe665f58 -> :sswitch_1
+        0x556ec7aa -> :sswitch_0
+    .end sparse-switch
 .end method

@@ -1,26 +1,47 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class f71 extends k71 {
+import java.io.Serializable;
 
-    /* renamed from: i0 */
-    public final /* synthetic */ g71 f17530i0;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class f71 {
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public f71(g71 g71Var, int i) {
-        super(i);
-        this.f17530i0 = g71Var;
+    /* renamed from: a */
+    public Serializable f17631a;
+
+    /* renamed from: b */
+    public h71 f17632b;
+
+    /* renamed from: c */
+    public rb9 f17633c;
+
+    /* renamed from: d */
+    public boolean f17634d;
+
+    /* renamed from: a */
+    public final void m6791a() {
+        this.f17634d = true;
+        h71 h71Var = this.f17632b;
+        if (h71Var == null || !h71Var.f26030b.m33484k(null)) {
+            return;
+        }
+        this.f17631a = null;
+        this.f17632b = null;
+        this.f17633c = null;
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final void finishFragment() {
-        setFinishing(true);
-        this.f17530i0.dismiss();
-    }
-
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final void removeSelfFromStack() {
-        this.f17530i0.dismiss();
+    public final void finalize() {
+        rb9 rb9Var;
+        h71 h71Var = this.f17632b;
+        if (h71Var != null) {
+            g71 g71Var = h71Var.f26030b;
+            if (!g71Var.isDone()) {
+                g71Var.m33485l(new C0341g2("The completer object was garbage collected - this future would otherwise never complete. The tag was: " + this.f17631a, (byte) 2));
+            }
+        }
+        if (this.f17634d || (rb9Var = this.f17633c) == null) {
+            return;
+        }
+        rb9Var.m33484k(null);
     }
 }

@@ -1,119 +1,100 @@
 .class public final Loyb;
-.super La4;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lorg/telegram/tgnet/TLObject;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Loyb;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public static final synthetic a:I
 
 
 # instance fields
-.field public a:I
+.field public key:Ljava/lang/String;
 
-.field public b:Ljava/lang/String;
-
-.field public c:Ljava/lang/String;
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Li6d;
-
-    .line 2
-    .line 3
-    const/16 v1, 0x19
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Li6d;-><init>(B)V
-
-    .line 6
-    .line 7
-    .line 8
-    sput-object v0, Loyb;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 9
-    .line 10
-    return-void
-.end method
+.field public value:Lpyb;
 
 
 # virtual methods
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 3
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    const/16 p2, 0x4f45
+    const-string p0, "jsonObjectValue"
 
     .line 2
     .line 3
-    invoke-static {p1, p2}, Lwse;->r(Landroid/os/Parcel;I)I
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 1
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
+
+    .line 2
+    .line 3
     .line 4
-    .line 5
-    .line 6
-    move-result p2
+    move-result-object v0
 
+    .line 5
+    iput-object v0, p0, Loyb;->key:Ljava/lang/String;
+
+    .line 6
     .line 7
-    iget v0, p0, Loyb;->a:I
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 8
     .line 9
-    const/4 v1, 0x4
-
     .line 10
-    const/4 v2, 0x1
+    move-result v0
 
     .line 11
-    invoke-static {p1, v2, v1}, Lwse;->q(Landroid/os/Parcel;II)V
+    invoke-static {p1, v0, p2}, Lpyb;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lpyb;
 
     .line 12
     .line 13
     .line 14
-    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+    move-result-object p1
+
+    .line 15
+    iput-object p1, p0, Loyb;->value:Lpyb;
+
+    .line 16
+    .line 17
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, -0x3f21e427
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object v0, p0, Loyb;->key:Ljava/lang/String;
+
+    .line 8
+    .line 9
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
+
+    .line 10
+    .line 11
+    .line 12
+    iget-object p0, p0, Loyb;->value:Lpyb;
+
+    .line 13
+    .line 14
+    invoke-virtual {p0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
     .line 15
     .line 16
     .line 17
-    const/4 v0, 0x2
-
-    .line 18
-    iget-object v1, p0, Loyb;->b:Ljava/lang/String;
-
-    .line 19
-    .line 20
-    invoke-static {p1, v0, v1}, Lwse;->l(Landroid/os/Parcel;ILjava/lang/String;)V
-
-    .line 21
-    .line 22
-    .line 23
-    const/4 v0, 0x3
-
-    .line 24
-    iget-object p0, p0, Loyb;->c:Ljava/lang/String;
-
-    .line 25
-    .line 26
-    invoke-static {p1, v0, p0}, Lwse;->l(Landroid/os/Parcel;ILjava/lang/String;)V
-
-    .line 27
-    .line 28
-    .line 29
-    invoke-static {p1, p2}, Lwse;->s(Landroid/os/Parcel;I)V
-
-    .line 30
-    .line 31
-    .line 32
     return-void
 .end method

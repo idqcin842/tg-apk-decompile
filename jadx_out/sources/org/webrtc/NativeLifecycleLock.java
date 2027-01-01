@@ -1,38 +1,38 @@
 package org.webrtc;
 
 import java.util.concurrent.locks.ReentrantReadWriteLock;
-import p000.AbstractC1442pw;
-import p000.wdb;
+import p000.AbstractC0409hx;
+import p000.t1e;
 
 /* JADX INFO: Access modifiers changed from: package-private */
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 public class NativeLifecycleLock {
     private final String className;
     private final ReentrantReadWriteLock lock = new ReentrantReadWriteLock();
     private long nativePointer;
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public interface NativeCallable<T> {
         T call();
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public interface NativeDisposer {
         void dispose(long j);
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public interface NativePointerCallable<T> {
         T call(long j);
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public interface NativePointerRunnable {
         void run(long j);
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public interface NativeRunnable {
         void run();
     }
@@ -46,7 +46,7 @@ public class NativeLifecycleLock {
         if (this.nativePointer != 0) {
             return;
         }
-        wdb.m29485b(AbstractC1442pw.m22210m(new StringBuilder(), this.className, " has been disposed."));
+        t1e.m27432h(AbstractC0409hx.m11231l(new StringBuilder(), this.className, " has been disposed."));
     }
 
     public <T> T call(NativePointerCallable<T> nativePointerCallable) {
@@ -65,7 +65,7 @@ public class NativeLifecycleLock {
             if (this.nativePointer != 0) {
                 return nativeCallable.call();
             }
-            Logging.m20930w(this.className, this.className + " has been disposed.");
+            Logging.m21932w(this.className, this.className + " has been disposed.");
             return t;
         } finally {
             this.lock.readLock().unlock();
@@ -125,7 +125,7 @@ public class NativeLifecycleLock {
                 this.lock.readLock().unlock();
                 return true;
             }
-            Logging.m20930w(this.className, this.className + " has been disposed.");
+            Logging.m21932w(this.className, this.className + " has been disposed.");
             this.lock.readLock().unlock();
             return false;
         } catch (Throwable th) {
@@ -159,7 +159,7 @@ public class NativeLifecycleLock {
         try {
             long j = this.nativePointer;
             if (j == 0) {
-                Logging.m20930w(this.className, this.className + " has been disposed.");
+                Logging.m21932w(this.className, this.className + " has been disposed.");
                 return t;
             }
             return nativePointerCallable.call(j);
@@ -173,7 +173,7 @@ public class NativeLifecycleLock {
         try {
             long j = this.nativePointer;
             if (j == 0) {
-                Logging.m20930w(this.className, this.className + " has been disposed.");
+                Logging.m21932w(this.className, this.className + " has been disposed.");
                 this.lock.readLock().unlock();
                 return false;
             }

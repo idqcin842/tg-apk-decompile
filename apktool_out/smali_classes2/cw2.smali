@@ -1,15 +1,15 @@
 .class public final synthetic Lcw2;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic E:Lqhb;
+.field public final synthetic H:Lf5e;
 
-.field public final synthetic F:Llu0;
+.field public final synthetic I:Lbv0;
 
 .field public final synthetic a:[Ljava/lang/Runnable;
 
@@ -27,19 +27,19 @@
 
 .field public final synthetic n:[Ljava/lang/String;
 
-.field public final synthetic r:La21;
+.field public final synthetic r:Ls21;
 
-.field public final synthetic s:Lgw2;
+.field public final synthetic s:Lcm1;
 
 .field public final synthetic w:Ljava/util/TreeSet;
 
-.field public final synthetic x:Lje;
+.field public final synthetic x:Lgw2;
 
-.field public final synthetic y:Lckb;
+.field public final synthetic y:Ls7e;
 
 
 # direct methods
-.method public synthetic constructor <init>([Ljava/lang/Runnable;[ZI[ILjava/lang/String;[II[Ljava/lang/String;La21;Lgw2;Ljava/util/TreeSet;Lje;Lckb;Lqhb;Llu0;)V
+.method public synthetic constructor <init>([Ljava/lang/Runnable;[ZI[ILjava/lang/String;[II[Ljava/lang/String;Ls21;Lcm1;Ljava/util/TreeSet;Lgw2;Ls7e;Lf5e;Lbv0;)V
     .locals 0
 
     .line 1
@@ -80,11 +80,11 @@
 
     .line 19
     .line 20
-    iput-object p9, p0, Lcw2;->r:La21;
+    iput-object p9, p0, Lcw2;->r:Ls21;
 
     .line 21
     .line 22
-    iput-object p10, p0, Lcw2;->s:Lgw2;
+    iput-object p10, p0, Lcw2;->s:Lcm1;
 
     .line 23
     .line 24
@@ -92,19 +92,19 @@
 
     .line 25
     .line 26
-    iput-object p12, p0, Lcw2;->x:Lje;
+    iput-object p12, p0, Lcw2;->x:Lgw2;
 
     .line 27
     .line 28
-    iput-object p13, p0, Lcw2;->y:Lckb;
+    iput-object p13, p0, Lcw2;->y:Ls7e;
 
     .line 29
     .line 30
-    iput-object p14, p0, Lcw2;->E:Lqhb;
+    iput-object p14, p0, Lcw2;->H:Lf5e;
 
     .line 31
     .line 32
-    iput-object p15, p0, Lcw2;->F:Llu0;
+    iput-object p15, p0, Lcw2;->I:Lbv0;
 
     .line 33
     .line 34
@@ -163,11 +163,11 @@
 
     .line 22
     .line 23
-    new-instance v1, Lorg/telegram/tgnet/tl/TL_bots$checkUsername;
+    new-instance v1, Laed;
 
     .line 24
     .line 25
-    invoke-direct {v1}, Lorg/telegram/tgnet/tl/TL_bots$checkUsername;-><init>()V
+    invoke-direct {v1}, Lorg/telegram/tgnet/TLMethod;-><init>()V
 
     .line 26
     .line 27
@@ -176,7 +176,7 @@
 
     .line 29
     .line 30
-    iput-object v10, v1, Lorg/telegram/tgnet/tl/TL_bots$checkUsername;->username:Ljava/lang/String;
+    iput-object v10, v1, Laed;->username:Ljava/lang/String;
 
     .line 31
     .line 32
@@ -192,11 +192,11 @@
     move-result-object v2
 
     .line 38
-    new-instance v4, Loc;
+    new-instance v4, Lhc;
 
     .line 39
     .line 40
-    invoke-direct {v4, v3}, Loc;-><init>(B)V
+    invoke-direct {v4, v3}, Lhc;-><init>(B)V
 
     .line 41
     .line 42
@@ -225,14 +225,14 @@
     move-object v12, v11
 
     .line 53
-    iget-object v11, v0, Lcw2;->r:La21;
+    iget-object v11, v0, Lcw2;->r:Ls21;
 
     .line 54
     .line 55
     move-object v14, v12
 
     .line 56
-    iget-object v12, v0, Lcw2;->s:Lgw2;
+    iget-object v12, v0, Lcw2;->s:Lcm1;
 
     .line 57
     .line 58
@@ -247,7 +247,7 @@
 
     .line 62
     .line 63
-    iget-object v15, v0, Lcw2;->x:Lje;
+    iget-object v15, v0, Lcw2;->x:Lgw2;
 
     .line 64
     .line 65
@@ -255,7 +255,7 @@
 
     .line 66
     .line 67
-    iget-object v3, v0, Lcw2;->y:Lckb;
+    iget-object v3, v0, Lcw2;->y:Ls7e;
 
     .line 68
     .line 69
@@ -263,11 +263,11 @@
 
     .line 70
     .line 71
-    iget-object v3, v0, Lcw2;->E:Lqhb;
+    iget-object v3, v0, Lcw2;->H:Lf5e;
 
     .line 72
     .line 73
-    iget-object v0, v0, Lcw2;->F:Llu0;
+    iget-object v0, v0, Lcw2;->I:Lbv0;
 
     .line 74
     .line 75
@@ -287,12 +287,12 @@
 
     .line 82
     .line 83
-    invoke-direct/range {v4 .. v18}, Lew2;-><init>([ZI[I[I[Ljava/lang/String;Ljava/lang/String;La21;Lgw2;ILjava/util/TreeSet;Lje;Lckb;Lqhb;Llu0;)V
+    invoke-direct/range {v4 .. v18}, Lew2;-><init>([ZI[I[I[Ljava/lang/String;Ljava/lang/String;Ls21;Lcm1;ILjava/util/TreeSet;Lgw2;Ls7e;Lf5e;Lbv0;)V
 
     .line 84
     .line 85
     .line 86
-    invoke-virtual {v2, v1, v0, v4}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequestTyped(Lorg/telegram/tgnet/TLMethod;Ljava/util/concurrent/Executor;Lo8c;)I
+    invoke-virtual {v2, v1, v0, v4}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequestTyped(Lorg/telegram/tgnet/TLMethod;Ljava/util/concurrent/Executor;Lmwe;)I
 
     .line 87
     .line 88

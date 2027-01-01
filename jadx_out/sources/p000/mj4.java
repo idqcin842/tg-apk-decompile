@@ -1,13 +1,32 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class mj4 implements lj4 {
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class mj4 extends AnimatorListenerAdapter {
 
     /* renamed from: a */
-    public final nj4[] f42505a;
+    public final /* synthetic */ byte f44091a;
 
-    public mj4(nj4[] nj4VarArr) {
-        this.f42505a = nj4VarArr;
+    /* renamed from: b */
+    public final /* synthetic */ qj4 f44092b;
+
+    public /* synthetic */ mj4(qj4 qj4Var, byte b) {
+        this.f44091a = b;
+        this.f44092b = qj4Var;
+    }
+
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        switch (this.f44091a) {
+            case 0:
+                xm7.m32092f(sue.f70479w0).m32097d(new he4(this, (byte) 9));
+                break;
+            default:
+                xm7.m32092f(sue.f70479w0).m32097d(new he4(this, (byte) 10));
+                break;
+        }
     }
 }

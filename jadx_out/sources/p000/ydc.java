@@ -1,44 +1,49 @@
 package p000;
 
-import android.view.View;
-import java.util.ArrayList;
-import org.telegram.messenger.web.R;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.p005tl.TL_stars;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class ydc implements View.OnAttachStateChangeListener {
-    @Override // android.view.View.OnAttachStateChangeListener
-    public final void onViewAttachedToWindow(View view) {
-        xdc m14466a;
-        zdc zdcVar = (zdc) view.getTag(R.id.tag_view_on_post_draw_state);
-        if (zdcVar == null || (m14466a = kwe.m14466a(view, zdcVar)) == null) {
-            return;
-        }
-        ArrayList arrayList = zdcVar.f89926a;
-        int size = arrayList.size();
-        int i = 0;
-        while (i < size) {
-            Object obj = arrayList.get(i);
-            i++;
-            ((v59) m14466a.f83521a.f34181b).add((nu4) obj);
-        }
-    }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public abstract class ydc extends TLObject {
+    public String name;
+    public eec rarity;
 
-    @Override // android.view.View.OnAttachStateChangeListener
-    public final void onViewDetachedFromWindow(View view) {
-        xdc xdcVar;
-        zdc zdcVar = (zdc) view.getTag(R.id.tag_view_on_post_draw_state);
-        if (zdcVar == null || (xdcVar = zdcVar.f89927b) == null) {
-            return;
+    public static ydc TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
+        TLObject stargiftattributebackdrop_layer202;
+        switch (i) {
+            case TL_stars.starGiftAttributeBackdrop_layer202.constructor /* -1809377438 */:
+                stargiftattributebackdrop_layer202 = new TL_stars.starGiftAttributeBackdrop_layer202();
+                break;
+            case kec.constructor /* -1624963868 */:
+                stargiftattributebackdrop_layer202 = new kec();
+                break;
+            case -1070837941:
+                stargiftattributebackdrop_layer202 = new pec();
+                break;
+            case -650279524:
+                stargiftattributebackdrop_layer202 = new lec();
+                break;
+            case -524291476:
+                stargiftattributebackdrop_layer202 = new oec();
+                break;
+            case 330104601:
+                stargiftattributebackdrop_layer202 = new rec();
+                break;
+            case 970559507:
+                stargiftattributebackdrop_layer202 = new nec();
+                break;
+            case 1315997162:
+                stargiftattributebackdrop_layer202 = new qec();
+                break;
+            case 1448235490:
+                stargiftattributebackdrop_layer202 = new mec();
+                break;
+            default:
+                stargiftattributebackdrop_layer202 = null;
+                break;
         }
-        ArrayList arrayList = zdcVar.f89926a;
-        int size = arrayList.size();
-        int i = 0;
-        while (i < size) {
-            Object obj = arrayList.get(i);
-            i++;
-            ((v59) xdcVar.f83521a.f34181b).remove((nu4) obj);
-        }
-        zdcVar.f89927b = null;
+        return (ydc) TLObject.TLdeserialize("StarGiftAttribute", stargiftattributebackdrop_layer202, inputSerializedData, i, z);
     }
 }

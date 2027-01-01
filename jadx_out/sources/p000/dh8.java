@@ -1,31 +1,43 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.R;
+import android.content.Context;
+import android.view.ActionMode;
+import android.view.Menu;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class dh8 implements Runnable {
+public final class dh8 extends kh8 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f12624a;
+    /* renamed from: J */
+    public final /* synthetic */ fh8 f12096J;
 
-    /* renamed from: b */
-    public final /* synthetic */ gh8 f12625b;
-
-    public /* synthetic */ dh8(gh8 gh8Var, byte b) {
-        this.f12624a = b;
-        this.f12625b = gh8Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public dh8(fh8 fh8Var, Context context, int i) {
+        super(context, i, null, null);
+        this.f12096J = fh8Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f12624a;
-        gh8 gh8Var = this.f12625b;
-        switch (b) {
-            case 0:
-                gh8Var.m9441a(true);
-                break;
-            default:
-                gh8Var.m9444d();
-                break;
+    @Override // p000.kh8
+    /* renamed from: h */
+    public final void mo175h(m00 m00Var, ActionMode actionMode) {
+        if (m00Var.isFocused() && m00Var.hasSelection()) {
+            Menu menu = actionMode.getMenu();
+            if (menu.findItem(R.id.copy) != null) {
+                pr1.m23347M6(menu, this.f12096J.f18358d.f27051f.f60584h, false, true, true, true);
+            }
         }
+    }
+
+    @Override // p000.kh8
+    /* renamed from: j */
+    public final void mo176j(boolean z) {
+        this.f12096J.f18358d.m10686w0(this, z);
+    }
+
+    @Override // p000.kh8
+    /* renamed from: k */
+    public final void mo177k(kh8 kh8Var) {
+        this.f12096J.f18358d.m10687x0(kh8Var);
     }
 }

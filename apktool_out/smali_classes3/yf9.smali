@@ -1,161 +1,275 @@
 .class public final synthetic Lyf9;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lfp3;
-.implements Lag9;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final synthetic a:Lzf9;
 
-.field public final synthetic b:Lnf9;
+.field public final synthetic b:F
+
+.field public final synthetic c:F
+
+.field public final synthetic d:I
+
+.field public final synthetic e:I
+
+.field public final synthetic f:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lnf9;B)V
+.method public synthetic constructor <init>(Lzf9;FFIII)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lyf9;->a:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lyf9;->b:Lnf9;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lyf9;->a:Lzf9;
 
+    .line 5
     .line 6
+    iput p2, p0, Lyf9;->b:F
+
     .line 7
     .line 8
+    iput p3, p0, Lyf9;->c:F
+
+    .line 9
+    .line 10
+    iput p4, p0, Lyf9;->d:I
+
+    .line 11
+    .line 12
+    iput p5, p0, Lyf9;->e:I
+
+    .line 13
+    .line 14
+    iput p6, p0, Lyf9;->f:I
+
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/String;)V
-    .locals 1
+.method public final run()V
+    .locals 6
 
     .line 1
-    iget-byte v0, p0, Lyf9;->a:B
+    iget-object v0, p0, Lyf9;->a:Lzf9;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lyf9;->b:Lnf9;
+    iget-object v0, v0, Lzf9;->b:Ljg9;
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
+    const/4 v1, 0x0
 
     .line 6
+    :goto_0
+    invoke-virtual {v0}, Landroid/view/ViewGroup;->getChildCount()I
+
     .line 7
     .line 8
-    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
     .line 9
-    .line 10
-    .line 11
-    move-result v0
+    move-result v2
 
+    .line 10
+    if-ge v1, v2, :cond_3
+
+    .line 11
     .line 12
-    if-nez v0, :cond_0
+    invoke-virtual {v0, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
     .line 13
     .line 14
-    new-instance v0, Lorg/telegram/tgnet/tl/TL_keyboard$TL_inlineButtonTypeCopy;
-
     .line 15
+    move-result-object v2
+
     .line 16
-    invoke-direct {v0}, Lorg/telegram/tgnet/tl/TL_keyboard$TL_inlineButtonTypeCopy;-><init>()V
+    instance-of v3, v2, Lek9;
 
     .line 17
     .line 18
+    iget v4, p0, Lyf9;->b:F
+
     .line 19
-    iput-object p1, v0, Lorg/telegram/tgnet/tl/TL_keyboard$TL_inlineButtonTypeCopy;->copy_text:Ljava/lang/String;
-
     .line 20
-    .line 21
-    invoke-virtual {p0, v0}, Lnf9;->a(Lorg/telegram/tgnet/tl/TL_keyboard$InlineButtonType;)V
+    iget v5, p0, Lyf9;->c:F
 
+    .line 21
     .line 22
+    if-eqz v3, :cond_0
+
     .line 23
     .line 24
-    :cond_0
-    return-void
+    check-cast v2, Lek9;
 
     .line 25
-    :pswitch_0
-    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
     .line 26
+    invoke-virtual {v2}, Lek9;->getEditText()Lae9;
+
     .line 27
     .line 28
-    move-result v0
-
     .line 29
-    if-nez v0, :cond_1
+    move-result-object v3
 
     .line 30
-    .line 31
-    new-instance v0, Lorg/telegram/tgnet/tl/TL_keyboard$TL_inlineButtonTypeUrl;
+    invoke-static {v3, v4, v5}, Ljg9;->q4(Lae9;FF)Z
 
+    .line 31
     .line 32
     .line 33
-    invoke-direct {v0}, Lorg/telegram/tgnet/tl/TL_keyboard$TL_inlineButtonTypeUrl;-><init>()V
+    move-result v3
 
     .line 34
+    if-nez v3, :cond_4
+
     .line 35
     .line 36
-    iput-object p1, v0, Lorg/telegram/tgnet/tl/TL_keyboard$TL_inlineButtonTypeUrl;->url:Ljava/lang/String;
+    invoke-virtual {v2}, Lek9;->l()Z
 
     .line 37
     .line 38
-    invoke-virtual {p0, v0}, Lnf9;->a(Lorg/telegram/tgnet/tl/TL_keyboard$InlineButtonType;)V
-
     .line 39
-    .line 40
-    .line 41
-    :cond_1
-    return-void
+    move-result v3
 
+    .line 40
+    if-eqz v3, :cond_2
+
+    .line 41
     .line 42
-    nop
+    invoke-virtual {v2}, Lek9;->getAuthorEditText()Lae9;
 
     .line 43
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
+    .line 44
+    .line 45
+    move-result-object v2
 
-.method public final run(J)V
-    .locals 1
+    .line 46
+    invoke-static {v2, v4, v5}, Ljg9;->q4(Lae9;FF)Z
 
-    .line 1
-    new-instance v0, Lorg/telegram/tgnet/tl/TL_keyboard$TL_inlineButtonTypeUserProfile;
+    .line 47
+    .line 48
+    .line 49
+    move-result v2
 
-    .line 2
-    .line 3
-    invoke-direct {v0}, Lorg/telegram/tgnet/tl/TL_keyboard$TL_inlineButtonTypeUserProfile;-><init>()V
+    .line 50
+    if-eqz v2, :cond_2
 
-    .line 4
-    .line 5
-    .line 6
-    iput-wide p1, v0, Lorg/telegram/tgnet/tl/TL_keyboard$TL_inlineButtonTypeUserProfile;->user_id:J
+    .line 51
+    .line 52
+    goto :goto_1
 
-    .line 7
-    .line 8
-    iget-object p0, p0, Lyf9;->b:Lnf9;
+    .line 53
+    :cond_0
+    instance-of v3, v2, Lhd9;
 
-    .line 9
-    .line 10
-    invoke-virtual {p0, v0}, Lnf9;->a(Lorg/telegram/tgnet/tl/TL_keyboard$InlineButtonType;)V
+    .line 54
+    .line 55
+    if-eqz v3, :cond_1
 
-    .line 11
-    .line 12
-    .line 13
+    .line 56
+    .line 57
+    check-cast v2, Lhd9;
+
+    .line 58
+    .line 59
+    invoke-interface {v2}, Lhd9;->getCaptionEditText()Lae9;
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-object v2
+
+    .line 63
+    invoke-static {v2, v4, v5}, Ljg9;->q4(Lae9;FF)Z
+
+    .line 64
+    .line 65
+    .line 66
+    move-result v2
+
+    .line 67
+    if-eqz v2, :cond_2
+
+    .line 68
+    .line 69
+    goto :goto_1
+
+    .line 70
+    :cond_1
+    instance-of v3, v2, Lod9;
+
+    .line 71
+    .line 72
+    if-eqz v3, :cond_2
+
+    .line 73
+    .line 74
+    check-cast v2, Lod9;
+
+    .line 75
+    .line 76
+    invoke-virtual {v2}, Lod9;->getEditText()Lae9;
+
+    .line 77
+    .line 78
+    .line 79
+    move-result-object v2
+
+    .line 80
+    invoke-static {v2, v4, v5}, Ljg9;->q4(Lae9;FF)Z
+
+    .line 81
+    .line 82
+    .line 83
+    move-result v2
+
+    .line 84
+    if-nez v2, :cond_4
+
+    .line 85
+    .line 86
+    :cond_2
+    add-int/lit8 v1, v1, 0x1
+
+    .line 87
+    .line 88
+    goto :goto_0
+
+    .line 89
+    :cond_3
+    iget v1, p0, Lyf9;->d:I
+
+    .line 90
+    .line 91
+    if-ltz v1, :cond_4
+
+    .line 92
+    .line 93
+    iget v2, p0, Lyf9;->e:I
+
+    .line 94
+    .line 95
+    iget p0, p0, Lyf9;->f:I
+
+    .line 96
+    .line 97
+    invoke-virtual {v0, v1, v2, p0}, Ljg9;->H4(III)V
+
+    .line 98
+    .line 99
+    .line 100
+    :cond_4
+    :goto_1
     return-void
 .end method

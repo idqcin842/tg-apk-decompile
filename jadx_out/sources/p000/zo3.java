@@ -1,67 +1,39 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.drawable.ShapeDrawable;
-import android.graphics.drawable.shapes.RectShape;
-import org.telegram.p006ui.Components.EditTextBoldCursor;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class zo3 extends ShapeDrawable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class zo3 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f91056a = 1;
+    public final /* synthetic */ byte f93970a;
 
     /* renamed from: b */
-    public final /* synthetic */ EditTextBoldCursor f91057b;
+    public final /* synthetic */ ap3 f93971b;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public zo3(EditTextBoldCursor editTextBoldCursor, RectShape rectShape) {
-        super(rectShape);
-        this.f91057b = editTextBoldCursor;
+    public /* synthetic */ zo3(ap3 ap3Var, byte b) {
+        this.f93970a = b;
+        this.f93971b = ap3Var;
     }
 
-    @Override // android.graphics.drawable.ShapeDrawable, android.graphics.drawable.Drawable
-    public final void draw(Canvas canvas) {
-        byte b = this.f91056a;
-        EditTextBoldCursor editTextBoldCursor = this.f91057b;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f93970a;
+        ap3 ap3Var = this.f93971b;
         switch (b) {
             case 0:
-                super.draw(canvas);
-                editTextBoldCursor.f51693H0 = true;
+                if (ap3Var.f2908O > 0) {
+                    ap3Var.dualToggleShape();
+                    try {
+                        ap3Var.performHapticFeedback(0, 1);
+                        break;
+                    } catch (Exception unused) {
+                        return;
+                    }
+                }
                 break;
             default:
-                if (!editTextBoldCursor.f51720e1) {
-                    super.draw(canvas);
-                    break;
-                } else {
-                    editTextBoldCursor.f51693H0 = true;
-                    break;
-                }
+                ap3Var.focusToPoint((int) ap3Var.f2906M, (int) ap3Var.f2907N);
+                break;
         }
-    }
-
-    @Override // android.graphics.drawable.ShapeDrawable, android.graphics.drawable.Drawable
-    public final int getIntrinsicHeight() {
-        switch (this.f91056a) {
-            case 1:
-                return AbstractC1097nl.m16645M(this.f91057b.f51729j0 + 20);
-            default:
-                return super.getIntrinsicHeight();
-        }
-    }
-
-    @Override // android.graphics.drawable.ShapeDrawable, android.graphics.drawable.Drawable
-    public final int getIntrinsicWidth() {
-        switch (this.f91056a) {
-            case 1:
-                return AbstractC1097nl.m16645M(this.f91057b.f51691F0);
-            default:
-                return super.getIntrinsicWidth();
-        }
-    }
-
-    public zo3(EditTextBoldCursor editTextBoldCursor) {
-        this.f91057b = editTextBoldCursor;
     }
 }

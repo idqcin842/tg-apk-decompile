@@ -1,42 +1,44 @@
 package p000;
 
-import java.util.Iterator;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class e7d extends mhf {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class e7d extends TLObject {
+    public int date;
+    public int pts;
+    public int qts;
+    public int seq;
+    public int unread_count;
 
-    /* renamed from: h */
-    public final transient p7d f14785h;
-
-    /* renamed from: n */
-    public final transient g7d f14786n;
-
-    public e7d(p7d p7dVar, g7d g7dVar) {
-        super((byte) 3);
-        this.f14785h = p7dVar;
-        this.f14786n = g7dVar;
+    /* renamed from: a */
+    public static e7d m5807a(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (e7d) TLObject.TLdeserialize("updates.state", -1519637954 != i ? null : new e7d(), inputSerializedData, i, z);
     }
 
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final boolean contains(Object obj) {
-        return this.f14785h.get(obj) != null;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updates.state";
     }
 
-    @Override // p000.fad
-    /* renamed from: h */
-    public final int mo863h(Object[] objArr) {
-        return this.f14786n.mo863h(objArr);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.pts = inputSerializedData.readInt32(z);
+        this.qts = inputSerializedData.readInt32(z);
+        this.date = inputSerializedData.readInt32(z);
+        this.seq = inputSerializedData.readInt32(z);
+        this.unread_count = inputSerializedData.readInt32(z);
     }
 
-    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.Set
-    public final /* synthetic */ Iterator iterator() {
-        return this.f14786n.listIterator(0);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final int size() {
-        this.f14785h.getClass();
-        return 1;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1519637954);
+        outputSerializedData.writeInt32(this.pts);
+        outputSerializedData.writeInt32(this.qts);
+        outputSerializedData.writeInt32(this.date);
+        outputSerializedData.writeInt32(this.seq);
+        outputSerializedData.writeInt32(this.unread_count);
     }
 }

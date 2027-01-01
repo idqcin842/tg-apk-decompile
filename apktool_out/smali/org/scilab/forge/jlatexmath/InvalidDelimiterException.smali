@@ -1,6 +1,6 @@
 .class public Lorg/scilab/forge/jlatexmath/InvalidDelimiterException;
 .super Lorg/scilab/forge/jlatexmath/JMathTeXException;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -78,7 +78,7 @@
     const-string v1, "\' is not defined as a delimiter (del=\'true\') in \'TeXSymbols.xml\'!"
 
     .line 33
-    invoke-static {v0, p1, v1}, Lxf4;->x(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1, v1}, Lfk6;->o(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

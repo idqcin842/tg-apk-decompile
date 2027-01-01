@@ -1,25 +1,25 @@
 package androidx.media;
 
-import p000.cac;
-import p000.eac;
+import p000.aye;
+import p000.cye;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class AudioAttributesCompatParcelizer {
-    public static AudioAttributesCompat read(cac cacVar) {
+    public static AudioAttributesCompat read(aye ayeVar) {
         AudioAttributesCompat audioAttributesCompat = new AudioAttributesCompat();
-        eac eacVar = audioAttributesCompat.f2836a;
-        if (cacVar.mo3738e(1)) {
-            eacVar = cacVar.m3741h();
+        cye cyeVar = audioAttributesCompat.f2512a;
+        if (ayeVar.mo1772e(1)) {
+            cyeVar = ayeVar.m1775h();
         }
-        audioAttributesCompat.f2836a = (AudioAttributesImpl) eacVar;
+        audioAttributesCompat.f2512a = (AudioAttributesImpl) cyeVar;
         return audioAttributesCompat;
     }
 
-    public static void write(AudioAttributesCompat audioAttributesCompat, cac cacVar) {
-        cacVar.getClass();
-        AudioAttributesImpl audioAttributesImpl = audioAttributesCompat.f2836a;
-        cacVar.mo3742i(1);
-        cacVar.m3745l(audioAttributesImpl);
+    public static void write(AudioAttributesCompat audioAttributesCompat, aye ayeVar) {
+        ayeVar.getClass();
+        AudioAttributesImpl audioAttributesImpl = audioAttributesCompat.f2512a;
+        ayeVar.mo1776i(1);
+        ayeVar.m1779l(audioAttributesImpl);
     }
 }

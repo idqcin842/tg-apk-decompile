@@ -1,6 +1,6 @@
 .class public Lcom/google/android/gms/vision/clearcut/DynamiteClearcutLogger;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -8,7 +8,7 @@
 
 
 # instance fields
-.field private zzb:Lmcd;
+.field private zzb:Lq1g;
 
 .field private zzc:Lcom/google/android/gms/vision/clearcut/VisionClearcutLogger;
 
@@ -90,16 +90,16 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lmcd;
+    new-instance v0, Lq1g;
 
     .line 5
     .line 6
-    invoke-direct {v0}, Lmcd;-><init>()V
+    invoke-direct {v0}, Lq1g;-><init>()V
 
     .line 7
     .line 8
     .line 9
-    iput-object v0, p0, Lcom/google/android/gms/vision/clearcut/DynamiteClearcutLogger;->zzb:Lmcd;
+    iput-object v0, p0, Lcom/google/android/gms/vision/clearcut/DynamiteClearcutLogger;->zzb:Lq1g;
 
     .line 10
     .line 11
@@ -130,7 +130,7 @@
 
 
 # virtual methods
-.method public final zza(ILg2e;)V
+.method public final zza(ILrrg;)V
     .locals 8
 
     .line 1
@@ -141,11 +141,11 @@
 
     .line 3
     .line 4
-    iget-object v0, p0, Lcom/google/android/gms/vision/clearcut/DynamiteClearcutLogger;->zzb:Lmcd;
+    iget-object v0, p0, Lcom/google/android/gms/vision/clearcut/DynamiteClearcutLogger;->zzb:Lq1g;
 
     .line 5
     .line 6
-    iget-object v1, v0, Lmcd;->a:Ljava/lang/Object;
+    iget-object v1, v0, Lq1g;->a:Ljava/lang/Object;
 
     .line 7
     .line 8
@@ -161,7 +161,7 @@
     move-result-wide v2
 
     .line 13
-    iget-wide v4, v0, Lmcd;->b:J
+    iget-wide v4, v0, Lq1g;->b:J
 
     .line 14
     .line 15
@@ -219,7 +219,7 @@
     .line 38
     :cond_1
     :try_start_1
-    iput-wide v2, v0, Lmcd;->b:J
+    iput-wide v2, v0, Lq1g;->b:J
 
     .line 39
     .line 40
@@ -251,14 +251,14 @@
 
     .line 47
     .line 48
-    new-instance v1, Luq;
+    new-instance v1, Lor;
 
     .line 49
     .line 50
     const/4 v2, 0x5
 
     .line 51
-    invoke-direct {v1, p0, p1, p2, v2}, Luq;-><init>(Ljava/lang/Object;ILjava/lang/Object;B)V
+    invoke-direct {v1, p0, p1, p2, v2}, Lor;-><init>(Ljava/lang/Object;ILjava/lang/Object;B)V
 
     .line 52
     .line 53

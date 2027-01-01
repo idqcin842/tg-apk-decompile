@@ -1,53 +1,53 @@
 package com.google.android.play.core.integrity;
 
-import p000.rwc;
-import p000.wdb;
+import p000.omf;
+import p000.t1e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: com.google.android.play.core.integrity.b */
 /* loaded from: classes.dex */
 final class C0166b extends AbstractC0183bq {
 
     /* renamed from: a */
-    private String f9744a;
+    private String f9428a;
 
     /* renamed from: b */
-    private AbstractC0213y f9745b;
+    private AbstractC0213y f9429b;
 
     @Override // com.google.android.play.core.integrity.AbstractC0183bq
     /* renamed from: a */
-    public final AbstractC0183bq mo4453a(AbstractC0213y abstractC0213y) {
-        this.f9745b = abstractC0213y;
+    public final AbstractC0183bq mo3959a(AbstractC0213y abstractC0213y) {
+        this.f9429b = abstractC0213y;
         return this;
     }
 
     @Override // com.google.android.play.core.integrity.AbstractC0183bq
     /* renamed from: b */
-    public final AbstractC0183bq mo4454b(String str) {
+    public final AbstractC0183bq mo3960b(String str) {
         if (str != null) {
-            this.f9744a = str;
+            this.f9428a = str;
             return this;
         }
-        rwc.m23952c("Null token");
+        omf.m18727j("Null token");
         return null;
     }
 
     @Override // com.google.android.play.core.integrity.AbstractC0183bq
     /* renamed from: c */
-    public final C0184br mo4455c() {
+    public final C0184br mo3961c() {
         AbstractC0213y abstractC0213y;
-        String str = this.f9744a;
-        if (str != null && (abstractC0213y = this.f9745b) != null) {
+        String str = this.f9428a;
+        if (str != null && (abstractC0213y = this.f9429b) != null) {
             return new C0184br(str, abstractC0213y);
         }
         StringBuilder sb = new StringBuilder();
-        if (this.f9744a == null) {
+        if (this.f9428a == null) {
             sb.append(" token");
         }
-        if (this.f9745b == null) {
+        if (this.f9429b == null) {
             sb.append(" integrityDialogWrapper");
         }
-        wdb.m29485b("Missing required properties:".concat(sb.toString()));
+        t1e.m27432h("Missing required properties:".concat(sb.toString()));
         return null;
     }
 }

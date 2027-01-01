@@ -1,96 +1,38 @@
 package p000;
 
 import android.content.Context;
-import java.util.ArrayList;
-import org.telegram.messenger.MediaController;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.RectF;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class uc4 extends dba {
+public final class uc4 extends C1137oo {
 
-    /* renamed from: m0 */
-    public final /* synthetic */ byte f72709m0;
+    /* renamed from: s */
+    public final Paint f75133s;
 
-    /* renamed from: n0 */
-    public final /* synthetic */ g49 f72710n0;
+    /* renamed from: w */
+    public final /* synthetic */ vc4 f75134w;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public uc4(vc4 vc4Var, Context context) {
-        super(1, null, context);
-        this.f72709m0 = (byte) 0;
-        this.f72710n0 = vc4Var;
+        super(context, false, true, true);
+        this.f75134w = vc4Var;
+        this.f75133s = new Paint(1);
     }
 
-    @Override // p000.dba
-    /* renamed from: d */
-    public final boolean mo5483d(w07 w07Var) {
-        long playlistTopicId;
-        long playlistTopicId2;
-        byte b = this.f72709m0;
-        g49 g49Var = this.f72710n0;
-        switch (b) {
-            case 0:
-                ad4 ad4Var = ((vc4) g49Var).f75711w;
-                if (w07.m28824R4(w07Var.f78764k) || w07Var.m29060h4()) {
-                    boolean m18069V = MediaController.m18040z().m18069V(w07Var);
-                    MediaController.m18040z().m18105u0(m18069V ? ad4Var.f1517f : null, false);
-                    return m18069V;
-                }
-                if (!w07Var.m28960J3()) {
-                    return false;
-                }
-                String str = ad4Var.f1501R;
-                long j = ad4Var.f1489F;
-                long j2 = ad4Var.f1492I;
-                lk6 lk6Var = new lk6(str, j, j2, j2, ad4Var.f1488E);
-                lk6Var.f39677g = ad4Var.f1498O;
-                lk6Var.f39678h = ad4Var.f1536w;
-                lk6Var.f39676f = ad4Var.f1499P;
-                lk6Var.f39679i = ad4Var.f1494K;
-                return MediaController.m18040z().m18100q0(ad4Var.f1517f, w07Var, 0L, true, lk6Var, 0L);
-            case 1:
-                jea jeaVar = (jea) g49Var;
-                if (w07.m28824R4(w07Var.f78764k) || w07Var.m29060h4()) {
-                    boolean m18069V2 = MediaController.m18040z().m18069V(w07Var);
-                    MediaController.m18040z().m18105u0(m18069V2 ? jeaVar.f33958d : null, false);
-                    if (w07Var.m29060h4()) {
-                        MediaController.m18040z().m18093m0(false);
-                    }
-                    return m18069V2;
-                }
-                if (!w07Var.m28960J3()) {
-                    return false;
-                }
-                MediaController m18040z = MediaController.m18040z();
-                ArrayList arrayList = jeaVar.f33958d;
-                nfa nfaVar = jeaVar.f33965w;
-                long j3 = nfaVar.f45517f1;
-                playlistTopicId = nfaVar.getPlaylistTopicId();
-                return m18040z.m18100q0(arrayList, w07Var, j3, true, null, playlistTopicId);
-            default:
-                afa afaVar = (afa) g49Var;
-                byte b2 = afaVar.f1750d;
-                nfa nfaVar2 = afaVar.f1752f;
-                if (w07.m28824R4(w07Var.f78764k) || w07Var.m29060h4()) {
-                    boolean m18069V3 = MediaController.m18040z().m18069V(w07Var);
-                    MediaController.m18040z().m18105u0(m18069V3 ? nfaVar2.f45573w1[b2].f8270a : null, false);
-                    return m18069V3;
-                }
-                if (!w07Var.m28960J3()) {
-                    return false;
-                }
-                MediaController m18040z2 = MediaController.m18040z();
-                ArrayList arrayList2 = nfaVar2.f45573w1[b2].f8270a;
-                long j4 = nfaVar2.f45517f1;
-                playlistTopicId2 = nfaVar2.getPlaylistTopicId();
-                return m18040z2.m18100q0(arrayList2, w07Var, j4, true, null, playlistTopicId2);
-        }
-    }
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ uc4(g49 g49Var, Context context, ckb ckbVar, byte b) {
-        super(0, ckbVar, context);
-        this.f72709m0 = b;
-        this.f72710n0 = g49Var;
+    @Override // android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        vc4 vc4Var = this.f75134w;
+        int m14576a = vc4Var.f78454x.m14576a(vc4Var.f78453w, false);
+        setTextColor(m14576a);
+        int m30884q1 = w7e.m30884q1(w7e.f81116I.m29867o() ? 0.2f : 0.1f, m14576a);
+        Paint paint = this.f75133s;
+        paint.setColor(m30884q1);
+        RectF rectF = AbstractC0361gm.f23037P;
+        rectF.set((getWidth() - getDrawable().m17818c()) - AbstractC0361gm.m8806O(9.32f), (getHeight() - AbstractC0361gm.m8806O(14.66f)) / 2.0f, getWidth(), (AbstractC0361gm.m8806O(14.66f) + getHeight()) / 2.0f);
+        canvas.drawRoundRect(rectF, AbstractC0361gm.m8796M(4.0f), AbstractC0361gm.m8796M(4.0f), paint);
+        super.dispatchDraw(canvas);
     }
 }

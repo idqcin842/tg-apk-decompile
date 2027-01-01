@@ -1,32 +1,39 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.view.View;
-import org.telegram.messenger.ImageReceiver;
+import java.lang.reflect.Method;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
 public abstract class se8 {
 
     /* renamed from: a */
-    public final ImageReceiver f66461a = new ImageReceiver(null);
+    public static final Method f69218a;
 
-    /* renamed from: a */
-    public void mo840a(View view) {
-        ImageReceiver imageReceiver = this.f66461a;
-        imageReceiver.m17995p0(view);
-        imageReceiver.m17947I();
-    }
-
-    /* renamed from: b */
-    public void mo841b() {
-        this.f66461a.m17949K();
-    }
-
-    /* renamed from: c */
-    public void mo842c(Canvas canvas, int i, int i2) {
-        ImageReceiver imageReceiver = this.f66461a;
-        imageReceiver.m17981i0(0.0f, 0.0f, i, i2);
-        imageReceiver.m17979h(canvas, null);
+    static {
+        Method method;
+        Method[] methods = Throwable.class.getMethods();
+        methods.getClass();
+        int length = methods.length;
+        int i = 0;
+        while (true) {
+            method = null;
+            if (i >= length) {
+                break;
+            }
+            Method method2 = methods[i];
+            if (xq5.m32173a(method2.getName(), "addSuppressed")) {
+                Class<?>[] parameterTypes = method2.getParameterTypes();
+                parameterTypes.getClass();
+                if (xq5.m32173a(parameterTypes.length == 1 ? parameterTypes[0] : null, Throwable.class)) {
+                    method = method2;
+                    break;
+                }
+            }
+            i++;
+        }
+        f69218a = method;
+        int length2 = methods.length;
+        for (int i2 = 0; i2 < length2 && !xq5.m32173a(methods[i2].getName(), "getSuppressed"); i2++) {
+        }
     }
 }

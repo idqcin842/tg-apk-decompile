@@ -1,9 +1,9 @@
 .class public abstract Lr3;
 .super Ljava/util/AbstractList;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lwn5;
+.implements Lrq5;
 
 
 # instance fields
@@ -15,7 +15,7 @@
     .locals 0
 
     .line 9
-    invoke-virtual {p0}, Lr3;->h()V
+    invoke-virtual {p0}, Lr3;->c()V
 
     .line 10
     invoke-super {p0, p1, p2}, Ljava/util/AbstractList;->addAll(ILjava/util/Collection;)Z
@@ -29,7 +29,7 @@
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Lr3;->h()V
+    invoke-virtual {p0}, Lr3;->c()V
 
     .line 2
     .line 3
@@ -45,11 +45,35 @@
     return p0
 .end method
 
+.method public final c()V
+    .locals 0
+
+    .line 1
+    iget-boolean p0, p0, Lr3;->a:Z
+
+    .line 2
+    .line 3
+    if-eqz p0, :cond_0
+
+    .line 4
+    .line 5
+    return-void
+
+    .line 6
+    :cond_0
+    invoke-static {}, Lomf;->b()V
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
 .method public final clear()V
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Lr3;->h()V
+    invoke-virtual {p0}, Lr3;->c()V
 
     .line 2
     .line 3
@@ -191,30 +215,6 @@
     return v0
 .end method
 
-.method public final h()V
-    .locals 0
-
-    .line 1
-    iget-boolean p0, p0, Lr3;->a:Z
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    return-void
-
-    .line 6
-    :cond_0
-    invoke-static {}, Lp0d;->a()V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-.end method
-
 .method public final hashCode()I
     .locals 4
 
@@ -279,7 +279,7 @@
     .locals 1
 
     .line 1
-    invoke-virtual {p0}, Lr3;->h()V
+    invoke-virtual {p0}, Lr3;->c()V
 
     .line 2
     .line 3
@@ -321,7 +321,7 @@
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Lr3;->h()V
+    invoke-virtual {p0}, Lr3;->c()V
 
     .line 2
     .line 3
@@ -341,7 +341,7 @@
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Lr3;->h()V
+    invoke-virtual {p0}, Lr3;->c()V
 
     .line 2
     .line 3

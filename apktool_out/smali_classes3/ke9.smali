@@ -1,99 +1,191 @@
 .class public final synthetic Lke9;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Lq12;
+.implements Luy1;
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final synthetic a:Lte9;
 
-.field public final synthetic b:Lof9;
-
-.field public final synthetic c:Lr49;
+.field public final synthetic b:Lny1;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lof9;Lr49;B)V
+.method public synthetic constructor <init>(Lte9;Lny1;)V
     .locals 0
 
     .line 1
-    iput-byte p3, p0, Lke9;->a:B
+    iput-object p1, p0, Lke9;->a:Lte9;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lke9;->b:Lof9;
+    iput-object p2, p0, Lke9;->b:Lny1;
 
     .line 4
     .line 5
-    iput-object p2, p0, Lke9;->c:Lr49;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
     .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 8
-    .line 9
-    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 2
+.method public final b(Lorg/telegram/tgnet/TLRPC$MessageMedia;IZIJ)V
+    .locals 0
 
     .line 1
-    iget-byte v0, p0, Lke9;->a:B
+    iget-object p2, p0, Lke9;->b:Lny1;
 
     .line 2
     .line 3
-    iget-object v1, p0, Lke9;->c:Lr49;
+    const/4 p3, 0x1
 
     .line 4
+    if-eqz p1, :cond_0
+
     .line 5
-    iget-object p0, p0, Lke9;->b:Lof9;
-
     .line 6
-    .line 7
-    packed-switch v0, :pswitch_data_0
+    iget-object p4, p1, Lorg/telegram/tgnet/TLRPC$MessageMedia;->geo:Lkpb;
 
+    .line 7
     .line 8
+    if-eqz p4, :cond_0
+
     .line 9
     .line 10
-    invoke-virtual {p0, v1}, Lh49;->setItemAnimator(Lr49;)V
+    new-instance p4, Lorg/telegram/tgnet/tl/TL_iv$pageBlockMap;
 
     .line 11
     .line 12
+    invoke-direct {p4}, Lorg/telegram/tgnet/tl/TL_iv$pageBlockMap;-><init>()V
+
     .line 13
-    return-void
-
     .line 14
-    :pswitch_0
-    invoke-virtual {p0, v1}, Lh49;->setItemAnimator(Lr49;)V
-
     .line 15
+    iget-object p1, p1, Lorg/telegram/tgnet/TLRPC$MessageMedia;->geo:Lkpb;
+
     .line 16
     .line 17
-    return-void
+    iput-object p1, p4, Lorg/telegram/tgnet/tl/TL_iv$pageBlockMap;->geo:Lkpb;
 
     .line 18
-    :pswitch_1
-    invoke-virtual {p0, v1}, Lh49;->setItemAnimator(Lr49;)V
+    .line 19
+    const/16 p1, 0xf
+
+    .line 20
+    .line 21
+    iput p1, p4, Lorg/telegram/tgnet/tl/TL_iv$pageBlockMap;->zoom:I
+
+    .line 22
+    .line 23
+    const/16 p1, 0x258
+
+    .line 24
+    .line 25
+    iput p1, p4, Lorg/telegram/tgnet/tl/TL_iv$pageBlockMap;->w:I
+
+    .line 26
+    .line 27
+    const/16 p1, 0x190
+
+    .line 28
+    .line 29
+    iput p1, p4, Lorg/telegram/tgnet/tl/TL_iv$pageBlockMap;->h:I
+
+    .line 30
+    .line 31
+    iget-object p0, p0, Lke9;->a:Lte9;
+
+    .line 32
+    .line 33
+    iget-object p0, p0, Lte9;->T:Ljg9;
+
+    .line 34
+    .line 35
+    invoke-virtual {p0, p4}, Ljg9;->W1(Lorg/telegram/tgnet/tl/TL_iv$PageBlock;)V
+
+    .line 36
+    .line 37
+    .line 38
+    invoke-virtual {p2, p3}, Lny1;->V(Z)V
+
+    .line 39
+    .line 40
+    .line 41
+    return-void
+
+    .line 42
+    :cond_0
+    invoke-virtual {p2, p3}, Lny1;->V(Z)V
+
+    .line 43
+    .line 44
+    .line 45
+    return-void
+.end method
+
+.method public final c(Ljava/util/ArrayList;Landroid/text/Editable;ZIIJZJ)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Ljava/util/ArrayList;->isEmpty()Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p2
+
+    .line 5
+    if-nez p2, :cond_0
+
+    .line 6
+    .line 7
+    iget-object p2, p0, Lke9;->a:Lte9;
+
+    .line 8
+    .line 9
+    iget-object p2, p2, Lte9;->T:Ljg9;
+
+    .line 10
+    .line 11
+    const/4 p3, 0x0
+
+    .line 12
+    invoke-virtual {p1, p3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p1
+
+    .line 16
+    check-cast p1, Lh27;
+
+    .line 17
+    .line 18
+    invoke-virtual {p2, p1}, Ljg9;->f2(Lh27;)V
 
     .line 19
     .line 20
     .line 21
-    return-void
+    :cond_0
+    const/4 p1, 0x1
 
     .line 22
-    nop
+    iget-object p0, p0, Lke9;->b:Lny1;
 
     .line 23
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 24
+    invoke-virtual {p0, p1}, Lny1;->V(Z)V
+
+    .line 25
+    .line 26
+    .line 27
+    return-void
 .end method

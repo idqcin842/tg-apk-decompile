@@ -1,117 +1,37 @@
 package p000;
 
-import org.telegram.messenger.voip.VoIPService;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLEnum;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class nhc implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public enum nhc implements TLEnum {
+    topPeerCategoryBotsApp(-39945236),
+    topPeerCategoryBotsGuestChat(1814361053),
+    topPeerCategoryBotsInline(344356834),
+    topPeerCategoryBotsPM(-1419371685),
+    topPeerCategoryChannels(371037736),
+    topPeerCategoryCorrespondents(104314861),
+    topPeerCategoryForwardChats(-68239120),
+    topPeerCategoryForwardUsers(-1472172887),
+    topPeerCategoryGroups(-1122524854),
+    topPeerCategoryPhoneCalls(511092620);
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f45752a;
+    private final int constructor;
 
-    /* renamed from: b */
-    public final /* synthetic */ VoIPService f45753b;
-
-    public /* synthetic */ nhc(VoIPService voIPService, byte b) {
-        this.f45752a = b;
-        this.f45753b = voIPService;
+    nhc(int i) {
+        this.constructor = i;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f45752a;
-        VoIPService voIPService = this.f45753b;
-        switch (b) {
-            case 0:
-                voIPService.lambda$endConnectionServiceCall$124();
-                break;
-            case 1:
-                voIPService.lambda$playStartRecordSound$117();
-                break;
-            case 2:
-                voIPService.lambda$playAllowTalkSound$118();
-                break;
-            case 3:
-                voIPService.lambda$getConnectionAndStartCall$103();
-                break;
-            case 4:
-                voIPService.lambda$callFailed$112();
-                break;
-            case 5:
-                voIPService.lambda$callFailed$113();
-                break;
-            case 6:
-                voIPService.lambda$callEnded$120();
-                break;
-            case 7:
-                voIPService.lambda$callEnded$121();
-                break;
-            case 8:
-                voIPService.lambda$callEnded$122();
-                break;
-            case 9:
-                voIPService.lambda$callEnded$123();
-                break;
-            case 10:
-                voIPService.lambda$onCallUpdated$19();
-                break;
-            case 11:
-                voIPService.lambda$onCallUpdated$20();
-                break;
-            case 12:
-                voIPService.lambda$setMicMute$0();
-                break;
-            case 13:
-                voIPService.lambda$onCallUpdated$21();
-                break;
-            case 14:
-                voIPService.lambda$switchToSpeaker$89();
-                break;
-            case 15:
-                voIPService.lambda$convertToConferenceCall$33();
-                break;
-            case 16:
-                voIPService.updateBroadcastVideoRequests();
-                break;
-            case 17:
-                voIPService.lambda$initiateActualEncryptedCall$81();
-                break;
-            case 18:
-                voIPService.lambda$loadResources$106();
-                break;
-            case 19:
-                voIPService.lambda$setupCaptureDevice$14();
-                break;
-            case 20:
-                voIPService.lambda$startOutgoingCall$8();
-                break;
-            case 21:
-                voIPService.lambda$onStartCommand$2();
-                break;
-            case 22:
-                voIPService.lambda$onStartCommand$3();
-                break;
-            case 23:
-                voIPService.lambda$createFirstGroupInstance$69();
-                break;
-            case 24:
-                voIPService.lambda$declineIncomingCall$101();
-                break;
-            case 25:
-                voIPService.callFailed();
-                break;
-            case 26:
-                voIPService.lambda$startGroupCheckShortpoll$68();
-                break;
-            case 27:
-                voIPService.lambda$onDestroy$96();
-                break;
-            case 28:
-                voIPService.lambda$startConnectingSound$86();
-                break;
-            default:
-                voIPService.lambda$onGroupCallUpdated$16();
-                break;
-        }
+    @Override // org.telegram.tgnet.TLEnum
+    /* renamed from: is */
+    public final /* synthetic */ boolean mo2051is(TLObject tLObject) {
+        return lbb.m15359d(this, tLObject);
+    }
+
+    @Override // org.telegram.tgnet.TLEnum
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(this.constructor);
     }
 }

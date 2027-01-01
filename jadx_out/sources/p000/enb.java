@@ -1,44 +1,90 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.view.View;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class enb extends View {
+public class enb extends dnb {
+    public static final int constructor = -1666067206;
+    public boolean invert_media;
+    public TLRPC.InputMedia media;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f15924a;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ enb(Context context, byte b) {
-        super(context);
-        this.f15924a = b;
+    @Override // org.telegram.tgnet.TLObject
+    public String getName() {
+        return "draftMessage";
     }
 
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        switch (this.f15924a) {
-            case 0:
-                canvas.drawLine(s76.f65639a0 ? 0.0f : AbstractC1097nl.m16645M(20.0f), getMeasuredHeight() - 1, getMeasuredWidth() - (s76.f65639a0 ? AbstractC1097nl.m16645M(20.0f) : 0), getMeasuredHeight() - 1, gkb.f23878j0);
-                break;
-            default:
-                super.onDraw(canvas);
-                break;
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.no_webpage = TLObject.hasFlag(readInt32, 2);
+        this.invert_media = TLObject.hasFlag(this.flags, 64);
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.reply_to = kvb.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        this.message = inputSerializedData.readString(z);
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.entities = Vector.deserialize(inputSerializedData, new ax6((byte) 11), z);
+        }
+        if (TLObject.hasFlag(this.flags, 32)) {
+            this.media = TLRPC.InputMedia.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        this.date = inputSerializedData.readInt32(z);
+        if (TLObject.hasFlag(this.flags, 128)) {
+            this.effect = inputSerializedData.readInt64(z);
+        }
+        if (TLObject.hasFlag(this.flags, 256)) {
+            this.suggested_post = zgc.m34075a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 512)) {
+            this.rich_message = qac.m24641a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 1024)) {
+            this.ai_style = hqb.m10925a(inputSerializedData, inputSerializedData.readInt32(z), z);
         }
     }
 
-    @Override // android.view.View
-    public final void onMeasure(int i, int i2) {
-        switch (this.f15924a) {
-            case 1:
-                super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec((int) (AbstractC1097nl.f46119q.y * 0.4f), TLObject.FLAG_30));
-                break;
-            default:
-                super.onMeasure(i, i2);
-                break;
+    @Override // org.telegram.tgnet.TLObject
+    public void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(constructor);
+        int flag = TLObject.setFlag(this.flags, 2, this.no_webpage);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 64, this.invert_media);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 256, this.suggested_post != null);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 512, this.rich_message != null);
+        this.flags = flag4;
+        int flag5 = TLObject.setFlag(flag4, 1024, this.ai_style != null);
+        this.flags = flag5;
+        outputSerializedData.writeInt32(flag5);
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.reply_to.serializeToStream(outputSerializedData);
+        }
+        outputSerializedData.writeString(this.message);
+        if (TLObject.hasFlag(this.flags, 8)) {
+            Vector.serialize(outputSerializedData, this.entities);
+        }
+        if (TLObject.hasFlag(this.flags, 32)) {
+            this.media.serializeToStream(outputSerializedData);
+        }
+        outputSerializedData.writeInt32(this.date);
+        if (TLObject.hasFlag(this.flags, 128)) {
+            outputSerializedData.writeInt64(this.effect);
+        }
+        if (TLObject.hasFlag(this.flags, 256)) {
+            this.suggested_post.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 512)) {
+            this.rich_message.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 1024)) {
+            this.ai_style.serializeToStream(outputSerializedData);
         }
     }
 }

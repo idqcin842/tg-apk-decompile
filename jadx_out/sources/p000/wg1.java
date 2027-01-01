@@ -1,61 +1,46 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class wg1 extends yg1 {
+import android.view.View;
 
-    /* renamed from: c */
-    public static final wg1 f80474c = new wg1("CharMatcher.any()", (byte) 0);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class wg1 extends i21 {
 
-    /* renamed from: d */
-    public static final wg1 f80475d = new wg1("CharMatcher.ascii()", (byte) 1);
+    /* renamed from: k */
+    public final /* synthetic */ byte f82821k;
 
-    /* renamed from: e */
-    public static final wg1 f80476e = new wg1("CharMatcher.javaIsoControl()", (byte) 2);
+    /* renamed from: l */
+    public final /* synthetic */ Object f82822l;
 
-    /* renamed from: f */
-    public static final wg1 f80477f = new wg1("CharMatcher.none()", (byte) 3);
-
-    /* renamed from: a */
-    public final String f80478a;
-
-    /* renamed from: b */
-    public final /* synthetic */ byte f80479b;
-
-    public wg1(String str, byte b) {
-        this.f80479b = b;
-        this.f80478a = str;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public wg1(fr8 fr8Var) {
+        super((View) null);
+        this.f82821k = (byte) 2;
+        this.f82822l = fr8Var;
     }
 
-    @Override // p000.ch1
+    @Override // p000.i21
     /* renamed from: b */
-    public final boolean mo880b(char c) {
-        switch (this.f80479b) {
+    public final void mo11358b() {
+        byte b = this.f82821k;
+        Object obj = this.f82822l;
+        switch (b) {
             case 0:
-                return true;
+                ((g92) obj).m8076z2();
+                break;
             case 1:
-                return c <= 127;
-            case 2:
-                return c <= 31 || (c >= 127 && c <= 159);
+                ((g92) obj).m8076z2();
+                break;
             default:
-                return false;
+                ((fr8) obj).invalidateSelf();
+                break;
         }
     }
 
-    @Override // p000.yg1, p000.ch1
-    /* renamed from: c */
-    public final ch1 mo4088c() {
-        switch (this.f80479b) {
-            case 0:
-                return f80477f;
-            case 3:
-                return f80474c;
-            default:
-                return super.mo4088c();
-        }
-    }
-
-    public final String toString() {
-        return this.f80478a;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ wg1(g92 g92Var, g92 g92Var2, byte b) {
+        super(g92Var);
+        this.f82821k = b;
+        this.f82822l = g92Var2;
     }
 }

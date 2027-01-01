@@ -1,58 +1,26 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.app.PendingIntent;
+import android.os.Parcel;
+import android.os.Parcelable;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class rf0 implements ow9 {
+public final class rf0 extends AbstractC0005a4 {
+    public static final Parcelable.Creator<rf0> CREATOR = new srf((byte) 18);
 
     /* renamed from: a */
-    public final tf0 f63015a;
+    public final PendingIntent f66154a;
 
-    /* renamed from: b */
-    public final long f63016b;
-
-    /* renamed from: c */
-    public final long f63017c;
-
-    /* renamed from: d */
-    public final long f63018d;
-
-    /* renamed from: e */
-    public final long f63019e;
-
-    /* renamed from: f */
-    public final long f63020f;
-
-    public rf0(tf0 tf0Var, long j, long j2, long j3, long j4, long j5) {
-        this.f63015a = tf0Var;
-        this.f63016b = j;
-        this.f63017c = j2;
-        this.f63018d = j3;
-        this.f63019e = j4;
-        this.f63020f = j5;
+    public rf0(PendingIntent pendingIntent) {
+        chh.m3697h(pendingIntent);
+        this.f66154a = pendingIntent;
     }
 
-    @Override // p000.ow9
-    /* renamed from: d */
-    public final boolean mo472d() {
-        return true;
-    }
-
-    @Override // p000.ow9
-    /* renamed from: e */
-    public final boolean mo473e() {
-        return false;
-    }
-
-    @Override // p000.ow9
-    /* renamed from: f */
-    public final nw9 mo474f(long j) {
-        qw9 qw9Var = new qw9(j, sf0.m24681a(this.f63015a.mo910o(j), 0L, this.f63017c, this.f63018d, this.f63019e, this.f63020f));
-        return new nw9(qw9Var, qw9Var);
-    }
-
-    @Override // p000.ow9
-    /* renamed from: h */
-    public final long mo475h() {
-        return this.f63016b;
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14523k(parcel, 1, this.f66154a, i);
+        kjh.m14531s(parcel, m14530r);
     }
 }

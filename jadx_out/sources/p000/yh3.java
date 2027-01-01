@@ -1,126 +1,136 @@
 package p000;
 
-import android.content.res.Configuration;
-import android.content.res.Resources;
-import android.security.keystore.KeyGenParameterSpec;
-import java.io.File;
-import java.security.InvalidAlgorithmParameterException;
-import java.security.KeyPairGenerator;
-import java.util.Iterator;
-import java.util.Locale;
-import java.util.concurrent.CountDownLatch;
-import java.util.concurrent.TimeUnit;
-import org.telegram.messenger.AbstractApplicationC1159a;
-import org.telegram.messenger.voip.OpusDred;
-import org.telegram.p006ui.Dictation.DictationAsr;
-import org.telegram.tgnet.TLRPC;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
 public final /* synthetic */ class yh3 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f87207a;
+    public final /* synthetic */ byte f89760a;
 
     /* renamed from: b */
-    public final /* synthetic */ boolean f87208b;
+    public final /* synthetic */ uv9 f89761b;
 
-    public /* synthetic */ yh3(byte b, boolean z) {
-        this.f87207a = b;
-        this.f87208b = z;
+    /* renamed from: c */
+    public final /* synthetic */ int f89762c;
+
+    /* renamed from: d */
+    public final /* synthetic */ String f89763d;
+
+    /* renamed from: e */
+    public final /* synthetic */ String f89764e;
+
+    public /* synthetic */ yh3(uv9 uv9Var, int i, String str, String str2) {
+        this.f89760a = (byte) 1;
+        this.f89761b = uv9Var;
+        this.f89762c = i;
+        this.f89763d = str;
+        this.f89764e = str2;
     }
 
+    /* JADX WARN: Removed duplicated region for block: B:56:0x014d  */
+    /* JADX WARN: Removed duplicated region for block: B:58:0x0153  */
     @Override // java.lang.Runnable
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
     public final void run() {
-        CountDownLatch m6623e;
-        byte b = this.f87207a;
-        KeyPairGenerator keyPairGenerator = null;
-        byte b2 = 2;
-        boolean z = this.f87208b;
+        int i;
+        String str;
+        int i2;
+        byte b = this.f89760a;
+        String str2 = this.f89764e;
         switch (b) {
             case 0:
-                if (DictationAsr.m19374K()) {
-                    if (ej3.m6622d() && (m6623e = ej3.m6623e()) != null) {
-                        try {
-                            m6623e.await(20000L, TimeUnit.MILLISECONDS);
-                        } catch (InterruptedException unused) {
+                uv9 uv9Var = this.f89761b;
+                uv9Var.f47103f = null;
+                byte b2 = uv9Var.f47094Z;
+                String str3 = this.f89763d;
+                int i3 = this.f89762c;
+                if (b2 != 2) {
+                    String lowerCase = str3.trim().toLowerCase();
+                    if (lowerCase.length() != 0) {
+                        i = i3;
+                        str = str3;
+                        hd7.m10382b0(uv9Var.f47126w0).f26607a.m31119b(new yh3(uv9Var, lowerCase, i, str, (byte) 2));
+                        if (uv9Var.f47111l0 == 15) {
+                            yh3 yh3Var = new yh3(uv9Var, i, str, str2);
+                            uv9Var.f47106h = yh3Var;
+                            AbstractC0361gm.m8909h3(yh3Var);
+                            break;
+                        } else {
+                            uv9Var.f47072H0 -= 2;
+                            break;
                         }
+                    } else {
+                        uv9Var.f47107h0 = 0;
+                        AbstractC0361gm.m8909h3(new b57((Object) uv9Var, uv9Var.f47107h0, (Object) new ArrayList(), (Object) new ArrayList(), (Object) new ArrayList(), (byte) 12));
                     }
-                    TLRPC.TL_transcriptionModel m6624f = ej3.m6624f(ej3.m6619a(), "tinypar");
-                    if (m6624f != null) {
-                        DictationAsr.m19428t().mkdirs();
-                        if (ej3.m6621c(m6624f, new File(DictationAsr.m19428t(), "tinypar.tpar"), z, null) > 0) {
-                            for (bi3 bi3Var : DictationAsr.m19386W()) {
-                                synchronized (bi3Var) {
-                                    DictationAsr.m19401f0(bi3Var);
-                                }
-                            }
-                            return;
-                        }
-                        return;
-                    }
-                    return;
                 }
-                return;
+                i = i3;
+                str = str3;
+                if (uv9Var.f47111l0 == 15) {
+                }
             case 1:
-                KeyPairGenerator keyPairGenerator2 = yfe.f87084b;
-                if (keyPairGenerator2 == null) {
-                    try {
-                        keyPairGenerator2 = KeyPairGenerator.getInstance("RSA", "AndroidKeyStore");
-                        yfe.f87084b = keyPairGenerator2;
-                    } catch (Exception e) {
-                        f84.m7252g(e);
+                uv9 uv9Var2 = this.f89761b;
+                byte b3 = uv9Var2.f47094Z;
+                int i4 = uv9Var2.f47111l0;
+                uv9Var2.f47106h = null;
+                int i5 = uv9Var2.f47107h0;
+                int i6 = this.f89762c;
+                if (i6 == i5) {
+                    if (b3 == 2 || i4 == 6 || i4 == 5 || uv9Var2.f47093Y.m27733a() != 0) {
+                        i2 = i6;
+                        uv9Var2.f47072H0 -= 2;
+                    } else {
+                        gi3 gi3Var = uv9Var2.f47114n0;
+                        boolean z = i4 != 4;
+                        boolean z2 = (i4 == 4 || i4 == 11) ? false : true;
+                        boolean z3 = i4 == 2 || i4 == 1;
+                        boolean z4 = i4 == 0;
+                        te3 te3Var = uv9Var2.f47093Y;
+                        gi3Var.m11064h(this.f89763d, true, z, true, z2, z3, 0L, z4, 0, i6, te3Var != null ? te3Var.m27733a() : 0L, null);
+                        i2 = i6;
+                    }
+                    if (b3 != 0 && i4 != 15) {
+                        uv9Var2.m17657W(str2);
+                        uv9Var2.m17656V(i2, str2);
+                        uv9Var2.m17655U(i2, str2);
+                        break;
+                    } else {
+                        uv9Var2.f47072H0--;
+                        break;
                     }
                 }
-                keyPairGenerator = keyPairGenerator2;
-                if (keyPairGenerator != null) {
-                    try {
-                        Locale locale = Locale.getDefault();
-                        Locale locale2 = Locale.ENGLISH;
-                        Locale.setDefault(locale2);
-                        Resources resources = AbstractApplicationC1159a.f50188b.getResources();
-                        Configuration configuration = resources.getConfiguration();
-                        configuration.setLocale(locale2);
-                        resources.updateConfiguration(configuration, resources.getDisplayMetrics());
-                        keyPairGenerator.initialize(new KeyGenParameterSpec.Builder("tmessages_passcode", 3).setDigests("SHA-256", "SHA-512").setEncryptionPaddings("OAEPPadding").setUserAuthenticationRequired(true).build());
-                        keyPairGenerator.generateKeyPair();
-                        Locale.setDefault(locale);
-                        Resources resources2 = AbstractApplicationC1159a.f50188b.getResources();
-                        Configuration configuration2 = resources2.getConfiguration();
-                        configuration2.setLocale(locale);
-                        resources2.updateConfiguration(configuration2, resources2.getDisplayMetrics());
-                        AbstractC1097nl.m16739e3(new yh3(b2, z));
-                        return;
-                    } catch (InvalidAlgorithmParameterException e2) {
-                        f84.m7252g(e2);
-                        return;
-                    } catch (Exception e3) {
-                        if (e3.getClass().getName().equals("android.security.KeyStoreException")) {
-                            return;
-                        }
-                        f84.m7252g(e3);
-                        return;
-                    }
-                }
-                return;
-            case 2:
-                zk7.m32463e().m32473k(zk7.f90618R1, Boolean.valueOf(z));
-                return;
-            case 3:
-                Iterator it = l46.f38405n.iterator();
-                while (it.hasNext()) {
-                    v8c v8cVar = (v8c) it.next();
-                    if (v8cVar != null) {
-                        v8cVar.mo82a(Boolean.valueOf(z));
-                    }
-                }
-                return;
-            case 4:
-                OpusDred.lambda$loadDocument$9(z);
-                return;
+                break;
             default:
-                zk7.m32463e().m32473k(zk7.f90796s4, Boolean.FALSE, Boolean.valueOf(z));
-                return;
+                uv9 uv9Var3 = this.f89761b;
+                uv9Var3.getClass();
+                ArrayList arrayList = new ArrayList();
+                ArrayList arrayList2 = new ArrayList();
+                ArrayList arrayList3 = new ArrayList();
+                hd7 m10382b0 = hd7.m10382b0(uv9Var3.f47126w0);
+                int i7 = uv9Var3.f47111l0;
+                ArrayList arrayList4 = uv9Var3.f47123u0;
+                String str4 = this.f89763d;
+                m10382b0.m10437Q0(i7, str4, arrayList, arrayList2, arrayList3, arrayList4, -1);
+                AbstractC0361gm.m8909h3(new b57((Object) uv9Var3, this.f89762c, (Object) arrayList, (Object) arrayList2, (Object) arrayList3, (byte) 12));
+                mf4.m16617K1(str4, uv9Var3.f47066C0);
+                uv9Var3.f47067D0 = false;
+                if (str4.length() >= 3 && (x96.m31732M0(2131754103, null).toLowerCase().startsWith(str4) || "archive".startsWith(str2))) {
+                    uv9Var3.f47067D0 = true;
+                }
+                AbstractC0361gm.m8909h3(new m93(uv9Var3, (byte) 15));
+                break;
         }
+    }
+
+    public /* synthetic */ yh3(uv9 uv9Var, String str, int i, String str2, byte b) {
+        this.f89760a = b;
+        this.f89761b = uv9Var;
+        this.f89763d = str;
+        this.f89762c = i;
+        this.f89764e = str2;
     }
 }

@@ -1,221 +1,478 @@
-.class public final synthetic Luk;
+.class public final Luk;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final a:J
 
-.field public final synthetic b:Landroid/view/View;
+.field public final b:Lube;
+
+.field public final c:I
+
+.field public final d:Lmx6;
+
+.field public final e:J
+
+.field public final f:Lube;
+
+.field public final g:I
+
+.field public final h:Lmx6;
+
+.field public final i:J
+
+.field public final j:J
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroid/view/View;B)V
+.method public constructor <init>(JLube;ILmx6;JLube;ILmx6;JJ)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Luk;->a:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Luk;->b:Landroid/view/View;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-wide p1, p0, Luk;->a:J
 
+    .line 5
     .line 6
+    iput-object p3, p0, Luk;->b:Lube;
+
     .line 7
     .line 8
+    iput p4, p0, Luk;->c:I
+
+    .line 9
+    .line 10
+    iput-object p5, p0, Luk;->d:Lmx6;
+
+    .line 11
+    .line 12
+    iput-wide p6, p0, Luk;->e:J
+
+    .line 13
+    .line 14
+    iput-object p8, p0, Luk;->f:Lube;
+
+    .line 15
+    .line 16
+    iput p9, p0, Luk;->g:I
+
+    .line 17
+    .line 18
+    iput-object p10, p0, Luk;->h:Lmx6;
+
+    .line 19
+    .line 20
+    iput-wide p11, p0, Luk;->i:J
+
+    .line 21
+    .line 22
+    iput-wide p13, p0, Luk;->j:J
+
+    .line 23
+    .line 24
     return-void
 .end method
 
 
 # virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 7
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
 
     .line 1
-    iget-byte v0, p0, Luk;->a:B
+    if-eq p0, p1, :cond_0
 
     .line 2
     .line 3
-    const-wide v1, 0x400921fb54442d18L    # Math.PI
+    if-eqz p1, :cond_1
+
+    .line 4
+    .line 5
+    const-class v0, Luk;
+
+    .line 6
+    .line 7
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v1
+
+    .line 11
+    if-ne v0, v1, :cond_1
+
+    .line 12
+    .line 13
+    check-cast p1, Luk;
+
+    .line 14
+    .line 15
+    iget-wide v0, p0, Luk;->a:J
+
+    .line 16
+    .line 17
+    iget-wide v2, p1, Luk;->a:J
+
+    .line 18
+    .line 19
+    cmp-long v0, v0, v2
+
+    .line 20
+    .line 21
+    if-nez v0, :cond_1
+
+    .line 22
+    .line 23
+    iget v0, p0, Luk;->c:I
+
+    .line 24
+    .line 25
+    iget v1, p1, Luk;->c:I
+
+    .line 26
+    .line 27
+    if-ne v0, v1, :cond_1
+
+    .line 28
+    .line 29
+    iget-wide v0, p0, Luk;->e:J
+
+    .line 30
+    .line 31
+    iget-wide v2, p1, Luk;->e:J
+
+    .line 32
+    .line 33
+    cmp-long v0, v0, v2
+
+    .line 34
+    .line 35
+    if-nez v0, :cond_1
+
+    .line 36
+    .line 37
+    iget v0, p0, Luk;->g:I
+
+    .line 38
+    .line 39
+    iget v1, p1, Luk;->g:I
+
+    .line 40
+    .line 41
+    if-ne v0, v1, :cond_1
+
+    .line 42
+    .line 43
+    iget-wide v0, p0, Luk;->i:J
+
+    .line 44
+    .line 45
+    iget-wide v2, p1, Luk;->i:J
+
+    .line 46
+    .line 47
+    cmp-long v0, v0, v2
+
+    .line 48
+    .line 49
+    if-nez v0, :cond_1
+
+    .line 50
+    .line 51
+    iget-wide v0, p0, Luk;->j:J
+
+    .line 52
+    .line 53
+    iget-wide v2, p1, Luk;->j:J
+
+    .line 54
+    .line 55
+    cmp-long v0, v0, v2
+
+    .line 56
+    .line 57
+    if-nez v0, :cond_1
+
+    .line 58
+    .line 59
+    iget-object v0, p0, Luk;->b:Lube;
+
+    .line 60
+    .line 61
+    iget-object v1, p1, Luk;->b:Lube;
+
+    .line 62
+    .line 63
+    invoke-virtual {v0, v1}, Lube;->equals(Ljava/lang/Object;)Z
+
+    .line 64
+    .line 65
+    .line 66
+    move-result v0
+
+    .line 67
+    if-eqz v0, :cond_1
+
+    .line 68
+    .line 69
+    iget-object v0, p0, Luk;->d:Lmx6;
+
+    .line 70
+    .line 71
+    iget-object v1, p1, Luk;->d:Lmx6;
+
+    .line 72
+    .line 73
+    invoke-static {v0, v1}, Lj$/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 74
+    .line 75
+    .line 76
+    move-result v0
+
+    .line 77
+    if-eqz v0, :cond_1
+
+    .line 78
+    .line 79
+    iget-object v0, p0, Luk;->f:Lube;
+
+    .line 80
+    .line 81
+    iget-object v1, p1, Luk;->f:Lube;
+
+    .line 82
+    .line 83
+    invoke-static {v0, v1}, Lj$/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 84
+    .line 85
+    .line 86
+    move-result v0
+
+    .line 87
+    if-eqz v0, :cond_1
+
+    .line 88
+    .line 89
+    iget-object p0, p0, Luk;->h:Lmx6;
+
+    .line 90
+    .line 91
+    iget-object p1, p1, Luk;->h:Lmx6;
+
+    .line 92
+    .line 93
+    invoke-static {p0, p1}, Lj$/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 94
+    .line 95
+    .line 96
+    move-result p0
+
+    .line 97
+    if-eqz p0, :cond_1
+
+    .line 98
+    .line 99
+    :cond_0
+    const/4 p0, 0x1
+
+    .line 100
+    return p0
+
+    .line 101
+    :cond_1
+    const/4 p0, 0x0
+
+    .line 102
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 8
+
+    .line 1
+    iget-wide v0, p0, Luk;->a:J
+
+    .line 2
+    .line 3
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
     .line 4
     .line 5
     .line 6
+    move-result-object v0
+
     .line 7
+    iget v1, p0, Luk;->c:I
+
     .line 8
-    const/high16 v3, 0x3f800000    # 1.0f
-
     .line 9
-    .line 10
-    iget-object p0, p0, Luk;->b:Landroid/view/View;
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
+    .line 10
     .line 11
     .line 12
-    packed-switch v0, :pswitch_data_0
+    move-result-object v1
 
     .line 13
+    iget-wide v2, p0, Luk;->e:J
+
     .line 14
     .line 15
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    invoke-static {v2, v3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
     .line 16
     .line 17
     .line 18
-    move-result-object p1
+    move-result-object v2
 
     .line 19
-    check-cast p1, Ljava/lang/Float;
+    iget v3, p0, Luk;->g:I
 
     .line 20
     .line 21
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 22
     .line 23
     .line 24
-    move-result p1
+    move-result-object v3
 
     .line 25
-    float-to-double v4, p1
+    iget-wide v4, p0, Luk;->i:J
 
     .line 26
-    mul-double/2addr v4, v1
-
     .line 27
-    invoke-static {v4, v5}, Ljava/lang/Math;->sin(D)D
+    invoke-static {v4, v5}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
     .line 28
     .line 29
     .line 30
-    move-result-wide v0
+    move-result-object v4
 
     .line 31
-    double-to-float p1, v0
+    iget-wide v5, p0, Luk;->j:J
 
     .line 32
-    const v0, 0x3cf5c28f    # 0.03f
-
     .line 33
+    invoke-static {v5, v6}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
     .line 34
     .line 35
-    mul-float/2addr p1, v0
-
     .line 36
-    add-float/2addr p1, v3
+    move-result-object v5
 
     .line 37
-    invoke-virtual {p0, p1}, Landroid/view/View;->setScaleX(F)V
+    const/16 v6, 0xa
 
     .line 38
     .line 39
+    new-array v6, v6, [Ljava/lang/Object;
+
     .line 40
-    invoke-virtual {p0, p1}, Landroid/view/View;->setScaleY(F)V
-
     .line 41
-    .line 42
-    .line 43
-    return-void
+    const/4 v7, 0x0
 
+    .line 42
+    aput-object v0, v6, v7
+
+    .line 43
     .line 44
-    :pswitch_0
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    const/4 v0, 0x1
 
     .line 45
+    iget-object v7, p0, Luk;->b:Lube;
+
     .line 46
     .line 47
-    move-result-object p1
+    aput-object v7, v6, v0
 
     .line 48
-    check-cast p1, Ljava/lang/Float;
-
     .line 49
+    const/4 v0, 0x2
+
     .line 50
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    aput-object v1, v6, v0
 
     .line 51
     .line 52
+    const/4 v0, 0x3
+
     .line 53
-    move-result p1
+    iget-object v1, p0, Luk;->d:Lmx6;
 
     .line 54
-    const/high16 v0, 0x40800000    # 4.0f
-
     .line 55
-    .line 56
-    mul-float v4, p1, v0
+    aput-object v1, v6, v0
 
+    .line 56
     .line 57
+    const/4 v0, 0x4
+
     .line 58
-    sub-float/2addr v3, p1
+    aput-object v2, v6, v0
 
     .line 59
-    mul-float/2addr v3, v4
-
     .line 60
-    float-to-double v3, v3
+    const/4 v0, 0x5
 
     .line 61
-    float-to-double v5, p1
+    iget-object v1, p0, Luk;->f:Lube;
 
     .line 62
-    mul-double/2addr v5, v1
-
     .line 63
-    const-wide/high16 v1, 0x4010000000000000L    # 4.0
+    aput-object v1, v6, v0
 
     .line 64
     .line 65
-    mul-double/2addr v5, v1
+    const/4 v0, 0x6
 
     .line 66
-    invoke-static {v5, v6}, Ljava/lang/Math;->sin(D)D
+    aput-object v3, v6, v0
 
     .line 67
     .line 68
+    const/4 v0, 0x7
+
     .line 69
-    move-result-wide v1
+    iget-object p0, p0, Luk;->h:Lmx6;
 
     .line 70
-    mul-double/2addr v1, v3
-
     .line 71
-    invoke-static {v0}, Lnl;->M(F)I
+    aput-object p0, v6, v0
 
     .line 72
     .line 73
-    .line 74
-    move-result p1
+    const/16 p0, 0x8
 
+    .line 74
     .line 75
-    int-to-double v3, p1
+    aput-object v4, v6, p0
 
     .line 76
-    mul-double/2addr v1, v3
-
     .line 77
-    double-to-float p1, v1
+    const/16 p0, 0x9
 
     .line 78
-    invoke-virtual {p0, p1}, Landroid/view/View;->setTranslationX(F)V
-
     .line 79
+    aput-object v5, v6, p0
+
     .line 80
     .line 81
-    return-void
+    invoke-static {v6}, Lj$/util/Objects;->hash([Ljava/lang/Object;)I
 
     .line 82
-    nop
-
     .line 83
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 84
+    move-result p0
+
+    .line 85
+    return p0
 .end method

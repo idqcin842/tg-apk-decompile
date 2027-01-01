@@ -1,225 +1,151 @@
-.class public abstract Lio6;
+.class public final synthetic Lio6;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Lorg/telegram/tgnet/RequestDelegate;
+
+
+# instance fields
+.field public final synthetic a:Ldq6;
+
+.field public final synthetic b:Lorg/telegram/tgnet/TLRPC$StickerSet;
+
+.field public final synthetic c:Lorg/telegram/ui/ActionBar/e;
+
+.field public final synthetic d:Z
+
+.field public final synthetic e:B
+
+.field public final synthetic f:Z
+
+.field public final synthetic g:Landroid/widget/FrameLayout;
+
+.field public final synthetic h:Landroid/content/Context;
+
+.field public final synthetic i:Lorg/telegram/tgnet/TLObject;
+
+.field public final synthetic j:Lorg/telegram/tgnet/TLRPC$Document;
 
 
 # direct methods
-.method public static a(Landroid/media/MediaDescription$Builder;)Landroid/media/MediaDescription;
+.method public synthetic constructor <init>(Ldq6;Lorg/telegram/tgnet/TLRPC$StickerSet;Lorg/telegram/ui/ActionBar/e;ZIZLandroid/widget/FrameLayout;Landroid/content/Context;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$Document;)V
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Landroid/media/MediaDescription$Builder;->build()Landroid/media/MediaDescription;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    move-result-object p0
+    iput-object p1, p0, Lio6;->a:Ldq6;
 
-    .line 5
-    return-object p0
-.end method
-
-.method public static b()Landroid/media/MediaDescription$Builder;
-    .locals 1
-
-    .line 1
-    new-instance v0, Landroid/media/MediaDescription$Builder;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Landroid/media/MediaDescription$Builder;-><init>()V
-
-    .line 4
     .line 5
     .line 6
-    return-object v0
-.end method
+    iput-object p2, p0, Lio6;->b:Lorg/telegram/tgnet/TLRPC$StickerSet;
 
-.method public static c(Landroid/media/MediaDescription;)Ljava/lang/CharSequence;
-    .locals 0
+    .line 7
+    .line 8
+    iput-object p3, p0, Lio6;->c:Lorg/telegram/ui/ActionBar/e;
 
-    .line 1
-    invoke-virtual {p0}, Landroid/media/MediaDescription;->getDescription()Ljava/lang/CharSequence;
+    .line 9
+    .line 10
+    iput-boolean p4, p0, Lio6;->d:Z
 
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
+    .line 11
+    .line 12
+    iput-byte p5, p0, Lio6;->e:B
 
-    .line 5
-    return-object p0
-.end method
+    .line 13
+    .line 14
+    iput-boolean p6, p0, Lio6;->f:Z
 
-.method public static d(Landroid/media/MediaDescription;)Landroid/os/Bundle;
-    .locals 0
+    .line 15
+    .line 16
+    iput-object p7, p0, Lio6;->g:Landroid/widget/FrameLayout;
 
-    .line 1
-    invoke-virtual {p0}, Landroid/media/MediaDescription;->getExtras()Landroid/os/Bundle;
+    .line 17
+    .line 18
+    iput-object p8, p0, Lio6;->h:Landroid/content/Context;
 
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
+    .line 19
+    .line 20
+    iput-object p9, p0, Lio6;->i:Lorg/telegram/tgnet/TLObject;
 
-    .line 5
-    return-object p0
-.end method
+    .line 21
+    .line 22
+    iput-object p10, p0, Lio6;->j:Lorg/telegram/tgnet/TLRPC$Document;
 
-.method public static e(Landroid/media/MediaDescription;)Landroid/graphics/Bitmap;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/media/MediaDescription;->getIconBitmap()Landroid/graphics/Bitmap;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static f(Landroid/media/MediaDescription;)Landroid/net/Uri;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/media/MediaDescription;->getIconUri()Landroid/net/Uri;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static g(Landroid/media/MediaDescription;)Ljava/lang/String;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/media/MediaDescription;->getMediaId()Ljava/lang/String;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static h(Landroid/media/MediaDescription;)Ljava/lang/CharSequence;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/media/MediaDescription;->getSubtitle()Ljava/lang/CharSequence;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static i(Landroid/media/MediaDescription;)Ljava/lang/CharSequence;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/media/MediaDescription;->getTitle()Ljava/lang/CharSequence;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static j(Landroid/media/MediaDescription$Builder;Ljava/lang/CharSequence;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/media/MediaDescription$Builder;->setDescription(Ljava/lang/CharSequence;)Landroid/media/MediaDescription$Builder;
-
-    .line 2
-    .line 3
-    .line 4
+    .line 23
+    .line 24
     return-void
 .end method
 
-.method public static k(Landroid/media/MediaDescription$Builder;Landroid/os/Bundle;)V
-    .locals 0
+
+# virtual methods
+.method public final run(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
+    .locals 13
 
     .line 1
-    invoke-virtual {p0, p1}, Landroid/media/MediaDescription$Builder;->setExtras(Landroid/os/Bundle;)Landroid/media/MediaDescription$Builder;
+    new-instance v0, Lqo6;
 
     .line 2
     .line 3
+    iget-object v1, p0, Lio6;->a:Ldq6;
+
     .line 4
-    return-void
-.end method
+    .line 5
+    iget-object v2, p0, Lio6;->b:Lorg/telegram/tgnet/TLRPC$StickerSet;
 
-.method public static l(Landroid/media/MediaDescription$Builder;Landroid/graphics/Bitmap;)V
-    .locals 0
+    .line 6
+    .line 7
+    iget-object v4, p0, Lio6;->c:Lorg/telegram/ui/ActionBar/e;
 
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/media/MediaDescription$Builder;->setIconBitmap(Landroid/graphics/Bitmap;)Landroid/media/MediaDescription$Builder;
+    .line 8
+    .line 9
+    iget-boolean v5, p0, Lio6;->d:Z
 
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
+    .line 10
+    .line 11
+    iget-byte v6, p0, Lio6;->e:B
 
-.method public static m(Landroid/media/MediaDescription$Builder;Landroid/net/Uri;)V
-    .locals 0
+    .line 12
+    .line 13
+    iget-boolean v8, p0, Lio6;->f:Z
 
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/media/MediaDescription$Builder;->setIconUri(Landroid/net/Uri;)Landroid/media/MediaDescription$Builder;
+    .line 14
+    .line 15
+    iget-object v9, p0, Lio6;->g:Landroid/widget/FrameLayout;
 
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
+    .line 16
+    .line 17
+    iget-object v10, p0, Lio6;->h:Landroid/content/Context;
 
-.method public static n(Landroid/media/MediaDescription$Builder;Ljava/lang/String;)V
-    .locals 0
+    .line 18
+    .line 19
+    iget-object v11, p0, Lio6;->i:Lorg/telegram/tgnet/TLObject;
 
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/media/MediaDescription$Builder;->setMediaId(Ljava/lang/String;)Landroid/media/MediaDescription$Builder;
+    .line 20
+    .line 21
+    iget-object v12, p0, Lio6;->j:Lorg/telegram/tgnet/TLRPC$Document;
 
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
+    .line 22
+    .line 23
+    move-object v3, p1
 
-.method public static o(Landroid/media/MediaDescription$Builder;Ljava/lang/CharSequence;)V
-    .locals 0
+    .line 24
+    move-object v7, p2
 
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/media/MediaDescription$Builder;->setSubtitle(Ljava/lang/CharSequence;)Landroid/media/MediaDescription$Builder;
+    .line 25
+    invoke-direct/range {v0 .. v12}, Lqo6;-><init>(Ldq6;Lorg/telegram/tgnet/TLRPC$StickerSet;Lorg/telegram/tgnet/TLObject;Lorg/telegram/ui/ActionBar/e;ZILorg/telegram/tgnet/TLRPC$TL_error;ZLandroid/widget/FrameLayout;Landroid/content/Context;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$Document;)V
 
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
+    .line 26
+    .line 27
+    .line 28
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
-.method public static p(Landroid/media/MediaDescription$Builder;Ljava/lang/CharSequence;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/media/MediaDescription$Builder;->setTitle(Ljava/lang/CharSequence;)Landroid/media/MediaDescription$Builder;
-
-    .line 2
-    .line 3
-    .line 4
+    .line 29
+    .line 30
+    .line 31
     return-void
 .end method

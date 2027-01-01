@@ -1,283 +1,145 @@
 .class public final Lvp2;
-.super Ljp2;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Llp2;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final d:Ljava/lang/String;
+.field public d:J
 
-.field public final e:I
+.field public e:J
 
-.field public volatile f:Ljava/lang/String;
-
-
-# direct methods
-.method public constructor <init>(ILjava/lang/String;Ljava/lang/String;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0, p2}, Ljp2;-><init>(Ljava/lang/String;)V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p3, p0, Lvp2;->d:Ljava/lang/String;
-
-    .line 5
-    .line 6
-    iput p1, p0, Lvp2;->e:I
-
-    .line 7
-    .line 8
-    iput-object p3, p0, Lvp2;->f:Ljava/lang/String;
-
-    .line 9
-    .line 10
-    return-void
-.end method
+.field public f:J
 
 
 # virtual methods
-.method public final b(Landroid/content/SharedPreferences$Editor;Lorg/telegram/tgnet/TLRPC$JSONValue;)Z
-    .locals 2
+.method public final u(Liv6;)Lwp2;
+    .locals 10
 
     .line 1
-    instance-of v0, p2, Lorg/telegram/tgnet/TLRPC$TL_jsonString;
+    iget-wide v0, p0, Lvp2;->d:J
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    iget-wide v2, p0, Lvp2;->e:J
 
     .line 4
-    if-nez v0, :cond_0
-
     .line 5
-    .line 6
-    return v1
+    cmp-long v2, v0, v2
 
+    .line 6
     .line 7
-    :cond_0
-    check-cast p2, Lorg/telegram/tgnet/TLRPC$TL_jsonString;
+    if-ltz v2, :cond_0
 
     .line 8
     .line 9
-    iget-object p2, p2, Lorg/telegram/tgnet/TLRPC$TL_jsonString;->value:Ljava/lang/String;
+    iget-wide v2, p0, Lvp2;->f:J
 
     .line 10
     .line 11
-    iget-object v0, p0, Lvp2;->f:Ljava/lang/String;
+    cmp-long v2, v0, v2
 
     .line 12
     .line 13
-    invoke-static {p2, v0}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
+    if-gtz v2, :cond_0
 
     .line 14
     .line 15
+    const/4 v2, 0x1
+
     .line 16
-    move-result v0
+    goto :goto_0
 
     .line 17
-    if-eqz v0, :cond_1
-
-    .line 18
-    .line 19
-    return v1
-
-    .line 20
-    :cond_1
-    iput-object p2, p0, Lvp2;->f:Ljava/lang/String;
-
-    .line 21
-    .line 22
-    invoke-virtual {p0}, Ljp2;->e()Ljava/lang/String;
-
-    .line 23
-    .line 24
-    .line 25
-    move-result-object p0
-
-    .line 26
-    invoke-interface {p1, p0, p2}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
-
-    .line 27
-    .line 28
-    .line 29
-    const/4 p0, 0x1
-
-    .line 30
-    return p0
-.end method
-
-.method public final c(Landroid/content/SharedPreferences$Editor;)Z
-    .locals 2
-
-    .line 1
-    iget v0, p0, Lvp2;->e:I
-
-    .line 2
-    .line 3
-    const/4 v1, 0x2
-
-    .line 4
-    if-ne v0, v1, :cond_0
-
-    .line 5
-    .line 6
-    iget-object v0, p0, Lvp2;->f:Ljava/lang/String;
-
-    .line 7
-    .line 8
-    iget-object v1, p0, Lvp2;->d:Ljava/lang/String;
-
-    .line 9
-    .line 10
-    invoke-static {v0, v1}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
-
-    .line 11
-    .line 12
-    .line 13
-    move-result v0
-
-    .line 14
-    if-nez v0, :cond_0
-
-    .line 15
-    .line 16
-    iget-object v0, p0, Lvp2;->d:Ljava/lang/String;
-
-    .line 17
-    .line 18
-    iput-object v0, p0, Lvp2;->f:Ljava/lang/String;
-
-    .line 19
-    .line 20
-    invoke-virtual {p0}, Ljp2;->e()Ljava/lang/String;
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object p0
-
-    .line 24
-    invoke-interface {p1, p0}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
-
-    .line 25
-    .line 26
-    .line 27
-    const/4 p0, 0x1
-
-    .line 28
-    return p0
-
-    .line 29
     :cond_0
-    const/4 p0, 0x0
+    const/4 v2, 0x0
 
-    .line 30
-    return p0
-.end method
+    .line 18
+    :goto_0
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
-.method public final d(Landroid/content/SharedPreferences;)V
-    .locals 2
-
-    .line 1
-    :try_start_0
-    invoke-virtual {p0}, Ljp2;->e()Ljava/lang/String;
-
-    .line 2
-    .line 3
-    .line 4
+    .line 19
+    .line 20
+    .line 21
     move-result-object v0
 
-    .line 5
-    iget-object v1, p0, Lvp2;->d:Ljava/lang/String;
-
-    .line 6
-    .line 7
-    invoke-interface {p1, v0, v1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object p1
-
-    .line 11
-    iput-object p1, p0, Lvp2;->f:Ljava/lang/String;
-    :try_end_0
-    .catch Ljava/lang/ClassCastException; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 12
-    .line 13
-    return-void
-
-    .line 14
-    :catch_0
-    move-exception p1
-
-    .line 15
-    invoke-static {p1}, Lf84;->g(Ljava/lang/Throwable;)V
-
-    .line 16
-    .line 17
-    .line 18
-    iget-object p1, p0, Lvp2;->d:Ljava/lang/String;
-
-    .line 19
-    .line 20
-    iput-object p1, p0, Lvp2;->f:Ljava/lang/String;
-
-    .line 21
     .line 22
-    return-void
+    invoke-virtual {p0, v2, v0}, Llp2;->r(ZLjava/lang/Number;)V
+
+    .line 23
+    .line 24
+    .line 25
+    iget-wide v0, p0, Lvp2;->d:J
+
+    .line 26
+    .line 27
+    new-instance v2, Lwp2;
+
+    .line 28
+    .line 29
+    invoke-virtual {p0}, Llp2;->s()Ljava/lang/String;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object v3
+
+    .line 33
+    new-instance v4, Lup2;
+
+    .line 34
+    .line 35
+    invoke-direct {v4, v0, v1}, Lup2;-><init>(J)V
+
+    .line 36
+    .line 37
+    .line 38
+    iget-wide v5, p0, Lvp2;->e:J
+
+    .line 39
+    .line 40
+    iget-wide v7, p0, Lvp2;->f:J
+
+    .line 41
+    .line 42
+    iget v9, p0, Llp2;->a:I
+
+    .line 43
+    .line 44
+    invoke-direct/range {v2 .. v9}, Lkg6;-><init>(Ljava/lang/String;Ljava/util/function/LongSupplier;JJI)V
+
+    .line 45
+    .line 46
+    .line 47
+    invoke-virtual {p0, p1, v2}, Llp2;->q(Liv6;Lop2;)V
+
+    .line 48
+    .line 49
+    .line 50
+    return-object v2
 .end method
 
-.method public final toString()Ljava/lang/String;
+.method public final v()V
     .locals 2
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    const-wide/16 v0, 0x0
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+    iput-wide v0, p0, Lvp2;->e:J
 
     .line 4
     .line 5
-    .line 6
-    iget-object v1, p0, Ljp2;->a:Ljava/lang/String;
+    const-wide v0, 0x7fffffffffffffffL
 
+    .line 6
     .line 7
     .line 8
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 9
     .line 10
+    iput-wide v0, p0, Lvp2;->f:J
+
     .line 11
-    const-string v1, "="
-
     .line 12
-    .line 13
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 14
-    .line 15
-    .line 16
-    iget-object p0, p0, Lvp2;->f:Ljava/lang/String;
-
-    .line 17
-    .line 18
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 19
-    .line 20
-    .line 21
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object p0
-
-    .line 25
-    return-object p0
+    return-void
 .end method

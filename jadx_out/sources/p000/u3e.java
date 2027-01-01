@@ -1,22 +1,24 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class u3e implements lo7 {
+public final class u3e {
 
     /* renamed from: a */
-    public static final u3e f72157a = new u3e();
+    public b89 f74266a;
 
-    static {
-        eqb.m6874x(eqb.m6865o(r9d.class, eqb.m6869s(eqb.m6865o(r9d.class, eqb.m6869s(eqb.m6865o(r9d.class, eqb.m6869s(eqb.m6865o(r9d.class, eqb.m6869s(eqb.m6865o(r9d.class, new m8d(1)), 2)), 3)), 4)), 5)));
-    }
+    /* renamed from: b */
+    public boolean f74267b;
 
-    @Override // p000.uy3
+    /* renamed from: c */
+    public v54[] f74268c;
+
+    /* renamed from: d */
+    public char f74269d;
+
     /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
-        }
-        throw null;
+    public final atf m28599a() {
+        chh.m3690a("execute parameter required", this.f74266a != null);
+        return new atf(this, this.f74268c, this.f74267b, this.f74269d);
     }
 }

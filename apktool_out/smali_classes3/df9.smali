@@ -1,275 +1,347 @@
 .class public final synthetic Ldf9;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Lef9;
+.field public final synthetic a:B
 
-.field public final synthetic b:F
+.field public final synthetic b:Lht5;
 
-.field public final synthetic c:F
+.field public final synthetic c:Le3e;
 
-.field public final synthetic d:I
+.field public final synthetic d:Lrj9;
 
-.field public final synthetic e:I
-
-.field public final synthetic f:I
+.field public final synthetic e:[Ly7;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lef9;FFIII)V
+.method public synthetic constructor <init>(Lht5;Le3e;Lrj9;[Ly7;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p5, p0, Ldf9;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Ldf9;->b:Lht5;
+
     .line 4
-    iput-object p1, p0, Ldf9;->a:Lef9;
-
     .line 5
+    iput-object p2, p0, Ldf9;->c:Le3e;
+
     .line 6
-    iput p2, p0, Ldf9;->b:F
-
     .line 7
+    iput-object p3, p0, Ldf9;->d:Lrj9;
+
     .line 8
-    iput p3, p0, Ldf9;->c:F
-
     .line 9
+    iput-object p4, p0, Ldf9;->e:[Ly7;
+
     .line 10
-    iput p4, p0, Ldf9;->d:I
-
     .line 11
-    .line 12
-    iput p5, p0, Ldf9;->e:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 12
     .line 13
     .line 14
-    iput p6, p0, Ldf9;->f:I
-
-    .line 15
-    .line 16
     return-void
 .end method
 
 
 # virtual methods
 .method public final run()V
-    .locals 6
+    .locals 7
 
     .line 1
-    iget-object v0, p0, Ldf9;->a:Lef9;
+    iget-byte v0, p0, Ldf9;->a:B
 
     .line 2
     .line 3
-    iget-object v0, v0, Lef9;->b:Lof9;
-
-    .line 4
-    .line 5
     const/4 v1, 0x0
 
-    .line 6
-    :goto_0
-    invoke-virtual {v0}, Landroid/view/ViewGroup;->getChildCount()I
+    .line 4
+    const/4 v2, 0x1
 
+    .line 5
+    iget-object v3, p0, Ldf9;->e:[Ly7;
+
+    .line 6
     .line 7
+    iget-object v4, p0, Ldf9;->d:Lrj9;
+
     .line 8
     .line 9
-    move-result v2
+    iget-object v5, p0, Ldf9;->c:Le3e;
 
     .line 10
-    if-ge v1, v2, :cond_3
-
     .line 11
-    .line 12
-    invoke-virtual {v0, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    iget-object p0, p0, Ldf9;->b:Lht5;
 
+    .line 12
     .line 13
+    packed-switch v0, :pswitch_data_0
+
     .line 14
     .line 15
-    move-result-object v2
-
     .line 16
-    instance-of v3, v2, Lkj9;
+    iput-boolean v2, p0, Lht5;->J0:Z
 
     .line 17
     .line 18
-    iget v4, p0, Ldf9;->b:F
+    iget-object p0, v5, Le3e;->a:Lorg/telegram/tgnet/tl/TL_iv$pageBlockTable;
 
     .line 19
     .line 20
-    iget v5, p0, Ldf9;->c:F
+    iget-boolean p0, p0, Lorg/telegram/tgnet/tl/TL_iv$pageBlockTable;->compact:Z
 
     .line 21
     .line 22
-    if-eqz v3, :cond_0
+    xor-int/2addr p0, v2
 
     .line 23
+    iget-object v0, v4, Lrj9;->J:Le3e;
+
     .line 24
-    check-cast v2, Lkj9;
-
     .line 25
-    .line 26
-    invoke-virtual {v2}, Lkj9;->getEditText()Led9;
+    if-eqz v0, :cond_3
 
+    .line 26
     .line 27
+    iget-object v0, v0, Le3e;->a:Lorg/telegram/tgnet/tl/TL_iv$pageBlockTable;
+
     .line 28
     .line 29
-    move-result-object v3
+    iget-boolean v5, v0, Lorg/telegram/tgnet/tl/TL_iv$pageBlockTable;->compact:Z
 
     .line 30
-    invoke-static {v3, v4, v5}, Lof9;->o4(Led9;FF)Z
-
     .line 31
+    if-eq v5, p0, :cond_3
+
     .line 32
     .line 33
-    move-result v3
+    iput-boolean p0, v0, Lorg/telegram/tgnet/tl/TL_iv$pageBlockTable;->compact:Z
 
     .line 34
-    if-nez v3, :cond_4
-
     .line 35
-    .line 36
-    invoke-virtual {v2}, Lkj9;->l()Z
+    iget-object v0, v4, Lrj9;->w:Ltj9;
 
+    .line 36
     .line 37
+    iget-object v5, v0, Ltj9;->a:Le3e;
+
     .line 38
     .line 39
-    move-result v3
+    if-eqz v5, :cond_2
 
     .line 40
-    if-eqz v3, :cond_2
-
     .line 41
-    .line 42
-    invoke-virtual {v2}, Lkj9;->getAuthorEditText()Led9;
+    :goto_0
+    invoke-virtual {v0}, Landroid/view/ViewGroup;->getChildCount()I
 
+    .line 42
     .line 43
     .line 44
+    move-result v5
+
     .line 45
-    move-result-object v2
+    if-ge v1, v5, :cond_1
 
     .line 46
-    invoke-static {v2, v4, v5}, Lof9;->o4(Led9;FF)Z
-
     .line 47
+    invoke-virtual {v0, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
     .line 48
     .line 49
-    move-result v2
-
     .line 50
-    if-eqz v2, :cond_2
+    move-result-object v5
 
     .line 51
-    .line 52
-    goto :goto_1
+    instance-of v6, v5, Luj9;
 
+    .line 52
     .line 53
-    :cond_0
-    instance-of v3, v2, Llc9;
+    if-eqz v6, :cond_0
 
     .line 54
     .line 55
-    if-eqz v3, :cond_1
+    check-cast v5, Luj9;
 
     .line 56
     .line 57
-    check-cast v2, Llc9;
+    iget-object v6, v0, Ltj9;->a:Le3e;
 
     .line 58
     .line 59
-    invoke-interface {v2}, Llc9;->getCaptionEditText()Led9;
+    iget-object v6, v6, Le3e;->a:Lorg/telegram/tgnet/tl/TL_iv$pageBlockTable;
 
     .line 60
     .line 61
-    .line 62
-    move-result-object v2
+    iget-boolean v6, v6, Lorg/telegram/tgnet/tl/TL_iv$pageBlockTable;->compact:Z
 
+    .line 62
     .line 63
-    invoke-static {v2, v4, v5}, Lof9;->o4(Led9;FF)Z
+    invoke-virtual {v5, v6}, Luj9;->setCompact(Z)V
 
     .line 64
     .line 65
     .line 66
-    move-result v2
+    :cond_0
+    add-int/lit8 v1, v1, 0x1
 
     .line 67
-    if-eqz v2, :cond_2
-
     .line 68
+    goto :goto_0
+
     .line 69
-    goto :goto_1
+    :cond_1
+    invoke-virtual {v0}, Landroid/view/View;->requestLayout()V
 
     .line 70
-    :cond_1
-    instance-of v3, v2, Lsc9;
-
     .line 71
     .line 72
-    if-eqz v3, :cond_2
+    invoke-virtual {v0}, Landroid/view/View;->invalidate()V
 
     .line 73
     .line 74
-    check-cast v2, Lsc9;
-
     .line 75
-    .line 76
-    invoke-virtual {v2}, Lsc9;->getEditText()Led9;
+    :cond_2
+    iget-object v0, v4, Lrj9;->x:Lqj9;
 
+    .line 76
     .line 77
+    invoke-virtual {v0}, Landroid/view/View;->requestLayout()V
+
     .line 78
     .line 79
-    move-result-object v2
-
     .line 80
-    invoke-static {v2, v4, v5}, Lof9;->o4(Led9;FF)Z
+    invoke-virtual {v4}, Landroid/view/View;->requestLayout()V
 
     .line 81
     .line 82
     .line 83
-    move-result v2
+    iget-object v0, v4, Lrj9;->I:Lrf9;
 
     .line 84
-    if-nez v2, :cond_4
-
     .line 85
+    if-eqz v0, :cond_3
+
     .line 86
-    :cond_2
-    add-int/lit8 v1, v1, 0x1
-
     .line 87
-    .line 88
-    goto :goto_0
+    iget-object v1, v4, Lxc9;->a:Lsi0;
 
+    .line 88
     .line 89
-    :cond_3
-    iget v1, p0, Ldf9;->d:I
+    if-eqz v1, :cond_3
 
     .line 90
     .line 91
-    if-ltz v1, :cond_4
+    invoke-virtual {v0}, Lrf9;->a()V
 
     .line 92
     .line 93
-    iget v2, p0, Ldf9;->e:I
-
     .line 94
+    :cond_3
+    aget-object v0, v3, v2
+
     .line 95
-    iget p0, p0, Ldf9;->f:I
-
     .line 96
-    .line 97
-    invoke-virtual {v0, v1, v2, p0}, Lof9;->F4(III)V
+    invoke-virtual {v0, p0}, Ly7;->setChecked(Z)V
 
+    .line 97
     .line 98
     .line 99
-    .line 100
-    :cond_4
-    :goto_1
     return-void
+
+    .line 100
+    :pswitch_0
+    iput-boolean v2, p0, Lht5;->J0:Z
+
+    .line 101
+    .line 102
+    iget-object p0, v5, Le3e;->a:Lorg/telegram/tgnet/tl/TL_iv$pageBlockTable;
+
+    .line 103
+    .line 104
+    iget-boolean p0, p0, Lorg/telegram/tgnet/tl/TL_iv$pageBlockTable;->bordered:Z
+
+    .line 105
+    .line 106
+    xor-int/2addr p0, v2
+
+    .line 107
+    iget-object v0, v4, Lrj9;->J:Le3e;
+
+    .line 108
+    .line 109
+    if-eqz v0, :cond_4
+
+    .line 110
+    .line 111
+    iget-object v0, v0, Le3e;->a:Lorg/telegram/tgnet/tl/TL_iv$pageBlockTable;
+
+    .line 112
+    .line 113
+    iget-boolean v2, v0, Lorg/telegram/tgnet/tl/TL_iv$pageBlockTable;->bordered:Z
+
+    .line 114
+    .line 115
+    if-eq v2, p0, :cond_4
+
+    .line 116
+    .line 117
+    iput-boolean p0, v0, Lorg/telegram/tgnet/tl/TL_iv$pageBlockTable;->bordered:Z
+
+    .line 118
+    .line 119
+    iget-object v0, v4, Lrj9;->w:Ltj9;
+
+    .line 120
+    .line 121
+    invoke-virtual {v0}, Landroid/view/View;->invalidate()V
+
+    .line 122
+    .line 123
+    .line 124
+    iget-object v0, v4, Lrj9;->I:Lrf9;
+
+    .line 125
+    .line 126
+    if-eqz v0, :cond_4
+
+    .line 127
+    .line 128
+    iget-object v2, v4, Lxc9;->a:Lsi0;
+
+    .line 129
+    .line 130
+    if-eqz v2, :cond_4
+
+    .line 131
+    .line 132
+    invoke-virtual {v0}, Lrf9;->a()V
+
+    .line 133
+    .line 134
+    .line 135
+    :cond_4
+    aget-object v0, v3, v1
+
+    .line 136
+    .line 137
+    invoke-virtual {v0, p0}, Ly7;->setChecked(Z)V
+
+    .line 138
+    .line 139
+    .line 140
+    return-void
+
+    .line 141
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

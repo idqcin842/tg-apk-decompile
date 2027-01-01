@@ -1,13 +1,11 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.io.Closeable;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public class xab extends i53 {
-
-    /* renamed from: r */
-    public long f83042r;
-
-    public xab() {
-        super(1, 0);
-    }
+public interface xab extends Closeable, w16, rt7 {
+    @Override // java.io.Closeable, java.lang.AutoCloseable
+    @sr7(n16.ON_DESTROY)
+    void close();
 }

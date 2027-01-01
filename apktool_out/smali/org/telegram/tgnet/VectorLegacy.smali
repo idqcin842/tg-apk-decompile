@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/VectorLegacy;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # direct methods
@@ -126,7 +126,7 @@
             "Lorg/telegram/tgnet/InputSerializedData;",
             "Z)",
             "Ljava/util/ArrayList<",
-            "Lorg/telegram/tgnet/TLRPC$Peer;",
+            "Lu6c;",
             ">;"
         }
     .end annotation
@@ -197,11 +197,11 @@
     move-result v2
 
     .line 33
-    new-instance v3, Lorg/telegram/tgnet/TLRPC$TL_peerUser;
+    new-instance v3, Ll7c;
 
     .line 34
     .line 35
-    invoke-direct {v3}, Lorg/telegram/tgnet/TLRPC$TL_peerUser;-><init>()V
+    invoke-direct {v3}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 36
     .line 37
@@ -209,7 +209,7 @@
     int-to-long v4, v2
 
     .line 39
-    iput-wide v4, v3, Lorg/telegram/tgnet/TLRPC$Peer;->user_id:J
+    iput-wide v4, v3, Lu6c;->user_id:J
 
     .line 40
     .line 41
@@ -233,7 +233,7 @@
             "Lorg/telegram/tgnet/InputSerializedData;",
             "Z)",
             "Ljava/util/ArrayList<",
-            "Lorg/telegram/tgnet/TLRPC$Peer;",
+            "Lu6c;",
             ">;"
         }
     .end annotation
@@ -304,16 +304,16 @@
     move-result-wide v2
 
     .line 33
-    new-instance v4, Lorg/telegram/tgnet/TLRPC$TL_peerUser;
+    new-instance v4, Ll7c;
 
     .line 34
     .line 35
-    invoke-direct {v4}, Lorg/telegram/tgnet/TLRPC$TL_peerUser;-><init>()V
+    invoke-direct {v4}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 36
     .line 37
     .line 38
-    iput-wide v2, v4, Lorg/telegram/tgnet/TLRPC$Peer;->user_id:J
+    iput-wide v2, v4, Lu6c;->user_id:J
 
     .line 39
     .line 40
@@ -329,104 +329,6 @@
     return-object p1
 .end method
 
-.method public static serialize_LongAsInt(Lorg/telegram/tgnet/OutputSerializedData;Ljava/util/ArrayList;)V
-    .locals 5
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Lorg/telegram/tgnet/OutputSerializedData;",
-            "Ljava/util/ArrayList<",
-            "Ljava/lang/Long;",
-            ">;)V"
-        }
-    .end annotation
-
-    .line 1
-    new-instance v0, Ljava/util/ArrayList;
-
-    .line 2
-    .line 3
-    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v1
-
-    .line 7
-    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(I)V
-
-    .line 8
-    .line 9
-    .line 10
-    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
-
-    .line 11
-    .line 12
-    .line 13
-    move-result v1
-
-    .line 14
-    const/4 v2, 0x0
-
-    .line 15
-    :goto_0
-    if-ge v2, v1, :cond_0
-
-    .line 16
-    .line 17
-    invoke-virtual {p1, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 18
-    .line 19
-    .line 20
-    move-result-object v3
-
-    .line 21
-    add-int/lit8 v2, v2, 0x1
-
-    .line 22
-    .line 23
-    check-cast v3, Ljava/lang/Long;
-
-    .line 24
-    .line 25
-    invoke-virtual {v3}, Ljava/lang/Long;->longValue()J
-
-    .line 26
-    .line 27
-    .line 28
-    move-result-wide v3
-
-    .line 29
-    long-to-int v3, v3
-
-    .line 30
-    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 31
-    .line 32
-    .line 33
-    move-result-object v3
-
-    .line 34
-    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 35
-    .line 36
-    .line 37
-    goto :goto_0
-
-    .line 38
-    :cond_0
-    invoke-static {p0, v0}, Lorg/telegram/tgnet/Vector;->serializeInt(Lorg/telegram/tgnet/OutputSerializedData;Ljava/util/ArrayList;)V
-
-    .line 39
-    .line 40
-    .line 41
-    return-void
-.end method
-
 .method public static serialize_PeerAsIntUserId(Lorg/telegram/tgnet/OutputSerializedData;Ljava/util/ArrayList;)V
     .locals 4
     .annotation system Ldalvik/annotation/Signature;
@@ -434,7 +336,7 @@
             "(",
             "Lorg/telegram/tgnet/OutputSerializedData;",
             "Ljava/util/ArrayList<",
-            "Lorg/telegram/tgnet/TLRPC$Peer;",
+            "Lu6c;",
             ">;)V"
         }
     .end annotation
@@ -479,11 +381,11 @@
     move-result-object v2
 
     .line 21
-    check-cast v2, Lorg/telegram/tgnet/TLRPC$Peer;
+    check-cast v2, Lu6c;
 
     .line 22
     .line 23
-    iget-wide v2, v2, Lorg/telegram/tgnet/TLRPC$Peer;->user_id:J
+    iget-wide v2, v2, Lu6c;->user_id:J
 
     .line 24
     .line 25
@@ -513,7 +415,7 @@
             "(",
             "Lorg/telegram/tgnet/OutputSerializedData;",
             "Ljava/util/ArrayList<",
-            "Lorg/telegram/tgnet/TLRPC$Peer;",
+            "Lu6c;",
             ">;)V"
         }
     .end annotation
@@ -558,11 +460,11 @@
     move-result-object v2
 
     .line 21
-    check-cast v2, Lorg/telegram/tgnet/TLRPC$Peer;
+    check-cast v2, Lu6c;
 
     .line 22
     .line 23
-    iget-wide v2, v2, Lorg/telegram/tgnet/TLRPC$Peer;->user_id:J
+    iget-wide v2, v2, Lu6c;->user_id:J
 
     .line 24
     .line 25

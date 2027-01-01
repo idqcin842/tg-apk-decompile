@@ -9,27 +9,27 @@ import java.util.function.BiFunction;
 import java.util.function.Function;
 import p003j$.util.Map;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.t */
 /* loaded from: classes4.dex */
 public final class C0912t implements Map, Serializable, Map {
     private static final long serialVersionUID = -1034234728574286014L;
 
     /* renamed from: a */
-    public final Map f32672a;
+    public final Map f32694a;
 
     /* renamed from: b */
-    public transient Set f32673b;
+    public transient Set f32695b;
 
     /* renamed from: c */
-    public transient C0649s f32674c;
+    public transient C0649s f32696c;
 
     /* renamed from: d */
-    public transient C0634n f32675d;
+    public transient C0634n f32697d;
 
     public C0912t(Map map) {
         map.getClass();
-        this.f32672a = map;
+        this.f32694a = map;
     }
 
     @Override // java.util.Map
@@ -54,63 +54,63 @@ public final class C0912t implements Map, Serializable, Map {
 
     @Override // java.util.Map
     public final boolean containsKey(Object obj) {
-        return this.f32672a.containsKey(obj);
+        return this.f32694a.containsKey(obj);
     }
 
     @Override // java.util.Map
     public final boolean containsValue(Object obj) {
-        return this.f32672a.containsValue(obj);
+        return this.f32694a.containsValue(obj);
     }
 
     @Override // java.util.Map
     public final Set entrySet() {
-        C0649s c0649s = this.f32674c;
+        C0649s c0649s = this.f32696c;
         if (c0649s != null) {
             return c0649s;
         }
-        C0649s c0649s2 = new C0649s(this.f32672a.entrySet());
-        this.f32674c = c0649s2;
+        C0649s c0649s2 = new C0649s(this.f32694a.entrySet());
+        this.f32696c = c0649s2;
         return c0649s2;
     }
 
     @Override // java.util.Map
     public final boolean equals(Object obj) {
-        return obj == this || this.f32672a.equals(obj);
+        return obj == this || this.f32694a.equals(obj);
     }
 
     @Override // java.util.Map, p003j$.util.Map
     public final void forEach(BiConsumer biConsumer) {
-        Map.EL.forEach(this.f32672a, biConsumer);
+        Map.EL.forEach(this.f32694a, biConsumer);
     }
 
     @Override // java.util.Map
     public final Object get(Object obj) {
-        return this.f32672a.get(obj);
+        return this.f32694a.get(obj);
     }
 
     @Override // java.util.Map, p003j$.util.Map
     public final Object getOrDefault(Object obj, Object obj2) {
-        return Map.EL.getOrDefault(this.f32672a, obj, obj2);
+        return Map.EL.getOrDefault(this.f32694a, obj, obj2);
     }
 
     @Override // java.util.Map
     public final int hashCode() {
-        return this.f32672a.hashCode();
+        return this.f32694a.hashCode();
     }
 
     @Override // java.util.Map
     public final boolean isEmpty() {
-        return this.f32672a.isEmpty();
+        return this.f32694a.isEmpty();
     }
 
     @Override // java.util.Map
     public final Set keySet() {
-        Set set = this.f32673b;
+        Set set = this.f32695b;
         if (set != null) {
             return set;
         }
-        Set unmodifiableSet = DesugarCollections.unmodifiableSet(this.f32672a.keySet());
-        this.f32673b = unmodifiableSet;
+        Set unmodifiableSet = DesugarCollections.unmodifiableSet(this.f32694a.keySet());
+        this.f32695b = unmodifiableSet;
         return unmodifiableSet;
     }
 
@@ -151,21 +151,21 @@ public final class C0912t implements Map, Serializable, Map {
 
     @Override // java.util.Map
     public final int size() {
-        return this.f32672a.size();
+        return this.f32694a.size();
     }
 
     public final String toString() {
-        return this.f32672a.toString();
+        return this.f32694a.toString();
     }
 
     @Override // java.util.Map
     public final Collection values() {
-        C0634n c0634n = this.f32675d;
+        C0634n c0634n = this.f32697d;
         if (c0634n != null) {
             return c0634n;
         }
-        C0634n c0634n2 = new C0634n(this.f32672a.values());
-        this.f32675d = c0634n2;
+        C0634n c0634n2 = new C0634n(this.f32694a.values());
+        this.f32697d = c0634n2;
         return c0634n2;
     }
 

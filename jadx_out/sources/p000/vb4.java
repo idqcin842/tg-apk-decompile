@@ -1,59 +1,90 @@
 package p000;
 
-import android.graphics.PointF;
-import java.nio.ByteBuffer;
+import android.animation.ValueAnimator;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.FrameLayout;
+import android.widget.ImageView;
+import android.widget.ScrollView;
+import android.widget.TextView;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public interface vb4 {
+public abstract class vb4 extends FrameLayout {
+
+    /* renamed from: H */
+    public float[] f78358H;
+
+    /* renamed from: a */
+    public FrameLayout f78359a;
+
+    /* renamed from: b */
+    public dja f78360b;
+
+    /* renamed from: c */
+    public dja f78361c;
+
+    /* renamed from: d */
+    public ImageView f78362d;
+
     /* renamed from: e */
-    ByteBuffer mo24160e();
+    public ub4 f78363e;
 
-    float getBlurAngle();
+    /* renamed from: f */
+    public C1603ub f78364f;
 
-    float getBlurExcludeBlurSize();
+    /* renamed from: h */
+    public C1603ub f78365h;
 
-    PointF getBlurExcludePoint();
+    /* renamed from: n */
+    public TextView f78366n;
 
-    float getBlurExcludeSize();
+    /* renamed from: r */
+    public AbstractC1224e f78367r;
 
-    int getBlurType();
+    /* renamed from: s */
+    public String f78368s;
 
-    float getContrastValue();
+    /* renamed from: w */
+    public float f78369w;
 
-    float getEnhanceValue();
+    /* renamed from: x */
+    public ValueAnimator f78370x;
 
-    float getExposureValue();
+    /* renamed from: y */
+    public C0973k8 f78371y;
 
-    float getFadeValue();
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Type inference failed for: r3v0, types: [android.widget.FrameLayout] */
+    /* JADX WARN: Type inference failed for: r3v1, types: [android.view.View] */
+    /* JADX WARN: Type inference failed for: r3v9, types: [android.view.View] */
+    /* renamed from: a */
+    public static void m30011a(FrameLayout frameLayout, FrameLayout frameLayout2, float[] fArr) {
+        float f = 0.0f;
+        float f2 = 0.0f;
+        while (frameLayout != frameLayout2) {
+            float y = frameLayout.getY() + f;
+            f2 += frameLayout.getX();
+            if (frameLayout instanceof ScrollView) {
+                y -= frameLayout.getScrollY();
+            }
+            f = y;
+            if (!(frameLayout.getParent() instanceof View)) {
+                break;
+            }
+            frameLayout = (View) frameLayout.getParent();
+            if (!(frameLayout instanceof ViewGroup)) {
+                return;
+            }
+        }
+        fArr[0] = f2 - frameLayout2.getPaddingLeft();
+        fArr[1] = f - frameLayout2.getPaddingTop();
+    }
 
-    float getGrainValue();
-
-    float getHighlightsValue();
-
-    float getSaturationValue();
-
-    float getShadowsValue();
-
-    float getSharpenValue();
-
-    float getSoftenSkinValue();
-
-    int getTintHighlightsColor();
-
-    float getTintHighlightsIntensityValue();
-
-    int getTintShadowsColor();
-
-    float getTintShadowsIntensityValue();
-
-    float getVignetteValue();
-
-    float getWarmthValue();
-
-    /* renamed from: i */
-    boolean mo24162i();
-
-    /* renamed from: j */
-    boolean mo24163j();
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(127.0f), TLObject.FLAG_30));
+    }
 }

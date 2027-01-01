@@ -1,74 +1,48 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class x66 extends lf7 {
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+import android.widget.TextView;
 
-    /* renamed from: l */
-    public final k5d f82741l;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class x66 extends AnimatorListenerAdapter {
 
-    /* renamed from: m */
-    public nz5 f82742m;
+    /* renamed from: a */
+    public final /* synthetic */ byte f84984a;
 
-    /* renamed from: n */
-    public k01 f82743n;
+    /* renamed from: b */
+    public final /* synthetic */ float f84985b;
 
-    public x66(k5d k5dVar) {
-        this.f82741l = k5dVar;
-        if (k5dVar.f35905a == null) {
-            k5dVar.f35905a = this;
-        } else {
-            wdb.m29485b("There is already a listener registered");
-            throw null;
+    /* renamed from: c */
+    public final /* synthetic */ y66 f84986c;
+
+    public /* synthetic */ x66(y66 y66Var, float f, byte b) {
+        this.f84984a = b;
+        this.f84986c = y66Var;
+        this.f84985b = f;
+    }
+
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        byte b = this.f84984a;
+        float f = this.f84985b;
+        y66 y66Var = this.f84986c;
+        switch (b) {
+            case 0:
+                TextView textView = y66Var.f88566f;
+                int m30898v0 = w7e.m30898v0(null, w7e.f81968s6, false);
+                int m30898v02 = w7e.m30898v0(null, w7e.f81705h6, false);
+                y66Var.f88570s = f;
+                textView.setTextColor(jk2.m13434f(f, m30898v0, m30898v02));
+                break;
+            default:
+                TextView textView2 = y66Var.f88564d;
+                int m30898v03 = w7e.m30898v0(null, w7e.f81968s6, false);
+                int m30898v04 = w7e.m30898v0(null, w7e.f81705h6, false);
+                y66Var.f88572x = f;
+                textView2.setTextColor(jk2.m13434f(f, m30898v03, m30898v04));
+                break;
         }
-    }
-
-    @Override // p000.lf7
-    /* renamed from: e */
-    public final void mo14836e() {
-        k5d k5dVar = this.f82741l;
-        k5dVar.f35906b = true;
-        k5dVar.f35908d = false;
-        k5dVar.f35907c = false;
-        k5dVar.f35913i.drainPermits();
-        k5dVar.m13748c();
-    }
-
-    @Override // p000.lf7
-    /* renamed from: f */
-    public final void mo14837f() {
-        this.f82741l.f35906b = false;
-    }
-
-    @Override // p000.lf7
-    /* renamed from: h */
-    public final void mo14839h(oo7 oo7Var) {
-        super.mo14839h(oo7Var);
-        this.f82742m = null;
-        this.f82743n = null;
-    }
-
-    /* renamed from: j */
-    public final void m30265j() {
-        nz5 nz5Var = this.f82742m;
-        k01 k01Var = this.f82743n;
-        if (nz5Var == null || k01Var == null) {
-            return;
-        }
-        super.mo14839h(k01Var);
-        m14835d(nz5Var, k01Var);
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder(64);
-        sb.append("LoaderInfo{");
-        sb.append(Integer.toHexString(System.identityHashCode(this)));
-        sb.append(" #0 : ");
-        Class<?> cls = this.f82741l.getClass();
-        sb.append(cls.getSimpleName());
-        sb.append("{");
-        sb.append(Integer.toHexString(System.identityHashCode(cls)));
-        sb.append("}}");
-        return sb.toString();
     }
 }

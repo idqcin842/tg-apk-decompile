@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_webPageAttributeStarGiftAuction;
 .super Lorg/telegram/tgnet/TLRPC$WebPageAttribute;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -98,7 +98,7 @@
 
     .line 20
     .line 21
-    iget-object p1, p1, Lorg/telegram/tgnet/tl/TL_stars$StarGift;->background:Lorg/telegram/tgnet/tl/TL_stars$TL_starGiftBackground;
+    iget-object p1, p1, Lorg/telegram/tgnet/tl/TL_stars$StarGift;->background:Lafc;
 
     .line 22
     .line 23
@@ -106,7 +106,7 @@
 
     .line 24
     .line 25
-    iget p2, p1, Lorg/telegram/tgnet/tl/TL_stars$TL_starGiftBackground;->center_color:I
+    iget p2, p1, Lafc;->center_color:I
 
     .line 26
     .line 27
@@ -114,7 +114,7 @@
 
     .line 28
     .line 29
-    iget p2, p1, Lorg/telegram/tgnet/tl/TL_stars$TL_starGiftBackground;->edge_color:I
+    iget p2, p1, Lafc;->edge_color:I
 
     .line 30
     .line 31
@@ -122,7 +122,7 @@
 
     .line 32
     .line 33
-    iget p1, p1, Lorg/telegram/tgnet/tl/TL_stars$TL_starGiftBackground;->text_color:I
+    iget p1, p1, Lafc;->text_color:I
 
     .line 34
     .line 35

@@ -1,25 +1,44 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class h39 {
+import org.telegram.messenger.ImageReceiver;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class h39 {
 
     /* renamed from: a */
-    public final /* synthetic */ ds6 f25775a;
+    public ImageReceiver f25520a;
 
     /* renamed from: b */
-    public final /* synthetic */ int f25776b;
+    public int f25521b;
 
     /* renamed from: c */
-    public final /* synthetic */ int f25777c;
+    public float f25522c;
 
     /* renamed from: d */
-    public final /* synthetic */ boolean f25778d;
+    public float f25523d;
 
-    public /* synthetic */ h39(ds6 ds6Var, int i, int i2, boolean z) {
-        this.f25775a = ds6Var;
-        this.f25776b = i;
-        this.f25777c = i2;
-        this.f25778d = z;
-    }
+    /* renamed from: e */
+    public float f25524e;
+
+    /* renamed from: f */
+    public float f25525f;
+
+    /* renamed from: g */
+    public float f25526g;
+
+    /* renamed from: h */
+    public float f25527h;
+
+    /* renamed from: i */
+    public float f25528i;
+
+    /* renamed from: j */
+    public float f25529j;
+
+    /* renamed from: k */
+    public boolean f25530k;
+
+    /* renamed from: l */
+    public float f25531l;
 }

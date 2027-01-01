@@ -1,228 +1,228 @@
 .class public Lorg/telegram/ui/ActionBar/ActionBarLayout;
 .super Landroid/widget/FrameLayout;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljh5;
-.implements Lqg4;
+.implements Lrj5;
+.implements Lji4;
 
 
 # static fields
-.field public static v1:Landroid/graphics/drawable/Drawable;
+.field public static A1:Landroid/graphics/Paint;
 
-.field public static w1:Landroid/graphics/drawable/Drawable;
+.field public static y1:Landroid/graphics/drawable/Drawable;
 
-.field public static x1:Landroid/graphics/Paint;
+.field public static z1:Landroid/graphics/drawable/Drawable;
 
 
 # instance fields
 .field public A0:Z
 
-.field public B0:Z
+.field public B0:I
 
-.field public C0:J
+.field public C0:Z
 
 .field public D0:Z
 
-.field public E:Lorg/telegram/ui/ActionBar/a;
+.field public E0:Z
 
-.field public E0:I
+.field public F0:J
 
-.field public F:Lxu0;
+.field public G0:Z
 
-.field public F0:Ljava/lang/Runnable;
+.field public H:Lorg/telegram/ui/ActionBar/a;
 
-.field public G:Ltu0;
+.field public H0:I
 
-.field public G0:Ljava/lang/Runnable;
+.field public I:Lmv0;
 
-.field public H:Lj6;
+.field public I0:Ljava/lang/Runnable;
 
-.field public H0:Z
+.field public J:Liv0;
 
-.field public I:Lorg/telegram/ui/ActionBar/e;
+.field public J0:Ljava/lang/Runnable;
 
-.field public I0:Landroid/view/View;
+.field public K:Li6;
 
-.field public J:Lorg/telegram/ui/ActionBar/e;
+.field public K0:Z
 
-.field public J0:Z
+.field public L:Lorg/telegram/ui/ActionBar/e;
 
-.field public K:Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;
+.field public L0:Landroid/view/View;
 
-.field public K0:Lk6;
+.field public M:Lorg/telegram/ui/ActionBar/e;
 
-.field public L:Landroid/animation/AnimatorSet;
+.field public M0:Z
 
-.field public L0:F
+.field public N:Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;
 
-.field public final M:Landroid/view/animation/DecelerateInterpolator;
+.field public N0:Lj6;
 
-.field public M0:J
+.field public O:Landroid/animation/AnimatorSet;
 
-.field public final N:Landroid/view/animation/OvershootInterpolator;
+.field public O0:F
 
-.field public N0:Ljava/lang/String;
+.field public final P:Landroid/view/animation/DecelerateInterpolator;
 
-.field public final O:Landroid/view/animation/AccelerateDecelerateInterpolator;
+.field public P0:J
 
-.field public O0:I
+.field public final Q:Landroid/view/animation/OvershootInterpolator;
 
-.field public P:F
+.field public Q0:Ljava/lang/String;
 
-.field public P0:Lyv5;
+.field public final R:Landroid/view/animation/AccelerateDecelerateInterpolator;
 
-.field public Q:Z
+.field public R0:I
 
-.field public Q0:Lfh5;
+.field public S:F
 
-.field public R:Z
+.field public S0:Ljy5;
 
-.field public final R0:Landroid/app/Activity;
+.field public T:Z
 
-.field public S:I
-
-.field public final S0:Z
-
-.field public T:I
-
-.field public T0:Z
+.field public T0:Lnj5;
 
 .field public U:Z
 
-.field public U0:Z
+.field public final U0:Landroid/app/Activity;
 
-.field public V:Landroid/view/VelocityTracker;
+.field public V:I
 
-.field public V0:Ljava/util/List;
+.field public final V0:Z
 
-.field public W:Z
+.field public W:I
 
-.field public W0:Ljava/util/List;
+.field public W0:Z
 
-.field public final X0:Landroid/graphics/Rect;
+.field public X0:Z
 
-.field public Y0:Z
+.field public Y0:Ljava/util/List;
 
-.field public Z0:Ljava/lang/Runnable;
+.field public Z0:Ljava/util/List;
 
 .field public a:Z
 
 .field public a0:Z
 
-.field public a1:I
+.field public final a1:Landroid/graphics/Rect;
 
 .field public b:Z
 
-.field public b0:Z
+.field public b0:Landroid/view/VelocityTracker;
 
 .field public b1:Z
 
 .field public c:Landroid/view/Window;
 
-.field public final c0:Ljava/util/ArrayList;
+.field public c0:Z
 
-.field private final c1:Landroid/graphics/Path;
+.field public c1:Ljava/lang/Runnable;
 
 .field public d:Ljava/lang/Runnable;
 
-.field public final d0:Ljava/util/ArrayList;
+.field public d0:Z
 
-.field public final d1:[F
+.field public d1:I
 
 .field public e:Ljava/lang/Runnable;
 
-.field public final e0:Lhh5;
+.field public e0:Z
 
 .field public e1:Z
 
 .field public f:Z
 
-.field public f0:Lvz6;
+.field public final f0:Ljava/util/ArrayList;
 
-.field public final f1:[I
+.field private final f1:Landroid/graphics/Path;
 
-.field public g0:Lvz6;
+.field public final g0:Ljava/util/ArrayList;
 
-.field public g1:Z
+.field public final g1:[F
 
 .field public h:Z
 
-.field public h0:Lqr1;
+.field public final h0:Lpj5;
 
-.field public h1:I
+.field public h1:Z
 
-.field public final i0:Ljava/util/ArrayList;
+.field public i0:Li17;
 
-.field public final i1:Lsm;
+.field public final i1:[I
 
-.field public j0:Ljava/util/ArrayList;
+.field public j0:Li17;
 
 .field public j1:Z
 
-.field public final k0:Ljava/util/ArrayList;
+.field public k0:Lbh6;
 
-.field public k1:Z
+.field public k1:I
 
-.field public l0:[I
+.field public final l0:Ljava/util/ArrayList;
 
-.field public l1:Z
+.field public final l1:Lln;
 
-.field public m0:[I
+.field public m0:Ljava/util/ArrayList;
 
-.field public m1:F
+.field public m1:Z
 
 .field public n:Z
 
-.field public n0:[I
+.field public final n0:Ljava/util/ArrayList;
 
 .field public n1:Z
 
 .field public o0:[I
 
-.field public o1:Landroid/animation/AnimatorSet;
+.field public o1:Z
 
-.field public p0:I
+.field public p0:[I
 
-.field public final p1:Lh6;
+.field public p1:F
 
-.field public q0:Ltr1;
+.field public q0:[I
 
 .field public q1:Z
 
 .field public r:Landroid/graphics/drawable/ColorDrawable;
 
-.field public r0:Landroid/animation/AnimatorSet;
+.field public r0:[I
 
-.field public r1:I
+.field public r1:Landroid/animation/AnimatorSet;
 
 .field public s:Lorg/telegram/ui/ActionBar/b;
 
-.field public final s0:Lao;
+.field public s0:I
 
-.field public s1:Lkzc;
+.field public final s1:Lg6;
 
-.field public t0:F
+.field public t0:Lnr1;
 
-.field public t1:Lxm5;
+.field public t1:Z
 
-.field public u0:Z
+.field public u0:Landroid/animation/AnimatorSet;
 
-.field public u1:Lxm5;
+.field public u1:I
 
-.field public v0:Lfkb;
+.field public final v0:Lvo;
+
+.field public v1:Loof;
 
 .field public w:Lorg/telegram/ui/ActionBar/b;
 
-.field public w0:Z
+.field public w0:F
+
+.field public w1:Llp5;
 
 .field public x:Lorg/telegram/ui/ActionBar/b;
 
 .field public x0:Z
 
-.field public y:Lqm3;
+.field public x1:Llp5;
 
-.field public y0:I
+.field public y:Lfo3;
+
+.field public y0:Lv7e;
 
 .field public z0:Z
 
@@ -250,7 +250,7 @@
     .line 9
     .line 10
     .line 11
-    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->M:Landroid/view/animation/DecelerateInterpolator;
+    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->P:Landroid/view/animation/DecelerateInterpolator;
 
     .line 12
     .line 13
@@ -268,7 +268,7 @@
     .line 19
     .line 20
     .line 21
-    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->N:Landroid/view/animation/OvershootInterpolator;
+    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Q:Landroid/view/animation/OvershootInterpolator;
 
     .line 22
     .line 23
@@ -281,7 +281,7 @@
     .line 26
     .line 27
     .line 28
-    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->O:Landroid/view/animation/AccelerateDecelerateInterpolator;
+    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R:Landroid/view/animation/AccelerateDecelerateInterpolator;
 
     .line 29
     .line 30
@@ -294,7 +294,7 @@
     .line 33
     .line 34
     .line 35
-    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->c0:Ljava/util/ArrayList;
+    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->f0:Ljava/util/ArrayList;
 
     .line 36
     .line 37
@@ -307,15 +307,15 @@
     .line 40
     .line 41
     .line 42
-    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d0:Ljava/util/ArrayList;
+    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->g0:Ljava/util/ArrayList;
 
     .line 43
     .line 44
-    new-instance v0, Lhh5;
+    new-instance v0, Lpj5;
 
     .line 45
     .line 46
-    invoke-direct {v0}, Lhh5;-><init>()V
+    invoke-direct {v0}, Lpj5;-><init>()V
 
     .line 47
     .line 48
@@ -329,31 +329,31 @@
     .line 52
     .line 53
     .line 54
-    iput-object v1, v0, Lhh5;->b:Ljava/lang/Object;
+    iput-object v1, v0, Lpj5;->b:Ljava/lang/Object;
 
     .line 55
     .line 56
-    sget v2, Lgkb;->rb:I
+    sget v2, Lw7e;->lb:I
 
     .line 57
     .line 58
-    sget v3, Lgkb;->ub:I
+    sget v3, Lw7e;->ob:I
 
     .line 59
     .line 60
-    sget v4, Lgkb;->vb:I
+    sget v4, Lw7e;->pb:I
 
     .line 61
     .line 62
-    sget v5, Lgkb;->wb:I
+    sget v5, Lw7e;->qb:I
 
     .line 63
     .line 64
-    sget v6, Lgkb;->Rc:I
+    sget v6, Lw7e;->Lc:I
 
     .line 65
     .line 66
-    sget v7, Lgkb;->tb:I
+    sget v7, Lw7e;->nb:I
 
     .line 67
     .line 68
@@ -365,11 +365,11 @@
     move-result-object v1
 
     .line 72
-    iput-object v1, v0, Lhh5;->c:Ljava/lang/Object;
+    iput-object v1, v0, Lpj5;->c:Ljava/lang/Object;
 
     .line 73
     .line 74
-    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e0:Lhh5;
+    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->h0:Lpj5;
 
     .line 75
     .line 76
@@ -382,7 +382,7 @@
     .line 79
     .line 80
     .line 81
-    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->i0:Ljava/util/ArrayList;
+    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->l0:Ljava/util/ArrayList;
 
     .line 82
     .line 83
@@ -395,23 +395,23 @@
     .line 86
     .line 87
     .line 88
-    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->k0:Ljava/util/ArrayList;
+    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->n0:Ljava/util/ArrayList;
 
     .line 89
     .line 90
-    new-instance v0, Lao;
+    new-instance v0, Lvo;
 
     .line 91
     .line 92
     const/4 v1, 0x0
 
     .line 93
-    invoke-direct {v0, v1}, Lao;-><init>([I)V
+    invoke-direct {v0, v1}, Lvo;-><init>([I)V
 
     .line 94
     .line 95
     .line 96
-    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s0:Lao;
+    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->v0:Lvo;
 
     .line 97
     .line 98
@@ -424,14 +424,14 @@
     .line 101
     .line 102
     .line 103
-    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->X0:Landroid/graphics/Rect;
+    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a1:Landroid/graphics/Rect;
 
     .line 104
     .line 105
     const/4 v0, -0x1
 
     .line 106
-    iput v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a1:I
+    iput v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d1:I
 
     .line 107
     .line 108
@@ -444,7 +444,7 @@
     .line 111
     .line 112
     .line 113
-    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->c1:Landroid/graphics/Path;
+    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->f1:Landroid/graphics/Path;
 
     .line 114
     .line 115
@@ -456,187 +456,184 @@
 
     .line 118
     .line 119
-    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d1:[F
+    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->g1:[F
 
     .line 120
     .line 121
     const/4 v0, 0x2
 
     .line 122
-    new-array v0, v0, [I
+    new-array v1, v0, [I
 
     .line 123
     .line 124
-    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->f1:[I
+    iput-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->i1:[I
 
     .line 125
     .line 126
-    new-instance v0, Lsm;
+    new-instance v1, Lln;
 
     .line 127
     .line 128
-    const-wide/16 v1, 0x118
+    const-wide/16 v2, 0x118
 
     .line 129
     .line 130
-    sget-object v3, Ld03;->h:Ld03;
+    sget-object v4, Lb03;->h:Lb03;
 
     .line 131
     .line 132
-    invoke-direct {v0, v1, v2, p0, v3}, Lsm;-><init>(JLandroid/view/View;Landroid/view/animation/Interpolator;)V
+    invoke-direct {v1, v2, v3, p0, v4}, Lln;-><init>(JLandroid/view/View;Landroid/view/animation/Interpolator;)V
 
     .line 133
     .line 134
     .line 135
-    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->i1:Lsm;
+    iput-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->l1:Lln;
 
     .line 136
     .line 137
-    new-instance v0, Ljava/util/ArrayList;
+    new-instance v1, Ljava/util/ArrayList;
 
     .line 138
     .line 139
-    new-instance v0, Lh6;
+    new-instance v1, Lg6;
 
     .line 140
     .line 141
-    const/4 v1, 0x3
+    invoke-direct {v1, p0, v0}, Lg6;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;B)V
 
     .line 142
-    invoke-direct {v0, p0, v1}, Lh6;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;B)V
-
     .line 143
     .line 144
+    iput-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s1:Lg6;
+
     .line 145
-    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->p1:Lh6;
-
     .line 146
+    sget-object v0, Llp5;->e:Llp5;
+
     .line 147
-    sget-object v0, Lxm5;->e:Lxm5;
-
     .line 148
+    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w1:Llp5;
+
     .line 149
-    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->t1:Lxm5;
-
     .line 150
-    .line 151
-    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->u1:Lxm5;
+    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->x1:Llp5;
 
+    .line 151
     .line 152
-    .line 153
     check-cast p1, Landroid/app/Activity;
 
+    .line 153
     .line 154
+    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U0:Landroid/app/Activity;
+
     .line 155
-    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R0:Landroid/app/Activity;
-
     .line 156
+    iput-boolean p2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Z
+
     .line 157
-    iput-boolean p2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->S0:Z
-
     .line 158
-    .line 159
-    sget-object p1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w1:Landroid/graphics/drawable/Drawable;
+    sget-object p1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->z1:Landroid/graphics/drawable/Drawable;
 
+    .line 159
     .line 160
-    .line 161
     if-nez p1, :cond_0
 
+    .line 161
     .line 162
-    .line 163
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
+    .line 163
     .line 164
     .line 165
-    .line 166
     move-result-object p1
+
+    .line 166
+    const p2, 0x7f08038e
 
     .line 167
-    const p2, 0x7f08038b
-
     .line 168
     .line 169
-    .line 170
     invoke-virtual {p1, p2}, Landroid/content/res/Resources;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
+    .line 170
     .line 171
     .line 172
-    .line 173
     move-result-object p1
+
+    .line 173
+    sput-object p1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->z1:Landroid/graphics/drawable/Drawable;
 
     .line 174
-    sput-object p1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w1:Landroid/graphics/drawable/Drawable;
-
     .line 175
-    .line 176
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
+    .line 176
     .line 177
     .line 178
-    .line 179
     move-result-object p1
+
+    .line 179
+    const p2, 0x7f08020e
 
     .line 180
-    const p2, 0x7f08020b
-
     .line 181
     .line 182
-    .line 183
     invoke-virtual {p1, p2}, Landroid/content/res/Resources;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
+    .line 183
     .line 184
     .line 185
-    .line 186
     move-result-object p1
 
-    .line 187
+    .line 186
     invoke-virtual {p1}, Landroid/graphics/drawable/Drawable;->mutate()Landroid/graphics/drawable/Drawable;
 
+    .line 187
     .line 188
     .line 189
-    .line 190
     move-result-object p1
 
-    .line 191
-    sput-object p1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->v1:Landroid/graphics/drawable/Drawable;
+    .line 190
+    sput-object p1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->y1:Landroid/graphics/drawable/Drawable;
 
+    .line 191
     .line 192
-    .line 193
     new-instance p1, Landroid/graphics/Paint;
 
+    .line 193
     .line 194
-    .line 195
     invoke-direct {p1}, Landroid/graphics/Paint;-><init>()V
 
+    .line 195
     .line 196
     .line 197
+    sput-object p1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->A1:Landroid/graphics/Paint;
+
     .line 198
-    sput-object p1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->x1:Landroid/graphics/Paint;
-
     .line 199
-    .line 200
     :cond_0
-    new-instance p1, Lm0;
+    new-instance p1, Ll0;
 
+    .line 200
     .line 201
-    .line 202
     const/4 p2, 0x1
 
-    .line 203
-    invoke-direct {p1, p0, p2}, Lm0;-><init>(Ljava/lang/Object;B)V
+    .line 202
+    invoke-direct {p1, p0, p2}, Ll0;-><init>(Ljava/lang/Object;B)V
 
+    .line 203
     .line 204
     .line 205
+    sget-object p2, Lu2f;->a:Ljava/util/WeakHashMap;
+
     .line 206
-    sget-object p2, Lmdc;->a:Ljava/util/WeakHashMap;
-
     .line 207
-    .line 208
-    invoke-static {p0, p1}, Ledc;->i(Landroid/view/View;Lzo7;)V
+    invoke-static {p0, p1}, Lm2f;->i(Landroid/view/View;Lar7;)V
 
+    .line 208
     .line 209
     .line 210
-    .line 211
     return-void
 .end method
 
@@ -644,7 +641,7 @@
     .locals 2
 
     .line 1
-    instance-of v0, p1, Lqg4;
+    instance-of v0, p1, Lji4;
 
     .line 2
     .line 3
@@ -655,11 +652,11 @@
     move-object v0, p1
 
     .line 6
-    check-cast v0, Lqg4;
+    check-cast v0, Lji4;
 
     .line 7
     .line 8
-    invoke-interface {v0}, Lqg4;->E()Ljava/util/List;
+    invoke-interface {v0}, Lji4;->J()Ljava/util/List;
 
     .line 9
     .line 10
@@ -725,6 +722,132 @@
     return-void
 .end method
 
+.method public static f(FII)I
+    .locals 4
+
+    .line 1
+    invoke-static {p1}, Landroid/graphics/Color;->alpha(I)I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    invoke-static {p2}, Landroid/graphics/Color;->alpha(I)I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v1
+
+    .line 9
+    int-to-float v2, v0
+
+    .line 10
+    sub-int v3, v1, v0
+
+    .line 11
+    .line 12
+    int-to-float v3, v3
+
+    .line 13
+    mul-float/2addr v3, p0
+
+    .line 14
+    add-float/2addr v3, v2
+
+    .line 15
+    if-eq v0, v1, :cond_0
+
+    .line 16
+    .line 17
+    const/4 v0, 0x0
+
+    .line 18
+    cmpg-float v2, v3, v0
+
+    .line 19
+    .line 20
+    if-lez v2, :cond_0
+
+    .line 21
+    .line 22
+    int-to-float v1, v1
+
+    .line 23
+    mul-float/2addr v1, p0
+
+    .line 24
+    div-float/2addr v1, v3
+
+    .line 25
+    const/high16 p0, 0x3f800000    # 1.0f
+
+    .line 26
+    .line 27
+    invoke-static {v1, p0, v0}, Lorg/telegram/messenger/Utilities;->i(FFF)F
+
+    .line 28
+    .line 29
+    .line 30
+    move-result p0
+
+    .line 31
+    invoke-static {p0, p1, p2}, Ljk2;->f(FII)I
+
+    .line 32
+    .line 33
+    .line 34
+    move-result p0
+
+    .line 35
+    invoke-static {v3}, Ljava/lang/Math;->round(F)I
+
+    .line 36
+    .line 37
+    .line 38
+    move-result p1
+
+    .line 39
+    const/16 p2, 0xff
+
+    .line 40
+    .line 41
+    const/4 v0, 0x0
+
+    .line 42
+    invoke-static {p1, p2, v0}, Lorg/telegram/messenger/Utilities;->j(III)I
+
+    .line 43
+    .line 44
+    .line 45
+    move-result p1
+
+    .line 46
+    invoke-static {p0, p1}, Ljk2;->p(II)I
+
+    .line 47
+    .line 48
+    .line 49
+    move-result p0
+
+    .line 50
+    return p0
+
+    .line 51
+    :cond_0
+    invoke-static {p0, p1, p2}, Ljk2;->f(FII)I
+
+    .line 52
+    .line 53
+    .line 54
+    move-result p0
+
+    .line 55
+    return p0
+.end method
+
 .method public static r(Landroid/view/ViewGroup;FF)Landroid/view/View;
     .locals 6
 
@@ -765,7 +888,7 @@
 
     .line 17
     .line 18
-    sget-object v3, Lnl;->Q:Landroid/graphics/Rect;
+    sget-object v3, Lgm;->Q:Landroid/graphics/Rect;
 
     .line 19
     .line 20
@@ -879,7 +1002,7 @@
     .locals 3
 
     .line 1
-    sget v0, Lgkb;->g5:I
+    sget v0, Lw7e;->a5:I
 
     .line 2
     .line 3
@@ -890,7 +1013,7 @@
 
     .line 5
     .line 6
-    sget v0, Lgkb;->Rc:I
+    sget v0, Lw7e;->Lc:I
 
     .line 7
     .line 8
@@ -898,7 +1021,7 @@
 
     .line 9
     .line 10
-    sget v0, Lgkb;->Ie:I
+    sget v0, Lw7e;->Ce:I
 
     .line 11
     .line 12
@@ -906,7 +1029,7 @@
 
     .line 13
     .line 14
-    sget v0, Lgkb;->ub:I
+    sget v0, Lw7e;->ob:I
 
     .line 15
     .line 16
@@ -917,7 +1040,7 @@
 
     .line 18
     .line 19
-    sget v0, Lgkb;->vb:I
+    sget v0, Lw7e;->pb:I
 
     .line 20
     .line 21
@@ -925,7 +1048,7 @@
 
     .line 22
     .line 23
-    sget v0, Lgkb;->wb:I
+    sget v0, Lw7e;->qb:I
 
     .line 24
     .line 25
@@ -933,7 +1056,7 @@
 
     .line 26
     .line 27
-    sget v0, Lgkb;->Ee:I
+    sget v0, Lw7e;->ye:I
 
     .line 28
     .line 29
@@ -941,7 +1064,7 @@
 
     .line 30
     .line 31
-    sget v0, Lgkb;->Fe:I
+    sget v0, Lw7e;->ze:I
 
     .line 32
     .line 33
@@ -949,7 +1072,7 @@
 
     .line 34
     .line 35
-    sget v0, Lgkb;->Ge:I
+    sget v0, Lw7e;->Ae:I
 
     .line 36
     .line 37
@@ -957,7 +1080,7 @@
 
     .line 38
     .line 39
-    sget v0, Lgkb;->He:I
+    sget v0, Lw7e;->Be:I
 
     .line 40
     .line 41
@@ -990,7 +1113,7 @@
     .locals 1
 
     .line 1
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->k1:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->n1:Z
 
     .line 2
     .line 3
@@ -998,7 +1121,7 @@
 
     .line 4
     .line 5
-    iget-boolean p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->l1:Z
+    iget-boolean p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->o1:Z
 
     .line 6
     .line 7
@@ -1027,7 +1150,7 @@
 
     .line 2
     :goto_0
-    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 3
     .line 4
@@ -1043,7 +1166,7 @@
 
     .line 9
     .line 10
-    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 11
     .line 12
@@ -1072,7 +1195,7 @@
     .line 23
     .line 24
     :try_start_0
-    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 25
     .line 26
@@ -1102,7 +1225,7 @@
     move-exception v1
 
     .line 37
-    invoke-static {v1}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v1}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 38
     .line 39
@@ -1124,7 +1247,7 @@
     .locals 2
 
     .line 1
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H()V
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->G()V
 
     .line 2
     .line 3
@@ -1145,7 +1268,7 @@
 
     .line 11
     .line 12
-    invoke-static {v0}, Lnl;->r(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 13
     .line 14
@@ -1155,7 +1278,7 @@
     .line 16
     .line 17
     :cond_0
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L:Landroid/animation/AnimatorSet;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->O:Landroid/animation/AnimatorSet;
 
     .line 18
     .line 19
@@ -1173,12 +1296,12 @@
     .line 25
     .line 26
     :cond_1
-    iput-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L:Landroid/animation/AnimatorSet;
+    iput-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->O:Landroid/animation/AnimatorSet;
 
     .line 27
     .line 28
     :cond_2
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K0:Lk6;
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->N0:Lj6;
 
     .line 29
     .line 30
@@ -1186,12 +1309,12 @@
 
     .line 31
     .line 32
-    invoke-static {p1}, Lnl;->r(Ljava/lang/Runnable;)V
+    invoke-static {p1}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 33
     .line 34
     .line 35
-    iput-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K0:Lk6;
+    iput-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->N0:Lj6;
 
     .line 36
     .line 37
@@ -1262,89 +1385,11 @@
     return-void
 .end method
 
-.method public final E()Ljava/util/List;
-    .locals 2
-
-    .line 1
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->getLastFragment()Lorg/telegram/ui/ActionBar/e;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    if-eqz p0, :cond_1
-
-    .line 6
-    .line 7
-    new-instance v0, Ljava/util/ArrayList;
-
-    .line 8
-    .line 9
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
-
-    .line 10
-    .line 11
-    .line 12
-    instance-of v1, p0, Lqg4;
-
-    .line 13
-    .line 14
-    if-eqz v1, :cond_0
-
-    .line 15
-    .line 16
-    move-object v1, p0
-
-    .line 17
-    check-cast v1, Lqg4;
-
-    .line 18
-    .line 19
-    invoke-interface {v1}, Lqg4;->E()Ljava/util/List;
-
-    .line 20
-    .line 21
-    .line 22
-    move-result-object v1
-
-    .line 23
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
-
-    .line 24
-    .line 25
-    .line 26
-    :cond_0
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getFragmentView()Landroid/view/View;
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-object p0
-
-    .line 30
-    invoke-static {v0, p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->C(Ljava/util/ArrayList;Landroid/view/View;)V
-
-    .line 31
-    .line 32
-    .line 33
-    return-object v0
-
-    .line 34
-    :cond_1
-    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
-
-    .line 35
-    .line 36
-    return-object p0
-.end method
-
-.method public final F()V
+.method public final E()V
     .locals 4
 
     .line 1
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b0:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e0:Z
 
     .line 2
     .line 3
@@ -1352,7 +1397,7 @@
 
     .line 4
     .line 5
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U:Z
 
     .line 6
     .line 7
@@ -1360,7 +1405,7 @@
 
     .line 8
     .line 9
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->g()Z
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->h()Z
 
     .line 10
     .line 11
@@ -1372,7 +1417,7 @@
 
     .line 14
     .line 15
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 16
     .line 17
@@ -1388,7 +1433,7 @@
 
     .line 22
     .line 23
-    sget-object v0, Lf75;->f0:Lf75;
+    sget-object v0, Laa5;->i0:Laa5;
 
     .line 24
     .line 25
@@ -1399,7 +1444,7 @@
 
     .line 27
     .line 28
-    iget-boolean v2, v0, Lf75;->y:Z
+    iget-boolean v2, v0, Laa5;->y:Z
 
     .line 29
     .line 30
@@ -1407,7 +1452,7 @@
 
     .line 31
     .line 32
-    invoke-virtual {v0, v1}, Lf75;->f(Z)V
+    invoke-virtual {v0, v1}, Laa5;->f(Z)V
 
     .line 33
     .line 34
@@ -1431,7 +1476,7 @@
 
     .line 42
     .line 43
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->E:Lorg/telegram/ui/ActionBar/a;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H:Lorg/telegram/ui/ActionBar/a;
 
     .line 44
     .line 45
@@ -1439,7 +1484,7 @@
 
     .line 46
     .line 47
-    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/a;->C()Z
+    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/a;->E()Z
 
     .line 48
     .line 49
@@ -1451,11 +1496,11 @@
 
     .line 52
     .line 53
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->E:Lorg/telegram/ui/ActionBar/a;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H:Lorg/telegram/ui/ActionBar/a;
 
     .line 54
     .line 55
-    iget-boolean v3, v0, Lorg/telegram/ui/ActionBar/a;->o0:Z
+    iget-boolean v3, v0, Lorg/telegram/ui/ActionBar/a;->r0:Z
 
     .line 56
     .line 57
@@ -1463,7 +1508,7 @@
 
     .line 58
     .line 59
-    invoke-virtual {v0, v2}, Lorg/telegram/ui/ActionBar/a;->r(Z)V
+    invoke-virtual {v0, v2}, Lorg/telegram/ui/ActionBar/a;->t(Z)V
 
     .line 60
     .line 61
@@ -1472,11 +1517,11 @@
 
     .line 63
     :cond_1
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 64
     .line 65
-    invoke-static {v2, v0}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v2, v0}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 66
     .line 67
@@ -1500,7 +1545,7 @@
 
     .line 76
     .line 77
-    iget-object v0, v0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
+    iget-object v0, v0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
 
     .line 78
     .line 79
@@ -1508,7 +1553,7 @@
 
     .line 80
     .line 81
-    invoke-virtual {v0}, Ltha;->R()Z
+    invoke-virtual {v0}, Lgia;->S()Z
 
     .line 82
     .line 83
@@ -1521,7 +1566,7 @@
     .line 86
     .line 87
     :cond_2
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H:Lj6;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K:Li6;
 
     .line 88
     .line 89
@@ -1542,11 +1587,11 @@
     .line 96
     .line 97
     :cond_3
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 98
     .line 99
-    invoke-static {v2, v0}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v2, v0}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 100
     .line 101
@@ -1570,7 +1615,7 @@
 
     .line 110
     .line 111
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 112
     .line 113
@@ -1586,7 +1631,7 @@
 
     .line 118
     .line 119
-    invoke-virtual {p0, v2, v1}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->i(ZZ)V
+    invoke-virtual {p0, v2, v1}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->j(ZZ)V
 
     .line 120
     .line 121
@@ -1595,11 +1640,11 @@
     return-void
 .end method
 
-.method public final G(FF)Z
+.method public final F(FF)Z
     .locals 5
 
     .line 1
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a0:Z
 
     .line 2
     .line 3
@@ -1610,7 +1655,7 @@
 
     .line 5
     .line 6
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->o1:Landroid/animation/AnimatorSet;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->r1:Landroid/animation/AnimatorSet;
 
     .line 7
     .line 8
@@ -1626,11 +1671,11 @@
     const/4 v0, 0x0
 
     .line 14
-    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->o1:Landroid/animation/AnimatorSet;
+    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->r1:Landroid/animation/AnimatorSet;
 
     .line 15
     .line 16
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a0:Z
 
     .line 17
     .line 18
@@ -1639,7 +1684,7 @@
     .line 19
     .line 20
     :cond_0
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->k1:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->n1:Z
 
     .line 21
     .line 22
@@ -1647,7 +1692,7 @@
 
     .line 23
     .line 24
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->j1:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->m1:Z
 
     .line 25
     .line 26
@@ -1655,7 +1700,7 @@
 
     .line 27
     .line 28
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b0:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e0:Z
 
     .line 29
     .line 30
@@ -1663,7 +1708,7 @@
 
     .line 31
     .line 32
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U:Z
 
     .line 33
     .line 34
@@ -1671,7 +1716,7 @@
 
     .line 35
     .line 36
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->g()Z
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->h()Z
 
     .line 37
     .line 38
@@ -1683,7 +1728,7 @@
 
     .line 41
     .line 42
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 43
     .line 44
@@ -1714,7 +1759,7 @@
 
     .line 56
     .line 57
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H:Lj6;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K:Li6;
 
     .line 58
     .line 59
@@ -1735,11 +1780,11 @@
     .line 66
     .line 67
     :cond_1
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 68
     .line 69
-    invoke-static {v2, v0}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v2, v0}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 70
     .line 71
@@ -1763,7 +1808,7 @@
 
     .line 80
     .line 81
-    iget-object v3, v0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
+    iget-object v3, v0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
 
     .line 82
     .line 83
@@ -1771,7 +1816,7 @@
 
     .line 84
     .line 85
-    iget-object v4, v3, Ltha;->f0:Lcia;
+    iget-object v4, v3, Lgia;->i0:Lpia;
 
     .line 86
     .line 87
@@ -1779,7 +1824,7 @@
 
     .line 88
     .line 89
-    iget-boolean v4, v3, Ltha;->O:Z
+    iget-boolean v4, v3, Lgia;->R:Z
 
     .line 90
     .line 91
@@ -1787,7 +1832,7 @@
 
     .line 92
     .line 93
-    iget-boolean v3, v3, Ltha;->N:Z
+    iget-boolean v3, v3, Lgia;->Q:Z
 
     .line 94
     .line 95
@@ -1824,19 +1869,19 @@
 
     .line 109
     .line 110
-    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->l1:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->o1:Z
 
     .line 111
     .line 112
-    iput-boolean v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->k1:Z
+    iput-boolean v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->n1:Z
 
     .line 113
     .line 114
-    iput-boolean v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->j1:Z
+    iput-boolean v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->m1:Z
 
     .line 115
     .line 116
-    sget-object v3, Lnl;->q:Landroid/graphics/Point;
+    sget-object v3, Lgm;->q:Landroid/graphics/Point;
 
     .line 117
     .line 118
@@ -1866,11 +1911,11 @@
 
     .line 129
     :cond_4
-    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->n1:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->q1:Z
 
     .line 130
     .line 131
-    iput p2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->m1:F
+    iput p2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->p1:F
 
     .line 132
     .line 133
@@ -1879,7 +1924,7 @@
     .line 134
     .line 135
     .line 136
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R0:Landroid/app/Activity;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U0:Landroid/app/Activity;
 
     .line 137
     .line 138
@@ -1907,7 +1952,7 @@
     move-result-object p0
 
     .line 150
-    invoke-static {p0}, Lnl;->v1(Landroid/view/View;)V
+    invoke-static {p0}, Lgm;->x1(Landroid/view/View;)V
 
     .line 151
     .line 152
@@ -1925,11 +1970,11 @@
     return v1
 .end method
 
-.method public final H()V
+.method public final G()V
     .locals 4
 
     .line 1
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a0:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d0:Z
 
     .line 2
     .line 3
@@ -1937,7 +1982,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F0:Ljava/lang/Runnable;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I0:Ljava/lang/Runnable;
 
     .line 6
     .line 7
@@ -1945,7 +1990,7 @@
 
     .line 8
     .line 9
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L:Landroid/animation/AnimatorSet;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->O:Landroid/animation/AnimatorSet;
 
     .line 10
     .line 11
@@ -1956,7 +2001,7 @@
 
     .line 13
     .line 14
-    iput-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L:Landroid/animation/AnimatorSet;
+    iput-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->O:Landroid/animation/AnimatorSet;
 
     .line 15
     .line 16
@@ -1969,11 +2014,11 @@
     const/4 v0, 0x0
 
     .line 20
-    iput-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a0:Z
+    iput-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d0:Z
 
     .line 21
     .line 22
-    iput-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b0:Z
+    iput-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e0:Z
 
     .line 23
     .line 24
@@ -1981,23 +2026,23 @@
 
     .line 25
     .line 26
-    iput-wide v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->C0:J
+    iput-wide v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F0:J
 
     .line 27
     .line 28
-    iput-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I:Lorg/telegram/ui/ActionBar/e;
+    iput-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L:Lorg/telegram/ui/ActionBar/e;
 
     .line 29
     .line 30
-    iput-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->J:Lorg/telegram/ui/ActionBar/e;
+    iput-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->M:Lorg/telegram/ui/ActionBar/e;
 
     .line 31
     .line 32
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F0:Ljava/lang/Runnable;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I0:Ljava/lang/Runnable;
 
     .line 33
     .line 34
-    iput-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F0:Ljava/lang/Runnable;
+    iput-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I0:Ljava/lang/Runnable;
 
     .line 35
     .line 36
@@ -2011,12 +2056,12 @@
     .line 40
     .line 41
     :cond_1
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->f()V
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->g()V
 
     .line 42
     .line 43
     .line 44
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->f()V
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->g()V
 
     .line 45
     .line 46
@@ -2025,11 +2070,11 @@
     return-void
 .end method
 
-.method public final I()V
+.method public final H()V
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Z0:Ljava/lang/Runnable;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->c1:Ljava/lang/Runnable;
 
     .line 2
     .line 3
@@ -2043,7 +2088,7 @@
     .line 7
     .line 8
     :cond_0
-    invoke-static {}, Luj5;->z()Luj5;
+    invoke-static {}, Lem5;->z()Lem5;
 
     .line 9
     .line 10
@@ -2051,7 +2096,7 @@
     move-result-object v0
 
     .line 12
-    iget-object v0, v0, Luj5;->f:Ljava/util/ArrayList;
+    iget-object v0, v0, Lem5;->f:Ljava/util/ArrayList;
 
     .line 13
     .line 14
@@ -2082,11 +2127,11 @@
     move-result-object v3
 
     .line 26
-    check-cast v3, Lrm;
+    check-cast v3, Lkn;
 
     .line 27
     .line 28
-    iput v1, v3, Lrm;->z0:I
+    iput v1, v3, Lkn;->A0:I
 
     .line 29
     .line 30
@@ -2098,15 +2143,15 @@
 
     .line 33
     :cond_1
-    sget-boolean v0, Lcy0;->a:Z
+    sget-boolean v0, Luy0;->a:Z
 
     .line 34
     .line 35
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->p1:Lh6;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s1:Lg6;
 
     .line 36
     .line 37
-    invoke-static {p0}, Lnl;->r(Ljava/lang/Runnable;)V
+    invoke-static {p0}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 38
     .line 39
@@ -2115,7 +2160,7 @@
 
     .line 41
     .line 42
-    invoke-static {p0, v0, v1}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    invoke-static {p0, v0, v1}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 43
     .line 44
@@ -2123,11 +2168,11 @@
     return-void
 .end method
 
-.method public final J()V
+.method public final I()V
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 2
     .line 3
@@ -2176,11 +2221,89 @@
     return-void
 .end method
 
+.method public final J()Ljava/util/List;
+    .locals 2
+
+    .line 1
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->getLastFragment()Lorg/telegram/ui/ActionBar/e;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    if-eqz p0, :cond_1
+
+    .line 6
+    .line 7
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 8
+    .line 9
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 10
+    .line 11
+    .line 12
+    instance-of v1, p0, Lji4;
+
+    .line 13
+    .line 14
+    if-eqz v1, :cond_0
+
+    .line 15
+    .line 16
+    move-object v1, p0
+
+    .line 17
+    check-cast v1, Lji4;
+
+    .line 18
+    .line 19
+    invoke-interface {v1}, Lji4;->J()Ljava/util/List;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v1
+
+    .line 23
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+
+    .line 24
+    .line 25
+    .line 26
+    :cond_0
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getFragmentView()Landroid/view/View;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object p0
+
+    .line 30
+    invoke-static {v0, p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->C(Ljava/util/ArrayList;Landroid/view/View;)V
+
+    .line 31
+    .line 32
+    .line 33
+    return-object v0
+
+    .line 34
+    :cond_1
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
+
+    .line 35
+    .line 36
+    return-object p0
+.end method
+
 .method public final K()V
     .locals 3
 
     .line 1
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a0:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d0:Z
 
     .line 2
     .line 3
@@ -2188,7 +2311,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->G0:Ljava/lang/Runnable;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->J0:Ljava/lang/Runnable;
 
     .line 6
     .line 7
@@ -2199,11 +2322,11 @@
     const/4 v1, 0x0
 
     .line 10
-    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a0:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d0:Z
 
     .line 11
     .line 12
-    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b0:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e0:Z
 
     .line 13
     .line 14
@@ -2211,22 +2334,22 @@
 
     .line 15
     .line 16
-    iput-wide v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->C0:J
+    iput-wide v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F0:J
 
     .line 17
     .line 18
     const/4 v1, 0x0
 
     .line 19
-    iput-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I:Lorg/telegram/ui/ActionBar/e;
+    iput-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L:Lorg/telegram/ui/ActionBar/e;
 
     .line 20
     .line 21
-    iput-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->J:Lorg/telegram/ui/ActionBar/e;
+    iput-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->M:Lorg/telegram/ui/ActionBar/e;
 
     .line 22
     .line 23
-    iput-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->G0:Ljava/lang/Runnable;
+    iput-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->J0:Ljava/lang/Runnable;
 
     .line 24
     .line 25
@@ -2235,7 +2358,7 @@
     .line 26
     .line 27
     .line 28
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->f()V
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->g()V
 
     .line 29
     .line 30
@@ -2248,7 +2371,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 2
     .line 3
@@ -2264,14 +2387,14 @@
 
     .line 8
     .line 9
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 10
     .line 11
     const/4 v1, 0x1
 
     .line 12
-    invoke-static {v1, v0}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v1, v0}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 13
     .line 14
@@ -2289,7 +2412,7 @@
     .line 20
     .line 21
     :cond_0
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H:Lj6;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K:Li6;
 
     .line 22
     .line 23
@@ -2310,7 +2433,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 2
     .line 3
@@ -2326,14 +2449,14 @@
 
     .line 8
     .line 9
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 10
     .line 11
     const/4 v1, 0x1
 
     .line 12
-    invoke-static {v1, v0}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v1, v0}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 13
     .line 14
@@ -2351,7 +2474,7 @@
     .line 20
     .line 21
     :cond_0
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H:Lj6;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K:Li6;
 
     .line 22
     .line 23
@@ -2372,7 +2495,7 @@
     .locals 5
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 2
     .line 3
@@ -2404,15 +2527,15 @@
 
     .line 14
     .line 15
-    sget-boolean p1, Lcy0;->a:Z
+    sget-boolean p1, Luy0;->a:Z
 
     .line 16
     .line 17
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->p1:Lh6;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s1:Lg6;
 
     .line 18
     .line 19
-    invoke-static {p0}, Lnl;->r(Ljava/lang/Runnable;)V
+    invoke-static {p0}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 20
     .line 21
@@ -2421,7 +2544,7 @@
 
     .line 23
     .line 24
-    invoke-static {p0, v0, v1}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    invoke-static {p0, v0, v1}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 25
     .line 26
@@ -2430,11 +2553,11 @@
 
     .line 28
     :cond_0
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 29
     .line 30
-    invoke-static {v3, p1}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v3, p1}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 31
     .line 32
@@ -2461,12 +2584,12 @@
     .line 43
     .line 44
     .line 45
-    invoke-virtual {p1, v1}, Lorg/telegram/ui/ActionBar/e;->setParentLayout(Ljh5;)V
+    invoke-virtual {p1, v1}, Lorg/telegram/ui/ActionBar/e;->setParentLayout(Lrj5;)V
 
     .line 46
     .line 47
     .line 48
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 49
     .line 50
@@ -2486,7 +2609,7 @@
     .line 56
     .line 57
     .line 58
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I()V
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H()V
 
     .line 59
     .line 60
@@ -2535,7 +2658,7 @@
     .line 83
     .line 84
     :cond_1
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 85
     .line 86
@@ -2551,11 +2674,11 @@
 
     .line 91
     .line 92
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 93
     .line 94
-    invoke-static {v3, p1}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v3, p1}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 95
     .line 96
@@ -2571,7 +2694,7 @@
 
     .line 101
     .line 102
-    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->E:Lorg/telegram/ui/ActionBar/a;
+    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H:Lorg/telegram/ui/ActionBar/a;
 
     .line 103
     .line 104
@@ -2606,11 +2729,11 @@
 
     .line 119
     .line 120
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 121
     .line 122
-    invoke-static {v3, p1}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v3, p1}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 123
     .line 124
@@ -2627,11 +2750,11 @@
     .line 129
     .line 130
     .line 131
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 132
     .line 133
-    invoke-static {v2, p1}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v2, p1}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 134
     .line 135
@@ -2700,7 +2823,7 @@
 
     .line 168
     .line 169
-    iget-boolean v2, v0, Lorg/telegram/ui/ActionBar/a;->L:Z
+    iget-boolean v2, v0, Lorg/telegram/ui/ActionBar/a;->O:Z
 
     .line 170
     .line 171
@@ -2753,11 +2876,11 @@
     .line 193
     .line 194
     .line 195
-    iput-boolean v4, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R:Z
+    iput-boolean v4, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U:Z
 
     .line 196
     .line 197
-    iput-boolean v4, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U:Z
+    iput-boolean v4, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a0:Z
 
     .line 198
     .line 199
@@ -2803,7 +2926,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F:Lxu0;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I:Lmv0;
 
     .line 2
     .line 3
@@ -2844,7 +2967,7 @@
     move-result p2
 
     .line 22
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F:Lxu0;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I:Lmv0;
 
     .line 23
     .line 24
@@ -2867,7 +2990,7 @@
     move-result p2
 
     .line 33
-    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F:Lxu0;
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I:Lmv0;
 
     .line 34
     .line 35
@@ -2887,7 +3010,7 @@
     .line 41
     .line 42
     .line 43
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F:Lxu0;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I:Lmv0;
 
     .line 44
     .line 45
@@ -2912,14 +3035,14 @@
     const/4 v0, 0x0
 
     .line 2
-    iput-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Q:Z
+    iput-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->T:Z
 
     .line 3
     .line 4
     const/4 v1, 0x1
 
     .line 5
-    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U:Z
 
     .line 6
     .line 7
@@ -2932,18 +3055,18 @@
     .line 10
     .line 11
     .line 12
-    iput-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->W:Z
+    iput-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->c0:Z
 
     .line 13
     .line 14
-    iget-object v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 15
     .line 16
     const/4 v3, 0x2
 
     .line 17
-    invoke-static {v3, v2}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v3, v2}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 18
     .line 19
@@ -2963,7 +3086,7 @@
 
     .line 26
     .line 27
-    iget-object v4, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R0:Landroid/app/Activity;
+    iget-object v4, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U0:Landroid/app/Activity;
 
     .line 28
     .line 29
@@ -3003,20 +3126,20 @@
 
     .line 46
     .line 47
-    new-instance v5, Lg6;
+    new-instance v5, Lf6;
 
     .line 48
     .line 49
-    invoke-direct {v5, v2, v0}, Lg6;-><init>(Lorg/telegram/ui/ActionBar/e;B)V
+    invoke-direct {v5, v2, v0}, Lf6;-><init>(Lorg/telegram/ui/ActionBar/e;B)V
 
     .line 50
     .line 51
     .line 52
-    sget-object v6, Lmdc;->a:Ljava/util/WeakHashMap;
+    sget-object v6, Lu2f;->a:Ljava/util/WeakHashMap;
 
     .line 53
     .line 54
-    invoke-static {v4, v5}, Ledc;->i(Landroid/view/View;Lzo7;)V
+    invoke-static {v4, v5}, Lm2f;->i(Landroid/view/View;Lar7;)V
 
     .line 55
     .line 56
@@ -3071,7 +3194,7 @@
 
     .line 82
     .line 83
-    invoke-virtual {v2}, Lorg/telegram/ui/ActionBar/e;->getEdgeToEdgeSupportMode()Lso3;
+    invoke-virtual {v2}, Lorg/telegram/ui/ActionBar/e;->getEdgeToEdgeSupportMode()Lgq3;
 
     .line 84
     .line 85
@@ -3079,7 +3202,7 @@
     move-result-object v6
 
     .line 87
-    invoke-virtual {v5, v6}, Lorg/telegram/ui/ActionBar/b;->setShouldHandleBottomInsets(Lso3;)V
+    invoke-virtual {v5, v6}, Lorg/telegram/ui/ActionBar/b;->setShouldHandleBottomInsets(Lgq3;)V
 
     .line 88
     .line 89
@@ -3153,7 +3276,7 @@
 
     .line 124
     .line 125
-    iget-boolean v6, v5, Lorg/telegram/ui/ActionBar/a;->L:Z
+    iget-boolean v6, v5, Lorg/telegram/ui/ActionBar/a;->O:Z
 
     .line 126
     .line 127
@@ -3161,12 +3284,12 @@
 
     .line 128
     .line 129
-    invoke-static {v5}, Lnl;->D2(Landroid/view/View;)V
+    invoke-static {v5}, Lgm;->F2(Landroid/view/View;)V
 
     .line 130
     .line 131
     .line 132
-    iget-boolean v5, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->J0:Z
+    iget-boolean v5, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->M0:Z
 
     .line 133
     .line 134
@@ -3198,15 +3321,15 @@
     .line 147
     .line 148
     :cond_3
-    iget-object v5, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->N0:Ljava/lang/String;
+    iget-object v5, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Q0:Ljava/lang/String;
 
     .line 149
     .line 150
-    iget v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->O0:I
+    iget v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R0:I
 
     .line 151
     .line 152
-    iget-object v7, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->P0:Lyv5;
+    iget-object v7, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->S0:Ljy5;
 
     .line 153
     .line 154
@@ -3247,11 +3370,11 @@
 
     .line 172
     .line 173
-    sget v5, Lgkb;->d6:I
+    sget v5, Lw7e;->X5:I
 
     .line 174
     .line 175
-    invoke-static {v5, v6, v4}, Lelb;->h(ILckb;Landroid/view/View;)V
+    invoke-static {v5, v6, v4}, Lz8e;->h(ILs7e;Landroid/view/View;)V
 
     .line 176
     .line 177
@@ -3262,7 +3385,7 @@
     .line 179
     .line 180
     .line 181
-    iget-object v4, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->r0:Landroid/animation/AnimatorSet;
+    iget-object v4, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->u0:Landroid/animation/AnimatorSet;
 
     .line 182
     .line 183
@@ -3278,7 +3401,7 @@
     move-result-object v4
 
     .line 189
-    iput-object v4, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->j0:Ljava/util/ArrayList;
+    iput-object v4, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->m0:Ljava/util/ArrayList;
 
     .line 190
     .line 191
@@ -3292,11 +3415,11 @@
     .line 194
     .line 195
     .line 196
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 197
     .line 198
-    invoke-static {v1, p0}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v1, p0}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 199
     .line 200
@@ -3321,7 +3444,7 @@
     return-void
 .end method
 
-.method public final Q(Lgh5;)Z
+.method public final Q(Loj5;)Z
     .locals 21
 
     .line 1
@@ -3333,78 +3456,77 @@
 
     .line 4
     .line 5
-    iget-object v4, v0, Lgh5;->a:Lorg/telegram/ui/ActionBar/e;
+    iget-object v2, v0, Loj5;->a:Lorg/telegram/ui/ActionBar/e;
 
     .line 6
     .line 7
-    iget-boolean v2, v0, Lgh5;->b:Z
+    invoke-static {v2}, Lfs0;->j0(Lorg/telegram/ui/ActionBar/e;)Lorg/telegram/ui/ActionBar/e;
 
     .line 8
     .line 9
-    iget-boolean v3, v0, Lgh5;->c:Z
-
     .line 10
+    move-result-object v4
+
     .line 11
-    iget-boolean v5, v0, Lgh5;->d:Z
+    iput-object v4, v0, Loj5;->a:Lorg/telegram/ui/ActionBar/e;
 
     .line 12
     .line 13
-    iget-boolean v6, v0, Lgh5;->e:Z
+    iget-boolean v2, v0, Loj5;->b:Z
 
     .line 14
     .line 15
-    move v7, v3
+    iget-boolean v3, v0, Loj5;->c:Z
 
     .line 16
-    iget-object v3, v0, Lgh5;->f:Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;
-
     .line 17
-    .line 18
-    const/4 v8, 0x0
+    iget-boolean v5, v0, Loj5;->d:Z
 
+    .line 18
     .line 19
-    if-eqz v4, :cond_3e
+    iget-boolean v6, v0, Loj5;->e:Z
 
     .line 20
     .line 21
-    invoke-virtual {v1}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->g()Z
+    move v7, v3
 
     .line 22
+    iget-object v3, v0, Loj5;->f:Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;
+
     .line 23
     .line 24
-    move-result v9
+    const/4 v8, 0x0
 
     .line 25
-    if-nez v9, :cond_3e
+    if-eqz v4, :cond_3e
 
     .line 26
     .line 27
-    iget-object v9, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Q0:Lfh5;
+    invoke-virtual {v1}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->h()Z
 
     .line 28
     .line 29
-    if-eqz v9, :cond_0
-
     .line 30
+    move-result v9
+
     .line 31
-    if-eqz v5, :cond_0
+    if-nez v9, :cond_3e
 
     .line 32
     .line 33
-    invoke-interface {v9, v1, v0}, Lfh5;->l(Lorg/telegram/ui/ActionBar/ActionBarLayout;Lgh5;)Z
+    iget-object v9, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->T0:Lnj5;
 
     .line 34
     .line 35
-    .line 36
-    move-result v0
+    if-eqz v9, :cond_0
 
+    .line 36
     .line 37
-    if-eqz v0, :cond_3e
+    if-eqz v5, :cond_0
 
     .line 38
     .line 39
-    :cond_0
-    invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->onFragmentCreate()Z
+    invoke-interface {v9, v1, v0}, Lnj5;->l(Lorg/telegram/ui/ActionBar/ActionBarLayout;Loj5;)Z
 
     .line 40
     .line 41
@@ -3416,735 +3538,736 @@
 
     .line 44
     .line 45
-    invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->getEdgeToEdgeSupportMode()Lso3;
+    :cond_0
+    invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->onFragmentCreate()Z
 
     .line 46
     .line 47
     .line 48
-    move-result-object v0
+    move-result v0
 
     .line 49
-    sget-object v5, Lso3;->a:Lso3;
+    if-eqz v0, :cond_3e
 
     .line 50
     .line 51
-    const/4 v9, 0x1
+    invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->getEdgeToEdgeSupportMode()Lgq3;
 
     .line 52
-    if-eq v0, v5, :cond_1
-
     .line 53
     .line 54
-    move v10, v9
+    move-result-object v0
 
     .line 55
-    goto :goto_0
+    sget-object v5, Lgq3;->a:Lgq3;
 
     .line 56
+    .line 57
+    const/4 v9, 0x1
+
+    .line 58
+    if-eq v0, v5, :cond_1
+
+    .line 59
+    .line 60
+    move v10, v9
+
+    .line 61
+    goto :goto_0
+
+    .line 62
     :cond_1
     move v10, v8
 
-    .line 57
+    .line 63
     :goto_0
     invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->drawEdgeNavigationBar()Z
 
-    .line 58
-    .line 59
-    .line 60
+    .line 64
+    .line 65
+    .line 66
     move-result v11
 
-    .line 61
-    invoke-virtual {v1}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->getLastFragment()Lorg/telegram/ui/ActionBar/e;
-
-    .line 62
-    .line 63
-    .line 64
-    move-result-object v12
-
-    .line 65
-    if-eqz v12, :cond_2
-
-    .line 66
     .line 67
-    invoke-virtual {v12}, Lorg/telegram/ui/ActionBar/e;->getVisibleDialog()Landroid/app/Dialog;
+    invoke-virtual {v1}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->getLastFragment()Lorg/telegram/ui/ActionBar/e;
 
     .line 68
     .line 69
     .line 70
-    move-result-object v14
+    move-result-object v12
 
     .line 71
-    goto :goto_1
+    if-eqz v12, :cond_2
 
     .line 72
-    :cond_2
-    const/4 v14, 0x0
-
     .line 73
-    :goto_1
-    if-nez v14, :cond_7
+    invoke-virtual {v12}, Lorg/telegram/ui/ActionBar/e;->getVisibleDialog()Landroid/app/Dialog;
 
     .line 74
     .line 75
-    sget-object v15, Lorg/telegram/ui/LaunchActivity;->F1:Lorg/telegram/ui/LaunchActivity;
-
     .line 76
+    move-result-object v14
+
     .line 77
-    if-eqz v15, :cond_7
+    goto :goto_1
 
     .line 78
+    :cond_2
+    const/4 v14, 0x0
+
     .line 79
-    iget-object v15, v15, Lorg/telegram/ui/LaunchActivity;->D0:Ljava/util/ArrayList;
+    :goto_1
+    if-nez v14, :cond_7
 
     .line 80
     .line 81
-    invoke-virtual {v15}, Ljava/util/ArrayList;->size()I
+    sget-object v15, Lorg/telegram/ui/LaunchActivity;->L1:Lorg/telegram/ui/LaunchActivity;
 
     .line 82
     .line 83
-    .line 84
-    move-result v16
+    if-eqz v15, :cond_7
 
+    .line 84
     .line 85
-    add-int/lit8 v16, v16, -0x1
+    iget-object v15, v15, Lorg/telegram/ui/LaunchActivity;->G0:Ljava/util/ArrayList;
 
     .line 86
     .line 87
-    move/from16 v13, v16
+    invoke-virtual {v15}, Ljava/util/ArrayList;->size()I
 
     .line 88
     .line 89
-    :goto_2
-    if-ltz v13, :cond_3
-
     .line 90
+    move-result v16
+
     .line 91
-    invoke-virtual {v15, v13}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    add-int/lit8 v16, v16, -0x1
 
     .line 92
     .line 93
-    .line 94
-    move-result-object v16
+    move/from16 v13, v16
 
+    .line 94
     .line 95
-    check-cast v16, Landroid/app/Dialog;
+    :goto_2
+    if-ltz v13, :cond_3
 
     .line 96
     .line 97
-    invoke-virtual/range {v16 .. v16}, Landroid/app/Dialog;->isShowing()Z
+    invoke-virtual {v15, v13}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     .line 98
     .line 99
     .line 100
-    move-result v17
+    move-result-object v16
 
     .line 101
-    if-nez v17, :cond_4
+    check-cast v16, Landroid/app/Dialog;
 
     .line 102
     .line 103
-    add-int/lit8 v13, v13, -0x1
+    invoke-virtual/range {v16 .. v16}, Landroid/app/Dialog;->isShowing()Z
 
     .line 104
     .line 105
+    .line 106
+    move-result v17
+
+    .line 107
+    if-nez v17, :cond_4
+
+    .line 108
+    .line 109
+    add-int/lit8 v13, v13, -0x1
+
+    .line 110
+    .line 111
     goto :goto_2
 
-    .line 106
+    .line 112
     :cond_3
     const/16 v16, 0x0
 
-    .line 107
-    .line 108
+    .line 113
+    .line 114
     :cond_4
     if-eqz v16, :cond_7
 
-    .line 109
-    .line 110
-    sget-object v13, Lorg/telegram/ui/LaunchActivity;->F1:Lorg/telegram/ui/LaunchActivity;
-
-    .line 111
-    .line 112
-    iget-object v13, v13, Lorg/telegram/ui/LaunchActivity;->D0:Ljava/util/ArrayList;
-
-    .line 113
-    .line 114
-    invoke-virtual {v13}, Ljava/util/ArrayList;->size()I
-
     .line 115
     .line 116
-    .line 117
-    move-result v14
+    sget-object v13, Lorg/telegram/ui/LaunchActivity;->L1:Lorg/telegram/ui/LaunchActivity;
 
+    .line 117
     .line 118
-    sub-int/2addr v14, v9
+    iget-object v13, v13, Lorg/telegram/ui/LaunchActivity;->G0:Ljava/util/ArrayList;
 
     .line 119
+    .line 120
+    invoke-virtual {v13}, Ljava/util/ArrayList;->size()I
+
+    .line 121
+    .line 122
+    .line 123
+    move-result v14
+
+    .line 124
+    sub-int/2addr v14, v9
+
+    .line 125
     :goto_3
     if-ltz v14, :cond_6
 
-    .line 120
-    .line 121
-    invoke-virtual {v13, v14}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 122
-    .line 123
-    .line 124
-    move-result-object v15
-
-    .line 125
-    check-cast v15, Landroid/app/Dialog;
-
     .line 126
     .line 127
-    invoke-virtual {v15}, Landroid/app/Dialog;->isShowing()Z
+    invoke-virtual {v13, v14}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     .line 128
     .line 129
     .line 130
-    move-result v16
+    move-result-object v15
 
     .line 131
-    if-eqz v16, :cond_5
+    check-cast v15, Landroid/app/Dialog;
 
     .line 132
     .line 133
-    move-object v14, v15
+    invoke-virtual {v15}, Landroid/app/Dialog;->isShowing()Z
 
     .line 134
+    .line 135
+    .line 136
+    move-result v16
+
+    .line 137
+    if-eqz v16, :cond_5
+
+    .line 138
+    .line 139
+    move-object v14, v15
+
+    .line 140
     goto :goto_4
 
-    .line 135
+    .line 141
     :cond_5
     add-int/lit8 v14, v14, -0x1
 
-    .line 136
-    .line 137
+    .line 142
+    .line 143
     goto :goto_3
 
-    .line 138
+    .line 144
     :cond_6
     const/4 v14, 0x0
 
-    .line 139
+    .line 145
     :cond_7
     :goto_4
     if-eqz v12, :cond_9
 
-    .line 140
-    .line 141
-    if-eqz v14, :cond_9
-
-    .line 142
-    .line 143
-    invoke-virtual {v14}, Landroid/app/Dialog;->isShowing()Z
-
-    .line 144
-    .line 145
     .line 146
-    move-result v13
-
     .line 147
-    if-eqz v13, :cond_9
+    if-eqz v14, :cond_9
 
     .line 148
     .line 149
-    instance-of v13, v14, Lqy1;
+    invoke-virtual {v14}, Landroid/app/Dialog;->isShowing()Z
 
     .line 150
     .line 151
-    if-nez v13, :cond_8
-
     .line 152
+    move-result v13
+
     .line 153
-    instance-of v13, v14, Lvt0;
+    if-eqz v13, :cond_9
 
     .line 154
     .line 155
-    if-eqz v13, :cond_9
+    instance-of v13, v14, Lny1;
 
     .line 156
     .line 157
-    :cond_8
-    new-instance v0, Lnd0;
+    if-nez v13, :cond_8
 
     .line 158
     .line 159
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    instance-of v13, v14, Llu0;
 
     .line 160
     .line 161
+    if-eqz v13, :cond_9
+
     .line 162
-    iput-boolean v9, v0, Lnd0;->a:Z
-
     .line 163
-    .line 164
-    invoke-virtual {v12, v4, v0}, Lorg/telegram/ui/ActionBar/e;->showAsSheet(Lorg/telegram/ui/ActionBar/e;Lnd0;)[Ljh5;
+    :cond_8
+    new-instance v0, Lje0;
 
+    .line 164
     .line 165
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
     .line 166
     .line 167
-    return v9
-
     .line 168
-    :cond_9
-    sget-boolean v12, Lcy0;->a:Z
+    iput-boolean v9, v0, Lje0;->a:Z
 
     .line 169
     .line 170
-    if-eqz v12, :cond_a
+    invoke-virtual {v12, v4, v0}, Lorg/telegram/ui/ActionBar/e;->showAsSheet(Lorg/telegram/ui/ActionBar/e;Lje0;)[Lrj5;
 
     .line 171
     .line 172
-    new-instance v12, Ljava/lang/StringBuilder;
-
     .line 173
+    return v9
+
     .line 174
-    const-string v13, "present fragment "
+    :cond_9
+    sget-boolean v12, Luy0;->a:Z
 
     .line 175
     .line 176
-    invoke-direct {v12, v13}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    if-eqz v12, :cond_a
 
     .line 177
     .line 178
-    .line 179
-    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    new-instance v12, Ljava/lang/StringBuilder;
 
+    .line 179
     .line 180
+    const-string v13, "present fragment "
+
     .line 181
     .line 182
-    move-result-object v13
+    invoke-direct {v12, v13}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 183
-    invoke-virtual {v13}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
-
     .line 184
     .line 185
+    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 186
+    .line 187
+    .line 188
     move-result-object v13
 
-    .line 187
-    invoke-virtual {v12, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 188
     .line 189
-    .line 190
-    const-string v13, " args="
+    invoke-virtual {v13}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
 
+    .line 190
     .line 191
     .line 192
-    invoke-virtual {v12, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 193
-    .line 194
-    .line 195
-    invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->getArguments()Landroid/os/Bundle;
-
-    .line 196
-    .line 197
-    .line 198
     move-result-object v13
 
-    .line 199
-    invoke-virtual {v12, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    .line 193
+    invoke-virtual {v12, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 194
+    .line 195
+    .line 196
+    const-string v13, " args="
+
+    .line 197
+    .line 198
+    invoke-virtual {v12, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 199
     .line 200
     .line 201
-    .line 202
-    invoke-virtual {v12}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->getArguments()Landroid/os/Bundle;
 
+    .line 202
     .line 203
     .line 204
+    move-result-object v13
+
     .line 205
-    move-result-object v12
+    invoke-virtual {v12, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     .line 206
-    invoke-static {v12}, Lf84;->b(Ljava/lang/String;)V
-
     .line 207
     .line 208
+    invoke-virtual {v12}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
     .line 209
-    :cond_a
-    move v12, v8
-
     .line 210
-    :goto_5
-    sget-object v13, Lz8b;->y1:Ljava/util/ArrayList;
-
     .line 211
+    move-result-object v12
+
     .line 212
-    invoke-virtual {v13}, Ljava/util/ArrayList;->size()I
+    invoke-static {v12}, Lu94;->b(Ljava/lang/String;)V
 
     .line 213
     .line 214
     .line 215
-    move-result v14
+    :cond_a
+    move v12, v8
 
     .line 216
-    if-ge v12, v14, :cond_b
+    :goto_5
+    sget-object v13, Lk9b;->B1:Ljava/util/ArrayList;
 
     .line 217
     .line 218
-    invoke-virtual {v13, v12}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v13}, Ljava/util/ArrayList;->size()I
 
     .line 219
     .line 220
     .line 221
-    move-result-object v13
+    move-result v14
 
     .line 222
-    check-cast v13, Lz8b;
+    if-ge v12, v14, :cond_b
 
     .line 223
     .line 224
-    invoke-virtual {v13, v8}, Lz8b;->o(Z)V
+    invoke-virtual {v13, v12}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     .line 225
     .line 226
     .line 227
-    add-int/lit8 v12, v12, 0x1
+    move-result-object v13
 
     .line 228
-    .line 229
-    goto :goto_5
+    check-cast v13, Lk9b;
 
+    .line 229
     .line 230
-    :cond_b
-    invoke-virtual {v13}, Ljava/util/ArrayList;->clear()V
+    invoke-virtual {v13, v8}, Lk9b;->o(Z)V
 
     .line 231
     .line 232
     .line 233
-    iget-object v12, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F:Lxu0;
+    add-int/lit8 v12, v12, 0x1
 
     .line 234
     .line 235
-    if-eqz v12, :cond_c
+    goto :goto_5
 
     .line 236
-    .line 237
-    iget-boolean v12, v12, Lxu0;->c:Z
+    :cond_b
+    invoke-virtual {v13}, Ljava/util/ArrayList;->clear()V
 
+    .line 237
     .line 238
     .line 239
-    if-nez v12, :cond_c
+    iget-object v12, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I:Lmv0;
 
     .line 240
     .line 241
-    invoke-static {}, Lorg/telegram/ui/LaunchActivity;->K()V
+    if-eqz v12, :cond_c
 
     .line 242
     .line 243
+    iget-boolean v12, v12, Lmv0;->c:Z
+
     .line 244
+    .line 245
+    if-nez v12, :cond_c
+
+    .line 246
+    .line 247
+    invoke-static {}, Lorg/telegram/ui/LaunchActivity;->L()V
+
+    .line 248
+    .line 249
+    .line 250
     :cond_c
     iget-boolean v12, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->h:Z
 
-    .line 245
-    .line 246
-    if-eqz v12, :cond_e
-
-    .line 247
-    .line 248
-    iget-boolean v12, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b0:Z
-
-    .line 249
-    .line 250
-    if-eqz v12, :cond_e
-
     .line 251
     .line 252
-    iget-object v12, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e:Ljava/lang/Runnable;
+    if-eqz v12, :cond_e
 
     .line 253
     .line 254
-    if-eqz v12, :cond_d
+    iget-boolean v12, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e0:Z
 
     .line 255
     .line 256
-    invoke-static {v12}, Lnl;->r(Ljava/lang/Runnable;)V
+    if-eqz v12, :cond_e
 
     .line 257
     .line 258
-    .line 259
-    const/4 v12, 0x0
+    iget-object v12, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e:Ljava/lang/Runnable;
 
+    .line 259
     .line 260
-    iput-object v12, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e:Ljava/lang/Runnable;
+    if-eqz v12, :cond_d
 
     .line 261
     .line 262
-    :cond_d
-    invoke-virtual {v1, v8, v9}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->i(ZZ)V
+    invoke-static {v12}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 263
     .line 264
     .line 265
-    :cond_e
-    invoke-virtual {v4, v6}, Lorg/telegram/ui/ActionBar/e;->setInPreviewMode(Z)V
+    const/4 v12, 0x0
 
     .line 266
+    iput-object v12, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e:Ljava/lang/Runnable;
+
     .line 267
     .line 268
-    iget-object v12, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K:Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;
+    :cond_d
+    invoke-virtual {v1, v8, v9}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->j(ZZ)V
 
     .line 269
     .line 270
-    if-eqz v12, :cond_10
-
     .line 271
-    .line 272
-    invoke-virtual {v12}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    :cond_e
+    invoke-virtual {v4, v6}, Lorg/telegram/ui/ActionBar/e;->setInPreviewMode(Z)V
 
+    .line 272
     .line 273
     .line 274
-    .line 275
-    move-result-object v12
+    iget-object v12, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->N:Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;
 
+    .line 275
     .line 276
-    if-eqz v12, :cond_f
+    if-eqz v12, :cond_10
 
     .line 277
     .line 278
-    iget-object v12, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K:Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;
+    invoke-virtual {v12}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     .line 279
     .line 280
-    invoke-virtual {v12}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
     .line 281
-    .line 282
-    .line 283
     move-result-object v12
 
+    .line 282
+    if-eqz v12, :cond_f
+
+    .line 283
     .line 284
-    check-cast v12, Landroid/view/ViewGroup;
+    iget-object v12, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->N:Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;
 
     .line 285
     .line 286
-    iget-object v13, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K:Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;
+    invoke-virtual {v12}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     .line 287
     .line 288
-    invoke-virtual {v12, v13}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
-
     .line 289
-    .line 290
-    .line 291
-    :cond_f
-    const/4 v12, 0x0
+    move-result-object v12
 
+    .line 290
+    check-cast v12, Landroid/view/ViewGroup;
+
+    .line 291
     .line 292
-    iput-object v12, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K:Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;
+    iget-object v13, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->N:Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;
 
     .line 293
     .line 294
-    :cond_10
-    iput-object v3, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K:Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;
+    invoke-virtual {v12, v13}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
 
     .line 295
     .line 296
-    if-eqz v3, :cond_11
-
     .line 297
+    :cond_f
+    const/4 v12, 0x0
+
     .line 298
-    move v12, v9
+    iput-object v12, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->N:Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;
 
     .line 299
+    .line 300
+    :cond_10
+    iput-object v3, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->N:Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;
+
+    .line 301
+    .line 302
+    if-eqz v3, :cond_11
+
+    .line 303
+    .line 304
+    move v12, v9
+
+    .line 305
     goto :goto_6
 
-    .line 300
+    .line 306
     :cond_11
     move v12, v8
 
-    .line 301
+    .line 307
     :goto_6
     invoke-virtual {v4, v12}, Lorg/telegram/ui/ActionBar/e;->setInMenuMode(Z)V
 
-    .line 302
-    .line 303
-    .line 304
-    iget-object v12, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R0:Landroid/app/Activity;
-
-    .line 305
-    .line 306
-    invoke-virtual {v12}, Landroid/app/Activity;->getCurrentFocus()Landroid/view/View;
-
-    .line 307
     .line 308
     .line 309
-    move-result-object v13
-
     .line 310
-    if-eqz v13, :cond_12
+    iget-object v12, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U0:Landroid/app/Activity;
 
     .line 311
     .line 312
-    invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->hideKeyboardOnShow()Z
+    invoke-virtual {v12}, Landroid/app/Activity;->getCurrentFocus()Landroid/view/View;
 
     .line 313
     .line 314
     .line 315
-    move-result v13
+    move-result-object v13
 
     .line 316
     if-eqz v13, :cond_12
 
     .line 317
     .line 318
-    if-nez v6, :cond_12
+    invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->hideKeyboardOnShow()Z
 
     .line 319
     .line 320
-    invoke-virtual {v12}, Landroid/app/Activity;->getCurrentFocus()Landroid/view/View;
-
     .line 321
-    .line 322
-    .line 323
-    move-result-object v13
+    move-result v13
 
+    .line 322
+    if-eqz v13, :cond_12
+
+    .line 323
     .line 324
-    invoke-static {v13}, Lnl;->v1(Landroid/view/View;)V
+    if-nez v6, :cond_12
 
     .line 325
     .line 326
+    invoke-virtual {v12}, Landroid/app/Activity;->getCurrentFocus()Landroid/view/View;
+
     .line 327
+    .line 328
+    .line 329
+    move-result-object v13
+
+    .line 330
+    invoke-static {v13}, Lgm;->x1(Landroid/view/View;)V
+
+    .line 331
+    .line 332
+    .line 333
     :cond_12
     if-nez v6, :cond_14
 
-    .line 328
-    .line 329
-    if-nez v7, :cond_13
-
-    .line 330
-    .line 331
-    invoke-static {}, Ld97;->e1()Landroid/content/SharedPreferences;
-
-    .line 332
-    .line 333
     .line 334
-    move-result-object v7
-
     .line 335
-    const-string v13, "view_animations"
+    if-nez v7, :cond_13
 
     .line 336
     .line 337
-    invoke-interface {v7, v13, v9}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+    invoke-static {}, Lra7;->g1()Landroid/content/SharedPreferences;
 
     .line 338
     .line 339
     .line 340
-    move-result v7
+    move-result-object v7
 
     .line 341
-    if-nez v7, :cond_14
+    const-string v13, "view_animations"
 
     .line 342
     .line 343
+    invoke-interface {v7, v13, v9}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+
+    .line 344
+    .line 345
+    .line 346
+    move-result v7
+
+    .line 347
+    if-nez v7, :cond_14
+
+    .line 348
+    .line 349
     :cond_13
     move v7, v8
 
-    .line 344
+    .line 350
     goto :goto_7
 
-    .line 345
+    .line 351
     :cond_14
     move v7, v9
 
-    .line 346
-    :goto_7
-    iget-object v13, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
-
-    .line 347
-    .line 348
-    invoke-interface {v13}, Ljava/util/List;->isEmpty()Z
-
-    .line 349
-    .line 350
-    .line 351
-    move-result v13
-
     .line 352
-    if-nez v13, :cond_15
+    :goto_7
+    iget-object v13, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 353
     .line 354
-    iget-object v13, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    invoke-interface {v13}, Ljava/util/List;->isEmpty()Z
 
     .line 355
     .line 356
-    invoke-static {v9, v13}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
-
     .line 357
-    .line 358
-    .line 359
-    move-result-object v13
+    move-result v13
 
+    .line 358
+    if-nez v13, :cond_15
+
+    .line 359
     .line 360
-    check-cast v13, Lorg/telegram/ui/ActionBar/e;
+    iget-object v13, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 361
     .line 362
-    move-object/from16 v20, v13
+    invoke-static {v9, v13}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 363
     .line 364
-    move-object v13, v5
-
     .line 365
-    move-object/from16 v5, v20
+    move-result-object v13
 
     .line 366
+    check-cast v13, Lorg/telegram/ui/ActionBar/e;
+
     .line 367
+    .line 368
+    move-object/from16 v20, v13
+
+    .line 369
+    .line 370
+    move-object v13, v5
+
+    .line 371
+    move-object/from16 v5, v20
+
+    .line 372
+    .line 373
     goto :goto_8
 
-    .line 368
+    .line 374
     :cond_15
     move-object v13, v5
 
-    .line 369
+    .line 375
     const/4 v5, 0x0
 
-    .line 370
-    :goto_8
-    invoke-virtual {v4, v1}, Lorg/telegram/ui/ActionBar/e;->setParentLayout(Ljh5;)V
-
-    .line 371
-    .line 372
-    .line 373
-    iget-object v14, v4, Lorg/telegram/ui/ActionBar/e;->fragmentView:Landroid/view/View;
-
-    .line 374
-    .line 375
-    if-nez v14, :cond_16
-
     .line 376
-    .line 377
-    invoke-virtual {v4, v12}, Lorg/telegram/ui/ActionBar/e;->performCreateView(Landroid/content/Context;)Landroid/view/View;
+    :goto_8
+    invoke-virtual {v4, v1}, Lorg/telegram/ui/ActionBar/e;->setParentLayout(Lrj5;)V
 
+    .line 377
     .line 378
     .line 379
-    .line 380
-    move-result-object v14
+    iget-object v14, v4, Lorg/telegram/ui/ActionBar/e;->fragmentView:Landroid/view/View;
 
+    .line 380
     .line 381
-    if-eqz v14, :cond_17
+    if-nez v14, :cond_16
 
     .line 382
     .line 383
-    invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->isSupportEdgeToEdge()Z
+    invoke-virtual {v4, v12}, Lorg/telegram/ui/ActionBar/e;->performCreateView(Landroid/content/Context;)Landroid/view/View;
 
     .line 384
     .line 385
     .line 386
-    move-result v12
+    move-result-object v14
 
     .line 387
-    if-eqz v12, :cond_17
+    if-eqz v14, :cond_17
 
     .line 388
     .line 389
-    invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->drawEdgeNavigationBar()Z
+    invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->isSupportEdgeToEdge()Z
 
     .line 390
     .line 391
@@ -4156,149 +4279,149 @@
 
     .line 394
     .line 395
-    new-instance v12, Lg6;
+    invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->drawEdgeNavigationBar()Z
 
     .line 396
     .line 397
-    invoke-direct {v12, v4, v9}, Lg6;-><init>(Lorg/telegram/ui/ActionBar/e;B)V
-
     .line 398
+    move-result v12
+
     .line 399
+    if-eqz v12, :cond_17
+
     .line 400
-    sget-object v15, Lmdc;->a:Ljava/util/WeakHashMap;
-
     .line 401
-    .line 402
-    invoke-static {v14, v12}, Ledc;->i(Landroid/view/View;Lzo7;)V
+    new-instance v12, Lf6;
 
+    .line 402
     .line 403
+    invoke-direct {v12, v4, v8}, Lf6;-><init>(Lorg/telegram/ui/ActionBar/e;B)V
+
     .line 404
     .line 405
-    iget-object v12, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w:Lorg/telegram/ui/ActionBar/b;
-
     .line 406
-    .line 407
-    invoke-virtual {v12}, Landroid/view/View;->invalidate()V
+    sget-object v15, Lu2f;->a:Ljava/util/WeakHashMap;
 
+    .line 407
     .line 408
+    invoke-static {v14, v12}, Lm2f;->i(Landroid/view/View;Lar7;)V
+
     .line 409
     .line 410
-    goto :goto_9
-
     .line 411
-    :cond_16
-    invoke-virtual {v14}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    iget-object v12, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w:Lorg/telegram/ui/ActionBar/b;
 
     .line 412
     .line 413
+    invoke-virtual {v12}, Landroid/view/View;->invalidate()V
+
     .line 414
-    move-result-object v12
-
     .line 415
-    check-cast v12, Landroid/view/ViewGroup;
-
     .line 416
+    goto :goto_9
+
     .line 417
-    if-eqz v12, :cond_17
+    :cond_16
+    invoke-virtual {v14}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     .line 418
     .line 419
-    invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->onRemoveFromParent()V
-
     .line 420
-    .line 421
-    .line 422
-    invoke-virtual {v12, v14}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+    move-result-object v12
 
+    .line 421
+    check-cast v12, Landroid/view/ViewGroup;
+
+    .line 422
     .line 423
+    if-eqz v12, :cond_17
+
     .line 424
     .line 425
+    invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->onRemoveFromParent()V
+
+    .line 426
+    .line 427
+    .line 428
+    invoke-virtual {v12, v14}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+
+    .line 429
+    .line 430
+    .line 431
     :cond_17
     :goto_9
     iget-object v12, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w:Lorg/telegram/ui/ActionBar/b;
 
-    .line 426
-    .line 427
+    .line 432
+    .line 433
     invoke-virtual {v12, v14}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
-    .line 428
-    .line 429
-    .line 430
+    .line 434
+    .line 435
+    .line 436
     iget-object v12, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w:Lorg/telegram/ui/ActionBar/b;
 
-    .line 431
-    .line 432
-    if-eqz v6, :cond_18
-
-    .line 433
-    .line 434
-    move-object v0, v13
-
-    .line 435
-    :cond_18
-    invoke-virtual {v12, v0}, Lorg/telegram/ui/ActionBar/b;->setShouldHandleBottomInsets(Lso3;)V
-
-    .line 436
     .line 437
     .line 438
-    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w:Lorg/telegram/ui/ActionBar/b;
+    if-eqz v6, :cond_18
 
     .line 439
     .line 440
-    if-nez v6, :cond_19
+    move-object v0, v13
 
     .line 441
-    .line 442
-    if-eqz v11, :cond_19
+    :cond_18
+    invoke-virtual {v12, v0}, Lorg/telegram/ui/ActionBar/b;->setShouldHandleBottomInsets(Lgq3;)V
 
+    .line 442
     .line 443
     .line 444
-    move v11, v9
+    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w:Lorg/telegram/ui/ActionBar/b;
 
     .line 445
+    .line 446
+    if-nez v6, :cond_19
+
+    .line 447
+    .line 448
+    if-eqz v11, :cond_19
+
+    .line 449
+    .line 450
+    move v11, v9
+
+    .line 451
     goto :goto_a
 
-    .line 446
+    .line 452
     :cond_19
     move v11, v8
 
-    .line 447
+    .line 453
     :goto_a
     invoke-virtual {v0, v11}, Lorg/telegram/ui/ActionBar/b;->setDrawNavigationBar(Z)V
 
-    .line 448
-    .line 449
-    .line 450
-    const/high16 v0, 0x41c00000    # 24.0f
-
-    .line 451
-    .line 452
-    if-eqz v3, :cond_1a
-
-    .line 453
     .line 454
-    iget-object v11, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w:Lorg/telegram/ui/ActionBar/b;
-
     .line 455
     .line 456
-    invoke-virtual {v11, v3}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+    const/high16 v0, 0x41c00000    # 24.0f
 
     .line 457
     .line 458
-    .line 459
-    invoke-virtual {v1}, Landroid/view/View;->getMeasuredWidth()I
+    if-eqz v3, :cond_1a
 
+    .line 459
     .line 460
+    iget-object v11, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w:Lorg/telegram/ui/ActionBar/b;
+
     .line 461
     .line 462
-    move-result v11
+    invoke-virtual {v11, v3}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
     .line 463
-    const/high16 v12, -0x80000000
-
     .line 464
     .line 465
-    invoke-static {v11, v12}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredWidth()I
 
     .line 466
     .line 467
@@ -4306,1379 +4429,1379 @@
     move-result v11
 
     .line 469
-    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
+    const/high16 v12, -0x80000000
 
     .line 470
     .line 471
+    invoke-static {v11, v12}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
     .line 472
-    move-result v13
-
     .line 473
-    invoke-static {v13, v12}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
-
     .line 474
-    .line 475
-    .line 476
-    move-result v12
-
-    .line 477
-    invoke-virtual {v3, v11, v12}, Landroid/view/View;->measure(II)V
-
-    .line 478
-    .line 479
-    .line 480
-    invoke-virtual {v3}, Landroid/view/View;->getMeasuredHeight()I
-
-    .line 481
-    .line 482
-    .line 483
     move-result v11
 
-    .line 484
-    invoke-static {v0}, Lnl;->M(F)I
-
-    .line 485
-    .line 486
-    .line 487
-    move-result v12
-
-    .line 488
-    add-int/2addr v12, v11
-
-    .line 489
-    invoke-virtual {v3}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    .line 490
-    .line 491
-    .line 492
-    move-result-object v11
-
-    .line 493
-    check-cast v11, Landroid/widget/FrameLayout$LayoutParams;
-
-    .line 494
-    .line 495
-    const/4 v13, -0x2
-
-    .line 496
-    iput v13, v11, Landroid/widget/FrameLayout$LayoutParams;->width:I
-
-    .line 497
-    .line 498
-    iput v13, v11, Landroid/widget/FrameLayout$LayoutParams;->height:I
-
-    .line 499
-    .line 500
+    .line 475
     invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
 
-    .line 501
-    .line 502
-    .line 503
+    .line 476
+    .line 477
+    .line 478
     move-result v13
 
+    .line 479
+    invoke-static {v13, v12}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    .line 480
+    .line 481
+    .line 482
+    move-result v12
+
+    .line 483
+    invoke-virtual {v3, v11, v12}, Landroid/view/View;->measure(II)V
+
+    .line 484
+    .line 485
+    .line 486
+    invoke-virtual {v3}, Landroid/view/View;->getMeasuredHeight()I
+
+    .line 487
+    .line 488
+    .line 489
+    move-result v11
+
+    .line 490
+    invoke-static {v0}, Lgm;->M(F)I
+
+    .line 491
+    .line 492
+    .line 493
+    move-result v12
+
+    .line 494
+    add-int/2addr v12, v11
+
+    .line 495
+    invoke-virtual {v3}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    .line 496
+    .line 497
+    .line 498
+    move-result-object v11
+
+    .line 499
+    check-cast v11, Landroid/widget/FrameLayout$LayoutParams;
+
+    .line 500
+    .line 501
+    const/4 v13, -0x2
+
+    .line 502
+    iput v13, v11, Landroid/widget/FrameLayout$LayoutParams;->width:I
+
+    .line 503
     .line 504
-    sget v15, Lnl;->n:I
+    iput v13, v11, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
     .line 505
     .line 506
-    sub-int/2addr v13, v15
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
 
     .line 507
-    sub-int/2addr v13, v12
-
     .line 508
-    const/high16 v15, 0x40c00000    # 6.0f
-
     .line 509
+    move-result v13
+
     .line 510
-    invoke-static {v15}, Lnl;->M(F)I
+    sget v15, Lgm;->n:I
 
     .line 511
     .line 512
-    .line 513
-    move-result v15
-
-    .line 514
     sub-int/2addr v13, v15
 
+    .line 513
+    sub-int/2addr v13, v12
+
+    .line 514
+    const/high16 v15, 0x40c00000    # 6.0f
+
     .line 515
-    iput v13, v11, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
-
     .line 516
-    .line 517
-    invoke-virtual {v3, v11}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+    invoke-static {v15}, Lgm;->M(F)I
 
+    .line 517
     .line 518
     .line 519
+    move-result v15
+
     .line 520
-    goto :goto_b
+    sub-int/2addr v13, v15
 
     .line 521
+    iput v13, v11, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
+
+    .line 522
+    .line 523
+    invoke-virtual {v3, v11}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 524
+    .line 525
+    .line 526
+    goto :goto_b
+
+    .line 527
     :cond_1a
     move v12, v8
 
-    .line 522
+    .line 528
     :goto_b
     invoke-virtual {v14}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    .line 523
-    .line 524
-    .line 525
-    move-result-object v11
-
-    .line 526
-    check-cast v11, Landroid/widget/FrameLayout$LayoutParams;
-
-    .line 527
-    .line 528
-    const/4 v13, -0x1
-
     .line 529
-    iput v13, v11, Landroid/widget/FrameLayout$LayoutParams;->width:I
-
     .line 530
     .line 531
-    iput v13, v11, Landroid/widget/FrameLayout$LayoutParams;->height:I
+    move-result-object v11
 
     .line 532
-    .line 533
-    const/4 v15, 0x0
+    check-cast v11, Landroid/widget/FrameLayout$LayoutParams;
 
+    .line 533
     .line 534
-    if-eqz v6, :cond_20
+    const/4 v13, -0x1
 
     .line 535
-    .line 536
-    invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->getPreviewHeight()I
+    iput v13, v11, Landroid/widget/FrameLayout$LayoutParams;->width:I
 
+    .line 536
     .line 537
+    iput v13, v11, Landroid/widget/FrameLayout$LayoutParams;->height:I
+
     .line 538
     .line 539
-    move-result v0
+    const/4 v15, 0x0
 
     .line 540
-    sget v17, Lnl;->m:I
+    if-eqz v6, :cond_20
 
     .line 541
     .line 542
-    if-lez v0, :cond_1b
+    invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->getPreviewHeight()I
 
     .line 543
     .line 544
-    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
-
     .line 545
-    .line 546
-    .line 547
-    move-result v18
+    move-result v0
 
+    .line 546
+    sget v17, Lgm;->m:I
+
+    .line 547
     .line 548
-    const/16 v19, 0x2
+    if-lez v0, :cond_1b
 
     .line 549
     .line 550
-    sub-int v13, v18, v17
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
 
     .line 551
     .line 552
-    if-ge v0, v13, :cond_1c
-
     .line 553
+    move-result v18
+
     .line 554
-    iput v0, v11, Landroid/widget/FrameLayout$LayoutParams;->height:I
+    const/16 v19, 0x2
 
     .line 555
     .line 556
-    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
+    sub-int v13, v18, v17
 
     .line 557
     .line 558
-    .line 559
-    move-result v10
+    if-ge v0, v13, :cond_1c
 
+    .line 559
     .line 560
-    sub-int v10, v10, v17
+    iput v0, v11, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
     .line 561
     .line 562
-    sub-int/2addr v10, v0
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
 
     .line 563
-    div-int/lit8 v10, v10, 0x2
-
     .line 564
     .line 565
-    add-int v10, v10, v17
+    move-result v10
 
     .line 566
-    .line 567
-    iput v10, v11, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
+    sub-int v10, v10, v17
 
+    .line 567
     .line 568
+    sub-int/2addr v10, v0
+
     .line 569
-    goto :goto_d
+    div-int/lit8 v10, v10, 0x2
 
     .line 570
+    .line 571
+    add-int v10, v10, v17
+
+    .line 572
+    .line 573
+    iput v10, v11, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
+
+    .line 574
+    .line 575
+    goto :goto_d
+
+    .line 576
     :cond_1b
     const/16 v19, 0x2
 
-    .line 571
-    .line 572
+    .line 577
+    .line 578
     :cond_1c
     if-eqz v3, :cond_1d
 
-    .line 573
-    .line 574
+    .line 579
+    .line 580
     move v0, v15
 
-    .line 575
+    .line 581
     goto :goto_c
 
-    .line 576
+    .line 582
     :cond_1d
     const/high16 v0, 0x41c00000    # 24.0f
 
-    .line 577
-    .line 578
-    :goto_c
-    invoke-static {v0}, Lnl;->M(F)I
-
-    .line 579
-    .line 580
-    .line 581
-    move-result v0
-
-    .line 582
-    iput v0, v11, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
-
     .line 583
     .line 584
-    iput v0, v11, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
+    :goto_c
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 585
     .line 586
-    sget v13, Lnl;->m:I
-
     .line 587
+    move-result v0
+
     .line 588
-    add-int/2addr v0, v13
+    iput v0, v11, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
 
     .line 589
+    .line 590
     iput v0, v11, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
-    .line 590
     .line 591
-    if-eqz v10, :cond_1e
-
     .line 592
+    sget v13, Lgm;->m:I
+
     .line 593
+    .line 594
     add-int/2addr v0, v13
 
-    .line 594
+    .line 595
     iput v0, v11, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
-    .line 595
     .line 596
+    .line 597
+    if-eqz v10, :cond_1e
+
+    .line 598
+    .line 599
+    add-int/2addr v0, v13
+
+    .line 600
+    iput v0, v11, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
+
+    .line 601
+    .line 602
     :cond_1e
     :goto_d
     const/high16 v0, 0x41000000    # 8.0f
 
-    .line 597
-    .line 598
-    if-eqz v3, :cond_1f
-
-    .line 599
-    .line 600
-    iget v10, v11, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
-
-    .line 601
-    .line 602
-    invoke-static {v0, v12, v10}, Lug9;->v(FII)I
-
     .line 603
     .line 604
-    .line 605
-    move-result v10
+    if-eqz v3, :cond_1f
 
+    .line 605
     .line 606
-    iput v10, v11, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
+    iget v10, v11, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
 
     .line 607
     .line 608
-    :cond_1f
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0, v12, v10}, Lkx8;->w(FII)I
 
     .line 609
     .line 610
     .line 611
-    move-result v0
+    move-result v10
 
     .line 612
-    iput v0, v11, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
+    iput v10, v11, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
 
     .line 613
     .line 614
-    iput v0, v11, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
+    :cond_1f
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 615
     .line 616
+    .line 617
+    move-result v0
+
+    .line 618
+    iput v0, v11, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
+
+    .line 619
+    .line 620
+    iput v0, v11, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
+
+    .line 621
+    .line 622
     goto :goto_e
 
-    .line 617
+    .line 623
     :cond_20
     const/16 v19, 0x2
 
-    .line 618
-    .line 619
-    iput v8, v11, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
-
-    .line 620
-    .line 621
-    iput v8, v11, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
-
-    .line 622
-    .line 623
-    iput v8, v11, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
-
     .line 624
     .line 625
-    iput v8, v11, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
+    iput v8, v11, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
 
     .line 626
     .line 627
-    :goto_e
-    invoke-virtual {v14, v11}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+    iput v8, v11, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
 
     .line 628
     .line 629
+    iput v8, v11, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
+
     .line 630
-    iget-object v0, v4, Lorg/telegram/ui/ActionBar/e;->actionBar:Lorg/telegram/ui/ActionBar/a;
-
     .line 631
+    iput v8, v11, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
+
     .line 632
-    if-eqz v0, :cond_22
-
     .line 633
-    .line 634
-    iget-boolean v10, v0, Lorg/telegram/ui/ActionBar/a;->L:Z
+    :goto_e
+    invoke-virtual {v14, v11}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
+    .line 634
     .line 635
     .line 636
-    if-eqz v10, :cond_22
+    iget-object v0, v4, Lorg/telegram/ui/ActionBar/e;->actionBar:Lorg/telegram/ui/ActionBar/a;
 
     .line 637
     .line 638
-    iget-boolean v10, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->J0:Z
+    if-eqz v0, :cond_22
 
     .line 639
     .line 640
-    if-eqz v10, :cond_21
+    iget-boolean v10, v0, Lorg/telegram/ui/ActionBar/a;->O:Z
 
     .line 641
     .line 642
-    invoke-virtual {v0, v8}, Lorg/telegram/ui/ActionBar/a;->setOccupyStatusBar(Z)V
+    if-eqz v10, :cond_22
 
     .line 643
     .line 644
+    iget-boolean v10, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->M0:Z
+
     .line 645
+    .line 646
+    if-eqz v10, :cond_21
+
+    .line 647
+    .line 648
+    invoke-virtual {v0, v8}, Lorg/telegram/ui/ActionBar/a;->setOccupyStatusBar(Z)V
+
+    .line 649
+    .line 650
+    .line 651
     :cond_21
     iget-object v0, v4, Lorg/telegram/ui/ActionBar/e;->actionBar:Lorg/telegram/ui/ActionBar/a;
 
-    .line 646
-    .line 647
-    invoke-static {v0}, Lnl;->D2(Landroid/view/View;)V
-
-    .line 648
-    .line 649
-    .line 650
-    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w:Lorg/telegram/ui/ActionBar/b;
-
-    .line 651
     .line 652
-    iget-object v10, v4, Lorg/telegram/ui/ActionBar/e;->actionBar:Lorg/telegram/ui/ActionBar/a;
-
     .line 653
-    .line 654
-    invoke-virtual {v0, v10}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+    invoke-static {v0}, Lgm;->F2(Landroid/view/View;)V
 
+    .line 654
     .line 655
     .line 656
+    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w:Lorg/telegram/ui/ActionBar/b;
+
     .line 657
-    :cond_22
-    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->N0:Ljava/lang/String;
-
     .line 658
+    iget-object v10, v4, Lorg/telegram/ui/ActionBar/e;->actionBar:Lorg/telegram/ui/ActionBar/a;
+
     .line 659
-    iget v10, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->O0:I
-
     .line 660
-    .line 661
-    iget-object v11, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->P0:Lyv5;
+    invoke-virtual {v0, v10}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
+    .line 661
     .line 662
     .line 663
-    invoke-virtual {v4, v0, v10, v11}, Lorg/telegram/ui/ActionBar/e;->setTitleOverlayTextIfActionBarAttached(Ljava/lang/String;ILjava/lang/Runnable;)V
+    :cond_22
+    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Q0:Ljava/lang/String;
 
     .line 664
     .line 665
+    iget v10, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R0:I
+
     .line 666
-    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w:Lorg/telegram/ui/ActionBar/b;
-
     .line 667
-    .line 668
-    invoke-virtual {v4, v0}, Lorg/telegram/ui/ActionBar/e;->attachSheets(Lorg/telegram/ui/ActionBar/b;)V
+    iget-object v11, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->S0:Ljy5;
 
+    .line 668
     .line 669
+    invoke-virtual {v4, v0, v10, v11}, Lorg/telegram/ui/ActionBar/e;->setTitleOverlayTextIfActionBarAttached(Ljava/lang/String;ILjava/lang/Runnable;)V
+
     .line 670
     .line 671
-    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
-
     .line 672
-    .line 673
-    invoke-interface {v0, v4}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w:Lorg/telegram/ui/ActionBar/b;
 
+    .line 673
     .line 674
+    invoke-virtual {v4, v0}, Lorg/telegram/ui/ActionBar/e;->attachSheets(Lorg/telegram/ui/ActionBar/b;)V
+
     .line 675
     .line 676
-    invoke-virtual {v1}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I()V
-
     .line 677
+    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
+
     .line 678
     .line 679
-    invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->onResume()V
+    invoke-interface {v0, v4}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     .line 680
     .line 681
     .line 682
-    iget-object v0, v4, Lorg/telegram/ui/ActionBar/e;->actionBar:Lorg/telegram/ui/ActionBar/a;
+    invoke-virtual {v1}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H()V
 
     .line 683
     .line 684
-    iput-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->E:Lorg/telegram/ui/ActionBar/a;
-
     .line 685
-    .line 686
-    iget-boolean v0, v4, Lorg/telegram/ui/ActionBar/e;->hasOwnBackground:Z
+    invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->onResume()V
 
+    .line 686
     .line 687
     .line 688
-    if-nez v0, :cond_23
+    iget-object v0, v4, Lorg/telegram/ui/ActionBar/e;->actionBar:Lorg/telegram/ui/ActionBar/a;
 
     .line 689
     .line 690
-    invoke-virtual {v14}, Landroid/view/View;->getBackground()Landroid/graphics/drawable/Drawable;
+    iput-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H:Lorg/telegram/ui/ActionBar/a;
 
     .line 691
     .line 692
-    .line 693
-    move-result-object v0
+    iget-boolean v0, v4, Lorg/telegram/ui/ActionBar/e;->hasOwnBackground:Z
 
+    .line 693
     .line 694
     if-nez v0, :cond_23
 
     .line 695
     .line 696
-    sget v0, Lgkb;->d6:I
+    invoke-virtual {v14}, Landroid/view/View;->getBackground()Landroid/graphics/drawable/Drawable;
 
     .line 697
     .line 698
-    const/4 v12, 0x0
-
     .line 699
-    invoke-static {v0, v12, v14}, Lelb;->h(ILckb;Landroid/view/View;)V
+    move-result-object v0
 
     .line 700
+    if-nez v0, :cond_23
+
     .line 701
     .line 702
-    :cond_23
-    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
+    sget v0, Lw7e;->X5:I
 
     .line 703
     .line 704
-    iget-object v10, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w:Lorg/telegram/ui/ActionBar/b;
+    const/4 v12, 0x0
 
     .line 705
-    .line 706
-    iput-object v10, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
+    invoke-static {v0, v12, v14}, Lz8e;->h(ILs7e;Landroid/view/View;)V
 
+    .line 706
     .line 707
     .line 708
-    iput-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w:Lorg/telegram/ui/ActionBar/b;
+    :cond_23
+    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
 
     .line 709
     .line 710
-    invoke-virtual {v10, v8}, Landroid/view/View;->setVisibility(I)V
+    iget-object v10, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w:Lorg/telegram/ui/ActionBar/b;
 
     .line 711
     .line 712
-    .line 713
-    invoke-virtual {v1, v15}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->setInnerTranslationX(F)V
+    iput-object v10, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
 
+    .line 713
     .line 714
+    iput-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w:Lorg/telegram/ui/ActionBar/b;
+
     .line 715
     .line 716
-    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
+    invoke-virtual {v10, v8}, Landroid/view/View;->setVisibility(I)V
 
     .line 717
     .line 718
-    invoke-virtual {v0, v15}, Landroid/view/View;->setTranslationY(F)V
-
     .line 719
+    invoke-virtual {v1, v15}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->setInnerTranslationX(F)V
+
     .line 720
     .line 721
-    if-eqz v6, :cond_29
-
     .line 722
+    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
+
     .line 723
-    instance-of v0, v4, Lvr1;
-
     .line 724
-    .line 725
-    if-eqz v0, :cond_25
+    invoke-virtual {v0, v15}, Landroid/view/View;->setTranslationY(F)V
 
+    .line 725
     .line 726
     .line 727
-    if-eqz v3, :cond_24
+    if-eqz v6, :cond_29
 
     .line 728
     .line 729
-    new-instance v0, Ll6;
+    instance-of v0, v4, Lpr1;
 
     .line 730
     .line 731
-    invoke-direct {v0}, Ll6;-><init>()V
+    if-eqz v0, :cond_25
 
     .line 732
     .line 733
-    .line 734
-    invoke-virtual {v14, v0}, Landroid/view/View;->setOutlineProvider(Landroid/view/ViewOutlineProvider;)V
+    if-eqz v3, :cond_24
 
+    .line 734
     .line 735
+    new-instance v0, Lk6;
+
     .line 736
     .line 737
-    goto :goto_10
+    invoke-direct {v0}, Lk6;-><init>()V
 
     .line 738
-    :cond_24
-    const/high16 v0, 0x41e80000    # 29.0f
-
     .line 739
     .line 740
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-virtual {v14, v0}, Landroid/view/View;->setOutlineProvider(Landroid/view/ViewOutlineProvider;)V
 
     .line 741
     .line 742
     .line 743
-    move-result v0
-
-    .line 744
-    int-to-float v0, v0
-
-    .line 745
-    sget-object v10, Lcec;->a:Lij;
-
-    .line 746
-    .line 747
-    new-instance v10, Laec;
-
-    .line 748
-    .line 749
-    invoke-direct {v10, v8, v0}, Laec;-><init>(IF)V
-
-    .line 750
-    .line 751
-    .line 752
-    invoke-virtual {v14, v10}, Landroid/view/View;->setOutlineProvider(Landroid/view/ViewOutlineProvider;)V
-
-    .line 753
-    .line 754
-    .line 755
     goto :goto_10
 
-    .line 756
-    :cond_25
-    if-nez v3, :cond_26
+    .line 744
+    :cond_24
+    const/high16 v0, 0x41e80000    # 29.0f
 
+    .line 745
+    .line 746
+    invoke-static {v0}, Lgm;->M(F)I
+
+    .line 747
+    .line 748
+    .line 749
+    move-result v0
+
+    .line 750
+    int-to-float v0, v0
+
+    .line 751
+    sget-object v10, Lk3f;->a:Ldk;
+
+    .line 752
+    .line 753
+    new-instance v10, Li3f;
+
+    .line 754
+    .line 755
+    invoke-direct {v10, v8, v0}, Li3f;-><init>(IF)V
+
+    .line 756
     .line 757
     .line 758
-    const/high16 v0, 0x41c00000    # 24.0f
+    invoke-virtual {v14, v10}, Landroid/view/View;->setOutlineProvider(Landroid/view/ViewOutlineProvider;)V
 
     .line 759
     .line 760
+    .line 761
+    goto :goto_10
+
+    .line 762
+    :cond_25
+    if-nez v3, :cond_26
+
+    .line 763
+    .line 764
+    const/high16 v0, 0x41c00000    # 24.0f
+
+    .line 765
+    .line 766
     goto :goto_f
 
-    .line 761
+    .line 767
     :cond_26
     const/high16 v0, 0x41400000    # 12.0f
 
-    .line 762
-    .line 763
-    :goto_f
-    invoke-static {v0}, Lnl;->M(F)I
-
-    .line 764
-    .line 765
-    .line 766
-    move-result v0
-
-    .line 767
-    int-to-float v0, v0
-
     .line 768
-    sget-object v10, Lcec;->a:Lij;
-
     .line 769
-    .line 770
-    new-instance v10, Laec;
+    :goto_f
+    invoke-static {v0}, Lgm;->M(F)I
 
+    .line 770
     .line 771
     .line 772
-    invoke-direct {v10, v8, v0}, Laec;-><init>(IF)V
+    move-result v0
 
     .line 773
-    .line 774
-    .line 775
-    invoke-virtual {v14, v10}, Landroid/view/View;->setOutlineProvider(Landroid/view/ViewOutlineProvider;)V
+    int-to-float v0, v0
 
+    .line 774
+    sget-object v10, Lk3f;->a:Ldk;
+
+    .line 775
     .line 776
+    new-instance v10, Li3f;
+
     .line 777
     .line 778
-    :goto_10
-    invoke-virtual {v14, v9}, Landroid/view/View;->setClipToOutline(Z)V
+    invoke-direct {v10, v8, v0}, Li3f;-><init>(IF)V
 
     .line 779
     .line 780
     .line 781
-    const/high16 v0, 0x40800000    # 4.0f
+    invoke-virtual {v14, v10}, Landroid/view/View;->setOutlineProvider(Landroid/view/ViewOutlineProvider;)V
 
     .line 782
     .line 783
-    invoke-static {v0}, Lnl;->M(F)I
-
     .line 784
+    :goto_10
+    invoke-virtual {v14, v9}, Landroid/view/View;->setClipToOutline(Z)V
+
     .line 785
     .line 786
-    move-result v0
-
     .line 787
-    int-to-float v0, v0
+    const/high16 v0, 0x40800000    # 4.0f
 
     .line 788
-    invoke-virtual {v14, v0}, Landroid/view/View;->setElevation(F)V
-
     .line 789
+    invoke-static {v0}, Lgm;->M(F)I
+
     .line 790
     .line 791
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
-
     .line 792
+    move-result v0
+
     .line 793
-    const/16 v10, 0x1c
+    int-to-float v0, v0
 
     .line 794
-    .line 795
-    if-lt v0, v10, :cond_27
+    invoke-virtual {v14, v0}, Landroid/view/View;->setElevation(F)V
 
+    .line 795
     .line 796
     .line 797
-    const/high16 v0, -0x50000000
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 798
     .line 799
-    invoke-virtual {v14, v0}, Landroid/view/View;->setOutlineSpotShadowColor(I)V
+    const/16 v10, 0x1c
 
     .line 800
     .line 801
-    .line 802
-    invoke-virtual {v14, v0}, Landroid/view/View;->setOutlineAmbientShadowColor(I)V
+    if-lt v0, v10, :cond_27
 
+    .line 802
     .line 803
+    const/high16 v0, -0x50000000
+
     .line 804
     .line 805
-    :cond_27
-    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->r:Landroid/graphics/drawable/ColorDrawable;
+    invoke-virtual {v14, v0}, Landroid/view/View;->setOutlineSpotShadowColor(I)V
 
     .line 806
     .line 807
-    if-nez v0, :cond_28
-
     .line 808
-    .line 809
-    new-instance v0, Landroid/graphics/drawable/ColorDrawable;
+    invoke-virtual {v14, v0}, Landroid/view/View;->setOutlineAmbientShadowColor(I)V
 
+    .line 809
     .line 810
     .line 811
-    const/high16 v10, 0x2e000000
+    :cond_27
+    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->r:Landroid/graphics/drawable/ColorDrawable;
 
     .line 812
     .line 813
-    invoke-direct {v0, v10}, Landroid/graphics/drawable/ColorDrawable;-><init>(I)V
+    if-nez v0, :cond_28
 
     .line 814
     .line 815
+    new-instance v0, Landroid/graphics/drawable/ColorDrawable;
+
     .line 816
+    .line 817
+    const/high16 v10, 0x2e000000
+
+    .line 818
+    .line 819
+    invoke-direct {v0, v10}, Landroid/graphics/drawable/ColorDrawable;-><init>(I)V
+
+    .line 820
+    .line 821
+    .line 822
     iput-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->r:Landroid/graphics/drawable/ColorDrawable;
 
-    .line 817
-    .line 818
+    .line 823
+    .line 824
     :cond_28
     invoke-virtual {v0, v8}, Landroid/graphics/drawable/ColorDrawable;->setAlpha(I)V
 
-    .line 819
-    .line 820
-    .line 821
-    sget-object v0, Lgkb;->r0:Landroid/graphics/drawable/Drawable;
-
-    .line 822
-    .line 823
-    invoke-virtual {v0, v8}, Landroid/graphics/drawable/Drawable;->setAlpha(I)V
-
-    .line 824
     .line 825
     .line 826
+    .line 827
+    sget-object v0, Lw7e;->p0:Landroid/graphics/drawable/Drawable;
+
+    .line 828
+    .line 829
+    invoke-virtual {v0, v8}, Landroid/graphics/drawable/Drawable;->setAlpha(I)V
+
+    .line 830
+    .line 831
+    .line 832
     :cond_29
     iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
 
-    .line 827
-    .line 828
-    invoke-virtual {v1, v0}, Landroid/view/ViewGroup;->bringChildToFront(Landroid/view/View;)V
-
-    .line 829
-    .line 830
-    .line 831
-    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->x:Lorg/telegram/ui/ActionBar/b;
-
-    .line 832
     .line 833
-    if-eqz v0, :cond_2a
-
     .line 834
-    .line 835
     invoke-virtual {v1, v0}, Landroid/view/ViewGroup;->bringChildToFront(Landroid/view/View;)V
 
+    .line 835
     .line 836
     .line 837
+    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->x:Lorg/telegram/ui/ActionBar/b;
+
     .line 838
+    .line 839
+    if-eqz v0, :cond_2a
+
+    .line 840
+    .line 841
+    invoke-virtual {v1, v0}, Landroid/view/ViewGroup;->bringChildToFront(Landroid/view/View;)V
+
+    .line 842
+    .line 843
+    .line 844
     :cond_2a
     if-nez v7, :cond_2b
 
-    .line 839
-    .line 840
+    .line 845
+    .line 846
     invoke-virtual {v1, v5, v2}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U(Lorg/telegram/ui/ActionBar/e;Z)V
 
-    .line 841
-    .line 842
-    .line 843
-    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I0:Landroid/view/View;
-
-    .line 844
-    .line 845
-    if-eqz v0, :cond_2b
-
-    .line 846
     .line 847
-    invoke-virtual {v0, v8}, Landroid/view/View;->setVisibility(I)V
-
     .line 848
     .line 849
+    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L0:Landroid/view/View;
+
     .line 850
-    :cond_2b
-    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->r0:Landroid/animation/AnimatorSet;
-
     .line 851
+    if-eqz v0, :cond_2b
+
     .line 852
-    if-eqz v0, :cond_2c
-
     .line 853
-    .line 854
-    invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->getThemeDescriptions()Ljava/util/ArrayList;
+    invoke-virtual {v0, v8}, Landroid/view/View;->setVisibility(I)V
 
+    .line 854
     .line 855
     .line 856
-    .line 857
-    move-result-object v0
+    :cond_2b
+    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->u0:Landroid/animation/AnimatorSet;
 
+    .line 857
     .line 858
-    iput-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->j0:Ljava/util/ArrayList;
+    if-eqz v0, :cond_2c
 
     .line 859
     .line 860
-    :cond_2c
-    const/high16 v10, 0x3f800000    # 1.0f
+    invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->getThemeDescriptions()Ljava/util/ArrayList;
 
     .line 861
     .line 862
-    if-nez v7, :cond_2f
-
     .line 863
+    move-result-object v0
+
     .line 864
-    if-nez v6, :cond_2f
+    iput-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->m0:Ljava/util/ArrayList;
 
     .line 865
     .line 866
-    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I0:Landroid/view/View;
+    :cond_2c
+    const/high16 v10, 0x3f800000    # 1.0f
 
     .line 867
     .line 868
-    if-eqz v0, :cond_2d
+    if-nez v7, :cond_2f
 
     .line 869
     .line 870
-    invoke-virtual {v0, v10}, Landroid/view/View;->setAlpha(F)V
+    if-nez v6, :cond_2f
 
     .line 871
     .line 872
+    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L0:Landroid/view/View;
+
     .line 873
-    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I0:Landroid/view/View;
-
     .line 874
-    .line 875
-    invoke-virtual {v0, v8}, Landroid/view/View;->setVisibility(I)V
+    if-eqz v0, :cond_2d
 
+    .line 875
     .line 876
+    invoke-virtual {v0, v10}, Landroid/view/View;->setAlpha(F)V
+
     .line 877
     .line 878
+    .line 879
+    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L0:Landroid/view/View;
+
+    .line 880
+    .line 881
+    invoke-virtual {v0, v8}, Landroid/view/View;->setVisibility(I)V
+
+    .line 882
+    .line 883
+    .line 884
     :cond_2d
     if-eqz v5, :cond_2e
 
-    .line 879
-    .line 880
-    invoke-virtual {v5, v8, v8}, Lorg/telegram/ui/ActionBar/e;->onTransitionAnimationStart(ZZ)V
-
-    .line 881
-    .line 882
-    .line 883
-    invoke-virtual {v5, v8, v8}, Lorg/telegram/ui/ActionBar/e;->onTransitionAnimationEnd(ZZ)V
-
-    .line 884
     .line 885
     .line 886
-    :cond_2e
-    invoke-virtual {v4, v9, v8}, Lorg/telegram/ui/ActionBar/e;->onTransitionAnimationStart(ZZ)V
+    invoke-virtual {v5, v8, v8}, Lorg/telegram/ui/ActionBar/e;->onTransitionAnimationStart(ZZ)V
 
     .line 887
     .line 888
     .line 889
-    invoke-virtual {v4, v9, v8}, Lorg/telegram/ui/ActionBar/e;->onTransitionAnimationEnd(ZZ)V
+    invoke-virtual {v5, v8, v8}, Lorg/telegram/ui/ActionBar/e;->onTransitionAnimationEnd(ZZ)V
 
     .line 890
     .line 891
     .line 892
-    invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->onBecomeFullyVisible()V
+    :cond_2e
+    invoke-virtual {v4, v9, v8}, Lorg/telegram/ui/ActionBar/e;->onTransitionAnimationStart(ZZ)V
 
     .line 893
     .line 894
     .line 895
-    return v9
+    invoke-virtual {v4, v9, v8}, Lorg/telegram/ui/ActionBar/e;->onTransitionAnimationEnd(ZZ)V
 
     .line 896
-    :cond_2f
-    iget-boolean v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H0:Z
-
     .line 897
     .line 898
-    const-wide/16 v13, 0xc8
+    invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->onBecomeFullyVisible()V
 
     .line 899
     .line 900
-    if-eqz v0, :cond_32
-
     .line 901
+    return v9
+
     .line 902
-    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    :cond_2f
+    iget-boolean v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K0:Z
 
     .line 903
     .line 904
-    invoke-interface {v0}, Ljava/util/List;->size()I
+    const-wide/16 v13, 0xc8
 
     .line 905
     .line 906
-    .line 907
-    move-result v0
+    if-eqz v0, :cond_32
 
+    .line 907
     .line 908
-    if-ne v0, v9, :cond_32
+    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 909
     .line 910
-    invoke-virtual {v1, v5, v2}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U(Lorg/telegram/ui/ActionBar/e;Z)V
+    invoke-interface {v0}, Ljava/util/List;->size()I
 
     .line 911
     .line 912
     .line 913
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    move-result v0
 
     .line 914
+    if-ne v0, v9, :cond_32
+
     .line 915
     .line 916
-    move-result-wide v2
+    invoke-virtual {v1, v5, v2}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U(Lorg/telegram/ui/ActionBar/e;Z)V
 
     .line 917
-    iput-wide v2, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->C0:J
-
     .line 918
     .line 919
-    iput-boolean v9, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a0:Z
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     .line 920
     .line 921
-    new-instance v0, Lgc2;
-
     .line 922
+    move-result-wide v2
+
     .line 923
-    const/16 v2, 0x15
+    iput-wide v2, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F0:J
 
     .line 924
     .line 925
-    invoke-direct {v0, v5, v4, v2}, Lgc2;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    iput-boolean v9, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d0:Z
 
     .line 926
     .line 927
+    new-instance v0, Lhc2;
+
     .line 928
-    iput-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->G0:Ljava/lang/Runnable;
-
     .line 929
+    const/16 v2, 0x15
+
     .line 930
-    new-instance v0, Ljava/util/ArrayList;
-
     .line 931
-    .line 932
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v0, v5, v4, v2}, Lhc2;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
+    .line 932
     .line 933
     .line 934
+    iput-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->J0:Ljava/lang/Runnable;
+
     .line 935
-    move/from16 v2, v19
-
     .line 936
+    new-instance v0, Ljava/util/ArrayList;
+
     .line 937
-    new-array v3, v2, [F
-
     .line 938
-    .line 939
-    fill-array-data v3, :array_0
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
+    .line 939
     .line 940
     .line 941
+    move/from16 v2, v19
+
     .line 942
-    sget-object v6, Landroid/view/View;->ALPHA:Landroid/util/Property;
-
     .line 943
-    .line 944
-    invoke-static {v1, v6, v3}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+    new-array v3, v2, [F
 
+    .line 944
     .line 945
+    fill-array-data v3, :array_0
+
     .line 946
     .line 947
-    move-result-object v3
-
     .line 948
-    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    sget-object v6, Landroid/view/View;->ALPHA:Landroid/util/Property;
 
     .line 949
     .line 950
-    .line 951
-    new-array v3, v2, [F
+    invoke-static {v1, v6, v3}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
 
+    .line 951
     .line 952
     .line 953
-    fill-array-data v3, :array_1
-
-    .line 954
-    .line 955
-    .line 956
-    sget-object v7, Landroid/view/View;->SCALE_X:Landroid/util/Property;
-
-    .line 957
-    .line 958
-    invoke-static {v1, v7, v3}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
-
-    .line 959
-    .line 960
-    .line 961
     move-result-object v3
 
-    .line 962
+    .line 954
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 955
+    .line 956
+    .line 957
+    new-array v3, v2, [F
+
+    .line 958
+    .line 959
+    fill-array-data v3, :array_1
+
+    .line 960
+    .line 961
+    .line 962
+    sget-object v7, Landroid/view/View;->SCALE_X:Landroid/util/Property;
 
     .line 963
     .line 964
-    .line 965
-    new-array v3, v2, [F
-
-    .line 966
-    .line 967
-    fill-array-data v3, :array_2
-
-    .line 968
-    .line 969
-    .line 970
-    sget-object v7, Landroid/view/View;->SCALE_Y:Landroid/util/Property;
-
-    .line 971
-    .line 972
     invoke-static {v1, v7, v3}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
 
-    .line 973
-    .line 974
-    .line 975
+    .line 965
+    .line 966
+    .line 967
     move-result-object v3
 
-    .line 976
+    .line 968
     invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 969
+    .line 970
+    .line 971
+    new-array v3, v2, [F
+
+    .line 972
+    .line 973
+    fill-array-data v3, :array_2
+
+    .line 974
+    .line 975
+    .line 976
+    sget-object v7, Landroid/view/View;->SCALE_Y:Landroid/util/Property;
 
     .line 977
     .line 978
-    .line 979
-    iget-object v3, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I0:Landroid/view/View;
+    invoke-static {v1, v7, v3}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
 
+    .line 979
     .line 980
     .line 981
-    if-eqz v3, :cond_30
+    move-result-object v3
 
     .line 982
-    .line 983
-    invoke-virtual {v3, v8}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
+    .line 983
     .line 984
     .line 985
+    iget-object v3, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L0:Landroid/view/View;
+
     .line 986
-    iget-object v3, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I0:Landroid/view/View;
-
     .line 987
+    if-eqz v3, :cond_30
+
     .line 988
-    new-array v2, v2, [F
-
     .line 989
-    .line 990
-    fill-array-data v2, :array_3
+    invoke-virtual {v3, v8}, Landroid/view/View;->setVisibility(I)V
 
+    .line 990
     .line 991
     .line 992
-    .line 993
-    invoke-static {v3, v6, v2}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+    iget-object v3, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L0:Landroid/view/View;
 
+    .line 993
     .line 994
+    new-array v2, v2, [F
+
     .line 995
     .line 996
-    move-result-object v2
+    fill-array-data v2, :array_3
 
     .line 997
-    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
     .line 998
     .line 999
+    invoke-static {v3, v6, v2}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+
     .line 1000
+    .line 1001
+    .line 1002
+    move-result-object v2
+
+    .line 1003
+    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 1004
+    .line 1005
+    .line 1006
     :cond_30
     if-eqz v5, :cond_31
 
-    .line 1001
-    .line 1002
-    invoke-virtual {v5, v8, v8}, Lorg/telegram/ui/ActionBar/e;->onTransitionAnimationStart(ZZ)V
-
-    .line 1003
-    .line 1004
-    .line 1005
-    :cond_31
-    invoke-virtual {v4, v9, v8}, Lorg/telegram/ui/ActionBar/e;->onTransitionAnimationStart(ZZ)V
-
-    .line 1006
     .line 1007
     .line 1008
-    new-instance v2, Landroid/animation/AnimatorSet;
+    invoke-virtual {v5, v8, v8}, Lorg/telegram/ui/ActionBar/e;->onTransitionAnimationStart(ZZ)V
 
     .line 1009
     .line 1010
-    invoke-direct {v2}, Landroid/animation/AnimatorSet;-><init>()V
-
     .line 1011
+    :cond_31
+    invoke-virtual {v4, v9, v8}, Lorg/telegram/ui/ActionBar/e;->onTransitionAnimationStart(ZZ)V
+
     .line 1012
     .line 1013
-    iput-object v2, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L:Landroid/animation/AnimatorSet;
-
     .line 1014
-    .line 1015
-    invoke-virtual {v2, v0}, Landroid/animation/AnimatorSet;->playTogether(Ljava/util/Collection;)V
+    new-instance v2, Landroid/animation/AnimatorSet;
 
+    .line 1015
     .line 1016
+    invoke-direct {v2}, Landroid/animation/AnimatorSet;-><init>()V
+
     .line 1017
     .line 1018
-    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L:Landroid/animation/AnimatorSet;
-
     .line 1019
+    iput-object v2, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->O:Landroid/animation/AnimatorSet;
+
     .line 1020
-    sget-object v2, Ld03;->h:Ld03;
-
     .line 1021
-    .line 1022
-    invoke-virtual {v0, v2}, Landroid/animation/AnimatorSet;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+    invoke-virtual {v2, v0}, Landroid/animation/AnimatorSet;->playTogether(Ljava/util/Collection;)V
 
+    .line 1022
     .line 1023
     .line 1024
+    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->O:Landroid/animation/AnimatorSet;
+
     .line 1025
-    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L:Landroid/animation/AnimatorSet;
-
     .line 1026
-    .line 1027
-    invoke-virtual {v0, v13, v14}, Landroid/animation/AnimatorSet;->setDuration(J)Landroid/animation/AnimatorSet;
+    sget-object v2, Lb03;->h:Lb03;
 
+    .line 1027
     .line 1028
+    invoke-virtual {v0, v2}, Landroid/animation/AnimatorSet;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+
     .line 1029
     .line 1030
-    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L:Landroid/animation/AnimatorSet;
-
     .line 1031
+    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->O:Landroid/animation/AnimatorSet;
+
     .line 1032
-    new-instance v2, Li6;
-
     .line 1033
-    .line 1034
-    invoke-direct {v2, v1, v9}, Li6;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;B)V
+    invoke-virtual {v0, v13, v14}, Landroid/animation/AnimatorSet;->setDuration(J)Landroid/animation/AnimatorSet;
 
+    .line 1034
     .line 1035
     .line 1036
-    .line 1037
-    invoke-virtual {v0, v2}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->O:Landroid/animation/AnimatorSet;
 
+    .line 1037
     .line 1038
+    new-instance v2, Lh6;
+
     .line 1039
     .line 1040
-    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L:Landroid/animation/AnimatorSet;
+    invoke-direct {v2, v1, v9}, Lh6;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;B)V
 
     .line 1041
     .line 1042
-    invoke-virtual {v0}, Landroid/animation/AnimatorSet;->start()V
-
     .line 1043
+    invoke-virtual {v0, v2}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+
     .line 1044
     .line 1045
-    return v9
-
     .line 1046
-    :cond_32
-    iput-boolean v6, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b0:Z
+    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->O:Landroid/animation/AnimatorSet;
 
     .line 1047
     .line 1048
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    invoke-virtual {v0}, Landroid/animation/AnimatorSet;->start()V
 
     .line 1049
     .line 1050
     .line 1051
-    move-result-wide v12
+    return v9
 
     .line 1052
-    iput-wide v12, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->C0:J
+    :cond_32
+    iput-boolean v6, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e0:Z
 
     .line 1053
     .line 1054
-    iput-boolean v9, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a0:Z
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     .line 1055
     .line 1056
-    new-instance v0, Lc77;
-
     .line 1057
+    move-result-wide v12
+
     .line 1058
-    move-object/from16 v20, v4
+    iput-wide v12, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F0:J
 
     .line 1059
     .line 1060
-    move v4, v2
+    iput-boolean v9, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d0:Z
 
     .line 1061
-    move v2, v6
-
     .line 1062
-    move-object/from16 v6, v20
+    new-instance v0, Le87;
 
     .line 1063
     .line 1064
-    invoke-direct/range {v0 .. v6}, Lc77;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;ZLorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;ZLorg/telegram/ui/ActionBar/e;Lorg/telegram/ui/ActionBar/e;)V
+    move-object/from16 v20, v4
 
     .line 1065
     .line 1066
+    move v4, v2
+
     .line 1067
-    move-object v3, v5
+    move v2, v6
 
     .line 1068
-    move-object v4, v6
+    move-object/from16 v6, v20
 
     .line 1069
-    iput-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->G0:Ljava/lang/Runnable;
-
     .line 1070
-    .line 1071
-    invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->needDelayOpenAnimation()Z
+    invoke-direct/range {v0 .. v6}, Le87;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;ZLorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;ZLorg/telegram/ui/ActionBar/e;Lorg/telegram/ui/ActionBar/e;)V
 
+    .line 1071
     .line 1072
     .line 1073
+    move-object v3, v5
+
     .line 1074
-    move-result v0
+    move-object v4, v6
 
     .line 1075
-    xor-int/lit8 v5, v0, 0x1
+    iput-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->J0:Ljava/lang/Runnable;
 
     .line 1076
     .line 1077
-    if-nez v0, :cond_34
+    invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->needDelayOpenAnimation()Z
 
     .line 1078
     .line 1079
-    if-eqz v3, :cond_33
-
     .line 1080
+    move-result v0
+
     .line 1081
-    invoke-virtual {v3, v8, v8}, Lorg/telegram/ui/ActionBar/e;->onTransitionAnimationStart(ZZ)V
+    xor-int/lit8 v5, v0, 0x1
 
     .line 1082
     .line 1083
-    .line 1084
-    :cond_33
-    invoke-virtual {v4, v9, v8}, Lorg/telegram/ui/ActionBar/e;->onTransitionAnimationStart(ZZ)V
+    if-nez v0, :cond_34
 
+    .line 1084
     .line 1085
+    if-eqz v3, :cond_33
+
     .line 1086
     .line 1087
-    :cond_34
-    iput-boolean v8, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Z
+    invoke-virtual {v3, v8, v8}, Lorg/telegram/ui/ActionBar/e;->onTransitionAnimationStart(ZZ)V
 
     .line 1088
     .line 1089
-    iput-object v3, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->J:Lorg/telegram/ui/ActionBar/e;
-
     .line 1090
-    .line 1091
-    iput-object v4, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I:Lorg/telegram/ui/ActionBar/e;
+    :cond_33
+    invoke-virtual {v4, v9, v8}, Lorg/telegram/ui/ActionBar/e;->onTransitionAnimationStart(ZZ)V
 
+    .line 1091
     .line 1092
     .line 1093
-    if-nez v2, :cond_35
+    :cond_34
+    iput-boolean v8, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b1:Z
 
     .line 1094
     .line 1095
-    new-instance v0, Lh6;
+    iput-object v3, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->M:Lorg/telegram/ui/ActionBar/e;
 
     .line 1096
     .line 1097
-    const/4 v6, 0x5
+    iput-object v4, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L:Lorg/telegram/ui/ActionBar/e;
 
     .line 1098
-    invoke-direct {v0, v1, v6}, Lh6;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;B)V
-
     .line 1099
+    if-nez v2, :cond_35
+
     .line 1100
     .line 1101
-    invoke-virtual {v4, v9, v0}, Lorg/telegram/ui/ActionBar/e;->onCustomTransitionAnimation(ZLjava/lang/Runnable;)Landroid/animation/AnimatorSet;
+    new-instance v0, Lg6;
 
     .line 1102
     .line 1103
+    const/4 v6, 0x4
+
     .line 1104
-    move-result-object v13
+    invoke-direct {v0, v1, v6}, Lg6;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;B)V
 
     .line 1105
-    goto :goto_11
-
     .line 1106
-    :cond_35
-    const/4 v13, 0x0
-
     .line 1107
-    :goto_11
-    if-nez v13, :cond_3b
+    invoke-virtual {v4, v9, v0}, Lorg/telegram/ui/ActionBar/e;->onCustomTransitionAnimation(ZLjava/lang/Runnable;)Landroid/animation/AnimatorSet;
 
     .line 1108
     .line 1109
-    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
-
     .line 1110
+    move-result-object v13
+
     .line 1111
-    invoke-virtual {v0, v15}, Landroid/view/View;->setAlpha(F)V
+    goto :goto_11
 
     .line 1112
+    :cond_35
+    const/4 v13, 0x0
+
     .line 1113
+    :goto_11
+    if-nez v13, :cond_3b
+
     .line 1114
+    .line 1115
     iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
 
-    .line 1115
     .line 1116
-    if-eqz v2, :cond_36
-
     .line 1117
-    .line 1118
-    invoke-virtual {v0, v15}, Landroid/view/View;->setTranslationX(F)V
+    invoke-virtual {v0, v15}, Landroid/view/View;->setAlpha(F)V
 
+    .line 1118
     .line 1119
     .line 1120
-    .line 1121
     iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
 
+    .line 1121
     .line 1122
-    .line 1123
-    const v6, 0x3f666666    # 0.9f
+    if-eqz v2, :cond_36
 
+    .line 1123
     .line 1124
+    invoke-virtual {v0, v15}, Landroid/view/View;->setTranslationX(F)V
+
     .line 1125
     .line 1126
-    invoke-virtual {v0, v6}, Landroid/view/View;->setScaleX(F)V
-
     .line 1127
+    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
+
     .line 1128
     .line 1129
-    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
+    const v6, 0x3f666666    # 0.9f
 
     .line 1130
     .line 1131
-    invoke-virtual {v0, v6}, Landroid/view/View;->setScaleY(F)V
-
     .line 1132
+    invoke-virtual {v0, v6}, Landroid/view/View;->setScaleX(F)V
+
     .line 1133
     .line 1134
-    goto :goto_12
-
     .line 1135
-    :cond_36
-    const/high16 v6, 0x42400000    # 48.0f
+    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
 
     .line 1136
     .line 1137
-    invoke-virtual {v0, v6}, Landroid/view/View;->setTranslationX(F)V
+    invoke-virtual {v0, v6}, Landroid/view/View;->setScaleY(F)V
 
     .line 1138
     .line 1139
     .line 1140
-    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
+    goto :goto_12
 
     .line 1141
-    .line 1142
-    invoke-virtual {v0, v10}, Landroid/view/View;->setScaleX(F)V
+    :cond_36
+    const/high16 v6, 0x42400000    # 48.0f
 
+    .line 1142
     .line 1143
+    invoke-virtual {v0, v6}, Landroid/view/View;->setTranslationX(F)V
+
     .line 1144
     .line 1145
+    .line 1146
     iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
 
-    .line 1146
     .line 1147
-    invoke-virtual {v0, v10}, Landroid/view/View;->setScaleY(F)V
-
     .line 1148
+    invoke-virtual {v0, v10}, Landroid/view/View;->setScaleX(F)V
+
     .line 1149
     .line 1150
-    :goto_12
+    .line 1151
     iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
 
-    .line 1151
     .line 1152
-    iget-boolean v0, v0, Lorg/telegram/ui/ActionBar/b;->b:Z
-
     .line 1153
-    .line 1154
-    if-nez v0, :cond_38
+    invoke-virtual {v0, v10}, Landroid/view/View;->setScaleY(F)V
 
+    .line 1154
     .line 1155
     .line 1156
-    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w:Lorg/telegram/ui/ActionBar/b;
+    :goto_12
+    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
 
     .line 1157
     .line 1158
@@ -5690,154 +5813,154 @@
 
     .line 1161
     .line 1162
-    invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->needDelayOpenAnimation()Z
+    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w:Lorg/telegram/ui/ActionBar/b;
 
     .line 1163
     .line 1164
-    .line 1165
-    move-result v0
+    iget-boolean v0, v0, Lorg/telegram/ui/ActionBar/b;->b:Z
 
+    .line 1165
     .line 1166
-    if-eqz v0, :cond_37
+    if-nez v0, :cond_38
 
     .line 1167
     .line 1168
-    new-instance v0, Lo6;
+    invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->needDelayOpenAnimation()Z
 
     .line 1169
     .line 1170
-    invoke-direct {v0, v1, v4, v2, v8}, Lo6;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZB)V
-
     .line 1171
+    move-result v0
+
     .line 1172
+    if-eqz v0, :cond_37
+
     .line 1173
-    iput-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e:Ljava/lang/Runnable;
-
     .line 1174
+    new-instance v0, Ln6;
+
     .line 1175
-    const-wide/16 v1, 0xc8
-
     .line 1176
-    .line 1177
-    invoke-static {v0, v1, v2}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    invoke-direct {v0, v1, v4, v2, v8}, Ln6;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZB)V
 
+    .line 1177
     .line 1178
     .line 1179
-    .line 1180
-    return v9
+    iput-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e:Ljava/lang/Runnable;
 
+    .line 1180
     .line 1181
-    :cond_37
-    invoke-virtual {v1, v9, v9, v2}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->f0(ZZZ)V
+    const-wide/16 v1, 0xc8
 
     .line 1182
     .line 1183
+    invoke-static {v0, v1, v2}, Lgm;->i3(Ljava/lang/Runnable;J)V
+
     .line 1184
+    .line 1185
+    .line 1186
     return v9
 
-    .line 1185
-    :cond_38
-    if-eqz v3, :cond_39
-
-    .line 1186
     .line 1187
-    if-nez v2, :cond_39
+    :cond_37
+    invoke-virtual {v1, v9, v9, v2}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->f0(ZZZ)V
 
     .line 1188
     .line 1189
+    .line 1190
+    return v9
+
+    .line 1191
+    :cond_38
+    if-eqz v3, :cond_39
+
+    .line 1192
+    .line 1193
+    if-nez v2, :cond_39
+
+    .line 1194
+    .line 1195
     invoke-virtual {v3}, Lorg/telegram/ui/ActionBar/e;->saveKeyboardPositionBeforeTransition()V
 
-    .line 1190
-    .line 1191
-    .line 1192
+    .line 1196
+    .line 1197
+    .line 1198
     :cond_39
-    new-instance v0, Lm6;
+    new-instance v0, Ll6;
 
-    .line 1193
-    .line 1194
+    .line 1199
+    .line 1200
     move/from16 v20, v5
 
-    .line 1195
-    .line 1196
-    move v5, v2
-
-    .line 1197
-    move/from16 v2, v20
-
-    .line 1198
-    .line 1199
-    invoke-direct/range {v0 .. v5}, Lm6;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;ZLorg/telegram/ui/ActionBar/e;Lorg/telegram/ui/ActionBar/e;Z)V
-
-    .line 1200
     .line 1201
     .line 1202
-    move v2, v5
+    move v5, v2
 
     .line 1203
-    iput-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d:Ljava/lang/Runnable;
+    move/from16 v2, v20
 
     .line 1204
     .line 1205
-    invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->needDelayOpenAnimation()Z
+    invoke-direct/range {v0 .. v5}, Ll6;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;ZLorg/telegram/ui/ActionBar/e;Lorg/telegram/ui/ActionBar/e;Z)V
 
     .line 1206
     .line 1207
     .line 1208
-    move-result v0
+    move v2, v5
 
     .line 1209
-    if-eqz v0, :cond_3a
+    iput-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d:Ljava/lang/Runnable;
 
     .line 1210
     .line 1211
-    new-instance v0, Ln6;
+    invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->needDelayOpenAnimation()Z
 
     .line 1212
     .line 1213
-    invoke-direct {v0, v1, v3, v4, v2}, Ln6;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;Lorg/telegram/ui/ActionBar/e;Lorg/telegram/ui/ActionBar/e;Z)V
-
     .line 1214
+    move-result v0
+
     .line 1215
+    if-eqz v0, :cond_3a
+
     .line 1216
-    iput-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e:Ljava/lang/Runnable;
-
     .line 1217
+    new-instance v0, Lm6;
+
     .line 1218
-    :cond_3a
-    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d:Ljava/lang/Runnable;
-
     .line 1219
-    .line 1220
-    const-wide/16 v1, 0xfa
+    invoke-direct {v0, v1, v3, v4, v2}, Lm6;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;Lorg/telegram/ui/ActionBar/e;Lorg/telegram/ui/ActionBar/e;Z)V
 
+    .line 1220
     .line 1221
     .line 1222
-    invoke-static {v0, v1, v2}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    iput-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e:Ljava/lang/Runnable;
 
     .line 1223
     .line 1224
-    .line 1225
-    return v9
+    :cond_3a
+    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d:Ljava/lang/Runnable;
 
+    .line 1225
     .line 1226
-    :cond_3b
-    if-nez v2, :cond_3d
+    const-wide/16 v1, 0xfa
 
     .line 1227
     .line 1228
-    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
+    invoke-static {v0, v1, v2}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 1229
     .line 1230
-    iget-boolean v0, v0, Lorg/telegram/ui/ActionBar/b;->b:Z
-
     .line 1231
+    return v9
+
     .line 1232
-    if-nez v0, :cond_3c
+    :cond_3b
+    if-nez v2, :cond_3d
 
     .line 1233
     .line 1234
-    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w:Lorg/telegram/ui/ActionBar/b;
+    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
 
     .line 1235
     .line 1236
@@ -5845,74 +5968,86 @@
 
     .line 1237
     .line 1238
-    if-eqz v0, :cond_3d
+    if-nez v0, :cond_3c
 
     .line 1239
     .line 1240
-    :cond_3c
-    if-eqz v3, :cond_3d
+    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w:Lorg/telegram/ui/ActionBar/b;
 
     .line 1241
     .line 1242
-    invoke-virtual {v3}, Lorg/telegram/ui/ActionBar/e;->saveKeyboardPositionBeforeTransition()V
+    iget-boolean v0, v0, Lorg/telegram/ui/ActionBar/b;->b:Z
 
     .line 1243
     .line 1244
-    .line 1245
-    :cond_3d
-    iput-object v13, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L:Landroid/animation/AnimatorSet;
+    if-eqz v0, :cond_3d
 
+    .line 1245
     .line 1246
+    :cond_3c
+    if-eqz v3, :cond_3d
+
     .line 1247
+    .line 1248
+    invoke-virtual {v3}, Lorg/telegram/ui/ActionBar/e;->saveKeyboardPositionBeforeTransition()V
+
+    .line 1249
+    .line 1250
+    .line 1251
+    :cond_3d
+    iput-object v13, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->O:Landroid/animation/AnimatorSet;
+
+    .line 1252
+    .line 1253
     return v9
 
-    .line 1248
+    .line 1254
     :cond_3e
     return v8
 
-    .line 1249
+    .line 1255
     :array_0
     .array-data 4
         0x0
         0x3f800000    # 1.0f
     .end array-data
 
-    .line 1250
-    .line 1251
-    .line 1252
-    .line 1253
-    .line 1254
-    .line 1255
     .line 1256
     .line 1257
-    :array_1
-    .array-data 4
-        0x3f666666    # 0.9f
-        0x3f800000    # 1.0f
-    .end array-data
-
     .line 1258
     .line 1259
     .line 1260
     .line 1261
     .line 1262
     .line 1263
-    .line 1264
-    .line 1265
-    :array_2
+    :array_1
     .array-data 4
         0x3f666666    # 0.9f
         0x3f800000    # 1.0f
     .end array-data
 
+    .line 1264
+    .line 1265
     .line 1266
     .line 1267
     .line 1268
     .line 1269
     .line 1270
     .line 1271
+    :array_2
+    .array-data 4
+        0x3f666666    # 0.9f
+        0x3f800000    # 1.0f
+    .end array-data
+
     .line 1272
     .line 1273
+    .line 1274
+    .line 1275
+    .line 1276
+    .line 1277
+    .line 1278
+    .line 1279
     :array_3
     .array-data 4
         0x0
@@ -5924,16 +6059,16 @@
     .locals 1
 
     .line 1
-    new-instance v0, Lgh5;
+    new-instance v0, Loj5;
 
     .line 2
     .line 3
-    invoke-direct {v0, p1}, Lgh5;-><init>(Lorg/telegram/ui/ActionBar/e;)V
+    invoke-direct {v0, p1}, Loj5;-><init>(Lorg/telegram/ui/ActionBar/e;)V
 
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0, v0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Q(Lgh5;)Z
+    invoke-virtual {p0, v0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Q(Loj5;)Z
 
     .line 7
     .line 8
@@ -5948,20 +6083,20 @@
     .locals 1
 
     .line 1
-    new-instance v0, Lgh5;
+    new-instance v0, Loj5;
 
     .line 2
     .line 3
-    invoke-direct {v0, p1}, Lgh5;-><init>(Lorg/telegram/ui/ActionBar/e;)V
+    invoke-direct {v0, p1}, Loj5;-><init>(Lorg/telegram/ui/ActionBar/e;)V
 
     .line 4
     .line 5
     .line 6
-    iput-boolean p2, v0, Lgh5;->b:Z
+    iput-boolean p2, v0, Loj5;->b:Z
 
     .line 7
     .line 8
-    invoke-virtual {p0, v0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Q(Lgh5;)Z
+    invoke-virtual {p0, v0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Q(Loj5;)Z
 
     .line 9
     .line 10
@@ -5976,38 +6111,38 @@
     .locals 1
 
     .line 1
-    new-instance v0, Lgh5;
+    new-instance v0, Loj5;
 
     .line 2
     .line 3
-    invoke-direct {v0, p1}, Lgh5;-><init>(Lorg/telegram/ui/ActionBar/e;)V
+    invoke-direct {v0, p1}, Loj5;-><init>(Lorg/telegram/ui/ActionBar/e;)V
 
     .line 4
     .line 5
     .line 6
-    iput-boolean p2, v0, Lgh5;->b:Z
+    iput-boolean p2, v0, Loj5;->b:Z
 
     .line 7
     .line 8
-    iput-boolean p3, v0, Lgh5;->c:Z
+    iput-boolean p3, v0, Loj5;->c:Z
 
     .line 9
     .line 10
     const/4 p1, 0x1
 
     .line 11
-    iput-boolean p1, v0, Lgh5;->d:Z
+    iput-boolean p1, v0, Loj5;->d:Z
 
     .line 12
     .line 13
     const/4 p1, 0x0
 
     .line 14
-    iput-boolean p1, v0, Lgh5;->e:Z
+    iput-boolean p1, v0, Loj5;->e:Z
 
     .line 15
     .line 16
-    invoke-virtual {p0, v0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Q(Lgh5;)Z
+    invoke-virtual {p0, v0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Q(Loj5;)Z
 
     .line 17
     .line 18
@@ -6052,12 +6187,12 @@
     const/4 p2, 0x0
 
     .line 16
-    invoke-virtual {p1, p2}, Lorg/telegram/ui/ActionBar/e;->setParentLayout(Ljh5;)V
+    invoke-virtual {p1, p2}, Lorg/telegram/ui/ActionBar/e;->setParentLayout(Lrj5;)V
 
     .line 17
     .line 18
     .line 19
-    iget-object p2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object p2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 20
     .line 21
@@ -6066,7 +6201,7 @@
     .line 22
     .line 23
     .line 24
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I()V
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H()V
 
     .line 25
     .line 26
@@ -6123,7 +6258,7 @@
     move-exception v0
 
     .line 50
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 51
     .line 52
@@ -6147,7 +6282,7 @@
     move-exception p2
 
     .line 60
-    invoke-static {p2}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p2}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 61
     .line 62
@@ -6162,7 +6297,7 @@
 
     .line 66
     .line 67
-    iget-boolean v0, p2, Lorg/telegram/ui/ActionBar/a;->L:Z
+    iget-boolean v0, p2, Lorg/telegram/ui/ActionBar/a;->O:Z
 
     .line 68
     .line 69
@@ -6221,7 +6356,7 @@
     .locals 3
 
     .line 1
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a0:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d0:Z
 
     .line 2
     .line 3
@@ -6229,7 +6364,7 @@
 
     .line 4
     .line 5
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U:Z
 
     .line 6
     .line 7
@@ -6237,7 +6372,7 @@
 
     .line 8
     .line 9
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 10
     .line 11
@@ -6279,7 +6414,7 @@
 
     .line 27
     .line 28
-    iget-object v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 29
     .line 30
@@ -6300,7 +6435,7 @@
     .line 37
     .line 38
     .line 39
-    iget-object v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 40
     .line 41
@@ -6316,7 +6451,7 @@
 
     .line 46
     .line 47
-    invoke-virtual {v2, p0}, Lorg/telegram/ui/ActionBar/e;->setParentLayout(Ljh5;)V
+    invoke-virtual {v2, p0}, Lorg/telegram/ui/ActionBar/e;->setParentLayout(Lrj5;)V
 
     .line 48
     .line 49
@@ -6329,7 +6464,7 @@
 
     .line 53
     :cond_2
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Q0:Lfh5;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->T0:Lnj5;
 
     .line 54
     .line 55
@@ -6337,7 +6472,7 @@
 
     .line 56
     .line 57
-    invoke-interface {v0, p0, p1}, Lfh5;->b(Lorg/telegram/ui/ActionBar/ActionBarLayout;Z)V
+    invoke-interface {v0, p0, p1}, Lnj5;->b(Lorg/telegram/ui/ActionBar/ActionBarLayout;Z)V
 
     .line 58
     .line 59
@@ -6360,15 +6495,15 @@
     const/4 v0, 0x1
 
     .line 67
-    iput-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->z0:Z
+    iput-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->C0:Z
 
     .line 68
     .line 69
-    iput-boolean p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->A0:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->D0:Z
 
     .line 70
     .line 71
-    iput-boolean p2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->B0:Z
+    iput-boolean p2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->E0:Z
 
     .line 72
     .line 73
@@ -6415,15 +6550,15 @@
     const/4 v0, 0x0
 
     .line 12
-    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->E:Lorg/telegram/ui/ActionBar/a;
+    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H:Lorg/telegram/ui/ActionBar/a;
 
     .line 13
     .line 14
-    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I:Lorg/telegram/ui/ActionBar/e;
+    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L:Lorg/telegram/ui/ActionBar/e;
 
     .line 15
     .line 16
-    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->J:Lorg/telegram/ui/ActionBar/e;
+    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->M:Lorg/telegram/ui/ActionBar/e;
 
     .line 17
     .line 18
@@ -6431,11 +6566,11 @@
 .end method
 
 .method public final Y()V
-    .locals 4
+    .locals 3
 
     .line 1
     :goto_0
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 2
     .line 3
@@ -6447,16 +6582,16 @@
     move-result v0
 
     .line 7
-    const/4 v1, 0x0
-
-    .line 8
     if-lez v0, :cond_0
 
+    .line 8
     .line 9
-    .line 10
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
+    .line 10
     .line 11
+    const/4 v1, 0x0
+
     .line 12
     invoke-interface {v0, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
@@ -6479,7 +6614,7 @@
 
     .line 22
     :cond_0
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I0:Landroid/view/View;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L0:Landroid/view/View;
 
     .line 23
     .line 24
@@ -6495,10 +6630,10 @@
     move-result-object v0
 
     .line 30
-    const/4 v2, 0x0
+    const/4 v1, 0x0
 
     .line 31
-    invoke-virtual {v0, v2}, Landroid/view/ViewPropertyAnimator;->alpha(F)Landroid/view/ViewPropertyAnimator;
+    invoke-virtual {v0, v1}, Landroid/view/ViewPropertyAnimator;->alpha(F)Landroid/view/ViewPropertyAnimator;
 
     .line 32
     .line 33
@@ -6506,11 +6641,11 @@
     move-result-object v0
 
     .line 35
-    const-wide/16 v2, 0xb4
+    const-wide/16 v1, 0xb4
 
     .line 36
     .line 37
-    invoke-virtual {v0, v2, v3}, Landroid/view/ViewPropertyAnimator;->setDuration(J)Landroid/view/ViewPropertyAnimator;
+    invoke-virtual {v0, v1, v2}, Landroid/view/ViewPropertyAnimator;->setDuration(J)Landroid/view/ViewPropertyAnimator;
 
     .line 38
     .line 39
@@ -6518,28 +6653,31 @@
     move-result-object v0
 
     .line 41
-    new-instance v2, Lh6;
+    new-instance v1, Lg6;
 
     .line 42
     .line 43
-    invoke-direct {v2, p0, v1}, Lh6;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;B)V
+    const/4 v2, 0x5
 
     .line 44
+    invoke-direct {v1, p0, v2}, Lg6;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;B)V
+
     .line 45
     .line 46
-    invoke-virtual {v0, v2}, Landroid/view/ViewPropertyAnimator;->withEndAction(Ljava/lang/Runnable;)Landroid/view/ViewPropertyAnimator;
-
     .line 47
+    invoke-virtual {v0, v1}, Landroid/view/ViewPropertyAnimator;->withEndAction(Ljava/lang/Runnable;)Landroid/view/ViewPropertyAnimator;
+
     .line 48
     .line 49
+    .line 50
     move-result-object p0
 
-    .line 50
+    .line 51
     invoke-virtual {p0}, Landroid/view/ViewPropertyAnimator;->start()V
 
-    .line 51
     .line 52
     .line 53
+    .line 54
     :cond_1
     return-void
 .end method
@@ -6552,7 +6690,7 @@
 
     .line 2
     .line 3
-    invoke-interface {p0}, Ljh5;->getFragmentStack()Ljava/util/List;
+    invoke-interface {p0}, Lrj5;->getFragmentStack()Ljava/util/List;
 
     .line 4
     .line 5
@@ -6572,7 +6710,7 @@
 
     .line 12
     .line 13
-    invoke-interface {p0}, Ljh5;->getFragmentStack()Ljava/util/List;
+    invoke-interface {p0}, Lrj5;->getFragmentStack()Ljava/util/List;
 
     .line 14
     .line 15
@@ -6624,7 +6762,7 @@
 
     .line 8
     .line 9
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d0:Ljava/util/ArrayList;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->g0:Ljava/util/ArrayList;
 
     .line 10
     .line 11
@@ -6657,11 +6795,11 @@
     move-result-object v2
 
     .line 25
-    check-cast v2, Lglb;
+    check-cast v2, Lb9e;
 
     .line 26
     .line 27
-    invoke-virtual {v2}, Lglb;->c()I
+    invoke-virtual {v2}, Lb9e;->c()I
 
     .line 28
     .line 29
@@ -6708,7 +6846,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object p2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s1:Lkzc;
+    iget-object p2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->v1:Loof;
 
     .line 5
     .line 6
@@ -6716,7 +6854,7 @@
 
     .line 7
     .line 8
-    invoke-virtual {p0, p1, p2}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->l(Landroid/view/View;Lkzc;)V
+    invoke-virtual {p0, p1, p2}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->m(Landroid/view/View;Loof;)V
 
     .line 9
     .line 10
@@ -6729,249 +6867,249 @@
     .locals 10
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Q0:Lfh5;
+    invoke-static {p2}, Lfs0;->j0(Lorg/telegram/ui/ActionBar/e;)Lorg/telegram/ui/ActionBar/e;
 
     .line 2
     .line 3
-    const/4 v1, 0x0
-
     .line 4
-    if-eqz v0, :cond_0
+    move-result-object p2
 
     .line 5
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->T0:Lnj5;
+
     .line 6
-    invoke-interface {v0, p2, p0}, Lfh5;->h(Lorg/telegram/ui/ActionBar/e;Lorg/telegram/ui/ActionBar/ActionBarLayout;)Z
-
     .line 7
-    .line 8
-    .line 9
-    move-result v0
+    const/4 v1, 0x0
 
+    .line 8
+    if-eqz v0, :cond_0
+
+    .line 9
     .line 10
-    if-eqz v0, :cond_1
+    invoke-interface {v0, p2, p0}, Lnj5;->h(Lorg/telegram/ui/ActionBar/e;Lorg/telegram/ui/ActionBar/ActionBarLayout;)Z
 
     .line 11
     .line 12
+    .line 13
+    move-result v0
+
+    .line 14
+    if-eqz v0, :cond_1
+
+    .line 15
+    .line 16
     :cond_0
     invoke-virtual {p2}, Lorg/telegram/ui/ActionBar/e;->onFragmentCreate()Z
 
-    .line 13
-    .line 14
-    .line 15
-    move-result v0
-
-    .line 16
-    if-eqz v0, :cond_1
-
     .line 17
     .line 18
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
-
     .line 19
+    move-result v0
+
     .line 20
-    invoke-interface {v0, p2}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+    if-eqz v0, :cond_1
 
     .line 21
     .line 22
-    .line 23
-    move-result v0
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
+    .line 23
     .line 24
-    if-eqz v0, :cond_2
+    invoke-interface {v0, p2}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
 
     .line 25
     .line 26
+    .line 27
+    move-result v0
+
+    .line 28
+    if-eqz v0, :cond_2
+
+    .line 29
+    .line 30
     :cond_1
     return v1
 
-    .line 27
+    .line 31
     :cond_2
-    invoke-virtual {p2, p0}, Lorg/telegram/ui/ActionBar/e;->setParentLayout(Ljh5;)V
+    invoke-virtual {p2, p0}, Lorg/telegram/ui/ActionBar/e;->setParentLayout(Lrj5;)V
 
-    .line 28
-    .line 29
-    .line 30
+    .line 32
+    .line 33
+    .line 34
     const/high16 v0, -0x40800000    # -1.0f
 
-    .line 31
-    .line 32
+    .line 35
+    .line 36
     const/4 v2, 0x0
 
-    .line 33
-    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R0:Landroid/app/Activity;
-
-    .line 34
-    .line 35
-    const/4 v4, -0x2
-
-    .line 36
-    const/4 v5, -0x1
-
     .line 37
-    const/4 v6, 0x1
+    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U0:Landroid/app/Activity;
 
     .line 38
-    if-eq p1, v5, :cond_a
-
     .line 39
+    const/4 v4, -0x2
+
     .line 40
-    if-eq p1, v4, :cond_a
+    const/4 v5, -0x1
 
     .line 41
+    const/4 v6, 0x1
+
     .line 42
-    const/4 v4, -0x3
+    if-eq p1, v5, :cond_a
 
     .line 43
-    if-ne p1, v4, :cond_9
-
     .line 44
-    .line 45
-    iget-object p1, p2, Lorg/telegram/ui/ActionBar/e;->fragmentView:Landroid/view/View;
+    if-eq p1, v4, :cond_a
 
+    .line 45
     .line 46
+    const/4 v4, -0x3
+
     .line 47
-    if-nez p1, :cond_3
+    if-ne p1, v4, :cond_9
 
     .line 48
     .line 49
-    invoke-virtual {p2, v3}, Lorg/telegram/ui/ActionBar/e;->performCreateView(Landroid/content/Context;)Landroid/view/View;
+    iget-object p1, p2, Lorg/telegram/ui/ActionBar/e;->fragmentView:Landroid/view/View;
 
     .line 50
     .line 51
-    .line 52
-    move-result-object p1
+    if-nez p1, :cond_3
 
+    .line 52
     .line 53
-    if-eqz p1, :cond_4
+    invoke-virtual {p2, v3}, Lorg/telegram/ui/ActionBar/e;->performCreateView(Landroid/content/Context;)Landroid/view/View;
 
     .line 54
     .line 55
-    invoke-virtual {p2}, Lorg/telegram/ui/ActionBar/e;->isSupportEdgeToEdge()Z
-
     .line 56
-    .line 57
-    .line 58
-    move-result v3
+    move-result-object p1
 
+    .line 57
+    if-eqz p1, :cond_4
+
+    .line 58
     .line 59
-    if-eqz v3, :cond_4
+    invoke-virtual {p2}, Lorg/telegram/ui/ActionBar/e;->isSupportEdgeToEdge()Z
 
     .line 60
     .line 61
-    invoke-virtual {p2}, Lorg/telegram/ui/ActionBar/e;->drawEdgeNavigationBar()Z
-
     .line 62
-    .line 63
-    .line 64
     move-result v3
 
-    .line 65
+    .line 63
     if-eqz v3, :cond_4
+
+    .line 64
+    .line 65
+    invoke-virtual {p2}, Lorg/telegram/ui/ActionBar/e;->drawEdgeNavigationBar()Z
 
     .line 66
     .line 67
-    new-instance v3, Lg6;
-
     .line 68
+    move-result v3
+
     .line 69
-    invoke-direct {v3, p2, v6}, Lg6;-><init>(Lorg/telegram/ui/ActionBar/e;B)V
+    if-eqz v3, :cond_4
 
     .line 70
     .line 71
+    new-instance v3, Lf6;
+
     .line 72
-    sget-object v4, Lmdc;->a:Ljava/util/WeakHashMap;
-
     .line 73
-    .line 74
-    invoke-static {p1, v3}, Ledc;->i(Landroid/view/View;Lzo7;)V
+    invoke-direct {v3, p2, v1}, Lf6;-><init>(Lorg/telegram/ui/ActionBar/e;B)V
 
+    .line 74
     .line 75
     .line 76
+    sget-object v4, Lu2f;->a:Ljava/util/WeakHashMap;
+
     .line 77
-    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
-
     .line 78
-    .line 79
-    invoke-virtual {v3}, Landroid/view/View;->invalidate()V
+    invoke-static {p1, v3}, Lm2f;->i(Landroid/view/View;Lar7;)V
 
+    .line 79
     .line 80
     .line 81
-    .line 82
-    goto :goto_0
+    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
 
+    .line 82
     .line 83
-    :cond_3
-    invoke-virtual {p1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    invoke-virtual {v3}, Landroid/view/View;->invalidate()V
 
     .line 84
     .line 85
     .line 86
-    move-result-object v3
+    goto :goto_0
 
     .line 87
-    check-cast v3, Landroid/view/ViewGroup;
+    :cond_3
+    invoke-virtual {p1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     .line 88
     .line 89
-    if-eqz v3, :cond_4
-
     .line 90
+    move-result-object v3
+
     .line 91
-    invoke-virtual {p2}, Lorg/telegram/ui/ActionBar/e;->onRemoveFromParent()V
+    check-cast v3, Landroid/view/ViewGroup;
 
     .line 92
     .line 93
-    .line 94
-    invoke-virtual {v3, p1}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+    if-eqz v3, :cond_4
 
+    .line 94
     .line 95
+    invoke-virtual {p2}, Lorg/telegram/ui/ActionBar/e;->onRemoveFromParent()V
+
     .line 96
     .line 97
+    .line 98
+    invoke-virtual {v3, p1}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+
+    .line 99
+    .line 100
+    .line 101
     :cond_4
     :goto_0
     iget-boolean v3, p2, Lorg/telegram/ui/ActionBar/e;->hasOwnBackground:Z
 
-    .line 98
-    .line 99
-    if-nez v3, :cond_5
-
-    .line 100
-    .line 101
-    invoke-virtual {p1}, Landroid/view/View;->getBackground()Landroid/graphics/drawable/Drawable;
-
     .line 102
     .line 103
-    .line 104
-    move-result-object v3
-
-    .line 105
     if-nez v3, :cond_5
+
+    .line 104
+    .line 105
+    invoke-virtual {p1}, Landroid/view/View;->getBackground()Landroid/graphics/drawable/Drawable;
 
     .line 106
     .line 107
-    sget v3, Lgkb;->d6:I
-
     .line 108
+    move-result-object v3
+
     .line 109
-    invoke-static {v3, v2, p1}, Lelb;->h(ILckb;Landroid/view/View;)V
+    if-nez v3, :cond_5
 
     .line 110
     .line 111
+    sget v3, Lw7e;->X5:I
+
     .line 112
+    .line 113
+    invoke-static {v3, v2, p1}, Lz8e;->h(ILs7e;Landroid/view/View;)V
+
+    .line 114
+    .line 115
+    .line 116
     :cond_5
     iget-object v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
 
-    .line 113
-    .line 114
-    invoke-virtual {v2}, Landroid/view/ViewGroup;->getChildCount()I
-
-    .line 115
-    .line 116
     .line 117
-    move-result v3
-
     .line 118
-    invoke-static {v1, v3, v1}, Lorg/telegram/messenger/Utilities;->j(III)I
+    invoke-virtual {v2}, Landroid/view/ViewGroup;->getChildCount()I
 
     .line 119
     .line 120
@@ -6979,650 +7117,658 @@
     move-result v3
 
     .line 122
-    invoke-static {v0, v5}, Lame;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static {v1, v3, v1}, Lorg/telegram/messenger/Utilities;->j(III)I
 
     .line 123
     .line 124
     .line 125
-    move-result-object v0
+    move-result v3
 
     .line 126
-    invoke-virtual {v2, p1, v3, v0}, Lorg/telegram/ui/ActionBar/b;->addView(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)V
+    invoke-static {v0, v5}, Lzch;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 127
     .line 128
     .line 129
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
-
-    .line 130
-    .line 131
-    invoke-virtual {p2}, Lorg/telegram/ui/ActionBar/e;->getEdgeToEdgeSupportMode()Lso3;
-
-    .line 132
-    .line 133
-    .line 134
     move-result-object v0
 
+    .line 130
+    invoke-virtual {v2, p1, v3, v0}, Lorg/telegram/ui/ActionBar/b;->addView(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)V
+
+    .line 131
+    .line 132
+    .line 133
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
+
+    .line 134
     .line 135
-    invoke-virtual {p1, v0}, Lorg/telegram/ui/ActionBar/b;->setShouldHandleBottomInsets(Lso3;)V
+    invoke-virtual {p2}, Lorg/telegram/ui/ActionBar/e;->getEdgeToEdgeSupportMode()Lgq3;
 
     .line 136
     .line 137
     .line 138
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
+    move-result-object v0
 
     .line 139
-    .line 140
-    invoke-virtual {p2}, Lorg/telegram/ui/ActionBar/e;->drawEdgeNavigationBar()Z
+    invoke-virtual {p1, v0}, Lorg/telegram/ui/ActionBar/b;->setShouldHandleBottomInsets(Lgq3;)V
 
+    .line 140
     .line 141
     .line 142
-    .line 143
-    move-result v0
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
 
+    .line 143
     .line 144
-    invoke-virtual {p1, v0}, Lorg/telegram/ui/ActionBar/b;->setDrawNavigationBar(Z)V
+    invoke-virtual {p2}, Lorg/telegram/ui/ActionBar/e;->drawEdgeNavigationBar()Z
 
     .line 145
     .line 146
     .line 147
-    iget-object p1, p2, Lorg/telegram/ui/ActionBar/e;->actionBar:Lorg/telegram/ui/ActionBar/a;
+    move-result v0
 
     .line 148
-    .line 149
-    if-eqz p1, :cond_8
+    invoke-virtual {p1, v0}, Lorg/telegram/ui/ActionBar/b;->setDrawNavigationBar(Z)V
 
+    .line 149
     .line 150
     .line 151
-    iget-boolean v0, p1, Lorg/telegram/ui/ActionBar/a;->L:Z
+    iget-object p1, p2, Lorg/telegram/ui/ActionBar/e;->actionBar:Lorg/telegram/ui/ActionBar/a;
 
     .line 152
     .line 153
-    if-eqz v0, :cond_8
+    if-eqz p1, :cond_8
 
     .line 154
     .line 155
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->J0:Z
+    iget-boolean v0, p1, Lorg/telegram/ui/ActionBar/a;->O:Z
 
     .line 156
     .line 157
-    if-eqz v0, :cond_6
+    if-eqz v0, :cond_8
 
     .line 158
     .line 159
-    invoke-virtual {p1, v1}, Lorg/telegram/ui/ActionBar/a;->setOccupyStatusBar(Z)V
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->M0:Z
 
     .line 160
     .line 161
+    if-eqz v0, :cond_6
+
     .line 162
+    .line 163
+    invoke-virtual {p1, v1}, Lorg/telegram/ui/ActionBar/a;->setOccupyStatusBar(Z)V
+
+    .line 164
+    .line 165
+    .line 166
     :cond_6
     iget-object p1, p2, Lorg/telegram/ui/ActionBar/e;->actionBar:Lorg/telegram/ui/ActionBar/a;
 
-    .line 163
-    .line 164
-    invoke-virtual {p1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
-    .line 165
-    .line 166
     .line 167
-    move-result-object p1
-
     .line 168
-    check-cast p1, Landroid/view/ViewGroup;
+    invoke-virtual {p1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     .line 169
     .line 170
-    if-eqz p1, :cond_7
-
     .line 171
+    move-result-object p1
+
     .line 172
-    iget-object v0, p2, Lorg/telegram/ui/ActionBar/e;->actionBar:Lorg/telegram/ui/ActionBar/a;
+    check-cast p1, Landroid/view/ViewGroup;
 
     .line 173
     .line 174
-    invoke-virtual {p1, v0}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+    if-eqz p1, :cond_7
 
     .line 175
     .line 176
+    iget-object v0, p2, Lorg/telegram/ui/ActionBar/e;->actionBar:Lorg/telegram/ui/ActionBar/a;
+
     .line 177
+    .line 178
+    invoke-virtual {p1, v0}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+
+    .line 179
+    .line 180
+    .line 181
     :cond_7
     iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
 
-    .line 178
-    .line 179
-    iget-object v0, p2, Lorg/telegram/ui/ActionBar/e;->actionBar:Lorg/telegram/ui/ActionBar/a;
-
-    .line 180
-    .line 181
-    invoke-virtual {p1, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
-
     .line 182
     .line 183
+    iget-object v0, p2, Lorg/telegram/ui/ActionBar/e;->actionBar:Lorg/telegram/ui/ActionBar/a;
+
     .line 184
-    :cond_8
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->N0:Ljava/lang/String;
-
     .line 185
-    .line 186
-    iget v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->O0:I
+    invoke-virtual {p1, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
+    .line 186
     .line 187
     .line 188
-    iget-object v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->P0:Lyv5;
+    :cond_8
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Q0:Ljava/lang/String;
 
     .line 189
     .line 190
-    invoke-virtual {p2, p1, v0, v2}, Lorg/telegram/ui/ActionBar/e;->setTitleOverlayTextIfActionBarAttached(Ljava/lang/String;ILjava/lang/Runnable;)V
+    iget v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R0:I
 
     .line 191
     .line 192
+    iget-object v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->S0:Ljy5;
+
     .line 193
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
-
     .line 194
-    .line 195
-    invoke-virtual {p2, p1}, Lorg/telegram/ui/ActionBar/e;->attachSheets(Lorg/telegram/ui/ActionBar/b;)V
+    invoke-virtual {p2, p1, v0, v2}, Lorg/telegram/ui/ActionBar/e;->setTitleOverlayTextIfActionBarAttached(Ljava/lang/String;ILjava/lang/Runnable;)V
 
+    .line 195
     .line 196
     .line 197
-    .line 198
-    move p1, v1
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
 
+    .line 198
     .line 199
-    :cond_9
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    invoke-virtual {p2, p1}, Lorg/telegram/ui/ActionBar/e;->attachSheets(Lorg/telegram/ui/ActionBar/b;)V
 
     .line 200
     .line 201
+    .line 202
+    move p1, v1
+
+    .line 203
+    :cond_9
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
+
+    .line 204
+    .line 205
     invoke-interface {v0, p1, p2}, Ljava/util/List;->add(ILjava/lang/Object;)V
 
-    .line 202
-    .line 203
-    .line 204
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I()V
-
-    .line 205
     .line 206
     .line 207
-    goto/16 :goto_2
-
     .line 208
-    .line 209
-    :cond_a
-    iget-object v7, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H()V
 
+    .line 209
     .line 210
     .line 211
-    invoke-interface {v7}, Ljava/util/List;->isEmpty()Z
+    goto/16 :goto_2
 
     .line 212
     .line 213
-    .line 214
-    move-result v7
+    :cond_a
+    iget-object v7, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
+    .line 214
     .line 215
-    if-nez v7, :cond_d
+    invoke-interface {v7}, Ljava/util/List;->isEmpty()Z
 
     .line 216
     .line 217
-    iget-object v7, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
-
     .line 218
+    move-result v7
+
     .line 219
-    invoke-static {v6, v7}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    if-nez v7, :cond_d
 
     .line 220
     .line 221
-    .line 222
-    move-result-object v7
+    iget-object v7, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
+    .line 222
     .line 223
-    check-cast v7, Lorg/telegram/ui/ActionBar/e;
+    invoke-static {v6, v7}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 224
     .line 225
+    .line 226
+    move-result-object v7
+
+    .line 227
+    check-cast v7, Lorg/telegram/ui/ActionBar/e;
+
+    .line 228
+    .line 229
     invoke-virtual {v7}, Lorg/telegram/ui/ActionBar/e;->onPause()V
 
-    .line 226
-    .line 227
-    .line 228
-    iget-object v8, v7, Lorg/telegram/ui/ActionBar/e;->actionBar:Lorg/telegram/ui/ActionBar/a;
-
-    .line 229
     .line 230
-    if-eqz v8, :cond_b
-
     .line 231
     .line 232
-    iget-boolean v9, v8, Lorg/telegram/ui/ActionBar/a;->L:Z
+    iget-object v8, v7, Lorg/telegram/ui/ActionBar/e;->actionBar:Lorg/telegram/ui/ActionBar/a;
 
     .line 233
     .line 234
-    if-eqz v9, :cond_b
+    if-eqz v8, :cond_b
 
     .line 235
     .line 236
-    invoke-virtual {v8}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    iget-boolean v9, v8, Lorg/telegram/ui/ActionBar/a;->O:Z
 
     .line 237
     .line 238
-    .line 239
-    move-result-object v8
+    if-eqz v9, :cond_b
 
+    .line 239
     .line 240
-    check-cast v8, Landroid/view/ViewGroup;
+    invoke-virtual {v8}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     .line 241
     .line 242
-    if-eqz v8, :cond_b
-
     .line 243
+    move-result-object v8
+
     .line 244
-    iget-object v9, v7, Lorg/telegram/ui/ActionBar/e;->actionBar:Lorg/telegram/ui/ActionBar/a;
+    check-cast v8, Landroid/view/ViewGroup;
 
     .line 245
     .line 246
-    invoke-virtual {v8, v9}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+    if-eqz v8, :cond_b
 
     .line 247
     .line 248
+    iget-object v9, v7, Lorg/telegram/ui/ActionBar/e;->actionBar:Lorg/telegram/ui/ActionBar/a;
+
     .line 249
+    .line 250
+    invoke-virtual {v8, v9}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+
+    .line 251
+    .line 252
+    .line 253
     :cond_b
     iget-object v8, v7, Lorg/telegram/ui/ActionBar/e;->fragmentView:Landroid/view/View;
 
-    .line 250
-    .line 251
-    if-eqz v8, :cond_c
-
-    .line 252
-    .line 253
-    invoke-virtual {v8}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
     .line 254
     .line 255
-    .line 256
-    move-result-object v8
+    if-eqz v8, :cond_c
 
+    .line 256
     .line 257
-    check-cast v8, Landroid/view/ViewGroup;
+    invoke-virtual {v8}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     .line 258
     .line 259
-    if-eqz v8, :cond_c
-
     .line 260
+    move-result-object v8
+
     .line 261
-    invoke-virtual {v7}, Lorg/telegram/ui/ActionBar/e;->onRemoveFromParent()V
+    check-cast v8, Landroid/view/ViewGroup;
 
     .line 262
     .line 263
+    if-eqz v8, :cond_c
+
     .line 264
-    iget-object v9, v7, Lorg/telegram/ui/ActionBar/e;->fragmentView:Landroid/view/View;
-
     .line 265
-    .line 266
-    invoke-virtual {v8, v9}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+    invoke-virtual {v7}, Lorg/telegram/ui/ActionBar/e;->onRemoveFromParent()V
 
+    .line 266
     .line 267
     .line 268
+    iget-object v9, v7, Lorg/telegram/ui/ActionBar/e;->fragmentView:Landroid/view/View;
+
     .line 269
+    .line 270
+    invoke-virtual {v8, v9}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+
+    .line 271
+    .line 272
+    .line 273
     :cond_c
     invoke-virtual {v7}, Lorg/telegram/ui/ActionBar/e;->detachSheets()V
 
-    .line 270
-    .line 271
-    .line 272
-    :cond_d
-    iget-object v7, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
-
-    .line 273
     .line 274
-    invoke-interface {v7, p2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
-
     .line 275
     .line 276
+    :cond_d
+    iget-object v7, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
+
     .line 277
-    if-eq p1, v4, :cond_14
-
     .line 278
-    .line 279
-    iget-object p1, p2, Lorg/telegram/ui/ActionBar/e;->fragmentView:Landroid/view/View;
+    invoke-interface {v7, p2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
+    .line 279
     .line 280
     .line 281
-    if-nez p1, :cond_e
+    if-eq p1, v4, :cond_14
 
     .line 282
     .line 283
-    invoke-virtual {p2, v3}, Lorg/telegram/ui/ActionBar/e;->performCreateView(Landroid/content/Context;)Landroid/view/View;
+    iget-object p1, p2, Lorg/telegram/ui/ActionBar/e;->fragmentView:Landroid/view/View;
 
     .line 284
     .line 285
-    .line 286
-    move-result-object p1
+    if-nez p1, :cond_e
 
+    .line 286
     .line 287
-    if-eqz p1, :cond_f
+    invoke-virtual {p2, v3}, Lorg/telegram/ui/ActionBar/e;->performCreateView(Landroid/content/Context;)Landroid/view/View;
 
     .line 288
     .line 289
-    invoke-virtual {p2}, Lorg/telegram/ui/ActionBar/e;->isSupportEdgeToEdge()Z
-
     .line 290
-    .line 291
-    .line 292
-    move-result v3
+    move-result-object p1
 
+    .line 291
+    if-eqz p1, :cond_f
+
+    .line 292
     .line 293
-    if-eqz v3, :cond_f
+    invoke-virtual {p2}, Lorg/telegram/ui/ActionBar/e;->isSupportEdgeToEdge()Z
 
     .line 294
     .line 295
-    invoke-virtual {p2}, Lorg/telegram/ui/ActionBar/e;->drawEdgeNavigationBar()Z
-
     .line 296
-    .line 297
-    .line 298
     move-result v3
 
-    .line 299
+    .line 297
     if-eqz v3, :cond_f
+
+    .line 298
+    .line 299
+    invoke-virtual {p2}, Lorg/telegram/ui/ActionBar/e;->drawEdgeNavigationBar()Z
 
     .line 300
     .line 301
-    new-instance v3, Lg6;
-
     .line 302
+    move-result v3
+
     .line 303
-    invoke-direct {v3, p2, v6}, Lg6;-><init>(Lorg/telegram/ui/ActionBar/e;B)V
+    if-eqz v3, :cond_f
 
     .line 304
     .line 305
+    new-instance v3, Lf6;
+
     .line 306
-    sget-object v4, Lmdc;->a:Ljava/util/WeakHashMap;
-
     .line 307
-    .line 308
-    invoke-static {p1, v3}, Ledc;->i(Landroid/view/View;Lzo7;)V
+    invoke-direct {v3, p2, v1}, Lf6;-><init>(Lorg/telegram/ui/ActionBar/e;B)V
 
+    .line 308
     .line 309
     .line 310
+    sget-object v4, Lu2f;->a:Ljava/util/WeakHashMap;
+
     .line 311
-    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
-
     .line 312
-    .line 313
-    invoke-virtual {v3}, Landroid/view/View;->invalidate()V
+    invoke-static {p1, v3}, Lm2f;->i(Landroid/view/View;Lar7;)V
 
+    .line 313
     .line 314
     .line 315
-    .line 316
-    goto :goto_1
+    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
 
+    .line 316
     .line 317
-    :cond_e
-    invoke-virtual {p1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    invoke-virtual {v3}, Landroid/view/View;->invalidate()V
 
     .line 318
     .line 319
     .line 320
-    move-result-object v3
+    goto :goto_1
 
     .line 321
-    check-cast v3, Landroid/view/ViewGroup;
+    :cond_e
+    invoke-virtual {p1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     .line 322
     .line 323
-    if-eqz v3, :cond_f
-
     .line 324
+    move-result-object v3
+
     .line 325
-    invoke-virtual {p2}, Lorg/telegram/ui/ActionBar/e;->onRemoveFromParent()V
+    check-cast v3, Landroid/view/ViewGroup;
 
     .line 326
     .line 327
-    .line 328
-    invoke-virtual {v3, p1}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+    if-eqz v3, :cond_f
 
+    .line 328
     .line 329
+    invoke-virtual {p2}, Lorg/telegram/ui/ActionBar/e;->onRemoveFromParent()V
+
     .line 330
     .line 331
+    .line 332
+    invoke-virtual {v3, p1}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+
+    .line 333
+    .line 334
+    .line 335
     :cond_f
     :goto_1
     iget-boolean v3, p2, Lorg/telegram/ui/ActionBar/e;->hasOwnBackground:Z
 
-    .line 332
-    .line 333
-    if-nez v3, :cond_10
-
-    .line 334
-    .line 335
-    invoke-virtual {p1}, Landroid/view/View;->getBackground()Landroid/graphics/drawable/Drawable;
-
     .line 336
     .line 337
-    .line 338
-    move-result-object v3
-
-    .line 339
     if-nez v3, :cond_10
+
+    .line 338
+    .line 339
+    invoke-virtual {p1}, Landroid/view/View;->getBackground()Landroid/graphics/drawable/Drawable;
 
     .line 340
     .line 341
-    sget v3, Lgkb;->d6:I
-
     .line 342
+    move-result-object v3
+
     .line 343
-    invoke-static {v3, v2, p1}, Lelb;->h(ILckb;Landroid/view/View;)V
+    if-nez v3, :cond_10
 
     .line 344
     .line 345
+    sget v3, Lw7e;->X5:I
+
     .line 346
+    .line 347
+    invoke-static {v3, v2, p1}, Lz8e;->h(ILs7e;Landroid/view/View;)V
+
+    .line 348
+    .line 349
+    .line 350
     :cond_10
     iget-object v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
 
-    .line 347
-    .line 348
-    invoke-static {v0, v5}, Lame;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
-
-    .line 349
-    .line 350
     .line 351
-    move-result-object v0
-
     .line 352
-    invoke-virtual {v2, p1, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+    invoke-static {v0, v5}, Lzch;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 353
     .line 354
     .line 355
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
-
-    .line 356
-    .line 357
-    invoke-virtual {p2}, Lorg/telegram/ui/ActionBar/e;->getEdgeToEdgeSupportMode()Lso3;
-
-    .line 358
-    .line 359
-    .line 360
     move-result-object v0
 
+    .line 356
+    invoke-virtual {v2, p1, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 357
+    .line 358
+    .line 359
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
+
+    .line 360
     .line 361
-    invoke-virtual {p1, v0}, Lorg/telegram/ui/ActionBar/b;->setShouldHandleBottomInsets(Lso3;)V
+    invoke-virtual {p2}, Lorg/telegram/ui/ActionBar/e;->getEdgeToEdgeSupportMode()Lgq3;
 
     .line 362
     .line 363
     .line 364
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
+    move-result-object v0
 
     .line 365
-    .line 366
-    invoke-virtual {p2}, Lorg/telegram/ui/ActionBar/e;->drawEdgeNavigationBar()Z
+    invoke-virtual {p1, v0}, Lorg/telegram/ui/ActionBar/b;->setShouldHandleBottomInsets(Lgq3;)V
 
+    .line 366
     .line 367
     .line 368
-    .line 369
-    move-result v0
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
 
+    .line 369
     .line 370
-    invoke-virtual {p1, v0}, Lorg/telegram/ui/ActionBar/b;->setDrawNavigationBar(Z)V
+    invoke-virtual {p2}, Lorg/telegram/ui/ActionBar/e;->drawEdgeNavigationBar()Z
 
     .line 371
     .line 372
     .line 373
-    iget-object p1, p2, Lorg/telegram/ui/ActionBar/e;->actionBar:Lorg/telegram/ui/ActionBar/a;
+    move-result v0
 
     .line 374
-    .line 375
-    if-eqz p1, :cond_13
+    invoke-virtual {p1, v0}, Lorg/telegram/ui/ActionBar/b;->setDrawNavigationBar(Z)V
 
+    .line 375
     .line 376
     .line 377
-    iget-boolean v0, p1, Lorg/telegram/ui/ActionBar/a;->L:Z
+    iget-object p1, p2, Lorg/telegram/ui/ActionBar/e;->actionBar:Lorg/telegram/ui/ActionBar/a;
 
     .line 378
     .line 379
-    if-eqz v0, :cond_13
+    if-eqz p1, :cond_13
 
     .line 380
     .line 381
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->J0:Z
+    iget-boolean v0, p1, Lorg/telegram/ui/ActionBar/a;->O:Z
 
     .line 382
     .line 383
-    if-eqz v0, :cond_11
+    if-eqz v0, :cond_13
 
     .line 384
     .line 385
-    invoke-virtual {p1, v1}, Lorg/telegram/ui/ActionBar/a;->setOccupyStatusBar(Z)V
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->M0:Z
 
     .line 386
     .line 387
+    if-eqz v0, :cond_11
+
     .line 388
+    .line 389
+    invoke-virtual {p1, v1}, Lorg/telegram/ui/ActionBar/a;->setOccupyStatusBar(Z)V
+
+    .line 390
+    .line 391
+    .line 392
     :cond_11
     iget-object p1, p2, Lorg/telegram/ui/ActionBar/e;->actionBar:Lorg/telegram/ui/ActionBar/a;
 
-    .line 389
-    .line 390
-    invoke-virtual {p1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
-    .line 391
-    .line 392
     .line 393
-    move-result-object p1
-
     .line 394
-    check-cast p1, Landroid/view/ViewGroup;
+    invoke-virtual {p1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     .line 395
     .line 396
-    if-eqz p1, :cond_12
-
     .line 397
+    move-result-object p1
+
     .line 398
-    iget-object v0, p2, Lorg/telegram/ui/ActionBar/e;->actionBar:Lorg/telegram/ui/ActionBar/a;
+    check-cast p1, Landroid/view/ViewGroup;
 
     .line 399
     .line 400
-    invoke-virtual {p1, v0}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+    if-eqz p1, :cond_12
 
     .line 401
     .line 402
+    iget-object v0, p2, Lorg/telegram/ui/ActionBar/e;->actionBar:Lorg/telegram/ui/ActionBar/a;
+
     .line 403
+    .line 404
+    invoke-virtual {p1, v0}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+
+    .line 405
+    .line 406
+    .line 407
     :cond_12
     iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
 
-    .line 404
-    .line 405
-    iget-object v0, p2, Lorg/telegram/ui/ActionBar/e;->actionBar:Lorg/telegram/ui/ActionBar/a;
-
-    .line 406
-    .line 407
-    invoke-virtual {p1, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
-
     .line 408
     .line 409
+    iget-object v0, p2, Lorg/telegram/ui/ActionBar/e;->actionBar:Lorg/telegram/ui/ActionBar/a;
+
     .line 410
-    :cond_13
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->N0:Ljava/lang/String;
-
     .line 411
-    .line 412
-    iget v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->O0:I
+    invoke-virtual {p1, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
+    .line 412
     .line 413
     .line 414
-    iget-object v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->P0:Lyv5;
+    :cond_13
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Q0:Ljava/lang/String;
 
     .line 415
     .line 416
-    invoke-virtual {p2, p1, v0, v2}, Lorg/telegram/ui/ActionBar/e;->setTitleOverlayTextIfActionBarAttached(Ljava/lang/String;ILjava/lang/Runnable;)V
+    iget v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R0:I
 
     .line 417
     .line 418
+    iget-object v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->S0:Ljy5;
+
     .line 419
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
-
     .line 420
-    .line 421
-    invoke-virtual {p2, p1}, Lorg/telegram/ui/ActionBar/e;->attachSheets(Lorg/telegram/ui/ActionBar/b;)V
+    invoke-virtual {p2, p1, v0, v2}, Lorg/telegram/ui/ActionBar/e;->setTitleOverlayTextIfActionBarAttached(Ljava/lang/String;ILjava/lang/Runnable;)V
 
+    .line 421
     .line 422
     .line 423
-    .line 424
-    invoke-virtual {p2}, Lorg/telegram/ui/ActionBar/e;->onResume()V
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s:Lorg/telegram/ui/ActionBar/b;
 
+    .line 424
     .line 425
+    invoke-virtual {p2, p1}, Lorg/telegram/ui/ActionBar/e;->attachSheets(Lorg/telegram/ui/ActionBar/b;)V
+
     .line 426
     .line 427
-    invoke-virtual {p2, v1, v6}, Lorg/telegram/ui/ActionBar/e;->onTransitionAnimationEnd(ZZ)V
-
     .line 428
+    invoke-virtual {p2}, Lorg/telegram/ui/ActionBar/e;->onResume()V
+
     .line 429
     .line 430
-    invoke-virtual {p2, v6, v6}, Lorg/telegram/ui/ActionBar/e;->onTransitionAnimationEnd(ZZ)V
-
     .line 431
+    invoke-virtual {p2, v1, v6}, Lorg/telegram/ui/ActionBar/e;->onTransitionAnimationEnd(ZZ)V
+
     .line 432
     .line 433
-    invoke-virtual {p2}, Lorg/telegram/ui/ActionBar/e;->onBecomeFullyVisible()V
-
     .line 434
+    invoke-virtual {p2, v6, v6}, Lorg/telegram/ui/ActionBar/e;->onTransitionAnimationEnd(ZZ)V
+
     .line 435
     .line 436
-    :cond_14
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I()V
-
     .line 437
+    invoke-virtual {p2}, Lorg/telegram/ui/ActionBar/e;->onBecomeFullyVisible()V
+
     .line 438
     .line 439
-    :goto_2
-    iget-boolean p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H0:Z
-
     .line 440
-    .line 441
-    if-nez p1, :cond_15
+    :cond_14
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H()V
 
+    .line 441
     .line 442
     .line 443
-    invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
+    :goto_2
+    iget-boolean p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K0:Z
 
     .line 444
     .line 445
+    if-nez p1, :cond_15
+
     .line 446
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I0:Landroid/view/View;
-
     .line 447
-    .line 448
-    if-eqz p0, :cond_15
+    invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
 
+    .line 448
     .line 449
     .line 450
-    invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L0:Landroid/view/View;
 
     .line 451
     .line 452
+    if-eqz p0, :cond_15
+
     .line 453
+    .line 454
+    invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    .line 455
+    .line 456
+    .line 457
     :cond_15
     return v6
 .end method
@@ -7631,7 +7777,7 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 2
     .line 3
@@ -7650,11 +7796,11 @@
 
     .line 9
     .line 10
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 11
     .line 12
-    invoke-static {v1, v0}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v1, v0}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 13
     .line 14
@@ -7667,7 +7813,7 @@
     .line 17
     .line 18
     :cond_0
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 19
     .line 20
@@ -7683,14 +7829,14 @@
 
     .line 25
     .line 26
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 27
     .line 28
     const/4 v2, 0x2
 
     .line 29
-    invoke-static {v2, v0}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v2, v0}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 30
     .line 31
@@ -7708,21 +7854,21 @@
     .line 36
     .line 37
     .line 38
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H()V
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->G()V
 
     .line 39
     .line 40
     .line 41
     :cond_2
-    sget-boolean v0, Lcy0;->a:Z
+    sget-boolean v0, Luy0;->a:Z
 
     .line 42
     .line 43
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->p1:Lh6;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s1:Lg6;
 
     .line 44
     .line 45
-    invoke-static {v0}, Lnl;->r(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 46
     .line 47
@@ -7731,12 +7877,12 @@
 
     .line 49
     .line 50
-    invoke-static {v0, v2, v3}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    invoke-static {v0, v2, v3}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 51
     .line 52
     .line 53
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H0:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K0:Z
 
     .line 54
     .line 55
@@ -7747,7 +7893,7 @@
 
     .line 57
     .line 58
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 59
     .line 60
@@ -7763,7 +7909,7 @@
 
     .line 65
     .line 66
-    invoke-static {}, Lnl;->R1()Z
+    invoke-static {}, Lgm;->T1()Z
 
     .line 67
     .line 68
@@ -7775,7 +7921,7 @@
 
     .line 71
     .line 72
-    invoke-virtual {p0, v1, v2}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->i(ZZ)V
+    invoke-virtual {p0, v1, v2}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->j(ZZ)V
 
     .line 73
     .line 74
@@ -7784,7 +7930,7 @@
 
     .line 76
     :cond_3
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Q0:Lfh5;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->T0:Lnj5;
 
     .line 77
     .line 78
@@ -7792,7 +7938,7 @@
 
     .line 79
     .line 80
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 81
     .line 82
@@ -7808,7 +7954,7 @@
 
     .line 87
     .line 88
-    invoke-static {}, Lnl;->R1()Z
+    invoke-static {}, Lgm;->T1()Z
 
     .line 89
     .line 90
@@ -7820,11 +7966,11 @@
 
     .line 93
     .line 94
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Q0:Lfh5;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->T0:Lnj5;
 
     .line 95
     .line 96
-    invoke-interface {v0, p0}, Lfh5;->k(Lorg/telegram/ui/ActionBar/ActionBarLayout;)Z
+    invoke-interface {v0, p0}, Lnj5;->k(Lorg/telegram/ui/ActionBar/ActionBarLayout;)Z
 
     .line 97
     .line 98
@@ -7867,7 +8013,7 @@
 
     .line 2
     .line 3
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->i0:Ljava/util/ArrayList;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->l0:Ljava/util/ArrayList;
 
     .line 4
     .line 5
@@ -7888,7 +8034,7 @@
 
     .line 13
     .line 14
-    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->c0:Ljava/util/ArrayList;
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->f0:Ljava/util/ArrayList;
 
     .line 15
     .line 16
@@ -7921,11 +8067,11 @@
     move-result-object v3
 
     .line 30
-    check-cast v3, Lglb;
+    check-cast v3, Lb9e;
 
     .line 31
     .line 32
-    invoke-virtual {v3}, Lglb;->c()I
+    invoke-virtual {v3}, Lb9e;->c()I
 
     .line 33
     .line 34
@@ -7937,14 +8083,14 @@
 
     .line 37
     .line 38
-    iget-object v4, v3, Lglb;->g:Lflb;
+    iget-object v4, v3, Lb9e;->g:La9e;
 
     .line 39
     .line 40
     const/4 v5, 0x0
 
     .line 41
-    iput-object v5, v3, Lglb;->g:Lflb;
+    iput-object v5, v3, Lb9e;->g:La9e;
 
     .line 42
     .line 43
@@ -7952,7 +8098,7 @@
 
     .line 44
     .line 45
-    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->k0:Ljava/util/ArrayList;
+    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->n0:Ljava/util/ArrayList;
 
     .line 46
     .line 47
@@ -7989,7 +8135,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 2
     .line 3
@@ -8016,11 +8162,11 @@
 
     .line 12
     .line 13
-    iget-object p2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object p2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 14
     .line 15
-    invoke-static {v0, p2}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v0, p2}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 16
     .line 17
@@ -8041,11 +8187,11 @@
 
     .line 25
     :cond_1
-    iget-object p2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object p2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 26
     .line 27
-    invoke-static {v0, p2}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v0, p2}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 28
     .line 29
@@ -8057,7 +8203,7 @@
 
     .line 32
     .line 33
-    iget-object p2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object p2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 34
     .line 35
@@ -8098,12 +8244,12 @@
     const/4 p2, 0x0
 
     .line 53
-    invoke-virtual {p1, p2}, Lorg/telegram/ui/ActionBar/e;->setParentLayout(Ljh5;)V
+    invoke-virtual {p1, p2}, Lorg/telegram/ui/ActionBar/e;->setParentLayout(Lrj5;)V
 
     .line 54
     .line 55
     .line 56
-    iget-object p2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object p2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 57
     .line 58
@@ -8112,7 +8258,7 @@
     .line 59
     .line 60
     .line 61
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I()V
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H()V
 
     .line 62
     .line 63
@@ -8124,7 +8270,7 @@
     .locals 12
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 2
     .line 3
@@ -8143,11 +8289,11 @@
 
     .line 9
     .line 10
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 11
     .line 12
-    invoke-static {v1, v0}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v1, v0}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 13
     .line 14
@@ -8325,7 +8471,7 @@
     move-result v10
 
     .line 93
-    iget-boolean v11, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->k1:Z
+    iget-boolean v11, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->n1:Z
 
     .line 94
     .line 95
@@ -8337,7 +8483,7 @@
 
     .line 98
     .line 99
-    invoke-static {v11}, Lnl;->M(F)I
+    invoke-static {v11}, Lgm;->M(F)I
 
     .line 100
     .line 101
@@ -8454,7 +8600,7 @@
 
     .line 153
     .line 154
-    sget-object v5, Ld03;->h:Ld03;
+    sget-object v5, Lb03;->h:Lb03;
 
     .line 155
     .line 156
@@ -8615,7 +8761,7 @@
 
     .line 229
     .line 230
-    sget-object v5, Ld03;->h:Ld03;
+    sget-object v5, Lb03;->h:Lb03;
 
     .line 231
     .line 232
@@ -8652,11 +8798,11 @@
     .line 247
     .line 248
     :cond_7
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 249
     .line 250
-    invoke-static {v7, v0}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v7, v0}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 251
     .line 252
@@ -8698,11 +8844,11 @@
     .line 270
     .line 271
     :cond_8
-    new-instance v0, Lw5;
+    new-instance v0, Lv5;
 
     .line 272
     .line 273
-    invoke-direct {v0, p0, p1}, Lw5;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;Z)V
+    invoke-direct {v0, p0, p1}, Lv5;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;Z)V
 
     .line 274
     .line 275
@@ -8712,7 +8858,7 @@
     .line 277
     .line 278
     .line 279
-    iput-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->o1:Landroid/animation/AnimatorSet;
+    iput-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->r1:Landroid/animation/AnimatorSet;
 
     .line 280
     .line 281
@@ -8721,7 +8867,7 @@
     .line 282
     .line 283
     .line 284
-    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a0:Z
 
     .line 285
     .line 286
@@ -8732,7 +8878,7 @@
     .locals 6
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 2
     .line 3
@@ -8748,7 +8894,7 @@
 
     .line 8
     .line 9
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 10
     .line 11
@@ -8764,7 +8910,7 @@
 
     .line 16
     .line 17
-    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 18
     .line 19
@@ -8780,7 +8926,7 @@
 
     .line 24
     .line 25
-    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 26
     .line 27
@@ -8796,7 +8942,7 @@
 
     .line 32
     .line 33
-    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 34
     .line 35
@@ -8816,7 +8962,7 @@
 
     .line 42
     .line 43
-    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 44
     .line 45
@@ -8848,7 +8994,7 @@
 
     .line 57
     :goto_0
-    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 58
     .line 59
@@ -8876,7 +9022,7 @@
 
     .line 70
     .line 71
-    iget-boolean v5, v4, Lorg/telegram/ui/ActionBar/a;->L:Z
+    iget-boolean v5, v4, Lorg/telegram/ui/ActionBar/a;->O:Z
 
     .line 72
     .line 73
@@ -8974,7 +9120,7 @@
 
     .line 119
     .line 120
-    invoke-virtual {v0, p0}, Lorg/telegram/ui/ActionBar/e;->setParentLayout(Ljh5;)V
+    invoke-virtual {v0, p0}, Lorg/telegram/ui/ActionBar/e;->setParentLayout(Lrj5;)V
 
     .line 121
     .line 122
@@ -8987,7 +9133,7 @@
 
     .line 126
     .line 127
-    iget-object v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R0:Landroid/app/Activity;
+    iget-object v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U0:Landroid/app/Activity;
 
     .line 128
     .line 129
@@ -9027,20 +9173,20 @@
 
     .line 146
     .line 147
-    new-instance v3, Lg6;
+    new-instance v3, Lf6;
 
     .line 148
     .line 149
-    invoke-direct {v3, v0, v1}, Lg6;-><init>(Lorg/telegram/ui/ActionBar/e;B)V
+    invoke-direct {v3, v0, v1}, Lf6;-><init>(Lorg/telegram/ui/ActionBar/e;B)V
 
     .line 150
     .line 151
     .line 152
-    sget-object v4, Lmdc;->a:Ljava/util/WeakHashMap;
+    sget-object v4, Lu2f;->a:Ljava/util/WeakHashMap;
 
     .line 153
     .line 154
-    invoke-static {v2, v3}, Ledc;->i(Landroid/view/View;Lzo7;)V
+    invoke-static {v2, v3}, Lm2f;->i(Landroid/view/View;Lar7;)V
 
     .line 155
     .line 156
@@ -9097,7 +9243,7 @@
 
     .line 181
     .line 182
-    invoke-static {v5, v4}, Lame;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static {v5, v4}, Lzch;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 183
     .line 184
@@ -9114,7 +9260,7 @@
 
     .line 190
     .line 191
-    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getEdgeToEdgeSupportMode()Lso3;
+    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getEdgeToEdgeSupportMode()Lgq3;
 
     .line 192
     .line 193
@@ -9122,7 +9268,7 @@
     move-result-object v4
 
     .line 195
-    invoke-virtual {v3, v4}, Lorg/telegram/ui/ActionBar/b;->setShouldHandleBottomInsets(Lso3;)V
+    invoke-virtual {v3, v4}, Lorg/telegram/ui/ActionBar/b;->setShouldHandleBottomInsets(Lgq3;)V
 
     .line 196
     .line 197
@@ -9152,7 +9298,7 @@
 
     .line 210
     .line 211
-    iget-boolean v4, v3, Lorg/telegram/ui/ActionBar/a;->L:Z
+    iget-boolean v4, v3, Lorg/telegram/ui/ActionBar/a;->O:Z
 
     .line 212
     .line 213
@@ -9160,7 +9306,7 @@
 
     .line 214
     .line 215
-    iget-boolean v4, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->J0:Z
+    iget-boolean v4, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->M0:Z
 
     .line 216
     .line 217
@@ -9178,7 +9324,7 @@
 
     .line 223
     .line 224
-    invoke-static {v1}, Lnl;->D2(Landroid/view/View;)V
+    invoke-static {v1}, Lgm;->F2(Landroid/view/View;)V
 
     .line 225
     .line 226
@@ -9197,15 +9343,15 @@
     .line 233
     .line 234
     :cond_7
-    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->N0:Ljava/lang/String;
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Q0:Ljava/lang/String;
 
     .line 235
     .line 236
-    iget v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->O0:I
+    iget v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R0:I
 
     .line 237
     .line 238
-    iget-object v4, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->P0:Lyv5;
+    iget-object v4, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->S0:Ljy5;
 
     .line 239
     .line 240
@@ -9237,7 +9383,7 @@
 
     .line 255
     .line 256
-    iput-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->E:Lorg/telegram/ui/ActionBar/a;
+    iput-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H:Lorg/telegram/ui/ActionBar/a;
 
     .line 257
     .line 258
@@ -9261,14 +9407,14 @@
 
     .line 267
     .line 268
-    sget p0, Lgkb;->d6:I
+    sget p0, Lw7e;->X5:I
 
     .line 269
     .line 270
     const/4 v0, 0x0
 
     .line 271
-    invoke-static {p0, v0, v2}, Lelb;->h(ILckb;Landroid/view/View;)V
+    invoke-static {p0, v0, v2}, Lz8e;->h(ILs7e;Landroid/view/View;)V
 
     .line 272
     .line 273
@@ -9281,7 +9427,7 @@
     .locals 8
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F:Lxu0;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I:Lmv0;
 
     .line 2
     .line 3
@@ -9312,15 +9458,15 @@
     move-result v0
 
     .line 16
-    iget-object v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->t1:Lxm5;
+    iget-object v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w1:Llp5;
 
     .line 17
     .line 18
-    iget v2, v2, Lxm5;->d:I
+    iget v2, v2, Llp5;->d:I
 
     .line 19
     .line 20
-    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F:Lxu0;
+    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I:Lmv0;
 
     .line 21
     .line 22
@@ -9363,11 +9509,11 @@
     int-to-float v6, v0
 
     .line 39
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F:Lxu0;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I:Lmv0;
 
     .line 40
     .line 41
-    invoke-virtual {v0}, Lxu0;->getBackgroundPaint()Landroid/graphics/Paint;
+    invoke-virtual {v0}, Lmv0;->getBackgroundPaint()Landroid/graphics/Paint;
 
     .line 42
     .line 43
@@ -9394,11 +9540,11 @@
 
     .line 52
     :goto_0
-    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b1:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e1:Z
 
     .line 53
     .line 54
-    iget-boolean p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->T0:Z
+    iget-boolean p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->W0:Z
 
     .line 55
     .line 56
@@ -9415,7 +9561,7 @@
 
     .line 62
     .line 63
-    invoke-static {p1}, Lnl;->M(F)I
+    invoke-static {p1}, Lgm;->M(F)I
 
     .line 64
     .line 65
@@ -9426,7 +9572,7 @@
     int-to-float p1, p1
 
     .line 68
-    sget-object v0, Lnl;->P:Landroid/graphics/RectF;
+    sget-object v0, Lgm;->P:Landroid/graphics/RectF;
 
     .line 69
     .line 70
@@ -9460,7 +9606,7 @@
     .line 82
     .line 83
     .line 84
-    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->c1:Landroid/graphics/Path;
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->f1:Landroid/graphics/Path;
 
     .line 85
     .line 86
@@ -9469,7 +9615,7 @@
     .line 87
     .line 88
     .line 89
-    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->c1:Landroid/graphics/Path;
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->f1:Landroid/graphics/Path;
 
     .line 90
     .line 91
@@ -9482,7 +9628,7 @@
     .line 94
     .line 95
     .line 96
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->c1:Landroid/graphics/Path;
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->f1:Landroid/graphics/Path;
 
     .line 97
     .line 98
@@ -9497,7 +9643,7 @@
     .line 102
     .line 103
     .line 104
-    iget-boolean p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->T0:Z
+    iget-boolean p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->W0:Z
 
     .line 105
     .line 106
@@ -9552,7 +9698,7 @@
 
     .line 16
     .line 17
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Q0:Lfh5;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->T0:Lnj5;
 
     .line 18
     .line 19
@@ -9560,7 +9706,7 @@
 
     .line 20
     .line 21
-    invoke-interface {v0}, Lfh5;->j()Z
+    invoke-interface {v0}, Lnj5;->j()Z
 
     .line 22
     .line 23
@@ -9642,11 +9788,11 @@
     sub-int/2addr v1, v3
 
     .line 15
-    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->t1:Lxm5;
+    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w1:Llp5;
 
     .line 16
     .line 17
-    iget v3, v3, Lxm5;->d:I
+    iget v3, v3, Llp5;->d:I
 
     .line 18
     .line 19
@@ -9678,7 +9824,7 @@
 
     .line 29
     :goto_0
-    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H:Lj6;
+    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K:Li6;
 
     .line 30
     .line 31
@@ -9689,7 +9835,7 @@
 
     .line 33
     .line 34
-    invoke-virtual {v3}, Lorg/telegram/ui/ActionBar/e;->getLastSheet()Lmd0;
+    invoke-virtual {v3}, Lorg/telegram/ui/ActionBar/e;->getLastSheet()Lie0;
 
     .line 35
     .line 36
@@ -9701,11 +9847,11 @@
 
     .line 39
     .line 40
-    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H:Lj6;
+    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K:Li6;
 
     .line 41
     .line 42
-    invoke-virtual {v3}, Lorg/telegram/ui/ActionBar/e;->getLastSheet()Lmd0;
+    invoke-virtual {v3}, Lorg/telegram/ui/ActionBar/e;->getLastSheet()Lie0;
 
     .line 43
     .line 44
@@ -9713,7 +9859,7 @@
     move-result-object v3
 
     .line 46
-    invoke-interface {v3}, Lmd0;->w()Z
+    invoke-interface {v3}, Lie0;->w()Z
 
     .line 47
     .line 48
@@ -9725,7 +9871,7 @@
 
     .line 51
     .line 52
-    invoke-interface {v3}, Lmd0;->d()Landroid/view/View;
+    invoke-interface {v3}, Lie0;->d()Landroid/view/View;
 
     .line 53
     .line 54
@@ -9766,7 +9912,7 @@
     move-result-object v5
 
     .line 71
-    invoke-virtual {v5}, Lorg/telegram/ui/ActionBar/e;->getLastSheet()Lmd0;
+    invoke-virtual {v5}, Lorg/telegram/ui/ActionBar/e;->getLastSheet()Lie0;
 
     .line 72
     .line 73
@@ -9786,7 +9932,7 @@
     move-result-object v3
 
     .line 81
-    invoke-virtual {v3}, Lorg/telegram/ui/ActionBar/e;->getLastSheet()Lmd0;
+    invoke-virtual {v3}, Lorg/telegram/ui/ActionBar/e;->getLastSheet()Lie0;
 
     .line 82
     .line 83
@@ -9794,7 +9940,7 @@
     move-result-object v3
 
     .line 85
-    invoke-interface {v3}, Lmd0;->w()Z
+    invoke-interface {v3}, Lie0;->w()Z
 
     .line 86
     .line 87
@@ -9806,7 +9952,7 @@
 
     .line 90
     .line 91
-    invoke-interface {v3}, Lmd0;->d()Landroid/view/View;
+    invoke-interface {v3}, Lie0;->d()Landroid/view/View;
 
     .line 92
     .line 93
@@ -9842,12 +9988,12 @@
 
     .line 106
     .line 107
-    iput-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->q1:Z
+    iput-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->t1:Z
 
     .line 108
     .line 109
     :cond_5
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->q1:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->t1:Z
 
     .line 110
     .line 111
@@ -9880,12 +10026,12 @@
     .line 124
     .line 125
     :cond_6
-    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->q1:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->t1:Z
 
     .line 126
     .line 127
     :cond_7
-    invoke-interface {v4}, Lmd0;->d()Landroid/view/View;
+    invoke-interface {v4}, Lie0;->d()Landroid/view/View;
 
     .line 128
     .line 129
@@ -9930,7 +10076,7 @@
     .line 147
     .line 148
     :cond_9
-    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->q1:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->t1:Z
 
     .line 149
     .line 150
@@ -9989,7 +10135,7 @@
 
     .line 19
     .line 20
-    iget v1, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->P:F
+    iget v1, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->S:F
 
     .line 21
     .line 22
@@ -10039,7 +10185,7 @@
 
     .line 43
     .line 44
-    invoke-static {v10}, Lnl;->M(F)I
+    invoke-static {v10}, Lgm;->M(F)I
 
     .line 45
     .line 46
@@ -10084,7 +10230,7 @@
     move-result v13
 
     .line 62
-    iget-object v1, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F:Lxu0;
+    iget-object v1, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I:Lmv0;
 
     .line 63
     .line 64
@@ -10095,7 +10241,7 @@
 
     .line 66
     .line 67
-    iget-object v1, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->G:Ltu0;
+    iget-object v1, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->J:Liv0;
 
     .line 68
     .line 69
@@ -10103,11 +10249,11 @@
 
     .line 70
     .line 71
-    iget-boolean v3, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b1:Z
+    iget-boolean v3, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e1:Z
 
     .line 72
     .line 73
-    iget-boolean v4, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e1:Z
+    iget-boolean v4, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->h1:Z
 
     .line 74
     .line 75
@@ -10137,12 +10283,12 @@
 
     .line 88
     .line 89
-    invoke-virtual/range {v1 .. v6}, Ltu0;->a(Landroid/graphics/Canvas;ZZIF)V
+    invoke-virtual/range {v1 .. v6}, Liv0;->a(Landroid/graphics/Canvas;ZZIF)V
 
     .line 90
     .line 91
     .line 92
-    iput-boolean v14, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b1:Z
+    iput-boolean v14, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e1:Z
 
     .line 93
     .line 94
@@ -10189,7 +10335,7 @@
 
     .line 112
     .line 113
-    iget v3, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a1:I
+    iget v3, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d1:I
 
     .line 114
     .line 115
@@ -10218,7 +10364,7 @@
 
     .line 126
     .line 127
-    sget-object v6, Lnl;->P:Landroid/graphics/RectF;
+    sget-object v6, Lgm;->P:Landroid/graphics/RectF;
 
     .line 128
     .line 129
@@ -10268,7 +10414,7 @@
 
     .line 150
     .line 151
-    iget-boolean v5, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->k1:Z
+    iget-boolean v5, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->n1:Z
 
     .line 152
     .line 153
@@ -10306,7 +10452,7 @@
     .line 169
     .line 170
     .line 171
-    invoke-static {v14, v15, v5}, Lnl;->U1(FFF)F
+    invoke-static {v14, v15, v5}, Lgm;->W1(FFF)F
 
     .line 172
     .line 173
@@ -10314,7 +10460,7 @@
     move-result v5
 
     .line 175
-    invoke-static/range {v20 .. v20}, Lnl;->O(F)F
+    invoke-static/range {v20 .. v20}, Lgm;->O(F)F
 
     .line 176
     .line 177
@@ -10334,7 +10480,7 @@
     move-result v14
 
     .line 185
-    invoke-static {v10, v5, v14}, Lnl;->U1(FFF)F
+    invoke-static {v10, v5, v14}, Lgm;->W1(FFF)F
 
     .line 186
     .line 187
@@ -10358,7 +10504,7 @@
     mul-float/2addr v5, v4
 
     .line 196
-    invoke-static/range {v20 .. v20}, Lnl;->O(F)F
+    invoke-static/range {v20 .. v20}, Lgm;->O(F)F
 
     .line 197
     .line 198
@@ -10386,7 +10532,7 @@
     .line 208
     .line 209
     :goto_2
-    invoke-static/range {v20 .. v20}, Lnl;->M(F)I
+    invoke-static/range {v20 .. v20}, Lgm;->M(F)I
 
     .line 210
     .line 211
@@ -10398,7 +10544,7 @@
 
     .line 214
     .line 215
-    iget-boolean v10, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U:Z
+    iget-boolean v10, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a0:Z
 
     .line 216
     .line 217
@@ -10406,7 +10552,7 @@
 
     .line 218
     .line 219
-    iget-boolean v10, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->k1:Z
+    iget-boolean v10, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->n1:Z
 
     .line 220
     .line 221
@@ -10421,7 +10567,7 @@
 
     .line 225
     :cond_5
-    invoke-static/range {v20 .. v20}, Lnl;->M(F)I
+    invoke-static/range {v20 .. v20}, Lgm;->M(F)I
 
     .line 226
     .line 227
@@ -10444,7 +10590,7 @@
 
     .line 235
     :goto_3
-    iget-boolean v14, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->k1:Z
+    iget-boolean v14, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->n1:Z
 
     .line 236
     .line 237
@@ -10452,7 +10598,7 @@
 
     .line 238
     .line 239
-    iget-boolean v14, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->n1:Z
+    iget-boolean v14, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->q1:Z
 
     .line 240
     .line 241
@@ -10541,7 +10687,7 @@
 
     .line 276
     :goto_4
-    iget-boolean v4, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->n1:Z
+    iget-boolean v4, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->q1:Z
 
     .line 277
     .line 278
@@ -10557,7 +10703,7 @@
 
     .line 283
     .line 284
-    invoke-static {v10}, Lnl;->M(F)I
+    invoke-static {v10}, Lgm;->M(F)I
 
     .line 285
     .line 286
@@ -10579,7 +10725,7 @@
 
     .line 292
     .line 293
-    invoke-static {v10}, Lnl;->M(F)I
+    invoke-static {v10}, Lgm;->M(F)I
 
     .line 294
     .line 295
@@ -10594,7 +10740,7 @@
 
     .line 299
     :goto_5
-    iget-boolean v10, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->k1:Z
+    iget-boolean v10, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->n1:Z
 
     .line 300
     .line 301
@@ -10602,7 +10748,7 @@
 
     .line 302
     .line 303
-    iget v10, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->m1:F
+    iget v10, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->p1:F
 
     .line 304
     .line 305
@@ -10692,7 +10838,7 @@
 
     .line 342
     :goto_7
-    iget-object v14, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d1:[F
+    iget-object v14, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->g1:[F
 
     .line 343
     .line 344
@@ -10825,7 +10971,7 @@
 
     .line 397
     .line 398
-    iget-boolean v10, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U0:Z
+    iget-boolean v10, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->X0:Z
 
     .line 399
     .line 400
@@ -10844,7 +10990,7 @@
     int-to-float v10, v10
 
     .line 407
-    invoke-static/range {v16 .. v16}, Lnl;->O(F)F
+    invoke-static/range {v16 .. v16}, Lgm;->O(F)F
 
     .line 408
     .line 409
@@ -10912,7 +11058,7 @@
     .line 437
     .line 438
     :cond_e
-    iget-object v3, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->c1:Landroid/graphics/Path;
+    iget-object v3, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->f1:Landroid/graphics/Path;
 
     .line 439
     .line 440
@@ -10921,7 +11067,7 @@
     .line 441
     .line 442
     .line 443
-    iget-object v3, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->c1:Landroid/graphics/Path;
+    iget-object v3, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->f1:Landroid/graphics/Path;
 
     .line 444
     .line 445
@@ -10934,7 +11080,7 @@
     .line 448
     .line 449
     .line 450
-    iget-object v3, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->c1:Landroid/graphics/Path;
+    iget-object v3, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->f1:Landroid/graphics/Path;
 
     .line 451
     .line 452
@@ -11119,7 +11265,7 @@
 
     .line 534
     .line 535
-    iget-boolean v4, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b0:Z
+    iget-boolean v4, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e0:Z
 
     .line 536
     .line 537
@@ -11185,7 +11331,7 @@
     .line 566
     .line 567
     .line 568
-    iget-object v6, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K:Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;
+    iget-object v6, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->N:Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;
 
     .line 569
     .line 570
@@ -11197,7 +11343,7 @@
 
     .line 573
     .line 574
-    invoke-static {v6}, Lnl;->M(F)I
+    invoke-static {v6}, Lgm;->M(F)I
 
     .line 575
     .line 576
@@ -11250,7 +11396,7 @@
     add-float/2addr v4, v5
 
     .line 599
-    invoke-static/range {v16 .. v16}, Lnl;->M(F)I
+    invoke-static/range {v16 .. v16}, Lgm;->M(F)I
 
     .line 600
     .line 601
@@ -11267,7 +11413,7 @@
     float-to-int v4, v4
 
     .line 606
-    sget-object v5, Lgkb;->r0:Landroid/graphics/drawable/Drawable;
+    sget-object v5, Lw7e;->p0:Landroid/graphics/drawable/Drawable;
 
     .line 607
     .line 608
@@ -11282,7 +11428,7 @@
     .line 611
     .line 612
     .line 613
-    sget-object v4, Lgkb;->r0:Landroid/graphics/drawable/Drawable;
+    sget-object v4, Lw7e;->p0:Landroid/graphics/drawable/Drawable;
 
     .line 614
     .line 615
@@ -11309,7 +11455,7 @@
 
     .line 626
     .line 627
-    iget v3, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a1:I
+    iget v3, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d1:I
 
     .line 628
     .line 629
@@ -11328,7 +11474,7 @@
 
     .line 634
     :goto_f
-    iget v3, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a1:I
+    iget v3, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d1:I
 
     .line 635
     .line 636
@@ -11360,7 +11506,7 @@
 
     .line 648
     .line 649
-    invoke-static {v5}, Lnl;->M(F)I
+    invoke-static {v5}, Lgm;->M(F)I
 
     .line 650
     .line 651
@@ -11374,7 +11520,7 @@
     const/4 v14, 0x0
 
     .line 655
-    invoke-static {v3, v14, v4}, Lfoe;->b(III)I
+    invoke-static {v3, v14, v4}, Lgeh;->b(III)I
 
     .line 656
     .line 657
@@ -11443,7 +11589,7 @@
     .line 685
     .line 686
     :cond_19
-    sget-object v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w1:Landroid/graphics/drawable/Drawable;
+    sget-object v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->z1:Landroid/graphics/drawable/Drawable;
 
     .line 687
     .line 688
@@ -11483,7 +11629,7 @@
     .line 704
     .line 705
     .line 706
-    sget-object v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w1:Landroid/graphics/drawable/Drawable;
+    sget-object v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->z1:Landroid/graphics/drawable/Drawable;
 
     .line 707
     .line 708
@@ -11492,7 +11638,7 @@
     .line 709
     .line 710
     .line 711
-    sget-object v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w1:Landroid/graphics/drawable/Drawable;
+    sget-object v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->z1:Landroid/graphics/drawable/Drawable;
 
     .line 712
     .line 713
@@ -11530,7 +11676,7 @@
     const/4 v15, 0x0
 
     .line 728
-    invoke-static {v1, v15, v3}, Lfoe;->a(FFF)F
+    invoke-static {v1, v15, v3}, Lgeh;->a(FFF)F
 
     .line 729
     .line 730
@@ -11538,7 +11684,7 @@
     move-result v1
 
     .line 732
-    sget-object v3, Lorg/telegram/ui/ActionBar/ActionBarLayout;->x1:Landroid/graphics/Paint;
+    sget-object v3, Lorg/telegram/ui/ActionBar/ActionBarLayout;->A1:Landroid/graphics/Paint;
 
     .line 733
     .line 734
@@ -11568,7 +11714,7 @@
     .line 744
     .line 745
     .line 746
-    iget v1, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a1:I
+    iget v1, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d1:I
 
     .line 747
     .line 748
@@ -11609,7 +11755,7 @@
 
     .line 764
     .line 765
-    sget-object v5, Lorg/telegram/ui/ActionBar/ActionBarLayout;->x1:Landroid/graphics/Paint;
+    sget-object v5, Lorg/telegram/ui/ActionBar/ActionBarLayout;->A1:Landroid/graphics/Paint;
 
     .line 766
     .line 767
@@ -11656,7 +11802,7 @@
 
     .line 784
     .line 785
-    sget-object v5, Lorg/telegram/ui/ActionBar/ActionBarLayout;->x1:Landroid/graphics/Paint;
+    sget-object v5, Lorg/telegram/ui/ActionBar/ActionBarLayout;->A1:Landroid/graphics/Paint;
 
     .line 786
     .line 787
@@ -11692,7 +11838,7 @@
     return v6
 .end method
 
-.method public final e(Lih5;Ljava/lang/Runnable;)V
+.method public final e(Lqj5;Ljava/lang/Runnable;)V
     .locals 22
 
     .line 1
@@ -11704,7 +11850,7 @@
 
     .line 4
     .line 5
-    iget-boolean v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a0:Z
+    iget-boolean v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d0:Z
 
     .line 6
     .line 7
@@ -11715,7 +11861,7 @@
 
     .line 9
     .line 10
-    iget-boolean v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R:Z
+    iget-boolean v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U:Z
 
     .line 11
     .line 12
@@ -11723,7 +11869,7 @@
 
     .line 13
     .line 14
-    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->r0:Landroid/animation/AnimatorSet;
+    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->u0:Landroid/animation/AnimatorSet;
 
     .line 15
     .line 16
@@ -11739,12 +11885,12 @@
     .line 20
     .line 21
     .line 22
-    iput-object v9, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->r0:Landroid/animation/AnimatorSet;
+    iput-object v9, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->u0:Landroid/animation/AnimatorSet;
 
     .line 23
     .line 24
     :cond_0
-    iget-boolean v0, v3, Lih5;->e:Z
+    iget-boolean v0, v3, Lqj5;->e:Z
 
     .line 25
     .line 26
@@ -11759,7 +11905,7 @@
 
     .line 30
     :cond_1
-    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 31
     .line 32
@@ -11775,7 +11921,7 @@
 
     .line 37
     :goto_0
-    new-instance v0, Ldl6;
+    new-instance v0, Lbn6;
 
     .line 38
     .line 39
@@ -11786,7 +11932,7 @@
 
     .line 41
     .line 42
-    invoke-direct/range {v0 .. v5}, Ldl6;-><init>(Ljava/lang/Object;ILjava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct/range {v0 .. v5}, Lbn6;-><init>(Ljava/lang/Object;ILjava/lang/Object;Ljava/lang/Object;B)V
 
     .line 43
     .line 44
@@ -11795,7 +11941,7 @@
 
     .line 46
     .line 47
-    iget-boolean v2, v3, Lih5;->f:Z
+    iget-boolean v2, v3, Lqj5;->f:Z
 
     .line 48
     .line 49
@@ -11803,7 +11949,7 @@
 
     .line 50
     .line 51
-    iget-boolean v2, v3, Lih5;->g:Z
+    iget-boolean v2, v3, Lqj5;->g:Z
 
     .line 52
     .line 53
@@ -11811,7 +11957,7 @@
 
     .line 54
     .line 55
-    iget-object v2, v3, Lih5;->m:Ltr1;
+    iget-object v2, v3, Lqj5;->m:Lnr1;
 
     .line 56
     .line 57
@@ -11819,13 +11965,13 @@
 
     .line 58
     .line 59
-    invoke-virtual {v1, v9}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e0(Ltr1;)V
+    invoke-virtual {v1, v9}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e0(Lnr1;)V
 
     .line 60
     .line 61
     .line 62
     :cond_2
-    iget v1, v3, Lih5;->b:I
+    iget v1, v3, Lqj5;->b:I
 
     .line 63
     .line 64
@@ -11836,7 +11982,7 @@
 
     .line 66
     .line 67
-    iget-object v2, v3, Lih5;->a:Lfkb;
+    iget-object v2, v3, Lqj5;->a:Lv7e;
 
     .line 68
     .line 69
@@ -11844,12 +11990,12 @@
 
     .line 70
     .line 71
-    invoke-virtual {v2, v1}, Lfkb;->u(I)V
+    invoke-virtual {v2, v1}, Lv7e;->u(I)V
 
     .line 72
     .line 73
     .line 74
-    iget-object v10, v3, Lih5;->a:Lfkb;
+    iget-object v10, v3, Lqj5;->a:Lv7e;
 
     .line 75
     .line 76
@@ -11868,17 +12014,17 @@
     const/4 v13, 0x1
 
     .line 81
-    invoke-static/range {v10 .. v15}, Lgkb;->z1(Lfkb;ZZZZZ)V
+    invoke-static/range {v10 .. v15}, Lw7e;->y1(Lv7e;ZZZZZ)V
 
     .line 82
     .line 83
     .line 84
     :cond_3
-    iget-object v1, v3, Lih5;->a:Lfkb;
+    iget-object v1, v3, Lqj5;->a:Lv7e;
 
     .line 85
     .line 86
-    iget-boolean v2, v3, Lih5;->c:Z
+    iget-boolean v2, v3, Lqj5;->c:Z
 
     .line 87
     .line 88
@@ -11886,12 +12032,12 @@
 
     .line 89
     .line 90
-    invoke-static {v1, v6, v2}, Lgkb;->t(Lfkb;ZZ)V
+    invoke-static {v1, v6, v2}, Lw7e;->q(Lv7e;ZZ)V
 
     .line 91
     .line 92
     .line 93
-    invoke-virtual {v0}, Ldl6;->run()V
+    invoke-virtual {v0}, Lbn6;->run()V
 
     .line 94
     .line 95
@@ -11900,19 +12046,19 @@
 
     .line 97
     :cond_4
-    new-instance v3, Ln1;
+    new-instance v3, Lm1;
 
     .line 98
     .line 99
     const/4 v4, 0x2
 
     .line 100
-    invoke-direct {v3, v0, v4}, Ln1;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v3, v0, v4}, Lm1;-><init>(Ljava/lang/Object;B)V
 
     .line 101
     .line 102
     .line 103
-    sget v0, Lgkb;->a:I
+    sget v0, Lw7e;->a:I
 
     .line 104
     .line 105
@@ -11920,7 +12066,7 @@
 
     .line 106
     .line 107
-    invoke-virtual {v3}, Ln1;->run()V
+    invoke-virtual {v3}, Lm1;->run()V
 
     .line 108
     .line 109
@@ -11947,7 +12093,7 @@
 
     .line 119
     :try_start_0
-    iget-object v0, v1, Lfkb;->b:Ljava/lang/String;
+    iget-object v0, v1, Lv7e;->b:Ljava/lang/String;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_1
 
@@ -11962,7 +12108,7 @@
     .line 124
     .line 125
     :try_start_1
-    iget-object v0, v1, Lfkb;->d:Ljava/lang/String;
+    iget-object v0, v1, Lv7e;->d:Ljava/lang/String;
 
     .line 126
     .line 127
@@ -11974,7 +12120,7 @@
 
     .line 130
     .line 131
-    invoke-static {}, Ld97;->e1()Landroid/content/SharedPreferences;
+    invoke-static {}, Lra7;->g1()Landroid/content/SharedPreferences;
 
     .line 132
     .line 133
@@ -12001,7 +12147,7 @@
     .line 144
     .line 145
     :cond_7
-    sget-object v0, Lgkb;->im:Landroid/util/SparseIntArray;
+    sget-object v0, Lw7e;->cm:Landroid/util/SparseIntArray;
 
     .line 146
     .line 147
@@ -12010,19 +12156,19 @@
     .line 148
     .line 149
     .line 150
-    sput v4, Lgkb;->f0:I
+    sput v4, Lw7e;->d0:I
 
     .line 151
     .line 152
-    sput-object v9, Lgkb;->g0:Ljava/lang/String;
+    sput-object v9, Lw7e;->e0:Ljava/lang/String;
 
     .line 153
     .line 154
-    sput-object v9, Lgkb;->d0:Landroid/graphics/drawable/Drawable;
+    sput-object v9, Lw7e;->b0:Landroid/graphics/drawable/Drawable;
 
     .line 155
     .line 156
-    sput-object v9, Lgkb;->e0:Landroid/graphics/drawable/Drawable;
+    sput-object v9, Lw7e;->c0:Landroid/graphics/drawable/Drawable;
 
     .line 157
     .line 158
@@ -12030,7 +12176,7 @@
 
     .line 159
     .line 160
-    sget-object v0, Lgkb;->M:Lfkb;
+    sget-object v0, Lw7e;->M:Lv7e;
 
     .line 161
     .line 162
@@ -12038,15 +12184,15 @@
 
     .line 163
     .line 164
-    sput-object v1, Lgkb;->K:Lfkb;
+    sput-object v1, Lw7e;->K:Lv7e;
 
     .line 165
     .line 166
-    sget-object v0, Lgkb;->I:Lfkb;
+    sget-object v0, Lw7e;->I:Lv7e;
 
     .line 167
     .line 168
-    sget-object v5, Lgkb;->J:Lfkb;
+    sget-object v5, Lw7e;->J:Lv7e;
 
     .line 169
     .line 170
@@ -12066,7 +12212,7 @@
 
     .line 176
     .line 177
-    sput v0, Lgkb;->T:I
+    sput v0, Lw7e;->T:I
 
     .line 178
     .line 179
@@ -12078,18 +12224,18 @@
     move-result-wide v5
 
     .line 183
-    sput-wide v5, Lgkb;->U:J
+    sput-wide v5, Lw7e;->U:J
 
     .line 184
     .line 185
-    new-instance v0, Lwb6;
+    new-instance v0, Lcf6;
 
     .line 186
     .line 187
-    const/4 v5, 0x6
+    const/4 v5, 0x5
 
     .line 188
-    invoke-direct {v0, v5}, Lwb6;-><init>(B)V
+    invoke-direct {v0, v5}, Lcf6;-><init>(B)V
 
     .line 189
     .line 190
@@ -12098,17 +12244,17 @@
 
     .line 192
     .line 193
-    invoke-static {v0, v5, v6}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    invoke-static {v0, v5, v6}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 194
     .line 195
     .line 196
     :cond_9
-    sput-object v1, Lgkb;->I:Lfkb;
+    sput-object v1, Lw7e;->I:Lv7e;
 
     .line 197
     .line 198
-    invoke-static {v4, v4}, Lgkb;->t1(ZZ)V
+    invoke-static {v4, v4}, Lw7e;->s1(ZZ)V
 
     .line 199
     .line 200
@@ -12121,7 +12267,7 @@
 
     .line 203
     .line 204
-    invoke-static {}, Ld97;->e1()Landroid/content/SharedPreferences;
+    invoke-static {}, Lra7;->g1()Landroid/content/SharedPreferences;
 
     .line 205
     .line 206
@@ -12137,7 +12283,7 @@
     move-result-object v0
 
     .line 212
-    invoke-virtual {v1}, Lfkb;->k()Ljava/lang/String;
+    invoke-virtual {v1}, Lv7e;->k()Ljava/lang/String;
 
     .line 213
     .line 214
@@ -12160,13 +12306,13 @@
 
     .line 223
     .line 224
-    new-instance v16, Lu77;
+    new-instance v16, Lv97;
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 
     .line 225
     .line 226
-    const/16 v21, 0x12
+    const/16 v21, 0x11
 
     .line 227
     .line 228
@@ -12187,7 +12333,7 @@
     .line 235
     .line 236
     :try_start_2
-    invoke-direct/range {v16 .. v21}, Lu77;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZLjava/lang/Object;B)V
+    invoke-direct/range {v16 .. v21}, Lv97;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZLjava/lang/Object;B)V
     :try_end_2
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_0
 
@@ -12199,27 +12345,27 @@
     .line 240
     .line 241
     :try_start_3
-    sget v5, Lgkb;->um:I
+    sget v5, Lw7e;->om:I
 
     .line 242
     .line 243
     add-int/2addr v5, v6
 
     .line 244
-    sput v5, Lgkb;->um:I
+    sput v5, Lw7e;->om:I
 
     .line 245
     .line 246
-    new-instance v8, Lf31;
+    new-instance v8, Lw31;
 
     .line 247
     .line 248
-    invoke-direct {v8, v5, v3, v0}, Lf31;-><init>(ILn1;Lu77;)V
+    invoke-direct {v8, v5, v3, v0}, Lw31;-><init>(ILm1;Lv97;)V
 
     .line 249
     .line 250
     .line 251
-    iget-object v10, v1, Lfkb;->d:Ljava/lang/String;
+    iget-object v10, v1, Lv7e;->d:Ljava/lang/String;
 
     .line 252
     .line 253
@@ -12227,27 +12373,27 @@
 
     .line 254
     .line 255
-    sget-object v0, Lorg/telegram/messenger/Utilities;->i:Lhk3;
+    sget-object v0, Lorg/telegram/messenger/Utilities;->i:Lwl3;
 
     .line 256
     .line 257
-    new-instance v7, Lspa;
+    new-instance v7, Lipa;
 
     .line 258
     .line 259
-    const/16 v12, 0xc
+    const/16 v12, 0xe
 
     .line 260
     .line 261
     move-object v11, v9
 
     .line 262
-    invoke-direct/range {v7 .. v12}, Lspa;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct/range {v7 .. v12}, Lipa;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 263
     .line 264
     .line 265
-    invoke-virtual {v0, v7}, Lhk3;->b(Ljava/lang/Runnable;)V
+    invoke-virtual {v0, v7}, Lwl3;->b(Ljava/lang/Runnable;)V
 
     .line 266
     .line 267
@@ -12260,7 +12406,7 @@
 
     .line 270
     .line 271
-    iget-object v5, v1, Lfkb;->b:Ljava/lang/String;
+    iget-object v5, v1, Lv7e;->b:Ljava/lang/String;
 
     .line 272
     .line 273
@@ -12269,15 +12415,15 @@
     .line 274
     .line 275
     .line 276
-    sget-object v5, Lorg/telegram/messenger/Utilities;->i:Lhk3;
+    sget-object v5, Lorg/telegram/messenger/Utilities;->i:Lwl3;
 
     .line 277
     .line 278
-    new-instance v7, Lspa;
+    new-instance v7, Lipa;
 
     .line 279
     .line 280
-    const/16 v12, 0xc
+    const/16 v12, 0xe
 
     .line 281
     .line 282
@@ -12291,12 +12437,12 @@
     move-object v9, v0
 
     .line 286
-    invoke-direct/range {v7 .. v12}, Lspa;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct/range {v7 .. v12}, Lipa;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 287
     .line 288
     .line 289
-    invoke-virtual {v5, v7}, Lhk3;->b(Ljava/lang/Runnable;)V
+    invoke-virtual {v5, v7}, Lwl3;->b(Ljava/lang/Runnable;)V
     :try_end_3
     .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_1
 
@@ -12330,13 +12476,13 @@
 
     .line 302
     :goto_1
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 303
     .line 304
     .line 305
     :goto_2
-    sget-object v0, Lgkb;->M:Lfkb;
+    sget-object v0, Lw7e;->M:Lv7e;
 
     .line 306
     .line 307
@@ -12344,7 +12490,7 @@
 
     .line 308
     .line 309
-    sget-boolean v0, Lgkb;->Q:Z
+    sget-boolean v0, Lw7e;->Q:Z
 
     .line 310
     .line 311
@@ -12352,11 +12498,11 @@
 
     .line 312
     .line 313
-    iget v0, v1, Lfkb;->F:I
+    iget v0, v1, Lv7e;->I:I
 
     .line 314
     .line 315
-    invoke-static {v0}, Ld97;->s1(I)Ld97;
+    invoke-static {v0}, Lra7;->w1(I)Lra7;
 
     .line 316
     .line 317
@@ -12364,7 +12510,7 @@
     move-result-object v0
 
     .line 319
-    invoke-virtual {v1, v4}, Lfkb;->i(Z)Lekb;
+    invoke-virtual {v1, v4}, Lv7e;->i(Z)Lu7e;
 
     .line 320
     .line 321
@@ -12372,13 +12518,13 @@
     move-result-object v5
 
     .line 323
-    invoke-virtual {v0, v1, v5, v2, v4}, Ld97;->K4(Lfkb;Lekb;ZZ)V
+    invoke-virtual {v0, v1, v5, v2, v4}, Lra7;->Q4(Lv7e;Lu7e;ZZ)V
 
     .line 324
     .line 325
     .line 326
     :cond_d
-    invoke-virtual {v3}, Ln1;->run()V
+    invoke-virtual {v3}, Lm1;->run()V
 
     .line 327
     .line 328
@@ -12387,7 +12533,7 @@
 
     .line 330
     :cond_e
-    invoke-virtual {v0}, Ldl6;->run()V
+    invoke-virtual {v0}, Lbn6;->run()V
 
     .line 331
     .line 332
@@ -12396,39 +12542,39 @@
 
     .line 334
     :cond_f
-    iput-boolean v6, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->u0:Z
+    iput-boolean v6, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->x0:Z
 
     .line 335
     .line 336
-    iget-object v0, v3, Lih5;->a:Lfkb;
+    iget-object v0, v3, Lqj5;->a:Lv7e;
 
     .line 337
     .line 338
-    iput-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->v0:Lfkb;
+    iput-object v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->y0:Lv7e;
 
     .line 339
     .line 340
-    iget-boolean v0, v3, Lih5;->c:Z
+    iget-boolean v0, v3, Lqj5;->c:Z
 
     .line 341
     .line 342
-    iput-boolean v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->x0:Z
+    iput-boolean v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->A0:Z
 
     .line 343
     .line 344
-    iget v0, v3, Lih5;->b:I
+    iget v0, v3, Lqj5;->b:I
 
     .line 345
     .line 346
-    iput v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->y0:I
+    iput v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->B0:I
 
     .line 347
     .line 348
-    iget-boolean v0, v3, Lih5;->g:Z
+    iget-boolean v0, v3, Lqj5;->g:Z
 
     .line 349
     .line 350
-    iput-boolean v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w0:Z
+    iput-boolean v0, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->z0:Z
 
     .line 351
     .line 352
@@ -12445,7 +12591,7 @@
     return-void
 .end method
 
-.method public final e0(Ltr1;)V
+.method public final e0(Lnr1;)V
     .locals 6
 
     .line 1
@@ -12453,7 +12599,7 @@
 
     .line 2
     :try_start_0
-    sget v1, Lgkb;->f5:I
+    sget v1, Lw7e;->Z4:I
 
     .line 3
     .line 4
@@ -12461,7 +12607,7 @@
 
     .line 5
     .line 6
-    iput-object v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->l0:[I
+    iput-object v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->o0:[I
 
     .line 7
     .line 8
@@ -12476,7 +12622,7 @@
 
     .line 11
     .line 12
-    iget-object v4, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->l0:[I
+    iget-object v4, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->o0:[I
 
     .line 13
     .line 14
@@ -12484,7 +12630,7 @@
 
     .line 15
     .line 16
-    invoke-virtual {p1, v3}, Ltr1;->j(I)I
+    invoke-virtual {p1, v3}, Lnr1;->j(I)I
 
     .line 17
     .line 18
@@ -12496,7 +12642,7 @@
 
     .line 21
     :cond_0
-    invoke-static {v0, v3, v2}, Lgkb;->x0([ZIZ)I
+    invoke-static {v0, v3, v2}, Lw7e;->v0([ZIZ)I
 
     .line 22
     .line 23
@@ -12526,120 +12672,15 @@
     move-exception p1
 
     .line 32
-    invoke-static {p1}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p1}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 33
     .line 34
     .line 35
-    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->l0:[I
+    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->o0:[I
 
     .line 36
     .line 37
-    return-void
-.end method
-
-.method public final f()V
-    .locals 6
-
-    .line 1
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->z0:Z
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    if-eqz v0, :cond_0
-
-    .line 5
-    .line 6
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->A0:Z
-
-    .line 7
-    .line 8
-    iget-boolean v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->B0:Z
-
-    .line 9
-    .line 10
-    invoke-virtual {p0, v0, v2}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V(ZZ)V
-
-    .line 11
-    .line 12
-    .line 13
-    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->z0:Z
-
-    .line 14
-    .line 15
-    return-void
-
-    .line 16
-    :cond_0
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->u0:Z
-
-    .line 17
-    .line 18
-    if-eqz v0, :cond_2
-
-    .line 19
-    .line 20
-    new-instance v0, Lih5;
-
-    .line 21
-    .line 22
-    iget-object v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->v0:Lfkb;
-
-    .line 23
-    .line 24
-    iget v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->y0:I
-
-    .line 25
-    .line 26
-    iget-boolean v4, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->x0:Z
-
-    .line 27
-    .line 28
-    const/4 v5, 0x1
-
-    .line 29
-    invoke-direct {v0, v2, v3, v4, v5}, Lih5;-><init>(Lfkb;IZZ)V
-
-    .line 30
-    .line 31
-    .line 32
-    iget-boolean v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w0:Z
-
-    .line 33
-    .line 34
-    if-nez v2, :cond_1
-
-    .line 35
-    .line 36
-    iput-boolean v2, v0, Lih5;->g:Z
-
-    .line 37
-    .line 38
-    iput-boolean v2, v0, Lih5;->f:Z
-
-    .line 39
-    .line 40
-    :cond_1
-    const/4 v2, 0x0
-
-    .line 41
-    invoke-virtual {p0, v0, v2}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e(Lih5;Ljava/lang/Runnable;)V
-
-    .line 42
-    .line 43
-    .line 44
-    iput-object v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->v0:Lfkb;
-
-    .line 45
-    .line 46
-    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->u0:Z
-
-    .line 47
-    .line 48
-    :cond_2
     return-void
 .end method
 
@@ -12654,7 +12695,7 @@
     const/4 v0, 0x0
 
     .line 4
-    iput v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L0:F
+    iput v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->O0:F
 
     .line 5
     .line 6
@@ -12674,25 +12715,25 @@
     div-long/2addr v0, v2
 
     .line 14
-    iput-wide v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->M0:J
+    iput-wide v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->P0:J
 
     .line 15
     .line 16
     :cond_0
-    new-instance v0, Lk6;
+    new-instance v0, Lj6;
 
     .line 17
     .line 18
-    invoke-direct {v0, p0, p2, p3, p1}, Lk6;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;ZZZ)V
+    invoke-direct {v0, p0, p2, p3, p1}, Lj6;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;ZZZ)V
 
     .line 19
     .line 20
     .line 21
-    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K0:Lk6;
+    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->N0:Lj6;
 
     .line 22
     .line 23
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 24
     .line 25
@@ -12700,90 +12741,116 @@
     return-void
 .end method
 
-.method public final g()Z
+.method public final g()V
     .locals 6
 
     .line 1
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b0:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->C0:Z
 
     .line 2
     .line 3
-    if-eqz v0, :cond_0
+    const/4 v1, 0x0
 
     .line 4
-    .line 5
-    const/4 p0, 0x0
+    if-eqz v0, :cond_0
 
+    .line 5
     .line 6
-    return p0
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->D0:Z
 
     .line 7
-    :cond_0
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a0:Z
-
     .line 8
+    iget-boolean v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->E0:Z
+
     .line 9
-    if-eqz v0, :cond_2
-
     .line 10
-    .line 11
-    iget-wide v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->C0:J
+    invoke-virtual {p0, v0, v2}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V(ZZ)V
 
+    .line 11
     .line 12
     .line 13
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->C0:Z
 
     .line 14
     .line 15
+    return-void
+
     .line 16
-    move-result-wide v2
+    :cond_0
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->x0:Z
 
     .line 17
-    const-wide/16 v4, 0x5dc
-
     .line 18
-    .line 19
-    sub-long/2addr v2, v4
+    if-eqz v0, :cond_2
 
+    .line 19
     .line 20
-    cmp-long v0, v0, v2
+    new-instance v0, Lqj5;
 
     .line 21
     .line 22
-    if-ltz v0, :cond_1
+    iget-object v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->y0:Lv7e;
 
     .line 23
     .line 24
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->h:Z
+    iget v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->B0:I
 
     .line 25
     .line 26
-    if-eqz v0, :cond_2
+    iget-boolean v4, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->A0:Z
 
     .line 27
     .line 28
-    :cond_1
-    const/4 v0, 0x1
+    const/4 v5, 0x1
 
     .line 29
-    invoke-virtual {p0, v0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->D(Z)V
+    invoke-direct {v0, v2, v3, v4, v5}, Lqj5;-><init>(Lv7e;IZZ)V
 
     .line 30
     .line 31
     .line 32
-    :cond_2
-    iget-boolean p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a0:Z
+    iget-boolean v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->z0:Z
 
     .line 33
     .line 34
-    return p0
+    if-nez v2, :cond_1
+
+    .line 35
+    .line 36
+    iput-boolean v2, v0, Lqj5;->g:Z
+
+    .line 37
+    .line 38
+    iput-boolean v2, v0, Lqj5;->f:Z
+
+    .line 39
+    .line 40
+    :cond_1
+    const/4 v2, 0x0
+
+    .line 41
+    invoke-virtual {p0, v0, v2}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e(Lqj5;Ljava/lang/Runnable;)V
+
+    .line 42
+    .line 43
+    .line 44
+    iput-object v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->y0:Lv7e;
+
+    .line 45
+    .line 46
+    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->x0:Z
+
+    .line 47
+    .line 48
+    :cond_2
+    return-void
 .end method
 
 .method public final g0()Z
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 2
     .line 3
@@ -12802,11 +12869,11 @@
 
     .line 9
     .line 10
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 11
     .line 12
-    invoke-static {v1, p0}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v1, p0}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 13
     .line 14
@@ -12830,7 +12897,7 @@
 
     .line 21
     .line 22
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getLastStoryViewer()Lz8b;
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getLastStoryViewer()Lk9b;
 
     .line 23
     .line 24
@@ -12842,7 +12909,7 @@
 
     .line 27
     .line 28
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getLastStoryViewer()Lz8b;
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getLastStoryViewer()Lk9b;
 
     .line 29
     .line 30
@@ -12850,7 +12917,7 @@
     move-result-object p0
 
     .line 32
-    invoke-virtual {p0}, Lz8b;->w()Z
+    invoke-virtual {p0}, Lk9b;->w()Z
 
     .line 33
     .line 34
@@ -12876,7 +12943,7 @@
     .locals 2
 
     .line 1
-    invoke-interface {p0}, Ljh5;->getFragmentStack()Ljava/util/List;
+    invoke-interface {p0}, Lrj5;->getFragmentStack()Ljava/util/List;
 
     .line 2
     .line 3
@@ -12906,7 +12973,7 @@
 
     .line 14
     :cond_0
-    invoke-interface {p0}, Ljh5;->getFragmentStack()Ljava/util/List;
+    invoke-interface {p0}, Lrj5;->getFragmentStack()Ljava/util/List;
 
     .line 15
     .line 16
@@ -12914,7 +12981,7 @@
     move-result-object v0
 
     .line 18
-    invoke-interface {p0}, Ljh5;->getFragmentStack()Ljava/util/List;
+    invoke-interface {p0}, Lrj5;->getFragmentStack()Ljava/util/List;
 
     .line 19
     .line 20
@@ -12949,7 +13016,7 @@
     return-object p0
 .end method
 
-.method public getBottomSheet()Llu0;
+.method public getBottomSheet()Lbv0;
     .locals 0
 
     .line 1
@@ -12959,11 +13026,11 @@
     return-object p0
 .end method
 
-.method public getBottomSheetTabs()Lxu0;
+.method public getBottomSheetTabs()Lmv0;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F:Lxu0;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I:Lmv0;
 
     .line 2
     .line 3
@@ -12982,7 +13049,7 @@
 
     .line 4
     .line 5
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b0:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e0:Z
 
     .line 6
     .line 7
@@ -13005,7 +13072,7 @@
 
     .line 15
     :cond_0
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->J:Lorg/telegram/ui/ActionBar/e;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->M:Lorg/telegram/ui/ActionBar/e;
 
     .line 16
     .line 17
@@ -13045,11 +13112,11 @@
     return p0
 .end method
 
-.method public getDrawerLayoutContainer()Lqm3;
+.method public getDrawerLayoutContainer()Lfo3;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->y:Lqm3;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->y:Lfo3;
 
     .line 2
     .line 3
@@ -13068,7 +13135,7 @@
     .end annotation
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 2
     .line 3
@@ -13079,7 +13146,7 @@
     .locals 0
 
     .line 1
-    iget p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->P:F
+    iget p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->S:F
 
     .line 2
     .line 3
@@ -13090,7 +13157,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 2
     .line 3
@@ -13113,14 +13180,14 @@
 
     .line 11
     :cond_0
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 12
     .line 13
     const/4 v0, 0x1
 
     .line 14
-    invoke-static {v0, p0}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v0, p0}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 15
     .line 16
@@ -13147,7 +13214,7 @@
     move-result-object p0
 
     .line 5
-    instance-of v0, p0, Lff6;
+    instance-of v0, p0, Lqh6;
 
     .line 6
     .line 7
@@ -13155,11 +13222,11 @@
 
     .line 8
     .line 9
-    check-cast p0, Lff6;
+    check-cast p0, Lqh6;
 
     .line 10
     .line 11
-    invoke-virtual {p0}, Llec;->c0()Lorg/telegram/ui/ActionBar/e;
+    invoke-virtual {p0}, Lu3f;->j0()Lorg/telegram/ui/ActionBar/e;
 
     .line 12
     .line 13
@@ -13171,22 +13238,22 @@
     return-object p0
 .end method
 
-.method public getMessageDrawableOutMediaStart()Lvz6;
+.method public getMessageDrawableOutMediaStart()Li17;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->g0:Lvz6;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->j0:Li17;
 
     .line 2
     .line 3
     return-object p0
 .end method
 
-.method public getMessageDrawableOutStart()Lvz6;
+.method public getMessageDrawableOutStart()Li17;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->f0:Lvz6;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->i0:Li17;
 
     .line 2
     .line 3
@@ -13204,7 +13271,7 @@
     .locals 1
 
     .line 1
-    invoke-interface {p0}, Ljh5;->getView()Landroid/view/ViewGroup;
+    invoke-interface {p0}, Lrj5;->getView()Landroid/view/ViewGroup;
 
     .line 2
     .line 3
@@ -13240,7 +13307,7 @@
 
     .line 17
     .line 18
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 19
     .line 20
@@ -13257,13 +13324,13 @@
         value = {
             "()",
             "Ljava/util/List<",
-            "Lra0;",
+            "Lnb0;",
             ">;"
         }
     .end annotation
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->W0:Ljava/util/List;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Z0:Ljava/util/List;
 
     .line 2
     .line 3
@@ -13274,7 +13341,7 @@
     .locals 3
 
     .line 1
-    invoke-interface {p0}, Ljh5;->getFragmentStack()Ljava/util/List;
+    invoke-interface {p0}, Lrj5;->getFragmentStack()Ljava/util/List;
 
     .line 2
     .line 3
@@ -13294,7 +13361,7 @@
 
     .line 10
     .line 11
-    invoke-interface {p0}, Ljh5;->getFragmentStack()Ljava/util/List;
+    invoke-interface {p0}, Lrj5;->getFragmentStack()Ljava/util/List;
 
     .line 12
     .line 13
@@ -13319,7 +13386,7 @@
 
     .line 22
     .line 23
-    invoke-interface {p0}, Ljh5;->getFragmentStack()Ljava/util/List;
+    invoke-interface {p0}, Lrj5;->getFragmentStack()Ljava/util/List;
 
     .line 24
     .line 25
@@ -13397,11 +13464,11 @@
     return-object p0
 .end method
 
-.method public getSheetFragment()Lby3;
+.method public getSheetFragment()Lfz3;
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->u()Lby3;
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->u()Lfz3;
 
     .line 2
     .line 3
@@ -13416,7 +13483,7 @@
     .locals 0
 
     .line 1
-    iget p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->t0:F
+    iget p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w0:F
 
     .line 2
     .line 3
@@ -13484,19 +13551,83 @@
     return-object p0
 .end method
 
-.method public final h()V
-    .locals 1
+.method public final h()Z
+    .locals 6
 
     .line 1
-    const/4 v0, 0x0
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e0:Z
 
     .line 2
-    invoke-virtual {p0, v0, v0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->i(ZZ)V
-
     .line 3
+    if-eqz v0, :cond_0
+
     .line 4
     .line 5
-    return-void
+    const/4 p0, 0x0
+
+    .line 6
+    return p0
+
+    .line 7
+    :cond_0
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d0:Z
+
+    .line 8
+    .line 9
+    if-eqz v0, :cond_2
+
+    .line 10
+    .line 11
+    iget-wide v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F0:J
+
+    .line 12
+    .line 13
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-wide v2
+
+    .line 17
+    const-wide/16 v4, 0x5dc
+
+    .line 18
+    .line 19
+    sub-long/2addr v2, v4
+
+    .line 20
+    cmp-long v0, v0, v2
+
+    .line 21
+    .line 22
+    if-ltz v0, :cond_1
+
+    .line 23
+    .line 24
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->h:Z
+
+    .line 25
+    .line 26
+    if-eqz v0, :cond_2
+
+    .line 27
+    .line 28
+    :cond_1
+    const/4 v0, 0x1
+
+    .line 29
+    invoke-virtual {p0, v0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->D(Z)V
+
+    .line 30
+    .line 31
+    .line 32
+    :cond_2
+    iget-boolean p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d0:Z
+
+    .line 33
+    .line 34
+    return p0
 .end method
 
 .method public final hasOverlappingRendering()Z
@@ -13509,7 +13640,22 @@
     return p0
 .end method
 
-.method public final i(ZZ)V
+.method public final i()V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-virtual {p0, v0, v0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->j(ZZ)V
+
+    .line 3
+    .line 4
+    .line 5
+    return-void
+.end method
+
+.method public final j(ZZ)V
     .locals 10
 
     .line 1
@@ -13538,7 +13684,7 @@
     .line 12
     .line 13
     :cond_0
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Q0:Lfh5;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->T0:Lnj5;
 
     .line 14
     .line 15
@@ -13546,7 +13692,7 @@
 
     .line 16
     .line 17
-    invoke-interface {v0, p0}, Lfh5;->k(Lorg/telegram/ui/ActionBar/ActionBarLayout;)Z
+    invoke-interface {v0, p0}, Lnj5;->k(Lorg/telegram/ui/ActionBar/ActionBarLayout;)Z
 
     .line 18
     .line 19
@@ -13559,7 +13705,7 @@
     .line 22
     .line 23
     :cond_1
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->g()Z
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->h()Z
 
     .line 24
     .line 25
@@ -13571,7 +13717,7 @@
 
     .line 28
     .line 29
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 30
     .line 31
@@ -13587,7 +13733,7 @@
 
     .line 36
     .line 37
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R0:Landroid/app/Activity;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U0:Landroid/app/Activity;
 
     .line 38
     .line 39
@@ -13611,7 +13757,7 @@
     move-result-object v1
 
     .line 49
-    invoke-static {v1}, Lnl;->v1(Landroid/view/View;)V
+    invoke-static {v1}, Lgm;->x1(Landroid/view/View;)V
 
     .line 50
     .line 51
@@ -13643,7 +13789,7 @@
 
     .line 63
     .line 64
-    iget-boolean v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b0:Z
+    iget-boolean v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e0:Z
 
     .line 65
     .line 66
@@ -13655,7 +13801,7 @@
 
     .line 69
     .line 70
-    invoke-static {}, Ld97;->e1()Landroid/content/SharedPreferences;
+    invoke-static {}, Lra7;->g1()Landroid/content/SharedPreferences;
 
     .line 71
     .line 72
@@ -13691,11 +13837,11 @@
 
     .line 85
     :goto_0
-    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 86
     .line 87
-    invoke-static {v2, v3}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v2, v3}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 88
     .line 89
@@ -13707,7 +13853,7 @@
 
     .line 92
     .line 93
-    iget-object v4, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v4, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 94
     .line 95
@@ -13729,11 +13875,11 @@
 
     .line 102
     .line 103
-    iget-object v4, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v4, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 104
     .line 105
-    invoke-static {v5, v4}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v5, v4}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 106
     .line 107
@@ -13761,11 +13907,11 @@
 
     .line 116
     .line 117
-    sget p2, Lgkb;->s8:I
+    sget p2, Lw7e;->m8:I
 
     .line 118
     .line 119
-    invoke-static {v6, p2, v1}, Lgkb;->x0([ZIZ)I
+    invoke-static {v6, p2, v1}, Lw7e;->v0([ZIZ)I
 
     .line 120
     .line 121
@@ -13792,7 +13938,7 @@
 
     .line 131
     .line 132
-    invoke-static {}, Lgkb;->C0()Lfkb;
+    invoke-static {}, Lw7e;->B0()Lv7e;
 
     .line 133
     .line 134
@@ -13800,7 +13946,7 @@
     move-result-object p2
 
     .line 136
-    invoke-virtual {p2}, Lfkb;->o()Z
+    invoke-virtual {p2}, Lv7e;->o()Z
 
     .line 137
     .line 138
@@ -13824,7 +13970,7 @@
 
     .line 145
     :goto_2
-    invoke-static {v0, p2}, Lnl;->m3(Landroid/app/Activity;Z)V
+    invoke-static {v0, p2}, Lgm;->p3(Landroid/app/Activity;Z)V
 
     .line 146
     .line 147
@@ -13845,7 +13991,7 @@
 
     .line 155
     .line 156
-    invoke-virtual {v4, p0}, Lorg/telegram/ui/ActionBar/e;->setParentLayout(Ljh5;)V
+    invoke-virtual {v4, p0}, Lorg/telegram/ui/ActionBar/e;->setParentLayout(Lrj5;)V
 
     .line 157
     .line 158
@@ -13894,20 +14040,20 @@
 
     .line 180
     .line 181
-    new-instance v0, Lg6;
+    new-instance v0, Lf6;
 
     .line 182
     .line 183
-    invoke-direct {v0, v4, v1}, Lg6;-><init>(Lorg/telegram/ui/ActionBar/e;B)V
+    invoke-direct {v0, v4, v1}, Lf6;-><init>(Lorg/telegram/ui/ActionBar/e;B)V
 
     .line 184
     .line 185
     .line 186
-    sget-object v9, Lmdc;->a:Ljava/util/WeakHashMap;
+    sget-object v9, Lu2f;->a:Ljava/util/WeakHashMap;
 
     .line 187
     .line 188
-    invoke-static {p2, v0}, Ledc;->i(Landroid/view/View;Lzo7;)V
+    invoke-static {p2, v0}, Lm2f;->i(Landroid/view/View;Lar7;)V
 
     .line 189
     .line 190
@@ -13975,7 +14121,7 @@
     move-exception v0
 
     .line 221
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 222
     .line 223
@@ -13995,7 +14141,7 @@
 
     .line 230
     .line 231
-    invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->getEdgeToEdgeSupportMode()Lso3;
+    invoke-virtual {v4}, Lorg/telegram/ui/ActionBar/e;->getEdgeToEdgeSupportMode()Lgq3;
 
     .line 232
     .line 233
@@ -14003,7 +14149,7 @@
     move-result-object v9
 
     .line 235
-    invoke-virtual {v0, v9}, Lorg/telegram/ui/ActionBar/b;->setShouldHandleBottomInsets(Lso3;)V
+    invoke-virtual {v0, v9}, Lorg/telegram/ui/ActionBar/b;->setShouldHandleBottomInsets(Lgq3;)V
 
     .line 236
     .line 237
@@ -14074,7 +14220,7 @@
 
     .line 271
     .line 272
-    iget-boolean v5, v0, Lorg/telegram/ui/ActionBar/a;->L:Z
+    iget-boolean v5, v0, Lorg/telegram/ui/ActionBar/a;->O:Z
 
     .line 273
     .line 274
@@ -14082,7 +14228,7 @@
 
     .line 275
     .line 276
-    iget-boolean v5, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->J0:Z
+    iget-boolean v5, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->M0:Z
 
     .line 277
     .line 278
@@ -14100,7 +14246,7 @@
 
     .line 284
     .line 285
-    invoke-static {v0}, Lnl;->D2(Landroid/view/View;)V
+    invoke-static {v0}, Lgm;->F2(Landroid/view/View;)V
 
     .line 286
     .line 287
@@ -14119,15 +14265,15 @@
     .line 294
     .line 295
     :cond_b
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->N0:Ljava/lang/String;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Q0:Ljava/lang/String;
 
     .line 296
     .line 297
-    iget v5, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->O0:I
+    iget v5, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R0:I
 
     .line 298
     .line 299
-    iget-object v9, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->P0:Lyv5;
+    iget-object v9, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->S0:Ljy5;
 
     .line 300
     .line 301
@@ -14146,11 +14292,11 @@
     .line 308
     .line 309
     :cond_c
-    iput-object v4, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I:Lorg/telegram/ui/ActionBar/e;
+    iput-object v4, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L:Lorg/telegram/ui/ActionBar/e;
 
     .line 310
     .line 311
-    iput-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->J:Lorg/telegram/ui/ActionBar/e;
+    iput-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->M:Lorg/telegram/ui/ActionBar/e;
 
     .line 312
     .line 313
@@ -14169,7 +14315,7 @@
     .line 320
     .line 321
     .line 322
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->r0:Landroid/animation/AnimatorSet;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->u0:Landroid/animation/AnimatorSet;
 
     .line 323
     .line 324
@@ -14185,7 +14331,7 @@
     move-result-object v0
 
     .line 330
-    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->j0:Ljava/util/ArrayList;
+    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->m0:Ljava/util/ArrayList;
 
     .line 331
     .line 332
@@ -14194,7 +14340,7 @@
 
     .line 333
     .line 334
-    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->E:Lorg/telegram/ui/ActionBar/a;
+    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H:Lorg/telegram/ui/ActionBar/a;
 
     .line 335
     .line 336
@@ -14218,11 +14364,11 @@
 
     .line 345
     .line 346
-    sget v0, Lgkb;->d6:I
+    sget v0, Lw7e;->X5:I
 
     .line 347
     .line 348
-    invoke-static {v0, v6, p2}, Lelb;->h(ILckb;Landroid/view/View;)V
+    invoke-static {v0, v6, p2}, Lz8e;->h(ILs7e;Landroid/view/View;)V
 
     .line 349
     .line 350
@@ -14240,11 +14386,11 @@
     move-result-wide p1
 
     .line 357
-    iput-wide p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->C0:J
+    iput-wide p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F0:J
 
     .line 358
     .line 359
-    iput-boolean v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a0:Z
+    iput-boolean v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d0:Z
 
     .line 360
     .line 361
@@ -14253,19 +14399,19 @@
     .line 362
     .line 363
     .line 364
-    new-instance p1, Lao6;
+    new-instance p1, Lup6;
 
     .line 365
     .line 366
     const/4 p2, 0x7
 
     .line 367
-    invoke-direct {p1, p0, v3, v4, p2}, Lao6;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {p1, p0, v3, v4, p2}, Lup6;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 368
     .line 369
     .line 370
-    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F0:Ljava/lang/Runnable;
+    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I0:Ljava/lang/Runnable;
 
     .line 371
     .line 372
@@ -14277,7 +14423,7 @@
 
     .line 375
     .line 376
-    iget-boolean p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b0:Z
+    iget-boolean p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e0:Z
 
     .line 377
     .line 378
@@ -14285,14 +14431,14 @@
 
     .line 379
     .line 380
-    new-instance p1, Lh6;
+    new-instance p1, Lg6;
 
     .line 381
     .line 382
-    const/4 p2, 0x4
+    const/4 p2, 0x3
 
     .line 383
-    invoke-direct {p1, p0, p2}, Lh6;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;B)V
+    invoke-direct {p1, p0, p2}, Lg6;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;B)V
 
     .line 384
     .line 385
@@ -14342,7 +14488,7 @@
 
     .line 407
     .line 408
-    iget-boolean p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b0:Z
+    iget-boolean p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e0:Z
 
     .line 409
     .line 410
@@ -14357,11 +14503,11 @@
 
     .line 414
     :cond_10
-    new-instance p1, Lm1;
+    new-instance p1, Ll1;
 
     .line 415
     .line 416
-    invoke-direct {p1, p0, v2}, Lm1;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {p1, p0, v2}, Ll1;-><init>(Ljava/lang/Object;B)V
 
     .line 417
     .line 418
@@ -14370,7 +14516,7 @@
 
     .line 420
     .line 421
-    invoke-static {p1, v7, v8}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    invoke-static {p1, v7, v8}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 422
     .line 423
@@ -14392,11 +14538,11 @@
 
     .line 430
     :cond_12
-    iput-object v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L:Landroid/animation/AnimatorSet;
+    iput-object v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->O:Landroid/animation/AnimatorSet;
 
     .line 431
     .line 432
-    sget-object p1, Lsz0;->x:Lsz0;
+    sget-object p1, Lj01;->x:Lj01;
 
     .line 433
     .line 434
@@ -14404,7 +14550,7 @@
 
     .line 435
     .line 436
-    iget-boolean p2, p1, Lsz0;->m:Z
+    iget-boolean p2, p1, Lj01;->m:Z
 
     .line 437
     .line 438
@@ -14412,14 +14558,14 @@
 
     .line 439
     .line 440
-    invoke-virtual {p1}, Lsz0;->b()V
+    invoke-virtual {p1}, Lj01;->b()V
 
     .line 441
     .line 442
     .line 443
     :cond_13
     :goto_5
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I()V
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H()V
 
     .line 444
     .line 445
@@ -14429,7 +14575,7 @@
     .line 447
     .line 448
     :cond_14
-    invoke-virtual {p0, v3}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->j(Lorg/telegram/ui/ActionBar/e;)V
+    invoke-virtual {p0, v3}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->k(Lorg/telegram/ui/ActionBar/e;)V
 
     .line 449
     .line 450
@@ -14454,7 +14600,7 @@
     .line 461
     .line 462
     :cond_15
-    iget-boolean p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H0:Z
+    iget-boolean p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K0:Z
 
     .line 463
     .line 464
@@ -14474,15 +14620,15 @@
     move-result-wide p1
 
     .line 472
-    iput-wide p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->C0:J
+    iput-wide p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F0:J
 
     .line 473
     .line 474
-    iput-boolean v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a0:Z
+    iput-boolean v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d0:Z
 
     .line 475
     .line 476
-    new-instance p1, Lgc2;
+    new-instance p1, Lhc2;
 
     .line 477
     .line 478
@@ -14490,12 +14636,12 @@
 
     .line 479
     .line 480
-    invoke-direct {p1, p0, v3, p2}, Lgc2;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {p1, p0, v3, p2}, Lhc2;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 481
     .line 482
     .line 483
-    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F0:Ljava/lang/Runnable;
+    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I0:Ljava/lang/Runnable;
 
     .line 484
     .line 485
@@ -14586,7 +14732,7 @@
     .line 530
     .line 531
     .line 532
-    iget-object p2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I0:Landroid/view/View;
+    iget-object p2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L0:Landroid/view/View;
 
     .line 533
     .line 534
@@ -14626,7 +14772,7 @@
     .line 551
     .line 552
     .line 553
-    iput-object p2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L:Landroid/animation/AnimatorSet;
+    iput-object p2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->O:Landroid/animation/AnimatorSet;
 
     .line 554
     .line 555
@@ -14635,11 +14781,11 @@
     .line 556
     .line 557
     .line 558
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L:Landroid/animation/AnimatorSet;
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->O:Landroid/animation/AnimatorSet;
 
     .line 559
     .line 560
-    iget-object p2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->O:Landroid/view/animation/AccelerateDecelerateInterpolator;
+    iget-object p2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R:Landroid/view/animation/AccelerateDecelerateInterpolator;
 
     .line 561
     .line 562
@@ -14648,7 +14794,7 @@
     .line 563
     .line 564
     .line 565
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L:Landroid/animation/AnimatorSet;
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->O:Landroid/animation/AnimatorSet;
 
     .line 566
     .line 567
@@ -14657,15 +14803,15 @@
     .line 568
     .line 569
     .line 570
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L:Landroid/animation/AnimatorSet;
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->O:Landroid/animation/AnimatorSet;
 
     .line 571
     .line 572
-    new-instance p2, Li6;
+    new-instance p2, Lh6;
 
     .line 573
     .line 574
-    invoke-direct {p2, p0, v1}, Li6;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;B)V
+    invoke-direct {p2, p0, v1}, Lh6;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;B)V
 
     .line 575
     .line 576
@@ -14675,7 +14821,7 @@
     .line 578
     .line 579
     .line 580
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L:Landroid/animation/AnimatorSet;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->O:Landroid/animation/AnimatorSet;
 
     .line 581
     .line 582
@@ -14702,7 +14848,7 @@
     .line 592
     .line 593
     .line 594
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I0:Landroid/view/View;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L0:Landroid/view/View;
 
     .line 595
     .line 596
@@ -14775,7 +14921,7 @@
     .end array-data
 .end method
 
-.method public final j(Lorg/telegram/ui/ActionBar/e;)V
+.method public final k(Lorg/telegram/ui/ActionBar/e;)V
     .locals 1
 
     .line 1
@@ -14799,12 +14945,12 @@
     const/4 v0, 0x0
 
     .line 11
-    invoke-virtual {p1, v0}, Lorg/telegram/ui/ActionBar/e;->setParentLayout(Ljh5;)V
+    invoke-virtual {p1, v0}, Lorg/telegram/ui/ActionBar/e;->setParentLayout(Lrj5;)V
 
     .line 12
     .line 13
     .line 14
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 15
     .line 16
@@ -14860,7 +15006,7 @@
     .line 42
     .line 43
     :cond_0
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I()V
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H()V
 
     .line 44
     .line 45
@@ -14868,11 +15014,11 @@
     return-void
 .end method
 
-.method public final k()V
+.method public final l()V
     .locals 1
 
     .line 1
-    invoke-interface {p0}, Ljh5;->getFragmentStack()Ljava/util/List;
+    invoke-interface {p0}, Lrj5;->getFragmentStack()Ljava/util/List;
 
     .line 2
     .line 3
@@ -14895,7 +15041,7 @@
     const/4 v0, 0x1
 
     .line 12
-    invoke-static {v0, p0}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v0, p0}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 13
     .line 14
@@ -14916,11 +15062,11 @@
     return-void
 .end method
 
-.method public final l(Landroid/view/View;Lkzc;)V
+.method public final m(Landroid/view/View;Loof;)V
     .locals 8
 
     .line 1
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->T0:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->W0:Z
 
     .line 2
     .line 3
@@ -14954,7 +15100,7 @@
 
     .line 16
     .line 17
-    iget-object p2, p2, Lkzc;->a:Lhzc;
+    iget-object p2, p2, Loof;->a:Llof;
 
     .line 18
     .line 19
@@ -14962,7 +15108,7 @@
 
     .line 20
     .line 21
-    invoke-virtual {p2, v0}, Lhzc;->f(I)Lxm5;
+    invoke-virtual {p2, v0}, Llof;->f(I)Llp5;
 
     .line 22
     .line 23
@@ -14970,7 +15116,7 @@
     move-result-object p2
 
     .line 25
-    iget p2, p2, Lxm5;->d:I
+    iget p2, p2, Llp5;->d:I
 
     .line 26
     .line 27
@@ -15060,7 +15206,7 @@
     move-result p0
 
     .line 65
-    sget-object p2, Lkzc;->b:Lkzc;
+    sget-object p2, Loof;->b:Loof;
 
     .line 66
     .line 67
@@ -15076,11 +15222,11 @@
 
     .line 72
     .line 73
-    new-instance v2, Lzyc;
+    new-instance v2, Ldof;
 
     .line 74
     .line 75
-    invoke-direct {v2, p2}, Lzyc;-><init>(Lkzc;)V
+    invoke-direct {v2, p2}, Ldof;-><init>(Loof;)V
 
     .line 76
     .line 77
@@ -15097,11 +15243,11 @@
 
     .line 82
     .line 83
-    new-instance v2, Lyyc;
+    new-instance v2, Lcof;
 
     .line 84
     .line 85
-    invoke-direct {v2, p2}, Lyyc;-><init>(Lkzc;)V
+    invoke-direct {v2, p2}, Lcof;-><init>(Loof;)V
 
     .line 86
     .line 87
@@ -15118,11 +15264,11 @@
 
     .line 92
     .line 93
-    new-instance v2, Lxyc;
+    new-instance v2, Lbof;
 
     .line 94
     .line 95
-    invoke-direct {v2, p2}, Lxyc;-><init>(Lkzc;)V
+    invoke-direct {v2, p2}, Lbof;-><init>(Loof;)V
 
     .line 96
     .line 97
@@ -15131,17 +15277,17 @@
 
     .line 99
     :cond_4
-    new-instance v2, Lwyc;
+    new-instance v2, Laof;
 
     .line 100
     .line 101
-    invoke-direct {v2, p2}, Lwyc;-><init>(Lkzc;)V
+    invoke-direct {v2, p2}, Laof;-><init>(Loof;)V
 
     .line 102
     .line 103
     .line 104
     :goto_2
-    invoke-static {v1, v1, v1, p0}, Lxm5;->b(IIII)Lxm5;
+    invoke-static {v1, v1, v1, p0}, Llp5;->b(IIII)Llp5;
 
     .line 105
     .line 106
@@ -15149,12 +15295,12 @@
     move-result-object p0
 
     .line 108
-    invoke-virtual {v2, v0, p0}, Lazc;->c(ILxm5;)V
+    invoke-virtual {v2, v0, p0}, Leof;->c(ILlp5;)V
 
     .line 109
     .line 110
     .line 111
-    invoke-virtual {v2}, Lazc;->b()Lkzc;
+    invoke-virtual {v2}, Leof;->b()Loof;
 
     .line 112
     .line 113
@@ -15162,7 +15308,7 @@
     move-result-object p0
 
     .line 115
-    invoke-static {p1, p0}, Lmdc;->b(Landroid/view/View;Lkzc;)Lkzc;
+    invoke-static {p1, p0}, Lu2f;->b(Landroid/view/View;Loof;)Loof;
 
     .line 116
     .line 117
@@ -15171,11 +15317,11 @@
 
     .line 119
     :cond_5
-    sget-object p0, Lkzc;->b:Lkzc;
+    sget-object p0, Loof;->b:Loof;
 
     .line 120
     .line 121
-    invoke-static {p1, p0}, Lmdc;->b(Landroid/view/View;Lkzc;)Lkzc;
+    invoke-static {p1, p0}, Lu2f;->b(Landroid/view/View;Loof;)Loof;
 
     .line 122
     .line 123
@@ -15184,7 +15330,7 @@
 
     .line 125
     :cond_6
-    iget-boolean v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U0:Z
+    iget-boolean v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->X0:Z
 
     .line 126
     .line 127
@@ -15226,15 +15372,15 @@
 
     .line 143
     :goto_3
-    iget-object v4, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->t1:Lxm5;
+    iget-object v4, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w1:Llp5;
 
     .line 144
     .line 145
-    iget-object v5, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->u1:Lxm5;
+    iget-object v5, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->x1:Llp5;
 
     .line 146
     .line 147
-    instance-of v6, p1, Lxu0;
+    instance-of v6, p1, Lmv0;
 
     .line 148
     .line 149
@@ -15253,7 +15399,7 @@
 
     .line 155
     :cond_8
-    iget p0, v4, Lxm5;->a:I
+    iget p0, v4, Llp5;->a:I
 
     .line 156
     .line 157
@@ -15269,16 +15415,16 @@
 
     .line 161
     :cond_9
-    iget p2, v4, Lxm5;->c:I
+    iget p2, v4, Llp5;->c:I
 
     .line 162
     .line 163
     :goto_5
-    iget v0, v4, Lxm5;->d:I
+    iget v0, v4, Llp5;->d:I
 
     .line 164
     .line 165
-    invoke-static {p1, p0, v1, p2, v0}, Lnl;->x3(Landroid/view/View;IIII)V
+    invoke-static {p1, p0, v1, p2, v0}, Lgm;->A3(Landroid/view/View;IIII)V
 
     .line 166
     .line 167
@@ -15326,7 +15472,7 @@
 
     .line 187
     .line 188
-    iget v4, v4, Lxm5;->d:I
+    iget v4, v4, Llp5;->d:I
 
     .line 189
     .line 190
@@ -15341,11 +15487,11 @@
 
     .line 193
     :goto_6
-    iget-object p0, v6, Lorg/telegram/ui/ActionBar/b;->x:Lso3;
+    iget-object p0, v6, Lorg/telegram/ui/ActionBar/b;->x:Lgq3;
 
     .line 194
     .line 195
-    sget-object v6, Lso3;->c:Lso3;
+    sget-object v6, Lgq3;->c:Lgq3;
 
     .line 196
     .line 197
@@ -15365,7 +15511,7 @@
 
     .line 203
     .line 204
-    iget v6, v5, Lxm5;->a:I
+    iget v6, v5, Llp5;->a:I
 
     .line 205
     .line 206
@@ -15385,7 +15531,7 @@
 
     .line 211
     .line 212
-    iget v7, v5, Lxm5;->c:I
+    iget v7, v5, Llp5;->c:I
 
     .line 213
     .line 214
@@ -15412,7 +15558,7 @@
 
     .line 222
     :cond_f
-    iget v2, v5, Lxm5;->a:I
+    iget v2, v5, Llp5;->a:I
 
     .line 223
     .line 224
@@ -15432,12 +15578,12 @@
 
     .line 230
     :cond_10
-    iget v0, v5, Lxm5;->c:I
+    iget v0, v5, Llp5;->c:I
 
     .line 231
     .line 232
     :goto_a
-    sget-object v3, Lso3;->a:Lso3;
+    sget-object v3, Lgq3;->a:Lgq3;
 
     .line 233
     .line 234
@@ -15445,7 +15591,7 @@
 
     .line 235
     .line 236
-    iget p0, v5, Lxm5;->d:I
+    iget p0, v5, Llp5;->d:I
 
     .line 237
     .line 238
@@ -15457,11 +15603,11 @@
     move-result v4
 
     .line 242
-    sget-object p0, Lkzc;->b:Lkzc;
+    sget-object p0, Loof;->b:Loof;
 
     .line 243
     .line 244
-    invoke-static {p1, p0}, Lmdc;->b(Landroid/view/View;Lkzc;)Lkzc;
+    invoke-static {p1, p0}, Lu2f;->b(Landroid/view/View;Loof;)Loof;
 
     .line 245
     .line 246
@@ -15470,11 +15616,11 @@
 
     .line 248
     :cond_11
-    iget-object p0, p2, Lkzc;->a:Lhzc;
+    iget-object p0, p2, Loof;->a:Llof;
 
     .line 249
     .line 250
-    invoke-virtual {p0, v2, v1, v0, v4}, Lhzc;->m(IIII)Lkzc;
+    invoke-virtual {p0, v2, v1, v0, v4}, Llof;->m(IIII)Loof;
 
     .line 251
     .line 252
@@ -15482,7 +15628,7 @@
     move-result-object p0
 
     .line 254
-    invoke-static {p1, p0}, Lmdc;->b(Landroid/view/View;Lkzc;)Lkzc;
+    invoke-static {p1, p0}, Lu2f;->b(Landroid/view/View;Loof;)Loof;
 
     .line 255
     .line 256
@@ -15497,11 +15643,11 @@
     return-void
 .end method
 
-.method public final m(Landroid/graphics/Canvas;II)V
+.method public final n(Landroid/graphics/Canvas;II)V
     .locals 2
 
     .line 1
-    sget-object v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->v1:Landroid/graphics/drawable/Drawable;
+    sget-object v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->y1:Landroid/graphics/drawable/Drawable;
 
     .line 2
     .line 3
@@ -15509,7 +15655,7 @@
 
     .line 4
     .line 5
-    sget-boolean v0, Lgba;->y1:Z
+    sget-boolean v0, Lgca;->z1:Z
 
     .line 6
     .line 7
@@ -15521,7 +15667,7 @@
 
     .line 10
     .line 11
-    sget-object v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->v1:Landroid/graphics/drawable/Drawable;
+    sget-object v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->y1:Landroid/graphics/drawable/Drawable;
 
     .line 12
     .line 13
@@ -15537,7 +15683,7 @@
 
     .line 18
     .line 19
-    sget-object v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->v1:Landroid/graphics/drawable/Drawable;
+    sget-object v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->y1:Landroid/graphics/drawable/Drawable;
 
     .line 20
     .line 21
@@ -15547,7 +15693,7 @@
     .line 23
     .line 24
     :cond_0
-    sget-object p2, Lorg/telegram/ui/ActionBar/ActionBarLayout;->v1:Landroid/graphics/drawable/Drawable;
+    sget-object p2, Lorg/telegram/ui/ActionBar/ActionBarLayout;->y1:Landroid/graphics/drawable/Drawable;
 
     .line 25
     .line 26
@@ -15559,7 +15705,7 @@
     move-result p0
 
     .line 30
-    sget-object v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->v1:Landroid/graphics/drawable/Drawable;
+    sget-object v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->y1:Landroid/graphics/drawable/Drawable;
 
     .line 31
     .line 32
@@ -15582,7 +15728,7 @@
     .line 39
     .line 40
     .line 41
-    sget-object p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->v1:Landroid/graphics/drawable/Drawable;
+    sget-object p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->y1:Landroid/graphics/drawable/Drawable;
 
     .line 42
     .line 43
@@ -15592,22 +15738,6 @@
     .line 45
     .line 46
     :cond_1
-    return-void
-.end method
-
-.method public final n(Landroid/graphics/Canvas;I)V
-    .locals 1
-
-    .line 1
-    const/16 v0, 0xff
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1, v0, p2}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->m(Landroid/graphics/Canvas;II)V
-
-    .line 4
-    .line 5
-    .line 6
     return-void
 .end method
 
@@ -15633,14 +15763,14 @@
 
     .line 8
     .line 9
-    iget-object v3, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v3, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 10
     .line 11
     const/4 v4, 0x2
 
     .line 12
-    invoke-static {v4, v3}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v4, v3}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 13
     .line 14
@@ -15652,11 +15782,11 @@
 
     .line 17
     .line 18
-    iget-object v5, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v5, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 19
     .line 20
-    invoke-static {v1, v5}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v1, v5}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 21
     .line 22
@@ -15830,7 +15960,7 @@
     .line 108
     .line 109
     .line 110
-    new-instance v12, Ld03;
+    new-instance v12, Lb03;
 
     .line 111
     .line 112
@@ -15856,7 +15986,7 @@
 
     .line 125
     .line 126
-    invoke-direct/range {v12 .. v20}, Ld03;-><init>(DDDD)V
+    invoke-direct/range {v12 .. v20}, Lb03;-><init>(DDDD)V
 
     .line 127
     .line 128
@@ -15866,11 +15996,11 @@
     .line 130
     .line 131
     .line 132
-    new-instance v6, Lt5;
+    new-instance v6, Ls5;
 
     .line 133
     .line 134
-    invoke-direct {v6, v0, v5, v4}, Lt5;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v6, v0, v5, v4}, Ls5;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 135
     .line 136
@@ -15898,7 +16028,7 @@
 
     .line 147
     .line 148
-    invoke-virtual {v5}, Lorg/telegram/ui/ActionBar/e;->getEdgeToEdgeSupportMode()Lso3;
+    invoke-virtual {v5}, Lorg/telegram/ui/ActionBar/e;->getEdgeToEdgeSupportMode()Lgq3;
 
     .line 149
     .line 150
@@ -15906,7 +16036,7 @@
     move-result-object v4
 
     .line 152
-    invoke-virtual {v3, v4}, Lorg/telegram/ui/ActionBar/b;->setShouldHandleBottomInsets(Lso3;)V
+    invoke-virtual {v3, v4}, Lorg/telegram/ui/ActionBar/b;->setShouldHandleBottomInsets(Lgq3;)V
 
     .line 153
     .line 154
@@ -15939,15 +16069,15 @@
     .line 169
     .line 170
     :try_start_1
-    iget-object v0, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R0:Landroid/app/Activity;
+    iget-object v0, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U0:Landroid/app/Activity;
 
     .line 171
     .line 172
-    sget v3, Lgkb;->s8:I
+    sget v3, Lw7e;->m8:I
 
     .line 173
     .line 174
-    invoke-static {v7, v3, v2}, Lgkb;->x0([ZIZ)I
+    invoke-static {v7, v3, v2}, Lw7e;->v0([ZIZ)I
 
     .line 175
     .line 176
@@ -15971,7 +16101,7 @@
 
     .line 185
     .line 186
-    invoke-static {}, Lgkb;->C0()Lfkb;
+    invoke-static {}, Lw7e;->B0()Lv7e;
 
     .line 187
     .line 188
@@ -15979,7 +16109,7 @@
     move-result-object v3
 
     .line 190
-    invoke-virtual {v3}, Lfkb;->o()Z
+    invoke-virtual {v3}, Lv7e;->o()Z
 
     .line 191
     .line 192
@@ -15996,7 +16126,7 @@
 
     .line 197
     :cond_1
-    invoke-static {v0, v1}, Lnl;->m3(Landroid/app/Activity;Z)V
+    invoke-static {v0, v1}, Lgm;->p3(Landroid/app/Activity;Z)V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 
@@ -16060,7 +16190,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 5
     .line 6
@@ -16076,7 +16206,7 @@
 
     .line 11
     .line 12
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 13
     .line 14
@@ -16096,7 +16226,7 @@
 
     .line 20
     .line 21
-    iget-object v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 22
     .line 23
@@ -16121,7 +16251,7 @@
 
     .line 33
     .line 34
-    instance-of v3, v2, Llu0;
+    instance-of v3, v2, Lbv0;
 
     .line 35
     .line 36
@@ -16129,11 +16259,11 @@
 
     .line 37
     .line 38
-    check-cast v2, Llu0;
+    check-cast v2, Lbv0;
 
     .line 39
     .line 40
-    invoke-virtual {v2, p1}, Llu0;->W(Landroid/content/res/Configuration;)V
+    invoke-virtual {v2, p1}, Lbv0;->W(Landroid/content/res/Configuration;)V
 
     .line 41
     .line 42
@@ -16173,7 +16303,7 @@
     .locals 1
 
     .line 1
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a0:Z
 
     .line 2
     .line 3
@@ -16181,7 +16311,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->g()Z
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->h()Z
 
     .line 6
     .line 7
@@ -16230,7 +16360,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->g()Z
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->h()Z
 
     .line 6
     .line 7
@@ -16242,7 +16372,7 @@
 
     .line 10
     .line 11
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U:Z
 
     .line 12
     .line 13
@@ -16250,7 +16380,7 @@
 
     .line 14
     .line 15
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->E:Lorg/telegram/ui/ActionBar/a;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H:Lorg/telegram/ui/ActionBar/a;
 
     .line 16
     .line 17
@@ -16258,7 +16388,7 @@
 
     .line 18
     .line 19
-    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/a;->C()Z
+    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/a;->E()Z
 
     .line 20
     .line 21
@@ -16270,7 +16400,7 @@
 
     .line 24
     .line 25
-    iget-object v0, v0, Lorg/telegram/ui/ActionBar/a;->F:Lq6;
+    iget-object v0, v0, Lorg/telegram/ui/ActionBar/a;->I:Lp6;
 
     .line 26
     .line 27
@@ -16302,7 +16432,7 @@
     move-result-object v3
 
     .line 40
-    instance-of v4, v3, Lr7;
+    instance-of v4, v3, Lp7;
 
     .line 41
     .line 42
@@ -16310,7 +16440,7 @@
 
     .line 43
     .line 44
-    check-cast v3, Lr7;
+    check-cast v3, Lp7;
 
     .line 45
     .line 46
@@ -16326,7 +16456,7 @@
 
     .line 51
     .line 52
-    invoke-virtual {v3}, Lr7;->t()Z
+    invoke-virtual {v3}, Lp7;->t()Z
 
     .line 53
     .line 54
@@ -16341,7 +16471,7 @@
     const/4 v0, 0x0
 
     .line 59
-    invoke-virtual {v3, v0, v0}, Lr7;->U(Landroid/view/View;Lr7;)V
+    invoke-virtual {v3, v0, v0}, Lp7;->U(Landroid/view/View;Lp7;)V
 
     .line 60
     .line 61
@@ -16350,7 +16480,7 @@
 
     .line 63
     :cond_0
-    iget-boolean v4, v3, Lr7;->T:Z
+    iget-boolean v4, v3, Lp7;->W:Z
 
     .line 64
     .line 65
@@ -16378,7 +16508,7 @@
     move-result v1
 
     .line 77
-    invoke-virtual {v0, v1}, Lq6;->o(I)V
+    invoke-virtual {v0, v1}, Lp6;->n(I)V
 
     .line 78
     .line 79
@@ -16448,7 +16578,7 @@
 
     .line 16
     :goto_0
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->g1:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->j1:Z
 
     .line 17
     .line 18
@@ -16456,11 +16586,11 @@
 
     .line 19
     .line 20
-    iput-boolean p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->g1:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->j1:Z
 
     .line 21
     .line 22
-    iput v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->h1:I
+    iput v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->k1:I
 
     .line 23
     .line 24
@@ -16546,7 +16676,7 @@
 
     .line 61
     .line 62
-    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F:Lxu0;
+    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I:Lmv0;
 
     .line 63
     .line 64
@@ -16554,11 +16684,11 @@
 
     .line 65
     .line 66
-    sget v4, Le7c;->t0:I
+    sget v4, Lsue;->w0:I
 
     .line 67
     .line 68
-    invoke-virtual {v3, v4}, Lxu0;->setCurrentAccount(I)V
+    invoke-virtual {v3, v4}, Lmv0;->setCurrentAccount(I)V
 
     .line 69
     .line 70
@@ -16790,7 +16920,7 @@
 
     .line 170
     :goto_6
-    iget-object v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F:Lxu0;
+    iget-object v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I:Lmv0;
 
     .line 171
     .line 172
@@ -16798,7 +16928,7 @@
 
     .line 173
     .line 174
-    iget v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->h1:I
+    iget v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->k1:I
 
     .line 175
     .line 176
@@ -16806,7 +16936,7 @@
 
     .line 177
     .line 178
-    iget-boolean v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e1:Z
+    iget-boolean v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->h1:Z
 
     .line 179
     .line 180
@@ -16863,7 +16993,7 @@
     .line 205
     .line 206
     :cond_9
-    iget v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->h1:I
+    iget v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->k1:I
 
     .line 207
     .line 208
@@ -16871,7 +17001,7 @@
 
     .line 209
     :cond_a
-    iget-object v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F:Lxu0;
+    iget-object v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I:Lmv0;
 
     .line 210
     .line 211
@@ -16879,7 +17009,7 @@
 
     .line 212
     .line 213
-    iput v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->h1:I
+    iput v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->k1:I
 
     .line 214
     .line 215
@@ -16913,7 +17043,7 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 2
     .line 3
@@ -16932,11 +17062,11 @@
 
     .line 9
     .line 10
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 11
     .line 12
-    invoke-static {v1, v0}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v1, v0}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 13
     .line 14
@@ -17029,7 +17159,7 @@
 
     .line 56
     :cond_1
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Q0:Lfh5;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->T0:Lnj5;
 
     .line 57
     .line 58
@@ -17040,7 +17170,7 @@
 
     .line 60
     .line 61
-    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->f1:[I
+    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->i1:[I
 
     .line 62
     .line 63
@@ -17052,7 +17182,7 @@
 
     .line 66
     .line 67
-    invoke-interface {v0, v3}, Lfh5;->e([I)V
+    invoke-interface {v0, v3}, Lnj5;->e([I)V
 
     .line 68
     .line 69
@@ -17078,7 +17208,7 @@
 
     .line 79
     .line 80
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 81
     .line 82
@@ -17094,7 +17224,7 @@
 
     .line 87
     :cond_3
-    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e1:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->h1:Z
 
     .line 88
     .line 89
@@ -17110,7 +17240,7 @@
     .locals 10
 
     .line 1
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->g()Z
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->h()Z
 
     .line 2
     .line 3
@@ -17125,7 +17255,7 @@
 
     .line 7
     .line 8
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->D0:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->G0:Z
 
     .line 9
     .line 10
@@ -17133,7 +17263,7 @@
 
     .line 11
     .line 12
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a0:Z
 
     .line 13
     .line 14
@@ -17141,7 +17271,7 @@
 
     .line 15
     .line 16
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->k1:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->n1:Z
 
     .line 17
     .line 18
@@ -17149,7 +17279,7 @@
 
     .line 19
     .line 20
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 21
     .line 22
@@ -17168,7 +17298,7 @@
 
     .line 28
     .line 29
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H:Lj6;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K:Li6;
 
     .line 30
     .line 31
@@ -17176,7 +17306,7 @@
 
     .line 32
     .line 33
-    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getLastSheet()Lmd0;
+    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getLastSheet()Lie0;
 
     .line 34
     .line 35
@@ -17188,11 +17318,11 @@
 
     .line 38
     .line 39
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H:Lj6;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K:Li6;
 
     .line 40
     .line 41
-    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getLastSheet()Lmd0;
+    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getLastSheet()Lie0;
 
     .line 42
     .line 43
@@ -17200,7 +17330,7 @@
     move-result-object v0
 
     .line 45
-    invoke-interface {v0}, Lmd0;->s()Z
+    invoke-interface {v0}, Lie0;->s()Z
 
     .line 46
     .line 47
@@ -17242,11 +17372,11 @@
 
     .line 63
     .line 64
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 65
     .line 66
-    invoke-static {v2, v0}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v2, v0}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 67
     .line 68
@@ -17270,11 +17400,11 @@
 
     .line 77
     .line 78
-    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Q:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->T:Z
 
     .line 79
     .line 80
-    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U:Z
 
     .line 81
     .line 82
@@ -17303,11 +17433,11 @@
     move-result v0
 
     .line 94
-    iput v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->E0:I
+    iput v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H0:I
 
     .line 95
     .line 96
-    iput-boolean v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Q:Z
+    iput-boolean v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->T:Z
 
     .line 97
     .line 98
@@ -17322,7 +17452,7 @@
     float-to-int v0, v0
 
     .line 103
-    iput v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->S:I
+    iput v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V:I
 
     .line 104
     .line 105
@@ -17337,11 +17467,11 @@
     float-to-int p1, p1
 
     .line 110
-    iput p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->T:I
+    iput p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->W:I
 
     .line 111
     .line 112
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V:Landroid/view/VelocityTracker;
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b0:Landroid/view/VelocityTracker;
 
     .line 113
     .line 114
@@ -17379,7 +17509,7 @@
     move-result v6
 
     .line 131
-    iget v7, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->E0:I
+    iget v7, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H0:I
 
     .line 132
     .line 133
@@ -17387,7 +17517,7 @@
 
     .line 134
     .line 135
-    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V:Landroid/view/VelocityTracker;
+    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b0:Landroid/view/VelocityTracker;
 
     .line 136
     .line 137
@@ -17403,7 +17533,7 @@
     move-result-object v3
 
     .line 143
-    iput-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V:Landroid/view/VelocityTracker;
+    iput-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b0:Landroid/view/VelocityTracker;
 
     .line 144
     .line 145
@@ -17416,7 +17546,7 @@
     move-result v3
 
     .line 149
-    iget v5, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->S:I
+    iget v5, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V:I
 
     .line 150
     .line 151
@@ -17448,7 +17578,7 @@
     float-to-int v5, v5
 
     .line 163
-    iget v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->T:I
+    iget v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->W:I
 
     .line 164
     .line 165
@@ -17463,7 +17593,7 @@
     move-result v5
 
     .line 170
-    iget-object v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V:Landroid/view/VelocityTracker;
+    iget-object v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b0:Landroid/view/VelocityTracker;
 
     .line 171
     .line 172
@@ -17472,7 +17602,7 @@
     .line 173
     .line 174
     .line 175
-    iget-boolean v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a0:Z
+    iget-boolean v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d0:Z
 
     .line 176
     .line 177
@@ -17488,7 +17618,7 @@
 
     .line 182
     .line 183
-    iget-boolean v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Q:Z
+    iget-boolean v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->T:Z
 
     .line 184
     .line 185
@@ -17496,7 +17626,7 @@
 
     .line 186
     .line 187
-    iget-boolean v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R:Z
+    iget-boolean v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U:Z
 
     .line 188
     .line 189
@@ -17512,7 +17642,7 @@
     .line 193
     .line 194
     .line 195
-    invoke-static {v2, v7}, Lnl;->b1(ZF)F
+    invoke-static {v2, v7}, Lgm;->d1(ZF)F
 
     .line 196
     .line 197
@@ -17543,11 +17673,11 @@
 
     .line 209
     .line 210
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 211
     .line 212
-    invoke-static {v2, v0}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v2, v0}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 213
     .line 214
@@ -17610,7 +17740,7 @@
     float-to-int p1, p1
 
     .line 243
-    iput p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->S:I
+    iput p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V:I
 
     .line 244
     .line 245
@@ -17624,7 +17754,7 @@
     .line 249
     .line 250
     :cond_4
-    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Q:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->T:Z
 
     .line 251
     .line 252
@@ -17633,7 +17763,7 @@
     .line 253
     .line 254
     :cond_5
-    iget-boolean p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R:Z
+    iget-boolean p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U:Z
 
     .line 255
     .line 256
@@ -17641,7 +17771,7 @@
 
     .line 257
     .line 258
-    iget-boolean p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->W:Z
+    iget-boolean p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->c0:Z
 
     .line 259
     .line 260
@@ -17649,7 +17779,7 @@
 
     .line 261
     .line 262
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R0:Landroid/app/Activity;
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U0:Landroid/app/Activity;
 
     .line 263
     .line 264
@@ -17673,17 +17803,17 @@
     move-result-object p1
 
     .line 274
-    invoke-static {p1}, Lnl;->v1(Landroid/view/View;)V
+    invoke-static {p1}, Lgm;->x1(Landroid/view/View;)V
 
     .line 275
     .line 276
     .line 277
     :cond_6
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 278
     .line 279
-    invoke-static {v2, p1}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v2, p1}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 280
     .line 281
@@ -17700,7 +17830,7 @@
     .line 286
     .line 287
     .line 288
-    iput-boolean v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->W:Z
+    iput-boolean v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->c0:Z
 
     .line 289
     .line 290
@@ -17739,7 +17869,7 @@
 
     .line 305
     .line 306
-    invoke-static {v4}, Lnl;->M(F)I
+    invoke-static {v4}, Lgm;->M(F)I
 
     .line 307
     .line 308
@@ -17776,7 +17906,7 @@
     div-float/2addr p1, v0
 
     .line 323
-    invoke-static {v4}, Lnl;->M(F)I
+    invoke-static {v4}, Lgm;->M(F)I
 
     .line 324
     .line 325
@@ -17834,7 +17964,7 @@
     move-result v6
 
     .line 351
-    iget v7, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->E0:I
+    iget v7, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H0:I
 
     .line 352
     .line 353
@@ -17882,7 +18012,7 @@
     .line 373
     .line 374
     :cond_a
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V:Landroid/view/VelocityTracker;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b0:Landroid/view/VelocityTracker;
 
     .line 375
     .line 376
@@ -17898,7 +18028,7 @@
     move-result-object v0
 
     .line 382
-    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V:Landroid/view/VelocityTracker;
+    iput-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b0:Landroid/view/VelocityTracker;
 
     .line 383
     .line 384
@@ -17908,7 +18038,7 @@
     .line 385
     .line 386
     .line 387
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V:Landroid/view/VelocityTracker;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b0:Landroid/view/VelocityTracker;
 
     .line 388
     .line 389
@@ -17921,11 +18051,11 @@
     .line 392
     .line 393
     .line 394
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 395
     .line 396
-    invoke-static {v2, v0}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v2, v0}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 397
     .line 398
@@ -17950,7 +18080,7 @@
 
     .line 408
     .line 409
-    iget-boolean v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b0:Z
+    iget-boolean v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e0:Z
 
     .line 410
     .line 411
@@ -17958,7 +18088,7 @@
 
     .line 412
     .line 413
-    iget-boolean v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R:Z
+    iget-boolean v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U:Z
 
     .line 414
     .line 415
@@ -17978,7 +18108,7 @@
 
     .line 422
     .line 423
-    iget-object v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V:Landroid/view/VelocityTracker;
+    iget-object v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b0:Landroid/view/VelocityTracker;
 
     .line 424
     .line 425
@@ -17990,7 +18120,7 @@
     move-result v6
 
     .line 429
-    iget-object v8, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V:Landroid/view/VelocityTracker;
+    iget-object v8, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b0:Landroid/view/VelocityTracker;
 
     .line 430
     .line 431
@@ -18049,7 +18179,7 @@
     float-to-int p1, p1
 
     .line 458
-    iput p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->S:I
+    iput p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V:I
 
     .line 459
     .line 460
@@ -18058,7 +18188,7 @@
     .line 461
     .line 462
     .line 463
-    iget-boolean p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->W:Z
+    iget-boolean p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->c0:Z
 
     .line 464
     .line 465
@@ -18110,18 +18240,18 @@
     move-result-object p1
 
     .line 489
-    invoke-static {p1}, Lnl;->v1(Landroid/view/View;)V
+    invoke-static {p1}, Lgm;->x1(Landroid/view/View;)V
 
     .line 490
     .line 491
     .line 492
     :cond_c
-    iput-boolean v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->W:Z
+    iput-boolean v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->c0:Z
 
     .line 493
     .line 494
     :cond_d
-    iget-boolean p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R:Z
+    iget-boolean p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U:Z
 
     .line 495
     .line 496
@@ -18141,7 +18271,7 @@
     move-result p1
 
     .line 504
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V:Landroid/view/VelocityTracker;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b0:Landroid/view/VelocityTracker;
 
     .line 505
     .line 506
@@ -18153,7 +18283,7 @@
     move-result v0
 
     .line 510
-    iget-object v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V:Landroid/view/VelocityTracker;
+    iget-object v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b0:Landroid/view/VelocityTracker;
 
     .line 511
     .line 512
@@ -18177,7 +18307,7 @@
 
     .line 521
     .line 522
-    invoke-static {v4}, Lnl;->M(F)I
+    invoke-static {v4}, Lgm;->M(F)I
 
     .line 523
     .line 524
@@ -18293,11 +18423,11 @@
 
     .line 574
     :cond_12
-    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Q:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->T:Z
 
     .line 575
     .line 576
-    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U:Z
 
     .line 577
     .line 578
@@ -18316,7 +18446,7 @@
     .line 585
     :cond_13
     :goto_1
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V:Landroid/view/VelocityTracker;
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b0:Landroid/view/VelocityTracker;
 
     .line 586
     .line 587
@@ -18329,7 +18459,7 @@
     .line 590
     .line 591
     .line 592
-    iput-object v5, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V:Landroid/view/VelocityTracker;
+    iput-object v5, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b0:Landroid/view/VelocityTracker;
 
     .line 593
     .line 594
@@ -18341,11 +18471,11 @@
 
     .line 596
     .line 597
-    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Q:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->T:Z
 
     .line 598
     .line 599
-    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U:Z
 
     .line 600
     .line 601
@@ -18363,7 +18493,7 @@
     .line 607
     .line 608
     :cond_15
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V:Landroid/view/VelocityTracker;
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b0:Landroid/view/VelocityTracker;
 
     .line 609
     .line 610
@@ -18376,13 +18506,13 @@
     .line 613
     .line 614
     .line 615
-    iput-object v5, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V:Landroid/view/VelocityTracker;
+    iput-object v5, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b0:Landroid/view/VelocityTracker;
 
     .line 616
     .line 617
     :cond_16
     :goto_2
-    iget-boolean p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R:Z
+    iget-boolean p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U:Z
 
     .line 618
     .line 619
@@ -18397,7 +18527,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 2
     .line 3
@@ -18413,14 +18543,14 @@
 
     .line 8
     .line 9
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 10
     .line 11
     const/4 v0, 0x1
 
     .line 12
-    invoke-static {v0, p0}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v0, p0}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 13
     .line 14
@@ -18458,7 +18588,7 @@
     .locals 3
 
     .line 1
-    invoke-interface {p0}, Ljh5;->getFragmentStack()Ljava/util/List;
+    invoke-interface {p0}, Lrj5;->getFragmentStack()Ljava/util/List;
 
     .line 2
     .line 3
@@ -18478,7 +18608,7 @@
 
     .line 10
     .line 11
-    invoke-interface {p0}, Ljh5;->getFragmentStack()Ljava/util/List;
+    invoke-interface {p0}, Lrj5;->getFragmentStack()Ljava/util/List;
 
     .line 12
     .line 13
@@ -18503,7 +18633,7 @@
 
     .line 22
     .line 23
-    invoke-interface {p0}, Ljh5;->getFragmentStack()Ljava/util/List;
+    invoke-interface {p0}, Lrj5;->getFragmentStack()Ljava/util/List;
 
     .line 24
     .line 25
@@ -18551,7 +18681,7 @@
 
     .line 46
     .line 47
-    const-class v2, Lsd6;
+    const-class v2, Lcg6;
 
     .line 48
     .line 49
@@ -18617,7 +18747,7 @@
 
     .line 4
     .line 5
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b0:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e0:Z
 
     .line 6
     .line 7
@@ -18626,7 +18756,7 @@
     .line 8
     .line 9
     :cond_0
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a0:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d0:Z
 
     .line 10
     .line 11
@@ -18634,7 +18764,7 @@
 
     .line 12
     .line 13
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F0:Ljava/lang/Runnable;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I0:Ljava/lang/Runnable;
 
     .line 14
     .line 15
@@ -18655,7 +18785,7 @@
 
     .line 21
     .line 22
-    invoke-static {v0}, Lnl;->r(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 23
     .line 24
@@ -18674,7 +18804,7 @@
     const/4 v1, 0x0
 
     .line 30
-    invoke-virtual {p0, v0, v1}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->i(ZZ)V
+    invoke-virtual {p0, v0, v1}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->j(ZZ)V
 
     .line 31
     .line 32
@@ -18686,29 +18816,29 @@
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I0:Landroid/view/View;
+    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->L0:Landroid/view/View;
 
     .line 2
     .line 3
     return-void
 .end method
 
-.method public setDelegate(Lfh5;)V
+.method public setDelegate(Lnj5;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Q0:Lfh5;
+    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->T0:Lnj5;
 
     .line 2
     .line 3
     return-void
 .end method
 
-.method public setDrawerLayoutContainer(Lqm3;)V
+.method public setDrawerLayoutContainer(Lfo3;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->y:Lqm3;
+    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->y:Lfo3;
 
     .line 2
     .line 3
@@ -18748,43 +18878,43 @@
     .end annotation
 
     .line 1
-    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 2
     .line 3
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F:Lxu0;
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I:Lmv0;
 
     .line 4
     .line 5
-    const/4 v0, 0x2
+    const/4 v0, 0x1
 
     .line 6
-    const/4 v1, 0x1
+    const/4 v1, 0x0
 
     .line 7
     if-eqz p1, :cond_0
 
     .line 8
     .line 9
-    new-instance v2, Lh6;
+    new-instance v2, Lg6;
 
     .line 10
     .line 11
-    invoke-direct {v2, p0, v1}, Lh6;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;B)V
+    invoke-direct {v2, p0, v1}, Lg6;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;B)V
 
     .line 12
     .line 13
     .line 14
-    new-instance v3, Lh6;
+    new-instance v3, Lg6;
 
     .line 15
     .line 16
-    invoke-direct {v3, p0, v0}, Lh6;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;B)V
+    invoke-direct {v3, p0, v0}, Lg6;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;B)V
 
     .line 17
     .line 18
     .line 19
-    iget-object v4, p1, Lxu0;->J:Ljava/util/HashSet;
+    iget-object v4, p1, Lmv0;->M:Ljava/util/HashSet;
 
     .line 20
     .line 21
@@ -18793,7 +18923,7 @@
     .line 22
     .line 23
     .line 24
-    iget-object p1, p1, Lxu0;->K:Ljava/util/HashSet;
+    iget-object p1, p1, Lmv0;->N:Ljava/util/HashSet;
 
     .line 25
     .line 26
@@ -18802,11 +18932,11 @@
     .line 27
     .line 28
     .line 29
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F:Lxu0;
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I:Lmv0;
 
     .line 30
     .line 31
-    invoke-static {p1}, Lnl;->D2(Landroid/view/View;)V
+    invoke-static {p1}, Lgm;->F2(Landroid/view/View;)V
 
     .line 32
     .line 33
@@ -18814,16 +18944,16 @@
     const/4 p1, 0x0
 
     .line 35
-    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F:Lxu0;
+    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I:Lmv0;
 
     .line 36
     .line 37
     :cond_0
-    iget-boolean p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->S0:Z
+    iget-boolean p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Z
 
     .line 38
     .line 39
-    iget-object v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R0:Landroid/app/Activity;
+    iget-object v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U0:Landroid/app/Activity;
 
     .line 40
     .line 41
@@ -18834,55 +18964,55 @@
 
     .line 43
     .line 44
-    new-instance p1, Lxu0;
+    new-instance p1, Lmv0;
 
     .line 45
     .line 46
-    invoke-direct {p1, v2, p0}, Lxu0;-><init>(Landroid/content/Context;Lorg/telegram/ui/ActionBar/ActionBarLayout;)V
+    invoke-direct {p1, v2, p0}, Lmv0;-><init>(Landroid/content/Context;Lorg/telegram/ui/ActionBar/ActionBarLayout;)V
 
     .line 47
     .line 48
     .line 49
-    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F:Lxu0;
+    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I:Lmv0;
 
     .line 50
     .line 51
-    new-instance v4, Ltu0;
+    new-instance v4, Liv0;
 
     .line 52
     .line 53
-    invoke-direct {v4, p1}, Ltu0;-><init>(Lxu0;)V
+    invoke-direct {v4, p1}, Liv0;-><init>(Lmv0;)V
 
     .line 54
     .line 55
     .line 56
-    iput-object v4, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->G:Ltu0;
+    iput-object v4, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->J:Liv0;
 
     .line 57
     .line 58
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F:Lxu0;
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I:Lmv0;
 
     .line 59
     .line 60
-    new-instance v4, Lh6;
+    new-instance v4, Lg6;
 
     .line 61
     .line 62
-    invoke-direct {v4, p0, v1}, Lh6;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;B)V
+    invoke-direct {v4, p0, v1}, Lg6;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;B)V
 
     .line 63
     .line 64
     .line 65
-    new-instance v1, Lh6;
+    new-instance v1, Lg6;
 
     .line 66
     .line 67
-    invoke-direct {v1, p0, v0}, Lh6;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;B)V
+    invoke-direct {v1, p0, v0}, Lg6;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;B)V
 
     .line 68
     .line 69
     .line 70
-    iget-object v0, p1, Lxu0;->J:Ljava/util/HashSet;
+    iget-object v0, p1, Lmv0;->M:Ljava/util/HashSet;
 
     .line 71
     .line 72
@@ -18891,7 +19021,7 @@
     .line 73
     .line 74
     .line 75
-    iget-object p1, p1, Lxu0;->K:Ljava/util/HashSet;
+    iget-object p1, p1, Lmv0;->N:Ljava/util/HashSet;
 
     .line 76
     .line 77
@@ -18908,7 +19038,7 @@
 
     .line 83
     .line 84
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 85
     .line 86
@@ -18929,7 +19059,7 @@
 
     .line 94
     .line 95
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F:Lxu0;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I:Lmv0;
 
     .line 96
     .line 97
@@ -18938,11 +19068,11 @@
     .line 98
     .line 99
     .line 100
-    sget-object p1, Lorg/telegram/ui/LaunchActivity;->F1:Lorg/telegram/ui/LaunchActivity;
+    sget-object p1, Lorg/telegram/ui/LaunchActivity;->L1:Lorg/telegram/ui/LaunchActivity;
 
     .line 101
     .line 102
-    iget-object p1, p1, Lorg/telegram/ui/LaunchActivity;->x0:Lfv0;
+    iget-object p1, p1, Lorg/telegram/ui/LaunchActivity;->A0:Lvv0;
 
     .line 103
     .line 104
@@ -18950,11 +19080,11 @@
 
     .line 105
     .line 106
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F:Lxu0;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I:Lmv0;
 
     .line 107
     .line 108
-    invoke-virtual {p1, v0}, Lfv0;->setTabsView(Lxu0;)V
+    invoke-virtual {p1, v0}, Lvv0;->setTabsView(Lmv0;)V
 
     .line 109
     .line 110
@@ -18968,7 +19098,7 @@
 
     .line 114
     .line 115
-    invoke-static {p1}, Lnl;->D2(Landroid/view/View;)V
+    invoke-static {p1}, Lgm;->F2(Landroid/view/View;)V
 
     .line 116
     .line 117
@@ -19041,7 +19171,7 @@
 
     .line 152
     .line 153
-    invoke-static {p1}, Lnl;->D2(Landroid/view/View;)V
+    invoke-static {p1}, Lgm;->F2(Landroid/view/View;)V
 
     .line 154
     .line 155
@@ -19110,7 +19240,7 @@
 
     .line 188
     .line 189
-    invoke-static {p1}, Lnl;->D2(Landroid/view/View;)V
+    invoke-static {p1}, Lgm;->F2(Landroid/view/View;)V
 
     .line 190
     .line 191
@@ -19129,11 +19259,11 @@
 
     .line 198
     .line 199
-    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->i1:Lsm;
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->l1:Lln;
 
     .line 200
     .line 201
-    iput-object p1, v1, Lsm;->a:Landroid/view/View;
+    iput-object p1, v1, Lln;->a:Landroid/view/View;
 
     .line 202
     .line 203
@@ -19179,7 +19309,7 @@
     .line 223
     .line 224
     .line 225
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H:Lj6;
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K:Li6;
 
     .line 226
     .line 227
@@ -19187,12 +19317,12 @@
 
     .line 228
     .line 229
-    invoke-virtual {p1, p0}, Lorg/telegram/ui/ActionBar/e;->setParentLayout(Ljh5;)V
+    invoke-virtual {p1, p0}, Lorg/telegram/ui/ActionBar/e;->setParentLayout(Lrj5;)V
 
     .line 230
     .line 231
     .line 232
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H:Lj6;
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K:Li6;
 
     .line 233
     .line 234
@@ -19229,7 +19359,7 @@
 
     .line 249
     .line 250
-    invoke-static {v0}, Lnl;->D2(Landroid/view/View;)V
+    invoke-static {v0}, Lgm;->F2(Landroid/view/View;)V
 
     .line 251
     .line 252
@@ -19242,7 +19372,7 @@
 
     .line 256
     .line 257
-    invoke-static {v1, v3}, Lame;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static {v1, v3}, Lzch;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 258
     .line 259
@@ -19259,11 +19389,11 @@
 
     .line 265
     .line 266
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H:Lj6;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K:Li6;
 
     .line 267
     .line 268
-    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getEdgeToEdgeSupportMode()Lso3;
+    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getEdgeToEdgeSupportMode()Lgq3;
 
     .line 269
     .line 270
@@ -19271,13 +19401,13 @@
     move-result-object v0
 
     .line 272
-    invoke-virtual {p1, v0}, Lorg/telegram/ui/ActionBar/b;->setShouldHandleBottomInsets(Lso3;)V
+    invoke-virtual {p1, v0}, Lorg/telegram/ui/ActionBar/b;->setShouldHandleBottomInsets(Lgq3;)V
 
     .line 273
     .line 274
     .line 275
     :cond_6
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H:Lj6;
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K:Li6;
 
     .line 276
     .line 277
@@ -19286,7 +19416,7 @@
     .line 278
     .line 279
     .line 280
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H:Lj6;
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K:Li6;
 
     .line 281
     .line 282
@@ -19296,7 +19426,7 @@
     .line 284
     .line 285
     :cond_7
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 286
     .line 287
@@ -19333,7 +19463,7 @@
 
     .line 302
     .line 303
-    invoke-virtual {v0, p0}, Lorg/telegram/ui/ActionBar/e;->setParentLayout(Ljh5;)V
+    invoke-virtual {v0, p0}, Lorg/telegram/ui/ActionBar/e;->setParentLayout(Lrj5;)V
 
     .line 304
     .line 305
@@ -19349,7 +19479,7 @@
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Z0:Ljava/lang/Runnable;
+    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->c1:Ljava/lang/Runnable;
 
     .line 2
     .line 3
@@ -19378,7 +19508,7 @@
     .locals 3
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->P:F
+    iput p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->S:F
 
     .line 2
     .line 3
@@ -19387,7 +19517,7 @@
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 7
     .line 8
@@ -19438,7 +19568,7 @@
 
     .line 30
     .line 31
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 32
     .line 33
@@ -19487,11 +19617,11 @@
 
     .line 52
     :goto_0
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 53
     .line 54
-    invoke-static {v1, v0}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v1, v0}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 55
     .line 56
@@ -19511,14 +19641,14 @@
     .line 62
     .line 63
     .line 64
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Ljava/util/List;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Y0:Ljava/util/List;
 
     .line 65
     .line 66
     const/4 v1, 0x1
 
     .line 67
-    invoke-static {v1, p0}, Lgc1;->o(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v1, p0}, Ltc1;->m(ILjava/util/List;)Ljava/lang/Object;
 
     .line 68
     .line 69
@@ -19544,7 +19674,7 @@
 
     .line 78
     .line 79
-    invoke-static {p1, v1, v2}, Lfoe;->a(FFF)F
+    invoke-static {p1, v1, v2}, Lgeh;->a(FFF)F
 
     .line 80
     .line 81
@@ -19584,7 +19714,7 @@
 
     .line 98
     .line 99
-    invoke-static {p1, v1, v0}, Lfk2;->f(FII)I
+    invoke-static {p1, v1, v0}, Ljk2;->f(FII)I
 
     .line 100
     .line 101
@@ -19616,7 +19746,7 @@
     .locals 2
 
     .line 1
-    iget v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->r1:I
+    iget v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->u1:I
 
     .line 2
     .line 3
@@ -19624,7 +19754,7 @@
 
     .line 4
     .line 5
-    iput p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->r1:I
+    iput p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->u1:I
 
     .line 6
     .line 7
@@ -19634,7 +19764,7 @@
     .line 9
     .line 10
     :cond_0
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->y:Lqm3;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->y:Lfo3;
 
     .line 11
     .line 12
@@ -19642,13 +19772,13 @@
 
     .line 13
     .line 14
-    invoke-virtual {v0, p1}, Lqm3;->setInternalNavigationBarColor(I)V
+    invoke-virtual {v0, p1}, Lfo3;->setInternalNavigationBarColor(I)V
 
     .line 15
     .line 16
     .line 17
     :cond_1
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F:Lxu0;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I:Lmv0;
 
     .line 18
     .line 19
@@ -19656,7 +19786,7 @@
 
     .line 20
     .line 21
-    iget-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R:Z
+    iget-boolean v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U:Z
 
     .line 22
     .line 23
@@ -19664,7 +19794,7 @@
 
     .line 24
     .line 25
-    iget-boolean p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U:Z
+    iget-boolean p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a0:Z
 
     .line 26
     .line 27
@@ -19683,7 +19813,7 @@
 
     .line 32
     :goto_0
-    invoke-virtual {v0, p1, p0}, Lxu0;->i(IZ)V
+    invoke-virtual {v0, p1, p0}, Lmv0;->i(IZ)V
 
     .line 33
     .line 34
@@ -19696,7 +19826,7 @@
     .locals 0
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a1:I
+    iput p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d1:I
 
     .line 2
     .line 3
@@ -19714,13 +19844,13 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lra0;",
+            "Lnb0;",
             ">;)V"
         }
     .end annotation
 
     .line 1
-    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->W0:Ljava/util/List;
+    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Z0:Ljava/util/List;
 
     .line 2
     .line 3
@@ -19731,7 +19861,7 @@
     .locals 0
 
     .line 1
-    iput-boolean p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->J0:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->M0:Z
 
     .line 2
     .line 3
@@ -19739,809 +19869,559 @@
 .end method
 
 .method public setThemeAnimationValue(F)V
-    .locals 19
+    .locals 13
 
     .line 1
-    move-object/from16 v0, p0
+    iput p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->w0:F
 
     .line 2
     .line 3
-    move/from16 v1, p1
+    const/4 v0, 0x0
 
     .line 4
+    move v1, v0
+
     .line 5
-    iput v1, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->t0:F
+    :goto_0
+    iget v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->s0:I
 
     .line 6
     .line 7
-    const/4 v3, 0x0
+    if-ge v1, v2, :cond_2
 
     .line 8
-    :goto_0
-    iget v4, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->p0:I
-
     .line 9
+    iget-object v2, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->q0:[I
+
     .line 10
-    if-ge v3, v4, :cond_2
-
     .line 11
+    aget v2, v2, v1
+
     .line 12
-    iget-object v4, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->n0:[I
-
     .line 13
+    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->r0:[I
+
     .line 14
-    aget v4, v4, v3
-
     .line 15
+    aget v3, v3, v1
+
     .line 16
-    iget-object v5, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->o0:[I
-
     .line 17
-    .line 18
-    aget v5, v5, v3
+    invoke-static {p1, v2, v3}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->f(FII)I
 
+    .line 18
     .line 19
     .line 20
-    invoke-static {v1, v4, v5}, Lfk2;->f(FII)I
+    move-result v2
 
     .line 21
+    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->t0:Lnr1;
+
     .line 22
     .line 23
-    move-result v4
+    iget-object v4, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->p0:[I
 
     .line 24
-    iget-object v5, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->q0:Ltr1;
-
     .line 25
+    if-eqz v3, :cond_0
+
     .line 26
-    iget-object v6, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->m0:[I
-
     .line 27
+    aget v4, v4, v1
+
     .line 28
-    if-eqz v5, :cond_0
-
     .line 29
-    .line 30
-    aget v6, v6, v3
+    invoke-virtual {v3, v4, v2}, Lnr1;->k(II)V
 
+    .line 30
     .line 31
     .line 32
-    invoke-virtual {v5, v6, v4}, Ltr1;->k(II)V
-
-    .line 33
-    .line 34
-    .line 35
     goto :goto_1
 
-    .line 36
+    .line 33
     :cond_0
-    aget v5, v6, v3
+    aget v3, v4, v1
 
+    .line 34
+    .line 35
+    sget-object v4, Lw7e;->em:Landroid/util/SparseIntArray;
+
+    .line 36
     .line 37
+    if-eqz v4, :cond_1
+
     .line 38
-    sget-object v6, Lgkb;->km:Landroid/util/SparseIntArray;
-
     .line 39
-    .line 40
-    if-eqz v6, :cond_1
+    invoke-virtual {v4, v3, v2}, Landroid/util/SparseIntArray;->put(II)V
 
+    .line 40
     .line 41
     .line 42
-    invoke-virtual {v6, v5, v4}, Landroid/util/SparseIntArray;->put(II)V
+    :cond_1
+    :goto_1
+    add-int/lit8 v1, v1, 0x1
 
     .line 43
     .line 44
+    goto :goto_0
+
     .line 45
-    :cond_1
-    :goto_1
-    add-int/lit8 v3, v3, 0x1
+    :cond_2
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->l0:Ljava/util/ArrayList;
 
     .line 46
     .line 47
-    goto :goto_0
+    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
 
     .line 48
-    :cond_2
-    iget-object v3, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->i0:Ljava/util/ArrayList;
-
     .line 49
     .line 50
-    invoke-virtual {v3}, Ljava/util/ArrayList;->size()I
-
-    .line 51
-    .line 52
-    .line 53
-    move-result v4
-
-    .line 54
-    const/4 v5, 0x0
-
-    .line 55
-    :goto_2
-    if-ge v5, v4, :cond_6
-
-    .line 56
-    .line 57
-    invoke-virtual {v3, v5}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 58
-    .line 59
-    .line 60
-    move-result-object v6
-
-    .line 61
-    check-cast v6, Ljava/util/ArrayList;
-
-    .line 62
-    .line 63
-    iget-object v7, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->c0:Ljava/util/ArrayList;
-
-    .line 64
-    .line 65
-    invoke-virtual {v7, v5}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 66
-    .line 67
-    .line 68
-    move-result-object v7
-
-    .line 69
-    check-cast v7, [I
-
-    .line 70
-    .line 71
-    iget-object v8, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d0:Ljava/util/ArrayList;
-
-    .line 72
-    .line 73
-    invoke-virtual {v8, v5}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 74
-    .line 75
-    .line 76
-    move-result-object v8
-
-    .line 77
-    check-cast v8, [I
-
-    .line 78
-    .line 79
-    invoke-virtual {v6}, Ljava/util/ArrayList;->size()I
-
-    .line 80
-    .line 81
-    .line 82
-    move-result v9
-
-    .line 83
-    const/4 v10, 0x0
-
-    .line 84
-    :goto_3
-    if-ge v10, v9, :cond_5
-
-    .line 85
-    .line 86
-    aget v11, v8, v10
-
-    .line 87
-    .line 88
-    invoke-static {v11}, Landroid/graphics/Color;->red(I)I
-
-    .line 89
-    .line 90
-    .line 91
-    move-result v11
-
-    .line 92
-    aget v12, v8, v10
-
-    .line 93
-    .line 94
-    invoke-static {v12}, Landroid/graphics/Color;->green(I)I
-
-    .line 95
-    .line 96
-    .line 97
-    move-result v12
-
-    .line 98
-    aget v13, v8, v10
-
-    .line 99
-    .line 100
-    invoke-static {v13}, Landroid/graphics/Color;->blue(I)I
-
-    .line 101
-    .line 102
-    .line 103
-    move-result v13
-
-    .line 104
-    aget v14, v8, v10
-
-    .line 105
-    .line 106
-    invoke-static {v14}, Landroid/graphics/Color;->alpha(I)I
-
-    .line 107
-    .line 108
-    .line 109
-    move-result v14
-
-    .line 110
-    aget v15, v7, v10
-
-    .line 111
-    .line 112
-    invoke-static {v15}, Landroid/graphics/Color;->red(I)I
-
-    .line 113
-    .line 114
-    .line 115
-    move-result v15
-
-    .line 116
-    aget v16, v7, v10
-
-    .line 117
-    .line 118
-    invoke-static/range {v16 .. v16}, Landroid/graphics/Color;->green(I)I
-
-    .line 119
-    .line 120
-    .line 121
     move-result v2
 
+    .line 51
+    move v3, v0
+
+    .line 52
+    :goto_2
+    if-ge v3, v2, :cond_6
+
+    .line 53
+    .line 54
+    invoke-virtual {v1, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 55
+    .line 56
+    .line 57
+    move-result-object v4
+
+    .line 58
+    check-cast v4, Ljava/util/ArrayList;
+
+    .line 59
+    .line 60
+    iget-object v5, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->f0:Ljava/util/ArrayList;
+
+    .line 61
+    .line 62
+    invoke-virtual {v5, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 63
+    .line 64
+    .line 65
+    move-result-object v5
+
+    .line 66
+    check-cast v5, [I
+
+    .line 67
+    .line 68
+    iget-object v6, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->g0:Ljava/util/ArrayList;
+
+    .line 69
+    .line 70
+    invoke-virtual {v6, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 71
+    .line 72
+    .line 73
+    move-result-object v6
+
+    .line 74
+    check-cast v6, [I
+
+    .line 75
+    .line 76
+    invoke-virtual {v4}, Ljava/util/ArrayList;->size()I
+
+    .line 77
+    .line 78
+    .line 79
+    move-result v7
+
+    .line 80
+    move v8, v0
+
+    .line 81
+    :goto_3
+    if-ge v8, v7, :cond_5
+
+    .line 82
+    .line 83
+    aget v9, v5, v8
+
+    .line 84
+    .line 85
+    aget v10, v6, v8
+
+    .line 86
+    .line 87
+    invoke-static {p1, v9, v10}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->f(FII)I
+
+    .line 88
+    .line 89
+    .line 90
+    move-result v9
+
+    .line 91
+    invoke-virtual {v4, v8}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 92
+    .line 93
+    .line 94
+    move-result-object v10
+
+    .line 95
+    check-cast v10, Lb9e;
+
+    .line 96
+    .line 97
+    iget-object v11, v10, Lb9e;->n:Ls7e;
+
+    .line 98
+    .line 99
+    iget v12, v10, Lb9e;->e:I
+
+    .line 100
+    .line 101
+    if-eqz v11, :cond_3
+
+    .line 102
+    .line 103
+    invoke-interface {v11, v12, v9}, Ls7e;->k(II)V
+
+    .line 104
+    .line 105
+    .line 106
+    goto :goto_4
+
+    .line 107
+    :cond_3
+    sget-object v11, Lw7e;->em:Landroid/util/SparseIntArray;
+
+    .line 108
+    .line 109
+    if-eqz v11, :cond_4
+
+    .line 110
+    .line 111
+    invoke-virtual {v11, v12, v9}, Landroid/util/SparseIntArray;->put(II)V
+
+    .line 112
+    .line 113
+    .line 114
+    :cond_4
+    :goto_4
+    invoke-virtual {v10, v9, v0, v0}, Lb9e;->e(IZZ)V
+
+    .line 115
+    .line 116
+    .line 117
+    add-int/lit8 v8, v8, 0x1
+
+    .line 118
+    .line 119
+    goto :goto_3
+
+    .line 120
+    :cond_5
+    add-int/lit8 v3, v3, 0x1
+
+    .line 121
     .line 122
-    aget v16, v7, v10
+    goto :goto_2
 
     .line 123
+    :cond_6
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->n0:Ljava/util/ArrayList;
+
     .line 124
-    move-object/from16 v17, v3
-
     .line 125
-    .line 126
-    invoke-static/range {v16 .. v16}, Landroid/graphics/Color;->blue(I)I
+    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
 
+    .line 126
     .line 127
     .line 128
+    move-result v2
+
     .line 129
-    move-result v3
+    move v3, v0
 
     .line 130
-    aget v16, v7, v10
+    :goto_5
+    if-ge v3, v2, :cond_8
 
     .line 131
     .line 132
-    move/from16 v18, v4
+    invoke-virtual {v1, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     .line 133
     .line 134
-    invoke-static/range {v16 .. v16}, Landroid/graphics/Color;->alpha(I)I
-
     .line 135
-    .line 136
-    .line 137
-    move-result v4
+    move-result-object v4
 
+    .line 136
+    check-cast v4, La9e;
+
+    .line 137
     .line 138
-    move/from16 v16, v5
+    if-eqz v4, :cond_7
 
     .line 139
     .line 140
-    int-to-float v5, v4
+    invoke-interface {v4}, La9e;->b()V
 
     .line 141
-    sub-int/2addr v14, v4
-
     .line 142
-    int-to-float v4, v14
-
     .line 143
-    mul-float/2addr v4, v1
+    invoke-interface {v4, p1}, La9e;->a(F)V
 
     .line 144
-    add-float/2addr v4, v5
-
     .line 145
-    float-to-int v4, v4
-
     .line 146
-    const/16 v5, 0xff
+    :cond_7
+    add-int/lit8 v3, v3, 0x1
 
     .line 147
     .line 148
-    invoke-static {v5, v4}, Ljava/lang/Math;->min(II)I
+    goto :goto_5
 
     .line 149
+    :cond_8
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->m0:Ljava/util/ArrayList;
+
     .line 150
     .line 151
-    move-result v4
+    if-eqz v1, :cond_9
 
     .line 152
-    int-to-float v14, v15
-
     .line 153
-    sub-int/2addr v11, v15
+    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
 
     .line 154
-    int-to-float v11, v11
-
     .line 155
-    mul-float/2addr v11, v1
-
     .line 156
-    add-float/2addr v11, v14
+    move-result v1
 
     .line 157
-    float-to-int v11, v11
+    move v2, v0
 
     .line 158
-    invoke-static {v5, v11}, Ljava/lang/Math;->min(II)I
+    :goto_6
+    if-ge v2, v1, :cond_9
 
     .line 159
     .line 160
-    .line 161
-    move-result v11
+    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->m0:Ljava/util/ArrayList;
 
+    .line 161
     .line 162
-    int-to-float v14, v2
+    invoke-virtual {v3, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     .line 163
-    sub-int/2addr v12, v2
-
     .line 164
-    int-to-float v2, v12
-
     .line 165
-    mul-float/2addr v2, v1
+    move-result-object v3
 
     .line 166
-    add-float/2addr v2, v14
+    check-cast v3, Lb9e;
 
     .line 167
-    float-to-int v2, v2
-
     .line 168
-    invoke-static {v5, v2}, Ljava/lang/Math;->min(II)I
+    iget v4, v3, Lb9e;->e:I
 
     .line 169
     .line 170
-    .line 171
-    move-result v2
+    iget-object v5, v3, Lb9e;->n:Ls7e;
 
+    .line 171
     .line 172
-    int-to-float v12, v3
+    invoke-static {v4, v5}, Lw7e;->u0(ILs7e;)I
 
     .line 173
-    sub-int/2addr v13, v3
-
     .line 174
-    int-to-float v3, v13
-
     .line 175
-    mul-float/2addr v3, v1
+    move-result v4
 
     .line 176
-    add-float/2addr v3, v12
+    invoke-virtual {v3, v4, v0, v0}, Lb9e;->e(IZZ)V
 
     .line 177
-    float-to-int v3, v3
-
     .line 178
-    invoke-static {v5, v3}, Ljava/lang/Math;->min(II)I
-
     .line 179
+    add-int/lit8 v2, v2, 0x1
+
     .line 180
     .line 181
-    move-result v3
+    goto :goto_6
 
     .line 182
-    invoke-static {v4, v11, v2, v3}, Landroid/graphics/Color;->argb(IIII)I
+    :cond_9
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->k0:Lbh6;
 
     .line 183
     .line 184
-    .line 185
-    move-result v2
+    if-eqz v1, :cond_a
 
+    .line 185
     .line 186
-    invoke-virtual {v6, v10}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    iget-object v1, v1, Lbh6;->a:Ljava/lang/Object;
 
     .line 187
     .line 188
-    .line 189
-    move-result-object v3
+    check-cast v1, Lnr1;
 
+    .line 189
     .line 190
-    check-cast v3, Lglb;
+    iget-object v2, v1, Lnr1;->B:Lpr1;
 
     .line 191
     .line 192
-    iget-object v4, v3, Lglb;->n:Lckb;
+    iget-object v2, v2, Lpr1;->E0:Lun1;
 
     .line 193
     .line 194
-    iget v5, v3, Lglb;->e:I
+    invoke-virtual {v2}, Landroid/view/View;->invalidate()V
 
     .line 195
     .line 196
-    if-eqz v4, :cond_4
-
     .line 197
-    .line 198
-    invoke-interface {v4, v5, v2}, Lckb;->k(II)V
+    iget-object v2, v1, Lnr1;->o:Li17;
 
+    .line 198
     .line 199
+    iput p1, v2, Li17;->K:F
+
     .line 200
     .line 201
-    :cond_3
-    :goto_4
-    const/4 v4, 0x0
+    iget-object v2, v1, Lnr1;->p:Li17;
 
     .line 202
-    goto :goto_5
-
     .line 203
-    :cond_4
-    sget-object v4, Lgkb;->km:Landroid/util/SparseIntArray;
+    iput p1, v2, Li17;->K:F
 
     .line 204
     .line 205
-    if-eqz v4, :cond_3
+    invoke-virtual {v1, p1}, Lnr1;->v(F)V
 
     .line 206
     .line 207
-    invoke-virtual {v4, v5, v2}, Landroid/util/SparseIntArray;->put(II)V
-
     .line 208
+    :cond_a
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->T0:Lnj5;
+
     .line 209
     .line 210
-    goto :goto_4
+    if-eqz v1, :cond_b
 
     .line 211
-    :goto_5
-    invoke-virtual {v3, v2, v4, v4}, Lglb;->e(IZZ)V
-
     .line 212
+    invoke-interface {v1, p1}, Lnj5;->a(F)V
+
     .line 213
     .line 214
-    add-int/lit8 v10, v10, 0x1
-
     .line 215
+    :cond_b
+    sget-object v1, Lz8e;->a:Ly8e;
+
     .line 216
-    move/from16 v5, v16
-
     .line 217
-    .line 218
-    move-object/from16 v3, v17
+    invoke-static {}, Landroid/view/animation/AnimationUtils;->currentAnimationTimeMillis()J
 
+    .line 218
     .line 219
     .line 220
-    move/from16 v4, v18
+    move-result-wide v1
 
     .line 221
+    const/high16 v3, 0x3f800000    # 1.0f
+
     .line 222
-    goto/16 :goto_3
-
     .line 223
+    cmpg-float v4, p1, v3
+
     .line 224
-    :cond_5
-    move/from16 v16, v5
-
     .line 225
+    if-gez v4, :cond_c
+
     .line 226
-    add-int/lit8 v5, v16, 0x1
-
     .line 227
+    sget-wide v4, Lz8e;->c:J
+
     .line 228
-    goto/16 :goto_2
-
     .line 229
+    cmp-long v4, v1, v4
+
     .line 230
-    :cond_6
-    iget-object v2, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->k0:Ljava/util/ArrayList;
-
     .line 231
-    .line 232
-    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
+    if-nez v4, :cond_c
 
+    .line 232
     .line 233
+    sget v4, Lz8e;->d:F
+
     .line 234
     .line 235
-    move-result v3
+    cmpl-float v4, p1, v4
 
     .line 236
-    const/4 v4, 0x0
-
     .line 237
-    :goto_6
-    if-ge v4, v3, :cond_8
+    if-nez v4, :cond_c
 
     .line 238
     .line 239
-    invoke-virtual {v2, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {p0}, Landroid/view/View;->getWindowToken()Landroid/os/IBinder;
 
     .line 240
     .line 241
     .line 242
-    move-result-object v5
+    move-result-object p1
 
     .line 243
-    check-cast v5, Lflb;
+    if-nez p1, :cond_e
 
     .line 244
     .line 245
-    if-eqz v5, :cond_7
+    invoke-static {p0, v0}, Lz8e;->b0(Landroid/widget/FrameLayout;Z)V
 
     .line 246
     .line 247
-    invoke-interface {v5}, Lflb;->b()V
-
     .line 248
-    .line 249
-    .line 250
-    invoke-interface {v5, v1}, Lflb;->a(F)V
+    goto :goto_7
 
+    .line 249
+    :cond_c
+    sput-wide v1, Lz8e;->c:J
+
+    .line 250
     .line 251
+    sput p1, Lz8e;->d:F
+
     .line 252
     .line 253
-    :cond_7
-    add-int/lit8 v4, v4, 0x1
+    cmpl-float p1, p1, v3
 
     .line 254
     .line 255
-    goto :goto_6
+    if-ltz p1, :cond_d
 
     .line 256
-    :cond_8
-    iget-object v2, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->j0:Ljava/util/ArrayList;
-
     .line 257
+    const/4 v0, 0x1
+
     .line 258
-    if-eqz v2, :cond_9
+    :cond_d
+    invoke-static {p0, v0}, Lz8e;->a0(Lorg/telegram/ui/ActionBar/ActionBarLayout;Z)V
 
     .line 259
     .line 260
-    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
-
     .line 261
+    :cond_e
+    :goto_7
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->B()V
+
     .line 262
     .line 263
-    move-result v2
-
     .line 264
-    const/4 v4, 0x0
-
-    .line 265
-    :goto_7
-    if-ge v4, v2, :cond_9
-
-    .line 266
-    .line 267
-    iget-object v3, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->j0:Ljava/util/ArrayList;
-
-    .line 268
-    .line 269
-    invoke-virtual {v3, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 270
-    .line 271
-    .line 272
-    move-result-object v3
-
-    .line 273
-    check-cast v3, Lglb;
-
-    .line 274
-    .line 275
-    iget v5, v3, Lglb;->e:I
-
-    .line 276
-    .line 277
-    iget-object v6, v3, Lglb;->n:Lckb;
-
-    .line 278
-    .line 279
-    invoke-static {v5, v6}, Lgkb;->w0(ILckb;)I
-
-    .line 280
-    .line 281
-    .line 282
-    move-result v5
-
-    .line 283
-    const/4 v6, 0x0
-
-    .line 284
-    invoke-virtual {v3, v5, v6, v6}, Lglb;->e(IZZ)V
-
-    .line 285
-    .line 286
-    .line 287
-    add-int/lit8 v4, v4, 0x1
-
-    .line 288
-    .line 289
-    goto :goto_7
-
-    .line 290
-    :cond_9
-    iget-object v2, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->h0:Lqr1;
-
-    .line 291
-    .line 292
-    if-eqz v2, :cond_a
-
-    .line 293
-    .line 294
-    iget-object v2, v2, Lqr1;->a:Ltr1;
-
-    .line 295
-    .line 296
-    iget-object v3, v2, Ltr1;->G:Lvr1;
-
-    .line 297
-    .line 298
-    iget-object v3, v3, Lvr1;->A0:Lrn1;
-
-    .line 299
-    .line 300
-    invoke-virtual {v3}, Landroid/view/View;->invalidate()V
-
-    .line 301
-    .line 302
-    .line 303
-    iget-object v3, v2, Ltr1;->t:Lvz6;
-
-    .line 304
-    .line 305
-    iput v1, v3, Lvz6;->K:F
-
-    .line 306
-    .line 307
-    iget-object v3, v2, Ltr1;->u:Lvz6;
-
-    .line 308
-    .line 309
-    iput v1, v3, Lvz6;->K:F
-
-    .line 310
-    .line 311
-    invoke-virtual {v2, v1}, Ltr1;->u(F)V
-
-    .line 312
-    .line 313
-    .line 314
-    :cond_a
-    iget-object v2, v0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->Q0:Lfh5;
-
-    .line 315
-    .line 316
-    if-eqz v2, :cond_b
-
-    .line 317
-    .line 318
-    invoke-interface {v2, v1}, Lfh5;->a(F)V
-
-    .line 319
-    .line 320
-    .line 321
-    :cond_b
-    sget-object v2, Lelb;->a:Ldlb;
-
-    .line 322
-    .line 323
-    invoke-static {}, Landroid/view/animation/AnimationUtils;->currentAnimationTimeMillis()J
-
-    .line 324
-    .line 325
-    .line 326
-    move-result-wide v2
-
-    .line 327
-    const/high16 v4, 0x3f800000    # 1.0f
-
-    .line 328
-    .line 329
-    cmpg-float v5, v1, v4
-
-    .line 330
-    .line 331
-    if-gez v5, :cond_c
-
-    .line 332
-    .line 333
-    sget-wide v5, Lelb;->c:J
-
-    .line 334
-    .line 335
-    cmp-long v5, v2, v5
-
-    .line 336
-    .line 337
-    if-nez v5, :cond_c
-
-    .line 338
-    .line 339
-    sget v5, Lelb;->d:F
-
-    .line 340
-    .line 341
-    cmpl-float v5, v1, v5
-
-    .line 342
-    .line 343
-    if-nez v5, :cond_c
-
-    .line 344
-    .line 345
-    invoke-virtual {v0}, Landroid/view/View;->getWindowToken()Landroid/os/IBinder;
-
-    .line 346
-    .line 347
-    .line 348
-    move-result-object v1
-
-    .line 349
-    if-nez v1, :cond_e
-
-    .line 350
-    .line 351
-    const/4 v6, 0x0
-
-    .line 352
-    invoke-static {v0, v6}, Lelb;->b0(Landroid/view/ViewGroup;Z)V
-
-    .line 353
-    .line 354
-    .line 355
-    goto :goto_9
-
-    .line 356
-    :cond_c
-    const/4 v6, 0x0
-
-    .line 357
-    sput-wide v2, Lelb;->c:J
-
-    .line 358
-    .line 359
-    sput v1, Lelb;->d:F
-
-    .line 360
-    .line 361
-    cmpl-float v1, v1, v4
-
-    .line 362
-    .line 363
-    if-ltz v1, :cond_d
-
-    .line 364
-    .line 365
-    const/4 v2, 0x1
-
-    .line 366
-    goto :goto_8
-
-    .line 367
-    :cond_d
-    move v2, v6
-
-    .line 368
-    :goto_8
-    invoke-static {v0, v2}, Lelb;->a0(Lorg/telegram/ui/ActionBar/ActionBarLayout;Z)V
-
-    .line 369
-    .line 370
-    .line 371
-    :cond_e
-    :goto_9
-    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->B()V
-
-    .line 372
-    .line 373
-    .line 374
     return-void
 .end method
 
@@ -20549,7 +20429,7 @@
     .locals 0
 
     .line 1
-    iput-boolean p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H0:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K0:Z
 
     .line 2
     .line 3
@@ -20571,7 +20451,7 @@
     .locals 1
 
     .line 1
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->S0:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->V0:Z
 
     .line 2
     .line 3
@@ -20579,7 +20459,7 @@
 
     .line 4
     .line 5
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->F:Lxu0;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->I:Lmv0;
 
     .line 6
     .line 7
@@ -20591,7 +20471,7 @@
 
     .line 10
     .line 11
-    iget p0, p0, Lxu0;->H:F
+    iget p0, p0, Lmv0;->K:F
 
     .line 12
     .line 13
@@ -20602,7 +20482,7 @@
 
     .line 15
     :cond_0
-    iget p0, p0, Lxu0;->I:I
+    iget p0, p0, Lmv0;->L:I
 
     .line 16
     .line 17
@@ -20616,11 +20496,11 @@
     return p0
 .end method
 
-.method public final u()Lby3;
+.method public final u()Lfz3;
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R0:Landroid/app/Activity;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U0:Landroid/app/Activity;
 
     .line 2
     .line 3
@@ -20635,7 +20515,7 @@
 
     .line 7
     :cond_0
-    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H:Lj6;
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K:Li6;
 
     .line 8
     .line 9
@@ -20643,25 +20523,25 @@
 
     .line 10
     .line 11
-    new-instance v1, Lj6;
+    new-instance v1, Li6;
 
     .line 12
     .line 13
-    invoke-direct {v1, p0}, Lj6;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;)V
+    invoke-direct {v1, p0}, Li6;-><init>(Lorg/telegram/ui/ActionBar/ActionBarLayout;)V
 
     .line 14
     .line 15
     .line 16
-    iput-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H:Lj6;
+    iput-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K:Li6;
 
     .line 17
     .line 18
-    invoke-virtual {v1, p0}, Lorg/telegram/ui/ActionBar/e;->setParentLayout(Ljh5;)V
+    invoke-virtual {v1, p0}, Lorg/telegram/ui/ActionBar/e;->setParentLayout(Lrj5;)V
 
     .line 19
     .line 20
     .line 21
-    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H:Lj6;
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K:Li6;
 
     .line 22
     .line 23
@@ -20698,7 +20578,7 @@
 
     .line 38
     .line 39
-    invoke-static {v2}, Lnl;->D2(Landroid/view/View;)V
+    invoke-static {v2}, Lgm;->F2(Landroid/view/View;)V
 
     .line 40
     .line 41
@@ -20714,7 +20594,7 @@
 
     .line 46
     .line 47
-    invoke-static {v3, v1}, Lame;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static {v3, v1}, Lzch;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 48
     .line 49
@@ -20731,11 +20611,11 @@
 
     .line 55
     .line 56
-    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H:Lj6;
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K:Li6;
 
     .line 57
     .line 58
-    invoke-virtual {v1}, Lorg/telegram/ui/ActionBar/e;->getEdgeToEdgeSupportMode()Lso3;
+    invoke-virtual {v1}, Lorg/telegram/ui/ActionBar/e;->getEdgeToEdgeSupportMode()Lgq3;
 
     .line 59
     .line 60
@@ -20743,7 +20623,7 @@
     move-result-object v1
 
     .line 62
-    invoke-virtual {v0, v1}, Lorg/telegram/ui/ActionBar/b;->setShouldHandleBottomInsets(Lso3;)V
+    invoke-virtual {v0, v1}, Lorg/telegram/ui/ActionBar/b;->setShouldHandleBottomInsets(Lgq3;)V
 
     .line 63
     .line 64
@@ -20752,7 +20632,7 @@
 
     .line 66
     .line 67
-    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H:Lj6;
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K:Li6;
 
     .line 68
     .line 69
@@ -20770,7 +20650,7 @@
     .line 75
     .line 76
     :cond_2
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H:Lj6;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K:Li6;
 
     .line 77
     .line 78
@@ -20779,7 +20659,7 @@
     .line 79
     .line 80
     .line 81
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H:Lj6;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K:Li6;
 
     .line 82
     .line 83
@@ -20789,7 +20669,7 @@
     .line 85
     .line 86
     :cond_3
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->H:Lj6;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->K:Li6;
 
     .line 87
     .line 88
@@ -20808,7 +20688,7 @@
 
     .line 4
     .line 5
-    iget-boolean p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->b0:Z
+    iget-boolean p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->e0:Z
 
     .line 6
     .line 7
@@ -20833,7 +20713,7 @@
     .locals 0
 
     .line 1
-    iget-boolean p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->T0:Z
+    iget-boolean p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->W0:Z
 
     .line 2
     .line 3
@@ -20844,7 +20724,7 @@
     .locals 1
 
     .line 1
-    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a0:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->d0:Z
 
     .line 2
     .line 3
@@ -20852,7 +20732,7 @@
 
     .line 4
     .line 5
-    iget-boolean p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U:Z
+    iget-boolean p0, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a0:Z
 
     .line 6
     .line 7
@@ -20885,7 +20765,7 @@
     move-result-object v0
 
     .line 5
-    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->X0:Landroid/graphics/Rect;
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;->a1:Landroid/graphics/Rect;
 
     .line 6
     .line 7
@@ -20933,7 +20813,7 @@
 
     .line 27
     .line 28
-    sget v3, Lnl;->m:I
+    sget v3, Lgm;->m:I
 
     .line 29
     .line 30
@@ -20948,7 +20828,7 @@
     sub-int/2addr p0, v3
 
     .line 33
-    invoke-static {v0}, Lnl;->q1(Landroid/view/View;)I
+    invoke-static {v0}, Lgm;->s1(Landroid/view/View;)I
 
     .line 34
     .line 35

@@ -1,36 +1,40 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.view.View;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class yu7 implements Runnable {
+public final class yu7 extends View {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f88310a;
+    public final Paint f90876a;
 
     /* renamed from: b */
-    public final /* synthetic */ av7 f88311b;
+    public float f90877b;
 
-    /* renamed from: c */
-    public final /* synthetic */ C0336fy f88312c;
-
-    public /* synthetic */ yu7(av7 av7Var, C0336fy c0336fy, byte b) {
-        this.f88310a = b;
-        this.f88311b = av7Var;
-        this.f88312c = c0336fy;
+    public yu7(Context context) {
+        super(context);
+        Paint paint = new Paint(1);
+        this.f90876a = paint;
+        paint.setColor(-1);
+        paint.setStyle(Paint.Style.STROKE);
+        paint.setStrokeCap(Paint.Cap.ROUND);
+        paint.setStrokeWidth(AbstractC0361gm.m8796M(2.0f));
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f88310a;
-        C0336fy c0336fy = this.f88312c;
-        av7 av7Var = this.f88311b;
-        switch (b) {
-            case 0:
-                av7Var.m1929p(c0336fy, true);
-                break;
-            default:
-                av7Var.f3738f.m22510f(new yu7(av7Var, c0336fy, (byte) 0));
-                break;
-        }
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        super.onDraw(canvas);
+        Paint paint = this.f90876a;
+        canvas.drawLine((getWidth() / 2.0f) + AbstractC0361gm.m8796M(AbstractC0361gm.m8848W1(-5.33f, -4.0f, this.f90877b)), (getHeight() / 2.0f) + AbstractC0361gm.m8796M(AbstractC0361gm.m8848W1(5.33f, 0.0f, this.f90877b)), (getWidth() / 2.0f) + AbstractC0361gm.m8796M(AbstractC0361gm.m8848W1(5.33f, 3.0f, this.f90877b)), (getHeight() / 2.0f) + AbstractC0361gm.m8796M(AbstractC0361gm.m8848W1(-5.33f, -7.0f, this.f90877b)), paint);
+        canvas.drawLine((getWidth() / 2.0f) + AbstractC0361gm.m8796M(AbstractC0361gm.m8848W1(5.33f, 3.0f, this.f90877b)), (getHeight() / 2.0f) + AbstractC0361gm.m8796M(AbstractC0361gm.m8848W1(5.33f, 7.0f, this.f90877b)), (getWidth() / 2.0f) + AbstractC0361gm.m8796M(AbstractC0361gm.m8848W1(-5.33f, -4.0f, this.f90877b)), (getHeight() / 2.0f) + AbstractC0361gm.m8796M(AbstractC0361gm.m8848W1(-5.33f, 0.0f, this.f90877b)), paint);
+    }
+
+    public void setProgress(float f) {
+        this.f90877b = f;
+        invalidate();
     }
 }

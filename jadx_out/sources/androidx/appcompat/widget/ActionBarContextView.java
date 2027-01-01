@@ -17,211 +17,211 @@ import android.widget.TextView;
 import java.util.WeakHashMap;
 import org.telegram.messenger.web.R;
 import org.telegram.tgnet.TLObject;
-import p000.AbstractC0311f9;
-import p000.C0086b9;
-import p000.C1753y8;
-import p000.ViewOnClickListenerC0308f6;
-import p000.bi8;
-import p000.cz8;
-import p000.dfc;
-import p000.dz6;
-import p000.gy6;
-import p000.jfc;
-import p000.mdc;
-import p000.mmd;
-import p000.wdb;
-import p000.y63;
+import p000.AbstractC0274e9;
+import p000.C0010a9;
+import p000.C1711x8;
+import p000.ViewOnClickListenerC0271e6;
+import p000.l4f;
+import p000.p09;
+import p000.p73;
+import p000.qcg;
+import p000.r07;
+import p000.r4f;
+import p000.t1e;
+import p000.tj8;
+import p000.u2f;
+import p000.uz6;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class ActionBarContextView extends ViewGroup {
 
-    /* renamed from: E */
-    public LinearLayout f2558E;
-
-    /* renamed from: F */
-    public TextView f2559F;
-
-    /* renamed from: G */
-    public TextView f2560G;
-
     /* renamed from: H */
-    public final int f2561H;
+    public LinearLayout f2234H;
 
     /* renamed from: I */
-    public final int f2562I;
+    public TextView f2235I;
 
     /* renamed from: J */
-    public boolean f2563J;
+    public TextView f2236J;
 
     /* renamed from: K */
-    public final int f2564K;
+    public final int f2237K;
+
+    /* renamed from: L */
+    public final int f2238L;
+
+    /* renamed from: M */
+    public boolean f2239M;
+
+    /* renamed from: N */
+    public final int f2240N;
 
     /* renamed from: a */
-    public final y63 f2565a;
+    public final p73 f2241a;
 
     /* renamed from: b */
-    public final Context f2566b;
+    public final Context f2242b;
 
     /* renamed from: c */
-    public ActionMenuView f2567c;
+    public ActionMenuView f2243c;
 
     /* renamed from: d */
-    public C0086b9 f2568d;
+    public C0010a9 f2244d;
 
     /* renamed from: e */
-    public int f2569e;
+    public int f2245e;
 
     /* renamed from: f */
-    public dfc f2570f;
+    public l4f f2246f;
 
     /* renamed from: h */
-    public boolean f2571h;
+    public boolean f2247h;
 
     /* renamed from: n */
-    public boolean f2572n;
+    public boolean f2248n;
 
     /* renamed from: r */
-    public CharSequence f2573r;
+    public CharSequence f2249r;
 
     /* renamed from: s */
-    public CharSequence f2574s;
+    public CharSequence f2250s;
 
     /* renamed from: w */
-    public View f2575w;
+    public View f2251w;
 
     /* renamed from: x */
-    public View f2576x;
+    public View f2252x;
 
     /* renamed from: y */
-    public View f2577y;
+    public View f2253y;
 
     public ActionBarContextView(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, R.attr.actionModeStyle);
         int resourceId;
-        y63 y63Var = new y63();
-        y63Var.f86162c = this;
-        y63Var.f86160a = false;
-        this.f2565a = y63Var;
+        p73 p73Var = new p73();
+        p73Var.f58335c = this;
+        p73Var.f58333a = false;
+        this.f2241a = p73Var;
         TypedValue typedValue = new TypedValue();
         if (!context.getTheme().resolveAttribute(R.attr.actionBarPopupTheme, typedValue, true) || typedValue.resourceId == 0) {
-            this.f2566b = context;
+            this.f2242b = context;
         } else {
-            this.f2566b = new ContextThemeWrapper(context, typedValue.resourceId);
+            this.f2242b = new ContextThemeWrapper(context, typedValue.resourceId);
         }
-        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, cz8.f10581d, R.attr.actionModeStyle, 0);
-        Drawable drawable = (!obtainStyledAttributes.hasValue(0) || (resourceId = obtainStyledAttributes.getResourceId(0, 0)) == 0) ? obtainStyledAttributes.getDrawable(0) : mmd.m15777a(context, resourceId);
-        WeakHashMap weakHashMap = mdc.f42107a;
+        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, p09.f57650d, R.attr.actionModeStyle, 0);
+        Drawable drawable = (!obtainStyledAttributes.hasValue(0) || (resourceId = obtainStyledAttributes.getResourceId(0, 0)) == 0) ? obtainStyledAttributes.getDrawable(0) : qcg.m24660a(context, resourceId);
+        WeakHashMap weakHashMap = u2f.f74178a;
         setBackground(drawable);
-        this.f2561H = obtainStyledAttributes.getResourceId(5, 0);
-        this.f2562I = obtainStyledAttributes.getResourceId(4, 0);
-        this.f2569e = obtainStyledAttributes.getLayoutDimension(3, 0);
-        this.f2564K = obtainStyledAttributes.getResourceId(2, R.layout.abc_action_mode_close_item_material);
+        this.f2237K = obtainStyledAttributes.getResourceId(5, 0);
+        this.f2238L = obtainStyledAttributes.getResourceId(4, 0);
+        this.f2245e = obtainStyledAttributes.getLayoutDimension(3, 0);
+        this.f2240N = obtainStyledAttributes.getResourceId(2, R.layout.abc_action_mode_close_item_material);
         obtainStyledAttributes.recycle();
     }
 
     /* renamed from: f */
-    public static int m1315f(View view, int i, int i2) {
+    public static int m1050f(View view, int i, int i2) {
         view.measure(View.MeasureSpec.makeMeasureSpec(i, TLObject.FLAG_31), i2);
         return Math.max(0, i - view.getMeasuredWidth());
     }
 
     /* renamed from: g */
-    public static int m1316g(int i, int i2, int i3, View view, boolean z) {
+    public static int m1051g(int i, int i2, int i3, View view, boolean z) {
         int measuredWidth = view.getMeasuredWidth();
         int measuredHeight = view.getMeasuredHeight();
-        int m2817f = bi8.m2817f(i3, measuredHeight, 2, i2);
+        int m27891g = tj8.m27891g(i3, measuredHeight, 2, i2);
         if (z) {
-            view.layout(i - measuredWidth, m2817f, i, measuredHeight + m2817f);
+            view.layout(i - measuredWidth, m27891g, i, measuredHeight + m27891g);
             return -measuredWidth;
         }
-        view.layout(i, m2817f, i + measuredWidth, measuredHeight + m2817f);
+        view.layout(i, m27891g, i + measuredWidth, measuredHeight + m27891g);
         return measuredWidth;
     }
 
     /* renamed from: c */
-    public final void m1317c(AbstractC0311f9 abstractC0311f9) {
-        View view = this.f2575w;
+    public final void m1052c(AbstractC0274e9 abstractC0274e9) {
+        View view = this.f2251w;
         byte b = 0;
         if (view == null) {
-            View inflate = LayoutInflater.from(getContext()).inflate(this.f2564K, (ViewGroup) this, false);
-            this.f2575w = inflate;
+            View inflate = LayoutInflater.from(getContext()).inflate(this.f2240N, (ViewGroup) this, false);
+            this.f2251w = inflate;
             addView(inflate);
         } else if (view.getParent() == null) {
-            addView(this.f2575w);
+            addView(this.f2251w);
         }
-        View findViewById = this.f2575w.findViewById(R.id.action_mode_close_button);
-        this.f2576x = findViewById;
-        findViewById.setOnClickListener(new ViewOnClickListenerC0308f6(abstractC0311f9, b));
-        gy6 mo1275d = abstractC0311f9.mo1275d();
-        C0086b9 c0086b9 = this.f2568d;
-        if (c0086b9 != null) {
-            c0086b9.m2528d();
-            C1753y8 c1753y8 = c0086b9.f4991K;
-            if (c1753y8 != null && c1753y8.m26192b()) {
-                c1753y8.f71775i.dismiss();
+        View findViewById = this.f2251w.findViewById(R.id.action_mode_close_button);
+        this.f2252x = findViewById;
+        findViewById.setOnClickListener(new ViewOnClickListenerC0271e6(abstractC0274e9, b));
+        uz6 mo5843e = abstractC0274e9.mo5843e();
+        C0010a9 c0010a9 = this.f2244d;
+        if (c0010a9 != null) {
+            c0010a9.m334f();
+            C1711x8 c1711x8 = c0010a9.f749N;
+            if (c1711x8 != null && c1711x8.m9547b()) {
+                c1711x8.f25033i.dismiss();
             }
         }
-        C0086b9 c0086b92 = new C0086b9(getContext());
-        this.f2568d = c0086b92;
-        c0086b92.f5006x = true;
-        c0086b92.f5007y = true;
+        C0010a9 c0010a92 = new C0010a9(getContext());
+        this.f2244d = c0010a92;
+        c0010a92.f764x = true;
+        c0010a92.f765y = true;
         ViewGroup.LayoutParams layoutParams = new ViewGroup.LayoutParams(-2, -1);
-        mo1275d.m9927b(this.f2568d, this.f2566b);
-        C0086b9 c0086b93 = this.f2568d;
-        dz6 dz6Var = c0086b93.f5002n;
-        if (dz6Var == null) {
-            dz6 dz6Var2 = (dz6) c0086b93.f4998d.inflate(c0086b93.f5000f, (ViewGroup) this, false);
-            c0086b93.f5002n = dz6Var2;
-            dz6Var2.mo1312b(c0086b93.f4997c);
-            c0086b93.mo2034j();
+        mo5843e.m29500b(this.f2244d, this.f2242b);
+        C0010a9 c0010a93 = this.f2244d;
+        r07 r07Var = c0010a93.f760n;
+        if (r07Var == null) {
+            r07 r07Var2 = (r07) c0010a93.f756d.inflate(c0010a93.f758f, (ViewGroup) this, false);
+            c0010a93.f760n = r07Var2;
+            r07Var2.mo1047b(c0010a93.f755c);
+            c0010a93.mo338j();
         }
-        dz6 dz6Var3 = c0086b93.f5002n;
-        if (dz6Var != dz6Var3) {
-            ((ActionMenuView) dz6Var3).setPresenter(c0086b93);
+        r07 r07Var3 = c0010a93.f760n;
+        if (r07Var != r07Var3) {
+            ((ActionMenuView) r07Var3).setPresenter(c0010a93);
         }
-        ActionMenuView actionMenuView = (ActionMenuView) dz6Var3;
-        this.f2567c = actionMenuView;
-        WeakHashMap weakHashMap = mdc.f42107a;
+        ActionMenuView actionMenuView = (ActionMenuView) r07Var3;
+        this.f2243c = actionMenuView;
+        WeakHashMap weakHashMap = u2f.f74178a;
         actionMenuView.setBackground(null);
-        addView(this.f2567c, layoutParams);
+        addView(this.f2243c, layoutParams);
     }
 
     /* renamed from: d */
-    public final void m1318d() {
-        if (this.f2558E == null) {
+    public final void m1053d() {
+        if (this.f2234H == null) {
             LayoutInflater.from(getContext()).inflate(R.layout.abc_action_bar_title_item, this);
             LinearLayout linearLayout = (LinearLayout) getChildAt(getChildCount() - 1);
-            this.f2558E = linearLayout;
-            this.f2559F = (TextView) linearLayout.findViewById(R.id.action_bar_title);
-            this.f2560G = (TextView) this.f2558E.findViewById(R.id.action_bar_subtitle);
-            int i = this.f2561H;
+            this.f2234H = linearLayout;
+            this.f2235I = (TextView) linearLayout.findViewById(R.id.action_bar_title);
+            this.f2236J = (TextView) this.f2234H.findViewById(R.id.action_bar_subtitle);
+            int i = this.f2237K;
             if (i != 0) {
-                this.f2559F.setTextAppearance(getContext(), i);
+                this.f2235I.setTextAppearance(getContext(), i);
             }
-            int i2 = this.f2562I;
+            int i2 = this.f2238L;
             if (i2 != 0) {
-                this.f2560G.setTextAppearance(getContext(), i2);
+                this.f2236J.setTextAppearance(getContext(), i2);
             }
         }
-        this.f2559F.setText(this.f2573r);
-        this.f2560G.setText(this.f2574s);
-        boolean isEmpty = TextUtils.isEmpty(this.f2573r);
-        boolean isEmpty2 = TextUtils.isEmpty(this.f2574s);
-        this.f2560G.setVisibility(!isEmpty2 ? 0 : 8);
-        this.f2558E.setVisibility((isEmpty && isEmpty2) ? 8 : 0);
-        if (this.f2558E.getParent() == null) {
-            addView(this.f2558E);
+        this.f2235I.setText(this.f2249r);
+        this.f2236J.setText(this.f2250s);
+        boolean isEmpty = TextUtils.isEmpty(this.f2249r);
+        boolean isEmpty2 = TextUtils.isEmpty(this.f2250s);
+        this.f2236J.setVisibility(!isEmpty2 ? 0 : 8);
+        this.f2234H.setVisibility((isEmpty && isEmpty2) ? 8 : 0);
+        if (this.f2234H.getParent() == null) {
+            addView(this.f2234H);
         }
     }
 
     /* renamed from: e */
-    public final void m1319e() {
+    public final void m1054e() {
         removeAllViews();
-        this.f2577y = null;
-        this.f2567c = null;
-        this.f2568d = null;
-        View view = this.f2576x;
+        this.f2253y = null;
+        this.f2243c = null;
+        this.f2244d = null;
+        View view = this.f2252x;
         if (view != null) {
             view.setOnClickListener(null);
         }
@@ -238,28 +238,28 @@ public class ActionBarContextView extends ViewGroup {
     }
 
     public int getAnimatedVisibility() {
-        return this.f2570f != null ? this.f2565a.f86161b : getVisibility();
+        return this.f2246f != null ? this.f2241a.f58334b : getVisibility();
     }
 
     public int getContentHeight() {
-        return this.f2569e;
+        return this.f2245e;
     }
 
     public CharSequence getSubtitle() {
-        return this.f2574s;
+        return this.f2250s;
     }
 
     public CharSequence getTitle() {
-        return this.f2573r;
+        return this.f2249r;
     }
 
     @Override // android.view.View
     /* renamed from: h, reason: merged with bridge method [inline-methods] */
     public final void setVisibility(int i) {
         if (i != getVisibility()) {
-            dfc dfcVar = this.f2570f;
-            if (dfcVar != null) {
-                dfcVar.m5592b();
+            l4f l4fVar = this.f2246f;
+            if (l4fVar != null) {
+                l4fVar.m15222b();
             }
             super.setVisibility(i);
         }
@@ -267,48 +267,48 @@ public class ActionBarContextView extends ViewGroup {
 
     /* JADX WARN: Multi-variable type inference failed */
     /* renamed from: i */
-    public final dfc m1321i(int i, long j) {
-        dfc dfcVar = this.f2570f;
-        if (dfcVar != null) {
-            dfcVar.m5592b();
+    public final l4f m1056i(int i, long j) {
+        l4f l4fVar = this.f2246f;
+        if (l4fVar != null) {
+            l4fVar.m15222b();
         }
-        y63 y63Var = this.f2565a;
+        p73 p73Var = this.f2241a;
         if (i != 0) {
-            dfc m15533a = mdc.m15533a(this);
-            m15533a.m5591a(0.0f);
-            m15533a.m5593c(j);
-            ((ActionBarContextView) y63Var.f86162c).f2570f = m15533a;
-            y63Var.f86161b = i;
-            m15533a.m5594d(y63Var);
-            return m15533a;
+            l4f m28572a = u2f.m28572a(this);
+            m28572a.m15221a(0.0f);
+            m28572a.m15223c(j);
+            ((ActionBarContextView) p73Var.f58335c).f2246f = m28572a;
+            p73Var.f58334b = i;
+            m28572a.m15224d(p73Var);
+            return m28572a;
         }
         if (getVisibility() != 0) {
             setAlpha(0.0f);
         }
-        dfc m15533a2 = mdc.m15533a(this);
-        m15533a2.m5591a(1.0f);
-        m15533a2.m5593c(j);
-        ((ActionBarContextView) y63Var.f86162c).f2570f = m15533a2;
-        y63Var.f86161b = i;
-        m15533a2.m5594d(y63Var);
-        return m15533a2;
+        l4f m28572a2 = u2f.m28572a(this);
+        m28572a2.m15221a(1.0f);
+        m28572a2.m15223c(j);
+        ((ActionBarContextView) p73Var.f58335c).f2246f = m28572a2;
+        p73Var.f58334b = i;
+        m28572a2.m15224d(p73Var);
+        return m28572a2;
     }
 
     @Override // android.view.View
     public final void onConfigurationChanged(Configuration configuration) {
         super.onConfigurationChanged(configuration);
-        TypedArray obtainStyledAttributes = getContext().obtainStyledAttributes(null, cz8.f10578a, R.attr.actionBarStyle, 0);
+        TypedArray obtainStyledAttributes = getContext().obtainStyledAttributes(null, p09.f57647a, R.attr.actionBarStyle, 0);
         setContentHeight(obtainStyledAttributes.getLayoutDimension(13, 0));
         obtainStyledAttributes.recycle();
-        C0086b9 c0086b9 = this.f2568d;
-        if (c0086b9 != null) {
-            Configuration configuration2 = c0086b9.f4996b.getResources().getConfiguration();
+        C0010a9 c0010a9 = this.f2244d;
+        if (c0010a9 != null) {
+            Configuration configuration2 = c0010a9.f754b.getResources().getConfiguration();
             int i = configuration2.screenWidthDp;
             int i2 = configuration2.screenHeightDp;
-            c0086b9.f4987G = (configuration2.smallestScreenWidthDp > 600 || i > 600 || (i > 960 && i2 > 720) || (i > 720 && i2 > 960)) ? 5 : (i >= 500 || (i > 640 && i2 > 480) || (i > 480 && i2 > 640)) ? 4 : i >= 360 ? 3 : 2;
-            gy6 gy6Var = c0086b9.f4997c;
-            if (gy6Var != null) {
-                gy6Var.m9941p(true);
+            c0010a9.f745J = (configuration2.smallestScreenWidthDp > 600 || i > 600 || (i > 960 && i2 > 720) || (i > 720 && i2 > 960)) ? 5 : (i >= 500 || (i > 640 && i2 > 480) || (i > 480 && i2 > 640)) ? 4 : i >= 360 ? 3 : 2;
+            uz6 uz6Var = c0010a9.f755c;
+            if (uz6Var != null) {
+                uz6Var.m29506p(true);
             }
         }
     }
@@ -316,14 +316,14 @@ public class ActionBarContextView extends ViewGroup {
     @Override // android.view.ViewGroup, android.view.View
     public final void onDetachedFromWindow() {
         super.onDetachedFromWindow();
-        C0086b9 c0086b9 = this.f2568d;
-        if (c0086b9 != null) {
-            c0086b9.m2528d();
-            C1753y8 c1753y8 = this.f2568d.f4991K;
-            if (c1753y8 == null || !c1753y8.m26192b()) {
+        C0010a9 c0010a9 = this.f2244d;
+        if (c0010a9 != null) {
+            c0010a9.m334f();
+            C1711x8 c1711x8 = this.f2244d.f749N;
+            if (c1711x8 == null || !c1711x8.m9547b()) {
                 return;
             }
-            c1753y8.f71775i.dismiss();
+            c1711x8.f25033i.dismiss();
         }
     }
 
@@ -331,18 +331,18 @@ public class ActionBarContextView extends ViewGroup {
     public final boolean onHoverEvent(MotionEvent motionEvent) {
         int actionMasked = motionEvent.getActionMasked();
         if (actionMasked == 9) {
-            this.f2572n = false;
+            this.f2248n = false;
         }
-        if (!this.f2572n) {
+        if (!this.f2248n) {
             boolean onHoverEvent = super.onHoverEvent(motionEvent);
             if (actionMasked == 9 && !onHoverEvent) {
-                this.f2572n = true;
+                this.f2248n = true;
             }
         }
         if (actionMasked != 10 && actionMasked != 3) {
             return true;
         }
-        this.f2572n = false;
+        this.f2248n = false;
         return true;
     }
 
@@ -350,14 +350,14 @@ public class ActionBarContextView extends ViewGroup {
     public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
         int i5;
         int i6;
-        boolean m13249a = jfc.m13249a(this);
-        int paddingRight = m13249a ? (i3 - i) - getPaddingRight() : getPaddingLeft();
+        boolean m25384a = r4f.m25384a(this);
+        int paddingRight = m25384a ? (i3 - i) - getPaddingRight() : getPaddingLeft();
         int paddingTop = getPaddingTop();
         int paddingTop2 = ((i4 - i2) - getPaddingTop()) - getPaddingBottom();
-        View view = this.f2575w;
+        View view = this.f2251w;
         if (view != null && view.getVisibility() != 8) {
-            ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) this.f2575w.getLayoutParams();
-            if (m13249a) {
+            ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) this.f2251w.getLayoutParams();
+            if (m25384a) {
                 int i7 = marginLayoutParams.rightMargin;
                 i5 = marginLayoutParams.leftMargin;
                 i6 = paddingRight - i7;
@@ -366,21 +366,21 @@ public class ActionBarContextView extends ViewGroup {
                 i5 = marginLayoutParams.rightMargin;
                 i6 = paddingRight + i8;
             }
-            int m1316g = m1316g(i6, paddingTop, paddingTop2, this.f2575w, m13249a) + i6;
-            paddingRight = m13249a ? m1316g - i5 : m1316g + i5;
+            int m1051g = m1051g(i6, paddingTop, paddingTop2, this.f2251w, m25384a) + i6;
+            paddingRight = m25384a ? m1051g - i5 : m1051g + i5;
         }
-        LinearLayout linearLayout = this.f2558E;
-        if (linearLayout != null && this.f2577y == null && linearLayout.getVisibility() != 8) {
-            paddingRight += m1316g(paddingRight, paddingTop, paddingTop2, this.f2558E, m13249a);
+        LinearLayout linearLayout = this.f2234H;
+        if (linearLayout != null && this.f2253y == null && linearLayout.getVisibility() != 8) {
+            paddingRight += m1051g(paddingRight, paddingTop, paddingTop2, this.f2234H, m25384a);
         }
-        View view2 = this.f2577y;
+        View view2 = this.f2253y;
         if (view2 != null) {
-            m1316g(paddingRight, paddingTop, paddingTop2, view2, m13249a);
+            m1051g(paddingRight, paddingTop, paddingTop2, view2, m25384a);
         }
-        int paddingLeft = m13249a ? getPaddingLeft() : (i3 - i) - getPaddingRight();
-        ActionMenuView actionMenuView = this.f2567c;
+        int paddingLeft = m25384a ? getPaddingLeft() : (i3 - i) - getPaddingRight();
+        ActionMenuView actionMenuView = this.f2243c;
         if (actionMenuView != null) {
-            m1316g(paddingLeft, paddingTop, paddingTop2, actionMenuView, !m13249a);
+            m1051g(paddingLeft, paddingTop, paddingTop2, actionMenuView, !m25384a);
         }
     }
 
@@ -389,15 +389,15 @@ public class ActionBarContextView extends ViewGroup {
         int mode = View.MeasureSpec.getMode(i);
         int i3 = TLObject.FLAG_30;
         if (mode != 1073741824) {
-            wdb.m29485b(getClass().getSimpleName().concat(" can only be used with android:layout_width=\"match_parent\" (or fill_parent)"));
+            t1e.m27432h(getClass().getSimpleName().concat(" can only be used with android:layout_width=\"match_parent\" (or fill_parent)"));
             return;
         }
         if (View.MeasureSpec.getMode(i2) == 0) {
-            wdb.m29485b(getClass().getSimpleName().concat(" can only be used with android:layout_height=\"wrap_content\""));
+            t1e.m27432h(getClass().getSimpleName().concat(" can only be used with android:layout_height=\"wrap_content\""));
             return;
         }
         int size = View.MeasureSpec.getSize(i);
-        int i4 = this.f2569e;
+        int i4 = this.f2245e;
         if (i4 <= 0) {
             i4 = View.MeasureSpec.getSize(i2);
         }
@@ -405,31 +405,31 @@ public class ActionBarContextView extends ViewGroup {
         int paddingLeft = (size - getPaddingLeft()) - getPaddingRight();
         int i5 = i4 - paddingBottom;
         int makeMeasureSpec = View.MeasureSpec.makeMeasureSpec(i5, TLObject.FLAG_31);
-        View view = this.f2575w;
+        View view = this.f2251w;
         if (view != null) {
-            int m1315f = m1315f(view, paddingLeft, makeMeasureSpec);
-            ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) this.f2575w.getLayoutParams();
-            paddingLeft = m1315f - (marginLayoutParams.leftMargin + marginLayoutParams.rightMargin);
+            int m1050f = m1050f(view, paddingLeft, makeMeasureSpec);
+            ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) this.f2251w.getLayoutParams();
+            paddingLeft = m1050f - (marginLayoutParams.leftMargin + marginLayoutParams.rightMargin);
         }
-        ActionMenuView actionMenuView = this.f2567c;
+        ActionMenuView actionMenuView = this.f2243c;
         if (actionMenuView != null && actionMenuView.getParent() == this) {
-            paddingLeft = m1315f(this.f2567c, paddingLeft, makeMeasureSpec);
+            paddingLeft = m1050f(this.f2243c, paddingLeft, makeMeasureSpec);
         }
-        LinearLayout linearLayout = this.f2558E;
-        if (linearLayout != null && this.f2577y == null) {
-            if (this.f2563J) {
+        LinearLayout linearLayout = this.f2234H;
+        if (linearLayout != null && this.f2253y == null) {
+            if (this.f2239M) {
                 linearLayout.measure(0, makeMeasureSpec);
-                int measuredWidth = this.f2558E.getMeasuredWidth();
+                int measuredWidth = this.f2234H.getMeasuredWidth();
                 boolean z = measuredWidth <= paddingLeft;
                 if (z) {
                     paddingLeft -= measuredWidth;
                 }
-                this.f2558E.setVisibility(z ? 0 : 8);
+                this.f2234H.setVisibility(z ? 0 : 8);
             } else {
-                paddingLeft = m1315f(linearLayout, paddingLeft, makeMeasureSpec);
+                paddingLeft = m1050f(linearLayout, paddingLeft, makeMeasureSpec);
             }
         }
-        View view2 = this.f2577y;
+        View view2 = this.f2253y;
         if (view2 != null) {
             ViewGroup.LayoutParams layoutParams = view2.getLayoutParams();
             int i6 = layoutParams.width;
@@ -444,9 +444,9 @@ public class ActionBarContextView extends ViewGroup {
             if (i8 >= 0) {
                 i5 = Math.min(i8, i5);
             }
-            this.f2577y.measure(View.MeasureSpec.makeMeasureSpec(paddingLeft, i7), View.MeasureSpec.makeMeasureSpec(i5, i3));
+            this.f2253y.measure(View.MeasureSpec.makeMeasureSpec(paddingLeft, i7), View.MeasureSpec.makeMeasureSpec(i5, i3));
         }
-        if (this.f2569e > 0) {
+        if (this.f2245e > 0) {
             setMeasuredDimension(size, i4);
             return;
         }
@@ -465,35 +465,35 @@ public class ActionBarContextView extends ViewGroup {
     public final boolean onTouchEvent(MotionEvent motionEvent) {
         int actionMasked = motionEvent.getActionMasked();
         if (actionMasked == 0) {
-            this.f2571h = false;
+            this.f2247h = false;
         }
-        if (!this.f2571h) {
+        if (!this.f2247h) {
             boolean onTouchEvent = super.onTouchEvent(motionEvent);
             if (actionMasked == 0 && !onTouchEvent) {
-                this.f2571h = true;
+                this.f2247h = true;
             }
         }
         if (actionMasked != 1 && actionMasked != 3) {
             return true;
         }
-        this.f2571h = false;
+        this.f2247h = false;
         return true;
     }
 
     public void setContentHeight(int i) {
-        this.f2569e = i;
+        this.f2245e = i;
     }
 
     public void setCustomView(View view) {
         LinearLayout linearLayout;
-        View view2 = this.f2577y;
+        View view2 = this.f2253y;
         if (view2 != null) {
             removeView(view2);
         }
-        this.f2577y = view;
-        if (view != null && (linearLayout = this.f2558E) != null) {
+        this.f2253y = view;
+        if (view != null && (linearLayout = this.f2234H) != null) {
             removeView(linearLayout);
-            this.f2558E = null;
+            this.f2234H = null;
         }
         if (view != null) {
             addView(view);
@@ -502,21 +502,21 @@ public class ActionBarContextView extends ViewGroup {
     }
 
     public void setSubtitle(CharSequence charSequence) {
-        this.f2574s = charSequence;
-        m1318d();
+        this.f2250s = charSequence;
+        m1053d();
     }
 
     public void setTitle(CharSequence charSequence) {
-        this.f2573r = charSequence;
-        m1318d();
-        mdc.m15545m(this, charSequence);
+        this.f2249r = charSequence;
+        m1053d();
+        u2f.m28584m(this, charSequence);
     }
 
     public void setTitleOptional(boolean z) {
-        if (z != this.f2563J) {
+        if (z != this.f2239M) {
             requestLayout();
         }
-        this.f2563J = z;
+        this.f2239M = z;
     }
 
     @Override // android.view.ViewGroup

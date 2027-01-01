@@ -1,22 +1,36 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class ffe implements lo7 {
-
-    /* renamed from: a */
-    public static final ffe f18409a = new ffe();
-
-    static {
-        eqb.m6874x(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, new yjd(1)), 2)), 3)), 4)), 5)));
+public enum ffe extends mge {
+    public ffe() {
+        super("AfterAttributeValue_quoted", 40);
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    @Override // p000.mge
+    /* renamed from: c */
+    public final void mo649c(wde wdeVar, qh1 qh1Var) {
+        char m24817d = qh1Var.m24817d();
+        xee xeeVar = mge.f43862a0;
+        if (m24817d == '\t' || m24817d == '\n' || m24817d == '\f' || m24817d == '\r' || m24817d == ' ') {
+            wdeVar.f82666c = xeeVar;
+            return;
         }
-        throw null;
+        if (m24817d == '/') {
+            wdeVar.f82666c = mge.f43876i0;
+            return;
+        }
+        hee heeVar = mge.f43861a;
+        if (m24817d == '>') {
+            wdeVar.m31003k();
+            wdeVar.f82666c = heeVar;
+        } else if (m24817d == 65535) {
+            wdeVar.m31004l(this);
+            wdeVar.f82666c = heeVar;
+        } else {
+            wdeVar.m31005m(this);
+            qh1Var.m24830q();
+            wdeVar.f82666c = xeeVar;
+        }
     }
 }

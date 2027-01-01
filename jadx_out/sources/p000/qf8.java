@@ -1,147 +1,181 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.text.TextUtils;
-import android.view.accessibility.AccessibilityNodeInfo;
-import android.widget.FrameLayout;
-import android.widget.ImageView;
-import android.widget.TextView;
-import org.telegram.p006ui.Components.Switch;
+import android.os.Bundle;
+import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class qf8 extends FrameLayout {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class qf8 {
+
+    /* renamed from: j */
+    public static final String f62934j;
+
+    /* renamed from: k */
+    public static final String f62935k;
+
+    /* renamed from: l */
+    public static final String f62936l;
+
+    /* renamed from: m */
+    public static final String f62937m;
+
+    /* renamed from: n */
+    public static final String f62938n;
+
+    /* renamed from: o */
+    public static final String f62939o;
+
+    /* renamed from: p */
+    public static final String f62940p;
 
     /* renamed from: a */
-    public final TextView f59690a;
+    public final Object f62941a;
 
     /* renamed from: b */
-    public final TextView f59691b;
+    public final int f62942b;
 
     /* renamed from: c */
-    public final ImageView f59692c;
+    public final yq6 f62943c;
 
     /* renamed from: d */
-    public final Switch f59693d;
+    public final Object f62944d;
 
     /* renamed from: e */
-    public boolean f59694e;
+    public final int f62945e;
 
     /* renamed from: f */
-    public boolean f59695f;
+    public final long f62946f;
+
+    /* renamed from: g */
+    public final long f62947g;
 
     /* renamed from: h */
-    public final ckb f59696h;
+    public final int f62948h;
 
-    public qf8(Context context, ckb ckbVar) {
-        super(context);
-        this.f59696h = ckbVar;
-        ImageView imageView = new ImageView(context);
-        this.f59692c = imageView;
-        imageView.setFocusable(false);
-        imageView.setScaleType(ImageView.ScaleType.CENTER);
-        addView(imageView, ame.m1237d(28, 28.0f, (s76.f65639a0 ? 5 : 3) | 48, 18.0f, 16.0f, 18.0f, 9.0f));
-        TextView textView = new TextView(context);
-        this.f59690a = textView;
-        elb.m6694W(textView, gkb.f23207G6, ckbVar);
-        bi8.m2832u(textView, 1, 16.0f, 1, 1);
-        textView.setSingleLine(true);
-        textView.setGravity((s76.f65639a0 ? 5 : 3) | 16);
-        textView.setEllipsize(TextUtils.TruncateAt.END);
-        boolean z = s76.f65639a0;
-        addView(textView, ame.m1237d(-1, -2.0f, (z ? 5 : 3) | 48, z ? 66.0f : 64.0f, 8.0f, z ? 64.0f : 66.0f, 0.0f));
-        TextView textView2 = new TextView(context);
-        this.f59691b = textView2;
-        elb.m6694W(textView2, gkb.f24268z6, ckbVar);
-        textView2.setTextSize(1, 13.0f);
-        textView2.setGravity(s76.f65639a0 ? 5 : 3);
-        textView2.setLines(0);
-        textView2.setMaxLines(0);
-        textView2.setSingleLine(false);
-        textView2.setEllipsize(null);
-        textView2.setLineSpacing(AbstractC1097nl.m16645M(1.66f), 1.0f);
-        boolean z2 = s76.f65639a0;
-        addView(textView2, ame.m1237d(-2, -2.0f, (z2 ? 5 : 3) | 48, z2 ? 66.0f : 64.0f, 31.0f, z2 ? 64.0f : 66.0f, 10.0f));
-        Switch r3 = new Switch(context, ckbVar);
-        this.f59693d = r3;
-        int i = gkb.f23347M6;
-        int i2 = gkb.f23370N6;
-        int i3 = gkb.f23741d6;
-        r3.m19225d(i, i2, i3, i3);
-        addView(r3, ame.m1237d(37, 40.0f, (s76.f65639a0 ? 3 : 5) | 48, 21.0f, 10.0f, 19.0f, 0.0f));
-        r3.setFocusable(false);
+    /* renamed from: i */
+    public final int f62949i;
+
+    static {
+        String str = jwe.f35409a;
+        f62934j = "0";
+        f62935k = "1";
+        f62936l = "2";
+        f62937m = "3";
+        f62938n = "4";
+        f62939o = "5";
+        f62940p = "6";
+    }
+
+    public qf8(Object obj, int i, yq6 yq6Var, Object obj2, int i2, long j, long j2, int i3, int i4) {
+        fhh.m7046f(i >= 0);
+        fhh.m7046f(i2 >= 0);
+        this.f62941a = obj;
+        this.f62942b = i;
+        this.f62943c = yq6Var;
+        this.f62944d = obj2;
+        this.f62945e = i2;
+        this.f62946f = j;
+        this.f62947g = j2;
+        this.f62948h = i3;
+        this.f62949i = i4;
     }
 
     /* renamed from: a */
-    public final void m22650a(String str, String str2, ci5 ci5Var, int i, boolean z) {
-        this.f59690a.setText(str);
-        ckb ckbVar = this.f59696h;
-        boolean mo2985b = ckbVar != null ? ckbVar.mo2985b() : gkb.f23248I.m7660o();
-        t17 t17Var = new t17((byte) 1);
-        t17Var.m25403b(ci5Var.f8560a, ci5Var.f8561b);
-        t17Var.f69019b = mo2985b;
-        ImageView imageView = this.f59692c;
-        imageView.setBackground(t17Var);
-        imageView.setImageResource(i);
-        boolean z2 = this.f59694e;
-        Switch r0 = this.f59693d;
-        r0.m19223b(0, z, z2);
-        this.f59691b.setText(str2);
-        r0.setContentDescription(str);
+    public final boolean m24730a(qf8 qf8Var) {
+        return this.f62942b == qf8Var.f62942b && this.f62945e == qf8Var.f62945e && this.f62946f == qf8Var.f62946f && this.f62947g == qf8Var.f62947g && this.f62948h == qf8Var.f62948h && this.f62949i == qf8Var.f62949i && Objects.equals(this.f62943c, qf8Var.f62943c);
     }
 
-    @Override // android.view.ViewGroup, android.view.View
-    public final void dispatchDraw(Canvas canvas) {
-        super.dispatchDraw(canvas);
-        if (this.f59695f) {
-            ckb ckbVar = this.f59696h;
-            Paint mo2988e = ckbVar != null ? ckbVar.mo2988e("paintDivider") : gkb.f23878j0;
-            if (mo2988e == null) {
-                mo2988e = gkb.f23878j0;
-            }
-            Paint paint = mo2988e;
-            if (paint != null) {
-                canvas.drawLine(s76.f65639a0 ? 0.0f : AbstractC1097nl.m16645M(19.0f), getMeasuredHeight() - 1, getMeasuredWidth() - (s76.f65639a0 ? AbstractC1097nl.m16645M(19.0f) : 0), getMeasuredHeight() - 1, paint);
+    /* renamed from: b */
+    public final qf8 m24731b(boolean z, boolean z2) {
+        long j;
+        long j2;
+        int i;
+        int i2;
+        if (z && z2) {
+            return this;
+        }
+        int i3 = z2 ? this.f62942b : 0;
+        yq6 yq6Var = z ? this.f62943c : null;
+        int i4 = z2 ? this.f62945e : 0;
+        if (z) {
+            long j3 = this.f62946f;
+            long j4 = this.f62947g;
+            i = this.f62948h;
+            i2 = this.f62949i;
+            j2 = j4;
+            j = j3;
+        } else {
+            j = 0;
+            j2 = 0;
+            i = -1;
+            i2 = -1;
+        }
+        return new qf8(this.f62941a, i3, yq6Var, this.f62944d, i4, j, j2, i, i2);
+    }
+
+    /* renamed from: c */
+    public final Bundle m24732c(int i) {
+        Bundle bundle = new Bundle();
+        int i2 = this.f62942b;
+        if (i < 3 || i2 != 0) {
+            bundle.putInt(f62934j, i2);
+        }
+        yq6 yq6Var = this.f62943c;
+        if (yq6Var != null) {
+            bundle.putBundle(f62935k, yq6Var.m33167b(i, false));
+        }
+        int i3 = this.f62945e;
+        if (i < 3 || i3 != 0) {
+            bundle.putInt(f62936l, i3);
+        }
+        long j = this.f62946f;
+        if (i < 3 || j != 0) {
+            bundle.putLong(f62937m, j);
+        }
+        long j2 = this.f62947g;
+        if (i < 3 || j2 != 0) {
+            bundle.putLong(f62938n, j2);
+        }
+        int i4 = this.f62948h;
+        if (i4 != -1) {
+            bundle.putInt(f62939o, i4);
+        }
+        int i5 = this.f62949i;
+        if (i5 != -1) {
+            bundle.putInt(f62940p, i5);
+        }
+        return bundle;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj != null && qf8.class == obj.getClass()) {
+            qf8 qf8Var = (qf8) obj;
+            if (m24730a(qf8Var) && Objects.equals(this.f62941a, qf8Var.f62941a) && Objects.equals(this.f62944d, qf8Var.f62944d)) {
+                return true;
             }
         }
+        return false;
     }
 
-    public Switch getCheckBox() {
-        return this.f59693d;
+    public final int hashCode() {
+        return Objects.hash(this.f62941a, Integer.valueOf(this.f62942b), this.f62943c, this.f62944d, Integer.valueOf(this.f62945e), Long.valueOf(this.f62946f), Long.valueOf(this.f62947g), Integer.valueOf(this.f62948h), Integer.valueOf(this.f62949i));
     }
 
-    @Override // android.view.View
-    public final void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo accessibilityNodeInfo) {
-        super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
-        accessibilityNodeInfo.setClassName("android.widget.Switch");
-        StringBuilder sb = new StringBuilder();
-        sb.append(this.f59690a.getText());
-        TextView textView = this.f59691b;
-        if (textView != null && !TextUtils.isEmpty(textView.getText())) {
-            sb.append("\n");
-            sb.append(textView.getText());
+    public final String toString() {
+        String str = "mediaItem=" + this.f62942b + ", period=" + this.f62945e + ", pos=" + this.f62946f;
+        int i = this.f62948h;
+        if (i == -1) {
+            return str;
         }
-        accessibilityNodeInfo.setContentDescription(sb);
-        accessibilityNodeInfo.setCheckable(true);
-        accessibilityNodeInfo.setChecked(this.f59693d.f52082h);
-    }
-
-    public void setAnimationsEnabled(boolean z) {
-        this.f59694e = z;
-    }
-
-    public void setChecked(boolean z) {
-        this.f59693d.m19223b(0, z, true);
-    }
-
-    public void setDivider(boolean z) {
-        this.f59695f = z;
-        invalidate();
-    }
-
-    public void setValue(CharSequence charSequence) {
-        this.f59691b.setText(charSequence);
+        StringBuilder m11232m = AbstractC0409hx.m11232m(str, ", contentPos=");
+        m11232m.append(this.f62947g);
+        m11232m.append(", adGroup=");
+        m11232m.append(i);
+        m11232m.append(", ad=");
+        m11232m.append(this.f62949i);
+        return m11232m.toString();
     }
 }

@@ -12,33 +12,33 @@ import p003j$.time.chrono.C0481q;
 import p003j$.time.temporal.EnumC0532a;
 import p003j$.util.concurrent.ConcurrentHashMap;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.time.format.u */
 /* loaded from: classes4.dex */
 public class C0514u {
 
     /* renamed from: a */
-    public static final ConcurrentHashMap f31951a = new ConcurrentHashMap(16, 0.75f, 2);
+    public static final ConcurrentHashMap f31973a = new ConcurrentHashMap(16, 0.75f, 2);
 
     /* renamed from: b */
-    public static final C0512s f31952b = new C0512s();
+    public static final C0512s f31974b = new C0512s();
 
     /* renamed from: c */
-    public static final C0514u f31953c = new C0514u();
+    public static final C0514u f31975c = new C0514u();
 
     /* renamed from: a */
-    public String mo12491a(AbstractC0457a abstractC0457a, EnumC0532a enumC0532a, long j, TextStyle textStyle, Locale locale) {
-        if (abstractC0457a == C0481q.f31880c || !AbstractC0491d.m12488b(enumC0532a)) {
-            return mo12492b(enumC0532a, j, textStyle, locale);
+    public String mo12439a(AbstractC0457a abstractC0457a, EnumC0532a enumC0532a, long j, TextStyle textStyle, Locale locale) {
+        if (abstractC0457a == C0481q.f31902c || !AbstractC0491d.m12436b(enumC0532a)) {
+            return mo12440b(enumC0532a, j, textStyle, locale);
         }
         return null;
     }
 
     /* renamed from: b */
-    public String mo12492b(EnumC0532a enumC0532a, long j, TextStyle textStyle, Locale locale) {
+    public String mo12440b(EnumC0532a enumC0532a, long j, TextStyle textStyle, Locale locale) {
         Object obj;
         AbstractMap.SimpleImmutableEntry simpleImmutableEntry = new AbstractMap.SimpleImmutableEntry(enumC0532a, locale);
-        ConcurrentHashMap concurrentHashMap = f31951a;
+        ConcurrentHashMap concurrentHashMap = f31973a;
         Object obj2 = concurrentHashMap.get(simpleImmutableEntry);
         if (obj2 == null) {
             HashMap hashMap = new HashMap();
@@ -70,10 +70,10 @@ public class C0514u {
                     LinkedHashMap linkedHashMap2 = new LinkedHashMap();
                     LinkedHashMap linkedHashMap3 = new LinkedHashMap();
                     for (long j4 = 1; j4 <= length; j4++) {
-                        String m12393C = AbstractC0454a.m12393C(j4, "LLLL", locale);
-                        linkedHashMap.put(Long.valueOf(j4), m12393C);
-                        linkedHashMap2.put(Long.valueOf(j4), m12393C.substring(0, Character.charCount(m12393C.codePointAt(0))));
-                        linkedHashMap3.put(Long.valueOf(j4), AbstractC0454a.m12393C(j4, "LLL", locale));
+                        String m12341C = AbstractC0454a.m12341C(j4, "LLLL", locale);
+                        linkedHashMap.put(Long.valueOf(j4), m12341C);
+                        linkedHashMap2.put(Long.valueOf(j4), m12341C.substring(0, Character.charCount(m12341C.codePointAt(0))));
+                        linkedHashMap3.put(Long.valueOf(j4), AbstractC0454a.m12341C(j4, "LLL", locale));
                     }
                     if (length > 0) {
                         hashMap.put(TextStyle.FULL_STANDALONE, linkedHashMap);
@@ -92,11 +92,11 @@ public class C0514u {
                     boolean z = locale == Locale.SIMPLIFIED_CHINESE || locale == Locale.TRADITIONAL_CHINESE;
                     long j5 = 1;
                     while (j5 <= length2) {
-                        String m12392B = AbstractC0454a.m12392B(j5, "cccc", locale);
-                        linkedHashMap4.put(Long.valueOf(j5), m12392B);
+                        String m12340B = AbstractC0454a.m12340B(j5, "cccc", locale);
+                        linkedHashMap4.put(Long.valueOf(j5), m12340B);
                         long j6 = j3;
-                        linkedHashMap5.put(Long.valueOf(j5), z ? new StringBuilder().appendCodePoint(m12392B.codePointBefore(m12392B.length())).toString() : m12392B.substring(0, Character.charCount(m12392B.codePointAt(0))));
-                        linkedHashMap6.put(Long.valueOf(j5), AbstractC0454a.m12392B(j5, "ccc", locale));
+                        linkedHashMap5.put(Long.valueOf(j5), z ? new StringBuilder().appendCodePoint(m12340B.codePointBefore(m12340B.length())).toString() : m12340B.substring(0, Character.charCount(m12340B.codePointAt(0))));
+                        linkedHashMap6.put(Long.valueOf(j5), AbstractC0454a.m12340B(j5, "ccc", locale));
                         j5 += j6;
                         j3 = j6;
                     }
@@ -137,7 +137,7 @@ public class C0514u {
             obj2 = concurrentHashMap.get(simpleImmutableEntry);
         }
         if (obj2 instanceof C0513t) {
-            return ((C0513t) obj2).m12511a(j, textStyle);
+            return ((C0513t) obj2).m12459a(j, textStyle);
         }
         return null;
     }

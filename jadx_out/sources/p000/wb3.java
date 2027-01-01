@@ -1,13 +1,45 @@
 package p000;
 
-import android.view.View;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class wb3 {
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class wb3 extends p73 {
-    @Override // p000.p73
-    /* renamed from: A */
-    public final float mo1997A(View view) {
-        return 0.6f;
+    /* renamed from: c */
+    public static final wb3 f82337c = new wb3(new srh((byte) 18));
+
+    /* renamed from: d */
+    public static final String f82338d;
+
+    /* renamed from: e */
+    public static final String f82339e;
+
+    /* renamed from: a */
+    public final int f82340a = 0;
+
+    /* renamed from: b */
+    public final int f82341b = 0;
+
+    static {
+        String str = jwe.f35409a;
+        f82338d = "1";
+        f82339e = "2";
+    }
+
+    public wb3(srh srhVar) {
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof wb3)) {
+            return false;
+        }
+        wb3 wb3Var = (wb3) obj;
+        return this.f82340a == wb3Var.f82340a && this.f82341b == wb3Var.f82341b;
+    }
+
+    public final int hashCode() {
+        return (((16337 + this.f82340a) * 31) + this.f82341b) * 31;
     }
 }

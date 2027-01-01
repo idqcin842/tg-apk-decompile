@@ -1,26 +1,42 @@
 package p000;
 
-import com.google.android.gms.common.api.Status;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class vdd implements jb9 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class vdd extends TLMethod {
+    public boolean auto_code_entry;
+    public String first_name;
+    private int flags;
+    public String last_name;
+    public boolean no_joined_notifications;
+    public String phone_code_hash;
+    public String phone_number;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f75806a;
-
-    /* renamed from: b */
-    public final Status f75807b;
-
-    public /* synthetic */ vdd(Status status, byte b) {
-        this.f75806a = b;
-        this.f75807b = status;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return buc.m2723a(inputSerializedData, i, z);
     }
 
-    @Override // p000.jb9
-    /* renamed from: a */
-    public final Status mo4409a() {
-        byte b = this.f75806a;
-        return this.f75807b;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "auth.signUp";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1429752041);
+        int flag = TLObject.setFlag(this.flags, 1, this.no_joined_notifications);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.auto_code_entry);
+        this.flags = flag2;
+        outputSerializedData.writeInt32(flag2);
+        outputSerializedData.writeString(this.phone_number);
+        outputSerializedData.writeString(this.phone_code_hash);
+        outputSerializedData.writeString(this.first_name);
+        outputSerializedData.writeString(this.last_name);
     }
 }

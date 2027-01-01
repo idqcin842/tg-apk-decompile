@@ -1,384 +1,332 @@
 .class public final Ltw3;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/view/View$OnTouchListener;
+.super Lv55;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final synthetic Q:B
 
-.field public final synthetic b:Ljava/lang/Object;
+.field public final synthetic R:Lbz3;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;B)V
+.method public constructor <init>(Lbz3;B)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Ltw3;->a:B
+    iput-byte p2, p0, Ltw3;->Q:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Ltw3;->b:Ljava/lang/Object;
+    packed-switch p2, :pswitch_data_0
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 6
+    iput-object p1, p0, Ltw3;->R:Lbz3;
+
     .line 7
     .line 8
+    const/4 p1, 0x5
+
+    .line 9
+    invoke-direct {p0, p1}, Lv55;-><init>(I)V
+
+    .line 10
+    .line 11
+    .line 12
     return-void
+
+    .line 13
+    :pswitch_0
+    iput-object p1, p0, Ltw3;->R:Lbz3;
+
+    .line 14
+    .line 15
+    const/16 p1, 0x8
+
+    .line 16
+    .line 17
+    invoke-direct {p0, p1}, Lv55;-><init>(I)V
+
+    .line 18
+    .line 19
+    .line 20
+    return-void
+
+    .line 21
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_0
+    .end packed-switch
 .end method
 
 
 # virtual methods
-.method public final onTouch(Landroid/view/View;Landroid/view/MotionEvent;)Z
-    .locals 6
+.method public final n0(ILbf2;Ll69;)I
+    .locals 8
 
     .line 1
-    iget-byte p1, p0, Ltw3;->a:B
+    iget-byte v0, p0, Ltw3;->Q:B
 
     .line 2
     .line 3
-    const/4 v0, 0x3
+    packed-switch v0, :pswitch_data_0
 
     .line 4
-    const/4 v1, 0x0
-
     .line 5
-    const/4 v2, 0x1
-
     .line 6
-    iget-object p0, p0, Ltw3;->b:Ljava/lang/Object;
+    invoke-super {p0, p1, p2, p3}, Lv55;->n0(ILbf2;Ll69;)I
 
     .line 7
     .line 8
-    packed-switch p1, :pswitch_data_0
-
     .line 9
+    move-result p0
+
     .line 10
+    return p0
+
     .line 11
-    check-cast p0, Lv36;
+    :pswitch_0
+    invoke-super {p0, p1, p2, p3}, Lv55;->n0(ILbf2;Ll69;)I
 
     .line 12
     .line 13
-    iget-object p1, p0, Lv36;->H:Lt36;
-
     .line 14
+    move-result p1
+
     .line 15
-    iget-object v0, p0, Lv36;->L:Landroid/os/Handler;
+    iget-object v1, p0, Ltw3;->R:Lbz3;
 
     .line 16
     .line 17
-    iget-object p0, p0, Lv36;->P:Lyp;
+    if-eqz p1, :cond_0
 
     .line 18
     .line 19
-    invoke-virtual {p2}, Landroid/view/MotionEvent;->getAction()I
+    iget-object p0, v1, Lbz3;->H0:Lqw3;
 
     .line 20
     .line 21
+    invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView;->getScrollState()I
+
     .line 22
-    move-result v3
-
     .line 23
-    invoke-virtual {p2}, Landroid/view/MotionEvent;->getX()F
-
     .line 24
-    .line 25
-    .line 26
-    move-result v4
-
-    .line 27
-    float-to-int v4, v4
-
-    .line 28
-    invoke-virtual {p2}, Landroid/view/MotionEvent;->getY()F
-
-    .line 29
-    .line 30
-    .line 31
-    move-result p2
-
-    .line 32
-    float-to-int p2, p2
-
-    .line 33
-    if-nez v3, :cond_0
-
-    .line 34
-    .line 35
-    if-eqz p0, :cond_0
-
-    .line 36
-    .line 37
-    invoke-virtual {p0}, Landroid/widget/PopupWindow;->isShowing()Z
-
-    .line 38
-    .line 39
-    .line 40
-    move-result v5
-
-    .line 41
-    if-eqz v5, :cond_0
-
-    .line 42
-    .line 43
-    if-ltz v4, :cond_0
-
-    .line 44
-    .line 45
-    invoke-virtual {p0}, Landroid/widget/PopupWindow;->getWidth()I
-
-    .line 46
-    .line 47
-    .line 48
-    move-result v5
-
-    .line 49
-    if-ge v4, v5, :cond_0
-
-    .line 50
-    .line 51
-    if-ltz p2, :cond_0
-
-    .line 52
-    .line 53
-    invoke-virtual {p0}, Landroid/widget/PopupWindow;->getHeight()I
-
-    .line 54
-    .line 55
-    .line 56
     move-result p0
 
-    .line 57
-    if-ge p2, p0, :cond_0
+    .line 25
+    const/4 p2, 0x1
 
+    .line 26
+    if-ne p0, p2, :cond_0
+
+    .line 27
+    .line 28
+    const/4 p0, 0x0
+
+    .line 29
+    iput-boolean p0, v1, Lbz3;->b2:Z
+
+    .line 30
+    .line 31
+    invoke-virtual {v1}, Lbz3;->Y()V
+
+    .line 32
+    .line 33
+    .line 34
+    :cond_0
+    iget-object p0, v1, Lbz3;->X0:Lax3;
+
+    .line 35
+    .line 36
+    if-nez p0, :cond_1
+
+    .line 37
+    .line 38
+    new-instance v0, Lax3;
+
+    .line 39
+    .line 40
+    iget v2, v1, Lbz3;->g1:I
+
+    .line 41
+    .line 42
+    iget-object p0, v1, Lbz3;->x1:Ldy3;
+
+    .line 43
+    .line 44
+    invoke-interface {p0}, Ldy3;->a()J
+
+    .line 45
+    .line 46
+    .line 47
+    move-result-wide v3
+
+    .line 48
+    iget-object p0, v1, Lbz3;->x1:Ldy3;
+
+    .line 49
+    .line 50
+    invoke-interface {p0}, Ldy3;->d()I
+
+    .line 51
+    .line 52
+    .line 53
+    move-result p0
+
+    .line 54
+    int-to-long v5, p0
+
+    .line 55
+    const/4 v7, 0x0
+
+    .line 56
+    invoke-direct/range {v0 .. v7}, Lax3;-><init>(Ltm7;IJJB)V
+
+    .line 57
     .line 58
     .line 59
-    const-wide/16 v2, 0xfa
+    iput-object v0, v1, Lbz3;->X0:Lax3;
 
     .line 60
     .line 61
-    invoke-virtual {v0, p1, v2, v3}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+    invoke-virtual {v0}, Lax3;->a()V
 
     .line 62
     .line 63
     .line 64
-    goto :goto_0
+    :cond_1
+    iget-object p0, v1, Lbz3;->X0:Lax3;
 
     .line 65
-    :cond_0
-    if-ne v3, v2, :cond_1
-
     .line 66
-    .line 67
-    invoke-virtual {v0, p1}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
+    invoke-virtual {p0}, Lax3;->b()V
 
+    .line 67
     .line 68
     .line 69
+    return p1
+
     .line 70
-    :cond_1
-    :goto_0
-    return v1
+    nop
 
     .line 71
-    :pswitch_0
-    check-cast p0, Lsx3;
-
-    .line 72
-    .line 73
-    iget-object p0, p0, Lsx3;->R:Lxx3;
-
-    .line 74
-    .line 75
-    invoke-virtual {p2}, Landroid/view/MotionEvent;->getAction()I
-
-    .line 76
-    .line 77
-    .line 78
-    move-result p1
-
-    .line 79
-    if-nez p1, :cond_2
-
-    .line 80
-    .line 81
-    iput-boolean v2, p0, Lxx3;->f:Z
-
-    .line 82
-    .line 83
-    goto :goto_1
-
-    .line 84
-    :cond_2
-    invoke-virtual {p2}, Landroid/view/MotionEvent;->getAction()I
-
-    .line 85
-    .line 86
-    .line 87
-    move-result p1
-
-    .line 88
-    if-eq p1, v2, :cond_3
-
-    .line 89
-    .line 90
-    invoke-virtual {p2}, Landroid/view/MotionEvent;->getAction()I
-
-    .line 91
-    .line 92
-    .line 93
-    move-result p1
-
-    .line 94
-    if-ne p1, v0, :cond_4
-
-    .line 95
-    .line 96
-    :cond_3
-    iput-boolean v1, p0, Lxx3;->f:Z
-
-    .line 97
-    .line 98
-    :cond_4
-    :goto_1
-    return v1
-
-    .line 99
-    :pswitch_1
-    check-cast p0, Llx3;
-
-    .line 100
-    .line 101
-    iget-object p0, p0, Llx3;->H:Lxx3;
-
-    .line 102
-    .line 103
-    invoke-virtual {p2}, Landroid/view/MotionEvent;->getAction()I
-
-    .line 104
-    .line 105
-    .line 106
-    move-result p1
-
-    .line 107
-    if-nez p1, :cond_5
-
-    .line 108
-    .line 109
-    iput-boolean v2, p0, Lxx3;->f:Z
-
-    .line 110
-    .line 111
-    goto :goto_2
-
-    .line 112
-    :cond_5
-    invoke-virtual {p2}, Landroid/view/MotionEvent;->getAction()I
-
-    .line 113
-    .line 114
-    .line 115
-    move-result p1
-
-    .line 116
-    if-eq p1, v2, :cond_6
-
-    .line 117
-    .line 118
-    invoke-virtual {p2}, Landroid/view/MotionEvent;->getAction()I
-
-    .line 119
-    .line 120
-    .line 121
-    move-result p1
-
-    .line 122
-    if-ne p1, v0, :cond_7
-
-    .line 123
-    .line 124
-    :cond_6
-    iput-boolean v1, p0, Lxx3;->f:Z
-
-    .line 125
-    .line 126
-    :cond_7
-    :goto_2
-    return v1
-
-    .line 127
-    :pswitch_2
-    check-cast p0, Lxw3;
-
-    .line 128
-    .line 129
-    iget-object p0, p0, Lxw3;->G:Lxx3;
-
-    .line 130
-    .line 131
-    invoke-virtual {p2}, Landroid/view/MotionEvent;->getAction()I
-
-    .line 132
-    .line 133
-    .line 134
-    move-result p1
-
-    .line 135
-    if-nez p1, :cond_8
-
-    .line 136
-    .line 137
-    iput-boolean v2, p0, Lxx3;->f:Z
-
-    .line 138
-    .line 139
-    goto :goto_3
-
-    .line 140
-    :cond_8
-    invoke-virtual {p2}, Landroid/view/MotionEvent;->getAction()I
-
-    .line 141
-    .line 142
-    .line 143
-    move-result p1
-
-    .line 144
-    if-eq p1, v2, :cond_9
-
-    .line 145
-    .line 146
-    invoke-virtual {p2}, Landroid/view/MotionEvent;->getAction()I
-
-    .line 147
-    .line 148
-    .line 149
-    move-result p1
-
-    .line 150
-    if-ne p1, v0, :cond_a
-
-    .line 151
-    .line 152
-    :cond_9
-    iput-boolean v1, p0, Lxx3;->f:Z
-
-    .line 153
-    .line 154
-    :cond_a
-    :goto_3
-    return v1
-
-    .line 155
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final u0(Landroidx/recyclerview/widget/RecyclerView;Ll69;I)V
+    .locals 1
+
+    .line 1
+    iget-byte p2, p0, Ltw3;->Q:B
+
+    .line 2
+    .line 3
+    const/4 v0, 0x2
+
+    .line 4
+    packed-switch p2, :pswitch_data_0
+
+    .line 5
+    .line 6
+    .line 7
+    :try_start_0
+    new-instance p2, Let3;
+
+    .line 8
+    .line 9
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p1
+
+    .line 13
+    invoke-direct {p2, v0, p1, p0}, Let3;-><init>(BLandroid/content/Context;Ljava/lang/Object;)V
+
+    .line 14
+    .line 15
+    .line 16
+    iput p3, p2, Lk69;->a:I
+
+    .line 17
+    .line 18
+    invoke-virtual {p0, p2}, Lz59;->v0(Lk69;)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 19
+    .line 20
+    .line 21
+    goto :goto_0
+
+    .line 22
+    :catch_0
+    move-exception p0
+
+    .line 23
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
+
+    .line 24
+    .line 25
+    .line 26
+    :goto_0
+    return-void
+
+    .line 27
+    :pswitch_0
+    :try_start_1
+    new-instance p2, Ln36;
+
+    .line 28
+    .line 29
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object p1
+
+    .line 33
+    invoke-direct {p2, p1, v0}, Ln36;-><init>(Landroid/content/Context;I)V
+
+    .line 34
+    .line 35
+    .line 36
+    iput p3, p2, Lk69;->a:I
+
+    .line 37
+    .line 38
+    invoke-virtual {p0, p2}, Lz59;->v0(Lk69;)V
+    :try_end_1
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
+
+    .line 39
+    .line 40
+    .line 41
+    goto :goto_1
+
+    .line 42
+    :catch_1
+    move-exception p0
+
+    .line 43
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
+
+    .line 44
+    .line 45
+    .line 46
+    :goto_1
+    return-void
+
+    .line 47
+    :pswitch_data_0
+    .packed-switch 0x0
         :pswitch_0
     .end packed-switch
 .end method

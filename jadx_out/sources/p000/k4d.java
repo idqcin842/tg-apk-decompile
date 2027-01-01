@@ -1,87 +1,77 @@
 package p000;
 
-import android.os.DeadObjectException;
-import android.os.RemoteException;
-import com.google.android.gms.common.api.Status;
-import com.google.android.gms.tasks.TaskCompletionSource;
-import java.util.Map;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class k4d extends q3d {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class k4d extends TLObject {
+    public long execution_allowance;
+    public int expires_at;
+    public long fine;
+    private int flags;
+    public long forward_amount;
+    public m4d gasless_message;
+    public m4d message;
+    public String offer_address;
+    public long offer_id;
+    public long rent_budget;
 
-    /* renamed from: b */
-    public final fgb f35830b;
-
-    /* renamed from: c */
-    public final TaskCompletionSource f35831c;
-
-    /* renamed from: d */
-    public final lya f35832d;
-
-    public k4d(int i, fgb fgbVar, TaskCompletionSource taskCompletionSource, lya lyaVar) {
-        super(i);
-        this.f35831c = taskCompletionSource;
-        this.f35830b = fgbVar;
-        this.f35832d = lyaVar;
-        if (i == 2 && fgbVar.f18508b) {
-            ix5.m12226k("Best-effort write calls cannot pass methods that should auto-resolve missing features.");
-            throw null;
-        }
-    }
-
-    @Override // p000.m4d
     /* renamed from: a */
-    public final void mo5000a(Status status) {
-        this.f35831c.trySetException(this.f35832d.mo909n(status));
+    public static k4d m14104a(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (k4d) TLObject.TLdeserialize("payments.starGiftOnchainOfferTx", -27885105 != i ? null : new k4d(), inputSerializedData, i, z);
     }
 
-    @Override // p000.m4d
-    /* renamed from: b */
-    public final void mo5001b(RuntimeException runtimeException) {
-        this.f35831c.trySetException(runtimeException);
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "payments.starGiftOnchainOfferTx";
     }
 
-    @Override // p000.m4d
-    /* renamed from: c */
-    public final void mo5002c(ylc ylcVar, boolean z) {
-        Boolean valueOf = Boolean.valueOf(z);
-        Map map = (Map) ylcVar.f87668c;
-        TaskCompletionSource taskCompletionSource = this.f35831c;
-        map.put(taskCompletionSource, valueOf);
-        taskCompletionSource.getTask().addOnCompleteListener(new w3d(ylcVar, taskCompletionSource));
-    }
-
-    @Override // p000.m4d
-    /* renamed from: d */
-    public final void mo5003d(i3d i3dVar) {
-        TaskCompletionSource taskCompletionSource = this.f35831c;
-        try {
-            this.f35830b.mo7517c(i3dVar.f28829b, taskCompletionSource);
-        } catch (DeadObjectException e) {
-            throw e;
-        } catch (RemoteException e2) {
-            mo5000a(m4d.m15307e(e2));
-        } catch (RuntimeException e3) {
-            taskCompletionSource.trySetException(e3);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.offer_id = inputSerializedData.readInt64(z);
+        this.offer_address = inputSerializedData.readString(z);
+        this.expires_at = inputSerializedData.readInt32(z);
+        this.message = m4d.m16109a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.gasless_message = m4d.m16109a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.rent_budget = inputSerializedData.readInt64(z);
+            this.execution_allowance = inputSerializedData.readInt64(z);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.forward_amount = inputSerializedData.readInt64(z);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.fine = inputSerializedData.readInt64(z);
         }
     }
 
-    @Override // p000.q3d
-    /* renamed from: f */
-    public final a44[] mo10137f(i3d i3dVar) {
-        return this.f35830b.f18507a;
-    }
-
-    @Override // p000.q3d
-    /* renamed from: g */
-    public final boolean mo10138g(i3d i3dVar) {
-        return this.f35830b.f18508b;
-    }
-
-    @Override // p000.q3d
-    /* renamed from: h */
-    public final int mo10139h(i3d i3dVar) {
-        return this.f35830b.f18509c;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-27885105);
+        int flag = TLObject.setFlag(this.flags, 8, this.gasless_message != null);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeInt64(this.offer_id);
+        outputSerializedData.writeString(this.offer_address);
+        outputSerializedData.writeInt32(this.expires_at);
+        this.message.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.gasless_message.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeInt64(this.rent_budget);
+            outputSerializedData.writeInt64(this.execution_allowance);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeInt64(this.forward_amount);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            outputSerializedData.writeInt64(this.fine);
+        }
     }
 }

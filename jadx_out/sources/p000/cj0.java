@@ -1,359 +1,175 @@
 package p000;
 
-import android.animation.ValueAnimator;
 import android.graphics.Bitmap;
-import android.graphics.BitmapShader;
 import android.graphics.Canvas;
-import android.graphics.ColorMatrix;
-import android.graphics.ColorMatrixColorFilter;
-import android.graphics.Matrix;
 import android.graphics.Paint;
-import android.graphics.Path;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffXfermode;
-import android.graphics.RecordingCanvas;
-import android.graphics.RectF;
-import android.graphics.RenderNode;
-import android.graphics.Shader;
-import android.os.Build;
+import android.graphics.Rect;
+import android.graphics.drawable.Drawable;
 import android.view.View;
-import java.util.ArrayList;
+import org.telegram.messenger.Utilities;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 public final class cj0 {
 
     /* renamed from: a */
-    public final yi0 f8665a;
+    public xl3 f8596a;
 
     /* renamed from: b */
-    public final View f8666b;
+    public final boolean f8597b;
 
     /* renamed from: c */
-    public final ColorMatrix f8667c;
+    public final View f8598c;
 
     /* renamed from: d */
-    public final boolean f8668d;
+    public final p51 f8599d;
 
     /* renamed from: e */
-    public boolean f8669e;
+    public Bitmap[] f8600e;
 
     /* renamed from: f */
-    public float f8670f;
+    public Bitmap[] f8601f;
 
     /* renamed from: g */
-    public Paint f8671g;
+    public Bitmap[] f8602g;
 
     /* renamed from: h */
-    public Paint f8672h;
+    public Canvas[] f8603h;
 
     /* renamed from: i */
-    public final byte f8673i;
+    public Canvas[] f8604i;
 
     /* renamed from: j */
-    public final Integer f8674j;
+    public Canvas[] f8605j;
 
     /* renamed from: k */
-    private final Path f8675k;
-
-    /* renamed from: l */
-    public int f8676l;
+    public boolean f8606k;
 
     /* renamed from: m */
-    public int f8677m;
+    public float f8608m;
 
     /* renamed from: n */
-    public Bitmap f8678n;
+    public boolean f8609n;
 
     /* renamed from: o */
-    public BitmapShader f8679o;
-
-    /* renamed from: p */
-    public final Matrix f8680p;
+    public boolean f8610o;
 
     /* renamed from: q */
-    public final RectF f8681q;
+    public int f8612q;
 
     /* renamed from: r */
-    public boolean f8682r;
+    public int f8613r;
 
     /* renamed from: s */
-    public Paint[] f8683s;
+    public int f8614s;
 
     /* renamed from: t */
-    public ValueAnimator f8684t;
+    public boolean f8615t;
 
     /* renamed from: u */
-    public final int[] f8685u;
+    public float f8616u;
+
+    /* renamed from: x */
+    public final Paint f8619x;
+
+    /* renamed from: y */
+    public final s7e f8620y;
+
+    /* renamed from: l */
+    public boolean f8607l = true;
+
+    /* renamed from: p */
+    public boolean f8611p = true;
 
     /* renamed from: v */
-    public final int[] f8686v;
+    public bj0 f8617v = new bj0(this);
 
-    /* JADX WARN: Multi-variable type inference failed */
-    public cj0(yi0 yi0Var, View view, int i, boolean z) {
-        this.f8671g = new Paint(3);
-        this.f8672h = new Paint(3);
-        this.f8675k = new Path();
-        this.f8680p = new Matrix();
-        this.f8681q = new RectF();
-        byte b = 0;
-        this.f8682r = false;
-        this.f8685u = new int[2];
-        this.f8686v = new int[2];
-        this.f8665a = yi0Var;
-        this.f8666b = view;
-        this.f8673i = i;
-        this.f8668d = z;
-        ColorMatrix colorMatrix = new ColorMatrix();
-        this.f8667c = colorMatrix;
-        if (i == 0) {
-            AbstractC1097nl.m16755i(colorMatrix, 0.45f);
-        } else if (i == 5) {
-            Paint paint = this.f8672h;
-            PorterDuff.Mode mode = PorterDuff.Mode.SRC_IN;
-            paint.setXfermode(new PorterDuffXfermode(mode));
-            this.f8671g.setXfermode(new PorterDuffXfermode(mode));
-            AbstractC1097nl.m16755i(colorMatrix, 0.3f);
-        } else if (i == 2) {
-            Paint paint2 = this.f8672h;
-            PorterDuff.Mode mode2 = PorterDuff.Mode.SRC_IN;
-            paint2.setXfermode(new PorterDuffXfermode(mode2));
-            this.f8671g.setXfermode(new PorterDuffXfermode(mode2));
-            AbstractC1097nl.m16750h(colorMatrix, 0.4f);
-            AbstractC1097nl.m16755i(colorMatrix, 0.3f);
-        } else if (i == 1) {
-            AbstractC1097nl.m16755i(colorMatrix, 0.35f);
-            AbstractC1097nl.m16750h(colorMatrix, 0.7f);
-            AbstractC1097nl.m16783n2(colorMatrix, 1.5f);
-        } else if (i == 3) {
-            AbstractC1097nl.m16755i(colorMatrix, 0.5f);
-        } else if (i == 4) {
-            this.f8674j = -10329502;
-            AbstractC1097nl.m16755i(colorMatrix, 0.6f);
-            AbstractC1097nl.m16750h(colorMatrix, 0.3f);
-            AbstractC1097nl.m16783n2(colorMatrix, 1.2f);
-        } else if (i == 6) {
-            AbstractC1097nl.m16755i(colorMatrix, 0.4f);
-            AbstractC1097nl.m16783n2(colorMatrix, 0.35f);
-        } else if (i == 7) {
-            AbstractC1097nl.m16755i(colorMatrix, 0.5f);
-            AbstractC1097nl.m16783n2(colorMatrix, 0.95f);
-        } else if (i == 8) {
-            AbstractC1097nl.m16750h(colorMatrix, -0.15f);
-            AbstractC1097nl.m16755i(colorMatrix, 0.47f);
-        } else if (i == 9) {
-            Paint paint3 = this.f8672h;
-            PorterDuff.Mode mode3 = PorterDuff.Mode.SRC_IN;
-            paint3.setXfermode(new PorterDuffXfermode(mode3));
-            this.f8671g.setXfermode(new PorterDuffXfermode(mode3));
-            AbstractC1097nl.m16750h(colorMatrix, 0.4f);
-            AbstractC1097nl.m16755i(colorMatrix, 0.45f);
-        } else if (i == 10) {
-            colorMatrix.setSaturation(1.6f);
-            AbstractC1097nl.m16783n2(colorMatrix, this.f8682r ? 0.97f : 0.92f);
-            AbstractC1097nl.m16750h(colorMatrix, this.f8682r ? 0.12f : -0.06f);
-        }
-        this.f8672h.setColorFilter(new ColorMatrixColorFilter(colorMatrix));
-        this.f8671g.setColorFilter(new ColorMatrixColorFilter(colorMatrix));
-        if (view.isAttachedToWindow() && yi0Var != null) {
-            yi0Var.f87282d.add(this);
-        }
-        view.addOnAttachStateChangeListener(new aj0(this, yi0Var, b));
+    /* renamed from: w */
+    public final Paint f8618w = new Paint(2);
+
+    public cj0(View view, p51 p51Var, s7e s7eVar) {
+        Paint paint = new Paint();
+        this.f8619x = paint;
+        this.f8597b = true;
+        this.f8598c = view;
+        this.f8599d = p51Var;
+        this.f8620y = s7eVar;
+        paint.setColor(-16777216);
     }
 
     /* renamed from: a */
-    public final void m4161a(Canvas canvas) {
-        m4162b(canvas, true);
-    }
-
-    /* renamed from: b */
-    public final void m4162b(Canvas canvas, boolean z) {
-        yi0 yi0Var = this.f8665a;
-        if (!yi0Var.m31619c() || Build.VERSION.SDK_INT < 31) {
-            Paint m4163c = m4163c(1.0f);
-            if (m4163c != null) {
-                canvas.drawPaint(m4163c);
-                return;
+    public final void m3717a() {
+        Bitmap[] bitmapArr = this.f8602g;
+        if (bitmapArr == null) {
+            bitmapArr = new Bitmap[2];
+            this.f8602g = bitmapArr;
+            this.f8603h = new Canvas[2];
+        }
+        if (this.f8600e == null) {
+            this.f8600e = new Bitmap[2];
+            this.f8605j = new Canvas[2];
+        }
+        this.f8617v.f5427a = true;
+        this.f8617v = new bj0(this);
+        for (int i = 0; i < 2; i++) {
+            p51 p51Var = this.f8599d;
+            int measuredHeight = p51Var.getMeasuredHeight();
+            int measuredWidth = p51Var.getMeasuredWidth();
+            int m8796M = AbstractC0361gm.m8796M(200.0f) + AbstractC0361gm.f23072m;
+            this.f8614s = m8796M;
+            if (i != 0) {
+                m8796M = measuredHeight;
             }
-            return;
-        }
-        boolean isHardwareAccelerated = canvas.isHardwareAccelerated();
-        Integer num = this.f8674j;
-        if (!isHardwareAccelerated) {
-            canvas.drawColor(num != null ? num.intValue() : yi0Var.f87287i);
-            return;
-        }
-        RenderNode renderNode = (RenderNode) yi0Var.f87290l;
-        if (!renderNode.hasDisplayList()) {
-            RenderNode renderNode2 = (RenderNode) yi0Var.f87289k;
-            renderNode.setPosition(0, 0, renderNode2.getWidth(), renderNode2.getHeight());
-            RecordingCanvas beginRecording = renderNode.beginRecording();
-            beginRecording.drawColor(num != null ? num.intValue() : yi0Var.f87287i);
-            beginRecording.drawRenderNode(renderNode2);
-            renderNode.endRecording();
-        }
-        if (!renderNode.hasDisplayList()) {
-            canvas.drawColor(num != null ? num.intValue() : yi0Var.f87287i);
-            return;
-        }
-        canvas.drawColor(num != null ? num.intValue() : yi0Var.f87287i);
-        m4166f(renderNode.getWidth(), renderNode.getHeight(), true);
-        if (renderNode.hasDisplayList()) {
-            Matrix matrix = this.f8680p;
-            matrix.postTranslate(-0.0f, -0.0f);
-            this.f8672h.setAlpha(zk7.f90703d4);
-            canvas.saveLayer(null, this.f8672h);
-            canvas.concat(matrix);
-            if (z) {
-                if (this.f8676l != renderNode.getWidth() || this.f8677m != renderNode.getHeight()) {
-                    this.f8675k.rewind();
-                    RectF rectF = AbstractC1097nl.f46076P;
-                    int width = renderNode.getWidth();
-                    this.f8676l = width;
-                    int height = renderNode.getHeight();
-                    this.f8677m = height;
-                    rectF.set(0.0f, 0.0f, width, height);
-                    this.f8675k.addRoundRect(rectF, AbstractC1097nl.m16645M(12.0f), AbstractC1097nl.m16645M(12.0f), Path.Direction.CW);
+            Bitmap bitmap = bitmapArr[i];
+            if (bitmap == null || bitmap.getHeight() != m8796M || bitmapArr[i].getWidth() != p51Var.getMeasuredWidth()) {
+                xl3 xl3Var = this.f8596a;
+                if (xl3Var != null) {
+                    xl3Var.cleanupQueue();
                 }
-                canvas.clipPath(this.f8675k);
-            }
-            canvas.drawRenderNode(renderNode);
-            canvas.restore();
-        }
-    }
-
-    /* renamed from: c */
-    public final Paint m4163c(float f) {
-        Bitmap m31618b;
-        Bitmap bitmap;
-        yi0 yi0Var = this.f8665a;
-        if (yi0Var == null || (m31618b = yi0Var.m31618b()) == null) {
-            return null;
-        }
-        BitmapShader bitmapShader = this.f8679o;
-        if (bitmapShader == null || this.f8678n != m31618b) {
-            if (this.f8668d && bitmapShader != null && (bitmap = this.f8678n) != null && !bitmap.isRecycled() && !m31618b.isRecycled()) {
-                Paint paint = this.f8672h;
-                this.f8672h = this.f8671g;
-                this.f8671g = paint;
-                this.f8669e = true;
-                ValueAnimator valueAnimator = this.f8684t;
-                if (valueAnimator != null) {
-                    valueAnimator.cancel();
-                    this.f8684t = null;
+                Bitmap[] bitmapArr2 = this.f8600e;
+                int i2 = (int) (measuredWidth / 15.0f);
+                Bitmap.Config config = Bitmap.Config.ARGB_8888;
+                bitmapArr2[i] = Bitmap.createBitmap(i2, (int) (m8796M / 15.0f), config);
+                s7e s7eVar = this.f8620y;
+                if (i == 1) {
+                    this.f8600e[i].eraseColor(w7e.m30895u0(w7e.f81467X5, s7eVar));
                 }
-                this.f8670f = 1.0f;
-                ValueAnimator ofFloat = ValueAnimator.ofFloat(1.0f, 0.0f);
-                this.f8684t = ofFloat;
-                ofFloat.addUpdateListener(new C0339g0(this, (byte) 15));
-                this.f8684t.start();
-            }
-            this.f8678n = m31618b;
-            Shader.TileMode tileMode = Shader.TileMode.CLAMP;
-            BitmapShader bitmapShader2 = new BitmapShader(m31618b, tileMode, tileMode);
-            this.f8679o = bitmapShader2;
-            this.f8672h.setShader(bitmapShader2);
-        }
-        m4166f(m31618b.getWidth(), m31618b.getHeight(), false);
-        Matrix matrix = this.f8680p;
-        matrix.postTranslate(-0.0f, -0.0f);
-        this.f8679o.setLocalMatrix(matrix);
-        this.f8672h.setAlpha((int) (f * 255.0f));
-        return this.f8672h;
-    }
-
-    /* renamed from: d */
-    public final Paint[] m4164d() {
-        Paint m4163c = m4163c(1.0f);
-        boolean z = this.f8669e;
-        Paint paint = z ? this.f8671g : null;
-        if (m4163c != null && z) {
-            m4163c.setAlpha((int) xf4.m30594y(1.0f, this.f8670f, 255.0f, 1.0f));
-        }
-        if (paint != null) {
-            paint.setAlpha(zk7.f90703d4);
-        }
-        Paint[] paintArr = this.f8683s;
-        if (paintArr == null) {
-            paintArr = new Paint[2];
-            this.f8683s = paintArr;
-        }
-        paintArr[0] = paint;
-        paintArr[1] = m4163c;
-        return paintArr;
-    }
-
-    /* renamed from: e */
-    public final void m4165e(float f, float f2, float f3, float f4) {
-        RectF rectF = AbstractC1097nl.f46076P;
-        rectF.set(f, f2, f3, f4);
-        RectF rectF2 = this.f8681q;
-        if (rectF2.top == rectF.top && rectF2.bottom == rectF.bottom && rectF2.left == rectF.left && rectF2.right == rectF.right) {
-            return;
-        }
-        rectF2.set(rectF);
-        Bitmap m31618b = this.f8665a.m31618b();
-        if (m31618b == null) {
-            return;
-        }
-        if (this.f8679o == null || this.f8678n != m31618b) {
-            this.f8678n = m31618b;
-            Shader.TileMode tileMode = Shader.TileMode.CLAMP;
-            BitmapShader bitmapShader = new BitmapShader(m31618b, tileMode, tileMode);
-            this.f8679o = bitmapShader;
-            this.f8672h.setShader(bitmapShader);
-        }
-        float width = rectF2.width() / this.f8678n.getWidth();
-        float height = rectF2.height() / this.f8678n.getHeight();
-        Matrix matrix = this.f8680p;
-        matrix.reset();
-        matrix.postTranslate(rectF2.left, rectF2.top);
-        matrix.preScale(width, height);
-        this.f8679o.setLocalMatrix(matrix);
-    }
-
-    /* renamed from: f */
-    public final void m4166f(int i, int i2, boolean z) {
-        View view;
-        Matrix matrix = this.f8680p;
-        matrix.reset();
-        yi0 yi0Var = this.f8665a;
-        View view2 = yi0Var != null ? z ? yi0Var.f87288j : yi0Var.f87280b : null;
-        if (yi0Var != null) {
-            ArrayList arrayList = yi0Var.f87281c;
-            View view3 = this.f8666b;
-            do {
-                matrix.preScale(1.0f / view3.getScaleX(), 1.0f / view3.getScaleY(), view3.getPivotX(), view3.getPivotY());
-                matrix.preRotate(-view3.getRotation(), view3.getPivotX(), view3.getPivotY());
-                matrix.preTranslate(-view3.getX(), -view3.getY());
-                if (!(view3.getParent() instanceof View) || (view3 = (View) view3.getParent()) == null) {
-                    break;
+                this.f8605j[i] = new Canvas(this.f8600e[i]);
+                if (i == 0) {
+                    measuredHeight = this.f8614s;
                 }
-            } while (!arrayList.contains(view3));
-            if (view2 != view3) {
-                int indexOf = arrayList.indexOf(view3) + 1;
-                if (indexOf == 0 && (view = (View) arrayList.get(indexOf)) != null) {
-                    view3.getLocationOnScreen(this.f8685u);
-                    view.getLocationOnScreen(this.f8686v);
-                    matrix.preTranslate(r7[0] - r6[0], r7[1] - r6[1]);
+                this.f8602g[i] = Bitmap.createBitmap(i2, (int) (measuredHeight / 15.0f), config);
+                this.f8603h[i] = new Canvas(this.f8602g[i]);
+                this.f8603h[i].scale(this.f8602g[i].getWidth() / this.f8600e[i].getWidth(), this.f8602g[i].getHeight() / this.f8600e[i].getHeight());
+                this.f8605j[i].save();
+                this.f8605j[i].scale(0.06666667f, 0.06666667f, 0.0f, 0.0f);
+                View view = this.f8598c;
+                Drawable background = view.getBackground();
+                if (background == null) {
+                    background = s7eVar instanceof nr1 ? ((nr1) s7eVar).m17903m() : w7e.m30886r0();
                 }
-                while (indexOf >= 0 && indexOf < arrayList.size()) {
-                    View view4 = (View) arrayList.get(indexOf);
-                    if (view4 != null) {
-                        matrix.preScale(view4.getScaleX(), view4.getScaleY(), view4.getPivotX(), view4.getPivotY());
-                        matrix.preRotate(view4.getRotation(), view4.getPivotX(), view4.getPivotY());
-                        matrix.preTranslate(view4.getX(), view4.getY());
-                        indexOf++;
-                    }
+                view.setTag(67108867, Integer.valueOf(i));
+                if (i == 0) {
+                    this.f8605j[i].translate(0.0f, -this.f8616u);
+                    view.draw(this.f8605j[i]);
                 }
+                if (i == 1) {
+                    Rect bounds = background.getBounds();
+                    background.setBounds(0, 0, view.getMeasuredWidth(), view.getMeasuredHeight());
+                    background.draw(this.f8605j[i]);
+                    background.setBounds(bounds);
+                    view.draw(this.f8605j[i]);
+                }
+                view.setTag(67108867, null);
+                this.f8605j[i].restore();
+                Utilities.stackBlurBitmap(this.f8600e[i], 15);
+                Paint paint = this.f8618w;
+                paint.setAlpha(xm7.f86684d4);
+                if (i == 1) {
+                    this.f8602g[i].eraseColor(w7e.m30895u0(w7e.f81467X5, s7eVar));
+                }
+                this.f8603h[i].drawBitmap(this.f8600e[i], 0.0f, 0.0f, paint);
             }
         }
-        if (view2 != null) {
-            matrix.preScale(view2.getWidth() / i, view2.getHeight() / i2);
-        }
-    }
-
-    public cj0(yi0 yi0Var, View view) {
-        this(yi0Var, view, 6, false);
     }
 }

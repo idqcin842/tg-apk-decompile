@@ -1,36 +1,33 @@
 package p000;
 
-import android.content.Context;
-import p003j$.util.Objects;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class mdf {
-
-    /* renamed from: b */
-    public static final dad f42116b = dad.m5466b(1, new Object[]{"optional-module-barcode", "com.google.android.gms.vision.barcode"}, null);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class mdf implements np3 {
 
     /* renamed from: a */
-    public final String f42117a;
+    public final /* synthetic */ byte f43640a;
 
-    public mdf(Context context, tfa tfaVar) {
-        context.getPackageName();
-        qk2.m22744a(context);
-        synchronized (jef.class) {
-            byte b = 0;
-            if (jef.f33983b == null) {
-                jef.f33983b = new jef(b);
-            }
-        }
-        this.f42117a = "common";
-        re6.m23462z0();
-        re6.m23461D0(new yc7(this, (byte) 7));
-        re6.m23462z0();
-        Objects.requireNonNull(tfaVar);
-        re6.m23461D0(new sxe(tfaVar, (byte) 3));
-        dad dadVar = f42116b;
-        if (dadVar.containsKey("common")) {
-            fo3.m7739d(context, (String) dadVar.get("common"), false);
+    /* renamed from: b */
+    public final /* synthetic */ rdf f43641b;
+
+    public /* synthetic */ mdf(rdf rdfVar, byte b) {
+        this.f43640a = b;
+        this.f43641b = rdfVar;
+    }
+
+    @Override // p000.np3
+    /* renamed from: a */
+    public final void mo4188a(tma tmaVar, float f, float f2) {
+        byte b = this.f43640a;
+        rdf rdfVar = this.f43641b;
+        switch (b) {
+            case 0:
+                rdfVar.f65941c.setScaleX(f);
+                rdfVar.f65941c.setScaleY(f);
+                break;
+            default:
+                rdfVar.f65933T = f2;
+                break;
         }
     }
 }

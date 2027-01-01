@@ -1,47 +1,33 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
+import android.content.Context;
+import android.view.View;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.p005tl.TL_stars;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class m3a implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class m3a extends View {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f41064a;
+    public final /* synthetic */ TL_stars.StarGift f42362a;
 
     /* renamed from: b */
-    public final /* synthetic */ h5a f41065b;
+    public final /* synthetic */ float f42363b;
 
-    /* renamed from: c */
-    public final /* synthetic */ TLRPC.Message f41066c;
-
-    /* renamed from: d */
-    public final /* synthetic */ int f41067d;
-
-    public /* synthetic */ m3a(h5a h5aVar, TLRPC.Message message, int i, byte b) {
-        this.f41064a = b;
-        this.f41065b = h5aVar;
-        this.f41066c = message;
-        this.f41067d = i;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public m3a(Context context, TL_stars.StarGift starGift, float f) {
+        super(context);
+        this.f42362a = starGift;
+        this.f42363b = f;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f41064a;
-        int i = this.f41067d;
-        TLRPC.Message message = this.f41066c;
-        h5a h5aVar = this.f41065b;
-        switch (b) {
-            case 0:
-                message.send_state = 2;
-                h5aVar.getNotificationCenter().m32473k(23, Integer.valueOf(message.f50286id));
-                h5aVar.m10192c0(message.f50286id);
-                h5aVar.m10201h0(message.f50286id, i != 0);
-                break;
-            default:
-                message.send_state = 0;
-                h5aVar.getNotificationCenter().m32473k(20, Integer.valueOf(i));
-                break;
+    @Override // android.view.View
+    public final void onMeasure(int i, int i2) {
+        if (this.f42362a == null) {
+            super.onMeasure(i, i2);
+        } else {
+            super.onMeasure(View.MeasureSpec.makeMeasureSpec((int) (View.MeasureSpec.getSize(i) * this.f42363b), TLObject.FLAG_30), i2);
         }
     }
 }

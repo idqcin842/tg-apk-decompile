@@ -1,110 +1,50 @@
 package p000;
 
 import android.app.Activity;
-import android.content.res.Configuration;
 import android.graphics.Canvas;
-import android.graphics.drawable.Drawable;
-import android.view.View;
-import java.util.ArrayList;
-import java.util.HashMap;
-import java.util.Iterator;
-import java.util.Map;
+import android.view.MotionEvent;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class py8 extends View {
+public final class py8 extends dy8 {
 
-    /* renamed from: a */
-    public final HashMap f58501a;
+    /* renamed from: Q */
+    public final /* synthetic */ ry8 f61377Q;
 
-    /* renamed from: b */
-    public final ArrayList f58502b;
-
-    /* renamed from: c */
-    public final ArrayList f58503c;
-
-    /* renamed from: d */
-    public final int f58504d;
-
-    public py8(Activity activity) {
-        super(activity);
-        this.f58501a = new HashMap();
-        this.f58502b = new ArrayList();
-        this.f58503c = new ArrayList();
-        this.f58504d = e7c.f14729t0;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public py8(ry8 ry8Var, Activity activity, int i, oy8 oy8Var) {
+        super(activity, i, oy8Var);
+        this.f61377Q = ry8Var;
     }
 
-    /* renamed from: b */
-    public static String m22346b(g92 g92Var) {
-        w07 messageObject = g92Var.getMessageObject();
-        if (messageObject == null) {
-            return null;
+    @Override // android.view.ViewGroup, android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        float height = getHeight();
+        ry8 ry8Var = this.f61377Q;
+        float min = Math.min(height, ry8Var.f67541w - (getTranslationY() + getTop()));
+        nv3 nv3Var = ry8Var.f67543y;
+        if (nv3Var != null) {
+            nv3Var.f48266K = min;
         }
-        return messageObject.m29132x0() + "_" + messageObject.m29052f1();
+        ry8Var.f67497O = min;
+        if (nv3Var != null) {
+            nv3Var.f48282b0 = ry8Var.f67536s - nv3Var.getLeft();
+        }
+        super.dispatchDraw(canvas);
     }
 
-    /* renamed from: a */
-    public final boolean m22347a() {
-        Iterator it = this.f58501a.entrySet().iterator();
-        while (it.hasNext()) {
-            if (!((oy8) ((Map.Entry) it.next()).getValue()).f55676P) {
-                return true;
-            }
+    @Override // android.view.ViewGroup, android.view.View
+    public final boolean dispatchTouchEvent(MotionEvent motionEvent) {
+        ry8 ry8Var = this.f61377Q;
+        gz8 gz8Var = ry8Var.f67515d;
+        if (gz8Var == null || (gz8Var.f24851p1 <= 0.5f && gz8Var.f24841o1 <= 0.5f)) {
+            return super.dispatchTouchEvent(motionEvent);
         }
-        return false;
-    }
-
-    @Override // android.view.View, android.graphics.drawable.Drawable.Callback
-    public final void invalidateDrawable(Drawable drawable) {
-        super.invalidateDrawable(drawable);
-        if (drawable instanceof oy8) {
-            invalidate();
+        if (motionEvent.getActionMasked() == 1) {
+            gz8 gz8Var2 = ry8Var.f67515d;
+            gz8Var2.f24851p1 = 0.0f;
+            gz8Var2.invalidate();
         }
-    }
-
-    @Override // android.view.View
-    public final void onConfigurationChanged(Configuration configuration) {
-        super.onConfigurationChanged(configuration);
-        HashMap hashMap = this.f58501a;
-        Iterator it = hashMap.entrySet().iterator();
-        while (it.hasNext()) {
-            ((oy8) ((Map.Entry) it.next()).getValue()).m21324e();
-        }
-        hashMap.clear();
-        this.f58502b.clear();
-    }
-
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        super.onDraw(canvas);
-        HashMap hashMap = this.f58501a;
-        Iterator it = hashMap.entrySet().iterator();
-        while (it.hasNext()) {
-            ((oy8) ((Map.Entry) it.next()).getValue()).draw(canvas);
-        }
-        ArrayList arrayList = this.f58502b;
-        if (arrayList.isEmpty()) {
-            return;
-        }
-        int size = arrayList.size();
-        int i = 0;
-        while (i < size) {
-            Object obj = arrayList.get(i);
-            i++;
-            oy8 oy8Var = (oy8) hashMap.remove((String) obj);
-            if (oy8Var != null) {
-                oy8Var.m21324e();
-            }
-        }
-        arrayList.clear();
-    }
-
-    @Override // android.view.View
-    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
-        super.onLayout(z, i, i2, i3, i4);
-        Iterator it = this.f58501a.entrySet().iterator();
-        while (it.hasNext()) {
-            ((oy8) ((Map.Entry) it.next()).getValue()).setBounds(0, 0, getMeasuredWidth(), getMeasuredHeight());
-        }
+        return true;
     }
 }

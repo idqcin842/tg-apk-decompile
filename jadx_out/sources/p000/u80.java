@@ -1,58 +1,86 @@
 package p000;
 
-import android.app.Activity;
-import android.view.View;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_stars;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class u80 extends cz9 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class u80 extends mc6 {
 
-    /* renamed from: f2 */
-    public boolean f72468f2;
+    /* renamed from: a */
+    public final long f74756a;
 
-    /* renamed from: g2 */
-    public final /* synthetic */ b90 f72469g2;
+    /* renamed from: b */
+    public final long f74757b;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public u80(b90 b90Var, b90 b90Var2, Activity activity, int i) {
-        super(b90Var2, activity, false, null, 4, true, null, 16, i);
-        this.f72469g2 = b90Var;
-        this.f72468f2 = true;
+    /* renamed from: c */
+    public final k80 f74758c;
+
+    /* renamed from: d */
+    public final Integer f74759d;
+
+    /* renamed from: e */
+    public final String f74760e;
+
+    /* renamed from: f */
+    public final ArrayList f74761f;
+
+    public u80(long j, long j2, k80 k80Var, Integer num, String str, ArrayList arrayList) {
+        ox8 ox8Var = ox8.f57399a;
+        this.f74756a = j;
+        this.f74757b = j2;
+        this.f74758c = k80Var;
+        this.f74759d = num;
+        this.f74760e = str;
+        this.f74761f = arrayList;
     }
 
-    @Override // p000.cz9
-    /* renamed from: o */
-    public final void mo4758o(View view, Long l, TLRPC.Document document, TL_stars.TL_starGiftUnique tL_starGiftUnique, Integer num) {
-        int i;
-        TLRPC.TL_emojiList tL_emojiList;
-        boolean z;
-        int i2;
-        boolean z2 = this.f10658S;
-        b90 b90Var = this.f72469g2;
-        if (z2) {
-            i2 = ((AbstractC1227e) b90Var).currentAccount;
-            tL_emojiList = ho6.m10857d0(i2).f27700M1;
-        } else {
-            i = ((AbstractC1227e) b90Var).currentAccount;
-            tL_emojiList = ho6.m10857d0(i).f27703N1;
+    public final boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
         }
-        if (tL_emojiList != null) {
-            z = tL_emojiList.document_id.contains(Long.valueOf(document != null ? document.f50268id : l != null ? l.longValue() : 0L));
-        } else {
-            z = false;
+        if (!(obj instanceof mc6)) {
+            return false;
         }
-        b90Var.m2544m0(z, l != null ? l.longValue() : 0L, document);
+        u80 u80Var = (u80) ((mc6) obj);
+        if (this.f74756a != u80Var.f74756a || this.f74757b != u80Var.f74757b || !this.f74758c.equals(u80Var.f74758c)) {
+            return false;
+        }
+        Integer num = u80Var.f74759d;
+        Integer num2 = this.f74759d;
+        if (num2 == null) {
+            if (num != null) {
+                return false;
+            }
+        } else if (!num2.equals(num)) {
+            return false;
+        }
+        String str = u80Var.f74760e;
+        String str2 = this.f74760e;
+        if (str2 == null) {
+            if (str != null) {
+                return false;
+            }
+        } else if (!str2.equals(str)) {
+            return false;
+        }
+        if (!this.f74761f.equals(u80Var.f74761f)) {
+            return false;
+        }
+        Object obj2 = ox8.f57399a;
+        return obj2.equals(obj2);
     }
 
-    @Override // p000.cz9, android.widget.FrameLayout, android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
-        super.onLayout(z, i, i2, i3, i4);
-        if (this.f72468f2) {
-            this.f72468f2 = false;
-            this.f72469g2.f5034b.m4761r(null);
-        }
+    public final int hashCode() {
+        long j = this.f74756a;
+        long j2 = this.f74757b;
+        int hashCode = (((((((int) ((j >>> 32) ^ j)) ^ 1000003) * 1000003) ^ ((int) ((j2 >>> 32) ^ j2))) * 1000003) ^ this.f74758c.hashCode()) * 1000003;
+        Integer num = this.f74759d;
+        int hashCode2 = (hashCode ^ (num == null ? 0 : num.hashCode())) * 1000003;
+        String str = this.f74760e;
+        return ((((hashCode2 ^ (str != null ? str.hashCode() : 0)) * 1000003) ^ this.f74761f.hashCode()) * 1000003) ^ ox8.f57399a.hashCode();
+    }
+
+    public final String toString() {
+        return "LogRequest{requestTimeMs=" + this.f74756a + ", requestUptimeMs=" + this.f74757b + ", clientInfo=" + this.f74758c + ", logSource=" + this.f74759d + ", logSourceName=" + this.f74760e + ", logEvents=" + this.f74761f + ", qosTier=" + ox8.f57399a + "}";
     }
 }

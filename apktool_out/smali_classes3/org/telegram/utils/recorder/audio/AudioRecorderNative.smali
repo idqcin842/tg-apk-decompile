@@ -1,6 +1,6 @@
 .class final Lorg/telegram/utils/recorder/audio/AudioRecorderNative;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
@@ -289,7 +289,7 @@
 
     .line 17
     .line 18
-    invoke-static {p0}, Lwdb;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
 
     .line 19
     .line 20
@@ -388,7 +388,7 @@
     throw v0
 .end method
 
-.method public final g(Ljava/nio/ByteBuffer;I)I
+.method public final g(ILjava/nio/ByteBuffer;)I
     .locals 2
 
     .line 1
@@ -412,7 +412,7 @@
 
     .line 10
     .line 11
-    invoke-static {v0, v1, p1, p2}, Lorg/telegram/utils/recorder/audio/AudioRecorderNative;->nWriteFrame(JLjava/nio/ByteBuffer;I)I
+    invoke-static {v0, v1, p2, p1}, Lorg/telegram/utils/recorder/audio/AudioRecorderNative;->nWriteFrame(JLjava/nio/ByteBuffer;I)I
 
     .line 12
     .line 13
@@ -428,7 +428,7 @@
 
     .line 17
     .line 18
-    invoke-static {p0}, Lwdb;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
 
     .line 19
     .line 20

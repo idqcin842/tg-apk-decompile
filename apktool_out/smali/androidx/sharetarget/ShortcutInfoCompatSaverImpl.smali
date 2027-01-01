@@ -1,12 +1,12 @@
 .class public Landroidx/sharetarget/ShortcutInfoCompatSaverImpl;
-.super Lmga;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lrga;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Lmga;"
+        "Lrga;"
     }
 .end annotation
 
@@ -20,9 +20,9 @@
 # instance fields
 .field public final a:Landroid/content/Context;
 
-.field public final b:Ldt;
+.field public final b:Lxt;
 
-.field public final c:Ldt;
+.field public final c:Lxt;
 
 .field public final d:Ljava/util/concurrent/ThreadPoolExecutor;
 
@@ -63,32 +63,32 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Ldt;
+    new-instance v0, Lxt;
 
     .line 5
     .line 6
     const/4 v1, 0x0
 
     .line 7
-    invoke-direct {v0, v1}, Lfia;-><init>(I)V
+    invoke-direct {v0, v1}, Lsia;-><init>(I)V
 
     .line 8
     .line 9
     .line 10
-    iput-object v0, p0, Landroidx/sharetarget/ShortcutInfoCompatSaverImpl;->b:Ldt;
+    iput-object v0, p0, Landroidx/sharetarget/ShortcutInfoCompatSaverImpl;->b:Lxt;
 
     .line 11
     .line 12
-    new-instance v0, Ldt;
+    new-instance v0, Lxt;
 
     .line 13
     .line 14
-    invoke-direct {v0, v1}, Lfia;-><init>(I)V
+    invoke-direct {v0, v1}, Lsia;-><init>(I)V
 
     .line 15
     .line 16
     .line 17
-    iput-object v0, p0, Landroidx/sharetarget/ShortcutInfoCompatSaverImpl;->c:Ldt;
+    iput-object v0, p0, Landroidx/sharetarget/ShortcutInfoCompatSaverImpl;->c:Lxt;
 
     .line 18
     .line 19
@@ -167,15 +167,15 @@
 
     .line 57
     .line 58
-    new-instance p1, Ldmd;
+    new-instance p1, Lkq4;
 
     .line 59
     .line 60
-    const/16 v0, 0xa
+    const/16 v0, 0xd
 
     .line 61
     .line 62
-    invoke-direct {p1, p0, p3, v1, v0}, Ldmd;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZB)V
+    invoke-direct {p1, p0, p3, v1, v0}, Lkq4;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZB)V
 
     .line 63
     .line 64
@@ -444,11 +444,11 @@
     move-result-object v1
 
     .line 24
-    check-cast v1, Lkga;
+    check-cast v1, Lpga;
 
     .line 25
     .line 26
-    new-instance v2, Lkga;
+    new-instance v2, Lpga;
 
     .line 27
     .line 28
@@ -457,23 +457,23 @@
     .line 29
     .line 30
     .line 31
-    iget-object v3, v1, Lkga;->a:Landroid/content/Context;
+    iget-object v3, v1, Lpga;->a:Landroid/content/Context;
 
     .line 32
     .line 33
-    iput-object v3, v2, Lkga;->a:Landroid/content/Context;
+    iput-object v3, v2, Lpga;->a:Landroid/content/Context;
 
     .line 34
     .line 35
-    iget-object v3, v1, Lkga;->b:Ljava/lang/String;
+    iget-object v3, v1, Lpga;->b:Ljava/lang/String;
 
     .line 36
     .line 37
-    iput-object v3, v2, Lkga;->b:Ljava/lang/String;
+    iput-object v3, v2, Lpga;->b:Ljava/lang/String;
 
     .line 38
     .line 39
-    iget-object v3, v1, Lkga;->c:[Landroid/content/Intent;
+    iget-object v3, v1, Lpga;->c:[Landroid/content/Intent;
 
     .line 40
     .line 41
@@ -492,75 +492,75 @@
 
     .line 47
     .line 48
-    iput-object v3, v2, Lkga;->c:[Landroid/content/Intent;
+    iput-object v3, v2, Lpga;->c:[Landroid/content/Intent;
 
     .line 49
     .line 50
-    iget-object v3, v1, Lkga;->d:Landroid/content/ComponentName;
+    iget-object v3, v1, Lpga;->d:Landroid/content/ComponentName;
 
     .line 51
     .line 52
-    iput-object v3, v2, Lkga;->d:Landroid/content/ComponentName;
+    iput-object v3, v2, Lpga;->d:Landroid/content/ComponentName;
 
     .line 53
     .line 54
-    iget-object v3, v1, Lkga;->e:Ljava/lang/CharSequence;
+    iget-object v3, v1, Lpga;->e:Ljava/lang/CharSequence;
 
     .line 55
     .line 56
-    iput-object v3, v2, Lkga;->e:Ljava/lang/CharSequence;
+    iput-object v3, v2, Lpga;->e:Ljava/lang/CharSequence;
 
     .line 57
     .line 58
-    iget-object v3, v1, Lkga;->f:Ljava/lang/CharSequence;
+    iget-object v3, v1, Lpga;->f:Ljava/lang/CharSequence;
 
     .line 59
     .line 60
-    iput-object v3, v2, Lkga;->f:Ljava/lang/CharSequence;
+    iput-object v3, v2, Lpga;->f:Ljava/lang/CharSequence;
 
     .line 61
     .line 62
-    iget-object v3, v1, Lkga;->g:Ljava/lang/CharSequence;
+    iget-object v3, v1, Lpga;->g:Ljava/lang/CharSequence;
 
     .line 63
     .line 64
-    iput-object v3, v2, Lkga;->g:Ljava/lang/CharSequence;
+    iput-object v3, v2, Lpga;->g:Ljava/lang/CharSequence;
 
     .line 65
     .line 66
-    iget-object v3, v1, Lkga;->h:Landroidx/core/graphics/drawable/IconCompat;
+    iget-object v3, v1, Lpga;->h:Landroidx/core/graphics/drawable/IconCompat;
 
     .line 67
     .line 68
-    iput-object v3, v2, Lkga;->h:Landroidx/core/graphics/drawable/IconCompat;
+    iput-object v3, v2, Lpga;->h:Landroidx/core/graphics/drawable/IconCompat;
 
     .line 69
     .line 70
-    iget-object v3, v1, Lkga;->k:Lda6;
+    iget-object v3, v1, Lpga;->k:Lic6;
 
     .line 71
     .line 72
-    iput-object v3, v2, Lkga;->k:Lda6;
+    iput-object v3, v2, Lpga;->k:Lic6;
 
     .line 73
     .line 74
-    iget-boolean v3, v1, Lkga;->l:Z
+    iget-boolean v3, v1, Lpga;->l:Z
 
     .line 75
     .line 76
-    iput-boolean v3, v2, Lkga;->l:Z
+    iput-boolean v3, v2, Lpga;->l:Z
 
     .line 77
     .line 78
-    iget v3, v1, Lkga;->m:I
+    iget v3, v1, Lpga;->m:I
 
     .line 79
     .line 80
-    iput v3, v2, Lkga;->m:I
+    iput v3, v2, Lpga;->m:I
 
     .line 81
     .line 82
-    iget-object v3, v1, Lkga;->i:[Lr48;
+    iget-object v3, v1, Lpga;->i:[Lq68;
 
     .line 83
     .line 84
@@ -579,16 +579,16 @@
     move-result-object v3
 
     .line 91
-    check-cast v3, [Lr48;
+    check-cast v3, [Lq68;
 
     .line 92
     .line 93
-    iput-object v3, v2, Lkga;->i:[Lr48;
+    iput-object v3, v2, Lpga;->i:[Lq68;
 
     .line 94
     .line 95
     :cond_0
-    iget-object v3, v1, Lkga;->j:Ljava/util/Set;
+    iget-object v3, v1, Lpga;->j:Ljava/util/Set;
 
     .line 96
     .line 97
@@ -600,7 +600,7 @@
 
     .line 100
     .line 101
-    iget-object v4, v1, Lkga;->j:Ljava/util/Set;
+    iget-object v4, v1, Lpga;->j:Ljava/util/Set;
 
     .line 102
     .line 103
@@ -609,12 +609,12 @@
     .line 104
     .line 105
     .line 106
-    iput-object v3, v2, Lkga;->j:Ljava/util/Set;
+    iput-object v3, v2, Lpga;->j:Ljava/util/Set;
 
     .line 107
     .line 108
     :cond_1
-    iget-object v1, v1, Lkga;->n:Landroid/os/PersistableBundle;
+    iget-object v1, v1, Lpga;->n:Landroid/os/PersistableBundle;
 
     .line 109
     .line 110
@@ -622,12 +622,12 @@
 
     .line 111
     .line 112
-    iput-object v1, v2, Lkga;->n:Landroid/os/PersistableBundle;
+    iput-object v1, v2, Lpga;->n:Landroid/os/PersistableBundle;
 
     .line 113
     .line 114
     :cond_2
-    iget-object v1, v2, Lkga;->e:Ljava/lang/CharSequence;
+    iget-object v1, v2, Lpga;->e:Ljava/lang/CharSequence;
 
     .line 115
     .line 116
@@ -646,7 +646,7 @@
 
     .line 122
     .line 123
-    iget-object v1, v2, Lkga;->c:[Landroid/content/Intent;
+    iget-object v1, v2, Lpga;->c:[Landroid/content/Intent;
 
     .line 124
     .line 125
@@ -674,7 +674,7 @@
 
     .line 135
     .line 136
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 137
     .line 138
@@ -687,7 +687,7 @@
 
     .line 141
     .line 142
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 143
     .line 144
@@ -696,7 +696,7 @@
 
     .line 146
     :cond_5
-    new-instance p1, Lta9;
+    new-instance p1, Lrb9;
 
     .line 147
     .line 148
@@ -705,14 +705,14 @@
     .line 149
     .line 150
     .line 151
-    new-instance v1, Lnga;
+    new-instance v1, Lsga;
 
     .line 152
     .line 153
     const/4 v2, 0x1
 
     .line 154
-    invoke-direct {v1, p0, v0, p1, v2}, Lnga;-><init>(Landroidx/sharetarget/ShortcutInfoCompatSaverImpl;Ljava/util/ArrayList;Lta9;B)V
+    invoke-direct {v1, p0, v0, p1, v2}, Lsga;-><init>(Landroidx/sharetarget/ShortcutInfoCompatSaverImpl;Ljava/util/ArrayList;Lrb9;B)V
 
     .line 155
     .line 156
@@ -733,14 +733,14 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lyc7;
+    new-instance v0, Lne7;
 
     .line 2
     .line 3
     const/4 v1, 0x1
 
     .line 4
-    invoke-direct {v0, p0, v1}, Lyc7;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, v1}, Lne7;-><init>(Ljava/lang/Object;B)V
 
     .line 5
     .line 6
@@ -776,7 +776,7 @@
     .locals 4
 
     .line 1
-    new-instance v0, Lta9;
+    new-instance v0, Lrb9;
 
     .line 2
     .line 3
@@ -785,18 +785,18 @@
     .line 4
     .line 5
     .line 6
-    new-instance v1, Lio4;
+    new-instance v1, Lrbg;
 
     .line 7
     .line 8
-    const/16 v2, 0xd
+    const/16 v2, 0xb
 
     .line 9
     .line 10
     const/4 v3, 0x0
 
     .line 11
-    invoke-direct {v1, p0, v0, v3, v2}, Lio4;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZB)V
+    invoke-direct {v1, p0, v0, v3, v2}, Lrbg;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZB)V
 
     .line 12
     .line 13
@@ -826,7 +826,7 @@
     .line 4
     .line 5
     .line 6
-    new-instance p1, Lta9;
+    new-instance p1, Lrb9;
 
     .line 7
     .line 8
@@ -835,14 +835,14 @@
     .line 9
     .line 10
     .line 11
-    new-instance v1, Lnga;
+    new-instance v1, Lsga;
 
     .line 12
     .line 13
     const/4 v2, 0x0
 
     .line 14
-    invoke-direct {v1, p0, v0, p1, v2}, Lnga;-><init>(Landroidx/sharetarget/ShortcutInfoCompatSaverImpl;Ljava/util/ArrayList;Lta9;B)V
+    invoke-direct {v1, p0, v0, p1, v2}, Lsga;-><init>(Landroidx/sharetarget/ShortcutInfoCompatSaverImpl;Ljava/util/ArrayList;Lrb9;B)V
 
     .line 15
     .line 16
@@ -904,11 +904,11 @@
 
     .line 19
     .line 20
-    check-cast v4, Lqga;
+    check-cast v4, Lvga;
 
     .line 21
     .line 22
-    iget-object v5, v4, Lqga;->b:Ljava/lang/String;
+    iget-object v5, v4, Lvga;->b:Ljava/lang/String;
 
     .line 23
     .line 24
@@ -924,7 +924,7 @@
 
     .line 29
     .line 30
-    iget-object v4, v4, Lqga;->b:Ljava/lang/String;
+    iget-object v4, v4, Lvga;->b:Ljava/lang/String;
 
     .line 31
     .line 32
@@ -1006,11 +1006,11 @@
 
     .line 2
     .line 3
-    new-instance v1, Loga;
+    new-instance v1, Ltga;
 
     .line 4
     .line 5
-    invoke-direct {v1, p0, p1}, Loga;-><init>(Landroidx/sharetarget/ShortcutInfoCompatSaverImpl;Ljava/lang/String;)V
+    invoke-direct {v1, p0, p1}, Ltga;-><init>(Landroidx/sharetarget/ShortcutInfoCompatSaverImpl;Ljava/lang/String;)V
 
     .line 6
     .line 7
@@ -1035,7 +1035,7 @@
     move-result-object p1
 
     .line 18
-    check-cast p1, Lqga;
+    check-cast p1, Lvga;
 
     .line 19
     .line 20
@@ -1046,7 +1046,7 @@
 
     .line 22
     .line 23
-    iget-object v2, p1, Lqga;->a:Ljava/lang/String;
+    iget-object v2, p1, Lvga;->a:Ljava/lang/String;
 
     .line 24
     .line 25
@@ -1105,7 +1105,7 @@
 
     .line 48
     :cond_0
-    iget-object v0, p1, Lqga;->b:Ljava/lang/String;
+    iget-object v0, p1, Lvga;->b:Ljava/lang/String;
 
     .line 49
     .line 50
@@ -1121,14 +1121,14 @@
 
     .line 55
     .line 56
-    new-instance v0, Lyc7;
+    new-instance v0, Lne7;
 
     .line 57
     .line 58
     const/4 v2, 0x2
 
     .line 59
-    invoke-direct {v0, p1, v2}, Lyc7;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v0, p1, v2}, Lne7;-><init>(Ljava/lang/Object;B)V
 
     .line 60
     .line 61
@@ -1173,7 +1173,7 @@
     return-object v1
 .end method
 
-.method public final h(Lta9;)V
+.method public final h(Lrb9;)V
     .locals 4
 
     .line 1
@@ -1181,11 +1181,11 @@
 
     .line 2
     .line 3
-    iget-object v1, p0, Landroidx/sharetarget/ShortcutInfoCompatSaverImpl;->b:Ldt;
+    iget-object v1, p0, Landroidx/sharetarget/ShortcutInfoCompatSaverImpl;->b:Lxt;
 
     .line 4
     .line 5
-    invoke-virtual {v1}, Ldt;->values()Ljava/util/Collection;
+    invoke-virtual {v1}, Lxt;->values()Ljava/util/Collection;
 
     .line 6
     .line 7
@@ -1198,23 +1198,23 @@
     .line 10
     .line 11
     .line 12
-    new-instance v1, Ldmd;
+    new-instance v1, Lkq4;
 
     .line 13
     .line 14
-    const/16 v2, 0x9
+    const/4 v2, 0x0
 
     .line 15
-    .line 16
-    const/4 v3, 0x0
+    const/16 v3, 0xc
 
+    .line 16
     .line 17
-    invoke-direct {v1, p0, v0, v3, v2}, Ldmd;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZB)V
+    invoke-direct {v1, p0, v0, v2, v3}, Lkq4;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZB)V
 
     .line 18
     .line 19
     .line 20
-    new-instance v0, Lta9;
+    new-instance v0, Lrb9;
 
     .line 21
     .line 22
@@ -1223,49 +1223,45 @@
     .line 23
     .line 24
     .line 25
-    new-instance v2, Lio4;
+    new-instance v2, Lrbg;
 
     .line 26
     .line 27
-    const/16 v3, 0xe
+    invoke-direct {v2, v0, v1, v3}, Lrbg;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 28
     .line 29
-    invoke-direct {v2, v0, v1, v3}, Lio4;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
-
     .line 30
+    iget-object v1, p0, Landroidx/sharetarget/ShortcutInfoCompatSaverImpl;->e:Ljava/util/concurrent/ThreadPoolExecutor;
+
     .line 31
     .line 32
-    iget-object v1, p0, Landroidx/sharetarget/ShortcutInfoCompatSaverImpl;->e:Ljava/util/concurrent/ThreadPoolExecutor;
+    invoke-interface {v1, v2}, Ljava/util/concurrent/ExecutorService;->submit(Ljava/lang/Runnable;)Ljava/util/concurrent/Future;
 
     .line 33
     .line 34
-    invoke-interface {v1, v2}, Ljava/util/concurrent/ExecutorService;->submit(Ljava/lang/Runnable;)Ljava/util/concurrent/Future;
-
     .line 35
+    new-instance v1, Lrbg;
+
     .line 36
     .line 37
-    new-instance v1, Lio4;
+    const/16 v2, 0xa
 
     .line 38
     .line 39
-    const/16 v2, 0xc
+    invoke-direct {v1, v0, p1, v2}, Lrbg;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 40
     .line 41
-    invoke-direct {v1, v0, p1, v2}, Lio4;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
-
     .line 42
+    iget-object p0, p0, Landroidx/sharetarget/ShortcutInfoCompatSaverImpl;->d:Ljava/util/concurrent/ThreadPoolExecutor;
+
     .line 43
     .line 44
-    iget-object p0, p0, Landroidx/sharetarget/ShortcutInfoCompatSaverImpl;->d:Ljava/util/concurrent/ThreadPoolExecutor;
+    invoke-virtual {v0, v1, p0}, Lz3;->a(Ljava/lang/Runnable;Ljava/util/concurrent/Executor;)V
 
     .line 45
     .line 46
-    invoke-virtual {v0, v1, p0}, Lz3;->a(Ljava/lang/Runnable;Ljava/util/concurrent/Executor;)V
-
     .line 47
-    .line 48
-    .line 49
     return-void
 .end method

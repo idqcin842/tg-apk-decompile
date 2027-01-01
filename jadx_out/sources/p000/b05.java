@@ -1,173 +1,142 @@
 package p000;
 
-import android.app.AlertDialog;
-import android.app.KeyguardManager;
-import android.content.DialogInterface;
-import android.content.Intent;
-import android.hardware.biometrics.BiometricPrompt;
-import android.hardware.fingerprint.FingerprintManager;
-import android.os.CancellationSignal;
-import android.os.Handler;
+import android.content.Context;
+import android.os.Build;
 import android.os.Looper;
-import java.util.concurrent.CountDownLatch;
-import org.telegram.p006ui.LaunchActivity;
+import com.google.android.gms.tasks.Task;
+import com.google.android.gms.tasks.TaskCompletionSource;
+import java.util.Collections;
+import java.util.Set;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class b05 {
+public abstract class b05 {
 
     /* renamed from: a */
-    public final CountDownLatch f4078a = new CountDownLatch(1);
+    public final Context f3719a;
 
     /* renamed from: b */
-    public volatile boolean f4079b;
+    public final String f3720b;
 
     /* renamed from: c */
-    public String f4080c;
+    public final c00 f3721c;
 
     /* renamed from: d */
-    public String f4081d;
+    public final C0327fp f3722d;
 
     /* renamed from: e */
-    public LaunchActivity f4082e;
+    public final InterfaceC0217cp f3723e;
 
     /* renamed from: f */
-    public boolean f4083f;
+    public final C1064mp f3724f;
 
     /* renamed from: g */
-    public int f4084g;
+    public final Looper f3725g;
 
     /* renamed from: h */
-    public CancellationSignal f4085h;
+    public final int f3726h;
 
     /* renamed from: i */
-    public AlertDialog f4086i;
+    public final osf f3727i;
+
+    /* renamed from: j */
+    public final xya f3728j;
+
+    /* renamed from: k */
+    public final h05 f3729k;
+
+    public b05(Context context, C0327fp c0327fp, InterfaceC0217cp interfaceC0217cp, a05 a05Var) {
+        chh.m3698i(context, "Null context is not permitted.");
+        chh.m3698i(c0327fp, "Api must not be null.");
+        chh.m3698i(a05Var, "Settings must not be null; use Settings.DEFAULT_SETTINGS instead.");
+        Context applicationContext = context.getApplicationContext();
+        chh.m3698i(applicationContext, "The provided context did not have an application context.");
+        this.f3719a = applicationContext;
+        int i = Build.VERSION.SDK_INT;
+        String attributionTag = (i < 30 || i < 30) ? null : context.getAttributionTag();
+        this.f3720b = attributionTag;
+        this.f3721c = i >= 31 ? new c00(context.getAttributionSource()) : null;
+        this.f3722d = c0327fp;
+        this.f3723e = interfaceC0217cp;
+        this.f3725g = a05Var.f28b;
+        this.f3724f = new C1064mp(c0327fp, interfaceC0217cp, attributionTag);
+        this.f3727i = new osf(this);
+        h05 m9540e = h05.m9540e(applicationContext);
+        this.f3729k = m9540e;
+        this.f3726h = m9540e.f25016n.getAndIncrement();
+        this.f3728j = a05Var.f27a;
+        k79 k79Var = m9540e.f25021y;
+        k79Var.sendMessage(k79Var.obtainMessage(7, this));
+    }
 
     /* renamed from: a */
-    public final void m2059a() {
-        if (this.f4083f || !m2064f()) {
-            return;
+    public final iv6 m1809a() {
+        iv6 iv6Var = new iv6((byte) 28);
+        Set set = Collections.EMPTY_SET;
+        C1770yt c1770yt = (C1770yt) iv6Var.f31339b;
+        if (c1770yt == null) {
+            c1770yt = new C1770yt(0);
+            iv6Var.f31339b = c1770yt;
         }
-        this.f4083f = true;
-        m2063e();
-        try {
-            KeyguardManager keyguardManager = (KeyguardManager) this.f4082e.getSystemService("keyguard");
-            Intent createConfirmDeviceCredentialIntent = keyguardManager != null ? keyguardManager.createConfirmDeviceCredentialIntent(s76.m24195M0(2131742417, null), null) : null;
-            if (createConfirmDeviceCredentialIntent == null) {
-                m2061c("AUTH_UNAVAILABLE");
-                return;
-            }
-            int i = qie.f60006a;
-            int i2 = i + 1;
-            qie.f60006a = i2;
-            this.f4084g = i;
-            if (i2 > 22399) {
-                qie.f60006a = 22336;
-            }
-            this.f4082e.startActivityForResult(createConfirmDeviceCredentialIntent, i);
-        } catch (Exception e) {
-            f84.m7252g(e);
-            m2061c("AUTH_UNAVAILABLE");
-        }
+        c1770yt.addAll(set);
+        Context context = this.f3719a;
+        iv6Var.f31341d = context.getClass().getName();
+        iv6Var.f31340c = context.getPackageName();
+        return iv6Var;
     }
 
     /* renamed from: b */
-    public final void m2060b() {
-        FingerprintManager fingerprintManager = (FingerprintManager) this.f4082e.getSystemService("fingerprint");
-        if (fingerprintManager == null || !fingerprintManager.isHardwareDetected() || !fingerprintManager.hasEnrolledFingerprints()) {
-            m2059a();
-            return;
-        }
-        this.f4085h = new CancellationSignal();
-        final byte b = 0;
-        final byte b2 = 1;
-        this.f4086i = new AlertDialog.Builder(this.f4082e).setTitle(s76.m24195M0(2131742417, null)).setMessage(s76.m24195M0(2131742436, null)).setNegativeButton(s76.m24195M0(2131752563, null), new DialogInterface.OnClickListener(this) { // from class: yz4
-
-            /* renamed from: b */
-            public final /* synthetic */ b05 f88598b;
-
-            {
-                this.f88598b = this;
-            }
-
-            @Override // android.content.DialogInterface.OnClickListener
-            public final void onClick(DialogInterface dialogInterface, int i) {
-                byte b3 = b;
-                b05 b05Var = this.f88598b;
-                switch (b3) {
-                    case 0:
-                        b05Var.m2061c("AUTH_CANCELED");
-                        break;
-                    default:
-                        b05Var.m2059a();
-                        break;
-                }
-            }
-        }).setPositiveButton(s76.m24195M0(2131742398, null), new DialogInterface.OnClickListener(this) { // from class: yz4
-
-            /* renamed from: b */
-            public final /* synthetic */ b05 f88598b;
-
-            {
-                this.f88598b = this;
-            }
-
-            @Override // android.content.DialogInterface.OnClickListener
-            public final void onClick(DialogInterface dialogInterface, int i) {
-                byte b3 = b2;
-                b05 b05Var = this.f88598b;
-                switch (b3) {
-                    case 0:
-                        b05Var.m2061c("AUTH_CANCELED");
-                        break;
-                    default:
-                        b05Var.m2059a();
-                        break;
-                }
-            }
-        }).setOnCancelListener(new ap0(this, (byte) 10)).show();
-        fingerprintManager.authenticate(null, this.f4085h, 0, new a05(this), new Handler(Looper.getMainLooper()));
+    public final Task m1810b(s14 s14Var) {
+        chh.m3698i(((ysf) s14Var.f67933b).f90767a.f39770b, "Listener has already been released.");
+        t9b t9bVar = (t9b) s14Var.f67934c;
+        chh.m3698i((j66) t9bVar.f71631b, "Listener has already been released.");
+        ysf ysfVar = (ysf) s14Var.f67933b;
+        h05 h05Var = this.f3729k;
+        h05Var.getClass();
+        TaskCompletionSource taskCompletionSource = new TaskCompletionSource();
+        h05Var.m9542c(taskCompletionSource, ysfVar.f90770d, this);
+        wsf wsfVar = new wsf(new jtf(new xsf(ysfVar, t9bVar), taskCompletionSource), h05Var.f25017r.get(), this);
+        k79 k79Var = h05Var.f25021y;
+        k79Var.sendMessage(k79Var.obtainMessage(8, wsfVar));
+        return taskCompletionSource.getTask();
     }
 
     /* renamed from: c */
-    public final void m2061c(String str) {
-        CountDownLatch countDownLatch = this.f4078a;
-        if (countDownLatch.getCount() == 0) {
-            return;
-        }
-        this.f4080c = str;
-        countDownLatch.countDown();
+    public final Task m1811c(j66 j66Var, int i) {
+        chh.m3698i(j66Var, "Listener key cannot be null.");
+        h05 h05Var = this.f3729k;
+        h05Var.getClass();
+        TaskCompletionSource taskCompletionSource = new TaskCompletionSource();
+        h05Var.m9542c(taskCompletionSource, i, this);
+        wsf wsfVar = new wsf(new jtf(j66Var, taskCompletionSource), h05Var.f25017r.get(), this);
+        k79 k79Var = h05Var.f25021y;
+        k79Var.sendMessage(k79Var.obtainMessage(13, wsfVar));
+        return taskCompletionSource.getTask();
     }
 
     /* renamed from: d */
-    public final void m2062d() {
-        this.f4085h = new CancellationSignal();
-        new BiometricPrompt.Builder(this.f4082e).setTitle(s76.m24195M0(2131742417, null)).setAllowedAuthenticators(32783).build().authenticate(this.f4085h, this.f4082e.getMainExecutor(), new zz4(this));
+    public final void m1812d(int i, se0 se0Var) {
+        se0Var.m3927l();
+        h05 h05Var = this.f3729k;
+        h05Var.getClass();
+        wsf wsfVar = new wsf(new ftf(i, se0Var), h05Var.f25017r.get(), this);
+        k79 k79Var = h05Var.f25021y;
+        k79Var.sendMessage(k79Var.obtainMessage(4, wsfVar));
     }
 
     /* renamed from: e */
-    public final void m2063e() {
-        try {
-            CancellationSignal cancellationSignal = this.f4085h;
-            if (cancellationSignal != null) {
-                cancellationSignal.cancel();
-            }
-        } catch (Exception e) {
-            f84.m7252g(e);
-        }
-        try {
-            AlertDialog alertDialog = this.f4086i;
-            if (alertDialog != null) {
-                alertDialog.dismiss();
-            }
-        } catch (Exception e2) {
-            f84.m7252g(e2);
-        }
-        this.f4086i = null;
+    public final Task m1813e(int i, v3e v3eVar) {
+        TaskCompletionSource taskCompletionSource = new TaskCompletionSource();
+        h05 h05Var = this.f3729k;
+        h05Var.getClass();
+        h05Var.m9542c(taskCompletionSource, v3eVar.f77486c, this);
+        wsf wsfVar = new wsf(new mtf(i, v3eVar, taskCompletionSource, this.f3728j), h05Var.f25017r.get(), this);
+        k79 k79Var = h05Var.f25021y;
+        k79Var.sendMessage(k79Var.obtainMessage(4, wsfVar));
+        return taskCompletionSource.getTask();
     }
 
-    /* renamed from: f */
-    public final boolean m2064f() {
-        return (this.f4079b || this.f4078a.getCount() == 0) ? false : true;
+    public b05(Context context, C0327fp c0327fp, InterfaceC0217cp interfaceC0217cp, xya xyaVar) {
+        this(context, c0327fp, interfaceC0217cp, new a05(xyaVar, Looper.getMainLooper()));
     }
 }

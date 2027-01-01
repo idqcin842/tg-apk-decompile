@@ -1,257 +1,171 @@
 .class public final Lwc4;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljba;
+.super Lie5;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Lxc4;
+.field public final r:Lyj;
 
 
 # direct methods
-.method public constructor <init>(Lxc4;)V
-    .locals 0
+.method public constructor <init>(Landroid/content/Context;Ls7e;)V
+    .locals 9
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p1}, Lie5;-><init>(Landroid/content/Context;)V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lwc4;->a:Lxc4;
+    new-instance v0, Lyj;
 
     .line 5
     .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a(Lorg/telegram/tgnet/TLRPC$WebPage;Lw07;)V
-    .locals 12
-
-    .line 1
-    iget-object p0, p0, Lwc4;->a:Lxc4;
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lxc4;->w:Lad4;
-
-    .line 4
-    .line 5
-    sget-object v0, Lad4;->t0:[Landroid/text/SpannableStringBuilder;
-
-    .line 6
-    .line 7
-    iget-object v1, p0, Lad4;->M:Lorg/telegram/ui/ActionBar/e;
-
-    .line 8
-    .line 9
-    iget-object v3, p0, Lad4;->h0:Lmc4;
-
-    .line 10
-    .line 11
-    iget-object v4, p1, Lorg/telegram/tgnet/TLRPC$WebPage;->site_name:Ljava/lang/String;
-
-    .line 12
-    .line 13
-    iget-object v5, p1, Lorg/telegram/tgnet/TLRPC$WebPage;->description:Ljava/lang/String;
-
-    .line 14
-    .line 15
-    iget-object v6, p1, Lorg/telegram/tgnet/TLRPC$WebPage;->url:Ljava/lang/String;
-
-    .line 16
-    .line 17
-    iget-object v7, p1, Lorg/telegram/tgnet/TLRPC$WebPage;->embed_url:Ljava/lang/String;
-
-    .line 18
-    .line 19
-    iget v8, p1, Lorg/telegram/tgnet/TLRPC$WebPage;->embed_width:I
-
-    .line 20
-    .line 21
-    iget v9, p1, Lorg/telegram/tgnet/TLRPC$WebPage;->embed_height:I
-
-    .line 22
-    .line 23
-    const/4 v11, 0x0
-
-    .line 24
-    const/4 v10, -0x1
-
-    .line 25
-    move-object v2, p2
-
-    .line 26
-    invoke-static/range {v1 .. v11}, Lqq3;->D0(Lorg/telegram/ui/ActionBar/e;Lw07;Lsa8;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;IIIZ)V
-
-    .line 27
-    .line 28
-    .line 29
-    return-void
-.end method
-
-.method public final b()Z
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lwc4;->a:Lxc4;
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lxc4;->w:Lad4;
-
-    .line 4
-    .line 5
-    iget-object p0, p0, Lad4;->p0:Lzc4;
-
-    .line 6
-    .line 7
-    invoke-interface {p0}, Lzc4;->r()Z
-
-    .line 8
-    .line 9
-    .line 10
-    move-result p0
-
-    .line 11
-    xor-int/lit8 p0, p0, 0x1
-
-    .line 12
-    .line 13
-    return p0
-.end method
-
-.method public final c(Ljava/lang/String;Z)V
-    .locals 6
-
-    .line 1
-    iget-object v0, p0, Lwc4;->a:Lxc4;
-
-    .line 2
-    .line 3
-    iget-object v0, v0, Lxc4;->w:Lad4;
-
-    .line 4
-    .line 5
-    if-eqz p2, :cond_0
-
-    .line 6
-    .line 7
-    iget-object p2, v0, Lad4;->L:Landroid/app/Activity;
-
-    .line 8
-    .line 9
-    const/4 v1, 0x0
-
-    .line 10
     const/4 v2, 0x1
 
+    .line 7
+    const/4 v5, 0x1
+
+    .line 8
+    move v3, v2
+
+    .line 9
+    move v4, v2
+
+    .line 10
+    move-object v1, p1
+
     .line 11
-    const/4 v3, 0x0
+    invoke-direct/range {v0 .. v5}, Lyj;-><init>(Landroid/content/Context;ZZZB)V
 
     .line 12
-    invoke-static {p2, v1, v2, v3}, Lbi8;->h(Landroid/app/Activity;ZILckb;)Llu0;
-
     .line 13
     .line 14
-    .line 15
-    move-result-object p2
+    iput-object v0, p0, Lwc4;->r:Lyj;
 
+    .line 15
     .line 16
-    iput-object p1, p2, Llu0;->O:Ljava/lang/CharSequence;
+    sget-boolean p1, Lx96;->a0:Z
 
     .line 17
     .line 18
-    iput-boolean v1, p2, Llu0;->P:Z
+    const/4 v1, 0x5
 
     .line 19
+    const/4 v2, 0x3
+
     .line 20
-    const v4, 0x7f0fe2a4
+    if-eqz p1, :cond_0
 
     .line 21
     .line 22
+    move p1, v2
+
     .line 23
-    invoke-static {v4, v3}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    goto :goto_0
 
     .line 24
+    :cond_0
+    move p1, v1
+
     .line 25
+    :goto_0
+    invoke-virtual {v0, p1}, Loo;->setGravity(I)V
+
     .line 26
-    move-result-object v4
-
     .line 27
-    const v5, 0x7f0ff32d
-
     .line 28
+    sget p1, Lw7e;->F6:I
+
     .line 29
     .line 30
-    invoke-static {v5, v3}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1, p2}, Lz8e;->T(Loo;ILs7e;)V
 
     .line 31
     .line 32
     .line 33
-    move-result-object v3
+    const/high16 p1, 0x41700000    # 15.0f
 
     .line 34
-    const/4 v5, 0x2
-
     .line 35
-    new-array v5, v5, [Ljava/lang/CharSequence;
+    invoke-static {p1}, Lgm;->O(F)F
 
     .line 36
     .line 37
-    aput-object v4, v5, v1
-
     .line 38
+    move-result p1
+
     .line 39
-    aput-object v3, v5, v2
+    invoke-virtual {v0, p1}, Loo;->setTextSize(F)V
 
     .line 40
     .line 41
-    new-instance v1, Lyh;
-
     .line 42
-    .line 43
-    const/4 v2, 0x5
+    sget-boolean p1, Lx96;->a0:Z
 
+    .line 43
     .line 44
-    invoke-direct {v1, p0, p1, v2}, Lyh;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    if-eqz p1, :cond_1
 
     .line 45
     .line 46
+    move v1, v2
+
     .line 47
-    iput-object v5, p2, Llu0;->L:[Ljava/lang/CharSequence;
+    :cond_1
+    or-int/lit8 v4, v1, 0x30
 
     .line 48
     .line 49
-    iput-object v1, p2, Llu0;->K:Landroid/content/DialogInterface$OnClickListener;
+    const/high16 v7, 0x41b00000    # 22.0f
 
     .line 50
     .line 51
-    iget-object p0, v0, Lad4;->M:Lorg/telegram/ui/ActionBar/e;
+    const/4 v8, 0x0
 
     .line 52
+    const/4 v2, -0x1
+
     .line 53
-    invoke-virtual {p0, p2}, Lorg/telegram/ui/ActionBar/e;->showDialog(Landroid/app/Dialog;)Landroid/app/Dialog;
+    const/high16 v3, 0x41900000    # 18.0f
 
     .line 54
     .line 55
-    .line 56
-    return-void
+    const/high16 v5, 0x41b00000    # 22.0f
 
+    .line 56
     .line 57
-    :cond_0
-    sget-object p0, Lad4;->t0:[Landroid/text/SpannableStringBuilder;
+    const/high16 v6, 0x41880000    # 17.0f
 
     .line 58
     .line 59
-    invoke-virtual {v0, p1}, Lad4;->g(Ljava/lang/String;)V
+    invoke-static/range {v2 .. v8}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 60
     .line 61
     .line 62
+    move-result-object p1
+
+    .line 63
+    invoke-virtual {p0, v0, p1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 64
+    .line 65
+    .line 66
+    const p0, 0x3d23d70a    # 0.04f
+
+    .line 67
+    .line 68
+    .line 69
+    const p1, 0x3f99999a    # 1.2f
+
+    .line 70
+    .line 71
+    .line 72
+    invoke-static {v0, p0, p1}, Lpjh;->b(Landroid/view/View;FF)V
+
+    .line 73
+    .line 74
+    .line 75
     return-void
 .end method

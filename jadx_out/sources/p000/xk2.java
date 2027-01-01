@@ -1,84 +1,73 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.drawable.Drawable;
-import android.view.View;
-import android.widget.FrameLayout;
-import android.widget.TextView;
-import java.util.HashSet;
-import org.telegram.tgnet.TLObject;
+import java.util.ArrayList;
+import org.telegram.messenger.web.R;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class xk2 extends FrameLayout implements zjb {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class xk2 implements mwe {
 
     /* renamed from: a */
-    public final qb0 f84032a;
+    public final /* synthetic */ byte f86238a;
 
     /* renamed from: b */
-    public final ckb f84033b;
+    public final /* synthetic */ bl2 f86239b;
 
-    /* renamed from: c */
-    public final TextView f84034c;
-
-    /* renamed from: d */
-    public final TextView f84035d;
-
-    public xk2(Context context, ckb ckbVar) {
-        super(context);
-        this.f84033b = ckbVar;
-        qb0 qb0Var = new qb0(context);
-        this.f84032a = qb0Var;
-        qb0Var.setRoundRadius(AbstractC1097nl.m16645M(20.0f));
-        addView(qb0Var, ame.m1237d(72, 72.0f, 49, 0.0f, 36.0f, 0.0f, 0.0f));
-        TextView textView = new TextView(context);
-        this.f84034c = textView;
-        textView.setTypeface(AbstractC1097nl.m16785o());
-        textView.setTextSize(1, 20.0f);
-        textView.setGravity(17);
-        addView(textView, ame.m1237d(-1, -2.0f, 49, 24.0f, 123.0f, 24.0f, 0.0f));
-        TextView textView2 = new TextView(context);
-        this.f84035d = textView2;
-        textView2.setTextSize(1, 14.0f);
-        textView2.setGravity(17);
-        textView2.setLineSpacing(AbstractC1097nl.m16645M(2.0f), 1.0f);
-        addView(textView2, ame.m1237d(-1, -2.0f, 49, 32.0f, 157.0f, 32.0f, 0.0f));
-        updateColors();
+    public /* synthetic */ xk2(bl2 bl2Var, byte b) {
+        this.f86238a = b;
+        this.f86239b = bl2Var;
     }
 
-    @Override // p000.zjb
-    public final void addColorKeys(HashSet hashSet) {
-        hashSet.add(Integer.valueOf(gkb.f23207G6));
-        hashSet.add(Integer.valueOf(gkb.f24268z6));
-    }
-
-    @Override // android.view.ViewGroup, android.view.View
-    public final void dispatchDraw(Canvas canvas) {
-        super.dispatchDraw(canvas);
-        Drawable drawable = gkb.f23456R0;
-        qb0 qb0Var = this.f84032a;
-        om3.m17838a(canvas, drawable, (qb0Var.getWidth() / 2.0f) + qb0Var.getLeft(), (qb0Var.getHeight() / 2.0f) + qb0Var.getTop(), qb0Var.getHeight());
-    }
-
-    @Override // android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(218.0f), TLObject.FLAG_30));
-    }
-
-    public void setSubtitle(CharSequence charSequence) {
-        this.f84035d.setText(charSequence);
-    }
-
-    public void setTitle(CharSequence charSequence) {
-        this.f84034c.setText(charSequence);
-    }
-
-    @Override // p000.zjb
-    public final void updateColors() {
-        int i = gkb.f23207G6;
-        ckb ckbVar = this.f84033b;
-        this.f84034c.setTextColor(gkb.m9653w0(i, ckbVar));
-        this.f84035d.setTextColor(gkb.m9653w0(gkb.f24268z6, ckbVar));
+    @Override // p000.mwe
+    /* renamed from: a */
+    public final void mo80a(Object obj, Object obj2) {
+        String m31732M0;
+        byte b = this.f86238a;
+        bl2 bl2Var = this.f86239b;
+        switch (b) {
+            case 0:
+                ArrayList arrayList = (ArrayList) obj;
+                arrayList.add(tre.m28147l(0, bl2Var.f5566h));
+                tre m28138c = tre.m28138c(1, R.drawable.msg_groups_create, x96.m31732M0(2131751862, null));
+                m28138c.f73125r = true;
+                arrayList.add(m28138c);
+                arrayList.add(tre.m28133G(2, AbstractC0361gm.m8796M(14.0f)));
+                ArrayList arrayList2 = bl2Var.f5567n;
+                if (arrayList2 != null && !arrayList2.isEmpty()) {
+                    arrayList.add(tre.m28156u(3, x96.m31732M0(2131751892, null)));
+                    ArrayList arrayList3 = bl2Var.f5567n;
+                    int size = arrayList3.size();
+                    int i = 0;
+                    while (i < size) {
+                        Object obj3 = arrayList3.get(i);
+                        i++;
+                        kjb kjbVar = (kjb) obj3;
+                        mjb m25642P0 = bl2Var.getMessagesController().m25642P0(kjbVar.f37727id);
+                        tre m28159x = tre.m28159x(kjbVar);
+                        long j = kjbVar.f37727id;
+                        m28159x.f73111d = (int) (j ^ (j >>> 32));
+                        if (m25642P0 != null) {
+                            ArrayList<dmb> arrayList4 = m25642P0.linked_peers;
+                            m31732M0 = x96.m31720G(arrayList4 != null ? arrayList4.size() : 0, "Chats", new Object[0]);
+                        } else {
+                            m31732M0 = x96.m31732M0(2131748418, null);
+                        }
+                        m28159x.f73121n = m31732M0;
+                        arrayList.add(m28159x);
+                    }
+                    break;
+                }
+                break;
+            default:
+                TLRPC.TL_error tL_error = (TLRPC.TL_error) obj2;
+                if (tL_error == null) {
+                    sm2.m27213d(0, bl2Var.f5561b, bl2Var);
+                    break;
+                } else {
+                    q01.m24279b0(bl2Var).m24313g0(tL_error, false);
+                    break;
+                }
+        }
     }
 }

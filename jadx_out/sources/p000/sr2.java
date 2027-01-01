@@ -1,39 +1,54 @@
 package p000;
 
-import android.content.Context;
+import android.view.ViewPropertyAnimator;
 import java.util.ArrayList;
 import org.telegram.p006ui.ContactsActivity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class sr2 extends zs9 {
+public final /* synthetic */ class sr2 implements Runnable {
 
-    /* renamed from: L */
-    public final /* synthetic */ ContactsActivity f67462L;
+    /* renamed from: a */
+    public final /* synthetic */ byte f70319a;
 
-    public sr2(ContactsActivity contactsActivity, Context context, zd6 zd6Var, boolean z, boolean z2, boolean z3) {
-        this.f67462L = contactsActivity;
-        this.f91326d = new ArrayList();
-        this.f91327e = new ArrayList();
-        this.f91322I = new ArrayList();
-        this.f91325c = context;
-        this.f91329h = zd6Var;
-        this.f91331r = z;
-        this.f91332s = z2;
-        this.f91335y = 0L;
-        this.f91333w = z3;
-        this.f91334x = true;
-        gt9 gt9Var = new gt9(true);
-        this.f91328f = gt9Var;
-        gt9Var.f24895a = new xs9(this);
+    /* renamed from: b */
+    public final /* synthetic */ ContactsActivity f70320b;
+
+    public /* synthetic */ sr2(ContactsActivity contactsActivity, byte b) {
+        this.f70319a = b;
+        this.f70320b = contactsActivity;
     }
 
-    @Override // p000.zs9
-    /* renamed from: F */
-    public final void mo24915F() {
-        if (this.f91318E || this.f91328f.m9828e() || mo408b() != 0) {
-            return;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f70319a;
+        ContactsActivity contactsActivity = this.f70320b;
+        switch (b) {
+            case 0:
+                contactsActivity.f54350i0 = null;
+                break;
+            default:
+                o54 o54Var = contactsActivity.f54335a;
+                o54Var.m18253c(contactsActivity.f54360r ? 0.0f : 1.0f);
+                wr2 wr2Var = contactsActivity.f54337b;
+                float f = o54Var.f49372f;
+                ArrayList arrayList = wr2Var.f83704R;
+                wr2Var.f83702P = f;
+                byte b2 = 0;
+                for (int i = 0; i < arrayList.size(); i++) {
+                    ((i16) arrayList.get(i)).setLetterProgress(f);
+                }
+                contactsActivity.f54337b.m31283Y(contactsActivity.f54360r ? 1 : 2, false);
+                contactsActivity.f54341d.m1279B0(0);
+                ViewPropertyAnimator withEndAction = contactsActivity.f54341d.animate().alpha(1.0f).setDuration(220L).setInterpolator(b03.f3708h).withEndAction(new sr2(contactsActivity, b2));
+                contactsActivity.f54350i0 = withEndAction;
+                withEndAction.start();
+                if (contactsActivity.f54360r) {
+                    o54Var.f49371e = (byte) 80;
+                    o54Var.m18251a(1.0f);
+                    break;
+                }
+                break;
         }
-        this.f67462L.f52469c.mo12285e(false, true);
     }
 }

@@ -1,194 +1,61 @@
-.class public abstract Lidd;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Lidd;
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# static fields
-.field public static final a:[B
-
-.field public static final b:[B
-
-.field public static final c:[B
-
-.field public static final d:[B
-
-.field public static final e:[B
-
-.field public static final f:[B
-
-.field public static final g:[B
+# instance fields
+.field public google_token:Ljava/lang/String;
 
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 2
+# virtual methods
+.method public final deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+    .locals 0
 
     .line 1
-    const/4 v0, 0x4
+    invoke-static {p1, p2, p3}, Lbuc;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lbuc;
 
     .line 2
-    new-array v1, v0, [B
-
     .line 3
     .line 4
-    fill-array-data v1, :array_0
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public final getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "auth.finishFirebasePnvLogin"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, 0x2c85094c
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
     .line 5
     .line 6
     .line 7
-    sput-object v1, Lidd;->a:[B
+    iget-object p0, p0, Lidd;->google_token:Ljava/lang/String;
 
     .line 8
     .line 9
-    new-array v1, v0, [B
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
 
     .line 10
     .line 11
-    fill-array-data v1, :array_1
-
     .line 12
-    .line 13
-    .line 14
-    sput-object v1, Lidd;->b:[B
-
-    .line 15
-    .line 16
-    new-array v1, v0, [B
-
-    .line 17
-    .line 18
-    fill-array-data v1, :array_2
-
-    .line 19
-    .line 20
-    .line 21
-    sput-object v1, Lidd;->c:[B
-
-    .line 22
-    .line 23
-    new-array v1, v0, [B
-
-    .line 24
-    .line 25
-    fill-array-data v1, :array_3
-
-    .line 26
-    .line 27
-    .line 28
-    sput-object v1, Lidd;->d:[B
-
-    .line 29
-    .line 30
-    new-array v1, v0, [B
-
-    .line 31
-    .line 32
-    fill-array-data v1, :array_4
-
-    .line 33
-    .line 34
-    .line 35
-    sput-object v1, Lidd;->e:[B
-
-    .line 36
-    .line 37
-    new-array v1, v0, [B
-
-    .line 38
-    .line 39
-    fill-array-data v1, :array_5
-
-    .line 40
-    .line 41
-    .line 42
-    sput-object v1, Lidd;->f:[B
-
-    .line 43
-    .line 44
-    new-array v0, v0, [B
-
-    .line 45
-    .line 46
-    fill-array-data v0, :array_6
-
-    .line 47
-    .line 48
-    .line 49
-    sput-object v0, Lidd;->g:[B
-
-    .line 50
-    .line 51
     return-void
-
-    .line 52
-    nop
-
-    .line 53
-    :array_0
-    .array-data 1
-        0x30t
-        0x31t
-        0x35t
-        0x0t
-    .end array-data
-
-    .line 54
-    .line 55
-    .line 56
-    .line 57
-    .line 58
-    .line 59
-    :array_1
-    .array-data 1
-        0x30t
-        0x31t
-        0x30t
-        0x0t
-    .end array-data
-
-    .line 60
-    .line 61
-    .line 62
-    .line 63
-    .line 64
-    .line 65
-    :array_2
-    .array-data 1
-        0x30t
-        0x30t
-        0x39t
-        0x0t
-    .end array-data
-
-    :array_3
-    .array-data 1
-        0x30t
-        0x30t
-        0x35t
-        0x0t
-    .end array-data
-
-    :array_4
-    .array-data 1
-        0x30t
-        0x30t
-        0x31t
-        0x0t
-    .end array-data
-
-    :array_5
-    .array-data 1
-        0x30t
-        0x30t
-        0x31t
-        0x0t
-    .end array-data
-
-    :array_6
-    .array-data 1
-        0x30t
-        0x30t
-        0x32t
-        0x0t
-    .end array-data
 .end method

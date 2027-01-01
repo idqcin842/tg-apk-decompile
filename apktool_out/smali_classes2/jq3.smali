@@ -1,327 +1,225 @@
-.class public final synthetic Ljq3;
+.class public final Ljq3;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Landroid/view/View$OnClickListener;
+.implements Landroid/text/TextWatcher;
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final synthetic a:I
 
-.field public final synthetic b:Lqq3;
+.field public final synthetic b:Luq3;
+
+.field public final synthetic c:Z
+
+.field public final synthetic d:Llq3;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lqq3;B)V
+.method public constructor <init>(Llq3;ILuq3;Z)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Ljq3;->a:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Ljq3;->b:Lqq3;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Ljq3;->d:Llq3;
 
+    .line 5
     .line 6
+    iput p2, p0, Ljq3;->a:I
+
     .line 7
     .line 8
+    iput-object p3, p0, Ljq3;->b:Luq3;
+
+    .line 9
+    .line 10
+    iput-boolean p4, p0, Ljq3;->c:Z
+
+    .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 2
+.method public final afterTextChanged(Landroid/text/Editable;)V
+    .locals 5
 
     .line 1
-    iget-byte v0, p0, Ljq3;->a:B
+    iget-object v0, p0, Ljq3;->d:Llq3;
 
     .line 2
     .line 3
-    iget-object p0, p0, Ljq3;->b:Lqq3;
+    iget-boolean v1, v0, Llq3;->a:Z
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
+    iget v2, p0, Ljq3;->a:I
 
     .line 6
     .line 7
+    if-nez v1, :cond_1
+
     .line 8
-    iget-object p1, p0, Lqq3;->o1:Landroid/app/Activity;
-
     .line 9
+    if-lez v2, :cond_0
+
     .line 10
-    iget-object v0, p0, Lqq3;->y1:Ljava/lang/String;
-
     .line 11
-    .line 12
-    invoke-static {p1, v0}, Lkx0;->u(Landroid/content/Context;Ljava/lang/String;)V
+    if-eqz p1, :cond_0
 
+    .line 12
     .line 13
+    invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
+
     .line 14
     .line 15
-    invoke-virtual {p0}, Llu0;->dismiss()V
-
     .line 16
-    .line 17
-    .line 18
-    return-void
+    move-result v1
 
+    .line 17
+    if-le v1, v2, :cond_0
+
+    .line 18
     .line 19
-    :pswitch_0
-    :try_start_0
-    sget-object p1, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
+    const/4 v1, 0x1
 
     .line 20
-    .line 21
-    const-string v0, "clipboard"
+    iput-boolean v1, v0, Llq3;->a:Z
 
+    .line 21
     .line 22
+    const/4 v1, 0x0
+
     .line 23
-    invoke-virtual {p1, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+    invoke-interface {p1, v1, v2}, Ljava/lang/CharSequence;->subSequence(II)Ljava/lang/CharSequence;
 
     .line 24
     .line 25
     .line 26
-    move-result-object p1
+    move-result-object v3
 
     .line 27
-    check-cast p1, Landroid/content/ClipboardManager;
+    iget-object v4, p0, Ljq3;->b:Luq3;
 
     .line 28
     .line 29
-    const-string v0, "label"
+    invoke-virtual {v4, v3}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     .line 30
     .line 31
-    iget-object v1, p0, Lqq3;->y1:Ljava/lang/String;
-
     .line 32
-    .line 33
-    invoke-static {v0, v1}, Landroid/content/ClipData;->newPlainText(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Landroid/content/ClipData;
+    invoke-virtual {v4}, Landroid/widget/TextView;->length()I
 
+    .line 33
     .line 34
     .line 35
+    move-result v3
+
     .line 36
-    move-result-object v0
+    invoke-virtual {v4, v3}, Lorg/telegram/ui/Components/EditTextBoldCursor;->setSelection(I)V
 
     .line 37
-    invoke-virtual {p1, v0}, Landroid/content/ClipboardManager;->setPrimaryClip(Landroid/content/ClipData;)V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
     .line 38
     .line 39
-    .line 40
-    goto :goto_0
+    iput-boolean v1, v0, Llq3;->a:Z
 
+    .line 40
     .line 41
-    :catch_0
-    move-exception p1
+    :cond_0
+    invoke-virtual {v0, p1}, Llq3;->b(Landroid/text/Editable;)V
 
     .line 42
-    invoke-static {p1}, Lf84;->g(Ljava/lang/Throwable;)V
-
     .line 43
     .line 44
+    :cond_1
+    iget-boolean p0, p0, Ljq3;->c:Z
+
     .line 45
-    :goto_0
-    iget-object p1, p0, Lqq3;->o1:Landroid/app/Activity;
-
     .line 46
+    if-eqz p0, :cond_2
+
     .line 47
-    instance-of v0, p1, Lorg/telegram/ui/LaunchActivity;
-
     .line 48
-    .line 49
-    if-eqz v0, :cond_0
+    :goto_0
+    invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
+    .line 49
     .line 50
     .line 51
-    check-cast p1, Lorg/telegram/ui/LaunchActivity;
+    move-result-object p0
 
     .line 52
+    const-string v1, "\n"
+
     .line 53
-    new-instance v0, Lt53;
-
     .line 54
-    .line 55
-    const/16 v1, 0x18
+    invoke-virtual {p0, v1}, Ljava/lang/String;->indexOf(Ljava/lang/String;)I
 
+    .line 55
     .line 56
     .line 57
-    invoke-direct {v0, v1}, Lt53;-><init>(B)V
+    move-result p0
 
     .line 58
+    if-ltz p0, :cond_2
+
     .line 59
     .line 60
-    invoke-virtual {p1, v0}, Lorg/telegram/ui/LaunchActivity;->G0(Lco4;)V
+    add-int/lit8 v1, p0, 0x1
 
     .line 61
     .line 62
-    .line 63
-    :cond_0
-    invoke-virtual {p0}, Llu0;->dismiss()V
+    invoke-interface {p1, p0, v1}, Landroid/text/Editable;->delete(II)Landroid/text/Editable;
 
+    .line 63
     .line 64
     .line 65
+    goto :goto_0
+
     .line 66
-    return-void
+    :cond_2
+    iget-object p0, v0, Llq3;->y:Lno;
 
     .line 67
-    :pswitch_1
-    iget-object v0, p0, Lqq3;->h1:Lmq3;
-
     .line 68
-    .line 69
-    invoke-static {}, Lv73;->c()Lv73;
+    if-eqz p0, :cond_3
 
+    .line 69
     .line 70
+    if-lez v2, :cond_3
+
     .line 71
     .line 72
-    move-result-object v1
+    invoke-virtual {p0}, Lno;->a()V
 
     .line 73
-    invoke-virtual {v1}, Lv73;->b()Lic8;
-
     .line 74
     .line 75
+    invoke-virtual {v0}, Llq3;->c()V
+
     .line 76
-    move-result-object v1
-
     .line 77
-    if-eqz v1, :cond_1
-
     .line 78
-    .line 79
-    invoke-virtual {v1}, Lic8;->b()V
-
-    .line 80
-    .line 81
-    .line 82
-    invoke-static {p1}, Lj$/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 83
-    .line 84
-    .line 85
-    new-instance p0, Lcd;
-
-    .line 86
-    .line 87
-    const/4 v0, 0x2
-
-    .line 88
-    invoke-direct {p0, p1, v0}, Lcd;-><init>(Landroid/view/View;B)V
-
-    .line 89
-    .line 90
-    .line 91
-    const-wide/16 v0, 0x12c
-
-    .line 92
-    .line 93
-    invoke-static {p0, v0, v1}, Lnl;->f3(Ljava/lang/Runnable;J)V
-
-    .line 94
-    .line 95
-    .line 96
-    goto :goto_1
-
-    .line 97
-    :cond_1
-    iget-object p1, p0, Lqq3;->n1:Lorg/telegram/ui/Components/RadialProgressView;
-
-    .line 98
-    .line 99
-    invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
-
-    .line 100
-    .line 101
-    .line 102
-    move-result p1
-
-    .line 103
-    if-eqz p1, :cond_3
-
-    .line 104
-    .line 105
-    iget p1, p0, Lqq3;->w1:I
-
-    .line 106
-    .line 107
-    iget v1, p0, Lqq3;->x1:I
-
-    .line 108
-    .line 109
-    invoke-virtual {p0, v0, p1, v1}, Lqq3;->E0(Landroid/view/View;II)V
-
-    .line 110
-    .line 111
-    .line 112
-    iget-boolean p1, p0, Lqq3;->t1:Z
-
-    .line 113
-    .line 114
-    if-eqz p1, :cond_2
-
-    .line 115
-    .line 116
-    const-string p1, "hideControls();"
-
-    .line 117
-    .line 118
-    const/4 v1, 0x0
-
-    .line 119
-    invoke-virtual {v0, p1, v1}, Landroid/webkit/WebView;->evaluateJavascript(Ljava/lang/String;Landroid/webkit/ValueCallback;)V
-
-    .line 120
-    .line 121
-    .line 122
-    :cond_2
-    iget-object p1, p0, Llu0;->b:Landroid/view/ViewGroup;
-
-    .line 123
-    .line 124
-    const/4 v0, 0x0
-
-    .line 125
-    invoke-virtual {p1, v0}, Landroid/view/View;->setTranslationY(F)V
-
-    .line 126
-    .line 127
-    .line 128
-    invoke-virtual {p0}, Lqq3;->E()V
-
-    .line 129
-    .line 130
-    .line 131
     :cond_3
-    :goto_1
     return-void
+.end method
 
-    .line 132
-    :pswitch_2
-    invoke-virtual {p0}, Llu0;->dismiss()V
+.method public final beforeTextChanged(Ljava/lang/CharSequence;III)V
+    .locals 0
 
-    .line 133
-    .line 134
-    .line 135
+    .line 1
     return-void
+.end method
 
-    .line 136
-    nop
+.method public final onTextChanged(Ljava/lang/CharSequence;III)V
+    .locals 0
 
-    .line 137
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 1
+    return-void
 .end method

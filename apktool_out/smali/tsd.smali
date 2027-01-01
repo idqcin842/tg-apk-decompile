@@ -1,94 +1,197 @@
 .class public final Ltsd;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Llo7;
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# static fields
-.field public static final a:Ltsd;
+# instance fields
+.field public flags:I
 
+.field public msg_id:I
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.field public peer:Lgub;
 
-    .line 1
-    new-instance v0, Ltsd;
+.field public reject:Z
 
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+.field public reject_comment:Ljava/lang/String;
 
-    .line 4
-    .line 5
-    .line 6
-    sput-object v0, Ltsd;->a:Ltsd;
-
-    .line 7
-    .line 8
-    new-instance v0, Lq7d;
-
-    .line 9
-    .line 10
-    const/4 v1, 0x1
-
-    .line 11
-    invoke-direct {v0, v1}, Lq7d;-><init>(I)V
-
-    .line 12
-    .line 13
-    .line 14
-    const-class v1, Lr8d;
-
-    .line 15
-    .line 16
-    invoke-static {v1, v0}, Leqb;->n(Ljava/lang/Class;Lq7d;)Ljava/util/HashMap;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object v0
-
-    .line 20
-    invoke-static {v0}, Leqb;->x(Ljava/util/HashMap;)V
-
-    .line 21
-    .line 22
-    .line 23
-    return-void
-.end method
+.field public schedule_date:I
 
 
 # virtual methods
-.method public final synthetic a(Ljava/lang/Object;Ljava/lang/Object;)V
+.method public final deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
     .locals 0
 
     .line 1
-    if-nez p1, :cond_0
+    invoke-static {p1, p2, p3}, Lwnc;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lwnc;
 
     .line 2
     .line 3
-    check-cast p2, Lmo7;
-
     .line 4
+    move-result-object p0
+
     .line 5
-    const/4 p0, 0x0
+    return-object p0
+.end method
 
+.method public final getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "messages.toggleSuggestedPostApproval"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 4
+
+    .line 1
+    const v0, -0x7ef8baa4
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
     .line 6
-    throw p0
-
     .line 7
-    :cond_0
-    new-instance p0, Ljava/lang/ClassCastException;
+    iget v0, p0, Ltsd;->flags:I
 
     .line 8
     .line 9
-    invoke-direct {p0}, Ljava/lang/ClassCastException;-><init>()V
+    const/4 v1, 0x2
 
     .line 10
+    iget-boolean v2, p0, Ltsd;->reject:Z
+
     .line 11
     .line 12
-    throw p0
+    invoke-static {v0, v1, v2}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
+
+    .line 16
+    iput v0, p0, Ltsd;->flags:I
+
+    .line 17
+    .line 18
+    iget-object v1, p0, Ltsd;->reject_comment:Ljava/lang/String;
+
+    .line 19
+    .line 20
+    const/4 v2, 0x1
+
+    .line 21
+    if-eqz v1, :cond_0
+
+    .line 22
+    .line 23
+    move v1, v2
+
+    .line 24
+    goto :goto_0
+
+    .line 25
+    :cond_0
+    const/4 v1, 0x0
+
+    .line 26
+    :goto_0
+    const/4 v3, 0x4
+
+    .line 27
+    invoke-static {v0, v3, v1}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+
+    .line 28
+    .line 29
+    .line 30
+    move-result v0
+
+    .line 31
+    iput v0, p0, Ltsd;->flags:I
+
+    .line 32
+    .line 33
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 34
+    .line 35
+    .line 36
+    iget-object v0, p0, Ltsd;->peer:Lgub;
+
+    .line 37
+    .line 38
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 39
+    .line 40
+    .line 41
+    iget v0, p0, Ltsd;->msg_id:I
+
+    .line 42
+    .line 43
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 44
+    .line 45
+    .line 46
+    iget v0, p0, Ltsd;->flags:I
+
+    .line 47
+    .line 48
+    invoke-static {v0, v2}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 49
+    .line 50
+    .line 51
+    move-result v0
+
+    .line 52
+    if-eqz v0, :cond_1
+
+    .line 53
+    .line 54
+    iget v0, p0, Ltsd;->schedule_date:I
+
+    .line 55
+    .line 56
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 57
+    .line 58
+    .line 59
+    :cond_1
+    iget v0, p0, Ltsd;->flags:I
+
+    .line 60
+    .line 61
+    invoke-static {v0, v3}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 62
+    .line 63
+    .line 64
+    move-result v0
+
+    .line 65
+    if-eqz v0, :cond_2
+
+    .line 66
+    .line 67
+    iget-object p0, p0, Ltsd;->reject_comment:Ljava/lang/String;
+
+    .line 68
+    .line 69
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
+
+    .line 70
+    .line 71
+    .line 72
+    :cond_2
+    return-void
 .end method

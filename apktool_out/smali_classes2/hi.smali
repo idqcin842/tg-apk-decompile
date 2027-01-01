@@ -1,19 +1,23 @@
-.class public final Lhi;
+.class public final synthetic Lhi;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Landroid/text/TextWatcher;
+.implements Landroid/content/DialogInterface$OnClickListener;
 
 
 # instance fields
-.field public final synthetic a:S
+.field public final synthetic a:J
 
-.field public final synthetic b:Lorg/telegram/ui/Components/NumberTextView;
+.field public final synthetic b:J
+
+.field public final synthetic c:Lorg/telegram/ui/ActionBar/e;
+
+.field public final synthetic d:Ls7e;
 
 
 # direct methods
-.method public constructor <init>(ILorg/telegram/ui/Components/NumberTextView;)V
+.method public synthetic constructor <init>(JJLs7e;Lorg/telegram/ui/ActionBar/e;)V
     .locals 0
 
     .line 1
@@ -22,112 +26,133 @@
     .line 2
     .line 3
     .line 4
-    iput-short p1, p0, Lhi;->a:S
+    iput-wide p1, p0, Lhi;->a:J
 
     .line 5
     .line 6
-    iput-object p2, p0, Lhi;->b:Lorg/telegram/ui/Components/NumberTextView;
+    iput-wide p3, p0, Lhi;->b:J
 
     .line 7
     .line 8
+    iput-object p6, p0, Lhi;->c:Lorg/telegram/ui/ActionBar/e;
+
+    .line 9
+    .line 10
+    iput-object p5, p0, Lhi;->d:Ls7e;
+
+    .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final afterTextChanged(Landroid/text/Editable;)V
-    .locals 3
+.method public final onClick(Landroid/content/DialogInterface;I)V
+    .locals 7
 
     .line 1
-    invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
+    const/4 p1, 0x0
 
     .line 2
+    if-nez p2, :cond_0
+
     .line 3
     .line 4
-    move-result v0
+    move v4, p1
 
     .line 5
-    const/4 v1, 0x0
+    goto :goto_1
 
     .line 6
-    invoke-static {p1, v1, v0}, Ljava/lang/Character;->codePointCount(Ljava/lang/CharSequence;II)I
+    :cond_0
+    const/4 v0, 0x1
 
     .line 7
+    if-eq p2, v0, :cond_1
+
     .line 8
     .line 9
-    move-result p1
+    const/4 v0, 0x2
 
     .line 10
-    iget-short v0, p0, Lhi;->a:S
+    if-ne p2, v0, :cond_2
 
     .line 11
     .line 12
-    sub-int/2addr v0, p1
+    :cond_1
+    :goto_0
+    move v4, v0
 
     .line 13
-    const/16 p1, 0x1e
+    goto :goto_1
 
     .line 14
+    :cond_2
+    const/4 v0, 0x3
+
     .line 15
-    iget-object p0, p0, Lhi;->b:Lorg/telegram/ui/Components/NumberTextView;
+    goto :goto_0
 
     .line 16
+    :goto_1
+    sget p2, Lsue;->w0:I
+
     .line 17
-    if-ge v0, p1, :cond_1
-
     .line 18
-    .line 19
-    invoke-virtual {p0}, Landroid/view/View;->getVisibility()I
+    invoke-static {p2}, Lwo7;->n(I)Lwo7;
 
+    .line 19
     .line 20
     .line 21
+    move-result-object v1
+
     .line 22
-    move-result p1
+    iget-wide v2, p0, Lhi;->a:J
 
     .line 23
-    const/4 v2, 0x1
-
     .line 24
-    if-nez p1, :cond_0
+    iget-wide v5, p0, Lhi;->b:J
 
     .line 25
     .line 26
-    move v1, v2
+    invoke-virtual/range {v1 .. v6}, Lwo7;->T(JIJ)V
 
     .line 27
-    :cond_0
-    invoke-virtual {p0, v0, v1}, Lorg/telegram/ui/Components/NumberTextView;->a(IZ)V
-
     .line 28
     .line 29
-    .line 30
-    invoke-static {p0, v2}, Lnl;->T3(Landroid/view/View;Z)V
+    iget-object p2, p0, Lhi;->c:Lorg/telegram/ui/ActionBar/e;
 
+    .line 30
     .line 31
+    invoke-static {p2}, Lq01;->a(Lorg/telegram/ui/ActionBar/e;)Z
+
     .line 32
     .line 33
-    return-void
-
     .line 34
-    :cond_1
-    invoke-static {p0, v1}, Lnl;->T3(Landroid/view/View;Z)V
+    move-result v0
 
     .line 35
+    if-eqz v0, :cond_3
+
     .line 36
     .line 37
-    return-void
-.end method
+    iget-object p0, p0, Lhi;->d:Ls7e;
 
-.method public final beforeTextChanged(Ljava/lang/CharSequence;III)V
-    .locals 0
+    .line 38
+    .line 39
+    invoke-static {p2, v4, p1, p0}, Lq01;->z(Lorg/telegram/ui/ActionBar/e;IILs7e;)Lj01;
 
-    .line 1
-    return-void
-.end method
+    .line 40
+    .line 41
+    .line 42
+    move-result-object p0
 
-.method public final onTextChanged(Ljava/lang/CharSequence;III)V
-    .locals 0
+    .line 43
+    invoke-virtual {p0}, Lj01;->j()Lj01;
 
-    .line 1
+    .line 44
+    .line 45
+    .line 46
+    :cond_3
     return-void
 .end method

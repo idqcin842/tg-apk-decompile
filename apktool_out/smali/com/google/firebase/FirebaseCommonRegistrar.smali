@@ -1,6 +1,6 @@
 .class public Lcom/google/firebase/FirebaseCommonRegistrar;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Lcom/google/firebase/components/ComponentRegistrar;
@@ -120,11 +120,11 @@
     .line 4
     .line 5
     .line 6
-    const-class v0, Lb93;
+    const-class v0, Ly93;
 
     .line 7
     .line 8
-    invoke-static {v0}, Lln2;->b(Ljava/lang/Class;)Lkn2;
+    invoke-static {v0}, Lpn2;->b(Ljava/lang/Class;)Lon2;
 
     .line 9
     .line 10
@@ -132,7 +132,7 @@
     move-result-object v1
 
     .line 12
-    new-instance v2, Lda3;
+    new-instance v2, Lqb3;
 
     .line 13
     .line 14
@@ -142,510 +142,511 @@
     const/4 v4, 0x0
 
     .line 16
-    const-class v5, Lt70;
+    const-class v5, Ls80;
 
     .line 17
     .line 18
-    invoke-direct {v2, v3, v4, v5}, Lda3;-><init>(IILjava/lang/Class;)V
+    invoke-direct {v2, v3, v4, v5}, Lqb3;-><init>(IILjava/lang/Class;)V
 
     .line 19
     .line 20
     .line 21
-    invoke-virtual {v1, v2}, Lkn2;->a(Lda3;)V
+    invoke-virtual {v1, v2}, Lon2;->a(Lqb3;)V
 
     .line 22
     .line 23
     .line 24
-    new-instance v2, Lt53;
+    new-instance v2, Ly53;
 
     .line 25
     .line 26
-    const/4 v5, 0x5
+    const/16 v5, 0xa
 
     .line 27
-    invoke-direct {v2, v5}, Lt53;-><init>(B)V
-
     .line 28
+    invoke-direct {v2, v5}, Ly53;-><init>(B)V
+
     .line 29
     .line 30
-    iput-object v2, v1, Lkn2;->f:Lzn2;
-
     .line 31
-    .line 32
-    invoke-virtual {v1}, Lkn2;->b()Lln2;
+    iput-object v2, v1, Lon2;->f:Ldo2;
 
+    .line 32
     .line 33
+    invoke-virtual {v1}, Lon2;->b()Lpn2;
+
     .line 34
     .line 35
+    .line 36
     move-result-object v1
 
-    .line 36
+    .line 37
     invoke-virtual {p0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 37
     .line 38
     .line 39
-    new-instance v1, Lvx8;
-
     .line 40
-    .line 41
-    const-class v2, Lbb0;
+    new-instance v1, Ljz8;
 
+    .line 41
     .line 42
+    const-class v2, Lwb0;
+
     .line 43
+    .line 44
     const-class v5, Ljava/util/concurrent/Executor;
 
-    .line 44
     .line 45
-    invoke-direct {v1, v2, v5}, Lvx8;-><init>(Ljava/lang/Class;Ljava/lang/Class;)V
-
     .line 46
+    invoke-direct {v1, v2, v5}, Ljz8;-><init>(Ljava/lang/Class;Ljava/lang/Class;)V
+
     .line 47
     .line 48
+    .line 49
     new-array v2, v3, [Ljava/lang/Class;
 
-    .line 49
     .line 50
-    const-class v5, Ldc5;
-
     .line 51
+    const-class v5, Lne5;
+
     .line 52
+    .line 53
     aput-object v5, v2, v4
 
-    .line 53
     .line 54
+    .line 55
     const/4 v5, 0x1
 
-    .line 55
-    const-class v6, Lec5;
-
     .line 56
+    const-class v6, Loe5;
+
     .line 57
+    .line 58
     aput-object v6, v2, v5
 
-    .line 58
     .line 59
-    new-instance v6, Lkn2;
-
     .line 60
+    new-instance v6, Lon2;
+
     .line 61
-    const-class v7, Lx63;
-
     .line 62
-    .line 63
-    invoke-direct {v6, v7, v2}, Lkn2;-><init>(Ljava/lang/Class;[Ljava/lang/Class;)V
+    const-class v7, Ln73;
 
+    .line 63
     .line 64
+    invoke-direct {v6, v7, v2}, Lon2;-><init>(Ljava/lang/Class;[Ljava/lang/Class;)V
+
     .line 65
     .line 66
+    .line 67
     const-class v2, Landroid/content/Context;
 
-    .line 67
     .line 68
-    invoke-static {v2}, Lda3;->a(Ljava/lang/Class;)Lda3;
-
     .line 69
+    invoke-static {v2}, Lqb3;->a(Ljava/lang/Class;)Lqb3;
+
     .line 70
     .line 71
-    move-result-object v2
-
     .line 72
-    invoke-virtual {v6, v2}, Lkn2;->a(Lda3;)V
+    move-result-object v2
 
     .line 73
+    invoke-virtual {v6, v2}, Lon2;->a(Lqb3;)V
+
     .line 74
     .line 75
-    const-class v2, Lie4;
-
     .line 76
-    .line 77
-    invoke-static {v2}, Lda3;->a(Ljava/lang/Class;)Lda3;
+    const-class v2, Ldg4;
 
+    .line 77
     .line 78
+    invoke-static {v2}, Lqb3;->a(Ljava/lang/Class;)Lqb3;
+
     .line 79
     .line 80
+    .line 81
     move-result-object v2
 
-    .line 81
-    invoke-virtual {v6, v2}, Lkn2;->a(Lda3;)V
-
     .line 82
+    invoke-virtual {v6, v2}, Lon2;->a(Lqb3;)V
+
     .line 83
     .line 84
-    new-instance v2, Lda3;
-
     .line 85
+    new-instance v2, Lqb3;
+
     .line 86
-    const-class v7, Lcc5;
-
     .line 87
-    .line 88
-    invoke-direct {v2, v3, v4, v7}, Lda3;-><init>(IILjava/lang/Class;)V
+    const-class v7, Lme5;
 
+    .line 88
     .line 89
+    invoke-direct {v2, v3, v4, v7}, Lqb3;-><init>(IILjava/lang/Class;)V
+
     .line 90
     .line 91
-    invoke-virtual {v6, v2}, Lkn2;->a(Lda3;)V
-
     .line 92
+    invoke-virtual {v6, v2}, Lon2;->a(Lqb3;)V
+
     .line 93
     .line 94
-    new-instance v2, Lda3;
-
     .line 95
-    .line 96
-    invoke-direct {v2, v5, v5, v0}, Lda3;-><init>(IILjava/lang/Class;)V
+    new-instance v2, Lqb3;
 
+    .line 96
     .line 97
+    invoke-direct {v2, v5, v5, v0}, Lqb3;-><init>(IILjava/lang/Class;)V
+
     .line 98
     .line 99
-    invoke-virtual {v6, v2}, Lkn2;->a(Lda3;)V
-
     .line 100
+    invoke-virtual {v6, v2}, Lon2;->a(Lqb3;)V
+
     .line 101
     .line 102
-    new-instance v0, Lda3;
-
     .line 103
-    .line 104
-    invoke-direct {v0, v1, v5, v4}, Lda3;-><init>(Lvx8;II)V
+    new-instance v0, Lqb3;
 
+    .line 104
     .line 105
+    invoke-direct {v0, v1, v5, v4}, Lqb3;-><init>(Ljz8;II)V
+
     .line 106
     .line 107
-    invoke-virtual {v6, v0}, Lkn2;->a(Lda3;)V
-
     .line 108
+    invoke-virtual {v6, v0}, Lon2;->a(Lqb3;)V
+
     .line 109
     .line 110
-    new-instance v0, Lv63;
-
     .line 111
-    .line 112
-    invoke-direct {v0, v1, v4}, Lv63;-><init>(Lvx8;B)V
+    new-instance v0, Ll73;
 
+    .line 112
     .line 113
+    invoke-direct {v0, v1, v4}, Ll73;-><init>(Ljz8;B)V
+
     .line 114
     .line 115
-    iput-object v0, v6, Lkn2;->f:Lzn2;
-
     .line 116
-    .line 117
-    invoke-virtual {v6}, Lkn2;->b()Lln2;
+    iput-object v0, v6, Lon2;->f:Ldo2;
 
+    .line 117
     .line 118
+    invoke-virtual {v6}, Lon2;->b()Lpn2;
+
     .line 119
     .line 120
-    move-result-object v0
-
     .line 121
-    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    move-result-object v0
 
     .line 122
+    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 123
     .line 124
+    .line 125
     sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
-    .line 125
     .line 126
+    .line 127
     invoke-static {v0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
-    .line 127
     .line 128
     .line 129
-    move-result-object v0
-
     .line 130
-    const-string v1, "fire-android"
+    move-result-object v0
 
     .line 131
-    .line 132
-    invoke-static {v1, v0}, Ljme;->a(Ljava/lang/String;Ljava/lang/String;)Lln2;
+    const-string v1, "fire-android"
 
+    .line 132
     .line 133
+    invoke-static {v1, v0}, Lidh;->a(Ljava/lang/String;Ljava/lang/String;)Lpn2;
+
     .line 134
     .line 135
-    move-result-object v0
-
     .line 136
-    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    move-result-object v0
 
     .line 137
+    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 138
     .line 139
+    .line 140
     const-string v0, "fire-core"
 
-    .line 140
     .line 141
+    .line 142
     const-string v1, "22.2.1"
 
-    .line 142
     .line 143
-    invoke-static {v0, v1}, Ljme;->a(Ljava/lang/String;Ljava/lang/String;)Lln2;
-
     .line 144
+    invoke-static {v0, v1}, Lidh;->a(Ljava/lang/String;Ljava/lang/String;)Lpn2;
+
     .line 145
     .line 146
-    move-result-object v0
-
     .line 147
-    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    move-result-object v0
 
     .line 148
+    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 149
     .line 150
+    .line 151
     sget-object v0, Landroid/os/Build;->PRODUCT:Ljava/lang/String;
 
-    .line 151
     .line 152
+    .line 153
     invoke-static {v0}, Lcom/google/firebase/FirebaseCommonRegistrar;->b(Ljava/lang/String;)Ljava/lang/String;
 
-    .line 153
     .line 154
     .line 155
-    move-result-object v0
-
     .line 156
-    const-string v1, "device-name"
+    move-result-object v0
 
     .line 157
-    .line 158
-    invoke-static {v1, v0}, Ljme;->a(Ljava/lang/String;Ljava/lang/String;)Lln2;
+    const-string v1, "device-name"
 
+    .line 158
     .line 159
+    invoke-static {v1, v0}, Lidh;->a(Ljava/lang/String;Ljava/lang/String;)Lpn2;
+
     .line 160
     .line 161
-    move-result-object v0
-
     .line 162
-    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    move-result-object v0
 
     .line 163
+    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 164
     .line 165
+    .line 166
     sget-object v0, Landroid/os/Build;->DEVICE:Ljava/lang/String;
 
-    .line 166
     .line 167
+    .line 168
     invoke-static {v0}, Lcom/google/firebase/FirebaseCommonRegistrar;->b(Ljava/lang/String;)Ljava/lang/String;
 
-    .line 168
     .line 169
     .line 170
-    move-result-object v0
-
     .line 171
-    const-string v1, "device-model"
+    move-result-object v0
 
     .line 172
-    .line 173
-    invoke-static {v1, v0}, Ljme;->a(Ljava/lang/String;Ljava/lang/String;)Lln2;
+    const-string v1, "device-model"
 
+    .line 173
     .line 174
+    invoke-static {v1, v0}, Lidh;->a(Ljava/lang/String;Ljava/lang/String;)Lpn2;
+
     .line 175
     .line 176
-    move-result-object v0
-
     .line 177
-    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    move-result-object v0
 
     .line 178
+    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 179
     .line 180
+    .line 181
     sget-object v0, Landroid/os/Build;->BRAND:Ljava/lang/String;
 
-    .line 181
     .line 182
+    .line 183
     invoke-static {v0}, Lcom/google/firebase/FirebaseCommonRegistrar;->b(Ljava/lang/String;)Ljava/lang/String;
 
-    .line 183
     .line 184
     .line 185
-    move-result-object v0
-
     .line 186
-    const-string v1, "device-brand"
+    move-result-object v0
 
     .line 187
-    .line 188
-    invoke-static {v1, v0}, Ljme;->a(Ljava/lang/String;Ljava/lang/String;)Lln2;
+    const-string v1, "device-brand"
 
+    .line 188
     .line 189
+    invoke-static {v1, v0}, Lidh;->a(Ljava/lang/String;Ljava/lang/String;)Lpn2;
+
     .line 190
     .line 191
-    move-result-object v0
-
     .line 192
-    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    move-result-object v0
 
     .line 193
+    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 194
     .line 195
-    new-instance v0, Lv04;
-
     .line 196
+    new-instance v0, Lru3;
+
     .line 197
-    const/16 v1, 0xe
-
     .line 198
-    .line 199
-    invoke-direct {v0, v1}, Lv04;-><init>(B)V
+    const/16 v1, 0x13
 
+    .line 199
     .line 200
+    invoke-direct {v0, v1}, Lru3;-><init>(B)V
+
     .line 201
     .line 202
+    .line 203
     const-string v1, "android-target-sdk"
 
-    .line 203
     .line 204
-    invoke-static {v1, v0}, Ljme;->b(Ljava/lang/String;Lv04;)Lln2;
-
     .line 205
+    invoke-static {v1, v0}, Lidh;->b(Ljava/lang/String;Lru3;)Lpn2;
+
     .line 206
     .line 207
-    move-result-object v0
-
     .line 208
-    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    move-result-object v0
 
     .line 209
+    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 210
     .line 211
-    new-instance v0, Lv04;
-
     .line 212
+    new-instance v0, Lru3;
+
     .line 213
-    const/16 v1, 0xf
-
     .line 214
-    .line 215
-    invoke-direct {v0, v1}, Lv04;-><init>(B)V
+    const/16 v1, 0x14
 
+    .line 215
     .line 216
+    invoke-direct {v0, v1}, Lru3;-><init>(B)V
+
     .line 217
     .line 218
+    .line 219
     const-string v1, "android-min-sdk"
 
-    .line 219
     .line 220
-    invoke-static {v1, v0}, Ljme;->b(Ljava/lang/String;Lv04;)Lln2;
-
     .line 221
+    invoke-static {v1, v0}, Lidh;->b(Ljava/lang/String;Lru3;)Lpn2;
+
     .line 222
     .line 223
-    move-result-object v0
-
     .line 224
-    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    move-result-object v0
 
     .line 225
+    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 226
     .line 227
-    new-instance v0, Lv04;
-
     .line 228
+    new-instance v0, Lru3;
+
     .line 229
-    const/16 v1, 0x10
-
     .line 230
-    .line 231
-    invoke-direct {v0, v1}, Lv04;-><init>(B)V
+    const/16 v1, 0x15
 
+    .line 231
     .line 232
+    invoke-direct {v0, v1}, Lru3;-><init>(B)V
+
     .line 233
     .line 234
+    .line 235
     const-string v1, "android-platform"
 
-    .line 235
     .line 236
-    invoke-static {v1, v0}, Ljme;->b(Ljava/lang/String;Lv04;)Lln2;
-
     .line 237
+    invoke-static {v1, v0}, Lidh;->b(Ljava/lang/String;Lru3;)Lpn2;
+
     .line 238
     .line 239
-    move-result-object v0
-
     .line 240
-    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    move-result-object v0
 
     .line 241
-    .line 242
-    .line 243
-    new-instance v0, Lv04;
-
-    .line 244
-    .line 245
-    const/16 v1, 0x11
-
-    .line 246
-    .line 247
-    invoke-direct {v0, v1}, Lv04;-><init>(B)V
-
-    .line 248
-    .line 249
-    .line 250
-    const-string v1, "android-installer"
-
-    .line 251
-    .line 252
-    invoke-static {v1, v0}, Ljme;->b(Ljava/lang/String;Lv04;)Lln2;
-
-    .line 253
-    .line 254
-    .line 255
-    move-result-object v0
-
-    .line 256
     invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
+    .line 242
+    .line 243
+    .line 244
+    new-instance v0, Lru3;
+
+    .line 245
+    .line 246
+    const/16 v1, 0x16
+
+    .line 247
+    .line 248
+    invoke-direct {v0, v1}, Lru3;-><init>(B)V
+
+    .line 249
+    .line 250
+    .line 251
+    const-string v1, "android-installer"
+
+    .line 252
+    .line 253
+    invoke-static {v1, v0}, Lidh;->b(Ljava/lang/String;Lru3;)Lpn2;
+
+    .line 254
+    .line 255
+    .line 256
+    move-result-object v0
+
     .line 257
+    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 258
     .line 259
-    :try_start_0
-    sget-object v0, Lzt5;->b:Lzt5;
-
     .line 260
+    :try_start_0
+    sget-object v0, Lmw5;->b:Lmw5;
+
     .line 261
+    .line 262
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 262
     .line 263
     .line 264
+    .line 265
     const-string v0, "2.2.10"
     :try_end_0
     .catch Ljava/lang/NoClassDefFoundError; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 265
     .line 266
+    .line 267
     goto :goto_0
 
-    .line 267
+    .line 268
     :catch_0
     const/4 v0, 0x0
 
-    .line 268
+    .line 269
     :goto_0
     if-eqz v0, :cond_0
 
-    .line 269
     .line 270
+    .line 271
     const-string v1, "kotlin"
 
-    .line 271
     .line 272
-    invoke-static {v1, v0}, Ljme;->a(Ljava/lang/String;Ljava/lang/String;)Lln2;
-
     .line 273
+    invoke-static {v1, v0}, Lidh;->a(Ljava/lang/String;Ljava/lang/String;)Lpn2;
+
     .line 274
     .line 275
+    .line 276
     move-result-object v0
 
-    .line 276
+    .line 277
     invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 277
     .line 278
     .line 279
+    .line 280
     :cond_0
     return-object p0
 .end method

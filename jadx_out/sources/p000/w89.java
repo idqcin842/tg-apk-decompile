@@ -1,22 +1,36 @@
 package p000;
 
-import android.os.Process;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class w89 extends Thread {
+public final class w89 {
+
+    /* renamed from: c */
+    public static final w89 f82185c = new w89(0, false);
 
     /* renamed from: a */
-    public final byte f79876a;
+    public final byte f82186a;
 
-    public w89(Runnable runnable) {
-        super(runnable, "fonts-androidx");
-        this.f79876a = (byte) 10;
+    /* renamed from: b */
+    public final boolean f82187b;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public w89(int i, boolean z) {
+        this.f82186a = i;
+        this.f82187b = z;
     }
 
-    @Override // java.lang.Thread, java.lang.Runnable
-    public final void run() {
-        Process.setThreadPriority(this.f79876a);
-        super.run();
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj == null || w89.class != obj.getClass()) {
+            return false;
+        }
+        w89 w89Var = (w89) obj;
+        return this.f82186a == w89Var.f82186a && this.f82187b == w89Var.f82187b;
+    }
+
+    public final int hashCode() {
+        return (this.f82186a << 1) + (this.f82187b ? 1 : 0);
     }
 }

@@ -1,31 +1,31 @@
 .class public Lorg/telegram/ui/Components/RadialProgressView;
 .super Landroid/view/View;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lzjb;
+.implements Lp7e;
 
 
 # instance fields
-.field public E:F
-
-.field public F:F
-
-.field public G:I
-
 .field public H:F
 
-.field public I:Z
+.field public I:F
 
-.field public J:F
+.field public J:I
 
-.field public K:Z
+.field public K:F
 
-.field public final L:Lckb;
+.field public L:Z
 
-.field public M:I
+.field public M:F
 
-.field public N:I
+.field public N:Z
+
+.field public final O:Ls7e;
+
+.field public P:I
+
+.field public Q:I
 
 .field public a:J
 
@@ -61,12 +61,12 @@
     const/4 v0, 0x0
 
     .line 85
-    invoke-direct {p0, p1, v0}, Lorg/telegram/ui/Components/RadialProgressView;-><init>(Landroid/content/Context;Lckb;)V
+    invoke-direct {p0, p1, v0}, Lorg/telegram/ui/Components/RadialProgressView;-><init>(Landroid/content/Context;Ls7e;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Landroid/content/Context;Lckb;)V
+.method public constructor <init>(Landroid/content/Context;Ls7e;)V
     .locals 2
 
     .line 1
@@ -91,19 +91,19 @@
     const/4 p1, 0x1
 
     .line 12
-    iput-boolean p1, p0, Lorg/telegram/ui/Components/RadialProgressView;->K:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/Components/RadialProgressView;->N:Z
 
     .line 13
     .line 14
-    sget v0, Lgkb;->h6:I
+    sget v0, Lw7e;->b6:I
 
     .line 15
     .line 16
-    iput v0, p0, Lorg/telegram/ui/Components/RadialProgressView;->M:I
+    iput v0, p0, Lorg/telegram/ui/Components/RadialProgressView;->P:I
 
     .line 17
     .line 18
-    iput-object p2, p0, Lorg/telegram/ui/Components/RadialProgressView;->L:Lckb;
+    iput-object p2, p0, Lorg/telegram/ui/Components/RadialProgressView;->O:Ls7e;
 
     .line 19
     .line 20
@@ -111,7 +111,7 @@
 
     .line 21
     .line 22
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 23
     .line 24
@@ -123,7 +123,7 @@
 
     .line 27
     .line 28
-    invoke-static {v0, p2}, Lgkb;->w0(ILckb;)I
+    invoke-static {v0, p2}, Lw7e;->u0(ILs7e;)I
 
     .line 29
     .line 30
@@ -196,7 +196,7 @@
 
     .line 66
     .line 67
-    invoke-static {p1}, Lnl;->M(F)I
+    invoke-static {p1}, Lgm;->M(F)I
 
     .line 68
     .line 69
@@ -225,7 +225,7 @@
 
     .line 81
     .line 82
-    iput p1, p0, Lorg/telegram/ui/Components/RadialProgressView;->N:I
+    iput p1, p0, Lorg/telegram/ui/Components/RadialProgressView;->Q:I
 
     .line 83
     .line 84
@@ -350,7 +350,7 @@
     .locals 0
 
     .line 1
-    iget p0, p0, Lorg/telegram/ui/Components/RadialProgressView;->M:I
+    iget p0, p0, Lorg/telegram/ui/Components/RadialProgressView;->P:I
 
     .line 2
     .line 3
@@ -423,11 +423,11 @@
 
     .line 21
     .line 22
-    iget-boolean v1, p0, Lorg/telegram/ui/Components/RadialProgressView;->I:Z
+    iget-boolean v1, p0, Lorg/telegram/ui/Components/RadialProgressView;->L:Z
 
     .line 23
     .line 24
-    iget v2, p0, Lorg/telegram/ui/Components/RadialProgressView;->J:F
+    iget v2, p0, Lorg/telegram/ui/Components/RadialProgressView;->M:F
 
     .line 25
     .line 26
@@ -458,7 +458,7 @@
     add-float/2addr v2, v1
 
     .line 39
-    iput v2, p0, Lorg/telegram/ui/Components/RadialProgressView;->J:F
+    iput v2, p0, Lorg/telegram/ui/Components/RadialProgressView;->M:F
 
     .line 40
     .line 41
@@ -470,7 +470,7 @@
 
     .line 44
     .line 45
-    iput v3, p0, Lorg/telegram/ui/Components/RadialProgressView;->J:F
+    iput v3, p0, Lorg/telegram/ui/Components/RadialProgressView;->M:F
 
     .line 46
     .line 47
@@ -497,7 +497,7 @@
     sub-float/2addr v2, v1
 
     .line 57
-    iput v2, p0, Lorg/telegram/ui/Components/RadialProgressView;->J:F
+    iput v2, p0, Lorg/telegram/ui/Components/RadialProgressView;->M:F
 
     .line 58
     .line 59
@@ -509,7 +509,7 @@
 
     .line 62
     .line 63
-    iput v4, p0, Lorg/telegram/ui/Components/RadialProgressView;->J:F
+    iput v4, p0, Lorg/telegram/ui/Components/RadialProgressView;->M:F
 
     .line 64
     .line 65
@@ -518,7 +518,7 @@
     .line 66
     :cond_1
     :goto_0
-    iget-boolean v1, p0, Lorg/telegram/ui/Components/RadialProgressView;->K:Z
+    iget-boolean v1, p0, Lorg/telegram/ui/Components/RadialProgressView;->N:Z
 
     .line 67
     .line 68
@@ -732,7 +732,7 @@
     add-float/2addr p1, v5
 
     .line 163
-    iget v1, p0, Lorg/telegram/ui/Components/RadialProgressView;->J:F
+    iget v1, p0, Lorg/telegram/ui/Components/RadialProgressView;->M:F
 
     .line 164
     .line 165
@@ -793,7 +793,7 @@
 
     .line 188
     .line 189
-    iget v0, p0, Lorg/telegram/ui/Components/RadialProgressView;->J:F
+    iget v0, p0, Lorg/telegram/ui/Components/RadialProgressView;->M:F
 
     .line 190
     .line 191
@@ -833,11 +833,11 @@
 
     .line 206
     :cond_7
-    iget v1, p0, Lorg/telegram/ui/Components/RadialProgressView;->E:F
+    iget v1, p0, Lorg/telegram/ui/Components/RadialProgressView;->H:F
 
     .line 207
     .line 208
-    iget v2, p0, Lorg/telegram/ui/Components/RadialProgressView;->F:F
+    iget v2, p0, Lorg/telegram/ui/Components/RadialProgressView;->I:F
 
     .line 209
     .line 210
@@ -853,7 +853,7 @@
 
     .line 215
     .line 216
-    iget v4, p0, Lorg/telegram/ui/Components/RadialProgressView;->G:I
+    iget v4, p0, Lorg/telegram/ui/Components/RadialProgressView;->J:I
 
     .line 217
     .line 218
@@ -866,7 +866,7 @@
     long-to-int p1, v6
 
     .line 221
-    iput p1, p0, Lorg/telegram/ui/Components/RadialProgressView;->G:I
+    iput p1, p0, Lorg/telegram/ui/Components/RadialProgressView;->J:I
 
     .line 222
     .line 223
@@ -885,18 +885,18 @@
 
     .line 229
     .line 230
-    iput v1, p0, Lorg/telegram/ui/Components/RadialProgressView;->F:F
+    iput v1, p0, Lorg/telegram/ui/Components/RadialProgressView;->I:F
 
     .line 231
     .line 232
-    iput v1, p0, Lorg/telegram/ui/Components/RadialProgressView;->H:F
+    iput v1, p0, Lorg/telegram/ui/Components/RadialProgressView;->K:F
 
     .line 233
     .line 234
     const/4 p1, 0x0
 
     .line 235
-    iput p1, p0, Lorg/telegram/ui/Components/RadialProgressView;->G:I
+    iput p1, p0, Lorg/telegram/ui/Components/RadialProgressView;->J:I
 
     .line 236
     .line 237
@@ -904,7 +904,7 @@
 
     .line 238
     :cond_8
-    sget-object v1, Lnl;->F:Landroid/view/animation/DecelerateInterpolator;
+    sget-object v1, Lgm;->F:Landroid/view/animation/DecelerateInterpolator;
 
     .line 239
     .line 240
@@ -925,13 +925,13 @@
     add-float/2addr p1, v2
 
     .line 247
-    iput p1, p0, Lorg/telegram/ui/Components/RadialProgressView;->H:F
+    iput p1, p0, Lorg/telegram/ui/Components/RadialProgressView;->K:F
 
     .line 248
     .line 249
     :cond_9
     :goto_2
-    iget p1, p0, Lorg/telegram/ui/Components/RadialProgressView;->H:F
+    iget p1, p0, Lorg/telegram/ui/Components/RadialProgressView;->K:F
 
     .line 250
     .line 251
@@ -1162,7 +1162,7 @@
     .locals 0
 
     .line 1
-    iput-boolean p1, p0, Lorg/telegram/ui/Components/RadialProgressView;->K:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/Components/RadialProgressView;->N:Z
 
     .line 2
     .line 3
@@ -1173,11 +1173,11 @@
     .locals 2
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/Components/RadialProgressView;->E:F
+    iput p1, p0, Lorg/telegram/ui/Components/RadialProgressView;->H:F
 
     .line 2
     .line 3
-    iget v0, p0, Lorg/telegram/ui/Components/RadialProgressView;->H:F
+    iget v0, p0, Lorg/telegram/ui/Components/RadialProgressView;->K:F
 
     .line 4
     .line 5
@@ -1189,7 +1189,7 @@
 
     .line 8
     .line 9
-    iput p1, p0, Lorg/telegram/ui/Components/RadialProgressView;->H:F
+    iput p1, p0, Lorg/telegram/ui/Components/RadialProgressView;->K:F
 
     .line 10
     .line 11
@@ -1201,14 +1201,14 @@
 
     .line 13
     :goto_0
-    iput p1, p0, Lorg/telegram/ui/Components/RadialProgressView;->F:F
+    iput p1, p0, Lorg/telegram/ui/Components/RadialProgressView;->I:F
 
     .line 14
     .line 15
     const/4 p1, 0x0
 
     .line 16
-    iput p1, p0, Lorg/telegram/ui/Components/RadialProgressView;->G:I
+    iput p1, p0, Lorg/telegram/ui/Components/RadialProgressView;->J:I
 
     .line 17
     .line 18
@@ -1239,15 +1239,15 @@
     .locals 1
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/Components/RadialProgressView;->M:I
+    iput p1, p0, Lorg/telegram/ui/Components/RadialProgressView;->P:I
 
     .line 2
     .line 3
-    iget-object v0, p0, Lorg/telegram/ui/Components/RadialProgressView;->L:Lckb;
+    iget-object v0, p0, Lorg/telegram/ui/Components/RadialProgressView;->O:Ls7e;
 
     .line 4
     .line 5
-    invoke-static {p1, v0}, Lgkb;->w0(ILckb;)I
+    invoke-static {p1, v0}, Lw7e;->u0(ILs7e;)I
 
     .line 6
     .line 7
@@ -1264,7 +1264,7 @@
 
     .line 13
     .line 14
-    iput p1, p0, Lorg/telegram/ui/Components/RadialProgressView;->N:I
+    iput p1, p0, Lorg/telegram/ui/Components/RadialProgressView;->Q:I
 
     .line 15
     .line 16
@@ -1291,7 +1291,7 @@
     .locals 0
 
     .line 1
-    invoke-static {p1}, Lnl;->M(F)I
+    invoke-static {p1}, Lgm;->M(F)I
 
     .line 2
     .line 3
@@ -1342,7 +1342,7 @@
 
     .line 6
     .line 7
-    iget v2, p0, Lorg/telegram/ui/Components/RadialProgressView;->N:I
+    iget v2, p0, Lorg/telegram/ui/Components/RadialProgressView;->Q:I
 
     .line 8
     .line 9
@@ -1350,15 +1350,15 @@
 
     .line 10
     .line 11
-    iget v1, p0, Lorg/telegram/ui/Components/RadialProgressView;->M:I
+    iget v1, p0, Lorg/telegram/ui/Components/RadialProgressView;->P:I
 
     .line 12
     .line 13
-    iget-object v2, p0, Lorg/telegram/ui/Components/RadialProgressView;->L:Lckb;
+    iget-object v2, p0, Lorg/telegram/ui/Components/RadialProgressView;->O:Ls7e;
 
     .line 14
     .line 15
-    invoke-static {v1, v2}, Lgkb;->w0(ILckb;)I
+    invoke-static {v1, v2}, Lw7e;->u0(ILs7e;)I
 
     .line 16
     .line 17
@@ -1366,7 +1366,7 @@
     move-result v1
 
     .line 19
-    iput v1, p0, Lorg/telegram/ui/Components/RadialProgressView;->N:I
+    iput v1, p0, Lorg/telegram/ui/Components/RadialProgressView;->Q:I
 
     .line 20
     .line 21
@@ -1391,7 +1391,7 @@
     .line 30
     .line 31
     .line 32
-    iput v1, p0, Lorg/telegram/ui/Components/RadialProgressView;->N:I
+    iput v1, p0, Lorg/telegram/ui/Components/RadialProgressView;->Q:I
 
     .line 33
     .line 34
@@ -1423,7 +1423,7 @@
     move-exception p0
 
     .line 46
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 47
     .line 48

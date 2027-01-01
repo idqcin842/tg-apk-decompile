@@ -1,41 +1,50 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public class wr9 extends AbstractC0003a2 implements gv2 {
+import p003j$.util.Objects;
 
-    /* renamed from: e */
-    public final ju2 f81320e;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class wr9 extends AbstractC0386ha {
 
-    public wr9(ju2 ju2Var, wu2 wu2Var) {
-        super(wu2Var, true);
-        this.f81320e = ju2Var;
+    /* renamed from: c */
+    public final yr9 f83726c;
+
+    /* renamed from: d */
+    public final String f83727d;
+
+    public wr9(int i, String str) {
+        super(i, false);
+        this.f83727d = str;
+        this.f83726c = null;
     }
 
-    @Override // p000.es5
-    /* renamed from: A */
-    public final boolean mo6895A() {
-        return true;
-    }
-
-    @Override // p000.es5
-    /* renamed from: f */
-    public void mo6905f(Object obj) {
-        bad.m2565a(ske.m24778a(this.f81320e), xrd.m30971a(obj));
-    }
-
-    @Override // p000.es5
-    /* renamed from: g */
-    public void mo3666g(Object obj) {
-        this.f81320e.resumeWith(xrd.m30971a(obj));
-    }
-
-    @Override // p000.gv2
-    public final gv2 getCallerFrame() {
-        ju2 ju2Var = this.f81320e;
-        if (ju2Var instanceof gv2) {
-            return (gv2) ju2Var;
+    public final boolean equals(Object obj) {
+        yr9 yr9Var;
+        if (this == obj) {
+            return true;
         }
-        return null;
+        if (obj == null || wr9.class != obj.getClass()) {
+            return false;
+        }
+        wr9 wr9Var = (wr9) obj;
+        if (this.f26322a != wr9Var.f26322a) {
+            return false;
+        }
+        String str = this.f83727d;
+        if (str != null) {
+            return Objects.equals(str, wr9Var.f83727d);
+        }
+        yr9 yr9Var2 = this.f83726c;
+        return yr9Var2 == null || (yr9Var = wr9Var.f83726c) == null || yr9Var2.f90719d == yr9Var.f90719d;
+    }
+
+    public wr9(yr9 yr9Var) {
+        super(2, false);
+        this.f83726c = yr9Var;
+    }
+
+    public wr9(int i) {
+        super(i, false);
+        this.f83726c = null;
     }
 }

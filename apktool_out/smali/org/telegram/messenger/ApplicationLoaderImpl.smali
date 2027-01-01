@@ -1,10 +1,10 @@
 .class public Lorg/telegram/messenger/ApplicationLoaderImpl;
 .super Lorg/telegram/messenger/a;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
-.field public static final synthetic L:I
+.field public static final synthetic O:I
 
 
 # direct methods
@@ -79,11 +79,11 @@
     move-result-object p0
 
     .line 27
-    sget p1, Le7c;->t0:I
+    sget p1, Lsue;->w0:I
 
     .line 28
     .line 29
-    invoke-static {p1}, Lap9;->e(I)Lap9;
+    invoke-static {p1}, Lfq9;->e(I)Lfq9;
 
     .line 30
     .line 31
@@ -94,7 +94,7 @@
     const/4 v0, 0x1
 
     .line 34
-    invoke-virtual {p1, p0}, Lap9;->j(Ljava/lang/String;)V
+    invoke-virtual {p1, p0}, Lfq9;->j(Ljava/lang/String;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -108,7 +108,7 @@
     move-exception p0
 
     .line 39
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 40
     .line 41
@@ -131,16 +131,16 @@
 
     .line 3
     :try_start_0
-    invoke-static {p0, p2}, Lb84;->s(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;)Ljava/lang/String;
+    invoke-static {p0, p2}, Lq94;->t(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;)Ljava/lang/String;
 
     .line 4
     .line 5
     .line 6
-    sget v1, Le7c;->t0:I
+    sget v1, Lsue;->w0:I
 
     .line 7
     .line 8
-    invoke-static {v1}, Lb84;->H(I)Lb84;
+    invoke-static {v1}, Lq94;->I(I)Lq94;
 
     .line 9
     .line 10
@@ -148,7 +148,7 @@
     const/4 v1, 0x1
 
     .line 12
-    invoke-static {p2, p0, v1, v1}, Lb84;->L(Lorg/telegram/tgnet/TLObject;Ljava/lang/String;ZZ)Ljava/io/File;
+    invoke-static {p2, p0, v1, v1}, Lq94;->M(Lorg/telegram/tgnet/TLObject;Ljava/lang/String;ZZ)Ljava/io/File;
 
     .line 13
     .line 14
@@ -267,7 +267,7 @@
 
     .line 67
     :try_start_3
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
     :try_end_3
     .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_1
 
@@ -281,7 +281,7 @@
     move-exception p0
 
     .line 72
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 73
     .line 74

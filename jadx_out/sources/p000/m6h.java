@@ -1,0 +1,322 @@
+package p000;
+
+import android.net.Uri;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public abstract class m6h {
+    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
+    /* renamed from: a */
+    public static int m16174a(String str) {
+        char c;
+        if (str == null) {
+            return -1;
+        }
+        String m34040n = zd7.m34040n(str);
+        m34040n.getClass();
+        switch (m34040n.hashCode()) {
+            case -2123537834:
+                if (m34040n.equals("audio/eac3-joc")) {
+                    c = 0;
+                    break;
+                }
+                c = 65535;
+                break;
+            case -1662384011:
+                if (m34040n.equals("video/mp2p")) {
+                    c = 1;
+                    break;
+                }
+                c = 65535;
+                break;
+            case -1662384007:
+                if (m34040n.equals("video/mp2t")) {
+                    c = 2;
+                    break;
+                }
+                c = 65535;
+                break;
+            case -1662095187:
+                if (m34040n.equals("video/webm")) {
+                    c = 3;
+                    break;
+                }
+                c = 65535;
+                break;
+            case -1606874997:
+                if (m34040n.equals("audio/amr-wb")) {
+                    c = 4;
+                    break;
+                }
+                c = 65535;
+                break;
+            case -1487656890:
+                if (m34040n.equals("image/avif")) {
+                    c = 5;
+                    break;
+                }
+                c = 65535;
+                break;
+            case -1487464693:
+                if (m34040n.equals("image/heic")) {
+                    c = 6;
+                    break;
+                }
+                c = 65535;
+                break;
+            case -1487464690:
+                if (m34040n.equals("image/heif")) {
+                    c = 7;
+                    break;
+                }
+                c = 65535;
+                break;
+            case -1487394660:
+                if (m34040n.equals("image/jpeg")) {
+                    c = '\b';
+                    break;
+                }
+                c = 65535;
+                break;
+            case -1487018032:
+                if (m34040n.equals("image/webp")) {
+                    c = '\t';
+                    break;
+                }
+                c = 65535;
+                break;
+            case -1248337486:
+                if (m34040n.equals("application/mp4")) {
+                    c = '\n';
+                    break;
+                }
+                c = 65535;
+                break;
+            case -1079884372:
+                if (m34040n.equals("video/x-msvideo")) {
+                    c = 11;
+                    break;
+                }
+                c = 65535;
+                break;
+            case -1004728940:
+                if (m34040n.equals("text/vtt")) {
+                    c = '\f';
+                    break;
+                }
+                c = 65535;
+                break;
+            case -879272239:
+                if (m34040n.equals("image/bmp")) {
+                    c = '\r';
+                    break;
+                }
+                c = 65535;
+                break;
+            case -879258763:
+                if (m34040n.equals("image/png")) {
+                    c = 14;
+                    break;
+                }
+                c = 65535;
+                break;
+            case -387023398:
+                if (m34040n.equals("audio/x-matroska")) {
+                    c = 15;
+                    break;
+                }
+                c = 65535;
+                break;
+            case -43467528:
+                if (m34040n.equals("application/webm")) {
+                    c = 16;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 13915911:
+                if (m34040n.equals("video/x-flv")) {
+                    c = 17;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 187078296:
+                if (m34040n.equals("audio/ac3")) {
+                    c = 18;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 187078297:
+                if (m34040n.equals("audio/ac4")) {
+                    c = 19;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 187078669:
+                if (m34040n.equals("audio/amr")) {
+                    c = 20;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 187090232:
+                if (m34040n.equals("audio/mp4")) {
+                    c = 21;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 187091926:
+                if (m34040n.equals("audio/ogg")) {
+                    c = 22;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 187099443:
+                if (m34040n.equals("audio/wav")) {
+                    c = 23;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 1331848029:
+                if (m34040n.equals("video/mp4")) {
+                    c = 24;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 1503095341:
+                if (m34040n.equals("audio/3gpp")) {
+                    c = 25;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 1504578661:
+                if (m34040n.equals("audio/eac3")) {
+                    c = 26;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 1504619009:
+                if (m34040n.equals("audio/flac")) {
+                    c = 27;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 1504824762:
+                if (m34040n.equals("audio/midi")) {
+                    c = 28;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 1504831518:
+                if (m34040n.equals("audio/mpeg")) {
+                    c = 29;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 1505118770:
+                if (m34040n.equals("audio/webm")) {
+                    c = 30;
+                    break;
+                }
+                c = 65535;
+                break;
+            case 2039520277:
+                if (m34040n.equals("video/x-matroska")) {
+                    c = 31;
+                    break;
+                }
+                c = 65535;
+                break;
+            default:
+                c = 65535;
+                break;
+        }
+        switch (c) {
+        }
+        return -1;
+    }
+
+    /* renamed from: b */
+    public static int m16175b(Uri uri) {
+        String lastPathSegment = uri.getLastPathSegment();
+        if (lastPathSegment == null) {
+            return -1;
+        }
+        if (lastPathSegment.endsWith(".ac3") || lastPathSegment.endsWith(".ec3")) {
+            return 0;
+        }
+        if (lastPathSegment.endsWith(".ac4")) {
+            return 1;
+        }
+        if (lastPathSegment.endsWith(".adts") || lastPathSegment.endsWith(".aac")) {
+            return 2;
+        }
+        if (lastPathSegment.endsWith(".amr")) {
+            return 3;
+        }
+        if (lastPathSegment.endsWith(".flac")) {
+            return 4;
+        }
+        if (lastPathSegment.endsWith(".flv")) {
+            return 5;
+        }
+        if (lastPathSegment.endsWith(".mid") || lastPathSegment.endsWith(".midi") || lastPathSegment.endsWith(".smf")) {
+            return 15;
+        }
+        if (lastPathSegment.startsWith(".mk", lastPathSegment.length() - 4) || lastPathSegment.endsWith(".webm")) {
+            return 6;
+        }
+        if (lastPathSegment.endsWith(".mp3")) {
+            return 7;
+        }
+        if (lastPathSegment.endsWith(".mp4") || lastPathSegment.startsWith(".m4", lastPathSegment.length() - 4) || lastPathSegment.startsWith(".mp4", lastPathSegment.length() - 5) || lastPathSegment.startsWith(".cmf", lastPathSegment.length() - 5)) {
+            return 8;
+        }
+        if (lastPathSegment.startsWith(".og", lastPathSegment.length() - 4) || lastPathSegment.endsWith(".opus")) {
+            return 9;
+        }
+        if (lastPathSegment.endsWith(".ps") || lastPathSegment.endsWith(".mpeg") || lastPathSegment.endsWith(".mpg") || lastPathSegment.endsWith(".m2p")) {
+            return 10;
+        }
+        if (lastPathSegment.endsWith(".ts") || lastPathSegment.startsWith(".ts", lastPathSegment.length() - 4)) {
+            return 11;
+        }
+        if (lastPathSegment.endsWith(".wav") || lastPathSegment.endsWith(".wave")) {
+            return 12;
+        }
+        if (lastPathSegment.endsWith(".vtt") || lastPathSegment.endsWith(".webvtt")) {
+            return 13;
+        }
+        if (lastPathSegment.endsWith(".jpg") || lastPathSegment.endsWith(".jpeg")) {
+            return 14;
+        }
+        if (lastPathSegment.endsWith(".avi")) {
+            return 16;
+        }
+        if (lastPathSegment.endsWith(".png")) {
+            return 17;
+        }
+        if (lastPathSegment.endsWith(".webp")) {
+            return 18;
+        }
+        if (lastPathSegment.endsWith(".bmp") || lastPathSegment.endsWith(".dib")) {
+            return 19;
+        }
+        if (lastPathSegment.endsWith(".heic") || lastPathSegment.endsWith(".heif")) {
+            return 20;
+        }
+        return lastPathSegment.endsWith(".avif") ? 21 : -1;
+    }
+}

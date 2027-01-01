@@ -1,6 +1,6 @@
 .class public final synthetic Lf52;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -9,11 +9,11 @@
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Ln52;
+.field public final synthetic b:Lm52;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ln52;B)V
+.method public synthetic constructor <init>(Lm52;B)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lf52;->b:Ln52;
+    iput-object p1, p0, Lf52;->b:Lm52;
 
     .line 4
     .line 5
@@ -46,7 +46,7 @@
     const/4 v1, 0x0
 
     .line 4
-    iget-object p0, p0, Lf52;->b:Ln52;
+    iget-object p0, p0, Lf52;->b:Lm52;
 
     .line 5
     .line 6
@@ -58,20 +58,20 @@
     const/4 v0, 0x0
 
     .line 10
-    iput-boolean v0, p0, Ln52;->k0:Z
+    iput-boolean v0, p0, Lm52;->n0:Z
 
     .line 11
     .line 12
-    iget-object v1, p0, Ln52;->i0:Lt11;
+    iget-object v1, p0, Lm52;->l0:Li21;
 
     .line 13
     .line 14
-    invoke-virtual {v1, v0}, Lt11;->c(Z)V
+    invoke-virtual {v1, v0}, Li21;->c(Z)V
 
     .line 15
     .line 16
     .line 17
-    invoke-virtual {p0}, Ln52;->a()Z
+    invoke-virtual {p0}, Lm52;->a()Z
 
     .line 18
     .line 19
@@ -83,7 +83,7 @@
 
     .line 22
     .line 23
-    invoke-virtual {p0}, Ln52;->f()V
+    invoke-virtual {p0}, Lm52;->f()V
 
     .line 24
     .line 25
@@ -93,7 +93,7 @@
 
     .line 27
     :pswitch_0
-    iget-object v0, p0, Ln52;->w:Ljava/util/concurrent/atomic/AtomicReference;
+    iget-object v0, p0, Lm52;->w:Ljava/util/concurrent/atomic/AtomicReference;
 
     .line 28
     .line 29
@@ -105,7 +105,7 @@
     move-result-object v2
 
     .line 33
-    check-cast v2, Loia;
+    check-cast v2, Ldja;
 
     .line 34
     .line 35
@@ -123,7 +123,7 @@
     .line 41
     .line 42
     .line 43
-    iget-boolean v0, p0, Ln52;->b:Z
+    iget-boolean v0, p0, Lm52;->b:Z
 
     .line 44
     .line 45
@@ -144,7 +144,7 @@
 
     .line 52
     :pswitch_1
-    iget-object v0, p0, Ln52;->n:Ljava/util/concurrent/atomic/AtomicReference;
+    iget-object v0, p0, Lm52;->n:Ljava/util/concurrent/atomic/AtomicReference;
 
     .line 53
     .line 54
@@ -156,7 +156,7 @@
     move-result-object v2
 
     .line 58
-    check-cast v2, Loia;
+    check-cast v2, Ldja;
 
     .line 59
     .line 60

@@ -1,16 +1,55 @@
 package p000;
 
-import java.util.ArrayList;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public interface y3b {
-    /* renamed from: e */
-    void mo6530e(ArrayList arrayList);
+public final /* synthetic */ class y3b implements Runnable {
 
-    /* renamed from: g */
-    void mo6531g(long j, long j2, boolean z);
+    /* renamed from: a */
+    public final /* synthetic */ byte f88297a;
 
-    /* renamed from: i */
-    void mo6532i();
+    /* renamed from: b */
+    public final /* synthetic */ r4b f88298b;
+
+    /* renamed from: c */
+    public final /* synthetic */ iq2 f88299c;
+
+    public /* synthetic */ y3b(r4b r4bVar, iq2 iq2Var, byte b) {
+        this.f88297a = b;
+        this.f88298b = r4bVar;
+        this.f88299c = iq2Var;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        Runnable runnable;
+        byte b = this.f88297a;
+        iq2 iq2Var = this.f88299c;
+        r4b r4bVar = this.f88298b;
+        switch (b) {
+            case 0:
+                if (!r4bVar.f64748i) {
+                    r4bVar.f64745f = iq2Var;
+                    r4bVar.m25367a();
+                    Runnable runnable2 = r4bVar.f64744e;
+                    if (runnable2 != null) {
+                        runnable2.run();
+                        break;
+                    }
+                }
+                break;
+            default:
+                if (iq2Var != null) {
+                    r4b.f64726M = r4bVar.f64741b;
+                    r4b.f64727N = iq2Var;
+                }
+                if (!r4bVar.f64748i) {
+                    r4bVar.f64745f = iq2Var;
+                    if (iq2Var != null && (runnable = r4bVar.f64744e) != null) {
+                        runnable.run();
+                        break;
+                    }
+                }
+                break;
+        }
+    }
 }

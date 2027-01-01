@@ -1,55 +1,89 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.view.View;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class h36 extends AbstractC1672w1 {
+public final class h36 {
 
     /* renamed from: a */
-    public final f36 f25754a;
+    public lp2 f25497a;
 
     /* renamed from: b */
-    public boolean f25755b;
+    public int f25498b;
 
     /* renamed from: c */
-    public int f25756c;
+    public int f25499c;
 
-    public h36(f36 f36Var) {
-        this.f25754a = f36Var;
-    }
+    /* renamed from: d */
+    public boolean f25500d;
 
-    @Override // p000.AbstractC1672w1
-    /* renamed from: b */
-    public final boolean mo10067b(nh0 nh0Var) {
-        if (!(nh0Var instanceof m36)) {
-            return false;
-        }
-        if (this.f25755b && this.f25756c == 1) {
-            this.f25755b = false;
-        }
-        return true;
-    }
-
-    @Override // p000.AbstractC1672w1
     /* renamed from: e */
-    public final nh0 mo2605e() {
-        return this.f25754a;
+    public boolean f25501e;
+
+    /* renamed from: a */
+    public final void m10036a() {
+        boolean z = this.f25500d;
+        lp2 lp2Var = this.f25497a;
+        this.f25499c = z ? lp2Var.mo15815f() : lp2Var.mo15819j();
     }
 
-    @Override // p000.AbstractC1672w1
-    /* renamed from: f */
-    public final boolean mo10068f() {
-        return true;
-    }
-
-    @Override // p000.AbstractC1672w1
-    /* renamed from: h */
-    public final ai2 mo2607h(al3 al3Var) {
-        if (al3Var.f2282h) {
-            this.f25755b = true;
-            this.f25756c = 0;
-        } else if (this.f25755b) {
-            this.f25756c++;
+    /* renamed from: b */
+    public final void m10037b(int i, View view) {
+        lp2 lp2Var = this.f25497a;
+        int mo15820k = Integer.MIN_VALUE == lp2Var.f41215a ? 0 : lp2Var.mo15820k() - lp2Var.f41215a;
+        if (mo15820k >= 0) {
+            boolean z = this.f25500d;
+            lp2 lp2Var2 = this.f25497a;
+            if (z) {
+                int mo15810a = lp2Var2.mo15810a(view);
+                lp2 lp2Var3 = this.f25497a;
+                this.f25499c = (Integer.MIN_VALUE != lp2Var3.f41215a ? lp2Var3.mo15820k() - lp2Var3.f41215a : 0) + mo15810a;
+            } else {
+                this.f25499c = lp2Var2.mo15813d(view);
+            }
+            this.f25498b = i;
+            return;
         }
-        return ai2.m1020a(al3Var.f2276b);
+        this.f25498b = i;
+        boolean z2 = this.f25500d;
+        lp2 lp2Var4 = this.f25497a;
+        if (!z2) {
+            int mo15813d = lp2Var4.mo15813d(view);
+            int mo15819j = mo15813d - this.f25497a.mo15819j();
+            this.f25499c = mo15813d;
+            if (mo15819j > 0) {
+                int mo15815f = (this.f25497a.mo15815f() - Math.min(0, (this.f25497a.mo15815f() - mo15820k) - this.f25497a.mo15810a(view))) - (this.f25497a.mo15811b(view) + mo15813d);
+                if (mo15815f < 0) {
+                    this.f25499c -= Math.min(mo15819j, -mo15815f);
+                    return;
+                }
+                return;
+            }
+            return;
+        }
+        int mo15815f2 = (lp2Var4.mo15815f() - mo15820k) - this.f25497a.mo15810a(view);
+        this.f25499c = this.f25497a.mo15815f() - mo15815f2;
+        if (mo15815f2 > 0) {
+            int mo15811b = this.f25499c - this.f25497a.mo15811b(view);
+            int mo15819j2 = this.f25497a.mo15819j();
+            int min = mo15811b - (Math.min(this.f25497a.mo15813d(view) - mo15819j2, 0) + mo15819j2);
+            if (min < 0) {
+                this.f25499c = Math.min(mo15815f2, -min) + this.f25499c;
+            }
+        }
+    }
+
+    /* renamed from: c */
+    public final void m10038c() {
+        this.f25498b = -1;
+        this.f25499c = TLObject.FLAG_31;
+        this.f25500d = false;
+        this.f25501e = false;
+    }
+
+    public final String toString() {
+        return "AnchorInfo{mPosition=" + this.f25498b + ", mCoordinate=" + this.f25499c + ", mLayoutFromEnd=" + this.f25500d + ", mValid=" + this.f25501e + '}';
     }
 }

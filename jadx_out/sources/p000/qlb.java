@@ -1,95 +1,48 @@
 package p000;
 
-import org.telegram.tgnet.RequestDelegate;
+import org.telegram.tgnet.InputSerializedData;
 import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class qlb implements RequestDelegate {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class qlb extends plb {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f60185a;
+    public final /* synthetic */ byte f63365a;
 
-    /* renamed from: b */
-    public final /* synthetic */ wmb f60186b;
-
-    public /* synthetic */ qlb(wmb wmbVar, byte b) {
-        this.f60185a = b;
-        this.f60186b = wmbVar;
+    public /* synthetic */ qlb(byte b) {
+        this.f63365a = b;
     }
 
-    @Override // org.telegram.tgnet.RequestDelegate
-    public final void run(final TLObject tLObject, TLRPC.TL_error tL_error) {
-        byte b = this.f60185a;
-        final wmb wmbVar = this.f60186b;
-        switch (b) {
+    @Override // p000.plb, org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        switch (this.f63365a) {
             case 0:
-                wmbVar.getClass();
-                final byte b2 = 1;
-                AbstractC1097nl.m16739e3(new Runnable() { // from class: plb
-                    @Override // java.lang.Runnable
-                    public final void run() {
-                        byte b3 = b2;
-                        TLObject tLObject2 = tLObject;
-                        wmb wmbVar2 = wmbVar;
-                        switch (b3) {
-                            case 0:
-                                wmbVar2.m29665a1(tLObject2);
-                                break;
-                            default:
-                                wmbVar2.getClass();
-                                if (tLObject2 instanceof TLRPC.TL_wallPaper) {
-                                    TLRPC.TL_wallPaper tL_wallPaper = (TLRPC.TL_wallPaper) tLObject2;
-                                    if (tL_wallPaper.pattern) {
-                                        wmbVar2.f80966Y0 = tL_wallPaper;
-                                        wmbVar2.m29671g1(false);
-                                        wmbVar2.m29679o1();
-                                        wmbVar2.f80960W0.add(0, wmbVar2.f80966Y0);
-                                        umb umbVar = wmbVar2.f80948S0;
-                                        if (umbVar != null) {
-                                            umbVar.mo2207f();
-                                            break;
-                                        }
-                                    }
-                                }
-                                break;
-                        }
-                    }
-                });
+                int readInt32 = inputSerializedData.readInt32(z) & (-1025);
+                this.flags = readInt32;
+                this.broadcast = TLObject.hasFlag(readInt32, 32);
+                this.megagroup = TLObject.hasFlag(this.flags, 256);
+                this.f37727id = inputSerializedData.readInt32(z);
+                this.access_hash = inputSerializedData.readInt64(z);
+                this.title = inputSerializedData.readString(z);
+                if (TLObject.hasFlag(this.flags, 65536)) {
+                    this.until_date = inputSerializedData.readInt32(z);
+                    break;
+                }
+                break;
+            case 1:
+                this.f37727id = inputSerializedData.readInt32(z);
+                this.access_hash = inputSerializedData.readInt64(z);
+                this.title = inputSerializedData.readString(z);
                 break;
             default:
-                final byte b3 = 0;
-                AbstractC1097nl.m16739e3(new Runnable() { // from class: plb
-                    @Override // java.lang.Runnable
-                    public final void run() {
-                        byte b32 = b3;
-                        TLObject tLObject2 = tLObject;
-                        wmb wmbVar2 = wmbVar;
-                        switch (b32) {
-                            case 0:
-                                wmbVar2.m29665a1(tLObject2);
-                                break;
-                            default:
-                                wmbVar2.getClass();
-                                if (tLObject2 instanceof TLRPC.TL_wallPaper) {
-                                    TLRPC.TL_wallPaper tL_wallPaper = (TLRPC.TL_wallPaper) tLObject2;
-                                    if (tL_wallPaper.pattern) {
-                                        wmbVar2.f80966Y0 = tL_wallPaper;
-                                        wmbVar2.m29671g1(false);
-                                        wmbVar2.m29679o1();
-                                        wmbVar2.f80960W0.add(0, wmbVar2.f80966Y0);
-                                        umb umbVar = wmbVar2.f80948S0;
-                                        if (umbVar != null) {
-                                            umbVar.mo2207f();
-                                            break;
-                                        }
-                                    }
-                                }
-                                break;
-                        }
-                    }
-                });
+                int readInt322 = inputSerializedData.readInt32(z) & (-66561);
+                this.flags = readInt322;
+                this.broadcast = TLObject.hasFlag(readInt322, 32);
+                this.megagroup = TLObject.hasFlag(this.flags, 256);
+                this.f37727id = inputSerializedData.readInt32(z);
+                this.access_hash = inputSerializedData.readInt64(z);
+                this.title = inputSerializedData.readString(z);
                 break;
         }
     }

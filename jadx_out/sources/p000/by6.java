@@ -1,147 +1,146 @@
 package p000;
 
 import android.content.Context;
-import android.view.MotionEvent;
-import android.view.View;
-import org.telegram.tgnet.TLObject;
+import android.database.Cursor;
+import android.net.Uri;
+import android.os.Build;
+import android.provider.MediaStore;
+import android.text.TextUtils;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.HashMap;
+import java.util.TreeSet;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class by6 extends h49 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class by6 {
 
-    /* renamed from: g3 */
-    public boolean f7166g3;
+    /* renamed from: a */
+    public final Context f6824a;
 
-    /* renamed from: h3 */
-    public boolean f7167h3;
+    /* renamed from: b */
+    public final String f6825b;
 
-    /* renamed from: i3 */
-    public int f7168i3;
-
-    /* renamed from: j3 */
-    public int f7169j3;
-
-    /* renamed from: k3 */
-    public final /* synthetic */ cy6 f7170k3;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public by6(cy6 cy6Var, Context context, ckb ckbVar) {
-        super(context, ckbVar);
-        this.f7170k3 = cy6Var;
-        setOnScrollListener(new yl2(this, (byte) 25));
-        m1576i(new ay6(this));
+    public by6(Context context) {
+        this.f6825b = Build.VERSION.SDK_INT > 28 ? "date_modified" : "datetaken";
+        this.f6824a = context;
     }
 
-    @Override // androidx.recyclerview.widget.RecyclerView
-    /* renamed from: o0 */
-    public final void mo1588o0(int i) {
-        cy6 cy6Var = this.f7170k3;
-        cy6Var.invalidate();
-        cy6Var.m4717b();
+    /* renamed from: a */
+    public final long[] m2957a(Uri uri, boolean z) {
+        Cursor query = this.f6824a.getContentResolver().query(uri, new String[]{"_id"}, "_data IS NOT NULL AND _data != ''", null, null);
+        try {
+            if (query == null) {
+                throw new IllegalStateException("MediaStore returned no cursor for " + uri);
+            }
+            int count = query.getCount();
+            long[] jArr = new long[count];
+            int i = 0;
+            while (query.moveToNext() && i < count) {
+                int i2 = i + 1;
+                jArr[i] = (z ? 4294967296L : 0L) | (query.getInt(0) & 4294967295L);
+                i = i2;
+            }
+            if (i != count) {
+                jArr = Arrays.copyOf(jArr, i);
+            }
+            query.close();
+            return jArr;
+        } catch (Throwable th) {
+            if (query == null) {
+                throw th;
+            }
+            try {
+                query.close();
+                throw th;
+            } catch (Throwable th2) {
+                th.addSuppressed(th2);
+                throw th;
+            }
+        }
     }
 
-    @Override // p000.h49, androidx.recyclerview.widget.RecyclerView, android.view.ViewGroup
-    public final boolean onInterceptTouchEvent(MotionEvent motionEvent) {
-        cy6 cy6Var = this.f7170k3;
-        sx6 sx6Var = cy6Var.f10535f;
-        fs7 fs7Var = cy6Var.f10534e;
-        boolean z = cy6Var.f10532c.f7366t;
-        boolean z2 = this.f7167h3;
-        if (!z ? z2 || fs7Var == null || fs7Var.f19567e == null || !fs7Var.f19568f || motionEvent.getY() >= fs7Var.f19567e.getBottom() : z2 || fs7Var == null || fs7Var.f19567e == null || !fs7Var.f19568f || motionEvent.getY() <= fs7Var.f19567e.getTop()) {
-            boolean z3 = !this.f7166g3 && bu2.m3254e().m3261h(motionEvent, cy6Var.f10531b, null, this.f25944o2);
-            if (((sx6Var.m25010N() && motionEvent.getAction() == 0) || motionEvent.getAction() == 2) && sx6Var.m25010N()) {
-                if (sx6Var.f67987o0 == null) {
-                    pv3 pv3Var = new pv3(sx6Var, sx6Var.f67975f, sx6Var.f67985n, sx6Var.f67990r, (byte) 1);
-                    sx6Var.f67987o0 = pv3Var;
-                    pv3Var.m22186a();
+    /* renamed from: b */
+    public final iq2 m2958b(String str, String[] strArr) {
+        ArrayList arrayList = new ArrayList();
+        ArrayList arrayList2 = new ArrayList();
+        HashMap hashMap = new HashMap();
+        m2959c(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, false, str, strArr, arrayList, hashMap);
+        m2959c(MediaStore.Video.Media.EXTERNAL_CONTENT_URI, true, str, strArr, arrayList2, hashMap);
+        return new iq2(arrayList.toArray(new zq4[0]), arrayList2.toArray(new zq4[0]), (Object) hashMap, (byte) 10);
+    }
+
+    /* renamed from: c */
+    public final void m2959c(Uri uri, boolean z, String str, String[] strArr, ArrayList arrayList, HashMap hashMap) {
+        int i;
+        int i2;
+        int i3;
+        String str2 = this.f6825b;
+        int i4 = 8;
+        int i5 = 7;
+        int i6 = 6;
+        int i7 = 4;
+        int i8 = 2;
+        int i9 = 5;
+        Cursor query = this.f6824a.getContentResolver().query(uri, z ? new String[]{"_id", "bucket_id", "bucket_display_name", "_data", str2, "duration", "width", "height", "_size"} : new String[]{"_id", "bucket_id", "bucket_display_name", "_data", str2, "orientation", "width", "height", "_size"}, str, strArr, str2.concat(" DESC"));
+        try {
+            if (query == null) {
+                throw new IllegalStateException("MediaStore returned no cursor for " + uri);
+            }
+            arrayList.ensureCapacity(arrayList.size() + query.getCount());
+            while (query.moveToNext()) {
+                String string = query.getString(3);
+                if (!TextUtils.isEmpty(string)) {
+                    int i10 = query.getInt(1);
+                    if (hashMap.containsKey(Integer.valueOf(i10))) {
+                        i = i8;
+                    } else {
+                        i = i8;
+                        hashMap.put(Integer.valueOf(i10), query.getString(i));
+                    }
+                    int i11 = query.getInt(0);
+                    int i12 = i7;
+                    long j = query.getLong(i12);
+                    if (z) {
+                        i3 = 0;
+                        i2 = i9;
+                    } else {
+                        i2 = i9;
+                        i3 = query.getInt(i2);
+                    }
+                    int i13 = i6;
+                    int i14 = i5;
+                    int i15 = i4;
+                    arrayList.add(new zq4(i11, i10, i3, z ? (int) (query.getLong(i2) / 1000) : 0, query.getInt(i13), query.getInt(i14), j, query.getLong(i15), string, z));
+                    i7 = i12;
+                    i8 = i;
+                    i9 = i2;
+                    i6 = i13;
+                    i5 = i14;
+                    i4 = i15;
                 }
-                sx6Var.f67987o0.m22187b();
             }
-            if (super.onInterceptTouchEvent(motionEvent) || z3) {
-                return true;
-            }
+            query.close();
+        } finally {
         }
-        return false;
     }
 
-    @Override // p000.h49, androidx.recyclerview.widget.RecyclerView, android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
-        int i5;
-        int i6 = i3 - i;
-        int i7 = i4 - i2;
-        cy6 cy6Var = this.f7170k3;
-        boolean m4722g = cy6Var.m4722g();
-        c16 currentLayoutManager = cy6Var.getCurrentLayoutManager();
-        int m3464K0 = m4722g ? currentLayoutManager.m3464K0() : currentLayoutManager.m3466M0();
-        View m26333m = currentLayoutManager.m26333m(m3464K0);
-        if (m26333m != null) {
-            i5 = m26333m.getTop() - (m4722g ? 0 : this.f7169j3 - i7);
-        } else {
-            i5 = 0;
+    /* renamed from: d */
+    public final g84 m2960d() {
+        if (Build.VERSION.SDK_INT < 30) {
+            return null;
         }
-        super.onLayout(z, i, i2, i3, i4);
-        if (cy6Var.f10517J) {
-            cy6Var.f10516I = true;
-            currentLayoutManager.mo3493g1(0, 100000);
-            super.onLayout(false, i, i2, i3, i4);
-            cy6Var.f10516I = false;
-            cy6Var.f10517J = false;
-        } else if (m3464K0 != -1 && i6 == this.f7168i3 && i7 - this.f7169j3 != 0) {
-            cy6Var.f10516I = true;
-            currentLayoutManager.mo3495h1(m3464K0, i5, false);
-            super.onLayout(false, i, i2, i3, i4);
-            cy6Var.f10516I = false;
+        Context context = this.f6824a;
+        TreeSet treeSet = new TreeSet(MediaStore.getExternalVolumeNames(context));
+        if (treeSet.size() != 1) {
+            return null;
         }
-        this.f7169j3 = i7;
-        this.f7168i3 = i6;
-    }
-
-    @Override // p000.h49, androidx.recyclerview.widget.RecyclerView, android.view.View
-    public final void onMeasure(int i, int i2) {
-        int size = View.MeasureSpec.getSize(i2);
-        cy6 cy6Var = this.f7170k3;
-        fs7 fs7Var = cy6Var.f10534e;
-        if (fs7Var != null) {
-            fs7Var.f19566d = Integer.valueOf(size);
-            C1495rb c1495rb = fs7Var.f19567e;
-            if (c1495rb != null) {
-                c1495rb.requestLayout();
-            }
-        }
-        float min = (int) Math.min(AbstractC1097nl.m16645M(126.0f), AbstractC1097nl.f46119q.y * 0.22f);
-        cy6Var.f10540w = min;
-        super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(size + ((int) min), TLObject.FLAG_30));
-    }
-
-    @Override // p000.h49, androidx.recyclerview.widget.RecyclerView, android.view.View
-    public final boolean onTouchEvent(MotionEvent motionEvent) {
-        cy6 cy6Var = this.f7170k3;
-        fs7 fs7Var = cy6Var.f10534e;
-        boolean z = cy6Var.f10532c.f7366t;
-        boolean z2 = this.f7167h3;
-        if (z) {
-            if (!z2 && fs7Var != null && fs7Var.f19567e != null && fs7Var.f19568f && motionEvent.getY() > fs7Var.f19567e.getTop()) {
-                return false;
-            }
-        } else if (!z2 && fs7Var != null && fs7Var.f19567e != null && fs7Var.f19568f && motionEvent.getY() < fs7Var.f19567e.getBottom()) {
-            return false;
-        }
-        return super.onTouchEvent(motionEvent);
-    }
-
-    @Override // p000.h49, androidx.recyclerview.widget.RecyclerView, android.view.View, android.view.ViewParent
-    public final void requestLayout() {
-        if (this.f7170k3.f10516I) {
-            return;
-        }
-        super.requestLayout();
-    }
-
-    @Override // p000.h49, android.view.View
-    public void setTranslationY(float f) {
-        super.setTranslationY(f);
-        cy6 cy6Var = this.f7170k3;
-        cy6Var.invalidate();
-        cy6Var.m4717b();
+        String str = (String) treeSet.iterator().next();
+        String str2 = str + ":" + MediaStore.getVersion(context, str);
+        long generation = MediaStore.getGeneration(context, str);
+        g84 g84Var = new g84();
+        g84Var.f20623a = str2;
+        g84Var.f20624b = generation;
+        return g84Var;
     }
 }

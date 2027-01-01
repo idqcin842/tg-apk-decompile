@@ -1,211 +1,146 @@
-.class public abstract Life;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final enum Life;
+.super Lmge;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # direct methods
-.method public static a(Ljava/lang/String;Z)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 2
 
     .line 1
-    if-eqz p1, :cond_0
+    const-string v0, "MarkupDeclarationOpen"
 
     .line 2
     .line 3
-    return-void
+    const/16 v1, 0x2b
 
     .line 4
-    :cond_0
-    const/4 p1, 0x0
-
     .line 5
-    invoke-static {p0, p1}, Lvv7;->a(Ljava/lang/String;Ljava/lang/Exception;)Lvv7;
+    invoke-direct {p0, v0, v1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 6
     .line 7
     .line 8
-    move-result-object p0
-
-    .line 9
-    throw p0
+    return-void
 .end method
 
-.method public static b(I)I
+
+# virtual methods
+.method public final c(Lwde;Lqh1;)V
     .locals 1
 
     .line 1
-    const/16 v0, 0x14
+    const-string v0, "--"
 
     .line 2
     .line 3
-    if-eq p0, v0, :cond_1
+    invoke-virtual {p2, v0}, Lqh1;->k(Ljava/lang/String;)Z
 
     .line 4
     .line 5
-    const/16 v0, 0x1e
-
     .line 6
+    move-result v0
+
     .line 7
-    if-eq p0, v0, :cond_0
+    if-eqz v0, :cond_0
 
     .line 8
     .line 9
-    packed-switch p0, :pswitch_data_0
+    iget-object p0, p1, Lwde;->n:Lmde;
 
     .line 10
     .line 11
-    .line 12
-    packed-switch p0, :pswitch_data_1
+    invoke-virtual {p0}, Lmde;->s()Lkt5;
 
+    .line 12
     .line 13
     .line 14
-    .line 15
-    const p0, -0x7fffffff
+    sget-object p0, Lmge;->l0:Ljfe;
 
+    .line 15
     .line 16
+    iput-object p0, p1, Lwde;->c:Lmge;
+
     .line 17
     .line 18
-    return p0
+    return-void
 
     .line 19
-    :pswitch_0
-    const p0, 0x52080
+    :cond_0
+    const-string v0, "DOCTYPE"
 
     .line 20
     .line 21
+    invoke-virtual {p2, v0}, Lqh1;->l(Ljava/lang/String;)Z
+
     .line 22
-    return p0
-
     .line 23
-    :pswitch_1
-    const p0, 0x3e800
-
     .line 24
-    .line 25
-    .line 26
-    return p0
+    move-result v0
 
+    .line 25
+    if-eqz v0, :cond_1
+
+    .line 26
     .line 27
-    :pswitch_2
-    const/16 p0, 0x1f40
+    sget-object p0, Lmge;->r0:Lqfe;
 
     .line 28
     .line 29
-    return p0
+    iput-object p0, p1, Lwde;->c:Lmge;
 
     .line 30
-    :pswitch_3
-    const p0, 0x2ebae4
-
     .line 31
-    .line 32
-    .line 33
-    return p0
+    return-void
 
+    .line 32
+    :cond_1
+    const-string v0, "[CDATA["
+
+    .line 33
     .line 34
-    :pswitch_4
-    const/16 p0, 0x1b58
+    invoke-virtual {p2, v0}, Lqh1;->k(Ljava/lang/String;)Z
 
     .line 35
     .line 36
-    return p0
-
     .line 37
-    :pswitch_5
-    const/16 p0, 0x3e80
+    move-result p2
 
     .line 38
-    .line 39
-    return p0
+    if-eqz p2, :cond_2
 
+    .line 39
     .line 40
-    :pswitch_6
-    const p0, 0x186a0
+    invoke-virtual {p1}, Lwde;->e()V
 
     .line 41
     .line 42
     .line 43
-    return p0
+    sget-object p0, Lmge;->H0:Lhge;
 
     .line 44
-    :pswitch_7
-    const p0, 0x9c40
-
     .line 45
+    iput-object p0, p1, Lwde;->c:Lmge;
+
     .line 46
     .line 47
-    return p0
+    return-void
 
     .line 48
-    :pswitch_8
-    const p0, 0x2ee00
+    :cond_2
+    invoke-virtual {p1, p0}, Lwde;->m(Lmge;)V
 
     .line 49
     .line 50
     .line 51
-    return p0
+    sget-object p0, Lmge;->j0:Lhfe;
 
     .line 52
-    :pswitch_9
-    const p0, 0xbb800
-
     .line 53
+    invoke-virtual {p1, p0}, Lwde;->a(Lmge;)V
+
     .line 54
     .line 55
-    return p0
-
     .line 56
-    :pswitch_a
-    const p0, 0x13880
-
-    .line 57
-    .line 58
-    .line 59
-    return p0
-
-    .line 60
-    :cond_0
-    :pswitch_b
-    const p0, 0x225510
-
-    .line 61
-    .line 62
-    .line 63
-    return p0
-
-    .line 64
-    :cond_1
-    const p0, 0xf906
-
-    .line 65
-    .line 66
-    .line 67
-    return p0
-
-    .line 68
-    nop
-
-    .line 69
-    :pswitch_data_0
-    .packed-switch 0x5
-        :pswitch_a
-        :pswitch_9
-        :pswitch_8
-        :pswitch_b
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-    .end packed-switch
-
-    .line 70
-    .line 71
-    :pswitch_data_1
-    .packed-switch 0xe
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-        :pswitch_9
-    .end packed-switch
+    return-void
 .end method

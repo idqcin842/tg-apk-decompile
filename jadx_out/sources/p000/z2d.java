@@ -1,25 +1,29 @@
 package p000;
 
-import java.lang.ref.WeakReference;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class z2d extends hye {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class z2d extends TLObject {
+    public ArrayList<qac> result;
 
-    /* renamed from: a */
-    public final WeakReference f88920a;
-
-    public z2d(a3d a3dVar) {
-        this.f88920a = new WeakReference(a3dVar);
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.translatedRichMessage";
     }
 
-    @Override // p000.hye
-    /* renamed from: a */
-    public final void mo11188a() {
-        a3d a3dVar = (a3d) this.f88920a.get();
-        if (a3dVar == null) {
-            return;
-        }
-        a3dVar.m194g();
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.result = Vector.deserialize(inputSerializedData, new vyc((byte) 17), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1107532175);
+        Vector.serialize(outputSerializedData, this.result);
     }
 }

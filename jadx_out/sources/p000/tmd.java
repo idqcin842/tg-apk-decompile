@@ -1,45 +1,35 @@
 package p000;
 
-import java.io.Serializable;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class tmd extends vld implements Serializable {
+public final class tmd extends TLMethod {
+    private int flags;
+    public gub parent_peer;
 
-    /* renamed from: a */
-    public final vld f70878a;
-
-    public tmd(vld vldVar) {
-        this.f70878a = vldVar;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return Vector.TLDeserialize(inputSerializedData, i, z, new n3c((byte) 15));
     }
 
-    @Override // p000.vld
-    /* renamed from: a */
-    public final vld mo17830a() {
-        return this.f70878a;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.getDialogUnreadMarks";
     }
 
-    @Override // java.util.Comparator
-    public final int compare(Object obj, Object obj2) {
-        return this.f70878a.compare(obj2, obj);
-    }
-
-    @Override // java.util.Comparator
-    public final boolean equals(Object obj) {
-        if (obj == this) {
-            return true;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(555754018);
+        int flag = TLObject.setFlag(this.flags, 1, this.parent_peer != null);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.parent_peer.serializeToStream(outputSerializedData);
         }
-        if (obj instanceof tmd) {
-            return this.f70878a.equals(((tmd) obj).f70878a);
-        }
-        return false;
-    }
-
-    public final int hashCode() {
-        return -this.f70878a.hashCode();
-    }
-
-    public final String toString() {
-        return this.f70878a.toString().concat(".reverse()");
     }
 }

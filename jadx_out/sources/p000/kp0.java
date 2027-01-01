@@ -1,79 +1,145 @@
 package p000;
 
-import android.text.SpannableStringBuilder;
-import org.telegram.messenger.web.R;
+import android.hardware.Sensor;
+import android.hardware.SensorEvent;
+import android.hardware.SensorEventListener;
+import org.json.JSONObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class kp0 implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class kp0 implements SensorEventListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f37313a;
+    public final /* synthetic */ byte f38348a;
 
     /* renamed from: b */
-    public final /* synthetic */ yp0 f37314b;
+    public long f38349b;
 
-    public /* synthetic */ kp0(yp0 yp0Var, byte b) {
-        this.f37313a = b;
-        this.f37314b = yp0Var;
+    /* renamed from: c */
+    public float[] f38350c;
+
+    /* renamed from: d */
+    public final /* synthetic */ op0 f38351d;
+
+    public kp0(op0 op0Var, byte b) {
+        this.f38348a = b;
+        switch (b) {
+            case 1:
+                this.f38351d = op0Var;
+                this.f38350c = new float[3];
+                break;
+            default:
+                this.f38351d = op0Var;
+                break;
+        }
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f37313a;
-        yp0 yp0Var = this.f37314b;
+    /* renamed from: c */
+    public final void m14718c() {
+        byte b = this.f38348a;
+        op0 op0Var = this.f38351d;
         switch (b) {
             case 0:
-                kp0 kp0Var = yp0Var.f87909t0;
-                int currentTime = yp0Var.getConnectionsManager().getCurrentTime();
-                yp0Var.f87883b0.setEnabled(yp0Var.f87879Z > 0 || yp0Var.f87870Q > currentTime);
-                int i = yp0Var.f87870Q;
-                C1534sb c1534sb = yp0Var.f87883b0;
-                if (currentTime >= i) {
-                    c1534sb.m128g(null, true);
-                    yp0Var.f87883b0.m130i(uva.m27123Z0(false, yp0Var.f87878Y ? s76.m24195M0(2131752943, null) : s76.m24184H(' ', "BotStarsButtonWithdrawShort", (int) yp0Var.f87879Z), yp0Var.f87887d0), true, true);
-                    break;
-                } else {
-                    c1534sb.m130i(s76.m24195M0(2131752942, null), true, true);
-                    if (yp0Var.f87908s0 == null) {
-                        yp0Var.f87908s0 = new SpannableStringBuilder("l");
-                        gk2 gk2Var = new gk2(R.drawable.mini_switch_lock, 0);
-                        gk2Var.f23021n = 1;
-                        yp0Var.f87908s0.setSpan(gk2Var, 0, 1, 33);
+                if (op0Var.f51437k != null && this.f38350c != null) {
+                    this.f38349b = System.currentTimeMillis();
+                    try {
+                        JSONObject jSONObject = new JSONObject();
+                        jSONObject.put("x", -this.f38350c[0]);
+                        jSONObject.put("y", -this.f38350c[1]);
+                        jSONObject.put("z", -this.f38350c[2]);
+                        op0Var.f51437k.m1536c("window.Telegram.WebView.receiveEvent('accelerometer_changed', " + jSONObject + ");");
+                        break;
+                    } catch (Exception unused) {
+                        return;
                     }
-                    SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder();
-                    spannableStringBuilder.append((CharSequence) yp0Var.f87908s0).append((CharSequence) yp0.m31797x0(yp0Var.f87870Q - currentTime));
-                    yp0Var.f87883b0.m128g(spannableStringBuilder, true);
-                    sz0 sz0Var = yp0Var.f87897k0;
-                    if (sz0Var != null) {
-                        wy0 wy0Var = sz0Var.f68756e;
-                        if ((wy0Var instanceof zy0) && wy0Var.isAttachedToWindow()) {
-                            ug9.m26557q(null, null, 2131752926, new Object[]{yp0.m31797x0(yp0Var.f87870Q - currentTime)}, ((zy0) yp0Var.f87897k0.f68756e).f91734b);
-                        }
+                }
+                break;
+            default:
+                float[] fArr = this.f38350c;
+                if (op0Var.f51437k != null) {
+                    this.f38349b = System.currentTimeMillis();
+                    try {
+                        JSONObject jSONObject2 = new JSONObject();
+                        jSONObject2.put("x", fArr[0]);
+                        jSONObject2.put("y", fArr[1]);
+                        jSONObject2.put("z", fArr[2]);
+                        op0Var.f51437k.m1536c("window.Telegram.WebView.receiveEvent('gyroscope_changed', " + jSONObject2 + ");");
+                    } catch (Exception unused2) {
                     }
-                    AbstractC1097nl.m16800r(kp0Var);
-                    AbstractC1097nl.m16744f3(kp0Var, 1000L);
+                    fArr[0] = 0.0f;
+                    fArr[1] = 0.0f;
+                    fArr[2] = 0.0f;
                     break;
                 }
                 break;
-            case 1:
-                yp0Var.m31806u0();
-                break;
-            case 2:
-                kx0.m14490u(yp0Var.getParentActivity(), s76.m24195M0(2131752930, null));
-                break;
-            case 3:
-                yp0Var.m31804s0();
-                break;
-            case 4:
-                kx0.m14490u(yp0Var.getParentActivity(), s76.m24195M0(2131753006, null));
-                break;
-            case 5:
-                kx0.m14490u(yp0Var.getParentActivity(), s76.m24195M0(2131753026, null));
+        }
+    }
+
+    @Override // android.hardware.SensorEventListener
+    public final void onAccuracyChanged(Sensor sensor, int i) {
+        byte b = this.f38348a;
+    }
+
+    @Override // android.hardware.SensorEventListener
+    public final void onSensorChanged(SensorEvent sensorEvent) {
+        byte b = this.f38348a;
+        op0 op0Var = this.f38351d;
+        switch (b) {
+            case 0:
+                RunnableC1074mz runnableC1074mz = op0Var.f51439m;
+                if (runnableC1074mz != null) {
+                    AbstractC0361gm.m8955r(runnableC1074mz);
+                    op0Var.f51439m = null;
+                }
+                if (!op0Var.f51438l && op0Var.f51437k != null) {
+                    long currentTimeMillis = System.currentTimeMillis() - this.f38349b;
+                    this.f38350c = sensorEvent.values;
+                    long j = op0Var.f51429c;
+                    if (currentTimeMillis >= j) {
+                        m14718c();
+                        break;
+                    } else {
+                        RunnableC1074mz runnableC1074mz2 = new RunnableC1074mz(this, (byte) 27);
+                        op0Var.f51439m = runnableC1074mz2;
+                        AbstractC0361gm.m8914i3(runnableC1074mz2, j - currentTimeMillis);
+                        break;
+                    }
+                }
                 break;
             default:
-                yp0Var.f87885c0.setLoading(false);
+                RunnableC1074mz runnableC1074mz3 = op0Var.f51441o;
+                if (runnableC1074mz3 != null) {
+                    AbstractC0361gm.m8955r(runnableC1074mz3);
+                    op0Var.f51441o = null;
+                }
+                if (!op0Var.f51438l && op0Var.f51437k != null) {
+                    float[] fArr = this.f38350c;
+                    float f = fArr[0];
+                    float[] fArr2 = sensorEvent.values;
+                    fArr[0] = f + fArr2[0];
+                    fArr[1] = fArr[1] + fArr2[1];
+                    fArr[2] = fArr[2] + fArr2[2];
+                    long currentTimeMillis2 = System.currentTimeMillis() - this.f38349b;
+                    long j2 = op0Var.f51431e;
+                    if (currentTimeMillis2 >= j2) {
+                        m14718c();
+                        break;
+                    } else {
+                        RunnableC1074mz runnableC1074mz4 = new RunnableC1074mz(this, (byte) 28);
+                        op0Var.f51441o = runnableC1074mz4;
+                        AbstractC0361gm.m8914i3(runnableC1074mz4, j2 - currentTimeMillis2);
+                        break;
+                    }
+                }
                 break;
         }
+    }
+
+    /* renamed from: a */
+    private final void m14716a(Sensor sensor, int i) {
+    }
+
+    /* renamed from: b */
+    private final void m14717b(Sensor sensor, int i) {
     }
 }

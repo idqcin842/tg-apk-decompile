@@ -1,39 +1,20 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public enum gsb extends vsb {
-    public gsb() {
-        super("DoctypePublicIdentifier_singleQuoted", 57);
-    }
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-    @Override // p000.vsb
-    /* renamed from: c */
-    public final void mo1735c(fqb fqbVar, fh1 fh1Var) {
-        vpb vpbVar = fqbVar.f19384m;
-        char m7539d = fh1Var.m7539d();
-        if (m7539d == 0) {
-            fqbVar.m7779m(this);
-            vpbVar.f76626f.append((char) 65533);
-            return;
-        }
-        if (m7539d == '\'') {
-            fqbVar.f19374c = vsb.f77752w0;
-            return;
-        }
-        qqb qqbVar = vsb.f77719a;
-        if (m7539d == '>') {
-            fqbVar.m7779m(this);
-            fqbVar.m7776j();
-            fqbVar.f19374c = qqbVar;
-        } else {
-            if (m7539d != 65535) {
-                vpbVar.f76626f.append(m7539d);
-                return;
-            }
-            fqbVar.m7778l(this);
-            fqbVar.m7776j();
-            fqbVar.f19374c = qqbVar;
-        }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public abstract class gsb extends TLObject {
+
+    /* renamed from: id */
+    public long f23838id;
+    public String md5_checksum;
+    public String name;
+    public int parts;
+
+    /* renamed from: a */
+    public static gsb m9210a(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (gsb) TLObject.TLdeserialize("InputFile", i != -181407105 ? i != -95482955 ? i != 1658620744 ? null : new rsb() : new qsb() : new psb(), inputSerializedData, i, z);
     }
 }

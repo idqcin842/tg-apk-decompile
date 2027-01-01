@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLObject;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -139,36 +139,54 @@
         }
     .end annotation
 
+    .line 12
+    invoke-virtual {p0}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0, p1, p2, p3, p4}, Lorg/telegram/tgnet/TLObject;->TLdeserialize(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static TLdeserialize(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Lorg/telegram/tgnet/TLObject;",
+            ">(",
+            "Ljava/lang/String;",
+            "TT;",
+            "Lorg/telegram/tgnet/InputSerializedData;",
+            "IZ)TT;"
+        }
+    .end annotation
+
     .line 1
     if-nez p1, :cond_0
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Ljava/lang/Class;->getName()Ljava/lang/String;
+    invoke-static {p2, p0, p3, p4}, Lorg/telegram/tgnet/TLParseException;->doThrowOrLog(Lorg/telegram/tgnet/InputSerializedData;Ljava/lang/String;IZ)V
 
     .line 4
     .line 5
     .line 6
-    move-result-object p0
-
-    .line 7
-    invoke-static {p2, p0, p3, p4}, Lorg/telegram/tgnet/TLParseException;->doThrowOrLog(Lorg/telegram/tgnet/InputSerializedData;Ljava/lang/String;IZ)V
-
-    .line 8
-    .line 9
-    .line 10
     const/4 p0, 0x0
 
-    .line 11
+    .line 7
     return-object p0
 
-    .line 12
+    .line 8
     :cond_0
     invoke-virtual {p1, p2, p4}, Lorg/telegram/tgnet/TLObject;->readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
 
-    .line 13
-    .line 14
-    .line 15
+    .line 9
+    .line 10
+    .line 11
     return-object p1
 .end method
 
@@ -246,7 +264,7 @@
     move-result v1
 
     .line 31
-    invoke-interface {p1, p0, v1, v0}, Lorg/telegram/tgnet/Vector$TLDeserializer;->deserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+    invoke-interface {p1, p0, v1, v0}, Lorg/telegram/tgnet/Vector$TLDeserializer;->deserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Ljava/lang/Object;
 
     .line 32
     .line 33
@@ -254,6 +272,10 @@
     move-result-object p0
 
     .line 35
+    check-cast p0, Lorg/telegram/tgnet/TLObject;
+
+    .line 36
+    .line 37
     return-object p0
 .end method
 
@@ -261,7 +283,7 @@
     .locals 0
 
     .line 1
-    invoke-static {p0, p1}, Llod;->a(II)Z
+    invoke-static {p0, p1}, Ldfg;->a(II)Z
 
     .line 2
     .line 3
@@ -276,7 +298,7 @@
     .locals 0
 
     .line 1
-    invoke-static {p0, p1, p2}, Llod;->b(IIZ)I
+    invoke-static {p0, p1, p2}, Ldfg;->b(IIZ)I
 
     .line 2
     .line 3
@@ -289,21 +311,34 @@
 
 
 # virtual methods
-.method public deserializeResponse(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return-object p0
-.end method
-
 .method public freeResources()V
     .locals 0
 
     .line 1
     return-void
+.end method
+
+.method public getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    invoke-virtual {p0}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    return-object p0
 .end method
 
 .method public getObjectSize()I

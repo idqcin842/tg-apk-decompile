@@ -1,104 +1,463 @@
 .class public final Lsf7;
-.super La2a;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lqf7;
+.implements Loh7;
 
 
 # static fields
-.field public static final synthetic h:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+.field public static final h:Ls79;
 
-.field public static final synthetic i:J
+.field public static final n:Ls79;
 
 
 # instance fields
-.field private volatile synthetic owner$volatile:Ljava/lang/Object;
+.field public final a:Lv94;
+
+.field public final b:Lm7a;
+
+.field public final c:Lvf7;
+
+.field public final d:Ljava/util/ArrayList;
+
+.field public final e:Ljava/util/ArrayList;
+
+.field public f:I
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 3
+    .locals 11
 
     .line 1
-    const-class v0, Lsf7;
+    sget-object v0, Lkn5;->b:Lhk4;
 
     .line 2
     .line 3
-    const-class v1, Ljava/lang/Object;
+    const/16 v0, 0x8
 
     .line 4
     .line 5
-    const-string v2, "owner$volatile"
+    new-array v1, v0, [Ljava/lang/Object;
 
     .line 6
     .line 7
-    invoke-static {v0, v1, v2}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    const/4 v2, 0x0
 
     .line 8
+    const-string v3, "video/av01"
+
     .line 9
     .line 10
-    move-result-object v1
+    aput-object v3, v1, v2
 
     .line 11
-    sput-object v1, Lsf7;->h:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
     .line 12
+    const/4 v3, 0x1
+
     .line 13
-    sget-object v1, Lsx;->a:Lsun/misc/Unsafe;
+    const-string v4, "video/3gpp"
 
     .line 14
     .line 15
-    invoke-virtual {v0, v2}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
+    aput-object v4, v1, v3
 
     .line 16
     .line 17
+    const/4 v4, 0x2
+
     .line 18
-    move-result-object v0
+    const-string v5, "video/avc"
 
     .line 19
-    invoke-virtual {v1, v0}, Lsun/misc/Unsafe;->objectFieldOffset(Ljava/lang/reflect/Field;)J
-
     .line 20
+    aput-object v5, v1, v4
+
     .line 21
     .line 22
-    move-result-wide v0
+    const/4 v5, 0x3
 
     .line 23
-    sput-wide v0, Lsf7;->i:J
+    const-string v6, "video/hevc"
 
     .line 24
     .line 25
+    aput-object v6, v1, v5
+
+    .line 26
+    .line 27
+    const/4 v6, 0x4
+
+    .line 28
+    const-string v7, "video/mp4v-es"
+
+    .line 29
+    .line 30
+    aput-object v7, v1, v6
+
+    .line 31
+    .line 32
+    const/4 v7, 0x5
+
+    .line 33
+    const-string v8, "video/x-vnd.on2.vp9"
+
+    .line 34
+    .line 35
+    aput-object v8, v1, v7
+
+    .line 36
+    .line 37
+    const/4 v8, 0x6
+
+    .line 38
+    const-string v9, "video/apv"
+
+    .line 39
+    .line 40
+    aput-object v9, v1, v8
+
+    .line 41
+    .line 42
+    const/4 v9, 0x7
+
+    .line 43
+    const-string v10, "video/dolby-vision"
+
+    .line 44
+    .line 45
+    aput-object v10, v1, v9
+
+    .line 46
+    .line 47
+    invoke-static {v0, v1}, Lzfh;->a(I[Ljava/lang/Object;)V
+
+    .line 48
+    .line 49
+    .line 50
+    invoke-static {v0, v1}, Lkn5;->o(I[Ljava/lang/Object;)Ls79;
+
+    .line 51
+    .line 52
+    .line 53
+    move-result-object v0
+
+    .line 54
+    sput-object v0, Lsf7;->h:Ls79;
+
+    .line 55
+    .line 56
+    new-array v0, v9, [Ljava/lang/Object;
+
+    .line 57
+    .line 58
+    const-string v1, "audio/mp4a-latm"
+
+    .line 59
+    .line 60
+    aput-object v1, v0, v2
+
+    .line 61
+    .line 62
+    const-string v1, "audio/3gpp"
+
+    .line 63
+    .line 64
+    aput-object v1, v0, v3
+
+    .line 65
+    .line 66
+    const-string v1, "audio/amr-wb"
+
+    .line 67
+    .line 68
+    aput-object v1, v0, v4
+
+    .line 69
+    .line 70
+    const-string v1, "audio/opus"
+
+    .line 71
+    .line 72
+    aput-object v1, v0, v5
+
+    .line 73
+    .line 74
+    const-string v1, "audio/vorbis"
+
+    .line 75
+    .line 76
+    aput-object v1, v0, v6
+
+    .line 77
+    .line 78
+    const-string v1, "audio/raw"
+
+    .line 79
+    .line 80
+    aput-object v1, v0, v7
+
+    .line 81
+    .line 82
+    const-string v1, "audio/iamf"
+
+    .line 83
+    .line 84
+    aput-object v1, v0, v8
+
+    .line 85
+    .line 86
+    invoke-static {v9, v0}, Lzfh;->a(I[Ljava/lang/Object;)V
+
+    .line 87
+    .line 88
+    .line 89
+    invoke-static {v9, v0}, Lkn5;->o(I[Ljava/lang/Object;)Ls79;
+
+    .line 90
+    .line 91
+    .line 92
+    move-result-object v0
+
+    .line 93
+    sput-object v0, Lsf7;->n:Ls79;
+
+    .line 94
+    .line 95
     return-void
 .end method
 
-.method public constructor <init>()V
-    .locals 1
+.method public constructor <init>(Lv94;)V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, La2a;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    sget-object v0, Lacd;->a:Lzs5;
+    iput-object p1, p0, Lsf7;->a:Lv94;
 
     .line 5
     .line 6
-    iput-object v0, p0, Lsf7;->owner$volatile:Ljava/lang/Object;
+    new-instance v0, Lm7a;
 
     .line 7
     .line 8
+    const/16 v1, 0xa
+
+    .line 9
+    .line 10
+    invoke-direct {v0, v1}, Lm7a;-><init>(B)V
+
+    .line 11
+    .line 12
+    .line 13
+    iput-object v0, p0, Lsf7;->b:Lm7a;
+
+    .line 14
+    .line 15
+    new-instance v1, Lvf7;
+
+    .line 16
+    .line 17
+    invoke-direct {v1, p1, v0}, Lvf7;-><init>(Lv94;Lm7a;)V
+
+    .line 18
+    .line 19
+    .line 20
+    iput-object v1, p0, Lsf7;->c:Lvf7;
+
+    .line 21
+    .line 22
+    new-instance p1, Ljava/util/ArrayList;
+
+    .line 23
+    .line 24
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+
+    .line 25
+    .line 26
+    .line 27
+    iput-object p1, p0, Lsf7;->d:Ljava/util/ArrayList;
+
+    .line 28
+    .line 29
+    new-instance p1, Ljava/util/ArrayList;
+
+    .line 30
+    .line 31
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+
+    .line 32
+    .line 33
+    .line 34
+    iput-object p1, p0, Lsf7;->e:Ljava/util/ArrayList;
+
+    .line 35
+    .line 36
     return-void
 .end method
 
 
 # virtual methods
-.method public final c(Lju2;)Ljava/lang/Object;
+.method public final close()V
+    .locals 4
+
+    .line 1
+    const/16 v0, 0x8
+
+    .line 2
+    .line 3
+    :try_start_0
+    new-array v1, v0, [B
+
+    .line 4
+    .line 5
+    const/4 v2, 0x7
+
+    .line 6
+    :goto_0
+    const/4 v3, 0x0
+
+    .line 7
+    if-ltz v2, :cond_0
+
+    .line 8
+    .line 9
+    aput-byte v3, v1, v2
+
+    .line 10
+    .line 11
+    add-int/lit8 v2, v2, -0x1
+
+    .line 12
+    .line 13
+    goto :goto_0
+
+    .line 14
+    :cond_0
+    array-length v1, v1
+
+    .line 15
+    if-ne v1, v0, :cond_1
+
+    .line 16
+    .line 17
+    const/4 v3, 0x1
+
+    .line 18
+    :cond_1
+    invoke-static {v3}, Lfhh;->f(Z)V
+
+    .line 19
+    .line 20
+    .line 21
+    iget-object v0, p0, Lsf7;->c:Lvf7;
+
+    .line 22
+    .line 23
+    invoke-virtual {v0}, Lvf7;->b()V
+    :try_end_0
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 24
+    .line 25
+    .line 26
+    const/4 v0, 0x0
+
+    .line 27
+    goto :goto_1
+
+    .line 28
+    :catch_0
+    move-exception v0
+
+    .line 29
+    new-instance v1, Lph7;
+
+    .line 30
+    .line 31
+    const-string v2, "Failed to finish writing data"
+
+    .line 32
+    .line 33
+    invoke-direct {v1, v2, v0}, Ljava/lang/Exception;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 34
+    .line 35
+    .line 36
+    move-object v0, v1
+
+    .line 37
+    :goto_1
+    :try_start_1
+    iget-object p0, p0, Lsf7;->a:Lv94;
+
+    .line 38
+    .line 39
+    invoke-virtual {p0}, Lv94;->close()V
+    :try_end_1
+    .catch Ljava/io/IOException; {:try_start_1 .. :try_end_1} :catch_1
+
+    .line 40
+    .line 41
+    .line 42
+    goto :goto_2
+
+    .line 43
+    :catch_1
+    move-exception p0
+
+    .line 44
+    const-string v1, "Failed to close output stream"
+
+    .line 45
+    .line 46
+    if-nez v0, :cond_2
+
+    .line 47
+    .line 48
+    new-instance v0, Lph7;
+
+    .line 49
+    .line 50
+    invoke-direct {v0, v1, p0}, Ljava/lang/Exception;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 51
+    .line 52
+    .line 53
+    goto :goto_2
+
+    .line 54
+    :cond_2
+    const-string v2, "Mp4Muxer"
+
+    .line 55
+    .line 56
+    invoke-static {v2, v1, p0}, Ly0g;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 57
+    .line 58
+    .line 59
+    :goto_2
+    if-nez v0, :cond_3
+
+    .line 60
+    .line 61
+    return-void
+
+    .line 62
+    :cond_3
+    throw v0
+.end method
+
+.method public final g(Lod7;)V
     .locals 2
 
     .line 1
-    invoke-virtual {p0}, Lsf7;->d()Z
+    invoke-static {p1}, Lofh;->a(Lod7;)Z
 
     .line 2
     .line 3
@@ -106,554 +465,277 @@
     move-result v0
 
     .line 5
-    sget-object v1, Lk5c;->a:Lk5c;
+    const-string v1, "Unsupported metadata"
 
     .line 6
     .line 7
-    if-nez v0, :cond_1
+    invoke-static {v1, v0}, Lfhh;->e(Ljava/lang/Object;Z)V
 
     .line 8
     .line 9
-    invoke-static {p1}, Lske;->a(Lju2;)Lju2;
-
     .line 10
-    .line 11
-    .line 12
-    move-result-object p1
-
-    .line 13
-    invoke-static {p1}, Ldqd;->a(Lju2;)Lu71;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object p1
-
-    .line 17
-    :try_start_0
-    new-instance v0, Lrf7;
-
-    .line 18
-    .line 19
-    invoke-direct {v0, p0, p1}, Lrf7;-><init>(Lsf7;Lu71;)V
-
-    .line 20
-    .line 21
-    .line 22
-    invoke-virtual {p0, v0}, La2a;->a(Lrf7;)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 23
-    .line 24
-    .line 25
-    invoke-virtual {p1}, Lu71;->q()Ljava/lang/Object;
-
-    .line 26
-    .line 27
-    .line 28
-    move-result-object p0
-
-    .line 29
-    sget-object p1, Lfv2;->a:Lfv2;
-
-    .line 30
-    .line 31
-    if-eq p0, p1, :cond_0
-
-    .line 32
-    .line 33
-    move-object p0, v1
-
-    .line 34
-    :cond_0
-    if-ne p0, p1, :cond_1
-
-    .line 35
-    .line 36
-    return-object p0
-
-    .line 37
-    :cond_1
-    return-object v1
-
-    .line 38
-    :catchall_0
-    move-exception p0
-
-    .line 39
-    invoke-virtual {p1}, Lu71;->z()V
-
-    .line 40
-    .line 41
-    .line 42
-    throw p0
-.end method
-
-.method public final d()Z
-    .locals 13
-
-    .line 1
-    :goto_0
-    sget-object v0, Lsx;->a:Lsun/misc/Unsafe;
-
-    .line 2
-    .line 3
-    sget-wide v2, La2a;->e:J
-
-    .line 4
-    .line 5
-    invoke-virtual {v0, p0, v2, v3}, Lsun/misc/Unsafe;->getIntVolatile(Ljava/lang/Object;J)I
-
-    .line 6
-    .line 7
-    .line 8
-    move-result v4
-
-    .line 9
-    const/4 v6, 0x1
-
-    .line 10
-    if-le v4, v6, :cond_1
+    iget-object p0, p0, Lsf7;->b:Lm7a;
 
     .line 11
     .line 12
-    :goto_1
-    sget-object v7, Lsx;->a:Lsun/misc/Unsafe;
+    invoke-virtual {p0, p1}, Lm7a;->l(Lod7;)V
 
     .line 13
     .line 14
-    sget-wide v9, La2a;->e:J
-
     .line 15
-    .line 16
-    invoke-virtual {v7, p0, v9, v10}, Lsun/misc/Unsafe;->getIntVolatile(Ljava/lang/Object;J)I
-
-    .line 17
-    .line 18
-    .line 19
-    move-result v11
-
-    .line 20
-    const/4 v12, 0x1
-
-    .line 21
-    if-le v11, v12, :cond_0
-
-    .line 22
-    .line 23
-    move-object v8, p0
-
-    .line 24
-    invoke-virtual/range {v7 .. v12}, Lsun/misc/Unsafe;->compareAndSwapInt(Ljava/lang/Object;JII)Z
-
-    .line 25
-    .line 26
-    .line 27
-    move-result p0
-
-    .line 28
-    move-object v1, v8
-
-    .line 29
-    if-nez p0, :cond_3
-
-    .line 30
-    .line 31
-    move-object p0, v1
-
-    .line 32
-    goto :goto_1
-
-    .line 33
-    :cond_0
-    move-object v1, p0
-
-    .line 34
-    goto :goto_2
-
-    .line 35
-    :cond_1
-    move-object v1, p0
-
-    .line 36
-    if-gtz v4, :cond_2
-
-    .line 37
-    .line 38
-    const/4 p0, 0x0
-
-    .line 39
-    return p0
-
-    .line 40
-    :cond_2
-    add-int/lit8 v5, v4, -0x1
-
-    .line 41
-    .line 42
-    invoke-virtual/range {v0 .. v5}, Lsun/misc/Unsafe;->compareAndSwapInt(Ljava/lang/Object;JII)Z
-
-    .line 43
-    .line 44
-    .line 45
-    move-result p0
-
-    .line 46
-    if-eqz p0, :cond_3
-
-    .line 47
-    .line 48
-    sget-wide v2, Lsf7;->i:J
-
-    .line 49
-    .line 50
-    const/4 p0, 0x0
-
-    .line 51
-    invoke-virtual {v0, v1, v2, v3, p0}, Lsun/misc/Unsafe;->putObjectVolatile(Ljava/lang/Object;JLjava/lang/Object;)V
-
-    .line 52
-    .line 53
-    .line 54
-    return v6
-
-    .line 55
-    :cond_3
-    :goto_2
-    move-object p0, v1
-
-    .line 56
-    goto :goto_0
+    return-void
 .end method
 
-.method public final e(Ljava/lang/Object;)V
-    .locals 9
+.method public final h(ILjava/nio/ByteBuffer;Lmy0;)V
+    .locals 5
 
     .line 1
-    :cond_0
-    :goto_0
-    sget-object v0, Lsx;->a:Lsun/misc/Unsafe;
+    iget-object v0, p0, Lsf7;->d:Ljava/util/ArrayList;
 
     .line 2
     .line 3
-    sget-wide v1, La2a;->e:J
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
 
     .line 4
     .line 5
-    invoke-virtual {v0, p0, v1, v2}, Lsun/misc/Unsafe;->getIntVolatile(Ljava/lang/Object;J)I
-
     .line 6
-    .line 7
-    .line 8
     move-result v1
 
-    .line 9
+    .line 7
     const/4 v2, 0x0
 
-    .line 10
-    invoke-static {v1, v2}, Ljava/lang/Math;->max(II)I
+    .line 8
+    const/4 v3, 0x1
 
+    .line 9
+    if-ge p1, v1, :cond_0
+
+    .line 10
     .line 11
+    move v1, v3
+
     .line 12
+    goto :goto_0
+
     .line 13
-    move-result v1
+    :cond_0
+    move v1, v2
 
     .line 14
-    if-nez v1, :cond_4
+    :goto_0
+    const-string v4, "Track id is invalid"
 
     .line 15
     .line 16
-    sget-wide v1, Lsf7;->i:J
+    invoke-static {v4, v1}, Lfhh;->e(Ljava/lang/Object;Z)V
 
     .line 17
     .line 18
-    invoke-virtual {v0, p0, v1, v2}, Lsun/misc/Unsafe;->getObjectVolatile(Ljava/lang/Object;J)Ljava/lang/Object;
-
     .line 19
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 20
     .line 21
-    move-result-object v7
-
     .line 22
-    sget-object v8, Lacd;->a:Lzs5;
+    iget v1, p3, Lmy0;->b:I
 
     .line 23
     .line 24
-    if-eq v7, v8, :cond_0
+    invoke-virtual {p2}, Ljava/nio/Buffer;->remaining()I
 
     .line 25
     .line 26
-    if-eq v7, p1, :cond_1
-
     .line 27
+    move-result v4
+
     .line 28
-    if-eqz p1, :cond_1
+    if-ne v4, v1, :cond_1
 
     .line 29
     .line 30
-    new-instance p0, Ljava/lang/StringBuilder;
+    move v2, v3
 
     .line 31
-    .line 32
-    const-string v0, "This mutex is locked by "
+    :cond_1
+    invoke-static {v2}, Lfhh;->f(Z)V
 
+    .line 32
     .line 33
     .line 34
-    invoke-direct {p0, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     .line 35
     .line 36
     .line 37
-    invoke-virtual {p0, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    move-result-object p1
 
     .line 38
+    check-cast p1, Ljle;
+
     .line 39
     .line 40
-    const-string v0, ", but "
+    :try_start_0
+    iget-object v0, p0, Lsf7;->e:Ljava/util/ArrayList;
 
     .line 41
     .line 42
-    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
 
     .line 43
     .line 44
     .line 45
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    move-result v0
 
     .line 46
+    if-nez v0, :cond_2
+
     .line 47
     .line 48
-    const-string p1, " is expected"
+    iget-object p0, p0, Lsf7;->c:Lvf7;
 
     .line 49
     .line 50
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {p0, p1, p2, p3}, Lvf7;->h(Ljle;Ljava/nio/ByteBuffer;Lmy0;)V
+    :try_end_0
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 51
     .line 52
     .line 53
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    return-void
 
     .line 54
+    :cond_2
+    const/4 p0, 0x0
+
     .line 55
+    throw p0
+
     .line 56
-    move-result-object p0
+    :catch_0
+    move-exception p0
 
     .line 57
-    new-instance p1, Ljava/lang/IllegalStateException;
+    new-instance p1, Lph7;
 
     .line 58
     .line 59
-    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    iget-wide p2, p3, Lmy0;->a:J
 
     .line 60
     .line 61
-    .line 62
-    move-result-object p0
+    new-instance v0, Ljava/lang/StringBuilder;
 
+    .line 62
     .line 63
-    invoke-direct {p1, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    const-string v2, "Failed to write sample for presentationTimeUs="
 
     .line 64
     .line 65
+    invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
     .line 66
-    throw p1
-
     .line 67
-    :cond_1
-    :goto_1
-    sget-object v3, Lsx;->a:Lsun/misc/Unsafe;
-
     .line 68
-    .line 69
-    sget-wide v5, Lsf7;->i:J
+    invoke-virtual {v0, p2, p3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
+    .line 69
     .line 70
     .line 71
-    move-object v4, p0
+    const-string p2, ", size="
 
     .line 72
-    invoke-virtual/range {v3 .. v8}, Lsun/misc/Unsafe;->compareAndSwapObject(Ljava/lang/Object;JLjava/lang/Object;Ljava/lang/Object;)Z
-
     .line 73
+    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 74
     .line 75
-    move-result p0
-
     .line 76
-    if-eqz p0, :cond_2
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 77
     .line 78
-    invoke-virtual {v4}, La2a;->b()V
-
     .line 79
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
     .line 80
     .line 81
-    return-void
-
     .line 82
-    :cond_2
-    invoke-virtual {v3, v4, v1, v2}, Lsun/misc/Unsafe;->getObjectVolatile(Ljava/lang/Object;J)Ljava/lang/Object;
+    move-result-object p2
 
     .line 83
+    invoke-direct {p1, p2, p0}, Ljava/lang/Exception;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
     .line 84
     .line 85
-    move-result-object p0
-
     .line 86
-    if-eq p0, v7, :cond_3
-
-    .line 87
-    .line 88
-    move-object p0, v4
-
-    .line 89
-    goto :goto_0
-
-    .line 90
-    :cond_3
-    move-object p0, v4
-
-    .line 91
-    goto :goto_1
-
-    .line 92
-    :cond_4
-    const-string p0, "This mutex is not locked"
-
-    .line 93
-    .line 94
-    invoke-static {p0}, Lwdb;->b(Ljava/lang/String;)V
-
-    .line 95
-    .line 96
-    .line 97
-    return-void
+    throw p1
 .end method
 
-.method public final toString()Ljava/lang/String;
+.method public final k(Lnl4;)I
     .locals 4
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    iget v0, p0, Lsf7;->f:I
 
     .line 2
     .line 3
-    const-string v1, "Mutex@"
+    add-int/lit8 v1, v0, 0x1
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    iput v1, p0, Lsf7;->f:I
 
     .line 6
     .line 7
-    .line 8
-    invoke-static {p0}, Lb53;->a(Ljava/lang/Object;)Ljava/lang/String;
+    new-instance v1, Ljle;
 
+    .line 8
     .line 9
+    invoke-direct {v1, v0, p1}, Ljle;-><init>(ILnl4;)V
+
     .line 10
     .line 11
-    move-result-object v1
-
     .line 12
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iget-object p1, p0, Lsf7;->c:Lvf7;
 
     .line 13
     .line 14
+    iget-object p1, p1, Lvf7;->c:Ljava/util/ArrayList;
+
     .line 15
-    const-string v1, "[isLocked="
-
     .line 16
-    .line 17
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {p1, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
+    .line 17
     .line 18
     .line 19
+    new-instance v2, Llh6;
+
     .line 20
-    sget-object v1, Lsx;->a:Lsun/misc/Unsafe;
-
     .line 21
+    const/16 v3, 0x1c
+
     .line 22
-    sget-wide v2, La2a;->e:J
-
     .line 23
-    .line 24
-    invoke-virtual {v1, p0, v2, v3}, Lsun/misc/Unsafe;->getIntVolatile(Ljava/lang/Object;J)I
+    invoke-direct {v2, v3}, Llh6;-><init>(B)V
 
+    .line 24
     .line 25
     .line 26
+    invoke-static {p1, v2}, Ljava/util/Collections;->sort(Ljava/util/List;Ljava/util/Comparator;)V
+
     .line 27
-    move-result v2
-
     .line 28
-    const/4 v3, 0x0
-
     .line 29
-    invoke-static {v2, v3}, Ljava/lang/Math;->max(II)I
+    iget-object p0, p0, Lsf7;->d:Ljava/util/ArrayList;
 
     .line 30
     .line 31
+    invoke-virtual {p0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 32
-    move-result v2
-
     .line 33
-    if-nez v2, :cond_0
-
     .line 34
-    .line 35
-    const/4 v3, 0x1
-
-    .line 36
-    :cond_0
-    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    .line 37
-    .line 38
-    .line 39
-    const-string v2, ",owner="
-
-    .line 40
-    .line 41
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 42
-    .line 43
-    .line 44
-    sget-wide v2, Lsf7;->i:J
-
-    .line 45
-    .line 46
-    invoke-virtual {v1, p0, v2, v3}, Lsun/misc/Unsafe;->getObjectVolatile(Ljava/lang/Object;J)Ljava/lang/Object;
-
-    .line 47
-    .line 48
-    .line 49
-    move-result-object p0
-
-    .line 50
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 51
-    .line 52
-    .line 53
-    const/16 p0, 0x5d
-
-    .line 54
-    .line 55
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 56
-    .line 57
-    .line 58
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 59
-    .line 60
-    .line 61
-    move-result-object p0
-
-    .line 62
-    return-object p0
+    return v0
 .end method

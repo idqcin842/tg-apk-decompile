@@ -1,53 +1,46 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
+import android.content.Context;
+import android.view.View;
+import android.view.ViewGroup;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class qj9 extends AnimatorListenerAdapter {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class qj9 extends ViewGroup {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f60038a;
+    public final int f63207a;
 
     /* renamed from: b */
-    public final /* synthetic */ rj9 f60039b;
+    public final /* synthetic */ rj9 f63208b;
 
-    public /* synthetic */ qj9(rj9 rj9Var, byte b) {
-        this.f60038a = b;
-        this.f60039b = rj9Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public qj9(rj9 rj9Var, Context context) {
+        super(context);
+        this.f63208b = rj9Var;
+        this.f63207a = AbstractC0361gm.m8796M(16.0f);
+        setClipChildren(false);
+        setClipToPadding(false);
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        byte b = this.f60038a;
-        rj9 rj9Var = this.f60039b;
-        switch (b) {
-            case 0:
-                if (rj9Var.f63408h != null) {
-                    rj9Var.f63408h = null;
-                    rj9Var.f63406e = 0.0f;
-                    rj9Var.m23563g();
-                    rj9Var.f63409n.m1624e();
-                    fe3 fe3Var = rj9Var.f63402a;
-                    if (fe3Var != null) {
-                        fe3Var.onPause();
-                        rj9Var.f63402a.onFragmentDestroy();
-                        rj9Var.removeAllViews();
-                        rj9Var.f63402a = null;
-                        zk7.m32463e().m32473k(zk7.f90824w4, new Object[0]);
-                    }
-                    rj9Var.mo23561d(false);
-                    break;
-                }
-                break;
-            default:
-                if (rj9Var.f63408h != null) {
-                    rj9Var.f63408h = null;
-                    rj9Var.mo23561d(true);
-                    break;
-                }
-                break;
-        }
+    @Override // android.view.ViewGroup, android.view.View
+    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
+        tj9 tj9Var = this.f63208b.f66599w;
+        int measuredWidth = tj9Var.getMeasuredWidth();
+        int measuredHeight = tj9Var.getMeasuredHeight();
+        int i5 = this.f63207a;
+        tj9Var.layout(-i5, 0, measuredWidth - i5, measuredHeight);
+    }
+
+    @Override // android.view.View
+    public final void onMeasure(int i, int i2) {
+        int size = View.MeasureSpec.getSize(i);
+        int i3 = this.f63207a;
+        int max = Math.max(0, size + i3);
+        tj9 tj9Var = this.f63208b.f66599w;
+        tj9Var.measure(View.MeasureSpec.makeMeasureSpec(max, TLObject.FLAG_31), i2);
+        int measuredWidth = tj9Var.getMeasuredWidth();
+        setMeasuredDimension(Math.max(0, measuredWidth - i3), tj9Var.getMeasuredHeight());
     }
 }

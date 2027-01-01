@@ -1,22 +1,54 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class zf7 {
 
     /* renamed from: a */
-    public final int f90081a;
+    public byte f93304a;
 
     /* renamed from: b */
-    public final byte f90082b;
+    public String f93305b;
 
     /* renamed from: c */
-    public final int f90083c;
+    public String f93306c;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    public zf7(int i, int i2, int i3) {
-        this.f90081a = i;
-        this.f90082b = i2;
-        this.f90083c = i3;
-    }
+    /* renamed from: d */
+    public String f93307d;
+
+    /* renamed from: e */
+    public String f93308e;
+
+    /* renamed from: f */
+    public int f93309f;
+
+    /* renamed from: g */
+    public int f93310g;
+
+    /* renamed from: h */
+    public int f93311h;
+
+    /* renamed from: i */
+    public int f93312i;
+
+    /* renamed from: j */
+    public int f93313j;
+
+    /* renamed from: k */
+    public int f93314k;
+
+    /* renamed from: l */
+    public String f93315l;
+
+    /* renamed from: m */
+    public String f93316m;
+
+    /* renamed from: n */
+    public int f93317n;
+
+    /* renamed from: o */
+    public boolean f93318o;
+
+    /* renamed from: p */
+    public String f93319p;
 }

@@ -1,6 +1,6 @@
 .class public Landroid/support/v4/media/session/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
@@ -89,7 +89,7 @@
 
     .line 37
     .line 38
-    invoke-virtual {p2}, Landroid/support/v4/media/session/MediaSessionCompat$Token;->a()Lbh5;
+    invoke-virtual {p2}, Landroid/support/v4/media/session/MediaSessionCompat$Token;->a()Ljj5;
 
     .line 39
     .line 40
@@ -149,7 +149,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Landroid/support/v4/media/session/MediaSessionCompat$Token;->a()Lbh5;
+    invoke-virtual {v0}, Landroid/support/v4/media/session/MediaSessionCompat$Token;->a()Ljj5;
 
     .line 4
     .line 5
@@ -197,15 +197,15 @@
 
     .line 24
     .line 25
-    check-cast v4, Lvq6;
+    check-cast v4, Lqs6;
 
     .line 26
     .line 27
-    new-instance v5, Ltk6;
+    new-instance v5, Lqm6;
 
     .line 28
     .line 29
-    invoke-direct {v5, v4}, Ltk6;-><init>(Lvq6;)V
+    invoke-direct {v5, v4}, Lqm6;-><init>(Lqs6;)V
 
     .line 30
     .line 31
@@ -219,12 +219,12 @@
     .line 35
     .line 36
     .line 37
-    iput-object v5, v4, Lvq6;->c:Ltk6;
+    iput-object v5, v4, Lqs6;->c:Lqm6;
 
     .line 38
     .line 39
     :try_start_0
-    invoke-virtual {v0}, Landroid/support/v4/media/session/MediaSessionCompat$Token;->a()Lbh5;
+    invoke-virtual {v0}, Landroid/support/v4/media/session/MediaSessionCompat$Token;->a()Ljj5;
 
     .line 40
     .line 41
@@ -232,7 +232,7 @@
     move-result-object v6
 
     .line 43
-    invoke-interface {v6, v5}, Lbh5;->F(Lxg5;)V
+    invoke-interface {v6, v5}, Ljj5;->F(Lfj5;)V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -246,7 +246,7 @@
     const/4 v6, 0x0
 
     .line 49
-    invoke-virtual {v4, v5, v6, v6}, Lvq6;->e(ILjava/lang/Object;Landroid/os/Bundle;)V
+    invoke-virtual {v4, v5, v6, v6}, Lqs6;->e(ILjava/lang/Object;Landroid/os/Bundle;)V
 
     .line 50
     .line 51
@@ -280,7 +280,7 @@
     return-void
 .end method
 
-.method public final b(Lvq6;)V
+.method public final b(Lqs6;)V
     .locals 3
 
     .line 1
@@ -288,7 +288,7 @@
 
     .line 2
     .line 3
-    iget-object v1, p1, Lvq6;->a:Lsk6;
+    iget-object v1, p1, Lqs6;->a:Lpm6;
 
     .line 4
     .line 5
@@ -309,7 +309,7 @@
 
     .line 12
     .line 13
-    invoke-virtual {v1}, Landroid/support/v4/media/session/MediaSessionCompat$Token;->a()Lbh5;
+    invoke-virtual {v1}, Landroid/support/v4/media/session/MediaSessionCompat$Token;->a()Ljj5;
 
     .line 14
     .line 15
@@ -336,7 +336,7 @@
     move-result-object v1
 
     .line 25
-    check-cast v1, Ltk6;
+    check-cast v1, Lqm6;
 
     .line 26
     .line 27
@@ -347,7 +347,7 @@
     const/4 v2, 0x0
 
     .line 30
-    iput-object v2, p1, Lvq6;->c:Ltk6;
+    iput-object v2, p1, Lqs6;->c:Lqm6;
 
     .line 31
     .line 32
@@ -355,7 +355,7 @@
 
     .line 33
     .line 34
-    invoke-virtual {p0}, Landroid/support/v4/media/session/MediaSessionCompat$Token;->a()Lbh5;
+    invoke-virtual {p0}, Landroid/support/v4/media/session/MediaSessionCompat$Token;->a()Ljj5;
 
     .line 35
     .line 36
@@ -363,7 +363,7 @@
     move-result-object p0
 
     .line 38
-    invoke-interface {p0, v1}, Lbh5;->C(Lxg5;)V
+    invoke-interface {p0, v1}, Ljj5;->C(Lfj5;)V
     :try_end_1
     .catch Landroid/os/RemoteException; {:try_start_1 .. :try_end_1} :catch_0
     .catchall {:try_start_1 .. :try_end_1} :catchall_0

@@ -1,210 +1,284 @@
 package p000;
 
-import android.content.Context;
-import android.view.View;
 import android.view.ViewGroup;
 import java.util.ArrayList;
-import java.util.HashSet;
-import java.util.Iterator;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class yea extends g49 {
+public final class yea implements zt2 {
+
+    /* renamed from: a */
+    public final /* synthetic */ TLRPC.TL_messageMediaPoll f89444a;
+
+    /* renamed from: b */
+    public final /* synthetic */ TLRPC.PollAnswer f89445b;
 
     /* renamed from: c */
-    public final Context f86926c;
+    public final /* synthetic */ g92 f89446c;
 
     /* renamed from: d */
-    public final ar9 f86927d;
+    public final /* synthetic */ dfa f89447d;
 
-    /* renamed from: h */
-    public boolean f86930h;
-
-    /* renamed from: s */
-    public rca f86933s;
-
-    /* renamed from: y */
-    public final /* synthetic */ nfa f86936y;
-
-    /* renamed from: e */
-    public final ArrayList f86928e = new ArrayList();
-
-    /* renamed from: f */
-    public final ArrayList f86929f = new ArrayList();
-
-    /* renamed from: n */
-    public final yda f86931n = new yda((Object) this, (byte) 2);
-
-    /* renamed from: r */
-    public final b59 f86932r = new b59();
-
-    /* renamed from: w */
-    public final xq5 f86934w = new xq5(new r20(this, 7));
-
-    /* renamed from: x */
-    public final HashSet f86935x = new HashSet();
-
-    public yea(nfa nfaVar, Context context) {
-        this.f86936y = nfaVar;
-        this.f86926c = context;
-        ar9 m5166F1 = nfaVar.f45581y1.getMessagesController().m5166F1();
-        this.f86927d = m5166F1;
-        if (nfaVar.mo2799k0()) {
-            m5166F1.m1725g(false);
-        }
-        m15303C(true);
-        m31553F(false);
+    public yea(dfa dfaVar, TLRPC.TL_messageMediaPoll tL_messageMediaPoll, TLRPC.PollAnswer pollAnswer, g92 g92Var) {
+        this.f89447d = dfaVar;
+        this.f89444a = tL_messageMediaPoll;
+        this.f89445b = pollAnswer;
+        this.f89446c = g92Var;
     }
 
-    @Override // p000.g49
-    /* renamed from: D */
-    public final boolean mo407D(j59 j59Var) {
+    @Override // p000.zt2
+    /* renamed from: A0 */
+    public final boolean mo97A0(TLRPC.Document document) {
+        return false;
+    }
+
+    @Override // p000.zt2
+    /* renamed from: E1 */
+    public final Boolean mo99E1(TLRPC.Document document) {
+        return null;
+    }
+
+    @Override // p000.zt2
+    /* renamed from: G0 */
+    public final String mo101G0(boolean z) {
+        return null;
+    }
+
+    @Override // p000.zt2
+    /* renamed from: I */
+    public final boolean mo102I() {
+        return false;
+    }
+
+    @Override // p000.zt2
+    /* renamed from: J1 */
+    public final boolean mo104J1() {
         return true;
     }
 
-    /* renamed from: E */
-    public final void m31552E(View view) {
-        ArrayList arrayList;
-        zq9 zq9Var;
-        if (view instanceof ab3) {
-            ab3 ab3Var = (ab3) view;
-            long dialogId = ab3Var.getDialogId();
-            int i = 0;
-            while (true) {
-                arrayList = this.f86929f;
-                if (i >= arrayList.size()) {
-                    zq9Var = null;
-                    break;
-                } else {
-                    if (((zq9) arrayList.get(i)).f91187a == dialogId) {
-                        zq9Var = (zq9) arrayList.get(i);
-                        break;
-                    }
-                    i++;
-                }
-            }
-            if (zq9Var == null) {
-                return;
-            }
-            Long valueOf = Long.valueOf(zq9Var.f91187a);
-            HashSet hashSet = this.f86935x;
-            boolean contains = hashSet.contains(valueOf);
-            long j = zq9Var.f91187a;
-            nfa nfaVar = this.f86936y;
-            if (contains) {
-                hashSet.remove(Long.valueOf(j));
-                if (hashSet.size() <= 0 && nfaVar.f45437F1) {
-                    nfaVar.mo2802p1(false);
-                }
-            } else {
-                hashSet.add(Long.valueOf(j));
-                if (hashSet.size() > 0 && !nfaVar.f45437F1) {
-                    nfaVar.mo2802p1(true);
-                    C1491r7 c1491r7 = nfaVar.f45576x0;
-                    if (c1491r7 != null) {
-                        c1491r7.setVisibility(8);
-                    }
-                    C1491r7 c1491r72 = nfaVar.f45572w0;
-                    if (c1491r72 != null) {
-                        c1491r72.setVisibility(8);
-                    }
-                }
-            }
-            nfaVar.m16431n1(hashSet.size(), true);
-            boolean z = hashSet.size() > 0;
-            Iterator it = hashSet.iterator();
-            while (it.hasNext()) {
-                long longValue = ((Long) it.next()).longValue();
-                int i2 = 0;
-                while (true) {
-                    if (i2 >= arrayList.size()) {
-                        break;
-                    }
-                    zq9 zq9Var2 = (zq9) arrayList.get(i2);
-                    if (zq9Var2.f91187a != longValue) {
-                        i2++;
-                    } else if (!zq9Var2.f91188b) {
-                        z = false;
-                    }
-                }
-                if (!z) {
-                    break;
-                }
-            }
-            C1491r7 c1491r73 = nfaVar.f45580y0;
-            if (c1491r73 != null) {
-                c1491r73.setVisibility(z ? 8 : 0);
-            }
-            C1491r7 c1491r74 = nfaVar.f45582z0;
-            if (c1491r74 != null) {
-                c1491r74.setVisibility(z ? 0 : 8);
-            }
-            ab3Var.m687b0(hashSet.contains(Long.valueOf(zq9Var.f91187a)), true);
-        }
+    @Override // p000.zt2
+    /* renamed from: L0 */
+    public final boolean mo105L0() {
+        return false;
     }
 
-    /* renamed from: F */
-    public final void m31553F(boolean z) {
-        ArrayList arrayList = this.f86928e;
-        arrayList.clear();
-        ArrayList arrayList2 = this.f86929f;
-        arrayList.addAll(arrayList2);
-        arrayList2.clear();
-        arrayList2.addAll(this.f86927d.f3287j);
-        if (z) {
-            mo2207f();
-        }
+    @Override // p000.zt2
+    /* renamed from: M0 */
+    public final ht5 mo107M0(ViewGroup viewGroup) {
+        return null;
     }
 
-    @Override // p000.m49
+    @Override // p000.zt2
+    /* renamed from: S */
+    public final void mo108S() {
+        h6a.m10107B(this.f89447d.f12009a).m10180v0(this.f89446c.getMessageObject(), null, null);
+    }
+
+    @Override // p000.zt2
+    /* renamed from: a */
+    public final long mo110a() {
+        return this.f89447d.f12011c.f15375s.f75485c1;
+    }
+
+    @Override // p000.zt2
     /* renamed from: b */
-    public final int mo408b() {
-        return this.f86929f.size();
+    public final boolean mo112b() {
+        return false;
     }
 
-    @Override // p000.m49
-    /* renamed from: c */
-    public final long mo3361c(int i) {
-        if (i >= 0) {
-            ArrayList arrayList = this.f86929f;
-            if (i < arrayList.size()) {
-                return ((zq9) arrayList.get(i)).f91187a;
-            }
+    @Override // p000.zt2
+    /* renamed from: e */
+    public final boolean mo115e() {
+        return false;
+    }
+
+    @Override // p000.zt2
+    /* renamed from: f1 */
+    public final boolean mo117f1() {
+        return false;
+    }
+
+    @Override // p000.zt2
+    /* renamed from: g */
+    public final TLRPC.TL_messageMediaPoll mo118g() {
+        return this.f89444a;
+    }
+
+    @Override // p000.zt2
+    /* renamed from: h0 */
+    public final boolean mo119h0() {
+        return true;
+    }
+
+    @Override // p000.zt2
+    /* renamed from: i */
+    public final boolean mo121i(TLRPC.Document document) {
+        return false;
+    }
+
+    @Override // p000.zt2
+    /* renamed from: i1 */
+    public final void mo122i1() {
+        ArrayList arrayList = new ArrayList(1);
+        arrayList.add(this.f89445b);
+        h6a.m10107B(this.f89447d.f12009a).m10180v0(this.f89446c.getMessageObject(), arrayList, null);
+    }
+
+    @Override // p000.zt2
+    /* renamed from: k */
+    public final boolean mo123k() {
+        return false;
+    }
+
+    @Override // p000.zt2
+    /* renamed from: n */
+    public final TLRPC.PollAnswer mo125n() {
+        return this.f89445b;
+    }
+
+    @Override // p000.zt2
+    /* renamed from: p */
+    public final boolean mo127p() {
+        return true;
+    }
+
+    @Override // p000.zt2
+    /* renamed from: q0 */
+    public final h27 mo128q0() {
+        return this.f89446c.getMessageObject();
+    }
+
+    @Override // p000.zt2
+    /* renamed from: r */
+    public final boolean mo129r() {
+        return false;
+    }
+
+    @Override // p000.zt2
+    /* renamed from: s0 */
+    public final boolean mo130s0() {
+        return false;
+    }
+
+    @Override // p000.zt2
+    /* renamed from: u */
+    public final boolean mo132u(int i) {
+        return false;
+    }
+
+    @Override // p000.zt2
+    /* renamed from: w1 */
+    public final boolean mo135w1(TLRPC.Document document) {
+        return false;
+    }
+
+    @Override // p000.zt2
+    /* renamed from: y */
+    public final void mo137y(owb owbVar, boolean z) {
+        dfa dfaVar = this.f89447d;
+        efa efaVar = dfaVar.f12011c;
+        if (owbVar == null || efaVar.f15375s.getContext() == null) {
+            return;
         }
-        return i;
+        wwb wwbVar = new wwb();
+        wwbVar.access_hash = owbVar.access_hash;
+        wwbVar.f57371id = owbVar.f57371id;
+        l1b l1bVar = new l1b(efaVar.f15375s.getContext(), efaVar.f15375s.f75511k1, wwbVar, null, null, dfaVar.f12010b);
+        l1bVar.f6414j0 = true;
+        l1bVar.f6409h = true;
+        l1bVar.f39394b2 = z;
+        l1bVar.show();
     }
 
-    @Override // p000.m49
-    /* renamed from: d */
-    public final int mo409d(int i) {
-        return 13;
+    @Override // p000.zt2
+    /* renamed from: y0 */
+    public final boolean mo138y0() {
+        return false;
     }
 
-    @Override // p000.m49
-    /* renamed from: t */
-    public final void mo410t(j59 j59Var, int i) {
-        View view = j59Var.f33188a;
-        if (view instanceof ab3) {
-            ab3 ab3Var = (ab3) view;
-            ArrayList arrayList = this.f86929f;
-            zq9 zq9Var = (zq9) arrayList.get(i);
-            ab3Var.m688c0(zq9Var.f91187a, zq9Var.f91190d, zq9Var.m32589c(), false, false);
-            ab3Var.f1245s0 = true;
-            ab3Var.m687b0(this.f86935x.contains(Long.valueOf(zq9Var.f91187a)), false);
-            ab3Var.f1247s2 = i + 1 < arrayList.size();
-        }
+    @Override // p000.zt2
+    /* renamed from: U */
+    public final void mo109U() {
     }
 
-    @Override // p000.m49
-    /* renamed from: x */
-    public final j59 mo411x(ViewGroup viewGroup, int i) {
-        nfa nfaVar = this.f86936y;
-        int currentAccount = nfaVar.f45581y1.getCurrentAccount();
-        ckb ckbVar = nfaVar.f45446I1;
-        xea xeaVar = new xea(this, this.f86926c, currentAccount, ckbVar);
-        xeaVar.setDialogCellDelegate(nfaVar);
-        xeaVar.f1239r0 = true;
-        elb.m6707h(gkb.f23741d6, ckbVar, xeaVar);
-        return new r39(xeaVar);
+    @Override // p000.zt2
+    /* renamed from: t1 */
+    public final void mo131t1() {
+    }
+
+    @Override // p000.zt2
+    /* renamed from: A */
+    public final void mo96A(String str) {
+    }
+
+    @Override // p000.zt2
+    /* renamed from: D0 */
+    public final void mo98D0(TLRPC.Document document) {
+    }
+
+    @Override // p000.zt2
+    /* renamed from: G */
+    public final void mo100G(TLRPC.Document document) {
+    }
+
+    @Override // p000.zt2
+    /* renamed from: J0 */
+    public final void mo103J0(TLRPC.Document document) {
+    }
+
+    @Override // p000.zt2
+    /* renamed from: M */
+    public final void mo106M(TLRPC.Document document) {
+    }
+
+    @Override // p000.zt2
+    /* renamed from: a1 */
+    public final void mo111a1(z5a z5aVar) {
+    }
+
+    @Override // p000.zt2
+    /* renamed from: c0 */
+    public final void mo114c0(TLRPC.Document document) {
+    }
+
+    @Override // p000.zt2
+    /* renamed from: n0 */
+    public final void mo126n0(String str) {
+    }
+
+    @Override // p000.zt2
+    /* renamed from: u0 */
+    public final void mo133u0(TLRPC.Document document) {
+    }
+
+    @Override // p000.zt2
+    /* renamed from: x1 */
+    public final void mo136x1(String str) {
+    }
+
+    @Override // p000.zt2
+    /* renamed from: b1 */
+    public final void mo113b1(Object obj, Object obj2) {
+    }
+
+    @Override // p000.zt2
+    /* renamed from: f0 */
+    public final void mo116f0(TLRPC.StickerSet stickerSet, String str) {
+    }
+
+    @Override // p000.zt2
+    /* renamed from: h1 */
+    public final void mo120h1(CharSequence charSequence, String str, ft1 ft1Var) {
+    }
+
+    @Override // p000.zt2
+    /* renamed from: k0 */
+    public final void mo124k0(Object obj, Object obj2, boolean z, int i, int i2) {
+    }
+
+    @Override // p000.zt2
+    /* renamed from: w */
+    public final void mo134w(TLRPC.Document document, String str, Object obj, boolean z, int i, int i2) {
     }
 }

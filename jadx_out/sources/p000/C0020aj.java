@@ -1,25 +1,40 @@
 package p000;
 
-import android.content.Context;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: aj */
 /* loaded from: classes2.dex */
-public final class C0020aj extends vn7 {
+public final /* synthetic */ class C0020aj implements InterfaceC1090ne {
 
-    /* renamed from: z0 */
-    public final /* synthetic */ int[] f2160z0;
+    /* renamed from: a */
+    public final /* synthetic */ byte f1743a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C0020aj(Context context, ckb ckbVar, int[] iArr) {
-        super(context, ckbVar);
-        this.f2160z0 = iArr;
+    /* renamed from: b */
+    public final /* synthetic */ twe f1744b;
+
+    /* renamed from: c */
+    public final /* synthetic */ boolean[] f1745c;
+
+    public /* synthetic */ C0020aj(byte b, twe tweVar, boolean[] zArr) {
+        this.f1743a = b;
+        this.f1744b = tweVar;
+        this.f1745c = zArr;
     }
 
-    @Override // p000.vn7
-    /* renamed from: d */
-    public final CharSequence mo1069d(int i) {
-        int i2 = this.f2160z0[i];
-        return i2 == 0 ? s76.m24195M0(2131753834, null) : i2 < 10080 ? s76.m24183G(i2 / 1440, "Days", new Object[0]) : i2 < 44640 ? s76.m24183G(i2 / 1440, "Weeks", new Object[0]) : i2 < 525600 ? s76.m24183G(i2 / 10080, "Months", new Object[0]) : s76.m24183G(((i2 * 5) / 31) * 1440, "Years", new Object[0]);
+    @Override // p000.InterfaceC1090ne
+    /* renamed from: u */
+    public final void mo188u(DialogC1643ve dialogC1643ve, int i) {
+        byte b = this.f1743a;
+        boolean[] zArr = this.f1745c;
+        twe tweVar = this.f1744b;
+        switch (b) {
+            case 0:
+                tweVar.mo153a(Boolean.valueOf(zArr[0]));
+                break;
+            default:
+                tweVar.mo153a(Boolean.TRUE);
+                zArr[0] = true;
+                dialogC1643ve.dismiss();
+                break;
+        }
     }
 }

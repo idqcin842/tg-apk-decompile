@@ -1,24 +1,35 @@
 package p000;
 
-import com.google.android.recaptcha.internal.zzqv;
 import java.util.ArrayList;
+import org.telegram.tgnet.ConnectionsManager;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract /* synthetic */ class bve {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class bve implements Runnable {
+
     /* renamed from: a */
-    public static int m3323a(int i, int i2, int i3) {
-        return zzqv.zzA(i) + i2 + i3;
+    public final /* synthetic */ yle f6502a;
+
+    public bve(yle yleVar) {
+        this.f6502a = yleVar;
     }
 
-    /* renamed from: b */
-    public static int m3324b(int i, int i2, long j, ArrayList arrayList) {
-        arrayList.add(Long.valueOf(j));
-        return i + i2;
-    }
-
-    /* renamed from: c */
-    public static int m3325c(int i, int i2, int i3) {
-        return mef.m15574o(i) + i2 + i3;
+    @Override // java.lang.Runnable
+    public final void run() {
+        yle yleVar = this.f6502a;
+        int i = yleVar.f90219b;
+        ArrayList arrayList = (ArrayList) yleVar.f90222e;
+        if (arrayList.isEmpty()) {
+            return;
+        }
+        ArrayList arrayList2 = new ArrayList(arrayList);
+        arrayList.clear();
+        izd izdVar = new izd();
+        izdVar.f31805id = new ArrayList<>();
+        byte b = 0;
+        for (int i2 = 0; i2 < arrayList2.size(); i2++) {
+            izdVar.f31805id.add(ra7.m25539w1(i).m25785n1(((Long) arrayList2.get(i2)).longValue()));
+        }
+        ConnectionsManager.getInstance(i).sendRequestTyped(izdVar, new ExecutorC0388hc(b), new j77(this, arrayList2, (byte) 20));
     }
 }

@@ -1,54 +1,74 @@
-.class public abstract Ldcd;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Ldcd;
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# static fields
-.field public static final a:[Ljava/lang/String;
-
-.field public static b:J
+# instance fields
+.field public channel:Lyqb;
 
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 4
+# virtual methods
+.method public final deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+    .locals 1
 
     .line 1
-    const-string v0, "Ad \u00b7 what\'s this?"
+    new-instance p0, Lq4d;
 
     .line 2
     .line 3
-    const-string v1, "Sponsored"
+    const/16 v0, 0x19
 
     .line 4
     .line 5
-    const-string v2, "Ad"
+    invoke-direct {p0, v0}, Lq4d;-><init>(B)V
 
     .line 6
     .line 7
-    const-string v3, "what\'s this?"
+    .line 8
+    invoke-static {p1, p2, p3, p0}, Lorg/telegram/tgnet/TLEnumObject;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZLorg/telegram/tgnet/Vector$TLDeserializer;)Lorg/telegram/tgnet/TLEnumObject;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p0
+
+    .line 12
+    return-object p0
+.end method
+
+.method public final getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "account.updatePersonalChannel"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, -0x26bcfa20    # -3.43088E15f
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object p0, p0, Ldcd;->channel:Lyqb;
 
     .line 8
     .line 9
-    filled-new-array {v2, v3, v0, v1}, [Ljava/lang/String;
+    invoke-virtual {p0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
     .line 10
     .line 11
     .line 12
-    move-result-object v0
-
-    .line 13
-    sput-object v0, Ldcd;->a:[Ljava/lang/String;
-
-    .line 14
-    .line 15
-    const-wide/16 v0, 0x1
-
-    .line 16
-    .line 17
-    sput-wide v0, Ldcd;->b:J
-
-    .line 18
-    .line 19
     return-void
 .end method

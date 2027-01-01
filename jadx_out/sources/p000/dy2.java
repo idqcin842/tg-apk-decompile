@@ -1,43 +1,39 @@
 package p000;
 
-import android.os.Bundle;
-import android.os.ResultReceiver;
-import org.telegram.tgnet.ConnectionsManager;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class dy2 {
+public final /* synthetic */ class dy2 implements Runnable {
+
     /* renamed from: a */
-    public static ow2 m5987a(String str, String str2) {
-        return co5.m4355a(str, "CREATE_CANCELED") ? new mw2(str2) : co5.m4355a(str, "CREATE_INTERRUPTED") ? new qw2(str2) : new nw2(str2, (byte) 2);
-    }
+    public final /* synthetic */ byte f13666a;
 
     /* renamed from: b */
-    public static zq4 m5988b(String str, String str2) {
-        if (str != null) {
-            int hashCode = str.hashCode();
-            if (hashCode != -1567968963) {
-                if (hashCode != -154594663) {
-                    if (hashCode == 1996705159 && str.equals("GET_NO_CREDENTIALS")) {
-                        return new ek7(str2);
-                    }
-                } else if (str.equals("GET_INTERRUPTED")) {
-                    return new ar4(str2);
-                }
-            } else if (str.equals("GET_CANCELED_TAG")) {
-                return new wq4(str2);
-            }
-        }
-        return new yq4(str2, (byte) 2);
-    }
+    public final /* synthetic */ ey2 f13667b;
 
     /* renamed from: c */
-    public static void m5989c(ResultReceiver resultReceiver, String str, String str2) {
-        resultReceiver.getClass();
-        Bundle bundle = new Bundle();
-        bundle.putBoolean("FAILURE_RESPONSE", true);
-        bundle.putString("EXCEPTION_TYPE", str);
-        bundle.putString("EXCEPTION_MESSAGE", str2);
-        resultReceiver.send(ConnectionsManager.DEFAULT_DATACENTER_ID, bundle);
+    public final /* synthetic */ at4 f13668c;
+
+    public /* synthetic */ dy2(ey2 ey2Var, at4 at4Var, byte b) {
+        this.f13666a = b;
+        this.f13667b = ey2Var;
+        this.f13668c = at4Var;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f13666a;
+        at4 at4Var = this.f13668c;
+        ey2 ey2Var = this.f13667b;
+        switch (b) {
+            case 0:
+                ey2Var.m6583e().mo1694w(at4Var);
+                break;
+            case 1:
+                ey2Var.m6583e().mo1694w(at4Var);
+                break;
+            default:
+                ey2Var.m6583e().mo1694w(at4Var);
+                break;
+        }
     }
 }

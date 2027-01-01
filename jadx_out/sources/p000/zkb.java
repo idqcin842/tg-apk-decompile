@@ -1,27 +1,34 @@
 package p000;
 
-import android.graphics.drawable.Drawable;
-import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class zkb {
-
-    /* renamed from: a */
-    public final ykb[] f90875a = new ykb[6];
-
-    /* renamed from: b */
-    public ArrayList f90876b;
-
-    /* renamed from: c */
-    public ArrayList f90877c;
-
-    /* renamed from: d */
-    public Drawable f90878d;
-
-    /* renamed from: e */
-    public ykb f90879e;
-
-    /* renamed from: f */
-    public ykb f90880f;
+public final class zkb extends wkb {
+    @Override // p000.wkb, org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z) & (-15361);
+        this.flags = readInt32;
+        this.channel = TLObject.hasFlag(readInt32, 1);
+        this.broadcast = TLObject.hasFlag(this.flags, 2);
+        this.isPublic = TLObject.hasFlag(this.flags, 4);
+        this.megagroup = TLObject.hasFlag(this.flags, 8);
+        this.request_needed = TLObject.hasFlag(this.flags, 64);
+        this.verified = TLObject.hasFlag(this.flags, 128);
+        this.scam = TLObject.hasFlag(this.flags, 256);
+        this.fake = TLObject.hasFlag(this.flags, 512);
+        this.title = inputSerializedData.readString(z);
+        if (TLObject.hasFlag(this.flags, 32)) {
+            this.about = inputSerializedData.readString(z);
+        }
+        this.photo = TLRPC.Photo.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.participants_count = inputSerializedData.readInt32(z);
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.participants = Vector.deserialize(inputSerializedData, new wod((byte) 17), z);
+        }
+        this.color = inputSerializedData.readInt32(z);
+    }
 }

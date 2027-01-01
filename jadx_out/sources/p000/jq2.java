@@ -1,52 +1,76 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
+import android.os.Bundle;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class jq2 extends AbstractC0005a4 {
-    public static final Parcelable.Creator<jq2> CREATOR = new fie((byte) 24);
-
-    /* renamed from: a */
-    public final bk9 f34865a;
-
-    /* renamed from: b */
-    public final boolean f34866b;
-
-    /* renamed from: c */
-    public final boolean f34867c;
-
-    /* renamed from: d */
-    public final int[] f34868d;
-
-    /* renamed from: e */
-    public final int f34869e;
+public final class jq2 {
 
     /* renamed from: f */
-    public final int[] f34870f;
+    public static final String f34951f;
 
-    public jq2(bk9 bk9Var, boolean z, boolean z2, int[] iArr, int i, int[] iArr2) {
-        this.f34865a = bk9Var;
-        this.f34866b = z;
-        this.f34867c = z2;
-        this.f34868d = iArr;
-        this.f34869e = i;
-        this.f34870f = iArr2;
+    /* renamed from: g */
+    public static final String f34952g;
+
+    /* renamed from: h */
+    public static final String f34953h;
+
+    /* renamed from: i */
+    public static final String f34954i;
+
+    /* renamed from: j */
+    public static final String f34955j;
+
+    /* renamed from: k */
+    public static final String f34956k;
+
+    /* renamed from: a */
+    public final int f34957a;
+
+    /* renamed from: b */
+    public final int f34958b;
+
+    /* renamed from: c */
+    public final String f34959c;
+
+    /* renamed from: d */
+    public final int f34960d;
+
+    /* renamed from: e */
+    public final Bundle f34961e;
+
+    static {
+        String str = jwe.f35409a;
+        f34951f = "0";
+        f34952g = "1";
+        f34953h = "2";
+        f34954i = "3";
+        f34955j = "4";
+        f34956k = "5";
     }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29781k(parcel, 1, this.f34865a, i);
-        wse.m29787q(parcel, 2, 4);
-        parcel.writeInt(this.f34866b ? 1 : 0);
-        wse.m29787q(parcel, 3, 4);
-        parcel.writeInt(this.f34867c ? 1 : 0);
-        wse.m29777g(parcel, 4, this.f34868d);
-        wse.m29787q(parcel, 5, 4);
-        parcel.writeInt(this.f34869e);
-        wse.m29777g(parcel, 6, this.f34870f);
-        wse.m29789s(parcel, m29788r);
+    public jq2(int i, int i2, String str, int i3, Bundle bundle, int i4) {
+        this.f34957a = i;
+        this.f34958b = i2;
+        this.f34959c = str;
+        this.f34960d = i3;
+        this.f34961e = bundle;
+    }
+
+    /* renamed from: a */
+    public static jq2 m13664a(Bundle bundle) {
+        int i = bundle.getInt(f34951f, 0);
+        int i2 = bundle.getInt(f34955j, 0);
+        String string = bundle.getString(f34952g);
+        string.getClass();
+        String str = f34953h;
+        fhh.m7046f(bundle.containsKey(str));
+        int i3 = bundle.getInt(str);
+        Bundle bundle2 = bundle.getBundle(f34954i);
+        int i4 = bundle.getInt(f34956k, 0);
+        if (bundle2 == null) {
+            bundle2 = Bundle.EMPTY;
+        }
+        return new jq2(i, i2, string, i3, bundle2, i4);
     }
 }

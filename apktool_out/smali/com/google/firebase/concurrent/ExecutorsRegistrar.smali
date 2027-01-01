@@ -1,19 +1,19 @@
 .class public Lcom/google/firebase/concurrent/ExecutorsRegistrar;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Lcom/google/firebase/components/ComponentRegistrar;
 
 
 # static fields
-.field public static final a:Loy5;
+.field public static final a:Ly06;
 
-.field public static final b:Loy5;
+.field public static final b:Ly06;
 
-.field public static final c:Loy5;
+.field public static final c:Ly06;
 
-.field public static final d:Loy5;
+.field public static final d:Ly06;
 
 
 # direct methods
@@ -21,103 +21,103 @@
     .locals 3
 
     .line 1
-    new-instance v0, Loy5;
+    new-instance v0, Ly06;
 
     .line 2
     .line 3
-    new-instance v1, Lbo2;
+    new-instance v1, Lfo2;
 
     .line 4
     .line 5
     const/4 v2, 0x1
 
     .line 6
-    invoke-direct {v1, v2}, Lbo2;-><init>(B)V
+    invoke-direct {v1, v2}, Lfo2;-><init>(B)V
 
     .line 7
     .line 8
     .line 9
-    invoke-direct {v0, v1}, Loy5;-><init>(Liu8;)V
+    invoke-direct {v0, v1}, Ly06;-><init>(Lyv8;)V
 
     .line 10
     .line 11
     .line 12
-    sput-object v0, Lcom/google/firebase/concurrent/ExecutorsRegistrar;->a:Loy5;
+    sput-object v0, Lcom/google/firebase/concurrent/ExecutorsRegistrar;->a:Ly06;
 
     .line 13
     .line 14
-    new-instance v0, Loy5;
+    new-instance v0, Ly06;
 
     .line 15
     .line 16
-    new-instance v1, Lbo2;
+    new-instance v1, Lfo2;
 
     .line 17
     .line 18
     const/4 v2, 0x2
 
     .line 19
-    invoke-direct {v1, v2}, Lbo2;-><init>(B)V
+    invoke-direct {v1, v2}, Lfo2;-><init>(B)V
 
     .line 20
     .line 21
     .line 22
-    invoke-direct {v0, v1}, Loy5;-><init>(Liu8;)V
+    invoke-direct {v0, v1}, Ly06;-><init>(Lyv8;)V
 
     .line 23
     .line 24
     .line 25
-    sput-object v0, Lcom/google/firebase/concurrent/ExecutorsRegistrar;->b:Loy5;
+    sput-object v0, Lcom/google/firebase/concurrent/ExecutorsRegistrar;->b:Ly06;
 
     .line 26
     .line 27
-    new-instance v0, Loy5;
+    new-instance v0, Ly06;
 
     .line 28
     .line 29
-    new-instance v1, Lbo2;
+    new-instance v1, Lfo2;
 
     .line 30
     .line 31
     const/4 v2, 0x3
 
     .line 32
-    invoke-direct {v1, v2}, Lbo2;-><init>(B)V
+    invoke-direct {v1, v2}, Lfo2;-><init>(B)V
 
     .line 33
     .line 34
     .line 35
-    invoke-direct {v0, v1}, Loy5;-><init>(Liu8;)V
+    invoke-direct {v0, v1}, Ly06;-><init>(Lyv8;)V
 
     .line 36
     .line 37
     .line 38
-    sput-object v0, Lcom/google/firebase/concurrent/ExecutorsRegistrar;->c:Loy5;
+    sput-object v0, Lcom/google/firebase/concurrent/ExecutorsRegistrar;->c:Ly06;
 
     .line 39
     .line 40
-    new-instance v0, Loy5;
+    new-instance v0, Ly06;
 
     .line 41
     .line 42
-    new-instance v1, Lbo2;
+    new-instance v1, Lfo2;
 
     .line 43
     .line 44
     const/4 v2, 0x4
 
     .line 45
-    invoke-direct {v1, v2}, Lbo2;-><init>(B)V
+    invoke-direct {v1, v2}, Lfo2;-><init>(B)V
 
     .line 46
     .line 47
     .line 48
-    invoke-direct {v0, v1}, Loy5;-><init>(Liu8;)V
+    invoke-direct {v0, v1}, Ly06;-><init>(Lyv8;)V
 
     .line 49
     .line 50
     .line 51
-    sput-object v0, Lcom/google/firebase/concurrent/ExecutorsRegistrar;->d:Loy5;
+    sput-object v0, Lcom/google/firebase/concurrent/ExecutorsRegistrar;->d:Ly06;
 
     .line 52
     .line 53
@@ -136,7 +136,7 @@
     return-void
 .end method
 
-.method public static a()Lo93;
+.method public static a()Lab3;
     .locals 4
 
     .line 1
@@ -196,7 +196,7 @@
     move-result-object v0
 
     .line 30
-    new-instance v1, Lj13;
+    new-instance v1, Lh13;
 
     .line 31
     .line 32
@@ -208,7 +208,7 @@
 
     .line 35
     .line 36
-    invoke-direct {v1, v2, v3, v0}, Lj13;-><init>(Ljava/lang/String;ILandroid/os/StrictMode$ThreadPolicy;)V
+    invoke-direct {v1, v2, v3, v0}, Lh13;-><init>(Ljava/lang/String;ILandroid/os/StrictMode$ThreadPolicy;)V
 
     .line 37
     .line 38
@@ -224,15 +224,15 @@
     move-result-object v0
 
     .line 44
-    new-instance v1, Lo93;
+    new-instance v1, Lab3;
 
     .line 45
     .line 46
-    sget-object v2, Lcom/google/firebase/concurrent/ExecutorsRegistrar;->d:Loy5;
+    sget-object v2, Lcom/google/firebase/concurrent/ExecutorsRegistrar;->d:Ly06;
 
     .line 47
     .line 48
-    invoke-virtual {v2}, Loy5;->get()Ljava/lang/Object;
+    invoke-virtual {v2}, Ly06;->get()Ljava/lang/Object;
 
     .line 49
     .line 50
@@ -244,7 +244,7 @@
 
     .line 53
     .line 54
-    invoke-direct {v1, v0, v2}, Lo93;-><init>(Ljava/util/concurrent/ExecutorService;Ljava/util/concurrent/ScheduledExecutorService;)V
+    invoke-direct {v1, v0, v2}, Lab3;-><init>(Ljava/util/concurrent/ExecutorService;Ljava/util/concurrent/ScheduledExecutorService;)V
 
     .line 55
     .line 56
@@ -258,11 +258,11 @@
     .locals 21
 
     .line 1
-    new-instance v0, Lvx8;
+    new-instance v0, Ljz8;
 
     .line 2
     .line 3
-    const-class v1, Lbb0;
+    const-class v1, Lwb0;
 
     .line 4
     .line 5
@@ -270,12 +270,12 @@
 
     .line 6
     .line 7
-    invoke-direct {v0, v1, v2}, Lvx8;-><init>(Ljava/lang/Class;Ljava/lang/Class;)V
+    invoke-direct {v0, v1, v2}, Ljz8;-><init>(Ljava/lang/Class;Ljava/lang/Class;)V
 
     .line 8
     .line 9
     .line 10
-    new-instance v3, Lvx8;
+    new-instance v3, Ljz8;
 
     .line 11
     .line 12
@@ -283,12 +283,12 @@
 
     .line 13
     .line 14
-    invoke-direct {v3, v1, v4}, Lvx8;-><init>(Ljava/lang/Class;Ljava/lang/Class;)V
+    invoke-direct {v3, v1, v4}, Ljz8;-><init>(Ljava/lang/Class;Ljava/lang/Class;)V
 
     .line 15
     .line 16
     .line 17
-    new-instance v5, Lvx8;
+    new-instance v5, Ljz8;
 
     .line 18
     .line 19
@@ -296,7 +296,7 @@
 
     .line 20
     .line 21
-    invoke-direct {v5, v1, v6}, Lvx8;-><init>(Ljava/lang/Class;Ljava/lang/Class;)V
+    invoke-direct {v5, v1, v6}, Ljz8;-><init>(Ljava/lang/Class;Ljava/lang/Class;)V
 
     .line 22
     .line 23
@@ -304,7 +304,7 @@
     const/4 v1, 0x2
 
     .line 25
-    new-array v7, v1, [Lvx8;
+    new-array v7, v1, [Ljz8;
 
     .line 26
     .line 27
@@ -373,7 +373,7 @@
 
     .line 58
     .line 59
-    invoke-static {v11, v10}, Lzqe;->a(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v11, v10}, Lghh;->a(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 60
     .line 61
@@ -391,448 +391,461 @@
     .line 66
     .line 67
     .line 68
-    new-instance v0, Lv04;
+    new-instance v0, Lru3;
 
     .line 69
     .line 70
-    invoke-direct {v0, v8}, Lv04;-><init>(B)V
+    const/4 v7, 0x5
 
     .line 71
+    invoke-direct {v0, v7}, Lru3;-><init>(B)V
+
     .line 72
     .line 73
+    .line 74
     move-object v7, v10
 
-    .line 74
-    new-instance v10, Lln2;
-
     .line 75
+    new-instance v10, Lpn2;
+
     .line 76
+    .line 77
     new-instance v12, Ljava/util/HashSet;
 
-    .line 77
     .line 78
+    .line 79
     invoke-direct {v12, v5}, Ljava/util/HashSet;-><init>(Ljava/util/Collection;)V
 
-    .line 79
     .line 80
     .line 81
+    .line 82
     new-instance v13, Ljava/util/HashSet;
 
-    .line 82
     .line 83
+    .line 84
     invoke-direct {v13, v9}, Ljava/util/HashSet;-><init>(Ljava/util/Collection;)V
 
-    .line 84
     .line 85
     .line 86
+    .line 87
     const/4 v11, 0x0
 
-    .line 87
+    .line 88
     move v15, v14
 
-    .line 88
+    .line 89
     move-object/from16 v16, v0
 
-    .line 89
     .line 90
-    invoke-direct/range {v10 .. v17}, Lln2;-><init>(Ljava/lang/String;Ljava/util/Set;Ljava/util/Set;IILzn2;Ljava/util/Set;)V
-
     .line 91
+    invoke-direct/range {v10 .. v17}, Lpn2;-><init>(Ljava/lang/String;Ljava/util/Set;Ljava/util/Set;IILdo2;Ljava/util/Set;)V
+
     .line 92
     .line 93
-    new-instance v0, Lvx8;
-
     .line 94
+    new-instance v0, Ljz8;
+
     .line 95
-    const-class v5, Luh0;
-
     .line 96
-    .line 97
-    invoke-direct {v0, v5, v2}, Lvx8;-><init>(Ljava/lang/Class;Ljava/lang/Class;)V
+    const-class v5, Lui0;
 
+    .line 97
     .line 98
+    invoke-direct {v0, v5, v2}, Ljz8;-><init>(Ljava/lang/Class;Ljava/lang/Class;)V
+
     .line 99
     .line 100
-    new-instance v9, Lvx8;
-
     .line 101
-    .line 102
-    invoke-direct {v9, v5, v4}, Lvx8;-><init>(Ljava/lang/Class;Ljava/lang/Class;)V
+    new-instance v9, Ljz8;
 
+    .line 102
     .line 103
+    invoke-direct {v9, v5, v4}, Ljz8;-><init>(Ljava/lang/Class;Ljava/lang/Class;)V
+
     .line 104
     .line 105
-    new-instance v11, Lvx8;
-
     .line 106
-    .line 107
-    invoke-direct {v11, v5, v6}, Lvx8;-><init>(Ljava/lang/Class;Ljava/lang/Class;)V
+    new-instance v11, Ljz8;
 
+    .line 107
     .line 108
+    invoke-direct {v11, v5, v6}, Ljz8;-><init>(Ljava/lang/Class;Ljava/lang/Class;)V
+
     .line 109
     .line 110
-    new-array v5, v1, [Lvx8;
-
     .line 111
+    new-array v5, v1, [Ljz8;
+
     .line 112
+    .line 113
     aput-object v9, v5, v8
 
-    .line 113
     .line 114
+    .line 115
     aput-object v11, v5, v3
 
-    .line 115
     .line 116
+    .line 117
     new-instance v9, Ljava/util/HashSet;
 
-    .line 117
     .line 118
+    .line 119
     invoke-direct {v9}, Ljava/util/HashSet;-><init>()V
 
-    .line 119
     .line 120
     .line 121
+    .line 122
     new-instance v11, Ljava/util/HashSet;
 
-    .line 122
     .line 123
+    .line 124
     invoke-direct {v11}, Ljava/util/HashSet;-><init>()V
 
-    .line 124
     .line 125
     .line 126
+    .line 127
     new-instance v19, Ljava/util/HashSet;
 
-    .line 127
     .line 128
+    .line 129
     invoke-direct/range {v19 .. v19}, Ljava/util/HashSet;-><init>()V
 
-    .line 129
     .line 130
     .line 131
+    .line 132
     invoke-virtual {v9, v0}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
-    .line 132
     .line 133
     .line 134
+    .line 135
     const/16 v16, 0x0
 
-    .line 135
     .line 136
+    .line 137
     move/from16 v0, v16
 
-    .line 137
     .line 138
+    .line 139
     :goto_1
     if-ge v0, v1, :cond_1
 
-    .line 139
     .line 140
+    .line 141
     aget-object v12, v5, v0
 
-    .line 141
     .line 142
-    invoke-static {v12, v7}, Lzqe;->a(Ljava/lang/Object;Ljava/lang/String;)V
-
     .line 143
+    invoke-static {v12, v7}, Lghh;->a(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 144
     .line 145
+    .line 146
     add-int/lit8 v0, v0, 0x1
 
-    .line 146
     .line 147
+    .line 148
     goto :goto_1
 
-    .line 148
+    .line 149
     :cond_1
     invoke-static {v9, v5}, Ljava/util/Collections;->addAll(Ljava/util/Collection;[Ljava/lang/Object;)Z
 
-    .line 149
     .line 150
     .line 151
-    new-instance v0, Lv04;
-
     .line 152
+    new-instance v0, Lru3;
+
     .line 153
-    invoke-direct {v0, v3}, Lv04;-><init>(B)V
-
     .line 154
-    .line 155
-    .line 156
-    new-instance v12, Lln2;
+    const/4 v5, 0x6
 
+    .line 155
+    invoke-direct {v0, v5}, Lru3;-><init>(B)V
+
+    .line 156
     .line 157
     .line 158
-    new-instance v14, Ljava/util/HashSet;
+    new-instance v12, Lpn2;
 
     .line 159
     .line 160
-    invoke-direct {v14, v9}, Ljava/util/HashSet;-><init>(Ljava/util/Collection;)V
+    new-instance v14, Ljava/util/HashSet;
 
     .line 161
     .line 162
-    .line 163
-    new-instance v15, Ljava/util/HashSet;
+    invoke-direct {v14, v9}, Ljava/util/HashSet;-><init>(Ljava/util/Collection;)V
 
+    .line 163
     .line 164
     .line 165
-    invoke-direct {v15, v11}, Ljava/util/HashSet;-><init>(Ljava/util/Collection;)V
+    new-instance v15, Ljava/util/HashSet;
 
     .line 166
     .line 167
+    invoke-direct {v15, v11}, Ljava/util/HashSet;-><init>(Ljava/util/Collection;)V
+
     .line 168
+    .line 169
+    .line 170
     const/4 v13, 0x0
 
-    .line 169
-    move/from16 v17, v16
-
-    .line 170
     .line 171
-    move-object/from16 v18, v0
+    move/from16 v17, v16
 
     .line 172
     .line 173
-    invoke-direct/range {v12 .. v19}, Lln2;-><init>(Ljava/lang/String;Ljava/util/Set;Ljava/util/Set;IILzn2;Ljava/util/Set;)V
+    move-object/from16 v18, v0
 
     .line 174
     .line 175
-    .line 176
-    new-instance v0, Lvx8;
+    invoke-direct/range {v12 .. v19}, Lpn2;-><init>(Ljava/lang/String;Ljava/util/Set;Ljava/util/Set;IILdo2;Ljava/util/Set;)V
 
+    .line 176
     .line 177
     .line 178
-    const-class v5, Lrz5;
+    new-instance v0, Ljz8;
 
     .line 179
     .line 180
-    invoke-direct {v0, v5, v2}, Lvx8;-><init>(Ljava/lang/Class;Ljava/lang/Class;)V
+    const-class v5, Lb26;
 
     .line 181
     .line 182
-    .line 183
-    new-instance v2, Lvx8;
+    invoke-direct {v0, v5, v2}, Ljz8;-><init>(Ljava/lang/Class;Ljava/lang/Class;)V
 
+    .line 183
     .line 184
     .line 185
-    invoke-direct {v2, v5, v4}, Lvx8;-><init>(Ljava/lang/Class;Ljava/lang/Class;)V
+    new-instance v2, Ljz8;
 
     .line 186
     .line 187
-    .line 188
-    new-instance v4, Lvx8;
+    invoke-direct {v2, v5, v4}, Ljz8;-><init>(Ljava/lang/Class;Ljava/lang/Class;)V
 
+    .line 188
     .line 189
     .line 190
-    invoke-direct {v4, v5, v6}, Lvx8;-><init>(Ljava/lang/Class;Ljava/lang/Class;)V
+    new-instance v4, Ljz8;
 
     .line 191
     .line 192
-    .line 193
-    new-array v5, v1, [Lvx8;
+    invoke-direct {v4, v5, v6}, Ljz8;-><init>(Ljava/lang/Class;Ljava/lang/Class;)V
 
+    .line 193
     .line 194
     .line 195
-    aput-object v2, v5, v8
+    new-array v5, v1, [Ljz8;
 
     .line 196
     .line 197
-    aput-object v4, v5, v3
+    aput-object v2, v5, v8
 
     .line 198
     .line 199
-    new-instance v2, Ljava/util/HashSet;
+    aput-object v4, v5, v3
 
     .line 200
     .line 201
-    invoke-direct {v2}, Ljava/util/HashSet;-><init>()V
+    new-instance v2, Ljava/util/HashSet;
 
     .line 202
     .line 203
-    .line 204
-    new-instance v4, Ljava/util/HashSet;
+    invoke-direct {v2}, Ljava/util/HashSet;-><init>()V
 
+    .line 204
     .line 205
     .line 206
-    invoke-direct {v4}, Ljava/util/HashSet;-><init>()V
+    new-instance v4, Ljava/util/HashSet;
 
     .line 207
     .line 208
-    .line 209
-    new-instance v20, Ljava/util/HashSet;
+    invoke-direct {v4}, Ljava/util/HashSet;-><init>()V
 
+    .line 209
     .line 210
     .line 211
-    invoke-direct/range {v20 .. v20}, Ljava/util/HashSet;-><init>()V
+    new-instance v20, Ljava/util/HashSet;
 
     .line 212
     .line 213
-    .line 214
-    invoke-virtual {v2, v0}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+    invoke-direct/range {v20 .. v20}, Ljava/util/HashSet;-><init>()V
 
+    .line 214
     .line 215
     .line 216
-    .line 217
-    const/16 v17, 0x0
+    invoke-virtual {v2, v0}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
+    .line 217
     .line 218
     .line 219
-    move/from16 v0, v17
+    const/16 v17, 0x0
 
     .line 220
     .line 221
-    :goto_2
-    if-ge v0, v1, :cond_2
+    move/from16 v0, v17
 
     .line 222
     .line 223
-    aget-object v9, v5, v0
+    :goto_2
+    if-ge v0, v1, :cond_2
 
     .line 224
     .line 225
-    invoke-static {v9, v7}, Lzqe;->a(Ljava/lang/Object;Ljava/lang/String;)V
+    aget-object v9, v5, v0
 
     .line 226
     .line 227
-    .line 228
-    add-int/lit8 v0, v0, 0x1
+    invoke-static {v9, v7}, Lghh;->a(Ljava/lang/Object;Ljava/lang/String;)V
 
+    .line 228
     .line 229
     .line 230
-    goto :goto_2
+    add-int/lit8 v0, v0, 0x1
 
     .line 231
+    .line 232
+    goto :goto_2
+
+    .line 233
     :cond_2
     invoke-static {v2, v5}, Ljava/util/Collections;->addAll(Ljava/util/Collection;[Ljava/lang/Object;)Z
 
-    .line 232
-    .line 233
     .line 234
-    new-instance v0, Lv04;
-
     .line 235
     .line 236
-    invoke-direct {v0, v1}, Lv04;-><init>(B)V
+    new-instance v0, Lru3;
 
     .line 237
     .line 238
+    const/4 v5, 0x7
+
     .line 239
-    new-instance v13, Lln2;
+    invoke-direct {v0, v5}, Lru3;-><init>(B)V
 
     .line 240
     .line 241
+    .line 242
+    new-instance v13, Lpn2;
+
+    .line 243
+    .line 244
     new-instance v15, Ljava/util/HashSet;
 
-    .line 242
-    .line 243
-    invoke-direct {v15, v2}, Ljava/util/HashSet;-><init>(Ljava/util/Collection;)V
-
-    .line 244
     .line 245
     .line 246
-    new-instance v2, Ljava/util/HashSet;
+    invoke-direct {v15, v2}, Ljava/util/HashSet;-><init>(Ljava/util/Collection;)V
 
     .line 247
     .line 248
-    invoke-direct {v2, v4}, Ljava/util/HashSet;-><init>(Ljava/util/Collection;)V
-
     .line 249
+    new-instance v2, Ljava/util/HashSet;
+
     .line 250
     .line 251
-    const/4 v14, 0x0
+    invoke-direct {v2, v4}, Ljava/util/HashSet;-><init>(Ljava/util/Collection;)V
 
     .line 252
-    move/from16 v18, v17
-
     .line 253
     .line 254
-    move-object/from16 v19, v0
+    const/4 v14, 0x0
 
     .line 255
+    move/from16 v18, v17
+
     .line 256
+    .line 257
+    move-object/from16 v19, v0
+
+    .line 258
+    .line 259
     move-object/from16 v16, v2
 
-    .line 257
-    .line 258
-    invoke-direct/range {v13 .. v20}, Lln2;-><init>(Ljava/lang/String;Ljava/util/Set;Ljava/util/Set;IILzn2;Ljava/util/Set;)V
-
-    .line 259
     .line 260
     .line 261
-    new-instance v0, Lvx8;
+    invoke-direct/range {v13 .. v20}, Lpn2;-><init>(Ljava/lang/String;Ljava/util/Set;Ljava/util/Set;IILdo2;Ljava/util/Set;)V
 
     .line 262
     .line 263
-    const-class v2, Lr4c;
-
     .line 264
-    .line 265
-    invoke-direct {v0, v2, v6}, Lvx8;-><init>(Ljava/lang/Class;Ljava/lang/Class;)V
+    new-instance v0, Ljz8;
 
+    .line 265
     .line 266
+    const-class v2, Lese;
+
     .line 267
     .line 268
-    invoke-static {v0}, Lln2;->a(Lvx8;)Lkn2;
+    invoke-direct {v0, v2, v6}, Ljz8;-><init>(Ljava/lang/Class;Ljava/lang/Class;)V
 
     .line 269
     .line 270
     .line 271
-    move-result-object v0
+    invoke-static {v0}, Lpn2;->a(Ljz8;)Lon2;
 
     .line 272
-    new-instance v2, Lv04;
-
     .line 273
     .line 274
-    const/4 v4, 0x3
+    move-result-object v0
 
     .line 275
-    invoke-direct {v2, v4}, Lv04;-><init>(B)V
+    new-instance v2, Lru3;
 
     .line 276
     .line 277
+    const/16 v4, 0x8
+
     .line 278
-    iput-object v2, v0, Lkn2;->f:Lzn2;
-
     .line 279
-    .line 280
-    invoke-virtual {v0}, Lkn2;->b()Lln2;
+    invoke-direct {v2, v4}, Lru3;-><init>(B)V
 
+    .line 280
     .line 281
     .line 282
-    .line 283
-    move-result-object v0
+    iput-object v2, v0, Lon2;->f:Ldo2;
 
+    .line 283
     .line 284
-    const/4 v2, 0x4
+    invoke-virtual {v0}, Lon2;->b()Lpn2;
 
     .line 285
-    new-array v2, v2, [Lln2;
-
     .line 286
     .line 287
-    aput-object v10, v2, v8
+    move-result-object v0
 
     .line 288
+    const/4 v2, 0x4
+
     .line 289
-    aput-object v12, v2, v3
+    new-array v2, v2, [Lpn2;
 
     .line 290
     .line 291
-    aput-object v13, v2, v1
+    aput-object v10, v2, v8
 
     .line 292
     .line 293
-    aput-object v0, v2, v4
+    aput-object v12, v2, v3
 
     .line 294
     .line 295
-    invoke-static {v2}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+    aput-object v13, v2, v1
 
     .line 296
     .line 297
+    const/4 v1, 0x3
+
     .line 298
-    move-result-object v0
+    aput-object v0, v2, v1
 
     .line 299
+    .line 300
+    invoke-static {v2}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+
+    .line 301
+    .line 302
+    .line 303
+    move-result-object v0
+
+    .line 304
     return-object v0
 .end method

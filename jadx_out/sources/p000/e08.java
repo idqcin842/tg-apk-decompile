@@ -1,63 +1,80 @@
 package p000;
 
-import org.telegram.p006ui.C1299p;
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+import android.animation.AnimatorSet;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class e08 extends AbstractC0083b6 {
+public final class e08 extends AnimatorListenerAdapter {
 
     /* renamed from: a */
-    public final /* synthetic */ C1299p f14127a;
+    public final /* synthetic */ byte f13886a;
 
-    public e08(C1299p c1299p) {
-        this.f14127a = c1299p;
+    /* renamed from: b */
+    public final /* synthetic */ boolean f13887b;
+
+    /* renamed from: c */
+    public final /* synthetic */ v08 f13888c;
+
+    public /* synthetic */ e08(v08 v08Var, boolean z, byte b) {
+        this.f13886a = b;
+        this.f13888c = v08Var;
+        this.f13887b = z;
     }
 
-    @Override // p000.AbstractC0083b6
-    /* renamed from: b */
-    public final void mo2275b(int i) {
-        C1299p c1299p = this.f14127a;
-        if (i == -1) {
-            if (c1299p.f54718Q0) {
-                return;
-            }
-            c1299p.finishFragment();
-            return;
-        }
-        if (i != 1 || c1299p.f54718Q0) {
-            return;
-        }
-        if (c1299p.f54775v0 != 3) {
-            AbstractC1097nl.m16822v1(c1299p.getParentActivity().getCurrentFocus());
-        }
-        byte b = c1299p.f54775v0;
-        if (b == 0) {
-            c1299p.m20627J0(true);
-            c1299p.m20623F0();
-            return;
-        }
-        int i2 = 0;
-        if (b == 1) {
-            while (true) {
-                oz8[] oz8VarArr = c1299p.f54757h;
-                if (i2 >= oz8VarArr.length) {
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationCancel(Animator animator) {
+        byte b = this.f13886a;
+        v08 v08Var = this.f13888c;
+        switch (b) {
+            case 0:
+                AnimatorSet animatorSet = v08Var.f77181Q;
+                if (animatorSet != null && animatorSet.equals(animator)) {
+                    v08Var.f77181Q = null;
                     break;
                 }
-                if (oz8VarArr[i2].f55811b.f51992f) {
-                    c1299p.f54700H0 = c1299p.f54696F0.shipping_options.get(i2);
+                break;
+            default:
+                AnimatorSet animatorSet2 = v08Var.f77181Q;
+                if (animatorSet2 != null && animatorSet2.equals(animator)) {
+                    v08Var.f77181Q = null;
                     break;
                 }
-                i2++;
-            }
-            c1299p.m20643i0();
-            return;
+                break;
         }
-        if (b == 2) {
-            c1299p.m20621D0();
-        } else if (b == 3) {
-            c1299p.m20636a0();
-        } else if (b == 6) {
-            c1299p.m20624G0(false);
+    }
+
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        byte b = this.f13886a;
+        boolean z = this.f13887b;
+        v08 v08Var = this.f13888c;
+        switch (b) {
+            case 0:
+                AnimatorSet animatorSet = v08Var.f77181Q;
+                if (animatorSet != null && animatorSet.equals(animator)) {
+                    if (!z) {
+                        v08Var.f77184R.setVisibility(4);
+                        break;
+                    } else {
+                        v08Var.f77178P.getContentView().setVisibility(4);
+                        break;
+                    }
+                }
+                break;
+            default:
+                AnimatorSet animatorSet2 = v08Var.f77181Q;
+                if (animatorSet2 != null && animatorSet2.equals(animator)) {
+                    if (!z) {
+                        v08Var.f77190T.setVisibility(4);
+                        break;
+                    } else {
+                        v08Var.f77187S.setVisibility(4);
+                        break;
+                    }
+                }
+                break;
         }
     }
 }

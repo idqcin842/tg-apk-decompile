@@ -1,74 +1,67 @@
 package p000;
 
-import android.util.Log;
-import java.util.ArrayList;
-import java.util.Iterator;
-import java.util.LinkedHashSet;
+import android.graphics.Canvas;
+import android.graphics.ColorFilter;
+import android.graphics.PorterDuff;
+import android.graphics.PorterDuffColorFilter;
+import android.graphics.Rect;
+import android.graphics.drawable.Drawable;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class tl4 implements rl4 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class tl4 extends Drawable {
 
     /* renamed from: a */
-    public final /* synthetic */ ul4 f70757a;
+    public Drawable f72596a;
 
-    public tl4(ul4 ul4Var) {
-        this.f70757a = ul4Var;
+    /* renamed from: b */
+    public float f72597b;
+
+    /* renamed from: c */
+    public int f72598c;
+
+    /* renamed from: a */
+    public final void m27959a(int i) {
+        if (this.f72598c != i) {
+            this.f72598c = i;
+            setColorFilter(new PorterDuffColorFilter(i, PorterDuff.Mode.MULTIPLY));
+        }
     }
 
-    @Override // p000.rl4
-    /* renamed from: a */
-    public final boolean mo23642a(ArrayList arrayList, ArrayList arrayList2) {
-        boolean m26867U;
-        ul4 ul4Var = this.f70757a;
-        ArrayList arrayList3 = ul4Var.f73644n;
-        if (ul4.m26847K(2)) {
-            Log.v("FragmentManager", "FragmentManager has the following pending actions inside of prepareBackStackState: " + ul4Var.f73631a);
-        }
-        if (ul4Var.f73634d.isEmpty()) {
-            Log.i("FragmentManager", "Ignoring call to start back stack pop because the back stack is empty.");
-            m26867U = false;
+    @Override // android.graphics.drawable.Drawable
+    public final void draw(Canvas canvas) {
+        Rect bounds = getBounds();
+        float f = this.f72597b;
+        Drawable drawable = this.f72596a;
+        if (f == 1.0f) {
+            drawable.setBounds(bounds);
         } else {
-            xa0 xa0Var = (xa0) AbstractC1442pw.m22206i(1, ul4Var.f73634d);
-            ul4Var.f73638h = xa0Var;
-            ArrayList arrayList4 = xa0Var.f82967a;
-            int size = arrayList4.size();
-            int i = 0;
-            while (i < size) {
-                Object obj = arrayList4.get(i);
-                i++;
-                qk4 qk4Var = ((lm4) obj).f39769b;
-                if (qk4Var != null) {
-                    qk4Var.f60118y = true;
-                }
-            }
-            m26867U = ul4Var.m26867U(arrayList, arrayList2, -1, 0);
+            drawable.setBounds((int) lbb.m15379x(bounds.width(), 2.0f, f, bounds.centerX()), (int) lbb.m15379x(bounds.height(), 2.0f, f, bounds.centerY()), (int) AbstractC0409hx.m11218B(bounds.width(), 2.0f, f, bounds.centerX()), (int) AbstractC0409hx.m11218B(bounds.height(), 2.0f, f, bounds.centerY()));
         }
-        if (!arrayList3.isEmpty() && arrayList.size() > 0) {
-            ((Boolean) arrayList2.get(arrayList.size() - 1)).getClass();
-            LinkedHashSet linkedHashSet = new LinkedHashSet();
-            int size2 = arrayList.size();
-            int i2 = 0;
-            while (i2 < size2) {
-                Object obj2 = arrayList.get(i2);
-                i2++;
-                linkedHashSet.addAll(ul4.m26846F((xa0) obj2));
-            }
-            int size3 = arrayList3.size();
-            int i3 = 0;
-            while (i3 < size3) {
-                Object obj3 = arrayList3.get(i3);
-                i3++;
-                if (obj3 != null) {
-                    xub.m31019f();
-                    return false;
-                }
-                Iterator it = linkedHashSet.iterator();
-                if (it.hasNext()) {
-                    throw null;
-                }
-            }
+        drawable.draw(canvas);
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final ColorFilter getColorFilter() {
+        Drawable drawable = this.f72596a;
+        if (drawable != null) {
+            return drawable.getColorFilter();
         }
-        return m26867U;
+        return null;
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final int getOpacity() {
+        return -2;
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void setAlpha(int i) {
+        this.f72596a.setAlpha(i);
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void setColorFilter(ColorFilter colorFilter) {
+        this.f72596a.setColorFilter(colorFilter);
     }
 }

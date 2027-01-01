@@ -1,45 +1,34 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.util.SparseArray;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class wd7 implements zb7 {
+public final class wd7 {
 
     /* renamed from: a */
-    public final int f80330a;
+    public final SparseArray f82655a;
+
+    /* renamed from: b */
+    public qu3 f82656b;
 
     public wd7(int i) {
-        this.f80330a = i;
+        this.f82655a = new SparseArray(i);
     }
 
-    @Override // p000.zb7
     /* renamed from: a */
-    public final uj4 mo1141a() {
-        return null;
-    }
-
-    @Override // p000.zb7
-    /* renamed from: c */
-    public final byte[] mo1143c() {
-        return null;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    public final void m30991a(qu3 qu3Var, int i, int i2) {
+        int m25078a = qu3Var.m25078a(i);
+        SparseArray sparseArray = this.f82655a;
+        wd7 wd7Var = (wd7) sparseArray.get(m25078a);
+        if (wd7Var == null) {
+            wd7Var = new wd7(1);
+            sparseArray.put(qu3Var.m25078a(i), wd7Var);
         }
-        return (obj instanceof wd7) && this.f80330a == ((wd7) obj).f80330a;
-    }
-
-    public final int hashCode() {
-        return this.f80330a;
-    }
-
-    public final String toString() {
-        return "Mp4AlternateGroup: " + this.f80330a;
-    }
-
-    @Override // p000.zb7
-    /* renamed from: b */
-    public final void mo1142b(ip6 ip6Var) {
+        if (i2 > i) {
+            wd7Var.m30991a(qu3Var, i + 1, i2);
+        } else {
+            wd7Var.f82656b = qu3Var;
+        }
     }
 }

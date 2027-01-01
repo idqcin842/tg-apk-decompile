@@ -2,7 +2,7 @@ package p003j$.util;
 
 import java.util.Set;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.l */
 /* loaded from: classes4.dex */
 public final class C0628l extends C0616h implements Set, Set {
@@ -14,8 +14,8 @@ public final class C0628l extends C0616h implements Set, Set {
         if (this == obj) {
             return true;
         }
-        synchronized (this.f32199b) {
-            equals = this.f32198a.equals(obj);
+        synchronized (this.f32221b) {
+            equals = this.f32220a.equals(obj);
         }
         return equals;
     }
@@ -23,8 +23,8 @@ public final class C0628l extends C0616h implements Set, Set {
     @Override // java.util.Collection, java.util.Set
     public final int hashCode() {
         int hashCode;
-        synchronized (this.f32199b) {
-            hashCode = this.f32198a.hashCode();
+        synchronized (this.f32221b) {
+            hashCode = this.f32220a.hashCode();
         }
         return hashCode;
     }

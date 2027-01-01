@@ -1,17 +1,17 @@
 .class public final Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSourceFactory;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lw23;
+.implements Lx23;
 
 
 # instance fields
-.field private final baseDataSourceFactory:Lw23;
+.field private final baseDataSourceFactory:Lx23;
 
 .field private final context:Landroid/content/Context;
 
-.field private final listener:Lyyb;
+.field private final listener:Lqme;
 
 .field private final mtprotoUris:Landroid/util/LongSparseArray;
     .annotation system Ldalvik/annotation/Signature;
@@ -31,39 +31,39 @@
     const/4 v0, 0x0
 
     .line 27
-    invoke-direct {p0, p1, p2, v0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSourceFactory;-><init>(Landroid/content/Context;Ljava/lang/String;Lyyb;)V
+    invoke-direct {p0, p1, p2, v0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSourceFactory;-><init>(Landroid/content/Context;Ljava/lang/String;Lqme;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Landroid/content/Context;Ljava/lang/String;Lyyb;)V
+.method public constructor <init>(Landroid/content/Context;Ljava/lang/String;Lqme;)V
     .locals 2
 
     .line 22
-    new-instance v0, Lwd4;
+    new-instance v0, Lsf4;
 
-    const/4 v1, 0x5
+    const/4 v1, 0x6
 
-    invoke-direct {v0, v1}, Lwd4;-><init>(B)V
+    invoke-direct {v0, v1}, Lsf4;-><init>(B)V
 
     .line 23
-    iput-object p2, v0, Lwd4;->d:Ljava/lang/Object;
+    iput-object p2, v0, Lsf4;->e:Ljava/lang/Object;
 
     .line 24
-    iput-object p3, v0, Lwd4;->c:Ljava/lang/Object;
+    iput-object p3, v0, Lsf4;->d:Ljava/lang/Object;
 
     const/4 p2, 0x1
 
     .line 25
-    iput-boolean p2, v0, Lwd4;->a:Z
+    iput-boolean p2, v0, Lsf4;->b:Z
 
     .line 26
-    invoke-direct {p0, p1, p3, v0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSourceFactory;-><init>(Landroid/content/Context;Lyyb;Lw23;)V
+    invoke-direct {p0, p1, p3, v0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSourceFactory;-><init>(Landroid/content/Context;Lqme;Lx23;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Landroid/content/Context;Lyyb;Lw23;)V
+.method public constructor <init>(Landroid/content/Context;Lqme;Lx23;)V
     .locals 1
 
     .line 1
@@ -97,11 +97,11 @@
 
     .line 16
     .line 17
-    iput-object p2, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSourceFactory;->listener:Lyyb;
+    iput-object p2, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSourceFactory;->listener:Lqme;
 
     .line 18
     .line 19
-    iput-object p3, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSourceFactory;->baseDataSourceFactory:Lw23;
+    iput-object p3, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSourceFactory;->baseDataSourceFactory:Lx23;
 
     .line 20
     .line 21
@@ -122,15 +122,15 @@
 
     .line 4
     .line 5
-    iget-object v2, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSourceFactory;->listener:Lyyb;
+    iget-object v2, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSourceFactory;->listener:Lqme;
 
     .line 6
     .line 7
-    iget-object v3, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSourceFactory;->baseDataSourceFactory:Lw23;
+    iget-object v3, p0, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSourceFactory;->baseDataSourceFactory:Lx23;
 
     .line 8
     .line 9
-    invoke-interface {v3}, Lw23;->createDataSource()Ly23;
+    invoke-interface {v3}, Lx23;->createDataSource()Lz23;
 
     .line 10
     .line 11
@@ -142,7 +142,7 @@
 
     .line 14
     .line 15
-    invoke-direct {v0, v1, v2, v3, p0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;-><init>(Landroid/content/Context;Lyyb;Ly23;Landroid/util/LongSparseArray;)V
+    invoke-direct {v0, v1, v2, v3, p0}, Lorg/telegram/messenger/secretmedia/ExtendedDefaultDataSource;-><init>(Landroid/content/Context;Lqme;Lz23;Landroid/util/LongSparseArray;)V
 
     .line 16
     .line 17
@@ -150,7 +150,7 @@
     return-object v0
 .end method
 
-.method public bridge synthetic createDataSource()Ly23;
+.method public bridge synthetic createDataSource()Lz23;
     .locals 0
 
     .line 19

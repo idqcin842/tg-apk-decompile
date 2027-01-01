@@ -3,12 +3,12 @@ package com.google.android.recaptcha.internal;
 import java.util.Collections;
 import java.util.Iterator;
 import java.util.Map;
-import p000.bve;
-import p000.im4;
-import p000.ix5;
-import p000.wdb;
+import p000.kp5;
+import p000.oag;
+import p000.t1e;
+import p000.ui4;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 final class zzsd {
     private static final zzsd zzb = new zzsd(true);
@@ -118,7 +118,7 @@ final class zzsd {
                 i = zzqv.zzB((longValue << 1) ^ (longValue >> 63));
                 return zzA2 + i;
             default:
-                im4.m11831l("There is no way to get here, but the compiler thinks otherwise.");
+                ui4.m29127n("There is no way to get here, but the compiler thinks otherwise.");
                 return 0;
         }
     }
@@ -148,7 +148,7 @@ final class zzsd {
         zzscVar.zzg();
         if (zzscVar.zze() != zzvh.MESSAGE) {
             if (z) {
-                wdb.m29485b("Lazy fields must be message-valued");
+                t1e.m27432h("Lazy fields must be message-valued");
                 return;
             } else {
                 this.zza.put(zzscVar, zzl(value));
@@ -182,7 +182,7 @@ final class zzsd {
         if (value instanceof zztc) {
             return true;
         }
-        ix5.m12226k("Wrong object type used with protocol message reflection.");
+        kp5.m14729j("Wrong object type used with protocol message reflection.");
         return false;
     }
 
@@ -203,7 +203,7 @@ final class zzsd {
             zzA2 = zzqv.zzA(zza) + zzqv.zzA(16);
             int zzA3 = zzqv.zzA(24);
             int zza2 = ((zztc) value).zza();
-            zzx = bve.m3323a(zza2, zza2, zzA3);
+            zzx = oag.m18515n(zza2, zza2, zzA3);
         } else {
             int zza3 = ((zzsc) entry.getKey()).zza();
             zzA = zzqv.zzA(8) << 1;

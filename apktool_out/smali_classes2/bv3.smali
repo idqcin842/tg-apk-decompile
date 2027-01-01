@@ -1,154 +1,80 @@
 .class public final Lbv3;
-.super Ls49;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ltba;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Lxx3;
+.field public final synthetic T2:Llv3;
 
 
 # direct methods
-.method public constructor <init>(Lxx3;)V
-    .locals 0
+.method public constructor <init>(Llv3;Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Ls7e;)V
+    .locals 8
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lbv3;->T2:Llv3;
 
     .line 2
     .line 3
+    const/4 v2, 0x0
+
     .line 4
-    iput-object p1, p0, Lbv3;->a:Lxx3;
+    const/4 v4, 0x0
 
     .line 5
+    const/4 v6, 0x0
+
     .line 6
+    move-object v0, p0
+
+    .line 7
+    move-object v1, p2
+
+    .line 8
+    move-object v3, p3
+
+    .line 9
+    move-object v5, p4
+
+    .line 10
+    move-object v7, p5
+
+    .line 11
+    invoke-direct/range {v0 .. v7}, Ltba;-><init>(Landroid/content/Context;Ljava/util/ArrayList;Ljava/lang/String;ZLjava/lang/String;ZLs7e;)V
+
+    .line 12
+    .line 13
+    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final d(Landroid/graphics/Rect;Landroid/view/View;Landroidx/recyclerview/widget/RecyclerView;Lg59;)V
-    .locals 2
+.method public final H0(Ljg6;ILorg/telegram/tgnet/TLRPC$TL_forumTopic;Z)V
+    .locals 0
 
     .line 1
-    invoke-static {p2}, Landroidx/recyclerview/widget/RecyclerView;->S(Landroid/view/View;)I
+    new-instance p3, Lwc7;
 
     .line 2
     .line 3
-    .line 4
-    move-result p2
+    const/16 p4, 0x17
 
+    .line 4
     .line 5
-    iget-object p0, p0, Lbv3;->a:Lxx3;
+    invoke-direct {p3, p0, p1, p2, p4}, Lwc7;-><init>(Ljava/lang/Object;Ljava/lang/Object;IB)V
 
     .line 6
     .line 7
-    iget-object p3, p0, Lxx3;->i0:Lav3;
-
     .line 8
-    .line 9
-    invoke-virtual {p3}, Landroidx/recyclerview/widget/RecyclerView;->getAdapter()Lm49;
+    const-wide/16 p0, 0x64
 
+    .line 9
     .line 10
+    invoke-static {p3, p0, p1}, Lgm;->i3(Ljava/lang/Runnable;J)V
+
     .line 11
     .line 12
-    move-result-object p3
-
     .line 13
-    iget-object p4, p0, Lxx3;->o0:Lcx3;
-
-    .line 14
-    .line 15
-    const/4 v0, 0x0
-
-    .line 16
-    if-ne p3, p4, :cond_0
-
-    .line 17
-    .line 18
-    iget p3, p4, Lcx3;->J:I
-
-    .line 19
-    .line 20
-    if-ne p2, p3, :cond_0
-
-    .line 21
-    .line 22
-    invoke-virtual {p1, v0, v0, v0, v0}, Landroid/graphics/Rect;->set(IIII)V
-
-    .line 23
-    .line 24
-    .line 25
-    return-void
-
-    .line 26
-    :cond_0
-    if-nez p2, :cond_1
-
-    .line 27
-    .line 28
-    invoke-virtual {p4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 29
-    .line 30
-    .line 31
-    :cond_1
-    iput v0, p1, Landroid/graphics/Rect;->left:I
-
-    .line 32
-    .line 33
-    iput v0, p1, Landroid/graphics/Rect;->bottom:I
-
-    .line 34
-    .line 35
-    const/high16 p3, 0x40000000    # 2.0f
-
-    .line 36
-    .line 37
-    invoke-static {p3}, Lnl;->M(F)I
-
-    .line 38
-    .line 39
-    .line 40
-    move-result v1
-
-    .line 41
-    iput v1, p1, Landroid/graphics/Rect;->top:I
-
-    .line 42
-    .line 43
-    iget-object p0, p0, Lxx3;->j0:Ldx3;
-
-    .line 44
-    .line 45
-    invoke-virtual {p4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 46
-    .line 47
-    .line 48
-    invoke-virtual {p0, p2}, Lt24;->C1(I)Z
-
-    .line 49
-    .line 50
-    .line 51
-    move-result p0
-
-    .line 52
-    if-nez p0, :cond_2
-
-    .line 53
-    .line 54
-    invoke-static {p3}, Lnl;->M(F)I
-
-    .line 55
-    .line 56
-    .line 57
-    move-result v0
-
-    .line 58
-    :cond_2
-    iput v0, p1, Landroid/graphics/Rect;->right:I
-
-    .line 59
-    .line 60
     return-void
 .end method

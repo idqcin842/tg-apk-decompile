@@ -1,55 +1,32 @@
 package p000;
 
-import android.os.Bundle;
-import android.os.Parcel;
-import android.os.Parcelable;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class u1d extends h1d {
-    @Override // p000.h1d
-    /* renamed from: a */
-    public final boolean mo2192a(int i, Parcel parcel, Parcel parcel2, int i2) {
-        if (i == 2) {
-            Parcelable.Creator creator = Bundle.CREATOR;
-            Bundle bundle = (Bundle) m1d.m15286a(parcel);
-            m1d.m15287b(parcel);
-            mo4460e(bundle);
-            return true;
-        }
-        if (i == 3) {
-            Parcelable.Creator creator2 = Bundle.CREATOR;
-            Bundle bundle2 = (Bundle) m1d.m15286a(parcel);
-            m1d.m15287b(parcel);
-            mo4458c(bundle2);
-            return true;
-        }
-        if (i == 4) {
-            Parcelable.Creator creator3 = Bundle.CREATOR;
-            Bundle bundle3 = (Bundle) m1d.m15286a(parcel);
-            m1d.m15287b(parcel);
-            mo4459d(bundle3);
-            return true;
-        }
-        if (i != 5) {
-            return false;
-        }
-        Parcelable.Creator creator4 = Bundle.CREATOR;
-        Bundle bundle4 = (Bundle) m1d.m15286a(parcel);
-        m1d.m15287b(parcel);
-        mo4457b(bundle4);
-        return true;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class u1d extends t1d {
+    public long hash;
+    public ArrayList<TLRPC.Reaction> reactions;
+
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.reactions";
     }
 
-    /* renamed from: b */
-    public abstract void mo4457b(Bundle bundle);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.hash = inputSerializedData.readInt64(z);
+        this.reactions = Vector.deserialize(inputSerializedData, new vpa((byte) 16), z);
+    }
 
-    /* renamed from: c */
-    public abstract void mo4458c(Bundle bundle);
-
-    /* renamed from: d */
-    public abstract void mo4459d(Bundle bundle);
-
-    /* renamed from: e */
-    public abstract void mo4460e(Bundle bundle);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-352454890);
+        outputSerializedData.writeInt64(this.hash);
+        Vector.serialize(outputSerializedData, this.reactions);
+    }
 }

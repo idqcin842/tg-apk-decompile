@@ -1,6 +1,6 @@
 .class public Lorg/webrtc/RtpReceiver;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -409,11 +409,11 @@
 
     .line 4
     .line 5
-    new-instance p1, Lqo9;
+    new-instance p1, Lup9;
 
     .line 6
     .line 7
-    invoke-direct {p1, p0}, Lqo9;-><init>(Lorg/webrtc/RtpReceiver;)V
+    invoke-direct {p1, p0}, Lup9;-><init>(Lorg/webrtc/RtpReceiver;)V
 
     .line 8
     .line 9
@@ -427,24 +427,23 @@
 
     .line 14
     :cond_0
-    new-instance v1, Lr78;
+    new-instance v1, Lvp9;
 
     .line 15
     .line 16
-    const/16 v2, 0x19
+    const/4 v2, 0x0
 
     .line 17
-    .line 18
-    invoke-direct {v1, p0, p1, v2}, Lr78;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v1, p0, p1, v2}, Lvp9;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
+    .line 18
     .line 19
     .line 20
-    .line 21
     invoke-virtual {v0, v1}, Lorg/webrtc/NativeLifecycleLock;->run(Lorg/webrtc/NativeLifecycleLock$NativePointerRunnable;)V
 
+    .line 21
     .line 22
     .line 23
-    .line 24
     return-void
 .end method
 
@@ -456,11 +455,11 @@
 
     .line 2
     .line 3
-    new-instance v1, Lqo9;
+    new-instance v1, Lup9;
 
     .line 4
     .line 5
-    invoke-direct {v1, p0}, Lqo9;-><init>(Lorg/webrtc/RtpReceiver;)V
+    invoke-direct {v1, p0}, Lup9;-><init>(Lorg/webrtc/RtpReceiver;)V
 
     .line 6
     .line 7
@@ -500,15 +499,15 @@
 
     .line 2
     .line 3
-    new-instance v0, Lsw8;
+    new-instance v0, Lvr8;
 
     .line 4
     .line 5
-    const/16 v1, 0x12
+    const/16 v1, 0x18
 
     .line 6
     .line 7
-    invoke-direct {v0, v1}, Lsw8;-><init>(B)V
+    invoke-direct {v0, v1}, Lvr8;-><init>(B)V
 
     .line 8
     .line 9
@@ -536,15 +535,15 @@
 
     .line 2
     .line 3
-    new-instance v0, Lsw8;
+    new-instance v0, Lvr8;
 
     .line 4
     .line 5
-    const/16 v1, 0x13
+    const/16 v1, 0x19
 
     .line 6
     .line 7
-    invoke-direct {v0, v1}, Lsw8;-><init>(B)V
+    invoke-direct {v0, v1}, Lvr8;-><init>(B)V
 
     .line 8
     .line 9
@@ -572,15 +571,15 @@
 
     .line 2
     .line 3
-    new-instance v0, Lme9;
+    new-instance v0, Lt99;
 
     .line 4
     .line 5
-    const/16 v1, 0xc
+    const/16 v1, 0x10
 
     .line 6
     .line 7
-    invoke-direct {v0, p1, v1}, Lme9;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v0, p1, v1}, Lt99;-><init>(Ljava/lang/Object;B)V
 
     .line 8
     .line 9

@@ -1,6 +1,6 @@
 package org.jni_zero;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 public class GEN_JNI {
     public static native void org_jni_1zero_CommonApis_deleteDeleterBasePtr(long j, long j2);
@@ -12,10 +12,10 @@ public class GEN_JNI {
     public static native void org_webrtc_AudioTrack_setVolume(long j, double d);
 
     /* renamed from: org_webrtc_BuiltinAudioDecoderFactoryFactory_createBuiltinAudioDecoderFactory */
-    public static native long m17911xee0ec63a();
+    public static native long m18846xee0ec63a();
 
     /* renamed from: org_webrtc_BuiltinAudioEncoderFactoryFactory_createBuiltinAudioEncoderFactory */
-    public static native long m17912x43b3868a();
+    public static native long m18847x43b3868a();
 
     public static native long org_webrtc_CallSessionFileRotatingLogSink_addSink(Object obj, int i, int i2);
 

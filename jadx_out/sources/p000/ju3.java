@@ -1,22 +1,41 @@
 package p000;
 
-import android.widget.EditText;
-import java.lang.ref.WeakReference;
+import java.util.concurrent.ThreadPoolExecutor;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class ju3 extends ls3 {
+public final class ju3 extends e5h {
 
     /* renamed from: a */
-    public final WeakReference f35137a;
+    public final /* synthetic */ e5h f35280a;
 
-    public ju3(EditText editText) {
-        this.f35137a = new WeakReference(editText);
+    /* renamed from: b */
+    public final /* synthetic */ ThreadPoolExecutor f35281b;
+
+    public ju3(e5h e5hVar, ThreadPoolExecutor threadPoolExecutor) {
+        this.f35280a = e5hVar;
+        this.f35281b = threadPoolExecutor;
     }
 
-    @Override // p000.ls3
+    @Override // p000.e5h
     /* renamed from: a */
-    public final void mo13548a() {
-        ku3.m14400a((EditText) this.f35137a.get(), 1);
+    public final void mo5508a(Throwable th) {
+        ThreadPoolExecutor threadPoolExecutor = this.f35281b;
+        try {
+            this.f35280a.mo5508a(th);
+        } finally {
+            threadPoolExecutor.shutdown();
+        }
+    }
+
+    @Override // p000.e5h
+    /* renamed from: b */
+    public final void mo5509b(lkf lkfVar) {
+        ThreadPoolExecutor threadPoolExecutor = this.f35281b;
+        try {
+            this.f35280a.mo5509b(lkfVar);
+        } finally {
+            threadPoolExecutor.shutdown();
+        }
     }
 }

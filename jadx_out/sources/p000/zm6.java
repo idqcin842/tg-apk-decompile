@@ -1,48 +1,92 @@
 package p000;
 
 import org.telegram.SQLite.SQLitePreparedStatement;
+import org.telegram.tgnet.NativeByteBuffer;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final /* synthetic */ class zm6 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ ho6 f90958a;
+    public final /* synthetic */ byte f93711a;
 
     /* renamed from: b */
-    public final /* synthetic */ long f90959b;
+    public final /* synthetic */ dq6 f93712b;
 
     /* renamed from: c */
-    public final /* synthetic */ byte f90960c;
+    public final /* synthetic */ TLRPC.TL_messages_stickerSet f93713c;
 
-    /* renamed from: d */
-    public final /* synthetic */ double f90961d;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public /* synthetic */ zm6(ho6 ho6Var, long j, int i, double d) {
-        this.f90958a = ho6Var;
-        this.f90959b = j;
-        this.f90960c = i;
-        this.f90961d = d;
+    public /* synthetic */ zm6(dq6 dq6Var, TLRPC.TL_messages_stickerSet tL_messages_stickerSet, byte b) {
+        this.f93711a = b;
+        this.f93712b = dq6Var;
+        this.f93713c = tL_messages_stickerSet;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        ho6 ho6Var = this.f90958a;
-        long j = this.f90959b;
-        byte b = this.f90960c;
-        double d = this.f90961d;
-        try {
-            SQLitePreparedStatement executeFast = ho6Var.getMessagesStorage().f66100b.executeFast("REPLACE INTO chat_hints VALUES(?, ?, ?, ?)");
-            executeFast.requery();
-            executeFast.bindLong(1, j);
-            executeFast.bindInteger(2, b);
-            executeFast.bindDouble(3, d);
-            executeFast.bindInteger(4, ((int) System.currentTimeMillis()) / 1000);
-            executeFast.step();
-            executeFast.dispose();
-        } catch (Exception e) {
-            f84.m7252g(e);
+        byte b = this.f93711a;
+        TLRPC.TL_messages_stickerSet tL_messages_stickerSet = this.f93713c;
+        dq6 dq6Var = this.f93712b;
+        switch (b) {
+            case 0:
+                dq6Var.f12920Q.m13139k(tL_messages_stickerSet.set.f52128id, tL_messages_stickerSet);
+                dq6Var.getNotificationCenter().m32101k(67, Long.valueOf(tL_messages_stickerSet.set.f52128id), tL_messages_stickerSet);
+                break;
+            case 1:
+                dq6Var.f12920Q.m13139k(tL_messages_stickerSet.set.f52128id, tL_messages_stickerSet);
+                dq6Var.getNotificationCenter().m32101k(67, Long.valueOf(tL_messages_stickerSet.set.f52128id), tL_messages_stickerSet);
+                break;
+            case 2:
+                jg6 jg6Var = dq6Var.f12905L[4];
+                for (int i = 0; i < tL_messages_stickerSet.documents.size(); i++) {
+                    TLRPC.Document document = tL_messages_stickerSet.documents.get(i);
+                    jg6Var.m13139k(document.f52117id, document);
+                }
+                break;
+            case 3:
+                try {
+                    SQLitePreparedStatement executeFast = dq6Var.getMessagesStorage().f26609b.executeFast("REPLACE INTO web_recent_v3 VALUES(?, ?, ?, ?, ?, ?, ?, ?, ?, ?)");
+                    executeFast.requery();
+                    executeFast.bindString(1, "s_" + tL_messages_stickerSet.set.f52128id);
+                    executeFast.bindInteger(2, 6);
+                    executeFast.bindString(3, "");
+                    executeFast.bindString(4, "");
+                    executeFast.bindString(5, "");
+                    executeFast.bindInteger(6, 0);
+                    executeFast.bindInteger(7, 0);
+                    executeFast.bindInteger(8, 0);
+                    executeFast.bindInteger(9, 0);
+                    NativeByteBuffer nativeByteBuffer = new NativeByteBuffer(tL_messages_stickerSet.getObjectSize());
+                    tL_messages_stickerSet.serializeToStream(nativeByteBuffer);
+                    executeFast.bindByteBuffer(10, nativeByteBuffer);
+                    executeFast.step();
+                    nativeByteBuffer.reuse();
+                    executeFast.dispose();
+                    break;
+                } catch (Exception e) {
+                    u94.m28732g(e);
+                }
+            default:
+                try {
+                    SQLitePreparedStatement executeFast2 = dq6Var.getMessagesStorage().f26609b.executeFast("REPLACE INTO stickersets2 VALUES(?, ?, ?, ?, ?)");
+                    executeFast2.requery();
+                    NativeByteBuffer nativeByteBuffer2 = new NativeByteBuffer(tL_messages_stickerSet.getObjectSize());
+                    tL_messages_stickerSet.serializeToStream(nativeByteBuffer2);
+                    executeFast2.bindLong(1, tL_messages_stickerSet.set.f52128id);
+                    executeFast2.bindByteBuffer(2, nativeByteBuffer2);
+                    executeFast2.bindInteger(3, tL_messages_stickerSet.set.hash);
+                    executeFast2.bindLong(4, System.currentTimeMillis());
+                    String str = tL_messages_stickerSet.set.short_name;
+                    executeFast2.bindString(5, str != null ? str.toLowerCase() : "");
+                    executeFast2.step();
+                    nativeByteBuffer2.reuse();
+                    executeFast2.dispose();
+                    break;
+                } catch (Exception e2) {
+                    u94.m28732g(e2);
+                    return;
+                }
         }
     }
 }

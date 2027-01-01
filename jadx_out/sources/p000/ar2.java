@@ -1,38 +1,39 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class ar2 implements Runnable {
+import java.io.IOException;
+import java.util.Iterator;
+import p003j$.util.Objects;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ar2 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f3233a;
+    public String f3030a;
 
-    /* renamed from: b */
-    public final /* synthetic */ nr2 f3234b;
-
-    public /* synthetic */ ar2(nr2 nr2Var, byte b) {
-        this.f3233a = b;
-        this.f3234b = nr2Var;
+    public ar2(String str) {
+        str.getClass();
+        this.f3030a = str;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f3233a;
-        nr2 nr2Var = this.f3234b;
-        switch (b) {
-            case 0:
-                nr2Var.m16985e0();
-                break;
-            case 1:
-                if (nr2Var.f46764K) {
-                    nr2Var.f46784d.f30740d.requestFocus();
-                    AbstractC1097nl.m16619G3(nr2Var.f46784d.f30740d);
-                    break;
+    /* renamed from: b */
+    public static CharSequence m1479b(Object obj) {
+        Objects.requireNonNull(obj);
+        return obj instanceof CharSequence ? (CharSequence) obj : obj.toString();
+    }
+
+    /* renamed from: a */
+    public final void m1480a(StringBuilder sb, Iterator it) {
+        try {
+            if (it.hasNext()) {
+                sb.append(m1479b(it.next()));
+                while (it.hasNext()) {
+                    sb.append((CharSequence) this.f3030a);
+                    sb.append(m1479b(it.next()));
                 }
-                break;
-            default:
-                nr2Var.presentFragment(vr1.m27927ga(nr2Var.f46762I), true);
-                break;
+            }
+        } catch (IOException e) {
+            ax6.m1733e(e);
         }
     }
 }

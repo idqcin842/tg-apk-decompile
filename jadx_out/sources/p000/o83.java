@@ -1,27 +1,42 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class o83 extends AbstractC0953jp {
+public final /* synthetic */ class o83 implements hcb {
 
-    /* renamed from: c */
-    public final /* synthetic */ byte f48207c;
+    /* renamed from: a */
+    public final /* synthetic */ byte f49744a;
 
-    @Override // p000.AbstractC0953jp
-    /* renamed from: h */
-    public final int mo13465h(int i, int i2) {
-        switch (this.f48207c) {
-            case 1:
-                return i % i2;
-            default:
-                return super.mo13465h(i, i2);
-        }
+    /* renamed from: b */
+    public final /* synthetic */ Object f49745b;
+
+    public /* synthetic */ o83(Object obj, byte b) {
+        this.f49744a = b;
+        this.f49745b = obj;
     }
 
-    @Override // p000.AbstractC0953jp
-    /* renamed from: i */
-    public final int mo3592i(int i) {
-        byte b = this.f48207c;
-        return 1;
+    @Override // p000.hcb
+    public final Object get() {
+        byte b = this.f49744a;
+        Object obj = this.f49745b;
+        switch (b) {
+            case 0:
+                try {
+                    return (lx6) ((Class) obj).getConstructor(null).newInstance(null);
+                } catch (Exception e) {
+                    xp9.m32148k(e);
+                    return null;
+                }
+            case 1:
+                return (l83) obj;
+            case 2:
+                return (q83) obj;
+            case 3:
+                return (x93) obj;
+            case 4:
+                return (w83) obj;
+            default:
+                return (y89) obj;
+        }
     }
 }

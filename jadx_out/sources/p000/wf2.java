@@ -1,101 +1,89 @@
 package p000;
 
+import java.lang.reflect.Constructor;
 import java.lang.reflect.Method;
-import java.util.HashMap;
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Map;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class wf2 {
+public final class wf2 implements vf2, wv5, uv5 {
 
-    /* renamed from: c */
-    public static final wf2 f80417c = new wf2();
+    /* renamed from: b */
+    public static final Map f82778b;
 
     /* renamed from: a */
-    public final HashMap f80418a = new HashMap();
+    public final Class f82779a;
 
-    /* renamed from: b */
-    public final HashMap f80419b = new HashMap();
-
-    /* renamed from: b */
-    public static void m29501b(HashMap hashMap, vf2 vf2Var, dz5 dz5Var, Class cls) {
-        dz5 dz5Var2 = (dz5) hashMap.get(vf2Var);
-        if (dz5Var2 == null) {
-            hashMap.put(vf2Var, dz5Var);
-            return;
+    static {
+        int i = 0;
+        List m7103b = fj2.m7103b(fp4.class, hp4.class, vp4.class, xp4.class, yp4.class, zp4.class, aq4.class, bq4.class, cq4.class, dq4.class, gp4.class, ip4.class, jp4.class, kp4.class, lp4.class, mp4.class, np4.class, op4.class, pp4.class, qp4.class, sp4.class, tp4.class, up4.class);
+        ArrayList arrayList = new ArrayList(gj2.m8615c(m7103b));
+        for (Object obj : m7103b) {
+            int i2 = i + 1;
+            if (i < 0) {
+                throw new ArithmeticException("Index overflow has happened.");
+            }
+            arrayList.add(new mx7((Class) obj, Integer.valueOf(i)));
+            i = i2;
         }
-        if (dz5Var == dz5Var2) {
-            return;
-        }
-        throw new IllegalArgumentException("Method " + vf2Var.f75894b.getName() + " in " + cls.getName() + " already declared with different @OnLifecycleEvent value: previous value " + dz5Var2 + ", new value " + dz5Var);
+        f82778b = bj6.m2428d(arrayList);
     }
 
+    public wf2(Class cls) {
+        cls.getClass();
+        this.f82779a = cls;
+    }
+
+    @Override // p000.vf2
     /* renamed from: a */
-    public final uf2 m29502a(Class cls, Method[] methodArr) {
-        int i;
-        Class superclass = cls.getSuperclass();
-        HashMap hashMap = new HashMap();
-        HashMap hashMap2 = this.f80418a;
-        if (superclass != null) {
-            uf2 uf2Var = (uf2) hashMap2.get(superclass);
-            if (uf2Var == null) {
-                uf2Var = m29502a(superclass, null);
-            }
-            hashMap.putAll(uf2Var.f72897b);
+    public final Class mo15946a() {
+        return this.f82779a;
+    }
+
+    /* renamed from: b */
+    public final String m31023b() {
+        String m31077b;
+        Class cls = this.f82779a;
+        cls.getClass();
+        String str = null;
+        if (cls.isAnonymousClass()) {
+            return null;
         }
-        for (Class<?> cls2 : cls.getInterfaces()) {
-            uf2 uf2Var2 = (uf2) hashMap2.get(cls2);
-            if (uf2Var2 == null) {
-                uf2Var2 = m29502a(cls2, null);
+        if (!cls.isLocalClass()) {
+            if (!cls.isArray()) {
+                String m31077b2 = whg.m31077b(cls.getName());
+                return m31077b2 == null ? cls.getSimpleName() : m31077b2;
             }
-            for (Map.Entry entry : uf2Var2.f72897b.entrySet()) {
-                m29501b(hashMap, (vf2) entry.getKey(), (dz5) entry.getValue(), cls);
+            Class<?> componentType = cls.getComponentType();
+            if (componentType.isPrimitive() && (m31077b = whg.m31077b(componentType.getName())) != null) {
+                str = m31077b.concat("Array");
             }
+            return str == null ? "Array" : str;
         }
-        if (methodArr == null) {
-            try {
-                methodArr = cls.getDeclaredMethods();
-            } catch (NoClassDefFoundError e) {
-                throw new IllegalArgumentException("The observer class has some methods that use newer APIs which are not available in the current OS version. Lifecycles cannot access even other methods so you should make sure that your observer classes only access framework classes that are available in your min API level OR use lifecycle:compiler annotation processor.", e);
-            }
+        String simpleName = cls.getSimpleName();
+        Method enclosingMethod = cls.getEnclosingMethod();
+        if (enclosingMethod != null) {
+            return hab.m10302g(simpleName, enclosingMethod.getName() + '$', simpleName);
         }
-        boolean z = false;
-        for (Method method : methodArr) {
-            rp7 rp7Var = (rp7) method.getAnnotation(rp7.class);
-            if (rp7Var != null) {
-                Class<?>[] parameterTypes = method.getParameterTypes();
-                if (parameterTypes.length <= 0) {
-                    i = 0;
-                } else {
-                    if (!nz5.class.isAssignableFrom(parameterTypes[0])) {
-                        ix5.m12226k("invalid parameter type. Must be one and instanceof LifecycleOwner");
-                        return null;
-                    }
-                    i = 1;
-                }
-                dz5 value = rp7Var.value();
-                if (parameterTypes.length > 1) {
-                    if (!dz5.class.isAssignableFrom(parameterTypes[1])) {
-                        ix5.m12226k("invalid parameter type. second arg must be an event");
-                        return null;
-                    }
-                    if (value != dz5.ON_ANY) {
-                        ix5.m12226k("Second arg is supported only for ON_ANY value");
-                        return null;
-                    }
-                    i = 2;
-                }
-                if (parameterTypes.length > 2) {
-                    ix5.m12226k("cannot have more than 2 params");
-                    return null;
-                }
-                m29501b(hashMap, new vf2(i, method), value, cls);
-                z = true;
-            }
+        Constructor<?> enclosingConstructor = cls.getEnclosingConstructor();
+        if (enclosingConstructor == null) {
+            int indexOf = simpleName.indexOf(36, 0);
+            return indexOf == -1 ? simpleName : simpleName.substring(indexOf + 1, simpleName.length());
         }
-        uf2 uf2Var3 = new uf2(hashMap);
-        hashMap2.put(cls, uf2Var3);
-        this.f80419b.put(cls, Boolean.valueOf(z));
-        return uf2Var3;
+        return hab.m10302g(simpleName, enclosingConstructor.getName() + '$', simpleName);
+    }
+
+    public final boolean equals(Object obj) {
+        return (obj instanceof wf2) && qbh.m24653a(this).equals(qbh.m24653a((wf2) obj));
+    }
+
+    public final int hashCode() {
+        return qbh.m24653a(this).hashCode();
+    }
+
+    public final String toString() {
+        return this.f82779a + " (Kotlin reflection is not available)";
     }
 }

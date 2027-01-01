@@ -1,80 +1,38 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class xk3 extends AbstractC1672w1 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class xk3 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f84036a;
+    public final /* synthetic */ byte f86240a;
 
     /* renamed from: b */
-    public final nh0 f84037b;
+    public final /* synthetic */ gl3 f86241b;
 
-    public xk3(byte b) {
-        this.f84036a = b;
+    public /* synthetic */ xk3(gl3 gl3Var, byte b) {
+        this.f86240a = b;
+        this.f86241b = gl3Var;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f86240a;
+        gl3 gl3Var = this.f86241b;
         switch (b) {
+            case 0:
+                gl3Var.f22976h = true;
+                gl3Var.m8706d(null);
+                break;
             case 1:
-                this.f84037b = new qjb();
+                gl3Var.m8706d(null);
+                break;
+            case 2:
+                gl3Var.m8706d(null);
                 break;
             default:
-                this.f84037b = new wk3();
+                gl3Var.m8708f(2, "I recorded it this morning on my way to the office.");
                 break;
         }
-    }
-
-    @Override // p000.AbstractC1672w1
-    /* renamed from: a */
-    public final void mo2603a(CharSequence charSequence) {
-        byte b = this.f84036a;
-    }
-
-    @Override // p000.AbstractC1672w1
-    /* renamed from: b */
-    public final boolean mo10067b(nh0 nh0Var) {
-        switch (this.f84036a) {
-            case 0:
-                return true;
-            default:
-                return super.mo10067b(nh0Var);
-        }
-    }
-
-    @Override // p000.AbstractC1672w1
-    /* renamed from: e */
-    public final nh0 mo2605e() {
-        byte b = this.f84036a;
-        nh0 nh0Var = this.f84037b;
-        switch (b) {
-            case 0:
-                return (wk3) nh0Var;
-            default:
-                return (qjb) nh0Var;
-        }
-    }
-
-    @Override // p000.AbstractC1672w1
-    /* renamed from: f */
-    public final boolean mo10068f() {
-        switch (this.f84036a) {
-            case 0:
-                return true;
-            default:
-                return super.mo10068f();
-        }
-    }
-
-    @Override // p000.AbstractC1672w1
-    /* renamed from: h */
-    public final ai2 mo2607h(al3 al3Var) {
-        switch (this.f84036a) {
-            case 0:
-                return ai2.m1020a(al3Var.f2276b);
-            default:
-                return null;
-        }
-    }
-
-    /* renamed from: i */
-    private final void m30729i(CharSequence charSequence) {
     }
 }

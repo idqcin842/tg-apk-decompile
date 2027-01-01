@@ -1,43 +1,28 @@
-.class public final Lrc7;
+.class public final synthetic Lrc7;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljava/util/concurrent/ExecutorService;
-.implements Ljava/lang/AutoCloseable;
-
-
-# static fields
-.field public static final b:Ljava/lang/ThreadLocal;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final a:Ljava/util/concurrent/ThreadPoolExecutor;
+.field public final synthetic a:Lhd7;
+
+.field public final synthetic b:J
+
+.field public final synthetic c:J
+
+.field public final synthetic d:I
+
+.field public final synthetic e:I
+
+.field public final synthetic f:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
-
-    .line 1
-    new-instance v0, Ljava/lang/ThreadLocal;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/lang/ThreadLocal;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    sput-object v0, Lrc7;->b:Ljava/lang/ThreadLocal;
-
-    .line 7
-    .line 8
-    return-void
-.end method
-
-.method public constructor <init>()V
-    .locals 10
+.method public synthetic constructor <init>(Lhd7;JJIII)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -45,125 +30,44 @@
     .line 2
     .line 3
     .line 4
-    invoke-static {}, Ljava/util/concurrent/Executors;->defaultThreadFactory()Ljava/util/concurrent/ThreadFactory;
+    iput-object p1, p0, Lrc7;->a:Lhd7;
 
     .line 5
     .line 6
-    .line 7
-    move-result-object v0
+    iput-wide p2, p0, Lrc7;->b:J
 
+    .line 7
     .line 8
-    invoke-static {}, Ljava/lang/Runtime;->getRuntime()Ljava/lang/Runtime;
+    iput-wide p4, p0, Lrc7;->c:J
 
     .line 9
     .line 10
-    .line 11
-    move-result-object v1
+    iput p6, p0, Lrc7;->d:I
 
+    .line 11
     .line 12
-    invoke-virtual {v1}, Ljava/lang/Runtime;->availableProcessors()I
+    iput p7, p0, Lrc7;->e:I
 
     .line 13
     .line 14
+    iput p8, p0, Lrc7;->f:I
+
     .line 15
-    move-result v3
-
     .line 16
-    new-instance v2, Ljava/util/concurrent/ThreadPoolExecutor;
-
-    .line 17
-    .line 18
-    new-instance v8, Ljava/util/concurrent/LinkedBlockingQueue;
-
-    .line 19
-    .line 20
-    invoke-direct {v8}, Ljava/util/concurrent/LinkedBlockingQueue;-><init>()V
-
-    .line 21
-    .line 22
-    .line 23
-    new-instance v9, Ll83;
-
-    .line 24
-    .line 25
-    invoke-direct {v9, v0}, Ll83;-><init>(Ljava/util/concurrent/ThreadFactory;)V
-
-    .line 26
-    .line 27
-    .line 28
-    const-wide/16 v5, 0x3c
-
-    .line 29
-    .line 30
-    sget-object v7, Ljava/util/concurrent/TimeUnit;->SECONDS:Ljava/util/concurrent/TimeUnit;
-
-    .line 31
-    .line 32
-    move v4, v3
-
-    .line 33
-    invoke-direct/range {v2 .. v9}, Ljava/util/concurrent/ThreadPoolExecutor;-><init>(IIJLjava/util/concurrent/TimeUnit;Ljava/util/concurrent/BlockingQueue;Ljava/util/concurrent/ThreadFactory;)V
-
-    .line 34
-    .line 35
-    .line 36
-    iput-object v2, p0, Lrc7;->a:Ljava/util/concurrent/ThreadPoolExecutor;
-
-    .line 37
-    .line 38
-    const/4 p0, 0x1
-
-    .line 39
-    invoke-virtual {v2, p0}, Ljava/util/concurrent/ThreadPoolExecutor;->allowCoreThreadTimeOut(Z)V
-
-    .line 40
-    .line 41
-    .line 42
     return-void
 .end method
 
 
 # virtual methods
-.method public final awaitTermination(JLjava/util/concurrent/TimeUnit;)Z
-    .locals 0
+.method public final run()V
+    .locals 5
 
     .line 1
-    iget-object p0, p0, Lrc7;->a:Ljava/util/concurrent/ThreadPoolExecutor;
+    iget-object v0, p0, Lrc7;->a:Lhd7;
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1, p2, p3}, Ljava/util/concurrent/ThreadPoolExecutor;->awaitTermination(JLjava/util/concurrent/TimeUnit;)Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    return p0
-.end method
-
-.method public final synthetic close()V
-    .locals 0
-
-    .line 1
-    invoke-static {p0}, Ly2;->e(Lrc7;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public final execute(Ljava/lang/Runnable;)V
-    .locals 3
-
-    .line 1
-    sget-object v0, Lrc7;->b:Ljava/lang/ThreadLocal;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/ThreadLocal;->get()Ljava/lang/Object;
+    invoke-virtual {v0}, Lyd0;->getMessagesController()Lra7;
 
     .line 4
     .line 5
@@ -171,306 +75,70 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, Ljava/util/Deque;
+    iget-object v0, v0, Lra7;->m4:Llie;
 
     .line 8
     .line 9
-    if-eqz v0, :cond_2
+    iget-wide v1, p0, Lrc7;->b:J
 
     .line 10
     .line 11
-    invoke-interface {v0}, Ljava/util/Deque;->size()I
+    neg-long v1, v1
 
     .line 12
+    iget-wide v3, p0, Lrc7;->c:J
+
     .line 13
     .line 14
-    move-result v1
+    invoke-virtual {v0, v1, v2, v3, v4}, Llie;->g(JJ)Lorg/telegram/tgnet/TLRPC$TL_forumTopic;
 
     .line 15
-    const/4 v2, 0x1
-
     .line 16
-    if-gt v1, v2, :cond_2
-
     .line 17
+    move-result-object v3
+
     .line 18
-    invoke-interface {v0, p1}, Ljava/util/Deque;->add(Ljava/lang/Object;)Z
+    if-eqz v3, :cond_1
 
     .line 19
     .line 20
-    .line 21
-    invoke-interface {v0}, Ljava/util/Deque;->size()I
+    iget v4, p0, Lrc7;->d:I
 
+    .line 21
     .line 22
+    iput v4, v3, Lorg/telegram/tgnet/TLRPC$TL_forumTopic;->read_inbox_max_id:I
+
     .line 23
     .line 24
-    move-result p0
+    iget v4, p0, Lrc7;->e:I
 
     .line 25
-    if-gt p0, v2, :cond_1
-
     .line 26
-    .line 27
-    :cond_0
-    invoke-interface {p1}, Ljava/lang/Runnable;->run()V
+    iput v4, v3, Lorg/telegram/tgnet/TLRPC$TL_forumTopic;->unread_count:I
 
+    .line 27
     .line 28
+    iget p0, p0, Lrc7;->f:I
+
     .line 29
     .line 30
-    invoke-interface {v0}, Ljava/util/Deque;->removeFirst()Ljava/lang/Object;
+    if-ltz p0, :cond_0
 
     .line 31
     .line 32
+    iput p0, v3, Lorg/telegram/tgnet/TLRPC$TL_forumTopic;->unread_mentions_count:I
+
     .line 33
-    invoke-interface {v0}, Ljava/util/Deque;->peekFirst()Ljava/lang/Object;
-
     .line 34
+    :cond_0
+    const/4 p0, 0x1
+
     .line 35
+    invoke-virtual {v0, v1, v2, p0}, Llie;->z(JZ)V
+
     .line 36
-    move-result-object p0
-
     .line 37
-    move-object p1, p0
-
     .line 38
-    check-cast p1, Ljava/lang/Runnable;
-
-    .line 39
-    .line 40
-    if-nez p1, :cond_0
-
-    .line 41
-    .line 42
     :cond_1
     return-void
-
-    .line 43
-    :cond_2
-    new-instance v0, Lcq9;
-
-    .line 44
-    .line 45
-    const/4 v1, 0x3
-
-    .line 46
-    invoke-direct {v0, p1, v1}, Lcq9;-><init>(Ljava/lang/Runnable;B)V
-
-    .line 47
-    .line 48
-    .line 49
-    iget-object p0, p0, Lrc7;->a:Ljava/util/concurrent/ThreadPoolExecutor;
-
-    .line 50
-    .line 51
-    invoke-virtual {p0, v0}, Ljava/util/concurrent/ThreadPoolExecutor;->execute(Ljava/lang/Runnable;)V
-
-    .line 52
-    .line 53
-    .line 54
-    return-void
-.end method
-
-.method public final invokeAll(Ljava/util/Collection;)Ljava/util/List;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lrc7;->a:Ljava/util/concurrent/ThreadPoolExecutor;
-
-    .line 2
-    .line 3
-    invoke-interface {p0, p1}, Ljava/util/concurrent/ExecutorService;->invokeAll(Ljava/util/Collection;)Ljava/util/List;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    return-object p0
-.end method
-
-.method public final invokeAll(Ljava/util/Collection;JLjava/util/concurrent/TimeUnit;)Ljava/util/List;
-    .locals 0
-
-    .line 8
-    iget-object p0, p0, Lrc7;->a:Ljava/util/concurrent/ThreadPoolExecutor;
-
-    .line 9
-    invoke-interface {p0, p1, p2, p3, p4}, Ljava/util/concurrent/ExecutorService;->invokeAll(Ljava/util/Collection;JLjava/util/concurrent/TimeUnit;)Ljava/util/List;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public final invokeAny(Ljava/util/Collection;)Ljava/lang/Object;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lrc7;->a:Ljava/util/concurrent/ThreadPoolExecutor;
-
-    .line 2
-    .line 3
-    invoke-interface {p0, p1}, Ljava/util/concurrent/ExecutorService;->invokeAny(Ljava/util/Collection;)Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    return-object p0
-.end method
-
-.method public final invokeAny(Ljava/util/Collection;JLjava/util/concurrent/TimeUnit;)Ljava/lang/Object;
-    .locals 0
-
-    .line 8
-    iget-object p0, p0, Lrc7;->a:Ljava/util/concurrent/ThreadPoolExecutor;
-
-    .line 9
-    invoke-interface {p0, p1, p2, p3, p4}, Ljava/util/concurrent/ExecutorService;->invokeAny(Ljava/util/Collection;JLjava/util/concurrent/TimeUnit;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public final isShutdown()Z
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lrc7;->a:Ljava/util/concurrent/ThreadPoolExecutor;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Ljava/util/concurrent/ThreadPoolExecutor;->isShutdown()Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    return p0
-.end method
-
-.method public final isTerminated()Z
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lrc7;->a:Ljava/util/concurrent/ThreadPoolExecutor;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Ljava/util/concurrent/ThreadPoolExecutor;->isTerminated()Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    return p0
-.end method
-
-.method public final shutdown()V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lrc7;->a:Ljava/util/concurrent/ThreadPoolExecutor;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Ljava/util/concurrent/ThreadPoolExecutor;->shutdown()V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final shutdownNow()Ljava/util/List;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lrc7;->a:Ljava/util/concurrent/ThreadPoolExecutor;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Ljava/util/concurrent/ThreadPoolExecutor;->shutdownNow()Ljava/util/List;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    return-object p0
-.end method
-
-.method public final submit(Ljava/lang/Runnable;)Ljava/util/concurrent/Future;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lrc7;->a:Ljava/util/concurrent/ThreadPoolExecutor;
-
-    .line 2
-    .line 3
-    invoke-interface {p0, p1}, Ljava/util/concurrent/ExecutorService;->submit(Ljava/lang/Runnable;)Ljava/util/concurrent/Future;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    return-object p0
-.end method
-
-.method public final submit(Ljava/lang/Runnable;Ljava/lang/Object;)Ljava/util/concurrent/Future;
-    .locals 0
-
-    .line 8
-    iget-object p0, p0, Lrc7;->a:Ljava/util/concurrent/ThreadPoolExecutor;
-
-    .line 9
-    invoke-interface {p0, p1, p2}, Ljava/util/concurrent/ExecutorService;->submit(Ljava/lang/Runnable;Ljava/lang/Object;)Ljava/util/concurrent/Future;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public final submit(Ljava/util/concurrent/Callable;)Ljava/util/concurrent/Future;
-    .locals 0
-
-    .line 10
-    iget-object p0, p0, Lrc7;->a:Ljava/util/concurrent/ThreadPoolExecutor;
-
-    .line 11
-    invoke-interface {p0, p1}, Ljava/util/concurrent/ExecutorService;->submit(Ljava/util/concurrent/Callable;)Ljava/util/concurrent/Future;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lrc7;->a:Ljava/util/concurrent/ThreadPoolExecutor;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    return-object p0
 .end method

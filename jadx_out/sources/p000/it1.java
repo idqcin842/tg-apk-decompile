@@ -1,90 +1,199 @@
 package p000;
 
-import android.graphics.RectF;
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+import org.telegram.p006ui.Components.C1231a;
 import org.telegram.p006ui.Components.ChatActivityEnterView;
-import org.telegram.p006ui.ProfileActivity;
-import org.telegram.p006ui.TwoStepVerificationActivity;
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_keyboard;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class it1 implements InterfaceC1503rj, iv5, e3c {
+public final class it1 extends AnimatorListenerAdapter {
 
     /* renamed from: a */
-    public final /* synthetic */ Object f31187a;
+    public final /* synthetic */ byte f31193a;
 
     /* renamed from: b */
-    public final /* synthetic */ boolean f31188b;
+    public final /* synthetic */ ChatActivityEnterView f31194b;
 
-    /* renamed from: c */
-    public final /* synthetic */ vk7 f31189c;
-
-    /* renamed from: d */
-    public final /* synthetic */ Object f31190d;
-
-    /* renamed from: e */
-    public final /* synthetic */ Object f31191e;
-
-    /* renamed from: f */
-    public final /* synthetic */ Object f31192f;
-
-    public /* synthetic */ it1(vr1 vr1Var, w07 w07Var, h5a h5aVar, TL_keyboard.KeyboardButtonProto keyboardButtonProto, TwoStepVerificationActivity twoStepVerificationActivity, boolean z) {
-        this.f31189c = h5aVar;
-        this.f31188b = z;
-        this.f31190d = w07Var;
-        this.f31187a = keyboardButtonProto;
-        this.f31191e = twoStepVerificationActivity;
-        this.f31192f = vr1Var;
+    public /* synthetic */ it1(ChatActivityEnterView chatActivityEnterView, byte b) {
+        this.f31193a = b;
+        this.f31194b = chatActivityEnterView;
     }
 
-    @Override // p000.iv5
-    /* renamed from: a */
-    public final void mo1166a(String str) {
-        TLRPC.Chat chat;
-        ProfileActivity profileActivity = (ProfileActivity) this.f31189c;
-        String[] strArr = (String[]) this.f31190d;
-        boolean[] zArr = (boolean[]) this.f31191e;
-        String str2 = (String) this.f31187a;
-        RunnableC0295eu runnableC0295eu = (RunnableC0295eu) this.f31192f;
-        RectF rectF = ProfileActivity.f53542s7;
-        strArr[0] = str;
-        zArr[0] = str != null && (!str.equals(str2) || str.equals("und")) && ((this.f31188b && !fb9.m7371c0().contains(str)) || ((chat = profileActivity.f53583F2) != null && ((chat.has_link || ha2.m10393t0(chat)) && ("uk".equals(str) || "ru".equals(str)))));
-        runnableC0295eu.run();
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationCancel(Animator animator) {
+        byte b = this.f31193a;
+        ChatActivityEnterView chatActivityEnterView = this.f31194b;
+        switch (b) {
+            case 5:
+                if (animator.equals(chatActivityEnterView.f52925k3)) {
+                    chatActivityEnterView.f52925k3 = null;
+                    break;
+                }
+                break;
+            case 6:
+                if (animator.equals(chatActivityEnterView.f52915j3)) {
+                    chatActivityEnterView.f52915j3 = null;
+                    break;
+                }
+                break;
+            case 7:
+                if (animator.equals(chatActivityEnterView.f52925k3)) {
+                    chatActivityEnterView.f52925k3 = null;
+                    break;
+                }
+                break;
+            case 8:
+                if (animator.equals(chatActivityEnterView.f52915j3)) {
+                    chatActivityEnterView.f52915j3 = null;
+                    break;
+                }
+                break;
+            case 9:
+                if (animator.equals(chatActivityEnterView.f52925k3)) {
+                    chatActivityEnterView.f52925k3 = null;
+                    break;
+                }
+                break;
+            case 10:
+                if (animator.equals(chatActivityEnterView.f52915j3)) {
+                    chatActivityEnterView.f52915j3 = null;
+                    break;
+                }
+                break;
+            default:
+                super.onAnimationCancel(animator);
+                break;
+        }
     }
 
-    @Override // p000.e3c
-    /* renamed from: i */
-    public final void mo1996i(TLRPC.TL_inputCheckPasswordSRP tL_inputCheckPasswordSRP) {
-        ((h5a) this.f31189c).m10206m0(this.f31188b, (w07) this.f31190d, (TL_keyboard.KeyboardButtonProto) this.f31187a, tL_inputCheckPasswordSRP, (TwoStepVerificationActivity) this.f31191e, (vr1) this.f31192f);
-    }
-
-    @Override // p000.InterfaceC1503rj
-    /* renamed from: l */
-    public final void mo135l(int i, int i2, boolean z) {
-        ChatActivityEnterView chatActivityEnterView = (ChatActivityEnterView) this.f31189c;
-        TLRPC.Document document = (TLRPC.Document) this.f31190d;
-        String str = (String) this.f31187a;
-        s07 s07Var = (s07) this.f31192f;
-        int i3 = ChatActivityEnterView.f50903W7;
-        chatActivityEnterView.mo18982e(document, str, this.f31191e, s07Var, this.f31188b, z, i, i2);
-    }
-
-    public /* synthetic */ it1(ChatActivityEnterView chatActivityEnterView, TLRPC.Document document, String str, Object obj, s07 s07Var, boolean z) {
-        this.f31189c = chatActivityEnterView;
-        this.f31190d = document;
-        this.f31187a = str;
-        this.f31191e = obj;
-        this.f31192f = s07Var;
-        this.f31188b = z;
-    }
-
-    public /* synthetic */ it1(ProfileActivity profileActivity, String[] strArr, boolean[] zArr, String str, boolean z, RunnableC0295eu runnableC0295eu) {
-        this.f31189c = profileActivity;
-        this.f31190d = strArr;
-        this.f31191e = zArr;
-        this.f31187a = str;
-        this.f31188b = z;
-        this.f31192f = runnableC0295eu;
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        byte b = this.f31193a;
+        ChatActivityEnterView chatActivityEnterView = this.f31194b;
+        switch (b) {
+            case 0:
+                chatActivityEnterView.f52806Z0 = null;
+                pv1 pv1Var = chatActivityEnterView.f52732R3;
+                if (pv1Var != null) {
+                    pv1Var.mo711j(0.0f);
+                }
+                chatActivityEnterView.requestLayout();
+                chatActivityEnterView.f52587C4.m30257e();
+                break;
+            case 1:
+                chatActivityEnterView.f53017t4 = null;
+                chatActivityEnterView.f52797Y0.setLayerType(0, null);
+                break;
+            case 2:
+                chatActivityEnterView.f53017t4 = null;
+                chatActivityEnterView.f52797Y0.setLayerType(0, null);
+                chatActivityEnterView.f52587C4.m30257e();
+                break;
+            case 3:
+                chatActivityEnterView.f52871f0.setVisibility(8);
+                break;
+            case 4:
+                kt1 kt1Var = chatActivityEnterView.f52903i1;
+                if (kt1Var != null) {
+                    kt1Var.setVisibility(8);
+                }
+                chatActivityEnterView.m19834G1();
+                lu1 lu1Var = chatActivityEnterView.f52639I0;
+                if (lu1Var != null) {
+                    lu1Var.requestFocus();
+                }
+                chatActivityEnterView.mo19920d1();
+                break;
+            case 5:
+                if (animator.equals(chatActivityEnterView.f52925k3)) {
+                    chatActivityEnterView.f52894h2.setVisibility(8);
+                    chatActivityEnterView.f52925k3 = null;
+                    break;
+                }
+                break;
+            case 6:
+                if (animator.equals(chatActivityEnterView.f52915j3)) {
+                    chatActivityEnterView.getSendButtonInternal().setVisibility(8);
+                    chatActivityEnterView.f52749T0.setVisibility(8);
+                    chatActivityEnterView.f52850d1.setVisibility(8);
+                    nt1 nt1Var = chatActivityEnterView.f52779W0;
+                    if (nt1Var != null) {
+                        nt1Var.setVisibility(8);
+                    }
+                    chatActivityEnterView.f52915j3 = null;
+                    chatActivityEnterView.f52956n3 = (byte) 0;
+                    break;
+                }
+                break;
+            case 7:
+                if (animator.equals(chatActivityEnterView.f52925k3)) {
+                    chatActivityEnterView.f52925k3 = null;
+                    break;
+                }
+                break;
+            case 8:
+                if (animator.equals(chatActivityEnterView.f52915j3)) {
+                    chatActivityEnterView.getSendButtonInternal().setVisibility(8);
+                    chatActivityEnterView.f52749T0.setVisibility(8);
+                    chatActivityEnterView.setSlowModeButtonVisible(false);
+                    chatActivityEnterView.f52850d1.setVisibility(8);
+                    chatActivityEnterView.f52779W0.setVisibility(0);
+                    chatActivityEnterView.f52915j3 = null;
+                    chatActivityEnterView.f52956n3 = (byte) 0;
+                    break;
+                }
+                break;
+            case 9:
+                if (animator.equals(chatActivityEnterView.f52925k3)) {
+                    chatActivityEnterView.f52925k3 = null;
+                    break;
+                }
+                break;
+            case 10:
+                if (animator.equals(chatActivityEnterView.f52915j3)) {
+                    chatActivityEnterView.setSlowModeButtonVisible(false);
+                    chatActivityEnterView.f52915j3 = null;
+                    chatActivityEnterView.f52956n3 = (byte) 0;
+                    C1231a c1231a = chatActivityEnterView.f52850d1;
+                    if (c1231a != null) {
+                        c1231a.setVisibility(0);
+                        break;
+                    }
+                }
+                break;
+            case 11:
+                rt1 rt1Var = chatActivityEnterView.f52872f1;
+                if (rt1Var != null) {
+                    rt1Var.setScaleX(1.0f);
+                    rt1Var.setScaleY(1.0f);
+                    break;
+                }
+                break;
+            case 12:
+                super.onAnimationEnd(animator);
+                rt1 rt1Var2 = chatActivityEnterView.f52872f1;
+                if (rt1Var2 != null) {
+                    rt1Var2.setAlpha(1.0f);
+                }
+                C1231a c1231a2 = chatActivityEnterView.f52850d1;
+                if (c1231a2 != null) {
+                    c1231a2.setAlpha(1.0f);
+                    break;
+                }
+                break;
+            case 13:
+                if (!chatActivityEnterView.f52636H7 && chatActivityEnterView.f52676L7 <= 0.001f && chatActivityEnterView.f52646I7 <= 0.001f) {
+                    chatActivityEnterView.m19910a3();
+                    break;
+                }
+                break;
+            default:
+                if (chatActivityEnterView.f52686M7 <= 0.001f) {
+                    chatActivityEnterView.m19910a3();
+                    break;
+                }
+                break;
+        }
     }
 }

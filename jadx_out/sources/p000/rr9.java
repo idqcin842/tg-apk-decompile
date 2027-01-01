@@ -1,38 +1,20 @@
 package p000;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class rr9 {
-
+public interface rr9 {
     /* renamed from: a */
-    public static final rr9 f64317a;
+    int mo6501a();
 
     /* renamed from: b */
-    public static final rr9 f64318b;
+    int mo6502b(s14 s14Var, n53 n53Var, int i);
 
-    /* renamed from: c */
-    public static final rr9 f64319c;
+    /* renamed from: h */
+    void mo6503h();
 
-    /* renamed from: d */
-    public static final /* synthetic */ rr9[] f64320d;
+    /* renamed from: k */
+    boolean mo6504k();
 
-    static {
-        rr9 rr9Var = new rr9("NETWORK_UNMETERED", 0);
-        f64317a = rr9Var;
-        rr9 rr9Var2 = new rr9("DEVICE_IDLE", 1);
-        f64318b = rr9Var2;
-        rr9 rr9Var3 = new rr9("DEVICE_CHARGING", 2);
-        f64319c = rr9Var3;
-        f64320d = new rr9[]{rr9Var, rr9Var2, rr9Var3};
-    }
-
-    public static rr9 valueOf(String str) {
-        return (rr9) Enum.valueOf(rr9.class, str);
-    }
-
-    public static rr9[] values() {
-        return (rr9[]) f64320d.clone();
-    }
+    /* renamed from: o */
+    int mo6505o(long j);
 }

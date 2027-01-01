@@ -1,110 +1,159 @@
 package p000;
 
-import java.io.ByteArrayOutputStream;
-import java.util.ArrayList;
+import android.view.View;
+import java.util.HashSet;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public abstract class kve {
-
-    /* renamed from: a */
-    public static int[] f37847a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class kve implements d59, f59 {
 
     /* renamed from: a */
-    public static int m14455a(ArrayList arrayList, C1089nd c1089nd) {
-        int size = arrayList.size();
-        ArrayList arrayList2 = (ArrayList) c1089nd.f45224c;
-        int size2 = arrayList2.size();
-        int i = 0;
-        while (i < size2) {
-            Object obj = arrayList2.get(i);
-            i++;
-            xsb xsbVar = (xsb) obj;
-            xsb xsbVar2 = new xsb();
-            xsbVar2.f84758a = xsbVar.f84758a;
-            xsbVar2.f84759b = xsbVar.f84759b;
-            xsbVar2.f84760c = xsbVar.f84760c;
-            xsbVar2.f84761d = new int[xsbVar.f84761d.length];
-            int i2 = 0;
-            while (true) {
-                int[] iArr = xsbVar.f84761d;
-                if (i2 < iArr.length) {
-                    xsbVar2.f84761d[i2] = iArr[i2] + size;
-                    i2++;
+    public final /* synthetic */ lve f38980a;
+
+    public /* synthetic */ kve(lve lveVar) {
+        this.f38980a = lveVar;
+    }
+
+    @Override // p000.d59
+    /* renamed from: c */
+    public final void mo196c(float f, float f2, int i, View view) {
+        long j;
+        lve lveVar = this.f38980a;
+        wo0 wo0Var = lveVar.f41818X1;
+        fg7 fg7Var = lveVar.f41814T1;
+        HashSet hashSet = lveVar.f41821a2;
+        if (view instanceof p4e) {
+            i65 i65Var = lveVar.f41837q2;
+            if (i65Var != null) {
+                i65Var.run();
+                lveVar.dismiss();
+                return;
+            }
+            return;
+        }
+        if (view instanceof t1a) {
+            t1a t1aVar = (t1a) view;
+            ioc user = t1aVar.getUser();
+            kjb chat = t1aVar.getChat();
+            if (user != null) {
+                j = user.f30950id;
+            } else if (chat == null) {
+                return;
+            } else {
+                j = -chat.f37727id;
+            }
+            boolean z = false;
+            byte b = 1;
+            if (hashSet.isEmpty()) {
+                hashSet.add(Long.valueOf(j));
+                mwe mweVar = lveVar.f41839s2;
+                if (mweVar != null) {
+                    ce2 ce2Var = lveVar.f41817W1;
+                    if (ce2Var != null && ce2Var.f8214a.f53310q) {
+                        z = true;
+                    }
+                    mweVar.mo80a(Boolean.valueOf(z), hashSet);
+                    lveVar.f41839s2 = null;
+                }
+                lveVar.dismiss();
+                return;
+            }
+            boolean z2 = !hashSet.isEmpty();
+            if (hashSet.contains(Long.valueOf(j))) {
+                hashSet.remove(Long.valueOf(j));
+            } else {
+                hashSet.add(Long.valueOf(j));
+                lveVar.f41827g2.put(Long.valueOf(j), user);
+            }
+            if (hashSet.size() == lveVar.m15967X0() + 1) {
+                hashSet.remove(Long.valueOf(j));
+                lveVar.m15969Z0();
+                return;
+            }
+            boolean isEmpty = hashSet.isEmpty();
+            boolean z3 = !isEmpty;
+            if (z2 != z3) {
+                wo0Var.setVisibility(0);
+                wo0Var.animate().alpha(!isEmpty ? 1.0f : 0.0f).translationY(isEmpty ? AbstractC0361gm.m8796M(12.0f) : 0.0f).setInterpolator(b03.f3708h).setDuration(320L).withEndAction(isEmpty ? new fve(lveVar, b) : null).start();
+                a1a a1aVar = lveVar.f41829i2;
+                boolean z4 = !z3;
+                if (a1aVar.f171H != z4) {
+                    a1aVar.f171H = z4;
+                    AbstractC0361gm.m8891e0(a1aVar.f174f, new y0a(z4));
                 }
             }
-            arrayList.add(xsbVar2);
+            lveVar.m15964U0();
+            fg7Var.m24354b(true, hashSet, new fve(lveVar, (byte) 2), null);
+            lveVar.m15972c1(true, true);
+            lveVar.m15965V0();
         }
-        return c1089nd.f45223b + size;
     }
 
-    /* renamed from: b */
-    public static C1089nd m14456b(byte[] bArr) {
-        if (m14457c(0, 4, bArr) != -1242653582) {
-            ix5.m12226k("Unsupported BOC");
-            return null;
-        }
-        int i = bArr[4];
-        boolean z = (i & 128) != 0;
-        int i2 = i & 7;
-        int i3 = bArr[5] & zk7.f90703d4;
-        int m14457c = m14457c(6, i2, bArr);
-        int i4 = 6 + i2;
-        int m14457c2 = m14457c(i4, i2, bArr);
-        int i5 = i4 + i2 + i2 + i3;
-        if (m14457c2 != 1) {
-            ix5.m12226k("Expected one root cell");
-            return null;
-        }
-        int m14457c3 = m14457c(i5, i2, bArr);
-        int i6 = i5 + i2;
-        if (z) {
-            i6 += i3 * m14457c;
-        }
-        C1089nd c1089nd = new C1089nd((byte) 20, false);
-        c1089nd.f45224c = new ArrayList();
-        c1089nd.f45223b = m14457c3;
-        for (int i7 = 0; i7 < m14457c; i7++) {
-            xsb xsbVar = new xsb();
-            int i8 = i6 + 1;
-            int i9 = bArr[i6];
-            xsbVar.f84758a = i9 & zk7.f90703d4;
-            int i10 = i6 + 2;
-            int i11 = bArr[i8] & zk7.f90703d4;
-            xsbVar.f84759b = i11;
-            if ((i9 & 16) != 0) {
-                ix5.m12226k("Cells with cached hashes are not supported");
-                return null;
-            }
-            int i12 = i9 & 7;
-            int i13 = (i11 + 1) / 2;
-            byte[] bArr2 = new byte[i13];
-            xsbVar.f84760c = bArr2;
-            System.arraycopy(bArr, i10, bArr2, 0, i13);
-            i6 = i10 + i13;
-            xsbVar.f84761d = new int[i12];
-            for (int i14 = 0; i14 < i12; i14++) {
-                xsbVar.f84761d[i14] = m14457c(i6, i2, bArr);
-                i6 += i2;
-            }
-            ((ArrayList) c1089nd.f45224c).add(xsbVar);
-        }
-        return c1089nd;
+    @Override // p000.d59
+    /* renamed from: r */
+    public final boolean mo198r(View view) {
+        return false;
     }
 
+    public /* synthetic */ kve(lve lveVar, q13 q13Var, int i) {
+        this.f38980a = lveVar;
+    }
+
+    @Override // p000.f59
+    /* renamed from: e */
+    public final void mo706e() {
+    }
+
+    @Override // p000.f59
+    /* renamed from: g */
+    public final void mo708g(float f) {
+    }
+
+    @Override // p000.d59
+    /* renamed from: l */
+    public final void mo197l(View view, float f, float f2) {
+    }
+
+    @Override // p000.f59
     /* renamed from: c */
-    public static int m14457c(int i, int i2, byte[] bArr) {
-        int i3 = 0;
-        for (int i4 = 0; i4 < i2; i4++) {
-            i3 = (i3 << 8) | (bArr[i + i4] & 255);
+    public final boolean mo704c(float f, float f2, int i, View view) {
+        lve lveVar = this.f38980a;
+        wo0 wo0Var = lveVar.f41818X1;
+        HashSet hashSet = lveVar.f41821a2;
+        if (!(view instanceof t1a)) {
+            return false;
         }
-        return i3;
-    }
-
-    /* renamed from: d */
-    public static void m14458d(ByteArrayOutputStream byteArrayOutputStream, int i, int i2) {
-        for (int i3 = i2 - 1; i3 >= 0; i3--) {
-            byteArrayOutputStream.write((i >>> (i3 << 3)) & zk7.f90703d4);
+        t1a t1aVar = (t1a) view;
+        ioc user = t1aVar.getUser();
+        long j = user != null ? user.f30950id : -t1aVar.getChat().f37727id;
+        boolean z = !hashSet.isEmpty();
+        if (hashSet.contains(Long.valueOf(j))) {
+            hashSet.remove(Long.valueOf(j));
+        } else {
+            hashSet.add(Long.valueOf(j));
+            lveVar.f41827g2.put(Long.valueOf(j), user);
         }
+        if (hashSet.size() == lveVar.m15967X0() + 1) {
+            hashSet.remove(Long.valueOf(j));
+            lveVar.m15969Z0();
+            return true;
+        }
+        boolean isEmpty = hashSet.isEmpty();
+        boolean z2 = !isEmpty;
+        if (z != z2) {
+            wo0Var.setVisibility(0);
+            wo0Var.animate().alpha(!isEmpty ? 1.0f : 0.0f).translationY(isEmpty ? AbstractC0361gm.m8796M(12.0f) : 0.0f).setInterpolator(b03.f3708h).setDuration(320L).withEndAction(isEmpty ? new fve(lveVar, (byte) 6) : null).start();
+            a1a a1aVar = lveVar.f41829i2;
+            boolean z3 = !z2;
+            if (a1aVar.f171H != z3) {
+                a1aVar.f171H = z3;
+                AbstractC0361gm.m8891e0(a1aVar.f174f, new y0a(z3));
+            }
+        }
+        lveVar.m15964U0();
+        lveVar.f41814T1.m24354b(true, hashSet, new fve(lveVar, (byte) 8), null);
+        lveVar.m15972c1(true, true);
+        lveVar.m15965V0();
+        return true;
     }
 }

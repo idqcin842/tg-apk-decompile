@@ -1,173 +1,145 @@
 package p000;
 
 import android.content.Context;
-import android.graphics.Paint;
-import android.graphics.Path;
-import android.view.View;
-import android.widget.LinearLayout;
-import android.widget.TextView;
-import org.telegram.tgnet.TLRPC;
+import android.widget.FrameLayout;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public abstract class og3 extends LinearLayout implements vk7 {
+public final class og3 extends FrameLayout {
+
+    /* renamed from: P */
+    public static final /* synthetic */ int f50756P = 0;
+
+    /* renamed from: H */
+    public t49 f50757H;
+
+    /* renamed from: I */
+    public boolean f50758I;
+
+    /* renamed from: J */
+    public hf3 f50759J;
+
+    /* renamed from: K */
+    public ah3 f50760K;
+
+    /* renamed from: L */
+    public boolean f50761L;
+
+    /* renamed from: M */
+    public final re3 f50762M;
+
+    /* renamed from: N */
+    public final re3 f50763N;
+
+    /* renamed from: O */
+    public final /* synthetic */ pg3 f50764O;
 
     /* renamed from: a */
-    public final int f48895a;
+    public lg3 f50765a;
 
     /* renamed from: b */
-    public final qb0 f48896b;
+    public C1431pq f50766b;
 
     /* renamed from: c */
-    public final TextView f48897c;
+    public se3 f50767c;
 
     /* renamed from: d */
-    public final TextView f48898d;
+    public we3 f50768d;
 
     /* renamed from: e */
-    public final TextView f48899e;
+    public nt5 f50769e;
 
-    public og3(Context context) {
+    /* renamed from: f */
+    public ng3 f50770f;
+
+    /* renamed from: h */
+    public int f50771h;
+
+    /* renamed from: n */
+    public ve3 f50772n;
+
+    /* renamed from: r */
+    public yt6 f50773r;
+
+    /* renamed from: s */
+    public int f50774s;
+
+    /* renamed from: w */
+    public byte f50775w;
+
+    /* renamed from: x */
+    public yh4 f50776x;
+
+    /* renamed from: y */
+    public qe3 f50777y;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public og3(pg3 pg3Var, Context context) {
         super(context);
-        this.f48895a = e7c.f14729t0;
-        final byte b = 1;
-        setOrientation(1);
-        elb.m6707h(gkb.f23670a7, null, this);
-        ng3 ng3Var = new ng3(context);
-        ng3Var.f45637a = new Path();
-        Paint paint = new Paint(1);
-        ng3Var.f45638b = paint;
-        final byte b2 = 0;
-        paint.setColor(gkb.m9656x0(null, gkb.f23741d6, false));
-        paint.setShadowLayer(AbstractC1097nl.m16645M(1.33f), 0.0f, AbstractC1097nl.m16645M(0.33f), 503316480);
-        ng3Var.setWillNotDraw(false);
-        ng3Var.setOrientation(1);
-        ng3Var.setPadding(AbstractC1097nl.m16645M(32.0f), AbstractC1097nl.m16645M(16.0f), AbstractC1097nl.m16645M(32.0f), AbstractC1097nl.m16645M(32.0f));
-        qb0 qb0Var = new qb0(context);
-        this.f48896b = qb0Var;
-        final mf3 mf3Var = (mf3) this;
-        qb0Var.setOnClickListener(new View.OnClickListener() { // from class: mg3
-            @Override // android.view.View.OnClickListener
-            public final void onClick(View view) {
-                byte b3 = b2;
-                mf3 mf3Var2 = mf3Var;
-                switch (b3) {
-                    case 0:
-                        mf3Var2.f48896b.getImageReceiver().m18009w0(false);
-                        break;
-                    default:
-                        mf3Var2.f42203f.mo14781L();
-                        break;
-                }
-            }
-        });
-        m17652a();
-        ng3Var.addView(qb0Var, ame.m1251r(zk7.f90583M1, zk7.f90583M1, 49));
-        TextView textView = new TextView(context);
-        this.f48897c = textView;
-        textView.setGravity(17);
-        textView.setTextSize(1, 18.0f);
-        elb.m6694W(textView, gkb.f23207G6, null);
-        textView.setTypeface(AbstractC1097nl.m16785o());
-        ng3Var.addView(textView, ame.m1253t(-1, -2, 49, 0, 6, 0, 0));
-        TextView textView2 = new TextView(context);
-        this.f48898d = textView2;
-        textView2.setGravity(17);
-        textView2.setTextSize(1, 14.0f);
-        elb.m6694W(textView2, gkb.f24244y6, null);
-        ng3Var.addView(textView2, ame.m1253t(-1, -2, 49, 0, 7, 0, 0));
-        TextView textView3 = new TextView(context);
-        this.f48899e = textView3;
-        textView3.setGravity(17);
-        textView3.setBackground(yjb.m31687f(gkb.f23147Di, 8.0f));
-        textView3.setTextSize(1, 14.0f);
-        elb.m6694W(textView3, gkb.f23243Hi, null);
-        textView3.setTypeface(AbstractC1097nl.m16785o());
-        textView3.setPadding(AbstractC1097nl.m16645M(14.0f), AbstractC1097nl.m16645M(14.0f), AbstractC1097nl.m16645M(14.0f), AbstractC1097nl.m16645M(14.0f));
-        textView3.setOnClickListener(new View.OnClickListener() { // from class: mg3
-            @Override // android.view.View.OnClickListener
-            public final void onClick(View view) {
-                byte b3 = b;
-                mf3 mf3Var2 = mf3Var;
-                switch (b3) {
-                    case 0:
-                        mf3Var2.f48896b.getImageReceiver().m18009w0(false);
-                        break;
-                    default:
-                        mf3Var2.f42203f.mo14781L();
-                        break;
-                }
-            }
-        });
-        ng3Var.addView(textView3, ame.m1253t(-1, -2, 49, 0, 18, 0, 0));
-        addView(ng3Var, ame.m1248o(-1, -2));
-        set(null);
+        this.f50764O = pg3Var;
+        this.f50762M = new re3(this, (byte) 1);
+        this.f50763N = new re3(this, (byte) 2);
     }
 
     /* renamed from: a */
-    public final void m17652a() {
-        int i = this.f48895a;
-        TLRPC.TL_messages_stickerSet m10996q0 = ho6.m10857d0(i).m10996q0("tg_placeholders_android");
-        if (m10996q0 == null) {
-            m10996q0 = ho6.m10857d0(i).m10990o0("tg_placeholders_android");
-        }
-        TLRPC.TL_messages_stickerSet tL_messages_stickerSet = m10996q0;
-        TLRPC.Document document = (tL_messages_stickerSet == null || 1 >= tL_messages_stickerSet.documents.size()) ? null : tL_messages_stickerSet.documents.get(1);
-        qb0 qb0Var = this.f48896b;
-        if (document == null) {
-            ho6.m10857d0(i).m10960e1("tg_placeholders_android", false, tL_messages_stickerSet == null);
-            qb0Var.getImageReceiver().m17975f();
+    public final boolean m18595a() {
+        int i = this.f50774s;
+        return i == 0 || i == 7 || i == 8;
+    }
+
+    /* renamed from: b */
+    public final void m18596b(boolean z) {
+        boolean z2;
+        z2 = ((AbstractC1224e) this.f50764O).isPaused;
+        if (z2) {
             return;
         }
-        pcb m32460d = zk3.m32460d(document.thumbs, gkb.f23670a7, 0.2f, false);
-        if (m32460d != null) {
-            m32460d.f56807e = 512;
-            m32460d.f56808f = 512;
-        }
-        this.f48896b.m22585o(vj5.m27607b(document), "130_130", "tgs", m32460d, tL_messages_stickerSet);
-        qb0Var.getImageReceiver().m17951M(2);
-    }
-
-    @Override // p000.vk7
-    public final void didReceivedNotification(int i, int i2, Object... objArr) {
-        if (i == zk7.f90841z0 && "tg_placeholders_android".equals((String) objArr[0]) && getVisibility() == 0) {
-            m17652a();
-        }
-    }
-
-    @Override // android.view.ViewGroup, android.view.View
-    public final void onAttachedToWindow() {
-        super.onAttachedToWindow();
-        zk7.m32464f(this.f48895a).m32467b(this, zk7.f90841z0);
-    }
-
-    @Override // android.view.ViewGroup, android.view.View
-    public final void onDetachedFromWindow() {
-        super.onDetachedFromWindow();
-        zk7.m32464f(this.f48895a).m32476n(this, zk7.f90841z0);
-    }
-
-    public void set(TLRPC.RequestPeerType requestPeerType) {
-        boolean z = requestPeerType instanceof TLRPC.TL_requestPeerTypeBroadcast;
-        TextView textView = this.f48897c;
-        TextView textView2 = this.f48898d;
-        TextView textView3 = this.f48899e;
+        re3 re3Var = this.f50763N;
         if (z) {
-            textView.setText(s76.m24195M0(2131747823, null));
-            textView2.setText(s76.m24195M0(2131747822, null));
-            textView3.setVisibility(0);
-            textView3.setText(s76.m24195M0(2131751710, null));
-            return;
-        }
-        if (!(requestPeerType instanceof TLRPC.TL_requestPeerTypeChat)) {
-            textView.setText(s76.m24195M0(2131747819, null));
-            textView2.setText(s76.m24195M0(2131747818, null));
-            textView3.setVisibility(8);
+            AbstractC0361gm.m8955r(re3Var);
+            this.f50765a.setItemAnimator(this.f50777y);
+            re3Var.run();
         } else {
-            textView.setText(s76.m24195M0(2131747821, null));
-            textView2.setText(s76.m24195M0(2131747820, null));
-            textView3.setVisibility(0);
-            textView3.setText(s76.m24195M0(2131751704, null));
+            if (this.f50761L) {
+                return;
+            }
+            this.f50761L = true;
+            if (!this.f50777y.mo7804k()) {
+                this.f50765a.setItemAnimator(null);
+            }
+            AbstractC0361gm.m8914i3(re3Var, 36L);
         }
+    }
+
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        ((FrameLayout.LayoutParams) this.f50765a.getLayoutParams()).bottomMargin = 0;
+        super.onMeasure(i, i2);
+    }
+
+    @Override // android.view.View
+    public void setTranslationX(float f) {
+        ky4 ky4Var;
+        og3 og3Var;
+        if (getTranslationX() != f) {
+            super.setTranslationX(f);
+            pg3 pg3Var = this.f50764O;
+            if (pg3Var.f59194m3 && (og3Var = pg3Var.f59171i0[0]) == this) {
+                pg3Var.f59008D0.m34019j(Math.abs(og3Var.getTranslationX()) / pg3Var.f59171i0[0].getMeasuredWidth(), pg3Var.f59171i0[1].f50771h);
+            }
+            ky4Var = ((AbstractC1224e) pg3Var).glassEngine;
+            ky4Var.m14981g();
+        }
+    }
+
+    @Override // android.view.View
+    public void setTranslationY(float f) {
+        ky4 ky4Var;
+        if (getTranslationY() != f) {
+            ky4Var = ((AbstractC1224e) this.f50764O).glassEngine;
+            ky4Var.m14981g();
+        }
+        super.setTranslationY(f);
     }
 }

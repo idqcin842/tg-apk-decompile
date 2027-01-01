@@ -1,3 +1,359 @@
-.class public abstract Lu6f;
+.class public final synthetic Lu6f;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic a:B
+
+.field public final synthetic b:Lorg/telegram/messenger/voip/VoIPService;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lorg/telegram/messenger/voip/VoIPService;B)V
+    .locals 0
+
+    .line 1
+    iput-byte p2, p0, Lu6f;->a:B
+
+    .line 2
+    .line 3
+    iput-object p1, p0, Lu6f;->b:Lorg/telegram/messenger/voip/VoIPService;
+
+    .line 4
+    .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 1
+
+    .line 1
+    iget-byte v0, p0, Lu6f;->a:B
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lu6f;->b:Lorg/telegram/messenger/voip/VoIPService;
+
+    .line 4
+    .line 5
+    packed-switch v0, :pswitch_data_0
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->C(Lorg/telegram/messenger/voip/VoIPService;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
+
+    .line 12
+    :pswitch_0
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->W0(Lorg/telegram/messenger/voip/VoIPService;)V
+
+    .line 13
+    .line 14
+    .line 15
+    return-void
+
+    .line 16
+    :pswitch_1
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->S(Lorg/telegram/messenger/voip/VoIPService;)V
+
+    .line 17
+    .line 18
+    .line 19
+    return-void
+
+    .line 20
+    :pswitch_2
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->O0(Lorg/telegram/messenger/voip/VoIPService;)V
+
+    .line 21
+    .line 22
+    .line 23
+    return-void
+
+    .line 24
+    :pswitch_3
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->X0(Lorg/telegram/messenger/voip/VoIPService;)V
+
+    .line 25
+    .line 26
+    .line 27
+    return-void
+
+    .line 28
+    :pswitch_4
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->B0(Lorg/telegram/messenger/voip/VoIPService;)V
+
+    .line 29
+    .line 30
+    .line 31
+    return-void
+
+    .line 32
+    :pswitch_5
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->R0(Lorg/telegram/messenger/voip/VoIPService;)V
+
+    .line 33
+    .line 34
+    .line 35
+    return-void
+
+    .line 36
+    :pswitch_6
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->r(Lorg/telegram/messenger/voip/VoIPService;)V
+
+    .line 37
+    .line 38
+    .line 39
+    return-void
+
+    .line 40
+    :pswitch_7
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->b(Lorg/telegram/messenger/voip/VoIPService;)V
+
+    .line 41
+    .line 42
+    .line 43
+    return-void
+
+    .line 44
+    :pswitch_8
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->X(Lorg/telegram/messenger/voip/VoIPService;)V
+
+    .line 45
+    .line 46
+    .line 47
+    return-void
+
+    .line 48
+    :pswitch_9
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->e(Lorg/telegram/messenger/voip/VoIPService;)V
+
+    .line 49
+    .line 50
+    .line 51
+    return-void
+
+    .line 52
+    :pswitch_a
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->t1(Lorg/telegram/messenger/voip/VoIPService;)V
+
+    .line 53
+    .line 54
+    .line 55
+    return-void
+
+    .line 56
+    :pswitch_b
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->E0(Lorg/telegram/messenger/voip/VoIPService;)V
+
+    .line 57
+    .line 58
+    .line 59
+    return-void
+
+    .line 60
+    :pswitch_c
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->P(Lorg/telegram/messenger/voip/VoIPService;)V
+
+    .line 61
+    .line 62
+    .line 63
+    return-void
+
+    .line 64
+    :pswitch_d
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->F0(Lorg/telegram/messenger/voip/VoIPService;)V
+
+    .line 65
+    .line 66
+    .line 67
+    return-void
+
+    .line 68
+    :pswitch_e
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->j0(Lorg/telegram/messenger/voip/VoIPService;)V
+
+    .line 69
+    .line 70
+    .line 71
+    return-void
+
+    .line 72
+    :pswitch_f
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->f(Lorg/telegram/messenger/voip/VoIPService;)V
+
+    .line 73
+    .line 74
+    .line 75
+    return-void
+
+    .line 76
+    :pswitch_10
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->a(Lorg/telegram/messenger/voip/VoIPService;)V
+
+    .line 77
+    .line 78
+    .line 79
+    return-void
+
+    .line 80
+    :pswitch_11
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->M0(Lorg/telegram/messenger/voip/VoIPService;)V
+
+    .line 81
+    .line 82
+    .line 83
+    return-void
+
+    .line 84
+    :pswitch_12
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->Z(Lorg/telegram/messenger/voip/VoIPService;)V
+
+    .line 85
+    .line 86
+    .line 87
+    return-void
+
+    .line 88
+    :pswitch_13
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->l0(Lorg/telegram/messenger/voip/VoIPService;)V
+
+    .line 89
+    .line 90
+    .line 91
+    return-void
+
+    .line 92
+    :pswitch_14
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->n1(Lorg/telegram/messenger/voip/VoIPService;)V
+
+    .line 93
+    .line 94
+    .line 95
+    return-void
+
+    .line 96
+    :pswitch_15
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->f0(Lorg/telegram/messenger/voip/VoIPService;)V
+
+    .line 97
+    .line 98
+    .line 99
+    return-void
+
+    .line 100
+    :pswitch_16
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->F(Lorg/telegram/messenger/voip/VoIPService;)V
+
+    .line 101
+    .line 102
+    .line 103
+    return-void
+
+    .line 104
+    :pswitch_17
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->T(Lorg/telegram/messenger/voip/VoIPService;)V
+
+    .line 105
+    .line 106
+    .line 107
+    return-void
+
+    .line 108
+    :pswitch_18
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->H(Lorg/telegram/messenger/voip/VoIPService;)V
+
+    .line 109
+    .line 110
+    .line 111
+    return-void
+
+    .line 112
+    :pswitch_19
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->R(Lorg/telegram/messenger/voip/VoIPService;)V
+
+    .line 113
+    .line 114
+    .line 115
+    return-void
+
+    .line 116
+    :pswitch_1a
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->p0(Lorg/telegram/messenger/voip/VoIPService;)V
+
+    .line 117
+    .line 118
+    .line 119
+    return-void
+
+    .line 120
+    :pswitch_1b
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->f1(Lorg/telegram/messenger/voip/VoIPService;)V
+
+    .line 121
+    .line 122
+    .line 123
+    return-void
+
+    .line 124
+    :pswitch_1c
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->Z0(Lorg/telegram/messenger/voip/VoIPService;)V
+
+    .line 125
+    .line 126
+    .line 127
+    return-void
+
+    .line 128
+    nop
+
+    .line 129
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1c
+        :pswitch_1b
+        :pswitch_1a
+        :pswitch_19
+        :pswitch_18
+        :pswitch_17
+        :pswitch_16
+        :pswitch_15
+        :pswitch_14
+        :pswitch_13
+        :pswitch_12
+        :pswitch_11
+        :pswitch_10
+        :pswitch_f
+        :pswitch_e
+        :pswitch_d
+        :pswitch_c
+        :pswitch_b
+        :pswitch_a
+        :pswitch_9
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method

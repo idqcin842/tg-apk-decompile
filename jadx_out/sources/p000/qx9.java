@@ -1,47 +1,46 @@
 package p000;
 
-import androidx.recyclerview.widget.RecyclerView;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class qx9 {
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class qx9 extends g25 {
+    /* renamed from: a */
+    public final tx9 f64132a;
 
-    /* renamed from: Q */
-    public final /* synthetic */ byte f61393Q;
+    /* renamed from: b */
+    public final tx9 f64133b;
 
-    /* renamed from: R */
-    public final /* synthetic */ cz9 f61394R;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ qx9(cz9 cz9Var, byte b) {
-        super(40);
-        this.f61393Q = b;
-        this.f61394R = cz9Var;
+    public qx9(tx9 tx9Var, tx9 tx9Var2) {
+        this.f64132a = tx9Var;
+        this.f64133b = tx9Var2;
     }
 
-    @Override // p000.u49
-    /* renamed from: u0 */
-    public final void mo9866u0(RecyclerView recyclerView, g59 g59Var, int i) {
-        switch (this.f61393Q) {
-            case 0:
-                try {
-                    ir3 ir3Var = new ir3((byte) 3, recyclerView.getContext(), this);
-                    ir3Var.f17383a = i;
-                    m26341v0(ir3Var);
-                    break;
-                } catch (Exception e) {
-                    f84.m7252g(e);
-                }
-            default:
-                try {
-                    ir3 ir3Var2 = new ir3((byte) 5, recyclerView.getContext(), this);
-                    ir3Var2.f17383a = i;
-                    m26341v0(ir3Var2);
-                    break;
-                } catch (Exception e2) {
-                    f84.m7252g(e2);
-                    return;
-                }
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (obj == null || qx9.class != obj.getClass()) {
+            return false;
+        }
+        qx9 qx9Var = (qx9) obj;
+        return this.f64132a.equals(qx9Var.f64132a) && this.f64133b.equals(qx9Var.f64133b);
+    }
+
+    public final int hashCode() {
+        return this.f64133b.hashCode() + (this.f64132a.hashCode() * 31);
+    }
+
+    public final String toString() {
+        String str;
+        StringBuilder sb = new StringBuilder("[");
+        tx9 tx9Var = this.f64132a;
+        sb.append(tx9Var);
+        tx9 tx9Var2 = this.f64133b;
+        if (tx9Var.equals(tx9Var2)) {
+            str = "";
+        } else {
+            str = ", " + tx9Var2;
+        }
+        return AbstractC0409hx.m11231l(sb, str, "]");
     }
 }

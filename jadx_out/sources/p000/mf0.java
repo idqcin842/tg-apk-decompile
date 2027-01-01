@@ -1,95 +1,85 @@
 package p000;
 
-import android.graphics.Bitmap;
-import android.graphics.Paint;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffXfermode;
-import android.text.TextUtils;
-import org.telegram.messenger.ImageReceiver;
-import org.telegram.messenger.Utilities;
+import android.os.Parcel;
+import android.os.Parcelable;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Collections;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class mf0 {
+public final class mf0 extends AbstractC0005a4 {
+    public static final Parcelable.Creator<mf0> CREATOR = new srf((byte) 19);
 
     /* renamed from: a */
-    public String f42176a;
+    public final boolean f43727a;
 
     /* renamed from: b */
-    public boolean f42177b;
+    public final String f43728b;
 
     /* renamed from: c */
-    public Object f42178c;
+    public final String f43729c;
 
     /* renamed from: d */
-    public Object f42179d;
+    public final boolean f43730d;
 
     /* renamed from: e */
-    public Object f42180e;
+    public final String f43731e;
 
     /* renamed from: f */
-    public Object f42181f;
+    public final ArrayList f43732f;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    public mf0(int i, Runnable runnable) {
-        Paint paint = new Paint(1);
-        this.f42179d = paint;
-        this.f42177b = i;
-        this.f42180e = runnable;
-        paint.setXfermode(new PorterDuffXfermode(PorterDuff.Mode.CLEAR));
+    /* renamed from: h */
+    public final boolean f43733h;
+
+    public mf0(boolean z, String str, String str2, boolean z2, String str3, ArrayList arrayList, boolean z3) {
+        boolean z4 = true;
+        if (z2 && z3) {
+            z4 = false;
+        }
+        chh.m3690a("filterByAuthorizedAccounts and requestVerifiedPhoneNumber must not both be true; the Verified Phone Number feature only works in sign-ups.", z4);
+        this.f43727a = z;
+        if (z) {
+            chh.m3698i(str, "serverClientId must be provided if Google ID tokens are requested");
+        }
+        this.f43728b = str;
+        this.f43729c = str2;
+        this.f43730d = z2;
+        ArrayList arrayList2 = null;
+        if (arrayList != null && !arrayList.isEmpty()) {
+            arrayList2 = new ArrayList(arrayList);
+            Collections.sort(arrayList2);
+        }
+        this.f43732f = arrayList2;
+        this.f43731e = str3;
+        this.f43733h = z3;
     }
 
-    /* renamed from: a */
-    public final void m15589a() {
-        this.f42176a = null;
-        if (((b3a) this.f42181f) != null) {
-            Utilities.f50155e.m10677a((b3a) this.f42181f);
+    public final boolean equals(Object obj) {
+        if (!(obj instanceof mf0)) {
+            return false;
         }
-        Bitmap bitmap = (Bitmap) this.f42178c;
-        if (bitmap != null && !bitmap.isRecycled()) {
-            ((Bitmap) this.f42178c).recycle();
-        }
-        this.f42178c = null;
+        mf0 mf0Var = (mf0) obj;
+        return this.f43727a == mf0Var.f43727a && fgh.m7029a(this.f43728b, mf0Var.f43728b) && fgh.m7029a(this.f43729c, mf0Var.f43729c) && this.f43730d == mf0Var.f43730d && fgh.m7029a(this.f43731e, mf0Var.f43731e) && fgh.m7029a(this.f43732f, mf0Var.f43732f) && this.f43733h == mf0Var.f43733h;
     }
 
-    /* renamed from: b */
-    public final Bitmap m15590b(yj5 yj5Var) {
-        if (yj5Var == null) {
-            return null;
-        }
-        return m15591c(yj5Var.f87460c, yj5Var.f87458a, yj5Var.f87462e, 0, false);
+    public final int hashCode() {
+        return Arrays.hashCode(new Object[]{Boolean.valueOf(this.f43727a), this.f43728b, this.f43729c, Boolean.valueOf(this.f43730d), this.f43731e, this.f43732f, Boolean.valueOf(this.f43733h)});
     }
 
-    /* renamed from: c */
-    public final Bitmap m15591c(Bitmap bitmap, String str, int i, int i2, boolean z) {
-        if (bitmap == null || bitmap.isRecycled()) {
-            return null;
-        }
-        if (TextUtils.equals(this.f42176a, str)) {
-            Bitmap bitmap2 = (Bitmap) this.f42178c;
-            if (bitmap2 != null) {
-                return bitmap2;
-            }
-            if (((b3a) this.f42181f) != null) {
-                return null;
-            }
-        }
-        if (((b3a) this.f42181f) != null) {
-            Utilities.f50155e.m10677a((b3a) this.f42181f);
-        }
-        this.f42176a = str;
-        hk3 hk3Var = Utilities.f50155e;
-        b3a b3aVar = new b3a(this, bitmap, i, i2, str, z);
-        this.f42181f = b3aVar;
-        hk3Var.m10678b(b3aVar);
-        return (Bitmap) this.f42178c;
-    }
-
-    /* renamed from: d */
-    public final Bitmap m15592d(ImageReceiver imageReceiver) {
-        if (imageReceiver == null) {
-            return null;
-        }
-        return m15591c(imageReceiver.m17990n(), imageReceiver.f49889R, imageReceiver.f49897V, imageReceiver.f49899W, false);
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14529q(parcel, 1, 4);
+        parcel.writeInt(this.f43727a ? 1 : 0);
+        kjh.m14524l(parcel, 2, this.f43728b);
+        kjh.m14524l(parcel, 3, this.f43729c);
+        kjh.m14529q(parcel, 4, 4);
+        parcel.writeInt(this.f43730d ? 1 : 0);
+        kjh.m14524l(parcel, 5, this.f43731e);
+        kjh.m14526n(parcel, 6, this.f43732f);
+        kjh.m14529q(parcel, 7, 4);
+        parcel.writeInt(this.f43733h ? 1 : 0);
+        kjh.m14531s(parcel, m14530r);
     }
 }

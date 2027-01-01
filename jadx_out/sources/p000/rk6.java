@@ -1,94 +1,67 @@
 package p000;
 
-import android.os.Binder;
-import android.os.IBinder;
-import android.os.Parcel;
-import java.lang.ref.WeakReference;
+import android.media.MediaCodec;
+import android.media.MediaFormat;
+import android.os.Bundle;
+import android.os.Handler;
+import android.view.Surface;
+import java.nio.ByteBuffer;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class rk6 extends Binder implements wg5 {
+public interface rk6 {
+    /* renamed from: f */
+    void mo25939f(int i, xz2 xz2Var, long j, int i2);
 
-    /* renamed from: a */
-    public final WeakReference f63673a;
+    void flush();
 
-    public rk6() {
-        attachInterface(this, "android.support.v4.media.session.IMediaControllerCallback");
-        this.f63673a = new WeakReference(null);
-    }
-
-    @Override // p000.wg5
     /* renamed from: g */
-    public final void mo23609g(int i) {
-        if (this.f63673a.get() == null) {
-            return;
-        }
-        xub.m31019f();
-    }
+    void mo25940g(int i, int i2, int i3, long j);
 
-    @Override // p000.wg5
+    ByteBuffer getInputBuffer(int i);
+
+    ByteBuffer getOutputBuffer(int i);
+
+    MediaFormat getOutputFormat();
+
+    /* renamed from: h */
+    void mo25941h(int i);
+
     /* renamed from: i */
-    public final void mo23610i(int i) {
-        if (this.f63673a.get() == null) {
-            return;
-        }
-        xub.m31019f();
-    }
+    boolean mo25942i(dn4 dn4Var);
 
-    @Override // p000.wg5
     /* renamed from: j */
-    public final void mo23611j(od8 od8Var) {
-        if (this.f63673a.get() == null) {
-            return;
-        }
-        xub.m31019f();
-    }
+    void mo25943j();
 
-    @Override // android.os.Binder
-    public final boolean onTransact(int i, Parcel parcel, Parcel parcel2, int i2) {
-        if (i == 3) {
-            parcel.enforceInterface("android.support.v4.media.session.IMediaControllerCallback");
-            mo23611j(parcel.readInt() != 0 ? od8.CREATOR.createFromParcel(parcel) : null);
-            return true;
-        }
-        if (i == 9) {
-            parcel.enforceInterface("android.support.v4.media.session.IMediaControllerCallback");
-            mo23609g(parcel.readInt());
-            return true;
-        }
-        if (i == 1598968902) {
-            parcel2.getClass();
-            parcel2.writeString("android.support.v4.media.session.IMediaControllerCallback");
-            return true;
-        }
-        WeakReference weakReference = this.f63673a;
-        switch (i) {
-            case 11:
-                parcel.enforceInterface("android.support.v4.media.session.IMediaControllerCallback");
-                parcel.readInt();
-                if (weakReference.get() != null) {
-                    xub.m31019f();
-                    return false;
-                }
-                return true;
-            case 12:
-                parcel.enforceInterface("android.support.v4.media.session.IMediaControllerCallback");
-                mo23610i(parcel.readInt());
-                return true;
-            case 13:
-                parcel.enforceInterface("android.support.v4.media.session.IMediaControllerCallback");
-                if (weakReference.get() != null) {
-                    xub.m31019f();
-                    return false;
-                }
-                return true;
-            default:
-                return super.onTransact(i, parcel, parcel2, i2);
-        }
-    }
+    /* renamed from: k */
+    void mo25944k(int i, long j);
 
-    @Override // android.os.IInterface
-    public final IBinder asBinder() {
-        return this;
-    }
+    /* renamed from: l */
+    int mo25945l();
+
+    /* renamed from: m */
+    int mo25946m(MediaCodec.BufferInfo bufferInfo);
+
+    /* renamed from: n */
+    void mo25947n(gbe gbeVar);
+
+    /* renamed from: o */
+    void mo25948o(int i);
+
+    /* renamed from: p */
+    void mo25949p(Surface surface);
+
+    /* renamed from: q */
+    void mo25950q(ArrayList arrayList);
+
+    /* renamed from: r */
+    void mo25951r(il6 il6Var, Handler handler);
+
+    void release();
+
+    /* renamed from: s */
+    void mo25952s(ArrayList arrayList);
+
+    void setParameters(Bundle bundle);
 }

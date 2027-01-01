@@ -2,20 +2,20 @@ package androidx.versionedparcelable;
 
 import android.os.Parcel;
 import android.os.Parcelable;
-import p000.dac;
-import p000.eac;
-import p000.jt6;
+import p000.bye;
+import p000.cye;
+import p000.dv6;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class ParcelImpl implements Parcelable {
-    public static final Parcelable.Creator<ParcelImpl> CREATOR = new jt6((byte) 5);
+    public static final Parcelable.Creator<ParcelImpl> CREATOR = new dv6((byte) 5);
 
     /* renamed from: a */
-    public final eac f3060a;
+    public final cye f2745a;
 
     public ParcelImpl(Parcel parcel) {
-        this.f3060a = new dac(parcel).m3741h();
+        this.f2745a = new bye(parcel).m1775h();
     }
 
     @Override // android.os.Parcelable
@@ -25,10 +25,10 @@ public class ParcelImpl implements Parcelable {
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
-        new dac(parcel).m3745l(this.f3060a);
+        new bye(parcel).m1779l(this.f2745a);
     }
 
-    public ParcelImpl(eac eacVar) {
-        this.f3060a = eacVar;
+    public ParcelImpl(cye cyeVar) {
+        this.f2745a = cyeVar;
     }
 }

@@ -1,27 +1,64 @@
 package p000;
 
-import android.view.animation.Interpolator;
-import java.util.Collections;
-import java.util.Iterator;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class y79 extends un5 {
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class y79 implements Iterable {
+    /* renamed from: n */
+    public static final y79 f88696n;
 
-    /* renamed from: a */
-    public final e36 f86240a;
+    /* renamed from: e */
+    public final transient gq7 f88697e;
 
-    public y79(x79 x79Var, Interpolator interpolator, long j) {
-        this.f86240a = new e36(new mx4(this, x79Var, false, (byte) 16), interpolator, j);
-    }
+    /* renamed from: f */
+    public final transient int f88698f;
 
     /* renamed from: h */
-    public final void m31318h(Object obj, boolean z) {
-        this.f86240a.m6122m(obj != null ? Collections.singletonList(obj) : null, z);
+    public transient tn5 f88699h;
+
+    static {
+        gq7 gq7Var = new gq7();
+        gq7Var.m9119d(3);
+        f88696n = new y79(gq7Var);
     }
 
-    @Override // java.lang.Iterable
-    public final Iterator iterator() {
-        return this.f86240a.f14340b.iterator();
+    public y79(gq7 gq7Var) {
+        this.f88697e = gq7Var;
+        long j = 0;
+        int i = 0;
+        while (true) {
+            int i2 = gq7Var.f23497c;
+            if (i >= i2) {
+                this.f88698f = cbh.m3342e(j);
+                return;
+            } else {
+                fhh.m7050j(i, i2);
+                j += gq7Var.f23496b[i];
+                i++;
+            }
+        }
+    }
+
+    @Override // p000.fn5
+    /* renamed from: m */
+    public final boolean mo7291m() {
+        throw null;
+    }
+
+    @Override // p000.un5
+    /* renamed from: o */
+    public final wn5 mo29253o() {
+        tn5 tn5Var = this.f88699h;
+        if (tn5Var != null) {
+            return tn5Var;
+        }
+        tn5 tn5Var2 = new tn5(this, (byte) 1);
+        this.f88699h = tn5Var2;
+        return tn5Var2;
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection
+    public final int size() {
+        return this.f88698f;
     }
 }

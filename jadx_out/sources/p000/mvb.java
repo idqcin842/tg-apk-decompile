@@ -1,53 +1,92 @@
 package p000;
 
-import android.app.Activity;
-import android.view.View;
-import java.util.HashMap;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class mvb extends View {
+public class mvb extends kvb {
+    public byte[] poll_option;
+    public int todo_item_id;
+    public int top_msg_id;
 
-    /* renamed from: a */
-    public final HashMap f43513a;
-
-    /* renamed from: b */
-    public final /* synthetic */ nvb f43514b;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public mvb(nvb nvbVar, Activity activity) {
-        super(activity);
-        this.f43514b = nvbVar;
-        this.f43513a = new HashMap();
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputReplyToMessage";
     }
 
-    @Override // android.view.View
-    public final void onMeasure(int i, int i2) {
-        wvb wvbVar = this.f43514b.f47074d;
-        int size = View.MeasureSpec.getSize(i);
-        int m16645M = AbstractC1097nl.m16645M(64.0f);
-        int i3 = 0;
-        int i4 = 0;
-        for (int i5 = 0; i5 < wvbVar.f81691b.size(); i5++) {
-            if (wvbVar.f81691b.get(i5) != null && ((ovb) wvbVar.f81691b.get(i5)).f55441c != null) {
-                String str = ((ovb) wvbVar.f81691b.get(i5)).f55441c.title;
-                HashMap hashMap = this.f43513a;
-                Boolean bool = (Boolean) hashMap.get(str);
-                if (bool == null) {
-                    bool = Boolean.valueOf(gkb.f23057A0[0].measureText(str) <= ((float) (((size - AbstractC1097nl.m16645M(s76.f65639a0 ? 18.0f : (wvbVar.isInPreviewMode() ? 11 : 50) + 4)) - (s76.f65639a0 ? AbstractC1097nl.m16645M((wvbVar.isInPreviewMode() ? 11 : 50) + 13) : AbstractC1097nl.m16645M(22.0f))) - ((int) Math.ceil((double) gkb.f23225H0.measureText("00:00"))))));
-                    hashMap.put(str, bool);
-                }
-                int m16645M2 = AbstractC1097nl.m16645M((!bool.booleanValue() ? 20 : 0) + 64);
-                if (((ovb) wvbVar.f81691b.get(i5)).f55441c.f50321id == 1) {
-                    m16645M = m16645M2;
-                }
-                if (((ovb) wvbVar.f81691b.get(i5)).f55441c.hidden) {
-                    i3++;
-                }
-                i4 += m16645M2;
-            }
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.reply_to_msg_id = inputSerializedData.readInt32(z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.top_msg_id = inputSerializedData.readInt32(z);
         }
-        super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(Math.max(0, i3 > 0 ? (((wvbVar.f81664O.getMeasuredHeight() - wvbVar.f81664O.getPaddingTop()) - wvbVar.f81664O.getPaddingBottom()) - i4) + m16645M : 0), TLObject.FLAG_30));
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.reply_to_peer_id = gub.m9282a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.quote_text = inputSerializedData.readString(z);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.quote_entities = Vector.deserialize(inputSerializedData, new ax6((byte) 11), z);
+        }
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.quote_offset = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 32)) {
+            this.monoforum_peer_id = gub.m9282a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 64)) {
+            this.todo_item_id = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 128)) {
+            this.poll_option = inputSerializedData.readByteArray(z);
+        }
+        if (TLObject.hasFlag(this.flags, 256)) {
+            this.quote_rich = Vector.deserialize(inputSerializedData, new vr8((byte) 13), z);
+        }
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1975627120);
+        int flag = TLObject.setFlag(this.flags, 32, this.monoforum_peer_id != null);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 128, this.poll_option != null);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 256, this.quote_rich != null);
+        this.flags = flag3;
+        outputSerializedData.writeInt32(flag3);
+        outputSerializedData.writeInt32(this.reply_to_msg_id);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeInt32(this.top_msg_id);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.reply_to_peer_id.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            outputSerializedData.writeString(this.quote_text);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            Vector.serialize(outputSerializedData, this.quote_entities);
+        }
+        if (TLObject.hasFlag(this.flags, 16)) {
+            outputSerializedData.writeInt32(this.quote_offset);
+        }
+        if (TLObject.hasFlag(this.flags, 32)) {
+            this.monoforum_peer_id.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 64)) {
+            outputSerializedData.writeInt32(this.todo_item_id);
+        }
+        if (TLObject.hasFlag(this.flags, 128)) {
+            outputSerializedData.writeByteArray(this.poll_option);
+        }
+        if (TLObject.hasFlag(this.flags, 256)) {
+            Vector.serialize(outputSerializedData, this.quote_rich);
+        }
     }
 }

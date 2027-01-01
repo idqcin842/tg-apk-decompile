@@ -1,6 +1,6 @@
 # apktool_out
 
-Decoded by **apktool 2.11.1** from `telegram.apk` (sha256 `aea96bd8cbd91490…`).
+Decoded by **apktool 2.11.1** from `telegram.apk` (sha256 `6c14dc1eaea56bb7…`).
 
 | folder | contents |
 |---|---|

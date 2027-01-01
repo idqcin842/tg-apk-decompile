@@ -1,191 +1,291 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.RadialGradient;
-import android.graphics.Shader;
-import android.graphics.Typeface;
-import android.view.View;
+import android.app.Activity;
+import android.graphics.PorterDuff;
+import android.widget.ImageView;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import org.telegram.messenger.web.R;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
+import org.telegram.p006ui.LaunchActivity;
+import org.telegram.p006ui.TwoStepVerificationActivity;
+import org.telegram.tgnet.ConnectionsManager;
+import org.telegram.tgnet.TLMethod;
 import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public class c18 extends View {
-
-    /* renamed from: E */
-    public final Paint f7375E;
-
-    /* renamed from: F */
-    public boolean f7376F;
-
-    /* renamed from: G */
-    public boolean f7377G;
-
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public abstract class c18 {
     /* renamed from: a */
-    public int f7378a;
-
-    /* renamed from: b */
-    public final ckb f7379b;
-
-    /* renamed from: c */
-    public float f7380c;
-
-    /* renamed from: d */
-    public boolean f7381d;
-
-    /* renamed from: e */
-    public int f7382e;
-
-    /* renamed from: f */
-    public int f7383f;
-
-    /* renamed from: h */
-    public final C1505rl f7384h;
-
-    /* renamed from: n */
-    public final C1505rl f7385n;
-
-    /* renamed from: r */
-    public int f7386r;
-
-    /* renamed from: s */
-    public int f7387s;
-
-    /* renamed from: w */
-    public int f7388w;
-
-    /* renamed from: x */
-    public int f7389x;
-
-    /* renamed from: y */
-    public RadialGradient f7390y;
-
-    public c18(Context context, ckb ckbVar) {
-        super(context);
-        this.f7380c = 0.0f;
-        d03 d03Var = d03.f10810h;
-        this.f7384h = new C1505rl(this, 350L, d03Var);
-        this.f7385n = new C1505rl(this, 350L, d03Var);
-        this.f7375E = new Paint(1);
-        this.f7379b = ckbVar;
-        this.f7378a = gkb.m9653w0(gkb.f24102s8, ckbVar);
-        m3512b(-1, -1, false);
-    }
-
-    /* renamed from: b */
-    public final void m3512b(int i, int i2, boolean z) {
-        u87 u87Var;
-        t87 t87Var = null;
-        if (i2 >= 0 && i >= 0 && (u87Var = d97.m5125s1(i).f11785I3) != null) {
-            t87Var = u87Var.m26432d(i2);
+    public static void m3080a(final int i, final uwe uweVar, final cs0 cs0Var, final prb prbVar, final b18 b18Var, final owe oweVar, final boolean z, final boolean z2, final pz3 pz3Var) {
+        if (pz3Var.f61465b) {
+            return;
         }
-        m3513c(t87Var, z);
-    }
-
-    /* renamed from: c */
-    public final void m3513c(t87 t87Var, boolean z) {
-        this.f7381d = false;
-        ckb ckbVar = this.f7379b;
-        if (t87Var == null) {
-            this.f7381d = true;
-            int m9653w0 = gkb.m9653w0(gkb.f24102s8, ckbVar);
-            this.f7383f = m9653w0;
-            this.f7382e = m9653w0;
-        } else {
-            boolean mo2985b = ckbVar != null ? ckbVar.mo2985b() : gkb.f23248I.m7660o();
-            this.f7382e = t87Var.m25586c(mo2985b);
-            this.f7383f = t87Var.m25587d(mo2985b);
+        final AbstractC1224e m20504S = LaunchActivity.m20504S();
+        if (m20504S == null || m20504S.getContext() == null) {
+            pz3Var.m24244f();
+            return;
         }
-        if (!z) {
-            this.f7384h.m23639a(this.f7382e, true);
-            this.f7385n.m23639a(this.f7383f, true);
+        final Activity parentActivity = m20504S.getParentActivity();
+        ioc m27345f = sue.m27337h(i).m27345f();
+        if (parentActivity == null || m27345f == null) {
+            pz3Var.m24244f();
+            return;
         }
-        invalidate();
-    }
-
-    @Override // android.view.View
-    public final void dispatchDraw(Canvas canvas) {
-        Canvas canvas2;
-        int m9653w0;
-        boolean z = this.f7381d;
-        C1505rl c1505rl = this.f7385n;
-        C1505rl c1505rl2 = this.f7384h;
-        if (z && (this.f7382e != (m9653w0 = gkb.m9653w0(gkb.f24102s8, this.f7379b)) || this.f7383f != m9653w0)) {
-            this.f7383f = m9653w0;
-            this.f7382e = m9653w0;
-            c1505rl2.m23639a(m9653w0, true);
-            c1505rl.m23639a(m9653w0, true);
+        final DialogC1643ve dialogC1643ve = new DialogC1643ve(3, null, m20504S.getContext());
+        if (z2) {
+            dialogC1643ve.mo2231r(250L);
         }
-        int m23639a = c1505rl2.m23639a(this.f7382e, false);
-        int m23639a2 = c1505rl.m23639a(this.f7383f, false);
-        RadialGradient radialGradient = this.f7390y;
-        Paint paint = this.f7375E;
-        if (radialGradient == null || this.f7386r != m23639a || this.f7387s != m23639a2 || this.f7388w != getWidth() || this.f7389x != getHeight()) {
-            this.f7388w = getWidth();
-            this.f7389x = getHeight();
-            float f = this.f7388w;
-            float f2 = f / 2.0f;
-            float f3 = this.f7389x;
-            float f4 = f3 * 0.4f;
-            Typeface typeface = AbstractC1097nl.f46087a;
-            float f5 = f - 0.0f;
-            float f6 = f3 - 0.0f;
-            float sqrt = ((float) Math.sqrt((f6 * f6) + (f5 * f5))) * 0.75f;
-            this.f7387s = m23639a2;
-            this.f7386r = m23639a;
-            RadialGradient radialGradient2 = new RadialGradient(f2, f4, sqrt, new int[]{m23639a2, m23639a}, new float[]{0.0f, 1.0f}, Shader.TileMode.CLAMP);
-            this.f7390y = radialGradient2;
-            paint.setShader(radialGradient2);
-            mo101a();
+        twe tweVar = new twe() { // from class: x08
+            @Override // p000.twe
+            /* renamed from: a */
+            public final void mo153a(Object obj) {
+                TLMethod tLMethod = (TLMethod) obj;
+                final pz3 pz3Var2 = pz3Var;
+                boolean z3 = pz3Var2.f61465b;
+                final DialogC1643ve dialogC1643ve2 = dialogC1643ve;
+                if (z3 || tLMethod == null) {
+                    dialogC1643ve2.dismiss();
+                    pz3Var2.m24244f();
+                    return;
+                }
+                final int i2 = i;
+                ConnectionsManager connectionsManager = ConnectionsManager.getInstance(i2);
+                ExecutorC0388hc executorC0388hc = new ExecutorC0388hc((byte) 0);
+                final cs0 cs0Var2 = cs0Var;
+                final b18 b18Var2 = b18Var;
+                final prb prbVar2 = prbVar;
+                final owe oweVar2 = oweVar;
+                final uwe uweVar2 = uweVar;
+                final Activity activity = parentActivity;
+                final AbstractC1224e abstractC1224e = m20504S;
+                final boolean z4 = z;
+                final boolean z5 = z2;
+                connectionsManager.sendRequestTyped(tLMethod, executorC0388hc, new mwe() { // from class: y08
+                    @Override // p000.mwe
+                    /* renamed from: a */
+                    public final void mo80a(Object obj2, Object obj3) {
+                        TLObject tLObject = (TLObject) obj2;
+                        final TLRPC.TL_error tL_error = (TLRPC.TL_error) obj3;
+                        dialogC1643ve2.dismiss();
+                        final pz3 pz3Var3 = pz3Var2;
+                        if (pz3Var3.f61465b) {
+                            return;
+                        }
+                        final b18 b18Var3 = b18Var2;
+                        final owe oweVar3 = oweVar2;
+                        prb prbVar3 = prbVar2;
+                        if (tL_error == null) {
+                            pz3Var3.f61466c = true;
+                            if (b18Var3 != null) {
+                                try {
+                                    b18Var3.m21340B0();
+                                    b18Var3.finishFragment();
+                                } finally {
+                                }
+                            }
+                            oweVar3.mo4335a(tLObject, tL_error, prbVar3);
+                            return;
+                        }
+                        boolean equals = "PASSWORD_MISSING".equals(tL_error.text);
+                        final int i3 = i2;
+                        final uwe uweVar3 = uweVar2;
+                        final cs0 cs0Var3 = cs0Var2;
+                        final boolean z6 = z4;
+                        final boolean z7 = z5;
+                        if (equals || tL_error.text.startsWith("PASSWORD_TOO_FRESH_") || tL_error.text.startsWith("SESSION_TOO_FRESH_")) {
+                            if (b18Var3 != null) {
+                                b18Var3.m21340B0();
+                            }
+                            ConnectionsManager connectionsManager2 = ConnectionsManager.getInstance(i3);
+                            q9d q9dVar = new q9d();
+                            ExecutorC0388hc executorC0388hc2 = new ExecutorC0388hc((byte) 0);
+                            final Activity activity2 = activity;
+                            final AbstractC1224e abstractC1224e2 = abstractC1224e;
+                            connectionsManager2.sendRequestTyped(q9dVar, executorC0388hc2, new mwe() { // from class: z08
+                                @Override // p000.mwe
+                                /* renamed from: a */
+                                public final void mo80a(Object obj4, Object obj5) {
+                                    hsc hscVar = (hsc) obj4;
+                                    TLRPC.TL_error tL_error2 = (TLRPC.TL_error) obj5;
+                                    pz3 pz3Var4 = pz3.this;
+                                    if (pz3Var4.f61465b) {
+                                        return;
+                                    }
+                                    if (tL_error2 == null) {
+                                        b18 b18Var4 = new b18(pz3Var4);
+                                        int i4 = i3;
+                                        b18Var4.setCurrentAccount(i4);
+                                        uwe uweVar4 = uweVar3;
+                                        cs0 cs0Var4 = cs0Var3;
+                                        owe oweVar4 = oweVar3;
+                                        boolean z8 = z6;
+                                        w08 w08Var = new w08(i4, uweVar4, cs0Var4, b18Var4, oweVar4, z8, z7, pz3Var4, (byte) 1);
+                                        b18Var4.f56198c0 = (byte) 1;
+                                        b18Var4.f56202e0 = w08Var;
+                                        b18Var4.f56174H = hscVar;
+                                        b18Var4.f56175I = false;
+                                        AbstractC1224e m20504S2 = LaunchActivity.m20504S();
+                                        if (m20504S2 == null || m20504S2.getContext() == null) {
+                                            pz3Var4.m24244f();
+                                            return;
+                                        } else {
+                                            if (!z8) {
+                                                m20504S2.presentFragment(b18Var4);
+                                                return;
+                                            }
+                                            je0 je0Var = new je0();
+                                            je0Var.f33961a = true;
+                                            m20504S2.showAsSheet(b18Var4, je0Var);
+                                            return;
+                                        }
+                                    }
+                                    pz3Var4.m24244f();
+                                    Activity activity3 = activity2;
+                                    AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(activity3);
+                                    String m31732M0 = x96.m31732M0(2131751220, null);
+                                    DialogC1643ve dialogC1643ve3 = alertDialog$Builder.f52302a;
+                                    dialogC1643ve3.f78612V = m31732M0;
+                                    LinearLayout linearLayout = new LinearLayout(activity3);
+                                    linearLayout.setPadding(AbstractC0361gm.m8796M(24.0f), AbstractC0361gm.m8796M(2.0f), AbstractC0361gm.m8796M(24.0f), 0);
+                                    linearLayout.setOrientation(1);
+                                    alertDialog$Builder.m19732n(linearLayout);
+                                    TextView textView = new TextView(activity3);
+                                    int i5 = w7e.f81608d5;
+                                    z8e.m33887W(textView, i5, null);
+                                    textView.setTextSize(1, 16.0f);
+                                    textView.setGravity((x96.f85302a0 ? 5 : 3) | 48);
+                                    textView.setText(AbstractC0361gm.m8854X2(x96.m31732M0(2131742143, null)));
+                                    linearLayout.addView(textView, zch.m33999o(-1, -2));
+                                    LinearLayout linearLayout2 = new LinearLayout(activity3);
+                                    linearLayout2.setOrientation(0);
+                                    linearLayout.addView(linearLayout2, zch.m33995k(0.0f, 11.0f, 0.0f, 0.0f, -1, -2));
+                                    ImageView imageView = new ImageView(activity3);
+                                    imageView.setImageResource(R.drawable.list_circle);
+                                    imageView.setPadding(x96.f85302a0 ? AbstractC0361gm.m8796M(11.0f) : 0, AbstractC0361gm.m8796M(9.0f), x96.f85302a0 ? 0 : AbstractC0361gm.m8796M(11.0f), 0);
+                                    PorterDuff.Mode mode = PorterDuff.Mode.MULTIPLY;
+                                    z8e.m33910r(imageView, i5, null, mode);
+                                    TextView textView2 = new TextView(activity3);
+                                    z8e.m33887W(textView2, i5, null);
+                                    textView2.setTextSize(1, 16.0f);
+                                    textView2.setGravity((x96.f85302a0 ? 5 : 3) | 48);
+                                    textView2.setText(AbstractC0361gm.m8854X2(x96.m31732M0(2131751223, null)));
+                                    if (x96.f85302a0) {
+                                        linearLayout2.addView(textView2, zch.m33999o(-1, -2));
+                                        linearLayout2.addView(imageView, zch.m34002r(-2, -2, 5));
+                                    } else {
+                                        linearLayout2.addView(imageView, zch.m33999o(-2, -2));
+                                        linearLayout2.addView(textView2, zch.m33999o(-1, -2));
+                                    }
+                                    LinearLayout m10330m = hb4.m10330m(activity3, 0);
+                                    linearLayout.addView(m10330m, zch.m33995k(0.0f, 11.0f, 0.0f, 0.0f, -1, -2));
+                                    ImageView imageView2 = new ImageView(activity3);
+                                    imageView2.setImageResource(R.drawable.list_circle);
+                                    imageView2.setPadding(x96.f85302a0 ? AbstractC0361gm.m8796M(11.0f) : 0, AbstractC0361gm.m8796M(9.0f), x96.f85302a0 ? 0 : AbstractC0361gm.m8796M(11.0f), 0);
+                                    z8e.m33910r(imageView2, i5, null, mode);
+                                    TextView textView3 = new TextView(activity3);
+                                    z8e.m33887W(textView3, i5, null);
+                                    textView3.setTextSize(1, 16.0f);
+                                    textView3.setGravity((x96.f85302a0 ? 5 : 3) | 48);
+                                    textView3.setText(AbstractC0361gm.m8854X2(x96.m31732M0(2131751222, null)));
+                                    if (x96.f85302a0) {
+                                        m10330m.addView(textView3, zch.m33999o(-1, -2));
+                                        m10330m.addView(imageView2, zch.m34002r(-2, -2, 5));
+                                    } else {
+                                        m10330m.addView(imageView2, zch.m33999o(-2, -2));
+                                        m10330m.addView(textView3, zch.m33999o(-1, -2));
+                                    }
+                                    boolean equals2 = "PASSWORD_MISSING".equals(tL_error.text);
+                                    AbstractC1224e abstractC1224e3 = abstractC1224e2;
+                                    if (equals2) {
+                                        alertDialog$Builder.m19728j(x96.m31732M0(2131751214, null), new C0308f6(abstractC1224e3, (byte) 5));
+                                        alertDialog$Builder.m19725g(x96.m31732M0(2131752532, null), null);
+                                    } else {
+                                        TextView textView4 = new TextView(activity3);
+                                        z8e.m33887W(textView4, i5, null);
+                                        textView4.setTextSize(1, 16.0f);
+                                        kx8.m14959q(textView4, (x96.f85302a0 ? 5 : 3) | 48, null, 2131751221);
+                                        linearLayout.addView(textView4, zch.m33995k(0.0f, 11.0f, 0.0f, 0.0f, -1, -2));
+                                        alertDialog$Builder.m19725g(x96.m31732M0(2131747396, null), null);
+                                    }
+                                    b18 b18Var5 = b18Var3;
+                                    if (b18Var5 != null) {
+                                        b18Var5.showDialog(dialogC1643ve3);
+                                    } else {
+                                        abstractC1224e3.showDialog(dialogC1643ve3);
+                                    }
+                                }
+                            }, 8);
+                            return;
+                        }
+                        if ("SRP_ID_INVALID".equals(tL_error.text)) {
+                            ConnectionsManager.getInstance(i3).sendRequestTyped(new q9d(), new ExecutorC0388hc((byte) 0), new mwe() { // from class: a18
+                                @Override // p000.mwe
+                                /* renamed from: a */
+                                public final void mo80a(Object obj4, Object obj5) {
+                                    cs0 cs0Var4;
+                                    uwe uweVar4;
+                                    int i4;
+                                    b18 b18Var4;
+                                    hsc hscVar = (hsc) obj4;
+                                    TLRPC.TL_error tL_error2 = (TLRPC.TL_error) obj5;
+                                    pz3 pz3Var4 = pz3.this;
+                                    if (pz3Var4.f61465b) {
+                                        return;
+                                    }
+                                    if (tL_error2 != null) {
+                                        pz3Var4.m24244f();
+                                        return;
+                                    }
+                                    b18 b18Var5 = b18Var3;
+                                    int i5 = i3;
+                                    uwe uweVar5 = uweVar3;
+                                    cs0 cs0Var5 = cs0Var3;
+                                    owe oweVar4 = oweVar3;
+                                    boolean z8 = z6;
+                                    boolean z9 = z7;
+                                    if (b18Var5 == null) {
+                                        b18Var4 = new b18(pz3Var4);
+                                        b18Var4.setCurrentAccount(i5);
+                                        cs0Var4 = cs0Var5;
+                                        uweVar4 = uweVar5;
+                                        i4 = i5;
+                                        w08 w08Var = new w08(i4, uweVar4, cs0Var4, b18Var4, oweVar4, z8, z9, pz3Var4, (byte) 0);
+                                        b18Var4.f56198c0 = (byte) 1;
+                                        b18Var4.f56202e0 = w08Var;
+                                        b18Var4.m21344F0(new tp6((Object) pz3Var4, z8, (Object) b18Var4, (byte) 10));
+                                    } else {
+                                        cs0Var4 = cs0Var5;
+                                        uweVar4 = uweVar5;
+                                        i4 = i5;
+                                        b18Var4 = b18Var5;
+                                    }
+                                    b18Var4.f56174H = hscVar;
+                                    TwoStepVerificationActivity.m21338n0(hscVar);
+                                    c18.m3080a(i4, uweVar4, cs0Var4, b18Var4.m21353m0(), b18Var4, oweVar4, z8, z9, pz3Var4);
+                                }
+                            }, 8);
+                            return;
+                        }
+                        pz3Var3.f61466c = true;
+                        if (b18Var3 != null) {
+                            try {
+                                b18Var3.m21340B0();
+                                b18Var3.finishFragment();
+                            } finally {
+                            }
+                        }
+                        oweVar3.mo4335a(tLObject, tL_error, prbVar3);
+                    }
+                });
+            }
+        };
+        if (uweVar != null) {
+            tweVar.mo153a((TLMethod) uweVar.mo5010a(prbVar));
+        } else if (cs0Var != null) {
+            cs0Var.mo80a(prbVar, tweVar);
         }
-        if (this.f7380c >= 1.0f || this.f7376F) {
-            canvas2 = canvas;
-        } else {
-            canvas2 = canvas;
-            canvas2.drawColor(this.f7378a);
-        }
-        paint.setAlpha(this.f7376F ? zk7.f90703d4 : (int) (this.f7380c * 255.0f));
-        canvas2.drawRect(0.0f, 0.0f, getWidth(), getHeight(), paint);
-    }
-
-    public int getActionBarButtonColor() {
-        int i = gkb.f24174v8;
-        ckb ckbVar = this.f7379b;
-        return fk2.m7629f(this.f7380c, gkb.m9653w0(i, ckbVar), this.f7381d ? gkb.m9653w0(i, ckbVar) : -1);
-    }
-
-    public int getColor() {
-        return fk2.m7629f(this.f7380c, gkb.m9653w0(gkb.f24102s8, this.f7379b), fk2.m7629f(0.75f, this.f7384h.f63756c, this.f7385n.f63756c));
-    }
-
-    public int getTabsViewBackgroundColor() {
-        int i = gkb.f24102s8;
-        ckb ckbVar = this.f7379b;
-        int m9653w0 = AbstractC1097nl.m16590B(gkb.m9653w0(i, ckbVar)) > 0.721f ? gkb.m9653w0(gkb.f24174v8, ckbVar) : gkb.m9586a(0.08f, -0.08f, gkb.m9653w0(i, ckbVar));
-        C1505rl c1505rl = this.f7384h;
-        int i2 = c1505rl.f63756c;
-        C1505rl c1505rl2 = this.f7385n;
-        return fk2.m7629f(this.f7380c, m9653w0, AbstractC1097nl.m16590B(fk2.m7629f(0.75f, i2, c1505rl2.f63756c)) > 0.721f ? gkb.m9653w0(gkb.f24172v6, ckbVar) : gkb.m9586a(0.08f, -0.08f, fk2.m7629f(0.75f, c1505rl.f63756c, c1505rl2.f63756c)));
-    }
-
-    @Override // android.view.View
-    public final void onMeasure(int i, int i2) {
-        if (!this.f7377G) {
-            i2 = bi8.m2805A(230.0f, AbstractC1097nl.f46111m, TLObject.FLAG_30);
-        }
-        super.onMeasure(i, i2);
-    }
-
-    public void setProgressToGradient(float f) {
-        if (Math.abs(this.f7380c - f) > 0.001f) {
-            this.f7380c = f;
-            mo101a();
-            invalidate();
-        }
-    }
-
-    /* renamed from: a */
-    public void mo101a() {
     }
 }

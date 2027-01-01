@@ -1,42 +1,55 @@
 package p000;
 
 import android.app.Activity;
+import android.graphics.Canvas;
+import android.graphics.Path;
+import android.widget.FrameLayout;
+import java.util.HashSet;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class uu9 extends fh3 {
+public final class uu9 extends FrameLayout implements p7e {
 
-    /* renamed from: J0 */
-    public final /* synthetic */ gf3 f74341J0;
+    /* renamed from: a */
+    private final Path f76580a;
 
-    /* renamed from: K0 */
-    public final /* synthetic */ Activity f74342K0;
+    /* renamed from: b */
+    public nj0 f76581b;
 
-    /* renamed from: L0 */
-    public final /* synthetic */ ne3 f74343L0;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public uu9(ne3 ne3Var, Activity activity, gf3 gf3Var, int i, int i2, p73 p73Var, boolean z, gf3 gf3Var2, Activity activity2) {
-        super(activity, gf3Var, i, i2, p73Var, z);
-        this.f74343L0 = ne3Var;
-        this.f74341J0 = gf3Var2;
-        this.f74342K0 = activity2;
+    public uu9(Activity activity) {
+        super(activity);
+        this.f76580a = new Path();
     }
 
-    @Override // p000.m49
-    /* renamed from: f */
-    public final void mo2207f() {
-        vt9 vt9Var;
-        int i = this.f18573C0;
-        super.mo2207f();
-        ne3 ne3Var = this.f74343L0;
-        if (!ne3Var.f6899L0 && (vt9Var = ne3Var.f6916b0) != null) {
-            vt9Var.m1610z0(0);
-            ne3Var.f6899L0 = true;
+    @Override // android.view.ViewGroup, android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        canvas.save();
+        canvas.clipPath(this.f76580a);
+        super.dispatchDraw(canvas);
+        canvas.restore();
+    }
+
+    @Override // android.view.View
+    public final void onSizeChanged(int i, int i2, int i3, int i4) {
+        super.onSizeChanged(i, i2, i3, i4);
+        this.f76580a.rewind();
+        this.f76580a.addRoundRect(AbstractC0361gm.m8796M(9.0f), AbstractC0361gm.m8796M(9.0f), i - AbstractC0361gm.m8796M(9.0f), i2 - AbstractC0361gm.m8796M(9.0f), AbstractC0361gm.m8796M(16.0f), AbstractC0361gm.m8796M(16.0f), Path.Direction.CW);
+    }
+
+    public void setBlurredBackground(nj0 nj0Var) {
+        this.f76581b = nj0Var;
+        setBackground(nj0Var);
+    }
+
+    @Override // p000.p7e
+    public final void updateColors() {
+        nj0 nj0Var = this.f76581b;
+        if (nj0Var != null) {
+            nj0Var.updateColors();
         }
-        if (mo408b() != 0 || i == 0 || this.f18576E0 > 0) {
-            return;
-        }
-        ne3Var.f6917c0.mo12285e(false, false);
+    }
+
+    @Override // p000.p7e
+    public final void addColorKeys(HashSet hashSet) {
     }
 }

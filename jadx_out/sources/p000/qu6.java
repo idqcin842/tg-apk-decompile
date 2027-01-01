@@ -1,44 +1,33 @@
 package p000;
 
-import android.os.Build;
-import android.text.TextUtils;
+import android.content.Context;
+import android.os.Bundle;
+import java.util.HashMap;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class qu6 {
 
+    /* renamed from: c */
+    public static final Object f63937c = new Object();
+
+    /* renamed from: d */
+    public static final HashMap f63938d = new HashMap();
+
     /* renamed from: a */
-    public uu6 f61111a;
+    public final pv6 f63939a;
 
-    public qu6(String str, int i, int i2) {
-        if (str == null) {
-            rwc.m23952c("package shouldn't be null");
-            throw null;
-        }
-        if (TextUtils.isEmpty(str)) {
-            ix5.m12226k("packageName should be nonempty");
-            throw null;
-        }
-        if (Build.VERSION.SDK_INT < 28) {
-            this.f61111a = new uu6(str, i, i2);
-            return;
-        }
-        tu6 tu6Var = new tu6(str, i, i2);
-        xz4.m31209b(i, i2, str);
-        this.f61111a = tu6Var;
-    }
+    /* renamed from: b */
+    public mu6 f63940b;
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    public qu6(Context context, String str, rf8 rf8Var, s79 s79Var, s79 s79Var2, s79 s79Var3, k3i k3iVar, Bundle bundle, Bundle bundle2, zh0 zh0Var) {
+        synchronized (f63937c) {
+            HashMap hashMap = f63938d;
+            if (hashMap.containsKey(str)) {
+                throw new IllegalStateException("Session ID must be unique. ID=".concat(str));
+            }
+            hashMap.put(str, this);
         }
-        if (obj instanceof qu6) {
-            return this.f61111a.equals(((qu6) obj).f61111a);
-        }
-        return false;
-    }
-
-    public final int hashCode() {
-        return this.f61111a.hashCode();
+        this.f63939a = new pv6(this, context, str, rf8Var, s79Var, s79Var2, s79Var3, k3iVar, bundle, bundle2, zh0Var);
     }
 }

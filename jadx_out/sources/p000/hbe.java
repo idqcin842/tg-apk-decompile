@@ -1,22 +1,65 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class hbe implements lo7 {
+import android.os.Bundle;
+import p003j$.util.Objects;
 
-    /* renamed from: a */
-    public static final hbe f26516a = new hbe();
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class hbe extends m19 {
+
+    /* renamed from: d */
+    public static final String f26430d;
+
+    /* renamed from: e */
+    public static final String f26431e;
+
+    /* renamed from: b */
+    public final boolean f26432b;
+
+    /* renamed from: c */
+    public final boolean f26433c;
 
     static {
-        eqb.m6874x(eqb.m6866p(cjd.class, new ygd(1)));
+        String str = jwe.f35409a;
+        f26430d = "1";
+        f26431e = "2";
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    public hbe() {
+        this.f26432b = false;
+        this.f26433c = false;
+    }
+
+    @Override // p000.m19
+    /* renamed from: b */
+    public final boolean mo7424b() {
+        return this.f26432b;
+    }
+
+    @Override // p000.m19
+    /* renamed from: c */
+    public final Bundle mo7425c() {
+        Bundle bundle = new Bundle();
+        bundle.putInt(m19.f42216a, 3);
+        bundle.putBoolean(f26430d, this.f26432b);
+        bundle.putBoolean(f26431e, this.f26433c);
+        return bundle;
+    }
+
+    public final boolean equals(Object obj) {
+        if (!(obj instanceof hbe)) {
+            return false;
         }
-        throw null;
+        hbe hbeVar = (hbe) obj;
+        return this.f26433c == hbeVar.f26433c && this.f26432b == hbeVar.f26432b;
+    }
+
+    public final int hashCode() {
+        return Objects.hash(Boolean.valueOf(this.f26432b), Boolean.valueOf(this.f26433c));
+    }
+
+    public hbe(boolean z) {
+        this.f26432b = true;
+        this.f26433c = z;
     }
 }

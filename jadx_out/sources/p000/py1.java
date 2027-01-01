@@ -1,84 +1,123 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.RectF;
+import android.text.style.URLSpan;
+import android.util.SparseIntArray;
 import android.view.View;
-import java.util.WeakHashMap;
+import org.telegram.messenger.ImageReceiver;
+import org.telegram.messenger.MediaController;
+import org.telegram.messenger.web.R;
+import org.telegram.p006ui.Components.ChatAttachAlertPhotoLayout;
+import org.telegram.p006ui.ProfileActivity;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class py1 extends View {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class py1 implements uwe {
 
     /* renamed from: a */
-    public final int f58472a;
+    public final /* synthetic */ byte f61352a;
 
     /* renamed from: b */
-    public final q13 f58473b;
+    public final /* synthetic */ Object f61353b;
 
-    /* renamed from: c */
-    public final rx4 f58474c;
-
-    /* renamed from: d */
-    public final rx4 f58475d;
-
-    /* renamed from: e */
-    public int f58476e;
-
-    /* renamed from: f */
-    public int f58477f;
-
-    public py1(Context context, int i, q13 q13Var) {
-        super(context);
-        this.f58474c = new rx4(2);
-        this.f58475d = new rx4(2);
-        this.f58476e = -1;
-        this.f58477f = -1;
-        this.f58473b = q13Var;
-        this.f58472a = i;
+    public /* synthetic */ py1(Object obj, byte b) {
+        this.f61352a = b;
+        this.f61353b = obj;
     }
 
-    private int getStatusBarInset() {
-        WeakHashMap weakHashMap = mdc.f42107a;
-        kzc m7424a = fdc.m7424a(this);
-        return m7424a != null ? AbstractC1097nl.m16626I0(m7424a, false).f84285b : AbstractC1097nl.f46111m;
-    }
-
+    @Override // p000.uwe
     /* renamed from: a */
-    public final void m22341a() {
-        int width = getWidth();
-        int statusBarInset = getStatusBarInset();
-        if (width == this.f58476e && statusBarInset == this.f58477f) {
-            return;
+    public final Object mo5010a(Object obj) {
+        r91 r91Var;
+        byte b = this.f61352a;
+        byte b2 = 2;
+        Object obj2 = this.f61353b;
+        switch (b) {
+            case 0:
+                h27 h27Var = (h27) obj;
+                ((xy1) obj2).f87883g0 = h27Var;
+                return Boolean.valueOf(MediaController.m18971x().m19019m0(fk6.m7179s(h27Var), h27Var, 0L, true, null, 0L));
+            case 1:
+                rg8 rg8Var = (rg8) obj2;
+                View view = (View) obj;
+                ImageReceiver imageReceiver = new ImageReceiver(view);
+                cdb m18712c = om3.m18712c((w7e.f81116I.m29867o() ? 3 : 6) * 0.12f, w7e.f80943Ac);
+                m18712c.f8200s = true;
+                m18712c.f8193l = w7e.f81570bf;
+                imageReceiver.m18898Y(fm5.m7247p(jjf.m13399b(rg8Var.f66355b.geo, xm7.f86636W4, xm7.f86806w2, 15, Math.min(2, (int) Math.ceil(AbstractC0361gm.f23078p)))), null, null, null, new tg2(m18712c), null, 0);
+                view.addOnAttachStateChangeListener(new qg8(imageReceiver, (byte) 0));
+                imageReceiver.m18928o0(AbstractC0361gm.m8796M(14.0f));
+                return new k81(imageReceiver, view.getContext().getResources().getDrawable(R.drawable.map_pin).mutate(), r4, (byte) 4);
+            case 2:
+                return ((View) obj).getParent() != ((g15) obj2).f19843c ? Boolean.FALSE : Boolean.valueOf(!dte.m5489K(r14.m1304W(r15).f49582f));
+            case 3:
+                Paint[] paintArr = ((he5) obj2).f26709h;
+                return paintArr[((Integer) obj).intValue() % paintArr.length];
+            case 4:
+                nx5 nx5Var = (nx5) obj2;
+                Integer num = (Integer) obj;
+                if (num.intValue() == 2) {
+                    ny1 ny1Var = new ny1(nx5Var.getContext(), new sd1(nx5Var), false, false, false, nx5Var.f48493v1);
+                    ny1Var.m18132Y0(x96.m31732M0(2131754421, null));
+                    ny1Var.f48693g3 = new ue4(nx5Var, ny1Var, r4, (byte) 8);
+                    ny1Var.setOnDismissListener(new DialogInterfaceOnDismissListenerC0307f5((byte) 5));
+                    ny1Var.m18130X0(1, false);
+                    ny1Var.m18180v0();
+                    MediaController.f51848Q1 = true;
+                    ny1Var.f48739s1.getClass();
+                    ChatAttachAlertPhotoLayout.m20029D0();
+                    ny1Var.show();
+                } else if (num.intValue() == 6 && (r91Var = nx5Var.f48414E1) != null) {
+                    r91Var.m25483a();
+                }
+                return Boolean.TRUE;
+            case 5:
+                kf6 kf6Var = (kf6) obj2;
+                TLRPC.TL_error tL_error = (TLRPC.TL_error) obj;
+                if (tL_error == null || !"PHONE_CODE_EXPIRED".equalsIgnoreCase(tL_error.text)) {
+                    return Boolean.FALSE;
+                }
+                AbstractC0361gm.m8909h3(new hf6(kf6Var, b2));
+                return Boolean.TRUE;
+            case 6:
+                ms7 ms7Var = (ms7) obj2;
+                if (!"STARGIFT_ONCHAIN_PRICE_CHANGED".equals((String) obj)) {
+                    return Boolean.FALSE;
+                }
+                ms7Var.run();
+                return Boolean.TRUE;
+            case 7:
+                ProfileActivity profileActivity = (ProfileActivity) obj2;
+                URLSpan uRLSpan = (URLSpan) obj;
+                RectF rectF = ProfileActivity.f55423o7;
+                profileActivity.getClass();
+                if (uRLSpan == null) {
+                    return Boolean.FALSE;
+                }
+                profileActivity.m21083C3(uRLSpan.getURL(), null);
+                return Boolean.TRUE;
+            case 8:
+                int i = ((SparseIntArray) obj2).get(((Integer) obj).intValue(), -1);
+                if (i == -1) {
+                    return Boolean.TRUE;
+                }
+                return Boolean.valueOf(i == 1);
+            case 9:
+                h27 h27Var2 = (h27) obj;
+                ((k0a) obj2).f35778j2 = h27Var2;
+                return Boolean.valueOf(MediaController.m18971x().m19019m0(fk6.m7179s(h27Var2), h27Var2, 0L, true, null, 0L));
+            case 10:
+                qva qvaVar = (qva) obj2;
+                return qvaVar.f64038r[((Integer) obj).intValue() % qvaVar.f64038r.length];
+            case 11:
+                w1e w1eVar = (w1e) obj2;
+                return w1eVar.f80488r[((Integer) obj).intValue() % w1eVar.f80488r.length];
+            case 12:
+                return ((View) obj).getParent() != ((ite) obj2) ? Boolean.FALSE : Boolean.valueOf(!dte.m5489K(r14.m1304W(r15).f49582f));
+            default:
+                return new r9f((C0071av) obj2, (Integer) obj, (byte) 24);
         }
-        this.f58476e = width;
-        this.f58477f = statusBarInset;
-        int m16645M = AbstractC1097nl.m16645M(12.0f) + statusBarInset;
-        rx4 rx4Var = this.f58474c;
-        rx4Var.m23965c(m16645M, 0);
-        rx4Var.setBounds(0, 0, width, AbstractC1097nl.m16645M(52.0f) + statusBarInset);
-        rx4 rx4Var2 = this.f58475d;
-        rx4Var2.m23965c(statusBarInset / 3, 0);
-        rx4Var2.setBounds(0, 0, width, statusBarInset);
-    }
-
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        m22341a();
-        int i = this.f58472a;
-        q13 q13Var = this.f58473b;
-        int m9639r1 = gkb.m9639r1(0.5f, gkb.m9653w0(i, q13Var));
-        rx4 rx4Var = this.f58474c;
-        rx4Var.m23964b(m9639r1);
-        rx4Var.draw(canvas);
-        int m9639r12 = gkb.m9639r1(0.95f, gkb.m9653w0(i, q13Var));
-        rx4 rx4Var2 = this.f58475d;
-        rx4Var2.m23964b(m9639r12);
-        rx4Var2.draw(canvas);
-    }
-
-    @Override // android.view.View
-    public final void onSizeChanged(int i, int i2, int i3, int i4) {
-        super.onSizeChanged(i, i2, i3, i4);
-        m22341a();
     }
 }

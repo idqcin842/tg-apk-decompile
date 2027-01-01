@@ -1,32 +1,24 @@
 package p000;
 
 import android.content.Context;
-import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class x3f implements h4f {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class x3f extends g4f {
 
-    /* renamed from: a */
-    public final ArrayList f82476a;
+    /* renamed from: y0 */
+    public final /* synthetic */ h4f f84723y0;
 
-    public x3f(Context context, q3f q3fVar) {
-        ArrayList arrayList = new ArrayList();
-        this.f82476a = arrayList;
-        q3fVar.getClass();
-        arrayList.add(new a5f(context, q3fVar));
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public x3f(h4f h4fVar, Context context, boolean z, int i, s7e s7eVar) {
+        super(i, s7eVar, context, z);
+        this.f84723y0 = h4fVar;
     }
 
-    @Override // p000.h4f
-    /* renamed from: a */
-    public final void mo402a(C0336fy c0336fy) {
-        ArrayList arrayList = this.f82476a;
-        int size = arrayList.size();
-        int i = 0;
-        while (i < size) {
-            Object obj = arrayList.get(i);
-            i++;
-            ((h4f) obj).mo402a(c0336fy);
-        }
+    @Override // p000.g4f
+    /* renamed from: g */
+    public final void mo7739g(float f, int i, int i2) {
+        super.mo7739g(f, i, i2);
+        this.f84723y0.mo10078x(f <= 0.5f ? i : i2, i < i2);
     }
 }

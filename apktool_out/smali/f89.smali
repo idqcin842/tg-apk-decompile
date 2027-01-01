@@ -1,289 +1,101 @@
-.class public final synthetic Lf89;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Lf89;
+.super La4;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
-# interfaces
-.implements Ljava/lang/Runnable;
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lf89;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final a:Landroid/os/Bundle;
 
-.field public final synthetic b:Lvr1;
-
-.field public final synthetic c:Landroid/app/Activity;
-
-.field public final synthetic d:Lckb;
-
-.field public final synthetic e:Lw07;
+.field public b:Lxt;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lvr1;Landroid/app/Activity;Lckb;Lw07;B)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    iput-byte p5, p0, Lf89;->a:B
+    new-instance v0, Ldv6;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lf89;->b:Lvr1;
+    const/16 v1, 0x11
 
     .line 4
     .line 5
-    iput-object p2, p0, Lf89;->c:Landroid/app/Activity;
+    invoke-direct {v0, v1}, Ldv6;-><init>(B)V
 
     .line 6
     .line 7
-    iput-object p3, p0, Lf89;->d:Lckb;
-
     .line 8
-    .line 9
-    iput-object p4, p0, Lf89;->e:Lw07;
+    sput-object v0, Lf89;->CREATOR:Landroid/os/Parcelable$Creator;
 
+    .line 9
     .line 10
-    .line 11
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/os/Bundle;)V
+    .locals 0
+
+    .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 12
-    .line 13
-    .line 14
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lf89;->a:Landroid/os/Bundle;
+
+    .line 5
+    .line 6
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 9
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 1
 
     .line 1
-    iget-byte v0, p0, Lf89;->a:B
+    const/16 p2, 0x4f45
 
     .line 2
     .line 3
-    const/4 v1, -0x1
+    invoke-static {p1, p2}, Lkjh;->r(Landroid/os/Parcel;I)I
 
     .line 4
-    const/4 v2, 0x0
-
     .line 5
-    const v3, 0x7f0ffdf0
-
     .line 6
+    move-result p2
+
     .line 7
+    const/4 v0, 0x2
+
     .line 8
-    iget-object v4, p0, Lf89;->e:Lw07;
+    iget-object p0, p0, Lf89;->a:Landroid/os/Bundle;
 
     .line 9
     .line 10
-    iget-object v5, p0, Lf89;->d:Lckb;
+    invoke-static {p1, v0, p0}, Lkjh;->b(Landroid/os/Parcel;ILandroid/os/Bundle;)V
 
     .line 11
     .line 12
-    iget-object v6, p0, Lf89;->c:Landroid/app/Activity;
-
     .line 13
-    .line 14
-    iget-object p0, p0, Lf89;->b:Lvr1;
+    invoke-static {p1, p2}, Lkjh;->s(Landroid/os/Parcel;I)V
 
+    .line 14
     .line 15
     .line 16
-    const/4 v7, 0x2
-
-    .line 17
-    packed-switch v0, :pswitch_data_0
-
-    .line 18
-    .line 19
-    .line 20
-    invoke-static {p0}, La01;->b0(Lorg/telegram/ui/ActionBar/e;)La01;
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object v0
-
-    .line 24
-    invoke-static {v3, v2}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
-
-    .line 25
-    .line 26
-    .line 27
-    move-result-object v2
-
-    .line 28
-    new-instance v3, Lm9;
-
-    .line 29
-    .line 30
-    const/4 v8, 0x4
-
-    .line 31
-    invoke-direct {v3, v6, v8}, Lm9;-><init>(Landroid/app/Activity;B)V
-
-    .line 32
-    .line 33
-    .line 34
-    invoke-static {v2, v1, v7, v3, v5}, Lnl;->P2(Ljava/lang/String;IILjava/lang/Runnable;Lckb;)Landroid/text/SpannableStringBuilder;
-
-    .line 35
-    .line 36
-    .line 37
-    move-result-object v1
-
-    .line 38
-    invoke-virtual {v0, v1}, La01;->c(Ljava/lang/CharSequence;)Lsz0;
-
-    .line 39
-    .line 40
-    .line 41
-    move-result-object v0
-
-    .line 42
-    invoke-virtual {v0}, Lsz0;->j()Lsz0;
-
-    .line 43
-    .line 44
-    .line 45
-    invoke-virtual {p0, v4}, Lvr1;->ab(Lw07;)V
-
-    .line 46
-    .line 47
-    .line 48
-    invoke-virtual {p0, v4}, Lvr1;->cb(Lw07;)V
-
-    .line 49
-    .line 50
-    .line 51
     return-void
-
-    .line 52
-    :pswitch_0
-    invoke-static {p0}, La01;->b0(Lorg/telegram/ui/ActionBar/e;)La01;
-
-    .line 53
-    .line 54
-    .line 55
-    move-result-object v0
-
-    .line 56
-    invoke-static {v3, v2}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
-
-    .line 57
-    .line 58
-    .line 59
-    move-result-object v2
-
-    .line 60
-    new-instance v3, Lm9;
-
-    .line 61
-    .line 62
-    invoke-direct {v3, v6, v7}, Lm9;-><init>(Landroid/app/Activity;B)V
-
-    .line 63
-    .line 64
-    .line 65
-    invoke-static {v2, v1, v7, v3, v5}, Lnl;->P2(Ljava/lang/String;IILjava/lang/Runnable;Lckb;)Landroid/text/SpannableStringBuilder;
-
-    .line 66
-    .line 67
-    .line 68
-    move-result-object v1
-
-    .line 69
-    invoke-virtual {v0, v1}, La01;->c(Ljava/lang/CharSequence;)Lsz0;
-
-    .line 70
-    .line 71
-    .line 72
-    move-result-object v0
-
-    .line 73
-    invoke-virtual {v0}, Lsz0;->j()Lsz0;
-
-    .line 74
-    .line 75
-    .line 76
-    invoke-virtual {p0, v4}, Lvr1;->ab(Lw07;)V
-
-    .line 77
-    .line 78
-    .line 79
-    invoke-virtual {p0, v4}, Lvr1;->cb(Lw07;)V
-
-    .line 80
-    .line 81
-    .line 82
-    return-void
-
-    .line 83
-    :pswitch_1
-    invoke-static {p0}, La01;->b0(Lorg/telegram/ui/ActionBar/e;)La01;
-
-    .line 84
-    .line 85
-    .line 86
-    move-result-object v0
-
-    .line 87
-    invoke-static {v3, v2}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
-
-    .line 88
-    .line 89
-    .line 90
-    move-result-object v2
-
-    .line 91
-    new-instance v3, Lm9;
-
-    .line 92
-    .line 93
-    const/4 v8, 0x3
-
-    .line 94
-    invoke-direct {v3, v6, v8}, Lm9;-><init>(Landroid/app/Activity;B)V
-
-    .line 95
-    .line 96
-    .line 97
-    invoke-static {v2, v1, v7, v3, v5}, Lnl;->P2(Ljava/lang/String;IILjava/lang/Runnable;Lckb;)Landroid/text/SpannableStringBuilder;
-
-    .line 98
-    .line 99
-    .line 100
-    move-result-object v1
-
-    .line 101
-    invoke-virtual {v0, v1}, La01;->c(Ljava/lang/CharSequence;)Lsz0;
-
-    .line 102
-    .line 103
-    .line 104
-    move-result-object v0
-
-    .line 105
-    invoke-virtual {v0}, Lsz0;->j()Lsz0;
-
-    .line 106
-    .line 107
-    .line 108
-    invoke-virtual {p0, v4}, Lvr1;->ab(Lw07;)V
-
-    .line 109
-    .line 110
-    .line 111
-    invoke-virtual {p0, v4}, Lvr1;->cb(Lw07;)V
-
-    .line 112
-    .line 113
-    .line 114
-    return-void
-
-    .line 115
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

@@ -1,48 +1,26 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class s1c {
+public final class s1c extends zzb {
+    public long bot_id;
 
-    /* renamed from: a */
-    public final /* synthetic */ b2c f65199a;
-
-    /* renamed from: b */
-    public final /* synthetic */ e2c f65200b;
-
-    public s1c(e2c e2cVar, b2c b2cVar) {
-        this.f65200b = e2cVar;
-        this.f65199a = b2cVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messageActionManagedBotCreated";
     }
 
-    /* renamed from: a */
-    public final int m24084a() {
-        return this.f65200b.f14314s.f11025w;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.bot_id = inputSerializedData.readInt64(z);
     }
 
-    /* renamed from: b */
-    public final void m24085b(boolean z) {
-        e2c e2cVar = this.f65200b;
-        u1c u1cVar = e2cVar.f14312n;
-        if (z) {
-            m49 adapter = u1cVar.getAdapter();
-            j1b j1bVar = e2cVar.f14315w;
-            if (adapter == j1bVar) {
-                return;
-            } else {
-                u1cVar.setAdapter(j1bVar);
-            }
-        } else {
-            m49 adapter2 = u1cVar.getAdapter();
-            d2c d2cVar = e2cVar.f14314s;
-            if (adapter2 == d2cVar) {
-                return;
-            } else {
-                u1cVar.setAdapter(d2cVar);
-            }
-        }
-        if (u1cVar.getAdapter().mo408b() > 0) {
-            e2cVar.f14313r.mo3495h1(0, AbstractC1097nl.m16645M(58.0f) + (-u1cVar.getPaddingTop()) + e2cVar.f14291F, false);
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(375414334);
+        outputSerializedData.writeInt64(this.bot_id);
     }
 }

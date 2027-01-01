@@ -1,22 +1,42 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class c9e implements lo7 {
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+import org.telegram.p006ui.Components.C1259t;
+import org.telegram.p006ui.Components.ThemeEditorView;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class c9e extends AnimatorListenerAdapter {
 
     /* renamed from: a */
-    public static final c9e f7935a = new c9e();
+    public final /* synthetic */ byte f7863a;
 
-    static {
-        eqb.m6874x(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, new yjd(1)), 2)), 3)), 4)), 5)), 6)), 7)), 8)), 9)));
+    /* renamed from: b */
+    public final /* synthetic */ ThemeEditorView f7864b;
+
+    public /* synthetic */ c9e(ThemeEditorView themeEditorView, byte b) {
+        this.f7863a = b;
+        this.f7864b = themeEditorView;
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        byte b = this.f7863a;
+        ThemeEditorView themeEditorView = this.f7864b;
+        switch (b) {
+            case 0:
+                C1259t c1259t = themeEditorView.f53838c;
+                if (c1259t != null) {
+                    c1259t.setBackground(null);
+                    themeEditorView.f53845j.removeView(themeEditorView.f53838c);
+                    break;
+                }
+                break;
+            default:
+                w7e.m30902w1(themeEditorView.f53850o, true, false, false);
+                themeEditorView.m20193a();
+                break;
         }
-        throw null;
     }
 }

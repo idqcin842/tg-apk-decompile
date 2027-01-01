@@ -1,34 +1,26 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class zuc extends AnimatorListenerAdapter {
+public final class zuc extends kuc {
+    public buc authorization;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f91472a;
-
-    /* renamed from: b */
-    public final /* synthetic */ avc f91473b;
-
-    public /* synthetic */ zuc(avc avcVar, byte b) {
-        this.f91472a = b;
-        this.f91473b = avcVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "auth.sentCodeSuccess";
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        byte b = this.f91472a;
-        avc avcVar = this.f91473b;
-        switch (b) {
-            case 0:
-                avcVar.f3769E = null;
-                break;
-            default:
-                avcVar.f3769E = null;
-                break;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.authorization = buc.m2723a(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(596704836);
+        this.authorization.serializeToStream(outputSerializedData);
     }
 }

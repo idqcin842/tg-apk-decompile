@@ -1,41 +1,28 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class f4f extends zef {
-    private static final f4f zzb;
-    private int zzd;
-    private int zze;
-    private int zzf;
-    private int zzg;
-    private boolean zzh;
-    private int zzi;
+import java.util.ArrayList;
 
-    static {
-        f4f f4fVar = new f4f();
-        zzb = f4fVar;
-        zef.m32316e(f4f.class, f4fVar);
-    }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public interface f4f {
+    /* renamed from: M */
+    boolean mo6732M(int i);
 
-    @Override // p000.zef
-    /* renamed from: h */
-    public final Object mo451h(int i, zef zefVar) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
-        }
-        if (i2 == 2) {
-            return new vgf(zzb, "\u0001\u0005\u0000\u0001\u0001\u0005\u0005\u0000\u0000\u0000\u0001᠌\u0000\u0002᠌\u0001\u0003᠌\u0002\u0004ဇ\u0003\u0005င\u0004", new Object[]{"zzd", "zze", jef.f33992w, "zzf", r2f.f62042s, "zzg", x5f.f82651w, "zzh", "zzi"});
-        }
-        if (i2 == 3) {
-            return new f4f();
-        }
-        if (i2 == 4) {
-            return new i9e(zzb);
-        }
-        if (i2 != 5) {
-            return null;
-        }
-        return zzb;
-    }
+    /* renamed from: a */
+    void mo6733a(float f);
+
+    /* renamed from: b */
+    void mo6734b(int i, boolean z);
+
+    /* renamed from: c */
+    boolean mo556c();
+
+    /* renamed from: i1 */
+    void mo6735i1();
+
+    /* renamed from: n */
+    void mo6736n();
+
+    /* renamed from: x0 */
+    void mo6737x0(ArrayList arrayList);
 }

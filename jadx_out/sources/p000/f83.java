@@ -1,25 +1,29 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class f83 {
+public class f83 {
 
     /* renamed from: a */
-    public final int f17638a;
+    public final o69 f17735a;
 
     /* renamed from: b */
-    public final int f17639b;
+    public final int f17736b;
 
     /* renamed from: c */
-    public final int f17640c;
+    public final int f17737c;
 
     /* renamed from: d */
-    public final int f17641d;
+    public final int f17738d;
 
-    public f83(int i, int i2, int i3, int i4) {
-        this.f17638a = i;
-        this.f17639b = i2;
-        this.f17640c = i3;
-        this.f17641d = i4;
+    /* renamed from: e */
+    public final int f17739e;
+
+    public f83(o69 o69Var, int i, int i2, int i3, int i4) {
+        this.f17735a = o69Var;
+        this.f17736b = i;
+        this.f17737c = i2;
+        this.f17738d = i3;
+        this.f17739e = i4;
     }
 }

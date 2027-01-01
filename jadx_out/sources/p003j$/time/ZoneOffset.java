@@ -18,33 +18,33 @@ import p003j$.time.zone.ZoneRules;
 import p003j$.util.Objects;
 import p003j$.util.concurrent.ConcurrentHashMap;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes4.dex */
 public final class ZoneOffset extends ZoneId implements InterfaceC0543l, InterfaceC0544m, Comparable<ZoneOffset>, Serializable {
     private static final long serialVersionUID = 2357656521762053153L;
 
     /* renamed from: b */
-    public final int f31829b;
+    public final int f31851b;
 
     /* renamed from: c */
-    public final transient String f31830c;
+    public final transient String f31852c;
 
     /* renamed from: d */
-    public static final ConcurrentHashMap f31825d = new ConcurrentHashMap(16, 0.75f, 4);
+    public static final ConcurrentHashMap f31847d = new ConcurrentHashMap(16, 0.75f, 4);
 
     /* renamed from: e */
-    public static final ConcurrentHashMap f31826e = new ConcurrentHashMap(16, 0.75f, 4);
-    public static final ZoneOffset UTC = m12372H(0);
+    public static final ConcurrentHashMap f31848e = new ConcurrentHashMap(16, 0.75f, 4);
+    public static final ZoneOffset UTC = m12320H(0);
 
     /* renamed from: f */
-    public static final ZoneOffset f31827f = m12372H(-64800);
+    public static final ZoneOffset f31849f = m12320H(-64800);
 
     /* renamed from: g */
-    public static final ZoneOffset f31828g = m12372H(64800);
+    public static final ZoneOffset f31850g = m12320H(64800);
 
     public ZoneOffset(int i) {
         String sb;
-        this.f31829b = i;
+        this.f31851b = i;
         if (i == 0) {
             sb = "Z";
         } else {
@@ -63,17 +63,17 @@ public final class ZoneOffset extends ZoneId implements InterfaceC0543l, Interfa
             }
             sb = sb2.toString();
         }
-        this.f31830c = sb;
+        this.f31852c = sb;
     }
 
     /* renamed from: C */
-    public static ZoneOffset m12369C(Temporal temporal) {
+    public static ZoneOffset m12317C(Temporal temporal) {
         Objects.requireNonNull(temporal, "temporal");
-        ZoneOffset zoneOffset = (ZoneOffset) temporal.mo12297r(AbstractC0547p.f32009d);
+        ZoneOffset zoneOffset = (ZoneOffset) temporal.mo12245r(AbstractC0547p.f32031d);
         if (zoneOffset != null) {
             return zoneOffset;
         }
-        C0518g.m12517f("Unable to obtain ZoneOffset from TemporalAccessor: ", temporal, temporal.getClass().getName());
+        C0518g.m12465f("Unable to obtain ZoneOffset from TemporalAccessor: ", temporal, temporal.getClass().getName());
         return null;
     }
 
@@ -85,13 +85,13 @@ public final class ZoneOffset extends ZoneId implements InterfaceC0543l, Interfa
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
-    public static ZoneOffset m12370F(String str) {
-        int m12373I;
+    public static ZoneOffset m12318F(String str) {
+        int m12321I;
         int i;
         int i2;
         char charAt;
         Objects.requireNonNull(str, "offsetId");
-        ZoneOffset zoneOffset = (ZoneOffset) f31826e.get(str);
+        ZoneOffset zoneOffset = (ZoneOffset) f31848e.get(str);
         if (zoneOffset != null) {
             return zoneOffset;
         }
@@ -100,30 +100,30 @@ public final class ZoneOffset extends ZoneId implements InterfaceC0543l, Interfa
             str = str.charAt(0) + "0" + str.charAt(1);
         } else if (length != 3) {
             if (length == 5) {
-                m12373I = m12373I(str, 1, false);
-                i = m12373I(str, 3, false);
+                m12321I = m12321I(str, 1, false);
+                i = m12321I(str, 3, false);
             } else {
                 if (length != 6) {
                     if (length == 7) {
-                        m12373I = m12373I(str, 1, false);
-                        i = m12373I(str, 3, false);
-                        i2 = m12373I(str, 5, false);
+                        m12321I = m12321I(str, 1, false);
+                        i = m12321I(str, 3, false);
+                        i2 = m12321I(str, 5, false);
                     } else {
                         if (length != 9) {
                             throw new C0456c("Invalid ID for ZoneOffset, invalid format: ".concat(str));
                         }
-                        m12373I = m12373I(str, 1, false);
-                        i = m12373I(str, 4, true);
-                        i2 = m12373I(str, 7, true);
+                        m12321I = m12321I(str, 1, false);
+                        i = m12321I(str, 4, true);
+                        i2 = m12321I(str, 7, true);
                     }
                     charAt = str.charAt(0);
                     if (charAt != '+' || charAt == '-') {
-                        return charAt == '-' ? m12371G(-m12373I, -i, -i2) : m12371G(m12373I, i, i2);
+                        return charAt == '-' ? m12319G(-m12321I, -i, -i2) : m12319G(m12321I, i, i2);
                     }
                     throw new C0456c("Invalid ID for ZoneOffset, plus/minus not found when expected: ".concat(str));
                 }
-                m12373I = m12373I(str, 1, false);
-                i = m12373I(str, 4, true);
+                m12321I = m12321I(str, 1, false);
+                i = m12321I(str, 4, true);
             }
             i2 = 0;
             charAt = str.charAt(0);
@@ -132,7 +132,7 @@ public final class ZoneOffset extends ZoneId implements InterfaceC0543l, Interfa
             if (charAt == '-') {
             }
         }
-        m12373I = m12373I(str, 1, false);
+        m12321I = m12321I(str, 1, false);
         i = 0;
         i2 = 0;
         charAt = str.charAt(0);
@@ -143,9 +143,9 @@ public final class ZoneOffset extends ZoneId implements InterfaceC0543l, Interfa
     }
 
     /* renamed from: G */
-    public static ZoneOffset m12371G(int i, int i2, int i3) {
+    public static ZoneOffset m12319G(int i, int i2, int i3) {
         if (i < -18 || i > 18) {
-            C0518g.m12516e("Zone offset hours not in valid range: value ", i, " is not in the range -18 to 18");
+            C0518g.m12464e("Zone offset hours not in valid range: value ", i, " is not in the range -18 to 18");
             return null;
         }
         if (i > 0) {
@@ -160,22 +160,22 @@ public final class ZoneOffset extends ZoneId implements InterfaceC0543l, Interfa
             throw new C0456c("Zone offset minutes and seconds must have the same sign");
         }
         if (i2 < -59 || i2 > 59) {
-            C0518g.m12516e("Zone offset minutes not in valid range: value ", i2, " is not in the range -59 to 59");
+            C0518g.m12464e("Zone offset minutes not in valid range: value ", i2, " is not in the range -59 to 59");
             return null;
         }
         if (i3 < -59 || i3 > 59) {
-            C0518g.m12516e("Zone offset seconds not in valid range: value ", i3, " is not in the range -59 to 59");
+            C0518g.m12464e("Zone offset seconds not in valid range: value ", i3, " is not in the range -59 to 59");
             return null;
         }
         if (Math.abs(i) == 18 && (i2 | i3) != 0) {
             throw new C0456c("Zone offset not in valid range: -18:00 to +18:00");
         }
-        return m12372H((i2 * 60) + (i * 3600) + i3);
+        return m12320H((i2 * 60) + (i * 3600) + i3);
     }
 
     /* JADX WARN: Multi-variable type inference failed */
     /* renamed from: H */
-    public static ZoneOffset m12372H(int i) {
+    public static ZoneOffset m12320H(int i) {
         if (i < -64800 || i > 64800) {
             throw new C0456c("Zone offset not in valid range: -18:00 to +18:00");
         }
@@ -183,36 +183,36 @@ public final class ZoneOffset extends ZoneId implements InterfaceC0543l, Interfa
             return new ZoneOffset(i);
         }
         Integer valueOf = Integer.valueOf(i);
-        ConcurrentHashMap concurrentHashMap = f31825d;
+        ConcurrentHashMap concurrentHashMap = f31847d;
         ZoneOffset zoneOffset = (ZoneOffset) concurrentHashMap.get(valueOf);
         if (zoneOffset != null) {
             return zoneOffset;
         }
         concurrentHashMap.putIfAbsent(valueOf, new ZoneOffset(i));
         ZoneOffset zoneOffset2 = (ZoneOffset) concurrentHashMap.get(valueOf);
-        f31826e.putIfAbsent(zoneOffset2.f31830c, zoneOffset2);
+        f31848e.putIfAbsent(zoneOffset2.f31852c, zoneOffset2);
         return zoneOffset2;
     }
 
     /* renamed from: I */
-    public static int m12373I(CharSequence charSequence, int i, boolean z) {
+    public static int m12321I(CharSequence charSequence, int i, boolean z) {
         if (z && charSequence.charAt(i - 1) != ':') {
-            C0518g.m12520i(charSequence, "Invalid ID for ZoneOffset, colon not found when expected: ");
+            C0518g.m12468i(charSequence, "Invalid ID for ZoneOffset, colon not found when expected: ");
             return 0;
         }
         char charAt = charSequence.charAt(i);
         char charAt2 = charSequence.charAt(i + 1);
         if (charAt < '0' || charAt > '9' || charAt2 < '0' || charAt2 > '9') {
-            C0518g.m12520i(charSequence, "Invalid ID for ZoneOffset, non numeric characters found: ");
+            C0518g.m12468i(charSequence, "Invalid ID for ZoneOffset, non numeric characters found: ");
             return 0;
         }
         return (charAt2 - '0') + ((charAt - '0') * 10);
     }
 
     /* renamed from: J */
-    public static ZoneOffset m12374J(DataInput dataInput) {
+    public static ZoneOffset m12322J(DataInput dataInput) {
         byte readByte = dataInput.readByte();
-        return readByte == Byte.MAX_VALUE ? m12372H(dataInput.readInt()) : m12372H(readByte * 900);
+        return readByte == Byte.MAX_VALUE ? m12320H(dataInput.readInt()) : m12320H(readByte * 900);
     }
 
     private void readObject(ObjectInputStream objectInputStream) {
@@ -224,8 +224,8 @@ public final class ZoneOffset extends ZoneId implements InterfaceC0543l, Interfa
     }
 
     /* renamed from: K */
-    public final void m12375K(DataOutput dataOutput) {
-        int i = this.f31829b;
+    public final void m12323K(DataOutput dataOutput) {
+        int i = this.f31851b;
         int i2 = i % 900 == 0 ? i / 900 : 127;
         dataOutput.writeByte(i2);
         if (i2 == 127) {
@@ -235,13 +235,13 @@ public final class ZoneOffset extends ZoneId implements InterfaceC0543l, Interfa
 
     @Override // java.lang.Comparable
     public final int compareTo(ZoneOffset zoneOffset) {
-        return zoneOffset.f31829b - this.f31829b;
+        return zoneOffset.f31851b - this.f31851b;
     }
 
     @Override // p003j$.time.temporal.InterfaceC0543l
     /* renamed from: e */
-    public final boolean mo12293e(InterfaceC0546o interfaceC0546o) {
-        return interfaceC0546o instanceof EnumC0532a ? interfaceC0546o == EnumC0532a.OFFSET_SECONDS : interfaceC0546o != null && interfaceC0546o.mo12552j(this);
+    public final boolean mo12241e(InterfaceC0546o interfaceC0546o) {
+        return interfaceC0546o instanceof EnumC0532a ? interfaceC0546o == EnumC0532a.OFFSET_SECONDS : interfaceC0546o != null && interfaceC0546o.mo12500j(this);
     }
 
     @Override // p003j$.time.ZoneId
@@ -249,12 +249,12 @@ public final class ZoneOffset extends ZoneId implements InterfaceC0543l, Interfa
         if (this == obj) {
             return true;
         }
-        return (obj instanceof ZoneOffset) && this.f31829b == ((ZoneOffset) obj).f31829b;
+        return (obj instanceof ZoneOffset) && this.f31851b == ((ZoneOffset) obj).f31851b;
     }
 
     @Override // p003j$.time.ZoneId
     public final String getId() {
-        return this.f31830c;
+        return this.f31852c;
     }
 
     @Override // p003j$.time.ZoneId
@@ -264,65 +264,65 @@ public final class ZoneOffset extends ZoneId implements InterfaceC0543l, Interfa
     }
 
     public int getTotalSeconds() {
-        return this.f31829b;
+        return this.f31851b;
     }
 
     @Override // p003j$.time.ZoneId
     public final int hashCode() {
-        return this.f31829b;
+        return this.f31851b;
     }
 
     @Override // p003j$.time.temporal.InterfaceC0543l
     /* renamed from: j */
-    public final int mo12294j(InterfaceC0546o interfaceC0546o) {
+    public final int mo12242j(InterfaceC0546o interfaceC0546o) {
         if (interfaceC0546o == EnumC0532a.OFFSET_SECONDS) {
-            return this.f31829b;
+            return this.f31851b;
         }
-        if (AbstractC0491d.m12488b(interfaceC0546o)) {
-            throw new C0549r(AbstractC0491d.m12487a("Unsupported field: ", interfaceC0546o));
+        if (AbstractC0491d.m12436b(interfaceC0546o)) {
+            throw new C0549r(AbstractC0491d.m12435a("Unsupported field: ", interfaceC0546o));
         }
-        return AbstractC0547p.m12564d(this, interfaceC0546o).m12567a(mo12298y(interfaceC0546o), interfaceC0546o);
+        return AbstractC0547p.m12512d(this, interfaceC0546o).m12515a(mo12246y(interfaceC0546o), interfaceC0546o);
     }
 
     @Override // p003j$.time.temporal.InterfaceC0543l
     /* renamed from: l */
-    public final C0550s mo12295l(InterfaceC0546o interfaceC0546o) {
-        return AbstractC0547p.m12564d(this, interfaceC0546o);
+    public final C0550s mo12243l(InterfaceC0546o interfaceC0546o) {
+        return AbstractC0547p.m12512d(this, interfaceC0546o);
     }
 
     @Override // p003j$.time.temporal.InterfaceC0544m
     /* renamed from: n */
-    public final Temporal mo12296n(Temporal temporal) {
-        return temporal.mo12305c(this.f31829b, EnumC0532a.OFFSET_SECONDS);
+    public final Temporal mo12244n(Temporal temporal) {
+        return temporal.mo12253c(this.f31851b, EnumC0532a.OFFSET_SECONDS);
     }
 
     @Override // p003j$.time.temporal.InterfaceC0543l
     /* renamed from: r */
-    public final Object mo12297r(C0494a c0494a) {
-        return (c0494a == AbstractC0547p.f32009d || c0494a == AbstractC0547p.f32010e) ? this : AbstractC0547p.m12563c(this, c0494a);
+    public final Object mo12245r(C0494a c0494a) {
+        return (c0494a == AbstractC0547p.f32031d || c0494a == AbstractC0547p.f32032e) ? this : AbstractC0547p.m12511c(this, c0494a);
     }
 
     @Override // p003j$.time.ZoneId
     public final String toString() {
-        return this.f31830c;
+        return this.f31852c;
     }
 
     @Override // p003j$.time.ZoneId
     /* renamed from: x */
-    public final void mo12368x(DataOutput dataOutput) {
+    public final void mo12316x(DataOutput dataOutput) {
         dataOutput.writeByte(8);
-        m12375K(dataOutput);
+        m12323K(dataOutput);
     }
 
     @Override // p003j$.time.temporal.InterfaceC0543l
     /* renamed from: y */
-    public final long mo12298y(InterfaceC0546o interfaceC0546o) {
+    public final long mo12246y(InterfaceC0546o interfaceC0546o) {
         if (interfaceC0546o == EnumC0532a.OFFSET_SECONDS) {
-            return this.f31829b;
+            return this.f31851b;
         }
         if (interfaceC0546o instanceof EnumC0532a) {
-            throw new C0549r(AbstractC0491d.m12487a("Unsupported field: ", interfaceC0546o));
+            throw new C0549r(AbstractC0491d.m12435a("Unsupported field: ", interfaceC0546o));
         }
-        return interfaceC0546o.mo12554l(this);
+        return interfaceC0546o.mo12502l(this);
     }
 }

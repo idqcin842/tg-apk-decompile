@@ -1,434 +1,356 @@
 .class public final synthetic Lsd2;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Landroid/view/View$OnClickListener;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lwd2;
+.field public final synthetic b:Lae2;
+
+.field public final synthetic c:Landroid/view/View;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lwd2;B)V
+.method public synthetic constructor <init>(Lae2;Landroid/view/View;B)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lsd2;->a:B
+    iput-byte p3, p0, Lsd2;->a:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Lsd2;->b:Lwd2;
+    iput-object p1, p0, Lsd2;->b:Lae2;
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p2, p0, Lsd2;->c:Landroid/view/View;
 
     .line 6
     .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 3
+.method public final run()V
+    .locals 4
 
     .line 1
-    iget-byte p1, p0, Lsd2;->a:B
+    iget-byte v0, p0, Lsd2;->a:B
 
     .line 2
     .line 3
-    const/4 v0, 0x0
+    const/4 v1, 0x1
 
     .line 4
-    iget-object p0, p0, Lsd2;->b:Lwd2;
+    iget-object v2, p0, Lsd2;->c:Landroid/view/View;
 
     .line 5
     .line 6
-    const/4 v1, 0x1
+    iget-object p0, p0, Lsd2;->b:Lae2;
 
     .line 7
-    packed-switch p1, :pswitch_data_0
-
     .line 8
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 9
     .line 10
-    iget-object p1, p0, Lwd2;->K:Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;
-
     .line 11
-    .line 12
-    iget-boolean v0, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->manage_stories:Z
+    packed-switch v0, :pswitch_data_0
 
+    .line 12
     .line 13
     .line 14
-    xor-int/2addr v0, v1
+    check-cast v2, Lge2;
 
     .line 15
-    iput-boolean v0, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->manage_stories:Z
-
     .line 16
+    iget-object v0, p0, Lae2;->N:Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;
+
     .line 17
-    iget-object p1, p0, Lwd2;->c:Lu5c;
-
     .line 18
-    .line 19
-    iget-object p1, p1, Lu5c;->h3:Lp5c;
+    iget-boolean v3, v0, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->edit_username:Z
 
+    .line 19
     .line 20
+    xor-int/2addr v3, v1
+
     .line 21
-    invoke-virtual {p1, v1}, Lp5c;->O(Z)V
+    iput-boolean v3, v0, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->edit_username:Z
 
     .line 22
     .line 23
-    .line 24
-    invoke-virtual {p0, v1}, Lwd2;->a0(Z)V
+    invoke-virtual {v2, v3, v1}, Lge2;->c(ZZ)V
 
+    .line 24
     .line 25
     .line 26
-    .line 27
-    return-void
+    iget-object v0, p0, Lae2;->c:Lite;
 
+    .line 27
     .line 28
-    :pswitch_0
-    iget-object p1, p0, Lwd2;->K:Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;
+    iget-object v0, v0, Lite;->j3:Ldte;
 
     .line 29
     .line 30
-    iget-boolean v2, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->view_gifts:Z
+    invoke-virtual {v0, v1}, Ldte;->O(Z)V
 
     .line 31
     .line 32
-    if-eqz v2, :cond_0
-
     .line 33
-    .line 34
-    iget-boolean v2, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->sell_gifts:Z
+    invoke-virtual {p0, v1}, Lae2;->h0(Z)V
 
+    .line 34
     .line 35
     .line 36
-    if-eqz v2, :cond_0
+    return-void
 
     .line 37
+    :pswitch_0
+    check-cast v2, Lge2;
+
     .line 38
-    iget-boolean v2, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->change_gift_settings:Z
-
     .line 39
+    iget-object v0, p0, Lae2;->N:Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;
+
     .line 40
-    if-eqz v2, :cond_0
-
     .line 41
-    .line 42
-    iget-boolean v2, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->transfer_and_upgrade_gifts:Z
+    iget-boolean v3, v0, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->transfer_stars:Z
 
+    .line 42
     .line 43
+    xor-int/2addr v3, v1
+
     .line 44
-    if-eqz v2, :cond_0
+    iput-boolean v3, v0, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->transfer_stars:Z
 
     .line 45
     .line 46
-    iget-boolean v2, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->transfer_stars:Z
+    invoke-virtual {v2, v3, v1}, Lge2;->c(ZZ)V
 
     .line 47
     .line 48
-    if-eqz v2, :cond_0
-
     .line 49
+    iget-object v0, p0, Lae2;->c:Lite;
+
     .line 50
-    iput-boolean v0, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->transfer_stars:Z
-
     .line 51
+    iget-object v0, v0, Lite;->j3:Ldte;
+
     .line 52
-    iput-boolean v0, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->transfer_and_upgrade_gifts:Z
-
     .line 53
-    .line 54
-    iput-boolean v0, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->change_gift_settings:Z
+    invoke-virtual {v0, v1}, Ldte;->O(Z)V
 
+    .line 54
     .line 55
     .line 56
-    iput-boolean v0, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->sell_gifts:Z
+    invoke-virtual {p0, v1}, Lae2;->h0(Z)V
 
     .line 57
     .line 58
-    iput-boolean v0, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->view_gifts:Z
-
     .line 59
+    return-void
+
     .line 60
-    iget-object p1, p0, Lwd2;->c:Lu5c;
+    :pswitch_1
+    check-cast v2, Lge2;
 
     .line 61
     .line 62
-    iget-object p1, p1, Lu5c;->h3:Lp5c;
+    iget-object v0, p0, Lae2;->N:Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;
 
     .line 63
     .line 64
-    invoke-virtual {p1, v1}, Lp5c;->O(Z)V
+    iget-boolean v3, v0, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->transfer_and_upgrade_gifts:Z
 
     .line 65
     .line 66
+    xor-int/2addr v3, v1
+
     .line 67
-    invoke-virtual {p0, v1}, Lwd2;->a0(Z)V
+    iput-boolean v3, v0, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->transfer_and_upgrade_gifts:Z
 
     .line 68
     .line 69
+    invoke-virtual {v2, v3, v1}, Lge2;->c(ZZ)V
+
     .line 70
-    goto :goto_0
-
     .line 71
-    :cond_0
-    new-instance p1, Lqd2;
-
     .line 72
-    .line 73
-    invoke-direct {p1, p0, v1}, Lqd2;-><init>(Lwd2;B)V
+    iget-object v0, p0, Lae2;->c:Lite;
 
+    .line 73
     .line 74
+    iget-object v0, v0, Lite;->j3:Ldte;
+
     .line 75
     .line 76
-    const/16 v0, -0x11
+    invoke-virtual {v0, v1}, Ldte;->O(Z)V
 
     .line 77
     .line 78
-    invoke-virtual {p0, v0, v1, p1}, Lwd2;->Z(IZLjava/lang/Runnable;)V
-
     .line 79
+    invoke-virtual {p0, v1}, Lae2;->h0(Z)V
+
     .line 80
     .line 81
-    :goto_0
+    .line 82
     return-void
 
-    .line 82
-    :pswitch_1
-    iget-object p1, p0, Lwd2;->K:Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;
-
     .line 83
+    :pswitch_2
+    check-cast v2, Lge2;
+
     .line 84
-    iget-boolean v2, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->edit_name:Z
-
     .line 85
+    iget-object v0, p0, Lae2;->N:Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;
+
     .line 86
-    if-eqz v2, :cond_1
-
     .line 87
-    .line 88
-    iget-boolean v2, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->edit_bio:Z
+    iget-boolean v3, v0, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->change_gift_settings:Z
 
+    .line 88
     .line 89
+    xor-int/2addr v3, v1
+
     .line 90
-    if-eqz v2, :cond_1
+    iput-boolean v3, v0, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->change_gift_settings:Z
 
     .line 91
     .line 92
-    iget-boolean v2, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->edit_profile_photo:Z
+    invoke-virtual {v2, v3, v1}, Lge2;->c(ZZ)V
 
     .line 93
     .line 94
-    if-eqz v2, :cond_1
-
     .line 95
+    iget-object v0, p0, Lae2;->c:Lite;
+
     .line 96
-    iget-boolean v2, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->edit_username:Z
-
     .line 97
+    iget-object v0, v0, Lite;->j3:Ldte;
+
     .line 98
-    if-eqz v2, :cond_1
-
     .line 99
-    .line 100
-    iput-boolean v0, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->edit_username:Z
+    invoke-virtual {v0, v1}, Ldte;->O(Z)V
 
+    .line 100
     .line 101
     .line 102
-    iput-boolean v0, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->edit_profile_photo:Z
+    invoke-virtual {p0, v1}, Lae2;->h0(Z)V
 
     .line 103
     .line 104
-    iput-boolean v0, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->edit_bio:Z
-
     .line 105
+    return-void
+
     .line 106
-    iput-boolean v0, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->edit_name:Z
+    :pswitch_3
+    check-cast v2, Lge2;
 
     .line 107
     .line 108
-    iget-object p1, p0, Lwd2;->c:Lu5c;
+    iget-object v0, p0, Lae2;->N:Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;
 
     .line 109
     .line 110
-    iget-object p1, p1, Lu5c;->h3:Lp5c;
+    iget-boolean v3, v0, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->sell_gifts:Z
 
     .line 111
     .line 112
-    invoke-virtual {p1, v1}, Lp5c;->O(Z)V
+    xor-int/2addr v3, v1
 
     .line 113
+    iput-boolean v3, v0, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->sell_gifts:Z
+
     .line 114
     .line 115
-    invoke-virtual {p0, v1}, Lwd2;->a0(Z)V
+    invoke-virtual {v2, v3, v1}, Lge2;->c(ZZ)V
 
     .line 116
     .line 117
     .line 118
-    goto :goto_1
+    iget-object v0, p0, Lae2;->c:Lite;
 
     .line 119
-    :cond_1
-    new-instance p1, Lqd2;
-
     .line 120
-    .line 121
-    const/4 v0, 0x2
+    iget-object v0, v0, Lite;->j3:Ldte;
 
+    .line 121
     .line 122
-    invoke-direct {p1, p0, v0}, Lqd2;-><init>(Lwd2;B)V
+    invoke-virtual {v0, v1}, Ldte;->O(Z)V
 
     .line 123
     .line 124
     .line 125
-    const/16 v0, -0xe
+    invoke-virtual {p0, v1}, Lae2;->h0(Z)V
 
     .line 126
     .line 127
-    invoke-virtual {p0, v0, v1, p1}, Lwd2;->Z(IZLjava/lang/Runnable;)V
-
     .line 128
-    .line 129
-    .line 130
-    :goto_1
     return-void
 
+    .line 129
+    :pswitch_4
+    check-cast v2, Lge2;
+
+    .line 130
     .line 131
-    :pswitch_2
-    iget-object p1, p0, Lwd2;->K:Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;
+    iget-object v0, p0, Lae2;->N:Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;
 
     .line 132
     .line 133
-    iget-boolean v2, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->reply:Z
+    iget-boolean v3, v0, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->view_gifts:Z
 
     .line 134
     .line 135
-    if-eqz v2, :cond_2
+    xor-int/2addr v3, v1
 
     .line 136
+    iput-boolean v3, v0, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->view_gifts:Z
+
     .line 137
-    iget-boolean v2, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->read_messages:Z
-
     .line 138
-    .line 139
-    if-eqz v2, :cond_2
+    invoke-virtual {v2, v3, v1}, Lge2;->c(ZZ)V
 
+    .line 139
     .line 140
     .line 141
-    iget-boolean v2, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->delete_received_messages:Z
+    iget-object v0, p0, Lae2;->c:Lite;
 
     .line 142
     .line 143
-    if-eqz v2, :cond_2
+    iget-object v0, v0, Lite;->j3:Ldte;
 
     .line 144
     .line 145
-    iget-boolean v2, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->delete_sent_messages:Z
+    invoke-virtual {v0, v1}, Ldte;->O(Z)V
 
     .line 146
     .line 147
-    if-eqz v2, :cond_2
-
     .line 148
-    .line 149
-    iput-boolean v0, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->delete_sent_messages:Z
+    invoke-virtual {p0, v1}, Lae2;->h0(Z)V
 
+    .line 149
     .line 150
     .line 151
-    iput-boolean v0, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->delete_received_messages:Z
+    return-void
 
     .line 152
+    nop
+
     .line 153
-    iput-boolean v0, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->read_messages:Z
-
-    .line 154
-    .line 155
-    iput-boolean v0, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->reply:Z
-
-    .line 156
-    .line 157
-    goto :goto_2
-
-    .line 158
-    :cond_2
-    iput-boolean v1, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->delete_sent_messages:Z
-
-    .line 159
-    .line 160
-    iput-boolean v1, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->delete_received_messages:Z
-
-    .line 161
-    .line 162
-    iput-boolean v1, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->read_messages:Z
-
-    .line 163
-    .line 164
-    iput-boolean v1, p1, Lorg/telegram/tgnet/tl/TL_account$TL_businessBotRights;->reply:Z
-
-    .line 165
-    .line 166
-    :goto_2
-    iget-object p1, p0, Lwd2;->c:Lu5c;
-
-    .line 167
-    .line 168
-    iget-object p1, p1, Lu5c;->h3:Lp5c;
-
-    .line 169
-    .line 170
-    invoke-virtual {p1, v1}, Lp5c;->O(Z)V
-
-    .line 171
-    .line 172
-    .line 173
-    invoke-virtual {p0, v1}, Lwd2;->a0(Z)V
-
-    .line 174
-    .line 175
-    .line 176
-    return-void
-
-    .line 177
-    :pswitch_3
-    const/4 p1, 0x0
-
-    .line 178
-    iput-object p1, p0, Lwd2;->N:Lorg/telegram/tgnet/TLRPC$User;
-
-    .line 179
-    .line 180
-    iget-object p1, p0, Lwd2;->c:Lu5c;
-
-    .line 181
-    .line 182
-    iget-object p1, p1, Lu5c;->h3:Lp5c;
-
-    .line 183
-    .line 184
-    invoke-virtual {p1, v1}, Lp5c;->O(Z)V
-
-    .line 185
-    .line 186
-    .line 187
-    invoke-virtual {p0, v1}, Lwd2;->a0(Z)V
-
-    .line 188
-    .line 189
-    .line 190
-    return-void
-
-    .line 191
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_4
         :pswitch_3
         :pswitch_2
         :pswitch_1

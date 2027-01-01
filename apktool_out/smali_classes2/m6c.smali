@@ -1,108 +1,43 @@
 .class public final Lm6c;
-.super Landroid/widget/FrameLayout;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lorg/telegram/tgnet/TLObject;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+
+# static fields
+.field public static final synthetic a:I
 
 
 # instance fields
-.field public final synthetic a:Lo6c;
+.field public date:I
 
+.field private flags:I
 
-# direct methods
-.method public constructor <init>(Lo6c;Landroid/content/Context;)V
-    .locals 0
+.field public id:Ljava/lang/String;
 
-    .line 1
-    iput-object p1, p0, Lm6c;->a:Lo6c;
+.field public last_usage_date:I
 
-    .line 2
-    .line 3
-    invoke-direct {p0, p2}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
+.field public name:Ljava/lang/String;
 
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
+.field public software_emoji_id:J
 
 
 # virtual methods
-.method public final onDraw(Landroid/graphics/Canvas;)V
-    .locals 4
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    iget-object v0, p0, Lm6c;->a:Lo6c;
+    const-string p0, "passkey"
 
     .line 2
     .line 3
-    iget v1, v0, Lo6c;->o1:I
-
-    .line 4
-    .line 5
-    iget v2, v0, Llu0;->r0:I
-
-    .line 6
-    .line 7
-    sub-int/2addr v1, v2
-
-    .line 8
-    int-to-float v1, v1
-
-    .line 9
-    invoke-virtual {p0}, Landroid/view/View;->getTranslationY()F
-
-    .line 10
-    .line 11
-    .line 12
-    move-result v2
-
-    .line 13
-    sub-float/2addr v1, v2
-
-    .line 14
-    float-to-int v1, v1
-
-    .line 15
-    iget-object v0, v0, Lo6c;->j1:Landroid/graphics/drawable/Drawable;
-
-    .line 16
-    .line 17
-    invoke-virtual {p0}, Landroid/view/View;->getMeasuredWidth()I
-
-    .line 18
-    .line 19
-    .line 20
-    move-result v2
-
-    .line 21
-    invoke-virtual {p0}, Landroid/view/View;->getMeasuredHeight()I
-
-    .line 22
-    .line 23
-    .line 24
-    move-result p0
-
-    .line 25
-    const/4 v3, 0x0
-
-    .line 26
-    invoke-virtual {v0, v3, v1, v2, p0}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
-
-    .line 27
-    .line 28
-    .line 29
-    invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
-
-    .line 30
-    .line 31
-    .line 32
-    return-void
+    return-object p0
 .end method
 
-.method public final onInterceptTouchEvent(Landroid/view/MotionEvent;)Z
-    .locals 3
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 2
 
     .line 1
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getAction()I
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 2
     .line 3
@@ -110,126 +45,220 @@
     move-result v0
 
     .line 5
-    if-nez v0, :cond_0
+    iput v0, p0, Lm6c;->flags:I
 
     .line 6
     .line 7
-    iget-object v0, p0, Lm6c;->a:Lo6c;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
 
     .line 8
     .line 9
-    iget v1, v0, Lo6c;->o1:I
-
     .line 10
+    move-result-object v0
+
     .line 11
-    if-eqz v1, :cond_0
+    iput-object v0, p0, Lm6c;->id:Ljava/lang/String;
 
     .line 12
     .line 13
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getY()F
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
 
     .line 14
     .line 15
     .line 16
-    move-result v1
+    move-result-object v0
 
     .line 17
-    iget v2, v0, Lo6c;->o1:I
+    iput-object v0, p0, Lm6c;->name:Ljava/lang/String;
 
     .line 18
     .line 19
-    int-to-float v2, v2
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 20
-    cmpg-float v1, v1, v2
-
     .line 21
     .line 22
-    if-gez v1, :cond_0
+    move-result v0
+
+    .line 23
+    iput v0, p0, Lm6c;->date:I
+
+    .line 24
+    .line 25
+    iget v0, p0, Lm6c;->flags:I
+
+    .line 26
+    .line 27
+    const/4 v1, 0x1
+
+    .line 28
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 29
+    .line 30
+    .line 31
+    move-result v0
+
+    .line 32
+    if-eqz v0, :cond_0
+
+    .line 33
+    .line 34
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-wide v0
+
+    .line 38
+    iput-wide v0, p0, Lm6c;->software_emoji_id:J
+
+    .line 39
+    .line 40
+    :cond_0
+    iget v0, p0, Lm6c;->flags:I
+
+    .line 41
+    .line 42
+    const/4 v1, 0x2
+
+    .line 43
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 44
+    .line 45
+    .line 46
+    move-result v0
+
+    .line 47
+    if-eqz v0, :cond_1
+
+    .line 48
+    .line 49
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 50
+    .line 51
+    .line 52
+    move-result p1
+
+    .line 53
+    iput p1, p0, Lm6c;->last_usage_date:I
+
+    .line 54
+    .line 55
+    :cond_1
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 2
+
+    .line 1
+    const v0, -0x679ec141
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget v0, p0, Lm6c;->flags:I
+
+    .line 8
+    .line 9
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 10
+    .line 11
+    .line 12
+    iget-object v0, p0, Lm6c;->id:Ljava/lang/String;
+
+    .line 13
+    .line 14
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
+
+    .line 15
+    .line 16
+    .line 17
+    iget-object v0, p0, Lm6c;->name:Ljava/lang/String;
+
+    .line 18
+    .line 19
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
+
+    .line 20
+    .line 21
+    .line 22
+    iget v0, p0, Lm6c;->date:I
 
     .line 23
     .line 24
-    invoke-virtual {v0}, Llu0;->dismiss()V
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
     .line 25
     .line 26
     .line 27
-    const/4 p0, 0x1
+    iget v0, p0, Lm6c;->flags:I
 
     .line 28
-    return p0
-
     .line 29
-    :cond_0
-    invoke-super {p0, p1}, Landroid/widget/FrameLayout;->onInterceptTouchEvent(Landroid/view/MotionEvent;)Z
+    const/4 v1, 0x1
 
     .line 30
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
     .line 31
     .line 32
-    move-result p0
-
     .line 33
-    return p0
-.end method
+    move-result v0
 
-.method public final onTouchEvent(Landroid/view/MotionEvent;)Z
-    .locals 1
+    .line 34
+    if-eqz v0, :cond_0
 
-    .line 1
-    iget-object v0, p0, Lm6c;->a:Lo6c;
+    .line 35
+    .line 36
+    iget-wide v0, p0, Lm6c;->software_emoji_id:J
 
-    .line 2
-    .line 3
-    iget-boolean v0, v0, Llu0;->I:Z
+    .line 37
+    .line 38
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
 
-    .line 4
-    .line 5
-    if-nez v0, :cond_0
-
-    .line 6
-    .line 7
-    invoke-super {p0, p1}, Landroid/widget/FrameLayout;->onTouchEvent(Landroid/view/MotionEvent;)Z
-
-    .line 8
-    .line 9
-    .line 10
-    move-result p0
-
-    .line 11
-    if-eqz p0, :cond_0
-
-    .line 12
-    .line 13
-    const/4 p0, 0x1
-
-    .line 14
-    return p0
-
-    .line 15
+    .line 39
+    .line 40
+    .line 41
     :cond_0
-    const/4 p0, 0x0
+    iget v0, p0, Lm6c;->flags:I
 
-    .line 16
-    return p0
-.end method
+    .line 42
+    .line 43
+    const/4 v1, 0x2
 
-.method public final setTranslationY(F)V
-    .locals 0
+    .line 44
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
-    .line 1
-    invoke-super {p0, p1}, Landroid/widget/FrameLayout;->setTranslationY(F)V
+    .line 45
+    .line 46
+    .line 47
+    move-result v0
 
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lm6c;->a:Lo6c;
+    .line 48
+    if-eqz v0, :cond_1
 
-    .line 5
-    .line 6
-    invoke-virtual {p0}, Lo6c;->z0()V
+    .line 49
+    .line 50
+    iget p0, p0, Lm6c;->last_usage_date:I
 
-    .line 7
-    .line 8
-    .line 9
+    .line 51
+    .line 52
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 53
+    .line 54
+    .line 55
+    :cond_1
     return-void
 .end method

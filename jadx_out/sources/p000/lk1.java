@@ -1,38 +1,50 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
+import android.graphics.drawable.Drawable;
+import android.view.View;
+import org.telegram.p006ui.PhotoViewer;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class lk1 implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class lk1 implements View.OnClickListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f39614a;
+    public final /* synthetic */ byte f40725a;
 
     /* renamed from: b */
-    public final /* synthetic */ vr1 f39615b;
+    public final /* synthetic */ ht5 f40726b;
 
-    /* renamed from: c */
-    public final /* synthetic */ TLRPC.User f39616c;
-
-    public /* synthetic */ lk1(vr1 vr1Var, TLRPC.User user, byte b) {
-        this.f39614a = b;
-        this.f39615b = vr1Var;
-        this.f39616c = user;
+    public /* synthetic */ lk1(ht5 ht5Var, RunnableC1126od runnableC1126od) {
+        this.f40725a = (byte) 1;
+        this.f40726b = ht5Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f39614a;
-        TLRPC.User user = this.f39616c;
-        vr1 vr1Var = this.f39615b;
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        byte b = this.f40725a;
+        ht5 ht5Var = this.f40726b;
         switch (b) {
             case 0:
-                vr1Var.presentFragment(vr1.m27927ga(user.f50426id));
+                ht5Var.m11043s();
+                break;
+            case 1:
+                if (ht5Var.f28046Q) {
+                    ht5Var.m11045v();
+                    break;
+                }
+                break;
+            case 2:
+                Drawable[] drawableArr = PhotoViewer.f54671i9;
+                ht5Var.m11043s();
                 break;
             default:
-                vr1Var.m28046Ca(user);
+                ht5Var.m11043s();
                 break;
         }
+    }
+
+    public /* synthetic */ lk1(ht5 ht5Var, byte b) {
+        this.f40725a = b;
+        this.f40726b = ht5Var;
     }
 }

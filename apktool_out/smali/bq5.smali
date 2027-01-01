@@ -1,23 +1,18 @@
-.class public final Lbq5;
+.class public final synthetic Lbq5;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Landroid/view/Window$OnFrameMetricsAvailableListener;
 
 
 # instance fields
-.field public final a:Ljava/util/ArrayList;
-
-.field public final b:I
-
-.field public final c:Lup7;
-
-.field public final d:Lqp7;
-
-.field public final e:Landroidx/car/app/model/CarText;
+.field public final synthetic a:Lug3;
 
 
 # direct methods
-.method public constructor <init>(Landroidx/car/app/model/ItemList;)V
-    .locals 1
+.method public synthetic constructor <init>(Lug3;)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -25,74 +20,27 @@
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p1}, Landroidx/car/app/model/ItemList;->getSelectedIndex()I
+    iput-object p1, p0, Lbq5;->a:Lug3;
 
     .line 5
     .line 6
-    .line 7
-    move-result v0
+    return-void
+.end method
 
-    .line 8
-    iput v0, p0, Lbq5;->b:I
 
-    .line 9
-    .line 10
-    invoke-virtual {p1}, Landroidx/car/app/model/ItemList;->getOnSelectedDelegate()Lup7;
+# virtual methods
+.method public final onFrameMetricsAvailable(Landroid/view/Window;Landroid/view/FrameMetrics;I)V
+    .locals 0
 
-    .line 11
-    .line 12
-    .line 13
-    move-result-object v0
+    .line 1
+    iget-object p0, p0, Lbq5;->a:Lug3;
 
-    .line 14
-    iput-object v0, p0, Lbq5;->c:Lup7;
+    .line 2
+    .line 3
+    invoke-static {p0, p2}, Ltf0;->l(Lug3;Landroid/view/FrameMetrics;)V
 
-    .line 15
-    .line 16
-    invoke-virtual {p1}, Landroidx/car/app/model/ItemList;->getOnItemVisibilityChangedDelegate()Lqp7;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object v0
-
-    .line 20
-    iput-object v0, p0, Lbq5;->d:Lqp7;
-
-    .line 21
-    .line 22
-    invoke-virtual {p1}, Landroidx/car/app/model/ItemList;->getNoItemsMessage()Landroidx/car/app/model/CarText;
-
-    .line 23
-    .line 24
-    .line 25
-    move-result-object v0
-
-    .line 26
-    iput-object v0, p0, Lbq5;->e:Landroidx/car/app/model/CarText;
-
-    .line 27
-    .line 28
-    new-instance v0, Ljava/util/ArrayList;
-
-    .line 29
-    .line 30
-    invoke-virtual {p1}, Landroidx/car/app/model/ItemList;->getItems()Ljava/util/List;
-
-    .line 31
-    .line 32
-    .line 33
-    move-result-object p1
-
-    .line 34
-    invoke-direct {v0, p1}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
-
-    .line 35
-    .line 36
-    .line 37
-    iput-object v0, p0, Lbq5;->a:Ljava/util/ArrayList;
-
-    .line 38
-    .line 39
+    .line 4
+    .line 5
+    .line 6
     return-void
 .end method

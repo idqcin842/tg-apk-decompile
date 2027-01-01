@@ -1,24 +1,12 @@
 package p000;
 
-import android.os.Bundle;
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class nk4 {
-
-    /* renamed from: a */
-    public final /* synthetic */ qk4 f46020a;
-
-    public nk4(qk4 qk4Var) {
-        this.f46020a = qk4Var;
-    }
-
-    /* renamed from: a */
-    public final void m16573a() {
-        qk4 qk4Var = this.f46020a;
-        qk4Var.f60110h0.m8088f();
-        ndd.m16305b(qk4Var);
-        Bundle bundle = qk4Var.f60098b;
-        qk4Var.f60110h0.m8089g(bundle != null ? bundle.getBundle("registryState") : null);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class nk4 extends AnimatorListenerAdapter {
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
     }
 }

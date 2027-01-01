@@ -1,955 +1,775 @@
-.class public final Lxy5;
-.super Landroid/graphics/drawable/Drawable;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lxy5;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
-
-# static fields
-.field public static final k:Landroid/graphics/Paint;
-
-.field public static l:Landroid/text/TextPaint;
-
-.field public static m:Landroid/text/TextPaint;
-
-.field public static n:Landroid/text/TextPaint;
+# interfaces
+.implements Lorg/telegram/tgnet/RequestDelegate;
 
 
 # instance fields
-.field public final a:Landroid/graphics/RectF;
+.field public final synthetic A:Loqc;
 
-.field public b:Landroid/text/StaticLayout;
+.field public final synthetic B:Ljava/lang/String;
 
-.field public c:F
+.field public final synthetic C:Ljava/lang/String;
 
-.field public d:F
+.field public final synthetic D:Ljava/lang/String;
 
-.field public e:F
+.field public final synthetic E:Ljava/lang/String;
 
-.field public final f:Ljava/lang/StringBuilder;
+.field public final synthetic F:Z
 
-.field public final g:Z
+.field public final synthetic G:Ljava/lang/String;
 
-.field public final h:Landroid/text/TextPaint;
+.field public final synthetic H:Z
 
-.field public i:F
+.field public final synthetic I:I
 
-.field public final j:Lckb;
+.field public final synthetic J:Ljava/lang/String;
+
+.field public final synthetic K:Ljava/lang/String;
+
+.field public final synthetic L:Ljava/lang/String;
+
+.field public final synthetic M:Z
+
+.field public final synthetic N:I
+
+.field public final synthetic O:I
+
+.field public final synthetic P:I
+
+.field public final synthetic Q:Z
+
+.field public final synthetic R:Ljava/lang/String;
+
+.field public final synthetic S:Z
+
+.field public final synthetic T:Z
+
+.field public final synthetic U:Z
+
+.field public final synthetic V:Z
+
+.field public final synthetic W:Z
+
+.field public final synthetic X:Ljava/lang/String;
+
+.field public final synthetic Y:Z
+
+.field public final synthetic Z:Lty5;
+
+.field public final synthetic a:Lorg/telegram/ui/LaunchActivity;
+
+.field public final synthetic a0:Lioc;
+
+.field public final synthetic b:Lay0;
+
+.field public final synthetic b0:Ljava/lang/String;
+
+.field public final synthetic c:I
+
+.field public final synthetic c0:Z
+
+.field public final synthetic d:Ljava/lang/String;
+
+.field public final synthetic d0:Z
+
+.field public final synthetic e:Ljava/lang/String;
+
+.field public final synthetic f:Ljava/lang/String;
+
+.field public final synthetic g:Ljava/lang/String;
+
+.field public final synthetic h:Ljava/lang/String;
+
+.field public final synthetic i:Ljava/lang/String;
+
+.field public final synthetic j:Ljava/lang/String;
+
+.field public final synthetic k:Ljava/lang/String;
+
+.field public final synthetic l:Ljava/lang/String;
+
+.field public final synthetic m:Ljava/lang/String;
+
+.field public final synthetic n:Ljava/lang/String;
+
+.field public final synthetic o:Ljava/lang/String;
+
+.field public final synthetic p:Z
+
+.field public final synthetic q:Ljava/lang/Integer;
+
+.field public final synthetic r:Ljava/lang/Long;
+
+.field public final synthetic s:Ljava/lang/Long;
+
+.field public final synthetic t:Ljava/lang/Integer;
+
+.field public final synthetic u:Ljava/lang/String;
+
+.field public final synthetic v:Ljava/util/HashMap;
+
+.field public final synthetic w:Ljava/lang/String;
+
+.field public final synthetic x:Ljava/lang/String;
+
+.field public final synthetic y:Ljava/lang/String;
+
+.field public final synthetic z:Ljava/lang/String;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public synthetic constructor <init>(Lorg/telegram/ui/LaunchActivity;Lay0;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/Integer;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Integer;Ljava/lang/String;Ljava/util/HashMap;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Loqc;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;ZIIIZLjava/lang/String;ZZZZZLjava/lang/String;ZLty5;Lioc;Ljava/lang/String;ZZ)V
+    .locals 0
 
     .line 1
-    new-instance v0, Landroid/graphics/Paint;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Landroid/graphics/Paint;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    sput-object v0, Lxy5;->k:Landroid/graphics/Paint;
-
-    .line 7
-    .line 8
-    return-void
-.end method
-
-.method public constructor <init>(ILckb;)V
-    .locals 2
-
-    .line 1
-    invoke-direct {p0}, Landroid/graphics/drawable/Drawable;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    new-instance v0, Landroid/graphics/RectF;
-
-    .line 5
-    .line 6
-    invoke-direct {v0}, Landroid/graphics/RectF;-><init>()V
-
-    .line 7
-    .line 8
-    .line 9
-    iput-object v0, p0, Lxy5;->a:Landroid/graphics/RectF;
-
-    .line 10
-    .line 11
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 12
-    .line 13
-    const/4 v1, 0x5
-
-    .line 14
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(I)V
-
-    .line 15
-    .line 16
-    .line 17
-    iput-object v0, p0, Lxy5;->f:Ljava/lang/StringBuilder;
-
-    .line 18
-    .line 19
-    const/high16 v0, 0x3f800000    # 1.0f
-
-    .line 20
-    .line 21
-    iput v0, p0, Lxy5;->i:F
-
-    .line 22
-    .line 23
-    iput-boolean p1, p0, Lxy5;->g:Z
-
-    .line 24
-    .line 25
-    iput-object p2, p0, Lxy5;->j:Lckb;
-
-    .line 26
-    .line 27
-    const/4 v0, 0x1
-
-    .line 28
-    if-nez p1, :cond_1
-
-    .line 29
-    .line 30
-    sget-object p1, Lxy5;->l:Landroid/text/TextPaint;
-
-    .line 31
-    .line 32
-    if-nez p1, :cond_0
-
-    .line 33
-    .line 34
-    new-instance p1, Landroid/text/TextPaint;
-
-    .line 35
-    .line 36
-    invoke-direct {p1, v0}, Landroid/text/TextPaint;-><init>(I)V
-
-    .line 37
-    .line 38
-    .line 39
-    sput-object p1, Lxy5;->l:Landroid/text/TextPaint;
-
-    .line 40
-    .line 41
-    :cond_0
-    const/high16 v0, 0x41e00000    # 28.0f
-
-    .line 42
-    .line 43
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 44
-    .line 45
-    .line 46
-    move-result v0
-
-    .line 47
-    int-to-float v0, v0
-
-    .line 48
-    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setTextSize(F)V
-
-    .line 49
-    .line 50
-    .line 51
-    sget p1, Lgkb;->yi:I
-
-    .line 52
-    .line 53
-    invoke-static {p1, p2}, Lgkb;->w0(ILckb;)I
-
-    .line 54
-    .line 55
-    .line 56
-    move-result p1
-
-    .line 57
-    sget-object v0, Lxy5;->k:Landroid/graphics/Paint;
-
-    .line 58
-    .line 59
-    invoke-virtual {v0, p1}, Landroid/graphics/Paint;->setColor(I)V
-
-    .line 60
-    .line 61
-    .line 62
-    sget-object p1, Lxy5;->l:Landroid/text/TextPaint;
-
-    .line 63
-    .line 64
-    sget v0, Lgkb;->zi:I
-
-    .line 65
-    .line 66
-    invoke-static {v0, p2}, Lgkb;->w0(ILckb;)I
-
-    .line 67
-    .line 68
-    .line 69
-    move-result p2
-
-    .line 70
-    invoke-virtual {p1, p2}, Landroid/graphics/Paint;->setColor(I)V
-
-    .line 71
-    .line 72
-    .line 73
-    sget-object p1, Lxy5;->l:Landroid/text/TextPaint;
-
-    .line 74
-    .line 75
-    iput-object p1, p0, Lxy5;->h:Landroid/text/TextPaint;
-
-    .line 76
-    .line 77
-    return-void
-
-    .line 78
-    :cond_1
-    const/4 p2, -0x1
-
-    .line 79
-    if-ne p1, v0, :cond_3
-
-    .line 80
-    .line 81
-    sget-object p1, Lxy5;->m:Landroid/text/TextPaint;
-
-    .line 82
-    .line 83
-    if-nez p1, :cond_2
-
-    .line 84
-    .line 85
-    new-instance p1, Landroid/text/TextPaint;
-
-    .line 86
-    .line 87
-    invoke-direct {p1, v0}, Landroid/text/TextPaint;-><init>(I)V
-
-    .line 88
-    .line 89
-    .line 90
-    sput-object p1, Lxy5;->m:Landroid/text/TextPaint;
-
-    .line 91
-    .line 92
-    :cond_2
-    invoke-virtual {p1, p2}, Landroid/graphics/Paint;->setColor(I)V
-
-    .line 93
-    .line 94
-    .line 95
-    sget-object p1, Lxy5;->m:Landroid/text/TextPaint;
-
-    .line 96
-    .line 97
-    const/high16 p2, 0x41500000    # 13.0f
-
-    .line 98
-    .line 99
-    invoke-static {p2}, Lnl;->M(F)I
-
-    .line 100
-    .line 101
-    .line 102
-    move-result p2
-
-    .line 103
-    int-to-float p2, p2
-
-    .line 104
-    invoke-virtual {p1, p2}, Landroid/graphics/Paint;->setTextSize(F)V
-
-    .line 105
-    .line 106
-    .line 107
-    sget-object p1, Lxy5;->m:Landroid/text/TextPaint;
-
-    .line 108
-    .line 109
-    sget-object p2, Landroid/graphics/Typeface;->DEFAULT:Landroid/graphics/Typeface;
-
-    .line 110
-    .line 111
-    invoke-static {p2, v0}, Landroid/graphics/Typeface;->create(Landroid/graphics/Typeface;I)Landroid/graphics/Typeface;
-
-    .line 112
-    .line 113
-    .line 114
-    move-result-object p2
-
-    .line 115
-    invoke-virtual {p1, p2}, Landroid/graphics/Paint;->setTypeface(Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
-
-    .line 116
-    .line 117
-    .line 118
-    sget-object p1, Lxy5;->m:Landroid/text/TextPaint;
-
-    .line 119
-    .line 120
-    iput-object p1, p0, Lxy5;->h:Landroid/text/TextPaint;
-
-    .line 121
-    .line 122
-    return-void
-
-    .line 123
-    :cond_3
-    sget-object p1, Lxy5;->n:Landroid/text/TextPaint;
-
-    .line 124
-    .line 125
-    if-nez p1, :cond_4
-
-    .line 126
-    .line 127
-    new-instance p1, Landroid/text/TextPaint;
-
-    .line 128
-    .line 129
-    invoke-direct {p1, v0}, Landroid/text/TextPaint;-><init>(I)V
-
-    .line 130
-    .line 131
-    .line 132
-    sput-object p1, Lxy5;->n:Landroid/text/TextPaint;
-
-    .line 133
-    .line 134
-    :cond_4
-    invoke-virtual {p1, p2}, Landroid/graphics/Paint;->setColor(I)V
-
-    .line 135
-    .line 136
-    .line 137
-    sget-object p1, Lxy5;->n:Landroid/text/TextPaint;
-
-    .line 138
-    .line 139
-    sget-object p2, Lgkb;->d3:Landroid/text/TextPaint;
-
-    .line 140
-    .line 141
-    invoke-virtual {p2}, Landroid/graphics/Paint;->getTextSize()F
-
-    .line 142
-    .line 143
-    .line 144
-    move-result p2
-
-    .line 145
-    const/high16 v1, 0x3f400000    # 0.75f
-
-    .line 146
-    .line 147
-    mul-float/2addr p2, v1
-
-    .line 148
-    invoke-virtual {p1, p2}, Landroid/graphics/Paint;->setTextSize(F)V
-
-    .line 149
-    .line 150
-    .line 151
-    sget-object p1, Lxy5;->n:Landroid/text/TextPaint;
-
-    .line 152
-    .line 153
-    sget-object p2, Landroid/graphics/Typeface;->DEFAULT:Landroid/graphics/Typeface;
-
-    .line 154
-    .line 155
-    invoke-static {p2, v0}, Landroid/graphics/Typeface;->create(Landroid/graphics/Typeface;I)Landroid/graphics/Typeface;
-
-    .line 156
-    .line 157
-    .line 158
-    move-result-object p2
-
-    .line 159
-    invoke-virtual {p1, p2}, Landroid/graphics/Paint;->setTypeface(Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
-
-    .line 160
-    .line 161
-    .line 162
-    sget-object p1, Lxy5;->n:Landroid/text/TextPaint;
-
-    .line 163
-    .line 164
-    iput-object p1, p0, Lxy5;->h:Landroid/text/TextPaint;
-
-    .line 165
-    .line 166
+    iput-object p1, p0, Lxy5;->a:Lorg/telegram/ui/LaunchActivity;
+
+    iput-object p2, p0, Lxy5;->b:Lay0;
+
+    iput p3, p0, Lxy5;->c:I
+
+    iput-object p4, p0, Lxy5;->d:Ljava/lang/String;
+
+    iput-object p5, p0, Lxy5;->e:Ljava/lang/String;
+
+    iput-object p6, p0, Lxy5;->f:Ljava/lang/String;
+
+    iput-object p7, p0, Lxy5;->g:Ljava/lang/String;
+
+    iput-object p8, p0, Lxy5;->h:Ljava/lang/String;
+
+    iput-object p9, p0, Lxy5;->i:Ljava/lang/String;
+
+    iput-object p10, p0, Lxy5;->j:Ljava/lang/String;
+
+    iput-object p11, p0, Lxy5;->k:Ljava/lang/String;
+
+    iput-object p12, p0, Lxy5;->l:Ljava/lang/String;
+
+    iput-object p13, p0, Lxy5;->m:Ljava/lang/String;
+
+    iput-object p14, p0, Lxy5;->n:Ljava/lang/String;
+
+    iput-object p15, p0, Lxy5;->o:Ljava/lang/String;
+
+    move/from16 p1, p16
+
+    iput-boolean p1, p0, Lxy5;->p:Z
+
+    move-object/from16 p1, p17
+
+    iput-object p1, p0, Lxy5;->q:Ljava/lang/Integer;
+
+    move-object/from16 p1, p18
+
+    iput-object p1, p0, Lxy5;->r:Ljava/lang/Long;
+
+    move-object/from16 p1, p19
+
+    iput-object p1, p0, Lxy5;->s:Ljava/lang/Long;
+
+    move-object/from16 p1, p20
+
+    iput-object p1, p0, Lxy5;->t:Ljava/lang/Integer;
+
+    move-object/from16 p1, p21
+
+    iput-object p1, p0, Lxy5;->u:Ljava/lang/String;
+
+    move-object/from16 p1, p22
+
+    iput-object p1, p0, Lxy5;->v:Ljava/util/HashMap;
+
+    move-object/from16 p1, p23
+
+    iput-object p1, p0, Lxy5;->w:Ljava/lang/String;
+
+    move-object/from16 p1, p24
+
+    iput-object p1, p0, Lxy5;->x:Ljava/lang/String;
+
+    move-object/from16 p1, p25
+
+    iput-object p1, p0, Lxy5;->y:Ljava/lang/String;
+
+    move-object/from16 p1, p26
+
+    iput-object p1, p0, Lxy5;->z:Ljava/lang/String;
+
+    move-object/from16 p1, p27
+
+    iput-object p1, p0, Lxy5;->A:Loqc;
+
+    move-object/from16 p1, p28
+
+    iput-object p1, p0, Lxy5;->B:Ljava/lang/String;
+
+    move-object/from16 p1, p29
+
+    iput-object p1, p0, Lxy5;->C:Ljava/lang/String;
+
+    move-object/from16 p1, p30
+
+    iput-object p1, p0, Lxy5;->D:Ljava/lang/String;
+
+    move-object/from16 p1, p31
+
+    iput-object p1, p0, Lxy5;->E:Ljava/lang/String;
+
+    move/from16 p1, p32
+
+    iput-boolean p1, p0, Lxy5;->F:Z
+
+    move-object/from16 p1, p33
+
+    iput-object p1, p0, Lxy5;->G:Ljava/lang/String;
+
+    move/from16 p1, p34
+
+    iput-boolean p1, p0, Lxy5;->H:Z
+
+    move/from16 p1, p35
+
+    iput p1, p0, Lxy5;->I:I
+
+    move-object/from16 p1, p36
+
+    iput-object p1, p0, Lxy5;->J:Ljava/lang/String;
+
+    move-object/from16 p1, p37
+
+    iput-object p1, p0, Lxy5;->K:Ljava/lang/String;
+
+    move-object/from16 p1, p38
+
+    iput-object p1, p0, Lxy5;->L:Ljava/lang/String;
+
+    move/from16 p1, p39
+
+    iput-boolean p1, p0, Lxy5;->M:Z
+
+    move/from16 p1, p40
+
+    iput p1, p0, Lxy5;->N:I
+
+    move/from16 p1, p41
+
+    iput p1, p0, Lxy5;->O:I
+
+    move/from16 p1, p42
+
+    iput p1, p0, Lxy5;->P:I
+
+    move/from16 p1, p43
+
+    iput-boolean p1, p0, Lxy5;->Q:Z
+
+    move-object/from16 p1, p44
+
+    iput-object p1, p0, Lxy5;->R:Ljava/lang/String;
+
+    move/from16 p1, p45
+
+    iput-boolean p1, p0, Lxy5;->S:Z
+
+    move/from16 p1, p46
+
+    iput-boolean p1, p0, Lxy5;->T:Z
+
+    move/from16 p1, p47
+
+    iput-boolean p1, p0, Lxy5;->U:Z
+
+    move/from16 p1, p48
+
+    iput-boolean p1, p0, Lxy5;->V:Z
+
+    move/from16 p1, p49
+
+    iput-boolean p1, p0, Lxy5;->W:Z
+
+    move-object/from16 p1, p50
+
+    iput-object p1, p0, Lxy5;->X:Ljava/lang/String;
+
+    move/from16 p1, p51
+
+    iput-boolean p1, p0, Lxy5;->Y:Z
+
+    move-object/from16 p1, p52
+
+    iput-object p1, p0, Lxy5;->Z:Lty5;
+
+    move-object/from16 p1, p53
+
+    iput-object p1, p0, Lxy5;->a0:Lioc;
+
+    move-object/from16 p1, p54
+
+    iput-object p1, p0, Lxy5;->b0:Ljava/lang/String;
+
+    move/from16 p1, p55
+
+    iput-boolean p1, p0, Lxy5;->c0:Z
+
+    move/from16 p1, p56
+
+    iput-boolean p1, p0, Lxy5;->d0:Z
+
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/String;)V
-    .locals 10
+.method public final run(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
+    .locals 54
 
     .line 1
-    iget-object v0, p0, Lxy5;->f:Ljava/lang/StringBuilder;
+    move-object/from16 v0, p0
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    sget-object v1, Lorg/telegram/ui/LaunchActivity;->G1:Ljava/lang/String;
 
     .line 4
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->setLength(I)V
-
     .line 5
+    iget-object v15, v0, Lxy5;->b:Lay0;
+
     .line 6
     .line 7
-    if-eqz p1, :cond_0
+    if-eqz v15, :cond_0
 
     .line 8
     .line 9
-    invoke-virtual {p1}, Ljava/lang/String;->length()I
+    invoke-virtual {v15}, Lay0;->b()V
 
     .line 10
     .line 11
     .line 12
-    move-result v2
-
-    .line 13
-    if-lez v2, :cond_0
-
-    .line 14
-    .line 15
-    const/4 v2, 0x1
-
-    .line 16
-    invoke-virtual {p1, v1, v2}, Ljava/lang/String;->substring(II)Ljava/lang/String;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object p1
-
-    .line 20
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    .line 23
     :cond_0
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->length()I
-
-    .line 24
-    .line 25
-    .line 26
-    move-result p1
-
-    .line 27
-    if-lez p1, :cond_2
-
-    .line 28
-    .line 29
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 30
-    .line 31
-    .line 32
-    move-result-object p1
-
-    .line 33
-    invoke-virtual {p1}, Ljava/lang/String;->toUpperCase()Ljava/lang/String;
-
-    .line 34
-    .line 35
-    .line 36
-    move-result-object v3
-
-    .line 37
-    :try_start_0
-    new-instance v2, Landroid/text/StaticLayout;
-
-    .line 38
-    .line 39
-    iget-object v4, p0, Lxy5;->h:Landroid/text/TextPaint;
-
-    .line 40
-    .line 41
-    const/high16 p1, 0x42c80000    # 100.0f
-
-    .line 42
-    .line 43
-    invoke-static {p1}, Lnl;->M(F)I
-
-    .line 44
-    .line 45
-    .line 46
-    move-result v5
-
-    .line 47
-    sget-object v6, Landroid/text/Layout$Alignment;->ALIGN_NORMAL:Landroid/text/Layout$Alignment;
-
-    .line 48
-    .line 49
-    const/4 v8, 0x0
-
-    .line 50
-    const/4 v9, 0x0
-
-    .line 51
-    const/high16 v7, 0x3f800000    # 1.0f
-
-    .line 52
-    .line 53
-    invoke-direct/range {v2 .. v9}, Landroid/text/StaticLayout;-><init>(Ljava/lang/CharSequence;Landroid/text/TextPaint;ILandroid/text/Layout$Alignment;FFZ)V
-
-    .line 54
-    .line 55
-    .line 56
-    iput-object v2, p0, Lxy5;->b:Landroid/text/StaticLayout;
-
-    .line 57
-    .line 58
-    invoke-virtual {v2}, Landroid/text/StaticLayout;->getLineCount()I
-
-    .line 59
-    .line 60
-    .line 61
-    move-result p1
-
-    .line 62
-    if-lez p1, :cond_1
-
-    .line 63
-    .line 64
-    iget-object p1, p0, Lxy5;->b:Landroid/text/StaticLayout;
-
-    .line 65
-    .line 66
-    invoke-virtual {p1, v1}, Landroid/text/Layout;->getLineLeft(I)F
-
-    .line 67
-    .line 68
-    .line 69
-    move-result p1
-
-    .line 70
-    iput p1, p0, Lxy5;->e:F
-
-    .line 71
-    .line 72
-    iget-object p1, p0, Lxy5;->b:Landroid/text/StaticLayout;
-
-    .line 73
-    .line 74
-    invoke-virtual {p1, v1}, Landroid/text/Layout;->getLineWidth(I)F
-
-    .line 75
-    .line 76
-    .line 77
-    move-result p1
-
-    .line 78
-    iput p1, p0, Lxy5;->c:F
-
-    .line 79
-    .line 80
-    iget-object p1, p0, Lxy5;->b:Landroid/text/StaticLayout;
-
-    .line 81
-    .line 82
-    invoke-virtual {p1, v1}, Landroid/text/Layout;->getLineBottom(I)I
-
-    .line 83
-    .line 84
-    .line 85
-    move-result p1
-
-    .line 86
-    int-to-float p1, p1
-
-    .line 87
-    iput p1, p0, Lxy5;->d:F
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 88
-    .line 89
-    :cond_1
-    return-void
-
-    .line 90
-    :catch_0
-    move-exception v0
-
-    .line 91
-    move-object p0, v0
-
-    .line 92
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
-
-    .line 93
-    .line 94
-    .line 95
-    return-void
-
-    .line 96
-    :cond_2
-    const/4 p1, 0x0
-
-    .line 97
-    iput-object p1, p0, Lxy5;->b:Landroid/text/StaticLayout;
-
-    .line 98
-    .line 99
-    return-void
-.end method
-
-.method public final draw(Landroid/graphics/Canvas;)V
-    .locals 7
-
-    .line 1
-    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->getBounds()Landroid/graphics/Rect;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    if-nez v0, :cond_0
-
-    .line 6
-    .line 7
-    return-void
-
-    .line 8
-    :cond_0
-    iget-boolean v1, p0, Lxy5;->g:Z
-
-    .line 9
-    .line 10
-    if-nez v1, :cond_1
-
-    .line 11
-    .line 12
-    sget v1, Lgkb;->yi:I
+    iget-object v3, v0, Lxy5;->a:Lorg/telegram/ui/LaunchActivity;
 
     .line 13
     .line 14
-    iget-object v2, p0, Lxy5;->j:Lckb;
+    iget v4, v0, Lxy5;->c:I
 
     .line 15
     .line 16
-    invoke-static {v1, v2}, Lgkb;->w0(ILckb;)I
+    iget-boolean v12, v0, Lxy5;->M:Z
 
     .line 17
     .line 18
-    .line 19
-    move-result v1
+    iget-boolean v9, v0, Lxy5;->S:Z
 
+    .line 19
     .line 20
-    sget-object v3, Lxy5;->k:Landroid/graphics/Paint;
+    iget-boolean v10, v0, Lxy5;->T:Z
 
     .line 21
     .line 22
-    invoke-virtual {v3, v1}, Landroid/graphics/Paint;->setColor(I)V
+    iget-boolean v11, v0, Lxy5;->U:Z
 
     .line 23
     .line 24
+    if-eqz p2, :cond_1
+
     .line 25
-    sget v1, Lgkb;->zi:I
-
     .line 26
-    .line 27
-    invoke-static {v1, v2}, Lgkb;->w0(ILckb;)I
+    new-instance v2, Lfz5;
 
+    .line 27
     .line 28
+    iget-object v5, v0, Lxy5;->d:Ljava/lang/String;
+
     .line 29
     .line 30
-    move-result v1
+    iget-object v6, v0, Lxy5;->e:Ljava/lang/String;
 
     .line 31
-    iget-object v2, p0, Lxy5;->h:Landroid/text/TextPaint;
-
     .line 32
-    .line 33
-    invoke-virtual {v2, v1}, Landroid/graphics/Paint;->setColor(I)V
+    iget-object v7, v0, Lxy5;->f:Ljava/lang/String;
 
+    .line 33
     .line 34
+    iget-object v8, v0, Lxy5;->g:Ljava/lang/String;
+
     .line 35
     .line 36
-    iget v1, v0, Landroid/graphics/Rect;->left:I
+    move/from16 v47, v9
 
     .line 37
     .line 38
-    int-to-float v1, v1
+    iget-object v9, v0, Lxy5;->h:Ljava/lang/String;
 
     .line 39
-    iget v2, v0, Landroid/graphics/Rect;->top:I
-
     .line 40
-    .line 41
-    int-to-float v2, v2
+    move/from16 v48, v10
 
+    .line 41
     .line 42
-    iget v4, v0, Landroid/graphics/Rect;->right:I
+    iget-object v10, v0, Lxy5;->i:Ljava/lang/String;
 
     .line 43
     .line 44
-    int-to-float v4, v4
+    move/from16 v49, v11
 
     .line 45
-    iget v5, v0, Landroid/graphics/Rect;->bottom:I
-
     .line 46
-    .line 47
-    int-to-float v5, v5
+    iget-object v11, v0, Lxy5;->j:Ljava/lang/String;
 
+    .line 47
     .line 48
-    iget-object v6, p0, Lxy5;->a:Landroid/graphics/RectF;
+    move/from16 v41, v12
 
     .line 49
     .line 50
-    invoke-virtual {v6, v1, v2, v4, v5}, Landroid/graphics/RectF;->set(FFFF)V
+    iget-object v12, v0, Lxy5;->k:Ljava/lang/String;
 
     .line 51
     .line 52
+    iget-object v13, v0, Lxy5;->l:Ljava/lang/String;
+
     .line 53
-    const/high16 v1, 0x41000000    # 8.0f
-
     .line 54
-    .line 55
-    invoke-static {v1}, Lnl;->M(F)I
+    iget-object v14, v0, Lxy5;->m:Ljava/lang/String;
 
+    .line 55
     .line 56
+    move-object/from16 v40, v15
+
     .line 57
     .line 58
-    move-result v2
+    iget-object v15, v0, Lxy5;->n:Ljava/lang/String;
 
     .line 59
-    int-to-float v2, v2
-
     .line 60
-    invoke-static {v1}, Lnl;->M(F)I
+    iget-object v1, v0, Lxy5;->o:Ljava/lang/String;
 
     .line 61
     .line 62
-    .line 63
-    move-result v1
+    move-object/from16 v16, v1
 
+    .line 63
     .line 64
-    int-to-float v1, v1
+    iget-boolean v1, v0, Lxy5;->p:Z
 
     .line 65
-    invoke-virtual {p1, v6, v2, v1, v3}, Landroid/graphics/Canvas;->drawRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Paint;)V
-
     .line 66
+    move/from16 v17, v1
+
     .line 67
     .line 68
-    :cond_1
-    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
+    iget-object v1, v0, Lxy5;->q:Ljava/lang/Integer;
 
     .line 69
     .line 70
+    move-object/from16 v18, v1
+
     .line 71
-    iget v1, p0, Lxy5;->i:F
-
     .line 72
+    iget-object v1, v0, Lxy5;->r:Ljava/lang/Long;
+
     .line 73
-    const/high16 v2, 0x3f800000    # 1.0f
-
     .line 74
+    move-object/from16 v19, v1
+
     .line 75
-    cmpl-float v2, v1, v2
-
     .line 76
+    iget-object v1, v0, Lxy5;->s:Ljava/lang/Long;
+
     .line 77
-    if-eqz v2, :cond_2
-
     .line 78
-    .line 79
-    invoke-virtual {v0}, Landroid/graphics/Rect;->centerX()I
+    move-object/from16 v20, v1
 
+    .line 79
     .line 80
+    iget-object v1, v0, Lxy5;->t:Ljava/lang/Integer;
+
     .line 81
     .line 82
-    move-result v2
+    move-object/from16 v21, v1
 
     .line 83
-    int-to-float v2, v2
-
     .line 84
-    invoke-virtual {v0}, Landroid/graphics/Rect;->centerY()I
+    iget-object v1, v0, Lxy5;->u:Ljava/lang/String;
 
     .line 85
     .line 86
-    .line 87
-    move-result v3
+    move-object/from16 v22, v1
 
+    .line 87
     .line 88
-    int-to-float v3, v3
+    iget-object v1, v0, Lxy5;->v:Ljava/util/HashMap;
 
     .line 89
-    invoke-virtual {p1, v1, v1, v2, v3}, Landroid/graphics/Canvas;->scale(FFFF)V
-
     .line 90
+    move-object/from16 v23, v1
+
     .line 91
     .line 92
-    :cond_2
-    iget-object v1, p0, Lxy5;->b:Landroid/text/StaticLayout;
+    iget-object v1, v0, Lxy5;->w:Ljava/lang/String;
 
     .line 93
     .line 94
-    if-eqz v1, :cond_3
+    move-object/from16 v24, v1
 
     .line 95
     .line 96
-    invoke-virtual {v0}, Landroid/graphics/Rect;->width()I
+    iget-object v1, v0, Lxy5;->x:Ljava/lang/String;
 
     .line 97
     .line 98
-    .line 99
-    move-result v1
+    move-object/from16 v25, v1
 
+    .line 99
     .line 100
-    iget v2, v0, Landroid/graphics/Rect;->left:I
+    iget-object v1, v0, Lxy5;->y:Ljava/lang/String;
 
     .line 101
     .line 102
-    int-to-float v2, v2
+    move-object/from16 v26, v1
 
     .line 103
-    int-to-float v1, v1
-
     .line 104
-    iget v3, p0, Lxy5;->c:F
+    iget-object v1, v0, Lxy5;->z:Ljava/lang/String;
 
     .line 105
     .line 106
-    const/high16 v4, 0x40000000    # 2.0f
+    move-object/from16 v27, v1
 
     .line 107
     .line 108
-    invoke-static {v1, v3, v4, v2}, Lgc1;->y(FFFF)F
+    iget-object v1, v0, Lxy5;->A:Loqc;
 
     .line 109
     .line 110
-    .line 111
-    move-result v2
+    move-object/from16 v28, v1
 
+    .line 111
     .line 112
-    iget v3, p0, Lxy5;->e:F
+    iget-object v1, v0, Lxy5;->B:Ljava/lang/String;
 
     .line 113
     .line 114
-    sub-float/2addr v2, v3
+    move-object/from16 v29, v1
 
     .line 115
-    iget v0, v0, Landroid/graphics/Rect;->top:I
-
     .line 116
-    .line 117
-    int-to-float v0, v0
+    iget-object v1, v0, Lxy5;->C:Ljava/lang/String;
 
+    .line 117
     .line 118
-    iget v3, p0, Lxy5;->d:F
+    move-object/from16 v30, v1
 
     .line 119
     .line 120
-    invoke-static {v1, v3, v4, v0}, Lgc1;->y(FFFF)F
+    iget-object v1, v0, Lxy5;->D:Ljava/lang/String;
 
     .line 121
     .line 122
-    .line 123
-    move-result v0
+    move-object/from16 v31, v1
 
+    .line 123
     .line 124
-    invoke-virtual {p1, v2, v0}, Landroid/graphics/Canvas;->translate(FF)V
+    iget-object v1, v0, Lxy5;->E:Ljava/lang/String;
 
     .line 125
     .line 126
+    move-object/from16 v32, v1
+
     .line 127
-    iget-object p0, p0, Lxy5;->b:Landroid/text/StaticLayout;
-
     .line 128
-    .line 129
-    invoke-virtual {p0, p1}, Landroid/text/Layout;->draw(Landroid/graphics/Canvas;)V
+    iget-boolean v1, v0, Lxy5;->F:Z
 
+    .line 129
     .line 130
+    move/from16 v33, v1
+
     .line 131
     .line 132
-    :cond_3
-    invoke-virtual {p1}, Landroid/graphics/Canvas;->restore()V
+    iget-object v1, v0, Lxy5;->G:Ljava/lang/String;
 
     .line 133
     .line 134
+    move-object/from16 v34, v1
+
     .line 135
+    .line 136
+    iget-boolean v1, v0, Lxy5;->H:Z
+
+    .line 137
+    .line 138
+    move/from16 v35, v1
+
+    .line 139
+    .line 140
+    iget v1, v0, Lxy5;->I:I
+
+    .line 141
+    .line 142
+    move/from16 v36, v1
+
+    .line 143
+    .line 144
+    iget-object v1, v0, Lxy5;->J:Ljava/lang/String;
+
+    .line 145
+    .line 146
+    move-object/from16 v37, v1
+
+    .line 147
+    .line 148
+    iget-object v1, v0, Lxy5;->K:Ljava/lang/String;
+
+    .line 149
+    .line 150
+    move-object/from16 v38, v1
+
+    .line 151
+    .line 152
+    iget-object v1, v0, Lxy5;->L:Ljava/lang/String;
+
+    .line 153
+    .line 154
+    move-object/from16 v39, v1
+
+    .line 155
+    .line 156
+    iget v1, v0, Lxy5;->N:I
+
+    .line 157
+    .line 158
+    move/from16 v42, v1
+
+    .line 159
+    .line 160
+    iget v1, v0, Lxy5;->O:I
+
+    .line 161
+    .line 162
+    move/from16 v43, v1
+
+    .line 163
+    .line 164
+    iget v1, v0, Lxy5;->P:I
+
+    .line 165
+    .line 166
+    move/from16 v44, v1
+
+    .line 167
+    .line 168
+    iget-boolean v1, v0, Lxy5;->Q:Z
+
+    .line 169
+    .line 170
+    move/from16 v45, v1
+
+    .line 171
+    .line 172
+    iget-object v1, v0, Lxy5;->R:Ljava/lang/String;
+
+    .line 173
+    .line 174
+    move-object/from16 v46, v1
+
+    .line 175
+    .line 176
+    iget-boolean v1, v0, Lxy5;->V:Z
+
+    .line 177
+    .line 178
+    move/from16 v50, v1
+
+    .line 179
+    .line 180
+    iget-boolean v1, v0, Lxy5;->W:Z
+
+    .line 181
+    .line 182
+    move/from16 v51, v1
+
+    .line 183
+    .line 184
+    iget-object v1, v0, Lxy5;->X:Ljava/lang/String;
+
+    .line 185
+    .line 186
+    iget-boolean v0, v0, Lxy5;->Y:Z
+
+    .line 187
+    .line 188
+    move/from16 v53, v0
+
+    .line 189
+    .line 190
+    move-object/from16 v52, v1
+
+    .line 191
+    .line 192
+    invoke-direct/range {v2 .. v53}, Lfz5;-><init>(Lorg/telegram/ui/LaunchActivity;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/Integer;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Integer;Ljava/lang/String;Ljava/util/HashMap;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Loqc;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Lay0;ZIIIZLjava/lang/String;ZZZZZLjava/lang/String;Z)V
+
+    .line 193
+    .line 194
+    .line 195
+    invoke-static {v2}, Lgm;->h3(Ljava/lang/Runnable;)V
+
+    .line 196
+    .line 197
+    .line 198
     return-void
-.end method
 
-.method public final getIntrinsicHeight()I
-    .locals 0
+    .line 199
+    :cond_1
+    move-object/from16 v7, p1
 
-    .line 1
-    const/4 p0, 0x0
+    .line 200
+    .line 201
+    check-cast v7, Lbzc;
 
-    .line 2
-    return p0
-.end method
+    .line 202
+    .line 203
+    new-instance v2, Lgz5;
 
-.method public final getIntrinsicWidth()I
-    .locals 0
+    .line 204
+    .line 205
+    move v5, v4
 
-    .line 1
-    const/4 p0, 0x0
+    .line 206
+    iget-object v4, v0, Lxy5;->Z:Lty5;
 
-    .line 2
-    return p0
-.end method
+    .line 207
+    .line 208
+    iget-object v6, v0, Lxy5;->a0:Lioc;
 
-.method public final getOpacity()I
-    .locals 0
+    .line 209
+    .line 210
+    iget-object v8, v0, Lxy5;->b0:Ljava/lang/String;
 
-    .line 1
-    const/4 p0, -0x2
+    .line 211
+    .line 212
+    iget-boolean v13, v0, Lxy5;->c0:Z
 
-    .line 2
-    return p0
-.end method
+    .line 213
+    .line 214
+    iget-boolean v14, v0, Lxy5;->d0:Z
 
-.method public final setAlpha(I)V
-    .locals 0
+    .line 215
+    .line 216
+    invoke-direct/range {v2 .. v15}, Lgz5;-><init>(Lorg/telegram/ui/LaunchActivity;Lty5;ILioc;Lbzc;Ljava/lang/String;ZZZZZZLay0;)V
 
-    .line 1
-    iget-object p0, p0, Lxy5;->h:Landroid/text/TextPaint;
+    .line 217
+    .line 218
+    .line 219
+    invoke-static {v2}, Lgm;->h3(Ljava/lang/Runnable;)V
 
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1}, Landroid/graphics/Paint;->setAlpha(I)V
-
-    .line 4
-    .line 5
-    .line 6
-    sget-object p0, Lxy5;->k:Landroid/graphics/Paint;
-
-    .line 7
-    .line 8
-    invoke-virtual {p0, p1}, Landroid/graphics/Paint;->setAlpha(I)V
-
-    .line 9
-    .line 10
-    .line 11
-    return-void
-.end method
-
-.method public final setColorFilter(Landroid/graphics/ColorFilter;)V
-    .locals 0
-
-    .line 1
+    .line 220
+    .line 221
+    .line 222
     return-void
 .end method

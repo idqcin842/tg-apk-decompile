@@ -1,23 +1,31 @@
 package p000;
 
-import java.lang.reflect.Method;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class dfe {
-    /* renamed from: a */
-    public static void m5596a(Throwable th, Throwable th2) {
-        th.getClass();
-        th2.getClass();
-        if (th != th2) {
-            Integer num = dr5.f13456a;
-            if (num == null || num.intValue() >= 19) {
-                th.addSuppressed(th2);
+public enum dfe extends mge {
+    public dfe() {
+        super("Rcdata", 2);
+    }
+
+    @Override // p000.mge
+    /* renamed from: c */
+    public final void mo649c(wde wdeVar, qh1 qh1Var) {
+        char m24822i = qh1Var.m24822i();
+        if (m24822i == 0) {
+            wdeVar.m31005m(this);
+            qh1Var.m24815a();
+            wdeVar.m30998f((char) 65533);
+        } else {
+            if (m24822i == '&') {
+                wdeVar.m30993a(mge.f43867d);
                 return;
             }
-            Method method = bd8.f5521a;
-            if (method != null) {
-                method.invoke(th, th2);
+            if (m24822i == '<') {
+                wdeVar.m30993a(mge.f43888s);
+            } else if (m24822i != 65535) {
+                wdeVar.m31000h(qh1Var.m24820g('&', '<', 0));
+            } else {
+                wdeVar.m30999g(new ode());
             }
         }
     }

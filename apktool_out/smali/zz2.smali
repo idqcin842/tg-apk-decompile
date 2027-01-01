@@ -1,85 +1,98 @@
-.class public final Lzz2;
+.class public abstract Lzz2;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-
-# instance fields
-.field public a:[B
-
-.field public b:[B
-
-.field public c:B
-
-.field public d:[I
-
-.field public e:[I
-
-.field public f:I
-
-.field public g:I
-
-.field public h:I
-
-.field public final i:Landroid/media/MediaCodec$CryptoInfo;
-
-.field public final j:Lyz2;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 3
+.method public static a(Ljava/security/Signature;)Landroid/hardware/biometrics/BiometricPrompt$CryptoObject;
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Landroid/hardware/biometrics/BiometricPrompt$CryptoObject;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p0}, Landroid/hardware/biometrics/BiometricPrompt$CryptoObject;-><init>(Ljava/security/Signature;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object v0
+.end method
+
+.method public static b(Ljavax/crypto/Cipher;)Landroid/hardware/biometrics/BiometricPrompt$CryptoObject;
+    .locals 1
+
+    .line 1
+    new-instance v0, Landroid/hardware/biometrics/BiometricPrompt$CryptoObject;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p0}, Landroid/hardware/biometrics/BiometricPrompt$CryptoObject;-><init>(Ljavax/crypto/Cipher;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object v0
+.end method
+
+.method public static c(Ljavax/crypto/Mac;)Landroid/hardware/biometrics/BiometricPrompt$CryptoObject;
+    .locals 1
+
+    .line 1
+    new-instance v0, Landroid/hardware/biometrics/BiometricPrompt$CryptoObject;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p0}, Landroid/hardware/biometrics/BiometricPrompt$CryptoObject;-><init>(Ljavax/crypto/Mac;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object v0
+.end method
+
+.method public static d(Landroid/hardware/biometrics/BiometricPrompt$CryptoObject;)Ljavax/crypto/Cipher;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/hardware/biometrics/BiometricPrompt$CryptoObject;->getCipher()Ljavax/crypto/Cipher;
 
     .line 2
     .line 3
     .line 4
-    new-instance v0, Landroid/media/MediaCodec$CryptoInfo;
+    move-result-object p0
 
     .line 5
-    .line 6
-    invoke-direct {v0}, Landroid/media/MediaCodec$CryptoInfo;-><init>()V
+    return-object p0
+.end method
 
-    .line 7
-    .line 8
-    .line 9
-    iput-object v0, p0, Lzz2;->i:Landroid/media/MediaCodec$CryptoInfo;
+.method public static e(Landroid/hardware/biometrics/BiometricPrompt$CryptoObject;)Ljavax/crypto/Mac;
+    .locals 0
 
-    .line 10
-    .line 11
-    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
+    .line 1
+    invoke-virtual {p0}, Landroid/hardware/biometrics/BiometricPrompt$CryptoObject;->getMac()Ljavax/crypto/Mac;
 
-    .line 12
-    .line 13
-    const/16 v2, 0x18
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
 
-    .line 14
-    .line 15
-    if-lt v1, v2, :cond_0
+    .line 5
+    return-object p0
+.end method
 
-    .line 16
-    .line 17
-    new-instance v1, Lyz2;
+.method public static f(Landroid/hardware/biometrics/BiometricPrompt$CryptoObject;)Ljava/security/Signature;
+    .locals 0
 
-    .line 18
-    .line 19
-    invoke-direct {v1, v0}, Lyz2;-><init>(Landroid/media/MediaCodec$CryptoInfo;)V
+    .line 1
+    invoke-virtual {p0}, Landroid/hardware/biometrics/BiometricPrompt$CryptoObject;->getSignature()Ljava/security/Signature;
 
-    .line 20
-    .line 21
-    .line 22
-    goto :goto_0
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
 
-    .line 23
-    :cond_0
-    const/4 v1, 0x0
-
-    .line 24
-    :goto_0
-    iput-object v1, p0, Lzz2;->j:Lyz2;
-
-    .line 25
-    .line 26
-    return-void
+    .line 5
+    return-object p0
 .end method

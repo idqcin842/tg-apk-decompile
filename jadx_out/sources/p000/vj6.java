@@ -1,25 +1,36 @@
 package p000;
 
-import org.telegram.messenger.MediaController;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class vj6 implements Runnable {
+public final class vj6 {
 
     /* renamed from: a */
-    public final /* synthetic */ MediaController f76209a;
+    public long f79137a;
 
-    public vj6(MediaController mediaController) {
-        this.f76209a = mediaController;
-    }
+    /* renamed from: b */
+    public int f79138b;
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        MediaController mediaController = this.f76209a;
-        w07 w07Var = mediaController.f50107v0;
-        if (w07Var == null) {
-            return;
+    /* renamed from: c */
+    public int f79139c;
+
+    /* renamed from: d */
+    public Object f79140d;
+
+    /* renamed from: a */
+    public final long m30139a() {
+        int i;
+        long j = this.f79137a;
+        if (j == -1 || j == 0) {
+            return -9223372036854775807L;
         }
-        b84.m2447H(w07Var.f78652K1).m2485d0(mediaController.f50107v0.m28940F0(), true, false);
+        xf7 xf7Var = (xf7) this.f79140d;
+        long j2 = j * xf7Var.f85811g;
+        if (this.f79138b != -1 && (i = this.f79139c) != -1) {
+            j2 -= r5 + i;
+        }
+        if (j2 > 0) {
+            return jwe.m13835e0(xf7Var.f85808d, j2 - 1);
+        }
+        return -9223372036854775807L;
     }
 }

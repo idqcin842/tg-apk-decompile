@@ -1,87 +1,100 @@
 package p000;
 
-import java.util.HashMap;
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+import android.animation.ObjectAnimator;
+import android.util.Property;
+import android.view.View;
+import android.widget.ImageView;
+import org.telegram.messenger.web.R;
 import org.telegram.p006ui.Components.ChatAttachAlertPhotoLayout;
-import org.telegram.p006ui.PhotoViewer;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class h22 implements v8c {
+public final class h22 extends AnimatorListenerAdapter {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f25587a = 1;
+    public final /* synthetic */ byte f25167a;
 
     /* renamed from: b */
-    public final /* synthetic */ boolean f25588b;
+    public final /* synthetic */ ChatAttachAlertPhotoLayout f25168b;
 
-    /* renamed from: c */
-    public final /* synthetic */ boolean f25589c;
-
-    /* renamed from: d */
-    public final /* synthetic */ int f25590d;
-
-    /* renamed from: e */
-    public final /* synthetic */ v22 f25591e;
-
-    public /* synthetic */ h22(n22 n22Var, boolean z, boolean z2, int i) {
-        this.f25591e = n22Var;
-        this.f25588b = z;
-        this.f25589c = z2;
-        this.f25590d = i;
+    public /* synthetic */ h22(ChatAttachAlertPhotoLayout chatAttachAlertPhotoLayout, byte b) {
+        this.f25167a = b;
+        this.f25168b = chatAttachAlertPhotoLayout;
     }
 
-    @Override // p000.v8c
-    /* renamed from: a */
-    public final void mo82a(Object obj) {
-        byte b = this.f25587a;
-        v22 v22Var = this.f25591e;
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        byte b = this.f25167a;
+        ChatAttachAlertPhotoLayout chatAttachAlertPhotoLayout = this.f25168b;
         switch (b) {
             case 0:
-                Long l = (Long) obj;
-                qy1 qy1Var = ((p22) v22Var).f55940b.f16819d;
-                if (qy1Var != null) {
-                    qy1Var.f61508M2 = true;
+                ImageView imageView = chatAttachAlertPhotoLayout.f53165G0;
+                t22 t22Var = chatAttachAlertPhotoLayout.f53223h0;
+                imageView.setImageResource((t22Var == null || !t22Var.isFrontface()) ? R.drawable.camera_revert2 : R.drawable.camera_revert1);
+                ObjectAnimator.ofFloat(imageView, (Property<ImageView, Float>) View.SCALE_X, 1.0f).setDuration(100L).start();
+                break;
+            case 1:
+                chatAttachAlertPhotoLayout.f53155B0 = null;
+                break;
+            case 2:
+                chatAttachAlertPhotoLayout.f53160D1.m30257e();
+                chatAttachAlertPhotoLayout.f53245s0 = false;
+                t22 t22Var2 = chatAttachAlertPhotoLayout.f53223h0;
+                if (t22Var2 != null) {
+                    t22Var2.invalidateOutline();
+                    chatAttachAlertPhotoLayout.f53223h0.invalidate();
                 }
-                qy1Var.f61577d3.mo183m0(7, true, this.f25588b, this.f25590d, 0, 0L, qy1Var.m23095w0(), this.f25589c, l.longValue());
-                HashMap hashMap = ChatAttachAlertPhotoLayout.f51413L1;
-                hashMap.clear();
-                ChatAttachAlertPhotoLayout.f51412K1.clear();
-                ChatAttachAlertPhotoLayout.f51414M1.clear();
-                hashMap.clear();
-                PhotoViewer.m19647r0();
-                PhotoViewer.m19647r0().m19650A(PhotoViewer.m19647r0().f52955Q, false);
-                PhotoViewer.m19647r0().f53260v2 = true;
+                if (chatAttachAlertPhotoLayout.f53241q0) {
+                    chatAttachAlertPhotoLayout.f6810d.f48693g3.mo225H();
+                }
+                t22 t22Var3 = chatAttachAlertPhotoLayout.f53223h0;
+                if (t22Var3 != null) {
+                    t22Var3.setSystemUiVisibility(1028);
+                }
+                i22 i22Var = chatAttachAlertPhotoLayout.f53198T;
+                if (i22Var != null) {
+                    i22Var.invalidate();
+                    break;
+                }
                 break;
             default:
-                Long l2 = (Long) obj;
-                PhotoViewer.m19647r0();
-                PhotoViewer.m19647r0().f52945P = false;
-                PhotoViewer.m19647r0().f53260v2 = false;
-                ChatAttachAlertPhotoLayout chatAttachAlertPhotoLayout = ((n22) v22Var).f44199c;
-                qy1 qy1Var2 = chatAttachAlertPhotoLayout.f16819d;
-                qy1Var2.f61649u4 = true;
-                qy1Var2.f61508M2 = true;
-                chatAttachAlertPhotoLayout.m19107p0(false);
-                ky1 ky1Var = qy1Var2.f61577d3;
-                boolean z = this.f25588b;
-                ky1Var.mo183m0(z ? 4 : 8, true, this.f25589c, this.f25590d, 0, 0L, qy1Var2.m23095w0(), z, l2.longValue());
-                ChatAttachAlertPhotoLayout.f51412K1.clear();
-                ChatAttachAlertPhotoLayout.f51414M1.clear();
-                ChatAttachAlertPhotoLayout.f51413L1.clear();
-                chatAttachAlertPhotoLayout.f51453S.mo2207f();
-                chatAttachAlertPhotoLayout.f51441M.mo2207f();
-                qy1Var2.m23040W(true);
-                PhotoViewer.m19647r0();
-                PhotoViewer.m19647r0().m19650A(PhotoViewer.m19647r0().f52955Q, false);
-                PhotoViewer.m19647r0().f53260v2 = true;
+                rpf rpfVar = chatAttachAlertPhotoLayout.f53153A0;
+                chatAttachAlertPhotoLayout.f53160D1.m30257e();
+                chatAttachAlertPhotoLayout.f53174K1 = false;
+                chatAttachAlertPhotoLayout.setAlertKeepScreenOn(false);
+                chatAttachAlertPhotoLayout.setCameraOpenProgress(0.0f);
+                chatAttachAlertPhotoLayout.f53245s0 = false;
+                i22 i22Var2 = chatAttachAlertPhotoLayout.f53198T;
+                if (i22Var2 != null) {
+                    i22Var2.invalidate();
+                }
+                t22 t22Var4 = chatAttachAlertPhotoLayout.f53223h0;
+                if (t22Var4 != null) {
+                    t22Var4.invalidateOutline();
+                    chatAttachAlertPhotoLayout.f53223h0.invalidate();
+                }
+                chatAttachAlertPhotoLayout.f53241q0 = false;
+                C0279ee c0279ee = chatAttachAlertPhotoLayout.f53257y0;
+                if (c0279ee != null) {
+                    c0279ee.setVisibility(8);
+                }
+                if (rpfVar != null) {
+                    rpfVar.setVisibility(8);
+                    rpfVar.setTag(null);
+                }
+                i22 i22Var3 = chatAttachAlertPhotoLayout.f53180N;
+                if (i22Var3 != null) {
+                    i22Var3.setVisibility(8);
+                }
+                t22 t22Var5 = chatAttachAlertPhotoLayout.f53223h0;
+                if (t22Var5 != null) {
+                    t22Var5.setFpsLimit(30);
+                    chatAttachAlertPhotoLayout.f53223h0.setSystemUiVisibility(1024);
+                    break;
+                }
                 break;
         }
-    }
-
-    public /* synthetic */ h22(p22 p22Var, boolean z, int i, boolean z2) {
-        this.f25591e = p22Var;
-        this.f25588b = z;
-        this.f25590d = i;
-        this.f25589c = z2;
     }
 }

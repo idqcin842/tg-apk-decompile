@@ -1,335 +1,133 @@
 .class public final Lw41;
-.super Landroid/widget/FrameLayout;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Lc59;
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final synthetic a:Lo59;
 
-.field public b:I
-
-.field public final synthetic c:Lvk7;
+.field public final synthetic b:Lx41;
 
 
 # direct methods
-.method public constructor <init>(Li51;Landroid/content/Context;)V
-    .locals 1
-
-    const/4 v0, 0x0
-
-    iput-byte v0, p0, Lw41;->a:B
-
-    .line 12
-    iput-object p1, p0, Lw41;->c:Lvk7;
-
-    invoke-direct {p0, p2}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Lvk7;Landroid/content/Context;B)V
+.method public constructor <init>(Lx41;Lo59;)V
     .locals 0
 
     .line 1
-    iput-byte p3, p0, Lw41;->a:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lw41;->c:Lvk7;
-
     .line 4
-    .line 5
-    invoke-direct {p0, p2}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
+    iput-object p1, p0, Lw41;->b:Lx41;
 
+    .line 5
     .line 6
+    iput-object p2, p0, Lw41;->a:Lo59;
+
     .line 7
     .line 8
-    const/4 p1, -0x1
-
-    .line 9
-    iput p1, p0, Lw41;->b:I
-
-    .line 10
-    .line 11
     return-void
 .end method
 
 
 # virtual methods
-.method public final onLayout(ZIIII)V
-    .locals 2
+.method public final f(ILandroid/view/View;)V
+    .locals 3
 
     .line 1
-    iget-byte v0, p0, Lw41;->a:B
+    iget-object v0, p0, Lw41;->b:Lx41;
 
     .line 2
     .line 3
-    iget-object v1, p0, Lw41;->c:Lvk7;
+    iget-object v0, v0, Lx41;->f:Lm51;
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
+    iget-object p0, p0, Lw41;->a:Lo59;
 
     .line 6
     .line 7
-    .line 8
-    invoke-super/range {p0 .. p5}, Landroid/widget/FrameLayout;->onLayout(ZIIII)V
+    invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView;->getAdapter()Ls59;
 
+    .line 8
     .line 9
     .line 10
+    move-result-object v1
+
     .line 11
-    sget-object p1, Lnl;->q:Landroid/graphics/Point;
+    check-cast v1, Ly41;
 
     .line 12
     .line 13
-    iget p2, p1, Landroid/graphics/Point;->x:I
+    iget-object v2, v1, Ly41;->e:Ljava/util/ArrayList;
 
     .line 14
     .line 15
-    iget p1, p1, Landroid/graphics/Point;->y:I
+    invoke-virtual {v2, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     .line 16
     .line 17
-    add-int/2addr p2, p1
-
     .line 18
-    iget p1, p0, Lw41;->b:I
+    move-result-object p1
 
     .line 19
+    check-cast p1, Lf51;
+
     .line 20
-    if-lez p1, :cond_0
-
     .line 21
+    instance-of p2, p2, Lxfa;
+
     .line 22
-    if-eq p1, p2, :cond_0
-
     .line 23
+    if-eqz p2, :cond_0
+
     .line 24
-    const/16 p1, 0x8
-
     .line 25
-    .line 26
-    invoke-virtual {p0, p1}, Lw41;->setVisibility(I)V
+    check-cast v1, Lh51;
 
+    .line 26
     .line 27
+    sget p2, Lm51;->K:I
+
     .line 28
     .line 29
-    check-cast v1, Lf75;
+    invoke-virtual {v0, p1, v1, p0}, Lm51;->c(Lf51;Lh51;Lo59;)V
 
     .line 30
     .line 31
-    const/4 p1, 0x0
-
     .line 32
-    iput-boolean p1, v1, Lf75;->y:Z
+    return-void
 
     .line 33
-    .line 34
-    invoke-virtual {v1}, Lf75;->a()V
+    :cond_0
+    iget-object p0, v0, Lm51;->J:Lb51;
 
+    .line 34
     .line 35
+    if-eqz p0, :cond_1
+
     .line 36
     .line 37
-    :cond_0
-    iput p2, p0, Lw41;->b:I
+    iget-object p2, p1, Lf51;->c:Li41;
 
     .line 38
     .line 39
-    return-void
+    iget-object p1, p1, Lf51;->d:Ls41;
 
     .line 40
-    :pswitch_0
-    invoke-super/range {p0 .. p5}, Landroid/widget/FrameLayout;->onLayout(ZIIII)V
-
     .line 41
+    const/4 v0, 0x0
+
     .line 42
+    invoke-interface {p0, p2, p1, v0}, Lb51;->l(Li41;Ls41;Z)V
+
     .line 43
-    sub-int/2addr p5, p3
-
     .line 44
-    iget p1, p0, Lw41;->b:I
-
     .line 45
-    .line 46
-    const/4 p2, -0x1
-
-    .line 47
-    if-eq p1, p2, :cond_1
-
-    .line 48
-    .line 49
-    sub-int/2addr p1, p5
-
-    .line 50
-    invoke-static {p1}, Ljava/lang/Math;->abs(I)I
-
-    .line 51
-    .line 52
-    .line 53
-    move-result p1
-
-    .line 54
-    const/high16 p2, 0x41a00000    # 20.0f
-
-    .line 55
-    .line 56
-    invoke-static {p2}, Lnl;->M(F)I
-
-    .line 57
-    .line 58
-    .line 59
-    move-result p2
-
-    .line 60
-    if-le p1, p2, :cond_1
-
-    .line 61
-    .line 62
-    check-cast v1, Lab2;
-
-    .line 63
-    .line 64
-    iget-object p1, v1, Lab2;->b:Lsu;
-
-    .line 65
-    .line 66
-    iget p2, v1, Lab2;->W:I
-
-    .line 67
-    .line 68
-    add-int/lit8 p2, p2, -0x1
-
-    .line 69
-    .line 70
-    invoke-virtual {p1, p2}, Landroidx/recyclerview/widget/RecyclerView;->C0(I)V
-
-    .line 71
-    .line 72
-    .line 73
     :cond_1
-    iput p5, p0, Lw41;->b:I
-
-    .line 74
-    .line 75
     return-void
-
-    .line 76
-    :pswitch_1
-    invoke-super/range {p0 .. p5}, Landroid/widget/FrameLayout;->onLayout(ZIIII)V
-
-    .line 77
-    .line 78
-    .line 79
-    invoke-virtual {p0}, Landroid/view/View;->getMeasuredHeight()I
-
-    .line 80
-    .line 81
-    .line 82
-    move-result p1
-
-    .line 83
-    invoke-virtual {p0}, Landroid/view/View;->getMeasuredWidth()I
-
-    .line 84
-    .line 85
-    .line 86
-    move-result p2
-
-    .line 87
-    add-int/2addr p2, p1
-
-    .line 88
-    shl-int/lit8 p2, p2, 0x10
-
-    .line 89
-    .line 90
-    iget p1, p0, Lw41;->b:I
-
-    .line 91
-    .line 92
-    if-eq p1, p2, :cond_2
-
-    .line 93
-    .line 94
-    iput p2, p0, Lw41;->b:I
-
-    .line 95
-    .line 96
-    check-cast v1, Li51;
-
-    .line 97
-    .line 98
-    iget-object p0, v1, Li51;->M:Ltr;
-
-    .line 99
-    .line 100
-    invoke-virtual {p0}, Lm49;->f()V
-
-    .line 101
-    .line 102
-    .line 103
-    :cond_2
-    return-void
-
-    .line 104
-    nop
-
-    .line 105
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final setVisibility(I)V
-    .locals 1
-
-    .line 1
-    iget-byte v0, p0, Lw41;->a:B
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0, p1}, Landroid/view/View;->setVisibility(I)V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-
-    .line 10
-    :pswitch_0
-    invoke-super {p0, p1}, Landroid/widget/FrameLayout;->setVisibility(I)V
-
-    .line 11
-    .line 12
-    .line 13
-    const/16 v0, 0x8
-
-    .line 14
-    .line 15
-    if-ne p1, v0, :cond_0
-
-    .line 16
-    .line 17
-    const/4 p1, -0x1
-
-    .line 18
-    iput p1, p0, Lw41;->b:I
-
-    .line 19
-    .line 20
-    :cond_0
-    return-void
-
-    .line 21
-    :pswitch_data_0
-    .packed-switch 0x2
-        :pswitch_0
-    .end packed-switch
 .end method

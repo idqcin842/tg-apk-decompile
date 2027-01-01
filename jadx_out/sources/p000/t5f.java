@@ -1,61 +1,113 @@
 package p000;
 
-import android.util.Log;
-import com.google.android.gms.common.api.Status;
+import android.app.Activity;
+import android.graphics.Canvas;
+import android.graphics.Path;
+import android.graphics.RectF;
+import android.os.Build;
+import android.view.KeyEvent;
+import org.telegram.messenger.voip.OrientationHelper;
+import org.telegram.messenger.voip.VoIPService;
+import org.telegram.messenger.voip.VoIPServiceState;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class t5f {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class t5f extends d8f {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f69484a;
+    /* renamed from: s */
+    private final Path f71295s;
 
-    /* renamed from: b */
-    public final /* synthetic */ zp6 f69485b;
+    /* renamed from: w */
+    public final RectF f71296w;
 
-    public /* synthetic */ t5f(zp6 zp6Var, byte b) {
-        this.f69484a = b;
-        this.f69485b = zp6Var;
+    /* renamed from: x */
+    public C1803zp f71297x;
+
+    /* renamed from: y */
+    public final /* synthetic */ y5f f71298y;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public t5f(Activity activity, boolean z, y5f y5fVar) {
+        super(activity);
+        this.f71298y = y5fVar;
+        this.f11447c = new C1653vo((int[]) null);
+        this.f11445a = activity;
+        setSystemUiVisibility(1792);
+        AbstractC0361gm.m8918j2(activity);
+        OrientationHelper.cameraRotationDisabled = true;
+        if (!z) {
+            this.f11449e = true;
+        }
+        this.f71295s = new Path();
+        this.f71296w = new RectF();
     }
 
-    /* renamed from: a */
-    public final void m25553a(jb9 jb9Var) {
-        byte b = this.f69484a;
-        zp6 zp6Var = this.f69485b;
-        vdd vddVar = (vdd) jb9Var;
-        switch (b) {
-            case 0:
-                Status mo4409a = vddVar.mo4409a();
-                int i = mo4409a.f9533a;
-                if (i != 0) {
-                    la6 la6Var = zp6Var.f91095a;
-                    Log.w(la6Var.f38911a, la6Var.m14719d("Error fetching queue item ids, statusCode=" + i + ", statusMessage=" + mo4409a.f9534b, new Object[0]));
-                }
-                zp6Var.f91106l = null;
-                if (!zp6Var.f91102h.isEmpty()) {
-                    f69 f69Var = zp6Var.f91103i;
-                    ds3 ds3Var = zp6Var.f91104j;
-                    f69Var.removeCallbacks(ds3Var);
-                    f69Var.postDelayed(ds3Var, 500L);
-                    break;
-                }
-                break;
-            default:
-                Status mo4409a2 = vddVar.mo4409a();
-                int i2 = mo4409a2.f9533a;
-                if (i2 != 0) {
-                    la6 la6Var2 = zp6Var.f91095a;
-                    Log.w(la6Var2.f38911a, la6Var2.m14719d("Error fetching queue items, statusCode=" + i2 + ", statusMessage=" + mo4409a2.f9534b, new Object[0]));
-                }
-                zp6Var.f91105k = null;
-                if (!zp6Var.f91102h.isEmpty()) {
-                    f69 f69Var2 = zp6Var.f91103i;
-                    ds3 ds3Var2 = zp6Var.f91104j;
-                    f69Var2.removeCallbacks(ds3Var2);
-                    f69Var2.postDelayed(ds3Var2, 500L);
-                    break;
-                }
-                break;
+    @Override // android.view.ViewGroup, android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        y5f y5fVar = this.f71298y;
+        if (!y5fVar.f88441H0 || getAlpha() == 0.0f) {
+            super.dispatchDraw(canvas);
+            return;
         }
+        float scaleX = y5fVar.f88496g0.getScaleX() * y5fVar.f88496g0.getWidth();
+        float scaleY = y5fVar.f88496g0.getScaleY() * y5fVar.f88496g0.getHeight();
+        float x = y5fVar.f88496g0.getX() + ((y5fVar.f88496g0.getWidth() - scaleX) / 2.0f);
+        float y = y5fVar.f88496g0.getY() + ((y5fVar.f88496g0.getHeight() - scaleY) / 2.0f);
+        canvas.save();
+        this.f71295s.rewind();
+        RectF rectF = this.f71296w;
+        rectF.set(x, y, scaleX + x, scaleY + y);
+        float m8796M = AbstractC0361gm.m8796M(4.0f);
+        this.f71295s.addRoundRect(rectF, m8796M, m8796M, Path.Direction.CW);
+        this.f71295s.close();
+        canvas.clipPath(this.f71295s);
+        super.dispatchDraw(canvas);
+        canvas.restore();
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public final boolean dispatchKeyEvent(KeyEvent keyEvent) {
+        VoIPServiceState sharedState;
+        y5f y5fVar = this.f71298y;
+        if (y5fVar.f88445J0 || y5fVar.f88441H0) {
+            return false;
+        }
+        int keyCode = keyEvent.getKeyCode();
+        if (keyCode == 4 && keyEvent.getAction() == 1) {
+            y5fVar.m32645g();
+            return true;
+        }
+        if ((keyCode != 25 && keyCode != 24) || y5fVar.f88521s0 != 15 || (sharedState = VoIPService.getSharedState()) == null) {
+            return super.dispatchKeyEvent(keyEvent);
+        }
+        sharedState.stopRinging();
+        return true;
+    }
+
+    @Override // android.view.View
+    public final void draw(Canvas canvas) {
+        if (this.f71298y.f88515o1) {
+            return;
+        }
+        super.draw(canvas);
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public final void onAttachedToWindow() {
+        super.onAttachedToWindow();
+        if (Build.VERSION.SDK_INT < 33 || this.f71297x != null) {
+            return;
+        }
+        this.f71297x = AbstractC1483r4.m25293m(this, new l5f(this.f71298y, (byte) 14));
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public final void onDetachedFromWindow() {
+        C1803zp c1803zp;
+        if (Build.VERSION.SDK_INT >= 33 && (c1803zp = this.f71297x) != null) {
+            AbstractC1483r4.m25296p(this, c1803zp);
+            this.f71297x = null;
+        }
+        super.onDetachedFromWindow();
     }
 }

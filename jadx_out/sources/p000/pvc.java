@@ -1,38 +1,35 @@
 package p000;
 
-import java.util.LinkedHashMap;
-import java.util.Map;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public class pvc {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class pvc extends TLObject {
+    public ArrayList<kjb> chats;
+    public ArrayList<u6c> missing_peers;
+    public ArrayList<ioc> users;
 
-    /* renamed from: a */
-    public final String f58121a;
-
-    /* renamed from: b */
-    public final LinkedHashMap f58122b;
-
-    public pvc(String str) {
-        if (!gve.m9873a(str)) {
-            ix5.m12226k("'name' is not a valid token.");
-            throw null;
-        }
-        this.f58121a = str;
-        this.f58122b = new LinkedHashMap();
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "chatlists.chatlistUpdates";
     }
 
-    public final String toString() {
-        StringBuilder sb = new StringBuilder(this.f58121a);
-        for (Map.Entry entry : this.f58122b.entrySet()) {
-            sb.append("; ");
-            sb.append((String) entry.getKey());
-            String str = (String) entry.getValue();
-            if (str != null && str.length() != 0) {
-                sb.append("=");
-                sb.append(str);
-            }
-        }
-        return sb.toString();
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.missing_peers = Vector.deserialize(inputSerializedData, new ax6((byte) 9), z);
+        this.chats = Vector.deserialize(inputSerializedData, new wod((byte) 24), z);
+        this.users = Vector.deserialize(inputSerializedData, new wod((byte) 17), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1816295539);
+        Vector.serialize(outputSerializedData, this.missing_peers);
+        Vector.serialize(outputSerializedData, this.chats);
+        Vector.serialize(outputSerializedData, this.users);
     }
 }

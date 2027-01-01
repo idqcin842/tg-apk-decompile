@@ -1,25 +1,17 @@
 package p000;
 
-import java.util.ArrayList;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class gn9 implements io9 {
+public enum gn9 {
+    FPS_30(30),
+    FPS_60(60);
+
 
     /* renamed from: a */
-    public final /* synthetic */ in9 f24532a;
+    public final byte f23237a;
 
-    public gn9(in9 in9Var) {
-        this.f24532a = in9Var;
-    }
-
-    @Override // p000.io9
-    public final void onRejoinRequested() {
-        AbstractC1097nl.m16739e3(new i19(this, (byte) 25));
-    }
-
-    @Override // p000.io9
-    public final void onStreamChannels(ArrayList arrayList) {
-        AbstractC1097nl.m16739e3(new vb9(this, arrayList, (byte) 21));
+    /* JADX WARN: Multi-variable type inference failed */
+    gn9(int i) {
+        this.f23237a = i;
     }
 }

@@ -1,9 +1,9 @@
 package org.telegram.tgnet;
 
 import org.telegram.tgnet.Vector;
-import p000.lod;
+import p000.dfg;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class TLObject {
     public static final int FLAG_0 = 1;
@@ -47,9 +47,9 @@ public class TLObject {
     public boolean disableFree = false;
     public int networkType;
 
-    public static <T extends TLObject> T TLdeserialize(Class<T> cls, T t, InputSerializedData inputSerializedData, int i, boolean z) {
+    public static <T extends TLObject> T TLdeserialize(String str, T t, InputSerializedData inputSerializedData, int i, boolean z) {
         if (t == null) {
-            TLParseException.doThrowOrLog(inputSerializedData, cls.getName(), i, z);
+            TLParseException.doThrowOrLog(inputSerializedData, str, i, z);
             return null;
         }
         t.readParams(inputSerializedData, z);
@@ -67,15 +67,15 @@ public class TLObject {
     }
 
     public static boolean hasFlag(int i, int i2) {
-        return lod.m15046a(i, i2);
+        return dfg.m4862a(i, i2);
     }
 
     public static int setFlag(int i, int i2, boolean z) {
-        return lod.m15047b(i, i2, z);
+        return dfg.m4863b(i, i2, z);
     }
 
-    public TLObject deserializeResponse(InputSerializedData inputSerializedData, int i, boolean z) {
-        return null;
+    public String getName() {
+        return getClass().getSimpleName();
     }
 
     public int getObjectSize() {
@@ -84,6 +84,10 @@ public class TLObject {
         nativeByteBuffer.rewind();
         serializeToStream(threadLocal.get());
         return nativeByteBuffer.length();
+    }
+
+    public static <T extends TLObject> T TLdeserialize(Class<T> cls, T t, InputSerializedData inputSerializedData, int i, boolean z) {
+        return (T) TLdeserialize(cls.getName(), t, inputSerializedData, i, z);
     }
 
     public void freeResources() {

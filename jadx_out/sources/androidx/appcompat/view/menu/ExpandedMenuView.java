@@ -7,46 +7,46 @@ import android.util.AttributeSet;
 import android.view.View;
 import android.widget.AdapterView;
 import android.widget.ListView;
-import p000.dz6;
-import p000.efb;
-import p000.fy6;
-import p000.gy6;
-import p000.ky6;
+import p000.r07;
+import p000.tz6;
+import p000.uz6;
+import p000.yz6;
+import p000.zl8;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class ExpandedMenuView extends ListView implements fy6, dz6, AdapterView.OnItemClickListener {
+public final class ExpandedMenuView extends ListView implements tz6, r07, AdapterView.OnItemClickListener {
 
     /* renamed from: b */
-    public static final int[] f2530b = {R.attr.background, R.attr.divider};
+    public static final int[] f2206b = {R.attr.background, R.attr.divider};
 
     /* renamed from: a */
-    public gy6 f2531a;
+    public uz6 f2207a;
 
     public ExpandedMenuView(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
         setOnItemClickListener(this);
-        efb m6529s = efb.m6529s(context, attributeSet, f2530b, R.attr.listViewStyle);
-        TypedArray typedArray = (TypedArray) m6529s.f15401c;
+        zl8 m34128H = zl8.m34128H(context, attributeSet, f2206b, R.attr.listViewStyle);
+        TypedArray typedArray = (TypedArray) m34128H.f93639c;
         if (typedArray.hasValue(0)) {
-            setBackgroundDrawable(m6529s.m6535m(0));
+            setBackgroundDrawable(m34128H.m34144y(0));
         }
         if (typedArray.hasValue(1)) {
-            setDivider(m6529s.m6535m(1));
+            setDivider(m34128H.m34144y(1));
         }
-        m6529s.m6541u();
+        m34128H.m34140M();
     }
 
-    @Override // p000.fy6
+    @Override // p000.tz6
     /* renamed from: a */
-    public final boolean mo1311a(ky6 ky6Var) {
-        return this.f2531a.m9942q(ky6Var, null, 0);
+    public final boolean mo1046a(yz6 yz6Var) {
+        return this.f2207a.m29507q(yz6Var, null, 0);
     }
 
-    @Override // p000.dz6
+    @Override // p000.r07
     /* renamed from: b */
-    public final void mo1312b(gy6 gy6Var) {
-        this.f2531a = gy6Var;
+    public final void mo1047b(uz6 uz6Var) {
+        this.f2207a = uz6Var;
     }
 
     public int getWindowAnimations() {
@@ -61,6 +61,6 @@ public final class ExpandedMenuView extends ListView implements fy6, dz6, Adapte
 
     @Override // android.widget.AdapterView.OnItemClickListener
     public final void onItemClick(AdapterView adapterView, View view, int i, long j) {
-        mo1311a((ky6) getAdapter().getItem(i));
+        mo1046a((yz6) getAdapter().getItem(i));
     }
 }

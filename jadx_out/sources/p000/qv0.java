@@ -1,393 +1,297 @@
 package p000;
 
-import java.io.File;
-import java.io.RandomAccessFile;
-import java.nio.ByteBuffer;
-import org.xmlpull.v1.XmlPullParserException;
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+import android.view.View;
+import android.view.ViewGroup;
+import java.util.ArrayList;
+import org.telegram.p006ui.Components.C1258s;
+import org.telegram.p006ui.Components.ChatAttachAlertPhotoLayout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class qv0 {
-
-    /* renamed from: a */
-    public long f61232a;
-
-    /* renamed from: b */
-    public long f61233b;
-
-    public qv0() {
-        this.f61232a = -9223372036854775807L;
-        this.f61233b = -9223372036854775807L;
-    }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class qv0 extends AnimatorListenerAdapter {
 
     /* renamed from: a */
-    public static boolean m22947a(int i) {
-        return i == 0 || i == 4 || i == 8;
-    }
+    public final /* synthetic */ byte f64003a;
 
-    /* JADX WARN: Code restructure failed: missing block: B:123:0x009e, code lost:
-    
-        r23 = r10;
-        r25 = 8;
-        r19 = null;
-        r20 = 0;
-     */
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Removed duplicated region for block: B:45:0x00e2 A[ADDED_TO_REGION] */
-    /* JADX WARN: Removed duplicated region for block: B:49:0x00ed  */
-    /* JADX WARN: Removed duplicated region for block: B:64:0x0110  */
-    /* JADX WARN: Removed duplicated region for block: B:71:0x012a  */
-    /* JADX WARN: Removed duplicated region for block: B:85:0x013f  */
-    /* JADX WARN: Removed duplicated region for block: B:91:0x00d1 A[EXC_TOP_SPLITTER, SYNTHETIC] */
     /* renamed from: b */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public static qv0 m22948b(File file) {
-        long j;
-        long j2;
-        long j3;
-        qv0 qv0Var;
-        long j4;
-        long j5;
-        String str;
-        je2 je2Var;
-        long j6;
-        RandomAccessFile randomAccessFile;
-        n69 n69Var;
-        int i;
-        int i2;
-        long length = file.length();
-        RandomAccessFile randomAccessFile2 = new RandomAccessFile(file, "r");
-        int i3 = 0;
-        long j7 = 0;
-        ByteBuffer byteBuffer = null;
-        while (true) {
-            if (i3 >= 64 || j7 + 8 > length) {
+    public final /* synthetic */ Object f64004b;
+
+    public /* synthetic */ qv0(Object obj, byte b) {
+        this.f64003a = b;
+        this.f64004b = obj;
+    }
+
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationCancel(Animator animator) {
+        switch (this.f64003a) {
+            case 20:
+                ((m22) this.f64004b).f42233a.f53221g0 = null;
                 break;
-            }
-            try {
-                randomAccessFile2.seek(j7);
-                qv0Var = null;
-                j4 = 0;
-                long readInt = randomAccessFile2.readInt() & 4294967295L;
-                int readInt2 = randomAccessFile2.readInt();
-                if (readInt != 1) {
-                    if (readInt == 0) {
-                        readInt = length - j7;
-                    }
-                    i2 = 8;
-                } else {
-                    if (16 + j7 > length) {
-                        j2 = j7;
-                        break;
-                    }
-                    readInt = randomAccessFile2.readLong();
-                    i2 = 16;
+            default:
+                super.onAnimationCancel(animator);
+                break;
+        }
+    }
+
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        byte b = this.f64003a;
+        Object obj = this.f64004b;
+        switch (b) {
+            case 0:
+                vv0 vv0Var = (vv0) obj;
+                mv0 mv0Var = vv0Var.f79958a;
+                if (mv0Var != null) {
+                    mv0Var.f45087b = true;
+                    mv0Var.invalidate();
                 }
-                if (j7 == 0 && readInt2 != 1718909296) {
+                vv0Var.f79963c0 = vv0Var.f79961b0 ? 1.0f : 0.0f;
+                vv0Var.invalidate();
+                if (!vv0Var.f79961b0) {
+                    vv0Var.f79956V.clear();
                     break;
                 }
-                j2 = j7;
-                long j8 = i2;
-                if (readInt < j8 || readInt > length - j2) {
+                break;
+            case 1:
+            default:
+                super.onAnimationEnd(animator);
+                break;
+            case 2:
+                ((x71) obj).f85099x = null;
+                break;
+            case 3:
+                a91 a91Var = ((v81) obj).f77926k0;
+                if (a91Var.f820j0 == animator) {
+                    a91Var.f820j0 = null;
+                    a91Var.f814f.getEditText().setScrollY(a91Var.f815f0);
                     break;
                 }
-                if (readInt2 == 1835365473 && byteBuffer == null) {
-                    j3 = 8;
-                    long j9 = readInt - j8;
-                    if (j9 <= 1048576) {
-                        byte[] bArr = new byte[(int) j9];
-                        randomAccessFile2.readFully(bArr);
-                        byteBuffer = ByteBuffer.wrap(bArr);
-                        j7 = j2 + readInt;
-                        i3++;
+                break;
+            case 4:
+                gd1 gd1Var = (gd1) ((C1702x) obj).f84326b;
+                if (animator.equals(gd1Var.f21971V)) {
+                    gd1Var.f21971V = null;
+                    break;
+                }
+                break;
+            case 5:
+                gd1 gd1Var2 = (gd1) obj;
+                if (animator.equals(gd1Var2.f21971V)) {
+                    gd1Var2.f21971V = null;
+                    break;
+                }
+                break;
+            case 6:
+                ((de1) obj).f11887L.setVisibility(8);
+                break;
+            case 7:
+                gf1 gf1Var = (gf1) obj;
+                qe1 qe1Var = gf1Var.f22246q0;
+                if (qe1Var != null) {
+                    if (qe1Var.getParent() != null) {
+                        ((ViewGroup) gf1Var.f22246q0.getParent()).removeView(gf1Var.f22246q0);
                     }
-                } else {
-                    j3 = 8;
+                    gf1Var.f22246q0 = null;
                 }
-                if (readInt2 != 1836086884) {
-                    j7 = j2 + readInt;
-                    i3++;
-                } else if (readInt > j8) {
-                    j5 = j2 + j8;
+                gf1Var.f22250s0 = null;
+                super.onAnimationEnd(animator);
+                break;
+            case 8:
+                im1 im1Var = (im1) obj;
+                if (im1Var.f30792a) {
+                    im1Var.f30795d.setTranslationY(0.0f);
                 }
-            } finally {
-            }
+                if (im1Var.f30793b) {
+                    im1Var.f30796e.setTranslationY(0.0f);
+                }
+                if (im1Var.f30797f) {
+                    im1Var.f30798h.setTranslationY(0.0f);
+                }
+                mc0 mc0Var = im1Var.f30794c;
+                if (mc0Var != null) {
+                    mc0Var.setTranslationY(0.0f);
+                }
+                im1Var.f30799n.f60484a3[1] = null;
+                break;
+            case 9:
+                jo1 jo1Var = (jo1) obj;
+                jo1Var.setAnimatedTop(0);
+                View view = jo1Var.f53063y2;
+                if (view != null && view.getVisibility() == 0) {
+                    jo1Var.f53063y2.setTranslationY(((1.0f - jo1Var.getTopViewEnterProgress()) * jo1Var.f53063y2.getLayoutParams().height) + jo1Var.f52671L2);
+                }
+                jo1Var.f34815D9.f60417V9 = null;
+                break;
+            case 10:
+                aq1 aq1Var = (aq1) ((C1523s5) obj).f68290c;
+                C1258s c1258s = aq1Var.f2985c.f9600U.f60773u3;
+                if (c1258s != null) {
+                    c1258s.setIsMessageTransition(false);
+                    aq1Var.f2985c.f9600U.f60773u3.m20305v();
+                    aq1Var.f2985c.f9600U.f60773u3.setVisibility(4);
+                    break;
+                }
+                break;
+            case 11:
+                aq1 aq1Var2 = (aq1) obj;
+                cq1 cq1Var = aq1Var2.f2985c;
+                ArrayList arrayList = cq1Var.f9600U.f60249K6;
+                g92 g92Var = aq1Var2.f2984b;
+                arrayList.remove(g92Var);
+                View view2 = cq1Var.f9600U.fragmentView;
+                if (view2 != null) {
+                    view2.invalidate();
+                    cq1Var.f9600U.f60155E0.invalidate();
+                }
+                g92Var.setAlpha(1.0f);
+                g92Var.getTransitionParams().f46391y0 = false;
+                break;
+            case 12:
+                rt1 rt1Var = (rt1) obj;
+                rt1Var.setAlpha(1.0f);
+                rt1Var.setScaleX(1.0f);
+                rt1Var.setScaleY(1.0f);
+                break;
+            case 13:
+                ((pu1) obj).f61048f.f52871f0.setVisibility(8);
+                break;
+            case 14:
+                ((wv1) obj).f84015j0 = 1.0f;
+                break;
+            case 15:
+                ((ny1) ((ox1) obj).f57382d).f48562D0.setVisibility(8);
+                break;
+            case 16:
+                ((qx1) obj).f64092d.f48567E0.setVisibility(8);
+                break;
+            case 17:
+                ((hz1) obj).f28572W.setVisibility(8);
+                break;
+            case 18:
+                super.onAnimationEnd(animator);
+                t02 t02Var = (t02) obj;
+                t02Var.f70818O.setVisibility(8);
+                t02Var.m2944o();
+                t02Var.f70816M = (byte) 0;
+                h02 h02Var = t02Var.f70817N;
+                h02Var.setAlpha(1.0f);
+                h02Var.setScaleX(1.0f);
+                h02Var.setScaleY(1.0f);
+                h02Var.setTranslationX(0.0f);
+                h02Var.invalidate();
+                break;
+            case 19:
+                t02 t02Var2 = ((s02) obj).f67773b0;
+                if (t02Var2.f70826W.getTag() == null) {
+                    t02Var2.f70826W.setVisibility(4);
+                }
+                t02Var2.f70827a0 = null;
+                break;
+            case 20:
+                ChatAttachAlertPhotoLayout chatAttachAlertPhotoLayout = ((m22) obj).f42233a;
+                if (animator.equals(chatAttachAlertPhotoLayout.f53221g0)) {
+                    chatAttachAlertPhotoLayout.f53243r0 = true;
+                    chatAttachAlertPhotoLayout.f53221g0 = null;
+                    break;
+                }
+                break;
+            case 21:
+                f32 f32Var = (f32) obj;
+                g32 g32Var = f32Var.f17089T;
+                g32Var.f19954b0 = null;
+                g32Var.f19955c0 = false;
+                f32Var.invalidate();
+                break;
+            case 22:
+                d32 d32Var = (d32) obj;
+                d32Var.f10547b.f23117R = true;
+                d32Var.f10545O.f14206z.invalidate();
+                break;
+            case 23:
+                z42 z42Var = (z42) obj;
+                if (z42Var.f92267f0 == animator) {
+                    z42Var.f92267f0 = null;
+                    z42Var.f92265d0 = false;
+                    z42Var.setListTopProgress(1.0f);
+                    break;
+                }
+                break;
+            case 24:
+                ((d62) obj).f10981w.setVisibility(4);
+                break;
+            case 25:
+                b27 b27Var = (b27) obj;
+                b27Var.f4021j = false;
+                b27Var.f4020i = false;
+                break;
+            case 26:
+                oa2 oa2Var = (oa2) obj;
+                oa2Var.f49907P = 0.0f;
+                oa2Var.f49906O = 1.0f;
+                un1 un1Var = oa2Var.f49927e0;
+                if (un1Var != null) {
+                    un1Var.invalidate();
+                }
+                oa2Var.f49915X.invalidate();
+                fl1 fl1Var = oa2Var.f49923c0;
+                if (fl1Var != null) {
+                    fl1Var.run();
+                    oa2Var.f49923c0 = null;
+                    break;
+                }
+                break;
+            case 27:
+                kb2 kb2Var = (kb2) obj;
+                kb2Var.setVisibility(8);
+                jb2 jb2Var = kb2Var.f36955b;
+                if (jb2Var != null) {
+                    kb2Var.removeView(jb2Var);
+                    kb2Var.f36955b = null;
+                }
+                kb2Var.f36958e = null;
+                break;
+            case 28:
+                ac2 ac2Var = (ac2) obj;
+                uae uaeVar = ac2Var.f1136J1;
+                if (uaeVar != null) {
+                    if (uaeVar.getParent() != null) {
+                        ((ViewGroup) ac2Var.f1136J1.getParent()).removeView(ac2Var.f1136J1);
+                    }
+                    ac2Var.f1136J1 = null;
+                }
+                ac2Var.f1138L1 = null;
+                super.onAnimationEnd(animator);
+                break;
+            case 29:
+                uae uaeVar2 = (uae) obj;
+                uaeVar2.f75028c = null;
+                uaeVar2.f75026a.setShader(null);
+                uaeVar2.f75033n = null;
+                uaeVar2.f75034r = null;
+                uaeVar2.setImageDrawable(null);
+                AbstractC0361gm.m8764F2(uaeVar2);
+                break;
         }
-        j3 = 8;
-        j5 = -1;
-        if (j2 != j4) {
-            if (byteBuffer != null) {
-                try {
-                    str = m22950d(randomAccessFile2, byteBuffer, length);
-                } catch (Exception e) {
-                    f84.m7252g(e);
-                }
-                randomAccessFile2.close();
-                if (str != 0) {
-                    try {
-                        je2Var = ned.m16320a(str);
-                    } catch (NumberFormatException | XmlPullParserException | vv7 unused) {
-                        pbd.m21635f("MotionPhotoXmpParser", "Ignoring unexpected XMP metadata");
-                    }
-                    if (j5 <= j4 && je2Var != 0) {
-                        n69Var = (n69) je2Var.f33881c;
-                        for (i = 0; i < n69Var.f44577d; i++) {
-                            od7 od7Var = (od7) n69Var.get(i);
-                            if ("MotionPhoto".equalsIgnoreCase(od7Var.f48688b)) {
-                                long j10 = od7Var.f48689c;
-                                if (j10 > j4 && j10 < length) {
-                                    j5 = length - j10;
-                                }
-                            }
-                        }
-                    }
-                    if (j5 > j4 && j5 + j3 <= length) {
-                        randomAccessFile = new RandomAccessFile(file, "r");
-                        try {
-                            randomAccessFile.seek(4 + j5);
-                            j = randomAccessFile.readInt() == 1718909296 ? j5 : -1L;
-                            randomAccessFile.close();
-                        } finally {
-                        }
-                    }
-                    long j11 = j;
-                    if (je2Var != 0) {
-                        long j12 = je2Var.f33880b;
-                        if (j12 >= j4) {
-                            j6 = j12;
-                            return new qv0(j11, j6);
-                        }
-                    }
-                    j6 = j4;
-                    return new qv0(j11, j6);
-                }
-                je2Var = qv0Var;
-                if (j5 <= j4) {
-                    n69Var = (n69) je2Var.f33881c;
-                    while (i < n69Var.f44577d) {
-                    }
-                }
-                if (j5 > j4) {
-                    randomAccessFile = new RandomAccessFile(file, "r");
-                    randomAccessFile.seek(4 + j5);
-                    if (randomAccessFile.readInt() == 1718909296) {
-                    }
-                    randomAccessFile.close();
-                }
-                long j112 = j;
-                if (je2Var != 0) {
-                }
-                j6 = j4;
-                return new qv0(j112, j6);
-            }
-            str = qv0Var;
-            randomAccessFile2.close();
-            if (str != 0) {
-            }
-            je2Var = qv0Var;
-            if (j5 <= j4) {
-            }
-            if (j5 > j4) {
-            }
-            long j1122 = j;
-            if (je2Var != 0) {
-            }
-            j6 = j4;
-            return new qv0(j1122, j6);
-        }
-        randomAccessFile2.close();
-        return qv0Var;
     }
 
-    /* renamed from: c */
-    public static long m22949c(int i, ByteBuffer byteBuffer) {
-        if (i == 4) {
-            return byteBuffer.getInt() & 4294967295L;
-        }
-        if (i != 8) {
-            return 0L;
-        }
-        return byteBuffer.getLong();
-    }
-
-    /* renamed from: d */
-    public static String m22950d(RandomAccessFile randomAccessFile, ByteBuffer byteBuffer, long j) {
-        long j2;
-        int i;
-        String str;
-        long j3;
-        int i2;
-        int i3;
-        long j4;
-        char c = 4;
-        byteBuffer.position(4);
-        int i4 = -1;
-        ByteBuffer byteBuffer2 = null;
-        while (true) {
-            char c2 = c;
-            int i5 = 2;
-            if (byteBuffer.remaining() < 8) {
-                j2 = 4294967295L;
-                i = 0;
-                str = null;
-                j3 = 1;
-                break;
-            }
-            int position = byteBuffer.position();
-            str = null;
-            j3 = 1;
-            long j5 = byteBuffer.getInt() & 4294967295L;
-            int i6 = byteBuffer.getInt();
-            if (j5 < 8) {
-                j2 = 4294967295L;
-                break;
-            }
-            j2 = 4294967295L;
-            if (j5 > byteBuffer.limit() - position) {
-                break;
-            }
-            ByteBuffer byteBuffer3 = (ByteBuffer) byteBuffer.duplicate().position(position + 8);
-            int i7 = position + ((int) j5);
-            ByteBuffer byteBuffer4 = (ByteBuffer) byteBuffer3.limit(i7);
-            if (i6 == 1768517222) {
-                int i8 = byteBuffer4.get() & 255;
-                byteBuffer4.position(byteBuffer4.position() + 3);
-                long j6 = i8 == 0 ? byteBuffer4.getShort() & 65535 : byteBuffer4.getInt() & 4294967295L;
-                long j7 = 0;
-                for (int i9 = 8; j7 < j6 && byteBuffer4.remaining() >= i9 && i4 < 0; i9 = 8) {
-                    int position2 = byteBuffer4.position();
-                    long j8 = j7;
-                    long j9 = byteBuffer4.getInt() & 4294967295L;
-                    int i10 = byteBuffer4.getInt();
-                    if (j9 < 8 || j9 > byteBuffer4.limit() - position2) {
-                        break;
-                    }
-                    if (i10 == 1768842853 && byteBuffer4.remaining() >= 12) {
-                        int i11 = byteBuffer4.get() & 255;
-                        byteBuffer4.position(byteBuffer4.position() + 3);
-                        if (i11 >= i5) {
-                            int i12 = i11 == i5 ? byteBuffer4.getShort() & 65535 : byteBuffer4.getInt();
-                            byteBuffer4.getShort();
-                            if (byteBuffer4.getInt() == 1835625829) {
-                                int i13 = ((int) j9) + position2;
-                                String[] strArr = new String[i5];
-                                int i14 = 0;
-                                while (i14 < i5 && byteBuffer4.position() < i13) {
-                                    int position3 = byteBuffer4.position();
-                                    while (byteBuffer4.position() < i13 && byteBuffer4.get() != 0) {
-                                    }
-                                    strArr[i14] = new String(byteBuffer4.array(), byteBuffer4.arrayOffset() + position3, Math.max(0, (byteBuffer4.position() - position3) - (byteBuffer4.get(byteBuffer4.position() + (-1)) == 0 ? 1 : 0)));
-                                    i14++;
-                                    i4 = i4;
-                                    position2 = position2;
-                                    j6 = j6;
-                                    i5 = 2;
-                                }
-                                i2 = i4;
-                                i3 = position2;
-                                j4 = j6;
-                                if ("application/rdf+xml".equalsIgnoreCase(strArr[1])) {
-                                    i4 = i12;
-                                    byteBuffer4.position(i3 + ((int) j9));
-                                    j7 = j8 + 1;
-                                    j6 = j4;
-                                    i5 = 2;
-                                }
-                                i4 = i2;
-                                byteBuffer4.position(i3 + ((int) j9));
-                                j7 = j8 + 1;
-                                j6 = j4;
-                                i5 = 2;
-                            }
-                        }
-                    }
-                    i2 = i4;
-                    i3 = position2;
-                    j4 = j6;
-                    i4 = i2;
-                    byteBuffer4.position(i3 + ((int) j9));
-                    j7 = j8 + 1;
-                    j6 = j4;
-                    i5 = 2;
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationStart(Animator animator) {
+        switch (this.f64003a) {
+            case 1:
+                z51 z51Var = (z51) this.f64004b;
+                for (int i = 0; i < z51Var.f92373b.getChildCount(); i++) {
+                    w51 w51Var = (w51) z51Var.f92373b.getChildAt(i);
+                    int i2 = z51Var.f92364T;
+                    int i3 = z51Var.f92365U;
+                    int i4 = w51.f80735H;
+                    w51Var.m30723c(i2, i3);
                 }
-                i4 = i4;
-            } else if (i6 == 1768714083) {
-                byteBuffer2 = byteBuffer4;
-            }
-            byteBuffer.position(i7);
-            c = c2;
+                break;
+            default:
+                super.onAnimationStart(animator);
+                break;
         }
-        i = 0;
-        if (i4 >= 0 && byteBuffer2 != null) {
-            int i15 = byteBuffer2.get() & 255;
-            byteBuffer2.position(byteBuffer2.position() + 3);
-            short s = byteBuffer2.getShort();
-            int i16 = s & 65535;
-            int i17 = (i16 >> 12) & 15;
-            int i18 = (i16 >> 8) & 15;
-            int i19 = (i16 >> 4) & 15;
-            int i20 = (i15 == 1 || i15 == 2) ? s & 15 : i;
-            if (m22947a(i17) && m22947a(i18) && m22947a(i19) && m22947a(i20)) {
-                int i21 = i20 + i17 + i18;
-                long j10 = i15 < 2 ? byteBuffer2.getShort() & 65535 : byteBuffer2.getInt() & j2;
-                long j11 = 0;
-                while (true) {
-                    if (j11 >= j10) {
-                        break;
-                    }
-                    int i22 = i15 < 2 ? byteBuffer2.getShort() & 65535 : byteBuffer2.getInt();
-                    int i23 = (i15 == 1 || i15 == 2) ? byteBuffer2.getShort() & 15 : 0;
-                    byteBuffer2.getShort();
-                    long m22949c = m22949c(i19, byteBuffer2);
-                    int i24 = byteBuffer2.getShort() & 65535;
-                    long j12 = j11;
-                    long j13 = j10;
-                    if (i24 * i21 > byteBuffer2.remaining()) {
-                        break;
-                    }
-                    if (i22 != i4) {
-                        byteBuffer2.position((i24 * i21) + byteBuffer2.position());
-                        j11 = j12 + j3;
-                        j10 = j13;
-                    } else if (i23 == 0 && i24 != 0 && i24 <= 64) {
-                        long[] jArr = new long[i24];
-                        long[] jArr2 = new long[i24];
-                        long j14 = 0;
-                        int i25 = 0;
-                        while (true) {
-                            if (i25 < i24) {
-                                m22949c(i20, byteBuffer2);
-                                jArr[i25] = m22949c(i17, byteBuffer2) + m22949c;
-                                long m22949c2 = m22949c(i18, byteBuffer2);
-                                jArr2[i25] = m22949c2;
-                                long j15 = jArr[i25];
-                                if (j15 < 0 || m22949c2 <= 0 || m22949c2 > j - j15) {
-                                    break;
-                                }
-                                j14 += m22949c2;
-                                i25++;
-                            } else if (j14 <= 1048576) {
-                                byte[] bArr = new byte[(int) j14];
-                                int i26 = 0;
-                                for (int i27 = 0; i27 < i24; i27++) {
-                                    randomAccessFile.seek(jArr[i27]);
-                                    randomAccessFile.readFully(bArr, i26, (int) jArr2[i27]);
-                                    i26 += (int) jArr2[i27];
-                                }
-                                return new String(bArr, "UTF-8");
-                            }
-                        }
-                    }
-                }
-            }
-        }
-        return str;
-    }
-
-    public /* synthetic */ qv0(long j, long j2) {
-        this.f61232a = j;
-        this.f61233b = j2;
     }
 }

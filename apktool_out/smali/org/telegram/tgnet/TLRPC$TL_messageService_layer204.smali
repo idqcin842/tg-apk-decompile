@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_messageService_layer204;
 .super Lorg/telegram/tgnet/TLRPC$TL_messageService;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -224,7 +224,7 @@
     move-result v0
 
     .line 94
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$Peer;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$Peer;
+    invoke-static {p1, v0, p2}, Lu6c;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lu6c;
 
     .line 95
     .line 96
@@ -232,7 +232,7 @@
     move-result-object v0
 
     .line 98
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lu6c;
 
     .line 99
     .line 100
@@ -245,7 +245,7 @@
     move-result v0
 
     .line 104
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$Peer;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$Peer;
+    invoke-static {p1, v0, p2}, Lu6c;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lu6c;
 
     .line 105
     .line 106
@@ -253,7 +253,7 @@
     move-result-object v0
 
     .line 108
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lu6c;
 
     .line 109
     .line 110
@@ -318,7 +318,7 @@
     move-result v0
 
     .line 140
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$MessageAction;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$MessageAction;
+    invoke-static {p1, v0, p2}, Lzzb;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lzzb;
 
     .line 141
     .line 142
@@ -326,7 +326,7 @@
     move-result-object v0
 
     .line 144
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->action:Lorg/telegram/tgnet/TLRPC$MessageAction;
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->action:Lzzb;
 
     .line 145
     .line 146
@@ -358,7 +358,7 @@
     move-result v0
 
     .line 160
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$MessageReactions;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_messageReactions;
+    invoke-static {p1, v0, p2}, Li4c;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Li4c;
 
     .line 161
     .line 162
@@ -366,7 +366,7 @@
     move-result-object v0
 
     .line 164
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->reactions:Lorg/telegram/tgnet/TLRPC$TL_messageReactions;
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->reactions:Li4c;
 
     .line 165
     .line 166
@@ -598,7 +598,7 @@
 
     .line 95
     .line 96
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lu6c;
 
     .line 97
     .line 98
@@ -608,7 +608,7 @@
     .line 100
     .line 101
     :cond_0
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lu6c;
 
     .line 102
     .line 103
@@ -656,7 +656,7 @@
     .line 124
     .line 125
     .line 126
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->action:Lorg/telegram/tgnet/TLRPC$MessageAction;
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->action:Lzzb;
 
     .line 127
     .line 128
@@ -685,11 +685,11 @@
 
     .line 140
     .line 141
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->reactions:Lorg/telegram/tgnet/TLRPC$TL_messageReactions;
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->reactions:Li4c;
 
     .line 142
     .line 143
-    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLRPC$TL_messageReactions;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
     .line 144
     .line 145

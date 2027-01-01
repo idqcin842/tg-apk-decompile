@@ -1,97 +1,61 @@
 package p000;
 
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.tgnet.RequestDelegate;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_stars;
+import android.os.Bundle;
+import org.scilab.forge.jlatexmath.TeXSymbolParser;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class ed3 implements RequestDelegate {
+public final /* synthetic */ class ed3 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f15209a = 1;
+    public final /* synthetic */ byte f15192a;
 
     /* renamed from: b */
-    public final /* synthetic */ long f15210b;
+    public final /* synthetic */ gf3 f15193b;
 
-    /* renamed from: c */
-    public final /* synthetic */ vk7 f15211c;
-
-    /* renamed from: d */
-    public final /* synthetic */ Object f15212d;
-
-    /* renamed from: e */
-    public final /* synthetic */ Object f15213e;
-
-    /* renamed from: f */
-    public final /* synthetic */ TLObject f15214f;
-
-    /* renamed from: g */
-    public final /* synthetic */ Object f15215g;
-
-    public /* synthetic */ ed3(gf3 gf3Var, DialogC1536sd dialogC1536sd, TLRPC.User user, TLRPC.Chat chat, long j, TLRPC.TL_messages_checkHistoryImportPeer tL_messages_checkHistoryImportPeer) {
-        this.f15211c = gf3Var;
-        this.f15212d = dialogC1536sd;
-        this.f15213e = user;
-        this.f15214f = chat;
-        this.f15210b = j;
-        this.f15215g = tL_messages_checkHistoryImportPeer;
+    public /* synthetic */ ed3(gf3 gf3Var, byte b) {
+        this.f15192a = b;
+        this.f15193b = gf3Var;
     }
 
-    @Override // org.telegram.tgnet.RequestDelegate
-    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
-        byte b = this.f15209a;
-        Object obj = this.f15215g;
-        TLObject tLObject2 = this.f15214f;
-        Object obj2 = this.f15212d;
-        Object obj3 = this.f15213e;
-        vk7 vk7Var = this.f15211c;
+    @Override // java.lang.Runnable
+    public final void run() {
+        int i;
+        int i2;
+        byte b = this.f15192a;
+        gf3 gf3Var = this.f15193b;
         switch (b) {
             case 0:
-                AbstractC1097nl.m16739e3(new rc3((gf3) vk7Var, (DialogC1536sd) obj2, tLObject, (TLRPC.User) obj3, (TLRPC.Chat) tLObject2, this.f15210b, tL_error, (TLRPC.TL_messages_checkHistoryImportPeer) obj));
-                break;
-            case 1:
-                d97 d97Var = (d97) vk7Var;
-                Runnable runnable = (Runnable) obj2;
-                AbstractC1227e abstractC1227e = (AbstractC1227e) obj3;
-                TLRPC.TL_messages_editChatAdmin tL_messages_editChatAdmin = (TLRPC.TL_messages_editChatAdmin) tLObject2;
-                p87 p87Var = (p87) obj;
-                if (tL_error != null) {
-                    AbstractC1097nl.m16739e3(new t57(d97Var, tL_error, abstractC1227e, tL_messages_editChatAdmin, (byte) 3));
-                    if (p87Var != null) {
-                        AbstractC1097nl.m16739e3(new w67(p87Var, tL_error, (byte) 0));
-                        break;
-                    }
+                pg3 pg3Var = gf3Var.f22262S0;
+                if (!pg3Var.f59069P || !pg3Var.m22840C3().m28494H()) {
+                    pg3Var.m22922a5(true, true);
+                    break;
                 } else {
-                    AbstractC1097nl.m16744f3(new v67(d97Var, this.f15210b, runnable, (byte) 0), 1000L);
+                    pg3Var.f59035I0.m18570h();
                     break;
                 }
                 break;
+            case 1:
+                gf3Var.f22262S0.f59035I0.m18572j(0L);
+                break;
+            case 2:
+                Bundle bundle = new Bundle();
+                pg3 pg3Var2 = gf3Var.f22262S0;
+                i = ((AbstractC1224e) pg3Var2).currentAccount;
+                bundle.putLong("dialog_id", sue.m27337h(i).m27344e());
+                bundle.putInt(TeXSymbolParser.TYPE_ATTR, 1);
+                bundle.putInt("start_from", 9);
+                pg3Var2.presentFragment(new mk6(bundle, null));
+                break;
             default:
-                fra fraVar = (fra) vk7Var;
-                fraVar.getClass();
-                AbstractC1097nl.m16739e3(new rc3(fraVar, (jx0) obj3, (DialogC1536sd) obj2, tLObject, (TL_stars.TL_starGiftUnique) tLObject2, tL_error, this.f15210b, (CharSequence) obj));
+                Bundle bundle2 = new Bundle();
+                pg3 pg3Var3 = gf3Var.f22262S0;
+                i2 = ((AbstractC1224e) pg3Var3).currentAccount;
+                bundle2.putLong("dialog_id", sue.m27337h(i2).m27344e());
+                bundle2.putInt(TeXSymbolParser.TYPE_ATTR, 1);
+                pg3Var3.presentFragment(new mk6(bundle2, null));
                 break;
         }
-    }
-
-    public /* synthetic */ ed3(d97 d97Var, long j, Runnable runnable, AbstractC1227e abstractC1227e, TLRPC.TL_messages_editChatAdmin tL_messages_editChatAdmin, p87 p87Var) {
-        this.f15211c = d97Var;
-        this.f15210b = j;
-        this.f15212d = runnable;
-        this.f15213e = abstractC1227e;
-        this.f15214f = tL_messages_editChatAdmin;
-        this.f15215g = p87Var;
-    }
-
-    public /* synthetic */ ed3(fra fraVar, jx0 jx0Var, DialogC1536sd dialogC1536sd, TL_stars.TL_starGiftUnique tL_starGiftUnique, long j, CharSequence charSequence) {
-        this.f15211c = fraVar;
-        this.f15213e = jx0Var;
-        this.f15212d = dialogC1536sd;
-        this.f15214f = tL_starGiftUnique;
-        this.f15210b = j;
-        this.f15215g = charSequence;
     }
 }

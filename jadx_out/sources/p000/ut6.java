@@ -1,21 +1,76 @@
 package p000;
 
-import android.os.Handler;
-import android.os.Looper;
+import android.os.Bundle;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.List;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class ut6 extends Handler {
+public final class ut6 {
+
+    /* renamed from: c */
+    public static final ut6 f76510c = new ut6(new Bundle(), null);
 
     /* renamed from: a */
-    public pl6 f74258a;
+    public final Bundle f76511a;
 
     /* renamed from: b */
-    public final /* synthetic */ xt6 f74259b;
+    public List f76512b;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ut6(xt6 xt6Var, Looper looper) {
-        super(looper);
-        this.f74259b = xt6Var;
+    public ut6(Bundle bundle, ArrayList arrayList) {
+        this.f76511a = bundle;
+        this.f76512b = arrayList;
+    }
+
+    /* renamed from: b */
+    public static ut6 m29382b(Bundle bundle) {
+        if (bundle != null) {
+            return new ut6(bundle, null);
+        }
+        return null;
+    }
+
+    /* renamed from: a */
+    public final void m29383a() {
+        if (this.f76512b == null) {
+            ArrayList<String> stringArrayList = this.f76511a.getStringArrayList("controlCategories");
+            this.f76512b = stringArrayList;
+            if (stringArrayList == null || stringArrayList.isEmpty()) {
+                this.f76512b = Collections.EMPTY_LIST;
+            }
+        }
+    }
+
+    /* renamed from: c */
+    public final ArrayList m29384c() {
+        m29383a();
+        return new ArrayList(this.f76512b);
+    }
+
+    /* renamed from: d */
+    public final boolean m29385d() {
+        m29383a();
+        return this.f76512b.isEmpty();
+    }
+
+    public final boolean equals(Object obj) {
+        if (!(obj instanceof ut6)) {
+            return false;
+        }
+        ut6 ut6Var = (ut6) obj;
+        m29383a();
+        ut6Var.m29383a();
+        return this.f76512b.equals(ut6Var.f76512b);
+    }
+
+    public final int hashCode() {
+        m29383a();
+        return this.f76512b.hashCode();
+    }
+
+    public final String toString() {
+        return "MediaRouteSelector{ controlCategories=" + Arrays.toString(m29384c().toArray()) + " }";
     }
 }

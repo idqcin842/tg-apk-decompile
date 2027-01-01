@@ -1,175 +1,82 @@
 package p000;
 
-import java.nio.charset.Charset;
-import java.util.AbstractList;
-import java.util.ArrayList;
-import java.util.Collection;
-import java.util.Collections;
-import java.util.List;
-import java.util.RandomAccess;
-import p003j$.util.DesugarCollections;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.text.style.ReplacementSpan;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class uff extends qdf implements RandomAccess, wff {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class uff extends ReplacementSpan {
+
+    /* renamed from: a */
+    public final String f75548a;
 
     /* renamed from: b */
-    public final List f72938b;
+    public final String f75549b;
 
-    static {
-        new uff();
+    /* renamed from: c */
+    public final boolean f75550c;
+
+    /* renamed from: d */
+    public float f75551d;
+
+    /* renamed from: e */
+    public int f75552e;
+
+    /* renamed from: f */
+    public int f75553f;
+
+    /* renamed from: h */
+    public wff f75554h;
+
+    /* renamed from: n */
+    public wff f75555n;
+
+    /* renamed from: r */
+    public final /* synthetic */ xff f75556r;
+
+    public uff(xff xffVar, String str, boolean z, boolean z2) {
+        this.f75556r = xffVar;
+        this.f75548a = str;
+        this.f75549b = z ? xffVar.f85894T : "";
+        this.f75550c = z2;
     }
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public uff(int i) {
-        super(true);
-        ArrayList arrayList = new ArrayList(i);
-        this.f72938b = arrayList;
+    /* renamed from: a */
+    public final int m29076a() {
+        return Math.round((xff.f85881W.getInterpolation(this.f75556r.f85887M) * (this.f75553f - r0)) + this.f75552e);
     }
 
-    @Override // java.util.AbstractList, java.util.List
-    public final /* bridge */ /* synthetic */ void add(int i, Object obj) {
-        m22642h();
-        this.f72938b.add(i, (String) obj);
-        ((AbstractList) this).modCount++;
-    }
-
-    @Override // p000.qdf, java.util.AbstractList, java.util.List
-    public final boolean addAll(int i, Collection collection) {
-        m22642h();
-        if (collection instanceof wff) {
-            collection = ((wff) collection).zzh();
+    @Override // android.text.style.ReplacementSpan
+    public final void draw(Canvas canvas, CharSequence charSequence, int i, int i2, float f, int i3, int i4, int i5, Paint paint) {
+        Canvas canvas2;
+        Paint paint2;
+        int i6;
+        float textSize = paint.getTextSize();
+        if (this.f75550c) {
+            paint.setTextSize((28.0f * textSize) / 44.0f);
         }
-        boolean addAll = this.f72938b.addAll(i, collection);
-        ((AbstractList) this).modCount++;
-        return addAll;
-    }
-
-    @Override // p000.wff
-    /* renamed from: b */
-    public final Object mo10564b(int i) {
-        return this.f72938b.get(i);
-    }
-
-    @Override // p000.qdf, java.util.AbstractList, java.util.AbstractCollection, java.util.Collection, java.util.List
-    public final void clear() {
-        m22642h();
-        this.f72938b.clear();
-        ((AbstractList) this).modCount++;
-    }
-
-    @Override // java.util.AbstractList, java.util.List
-    /* renamed from: i, reason: merged with bridge method [inline-methods] */
-    public final String get(int i) {
-        String str;
-        List list = this.f72938b;
-        Object obj = list.get(i);
-        if (obj instanceof String) {
-            return (String) obj;
-        }
-        if (!(obj instanceof cef)) {
-            byte[] bArr = (byte[]) obj;
-            String str2 = new String(bArr, iff.f29981a);
-            f7e f7eVar = lhf.f39467a;
-            int length = bArr.length;
-            f7eVar.getClass();
-            if (f7e.m7243b(length, bArr)) {
-                list.set(i, str2);
-            }
-            return str2;
-        }
-        cef cefVar = (cef) obj;
-        Charset charset = iff.f29981a;
-        if (cefVar.mo4019j() == 0) {
-            str = "";
+        float f2 = f - this.f75551d;
+        wff wffVar = this.f75555n;
+        if (wffVar != null) {
+            paint2 = paint;
+            i6 = i4;
+            canvas2 = canvas;
+            wffVar.m31028b(canvas2, paint2, this.f75549b, f2, i6);
         } else {
-            str = new String(cefVar.f8227b, 0, cefVar.mo4019j(), charset);
+            canvas2 = canvas;
+            paint2 = paint;
+            i6 = i4;
         }
-        int mo4019j = cefVar.mo4019j();
-        byte[] bArr2 = cefVar.f8227b;
-        lhf.f39467a.getClass();
-        if (f7e.m7243b(mo4019j, bArr2)) {
-            list.set(i, str);
-        }
-        return str;
+        this.f75554h.m31028b(canvas2, paint2, this.f75548a, f2, i6);
+        paint2.setTextSize(textSize);
     }
 
-    @Override // p000.qdf, java.util.AbstractList, java.util.List
-    public final Object remove(int i) {
-        m22642h();
-        Object remove = this.f72938b.remove(i);
-        ((AbstractList) this).modCount++;
-        if (remove instanceof String) {
-            return (String) remove;
+    @Override // android.text.style.ReplacementSpan
+    public final int getSize(Paint paint, CharSequence charSequence, int i, int i2, Paint.FontMetricsInt fontMetricsInt) {
+        if (fontMetricsInt != null) {
+            paint.getFontMetricsInt(fontMetricsInt);
         }
-        if (!(remove instanceof cef)) {
-            return new String((byte[]) remove, iff.f29981a);
-        }
-        cef cefVar = (cef) remove;
-        Charset charset = iff.f29981a;
-        if (cefVar.mo4019j() == 0) {
-            return "";
-        }
-        return new String(cefVar.f8227b, 0, cefVar.mo4019j(), charset);
-    }
-
-    @Override // java.util.AbstractList, java.util.List
-    public final Object set(int i, Object obj) {
-        m22642h();
-        Object obj2 = this.f72938b.set(i, (String) obj);
-        if (obj2 instanceof String) {
-            return (String) obj2;
-        }
-        if (!(obj2 instanceof cef)) {
-            return new String((byte[]) obj2, iff.f29981a);
-        }
-        cef cefVar = (cef) obj2;
-        Charset charset = iff.f29981a;
-        if (cefVar.mo4019j() == 0) {
-            return "";
-        }
-        return new String(cefVar.f8227b, 0, cefVar.mo4019j(), charset);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
-    public final int size() {
-        return this.f72938b.size();
-    }
-
-    @Override // p000.wff
-    public final wff zzd() {
-        return this.f59574a ? new hhf(this) : this;
-    }
-
-    @Override // p000.hff
-    public final hff zzg(int i) {
-        List list = this.f72938b;
-        if (i < list.size()) {
-            sw8.m24981e();
-            return null;
-        }
-        ArrayList arrayList = new ArrayList(i);
-        arrayList.addAll(list);
-        return new uff(arrayList);
-    }
-
-    @Override // p000.wff
-    public final List zzh() {
-        return DesugarCollections.unmodifiableList(this.f72938b);
-    }
-
-    public uff(ArrayList arrayList) {
-        super(true);
-        this.f72938b = arrayList;
-    }
-
-    public uff() {
-        super(false);
-        this.f72938b = Collections.EMPTY_LIST;
-    }
-
-    @Override // p000.qdf, java.util.AbstractCollection, java.util.Collection, java.util.List
-    public final boolean addAll(Collection collection) {
-        return addAll(this.f72938b.size(), collection);
+        return m29076a();
     }
 }

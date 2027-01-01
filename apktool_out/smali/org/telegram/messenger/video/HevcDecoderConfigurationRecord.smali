@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/video/HevcDecoderConfigurationRecord;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -134,7 +134,7 @@
     return-void
 .end method
 
-.method private static createSampleEntry(Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Lorg/telegram/messenger/video/SequenceParameterSetRbsp;)Lmfc;
+.method private static createSampleEntry(Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Lorg/telegram/messenger/video/SequenceParameterSetRbsp;)Lu4f;
     .locals 9
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -150,12 +150,12 @@
             ">;",
             "Lorg/telegram/messenger/video/SequenceParameterSetRbsp;",
             ")",
-            "Lmfc;"
+            "Lu4f;"
         }
     .end annotation
 
     .line 1
-    new-instance v0, Lmfc;
+    new-instance v0, Lu4f;
 
     .line 2
     .line 3
@@ -163,7 +163,7 @@
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Lmfc;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Lu4f;-><init>(Ljava/lang/String;)V
 
     .line 6
     .line 7
@@ -172,7 +172,7 @@
 
     .line 9
     .line 10
-    iput-object v1, v0, Lmfc;->n:Ljava/lang/String;
+    iput-object v1, v0, Lu4f;->n:Ljava/lang/String;
 
     .line 11
     .line 12
@@ -209,7 +209,7 @@
 
     .line 28
     .line 29
-    iput v2, v0, Lmfc;->f:I
+    iput v2, v0, Lu4f;->f:I
 
     .line 30
     .line 31
@@ -217,7 +217,7 @@
 
     .line 32
     .line 33
-    iput v2, v0, Lmfc;->h:I
+    iput v2, v0, Lu4f;->h:I
 
     .line 34
     .line 35
@@ -640,7 +640,7 @@
     .line 245
     .line 246
     .line 247
-    invoke-virtual {v0, v1}, Lle0;->a(Lpv0;)V
+    invoke-virtual {v0, v1}, Lhf0;->a(Lew0;)V
 
     .line 248
     .line 249
@@ -660,7 +660,7 @@
     .line 3
     .line 4
     .line 5
-    invoke-static {p0}, Luke;->f(Ljava/nio/ByteBuffer;)I
+    invoke-static {p0}, Ldbh;->f(Ljava/nio/ByteBuffer;)I
 
     .line 6
     .line 7
@@ -761,7 +761,7 @@
     return p0
 .end method
 
-.method public static parseFromCsd(Ljava/util/List;)Lmfc;
+.method public static parseFromCsd(Ljava/util/List;)Lu4f;
     .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -769,7 +769,7 @@
             "Ljava/util/List<",
             "Ljava/nio/ByteBuffer;",
             ">;)",
-            "Lmfc;"
+            "Lu4f;"
         }
     .end annotation
 
@@ -908,11 +908,11 @@
 
     .line 67
     .line 68
-    new-instance v5, Lxf2;
+    new-instance v5, Lag2;
 
     .line 69
     .line 70
-    new-instance v6, Le21;
+    new-instance v6, Lw21;
 
     .line 71
     .line 72
@@ -929,7 +929,7 @@
     .line 77
     .line 78
     .line 79
-    iput-object v4, v6, Le21;->a:Ljava/nio/ByteBuffer;
+    iput-object v4, v6, Lw21;->a:Ljava/nio/ByteBuffer;
 
     .line 80
     .line 81
@@ -941,7 +941,7 @@
     move-result-object v4
 
     .line 85
-    invoke-direct {v5, v4}, Lxf2;-><init>(Ljava/io/InputStream;)V
+    invoke-direct {v5, v4}, Lag2;-><init>(Ljava/io/InputStream;)V
 
     .line 86
     .line 87
@@ -972,7 +972,7 @@
 
     .line 100
     :cond_0
-    invoke-static {v0, v1, v2, v3}, Lorg/telegram/messenger/video/HevcDecoderConfigurationRecord;->createSampleEntry(Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Lorg/telegram/messenger/video/SequenceParameterSetRbsp;)Lmfc;
+    invoke-static {v0, v1, v2, v3}, Lorg/telegram/messenger/video/HevcDecoderConfigurationRecord;->createSampleEntry(Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Lorg/telegram/messenger/video/SequenceParameterSetRbsp;)Lu4f;
 
     .line 101
     .line 102
@@ -2097,7 +2097,7 @@
     .locals 12
 
     .line 1
-    invoke-static {p1}, Luke;->i(Ljava/nio/ByteBuffer;)I
+    invoke-static {p1}, Ldbh;->i(Ljava/nio/ByteBuffer;)I
 
     .line 2
     .line 3
@@ -2117,7 +2117,7 @@
     move-result v0
 
     .line 11
-    invoke-static {v0}, Luke;->a(B)I
+    invoke-static {v0}, Ldbh;->a(B)I
 
     .line 12
     .line 13
@@ -2174,7 +2174,7 @@
 
     .line 35
     .line 36
-    invoke-static {p1}, Luke;->g(Ljava/nio/ByteBuffer;)J
+    invoke-static {p1}, Ldbh;->g(Ljava/nio/ByteBuffer;)J
 
     .line 37
     .line 38
@@ -2186,7 +2186,7 @@
 
     .line 41
     .line 42
-    invoke-static {p1}, Luke;->f(Ljava/nio/ByteBuffer;)I
+    invoke-static {p1}, Ldbh;->f(Ljava/nio/ByteBuffer;)I
 
     .line 43
     .line 44
@@ -2216,7 +2216,7 @@
 
     .line 55
     .line 56
-    invoke-static {p1}, Luke;->g(Ljava/nio/ByteBuffer;)J
+    invoke-static {p1}, Ldbh;->g(Ljava/nio/ByteBuffer;)J
 
     .line 57
     .line 58
@@ -2393,7 +2393,7 @@
     move-result v0
 
     .line 133
-    invoke-static {v0}, Luke;->a(B)I
+    invoke-static {v0}, Ldbh;->a(B)I
 
     .line 134
     .line 135
@@ -2405,7 +2405,7 @@
 
     .line 138
     .line 139
-    invoke-static {p1}, Luke;->f(Ljava/nio/ByteBuffer;)I
+    invoke-static {p1}, Ldbh;->f(Ljava/nio/ByteBuffer;)I
 
     .line 140
     .line 141
@@ -2445,7 +2445,7 @@
     move-result v0
 
     .line 159
-    invoke-static {v0}, Luke;->a(B)I
+    invoke-static {v0}, Ldbh;->a(B)I
 
     .line 160
     .line 161
@@ -2481,7 +2481,7 @@
     move-result v0
 
     .line 177
-    invoke-static {v0}, Luke;->a(B)I
+    invoke-static {v0}, Ldbh;->a(B)I
 
     .line 178
     .line 179
@@ -2517,7 +2517,7 @@
     move-result v0
 
     .line 195
-    invoke-static {v0}, Luke;->a(B)I
+    invoke-static {v0}, Ldbh;->a(B)I
 
     .line 196
     .line 197
@@ -2553,7 +2553,7 @@
     move-result v0
 
     .line 213
-    invoke-static {v0}, Luke;->a(B)I
+    invoke-static {v0}, Ldbh;->a(B)I
 
     .line 214
     .line 215
@@ -2581,7 +2581,7 @@
 
     .line 226
     .line 227
-    invoke-static {p1}, Luke;->f(Ljava/nio/ByteBuffer;)I
+    invoke-static {p1}, Ldbh;->f(Ljava/nio/ByteBuffer;)I
 
     .line 228
     .line 229
@@ -2601,7 +2601,7 @@
     move-result v0
 
     .line 237
-    invoke-static {v0}, Luke;->a(B)I
+    invoke-static {v0}, Ldbh;->a(B)I
 
     .line 238
     .line 239
@@ -2672,7 +2672,7 @@
     move-result v0
 
     .line 270
-    invoke-static {v0}, Luke;->a(B)I
+    invoke-static {v0}, Ldbh;->a(B)I
 
     .line 271
     .line 272
@@ -2718,7 +2718,7 @@
     move-result v5
 
     .line 293
-    invoke-static {v5}, Luke;->a(B)I
+    invoke-static {v5}, Ldbh;->a(B)I
 
     .line 294
     .line 295
@@ -2780,7 +2780,7 @@
 
     .line 318
     .line 319
-    invoke-static {p1}, Luke;->f(Ljava/nio/ByteBuffer;)I
+    invoke-static {p1}, Ldbh;->f(Ljava/nio/ByteBuffer;)I
 
     .line 320
     .line 321
@@ -2809,7 +2809,7 @@
 
     .line 332
     .line 333
-    invoke-static {p1}, Luke;->f(Ljava/nio/ByteBuffer;)I
+    invoke-static {p1}, Ldbh;->f(Ljava/nio/ByteBuffer;)I
 
     .line 334
     .line 335
@@ -2868,7 +2868,7 @@
 
     .line 360
     .line 361
-    invoke-static {p0}, Lim4;->l(Ljava/lang/String;)V
+    invoke-static {p0}, Lui4;->n(Ljava/lang/String;)V
 
     .line 362
     .line 363
@@ -3750,7 +3750,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0, p1}, Lble;->f(ILjava/nio/ByteBuffer;)V
+    invoke-static {v0, p1}, Lfbh;->f(ILjava/nio/ByteBuffer;)V
 
     .line 4
     .line 5
@@ -3919,7 +3919,7 @@
     long-to-int v2, v4
 
     .line 86
-    invoke-static {v2, p1}, Lble;->d(ILjava/nio/ByteBuffer;)V
+    invoke-static {v2, p1}, Lfbh;->d(ILjava/nio/ByteBuffer;)V
 
     .line 87
     .line 88
@@ -3973,7 +3973,7 @@
     add-int/2addr v0, v1
 
     .line 114
-    invoke-static {v0, p1}, Lble;->d(ILjava/nio/ByteBuffer;)V
+    invoke-static {v0, p1}, Lfbh;->d(ILjava/nio/ByteBuffer;)V
 
     .line 115
     .line 116
@@ -4090,7 +4090,7 @@
 
     .line 170
     .line 171
-    invoke-static {v0, p1}, Lble;->d(ILjava/nio/ByteBuffer;)V
+    invoke-static {v0, p1}, Lfbh;->d(ILjava/nio/ByteBuffer;)V
 
     .line 172
     .line 173
@@ -4290,7 +4290,7 @@
     move-result v1
 
     .line 262
-    invoke-static {v1, p1}, Lble;->d(ILjava/nio/ByteBuffer;)V
+    invoke-static {v1, p1}, Lfbh;->d(ILjava/nio/ByteBuffer;)V
 
     .line 263
     .line 264
@@ -4335,7 +4335,7 @@
     array-length v2, v1
 
     .line 284
-    invoke-static {v2, p1}, Lble;->d(ILjava/nio/ByteBuffer;)V
+    invoke-static {v2, p1}, Lfbh;->d(ILjava/nio/ByteBuffer;)V
 
     .line 285
     .line 286

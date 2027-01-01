@@ -1,64 +1,171 @@
 package p000;
 
 import android.content.Context;
-import android.widget.LinearLayout;
-import android.widget.TextView;
+import android.graphics.Canvas;
+import android.graphics.PorterDuff;
+import android.graphics.drawable.Drawable;
+import android.text.TextPaint;
+import android.view.MotionEvent;
+import android.view.View;
+import java.util.HashSet;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class e37 extends LinearLayout {
-
-    /* renamed from: d */
-    public static final /* synthetic */ int f14345d = 0;
+public final class e37 extends View implements p7e {
 
     /* renamed from: a */
-    public final TextView[] f14346a;
+    public final C1100no f14217a;
 
     /* renamed from: b */
-    public final TextView[] f14347b;
+    public final s7e f14218b;
 
     /* renamed from: c */
-    public final /* synthetic */ f37 f14348c;
+    public final a37 f14219c;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public e37(f37 f37Var, Context context) {
+    /* renamed from: d */
+    public boolean f14220d;
+
+    /* renamed from: e */
+    public boolean f14221e;
+
+    /* renamed from: f */
+    public final String f14222f;
+
+    /* renamed from: h */
+    public final String f14223h;
+
+    /* renamed from: n */
+    public final int f14224n;
+
+    public e37(Context context, int i, String str, int i2, String str2, s7e s7eVar) {
         super(context);
-        this.f14348c = f37Var;
-        this.f14346a = new TextView[4];
-        this.f14347b = new TextView[4];
-        setOrientation(1);
-        setPadding(AbstractC1097nl.m16645M(16.0f), 0, AbstractC1097nl.m16645M(16.0f), AbstractC1097nl.m16645M(16.0f));
-        int i = 0;
-        while (i < 2) {
-            LinearLayout m26549i = ug9.m26549i(context, 0);
-            for (int i2 = 0; i2 < 2; i2++) {
-                LinearLayout m26549i2 = ug9.m26549i(context, 1);
-                LinearLayout m26549i3 = ug9.m26549i(context, 0);
-                int i3 = (i << 1) + i2;
-                this.f14346a[i3] = new TextView(context);
-                this.f14347b[i3] = new TextView(context);
-                this.f14346a[i3].setTypeface(AbstractC1097nl.m16785o());
-                this.f14346a[i3].setTextSize(1, 17.0f);
-                this.f14347b[i3].setTextSize(1, 13.0f);
-                this.f14347b[i3].setGravity(3);
-                m26549i3.addView(this.f14346a[i3]);
-                m26549i2.addView(m26549i3);
-                m26549i2.addView(this.f14347b[i3]);
-                m26549i.addView(m26549i2, ame.m1245l(1.0f, -1, -2));
-            }
-            addView(m26549i, ame.m1237d(-1, -2.0f, 0, 0.0f, 0.0f, 0.0f, i == 0 ? 16.0f : 0.0f));
-            i++;
+        this.f14220d = true;
+        this.f14222f = str;
+        this.f14223h = str2;
+        this.f14218b = s7eVar;
+        int i3 = w7e.f81585c6;
+        uk9 m30844d0 = w7e.m30844d0(w7e.m30895u0(i3, s7eVar), 2, -1);
+        v8e m33876L = z8e.m33876L(i3);
+        setBackground(m30844d0);
+        z8e.m33902j(this, m30844d0, null, m33876L, s7eVar);
+        C1100no c1100no = new C1100no(true, true, true);
+        this.f14217a = c1100no;
+        c1100no.m17828n(0.35f, 300L, b03.f3708h);
+        c1100no.m17837w(AbstractC0361gm.m8796M(16.0f));
+        c1100no.m17835u(w7e.m30895u0(w7e.f82114y8, s7eVar));
+        c1100no.setCallback(this);
+        c1100no.m17831q(!x96.f85302a0);
+        if (x96.f85302a0) {
+            c1100no.f47692b = 5;
         }
+        float m8796M = AbstractC0361gm.m8796M(77.0f);
+        TextPaint textPaint = c1100no.f47690a;
+        int max = (int) (Math.max(textPaint.measureText(str), textPaint.measureText(str2)) + m8796M);
+        this.f14224n = max;
+        c1100no.f47677N = max;
+        a37 a37Var = new a37((byte) 0);
+        u09 u09Var = new u09(i, AbstractC0361gm.m8796M(24.0f), AbstractC0361gm.m8796M(24.0f));
+        a37Var.f268c = u09Var;
+        u09Var.m28425N(this);
+        u09Var.m28417F(true);
+        u09Var.f73938h = true;
+        u09Var.m28418G(0);
+        u09 u09Var2 = new u09(i2, AbstractC0361gm.m8796M(24.0f), AbstractC0361gm.m8796M(24.0f));
+        a37Var.f269d = u09Var2;
+        u09Var2.m28425N(this);
+        u09Var2.m28417F(true);
+        u09Var2.f73938h = true;
+        u09Var2.m28418G(0);
+        a37Var.f270e = u09Var;
+        this.f14219c = a37Var;
+        z8e.m33915w(this, a37Var, w7e.f82138z8, s7eVar, PorterDuff.Mode.SRC_IN);
     }
 
     /* renamed from: a */
-    public final void m6123a() {
-        for (int i = 0; i < 4; i++) {
-            TextView textView = this.f14346a[i];
-            int i2 = gkb.f23207G6;
-            f37 f37Var = this.f14348c;
-            textView.setTextColor(gkb.m9653w0(i2, f37Var.getResourceProvider()));
-            this.f14347b[i].setTextColor(gkb.m9653w0(gkb.f24268z6, f37Var.getResourceProvider()));
+    public final void m5709a(boolean z, boolean z2) {
+        if (this.f14220d || z != this.f14221e) {
+            this.f14221e = z;
+            String str = z ? this.f14222f : this.f14223h;
+            boolean z3 = z2 && !x96.f85302a0;
+            C1100no c1100no = this.f14217a;
+            c1100no.m17834t(str, z3, true);
+            a37 a37Var = this.f14219c;
+            u09 u09Var = (u09) a37Var.f269d;
+            u09 u09Var2 = (u09) a37Var.f268c;
+            a37Var.f267b = z;
+            if (z2) {
+                a37Var.f270e = z ? u09Var2 : u09Var;
+                u09Var2.m28420I(0);
+                u09Var.m28420I(0);
+                ((u09) a37Var.f270e).start();
+            } else {
+                if (z) {
+                    u09Var = u09Var2;
+                }
+                a37Var.f270e = u09Var;
+                u09Var.m28420I(u09Var.f73933e[0] - 1);
+            }
+            this.f14220d = false;
+            setContentDescription(c1100no.f47701i);
         }
+    }
+
+    @Override // p000.p7e
+    public final void addColorKeys(HashSet hashSet) {
+        hashSet.add(Integer.valueOf(w7e.f82114y8));
+    }
+
+    @Override // android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        boolean z = x96.f85302a0;
+        C1100no c1100no = this.f14217a;
+        a37 a37Var = this.f14219c;
+        if (z) {
+            a37Var.setBounds(getMeasuredWidth() - AbstractC0361gm.m8796M(41.0f), tj8.m27882E(24.0f, getMeasuredHeight(), 2), getMeasuredWidth() - AbstractC0361gm.m8796M(17.0f), (AbstractC0361gm.m8796M(24.0f) + getMeasuredHeight()) / 2);
+            c1100no.setBounds(0, 0, getMeasuredWidth() - AbstractC0361gm.m8796M(59.0f), getMeasuredHeight());
+        } else {
+            a37Var.setBounds(AbstractC0361gm.m8796M(17.0f), tj8.m27882E(24.0f, getMeasuredHeight(), 2), AbstractC0361gm.m8796M(41.0f), (AbstractC0361gm.m8796M(24.0f) + getMeasuredHeight()) / 2);
+            c1100no.setBounds(AbstractC0361gm.m8796M(59.0f), 0, getMeasuredWidth(), getMeasuredHeight());
+        }
+        c1100no.draw(canvas);
+        a37Var.draw(canvas);
+    }
+
+    public boolean getState() {
+        return this.f14221e;
+    }
+
+    @Override // android.view.View
+    public final void onMeasure(int i, int i2) {
+        int mode = View.MeasureSpec.getMode(i);
+        int i3 = this.f14224n;
+        super.onMeasure(View.MeasureSpec.makeMeasureSpec(mode == 1073741824 ? Math.max(View.MeasureSpec.getSize(i), i3) : Math.min(View.MeasureSpec.getSize(i), i3), mode), View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(48.0f), TLObject.FLAG_30));
+    }
+
+    @Override // android.view.View
+    public final boolean onTouchEvent(MotionEvent motionEvent) {
+        if (getVisibility() != 0 || getAlpha() < 0.5f) {
+            return false;
+        }
+        return super.onTouchEvent(motionEvent);
+    }
+
+    @Override // p000.p7e
+    public final void updateColors() {
+        try {
+            C1100no c1100no = this.f14217a;
+            if (c1100no != null) {
+                c1100no.m17835u(w7e.m30895u0(w7e.f82114y8, this.f14218b));
+                invalidate();
+            }
+        } catch (Exception e) {
+            u94.m28732g(e);
+        }
+    }
+
+    @Override // android.view.View
+    public final boolean verifyDrawable(Drawable drawable) {
+        return drawable == this.f14217a || super.verifyDrawable(drawable);
     }
 }

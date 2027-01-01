@@ -1,46 +1,60 @@
 package p000;
 
-import android.content.DialogInterface;
-import org.telegram.tgnet.ConnectionsManager;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class gm2 extends g83 {
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class gm2 implements DialogInterface.OnCancelListener {
+    /* renamed from: F */
+    public final /* synthetic */ hm2 f23095F;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f24394a;
-
-    /* renamed from: b */
-    public final /* synthetic */ int f24395b;
-
-    /* renamed from: c */
-    public final /* synthetic */ int f24396c;
-
-    /* renamed from: d */
-    public final /* synthetic */ Object f24397d;
-
-    public /* synthetic */ gm2(int i, int i2, Object obj, byte b) {
-        this.f24394a = b;
-        this.f24395b = i;
-        this.f24396c = i2;
-        this.f24397d = obj;
+    public gm2(hm2 hm2Var) {
+        this.f23095F = hm2Var;
     }
 
-    @Override // android.content.DialogInterface.OnCancelListener
-    public final void onCancel(DialogInterface dialogInterface) {
-        byte b = this.f24394a;
-        Object obj = this.f24397d;
-        int i = this.f24396c;
-        int i2 = this.f24395b;
-        switch (b) {
-            case 0:
-                ConnectionsManager.getInstance(i2).cancelRequest(i, true);
-                ((DialogC1536sd[]) obj)[0] = null;
-                break;
-            default:
-                ConnectionsManager.getInstance(i2).cancelRequest(i, true);
-                ((o8c) obj).mo1633a(null, "CANCELLED");
-                break;
-        }
+    @Override // p000.g83
+    /* renamed from: M */
+    public final void mo1540M() {
+        hm2 hm2Var = this.f23095F;
+        jm2 jm2Var = hm2Var.f27535f;
+        int i = jm2.f34626O1;
+        jm2Var.f6392b.invalidate();
+        hm2Var.f27532c.invalidate();
+    }
+
+    @Override // p000.g83
+    /* renamed from: O */
+    public final void mo1541O() {
+        hm2 hm2Var = this.f23095F;
+        jm2 jm2Var = hm2Var.f27535f;
+        int i = jm2.f34626O1;
+        jm2Var.f6392b.invalidate();
+        hm2Var.f27532c.invalidate();
+    }
+
+    @Override // p000.g83
+    /* renamed from: P */
+    public final void mo1542P(o69 o69Var) {
+        hm2 hm2Var = this.f23095F;
+        jm2 jm2Var = hm2Var.f27535f;
+        int i = jm2.f34626O1;
+        jm2Var.f6392b.invalidate();
+        hm2Var.f27532c.invalidate();
+        hm2Var.f27533d.invalidate();
+    }
+
+    @Override // p000.g83
+    /* renamed from: Q */
+    public final void mo1543Q() {
+        hm2 hm2Var = this.f23095F;
+        jm2 jm2Var = hm2Var.f27535f;
+        int i = jm2.f34626O1;
+        jm2Var.f6392b.invalidate();
+        hm2Var.f27532c.invalidate();
+    }
+
+    @Override // p000.bja
+    /* renamed from: t */
+    public final boolean mo2455t(o69 o69Var) {
+        return true;
     }
 }

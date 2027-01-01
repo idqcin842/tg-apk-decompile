@@ -4,11 +4,11 @@ import android.util.Base64;
 import java.nio.charset.Charset;
 import java.nio.charset.StandardCharsets;
 import java.security.SecureRandom;
-import p000.sw8;
-import p000.wdb;
-import p000.zk7;
+import p000.t1e;
+import p000.vr8;
+import p000.xm7;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class zzvm {
     protected static final Charset zza = StandardCharsets.UTF_16;
@@ -23,7 +23,7 @@ public final class zzvm {
         int i;
         int[] iArr;
         if (bArr.length != 32) {
-            sw8.m24981e();
+            vr8.m30339c();
             throw null;
         }
         this.zze = bArr;
@@ -105,7 +105,7 @@ public final class zzvm {
 
     public final byte[] zzd(byte[] bArr) {
         if (this.zzg != 1) {
-            wdb.m29484a();
+            t1e.m27430d();
             return null;
         }
         int length = bArr.length;
@@ -131,10 +131,10 @@ public final class zzvm {
             for (int i3 = 0; i3 < 16; i3++) {
                 int i4 = this.zzb[i3];
                 int i5 = i3 << 2;
-                bArr3[i5] = (byte) (i4 & zk7.f90703d4);
-                bArr3[i5 + 1] = (byte) ((i4 >> 8) & zk7.f90703d4);
-                bArr3[i5 + 2] = (byte) ((i4 >> 16) & zk7.f90703d4);
-                bArr3[i5 + 3] = (byte) ((i4 >> 24) & zk7.f90703d4);
+                bArr3[i5] = (byte) (i4 & xm7.f86684d4);
+                bArr3[i5 + 1] = (byte) ((i4 >> 8) & xm7.f86684d4);
+                bArr3[i5 + 2] = (byte) ((i4 >> 16) & xm7.f86684d4);
+                bArr3[i5 + 3] = (byte) ((i4 >> 24) & xm7.f86684d4);
             }
             for (int i6 = 0; i6 < Math.min(64, length); i6++) {
                 int i7 = i + i6;

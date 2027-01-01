@@ -3,14 +3,14 @@ package org.telegram.messenger.voip;
 import android.view.OrientationEventListener;
 import org.telegram.messenger.AbstractApplicationC1159a;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class OrientationHelper {
     private static final int ORIENTATION_HYSTERESIS = 5;
     public static volatile int cameraOrientation;
     public static volatile int cameraRotation;
     public static volatile boolean cameraRotationDisabled;
-    private OrientationEventListener orientationEventListener = new OrientationEventListener(AbstractApplicationC1159a.f50188b) { // from class: org.telegram.messenger.voip.OrientationHelper.1
+    private OrientationEventListener orientationEventListener = new OrientationEventListener(AbstractApplicationC1159a.f52044b) { // from class: org.telegram.messenger.voip.OrientationHelper.1
         @Override // android.view.OrientationEventListener
         public void onOrientationChanged(int i) {
             if (OrientationHelper.this.orientationEventListener == null || i == -1) {

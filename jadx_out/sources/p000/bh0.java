@@ -1,29 +1,60 @@
 package p000;
 
-import android.graphics.Bitmap;
+import android.os.Handler;
+import android.os.Looper;
+import java.util.concurrent.Executor;
+import java.util.concurrent.RejectedExecutionException;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class bh0 extends k53 {
+public final class bh0 implements Executor {
 
     /* renamed from: a */
-    public Bitmap f5736a;
+    public final /* synthetic */ byte f5292a;
 
     /* renamed from: b */
-    public final /* synthetic */ dh0 f5737b;
+    public final Handler f5293b;
 
-    public bh0(dh0 dh0Var) {
-        this.f5737b = dh0Var;
+    public bh0(byte b) {
+        this.f5292a = b;
+        switch (b) {
+            case 1:
+                this.f5293b = new Handler(Looper.getMainLooper());
+                break;
+            default:
+                this.f5293b = new Handler(Looper.getMainLooper());
+                break;
+        }
     }
 
-    @Override // p000.k53, p000.ux0
-    public final void clear() {
-        this.f5736a = null;
-        super.clear();
+    @Override // java.util.concurrent.Executor
+    public final void execute(Runnable runnable) {
+        byte b = this.f5292a;
+        Handler handler = this.f5293b;
+        switch (b) {
+            case 0:
+                handler.post(runnable);
+                return;
+            case 1:
+                handler.post(runnable);
+                return;
+            case 2:
+                runnable.getClass();
+                if (handler.post(runnable)) {
+                    return;
+                }
+                throw new RejectedExecutionException(handler + " is shutting down");
+            default:
+                runnable.getClass();
+                if (handler.post(runnable)) {
+                    return;
+                }
+                throw new RejectedExecutionException(handler + " is shutting down");
+        }
     }
 
-    @Override // p000.k53
-    public final void release() {
-        this.f5737b.m11769o(this);
+    public /* synthetic */ bh0(Handler handler, byte b) {
+        this.f5292a = b;
+        this.f5293b = handler;
     }
 }

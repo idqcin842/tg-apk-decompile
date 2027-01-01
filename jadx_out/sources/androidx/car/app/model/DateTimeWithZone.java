@@ -2,13 +2,13 @@ package androidx.car.app.model;
 
 import java.util.Date;
 import java.util.TimeZone;
-import p000.AbstractC1442pw;
-import p000.ix5;
-import p000.v43;
+import p000.AbstractC0409hx;
+import p000.kp5;
+import p000.w43;
 import p003j$.time.ZonedDateTime;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class DateTimeWithZone {
     private static final long MAX_ZONE_OFFSET_SECONDS = 64800;
@@ -24,18 +24,18 @@ public final class DateTimeWithZone {
 
     public static DateTimeWithZone create(long j, int i, String str) {
         if (j < 0) {
-            ix5.m12226k("Time since epoch must be greater than or equal to zero");
+            kp5.m14729j("Time since epoch must be greater than or equal to zero");
             return null;
         }
         if (Math.abs(i) > MAX_ZONE_OFFSET_SECONDS) {
-            ix5.m12226k("Zone offset not in valid range: -18:00 to +18:00");
+            kp5.m14729j("Zone offset not in valid range: -18:00 to +18:00");
             return null;
         }
         Objects.requireNonNull(str);
         if (!str.isEmpty()) {
             return new DateTimeWithZone(j, i, str);
         }
-        ix5.m12226k("The time zone short name can not be null or empty");
+        kp5.m14729j("The time zone short name can not be null or empty");
         return null;
     }
 
@@ -74,7 +74,7 @@ public final class DateTimeWithZone {
         sb.append(")  zone offset (s): ");
         sb.append(this.mZoneOffsetSeconds);
         sb.append(", zone: ");
-        return AbstractC1442pw.m22210m(sb, this.mZoneShortName, "]");
+        return AbstractC0409hx.m11231l(sb, this.mZoneShortName, "]");
     }
 
     private DateTimeWithZone(long j, int i, String str) {
@@ -88,11 +88,11 @@ public final class DateTimeWithZone {
             Objects.requireNonNull(timeZone);
             return create(j, (int) (timeZone.getOffset(j) / 1000), timeZone.getDisplayName(false, 0));
         }
-        ix5.m12226k("timeSinceEpochMillis must be greater than or equal to zero");
+        kp5.m14729j("timeSinceEpochMillis must be greater than or equal to zero");
         return null;
     }
 
     public static DateTimeWithZone create(ZonedDateTime zonedDateTime) {
-        return v43.m27309a(zonedDateTime);
+        return w43.m30716a(zonedDateTime);
     }
 }

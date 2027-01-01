@@ -1,14 +1,14 @@
 .class public final Lcom/google/android/recaptcha/internal/zzhg;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field private final zza:Ltn4;
+.field private final zza:Lvp4;
 
 
 # direct methods
-.method public constructor <init>(Ltn4;)V
+.method public constructor <init>(Lvp4;)V
     .locals 0
 
     .line 1
@@ -17,7 +17,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lcom/google/android/recaptcha/internal/zzhg;->zza:Ltn4;
+    iput-object p1, p0, Lcom/google/android/recaptcha/internal/zzhg;->zza:Lvp4;
 
     .line 5
     .line 6
@@ -30,11 +30,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/google/android/recaptcha/internal/zzhg;->zza:Ltn4;
+    iget-object p0, p0, Lcom/google/android/recaptcha/internal/zzhg;->zza:Lvp4;
 
     .line 2
     .line 3
-    invoke-interface {p0, p1, p2}, Ltn4;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1, p2}, Lvp4;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 4
     .line 5

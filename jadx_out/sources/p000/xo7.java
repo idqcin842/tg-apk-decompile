@@ -1,14 +1,63 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public interface xo7 {
-    /* renamed from: E */
-    void mo2438E(long j);
+import android.view.View;
+import org.telegram.p006ui.NotificationsCustomSettingsActivity;
 
-    /* renamed from: h */
-    long mo2439h(s63 s63Var);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class xo7 implements Runnable {
 
-    /* renamed from: o */
-    ow9 mo2440o();
+    /* renamed from: a */
+    public final /* synthetic */ byte f86997a;
+
+    /* renamed from: b */
+    public final /* synthetic */ NotificationsCustomSettingsActivity f86998b;
+
+    /* renamed from: c */
+    public final /* synthetic */ jp7 f86999c;
+
+    /* renamed from: d */
+    public final /* synthetic */ View f87000d;
+
+    public /* synthetic */ xo7(NotificationsCustomSettingsActivity notificationsCustomSettingsActivity, jp7 jp7Var, View view, int i, byte b) {
+        this.f86997a = b;
+        this.f86998b = notificationsCustomSettingsActivity;
+        this.f86999c = jp7Var;
+        this.f87000d = view;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f86997a;
+        View view = this.f87000d;
+        jp7 jp7Var = this.f86999c;
+        NotificationsCustomSettingsActivity notificationsCustomSettingsActivity = this.f86998b;
+        switch (b) {
+            case 0:
+                notificationsCustomSettingsActivity.m20585x0(jp7Var, view, false);
+                break;
+            case 1:
+                notificationsCustomSettingsActivity.m20576n0(jp7Var, view);
+                break;
+            case 2:
+                notificationsCustomSettingsActivity.m20581t0(jp7Var, view);
+                break;
+            case 3:
+                notificationsCustomSettingsActivity.m20582u0(jp7Var, view);
+                break;
+            case 4:
+                notificationsCustomSettingsActivity.m20576n0(jp7Var, view);
+                break;
+            default:
+                notificationsCustomSettingsActivity.m20585x0(jp7Var, view, true);
+                break;
+        }
+    }
+
+    public /* synthetic */ xo7(NotificationsCustomSettingsActivity notificationsCustomSettingsActivity, jp7 jp7Var, View view, boolean z, byte b) {
+        this.f86997a = b;
+        this.f86998b = notificationsCustomSettingsActivity;
+        this.f86999c = jp7Var;
+        this.f87000d = view;
+    }
 }

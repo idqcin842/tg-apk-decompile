@@ -3,60 +3,59 @@ package p000;
 import android.content.Context;
 import android.content.DialogInterface;
 import org.telegram.tgnet.ConnectionsManager;
-import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 public final /* synthetic */ class fw2 implements DialogInterface.OnDismissListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f19852a = 0;
+    public final /* synthetic */ byte f19451a = 0;
 
     /* renamed from: b */
-    public final /* synthetic */ boolean[] f19853b;
+    public final /* synthetic */ boolean[] f19452b;
 
     /* renamed from: c */
-    public final /* synthetic */ boolean[] f19854c;
+    public final /* synthetic */ boolean[] f19453c;
 
     /* renamed from: d */
-    public final /* synthetic */ int f19855d;
+    public final /* synthetic */ int f19454d;
 
     /* renamed from: e */
-    public final /* synthetic */ Object f19856e;
+    public final /* synthetic */ Object f19455e;
 
     /* renamed from: f */
-    public final /* synthetic */ Object f19857f;
+    public final /* synthetic */ Object f19456f;
 
     /* renamed from: h */
-    public final /* synthetic */ Object f19858h;
+    public final /* synthetic */ Object f19457h;
 
-    public /* synthetic */ fw2(boolean[] zArr, dl6 dl6Var, boolean[] zArr2, v8c v8cVar, int[] iArr, int i) {
-        this.f19853b = zArr;
-        this.f19856e = dl6Var;
-        this.f19854c = zArr2;
-        this.f19857f = v8cVar;
-        this.f19858h = iArr;
-        this.f19855d = i;
+    public /* synthetic */ fw2(boolean[] zArr, bn6 bn6Var, boolean[] zArr2, twe tweVar, int[] iArr, int i) {
+        this.f19452b = zArr;
+        this.f19455e = bn6Var;
+        this.f19453c = zArr2;
+        this.f19456f = tweVar;
+        this.f19457h = iArr;
+        this.f19454d = i;
     }
 
     @Override // android.content.DialogInterface.OnDismissListener
     public final void onDismiss(DialogInterface dialogInterface) {
-        byte b = this.f19852a;
-        Object obj = this.f19858h;
-        Object obj2 = this.f19857f;
-        int i = this.f19855d;
-        Object obj3 = this.f19856e;
-        boolean[] zArr = this.f19854c;
-        boolean[] zArr2 = this.f19853b;
+        byte b = this.f19451a;
+        Object obj = this.f19457h;
+        Object obj2 = this.f19456f;
+        int i = this.f19454d;
+        Object obj3 = this.f19455e;
+        boolean[] zArr = this.f19453c;
+        boolean[] zArr2 = this.f19452b;
         switch (b) {
             case 0:
-                v8c v8cVar = (v8c) obj2;
+                twe tweVar = (twe) obj2;
                 int[] iArr = (int[]) obj;
                 zArr2[0] = true;
-                ((dl6) obj3).run();
+                ((bn6) obj3).run();
                 if (!zArr[0]) {
                     zArr[0] = true;
-                    v8cVar.mo82a(null);
+                    tweVar.mo153a(null);
                 }
                 if (iArr[0] >= 0) {
                     ConnectionsManager.getInstance(i).cancelRequest(iArr[0], true);
@@ -66,24 +65,24 @@ public final /* synthetic */ class fw2 implements DialogInterface.OnDismissListe
                 break;
             default:
                 Context context = (Context) obj3;
-                TLRPC.User user = (TLRPC.User) obj2;
-                wq0 wq0Var = (wq0) obj;
+                ioc iocVar = (ioc) obj2;
+                nr0 nr0Var = (nr0) obj;
                 if (!zArr2[0] && !zArr[0]) {
                     zArr[0] = true;
-                    u8a.m26442e(context, i, user.f50426id);
-                    wq0Var.mo1633a(Boolean.TRUE, "cancelled");
+                    u9a.m28756e(context, i, iocVar.f30950id);
+                    nr0Var.mo80a(Boolean.TRUE, "cancelled");
                     break;
                 }
                 break;
         }
     }
 
-    public /* synthetic */ fw2(boolean[] zArr, boolean[] zArr2, Context context, int i, TLRPC.User user, wq0 wq0Var) {
-        this.f19853b = zArr;
-        this.f19854c = zArr2;
-        this.f19856e = context;
-        this.f19855d = i;
-        this.f19857f = user;
-        this.f19858h = wq0Var;
+    public /* synthetic */ fw2(boolean[] zArr, boolean[] zArr2, Context context, int i, ioc iocVar, nr0 nr0Var) {
+        this.f19452b = zArr;
+        this.f19453c = zArr2;
+        this.f19455e = context;
+        this.f19454d = i;
+        this.f19456f = iocVar;
+        this.f19457h = nr0Var;
     }
 }

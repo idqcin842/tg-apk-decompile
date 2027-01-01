@@ -2,13 +2,13 @@ package androidx.car.app.model;
 
 import java.util.Collections;
 import java.util.List;
-import p000.i25;
-import p000.sgb;
+import p000.f4e;
+import p000.x55;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class GridTemplate implements sgb {
+public final class GridTemplate implements f4e {
     public static final int ITEM_IMAGE_SHAPE_CIRCLE = 2;
     public static final int ITEM_IMAGE_SHAPE_UNSET = 1;
     public static final int ITEM_SIZE_LARGE = 4;
@@ -85,7 +85,7 @@ public final class GridTemplate implements sgb {
         return "GridTemplate";
     }
 
-    public GridTemplate(i25 i25Var) {
+    public GridTemplate(x55 x55Var) {
         throw null;
     }
 }

@@ -1,6 +1,6 @@
 .class public Lorg/webrtc/DataChannel;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -477,14 +477,14 @@
 
     .line 2
     .line 3
-    new-instance v1, Lh23;
+    new-instance v1, Li23;
 
     .line 4
     .line 5
     const/4 v2, 0x5
 
     .line 6
-    invoke-direct {v1, p0, v2}, Lh23;-><init>(Lorg/webrtc/DataChannel;B)V
+    invoke-direct {v1, p0, v2}, Li23;-><init>(Lorg/webrtc/DataChannel;B)V
 
     .line 7
     .line 8
@@ -520,14 +520,14 @@
 
     .line 2
     .line 3
-    new-instance v1, Lh23;
+    new-instance v1, Li23;
 
     .line 4
     .line 5
     const/4 v2, 0x0
 
     .line 6
-    invoke-direct {v1, p0, v2}, Lh23;-><init>(Lorg/webrtc/DataChannel;B)V
+    invoke-direct {v1, p0, v2}, Li23;-><init>(Lorg/webrtc/DataChannel;B)V
 
     .line 7
     .line 8
@@ -590,20 +590,24 @@
 
     .line 22
     .line 23
-    new-instance v0, Lpy2;
+    new-instance v0, Lsl2;
 
     .line 24
     .line 25
-    invoke-direct {v0}, Lpy2;-><init>()V
+    const/16 v1, 0x8
 
     .line 26
     .line 27
-    .line 28
-    invoke-virtual {p0, v0}, Lorg/webrtc/NativeLifecycleLock;->dispose(Lorg/webrtc/NativeLifecycleLock$NativeDisposer;)V
+    invoke-direct {v0, v1}, Lsl2;-><init>(B)V
 
+    .line 28
     .line 29
     .line 30
+    invoke-virtual {p0, v0}, Lorg/webrtc/NativeLifecycleLock;->dispose(Lorg/webrtc/NativeLifecycleLock$NativeDisposer;)V
+
     .line 31
+    .line 32
+    .line 33
     return-void
 .end method
 
@@ -634,14 +638,14 @@
 
     .line 2
     .line 3
-    new-instance v1, Lh23;
+    new-instance v1, Li23;
 
     .line 4
     .line 5
     const/4 v2, 0x4
 
     .line 6
-    invoke-direct {v1, p0, v2}, Lh23;-><init>(Lorg/webrtc/DataChannel;B)V
+    invoke-direct {v1, p0, v2}, Li23;-><init>(Lorg/webrtc/DataChannel;B)V
 
     .line 7
     .line 8
@@ -677,14 +681,14 @@
 
     .line 2
     .line 3
-    new-instance v1, Lh23;
+    new-instance v1, Li23;
 
     .line 4
     .line 5
     const/4 v2, 0x3
 
     .line 6
-    invoke-direct {v1, p0, v2}, Lh23;-><init>(Lorg/webrtc/DataChannel;B)V
+    invoke-direct {v1, p0, v2}, Li23;-><init>(Lorg/webrtc/DataChannel;B)V
 
     .line 7
     .line 8
@@ -712,7 +716,7 @@
 
     .line 2
     .line 3
-    new-instance v1, Ll62;
+    new-instance v1, Ln62;
 
     .line 4
     .line 5
@@ -720,7 +724,7 @@
 
     .line 6
     .line 7
-    invoke-direct {v1, p0, p1, v2}, Ll62;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v1, p0, p1, v2}, Ln62;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 8
     .line 9
@@ -741,7 +745,7 @@
 
     .line 2
     .line 3
-    new-instance v1, Ll62;
+    new-instance v1, Ln62;
 
     .line 4
     .line 5
@@ -749,7 +753,7 @@
 
     .line 6
     .line 7
-    invoke-direct {v1, p0, p1, v2}, Ll62;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v1, p0, p1, v2}, Ln62;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 8
     .line 9
@@ -785,14 +789,14 @@
 
     .line 2
     .line 3
-    new-instance v1, Lh23;
+    new-instance v1, Li23;
 
     .line 4
     .line 5
     const/4 v2, 0x1
 
     .line 6
-    invoke-direct {v1, p0, v2}, Lh23;-><init>(Lorg/webrtc/DataChannel;B)V
+    invoke-direct {v1, p0, v2}, Li23;-><init>(Lorg/webrtc/DataChannel;B)V
 
     .line 7
     .line 8
@@ -820,14 +824,14 @@
 
     .line 2
     .line 3
-    new-instance v1, Lh23;
+    new-instance v1, Li23;
 
     .line 4
     .line 5
     const/4 v2, 0x2
 
     .line 6
-    invoke-direct {v1, p0, v2}, Lh23;-><init>(Lorg/webrtc/DataChannel;B)V
+    invoke-direct {v1, p0, v2}, Li23;-><init>(Lorg/webrtc/DataChannel;B)V
 
     .line 7
     .line 8

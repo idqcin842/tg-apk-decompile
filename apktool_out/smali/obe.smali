@@ -1,32 +1,31 @@
-.class public interface abstract Lobe;
+.class public final Lobe;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# virtual methods
-.method public abstract a(Ljava/lang/Object;[BIILnh6;)V
-.end method
+# instance fields
+.field public final a:J
 
-.method public abstract b(Ll2e;Ll2e;)Z
-.end method
+.field public final b:J
 
-.method public abstract c(Ll2e;)I
-.end method
 
-.method public abstract d(Ljava/lang/Object;)Z
-.end method
+# direct methods
+.method public constructor <init>(JJ)V
+    .locals 0
 
-.method public abstract e(Ll2e;)I
-.end method
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-.method public abstract f(Ljava/lang/Object;Lm79;)V
-.end method
+    .line 2
+    .line 3
+    .line 4
+    iput-wide p1, p0, Lobe;->a:J
 
-.method public abstract zze()Ll2e;
-.end method
+    .line 5
+    .line 6
+    iput-wide p3, p0, Lobe;->b:J
 
-.method public abstract zzf(Ljava/lang/Object;)V
-.end method
-
-.method public abstract zzg(Ljava/lang/Object;Ljava/lang/Object;)V
+    .line 7
+    .line 8
+    return-void
 .end method

@@ -1,16 +1,15 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class e3d {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public abstract class e3d extends TLObject {
+    public int period;
 
     /* renamed from: a */
-    public final d3d f14384a;
-
-    public e3d(d3d d3dVar) {
-        this.f14384a = d3dVar;
+    public static e3d m5710a(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (e3d) TLObject.TLdeserialize("messages.WidgetPublicData", i != -1189515689 ? i != 71908351 ? null : new f3d() : new g3d(), inputSerializedData, i, z);
     }
-
-    /* renamed from: a */
-    public abstract void mo6128a();
 }

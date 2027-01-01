@@ -1,76 +1,69 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.os.Parcel;
+import android.os.Parcelable;
+import java.util.Arrays;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class a70 implements lo7 {
+public final class a70 extends b70 {
+    public static final Parcelable.Creator<a70> CREATOR = new h7h((byte) 25);
 
     /* renamed from: a */
-    public static final a70 f491a = new a70();
+    public final e14 f507a;
 
     /* renamed from: b */
-    public static final w64 f492b = new w64("projectNumber", AbstractC1442pw.m22213p(AbstractC1442pw.m22212o(bu8.class, new C1036ly(1))));
+    public final String f508b;
 
     /* renamed from: c */
-    public static final w64 f493c = new w64("messageId", AbstractC1442pw.m22213p(AbstractC1442pw.m22212o(bu8.class, new C1036ly(2))));
+    public final int f509c;
 
-    /* renamed from: d */
-    public static final w64 f494d = new w64("instanceId", AbstractC1442pw.m22213p(AbstractC1442pw.m22212o(bu8.class, new C1036ly(3))));
+    public a70(int i, int i2, String str) {
+        try {
+            this.f507a = e14.m5651a(i);
+            this.f508b = str;
+            this.f509c = i2;
+        } catch (d14 e) {
+            throw new IllegalArgumentException(e);
+        }
+    }
 
-    /* renamed from: e */
-    public static final w64 f495e = new w64("messageType", AbstractC1442pw.m22213p(AbstractC1442pw.m22212o(bu8.class, new C1036ly(4))));
+    public final boolean equals(Object obj) {
+        if (!(obj instanceof a70)) {
+            return false;
+        }
+        a70 a70Var = (a70) obj;
+        return fgh.m7029a(this.f507a, a70Var.f507a) && fgh.m7029a(this.f508b, a70Var.f508b) && fgh.m7029a(Integer.valueOf(this.f509c), Integer.valueOf(a70Var.f509c));
+    }
 
-    /* renamed from: f */
-    public static final w64 f496f = new w64("sdkPlatform", AbstractC1442pw.m22213p(AbstractC1442pw.m22212o(bu8.class, new C1036ly(5))));
+    public final int hashCode() {
+        return Arrays.hashCode(new Object[]{this.f507a, this.f508b, Integer.valueOf(this.f509c)});
+    }
 
-    /* renamed from: g */
-    public static final w64 f497g = new w64("packageName", AbstractC1442pw.m22213p(AbstractC1442pw.m22212o(bu8.class, new C1036ly(6))));
+    public final String toString() {
+        d3g d3gVar = new d3g(getClass().getSimpleName(), (byte) 1);
+        String valueOf = String.valueOf((int) this.f507a.f14048a);
+        y2g y2gVar = new y2g((byte) 0);
+        ((d3g) d3gVar.f10643d).f10642c = y2gVar;
+        d3gVar.f10643d = y2gVar;
+        y2gVar.f10643d = valueOf;
+        y2gVar.f10641b = "errorCode";
+        String str = this.f508b;
+        if (str != null) {
+            d3gVar.m4415b(str, "errorMessage");
+        }
+        return d3gVar.toString();
+    }
 
-    /* renamed from: h */
-    public static final w64 f498h = new w64("collapseKey", AbstractC1442pw.m22213p(AbstractC1442pw.m22212o(bu8.class, new C1036ly(7))));
-
-    /* renamed from: i */
-    public static final w64 f499i = new w64("priority", AbstractC1442pw.m22213p(AbstractC1442pw.m22212o(bu8.class, new C1036ly(8))));
-
-    /* renamed from: j */
-    public static final w64 f500j = new w64("ttl", AbstractC1442pw.m22213p(AbstractC1442pw.m22212o(bu8.class, new C1036ly(9))));
-
-    /* renamed from: k */
-    public static final w64 f501k = new w64("topic", AbstractC1442pw.m22213p(AbstractC1442pw.m22212o(bu8.class, new C1036ly(10))));
-
-    /* renamed from: l */
-    public static final w64 f502l = new w64("bulkId", AbstractC1442pw.m22213p(AbstractC1442pw.m22212o(bu8.class, new C1036ly(11))));
-
-    /* renamed from: m */
-    public static final w64 f503m = new w64("event", AbstractC1442pw.m22213p(AbstractC1442pw.m22212o(bu8.class, new C1036ly(12))));
-
-    /* renamed from: n */
-    public static final w64 f504n = new w64("analyticsLabel", AbstractC1442pw.m22213p(AbstractC1442pw.m22212o(bu8.class, new C1036ly(13))));
-
-    /* renamed from: o */
-    public static final w64 f505o = new w64("campaignId", AbstractC1442pw.m22213p(AbstractC1442pw.m22212o(bu8.class, new C1036ly(14))));
-
-    /* renamed from: p */
-    public static final w64 f506p = new w64("composerLabel", AbstractC1442pw.m22213p(AbstractC1442pw.m22212o(bu8.class, new C1036ly(15))));
-
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final void mo111a(Object obj, Object obj2) {
-        wb7 wb7Var = (wb7) obj;
-        mo7 mo7Var = (mo7) obj2;
-        mo7Var.mo6964e(f492b, wb7Var.f80183a);
-        mo7Var.mo6960a(f493c, wb7Var.f80184b);
-        mo7Var.mo6960a(f494d, wb7Var.f80185c);
-        mo7Var.mo6960a(f495e, wb7Var.f80186d);
-        mo7Var.mo6960a(f496f, vb7.ANDROID);
-        mo7Var.mo6960a(f497g, wb7Var.f80187e);
-        mo7Var.mo6960a(f498h, wb7Var.f80188f);
-        mo7Var.mo6963d(f499i, wb7Var.f80189g);
-        mo7Var.mo6963d(f500j, wb7Var.f80190h);
-        mo7Var.mo6960a(f501k, wb7Var.f80191i);
-        mo7Var.mo6964e(f502l, 0L);
-        mo7Var.mo6960a(f503m, tb7.MESSAGE_DELIVERED);
-        mo7Var.mo6960a(f504n, wb7Var.f80192j);
-        mo7Var.mo6964e(f505o, 0L);
-        mo7Var.mo6960a(f506p, wb7Var.f80193k);
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int m14530r = kjh.m14530r(parcel, 20293);
+        byte b = this.f507a.f14048a;
+        kjh.m14529q(parcel, 2, 4);
+        parcel.writeInt(b);
+        kjh.m14524l(parcel, 3, this.f508b);
+        kjh.m14529q(parcel, 4, 4);
+        parcel.writeInt(this.f509c);
+        kjh.m14531s(parcel, m14530r);
     }
 }

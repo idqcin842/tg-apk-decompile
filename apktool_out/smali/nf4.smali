@@ -1,42 +1,30 @@
 .class public final Lnf4;
-.super Lie0;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lfxa;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# virtual methods
-.method public final b(JJJLjava/util/List;[Lei6;)V
-    .locals 0
+# instance fields
+.field public final b:Ljava/lang/Throwable;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/Throwable;)V
+    .locals 1
 
     .line 1
+    const v0, 0x7fffffff
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-direct {p0, v0}, Lfxa;-><init>(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iput-object p1, p0, Lnf4;->b:Ljava/lang/Throwable;
+
+    .line 8
+    .line 9
     return-void
-.end method
-
-.method public final d()I
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final o()I
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final r()Ljava/lang/Object;
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return-object p0
 .end method

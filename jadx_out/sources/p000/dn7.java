@@ -1,21 +1,23 @@
 package p000;
 
-import org.telegram.p006ui.NotificationsCustomSettingsActivity;
+import android.app.Notification;
+import android.graphics.drawable.Icon;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class dn7 extends p73 {
-
-    /* renamed from: F */
-    public final /* synthetic */ NotificationsCustomSettingsActivity f13237F;
-
-    public dn7(NotificationsCustomSettingsActivity notificationsCustomSettingsActivity) {
-        this.f13237F = notificationsCustomSettingsActivity;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public abstract class dn7 {
+    /* renamed from: a */
+    public static void m5136a(Notification.BigPictureStyle bigPictureStyle, Icon icon) {
+        bigPictureStyle.bigPicture(icon);
     }
 
-    @Override // p000.p73
-    /* renamed from: P */
-    public final void mo787P(j59 j59Var) {
-        this.f13237F.f52709a.invalidate();
+    /* renamed from: b */
+    public static void m5137b(Notification.BigPictureStyle bigPictureStyle, CharSequence charSequence) {
+        bigPictureStyle.setContentDescription(charSequence);
+    }
+
+    /* renamed from: c */
+    public static void m5138c(Notification.BigPictureStyle bigPictureStyle, boolean z) {
+        bigPictureStyle.showBigPictureWhenCollapsed(z);
     }
 }

@@ -2,17 +2,17 @@ package androidx.car.app.navigation.model;
 
 import java.util.Collections;
 import java.util.List;
-import p000.erd;
-import p000.ug9;
+import p000.lbb;
+import p000.mjg;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class Lane {
     private final List<LaneDirection> mDirections;
 
     public Lane(List<LaneDirection> list) {
-        this.mDirections = erd.m6886a(list);
+        this.mDirections = mjg.m16777a(list);
     }
 
     public boolean equals(Object obj) {
@@ -37,7 +37,7 @@ public final class Lane {
     public String toString() {
         StringBuilder sb = new StringBuilder("[direction count: ");
         List<LaneDirection> list = this.mDirections;
-        return ug9.m26551k(sb, list != null ? list.size() : 0, "]");
+        return lbb.m15365j(sb, list != null ? list.size() : 0, "]");
     }
 
     private Lane() {

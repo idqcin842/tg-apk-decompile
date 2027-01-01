@@ -1,34 +1,29 @@
 package p000;
 
-import android.animation.ValueAnimator;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class xh7 implements ValueAnimator.AnimatorUpdateListener {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class xh7 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f83842a;
+    public final int f86068a;
 
     /* renamed from: b */
-    public final /* synthetic */ ui7 f83843b;
+    public final int f86069b;
 
-    public /* synthetic */ xh7(ui7 ui7Var, byte b) {
-        this.f83842a = b;
-        this.f83843b = ui7Var;
-    }
+    /* renamed from: c */
+    public final int f86070c;
 
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        byte b = this.f83842a;
-        ui7 ui7Var = this.f83843b;
-        switch (b) {
-            case 0:
-                ui7Var.f73277F = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                ui7Var.m26690b2();
-                break;
-            default:
-                ui7Var.m26708n1();
-                break;
-        }
+    /* renamed from: d */
+    public final int f86071d;
+
+    /* renamed from: e */
+    public final int f86072e;
+
+    public xh7(int i, int i2, int i3, int i4, int i5) {
+        this.f86068a = i;
+        this.f86069b = i2;
+        this.f86070c = i3;
+        this.f86071d = i4;
+        this.f86072e = i5;
     }
 }

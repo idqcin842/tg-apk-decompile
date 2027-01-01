@@ -1,33 +1,26 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class yvb implements ns8 {
+public final class yvb extends wvb {
+    public String slug;
 
-    /* renamed from: a */
-    public final /* synthetic */ TLRPC.TL_forumTopic f88389a;
-
-    /* renamed from: b */
-    public final /* synthetic */ zvb f88390b;
-
-    public yvb(zvb zvbVar, TLRPC.TL_forumTopic tL_forumTopic) {
-        this.f88390b = zvbVar;
-        this.f88389a = tL_forumTopic;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputSavedStarGiftSlug";
     }
 
-    @Override // p000.ns8
-    /* renamed from: l */
-    public final void mo11235l() {
-        cwb cwbVar = this.f88390b.f91551a;
-        TLRPC.TL_forumTopic tL_forumTopic = this.f88389a;
-        cwbVar.m4689Z(tL_forumTopic.f50321id);
-        AbstractC1097nl.m16744f3(new pvb(this, tL_forumTopic, (byte) 1), 300L);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.slug = inputSerializedData.readString(z);
     }
 
-    @Override // p000.ns8
-    /* renamed from: i */
-    public final void mo11233i(kn7 kn7Var) {
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(545636920);
+        outputSerializedData.writeString(this.slug);
     }
 }

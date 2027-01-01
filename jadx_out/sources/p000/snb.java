@@ -1,45 +1,29 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class snb implements zb7 {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.Vector;
 
-    /* renamed from: a */
-    public final long f67180a;
-
-    public snb(long j) {
-        this.f67180a = j;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class snb extends rnb {
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "emojiGroup";
     }
 
-    @Override // p000.zb7
-    /* renamed from: a */
-    public final uj4 mo1141a() {
-        return null;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.title = inputSerializedData.readString(z);
+        this.icon_emoji_id = inputSerializedData.readInt64(z);
+        this.emoticons = Vector.deserializeString(inputSerializedData, z);
     }
 
-    @Override // p000.zb7
-    /* renamed from: c */
-    public final byte[] mo1143c() {
-        return null;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        return obj != null && snb.class == obj.getClass() && this.f67180a == ((snb) obj).f67180a;
-    }
-
-    public final int hashCode() {
-        return qne.m22788b(this.f67180a) + 527;
-    }
-
-    public final String toString() {
-        return "ThumbnailMetadata: presentationTimeUs=" + this.f67180a;
-    }
-
-    @Override // p000.zb7
-    /* renamed from: b */
-    public final void mo1142b(ip6 ip6Var) {
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(2056961449);
+        outputSerializedData.writeString(this.title);
+        outputSerializedData.writeInt64(this.icon_emoji_id);
+        Vector.serializeString(outputSerializedData, this.emoticons);
     }
 }

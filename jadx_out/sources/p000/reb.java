@@ -1,72 +1,97 @@
 package p000;
 
-import org.telegram.tgnet.ConnectionsManager;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class reb {
+public final class reb extends TLObject {
 
     /* renamed from: a */
-    public int f62998a;
+    public static final /* synthetic */ int f66028a = 0;
+    public int api_id;
+    public String app_name;
+    public String app_version;
+    public boolean call_requests_disabled;
+    public String country;
+    public boolean current;
+    public int date_active;
+    public int date_created;
+    public String device_model;
+    public boolean encrypted_requests_disabled;
+    public int flags;
+    public long hash;
 
-    /* renamed from: b */
-    public int f62999b;
+    /* renamed from: ip */
+    public String f66029ip;
+    public boolean official_app;
+    public boolean password_pending;
+    public String platform;
+    public String region;
+    public boolean sim_bind_primary;
+    public String system_version;
+    public boolean unconfirmed;
 
-    /* renamed from: c */
-    public int f63000c;
-
-    /* renamed from: d */
-    public int f63001d;
-
-    /* renamed from: e */
-    public int f63002e;
-
-    /* renamed from: f */
-    public float[] f63003f;
-
-    /* renamed from: g */
-    public boolean f63004g;
-
-    /* renamed from: a */
-    public final int m23470a(int i) {
-        if (i <= 0) {
-            return ConnectionsManager.DEFAULT_DATACENTER_ID;
-        }
-        int i2 = 0;
-        for (float f : this.f63003f) {
-            i2 = f <= i ? i2 + 1 : i2 + ((int) Math.ceil((r3 * 1.12f) / r4));
-        }
-        return Math.max(1, i2);
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "authorization";
     }
 
-    /* renamed from: b */
-    public final int m23471b(int i) {
-        int i2;
-        int i3;
-        if (!this.f63004g && i > 1 && this.f63003f != null) {
-            int i4 = this.f63001d;
-            int i5 = this.f63002e;
-            if (i4 < i5) {
-                if (m23470a(i5) > i) {
-                    i2 = this.f63000c;
-                    i3 = this.f63002e;
-                    return i2 + i3;
-                }
-                int i6 = this.f63001d;
-                int i7 = this.f63002e;
-                while (i6 < i7) {
-                    int i8 = (i6 + i7) >>> 1;
-                    if (m23470a(i8) <= i) {
-                        i7 = i8;
-                    } else {
-                        i6 = i8 + 1;
-                    }
-                }
-                return this.f63000c + i6;
-            }
-        }
-        i2 = this.f63000c;
-        i3 = this.f63002e;
-        return i2 + i3;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.current = TLObject.hasFlag(readInt32, 1);
+        this.official_app = TLObject.hasFlag(this.flags, 2);
+        this.password_pending = TLObject.hasFlag(this.flags, 4);
+        this.encrypted_requests_disabled = TLObject.hasFlag(this.flags, 8);
+        this.call_requests_disabled = TLObject.hasFlag(this.flags, 16);
+        this.unconfirmed = TLObject.hasFlag(this.flags, 32);
+        this.sim_bind_primary = TLObject.hasFlag(this.flags, 64);
+        this.hash = inputSerializedData.readInt64(z);
+        this.device_model = inputSerializedData.readString(z);
+        this.platform = inputSerializedData.readString(z);
+        this.system_version = inputSerializedData.readString(z);
+        this.api_id = inputSerializedData.readInt32(z);
+        this.app_name = inputSerializedData.readString(z);
+        this.app_version = inputSerializedData.readString(z);
+        this.date_created = inputSerializedData.readInt32(z);
+        this.date_active = inputSerializedData.readInt32(z);
+        this.f66029ip = inputSerializedData.readString(z);
+        this.country = inputSerializedData.readString(z);
+        this.region = inputSerializedData.readString(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1392388579);
+        int flag = TLObject.setFlag(this.flags, 1, this.current);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.official_app);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 4, this.password_pending);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 8, this.encrypted_requests_disabled);
+        this.flags = flag4;
+        int flag5 = TLObject.setFlag(flag4, 16, this.call_requests_disabled);
+        this.flags = flag5;
+        int flag6 = TLObject.setFlag(flag5, 32, this.unconfirmed);
+        this.flags = flag6;
+        int flag7 = TLObject.setFlag(flag6, 64, this.sim_bind_primary);
+        this.flags = flag7;
+        outputSerializedData.writeInt32(flag7);
+        outputSerializedData.writeInt64(this.hash);
+        outputSerializedData.writeString(this.device_model);
+        outputSerializedData.writeString(this.platform);
+        outputSerializedData.writeString(this.system_version);
+        outputSerializedData.writeInt32(this.api_id);
+        outputSerializedData.writeString(this.app_name);
+        outputSerializedData.writeString(this.app_version);
+        outputSerializedData.writeInt32(this.date_created);
+        outputSerializedData.writeInt32(this.date_active);
+        outputSerializedData.writeString(this.f66029ip);
+        outputSerializedData.writeString(this.country);
+        outputSerializedData.writeString(this.region);
     }
 }

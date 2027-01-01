@@ -1,20 +1,20 @@
 package org.telegram.p006ui.Stories.recorder;
 
 import org.telegram.messenger.Utilities;
-import p000.AbstractC1097nl;
-import p000.ib7;
-import p000.o8c;
-import p000.tr3;
+import p000.AbstractC0361gm;
+import p000.ks3;
+import p000.mwe;
+import p000.wc7;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 public class FfmpegAudioWaveformLoader {
-    private o8c onChunkReceived;
+    private mwe onChunkReceived;
     private volatile boolean running = true;
 
-    public FfmpegAudioWaveformLoader(String str, int i, o8c o8cVar) {
-        this.onChunkReceived = o8cVar;
-        Utilities.f50158h.m10678b(new ib7((Object) this, (Object) str, i, (byte) 25));
+    public FfmpegAudioWaveformLoader(String str, int i, mwe mweVar) {
+        this.onChunkReceived = mweVar;
+        Utilities.f52014h.m31119b(new wc7((Object) this, (Object) str, i, (byte) 26));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -28,14 +28,14 @@ public class FfmpegAudioWaveformLoader {
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void lambda$receiveChunk$1(short[] sArr, int i) {
-        this.onChunkReceived.mo1633a(sArr, Integer.valueOf(i));
+        this.onChunkReceived.mo80a(sArr, Integer.valueOf(i));
     }
 
     private void receiveChunk(short[] sArr, int i) {
-        AbstractC1097nl.m16739e3(new ib7((Object) this, (Object) sArr, i, (byte) 26));
+        AbstractC0361gm.m8909h3(new wc7((Object) this, (Object) sArr, i, (byte) 27));
     }
 
     public void destroy() {
-        Utilities.f50158h.m10678b(new tr3((Object) this, (byte) 17));
+        Utilities.f52014h.m31119b(new ks3((Object) this, (byte) 22));
     }
 }

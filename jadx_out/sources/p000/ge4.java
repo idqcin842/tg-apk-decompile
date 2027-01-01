@@ -1,39 +1,33 @@
 package p000;
 
-import android.util.Log;
-import java.util.ArrayList;
-import java.util.Iterator;
-import java.util.concurrent.atomic.AtomicReference;
+import android.content.Context;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ge4 implements cb0 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ge4 extends yh4 {
 
-    /* renamed from: a */
-    public static final AtomicReference f22210a = new AtomicReference();
+    /* renamed from: b0 */
+    public final /* synthetic */ byte f22140b0;
 
-    @Override // p000.cb0
-    /* renamed from: a */
-    public final void mo3746a(boolean z) {
-        synchronized (ie4.f29781j) {
-            ArrayList arrayList = new ArrayList(ie4.f29782k.values());
-            int size = arrayList.size();
-            int i = 0;
-            while (i < size) {
-                Object obj = arrayList.get(i);
-                i++;
-                ie4 ie4Var = (ie4) obj;
-                if (ie4Var.f29787e.get()) {
-                    Log.d("FirebaseApp", "Notifying background state change listeners.");
-                    Iterator it = ie4Var.f29791i.iterator();
-                    while (it.hasNext()) {
-                        ie4 ie4Var2 = ((fe4) it.next()).f18234a;
-                        if (!z) {
-                            ((x63) ie4Var2.f29790h.get()).m30251c();
-                        }
-                    }
-                }
-            }
+    /* renamed from: c0 */
+    public final /* synthetic */ Object f22141c0;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ ge4(byte b, Context context, Object obj) {
+        super(context, null);
+        this.f22140b0 = b;
+        this.f22141c0 = obj;
+    }
+
+    @Override // p000.yh4
+    public final int getColumnsCount() {
+        byte b = this.f22140b0;
+        Object obj = this.f22141c0;
+        switch (b) {
+            case 0:
+                return ((te4) obj).f72018s;
+            default:
+                return ((re4) obj).f66002d.f72018s;
         }
     }
 }

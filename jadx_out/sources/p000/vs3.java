@@ -1,54 +1,54 @@
 package p000;
 
-import android.text.InputFilter;
-import android.text.Spanned;
-import android.widget.TextView;
+import android.graphics.drawable.Drawable;
+import org.telegram.messenger.ImageReceiver;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class vs3 implements InputFilter {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class vs3 implements km5 {
 
     /* renamed from: a */
-    public final TextView f77660a;
+    public final /* synthetic */ ws3 f79763a;
 
     /* renamed from: b */
-    public us3 f77661b;
+    public final /* synthetic */ boolean f79764b;
 
-    public vs3(TextView textView) {
-        this.f77660a = textView;
+    /* renamed from: c */
+    public final /* synthetic */ h27 f79765c;
+
+    /* renamed from: d */
+    public final /* synthetic */ xs3 f79766d;
+
+    public vs3(xs3 xs3Var, ws3 ws3Var, boolean z, h27 h27Var) {
+        this.f79766d = xs3Var;
+        this.f79763a = ws3Var;
+        this.f79764b = z;
+        this.f79765c = h27Var;
     }
 
-    /* JADX WARN: Code restructure failed: missing block: B:8:0x0016, code lost:
-    
-        if (r1 != 3) goto L24;
-     */
-    @Override // android.text.InputFilter
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final CharSequence filter(CharSequence charSequence, int i, int i2, Spanned spanned, int i3, int i4) {
-        TextView textView = this.f77660a;
-        if (!textView.isInEditMode()) {
-            int m21143b = os3.m21142a().m21143b();
-            if (m21143b != 0) {
-                if (m21143b == 1) {
-                    if ((i4 != 0 || i3 != 0 || spanned.length() != 0 || charSequence != textView.getText()) && charSequence != null) {
-                        if (i != 0 || i2 != charSequence.length()) {
-                            charSequence = charSequence.subSequence(i, i2);
-                        }
-                        return os3.m21142a().m21146e(0, charSequence.length(), charSequence);
-                    }
-                }
+    @Override // p000.km5
+    /* renamed from: I */
+    public final void mo2859I(ImageReceiver imageReceiver) {
+        h27 h27Var;
+        if (this.f79764b && (h27Var = this.f79765c) != null && h27Var.m9843Q2() && imageReceiver.m18945x() != null && imageReceiver.m18945x().f73961y == null) {
+            try {
+                this.f79766d.f87342K.performHapticFeedback(3, 1);
+            } catch (Exception unused) {
             }
-            os3 m21142a = os3.m21142a();
-            us3 us3Var = this.f77661b;
-            if (us3Var == null) {
-                us3Var = new us3(textView, this);
-                this.f77661b = us3Var;
-            }
-            m21142a.m21147f(us3Var);
-            return charSequence;
         }
-        return charSequence;
+    }
+
+    @Override // p000.km5
+    /* renamed from: S */
+    public final void mo2860S(ImageReceiver imageReceiver, boolean z, boolean z2, boolean z3) {
+        ImageReceiver imageReceiver2 = this.f79763a.f83825r;
+        if (imageReceiver2.m18945x() != null) {
+            imageReceiver2.m18945x().m28421J(0, false, true);
+        }
+    }
+
+    @Override // p000.km5
+    /* renamed from: c0 */
+    public final void mo2864c0(int i, Drawable drawable) {
     }
 }

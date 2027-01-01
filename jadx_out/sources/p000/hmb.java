@@ -1,38 +1,60 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class hmb implements omb {
+public final class hmb extends TLObject {
 
     /* renamed from: a */
-    public boolean f27597a;
+    public static final /* synthetic */ int f27566a = 0;
+    public long bot_id;
+    public int commission_permille;
+    public int date;
+    public int duration_months;
+    private int flags;
+    public long participants;
+    public long revenue;
+    public boolean revoked;
+    public String url;
 
-    /* renamed from: b */
-    public final /* synthetic */ vr1 f27598b;
-
-    public hmb(vr1 vr1Var, boolean z) {
-        this.f27598b = vr1Var;
-        this.f27597a = z;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "connectedBotStarRef";
     }
 
-    @Override // p000.omb
-    /* renamed from: W */
-    public final boolean mo10829W() {
-        return true;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.revoked = TLObject.hasFlag(readInt32, 2);
+        this.url = inputSerializedData.readString(z);
+        this.date = inputSerializedData.readInt32(z);
+        this.bot_id = inputSerializedData.readInt64(z);
+        this.commission_permille = inputSerializedData.readInt32(z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.duration_months = inputSerializedData.readInt32(z);
+        }
+        this.participants = inputSerializedData.readInt64(z);
+        this.revenue = inputSerializedData.readInt64(z);
     }
 
-    @Override // p000.omb
-    /* renamed from: b */
-    public final boolean mo10830b() {
-        return this.f27597a;
-    }
-
-    @Override // p000.omb
-    /* renamed from: u0 */
-    public final void mo10831u0(boolean z) {
-        boolean z2 = !this.f27597a;
-        this.f27597a = z2;
-        tr1 tr1Var = this.f27598b.f76779Da;
-        tr1Var.m26085r(tr1Var.f71242f, tr1Var.f71243g, z, Boolean.valueOf(z2), false);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(429997937);
+        int flag = TLObject.setFlag(this.flags, 2, this.revoked);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeString(this.url);
+        outputSerializedData.writeInt32(this.date);
+        outputSerializedData.writeInt64(this.bot_id);
+        outputSerializedData.writeInt32(this.commission_permille);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeInt32(this.duration_months);
+        }
+        outputSerializedData.writeInt64(this.participants);
+        outputSerializedData.writeInt64(this.revenue);
     }
 }

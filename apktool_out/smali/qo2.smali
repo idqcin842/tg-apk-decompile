@@ -1,16 +1,18 @@
 .class public final Lqo2;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public a:I
+.field public final a:Laf0;
 
-.field public final b:I
+.field public final b:Loo2;
+
+.field public final c:Lpo2;
 
 
 # direct methods
-.method public constructor <init>(II)V
+.method public constructor <init>(Laf0;Loo2;Lpo2;)V
     .locals 0
 
     .line 1
@@ -19,79 +21,17 @@
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Lqo2;->a:I
+    iput-object p1, p0, Lqo2;->a:Laf0;
 
     .line 5
     .line 6
-    iput p2, p0, Lqo2;->b:I
+    iput-object p2, p0, Lqo2;->b:Loo2;
 
     .line 7
     .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "Entry{count="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget v1, p0, Lqo2;->a:I
+    iput-object p3, p0, Lqo2;->c:Lpo2;
 
     .line 9
     .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string v1, ", offset="
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    iget p0, p0, Lqo2;->b:I
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    .line 23
-    const/16 p0, 0x7d
-
-    .line 24
-    .line 25
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 26
-    .line 27
-    .line 28
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 29
-    .line 30
-    .line 31
-    move-result-object p0
-
-    .line 32
-    return-object p0
+    return-void
 .end method

@@ -1,8 +1,8 @@
 package com.google.android.recaptcha.internal;
 
-import p000.p0d;
+import p000.omf;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class zzji implements zzjt {
     public static final zzji zza = new zzji();
@@ -14,7 +14,7 @@ public final class zzji implements zzjt {
     public final void zza(int i, zziz zzizVar, zzzt... zzztVarArr) {
         boolean z = true;
         if (zzztVarArr.length != 1) {
-            p0d.m21366d(4, 3, null);
+            omf.m18722e(4, 3, null);
             return;
         }
         Object zza2 = zzizVar.zzc().zza(zzztVarArr[0]);
@@ -22,7 +22,7 @@ public final class zzji implements zzjt {
             zza2 = null;
         }
         if (zza2 == null) {
-            p0d.m21366d(4, 5, null);
+            omf.m18722e(4, 5, null);
             return;
         }
         try {
@@ -42,7 +42,7 @@ public final class zzji implements zzjt {
                 }
                 zzc.zze(i, Boolean.valueOf(z));
             } catch (Exception e2) {
-                p0d.m21366d(6, 8, e2);
+                omf.m18722e(6, 8, e2);
             }
         } catch (zzdm e3) {
             throw e3;

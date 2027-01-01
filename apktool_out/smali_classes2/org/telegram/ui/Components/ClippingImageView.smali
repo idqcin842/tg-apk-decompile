@@ -1,38 +1,38 @@
 .class public Lorg/telegram/ui/Components/ClippingImageView;
 .super Landroid/view/View;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
-.field public static final R:[F
+.field public static final U:[F
 
 
 # instance fields
-.field public final E:[I
+.field public final H:[I
 
-.field public F:Landroid/graphics/BitmapShader;
+.field public I:Landroid/graphics/BitmapShader;
 
-.field public final G:Landroid/graphics/Paint;
+.field public final J:Landroid/graphics/Paint;
 
-.field public final H:Landroid/graphics/RectF;
+.field public final K:Landroid/graphics/RectF;
 
-.field public final I:Landroid/graphics/RectF;
+.field public final L:Landroid/graphics/RectF;
 
-.field public final J:Landroid/graphics/Matrix;
+.field public final M:Landroid/graphics/Matrix;
 
-.field private K:Landroid/graphics/Path;
+.field private N:Landroid/graphics/Path;
 
-.field public L:Z
-
-.field public M:F
-
-.field public N:Z
-
-.field public O:[[F
+.field public O:Z
 
 .field public P:F
 
-.field public Q:F
+.field public Q:Z
+
+.field public R:[[F
+
+.field public S:F
+
+.field public T:F
 
 .field public a:I
 
@@ -54,7 +54,7 @@
 
 .field public final s:Landroid/graphics/Paint;
 
-.field public w:Lyj5;
+.field public w:Lhm5;
 
 .field public final x:Landroid/graphics/Matrix;
 
@@ -74,7 +74,7 @@
 
     .line 4
     .line 5
-    sput-object v0, Lorg/telegram/ui/Components/ClippingImageView;->R:[F
+    sput-object v0, Lorg/telegram/ui/Components/ClippingImageView;->U:[F
 
     .line 6
     .line 7
@@ -97,7 +97,7 @@
 
     .line 6
     .line 7
-    iput-object p1, p0, Lorg/telegram/ui/Components/ClippingImageView;->E:[I
+    iput-object p1, p0, Lorg/telegram/ui/Components/ClippingImageView;->H:[I
 
     .line 8
     .line 9
@@ -110,7 +110,7 @@
     .line 12
     .line 13
     .line 14
-    iput-object p1, p0, Lorg/telegram/ui/Components/ClippingImageView;->K:Landroid/graphics/Path;
+    iput-object p1, p0, Lorg/telegram/ui/Components/ClippingImageView;->N:Landroid/graphics/Path;
 
     .line 15
     .line 16
@@ -173,7 +173,7 @@
     .line 45
     .line 46
     .line 47
-    iput-object p1, p0, Lorg/telegram/ui/Components/ClippingImageView;->I:Landroid/graphics/RectF;
+    iput-object p1, p0, Lorg/telegram/ui/Components/ClippingImageView;->L:Landroid/graphics/RectF;
 
     .line 48
     .line 49
@@ -189,7 +189,7 @@
     .line 53
     .line 54
     .line 55
-    iput-object p1, p0, Lorg/telegram/ui/Components/ClippingImageView;->G:Landroid/graphics/Paint;
+    iput-object p1, p0, Lorg/telegram/ui/Components/ClippingImageView;->J:Landroid/graphics/Paint;
 
     .line 56
     .line 57
@@ -202,7 +202,7 @@
     .line 60
     .line 61
     .line 62
-    iput-object p1, p0, Lorg/telegram/ui/Components/ClippingImageView;->H:Landroid/graphics/RectF;
+    iput-object p1, p0, Lorg/telegram/ui/Components/ClippingImageView;->K:Landroid/graphics/RectF;
 
     .line 63
     .line 64
@@ -215,7 +215,7 @@
     .line 67
     .line 68
     .line 69
-    iput-object p1, p0, Lorg/telegram/ui/Components/ClippingImageView;->J:Landroid/graphics/Matrix;
+    iput-object p1, p0, Lorg/telegram/ui/Components/ClippingImageView;->M:Landroid/graphics/Matrix;
 
     .line 70
     .line 71
@@ -228,7 +228,7 @@
     .locals 0
 
     .line 1
-    iget p0, p0, Lorg/telegram/ui/Components/ClippingImageView;->M:F
+    iget p0, p0, Lorg/telegram/ui/Components/ClippingImageView;->P:F
 
     .line 2
     .line 3
@@ -239,7 +239,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/Components/ClippingImageView;->w:Lyj5;
+    iget-object p0, p0, Lorg/telegram/ui/Components/ClippingImageView;->w:Lhm5;
 
     .line 2
     .line 3
@@ -247,7 +247,7 @@
 
     .line 4
     .line 5
-    iget-object p0, p0, Lyj5;->c:Landroid/graphics/Bitmap;
+    iget-object p0, p0, Lhm5;->c:Landroid/graphics/Bitmap;
 
     .line 6
     .line 7
@@ -261,11 +261,11 @@
     return-object p0
 .end method
 
-.method public getBitmapHolder()Lyj5;
+.method public getBitmapHolder()Lhm5;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/Components/ClippingImageView;->w:Lyj5;
+    iget-object p0, p0, Lorg/telegram/ui/Components/ClippingImageView;->w:Lhm5;
 
     .line 2
     .line 3
@@ -504,7 +504,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/Components/ClippingImageView;->E:[I
+    iget-object p0, p0, Lorg/telegram/ui/Components/ClippingImageView;->H:[I
 
     .line 2
     .line 3
@@ -523,7 +523,7 @@
     move-result v0
 
     .line 5
-    iget p0, p0, Lorg/telegram/ui/Components/ClippingImageView;->P:F
+    iget p0, p0, Lorg/telegram/ui/Components/ClippingImageView;->S:F
 
     .line 6
     .line 7
@@ -557,7 +557,7 @@
 
     .line 10
     .line 11
-    iget-object v2, v0, Lorg/telegram/ui/Components/ClippingImageView;->w:Lyj5;
+    iget-object v2, v0, Lorg/telegram/ui/Components/ClippingImageView;->w:Lhm5;
 
     .line 12
     .line 13
@@ -565,7 +565,7 @@
 
     .line 14
     .line 15
-    iget-object v2, v2, Lyj5;->c:Landroid/graphics/Bitmap;
+    iget-object v2, v2, Lhm5;->c:Landroid/graphics/Bitmap;
 
     .line 16
     .line 17
@@ -610,7 +610,7 @@
 
     .line 37
     .line 38
-    iget-object v7, v0, Lorg/telegram/ui/Components/ClippingImageView;->I:Landroid/graphics/RectF;
+    iget-object v7, v0, Lorg/telegram/ui/Components/ClippingImageView;->L:Landroid/graphics/RectF;
 
     .line 39
     .line 40
@@ -632,7 +632,7 @@
 
     .line 47
     .line 48
-    iget-object v3, v0, Lorg/telegram/ui/Components/ClippingImageView;->J:Landroid/graphics/Matrix;
+    iget-object v3, v0, Lorg/telegram/ui/Components/ClippingImageView;->M:Landroid/graphics/Matrix;
 
     .line 49
     .line 50
@@ -709,7 +709,7 @@
     sub-float/2addr v4, v12
 
     .line 81
-    iget-object v12, v0, Lorg/telegram/ui/Components/ClippingImageView;->H:Landroid/graphics/RectF;
+    iget-object v12, v0, Lorg/telegram/ui/Components/ClippingImageView;->K:Landroid/graphics/RectF;
 
     .line 82
     .line 83
@@ -718,11 +718,11 @@
     .line 84
     .line 85
     .line 86
-    iget-object v4, v0, Lorg/telegram/ui/Components/ClippingImageView;->w:Lyj5;
+    iget-object v4, v0, Lorg/telegram/ui/Components/ClippingImageView;->w:Lhm5;
 
     .line 87
     .line 88
-    iget-object v4, v4, Lyj5;->c:Landroid/graphics/Bitmap;
+    iget-object v4, v4, Lhm5;->c:Landroid/graphics/Bitmap;
 
     .line 89
     .line 90
@@ -752,11 +752,11 @@
     int-to-float v4, v4
 
     .line 100
-    iget-object v14, v0, Lorg/telegram/ui/Components/ClippingImageView;->w:Lyj5;
+    iget-object v14, v0, Lorg/telegram/ui/Components/ClippingImageView;->w:Lhm5;
 
     .line 101
     .line 102
-    iget-object v14, v14, Lyj5;->c:Landroid/graphics/Bitmap;
+    iget-object v14, v14, Lhm5;->c:Landroid/graphics/Bitmap;
 
     .line 103
     .line 104
@@ -796,7 +796,7 @@
 
     .line 119
     .line 120
-    sget-object v15, Lnl;->a:Landroid/graphics/Typeface;
+    sget-object v15, Lgm;->a:Landroid/graphics/Typeface;
 
     .line 121
     .line 122
@@ -1145,7 +1145,7 @@
     .line 283
     .line 284
     .line 285
-    iget-object v4, v0, Lorg/telegram/ui/Components/ClippingImageView;->F:Landroid/graphics/BitmapShader;
+    iget-object v4, v0, Lorg/telegram/ui/Components/ClippingImageView;->I:Landroid/graphics/BitmapShader;
 
     .line 286
     .line 287
@@ -1228,14 +1228,14 @@
     .line 320
     .line 321
     :goto_a
-    iget-object v2, v0, Lorg/telegram/ui/Components/ClippingImageView;->E:[I
+    iget-object v2, v0, Lorg/telegram/ui/Components/ClippingImageView;->H:[I
 
     .line 322
     .line 323
     array-length v3, v2
 
     .line 324
-    sget-object v4, Lorg/telegram/ui/Components/ClippingImageView;->R:[F
+    sget-object v4, Lorg/telegram/ui/Components/ClippingImageView;->U:[F
 
     .line 325
     .line 326
@@ -1273,7 +1273,7 @@
 
     .line 341
     :cond_e
-    iget-object v2, v0, Lorg/telegram/ui/Components/ClippingImageView;->K:Landroid/graphics/Path;
+    iget-object v2, v0, Lorg/telegram/ui/Components/ClippingImageView;->N:Landroid/graphics/Path;
 
     .line 342
     .line 343
@@ -1282,7 +1282,7 @@
     .line 344
     .line 345
     .line 346
-    iget-object v2, v0, Lorg/telegram/ui/Components/ClippingImageView;->K:Landroid/graphics/Path;
+    iget-object v2, v0, Lorg/telegram/ui/Components/ClippingImageView;->N:Landroid/graphics/Path;
 
     .line 347
     .line 348
@@ -1295,7 +1295,7 @@
     .line 351
     .line 352
     .line 353
-    iget-object v2, v0, Lorg/telegram/ui/Components/ClippingImageView;->K:Landroid/graphics/Path;
+    iget-object v2, v0, Lorg/telegram/ui/Components/ClippingImageView;->N:Landroid/graphics/Path;
 
     .line 354
     .line 355
@@ -1304,11 +1304,11 @@
     .line 356
     .line 357
     .line 358
-    iget-object v2, v0, Lorg/telegram/ui/Components/ClippingImageView;->K:Landroid/graphics/Path;
+    iget-object v2, v0, Lorg/telegram/ui/Components/ClippingImageView;->N:Landroid/graphics/Path;
 
     .line 359
     .line 360
-    iget-object v0, v0, Lorg/telegram/ui/Components/ClippingImageView;->G:Landroid/graphics/Paint;
+    iget-object v0, v0, Lorg/telegram/ui/Components/ClippingImageView;->J:Landroid/graphics/Paint;
 
     .line 361
     .line 362
@@ -1864,11 +1864,11 @@
     .line 609
     .line 610
     :try_start_0
-    iget-object v2, v0, Lorg/telegram/ui/Components/ClippingImageView;->w:Lyj5;
+    iget-object v2, v0, Lorg/telegram/ui/Components/ClippingImageView;->w:Lhm5;
 
     .line 611
     .line 612
-    iget-object v2, v2, Lyj5;->c:Landroid/graphics/Bitmap;
+    iget-object v2, v2, Lhm5;->c:Landroid/graphics/Bitmap;
 
     .line 613
     .line 614
@@ -1890,7 +1890,7 @@
     move-exception v0
 
     .line 621
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 622
     .line 623
@@ -1909,7 +1909,7 @@
     .locals 0
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/Components/ClippingImageView;->Q:F
+    iput p1, p0, Lorg/telegram/ui/Components/ClippingImageView;->T:F
 
     .line 2
     .line 3
@@ -1920,7 +1920,7 @@
     .locals 0
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/Components/ClippingImageView;->P:F
+    iput p1, p0, Lorg/telegram/ui/Components/ClippingImageView;->S:F
 
     .line 2
     .line 3
@@ -1931,11 +1931,11 @@
     .locals 7
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/Components/ClippingImageView;->M:F
+    iput p1, p0, Lorg/telegram/ui/Components/ClippingImageView;->P:F
 
     .line 2
     .line 3
-    iget-object v0, p0, Lorg/telegram/ui/Components/ClippingImageView;->O:[[F
+    iget-object v0, p0, Lorg/telegram/ui/Components/ClippingImageView;->R:[[F
 
     .line 4
     .line 5
@@ -1975,7 +1975,7 @@
     .line 19
     .line 20
     .line 21
-    iget-object v0, p0, Lorg/telegram/ui/Components/ClippingImageView;->O:[[F
+    iget-object v0, p0, Lorg/telegram/ui/Components/ClippingImageView;->R:[[F
 
     .line 22
     .line 23
@@ -1998,7 +1998,7 @@
     sub-float/2addr v0, v2
 
     .line 32
-    iget v4, p0, Lorg/telegram/ui/Components/ClippingImageView;->M:F
+    iget v4, p0, Lorg/telegram/ui/Components/ClippingImageView;->P:F
 
     .line 33
     .line 34
@@ -2013,7 +2013,7 @@
     .line 37
     .line 38
     .line 39
-    iget-object v0, p0, Lorg/telegram/ui/Components/ClippingImageView;->O:[[F
+    iget-object v0, p0, Lorg/telegram/ui/Components/ClippingImageView;->R:[[F
 
     .line 40
     .line 41
@@ -2028,7 +2028,7 @@
 
     .line 45
     .line 46
-    iget v5, p0, Lorg/telegram/ui/Components/ClippingImageView;->Q:F
+    iget v5, p0, Lorg/telegram/ui/Components/ClippingImageView;->T:F
 
     .line 47
     .line 48
@@ -2053,7 +2053,7 @@
     sub-float/2addr v0, v5
 
     .line 57
-    iget v2, p0, Lorg/telegram/ui/Components/ClippingImageView;->M:F
+    iget v2, p0, Lorg/telegram/ui/Components/ClippingImageView;->P:F
 
     .line 58
     .line 59
@@ -2068,7 +2068,7 @@
     .line 62
     .line 63
     .line 64
-    iget-object v0, p0, Lorg/telegram/ui/Components/ClippingImageView;->O:[[F
+    iget-object v0, p0, Lorg/telegram/ui/Components/ClippingImageView;->R:[[F
 
     .line 65
     .line 66
@@ -2094,7 +2094,7 @@
     sub-float/2addr v0, v2
 
     .line 76
-    iget v4, p0, Lorg/telegram/ui/Components/ClippingImageView;->M:F
+    iget v4, p0, Lorg/telegram/ui/Components/ClippingImageView;->P:F
 
     .line 77
     .line 78
@@ -2109,7 +2109,7 @@
     .line 81
     .line 82
     .line 83
-    iget-object v0, p0, Lorg/telegram/ui/Components/ClippingImageView;->O:[[F
+    iget-object v0, p0, Lorg/telegram/ui/Components/ClippingImageView;->R:[[F
 
     .line 84
     .line 85
@@ -2135,7 +2135,7 @@
     sub-float/2addr v0, v2
 
     .line 95
-    iget v4, p0, Lorg/telegram/ui/Components/ClippingImageView;->M:F
+    iget v4, p0, Lorg/telegram/ui/Components/ClippingImageView;->P:F
 
     .line 96
     .line 97
@@ -2153,7 +2153,7 @@
     .line 101
     .line 102
     .line 103
-    iget-object v0, p0, Lorg/telegram/ui/Components/ClippingImageView;->O:[[F
+    iget-object v0, p0, Lorg/telegram/ui/Components/ClippingImageView;->R:[[F
 
     .line 104
     .line 105
@@ -2179,7 +2179,7 @@
     sub-float/2addr v0, v2
 
     .line 115
-    iget v4, p0, Lorg/telegram/ui/Components/ClippingImageView;->M:F
+    iget v4, p0, Lorg/telegram/ui/Components/ClippingImageView;->P:F
 
     .line 116
     .line 117
@@ -2197,7 +2197,7 @@
     .line 121
     .line 122
     .line 123
-    iget-object v0, p0, Lorg/telegram/ui/Components/ClippingImageView;->O:[[F
+    iget-object v0, p0, Lorg/telegram/ui/Components/ClippingImageView;->R:[[F
 
     .line 124
     .line 125
@@ -2223,7 +2223,7 @@
     sub-float/2addr v0, v2
 
     .line 135
-    iget v4, p0, Lorg/telegram/ui/Components/ClippingImageView;->M:F
+    iget v4, p0, Lorg/telegram/ui/Components/ClippingImageView;->P:F
 
     .line 136
     .line 137
@@ -2245,14 +2245,14 @@
 
     .line 144
     :goto_0
-    iget-object v2, p0, Lorg/telegram/ui/Components/ClippingImageView;->E:[I
+    iget-object v2, p0, Lorg/telegram/ui/Components/ClippingImageView;->H:[I
 
     .line 145
     .line 146
     array-length v4, v2
 
     .line 147
-    iget-object v5, p0, Lorg/telegram/ui/Components/ClippingImageView;->O:[[F
+    iget-object v5, p0, Lorg/telegram/ui/Components/ClippingImageView;->R:[[F
 
     .line 148
     .line 149
@@ -2283,7 +2283,7 @@
     sub-float/2addr v5, v4
 
     .line 162
-    iget v6, p0, Lorg/telegram/ui/Components/ClippingImageView;->M:F
+    iget v6, p0, Lorg/telegram/ui/Components/ClippingImageView;->P:F
 
     .line 163
     .line 164
@@ -2343,7 +2343,7 @@
     sub-float/2addr v2, v0
 
     .line 189
-    iget v4, p0, Lorg/telegram/ui/Components/ClippingImageView;->M:F
+    iget v4, p0, Lorg/telegram/ui/Components/ClippingImageView;->P:F
 
     .line 190
     .line 191
@@ -2361,7 +2361,7 @@
     .line 195
     .line 196
     .line 197
-    iget-object v0, p0, Lorg/telegram/ui/Components/ClippingImageView;->O:[[F
+    iget-object v0, p0, Lorg/telegram/ui/Components/ClippingImageView;->R:[[F
 
     .line 198
     .line 199
@@ -2388,7 +2388,7 @@
     sub-float/2addr v0, v1
 
     .line 210
-    iget v2, p0, Lorg/telegram/ui/Components/ClippingImageView;->M:F
+    iget v2, p0, Lorg/telegram/ui/Components/ClippingImageView;->P:F
 
     .line 211
     .line 212
@@ -2407,7 +2407,7 @@
     .line 217
     .line 218
     :cond_1
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/ClippingImageView;->N:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/ClippingImageView;->Q:Z
 
     .line 219
     .line 220
@@ -2415,7 +2415,7 @@
 
     .line 221
     .line 222
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/ClippingImageView;->L:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/ClippingImageView;->O:Z
 
     .line 223
     .line 224
@@ -2550,11 +2550,11 @@
     return-void
 .end method
 
-.method public setImageBitmap(Lyj5;)V
+.method public setImageBitmap(Lhm5;)V
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/ClippingImageView;->w:Lyj5;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ClippingImageView;->w:Lhm5;
 
     .line 2
     .line 3
@@ -2565,12 +2565,12 @@
 
     .line 5
     .line 6
-    invoke-virtual {v0}, Lyj5;->a()V
+    invoke-virtual {v0}, Lhm5;->a()V
 
     .line 7
     .line 8
     .line 9
-    iput-object v1, p0, Lorg/telegram/ui/Components/ClippingImageView;->F:Landroid/graphics/BitmapShader;
+    iput-object v1, p0, Lorg/telegram/ui/Components/ClippingImageView;->I:Landroid/graphics/BitmapShader;
 
     .line 10
     .line 11
@@ -2579,7 +2579,7 @@
 
     .line 12
     .line 13
-    iget-object v0, p1, Lyj5;->c:Landroid/graphics/Bitmap;
+    iget-object v0, p1, Lhm5;->c:Landroid/graphics/Bitmap;
 
     .line 14
     .line 15
@@ -2604,7 +2604,7 @@
 
     .line 24
     :cond_2
-    iput-object p1, p0, Lorg/telegram/ui/Components/ClippingImageView;->w:Lyj5;
+    iput-object p1, p0, Lorg/telegram/ui/Components/ClippingImageView;->w:Lhm5;
 
     .line 25
     .line 26
@@ -2612,7 +2612,7 @@
 
     .line 27
     .line 28
-    iget-object v0, p1, Lyj5;->c:Landroid/graphics/Bitmap;
+    iget-object v0, p1, Lhm5;->c:Landroid/graphics/Bitmap;
 
     .line 29
     .line 30
@@ -2646,7 +2646,7 @@
     int-to-float v0, v0
 
     .line 42
-    iget-object p1, p1, Lyj5;->c:Landroid/graphics/Bitmap;
+    iget-object p1, p1, Lhm5;->c:Landroid/graphics/Bitmap;
 
     .line 43
     .line 44
@@ -2666,7 +2666,7 @@
     int-to-float p1, v1
 
     .line 51
-    iget-object v1, p0, Lorg/telegram/ui/Components/ClippingImageView;->I:Landroid/graphics/RectF;
+    iget-object v1, p0, Lorg/telegram/ui/Components/ClippingImageView;->L:Landroid/graphics/RectF;
 
     .line 52
     .line 53
@@ -2682,11 +2682,11 @@
 
     .line 58
     .line 59
-    iget-object v0, p0, Lorg/telegram/ui/Components/ClippingImageView;->w:Lyj5;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ClippingImageView;->w:Lhm5;
 
     .line 60
     .line 61
-    iget-object v0, v0, Lyj5;->c:Landroid/graphics/Bitmap;
+    iget-object v0, v0, Lhm5;->c:Landroid/graphics/Bitmap;
 
     .line 62
     .line 63
@@ -2699,11 +2699,11 @@
     .line 66
     .line 67
     .line 68
-    iput-object p1, p0, Lorg/telegram/ui/Components/ClippingImageView;->F:Landroid/graphics/BitmapShader;
+    iput-object p1, p0, Lorg/telegram/ui/Components/ClippingImageView;->I:Landroid/graphics/BitmapShader;
 
     .line 69
     .line 70
-    iget-object v0, p0, Lorg/telegram/ui/Components/ClippingImageView;->G:Landroid/graphics/Paint;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ClippingImageView;->J:Landroid/graphics/Paint;
 
     .line 71
     .line 72
@@ -2765,7 +2765,7 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/ClippingImageView;->E:[I
+    iget-object v0, p0, Lorg/telegram/ui/Components/ClippingImageView;->H:[I
 
     .line 2
     .line 3
@@ -2843,7 +2843,7 @@
     .locals 1
 
     .line 1
-    iget v0, p0, Lorg/telegram/ui/Components/ClippingImageView;->P:F
+    iget v0, p0, Lorg/telegram/ui/Components/ClippingImageView;->S:F
 
     .line 2
     .line 3

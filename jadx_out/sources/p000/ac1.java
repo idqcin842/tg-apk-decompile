@@ -1,92 +1,48 @@
 package p000;
 
-import android.graphics.RectF;
-import android.graphics.drawable.Drawable;
-import org.telegram.p006ui.NotificationsCustomSettingsActivity;
-import org.telegram.p006ui.PhotoViewer;
-import org.telegram.p006ui.ProfileActivity;
+import android.view.View;
+import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class ac1 implements lb7 {
+public final class ac1 implements c59 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f1361a;
+    public final /* synthetic */ ic1 f1125a;
 
-    /* renamed from: b */
-    public final /* synthetic */ Object f1362b;
-
-    public /* synthetic */ ac1(Object obj, byte b) {
-        this.f1361a = b;
-        this.f1362b = obj;
+    public ac1(ic1 ic1Var) {
+        this.f1125a = ic1Var;
     }
 
-    @Override // p000.lb7
-    /* renamed from: a */
-    public final void mo745a(int i) {
-        ua8 ua8Var;
-        byte b = this.f1361a;
-        EnumC1801zj enumC1801zj = EnumC1801zj.f90386b;
-        EnumC1801zj enumC1801zj2 = EnumC1801zj.f90385a;
-        Object obj = this.f1362b;
-        switch (b) {
-            case 0:
-                ((xc1) obj).m30413X0(true);
-                break;
-            case 1:
-                w12 w12Var = (w12) obj;
-                qy1 qy1Var = w12Var.f16819d;
-                AbstractC1579tj.m25859X(qy1Var.f61513N2, qy1Var.m23070k0(), qy1Var.m23059f0() + 1, new hn0(w12Var, i, (byte) 1));
-                break;
-            case 2:
-                qs4 qs4Var = (qs4) obj;
-                if (i == 0) {
-                    enumC1801zj = enumC1801zj2;
-                }
-                qs4Var.m22860z0(C1764yj.m31651j(0L, enumC1801zj), true, false, true);
-                qs4Var.f60859n1.setText("");
-                break;
-            case 3:
-                ((NotificationsCustomSettingsActivity) obj).m19564q0(true);
-                break;
-            case 4:
-                PhotoViewer photoViewer = (PhotoViewer) obj;
-                Drawable[] drawableArr = PhotoViewer.f52791e9;
-                if (photoViewer.f52835E != null && (ua8Var = photoViewer.f53110f0) != null && i > 0) {
-                    a01.m4F(ua8Var, true).mo22340j();
-                    break;
-                }
-                break;
-            case 5:
-                ProfileActivity profileActivity = (ProfileActivity) obj;
-                RectF rectF = ProfileActivity.f53542s7;
-                if (i != 1) {
-                    profileActivity.getNotificationCenter().m32473k(82, Long.valueOf(profileActivity.f53786e1));
-                    break;
-                } else {
-                    profileActivity.getNotificationCenter().m32476n(profileActivity, 4);
-                    profileActivity.getNotificationCenter().m32473k(4, new Object[0]);
-                    profileActivity.f53614J1 = (byte) 0;
-                    profileActivity.finishFragment();
-                    break;
-                }
-            case 6:
-                jqa jqaVar = (jqa) obj;
-                if (i == 0) {
-                    enumC1801zj = enumC1801zj2;
-                }
-                jqaVar.f34907t = enumC1801zj;
-                jqaVar.m13509a(true);
-                break;
-            default:
-                wvb wvbVar = ((cvb) obj).f10235a;
-                if (i != 0) {
-                    wvbVar.finishFragment();
-                    break;
-                } else {
-                    wvbVar.m29872S0(false);
-                    break;
-                }
+    @Override // p000.c59
+    /* renamed from: f */
+    public final void mo461f(int i, View view) {
+        boolean z = view instanceof ec1;
+        ic1 ic1Var = this.f1125a;
+        if (!z) {
+            if (view instanceof cc1) {
+                ic1Var.m11703k0(true);
+                return;
+            }
+            return;
         }
+        ec1 ec1Var = (ec1) view;
+        ypc ypcVar = ec1Var.f15055w;
+        if (ypcVar == null || ec1Var.f15053r) {
+            return;
+        }
+        if (ypcVar.editable && ic1Var.f29858y == 0) {
+            ic1Var.f29847b.m1285E0(0);
+            ic1Var.m11703k0(true);
+            return;
+        }
+        AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(0, ic1Var.getResourceProvider(), ic1Var.getParentActivity());
+        String m31732M0 = x96.m31732M0(ypcVar.active ? 2131743046 : 2131743053, null);
+        DialogC1643ve dialogC1643ve = alertDialog$Builder.f52302a;
+        dialogC1643ve.f78612V = m31732M0;
+        dialogC1643ve.f78616X = x96.m31732M0(ypcVar.active ? 2131743044 : 2131743051, null);
+        alertDialog$Builder.m19728j(x96.m31732M0(ypcVar.active ? 2131748967 : 2131744909, null), new C0363go((Object) this, (Object) ypcVar, i, (Object) view, (byte) 1));
+        alertDialog$Builder.m19725g(x96.m31732M0(2131752532, null), new tk0((byte) 21));
+        alertDialog$Builder.m19733o();
     }
 }

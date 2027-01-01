@@ -1,34 +1,37 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class fb4 implements Runnable {
+import java.io.FileOutputStream;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class fb4 extends ku2 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f17988a;
+    public FileOutputStream f17970a;
 
     /* renamed from: b */
-    public final /* synthetic */ ib4 f17989b;
+    public FileOutputStream f17971b;
 
-    public /* synthetic */ fb4(ib4 ib4Var, byte b) {
-        this.f17988a = b;
-        this.f17989b = ib4Var;
+    /* renamed from: c */
+    public /* synthetic */ Object f17972c;
+
+    /* renamed from: d */
+    public final /* synthetic */ gb4 f17973d;
+
+    /* renamed from: e */
+    public int f17974e;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public fb4(gb4 gb4Var, ku2 ku2Var) {
+        super(ku2Var);
+        this.f17973d = gb4Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f17988a;
-        ib4 ib4Var = this.f17989b;
-        switch (b) {
-            case 0:
-                ib4Var.m11622d();
-                break;
-            case 1:
-                ib4Var.m11619a();
-                break;
-            default:
-                ib4Var.mo11620b(ib4Var.f29593E);
-                break;
-        }
+    @Override // p000.xd0
+    public final Object invokeSuspend(Object obj) {
+        this.f17972c = obj;
+        this.f17974e |= TLObject.FLAG_31;
+        return this.f17973d.m8170b(null, this);
     }
 }

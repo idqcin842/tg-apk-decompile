@@ -1,1468 +1,635 @@
-.class public final Lw20;
-.super Lorg/telegram/ui/ActionBar/a;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lw20;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
-.field public final synthetic I1:B
-
-.field public final synthetic J1:Ljava/lang/Object;
+.field public final synthetic a:B
 
 
 # direct methods
-.method public synthetic constructor <init>(BLandroid/content/Context;Ljava/lang/Object;)V
+.method public synthetic constructor <init>(B)V
     .locals 0
 
     .line 1
-    iput-byte p1, p0, Lw20;->I1:B
+    iput-byte p1, p0, Lw20;->a:B
 
     .line 2
     .line 3
-    iput-object p3, p0, Lw20;->J1:Ljava/lang/Object;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    const/4 p1, 0x0
-
     .line 6
-    invoke-direct {p0, p2, p1}, Lorg/telegram/ui/ActionBar/a;-><init>(Landroid/content/Context;Lckb;)V
-
-    .line 7
-    .line 8
-    .line 9
     return-void
 .end method
 
-.method public synthetic constructor <init>(Lvk7;Landroid/content/Context;Lckb;B)V
+.method public synthetic constructor <init>(Ljava/lang/Object;B)V
     .locals 0
 
-    .line 10
-    iput-byte p4, p0, Lw20;->I1:B
+    .line 7
+    iput-byte p2, p0, Lw20;->a:B
 
-    iput-object p1, p0, Lw20;->J1:Ljava/lang/Object;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {p0, p2, p3}, Lorg/telegram/ui/ActionBar/a;-><init>(Landroid/content/Context;Lckb;)V
+    return-void
+.end method
 
+.method private final a(Landroid/view/View;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method private final b(Landroid/view/View;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method private final c(Landroid/view/View;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method private final d(Landroid/view/View;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method private final e(Landroid/view/View;)V
+    .locals 0
+
+    .line 1
     return-void
 .end method
 
 
 # virtual methods
-.method public final B()V
-    .locals 2
-
-    .line 1
-    iget-byte v0, p0, Lw20;->I1:B
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0}, Lorg/telegram/ui/ActionBar/a;->B()V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-
-    .line 10
-    :pswitch_0
-    invoke-super {p0}, Lorg/telegram/ui/ActionBar/a;->B()V
-
-    .line 11
-    .line 12
-    .line 13
-    iget-object p0, p0, Lw20;->J1:Ljava/lang/Object;
-
-    .line 14
-    .line 15
-    check-cast p0, Lgf3;
-
-    .line 16
-    .line 17
-    iget-object p0, p0, Lgf3;->h:Ljj0;
-
-    .line 18
-    .line 19
-    const/4 v0, 0x0
-
-    .line 20
-    const/4 v1, 0x1
-
-    .line 21
-    invoke-virtual {p0, v0, v1}, Ljj0;->a(ZZ)V
-
-    .line 22
-    .line 23
-    .line 24
-    return-void
-
-    .line 25
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final E()Z
-    .locals 1
-
-    .line 1
-    iget-byte v0, p0, Lw20;->I1:B
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0}, Lorg/telegram/ui/ActionBar/a;->E()Z
-
-    .line 7
-    .line 8
-    .line 9
-    move-result p0
-
-    .line 10
-    return p0
-
-    .line 11
-    :pswitch_0
-    iget-object p0, p0, Lw20;->J1:Ljava/lang/Object;
-
-    .line 12
-    .line 13
-    check-cast p0, Lgf3;
-
-    .line 14
-    .line 15
-    iget-object p0, p0, Lgf3;->H3:Lyd3;
-
-    .line 16
-    .line 17
-    if-eqz p0, :cond_0
-
-    .line 18
-    .line 19
-    invoke-virtual {p0}, Lrj9;->c()Z
-
-    .line 20
-    .line 21
-    .line 22
-    move-result p0
-
-    .line 23
-    if-eqz p0, :cond_0
-
-    .line 24
-    .line 25
-    const/4 p0, 0x1
-
-    .line 26
-    goto :goto_0
-
-    .line 27
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 28
-    :goto_0
-    return p0
-
-    .line 29
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final F(Z)V
-    .locals 2
-
-    .line 1
-    iget-byte v0, p0, Lw20;->I1:B
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0, p1}, Lorg/telegram/ui/ActionBar/a;->F(Z)V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-
-    .line 10
-    :pswitch_0
-    iget-object v0, p0, Lw20;->J1:Ljava/lang/Object;
-
-    .line 11
-    .line 12
-    check-cast v0, Lgf3;
-
-    .line 13
-    .line 14
-    iget-object v0, v0, Lgf3;->H3:Lyd3;
-
-    .line 15
-    .line 16
-    if-eqz v0, :cond_1
-
-    .line 17
-    .line 18
-    invoke-virtual {v0}, Lrj9;->c()Z
-
-    .line 19
-    .line 20
-    .line 21
-    move-result v0
-
-    .line 22
-    if-eqz v0, :cond_1
-
-    .line 23
-    .line 24
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/a;->getBackButton()Landroid/widget/ImageView;
-
-    .line 25
-    .line 26
-    .line 27
-    move-result-object v0
-
-    .line 28
-    if-eqz v0, :cond_1
-
-    .line 29
-    .line 30
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/a;->getBackButton()Landroid/widget/ImageView;
-
-    .line 31
-    .line 32
-    .line 33
-    move-result-object v0
-
-    .line 34
-    invoke-virtual {v0}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
-
-    .line 35
-    .line 36
-    .line 37
-    move-result-object v0
-
-    .line 38
-    if-eqz p1, :cond_0
-
-    .line 39
-    .line 40
-    const/high16 v1, 0x3f800000    # 1.0f
-
-    .line 41
-    .line 42
-    goto :goto_0
-
-    .line 43
-    :cond_0
-    const/4 v1, 0x0
-
-    .line 44
-    :goto_0
-    invoke-virtual {v0, v1}, Landroid/view/ViewPropertyAnimator;->alpha(F)Landroid/view/ViewPropertyAnimator;
-
-    .line 45
-    .line 46
-    .line 47
-    move-result-object v0
-
-    .line 48
-    invoke-virtual {v0}, Landroid/view/ViewPropertyAnimator;->start()V
-
-    .line 49
-    .line 50
-    .line 51
-    :cond_1
-    invoke-super {p0, p1}, Lorg/telegram/ui/ActionBar/a;->F(Z)V
-
-    .line 52
-    .line 53
-    .line 54
-    return-void
-
-    .line 55
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final H(Ljava/lang/String;)V
-    .locals 1
-
-    .line 1
-    iget-byte v0, p0, Lw20;->I1:B
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0, p1}, Lorg/telegram/ui/ActionBar/a;->H(Ljava/lang/String;)V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-
-    .line 10
-    :pswitch_0
-    iget-object p1, p0, Lw20;->J1:Ljava/lang/Object;
-
-    .line 11
-    .line 12
-    check-cast p1, Lgf3;
-
-    .line 13
-    .line 14
-    iget-object p1, p1, Lgf3;->Z:Lgu9;
-
-    .line 15
-    .line 16
-    const/4 v0, 0x1
-
-    .line 17
-    invoke-virtual {p1, v0}, Lgu9;->b(Z)V
-
-    .line 18
-    .line 19
-    .line 20
-    const-string p1, ""
-
-    .line 21
-    .line 22
-    invoke-virtual {p0, p1}, Lw20;->setSearchFieldText(Ljava/lang/String;)V
-
-    .line 23
-    .line 24
-    .line 25
-    return-void
-
-    .line 26
-    nop
-
-    .line 27
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final K(IZ)V
-    .locals 3
-
-    .line 1
-    iget-byte v0, p0, Lw20;->I1:B
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0, p1, p2}, Lorg/telegram/ui/ActionBar/a;->K(IZ)V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-
-    .line 10
-    :pswitch_0
-    iget-object v0, p0, Lw20;->J1:Ljava/lang/Object;
-
-    .line 11
-    .line 12
-    check-cast v0, Lorg/telegram/ui/ProfileActivity;
-
-    .line 13
-    .line 14
-    invoke-super {p0, p1, p2}, Lorg/telegram/ui/ActionBar/a;->K(IZ)V
-
-    .line 15
-    .line 16
-    .line 17
-    if-nez p2, :cond_0
-
-    .line 18
-    .line 19
-    iput p1, v0, Lorg/telegram/ui/ProfileActivity;->W5:I
-
-    .line 20
-    .line 21
-    invoke-virtual {v0}, Lorg/telegram/ui/ProfileActivity;->g4()V
-
-    .line 22
-    .line 23
-    .line 24
-    iget-object p2, v0, Lorg/telegram/ui/ProfileActivity;->Y0:Landroid/widget/ImageView;
-
-    .line 25
-    .line 26
-    if-eqz p2, :cond_0
-
-    .line 27
-    .line 28
-    new-instance v1, Landroid/graphics/PorterDuffColorFilter;
-
-    .line 29
-    .line 30
-    sget-object v2, Landroid/graphics/PorterDuff$Mode;->MULTIPLY:Landroid/graphics/PorterDuff$Mode;
-
-    .line 31
-    .line 32
-    invoke-direct {v1, p1, v2}, Landroid/graphics/PorterDuffColorFilter;-><init>(ILandroid/graphics/PorterDuff$Mode;)V
-
-    .line 33
-    .line 34
-    .line 35
-    invoke-virtual {p2, v1}, Landroid/widget/ImageView;->setColorFilter(Landroid/graphics/ColorFilter;)V
-
-    .line 36
-    .line 37
-    .line 38
-    :cond_0
-    iget-boolean p2, v0, Lorg/telegram/ui/ProfileActivity;->J0:Z
-
-    .line 39
-    .line 40
-    if-eqz p2, :cond_1
-
-    .line 41
-    .line 42
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/a;->e:Landroid/widget/ImageView;
-
-    .line 43
-    .line 44
-    if-eqz p0, :cond_1
-
-    .line 45
-    .line 46
-    sget-object p2, Landroid/graphics/PorterDuff$Mode;->SRC_IN:Landroid/graphics/PorterDuff$Mode;
-
-    .line 47
-    .line 48
-    invoke-virtual {p0, p1, p2}, Landroid/widget/ImageView;->setColorFilter(ILandroid/graphics/PorterDuff$Mode;)V
-
-    .line 49
-    .line 50
-    .line 51
-    :cond_1
-    return-void
-
-    .line 52
-    nop
-
-    .line 53
-    :pswitch_data_0
-    .packed-switch 0x5
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final U(Landroid/view/View;)Z
-    .locals 1
-
-    .line 1
-    iget-byte v0, p0, Lw20;->I1:B
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0, p1}, Lorg/telegram/ui/ActionBar/a;->U(Landroid/view/View;)Z
-
-    .line 7
-    .line 8
-    .line 9
-    move-result p0
-
-    .line 10
-    return p0
-
-    .line 11
-    :pswitch_0
-    invoke-super {p0, p1}, Lorg/telegram/ui/ActionBar/a;->U(Landroid/view/View;)Z
-
-    .line 12
-    .line 13
-    .line 14
-    move-result v0
-
-    .line 15
-    if-nez v0, :cond_0
-
-    .line 16
-    .line 17
-    iget-object p0, p0, Lw20;->J1:Ljava/lang/Object;
-
-    .line 18
-    .line 19
-    check-cast p0, Lgf3;
-
-    .line 20
-    .line 21
-    iget-object p0, p0, Lgf3;->n0:Lr7;
-
-    .line 22
-    .line 23
-    if-eq p1, p0, :cond_0
-
-    .line 24
-    .line 25
-    const/4 p0, 0x0
-
-    .line 26
-    goto :goto_0
-
-    .line 27
-    :cond_0
-    const/4 p0, 0x1
-
-    .line 28
-    :goto_0
-    return p0
-
-    .line 29
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final V([Landroid/view/View;[Z)V
-    .locals 1
-
-    .line 1
-    iget-byte v0, p0, Lw20;->I1:B
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0, p1, p2}, Lorg/telegram/ui/ActionBar/a;->V([Landroid/view/View;[Z)V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-
-    .line 10
-    :pswitch_0
-    invoke-super {p0, p1, p2}, Lorg/telegram/ui/ActionBar/a;->V([Landroid/view/View;[Z)V
-
-    .line 11
-    .line 12
-    .line 13
-    iget-object p0, p0, Lw20;->J1:Ljava/lang/Object;
-
-    .line 14
-    .line 15
-    check-cast p0, Lgf3;
-
-    .line 16
-    .line 17
-    iget-object p0, p0, Lgf3;->h:Ljj0;
-
-    .line 18
-    .line 19
-    const/4 p1, 0x1
-
-    .line 20
-    invoke-virtual {p0, p1, p1}, Ljj0;->a(ZZ)V
-
-    .line 21
-    .line 22
-    .line 23
-    return-void
-
-    .line 24
-    nop
-
-    .line 25
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final dispatchTouchEvent(Landroid/view/MotionEvent;)Z
-    .locals 3
-
-    .line 1
-    iget-byte v0, p0, Lw20;->I1:B
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0, p1}, Lorg/telegram/ui/ActionBar/a;->dispatchTouchEvent(Landroid/view/MotionEvent;)Z
-
-    .line 7
-    .line 8
-    .line 9
-    move-result p0
-
-    .line 10
-    return p0
-
-    .line 11
-    :pswitch_0
-    iget-object v0, p0, Lw20;->J1:Ljava/lang/Object;
-
-    .line 12
-    .line 13
-    check-cast v0, Lgf3;
-
-    .line 14
-    .line 15
-    iget-object v1, v0, Lgf3;->Y:Lte3;
-
-    .line 16
-    .line 17
-    if-eqz v1, :cond_0
-
-    .line 18
-    .line 19
-    invoke-virtual {v1}, Landroid/view/View;->getAlpha()F
-
-    .line 20
-    .line 21
-    .line 22
-    move-result v1
-
-    .line 23
-    const/4 v2, 0x0
-
-    .line 24
-    cmpl-float v1, v1, v2
-
-    .line 25
-    .line 26
-    if-lez v1, :cond_0
-
-    .line 27
-    .line 28
-    iget-object v0, v0, Lgf3;->b:Ljj0;
-
-    .line 29
-    .line 30
-    iget-boolean v0, v0, Ljj0;->f:Z
-
-    .line 31
-    .line 32
-    if-eqz v0, :cond_0
-
-    .line 33
-    .line 34
-    const/4 p0, 0x0
-
-    .line 35
-    goto :goto_0
-
-    .line 36
-    :cond_0
-    invoke-super {p0, p1}, Lorg/telegram/ui/ActionBar/a;->dispatchTouchEvent(Landroid/view/MotionEvent;)Z
-
-    .line 37
-    .line 38
-    .line 39
-    move-result p0
-
-    .line 40
-    :goto_0
-    return p0
-
-    .line 41
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final onLayout(ZIIII)V
-    .locals 1
-
-    .line 1
-    iget-byte v0, p0, Lw20;->I1:B
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super/range {p0 .. p5}, Lorg/telegram/ui/ActionBar/a;->onLayout(ZIIII)V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-
-    .line 10
-    :pswitch_0
-    invoke-super/range {p0 .. p5}, Lorg/telegram/ui/ActionBar/a;->onLayout(ZIIII)V
-
-    .line 11
-    .line 12
-    .line 13
-    iget-object p0, p0, Lw20;->J1:Ljava/lang/Object;
-
-    .line 14
-    .line 15
-    check-cast p0, Lorg/telegram/ui/ProfileActivity;
-
-    .line 16
-    .line 17
-    sget-object p1, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
-
-    .line 18
-    .line 19
-    const/4 p1, 0x0
-
-    .line 20
-    invoke-virtual {p0, p1}, Lorg/telegram/ui/ProfileActivity;->s4(Z)V
-
-    .line 21
-    .line 22
-    .line 23
-    return-void
-
-    .line 24
-    nop
-
-    .line 25
-    :pswitch_data_0
-    .packed-switch 0x5
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final onTouchEvent(Landroid/view/MotionEvent;)Z
-    .locals 3
-
-    .line 1
-    iget-byte v0, p0, Lw20;->I1:B
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0, p1}, Lorg/telegram/ui/ActionBar/a;->onTouchEvent(Landroid/view/MotionEvent;)Z
-
-    .line 7
-    .line 8
-    .line 9
-    move-result p0
-
-    .line 10
-    return p0
-
-    .line 11
-    :pswitch_0
-    iget-object v0, p0, Lw20;->J1:Ljava/lang/Object;
-
-    .line 12
-    .line 13
-    check-cast v0, Lorg/telegram/ui/ProfileActivity;
-
-    .line 14
-    .line 15
-    iget-object v1, v0, Lorg/telegram/ui/ProfileActivity;->Y:Ljy5;
-
-    .line 16
-    .line 17
-    iget-object v0, v0, Lorg/telegram/ui/ProfileActivity;->M2:Landroid/graphics/Rect;
-
-    .line 18
-    .line 19
-    invoke-virtual {v1, v0}, Landroid/view/View;->getHitRect(Landroid/graphics/Rect;)V
-
-    .line 20
-    .line 21
-    .line 22
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getX()F
-
-    .line 23
-    .line 24
-    .line 25
-    move-result v1
-
-    .line 26
-    float-to-int v1, v1
-
-    .line 27
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getY()F
-
-    .line 28
-    .line 29
-    .line 30
-    move-result v2
-
-    .line 31
-    float-to-int v2, v2
-
-    .line 32
-    invoke-virtual {v0, v1, v2}, Landroid/graphics/Rect;->contains(II)Z
-
-    .line 33
-    .line 34
-    .line 35
-    move-result v0
-
-    .line 36
-    if-eqz v0, :cond_0
-
-    .line 37
-    .line 38
-    const/4 p0, 0x0
-
-    .line 39
-    goto :goto_0
-
-    .line 40
-    :cond_0
-    invoke-super {p0, p1}, Lorg/telegram/ui/ActionBar/a;->onTouchEvent(Landroid/view/MotionEvent;)Z
-
-    .line 41
-    .line 42
-    .line 43
-    move-result p0
-
-    .line 44
-    :goto_0
-    return p0
-
-    .line 45
-    :pswitch_data_0
-    .packed-switch 0x5
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final r(Z)V
-    .locals 1
-
-    .line 1
-    iget-byte v0, p0, Lw20;->I1:B
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0, p1}, Lorg/telegram/ui/ActionBar/a;->r(Z)V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-
-    .line 10
-    :pswitch_0
-    iget-object p0, p0, Lw20;->J1:Ljava/lang/Object;
-
-    .line 11
-    .line 12
-    check-cast p0, Lgf3;
-
-    .line 13
-    .line 14
-    iget-object v0, p0, Lgf3;->Y:Lte3;
-
-    .line 15
-    .line 16
-    iget-object v0, v0, Lbm4;->r:Ll7;
-
-    .line 17
-    .line 18
-    invoke-virtual {v0}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object v0
-
-    .line 22
-    invoke-interface {v0}, Landroid/text/Editable;->clear()V
-
-    .line 23
-    .line 24
-    .line 25
-    if-eqz p1, :cond_0
-
-    .line 26
-    .line 27
-    iget-object p1, p0, Lgf3;->Y:Lte3;
-
-    .line 28
-    .line 29
-    iget-object p1, p1, Lbm4;->r:Ll7;
-
-    .line 30
-    .line 31
-    invoke-virtual {p1}, Landroid/view/View;->isFocused()Z
-
-    .line 32
-    .line 33
-    .line 34
-    move-result p1
-
-    .line 35
-    if-eqz p1, :cond_0
-
-    .line 36
-    .line 37
-    iget-object p1, p0, Lgf3;->Y:Lte3;
-
-    .line 38
-    .line 39
-    iget-object p1, p1, Lbm4;->r:Ll7;
-
-    .line 40
-    .line 41
-    invoke-static {p1}, Lnl;->v1(Landroid/view/View;)V
-
-    .line 42
-    .line 43
-    .line 44
-    :cond_0
-    iget-object p1, p0, Lgf3;->Y:Lte3;
-
-    .line 45
-    .line 46
-    iget-object p1, p1, Lbm4;->r:Ll7;
-
-    .line 47
-    .line 48
-    invoke-virtual {p1}, Landroid/view/View;->clearFocus()V
-
-    .line 49
-    .line 50
-    .line 51
-    iget-object p0, p0, Lgf3;->Z:Lgu9;
-
-    .line 52
-    .line 53
-    const/4 p1, 0x0
-
-    .line 54
-    invoke-virtual {p0, p1}, Lgu9;->b(Z)V
-
-    .line 55
-    .line 56
-    .line 57
-    return-void
-
-    .line 58
-    nop
-
-    .line 59
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final setAlpha(F)V
-    .locals 2
-
-    .line 1
-    iget-byte v0, p0, Lw20;->I1:B
-
-    .line 2
-    .line 3
-    iget-object v1, p0, Lw20;->J1:Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    packed-switch v0, :pswitch_data_0
-
-    .line 6
-    .line 7
-    .line 8
-    :pswitch_0
-    invoke-super {p0, p1}, Landroid/view/View;->setAlpha(F)V
-
-    .line 9
-    .line 10
-    .line 11
-    return-void
-
-    .line 12
-    :pswitch_1
-    invoke-super {p0, p1}, Landroid/widget/FrameLayout;->setAlpha(F)V
-
-    .line 13
-    .line 14
-    .line 15
-    check-cast v1, Lorg/telegram/ui/SecretMediaViewer;
-
-    .line 16
-    .line 17
-    iget-object p0, v1, Lorg/telegram/ui/SecretMediaViewer;->r:Lxc5;
-
-    .line 18
-    .line 19
-    invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
-
-    .line 20
-    .line 21
-    .line 22
-    iget-object p0, v1, Lorg/telegram/ui/SecretMediaViewer;->n:Lsv9;
-
-    .line 23
-    .line 24
-    invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
-
-    .line 25
-    .line 26
-    .line 27
-    return-void
-
-    .line 28
-    :pswitch_2
-    invoke-virtual {p0}, Landroid/view/View;->getAlpha()F
-
-    .line 29
-    .line 30
-    .line 31
-    move-result v0
-
-    .line 32
-    cmpl-float v0, v0, p1
-
-    .line 33
-    .line 34
-    if-eqz v0, :cond_0
-
-    .line 35
-    .line 36
-    invoke-super {p0, p1}, Landroid/widget/FrameLayout;->setAlpha(F)V
-
-    .line 37
-    .line 38
-    .line 39
-    check-cast v1, Lqi8;
-
-    .line 40
-    .line 41
-    iget-object p0, v1, Llu0;->b:Landroid/view/ViewGroup;
-
-    .line 42
-    .line 43
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
-    .line 44
-    .line 45
-    .line 46
-    :cond_0
-    return-void
-
-    .line 47
-    :pswitch_3
-    invoke-super {p0, p1}, Landroid/widget/FrameLayout;->setAlpha(F)V
-
-    .line 48
-    .line 49
-    .line 50
-    check-cast v1, Log8;
-
-    .line 51
-    .line 52
-    iget-object p0, v1, Llu0;->b:Landroid/view/ViewGroup;
-
-    .line 53
-    .line 54
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
-    .line 55
-    .line 56
-    .line 57
-    return-void
-
-    .line 58
-    :pswitch_4
-    invoke-super {p0, p1}, Landroid/widget/FrameLayout;->setAlpha(F)V
-
-    .line 59
-    .line 60
-    .line 61
-    check-cast v1, Lorg/telegram/ui/PhotoViewer;
-
-    .line 62
-    .line 63
-    iget-object p0, v1, Lorg/telegram/ui/PhotoViewer;->f0:Lua8;
-
-    .line 64
-    .line 65
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
-    .line 66
-    .line 67
-    .line 68
-    return-void
-
-    .line 69
-    :pswitch_5
-    invoke-super {p0, p1}, Landroid/widget/FrameLayout;->setAlpha(F)V
-
-    .line 70
-    .line 71
-    .line 72
-    check-cast v1, Lh30;
-
-    .line 73
-    .line 74
-    iget-object p0, v1, Llu0;->b:Landroid/view/ViewGroup;
-
-    .line 75
-    .line 76
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
-    .line 77
-    .line 78
-    .line 79
-    return-void
-
-    .line 80
-    nop
-
-    .line 81
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_5
-        :pswitch_0
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_0
-        :pswitch_1
-    .end packed-switch
-.end method
-
-.method public final setSearchFieldText(Ljava/lang/String;)V
-    .locals 1
-
-    .line 1
-    iget-byte v0, p0, Lw20;->I1:B
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0, p1}, Lorg/telegram/ui/ActionBar/a;->setSearchFieldText(Ljava/lang/String;)V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-
-    .line 10
-    :pswitch_0
-    iget-object p0, p0, Lw20;->J1:Ljava/lang/Object;
-
-    .line 11
-    .line 12
-    check-cast p0, Lgf3;
-
-    .line 13
-    .line 14
-    iget-object v0, p0, Lgf3;->Y:Lte3;
-
-    .line 15
-    .line 16
-    iget-object v0, v0, Lbm4;->r:Ll7;
-
-    .line 17
-    .line 18
-    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    .line 19
-    .line 20
-    .line 21
-    iget-object p0, p0, Lgf3;->Y:Lte3;
-
-    .line 22
-    .line 23
-    iget-object p0, p0, Lbm4;->r:Ll7;
-
-    .line 24
-    .line 25
-    invoke-virtual {p0}, Landroid/widget/TextView;->length()I
-
-    .line 26
-    .line 27
-    .line 28
-    move-result p1
-
-    .line 29
-    invoke-virtual {p0, p1}, Lorg/telegram/ui/Components/EditTextBoldCursor;->setSelection(I)V
-
-    .line 30
-    .line 31
-    .line 32
-    return-void
-
-    .line 33
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final setTag(Ljava/lang/Object;)V
+.method public final onClick(Landroid/view/View;)V
     .locals 4
 
     .line 1
-    iget-byte v0, p0, Lw20;->I1:B
+    iget-byte p0, p0, Lw20;->a:B
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    const/4 v0, 0x0
 
     .line 4
+    const/high16 v1, 0x3f800000    # 1.0f
+
     .line 5
     .line 6
-    invoke-super {p0, p1}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
+    const/4 v2, 0x1
 
     .line 7
+    const/4 v3, 0x0
+
     .line 8
+    packed-switch p0, :pswitch_data_0
+
     .line 9
-    return-void
-
     .line 10
-    :pswitch_0
-    invoke-super {p0, p1}, Landroid/widget/FrameLayout;->setTag(Ljava/lang/Object;)V
-
     .line 11
+    invoke-static {}, Lorg/telegram/messenger/voip/VoIPService;->getSharedInstance()Lorg/telegram/messenger/voip/VoIPService;
+
     .line 12
     .line 13
-    iget-object p0, p0, Lw20;->J1:Ljava/lang/Object;
-
     .line 14
+    move-result-object p0
+
     .line 15
-    check-cast p0, Lqi8;
+    if-eqz p0, :cond_0
 
     .line 16
     .line 17
-    iget-object p1, p0, Lqi8;->D1:Lw20;
+    invoke-virtual {p0}, Lorg/telegram/messenger/voip/VoIPService;->hangUp()V
 
     .line 18
     .line 19
-    if-eqz p1, :cond_1
-
     .line 20
+    goto :goto_0
+
     .line 21
-    invoke-virtual {p1}, Landroid/view/View;->getTag()Ljava/lang/Object;
+    :cond_0
+    invoke-static {}, Lp6f;->b()V
 
     .line 22
     .line 23
     .line 24
-    move-result-object p1
+    :goto_0
+    return-void
 
     .line 25
-    if-eqz p1, :cond_1
+    :pswitch_0
+    check-cast p1, Lge2;
 
     .line 26
     .line 27
-    sget p1, Lgkb;->h5:I
+    invoke-virtual {p1}, Lge2;->b()Z
 
     .line 28
     .line 29
-    iget-object v0, p0, Llu0;->H0:Lckb;
-
     .line 30
+    move-result p0
+
     .line 31
-    invoke-static {p1, v0}, Lgkb;->w0(ILckb;)I
+    xor-int/2addr p0, v2
 
     .line 32
+    invoke-virtual {p1, p0, v2}, Lge2;->c(ZZ)V
+
     .line 33
     .line 34
-    move-result p1
-
     .line 35
-    invoke-static {p1}, Lfk2;->h(I)D
+    :pswitch_1
+    return-void
 
     .line 36
+    :pswitch_2
+    sget-object p0, Lorg/telegram/ui/ProfileActivity;->o7:Landroid/graphics/RectF;
+
     .line 37
     .line 38
-    move-result-wide v0
+    :try_start_0
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     .line 39
-    const-wide v2, 0x3fe6666660000000L    # 0.699999988079071
-
     .line 40
     .line 41
+    move-result-object p0
+
     .line 42
+    new-instance p1, Landroid/content/Intent;
+
     .line 43
     .line 44
-    cmpl-double p1, v0, v2
+    const-string v0, "android.intent.action.VIEW"
 
     .line 45
     .line 46
-    if-lez p1, :cond_0
+    const-string v1, "https://fragment.com"
 
     .line 47
     .line 48
-    const/4 p1, 0x1
+    invoke-static {v1}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
 
     .line 49
-    goto :goto_0
-
     .line 50
-    :cond_0
-    const/4 p1, 0x0
-
     .line 51
-    :goto_0
-    invoke-static {p0, p1}, Lnl;->n3(Landroid/app/Dialog;Z)V
+    move-result-object v1
 
     .line 52
+    invoke-direct {p1, v0, v1}, Landroid/content/Intent;-><init>(Ljava/lang/String;Landroid/net/Uri;)V
+
     .line 53
     .line 54
-    goto :goto_1
-
     .line 55
-    :cond_1
-    iget-object p1, p0, Lqi8;->h1:Lorg/telegram/ui/ActionBar/e;
+    invoke-virtual {p0, p1}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
+    :try_end_0
+    .catch Landroid/content/ActivityNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 56
     .line 57
-    if-eqz p1, :cond_2
-
     .line 58
+    goto :goto_1
+
     .line 59
-    invoke-virtual {p1}, Lorg/telegram/ui/ActionBar/e;->isLightStatusBar()Z
+    :catch_0
+    move-exception p0
 
     .line 60
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
+
     .line 61
     .line 62
-    move-result p1
-
     .line 63
-    invoke-static {p0, p1}, Lnl;->n3(Landroid/app/Dialog;Z)V
-
-    .line 64
-    .line 65
-    .line 66
-    :cond_2
     :goto_1
     return-void
 
+    .line 64
+    :pswitch_3
+    invoke-static {}, Lorg/telegram/messenger/a;->r()V
+
+    .line 65
+    .line 66
     .line 67
-    :pswitch_data_0
-    .packed-switch 0x4
-        :pswitch_0
-    .end packed-switch
-.end method
+    sget-object p0, Lorg/telegram/ui/LaunchActivity;->L1:Lorg/telegram/ui/LaunchActivity;
 
-.method public final setTranslationY(F)V
-    .locals 1
+    .line 68
+    .line 69
+    if-eqz p0, :cond_1
 
-    .line 1
-    iget-byte v0, p0, Lw20;->I1:B
+    .line 70
+    .line 71
+    invoke-virtual {p0, v2}, Lorg/telegram/ui/LaunchActivity;->A(Z)V
 
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0, p1}, Lorg/telegram/ui/ActionBar/a;->setTranslationY(F)V
-
-    .line 7
-    .line 8
-    .line 9
+    .line 72
+    .line 73
+    .line 74
+    :cond_1
     return-void
 
-    .line 10
-    :pswitch_0
-    invoke-virtual {p0}, Landroid/view/View;->getTranslationY()F
+    .line 75
+    :pswitch_4
+    invoke-static {}, Lorg/telegram/ui/PhotoViewer;->s0()Lorg/telegram/ui/PhotoViewer;
 
-    .line 11
-    .line 12
-    .line 13
-    move-result v0
+    .line 76
+    .line 77
+    .line 78
+    move-result-object p0
 
-    .line 14
-    cmpl-float v0, p1, v0
+    .line 79
+    invoke-virtual {p0, v1, v0, v0, v3}, Lorg/telegram/ui/PhotoViewer;->b(FFFZ)V
 
-    .line 15
-    .line 16
-    if-eqz v0, :cond_0
-
-    .line 17
-    .line 18
-    iget-object v0, p0, Lw20;->J1:Ljava/lang/Object;
-
-    .line 19
-    .line 20
-    check-cast v0, Lgf3;
-
-    .line 21
-    .line 22
-    iget-object v0, v0, Lorg/telegram/ui/ActionBar/e;->fragmentView:Landroid/view/View;
-
-    .line 23
-    .line 24
-    if-eqz v0, :cond_0
-
-    .line 25
-    .line 26
-    invoke-virtual {v0}, Landroid/view/View;->invalidate()V
-
-    .line 27
-    .line 28
-    .line 29
-    :cond_0
-    invoke-super {p0, p1}, Lorg/telegram/ui/ActionBar/a;->setTranslationY(F)V
-
-    .line 30
-    .line 31
-    .line 32
+    .line 80
+    .line 81
+    .line 82
     return-void
 
-    .line 33
+    .line 83
+    :pswitch_5
+    invoke-static {}, Lorg/telegram/ui/LaunchActivity;->S()Lorg/telegram/ui/ActionBar/e;
+
+    .line 84
+    .line 85
+    .line 86
+    move-result-object p0
+
+    .line 87
+    if-eqz p0, :cond_2
+
+    .line 88
+    .line 89
+    new-instance p1, Lmcf;
+
+    .line 90
+    .line 91
+    invoke-direct {p1}, Lmcf;-><init>()V
+
+    .line 92
+    .line 93
+    .line 94
+    invoke-virtual {p0, p1}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
+
+    .line 95
+    .line 96
+    .line 97
+    :cond_2
+    return-void
+
+    .line 98
+    :pswitch_6
+    invoke-static {}, Lorg/telegram/ui/LaunchActivity;->S()Lorg/telegram/ui/ActionBar/e;
+
+    .line 99
+    .line 100
+    .line 101
+    move-result-object p0
+
+    .line 102
+    if-eqz p0, :cond_3
+
+    .line 103
+    .line 104
+    new-instance p1, Lmcf;
+
+    .line 105
+    .line 106
+    invoke-direct {p1}, Lmcf;-><init>()V
+
+    .line 107
+    .line 108
+    .line 109
+    invoke-virtual {p0, p1}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
+
+    .line 110
+    .line 111
+    .line 112
+    :cond_3
+    return-void
+
+    .line 113
+    :pswitch_7
+    sget-object p0, Lorg/telegram/ui/LaunchActivity;->G1:Ljava/lang/String;
+
+    .line 114
+    .line 115
+    return-void
+
+    .line 116
+    :pswitch_8
+    invoke-static {}, Lorg/telegram/ui/PhotoViewer;->s0()Lorg/telegram/ui/PhotoViewer;
+
+    .line 117
+    .line 118
+    .line 119
+    move-result-object p0
+
+    .line 120
+    invoke-virtual {p0, v1, v0, v0, v3}, Lorg/telegram/ui/PhotoViewer;->b(FFFZ)V
+
+    .line 121
+    .line 122
+    .line 123
+    return-void
+
+    .line 124
+    :pswitch_9
+    sget-object p0, Lorg/telegram/ui/Components/FragmentContextView;->Z0:[F
+
+    .line 125
+    .line 126
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
+
+    .line 127
+    .line 128
+    .line 129
+    move-result-object p0
+
+    .line 130
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->I0:Ls0f;
+
+    .line 131
+    .line 132
+    if-eqz p1, :cond_4
+
+    .line 133
+    .line 134
+    invoke-virtual {p1, v3}, Ls0f;->r0(Z)V
+
+    .line 135
+    .line 136
+    .line 137
+    :cond_4
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->l0()V
+
+    .line 138
+    .line 139
+    .line 140
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->h()V
+
+    .line 141
+    .line 142
+    .line 143
+    iget-object p1, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 144
+    .line 145
+    if-eqz p1, :cond_6
+
+    .line 146
+    .line 147
+    iget p1, p1, Lh27;->K1:I
+
+    .line 148
+    .line 149
+    invoke-static {p1}, Lxm7;->f(I)Lxm7;
+
+    .line 150
+    .line 151
+    .line 152
+    move-result-object p1
+
+    .line 153
+    iget-object p0, p0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 154
+    .line 155
+    if-eqz p0, :cond_5
+
+    .line 156
+    .line 157
+    invoke-virtual {p0}, Lh27;->j1()I
+
+    .line 158
+    .line 159
+    .line 160
+    move-result p0
+
+    .line 161
+    goto :goto_2
+
+    .line 162
+    :cond_5
+    move p0, v3
+
+    .line 163
+    :goto_2
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 164
+    .line 165
+    .line 166
+    move-result-object p0
+
+    .line 167
+    new-array v0, v2, [Ljava/lang/Object;
+
+    .line 168
+    .line 169
+    aput-object p0, v0, v3
+
+    .line 170
+    .line 171
+    const/16 p0, 0x99
+
+    .line 172
+    .line 173
+    invoke-virtual {p1, p0, v0}, Lxm7;->k(I[Ljava/lang/Object;)V
+
+    .line 174
+    .line 175
+    .line 176
+    :cond_6
+    :pswitch_a
+    return-void
+
+    .line 177
+    :pswitch_b
+    sget-object p0, Lorg/telegram/ui/ExternalActionActivity;->y:Ljava/util/ArrayList;
+
+    .line 178
+    .line 179
+    return-void
+
+    .line 180
+    :pswitch_c
+    const/4 p0, 0x0
+
+    .line 181
+    invoke-static {v3, p0}, Lhw4;->c1(ZLlkf;)Lhw4;
+
+    .line 182
+    .line 183
+    .line 184
+    return-void
+
+    .line 185
+    :pswitch_d
+    invoke-static {}, Lorg/telegram/ui/LaunchActivity;->Q()Lorg/telegram/ui/ActionBar/e;
+
+    .line 186
+    .line 187
+    .line 188
+    move-result-object p0
+
+    .line 189
+    if-eqz p0, :cond_7
+
+    .line 190
+    .line 191
+    new-instance p1, Lorg/telegram/ui/PremiumPreviewFragment;
+
+    .line 192
+    .line 193
+    const-string v0, "contact"
+
+    .line 194
+    .line 195
+    invoke-direct {p1, v3, v0}, Lorg/telegram/ui/PremiumPreviewFragment;-><init>(ILjava/lang/String;)V
+
+    .line 196
+    .line 197
+    .line 198
+    invoke-virtual {p0, p1}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
+
+    .line 199
+    .line 200
+    .line 201
+    :cond_7
+    :pswitch_e
+    return-void
+
+    .line 202
+    :pswitch_f
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
+
+    .line 203
+    .line 204
+    .line 205
+    move-result-object p0
+
+    .line 206
+    iget-boolean p0, p0, Lorg/telegram/messenger/MediaController;->E0:Z
+
+    .line 207
+    .line 208
+    if-nez p0, :cond_9
+
+    .line 209
+    .line 210
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
+
+    .line 211
+    .line 212
+    .line 213
+    move-result-object p0
+
+    .line 214
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->G()Z
+
+    .line 215
+    .line 216
+    .line 217
+    move-result p0
+
+    .line 218
+    if-eqz p0, :cond_8
+
+    .line 219
+    .line 220
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
+
+    .line 221
+    .line 222
+    .line 223
+    move-result-object p0
+
+    .line 224
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
+
+    .line 225
+    .line 226
+    .line 227
+    move-result-object p1
+
+    .line 228
+    iget-object p1, p1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 229
+    .line 230
+    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->Q(Lh27;)Z
+
+    .line 231
+    .line 232
+    .line 233
+    goto :goto_3
+
+    .line 234
+    :cond_8
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
+
+    .line 235
+    .line 236
+    .line 237
+    move-result-object p0
+
+    .line 238
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
+
+    .line 239
+    .line 240
+    .line 241
+    move-result-object p1
+
+    .line 242
+    iget-object p1, p1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 243
+    .line 244
+    invoke-virtual {p0, p1, v2}, Lorg/telegram/messenger/MediaController;->P(Lh27;Z)Z
+
+    .line 245
+    .line 246
+    .line 247
+    :cond_9
+    :goto_3
+    return-void
+
+    .line 248
+    nop
+
+    .line 249
     :pswitch_data_0
-    .packed-switch 0x1
+    .packed-switch 0x0
+        :pswitch_f
+        :pswitch_e
+        :pswitch_d
+        :pswitch_c
+        :pswitch_b
+        :pswitch_a
+        :pswitch_a
+        :pswitch_9
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

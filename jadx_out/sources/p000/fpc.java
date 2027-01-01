@@ -1,30 +1,52 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class fpc {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-    /* renamed from: a */
-    public float f19314a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public abstract class fpc extends TLObject {
+    public boolean by_me;
+    public int expires;
 
-    /* renamed from: b */
-    public float f19315b;
-
-    /* renamed from: c */
-    public float f19316c;
-
-    /* renamed from: d */
-    public float f19317d;
-
-    /* renamed from: e */
-    public float f19318e;
-
-    /* renamed from: f */
-    public float f19319f;
-
-    /* renamed from: g */
-    public float f19320g;
-
-    /* renamed from: h */
-    public float f19321h;
+    public static fpc TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
+        TLObject tL_userStatusHidden;
+        switch (i) {
+            case TLRPC.TL_userStatusHidden.constructor /* -813865807 */:
+                tL_userStatusHidden = new TLRPC.TL_userStatusHidden();
+                break;
+            case -496024847:
+                tL_userStatusHidden = new opc();
+                break;
+            case -306628279:
+                tL_userStatusHidden = new mpc();
+                break;
+            case 9203775:
+                tL_userStatusHidden = new lpc();
+                break;
+            case 129960444:
+                tL_userStatusHidden = new kpc();
+                break;
+            case 164646985:
+                tL_userStatusHidden = new gpc();
+                break;
+            case 1410997530:
+                tL_userStatusHidden = new jpc();
+                break;
+            case 1703516023:
+                tL_userStatusHidden = new hpc();
+                break;
+            case 2011940674:
+                tL_userStatusHidden = new ipc();
+                break;
+            case 2065268168:
+                tL_userStatusHidden = new npc();
+                break;
+            default:
+                tL_userStatusHidden = null;
+                break;
+        }
+        return (fpc) TLObject.TLdeserialize("UserStatus", tL_userStatusHidden, inputSerializedData, i, z);
+    }
 }

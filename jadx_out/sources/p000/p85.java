@@ -1,29 +1,69 @@
 package p000;
 
-import android.app.Activity;
+import android.content.Context;
+import org.telegram.p006ui.LaunchActivity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class p85 extends q06 {
+public final class p85 extends b95 {
 
-    /* renamed from: O2 */
-    public final /* synthetic */ q85 f56477O2;
+    /* renamed from: h */
+    public final /* synthetic */ byte f58420h = 0;
+
+    /* renamed from: n */
+    public final /* synthetic */ n59 f58421n;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public p85(q85 q85Var, q85 q85Var2, Activity activity, int i, int i2, ckb ckbVar) {
-        super(i, i2, ckbVar, activity, q85Var2);
-        this.f56477O2 = q85Var;
+    public p85(ua5 ua5Var, Context context) {
+        super(context, true);
+        this.f58421n = ua5Var;
     }
 
-    @Override // p000.lu0, android.app.Dialog, android.content.DialogInterface, p000.md0
-    public final void dismiss() {
-        super.dismiss();
-        this.f56477O2.f59191C0 = false;
+    @Override // p000.b95, android.view.ViewGroup, android.view.View
+    public final void onAttachedToWindow() {
+        byte b = this.f58420h;
+        n59 n59Var = this.f58421n;
+        switch (b) {
+            case 0:
+                super.onAttachedToWindow();
+                v85 v85Var = ((q85) n59Var).f62233Q;
+                if (v85Var.f77976I1.getVisibility() == 0 && v85Var.f77963E4) {
+                    v85Var.m29900A0(this, true);
+                    break;
+                }
+                break;
+            default:
+                super.onAttachedToWindow();
+                ua5 ua5Var = (ua5) n59Var;
+                if (ua5Var.f75007r && getParticipant() != null) {
+                    ua5Var.m28781E(this, true);
+                    break;
+                }
+                break;
+        }
     }
 
-    @Override // p000.lu0
-    /* renamed from: i0 */
-    public final void mo10072i0() {
-        this.f56477O2.f59191C0 = false;
+    @Override // p000.b95, android.view.ViewGroup, android.view.View
+    public final void onDetachedFromWindow() {
+        byte b = this.f58420h;
+        n59 n59Var = this.f58421n;
+        switch (b) {
+            case 0:
+                super.onDetachedFromWindow();
+                v85 v85Var = ((q85) n59Var).f62233Q;
+                v85 v85Var2 = v85.f77939r5;
+                v85Var.m29900A0(this, false);
+                break;
+            default:
+                super.onDetachedFromWindow();
+                ((ua5) n59Var).m28781E(this, false);
+                break;
+        }
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public p85(q85 q85Var, LaunchActivity launchActivity) {
+        super(launchActivity, false);
+        this.f58421n = q85Var;
     }
 }

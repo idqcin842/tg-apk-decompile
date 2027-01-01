@@ -1,88 +1,99 @@
 package p000;
 
-import java.util.Map;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.PorterDuff;
+import android.graphics.PorterDuffColorFilter;
+import android.graphics.RectF;
+import android.graphics.drawable.Drawable;
+import android.view.View;
+import org.telegram.messenger.ImageReceiver;
+import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: gz */
-/* loaded from: classes.dex */
-public final class C0374gz implements Map.Entry, Cloneable {
+/* loaded from: classes2.dex */
+public final class C0374gz extends View {
 
     /* renamed from: a */
-    public String f25394a;
+    public final ImageReceiver f24337a;
 
     /* renamed from: b */
-    public String f25395b;
+    public final Drawable f24338b;
 
     /* renamed from: c */
-    public C0411hz f25396c;
+    public final Paint f24339c;
 
-    public final Object clone() {
-        try {
-            return (C0374gz) super.clone();
-        } catch (CloneNotSupportedException e) {
-            xub.m31024m(e);
-            return null;
+    /* renamed from: d */
+    public final Paint f24340d;
+
+    public C0374gz(Context context) {
+        super(context);
+        Paint paint = new Paint(1);
+        this.f24339c = paint;
+        this.f24340d = new Paint(1);
+        ImageReceiver imageReceiver = new ImageReceiver(this);
+        this.f24337a = imageReceiver;
+        imageReceiver.setAlpha(0.0f);
+        imageReceiver.f51799k1 = new C1002l0(this, (byte) 23);
+        this.f24338b = context.getDrawable(R.drawable.input_attach).mutate().getConstantState().newDrawable();
+        paint.setStyle(Paint.Style.STROKE);
+        paint.setStrokeWidth(AbstractC0361gm.m8796M(3.0f));
+        paint.setStrokeCap(Paint.Cap.ROUND);
+    }
+
+    @Override // android.view.View
+    public final void onAttachedToWindow() {
+        super.onAttachedToWindow();
+        this.f24337a.m18881H();
+    }
+
+    @Override // android.view.View
+    public final void onDetachedFromWindow() {
+        super.onDetachedFromWindow();
+        this.f24337a.m18883J();
+    }
+
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        super.onDraw(canvas);
+        RectF rectF = AbstractC0361gm.f23037P;
+        rectF.set(0.0f, 0.0f, getWidth(), AbstractC0361gm.m8796M(10.0f) + getHeight());
+        canvas.drawRoundRect(rectF, AbstractC0361gm.m8796M(10.0f), AbstractC0361gm.m8796M(10.0f), this.f24340d);
+        float m8796M = AbstractC0361gm.m8796M(42.0f);
+        float m8796M2 = AbstractC0361gm.m8796M(42.0f);
+        ImageReceiver imageReceiver = this.f24337a;
+        imageReceiver.m18912g0((getWidth() / 2.0f) - AbstractC0361gm.m8796M(66.0f), (getHeight() / 2.0f) - (AbstractC0361gm.m8796M(42.0f) / 2.0f), m8796M, m8796M2);
+        imageReceiver.m18911g(canvas);
+        Paint paint = this.f24339c;
+        canvas.drawLine((getWidth() / 2.0f) - AbstractC0361gm.m8796M(8.0f), getHeight() / 2.0f, (getWidth() / 2.0f) + AbstractC0361gm.m8796M(8.0f), getHeight() / 2.0f, paint);
+        canvas.drawLine(getWidth() / 2.0f, (getHeight() / 2.0f) - AbstractC0361gm.m8796M(8.0f), getWidth() / 2.0f, AbstractC0361gm.m8796M(8.0f) + (getHeight() / 2.0f), paint);
+        int m8796M3 = AbstractC0361gm.m8796M(24.0f) + (getWidth() / 2);
+        int height = (getHeight() / 2) - (AbstractC0361gm.m8796M(42.0f) / 2);
+        int m8796M4 = AbstractC0361gm.m8796M(66.0f) + (getWidth() / 2);
+        int m8796M5 = (AbstractC0361gm.m8796M(42.0f) / 2) + (getHeight() / 2);
+        Drawable drawable = this.f24338b;
+        drawable.setBounds(m8796M3, height, m8796M4, m8796M5);
+        drawable.draw(canvas);
+    }
+
+    public void setAttachBot(geb gebVar) {
+        heb m5223m0 = dq6.m5223m0(gebVar);
+        if (m5223m0 != null) {
+            this.f24337a.m18903b0(fm5.m7233b(m5223m0.icon), "42_42", om3.m18715f(m5223m0.icon, w7e.f81775k5, 1.0f, null), "svg", gebVar, 0);
         }
     }
 
-    @Override // java.util.Map.Entry
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (obj != null && C0374gz.class == obj.getClass()) {
-            C0374gz c0374gz = (C0374gz) obj;
-            String str = this.f25394a;
-            String str2 = c0374gz.f25394a;
-            if (str == null ? str2 != null : !str.equals(str2)) {
-                return false;
-            }
-            String str3 = this.f25395b;
-            String str4 = c0374gz.f25395b;
-            if (str3 != null) {
-                return str3.equals(str4);
-            }
-            if (str4 == null) {
-                return true;
-            }
-        }
-        return false;
+    @Override // android.view.View
+    public void setBackgroundColor(int i) {
+        this.f24340d.setColor(i);
     }
 
-    @Override // java.util.Map.Entry
-    public final Object getKey() {
-        return this.f25394a;
-    }
-
-    @Override // java.util.Map.Entry
-    public final Object getValue() {
-        return this.f25395b;
-    }
-
-    @Override // java.util.Map.Entry
-    public final int hashCode() {
-        String str = this.f25394a;
-        int hashCode = (str != null ? str.hashCode() : 0) * 31;
-        String str2 = this.f25395b;
-        return hashCode + (str2 != null ? str2.hashCode() : 0);
-    }
-
-    @Override // java.util.Map.Entry
-    public final Object setValue(Object obj) {
-        String str;
-        String str2 = (String) obj;
-        C0411hz c0411hz = this.f25396c;
-        String str3 = this.f25394a;
-        int m11189h = c0411hz.m11189h(str3);
-        String str4 = "";
-        if (m11189h != -1 && (str = c0411hz.f28425c[m11189h]) != null) {
-            str4 = str;
-        }
-        int m11189h2 = c0411hz.m11189h(str3);
-        if (m11189h2 != -1) {
-            c0411hz.f28425c[m11189h2] = str2;
-        }
-        this.f25395b = str2;
-        return str4;
+    public void setColor(int i) {
+        PorterDuff.Mode mode = PorterDuff.Mode.SRC_IN;
+        this.f24338b.setColorFilter(i, mode);
+        this.f24339c.setColor(i);
+        this.f24337a.f51815r1 = new PorterDuffColorFilter(i, mode);
     }
 }

@@ -1,244 +1,258 @@
-.class public final Lby5;
+.class public final synthetic Lby5;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ls87;
+.implements Ljava/util/Comparator;
 
 
 # instance fields
-.field public final synthetic a:Lgd5;
+.field public final synthetic a:B
 
-.field public final synthetic b:[Z
-
-.field public final synthetic c:Landroid/os/Bundle;
-
-.field public final synthetic d:Lorg/telegram/tgnet/TLRPC$ChatInvite;
-
-.field public final synthetic e:Lorg/telegram/ui/LaunchActivity;
+.field public final synthetic b:Lv96;
 
 
 # direct methods
-.method public constructor <init>(Lorg/telegram/ui/LaunchActivity;Lgd5;[ZLandroid/os/Bundle;Lorg/telegram/tgnet/TLRPC$ChatInvite;)V
+.method public synthetic constructor <init>(Lv96;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p2, p0, Lby5;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lby5;->b:Lv96;
+
     .line 4
-    iput-object p1, p0, Lby5;->e:Lorg/telegram/ui/LaunchActivity;
-
     .line 5
-    .line 6
-    iput-object p2, p0, Lby5;->a:Lgd5;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    iput-object p3, p0, Lby5;->b:[Z
-
-    .line 9
-    .line 10
-    iput-object p4, p0, Lby5;->c:Landroid/os/Bundle;
-
-    .line 11
-    .line 12
-    iput-object p5, p0, Lby5;->d:Lorg/telegram/tgnet/TLRPC$ChatInvite;
-
-    .line 13
-    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()V
-    .locals 3
+.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
+    .locals 5
 
     .line 1
-    iget-object v0, p0, Lby5;->e:Lorg/telegram/ui/LaunchActivity;
+    iget-byte v0, p0, Lby5;->a:B
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Landroid/app/Activity;->isFinishing()Z
+    const/4 v1, 0x0
 
     .line 4
+    const/4 v2, -0x1
+
     .line 5
+    const/4 v3, 0x1
+
     .line 6
-    move-result v1
+    iget-object p0, p0, Lby5;->b:Lv96;
 
     .line 7
-    if-nez v1, :cond_0
-
     .line 8
+    check-cast p1, Lv96;
+
     .line 9
-    iget-object v0, v0, Lorg/telegram/ui/LaunchActivity;->e0:Ljava/util/ArrayList;
-
     .line 10
-    .line 11
-    const/4 v1, 0x1
+    check-cast p2, Lv96;
 
+    .line 11
     .line 12
-    invoke-static {v1, v0}, Lpw;->i(ILjava/util/ArrayList;)Ljava/lang/Object;
+    packed-switch v0, :pswitch_data_0
 
     .line 13
     .line 14
     .line 15
-    move-result-object v0
+    if-eq p1, p0, :cond_4
 
     .line 16
-    check-cast v0, Lorg/telegram/ui/ActionBar/e;
-
     .line 17
-    .line 18
-    const v1, 0x7f0fe7d6
+    if-eq p2, p0, :cond_2
 
+    .line 18
     .line 19
+    sget-object p0, Lape;->S:Ljava/util/List;
+
     .line 20
     .line 21
-    const/4 v2, 0x0
+    iget-object v0, p1, Lv96;->f:Ljava/lang/String;
 
     .line 22
-    invoke-static {v1, v2}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
-
     .line 23
+    invoke-interface {p0, v0}, Ljava/util/List;->indexOf(Ljava/lang/Object;)I
+
     .line 24
     .line 25
-    move-result-object v1
-
     .line 26
-    invoke-static {v0, v2, v1, v2}, Ltj;->r0(Lorg/telegram/ui/ActionBar/e;Ljava/lang/String;Ljava/lang/String;Lckb;)Lsd;
+    move-result v0
 
     .line 27
+    iget-object v4, p2, Lv96;->f:Ljava/lang/String;
+
     .line 28
     .line 29
-    :cond_0
-    :try_start_0
-    iget-object p0, p0, Lby5;->a:Lgd5;
+    invoke-interface {p0, v4}, Ljava/util/List;->indexOf(Ljava/lang/Object;)I
 
     .line 30
     .line 31
-    invoke-virtual {p0}, Lgd5;->run()V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
     .line 32
-    .line 33
-    .line 34
-    return-void
+    move-result p0
 
+    .line 33
+    if-ltz v0, :cond_0
+
+    .line 34
     .line 35
-    :catch_0
-    move-exception p0
+    if-ltz p0, :cond_4
 
     .line 36
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
-
     .line 37
+    sub-int v1, v0, p0
+
     .line 38
     .line 39
-    return-void
-.end method
-
-.method public final m(Z)V
-    .locals 2
-
-    .line 1
-    :try_start_0
-    iget-object p1, p0, Lby5;->a:Lgd5;
-
-    .line 2
-    .line 3
-    invoke-virtual {p1}, Lgd5;->run()V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 4
-    .line 5
-    .line 6
     goto :goto_0
 
-    .line 7
-    :catch_0
-    move-exception p1
-
-    .line 8
-    invoke-static {p1}, Lf84;->g(Ljava/lang/Throwable;)V
-
-    .line 9
-    .line 10
-    .line 11
-    :goto_0
-    iget-object p1, p0, Lby5;->b:[Z
-
-    .line 12
-    .line 13
-    const/4 v0, 0x0
-
-    .line 14
-    aget-boolean p1, p1, v0
-
-    .line 15
-    .line 16
-    if-eqz p1, :cond_0
-
-    .line 17
-    .line 18
-    return-void
-
-    .line 19
-    :cond_0
-    new-instance p1, Lvr1;
-
-    .line 20
-    .line 21
-    iget-object v0, p0, Lby5;->c:Landroid/os/Bundle;
-
-    .line 22
-    .line 23
-    invoke-direct {p1, v0}, Lvr1;-><init>(Landroid/os/Bundle;)V
-
-    .line 24
-    .line 25
-    .line 26
-    iget-object v0, p0, Lby5;->d:Lorg/telegram/tgnet/TLRPC$ChatInvite;
-
-    .line 27
-    .line 28
-    instance-of v1, v0, Lorg/telegram/tgnet/TLRPC$TL_chatInvitePeek;
-
-    .line 29
-    .line 30
-    if-eqz v1, :cond_1
-
-    .line 31
-    .line 32
-    iput-object v0, p1, Lvr1;->c6:Lorg/telegram/tgnet/TLRPC$ChatInvite;
-
-    .line 33
-    .line 34
-    :cond_1
-    iget-object p0, p0, Lby5;->e:Lorg/telegram/ui/LaunchActivity;
-
-    .line 35
-    .line 36
-    invoke-virtual {p0}, Lorg/telegram/ui/LaunchActivity;->M()Ljh5;
-
-    .line 37
-    .line 38
-    .line 39
-    move-result-object p0
-
     .line 40
-    check-cast p0, Lorg/telegram/ui/ActionBar/ActionBarLayout;
+    :cond_0
+    if-gez p0, :cond_2
 
     .line 41
     .line 42
-    invoke-virtual {p0, p1}, Lorg/telegram/ui/ActionBar/ActionBarLayout;->R(Lorg/telegram/ui/ActionBar/e;)Z
+    iget p0, p1, Lv96;->k:I
 
     .line 43
     .line 44
+    iget v0, p2, Lv96;->k:I
+
     .line 45
-    return-void
+    .line 46
+    if-ne p0, v0, :cond_1
+
+    .line 47
+    .line 48
+    iget-object p0, p1, Lv96;->a:Ljava/lang/String;
+
+    .line 49
+    .line 50
+    iget-object p1, p2, Lv96;->a:Ljava/lang/String;
+
+    .line 51
+    .line 52
+    invoke-virtual {p0, p1}, Ljava/lang/String;->compareTo(Ljava/lang/String;)I
+
+    .line 53
+    .line 54
+    .line 55
+    move-result v1
+
+    .line 56
+    goto :goto_0
+
+    .line 57
+    :cond_1
+    if-le p0, v0, :cond_3
+
+    .line 58
+    .line 59
+    :cond_2
+    move v1, v3
+
+    .line 60
+    goto :goto_0
+
+    .line 61
+    :cond_3
+    if-ge p0, v0, :cond_5
+
+    .line 62
+    .line 63
+    :cond_4
+    move v1, v2
+
+    .line 64
+    :cond_5
+    :goto_0
+    return v1
+
+    .line 65
+    :pswitch_0
+    if-eq p1, p0, :cond_9
+
+    .line 66
+    .line 67
+    if-eq p2, p0, :cond_7
+
+    .line 68
+    .line 69
+    iget p0, p1, Lv96;->k:I
+
+    .line 70
+    .line 71
+    iget v0, p2, Lv96;->k:I
+
+    .line 72
+    .line 73
+    if-ne p0, v0, :cond_6
+
+    .line 74
+    .line 75
+    iget-object p0, p1, Lv96;->a:Ljava/lang/String;
+
+    .line 76
+    .line 77
+    iget-object p1, p2, Lv96;->a:Ljava/lang/String;
+
+    .line 78
+    .line 79
+    invoke-virtual {p0, p1}, Ljava/lang/String;->compareTo(Ljava/lang/String;)I
+
+    .line 80
+    .line 81
+    .line 82
+    move-result v1
+
+    .line 83
+    goto :goto_1
+
+    .line 84
+    :cond_6
+    if-le p0, v0, :cond_8
+
+    .line 85
+    .line 86
+    :cond_7
+    move v1, v3
+
+    .line 87
+    goto :goto_1
+
+    .line 88
+    :cond_8
+    if-ge p0, v0, :cond_a
+
+    .line 89
+    .line 90
+    :cond_9
+    move v1, v2
+
+    .line 91
+    :cond_a
+    :goto_1
+    return v1
+
+    .line 92
+    nop
+
+    .line 93
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

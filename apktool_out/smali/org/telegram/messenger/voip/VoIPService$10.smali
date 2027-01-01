@@ -1,6 +1,6 @@
 .class Lorg/telegram/messenger/voip/VoIPService$10;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -146,7 +146,7 @@
 
     .line 45
     .line 46
-    invoke-static {p0, v0, v1}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    invoke-static {p0, v0, v1}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 47
     .line 48
@@ -189,7 +189,7 @@
 
     .line 8
     :cond_0
-    sget-object v0, Lorg/telegram/messenger/Utilities;->e:Lhk3;
+    sget-object v0, Lorg/telegram/messenger/Utilities;->e:Lwl3;
 
     .line 9
     .line 10
@@ -205,7 +205,7 @@
     .line 14
     .line 15
     .line 16
-    invoke-virtual {v0, v1}, Lhk3;->b(Ljava/lang/Runnable;)V
+    invoke-virtual {v0, v1}, Lwl3;->b(Ljava/lang/Runnable;)V
 
     .line 17
     .line 18

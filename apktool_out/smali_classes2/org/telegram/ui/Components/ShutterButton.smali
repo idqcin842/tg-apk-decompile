@@ -1,6 +1,6 @@
 .class public Lorg/telegram/ui/Components/ShutterButton;
 .super Landroid/view/View;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
@@ -12,9 +12,9 @@
 
 .field public d:Landroid/graphics/Paint;
 
-.field public e:Ltga;
+.field public e:Lzga;
 
-.field public f:Luga;
+.field public f:Laha;
 
 .field public h:Z
 
@@ -26,7 +26,7 @@
 
 .field public w:Z
 
-.field public x:Lcga;
+.field public x:Lf1a;
 
 
 # direct methods
@@ -213,11 +213,11 @@
 
 
 # virtual methods
-.method public final a(Luga;)V
+.method public final a(Laha;)V
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/ShutterButton;->f:Luga;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ShutterButton;->f:Laha;
 
     .line 2
     .line 3
@@ -225,7 +225,7 @@
 
     .line 4
     .line 5
-    iput-object p1, p0, Lorg/telegram/ui/Components/ShutterButton;->f:Luga;
+    iput-object p1, p0, Lorg/telegram/ui/Components/ShutterButton;->f:Laha;
 
     .line 6
     .line 7
@@ -249,11 +249,11 @@
 
     .line 16
     .line 17
-    iget-object p1, p0, Lorg/telegram/ui/Components/ShutterButton;->f:Luga;
+    iget-object p1, p0, Lorg/telegram/ui/Components/ShutterButton;->f:Laha;
 
     .line 18
     .line 19
-    sget-object v0, Luga;->b:Luga;
+    sget-object v0, Laha;->b:Laha;
 
     .line 20
     .line 21
@@ -278,22 +278,22 @@
     return-void
 .end method
 
-.method public getDelegate()Ltga;
+.method public getDelegate()Lzga;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/Components/ShutterButton;->e:Ltga;
+    iget-object p0, p0, Lorg/telegram/ui/Components/ShutterButton;->e:Lzga;
 
     .line 2
     .line 3
     return-object p0
 .end method
 
-.method public getState()Luga;
+.method public getState()Laha;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/Components/ShutterButton;->f:Luga;
+    iget-object p0, p0, Lorg/telegram/ui/Components/ShutterButton;->f:Laha;
 
     .line 2
     .line 3
@@ -344,7 +344,7 @@
 
     .line 20
     .line 21
-    invoke-static {v5}, Lnl;->M(F)I
+    invoke-static {v5}, Lgm;->M(F)I
 
     .line 22
     .line 23
@@ -356,7 +356,7 @@
 
     .line 26
     .line 27
-    invoke-static {v5}, Lnl;->M(F)I
+    invoke-static {v5}, Lgm;->M(F)I
 
     .line 28
     .line 29
@@ -368,7 +368,7 @@
 
     .line 32
     .line 33
-    invoke-static {v5}, Lnl;->M(F)I
+    invoke-static {v5}, Lgm;->M(F)I
 
     .line 34
     .line 35
@@ -379,7 +379,7 @@
     add-int/2addr v8, v2
 
     .line 38
-    invoke-static {v5}, Lnl;->M(F)I
+    invoke-static {v5}, Lgm;->M(F)I
 
     .line 39
     .line 40
@@ -495,7 +495,7 @@
 
     .line 92
     .line 93
-    invoke-static {v7}, Lnl;->M(F)I
+    invoke-static {v7}, Lgm;->M(F)I
 
     .line 94
     .line 95
@@ -511,7 +511,7 @@
     .line 99
     .line 100
     .line 101
-    iget-object v1, p0, Lorg/telegram/ui/Components/ShutterButton;->f:Luga;
+    iget-object v1, p0, Lorg/telegram/ui/Components/ShutterButton;->f:Laha;
 
     .line 102
     .line 103
@@ -523,7 +523,7 @@
 
     .line 106
     .line 107
-    sget-object v9, Luga;->b:Luga;
+    sget-object v9, Laha;->b:Laha;
 
     .line 108
     .line 109
@@ -641,7 +641,7 @@
     .line 161
     .line 162
     :cond_3
-    invoke-static {v8}, Lnl;->M(F)I
+    invoke-static {v8}, Lgm;->M(F)I
 
     .line 163
     .line 164
@@ -679,7 +679,7 @@
 
     .line 178
     .line 179
-    invoke-static {v8}, Lnl;->M(F)I
+    invoke-static {v8}, Lgm;->M(F)I
 
     .line 180
     .line 181
@@ -757,7 +757,7 @@
     const/4 v2, 0x0
 
     .line 28
-    invoke-static {v1, v2}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 29
     .line 30
@@ -796,7 +796,7 @@
     .line 47
     .line 48
     .line 49
-    invoke-static {v1, v2}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 50
     .line 51
@@ -825,7 +825,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1}, Lnl;->M(F)I
+    invoke-static {p1}, Lgm;->M(F)I
 
     .line 4
     .line 5
@@ -833,7 +833,7 @@
     move-result p2
 
     .line 7
-    invoke-static {p1}, Lnl;->M(F)I
+    invoke-static {p1}, Lgm;->M(F)I
 
     .line 8
     .line 9
@@ -853,7 +853,7 @@
     .locals 11
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/ShutterButton;->x:Lcga;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ShutterButton;->x:Lf1a;
 
     .line 2
     .line 3
@@ -987,23 +987,23 @@
 
     .line 62
     :cond_2
-    iget-object v5, p0, Lorg/telegram/ui/Components/ShutterButton;->e:Ltga;
+    iget-object v5, p0, Lorg/telegram/ui/Components/ShutterButton;->e:Lzga;
 
     .line 63
     .line 64
-    check-cast v5, Lk22;
+    check-cast v5, Lg22;
 
     .line 65
     .line 66
-    iget-object v6, v5, Lk22;->e:Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;
+    iget-object v6, v5, Lg22;->e:Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;
 
     .line 67
     .line 68
-    iget-object v7, v6, Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;->x0:Ln0d;
+    iget-object v7, v6, Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;->A0:Lrpf;
 
     .line 69
     .line 70
-    iget-object v8, v5, Lk22;->d:Landroid/widget/FrameLayout;
+    iget-object v8, v5, Lg22;->d:Landroid/widget/FrameLayout;
 
     .line 71
     .line 72
@@ -1044,7 +1044,7 @@
 
     .line 87
     :goto_0
-    iget-boolean v10, v5, Lk22;->b:Z
+    iget-boolean v10, v5, Lg22;->b:Z
 
     .line 88
     .line 89
@@ -1100,11 +1100,11 @@
 
     .line 113
     .line 114
-    sget-boolean p0, Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;->J1:Z
+    sget-boolean p0, Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;->T1:Z
 
     .line 115
     .line 116
-    invoke-virtual {v6, v3}, Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;->M0(Z)V
+    invoke-virtual {v6, v3}, Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;->S0(Z)V
 
     .line 117
     .line 118
@@ -1116,7 +1116,7 @@
 
     .line 121
     .line 122
-    invoke-static {p1}, Lnl;->M(F)I
+    invoke-static {p1}, Lgm;->M(F)I
 
     .line 123
     .line 124
@@ -1130,12 +1130,12 @@
     div-float/2addr p0, p1
 
     .line 128
-    invoke-virtual {v7, v3, p0}, Ln0d;->b(ZF)V
+    invoke-virtual {v7, v3, p0}, Lrpf;->b(ZF)V
 
     .line 129
     .line 130
     .line 131
-    iput-boolean v3, v5, Lk22;->b:Z
+    iput-boolean v3, v5, Lg22;->b:Z
 
     .line 132
     .line 133
@@ -1143,7 +1143,7 @@
 
     .line 134
     :cond_5
-    iget-boolean v6, v5, Lk22;->b:Z
+    iget-boolean v6, v5, Lg22;->b:Z
 
     .line 135
     .line 136
@@ -1151,7 +1151,7 @@
 
     .line 137
     .line 138
-    invoke-virtual {v7, v3, p1}, Ln0d;->b(ZF)V
+    invoke-virtual {v7, v3, p1}, Lrpf;->b(ZF)V
 
     .line 139
     .line 140
@@ -1173,12 +1173,12 @@
 
     .line 148
     .line 149
-    iput-boolean v4, v5, Lk22;->b:Z
+    iput-boolean v4, v5, Lg22;->b:Z
 
     .line 150
     .line 151
     :cond_7
-    iget-boolean v5, v5, Lk22;->b:Z
+    iget-boolean v5, v5, Lg22;->b:Z
 
     .line 152
     .line 153
@@ -1200,16 +1200,16 @@
     .line 161
     :cond_8
     :goto_1
-    invoke-static {v0}, Lnl;->r(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 162
     .line 163
     .line 164
-    iget-object p1, p0, Lorg/telegram/ui/Components/ShutterButton;->f:Luga;
+    iget-object p1, p0, Lorg/telegram/ui/Components/ShutterButton;->f:Laha;
 
     .line 165
     .line 166
-    sget-object v0, Luga;->b:Luga;
+    sget-object v0, Laha;->b:Laha;
 
     .line 167
     .line 168
@@ -1226,19 +1226,19 @@
     .line 173
     .line 174
     .line 175
-    iget-object p1, p0, Lorg/telegram/ui/Components/ShutterButton;->e:Ltga;
+    iget-object p1, p0, Lorg/telegram/ui/Components/ShutterButton;->e:Lzga;
 
     .line 176
     .line 177
-    check-cast p1, Lk22;
+    check-cast p1, Lg22;
 
     .line 178
     .line 179
-    iget-object v0, p1, Lk22;->e:Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;
+    iget-object v0, p1, Lg22;->e:Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;
 
     .line 180
     .line 181
-    iget-object v1, p1, Lk22;->a:Ljava/io/File;
+    iget-object v1, p1, Lg22;->a:Ljava/io/File;
 
     .line 182
     .line 183
@@ -1254,16 +1254,16 @@
     const/4 v1, 0x0
 
     .line 189
-    iput-object v1, p1, Lk22;->a:Ljava/io/File;
+    iput-object v1, p1, Lg22;->a:Ljava/io/File;
 
     .line 190
     .line 191
     :cond_9
-    sget-boolean p1, Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;->J1:Z
+    sget-boolean p1, Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;->T1:Z
 
     .line 192
     .line 193
-    invoke-virtual {v0}, Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;->E0()V
+    invoke-virtual {v0}, Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;->K0()V
 
     .line 194
     .line 195
@@ -1276,7 +1276,7 @@
     move-result-object p1
 
     .line 200
-    iget-object v0, v0, Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;->e0:Lw22;
+    iget-object v0, v0, Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;->h0:Lt22;
 
     .line 201
     .line 202
@@ -1293,11 +1293,11 @@
     .line 207
     .line 208
     .line 209
-    sget-object p1, Luga;->a:Luga;
+    sget-object p1, Laha;->a:Laha;
 
     .line 210
     .line 211
-    invoke-virtual {p0, p1}, Lorg/telegram/ui/Components/ShutterButton;->a(Luga;)V
+    invoke-virtual {p0, p1}, Lorg/telegram/ui/Components/ShutterButton;->a(Laha;)V
 
     .line 212
     .line 213
@@ -1311,7 +1311,7 @@
     .line 216
     .line 217
     .line 218
-    invoke-static {v0}, Lnl;->r(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 219
     .line 220
@@ -1324,15 +1324,15 @@
 
     .line 224
     .line 225
-    iget-object p0, p0, Lorg/telegram/ui/Components/ShutterButton;->e:Ltga;
+    iget-object p0, p0, Lorg/telegram/ui/Components/ShutterButton;->e:Lzga;
 
     .line 226
     .line 227
-    check-cast p0, Lk22;
+    check-cast p0, Lg22;
 
     .line 228
     .line 229
-    invoke-virtual {p0}, Lk22;->a()V
+    invoke-virtual {p0}, Lg22;->a()V
 
     .line 230
     .line 231
@@ -1346,7 +1346,7 @@
 
     .line 234
     .line 235
-    invoke-static {v0, v1, v2}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    invoke-static {v0, v1, v2}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 236
     .line 237
@@ -1367,11 +1367,11 @@
     return v3
 .end method
 
-.method public setDelegate(Ltga;)V
+.method public setDelegate(Lzga;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lorg/telegram/ui/Components/ShutterButton;->e:Ltga;
+    iput-object p1, p0, Lorg/telegram/ui/Components/ShutterButton;->e:Lzga;
 
     .line 2
     .line 3

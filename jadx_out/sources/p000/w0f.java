@@ -1,27 +1,41 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.messenger.video.VideoPlayerHolderBase;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class w0f {
+public final /* synthetic */ class w0f implements Runnable {
+
     /* renamed from: a */
-    public static String m29150a(String str) {
-        int length = str.length();
-        int i = 0;
-        while (i < length) {
-            char charAt = str.charAt(i);
-            if (charAt >= 'a' && charAt <= 'z') {
-                char[] charArray = str.toCharArray();
-                while (i < length) {
-                    char c = charArray[i];
-                    if (c >= 'a' && c <= 'z') {
-                        charArray[i] = (char) (c ^ ' ');
-                    }
-                    i++;
-                }
-                return String.valueOf(charArray);
-            }
-            i++;
+    public final /* synthetic */ byte f80416a;
+
+    /* renamed from: b */
+    public final /* synthetic */ VideoPlayerHolderBase f80417b;
+
+    /* renamed from: c */
+    public final /* synthetic */ float f80418c;
+
+    public /* synthetic */ w0f(VideoPlayerHolderBase videoPlayerHolderBase, float f, byte b) {
+        this.f80416a = b;
+        this.f80417b = videoPlayerHolderBase;
+        this.f80418c = f;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f80416a;
+        float f = this.f80418c;
+        VideoPlayerHolderBase videoPlayerHolderBase = this.f80417b;
+        switch (b) {
+            case 0:
+                videoPlayerHolderBase.lambda$setSpeed$5(f);
+                break;
+            case 1:
+                videoPlayerHolderBase.lambda$play$7(f);
+                break;
+            default:
+                videoPlayerHolderBase.lambda$setVolume$10(f);
+                break;
         }
-        return str;
     }
 }

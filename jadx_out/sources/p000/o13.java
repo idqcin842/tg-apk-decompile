@@ -1,17 +1,31 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class o13 extends DialogC1536sd {
-    @Override // p000.DialogC1536sd
-    /* renamed from: h */
-    public final int mo17162h(int i) {
-        if (i == gkb.f23836h5) {
-            return -14277082;
-        }
-        if (i == gkb.f23883j5 || i == gkb.f23230H5 || i == gkb.f23062A5) {
-            return -1;
-        }
-        return gkb.m9653w0(i, this.f66215P0);
+import java.io.Closeable;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class o13 implements Closeable {
+
+    /* renamed from: a */
+    public xv8 f49018a;
+
+    /* renamed from: b */
+    public ld4 f49019b;
+
+    /* renamed from: c */
+    public xv8 f49020c;
+
+    /* renamed from: d */
+    public d28 f49021d;
+
+    /* renamed from: e */
+    public xv8 f49022e;
+
+    /* renamed from: f */
+    public xv8 f49023f;
+
+    @Override // java.io.Closeable, java.lang.AutoCloseable
+    public final void close() {
+        ((tq9) this.f49022e.get()).close();
     }
 }

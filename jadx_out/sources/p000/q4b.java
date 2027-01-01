@@ -1,51 +1,80 @@
 package p000;
 
-import android.text.Layout;
-import android.text.StaticLayout;
-import android.text.TextPaint;
+import android.media.MediaDataSource;
+import android.net.Uri;
+import java.io.IOException;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class q4b {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class q4b extends MediaDataSource {
 
     /* renamed from: a */
-    public final b48 f58971a;
+    public final Uri f61942a;
 
     /* renamed from: b */
-    public final C1545sm f58972b;
+    public final long f61943b;
 
     /* renamed from: c */
-    public final TextPaint f58973c;
+    public volatile ya4 f61944c;
 
     /* renamed from: d */
-    public final StaticLayout f58974d;
+    public long f61945d = -1;
 
     /* renamed from: e */
-    public final float f58975e;
+    public volatile boolean f61946e;
 
-    /* renamed from: f */
-    public final float f58976f;
+    public q4b(long j, Uri uri) {
+        this.f61942a = uri;
+        this.f61943b = j;
+    }
 
-    /* renamed from: g */
-    public float f58977g;
+    @Override // java.io.Closeable, java.lang.AutoCloseable
+    public final void close() {
+        this.f61946e = true;
+        ya4 ya4Var = this.f61944c;
+        if (ya4Var != null) {
+            try {
+                ya4Var.close();
+            } catch (Throwable unused) {
+            }
+        }
+    }
 
-    /* renamed from: h */
-    public boolean f58978h;
+    @Override // android.media.MediaDataSource
+    public final long getSize() {
+        return this.f61943b;
+    }
 
-    /* renamed from: i */
-    public int f58979i;
-
-    public q4b(d48 d48Var, b48 b48Var) {
-        this.f58971a = b48Var;
-        this.f58972b = new C1545sm(d48Var, 0L, 360L, d03.f10810h);
-        TextPaint textPaint = new TextPaint(1);
-        this.f58973c = textPaint;
-        textPaint.setTextSize(AbstractC1097nl.m16645M(14.0f));
-        textPaint.setColor(-1);
-        textPaint.setShadowLayer(AbstractC1097nl.m16645M(3.0f), 0.0f, AbstractC1097nl.m16645M(1.0f), 805306368);
-        StaticLayout staticLayout = new StaticLayout(s76.m24195M0(2131744009, null), textPaint, AbstractC1097nl.f46119q.x, Layout.Alignment.ALIGN_NORMAL, 1.0f, 0.0f, false);
-        this.f58974d = staticLayout;
-        this.f58975e = staticLayout.getLineCount() > 0 ? staticLayout.getLineLeft(0) : 0.0f;
-        this.f58976f = staticLayout.getLineCount() > 0 ? staticLayout.getLineWidth(0) : 0.0f;
+    @Override // android.media.MediaDataSource
+    public final synchronized int readAt(long j, byte[] bArr, int i, int i2) {
+        if (this.f61946e) {
+            throw new IOException("closed");
+        }
+        if (j >= this.f61943b) {
+            return -1;
+        }
+        if (i2 == 0) {
+            return 0;
+        }
+        if (this.f61944c == null || j != this.f61945d) {
+            ya4 ya4Var = this.f61944c;
+            this.f61944c = null;
+            if (ya4Var != null) {
+                ya4Var.close();
+            }
+            ya4 ya4Var2 = new ya4();
+            ya4Var2.open(new f33(j, this.f61942a));
+            this.f61944c = ya4Var2;
+            this.f61945d = j;
+        }
+        int read = this.f61944c.read(bArr, i, i2);
+        if (this.f61946e) {
+            throw new IOException("closed");
+        }
+        if (read <= 0) {
+            return read == 0 ? 0 : -1;
+        }
+        this.f61945d += read;
+        return read;
     }
 }

@@ -1,58 +1,49 @@
 .class public final Lad2;
-.super Lp73;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Lbb2;
 
 
 # instance fields
-.field public final F:Lao;
+.field public final synthetic a:Lorg/telegram/tgnet/TLObject;
 
-.field public final synthetic G:Lmd2;
+.field public final synthetic b:Lnd2;
 
 
 # direct methods
-.method public constructor <init>(Lmd2;)V
-    .locals 1
+.method public constructor <init>(Lnd2;Lorg/telegram/tgnet/TLObject;)V
+    .locals 0
 
     .line 1
-    iput-object p1, p0, Lad2;->G:Lmd2;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0}, Lp73;-><init>()V
-
     .line 4
+    iput-object p1, p0, Lad2;->b:Lnd2;
+
     .line 5
     .line 6
-    new-instance p1, Lao;
+    iput-object p2, p0, Lad2;->a:Lorg/telegram/tgnet/TLObject;
 
     .line 7
     .line 8
-    const/4 v0, 0x0
-
-    .line 9
-    invoke-direct {p1, v0}, Lao;-><init>([I)V
-
-    .line 10
-    .line 11
-    .line 12
-    iput-object p1, p0, Lad2;->F:Lao;
-
-    .line 13
-    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final N()V
+.method public final a(Lioc;)V
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lad2;->F:Lao;
+    iget-object p0, p0, Lad2;->b:Lnd2;
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lao;->e()V
+    invoke-virtual {p0, p1}, Lnd2;->E0(Lioc;)V
 
     .line 4
     .line 5
@@ -60,129 +51,47 @@
     return-void
 .end method
 
-.method public final O()V
-    .locals 0
+.method public final b(ILorg/telegram/tgnet/TLRPC$TL_chatAdminRights;Lorg/telegram/tgnet/TLRPC$TL_chatBannedRights;Ljava/lang/String;)V
+    .locals 1
 
     .line 1
-    iget-object p0, p0, Lad2;->G:Lmd2;
+    iget-object p1, p0, Lad2;->a:Lorg/telegram/tgnet/TLObject;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lmd2;->c:Lsu;
+    instance-of v0, p1, Lorg/telegram/tgnet/TLRPC$ChannelParticipant;
 
     .line 4
     .line 5
-    invoke-virtual {p0}, Lsu;->invalidate()V
+    if-eqz v0, :cond_0
 
     .line 6
     .line 7
-    .line 8
-    return-void
-.end method
-
-.method public final P(Lj59;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lad2;->G:Lmd2;
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lmd2;->c:Lsu;
-
-    .line 4
-    .line 5
-    invoke-virtual {p0}, Lsu;->invalidate()V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
-
-.method public final m()V
-    .locals 4
-
-    .line 1
-    iget-object v0, p0, Lp73;->p:Ljava/util/ArrayList;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/util/ArrayList;->isEmpty()Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    iget-object v1, p0, Lp73;->r:Ljava/util/ArrayList;
+    check-cast p1, Lorg/telegram/tgnet/TLRPC$ChannelParticipant;
 
     .line 8
     .line 9
-    invoke-virtual {v1}, Ljava/util/ArrayList;->isEmpty()Z
+    iput-object p2, p1, Lorg/telegram/tgnet/TLRPC$ChannelParticipant;->admin_rights:Lorg/telegram/tgnet/TLRPC$TL_chatAdminRights;
 
     .line 10
     .line 11
-    .line 12
-    move-result v1
+    iput-object p3, p1, Lorg/telegram/tgnet/TLRPC$ChannelParticipant;->banned_rights:Lorg/telegram/tgnet/TLRPC$TL_chatBannedRights;
 
+    .line 12
     .line 13
-    iget-object v2, p0, Lp73;->s:Ljava/util/ArrayList;
+    iput-object p4, p1, Lorg/telegram/tgnet/TLRPC$ChannelParticipant;->rank:Ljava/lang/String;
 
     .line 14
     .line 15
-    invoke-virtual {v2}, Ljava/util/ArrayList;->isEmpty()Z
+    iget-object p0, p0, Lad2;->b:Lnd2;
 
     .line 16
     .line 17
+    invoke-virtual {p0, p1, p2, p3}, Lnd2;->M0(Lorg/telegram/tgnet/TLRPC$ChannelParticipant;Lorg/telegram/tgnet/TLRPC$TL_chatAdminRights;Lorg/telegram/tgnet/TLRPC$TL_chatBannedRights;)V
+
     .line 18
-    move-result v2
-
     .line 19
-    iget-object v3, p0, Lp73;->q:Ljava/util/ArrayList;
-
     .line 20
-    .line 21
-    invoke-virtual {v3}, Ljava/util/ArrayList;->isEmpty()Z
-
-    .line 22
-    .line 23
-    .line 24
-    move-result v3
-
-    .line 25
-    if-eqz v0, :cond_0
-
-    .line 26
-    .line 27
-    if-eqz v1, :cond_0
-
-    .line 28
-    .line 29
-    if-eqz v3, :cond_0
-
-    .line 30
-    .line 31
-    if-nez v2, :cond_1
-
-    .line 32
-    .line 33
     :cond_0
-    iget-object v0, p0, Lad2;->F:Lao;
-
-    .line 34
-    .line 35
-    invoke-virtual {v0}, Lao;->d()V
-
-    .line 36
-    .line 37
-    .line 38
-    :cond_1
-    invoke-super {p0}, Lp73;->m()V
-
-    .line 39
-    .line 40
-    .line 41
     return-void
 .end method

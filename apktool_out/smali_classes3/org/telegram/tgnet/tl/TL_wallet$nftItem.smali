@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/tl/TL_wallet$nftItem;
 .super Lorg/telegram/tgnet/TLObject;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -25,7 +25,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/ArrayList<",
-            "Lorg/telegram/tgnet/tl/TL_wallet$nftAttribute;",
+            "Lx7d;",
             ">;"
         }
     .end annotation
@@ -33,21 +33,21 @@
 
 .field public collection_address:Ljava/lang/String;
 
-.field public content_url:Lorg/telegram/tgnet/TLRPC$WebDocument;
+.field public content_url:Lxqc;
 
 .field public description:Ljava/lang/String;
 
-.field public extra:Lorg/telegram/tgnet/TLRPC$TL_dataJSON;
+.field public extra:Lmmb;
 
 .field public gift:Lorg/telegram/tgnet/tl/TL_stars$StarGift;
 
-.field public image:Lorg/telegram/tgnet/TLRPC$WebDocument;
+.field public image:Lxqc;
 
-.field public image_small:Lorg/telegram/tgnet/TLRPC$WebDocument;
+.field public image_small:Lxqc;
 
 .field public index:Ljava/lang/String;
 
-.field public lottie:Lorg/telegram/tgnet/TLRPC$WebDocument;
+.field public lottie:Lxqc;
 
 .field public name:Ljava/lang/String;
 
@@ -135,7 +135,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->content_url:Lorg/telegram/tgnet/TLRPC$WebDocument;
+    iget-object v0, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->content_url:Lxqc;
 
     .line 2
     .line 3
@@ -147,7 +147,7 @@
 
     .line 6
     .line 7
-    iget-object v0, v0, Lorg/telegram/tgnet/TLRPC$WebDocument;->url:Ljava/lang/String;
+    iget-object v0, v0, Lxqc;->url:Ljava/lang/String;
 
     .line 8
     .line 9
@@ -168,7 +168,7 @@
     .line 16
     .line 17
     :cond_0
-    iget-object p0, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->image:Lorg/telegram/tgnet/TLRPC$WebDocument;
+    iget-object p0, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->image:Lxqc;
 
     .line 18
     .line 19
@@ -176,7 +176,7 @@
 
     .line 20
     .line 21
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$WebDocument;->url:Ljava/lang/String;
+    iget-object p0, p0, Lxqc;->url:Ljava/lang/String;
 
     .line 22
     .line 23
@@ -214,7 +214,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->content_url:Lorg/telegram/tgnet/TLRPC$WebDocument;
+    iget-object v0, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->content_url:Lxqc;
 
     .line 2
     .line 3
@@ -226,7 +226,7 @@
 
     .line 6
     .line 7
-    iget-object v0, v0, Lorg/telegram/tgnet/TLRPC$WebDocument;->url:Ljava/lang/String;
+    iget-object v0, v0, Lxqc;->url:Ljava/lang/String;
 
     .line 8
     .line 9
@@ -247,7 +247,7 @@
     .line 16
     .line 17
     :cond_0
-    iget-object p0, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->image:Lorg/telegram/tgnet/TLRPC$WebDocument;
+    iget-object p0, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->image:Lxqc;
 
     .line 18
     .line 19
@@ -255,7 +255,7 @@
 
     .line 20
     .line 21
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$WebDocument;->url:Ljava/lang/String;
+    iget-object p0, p0, Lxqc;->url:Ljava/lang/String;
 
     .line 22
     .line 23
@@ -293,7 +293,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->content_url:Lorg/telegram/tgnet/TLRPC$WebDocument;
+    iget-object v0, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->content_url:Lxqc;
 
     .line 2
     .line 3
@@ -305,7 +305,7 @@
 
     .line 6
     .line 7
-    iget-object v0, v0, Lorg/telegram/tgnet/TLRPC$WebDocument;->url:Ljava/lang/String;
+    iget-object v0, v0, Lxqc;->url:Ljava/lang/String;
 
     .line 8
     .line 9
@@ -326,7 +326,7 @@
     .line 16
     .line 17
     :cond_0
-    iget-object p0, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->image:Lorg/telegram/tgnet/TLRPC$WebDocument;
+    iget-object p0, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->image:Lxqc;
 
     .line 18
     .line 19
@@ -334,7 +334,7 @@
 
     .line 20
     .line 21
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$WebDocument;->url:Ljava/lang/String;
+    iget-object p0, p0, Lxqc;->url:Ljava/lang/String;
 
     .line 22
     .line 23
@@ -524,7 +524,7 @@
     move-result v1
 
     .line 74
-    invoke-static {p1, v1, p2}, Lorg/telegram/tgnet/TLRPC$WebDocument;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$WebDocument;
+    invoke-static {p1, v1, p2}, Lxqc;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lxqc;
 
     .line 75
     .line 76
@@ -532,7 +532,7 @@
     move-result-object v1
 
     .line 78
-    iput-object v1, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->image:Lorg/telegram/tgnet/TLRPC$WebDocument;
+    iput-object v1, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->image:Lxqc;
 
     .line 79
     .line 80
@@ -561,7 +561,7 @@
     move-result v1
 
     .line 92
-    invoke-static {p1, v1, p2}, Lorg/telegram/tgnet/TLRPC$WebDocument;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$WebDocument;
+    invoke-static {p1, v1, p2}, Lxqc;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lxqc;
 
     .line 93
     .line 94
@@ -569,7 +569,7 @@
     move-result-object v1
 
     .line 96
-    iput-object v1, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->image_small:Lorg/telegram/tgnet/TLRPC$WebDocument;
+    iput-object v1, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->image_small:Lxqc;
 
     .line 97
     .line 98
@@ -598,7 +598,7 @@
     move-result v1
 
     .line 110
-    invoke-static {p1, v1, p2}, Lorg/telegram/tgnet/TLRPC$WebDocument;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$WebDocument;
+    invoke-static {p1, v1, p2}, Lxqc;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lxqc;
 
     .line 111
     .line 112
@@ -606,7 +606,7 @@
     move-result-object v1
 
     .line 114
-    iput-object v1, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->content_url:Lorg/telegram/tgnet/TLRPC$WebDocument;
+    iput-object v1, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->content_url:Lxqc;
 
     .line 115
     .line 116
@@ -635,7 +635,7 @@
     move-result v1
 
     .line 128
-    invoke-static {p1, v1, p2}, Lorg/telegram/tgnet/TLRPC$WebDocument;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$WebDocument;
+    invoke-static {p1, v1, p2}, Lxqc;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lxqc;
 
     .line 129
     .line 130
@@ -643,7 +643,7 @@
     move-result-object v1
 
     .line 132
-    iput-object v1, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->lottie:Lorg/telegram/tgnet/TLRPC$WebDocument;
+    iput-object v1, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->lottie:Lxqc;
 
     .line 133
     .line 134
@@ -664,105 +664,104 @@
 
     .line 141
     .line 142
-    new-instance v1, Lwdb;
+    new-instance v1, Lt1e;
 
     .line 143
     .line 144
-    const/16 v2, 0x14
+    const/4 v2, 0x5
 
     .line 145
-    .line 146
-    invoke-direct {v1, v2}, Lwdb;-><init>(B)V
+    invoke-direct {v1, v2}, Lt1e;-><init>(B)V
 
+    .line 146
     .line 147
     .line 148
-    .line 149
     invoke-static {p1, v1, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
 
+    .line 149
     .line 150
     .line 151
-    .line 152
     move-result-object v1
 
-    .line 153
+    .line 152
     iput-object v1, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->attributes:Ljava/util/ArrayList;
 
+    .line 153
     .line 154
-    .line 155
     :cond_7
     const/16 v1, 0x100
 
+    .line 155
     .line 156
-    .line 157
     invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
+    .line 157
     .line 158
     .line 159
-    .line 160
     move-result v1
 
-    .line 161
+    .line 160
     if-eqz v1, :cond_8
 
+    .line 161
     .line 162
-    .line 163
     invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
+    .line 163
     .line 164
     .line 165
-    .line 166
     move-result v1
 
-    .line 167
-    invoke-static {p1, v1, p2}, Lorg/telegram/tgnet/TLRPC$TL_dataJSON;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_dataJSON;
+    .line 166
+    invoke-static {p1, v1, p2}, Lmmb;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lmmb;
 
+    .line 167
     .line 168
     .line 169
-    .line 170
     move-result-object v1
 
-    .line 171
-    iput-object v1, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->extra:Lorg/telegram/tgnet/TLRPC$TL_dataJSON;
+    .line 170
+    iput-object v1, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->extra:Lmmb;
 
+    .line 171
     .line 172
-    .line 173
     :cond_8
     const/16 v1, 0x200
 
+    .line 173
     .line 174
-    .line 175
     invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
+    .line 175
     .line 176
     .line 177
-    .line 178
     move-result v0
 
-    .line 179
+    .line 178
     if-eqz v0, :cond_9
 
+    .line 179
     .line 180
-    .line 181
     invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
+    .line 181
     .line 182
     .line 183
-    .line 184
     move-result v0
 
-    .line 185
+    .line 184
     invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/tl/TL_stars$StarGift;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/tl/TL_stars$StarGift;
 
+    .line 185
     .line 186
     .line 187
-    .line 188
     move-result-object p1
 
-    .line 189
+    .line 188
     iput-object p1, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->gift:Lorg/telegram/tgnet/tl/TL_stars$StarGift;
 
+    .line 189
     .line 190
-    .line 191
     :cond_9
     return-void
 .end method
@@ -874,7 +873,7 @@
     move-result v0
 
     .line 44
-    iget-object v3, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->image:Lorg/telegram/tgnet/TLRPC$WebDocument;
+    iget-object v3, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->image:Lxqc;
 
     .line 45
     .line 46
@@ -905,7 +904,7 @@
     move-result v0
 
     .line 57
-    iget-object v3, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->image_small:Lorg/telegram/tgnet/TLRPC$WebDocument;
+    iget-object v3, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->image_small:Lxqc;
 
     .line 58
     .line 59
@@ -936,7 +935,7 @@
     move-result v0
 
     .line 70
-    iget-object v3, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->content_url:Lorg/telegram/tgnet/TLRPC$WebDocument;
+    iget-object v3, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->content_url:Lxqc;
 
     .line 71
     .line 72
@@ -967,7 +966,7 @@
     move-result v0
 
     .line 83
-    iget-object v3, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->lottie:Lorg/telegram/tgnet/TLRPC$WebDocument;
+    iget-object v3, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->lottie:Lxqc;
 
     .line 84
     .line 85
@@ -1041,7 +1040,7 @@
     move-result v0
 
     .line 115
-    iget-object v3, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->extra:Lorg/telegram/tgnet/TLRPC$TL_dataJSON;
+    iget-object v3, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->extra:Lmmb;
 
     .line 116
     .line 117
@@ -1206,7 +1205,7 @@
 
     .line 195
     .line 196
-    iget-object v1, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->image:Lorg/telegram/tgnet/TLRPC$WebDocument;
+    iget-object v1, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->image:Lxqc;
 
     .line 197
     .line 198
@@ -1228,7 +1227,7 @@
 
     .line 206
     .line 207
-    iget-object v1, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->image_small:Lorg/telegram/tgnet/TLRPC$WebDocument;
+    iget-object v1, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->image_small:Lxqc;
 
     .line 208
     .line 209
@@ -1250,7 +1249,7 @@
 
     .line 217
     .line 218
-    iget-object v1, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->content_url:Lorg/telegram/tgnet/TLRPC$WebDocument;
+    iget-object v1, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->content_url:Lxqc;
 
     .line 219
     .line 220
@@ -1272,7 +1271,7 @@
 
     .line 228
     .line 229
-    iget-object v1, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->lottie:Lorg/telegram/tgnet/TLRPC$WebDocument;
+    iget-object v1, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->lottie:Lxqc;
 
     .line 230
     .line 231
@@ -1316,11 +1315,11 @@
 
     .line 250
     .line 251
-    iget-object v1, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->extra:Lorg/telegram/tgnet/TLRPC$TL_dataJSON;
+    iget-object v1, p0, Lorg/telegram/tgnet/tl/TL_wallet$nftItem;->extra:Lmmb;
 
     .line 252
     .line 253
-    invoke-virtual {v1, p1}, Lorg/telegram/tgnet/TLRPC$TL_dataJSON;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    invoke-virtual {v1, p1}, Lmmb;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
     .line 254
     .line 255

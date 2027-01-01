@@ -1,64 +1,144 @@
 .class public final Lna1;
-.super Ly69;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super La4;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# virtual methods
-.method public final b(Lcom/google/android/gms/cast/MediaError;)V
-    .locals 1
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lna1;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# instance fields
+.field public a:Ljava/lang/String;
+
+.field public b:Ljava/lang/String;
+
+.field public c:Ljava/lang/String;
+
+.field public d:I
+
+.field public e:Lcom/google/android/gms/identity/intents/model/UserAddress;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    new-instance p0, Ljava/lang/StringBuilder;
+    new-instance v0, Lmfg;
 
     .line 2
     .line 3
-    const-string v0, "Chromecast Media Error: "
+    const/16 v1, 0x12
 
     .line 4
     .line 5
-    invoke-direct {p0, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Lmfg;-><init>(B)V
 
     .line 6
     .line 7
     .line 8
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    sput-object v0, Lna1;->CREATOR:Landroid/os/Parcelable$Creator;
 
     .line 9
     .line 10
-    .line 11
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p0
-
-    .line 15
-    invoke-static {p0}, Lf84;->d(Ljava/lang/String;)V
-
-    .line 16
-    .line 17
-    .line 18
     return-void
 .end method
 
-.method public final g()V
-    .locals 0
+
+# virtual methods
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 3
 
     .line 1
-    const-string p0, "onStatusUpdated"
+    const/16 v0, 0x4f45
 
     .line 2
     .line 3
-    invoke-static {p0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p1, v0}, Lkjh;->r(Landroid/os/Parcel;I)I
 
     .line 4
     .line 5
     .line 6
-    invoke-static {}, Lro;->E()V
+    move-result v0
 
     .line 7
+    const/4 v1, 0x1
+
     .line 8
+    iget-object v2, p0, Lna1;->a:Ljava/lang/String;
+
     .line 9
+    .line 10
+    invoke-static {p1, v1, v2}, Lkjh;->l(Landroid/os/Parcel;ILjava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    const/4 v1, 0x2
+
+    .line 14
+    iget-object v2, p0, Lna1;->b:Ljava/lang/String;
+
+    .line 15
+    .line 16
+    invoke-static {p1, v1, v2}, Lkjh;->l(Landroid/os/Parcel;ILjava/lang/String;)V
+
+    .line 17
+    .line 18
+    .line 19
+    const/4 v1, 0x3
+
+    .line 20
+    iget-object v2, p0, Lna1;->c:Ljava/lang/String;
+
+    .line 21
+    .line 22
+    invoke-static {p1, v1, v2}, Lkjh;->l(Landroid/os/Parcel;ILjava/lang/String;)V
+
+    .line 23
+    .line 24
+    .line 25
+    iget v1, p0, Lna1;->d:I
+
+    .line 26
+    .line 27
+    const/4 v2, 0x4
+
+    .line 28
+    invoke-static {p1, v2, v2}, Lkjh;->q(Landroid/os/Parcel;II)V
+
+    .line 29
+    .line 30
+    .line 31
+    invoke-virtual {p1, v1}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 32
+    .line 33
+    .line 34
+    const/4 v1, 0x5
+
+    .line 35
+    iget-object p0, p0, Lna1;->e:Lcom/google/android/gms/identity/intents/model/UserAddress;
+
+    .line 36
+    .line 37
+    invoke-static {p1, v1, p0, p2}, Lkjh;->k(Landroid/os/Parcel;ILandroid/os/Parcelable;I)V
+
+    .line 38
+    .line 39
+    .line 40
+    invoke-static {p1, v0}, Lkjh;->s(Landroid/os/Parcel;I)V
+
+    .line 41
+    .line 42
+    .line 43
     return-void
 .end method

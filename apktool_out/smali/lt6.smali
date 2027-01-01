@@ -1,221 +1,503 @@
 .class public final Llt6;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/os/Parcelable;
-
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Llt6;",
-            ">;"
-        }
-    .end annotation
-.end field
+.super Lgt6;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Lko6;
+.field public final A:Landroid/widget/ImageView;
 
-.field public final b:J
+.field public final B:Landroid/widget/ProgressBar;
 
-.field public c:Landroid/media/session/MediaSession$QueueItem;
+.field public final C:Landroid/widget/TextView;
+
+.field public final D:Landroid/widget/RelativeLayout;
+
+.field public final E:Landroid/widget/CheckBox;
+
+.field public final F:F
+
+.field public final G:I
+
+.field public final H:Le6;
+
+.field public final synthetic I:Lmt6;
+
+.field public final z:Landroid/view/View;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>(Lmt6;Landroid/view/View;)V
+    .locals 3
 
     .line 1
-    new-instance v0, Ljt6;
+    iput-object p1, p0, Llt6;->I:Lmt6;
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    iget-object p1, p1, Lmt6;->x:Lot6;
 
     .line 4
-    invoke-direct {v0, v1}, Ljt6;-><init>(B)V
-
     .line 5
+    const v0, 0x7f090114
+
     .line 6
     .line 7
-    sput-object v0, Llt6;->CREATOR:Landroid/os/Parcelable$Creator;
-
     .line 8
-    .line 9
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/os/Parcel;)V
-    .locals 2
-
-    .line 24
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 25
-    sget-object v0, Lko6;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    invoke-interface {v0, p1}, Landroid/os/Parcelable$Creator;->createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Lko6;
-
-    iput-object v0, p0, Llt6;->a:Lko6;
-
-    .line 26
-    invoke-virtual {p1}, Landroid/os/Parcel;->readLong()J
-
-    move-result-wide v0
-
-    iput-wide v0, p0, Llt6;->b:J
-
-    return-void
-.end method
-
-.method public constructor <init>(Lko6;J)V
-    .locals 2
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    const-wide/16 v0, -0x1
-
-    .line 5
-    .line 6
-    cmp-long v0, p2, v0
-
-    .line 7
-    .line 8
-    const/4 v1, 0x0
+    invoke-virtual {p2, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
     .line 9
-    if-eqz v0, :cond_0
-
     .line 10
     .line 11
-    iput-object p1, p0, Llt6;->a:Lko6;
+    move-result-object v0
 
     .line 12
+    check-cast v0, Landroid/widget/ImageButton;
+
     .line 13
-    iput-wide p2, p0, Llt6;->b:J
-
     .line 14
-    .line 15
-    iput-object v1, p0, Llt6;->c:Landroid/media/session/MediaSession$QueueItem;
+    const v1, 0x7f09011a
 
+    .line 15
     .line 16
     .line 17
-    return-void
+    invoke-virtual {p2, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
     .line 18
-    :cond_0
-    const-string p0, "Id cannot be QueueItem.UNKNOWN_ID"
-
     .line 19
     .line 20
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    move-result-object v1
 
     .line 21
+    check-cast v1, Landroidx/mediarouter/app/MediaRouteVolumeSlider;
+
     .line 22
     .line 23
-    throw v1
+    invoke-direct {p0, p1, p2, v0, v1}, Lgt6;-><init>(Lot6;Landroid/view/View;Landroid/widget/ImageButton;Landroidx/mediarouter/app/MediaRouteVolumeSlider;)V
+
+    .line 24
+    .line 25
+    .line 26
+    new-instance v0, Le6;
+
+    .line 27
+    .line 28
+    const/16 v1, 0xd
+
+    .line 29
+    .line 30
+    invoke-direct {v0, p0, v1}, Le6;-><init>(Ljava/lang/Object;B)V
+
+    .line 31
+    .line 32
+    .line 33
+    iput-object v0, p0, Llt6;->H:Le6;
+
+    .line 34
+    .line 35
+    iput-object p2, p0, Llt6;->z:Landroid/view/View;
+
+    .line 36
+    .line 37
+    const v0, 0x7f090115
+
+    .line 38
+    .line 39
+    .line 40
+    invoke-virtual {p2, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    .line 41
+    .line 42
+    .line 43
+    move-result-object v0
+
+    .line 44
+    check-cast v0, Landroid/widget/ImageView;
+
+    .line 45
+    .line 46
+    iput-object v0, p0, Llt6;->A:Landroid/widget/ImageView;
+
+    .line 47
+    .line 48
+    const v0, 0x7f090117
+
+    .line 49
+    .line 50
+    .line 51
+    invoke-virtual {p2, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object v0
+
+    .line 55
+    check-cast v0, Landroid/widget/ProgressBar;
+
+    .line 56
+    .line 57
+    iput-object v0, p0, Llt6;->B:Landroid/widget/ProgressBar;
+
+    .line 58
+    .line 59
+    const v1, 0x7f090116
+
+    .line 60
+    .line 61
+    .line 62
+    invoke-virtual {p2, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    .line 63
+    .line 64
+    .line 65
+    move-result-object v1
+
+    .line 66
+    check-cast v1, Landroid/widget/TextView;
+
+    .line 67
+    .line 68
+    iput-object v1, p0, Llt6;->C:Landroid/widget/TextView;
+
+    .line 69
+    .line 70
+    const v1, 0x7f090119
+
+    .line 71
+    .line 72
+    .line 73
+    invoke-virtual {p2, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    .line 74
+    .line 75
+    .line 76
+    move-result-object v1
+
+    .line 77
+    check-cast v1, Landroid/widget/RelativeLayout;
+
+    .line 78
+    .line 79
+    iput-object v1, p0, Llt6;->D:Landroid/widget/RelativeLayout;
+
+    .line 80
+    .line 81
+    const v1, 0x7f090107
+
+    .line 82
+    .line 83
+    .line 84
+    invoke-virtual {p2, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    .line 85
+    .line 86
+    .line 87
+    move-result-object p2
+
+    .line 88
+    check-cast p2, Landroid/widget/CheckBox;
+
+    .line 89
+    .line 90
+    iput-object p2, p0, Llt6;->E:Landroid/widget/CheckBox;
+
+    .line 91
+    .line 92
+    iget-object p1, p1, Lot6;->H:Landroid/content/Context;
+
+    .line 93
+    .line 94
+    const v1, 0x7f08050c
+
+    .line 95
+    .line 96
+    .line 97
+    invoke-static {p1, v1}, Lqcg;->a(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+
+    .line 98
+    .line 99
+    .line 100
+    move-result-object v1
+
+    .line 101
+    invoke-static {p1}, Lpeh;->h(Landroid/content/Context;)Z
+
+    .line 102
+    .line 103
+    .line 104
+    move-result v2
+
+    .line 105
+    if-eqz v2, :cond_0
+
+    .line 106
+    .line 107
+    const v2, 0x7f060075
+
+    .line 108
+    .line 109
+    .line 110
+    invoke-virtual {p1, v2}, Landroid/content/Context;->getColor(I)I
+
+    .line 111
+    .line 112
+    .line 113
+    move-result v2
+
+    .line 114
+    invoke-virtual {v1, v2}, Landroid/graphics/drawable/Drawable;->setTint(I)V
+
+    .line 115
+    .line 116
+    .line 117
+    :cond_0
+    invoke-virtual {p2, v1}, Landroid/widget/CompoundButton;->setButtonDrawable(Landroid/graphics/drawable/Drawable;)V
+
+    .line 118
+    .line 119
+    .line 120
+    invoke-static {p1, v0}, Lpeh;->i(Landroid/content/Context;Landroid/widget/ProgressBar;)V
+
+    .line 121
+    .line 122
+    .line 123
+    invoke-static {p1}, Lpeh;->c(Landroid/content/Context;)F
+
+    .line 124
+    .line 125
+    .line 126
+    move-result p2
+
+    .line 127
+    iput p2, p0, Llt6;->F:F
+
+    .line 128
+    .line 129
+    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    .line 130
+    .line 131
+    .line 132
+    move-result-object p1
+
+    .line 133
+    invoke-virtual {p1}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    .line 134
+    .line 135
+    .line 136
+    move-result-object p2
+
+    .line 137
+    new-instance v0, Landroid/util/TypedValue;
+
+    .line 138
+    .line 139
+    invoke-direct {v0}, Landroid/util/TypedValue;-><init>()V
+
+    .line 140
+    .line 141
+    .line 142
+    const v1, 0x7f07009a
+
+    .line 143
+    .line 144
+    .line 145
+    const/4 v2, 0x1
+
+    .line 146
+    invoke-virtual {p1, v1, v0, v2}, Landroid/content/res/Resources;->getValue(ILandroid/util/TypedValue;Z)V
+
+    .line 147
+    .line 148
+    .line 149
+    invoke-virtual {v0, p2}, Landroid/util/TypedValue;->getDimension(Landroid/util/DisplayMetrics;)F
+
+    .line 150
+    .line 151
+    .line 152
+    move-result p1
+
+    .line 153
+    float-to-int p1, p1
+
+    .line 154
+    iput p1, p0, Llt6;->G:I
+
+    .line 155
+    .line 156
+    return-void
 .end method
 
 
 # virtual methods
-.method public final describeContents()I
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 3
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "MediaSession.QueueItem { Description="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object v1, p0, Llt6;->a:Lko6;
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string v1, ", Id="
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    iget-wide v1, p0, Llt6;->b:J
-
-    .line 19
-    .line 20
-    const-string p0, " }"
-
-    .line 21
-    .line 22
-    invoke-static {v0, v1, v2, p0}, Lws6;->p(Ljava/lang/StringBuilder;JLjava/lang/String;)Ljava/lang/String;
-
-    .line 23
-    .line 24
-    .line 25
-    move-result-object p0
-
-    .line 26
-    return-object p0
-.end method
-
-.method public final writeToParcel(Landroid/os/Parcel;I)V
+.method public final v(Lau6;)Z
     .locals 2
 
     .line 1
-    iget-object v0, p0, Llt6;->a:Lko6;
+    invoke-virtual {p1}, Lau6;->g()Z
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1, p2}, Lko6;->writeToParcel(Landroid/os/Parcel;I)V
-
     .line 4
+    move-result v0
+
     .line 5
+    const/4 v1, 0x1
+
     .line 6
-    iget-wide v0, p0, Llt6;->b:J
+    if-nez v0, :cond_1
 
     .line 7
     .line 8
-    invoke-virtual {p1, v0, v1}, Landroid/os/Parcel;->writeLong(J)V
+    iget-object p0, p0, Llt6;->I:Lmt6;
 
     .line 9
     .line 10
+    iget-object p0, p0, Lmt6;->x:Lot6;
+
     .line 11
+    .line 12
+    iget-object p0, p0, Lot6;->r:Lau6;
+
+    .line 13
+    .line 14
+    invoke-virtual {p0, p1}, Lau6;->b(Lau6;)Lld4;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object p0
+
+    .line 18
+    if-eqz p0, :cond_2
+
+    .line 19
+    .line 20
+    iget-object p0, p0, Lld4;->b:Ljava/lang/Object;
+
+    .line 21
+    .line 22
+    check-cast p0, Lqt6;
+
+    .line 23
+    .line 24
+    if-eqz p0, :cond_0
+
+    .line 25
+    .line 26
+    iget p0, p0, Lqt6;->b:I
+
+    .line 27
+    .line 28
+    goto :goto_0
+
+    .line 29
+    :cond_0
+    move p0, v1
+
+    .line 30
+    :goto_0
+    const/4 p1, 0x3
+
+    .line 31
+    if-ne p0, p1, :cond_2
+
+    .line 32
+    .line 33
+    :cond_1
+    return v1
+
+    .line 34
+    :cond_2
+    const/4 p0, 0x0
+
+    .line 35
+    return p0
+.end method
+
+.method public final w(ZZ)V
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Llt6;->E:Landroid/widget/CheckBox;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    invoke-virtual {v0, v1}, Landroid/view/View;->setEnabled(Z)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object v2, p0, Llt6;->z:Landroid/view/View;
+
+    .line 8
+    .line 9
+    invoke-virtual {v2, v1}, Landroid/view/View;->setEnabled(Z)V
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-virtual {v0, p1}, Landroid/widget/CompoundButton;->setChecked(Z)V
+
+    .line 13
+    .line 14
+    .line 15
+    if-eqz p1, :cond_0
+
+    .line 16
+    .line 17
+    iget-object v0, p0, Llt6;->A:Landroid/widget/ImageView;
+
+    .line 18
+    .line 19
+    const/4 v2, 0x4
+
+    .line 20
+    invoke-virtual {v0, v2}, Landroid/widget/ImageView;->setVisibility(I)V
+
+    .line 21
+    .line 22
+    .line 23
+    iget-object v0, p0, Llt6;->B:Landroid/widget/ProgressBar;
+
+    .line 24
+    .line 25
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    .line 26
+    .line 27
+    .line 28
+    :cond_0
+    if-eqz p2, :cond_2
+
+    .line 29
+    .line 30
+    if-eqz p1, :cond_1
+
+    .line 31
+    .line 32
+    iget v1, p0, Llt6;->G:I
+
+    .line 33
+    .line 34
+    :cond_1
+    iget-object p1, p0, Llt6;->I:Lmt6;
+
+    .line 35
+    .line 36
+    iget-object p0, p0, Llt6;->D:Landroid/widget/RelativeLayout;
+
+    .line 37
+    .line 38
+    invoke-virtual {p1, v1, p0}, Lmt6;->D(ILandroid/view/View;)V
+
+    .line 39
+    .line 40
+    .line 41
+    :cond_2
     return-void
 .end method

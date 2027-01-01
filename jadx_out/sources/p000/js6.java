@@ -1,32 +1,78 @@
 package p000;
 
+import android.app.Dialog;
+import android.content.Context;
+import android.content.res.Configuration;
 import android.os.Bundle;
+import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class js6 {
+public class js6 extends rc3 {
 
-    /* renamed from: a */
-    public final byte f35025a;
+    /* renamed from: E0 */
+    public boolean f35110E0 = false;
 
-    /* renamed from: b */
-    public final boolean f35026b;
+    /* renamed from: F0 */
+    public AbstractDialogC0438iq f35111F0;
 
-    /* renamed from: c */
-    public final boolean f35027c;
+    /* renamed from: G0 */
+    public ut6 f35112G0;
 
-    /* renamed from: d */
-    public final boolean f35028d;
+    public js6() {
+        this.f65790u0 = true;
+        Dialog dialog = this.f65795z0;
+        if (dialog != null) {
+            dialog.setCancelable(true);
+        }
+    }
 
-    /* renamed from: e */
-    public final Bundle f35029e;
+    @Override // p000.rc3
+    /* renamed from: P */
+    public final Dialog mo13700P() {
+        if (this.f35110E0) {
+            dt6 dt6Var = new dt6(m13553n());
+            this.f35111F0 = dt6Var;
+            m13701Q();
+            dt6Var.m5471f(this.f35112G0);
+        } else {
+            is6 is6Var = new is6(m13553n());
+            this.f35111F0 = is6Var;
+            m13701Q();
+            is6Var.m12060h(this.f35112G0);
+        }
+        return this.f35111F0;
+    }
 
-    public js6(is6 is6Var) {
-        this.f35025a = is6Var.f31142a;
-        this.f35026b = is6Var.f31143b;
-        this.f35027c = is6Var.f31144c;
-        this.f35028d = is6Var.f31145d;
-        Bundle bundle = is6Var.f31146e;
-        this.f35029e = bundle == null ? Bundle.EMPTY : new Bundle(bundle);
+    /* renamed from: Q */
+    public final void m13701Q() {
+        ut6 ut6Var = this.f35112G0;
+        if (ut6Var == null) {
+            Bundle bundle = this.f34694f;
+            if (bundle != null) {
+                ut6Var = ut6.m29382b(bundle.getBundle("selector"));
+                this.f35112G0 = ut6Var;
+            }
+            if (ut6Var == null) {
+                this.f35112G0 = ut6.f76510c;
+            }
+        }
+    }
+
+    @Override // p000.jm4, android.content.ComponentCallbacks
+    public final void onConfigurationChanged(Configuration configuration) {
+        this.f34682Y = true;
+        AbstractDialogC0438iq abstractDialogC0438iq = this.f35111F0;
+        if (abstractDialogC0438iq == null) {
+            return;
+        }
+        if (!this.f35110E0) {
+            is6 is6Var = (is6) abstractDialogC0438iq;
+            is6Var.getWindow().setLayout(meh.m16614a(is6Var.getContext()), -2);
+        } else {
+            dt6 dt6Var = (dt6) abstractDialogC0438iq;
+            Context context = dt6Var.f13280n;
+            dt6Var.getWindow().setLayout(!context.getResources().getBoolean(R.bool.is_tablet) ? -1 : meh.m16614a(context), context.getResources().getBoolean(R.bool.is_tablet) ? -2 : -1);
+        }
     }
 }

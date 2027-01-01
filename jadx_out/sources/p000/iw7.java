@@ -1,151 +1,153 @@
 package p000;
 
-import android.graphics.drawable.Drawable;
-import android.util.Pair;
-import android.view.View;
-import java.util.Comparator;
-import org.telegram.p006ui.PhotoViewer;
-import org.telegram.p006ui.Stories.ProfileStoriesView;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.RectF;
+import android.view.MotionEvent;
+import android.view.ViewGroup;
+import android.widget.FrameLayout;
+import android.widget.LinearLayout;
+import android.widget.TextView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class iw7 implements Comparator {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class iw7 extends FrameLayout {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f31493a;
+    public final /* synthetic */ byte f31406a;
 
-    public /* synthetic */ iw7(byte b) {
-        this.f31493a = b;
+    /* renamed from: b */
+    public final /* synthetic */ v7b f31407b;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public iw7(v7b v7bVar, Context context) {
+        super(context);
+        this.f31406a = (byte) 0;
+        this.f31407b = v7bVar;
+        setWillNotDraw(false);
     }
 
-    @Override // java.util.Comparator
-    public final int compare(Object obj, Object obj2) {
-        switch (this.f31493a) {
-            case 0:
-                return ((Integer) obj2).intValue() - ((Integer) obj).intValue();
+    @Override // android.view.ViewGroup, android.view.View
+    public final boolean dispatchTouchEvent(MotionEvent motionEvent) {
+        switch (this.f31406a) {
             case 1:
-                int m25175h1 = sy7.m25175h1((String) obj);
-                int m25175h12 = sy7.m25175h1((String) obj2);
-                if (m25175h1 < m25175h12) {
-                    return -1;
+                if (this.f31407b.f91329W1) {
+                    return false;
                 }
-                return m25175h1 > m25175h12 ? 1 : 0;
-            case 2:
-                int m25175h13 = sy7.m25175h1((String) obj);
-                int m25175h14 = sy7.m25175h1((String) obj2);
-                if (m25175h13 < m25175h14) {
-                    return -1;
-                }
-                return m25175h13 > m25175h14 ? 1 : 0;
-            case 3:
-                Drawable[] drawableArr = PhotoViewer.f52791e9;
-                return ((w07) obj).m29052f1() - ((w07) obj2).m29052f1();
-            case 4:
-                float f = ((lg8) obj).f39277a;
-                float f2 = ((lg8) obj2).f39277a;
-                if (f > f2) {
-                    return -1;
-                }
-                return f < f2 ? 1 : 0;
-            case 5:
-                return (int) ((((wj8) obj).f80694a * 100.0f) - (((wj8) obj2).f80694a * 100.0f));
-            case 6:
-                return (int) (((View) obj).getY() - ((View) obj2).getY());
-            case 7:
-                int i = obj instanceof rp8 ? ((rp8) obj).f64153g : obj instanceof q87 ? ((q87) obj).f59196d : 0;
-                int i2 = obj2 instanceof rp8 ? ((rp8) obj2).f64153g : obj2 instanceof q87 ? ((q87) obj2).f59196d : 0;
-                if (i < i2) {
-                    return -1;
-                }
-                return i > i2 ? 1 : 0;
-            case 8:
-                return Float.compare(((ur8) obj).f74112s, ((ur8) obj2).f74112s);
-            case 9:
-                int i3 = ProfileStoriesView.f54151t0;
-                return (int) (((ws8) obj2).f81364i - ((ws8) obj).f81364i);
-            case 10:
-                return Long.compare(((fba) obj).f18024b, ((fba) obj2).f18024b);
-            case 11:
-                return ((gy8) obj).f25357c - ((gy8) obj2).f25357c;
-            case 12:
-                return (int) (c29.m3552j((TLObject) obj) - c29.m3552j((TLObject) obj2));
-            case 13:
-                return Float.compare(((d49) obj).f11362a, ((d49) obj2).f11362a);
-            case 14:
-                return ((ah9) obj).f1890d - ((ah9) obj2).f1890d;
-            case 15:
-                return ((xo9) obj2).f84496e - ((xo9) obj).f84496e;
-            case 16:
-                return ((zq9) obj2).m32589c() - ((zq9) obj).m32589c();
-            case 17:
-                return ((zq9) obj).f91197k - ((zq9) obj2).f91197k;
-            case 18:
-                return ((zq9) obj2).m32589c() - ((zq9) obj).m32589c();
-            case 19:
-                int i4 = ((et9) obj).f16270b;
-                int i5 = ((et9) obj2).f16270b;
-                if (i4 < i5) {
-                    return 1;
-                }
-                return i4 > i5 ? -1 : 0;
-            case 20:
-                return AbstractC1097nl.m16585A(((TLRPC.Message) obj).seq_out, ((TLRPC.Message) obj2).seq_out);
-            case 21:
-                int i6 = ((jv9) obj).f35202b.out_seq_no;
-                int i7 = ((jv9) obj2).f35202b.out_seq_no;
-                if (i6 > i7) {
-                    return 1;
-                }
-                return i6 < i7 ? -1 : 0;
-            case 22:
-                Pair pair = (Pair) obj;
-                Pair pair2 = (Pair) obj2;
-                if (((Float) pair.first).floatValue() > ((Float) pair2.first).floatValue()) {
-                    return 1;
-                }
-                return ((Float) pair2.first).floatValue() > ((Float) pair.first).floatValue() ? -1 : 0;
-            case 23:
-                Pair pair3 = (Pair) obj;
-                Pair pair4 = (Pair) obj2;
-                if (((Float) pair3.first).floatValue() > ((Float) pair4.first).floatValue()) {
-                    return 1;
-                }
-                return ((Float) pair4.first).floatValue() > ((Float) pair3.first).floatValue() ? -1 : 0;
-            case 24:
-                long j = e7c.m6212h(((Integer) obj).intValue()).f14752Z;
-                long j2 = e7c.m6212h(((Integer) obj2).intValue()).f14752Z;
-                if (j > j2) {
-                    return 1;
-                }
-                return j < j2 ? -1 : 0;
-            case 25:
-                int i8 = ((haa) obj).f26386c;
-                int i9 = ((haa) obj2).f26386c;
-                if (i8 < i9) {
-                    return 1;
-                }
-                return i8 > i9 ? -1 : 0;
-            case 26:
-                fba fbaVar = (fba) obj;
-                fba fbaVar2 = (fba) obj2;
-                fba fbaVar3 = gba.f22043w1;
-                long j3 = fbaVar3 == fbaVar ? -200000L : 0L;
-                if (!fbaVar.f18026d) {
-                    j3 += 100000;
-                }
-                long j4 = fbaVar3 == fbaVar2 ? -200000L : 0L;
-                if (!fbaVar2.f18026d) {
-                    j4 += 100000;
-                }
-                return Long.compare(fbaVar.f18024b + j3, fbaVar2.f18024b + j4);
-            case 27:
-                return ((nea) obj2).f45373c - ((nea) obj).f45373c;
-            case 28:
-                return ((oja) obj).f49288a - ((oja) obj2).f49288a;
+                return super.dispatchTouchEvent(motionEvent);
             default:
-                return Float.compare(((oja) obj).f49290c, ((oja) obj2).f49290c);
+                return super.dispatchTouchEvent(motionEvent);
         }
+    }
+
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        switch (this.f31406a) {
+            case 0:
+                super.onDraw(canvas);
+                v7b v7bVar = this.f31407b;
+                Paint paint = v7bVar.f91330X0;
+                hv7 hv7Var = v7bVar.f91314P0;
+                paint.setAlpha((int) ((1.0f - v7bVar.f91334Z0) * hv7Var.getAlpha() * 20.0f));
+                RectF rectF = AbstractC0361gm.f23037P;
+                hv7Var.m11190b(rectF);
+                float translationY = hv7Var.getTranslationY() + v7bVar.f91387x0.getTranslationY() + hv7Var.getTop() + r3.getTop();
+                float f = rectF.left;
+                sv7 sv7Var = v7bVar.f91316Q0;
+                rectF.set(AbstractC0361gm.m8848W1(f, sv7Var.getLeft(), v7bVar.f91334Z0), AbstractC0361gm.m8848W1(rectF.top + translationY, sv7Var.getTop() - sv7Var.getTranslationY(), v7bVar.f91334Z0), AbstractC0361gm.m8848W1(rectF.right, sv7Var.getRight(), v7bVar.f91334Z0), AbstractC0361gm.m8848W1(translationY + rectF.bottom, sv7Var.getBottom() - sv7Var.getTranslationY(), v7bVar.f91334Z0));
+                float m8796M = AbstractC0361gm.m8796M(AbstractC0361gm.m8863Z1(v7bVar.f91334Z0, 32, 16));
+                Paint paint2 = v7bVar.f91332Y0;
+                int alpha = paint2.getAlpha();
+                paint2.setAlpha((int) (alpha * v7bVar.f91334Z0));
+                canvas.drawRoundRect(rectF, m8796M, m8796M, paint2);
+                paint2.setAlpha(alpha);
+                canvas.drawRoundRect(rectF, m8796M, m8796M, paint);
+                break;
+            default:
+                super.onDraw(canvas);
+                break;
+        }
+    }
+
+    @Override // android.widget.FrameLayout, android.view.ViewGroup, android.view.View
+    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
+        switch (this.f31406a) {
+            case 2:
+                super.onLayout(z, i, i2, i3, i4);
+                v7b v7bVar = this.f31407b;
+                LinearLayout linearLayout = v7bVar.f91320S0;
+                if (((ViewGroup.MarginLayoutParams) linearLayout.getLayoutParams()).topMargin == 0) {
+                    int m8796M = AbstractC0361gm.m8796M(52.0f) + getPaddingLeft();
+                    int width = ((getWidth() - getPaddingRight()) - AbstractC0361gm.m8796M(12.0f)) - v7bVar.f91324U0.getMeasuredWidth();
+                    int measuredWidth = linearLayout.getMeasuredWidth();
+                    int left = linearLayout.getLeft();
+                    if (left + measuredWidth > width) {
+                        left = width - measuredWidth;
+                    }
+                    if (left >= m8796M) {
+                        m8796M = left;
+                    }
+                    if (m8796M != linearLayout.getLeft()) {
+                        linearLayout.layout(m8796M, linearLayout.getTop(), measuredWidth + m8796M, linearLayout.getBottom());
+                        break;
+                    }
+                }
+                break;
+            default:
+                super.onLayout(z, i, i2, i3, i4);
+                break;
+        }
+    }
+
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        switch (this.f31406a) {
+            case 2:
+                super.onMeasure(i, i2);
+                int measuredWidth = ((getMeasuredWidth() - getPaddingLeft()) - getPaddingRight()) - AbstractC0361gm.m8796M(52.0f);
+                v7b v7bVar = this.f31407b;
+                int measuredWidth2 = (measuredWidth - v7bVar.f91324U0.getMeasuredWidth()) - AbstractC0361gm.m8796M(12.0f);
+                int m8796M = AbstractC0361gm.m8796M(48.0f);
+                TextView textView = v7bVar.f91322T0;
+                int ceil = m8796M + ((int) Math.ceil(tj8.m27888d(textView, textView.getPaint())));
+                ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) v7bVar.f91320S0.getLayoutParams();
+                int m8796M2 = ceil <= measuredWidth2 ? 0 : AbstractC0361gm.m8796M(40.0f);
+                if (marginLayoutParams.topMargin != m8796M2) {
+                    marginLayoutParams.topMargin = m8796M2;
+                    super.onMeasure(i, i2);
+                    break;
+                }
+                break;
+            default:
+                super.onMeasure(i, i2);
+                break;
+        }
+    }
+
+    @Override // android.view.View
+    public final boolean onTouchEvent(MotionEvent motionEvent) {
+        switch (this.f31406a) {
+            case 0:
+                if (motionEvent.getActionMasked() == 0) {
+                    v7b v7bVar = this.f31407b;
+                    if (v7bVar.f91336a1) {
+                        v7bVar.m33282J0(false);
+                        return true;
+                    }
+                }
+                return super.onTouchEvent(motionEvent);
+            case 1:
+                return false;
+            default:
+                return super.onTouchEvent(motionEvent);
+        }
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ iw7(v7b v7bVar, Context context, byte b) {
+        super(context);
+        this.f31406a = b;
+        this.f31407b = v7bVar;
     }
 }

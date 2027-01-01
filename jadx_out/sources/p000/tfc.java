@@ -1,20 +1,17 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class tfc implements Runnable {
+import org.telegram.tgnet.OutputSerializedData;
 
-    /* renamed from: a */
-    public final /* synthetic */ ijb f70199a;
-
-    public tfc(ijb ijbVar) {
-        this.f70199a = ijbVar;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class tfc extends ofc {
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "starsTransactionPeerFragment";
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        synchronized (this.f70199a.f75923c) {
-            this.f70199a.f75924d = null;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-382740222);
     }
 }

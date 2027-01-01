@@ -1,65 +1,54 @@
 package p000;
 
-import java.util.AbstractList;
-import java.util.ListIterator;
+import android.content.Context;
+import android.text.Editable;
+import android.text.TextUtils;
+import android.widget.TextView;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class i46 extends azb implements ListIterator {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class i46 extends wq3 {
 
-    /* renamed from: b */
-    public final /* synthetic */ byte f28948b;
+    /* renamed from: I */
+    public boolean f29177I;
 
-    /* renamed from: c */
-    public final /* synthetic */ AbstractList f28949c;
+    /* renamed from: J */
+    public final /* synthetic */ k46 f29178J;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ i46(AbstractList abstractList, ListIterator listIterator, byte b) {
-        super(listIterator);
-        this.f28948b = b;
-        this.f28949c = abstractList;
+    public i46(k46 k46Var, Context context, String str, s7e s7eVar) {
+        super(context, str, false, false, -1, s7eVar);
+        this.f29178J = k46Var;
     }
 
-    @Override // p000.azb
-    /* renamed from: a */
-    public final Object mo2039a(Object obj) {
-        byte b = this.f28948b;
-        AbstractList abstractList = this.f28949c;
-        switch (b) {
-            case 0:
-                return ((j46) abstractList).f33075b.apply(obj);
-            default:
-                return ((k46) abstractList).f35802b.apply(obj);
+    @Override // p000.wq3
+    /* renamed from: b */
+    public final void mo11453b(Editable editable) {
+        int i;
+        if (this.f29177I) {
+            return;
         }
-    }
-
-    @Override // java.util.ListIterator
-    public final void add(Object obj) {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.ListIterator
-    public final boolean hasPrevious() {
-        return ((ListIterator) this.f4058a).hasPrevious();
-    }
-
-    @Override // java.util.ListIterator
-    public final int nextIndex() {
-        return ((ListIterator) this.f4058a).nextIndex();
-    }
-
-    @Override // java.util.ListIterator
-    public final Object previous() {
-        return mo2039a(((ListIterator) this.f4058a).previous());
-    }
-
-    @Override // java.util.ListIterator
-    public final int previousIndex() {
-        return ((ListIterator) this.f4058a).previousIndex();
-    }
-
-    @Override // java.util.ListIterator
-    public final void set(Object obj) {
-        throw new UnsupportedOperationException();
+        if (TextUtils.isEmpty(editable)) {
+            this.f29178J.f36119s.setText("");
+            return;
+        }
+        try {
+            long parseLong = Long.parseLong(editable.toString());
+            if (parseLong > this.f29178J.getMessagesController().f65581r4.f38586Q2.m14426f()) {
+                this.f29177I = true;
+                parseLong = this.f29178J.getMessagesController().f65581r4.f38586Q2.m14426f();
+                setText(Long.toString(parseLong));
+                this.f29177I = false;
+            }
+            k46 k46Var = this.f29178J;
+            TextView textView = k46Var.f36119s;
+            int i2 = k46Var.getConnectionsManager().isTestBackend() ? 2131745714 : 2131745717;
+            fg0 m6995e = fg0.m6995e();
+            i = ((AbstractC1224e) this.f29178J).currentAccount;
+            textView.setText(x96.m31752a0(null, null, i2, m6995e.m6998b((long) ((parseLong / 1000.0d) * ra7.m25539w1(i).f65581r4.f38557K3.f47766i), "USD")));
+        } catch (Exception e) {
+            u94.m28732g(e);
+        }
     }
 }

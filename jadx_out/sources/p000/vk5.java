@@ -1,172 +1,91 @@
 package p000;
 
-import java.io.Serializable;
-import java.util.AbstractCollection;
-import java.util.Arrays;
-import java.util.Spliterator;
-import java.util.function.Consumer;
-import java.util.function.IntFunction;
-import java.util.function.Predicate;
-import java.util.stream.Stream;
-import p003j$.lang.Iterable$CC;
-import p003j$.util.Collection;
-import p003j$.util.Spliterator;
-import p003j$.util.Spliterators;
-import p003j$.util.stream.Stream;
+import android.graphics.Canvas;
+import android.graphics.ColorFilter;
+import android.graphics.Paint;
+import android.graphics.drawable.Drawable;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class vk5 extends AbstractCollection implements Serializable, Collection {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class vk5 extends Drawable {
 
     /* renamed from: a */
-    public static final Object[] f76238a = new Object[0];
+    public byte[] f79200a;
 
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final boolean add(Object obj) {
-        throw new UnsupportedOperationException();
-    }
+    /* renamed from: b */
+    public final Paint f79201b = new Paint();
 
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final boolean addAll(java.util.Collection collection) {
-        throw new UnsupportedOperationException();
-    }
+    /* renamed from: c */
+    public final int[] f79202c = {-1, -2758925, -13805707, -13657655};
 
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final void clear() {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
-    public boolean contains(Object obj) {
-        return ((t69) this).f69532e.m11956b(obj) > 0;
-    }
-
-    @Override // java.lang.Iterable, p003j$.util.Collection
-    public final /* synthetic */ void forEach(Consumer consumer) {
-        Iterable$CC.$default$forEach(this, consumer);
-    }
-
-    /* renamed from: h */
-    public bl5 mo2959h() {
-        if (isEmpty()) {
-            zk5 zk5Var = bl5.f6061b;
-            return n69.f44575e;
-        }
-        Object[] array = toArray(f76238a);
-        zk5 zk5Var2 = bl5.f6061b;
-        return bl5.m2951o(array.length, array);
-    }
-
-    /* renamed from: i */
-    public int mo2960i(int i, Object[] objArr) {
-        z5c it = iterator();
-        while (it.hasNext()) {
-            objArr[i] = it.next();
-            i++;
-        }
-        return i;
-    }
-
-    /* renamed from: j */
-    public Object[] mo1157j() {
-        return null;
-    }
-
-    /* renamed from: k */
-    public int mo1158k() {
-        throw new UnsupportedOperationException();
-    }
-
-    /* renamed from: l */
-    public int mo1159l() {
-        throw new UnsupportedOperationException();
-    }
-
-    /* renamed from: m */
-    public abstract boolean mo1160m();
-
-    /* renamed from: n */
-    public abstract z5c iterator();
-
-    @Override // java.util.Collection
-    public final /* synthetic */ Stream parallelStream() {
-        return Stream.Wrapper.convert(parallelStream());
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final boolean remove(Object obj) {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final boolean removeAll(java.util.Collection collection) {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.Collection, p003j$.util.Collection
-    public final /* synthetic */ boolean removeIf(Predicate predicate) {
-        return Collection.CC.$default$removeIf(this, predicate);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final boolean retainAll(java.util.Collection collection) {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.Collection, java.lang.Iterable
-    public final /* synthetic */ Spliterator spliterator() {
-        return Spliterator.Wrapper.convert(spliterator());
-    }
-
-    @Override // java.util.Collection
-    public final /* synthetic */ java.util.stream.Stream stream() {
-        return Stream.Wrapper.convert(stream());
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final Object[] toArray(Object[] objArr) {
-        objArr.getClass();
-        int size = size();
-        if (objArr.length < size) {
-            Object[] mo1157j = mo1157j();
-            if (mo1157j != null) {
-                return Arrays.copyOfRange(mo1157j, mo1159l(), mo1158k(), objArr.getClass());
+    @Override // android.graphics.drawable.Drawable
+    public final void draw(Canvas canvas) {
+        byte[] bArr = this.f79200a;
+        if (bArr != null) {
+            int length = bArr.length;
+            int[] iArr = this.f79202c;
+            Paint paint = this.f79201b;
+            if (length == 16) {
+                float floor = (float) Math.floor(Math.min(getBounds().width(), getBounds().height()) / 8.0f);
+                float f = 8.0f * floor;
+                float m23193B = pp2.m23193B(getBounds().width(), f, 2.0f, 0.0f);
+                float m23193B2 = pp2.m23193B(getBounds().height(), f, 2.0f, 0.0f);
+                int i = 0;
+                for (int i2 = 0; i2 < 8; i2++) {
+                    int i3 = 0;
+                    while (i3 < 8) {
+                        int i4 = i + 2;
+                        paint.setColor(iArr[Math.abs((this.f79200a[i / 8] >> (i % 8)) & 3) % 4]);
+                        float f2 = (i3 * floor) + m23193B;
+                        float f3 = i2 * floor;
+                        canvas.drawRect(f2, f3 + m23193B2, f2 + floor, f3 + floor + m23193B2, paint);
+                        i3++;
+                        i = i4;
+                    }
+                }
+                return;
             }
-            if (objArr.length != 0) {
-                objArr = Arrays.copyOf(objArr, 0);
+            float floor2 = (float) Math.floor(Math.min(getBounds().width(), getBounds().height()) / 12.0f);
+            float f4 = 12.0f * floor2;
+            float m23193B3 = pp2.m23193B(getBounds().width(), f4, 2.0f, 0.0f);
+            float m23193B4 = pp2.m23193B(getBounds().height(), f4, 2.0f, 0.0f);
+            int i5 = 0;
+            int i6 = 0;
+            while (i6 < 12) {
+                int i7 = i5;
+                for (int i8 = 0; i8 < 12; i8++) {
+                    paint.setColor(iArr[Math.abs((this.f79200a[i7 / 8] >> (i7 % 8)) & 3) % 4]);
+                    float f5 = (i8 * floor2) + m23193B3;
+                    float f6 = i6 * floor2;
+                    canvas.drawRect(f5, f6 + m23193B4, f5 + floor2, f6 + floor2 + m23193B4, paint);
+                    i7 += 2;
+                }
+                i6++;
+                i5 = i7;
             }
-            objArr = Arrays.copyOf(objArr, size);
-        } else if (objArr.length > size) {
-            objArr[size] = null;
         }
-        mo2960i(0, objArr);
-        return objArr;
     }
 
-    @Override // java.util.Collection, p003j$.util.Collection
-    public final /* synthetic */ p003j$.util.stream.Stream parallelStream() {
-        return Collection.CC.$default$parallelStream(this);
+    @Override // android.graphics.drawable.Drawable
+    public final int getIntrinsicHeight() {
+        return AbstractC0361gm.m8796M(32.0f);
     }
 
-    @Override // java.util.Collection, java.lang.Iterable, p003j$.util.Collection, java.util.Set
-    public final p003j$.util.Spliterator spliterator() {
-        return Spliterators.spliterator(this, 1296);
+    @Override // android.graphics.drawable.Drawable
+    public final int getIntrinsicWidth() {
+        return AbstractC0361gm.m8796M(32.0f);
     }
 
-    @Override // java.util.Collection, p003j$.util.Collection
-    public final /* synthetic */ p003j$.util.stream.Stream stream() {
-        return Collection.CC.$default$stream(this);
+    @Override // android.graphics.drawable.Drawable
+    public final int getOpacity() {
+        return 0;
     }
 
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final Object[] toArray() {
-        return toArray(f76238a);
+    @Override // android.graphics.drawable.Drawable
+    public final void setAlpha(int i) {
     }
 
-    @Override // java.util.Collection, p003j$.util.Collection
-    public final /* synthetic */ Object[] toArray(IntFunction intFunction) {
-        Object[] array;
-        array = toArray((Object[]) intFunction.apply(0));
-        return array;
+    @Override // android.graphics.drawable.Drawable
+    public final void setColorFilter(ColorFilter colorFilter) {
     }
 }

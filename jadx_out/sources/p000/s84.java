@@ -1,42 +1,57 @@
 package p000;
 
 import java.util.ArrayList;
-import org.telegram.tgnet.TLRPC;
+import org.telegram.messenger.Utilities;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final /* synthetic */ class s84 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f65768a;
+    public final /* synthetic */ byte f68658a;
 
     /* renamed from: b */
-    public final /* synthetic */ a94 f65769b;
+    public final /* synthetic */ b94 f68659b;
 
     /* renamed from: c */
-    public final /* synthetic */ TLRPC.TL_messages_sendMultiMedia f65770c;
+    public final /* synthetic */ c94 f68660c;
 
-    /* renamed from: d */
-    public final /* synthetic */ Object[] f65771d;
-
-    public /* synthetic */ s84(a94 a94Var, TLRPC.TL_messages_sendMultiMedia tL_messages_sendMultiMedia, Object[] objArr, byte b) {
-        this.f65768a = b;
-        this.f65769b = a94Var;
-        this.f65770c = tL_messages_sendMultiMedia;
-        this.f65771d = objArr;
+    public /* synthetic */ s84(b94 b94Var, c94 c94Var, byte b) {
+        this.f68658a = b;
+        this.f68659b = b94Var;
+        this.f68660c = c94Var;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        byte b = this.f65768a;
-        Object[] objArr = this.f65771d;
-        a94 a94Var = this.f65769b;
-        switch (b) {
+        switch (this.f68658a) {
             case 0:
-                a94Var.getSendMessagesHelper().m10186O(this.f65770c, (ArrayList) objArr[1], (ArrayList) objArr[2], null, (t4a) objArr[4], ((Boolean) objArr[5]).booleanValue());
+                b94 b94Var = this.f68659b;
+                c94 c94Var = this.f68660c;
+                ArrayList arrayList = b94Var.f4569n;
+                if (arrayList == null) {
+                    arrayList = new ArrayList();
+                    b94Var.f4569n = arrayList;
+                }
+                if (c94Var != null && !arrayList.contains(c94Var)) {
+                    b94Var.f4569n.add(c94Var);
+                }
+                if (!b94Var.f4569n.isEmpty()) {
+                    Utilities.f52010d.m31118a(b94Var.f4544c1);
+                }
+                if (c94Var != null && b94Var.f4530X != 1 && b94Var.f4530X != 0) {
+                    c94Var.mo3252a();
+                    break;
+                }
                 break;
             default:
-                a94Var.getSendMessagesHelper().m10186O(this.f65770c, (ArrayList) objArr[1], (ArrayList) objArr[2], null, (t4a) objArr[4], ((Boolean) objArr[5]).booleanValue());
+                b94 b94Var2 = this.f68659b;
+                c94 c94Var2 = this.f68660c;
+                if (b94Var2.f4569n != null) {
+                    u94.m28729d("FileLoadOperation " + b94Var2.f4577r + " removing stream listener " + c94Var2);
+                    b94Var2.f4569n.remove(c94Var2);
+                    break;
+                }
                 break;
         }
     }

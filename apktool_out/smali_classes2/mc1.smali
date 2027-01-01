@@ -1,25 +1,89 @@
-.class public final Lmc1;
+.class public final synthetic Lmc1;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Lxc1;
+.field public final synthetic a:B
+
+.field public final synthetic b:Lgd1;
+
+.field public final synthetic c:Lcvc;
 
 
 # direct methods
-.method public constructor <init>(Lxc1;)V
+.method public synthetic constructor <init>(Lgd1;Lcvc;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p3, p0, Lmc1;->a:B
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lmc1;->a:Lxc1;
+    iput-object p1, p0, Lmc1;->b:Lgd1;
 
+    .line 4
     .line 5
+    iput-object p2, p0, Lmc1;->c:Lcvc;
+
     .line 6
+    .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
     return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 2
+
+    .line 1
+    iget-byte v0, p0, Lmc1;->a:B
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lmc1;->c:Lcvc;
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Lmc1;->b:Lgd1;
+
+    .line 6
+    .line 7
+    packed-switch v0, :pswitch_data_0
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-virtual {p0, v1}, Lgd1;->e1(Lcvc;)V
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+
+    .line 14
+    :pswitch_0
+    invoke-virtual {p0, v1}, Lgd1;->d1(Lcvc;)V
+
+    .line 15
+    .line 16
+    .line 17
+    return-void
+
+    .line 18
+    nop
+
+    .line 19
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -1,74 +1,99 @@
 package p000;
 
-import android.view.View;
-import org.telegram.messenger.ImageReceiver;
+import java.util.ArrayList;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.tgnet.RequestDelegate;
+import org.telegram.tgnet.TLObject;
 import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class lc1 extends sa8 {
+public final /* synthetic */ class lc1 implements RequestDelegate {
 
     /* renamed from: a */
-    public final /* synthetic */ xc1 f39011a;
+    public final /* synthetic */ byte f40245a;
 
-    public lc1(xc1 xc1Var) {
-        this.f39011a = xc1Var;
+    /* renamed from: b */
+    public final /* synthetic */ gd1 f40246b;
+
+    public /* synthetic */ lc1(gd1 gd1Var, byte b) {
+        this.f40245a = b;
+        this.f40246b = gd1Var;
     }
 
-    @Override // p000.sa8, p000.ya8
-    /* renamed from: M */
-    public final za8 mo5769M(w07 w07Var, TLRPC.FileLocation fileLocation, int i, boolean z, boolean z2) {
-        ai1 ai1Var;
-        w07 messageObject;
-        g92 g92Var;
-        w07 messageObject2;
-        xc1 xc1Var = this.f39011a;
-        int childCount = xc1Var.f83264w.getChildCount();
-        int i2 = 0;
-        while (true) {
-            ImageReceiver imageReceiver = null;
-            if (i2 >= childCount) {
-                return null;
-            }
-            View childAt = xc1Var.f83264w.getChildAt(i2);
-            if (childAt instanceof g92) {
-                if (w07Var != null && (messageObject2 = (g92Var = (g92) childAt).getMessageObject()) != null && messageObject2.m29052f1() == w07Var.m29052f1()) {
-                    imageReceiver = g92Var.getPhotoImage();
-                }
-            } else if ((childAt instanceof ai1) && (messageObject = (ai1Var = (ai1) childAt).getMessageObject()) != null) {
-                if (w07Var != null) {
-                    if (messageObject.m29052f1() == w07Var.m29052f1()) {
-                        imageReceiver = ai1Var.getPhotoImage();
-                    }
-                } else if (fileLocation != null && messageObject.f78787p0 != null) {
-                    int i3 = 0;
-                    while (true) {
-                        if (i3 >= messageObject.f78787p0.size()) {
-                            break;
+    @Override // org.telegram.tgnet.RequestDelegate
+    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
+        byte b = this.f40245a;
+        final byte b2 = 0;
+        final gd1 gd1Var = this.f40246b;
+        switch (b) {
+            case 0:
+                AbstractC0361gm.m8909h3(new eu0((AbstractC1224e) gd1Var, tL_error, tLObject, (byte) 14));
+                break;
+            case 1:
+                if (tLObject != null) {
+                    final cvc cvcVar = (cvc) tLObject;
+                    final byte b3 = 1;
+                    AbstractC0361gm.m8909h3(new Runnable() { // from class: mc1
+                        @Override // java.lang.Runnable
+                        public final void run() {
+                            byte b4 = b3;
+                            cvc cvcVar2 = cvcVar;
+                            gd1 gd1Var2 = gd1Var;
+                            switch (b4) {
+                                case 0:
+                                    gd1Var2.m8300d1(cvcVar2);
+                                    break;
+                                default:
+                                    gd1Var2.m8301e1(cvcVar2);
+                                    break;
+                            }
                         }
-                        TLRPC.FileLocation fileLocation2 = ((TLRPC.PhotoSize) messageObject.f78787p0.get(i3)).location;
-                        if (fileLocation2.volume_id == fileLocation.volume_id && fileLocation2.local_id == fileLocation.local_id) {
-                            imageReceiver = ai1Var.getPhotoImage();
-                            break;
-                        }
-                        i3++;
-                    }
+                    });
+                    break;
                 }
-            }
-            if (imageReceiver != null) {
-                int[] iArr = new int[2];
-                childAt.getLocationInWindow(iArr);
-                za8 za8Var = new za8();
-                za8Var.f89717b = iArr[0];
-                za8Var.f89718c = iArr[1];
-                za8Var.f89719d = xc1Var.f83264w;
-                za8Var.f89716a = imageReceiver;
-                za8Var.f89720e = imageReceiver.m17994p();
-                za8Var.f89723h = imageReceiver.m18014z();
-                za8Var.f89727l = true;
-                return za8Var;
-            }
-            i2++;
+                break;
+            case 2:
+                gd1Var.getClass();
+                if (tLObject instanceof Vector) {
+                    ArrayList<T> arrayList = ((Vector) tLObject).objects;
+                    ArrayList arrayList2 = new ArrayList();
+                    for (int i = 0; i < arrayList.size(); i++) {
+                        if (arrayList.get(i) instanceof ioc) {
+                            arrayList2.add((ioc) arrayList.get(i));
+                        }
+                    }
+                    gd1Var.getMessagesController().m25805q4(arrayList2, false);
+                    break;
+                }
+                break;
+            case 3:
+                gd1Var.getClass();
+                AbstractC0361gm.m8909h3(new wx0(gd1Var, tLObject, (byte) 22));
+                break;
+            default:
+                if (tLObject != null) {
+                    final cvc cvcVar2 = (cvc) tLObject;
+                    AbstractC0361gm.m8909h3(new Runnable() { // from class: mc1
+                        @Override // java.lang.Runnable
+                        public final void run() {
+                            byte b4 = b2;
+                            cvc cvcVar22 = cvcVar2;
+                            gd1 gd1Var2 = gd1Var;
+                            switch (b4) {
+                                case 0:
+                                    gd1Var2.m8300d1(cvcVar22);
+                                    break;
+                                default:
+                                    gd1Var2.m8301e1(cvcVar22);
+                                    break;
+                            }
+                        }
+                    });
+                    break;
+                }
+                break;
         }
     }
 }

@@ -1,92 +1,114 @@
 package p000;
 
-import android.net.Uri;
+import java.util.ArrayList;
+import org.telegram.tgnet.RequestDelegate;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class d21 extends ed0 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class d21 implements RequestDelegate {
 
     /* renamed from: a */
-    public final c21 f10963a;
+    public final /* synthetic */ byte f10426a;
 
     /* renamed from: b */
-    public Uri f10964b;
+    public final /* synthetic */ f21 f10427b;
 
-    /* renamed from: c */
-    public byte[] f10965c;
-
-    /* renamed from: d */
-    public int f10966d;
-
-    /* renamed from: e */
-    public int f10967e;
-
-    /* renamed from: f */
-    public boolean f10968f;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public d21(byte[] bArr) {
-        super(false);
-        c21 c21Var = new c21(bArr);
-        this.f10963a = c21Var;
-        yqe.m31864f(bArr.length > 0);
+    public /* synthetic */ d21(f21 f21Var, byte b) {
+        this.f10426a = b;
+        this.f10427b = f21Var;
     }
 
-    @Override // p000.y23
-    public final void close() {
-        if (this.f10968f) {
-            this.f10968f = false;
-            transferEnded();
+    @Override // org.telegram.tgnet.RequestDelegate
+    public final void run(final TLObject tLObject, TLRPC.TL_error tL_error) {
+        byte b = this.f10426a;
+        final f21 f21Var = this.f10427b;
+        switch (b) {
+            case 0:
+                final byte b2 = 1;
+                AbstractC0361gm.m8909h3(new Runnable() { // from class: c21
+                    @Override // java.lang.Runnable
+                    public final void run() {
+                        byte b3 = b2;
+                        TLObject tLObject2 = tLObject;
+                        f21 f21Var2 = f21Var;
+                        switch (b3) {
+                            case 0:
+                                int i = f21Var2.f17006a;
+                                if (tLObject2 instanceof ngb) {
+                                    ngb ngbVar = (ngb) tLObject2;
+                                    f21Var2.f17007b.add(ngbVar);
+                                    xm7.m32092f(i).m32101k(128, new Object[0]);
+                                    xm7.m32092f(i).m32101k(xm7.f86556L1, ngbVar);
+                                    f21Var2.m6658f();
+                                    break;
+                                }
+                                break;
+                            default:
+                                ArrayList arrayList = f21Var2.f17007b;
+                                int i2 = f21Var2.f17006a;
+                                if (tLObject2 instanceof src) {
+                                    src srcVar = (src) tLObject2;
+                                    arrayList.clear();
+                                    arrayList.addAll(srcVar.links);
+                                    ra7.m25539w1(i2).m25805q4(srcVar.users, false);
+                                    ra7.m25539w1(i2).m25764j4(srcVar.chats, false);
+                                    hd7.m10382b0(i2).m10530r1(srcVar.users, srcVar.chats, true, true);
+                                    xm7.m32092f(i2).m32101k(128, new Object[0]);
+                                    f21Var2.m6658f();
+                                } else {
+                                    u94.m28732g(new RuntimeException("Unexpected response from server!"));
+                                }
+                                f21Var2.f17008c = false;
+                                f21Var2.f17009d = true;
+                                break;
+                        }
+                    }
+                });
+                break;
+            default:
+                final byte b3 = 0;
+                AbstractC0361gm.m8909h3(new Runnable() { // from class: c21
+                    @Override // java.lang.Runnable
+                    public final void run() {
+                        byte b32 = b3;
+                        TLObject tLObject2 = tLObject;
+                        f21 f21Var2 = f21Var;
+                        switch (b32) {
+                            case 0:
+                                int i = f21Var2.f17006a;
+                                if (tLObject2 instanceof ngb) {
+                                    ngb ngbVar = (ngb) tLObject2;
+                                    f21Var2.f17007b.add(ngbVar);
+                                    xm7.m32092f(i).m32101k(128, new Object[0]);
+                                    xm7.m32092f(i).m32101k(xm7.f86556L1, ngbVar);
+                                    f21Var2.m6658f();
+                                    break;
+                                }
+                                break;
+                            default:
+                                ArrayList arrayList = f21Var2.f17007b;
+                                int i2 = f21Var2.f17006a;
+                                if (tLObject2 instanceof src) {
+                                    src srcVar = (src) tLObject2;
+                                    arrayList.clear();
+                                    arrayList.addAll(srcVar.links);
+                                    ra7.m25539w1(i2).m25805q4(srcVar.users, false);
+                                    ra7.m25539w1(i2).m25764j4(srcVar.chats, false);
+                                    hd7.m10382b0(i2).m10530r1(srcVar.users, srcVar.chats, true, true);
+                                    xm7.m32092f(i2).m32101k(128, new Object[0]);
+                                    f21Var2.m6658f();
+                                } else {
+                                    u94.m28732g(new RuntimeException("Unexpected response from server!"));
+                                }
+                                f21Var2.f17008c = false;
+                                f21Var2.f17009d = true;
+                                break;
+                        }
+                    }
+                });
+                break;
         }
-        this.f10964b = null;
-        this.f10965c = null;
-    }
-
-    @Override // p000.y23
-    public final Uri getUri() {
-        return this.f10964b;
-    }
-
-    @Override // p000.y23
-    public final long open(e33 e33Var) {
-        transferInitializing(e33Var);
-        Uri uri = e33Var.f14330a;
-        long j = e33Var.f14335f;
-        this.f10964b = uri;
-        byte[] bArr = this.f10963a.f7463a;
-        this.f10965c = bArr;
-        long j2 = e33Var.f14334e;
-        if (j2 > bArr.length) {
-            throw new b33(2008);
-        }
-        int i = (int) j2;
-        this.f10966d = i;
-        int length = bArr.length - i;
-        this.f10967e = length;
-        if (j != -1) {
-            this.f10967e = (int) Math.min(length, j);
-        }
-        this.f10968f = true;
-        transferStarted(e33Var);
-        return j != -1 ? j : this.f10967e;
-    }
-
-    @Override // p000.q23
-    public final int read(byte[] bArr, int i, int i2) {
-        if (i2 == 0) {
-            return 0;
-        }
-        int i3 = this.f10967e;
-        if (i3 == 0) {
-            return -1;
-        }
-        int min = Math.min(i2, i3);
-        byte[] bArr2 = this.f10965c;
-        bArr2.getClass();
-        System.arraycopy(bArr2, this.f10966d, bArr, i, min);
-        this.f10966d += min;
-        this.f10967e -= min;
-        bytesTransferred(min);
-        return min;
     }
 }

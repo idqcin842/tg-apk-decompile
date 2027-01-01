@@ -1,31 +1,36 @@
 package p000;
 
-import android.text.TextPaint;
-import android.text.style.ClickableSpan;
-import android.view.View;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class lpa extends ClickableSpan {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class lpa implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ long f39976a;
+    public final /* synthetic */ byte f41234a;
 
     /* renamed from: b */
-    public final /* synthetic */ fra f39977b;
+    public final /* synthetic */ xra f41235b;
 
-    public lpa(fra fraVar, long j) {
-        this.f39977b = fraVar;
-        this.f39976a = j;
+    /* renamed from: c */
+    public final /* synthetic */ y3d f41236c;
+
+    public /* synthetic */ lpa(xra xraVar, y3d y3dVar, byte b) {
+        this.f41234a = b;
+        this.f41235b = xraVar;
+        this.f41236c = y3dVar;
     }
 
-    @Override // android.text.style.ClickableSpan
-    public final void onClick(View view) {
-        this.f39977b.m7827T1(this.f39976a);
-    }
-
-    @Override // android.text.style.ClickableSpan, android.text.style.CharacterStyle
-    public final void updateDrawState(TextPaint textPaint) {
-        textPaint.setColor(textPaint.linkColor);
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f41234a;
+        y3d y3dVar = this.f41236c;
+        xra xraVar = this.f41235b;
+        switch (b) {
+            case 0:
+                ra7.m25539w1(xraVar.f6389a).m25740f4(y3dVar.updates, false);
+                break;
+            default:
+                ra7.m25539w1(xraVar.f6389a).m25740f4(y3dVar.updates, false);
+                break;
+        }
     }
 }

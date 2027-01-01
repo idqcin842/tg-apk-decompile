@@ -1,90 +1,135 @@
 package p000;
 
 import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Path;
+import android.text.TextUtils;
 import android.view.View;
-import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.FrameLayout;
 import android.widget.TextView;
-import org.telegram.p006ui.Components.RadioButton;
+import java.util.HashSet;
+import org.telegram.messenger.ImageReceiver;
 import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class pz8 extends FrameLayout {
+public final class pz8 extends FrameLayout implements p7e {
 
     /* renamed from: a */
-    public final TextView f58546a;
+    public final ca0 f61492a;
 
     /* renamed from: b */
-    public final TextView f58547b;
+    public final ImageReceiver f61493b;
 
     /* renamed from: c */
-    public final RadioButton f58548c;
+    public final TextView f61494c;
 
     /* renamed from: d */
-    public byte f58549d;
+    public final TextView f61495d;
 
-    public pz8(Context context, ckb ckbVar) {
+    /* renamed from: e */
+    public final ce2 f61496e;
+
+    /* renamed from: f */
+    private final Path f61497f;
+
+    /* renamed from: h */
+    public final Paint f61498h;
+
+    /* renamed from: n */
+    public final s7e f61499n;
+
+    /* renamed from: r */
+    public final int[] f61500r;
+
+    /* renamed from: s */
+    public boolean f61501s;
+
+    public pz8(Context context, s7e s7eVar) {
         super(context);
-        this.f58549d = (byte) 50;
-        RadioButton radioButton = new RadioButton(context);
-        this.f58548c = radioButton;
-        radioButton.setSize(AbstractC1097nl.m16645M(20.0f));
-        elb.m6685N(radioButton, gkb.f23134D5, gkb.f23158E5, ckbVar);
-        boolean z = s76.f65639a0;
-        addView(radioButton, ame.m1237d(22, 22.0f, (z ? 5 : 3) | 48, z ? 0 : 18, 14.0f, z ? 18 : 0, 0.0f));
+        this.f61492a = new ca0((s7e) null);
+        this.f61493b = new ImageReceiver(this);
+        this.f61497f = new Path();
+        this.f61498h = new Paint(1);
+        this.f61500r = new int[1];
+        this.f61499n = s7eVar;
+        setWillNotDraw(false);
         TextView textView = new TextView(context);
-        this.f58546a = textView;
-        elb.m6694W(textView, gkb.f23883j5, ckbVar);
-        bi8.m2832u(textView, 1, 16.0f, 1, 1);
-        textView.setSingleLine(true);
-        textView.setGravity((s76.f65639a0 ? 5 : 3) | 16);
-        boolean z2 = s76.f65639a0;
-        addView(textView, ame.m1237d(-2, -2.0f, (z2 ? 5 : 3) | 48, z2 ? 21 : 51, 13.0f, z2 ? 51 : 21, 0.0f));
+        this.f61494c = textView;
+        textView.setSingleLine();
+        TextUtils.TruncateAt truncateAt = TextUtils.TruncateAt.END;
+        textView.setEllipsize(truncateAt);
+        z8e.m33887W(textView, w7e.f80937A6, s7eVar);
+        textView.setTypeface(AbstractC0361gm.m8940o());
+        textView.setTextSize(1, 16.0f);
+        boolean z = x96.f85302a0;
+        addView(textView, zch.m33988d(-1, -2.0f, 7, z ? 40.0f : 78.0f, 10.33f, z ? 78.0f : 40.0f, 0.0f));
         TextView textView2 = new TextView(context);
-        this.f58547b = textView2;
-        elb.m6694W(textView2, gkb.f24244y6, ckbVar);
-        textView2.setTextSize(1, 14.0f);
-        textView2.setGravity((s76.f65639a0 ? 5 : 3) | 16);
-        textView2.setVisibility(8);
-        boolean z3 = s76.f65639a0;
-        addView(textView2, ame.m1237d(-2, -2.0f, (z3 ? 5 : 3) | 48, z3 ? 21 : 51, 37.0f, z3 ? 51 : 21, 0.0f));
-    }
-
-    /* renamed from: a */
-    public final void m22355a(int i, int i2) {
-        this.f58548c.m19212b(i, i2);
-    }
-
-    /* renamed from: b */
-    public final void m22356b(CharSequence charSequence, boolean z) {
-        this.f58546a.setText(charSequence);
-        this.f58547b.setVisibility(8);
-        this.f58548c.m19211a(z, false);
+        this.f61495d = textView2;
+        textView2.setLines(2);
+        textView2.setEllipsize(truncateAt);
+        z8e.m33887W(textView2, w7e.f81992t6, s7eVar);
+        textView2.setTextSize(1, 15.0f);
+        boolean z2 = x96.f85302a0;
+        addView(textView2, zch.m33988d(-1, -2.0f, 7, z2 ? 40.0f : 78.0f, 32.0f, z2 ? 78.0f : 40.0f, 0.0f));
+        ce2 ce2Var = new ce2(21, s7eVar, getContext());
+        this.f61496e = ce2Var;
+        ce2Var.m3408b(-1, w7e.f81467X5, w7e.f81634e7);
+        ce2Var.setDrawUnchecked(false);
+        ce2Var.setDrawBackgroundAsArc(3);
+        addView(ce2Var, zch.m33993i(24.0f, 24.0f, 8388659, 33.0f, 25.0f, 0.0f, 0.0f));
     }
 
     @Override // android.view.View
-    public final void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo accessibilityNodeInfo) {
-        super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
-        accessibilityNodeInfo.setClassName("android.widget.RadioButton");
-        accessibilityNodeInfo.setCheckable(true);
-        accessibilityNodeInfo.setChecked(this.f58548c.f51992f);
+    public final void onDraw(Canvas canvas) {
+        float measuredWidth = x96.f85302a0 ? getMeasuredWidth() - AbstractC0361gm.m8796M(65.0f) : AbstractC0361gm.m8796M(9.0f);
+        float m8796M = AbstractC0361gm.m8796M(11.33f);
+        float m8796M2 = AbstractC0361gm.m8796M(56.0f);
+        float m8796M3 = AbstractC0361gm.m8796M(56.0f);
+        ImageReceiver imageReceiver = this.f61493b;
+        imageReceiver.m18912g0(measuredWidth, m8796M, m8796M2, m8796M3);
+        imageReceiver.m18911g(canvas);
+        super.onDraw(canvas);
+        canvas.drawPath(this.f61497f, this.f61498h);
+        if (this.f61501s) {
+            Paint m30825V0 = w7e.m30825V0(this.f61499n);
+            if (m30825V0 == null) {
+                m30825V0 = w7e.f81699h0;
+            }
+            canvas.drawRect(AbstractC0361gm.m8796M(x96.f85302a0 ? 0.0f : 78.0f), getMeasuredHeight() - 1, getWidth() - AbstractC0361gm.m8796M(x96.f85302a0 ? 78.0f : 0.0f), getMeasuredHeight(), m30825V0);
+        }
     }
 
     @Override // android.widget.FrameLayout, android.view.View
     public final void onMeasure(int i, int i2) {
-        int i3;
-        TextView textView = this.f58547b;
-        if (textView.getVisibility() == 0) {
-            textView.measure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i) - AbstractC1097nl.m16645M(72.0f), TLObject.FLAG_30), i2);
+        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(78.0f) + (this.f61501s ? 1 : 0), TLObject.FLAG_30));
+        Paint.Style style = Paint.Style.STROKE;
+        Paint paint = this.f61498h;
+        paint.setStyle(style);
+        paint.setStrokeCap(Paint.Cap.ROUND);
+        paint.setStrokeJoin(Paint.Join.ROUND);
+        paint.setStrokeWidth(AbstractC0361gm.m8806O(1.66f));
+        paint.setColor(w7e.m30884q1(0.85f, w7e.m30895u0(w7e.f81992t6, this.f61499n)));
+        this.f61497f.rewind();
+        float measuredHeight = getMeasuredHeight() / 2.0f;
+        float m8806O = x96.f85302a0 ? AbstractC0361gm.m8806O(29.66f) : getMeasuredWidth() - AbstractC0361gm.m8806O(24.33f);
+        this.f61497f.moveTo(m8806O, measuredHeight - AbstractC0361gm.m8806O(5.66f));
+        this.f61497f.lineTo((AbstractC0361gm.m8806O(5.33f) * (x96.f85302a0 ? -1 : 1)) + m8806O, measuredHeight);
+        this.f61497f.lineTo(m8806O, AbstractC0361gm.m8806O(5.66f) + measuredHeight);
+    }
+
+    @Override // p000.p7e
+    public final void updateColors() {
+        try {
+            this.f61498h.setColor(w7e.m30884q1(0.85f, w7e.m30895u0(w7e.f81992t6, this.f61499n)));
+            invalidate();
+        } catch (Exception e) {
+            u94.m28732g(e);
         }
-        int makeMeasureSpec = View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30);
-        int m16645M = AbstractC1097nl.m16645M(this.f58549d);
-        if (textView.getVisibility() == 0) {
-            i3 = textView.getMeasuredHeight() + AbstractC1097nl.m16645M(4.0f);
-        } else {
-            i3 = 0;
-        }
-        super.onMeasure(makeMeasureSpec, View.MeasureSpec.makeMeasureSpec(m16645M + i3, TLObject.FLAG_30));
+    }
+
+    @Override // p000.p7e
+    public final void addColorKeys(HashSet hashSet) {
     }
 }

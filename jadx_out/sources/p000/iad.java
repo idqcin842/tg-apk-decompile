@@ -1,35 +1,33 @@
 package p000;
 
-import java.io.Serializable;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLEnumObject;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class iad extends AbstractC1005l3 implements Serializable {
+public final class iad extends TLMethod {
+    public String message;
+    public gub peer;
+    public fac reason;
 
-    /* renamed from: b */
-    public final Object f29572b;
-
-    /* renamed from: c */
-    public final C0968k3 f29573c;
-
-    public iad(Object obj, C0968k3 c0968k3) {
-        super((byte) 2, false);
-        this.f29572b = obj;
-        this.f29573c = c0968k3;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return TLEnumObject.TLdeserialize(inputSerializedData, i, z, new q4d((byte) 25));
     }
 
-    @Override // java.util.Map.Entry
-    public final Object getKey() {
-        return this.f29572b;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "account.reportPeer";
     }
 
-    @Override // java.util.Map.Entry
-    public final Object getValue() {
-        return this.f29573c;
-    }
-
-    @Override // p000.AbstractC1005l3, java.util.Map.Entry
-    public final Object setValue(Object obj) {
-        throw new UnsupportedOperationException();
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-977650298);
+        this.peer.serializeToStream(outputSerializedData);
+        this.reason.serializeToStream(outputSerializedData);
+        outputSerializedData.writeString(this.message);
     }
 }

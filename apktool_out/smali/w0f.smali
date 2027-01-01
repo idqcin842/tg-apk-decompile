@@ -1,117 +1,99 @@
-.class public abstract Lw0f;
+.class public final synthetic Lw0f;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic a:B
+
+.field public final synthetic b:Lorg/telegram/messenger/video/VideoPlayerHolderBase;
+
+.field public final synthetic c:F
 
 
 # direct methods
-.method public static a(Ljava/lang/String;)Ljava/lang/String;
-    .locals 5
+.method public synthetic constructor <init>(Lorg/telegram/messenger/video/VideoPlayerHolderBase;FB)V
+    .locals 0
 
     .line 1
-    invoke-virtual {p0}, Ljava/lang/String;->length()I
+    iput-byte p3, p0, Lw0f;->a:B
 
     .line 2
     .line 3
-    .line 4
-    move-result v0
+    iput-object p1, p0, Lw0f;->b:Lorg/telegram/messenger/video/VideoPlayerHolderBase;
 
+    .line 4
     .line 5
-    const/4 v1, 0x0
+    iput p2, p0, Lw0f;->c:F
 
     .line 6
-    :goto_0
-    if-ge v1, v0, :cond_3
-
     .line 7
-    .line 8
-    invoke-virtual {p0, v1}, Ljava/lang/String;->charAt(I)C
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 8
     .line 9
     .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 2
+
+    .line 1
+    iget-byte v0, p0, Lw0f;->a:B
+
+    .line 2
+    .line 3
+    iget v1, p0, Lw0f;->c:F
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Lw0f;->b:Lorg/telegram/messenger/video/VideoPlayerHolderBase;
+
+    .line 6
+    .line 7
+    packed-switch v0, :pswitch_data_0
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-static {p0, v1}, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->i(Lorg/telegram/messenger/video/VideoPlayerHolderBase;F)V
+
     .line 11
-    move-result v2
-
     .line 12
-    const/16 v3, 0x61
-
     .line 13
+    return-void
+
     .line 14
-    if-lt v2, v3, :cond_2
+    :pswitch_0
+    invoke-static {p0, v1}, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->o(Lorg/telegram/messenger/video/VideoPlayerHolderBase;F)V
 
     .line 15
     .line 16
-    const/16 v4, 0x7a
-
     .line 17
+    return-void
+
     .line 18
-    if-gt v2, v4, :cond_2
+    :pswitch_1
+    invoke-static {p0, v1}, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->e(Lorg/telegram/messenger/video/VideoPlayerHolderBase;F)V
 
     .line 19
     .line 20
-    invoke-virtual {p0}, Ljava/lang/String;->toCharArray()[C
-
     .line 21
+    return-void
+
     .line 22
+    nop
+
     .line 23
-    move-result-object p0
-
-    .line 24
-    :goto_1
-    if-ge v1, v0, :cond_1
-
-    .line 25
-    .line 26
-    aget-char v2, p0, v1
-
-    .line 27
-    .line 28
-    if-lt v2, v3, :cond_0
-
-    .line 29
-    .line 30
-    if-gt v2, v4, :cond_0
-
-    .line 31
-    .line 32
-    xor-int/lit8 v2, v2, 0x20
-
-    .line 33
-    .line 34
-    int-to-char v2, v2
-
-    .line 35
-    aput-char v2, p0, v1
-
-    .line 36
-    .line 37
-    :cond_0
-    add-int/lit8 v1, v1, 0x1
-
-    .line 38
-    .line 39
-    goto :goto_1
-
-    .line 40
-    :cond_1
-    invoke-static {p0}, Ljava/lang/String;->valueOf([C)Ljava/lang/String;
-
-    .line 41
-    .line 42
-    .line 43
-    move-result-object p0
-
-    .line 44
-    return-object p0
-
-    .line 45
-    :cond_2
-    add-int/lit8 v1, v1, 0x1
-
-    .line 46
-    .line 47
-    goto :goto_0
-
-    .line 48
-    :cond_3
-    return-object p0
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -1,66 +1,39 @@
 package p000;
 
-import android.graphics.Bitmap;
-import android.text.Layout;
-import org.telegram.tgnet.TLObject;
+import java.util.List;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class e03 {
 
-    /* renamed from: a */
-    public CharSequence f14096a = null;
-
-    /* renamed from: b */
-    public Bitmap f14097b = null;
-
     /* renamed from: c */
-    public Layout.Alignment f14098c = null;
+    public static final t21 f13822c = new t21(new c11(2), ki7.f37613b);
 
     /* renamed from: d */
-    public Layout.Alignment f14099d = null;
+    public static final e03 f13823d;
 
     /* renamed from: e */
-    public float f14100e = -3.4028235E38f;
+    public static final String f13824e;
 
     /* renamed from: f */
-    public int f14101f = TLObject.FLAG_31;
-
-    /* renamed from: g */
-    public int f14102g = TLObject.FLAG_31;
-
-    /* renamed from: h */
-    public float f14103h = -3.4028235E38f;
-
-    /* renamed from: i */
-    public int f14104i = TLObject.FLAG_31;
-
-    /* renamed from: j */
-    public int f14105j = TLObject.FLAG_31;
-
-    /* renamed from: k */
-    public float f14106k = -3.4028235E38f;
-
-    /* renamed from: l */
-    public float f14107l = -3.4028235E38f;
-
-    /* renamed from: m */
-    public final float f14108m = -3.4028235E38f;
-
-    /* renamed from: n */
-    public final boolean f14109n = false;
-
-    /* renamed from: o */
-    public final int f14110o = -16777216;
-
-    /* renamed from: p */
-    public int f14111p = TLObject.FLAG_31;
-
-    /* renamed from: q */
-    public float f14112q;
+    public static final String f13825f;
 
     /* renamed from: a */
-    public final f03 m6057a() {
-        return new f03(this.f14096a, this.f14098c, this.f14099d, this.f14097b, this.f14100e, this.f14101f, this.f14102g, this.f14103h, this.f14104i, this.f14105j, this.f14106k, this.f14107l, this.f14108m, this.f14109n, this.f14110o, this.f14111p, this.f14112q, 0);
+    public final s79 f13826a;
+
+    /* renamed from: b */
+    public final long f13827b;
+
+    static {
+        hk4 hk4Var = kn5.f38170b;
+        f13823d = new e03(0L, s79.f68631e);
+        String str = jwe.f35409a;
+        f13824e = "0";
+        f13825f = "1";
+    }
+
+    public e03(long j, List list) {
+        this.f13826a = kn5.m14655x(f13822c, list);
+        this.f13827b = j;
     }
 }

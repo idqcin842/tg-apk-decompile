@@ -1,196 +1,457 @@
-.class public final synthetic Lydb;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/view/View$OnClickListener;
+.class public final Lydb;
+.super Landroid/view/ViewGroup;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final a:Lorg/telegram/ui/LaunchActivity;
 
-.field public final synthetic b:Lbeb;
+.field public final b:Landroid/graphics/Rect;
+
+.field public c:Landroid/view/View;
+
+.field public d:I
+
+.field public e:I
+
+.field public f:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(Lbeb;B)V
-    .locals 0
+.method public constructor <init>(Lorg/telegram/ui/LaunchActivity;)V
+    .locals 1
 
     .line 1
-    iput-byte p2, p0, Lydb;->a:B
+    invoke-direct {p0, p1}, Landroid/view/ViewGroup;-><init>(Landroid/content/Context;)V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lydb;->b:Lbeb;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Landroid/graphics/Rect;
 
+    .line 5
     .line 6
+    invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
+
     .line 7
     .line 8
+    .line 9
+    iput-object v0, p0, Lydb;->b:Landroid/graphics/Rect;
+
+    .line 10
+    .line 11
+    iput-object p1, p0, Lydb;->a:Lorg/telegram/ui/LaunchActivity;
+
+    .line 12
+    .line 13
+    const/4 p1, 0x0
+
+    .line 14
+    invoke-virtual {p0, p1}, Landroid/view/View;->setWillNotDraw(Z)V
+
+    .line 15
+    .line 16
+    .line 17
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 4
+.method public final a(Landroid/view/View;Landroid/graphics/Rect;)V
+    .locals 1
 
     .line 1
-    iget-byte p1, p0, Lydb;->a:B
+    iget-object v0, p0, Lydb;->c:Landroid/view/View;
 
     .line 2
     .line 3
-    const/4 v0, 0x1
+    if-eqz v0, :cond_0
 
     .line 4
-    iget-object p0, p0, Lydb;->b:Lbeb;
-
     .line 5
-    .line 6
-    packed-switch p1, :pswitch_data_0
+    if-eq v0, p1, :cond_0
 
+    .line 6
     .line 7
+    invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+
     .line 8
     .line 9
-    new-instance p1, Lyp0;
-
     .line 10
-    .line 11
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getUserConfig()Le7c;
+    :cond_0
+    iput-object p1, p0, Lydb;->c:Landroid/view/View;
 
+    .line 11
     .line 12
+    iget-object v0, p0, Lydb;->b:Landroid/graphics/Rect;
+
     .line 13
     .line 14
-    move-result-object v1
+    if-eqz p2, :cond_1
 
     .line 15
-    invoke-virtual {v1}, Le7c;->e()J
-
     .line 16
+    invoke-virtual {v0, p2}, Landroid/graphics/Rect;->set(Landroid/graphics/Rect;)V
+
     .line 17
     .line 18
-    move-result-wide v1
-
     .line 19
-    invoke-direct {p1, v0, v1, v2}, Lyp0;-><init>(IJ)V
+    goto :goto_0
 
     .line 20
+    :cond_1
+    invoke-virtual {v0}, Landroid/graphics/Rect;->setEmpty()V
+
     .line 21
     .line 22
-    invoke-virtual {p0, p1}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
-
     .line 23
+    :goto_0
+    if-eqz p1, :cond_2
+
     .line 24
     .line 25
-    return-void
+    invoke-virtual {p1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     .line 26
-    :pswitch_0
-    iget-object p1, p0, Lbeb;->o0:La21;
-
     .line 27
     .line 28
-    if-eqz p1, :cond_0
+    move-result-object p2
 
     .line 29
+    if-eq p2, p0, :cond_2
+
     .line 30
-    iget-boolean v1, p1, La21;->R:Z
-
     .line 31
-    .line 32
-    if-nez v1, :cond_0
+    invoke-static {p1}, Lgm;->F2(Landroid/view/View;)V
 
+    .line 32
     .line 33
     .line 34
-    invoke-virtual {p1, v0}, La21;->setLoading(Z)V
+    invoke-virtual {p0, p1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
     .line 35
     .line 36
     .line 37
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getCurrentAccount()I
+    :cond_2
+    invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
 
     .line 38
     .line 39
     .line 40
-    move-result v1
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
     .line 41
-    new-instance v2, Lbc2;
-
     .line 42
     .line 43
-    const/16 v3, 0xf
+    return-void
+.end method
 
+.method public final onDraw(Landroid/graphics/Canvas;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lydb;->c:Landroid/view/View;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    iget-boolean p0, p0, Lydb;->f:Z
+
+    .line 6
+    .line 7
+    if-eqz p0, :cond_0
+
+    .line 8
+    .line 9
+    const/high16 p0, -0x1000000
+
+    .line 10
+    .line 11
+    invoke-virtual {p1, p0}, Landroid/graphics/Canvas;->drawColor(I)V
+
+    .line 12
+    .line 13
+    .line 14
+    :cond_0
+    return-void
+.end method
+
+.method public final onLayout(ZIIII)V
+    .locals 1
+
+    .line 1
+    iget-object p1, p0, Lydb;->c:Landroid/view/View;
+
+    .line 2
+    .line 3
+    if-nez p1, :cond_0
+
+    .line 4
+    .line 5
+    return-void
+
+    .line 6
+    :cond_0
+    iget-boolean p1, p0, Lydb;->f:Z
+
+    .line 7
+    .line 8
+    if-nez p1, :cond_1
+
+    .line 9
+    .line 10
+    iget-object p1, p0, Lydb;->b:Landroid/graphics/Rect;
+
+    .line 11
+    .line 12
+    invoke-virtual {p1}, Landroid/graphics/Rect;->isEmpty()Z
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
+
+    .line 16
+    if-nez v0, :cond_1
+
+    .line 17
+    .line 18
+    iget-object p0, p0, Lydb;->c:Landroid/view/View;
+
+    .line 19
+    .line 20
+    iget p2, p1, Landroid/graphics/Rect;->left:I
+
+    .line 21
+    .line 22
+    iget p3, p1, Landroid/graphics/Rect;->top:I
+
+    .line 23
+    .line 24
+    iget p4, p1, Landroid/graphics/Rect;->right:I
+
+    .line 25
+    .line 26
+    iget p1, p1, Landroid/graphics/Rect;->bottom:I
+
+    .line 27
+    .line 28
+    invoke-virtual {p0, p2, p3, p4, p1}, Landroid/view/View;->layout(IIII)V
+
+    .line 29
+    .line 30
+    .line 31
+    return-void
+
+    .line 32
+    :cond_1
+    iget-object p0, p0, Lydb;->c:Landroid/view/View;
+
+    .line 33
+    .line 34
+    sub-int/2addr p4, p2
+
+    .line 35
+    sub-int/2addr p5, p3
+
+    .line 36
+    const/4 p1, 0x0
+
+    .line 37
+    invoke-virtual {p0, p1, p1, p4, p5}, Landroid/view/View;->layout(IIII)V
+
+    .line 38
+    .line 39
+    .line 40
+    return-void
+.end method
+
+.method public final onMeasure(II)V
+    .locals 4
+
+    .line 1
+    invoke-static {p1}, Landroid/view/View$MeasureSpec;->getSize(I)I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p1
+
+    .line 5
+    invoke-static {p2}, Landroid/view/View$MeasureSpec;->getSize(I)I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result p2
+
+    .line 9
+    iget-object v0, p0, Lydb;->a:Lorg/telegram/ui/LaunchActivity;
+
+    .line 10
+    .line 11
+    invoke-static {v0}, Lgm;->K1(Landroid/app/Activity;)Z
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v0
+
+    .line 15
+    const/4 v1, 0x0
+
+    .line 16
+    const/4 v2, 0x1
+
+    .line 17
+    if-nez v0, :cond_0
+
+    .line 18
+    .line 19
+    iput p1, p0, Lydb;->d:I
+
+    .line 20
+    .line 21
+    iput p2, p0, Lydb;->e:I
+
+    .line 22
+    .line 23
+    goto :goto_0
+
+    .line 24
+    :cond_0
+    iget v0, p0, Lydb;->d:I
+
+    .line 25
+    .line 26
+    if-lt p1, v0, :cond_1
+
+    .line 27
+    .line 28
+    iget v0, p0, Lydb;->e:I
+
+    .line 29
+    .line 30
+    if-lt p2, v0, :cond_1
+
+    .line 31
+    .line 32
+    :goto_0
+    move v0, v1
+
+    .line 33
+    goto :goto_1
+
+    .line 34
+    :cond_1
+    move v0, v2
+
+    .line 35
+    :goto_1
+    iput-boolean v0, p0, Lydb;->f:Z
+
+    .line 36
+    .line 37
+    invoke-virtual {p0, p1, p2}, Landroid/view/View;->setMeasuredDimension(II)V
+
+    .line 38
+    .line 39
+    .line 40
+    iget-object v0, p0, Lydb;->c:Landroid/view/View;
+
+    .line 41
+    .line 42
+    if-eqz v0, :cond_6
+
+    .line 43
     .line 44
-    .line 45
-    invoke-direct {v2, p1, p0, v3}, Lbc2;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    iget-boolean v0, p0, Lydb;->f:Z
 
+    .line 45
     .line 46
+    iget-object v3, p0, Lydb;->b:Landroid/graphics/Rect;
+
     .line 47
     .line 48
-    new-instance p0, Lorg/telegram/tgnet/TLRPC$TL_payments_getStarsRevenueStats;
+    if-nez v0, :cond_2
 
     .line 49
     .line 50
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_payments_getStarsRevenueStats;-><init>()V
+    invoke-virtual {v3}, Landroid/graphics/Rect;->isEmpty()Z
 
     .line 51
     .line 52
     .line 53
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$TL_payments_getStarsRevenueStats;->ton:Z
+    move-result v0
 
     .line 54
-    .line 55
-    new-instance p1, Lorg/telegram/tgnet/TLRPC$TL_inputPeerSelf;
+    if-eqz v0, :cond_3
 
+    .line 55
     .line 56
+    :cond_2
+    move v1, v2
+
     .line 57
-    invoke-direct {p1}, Lorg/telegram/tgnet/TLRPC$TL_inputPeerSelf;-><init>()V
+    :cond_3
+    iget-object p0, p0, Lydb;->c:Landroid/view/View;
 
     .line 58
     .line 59
+    if-nez v1, :cond_4
+
     .line 60
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$TL_payments_getStarsRevenueStats;->peer:Lorg/telegram/tgnet/TLRPC$InputPeer;
-
     .line 61
-    .line 62
-    invoke-static {v1}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
+    invoke-virtual {v3}, Landroid/graphics/Rect;->width()I
 
+    .line 62
     .line 63
     .line 64
+    move-result p1
+
     .line 65
-    move-result-object p1
+    :cond_4
+    const/high16 v0, 0x40000000    # 2.0f
 
     .line 66
-    new-instance v0, Ltx4;
-
     .line 67
+    invoke-static {p1, v0}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
     .line 68
-    const/4 v1, 0x0
-
     .line 69
-    invoke-direct {v0, v2, v1}, Ltx4;-><init>(Ljava/lang/Object;B)V
-
     .line 70
-    .line 71
-    .line 72
-    invoke-virtual {p1, p0, v0}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/RequestDelegate;)I
+    move-result p1
 
+    .line 71
+    if-nez v1, :cond_5
+
+    .line 72
     .line 73
+    invoke-virtual {v3}, Landroid/graphics/Rect;->height()I
+
     .line 74
     .line 75
-    :cond_0
-    return-void
-
     .line 76
-    nop
+    move-result p2
 
     .line 77
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    :cond_5
+    invoke-static {p2, v0}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    .line 78
+    .line 79
+    .line 80
+    move-result p2
+
+    .line 81
+    invoke-virtual {p0, p1, p2}, Landroid/view/View;->measure(II)V
+
+    .line 82
+    .line 83
+    .line 84
+    :cond_6
+    return-void
 .end method

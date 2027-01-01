@@ -1,97 +1,116 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.Rect;
-import android.graphics.drawable.Drawable;
-import android.graphics.drawable.NinePatchDrawable;
-import org.telegram.messenger.ImageReceiver;
+import android.graphics.Paint;
+import android.graphics.Path;
+import java.util.ArrayList;
+import org.telegram.messenger.web.R;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
 public abstract class om3 {
-
     /* renamed from: a */
-    public static final Rect f49531a = new Rect();
-
-    /* renamed from: a */
-    public static void m17838a(Canvas canvas, Drawable drawable, float f, float f2, float f3) {
-        float m16655O = f - AbstractC1097nl.m16655O(36.0f);
-        float m16655O2 = f2 - AbstractC1097nl.m16655O(36.0f);
-        float m16655O3 = f3 / AbstractC1097nl.m16655O(72.0f);
-        m17841d(drawable, AbstractC1097nl.m16655O(9.66f) + m16655O, AbstractC1097nl.m16655O(4.66f) + m16655O2, 53);
-        canvas.save();
-        canvas.scale(m16655O3, m16655O3, f, f2);
-        drawable.draw(canvas);
-        canvas.restore();
+    public static cdb m18710a(int i) {
+        try {
+            cdb cdbVar = new cdb();
+            vcb vcbVar = new vcb(256.0f, 256.0f, 204.8f);
+            cdbVar.f8182a.add(vcbVar);
+            cdbVar.f8183b.put(vcbVar, new Paint(1));
+            cdbVar.f8185d = 512;
+            cdbVar.f8186e = 512;
+            cdbVar.m3392d(0.65f, i, null);
+            return cdbVar;
+        } catch (Exception e) {
+            u94.m28732g(e);
+            return null;
+        }
     }
 
     /* renamed from: b */
-    public static void m17839b(Canvas canvas, Drawable drawable, float f) {
-        if (drawable == null || f == 0.0f) {
-            return;
-        }
-        if (f == 1.0f) {
-            drawable.draw(canvas);
-            return;
-        }
-        canvas.save();
-        canvas.scale(f, f, drawable.getBounds().exactCenterX(), drawable.getBounds().exactCenterY());
-        drawable.draw(canvas);
-        canvas.restore();
+    public static cdb m18711b(int i) {
+        Path path = new Path();
+        path.addRect(0.0f, 0.0f, 512.0f, 512.0f, Path.Direction.CW);
+        path.close();
+        cdb cdbVar = new cdb();
+        cdbVar.f8182a.add(path);
+        cdbVar.f8183b.put(path, new Paint(1));
+        cdbVar.f8185d = 512;
+        cdbVar.f8186e = 512;
+        cdbVar.m3392d(1.0f, i, null);
+        return cdbVar;
     }
 
     /* renamed from: c */
-    public static void m17840c(Rect rect, float f, float f2, int i, int i2, int i3) {
-        int i4 = i3 & 7;
-        int round = i4 != 3 ? i4 != 5 ? Math.round(f - (i / 2.0f)) : Math.round(f - i) : Math.round(f);
-        int i5 = i3 & zk7.f90814v1;
-        int round2 = i5 != 48 ? i5 != 80 ? Math.round(f2 - (i2 / 2.0f)) : Math.round(f2 - i2) : Math.round(f2);
-        rect.set(round, round2, i + round, i2 + round2);
+    public static cdb m18712c(float f, int i) {
+        cdb m4805g = ddb.m4805g(R.raw.map_placeholder, -65536);
+        if (m4805g != null) {
+            m4805g.m3392d(f, i, null);
+        }
+        return m4805g;
     }
 
     /* renamed from: d */
-    public static void m17841d(Drawable drawable, float f, float f2, int i) {
-        if (drawable == null) {
-            return;
+    public static cdb m18713d(ArrayList arrayList, int i, float f, boolean z) {
+        int size = arrayList.size();
+        int i2 = 512;
+        TLRPC.TL_photoPathSize tL_photoPathSize = null;
+        int i3 = 512;
+        for (int i4 = 0; i4 < size; i4++) {
+            TLRPC.PhotoSize photoSize = (TLRPC.PhotoSize) arrayList.get(i4);
+            if (photoSize instanceof TLRPC.TL_photoPathSize) {
+                tL_photoPathSize = (TLRPC.TL_photoPathSize) photoSize;
+            } else if ((photoSize instanceof TLRPC.TL_photoSize) && z) {
+                i2 = photoSize.f52127w;
+                i3 = photoSize.f52126h;
+            }
         }
-        m17842e(drawable, f, f2, drawable.getIntrinsicWidth(), drawable.getIntrinsicHeight(), i);
+        if (tL_photoPathSize == null || i2 == 0 || i3 == 0) {
+            return null;
+        }
+        cdb m4807i = ddb.m4807i(i2, i3, tL_photoPathSize.svgPath);
+        if (m4807i != null) {
+            m4807i.m3392d(f, i, null);
+        }
+        return m4807i;
     }
 
     /* renamed from: e */
-    public static void m17842e(Drawable drawable, float f, float f2, int i, int i2, int i3) {
-        if (drawable != null) {
-            Rect rect = f49531a;
-            m17840c(rect, f, f2, i, i2, i3);
-            drawable.setBounds(rect);
-        }
+    public static cdb m18714e(TLRPC.Document document, int i, float f) {
+        return m18715f(document, i, f, null);
     }
 
     /* renamed from: f */
-    public static void m17843f(ImageReceiver imageReceiver, float f, float f2, int i, int i2) {
-        if (imageReceiver != null) {
-            Rect rect = f49531a;
-            m17840c(rect, f, f2, i, i2, 17);
-            imageReceiver.m17983j0(rect);
+    public static cdb m18715f(TLRPC.Document document, int i, float f, s7e s7eVar) {
+        int i2;
+        int i3;
+        if (document == null) {
+            return null;
         }
-    }
-
-    /* renamed from: g */
-    public static void m17844g(Drawable drawable, int i, int i2, int i3, int i4) {
-        Rect rect = f49531a;
-        if (drawable.getPadding(rect)) {
-            drawable.setBounds(i - rect.left, i2 - rect.top, i3 + rect.right, i4 + rect.bottom);
-        } else {
-            drawable.setBounds(i, i2, i3, i4);
+        int size = document.thumbs.size();
+        for (int i4 = 0; i4 < size; i4++) {
+            TLRPC.PhotoSize photoSize = document.thumbs.get(i4);
+            if (photoSize instanceof TLRPC.TL_photoPathSize) {
+                int size2 = document.attributes.size();
+                for (int i5 = 0; i5 < size2; i5++) {
+                    TLRPC.DocumentAttribute documentAttribute = document.attributes.get(i5);
+                    if ((documentAttribute instanceof TLRPC.TL_documentAttributeImageSize) || (documentAttribute instanceof TLRPC.TL_documentAttributeVideo)) {
+                        i2 = documentAttribute.f52120w;
+                        i3 = documentAttribute.f52119h;
+                        break;
+                    }
+                }
+                i2 = 512;
+                i3 = 512;
+                if (i2 == 0 || i3 == 0) {
+                    return null;
+                }
+                cdb m4807i = ddb.m4807i((int) (i2 * 1.0f), (int) (i3 * 1.0f), ((TLRPC.TL_photoPathSize) photoSize).svgPath);
+                if (m4807i != null) {
+                    m4807i.m3392d(f, i, s7eVar);
+                }
+                return m4807i;
+            }
         }
-    }
-
-    /* renamed from: h */
-    public static void m17845h(NinePatchDrawable ninePatchDrawable, Rect rect) {
-        Rect rect2 = f49531a;
-        if (ninePatchDrawable.getPadding(rect2)) {
-            ninePatchDrawable.setBounds(rect.left - rect2.left, rect.top - rect2.top, rect.right + rect2.right, rect.bottom + rect2.bottom);
-        } else {
-            ninePatchDrawable.setBounds(rect);
-        }
+        return null;
     }
 }

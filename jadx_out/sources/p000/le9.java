@@ -1,92 +1,63 @@
 package p000;
 
-import android.view.View;
+import android.content.Intent;
+import java.util.ArrayList;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final /* synthetic */ class le9 implements Runnable {
+public final class le9 implements j02 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f39175a;
+    public final /* synthetic */ ny1 f40414a;
 
     /* renamed from: b */
-    public final /* synthetic */ of9 f39176b;
+    public final /* synthetic */ te9 f40415b;
 
-    /* renamed from: c */
-    public final /* synthetic */ sh0 f39177c;
-
-    /* renamed from: d */
-    public final /* synthetic */ int f39178d;
-
-    public /* synthetic */ le9(of9 of9Var, sh0 sh0Var, int i, byte b) {
-        this.f39175a = b;
-        this.f39176b = of9Var;
-        this.f39177c = sh0Var;
-        this.f39178d = i;
+    public le9(te9 te9Var, ny1 ny1Var) {
+        this.f40415b = te9Var;
+        this.f40414a = ny1Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        View m26376J1;
-        byte b = this.f39175a;
-        int i = this.f39178d;
-        sh0 sh0Var = this.f39177c;
-        of9 of9Var = this.f39176b;
-        switch (b) {
-            case 0:
-                m26376J1 = sh0Var != null ? of9Var.m26376J1(sh0Var) : null;
-                if (m26376J1 instanceof kj9) {
-                    kj9 kj9Var = (kj9) m26376J1;
-                    kj9Var.m14160A();
-                    kj9Var.getEditText().setSelection(Math.min(i, kj9Var.getEditText().length()));
-                    break;
-                }
-                break;
-            case 1:
-                m26376J1 = sh0Var != null ? of9Var.m26376J1(sh0Var) : null;
-                if (m26376J1 instanceof kj9) {
-                    kj9 kj9Var2 = (kj9) m26376J1;
-                    kj9Var2.m14160A();
-                    kj9Var2.getEditText().setSelection(Math.min(i, kj9Var2.getEditText().length()));
-                    break;
-                }
-                break;
-            case 2:
-                View m26376J12 = of9Var.m26376J1(sh0Var);
-                if (m26376J12 instanceof kj9) {
-                    kj9 kj9Var3 = (kj9) m26376J12;
-                    kj9Var3.m14160A();
-                    kj9Var3.getEditText().setSelection(Math.max(0, Math.min(i, kj9Var3.getEditText().length())));
-                    break;
-                }
-                break;
-            case 3:
-                View m26376J13 = of9Var.m26376J1(sh0Var);
-                if (m26376J13 instanceof kj9) {
-                    kj9 kj9Var4 = (kj9) m26376J13;
-                    kj9Var4.m14160A();
-                    kj9Var4.getEditText().setSelection(Math.max(0, Math.min(i, kj9Var4.getEditText().length())));
-                    break;
-                }
-                break;
-            case 4:
-                View m26376J14 = of9Var.m26376J1(sh0Var);
-                if (m26376J14 instanceof kj9) {
-                    kj9 kj9Var5 = (kj9) m26376J14;
-                    kj9Var5.m14160A();
-                    kj9Var5.getEditText().setSelection(Math.max(0, Math.min(i, kj9Var5.getEditText().length())));
-                    break;
-                }
-                break;
-            default:
-                View m26376J15 = of9Var.m26376J1(sh0Var);
-                if (m26376J15 instanceof kj9) {
-                    kj9 kj9Var6 = (kj9) m26376J15;
-                    kj9Var6.m14160A();
-                    kj9Var6.getEditText().setSelection(Math.max(0, Math.min(i, kj9Var6.getEditText().length())));
-                    break;
-                }
-                break;
+    @Override // p000.j02
+    /* renamed from: F */
+    public final void mo1951F() {
+        try {
+            Intent intent = new Intent("android.intent.action.GET_CONTENT");
+            intent.setType("*/*");
+            this.f40415b.startActivityForResult(intent, 21);
+        } catch (Exception e) {
+            u94.m28732g(e);
         }
+    }
+
+    @Override // p000.j02
+    /* renamed from: m */
+    public final void mo1953m(ArrayList arrayList, String str, ArrayList arrayList2, ArrayList arrayList3, boolean z, int i, long j, boolean z2, long j2) {
+        boolean isEmpty = arrayList.isEmpty();
+        te9 te9Var = this.f40415b;
+        if (!isEmpty) {
+            te9Var.f72071T.m13258g2((String) arrayList.get(0));
+        } else if (!arrayList3.isEmpty()) {
+            jg9 jg9Var = te9Var.f72071T;
+            h27 h27Var = (h27) arrayList3.get(0);
+            jg9Var.getClass();
+            if (h27Var != null && h27Var.m9806I0() != null) {
+                TLRPC.Document m9806I0 = h27Var.m9806I0();
+                TLRPC.Message message = h27Var.f25345k;
+                jg9Var.m13262h2(m9806I0, message != null ? message.attachPath : null);
+            }
+        }
+        this.f40414a.m18125V(true);
+    }
+
+    @Override // p000.j02
+    /* renamed from: Z */
+    public final void mo1952Z() {
+    }
+
+    @Override // p000.j02
+    /* renamed from: o */
+    public final void mo1954o(ArrayList arrayList, boolean z, int i, long j) {
     }
 }

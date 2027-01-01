@@ -1,24 +1,48 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.messenger.camera.CameraController;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class o7b implements cg4 {
+public final /* synthetic */ class o7b implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ g8b f48115a;
+    public final /* synthetic */ byte f49690a;
 
-    public o7b(g8b g8bVar) {
-        this.f48115a = g8bVar;
+    /* renamed from: b */
+    public final /* synthetic */ q7b f49691b;
+
+    public /* synthetic */ o7b(q7b q7bVar, byte b) {
+        this.f49690a = b;
+        this.f49691b = q7bVar;
     }
 
-    @Override // p000.cg4
-    public final void setInvert(float f) {
-        g8b g8bVar = this.f48115a;
-        AbstractC1097nl.m16774l3(g8bVar.f20960n, f > 0.5f);
-        AbstractC1097nl.m16789o3(g8bVar.f20960n, f > 0.5f);
-    }
-
-    @Override // p000.cg4
-    public final void invalidate() {
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f49690a;
+        q7b q7bVar = this.f49691b;
+        switch (b) {
+            case 0:
+                r8b r8bVar = q7bVar.f62185a;
+                s91 s91Var = r8bVar.f65027G0;
+                if (s91Var != null) {
+                    s91Var.m26800d(false);
+                }
+                if (r8bVar.f65074U1 && r8bVar.f65077V1 && r8bVar.f65024F0 != null) {
+                    r8bVar.m25451j0(false);
+                    CameraController.getInstance().stopVideoRecording(r8bVar.f65024F0.getCameraSessionRecording(), false, false);
+                    break;
+                }
+                break;
+            case 1:
+                q7bVar.f62185a.m25416J(1, true);
+                break;
+            case 2:
+                q7bVar.f62185a.m25416J(1, true);
+                break;
+            default:
+                q7bVar.f62185a.m25416J(1, true);
+                break;
+        }
     }
 }

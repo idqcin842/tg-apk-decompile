@@ -1,274 +1,389 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
-import android.animation.ValueAnimator;
-import android.graphics.RectF;
-import android.view.animation.LinearInterpolator;
-import android.widget.FrameLayout;
-import android.widget.ImageView;
-import android.widget.TextView;
-import org.telegram.messenger.MediaController;
-import org.telegram.p006ui.Components.C1259r;
-import org.telegram.p006ui.Components.NumberTextView;
-import org.telegram.p006ui.NotificationsCustomSettingsActivity;
+import android.media.MediaCrypto;
+import android.media.MediaCryptoException;
+import android.media.MediaDrm;
+import android.os.Build;
+import android.text.TextUtils;
+import java.nio.ByteBuffer;
+import java.nio.ByteOrder;
+import java.nio.charset.Charset;
+import java.nio.charset.StandardCharsets;
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Map;
+import java.util.UUID;
+import org.json.JSONArray;
+import org.json.JSONException;
+import org.json.JSONObject;
+import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class cp4 extends AnimatorListenerAdapter {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class cp4 implements q24 {
+
+    /* renamed from: d */
+    public static final ui4 f9545d = new ui4((byte) 5);
 
     /* renamed from: a */
-    public final /* synthetic */ byte f9871a;
+    public final UUID f9546a;
 
     /* renamed from: b */
-    public final /* synthetic */ Object f9872b;
+    public final MediaDrm f9547b;
 
-    public cp4(rq5 rq5Var, RectF rectF) {
-        this.f9871a = (byte) 11;
-        this.f9872b = rq5Var;
-    }
+    /* renamed from: c */
+    public int f9548c;
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationCancel(Animator animator) {
-        switch (this.f9871a) {
-            case 19:
-                ((hc6) this.f9872b).f26625s = null;
-                break;
-            default:
-                super.onAnimationCancel(animator);
-                break;
+    public cp4(UUID uuid) {
+        uuid.getClass();
+        UUID uuid2 = e31.f14177c;
+        fhh.m7045e("Use C.CLEARKEY_UUID instead", !uuid2.equals(uuid));
+        this.f9546a = uuid;
+        MediaDrm mediaDrm = new MediaDrm((Build.VERSION.SDK_INT >= 27 || !uuid.equals(e31.f14178d)) ? uuid : uuid2);
+        this.f9547b = mediaDrm;
+        this.f9548c = 1;
+        if (e31.f14179e.equals(uuid)) {
+            HashSet hashSet = zq6.f94080a;
+            if ("ASUS_Z00AD".equals(Build.MODEL)) {
+                mediaDrm.setPropertyString("securityLevel", "L3");
+            }
         }
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        byte b = this.f9871a;
-        byte b2 = 0;
-        Object obj = this.f9872b;
-        switch (b) {
-            case 0:
-                mp4 mp4Var = (mp4) ((gj0) obj).f22927c;
-                mp4Var.f43038G.setVisibility(8);
-                mp4Var.f43061d.setVisibility(8);
-                break;
-            case 1:
-                ((fs4) obj).f19538b.f31132r1.setVisibility(8);
-                break;
-            case 2:
-                w55 w55Var = ((a55) obj).f388p;
-                w55 w55Var2 = w55.f79423o5;
-                w55Var.m29299M0();
-                w55Var.f40346b.invalidate();
-                w55Var.f79448F1.invalidate();
-                if (w55Var.f79561h2) {
-                    w55Var.f79561h2 = false;
-                    w55Var.m29329y0(true);
-                    break;
+    @Override // p000.q24
+    /* renamed from: A */
+    public final boolean mo4023A(String str, byte[] bArr) {
+        MediaCrypto mediaCrypto;
+        boolean equals;
+        int i = Build.VERSION.SDK_INT;
+        UUID uuid = this.f9546a;
+        if (i >= 31) {
+            boolean equals2 = uuid.equals(e31.f14179e);
+            MediaDrm mediaDrm = this.f9547b;
+            if (equals2) {
+                if (i < 37) {
+                    String propertyString = mediaDrm.getPropertyString("version");
+                    if (propertyString.startsWith("v5.") || propertyString.startsWith("14.") || propertyString.startsWith("15.") || propertyString.startsWith("16.0")) {
+                        equals = false;
+                    }
                 }
-                break;
-            case 3:
-                super.onAnimationEnd(animator);
-                m55 m55Var = (m55) obj;
-                m55Var.f41210G = null;
-                w55 w55Var3 = m55Var.f41215L;
-                w55Var3.f79448F1.invalidate();
-                w55Var3.f79490P3.invalidate();
-                w55Var3.f40346b.invalidate();
-                w55Var3.m29278A1();
-                m55Var.f41211H.clear();
-                m55Var.f41212I.clear();
-                break;
-            case 4:
-                x65 x65Var = ((t65) obj).f69519t0;
-                if (x65Var.f82737x0.getParent() != null) {
-                    x65Var.f82702a.removeView(x65Var.f82737x0);
-                    break;
-                }
-                break;
-            case 5:
-                m75 m75Var = (m75) obj;
-                m75Var.f41408s = null;
-                m75Var.f41407r = 1.0f;
-                m75Var.m15330a();
-                m75Var.m15333d();
-                break;
-            case 6:
-                ((n95) obj).f44950H = null;
-                break;
-            case 7:
-                xc5 xc5Var = (xc5) obj;
-                xc5Var.f83280A0 = 1.0f;
-                xc5Var.invalidate();
-                break;
-            case 8:
-                nm5 nm5Var = (nm5) obj;
-                nm5Var.f46242a.getPainting().m1916c(null, nm5Var.f46242a.getCurrentColor(), true, null);
-                nm5Var.f46259r = null;
-                break;
-            case 9:
-                C1259r c1259r = (C1259r) obj;
-                if (animator == c1259r.f52393c0) {
-                    c1259r.m19295m();
-                    c1259r.setVisibility(4);
-                    break;
-                }
-                break;
-            case 10:
-                po5 po5Var = (po5) obj;
-                po5Var.f57621a = null;
-                po5Var.f57622b = false;
-                break;
-            case 11:
-                rq5 rq5Var = (rq5) obj;
-                nq5 nq5Var = rq5Var.f64193E;
-                if (nq5Var != null) {
-                    nq5Var.setProgress(1.0f);
-                    rq5Var.f64193E.invalidate();
-                }
-                rq5Var.m23816y(1.0f);
-                rq5Var.f64196F0 = null;
-                break;
-            case 12:
-                z72 z72Var = (z72) obj;
-                ((ms5) z72Var.f89253e).f43298w1 = false;
-                TextView[] textViewArr = (TextView[]) z72Var.f89250b;
-                TextView textView = textViewArr[0];
-                textViewArr[0] = textViewArr[1];
-                textViewArr[1] = textView;
-                break;
-            case 13:
-                ys5 ys5Var = (ys5) obj;
-                if (!ys5Var.f88177f) {
-                    ys5Var.f88174c.setVisibility(8);
-                    break;
-                }
-                break;
-            case 14:
-                super.onAnimationEnd(animator);
-                yu5 yu5Var = (yu5) obj;
-                ImageView imageView = yu5Var.f88301c;
-                yu5Var.f88301c = yu5Var.f88302d;
-                yu5Var.f88302d = imageView;
-                imageView.bringToFront();
-                yu5Var.f88302d.setVisibility(8);
-                yu5Var.f88305h = null;
-                break;
-            case 15:
-                ((vy5) obj).f78383h.setVisibility(8);
-                break;
-            case 16:
-                ba4 ba4Var = (ba4) obj;
-                FrameLayout frameLayout = ba4Var.f5147b;
-                x41 x41Var = (x41) ba4Var.f5148c;
-                if (x41Var.getParent() != null) {
-                    frameLayout.removeView(x41Var);
-                }
-                frameLayout.getViewTreeObserver().removeOnPreDrawListener((ViewTreeObserverOnPreDrawListenerC0276eb) ba4Var.f5149d);
-                break;
-            case 17:
-                m56 m56Var = (m56) obj;
-                r56 r56Var = m56Var.f41223L;
-                if (r56Var != null && m56Var.f41221J == r56Var.f62249a) {
-                    ValueAnimator ofFloat = ValueAnimator.ofFloat(0.0f, 1.0f);
-                    m56Var.f41222K = ofFloat;
-                    ofFloat.addUpdateListener(new i56(this, b2));
-                    m56Var.f41222K.setStartDelay(3000L);
-                    m56Var.f41222K.setDuration(550L);
-                    m56Var.f41222K.setInterpolator(new LinearInterpolator());
-                    m56Var.f41222K.start();
-                    break;
-                }
-                break;
-            case 18:
-                y86 y86Var = (y86) obj;
-                y86Var.f86317E = false;
-                y86Var.m31376y0();
-                break;
-            case 19:
-                hc6 hc6Var = (hc6) obj;
-                if (hc6Var.f26625s != null && hc6Var.f26623n != null) {
-                    hc6Var.f26624r.setVisibility(4);
-                    hc6Var.f26625s = null;
-                    break;
-                }
-                break;
-            case 20:
-                obc obcVar = ((MediaController) obj).f50080j0;
-                if (obcVar != null) {
-                    obcVar.mo17404f0();
-                    break;
-                }
-                break;
-            case 21:
-                try {
-                    ((obc) obj).m17410l0();
-                    break;
-                } catch (Exception e) {
-                    f84.m7252g(e);
-                    return;
-                }
-            case 22:
-                s17 s17Var = (s17) obj;
-                s17Var.f65168d0.f85587h = null;
-                s17Var.m24061e(s17Var.f65157T, s17Var.f65156S);
-                break;
-            case 23:
-                ((f37) obj).f17230U.setVisibility(8);
-                break;
-            case 24:
-                hm7 hm7Var = (hm7) obj;
-                hm7Var.f27577f = 1.0f;
-                hm7Var.invalidate();
-                break;
-            case 25:
-                NotificationsCustomSettingsActivity notificationsCustomSettingsActivity = (NotificationsCustomSettingsActivity) obj;
-                if (animator.equals(notificationsCustomSettingsActivity.f52713e)) {
-                    notificationsCustomSettingsActivity.f52713e = null;
-                    break;
-                }
-                break;
-            case 26:
-                NumberTextView numberTextView = (NumberTextView) obj;
-                numberTextView.f51848d = null;
-                numberTextView.f51846b.clear();
-                break;
-            case 27:
-                bt7 bt7Var = (bt7) obj;
-                if (animator == bt7Var.f6705r) {
-                    bt7Var.f6702f = bt7Var.f6703h;
-                    bt7Var.f6703h = -1;
-                    bt7Var.f6705r = null;
-                    break;
-                }
-                break;
-            case 28:
-                super.onAnimationEnd(animator);
-                ou7 ou7Var = (ou7) obj;
-                ImageView imageView2 = ou7Var.f55355c;
-                ou7Var.f55355c = ou7Var.f55356d;
-                ou7Var.f55356d = imageView2;
-                imageView2.bringToFront();
-                ou7Var.f55356d.setVisibility(8);
-                ou7Var.f55359h = null;
-                break;
-            default:
-                vw7 vw7Var = (vw7) obj;
-                vw7Var.f78207T = null;
-                vw7Var.f78228r.setText("");
-                qw7 qw7Var = vw7Var.f78229s;
-                int i = qw7.f61300n;
-                qw7Var.m22961b(false);
-                vw7Var.setVisibility(8);
-                vw7Var.f78214b0 = 0.0f;
-                vw7Var.mo28644h(0.0f);
-                vw7Var.setAlpha(0.0f);
-                vw7Var.mo28646j();
-                break;
+                equals = true;
+            } else {
+                equals = uuid.equals(e31.f14178d);
+            }
+            if (equals) {
+                return AbstractC1516rz.m26448s(mediaDrm, str, mediaDrm.getSecurityLevel(bArr));
+            }
+        }
+        MediaCrypto mediaCrypto2 = null;
+        try {
+            try {
+                mediaCrypto = new MediaCrypto((i >= 27 || !Objects.equals(uuid, e31.f14178d)) ? uuid : e31.f14177c, bArr);
+            } catch (Throwable th) {
+                th = th;
+            }
+        } catch (MediaCryptoException unused) {
+        }
+        try {
+            boolean requiresSecureDecoderComponent = mediaCrypto.requiresSecureDecoderComponent(str);
+            mediaCrypto.release();
+            return requiresSecureDecoderComponent;
+        } catch (MediaCryptoException unused2) {
+            mediaCrypto2 = mediaCrypto;
+            boolean z = !uuid.equals(e31.f14178d);
+            if (mediaCrypto2 != null) {
+                mediaCrypto2.release();
+            }
+            return z;
+        } catch (Throwable th2) {
+            th = th2;
+            mediaCrypto2 = mediaCrypto;
+            if (mediaCrypto2 != null) {
+                mediaCrypto2.release();
+            }
+            throw th;
         }
     }
 
-    public /* synthetic */ cp4(Object obj, byte b) {
-        this.f9871a = b;
-        this.f9872b = obj;
+    @Override // p000.q24
+    /* renamed from: b */
+    public final Map mo4024b(byte[] bArr) {
+        return this.f9547b.queryKeyStatus(bArr);
+    }
+
+    @Override // p000.q24
+    /* renamed from: d */
+    public final p24 mo4025d() {
+        MediaDrm.ProvisionRequest provisionRequest = this.f9547b.getProvisionRequest();
+        return new p24(provisionRequest.getDefaultUrl(), provisionRequest.getData());
+    }
+
+    @Override // p000.q24
+    /* renamed from: e */
+    public final ap4 mo4026e(byte[] bArr) {
+        int i = Build.VERSION.SDK_INT;
+        UUID uuid = this.f9546a;
+        if (i < 27 && Objects.equals(uuid, e31.f14178d)) {
+            uuid = e31.f14177c;
+        }
+        return new ap4(uuid, bArr);
+    }
+
+    @Override // p000.q24
+    /* renamed from: g */
+    public final byte[] mo4027g() {
+        return this.f9547b.openSession();
+    }
+
+    @Override // p000.q24
+    /* renamed from: h */
+    public final void mo4028h(byte[] bArr, byte[] bArr2) {
+        this.f9547b.restoreKeys(bArr, bArr2);
+    }
+
+    @Override // p000.q24
+    /* renamed from: i */
+    public final void mo4029i(byte[] bArr) {
+        this.f9547b.closeSession(bArr);
+    }
+
+    @Override // p000.q24
+    /* renamed from: k */
+    public final byte[] mo4030k(byte[] bArr, byte[] bArr2) {
+        if (e31.f14178d.equals(this.f9546a) && Build.VERSION.SDK_INT < 27) {
+            try {
+                JSONObject jSONObject = new JSONObject(jwe.m13859t(bArr2));
+                StringBuilder sb = new StringBuilder("{\"keys\":[");
+                JSONArray jSONArray = jSONObject.getJSONArray("keys");
+                for (int i = 0; i < jSONArray.length(); i++) {
+                    if (i != 0) {
+                        sb.append(",");
+                    }
+                    JSONObject jSONObject2 = jSONArray.getJSONObject(i);
+                    sb.append("{\"k\":\"");
+                    sb.append(jSONObject2.getString("k").replace('-', '+').replace('_', '/'));
+                    sb.append("\",\"kid\":\"");
+                    sb.append(jSONObject2.getString("kid").replace('-', '+').replace('_', '/'));
+                    sb.append("\",\"kty\":\"");
+                    sb.append(jSONObject2.getString("kty"));
+                    sb.append("\"}");
+                }
+                sb.append("]}");
+                bArr2 = sb.toString().getBytes(StandardCharsets.UTF_8);
+            } catch (JSONException e) {
+                y0g.m32561e("ClearKeyUtil", "Failed to adjust response data: ".concat(jwe.m13859t(bArr2)), e);
+            }
+        }
+        return this.f9547b.provideKeyResponse(bArr, bArr2);
+    }
+
+    @Override // p000.q24
+    /* renamed from: l */
+    public final void mo4031l(final qz4 qz4Var) {
+        this.f9547b.setOnEventListener(new MediaDrm.OnEventListener(this) { // from class: bp4
+            @Override // android.media.MediaDrm.OnEventListener
+            public final void onEvent(MediaDrm mediaDrm, byte[] bArr, int i, int i2, byte[] bArr2) {
+                HandlerC0075az handlerC0075az = ((w63) qz4Var.f64265b).f80818Q;
+                handlerC0075az.getClass();
+                handlerC0075az.obtainMessage(i, bArr).sendToTarget();
+            }
+        });
+    }
+
+    @Override // p000.q24
+    /* renamed from: n */
+    public final void mo4032n(byte[] bArr) {
+        this.f9547b.provideProvisionResponse(bArr);
+    }
+
+    @Override // p000.q24
+    public final synchronized void release() {
+        int i = this.f9548c - 1;
+        this.f9548c = i;
+        if (i == 0) {
+            this.f9547b.release();
+        }
+    }
+
+    /* JADX WARN: Code restructure failed: missing block: B:40:0x01a0, code lost:
+    
+        if ("AFTT".equals(r5) == false) goto L74;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:42:0x01a6, code lost:
+    
+        if (r5 == null) goto L74;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:67:0x0237, code lost:
+    
+        if (p003j$.util.Objects.equals(r3, "aidl-1") == false) goto L103;
+     */
+    /* JADX WARN: Removed duplicated region for block: B:73:0x024a  */
+    @Override // p000.q24
+    /* renamed from: u */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final o24 mo4033u(byte[] bArr, List list, int i, HashMap hashMap) {
+        byte[] bArr2;
+        String str;
+        String str2;
+        go3 go3Var;
+        byte[] bArr3;
+        sw8 m32012b;
+        UUID uuid = this.f9546a;
+        go3 go3Var2 = null;
+        if (list != null) {
+            if (e31.f14179e.equals(uuid)) {
+                if (Build.VERSION.SDK_INT >= 28 && list.size() > 1) {
+                    go3 go3Var3 = (go3) list.get(0);
+                    int i2 = 0;
+                    for (int i3 = 0; i3 < list.size(); i3++) {
+                        go3 go3Var4 = (go3) list.get(i3);
+                        byte[] bArr4 = go3Var4.f23266e;
+                        bArr4.getClass();
+                        if (Objects.equals(go3Var4.f23265d, go3Var3.f23265d) && Objects.equals(go3Var4.f23264c, go3Var3.f23264c) && xhh.m32012b(bArr4) != null) {
+                            i2 += bArr4.length;
+                        }
+                    }
+                    byte[] bArr5 = new byte[i2];
+                    int i4 = 0;
+                    for (int i5 = 0; i5 < list.size(); i5++) {
+                        byte[] bArr6 = ((go3) list.get(i5)).f23266e;
+                        bArr6.getClass();
+                        int length = bArr6.length;
+                        System.arraycopy(bArr6, 0, bArr5, i4, length);
+                        i4 += length;
+                    }
+                    go3Var = new go3(go3Var3.f23263b, go3Var3.f23264c, go3Var3.f23265d, bArr5);
+                }
+                int i6 = 0;
+                while (true) {
+                    if (i6 >= list.size()) {
+                        go3Var = (go3) list.get(0);
+                        break;
+                    }
+                    go3 go3Var5 = (go3) list.get(i6);
+                    byte[] bArr7 = go3Var5.f23266e;
+                    bArr7.getClass();
+                    sw8 m32012b2 = xhh.m32012b(bArr7);
+                    if ((m32012b2 == null ? (short) -1 : m32012b2.f70594a) == 1) {
+                        go3Var = go3Var5;
+                        break;
+                    }
+                    i6++;
+                }
+            } else {
+                go3Var = (go3) list.get(0);
+            }
+            byte[] bArr8 = go3Var.f23266e;
+            bArr8.getClass();
+            UUID uuid2 = e31.f14180f;
+            if (uuid2.equals(uuid)) {
+                byte[] m32013c = xhh.m32013c(uuid, bArr8);
+                if (m32013c != null) {
+                    bArr8 = m32013c;
+                }
+                zx7 zx7Var = new zx7(bArr8);
+                int m34385o = zx7Var.m34385o();
+                short m34387q = zx7Var.m34387q();
+                short m34387q2 = zx7Var.m34387q();
+                if (m34387q == 1 && m34387q2 == 1) {
+                    short m34387q3 = zx7Var.m34387q();
+                    Charset charset = StandardCharsets.UTF_16LE;
+                    String m34395y = zx7Var.m34395y(m34387q3, charset);
+                    if (!m34395y.contains("<LA_URL>")) {
+                        int indexOf = m34395y.indexOf("</DATA>");
+                        if (indexOf == -1) {
+                            y0g.m32563g("FrameworkMediaDrm", "Could not find the </DATA> tag. Skipping LA_URL workaround.");
+                        }
+                        String str3 = m34395y.substring(0, indexOf) + "<LA_URL>https://x</LA_URL>" + m34395y.substring(indexOf);
+                        int i7 = m34385o + 52;
+                        ByteBuffer allocate = ByteBuffer.allocate(i7);
+                        allocate.order(ByteOrder.LITTLE_ENDIAN);
+                        allocate.putInt(i7);
+                        allocate.putShort(m34387q);
+                        allocate.putShort(m34387q2);
+                        allocate.putShort((short) (str3.length() << 1));
+                        allocate.put(str3.getBytes(charset));
+                        bArr8 = allocate.array();
+                    }
+                } else {
+                    y0g.m32562f("FrameworkMediaDrm", "Unexpected record count or type. Skipping LA_URL workaround.");
+                }
+                bArr8 = xhh.m32011a(uuid2, null, bArr8);
+            }
+            int i8 = Build.VERSION.SDK_INT;
+            if (i8 < 27 && Objects.equals(uuid, e31.f14178d) && (m32012b = xhh.m32012b(bArr8)) != null) {
+                bArr8 = xhh.m32011a(e31.f14177c, (UUID[]) m32012b.f70597d, (byte[]) m32012b.f70595b);
+            }
+            HashSet hashSet = zq6.f94080a;
+            if (uuid2.equals(uuid) && "Amazon".equals(Build.MANUFACTURER)) {
+                String str4 = Build.MODEL;
+                if (!"AFTB".equals(str4)) {
+                    if (!"AFTS".equals(str4)) {
+                        if (!"AFTM".equals(str4)) {
+                        }
+                    }
+                }
+                bArr3 = xhh.m32013c(uuid, bArr8);
+            }
+            bArr3 = bArr8;
+            String str5 = go3Var.f23265d;
+            str = (i8 < 26 && e31.f14178d.equals(uuid) && ("video/mp4".equals(str5) || "audio/mp4".equals(str5))) ? "cenc" : str5;
+            bArr2 = bArr3;
+            go3Var2 = go3Var;
+        } else {
+            bArr2 = null;
+            str = null;
+        }
+        MediaDrm mediaDrm = this.f9547b;
+        MediaDrm.KeyRequest keyRequest = mediaDrm.getKeyRequest(bArr, bArr2, str, i, hashMap);
+        byte[] data = keyRequest.getData();
+        if (e31.f14178d.equals(uuid) && Build.VERSION.SDK_INT < 27) {
+            data = jwe.m13859t(data).replace('+', '-').replace('/', '_').getBytes(StandardCharsets.UTF_8);
+        }
+        String defaultUrl = keyRequest.getDefaultUrl();
+        if (!"<LA_URL>https://x</LA_URL>".equals(defaultUrl)) {
+            if (Build.VERSION.SDK_INT >= 33 && "https://default.url".equals(defaultUrl)) {
+                String propertyString = mediaDrm.getPropertyString("version");
+                if (!Objects.equals(propertyString, "1.2")) {
+                }
+            }
+            if (TextUtils.isEmpty(defaultUrl) && go3Var2 != null) {
+                str2 = go3Var2.f23264c;
+                if (!TextUtils.isEmpty(str2)) {
+                    defaultUrl = str2;
+                }
+            }
+            keyRequest.getRequestType();
+            return new o24(defaultUrl, data);
+        }
+        defaultUrl = "";
+        if (TextUtils.isEmpty(defaultUrl)) {
+            str2 = go3Var2.f23264c;
+            if (!TextUtils.isEmpty(str2)) {
+            }
+        }
+        keyRequest.getRequestType();
+        return new o24(defaultUrl, data);
+    }
+
+    @Override // p000.q24
+    /* renamed from: w */
+    public final int mo4034w() {
+        return 2;
+    }
+
+    @Override // p000.q24
+    /* renamed from: y */
+    public final void mo4035y(byte[] bArr, wf8 wf8Var) {
+        if (Build.VERSION.SDK_INT >= 31) {
+            try {
+                AbstractC1516rz.m26455z(this.f9547b, bArr, wf8Var);
+            } catch (UnsupportedOperationException unused) {
+                y0g.m32563g("FrameworkMediaDrm", "setLogSessionId failed.");
+            }
+        }
     }
 }

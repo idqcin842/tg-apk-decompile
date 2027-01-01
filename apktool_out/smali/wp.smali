@@ -1,787 +1,369 @@
-.class public Lwp;
-.super Landroid/widget/ImageView;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Lwp;
+.super Lp4f;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Lcq4;
+.field public final synthetic a:B
 
-.field public final b:Lvp;
-
-.field public c:Z
+.field public final synthetic b:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+.method public synthetic constructor <init>(Ljava/lang/Object;B)V
     .locals 0
 
     .line 1
-    invoke-static {p1}, Lbpb;->a(Landroid/content/Context;)V
+    iput-byte p2, p0, Lwp;->a:B
 
     .line 2
     .line 3
-    .line 4
-    invoke-direct {p0, p1, p2, p3}, Landroid/widget/ImageView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    iput-object p1, p0, Lwp;->b:Ljava/lang/Object;
 
+    .line 4
     .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 6
     .line 7
-    const/4 p1, 0x0
-
     .line 8
-    iput-boolean p1, p0, Lwp;->c:Z
-
-    .line 9
-    .line 10
-    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object p1
-
-    .line 14
-    invoke-static {p1, p0}, Lknb;->a(Landroid/content/Context;Landroid/view/View;)V
-
-    .line 15
-    .line 16
-    .line 17
-    new-instance p1, Lcq4;
-
-    .line 18
-    .line 19
-    invoke-direct {p1, p0}, Lcq4;-><init>(Landroid/view/View;)V
-
-    .line 20
-    .line 21
-    .line 22
-    iput-object p1, p0, Lwp;->a:Lcq4;
-
-    .line 23
-    .line 24
-    invoke-virtual {p1, p2, p3}, Lcq4;->o(Landroid/util/AttributeSet;I)V
-
-    .line 25
-    .line 26
-    .line 27
-    new-instance p1, Lvp;
-
-    .line 28
-    .line 29
-    invoke-direct {p1, p0}, Lvp;-><init>(Landroid/widget/ImageView;)V
-
-    .line 30
-    .line 31
-    .line 32
-    iput-object p1, p0, Lwp;->b:Lvp;
-
-    .line 33
-    .line 34
-    invoke-virtual {p1, p2, p3}, Lvp;->t(Landroid/util/AttributeSet;I)V
-
-    .line 35
-    .line 36
-    .line 37
     return-void
 .end method
 
 
 # virtual methods
-.method public final drawableStateChanged()V
-    .locals 1
-
-    .line 1
-    invoke-super {p0}, Landroid/widget/ImageView;->drawableStateChanged()V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object v0, p0, Lwp;->a:Lcq4;
-
-    .line 5
-    .line 6
-    if-eqz v0, :cond_0
-
-    .line 7
-    .line 8
-    invoke-virtual {v0}, Lcq4;->b()V
-
-    .line 9
-    .line 10
-    .line 11
-    :cond_0
-    iget-object p0, p0, Lwp;->b:Lvp;
-
-    .line 12
-    .line 13
-    if-eqz p0, :cond_1
-
-    .line 14
-    .line 15
-    invoke-virtual {p0}, Lvp;->b()V
-
-    .line 16
-    .line 17
-    .line 18
-    :cond_1
-    return-void
-.end method
-
-.method public getSupportBackgroundTintList()Landroid/content/res/ColorStateList;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lwp;->a:Lcq4;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-virtual {p0}, Lcq4;->l()Landroid/content/res/ColorStateList;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    return-object p0
-
-    .line 10
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 11
-    return-object p0
-.end method
-
-.method public getSupportBackgroundTintMode()Landroid/graphics/PorterDuff$Mode;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lwp;->a:Lcq4;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-virtual {p0}, Lcq4;->m()Landroid/graphics/PorterDuff$Mode;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    return-object p0
-
-    .line 10
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 11
-    return-object p0
-.end method
-
-.method public getSupportImageTintList()Landroid/content/res/ColorStateList;
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    iget-object p0, p0, Lwp;->b:Lvp;
-
-    .line 3
-    .line 4
-    if-eqz p0, :cond_0
-
-    .line 5
-    .line 6
-    iget-object p0, p0, Lvp;->d:Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    check-cast p0, Lly3;
-
-    .line 9
-    .line 10
-    if-eqz p0, :cond_0
-
-    .line 11
-    .line 12
-    iget-object p0, p0, Lly3;->c:Ljava/lang/Object;
-
-    .line 13
-    .line 14
-    check-cast p0, Landroid/content/res/ColorStateList;
-
-    .line 15
-    .line 16
-    return-object p0
-
-    .line 17
-    :cond_0
-    return-object v0
-.end method
-
-.method public getSupportImageTintMode()Landroid/graphics/PorterDuff$Mode;
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    iget-object p0, p0, Lwp;->b:Lvp;
-
-    .line 3
-    .line 4
-    if-eqz p0, :cond_0
-
-    .line 5
-    .line 6
-    iget-object p0, p0, Lvp;->d:Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    check-cast p0, Lly3;
-
-    .line 9
-    .line 10
-    if-eqz p0, :cond_0
-
-    .line 11
-    .line 12
-    iget-object p0, p0, Lly3;->d:Ljava/lang/Object;
-
-    .line 13
-    .line 14
-    check-cast p0, Landroid/graphics/PorterDuff$Mode;
-
-    .line 15
-    .line 16
-    return-object p0
-
-    .line 17
-    :cond_0
-    return-object v0
-.end method
-
-.method public final hasOverlappingRendering()Z
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lwp;->b:Lvp;
-
-    .line 2
-    .line 3
-    iget-object v0, v0, Lvp;->c:Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    check-cast v0, Landroid/widget/ImageView;
-
-    .line 6
-    .line 7
-    invoke-virtual {v0}, Landroid/view/View;->getBackground()Landroid/graphics/drawable/Drawable;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object v0
-
-    .line 11
-    instance-of v0, v0, Landroid/graphics/drawable/RippleDrawable;
-
-    .line 12
-    .line 13
-    if-nez v0, :cond_0
-
-    .line 14
-    .line 15
-    invoke-super {p0}, Landroid/widget/ImageView;->hasOverlappingRendering()Z
-
-    .line 16
-    .line 17
-    .line 18
-    move-result p0
-
-    .line 19
-    if-eqz p0, :cond_0
-
-    .line 20
-    .line 21
-    const/4 p0, 0x1
-
-    .line 22
-    return p0
-
-    .line 23
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 24
-    return p0
-.end method
-
-.method public setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
-    .locals 0
-
-    .line 1
-    invoke-super {p0, p1}, Landroid/widget/ImageView;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lwp;->a:Lcq4;
-
-    .line 5
-    .line 6
-    if-eqz p0, :cond_0
-
-    .line 7
-    .line 8
-    invoke-virtual {p0}, Lcq4;->q()V
-
-    .line 9
-    .line 10
-    .line 11
-    :cond_0
-    return-void
-.end method
-
-.method public setBackgroundResource(I)V
-    .locals 0
-
-    .line 1
-    invoke-super {p0, p1}, Landroid/widget/ImageView;->setBackgroundResource(I)V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lwp;->a:Lcq4;
-
-    .line 5
-    .line 6
-    if-eqz p0, :cond_0
-
-    .line 7
-    .line 8
-    invoke-virtual {p0, p1}, Lcq4;->r(I)V
-
-    .line 9
-    .line 10
-    .line 11
-    :cond_0
-    return-void
-.end method
-
-.method public setImageBitmap(Landroid/graphics/Bitmap;)V
-    .locals 0
-
-    .line 1
-    invoke-super {p0, p1}, Landroid/widget/ImageView;->setImageBitmap(Landroid/graphics/Bitmap;)V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lwp;->b:Lvp;
-
-    .line 5
-    .line 6
-    if-eqz p0, :cond_0
-
-    .line 7
-    .line 8
-    invoke-virtual {p0}, Lvp;->b()V
-
-    .line 9
-    .line 10
-    .line 11
-    :cond_0
-    return-void
-.end method
-
-.method public setImageDrawable(Landroid/graphics/drawable/Drawable;)V
+.method public final b()V
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lwp;->b:Lvp;
+    iget-byte v0, p0, Lwp;->a:B
 
     .line 2
     .line 3
-    if-eqz v0, :cond_0
+    const/4 v1, 0x0
 
     .line 4
+    iget-object p0, p0, Lwp;->b:Ljava/lang/Object;
+
     .line 5
-    if-eqz p1, :cond_0
-
     .line 6
-    .line 7
-    iget-boolean v1, p0, Lwp;->c:Z
+    packed-switch v0, :pswitch_data_0
 
+    .line 7
     .line 8
     .line 9
-    if-nez v1, :cond_0
+    return-void
 
     .line 10
-    .line 11
-    invoke-virtual {p1}, Landroid/graphics/drawable/Drawable;->getLevel()I
+    :pswitch_0
+    check-cast p0, Lgq;
 
+    .line 11
     .line 12
+    iget-object v0, p0, Lgq;->H:Landroidx/appcompat/widget/ActionBarContextView;
+
     .line 13
     .line 14
-    move-result v1
+    invoke-virtual {v0, v1}, Landroidx/appcompat/widget/ActionBarContextView;->setVisibility(I)V
 
     .line 15
-    iput v1, v0, Lvp;->b:I
-
     .line 16
     .line 17
-    :cond_0
-    invoke-super {p0, p1}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
+    iget-object v0, p0, Lgq;->H:Landroidx/appcompat/widget/ActionBarContextView;
 
     .line 18
     .line 19
-    .line 20
-    if-eqz v0, :cond_1
+    invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
+    .line 20
     .line 21
     .line 22
-    invoke-virtual {v0}, Lvp;->b()V
+    move-result-object v0
 
     .line 23
+    instance-of v0, v0, Landroid/view/View;
+
     .line 24
     .line 25
-    iget-boolean p0, p0, Lwp;->c:Z
+    if-eqz v0, :cond_0
 
     .line 26
     .line 27
-    if-nez p0, :cond_1
+    iget-object p0, p0, Lgq;->H:Landroidx/appcompat/widget/ActionBarContextView;
 
     .line 28
     .line 29
-    iget-object p0, v0, Lvp;->c:Ljava/lang/Object;
+    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     .line 30
     .line 31
-    check-cast p0, Landroid/widget/ImageView;
-
     .line 32
+    move-result-object p0
+
     .line 33
-    invoke-virtual {p0}, Landroid/widget/ImageView;->getDrawable()Landroid/graphics/drawable/Drawable;
+    check-cast p0, Landroid/view/View;
 
     .line 34
     .line 35
-    .line 36
-    move-result-object p1
+    sget-object v0, Lu2f;->a:Ljava/util/WeakHashMap;
 
+    .line 36
     .line 37
-    if-eqz p1, :cond_1
+    invoke-static {p0}, Lk2f;->c(Landroid/view/View;)V
 
     .line 38
     .line 39
-    invoke-virtual {p0}, Landroid/widget/ImageView;->getDrawable()Landroid/graphics/drawable/Drawable;
-
     .line 40
-    .line 41
-    .line 42
-    move-result-object p0
+    :cond_0
+    return-void
 
+    .line 41
+    :pswitch_1
+    check-cast p0, Lvp;
+
+    .line 42
     .line 43
-    iget p1, v0, Lvp;->b:I
+    iget-object p0, p0, Lvp;->b:Lgq;
 
     .line 44
     .line 45
-    invoke-virtual {p0, p1}, Landroid/graphics/drawable/Drawable;->setLevel(I)Z
+    iget-object p0, p0, Lgq;->H:Landroidx/appcompat/widget/ActionBarContextView;
 
     .line 46
     .line 47
+    invoke-virtual {p0, v1}, Landroidx/appcompat/widget/ActionBarContextView;->setVisibility(I)V
+
     .line 48
-    :cond_1
+    .line 49
+    .line 50
     return-void
+
+    .line 51
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method
 
-.method public setImageLevel(I)V
-    .locals 0
+.method public final c()V
+    .locals 3
 
     .line 1
-    invoke-super {p0, p1}, Landroid/widget/ImageView;->setImageLevel(I)V
+    iget-byte v0, p0, Lwp;->a:B
 
     .line 2
     .line 3
-    .line 4
-    const/4 p1, 0x1
-
-    .line 5
-    iput-boolean p1, p0, Lwp;->c:Z
-
-    .line 6
-    .line 7
-    return-void
-.end method
-
-.method public setImageResource(I)V
-    .locals 2
-
-    .line 1
-    iget-object p0, p0, Lwp;->b:Lvp;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_2
+    const/high16 v1, 0x3f800000    # 1.0f
 
     .line 4
     .line 5
-    iget-object v0, p0, Lvp;->c:Ljava/lang/Object;
+    iget-object p0, p0, Lwp;->b:Ljava/lang/Object;
 
     .line 6
     .line 7
-    check-cast v0, Landroid/widget/ImageView;
+    const/4 v2, 0x0
 
     .line 8
-    .line 9
-    if-eqz p1, :cond_1
+    packed-switch v0, :pswitch_data_0
 
+    .line 9
     .line 10
     .line 11
-    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
+    check-cast p0, Lye2;
 
     .line 12
     .line 13
-    .line 14
-    move-result-object v1
+    iget-object p0, p0, Lye2;->c:Ljava/lang/Object;
 
+    .line 14
     .line 15
-    invoke-static {v1, p1}, Lmmd;->a(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+    check-cast p0, Lgq;
 
     .line 16
     .line 17
-    .line 18
-    move-result-object p1
+    iget-object v0, p0, Lgq;->H:Landroidx/appcompat/widget/ActionBarContextView;
 
+    .line 18
     .line 19
-    if-eqz p1, :cond_0
+    const/16 v1, 0x8
 
     .line 20
     .line 21
-    invoke-static {p1}, Lpm3;->a(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {v0, v1}, Landroidx/appcompat/widget/ActionBarContextView;->setVisibility(I)V
 
     .line 22
     .line 23
     .line 24
-    :cond_0
-    invoke-virtual {v0, p1}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
+    iget-object v0, p0, Lgq;->I:Landroid/widget/PopupWindow;
 
     .line 25
     .line 26
-    .line 27
-    goto :goto_0
+    if-eqz v0, :cond_0
 
+    .line 27
     .line 28
-    :cond_1
-    const/4 p1, 0x0
+    invoke-virtual {v0}, Landroid/widget/PopupWindow;->dismiss()V
 
     .line 29
-    invoke-virtual {v0, p1}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
-
     .line 30
     .line 31
+    goto :goto_0
+
     .line 32
-    :goto_0
-    invoke-virtual {p0}, Lvp;->b()V
+    :cond_0
+    iget-object v0, p0, Lgq;->H:Landroidx/appcompat/widget/ActionBarContextView;
 
     .line 33
     .line 34
+    invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
     .line 35
-    :cond_2
-    return-void
-.end method
+    .line 36
+    .line 37
+    move-result-object v0
 
-.method public setImageURI(Landroid/net/Uri;)V
-    .locals 0
+    .line 38
+    instance-of v0, v0, Landroid/view/View;
 
-    .line 1
-    invoke-super {p0, p1}, Landroid/widget/ImageView;->setImageURI(Landroid/net/Uri;)V
+    .line 39
+    .line 40
+    if-eqz v0, :cond_1
 
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lwp;->b:Lvp;
+    .line 41
+    .line 42
+    iget-object v0, p0, Lgq;->H:Landroidx/appcompat/widget/ActionBarContextView;
 
-    .line 5
-    .line 6
-    if-eqz p0, :cond_0
+    .line 43
+    .line 44
+    invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
-    .line 7
-    .line 8
-    invoke-virtual {p0}, Lvp;->b()V
+    .line 45
+    .line 46
+    .line 47
+    move-result-object v0
 
-    .line 9
-    .line 10
-    .line 11
-    :cond_0
-    return-void
-.end method
+    .line 48
+    check-cast v0, Landroid/view/View;
 
-.method public setSupportBackgroundTintList(Landroid/content/res/ColorStateList;)V
-    .locals 0
+    .line 49
+    .line 50
+    sget-object v1, Lu2f;->a:Ljava/util/WeakHashMap;
 
-    .line 1
-    iget-object p0, p0, Lwp;->a:Lcq4;
+    .line 51
+    .line 52
+    invoke-static {v0}, Lk2f;->c(Landroid/view/View;)V
 
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-virtual {p0, p1}, Lcq4;->A(Landroid/content/res/ColorStateList;)V
-
-    .line 6
-    .line 7
-    .line 8
-    :cond_0
-    return-void
-.end method
-
-.method public setSupportBackgroundTintMode(Landroid/graphics/PorterDuff$Mode;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lwp;->a:Lcq4;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-virtual {p0, p1}, Lcq4;->B(Landroid/graphics/PorterDuff$Mode;)V
-
-    .line 6
-    .line 7
-    .line 8
-    :cond_0
-    return-void
-.end method
-
-.method public setSupportImageTintList(Landroid/content/res/ColorStateList;)V
-    .locals 1
-
-    .line 1
-    iget-object p0, p0, Lwp;->b:Lvp;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_1
-
-    .line 4
-    .line 5
-    iget-object v0, p0, Lvp;->d:Ljava/lang/Object;
-
-    .line 6
-    .line 7
-    check-cast v0, Lly3;
-
-    .line 8
-    .line 9
-    if-nez v0, :cond_0
-
-    .line 10
-    .line 11
-    new-instance v0, Lly3;
-
-    .line 12
-    .line 13
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 14
-    .line 15
-    .line 16
-    iput-object v0, p0, Lvp;->d:Ljava/lang/Object;
-
-    .line 17
-    .line 18
-    :cond_0
-    iput-object p1, v0, Lly3;->c:Ljava/lang/Object;
-
-    .line 19
-    .line 20
-    const/4 p1, 0x1
-
-    .line 21
-    iput-boolean p1, v0, Lly3;->b:Z
-
-    .line 22
-    .line 23
-    invoke-virtual {p0}, Lvp;->b()V
-
-    .line 24
-    .line 25
-    .line 26
+    .line 53
+    .line 54
+    .line 55
     :cond_1
+    :goto_0
+    iget-object v0, p0, Lgq;->H:Landroidx/appcompat/widget/ActionBarContextView;
+
+    .line 56
+    .line 57
+    invoke-virtual {v0}, Landroidx/appcompat/widget/ActionBarContextView;->e()V
+
+    .line 58
+    .line 59
+    .line 60
+    iget-object v0, p0, Lgq;->K:Ll4f;
+
+    .line 61
+    .line 62
+    invoke-virtual {v0, v2}, Ll4f;->d(Lo4f;)V
+
+    .line 63
+    .line 64
+    .line 65
+    iput-object v2, p0, Lgq;->K:Ll4f;
+
+    .line 66
+    .line 67
+    iget-object p0, p0, Lgq;->N:Landroid/view/ViewGroup;
+
+    .line 68
+    .line 69
+    sget-object v0, Lu2f;->a:Ljava/util/WeakHashMap;
+
+    .line 70
+    .line 71
+    invoke-static {p0}, Lk2f;->c(Landroid/view/View;)V
+
+    .line 72
+    .line 73
+    .line 74
     return-void
-.end method
 
-.method public setSupportImageTintMode(Landroid/graphics/PorterDuff$Mode;)V
-    .locals 1
+    .line 75
+    :pswitch_0
+    check-cast p0, Lgq;
 
-    .line 1
-    iget-object p0, p0, Lwp;->b:Lvp;
+    .line 76
+    .line 77
+    iget-object v0, p0, Lgq;->H:Landroidx/appcompat/widget/ActionBarContextView;
 
-    .line 2
-    .line 3
-    if-eqz p0, :cond_1
+    .line 78
+    .line 79
+    invoke-virtual {v0, v1}, Landroid/view/View;->setAlpha(F)V
 
-    .line 4
-    .line 5
-    iget-object v0, p0, Lvp;->d:Ljava/lang/Object;
+    .line 80
+    .line 81
+    .line 82
+    iget-object v0, p0, Lgq;->K:Ll4f;
 
-    .line 6
-    .line 7
-    check-cast v0, Lly3;
+    .line 83
+    .line 84
+    invoke-virtual {v0, v2}, Ll4f;->d(Lo4f;)V
 
-    .line 8
-    .line 9
-    if-nez v0, :cond_0
+    .line 85
+    .line 86
+    .line 87
+    iput-object v2, p0, Lgq;->K:Ll4f;
 
-    .line 10
-    .line 11
-    new-instance v0, Lly3;
-
-    .line 12
-    .line 13
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 14
-    .line 15
-    .line 16
-    iput-object v0, p0, Lvp;->d:Ljava/lang/Object;
-
-    .line 17
-    .line 18
-    :cond_0
-    iput-object p1, v0, Lly3;->d:Ljava/lang/Object;
-
-    .line 19
-    .line 20
-    const/4 p1, 0x1
-
-    .line 21
-    iput-boolean p1, v0, Lly3;->a:Z
-
-    .line 22
-    .line 23
-    invoke-virtual {p0}, Lvp;->b()V
-
-    .line 24
-    .line 25
-    .line 26
-    :cond_1
+    .line 88
+    .line 89
     return-void
+
+    .line 90
+    :pswitch_1
+    check-cast p0, Lvp;
+
+    .line 91
+    .line 92
+    iget-object p0, p0, Lvp;->b:Lgq;
+
+    .line 93
+    .line 94
+    iget-object v0, p0, Lgq;->H:Landroidx/appcompat/widget/ActionBarContextView;
+
+    .line 95
+    .line 96
+    invoke-virtual {v0, v1}, Landroid/view/View;->setAlpha(F)V
+
+    .line 97
+    .line 98
+    .line 99
+    iget-object v0, p0, Lgq;->K:Ll4f;
+
+    .line 100
+    .line 101
+    invoke-virtual {v0, v2}, Ll4f;->d(Lo4f;)V
+
+    .line 102
+    .line 103
+    .line 104
+    iput-object v2, p0, Lgq;->K:Ll4f;
+
+    .line 105
+    .line 106
+    return-void
+
+    .line 107
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

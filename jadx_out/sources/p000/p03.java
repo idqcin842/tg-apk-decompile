@@ -1,67 +1,46 @@
 package p000;
 
-import android.database.Cursor;
-import android.util.Log;
-import android.widget.Filter;
-import androidx.appcompat.widget.SearchView;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class p03 extends Filter {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class p03 implements Runnable {
 
     /* renamed from: a */
-    public o03 f55852a;
+    public final /* synthetic */ byte f57636a;
 
-    @Override // android.widget.Filter
-    public final CharSequence convertResultToString(Object obj) {
-        return this.f55852a.mo17156c((Cursor) obj);
+    /* renamed from: b */
+    public final /* synthetic */ v03 f57637b;
+
+    public /* synthetic */ p03(v03 v03Var, byte b) {
+        this.f57636a = b;
+        this.f57637b = v03Var;
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:14:0x0038  */
-    /* JADX WARN: Removed duplicated region for block: B:17:0x0041  */
-    @Override // android.widget.Filter
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final Filter.FilterResults performFiltering(CharSequence charSequence) {
-        Cursor cursor;
-        pbb pbbVar = (pbb) this.f55852a;
-        SearchView searchView = pbbVar.f56726w;
-        String charSequence2 = charSequence == null ? "" : charSequence.toString();
-        if (searchView.getVisibility() == 0 && searchView.getWindowVisibility() == 0) {
-            try {
-                cursor = pbbVar.m21628f(pbbVar.f56727x, charSequence2);
-            } catch (RuntimeException e) {
-                Log.w("SuggestionsAdapter", "Search suggestions query threw an exception.", e);
-            }
-            if (cursor != null) {
-                cursor.getCount();
-                Filter.FilterResults filterResults = new Filter.FilterResults();
-                if (cursor == null) {
-                    filterResults.count = cursor.getCount();
-                    filterResults.values = cursor;
-                } else {
-                    filterResults.count = 0;
-                    filterResults.values = null;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f57636a;
+        v03 v03Var = this.f57637b;
+        switch (b) {
+            case 0:
+                v03Var.f77050a.invalidate();
+                break;
+            default:
+                fx9 fx9Var = v03Var.f77052c;
+                if (fx9Var.getParent() != null) {
+                    if (v03Var.f77053d) {
+                        AbstractC0361gm.m8764F2(fx9Var);
+                    } else {
+                        try {
+                            v03Var.f77051b.removeView(fx9Var);
+                        } catch (Exception unused) {
+                        }
+                    }
+                    jr8 jr8Var = v03Var.f77066q;
+                    if (jr8Var != null) {
+                        jr8Var.run();
+                        break;
+                    }
                 }
-                return filterResults;
-            }
+                break;
         }
-        cursor = null;
-        Filter.FilterResults filterResults2 = new Filter.FilterResults();
-        if (cursor == null) {
-        }
-        return filterResults2;
-    }
-
-    @Override // android.widget.Filter
-    public final void publishResults(CharSequence charSequence, Filter.FilterResults filterResults) {
-        o03 o03Var = this.f55852a;
-        Cursor cursor = o03Var.f47418c;
-        Object obj = filterResults.values;
-        if (obj == null || obj == cursor) {
-            return;
-        }
-        o03Var.mo17155b((Cursor) obj);
     }
 }

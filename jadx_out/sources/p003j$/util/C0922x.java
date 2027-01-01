@@ -5,7 +5,7 @@ import org.telegram.tgnet.ConnectionsManager;
 import org.telegram.tgnet.TLObject;
 import p003j$.util.function.IntConsumer$CC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.x */
 /* loaded from: classes4.dex */
 public final class C0922x implements IntConsumer {
@@ -15,7 +15,7 @@ public final class C0922x implements IntConsumer {
     private int max = TLObject.FLAG_31;
 
     /* renamed from: a */
-    public final void m12864a(C0922x c0922x) {
+    public final void m12812a(C0922x c0922x) {
         this.count += c0922x.count;
         this.sum += c0922x.sum;
         this.min = Math.min(this.min, c0922x.min);

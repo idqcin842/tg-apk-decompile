@@ -1,6 +1,6 @@
 .class Landroid/support/v4/media/session/MediaControllerCompat$MediaControllerImplApi21$ExtraBinderRequestResultReceiver;
 .super Landroid/os/ResultReceiver;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
@@ -91,7 +91,7 @@
 
     .line 37
     .line 38
-    instance-of v3, v2, Lbh5;
+    instance-of v3, v2, Ljj5;
 
     .line 39
     .line 40
@@ -102,7 +102,7 @@
     move-object v1, v2
 
     .line 43
-    check-cast v1, Lbh5;
+    check-cast v1, Ljj5;
 
     .line 44
     .line 45
@@ -110,7 +110,7 @@
 
     .line 46
     :cond_1
-    new-instance v2, Lzg5;
+    new-instance v2, Lhj5;
 
     .line 47
     .line 48
@@ -119,7 +119,7 @@
     .line 49
     .line 50
     .line 51
-    iput-object v1, v2, Lzg5;->a:Landroid/os/IBinder;
+    iput-object v1, v2, Lhj5;->a:Landroid/os/IBinder;
 
     .line 52
     .line 53
@@ -127,7 +127,7 @@
 
     .line 54
     :goto_0
-    invoke-virtual {v0, v1}, Landroid/support/v4/media/session/MediaSessionCompat$Token;->b(Lbh5;)V
+    invoke-virtual {v0, v1}, Landroid/support/v4/media/session/MediaSessionCompat$Token;->b(Ljj5;)V
 
     .line 55
     .line 56
@@ -136,7 +136,7 @@
 
     .line 58
     .line 59
-    invoke-static {p2}, Lpv7;->a(Landroid/os/Bundle;)Leac;
+    invoke-static {p2}, Lxx7;->c(Landroid/os/Bundle;)Lcye;
 
     .line 60
     .line 61
@@ -144,7 +144,7 @@
     move-result-object p2
 
     .line 63
-    invoke-virtual {v0, p2}, Landroid/support/v4/media/session/MediaSessionCompat$Token;->c(Leac;)V
+    invoke-virtual {v0, p2}, Landroid/support/v4/media/session/MediaSessionCompat$Token;->c(Lcye;)V
 
     .line 64
     .line 65

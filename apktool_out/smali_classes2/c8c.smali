@@ -1,132 +1,204 @@
 .class public final Lc8c;
-.super Lbm4;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-
-# instance fields
-.field public final L:Ll7;
-
-.field public final synthetic M:Ld8c;
-
-
-# direct methods
-.method public constructor <init>(Ld8c;Landroid/content/Context;Lckb;)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Lc8c;->M:Ld8c;
-
-    .line 2
-    .line 3
-    invoke-direct {p0, p2, p3}, Lbm4;-><init>(Landroid/content/Context;Lckb;)V
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object p1, p0, Lbm4;->r:Ll7;
-
-    .line 7
-    .line 8
-    iput-object p1, p0, Lc8c;->L:Ll7;
-
-    .line 9
-    .line 10
-    const p2, 0x10000003
-
-    .line 11
-    .line 12
-    .line 13
-    invoke-virtual {p1, p2}, Landroid/widget/TextView;->setImeOptions(I)V
-
-    .line 14
-    .line 15
-    .line 16
-    const p2, 0x7f0fd092
-
-    .line 17
-    .line 18
-    .line 19
-    const/4 p3, 0x0
-
-    .line 20
-    invoke-static {p2, p3}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object p2
-
-    .line 24
-    invoke-virtual {p1, p2}, Landroid/widget/TextView;->setHint(Ljava/lang/CharSequence;)V
-
-    .line 25
-    .line 26
-    .line 27
-    new-instance p2, Lpd6;
-
-    .line 28
-    .line 29
-    const/16 p3, 0x16
-
-    .line 30
-    .line 31
-    invoke-direct {p2, p0, p3}, Lpd6;-><init>(Ljava/lang/Object;B)V
-
-    .line 32
-    .line 33
-    .line 34
-    invoke-virtual {p1, p2}, Lorg/telegram/ui/Components/EditTextBoldCursor;->addTextChangedListener(Landroid/text/TextWatcher;)V
-
-    .line 35
-    .line 36
-    .line 37
-    new-instance p2, Lr6;
-
-    .line 38
-    .line 39
-    const/16 p3, 0x1b
-
-    .line 40
-    .line 41
-    invoke-direct {p2, p0, p3}, Lr6;-><init>(Ljava/lang/Object;B)V
-
-    .line 42
-    .line 43
-    .line 44
-    invoke-virtual {p1, p2}, Landroid/widget/TextView;->setOnEditorActionListener(Landroid/widget/TextView$OnEditorActionListener;)V
-
-    .line 45
-    .line 46
-    .line 47
-    return-void
-.end method
+.super Lw7c;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # virtual methods
-.method public final onInterceptTouchEvent(Landroid/view/MotionEvent;)Z
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lc8c;->M:Ld8c;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 2
     .line 3
-    iget-object v1, p0, Lc8c;->L:Ll7;
-
     .line 4
+    move-result v0
+
     .line 5
-    invoke-virtual {v0, p1, v1}, Ld8c;->z0(Landroid/view/MotionEvent;Ll7;)V
+    and-int/lit16 v0, v0, -0x181
 
     .line 6
     .line 7
-    .line 8
-    invoke-super {p0, p1}, Landroid/widget/FrameLayout;->onInterceptTouchEvent(Landroid/view/MotionEvent;)Z
+    iput v0, p0, Lw7c;->flags:I
 
+    .line 8
     .line 9
+    const/16 v1, 0x20
+
     .line 10
     .line 11
-    move-result p0
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 12
-    return p0
+    .line 13
+    .line 14
+    move-result v0
+
+    .line 15
+    iput-boolean v0, p0, Lo7c;->p2p_allowed:Z
+
+    .line 16
+    .line 17
+    iget v0, p0, Lw7c;->flags:I
+
+    .line 18
+    .line 19
+    const/16 v1, 0x40
+
+    .line 20
+    .line 21
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 22
+    .line 23
+    .line 24
+    move-result v0
+
+    .line 25
+    iput-boolean v0, p0, Lo7c;->video:Z
+
+    .line 26
+    .line 27
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-wide v0
+
+    .line 31
+    iput-wide v0, p0, Lo7c;->id:J
+
+    .line 32
+    .line 33
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-wide v0
+
+    .line 37
+    iput-wide v0, p0, Lo7c;->access_hash:J
+
+    .line 38
+    .line 39
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 40
+    .line 41
+    .line 42
+    move-result v0
+
+    .line 43
+    iput v0, p0, Lo7c;->date:I
+
+    .line 44
+    .line 45
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
+
+    .line 46
+    .line 47
+    .line 48
+    move-result-wide v0
+
+    .line 49
+    iput-wide v0, p0, Lo7c;->admin_id:J
+
+    .line 50
+    .line 51
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-wide v0
+
+    .line 55
+    iput-wide v0, p0, Lo7c;->participant_id:J
+
+    .line 56
+    .line 57
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readByteArray(Z)[B
+
+    .line 58
+    .line 59
+    .line 60
+    move-result-object v0
+
+    .line 61
+    iput-object v0, p0, Lo7c;->g_a_or_b:[B
+
+    .line 62
+    .line 63
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
+
+    .line 64
+    .line 65
+    .line 66
+    move-result-wide v0
+
+    .line 67
+    iput-wide v0, p0, Lo7c;->key_fingerprint:J
+
+    .line 68
+    .line 69
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 70
+    .line 71
+    .line 72
+    move-result v0
+
+    .line 73
+    invoke-static {p1, v0, p2}, Lu7c;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lu7c;
+
+    .line 74
+    .line 75
+    .line 76
+    move-result-object v0
+
+    .line 77
+    iput-object v0, p0, Lo7c;->protocol:Lu7c;
+
+    .line 78
+    .line 79
+    new-instance v0, Ln3c;
+
+    .line 80
+    .line 81
+    const/4 v1, 0x3
+
+    .line 82
+    invoke-direct {v0, v1}, Ln3c;-><init>(B)V
+
+    .line 83
+    .line 84
+    .line 85
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
+
+    .line 86
+    .line 87
+    .line 88
+    move-result-object v0
+
+    .line 89
+    iput-object v0, p0, Lo7c;->connections:Ljava/util/ArrayList;
+
+    .line 90
+    .line 91
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 92
+    .line 93
+    .line 94
+    move-result p1
+
+    .line 95
+    iput p1, p0, Lw7c;->start_date:I
+
+    .line 96
+    .line 97
+    return-void
 .end method

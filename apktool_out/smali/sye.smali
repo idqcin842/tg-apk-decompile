@@ -1,369 +1,504 @@
-.class public abstract Lsye;
+.class public final Lsye;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Lp55;
+
+
+# instance fields
+.field public final a:Luze;
+
+.field public final b:I
+
+.field public final c:J
+
+.field public final d:Ljava/util/concurrent/atomic/AtomicLong;
 
 
 # direct methods
-.method public static a(Ljava/lang/Object;Ljava/lang/Object;ILjava/lang/Object;[I[Ljava/lang/Object;[Ljava/lang/Object;)I
-    .locals 8
+.method public constructor <init>(Luze;IJ)V
+    .locals 0
 
     .line 1
-    invoke-static {p0}, Lvye;->a(Ljava/lang/Object;)I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    move-result v0
+    iput-object p1, p0, Lsye;->a:Luze;
 
     .line 5
-    and-int v1, v0, p2
-
     .line 6
-    .line 7
-    invoke-static {v1, p3}, Lsye;->b(ILjava/lang/Object;)I
+    iput p2, p0, Lsye;->b:I
 
+    .line 7
     .line 8
+    iput-wide p3, p0, Lsye;->c:J
+
     .line 9
     .line 10
-    move-result v2
+    new-instance p1, Ljava/util/concurrent/atomic/AtomicLong;
 
     .line 11
-    const/4 v3, -0x1
-
     .line 12
-    if-eqz v2, :cond_3
+    invoke-direct {p1}, Ljava/util/concurrent/atomic/AtomicLong;-><init>()V
 
     .line 13
     .line 14
-    not-int v4, p2
-
     .line 15
-    and-int/2addr v0, v4
+    iput-object p1, p0, Lsye;->d:Ljava/util/concurrent/atomic/AtomicLong;
 
     .line 16
-    move v5, v3
+    .line 17
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Landroid/view/Surface;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lsye;->a:Luze;
+
+    .line 2
+    .line 3
+    iget p0, p0, Lsye;->b:I
+
+    .line 4
+    .line 5
+    invoke-interface {v0, p0}, Luze;->l(I)Landroid/view/Surface;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    return-object p0
+.end method
+
+.method public final b()Ln53;
+    .locals 0
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    throw p0
+.end method
+
+.method public final c(Lqr3;JLnl4;Z)V
+    .locals 10
+
+    .line 1
+    iget-object p5, p1, Lqr3;->a:Lyq6;
+
+    .line 2
+    .line 3
+    iget-object p5, p5, Lyq6;->b:Ltq6;
+
+    .line 4
+    .line 5
+    const/4 v0, 0x0
+
+    .line 6
+    if-eqz p5, :cond_0
+
+    .line 7
+    .line 8
+    iget-object p5, p5, Ltq6;->a:Landroid/net/Uri;
+
+    .line 9
+    .line 10
+    invoke-virtual {p5}, Landroid/net/Uri;->getScheme()Ljava/lang/String;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p5
+
+    .line 14
+    if-nez p5, :cond_1
+
+    .line 15
+    .line 16
+    :cond_0
+    move p5, v0
 
     .line 17
-    :goto_0
-    add-int/2addr v2, v3
+    goto :goto_0
 
     .line 18
-    aget v6, p4, v2
+    :cond_1
+    const-string v1, "transformer_surface_asset"
 
     .line 19
     .line 20
-    and-int v7, v6, p2
+    invoke-virtual {p5, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     .line 21
     .line 22
-    and-int/2addr v6, v4
-
     .line 23
-    if-ne v6, v0, :cond_2
+    move-result p5
 
     .line 24
-    .line 25
-    aget-object v6, p5, v2
+    :goto_0
+    invoke-virtual {p1, p2, p3}, Lqr3;->b(J)J
 
+    .line 25
     .line 26
     .line 27
-    invoke-static {p0, v6}, Lv0f;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    move-result-wide p2
 
     .line 28
+    iget-object v1, p0, Lsye;->d:Ljava/util/concurrent/atomic/AtomicLong;
+
     .line 29
     .line 30
-    move-result v6
+    if-eqz p4, :cond_7
 
     .line 31
-    if-eqz v6, :cond_2
-
     .line 32
+    iget v2, p4, Lnl4;->G:I
+
     .line 33
-    if-eqz p6, :cond_0
-
     .line 34
+    rem-int/lit16 v2, v2, 0xb4
+
     .line 35
-    aget-object v6, p6, v2
-
     .line 36
-    .line 37
-    invoke-static {p1, v6}, Lv0f;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    if-nez v2, :cond_2
 
+    .line 37
     .line 38
+    :goto_1
+    move-object v6, p4
+
     .line 39
+    goto :goto_2
+
     .line 40
-    move-result v6
+    :cond_2
+    invoke-virtual {p4}, Lnl4;->a()Lml4;
 
     .line 41
-    if-eqz v6, :cond_2
-
     .line 42
     .line 43
-    :cond_0
-    if-ne v5, v3, :cond_1
+    move-result-object v2
 
     .line 44
-    .line 45
-    invoke-static {v1, v7, p3}, Lsye;->d(IILjava/lang/Object;)V
+    iget v3, p4, Lnl4;->B:I
 
+    .line 45
     .line 46
+    iput v3, v2, Lml4;->z:I
+
     .line 47
     .line 48
-    return v2
+    iget p4, p4, Lnl4;->A:I
 
     .line 49
-    :cond_1
-    aget p0, p4, v5
-
     .line 50
-    .line 51
-    and-int/2addr p0, v4
+    iput p4, v2, Lml4;->A:I
 
+    .line 51
     .line 52
-    and-int/2addr v7, p2
+    iput v0, v2, Lml4;->F:I
 
     .line 53
-    or-int/2addr p0, v7
-
     .line 54
-    aput p0, p4, v5
+    new-instance p4, Lnl4;
 
     .line 55
     .line 56
-    return v2
+    invoke-direct {p4, v2}, Lnl4;-><init>(Lml4;)V
 
     .line 57
-    :cond_2
-    if-eqz v7, :cond_3
-
     .line 58
     .line 59
-    move v5, v2
+    goto :goto_1
 
     .line 60
-    move v2, v7
+    :goto_2
+    if-eqz p5, :cond_3
 
     .line 61
-    goto :goto_0
-
     .line 62
+    const/4 p4, 0x4
+
+    .line 63
+    :goto_3
+    move v5, p4
+
+    .line 64
+    goto :goto_4
+
+    .line 65
     :cond_3
-    return v3
-.end method
+    iget-object p4, v6, Lnl4;->t:Ljava/lang/String;
 
-.method public static b(ILjava/lang/Object;)I
-    .locals 1
+    .line 66
+    .line 67
+    invoke-virtual {p4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 1
-    instance-of v0, p1, [B
+    .line 68
+    .line 69
+    .line 70
+    invoke-static {p4}, Lzd7;->k(Ljava/lang/String;)Z
 
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
+    .line 71
+    .line 72
+    .line 73
+    move-result p5
 
-    .line 4
-    .line 5
-    check-cast p1, [B
+    .line 74
+    if-eqz p5, :cond_4
 
-    .line 6
-    .line 7
-    aget-byte p0, p1, p0
+    .line 75
+    .line 76
+    const/4 p4, 0x2
 
-    .line 8
-    .line 9
-    and-int/lit16 p0, p0, 0xff
+    .line 77
+    goto :goto_3
 
-    .line 10
-    .line 11
-    return p0
+    .line 78
+    :cond_4
+    const-string p5, "video/raw"
 
-    .line 12
-    :cond_0
-    instance-of v0, p1, [S
+    .line 79
+    .line 80
+    invoke-virtual {p4, p5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    .line 13
-    .line 14
-    if-eqz v0, :cond_1
+    .line 81
+    .line 82
+    .line 83
+    move-result p5
 
-    .line 15
-    .line 16
-    check-cast p1, [S
+    .line 84
+    if-eqz p5, :cond_5
 
-    .line 17
-    .line 18
-    aget-short p0, p1, p0
+    .line 85
+    .line 86
+    const/4 p4, 0x3
 
-    .line 19
-    .line 20
-    int-to-char p0, p0
+    .line 87
+    goto :goto_3
 
-    .line 21
-    return p0
+    .line 88
+    :cond_5
+    invoke-static {p4}, Lzd7;->m(Ljava/lang/String;)Z
 
-    .line 22
-    :cond_1
-    check-cast p1, [I
+    .line 89
+    .line 90
+    .line 91
+    move-result p5
 
-    .line 23
-    .line 24
-    aget p0, p1, p0
+    .line 92
+    if-eqz p5, :cond_6
 
-    .line 25
-    .line 26
-    return p0
-.end method
+    .line 93
+    .line 94
+    const/4 p4, 0x1
 
-.method public static c(I)Ljava/lang/Object;
-    .locals 1
+    .line 95
+    goto :goto_3
 
-    .line 1
-    const/4 v0, 0x2
+    .line 96
+    :goto_4
+    iget-object p1, p1, Lqr3;->f:Lxr3;
 
-    .line 2
-    if-lt p0, v0, :cond_2
+    .line 97
+    .line 98
+    iget-object v7, p1, Lxr3;->b:Lkn5;
 
-    .line 3
-    .line 4
-    const/high16 v0, 0x40000000    # 2.0f
+    .line 99
+    .line 100
+    iget-wide p4, p0, Lsye;->c:J
 
-    .line 5
-    .line 6
-    if-gt p0, v0, :cond_2
+    .line 101
+    .line 102
+    invoke-virtual {v1}, Ljava/util/concurrent/atomic/AtomicLong;->get()J
 
-    .line 7
-    .line 8
-    invoke-static {p0}, Ljava/lang/Integer;->highestOneBit(I)I
+    .line 103
+    .line 104
+    .line 105
+    move-result-wide v2
 
-    .line 9
-    .line 10
-    .line 11
-    move-result v0
+    .line 106
+    add-long v8, v2, p4
 
-    .line 12
-    if-ne v0, p0, :cond_2
+    .line 107
+    .line 108
+    iget-object v3, p0, Lsye;->a:Luze;
 
-    .line 13
-    .line 14
-    const/16 v0, 0x100
+    .line 109
+    .line 110
+    iget v4, p0, Lsye;->b:I
 
-    .line 15
-    .line 16
-    if-gt p0, v0, :cond_0
+    .line 111
+    .line 112
+    invoke-interface/range {v3 .. v9}, Luze;->n(IILnl4;Ljava/util/List;J)V
 
-    .line 17
-    .line 18
-    new-array p0, p0, [B
+    .line 113
+    .line 114
+    .line 115
+    goto :goto_5
 
-    .line 19
-    .line 20
-    return-object p0
+    .line 116
+    :cond_6
+    const-string p0, "MIME type not supported "
 
-    .line 21
-    :cond_0
-    const/high16 v0, 0x10000
+    .line 117
+    .line 118
+    invoke-virtual {p0, p4}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
-    .line 22
-    .line 23
-    if-gt p0, v0, :cond_1
-
-    .line 24
-    .line 25
-    new-array p0, p0, [S
-
-    .line 26
-    .line 27
-    return-object p0
-
-    .line 28
-    :cond_1
-    new-array p0, p0, [I
-
-    .line 29
-    .line 30
-    return-object p0
-
-    .line 31
-    :cond_2
-    const-string v0, "must be power of 2 between 2^1 and 2^30: "
-
-    .line 32
-    .line 33
-    invoke-static {p0, v0}, Lug9;->j(ILjava/lang/String;)Ljava/lang/String;
-
-    .line 34
-    .line 35
-    .line 36
+    .line 119
+    .line 120
+    .line 121
     move-result-object p0
 
-    .line 37
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    .line 122
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
-    .line 38
-    .line 39
-    .line 40
-    const/4 p0, 0x0
+    .line 123
+    .line 124
+    .line 125
+    return-void
 
-    .line 41
-    return-object p0
+    .line 126
+    :cond_7
+    :goto_5
+    invoke-virtual {v1, p2, p3}, Ljava/util/concurrent/atomic/AtomicLong;->addAndGet(J)J
+
+    .line 127
+    .line 128
+    .line 129
+    return-void
 .end method
 
-.method public static d(IILjava/lang/Object;)V
+.method public final d()I
     .locals 1
 
     .line 1
-    instance-of v0, p2, [B
+    iget-object v0, p0, Lsye;->a:Luze;
 
     .line 2
     .line 3
-    if-eqz v0, :cond_0
+    iget p0, p0, Lsye;->b:I
 
     .line 4
     .line 5
-    check-cast p2, [B
+    invoke-interface {v0, p0}, Luze;->h(I)I
 
     .line 6
     .line 7
-    int-to-byte p1, p1
-
     .line 8
-    aput-byte p1, p2, p0
+    move-result p0
 
     .line 9
-    .line 10
-    return-void
+    return p0
+.end method
 
+.method public final e(Landroid/graphics/Bitmap;Lyq2;)I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lsye;->a:Luze;
+
+    .line 2
+    .line 3
+    iget p0, p0, Lsye;->b:I
+
+    .line 4
+    .line 5
+    invoke-interface {v0, p0, p1, p2}, Luze;->o(ILandroid/graphics/Bitmap;Lyq2;)Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result p0
+
+    .line 9
+    if-eqz p0, :cond_0
+
+    .line 10
     .line 11
-    :cond_0
-    instance-of v0, p2, [S
+    const/4 p0, 0x1
 
     .line 12
+    return p0
+
     .line 13
-    if-eqz v0, :cond_1
+    :cond_0
+    const/4 p0, 0x2
 
     .line 14
-    .line 15
-    check-cast p2, [S
+    return p0
+.end method
 
-    .line 16
-    .line 17
-    int-to-short p1, p1
+.method public final f()V
+    .locals 1
 
-    .line 18
-    aput-short p1, p2, p0
+    .line 1
+    iget-object v0, p0, Lsye;->a:Luze;
 
-    .line 19
-    .line 20
+    .line 2
+    .line 3
+    iget p0, p0, Lsye;->b:I
+
+    .line 4
+    .line 5
+    invoke-interface {v0, p0}, Luze;->r(I)V
+
+    .line 6
+    .line 7
+    .line 8
     return-void
+.end method
 
-    .line 21
-    :cond_1
-    check-cast p2, [I
+.method public final g()Z
+    .locals 0
 
-    .line 22
-    .line 23
-    aput p1, p2, p0
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
 
-    .line 24
-    .line 25
-    return-void
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    throw p0
+.end method
+
+.method public final h(J)Z
+    .locals 0
+
+    .line 1
+    iget-object p1, p0, Lsye;->a:Luze;
+
+    .line 2
+    .line 3
+    iget p0, p0, Lsye;->b:I
+
+    .line 4
+    .line 5
+    invoke-interface {p1, p0}, Luze;->g(I)Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result p0
+
+    .line 9
+    return p0
 .end method

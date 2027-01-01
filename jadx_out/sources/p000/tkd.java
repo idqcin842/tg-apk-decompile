@@ -1,34 +1,38 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class tkd extends z5c {
+public final class tkd extends TLMethod {
+    public int flags;
+    public String title;
+    public int ttl_period;
+    public ArrayList<sxb> users;
 
-    /* renamed from: c */
-    public static final Object f70742c = new Object();
-
-    /* renamed from: b */
-    public Object f70743b;
-
-    public tkd(Object obj) {
-        super((byte) 10);
-        this.f70743b = obj;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return d1d.m4307a(inputSerializedData, i, z);
     }
 
-    @Override // java.util.Iterator
-    public final boolean hasNext() {
-        return this.f70743b != f70742c;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.createChat";
     }
 
-    @Override // java.util.Iterator
-    public final Object next() {
-        Object obj = this.f70743b;
-        Object obj2 = f70742c;
-        if (obj != obj2) {
-            this.f70743b = obj2;
-            return obj;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1831936556);
+        outputSerializedData.writeInt32(this.flags);
+        Vector.serialize(outputSerializedData, this.users);
+        outputSerializedData.writeString(this.title);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeInt32(this.ttl_period);
         }
-        ix5.m12223g();
-        return null;
     }
 }

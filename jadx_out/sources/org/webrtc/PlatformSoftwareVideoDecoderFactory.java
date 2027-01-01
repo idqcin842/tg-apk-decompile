@@ -4,24 +4,24 @@ import android.media.MediaCodecInfo;
 import org.webrtc.EglBase;
 import org.webrtc.Predicate;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 public class PlatformSoftwareVideoDecoderFactory extends MediaCodecVideoDecoderFactory {
     private static final Predicate<MediaCodecInfo> defaultAllowedPredicate = new Predicate<MediaCodecInfo>() { // from class: org.webrtc.PlatformSoftwareVideoDecoderFactory.1
         @Override // org.webrtc.Predicate
         public final Predicate<MediaCodecInfo> and(Predicate<? super MediaCodecInfo> predicate) {
-            return new Predicate.C13692(predicate);
+            return new Predicate.C13642(predicate);
         }
 
         @Override // org.webrtc.Predicate
         public final Predicate<MediaCodecInfo> negate() {
-            return new Predicate.C13703();
+            return new Predicate.C13653();
         }
 
         @Override // org.webrtc.Predicate
         /* renamed from: or */
-        public final Predicate<MediaCodecInfo> mo20921or(Predicate<? super MediaCodecInfo> predicate) {
-            return new Predicate.C13681(predicate);
+        public final Predicate<MediaCodecInfo> mo21923or(Predicate<? super MediaCodecInfo> predicate) {
+            return new Predicate.C13631(predicate);
         }
 
         @Override // org.webrtc.Predicate

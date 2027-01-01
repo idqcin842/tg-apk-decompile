@@ -1,81 +1,92 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
-import android.animation.AnimatorSet;
-import org.telegram.p006ui.C1299p;
+import org.telegram.messenger.Utilities;
+import org.telegram.messenger.web.R;
+import org.telegram.p006ui.TwoStepVerificationActivity;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class k08 extends AnimatorListenerAdapter {
+public final /* synthetic */ class k08 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f35558a;
+    public final /* synthetic */ byte f35731a;
 
     /* renamed from: b */
-    public final /* synthetic */ boolean f35559b;
+    public final /* synthetic */ m08 f35732b;
 
     /* renamed from: c */
-    public final /* synthetic */ C1299p f35560c;
+    public final /* synthetic */ TLRPC.TL_error f35733c;
 
-    public /* synthetic */ k08(C1299p c1299p, boolean z, byte b) {
-        this.f35558a = b;
-        this.f35560c = c1299p;
-        this.f35559b = z;
+    /* renamed from: d */
+    public final /* synthetic */ TLObject f35734d;
+
+    public /* synthetic */ k08(m08 m08Var, TLObject tLObject, TLRPC.TL_error tL_error) {
+        this.f35731a = (byte) 0;
+        this.f35732b = m08Var;
+        this.f35734d = tLObject;
+        this.f35733c = tL_error;
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationCancel(Animator animator) {
-        byte b = this.f35558a;
-        C1299p c1299p = this.f35560c;
-        switch (b) {
+    @Override // java.lang.Runnable
+    public final void run() {
+        switch (this.f35731a) {
             case 0:
-                AnimatorSet animatorSet = c1299p.f54776w;
-                if (animatorSet != null && animatorSet.equals(animator)) {
-                    c1299p.f54776w = null;
+                m08 m08Var = this.f35732b;
+                TLObject tLObject = this.f35734d;
+                TLRPC.TL_error tL_error = this.f35733c;
+                v08 v08Var = m08Var.f42157e;
+                if (tLObject instanceof Vector) {
+                    v08Var.f77154H = new prc();
+                    Vector vector = (Vector) tLObject;
+                    int size = vector.objects.size();
+                    for (int i = 0; i < size; i++) {
+                        v08Var.f77154H.values.add((xbc) vector.objects.get(i));
+                    }
+                    m08Var.m16041a();
+                    break;
+                } else {
+                    if ("APP_VERSION_OUTDATED".equals(tL_error.text)) {
+                        AbstractC1059mk.m16846u0(v08Var.getParentActivity(), x96.m31732M0(2131743202, null), true);
+                    } else {
+                        v08Var.m29618X1(x96.m31732M0(R.string.AppName, null), tL_error.text);
+                    }
+                    v08Var.m29620Y1(true, false);
+                    break;
+                }
+            case 1:
+                m08 m08Var2 = this.f35732b;
+                TLRPC.TL_error tL_error2 = this.f35733c;
+                TLObject tLObject2 = this.f35734d;
+                if (tL_error2 == null) {
+                    hsc hscVar = (hsc) tLObject2;
+                    m08Var2.f42157e.f77172N = hscVar;
+                    TwoStepVerificationActivity.m21338n0(hscVar);
+                    m08Var2.m16042b();
                     break;
                 }
                 break;
             default:
-                AnimatorSet animatorSet2 = c1299p.f54776w;
-                if (animatorSet2 != null && animatorSet2.equals(animator)) {
-                    c1299p.f54776w = null;
+                m08 m08Var3 = this.f35732b;
+                TLRPC.TL_error tL_error3 = this.f35733c;
+                TLObject tLObject3 = this.f35734d;
+                if (tL_error3 == null) {
+                    hsc hscVar2 = (hsc) tLObject3;
+                    m08Var3.f42157e.f77172N = hscVar2;
+                    TwoStepVerificationActivity.m21338n0(hscVar2);
+                    Utilities.f52011e.m31119b(new j08(m08Var3, m08Var3.f42154b, m08Var3.f42156d, (byte) 0));
                     break;
                 }
                 break;
         }
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        byte b = this.f35558a;
-        boolean z = this.f35559b;
-        C1299p c1299p = this.f35560c;
-        switch (b) {
-            case 0:
-                AnimatorSet animatorSet = c1299p.f54776w;
-                if (animatorSet != null && animatorSet.equals(animator)) {
-                    if (!z) {
-                        c1299p.f54769r.setVisibility(4);
-                        break;
-                    } else {
-                        c1299p.f54764n.getContentView().setVisibility(4);
-                        break;
-                    }
-                }
-                break;
-            default:
-                AnimatorSet animatorSet2 = c1299p.f54776w;
-                if (animatorSet2 != null && animatorSet2.equals(animator)) {
-                    if (!z) {
-                        c1299p.f54771s.setVisibility(4);
-                        break;
-                    } else {
-                        c1299p.f54727V.setVisibility(4);
-                        break;
-                    }
-                }
-                break;
-        }
+    public /* synthetic */ k08(m08 m08Var, TLRPC.TL_error tL_error, TLObject tLObject, byte b) {
+        this.f35731a = b;
+        this.f35732b = m08Var;
+        this.f35733c = tL_error;
+        this.f35734d = tLObject;
     }
 }

@@ -1,38 +1,20 @@
 package p000;
 
-import p003j$.util.Objects;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class fv7 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public interface fv7 {
+    /* renamed from: D */
+    void mo7474D();
 
     /* renamed from: a */
-    public final Object f19821a;
+    void mo7475a();
 
     /* renamed from: b */
-    public final Object f19822b;
+    void mo7476b();
 
-    public fv7(Object obj, Object obj2) {
-        this.f19821a = obj;
-        this.f19822b = obj2;
-    }
+    /* renamed from: c */
+    void mo7477c(int i);
 
-    public final boolean equals(Object obj) {
-        if (!(obj instanceof fv7)) {
-            return false;
-        }
-        fv7 fv7Var = (fv7) obj;
-        return Objects.equals(fv7Var.f19821a, this.f19821a) && Objects.equals(fv7Var.f19822b, this.f19822b);
-    }
-
-    public final int hashCode() {
-        Object obj = this.f19821a;
-        int hashCode = obj == null ? 0 : obj.hashCode();
-        Object obj2 = this.f19822b;
-        return hashCode ^ (obj2 != null ? obj2.hashCode() : 0);
-    }
-
-    public final String toString() {
-        return "Pair{" + this.f19821a + " " + this.f19822b + "}";
-    }
+    /* renamed from: t */
+    void mo7478t();
 }

@@ -1,37 +1,33 @@
 package p000;
 
-import android.content.Context;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class f0d {
+public final class f0d extends TLObject {
+    public byte[] seed;
+    public long stake_ton_amount;
+    public long ton_amount;
 
-    /* renamed from: b */
-    public static final f0d f17098b;
-
-    /* renamed from: a */
-    public il4 f17099a;
-
-    static {
-        f0d f0dVar = new f0d();
-        f0dVar.f17099a = null;
-        f17098b = f0dVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.emojiGameOutcome";
     }
 
-    /* renamed from: a */
-    public static il4 m7122a(Context context) {
-        il4 il4Var;
-        f0d f0dVar = f17098b;
-        synchronized (f0dVar) {
-            il4Var = f0dVar.f17099a;
-            if (il4Var == null) {
-                if (context.getApplicationContext() != null) {
-                    context = context.getApplicationContext();
-                }
-                il4Var = new il4((Object) context, (byte) 17);
-                f0dVar.f17099a = il4Var;
-            }
-        }
-        return il4Var;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.seed = inputSerializedData.readByteArray(z);
+        this.stake_ton_amount = inputSerializedData.readInt64(z);
+        this.ton_amount = inputSerializedData.readInt64(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-634726841);
+        outputSerializedData.writeByteArray(this.seed);
+        outputSerializedData.writeInt64(this.stake_ton_amount);
+        outputSerializedData.writeInt64(this.ton_amount);
     }
 }

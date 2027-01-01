@@ -1,314 +1,322 @@
-.class public final Lda8;
-.super Landroid/transition/Fade;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lda8;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final synthetic a:Lorg/telegram/ui/PhotoViewer;
 
-.field public final synthetic b:Z
+.field public final synthetic b:F
 
-.field public final synthetic c:Z
+.field public final synthetic c:F
 
-.field public final synthetic d:Lorg/telegram/ui/PhotoViewer;
+.field public final synthetic d:F
+
+.field public final synthetic e:F
+
+.field public final synthetic f:Landroid/view/View;
+
+.field public final synthetic g:F
+
+.field public final synthetic h:F
+
+.field public final synthetic i:F
 
 
 # direct methods
-.method public constructor <init>(Lorg/telegram/ui/PhotoViewer;ZZB)V
+.method public synthetic constructor <init>(Lorg/telegram/ui/PhotoViewer;FFFFLandroid/view/View;FFF)V
     .locals 0
 
     .line 1
-    iput-byte p4, p0, Lda8;->a:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    packed-switch p4, :pswitch_data_0
-
     .line 4
+    iput-object p1, p0, Lda8;->a:Lorg/telegram/ui/PhotoViewer;
+
     .line 5
     .line 6
-    iput-object p1, p0, Lda8;->d:Lorg/telegram/ui/PhotoViewer;
+    iput p2, p0, Lda8;->b:F
 
     .line 7
     .line 8
-    iput-boolean p2, p0, Lda8;->b:Z
+    iput p3, p0, Lda8;->c:F
 
     .line 9
     .line 10
-    iput-boolean p3, p0, Lda8;->c:Z
+    iput p4, p0, Lda8;->d:F
 
     .line 11
     .line 12
-    const/4 p1, 0x1
+    iput p5, p0, Lda8;->e:F
 
     .line 13
-    invoke-direct {p0, p1}, Landroid/transition/Fade;-><init>(I)V
-
     .line 14
+    iput-object p6, p0, Lda8;->f:Landroid/view/View;
+
     .line 15
     .line 16
-    return-void
+    iput p7, p0, Lda8;->g:F
 
     .line 17
-    :pswitch_0
-    iput-object p1, p0, Lda8;->d:Lorg/telegram/ui/PhotoViewer;
-
     .line 18
+    iput p8, p0, Lda8;->h:F
+
     .line 19
-    iput-boolean p2, p0, Lda8;->b:Z
-
     .line 20
+    iput p9, p0, Lda8;->i:F
+
     .line 21
-    iput-boolean p3, p0, Lda8;->c:Z
-
     .line 22
-    .line 23
-    const/4 p1, 0x2
-
-    .line 24
-    invoke-direct {p0, p1}, Landroid/transition/Fade;-><init>(I)V
-
-    .line 25
-    .line 26
-    .line 27
     return-void
-
-    .line 28
-    nop
-
-    .line 29
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
 .end method
 
 
 # virtual methods
-.method public final onAppear(Landroid/view/ViewGroup;Landroid/view/View;Landroid/transition/TransitionValues;Landroid/transition/TransitionValues;)Landroid/animation/Animator;
-    .locals 1
+.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
+    .locals 7
 
     .line 1
-    iget-byte v0, p0, Lda8;->a:B
+    sget-object v0, Lorg/telegram/ui/PhotoViewer;->i9:[Landroid/graphics/drawable/Drawable;
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
     .line 4
     .line 5
     .line 6
-    invoke-super {p0, p1, p2, p3, p4}, Landroid/transition/Fade;->onAppear(Landroid/view/ViewGroup;Landroid/view/View;Landroid/transition/TransitionValues;Landroid/transition/TransitionValues;)Landroid/animation/Animator;
-
-    .line 7
-    .line 8
-    .line 9
-    move-result-object p0
-
-    .line 10
-    return-object p0
-
-    .line 11
-    :pswitch_0
-    invoke-super {p0, p1, p2, p3, p4}, Landroid/transition/Fade;->onAppear(Landroid/view/ViewGroup;Landroid/view/View;Landroid/transition/TransitionValues;Landroid/transition/TransitionValues;)Landroid/animation/Animator;
-
-    .line 12
-    .line 13
-    .line 14
     move-result-object p1
 
+    .line 7
+    check-cast p1, Ljava/lang/Float;
+
+    .line 8
+    .line 9
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p1
+
+    .line 13
+    iget-object v0, p0, Lda8;->a:Lorg/telegram/ui/PhotoViewer;
+
+    .line 14
     .line 15
-    iget-boolean p3, p0, Lda8;->b:Z
+    iget-object v1, v0, Lorg/telegram/ui/PhotoViewer;->A3:Landroid/widget/ImageView;
 
     .line 16
     .line 17
-    if-eqz p3, :cond_0
+    iget v2, p0, Lda8;->b:F
 
     .line 18
     .line 19
-    iget-boolean p3, p0, Lda8;->c:Z
+    const/high16 v3, 0x3f800000    # 1.0f
 
     .line 20
     .line 21
-    if-nez p3, :cond_0
+    if-eqz v1, :cond_0
 
     .line 22
     .line 23
-    iget-object p3, p0, Lda8;->d:Lorg/telegram/ui/PhotoViewer;
+    sub-float v4, v3, p1
 
     .line 24
     .line 25
-    iget-object p3, p3, Lorg/telegram/ui/PhotoViewer;->R1:Lqa8;
+    mul-float v5, v2, v4
 
     .line 26
     .line 27
-    if-ne p2, p3, :cond_0
+    iget v6, p0, Lda8;->c:F
 
     .line 28
     .line 29
-    new-instance p2, Lmw7;
+    mul-float/2addr v6, p1
 
     .line 30
+    add-float/2addr v6, v5
+
     .line 31
-    const/16 p3, 0xd
+    invoke-virtual {v1, v6}, Landroid/view/View;->setTranslationX(F)V
 
     .line 32
     .line 33
-    invoke-direct {p2, p0, p3}, Lmw7;-><init>(Ljava/lang/Object;B)V
-
     .line 34
+    iget-object v1, v0, Lorg/telegram/ui/PhotoViewer;->A3:Landroid/widget/ImageView;
+
     .line 35
     .line 36
-    invoke-virtual {p1, p2}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+    iget v5, p0, Lda8;->d:F
 
     .line 37
     .line 38
+    mul-float/2addr v5, v4
+
     .line 39
-    move-object p2, p1
+    iget v4, p0, Lda8;->e:F
 
     .line 40
-    check-cast p2, Landroid/animation/ObjectAnimator;
-
     .line 41
+    mul-float/2addr v4, p1
+
     .line 42
-    new-instance p3, Li56;
+    add-float/2addr v4, v5
 
     .line 43
-    .line 44
-    const/16 p4, 0xb
+    invoke-virtual {v1, v4}, Landroid/view/View;->setTranslationY(F)V
 
+    .line 44
     .line 45
     .line 46
-    invoke-direct {p3, p0, p4}, Li56;-><init>(Ljava/lang/Object;B)V
+    iget-object v1, v0, Lorg/telegram/ui/PhotoViewer;->A3:Landroid/widget/ImageView;
 
     .line 47
     .line 48
-    .line 49
-    invoke-virtual {p2, p3}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+    invoke-virtual {v1}, Landroid/view/View;->invalidateOutline()V
 
+    .line 49
     .line 50
     .line 51
-    .line 52
     :cond_0
-    return-object p1
+    sub-float/2addr v3, p1
+
+    .line 52
+    mul-float/2addr v2, v3
 
     .line 53
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
+    iget v1, p0, Lda8;->g:F
 
-.method public final onDisappear(Landroid/view/ViewGroup;Landroid/view/View;Landroid/transition/TransitionValues;Landroid/transition/TransitionValues;)Landroid/animation/Animator;
-    .locals 1
+    .line 54
+    .line 55
+    mul-float/2addr v1, p1
 
-    .line 1
-    iget-byte v0, p0, Lda8;->a:B
+    .line 56
+    add-float/2addr v1, v2
 
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
+    .line 57
+    iget-object v2, p0, Lda8;->f:Landroid/view/View;
 
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0, p1, p2, p3, p4}, Landroid/transition/Fade;->onDisappear(Landroid/view/ViewGroup;Landroid/view/View;Landroid/transition/TransitionValues;Landroid/transition/TransitionValues;)Landroid/animation/Animator;
+    .line 58
+    .line 59
+    invoke-virtual {v2, v1}, Landroid/view/View;->setTranslationX(F)V
 
-    .line 7
-    .line 8
-    .line 9
-    move-result-object p0
+    .line 60
+    .line 61
+    .line 62
+    iget v1, p0, Lda8;->h:F
 
-    .line 10
-    return-object p0
+    .line 63
+    .line 64
+    mul-float/2addr v1, v3
 
-    .line 11
-    :pswitch_0
-    invoke-super {p0, p1, p2, p3, p4}, Landroid/transition/Fade;->onDisappear(Landroid/view/ViewGroup;Landroid/view/View;Landroid/transition/TransitionValues;Landroid/transition/TransitionValues;)Landroid/animation/Animator;
+    .line 65
+    iget p0, p0, Lda8;->i:F
 
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p1
+    .line 66
+    .line 67
+    mul-float/2addr p0, p1
 
-    .line 15
-    iget-boolean p3, p0, Lda8;->b:Z
+    .line 68
+    add-float/2addr p0, v1
 
-    .line 16
-    .line 17
-    if-nez p3, :cond_0
+    .line 69
+    invoke-virtual {v2, p0}, Landroid/view/View;->setTranslationY(F)V
 
-    .line 18
-    .line 19
-    iget-boolean p3, p0, Lda8;->c:Z
+    .line 70
+    .line 71
+    .line 72
+    invoke-virtual {v2}, Landroid/view/View;->invalidateOutline()V
 
-    .line 20
-    .line 21
-    if-eqz p3, :cond_0
+    .line 73
+    .line 74
+    .line 75
+    iget-object p0, v0, Lorg/telegram/ui/PhotoViewer;->I2:Lkc8;
 
-    .line 22
-    .line 23
-    iget-object p3, p0, Lda8;->d:Lorg/telegram/ui/PhotoViewer;
+    .line 76
+    .line 77
+    if-eqz p0, :cond_1
 
-    .line 24
-    .line 25
-    iget-object p3, p3, Lorg/telegram/ui/PhotoViewer;->R1:Lqa8;
+    .line 78
+    .line 79
+    invoke-virtual {v2}, Landroid/view/View;->getTranslationX()F
 
-    .line 26
-    .line 27
-    if-ne p2, p3, :cond_0
+    .line 80
+    .line 81
+    .line 82
+    move-result p1
 
-    .line 28
-    .line 29
-    new-instance p2, Lmw7;
+    .line 83
+    invoke-virtual {p0, p1}, Landroid/view/View;->setTranslationX(F)V
 
-    .line 30
-    .line 31
-    const/16 p3, 0xe
+    .line 84
+    .line 85
+    .line 86
+    iget-object p0, v0, Lorg/telegram/ui/PhotoViewer;->I2:Lkc8;
 
-    .line 32
-    .line 33
-    invoke-direct {p2, p0, p3}, Lmw7;-><init>(Ljava/lang/Object;B)V
+    .line 87
+    .line 88
+    invoke-virtual {v2}, Landroid/view/View;->getTranslationY()F
 
-    .line 34
-    .line 35
-    .line 36
-    invoke-virtual {p1, p2}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+    .line 89
+    .line 90
+    .line 91
+    move-result p1
 
-    .line 37
-    .line 38
-    .line 39
-    move-object p2, p1
+    .line 92
+    invoke-virtual {p0, p1}, Landroid/view/View;->setTranslationY(F)V
 
-    .line 40
-    check-cast p2, Landroid/animation/ObjectAnimator;
+    .line 93
+    .line 94
+    .line 95
+    iget-object p0, v0, Lorg/telegram/ui/PhotoViewer;->I2:Lkc8;
 
-    .line 41
-    .line 42
-    new-instance p3, Li56;
+    .line 96
+    .line 97
+    invoke-virtual {v2}, Landroid/view/View;->getScaleX()F
 
-    .line 43
-    .line 44
-    const/16 p4, 0xc
+    .line 98
+    .line 99
+    .line 100
+    move-result p1
 
-    .line 45
-    .line 46
-    invoke-direct {p3, p0, p4}, Li56;-><init>(Ljava/lang/Object;B)V
+    .line 101
+    invoke-virtual {p0, p1}, Landroid/view/View;->setScaleX(F)V
 
-    .line 47
-    .line 48
-    .line 49
-    invoke-virtual {p2, p3}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+    .line 102
+    .line 103
+    .line 104
+    iget-object p0, v0, Lorg/telegram/ui/PhotoViewer;->I2:Lkc8;
 
-    .line 50
-    .line 51
-    .line 52
-    :cond_0
-    return-object p1
+    .line 105
+    .line 106
+    invoke-virtual {v2}, Landroid/view/View;->getScaleY()F
 
-    .line 53
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
+    .line 107
+    .line 108
+    .line 109
+    move-result p1
+
+    .line 110
+    invoke-virtual {p0, p1}, Landroid/view/View;->setScaleY(F)V
+
+    .line 111
+    .line 112
+    .line 113
+    iget-object p0, v0, Lorg/telegram/ui/PhotoViewer;->I2:Lkc8;
+
+    .line 114
+    .line 115
+    invoke-virtual {p0}, Landroid/view/View;->invalidateOutline()V
+
+    .line 116
+    .line 117
+    .line 118
+    :cond_1
+    return-void
 .end method

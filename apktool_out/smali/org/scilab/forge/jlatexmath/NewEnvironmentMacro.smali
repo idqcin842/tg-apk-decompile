@@ -1,6 +1,6 @@
 .class public Lorg/scilab/forge/jlatexmath/NewEnvironmentMacro;
 .super Lorg/scilab/forge/jlatexmath/NewCommandMacro;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # direct methods
@@ -24,7 +24,7 @@
 
     .line 2
     .line 3
-    invoke-static {p0, v0}, Lxf4;->o(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0}, Lhb4;->q(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 4
     .line 5
@@ -145,7 +145,7 @@
 
     .line 25
     .line 26
-    invoke-static {p0, v2}, Lxf4;->o(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v2}, Lhb4;->q(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 27
     .line 28
@@ -224,7 +224,7 @@
 
     .line 67
     .line 68
-    invoke-static {p1, p0, p2}, Lxf4;->x(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0, p2}, Lfk6;->o(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 69
     .line 70
@@ -232,7 +232,7 @@
     move-result-object p0
 
     .line 72
-    invoke-static {p0}, Luj0;->i(Ljava/lang/String;)V
+    invoke-static {p0}, Ltk0;->k(Ljava/lang/String;)V
 
     .line 73
     .line 74

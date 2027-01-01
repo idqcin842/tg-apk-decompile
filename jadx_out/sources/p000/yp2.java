@@ -1,60 +1,231 @@
 package p000;
 
-import java.util.concurrent.TimeUnit;
-import java.util.function.LongSupplier;
+import android.content.SharedPreferences;
+import android.text.TextUtils;
+import java.util.HashSet;
+import java.util.Iterator;
+import java.util.Set;
+import p003j$.util.DesugarCollections;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class yp2 extends gp2 {
+public final class yp2 extends op2 {
 
     /* renamed from: d */
-    public int f87917d;
+    public final /* synthetic */ byte f90541d;
 
     /* renamed from: e */
-    public C1437pr f87918e;
+    public final Object f90542e;
 
     /* renamed from: f */
-    public TimeUnit f87919f;
+    public final int f90543f;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r4v1, types: [xp2] */
-    /* JADX WARN: Type inference failed for: r5v0, types: [gp2, yp2] */
-    /* renamed from: u */
-    public final zp2 m31811u(up2 up2Var) {
-        if (this.f87918e == null) {
-            long j = this.f87917d;
-            m9748r(j >= 0 && j <= Long.MAX_VALUE, Long.valueOf(j));
+    /* renamed from: g */
+    public volatile Object f90544g;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public yp2(String str, Set set, int i, byte b) {
+        super(str);
+        this.f90541d = b;
+        switch (b) {
+            case 1:
+                super(str);
+                Set unmodifiableSet = DesugarCollections.unmodifiableSet(new HashSet(set));
+                this.f90542e = unmodifiableSet;
+                this.f90543f = i;
+                this.f90544g = unmodifiableSet;
+                break;
+            default:
+                Set unmodifiableSet2 = DesugarCollections.unmodifiableSet(new HashSet(set));
+                this.f90542e = unmodifiableSet2;
+                this.f90543f = i;
+                this.f90544g = unmodifiableSet2;
+                break;
         }
-        if (this.f87919f == null) {
-            throw new IllegalStateException("ConfigTime " + m9749s() + " without a unit");
-        }
-        String m9749s = m9749s();
-        C1437pr c1437pr = this.f87918e;
-        if (c1437pr == null) {
-            final long j2 = this.f87917d;
-            c1437pr = new LongSupplier(j2) { // from class: xp2
-
-                /* renamed from: a */
-                public final /* synthetic */ int f84536a;
-
-                {
-                    this.f84536a = (int) j2;
-                }
-
-                @Override // java.util.function.LongSupplier
-                public final long getAsLong() {
-                    return this.f84536a;
-                }
-            };
-        }
-        zp2 zp2Var = new zp2(m9749s, c1437pr, this.f87919f, this.f24612a);
-        m9747q(up2Var, zp2Var);
-        return zp2Var;
     }
 
-    /* renamed from: v */
-    public final void m31812v(long j) {
-        this.f87917d = (int) j;
-        this.f87918e = null;
+    @Override // p000.op2
+    /* renamed from: b */
+    public final boolean mo14423b(SharedPreferences.Editor editor, pyb pybVar) {
+        String str;
+        switch (this.f90541d) {
+            case 0:
+                if (pybVar instanceof qyb) {
+                    qyb qybVar = (qyb) pybVar;
+                    HashSet hashSet = new HashSet();
+                    int size = qybVar.value.size();
+                    for (int i = 0; i < size; i++) {
+                        pyb pybVar2 = qybVar.value.get(i);
+                        if (pybVar2 instanceof tyb) {
+                            double d = ((tyb) pybVar2).value;
+                            if (d == Math.rint(d) && Math.abs(d) < 9.223372036854776E18d) {
+                                hashSet.add(Long.valueOf((long) d));
+                            }
+                        } else if (pybVar2 instanceof vyb) {
+                            String str2 = ((vyb) pybVar2).value;
+                            Long l = null;
+                            if (str2 != null) {
+                                try {
+                                    l = Long.valueOf(Long.parseLong(str2));
+                                } catch (NumberFormatException unused) {
+                                }
+                            }
+                            if (l != null) {
+                                hashSet.add(l);
+                            }
+                        }
+                    }
+                    if (!hashSet.equals((Set) this.f90544g)) {
+                        this.f90544g = DesugarCollections.unmodifiableSet(hashSet);
+                        HashSet hashSet2 = new HashSet();
+                        Iterator it = hashSet.iterator();
+                        while (it.hasNext()) {
+                            hashSet2.add(Long.toString(((Long) it.next()).longValue()));
+                        }
+                        editor.putStringSet(m18781e(), hashSet2);
+                        break;
+                    }
+                }
+                break;
+            case 1:
+                if (pybVar instanceof qyb) {
+                    qyb qybVar2 = (qyb) pybVar;
+                    HashSet hashSet3 = new HashSet();
+                    int size2 = qybVar2.value.size();
+                    for (int i2 = 0; i2 < size2; i2++) {
+                        pyb pybVar3 = qybVar2.value.get(i2);
+                        if ((pybVar3 instanceof vyb) && (str = ((vyb) pybVar3).value) != null) {
+                            hashSet3.add(str);
+                        }
+                    }
+                    if (!hashSet3.equals((Set) this.f90544g)) {
+                        this.f90544g = DesugarCollections.unmodifiableSet(hashSet3);
+                        editor.putStringSet(m18781e(), new HashSet<>(hashSet3));
+                        break;
+                    }
+                }
+                break;
+            default:
+                if (pybVar instanceof vyb) {
+                    String str3 = ((vyb) pybVar).value;
+                    if (!TextUtils.equals(str3, (String) this.f90544g)) {
+                        this.f90544g = str3;
+                        editor.putString(m18781e(), str3);
+                        break;
+                    }
+                }
+                break;
+        }
+        return true;
+    }
+
+    @Override // p000.op2
+    /* renamed from: c */
+    public final boolean mo14424c(SharedPreferences.Editor editor) {
+        switch (this.f90541d) {
+            case 0:
+                if (this.f90543f == 2 && !((Set) this.f90544g).equals((Set) this.f90542e)) {
+                    this.f90544g = (Set) this.f90542e;
+                    editor.remove(m18781e());
+                    break;
+                }
+                break;
+            case 1:
+                if (this.f90543f == 2 && !((Set) this.f90544g).equals((Set) this.f90542e)) {
+                    this.f90544g = (Set) this.f90542e;
+                    editor.remove(m18781e());
+                    break;
+                }
+                break;
+            default:
+                if (this.f90543f == 2 && !TextUtils.equals((String) this.f90544g, (String) this.f90542e)) {
+                    this.f90544g = (String) this.f90542e;
+                    editor.remove(m18781e());
+                    break;
+                }
+                break;
+        }
+        return true;
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:16:0x007a A[SYNTHETIC] */
+    /* JADX WARN: Removed duplicated region for block: B:20:0x0060 A[SYNTHETIC] */
+    @Override // p000.op2
+    /* renamed from: d */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final void mo14425d(SharedPreferences sharedPreferences) {
+        Long valueOf;
+        switch (this.f90541d) {
+            case 0:
+                try {
+                    Set<String> stringSet = sharedPreferences.getStringSet(m18781e(), null);
+                    if (stringSet == null) {
+                        this.f90544g = (Set) this.f90542e;
+                        break;
+                    } else {
+                        HashSet hashSet = new HashSet();
+                        for (String str : stringSet) {
+                            if (str != null) {
+                                try {
+                                    valueOf = Long.valueOf(Long.parseLong(str));
+                                } catch (NumberFormatException unused) {
+                                }
+                                if (valueOf == null) {
+                                    hashSet.add(valueOf);
+                                }
+                            }
+                            valueOf = null;
+                            if (valueOf == null) {
+                            }
+                        }
+                        this.f90544g = DesugarCollections.unmodifiableSet(hashSet);
+                        break;
+                    }
+                } catch (ClassCastException e) {
+                    u94.m28732g(e);
+                    this.f90544g = (Set) this.f90542e;
+                }
+            case 1:
+                try {
+                    Set<String> stringSet2 = sharedPreferences.getStringSet(m18781e(), null);
+                    this.f90544g = stringSet2 == null ? (Set) this.f90542e : DesugarCollections.unmodifiableSet(new HashSet(stringSet2));
+                    break;
+                } catch (ClassCastException e2) {
+                    u94.m28732g(e2);
+                    this.f90544g = (Set) this.f90542e;
+                    return;
+                }
+            default:
+                try {
+                    this.f90544g = sharedPreferences.getString(m18781e(), (String) this.f90542e);
+                    break;
+                } catch (ClassCastException e3) {
+                    u94.m28732g(e3);
+                    this.f90544g = (String) this.f90542e;
+                    return;
+                }
+        }
+    }
+
+    public final String toString() {
+        switch (this.f90541d) {
+            case 0:
+                return this.f51450a + "=" + ((Set) this.f90544g);
+            case 1:
+                return this.f51450a + "=" + ((Set) this.f90544g);
+            default:
+                return this.f51450a + "=" + ((String) this.f90544g);
+        }
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public yp2(int i, String str, String str2) {
+        super(str);
+        this.f90541d = (byte) 2;
+        this.f90542e = str2;
+        this.f90543f = i;
+        this.f90544g = str2;
     }
 }

@@ -1,317 +1,299 @@
-.class public abstract Lb04;
+.class public final synthetic Lb04;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Lbj8;
 
 
-# static fields
-.field public static final a:Ljava/util/regex/Pattern;
-
-.field public static final b:Ljava/util/regex/Pattern;
-
-.field public static final c:Ljava/util/regex/Pattern;
-
-.field public static final d:Lr2f;
+# instance fields
+.field public final synthetic a:Ljava/lang/String;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public synthetic constructor <init>(Ljava/lang/String;)V
+    .locals 0
 
     .line 1
-    const-string v0, "[\\\\&]"
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-static {v0}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
-
     .line 4
+    iput-object p1, p0, Lb04;->a:Ljava/lang/String;
+
     .line 5
     .line 6
-    move-result-object v0
-
-    .line 7
-    sput-object v0, Lb04;->a:Ljava/util/regex/Pattern;
-
-    .line 8
-    .line 9
-    const-string v0, "\\\\[!\"#$%&\'()*+,./:;<=>?@\\[\\\\\\]^_`{|}~-]|&(?:#x[a-f0-9]{1,6}|#[0-9]{1,7}|[a-z][a-z0-9]{1,31});"
-
-    .line 10
-    .line 11
-    const/4 v1, 0x2
-
-    .line 12
-    invoke-static {v0, v1}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;I)Ljava/util/regex/Pattern;
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-object v0
-
-    .line 16
-    sput-object v0, Lb04;->b:Ljava/util/regex/Pattern;
-
-    .line 17
-    .line 18
-    const-string v0, "(%[a-fA-F0-9]{0,2}|[^:/?#@!$&\'()*+,;=a-zA-Z0-9\\-._~])"
-
-    .line 19
-    .line 20
-    invoke-static {v0}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
-
-    .line 21
-    .line 22
-    .line 23
-    const-string v0, "[ \t\r\n]+"
-
-    .line 24
-    .line 25
-    invoke-static {v0}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
-
-    .line 26
-    .line 27
-    .line 28
-    move-result-object v0
-
-    .line 29
-    sput-object v0, Lb04;->c:Ljava/util/regex/Pattern;
-
-    .line 30
-    .line 31
-    new-instance v0, Lr2f;
-
-    .line 32
-    .line 33
-    const/16 v1, 0x12
-
-    .line 34
-    .line 35
-    invoke-direct {v0, v1}, Lr2f;-><init>(B)V
-
-    .line 36
-    .line 37
-    .line 38
-    sput-object v0, Lb04;->d:Lr2f;
-
-    .line 39
-    .line 40
     return-void
 .end method
 
-.method public static a(Ljava/lang/String;)Ljava/lang/String;
-    .locals 6
+
+# virtual methods
+.method public final apply(Ljava/lang/Object;)Z
+    .locals 3
 
     .line 1
-    sget-object v0, Lb04;->a:Ljava/util/regex/Pattern;
+    check-cast p1, Landroid/media/MediaCodecInfo;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p0}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
+    sget-object v0, Lc04;->a:Lst;
 
     .line 4
     .line 5
-    .line 6
-    move-result-object v0
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
+    .line 6
     .line 7
-    invoke-virtual {v0}, Ljava/util/regex/Matcher;->find()Z
+    const/16 v1, 0x1d
 
     .line 8
     .line 9
-    .line 10
-    move-result v0
+    if-lt v0, v1, :cond_0
 
+    .line 10
     .line 11
-    if-eqz v0, :cond_3
+    invoke-static {p1}, Lle;->o(Landroid/media/MediaCodecInfo;)Z
 
     .line 12
     .line 13
-    sget-object v0, Lb04;->b:Ljava/util/regex/Pattern;
-
     .line 14
+    move-result p0
+
     .line 15
-    invoke-virtual {v0, p0}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
+    return p0
 
     .line 16
-    .line 17
-    .line 18
-    move-result-object v0
+    :cond_0
+    const/4 v2, 0x1
 
+    .line 17
+    if-lt v0, v1, :cond_1
+
+    .line 18
     .line 19
-    invoke-virtual {v0}, Ljava/util/regex/Matcher;->find()Z
+    invoke-static {p1}, Lle;->q(Landroid/media/MediaCodecInfo;)Z
 
     .line 20
     .line 21
     .line 22
-    move-result v1
+    move-result p0
 
     .line 23
-    if-eqz v1, :cond_3
+    goto :goto_0
 
     .line 24
+    :cond_1
+    iget-object p0, p0, Lb04;->a:Ljava/lang/String;
+
     .line 25
-    new-instance v1, Ljava/lang/StringBuilder;
-
     .line 26
-    .line 27
-    invoke-virtual {p0}, Ljava/lang/String;->length()I
+    invoke-static {p0}, Lzd7;->i(Ljava/lang/String;)Z
 
+    .line 27
     .line 28
     .line 29
+    move-result p0
+
     .line 30
-    move-result v2
+    if-nez p0, :cond_4
 
     .line 31
-    add-int/lit8 v2, v2, 0x10
-
     .line 32
-    .line 33
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(I)V
+    invoke-virtual {p1}, Landroid/media/MediaCodecInfo;->getName()Ljava/lang/String;
 
+    .line 33
     .line 34
     .line 35
+    move-result-object p0
+
     .line 36
-    const/4 v2, 0x0
+    invoke-static {p0}, Lsdg;->c(Ljava/lang/String;)Ljava/lang/String;
 
     .line 37
-    move v3, v2
-
     .line 38
-    :cond_0
-    invoke-virtual {v0}, Ljava/util/regex/Matcher;->start()I
-
     .line 39
-    .line 40
-    .line 41
-    move-result v4
+    move-result-object p0
 
+    .line 40
+    const-string p1, "arc."
+
+    .line 41
     .line 42
-    invoke-virtual {v1, p0, v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/CharSequence;II)Ljava/lang/StringBuilder;
+    invoke-virtual {p0, p1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
     .line 43
     .line 44
     .line 45
-    invoke-virtual {v0}, Ljava/util/regex/Matcher;->group()Ljava/lang/String;
+    move-result p1
 
     .line 46
-    .line 47
-    .line 48
-    move-result-object v3
+    const/4 v0, 0x0
 
+    .line 47
+    if-nez p1, :cond_3
+
+    .line 48
     .line 49
-    sget-object v4, Lb04;->d:Lr2f;
+    const-string p1, "omx.google."
 
     .line 50
     .line 51
-    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {p0, p1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
     .line 52
     .line 53
     .line 54
-    invoke-virtual {v3, v2}, Ljava/lang/String;->charAt(I)C
+    move-result p1
 
     .line 55
+    if-nez p1, :cond_4
+
     .line 56
     .line 57
-    move-result v4
+    const-string p1, "omx.ffmpeg."
 
     .line 58
-    const/16 v5, 0x5c
-
     .line 59
-    .line 60
-    if-ne v4, v5, :cond_1
+    invoke-virtual {p0, p1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
+    .line 60
     .line 61
     .line 62
-    const/4 v4, 0x1
+    move-result p1
 
     .line 63
-    invoke-virtual {v3}, Ljava/lang/String;->length()I
+    if-nez p1, :cond_4
 
     .line 64
     .line 65
-    .line 66
-    move-result v5
+    const-string p1, "omx.sec."
 
+    .line 66
     .line 67
-    invoke-virtual {v1, v3, v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/CharSequence;II)Ljava/lang/StringBuilder;
+    invoke-virtual {p0, p1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
     .line 68
     .line 69
     .line 70
-    goto :goto_0
+    move-result p1
 
     .line 71
-    :cond_1
-    invoke-static {v3}, Lre5;->a(Ljava/lang/String;)Ljava/lang/String;
+    if-eqz p1, :cond_2
 
     .line 72
     .line 73
-    .line 74
-    move-result-object v3
+    const-string p1, ".sw."
 
+    .line 74
     .line 75
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {p0, p1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     .line 76
     .line 77
     .line 78
-    :goto_0
-    invoke-virtual {v0}, Ljava/util/regex/Matcher;->end()I
+    move-result p1
 
     .line 79
+    if-nez p1, :cond_4
+
     .line 80
     .line 81
-    move-result v3
+    :cond_2
+    const-string p1, "omx.qcom.video.decoder.hevcswvdec"
 
     .line 82
-    invoke-virtual {v0}, Ljava/util/regex/Matcher;->find()Z
-
     .line 83
+    invoke-virtual {p0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
     .line 84
     .line 85
-    move-result v4
-
     .line 86
-    if-nez v4, :cond_0
+    move-result p1
 
     .line 87
-    .line 88
-    invoke-virtual {p0}, Ljava/lang/String;->length()I
+    if-nez p1, :cond_4
 
+    .line 88
     .line 89
+    const-string p1, "c2.android."
+
     .line 90
     .line 91
-    move-result v0
+    invoke-virtual {p0, p1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
     .line 92
-    if-eq v3, v0, :cond_2
-
     .line 93
     .line 94
-    invoke-virtual {p0}, Ljava/lang/String;->length()I
+    move-result p1
 
     .line 95
+    if-nez p1, :cond_4
+
     .line 96
     .line 97
-    move-result v0
+    const-string p1, "c2.google."
 
     .line 98
-    invoke-virtual {v1, p0, v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/CharSequence;II)Ljava/lang/StringBuilder;
-
     .line 99
+    invoke-virtual {p0, p1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
     .line 100
     .line 101
-    :cond_2
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
     .line 102
-    .line 103
-    .line 104
-    move-result-object p0
+    move-result p1
 
+    .line 103
+    if-nez p1, :cond_4
+
+    .line 104
     .line 105
+    const-string p1, "omx."
+
+    .line 106
+    .line 107
+    invoke-virtual {p0, p1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    .line 108
+    .line 109
+    .line 110
+    move-result p1
+
+    .line 111
+    if-nez p1, :cond_3
+
+    .line 112
+    .line 113
+    const-string p1, "c2."
+
+    .line 114
+    .line 115
+    invoke-virtual {p0, p1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    .line 116
+    .line 117
+    .line 118
+    move-result p0
+
+    .line 119
+    if-eqz p0, :cond_4
+
+    .line 120
+    .line 121
     :cond_3
-    return-object p0
+    move p0, v0
+
+    .line 122
+    goto :goto_0
+
+    .line 123
+    :cond_4
+    move p0, v2
+
+    .line 124
+    :goto_0
+    xor-int/2addr p0, v2
+
+    .line 125
+    return p0
 .end method

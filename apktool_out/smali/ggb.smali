@@ -1,176 +1,115 @@
-.class public final Lggb;
-.super Ldgb;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public Lggb;
+.super Lfgb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# instance fields
-.field public final c:Ljava/lang/Runnable;
-
-
-# direct methods
-.method public constructor <init>(JZLjava/lang/Runnable;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0, p1, p2, p3}, Ldgb;-><init>(JZ)V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p4, p0, Lggb;->c:Ljava/lang/Runnable;
-
-    .line 5
-    .line 6
-    return-void
-.end method
+# static fields
+.field public static final constructor:I = -0x8d1f127
 
 
 # virtual methods
-.method public final run()V
+.method public getName()Ljava/lang/String;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lggb;->c:Ljava/lang/Runnable;
+    const-string p0, "botVerification"
 
     .line 2
     .line 3
-    invoke-interface {p0}, Ljava/lang/Runnable;->run()V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
+    return-object p0
 .end method
 
-.method public final toString()Ljava/lang/String;
-    .locals 4
+.method public readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 2
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
 
     .line 2
     .line 3
-    const-string v1, "Task["
-
     .line 4
+    move-result-wide v0
+
     .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    iput-wide v0, p0, Lfgb;->bot_id:J
 
     .line 6
     .line 7
-    .line 8
-    iget-object v1, p0, Lggb;->c:Ljava/lang/Runnable;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
 
+    .line 8
     .line 9
     .line 10
-    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    move-result-wide v0
 
     .line 11
+    iput-wide v0, p0, Lfgb;->icon:J
+
     .line 12
     .line 13
-    move-result-object v2
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 14
-    invoke-virtual {v2}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
+    .line 15
+    .line 16
+    move-result v0
+
+    .line 17
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object p1
+
+    .line 21
+    iput-object p1, p0, Lfgb;->description:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
+
+    .line 22
+    .line 23
+    return-void
+.end method
+
+.method public serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 2
+
+    .line 1
+    const v0, -0x8d1f127
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-wide v0, p0, Lfgb;->bot_id:J
+
+    .line 8
+    .line 9
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
+
+    .line 10
+    .line 11
+    .line 12
+    iget-wide v0, p0, Lfgb;->icon:J
+
+    .line 13
+    .line 14
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
 
     .line 15
     .line 16
     .line 17
-    move-result-object v2
+    iget-object p0, p0, Lfgb;->description:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
 
     .line 18
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 19
+    invoke-virtual {p0, p1}, Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
     .line 20
     .line 21
-    const/16 v2, 0x40
-
     .line 22
-    .line 23
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 24
-    .line 25
-    .line 26
-    invoke-static {v1}, Lb53;->a(Ljava/lang/Object;)Ljava/lang/String;
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-object v1
-
-    .line 30
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 31
-    .line 32
-    .line 33
-    const-string v1, ", "
-
-    .line 34
-    .line 35
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 36
-    .line 37
-    .line 38
-    iget-wide v2, p0, Ldgb;->a:J
-
-    .line 39
-    .line 40
-    invoke-virtual {v0, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    .line 41
-    .line 42
-    .line 43
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 44
-    .line 45
-    .line 46
-    iget-boolean p0, p0, Ldgb;->b:Z
-
-    .line 47
-    .line 48
-    if-eqz p0, :cond_0
-
-    .line 49
-    .line 50
-    const-string p0, "Blocking"
-
-    .line 51
-    .line 52
-    goto :goto_0
-
-    .line 53
-    :cond_0
-    const-string p0, "Non-blocking"
-
-    .line 54
-    .line 55
-    :goto_0
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 56
-    .line 57
-    .line 58
-    const/16 p0, 0x5d
-
-    .line 59
-    .line 60
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 61
-    .line 62
-    .line 63
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 64
-    .line 65
-    .line 66
-    move-result-object p0
-
-    .line 67
-    return-object p0
+    return-void
 .end method

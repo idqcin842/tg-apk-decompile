@@ -1,24 +1,19 @@
 package p000;
 
-import java.util.concurrent.CancellationException;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public interface w71 {
+    /* renamed from: D */
+    boolean mo1645D(String str, p71 p71Var);
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class w71 extends gn2 {
+    /* renamed from: N */
+    String mo1651N();
 
-    /* renamed from: c */
-    public static final /* synthetic */ long f79779c = AbstractC1556sx.f67886a.objectFieldOffset(w71.class.getDeclaredField("_resumed$volatile"));
-    private volatile /* synthetic */ int _resumed$volatile;
+    /* renamed from: X */
+    void mo1659X(zf7 zf7Var);
 
-    /* JADX WARN: Illegal instructions before constructor call */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public w71(u71 u71Var, Throwable th, boolean z) {
-        super(th, z);
-        if (th == null) {
-            th = new CancellationException("Continuation " + u71Var + " was cancelled normally");
-        }
-        this._resumed$volatile = 0;
-    }
+    void onDismiss();
+
+    /* renamed from: x */
+    void mo1695x(String str);
 }

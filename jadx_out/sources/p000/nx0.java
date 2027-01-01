@@ -1,46 +1,28 @@
 package p000;
 
-import org.telegram.messenger.web.R;
+import java.util.function.BiFunction;
+import java.util.function.Function;
+import p003j$.util.function.BiFunction$CC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class nx0 extends tx0 {
-    @Override // p000.tx0
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class nx0 implements BiFunction {
+
     /* renamed from: a */
-    public final float mo17097a() {
-        return 1.0f;
+    public final /* synthetic */ byte f48382a;
+
+    public final /* synthetic */ BiFunction andThen(Function function) {
+        byte b = this.f48382a;
+        return BiFunction$CC.$default$andThen(this, function);
     }
 
-    @Override // p000.tx0
-    /* renamed from: c */
-    public final float mo15989c() {
-        return 1.0f;
-    }
-
-    @Override // p000.tx0
-    /* renamed from: d */
-    public final int mo17098d() {
-        return R.raw.photo_blur;
-    }
-
-    @Override // p000.tx0
-    /* renamed from: f */
-    public final float mo17099f() {
-        return 0.35f;
-    }
-
-    @Override // p000.tx0
-    /* renamed from: h */
-    public final String mo17100h(int i) {
-        if (i == 0) {
-            return "blitWithMaskBlurer";
+    @Override // java.util.function.BiFunction
+    public final Object apply(Object obj, Object obj2) {
+        switch (this.f48382a) {
+            case 0:
+                return Long.valueOf(Math.max(((Long) obj).longValue(), ((Long) obj2).longValue()));
+            default:
+                return Integer.valueOf(((Integer) obj2).intValue() + ((Integer) obj).intValue());
         }
-        if (i == 1) {
-            return "compositeWithMaskBlurer";
-        }
-        if (i != 2) {
-            return null;
-        }
-        return "brush";
     }
 }

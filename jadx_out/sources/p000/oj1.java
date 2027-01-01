@@ -1,68 +1,48 @@
 package p000;
 
-import android.content.Context;
-import android.text.style.CharacterStyle;
+import android.view.View;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class oj1 implements Runnable {
+public final /* synthetic */ class oj1 implements View.OnClickListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f49257a = 1;
+    public final /* synthetic */ byte f50990a;
 
     /* renamed from: b */
-    public final /* synthetic */ int f49258b;
+    public final /* synthetic */ pr1 f50991b;
 
     /* renamed from: c */
-    public final /* synthetic */ byte f49259c;
+    public final /* synthetic */ ArrayList f50992c;
 
-    /* renamed from: d */
-    public final /* synthetic */ Object f49260d;
-
-    /* renamed from: e */
-    public final /* synthetic */ Object f49261e;
-
-    /* renamed from: f */
-    public final /* synthetic */ Object f49262f;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public /* synthetic */ oj1(vr1 vr1Var, int i, int i2, CharacterStyle characterStyle, g92 g92Var) {
-        this.f49260d = vr1Var;
-        this.f49258b = i;
-        this.f49259c = i2;
-        this.f49261e = characterStyle;
-        this.f49262f = g92Var;
+    public /* synthetic */ oj1(pr1 pr1Var, ArrayList arrayList, byte b) {
+        this.f50990a = b;
+        this.f50991b = pr1Var;
+        this.f50992c = arrayList;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f49257a;
-        Object obj = this.f49262f;
-        byte b2 = this.f49259c;
-        int i = this.f49258b;
-        Object obj2 = this.f49261e;
-        Object obj3 = this.f49260d;
-        switch (b) {
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        switch (this.f50990a) {
             case 0:
-                vr1 vr1Var = (vr1) obj3;
-                vr1Var.f77401uc = i;
-                vr1Var.f77415vc = b2;
-                vr1Var.f77430wc = (CharacterStyle) obj2;
-                ((g92) obj).invalidate();
+                pr1 pr1Var = this.f50991b;
+                if (pr1Var.getParentActivity() != null && pr1Var.getParentActivity() != null) {
+                    new lv3(pr1Var, pr1Var.getParentActivity(), pr1Var.f60298Na, this.f50992c).show();
+                    pr1Var.m23721T5(true);
+                    break;
+                }
                 break;
             default:
-                fnc fncVar = (fnc) obj;
-                AbstractC1097nl.m16739e3(new zob(obj3, (Object) new enc(((Context) obj2).getApplicationContext(), i, b2, fncVar), (Object) fncVar, (byte) 28));
+                pr1 pr1Var2 = this.f50991b;
+                rm1 rm1Var = new rm1(pr1Var2, pr1Var2, pr1Var2.getParentActivity(), pr1Var2.f60298Na, this.f50992c, (byte) 1);
+                boolean mo23840g8 = pr1Var2.mo23840g8();
+                rm1Var.f6414j0 = mo23840g8;
+                rm1Var.f6409h = mo23840g8;
+                rm1Var.f6422q0 = false;
+                pr1Var2.m23721T5(false);
+                pr1Var2.showDialog(rm1Var);
                 break;
         }
-    }
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public /* synthetic */ oj1(inc incVar, Context context, int i, int i2, fnc fncVar) {
-        this.f49260d = incVar;
-        this.f49261e = context;
-        this.f49258b = i;
-        this.f49259c = i2;
-        this.f49262f = fncVar;
     }
 }

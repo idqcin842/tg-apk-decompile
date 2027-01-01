@@ -1,162 +1,145 @@
 .class public final synthetic Ljh;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lpd;
+.implements Landroid/content/DialogInterface$OnDismissListener;
 
 
 # instance fields
-.field public final synthetic a:Lr07;
+.field public final synthetic a:B
 
-.field public final synthetic b:I
+.field public final synthetic b:[Z
 
-.field public final synthetic c:Lorg/telegram/ui/ActionBar/e;
-
-.field public final synthetic d:I
-
-.field public final synthetic e:I
-
-.field public final synthetic f:Lw07;
+.field public final synthetic c:Ljava/lang/Runnable;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lr07;ILorg/telegram/ui/ActionBar/e;IILw07;)V
-    .locals 0
+.method public synthetic constructor <init>(Ljava/lang/Runnable;[Z)V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v0, 0x0
 
     .line 2
+    iput-byte v0, p0, Ljh;->a:B
+
     .line 3
     .line 4
-    iput-object p1, p0, Ljh;->a:Lr07;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
     .line 6
-    iput p2, p0, Ljh;->b:I
-
     .line 7
+    iput-object p1, p0, Ljh;->c:Ljava/lang/Runnable;
+
     .line 8
-    iput-object p3, p0, Ljh;->c:Lorg/telegram/ui/ActionBar/e;
-
     .line 9
+    iput-object p2, p0, Ljh;->b:[Z
+
     .line 10
-    iput p4, p0, Ljh;->d:I
-
     .line 11
+    return-void
+.end method
+
+.method public synthetic constructor <init>([ZLjava/lang/Runnable;)V
+    .locals 1
+
     .line 12
-    iput p5, p0, Ljh;->e:I
+    const/4 v0, 0x1
 
-    .line 13
-    .line 14
-    iput-object p6, p0, Ljh;->f:Lw07;
+    iput-byte v0, p0, Ljh;->a:B
 
-    .line 15
-    .line 16
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ljh;->b:[Z
+
+    iput-object p2, p0, Ljh;->c:Ljava/lang/Runnable;
+
     return-void
 .end method
 
 
 # virtual methods
-.method public final p(Lsd;I)V
-    .locals 4
+.method public final onDismiss(Landroid/content/DialogInterface;)V
+    .locals 2
 
     .line 1
-    iget-object p1, p0, Ljh;->a:Lr07;
+    iget-byte p1, p0, Ljh;->a:B
 
     .line 2
     .line 3
-    iget p2, p0, Ljh;->b:I
+    const/4 v0, 0x0
 
     .line 4
+    iget-object v1, p0, Ljh;->c:Ljava/lang/Runnable;
+
     .line 5
-    iget-object v0, p0, Ljh;->c:Lorg/telegram/ui/ActionBar/e;
-
     .line 6
+    iget-object p0, p0, Ljh;->b:[Z
+
     .line 7
-    iget v1, p0, Ljh;->d:I
-
     .line 8
-    .line 9
-    iget v2, p0, Ljh;->e:I
+    packed-switch p1, :pswitch_data_0
 
+    .line 9
     .line 10
     .line 11
-    if-eqz p1, :cond_0
+    aget-boolean p1, p0, v0
 
     .line 12
     .line 13
-    iget-object p1, p1, Lr07;->d:Ljava/util/ArrayList;
+    if-nez p1, :cond_0
 
     .line 14
     .line 15
-    invoke-virtual {p1}, Ljava/util/ArrayList;->isEmpty()Z
+    const/4 p1, 0x1
 
     .line 16
+    aput-boolean p1, p0, v0
+
     .line 17
     .line 18
-    move-result v3
+    if-eqz v1, :cond_0
 
     .line 19
-    if-nez v3, :cond_0
-
     .line 20
-    .line 21
-    invoke-static {p2}, Lh5a;->B(I)Lh5a;
+    invoke-interface {v1}, Ljava/lang/Runnable;->run()V
 
+    .line 21
     .line 22
     .line 23
+    :cond_0
+    return-void
+
     .line 24
-    move-result-object p0
+    :pswitch_0
+    if-eqz v1, :cond_1
 
     .line 25
-    const/4 p2, 0x0
-
     .line 26
-    invoke-virtual {p1, p2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    aget-boolean p0, p0, v0
 
     .line 27
     .line 28
-    .line 29
-    move-result-object p1
+    if-eqz p0, :cond_1
 
+    .line 29
     .line 30
-    check-cast p1, Lw07;
+    invoke-interface {v1}, Ljava/lang/Runnable;->run()V
 
     .line 31
     .line 32
-    add-int/2addr v1, v2
-
     .line 33
-    invoke-virtual {p0, p1, v0, v1, v2}, Lh5a;->t(Lw07;Lorg/telegram/ui/ActionBar/e;II)V
+    :cond_1
+    return-void
 
     .line 34
+    nop
+
     .line 35
-    .line 36
-    return-void
-
-    .line 37
-    :cond_0
-    invoke-static {p2}, Lh5a;->B(I)Lh5a;
-
-    .line 38
-    .line 39
-    .line 40
-    move-result-object p1
-
-    .line 41
-    add-int/2addr v1, v2
-
-    .line 42
-    iget-object p0, p0, Ljh;->f:Lw07;
-
-    .line 43
-    .line 44
-    invoke-virtual {p1, p0, v0, v1, v2}, Lh5a;->t(Lw07;Lorg/telegram/ui/ActionBar/e;II)V
-
-    .line 45
-    .line 46
-    .line 47
-    return-void
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

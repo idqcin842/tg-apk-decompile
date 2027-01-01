@@ -1,31 +1,29 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class wmc implements Runnable {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f81048a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class wmc extends rhc {
+    public long gift_id;
+    public vec state;
 
-    /* renamed from: b */
-    public final /* synthetic */ xmc f81049b;
-
-    public /* synthetic */ wmc(xmc xmcVar, byte b) {
-        this.f81048a = b;
-        this.f81049b = xmcVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateStarGiftAuctionState";
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f81048a;
-        xmc xmcVar = this.f81049b;
-        switch (b) {
-            case 0:
-                AbstractC1097nl.m16739e3(new wmc(xmcVar, (byte) 1));
-                break;
-            default:
-                xmcVar.m30841a();
-                break;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.gift_id = inputSerializedData.readInt64(z);
+        this.state = vec.m30072a(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1222788802);
+        outputSerializedData.writeInt64(this.gift_id);
+        this.state.serializeToStream(outputSerializedData);
     }
 }

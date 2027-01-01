@@ -1,38 +1,84 @@
 package p000;
 
-import android.graphics.Paint;
+import android.view.GestureDetector;
+import android.view.MotionEvent;
+import android.view.View;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class oma extends t06 {
+public final class oma extends GestureDetector.SimpleOnGestureListener {
 
-    /* renamed from: q */
-    public final Paint f49563q;
+    /* renamed from: a */
+    public final /* synthetic */ View f51285a;
 
-    /* renamed from: r */
-    public int f49564r;
+    /* renamed from: b */
+    public final /* synthetic */ ArrayList f51286b;
 
-    /* renamed from: s */
-    public final ckb f49565s;
+    /* renamed from: c */
+    public final /* synthetic */ pma f51287c;
 
-    public oma(kh1 kh1Var, ckb ckbVar) {
-        super(kh1Var, false, null);
-        Paint paint = new Paint();
-        this.f49563q = paint;
-        this.f49564r = 0;
-        this.f49565s = ckbVar;
-        this.f68890c.setStrokeWidth(AbstractC1097nl.m16655O(1.0f));
-        Paint paint2 = this.f68890c;
-        Paint.Style style = Paint.Style.STROKE;
-        paint2.setStyle(style);
-        paint.setStyle(style);
-        this.f68890c.setAntiAlias(false);
+    /* renamed from: d */
+    public final /* synthetic */ ti0 f51288d;
+
+    public oma(ti0 ti0Var, View view, ArrayList arrayList, pma pmaVar) {
+        this.f51288d = ti0Var;
+        this.f51285a = view;
+        this.f51286b = arrayList;
+        this.f51287c = pmaVar;
     }
 
-    @Override // p000.t06
-    /* renamed from: a */
-    public final void mo17846a() {
-        super.mo17846a();
-        this.f49564r = fk2.m7629f(0.3f, gkb.m9653w0(gkb.f23741d6, this.f49565s), this.f68900m);
+    @Override // android.view.GestureDetector.SimpleOnGestureListener, android.view.GestureDetector.OnGestureListener
+    public final boolean onDown(MotionEvent motionEvent) {
+        int x = (int) motionEvent.getX();
+        int y = (int) motionEvent.getY();
+        View view = this.f51285a;
+        int scrollY = view.getScrollY() + y;
+        int paddingLeft = x - view.getPaddingLeft();
+        int paddingTop = scrollY - view.getPaddingTop();
+        ti0 ti0Var = this.f51288d;
+        int i = paddingLeft - ti0Var.f72319b;
+        int i2 = paddingTop - ti0Var.f72320c;
+        ArrayList arrayList = this.f51286b;
+        int size = arrayList.size();
+        int i3 = 0;
+        while (i3 < size) {
+            Object obj = arrayList.get(i3);
+            i3++;
+            if (((lma) obj).getBounds().contains(i, i2)) {
+                ti0Var.f72318a = true;
+                return true;
+            }
+        }
+        return false;
+    }
+
+    @Override // android.view.GestureDetector.SimpleOnGestureListener, android.view.GestureDetector.OnGestureListener
+    public final boolean onSingleTapUp(MotionEvent motionEvent) {
+        ti0 ti0Var = this.f51288d;
+        if (ti0Var.f72318a) {
+            View view = this.f51285a;
+            view.playSoundEffect(0);
+            ti0Var.f72318a = false;
+            int x = (int) motionEvent.getX();
+            int scrollY = view.getScrollY() + ((int) motionEvent.getY());
+            int paddingLeft = x - view.getPaddingLeft();
+            int paddingTop = scrollY - view.getPaddingTop();
+            int i = paddingLeft - ti0Var.f72319b;
+            int i2 = paddingTop - ti0Var.f72320c;
+            ArrayList arrayList = this.f51286b;
+            int size = arrayList.size();
+            int i3 = 0;
+            while (i3 < size) {
+                Object obj = arrayList.get(i3);
+                i3++;
+                lma lmaVar = (lma) obj;
+                if (lmaVar.getBounds().contains(i, i2)) {
+                    this.f51287c.mo7618j(lmaVar, i, i2);
+                    return true;
+                }
+            }
+        }
+        return false;
     }
 }

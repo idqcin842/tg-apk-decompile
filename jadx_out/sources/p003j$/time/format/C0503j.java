@@ -4,25 +4,25 @@ import p003j$.time.C0518g;
 import p003j$.time.temporal.EnumC0532a;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.time.format.j */
 /* loaded from: classes4.dex */
 public final class C0503j implements InterfaceC0499f {
 
     /* renamed from: d */
-    public static final String[] f31922d = {"+HH", "+HHmm", "+HH:mm", "+HHMM", "+HH:MM", "+HHMMss", "+HH:MM:ss", "+HHMMSS", "+HH:MM:SS", "+HHmmss", "+HH:mm:ss", "+H", "+Hmm", "+H:mm", "+HMM", "+H:MM", "+HMMss", "+H:MM:ss", "+HMMSS", "+H:MM:SS", "+Hmmss", "+H:mm:ss"};
+    public static final String[] f31944d = {"+HH", "+HHmm", "+HH:mm", "+HHMM", "+HH:MM", "+HHMMss", "+HH:MM:ss", "+HHMMSS", "+HH:MM:SS", "+HHmmss", "+HH:mm:ss", "+H", "+Hmm", "+H:mm", "+HMM", "+H:MM", "+HMMss", "+H:MM:ss", "+HMMSS", "+H:MM:SS", "+Hmmss", "+H:mm:ss"};
 
     /* renamed from: e */
-    public static final C0503j f31923e = new C0503j("+HH:MM:ss", "Z");
+    public static final C0503j f31945e = new C0503j("+HH:MM:ss", "Z");
 
     /* renamed from: a */
-    public final String f31924a;
+    public final String f31946a;
 
     /* renamed from: b */
-    public final int f31925b;
+    public final int f31947b;
 
     /* renamed from: c */
-    public final int f31926c;
+    public final int f31948c;
 
     static {
         new C0503j("+HH:MM:ss", "0");
@@ -32,19 +32,19 @@ public final class C0503j implements InterfaceC0499f {
         Objects.requireNonNull(str, "pattern");
         Objects.requireNonNull(str2, "noOffsetText");
         for (int i = 0; i < 22; i++) {
-            if (f31922d[i].equals(str)) {
-                this.f31925b = i;
-                this.f31926c = i % 11;
-                this.f31924a = str2;
+            if (f31944d[i].equals(str)) {
+                this.f31947b = i;
+                this.f31948c = i % 11;
+                this.f31946a = str2;
                 return;
             }
         }
-        C0518g.m12514c("Invalid zone offset pattern: ".concat(str));
+        C0518g.m12462c("Invalid zone offset pattern: ".concat(str));
         throw null;
     }
 
     /* renamed from: a */
-    public static void m12496a(boolean z, int i, StringBuilder sb) {
+    public static void m12444a(boolean z, int i, StringBuilder sb) {
         sb.append(z ? ":" : "");
         sb.append((char) ((i / 10) + 48));
         sb.append((char) ((i % 10) + 48));
@@ -52,18 +52,18 @@ public final class C0503j implements InterfaceC0499f {
 
     @Override // p003j$.time.format.InterfaceC0499f
     /* renamed from: j */
-    public final boolean mo12493j(C0511r c0511r, StringBuilder sb) {
-        Long m12509a = c0511r.m12509a(EnumC0532a.OFFSET_SECONDS);
+    public final boolean mo12441j(C0511r c0511r, StringBuilder sb) {
+        Long m12457a = c0511r.m12457a(EnumC0532a.OFFSET_SECONDS);
         boolean z = false;
-        if (m12509a == null) {
+        if (m12457a == null) {
             return false;
         }
-        long longValue = m12509a.longValue();
+        long longValue = m12457a.longValue();
         int i = (int) longValue;
         if (longValue != i) {
             throw new ArithmeticException();
         }
-        String str = this.f31924a;
+        String str = this.f31946a;
         if (i == 0) {
             sb.append(str);
             return true;
@@ -73,20 +73,20 @@ public final class C0503j implements InterfaceC0499f {
         int abs3 = Math.abs(i % 60);
         int length = sb.length();
         sb.append(i < 0 ? "-" : "+");
-        if (this.f31925b < 11 || abs >= 10) {
-            m12496a(false, abs, sb);
+        if (this.f31947b < 11 || abs >= 10) {
+            m12444a(false, abs, sb);
         } else {
             sb.append((char) (abs + 48));
         }
-        int i2 = this.f31926c;
+        int i2 = this.f31948c;
         if ((i2 >= 3 && i2 <= 8) || ((i2 >= 9 && abs3 > 0) || (i2 >= 1 && abs2 > 0))) {
-            m12496a(i2 > 0 && i2 % 2 == 0, abs2, sb);
+            m12444a(i2 > 0 && i2 % 2 == 0, abs2, sb);
             abs += abs2;
             if (i2 == 7 || i2 == 8 || (i2 >= 5 && abs3 > 0)) {
                 if (i2 > 0 && i2 % 2 == 0) {
                     z = true;
                 }
-                m12496a(z, abs3, sb);
+                m12444a(z, abs3, sb);
                 abs += abs3;
             }
         }
@@ -98,7 +98,7 @@ public final class C0503j implements InterfaceC0499f {
     }
 
     public final String toString() {
-        String replace = this.f31924a.replace("'", "''");
-        return "Offset(" + f31922d[this.f31925b] + ",'" + replace + "')";
+        String replace = this.f31946a.replace("'", "''");
+        return "Offset(" + f31944d[this.f31947b] + ",'" + replace + "')";
     }
 }

@@ -1,16 +1,45 @@
 package p000;
 
-import org.webrtc.RendererCommon;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class hhc implements RendererCommon.RendererEvents {
-    @Override // org.webrtc.RendererCommon.RendererEvents
-    public final void onFrameResolutionChanged(int i, int i2, int i3) {
-        AbstractC1097nl.m16739e3(new eba((byte) 17));
+public final class hhc extends TLObject {
+    private int flags;
+    public ArrayList<ghc> list = new ArrayList<>();
+    public boolean others_can_append;
+    public boolean others_can_complete;
+    public TLRPC.TL_textWithEntities title;
+
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "todoList";
     }
 
-    @Override // org.webrtc.RendererCommon.RendererEvents
-    public final void onFirstFrameRendered() {
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.others_can_append = TLObject.hasFlag(readInt32, 1);
+        this.others_can_complete = TLObject.hasFlag(this.flags, 2);
+        this.title = TLRPC.TL_textWithEntities.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.list = Vector.deserialize(inputSerializedData, new n3c((byte) 0), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1236871718);
+        int flag = TLObject.setFlag(this.flags, 1, this.others_can_append);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.others_can_complete);
+        this.flags = flag2;
+        outputSerializedData.writeInt32(flag2);
+        this.title.serializeToStream(outputSerializedData);
+        Vector.serialize(outputSerializedData, this.list);
     }
 }

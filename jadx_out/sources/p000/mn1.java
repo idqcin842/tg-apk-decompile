@@ -1,64 +1,50 @@
 package p000;
 
-import android.content.Context;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.tgnet.TLRPC;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class mn1 extends n52 {
+public final /* synthetic */ class mn1 implements ad7 {
 
-    /* renamed from: B0 */
-    public final /* synthetic */ vr1 f42886B0;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public mn1(vr1 vr1Var, Context context, vr1 vr1Var2, boolean z, ckb ckbVar) {
-        super(context, vr1Var2, z, ckbVar);
-        this.f42886B0 = vr1Var;
-    }
-
-    @Override // p000.n52
     /* renamed from: a */
-    public final boolean mo15781a() {
-        boolean z;
-        vr1 vr1Var = this.f42886B0;
-        if (vr1Var.f77314ob || vr1Var.isInPreviewMode()) {
-            return false;
-        }
-        z = ((AbstractC1227e) vr1Var).inBubbleMode;
-        if (z || vr1Var.f77246k0 == null || vr1Var.f76832H3) {
-            return false;
-        }
-        return !vr1Var.m28336j8() || vr1Var.f77437x4;
+    public final /* synthetic */ byte f44504a;
+
+    /* renamed from: b */
+    public final /* synthetic */ boolean f44505b;
+
+    /* renamed from: c */
+    public final /* synthetic */ Object f44506c;
+
+    public /* synthetic */ mn1(byte b, Object obj, boolean z) {
+        this.f44504a = b;
+        this.f44506c = obj;
+        this.f44505b = z;
     }
 
-    @Override // p000.n52
-    /* renamed from: d */
-    public final boolean mo15782d() {
-        vr1 vr1Var = this.f42886B0;
-        TLRPC.User user = vr1Var.f77174f;
-        if (user != null && user.linked_community_id != 0) {
-            vr1Var.showDialog(new fm2(vr1Var, vr1Var.f77174f.linked_community_id, null, null));
-            return true;
+    @Override // p000.ad7
+    /* renamed from: a */
+    public final void mo610a(int i) {
+        byte b = this.f44504a;
+        Object obj = this.f44506c;
+        switch (b) {
+            case 0:
+                pr1 pr1Var = ((nn1) obj).f47616b;
+                if (i > 0 && pr1Var.getParentActivity() != null) {
+                    q01.m24279b0(pr1Var).m24318m(this.f44505b ? p01.f57617K : p01.f57619M, i, 0, 0, pr1Var.f60298Na).mo11281j();
+                    break;
+                }
+                break;
+            default:
+                a11 a11Var = (a11) obj;
+                pr1 pr1Var2 = ((nn1) a11Var.f142c).f47616b;
+                if (i < 50) {
+                    pr1Var2.m23716Sa(pr1Var2.f60803w4, true);
+                    break;
+                } else {
+                    kjb kjbVar = pr1Var2.f60540e;
+                    ioc iocVar = pr1Var2.f60555f;
+                    boolean z = this.f44505b;
+                    AbstractC1059mk.m16839r(pr1Var2, true, kjbVar, iocVar, false, false, false, z, new h91(a11Var, z));
+                    break;
+                }
         }
-        TLRPC.Chat chat = vr1Var.f77159e;
-        if (chat == null || chat.linked_community_id == 0) {
-            return false;
-        }
-        vr1Var.showDialog(new fm2(vr1Var, vr1Var.f77159e.linked_community_id, null, null));
-        return true;
-    }
-
-    @Override // p000.n52
-    /* renamed from: f */
-    public final void mo15783f() {
-        vr1 vr1Var = this.f42886B0;
-        vr1Var.m28036Ba(vr1Var.m28327i8() ? "" : null);
-    }
-
-    @Override // p000.n52
-    /* renamed from: o */
-    public final boolean mo15784o() {
-        return this.f42886B0.f77193g4 == 3;
     }
 }

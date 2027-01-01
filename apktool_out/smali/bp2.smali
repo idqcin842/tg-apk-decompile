@@ -1,19 +1,19 @@
 .class public final synthetic Lbp2;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Ljava/util/concurrent/ThreadFactory;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lorg/telegram/messenger/voip/ConferenceCall;
+.field public final synthetic b:Ljava/lang/String;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lorg/telegram/messenger/voip/ConferenceCall;B)V
+.method public synthetic constructor <init>(Ljava/lang/String;B)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lbp2;->b:Lorg/telegram/messenger/voip/ConferenceCall;
+    iput-object p1, p0, Lbp2;->b:Ljava/lang/String;
 
     .line 4
     .line 5
@@ -35,7 +35,7 @@
 
 
 # virtual methods
-.method public final run()V
+.method public final newThread(Ljava/lang/Runnable;)Ljava/lang/Thread;
     .locals 1
 
     .line 1
@@ -43,7 +43,7 @@
 
     .line 2
     .line 3
-    iget-object p0, p0, Lbp2;->b:Lorg/telegram/messenger/voip/ConferenceCall;
+    iget-object p0, p0, Lbp2;->b:Ljava/lang/String;
 
     .line 4
     .line 5
@@ -52,35 +52,53 @@
     .line 6
     .line 7
     .line 8
-    invoke-static {p0}, Lorg/telegram/messenger/voip/ConferenceCall;->a(Lorg/telegram/messenger/voip/ConferenceCall;)V
+    new-instance v0, Ljava/lang/Thread;
 
     .line 9
     .line 10
+    invoke-direct {v0, p1, p0}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+
     .line 11
-    return-void
-
     .line 12
-    :pswitch_0
-    invoke-static {p0}, Lorg/telegram/messenger/voip/ConferenceCall;->c(Lorg/telegram/messenger/voip/ConferenceCall;)V
-
     .line 13
-    .line 14
-    .line 15
-    return-void
+    return-object v0
 
+    .line 14
+    :pswitch_0
+    new-instance v0, Ljava/lang/Thread;
+
+    .line 15
     .line 16
-    :pswitch_1
-    invoke-static {p0}, Lorg/telegram/messenger/voip/ConferenceCall;->e(Lorg/telegram/messenger/voip/ConferenceCall;)V
+    invoke-direct {v0, p1, p0}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
 
     .line 17
     .line 18
     .line 19
-    return-void
+    return-object v0
 
     .line 20
-    nop
+    :pswitch_1
+    new-instance v0, Ljava/lang/Thread;
 
     .line 21
+    .line 22
+    invoke-direct {v0, p1, p0}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+
+    .line 23
+    .line 24
+    .line 25
+    const/16 p0, 0xa
+
+    .line 26
+    .line 27
+    invoke-virtual {v0, p0}, Ljava/lang/Thread;->setPriority(I)V
+
+    .line 28
+    .line 29
+    .line 30
+    return-object v0
+
+    .line 31
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_1

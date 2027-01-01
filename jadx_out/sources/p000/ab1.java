@@ -1,25 +1,20 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import com.google.android.gms.cast.MediaError;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class ab1 extends xab implements Comparable {
+public final class ab1 extends d89 {
+    @Override // p000.d89
+    /* renamed from: b */
+    public final void mo445b(MediaError mediaError) {
+        u94.m28729d("Chromecast Media Error: " + mediaError);
+    }
 
-    /* renamed from: s */
-    public long f909s;
-
-    @Override // java.lang.Comparable
-    public final int compareTo(Object obj) {
-        ab1 ab1Var = (ab1) obj;
-        if (isEndOfStream() != ab1Var.isEndOfStream()) {
-            return isEndOfStream() ? 1 : -1;
-        }
-        long j = this.f29031e - ab1Var.f29031e;
-        if (j == 0) {
-            j = this.f909s - ab1Var.f909s;
-            if (j == 0) {
-                return 0;
-            }
-        }
-        return j > 0 ? 1 : -1;
+    @Override // p000.d89
+    /* renamed from: g */
+    public final void mo446g() {
+        u94.m28727b("onStatusUpdated");
+        AbstractC1027lp.m15778E();
     }
 }

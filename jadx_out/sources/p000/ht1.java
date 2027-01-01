@@ -1,50 +1,118 @@
 package p000;
 
-import android.content.DialogInterface;
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+import android.graphics.Bitmap;
 import org.telegram.p006ui.Components.ChatActivityEnterView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class ht1 implements DialogInterface.OnDismissListener {
+public final class ht1 extends AnimatorListenerAdapter {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f28115a;
+    public final /* synthetic */ byte f28002a;
 
     /* renamed from: b */
-    public final /* synthetic */ boolean f28116b;
+    public boolean f28003b;
 
     /* renamed from: c */
-    public final /* synthetic */ vk7 f28117c;
+    public final /* synthetic */ ChatActivityEnterView f28004c;
 
-    public /* synthetic */ ht1(vk7 vk7Var, boolean z, byte b) {
-        this.f28115a = b;
-        this.f28117c = vk7Var;
-        this.f28116b = z;
+    public /* synthetic */ ht1(ChatActivityEnterView chatActivityEnterView, boolean z, byte b) {
+        this.f28002a = b;
+        this.f28004c = chatActivityEnterView;
+        this.f28003b = z;
     }
 
-    @Override // android.content.DialogInterface.OnDismissListener
-    public final void onDismiss(DialogInterface dialogInterface) {
-        byte b = this.f28115a;
-        boolean z = this.f28116b;
-        vk7 vk7Var = this.f28117c;
-        switch (b) {
-            case 0:
-                ChatActivityEnterView chatActivityEnterView = (ChatActivityEnterView) vk7Var;
-                int i = ChatActivityEnterView.f50903W7;
-                boolean z2 = AbstractC1014lc.m14741b(chatActivityEnterView.f51053R, chatActivityEnterView.m19005l()) != null;
-                if (z2 || z) {
-                    AbstractC1097nl.m16744f3(new rs1(chatActivityEnterView, z2, (byte) 0), 180L);
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationCancel(Animator animator) {
+        switch (this.f28002a) {
+            case 2:
+                this.f28003b = true;
+                break;
+            case 3:
+                ChatActivityEnterView chatActivityEnterView = this.f28004c;
+                if (animator.equals(chatActivityEnterView.f52925k3)) {
+                    chatActivityEnterView.f52925k3 = null;
                     break;
                 }
+                break;
             default:
-                g8b g8bVar = (g8b) vk7Var;
-                g8bVar.f20838B2 = false;
-                g8bVar.f20909Y0.m10742x(7, true);
-                if (z) {
-                    g8bVar.m8521p(true);
+                super.onAnimationCancel(animator);
+                break;
+        }
+    }
+
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        ut1 ut1Var;
+        byte b = this.f28002a;
+        ChatActivityEnterView chatActivityEnterView = this.f28004c;
+        switch (b) {
+            case 0:
+                chatActivityEnterView.f52565A0 = this.f28003b ? 1.0f : 0.0f;
+                fv1 fv1Var = chatActivityEnterView.f52797Y0;
+                if (fv1Var != null) {
+                    fv1Var.m2996Y();
+                    break;
+                }
+                break;
+            case 1:
+                if (chatActivityEnterView.f52972o9) {
+                    chatActivityEnterView.f52965o2.setVisibility(this.f28003b ? 0 : 8);
+                    break;
+                }
+                break;
+            case 2:
+                if (!this.f28003b) {
+                    float f = ChatActivityEnterView.f52557s9;
+                    chatActivityEnterView.m19992u(1.0f);
+                }
+                chatActivityEnterView.f52759U0.setRotation(0.0f);
+                chatActivityEnterView.f52822a6 = false;
+                zv1 zv1Var = chatActivityEnterView.f52839c1;
+                if (zv1Var != null) {
+                    zv1Var.setScaleX(1.0f);
+                    chatActivityEnterView.f52839c1.setScaleY(1.0f);
+                }
+                ChatActivityEnterView.RecordCircle recordCircle = chatActivityEnterView.f52612F2;
+                if (recordCircle != null) {
+                    recordCircle.f53090S = false;
+                    recordCircle.invalidate();
+                }
+                msa msaVar = chatActivityEnterView.f52704O5;
+                if (msaVar != null) {
+                    msaVar.m17089a();
+                }
+                Bitmap bitmap = chatActivityEnterView.f52734R5;
+                if (bitmap != null) {
+                    bitmap.recycle();
+                    chatActivityEnterView.f52734R5 = null;
+                    break;
+                }
+                break;
+            case 3:
+                if (animator.equals(chatActivityEnterView.f52925k3)) {
+                    chatActivityEnterView.f52894h2.setVisibility(8);
+                    if (this.f28003b && (ut1Var = chatActivityEnterView.f52576B2) != null) {
+                        ut1Var.setVisibility(8);
+                    }
+                    chatActivityEnterView.f52925k3 = null;
+                    break;
+                }
+                break;
+            default:
+                chatActivityEnterView.f52603E2 = null;
+                if (!this.f28003b) {
+                    chatActivityEnterView.f52576B2.setVisibility(8);
                     break;
                 }
                 break;
         }
+    }
+
+    public ht1(ChatActivityEnterView chatActivityEnterView) {
+        this.f28002a = (byte) 2;
+        this.f28004c = chatActivityEnterView;
     }
 }

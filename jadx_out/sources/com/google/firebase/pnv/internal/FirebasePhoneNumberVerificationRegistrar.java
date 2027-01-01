@@ -3,54 +3,54 @@ package com.google.firebase.pnv.internal;
 import android.content.Context;
 import com.google.firebase.components.ComponentRegistrar;
 import java.util.List;
-import p000.InterfaceC0436io;
-import p000.ch0;
-import p000.da3;
-import p000.dj2;
-import p000.hw4;
-import p000.ie4;
-import p000.k1d;
-import p000.kn2;
-import p000.ln2;
-import p000.o1d;
-import p000.q0d;
-import p000.ue4;
-import p000.v04;
-import p000.v1d;
-import p000.wn2;
+import p000.InterfaceC0217cp;
+import p000.a05;
+import p000.ao2;
+import p000.dg4;
+import p000.fj2;
+import p000.gh0;
+import p000.nqf;
+import p000.on2;
+import p000.pg4;
+import p000.pn2;
+import p000.qb3;
+import p000.rqf;
+import p000.ru3;
+import p000.tpf;
+import p000.yqf;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class FirebasePhoneNumberVerificationRegistrar implements ComponentRegistrar {
     /* JADX INFO: Access modifiers changed from: private */
-    public static final ue4 getComponents$lambda$0(wn2 wn2Var) {
-        ie4 ie4Var = (ie4) wn2Var.mo5831a(ie4.class);
-        ie4Var.m11656a();
-        Context context = ie4Var.f29783a;
+    public static final pg4 getComponents$lambda$0(ao2 ao2Var) {
+        dg4 dg4Var = (dg4) ao2Var.mo1369a(dg4.class);
+        dg4Var.m4868a();
+        Context context = dg4Var.f12039a;
         context.getClass();
-        ie4Var.m11656a();
-        Context context2 = ie4Var.f29783a;
+        dg4Var.m4868a();
+        Context context2 = dg4Var.f12039a;
         context2.getClass();
-        q0d q0dVar = new q0d(context2, k1d.f35630a, InterfaceC0436io.f30617g, hw4.f28270c);
-        ie4Var.m11656a();
-        Context context3 = ie4Var.f29783a;
+        tpf tpfVar = new tpf(context2, nqf.f47857a, InterfaceC0217cp.f9540g, a05.f26c);
+        dg4Var.m4868a();
+        Context context3 = dg4Var.f12039a;
         context3.getClass();
-        ch0 ch0Var = new ch0(context3, (byte) 1);
-        o1d o1dVar = new o1d();
-        ie4Var.m11656a();
-        String str = ie4Var.f29785c.f70088b;
+        gh0 gh0Var = new gh0(context3, (byte) 1);
+        rqf rqfVar = new rqf();
+        dg4Var.m4868a();
+        String str = dg4Var.f12041c.f50779b;
         str.getClass();
-        ie4Var.m11656a();
-        String str2 = ie4Var.f29785c.f70087a;
+        dg4Var.m4868a();
+        String str2 = dg4Var.f12041c.f50778a;
         str2.getClass();
-        return new v1d(context, q0dVar, ch0Var, o1dVar, str, str2);
+        return new yqf(context, tpfVar, gh0Var, rqfVar, str, str2);
     }
 
     @Override // com.google.firebase.components.ComponentRegistrar
-    public List<ln2> getComponents() {
-        kn2 m15026b = ln2.m15026b(ue4.class);
-        m15026b.m14246a(da3.m5459a(ie4.class));
-        m15026b.f37218f = new v04((byte) 20);
-        return dj2.m5720a(m15026b.m14247b());
+    public List<pn2> getComponents() {
+        on2 m23123b = pn2.m23123b(pg4.class);
+        m23123b.m18743a(qb3.m24646a(dg4.class));
+        m23123b.f51321f = new ru3((byte) 25);
+        return fj2.m7102a(m23123b.m18744b());
     }
 }

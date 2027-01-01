@@ -1,0 +1,236 @@
+.class public Llxb;
+.super Ldxb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+
+# instance fields
+.field public amount:J
+
+.field public currency:Ljava/lang/String;
+
+.field flags:I
+
+.field public spend_purpose_peer:Lgub;
+
+.field public stars:J
+
+
+# virtual methods
+.method public final getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "inputStorePaymentStarsTopup"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 2
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    iput v0, p0, Llxb;->flags:I
+
+    .line 6
+    .line 7
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-wide v0
+
+    .line 11
+    iput-wide v0, p0, Llxb;->stars:J
+
+    .line 12
+    .line 13
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v0
+
+    .line 17
+    iput-object v0, p0, Llxb;->currency:Ljava/lang/String;
+
+    .line 18
+    .line 19
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-wide v0
+
+    .line 23
+    iput-wide v0, p0, Llxb;->amount:J
+
+    .line 24
+    .line 25
+    iget v0, p0, Llxb;->flags:I
+
+    .line 26
+    .line 27
+    const/4 v1, 0x1
+
+    .line 28
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 29
+    .line 30
+    .line 31
+    move-result v0
+
+    .line 32
+    if-eqz v0, :cond_0
+
+    .line 33
+    .line 34
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 35
+    .line 36
+    .line 37
+    move-result v0
+
+    .line 38
+    invoke-static {p1, v0, p2}, Lgub;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lgub;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object p1
+
+    .line 42
+    iput-object p1, p0, Llxb;->spend_purpose_peer:Lgub;
+
+    .line 43
+    .line 44
+    :cond_0
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 3
+
+    .line 1
+    const v0, -0x65d5935
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget v0, p0, Llxb;->flags:I
+
+    .line 8
+    .line 9
+    iget-object v1, p0, Llxb;->spend_purpose_peer:Lgub;
+
+    .line 10
+    .line 11
+    const/4 v2, 0x1
+
+    .line 12
+    if-eqz v1, :cond_0
+
+    .line 13
+    .line 14
+    move v1, v2
+
+    .line 15
+    goto :goto_0
+
+    .line 16
+    :cond_0
+    const/4 v1, 0x0
+
+    .line 17
+    :goto_0
+    invoke-static {v0, v2, v1}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v0
+
+    .line 21
+    iput v0, p0, Llxb;->flags:I
+
+    .line 22
+    .line 23
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 24
+    .line 25
+    .line 26
+    iget-wide v0, p0, Llxb;->stars:J
+
+    .line 27
+    .line 28
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
+
+    .line 29
+    .line 30
+    .line 31
+    iget-object v0, p0, Llxb;->currency:Ljava/lang/String;
+
+    .line 32
+    .line 33
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
+
+    .line 34
+    .line 35
+    .line 36
+    iget-wide v0, p0, Llxb;->amount:J
+
+    .line 37
+    .line 38
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
+
+    .line 39
+    .line 40
+    .line 41
+    iget v0, p0, Llxb;->flags:I
+
+    .line 42
+    .line 43
+    invoke-static {v0, v2}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 44
+    .line 45
+    .line 46
+    move-result v0
+
+    .line 47
+    if-eqz v0, :cond_1
+
+    .line 48
+    .line 49
+    iget-object p0, p0, Llxb;->spend_purpose_peer:Lgub;
+
+    .line 50
+    .line 51
+    invoke-virtual {p0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 52
+    .line 53
+    .line 54
+    :cond_1
+    return-void
+.end method

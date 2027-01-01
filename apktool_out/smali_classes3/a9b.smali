@@ -1,14 +1,25 @@
-.class public abstract La9b;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final La9b;
+.super Loh5;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# virtual methods
-.method public abstract a(Landroid/graphics/Canvas;F)V
-.end method
+# instance fields
+.field public final synthetic V0:Lk9b;
 
-.method public abstract b(Z)V
-.end method
 
-.method public abstract c(Landroid/view/View;)V
+# direct methods
+.method public constructor <init>(Lk9b;ILandroid/content/Context;Lk9b;Lr13;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, La9b;->V0:Lk9b;
+
+    .line 2
+    .line 3
+    invoke-direct {p0, p2, p3, p4, p5}, Lo3b;-><init>(ILandroid/content/Context;Lk9b;Lr13;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
 .end method

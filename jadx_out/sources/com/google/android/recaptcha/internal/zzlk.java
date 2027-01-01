@@ -1,22 +1,22 @@
 package com.google.android.recaptcha.internal;
 
 import java.util.Map;
-import p000.bse;
-import p000.cn2;
-import p000.dn2;
 import p000.fv2;
-import p000.gpd;
-import p000.hb9;
-import p000.hcb;
-import p000.ib9;
+import p000.gc9;
+import p000.ggg;
+import p000.gn2;
+import p000.hc9;
+import p000.hn2;
 import p000.ju2;
-import p000.k5c;
-import p000.tn4;
-import p000.wrd;
+import p000.nyg;
+import p000.qih;
+import p000.ucb;
+import p000.vp4;
+import p000.yse;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-final class zzlk extends hcb implements tn4 {
+final class zzlk extends ucb implements vp4 {
     int zza;
     final /* synthetic */ zzly zzb;
     final /* synthetic */ String zzc;
@@ -29,16 +29,16 @@ final class zzlk extends hcb implements tn4 {
         this.zzc = str;
     }
 
-    @Override // p000.cd0
+    @Override // p000.xd0
     public final ju2 create(Object obj, ju2 ju2Var) {
         zzlk zzlkVar = new zzlk(this.zzb, this.zzc, ju2Var);
         zzlkVar.zzd = obj;
         return zzlkVar;
     }
 
-    @Override // p000.tn4
+    @Override // p000.vp4
     public final /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2) {
-        return ((zzlk) create((zzhk) obj, (ju2) obj2)).invokeSuspend(k5c.f35904a);
+        return ((zzlk) create((zzhk) obj, (ju2) obj2)).invokeSuspend(yse.f90766a);
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:17:0x0107, code lost:
@@ -51,7 +51,7 @@ final class zzlk extends hcb implements tn4 {
      */
     /* JADX WARN: Code restructure failed: missing block: B:21:0x00c4, code lost:
     
-        if (((p000.dn2) r0).m6906h(r16) == r8) goto L43;
+        if (((p000.hn2) r0).m32347h(r16) == r8) goto L43;
      */
     /* JADX WARN: Code restructure failed: missing block: B:24:0x00b2, code lost:
     
@@ -69,36 +69,36 @@ final class zzlk extends hcb implements tn4 {
     
         if (r6 != r8) goto L18;
      */
-    @Override // p000.cd0
+    @Override // p000.xd0
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
     public final Object invokeSuspend(Object obj) {
         Map map;
-        Object m3237a;
+        Object m24861a;
         zzhk zzhkVar;
         Object zza;
         Object zza2;
         Object zzu;
         Map map2;
         zzcr zzD;
-        Object m6906h;
+        Object m32347h;
         int i = this.zza;
-        fv2 fv2Var = fv2.f19799a;
+        fv2 fv2Var = fv2.f19384a;
         try {
         } catch (Exception e) {
             zzcg zza3 = zzh.zza(e, new zzcg(zzce.zzb, zzcd.zzW, e.getMessage(), null, 8, null));
             zzly zzlyVar = this.zzb;
             String str = this.zzc;
             map = zzlyVar.zzd;
-            cn2 cn2Var = (cn2) map.remove(str);
-            if (cn2Var != null) {
-                ((dn2) cn2Var).m5809P(zza3);
+            gn2 gn2Var = (gn2) map.remove(str);
+            if (gn2Var != null) {
+                ((hn2) gn2Var).m10871P(zza3);
             }
-            m3237a = bse.m3237a(zza3);
+            m24861a = qih.m24861a(zza3);
         }
         if (i == 0) {
-            bse.m3238b(obj);
+            qih.m24862b(obj);
             zzhkVar = (zzhk) this.zzd;
             zzdj zzn = this.zzb.zzn();
             zzmc zzmcVar = zzmc.zzd;
@@ -107,11 +107,11 @@ final class zzlk extends hcb implements tn4 {
             zza = zzn.zza(zzmcVar, this);
         } else if (i == 1) {
             zzhkVar = (zzhk) this.zzd;
-            bse.m3238b(obj);
+            qih.m24862b(obj);
             zza = obj;
         } else if (i == 2) {
             zzhkVar = (zzhk) this.zzd;
-            bse.m3238b(obj);
+            qih.m24862b(obj);
             zza2 = obj;
             if (!((Boolean) zza2).booleanValue()) {
                 zzly zzlyVar2 = this.zzb;
@@ -119,25 +119,25 @@ final class zzlk extends hcb implements tn4 {
                 this.zza = 3;
                 zzu = zzly.zzu(zzlyVar2, this);
             }
-            cn2 zzz = this.zzb.zzz();
+            gn2 zzz = this.zzb.zzz();
             this.zzd = null;
             this.zza = 5;
         } else if (i == 3) {
             zzhkVar = (zzhk) this.zzd;
-            bse.m3238b(obj);
+            qih.m24862b(obj);
             zzu = obj;
             this.zzd = null;
             this.zza = 4;
         } else if (i == 4) {
-            bse.m3238b(obj);
-            cn2 zzz2 = this.zzb.zzz();
+            qih.m24862b(obj);
+            gn2 zzz2 = this.zzb.zzz();
             this.zzd = null;
             this.zza = 5;
         } else {
             if (i != 5) {
-                bse.m3238b(obj);
-                m6906h = obj;
-                zzxx zzxxVar = (zzxx) m6906h;
+                qih.m24862b(obj);
+                m32347h = obj;
+                zzxx zzxxVar = (zzxx) m32347h;
                 zzxw zzf = zzxx.zzf();
                 zzf.zze(this.zzc);
                 zzya zzf2 = zzyb.zzf();
@@ -147,26 +147,26 @@ final class zzlk extends hcb implements tn4 {
                 zzf3.zze(zzxxVar.zzj());
                 zzf3.zzf(zzxxVar.zzM());
                 zzf.zzs(zzf3);
-                m3237a = zzf.zzk();
-                return new ib9(m3237a);
+                m24861a = zzf.zzk();
+                return new hc9(m24861a);
             }
-            bse.m3238b(obj);
-            dn2 m29737a = wrd.m29737a();
+            qih.m24862b(obj);
+            hn2 m18190a = nyg.m18190a();
             zzly zzlyVar3 = this.zzb;
             map2 = zzlyVar3.zzd;
             String str2 = this.zzc;
-            map2.put(str2, m29737a);
+            map2.put(str2, m18190a);
             zzze zzf4 = zzzf.zzf();
             zzf4.zze(str2);
             byte[] zzd = ((zzzf) zzf4.zzk()).zzd();
             String zzi = zzpp.zzh().zzi(zzd, 0, zzd.length);
             zzD = zzlyVar3.zzD();
-            gpd.m9762b(zzD.zzb(), new zzlj(zzlyVar3, zzi, null));
+            ggg.m8487b(zzD.zzb(), new zzlj(zzlyVar3, zzi, null));
             this.zza = 6;
-            m6906h = m29737a.m6906h(this);
+            m32347h = m18190a.m32347h(this);
         }
         if (((Boolean) zza).booleanValue()) {
-            return new ib9(new hb9(new zzcg(zzce.zzb, zzcd.zzay, null, null, 12, null)));
+            return new hc9(new gc9(new zzcg(zzce.zzb, zzcd.zzay, null, null, 12, null)));
         }
         zzdj zzn2 = this.zzb.zzn();
         zzmc zzmcVar2 = zzmc.zzc;

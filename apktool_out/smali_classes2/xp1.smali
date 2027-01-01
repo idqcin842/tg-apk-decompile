@@ -1,189 +1,54 @@
-.class public final synthetic Lxp1;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.class public final Lxp1;
+.super Lyn0;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Lw07;
+.field public final synthetic R:Lcq1;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lh5a;Lw07;)V
+.method public constructor <init>(Lcq1;Landroid/content/Context;ILs7e;)V
     .locals 0
 
     .line 1
-    const/4 p1, 0x2
+    iput-object p1, p0, Lxp1;->R:Lcq1;
 
     .line 2
-    iput-byte p1, p0, Lxp1;->a:B
-
     .line 3
-    .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p3, p4, p2}, Lyn0;-><init>(ILs7e;Landroid/content/Context;)V
 
+    .line 4
     .line 5
     .line 6
-    .line 7
-    iput-object p2, p0, Lxp1;->b:Lw07;
-
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Lw07;B)V
-    .locals 0
-
-    .line 10
-    iput-byte p2, p0, Lxp1;->a:B
-
-    iput-object p1, p0, Lxp1;->b:Lw07;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 3
+.method public final getSideMenuWidth()I
+    .locals 1
 
     .line 1
-    iget-byte v0, p0, Lxp1;->a:B
+    iget-object p0, p0, Lxp1;->R:Lcq1;
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    iget-object p0, p0, Lcq1;->U:Lpr1;
 
     .line 4
-    iget-object p0, p0, Lxp1;->b:Lw07;
-
     .line 5
-    .line 6
-    packed-switch v0, :pswitch_data_0
+    sget v0, Lpr1;->Yd:I
 
+    .line 6
     .line 7
+    invoke-virtual {p0}, Lpr1;->x7()I
+
     .line 8
     .line 9
-    iget v0, p0, Lw07;->K1:I
-
     .line 10
+    move-result p0
+
     .line 11
-    invoke-static {v0}, Lzk7;->f(I)Lzk7;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object v0
-
-    .line 15
-    const/4 v2, 0x1
-
-    .line 16
-    new-array v2, v2, [Ljava/lang/Object;
-
-    .line 17
-    .line 18
-    aput-object p0, v2, v1
-
-    .line 19
-    .line 20
-    const/16 p0, 0x76
-
-    .line 21
-    .line 22
-    invoke-virtual {v0, p0, v2}, Lzk7;->k(I[Ljava/lang/Object;)V
-
-    .line 23
-    .line 24
-    .line 25
-    return-void
-
-    .line 26
-    :pswitch_0
-    sget-object v0, Lgkb;->e5:Ljava/util/HashMap;
-
-    .line 27
-    .line 28
-    invoke-virtual {v0, p0}, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 29
-    .line 30
-    .line 31
-    move-result-object p0
-
-    .line 32
-    check-cast p0, Ln50;
-
-    .line 33
-    .line 34
-    if-eqz p0, :cond_0
-
-    .line 35
-    .line 36
-    const/4 v0, 0x0
-
-    .line 37
-    iput-object v0, p0, Ln50;->i:Lg92;
-
-    .line 38
-    .line 39
-    :cond_0
-    return-void
-
-    .line 40
-    :pswitch_1
-    if-eqz p0, :cond_1
-
-    .line 41
-    .line 42
-    iget-object p0, p0, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
-
-    .line 43
-    .line 44
-    if-eqz p0, :cond_1
-
-    .line 45
-    .line 46
-    iput v1, p0, Lorg/telegram/tgnet/TLRPC$Message;->reqId:I
-
-    .line 47
-    .line 48
-    :cond_1
-    return-void
-
-    .line 49
-    :pswitch_2
-    invoke-static {p0}, Lxyb;->f(Lw07;)V
-
-    .line 50
-    .line 51
-    .line 52
-    return-void
-
-    .line 53
-    :pswitch_3
-    iput-boolean v1, p0, Lw07;->q:Z
-
-    .line 54
-    .line 55
-    return-void
-
-    .line 56
-    nop
-
-    .line 57
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    return p0
 .end method

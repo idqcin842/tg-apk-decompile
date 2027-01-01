@@ -1,82 +1,31 @@
 package p000;
 
-import android.text.TextUtils;
-import android.util.Log;
-import java.net.UnknownHostException;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLEnumObject;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class pbd {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class pbd extends TLMethod {
+    public boolean active;
+    public String username;
 
-    /* renamed from: a */
-    public static final Object f56732a = new Object();
-
-    /* renamed from: a */
-    public static String m21630a(String str, Throwable th) {
-        String replace;
-        if (th != null) {
-            synchronized (f56732a) {
-                Throwable th2 = th;
-                while (true) {
-                    if (th2 == null) {
-                        replace = Log.getStackTraceString(th).trim().replace("\t", "    ");
-                        break;
-                    }
-                    if (th2 instanceof UnknownHostException) {
-                        replace = "UnknownHostException (no network)";
-                        break;
-                    }
-                    th2 = th2.getCause();
-                }
-            }
-        } else {
-            replace = null;
-        }
-        if (TextUtils.isEmpty(replace)) {
-            return str;
-        }
-        return str + "\n  " + replace.replace("\n", "\n  ") + '\n';
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return TLEnumObject.TLdeserialize(inputSerializedData, i, z, new q4d((byte) 25));
     }
 
-    /* renamed from: b */
-    public static void m21631b(String str, String str2) {
-        synchronized (f56732a) {
-            Log.d(str, m21630a(str2, null));
-        }
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "account.toggleUsername";
     }
 
-    /* renamed from: c */
-    public static void m21632c(String str, String str2) {
-        synchronized (f56732a) {
-            Log.e(str, m21630a(str2, null));
-        }
-    }
-
-    /* renamed from: d */
-    public static void m21633d(String str, String str2, Throwable th) {
-        synchronized (f56732a) {
-            Log.e(str, m21630a(str2, th));
-        }
-    }
-
-    /* renamed from: e */
-    public static void m21634e(String str, String str2) {
-        synchronized (f56732a) {
-            Log.i(str, m21630a(str2, null));
-        }
-    }
-
-    /* renamed from: f */
-    public static void m21635f(String str, String str2) {
-        synchronized (f56732a) {
-            Log.w(str, m21630a(str2, null));
-        }
-    }
-
-    /* renamed from: g */
-    public static void m21636g(String str, String str2, Throwable th) {
-        synchronized (f56732a) {
-            Log.w(str, m21630a(str2, th));
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1490465654);
+        outputSerializedData.writeString(this.username);
+        outputSerializedData.writeBool(this.active);
     }
 }

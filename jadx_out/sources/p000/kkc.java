@@ -1,52 +1,32 @@
 package p000;
 
-import android.animation.ValueAnimator;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class kkc implements ValueAnimator.AnimatorUpdateListener {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class kkc extends rhc {
+    public long bot_id;
+    public int qts;
+    public long user_id;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f37108a;
-
-    /* renamed from: b */
-    public final /* synthetic */ mkc f37109b;
-
-    public /* synthetic */ kkc(mkc mkcVar, byte b) {
-        this.f37108a = b;
-        this.f37109b = mkcVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateManagedBot";
     }
 
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        byte b = this.f37108a;
-        byte b2 = 2;
-        mkc mkcVar = this.f37109b;
-        switch (b) {
-            case 0:
-                mkcVar.f42663n = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                mkcVar.f42660k.invalidate();
-                if (mkcVar.f42663n > 1.0f && mkcVar.f42667r == null) {
-                    ValueAnimator ofInt = ValueAnimator.ofInt(AbstractC1097nl.m16645M(12.0f), 0);
-                    mkcVar.f42667r = ofInt;
-                    ofInt.addUpdateListener(new kkc(mkcVar, b2));
-                    mkcVar.f42667r.setDuration(350 - valueAnimator.getCurrentPlayTime());
-                    mkcVar.f42667r.start();
-                    break;
-                }
-                break;
-            case 1:
-                mkcVar.f42662m = ((Integer) valueAnimator.getAnimatedValue()).intValue();
-                mkcVar.f42660k.invalidate();
-                break;
-            default:
-                int intValue = ((Integer) valueAnimator.getAnimatedValue()).intValue();
-                if (mkcVar.f42658i <= mkcVar.f42664o / 2) {
-                    intValue = -intValue;
-                }
-                mkcVar.f42665p = intValue;
-                mkcVar.f42660k.invalidate();
-                break;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.user_id = inputSerializedData.readInt64(z);
+        this.bot_id = inputSerializedData.readInt64(z);
+        this.qts = inputSerializedData.readInt32(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1216408986);
+        outputSerializedData.writeInt64(this.user_id);
+        outputSerializedData.writeInt64(this.bot_id);
+        outputSerializedData.writeInt32(this.qts);
     }
 }

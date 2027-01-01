@@ -1,87 +1,65 @@
-.class public Lnib;
-.super Landroid/graphics/Path;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Lnib;
+.super Lvgb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public a:F
-
-
-# direct methods
-.method private constructor <init>()V
-    .locals 1
-
-    .line 1
-    invoke-direct {p0}, Landroid/graphics/Path;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    const/4 v0, 0x0
-
-    .line 5
-    iput v0, p0, Lnib;->a:F
-
-    .line 6
-    .line 7
-    return-void
-.end method
-
-.method public synthetic constructor <init>(I)V
-    .locals 0
-
-    .line 8
-    invoke-direct {p0}, Lnib;-><init>()V
-
-    return-void
-.end method
+.field public new_value:Z
 
 
 # virtual methods
-.method public final addRect(FFFFLandroid/graphics/Path$Direction;)V
+.method public final getName()Ljava/lang/String;
     .locals 0
 
     .line 1
-    invoke-super/range {p0 .. p5}, Landroid/graphics/Path;->addRect(FFFFLandroid/graphics/Path$Direction;)V
+    const-string p0, "channelAdminLogEventActionToggleAntiSpam"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 0
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readBool(Z)Z
 
     .line 2
     .line 3
     .line 4
-    iget p1, p0, Lnib;->a:F
+    move-result p1
 
     .line 5
+    iput-boolean p1, p0, Lnib;->new_value:Z
+
     .line 6
-    cmpl-float p1, p4, p1
-
     .line 7
-    .line 8
-    if-lez p1, :cond_0
-
-    .line 9
-    .line 10
-    iput p4, p0, Lnib;->a:F
-
-    .line 11
-    .line 12
-    :cond_0
     return-void
 .end method
 
-.method public final reset()V
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
     .locals 1
 
     .line 1
-    invoke-super {p0}, Landroid/graphics/Path;->reset()V
+    const v0, 0x64f36dfc
 
     .line 2
     .line 3
     .line 4
-    const/4 v0, 0x0
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
     .line 5
-    iput v0, p0, Lnib;->a:F
-
     .line 6
     .line 7
+    iget-boolean p0, p0, Lnib;->new_value:Z
+
+    .line 8
+    .line 9
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeBool(Z)V
+
+    .line 10
+    .line 11
+    .line 12
     return-void
 .end method

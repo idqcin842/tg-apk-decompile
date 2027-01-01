@@ -1,65 +1,76 @@
 package p000;
 
-import android.view.View;
-import android.widget.Toast;
+import android.os.Bundle;
+import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class w7a implements View.OnClickListener {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class w7a {
+
+    /* renamed from: d */
+    public static final String f80921d;
+
+    /* renamed from: e */
+    public static final String f80922e;
+
+    /* renamed from: f */
+    public static final String f80923f;
 
     /* renamed from: a */
-    public final /* synthetic */ byte f79814a;
+    public final int f80924a;
 
     /* renamed from: b */
-    public final /* synthetic */ g8a f79815b;
+    public final String f80925b;
 
-    public /* synthetic */ w7a(g8a g8aVar, byte b) {
-        this.f79814a = b;
-        this.f79815b = g8aVar;
+    /* renamed from: c */
+    public final Bundle f80926c;
+
+    static {
+        String str = jwe.f35409a;
+        f80921d = "0";
+        f80922e = "1";
+        f80923f = "2";
     }
 
-    @Override // android.view.View.OnClickListener
-    public final void onClick(View view) {
-        byte b = this.f79814a;
-        g8a g8aVar = this.f79815b;
-        switch (b) {
-            case 0:
-                kx0.m14490u(g8aVar.getParentActivity(), g8aVar.getMessagesController().f11979n4.f60752z2.f76570f);
-                g8aVar.getMessagesController().m5427w4(0L, "PREMIUM_GRACE");
-                break;
-            case 1:
-                g8aVar.getClass();
-                g8aVar.presentFragment(new C1605u8(3));
-                break;
-            case 2:
-                g8aVar.getMessagesController().m5427w4(0L, "VALIDATE_PHONE_NUMBER");
-                break;
-            case 3:
-                g8aVar.getClass();
-                g8aVar.presentFragment(new t3c(8, null));
-                break;
-            case 4:
-                g8aVar.getMessagesController().m5427w4(0L, "VALIDATE_PASSWORD");
-                break;
-            case 5:
-                g8aVar.m8450d0();
-                break;
-            default:
-                int i = g8aVar.f20803R + 1;
-                g8aVar.f20803R = i;
-                if (i >= 2) {
-                    g8aVar.presentFragment(new a53());
-                    break;
-                } else {
-                    boolean z = cy0.f10488a;
-                    try {
-                        Toast.makeText(g8aVar.getParentActivity(), s76.m24195M0(2131751583, null), 0).show();
-                        break;
-                    } catch (Exception e) {
-                        f84.m7252g(e);
-                        return;
-                    }
-                }
+    public w7a(String str, int i, Bundle bundle) {
+        boolean z = true;
+        if (i >= 0 && i != 1) {
+            z = false;
         }
+        fhh.m7046f(z);
+        this.f80924a = i;
+        this.f80925b = str;
+        this.f80926c = bundle;
+    }
+
+    /* renamed from: a */
+    public final Bundle m30766a() {
+        Bundle bundle = new Bundle();
+        bundle.putInt(f80921d, this.f80924a);
+        bundle.putString(f80922e, this.f80925b);
+        Bundle bundle2 = this.f80926c;
+        if (!bundle2.isEmpty()) {
+            bundle.putBundle(f80923f, bundle2);
+        }
+        return bundle;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof w7a)) {
+            return false;
+        }
+        w7a w7aVar = (w7a) obj;
+        return this.f80924a == w7aVar.f80924a && Objects.equals(this.f80925b, w7aVar.f80925b);
+    }
+
+    public final int hashCode() {
+        return Objects.hash(Integer.valueOf(this.f80924a), this.f80925b);
+    }
+
+    public w7a(int i) {
+        this("no error message provided", i, Bundle.EMPTY);
     }
 }

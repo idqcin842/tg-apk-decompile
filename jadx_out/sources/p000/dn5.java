@@ -1,46 +1,61 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.RectF;
-import org.telegram.p006ui.Components.C1259r;
+import java.util.Arrays;
+import java.util.Collection;
+import java.util.Iterator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class dn5 extends qb0 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public abstract class dn5 extends en5 {
 
-    /* renamed from: H */
-    public final fb1 f13230H;
+    /* renamed from: a */
+    public Object[] f12701a;
 
-    /* renamed from: I */
-    public final /* synthetic */ Paint f13231I;
+    /* renamed from: b */
+    public int f12702b;
 
-    /* renamed from: J */
-    public final /* synthetic */ C1259r f13232J;
+    /* renamed from: c */
+    public boolean f12703c;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public dn5(C1259r c1259r, Context context, Paint paint) {
-        super(context);
-        this.f13232J = c1259r;
-        this.f13231I = paint;
-        this.f13230H = new fb1();
+    public dn5(int i) {
+        vig.m30133b(i, "initialCapacity");
+        this.f12701a = new Object[i];
+        this.f12702b = 0;
     }
 
-    @Override // p000.qb0, android.view.View
-    public final void onDraw(Canvas canvas) {
-        super.onDraw(canvas);
-        if (this.f13232J.f52408o0) {
-            float min = Math.min(getWidth(), getHeight()) * 0.5f;
-            RectF rectF = AbstractC1097nl.f46076P;
-            rectF.set(0.0f, 0.0f, getWidth(), getHeight());
-            canvas.drawRoundRect(rectF, min, min, this.f13231I);
-            rectF.inset(AbstractC1097nl.m16645M(1.0f), AbstractC1097nl.m16645M(1.0f));
-            int width = getWidth();
-            fb1 fb1Var = this.f13230H;
-            fb1Var.f17959f = width;
-            fb1Var.m7351a(min, canvas, rectF, null);
-            invalidate();
+    /* renamed from: c */
+    public final void m5133c(Object obj) {
+        obj.getClass();
+        m5135e(1);
+        Object[] objArr = this.f12701a;
+        int i = this.f12702b;
+        this.f12702b = i + 1;
+        objArr[i] = obj;
+    }
+
+    /* renamed from: d */
+    public final void m5134d(Iterable iterable) {
+        if (iterable instanceof Collection) {
+            Collection collection = (Collection) iterable;
+            m5135e(collection.size());
+            if (collection instanceof fn5) {
+                this.f12702b = ((fn5) collection).mo7287g(this.f12702b, this.f12701a);
+                return;
+            }
+        }
+        Iterator it = iterable.iterator();
+        while (it.hasNext()) {
+            mo6269a(it.next());
+        }
+    }
+
+    /* renamed from: e */
+    public final void m5135e(int i) {
+        Object[] objArr = this.f12701a;
+        int m6268b = en5.m6268b(objArr.length, this.f12702b + i);
+        if (m6268b > objArr.length || this.f12703c) {
+            this.f12701a = Arrays.copyOf(this.f12701a, m6268b);
+            this.f12703c = false;
         }
     }
 }

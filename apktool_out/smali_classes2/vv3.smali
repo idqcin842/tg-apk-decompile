@@ -1,60 +1,55 @@
 .class public final Lvv3;
-.super Lvr1;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Luv3;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# virtual methods
-.method public final onTransitionAnimationEnd(ZZ)V
-    .locals 2
+# instance fields
+.field public final synthetic S:Lwv3;
+
+
+# direct methods
+.method public constructor <init>(Lwv3;Landroid/content/Context;I)V
+    .locals 0
 
     .line 1
-    invoke-super {p0, p1, p2}, Lvr1;->onTransitionAnimationEnd(ZZ)V
+    iput-object p1, p0, Lvv3;->S:Lwv3;
 
     .line 2
     .line 3
-    .line 4
-    if-eqz p1, :cond_0
+    iget-object p1, p1, Lwv3;->s:Lxv3;
 
+    .line 4
+    .line 5
+    invoke-direct {p0, p1, p2, p3}, Luv3;-><init>(Lxv3;Landroid/content/Context;I)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onTouchEvent(Landroid/view/MotionEvent;)Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lvv3;->S:Lwv3;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1}, Lwv3;->d(Landroid/view/MotionEvent;)V
+
+    .line 4
     .line 5
     .line 6
-    iget-object p1, p0, Lvr1;->a0:Lio1;
+    invoke-super {p0, p1}, Landroid/view/ViewGroup;->onTouchEvent(Landroid/view/MotionEvent;)Z
 
     .line 7
     .line 8
-    if-eqz p1, :cond_0
-
     .line 9
+    move-result p0
+
     .line 10
-    invoke-virtual {p1}, Lorg/telegram/ui/Components/ChatActivityEnterView;->g2()V
-
-    .line 11
-    .line 12
-    .line 13
-    iget-object p1, p0, Lvr1;->a0:Lio1;
-
-    .line 14
-    .line 15
-    new-instance p2, Ltr3;
-
-    .line 16
-    .line 17
-    const/4 v0, 0x4
-
-    .line 18
-    invoke-direct {p2, p0, v0}, Ltr3;-><init>(Ljava/lang/Object;B)V
-
-    .line 19
-    .line 20
-    .line 21
-    const-wide/16 v0, 0x64
-
-    .line 22
-    .line 23
-    invoke-virtual {p1, p2, v0, v1}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
-
-    .line 24
-    .line 25
-    .line 26
-    :cond_0
-    return-void
+    return p0
 .end method

@@ -1,24 +1,31 @@
 package p000;
 
-import android.content.Context;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class bl0 extends if6 {
+public final /* synthetic */ class bl0 implements Runnable {
 
-    /* renamed from: n */
-    public final /* synthetic */ byte f6053n;
+    /* renamed from: a */
+    public final /* synthetic */ byte f5549a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ bl0(Context context, ckb ckbVar, byte b) {
-        super(context, ckbVar);
-        this.f6053n = b;
+    /* renamed from: b */
+    public final /* synthetic */ el0 f5550b;
+
+    public /* synthetic */ bl0(el0 el0Var, byte b) {
+        this.f5549a = b;
+        this.f5550b = el0Var;
     }
 
-    @Override // p000.if6
-    public final int getFullHeight() {
-        switch (this.f6053n) {
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f5549a;
+        el0 el0Var = this.f5550b;
+        switch (b) {
+            case 0:
+                el0Var.dismiss();
+                break;
+            default:
+                el0Var.onBackPressed();
+                break;
         }
-        return AbstractC1097nl.m16645M(50.0f);
     }
 }

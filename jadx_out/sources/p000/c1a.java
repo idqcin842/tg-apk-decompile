@@ -1,35 +1,35 @@
 package p000;
 
-import android.text.TextUtils;
-import p003j$.util.Objects;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class c1a {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class c1a implements View.OnClickListener {
 
     /* renamed from: a */
-    public boolean f7393a = true;
+    public final /* synthetic */ byte f7264a;
 
     /* renamed from: b */
-    public boolean f7394b;
+    public final /* synthetic */ h1a f7265b;
 
-    /* renamed from: c */
-    public String f7395c;
-
-    public final boolean equals(Object obj) {
-        if (this != obj) {
-            if (obj != null && c1a.class == obj.getClass()) {
-                c1a c1aVar = (c1a) obj;
-                boolean z = (TextUtils.isEmpty(this.f7395c) && TextUtils.isEmpty(c1aVar.f7395c)) || Objects.equals(this.f7395c, c1aVar.f7395c);
-                if (this.f7393a != c1aVar.f7393a || this.f7394b != c1aVar.f7394b || !z) {
-                }
-            }
-            return false;
-        }
-        return true;
+    public /* synthetic */ c1a(h1a h1aVar, byte b) {
+        this.f7264a = b;
+        this.f7265b = h1aVar;
     }
 
-    public final int hashCode() {
-        return Objects.hash(Boolean.valueOf(this.f7393a), Boolean.valueOf(this.f7394b), this.f7395c);
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        byte b = this.f7264a;
+        h1a h1aVar = this.f7265b;
+        switch (b) {
+            case 0:
+                h1aVar.f25115Y1.clear();
+                h1aVar.f25109S1.f61683d.m22287b(true);
+                h1aVar.m9595e1(true, false);
+                break;
+            default:
+                h1aVar.m9590Z0(false);
+                break;
+        }
     }
 }

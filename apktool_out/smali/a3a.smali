@@ -1,105 +1,141 @@
-.class public final synthetic La3a;
+.class public abstract La3a;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# instance fields
-.field public final synthetic a:B
+# static fields
+.field public static final a:I
 
-.field public final synthetic b:Lh5a;
+.field public static final b:Lldb;
 
-.field public final synthetic c:Lorg/telegram/tgnet/TLRPC$Updates;
+.field public static final c:Lldb;
+
+.field public static final d:Lldb;
+
+.field public static final e:Lldb;
+
+.field public static final f:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lh5a;Lorg/telegram/tgnet/TLRPC$Updates;B)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 4
 
     .line 1
-    iput-byte p3, p0, La3a;->a:B
+    const/16 v0, 0x64
 
     .line 2
     .line 3
-    iput-object p1, p0, La3a;->b:Lh5a;
+    const/16 v1, 0xc
 
     .line 4
     .line 5
-    iput-object p2, p0, La3a;->c:Lorg/telegram/tgnet/TLRPC$Updates;
+    const-string v2, "kotlinx.coroutines.semaphore.maxSpinCycles"
 
     .line 6
     .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-static {v0, v1, v2}, Lukh;->b(IILjava/lang/String;)I
 
     .line 8
     .line 9
     .line 10
-    return-void
-.end method
+    move-result v0
 
-
-# virtual methods
-.method public final run()V
-    .locals 3
-
-    .line 1
-    iget-byte v0, p0, La3a;->a:B
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    iget-object v2, p0, La3a;->c:Lorg/telegram/tgnet/TLRPC$Updates;
-
-    .line 5
-    .line 6
-    iget-object p0, p0, La3a;->b:Lh5a;
-
-    .line 7
-    .line 8
-    packed-switch v0, :pswitch_data_0
-
-    .line 9
-    .line 10
     .line 11
-    invoke-virtual {p0}, Ldd0;->getMessagesController()Ld97;
+    sput v0, La3a;->a:I
 
     .line 12
     .line 13
-    .line 14
-    move-result-object p0
+    new-instance v0, Lldb;
 
+    .line 14
     .line 15
-    invoke-virtual {p0, v2, v1}, Ld97;->Z3(Lorg/telegram/tgnet/TLRPC$Updates;Z)V
+    const-string v2, "PERMIT"
 
     .line 16
     .line 17
+    const/4 v3, 0x0
+
     .line 18
-    return-void
+    invoke-direct {v0, v2, v3}, Lldb;-><init>(Ljava/lang/String;B)V
 
     .line 19
-    :pswitch_0
-    invoke-virtual {p0}, Ldd0;->getMessagesController()Ld97;
-
     .line 20
     .line 21
-    .line 22
-    move-result-object p0
+    sput-object v0, La3a;->b:Lldb;
 
+    .line 22
     .line 23
-    invoke-virtual {p0, v2, v1}, Ld97;->Z3(Lorg/telegram/tgnet/TLRPC$Updates;Z)V
+    new-instance v0, Lldb;
 
     .line 24
     .line 25
-    .line 26
-    return-void
+    const-string v2, "TAKEN"
 
+    .line 26
     .line 27
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    invoke-direct {v0, v2, v3}, Lldb;-><init>(Ljava/lang/String;B)V
+
+    .line 28
+    .line 29
+    .line 30
+    sput-object v0, La3a;->c:Lldb;
+
+    .line 31
+    .line 32
+    new-instance v0, Lldb;
+
+    .line 33
+    .line 34
+    const-string v2, "BROKEN"
+
+    .line 35
+    .line 36
+    invoke-direct {v0, v2, v3}, Lldb;-><init>(Ljava/lang/String;B)V
+
+    .line 37
+    .line 38
+    .line 39
+    sput-object v0, La3a;->d:Lldb;
+
+    .line 40
+    .line 41
+    new-instance v0, Lldb;
+
+    .line 42
+    .line 43
+    const-string v2, "CANCELLED"
+
+    .line 44
+    .line 45
+    invoke-direct {v0, v2, v3}, Lldb;-><init>(Ljava/lang/String;B)V
+
+    .line 46
+    .line 47
+    .line 48
+    sput-object v0, La3a;->e:Lldb;
+
+    .line 49
+    .line 50
+    const-string v0, "kotlinx.coroutines.semaphore.segmentSize"
+
+    .line 51
+    .line 52
+    const/16 v2, 0x10
+
+    .line 53
+    .line 54
+    invoke-static {v2, v1, v0}, Lukh;->b(IILjava/lang/String;)I
+
+    .line 55
+    .line 56
+    .line 57
+    move-result v0
+
+    .line 58
+    sput v0, La3a;->f:I
+
+    .line 59
+    .line 60
+    return-void
 .end method

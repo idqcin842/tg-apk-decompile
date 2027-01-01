@@ -1,99 +1,64 @@
 package p000;
 
-import org.telegram.messenger.support.LongSparseIntArray;
-import org.telegram.tgnet.TLRPC;
+import android.content.Context;
+import android.widget.LinearLayout;
+import android.widget.TextView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class m47 implements Runnable {
-
-    /* renamed from: a */
-    public final /* synthetic */ byte f41142a;
-
-    /* renamed from: b */
-    public final /* synthetic */ d97 f41143b;
-
-    /* renamed from: c */
-    public final /* synthetic */ long f41144c;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class m47 extends LinearLayout {
 
     /* renamed from: d */
-    public final /* synthetic */ int f41145d;
+    public static final /* synthetic */ int f42433d = 0;
 
-    /* renamed from: e */
-    public final /* synthetic */ int f41146e;
+    /* renamed from: a */
+    public final TextView[] f42434a;
 
-    /* renamed from: f */
-    public final /* synthetic */ boolean f41147f;
+    /* renamed from: b */
+    public final TextView[] f42435b;
 
-    public /* synthetic */ m47(d97 d97Var, long j, int i, int i2, boolean z, byte b) {
-        this.f41142a = b;
-        this.f41143b = d97Var;
-        this.f41144c = j;
-        this.f41145d = i;
-        this.f41146e = i2;
-        this.f41147f = z;
+    /* renamed from: c */
+    public final /* synthetic */ n47 f42436c;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public m47(n47 n47Var, Context context) {
+        super(context);
+        this.f42436c = n47Var;
+        this.f42434a = new TextView[4];
+        this.f42435b = new TextView[4];
+        setOrientation(1);
+        setPadding(AbstractC0361gm.m8796M(16.0f), 0, AbstractC0361gm.m8796M(16.0f), AbstractC0361gm.m8796M(16.0f));
+        int i = 0;
+        while (i < 2) {
+            LinearLayout m14952j = kx8.m14952j(context, 0);
+            for (int i2 = 0; i2 < 2; i2++) {
+                LinearLayout m14952j2 = kx8.m14952j(context, 1);
+                LinearLayout m14952j3 = kx8.m14952j(context, 0);
+                int i3 = (i << 1) + i2;
+                this.f42434a[i3] = new TextView(context);
+                this.f42435b[i3] = new TextView(context);
+                this.f42434a[i3].setTypeface(AbstractC0361gm.m8940o());
+                this.f42434a[i3].setTextSize(1, 17.0f);
+                this.f42435b[i3].setTextSize(1, 13.0f);
+                this.f42435b[i3].setGravity(3);
+                m14952j3.addView(this.f42434a[i3]);
+                m14952j2.addView(m14952j3);
+                m14952j2.addView(this.f42435b[i3]);
+                m14952j.addView(m14952j2, zch.m33996l(1.0f, -1, -2));
+            }
+            addView(m14952j, zch.m33988d(-1, -2.0f, 0, 0.0f, 0.0f, 0.0f, i == 0 ? 16.0f : 0.0f));
+            i++;
+        }
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        long j;
-        int i;
-        switch (this.f41142a) {
-            case 0:
-                AbstractC1097nl.m16739e3(new m47(this.f41143b, this.f41144c, this.f41145d, this.f41146e, this.f41147f, (byte) 1));
-                break;
-            default:
-                d97 d97Var = this.f41143b;
-                zd6 zd6Var = d97Var.f11847T;
-                long j2 = this.f41144c;
-                TLRPC.Dialog dialog = (TLRPC.Dialog) zd6Var.m32277f(j2);
-                int i2 = this.f41146e;
-                if (dialog != null) {
-                    int i3 = dialog.unread_count;
-                    int i4 = this.f41145d;
-                    if (i4 == 0 || i2 >= dialog.top_message) {
-                        dialog.unread_count = 0;
-                    } else {
-                        int max = Math.max(i3 - i4, 0);
-                        dialog.unread_count = max;
-                        if (i2 != Integer.MIN_VALUE && max > (i = dialog.top_message - i2)) {
-                            dialog.unread_count = i;
-                        }
-                    }
-                    boolean z = dialog.unread_mark;
-                    if (z) {
-                        dialog.unread_mark = false;
-                        d97Var.getMessagesStorage().m24387I1(dialog.f50266id, false);
-                    }
-                    if ((i3 != 0 || z) && dialog.unread_count == 0) {
-                        j = j2;
-                        d97Var.m5382p2(j, 0L, null);
-                        if (d97Var.m5355l0()) {
-                            d97Var.m5348j5(null);
-                            d97Var.getNotificationCenter().m32473k(3, new Object[0]);
-                        }
-                    } else {
-                        j = j2;
-                    }
-                    d97Var.getNotificationCenter().m32473k(2, 256);
-                } else {
-                    j = j2;
-                }
-                long j3 = j;
-                if (!this.f41147f) {
-                    d97Var.getNotificationsController().m30805L(null, j3, 0, i2, false);
-                    LongSparseIntArray longSparseIntArray = new LongSparseIntArray(1);
-                    longSparseIntArray.put(j3, 0);
-                    d97Var.getNotificationsController().m30803J(longSparseIntArray);
-                    break;
-                } else {
-                    d97Var.getNotificationsController().m30805L(null, j3, 0, i2, true);
-                    LongSparseIntArray longSparseIntArray2 = new LongSparseIntArray(1);
-                    longSparseIntArray2.put(j3, -1);
-                    d97Var.getNotificationsController().m30803J(longSparseIntArray2);
-                    break;
-                }
-                break;
+    /* renamed from: a */
+    public final void m16108a() {
+        for (int i = 0; i < 4; i++) {
+            TextView textView = this.f42434a[i];
+            int i2 = w7e.f80937A6;
+            n47 n47Var = this.f42436c;
+            textView.setTextColor(w7e.m30895u0(i2, n47Var.getResourceProvider()));
+            this.f42435b[i].setTextColor(w7e.m30895u0(w7e.f81992t6, n47Var.getResourceProvider()));
         }
     }
 }

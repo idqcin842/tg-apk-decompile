@@ -2,10 +2,10 @@ package androidx.car.app.model;
 
 import java.util.Collections;
 import java.util.List;
-import p000.AbstractC0348g9;
+import p000.AbstractC0311f9;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class ActionStrip {
     private final List<Action> mActions;
@@ -49,7 +49,7 @@ public final class ActionStrip {
         return "[action count: " + this.mActions.size() + "]";
     }
 
-    public ActionStrip(AbstractC0348g9 abstractC0348g9) {
+    public ActionStrip(AbstractC0311f9 abstractC0311f9) {
         throw null;
     }
 }

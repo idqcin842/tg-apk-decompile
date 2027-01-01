@@ -1,41 +1,55 @@
 package p000;
 
-import android.view.ViewGroup;
+import android.view.View;
+import android.view.ViewTreeObserver;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class jt7 extends g49 {
-    @Override // p000.g49
-    /* renamed from: D */
-    public final boolean mo407D(j59 j59Var) {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class jt7 implements ViewTreeObserver.OnPreDrawListener, View.OnAttachStateChangeListener {
+
+    /* renamed from: a */
+    public final View f35185a;
+
+    /* renamed from: b */
+    public ViewTreeObserver f35186b;
+
+    /* renamed from: c */
+    public final Runnable f35187c;
+
+    public jt7(View view, Runnable runnable) {
+        this.f35185a = view;
+        this.f35186b = view.getViewTreeObserver();
+        this.f35187c = runnable;
+    }
+
+    @Override // android.view.ViewTreeObserver.OnPreDrawListener
+    public final boolean onPreDraw() {
+        boolean isAlive = this.f35186b.isAlive();
+        View view = this.f35185a;
+        if (isAlive) {
+            this.f35186b.removeOnPreDrawListener(this);
+        } else {
+            view.getViewTreeObserver().removeOnPreDrawListener(this);
+        }
+        view.removeOnAttachStateChangeListener(this);
+        this.f35187c.run();
         return true;
     }
 
-    @Override // p000.m49
-    /* renamed from: b */
-    public final int mo408b() {
-        return it7.m12139a().size();
+    @Override // android.view.View.OnAttachStateChangeListener
+    public final void onViewAttachedToWindow(View view) {
+        this.f35186b = view.getViewTreeObserver();
     }
 
-    @Override // p000.m49
-    /* renamed from: t */
-    public final void mo410t(j59 j59Var, int i) {
-        xs7 xs7Var = (xs7) j59Var.f33188a;
-        it7 it7Var = (it7) it7.m12139a().get(i);
-        xs7Var.getClass();
-        xs7Var.setTypeface(it7Var.m12143b());
-        String str = it7Var.f31212c;
-        if (str == null) {
-            str = s76.m24197N0(it7Var.f31211b);
+    @Override // android.view.View.OnAttachStateChangeListener
+    public final void onViewDetachedFromWindow(View view) {
+        boolean isAlive = this.f35186b.isAlive();
+        View view2 = this.f35185a;
+        if (isAlive) {
+            this.f35186b.removeOnPreDrawListener(this);
+        } else {
+            view2.getViewTreeObserver().removeOnPreDrawListener(this);
         }
-        xs7Var.setText(str);
-    }
-
-    @Override // p000.m49
-    /* renamed from: x */
-    public final j59 mo411x(ViewGroup viewGroup, int i) {
-        xs7 xs7Var = new xs7(viewGroup.getContext());
-        xs7Var.setLayoutParams(new v49(-1, -2));
-        return new r39(xs7Var);
+        view2.removeOnAttachStateChangeListener(this);
     }
 }

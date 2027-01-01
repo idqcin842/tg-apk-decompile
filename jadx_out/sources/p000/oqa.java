@@ -1,46 +1,42 @@
 package p000;
 
-import android.view.View;
-import org.telegram.messenger.ImageReceiver;
-import org.telegram.tgnet.p005tl.TL_stars;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class oqa {
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class oqa extends lqa {
+    /* renamed from: a */
+    public final int f51559a;
+
+    /* renamed from: b */
+    public final float f51560b;
 
     /* renamed from: c */
-    public final boolean f49719c;
+    public final float f51561c;
 
     /* renamed from: d */
-    public final ImageReceiver f49720d;
+    public final byte f51562d;
 
-    public oqa(View view, TL_stars.starGiftAttributeModel stargiftattributemodel) {
-        this.f40038a = stargiftattributemodel.name;
-        this.f40039b = stargiftattributemodel.getRarityPermille();
-        this.f49719c = true;
-        ImageReceiver imageReceiver = new ImageReceiver(view);
-        this.f49720d = imageReceiver;
-        uva.m27128e1(imageReceiver, stargiftattributemodel.document, zk7.f90767o2);
-    }
+    /* renamed from: e */
+    public final int f51563e;
 
-    @Override // p000.lqa
-    /* renamed from: a */
-    public final void mo15090a() {
-        if (this.f49719c) {
-            this.f49720d.m17949K();
-        }
-    }
+    /* renamed from: f */
+    public final float f51564f;
 
-    @Override // p000.lqa
-    /* renamed from: b */
-    public final boolean mo15091b() {
-        return this.f49720d.m18012y() != null;
-    }
+    /* renamed from: g */
+    public final uqa f51565g;
 
-    public oqa(qb0 qb0Var, TL_stars.starGiftAttributeModel stargiftattributemodel) {
-        this.f40038a = stargiftattributemodel.name;
-        this.f40039b = stargiftattributemodel.getRarityPermille();
-        this.f49719c = false;
-        this.f49720d = qb0Var.getImageReceiver();
+    /* renamed from: h */
+    public final lo8 f51566h;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public oqa(int i, float f, float f2, int i2, int i3, float f3, uqa uqaVar, lo8 lo8Var) {
+        this.f51559a = i;
+        this.f51560b = f;
+        this.f51561c = f2;
+        this.f51562d = i2;
+        this.f51563e = i3;
+        this.f51564f = f3;
+        this.f51565g = uqaVar;
+        this.f51566h = lo8Var;
     }
 }

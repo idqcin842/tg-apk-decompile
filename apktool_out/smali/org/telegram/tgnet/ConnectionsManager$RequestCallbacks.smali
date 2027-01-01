@@ -1,6 +1,6 @@
 .class Lorg/telegram/tgnet/ConnectionsManager$RequestCallbacks;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -23,10 +23,32 @@
 
 .field public onWriteToSocket:Lorg/telegram/tgnet/WriteToSocketDelegate;
 
+.field public final request:Lorg/telegram/tgnet/TLMethod;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lorg/telegram/tgnet/TLMethod<",
+            "*>;"
+        }
+    .end annotation
+.end field
+
+.field public final startRequestTime:J
+
 
 # direct methods
-.method public constructor <init>(Lorg/telegram/tgnet/RequestDelegateInternal;Lorg/telegram/tgnet/QuickAckDelegate;Lorg/telegram/tgnet/WriteToSocketDelegate;)V
+.method public constructor <init>(Lorg/telegram/tgnet/TLMethod;JLorg/telegram/tgnet/RequestDelegateInternal;Lorg/telegram/tgnet/QuickAckDelegate;Lorg/telegram/tgnet/WriteToSocketDelegate;)V
     .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lorg/telegram/tgnet/TLMethod<",
+            "*>;J",
+            "Lorg/telegram/tgnet/RequestDelegateInternal;",
+            "Lorg/telegram/tgnet/QuickAckDelegate;",
+            "Lorg/telegram/tgnet/WriteToSocketDelegate;",
+            ")V"
+        }
+    .end annotation
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -34,17 +56,25 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lorg/telegram/tgnet/ConnectionsManager$RequestCallbacks;->onComplete:Lorg/telegram/tgnet/RequestDelegateInternal;
+    iput-object p1, p0, Lorg/telegram/tgnet/ConnectionsManager$RequestCallbacks;->request:Lorg/telegram/tgnet/TLMethod;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lorg/telegram/tgnet/ConnectionsManager$RequestCallbacks;->onQuickAck:Lorg/telegram/tgnet/QuickAckDelegate;
+    iput-wide p2, p0, Lorg/telegram/tgnet/ConnectionsManager$RequestCallbacks;->startRequestTime:J
 
     .line 7
     .line 8
-    iput-object p3, p0, Lorg/telegram/tgnet/ConnectionsManager$RequestCallbacks;->onWriteToSocket:Lorg/telegram/tgnet/WriteToSocketDelegate;
+    iput-object p4, p0, Lorg/telegram/tgnet/ConnectionsManager$RequestCallbacks;->onComplete:Lorg/telegram/tgnet/RequestDelegateInternal;
 
     .line 9
     .line 10
+    iput-object p5, p0, Lorg/telegram/tgnet/ConnectionsManager$RequestCallbacks;->onQuickAck:Lorg/telegram/tgnet/QuickAckDelegate;
+
+    .line 11
+    .line 12
+    iput-object p6, p0, Lorg/telegram/tgnet/ConnectionsManager$RequestCallbacks;->onWriteToSocket:Lorg/telegram/tgnet/WriteToSocketDelegate;
+
+    .line 13
+    .line 14
     return-void
 .end method

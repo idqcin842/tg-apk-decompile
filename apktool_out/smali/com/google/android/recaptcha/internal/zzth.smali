@@ -1,6 +1,6 @@
 .class final Lcom/google/android/recaptcha/internal/zzth;
 .super Lcom/google/android/recaptcha/internal/zzpz;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/util/RandomAccess;
@@ -145,7 +145,7 @@
 
     .line 6
     .line 7
-    invoke-static {p1, p0, v0, v1}, Lpw;->j(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0, v0, v1}, Lhx;->i(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 8
     .line 9
@@ -184,7 +184,7 @@
     move-result-object p0
 
     .line 12
-    invoke-static {p0}, Lt53;->i(Ljava/lang/String;)V
+    invoke-static {p0}, Lru3;->i(Ljava/lang/String;)V
 
     .line 13
     .line 14
@@ -343,7 +343,7 @@
     move-result-object p0
 
     .line 71
-    invoke-static {p0}, Lt53;->i(Ljava/lang/String;)V
+    invoke-static {p0}, Lru3;->i(Ljava/lang/String;)V
 
     .line 72
     .line 73
@@ -975,7 +975,7 @@
 
     .line 28
     .line 29
-    invoke-static {p0}, Lt53;->i(Ljava/lang/String;)V
+    invoke-static {p0}, Lru3;->i(Ljava/lang/String;)V
 
     .line 30
     .line 31
@@ -1100,7 +1100,7 @@
 
     .line 25
     :cond_1
-    invoke-static {}, Lsw8;->e()V
+    invoke-static {}, Lvr8;->c()V
 
     .line 26
     .line 27

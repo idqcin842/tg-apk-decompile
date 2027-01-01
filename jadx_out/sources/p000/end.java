@@ -1,31 +1,30 @@
 package p000;
 
-import java.util.List;
-import p003j$.util.DesugarCollections;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* loaded from: classes.dex */
-public abstract class end {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class end extends TLMethod {
+    public String link;
+    public gub peer;
 
-    /* renamed from: a */
-    public static final god f15993a = new god();
-
-    /* renamed from: b */
-    public static final hod f15994b = new hod();
-
-    /* renamed from: a */
-    public void mo6777a(long j, Object obj) {
-        Object unmodifiableList;
-        List list = (List) d0e.m4821l(j, obj);
-        if (list instanceof zmd) {
-            unmodifiableList = ((zmd) list).mo16882g();
-        } else if (god.f24608c.isAssignableFrom(list.getClass())) {
-            return;
-        } else {
-            unmodifiableList = DesugarCollections.unmodifiableList(list);
-        }
-        d0e.m4813d(j, obj, unmodifiableList);
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return j0d.m12843a(inputSerializedData, i, z);
     }
 
-    /* renamed from: b */
-    public abstract void mo6778b(rjd rjdVar, rjd rjdVar2, long j);
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.getExportedChatInvite";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1937010524);
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeString(this.link);
+    }
 }

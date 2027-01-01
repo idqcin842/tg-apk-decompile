@@ -1,11 +1,27 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.animation.ValueAnimator;
+import java.util.ArrayList;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class h26 extends ex8 {
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final void onBecomeFullyVisible() {
-        super.onBecomeFullyVisible();
-        AbstractC1097nl.m16739e3(new r65(this, (byte) 26));
-    }
+public final class h26 {
+
+    /* renamed from: a */
+    public boolean f25177a;
+
+    /* renamed from: b */
+    public final ArrayList f25178b = new ArrayList();
+
+    /* renamed from: c */
+    public float f25179c;
+
+    /* renamed from: d */
+    public boolean f25180d;
+
+    /* renamed from: e */
+    public float f25181e;
+
+    /* renamed from: f */
+    public ValueAnimator f25182f;
 }

@@ -1,37 +1,22 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.util.Arrays;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class ju6 implements Runnable {
+public final class ju6 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f35144a;
+    public final long f35285a;
 
-    /* renamed from: b */
-    public final /* synthetic */ ou6 f35145b;
-
-    /* renamed from: c */
-    public final /* synthetic */ ke8 f35146c;
-
-    public /* synthetic */ ju6(ou6 ou6Var, ke8 ke8Var, byte b) {
-        this.f35144a = b;
-        this.f35145b = ou6Var;
-        this.f35146c = ke8Var;
+    public final boolean equals(Object obj) {
+        if (this != obj) {
+            return (obj instanceof ju6) && this.f35285a == ((ju6) obj).f35285a && fgh.m7029a(null, null);
+        }
+        return true;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f35144a;
-        ke8 ke8Var = this.f35146c;
-        ou6 ou6Var = this.f35145b;
-        switch (b) {
-            case 0:
-                ou6Var.f55342p.m17021I(ou6Var.m21247f0(ke8Var));
-                ou6Var.f55338l.m25566w(ke8Var.mo14004q().m27440a(17) ? ke8Var.mo14021y0() : dob.f13309a);
-                break;
-            default:
-                ou6Var.f55342p.m17021I(ou6Var.m21247f0(ke8Var));
-                break;
-        }
+    public final int hashCode() {
+        return Arrays.hashCode(new Object[]{Long.valueOf(this.f35285a), 0, Boolean.FALSE, null});
     }
 }

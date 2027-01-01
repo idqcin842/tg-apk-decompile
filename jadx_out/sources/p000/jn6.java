@@ -1,101 +1,149 @@
 package p000;
 
-import java.io.Serializable;
 import java.util.ArrayList;
+import org.telegram.tgnet.RequestDelegate;
+import org.telegram.tgnet.TLObject;
 import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class jn6 implements Runnable {
+public final /* synthetic */ class jn6 implements RequestDelegate {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f34619a = 2;
+    public final /* synthetic */ byte f34772a;
 
     /* renamed from: b */
-    public final /* synthetic */ int f34620b;
+    public final /* synthetic */ Object f34773b;
 
     /* renamed from: c */
-    public final /* synthetic */ boolean f34621c;
+    public final /* synthetic */ long f34774c;
 
     /* renamed from: d */
-    public final /* synthetic */ boolean f34622d;
+    public final /* synthetic */ long f34775d;
 
     /* renamed from: e */
-    public final /* synthetic */ Object f34623e;
+    public final /* synthetic */ Object f34776e;
 
-    /* renamed from: f */
-    public final /* synthetic */ Object f34624f;
-
-    /* renamed from: h */
-    public final /* synthetic */ Serializable f34625h;
-
-    public /* synthetic */ jn6(ho6 ho6Var, boolean z, TLRPC.TL_messages_stickerSet tL_messages_stickerSet, int i, String str, boolean z2) {
-        this.f34623e = ho6Var;
-        this.f34621c = z;
-        this.f34624f = tL_messages_stickerSet;
-        this.f34620b = i;
-        this.f34625h = str;
-        this.f34622d = z2;
+    public /* synthetic */ jn6(dq6 dq6Var, long j, long j2, ArrayList arrayList) {
+        this.f34772a = (byte) 1;
+        this.f34773b = dq6Var;
+        this.f34774c = j;
+        this.f34775d = j2;
+        this.f34776e = arrayList;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f34619a;
-        Object obj = this.f34624f;
-        Serializable serializable = this.f34625h;
-        Object obj2 = this.f34623e;
+    @Override // org.telegram.tgnet.RequestDelegate
+    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
+        long j;
+        long j2;
+        int i;
+        int i2;
+        byte b = this.f34772a;
+        Object obj = this.f34776e;
+        Object obj2 = this.f34773b;
         switch (b) {
             case 0:
-                ho6 ho6Var = (ho6) obj2;
-                TLRPC.TL_messages_stickerSet tL_messages_stickerSet = (TLRPC.TL_messages_stickerSet) obj;
-                String str = (String) serializable;
-                byte b2 = 0;
-                boolean z = this.f34621c;
-                int i = this.f34620b;
+                dq6 dq6Var = (dq6) obj2;
+                int[] iArr = (int[]) obj;
+                dq6Var.getClass();
+                for (int i3 = 0; i3 < 9; i3++) {
+                    if (iArr[i3] < 0) {
+                        iArr[i3] = 0;
+                    }
+                }
+                boolean z = tLObject instanceof Vector;
+                long j3 = this.f34774c;
+                long j4 = this.f34775d;
                 if (z) {
-                    if (tL_messages_stickerSet == null || Math.abs((System.currentTimeMillis() / 1000) - i) >= 86400) {
-                        AbstractC1097nl.m16744f3(new ol6(ho6Var, str, this.f34622d, b2), (tL_messages_stickerSet != null || z) ? 0L : 1000L);
-                        if (tL_messages_stickerSet == null) {
+                    Vector vector = (Vector) tLObject;
+                    int size = vector.objects.size();
+                    int i4 = 0;
+                    while (i4 < size) {
+                        j2d j2dVar = (j2d) vector.objects.get(i4);
+                        s4c s4cVar = j2dVar.filter;
+                        if (s4cVar instanceof y4c) {
+                            i2 = 0;
+                        } else if (s4cVar instanceof u4c) {
+                            i2 = 1;
+                        } else {
+                            if (s4cVar instanceof b5c) {
+                                i = 2;
+                            } else if (s4cVar instanceof c5c) {
+                                i = 3;
+                            } else if (s4cVar instanceof w4c) {
+                                i = 4;
+                            } else if (s4cVar instanceof v4c) {
+                                i = 5;
+                            } else if (s4cVar instanceof z4c) {
+                                i = 6;
+                            } else if (s4cVar instanceof d5c) {
+                                i = 7;
+                            } else if (s4cVar instanceof a5c) {
+                                i = 8;
+                            } else {
+                                j = j3;
+                                j2 = j4;
+                                i4++;
+                                j3 = j;
+                                j4 = j2;
+                            }
+                            i2 = i;
+                        }
+                        int i5 = j2dVar.count;
+                        iArr[i2] = i5;
+                        long j5 = j3;
+                        long j6 = j4;
+                        dq6Var.m5268M1(i2, i5, j5, j6);
+                        j = j5;
+                        j2 = j6;
+                        i4++;
+                        j3 = j;
+                        j4 = j2;
+                    }
+                }
+                AbstractC0361gm.m8909h3(new in6(dq6Var, j3, j4, iArr, (byte) 2));
+                break;
+            case 1:
+                dq6 dq6Var2 = (dq6) obj2;
+                ArrayList arrayList = (ArrayList) obj;
+                long j7 = this.f34775d;
+                if (tL_error == null) {
+                    h1d h1dVar = (h1d) tLObject;
+                    dq6.m5207P1(h1dVar.messages);
+                    if (!h1dVar.messages.isEmpty()) {
+                        dq6Var2.getMessagesController().m25636O0(Long.valueOf(this.f34774c));
+                        em5.m6208T(h1dVar.messages);
+                        dq6Var2.m5341n(h1dVar.messages, h1dVar.users, h1dVar.chats, false, false);
+                        dq6Var2.getMessagesStorage().m10530r1(h1dVar.users, h1dVar.chats, true, true);
+                        ArrayList<TLRPC.Message> arrayList2 = h1dVar.messages;
+                        if (!arrayList2.isEmpty()) {
+                            dq6Var2.getMessagesStorage().f26607a.m31119b(new ga6((Object) dq6Var2, (Object) arrayList2, j7, (byte) 2));
+                            break;
                         }
                     }
                 }
-                if (tL_messages_stickerSet == null) {
-                    if (!z) {
-                        ho6Var.m10903J1(str, null, i);
-                        break;
-                    }
-                } else {
-                    if (!z) {
-                        ho6Var.m10903J1(str, tL_messages_stickerSet, i);
-                    }
-                    AbstractC1097nl.m16739e3(new pl6(ho6Var, str, tL_messages_stickerSet, b2));
-                    break;
-                }
+                dq6Var2.getMessagesStorage().m10499j2(j7, arrayList, false, -1, 0, false, null);
                 break;
-            case 1:
-                ((sx6) obj2).m25016U((CharSequence) obj, this.f34620b, (ArrayList) serializable, this.f34621c, this.f34622d);
+            case 2:
+                xra xraVar = (xra) obj2;
+                twe tweVar = (twe) obj;
+                if (tLObject instanceof wnc) {
+                    ra7.m25539w1(xraVar.f6389a).m25740f4((wnc) tLObject, false);
+                }
+                AbstractC0361gm.m8909h3(new h35(xraVar, tweVar, tL_error, tLObject, this.f34774c, this.f34775d));
                 break;
             default:
-                AbstractC1097nl.m16739e3(new x1b(gkb.m9633p1((bkb) obj2, (String) serializable, this.f34620b, this.f34621c, (TLRPC.Document) obj, this.f34622d), (byte) 28));
+                AbstractC0361gm.m8909h3(new jt4(obj2, tLObject, (TLObject) obj, this.f34774c, this.f34775d, (byte) 1));
                 break;
         }
     }
 
-    public /* synthetic */ jn6(sx6 sx6Var, CharSequence charSequence, int i, ArrayList arrayList, boolean z, boolean z2) {
-        this.f34623e = sx6Var;
-        this.f34624f = charSequence;
-        this.f34620b = i;
-        this.f34625h = arrayList;
-        this.f34621c = z;
-        this.f34622d = z2;
-    }
-
-    public /* synthetic */ jn6(bkb bkbVar, String str, int i, boolean z, TLRPC.Document document, boolean z2) {
-        this.f34623e = bkbVar;
-        this.f34625h = str;
-        this.f34620b = i;
-        this.f34621c = z;
-        this.f34624f = document;
-        this.f34622d = z2;
+    public /* synthetic */ jn6(Object obj, Object obj2, long j, long j2, byte b) {
+        this.f34772a = b;
+        this.f34773b = obj;
+        this.f34776e = obj2;
+        this.f34774c = j;
+        this.f34775d = j2;
     }
 }

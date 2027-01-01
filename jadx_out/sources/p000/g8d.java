@@ -1,27 +1,32 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class g8d {
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-    /* renamed from: a */
-    public final Object f21010a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class g8d extends TLObject {
+    public ArrayList<vqc> addresses;
+    public ArrayList<ioc> users;
 
-    /* renamed from: b */
-    public final Object f21011b;
-
-    /* renamed from: c */
-    public final Object f21012c;
-
-    public g8d(Object obj, Object obj2, Object obj3) {
-        this.f21010a = obj;
-        this.f21011b = obj2;
-        this.f21012c = obj3;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "wallet.userAddresses";
     }
 
-    /* renamed from: a */
-    public final IllegalArgumentException m8533a() {
-        Object obj = this.f21010a;
-        return new IllegalArgumentException(ws6.m29757o(String.valueOf(obj), "=", String.valueOf(this.f21012c), eqb.m6862l("Multiple entries with same key: ", String.valueOf(obj), "=", String.valueOf(this.f21011b), " and ")));
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.addresses = Vector.deserialize(inputSerializedData, new q4d((byte) 24), z);
+        this.users = Vector.deserialize(inputSerializedData, new wod((byte) 17), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1836156075);
+        Vector.serialize(outputSerializedData, this.addresses);
+        Vector.serialize(outputSerializedData, this.users);
     }
 }

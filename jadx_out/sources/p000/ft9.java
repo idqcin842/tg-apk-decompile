@@ -1,22 +1,9 @@
 package p000;
 
-import java.util.ArrayList;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
 public interface ft9 {
-    /* renamed from: L0 */
-    zd6 mo3720L0();
+    void onScrollLimit(int i, int i2, int i3, boolean z);
 
-    /* renamed from: Q1 */
-    boolean mo3721Q1(int i);
-
-    /* renamed from: k2 */
-    void mo3722k2(ArrayList arrayList);
-
-    /* renamed from: n1 */
-    zd6 mo3723n1();
-
-    /* renamed from: o */
-    void mo3724o(int i);
+    void onScrollProgress(int i, int i2, int i3, int i4);
 }

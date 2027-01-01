@@ -1,34 +1,55 @@
 package p000;
 
-import java.nio.ByteBuffer;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class heb {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class heb extends TLObject {
+    public ArrayList<ieb> colors;
+    private int flags;
+    public TLRPC.Document icon;
+    public String name;
 
     /* renamed from: a */
-    public int f26826a;
+    public static heb m10573a(InputSerializedData inputSerializedData, int i, boolean z) {
+        heb hebVar;
+        if (-1297663893 != i) {
+            hebVar = null;
+        } else {
+            hebVar = new heb();
+            hebVar.colors = new ArrayList<>();
+        }
+        return (heb) TLObject.TLdeserialize("attachMenuBotIcon", hebVar, inputSerializedData, i, z);
+    }
 
-    /* renamed from: b */
-    public ByteBuffer f26827b;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "attachMenuBotIcon";
+    }
 
-    /* renamed from: c */
-    public int f26828c;
-
-    /* renamed from: d */
-    public int f26829d;
-
-    public heb() {
-        if (gff.f22661F == null) {
-            gff.f22661F = new gff((byte) 26);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.name = inputSerializedData.readString(z);
+        this.icon = TLRPC.Document.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.colors = Vector.deserialize(inputSerializedData, new vpa((byte) 12), z);
         }
     }
 
-    /* renamed from: a */
-    public final int m10497a(int i) {
-        if (i < this.f26829d) {
-            return this.f26827b.getShort(this.f26828c + i);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1297663893);
+        outputSerializedData.writeInt32(this.flags);
+        outputSerializedData.writeString(this.name);
+        this.icon.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            Vector.serialize(outputSerializedData, this.colors);
         }
-        return 0;
     }
 }

@@ -20,368 +20,368 @@ import android.view.accessibility.AccessibilityNodeProvider;
 import org.telegram.messenger.web.R;
 import org.telegram.p006ui.Components.voip.FabBackgroundDrawable;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: m4 */
 /* loaded from: classes2.dex */
 public final class C1043m4 extends View {
 
-    /* renamed from: E */
-    public boolean f41091E;
-
-    /* renamed from: F */
-    public boolean f41092F;
-
-    /* renamed from: G */
-    public boolean f41093G;
-
     /* renamed from: H */
-    public boolean f41094H;
+    public boolean f42386H;
 
     /* renamed from: I */
-    public float f41095I;
+    public boolean f42387I;
 
     /* renamed from: J */
-    public final float f41096J;
+    public boolean f42388J;
 
     /* renamed from: K */
-    public float f41097K;
+    public boolean f42389K;
 
     /* renamed from: L */
-    public float f41098L;
+    public float f42390L;
 
     /* renamed from: M */
-    public float f41099M;
+    public final float f42391M;
 
     /* renamed from: N */
-    public final Rect f41100N;
+    public float f42392N;
 
     /* renamed from: O */
-    public final Rect f41101O;
+    public float f42393O;
 
     /* renamed from: P */
-    public ValueAnimator f41102P;
+    public float f42394P;
 
     /* renamed from: Q */
-    public ValueAnimator f41103Q;
+    public final Rect f42395Q;
 
     /* renamed from: R */
-    public InterfaceC1006l4 f41104R;
+    public final Rect f42396R;
 
     /* renamed from: S */
-    public boolean f41105S;
+    public ValueAnimator f42397S;
 
     /* renamed from: T */
-    public tc0 f41106T;
+    public ValueAnimator f42398T;
 
     /* renamed from: U */
-    public final Paint f41107U;
+    public InterfaceC1006l4 f42399U;
 
     /* renamed from: V */
-    public final hz8 f41108V;
+    public boolean f42400V;
 
     /* renamed from: W */
-    public final Drawable f41109W;
+    public uk9 f42401W;
 
     /* renamed from: a */
-    public final FabBackgroundDrawable f41110a;
+    public final FabBackgroundDrawable f42402a;
 
     /* renamed from: a0 */
-    public final mk5 f41111a0;
+    public final Paint f42403a0;
 
     /* renamed from: b */
-    public final FabBackgroundDrawable f41112b;
+    public final FabBackgroundDrawable f42404b;
 
     /* renamed from: b0 */
-    public final Paint f41113b0;
+    public final u09 f42405b0;
 
     /* renamed from: c */
-    public final Drawable f41114c;
+    public final Drawable f42406c;
 
     /* renamed from: c0 */
-    public ValueAnimator f41115c0;
+    public final Drawable f42407c0;
 
     /* renamed from: d */
-    public final Drawable f41116d;
+    public final Drawable f42408d;
+
+    /* renamed from: d0 */
+    public final wm5 f42409d0;
 
     /* renamed from: e */
-    public final StaticLayout f41117e;
+    public final StaticLayout f42410e;
+
+    /* renamed from: e0 */
+    public final Paint f42411e0;
 
     /* renamed from: f */
-    public final StaticLayout f41118f;
+    public final StaticLayout f42412f;
+
+    /* renamed from: f0 */
+    public ValueAnimator f42413f0;
 
     /* renamed from: h */
-    public final StaticLayout f41119h;
+    public final StaticLayout f42414h;
 
     /* renamed from: n */
-    public final t11 f41120n;
+    public final i21 f42415n;
 
     /* renamed from: r */
-    public final t11 f41121r;
+    public final i21 f42416r;
 
     /* renamed from: s */
-    public C0932j4 f41122s;
+    public C0932j4 f42417s;
 
     /* renamed from: w */
-    public final int f41123w;
+    public final int f42418w;
 
     /* renamed from: x */
-    public float f41124x;
+    public float f42419x;
 
     /* renamed from: y */
-    public float f41125y;
+    public float f42420y;
 
     public C1043m4(Activity activity) {
         super(activity);
         Paint paint = new Paint(1);
-        this.f41120n = new t11(this);
-        this.f41121r = new t11(this);
-        this.f41091E = true;
-        this.f41092F = true;
-        this.f41100N = new Rect();
-        this.f41101O = new Rect();
-        this.f41107U = new Paint(1);
+        this.f42415n = new i21(this);
+        this.f42416r = new i21(this);
+        this.f42386H = true;
+        this.f42387I = true;
+        this.f42395Q = new Rect();
+        this.f42396R = new Rect();
+        this.f42403a0 = new Paint(1);
         Paint paint2 = new Paint(1);
-        this.f41113b0 = paint2;
-        mk5 mk5Var = new mk5(AbstractC1097nl.m16645M(45.0f), AbstractC1097nl.m16645M(50.0f), AbstractC1097nl.m16645M(8.0f), 4);
-        this.f41111a0 = mk5Var;
-        mk5Var.f42597h = true;
-        mk5Var.f42598i = 0.0f;
-        mk5Var.f42593d = 0.0f;
-        mk5Var.m15711b(0.0d);
+        this.f42411e0 = paint2;
+        wm5 wm5Var = new wm5(AbstractC0361gm.m8796M(45.0f), AbstractC0361gm.m8796M(50.0f), AbstractC0361gm.m8796M(8.0f), 4);
+        this.f42409d0 = wm5Var;
+        wm5Var.f83264h = true;
+        wm5Var.f83265i = 0.0f;
+        wm5Var.f83260d = 0.0f;
+        wm5Var.m31160b(0.0d);
         paint2.setColor(-16777216);
         paint2.setXfermode(new PorterDuffXfermode(PorterDuff.Mode.DST_OUT));
-        this.f41096J = ViewConfiguration.get(activity).getScaledTouchSlop();
-        int m16645M = AbstractC1097nl.m16645M(60.0f);
-        this.f41123w = m16645M;
+        this.f42391M = ViewConfiguration.get(activity).getScaledTouchSlop();
+        int m8796M = AbstractC0361gm.m8796M(60.0f);
+        this.f42418w = m8796M;
         FabBackgroundDrawable fabBackgroundDrawable = new FabBackgroundDrawable();
-        this.f41110a = fabBackgroundDrawable;
+        this.f42402a = fabBackgroundDrawable;
         fabBackgroundDrawable.setColor(-12531895);
         FabBackgroundDrawable fabBackgroundDrawable2 = new FabBackgroundDrawable();
-        this.f41112b = fabBackgroundDrawable2;
+        this.f42404b = fabBackgroundDrawable2;
         fabBackgroundDrawable2.setColor(-1041108);
-        fabBackgroundDrawable2.setBounds(0, 0, m16645M, m16645M);
-        fabBackgroundDrawable.setBounds(0, 0, m16645M, m16645M);
+        fabBackgroundDrawable2.setBounds(0, 0, m8796M, m8796M);
+        fabBackgroundDrawable.setBounds(0, 0, m8796M, m8796M);
         TextPaint textPaint = new TextPaint(1);
-        textPaint.setTextSize(AbstractC1097nl.m16645M(11.0f));
+        textPaint.setTextSize(AbstractC0361gm.m8796M(11.0f));
         textPaint.setColor(-1);
-        String m24195M0 = s76.m24195M0(2131754711, null);
-        String m24195M02 = s76.m24195M0(2131751561, null);
-        String m24195M03 = s76.m24195M0(2131745723, null);
-        int measureText = (int) textPaint.measureText(m24195M0);
+        String m31732M0 = x96.m31732M0(2131754711, null);
+        String m31732M02 = x96.m31732M0(2131751526, null);
+        String m31732M03 = x96.m31732M0(2131745612, null);
+        int measureText = (int) textPaint.measureText(m31732M0);
         Layout.Alignment alignment = Layout.Alignment.ALIGN_NORMAL;
-        this.f41117e = new StaticLayout(m24195M0, textPaint, measureText, alignment, 1.0f, 0.0f, false);
-        this.f41118f = new StaticLayout(m24195M02, textPaint, (int) textPaint.measureText(m24195M02), alignment, 1.0f, 0.0f, false);
-        this.f41119h = new StaticLayout(m24195M03, textPaint, (int) textPaint.measureText(m24195M03), alignment, 1.0f, 0.0f, false);
-        this.f41114c = activity.getDrawable(R.drawable.calls_decline).mutate();
+        this.f42410e = new StaticLayout(m31732M0, textPaint, measureText, alignment, 1.0f, 0.0f, false);
+        this.f42412f = new StaticLayout(m31732M02, textPaint, (int) textPaint.measureText(m31732M02), alignment, 1.0f, 0.0f, false);
+        this.f42414h = new StaticLayout(m31732M03, textPaint, (int) textPaint.measureText(m31732M03), alignment, 1.0f, 0.0f, false);
+        this.f42406c = activity.getDrawable(R.drawable.calls_decline).mutate();
         Drawable mutate = activity.getDrawable(R.drawable.ic_close_white).mutate();
-        this.f41116d = mutate;
+        this.f42408d = mutate;
         mutate.setColorFilter(new PorterDuffColorFilter(-16777216, PorterDuff.Mode.MULTIPLY));
-        hz8 hz8Var = new hz8(R.raw.call_accept, AbstractC1097nl.m16645M(48.0f), AbstractC1097nl.m16645M(48.0f), true, null);
-        this.f41108V = hz8Var;
-        hz8Var.m11198G(1);
-        hz8Var.m11203L(90);
-        hz8Var.m11205N(this);
-        this.f41109W = activity.getDrawable(R.drawable.calls_video).mutate();
+        u09 u09Var = new u09(R.raw.call_accept, AbstractC0361gm.m8796M(48.0f), AbstractC0361gm.m8796M(48.0f), true, null);
+        this.f42405b0 = u09Var;
+        u09Var.m28418G(1);
+        u09Var.m28423L(90);
+        u09Var.m28425N(this);
+        this.f42407c0 = activity.getDrawable(R.drawable.calls_video).mutate();
         paint.setColor(-1);
         paint.setAlpha(20);
-        tc0 m9608h0 = gkb.m9608h0(AbstractC1097nl.m16645M(52.0f), 0, fk2.m7638o(-1, 76));
-        this.f41106T = m9608h0;
-        m9608h0.setCallback(this);
+        uk9 m30853g0 = w7e.m30853g0(AbstractC0361gm.m8796M(52.0f), 0, jk2.m13444p(-1, 76));
+        this.f42401W = m30853g0;
+        m30853g0.setCallback(this);
     }
 
     @Override // android.view.View
     public final void drawableStateChanged() {
         super.drawableStateChanged();
-        this.f41106T.setState(getDrawableState());
+        this.f42401W.setState(getDrawableState());
     }
 
     @Override // android.view.View
     public AccessibilityNodeProvider getAccessibilityNodeProvider() {
-        C0932j4 c0932j4 = this.f41122s;
+        C0932j4 c0932j4 = this.f42417s;
         if (c0932j4 != null) {
             return c0932j4;
         }
         C0932j4 c0932j42 = new C0932j4(this, this);
-        this.f41122s = c0932j42;
+        this.f42417s = c0932j42;
         return c0932j42;
     }
 
     @Override // android.view.View
     public final void jumpDrawablesToCurrentState() {
         super.jumpDrawablesToCurrentState();
-        tc0 tc0Var = this.f41106T;
-        if (tc0Var != null) {
-            tc0Var.jumpToCurrentState();
+        uk9 uk9Var = this.f42401W;
+        if (uk9Var != null) {
+            uk9Var.jumpToCurrentState();
         }
     }
 
     @Override // android.view.View
     public final void onDetachedFromWindow() {
         super.onDetachedFromWindow();
-        ValueAnimator valueAnimator = this.f41115c0;
+        ValueAnimator valueAnimator = this.f42413f0;
         if (valueAnimator != null) {
             valueAnimator.cancel();
-            this.f41115c0 = null;
-            this.f41108V.stop();
+            this.f42413f0 = null;
+            this.f42405b0.stop();
         }
     }
 
     @Override // android.view.View
     public final void onDraw(Canvas canvas) {
         float f;
-        if (!this.f41105S) {
-            boolean z = this.f41091E;
-            float f2 = this.f41124x;
+        if (!this.f42400V) {
+            boolean z = this.f42386H;
+            float f2 = this.f42419x;
             if (z) {
-                float m16645M = (AbstractC1097nl.m16645M(2.0f) * 0.04f) + f2;
-                this.f41124x = m16645M;
-                if (m16645M > AbstractC1097nl.m16645M(4.0f)) {
-                    this.f41124x = AbstractC1097nl.m16645M(4.0f);
-                    this.f41091E = false;
+                float m8796M = (AbstractC0361gm.m8796M(2.0f) * 0.04f) + f2;
+                this.f42419x = m8796M;
+                if (m8796M > AbstractC0361gm.m8796M(4.0f)) {
+                    this.f42419x = AbstractC0361gm.m8796M(4.0f);
+                    this.f42386H = false;
                 }
             } else {
-                float m16645M2 = f2 - (AbstractC1097nl.m16645M(2.0f) * 0.04f);
-                this.f41124x = m16645M2;
-                if (m16645M2 < 0.0f) {
-                    this.f41124x = 0.0f;
-                    this.f41091E = true;
+                float m8796M2 = f2 - (AbstractC0361gm.m8796M(2.0f) * 0.04f);
+                this.f42419x = m8796M2;
+                if (m8796M2 < 0.0f) {
+                    this.f42419x = 0.0f;
+                    this.f42386H = true;
                 }
             }
-            boolean z2 = this.f41092F;
-            float f3 = this.f41125y;
+            boolean z2 = this.f42387I;
+            float f3 = this.f42420y;
             if (z2) {
-                float m16645M3 = (AbstractC1097nl.m16645M(4.0f) * 0.03f) + f3;
-                this.f41125y = m16645M3;
-                if (m16645M3 > AbstractC1097nl.m16645M(10.0f)) {
-                    this.f41125y = AbstractC1097nl.m16645M(10.0f);
-                    this.f41092F = false;
+                float m8796M3 = (AbstractC0361gm.m8796M(4.0f) * 0.03f) + f3;
+                this.f42420y = m8796M3;
+                if (m8796M3 > AbstractC0361gm.m8796M(10.0f)) {
+                    this.f42420y = AbstractC0361gm.m8796M(10.0f);
+                    this.f42387I = false;
                 }
             } else {
-                float m16645M4 = f3 - (AbstractC1097nl.m16645M(5.0f) * 0.03f);
-                this.f41125y = m16645M4;
-                if (m16645M4 < AbstractC1097nl.m16645M(5.0f)) {
-                    this.f41125y = AbstractC1097nl.m16645M(5.0f);
-                    this.f41092F = true;
+                float m8796M4 = f3 - (AbstractC0361gm.m8796M(5.0f) * 0.03f);
+                this.f42420y = m8796M4;
+                if (m8796M4 < AbstractC0361gm.m8796M(5.0f)) {
+                    this.f42420y = AbstractC0361gm.m8796M(5.0f);
+                    this.f42387I = true;
                 }
             }
             invalidate();
         }
-        this.f41125y = (AbstractC1097nl.m16645M(8.0f) * 0.005f) + this.f41125y;
+        this.f42420y = (AbstractC0361gm.m8796M(8.0f) * 0.005f) + this.f42420y;
         int measuredWidth = getMeasuredWidth();
-        int i = this.f41123w;
-        int m29766x = ws6.m29766x(46.0f, measuredWidth, i);
-        int m16645M5 = AbstractC1097nl.m16645M(40.0f);
-        int measuredWidth2 = getMeasuredWidth() - AbstractC1097nl.m16645M(46.0f);
-        int m16645M6 = AbstractC1097nl.m16645M(40.0f) + i;
-        this.f41101O.set(m29766x, m16645M5, measuredWidth2, m16645M6);
+        int i = this.f42418w;
+        int m7186z = fk6.m7186z(46.0f, measuredWidth, i);
+        int m8796M5 = AbstractC0361gm.m8796M(40.0f);
+        int measuredWidth2 = getMeasuredWidth() - AbstractC0361gm.m8796M(46.0f);
+        int m8796M6 = AbstractC0361gm.m8796M(40.0f) + i;
+        this.f42396R.set(m7186z, m8796M5, measuredWidth2, m8796M6);
         canvas.save();
-        canvas.translate(0.0f, AbstractC1097nl.m16645M(40.0f));
+        canvas.translate(0.0f, AbstractC0361gm.m8796M(40.0f));
         canvas.save();
-        float m25399a = this.f41121r.m25399a(0.1f);
+        float m11357a = this.f42416r.m11357a(0.1f);
         float f4 = i;
         float f5 = f4 / 2.0f;
-        canvas.scale(m25399a, m25399a, r6.centerX(), r6.top + f5);
-        canvas.translate(((this.f41098L + getMeasuredWidth()) - AbstractC1097nl.m16645M(46.0f)) - f4, 0.0f);
-        boolean z3 = this.f41105S;
-        FabBackgroundDrawable fabBackgroundDrawable = this.f41112b;
+        canvas.scale(m11357a, m11357a, r6.centerX(), r6.top + f5);
+        canvas.translate(((this.f42393O + getMeasuredWidth()) - AbstractC0361gm.m8796M(46.0f)) - f4, 0.0f);
+        boolean z3 = this.f42400V;
+        FabBackgroundDrawable fabBackgroundDrawable = this.f42404b;
         if (z3) {
             f = 2.0f;
-            canvas.saveLayer(0.0f, 0.0f, getMeasuredWidth(), getMeasuredHeight(), this.f41107U, 31);
+            canvas.saveLayer(0.0f, 0.0f, getMeasuredWidth(), getMeasuredHeight(), this.f42403a0, 31);
             fabBackgroundDrawable.draw(canvas);
-            Drawable drawable = this.f41116d;
+            Drawable drawable = this.f42408d;
             if (drawable instanceof BitmapDrawable) {
                 BitmapDrawable bitmapDrawable = (BitmapDrawable) drawable;
                 if (bitmapDrawable.getBitmap() != null) {
-                    canvas.drawBitmap(bitmapDrawable.getBitmap(), (Rect) null, bitmapDrawable.getBounds(), this.f41113b0);
+                    canvas.drawBitmap(bitmapDrawable.getBitmap(), (Rect) null, bitmapDrawable.getBounds(), this.f42411e0);
                 }
             }
             canvas.restore();
         } else {
             f = 2.0f;
             fabBackgroundDrawable.draw(canvas);
-            this.f41114c.draw(canvas);
+            this.f42406c.draw(canvas);
         }
         canvas.save();
-        StaticLayout staticLayout = this.f41118f;
-        canvas.translate(f5 - (staticLayout.getWidth() / f), AbstractC1097nl.m16645M(4.0f) + i);
+        StaticLayout staticLayout = this.f42412f;
+        canvas.translate(f5 - (staticLayout.getWidth() / f), AbstractC0361gm.m8796M(4.0f) + i);
         staticLayout.draw(canvas);
         canvas.restore();
-        if (this.f41094H) {
-            this.f41106T.setBounds(AbstractC1097nl.m16645M(4.0f), AbstractC1097nl.m16645M(4.0f), i - AbstractC1097nl.m16645M(4.0f), i - AbstractC1097nl.m16645M(4.0f));
-            this.f41106T.draw(canvas);
+        if (this.f42389K) {
+            this.f42401W.setBounds(AbstractC0361gm.m8796M(4.0f), AbstractC0361gm.m8796M(4.0f), i - AbstractC0361gm.m8796M(4.0f), i - AbstractC0361gm.m8796M(4.0f));
+            this.f42401W.draw(canvas);
         }
         canvas.restore();
-        int m16645M7 = AbstractC1097nl.m16645M(46.0f);
-        int m16645M8 = AbstractC1097nl.m16645M(40.0f);
-        int m16645M9 = AbstractC1097nl.m16645M(46.0f) + i;
-        int m16645M10 = AbstractC1097nl.m16645M(40.0f) + i;
-        this.f41100N.set(m16645M7, m16645M8, m16645M9, m16645M10);
+        int m8796M7 = AbstractC0361gm.m8796M(46.0f);
+        int m8796M8 = AbstractC0361gm.m8796M(40.0f);
+        int m8796M9 = AbstractC0361gm.m8796M(46.0f) + i;
+        int m8796M10 = AbstractC0361gm.m8796M(40.0f) + i;
+        this.f42395Q.set(m8796M7, m8796M8, m8796M9, m8796M10);
         canvas.save();
-        float m25399a2 = this.f41120n.m25399a(0.1f);
-        canvas.scale(m25399a2, m25399a2, r6.centerX(), r6.top + f5);
-        canvas.translate(this.f41097K + AbstractC1097nl.m16645M(46.0f), 0.0f);
-        if (!this.f41105S) {
-            mk5 mk5Var = this.f41111a0;
-            mk5Var.m15712c();
+        float m11357a2 = this.f42415n.m11357a(0.1f);
+        canvas.scale(m11357a2, m11357a2, r6.centerX(), r6.top + f5);
+        canvas.translate(this.f42392N + AbstractC0361gm.m8796M(46.0f), 0.0f);
+        if (!this.f42400V) {
+            wm5 wm5Var = this.f42409d0;
+            wm5Var.m31161c();
             float f6 = (int) f5;
-            mk5Var.m15710a(canvas, f6, f6, this);
+            wm5Var.m31159a(canvas, f6, f6, this);
         }
-        this.f41110a.draw(canvas);
-        if (this.f41105S) {
+        this.f42402a.draw(canvas);
+        if (this.f42400V) {
             canvas.save();
-            StaticLayout staticLayout2 = this.f41119h;
-            canvas.translate(f5 - (staticLayout2.getWidth() / f), AbstractC1097nl.m16645M(4.0f) + i);
+            StaticLayout staticLayout2 = this.f42414h;
+            canvas.translate(f5 - (staticLayout2.getWidth() / f), AbstractC0361gm.m8796M(4.0f) + i);
             staticLayout2.draw(canvas);
             canvas.restore();
         } else {
             canvas.save();
-            StaticLayout staticLayout3 = this.f41117e;
-            canvas.translate(f5 - (staticLayout3.getWidth() / f), AbstractC1097nl.m16645M(4.0f) + i);
+            StaticLayout staticLayout3 = this.f42410e;
+            canvas.translate(f5 - (staticLayout3.getWidth() / f), AbstractC0361gm.m8796M(4.0f) + i);
             staticLayout3.draw(canvas);
             canvas.restore();
         }
         canvas.save();
-        canvas.translate(AbstractC1097nl.m16645M(6.0f), AbstractC1097nl.m16645M(6.0f));
-        this.f41108V.draw(canvas);
+        canvas.translate(AbstractC0361gm.m8796M(6.0f), AbstractC0361gm.m8796M(6.0f));
+        this.f42405b0.draw(canvas);
         canvas.restore();
-        if (!this.f41094H) {
-            this.f41106T.setBounds(AbstractC1097nl.m16645M(4.0f), AbstractC1097nl.m16645M(4.0f), i - AbstractC1097nl.m16645M(4.0f), i - AbstractC1097nl.m16645M(4.0f));
-            this.f41106T.draw(canvas);
+        if (!this.f42389K) {
+            this.f42401W.setBounds(AbstractC0361gm.m8796M(4.0f), AbstractC0361gm.m8796M(4.0f), i - AbstractC0361gm.m8796M(4.0f), i - AbstractC0361gm.m8796M(4.0f));
+            this.f42401W.draw(canvas);
         }
         canvas.restore();
         canvas.restore();
-        if (this.f41093G) {
+        if (this.f42388J) {
             invalidate();
         }
     }
 
     @Override // android.view.View
     public final boolean onHoverEvent(MotionEvent motionEvent) {
-        C0932j4 c0932j4 = this.f41122s;
+        C0932j4 c0932j4 = this.f42417s;
         if (c0932j4 != null) {
-            Rect rect = c0932j4.f35780c;
+            Rect rect = c0932j4.f36072c;
             int x = (int) motionEvent.getX();
             int y = (int) motionEvent.getY();
             if (motionEvent.getAction() == 9 || motionEvent.getAction() == 7) {
-                for (int i = 0; i < c0932j4.f35779b; i++) {
-                    C1043m4 c1043m4 = c0932j4.f33062g;
+                for (int i = 0; i < c0932j4.f36071b; i++) {
+                    C1043m4 c1043m4 = c0932j4.f33069g;
                     if (i == 0) {
-                        rect.set(c1043m4.f41100N);
+                        rect.set(c1043m4.f42395Q);
                     } else if (i == 1) {
-                        rect.set(c1043m4.f41101O);
+                        rect.set(c1043m4.f42396R);
                     } else {
                         rect.setEmpty();
                     }
                     if (rect.contains(x, y)) {
-                        if (i != c0932j4.f35782e) {
-                            c0932j4.f35782e = i;
-                            c0932j4.m13731a(i);
+                        if (i != c0932j4.f36074e) {
+                            c0932j4.f36074e = i;
+                            c0932j4.m14086a(i);
                         }
                         return true;
                     }
                 }
-            } else if (motionEvent.getAction() == 10 && c0932j4.f35782e != -1) {
-                c0932j4.f35782e = -1;
+            } else if (motionEvent.getAction() == 10 && c0932j4.f36074e != -1) {
+                c0932j4.f36074e = -1;
                 return true;
             }
         }
@@ -391,14 +391,14 @@ public final class C1043m4 extends View {
     @Override // android.view.View
     public final void onMeasure(int i, int i2) {
         super.onMeasure(i, i2);
-        int i3 = this.f41123w;
-        this.f41099M = (getMeasuredWidth() / 2.0f) - ((i3 / 2.0f) + AbstractC1097nl.m16645M(46.0f));
-        int m2809E = bi8.m2809E(28.0f, i3, 2);
-        this.f41114c.setBounds(m2809E, m2809E, AbstractC1097nl.m16645M(28.0f) + m2809E, AbstractC1097nl.m16645M(28.0f) + m2809E);
-        this.f41116d.setBounds(m2809E, m2809E, AbstractC1097nl.m16645M(28.0f) + m2809E, AbstractC1097nl.m16645M(28.0f) + m2809E);
-        float m16645M = AbstractC1097nl.m16645M(3.0f);
-        Paint paint = this.f41107U;
-        paint.setStrokeWidth(m16645M);
+        int i3 = this.f42418w;
+        this.f42394P = (getMeasuredWidth() / 2.0f) - ((i3 / 2.0f) + AbstractC0361gm.m8796M(46.0f));
+        int m27882E = tj8.m27882E(28.0f, i3, 2);
+        this.f42406c.setBounds(m27882E, m27882E, AbstractC0361gm.m8796M(28.0f) + m27882E, AbstractC0361gm.m8796M(28.0f) + m27882E);
+        this.f42408d.setBounds(m27882E, m27882E, AbstractC0361gm.m8796M(28.0f) + m27882E, AbstractC0361gm.m8796M(28.0f) + m27882E);
+        float m8796M = AbstractC0361gm.m8796M(3.0f);
+        Paint paint = this.f42403a0;
+        paint.setStrokeWidth(m8796M);
         paint.setColor(-1);
     }
 
@@ -413,65 +413,65 @@ public final class C1043m4 extends View {
     public final boolean onTouchEvent(MotionEvent motionEvent) {
         if (isEnabled()) {
             int action = motionEvent.getAction();
-            t11 t11Var = this.f41120n;
-            t11 t11Var2 = this.f41121r;
+            i21 i21Var = this.f42415n;
+            i21 i21Var2 = this.f42416r;
             if (action != 0) {
                 if (action != 1) {
                     if (action == 2) {
-                        if (this.f41093G) {
+                        if (this.f42388J) {
                             return true;
                         }
                     }
                 }
-                float y = motionEvent.getY() - this.f41095I;
-                if (this.f41093G) {
-                    boolean z = this.f41094H;
-                    float f = this.f41096J;
+                float y = motionEvent.getY() - this.f42390L;
+                if (this.f42388J) {
+                    boolean z = this.f42389K;
+                    float f = this.f42391M;
                     if (z) {
-                        ValueAnimator ofFloat = ValueAnimator.ofFloat(this.f41097K, 0.0f);
+                        ValueAnimator ofFloat = ValueAnimator.ofFloat(this.f42392N, 0.0f);
                         ofFloat.addUpdateListener(new C0417i4(this, (byte) 0));
                         ofFloat.start();
-                        this.f41102P = ofFloat;
-                        if (this.f41104R != null && (Math.abs(y) < f || this.f41097K > this.f41099M * 0.8f)) {
-                            ((qgc) this.f41104R).m22674b();
+                        this.f42397S = ofFloat;
+                        if (this.f42399U != null && (Math.abs(y) < f || this.f42392N > this.f42394P * 0.8f)) {
+                            ((fbb) this.f42399U).m6906o();
                         }
                     } else {
-                        ValueAnimator ofFloat2 = ValueAnimator.ofFloat(this.f41098L, 0.0f);
+                        ValueAnimator ofFloat2 = ValueAnimator.ofFloat(this.f42393O, 0.0f);
                         ofFloat2.addUpdateListener(new C0417i4(this, (byte) 1));
                         ofFloat2.start();
-                        this.f41103Q = ofFloat2;
-                        if (this.f41104R != null && (Math.abs(y) < f || (-this.f41098L) > this.f41099M * 0.8f)) {
-                            ((qgc) this.f41104R).m22673a();
+                        this.f42398T = ofFloat2;
+                        if (this.f42399U != null && (Math.abs(y) < f || (-this.f42393O) > this.f42394P * 0.8f)) {
+                            ((fbb) this.f42399U).m6905l();
                         }
                     }
                 }
                 getParent().requestDisallowInterceptTouchEvent(false);
-                this.f41093G = false;
-                t11Var2.m25400c(false);
-                t11Var.m25400c(false);
+                this.f42388J = false;
+                i21Var2.m11359c(false);
+                i21Var.m11359c(false);
                 setPressed(false);
                 return false;
             }
             motionEvent.getX();
-            this.f41095I = motionEvent.getY();
-            if (this.f41102P == null && this.f41101O.contains((int) motionEvent.getX(), (int) motionEvent.getY())) {
-                this.f41106T = gkb.m9608h0(AbstractC1097nl.m16645M(52.0f), 0, this.f41105S ? gkb.m9656x0(null, gkb.f23861i6, false) : -51130);
-                this.f41093G = true;
-                this.f41094H = true;
-                t11Var2.m25400c(true);
-                t11Var.m25400c(false);
+            this.f42390L = motionEvent.getY();
+            if (this.f42397S == null && this.f42396R.contains((int) motionEvent.getX(), (int) motionEvent.getY())) {
+                this.f42401W = w7e.m30853g0(AbstractC0361gm.m8796M(52.0f), 0, this.f42400V ? w7e.m30898v0(null, w7e.f81585c6, false) : -51130);
+                this.f42388J = true;
+                this.f42389K = true;
+                i21Var2.m11359c(true);
+                i21Var.m11359c(false);
                 setPressed(true);
                 invalidate();
                 return true;
             }
-            if (this.f41103Q == null && this.f41100N.contains((int) motionEvent.getX(), (int) motionEvent.getY())) {
-                this.f41106T = gkb.m9608h0(AbstractC1097nl.m16645M(52.0f), 0, -11677354);
-                this.f41093G = true;
-                this.f41094H = false;
-                t11Var2.m25400c(false);
-                t11Var.m25400c(true);
+            if (this.f42398T == null && this.f42395Q.contains((int) motionEvent.getX(), (int) motionEvent.getY())) {
+                this.f42401W = w7e.m30853g0(AbstractC0361gm.m8796M(52.0f), 0, -11677354);
+                this.f42388J = true;
+                this.f42389K = false;
+                i21Var2.m11359c(false);
+                i21Var.m11359c(true);
                 setPressed(true);
-                ValueAnimator valueAnimator = this.f41103Q;
+                ValueAnimator valueAnimator = this.f42398T;
                 if (valueAnimator != null) {
                     valueAnimator.cancel();
                 }
@@ -483,34 +483,34 @@ public final class C1043m4 extends View {
     }
 
     public void setListener(InterfaceC1006l4 interfaceC1006l4) {
-        this.f41104R = interfaceC1006l4;
+        this.f42399U = interfaceC1006l4;
     }
 
     public void setRetryMod(boolean z) {
-        this.f41105S = z;
-        FabBackgroundDrawable fabBackgroundDrawable = this.f41112b;
+        this.f42400V = z;
+        FabBackgroundDrawable fabBackgroundDrawable = this.f42404b;
         if (z) {
             fabBackgroundDrawable.setColor(-1);
             return;
         }
-        this.f41108V.start();
-        mk5 mk5Var = this.f41111a0;
-        if (!mk5Var.f42594e) {
+        this.f42405b0.start();
+        wm5 wm5Var = this.f42409d0;
+        if (!wm5Var.f83261e) {
             invalidate();
         }
-        mk5Var.f42594e = true;
+        wm5Var.f83261e = true;
         fabBackgroundDrawable.setColor(-1041108);
         ValueAnimator ofInt = ValueAnimator.ofInt(0, 60, 0, 0, 60, 0, 0, 0, 0);
-        this.f41115c0 = ofInt;
+        this.f42413f0 = ofInt;
         ofInt.addUpdateListener(new C0417i4(this, (byte) 2));
-        this.f41115c0.setDuration(1500L);
-        this.f41115c0.setRepeatMode(1);
-        this.f41115c0.setRepeatCount(-1);
-        this.f41115c0.start();
+        this.f42413f0.setDuration(1500L);
+        this.f42413f0.setRepeatMode(1);
+        this.f42413f0.setRepeatCount(-1);
+        this.f42413f0.start();
     }
 
     @Override // android.view.View
     public final boolean verifyDrawable(Drawable drawable) {
-        return this.f41106T == drawable || super.verifyDrawable(drawable);
+        return this.f42401W == drawable || super.verifyDrawable(drawable);
     }
 }

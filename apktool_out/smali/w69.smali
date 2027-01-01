@@ -1,8 +1,31 @@
-.class public interface abstract Lw69;
+.class public final Lw69;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/io/Serializable;
+
+
+# instance fields
+.field public a:I
 
 
 # virtual methods
-.method public abstract accept(Ljava/lang/Object;Ljava/lang/Object;)V
+.method public final toString()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lw69;->a:I
+
+    .line 2
+    .line 3
+    invoke-static {p0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
 .end method

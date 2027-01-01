@@ -1,30 +1,24 @@
 package p000;
 
-import org.telegram.p006ui.PasscodeActivity;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class vy4 extends PasscodeActivity {
+public final class vy4 {
 
-    /* renamed from: X */
-    public final /* synthetic */ boolean[] f78366X;
+    /* renamed from: c */
+    public static final vy4 f80250c = new vy4(false, Float.POSITIVE_INFINITY);
 
-    /* renamed from: Y */
-    public final /* synthetic */ v8c f78367Y;
+    /* renamed from: a */
+    public final float f80251a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public vy4(boolean[] zArr, v8c v8cVar) {
-        super(3);
-        this.f78366X = zArr;
-        this.f78367Y = v8cVar;
-    }
+    /* renamed from: b */
+    public final boolean f80252b;
 
-    @Override // org.telegram.p006ui.PasscodeActivity, org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final void onFragmentDestroy() {
-        super.onFragmentDestroy();
-        if (this.f78366X[0]) {
-            return;
+    public vy4(boolean z, float f) {
+        if (Float.isNaN(f) || f < 0.0f) {
+            kp5.m14729j("distance must be >= 0");
+            throw null;
         }
-        this.f78367Y.mo82a("PASSCODE_FAILED");
+        this.f80251a = f;
+        this.f80252b = z;
     }
 }

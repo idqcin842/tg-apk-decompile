@@ -1,38 +1,29 @@
 package p000;
 
 import android.content.Context;
-import java.util.UUID;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
 public final class tfa {
 
+    /* renamed from: a */
+    public final int f72166a;
+
     /* renamed from: b */
-    public static final ln2 f70189b;
+    public final int f72167b;
 
-    /* renamed from: a */
-    public final Context f70190a;
+    /* renamed from: c */
+    public final hea f72168c;
 
-    static {
-        kn2 m15026b = ln2.m15026b(tfa.class);
-        m15026b.m14246a(da3.m5459a(pc7.class));
-        m15026b.m14246a(da3.m5459a(Context.class));
-        m15026b.f37218f = new n6e((byte) 2);
-        f70189b = m15026b.m14247b();
-    }
+    /* renamed from: d */
+    public final /* synthetic */ ufa f72169d;
 
-    public tfa(Context context) {
-        this.f70190a = context;
-    }
-
-    /* renamed from: a */
-    public final synchronized String m25714a() {
-        String string = this.f70190a.getSharedPreferences("com.google.mlkit.internal", 0).getString("ml_sdk_instance_id", null);
-        if (string != null) {
-            return string;
-        }
-        String uuid = UUID.randomUUID().toString();
-        this.f70190a.getSharedPreferences("com.google.mlkit.internal", 0).edit().putString("ml_sdk_instance_id", uuid).apply();
-        return uuid;
+    public tfa(ufa ufaVar, Context context, int i) {
+        this.f72169d = ufaVar;
+        this.f72167b = i;
+        int i2 = ufaVar.f75490d2;
+        ufaVar.f75490d2 = i2 + 1;
+        this.f72166a = (i2 & 65535) | 65536;
+        this.f72168c = new hea(this, context, i);
     }
 }

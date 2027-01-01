@@ -1,50 +1,50 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.content.BroadcastReceiver;
+import android.content.Context;
+import android.content.Intent;
+import android.content.IntentFilter;
+import android.os.Build;
+import android.util.Log;
+import java.util.concurrent.TimeUnit;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class kke {
+public final class kke extends BroadcastReceiver {
+
     /* renamed from: a */
-    public static void m14224a(ygb ygbVar, ygb ygbVar2, int i) {
-        if (ygbVar == null || ygbVar2 == null || ygbVar == ygbVar2) {
-            return;
-        }
-        StringBuilder sb = new StringBuilder(i);
-        sb.append(ygbVar.f87143g);
-        ye6 ye6Var = (ye6) ygbVar.f86919f;
-        ye6 ye6Var2 = (ye6) ygbVar2.f86919f;
-        while (ye6Var != ye6Var2) {
-            sb.append(((ygb) ye6Var).f87143g);
-            ye6 ye6Var3 = (ye6) ye6Var.f86919f;
-            ye6Var.m31546g();
-            ye6Var = ye6Var3;
-        }
-        ygbVar.f87143g = sb.toString();
-    }
+    public lke f37828a;
 
     /* renamed from: b */
-    public static void m14225b(ye6 ye6Var, ye6 ye6Var2) {
-        ygb ygbVar = null;
-        ygb ygbVar2 = null;
-        int i = 0;
-        while (ye6Var != null) {
-            if (ye6Var instanceof ygb) {
-                ygbVar2 = (ygb) ye6Var;
-                if (ygbVar == null) {
-                    ygbVar = ygbVar2;
-                }
-                i = ygbVar2.f87143g.length() + i;
-            } else {
-                m14224a(ygbVar, ygbVar2, i);
-                ygbVar = null;
-                ygbVar2 = null;
-                i = 0;
-            }
-            if (ye6Var == ye6Var2) {
-                break;
-            } else {
-                ye6Var = (ye6) ye6Var.f86919f;
-            }
+    public final /* synthetic */ lke f37829b;
+
+    public kke(lke lkeVar, lke lkeVar2) {
+        this.f37829b = lkeVar;
+        this.f37828a = lkeVar2;
+    }
+
+    /* renamed from: a */
+    public final void m14548a() {
+        if (Log.isLoggable("FirebaseMessaging", 3) || (Build.VERSION.SDK_INT == 23 && Log.isLoggable("FirebaseMessaging", 3))) {
+            Log.d("FirebaseMessaging", "Connectivity change received registered");
         }
-        m14224a(ygbVar, ygbVar2, i);
+        this.f37829b.f40778a.registerReceiver(this, new IntentFilter("android.net.conn.CONNECTIVITY_CHANGE"));
+    }
+
+    @Override // android.content.BroadcastReceiver
+    public final synchronized void onReceive(Context context, Intent intent) {
+        lke lkeVar = this.f37828a;
+        if (lkeVar == null) {
+            return;
+        }
+        if (lkeVar.m15601d()) {
+            if (Log.isLoggable("FirebaseMessaging", 3) || (Build.VERSION.SDK_INT == 23 && Log.isLoggable("FirebaseMessaging", 3))) {
+                Log.d("FirebaseMessaging", "Connectivity changed. Starting background sync.");
+            }
+            lke lkeVar2 = this.f37828a;
+            lkeVar2.f40781d.f34484e.schedule(lkeVar2, 0L, TimeUnit.SECONDS);
+            context.unregisterReceiver(this);
+            this.f37828a = null;
+        }
     }
 }

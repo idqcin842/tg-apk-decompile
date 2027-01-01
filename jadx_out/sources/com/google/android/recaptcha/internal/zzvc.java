@@ -7,11 +7,11 @@ import java.security.AccessController;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 import libcore.io.Memory;
-import p000.so9;
-import p000.zk7;
+import p000.xm7;
+import p000.xp9;
 import sun.misc.Unsafe;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 final class zzvc {
     static final long zza;
@@ -183,7 +183,7 @@ final class zzvc {
         long j2 = (-4) & j;
         int i = unsafe.getInt(obj, j2);
         int i2 = ((~((int) j)) & 3) << 3;
-        unsafe.putInt(obj, j2, (i & (~(zk7.f90703d4 << i2))) | ((b & 255) << i2));
+        unsafe.putInt(obj, j2, (i & (~(xm7.f86684d4 << i2))) | ((b & 255) << i2));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -191,7 +191,7 @@ final class zzvc {
         Unsafe unsafe = zzf.zza;
         long j2 = (-4) & j;
         int i = (((int) j) & 3) << 3;
-        unsafe.putInt(obj, j2, (unsafe.getInt(obj, j2) & (~(zk7.f90703d4 << i))) | ((b & 255) << i));
+        unsafe.putInt(obj, j2, (unsafe.getInt(obj, j2) & (~(xm7.f86684d4 << i))) | ((b & 255) << i));
     }
 
     public static double zza(Object obj, long j) {
@@ -214,7 +214,7 @@ final class zzvc {
         try {
             return zzc.allocateInstance(cls);
         } catch (InstantiationException e) {
-            so9.m24858m(e);
+            xp9.m32148k(e);
             return null;
         }
     }
@@ -264,11 +264,11 @@ final class zzvc {
     }
 
     public static /* bridge */ /* synthetic */ boolean zzt(Object obj, long j) {
-        return ((byte) ((zzf.zza.getInt(obj, (-4) & j) >>> ((int) (((~j) & 3) << 3))) & zk7.f90703d4)) != 0;
+        return ((byte) ((zzf.zza.getInt(obj, (-4) & j) >>> ((int) (((~j) & 3) << 3))) & xm7.f86684d4)) != 0;
     }
 
     public static /* bridge */ /* synthetic */ boolean zzu(Object obj, long j) {
-        return ((byte) ((zzf.zza.getInt(obj, (-4) & j) >>> ((int) ((j & 3) << 3))) & zk7.f90703d4)) != 0;
+        return ((byte) ((zzf.zza.getInt(obj, (-4) & j) >>> ((int) ((j & 3) << 3))) & xm7.f86684d4)) != 0;
     }
 
     /* JADX WARN: Multi-variable type inference failed */

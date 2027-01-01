@@ -1,61 +1,64 @@
 package p000;
 
-import java.util.ArrayList;
-import org.telegram.messenger.Utilities;
+import android.animation.ValueAnimator;
+import android.view.View;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class ev3 implements Runnable {
+public final class ev3 extends View {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f16436a;
+    public C0362gn f16459a;
 
     /* renamed from: b */
-    public final /* synthetic */ rx3 f16437b;
+    public ValueAnimator f16460b;
 
-    public /* synthetic */ ev3(rx3 rx3Var, byte b) {
-        this.f16436a = b;
-        this.f16437b = rx3Var;
+    /* renamed from: c */
+    public float f16461c;
+
+    public TLRPC.Document getDocument() {
+        C0362gn c0362gn = this.f16459a;
+        if (c0362gn == null) {
+            return null;
+        }
+        TLRPC.Document document = c0362gn.document;
+        if (document != null) {
+            return document;
+        }
+        return C1651vm.m30182e(sue.f70479w0, c0362gn.getDocumentId());
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f16436a;
-        rx3 rx3Var = this.f16437b;
-        byte b2 = 0;
-        switch (b) {
-            case 0:
-                iv3 iv3Var = rx3Var.f64764x.f67903R.f85089H0;
-                if (!iv3Var.f40650G) {
-                    iv3Var.m15200d(true);
-                    Utilities.m18142B(new ev3(rx3Var, (byte) 1), new qx3(rx3Var, b2));
-                    break;
-                }
-                break;
-            default:
-                ArrayList arrayList = rx3Var.f64761r;
-                ArrayList arrayList2 = rx3Var.f64759h;
-                sx3 sx3Var = rx3Var.f64764x;
-                xx3 xx3Var = sx3Var.f67903R;
-                if (sx3Var.f67899N == rx3Var.f64754b) {
-                    arrayList2.remove(arrayList);
-                    sx3Var.f67891F = rx3Var.f64755c;
-                    sx3Var.f67892G = rx3Var.f64756d;
-                    sx3Var.f67893H = rx3Var.f64757e;
-                    sx3Var.f67894I = rx3Var.f64758f;
-                    sx3Var.f67895J = arrayList2;
-                    sx3Var.f67896K = rx3Var.f64760n;
-                    sx3Var.f67897L = new ArrayList(arrayList);
-                    xx3Var.f85089H0.m15200d(false);
-                    m49 adapter = xx3Var.f85077E0.getAdapter();
-                    sx3 sx3Var2 = xx3Var.f85064A0;
-                    if (adapter != sx3Var2) {
-                        xx3Var.f85077E0.setAdapter(sx3Var2);
-                    }
-                    sx3Var.mo2207f();
-                    break;
-                }
-                break;
+    @Override // android.view.View
+    public final void onMeasure(int i, int i2) {
+        setPadding(AbstractC0361gm.m8796M(2.0f), AbstractC0361gm.m8796M(2.0f), AbstractC0361gm.m8796M(2.0f), AbstractC0361gm.m8796M(2.0f));
+        super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30));
+    }
+
+    @Override // android.view.View
+    public void setPressed(boolean z) {
+        ValueAnimator valueAnimator;
+        if (isPressed() != z) {
+            super.setPressed(z);
+            invalidate();
+            if (z && (valueAnimator = this.f16460b) != null) {
+                valueAnimator.removeAllListeners();
+                this.f16460b.cancel();
+            }
+            if (z) {
+                return;
+            }
+            float f = this.f16461c;
+            if (f != 0.0f) {
+                ValueAnimator ofFloat = ValueAnimator.ofFloat(f, 0.0f);
+                this.f16460b = ofFloat;
+                ofFloat.addUpdateListener(new zo1(this, (byte) 24));
+                this.f16460b.addListener(new vc2((Object) this, (byte) 20));
+                AbstractC0409hx.m11236q(5.0f, this.f16460b);
+                this.f16460b.setDuration(350L);
+                this.f16460b.start();
+            }
         }
     }
 }

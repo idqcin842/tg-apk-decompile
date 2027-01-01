@@ -1,68 +1,50 @@
 .class public final Lbo5;
-.super Ljava/util/concurrent/locks/AbstractOwnableSynchronizer;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/lang/Runnable;
-
-
-# instance fields
-.field public final a:Li2c;
-
-
-# direct methods
-.method public constructor <init>(Li2c;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/util/concurrent/locks/AbstractOwnableSynchronizer;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lbo5;->a:Li2c;
-
-    .line 5
-    .line 6
-    return-void
-.end method
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # virtual methods
-.method public final a(Ljava/lang/Thread;)V
+.method public final a(I)Ls79;
     .locals 0
 
     .line 1
-    invoke-virtual {p0, p1}, Ljava/util/concurrent/locks/AbstractOwnableSynchronizer;->setExclusiveOwnerThread(Ljava/lang/Thread;)V
+    const/4 p0, 0x2
 
     .line 2
+    if-ne p1, p0, :cond_0
+
     .line 3
     .line 4
-    return-void
-.end method
+    sget-object p0, Lsf7;->h:Ls79;
 
-.method public final run()V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lbo5;->a:Li2c;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Li2c;->toString()Ljava/lang/String;
-
-    .line 4
     .line 5
     .line 6
-    move-result-object p0
+    return-object p0
 
     .line 7
+    :cond_0
+    const/4 p0, 0x1
+
+    .line 8
+    if-ne p1, p0, :cond_1
+
+    .line 9
+    .line 10
+    sget-object p0, Lsf7;->n:Ls79;
+
+    .line 11
+    .line 12
+    return-object p0
+
+    .line 13
+    :cond_1
+    sget-object p0, Lkn5;->b:Lhk4;
+
+    .line 14
+    .line 15
+    sget-object p0, Ls79;->e:Ls79;
+
+    .line 16
+    .line 17
     return-object p0
 .end method

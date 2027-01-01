@@ -1,44 +1,79 @@
 package p000;
 
-import android.animation.ValueAnimator;
-import android.widget.FrameLayout;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.PorterDuff;
+import android.graphics.drawable.Drawable;
+import android.view.View;
+import org.telegram.messenger.ImageReceiver;
+import org.telegram.messenger.web.R;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.p005tl.TL_stars;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class xqa implements ValueAnimator.AnimatorUpdateListener {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class xqa extends View {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f84665a;
+    public final lra f87150a;
 
     /* renamed from: b */
-    public final /* synthetic */ bra f84666b;
+    public final ImageReceiver f87151b;
 
-    public /* synthetic */ xqa(bra braVar, byte b) {
-        this.f84665a = b;
-        this.f84666b = braVar;
+    /* renamed from: c */
+    public final Drawable f87152c;
+
+    public xqa(Context context, TL_stars.StarGift starGift, TLObject tLObject) {
+        super(context);
+        lra lraVar = new lra(this, starGift, 60, 0.27f);
+        this.f87150a = lraVar;
+        lraVar.f41410O = (byte) 3;
+        ca0 ca0Var = new ca0((s7e) null);
+        ca0Var.m3279n(tLObject);
+        ImageReceiver imageReceiver = new ImageReceiver(this);
+        this.f87151b = imageReceiver;
+        imageReceiver.m18928o0(AbstractC0361gm.m8796M(30.0f));
+        imageReceiver.m18892S(tLObject, ca0Var, null);
+        Drawable mutate = context.getDrawable(R.drawable.chats_undo).mutate();
+        this.f87152c = mutate;
+        z8e.m33915w(this, mutate, w7e.f81992t6, null, PorterDuff.Mode.MULTIPLY);
+        mutate.setBounds(AbstractC0361gm.m8796M(-12.0f), AbstractC0361gm.m8796M(-12.0f), AbstractC0361gm.m8796M(12.0f), AbstractC0361gm.m8796M(12.0f));
     }
 
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        byte b = this.f84665a;
-        bra braVar = this.f84666b;
-        switch (b) {
-            case 0:
-                braVar.f6599z0 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                braVar.mo3193d(braVar.f6564b0);
-                break;
-            case 1:
-                float m22222y = AbstractC1442pw.m22222y((float) Math.pow((r5 * 2.0f) - 2.0f, 2.0d), 0.075f, ((Float) valueAnimator.getAnimatedValue()).floatValue(), 1.0f);
-                braVar.f6535A0 = m22222y;
-                FrameLayout frameLayout = braVar.f6563b;
-                frameLayout.setScaleX(m22222y);
-                frameLayout.setScaleY(braVar.f6535A0);
-                braVar.invalidate();
-                break;
-            default:
-                braVar.f6599z0 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                braVar.mo3193d(braVar.f6564b0);
-                break;
-        }
+    @Override // android.view.View
+    public final void onAttachedToWindow() {
+        super.onAttachedToWindow();
+        this.f87151b.m18881H();
+    }
+
+    @Override // android.view.View
+    public final void onDetachedFromWindow() {
+        super.onDetachedFromWindow();
+        this.f87151b.m18883J();
+    }
+
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        int width = (getWidth() / 2) - (AbstractC0361gm.m8796M(156.0f) / 2);
+        int height = (getHeight() / 2) - AbstractC0361gm.m8796M(30.0f);
+        int m8796M = AbstractC0361gm.m8796M(60.0f) + width;
+        int m8796M2 = AbstractC0361gm.m8796M(60.0f) + height;
+        lra lraVar = this.f87150a;
+        lraVar.setBounds(width, height, m8796M, m8796M2);
+        lraVar.draw(canvas);
+        canvas.save();
+        canvas.translate(getWidth() / 2.0f, getHeight() / 2.0f);
+        this.f87152c.draw(canvas);
+        canvas.restore();
+        float m8796M3 = AbstractC0361gm.m8796M(60.0f);
+        float m8796M4 = AbstractC0361gm.m8796M(60.0f);
+        ImageReceiver imageReceiver = this.f87151b;
+        imageReceiver.m18912g0(AbstractC0361gm.m8796M(96.0f) + width, height, m8796M3, m8796M4);
+        imageReceiver.m18911g(canvas);
+    }
+
+    @Override // android.view.View
+    public final void onMeasure(int i, int i2) {
+        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(100.0f), TLObject.FLAG_30));
     }
 }

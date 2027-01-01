@@ -1,13 +1,23 @@
 package p000;
 
-import android.media.RouteDiscoveryPreference;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class k83 {
-    static {
-        j83.m13071c();
-        zk5 zk5Var = bl5.f6061b;
-        new RouteDiscoveryPreference.Builder(n69.f44575e, false).build();
+
+    /* renamed from: a */
+    public int f36438a;
+
+    /* renamed from: b */
+    public boolean f36439b;
+
+    /* renamed from: c */
+    public int f36440c;
+
+    /* renamed from: d */
+    public int f36441d;
+
+    /* renamed from: a */
+    public final synchronized void m14208a() {
+        this.f36441d++;
     }
 }

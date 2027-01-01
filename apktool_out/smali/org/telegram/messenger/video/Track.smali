@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/video/Track;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -41,7 +41,7 @@
 
 .field private sampleCompositions:[I
 
-.field private sampleDescriptionBox:Lhq9;
+.field private sampleDescriptionBox:Llr9;
 
 .field private sampleDurations:[J
 
@@ -495,7 +495,7 @@
 .end method
 
 .method public constructor <init>(ILandroid/media/MediaFormat;Z)V
-    .locals 18
+    .locals 19
 
     .line 1
     move-object/from16 v0, p0
@@ -633,7 +633,7 @@
     const/4 v15, 0x4
 
     .line 66
-    if-nez v2, :cond_27
+    if-nez v2, :cond_28
 
     .line 67
     .line 68
@@ -699,2586 +699,2679 @@
 
     .line 99
     .line 100
-    new-instance v2, Lhbc;
+    new-instance v2, Lxze;
 
     .line 101
     .line 102
-    const-string v3, "vmhd"
+    move-object/from16 v16, v3
 
     .line 103
     .line 104
-    invoke-direct {v2, v3}, Lx1;-><init>(Ljava/lang/String;)V
+    const-string v3, "vmhd"
 
     .line 105
     .line 106
-    .line 107
-    iput v14, v2, Lhbc;->e:I
+    invoke-direct {v2, v3}, Lw1;-><init>(Ljava/lang/String;)V
 
+    .line 107
     .line 108
     .line 109
-    new-array v3, v13, [I
+    iput v14, v2, Lxze;->e:I
 
     .line 110
     .line 111
-    iput-object v3, v2, Lhbc;->f:[I
+    new-array v3, v13, [I
 
     .line 112
     .line 113
-    invoke-virtual {v2, v4}, Lf2;->g(I)V
+    iput-object v3, v2, Lxze;->f:[I
 
     .line 114
     .line 115
-    .line 116
-    iput-object v2, v0, Lorg/telegram/messenger/video/Track;->headerBox:Lm3;
+    invoke-virtual {v2, v4}, Le2;->g(I)V
 
+    .line 116
     .line 117
     .line 118
-    new-instance v2, Lhq9;
+    iput-object v2, v0, Lorg/telegram/messenger/video/Track;->headerBox:Lm3;
 
     .line 119
     .line 120
-    invoke-direct {v2}, Lhq9;-><init>()V
+    new-instance v2, Llr9;
 
     .line 121
     .line 122
-    .line 123
-    iput-object v2, v0, Lorg/telegram/messenger/video/Track;->sampleDescriptionBox:Lhq9;
+    invoke-direct {v2}, Llr9;-><init>()V
 
+    .line 123
     .line 124
     .line 125
-    invoke-virtual {v1, v11}, Landroid/media/MediaFormat;->getString(Ljava/lang/String;)Ljava/lang/String;
+    iput-object v2, v0, Lorg/telegram/messenger/video/Track;->sampleDescriptionBox:Llr9;
 
     .line 126
     .line 127
+    invoke-virtual {v1, v11}, Landroid/media/MediaFormat;->getString(Ljava/lang/String;)Ljava/lang/String;
+
     .line 128
+    .line 129
+    .line 130
     move-result-object v2
 
-    .line 129
-    const-string v3, "video/avc"
-
-    .line 130
     .line 131
-    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v3, "video/avc"
 
     .line 132
     .line 133
+    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
     .line 134
+    .line 135
+    .line 136
     move-result v3
 
-    .line 135
-    const-string v11, "csd-0"
-
-    .line 136
     .line 137
-    if-eqz v3, :cond_1b
+    const-string v11, "csd-0"
 
     .line 138
     .line 139
-    new-instance v2, Lmfc;
+    if-eqz v3, :cond_1c
 
     .line 140
     .line 141
-    const-string v3, "avc1"
+    new-instance v2, Lu4f;
 
     .line 142
     .line 143
-    invoke-direct {v2, v3}, Lmfc;-><init>(Ljava/lang/String;)V
+    const-string v3, "avc1"
 
     .line 144
     .line 145
-    .line 146
-    iget v3, v0, Lorg/telegram/messenger/video/Track;->width:I
+    invoke-direct {v2, v3}, Lu4f;-><init>(Ljava/lang/String;)V
 
+    .line 146
     .line 147
     .line 148
-    iput v3, v2, Lmfc;->f:I
+    iget v3, v0, Lorg/telegram/messenger/video/Track;->width:I
 
     .line 149
     .line 150
-    iget v3, v0, Lorg/telegram/messenger/video/Track;->height:I
+    iput v3, v2, Lu4f;->f:I
 
     .line 151
     .line 152
-    iput v3, v2, Lmfc;->h:I
+    iget v3, v0, Lorg/telegram/messenger/video/Track;->height:I
 
     .line 153
     .line 154
-    new-instance v3, Laa0;
+    iput v3, v2, Lu4f;->h:I
 
     .line 155
     .line 156
-    const-string v7, "avcC"
+    new-instance v3, Lwa0;
 
     .line 157
     .line 158
-    invoke-direct {v3, v7}, Lx1;-><init>(Ljava/lang/String;)V
+    const-string v7, "avcC"
 
     .line 159
     .line 160
-    .line 161
-    new-instance v7, Lba0;
+    invoke-direct {v3, v7}, Lw1;-><init>(Ljava/lang/String;)V
 
+    .line 161
     .line 162
     .line 163
-    invoke-direct {v7}, Ljava/lang/Object;-><init>()V
+    new-instance v7, Lxa0;
 
     .line 164
     .line 165
-    .line 166
-    new-instance v13, Ljava/util/ArrayList;
+    invoke-direct {v7}, Ljava/lang/Object;-><init>()V
 
+    .line 166
     .line 167
     .line 168
-    invoke-direct {v13}, Ljava/util/ArrayList;-><init>()V
+    new-instance v13, Ljava/util/ArrayList;
 
     .line 169
     .line 170
-    .line 171
-    iput-object v13, v7, Lba0;->f:Ljava/util/ArrayList;
+    invoke-direct {v13}, Ljava/util/ArrayList;-><init>()V
 
+    .line 171
     .line 172
     .line 173
-    new-instance v13, Ljava/util/ArrayList;
+    iput-object v13, v7, Lxa0;->f:Ljava/util/ArrayList;
 
     .line 174
     .line 175
-    invoke-direct {v13}, Ljava/util/ArrayList;-><init>()V
+    new-instance v13, Ljava/util/ArrayList;
 
     .line 176
     .line 177
-    .line 178
-    iput-object v13, v7, Lba0;->g:Ljava/util/ArrayList;
+    invoke-direct {v13}, Ljava/util/ArrayList;-><init>()V
 
+    .line 178
     .line 179
     .line 180
-    iput-boolean v4, v7, Lba0;->h:Z
+    iput-object v13, v7, Lxa0;->g:Ljava/util/ArrayList;
 
     .line 181
     .line 182
-    iput v4, v7, Lba0;->i:I
+    iput-boolean v4, v7, Lxa0;->h:Z
 
     .line 183
     .line 184
-    iput v14, v7, Lba0;->j:I
+    iput v4, v7, Lxa0;->i:I
 
     .line 185
     .line 186
-    iput v14, v7, Lba0;->k:I
+    iput v14, v7, Lxa0;->j:I
 
     .line 187
     .line 188
-    new-instance v13, Ljava/util/ArrayList;
+    iput v14, v7, Lxa0;->k:I
 
     .line 189
     .line 190
-    invoke-direct {v13}, Ljava/util/ArrayList;-><init>()V
+    new-instance v13, Ljava/util/ArrayList;
 
     .line 191
     .line 192
-    .line 193
-    iput-object v13, v7, Lba0;->l:Ljava/util/ArrayList;
+    invoke-direct {v13}, Ljava/util/ArrayList;-><init>()V
 
+    .line 193
     .line 194
     .line 195
-    const/16 v13, 0x3f
+    iput-object v13, v7, Lxa0;->l:Ljava/util/ArrayList;
 
     .line 196
     .line 197
-    iput v13, v7, Lba0;->m:I
+    const/16 v13, 0x3f
 
     .line 198
     .line 199
-    iput v6, v7, Lba0;->n:I
+    iput v13, v7, Lxa0;->m:I
 
     .line 200
     .line 201
-    iput v10, v7, Lba0;->o:I
+    iput v6, v7, Lxa0;->n:I
 
     .line 202
     .line 203
-    iput v10, v7, Lba0;->p:I
+    iput v10, v7, Lxa0;->o:I
 
     .line 204
     .line 205
-    iput v10, v7, Lba0;->q:I
+    iput v10, v7, Lxa0;->p:I
 
     .line 206
     .line 207
-    iput-object v7, v3, Laa0;->a:Lba0;
+    iput v10, v7, Lxa0;->q:I
 
     .line 208
     .line 209
-    invoke-virtual {v1, v11}, Landroid/media/MediaFormat;->getByteBuffer(Ljava/lang/String;)Ljava/nio/ByteBuffer;
+    iput-object v7, v3, Lwa0;->a:Lxa0;
 
     .line 210
     .line 211
+    invoke-virtual {v1, v11}, Landroid/media/MediaFormat;->getByteBuffer(Ljava/lang/String;)Ljava/nio/ByteBuffer;
+
     .line 212
+    .line 213
+    .line 214
     move-result-object v6
 
-    .line 213
-    if-eqz v6, :cond_0
-
-    .line 214
     .line 215
-    new-instance v6, Ljava/util/ArrayList;
+    if-eqz v6, :cond_0
 
     .line 216
     .line 217
-    invoke-direct {v6}, Ljava/util/ArrayList;-><init>()V
+    new-instance v6, Ljava/util/ArrayList;
 
     .line 218
     .line 219
-    .line 220
-    invoke-virtual {v1, v11}, Landroid/media/MediaFormat;->getByteBuffer(Ljava/lang/String;)Ljava/nio/ByteBuffer;
+    invoke-direct {v6}, Ljava/util/ArrayList;-><init>()V
 
+    .line 220
     .line 221
     .line 222
+    invoke-virtual {v1, v11}, Landroid/media/MediaFormat;->getByteBuffer(Ljava/lang/String;)Ljava/nio/ByteBuffer;
+
     .line 223
+    .line 224
+    .line 225
     move-result-object v7
 
-    .line 224
+    .line 226
     invoke-virtual {v7, v15}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
 
-    .line 225
-    .line 226
     .line 227
-    invoke-virtual {v7}, Ljava/nio/Buffer;->remaining()I
-
     .line 228
     .line 229
+    invoke-virtual {v7}, Ljava/nio/Buffer;->remaining()I
+
     .line 230
+    .line 231
+    .line 232
     move-result v11
 
-    .line 231
-    new-array v11, v11, [B
-
-    .line 232
     .line 233
-    invoke-virtual {v7, v11}, Ljava/nio/ByteBuffer;->get([B)Ljava/nio/ByteBuffer;
+    new-array v11, v11, [B
 
     .line 234
     .line 235
-    .line 236
-    invoke-virtual {v6, v11}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v7, v11}, Ljava/nio/ByteBuffer;->get([B)Ljava/nio/ByteBuffer;
 
+    .line 236
     .line 237
     .line 238
-    .line 239
-    new-instance v7, Ljava/util/ArrayList;
+    invoke-virtual {v6, v11}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
+    .line 239
     .line 240
     .line 241
-    invoke-direct {v7}, Ljava/util/ArrayList;-><init>()V
+    new-instance v7, Ljava/util/ArrayList;
 
     .line 242
     .line 243
-    .line 244
-    const-string v11, "csd-1"
+    invoke-direct {v7}, Ljava/util/ArrayList;-><init>()V
 
+    .line 244
     .line 245
     .line 246
-    invoke-virtual {v1, v11}, Landroid/media/MediaFormat;->getByteBuffer(Ljava/lang/String;)Ljava/nio/ByteBuffer;
+    const-string v13, "csd-1"
 
     .line 247
     .line 248
+    invoke-virtual {v1, v13}, Landroid/media/MediaFormat;->getByteBuffer(Ljava/lang/String;)Ljava/nio/ByteBuffer;
+
     .line 249
-    move-result-object v11
-
     .line 250
-    invoke-virtual {v11, v15}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
-
     .line 251
-    .line 252
-    .line 253
-    invoke-virtual {v11}, Ljava/nio/Buffer;->remaining()I
+    move-result-object v13
 
+    .line 252
+    invoke-virtual {v13, v15}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
+
+    .line 253
     .line 254
     .line 255
+    invoke-virtual {v13}, Ljava/nio/Buffer;->remaining()I
+
     .line 256
-    move-result v13
-
     .line 257
-    new-array v13, v13, [B
-
     .line 258
+    move-result v14
+
     .line 259
-    invoke-virtual {v11, v13}, Ljava/nio/ByteBuffer;->get([B)Ljava/nio/ByteBuffer;
+    new-array v14, v14, [B
 
     .line 260
     .line 261
-    .line 262
-    invoke-virtual {v7, v13}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v13, v14}, Ljava/nio/ByteBuffer;->get([B)Ljava/nio/ByteBuffer;
 
+    .line 262
     .line 263
     .line 264
-    .line 265
-    sget-object v11, Laa0;->h:Lbj4;
+    invoke-virtual {v7, v14}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
+    .line 265
     .line 266
     .line 267
-    invoke-static {v11, v3, v3, v6}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    sget-object v13, Lwa0;->h:Lld4;
 
     .line 268
     .line 269
+    invoke-static {v13, v3, v3, v6}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
+
     .line 270
-    move-result-object v11
-
     .line 271
-    invoke-static {v11}, Lgc1;->s(Lg6a;)V
-
     .line 272
-    .line 273
-    .line 274
-    iget-object v11, v3, Laa0;->a:Lba0;
+    move-result-object v13
 
+    .line 273
+    invoke-static {v13}, Ltc1;->q(Llkf;)V
+
+    .line 274
     .line 275
     .line 276
-    iput-object v6, v11, Lba0;->f:Ljava/util/ArrayList;
+    iget-object v13, v3, Lwa0;->a:Lxa0;
 
     .line 277
     .line 278
-    sget-object v6, Laa0;->n:Lbj4;
+    iput-object v6, v13, Lxa0;->f:Ljava/util/ArrayList;
 
     .line 279
     .line 280
-    invoke-static {v6, v3, v3, v7}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    sget-object v6, Lwa0;->n:Lld4;
 
     .line 281
     .line 282
+    invoke-static {v6, v3, v3, v7}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
+
     .line 283
+    .line 284
+    .line 285
     move-result-object v6
 
-    .line 284
-    invoke-static {v6}, Lgc1;->s(Lg6a;)V
-
-    .line 285
     .line 286
-    .line 287
-    iget-object v6, v3, Laa0;->a:Lba0;
+    invoke-static {v6}, Ltc1;->q(Llkf;)V
 
+    .line 287
     .line 288
     .line 289
-    iput-object v7, v6, Lba0;->g:Ljava/util/ArrayList;
+    iget-object v6, v3, Lwa0;->a:Lxa0;
 
     .line 290
     .line 291
-    :cond_0
-    const-string v6, "level"
+    iput-object v7, v6, Lxa0;->g:Ljava/util/ArrayList;
 
     .line 292
     .line 293
-    invoke-virtual {v1, v6}, Landroid/media/MediaFormat;->containsKey(Ljava/lang/String;)Z
+    goto :goto_0
 
     .line 294
+    :cond_0
+    move-object/from16 v11, v16
+
     .line 295
     .line 296
-    move-result v7
+    :goto_0
+    const-string v6, "level"
 
     .line 297
-    const/16 v11, 0x8
-
     .line 298
-    .line 299
-    const/16 v13, 0x20
+    invoke-virtual {v1, v6}, Landroid/media/MediaFormat;->containsKey(Ljava/lang/String;)Z
 
+    .line 299
     .line 300
     .line 301
-    if-eqz v7, :cond_11
+    move-result v7
 
     .line 302
-    .line 303
-    invoke-virtual {v1, v6}, Landroid/media/MediaFormat;->getInteger(Ljava/lang/String;)I
+    const/16 v13, 0x8
 
+    .line 303
     .line 304
+    const/16 v14, 0x20
+
     .line 305
     .line 306
-    move-result v6
+    if-eqz v7, :cond_11
 
     .line 307
-    if-ne v6, v4, :cond_1
-
     .line 308
-    .line 309
-    invoke-virtual {v3, v4}, Laa0;->d(I)V
+    invoke-virtual {v1, v6}, Landroid/media/MediaFormat;->getInteger(Ljava/lang/String;)I
 
+    .line 309
     .line 310
     .line 311
+    move-result v6
+
     .line 312
-    goto/16 :goto_0
+    if-ne v6, v4, :cond_1
 
     .line 313
     .line 314
-    :cond_1
-    if-ne v6, v13, :cond_2
+    invoke-virtual {v3, v4}, Lwa0;->d(I)V
 
     .line 315
     .line 316
-    invoke-virtual {v3, v12}, Laa0;->d(I)V
-
     .line 317
+    goto/16 :goto_1
+
     .line 318
     .line 319
-    goto/16 :goto_0
+    :cond_1
+    if-ne v6, v14, :cond_2
 
     .line 320
     .line 321
-    :cond_2
-    if-ne v6, v15, :cond_3
+    invoke-virtual {v3, v12}, Lwa0;->d(I)V
 
     .line 322
     .line 323
-    const/16 v5, 0xb
-
     .line 324
-    .line 325
-    invoke-virtual {v3, v5}, Laa0;->d(I)V
+    goto/16 :goto_1
 
+    .line 325
     .line 326
+    :cond_2
+    if-ne v6, v15, :cond_3
+
     .line 327
     .line 328
-    goto/16 :goto_0
+    const/16 v5, 0xb
 
     .line 329
     .line 330
-    :cond_3
-    if-ne v6, v11, :cond_4
+    invoke-virtual {v3, v5}, Lwa0;->d(I)V
 
     .line 331
     .line 332
-    const/16 v5, 0xc
-
     .line 333
-    .line 334
-    invoke-virtual {v3, v5}, Laa0;->d(I)V
+    goto/16 :goto_1
 
+    .line 334
     .line 335
+    :cond_3
+    if-ne v6, v13, :cond_4
+
     .line 336
     .line 337
-    goto/16 :goto_0
+    const/16 v5, 0xc
 
     .line 338
     .line 339
-    :cond_4
-    if-ne v6, v9, :cond_5
+    invoke-virtual {v3, v5}, Lwa0;->d(I)V
 
     .line 340
     .line 341
-    invoke-virtual {v3, v5}, Laa0;->d(I)V
-
     .line 342
+    goto/16 :goto_1
+
     .line 343
     .line 344
-    goto/16 :goto_0
+    :cond_4
+    if-ne v6, v9, :cond_5
 
     .line 345
     .line 346
-    :cond_5
-    if-ne v6, v8, :cond_6
+    invoke-virtual {v3, v5}, Lwa0;->d(I)V
 
     .line 347
     .line 348
-    const/16 v5, 0x15
-
     .line 349
-    .line 350
-    invoke-virtual {v3, v5}, Laa0;->d(I)V
+    goto/16 :goto_1
 
+    .line 350
     .line 351
+    :cond_5
+    if-ne v6, v8, :cond_6
+
     .line 352
     .line 353
-    goto/16 :goto_0
+    const/16 v5, 0x15
 
     .line 354
     .line 355
-    :cond_6
-    const/16 v5, 0x80
+    invoke-virtual {v3, v5}, Lwa0;->d(I)V
 
     .line 356
     .line 357
+    .line 358
+    goto/16 :goto_1
+
+    .line 359
+    .line 360
+    :cond_6
+    const/16 v5, 0x80
+
+    .line 361
+    .line 362
     if-ne v6, v5, :cond_7
 
-    .line 358
-    .line 359
-    const/16 v5, 0x16
-
-    .line 360
-    .line 361
-    invoke-virtual {v3, v5}, Laa0;->d(I)V
-
-    .line 362
     .line 363
     .line 364
-    goto :goto_0
+    const/16 v5, 0x16
 
     .line 365
+    .line 366
+    invoke-virtual {v3, v5}, Lwa0;->d(I)V
+
+    .line 367
+    .line 368
+    .line 369
+    goto :goto_1
+
+    .line 370
     :cond_7
     const/16 v5, 0x100
 
-    .line 366
-    .line 367
-    if-ne v6, v5, :cond_8
-
-    .line 368
-    .line 369
-    const/4 v5, 0x3
-
-    .line 370
-    invoke-virtual {v3, v5}, Laa0;->d(I)V
-
     .line 371
     .line 372
-    .line 373
-    goto :goto_0
+    if-ne v6, v5, :cond_8
 
+    .line 373
     .line 374
+    const/4 v5, 0x3
+
+    .line 375
+    invoke-virtual {v3, v5}, Lwa0;->d(I)V
+
+    .line 376
+    .line 377
+    .line 378
+    goto :goto_1
+
+    .line 379
     :cond_8
     const/16 v5, 0x200
 
-    .line 375
-    .line 376
-    if-ne v6, v5, :cond_9
-
-    .line 377
-    .line 378
-    invoke-virtual {v3, v10}, Laa0;->d(I)V
-
-    .line 379
     .line 380
     .line 381
-    goto :goto_0
+    if-ne v6, v5, :cond_9
 
     .line 382
+    .line 383
+    invoke-virtual {v3, v10}, Lwa0;->d(I)V
+
+    .line 384
+    .line 385
+    .line 386
+    goto :goto_1
+
+    .line 387
     :cond_9
     const/16 v5, 0x400
 
-    .line 383
-    .line 384
-    if-ne v6, v5, :cond_a
-
-    .line 385
-    .line 386
-    invoke-virtual {v3, v13}, Laa0;->d(I)V
-
-    .line 387
     .line 388
     .line 389
-    goto :goto_0
+    if-ne v6, v5, :cond_a
 
     .line 390
+    .line 391
+    invoke-virtual {v3, v14}, Lwa0;->d(I)V
+
+    .line 392
+    .line 393
+    .line 394
+    goto :goto_1
+
+    .line 395
     :cond_a
     const/16 v5, 0x800
 
-    .line 391
-    .line 392
-    if-ne v6, v5, :cond_b
-
-    .line 393
-    .line 394
-    invoke-virtual {v3, v15}, Laa0;->d(I)V
-
-    .line 395
     .line 396
     .line 397
-    goto :goto_0
+    if-ne v6, v5, :cond_b
 
     .line 398
+    .line 399
+    invoke-virtual {v3, v15}, Lwa0;->d(I)V
+
+    .line 400
+    .line 401
+    .line 402
+    goto :goto_1
+
+    .line 403
     :cond_b
     const/16 v5, 0x1000
 
-    .line 399
-    .line 400
+    .line 404
+    .line 405
     if-ne v6, v5, :cond_c
 
-    .line 401
-    .line 402
-    const/16 v5, 0x29
-
-    .line 403
-    .line 404
-    invoke-virtual {v3, v5}, Laa0;->d(I)V
-
-    .line 405
     .line 406
     .line 407
-    goto :goto_0
+    const/16 v5, 0x29
 
     .line 408
+    .line 409
+    invoke-virtual {v3, v5}, Lwa0;->d(I)V
+
+    .line 410
+    .line 411
+    .line 412
+    goto :goto_1
+
+    .line 413
     :cond_c
     const/16 v5, 0x2000
 
-    .line 409
-    .line 410
+    .line 414
+    .line 415
     if-ne v6, v5, :cond_d
 
-    .line 411
-    .line 412
-    const/16 v5, 0x2a
-
-    .line 413
-    .line 414
-    invoke-virtual {v3, v5}, Laa0;->d(I)V
-
-    .line 415
     .line 416
     .line 417
-    goto :goto_0
+    const/16 v5, 0x2a
 
     .line 418
+    .line 419
+    invoke-virtual {v3, v5}, Lwa0;->d(I)V
+
+    .line 420
+    .line 421
+    .line 422
+    goto :goto_1
+
+    .line 423
     :cond_d
     const/16 v5, 0x4000
 
-    .line 419
-    .line 420
-    if-ne v6, v5, :cond_e
-
-    .line 421
-    .line 422
-    const/4 v5, 0x5
-
-    .line 423
-    invoke-virtual {v3, v5}, Laa0;->d(I)V
-
     .line 424
     .line 425
-    .line 426
-    goto :goto_0
+    if-ne v6, v5, :cond_e
 
+    .line 426
     .line 427
+    const/4 v5, 0x5
+
+    .line 428
+    invoke-virtual {v3, v5}, Lwa0;->d(I)V
+
+    .line 429
+    .line 430
+    .line 431
+    goto :goto_1
+
+    .line 432
     :cond_e
     const v5, 0x8000
 
-    .line 428
-    .line 429
-    .line 430
-    if-ne v6, v5, :cond_f
-
-    .line 431
-    .line 432
-    const/16 v5, 0x33
-
     .line 433
     .line 434
-    invoke-virtual {v3, v5}, Laa0;->d(I)V
-
     .line 435
+    if-ne v6, v5, :cond_f
+
     .line 436
     .line 437
-    goto :goto_0
+    const/16 v5, 0x33
 
     .line 438
+    .line 439
+    invoke-virtual {v3, v5}, Lwa0;->d(I)V
+
+    .line 440
+    .line 441
+    .line 442
+    goto :goto_1
+
+    .line 443
     :cond_f
     const/high16 v5, 0x10000
 
-    .line 439
-    .line 440
+    .line 444
+    .line 445
     if-ne v6, v5, :cond_10
 
-    .line 441
-    .line 442
-    const/16 v5, 0x34
-
-    .line 443
-    .line 444
-    invoke-virtual {v3, v5}, Laa0;->d(I)V
-
-    .line 445
     .line 446
     .line 447
-    goto :goto_0
+    const/16 v5, 0x34
 
     .line 448
+    .line 449
+    invoke-virtual {v3, v5}, Lwa0;->d(I)V
+
+    .line 450
+    .line 451
+    .line 452
+    goto :goto_1
+
+    .line 453
     :cond_10
     if-ne v6, v12, :cond_12
 
-    .line 449
-    .line 450
-    const/16 v5, 0x1b
-
-    .line 451
-    .line 452
-    invoke-virtual {v3, v5}, Laa0;->d(I)V
-
-    .line 453
     .line 454
     .line 455
-    goto :goto_0
+    const/16 v5, 0x1b
 
     .line 456
-    :cond_11
-    invoke-virtual {v3, v5}, Laa0;->d(I)V
-
     .line 457
+    invoke-virtual {v3, v5}, Lwa0;->d(I)V
+
     .line 458
     .line 459
-    :cond_12
-    :goto_0
-    const-string v5, "profile"
-
     .line 460
+    goto :goto_1
+
     .line 461
-    invoke-virtual {v1, v5}, Landroid/media/MediaFormat;->containsKey(Ljava/lang/String;)Z
+    :cond_11
+    invoke-virtual {v3, v5}, Lwa0;->d(I)V
 
     .line 462
     .line 463
     .line 464
-    move-result v6
+    :cond_12
+    :goto_1
+    const-string v5, "profile"
 
     .line 465
-    const/16 v7, 0x64
-
     .line 466
-    .line 467
-    if-eqz v6, :cond_19
+    invoke-virtual {v1, v5}, Landroid/media/MediaFormat;->containsKey(Ljava/lang/String;)Z
 
+    .line 467
     .line 468
     .line 469
-    invoke-virtual {v1, v5}, Landroid/media/MediaFormat;->getInteger(Ljava/lang/String;)I
+    move-result v6
 
     .line 470
+    const/16 v7, 0x64
+
     .line 471
     .line 472
-    move-result v1
+    if-eqz v6, :cond_19
 
     .line 473
-    if-ne v1, v4, :cond_13
-
     .line 474
-    .line 475
-    const/16 v1, 0x42
+    invoke-virtual {v1, v5}, Landroid/media/MediaFormat;->getInteger(Ljava/lang/String;)I
 
+    .line 475
     .line 476
     .line 477
-    invoke-virtual {v3, v1}, Laa0;->e(I)V
+    move-result v1
 
     .line 478
+    if-ne v1, v4, :cond_13
+
     .line 479
     .line 480
-    goto :goto_1
+    const/16 v1, 0x42
 
     .line 481
+    .line 482
+    invoke-virtual {v3, v1}, Lwa0;->e(I)V
+
+    .line 483
+    .line 484
+    .line 485
+    goto :goto_2
+
+    .line 486
     :cond_13
     if-ne v1, v12, :cond_14
 
-    .line 482
-    .line 483
-    const/16 v1, 0x4d
-
-    .line 484
-    .line 485
-    invoke-virtual {v3, v1}, Laa0;->e(I)V
-
-    .line 486
     .line 487
     .line 488
-    goto :goto_1
+    const/16 v1, 0x4d
 
     .line 489
+    .line 490
+    invoke-virtual {v3, v1}, Lwa0;->e(I)V
+
+    .line 491
+    .line 492
+    .line 493
+    goto :goto_2
+
+    .line 494
     :cond_14
     if-ne v1, v15, :cond_15
 
-    .line 490
-    .line 491
-    const/16 v1, 0x58
-
-    .line 492
-    .line 493
-    invoke-virtual {v3, v1}, Laa0;->e(I)V
-
-    .line 494
     .line 495
     .line 496
-    goto :goto_1
+    const/16 v1, 0x58
 
     .line 497
-    :cond_15
-    if-ne v1, v11, :cond_16
-
     .line 498
-    .line 499
-    invoke-virtual {v3, v7}, Laa0;->e(I)V
+    invoke-virtual {v3, v1}, Lwa0;->e(I)V
 
+    .line 499
     .line 500
     .line 501
+    goto :goto_2
+
     .line 502
-    goto :goto_1
+    :cond_15
+    if-ne v1, v13, :cond_16
 
     .line 503
+    .line 504
+    invoke-virtual {v3, v7}, Lwa0;->e(I)V
+
+    .line 505
+    .line 506
+    .line 507
+    goto :goto_2
+
+    .line 508
     :cond_16
     if-ne v1, v9, :cond_17
 
-    .line 504
-    .line 505
-    const/16 v1, 0x6e
-
-    .line 506
-    .line 507
-    invoke-virtual {v3, v1}, Laa0;->e(I)V
-
-    .line 508
     .line 509
     .line 510
-    goto :goto_1
+    const/16 v1, 0x6e
 
     .line 511
-    :cond_17
-    if-ne v1, v13, :cond_18
-
     .line 512
-    .line 513
-    const/16 v1, 0x7a
+    invoke-virtual {v3, v1}, Lwa0;->e(I)V
 
+    .line 513
     .line 514
     .line 515
-    invoke-virtual {v3, v1}, Laa0;->e(I)V
+    goto :goto_2
 
     .line 516
+    :cond_17
+    if-ne v1, v14, :cond_18
+
     .line 517
     .line 518
-    goto :goto_1
+    const/16 v1, 0x7a
 
     .line 519
+    .line 520
+    invoke-virtual {v3, v1}, Lwa0;->e(I)V
+
+    .line 521
+    .line 522
+    .line 523
+    goto :goto_2
+
+    .line 524
     :cond_18
     if-ne v1, v8, :cond_1a
 
-    .line 520
-    .line 521
-    const/16 v1, 0xf4
-
-    .line 522
-    .line 523
-    invoke-virtual {v3, v1}, Laa0;->e(I)V
-
-    .line 524
     .line 525
     .line 526
-    goto :goto_1
+    const/16 v1, 0xf4
 
     .line 527
-    :cond_19
-    invoke-virtual {v3, v7}, Laa0;->e(I)V
-
     .line 528
+    invoke-virtual {v3, v1}, Lwa0;->e(I)V
+
     .line 529
     .line 530
-    :cond_1a
-    :goto_1
-    sget-object v1, Laa0;->s:Lbj4;
-
     .line 531
+    goto :goto_2
+
     .line 532
-    new-instance v5, Ljava/lang/Integer;
+    :cond_19
+    invoke-virtual {v3, v7}, Lwa0;->e(I)V
 
     .line 533
     .line 534
-    const/4 v6, -0x1
-
     .line 535
-    invoke-direct {v5, v6}, Ljava/lang/Integer;-><init>(I)V
+    :cond_1a
+    :goto_2
+    sget-object v1, Lwa0;->s:Lld4;
 
     .line 536
     .line 537
+    new-instance v5, Ljava/lang/Integer;
+
     .line 538
-    invoke-static {v1, v3, v3, v5}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
-
     .line 539
+    const/4 v6, -0x1
+
     .line 540
+    invoke-direct {v5, v6}, Ljava/lang/Integer;-><init>(I)V
+
     .line 541
-    move-result-object v1
-
     .line 542
-    invoke-static {v1}, Lgc1;->s(Lg6a;)V
-
     .line 543
+    invoke-static {v1, v3, v3, v5}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
+
     .line 544
     .line 545
-    iget-object v1, v3, Laa0;->a:Lba0;
-
     .line 546
+    move-result-object v1
+
     .line 547
-    iput v6, v1, Lba0;->j:I
+    invoke-static {v1}, Ltc1;->q(Llkf;)V
 
     .line 548
     .line 549
-    sget-object v1, Laa0;->w:Lbj4;
-
     .line 550
+    iget-object v1, v3, Lwa0;->a:Lxa0;
+
     .line 551
-    new-instance v5, Ljava/lang/Integer;
-
     .line 552
-    .line 553
-    invoke-direct {v5, v6}, Ljava/lang/Integer;-><init>(I)V
+    iput v6, v1, Lxa0;->j:I
 
+    .line 553
     .line 554
+    sget-object v1, Lwa0;->w:Lld4;
+
     .line 555
     .line 556
-    invoke-static {v1, v3, v3, v5}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    new-instance v5, Ljava/lang/Integer;
 
     .line 557
     .line 558
+    invoke-direct {v5, v6}, Ljava/lang/Integer;-><init>(I)V
+
     .line 559
-    move-result-object v1
-
     .line 560
-    invoke-static {v1}, Lgc1;->s(Lg6a;)V
-
     .line 561
+    invoke-static {v1, v3, v3, v5}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
+
     .line 562
     .line 563
-    iget-object v1, v3, Laa0;->a:Lba0;
-
     .line 564
+    move-result-object v1
+
     .line 565
-    iput v6, v1, Lba0;->k:I
+    invoke-static {v1}, Ltc1;->q(Llkf;)V
 
     .line 566
     .line 567
-    sget-object v1, Laa0;->r:Lbj4;
-
     .line 568
+    iget-object v1, v3, Lwa0;->a:Lxa0;
+
     .line 569
-    new-instance v5, Ljava/lang/Integer;
-
     .line 570
-    .line 571
-    invoke-direct {v5, v6}, Ljava/lang/Integer;-><init>(I)V
+    iput v6, v1, Lxa0;->k:I
 
+    .line 571
     .line 572
+    sget-object v1, Lwa0;->r:Lld4;
+
     .line 573
     .line 574
-    invoke-static {v1, v3, v3, v5}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    new-instance v5, Ljava/lang/Integer;
 
     .line 575
     .line 576
+    invoke-direct {v5, v6}, Ljava/lang/Integer;-><init>(I)V
+
     .line 577
-    move-result-object v1
-
     .line 578
-    invoke-static {v1}, Lgc1;->s(Lg6a;)V
-
     .line 579
+    invoke-static {v1, v3, v3, v5}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
+
     .line 580
     .line 581
-    iget-object v1, v3, Laa0;->a:Lba0;
-
     .line 582
+    move-result-object v1
+
     .line 583
-    iput v6, v1, Lba0;->i:I
+    invoke-static {v1}, Ltc1;->q(Llkf;)V
 
     .line 584
     .line 585
-    sget-object v1, Laa0;->b:Lbj4;
-
     .line 586
+    iget-object v1, v3, Lwa0;->a:Lxa0;
+
     .line 587
-    new-instance v5, Ljava/lang/Integer;
-
     .line 588
-    .line 589
-    invoke-direct {v5, v4}, Ljava/lang/Integer;-><init>(I)V
+    iput v6, v1, Lxa0;->i:I
 
+    .line 589
     .line 590
+    sget-object v1, Lwa0;->b:Lld4;
+
     .line 591
     .line 592
-    invoke-static {v1, v3, v3, v5}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    new-instance v5, Ljava/lang/Integer;
 
     .line 593
     .line 594
+    invoke-direct {v5, v4}, Ljava/lang/Integer;-><init>(I)V
+
     .line 595
-    move-result-object v1
-
     .line 596
-    invoke-static {v1}, Lgc1;->s(Lg6a;)V
-
     .line 597
+    invoke-static {v1, v3, v3, v5}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
+
     .line 598
     .line 599
-    iget-object v1, v3, Laa0;->a:Lba0;
-
     .line 600
+    move-result-object v1
+
     .line 601
-    iput v4, v1, Lba0;->a:I
+    invoke-static {v1}, Ltc1;->q(Llkf;)V
 
     .line 602
     .line 603
-    sget-object v1, Laa0;->f:Lbj4;
-
     .line 604
+    iget-object v1, v3, Lwa0;->a:Lxa0;
+
     .line 605
-    new-instance v4, Ljava/lang/Integer;
-
     .line 606
-    .line 607
-    const/4 v5, 0x3
+    iput v4, v1, Lxa0;->a:I
 
+    .line 607
     .line 608
-    invoke-direct {v4, v5}, Ljava/lang/Integer;-><init>(I)V
+    sget-object v1, Lwa0;->f:Lld4;
 
     .line 609
     .line 610
+    new-instance v5, Ljava/lang/Integer;
+
     .line 611
-    invoke-static {v1, v3, v3, v4}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
-
     .line 612
+    const/4 v6, 0x3
+
     .line 613
+    invoke-direct {v5, v6}, Ljava/lang/Integer;-><init>(I)V
+
     .line 614
-    move-result-object v1
-
     .line 615
-    invoke-static {v1}, Lgc1;->s(Lg6a;)V
-
     .line 616
+    invoke-static {v1, v3, v3, v5}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
+
     .line 617
     .line 618
-    iget-object v1, v3, Laa0;->a:Lba0;
-
     .line 619
+    move-result-object v1
+
     .line 620
-    iput v5, v1, Lba0;->e:I
+    invoke-static {v1}, Ltc1;->q(Llkf;)V
 
     .line 621
     .line 622
-    sget-object v1, Laa0;->d:Lbj4;
-
     .line 623
+    iget-object v1, v3, Lwa0;->a:Lxa0;
+
     .line 624
-    new-instance v4, Ljava/lang/Integer;
-
     .line 625
-    .line 626
-    invoke-direct {v4, v14}, Ljava/lang/Integer;-><init>(I)V
+    iput v6, v1, Lxa0;->e:I
 
+    .line 626
     .line 627
+    sget-object v1, Lwa0;->d:Lld4;
+
     .line 628
     .line 629
-    invoke-static {v1, v3, v3, v4}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    new-instance v5, Ljava/lang/Integer;
 
     .line 630
     .line 631
+    const/4 v6, 0x0
+
     .line 632
-    move-result-object v1
+    invoke-direct {v5, v6}, Ljava/lang/Integer;-><init>(I)V
 
     .line 633
-    invoke-static {v1}, Lgc1;->s(Lg6a;)V
-
     .line 634
     .line 635
-    .line 636
-    iget-object v1, v3, Laa0;->a:Lba0;
+    invoke-static {v1, v3, v3, v5}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
+    .line 636
     .line 637
     .line 638
-    iput v14, v1, Lba0;->c:I
+    move-result-object v5
 
     .line 639
-    .line 640
-    invoke-virtual {v2, v3}, Lle0;->a(Lpv0;)V
+    invoke-static {v5}, Ltc1;->q(Llkf;)V
 
+    .line 640
     .line 641
     .line 642
+    iget-object v5, v3, Lwa0;->a:Lxa0;
+
     .line 643
-    iget-object v0, v0, Lorg/telegram/messenger/video/Track;->sampleDescriptionBox:Lhq9;
-
     .line 644
-    .line 645
-    invoke-virtual {v0, v2}, Lle0;->a(Lpv0;)V
+    iput v6, v5, Lxa0;->c:I
 
+    .line 645
     .line 646
+    if-eqz v11, :cond_1b
+
     .line 647
     .line 648
-    return-void
+    array-length v5, v11
 
     .line 649
-    :cond_1b
-    const-string v3, "video/mp4v"
+    if-lt v5, v15, :cond_1b
 
     .line 650
     .line 651
-    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    aget-byte v4, v11, v4
 
     .line 652
     .line 653
-    .line 654
-    move-result v3
+    and-int/lit16 v4, v4, 0xff
 
+    .line 654
     .line 655
-    if-eqz v3, :cond_1c
+    invoke-virtual {v3, v4}, Lwa0;->e(I)V
 
     .line 656
     .line 657
-    new-instance v1, Lmfc;
-
     .line 658
+    aget-byte v4, v11, v12
+
     .line 659
-    const-string v2, "mp4v"
-
     .line 660
-    .line 661
-    invoke-direct {v1, v2}, Lmfc;-><init>(Ljava/lang/String;)V
+    and-int/lit16 v4, v4, 0xff
 
+    .line 661
     .line 662
+    new-instance v5, Ljava/lang/Integer;
+
     .line 663
     .line 664
-    iget v2, v0, Lorg/telegram/messenger/video/Track;->width:I
+    invoke-direct {v5, v4}, Ljava/lang/Integer;-><init>(I)V
 
     .line 665
     .line 666
-    iput v2, v1, Lmfc;->f:I
-
     .line 667
-    .line 668
-    iget v2, v0, Lorg/telegram/messenger/video/Track;->height:I
+    invoke-static {v1, v3, v3, v5}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
+    .line 668
     .line 669
     .line 670
-    iput v2, v1, Lmfc;->h:I
+    move-result-object v1
 
     .line 671
-    .line 672
-    iget-object v0, v0, Lorg/telegram/messenger/video/Track;->sampleDescriptionBox:Lhq9;
+    invoke-static {v1}, Ltc1;->q(Llkf;)V
 
+    .line 672
     .line 673
     .line 674
-    invoke-virtual {v0, v1}, Lle0;->a(Lpv0;)V
+    iget-object v1, v3, Lwa0;->a:Lxa0;
 
     .line 675
     .line 676
-    .line 677
-    return-void
+    iput v4, v1, Lxa0;->c:I
 
+    .line 677
     .line 678
-    :cond_1c
-    const-string v3, "video/hevc"
+    const/16 v17, 0x3
 
     .line 679
     .line 680
-    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    aget-byte v1, v11, v17
 
     .line 681
     .line 682
-    .line 683
-    move-result v2
+    and-int/lit16 v1, v1, 0xff
 
+    .line 683
     .line 684
-    if-eqz v2, :cond_26
+    invoke-virtual {v3, v1}, Lwa0;->d(I)V
 
     .line 685
     .line 686
-    invoke-virtual {v1, v11}, Landroid/media/MediaFormat;->getByteBuffer(Ljava/lang/String;)Ljava/nio/ByteBuffer;
-
     .line 687
+    :cond_1b
+    invoke-virtual {v2, v3}, Lhf0;->a(Lew0;)V
+
     .line 688
     .line 689
-    move-result-object v2
-
     .line 690
-    if-eqz v2, :cond_26
+    iget-object v0, v0, Lorg/telegram/messenger/video/Track;->sampleDescriptionBox:Llr9;
 
     .line 691
     .line 692
-    invoke-virtual {v1, v11}, Landroid/media/MediaFormat;->getByteBuffer(Ljava/lang/String;)Ljava/nio/ByteBuffer;
+    invoke-virtual {v0, v2}, Lhf0;->a(Lew0;)V
 
     .line 693
     .line 694
     .line 695
-    move-result-object v1
+    return-void
 
     .line 696
-    invoke-virtual {v1}, Ljava/nio/ByteBuffer;->array()[B
+    :cond_1c
+    const-string v3, "video/mp4v"
 
     .line 697
     .line 698
+    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
     .line 699
-    move-result-object v1
-
     .line 700
-    move v5, v14
-
     .line 701
-    move v7, v5
+    move-result v3
 
     .line 702
-    const/4 v2, -0x1
+    if-eqz v3, :cond_1d
 
     .line 703
-    const/4 v3, -0x1
-
     .line 704
-    const/4 v6, -0x1
+    new-instance v1, Lu4f;
 
     .line 705
-    :goto_2
-    array-length v8, v1
-
     .line 706
-    if-ge v5, v8, :cond_21
+    const-string v2, "mp4v"
 
     .line 707
     .line 708
-    const/4 v8, 0x3
+    invoke-direct {v1, v2}, Lu4f;-><init>(Ljava/lang/String;)V
 
     .line 709
-    if-ne v7, v8, :cond_1f
-
     .line 710
     .line 711
-    aget-byte v8, v1, v5
+    iget v2, v0, Lorg/telegram/messenger/video/Track;->width:I
 
     .line 712
     .line 713
-    if-ne v8, v4, :cond_1f
+    iput v2, v1, Lu4f;->f:I
 
     .line 714
     .line 715
-    const/4 v8, -0x1
+    iget v2, v0, Lorg/telegram/messenger/video/Track;->height:I
 
     .line 716
-    if-ne v3, v8, :cond_1d
-
     .line 717
+    iput v2, v1, Lu4f;->h:I
+
     .line 718
-    add-int/lit8 v3, v5, -0x3
-
     .line 719
-    .line 720
-    goto :goto_3
+    iget-object v0, v0, Lorg/telegram/messenger/video/Track;->sampleDescriptionBox:Llr9;
 
+    .line 720
     .line 721
-    :cond_1d
-    if-ne v6, v8, :cond_1e
+    invoke-virtual {v0, v1}, Lhf0;->a(Lew0;)V
 
     .line 722
     .line 723
-    add-int/lit8 v6, v5, -0x3
-
     .line 724
+    return-void
+
     .line 725
-    goto :goto_3
+    :cond_1d
+    const-string v3, "video/hevc"
 
     .line 726
-    :cond_1e
-    if-ne v2, v8, :cond_1f
-
     .line 727
-    .line 728
-    add-int/lit8 v2, v5, -0x3
+    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
+    .line 728
     .line 729
     .line 730
-    :cond_1f
-    :goto_3
-    aget-byte v9, v1, v5
+    move-result v2
 
     .line 731
+    if-eqz v2, :cond_27
+
     .line 732
-    if-nez v9, :cond_20
-
     .line 733
-    .line 734
-    add-int/lit8 v7, v7, 0x1
+    invoke-virtual {v1, v11}, Landroid/media/MediaFormat;->getByteBuffer(Ljava/lang/String;)Ljava/nio/ByteBuffer;
 
+    .line 734
     .line 735
     .line 736
-    goto :goto_4
+    move-result-object v2
 
     .line 737
-    :cond_20
-    move v7, v14
+    if-eqz v2, :cond_27
 
     .line 738
-    :goto_4
-    add-int/lit8 v5, v5, 0x1
-
     .line 739
+    invoke-virtual {v1, v11}, Landroid/media/MediaFormat;->getByteBuffer(Ljava/lang/String;)Ljava/nio/ByteBuffer;
+
     .line 740
-    goto :goto_2
-
     .line 741
-    :cond_21
-    add-int/lit8 v3, v6, -0x4
-
     .line 742
+    move-result-object v1
+
     .line 743
-    new-array v3, v3, [B
+    invoke-virtual {v1}, Ljava/nio/ByteBuffer;->array()[B
 
     .line 744
     .line 745
-    sub-int v5, v2, v6
-
     .line 746
+    move-result-object v1
+
     .line 747
-    sub-int/2addr v5, v15
+    const/4 v2, -0x1
 
     .line 748
-    new-array v5, v5, [B
+    const/4 v3, -0x1
 
     .line 749
+    const/4 v5, 0x0
+
     .line 750
-    array-length v7, v1
+    const/4 v6, -0x1
 
     .line 751
-    sub-int/2addr v7, v2
+    const/4 v7, 0x0
 
     .line 752
-    sub-int/2addr v7, v15
+    :goto_3
+    array-length v8, v1
 
     .line 753
-    new-array v7, v7, [B
+    if-ge v5, v8, :cond_22
 
     .line 754
     .line 755
-    move v8, v14
+    const/4 v8, 0x3
 
     .line 756
-    :goto_5
-    array-length v9, v1
+    if-ne v7, v8, :cond_20
 
     .line 757
-    if-ge v8, v9, :cond_25
-
     .line 758
+    aget-byte v8, v1, v5
+
     .line 759
-    if-ge v8, v6, :cond_22
-
     .line 760
-    .line 761
-    add-int/lit8 v9, v8, -0x4
+    if-ne v8, v4, :cond_20
 
+    .line 761
     .line 762
+    const/4 v8, -0x1
+
     .line 763
-    if-ltz v9, :cond_24
+    if-ne v3, v8, :cond_1e
 
     .line 764
     .line 765
-    aget-byte v10, v1, v8
+    add-int/lit8 v3, v5, -0x3
 
     .line 766
     .line 767
-    aput-byte v10, v3, v9
+    goto :goto_4
 
     .line 768
-    .line 769
-    goto :goto_6
+    :cond_1e
+    if-ne v6, v8, :cond_1f
 
+    .line 769
     .line 770
-    :cond_22
-    if-ge v8, v2, :cond_23
+    add-int/lit8 v6, v5, -0x3
 
     .line 771
     .line 772
-    sub-int v9, v8, v6
+    goto :goto_4
 
     .line 773
-    .line 774
-    sub-int/2addr v9, v15
+    :cond_1f
+    if-ne v2, v8, :cond_20
 
+    .line 774
     .line 775
-    if-ltz v9, :cond_24
+    add-int/lit8 v2, v5, -0x3
 
     .line 776
     .line 777
-    aget-byte v10, v1, v8
+    :cond_20
+    :goto_4
+    aget-byte v9, v1, v5
 
     .line 778
     .line 779
-    aput-byte v10, v5, v9
+    if-nez v9, :cond_21
 
     .line 780
     .line 781
-    goto :goto_6
+    add-int/lit8 v7, v7, 0x1
 
     .line 782
-    :cond_23
-    sub-int v9, v8, v2
-
     .line 783
+    goto :goto_5
+
     .line 784
-    sub-int/2addr v9, v15
+    :cond_21
+    const/4 v7, 0x0
 
     .line 785
-    if-ltz v9, :cond_24
+    :goto_5
+    add-int/lit8 v5, v5, 0x1
 
     .line 786
     .line 787
-    aget-byte v10, v1, v8
+    goto :goto_3
 
     .line 788
+    :cond_22
+    add-int/lit8 v3, v6, -0x4
+
     .line 789
-    aput-byte v10, v7, v9
-
     .line 790
+    new-array v3, v3, [B
+
     .line 791
-    :cond_24
-    :goto_6
-    add-int/lit8 v8, v8, 0x1
-
     .line 792
-    .line 793
-    goto :goto_5
+    sub-int v5, v2, v6
 
+    .line 793
     .line 794
-    :cond_25
-    :try_start_0
-    invoke-static {v3}, Ljava/nio/ByteBuffer;->wrap([B)Ljava/nio/ByteBuffer;
+    sub-int/2addr v5, v15
 
     .line 795
+    new-array v5, v5, [B
+
     .line 796
     .line 797
-    move-result-object v1
+    array-length v7, v1
 
     .line 798
-    invoke-static {v7}, Ljava/nio/ByteBuffer;->wrap([B)Ljava/nio/ByteBuffer;
+    sub-int/2addr v7, v2
 
     .line 799
-    .line 800
-    .line 801
-    move-result-object v2
+    sub-int/2addr v7, v15
 
+    .line 800
+    new-array v7, v7, [B
+
+    .line 801
     .line 802
-    invoke-static {v5}, Ljava/nio/ByteBuffer;->wrap([B)Ljava/nio/ByteBuffer;
+    const/4 v8, 0x0
 
     .line 803
-    .line 804
-    .line 805
-    move-result-object v3
+    :goto_6
+    array-length v9, v1
 
+    .line 804
+    if-ge v8, v9, :cond_26
+
+    .line 805
     .line 806
-    const/4 v5, 0x3
+    if-ge v8, v6, :cond_23
 
     .line 807
-    new-array v5, v5, [Ljava/nio/ByteBuffer;
-
     .line 808
+    add-int/lit8 v9, v8, -0x4
+
     .line 809
-    aput-object v1, v5, v14
-
     .line 810
+    if-ltz v9, :cond_25
+
     .line 811
-    aput-object v2, v5, v4
-
     .line 812
+    aget-byte v10, v1, v8
+
     .line 813
-    aput-object v3, v5, v12
-
     .line 814
+    aput-byte v10, v3, v9
+
     .line 815
-    invoke-static {v5}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
-
     .line 816
-    .line 817
-    .line 818
-    move-result-object v1
+    goto :goto_7
 
+    .line 817
+    :cond_23
+    if-ge v8, v2, :cond_24
+
+    .line 818
     .line 819
-    invoke-static {v1}, Lorg/telegram/messenger/video/HevcDecoderConfigurationRecord;->parseFromCsd(Ljava/util/List;)Lmfc;
+    sub-int v9, v8, v6
 
     .line 820
     .line 821
+    sub-int/2addr v9, v15
+
     .line 822
-    move-result-object v1
+    if-ltz v9, :cond_25
 
     .line 823
-    iget v2, v0, Lorg/telegram/messenger/video/Track;->width:I
-
     .line 824
+    aget-byte v10, v1, v8
+
     .line 825
-    iput v2, v1, Lmfc;->f:I
-
     .line 826
-    .line 827
-    iget v2, v0, Lorg/telegram/messenger/video/Track;->height:I
+    aput-byte v10, v5, v9
 
+    .line 827
     .line 828
+    goto :goto_7
+
     .line 829
-    iput v2, v1, Lmfc;->h:I
+    :cond_24
+    sub-int v9, v8, v2
 
     .line 830
     .line 831
-    iget-object v0, v0, Lorg/telegram/messenger/video/Track;->sampleDescriptionBox:Lhq9;
+    sub-int/2addr v9, v15
 
     .line 832
-    .line 833
-    invoke-virtual {v0, v1}, Lle0;->a(Lpv0;)V
-    :try_end_0
-    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+    if-ltz v9, :cond_25
 
+    .line 833
     .line 834
+    aget-byte v10, v1, v8
+
     .line 835
     .line 836
-    return-void
+    aput-byte v10, v7, v9
 
     .line 837
-    :catch_0
-    move-exception v0
-
     .line 838
-    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+    :cond_25
+    :goto_7
+    add-int/lit8 v8, v8, 0x1
 
     .line 839
     .line 840
+    goto :goto_6
+
     .line 841
     :cond_26
-    return-void
+    :try_start_0
+    invoke-static {v3}, Ljava/nio/ByteBuffer;->wrap([B)Ljava/nio/ByteBuffer;
 
     .line 842
-    :cond_27
-    const/high16 v2, 0x3f800000    # 1.0f
-
     .line 843
     .line 844
-    iput v2, v0, Lorg/telegram/messenger/video/Track;->volume:F
+    move-result-object v1
 
     .line 845
-    .line 846
-    const-string v2, "sample-rate"
+    invoke-static {v7}, Ljava/nio/ByteBuffer;->wrap([B)Ljava/nio/ByteBuffer;
 
+    .line 846
     .line 847
     .line 848
-    invoke-virtual {v1, v2}, Landroid/media/MediaFormat;->getInteger(Ljava/lang/String;)I
+    move-result-object v2
 
     .line 849
+    invoke-static {v5}, Ljava/nio/ByteBuffer;->wrap([B)Ljava/nio/ByteBuffer;
+
     .line 850
     .line 851
-    move-result v7
-
     .line 852
-    iput v7, v0, Lorg/telegram/messenger/video/Track;->timeScale:I
+    move-result-object v3
 
     .line 853
+    const/4 v5, 0x3
+
     .line 854
-    const-string v7, "soun"
+    new-array v5, v5, [Ljava/nio/ByteBuffer;
 
     .line 855
     .line 856
-    iput-object v7, v0, Lorg/telegram/messenger/video/Track;->handler:Ljava/lang/String;
+    const/16 v18, 0x0
 
     .line 857
     .line 858
-    new-instance v7, Lpka;
+    aput-object v1, v5, v18
 
     .line 859
     .line 860
-    const-string v13, "smhd"
+    aput-object v2, v5, v4
 
     .line 861
     .line 862
-    invoke-direct {v7, v13}, Lx1;-><init>(Ljava/lang/String;)V
+    aput-object v3, v5, v12
 
     .line 863
     .line 864
-    .line 865
-    iput-object v7, v0, Lorg/telegram/messenger/video/Track;->headerBox:Lm3;
+    invoke-static {v5}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
 
+    .line 865
     .line 866
     .line 867
-    new-instance v7, Lhq9;
+    move-result-object v1
 
     .line 868
-    .line 869
-    invoke-direct {v7}, Lhq9;-><init>()V
+    invoke-static {v1}, Lorg/telegram/messenger/video/HevcDecoderConfigurationRecord;->parseFromCsd(Ljava/util/List;)Lu4f;
 
+    .line 869
     .line 870
     .line 871
+    move-result-object v1
+
     .line 872
-    iput-object v7, v0, Lorg/telegram/messenger/video/Track;->sampleDescriptionBox:Lhq9;
+    iget v2, v0, Lorg/telegram/messenger/video/Track;->width:I
 
     .line 873
     .line 874
-    new-instance v7, Lp40;
+    iput v2, v1, Lu4f;->f:I
 
     .line 875
     .line 876
-    const-string v13, "mp4a"
+    iget v2, v0, Lorg/telegram/messenger/video/Track;->height:I
 
     .line 877
     .line 878
-    invoke-direct {v7, v13}, Lz1;-><init>(Ljava/lang/String;)V
+    iput v2, v1, Lu4f;->h:I
 
     .line 879
     .line 880
+    iget-object v0, v0, Lorg/telegram/messenger/video/Track;->sampleDescriptionBox:Llr9;
+
     .line 881
-    const-string v13, "channel-count"
-
     .line 882
-    .line 883
-    invoke-virtual {v1, v13}, Landroid/media/MediaFormat;->getInteger(Ljava/lang/String;)I
+    invoke-virtual {v0, v1}, Lhf0;->a(Lew0;)V
+    :try_end_0
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
+    .line 883
     .line 884
     .line 885
+    return-void
+
     .line 886
-    move-result v13
+    :catch_0
+    move-exception v0
 
     .line 887
-    iput v13, v7, Lp40;->f:I
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
 
     .line 888
     .line 889
-    invoke-virtual {v1, v2}, Landroid/media/MediaFormat;->getInteger(Ljava/lang/String;)I
-
     .line 890
-    .line 891
-    .line 892
-    move-result v2
+    :cond_27
+    return-void
 
+    .line 891
+    :cond_28
+    move-object/from16 v16, v3
+
+    .line 892
     .line 893
-    move/from16 v17, v5
+    const/high16 v2, 0x3f800000    # 1.0f
 
     .line 894
     .line 895
-    move v13, v6
+    iput v2, v0, Lorg/telegram/messenger/video/Track;->volume:F
 
     .line 896
-    int-to-long v5, v2
-
     .line 897
-    iput-wide v5, v7, Lp40;->n:J
+    const-string v2, "sample-rate"
 
     .line 898
     .line 899
-    iput-byte v9, v7, Lp40;->h:B
+    invoke-virtual {v1, v2}, Landroid/media/MediaFormat;->getInteger(Ljava/lang/String;)I
 
     .line 900
     .line 901
-    new-instance v2, Lko3;
-
     .line 902
+    move-result v3
+
     .line 903
-    const-string v5, "esds"
+    iput v3, v0, Lorg/telegram/messenger/video/Track;->timeScale:I
 
     .line 904
     .line 905
-    invoke-direct {v2, v5}, Lx1;-><init>(Ljava/lang/String;)V
+    const-string v3, "soun"
 
     .line 906
     .line 907
+    iput-object v3, v0, Lorg/telegram/messenger/video/Track;->handler:Ljava/lang/String;
+
     .line 908
-    new-instance v5, Ljo3;
-
     .line 909
-    .line 910
-    invoke-direct {v5}, Ljava/lang/Object;-><init>()V
+    new-instance v3, Lfla;
 
+    .line 910
     .line 911
+    const-string v7, "smhd"
+
     .line 912
     .line 913
-    iput v14, v5, Ljo3;->i:I
+    invoke-direct {v3, v7}, Lw1;-><init>(Ljava/lang/String;)V
 
     .line 914
     .line 915
-    new-instance v6, Ljava/util/ArrayList;
-
     .line 916
-    .line 917
-    invoke-direct {v6}, Ljava/util/ArrayList;-><init>()V
+    iput-object v3, v0, Lorg/telegram/messenger/video/Track;->headerBox:Lm3;
 
+    .line 917
     .line 918
+    new-instance v3, Llr9;
+
     .line 919
     .line 920
-    iput-object v6, v5, Ljo3;->o:Ljava/util/ArrayList;
+    invoke-direct {v3}, Llr9;-><init>()V
 
     .line 921
     .line 922
-    iput v14, v5, Ljo3;->d:I
-
     .line 923
+    iput-object v3, v0, Lorg/telegram/messenger/video/Track;->sampleDescriptionBox:Llr9;
+
     .line 924
-    new-instance v6, Lwo9;
-
     .line 925
-    .line 926
-    invoke-direct {v6}, Ljava/lang/Object;-><init>()V
+    new-instance v3, Lo50;
 
+    .line 926
     .line 927
+    const-string v7, "mp4a"
+
     .line 928
     .line 929
-    iput v12, v6, Lwo9;->d:I
+    invoke-direct {v3, v7}, Ly1;-><init>(Ljava/lang/String;)V
 
     .line 930
     .line 931
-    iput-object v6, v5, Ljo3;->n:Lwo9;
-
     .line 932
-    .line 933
-    invoke-virtual {v1, v11}, Landroid/media/MediaFormat;->containsKey(Ljava/lang/String;)Z
+    const-string v7, "channel-count"
 
+    .line 933
     .line 934
+    invoke-virtual {v1, v7}, Landroid/media/MediaFormat;->getInteger(Ljava/lang/String;)I
+
     .line 935
     .line 936
-    move-result v6
-
     .line 937
-    if-eqz v6, :cond_28
+    move-result v7
 
     .line 938
-    .line 939
-    invoke-virtual {v1, v11}, Landroid/media/MediaFormat;->getString(Ljava/lang/String;)Ljava/lang/String;
+    iput v7, v3, Lo50;->f:I
 
+    .line 939
     .line 940
+    invoke-virtual {v1, v2}, Landroid/media/MediaFormat;->getInteger(Ljava/lang/String;)I
+
     .line 941
     .line 942
-    move-result-object v6
-
     .line 943
-    goto :goto_7
+    move-result v2
 
     .line 944
-    :cond_28
-    const-string v6, "audio/mp4-latm"
+    int-to-long v13, v2
 
     .line 945
+    iput-wide v13, v3, Lo50;->n:J
+
     .line 946
-    :goto_7
-    new-instance v9, Le53;
-
     .line 947
-    .line 948
-    invoke-direct {v9}, Ljava/lang/Object;-><init>()V
+    iput-byte v9, v3, Lo50;->h:B
 
+    .line 948
     .line 949
+    new-instance v2, Lyp3;
+
     .line 950
     .line 951
-    new-instance v11, Ljava/util/ArrayList;
+    const-string v7, "esds"
 
     .line 952
     .line 953
-    invoke-direct {v11}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v2, v7}, Lw1;-><init>(Ljava/lang/String;)V
 
     .line 954
     .line 955
     .line 956
-    iput-object v11, v9, Le53;->k:Ljava/util/ArrayList;
+    new-instance v7, Lxp3;
 
     .line 957
     .line 958
-    const-string v11, "audio/mpeg"
+    invoke-direct {v7}, Ljava/lang/Object;-><init>()V
 
     .line 959
     .line 960
-    invoke-virtual {v11, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
     .line 961
-    .line 962
-    .line 963
-    move-result v6
+    const/4 v9, 0x0
 
+    .line 962
+    iput v9, v7, Lxp3;->i:I
+
+    .line 963
     .line 964
-    if-eqz v6, :cond_29
+    new-instance v13, Ljava/util/ArrayList;
 
     .line 965
     .line 966
-    const/16 v6, 0x69
+    invoke-direct {v13}, Ljava/util/ArrayList;-><init>()V
 
     .line 967
     .line 968
-    iput v6, v9, Le53;->d:I
-
     .line 969
-    .line 970
-    :goto_8
-    const/4 v6, 0x5
+    iput-object v13, v7, Lxp3;->o:Ljava/util/ArrayList;
 
+    .line 970
     .line 971
-    goto :goto_9
+    iput v9, v7, Lxp3;->d:I
 
     .line 972
-    :cond_29
-    iput v8, v9, Le53;->d:I
-
     .line 973
-    .line 974
-    goto :goto_8
+    new-instance v9, Lbq9;
 
+    .line 974
     .line 975
-    :goto_9
-    iput v6, v9, Le53;->e:I
+    invoke-direct {v9}, Ljava/lang/Object;-><init>()V
 
     .line 976
     .line 977
-    const/16 v6, 0x600
-
     .line 978
+    iput v12, v9, Lbq9;->d:I
+
     .line 979
-    iput v6, v9, Le53;->g:I
-
     .line 980
+    iput-object v9, v7, Lxp3;->n:Lbq9;
+
     .line 981
-    const-string v6, "max-bitrate"
-
     .line 982
-    .line 983
-    invoke-virtual {v1, v6}, Landroid/media/MediaFormat;->containsKey(Ljava/lang/String;)Z
+    invoke-virtual {v1, v11}, Landroid/media/MediaFormat;->containsKey(Ljava/lang/String;)Z
 
+    .line 983
     .line 984
     .line 985
+    move-result v9
+
     .line 986
-    move-result v8
+    if-eqz v9, :cond_29
 
     .line 987
-    if-eqz v8, :cond_2a
-
     .line 988
-    .line 989
-    invoke-virtual {v1, v6}, Landroid/media/MediaFormat;->getInteger(Ljava/lang/String;)I
+    invoke-virtual {v1, v11}, Landroid/media/MediaFormat;->getString(Ljava/lang/String;)Ljava/lang/String;
 
+    .line 989
     .line 990
     .line 991
+    move-result-object v9
+
     .line 992
-    move-result v1
+    goto :goto_8
 
     .line 993
-    move v6, v10
+    :cond_29
+    const-string v9, "audio/mp4-latm"
 
     .line 994
-    int-to-long v10, v1
-
     .line 995
-    iput-wide v10, v9, Le53;->h:J
+    :goto_8
+    new-instance v11, Lj53;
 
     .line 996
     .line 997
-    goto :goto_a
+    invoke-direct {v11}, Ljava/lang/Object;-><init>()V
 
     .line 998
-    :cond_2a
-    move v6, v10
-
     .line 999
-    const-wide/32 v10, 0x17700
-
     .line 1000
+    new-instance v13, Ljava/util/ArrayList;
+
     .line 1001
     .line 1002
-    iput-wide v10, v9, Le53;->h:J
+    invoke-direct {v13}, Ljava/util/ArrayList;-><init>()V
 
     .line 1003
     .line 1004
-    :goto_a
-    iget v1, v0, Lorg/telegram/messenger/video/Track;->timeScale:I
-
     .line 1005
-    .line 1006
-    int-to-long v10, v1
+    iput-object v13, v11, Lj53;->k:Ljava/util/ArrayList;
 
+    .line 1006
     .line 1007
-    iput-wide v10, v9, Le53;->i:J
+    const-string v13, "audio/mpeg"
 
     .line 1008
     .line 1009
-    new-instance v1, Lx40;
+    invoke-virtual {v13, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     .line 1010
     .line 1011
-    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
-
     .line 1012
+    move-result v9
+
     .line 1013
+    if-eqz v9, :cond_2a
+
     .line 1014
-    iput v12, v1, Lx40;->e:I
-
     .line 1015
+    const/16 v8, 0x69
+
     .line 1016
-    sget-object v8, Lorg/telegram/messenger/video/Track;->samplingFrequencyIndexMap:Ljava/util/Map;
-
     .line 1017
-    .line 1018
-    iget-wide v10, v7, Lp40;->n:J
+    iput v8, v11, Lj53;->d:I
 
+    .line 1018
     .line 1019
+    :goto_9
+    const/4 v8, 0x5
+
     .line 1020
-    long-to-int v10, v10
+    goto :goto_a
 
     .line 1021
-    invoke-static {v10}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    :cond_2a
+    iput v8, v11, Lj53;->d:I
 
     .line 1022
     .line 1023
+    goto :goto_9
+
     .line 1024
-    move-result-object v10
+    :goto_a
+    iput v8, v11, Lj53;->e:I
 
     .line 1025
-    invoke-interface {v8, v10}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
     .line 1026
+    const/16 v8, 0x600
+
     .line 1027
     .line 1028
-    move-result-object v8
+    iput v8, v11, Lj53;->g:I
 
     .line 1029
-    check-cast v8, Ljava/lang/Integer;
-
     .line 1030
-    .line 1031
-    invoke-virtual {v8}, Ljava/lang/Integer;->intValue()I
+    const-string v8, "max-bitrate"
 
+    .line 1031
     .line 1032
+    invoke-virtual {v1, v8}, Landroid/media/MediaFormat;->containsKey(Ljava/lang/String;)Z
+
     .line 1033
     .line 1034
-    move-result v8
-
     .line 1035
-    iput v8, v1, Lx40;->f:I
+    move-result v9
 
     .line 1036
+    if-eqz v9, :cond_2b
+
     .line 1037
-    iget v8, v7, Lp40;->f:I
-
     .line 1038
-    .line 1039
-    iput v8, v1, Lx40;->h:I
+    invoke-virtual {v1, v8}, Landroid/media/MediaFormat;->getInteger(Ljava/lang/String;)I
 
+    .line 1039
     .line 1040
     .line 1041
-    iput-object v1, v9, Le53;->j:Lx40;
+    move-result v1
 
     .line 1042
+    int-to-long v8, v1
+
     .line 1043
-    iput-object v9, v5, Ljo3;->m:Le53;
+    iput-wide v8, v11, Lj53;->h:J
 
     .line 1044
     .line 1045
-    invoke-virtual {v5}, Ljo3;->c()I
+    goto :goto_b
 
     .line 1046
+    :cond_2b
+    const-wide/32 v8, 0x17700
+
     .line 1047
     .line 1048
-    move-result v1
-
     .line 1049
-    invoke-static {v1}, Ljava/nio/ByteBuffer;->allocate(I)Ljava/nio/ByteBuffer;
+    iput-wide v8, v11, Lj53;->h:J
 
     .line 1050
     .line 1051
-    .line 1052
-    move-result-object v1
+    :goto_b
+    iget v1, v0, Lorg/telegram/messenger/video/Track;->timeScale:I
 
+    .line 1052
     .line 1053
-    const/4 v8, 0x3
+    int-to-long v8, v1
 
     .line 1054
-    invoke-static {v8, v1}, Lble;->f(ILjava/nio/ByteBuffer;)V
+    iput-wide v8, v11, Lj53;->i:J
 
     .line 1055
     .line 1056
-    .line 1057
-    invoke-virtual {v5}, Ljo3;->c()I
+    new-instance v1, Lx50;
 
+    .line 1057
     .line 1058
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
     .line 1059
     .line 1060
-    move-result v8
-
     .line 1061
-    sub-int/2addr v8, v12
+    iput v12, v1, Lx50;->e:I
 
     .line 1062
-    and-int/lit16 v8, v8, 0xff
-
     .line 1063
-    .line 1064
-    int-to-byte v8, v8
+    sget-object v8, Lorg/telegram/messenger/video/Track;->samplingFrequencyIndexMap:Ljava/util/Map;
 
+    .line 1064
     .line 1065
-    invoke-virtual {v1, v8}, Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;
+    iget-wide v13, v3, Lo50;->n:J
 
     .line 1066
     .line 1067
+    long-to-int v9, v13
+
     .line 1068
-    iget v8, v5, Ljo3;->d:I
+    invoke-static {v9}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 1069
     .line 1070
-    invoke-static {v8, v1}, Lble;->d(ILjava/nio/ByteBuffer;)V
-
     .line 1071
-    .line 1072
-    .line 1073
-    iget v8, v5, Ljo3;->e:I
+    move-result-object v9
 
+    .line 1072
+    invoke-interface {v8, v9}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 1073
     .line 1074
     .line 1075
-    shl-int/2addr v8, v13
+    move-result-object v8
 
     .line 1076
-    iget v9, v5, Ljo3;->f:I
+    check-cast v8, Ljava/lang/Integer;
 
     .line 1077
     .line 1078
-    const/4 v10, 0x6
+    invoke-virtual {v8}, Ljava/lang/Integer;->intValue()I
 
     .line 1079
-    shl-int/2addr v9, v10
-
     .line 1080
-    or-int/2addr v8, v9
-
     .line 1081
-    iget v9, v5, Ljo3;->g:I
+    move-result v8
 
     .line 1082
-    .line 1083
-    const/4 v11, 0x5
+    iput v8, v1, Lx50;->f:I
 
+    .line 1083
     .line 1084
-    shl-int/2addr v9, v11
+    iget v8, v3, Lo50;->f:I
 
     .line 1085
-    or-int/2addr v8, v9
-
     .line 1086
-    iget v9, v5, Ljo3;->h:I
+    iput v8, v1, Lx50;->h:I
 
     .line 1087
     .line 1088
-    and-int/2addr v9, v6
+    iput-object v1, v11, Lj53;->j:Lx50;
 
     .line 1089
-    or-int/2addr v8, v9
-
     .line 1090
-    and-int/lit16 v8, v8, 0xff
+    iput-object v11, v7, Lxp3;->m:Lj53;
 
     .line 1091
     .line 1092
-    int-to-byte v6, v8
+    invoke-virtual {v7}, Lxp3;->c()I
 
     .line 1093
-    invoke-virtual {v1, v6}, Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;
-
     .line 1094
     .line 1095
+    move-result v1
+
     .line 1096
-    iget v6, v5, Ljo3;->e:I
+    invoke-static {v1}, Ljava/nio/ByteBuffer;->allocate(I)Ljava/nio/ByteBuffer;
 
     .line 1097
     .line 1098
-    if-lez v6, :cond_2b
-
     .line 1099
+    move-result-object v1
+
     .line 1100
-    iget v6, v5, Ljo3;->k:I
+    const/4 v8, 0x3
 
     .line 1101
-    .line 1102
-    invoke-static {v6, v1}, Lble;->d(ILjava/nio/ByteBuffer;)V
+    invoke-static {v8, v1}, Lfbh;->f(ILjava/nio/ByteBuffer;)V
 
+    .line 1102
     .line 1103
     .line 1104
-    .line 1105
-    :cond_2b
-    iget v6, v5, Ljo3;->f:I
+    invoke-virtual {v7}, Lxp3;->c()I
 
+    .line 1105
     .line 1106
     .line 1107
-    if-lez v6, :cond_2c
+    move-result v8
 
     .line 1108
+    sub-int/2addr v8, v12
+
     .line 1109
-    iget v6, v5, Ljo3;->i:I
+    and-int/lit16 v8, v8, 0xff
 
     .line 1110
     .line 1111
-    and-int/lit16 v6, v6, 0xff
+    int-to-byte v8, v8
 
     .line 1112
+    invoke-virtual {v1, v8}, Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;
+
     .line 1113
-    int-to-byte v6, v6
-
     .line 1114
-    invoke-virtual {v1, v6}, Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;
-
     .line 1115
+    iget v8, v7, Lxp3;->d:I
+
     .line 1116
     .line 1117
-    iget-object v6, v5, Ljo3;->j:Ljava/lang/String;
+    invoke-static {v8, v1}, Lfbh;->d(ILjava/nio/ByteBuffer;)V
 
     .line 1118
     .line 1119
-    invoke-static {v6}, Lfwe;->a(Ljava/lang/String;)[B
-
     .line 1120
+    iget v8, v7, Lxp3;->e:I
+
     .line 1121
     .line 1122
-    move-result-object v6
+    shl-int/2addr v8, v6
 
     .line 1123
-    invoke-virtual {v1, v6}, Ljava/nio/ByteBuffer;->put([B)Ljava/nio/ByteBuffer;
+    iget v6, v7, Lxp3;->f:I
 
     .line 1124
     .line 1125
+    const/4 v9, 0x6
+
     .line 1126
-    invoke-virtual {v1, v14}, Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;
+    shl-int/2addr v6, v9
 
     .line 1127
-    .line 1128
-    .line 1129
-    :cond_2c
-    iget v6, v5, Ljo3;->g:I
+    or-int/2addr v8, v6
 
+    .line 1128
+    iget v6, v7, Lxp3;->g:I
+
+    .line 1129
     .line 1130
+    const/4 v11, 0x5
+
     .line 1131
-    if-lez v6, :cond_2d
+    shl-int/2addr v6, v11
 
     .line 1132
+    or-int/2addr v8, v6
+
     .line 1133
-    iget v6, v5, Ljo3;->l:I
+    iget v6, v7, Lxp3;->h:I
 
     .line 1134
     .line 1135
-    invoke-static {v6, v1}, Lble;->d(ILjava/nio/ByteBuffer;)V
+    and-int/2addr v6, v10
 
     .line 1136
-    .line 1137
-    .line 1138
-    :cond_2d
-    iget-object v6, v5, Ljo3;->m:Le53;
+    or-int/2addr v8, v6
 
+    .line 1137
+    and-int/lit16 v8, v8, 0xff
+
+    .line 1138
     .line 1139
+    int-to-byte v6, v8
+
     .line 1140
-    iget-object v8, v6, Le53;->j:Lx40;
+    invoke-virtual {v1, v6}, Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;
 
     .line 1141
     .line 1142
-    const-string v9, "can\'t serialize that yet"
-
     .line 1143
+    iget v6, v7, Lxp3;->e:I
+
     .line 1144
-    if-nez v8, :cond_2e
-
     .line 1145
-    .line 1146
-    move v8, v14
+    if-lez v6, :cond_2c
 
+    .line 1146
     .line 1147
-    goto :goto_b
+    iget v6, v7, Lxp3;->k:I
 
     .line 1148
-    :cond_2e
-    iget v8, v8, Lx40;->e:I
-
     .line 1149
-    .line 1150
-    if-ne v8, v12, :cond_35
+    invoke-static {v6, v1}, Lfbh;->d(ILjava/nio/ByteBuffer;)V
 
+    .line 1150
     .line 1151
     .line 1152
-    move v8, v15
+    :cond_2c
+    iget v6, v7, Lxp3;->f:I
 
     .line 1153
-    :goto_b
-    const/16 v11, 0xf
-
     .line 1154
-    .line 1155
-    add-int/2addr v8, v11
+    if-lez v6, :cond_2d
 
+    .line 1155
     .line 1156
-    invoke-static {v8}, Ljava/nio/ByteBuffer;->allocate(I)Ljava/nio/ByteBuffer;
+    iget v6, v7, Lxp3;->i:I
 
     .line 1157
     .line 1158
-    .line 1159
-    move-result-object v8
+    and-int/lit16 v6, v6, 0xff
 
+    .line 1159
     .line 1160
-    invoke-static {v15, v8}, Lble;->f(ILjava/nio/ByteBuffer;)V
+    int-to-byte v6, v6
 
     .line 1161
+    invoke-virtual {v1, v6}, Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;
+
     .line 1162
     .line 1163
-    iget-object v13, v6, Le53;->j:Lx40;
-
     .line 1164
+    iget-object v6, v7, Lxp3;->j:Ljava/lang/String;
+
     .line 1165
-    if-eqz v13, :cond_2f
-
     .line 1166
-    .line 1167
-    iget v13, v13, Lx40;->e:I
+    invoke-static {v6}, Lsnh;->a(Ljava/lang/String;)[B
 
+    .line 1167
     .line 1168
     .line 1169
-    if-ne v13, v12, :cond_34
+    move-result-object v6
 
     .line 1170
+    invoke-virtual {v1, v6}, Ljava/nio/ByteBuffer;->put([B)Ljava/nio/ByteBuffer;
+
     .line 1171
-    move v14, v15
-
     .line 1172
-    :cond_2f
-    add-int/lit8 v14, v14, 0xd
-
     .line 1173
+    const/4 v6, 0x0
+
     .line 1174
-    and-int/lit16 v14, v14, 0xff
+    invoke-virtual {v1, v6}, Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;
 
     .line 1175
     .line 1176
-    int-to-byte v13, v14
-
     .line 1177
-    invoke-virtual {v8, v13}, Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;
+    goto :goto_c
 
     .line 1178
+    :cond_2d
+    const/4 v6, 0x0
+
     .line 1179
+    :goto_c
+    iget v8, v7, Lxp3;->g:I
+
     .line 1180
-    iget v13, v6, Le53;->d:I
-
     .line 1181
+    if-lez v8, :cond_2e
+
     .line 1182
-    and-int/lit16 v13, v13, 0xff
-
     .line 1183
-    .line 1184
-    int-to-byte v13, v13
+    iget v8, v7, Lxp3;->l:I
 
+    .line 1184
     .line 1185
-    invoke-virtual {v8, v13}, Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;
+    invoke-static {v8, v1}, Lfbh;->d(ILjava/nio/ByteBuffer;)V
 
     .line 1186
     .line 1187
     .line 1188
-    iget v13, v6, Le53;->e:I
+    :cond_2e
+    iget-object v8, v7, Lxp3;->m:Lj53;
 
     .line 1189
     .line 1190
-    shl-int/2addr v13, v12
+    iget-object v10, v8, Lj53;->j:Lx50;
 
     .line 1191
-    iget v14, v6, Le53;->f:I
-
     .line 1192
-    .line 1193
-    shl-int/2addr v14, v4
+    const-string v11, "can\'t serialize that yet"
 
+    .line 1193
     .line 1194
-    or-int/2addr v13, v14
+    if-nez v10, :cond_2f
 
     .line 1195
-    or-int/2addr v13, v4
-
     .line 1196
-    and-int/lit16 v13, v13, 0xff
+    move v10, v6
 
     .line 1197
+    goto :goto_d
+
     .line 1198
-    int-to-byte v13, v13
+    :cond_2f
+    iget v10, v10, Lx50;->e:I
 
     .line 1199
-    invoke-virtual {v8, v13}, Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;
-
     .line 1200
+    if-ne v10, v12, :cond_36
+
     .line 1201
     .line 1202
-    iget v13, v6, Le53;->g:I
+    move v10, v15
 
     .line 1203
+    :goto_d
+    const/16 v13, 0xf
+
     .line 1204
-    invoke-static {v13, v8}, Lble;->e(ILjava/nio/ByteBuffer;)V
-
     .line 1205
-    .line 1206
-    .line 1207
-    iget-wide v13, v6, Le53;->h:J
+    add-int/2addr v10, v13
 
+    .line 1206
+    invoke-static {v10}, Ljava/nio/ByteBuffer;->allocate(I)Ljava/nio/ByteBuffer;
+
+    .line 1207
     .line 1208
     .line 1209
-    long-to-int v13, v13
+    move-result-object v10
 
     .line 1210
-    invoke-virtual {v8, v13}, Ljava/nio/ByteBuffer;->putInt(I)Ljava/nio/ByteBuffer;
+    invoke-static {v15, v10}, Lfbh;->f(ILjava/nio/ByteBuffer;)V
 
     .line 1211
     .line 1212
     .line 1213
-    iget-wide v13, v6, Le53;->i:J
+    iget-object v14, v8, Lj53;->j:Lx50;
 
     .line 1214
     .line 1215
-    long-to-int v13, v13
+    if-nez v14, :cond_30
 
     .line 1216
-    invoke-virtual {v8, v13}, Ljava/nio/ByteBuffer;->putInt(I)Ljava/nio/ByteBuffer;
-
     .line 1217
+    move v14, v6
+
     .line 1218
+    goto :goto_e
+
     .line 1219
-    iget-object v6, v6, Le53;->j:Lx40;
+    :cond_30
+    iget v6, v14, Lx50;->e:I
 
     .line 1220
     .line 1221
-    if-eqz v6, :cond_33
+    if-ne v6, v12, :cond_35
 
     .line 1222
     .line 1223
-    iget v13, v6, Lx40;->e:I
+    move v14, v15
 
     .line 1224
+    :goto_e
+    add-int/2addr v14, v5
+
     .line 1225
-    if-ne v13, v12, :cond_32
+    and-int/lit16 v14, v14, 0xff
 
     .line 1226
     .line 1227
-    invoke-static {v15}, Ljava/nio/ByteBuffer;->allocate(I)Ljava/nio/ByteBuffer;
+    int-to-byte v5, v14
 
     .line 1228
+    invoke-virtual {v10, v5}, Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;
+
     .line 1229
     .line 1230
-    move-result-object v13
-
     .line 1231
-    const/4 v14, 0x5
+    iget v5, v8, Lj53;->d:I
 
     .line 1232
-    invoke-static {v14, v13}, Lble;->f(ILjava/nio/ByteBuffer;)V
-
     .line 1233
+    and-int/lit16 v5, v5, 0xff
+
     .line 1234
     .line 1235
-    move-object/from16 v17, v3
+    int-to-byte v5, v5
 
     .line 1236
-    .line 1237
-    iget v3, v6, Lx40;->e:I
+    invoke-virtual {v10, v5}, Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;
 
+    .line 1237
     .line 1238
     .line 1239
-    if-ne v3, v12, :cond_31
+    iget v5, v8, Lj53;->e:I
 
     .line 1240
     .line 1241
-    invoke-virtual {v13, v12}, Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;
+    shl-int/2addr v5, v12
 
     .line 1242
+    iget v6, v8, Lj53;->f:I
+
     .line 1243
     .line 1244
-    new-instance v3, Luo7;
+    shl-int/2addr v6, v4
 
     .line 1245
+    or-int/2addr v5, v6
+
     .line 1246
-    invoke-direct {v3, v13, v12}, Luo7;-><init>(Ljava/nio/ByteBuffer;B)V
+    or-int/2addr v5, v4
 
     .line 1247
+    and-int/lit16 v5, v5, 0xff
+
     .line 1248
     .line 1249
-    iget v12, v6, Lx40;->e:I
+    int-to-byte v5, v5
 
     .line 1250
-    .line 1251
-    invoke-virtual {v3, v12, v14}, Luo7;->c(II)V
+    invoke-virtual {v10, v5}, Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;
 
+    .line 1251
     .line 1252
     .line 1253
+    iget v5, v8, Lj53;->g:I
+
     .line 1254
-    iget v12, v6, Lx40;->f:I
-
     .line 1255
-    .line 1256
-    invoke-virtual {v3, v12, v15}, Luo7;->c(II)V
+    invoke-static {v5, v10}, Lfbh;->e(ILjava/nio/ByteBuffer;)V
 
+    .line 1256
     .line 1257
     .line 1258
-    .line 1259
-    iget v12, v6, Lx40;->f:I
+    iget-wide v5, v8, Lj53;->h:J
 
+    .line 1259
     .line 1260
+    long-to-int v5, v5
+
     .line 1261
-    if-eq v12, v11, :cond_30
+    invoke-virtual {v10, v5}, Ljava/nio/ByteBuffer;->putInt(I)Ljava/nio/ByteBuffer;
 
     .line 1262
     .line 1263
-    iget v6, v6, Lx40;->h:I
-
     .line 1264
+    iget-wide v5, v8, Lj53;->i:J
+
     .line 1265
-    invoke-virtual {v3, v6, v15}, Luo7;->c(II)V
-
     .line 1266
-    .line 1267
-    .line 1268
-    invoke-virtual {v13}, Ljava/nio/ByteBuffer;->array()[B
+    long-to-int v5, v5
 
+    .line 1267
+    invoke-virtual {v10, v5}, Ljava/nio/ByteBuffer;->putInt(I)Ljava/nio/ByteBuffer;
+
+    .line 1268
     .line 1269
     .line 1270
-    .line 1271
-    move-result-object v3
+    iget-object v5, v8, Lj53;->j:Lx50;
 
+    .line 1271
     .line 1272
-    invoke-virtual {v8, v3}, Ljava/nio/ByteBuffer;->put([B)Ljava/nio/ByteBuffer;
+    if-eqz v5, :cond_34
 
     .line 1273
     .line 1274
-    .line 1275
-    goto :goto_c
+    iget v6, v5, Lx50;->e:I
 
+    .line 1275
     .line 1276
-    :cond_30
-    invoke-static {v9}, Lxub;->i(Ljava/lang/String;)V
+    if-ne v6, v12, :cond_33
 
     .line 1277
     .line 1278
+    invoke-static {v15}, Ljava/nio/ByteBuffer;->allocate(I)Ljava/nio/ByteBuffer;
+
     .line 1279
-    throw v17
-
     .line 1280
-    :cond_31
-    invoke-static {v9}, Lxub;->i(Ljava/lang/String;)V
-
     .line 1281
+    move-result-object v6
+
     .line 1282
+    const/4 v8, 0x5
+
     .line 1283
-    throw v17
+    invoke-static {v8, v6}, Lfbh;->f(ILjava/nio/ByteBuffer;)V
 
     .line 1284
-    :cond_32
-    move-object/from16 v17, v3
-
     .line 1285
     .line 1286
-    invoke-static {v9}, Lxub;->i(Ljava/lang/String;)V
+    iget v14, v5, Lx50;->e:I
 
     .line 1287
     .line 1288
-    .line 1289
-    throw v17
+    if-ne v14, v12, :cond_32
 
+    .line 1289
     .line 1290
-    :cond_33
-    :goto_c
-    iget-object v3, v5, Ljo3;->n:Lwo9;
+    invoke-virtual {v6, v12}, Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;
 
     .line 1291
     .line 1292
-    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 1293
+    new-instance v14, Lvq7;
+
     .line 1294
     .line 1295
-    const/16 v16, 0x3
+    invoke-direct {v14, v6, v12}, Lvq7;-><init>(Ljava/nio/ByteBuffer;B)V
 
     .line 1296
     .line 1297
-    invoke-static/range {v16 .. v16}, Ljava/nio/ByteBuffer;->allocate(I)Ljava/nio/ByteBuffer;
-
     .line 1298
+    iget v12, v5, Lx50;->e:I
+
     .line 1299
     .line 1300
-    move-result-object v5
+    invoke-virtual {v14, v12, v8}, Lvq7;->c(II)V
 
     .line 1301
-    invoke-static {v10, v5}, Lble;->f(ILjava/nio/ByteBuffer;)V
-
     .line 1302
     .line 1303
-    .line 1304
-    invoke-virtual {v5, v4}, Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;
+    iget v8, v5, Lx50;->f:I
 
+    .line 1304
     .line 1305
+    invoke-virtual {v14, v8, v15}, Lvq7;->c(II)V
+
     .line 1306
     .line 1307
-    iget v3, v3, Lwo9;->d:I
-
     .line 1308
+    iget v8, v5, Lx50;->f:I
+
     .line 1309
-    and-int/lit16 v3, v3, 0xff
-
     .line 1310
-    .line 1311
-    int-to-byte v3, v3
+    if-eq v8, v13, :cond_31
 
+    .line 1311
     .line 1312
-    invoke-virtual {v5, v3}, Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;
+    iget v5, v5, Lx50;->h:I
 
     .line 1313
     .line 1314
-    .line 1315
-    invoke-virtual {v8}, Ljava/nio/ByteBuffer;->array()[B
+    invoke-virtual {v14, v5, v15}, Lvq7;->c(II)V
 
+    .line 1315
     .line 1316
     .line 1317
+    invoke-virtual {v6}, Ljava/nio/ByteBuffer;->array()[B
+
     .line 1318
-    move-result-object v3
-
     .line 1319
-    invoke-virtual {v1, v3}, Ljava/nio/ByteBuffer;->put([B)Ljava/nio/ByteBuffer;
-
     .line 1320
-    .line 1321
-    .line 1322
-    invoke-virtual {v5}, Ljava/nio/ByteBuffer;->array()[B
+    move-result-object v5
 
+    .line 1321
+    invoke-virtual {v10, v5}, Ljava/nio/ByteBuffer;->put([B)Ljava/nio/ByteBuffer;
+
+    .line 1322
     .line 1323
     .line 1324
+    goto :goto_f
+
     .line 1325
-    move-result-object v3
+    :cond_31
+    invoke-static {v11}, Lwye;->e(Ljava/lang/String;)V
 
     .line 1326
-    invoke-virtual {v1, v3}, Ljava/nio/ByteBuffer;->put([B)Ljava/nio/ByteBuffer;
-
     .line 1327
     .line 1328
+    throw v16
+
     .line 1329
-    sget-object v3, Ld2;->h:Lbj4;
+    :cond_32
+    invoke-static {v11}, Lwye;->e(Ljava/lang/String;)V
 
     .line 1330
     .line 1331
-    invoke-static {v3, v2, v2, v1}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
-
     .line 1332
+    throw v16
+
     .line 1333
+    :cond_33
+    invoke-static {v11}, Lwye;->e(Ljava/lang/String;)V
+
     .line 1334
-    move-result-object v3
-
     .line 1335
-    invoke-static {v3}, Lgc1;->s(Lg6a;)V
-
     .line 1336
+    throw v16
+
     .line 1337
+    :cond_34
+    :goto_f
+    iget-object v5, v7, Lxp3;->n:Lbq9;
+
     .line 1338
-    iput-object v1, v2, Ld2;->e:Ljava/nio/ByteBuffer;
-
     .line 1339
-    .line 1340
-    invoke-virtual {v7, v2}, Lle0;->a(Lpv0;)V
+    invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 1340
     .line 1341
     .line 1342
+    const/16 v17, 0x3
+
     .line 1343
-    iget-object v0, v0, Lorg/telegram/messenger/video/Track;->sampleDescriptionBox:Lhq9;
-
     .line 1344
-    .line 1345
-    invoke-virtual {v0, v7}, Lle0;->a(Lpv0;)V
+    invoke-static/range {v17 .. v17}, Ljava/nio/ByteBuffer;->allocate(I)Ljava/nio/ByteBuffer;
 
+    .line 1345
     .line 1346
     .line 1347
+    move-result-object v6
+
     .line 1348
-    return-void
+    invoke-static {v9, v6}, Lfbh;->f(ILjava/nio/ByteBuffer;)V
 
     .line 1349
-    :cond_34
-    move-object/from16 v17, v3
-
     .line 1350
     .line 1351
-    invoke-static {v9}, Lxub;->i(Ljava/lang/String;)V
+    invoke-virtual {v6, v4}, Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;
 
     .line 1352
     .line 1353
     .line 1354
-    throw v17
+    iget v4, v5, Lbq9;->d:I
 
     .line 1355
-    :cond_35
-    move-object/from16 v17, v3
-
     .line 1356
-    .line 1357
-    invoke-static {v9}, Lxub;->i(Ljava/lang/String;)V
+    and-int/lit16 v4, v4, 0xff
 
+    .line 1357
     .line 1358
+    int-to-byte v4, v4
+
     .line 1359
+    invoke-virtual {v6, v4}, Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;
+
     .line 1360
-    throw v17
+    .line 1361
+    .line 1362
+    invoke-virtual {v10}, Ljava/nio/ByteBuffer;->array()[B
+
+    .line 1363
+    .line 1364
+    .line 1365
+    move-result-object v4
+
+    .line 1366
+    invoke-virtual {v1, v4}, Ljava/nio/ByteBuffer;->put([B)Ljava/nio/ByteBuffer;
+
+    .line 1367
+    .line 1368
+    .line 1369
+    invoke-virtual {v6}, Ljava/nio/ByteBuffer;->array()[B
+
+    .line 1370
+    .line 1371
+    .line 1372
+    move-result-object v4
+
+    .line 1373
+    invoke-virtual {v1, v4}, Ljava/nio/ByteBuffer;->put([B)Ljava/nio/ByteBuffer;
+
+    .line 1374
+    .line 1375
+    .line 1376
+    sget-object v4, Lc2;->h:Lld4;
+
+    .line 1377
+    .line 1378
+    invoke-static {v4, v2, v2, v1}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
+
+    .line 1379
+    .line 1380
+    .line 1381
+    move-result-object v4
+
+    .line 1382
+    invoke-static {v4}, Ltc1;->q(Llkf;)V
+
+    .line 1383
+    .line 1384
+    .line 1385
+    iput-object v1, v2, Lc2;->e:Ljava/nio/ByteBuffer;
+
+    .line 1386
+    .line 1387
+    invoke-virtual {v3, v2}, Lhf0;->a(Lew0;)V
+
+    .line 1388
+    .line 1389
+    .line 1390
+    iget-object v0, v0, Lorg/telegram/messenger/video/Track;->sampleDescriptionBox:Llr9;
+
+    .line 1391
+    .line 1392
+    invoke-virtual {v0, v3}, Lhf0;->a(Lew0;)V
+
+    .line 1393
+    .line 1394
+    .line 1395
+    return-void
+
+    .line 1396
+    :cond_35
+    invoke-static {v11}, Lwye;->e(Ljava/lang/String;)V
+
+    .line 1397
+    .line 1398
+    .line 1399
+    throw v16
+
+    .line 1400
+    :cond_36
+    invoke-static {v11}, Lwye;->e(Ljava/lang/String;)V
+
+    .line 1401
+    .line 1402
+    .line 1403
+    throw v16
 .end method
 
 .method public static synthetic a(Lorg/telegram/messenger/video/Track$SamplePresentationTime;Lorg/telegram/messenger/video/Track$SamplePresentationTime;)I
@@ -3644,11 +3737,11 @@
     return-object p0
 .end method
 
-.method public getSampleDescriptionBox()Lhq9;
+.method public getSampleDescriptionBox()Llr9;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/messenger/video/Track;->sampleDescriptionBox:Lhq9;
+    iget-object p0, p0, Lorg/telegram/messenger/video/Track;->sampleDescriptionBox:Llr9;
 
     .line 2
     .line 3

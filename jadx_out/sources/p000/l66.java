@@ -1,41 +1,26 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.os.Looper;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class l66 {
 
     /* renamed from: a */
-    public int f38523a;
+    public final kd5 f39769a;
 
     /* renamed from: b */
-    public int f38524b;
+    public volatile j66 f39770b;
 
-    /* renamed from: c */
-    public int f38525c;
-
-    /* renamed from: d */
-    public int f38526d;
-
-    /* renamed from: e */
-    public boolean f38527e;
-
-    public l66(boolean z, int i, int i2, int i3, int i4) {
-        this.f38523a = i;
-        this.f38524b = i2;
-        this.f38525c = i3;
-        this.f38526d = i4;
-        this.f38527e = z;
+    public l66(Looper looper, Object obj, String str) {
+        this.f39769a = new kd5(looper);
+        chh.m3698i(obj, "Listener must not be null");
+        chh.m3695f(str);
+        this.f39770b = new j66(obj, str);
     }
 
     /* renamed from: a */
-    public final boolean m14644a(int i) {
-        if (i == 1) {
-            if (this.f38523a - this.f38524b <= 1) {
-                return false;
-            }
-        } else if (this.f38525c - this.f38526d <= 1) {
-            return false;
-        }
-        return true;
+    public final void m15265a(k66 k66Var) {
+        this.f39769a.execute(new rbg((Object) this, (Object) k66Var, (byte) 13));
     }
 }

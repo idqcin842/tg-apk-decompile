@@ -1,45 +1,29 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class nj5 implements Runnable {
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.ActionBar.ActionBarLayout;
 
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public interface nj5 {
     /* renamed from: a */
-    public final /* synthetic */ byte f45895a;
+    void mo7452a(float f);
 
     /* renamed from: b */
-    public final /* synthetic */ pj5 f45896b;
+    void mo7453b(ActionBarLayout actionBarLayout, boolean z);
 
-    /* renamed from: c */
-    public final /* synthetic */ Boolean f45897c;
+    /* renamed from: e */
+    void mo7455e(int[] iArr);
 
-    public /* synthetic */ nj5(pj5 pj5Var, Boolean bool, byte b) {
-        this.f45895a = b;
-        this.f45896b = pj5Var;
-        this.f45897c = bool;
-    }
+    /* renamed from: h */
+    boolean mo7456h(AbstractC1224e abstractC1224e, ActionBarLayout actionBarLayout);
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f45895a;
-        Boolean bool = this.f45897c;
-        pj5 pj5Var = this.f45896b;
-        byte b2 = 1;
-        switch (b) {
-            case 0:
-                pj5Var.f57312h.f73498u.remove(pj5Var.f57305a.f30171e);
-                AbstractC1097nl.m16739e3(new nj5(pj5Var, bool, b2));
-                break;
-            default:
-                boolean booleanValue = bool.booleanValue();
-                ij5 ij5Var = pj5Var.f57305a;
-                if (!booleanValue) {
-                    zk7.m32464f(ij5Var.f30181o).m32473k(zk7.f90681a2, ij5Var.f30171e, 2);
-                    break;
-                } else {
-                    zk7.m32464f(ij5Var.f30181o).m32473k(zk7.f90674Z1, ij5Var.f30171e, ij5Var.f30182p);
-                    break;
-                }
-        }
-    }
+    /* renamed from: j */
+    boolean mo7457j();
+
+    /* renamed from: k */
+    boolean mo7458k(ActionBarLayout actionBarLayout);
+
+    /* renamed from: l */
+    boolean mo7459l(ActionBarLayout actionBarLayout, oj5 oj5Var);
 }

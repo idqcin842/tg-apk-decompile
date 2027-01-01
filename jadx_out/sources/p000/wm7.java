@@ -1,44 +1,45 @@
 package p000;
 
-import android.util.Pair;
-import java.util.HashMap;
+import java.lang.ref.WeakReference;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class wm7 {
+public final class wm7 implements tm7 {
 
     /* renamed from: a */
-    public final long f80884a;
+    public final xm7 f83268a;
 
     /* renamed from: b */
-    public String f80885b;
+    public final WeakReference f83269b;
 
     /* renamed from: c */
-    public final HashMap f80886c;
+    public final int f83270c;
 
-    /* renamed from: d */
-    public boolean f80887d;
-
-    /* renamed from: e */
-    public long f80888e;
-
-    public wm7(String str, long j, int i, long j2, long j3) {
-        HashMap hashMap = new HashMap();
-        this.f80886c = hashMap;
-        this.f80884a = j;
-        this.f80885b = str;
-        hashMap.put(Integer.valueOf(i), new Pair(Long.valueOf(j2), Long.valueOf(j3)));
-        this.f80888e = j2;
+    public wm7(xm7 xm7Var, tm7 tm7Var) {
+        this.f83268a = xm7Var;
+        this.f83269b = new WeakReference(tm7Var);
+        this.f83270c = System.identityHashCode(tm7Var);
     }
 
-    /* renamed from: a */
-    public final long m29612a() {
-        long j = -1;
-        for (Pair pair : this.f80886c.values()) {
-            if (j == -1 || j > ((Long) pair.first).longValue()) {
-                j = ((Long) pair.first).longValue();
-            }
+    @Override // p000.tm7
+    public final void didReceivedNotification(int i, int i2, Object... objArr) {
+        tm7 tm7Var = (tm7) this.f83269b.get();
+        if (tm7Var != null) {
+            tm7Var.didReceivedNotification(i, i2, objArr);
+        } else {
+            this.f83268a.m32104n(this, i);
         }
-        return j;
+    }
+
+    public final boolean equals(Object obj) {
+        tm7 tm7Var;
+        if (this != obj) {
+            return (obj instanceof wm7) && (tm7Var = (tm7) this.f83269b.get()) != null && tm7Var == ((wm7) obj).f83269b.get();
+        }
+        return true;
+    }
+
+    public final int hashCode() {
+        return this.f83270c;
     }
 }

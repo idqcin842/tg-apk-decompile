@@ -1,56 +1,33 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-import java.util.Arrays;
-import p003j$.util.Objects;
+import com.google.android.gms.common.api.Status;
+import com.google.android.gms.common.api.internal.BasePendingResult;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class se0 extends AbstractC0005a4 {
-    public static final Parcelable.Creator<se0> CREATOR = new p2d((byte) 21);
+public abstract class se0 extends BasePendingResult implements te0 {
 
-    /* renamed from: a */
-    public final boolean f66446a;
+    /* renamed from: o */
+    public final C0253dp f69192o;
 
-    /* renamed from: b */
-    public final byte[] f66447b;
+    /* renamed from: p */
+    public final C0327fp f69193p;
 
-    /* renamed from: c */
-    public final String f66448c;
-
-    public se0(boolean z, byte[] bArr, String str) {
-        if (z) {
-            vqe.m27774h(bArr);
-            vqe.m27774h(str);
-        }
-        this.f66446a = z;
-        this.f66447b = bArr;
-        this.f66448c = str;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public se0(C0327fp c0327fp, osf osfVar) {
+        super(osfVar);
+        chh.m3698i(osfVar, "GoogleApiClient must not be null");
+        chh.m3698i(c0327fp, "Api must not be null");
+        this.f69192o = c0327fp.f18935b;
+        this.f69193p = c0327fp;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof se0)) {
-            return false;
-        }
-        se0 se0Var = (se0) obj;
-        return this.f66446a == se0Var.f66446a && Arrays.equals(this.f66447b, se0Var.f66447b) && Objects.equals(this.f66448c, se0Var.f66448c);
-    }
+    /* renamed from: n */
+    public abstract void mo14772n(xz4 xz4Var);
 
-    public final int hashCode() {
-        return Arrays.hashCode(this.f66447b) + (Objects.hash(Boolean.valueOf(this.f66446a), this.f66448c) * 31);
-    }
-
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29787q(parcel, 1, 4);
-        parcel.writeInt(this.f66446a ? 1 : 0);
-        wse.m29773c(parcel, 2, this.f66447b);
-        wse.m29782l(parcel, 3, this.f66448c);
-        wse.m29789s(parcel, m29788r);
+    /* renamed from: o */
+    public final void m26888o(Status status) {
+        chh.m3690a("Failed result must not be success", !status.m3913b());
+        mo3916a(mo3919d(status));
     }
 }

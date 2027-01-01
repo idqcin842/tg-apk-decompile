@@ -1,37 +1,44 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.view.KeyEvent;
+import android.view.MotionEvent;
+import androidx.appcompat.widget.ContentFrameLayout;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: eq */
 /* loaded from: classes.dex */
-public final class C0291eq extends ek4 {
+public final class C0291eq extends ContentFrameLayout {
 
-    /* renamed from: s */
-    public final /* synthetic */ C1102nq f16096s;
-
-    /* renamed from: w */
-    public final /* synthetic */ C1473qq f16097w;
+    /* renamed from: r */
+    public final /* synthetic */ LayoutInflaterFactory2C0365gq f16037r;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C0291eq(C1473qq c1473qq, C1473qq c1473qq2, C1102nq c1102nq) {
-        super(c1473qq2);
-        this.f16097w = c1473qq;
-        this.f16096s = c1102nq;
+    public C0291eq(LayoutInflaterFactory2C0365gq layoutInflaterFactory2C0365gq, iu2 iu2Var) {
+        super(iu2Var);
+        this.f16037r = layoutInflaterFactory2C0365gq;
     }
 
-    @Override // p000.ek4
-    /* renamed from: b */
-    public final rga mo6640b() {
-        return this.f16096s;
+    @Override // android.view.ViewGroup, android.view.View
+    public final boolean dispatchKeyEvent(KeyEvent keyEvent) {
+        return this.f16037r.m9100j(keyEvent) || super.dispatchKeyEvent(keyEvent);
     }
 
-    @Override // p000.ek4
-    /* renamed from: c */
-    public final boolean mo6641c() {
-        C1473qq c1473qq = this.f16097w;
-        if (c1473qq.getInternalPopup().mo13489a()) {
-            return true;
+    @Override // android.view.ViewGroup
+    public final boolean onInterceptTouchEvent(MotionEvent motionEvent) {
+        if (motionEvent.getAction() == 0) {
+            int x = (int) motionEvent.getX();
+            int y = (int) motionEvent.getY();
+            if (x < -5 || y < -5 || x > getWidth() + 5 || y > getHeight() + 5) {
+                LayoutInflaterFactory2C0365gq layoutInflaterFactory2C0365gq = this.f16037r;
+                layoutInflaterFactory2C0365gq.m9099i(layoutInflaterFactory2C0365gq.m9106p(0), true);
+                return true;
+            }
         }
-        c1473qq.f60412f.mo13498m(AbstractC0402hq.m11059b(c1473qq), AbstractC0402hq.m11058a(c1473qq));
-        return true;
+        return super.onInterceptTouchEvent(motionEvent);
+    }
+
+    @Override // android.view.View
+    public final void setBackgroundResource(int i) {
+        setBackgroundDrawable(qcg.m24660a(getContext(), i));
     }
 }

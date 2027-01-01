@@ -1,45 +1,41 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class doa implements v8c {
+import org.telegram.p006ui.TwoStepVerificationActivity;
+import org.telegram.tgnet.RequestDelegate;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class doa implements RequestDelegate {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f13306a;
+    public final /* synthetic */ byte f12799a;
 
     /* renamed from: b */
-    public final /* synthetic */ fra f13307b;
+    public final /* synthetic */ xra f12800b;
 
     /* renamed from: c */
-    public final /* synthetic */ is4 f13308c;
+    public final /* synthetic */ TwoStepVerificationActivity f12801c;
 
-    public /* synthetic */ doa(fra fraVar, is4 is4Var, byte b) {
-        this.f13306a = b;
-        this.f13307b = fraVar;
-        this.f13308c = is4Var;
+    /* renamed from: d */
+    public final /* synthetic */ boolean f12802d;
+
+    public /* synthetic */ doa(xra xraVar, TwoStepVerificationActivity twoStepVerificationActivity, boolean z, byte b) {
+        this.f12799a = b;
+        this.f12800b = xraVar;
+        this.f12801c = twoStepVerificationActivity;
+        this.f12802d = z;
     }
 
-    @Override // p000.v8c
-    /* renamed from: a */
-    public final void mo82a(Object obj) {
-        byte b = this.f13306a;
-        is4 is4Var = this.f13308c;
-        fra fraVar = this.f13307b;
-        Boolean bool = (Boolean) obj;
-        switch (b) {
+    @Override // org.telegram.tgnet.RequestDelegate
+    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
+        switch (this.f12799a) {
             case 0:
-                fraVar.f19455b2.setLoading(bool.booleanValue());
-                if (is4Var != null) {
-                    is4Var.m12120A0(bool.booleanValue());
-                    break;
-                }
+                AbstractC0361gm.m8909h3(new koa(this.f12800b, tL_error, this.f12801c, tLObject, this.f12802d));
                 break;
             default:
-                fraVar.f19455b2.setLoading(bool.booleanValue());
-                if (is4Var != null) {
-                    is4Var.m12120A0(bool.booleanValue());
-                    break;
-                }
+                AbstractC0361gm.m8909h3(new koa(this.f12800b, tLObject, this.f12801c, this.f12802d, tL_error));
                 break;
         }
     }

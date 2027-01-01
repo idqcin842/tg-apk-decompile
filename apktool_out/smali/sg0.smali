@@ -1,143 +1,216 @@
 .class public final Lsg0;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/content/DialogInterface$OnClickListener;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final a:I
 
-.field public final b:Ljava/lang/Object;
+.field public final b:Ljava/lang/CharSequence;
 
 
 # direct methods
-.method public constructor <init>(Ltg0;)V
-    .locals 1
+.method public constructor <init>(ILjava/lang/CharSequence;)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    iput-byte v0, p0, Lsg0;->a:B
-
     .line 3
     .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p1, p0, Lsg0;->a:I
 
     .line 5
     .line 6
+    iput-object p2, p0, Lsg0;->b:Ljava/lang/CharSequence;
+
     .line 7
-    new-instance v0, Ljava/lang/ref/WeakReference;
-
     .line 8
-    .line 9
-    invoke-direct {v0, p1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
-
-    .line 10
-    .line 11
-    .line 12
-    iput-object v0, p0, Lsg0;->b:Ljava/lang/Object;
-
-    .line 13
-    .line 14
-    return-void
-.end method
-
-.method public constructor <init>(Lzd4;)V
-    .locals 1
-
-    const/4 v0, 0x1
-
-    iput-byte v0, p0, Lsg0;->a:B
-
-    .line 15
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lsg0;->b:Ljava/lang/Object;
-
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/content/DialogInterface;I)V
-    .locals 0
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
 
     .line 1
-    iget-byte p1, p0, Lsg0;->a:B
+    instance-of v0, p1, Lsg0;
 
     .line 2
     .line 3
-    const/4 p2, 0x1
+    if-eqz v0, :cond_4
 
     .line 4
-    iget-object p0, p0, Lsg0;->b:Ljava/lang/Object;
-
     .line 5
-    .line 6
-    packed-switch p1, :pswitch_data_0
+    check-cast p1, Lsg0;
 
+    .line 6
     .line 7
+    iget v0, p0, Lsg0;->a:I
+
     .line 8
     .line 9
-    check-cast p0, Lzd4;
+    iget v1, p1, Lsg0;->a:I
 
     .line 10
     .line 11
-    iget-object p0, p0, Lzd4;->D0:Ltg0;
+    if-ne v0, v1, :cond_4
 
     .line 12
     .line 13
-    invoke-virtual {p0, p2}, Ltg0;->e(Z)V
+    iget-object p1, p1, Lsg0;->b:Ljava/lang/CharSequence;
 
     .line 14
     .line 15
+    const/4 v0, 0x0
+
     .line 16
-    return-void
+    iget-object p0, p0, Lsg0;->b:Ljava/lang/CharSequence;
 
     .line 17
-    :pswitch_0
-    check-cast p0, Ljava/lang/ref/WeakReference;
-
     .line 18
-    .line 19
-    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+    if-eqz p0, :cond_0
 
+    .line 19
     .line 20
+    invoke-interface {p0}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
+
     .line 21
     .line 22
-    move-result-object p1
-
     .line 23
-    if-eqz p1, :cond_0
-
-    .line 24
-    .line 25
-    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
-
-    .line 26
-    .line 27
-    .line 28
     move-result-object p0
 
-    .line 29
-    check-cast p0, Ltg0;
+    .line 24
+    goto :goto_0
 
+    .line 25
+    :cond_0
+    move-object p0, v0
+
+    .line 26
+    :goto_0
+    if-eqz p1, :cond_1
+
+    .line 27
+    .line 28
+    invoke-interface {p1}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
+
+    .line 29
     .line 30
     .line 31
-    invoke-virtual {p0, p2}, Ltg0;->e(Z)V
+    move-result-object v0
 
     .line 32
+    :cond_1
+    if-nez p0, :cond_2
+
     .line 33
     .line 34
-    :cond_0
-    return-void
+    if-eqz v0, :cond_3
 
     .line 35
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 36
+    goto :goto_1
+
+    .line 37
+    :cond_2
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 38
+    .line 39
+    .line 40
+    move-result p0
+
+    .line 41
+    if-eqz p0, :cond_4
+
+    .line 42
+    .line 43
+    :cond_3
+    const/4 p0, 0x1
+
+    .line 44
+    return p0
+
+    .line 45
+    :cond_4
+    :goto_1
+    const/4 p0, 0x0
+
+    .line 46
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lsg0;->a:I
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    iget-object p0, p0, Lsg0;->b:Ljava/lang/CharSequence;
+
+    .line 8
+    .line 9
+    if-eqz p0, :cond_0
+
+    .line 10
+    .line 11
+    invoke-interface {p0}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p0
+
+    .line 15
+    goto :goto_0
+
+    .line 16
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 17
+    :goto_0
+    const/4 v1, 0x2
+
+    .line 18
+    new-array v1, v1, [Ljava/lang/Object;
+
+    .line 19
+    .line 20
+    const/4 v2, 0x0
+
+    .line 21
+    aput-object v0, v1, v2
+
+    .line 22
+    .line 23
+    const/4 v0, 0x1
+
+    .line 24
+    aput-object p0, v1, v0
+
+    .line 25
+    .line 26
+    invoke-static {v1}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
+
+    .line 27
+    .line 28
+    .line 29
+    move-result p0
+
+    .line 30
+    return p0
 .end method

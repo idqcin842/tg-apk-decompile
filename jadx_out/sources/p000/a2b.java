@@ -1,30 +1,68 @@
 package p000;
 
-import org.telegram.tgnet.RequestDelegate;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import java.util.HashMap;
+import org.telegram.messenger.support.LongSparseIntArray;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class a2b implements RequestDelegate {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class a2b implements twe {
 
     /* renamed from: a */
-    public final /* synthetic */ long f228a;
+    public final /* synthetic */ byte f226a;
 
     /* renamed from: b */
-    public final /* synthetic */ v8c f229b;
+    public final /* synthetic */ u2b f227b;
 
-    /* renamed from: c */
-    public final /* synthetic */ p2b f230c;
-
-    public a2b(p2b p2bVar, long j, v8c v8cVar) {
-        this.f230c = p2bVar;
-        this.f228a = j;
-        this.f229b = v8cVar;
+    public /* synthetic */ a2b(u2b u2bVar, byte b) {
+        this.f226a = b;
+        this.f227b = u2bVar;
     }
 
-    @Override // org.telegram.tgnet.RequestDelegate
-    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
-        AbstractC1097nl.m16739e3(new fy8((Object) this, (Object) tLObject, this.f228a, (Object) this.f229b, (byte) 12));
+    @Override // p000.twe
+    /* renamed from: a */
+    public final void mo153a(Object obj) {
+        byte b = this.f226a;
+        u2b u2bVar = this.f227b;
+        switch (b) {
+            case 0:
+                n2b n2bVar = (n2b) obj;
+                HashMap hashMap = u2bVar.f74112H;
+                byte b2 = n2bVar.f45602e;
+                int i = n2bVar.f45603f;
+                long j = n2bVar.f45601d;
+                if (b2 == 0 && i > 0) {
+                    HashMap hashMap2 = (HashMap) hashMap.get(Long.valueOf(j));
+                    if (hashMap2 != null) {
+                        hashMap2.remove(Integer.valueOf(i));
+                        if (hashMap2.isEmpty()) {
+                            hashMap.remove(Long.valueOf(j));
+                            break;
+                        }
+                    }
+                } else {
+                    HashMap hashMap3 = u2bVar.f74111G[b2];
+                    if (hashMap3 != null) {
+                        hashMap3.remove(Long.valueOf(j));
+                        break;
+                    }
+                }
+                break;
+            case 1:
+                u2bVar.f74133f = (LongSparseIntArray) obj;
+                break;
+            default:
+                j6d j6dVar = (j6d) obj;
+                u2bVar.f74141n = false;
+                if (j6dVar == null) {
+                    u2bVar.m28539p();
+                    u2bVar.m28507V();
+                    break;
+                } else {
+                    u2bVar.m28513a0(j6dVar, false, true, false);
+                    u2bVar.m28504S(false);
+                    u2bVar.m28504S(true);
+                    break;
+                }
+        }
     }
 }

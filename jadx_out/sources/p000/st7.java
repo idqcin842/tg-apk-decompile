@@ -1,1099 +1,128 @@
 package p000;
 
-import android.R;
-import android.graphics.PointF;
+import android.content.Context;
+import android.content.Intent;
 import android.text.TextUtils;
-import android.view.View;
-import android.widget.LinearLayout;
-import android.widget.TextView;
+import com.google.android.gms.tasks.Task;
+import com.google.android.gms.tasks.Tasks;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class st7 implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public abstract class st7 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f67583a;
+    public static final v54[] f70422a = new v54[0];
 
     /* renamed from: b */
-    public final /* synthetic */ qu7 f67584b;
+    public static final v54 f70423b;
 
     /* renamed from: c */
-    public final /* synthetic */ oz3 f67585c;
+    public static final v54 f70424c;
 
-    public /* synthetic */ st7(qu7 qu7Var, oz3 oz3Var, byte b) {
-        this.f67583a = b;
-        this.f67584b = qu7Var;
-        this.f67585c = oz3Var;
+    /* renamed from: d */
+    public static final hzf f70425d;
+
+    static {
+        v54 v54Var = new v54("vision.barcode", 1L);
+        v54 v54Var2 = new v54("vision.custom.ica", 1L);
+        v54 v54Var3 = new v54("vision.face", 1L);
+        v54 v54Var4 = new v54("vision.ica", 1L);
+        v54 v54Var5 = new v54("vision.ocr", 1L);
+        v54 v54Var6 = new v54("mlkit.langid", 1L);
+        f70423b = v54Var6;
+        v54 v54Var7 = new v54("mlkit.nlclassifier", 1L);
+        v54 v54Var8 = new v54("tflite_dynamite", 1L);
+        v54 v54Var9 = new v54("mlkit.barcode.ui", 1L);
+        v54 v54Var10 = new v54("mlkit.smartreply", 1L);
+        f70424c = new v54("mlkit.segmentation.subject", 1L);
+        C1431pq c1431pq = new C1431pq((byte) 18);
+        c1431pq.m23232B("barcode", v54Var);
+        c1431pq.m23232B("custom_ica", v54Var2);
+        c1431pq.m23232B("face", v54Var3);
+        c1431pq.m23232B("ica", v54Var4);
+        c1431pq.m23232B("ocr", v54Var5);
+        c1431pq.m23232B("langid", v54Var6);
+        c1431pq.m23232B("nlclassifier", v54Var7);
+        c1431pq.m23232B("tflite_dynamite", v54Var8);
+        c1431pq.m23232B("barcode_ui", v54Var9);
+        c1431pq.m23232B("smart_reply", v54Var10);
+        jxf jxfVar = (jxf) c1431pq.f59957d;
+        if (jxfVar != null) {
+            throw jxfVar.m13898a();
+        }
+        hzf m11288b = hzf.m11288b(c1431pq.f59955b, (Object[]) c1431pq.f59956c, c1431pq);
+        jxf jxfVar2 = (jxf) c1431pq.f59957d;
+        if (jxfVar2 != null) {
+            throw jxfVar2.m13898a();
+        }
+        f70425d = m11288b;
+        C1431pq c1431pq2 = new C1431pq((byte) 18);
+        c1431pq2.m23232B("com.google.android.gms.vision.barcode", v54Var);
+        c1431pq2.m23232B("com.google.android.gms.vision.custom.ica", v54Var2);
+        c1431pq2.m23232B("com.google.android.gms.vision.face", v54Var3);
+        c1431pq2.m23232B("com.google.android.gms.vision.ica", v54Var4);
+        c1431pq2.m23232B("com.google.android.gms.vision.ocr", v54Var5);
+        c1431pq2.m23232B("com.google.android.gms.mlkit.langid", v54Var6);
+        c1431pq2.m23232B("com.google.android.gms.mlkit.nlclassifier", v54Var7);
+        c1431pq2.m23232B("com.google.android.gms.tflite_dynamite", v54Var8);
+        c1431pq2.m23232B("com.google.android.gms.mlkit_smartreply", v54Var10);
+        jxf jxfVar3 = (jxf) c1431pq2.f59957d;
+        if (jxfVar3 != null) {
+            throw jxfVar3.m13898a();
+        }
+        hzf.m11288b(c1431pq2.f59955b, (Object[]) c1431pq2.f59956c, c1431pq2);
+        jxf jxfVar4 = (jxf) c1431pq2.f59957d;
+        if (jxfVar4 != null) {
+            throw jxfVar4.m13898a();
+        }
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f67583a;
-        final oz3 oz3Var = this.f67585c;
-        final qu7 qu7Var = this.f67584b;
-        switch (b) {
-            case 0:
-                qu7Var.m22939v0(oz3Var);
-                break;
-            default:
-                lu7 lu7Var = qu7Var.f61201r0;
-                bu7 bu7Var = qu7Var.f61196o1;
-                hh5 hh5Var = qu7Var.f61180g1;
-                LinearLayout linearLayout = new LinearLayout(qu7Var.getContext());
-                final byte b2 = 0;
-                linearLayout.setOrientation(0);
-                boolean z = oz3Var instanceof g07;
-                final byte b3 = 1;
-                if (!z) {
-                    TextView textView = new TextView(qu7Var.getContext());
-                    elb.m6694W(textView, gkb.f23161E8, hh5Var);
-                    textView.setGravity(16);
-                    textView.setLines(1);
-                    textView.setSingleLine();
-                    textView.setEllipsize(TextUtils.TruncateAt.END);
-                    textView.setTypeface(AbstractC1097nl.m16785o());
-                    textView.setPadding(AbstractC1097nl.m16645M(14.0f), 0, AbstractC1097nl.m16645M(14.0f), 0);
-                    textView.setTextSize(1, 14.0f);
-                    textView.setTag(0);
-                    textView.setText(s76.m24195M0(2131747347, "PaintDelete"));
-                    textView.setOnClickListener(new View.OnClickListener() { // from class: wt7
-                        @Override // android.view.View.OnClickListener
-                        public final void onClick(View view) {
-                            oz3 oz3Var2;
-                            byte b4 = b2;
-                            oz3 oz3Var3 = oz3Var;
-                            qu7 qu7Var2 = qu7Var;
-                            switch (b4) {
-                                case 0:
-                                    if (oz3Var3 instanceof om9) {
-                                        w7b w7bVar = ((k7b) qu7Var2).f36123e2.f20928d1;
-                                        if (w7bVar != null) {
-                                            w7bVar.m30290B();
-                                        }
-                                    } else {
-                                        qu7Var2.m22939v0(oz3Var3);
-                                    }
-                                    C1047m8 c1047m8 = qu7Var2.f61182h1;
-                                    if (c1047m8 != null && c1047m8.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 1:
-                                    try {
-                                        ((aib) oz3Var3).getEditText().onTextContextMenuItem(R.id.pasteAsPlainText);
-                                    } catch (Exception e) {
-                                        f84.m7252g(e);
-                                    }
-                                    C1047m8 c1047m82 = qu7Var2.f61182h1;
-                                    if (c1047m82 != null && c1047m82.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 2:
-                                    qu7Var2.m22941x0(oz3Var3, true);
-                                    qu7Var2.mo13792i0();
-                                    C1047m8 c1047m83 = qu7Var2.f61182h1;
-                                    if (c1047m83 != null && c1047m83.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 3:
-                                    qu7Var2.m22941x0(null, true);
-                                    qu7Var2.m22905F0((x96) oz3Var3, new r67(qu7Var2, oz3Var3, (byte) 5));
-                                    C1047m8 c1047m84 = qu7Var2.f61182h1;
-                                    if (c1047m84 != null && c1047m84.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 4:
-                                    qu7Var2.m22941x0(null, true);
-                                    qu7Var2.m22904E0((x26) oz3Var3);
-                                    C1047m8 c1047m85 = qu7Var2.f61182h1;
-                                    if (c1047m85 != null && c1047m85.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 5:
-                                    if (oz3Var3 instanceof f0b) {
-                                        ((f0b) oz3Var3).m7121r(true);
-                                    } else if (oz3Var3 instanceof x09) {
-                                        ((x09) oz3Var3).m30013r(true);
-                                    } else if (oz3Var3 instanceof om9) {
-                                        om9 om9Var = (om9) oz3Var3;
-                                        om9Var.f49556t0 = !om9Var.f49556t0;
-                                        om9Var.invalidate();
-                                    } else {
-                                        ((m78) oz3Var3).m15341r(true);
-                                    }
-                                    C1047m8 c1047m86 = qu7Var2.f61182h1;
-                                    if (c1047m86 != null && c1047m86.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 6:
-                                    oz3Var3.bringToFront();
-                                    C1047m8 c1047m87 = qu7Var2.f61182h1;
-                                    if (c1047m87 != null && c1047m87.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                default:
-                                    lu7 lu7Var2 = qu7Var2.f61201r0;
-                                    if (oz3Var3 != null) {
-                                        PointF m22910K0 = qu7Var2.m22910K0(oz3Var3);
-                                        if (oz3Var3 instanceof f0b) {
-                                            oz3 f0bVar = new f0b(qu7Var2.getContext(), (f0b) oz3Var3, m22910K0);
-                                            f0bVar.setDelegate(qu7Var2);
-                                            lu7Var2.addView(f0bVar);
-                                            qu7Var2.m22917W();
-                                            oz3Var2 = f0bVar;
-                                        } else if (oz3Var3 instanceof aib) {
-                                            aib aibVar = new aib(qu7Var2.getContext(), (aib) oz3Var3, m22910K0);
-                                            aibVar.setDelegate(qu7Var2);
-                                            aibVar.setMaxWidth(qu7Var2.f61202r1 - AbstractC1097nl.m16645M(32.0f));
-                                            lu7Var2.addView(aibVar, ame.m1236c(-2.0f, -2));
-                                            qu7Var2.m22917W();
-                                            oz3Var2 = aibVar;
-                                        }
-                                        qu7Var2.m22938u0(oz3Var2);
-                                        qu7Var2.m22941x0(null, true);
-                                        qu7Var2.m22915U(oz3Var2);
-                                    }
-                                    C1047m8 c1047m88 = qu7Var2.f61182h1;
-                                    if (c1047m88 != null && c1047m88.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                            }
-                        }
-                    });
-                    linearLayout.addView(textView, ame.m1248o(-2, 44));
-                }
-                final byte b4 = 3;
-                if (oz3Var instanceof aib) {
-                    TextView textView2 = new TextView(qu7Var.getContext());
-                    elb.m6694W(textView2, gkb.f23161E8, hh5Var);
-                    textView2.setGravity(16);
-                    textView2.setLines(1);
-                    textView2.setSingleLine();
-                    textView2.setEllipsize(TextUtils.TruncateAt.END);
-                    textView2.setTypeface(AbstractC1097nl.m16785o());
-                    textView2.setPadding(AbstractC1097nl.m16645M(14.0f), 0, AbstractC1097nl.m16645M(14.0f), 0);
-                    textView2.setTextSize(1, 14.0f);
-                    if ((!bu7Var.m28605c() || bu7Var.f77905d) && qu7Var.f61159X1 <= 0) {
-                        textView2.setTag(1);
-                        textView2.setText(s76.m24195M0(2131747345, null));
-                        final byte b5 = 2;
-                        textView2.setOnClickListener(new View.OnClickListener() { // from class: wt7
-                            @Override // android.view.View.OnClickListener
-                            public final void onClick(View view) {
-                                oz3 oz3Var2;
-                                byte b42 = b5;
-                                oz3 oz3Var3 = oz3Var;
-                                qu7 qu7Var2 = qu7Var;
-                                switch (b42) {
-                                    case 0:
-                                        if (oz3Var3 instanceof om9) {
-                                            w7b w7bVar = ((k7b) qu7Var2).f36123e2.f20928d1;
-                                            if (w7bVar != null) {
-                                                w7bVar.m30290B();
-                                            }
-                                        } else {
-                                            qu7Var2.m22939v0(oz3Var3);
-                                        }
-                                        C1047m8 c1047m8 = qu7Var2.f61182h1;
-                                        if (c1047m8 != null && c1047m8.isShowing()) {
-                                            qu7Var2.f61182h1.mo15361d(true);
-                                            break;
-                                        }
-                                        break;
-                                    case 1:
-                                        try {
-                                            ((aib) oz3Var3).getEditText().onTextContextMenuItem(R.id.pasteAsPlainText);
-                                        } catch (Exception e) {
-                                            f84.m7252g(e);
-                                        }
-                                        C1047m8 c1047m82 = qu7Var2.f61182h1;
-                                        if (c1047m82 != null && c1047m82.isShowing()) {
-                                            qu7Var2.f61182h1.mo15361d(true);
-                                            break;
-                                        }
-                                        break;
-                                    case 2:
-                                        qu7Var2.m22941x0(oz3Var3, true);
-                                        qu7Var2.mo13792i0();
-                                        C1047m8 c1047m83 = qu7Var2.f61182h1;
-                                        if (c1047m83 != null && c1047m83.isShowing()) {
-                                            qu7Var2.f61182h1.mo15361d(true);
-                                            break;
-                                        }
-                                        break;
-                                    case 3:
-                                        qu7Var2.m22941x0(null, true);
-                                        qu7Var2.m22905F0((x96) oz3Var3, new r67(qu7Var2, oz3Var3, (byte) 5));
-                                        C1047m8 c1047m84 = qu7Var2.f61182h1;
-                                        if (c1047m84 != null && c1047m84.isShowing()) {
-                                            qu7Var2.f61182h1.mo15361d(true);
-                                            break;
-                                        }
-                                        break;
-                                    case 4:
-                                        qu7Var2.m22941x0(null, true);
-                                        qu7Var2.m22904E0((x26) oz3Var3);
-                                        C1047m8 c1047m85 = qu7Var2.f61182h1;
-                                        if (c1047m85 != null && c1047m85.isShowing()) {
-                                            qu7Var2.f61182h1.mo15361d(true);
-                                            break;
-                                        }
-                                        break;
-                                    case 5:
-                                        if (oz3Var3 instanceof f0b) {
-                                            ((f0b) oz3Var3).m7121r(true);
-                                        } else if (oz3Var3 instanceof x09) {
-                                            ((x09) oz3Var3).m30013r(true);
-                                        } else if (oz3Var3 instanceof om9) {
-                                            om9 om9Var = (om9) oz3Var3;
-                                            om9Var.f49556t0 = !om9Var.f49556t0;
-                                            om9Var.invalidate();
-                                        } else {
-                                            ((m78) oz3Var3).m15341r(true);
-                                        }
-                                        C1047m8 c1047m86 = qu7Var2.f61182h1;
-                                        if (c1047m86 != null && c1047m86.isShowing()) {
-                                            qu7Var2.f61182h1.mo15361d(true);
-                                            break;
-                                        }
-                                        break;
-                                    case 6:
-                                        oz3Var3.bringToFront();
-                                        C1047m8 c1047m87 = qu7Var2.f61182h1;
-                                        if (c1047m87 != null && c1047m87.isShowing()) {
-                                            qu7Var2.f61182h1.mo15361d(true);
-                                            break;
-                                        }
-                                        break;
-                                    default:
-                                        lu7 lu7Var2 = qu7Var2.f61201r0;
-                                        if (oz3Var3 != null) {
-                                            PointF m22910K0 = qu7Var2.m22910K0(oz3Var3);
-                                            if (oz3Var3 instanceof f0b) {
-                                                oz3 f0bVar = new f0b(qu7Var2.getContext(), (f0b) oz3Var3, m22910K0);
-                                                f0bVar.setDelegate(qu7Var2);
-                                                lu7Var2.addView(f0bVar);
-                                                qu7Var2.m22917W();
-                                                oz3Var2 = f0bVar;
-                                            } else if (oz3Var3 instanceof aib) {
-                                                aib aibVar = new aib(qu7Var2.getContext(), (aib) oz3Var3, m22910K0);
-                                                aibVar.setDelegate(qu7Var2);
-                                                aibVar.setMaxWidth(qu7Var2.f61202r1 - AbstractC1097nl.m16645M(32.0f));
-                                                lu7Var2.addView(aibVar, ame.m1236c(-2.0f, -2));
-                                                qu7Var2.m22917W();
-                                                oz3Var2 = aibVar;
-                                            }
-                                            qu7Var2.m22938u0(oz3Var2);
-                                            qu7Var2.m22941x0(null, true);
-                                            qu7Var2.m22915U(oz3Var2);
-                                        }
-                                        C1047m8 c1047m88 = qu7Var2.f61182h1;
-                                        if (c1047m88 != null && c1047m88.isShowing()) {
-                                            qu7Var2.f61182h1.mo15361d(true);
-                                            break;
-                                        }
-                                        break;
-                                }
-                            }
-                        });
-                    } else {
-                        textView2.setTag(3);
-                        textView2.setText(s76.m24195M0(2131747110, null));
-                        textView2.setOnClickListener(new View.OnClickListener() { // from class: wt7
-                            @Override // android.view.View.OnClickListener
-                            public final void onClick(View view) {
-                                oz3 oz3Var2;
-                                byte b42 = b3;
-                                oz3 oz3Var3 = oz3Var;
-                                qu7 qu7Var2 = qu7Var;
-                                switch (b42) {
-                                    case 0:
-                                        if (oz3Var3 instanceof om9) {
-                                            w7b w7bVar = ((k7b) qu7Var2).f36123e2.f20928d1;
-                                            if (w7bVar != null) {
-                                                w7bVar.m30290B();
-                                            }
-                                        } else {
-                                            qu7Var2.m22939v0(oz3Var3);
-                                        }
-                                        C1047m8 c1047m8 = qu7Var2.f61182h1;
-                                        if (c1047m8 != null && c1047m8.isShowing()) {
-                                            qu7Var2.f61182h1.mo15361d(true);
-                                            break;
-                                        }
-                                        break;
-                                    case 1:
-                                        try {
-                                            ((aib) oz3Var3).getEditText().onTextContextMenuItem(R.id.pasteAsPlainText);
-                                        } catch (Exception e) {
-                                            f84.m7252g(e);
-                                        }
-                                        C1047m8 c1047m82 = qu7Var2.f61182h1;
-                                        if (c1047m82 != null && c1047m82.isShowing()) {
-                                            qu7Var2.f61182h1.mo15361d(true);
-                                            break;
-                                        }
-                                        break;
-                                    case 2:
-                                        qu7Var2.m22941x0(oz3Var3, true);
-                                        qu7Var2.mo13792i0();
-                                        C1047m8 c1047m83 = qu7Var2.f61182h1;
-                                        if (c1047m83 != null && c1047m83.isShowing()) {
-                                            qu7Var2.f61182h1.mo15361d(true);
-                                            break;
-                                        }
-                                        break;
-                                    case 3:
-                                        qu7Var2.m22941x0(null, true);
-                                        qu7Var2.m22905F0((x96) oz3Var3, new r67(qu7Var2, oz3Var3, (byte) 5));
-                                        C1047m8 c1047m84 = qu7Var2.f61182h1;
-                                        if (c1047m84 != null && c1047m84.isShowing()) {
-                                            qu7Var2.f61182h1.mo15361d(true);
-                                            break;
-                                        }
-                                        break;
-                                    case 4:
-                                        qu7Var2.m22941x0(null, true);
-                                        qu7Var2.m22904E0((x26) oz3Var3);
-                                        C1047m8 c1047m85 = qu7Var2.f61182h1;
-                                        if (c1047m85 != null && c1047m85.isShowing()) {
-                                            qu7Var2.f61182h1.mo15361d(true);
-                                            break;
-                                        }
-                                        break;
-                                    case 5:
-                                        if (oz3Var3 instanceof f0b) {
-                                            ((f0b) oz3Var3).m7121r(true);
-                                        } else if (oz3Var3 instanceof x09) {
-                                            ((x09) oz3Var3).m30013r(true);
-                                        } else if (oz3Var3 instanceof om9) {
-                                            om9 om9Var = (om9) oz3Var3;
-                                            om9Var.f49556t0 = !om9Var.f49556t0;
-                                            om9Var.invalidate();
-                                        } else {
-                                            ((m78) oz3Var3).m15341r(true);
-                                        }
-                                        C1047m8 c1047m86 = qu7Var2.f61182h1;
-                                        if (c1047m86 != null && c1047m86.isShowing()) {
-                                            qu7Var2.f61182h1.mo15361d(true);
-                                            break;
-                                        }
-                                        break;
-                                    case 6:
-                                        oz3Var3.bringToFront();
-                                        C1047m8 c1047m87 = qu7Var2.f61182h1;
-                                        if (c1047m87 != null && c1047m87.isShowing()) {
-                                            qu7Var2.f61182h1.mo15361d(true);
-                                            break;
-                                        }
-                                        break;
-                                    default:
-                                        lu7 lu7Var2 = qu7Var2.f61201r0;
-                                        if (oz3Var3 != null) {
-                                            PointF m22910K0 = qu7Var2.m22910K0(oz3Var3);
-                                            if (oz3Var3 instanceof f0b) {
-                                                oz3 f0bVar = new f0b(qu7Var2.getContext(), (f0b) oz3Var3, m22910K0);
-                                                f0bVar.setDelegate(qu7Var2);
-                                                lu7Var2.addView(f0bVar);
-                                                qu7Var2.m22917W();
-                                                oz3Var2 = f0bVar;
-                                            } else if (oz3Var3 instanceof aib) {
-                                                aib aibVar = new aib(qu7Var2.getContext(), (aib) oz3Var3, m22910K0);
-                                                aibVar.setDelegate(qu7Var2);
-                                                aibVar.setMaxWidth(qu7Var2.f61202r1 - AbstractC1097nl.m16645M(32.0f));
-                                                lu7Var2.addView(aibVar, ame.m1236c(-2.0f, -2));
-                                                qu7Var2.m22917W();
-                                                oz3Var2 = aibVar;
-                                            }
-                                            qu7Var2.m22938u0(oz3Var2);
-                                            qu7Var2.m22941x0(null, true);
-                                            qu7Var2.m22915U(oz3Var2);
-                                        }
-                                        C1047m8 c1047m88 = qu7Var2.f61182h1;
-                                        if (c1047m88 != null && c1047m88.isShowing()) {
-                                            qu7Var2.f61182h1.mo15361d(true);
-                                            break;
-                                        }
-                                        break;
-                                }
-                            }
-                        });
-                    }
-                    linearLayout.addView(textView2, ame.m1248o(-2, 44));
-                } else if (oz3Var instanceof x96) {
-                    TextView m22918X = qu7Var.m22918X(1, s76.m24195M0(2131747345, null));
-                    m22918X.setOnClickListener(new View.OnClickListener() { // from class: wt7
-                        @Override // android.view.View.OnClickListener
-                        public final void onClick(View view) {
-                            oz3 oz3Var2;
-                            byte b42 = b4;
-                            oz3 oz3Var3 = oz3Var;
-                            qu7 qu7Var2 = qu7Var;
-                            switch (b42) {
-                                case 0:
-                                    if (oz3Var3 instanceof om9) {
-                                        w7b w7bVar = ((k7b) qu7Var2).f36123e2.f20928d1;
-                                        if (w7bVar != null) {
-                                            w7bVar.m30290B();
-                                        }
-                                    } else {
-                                        qu7Var2.m22939v0(oz3Var3);
-                                    }
-                                    C1047m8 c1047m8 = qu7Var2.f61182h1;
-                                    if (c1047m8 != null && c1047m8.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 1:
-                                    try {
-                                        ((aib) oz3Var3).getEditText().onTextContextMenuItem(R.id.pasteAsPlainText);
-                                    } catch (Exception e) {
-                                        f84.m7252g(e);
-                                    }
-                                    C1047m8 c1047m82 = qu7Var2.f61182h1;
-                                    if (c1047m82 != null && c1047m82.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 2:
-                                    qu7Var2.m22941x0(oz3Var3, true);
-                                    qu7Var2.mo13792i0();
-                                    C1047m8 c1047m83 = qu7Var2.f61182h1;
-                                    if (c1047m83 != null && c1047m83.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 3:
-                                    qu7Var2.m22941x0(null, true);
-                                    qu7Var2.m22905F0((x96) oz3Var3, new r67(qu7Var2, oz3Var3, (byte) 5));
-                                    C1047m8 c1047m84 = qu7Var2.f61182h1;
-                                    if (c1047m84 != null && c1047m84.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 4:
-                                    qu7Var2.m22941x0(null, true);
-                                    qu7Var2.m22904E0((x26) oz3Var3);
-                                    C1047m8 c1047m85 = qu7Var2.f61182h1;
-                                    if (c1047m85 != null && c1047m85.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 5:
-                                    if (oz3Var3 instanceof f0b) {
-                                        ((f0b) oz3Var3).m7121r(true);
-                                    } else if (oz3Var3 instanceof x09) {
-                                        ((x09) oz3Var3).m30013r(true);
-                                    } else if (oz3Var3 instanceof om9) {
-                                        om9 om9Var = (om9) oz3Var3;
-                                        om9Var.f49556t0 = !om9Var.f49556t0;
-                                        om9Var.invalidate();
-                                    } else {
-                                        ((m78) oz3Var3).m15341r(true);
-                                    }
-                                    C1047m8 c1047m86 = qu7Var2.f61182h1;
-                                    if (c1047m86 != null && c1047m86.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 6:
-                                    oz3Var3.bringToFront();
-                                    C1047m8 c1047m87 = qu7Var2.f61182h1;
-                                    if (c1047m87 != null && c1047m87.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                default:
-                                    lu7 lu7Var2 = qu7Var2.f61201r0;
-                                    if (oz3Var3 != null) {
-                                        PointF m22910K0 = qu7Var2.m22910K0(oz3Var3);
-                                        if (oz3Var3 instanceof f0b) {
-                                            oz3 f0bVar = new f0b(qu7Var2.getContext(), (f0b) oz3Var3, m22910K0);
-                                            f0bVar.setDelegate(qu7Var2);
-                                            lu7Var2.addView(f0bVar);
-                                            qu7Var2.m22917W();
-                                            oz3Var2 = f0bVar;
-                                        } else if (oz3Var3 instanceof aib) {
-                                            aib aibVar = new aib(qu7Var2.getContext(), (aib) oz3Var3, m22910K0);
-                                            aibVar.setDelegate(qu7Var2);
-                                            aibVar.setMaxWidth(qu7Var2.f61202r1 - AbstractC1097nl.m16645M(32.0f));
-                                            lu7Var2.addView(aibVar, ame.m1236c(-2.0f, -2));
-                                            qu7Var2.m22917W();
-                                            oz3Var2 = aibVar;
-                                        }
-                                        qu7Var2.m22938u0(oz3Var2);
-                                        qu7Var2.m22941x0(null, true);
-                                        qu7Var2.m22915U(oz3Var2);
-                                    }
-                                    C1047m8 c1047m88 = qu7Var2.f61182h1;
-                                    if (c1047m88 != null && c1047m88.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                            }
-                        }
-                    });
-                    linearLayout.addView(m22918X, ame.m1248o(-2, 44));
-                } else if (oz3Var instanceof x26) {
-                    TextView m22918X2 = qu7Var.m22918X(1, s76.m24195M0(2131747345, null));
-                    final byte b6 = 4;
-                    m22918X2.setOnClickListener(new View.OnClickListener() { // from class: wt7
-                        @Override // android.view.View.OnClickListener
-                        public final void onClick(View view) {
-                            oz3 oz3Var2;
-                            byte b42 = b6;
-                            oz3 oz3Var3 = oz3Var;
-                            qu7 qu7Var2 = qu7Var;
-                            switch (b42) {
-                                case 0:
-                                    if (oz3Var3 instanceof om9) {
-                                        w7b w7bVar = ((k7b) qu7Var2).f36123e2.f20928d1;
-                                        if (w7bVar != null) {
-                                            w7bVar.m30290B();
-                                        }
-                                    } else {
-                                        qu7Var2.m22939v0(oz3Var3);
-                                    }
-                                    C1047m8 c1047m8 = qu7Var2.f61182h1;
-                                    if (c1047m8 != null && c1047m8.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 1:
-                                    try {
-                                        ((aib) oz3Var3).getEditText().onTextContextMenuItem(R.id.pasteAsPlainText);
-                                    } catch (Exception e) {
-                                        f84.m7252g(e);
-                                    }
-                                    C1047m8 c1047m82 = qu7Var2.f61182h1;
-                                    if (c1047m82 != null && c1047m82.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 2:
-                                    qu7Var2.m22941x0(oz3Var3, true);
-                                    qu7Var2.mo13792i0();
-                                    C1047m8 c1047m83 = qu7Var2.f61182h1;
-                                    if (c1047m83 != null && c1047m83.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 3:
-                                    qu7Var2.m22941x0(null, true);
-                                    qu7Var2.m22905F0((x96) oz3Var3, new r67(qu7Var2, oz3Var3, (byte) 5));
-                                    C1047m8 c1047m84 = qu7Var2.f61182h1;
-                                    if (c1047m84 != null && c1047m84.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 4:
-                                    qu7Var2.m22941x0(null, true);
-                                    qu7Var2.m22904E0((x26) oz3Var3);
-                                    C1047m8 c1047m85 = qu7Var2.f61182h1;
-                                    if (c1047m85 != null && c1047m85.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 5:
-                                    if (oz3Var3 instanceof f0b) {
-                                        ((f0b) oz3Var3).m7121r(true);
-                                    } else if (oz3Var3 instanceof x09) {
-                                        ((x09) oz3Var3).m30013r(true);
-                                    } else if (oz3Var3 instanceof om9) {
-                                        om9 om9Var = (om9) oz3Var3;
-                                        om9Var.f49556t0 = !om9Var.f49556t0;
-                                        om9Var.invalidate();
-                                    } else {
-                                        ((m78) oz3Var3).m15341r(true);
-                                    }
-                                    C1047m8 c1047m86 = qu7Var2.f61182h1;
-                                    if (c1047m86 != null && c1047m86.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 6:
-                                    oz3Var3.bringToFront();
-                                    C1047m8 c1047m87 = qu7Var2.f61182h1;
-                                    if (c1047m87 != null && c1047m87.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                default:
-                                    lu7 lu7Var2 = qu7Var2.f61201r0;
-                                    if (oz3Var3 != null) {
-                                        PointF m22910K0 = qu7Var2.m22910K0(oz3Var3);
-                                        if (oz3Var3 instanceof f0b) {
-                                            oz3 f0bVar = new f0b(qu7Var2.getContext(), (f0b) oz3Var3, m22910K0);
-                                            f0bVar.setDelegate(qu7Var2);
-                                            lu7Var2.addView(f0bVar);
-                                            qu7Var2.m22917W();
-                                            oz3Var2 = f0bVar;
-                                        } else if (oz3Var3 instanceof aib) {
-                                            aib aibVar = new aib(qu7Var2.getContext(), (aib) oz3Var3, m22910K0);
-                                            aibVar.setDelegate(qu7Var2);
-                                            aibVar.setMaxWidth(qu7Var2.f61202r1 - AbstractC1097nl.m16645M(32.0f));
-                                            lu7Var2.addView(aibVar, ame.m1236c(-2.0f, -2));
-                                            qu7Var2.m22917W();
-                                            oz3Var2 = aibVar;
-                                        }
-                                        qu7Var2.m22938u0(oz3Var2);
-                                        qu7Var2.m22941x0(null, true);
-                                        qu7Var2.m22915U(oz3Var2);
-                                    }
-                                    C1047m8 c1047m88 = qu7Var2.f61182h1;
-                                    if (c1047m88 != null && c1047m88.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                            }
-                        }
-                    });
-                    linearLayout.addView(m22918X2, ame.m1248o(-2, 44));
-                }
-                if ((oz3Var instanceof f0b) || (oz3Var instanceof om9) || (oz3Var instanceof m78) || (oz3Var instanceof x09)) {
-                    TextView m22918X3 = qu7Var.m22918X(4, s76.m24195M0(2131750643, null));
-                    final byte b7 = 5;
-                    m22918X3.setOnClickListener(new View.OnClickListener() { // from class: wt7
-                        @Override // android.view.View.OnClickListener
-                        public final void onClick(View view) {
-                            oz3 oz3Var2;
-                            byte b42 = b7;
-                            oz3 oz3Var3 = oz3Var;
-                            qu7 qu7Var2 = qu7Var;
-                            switch (b42) {
-                                case 0:
-                                    if (oz3Var3 instanceof om9) {
-                                        w7b w7bVar = ((k7b) qu7Var2).f36123e2.f20928d1;
-                                        if (w7bVar != null) {
-                                            w7bVar.m30290B();
-                                        }
-                                    } else {
-                                        qu7Var2.m22939v0(oz3Var3);
-                                    }
-                                    C1047m8 c1047m8 = qu7Var2.f61182h1;
-                                    if (c1047m8 != null && c1047m8.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 1:
-                                    try {
-                                        ((aib) oz3Var3).getEditText().onTextContextMenuItem(R.id.pasteAsPlainText);
-                                    } catch (Exception e) {
-                                        f84.m7252g(e);
-                                    }
-                                    C1047m8 c1047m82 = qu7Var2.f61182h1;
-                                    if (c1047m82 != null && c1047m82.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 2:
-                                    qu7Var2.m22941x0(oz3Var3, true);
-                                    qu7Var2.mo13792i0();
-                                    C1047m8 c1047m83 = qu7Var2.f61182h1;
-                                    if (c1047m83 != null && c1047m83.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 3:
-                                    qu7Var2.m22941x0(null, true);
-                                    qu7Var2.m22905F0((x96) oz3Var3, new r67(qu7Var2, oz3Var3, (byte) 5));
-                                    C1047m8 c1047m84 = qu7Var2.f61182h1;
-                                    if (c1047m84 != null && c1047m84.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 4:
-                                    qu7Var2.m22941x0(null, true);
-                                    qu7Var2.m22904E0((x26) oz3Var3);
-                                    C1047m8 c1047m85 = qu7Var2.f61182h1;
-                                    if (c1047m85 != null && c1047m85.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 5:
-                                    if (oz3Var3 instanceof f0b) {
-                                        ((f0b) oz3Var3).m7121r(true);
-                                    } else if (oz3Var3 instanceof x09) {
-                                        ((x09) oz3Var3).m30013r(true);
-                                    } else if (oz3Var3 instanceof om9) {
-                                        om9 om9Var = (om9) oz3Var3;
-                                        om9Var.f49556t0 = !om9Var.f49556t0;
-                                        om9Var.invalidate();
-                                    } else {
-                                        ((m78) oz3Var3).m15341r(true);
-                                    }
-                                    C1047m8 c1047m86 = qu7Var2.f61182h1;
-                                    if (c1047m86 != null && c1047m86.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 6:
-                                    oz3Var3.bringToFront();
-                                    C1047m8 c1047m87 = qu7Var2.f61182h1;
-                                    if (c1047m87 != null && c1047m87.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                default:
-                                    lu7 lu7Var2 = qu7Var2.f61201r0;
-                                    if (oz3Var3 != null) {
-                                        PointF m22910K0 = qu7Var2.m22910K0(oz3Var3);
-                                        if (oz3Var3 instanceof f0b) {
-                                            oz3 f0bVar = new f0b(qu7Var2.getContext(), (f0b) oz3Var3, m22910K0);
-                                            f0bVar.setDelegate(qu7Var2);
-                                            lu7Var2.addView(f0bVar);
-                                            qu7Var2.m22917W();
-                                            oz3Var2 = f0bVar;
-                                        } else if (oz3Var3 instanceof aib) {
-                                            aib aibVar = new aib(qu7Var2.getContext(), (aib) oz3Var3, m22910K0);
-                                            aibVar.setDelegate(qu7Var2);
-                                            aibVar.setMaxWidth(qu7Var2.f61202r1 - AbstractC1097nl.m16645M(32.0f));
-                                            lu7Var2.addView(aibVar, ame.m1236c(-2.0f, -2));
-                                            qu7Var2.m22917W();
-                                            oz3Var2 = aibVar;
-                                        }
-                                        qu7Var2.m22938u0(oz3Var2);
-                                        qu7Var2.m22941x0(null, true);
-                                        qu7Var2.m22915U(oz3Var2);
-                                    }
-                                    C1047m8 c1047m88 = qu7Var2.f61182h1;
-                                    if (c1047m88 != null && c1047m88.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                            }
-                        }
-                    });
-                    linearLayout.addView(m22918X3, ame.m1248o(-2, 44));
-                }
-                boolean z2 = oz3Var instanceof m78;
-                if (lu7Var.indexOfChild(oz3Var) != lu7Var.getChildCount() - 1 && !(oz3Var instanceof x09)) {
-                    TextView textView3 = new TextView(qu7Var.getContext());
-                    elb.m6694W(textView3, gkb.f23161E8, hh5Var);
-                    textView3.setLines(1);
-                    textView3.setSingleLine();
-                    textView3.setEllipsize(TextUtils.TruncateAt.END);
-                    textView3.setGravity(16);
-                    textView3.setTypeface(AbstractC1097nl.m16785o());
-                    textView3.setPadding(AbstractC1097nl.m16645M(14.0f), 0, AbstractC1097nl.m16645M(14.0f), 0);
-                    textView3.setTextSize(1, 14.0f);
-                    textView3.setTag(2);
-                    textView3.setText(s76.m24195M0(2131747350, null));
-                    final byte b8 = 6;
-                    textView3.setOnClickListener(new View.OnClickListener() { // from class: wt7
-                        @Override // android.view.View.OnClickListener
-                        public final void onClick(View view) {
-                            oz3 oz3Var2;
-                            byte b42 = b8;
-                            oz3 oz3Var3 = oz3Var;
-                            qu7 qu7Var2 = qu7Var;
-                            switch (b42) {
-                                case 0:
-                                    if (oz3Var3 instanceof om9) {
-                                        w7b w7bVar = ((k7b) qu7Var2).f36123e2.f20928d1;
-                                        if (w7bVar != null) {
-                                            w7bVar.m30290B();
-                                        }
-                                    } else {
-                                        qu7Var2.m22939v0(oz3Var3);
-                                    }
-                                    C1047m8 c1047m8 = qu7Var2.f61182h1;
-                                    if (c1047m8 != null && c1047m8.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 1:
-                                    try {
-                                        ((aib) oz3Var3).getEditText().onTextContextMenuItem(R.id.pasteAsPlainText);
-                                    } catch (Exception e) {
-                                        f84.m7252g(e);
-                                    }
-                                    C1047m8 c1047m82 = qu7Var2.f61182h1;
-                                    if (c1047m82 != null && c1047m82.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 2:
-                                    qu7Var2.m22941x0(oz3Var3, true);
-                                    qu7Var2.mo13792i0();
-                                    C1047m8 c1047m83 = qu7Var2.f61182h1;
-                                    if (c1047m83 != null && c1047m83.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 3:
-                                    qu7Var2.m22941x0(null, true);
-                                    qu7Var2.m22905F0((x96) oz3Var3, new r67(qu7Var2, oz3Var3, (byte) 5));
-                                    C1047m8 c1047m84 = qu7Var2.f61182h1;
-                                    if (c1047m84 != null && c1047m84.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 4:
-                                    qu7Var2.m22941x0(null, true);
-                                    qu7Var2.m22904E0((x26) oz3Var3);
-                                    C1047m8 c1047m85 = qu7Var2.f61182h1;
-                                    if (c1047m85 != null && c1047m85.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 5:
-                                    if (oz3Var3 instanceof f0b) {
-                                        ((f0b) oz3Var3).m7121r(true);
-                                    } else if (oz3Var3 instanceof x09) {
-                                        ((x09) oz3Var3).m30013r(true);
-                                    } else if (oz3Var3 instanceof om9) {
-                                        om9 om9Var = (om9) oz3Var3;
-                                        om9Var.f49556t0 = !om9Var.f49556t0;
-                                        om9Var.invalidate();
-                                    } else {
-                                        ((m78) oz3Var3).m15341r(true);
-                                    }
-                                    C1047m8 c1047m86 = qu7Var2.f61182h1;
-                                    if (c1047m86 != null && c1047m86.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 6:
-                                    oz3Var3.bringToFront();
-                                    C1047m8 c1047m87 = qu7Var2.f61182h1;
-                                    if (c1047m87 != null && c1047m87.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                default:
-                                    lu7 lu7Var2 = qu7Var2.f61201r0;
-                                    if (oz3Var3 != null) {
-                                        PointF m22910K0 = qu7Var2.m22910K0(oz3Var3);
-                                        if (oz3Var3 instanceof f0b) {
-                                            oz3 f0bVar = new f0b(qu7Var2.getContext(), (f0b) oz3Var3, m22910K0);
-                                            f0bVar.setDelegate(qu7Var2);
-                                            lu7Var2.addView(f0bVar);
-                                            qu7Var2.m22917W();
-                                            oz3Var2 = f0bVar;
-                                        } else if (oz3Var3 instanceof aib) {
-                                            aib aibVar = new aib(qu7Var2.getContext(), (aib) oz3Var3, m22910K0);
-                                            aibVar.setDelegate(qu7Var2);
-                                            aibVar.setMaxWidth(qu7Var2.f61202r1 - AbstractC1097nl.m16645M(32.0f));
-                                            lu7Var2.addView(aibVar, ame.m1236c(-2.0f, -2));
-                                            qu7Var2.m22917W();
-                                            oz3Var2 = aibVar;
-                                        }
-                                        qu7Var2.m22938u0(oz3Var2);
-                                        qu7Var2.m22941x0(null, true);
-                                        qu7Var2.m22915U(oz3Var2);
-                                    }
-                                    C1047m8 c1047m88 = qu7Var2.f61182h1;
-                                    if (c1047m88 != null && c1047m88.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                            }
-                        }
-                    });
-                    linearLayout.addView(textView3, ame.m1248o(-2, 44));
-                } else if (!(oz3Var instanceof j91) && !z2 && !z && !(oz3Var instanceof om9) && !(oz3Var instanceof x96) && !(oz3Var instanceof stc) && !(oz3Var instanceof x26) && !(oz3Var instanceof x09)) {
-                    TextView textView4 = new TextView(qu7Var.getContext());
-                    elb.m6694W(textView4, gkb.f23161E8, hh5Var);
-                    textView4.setLines(1);
-                    textView4.setSingleLine();
-                    textView4.setEllipsize(TextUtils.TruncateAt.END);
-                    textView4.setGravity(16);
-                    textView4.setTypeface(AbstractC1097nl.m16785o());
-                    textView4.setPadding(AbstractC1097nl.m16645M(14.0f), 0, AbstractC1097nl.m16645M(14.0f), 0);
-                    textView4.setTextSize(1, 14.0f);
-                    textView4.setTag(2);
-                    textView4.setText(s76.m24195M0(2131747346, "PaintDuplicate"));
-                    final byte b9 = 7;
-                    textView4.setOnClickListener(new View.OnClickListener() { // from class: wt7
-                        @Override // android.view.View.OnClickListener
-                        public final void onClick(View view) {
-                            oz3 oz3Var2;
-                            byte b42 = b9;
-                            oz3 oz3Var3 = oz3Var;
-                            qu7 qu7Var2 = qu7Var;
-                            switch (b42) {
-                                case 0:
-                                    if (oz3Var3 instanceof om9) {
-                                        w7b w7bVar = ((k7b) qu7Var2).f36123e2.f20928d1;
-                                        if (w7bVar != null) {
-                                            w7bVar.m30290B();
-                                        }
-                                    } else {
-                                        qu7Var2.m22939v0(oz3Var3);
-                                    }
-                                    C1047m8 c1047m8 = qu7Var2.f61182h1;
-                                    if (c1047m8 != null && c1047m8.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 1:
-                                    try {
-                                        ((aib) oz3Var3).getEditText().onTextContextMenuItem(R.id.pasteAsPlainText);
-                                    } catch (Exception e) {
-                                        f84.m7252g(e);
-                                    }
-                                    C1047m8 c1047m82 = qu7Var2.f61182h1;
-                                    if (c1047m82 != null && c1047m82.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 2:
-                                    qu7Var2.m22941x0(oz3Var3, true);
-                                    qu7Var2.mo13792i0();
-                                    C1047m8 c1047m83 = qu7Var2.f61182h1;
-                                    if (c1047m83 != null && c1047m83.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 3:
-                                    qu7Var2.m22941x0(null, true);
-                                    qu7Var2.m22905F0((x96) oz3Var3, new r67(qu7Var2, oz3Var3, (byte) 5));
-                                    C1047m8 c1047m84 = qu7Var2.f61182h1;
-                                    if (c1047m84 != null && c1047m84.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 4:
-                                    qu7Var2.m22941x0(null, true);
-                                    qu7Var2.m22904E0((x26) oz3Var3);
-                                    C1047m8 c1047m85 = qu7Var2.f61182h1;
-                                    if (c1047m85 != null && c1047m85.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 5:
-                                    if (oz3Var3 instanceof f0b) {
-                                        ((f0b) oz3Var3).m7121r(true);
-                                    } else if (oz3Var3 instanceof x09) {
-                                        ((x09) oz3Var3).m30013r(true);
-                                    } else if (oz3Var3 instanceof om9) {
-                                        om9 om9Var = (om9) oz3Var3;
-                                        om9Var.f49556t0 = !om9Var.f49556t0;
-                                        om9Var.invalidate();
-                                    } else {
-                                        ((m78) oz3Var3).m15341r(true);
-                                    }
-                                    C1047m8 c1047m86 = qu7Var2.f61182h1;
-                                    if (c1047m86 != null && c1047m86.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                case 6:
-                                    oz3Var3.bringToFront();
-                                    C1047m8 c1047m87 = qu7Var2.f61182h1;
-                                    if (c1047m87 != null && c1047m87.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                                default:
-                                    lu7 lu7Var2 = qu7Var2.f61201r0;
-                                    if (oz3Var3 != null) {
-                                        PointF m22910K0 = qu7Var2.m22910K0(oz3Var3);
-                                        if (oz3Var3 instanceof f0b) {
-                                            oz3 f0bVar = new f0b(qu7Var2.getContext(), (f0b) oz3Var3, m22910K0);
-                                            f0bVar.setDelegate(qu7Var2);
-                                            lu7Var2.addView(f0bVar);
-                                            qu7Var2.m22917W();
-                                            oz3Var2 = f0bVar;
-                                        } else if (oz3Var3 instanceof aib) {
-                                            aib aibVar = new aib(qu7Var2.getContext(), (aib) oz3Var3, m22910K0);
-                                            aibVar.setDelegate(qu7Var2);
-                                            aibVar.setMaxWidth(qu7Var2.f61202r1 - AbstractC1097nl.m16645M(32.0f));
-                                            lu7Var2.addView(aibVar, ame.m1236c(-2.0f, -2));
-                                            qu7Var2.m22917W();
-                                            oz3Var2 = aibVar;
-                                        }
-                                        qu7Var2.m22938u0(oz3Var2);
-                                        qu7Var2.m22941x0(null, true);
-                                        qu7Var2.m22915U(oz3Var2);
-                                    }
-                                    C1047m8 c1047m88 = qu7Var2.f61182h1;
-                                    if (c1047m88 != null && c1047m88.isShowing()) {
-                                        qu7Var2.f61182h1.mo15361d(true);
-                                        break;
-                                    }
-                                    break;
-                            }
-                        }
-                    });
-                    linearLayout.addView(textView4, ame.m1248o(-2, 44));
-                }
-                int i = 0;
-                while (i < linearLayout.getChildCount()) {
-                    View childAt = linearLayout.getChildAt(i);
-                    int i2 = gkb.f23861i6;
-                    int m9653w0 = gkb.m9653w0(i2, hh5Var);
-                    int i3 = 8;
-                    int i4 = i == 0 ? 8 : 0;
-                    int i5 = i == linearLayout.getChildCount() - 1 ? 8 : 0;
-                    int i6 = i == linearLayout.getChildCount() - 1 ? 8 : 0;
-                    if (i != 0) {
-                        i3 = 0;
-                    }
-                    elb.m6688Q(childAt, gkb.m9587a0(m9653w0, i4, i5, i6, i3), null, elb.m6683L(i2), hh5Var);
-                    i++;
-                }
-                qu7Var.f61184i1.addView(linearLayout);
-                LinearLayout.LayoutParams layoutParams = (LinearLayout.LayoutParams) linearLayout.getLayoutParams();
-                layoutParams.width = -2;
-                layoutParams.height = -2;
-                linearLayout.setLayoutParams(layoutParams);
-                break;
+    /* renamed from: a */
+    public static void m27327a(Context context) {
+        rwf rwfVar = fxf.f19602n;
+        Object[] objArr = {"ica"};
+        rph.m26285a(1, objArr);
+        pyf pyfVar = new pyf(1, objArr);
+        d05.f10327b.getClass();
+        if (w05.m30672a(context) < 221500000) {
+            Intent intent = new Intent();
+            intent.setClassName("com.google.android.gms", "com.google.android.gms.vision.DependencyBroadcastReceiverProxy");
+            intent.setAction("com.google.android.gms.vision.DEPENDENCY");
+            intent.putExtra("com.google.android.gms.vision.DEPENDENCIES", TextUtils.join(",", pyfVar));
+            intent.putExtra("requester_app_package", context.getApplicationInfo().packageName);
+            context.sendBroadcast(intent);
+            return;
         }
+        int i = pyfVar.f61440s;
+        v54[] v54VarArr = new v54[i];
+        for (int i2 = 0; i2 < i; i2++) {
+            v54 v54Var = (v54) f70425d.get(pyfVar.get(i2));
+            chh.m3697h(v54Var);
+            v54VarArr[i2] = v54Var;
+        }
+        m27328b(context, v54VarArr);
+    }
+
+    /* renamed from: b */
+    public static void m27328b(Context context, v54[] v54VarArr) {
+        Task m1813e;
+        ArrayList arrayList = new ArrayList();
+        boolean z = false;
+        arrayList.add(new luh(v54VarArr, (byte) 0));
+        chh.m3690a("APIs must not be empty.", !arrayList.isEmpty());
+        k84 k84Var = new k84(context, k84.f36446p, InterfaceC0217cp.f9540g, a05.f26c);
+        C0990kp m14715b = C0990kp.m14715b(arrayList, true);
+        if (m14715b.f38344a.isEmpty()) {
+            m1813e = Tasks.forResult(new re7(0, false));
+        } else {
+            u3e m29760b = v3e.m29760b();
+            m29760b.f74268c = new v54[]{h4g.f25799a};
+            m29760b.f74267b = true;
+            m29760b.f74269d = (char) 27304;
+            m29760b.f74266a = new t9b(k84Var, m14715b, z, (byte) 10);
+            m1813e = k84Var.m1813e(0, m29760b.m28599a());
+        }
+        m1813e.addOnFailureListener(new l7g());
     }
 }

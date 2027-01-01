@@ -1,166 +1,101 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Rect;
-import android.view.MotionEvent;
-import android.view.View;
-import android.view.ViewParent;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class wkb extends h49 {
+public class wkb extends ukb {
+    public static final int constructor = 1553807106;
+    public fgb bot_verification;
+    public boolean broadcast;
+    public int flags;
+    public boolean isPublic;
 
-    /* renamed from: g3 */
-    public final /* synthetic */ byte f80765g3;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ wkb(Context context) {
-        super(context);
-        this.f80765g3 = (byte) 12;
+    @Override // org.telegram.tgnet.TLObject
+    public String getName() {
+        return "chatInvite";
     }
 
-    @Override // p000.h49
-    /* renamed from: b1 */
-    public final Integer mo3354b1(int i) {
-        switch (this.f80765g3) {
-            case 1:
-                return 0;
-            case 2:
-                return 0;
-            case 5:
-                return 0;
-            case 8:
-                return 0;
-            case 13:
-                return 0;
-            default:
-                return super.mo3354b1(i);
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.channel = TLObject.hasFlag(readInt32, 1);
+        this.broadcast = TLObject.hasFlag(this.flags, 2);
+        this.isPublic = TLObject.hasFlag(this.flags, 4);
+        this.megagroup = TLObject.hasFlag(this.flags, 8);
+        this.request_needed = TLObject.hasFlag(this.flags, 64);
+        this.verified = TLObject.hasFlag(this.flags, 128);
+        this.scam = TLObject.hasFlag(this.flags, 256);
+        this.fake = TLObject.hasFlag(this.flags, 512);
+        this.can_refulfill_subscription = TLObject.hasFlag(this.flags, 2048);
+        this.title = inputSerializedData.readString(z);
+        if (TLObject.hasFlag(this.flags, 32)) {
+            this.about = inputSerializedData.readString(z);
+        }
+        this.photo = TLRPC.Photo.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.participants_count = inputSerializedData.readInt32(z);
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.participants = Vector.deserialize(inputSerializedData, new wod((byte) 17), z);
+        }
+        this.color = inputSerializedData.readInt32(z);
+        if (TLObject.hasFlag(this.flags, 1024)) {
+            this.subscription_pricing = kfc.m14413a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_12)) {
+            this.subscription_form_id = inputSerializedData.readInt64(z);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
+            this.bot_verification = fgb.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
         }
     }
 
-    @Override // p000.h49, androidx.recyclerview.widget.RecyclerView, android.view.ViewGroup
-    public final boolean onInterceptTouchEvent(MotionEvent motionEvent) {
-        switch (this.f80765g3) {
-            case 0:
-                if (getParent() != null && getParent().getParent() != null) {
-                    getParent().getParent().requestDisallowInterceptTouchEvent(canScrollHorizontally(-1));
-                }
-                break;
-            case 6:
-                if (getParent() != null && getParent().getParent() != null) {
-                    ViewParent parent = getParent().getParent();
-                    boolean z = true;
-                    if (!canScrollHorizontally(-1) && !canScrollHorizontally(1)) {
-                        z = false;
-                    }
-                    parent.requestDisallowInterceptTouchEvent(z);
-                }
-                break;
-            case 11:
-                if (getParent() != null && getParent().getParent() != null) {
-                    ViewParent parent2 = getParent().getParent();
-                    boolean z2 = true;
-                    if (!canScrollHorizontally(-1) && !canScrollHorizontally(1)) {
-                        z2 = false;
-                    }
-                    parent2.requestDisallowInterceptTouchEvent(z2);
-                }
-                break;
-            case 14:
-                if (getParent() != null && getParent().getParent() != null) {
-                    getParent().getParent().requestDisallowInterceptTouchEvent(canScrollHorizontally(-1));
-                }
-                break;
+    @Override // org.telegram.tgnet.TLObject
+    public void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(constructor);
+        int flag = TLObject.setFlag(this.flags, 1, this.channel);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.broadcast);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 4, this.isPublic);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 8, this.megagroup);
+        this.flags = flag4;
+        int flag5 = TLObject.setFlag(flag4, 64, this.request_needed);
+        this.flags = flag5;
+        int flag6 = TLObject.setFlag(flag5, 128, this.verified);
+        this.flags = flag6;
+        int flag7 = TLObject.setFlag(flag6, 256, this.scam);
+        this.flags = flag7;
+        int flag8 = TLObject.setFlag(flag7, 512, this.fake);
+        this.flags = flag8;
+        int flag9 = TLObject.setFlag(flag8, 2048, this.can_refulfill_subscription);
+        this.flags = flag9;
+        int flag10 = TLObject.setFlag(flag9, 32, this.about != null);
+        this.flags = flag10;
+        outputSerializedData.writeInt32(flag10);
+        outputSerializedData.writeString(this.title);
+        if (TLObject.hasFlag(this.flags, 32)) {
+            outputSerializedData.writeString(this.about);
         }
-        return super.onInterceptTouchEvent(motionEvent);
-    }
-
-    @Override // p000.h49, androidx.recyclerview.widget.RecyclerView, android.view.View
-    public final void onMeasure(int i, int i2) {
-        switch (this.f80765g3) {
-            case 4:
-                int size = View.MeasureSpec.getSize(i2);
-                int mo408b = (getAdapter().mo408b() * AbstractC1097nl.m16645M(50.0f)) + AbstractC1097nl.m16645M(4.0f);
-                if (mo408b <= size) {
-                    size = mo408b;
-                }
-                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(size, TLObject.FLAG_30));
-                break;
-            case 9:
-                int size2 = View.MeasureSpec.getSize(i2);
-                int mo408b2 = (getAdapter().mo408b() * AbstractC1097nl.m16645M(50.0f)) + AbstractC1097nl.m16645M(4.0f);
-                if (mo408b2 <= size2) {
-                    size2 = mo408b2;
-                }
-                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(size2, TLObject.FLAG_30));
-                break;
-            default:
-                super.onMeasure(i, i2);
-                break;
+        this.photo.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.participants_count);
+        if (TLObject.hasFlag(this.flags, 16)) {
+            Vector.serialize(outputSerializedData, this.participants);
         }
-    }
-
-    @Override // p000.h49, androidx.recyclerview.widget.RecyclerView, android.view.View
-    public final boolean onTouchEvent(MotionEvent motionEvent) {
-        switch (this.f80765g3) {
-            case 12:
-                if (motionEvent.getAction() == 0) {
-                    getParent().requestDisallowInterceptTouchEvent(true);
-                }
-                break;
+        outputSerializedData.writeInt32(this.color);
+        if (TLObject.hasFlag(this.flags, 1024)) {
+            this.subscription_pricing.serializeToStream(outputSerializedData);
         }
-        return super.onTouchEvent(motionEvent);
-    }
-
-    @Override // androidx.recyclerview.widget.RecyclerView, android.view.ViewGroup, android.view.ViewParent
-    public final boolean requestChildRectangleOnScreen(View view, Rect rect, boolean z) {
-        switch (this.f80765g3) {
-            case 3:
-                rect.bottom = AbstractC1097nl.m16645M(60.0f) + rect.bottom;
-                break;
-            case 10:
-                rect.bottom = AbstractC1097nl.m16645M(60.0f) + rect.bottom;
-                break;
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_12)) {
+            outputSerializedData.writeInt64(this.subscription_form_id);
         }
-        return super.requestChildRectangleOnScreen(view, rect, z);
-    }
-
-    @Override // android.view.ViewGroup, android.view.View
-    public final boolean requestFocus(int i, Rect rect) {
-        switch (this.f80765g3) {
-            case 7:
-                return false;
-            default:
-                return super.requestFocus(i, rect);
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
+            this.bot_verification.serializeToStream(outputSerializedData);
         }
-    }
-
-    @Override // androidx.recyclerview.widget.RecyclerView
-    /* renamed from: v0 */
-    public final void mo1602v0(View view, View view2) {
-        switch (this.f80765g3) {
-            case 3:
-                if (view instanceof sf8) {
-                    super.mo1602v0(view, view2);
-                    break;
-                }
-                break;
-            case 10:
-                if (view instanceof sf8) {
-                    super.mo1602v0(view, view2);
-                    break;
-                }
-                break;
-            default:
-                super.mo1602v0(view, view2);
-                break;
-        }
-    }
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ wkb(Context context, ckb ckbVar, byte b) {
-        super(context, ckbVar);
-        this.f80765g3 = b;
     }
 }

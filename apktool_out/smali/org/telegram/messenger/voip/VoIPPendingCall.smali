@@ -1,18 +1,18 @@
 .class public final Lorg/telegram/messenger/voip/VoIPPendingCall;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field private accountInstance:Li5;
+.field private accountInstance:Lh5;
 
 .field private final activity:Landroid/app/Activity;
 
 .field private handler:Landroid/os/Handler;
 
-.field private notificationCenter:Lzk7;
+.field private notificationCenter:Lxm7;
 
-.field private final observer:Lvk7;
+.field private final observer:Ltm7;
 
 .field private final releaseRunnable:Ljava/lang/Runnable;
 
@@ -24,7 +24,7 @@
 
 
 # direct methods
-.method private constructor <init>(Landroid/app/Activity;JZJLi5;)V
+.method private constructor <init>(Landroid/app/Activity;JZJLh5;)V
     .locals 3
 
     .line 1
@@ -33,120 +33,121 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lxs2;
+    new-instance v0, Lys2;
 
     .line 5
     .line 6
-    const/4 v1, 0x5
+    const/4 v1, 0x6
 
     .line 7
-    invoke-direct {v0, p0, v1}, Lxs2;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, v1}, Lys2;-><init>(Ljava/lang/Object;B)V
 
     .line 8
     .line 9
     .line 10
-    iput-object v0, p0, Lorg/telegram/messenger/voip/VoIPPendingCall;->observer:Lvk7;
+    iput-object v0, p0, Lorg/telegram/messenger/voip/VoIPPendingCall;->observer:Ltm7;
 
     .line 11
     .line 12
-    new-instance v1, Ljgc;
+    new-instance v1, Laoe;
 
     .line 13
     .line 14
-    const/4 v2, 0x4
+    const/16 v2, 0x1c
 
     .line 15
-    invoke-direct {v1, p0, v2}, Ljgc;-><init>(Ljava/lang/Object;B)V
-
     .line 16
+    invoke-direct {v1, p0, v2}, Laoe;-><init>(Ljava/lang/Object;B)V
+
     .line 17
     .line 18
+    .line 19
     iput-object v1, p0, Lorg/telegram/messenger/voip/VoIPPendingCall;->releaseRunnable:Ljava/lang/Runnable;
 
-    .line 19
     .line 20
+    .line 21
     iput-object p1, p0, Lorg/telegram/messenger/voip/VoIPPendingCall;->activity:Landroid/app/Activity;
 
-    .line 21
     .line 22
+    .line 23
     iput-wide p2, p0, Lorg/telegram/messenger/voip/VoIPPendingCall;->userId:J
 
-    .line 23
     .line 24
+    .line 25
     iput-boolean p4, p0, Lorg/telegram/messenger/voip/VoIPPendingCall;->video:Z
 
-    .line 25
     .line 26
-    iput-object p7, p0, Lorg/telegram/messenger/voip/VoIPPendingCall;->accountInstance:Li5;
-
     .line 27
+    iput-object p7, p0, Lorg/telegram/messenger/voip/VoIPPendingCall;->accountInstance:Lh5;
+
     .line 28
+    .line 29
     const/4 p1, 0x0
 
-    .line 29
+    .line 30
     invoke-direct {p0, p1}, Lorg/telegram/messenger/voip/VoIPPendingCall;->onConnectionStateUpdated(Z)Z
 
-    .line 30
     .line 31
     .line 32
+    .line 33
     move-result p1
 
-    .line 33
+    .line 34
     if-nez p1, :cond_0
 
-    .line 34
     .line 35
-    sget p1, Le7c;->t0:I
-
     .line 36
-    .line 37
-    invoke-static {p1}, Lzk7;->f(I)Lzk7;
+    sget p1, Lsue;->w0:I
 
+    .line 37
     .line 38
+    invoke-static {p1}, Lxm7;->f(I)Lxm7;
+
     .line 39
     .line 40
+    .line 41
     move-result-object p1
 
-    .line 41
-    iput-object p1, p0, Lorg/telegram/messenger/voip/VoIPPendingCall;->notificationCenter:Lzk7;
-
     .line 42
+    iput-object p1, p0, Lorg/telegram/messenger/voip/VoIPPendingCall;->notificationCenter:Lxm7;
+
     .line 43
-    sget p2, Lzk7;->U1:I
-
     .line 44
-    .line 45
-    invoke-virtual {p1, v0, p2}, Lzk7;->a(Lvk7;I)V
+    sget p2, Lxm7;->U1:I
 
+    .line 45
     .line 46
+    invoke-virtual {p1, v0, p2}, Lxm7;->a(Ltm7;I)V
+
     .line 47
     .line 48
+    .line 49
     new-instance p1, Landroid/os/Handler;
 
-    .line 49
     .line 50
+    .line 51
     invoke-static {}, Landroid/os/Looper;->myLooper()Landroid/os/Looper;
 
-    .line 51
     .line 52
     .line 53
+    .line 54
     move-result-object p2
 
-    .line 54
+    .line 55
     invoke-direct {p1, p2}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
 
-    .line 55
     .line 56
     .line 57
+    .line 58
     iput-object p1, p0, Lorg/telegram/messenger/voip/VoIPPendingCall;->handler:Landroid/os/Handler;
 
-    .line 58
     .line 59
+    .line 60
     invoke-virtual {p1, v1, p5, p6}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    .line 60
     .line 61
     .line 62
+    .line 63
     :cond_0
     return-void
 .end method
@@ -220,11 +221,11 @@
     return v1
 .end method
 
-.method private isConnected(Li5;)Z
+.method private isConnected(Lh5;)Z
     .locals 0
 
     .line 1
-    iget p0, p1, Li5;->a:I
+    iget p0, p1, Lh5;->a:I
 
     .line 2
     .line 3
@@ -268,7 +269,7 @@
     .locals 0
 
     .line 1
-    sget p2, Lzk7;->U1:I
+    sget p2, Lxm7;->U1:I
 
     .line 2
     .line 3
@@ -322,11 +323,11 @@
 
     .line 7
     .line 8
-    iget-object p1, p0, Lorg/telegram/messenger/voip/VoIPPendingCall;->accountInstance:Li5;
+    iget-object p1, p0, Lorg/telegram/messenger/voip/VoIPPendingCall;->accountInstance:Lh5;
 
     .line 9
     .line 10
-    invoke-direct {p0, p1}, Lorg/telegram/messenger/voip/VoIPPendingCall;->isConnected(Li5;)Z
+    invoke-direct {p0, p1}, Lorg/telegram/messenger/voip/VoIPPendingCall;->isConnected(Lh5;)Z
 
     .line 11
     .line 12
@@ -351,15 +352,15 @@
     .line 21
     .line 22
     :cond_0
-    iget-object p1, p0, Lorg/telegram/messenger/voip/VoIPPendingCall;->accountInstance:Li5;
+    iget-object p1, p0, Lorg/telegram/messenger/voip/VoIPPendingCall;->accountInstance:Lh5;
 
     .line 23
     .line 24
-    iget p1, p1, Li5;->a:I
+    iget p1, p1, Lh5;->a:I
 
     .line 25
     .line 26
-    invoke-static {p1}, Ld97;->s1(I)Ld97;
+    invoke-static {p1}, Lra7;->w1(I)Lra7;
 
     .line 27
     .line 28
@@ -379,7 +380,7 @@
     move-result-object v0
 
     .line 36
-    invoke-virtual {p1, v0}, Ld97;->X1(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$User;
+    invoke-virtual {p1, v0}, Lra7;->b2(Ljava/lang/Long;)Lioc;
 
     .line 37
     .line 38
@@ -394,11 +395,11 @@
 
     .line 42
     .line 43
-    iget-wide v3, v2, Lorg/telegram/tgnet/TLRPC$User;->id:J
+    iget-wide v3, v2, Lioc;->id:J
 
     .line 44
     .line 45
-    invoke-virtual {p1, v3, v4}, Ld97;->Y1(J)Lorg/telegram/tgnet/TLRPC$UserFull;
+    invoke-virtual {p1, v3, v4}, Lra7;->c2(J)Ljoc;
 
     .line 46
     .line 47
@@ -414,7 +415,7 @@
 
     .line 52
     .line 53
-    iget-boolean p1, v6, Lorg/telegram/tgnet/TLRPC$UserFull;->video_calls_available:Z
+    iget-boolean p1, v6, Ljoc;->video_calls_available:Z
 
     .line 54
     .line 55
@@ -437,11 +438,11 @@
 
     .line 61
     .line 62
-    iget-object v7, p0, Lorg/telegram/messenger/voip/VoIPPendingCall;->accountInstance:Li5;
+    iget-object v7, p0, Lorg/telegram/messenger/voip/VoIPPendingCall;->accountInstance:Lh5;
 
     .line 63
     .line 64
-    invoke-static/range {v2 .. v7}, Ldhc;->l(Lorg/telegram/tgnet/TLRPC$User;ZZLandroid/app/Activity;Lorg/telegram/tgnet/TLRPC$UserFull;Li5;)V
+    invoke-static/range {v2 .. v7}, Lj6f;->l(Lioc;ZZLandroid/app/Activity;Ljoc;Lh5;)V
 
     .line 65
     .line 66
@@ -473,7 +474,7 @@
     const/4 v5, 0x0
 
     .line 79
-    iget-object v6, p0, Lorg/telegram/messenger/voip/VoIPPendingCall;->accountInstance:Li5;
+    iget-object v6, p0, Lorg/telegram/messenger/voip/VoIPPendingCall;->accountInstance:Lh5;
 
     .line 80
     .line 81
@@ -483,7 +484,7 @@
     const/4 v3, 0x0
 
     .line 83
-    invoke-static/range {v1 .. v6}, Ldhc;->l(Lorg/telegram/tgnet/TLRPC$User;ZZLandroid/app/Activity;Lorg/telegram/tgnet/TLRPC$UserFull;Li5;)V
+    invoke-static/range {v1 .. v6}, Lj6f;->l(Lioc;ZZLandroid/app/Activity;Ljoc;Lh5;)V
 
     .line 84
     .line 85
@@ -502,7 +503,7 @@
     return v1
 .end method
 
-.method public static startOrSchedule(Landroid/app/Activity;JZLi5;)Lorg/telegram/messenger/voip/VoIPPendingCall;
+.method public static startOrSchedule(Landroid/app/Activity;JZLh5;)Lorg/telegram/messenger/voip/VoIPPendingCall;
     .locals 8
 
     .line 1
@@ -526,7 +527,7 @@
     move-object v7, p4
 
     .line 9
-    invoke-direct/range {v0 .. v7}, Lorg/telegram/messenger/voip/VoIPPendingCall;-><init>(Landroid/app/Activity;JZJLi5;)V
+    invoke-direct/range {v0 .. v7}, Lorg/telegram/messenger/voip/VoIPPendingCall;-><init>(Landroid/app/Activity;JZJLh5;)V
 
     .line 10
     .line 11
@@ -548,7 +549,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Lorg/telegram/messenger/voip/VoIPPendingCall;->notificationCenter:Lzk7;
+    iget-object v0, p0, Lorg/telegram/messenger/voip/VoIPPendingCall;->notificationCenter:Lxm7;
 
     .line 6
     .line 7
@@ -556,15 +557,15 @@
 
     .line 8
     .line 9
-    iget-object v1, p0, Lorg/telegram/messenger/voip/VoIPPendingCall;->observer:Lvk7;
+    iget-object v1, p0, Lorg/telegram/messenger/voip/VoIPPendingCall;->observer:Ltm7;
 
     .line 10
     .line 11
-    sget v2, Lzk7;->U1:I
+    sget v2, Lxm7;->U1:I
 
     .line 12
     .line 13
-    invoke-virtual {v0, v1, v2}, Lzk7;->n(Lvk7;I)V
+    invoke-virtual {v0, v1, v2}, Lxm7;->n(Ltm7;I)V
 
     .line 14
     .line 15

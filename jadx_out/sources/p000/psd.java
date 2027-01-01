@@ -1,38 +1,36 @@
 package p000;
 
-import java.util.Arrays;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class psd {
+public final class psd extends TLMethod {
+    public boolean enabled;
+    public int flags;
+    public gub peer;
+    public int request_msg_id;
 
-    /* renamed from: a */
-    public final v5f f57917a;
-
-    /* renamed from: b */
-    public final Boolean f57918b;
-
-    /* renamed from: c */
-    public final ucf f57919c;
-
-    public /* synthetic */ psd(efb efbVar) {
-        this.f57917a = (v5f) efbVar.f15400b;
-        this.f57918b = (Boolean) efbVar.f15401c;
-        this.f57919c = (ucf) efbVar.f15402d;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return wnc.m31181a(inputSerializedData, i, z);
     }
 
-    public final boolean equals(Object obj) {
-        if (obj == this) {
-            return true;
-        }
-        if (!(obj instanceof psd)) {
-            return false;
-        }
-        psd psdVar = (psd) obj;
-        return aqe.m1694a(this.f57917a, psdVar.f57917a) && aqe.m1694a(this.f57918b, psdVar.f57918b) && aqe.m1694a(null, null) && aqe.m1694a(this.f57919c, psdVar.f57919c);
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.toggleNoForwards";
     }
 
-    public final int hashCode() {
-        return Arrays.hashCode(new Object[]{this.f57917a, this.f57918b, null, this.f57919c});
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1308091851);
+        outputSerializedData.writeInt32(this.flags);
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeBool(this.enabled);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeInt32(this.request_msg_id);
+        }
     }
 }

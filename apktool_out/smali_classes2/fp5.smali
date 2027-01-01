@@ -1,45 +1,23 @@
-.class public final Lfp5;
-.super Landroid/widget/FrameLayout;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-
-# instance fields
-.field public a:Landroid/widget/TextView;
+.class public interface abstract Lfp5;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # virtual methods
-.method public final onMeasure(II)V
-    .locals 1
+.method public abstract c()Landroid/net/Uri;
+.end method
 
-    .line 1
-    const/high16 p2, 0x42a80000    # 84.0f
+.method public abstract e()V
+.end method
 
-    .line 2
-    .line 3
-    invoke-static {p2}, Lnl;->M(F)I
+.method public abstract f()Landroid/net/Uri;
+.end method
 
-    .line 4
-    .line 5
-    .line 6
-    move-result p2
+.method public abstract g()Ljava/lang/Object;
+.end method
 
-    .line 7
-    const/high16 v0, 0x40000000    # 2.0f
+.method public abstract getDescription()Landroid/content/ClipDescription;
+.end method
 
-    .line 8
-    .line 9
-    invoke-static {p2, v0}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
-
-    .line 10
-    .line 11
-    .line 12
-    move-result p2
-
-    .line 13
-    invoke-super {p0, p1, p2}, Landroid/widget/FrameLayout;->onMeasure(II)V
-
-    .line 14
-    .line 15
-    .line 16
-    return-void
+.method public abstract h()V
 .end method

@@ -1,41 +1,23 @@
 package p000;
 
-/* loaded from: classes.dex */
-public abstract /* synthetic */ class dce {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class dce implements Runnable {
 
     /* renamed from: a */
-    public static final /* synthetic */ int[] f12357a;
+    public final /* synthetic */ byte f11810a;
 
-    static {
-        int[] iArr = new int[7];
-        f12357a = iArr;
-        try {
-            iArr[3] = 1;
-        } catch (NoSuchFieldError unused) {
-        }
-        try {
-            f12357a[4] = 2;
-        } catch (NoSuchFieldError unused2) {
-        }
-        try {
-            f12357a[2] = 3;
-        } catch (NoSuchFieldError unused3) {
-        }
-        try {
-            f12357a[5] = 4;
-        } catch (NoSuchFieldError unused4) {
-        }
-        try {
-            f12357a[6] = 5;
-        } catch (NoSuchFieldError unused5) {
-        }
-        try {
-            f12357a[0] = 6;
-        } catch (NoSuchFieldError unused6) {
-        }
-        try {
-            f12357a[1] = 7;
-        } catch (NoSuchFieldError unused7) {
-        }
+    /* renamed from: b */
+    public final /* synthetic */ gce f11811b;
+
+    public /* synthetic */ dce(gce gceVar, byte b) {
+        this.f11810a = b;
+        this.f11811b = gceVar;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f11810a;
+        this.f11811b.m8246c();
     }
 }

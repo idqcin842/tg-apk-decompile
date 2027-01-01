@@ -1,37 +1,26 @@
 package p000;
 
-import android.view.Menu;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class hib implements iv5, hv5 {
+public final class hib extends vgb {
+    public upb participant;
 
-    /* renamed from: a */
-    public final /* synthetic */ dp3 f27187a;
-
-    /* renamed from: b */
-    public final /* synthetic */ Menu f27188b;
-
-    public /* synthetic */ hib(dp3 dp3Var, Menu menu) {
-        this.f27187a = dp3Var;
-        this.f27188b = menu;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "channelAdminLogEventActionParticipantUnmute";
     }
 
-    @Override // p000.iv5
-    /* renamed from: a */
-    public final void mo1166a(String str) {
-        dp3 dp3Var = this.f27187a;
-        dp3Var.f13323b = str;
-        dp3Var.m5854b(this.f27188b);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.participant = upb.m29281a(inputSerializedData, inputSerializedData.readInt32(z), z);
     }
 
-    @Override // p000.hv5
-    /* renamed from: j */
-    public final void mo6053j(Exception exc) {
-        f84.m7249d("mlkit: failed to detect language in selection");
-        f84.m7252g(exc);
-        dp3 dp3Var = this.f27187a;
-        dp3Var.f13323b = null;
-        dp3Var.m5854b(this.f27188b);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-431740480);
+        this.participant.serializeToStream(outputSerializedData);
     }
 }

@@ -1,29 +1,20 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.view.View;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public interface zeb extends tib {
-    /* renamed from: b */
-    int mo9460b();
+public abstract class zeb extends TLObject {
+    public long access_hash;
 
-    /* renamed from: d */
-    void mo9461d(Canvas canvas, View view);
+    /* renamed from: id */
+    public long f93269id;
+    public String short_name;
+    public String title;
 
-    /* renamed from: h */
-    void mo9465h(View view);
-
-    /* renamed from: i */
-    void mo9466i(int i);
-
-    /* renamed from: j */
-    void mo9467j(int i);
-
-    /* renamed from: k */
-    void mo9468k(View view);
-
-    /* renamed from: l */
-    void mo9469l(int i);
+    /* renamed from: a */
+    public static zeb m34060a(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (zeb) TLObject.TLdeserialize("BotApp", i != -1778593322 ? i != 1571189943 ? null : new bfb() : new afb(), inputSerializedData, i, z);
+    }
 }

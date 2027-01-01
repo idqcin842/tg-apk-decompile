@@ -1,22 +1,41 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class z2e implements lo7 {
+import android.view.ViewGroup;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class z2e extends ViewGroup.MarginLayoutParams {
 
     /* renamed from: a */
-    public static final z2e f88921a = new z2e();
+    public b3e f92168a;
 
-    static {
-        eqb.m6874x(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, eqb.m6871u(eqb.m6867q(xkd.class, new yjd(1)), 2)), 3)), 4)));
+    /* renamed from: b */
+    public b3e f92169b;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public z2e() {
+        super(-2, -2);
+        b3e b3eVar = b3e.f4104e;
+        this.f92168a = b3eVar;
+        this.f92169b = b3eVar;
+        setMargins(TLObject.FLAG_31, TLObject.FLAG_31, TLObject.FLAG_31, TLObject.FLAG_31);
+        this.f92168a = b3eVar;
+        this.f92169b = b3eVar;
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        throw null;
+        if (obj == null || z2e.class != obj.getClass()) {
+            return false;
+        }
+        z2e z2eVar = (z2e) obj;
+        return this.f92169b.equals(z2eVar.f92169b) && this.f92168a.equals(z2eVar.f92168a);
+    }
+
+    public final int hashCode() {
+        return this.f92169b.hashCode() + (this.f92168a.hashCode() * 31);
     }
 }

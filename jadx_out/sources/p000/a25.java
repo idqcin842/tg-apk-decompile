@@ -1,424 +1,264 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Typeface;
-import android.graphics.drawable.ShapeDrawable;
-import android.text.TextUtils;
-import android.util.Base64;
-import android.view.View;
-import android.widget.LinearLayout;
-import android.widget.TextView;
-import java.security.SecureRandom;
+import android.os.Looper;
 import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.List;
-import java.util.Locale;
-import org.json.JSONObject;
-import org.scilab.forge.jlatexmath.TeXSymbolParser;
+import javax.microedition.khronos.egl.EGLDisplay;
+import javax.microedition.khronos.egl.EGLSurface;
+import org.telegram.messenger.Intro;
 import org.telegram.messenger.Utilities;
+import org.telegram.messenger.voip.GroupCallMessage;
 import org.telegram.messenger.web.R;
-import org.telegram.p006ui.Wallet.C1270c;
-import org.telegram.p006ui.Wallet.WalletEngine2;
-import org.telegram.tgnet.ConnectionsManager;
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_wallet;
+import org.telegram.p006ui.web.HttpGetFileTask;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public abstract class a25 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class a25 implements Runnable {
 
     /* renamed from: a */
-    public static final ArrayList f168a = new ArrayList();
-
-    /* renamed from: a */
-    public static void m138a(Context context, LinearLayout linearLayout, TLRPC.User user, CharSequence charSequence, ckb ckbVar) {
-        qb0 qb0Var = new qb0(context);
-        qb0Var.setRoundRadius(AbstractC1097nl.m16645M(38.0f));
-        e90 e90Var = new e90((ckb) null);
-        e90Var.m6266q(user);
-        qb0Var.m22579g(user, e90Var);
-        linearLayout.addView(qb0Var, ame.m1253t(76, 76, 1, 0, 24, 0, 0));
-        TextView m15268v = m15.m15268v(context, charSequence, 20, ckbVar);
-        m15268v.setTypeface(AbstractC1097nl.m16785o());
-        linearLayout.addView(m15268v, ame.m1244k(24.0f, 12.0f, 24.0f, 0.0f, -1, -2));
-        String m23391p = r7c.m23391p(user);
-        if (TextUtils.isEmpty(m23391p)) {
-            linearLayout.addView(new View(context), ame.m1248o(-1, 12));
-            return;
-        }
-        linearLayout.addView(m15.m15258g(context, "@" + m23391p, ckbVar), ame.m1253t(-2, -2, 1, 36, 6, 36, 12));
-    }
+    public final /* synthetic */ byte f213a;
 
     /* renamed from: b */
-    public static void m139b(og7 og7Var, z15 z15Var) {
-        og7Var.f40350c0 = false;
-        og7Var.f40384x0 = new C0369gu(z15Var, (byte) 2);
-        og7Var.setOnDismissListener(new DialogInterfaceOnDismissListenerC1003l1(z15Var, (byte) 23));
-        og7Var.show();
-        AbstractC1097nl.m16744f3(new qb4(z15Var, og7Var, (byte) 19), 700L);
+    public final /* synthetic */ Object f214b;
+
+    public /* synthetic */ a25(Object obj, byte b) {
+        this.f213a = b;
+        this.f214b = obj;
     }
 
-    /* renamed from: c */
-    public static void m140c(Context context, final int i, final TLRPC.User user, final JSONObject jSONObject, final String str, final byte[] bArr, final ckb ckbVar, x15 x15Var) {
-        String m24195M0;
-        int i2;
-        final C1270c m20430D = C1270c.m20430D(i);
-        boolean equals = "text".equals(jSONObject.optString(TeXSymbolParser.TYPE_ATTR));
-        final og7 og7Var = new og7(context, ckbVar, new View[0]);
-        og7Var.m17658z0(gkb.m9653w0(gkb.f23670a7, ckbVar));
-        LinearLayout linearLayout = new LinearLayout(context);
-        linearLayout.setOrientation(1);
-        m138a(context, linearLayout, user, s76.m24208V(null, null, 2131742722, r7c.m23393r(user)), ckbVar);
-        LinearLayout m26549i = ug9.m26549i(context, 1);
-        m26549i.setPadding(AbstractC1097nl.m16645M(20.0f), AbstractC1097nl.m16645M(16.0f), AbstractC1097nl.m16645M(20.0f), AbstractC1097nl.m16645M(16.0f));
-        int m16645M = AbstractC1097nl.m16645M(16.0f);
-        int i3 = gkb.f23741d6;
-        ShapeDrawable m9590b0 = gkb.m9590b0(m16645M, gkb.m9653w0(i3, ckbVar));
-        alb m6683L = elb.m6683L(i3);
-        m26549i.setBackground(m9590b0);
-        elb.m6709j(m26549i, m9590b0, m6683L, null, ckbVar);
-        TextView m15268v = m15.m15268v(context, s76.m24195M0(equals ? 2131742516 : 2131742710, null), 14, ckbVar);
-        m15268v.setGravity(3);
-        m15268v.setTypeface(AbstractC1097nl.m16785o());
-        elb.m6694W(m15268v, equals ? gkb.f23324L6 : gkb.f24053q7, ckbVar);
-        m26549i.addView(m15268v, ame.m1244k(0.0f, 0.0f, 0.0f, equals ? 12.0f : 4.0f, -1, -2));
-        if (equals) {
-            m24195M0 = jSONObject.optString("text");
-            i2 = 14;
-        } else {
-            m24195M0 = s76.m24195M0(2131742709, null);
-            i2 = 16;
-        }
-        TextView m15268v2 = m15.m15268v(context, m24195M0, i2, ckbVar);
-        m15268v2.setGravity(3);
-        if (equals) {
-            m15268v2.setTypeface(Typeface.MONOSPACE);
-        }
-        m26549i.addView(m15268v2, ame.m1248o(-1, -2));
-        w15 w15Var = new w15(context, zk7.f90783q5);
-        w15Var.addView(m26549i);
-        linearLayout.addView(w15Var, ame.m1244k(12.0f, 4.0f, 12.0f, 0.0f, -1, -2));
-        ng7 ng7Var = new ng7(context);
-        ng7Var.getContent().addView(linearLayout, ame.m1236c(-2.0f, -1));
-        og7Var.m17657y0(ng7Var);
-        LinearLayout m26549i2 = ug9.m26549i(context, 1);
-        if (equals) {
-            TextView m15268v3 = m15.m15268v(context, s76.m24195M0(2131742535, null), 14, ckbVar);
-            m15268v3.setGravity(3);
-            elb.m6694W(m15268v3, gkb.f24268z6, ckbVar);
-            m26549i2.addView(m15268v3, ame.m1244k(36.0f, 12.0f, 36.0f, 0.0f, -1, -2));
-        }
-        LinearLayout linearLayout2 = new LinearLayout(context);
-        linearLayout2.setPadding(AbstractC1097nl.m16645M(16.0f), AbstractC1097nl.m16645M(16.0f), AbstractC1097nl.m16645M(16.0f), AbstractC1097nl.m16645M(16.0f));
-        a21 a21Var = new a21(ckbVar, context, true);
-        a21Var.setRoundRadius(24);
-        a21Var.m126e();
-        a21Var.setText(s76.m24195M0(2131752563, null));
-        final a21 m6859i = eqb.m6859i(24, ckbVar, context, true);
-        m6859i.setText(s76.m24195M0(2131742518, null));
-        linearLayout2.addView(a21Var, ame.m1246m(1.0f, 0, 44, 0, 6, 0));
-        linearLayout2.addView(m6859i, ame.m1246m(1.0f, 0, 44, 6, 0, 0));
-        m26549i2.addView(linearLayout2);
-        og7Var.m17656A0(m26549i2);
-        final z15 z15Var = new z15(og7Var, x15Var);
-        final gb4 gb4Var = new gb4(z15Var, m6859i, a21Var, (byte) 19);
-        z15Var.f88703g = gb4Var;
-        a21Var.setOnClickListener(new p15(z15Var, (byte) 1));
-        m6859i.setOnClickListener(new View.OnClickListener() { // from class: v15
-            @Override // android.view.View.OnClickListener
-            public final void onClick(View view) {
-                final z15 z15Var2 = z15Var;
-                if (z15Var2.m31990a() || z15Var2.f88700d) {
-                    return;
-                }
-                z15Var2.f88700d = true;
-                final a21 a21Var2 = m6859i;
-                a21Var2.setLoading(true);
-                final gb4 gb4Var2 = gb4Var;
-                gb4Var2.run();
-                final int i4 = i;
-                final og7 og7Var2 = og7Var;
-                final ckb ckbVar2 = ckbVar;
-                final String str2 = str;
-                final JSONObject jSONObject2 = jSONObject;
-                final TLRPC.User user2 = user;
-                final C1270c c1270c = m20430D;
-                final byte[] bArr2 = bArr;
-                c1270c.m20466F(true, false, false, new o8c() { // from class: r15
-                    @Override // p000.o8c
-                    /* renamed from: a */
-                    public final void mo1633a(Object obj, Object obj2) {
-                        z15 z15Var3 = z15Var2;
-                        a21 a21Var3 = a21Var2;
-                        og7 og7Var3 = og7Var2;
-                        ckb ckbVar3 = ckbVar2;
-                        gb4 gb4Var3 = gb4Var2;
-                        C1270c c1270c2 = c1270c;
-                        String str3 = str2;
-                        byte[] bArr3 = bArr2;
-                        int i5 = i4;
-                        TLRPC.User user3 = user2;
-                        JSONObject jSONObject3 = jSONObject2;
-                        gz4 gz4Var = (gz4) obj;
-                        String str4 = (String) obj2;
-                        if (z15Var3.f88701e) {
-                            return;
-                        }
-                        if (gz4Var == null || str4 != null) {
-                            z15Var3.f88700d = false;
-                            a21Var3.setLoading(false);
-                            if (str4 != null) {
-                                a01.m13d0(str4, og7Var3.f40299E, ckbVar3);
-                            }
-                            gb4Var3.run();
-                            return;
-                        }
-                        if (str3.equals(c1270c2.m20508y()) && Arrays.equals(bArr3, c1270c2.m20465E())) {
-                            Utilities.f50155e.m10678b(new gh0(gz4Var.m9956b(), str3, bArr3, jSONObject3, "bot" + user3.f50426id, ConnectionsManager.getInstance(i5).getCurrentTime(), z15Var3, c1270c2));
-                            return;
-                        }
-                        a01.m11c0(s76.m24195M0(2131742392, null));
-                        z15Var3.f88700d = false;
-                        if (!z15Var3.f88702f) {
-                            z15Var3.f88702f = true;
-                            z15Var3.f88698b.mo7050a();
-                        }
-                        if (z15Var3.f88701e) {
-                            return;
-                        }
-                        z15Var3.f88697a.dismiss();
-                    }
-                });
-            }
-        });
-        m139b(og7Var, z15Var);
-        gb4Var.run();
-    }
-
-    /* renamed from: d */
-    public static void m141d(final Context context, final int i, final TLRPC.User user, final l15 l15Var, final String str, final byte[] bArr, final ckb ckbVar, x15 x15Var) {
-        final C1270c m20430D = C1270c.m20430D(i);
-        char c = 0;
-        final og7 og7Var = new og7(context, ckbVar, new View[0]);
-        og7Var.m17658z0(gkb.m9653w0(gkb.f23670a7, ckbVar));
-        LinearLayout linearLayout = new LinearLayout(context);
-        linearLayout.setOrientation(1);
-        m138a(context, linearLayout, user, s76.m24208V(null, null, 2131742721, r7c.m23393r(user)), ckbVar);
-        pnc pncVar = new pnc(context, R.drawable.wallet_card_info, 24);
-        pncVar.getCardHolderView().setMaxLines(2);
-        pncVar.getCardHolderView().setSingleLine(false);
-        List<k15> list = l15Var.f38219b;
-        pncVar.setCardHolder(lpc.m15063a0(((k15) list.get(0)).f35601a));
-        C1583tn balanceView = pncVar.getBalanceView();
-        long j = l15Var.f38220c;
-        balanceView.setText(m15.m15260j(j));
-        pncVar.getUsdBalanceView().setText(m20430D.m20502q(j, false));
-        linearLayout.addView(pncVar, ame.m1248o(-1, -2));
-        LinearLayout m15251F = m15.m15251F(context, s76.m24195M0(2131742733, null), ckbVar);
-        for (k15 k15Var : list) {
-            String m24195M0 = s76.m24195M0((k15Var.f35602b == null || k15Var.f35604d != null) ? 2131742428 : 2131742679, null);
-            Object[] objArr = new Object[1];
-            objArr[c] = m15.m15249C(k15Var.f35601a);
-            LinearLayout linearLayout2 = m15251F;
-            linearLayout2.addView(m15.m15256b(context, m24195M0, s76.m24208V(null, null, 2131742423, objArr), m15.m15255a(-k15Var.f35605e), k15Var.f35604d, ckbVar), ame.m1248o(-1, -2));
-            m15251F = linearLayout2;
-            c = 0;
-        }
-        LinearLayout linearLayout3 = m15251F;
-        w15 w15Var = new w15(context, zk7.f90599O3);
-        w15Var.addView(linearLayout3);
-        linearLayout.addView(w15Var, ame.m1244k(12.0f, 6.0f, 12.0f, 0.0f, -1, -2));
-        ng7 ng7Var = new ng7(context);
-        ng7Var.getContent().addView(linearLayout, ame.m1236c(-2.0f, -1));
-        og7Var.m17657y0(ng7Var);
-        LinearLayout m26549i = ug9.m26549i(context, 1);
-        TextView m15268v = m15.m15268v(context, null, 14, ckbVar);
-        elb.m6694W(m15268v, gkb.f24268z6, ckbVar);
-        m26549i.addView(m15268v, ame.m1244k(20.0f, 16.0f, 20.0f, 16.0f, -1, -2));
-        LinearLayout linearLayout4 = new LinearLayout(context);
-        linearLayout4.setPadding(AbstractC1097nl.m16645M(16.0f), 0, AbstractC1097nl.m16645M(16.0f), AbstractC1097nl.m16645M(16.0f));
-        a21 a21Var = new a21(ckbVar, context, true);
-        a21Var.setRoundRadius(24);
-        a21Var.m126e();
-        a21Var.setText(s76.m24195M0(2131742669, null));
-        linearLayout4.addView(a21Var, ame.m1246m(1.0f, 0, 44, 0, 6, 0));
-        final a21 m6859i = eqb.m6859i(24, ckbVar, context, true);
-        m6859i.setText(s76.m24195M0(2131742694, null));
-        linearLayout4.addView(m6859i, ame.m1246m(1.0f, 0, 44, 6, 0, 0));
-        m26549i.addView(linearLayout4);
-        og7Var.m17656A0(m26549i);
-        final z15 z15Var = new z15(og7Var, x15Var);
-        final int[] iArr = {0};
-        final yk1 yk1Var = new yk1(z15Var, m6859i, iArr, a21Var, (byte) 28);
-        final Runnable[] runnableArr = {new r57((Object) z15Var, (Object) iArr, (Object) m15268v, (Object) yk1Var, (Object) m20430D, (Object) l15Var, (byte) 15)};
-        vk7 vk7Var = new vk7() { // from class: o15
-            @Override // p000.vk7
-            public final void didReceivedNotification(int i2, int i3, Object[] objArr2) {
-                if (iArr[0] != 2 || m20430D.m20460A() < l15Var.f38220c) {
-                    return;
-                }
-                runnableArr[0].run();
-            }
-        };
-        zk7.m32464f(i).m32466a(vk7Var, zk7.f90709e4);
-        z15Var.f88704h = new tg3(i, (Object) vk7Var, (byte) 14);
-        z15Var.f88703g = yk1Var;
-        a21Var.setOnClickListener(new p15(z15Var, (byte) 0));
-        m6859i.setOnClickListener(new View.OnClickListener() { // from class: q15
-            @Override // android.view.View.OnClickListener
-            public final void onClick(View view) {
-                final z15 z15Var2 = z15.this;
-                if (z15Var2.m31990a() || z15Var2.f88700d) {
-                    return;
-                }
-                int i2 = iArr[0];
-                final int i3 = i;
-                final ckb ckbVar2 = ckbVar;
-                if (i2 == 2) {
-                    cnc.m4287O0(i3, ckbVar2, context);
-                    return;
-                }
-                if (i2 == 1) {
-                    ConnectionsManager connectionsManager = ConnectionsManager.getInstance(i3);
-                    final l15 l15Var2 = l15Var;
-                    long j2 = l15Var2.f38218a;
-                    if (j2 != 0 && j2 <= connectionsManager.getCurrentTime()) {
-                        a01.m11c0(s76.m24195M0(2131742391, null));
-                        z15Var2.f88700d = false;
-                        if (!z15Var2.f88702f) {
-                            z15Var2.f88702f = true;
-                            z15Var2.f88698b.mo7050a();
-                        }
-                        if (z15Var2.f88701e) {
-                            return;
-                        }
-                        z15Var2.f88697a.dismiss();
+    @Override // java.lang.Runnable
+    public final void run() {
+        ar5 ar5Var;
+        EGLDisplay eGLDisplay;
+        EGLSurface eGLSurface;
+        byte b = this.f213a;
+        byte b2 = 23;
+        Object obj = this.f214b;
+        switch (b) {
+            case 0:
+                ((x25) obj).close();
+                return;
+            case 1:
+                p25 p25Var = (p25) obj;
+                synchronized (p25Var) {
+                    if (p25Var.f57773a) {
                         return;
                     }
-                    z15Var2.f88700d = true;
-                    a21 a21Var2 = m6859i;
-                    a21Var2.setLoading(true);
-                    yk1 yk1Var2 = yk1Var;
-                    yk1Var2.run();
-                    final og7 og7Var2 = og7Var;
-                    final fr0 fr0Var = new fr0(z15Var2, a21Var2, og7Var2, ckbVar2, yk1Var2, (byte) 7);
-                    final C1270c c1270c = m20430D;
-                    final String str2 = str;
-                    final byte[] bArr2 = bArr;
-                    final TLRPC.User user2 = user;
-                    c1270c.m20466F(true, false, false, new o8c() { // from class: s15
-                        @Override // p000.o8c
-                        /* renamed from: a */
-                        public final void mo1633a(Object obj, Object obj2) {
-                            final z15 z15Var3 = z15.this;
-                            fr0 fr0Var2 = fr0Var;
-                            final C1270c c1270c2 = c1270c;
-                            final String str3 = str2;
-                            final byte[] bArr3 = bArr2;
-                            final l15 l15Var3 = l15Var2;
-                            final TLRPC.User user3 = user2;
-                            final int i4 = i3;
-                            final og7 og7Var3 = og7Var2;
-                            final ckb ckbVar3 = ckbVar2;
-                            gz4 gz4Var = (gz4) obj;
-                            String str4 = (String) obj2;
-                            if (z15Var3.f88701e) {
-                                return;
-                            }
-                            if (gz4Var == null || str4 != null) {
-                                fr0Var2.mo82a(str4);
-                                return;
-                            }
-                            if (str3.equals(c1270c2.m20508y()) && Arrays.equals(bArr3, c1270c2.m20465E())) {
-                                final WalletEngine2 walletEngine2 = c1270c2.f54429b;
-                                if (walletEngine2 == null) {
-                                    fr0Var2.mo82a(s76.m24195M0(2131742392, null));
-                                    return;
-                                } else {
-                                    final gz4 m9956b = gz4Var.m9956b();
-                                    Utilities.f50155e.m10678b(new Runnable() { // from class: t15
-                                        @Override // java.lang.Runnable
-                                        public final void run() {
-                                            final gz4 gz4Var2 = gz4.this;
-                                            final String str5 = str3;
-                                            final byte[] bArr4 = bArr3;
-                                            final byte[] m143f = a25.m143f(gz4Var2, str5, bArr4);
-                                            final z15 z15Var4 = z15Var3;
-                                            final WalletEngine2 walletEngine22 = walletEngine2;
-                                            final l15 l15Var4 = l15Var3;
-                                            final TLRPC.User user4 = user3;
-                                            final int i5 = i4;
-                                            final C1270c c1270c3 = c1270c2;
-                                            final og7 og7Var4 = og7Var3;
-                                            final ckb ckbVar4 = ckbVar3;
-                                            AbstractC1097nl.m16739e3(new Runnable() { // from class: u15
-                                                @Override // java.lang.Runnable
-                                                public final void run() {
-                                                    z15 z15Var5 = z15.this;
-                                                    WalletEngine2 walletEngine23 = walletEngine22;
-                                                    gz4 gz4Var3 = gz4Var2;
-                                                    l15 l15Var5 = l15Var4;
-                                                    TLRPC.User user5 = user4;
-                                                    int i6 = i5;
-                                                    C1270c c1270c4 = c1270c3;
-                                                    og7 og7Var5 = og7Var4;
-                                                    String str6 = str5;
-                                                    byte[] bArr5 = bArr4;
-                                                    byte[] bArr6 = m143f;
-                                                    ckb ckbVar5 = ckbVar4;
-                                                    try {
-                                                        if (!z15Var5.f88701e) {
-                                                            walletEngine23.prepareTonConnectTransfer(gz4Var3, l15Var5, "widget:" + user5.f50426id + ":" + Utilities.f50152b.nextLong(), new n15(i6, c1270c4, og7Var5, z15Var5, str6, bArr5, bArr6, ckbVar5));
-                                                        }
-                                                    } finally {
-                                                        gz4Var3.close();
-                                                    }
-                                                }
-                                            });
-                                        }
-                                    });
-                                    return;
-                                }
-                            }
-                            a01.m11c0(s76.m24195M0(2131742392, null));
-                            z15Var3.f88700d = false;
-                            if (!z15Var3.f88702f) {
-                                z15Var3.f88702f = true;
-                                z15Var3.f88698b.mo7050a();
-                            }
-                            if (z15Var3.f88701e) {
-                                return;
-                            }
-                            z15Var3.f88697a.dismiss();
-                        }
-                    });
+                    p25Var.f57773a = true;
+                    Runnable runnable = p25Var.f57774b;
+                    if (runnable != null) {
+                        runnable.run();
+                        p25Var.f57774b = null;
+                    }
+                    return;
                 }
-            }
-        });
-        m139b(og7Var, z15Var);
-        runnableArr[0].run();
-    }
-
-    /* renamed from: e */
-    public static TL_wallet.tonConnectSession m142e() {
-        TL_wallet.tonConnectSession tonconnectsession = new TL_wallet.tonConnectSession();
-        byte[] bArr = new byte[32];
-        SecureRandom secureRandom = Utilities.f50152b;
-        secureRandom.nextBytes(bArr);
-        tonconnectsession.dapp_client_id = Utilities.m18151f(bArr).toLowerCase(Locale.ROOT);
-        byte[] bArr2 = new byte[32];
-        tonconnectsession.nonce = bArr2;
-        secureRandom.nextBytes(bArr2);
-        return tonconnectsession;
-    }
-
-    /* renamed from: f */
-    public static byte[] m143f(gz4 gz4Var, String str, byte[] bArr) {
-        try {
-            return Base64.decode(WalletEngine2.tonConnectCrypto(gz4Var, m142e(), str, bArr, new JSONObject().put("account", true)).getJSONObject("account").getString("walletStateInit"), 2);
-        } catch (Exception e) {
-            f84.m7252g(e);
-            return null;
+            case 2:
+                o25 o25Var = (o25) obj;
+                o25Var.f49113c = true;
+                o25Var.m18212a();
+                return;
+            case 3:
+                p35 p35Var = (p35) obj;
+                p35Var.m22313c("AUTH_CANCELED");
+                p35Var.m22315e();
+                if (g9h.f21564b == p35Var) {
+                    g9h.f21564b = null;
+                    return;
+                }
+                return;
+            case 4:
+                ((ni7) obj).dismiss();
+                return;
+            case 5:
+                s55 s55Var = (s55) obj;
+                s55Var.f68301b.f31238j3.mo5498O(true);
+                s55Var.m26687g0(true);
+                return;
+            case 6:
+                b65 b65Var = (b65) obj;
+                b65Var.f4232p = false;
+                if (b65Var.f4221e != 0) {
+                    b65Var.m1975n();
+                    if (b65Var.f4233q) {
+                        b65Var.f4233q = false;
+                        b65Var.m1964c();
+                        return;
+                    }
+                    if (b65Var.f4221e == 3) {
+                        b65Var.m1966e();
+                    } else {
+                        b65Var.m1965d();
+                    }
+                    b65Var.f4217a.invalidate();
+                    b65Var.f4218b.mo256J();
+                    return;
+                }
+                return;
+            case 7:
+                g85 g85Var = (g85) obj;
+                v85 v85Var = g85Var.f20630f;
+                g75 g75Var = v85Var.f78088k1;
+                fm5 fm5Var = g85Var.f20628d;
+                if (fm5Var != null) {
+                    g75Var.f19170O0 = fm5Var;
+                    g75Var.f19202u1 = null;
+                    g75Var.f19203v1 = null;
+                    g85Var.f20628d = null;
+                }
+                kjb m25636O0 = ra7.m25539w1(v85Var.f78098m1.f25818a).m25636O0(Long.valueOf(-g85Var.f20629e));
+                fm5 m7232a = fm5.m7232a(0, m25636O0);
+                fm5 m7232a2 = fm5.m7232a(1, m25636O0);
+                if (fm5.m7236e(g85Var.f20626b) == null) {
+                    m7232a2 = fm5.m7236e(g85Var.f20627c);
+                }
+                g75Var.setCreateThumbFromParent(false);
+                g75Var.m7415H(null, m7232a, m7232a2, true);
+                g85Var.f20627c = null;
+                g85Var.f20626b = null;
+                AbstractC0361gm.m8871a4(v85Var.f77976I1);
+                g85Var.m7805a(1.0f);
+                return;
+            case 8:
+                C1453qb c1453qb = ((j85) obj).f33508g;
+                if (c1453qb != null) {
+                    c1453qb.invalidate();
+                    return;
+                }
+                return;
+            case 9:
+                ((z65) obj).invalidate();
+                return;
+            case 10:
+                g95 g95Var = (g95) obj;
+                GroupCallMessage groupCallMessage = g95Var.f21481L;
+                if (groupCallMessage != null) {
+                    g95Var.f21485a.m11910a(groupCallMessage.isSendDelayed(), true);
+                    g95Var.f21486b.m11910a(g95Var.f21481L.isSendError(), true);
+                    return;
+                }
+                return;
+            case 11:
+                ((u95) obj).requestLayout();
+                return;
+            case 12:
+                ((aa5) obj).m430h(true);
+                return;
+            case 13:
+                ia5 ia5Var = (ia5) obj;
+                int i = ia5.f29719c0;
+                ft0 ft0Var = ia5Var.f29739b0;
+                ga5 ga5Var = (ga5) ft0Var.f19227c;
+                if (ga5Var != null) {
+                    if (ga5Var.f21629a.contains(ia5Var) || ((ga5) ft0Var.f19227c).f21631c.contains(ia5Var)) {
+                        ((ga5) ft0Var.f19227c).m8144i(false);
+                        return;
+                    }
+                    return;
+                }
+                return;
+            case 14:
+                oa5 oa5Var = (oa5) obj;
+                oa5Var.f49987T0 = null;
+                oa5Var.setVisibleParticipant(true);
+                return;
+            case 15:
+                wb5 wb5Var = (wb5) obj;
+                wb5Var.f82375x = null;
+                wb5Var.f82376y = null;
+                wb5Var.f82344H = null;
+                wb5Var.f82345I = null;
+                wb5Var.f82347K = null;
+                wb5Var.f82346J = null;
+                wb5Var.f82348L = 0.0d;
+                wb5Var.m30944m0(false, true);
+                wb5Var.f82367d.m16317m(null, null, wb5Var.f82372r, null);
+                wb5Var.f82369f.setAnimation(wb5Var.f82356T);
+                wb5Var.f82356T.m28420I(0);
+                return;
+            case 16:
+                pp2.m23215u(null, 2131749020, q01.m24279b0(((fc5) obj).f18026c), R.raw.done, 36);
+                return;
+            case 17:
+                xf3 xf3Var = ((sv9) ((be5) obj)).f70563i0;
+                if (xf3Var.f6617A0.canScrollVertically(-1)) {
+                    return;
+                }
+                xf3Var.f6669z0.mo15194g1(0, 0);
+                return;
+            case 18:
+                ((ef5) obj).f15352b.m11784a();
+                return;
+            case 19:
+                fk0 fk0Var = (fk0) obj;
+                Utilities.f52013g.m31119b(new zc4(fk0Var, new ArrayList(((kf5) fk0Var.f18478c).f37324f), ((kf5) fk0Var.f18478c).f37327r, b2));
+                return;
+            case 20:
+                ((q73) obj).m24497M();
+                return;
+            case 21:
+                ((HttpGetFileTask) obj).lambda$doInBackground$1();
+                return;
+            case 22:
+                ((z03) obj).requestLayout();
+                return;
+            case 23:
+                ((em5) ((C1798zk) obj).f93553b).m6244e(null);
+                return;
+            case 24:
+                zn5 zn5Var = (zn5) obj;
+                x09 x09Var = zn5Var.f93873o1;
+                if (zn5Var.f93875q1) {
+                    x09Var.getAnimatedDrawable().m28418G(0);
+                    x09Var.setAnimation(zn5Var.f93876r1);
+                    x09Var.m31481d();
+                    return;
+                }
+                return;
+            case 25:
+                br5 br5Var = (br5) obj;
+                ar5 ar5Var2 = br5Var.f6006M;
+                int i2 = w7e.f81467X5;
+                int m30898v0 = w7e.m30898v0(null, i2, false);
+                int i3 = ar5.f3036H;
+                ar5Var2.m1482a(R.drawable.intro_powerful_mask, 17, m30898v0, true);
+                br5Var.f6006M.m1484c();
+                ar5 ar5Var3 = br5Var.f6006M;
+                ar5Var3.m1483b(ar5Var3.f3047w, 23, true);
+                br5Var.f6006M.m1485d();
+                Intro.m18949a(w7e.m30898v0(null, i2, false));
+                return;
+            case 26:
+                long currentTimeMillis = System.currentTimeMillis();
+                br5 br5Var2 = (br5) ((zq5) obj).f94079b;
+                Intro.setPage(br5Var2.f6005L);
+                Intro.setDate((currentTimeMillis - br5Var2.f6007N) / 1000.0f);
+                Intro.onDrawFrame(0);
+                ar5 ar5Var4 = br5Var2.f6006M;
+                if (ar5Var4 == null || !ar5Var4.isAlive() || (eGLDisplay = (ar5Var = br5Var2.f6006M).f3039c) == null || (eGLSurface = ar5Var.f3042f) == null) {
+                    return;
+                }
+                try {
+                    ar5Var.f3038b.eglSwapBuffers(eGLDisplay, eGLSurface);
+                    return;
+                } catch (Exception unused) {
+                    return;
+                }
+            case 27:
+                br5 br5Var3 = (br5) ((ds0) obj).f13124c;
+                br5Var3.presentFragment(new cg6(), true);
+                br5Var3.f6010Q = true;
+                return;
+            case 28:
+                ((ar5) obj).finish();
+                Looper myLooper = Looper.myLooper();
+                if (myLooper != null) {
+                    myLooper.quit();
+                    return;
+                }
+                return;
+            default:
+                kr5 kr5Var = (kr5) obj;
+                kr5Var.f38472f.f41391e.smoothScrollTo(0, kr5Var.getHeight());
+                return;
         }
     }
 }

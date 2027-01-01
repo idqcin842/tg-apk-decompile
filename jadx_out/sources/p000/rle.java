@@ -1,125 +1,43 @@
 package p000;
 
-import android.app.ActionBar;
-import android.app.Activity;
-import android.app.Dialog;
-import android.content.DialogInterface;
-import android.os.Build;
-import android.view.KeyEvent;
-import android.view.View;
-import android.view.Window;
-import java.lang.reflect.Field;
-import java.lang.reflect.InvocationTargetException;
-import java.lang.reflect.Method;
+import java.util.Arrays;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class rle {
+public final class rle {
 
     /* renamed from: a */
-    public static boolean f63839a = false;
+    public final byte f66726a;
 
     /* renamed from: b */
-    public static Method f63840b = null;
+    public final byte[] f66727b;
 
     /* renamed from: c */
-    public static boolean f63841c = false;
+    public final int f66728c;
 
     /* renamed from: d */
-    public static Field f63842d;
+    public final int f66729d;
 
-    /* JADX WARN: Removed duplicated region for block: B:55:0x00b7  */
-    /* JADX WARN: Removed duplicated region for block: B:62:? A[RETURN, SYNTHETIC] */
-    /* renamed from: a */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public static boolean m23649a(tt5 tt5Var, View view, Window.Callback callback, KeyEvent keyEvent) {
-        DialogInterface.OnKeyListener onKeyListener;
-        Window window;
-        boolean z = false;
-        if (tt5Var != null) {
-            if (Build.VERSION.SDK_INT >= 28) {
-                return tt5Var.mo16922i(keyEvent);
-            }
-            if (callback instanceof Activity) {
-                Activity activity = (Activity) callback;
-                activity.onUserInteraction();
-                Window window2 = activity.getWindow();
-                if (window2.hasFeature(8)) {
-                    ActionBar actionBar = activity.getActionBar();
-                    if (keyEvent.getKeyCode() == 82 && actionBar != null) {
-                        if (!f63839a) {
-                            try {
-                                f63840b = actionBar.getClass().getMethod("onMenuKeyEvent", KeyEvent.class);
-                            } catch (NoSuchMethodException unused) {
-                            }
-                            f63839a = true;
-                        }
-                        Method method = f63840b;
-                        if (method != null) {
-                            try {
-                                Object invoke = method.invoke(actionBar, keyEvent);
-                                if (invoke != null) {
-                                    z = ((Boolean) invoke).booleanValue();
-                                }
-                            } catch (IllegalAccessException | InvocationTargetException unused2) {
-                            }
-                        }
-                        if (z) {
-                            return true;
-                        }
-                    }
-                }
-                if (window2.superDispatchKeyEvent(keyEvent)) {
-                    return true;
-                }
-                View decorView = window2.getDecorView();
-                if (mdc.m15535c(decorView, keyEvent)) {
-                    return true;
-                }
-                return keyEvent.dispatch(activity, decorView != null ? decorView.getKeyDispatcherState() : null, activity);
-            }
-            if (callback instanceof Dialog) {
-                Dialog dialog = (Dialog) callback;
-                if (!f63841c) {
-                    try {
-                        Field declaredField = Dialog.class.getDeclaredField("mOnKeyListener");
-                        f63842d = declaredField;
-                        declaredField.setAccessible(true);
-                    } catch (NoSuchFieldException unused3) {
-                    }
-                    f63841c = true;
-                }
-                Field field = f63842d;
-                if (field != null) {
-                    try {
-                        onKeyListener = (DialogInterface.OnKeyListener) field.get(dialog);
-                    } catch (IllegalAccessException unused4) {
-                    }
-                    if (onKeyListener == null && onKeyListener.onKey(dialog, keyEvent.getKeyCode(), keyEvent)) {
-                        return true;
-                    }
-                    window = dialog.getWindow();
-                    if (!window.superDispatchKeyEvent(keyEvent)) {
-                        return true;
-                    }
-                    View decorView2 = window.getDecorView();
-                    if (mdc.m15535c(decorView2, keyEvent)) {
-                        return true;
-                    }
-                    return keyEvent.dispatch(dialog, decorView2 != null ? decorView2.getKeyDispatcherState() : null, dialog);
-                }
-                onKeyListener = null;
-                if (onKeyListener == null) {
-                }
-                window = dialog.getWindow();
-                if (!window.superDispatchKeyEvent(keyEvent)) {
-                }
-            } else if ((view != null && mdc.m15535c(view, keyEvent)) || tt5Var.mo16922i(keyEvent)) {
-                return true;
-            }
+    /* JADX WARN: Multi-variable type inference failed */
+    public rle(int i, int i2, int i3, byte[] bArr) {
+        this.f66726a = i;
+        this.f66727b = bArr;
+        this.f66728c = i2;
+        this.f66729d = i3;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        return false;
+        if (obj == null || rle.class != obj.getClass()) {
+            return false;
+        }
+        rle rleVar = (rle) obj;
+        return this.f66726a == rleVar.f66726a && this.f66728c == rleVar.f66728c && this.f66729d == rleVar.f66729d && Arrays.equals(this.f66727b, rleVar.f66727b);
+    }
+
+    public final int hashCode() {
+        return ((((Arrays.hashCode(this.f66727b) + (this.f66726a * 31)) * 31) + this.f66728c) * 31) + this.f66729d;
     }
 }

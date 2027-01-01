@@ -1,58 +1,30 @@
 package p000;
 
-import android.os.Bundle;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class c6d {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class c6d extends TLObject {
+    public zfc reactions_by_emotion_graph;
+    public zfc views_graph;
 
-    /* renamed from: a */
-    public Boolean f7769a;
-
-    /* renamed from: b */
-    public boolean f7770b;
-
-    /* renamed from: c */
-    public final /* synthetic */ td0 f7771c;
-
-    /* renamed from: d */
-    public final int f7772d;
-
-    /* renamed from: e */
-    public final Bundle f7773e;
-
-    /* renamed from: f */
-    public final /* synthetic */ td0 f7774f;
-
-    public c6d(td0 td0Var, int i, Bundle bundle) {
-        this.f7774f = td0Var;
-        Boolean bool = Boolean.TRUE;
-        this.f7771c = td0Var;
-        this.f7769a = bool;
-        this.f7770b = false;
-        this.f7772d = i;
-        this.f7773e = bundle;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "stats.storyStats";
     }
 
-    /* renamed from: a */
-    public abstract boolean mo3683a();
-
-    /* renamed from: b */
-    public abstract void mo3684b(hq2 hq2Var);
-
-    /* renamed from: c */
-    public final void m3685c() {
-        m3686d();
-        td0 td0Var = this.f7771c;
-        synchronized (td0Var.f69971q) {
-            td0Var.f69971q.remove(this);
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.views_graph = zfc.m34066a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.reactions_by_emotion_graph = zfc.m34066a(inputSerializedData, inputSerializedData.readInt32(z), z);
     }
 
-    /* renamed from: d */
-    public final void m3686d() {
-        synchronized (this) {
-            this.f7769a = null;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1355613820);
+        this.views_graph.serializeToStream(outputSerializedData);
+        this.reactions_by_emotion_graph.serializeToStream(outputSerializedData);
     }
 }

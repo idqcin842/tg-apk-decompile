@@ -1,32 +1,60 @@
 package p000;
 
-import java.util.Set;
+import java.util.function.IntSupplier;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class sp2 extends gp2 {
+public final class sp2 extends lp2 {
 
     /* renamed from: d */
-    public Object f67286d;
+    public int f70196d;
+
+    /* renamed from: e */
+    public IntSupplier f70197e;
+
+    /* renamed from: f */
+    public int f70198f;
+
+    /* renamed from: g */
+    public int f70199g;
+
+    /* renamed from: h */
+    public Integer f70200h;
 
     /* renamed from: u */
-    public final tp2 m24863u(up2 up2Var) {
-        tp2 tp2Var = new tp2(m9749s(), (Set) this.f67286d, this.f24612a);
-        m9747q(up2Var, tp2Var);
-        return tp2Var;
+    public final void m27265u() {
+        this.f70200h = 25;
     }
 
     /* renamed from: v */
-    public final vp2 m24864v(up2 up2Var) {
-        vp2 vp2Var = new vp2(this.f24612a, m9749s(), (String) this.f67286d);
-        m9747q(up2Var, vp2Var);
-        return vp2Var;
+    public final tp2 m27266v(iv6 iv6Var) {
+        IntSupplier uo9Var;
+        IntSupplier intSupplier = this.f70197e;
+        if (intSupplier != null) {
+            uo9Var = intSupplier;
+        } else {
+            int i = this.f70196d;
+            m15827r(i >= this.f70198f && i <= this.f70199g, Integer.valueOf(i));
+            uo9Var = new uo9(this.f70196d);
+        }
+        tp2 tp2Var = new tp2(m15828s(), uo9Var, this.f70198f, this.f70199g, this.f70200h, this.f41215a);
+        m15826q(iv6Var, tp2Var);
+        return tp2Var;
     }
 
     /* renamed from: w */
-    public final wp2 m24865w(up2 up2Var) {
-        wp2 wp2Var = new wp2(m9749s(), (Set) this.f67286d, this.f24612a);
-        m9747q(up2Var, wp2Var);
-        return wp2Var;
+    public final void m27267w(int i) {
+        this.f70196d = i;
+        this.f70197e = null;
+    }
+
+    /* renamed from: x */
+    public final void m27268x(int i, int i2) {
+        if (i > i2) {
+            kp5.m14729j(AbstractC0409hx.m11228i(i, i2, "range ", ".."));
+        } else {
+            this.f70198f = i;
+            this.f70199g = i2;
+        }
     }
 }

@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/Vector;
 .super Lorg/telegram/tgnet/TLObject;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -186,15 +186,15 @@
 
     .line 14
     .line 15
-    new-instance v0, Lxub;
+    new-instance v0, Lt1e;
 
     .line 16
     .line 17
-    const/16 v1, 0x10
+    const/16 v1, 0x1c
 
     .line 18
     .line 19
-    invoke-direct {v0, v1}, Lxub;-><init>(B)V
+    invoke-direct {v0, v1}, Lt1e;-><init>(B)V
 
     .line 20
     .line 21
@@ -220,7 +220,7 @@
             "Lorg/telegram/tgnet/InputSerializedData;",
             "IZ)",
             "Lorg/telegram/tgnet/Vector<",
-            "Lorg/telegram/tgnet/Vector$Int;",
+            "Lorg/telegram/tgnet/Vector$Long;",
             ">;"
         }
     .end annotation
@@ -255,15 +255,15 @@
 
     .line 14
     .line 15
-    new-instance v0, Lxub;
+    new-instance v0, Lt1e;
 
     .line 16
     .line 17
-    const/16 v1, 0x10
+    const/16 v1, 0x1d
 
     .line 18
     .line 19
-    invoke-direct {v0, v1}, Lxub;-><init>(B)V
+    invoke-direct {v0, v1}, Lt1e;-><init>(B)V
 
     .line 20
     .line 21
@@ -327,12 +327,204 @@
     return-object p1
 .end method
 
+.method public static synthetic a(Lorg/telegram/tgnet/OutputSerializedData;Lorg/telegram/tgnet/TLEnum;)V
+    .locals 0
+
+    .line 1
+    invoke-static {p0, p1}, Lorg/telegram/tgnet/Vector;->lambda$serializeEnum$0(Lorg/telegram/tgnet/OutputSerializedData;Lorg/telegram/tgnet/TLEnum;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
 .method public static deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
-    .locals 4
+    .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Lorg/telegram/tgnet/TLObject;",
+            ">(",
+            "Lorg/telegram/tgnet/InputSerializedData;",
+            "Lorg/telegram/tgnet/Vector$TLDeserializer<",
+            "TT;>;Z)",
+            "Ljava/util/ArrayList<",
+            "TT;>;"
+        }
+    .end annotation
+
+    .line 70
+    invoke-static {p0, p1, p2}, Lorg/telegram/tgnet/Vector;->deserializeBoxed(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private static deserialize(Lorg/telegram/tgnet/InputSerializedData;Luwe;Z)Ljava/util/ArrayList;
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Lorg/telegram/tgnet/InputSerializedData;",
+            "Luwe;",
+            "Z)",
+            "Ljava/util/ArrayList<",
+            "TT;>;"
+        }
+    .end annotation
+
+    .line 1
+    invoke-interface {p0, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    const v1, 0x1cb5c415
+
+    .line 6
+    .line 7
+    .line 8
+    if-eq v0, v1, :cond_0
+
+    .line 9
+    .line 10
+    const-string p1, "Vector"
+
+    .line 11
+    .line 12
+    invoke-static {p0, p1, v0, p2}, Lorg/telegram/tgnet/TLParseException;->doThrowOrLog(Lorg/telegram/tgnet/InputSerializedData;Ljava/lang/String;IZ)V
+
+    .line 13
+    .line 14
+    .line 15
+    new-instance p0, Ljava/util/ArrayList;
+
+    .line 16
+    .line 17
+    invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 18
+    .line 19
+    .line 20
+    return-object p0
+
+    .line 21
+    :cond_0
+    invoke-interface {p0, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 22
+    .line 23
+    .line 24
+    move-result v1
+
+    .line 25
+    invoke-interface {p0}, Lorg/telegram/tgnet/InputSerializedData;->remaining()I
+
+    .line 26
+    .line 27
+    .line 28
+    move-result v2
+
+    .line 29
+    const/4 v3, 0x1
+
+    .line 30
+    invoke-static {v1, v3, v2}, Lorg/telegram/tgnet/Vector;->validateSize(III)Z
+
+    .line 31
+    .line 32
+    .line 33
+    move-result v2
+
+    .line 34
+    if-nez v2, :cond_1
+
+    .line 35
+    .line 36
+    const-string p1, "VectorWrongSize"
+
+    .line 37
+    .line 38
+    invoke-static {p0, p1, v0, p2}, Lorg/telegram/tgnet/TLParseException;->doThrowOrLog(Lorg/telegram/tgnet/InputSerializedData;Ljava/lang/String;IZ)V
+
+    .line 39
+    .line 40
+    .line 41
+    new-instance p0, Ljava/util/ArrayList;
+
+    .line 42
+    .line 43
+    invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 44
+    .line 45
+    .line 46
+    return-object p0
+
+    .line 47
+    :cond_1
+    new-instance p0, Ljava/util/ArrayList;
+
+    .line 48
+    .line 49
+    invoke-direct {p0, v1}, Ljava/util/ArrayList;-><init>(I)V
+
+    .line 50
+    .line 51
+    .line 52
+    const/4 v0, 0x0
+
+    .line 53
+    :goto_0
+    if-ge v0, v1, :cond_2
+
+    .line 54
+    .line 55
+    invoke-static {p2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 56
+    .line 57
+    .line 58
+    move-result-object v2
+
+    .line 59
+    invoke-interface {p1, v2}, Luwe;->a(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-object v2
+
+    .line 63
+    invoke-virtual {p0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 64
+    .line 65
+    .line 66
+    add-int/lit8 v0, v0, 0x1
+
+    .line 67
+    .line 68
+    goto :goto_0
+
+    .line 69
+    :cond_2
+    return-object p0
+.end method
+
+.method private static deserializeBoxed(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
             ">(",
             "Lorg/telegram/tgnet/InputSerializedData;",
             "Lorg/telegram/tgnet/Vector$TLDeserializer<",
@@ -460,7 +652,7 @@
     move-result v3
 
     .line 59
-    invoke-interface {p1, p0, v3, p2}, Lorg/telegram/tgnet/Vector$TLDeserializer;->deserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+    invoke-interface {p1, p0, v3, p2}, Lorg/telegram/tgnet/Vector$TLDeserializer;->deserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Ljava/lang/Object;
 
     .line 60
     .line 61
@@ -489,103 +681,6 @@
     return-object v0
 .end method
 
-.method private static deserialize(Lorg/telegram/tgnet/InputSerializedData;Lw8c;Z)Ljava/util/ArrayList;
-    .locals 4
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "<T:",
-            "Ljava/lang/Object;",
-            ">(",
-            "Lorg/telegram/tgnet/InputSerializedData;",
-            "Lw8c;",
-            "Z)",
-            "Ljava/util/ArrayList<",
-            "TT;>;"
-        }
-    .end annotation
-
-    .line 72
-    invoke-interface {p0, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
-
-    move-result v0
-
-    const v1, 0x1cb5c415
-
-    if-eq v0, v1, :cond_0
-
-    .line 73
-    const-string p1, "Vector"
-
-    invoke-static {p0, p1, v0, p2}, Lorg/telegram/tgnet/TLParseException;->doThrowOrLog(Lorg/telegram/tgnet/InputSerializedData;Ljava/lang/String;IZ)V
-
-    .line 74
-    new-instance p0, Ljava/util/ArrayList;
-
-    invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
-
-    return-object p0
-
-    .line 75
-    :cond_0
-    invoke-interface {p0, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
-
-    move-result v1
-
-    .line 76
-    invoke-interface {p0}, Lorg/telegram/tgnet/InputSerializedData;->remaining()I
-
-    move-result v2
-
-    const/4 v3, 0x1
-
-    invoke-static {v1, v3, v2}, Lorg/telegram/tgnet/Vector;->validateSize(III)Z
-
-    move-result v2
-
-    if-nez v2, :cond_1
-
-    .line 77
-    const-string p1, "VectorWrongSize"
-
-    invoke-static {p0, p1, v0, p2}, Lorg/telegram/tgnet/TLParseException;->doThrowOrLog(Lorg/telegram/tgnet/InputSerializedData;Ljava/lang/String;IZ)V
-
-    .line 78
-    new-instance p0, Ljava/util/ArrayList;
-
-    invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
-
-    return-object p0
-
-    .line 79
-    :cond_1
-    new-instance p0, Ljava/util/ArrayList;
-
-    invoke-direct {p0, v1}, Ljava/util/ArrayList;-><init>(I)V
-
-    const/4 v0, 0x0
-
-    :goto_0
-    if-ge v0, v1, :cond_2
-
-    .line 80
-    invoke-static {p2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    move-result-object v2
-
-    invoke-interface {p1, v2}, Lw8c;->a(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v2
-
-    invoke-virtual {p0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    add-int/lit8 v0, v0, 0x1
-
-    goto :goto_0
-
-    :cond_2
-    return-object p0
-.end method
-
 .method public static deserializeByteArray(Lorg/telegram/tgnet/InputSerializedData;Z)Ljava/util/ArrayList;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
@@ -604,19 +699,19 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lj9c;
+    new-instance v0, Lhxe;
 
     .line 5
     .line 6
     const/4 v1, 0x3
 
     .line 7
-    invoke-direct {v0, p0, v1}, Lj9c;-><init>(Lorg/telegram/tgnet/InputSerializedData;B)V
+    invoke-direct {v0, p0, v1}, Lhxe;-><init>(Lorg/telegram/tgnet/InputSerializedData;B)V
 
     .line 8
     .line 9
     .line 10
-    invoke-static {p0, v0, p1}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lw8c;Z)Ljava/util/ArrayList;
+    invoke-static {p0, v0, p1}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Luwe;Z)Ljava/util/ArrayList;
 
     .line 11
     .line 12
@@ -624,6 +719,33 @@
     move-result-object p0
 
     .line 14
+    return-object p0
+.end method
+
+.method public static deserializeEnum(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T::",
+            "Lorg/telegram/tgnet/TLEnum;",
+            ">(",
+            "Lorg/telegram/tgnet/InputSerializedData;",
+            "Lorg/telegram/tgnet/Vector$TLDeserializer<",
+            "TT;>;Z)",
+            "Ljava/util/ArrayList<",
+            "TT;>;"
+        }
+    .end annotation
+
+    .line 1
+    invoke-static {p0, p1, p2}, Lorg/telegram/tgnet/Vector;->deserializeBoxed(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
     return-object p0
 .end method
 
@@ -646,19 +768,19 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lj9c;
+    new-instance v0, Lhxe;
 
     .line 5
     .line 6
     const/4 v1, 0x1
 
     .line 7
-    invoke-direct {v0, p0, v1}, Lj9c;-><init>(Lorg/telegram/tgnet/InputSerializedData;B)V
+    invoke-direct {v0, p0, v1}, Lhxe;-><init>(Lorg/telegram/tgnet/InputSerializedData;B)V
 
     .line 8
     .line 9
     .line 10
-    invoke-static {p0, v0, p1}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lw8c;Z)Ljava/util/ArrayList;
+    invoke-static {p0, v0, p1}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Luwe;Z)Ljava/util/ArrayList;
 
     .line 11
     .line 12
@@ -688,19 +810,19 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lj9c;
+    new-instance v0, Lhxe;
 
     .line 5
     .line 6
     const/4 v1, 0x0
 
     .line 7
-    invoke-direct {v0, p0, v1}, Lj9c;-><init>(Lorg/telegram/tgnet/InputSerializedData;B)V
+    invoke-direct {v0, p0, v1}, Lhxe;-><init>(Lorg/telegram/tgnet/InputSerializedData;B)V
 
     .line 8
     .line 9
     .line 10
-    invoke-static {p0, v0, p1}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lw8c;Z)Ljava/util/ArrayList;
+    invoke-static {p0, v0, p1}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Luwe;Z)Ljava/util/ArrayList;
 
     .line 11
     .line 12
@@ -730,19 +852,19 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lj9c;
+    new-instance v0, Lhxe;
 
     .line 5
     .line 6
     const/4 v1, 0x2
 
     .line 7
-    invoke-direct {v0, p0, v1}, Lj9c;-><init>(Lorg/telegram/tgnet/InputSerializedData;B)V
+    invoke-direct {v0, p0, v1}, Lhxe;-><init>(Lorg/telegram/tgnet/InputSerializedData;B)V
 
     .line 8
     .line 9
     .line 10
-    invoke-static {p0, v0, p1}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lw8c;Z)Ljava/util/ArrayList;
+    invoke-static {p0, v0, p1}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Luwe;Z)Ljava/util/ArrayList;
 
     .line 11
     .line 12
@@ -751,6 +873,18 @@
 
     .line 14
     return-object p0
+.end method
+
+.method private static synthetic lambda$serializeEnum$0(Lorg/telegram/tgnet/OutputSerializedData;Lorg/telegram/tgnet/TLEnum;)V
+    .locals 0
+
+    .line 1
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/TLEnum;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
 .end method
 
 .method public static serialize(Lorg/telegram/tgnet/OutputSerializedData;Ljava/util/ArrayList;)V
@@ -834,7 +968,7 @@
     return-void
 .end method
 
-.method public static serialize(Lorg/telegram/tgnet/OutputSerializedData;Lv8c;Ljava/util/ArrayList;)V
+.method public static serialize(Lorg/telegram/tgnet/OutputSerializedData;Ltwe;Ljava/util/ArrayList;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -842,7 +976,7 @@
             "Ljava/lang/Object;",
             ">(",
             "Lorg/telegram/tgnet/OutputSerializedData;",
-            "Lv8c;",
+            "Ltwe;",
             "Ljava/util/ArrayList<",
             "TT;>;)V"
         }
@@ -875,7 +1009,7 @@
 
     move-result-object v0
 
-    invoke-interface {p1, v0}, Lv8c;->a(Ljava/lang/Object;)V
+    invoke-interface {p1, v0}, Ltwe;->a(Ljava/lang/Object;)V
 
     add-int/lit8 p0, p0, 0x1
 
@@ -902,23 +1036,57 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lk9c;
+    new-instance v0, Lixe;
 
     .line 5
     .line 6
-    const/4 v1, 0x2
+    const/4 v1, 0x4
 
     .line 7
-    invoke-direct {v0, p0, v1}, Lk9c;-><init>(Lorg/telegram/tgnet/OutputSerializedData;B)V
+    invoke-direct {v0, p0, v1}, Lixe;-><init>(Lorg/telegram/tgnet/OutputSerializedData;B)V
 
     .line 8
     .line 9
     .line 10
-    invoke-static {p0, v0, p1}, Lorg/telegram/tgnet/Vector;->serialize(Lorg/telegram/tgnet/OutputSerializedData;Lv8c;Ljava/util/ArrayList;)V
+    invoke-static {p0, v0, p1}, Lorg/telegram/tgnet/Vector;->serialize(Lorg/telegram/tgnet/OutputSerializedData;Ltwe;Ljava/util/ArrayList;)V
 
     .line 11
     .line 12
     .line 13
+    return-void
+.end method
+
+.method public static serializeEnum(Lorg/telegram/tgnet/OutputSerializedData;Ljava/util/ArrayList;)V
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T::",
+            "Lorg/telegram/tgnet/TLEnum;",
+            ">(",
+            "Lorg/telegram/tgnet/OutputSerializedData;",
+            "Ljava/util/ArrayList<",
+            "TT;>;)V"
+        }
+    .end annotation
+
+    .line 1
+    new-instance v0, Lixe;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x3
+
+    .line 4
+    invoke-direct {v0, p0, v1}, Lixe;-><init>(Lorg/telegram/tgnet/OutputSerializedData;B)V
+
+    .line 5
+    .line 6
+    .line 7
+    invoke-static {p0, v0, p1}, Lorg/telegram/tgnet/Vector;->serialize(Lorg/telegram/tgnet/OutputSerializedData;Ltwe;Ljava/util/ArrayList;)V
+
+    .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
@@ -940,19 +1108,19 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lk9c;
+    new-instance v0, Lixe;
 
     .line 5
     .line 6
-    const/4 v1, 0x1
+    const/4 v1, 0x2
 
     .line 7
-    invoke-direct {v0, p0, v1}, Lk9c;-><init>(Lorg/telegram/tgnet/OutputSerializedData;B)V
+    invoke-direct {v0, p0, v1}, Lixe;-><init>(Lorg/telegram/tgnet/OutputSerializedData;B)V
 
     .line 8
     .line 9
     .line 10
-    invoke-static {p0, v0, p1}, Lorg/telegram/tgnet/Vector;->serialize(Lorg/telegram/tgnet/OutputSerializedData;Lv8c;Ljava/util/ArrayList;)V
+    invoke-static {p0, v0, p1}, Lorg/telegram/tgnet/Vector;->serialize(Lorg/telegram/tgnet/OutputSerializedData;Ltwe;Ljava/util/ArrayList;)V
 
     .line 11
     .line 12
@@ -978,19 +1146,19 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lk9c;
+    new-instance v0, Lixe;
 
     .line 5
     .line 6
-    const/4 v1, 0x0
+    const/4 v1, 0x1
 
     .line 7
-    invoke-direct {v0, p0, v1}, Lk9c;-><init>(Lorg/telegram/tgnet/OutputSerializedData;B)V
+    invoke-direct {v0, p0, v1}, Lixe;-><init>(Lorg/telegram/tgnet/OutputSerializedData;B)V
 
     .line 8
     .line 9
     .line 10
-    invoke-static {p0, v0, p1}, Lorg/telegram/tgnet/Vector;->serialize(Lorg/telegram/tgnet/OutputSerializedData;Lv8c;Ljava/util/ArrayList;)V
+    invoke-static {p0, v0, p1}, Lorg/telegram/tgnet/Vector;->serialize(Lorg/telegram/tgnet/OutputSerializedData;Ltwe;Ljava/util/ArrayList;)V
 
     .line 11
     .line 12
@@ -1016,19 +1184,19 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lk9c;
+    new-instance v0, Lixe;
 
     .line 5
     .line 6
-    const/4 v1, 0x3
+    const/4 v1, 0x0
 
     .line 7
-    invoke-direct {v0, p0, v1}, Lk9c;-><init>(Lorg/telegram/tgnet/OutputSerializedData;B)V
+    invoke-direct {v0, p0, v1}, Lixe;-><init>(Lorg/telegram/tgnet/OutputSerializedData;B)V
 
     .line 8
     .line 9
     .line 10
-    invoke-static {p0, v0, p1}, Lorg/telegram/tgnet/Vector;->serialize(Lorg/telegram/tgnet/OutputSerializedData;Lv8c;Ljava/util/ArrayList;)V
+    invoke-static {p0, v0, p1}, Lorg/telegram/tgnet/Vector;->serialize(Lorg/telegram/tgnet/OutputSerializedData;Ltwe;Ljava/util/ArrayList;)V
 
     .line 11
     .line 12
@@ -1119,7 +1287,7 @@
     move-result v4
 
     .line 16
-    invoke-interface {v3, p1, v4, p2}, Lorg/telegram/tgnet/Vector$TLDeserializer;->deserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+    invoke-interface {v3, p1, v4, p2}, Lorg/telegram/tgnet/Vector$TLDeserializer;->deserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Ljava/lang/Object;
 
     .line 17
     .line 18
@@ -1127,18 +1295,22 @@
     move-result-object v3
 
     .line 20
-    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    check-cast v3, Lorg/telegram/tgnet/TLObject;
 
     .line 21
     .line 22
-    .line 23
-    add-int/lit8 v1, v1, 0x1
+    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
+    .line 23
     .line 24
     .line 25
-    goto :goto_0
+    add-int/lit8 v1, v1, 0x1
 
     .line 26
+    .line 27
+    goto :goto_0
+
+    .line 28
     :cond_0
     return-void
 .end method

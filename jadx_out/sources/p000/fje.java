@@ -1,22 +1,30 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class fje implements lo7 {
+import org.telegram.tgnet.TLRPC;
 
-    /* renamed from: a */
-    public static final fje f18885a = new fje();
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class fje extends AbstractC0386ha {
 
-    static {
-        eqb.m6874x(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, new ygd(1)), 2)), 3)), 4)));
+    /* renamed from: c */
+    public final TLRPC.TL_forumTopic f18471c;
+
+    public fje(int i, TLRPC.TL_forumTopic tL_forumTopic) {
+        super(i, true);
+        this.f18471c = tL_forumTopic;
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        throw null;
+        if (obj != null && fje.class == obj.getClass()) {
+            fje fjeVar = (fje) obj;
+            int i = this.f26322a;
+            if (i == fjeVar.f26322a && i == 0 && this.f18471c.f52129id == fjeVar.f18471c.f52129id) {
+                return true;
+            }
+        }
+        return false;
     }
 }

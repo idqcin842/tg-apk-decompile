@@ -1,25 +1,25 @@
 .class public Lorg/telegram/messenger/AnimatedFileDrawableStream;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lm74;
+.implements Lc94;
 
 
 # instance fields
-.field public final E:Z
+.field public final H:Z
 
-.field public F:I
+.field public I:I
 
-.field public G:Z
+.field public J:Z
 
-.field public a:Ll74;
+.field public a:Lb94;
 
 .field public b:Ljava/util/concurrent/CountDownLatch;
 
 .field public final c:Lorg/telegram/tgnet/TLRPC$Document;
 
-.field public final d:Lvj5;
+.field public final d:Lfm5;
 
 .field public final e:Ljava/lang/Object;
 
@@ -41,7 +41,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lorg/telegram/tgnet/TLRPC$Document;Lvj5;Ljava/lang/Object;IZII)V
+.method public constructor <init>(Lorg/telegram/tgnet/TLRPC$Document;Lfm5;Ljava/lang/Object;IZII)V
     .locals 15
 
     .line 1
@@ -75,7 +75,7 @@
 
     .line 16
     .line 17
-    iput-object v5, p0, Lorg/telegram/messenger/AnimatedFileDrawableStream;->d:Lvj5;
+    iput-object v5, p0, Lorg/telegram/messenger/AnimatedFileDrawableStream;->d:Lfm5;
 
     .line 18
     .line 19
@@ -107,11 +107,11 @@
 
     .line 32
     .line 33
-    iput-boolean v7, p0, Lorg/telegram/messenger/AnimatedFileDrawableStream;->E:Z
+    iput-boolean v7, p0, Lorg/telegram/messenger/AnimatedFileDrawableStream;->H:Z
 
     .line 34
     .line 35
-    invoke-static {v0}, Lb84;->H(I)Lb84;
+    invoke-static {v0}, Lq94;->I(I)Lq94;
 
     .line 36
     .line 37
@@ -131,15 +131,15 @@
     .line 43
     .line 44
     .line 45
-    new-array v3, v0, [Ll74;
+    new-array v3, v0, [Lb94;
 
     .line 46
     .line 47
-    sget-object v14, Lb84;->K:Lhk3;
+    sget-object v14, Lq94;->N:Lwl3;
 
     .line 48
     .line 49
-    new-instance v1, Ln74;
+    new-instance v1, Ld94;
 
     .line 50
     .line 51
@@ -154,17 +154,17 @@
 
     .line 55
     .line 56
-    invoke-direct/range {v1 .. v13}, Ln74;-><init>(Lb84;[Ll74;Lorg/telegram/tgnet/TLRPC$Document;Lvj5;Ljava/lang/Object;ILm74;JZILjava/util/concurrent/CountDownLatch;)V
+    invoke-direct/range {v1 .. v13}, Ld94;-><init>(Lq94;[Lb94;Lorg/telegram/tgnet/TLRPC$Document;Lfm5;Ljava/lang/Object;ILc94;JZILjava/util/concurrent/CountDownLatch;)V
 
     .line 57
     .line 58
     .line 59
-    invoke-virtual {v14, v1}, Lhk3;->b(Ljava/lang/Runnable;)V
+    invoke-virtual {v14, v1}, Lwl3;->b(Ljava/lang/Runnable;)V
 
     .line 60
     .line 61
     .line 62
-    invoke-static {v13, v0}, Lb84;->a(Ljava/util/concurrent/CountDownLatch;Z)V
+    invoke-static {v13, v0}, Lq94;->a(Ljava/util/concurrent/CountDownLatch;Z)V
 
     .line 63
     .line 64
@@ -176,7 +176,7 @@
 
     .line 67
     .line 68
-    iput-object v0, p0, Lorg/telegram/messenger/AnimatedFileDrawableStream;->a:Ll74;
+    iput-object v0, p0, Lorg/telegram/messenger/AnimatedFileDrawableStream;->a:Lb94;
 
     .line 69
     .line 70
@@ -287,7 +287,7 @@
 
     .line 32
     .line 33
-    invoke-static {v1}, Lb84;->H(I)Lb84;
+    invoke-static {v1}, Lq94;->I(I)Lq94;
 
     .line 34
     .line 35
@@ -299,7 +299,7 @@
 
     .line 38
     .line 39
-    invoke-virtual {v1, v4, v3, v2}, Lb84;->b0(Lorg/telegram/tgnet/TLRPC$Document;ZZ)V
+    invoke-virtual {v1, v4, v3, v2}, Lq94;->c0(Lorg/telegram/tgnet/TLRPC$Document;ZZ)V
 
     .line 40
     .line 41
@@ -309,7 +309,7 @@
 
     .line 43
     .line 44
-    instance-of v4, v1, Lw07;
+    instance-of v4, v1, Lh27;
 
     .line 45
     .line 46
@@ -317,15 +317,15 @@
 
     .line 47
     .line 48
-    check-cast v1, Lw07;
+    check-cast v1, Lh27;
 
     .line 49
     .line 50
-    iget v4, v1, Lw07;->K1:I
+    iget v4, v1, Lh27;->K1:I
 
     .line 51
     .line 52
-    invoke-static {v4}, Lyl3;->q(I)Lyl3;
+    invoke-static {v4}, Lmn3;->q(I)Lmn3;
 
     .line 53
     .line 54
@@ -333,7 +333,7 @@
     move-result-object v4
 
     .line 56
-    invoke-virtual {v1}, Lw07;->f1()I
+    invoke-virtual {v1}, Lh27;->j1()I
 
     .line 57
     .line 58
@@ -341,7 +341,7 @@
     move-result v1
 
     .line 60
-    iget-object v4, v4, Lyl3;->H:Ljava/util/ArrayList;
+    iget-object v4, v4, Lmn3;->K:Ljava/util/ArrayList;
 
     .line 61
     .line 62
@@ -369,11 +369,11 @@
     move-result-object v6
 
     .line 73
-    check-cast v6, Lw07;
+    check-cast v6, Lh27;
 
     .line 74
     .line 75
-    iget-object v6, v6, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v6, v6, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 76
     .line 77
@@ -456,7 +456,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Lb84;->H(I)Lb84;
+    invoke-static {v0}, Lq94;->I(I)Lq94;
 
     .line 4
     .line 5
@@ -468,12 +468,12 @@
 
     .line 8
     .line 9
-    invoke-virtual {v1, v2}, Lb84;->g(Lorg/telegram/tgnet/TLRPC$Document;)V
+    invoke-virtual {v1, v2}, Lq94;->g(Lorg/telegram/tgnet/TLRPC$Document;)V
 
     .line 10
     .line 11
     .line 12
-    iget-object p0, p0, Lorg/telegram/messenger/AnimatedFileDrawableStream;->d:Lvj5;
+    iget-object p0, p0, Lorg/telegram/messenger/AnimatedFileDrawableStream;->d:Lfm5;
 
     .line 13
     .line 14
@@ -481,7 +481,7 @@
 
     .line 15
     .line 16
-    invoke-static {v0}, Lb84;->H(I)Lb84;
+    invoke-static {v0}, Lq94;->I(I)Lq94;
 
     .line 17
     .line 18
@@ -489,7 +489,7 @@
     move-result-object v1
 
     .line 20
-    iget-object v5, p0, Lvj5;->f:Lorg/telegram/tgnet/TLRPC$TL_fileLocationToBeDeprecated;
+    iget-object v5, p0, Lfm5;->f:Lorg/telegram/tgnet/TLRPC$TL_fileLocationToBeDeprecated;
 
     .line 21
     .line 22
@@ -509,7 +509,7 @@
 
     .line 27
     .line 28
-    invoke-virtual/range {v1 .. v7}, Lb84;->e(Lorg/telegram/tgnet/TLRPC$Document;Ldw9;Lguc;Lorg/telegram/tgnet/TLRPC$FileLocation;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual/range {v1 .. v7}, Lq94;->e(Lorg/telegram/tgnet/TLRPC$Document;Ldx9;Ljjf;Lorg/telegram/tgnet/TLRPC$FileLocation;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 29
     .line 30
@@ -608,7 +608,7 @@
 .end method
 
 .method public read(II)I
-    .locals 27
+    .locals 26
 
     .line 1
     move-object/from16 v7, p0
@@ -645,18 +645,18 @@
 
     .line 15
     .line 16
-    iget v0, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->F:I
+    iget v0, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->I:I
 
     .line 17
     .line 18
     add-int/2addr v0, v2
 
     .line 19
-    iput v0, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->F:I
+    iput v0, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->I:I
 
     .line 20
     .line 21
-    iget-boolean v3, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->G:Z
+    iget-boolean v3, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->J:Z
 
     .line 22
     .line 23
@@ -672,7 +672,7 @@
 
     .line 28
     .line 29
-    iput-boolean v2, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->G:Z
+    iput-boolean v2, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->J:Z
 
     .line 30
     .line 31
@@ -689,7 +689,7 @@
     .line 36
     .line 37
     .line 38
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 39
     .line 40
@@ -733,7 +733,7 @@
     .line 54
     .line 55
     :try_start_1
-    iget-object v0, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->a:Ll74;
+    iget-object v0, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->a:Lb94;
 
     .line 56
     .line 57
@@ -764,613 +764,609 @@
 
     .line 69
     .line 70
-    sget-object v11, Lorg/telegram/messenger/Utilities;->d:Lhk3;
+    sget-object v11, Lorg/telegram/messenger/Utilities;->d:Lwl3;
 
     .line 71
     .line 72
-    new-instance v18, Lir4;
+    new-instance v18, Ljt4;
 
     .line 73
     .line 74
-    const/16 v26, 0x4
+    move-object/from16 v19, v0
 
     .line 75
     .line 76
-    move-object/from16 v19, v0
+    move-object/from16 v25, v1
 
     .line 77
     .line 78
-    move-object/from16 v25, v1
+    move-wide/from16 v23, v5
 
     .line 79
     .line 80
-    move-wide/from16 v23, v5
+    move-wide/from16 v21, v8
 
     .line 81
     .line 82
-    move-wide/from16 v21, v8
+    move-object/from16 v20, v10
 
     .line 83
     .line 84
-    move-object/from16 v20, v10
+    invoke-direct/range {v18 .. v25}, Ljt4;-><init>(Lb94;[JJJLjava/util/concurrent/CountDownLatch;)V
 
     .line 85
     .line 86
-    invoke-direct/range {v18 .. v26}, Lir4;-><init>(Ljava/lang/Object;Ljava/io/Serializable;JJLjava/lang/Object;B)V
-
     .line 87
-    .line 88
-    .line 89
     move-object/from16 v0, v18
 
-    .line 90
-    .line 91
-    invoke-virtual {v11, v0}, Lhk3;->b(Ljava/lang/Runnable;)V
+    .line 88
+    .line 89
+    invoke-virtual {v11, v0}, Lwl3;->b(Ljava/lang/Runnable;)V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_2
 
+    .line 90
+    .line 91
     .line 92
-    .line 93
-    .line 94
     :try_start_2
     invoke-virtual/range {v25 .. v25}, Ljava/util/concurrent/CountDownLatch;->await()V
     :try_end_2
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_0
 
+    .line 93
+    .line 94
     .line 95
-    .line 96
-    .line 97
     :catch_0
     :try_start_3
     aget-wide v18, v20, v15
     :try_end_3
     .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_2
 
-    .line 98
-    .line 99
+    .line 96
+    .line 97
     :try_start_4
     iget-boolean v0, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->x:Z
 
+    .line 98
+    .line 99
+    if-nez v0, :cond_3
+
     .line 100
     .line 101
-    if-nez v0, :cond_3
+    aget-wide v0, v20, v2
 
     .line 102
     .line 103
-    aget-wide v0, v20, v2
+    cmp-long v0, v0, v16
 
     .line 104
     .line 105
-    cmp-long v0, v0, v16
+    if-eqz v0, :cond_3
 
     .line 106
     .line 107
-    if-eqz v0, :cond_3
+    iput-boolean v2, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->x:Z
 
     .line 108
     .line 109
-    iput-boolean v2, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->x:Z
+    iget-object v0, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->a:Lb94;
 
     .line 110
     .line 111
-    iget-object v0, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->a:Ll74;
+    iget-object v0, v0, Lb94;->I0:Ljava/io/File;
 
     .line 112
     .line 113
-    iget-object v0, v0, Ll74;->L0:Ljava/io/File;
+    invoke-virtual {v0}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
 
     .line 114
     .line 115
-    invoke-virtual {v0}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
-
     .line 116
-    .line 117
-    .line 118
     move-result-object v0
 
-    .line 119
+    .line 117
     iput-object v0, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->y:Ljava/lang/String;
 
-    .line 120
-    .line 121
+    .line 118
+    .line 119
     :cond_3
     cmp-long v0, v18, v16
 
+    .line 120
+    .line 121
+    if-nez v0, :cond_b
+
     .line 122
     .line 123
-    if-nez v0, :cond_b
+    iget-object v1, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->n:Ljava/lang/Object;
 
     .line 124
     .line 125
-    iget-object v1, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->n:Ljava/lang/Object;
-
-    .line 126
-    .line 127
     monitor-enter v1
     :try_end_4
     .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_1
 
-    .line 128
+    .line 126
     :try_start_5
     iget-boolean v0, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->h:Z
 
+    .line 127
+    .line 128
+    if-eqz v0, :cond_4
+
     .line 129
     .line 130
-    if-eqz v0, :cond_4
+    invoke-virtual {v7}, Lorg/telegram/messenger/AnimatedFileDrawableStream;->c()V
 
     .line 131
     .line 132
-    invoke-virtual {v7}, Lorg/telegram/messenger/AnimatedFileDrawableStream;->c()V
-
     .line 133
-    .line 134
-    .line 135
     monitor-exit v1
 
-    .line 136
+    .line 134
     return v15
 
-    .line 137
+    .line 135
     :cond_4
     monitor-exit v1
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_1
 
-    .line 138
+    .line 136
     :try_start_6
     new-instance v0, Ljava/util/concurrent/CountDownLatch;
 
-    .line 139
-    .line 140
+    .line 137
+    .line 138
     invoke-direct {v0, v2}, Ljava/util/concurrent/CountDownLatch;-><init>(I)V
 
+    .line 139
+    .line 140
     .line 141
+    iput-object v0, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->b:Ljava/util/concurrent/CountDownLatch;
+
     .line 142
     .line 143
-    iput-object v0, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->b:Ljava/util/concurrent/CountDownLatch;
+    iget-object v0, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->a:Lb94;
 
     .line 144
     .line 145
-    iget-object v0, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->a:Ll74;
+    iget-boolean v0, v0, Lb94;->Y:Z
 
     .line 146
     .line 147
-    iget-boolean v0, v0, Ll74;->Z:Z
+    if-nez v0, :cond_5
 
     .line 148
     .line 149
-    if-nez v0, :cond_5
+    iget-wide v0, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->r:J
 
     .line 150
     .line 151
-    iget-wide v0, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->r:J
+    cmp-long v0, v0, v21
 
     .line 152
     .line 153
-    cmp-long v0, v0, v21
+    if-nez v0, :cond_5
 
     .line 154
     .line 155
-    if-nez v0, :cond_5
+    iget-boolean v0, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->w:Z
 
     .line 156
     .line 157
-    iget-boolean v0, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->w:Z
+    if-nez v0, :cond_5
 
     .line 158
     .line 159
-    if-nez v0, :cond_5
-
-    .line 160
-    .line 161
     move v14, v2
 
-    .line 162
+    .line 160
     move/from16 v20, v15
 
-    .line 163
-    .line 164
+    .line 161
+    .line 162
     goto :goto_2
 
-    .line 165
+    .line 163
     :cond_5
     iget v0, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->f:I
 
+    .line 164
+    .line 165
+    invoke-static {v0}, Lq94;->I(I)Lq94;
+
     .line 166
     .line 167
-    invoke-static {v0}, Lb84;->H(I)Lb84;
-
     .line 168
-    .line 169
-    .line 170
     move-result-object v1
 
-    .line 171
+    .line 169
     iget-object v3, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->c:Lorg/telegram/tgnet/TLRPC$Document;
+
+    .line 170
+    .line 171
+    iget-object v4, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->d:Lfm5;
 
     .line 172
     .line 173
-    iget-object v4, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->d:Lvj5;
+    iget-object v5, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->e:Ljava/lang/Object;
 
     .line 174
     .line 175
-    iget-object v5, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->e:Ljava/lang/Object;
+    iget-boolean v10, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->w:Z
 
     .line 176
     .line 177
-    iget-boolean v10, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->w:Z
+    iget-boolean v6, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->H:Z
 
     .line 178
     .line 179
-    iget-boolean v6, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->E:Z
+    if-nez v3, :cond_6
 
     .line 180
     .line 181
-    if-nez v3, :cond_6
-
-    .line 182
-    .line 183
     move v11, v2
 
-    .line 184
+    .line 182
     goto :goto_1
 
-    .line 185
+    .line 183
     :cond_6
     move v11, v15
 
-    .line 186
+    .line 184
     :goto_1
     new-instance v12, Ljava/util/concurrent/CountDownLatch;
 
-    .line 187
-    .line 188
+    .line 185
+    .line 186
     invoke-direct {v12, v2}, Ljava/util/concurrent/CountDownLatch;-><init>(I)V
 
+    .line 187
+    .line 188
     .line 189
-    .line 190
-    .line 191
     move v0, v2
 
+    .line 190
+    new-array v2, v0, [Lb94;
+
+    .line 191
     .line 192
-    new-array v2, v0, [Ll74;
+    sget-object v8, Lq94;->N:Lwl3;
 
     .line 193
     .line 194
-    sget-object v8, Lb84;->K:Lhk3;
-
-    .line 195
-    .line 196
     move v9, v0
 
-    .line 197
-    new-instance v0, Ln74;
+    .line 195
+    new-instance v0, Ld94;
 
-    .line 198
-    .line 199
+    .line 196
+    .line 197
     move v14, v9
 
-    .line 200
+    .line 198
     move/from16 v20, v15
 
-    .line 201
-    .line 202
+    .line 199
+    .line 200
     move-object v15, v8
 
-    .line 203
+    .line 201
     move-wide/from16 v8, v21
+
+    .line 202
+    .line 203
+    invoke-direct/range {v0 .. v12}, Ld94;-><init>(Lq94;[Lb94;Lorg/telegram/tgnet/TLRPC$Document;Lfm5;Ljava/lang/Object;ILc94;JZILjava/util/concurrent/CountDownLatch;)V
 
     .line 204
     .line 205
-    invoke-direct/range {v0 .. v12}, Ln74;-><init>(Lb84;[Ll74;Lorg/telegram/tgnet/TLRPC$Document;Lvj5;Ljava/lang/Object;ILm74;JZILjava/util/concurrent/CountDownLatch;)V
-
     .line 206
+    move-wide/from16 v21, v8
+
     .line 207
     .line 208
-    move-wide/from16 v21, v8
+    invoke-virtual {v15, v0}, Lwl3;->b(Ljava/lang/Runnable;)V
 
     .line 209
     .line 210
-    invoke-virtual {v15, v0}, Lhk3;->b(Ljava/lang/Runnable;)V
-
     .line 211
+    invoke-static {v12, v14}, Lq94;->a(Ljava/util/concurrent/CountDownLatch;Z)V
+
     .line 212
     .line 213
-    invoke-static {v12, v14}, Lb84;->a(Ljava/util/concurrent/CountDownLatch;Z)V
-
     .line 214
+    aget-object v0, v2, v20
+
     .line 215
     .line 216
-    aget-object v0, v2, v20
+    iget-object v1, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->a:Lb94;
 
     .line 217
     .line 218
-    iget-object v1, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->a:Ll74;
+    if-eq v1, v0, :cond_7
 
     .line 219
     .line 220
-    if-eq v1, v0, :cond_7
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 221
     .line 222
-    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 223
+    sget-object v2, Lorg/telegram/messenger/Utilities;->d:Lwl3;
+
     .line 224
     .line 225
-    sget-object v2, Lorg/telegram/messenger/Utilities;->d:Lhk3;
+    new-instance v3, Ls84;
 
     .line 226
     .line 227
-    new-instance v3, Lc74;
+    invoke-direct {v3, v1, v7, v14}, Ls84;-><init>(Lb94;Lc94;B)V
 
     .line 228
     .line 229
-    invoke-direct {v3, v1, v7, v14}, Lc74;-><init>(Ll74;Lm74;B)V
-
     .line 230
+    invoke-virtual {v2, v3}, Lwl3;->b(Ljava/lang/Runnable;)V
+
     .line 231
     .line 232
-    invoke-virtual {v2, v3}, Lhk3;->b(Ljava/lang/Runnable;)V
-
     .line 233
+    iput-object v0, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->a:Lb94;
+
     .line 234
     .line 235
-    iput-object v0, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->a:Ll74;
-
-    .line 236
-    .line 237
     :cond_7
     add-long v8, v21, v18
 
-    .line 238
-    .line 239
+    .line 236
+    .line 237
     iput-wide v8, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->r:J
 
-    .line 240
-    .line 241
+    .line 238
+    .line 239
     :goto_2
     iget-object v1, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->n:Ljava/lang/Object;
 
-    .line 242
-    .line 243
+    .line 240
+    .line 241
     monitor-enter v1
     :try_end_6
     .catch Ljava/lang/Exception; {:try_start_6 .. :try_end_6} :catch_1
 
-    .line 244
+    .line 242
     :try_start_7
     iget-boolean v0, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->h:Z
 
-    .line 245
-    .line 246
+    .line 243
+    .line 244
     if-eqz v0, :cond_8
 
-    .line 247
-    .line 248
+    .line 245
+    .line 246
     const/4 v0, 0x0
 
-    .line 249
+    .line 247
     iput-object v0, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->b:Ljava/util/concurrent/CountDownLatch;
+
+    .line 248
+    .line 249
+    invoke-virtual {v7}, Lorg/telegram/messenger/AnimatedFileDrawableStream;->c()V
 
     .line 250
     .line 251
-    invoke-virtual {v7}, Lorg/telegram/messenger/AnimatedFileDrawableStream;->c()V
-
     .line 252
-    .line 253
-    .line 254
     monitor-exit v1
 
-    .line 255
+    .line 253
     return v20
 
-    .line 256
+    .line 254
     :cond_8
     monitor-exit v1
     :try_end_7
     .catchall {:try_start_7 .. :try_end_7} :catchall_0
 
-    .line 257
+    .line 255
     :try_start_8
     iget-boolean v0, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->w:Z
 
+    .line 256
+    .line 257
+    if-nez v0, :cond_9
+
     .line 258
     .line 259
-    if-nez v0, :cond_9
+    iget v0, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->f:I
 
     .line 260
     .line 261
-    iget v0, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->f:I
+    invoke-static {v0}, Lq94;->I(I)Lq94;
 
     .line 262
     .line 263
-    invoke-static {v0}, Lb84;->H(I)Lb84;
-
     .line 264
-    .line 265
-    .line 266
     move-result-object v0
 
-    .line 267
+    .line 265
     iget-object v1, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->c:Lorg/telegram/tgnet/TLRPC$Document;
+
+    .line 266
+    .line 267
+    move/from16 v2, v20
 
     .line 268
     .line 269
-    move/from16 v2, v20
+    invoke-virtual {v0, v1, v2, v14}, Lq94;->e0(Lorg/telegram/tgnet/TLRPC$Document;ZZ)V
 
     .line 270
     .line 271
-    invoke-virtual {v0, v1, v2, v14}, Lb84;->d0(Lorg/telegram/tgnet/TLRPC$Document;ZZ)V
-
     .line 272
-    .line 273
-    .line 274
     :cond_9
     iget-object v0, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->b:Ljava/util/concurrent/CountDownLatch;
 
+    .line 273
+    .line 274
+    if-eqz v0, :cond_a
+
     .line 275
     .line 276
-    if-eqz v0, :cond_a
+    iput-boolean v14, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->s:Z
 
     .line 277
     .line 278
-    iput-boolean v14, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->s:Z
+    invoke-virtual {v0}, Ljava/util/concurrent/CountDownLatch;->await()V
 
     .line 279
     .line 280
-    invoke-virtual {v0}, Ljava/util/concurrent/CountDownLatch;->await()V
-
     .line 281
-    .line 282
-    .line 283
     const/4 v2, 0x0
 
-    .line 284
+    .line 282
     iput-boolean v2, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->s:Z
     :try_end_8
     .catch Ljava/lang/Exception; {:try_start_8 .. :try_end_8} :catch_1
 
+    .line 283
+    .line 284
+    goto :goto_6
+
     .line 285
+    :cond_a
+    const/4 v2, 0x0
+
     .line 286
     goto :goto_6
 
     .line 287
-    :cond_a
-    const/4 v2, 0x0
-
-    .line 288
-    goto :goto_6
-
-    .line 289
     :goto_3
     :try_start_9
     monitor-exit v1
     :try_end_9
     .catchall {:try_start_9 .. :try_end_9} :catchall_0
 
-    .line 290
+    .line 288
     :try_start_a
     throw v0
     :try_end_a
     .catch Ljava/lang/Exception; {:try_start_a .. :try_end_a} :catch_1
 
-    .line 291
+    .line 289
     :catchall_0
     move-exception v0
 
-    .line 292
+    .line 290
     goto :goto_3
 
-    .line 293
+    .line 291
     :goto_4
     move-wide/from16 v3, v18
 
-    .line 294
-    .line 295
+    .line 292
+    .line 293
     goto :goto_7
 
-    .line 296
+    .line 294
     :goto_5
     :try_start_b
     monitor-exit v1
     :try_end_b
     .catchall {:try_start_b .. :try_end_b} :catchall_1
 
-    .line 297
+    .line 295
     :try_start_c
     throw v0
     :try_end_c
     .catch Ljava/lang/Exception; {:try_start_c .. :try_end_c} :catch_1
 
-    .line 298
+    .line 296
     :catchall_1
     move-exception v0
 
-    .line 299
+    .line 297
     goto :goto_5
 
-    .line 300
+    .line 298
     :cond_b
     move v14, v2
 
-    .line 301
+    .line 299
     move v2, v15
 
-    .line 302
+    .line 300
     :goto_6
     move v15, v2
 
-    .line 303
+    .line 301
     move v2, v14
 
-    .line 304
+    .line 302
     move-wide/from16 v3, v18
+
+    .line 303
+    .line 304
+    move/from16 v14, p2
 
     .line 305
     .line 306
-    move/from16 v14, p2
+    goto/16 :goto_0
 
     .line 307
     .line 308
-    goto/16 :goto_0
-
-    .line 309
-    .line 310
     :catch_1
     move-exception v0
 
-    .line 311
+    .line 309
     goto :goto_4
 
-    .line 312
+    .line 310
     :cond_c
     int-to-long v0, v13
 
-    .line 313
+    .line 311
     add-long/2addr v0, v3
 
-    .line 314
+    .line 312
     :try_start_d
     iput-wide v0, v7, Lorg/telegram/messenger/AnimatedFileDrawableStream;->r:J
     :try_end_d
     .catch Ljava/lang/Exception; {:try_start_d .. :try_end_d} :catch_2
 
-    .line 315
-    .line 316
+    .line 313
+    .line 314
     goto :goto_8
 
-    .line 317
+    .line 315
     :catch_2
     move-exception v0
 
-    .line 318
+    .line 316
     :goto_7
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
+    .line 317
+    .line 318
     .line 319
-    .line 320
-    .line 321
     :goto_8
     long-to-int v0, v3
 
-    .line 322
+    .line 320
     return v0
 
-    .line 323
+    .line 321
     :goto_9
     :try_start_e
     monitor-exit v1
     :try_end_e
     .catchall {:try_start_e .. :try_end_e} :catchall_2
 
-    .line 324
+    .line 322
     throw v0
 
-    .line 325
+    .line 323
     :catchall_2
     move-exception v0
 
-    .line 326
+    .line 324
     goto :goto_9
 .end method

@@ -1,328 +1,259 @@
 .class public final synthetic Lml6;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Lho6;
+.field public final synthetic a:B
 
-.field public final synthetic b:J
+.field public final synthetic b:[Z
 
-.field public final synthetic c:Lorg/telegram/tgnet/TLObject;
-
-.field public final synthetic d:Lorg/telegram/tgnet/TLRPC$TL_messages_search;
-
-.field public final synthetic e:J
-
-.field public final synthetic f:I
-
-.field public final synthetic h:B
-
-.field public final synthetic n:J
-
-.field public final synthetic r:Lorg/telegram/tgnet/TLRPC$User;
-
-.field public final synthetic s:Lorg/telegram/tgnet/TLRPC$Chat;
-
-.field public final synthetic w:Z
-
-.field public final synthetic x:Lb29;
+.field public final synthetic c:Lve;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lho6;JLorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_messages_search;JIIJLorg/telegram/tgnet/TLRPC$User;Lorg/telegram/tgnet/TLRPC$Chat;ZLb29;)V
+.method public synthetic constructor <init>(Lve;[ZB)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p3, p0, Lml6;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lml6;->c:Lve;
+
     .line 4
-    iput-object p1, p0, Lml6;->a:Lho6;
-
     .line 5
+    iput-object p2, p0, Lml6;->b:[Z
+
     .line 6
-    iput-wide p2, p0, Lml6;->b:J
-
     .line 7
-    .line 8
-    iput-object p4, p0, Lml6;->c:Lorg/telegram/tgnet/TLObject;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 8
     .line 9
     .line 10
-    iput-object p5, p0, Lml6;->d:Lorg/telegram/tgnet/TLRPC$TL_messages_search;
+    return-void
+.end method
+
+.method public synthetic constructor <init>([ZLve;B)V
+    .locals 0
 
     .line 11
-    .line 12
-    iput-wide p6, p0, Lml6;->e:J
+    iput-byte p3, p0, Lml6;->a:B
 
-    .line 13
-    .line 14
-    iput p8, p0, Lml6;->f:I
+    iput-object p1, p0, Lml6;->b:[Z
 
-    .line 15
-    .line 16
-    iput-byte p9, p0, Lml6;->h:B
+    iput-object p2, p0, Lml6;->c:Lve;
 
-    .line 17
-    .line 18
-    iput-wide p10, p0, Lml6;->n:J
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 19
-    .line 20
-    iput-object p12, p0, Lml6;->r:Lorg/telegram/tgnet/TLRPC$User;
-
-    .line 21
-    .line 22
-    iput-object p13, p0, Lml6;->s:Lorg/telegram/tgnet/TLRPC$Chat;
-
-    .line 23
-    .line 24
-    iput-boolean p14, p0, Lml6;->w:Z
-
-    .line 25
-    .line 26
-    iput-object p15, p0, Lml6;->x:Lb29;
-
-    .line 27
-    .line 28
     return-void
 .end method
 
 
 # virtual methods
 .method public final run()V
-    .locals 19
+    .locals 4
 
     .line 1
-    move-object/from16 v0, p0
+    iget-byte v0, p0, Lml6;->a:B
 
     .line 2
     .line 3
-    iget-object v1, v0, Lml6;->a:Lho6;
+    const/4 v1, 0x1
 
     .line 4
+    const/4 v2, 0x0
+
     .line 5
-    iget-object v2, v1, Lho6;->X0:[I
+    iget-object v3, p0, Lml6;->c:Lve;
 
     .line 6
     .line 7
-    iget-object v3, v1, Lho6;->Y0:[Z
+    iget-object p0, p0, Lml6;->b:[Z
 
     .line 8
     .line 9
-    iget-wide v4, v1, Lho6;->O0:J
+    packed-switch v0, :pswitch_data_0
 
     .line 10
     .line 11
-    move-wide v6, v4
-
     .line 12
-    iget-wide v4, v0, Lml6;->b:J
+    sget-object v0, Lorg/telegram/messenger/MediaController;->N1:Lj$/util/concurrent/ConcurrentHashMap;
 
     .line 13
     .line 14
-    cmp-long v6, v6, v4
+    aget-boolean p0, p0, v2
 
     .line 15
     .line 16
-    if-nez v6, :cond_2
+    if-nez p0, :cond_0
 
     .line 17
     .line 18
-    const/4 v6, 0x0
+    invoke-virtual {v3}, Lve;->show()V
 
     .line 19
-    iput v6, v1, Lho6;->N0:I
-
     .line 20
     .line 21
-    iget-object v7, v0, Lml6;->c:Lorg/telegram/tgnet/TLObject;
+    :cond_0
+    return-void
 
     .line 22
+    :pswitch_0
+    sget-object v0, Lorg/telegram/messenger/MediaController;->N1:Lj$/util/concurrent/ConcurrentHashMap;
+
     .line 23
-    iget-object v8, v0, Lml6;->d:Lorg/telegram/tgnet/TLRPC$TL_messages_search;
-
     .line 24
+    :try_start_0
+    invoke-virtual {v3}, Lve;->isShowing()Z
+
     .line 25
-    move-object v9, v2
-
     .line 26
-    move-object v10, v3
-
     .line 27
-    iget-wide v2, v0, Lml6;->e:J
+    move-result v0
 
     .line 28
-    .line 29
-    move v11, v6
+    if-eqz v0, :cond_1
 
+    .line 29
     .line 30
-    iget v6, v0, Lml6;->f:I
+    invoke-virtual {v3}, Lve;->dismiss()V
 
     .line 31
     .line 32
-    move-object v12, v7
-
     .line 33
-    iget-byte v7, v0, Lml6;->h:B
+    goto :goto_0
 
     .line 34
-    .line 35
-    iget-wide v13, v0, Lml6;->n:J
+    :cond_1
+    aput-boolean v1, p0, v2
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
+    .line 35
     .line 36
+    goto :goto_0
+
     .line 37
-    move v15, v11
+    :catch_0
+    move-exception p0
 
     .line 38
-    iget-object v11, v0, Lml6;->r:Lorg/telegram/tgnet/TLRPC$User;
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 39
     .line 40
-    move-object/from16 v16, v12
-
     .line 41
+    :goto_0
+    return-void
+
     .line 42
-    iget-object v12, v0, Lml6;->s:Lorg/telegram/tgnet/TLRPC$Chat;
+    :pswitch_1
+    sget-object v0, Lorg/telegram/messenger/MediaController;->N1:Lj$/util/concurrent/ConcurrentHashMap;
 
     .line 43
     .line 44
-    move-wide/from16 v17, v13
+    :try_start_1
+    invoke-virtual {v3}, Lve;->isShowing()Z
 
     .line 45
     .line 46
-    iget-boolean v13, v0, Lml6;->w:Z
-
     .line 47
+    move-result v0
+
     .line 48
-    iget-object v14, v0, Lml6;->x:Lb29;
+    if-eqz v0, :cond_2
 
     .line 49
     .line 50
-    if-eqz v16, :cond_1
+    invoke-virtual {v3}, Lve;->dismiss()V
 
     .line 51
     .line 52
-    move-object/from16 v15, v16
-
     .line 53
+    goto :goto_1
+
     .line 54
-    check-cast v15, Lorg/telegram/tgnet/TLRPC$messages_Messages;
+    :cond_2
+    aput-boolean v1, p0, v2
+    :try_end_1
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 
     .line 55
     .line 56
-    const/16 p0, 0x1
+    goto :goto_1
 
     .line 57
+    :catch_1
+    move-exception p0
+
     .line 58
-    iget-object v0, v15, Lorg/telegram/tgnet/TLRPC$messages_Messages;->messages:Ljava/util/ArrayList;
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 59
     .line 60
-    invoke-virtual {v0}, Ljava/util/ArrayList;->isEmpty()Z
-
     .line 61
-    .line 62
-    .line 63
-    move-result v0
+    :goto_1
+    return-void
 
+    .line 62
+    :pswitch_2
+    sget-object v0, Lorg/telegram/messenger/MediaController;->N1:Lj$/util/concurrent/ConcurrentHashMap;
+
+    .line 63
     .line 64
-    aput-boolean v0, v10, p0
+    aget-boolean p0, p0, v2
 
     .line 65
     .line 66
-    instance-of v0, v15, Lorg/telegram/tgnet/TLRPC$TL_messages_messagesSlice;
+    if-nez p0, :cond_3
 
     .line 67
     .line 68
-    if-eqz v0, :cond_0
+    invoke-virtual {v3}, Lve;->show()V
 
     .line 69
     .line 70
-    iget v0, v15, Lorg/telegram/tgnet/TLRPC$messages_Messages;->count:I
-
     .line 71
+    :cond_3
+    return-void
+
     .line 72
-    goto :goto_0
+    :pswitch_3
+    sget-object v0, Lorg/telegram/messenger/MediaController;->N1:Lj$/util/concurrent/ConcurrentHashMap;
 
     .line 73
-    :cond_0
-    iget-object v0, v15, Lorg/telegram/tgnet/TLRPC$messages_Messages;->messages:Ljava/util/ArrayList;
-
     .line 74
-    .line 75
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+    aget-boolean p0, p0, v2
 
+    .line 75
     .line 76
+    if-nez p0, :cond_4
+
     .line 77
     .line 78
-    move-result v0
+    invoke-virtual {v3}, Lve;->show()V
 
     .line 79
-    :goto_0
-    aput v0, v9, p0
-
     .line 80
     .line 81
-    move-object v0, v1
+    :cond_4
+    return-void
 
     .line 82
-    iget-object v1, v8, Lorg/telegram/tgnet/TLRPC$TL_messages_search;->q:Ljava/lang/String;
+    nop
 
     .line 83
-    .line 84
-    const/4 v10, 0x1
-
-    .line 85
-    move-wide/from16 v8, v17
-
-    .line 86
-    .line 87
-    invoke-virtual/range {v0 .. v14}, Lho6;->a2(Ljava/lang/String;JJIIJZLorg/telegram/tgnet/TLRPC$User;Lorg/telegram/tgnet/TLRPC$Chat;ZLb29;)V
-
-    .line 88
-    .line 89
-    .line 90
-    return-void
-
-    .line 91
-    :cond_1
-    move-object v0, v1
-
-    .line 92
-    const/16 p0, 0x1
-
-    .line 93
-    .line 94
-    aput-boolean p0, v10, p0
-
-    .line 95
-    .line 96
-    aput v15, v9, p0
-
-    .line 97
-    .line 98
-    iget-object v1, v8, Lorg/telegram/tgnet/TLRPC$TL_messages_search;->q:Ljava/lang/String;
-
-    .line 99
-    .line 100
-    const/4 v10, 0x1
-
-    .line 101
-    move-wide/from16 v8, v17
-
-    .line 102
-    .line 103
-    invoke-virtual/range {v0 .. v14}, Lho6;->a2(Ljava/lang/String;JJIIJZLorg/telegram/tgnet/TLRPC$User;Lorg/telegram/tgnet/TLRPC$Chat;ZLb29;)V
-
-    .line 104
-    .line 105
-    .line 106
-    :cond_2
-    return-void
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

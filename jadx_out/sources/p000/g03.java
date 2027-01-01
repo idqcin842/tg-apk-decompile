@@ -2,38 +2,30 @@ package p000;
 
 import java.util.List;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class g03 {
 
-    /* renamed from: c */
-    public static final b21 f20084c = new b21(new m01(2), lg7.f39274b);
-
-    /* renamed from: d */
-    public static final g03 f20085d;
-
-    /* renamed from: e */
-    public static final String f20086e;
-
-    /* renamed from: f */
-    public static final String f20087f;
-
     /* renamed from: a */
-    public final n69 f20088a;
+    public final kn5 f19761a;
 
     /* renamed from: b */
-    public final long f20089b;
+    public final long f19762b;
 
-    static {
-        zk5 zk5Var = bl5.f6061b;
-        f20085d = new g03(0L, n69.f44575e);
-        String str = m8c.f41573a;
-        f20086e = "0";
-        f20087f = "1";
-    }
+    /* renamed from: c */
+    public final long f19763c;
 
-    public g03(long j, List list) {
-        this.f20088a = bl5.m2958w(f20084c, list);
-        this.f20089b = j;
+    /* renamed from: d */
+    public final long f19764d;
+
+    public g03(long j, long j2, List list) {
+        this.f19761a = kn5.m14649q(list);
+        this.f19762b = j;
+        this.f19763c = j2;
+        long j3 = -9223372036854775807L;
+        if (j != -9223372036854775807L && j2 != -9223372036854775807L) {
+            j3 = j + j2;
+        }
+        this.f19764d = j3;
     }
 }

@@ -1,146 +1,184 @@
 package p000;
 
 import android.graphics.Bitmap;
-import android.graphics.Canvas;
-import android.graphics.ColorFilter;
-import android.graphics.Paint;
-import android.graphics.drawable.Drawable;
-import org.telegram.messenger.Utilities;
+import android.graphics.Gainmap;
+import android.opengl.GLES20;
+import android.opengl.GLUtils;
+import android.os.Build;
+import java.util.LinkedHashMap;
+import java.util.concurrent.LinkedBlockingQueue;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class ei0 extends Drawable {
-
-    /* renamed from: b */
-    public final di0 f15565b;
-
-    /* renamed from: c */
-    public Bitmap f15566c;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ei0 extends jo2 {
 
     /* renamed from: d */
-    public Canvas f15567d;
+    public final LinkedBlockingQueue f15479d;
 
     /* renamed from: e */
-    public int f15568e;
+    public final nx4 f15480e;
 
     /* renamed from: f */
-    public float f15569f;
-
-    /* renamed from: g */
-    public int f15570g;
+    public final boolean f15481f;
 
     /* renamed from: h */
-    public int f15571h;
+    public c93 f15482h;
 
-    /* renamed from: a */
-    public final Paint f15564a = new Paint(2);
+    /* renamed from: n */
+    public ux4 f15483n;
 
-    /* renamed from: i */
-    public int f15572i = zk7.f90703d4;
+    /* renamed from: r */
+    public int f15484r;
 
-    public ei0(di0 di0Var) {
-        this.f15565b = di0Var;
+    /* renamed from: s */
+    public boolean f15485s;
+
+    /* renamed from: w */
+    public boolean f15486w;
+
+    public ei0(nx4 nx4Var, gze gzeVar, boolean z) {
+        super(gzeVar);
+        this.f15480e = nx4Var;
+        this.f15479d = new LinkedBlockingQueue();
+        this.f15481f = z;
     }
 
-    /* renamed from: a */
-    public final void m6592a() {
-        Bitmap bitmap = this.f15566c;
-        if (bitmap != null) {
-            bitmap.recycle();
-            this.f15566c = null;
-        }
+    @Override // p000.rx4
+    /* renamed from: V */
+    public final void mo58V() {
+        ((gze) this.f34816a).m9530f(new ci0(this, (byte) 1), true);
     }
 
-    /* renamed from: b */
-    public final void m6593b(int i, int i2, float f, int i3) {
-        int i4 = i3 << 1;
-        int i5 = (int) ((i + i4) / f);
-        int i6 = (int) ((i2 + i4) / f);
-        Bitmap bitmap = this.f15566c;
-        if (bitmap != null && bitmap.getWidth() == i5 && this.f15566c.getHeight() == i6) {
-            this.f15566c.eraseColor(0);
-        } else {
-            Bitmap bitmap2 = this.f15566c;
-            if (bitmap2 != null) {
-                bitmap2.recycle();
+    @Override // p000.jo2
+    /* renamed from: e */
+    public final void mo6040e() {
+        this.f15479d.clear();
+        this.f15486w = false;
+        this.f15485s = false;
+        this.f15484r = 0;
+        ux4 ux4Var = this.f15483n;
+        if (ux4Var != null) {
+            try {
+                ux4Var.m29468a();
+                this.f15483n = null;
+            } catch (wx4 e) {
+                throw aze.m1797a(e, -9223372036854775807L);
             }
-            this.f15566c = Bitmap.createBitmap(i5, i6, Bitmap.Config.ARGB_8888);
-            this.f15567d = new Canvas(this.f15566c);
         }
-        this.f15569f = f;
-        this.f15568e = i3;
-        this.f15567d.save();
-        float f2 = i3 / f;
-        this.f15567d.translate(f2, f2);
-        float f3 = 1.0f / f;
-        this.f15567d.scale(f3, f3);
-        this.f15565b.mo5675q(this.f15567d, zk7.f90703d4);
-        Utilities.stackBlurBitmap(this.f15566c, (int) f2);
-        this.f15567d.restore();
+        super.mo6040e();
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void draw(Canvas canvas) {
-        int i = this.f15572i;
-        di0 di0Var = this.f15565b;
-        if (i == 255) {
-            canvas.save();
-            canvas.translate(this.f15570g, this.f15571h);
-            di0Var.mo5675q(canvas, zk7.f90703d4);
-            canvas.restore();
+    @Override // p000.jo2
+    /* renamed from: i */
+    public final void mo6041i(final Bitmap bitmap, final uo4 uo4Var, final yq2 yq2Var) {
+        ((gze) this.f34816a).m9530f(new fze() { // from class: bi0
+            @Override // p000.fze
+            public final void run() {
+                yq2 yq2Var2 = yq2Var;
+                fhh.m7045e("Bitmap queued but no timestamps provided.", yq2Var2.m33158b());
+                ei0 ei0Var = ei0.this;
+                ei0Var.f15479d.add(new di0(bitmap, uo4Var, yq2Var2));
+                ei0Var.m6045u();
+                ei0Var.f15485s = false;
+            }
+        }, true);
+    }
+
+    @Override // p000.jo2
+    /* renamed from: l */
+    public final void mo6042l() {
+        ((gze) this.f34816a).m9530f(new ci0(this, (byte) 2), true);
+    }
+
+    @Override // p000.jo2
+    /* renamed from: q */
+    public final void mo6043q(c93 c93Var) {
+        this.f15484r = 0;
+        this.f15482h = c93Var;
+    }
+
+    @Override // p000.jo2
+    /* renamed from: s */
+    public final void mo6044s() {
+        ((gze) this.f34816a).m9530f(new ci0(this, (byte) 0), true);
+    }
+
+    /* renamed from: u */
+    public final void m6045u() {
+        if (this.f15479d.isEmpty() || this.f15484r == 0) {
             return;
         }
-        if (i != 0) {
-            double d = i / 255.0d;
-            double d2 = d / ((1.0d - d) * 6.0d);
-            double d3 = 1.0d + d2;
-            double sqrt = ((-d3) + Math.sqrt((d3 * d3) - (((-d2) * 4.0d) * (-d)))) / ((-2.0d) * d2);
-            int m7754b = foe.m7754b((int) (d2 * sqrt * 255.0d), 0, zk7.f90703d4);
-            int m7754b2 = foe.m7754b((int) (sqrt * 255.0d), 0, zk7.f90703d4);
-            if (m7754b2 > 0 && this.f15566c != null) {
-                Paint paint = this.f15564a;
-                paint.setAlpha(m7754b2);
-                canvas.save();
-                int i2 = this.f15570g;
-                int i3 = this.f15568e;
-                canvas.translate(i2 - i3, this.f15571h - i3);
-                float f = this.f15569f;
-                canvas.scale(f, f);
-                canvas.drawBitmap(this.f15566c, 0.0f, 0.0f, paint);
-                canvas.restore();
-            }
-            if (m7754b > 0) {
-                canvas.save();
-                canvas.translate(this.f15570g, this.f15571h);
-                di0Var.mo5675q(canvas, m7754b);
-                canvas.restore();
+        di0 di0Var = (di0) this.f15479d.element();
+        uo4 uo4Var = di0Var.f12119b;
+        yq2 yq2Var = di0Var.f12120c;
+        fhh.m7057q(yq2Var.m33158b());
+        long j = di0Var.f12119b.f76086b;
+        fhh.m7057q(yq2Var.m33158b());
+        int i = yq2Var.f90616e;
+        yq2Var.f90616e = i + 1;
+        long round = Math.round(yq2Var.f90613b * i);
+        fhh.m7057q(round >= 0);
+        long j2 = round + j;
+        if (!this.f15486w) {
+            this.f15486w = true;
+            Bitmap bitmap = di0Var.f12118a;
+            try {
+                ux4 ux4Var = this.f15483n;
+                if (ux4Var != null) {
+                    ux4Var.m29468a();
+                }
+                int[] iArr = new int[1];
+                GLES20.glGenTextures(1, iArr, 0);
+                m0g.m16048d();
+                int i2 = iArr[0];
+                m0g.m16045a(bitmap.getWidth(), bitmap.getHeight());
+                m0g.m16046b(3553, i2, 9729);
+                GLUtils.texImage2D(3553, 0, bitmap, 0);
+                m0g.m16048d();
+                nl4 nl4Var = uo4Var.f76085a;
+                this.f15483n = new ux4(i2, -1, nl4Var.f47376A, nl4Var.f47377B);
+                if (Build.VERSION.SDK_INT >= 34 && bitmap.hasGainmap()) {
+                    c93 c93Var = this.f15482h;
+                    c93Var.getClass();
+                    Gainmap gainmap = bitmap.getGainmap();
+                    gainmap.getClass();
+                    c93Var.m3251m(gainmap);
+                }
+                if (this.f15481f) {
+                    c93 c93Var2 = this.f15482h;
+                    c93Var2.getClass();
+                    fhh.m7057q(c93Var2.f46855a.f80861c == 1);
+                    c93Var2.f7833u = true;
+                    c93Var2.f7834v = false;
+                }
+            } catch (wx4 e) {
+                throw aze.m1797a(e, -9223372036854775807L);
             }
         }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getAlpha() {
-        return this.f15572i;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getOpacity() {
-        return 0;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setAlpha(int i) {
-        this.f15572i = i;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setBounds(int i, int i2, int i3, int i4) {
-        this.f15570g = i;
-        this.f15571h = i2;
-        super.setBounds(i, i2, i3, i4);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setColorFilter(ColorFilter colorFilter) {
+        this.f15484r--;
+        c93 c93Var3 = this.f15482h;
+        c93Var3.getClass();
+        nx4 nx4Var = this.f15480e;
+        ux4 ux4Var2 = this.f15483n;
+        ux4Var2.getClass();
+        c93Var3.mo7749c(nx4Var, ux4Var2, j2);
+        nl4 nl4Var2 = uo4Var.f76085a;
+        int i3 = nl4Var2.f47376A;
+        int i4 = nl4Var2.f47377B;
+        LinkedHashMap linkedHashMap = d53.f10760a;
+        synchronized (d53.class) {
+        }
+        if (di0Var.f12120c.m33158b()) {
+            return;
+        }
+        this.f15486w = false;
+        ((di0) this.f15479d.remove()).f12118a.recycle();
+        if (this.f15479d.isEmpty() && this.f15485s) {
+            c93 c93Var4 = this.f15482h;
+            c93Var4.getClass();
+            c93Var4.mo7748b();
+            d53.m4443c();
+            this.f15485s = false;
+        }
     }
 }

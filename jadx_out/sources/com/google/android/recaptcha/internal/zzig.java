@@ -6,17 +6,17 @@ import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Iterator;
 import java.util.List;
-import p000.dj2;
-import p000.ej2;
-import p000.v9b;
+import p000.fj2;
+import p000.gj2;
+import p000.hab;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class zzig {
     private final List zza;
 
     public zzig(boolean z) {
-        this.zza = zzf(dj2.m5721b("www.recaptcha.net", "www.gstatic.com/recaptcha", "www.gstatic.cn/recaptcha"));
+        this.zza = zzf(fj2.m7103b("www.recaptcha.net", "www.gstatic.com/recaptcha", "www.gstatic.cn/recaptcha"));
     }
 
     public static final boolean zzc(Uri uri) {
@@ -30,7 +30,7 @@ public final class zzig {
         }
         Iterator it = list.iterator();
         while (it.hasNext()) {
-            if (v9b.m27389f(str, (String) it.next())) {
+            if (hab.m10301f(str, (String) it.next())) {
                 return true;
             }
         }
@@ -43,7 +43,7 @@ public final class zzig {
 
     private static final List zzf(List list) {
         List list2 = list;
-        ArrayList arrayList = new ArrayList(ej2.m6618c(list2));
+        ArrayList arrayList = new ArrayList(gj2.m8615c(list2));
         Iterator it = list2.iterator();
         while (it.hasNext()) {
             arrayList.add("https://" + ((String) it.next()) + "/");

@@ -1,34 +1,22 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class uk9 implements Runnable {
+import android.graphics.Canvas;
+import android.graphics.drawable.RippleDrawable;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f73569a;
-
-    /* renamed from: b */
-    public final /* synthetic */ xk9 f73570b;
-
-    public /* synthetic */ uk9(xk9 xk9Var, byte b) {
-        this.f73569a = b;
-        this.f73570b = xk9Var;
-    }
-
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f73569a;
-        xk9 xk9Var = this.f73570b;
-        switch (b) {
-            case 0:
-                if (xk9Var.f84068W != 0) {
-                    xk9Var.f84067V = true;
-                    break;
-                }
-                break;
-            default:
-                xk9Var.m30735c();
-                break;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class uk9 extends RippleDrawable {
+    @Override // android.graphics.drawable.RippleDrawable, android.graphics.drawable.LayerDrawable, android.graphics.drawable.Drawable
+    public final void draw(Canvas canvas) {
+        int save = canvas.save();
+        try {
+            try {
+                super.draw(canvas);
+            } catch (Exception e) {
+                u94.m28730e("probably forgot to put setCallback", e);
+            }
+        } finally {
+            canvas.restoreToCount(save);
         }
     }
 }

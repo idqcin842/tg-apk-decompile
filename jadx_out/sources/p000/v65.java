@@ -1,56 +1,49 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class v65 extends AnimatorListenerAdapter {
+public final class v65 extends AbstractC0254dq {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f75320a;
+    /* renamed from: c */
+    public final /* synthetic */ byte f77720c;
 
-    /* renamed from: b */
-    public final /* synthetic */ x65 f75321b;
+    /* renamed from: d */
+    public final /* synthetic */ v85 f77721d;
 
-    public /* synthetic */ v65(x65 x65Var, byte b) {
-        this.f75320a = b;
-        this.f75321b = x65Var;
+    public /* synthetic */ v65(v85 v85Var, byte b) {
+        this.f77720c = b;
+        this.f77721d = v85Var;
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        byte b = this.f75320a;
-        x65 x65Var = this.f75321b;
+    @Override // p000.AbstractC0254dq
+    /* renamed from: i */
+    public final int mo1621i(int i) {
+        q85 q85Var;
+        int i2;
+        int i3;
+        byte b = this.f77720c;
+        v85 v85Var = this.f77721d;
         switch (b) {
             case 0:
-                x65Var.f82680F = false;
-                x65Var.invalidate();
-                break;
-            case 1:
-                w65 w65Var = x65Var.f82705b0;
-                float f = x65Var.f82701W ? 0.0f : 1.0f;
-                x65Var.f82703a0 = f;
-                w65Var.setAlpha(f);
-                w65Var.setVisibility(x65Var.f82701W ? 8 : 0);
-                x65Var.f82702a.invalidate();
-                break;
-            case 2:
-                super.onAnimationEnd(animator);
-                x65Var.f82685H0 = null;
-                t65 t65Var = x65Var.f82702a;
-                t65Var.setRotationY(0.0f);
-                if (!x65Var.f82687I0) {
-                    t65Var.f45857d.m13377a();
-                    break;
+                int i4 = v85.f77941t5 ? 6 : 2;
+                if (v85.f77942u5 || i < (i2 = (q85Var = v85Var.f77972H1).f62227K) || i >= (i3 = q85Var.f62228L)) {
+                    return i4;
                 }
-                break;
-            case 3:
-                x65Var.f82680F = false;
-                break;
+                int i5 = i3 - i2;
+                int i6 = (i != i3 - 1 || (!v85.f77941t5 && i5 % 2 == 0)) ? 1 : 2;
+                if (!v85.f77941t5) {
+                    return i6;
+                }
+                if (i5 == 1) {
+                    return 6;
+                }
+                return i5 == 2 ? 3 : 2;
             default:
-                x65Var.f82680F = false;
-                break;
+                int size = v85Var.f78070f4.f75003e.size();
+                if (size <= 1 || size == 2) {
+                    return 6;
+                }
+                return (size != 3 || i == 0 || i == 1) ? 3 : 6;
         }
     }
 }

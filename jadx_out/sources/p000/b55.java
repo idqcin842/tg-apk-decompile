@@ -1,152 +1,61 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
+import org.telegram.p006ui.Wallet.C1268c;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class b55 extends nde {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class b55 implements tm7 {
 
     /* renamed from: a */
-    public final /* synthetic */ w55 f4564a;
+    public final /* synthetic */ byte f4182a;
 
-    public b55(w55 w55Var) {
-        this.f4564a = w55Var;
-    }
-
-    @Override // p000.nde
-    /* renamed from: a */
-    public final boolean mo2264a(int i, int i2) {
-        return true;
-    }
-
-    @Override // p000.nde
     /* renamed from: b */
-    public final boolean mo2265b(int i, int i2) {
-        int i3;
-        int i4;
-        int i5;
-        int i6;
-        int i7;
-        w55 w55Var = this.f4564a;
-        r55 r55Var = w55Var.f79444E1;
-        int i8 = r55Var.f62247x;
-        if (i8 >= 0) {
-            if (i == w55Var.f79503S4) {
-                if (i2 != i8) {
-                    if (i2 != i8) {
-                        return false;
-                    }
-                }
-                return true;
-            }
-            if (i2 == i8) {
-                return false;
-            }
-        }
-        int i9 = r55Var.f62248y;
-        if (i9 >= 0) {
-            if (i == w55Var.f79555f5) {
-                if (i2 != i9) {
-                    if (i2 != i9) {
-                        return false;
-                    }
-                }
-                return true;
-            }
-            if (i2 == i9) {
-                return false;
-            }
-        }
-        int i10 = r55Var.f62228E;
-        if (i10 >= 0) {
-            if (i == w55Var.f79559g5) {
-                if (i2 != i10) {
-                    if (i2 != i10) {
-                        return false;
-                    }
-                }
-                return true;
-            }
-            if (i2 == i10) {
-                return false;
-            }
-        }
-        int i11 = r55Var.f62235L;
-        if (i11 >= 0) {
-            if (i == w55Var.f79499R4) {
-                if (i2 != i11) {
-                    if (i2 != i11) {
-                        return false;
-                    }
-                }
-                return true;
-            }
-            if (i2 == i11) {
-                return false;
-            }
-        }
-        int i12 = r55Var.f62234K;
-        if (i12 >= 0) {
-            if (i == w55Var.f79551e5) {
-                if (i2 != i12) {
-                    if (i2 != i12) {
-                        return false;
-                    }
-                }
-                return true;
-            }
-            if (i2 == i12) {
-                return false;
-            }
-        }
-        int i13 = r55Var.f62233J;
-        if (i13 < 0 || i13 != i2 || i != w55Var.f79547d5) {
-            int i14 = w55Var.f79636y2 - 1;
-            int i15 = r55Var.f62230G - 1;
-            if (i == i14) {
-                if (i2 != i15) {
-                    return false;
-                }
-            } else {
-                if (i2 == i15) {
-                    return false;
-                }
-                if (i2 >= r55Var.f62231H && i2 < r55Var.f62232I && i >= (i7 = w55Var.f79539b5) && i < w55Var.f79543c5) {
-                    return ((ga2) w55Var.f79620u2.get(i - i7)).equals((ga2) w55Var.f79552f2.get(i2 - r55Var.f62231H));
-                }
-                if (i2 < r55Var.f62239d || i2 >= r55Var.f62240e || i < (i6 = w55Var.f79507T4) || i >= w55Var.f79511U4) {
-                    if (i2 >= r55Var.f62241f && i2 < r55Var.f62242h && i >= (i5 = w55Var.f79515V4) && i < w55Var.f79519W4) {
-                        return ((Long) w55Var.f79624v2.get(i - i5)).equals((Long) w55Var.f79489P2.f17846j.get(i2 - r55Var.f62241f));
-                    }
-                    if (i2 >= r55Var.f62243n && i2 < r55Var.f62244r && i >= (i4 = w55Var.f79523X4) && i < w55Var.f79527Y4) {
-                        return ((Long) w55Var.f79628w2.get(i - i4)).equals((Long) w55Var.f79489P2.f17849m.get(i2 - r55Var.f62243n));
-                    }
-                    if (i2 < r55Var.f62245s || i2 >= r55Var.f62246w || i < (i3 = w55Var.f79531Z4) || i >= w55Var.f79535a5) {
-                        return false;
-                    }
-                    return ((Long) w55Var.f79632x2.get(i - i3)).equals((Long) w55Var.f79489P2.f17848l.get(i2 - r55Var.f62245s));
-                }
-                TLRPC.GroupCallParticipant groupCallParticipant = (TLRPC.GroupCallParticipant) w55Var.f79616t2.get(i - i6);
-                if (w07.m28785C1(groupCallParticipant.peer) != w07.m28785C1(((TLRPC.GroupCallParticipant) w55Var.f79489P2.f17843g.get(i2 - r55Var.f62239d)).peer)) {
-                    return false;
-                }
-                if (i != i2 && groupCallParticipant.lastActiveDate != groupCallParticipant.active_date) {
-                    return false;
-                }
-            }
-        }
-        return true;
-    }
+    public final /* synthetic */ Object f4183b;
 
-    @Override // p000.nde
     /* renamed from: c */
-    public final int mo2266c() {
-        return this.f4564a.f79444E1.f62230G;
+    public final /* synthetic */ Object f4184c;
+
+    /* renamed from: d */
+    public final /* synthetic */ Object f4185d;
+
+    /* renamed from: e */
+    public final /* synthetic */ Object f4186e;
+
+    public /* synthetic */ b55(Object obj, Object obj2, Object obj3, Object obj4, byte b) {
+        this.f4182a = b;
+        this.f4183b = obj;
+        this.f4184c = obj2;
+        this.f4185d = obj3;
+        this.f4186e = obj4;
     }
 
-    @Override // p000.nde
-    /* renamed from: d */
-    public final int mo2267d() {
-        return this.f4564a.f79636y2;
+    @Override // p000.tm7
+    public final void didReceivedNotification(int i, int i2, Object[] objArr) {
+        byte b = this.f4182a;
+        Object obj = this.f4186e;
+        Object obj2 = this.f4185d;
+        Object obj3 = this.f4184c;
+        Object obj4 = this.f4183b;
+        switch (b) {
+            case 0:
+                C1268c c1268c = (C1268c) obj3;
+                y45 y45Var = (y45) obj2;
+                Runnable[] runnableArr = (Runnable[]) obj;
+                if (((int[]) obj4)[0] == 2 && c1268c.m21490C() >= y45Var.f88330c) {
+                    runnableArr[0].run();
+                    break;
+                }
+                break;
+            default:
+                xm7 xm7Var = (xm7) obj3;
+                tm7[] tm7VarArr = (tm7[]) obj2;
+                Runnable runnable = (Runnable) obj;
+                if (((g35) obj4).m7639d() != null) {
+                    xm7Var.m32104n(tm7VarArr[0], xm7.f86729k4);
+                    runnable.run();
+                    break;
+                }
+                break;
+        }
     }
 }

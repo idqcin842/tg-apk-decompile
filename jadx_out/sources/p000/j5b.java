@@ -1,65 +1,52 @@
 package p000;
 
-import android.app.Activity;
+import android.content.Context;
 import android.graphics.Canvas;
-import android.graphics.Paint;
+import android.graphics.Path;
 import android.graphics.RectF;
 import android.widget.FrameLayout;
-import android.widget.LinearLayout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class j5b extends LinearLayout {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class j5b extends FrameLayout {
 
     /* renamed from: a */
-    public final RectF f33210a;
+    private final Path f33310a;
 
     /* renamed from: b */
-    public final RectF f33211b;
+    public final RectF f33311b;
 
     /* renamed from: c */
-    public final RectF f33212c;
-
-    /* renamed from: d */
-    public final Paint f33213d;
-
-    /* renamed from: e */
-    public final /* synthetic */ k5b f33214e;
+    public final /* synthetic */ m5b f33312c;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public j5b(k5b k5bVar, Activity activity) {
-        super(activity);
-        this.f33214e = k5bVar;
-        this.f33210a = new RectF();
-        this.f33211b = new RectF();
-        this.f33212c = new RectF();
-        this.f33213d = new Paint(1);
+    public j5b(m5b m5bVar, Context context) {
+        super(context);
+        this.f33312c = m5bVar;
+        this.f33310a = new Path();
+        this.f33311b = new RectF();
     }
 
-    /* renamed from: a */
-    public final void m13024a(RectF rectF, int i) {
-        k5b k5bVar = this.f33214e;
-        FrameLayout frameLayout = i <= -1 ? k5bVar.f35892b : i >= 1 ? k5bVar.f35896f : k5bVar.f35894d;
-        rectF.set(frameLayout.getLeft(), frameLayout.getBottom() - AbstractC1097nl.m16645M(30.0f), frameLayout.getRight(), frameLayout.getBottom());
+    @Override // android.view.View
+    public final void draw(Canvas canvas) {
+        canvas.save();
+        canvas.clipPath(this.f33310a);
+        super.draw(canvas);
+        canvas.restore();
     }
 
-    @Override // android.view.ViewGroup, android.view.View
-    public final void dispatchDraw(Canvas canvas) {
-        k5b k5bVar = this.f33214e;
-        int floor = (int) Math.floor(k5bVar.f35899r);
-        RectF rectF = this.f33210a;
-        m13024a(rectF, floor);
-        int ceil = (int) Math.ceil(k5bVar.f35899r);
-        RectF rectF2 = this.f33211b;
-        m13024a(rectF2, ceil);
-        float f = k5bVar.f35899r;
-        float floor2 = f - ((float) Math.floor(f));
-        RectF rectF3 = this.f33212c;
-        AbstractC1097nl.m16707Y1(floor2, rectF, rectF2, rectF3);
-        int m9639r1 = gkb.m9639r1(0.15f, fk2.m7629f(k5bVar.f35898n, -1, -16777216));
-        Paint paint = this.f33213d;
-        paint.setColor(m9639r1);
-        canvas.drawRoundRect(rectF3, rectF3.height() / 2.0f, rectF3.height() / 2.0f, paint);
-        super.dispatchDraw(canvas);
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        super.onMeasure(i, i2);
+        this.f33310a.rewind();
+        float measuredWidth = getMeasuredWidth();
+        float measuredHeight = getMeasuredHeight();
+        RectF rectF = this.f33311b;
+        rectF.set(0.0f, 0.0f, measuredWidth, measuredHeight);
+        this.f33310a.addRoundRect(rectF, AbstractC0361gm.m8796M(10.0f), AbstractC0361gm.m8796M(10.0f), Path.Direction.CW);
+        k5b k5bVar = this.f33312c.f42610f;
+        if (k5bVar != null) {
+            k5bVar.setMaxWidth(getMeasuredWidth() - AbstractC0361gm.m8796M(32.0f));
+        }
     }
 }

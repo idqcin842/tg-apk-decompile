@@ -1,88 +1,66 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.ColorFilter;
-import android.graphics.Rect;
-import android.graphics.drawable.Drawable;
-import android.graphics.drawable.ShapeDrawable;
+import org.telegram.messenger.web.R;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.DataSettingsActivity;
+import org.telegram.p006ui.PremiumPreviewFragment;
+import org.telegram.p006ui.ThemeActivity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class cr8 extends Drawable {
+public final /* synthetic */ class cr8 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f9973a;
+    public final /* synthetic */ byte f9668a;
 
     /* renamed from: b */
-    public final ShapeDrawable f9974b;
+    public final /* synthetic */ AbstractC1224e f9669b;
 
-    /* renamed from: c */
-    public final Rect f9975c;
-
-    public cr8(mca mcaVar) {
-        this.f9973a = (byte) 1;
-        int m16645M = AbstractC1097nl.m16645M(16.0f);
-        int m16645M2 = AbstractC1097nl.m16645M(16.0f);
-        ckb ckbVar = mcaVar.f41914c;
-        this.f9974b = gkb.m9593c0(m16645M, m16645M2, gkb.m9649v(gkb.m9644t0(ckbVar), gkb.m9639r1(0.04f, gkb.m9653w0(gkb.f23207G6, ckbVar))));
-        this.f9975c = new Rect();
+    public /* synthetic */ cr8(AbstractC1224e abstractC1224e, byte b) {
+        this.f9668a = b;
+        this.f9669b = abstractC1224e;
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void draw(Canvas canvas) {
-        byte b = this.f9973a;
-        ShapeDrawable shapeDrawable = this.f9974b;
-        Rect rect = this.f9975c;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f9668a;
+        AbstractC1224e abstractC1224e = this.f9669b;
         switch (b) {
             case 0:
-                rect.set(getBounds());
-                rect.inset(AbstractC1097nl.m16645M(2.0f), AbstractC1097nl.m16645M(8.0f));
-                shapeDrawable.setBounds(rect);
-                shapeDrawable.draw(canvas);
+                abstractC1224e.presentFragment(new DataSettingsActivity());
+                break;
+            case 1:
+                abstractC1224e.presentFragment(new d39());
+                break;
+            case 2:
+                abstractC1224e.presentFragment(new mcf());
+                break;
+            case 3:
+                mcf.m16367X0(abstractC1224e.getContext(), abstractC1224e.getResourceProvider());
+                break;
+            case 4:
+                AbstractC1059mk.m16838q0(7, null, abstractC1224e);
+                break;
+            case 5:
+                AbstractC1059mk.m16838q0(8, null, abstractC1224e);
+                break;
+            case 6:
+                ThemeActivity themeActivity = new ThemeActivity(0);
+                themeActivity.f56131b1 = true;
+                abstractC1224e.presentFragment(themeActivity);
+                break;
+            case 7:
+                lbb.m15375t(1, abstractC1224e);
+                break;
+            case 8:
+                abstractC1224e.presentFragment(new PremiumPreviewFragment(0, "summarize_limit"));
                 break;
             default:
-                rect.set(getBounds());
-                rect.inset(AbstractC1097nl.m16645M(2.0f), AbstractC1097nl.m16645M(8.0f));
-                shapeDrawable.setBounds(rect);
-                shapeDrawable.draw(canvas);
+                if (q01.m24277a(abstractC1224e)) {
+                    q01.m24279b0(abstractC1224e).m24292I(R.raw.contact_check, x96.m31732M0(2131742526, null), x96.m31732M0(2131742525, null)).mo11281j();
+                    break;
+                }
                 break;
         }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getOpacity() {
-        byte b = this.f9973a;
-        return -2;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setAlpha(int i) {
-        switch (this.f9973a) {
-            case 0:
-                this.f9974b.setAlpha(i);
-                break;
-            default:
-                this.f9974b.setAlpha(i);
-                break;
-        }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setColorFilter(ColorFilter colorFilter) {
-        byte b = this.f9973a;
-    }
-
-    /* renamed from: a */
-    private final void m4571a(ColorFilter colorFilter) {
-    }
-
-    /* renamed from: b */
-    private final void m4572b(ColorFilter colorFilter) {
-    }
-
-    public cr8(kca kcaVar) {
-        this.f9973a = (byte) 0;
-        this.f9974b = gkb.m9593c0(AbstractC1097nl.m16645M(16.0f), AbstractC1097nl.m16645M(16.0f), 0);
-        this.f9975c = new Rect();
     }
 }

@@ -1,40 +1,31 @@
 package p000;
 
-import android.util.Log;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLEnumObject;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* loaded from: classes.dex */
-public final class a9d extends r7d {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class a9d extends TLMethod {
+    public ArrayList<jcc> types = new ArrayList<>();
 
-    /* renamed from: i */
-    public final /* synthetic */ byte f834i;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ a9d(efb efbVar, String str, Object obj, byte b) {
-        super(efbVar, str, obj);
-        this.f834i = b;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return TLEnumObject.TLdeserialize(inputSerializedData, i, z, new q4d((byte) 25));
     }
 
-    @Override // p000.r7d
-    /* renamed from: d */
-    public final /* synthetic */ Object mo631d(String str) {
-        switch (this.f834i) {
-            case 0:
-                if (thf.f70434c.matcher(str).matches()) {
-                    return Boolean.TRUE;
-                }
-                if (thf.f70435d.matcher(str).matches()) {
-                    return Boolean.FALSE;
-                }
-                String str2 = this.f62450b;
-                StringBuilder sb = new StringBuilder(str.length() + str2.length() + 28);
-                sb.append("Invalid boolean value for ");
-                sb.append(str2);
-                sb.append(": ");
-                sb.append(str);
-                Log.e("PhenotypeFlag", sb.toString());
-                return null;
-            default:
-                return str;
-        }
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "account.deleteSecureValue";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1199522741);
+        Vector.serializeEnum(outputSerializedData, this.types);
     }
 }

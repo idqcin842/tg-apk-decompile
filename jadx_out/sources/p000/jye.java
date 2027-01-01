@@ -1,22 +1,48 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.messenger.voip.VideoCapturerDevice;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class jye implements lo7 {
+public final /* synthetic */ class jye implements Runnable {
 
     /* renamed from: a */
-    public static final jye f35474a = new jye();
+    public final /* synthetic */ byte f35610a = 0;
 
-    static {
-        eqb.m6874x(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, new ygd(1)), 2)));
+    /* renamed from: b */
+    public final /* synthetic */ VideoCapturerDevice f35611b;
+
+    /* renamed from: c */
+    public final /* synthetic */ long f35612c;
+
+    /* renamed from: d */
+    public final /* synthetic */ int f35613d;
+
+    public /* synthetic */ jye(VideoCapturerDevice videoCapturerDevice, int i, long j) {
+        this.f35611b = videoCapturerDevice;
+        this.f35613d = i;
+        this.f35612c = j;
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f35610a;
+        int i = this.f35613d;
+        long j = this.f35612c;
+        VideoCapturerDevice videoCapturerDevice = this.f35611b;
+        switch (b) {
+            case 0:
+                videoCapturerDevice.lambda$onStateChanged$6(i, j);
+                break;
+            default:
+                videoCapturerDevice.lambda$onStateChanged$7(j, i);
+                break;
         }
-        throw null;
+    }
+
+    public /* synthetic */ jye(VideoCapturerDevice videoCapturerDevice, long j, int i) {
+        this.f35611b = videoCapturerDevice;
+        this.f35612c = j;
+        this.f35613d = i;
     }
 }

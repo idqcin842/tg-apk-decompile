@@ -1,26 +1,27 @@
 package p000;
 
-import android.view.View;
-import android.view.WindowInsets;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class fdc {
-    /* renamed from: a */
-    public static kzc m7424a(View view) {
-        WindowInsets rootWindowInsets = view.getRootWindowInsets();
-        if (rootWindowInsets == null) {
-            return null;
-        }
-        kzc m14537h = kzc.m14537h(null, rootWindowInsets);
-        hzc hzcVar = m14537h.f38138a;
-        hzcVar.mo3400r(m14537h);
-        hzcVar.mo3392d(view.getRootView());
-        return m14537h;
+public class fdc extends lcc {
+    public static final int constructor = -378127636;
+    public int progress;
+
+    @Override // org.telegram.tgnet.TLObject
+    public String getName() {
+        return "sendMessageUploadVideoAction";
     }
 
-    /* renamed from: b */
-    public static void m7425b(View view, int i, int i2) {
-        view.setScrollIndicators(i, i2);
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.progress = inputSerializedData.readInt32(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(constructor);
+        outputSerializedData.writeInt32(this.progress);
     }
 }

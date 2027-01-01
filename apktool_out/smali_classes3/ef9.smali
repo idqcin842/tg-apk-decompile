@@ -1,272 +1,716 @@
-.class public final Lef9;
-.super Lyue;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lef9;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Lmf9;
+.field public final synthetic a:B
 
-.field public final synthetic b:Lof9;
+.field public final synthetic b:Ljg9;
+
+.field public final synthetic c:Lsi0;
 
 
 # direct methods
-.method public constructor <init>(Lof9;Lmf9;)V
+.method public synthetic constructor <init>(Ljg9;Lsi0;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p3, p0, Lef9;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lef9;->b:Ljg9;
+
     .line 4
-    iput-object p1, p0, Lef9;->b:Lof9;
-
     .line 5
-    .line 6
-    iput-object p2, p0, Lef9;->a:Lmf9;
+    iput-object p2, p0, Lef9;->c:Lsi0;
 
+    .line 6
     .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Z)V
-    .locals 8
+.method public final run()V
+    .locals 4
 
     .line 1
-    iget-object v0, p0, Lef9;->a:Lmf9;
+    iget-byte v0, p0, Lef9;->a:B
 
     .line 2
     .line 3
-    invoke-interface {v0}, Lmf9;->a0()V
+    const/4 v1, 0x1
 
     .line 4
+    const/4 v2, 0x0
+
     .line 5
+    iget-object v3, p0, Lef9;->c:Lsi0;
+
     .line 6
-    iget-object v0, p0, Lef9;->b:Lof9;
-
     .line 7
+    iget-object p0, p0, Lef9;->b:Ljg9;
+
     .line 8
-    if-eqz p1, :cond_0
-
     .line 9
-    .line 10
-    iget-object p0, v0, Lof9;->w3:Lcf9;
+    packed-switch v0, :pswitch_data_0
 
+    .line 10
     .line 11
     .line 12
-    iget p1, p0, Ljib;->B0:I
+    invoke-virtual {p0, v3}, Ljg9;->i3(Lsi0;)V
 
     .line 13
     .line 14
-    iput p1, v0, Lof9;->y3:I
-
     .line 15
+    return-void
+
     .line 16
-    iget p1, p0, Ljib;->C0:I
+    :pswitch_0
+    invoke-virtual {p0, v3}, Ljg9;->i3(Lsi0;)V
 
     .line 17
     .line 18
-    iput p1, v0, Lof9;->z3:I
-
     .line 19
+    return-void
+
     .line 20
-    iget p0, p0, Ljib;->D0:I
+    :pswitch_1
+    invoke-virtual {p0, v3}, Ljg9;->i3(Lsi0;)V
 
     .line 21
     .line 22
-    iput p0, v0, Lof9;->A3:I
-
     .line 23
+    return-void
+
     .line 24
-    const/4 p0, 0x1
+    :pswitch_2
+    invoke-virtual {p0, v3}, Ljg9;->i3(Lsi0;)V
 
     .line 25
-    invoke-static {v0, p0}, Lof9;->S1(Lof9;Z)V
-
     .line 26
     .line 27
+    return-void
+
     .line 28
-    invoke-virtual {v0}, Lof9;->q3()V
+    :pswitch_3
+    invoke-virtual {p0, v3}, Ljg9;->i3(Lsi0;)V
 
     .line 29
     .line 30
     .line 31
-    invoke-virtual {v0}, Lof9;->Y2()V
-
-    .line 32
-    .line 33
-    .line 34
     return-void
 
+    .line 32
+    :pswitch_4
+    invoke-virtual {p0, v3}, Lite;->L1(Ljava/lang/Object;)Landroid/view/View;
+
+    .line 33
+    .line 34
     .line 35
-    :cond_0
-    iget v3, v0, Lof9;->y3:I
+    move-result-object p0
 
     .line 36
+    instance-of v0, p0, Lek9;
+
     .line 37
-    iget v5, v0, Lof9;->z3:I
-
     .line 38
+    if-eqz v0, :cond_0
+
     .line 39
-    iget v4, v0, Lof9;->A3:I
-
     .line 40
-    .line 41
-    const/4 p1, -0x1
+    check-cast p0, Lek9;
 
+    .line 41
     .line 42
-    iput p1, v0, Lof9;->y3:I
+    invoke-virtual {p0}, Lek9;->A()V
 
     .line 43
     .line 44
-    iput p1, v0, Lof9;->z3:I
-
     .line 45
+    invoke-virtual {p0}, Lek9;->getEditText()Lae9;
+
     .line 46
-    const/4 p1, 0x0
-
     .line 47
-    iput p1, v0, Lof9;->A3:I
-
     .line 48
+    move-result-object p0
+
     .line 49
-    iget-boolean v1, v0, Lof9;->B3:Z
+    invoke-virtual {p0, v2}, Lorg/telegram/ui/Components/EditTextBoldCursor;->setSelection(I)V
 
     .line 50
     .line 51
-    move v7, v5
-
     .line 52
-    move v5, v3
+    :cond_0
+    return-void
 
     .line 53
-    iget v3, v0, Lof9;->C3:F
+    :pswitch_5
+    invoke-virtual {p0, v3}, Ljg9;->j3(Lsi0;)V
 
     .line 54
     .line 55
-    move v6, v4
-
     .line 56
-    iget v4, v0, Lof9;->D3:F
+    return-void
 
     .line 57
+    :pswitch_6
+    const-string v0, ""
+
     .line 58
-    iput-boolean p1, v0, Lof9;->B3:Z
-
     .line 59
-    .line 60
-    invoke-static {v0, p1}, Lof9;->S1(Lof9;Z)V
+    invoke-virtual {p0, v3, v0}, Ljg9;->m5(Lsi0;Ljava/lang/String;)V
 
+    .line 60
     .line 61
     .line 62
+    return-void
+
     .line 63
-    invoke-virtual {v0}, Lof9;->Y2()V
+    :pswitch_7
+    invoke-virtual {p0, v3}, Lite;->L1(Ljava/lang/Object;)Landroid/view/View;
 
     .line 64
     .line 65
     .line 66
-    if-eqz v1, :cond_1
+    move-result-object p0
 
     .line 67
+    instance-of v0, p0, Lek9;
+
     .line 68
-    new-instance v1, Ldf9;
-
     .line 69
-    .line 70
-    move-object v2, p0
+    if-eqz v0, :cond_1
 
+    .line 70
     .line 71
-    invoke-direct/range {v1 .. v7}, Ldf9;-><init>(Lef9;FFIII)V
+    check-cast p0, Lek9;
 
     .line 72
     .line 73
-    .line 74
-    invoke-virtual {v0, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+    invoke-virtual {p0}, Lek9;->A()V
 
+    .line 74
     .line 75
     .line 76
+    invoke-virtual {p0}, Lek9;->getEditText()Lae9;
+
     .line 77
-    return-void
-
     .line 78
-    :cond_1
-    move-object v2, p0
-
     .line 79
-    if-ltz v5, :cond_2
+    move-result-object p0
 
     .line 80
-    .line 81
-    new-instance v1, Lri2;
+    invoke-virtual {p0, v2}, Lorg/telegram/ui/Components/EditTextBoldCursor;->setSelection(I)V
 
+    .line 81
     .line 82
     .line 83
-    move v4, v6
-
-    .line 84
-    const/4 v6, 0x3
-
-    .line 85
-    move v3, v5
-
-    .line 86
-    move v5, v7
-
-    .line 87
-    invoke-direct/range {v1 .. v6}, Lri2;-><init>(Ljava/lang/Object;IIIB)V
-
-    .line 88
-    .line 89
-    .line 90
-    invoke-virtual {v0, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
-
-    .line 91
-    .line 92
-    .line 93
+    :cond_1
     return-void
 
+    .line 84
+    :pswitch_8
+    invoke-virtual {p0, v3}, Ljg9;->j3(Lsi0;)V
+
+    .line 85
+    .line 86
+    .line 87
+    return-void
+
+    .line 88
+    :pswitch_9
+    invoke-virtual {p0, v3}, Lite;->L1(Ljava/lang/Object;)Landroid/view/View;
+
+    .line 89
+    .line 90
+    .line 91
+    move-result-object p0
+
+    .line 92
+    instance-of v0, p0, Lod9;
+
+    .line 93
     .line 94
-    :cond_2
-    invoke-virtual {v0}, Landroid/view/View;->findFocus()Landroid/view/View;
+    if-eqz v0, :cond_2
 
     .line 95
     .line 96
-    .line 97
-    move-result-object p0
+    check-cast p0, Lod9;
 
+    .line 97
     .line 98
-    instance-of p1, p0, Led9;
+    iget-object p0, p0, Lod9;->d:Lae9;
 
     .line 99
     .line 100
-    if-eqz p1, :cond_3
+    invoke-virtual {p0}, Lae9;->P()V
 
     .line 101
     .line 102
-    check-cast p0, Led9;
-
     .line 103
+    :cond_2
+    return-void
+
     .line 104
-    new-instance p1, Lzc9;
+    :pswitch_a
+    invoke-virtual {p0, v3}, Ljg9;->j3(Lsi0;)V
 
     .line 105
     .line 106
-    const/4 v1, 0x2
-
     .line 107
-    invoke-direct {p1, p0, v1}, Lzc9;-><init>(Led9;B)V
+    return-void
 
     .line 108
+    :pswitch_b
+    invoke-virtual {p0, v3}, Lite;->L1(Ljava/lang/Object;)Landroid/view/View;
+
     .line 109
     .line 110
-    invoke-virtual {v0, p1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
-
     .line 111
+    move-result-object p0
+
     .line 112
+    instance-of v0, p0, Lek9;
+
     .line 113
+    .line 114
+    if-eqz v0, :cond_3
+
+    .line 115
+    .line 116
+    check-cast p0, Lek9;
+
+    .line 117
+    .line 118
+    invoke-virtual {p0}, Lek9;->A()V
+
+    .line 119
+    .line 120
+    .line 121
+    invoke-virtual {p0}, Lek9;->getEditText()Lae9;
+
+    .line 122
+    .line 123
+    .line 124
+    move-result-object v0
+
+    .line 125
+    invoke-virtual {v0}, Landroid/widget/TextView;->length()I
+
+    .line 126
+    .line 127
+    .line 128
+    move-result v0
+
+    .line 129
+    invoke-virtual {p0}, Lek9;->getEditText()Lae9;
+
+    .line 130
+    .line 131
+    .line 132
+    move-result-object p0
+
+    .line 133
+    invoke-virtual {p0, v0}, Lorg/telegram/ui/Components/EditTextBoldCursor;->setSelection(I)V
+
+    .line 134
+    .line 135
+    .line 136
+    goto :goto_0
+
+    .line 137
     :cond_3
+    instance-of v0, p0, Lrj9;
+
+    .line 138
+    .line 139
+    if-eqz v0, :cond_4
+
+    .line 140
+    .line 141
+    check-cast p0, Lrj9;
+
+    .line 142
+    .line 143
+    invoke-virtual {p0}, Lrj9;->getGrid()Ltj9;
+
+    .line 144
+    .line 145
+    .line 146
+    move-result-object v0
+
+    .line 147
+    invoke-virtual {v0}, Landroid/view/ViewGroup;->getChildCount()I
+
+    .line 148
+    .line 149
+    .line 150
+    move-result v0
+
+    .line 151
+    if-lez v0, :cond_4
+
+    .line 152
+    .line 153
+    invoke-virtual {p0}, Lrj9;->getGrid()Ltj9;
+
+    .line 154
+    .line 155
+    .line 156
+    move-result-object p0
+
+    .line 157
+    invoke-virtual {p0, v2}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    .line 158
+    .line 159
+    .line 160
+    move-result-object p0
+
+    .line 161
+    instance-of v0, p0, Luj9;
+
+    .line 162
+    .line 163
+    if-eqz v0, :cond_4
+
+    .line 164
+    .line 165
+    check-cast p0, Luj9;
+
+    .line 166
+    .line 167
+    iget-object p0, p0, Luj9;->a:Lae9;
+
+    .line 168
+    .line 169
+    invoke-virtual {p0}, Lae9;->P()V
+
+    .line 170
+    .line 171
+    .line 172
+    :cond_4
+    :goto_0
     return-void
+
+    .line 173
+    :pswitch_c
+    invoke-virtual {p0, v3}, Ljg9;->i3(Lsi0;)V
+
+    .line 174
+    .line 175
+    .line 176
+    return-void
+
+    .line 177
+    :pswitch_d
+    invoke-virtual {p0, v3}, Ljg9;->k3(Lsi0;)V
+
+    .line 178
+    .line 179
+    .line 180
+    return-void
+
+    .line 181
+    :pswitch_e
+    invoke-virtual {p0, v3}, Lite;->L1(Ljava/lang/Object;)Landroid/view/View;
+
+    .line 182
+    .line 183
+    .line 184
+    move-result-object v0
+
+    .line 185
+    instance-of v1, v0, Lx5e;
+
+    .line 186
+    .line 187
+    if-eqz v1, :cond_6
+
+    .line 188
+    .line 189
+    instance-of v1, v0, Lek9;
+
+    .line 190
+    .line 191
+    if-eqz v1, :cond_5
+
+    .line 192
+    .line 193
+    move-object v1, v0
+
+    .line 194
+    check-cast v1, Lek9;
+
+    .line 195
+    .line 196
+    invoke-virtual {v1}, Lek9;->getEditText()Lae9;
+
+    .line 197
+    .line 198
+    .line 199
+    move-result-object v1
+
+    .line 200
+    invoke-virtual {v1}, Landroid/widget/TextView;->length()I
+
+    .line 201
+    .line 202
+    .line 203
+    move-result v1
+
+    .line 204
+    goto :goto_1
+
+    .line 205
+    :cond_5
+    move v1, v2
+
+    .line 206
+    :goto_1
+    iget-object p0, p0, Ljg9;->y3:Lxf9;
+
+    .line 207
+    .line 208
+    check-cast v0, Lx5e;
+
+    .line 209
+    .line 210
+    invoke-virtual {p0, v2, v1, v0}, Ly5e;->a0(IILx5e;)Z
+
+    .line 211
+    .line 212
+    .line 213
+    :cond_6
+    return-void
+
+    .line 214
+    :pswitch_f
+    invoke-virtual {p0, v3}, Lite;->L1(Ljava/lang/Object;)Landroid/view/View;
+
+    .line 215
+    .line 216
+    .line 217
+    move-result-object v0
+
+    .line 218
+    instance-of v1, v0, Lx5e;
+
+    .line 219
+    .line 220
+    if-eqz v1, :cond_7
+
+    .line 221
+    .line 222
+    iget-object p0, p0, Ljg9;->y3:Lxf9;
+
+    .line 223
+    .line 224
+    check-cast v0, Lx5e;
+
+    .line 225
+    .line 226
+    invoke-virtual {p0, v2, v2, v0}, Ly5e;->a0(IILx5e;)Z
+
+    .line 227
+    .line 228
+    .line 229
+    :cond_7
+    return-void
+
+    .line 230
+    :pswitch_10
+    invoke-virtual {p0, v3, v1}, Ljg9;->g3(Lsi0;Z)V
+
+    .line 231
+    .line 232
+    .line 233
+    return-void
+
+    .line 234
+    :pswitch_11
+    invoke-virtual {p0, v3, v2}, Ljg9;->h3(Lsi0;Z)V
+
+    .line 235
+    .line 236
+    .line 237
+    return-void
+
+    .line 238
+    :pswitch_12
+    invoke-virtual {p0, v3}, Ljg9;->i3(Lsi0;)V
+
+    .line 239
+    .line 240
+    .line 241
+    return-void
+
+    .line 242
+    :pswitch_13
+    invoke-virtual {p0, v3, v1}, Ljg9;->g3(Lsi0;Z)V
+
+    .line 243
+    .line 244
+    .line 245
+    return-void
+
+    .line 246
+    :pswitch_14
+    invoke-virtual {p0, v3, v1}, Ljg9;->g3(Lsi0;Z)V
+
+    .line 247
+    .line 248
+    .line 249
+    return-void
+
+    .line 250
+    :pswitch_15
+    invoke-virtual {p0, v3, v2}, Ljg9;->g3(Lsi0;Z)V
+
+    .line 251
+    .line 252
+    .line 253
+    return-void
+
+    .line 254
+    :pswitch_16
+    invoke-virtual {p0, v3}, Ljg9;->i3(Lsi0;)V
+
+    .line 255
+    .line 256
+    .line 257
+    return-void
+
+    .line 258
+    :pswitch_17
+    invoke-virtual {p0, v3, v1}, Ljg9;->h3(Lsi0;Z)V
+
+    .line 259
+    .line 260
+    .line 261
+    return-void
+
+    .line 262
+    :pswitch_18
+    invoke-virtual {p0, v3, v2}, Ljg9;->h3(Lsi0;Z)V
+
+    .line 263
+    .line 264
+    .line 265
+    return-void
+
+    .line 266
+    :pswitch_19
+    invoke-virtual {p0, v3, v1}, Ljg9;->h3(Lsi0;Z)V
+
+    .line 267
+    .line 268
+    .line 269
+    return-void
+
+    .line 270
+    :pswitch_1a
+    invoke-virtual {p0, v3}, Ljg9;->i3(Lsi0;)V
+
+    .line 271
+    .line 272
+    .line 273
+    return-void
+
+    .line 274
+    :pswitch_1b
+    invoke-virtual {p0, v3}, Lite;->L1(Ljava/lang/Object;)Landroid/view/View;
+
+    .line 275
+    .line 276
+    .line 277
+    move-result-object p0
+
+    .line 278
+    instance-of v0, p0, Lek9;
+
+    .line 279
+    .line 280
+    if-eqz v0, :cond_8
+
+    .line 281
+    .line 282
+    check-cast p0, Lek9;
+
+    .line 283
+    .line 284
+    invoke-virtual {p0}, Lek9;->A()V
+
+    .line 285
+    .line 286
+    .line 287
+    invoke-virtual {p0}, Lek9;->getEditText()Lae9;
+
+    .line 288
+    .line 289
+    .line 290
+    move-result-object p0
+
+    .line 291
+    invoke-virtual {p0, v2}, Lorg/telegram/ui/Components/EditTextBoldCursor;->setSelection(I)V
+
+    .line 292
+    .line 293
+    .line 294
+    :cond_8
+    return-void
+
+    .line 295
+    :pswitch_1c
+    invoke-virtual {p0, v3}, Ljg9;->i3(Lsi0;)V
+
+    .line 296
+    .line 297
+    .line 298
+    return-void
+
+    .line 299
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1c
+        :pswitch_1b
+        :pswitch_1a
+        :pswitch_19
+        :pswitch_18
+        :pswitch_17
+        :pswitch_16
+        :pswitch_15
+        :pswitch_14
+        :pswitch_13
+        :pswitch_12
+        :pswitch_11
+        :pswitch_10
+        :pswitch_f
+        :pswitch_e
+        :pswitch_d
+        :pswitch_c
+        :pswitch_b
+        :pswitch_a
+        :pswitch_9
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

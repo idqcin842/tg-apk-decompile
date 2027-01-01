@@ -1,21 +1,19 @@
 .class public final Lcxe;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Ldee;
+.field public a:F
 
-.field public final b:Ljava/lang/String;
+.field public b:F
 
-.field public final c:[Ljava/lang/Object;
-
-.field public final d:I
+.field public c:F
 
 
 # direct methods
-.method public constructor <init>(Ldee;Ljava/lang/String;[Ljava/lang/Object;)V
-    .locals 3
+.method public constructor <init>(F)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -23,104 +21,144 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lcxe;->a:Ldee;
+    invoke-virtual {p0, p1}, Lcxe;->d(F)V
 
     .line 5
     .line 6
-    iput-object p2, p0, Lcxe;->b:Ljava/lang/String;
+    .line 7
+    return-void
+.end method
 
+
+# virtual methods
+.method public final a(F)Z
+    .locals 2
+
+    .line 1
+    iget v0, p0, Lcxe;->b:F
+
+    .line 2
+    .line 3
+    iget v1, p0, Lcxe;->c:F
+
+    .line 4
+    .line 5
+    invoke-static {v1, v0, p1, v0}, Lhb4;->A(FFFF)F
+
+    .line 6
     .line 7
     .line 8
-    iput-object p3, p0, Lcxe;->c:[Ljava/lang/Object;
+    move-result p1
 
     .line 9
-    .line 10
-    const/4 p1, 0x0
+    iget v0, p0, Lcxe;->a:F
 
+    .line 10
     .line 11
-    invoke-virtual {p2, p1}, Ljava/lang/String;->charAt(I)C
+    cmpl-float v0, v0, p1
 
     .line 12
     .line 13
-    .line 14
-    move-result p1
+    if-eqz v0, :cond_0
 
+    .line 14
     .line 15
-    const p3, 0xd800
+    iput p1, p0, Lcxe;->a:F
 
     .line 16
     .line 17
+    const/4 p0, 0x1
+
     .line 18
-    if-ge p1, p3, :cond_0
+    return p0
 
     .line 19
-    .line 20
-    iput p1, p0, Lcxe;->d:I
+    :cond_0
+    const/4 p0, 0x0
 
-    .line 21
-    .line 22
+    .line 20
+    return p0
+.end method
+
+.method public final b(F)Z
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lcxe;->c:F
+
+    .line 2
+    .line 3
+    cmpl-float p0, p0, p1
+
+    .line 4
+    .line 5
+    if-eqz p0, :cond_0
+
+    .line 6
+    .line 7
+    const/4 p0, 0x1
+
+    .line 8
+    return p0
+
+    .line 9
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 10
+    return p0
+.end method
+
+.method public final c(Z)V
+    .locals 0
+
+    .line 1
+    if-eqz p1, :cond_0
+
+    .line 2
+    .line 3
+    iget p1, p0, Lcxe;->c:F
+
+    .line 4
+    .line 5
+    iput p1, p0, Lcxe;->a:F
+
+    .line 6
+    .line 7
+    iput p1, p0, Lcxe;->b:F
+
+    .line 8
+    .line 9
     return-void
 
-    .line 23
+    .line 10
     :cond_0
-    and-int/lit16 p1, p1, 0x1fff
+    iget p1, p0, Lcxe;->a:F
 
-    .line 24
-    .line 25
-    const/16 v0, 0xd
+    .line 11
+    .line 12
+    iput p1, p0, Lcxe;->b:F
 
-    .line 26
-    .line 27
-    const/4 v1, 0x1
+    .line 13
+    .line 14
+    return-void
+.end method
 
-    .line 28
-    :goto_0
-    add-int/lit8 v2, v1, 0x1
+.method public final d(F)V
+    .locals 0
 
-    .line 29
-    .line 30
-    invoke-virtual {p2, v1}, Ljava/lang/String;->charAt(I)C
+    .line 1
+    iput p1, p0, Lcxe;->b:F
 
-    .line 31
-    .line 32
-    .line 33
-    move-result v1
+    .line 2
+    .line 3
+    iput p1, p0, Lcxe;->c:F
 
-    .line 34
-    if-lt v1, p3, :cond_1
+    .line 4
+    .line 5
+    iput p1, p0, Lcxe;->a:F
 
-    .line 35
-    .line 36
-    and-int/lit16 v1, v1, 0x1fff
-
-    .line 37
-    .line 38
-    shl-int/2addr v1, v0
-
-    .line 39
-    or-int/2addr p1, v1
-
-    .line 40
-    add-int/lit8 v0, v0, 0xd
-
-    .line 41
-    .line 42
-    move v1, v2
-
-    .line 43
-    goto :goto_0
-
-    .line 44
-    :cond_1
-    shl-int/2addr v1, v0
-
-    .line 45
-    or-int/2addr p1, v1
-
-    .line 46
-    iput p1, p0, Lcxe;->d:I
-
-    .line 47
-    .line 48
+    .line 6
+    .line 7
     return-void
 .end method

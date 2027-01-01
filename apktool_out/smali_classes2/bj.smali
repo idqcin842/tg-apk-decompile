@@ -1,18 +1,16 @@
 .class public final Lbj;
-.super Landroid/widget/LinearLayout;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Landroid/widget/FrameLayout;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public b:Z
-
-.field public final synthetic c:Lvn7;
+.field public final synthetic b:[Lge2;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroid/content/Context;Lvn7;B)V
+.method public synthetic constructor <init>(Landroid/content/Context;[Lge2;B)V
     .locals 0
 
     .line 1
@@ -20,259 +18,362 @@
 
     .line 2
     .line 3
-    iput-object p2, p0, Lbj;->c:Lvn7;
+    iput-object p2, p0, Lbj;->b:[Lge2;
 
     .line 4
     .line 5
-    invoke-direct {p0, p1}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
+    invoke-direct {p0, p1}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
 
     .line 6
     .line 7
     .line 8
-    const/4 p1, 0x0
-
-    .line 9
-    iput-boolean p1, p0, Lbj;->b:Z
-
-    .line 10
-    .line 11
     return-void
 .end method
 
 
 # virtual methods
 .method public final onMeasure(II)V
-    .locals 7
+    .locals 4
 
     .line 1
     iget-byte v0, p0, Lbj;->a:B
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    const/high16 v1, 0x40e00000    # 7.0f
 
     .line 4
-    const/high16 v2, 0x42280000    # 42.0f
-
     .line 5
+    const/4 v2, 0x0
+
     .line 6
-    const/4 v3, 0x5
+    iget-object v3, p0, Lbj;->b:[Lge2;
 
     .line 7
-    const/4 v4, 0x3
-
     .line 8
-    const/4 v5, 0x1
+    packed-switch v0, :pswitch_data_0
 
     .line 9
-    iget-object v6, p0, Lbj;->c:Lvn7;
-
     .line 10
     .line 11
-    packed-switch v0, :pswitch_data_0
+    invoke-super {p0, p1, p2}, Landroid/widget/FrameLayout;->onMeasure(II)V
 
     .line 12
     .line 13
     .line 14
-    check-cast v6, Lgj;
+    aget-object p1, v3, v2
 
     .line 15
     .line 16
-    iput-boolean v5, p0, Lbj;->b:Z
+    if-eqz p1, :cond_0
 
     .line 17
     .line 18
-    sget-object v0, Lnl;->q:Landroid/graphics/Point;
+    invoke-virtual {p0}, Landroid/view/View;->getMeasuredWidth()I
 
     .line 19
     .line 20
-    iget v5, v0, Landroid/graphics/Point;->x:I
-
     .line 21
+    move-result p1
+
     .line 22
-    iget v0, v0, Landroid/graphics/Point;->y:I
+    invoke-virtual {p0}, Landroid/view/View;->getMeasuredHeight()I
 
     .line 23
     .line 24
-    if-le v5, v0, :cond_0
-
     .line 25
+    move-result p2
+
     .line 26
-    move v3, v4
+    aget-object v0, v3, v2
 
     .line 27
-    :cond_0
-    invoke-virtual {v6, v3}, Lvn7;->setItemCount(I)V
-
     .line 28
+    invoke-virtual {v0}, Landroid/view/View;->getMeasuredHeight()I
+
     .line 29
     .line 30
-    invoke-virtual {v6}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
     .line 31
+    move-result v0
+
     .line 32
+    add-int/2addr v0, p2
+
     .line 33
-    move-result-object v0
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 34
-    invoke-static {v2}, Lnl;->M(F)I
-
     .line 35
     .line 36
+    move-result p2
+
     .line 37
-    move-result v2
+    add-int/2addr p2, v0
 
     .line 38
-    mul-int/2addr v2, v3
+    invoke-virtual {p0, p1, p2}, Landroid/view/View;->setMeasuredDimension(II)V
 
     .line 39
-    iput v2, v0, Landroid/view/ViewGroup$LayoutParams;->height:I
-
     .line 40
     .line 41
-    iput-boolean v1, p0, Lbj;->b:Z
-
-    .line 42
-    .line 43
-    invoke-super {p0, p1, p2}, Landroid/widget/LinearLayout;->onMeasure(II)V
-
-    .line 44
-    .line 45
-    .line 46
+    :cond_0
     return-void
 
-    .line 47
+    .line 42
     :pswitch_0
-    check-cast v6, Laj;
+    invoke-super {p0, p1, p2}, Landroid/widget/FrameLayout;->onMeasure(II)V
+
+    .line 43
+    .line 44
+    .line 45
+    aget-object p1, v3, v2
+
+    .line 46
+    .line 47
+    if-eqz p1, :cond_1
 
     .line 48
     .line 49
-    iput-boolean v5, p0, Lbj;->b:Z
+    invoke-virtual {p0}, Landroid/view/View;->getMeasuredWidth()I
 
     .line 50
     .line 51
-    sget-object v0, Lnl;->q:Landroid/graphics/Point;
-
     .line 52
+    move-result p1
+
     .line 53
-    iget v5, v0, Landroid/graphics/Point;->x:I
+    invoke-virtual {p0}, Landroid/view/View;->getMeasuredHeight()I
 
     .line 54
     .line 55
-    iget v0, v0, Landroid/graphics/Point;->y:I
-
     .line 56
+    move-result p2
+
     .line 57
-    if-le v5, v0, :cond_1
+    aget-object v0, v3, v2
 
     .line 58
     .line 59
-    move v3, v4
+    invoke-virtual {v0}, Landroid/view/View;->getMeasuredHeight()I
 
     .line 60
-    :cond_1
-    invoke-virtual {v6, v3}, Lvn7;->setItemCount(I)V
-
     .line 61
     .line 62
+    move-result v0
+
     .line 63
-    invoke-virtual {v6}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    add-int/2addr v0, p2
 
     .line 64
+    invoke-static {v1}, Lgm;->M(F)I
+
     .line 65
     .line 66
-    move-result-object v0
-
     .line 67
-    invoke-static {v2}, Lnl;->M(F)I
+    move-result p2
 
     .line 68
+    add-int/2addr p2, v0
+
     .line 69
+    invoke-virtual {p0, p1, p2}, Landroid/view/View;->setMeasuredDimension(II)V
+
     .line 70
-    move-result v2
-
     .line 71
-    mul-int/2addr v2, v3
-
     .line 72
-    iput v2, v0, Landroid/view/ViewGroup$LayoutParams;->height:I
+    :cond_1
+    return-void
 
     .line 73
-    .line 74
-    iput-boolean v1, p0, Lbj;->b:Z
+    :pswitch_1
+    invoke-super {p0, p1, p2}, Landroid/widget/FrameLayout;->onMeasure(II)V
 
+    .line 74
     .line 75
     .line 76
-    invoke-super {p0, p1, p2}, Landroid/widget/LinearLayout;->onMeasure(II)V
+    aget-object p1, v3, v2
 
     .line 77
     .line 78
-    .line 79
-    return-void
+    if-eqz p1, :cond_2
 
+    .line 79
     .line 80
-    nop
+    invoke-virtual {p0}, Landroid/view/View;->getMeasuredWidth()I
 
     .line 81
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
+    .line 82
+    .line 83
+    move-result p1
 
-.method public final requestLayout()V
-    .locals 1
+    .line 84
+    invoke-virtual {p0}, Landroid/view/View;->getMeasuredHeight()I
 
-    .line 1
-    iget-byte v0, p0, Lbj;->a:B
+    .line 85
+    .line 86
+    .line 87
+    move-result p2
 
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
+    .line 88
+    aget-object v0, v3, v2
 
-    .line 4
-    .line 5
-    .line 6
-    iget-boolean v0, p0, Lbj;->b:Z
+    .line 89
+    .line 90
+    invoke-virtual {v0}, Landroid/view/View;->getMeasuredHeight()I
 
-    .line 7
-    .line 8
-    if-nez v0, :cond_0
+    .line 91
+    .line 92
+    .line 93
+    move-result v0
 
-    .line 9
-    .line 10
-    invoke-super {p0}, Landroid/widget/LinearLayout;->requestLayout()V
+    .line 94
+    add-int/2addr v0, p2
 
-    .line 11
-    .line 12
-    .line 13
-    :cond_0
+    .line 95
+    invoke-virtual {p0, p1, v0}, Landroid/view/View;->setMeasuredDimension(II)V
+
+    .line 96
+    .line 97
+    .line 98
+    :cond_2
     return-void
 
-    .line 14
-    :pswitch_0
-    iget-boolean v0, p0, Lbj;->b:Z
+    .line 99
+    :pswitch_2
+    invoke-super {p0, p1, p2}, Landroid/widget/FrameLayout;->onMeasure(II)V
 
-    .line 15
-    .line 16
-    if-nez v0, :cond_1
+    .line 100
+    .line 101
+    .line 102
+    aget-object p1, v3, v2
 
-    .line 17
-    .line 18
-    invoke-super {p0}, Landroid/widget/LinearLayout;->requestLayout()V
+    .line 103
+    .line 104
+    if-eqz p1, :cond_3
 
-    .line 19
-    .line 20
-    .line 21
-    :cond_1
+    .line 105
+    .line 106
+    invoke-virtual {p0}, Landroid/view/View;->getMeasuredWidth()I
+
+    .line 107
+    .line 108
+    .line 109
+    move-result p1
+
+    .line 110
+    invoke-virtual {p0}, Landroid/view/View;->getMeasuredHeight()I
+
+    .line 111
+    .line 112
+    .line 113
+    move-result p2
+
+    .line 114
+    aget-object v0, v3, v2
+
+    .line 115
+    .line 116
+    invoke-virtual {v0}, Landroid/view/View;->getMeasuredHeight()I
+
+    .line 117
+    .line 118
+    .line 119
+    move-result v0
+
+    .line 120
+    add-int/2addr v0, p2
+
+    .line 121
+    invoke-static {v1}, Lgm;->M(F)I
+
+    .line 122
+    .line 123
+    .line 124
+    move-result p2
+
+    .line 125
+    add-int/2addr p2, v0
+
+    .line 126
+    invoke-virtual {p0, p1, p2}, Landroid/view/View;->setMeasuredDimension(II)V
+
+    .line 127
+    .line 128
+    .line 129
+    :cond_3
     return-void
 
-    .line 22
-    nop
+    .line 130
+    :pswitch_3
+    invoke-super {p0, p1, p2}, Landroid/widget/FrameLayout;->onMeasure(II)V
 
-    .line 23
+    .line 131
+    .line 132
+    .line 133
+    aget-object p1, v3, v2
+
+    .line 134
+    .line 135
+    if-eqz p1, :cond_4
+
+    .line 136
+    .line 137
+    invoke-virtual {p0}, Landroid/view/View;->getMeasuredWidth()I
+
+    .line 138
+    .line 139
+    .line 140
+    move-result p1
+
+    .line 141
+    invoke-virtual {p0}, Landroid/view/View;->getMeasuredHeight()I
+
+    .line 142
+    .line 143
+    .line 144
+    move-result p2
+
+    .line 145
+    aget-object v0, v3, v2
+
+    .line 146
+    .line 147
+    invoke-virtual {v0}, Landroid/view/View;->getMeasuredHeight()I
+
+    .line 148
+    .line 149
+    .line 150
+    move-result v0
+
+    .line 151
+    add-int/2addr v0, p2
+
+    .line 152
+    invoke-static {v1}, Lgm;->M(F)I
+
+    .line 153
+    .line 154
+    .line 155
+    move-result p2
+
+    .line 156
+    add-int/2addr p2, v0
+
+    .line 157
+    invoke-virtual {p0, p1, p2}, Landroid/view/View;->setMeasuredDimension(II)V
+
+    .line 158
+    .line 159
+    .line 160
+    :cond_4
+    return-void
+
+    .line 161
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

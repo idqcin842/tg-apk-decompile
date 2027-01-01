@@ -6,12 +6,12 @@ import ru.noties.jlatexmath.awt.Stroke;
 import ru.noties.jlatexmath.awt.geom.AffineTransform;
 import ru.noties.jlatexmath.awt.geom.Line2D;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class FcscoreBox extends Box {
 
     /* renamed from: N */
-    private int f49770N;
+    private int f51631N;
     private float space;
     private boolean strike;
     private float thickness;
@@ -22,7 +22,7 @@ public class FcscoreBox extends Box {
         } else if (i > 4096) {
             i = 4096;
         }
-        this.f49770N = i;
+        this.f51631N = i;
         this.width = (2.0f * f3) + ((f2 + f3) * i);
         this.height = f;
         this.depth = 0.0f;
@@ -52,7 +52,7 @@ public class FcscoreBox extends Box {
         float f5 = this.space;
         float f6 = (float) (((f5 / 2.0f) * scaleX) + ((f + f5) * scaleX));
         int round = (int) Math.round((f5 + this.thickness) * scaleX);
-        while (i < this.f49770N) {
+        while (i < this.f51631N) {
             float f7 = f3;
             double d = (f4 * scaleX) + f6;
             double d2 = scaleX;

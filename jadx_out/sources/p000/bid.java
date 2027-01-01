@@ -1,56 +1,44 @@
 package p000;
 
-import android.os.Looper;
-import android.util.SparseArray;
-import com.google.android.gms.tasks.OnCompleteListener;
-import com.google.android.gms.tasks.Task;
-import java.util.concurrent.atomic.AtomicInteger;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class bid implements OnCompleteListener, Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class bid extends TLMethod {
 
-    /* renamed from: d */
-    public static final f69 f5911d = new f69(Looper.getMainLooper());
+    /* renamed from: q */
+    public String f5412q;
 
-    /* renamed from: e */
-    public static final SparseArray f5912e = new SparseArray(2);
-
-    /* renamed from: f */
-    public static final AtomicInteger f5913f = new AtomicInteger();
-
-    /* renamed from: a */
-    public int f5914a;
-
-    /* renamed from: b */
-    public rnd f5915b;
-
-    /* renamed from: c */
-    public Task f5916c;
-
-    /* renamed from: a */
-    public final void m2841a() {
-        if (this.f5916c == null || this.f5915b == null) {
-            return;
+    /* JADX WARN: Multi-variable type inference failed */
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        gwc gwcVar;
+        if (i == -365775695) {
+            gwcVar = new gwc();
+        } else if (i != -352114556) {
+            gwcVar = null;
+        } else {
+            fwc fwcVar = new fwc();
+            fwcVar.peers = new ArrayList<>();
+            fwcVar.chats = new ArrayList<>();
+            fwcVar.users = new ArrayList<>();
+            gwcVar = fwcVar;
         }
-        f5912e.delete(this.f5914a);
-        f5911d.removeCallbacks(this);
-        rnd rndVar = this.f5915b;
-        if (rndVar != null) {
-            Task task = this.f5916c;
-            int i = rnd.f64060d;
-            rndVar.m23704a(task);
-        }
+        return (ewc) TLObject.TLdeserialize("contacts.SponsoredPeers", gwcVar, inputSerializedData, i, z);
     }
 
-    @Override // com.google.android.gms.tasks.OnCompleteListener
-    public final void onComplete(Task task) {
-        this.f5916c = task;
-        m2841a();
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "contacts.getSponsoredPeers";
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        f5912e.delete(this.f5914a);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1228356717);
+        outputSerializedData.writeString(this.f5412q);
     }
 }

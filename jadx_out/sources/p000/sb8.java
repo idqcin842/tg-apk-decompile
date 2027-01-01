@@ -1,40 +1,19 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.content.Context;
+import android.graphics.Bitmap;
+import org.telegram.p006ui.PhotoViewer;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class sb8 implements Runnable {
+public final class sb8 extends oj6 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f66126a;
+    /* renamed from: O */
+    public final /* synthetic */ PhotoViewer f68996O;
 
-    /* renamed from: b */
-    public final /* synthetic */ ub8 f66127b;
-
-    public /* synthetic */ sb8(ub8 ub8Var, byte b) {
-        this.f66126a = b;
-        this.f66127b = ub8Var;
-    }
-
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f66126a;
-        ub8 ub8Var = this.f66127b;
-        switch (b) {
-            case 0:
-                ub8Var.f72657d.m4150a(false);
-                break;
-            default:
-                Runnable runnable = ub8Var.f72651I;
-                ub8Var.f72651I = null;
-                if (runnable != null) {
-                    runnable.run();
-                }
-                Runnable runnable2 = ub8Var.f72652J;
-                if (runnable2 != null) {
-                    runnable2.run();
-                    break;
-                }
-                break;
-        }
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public sb8(PhotoViewer photoViewer, Context context, int i, Bitmap bitmap, Bitmap bitmap2, int i2, zl6 zl6Var) {
+        super(context, i, bitmap, bitmap2, i2, zl6Var);
+        this.f68996O = photoViewer;
     }
 }

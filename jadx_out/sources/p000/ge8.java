@@ -1,849 +1,745 @@
 package p000;
 
 import android.graphics.Bitmap;
-import android.os.Bundle;
-import android.os.Parcelable;
+import android.graphics.BitmapShader;
+import android.graphics.Canvas;
+import android.graphics.Matrix;
+import android.graphics.Paint;
+import android.graphics.Path;
+import android.graphics.Rect;
+import android.graphics.RectF;
+import android.graphics.Shader;
+import android.text.Layout;
+import android.text.StaticLayout;
+import android.text.TextPaint;
+import android.text.TextUtils;
 import java.util.ArrayList;
-import java.util.Arrays;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
 public final class ge8 {
 
-    /* renamed from: H */
-    public static final ge8 f22237H;
-
-    /* renamed from: I */
-    public static final String f22238I;
-
-    /* renamed from: J */
-    public static final String f22239J;
-
-    /* renamed from: K */
-    public static final String f22240K;
-
-    /* renamed from: L */
-    public static final String f22241L;
-
-    /* renamed from: M */
-    public static final String f22242M;
-
-    /* renamed from: N */
-    public static final String f22243N;
-
-    /* renamed from: O */
-    public static final String f22244O;
-
-    /* renamed from: P */
-    public static final String f22245P;
-
-    /* renamed from: Q */
-    public static final String f22246Q;
-
-    /* renamed from: R */
-    public static final String f22247R;
-
-    /* renamed from: S */
-    public static final String f22248S;
-
-    /* renamed from: T */
-    public static final String f22249T;
-
-    /* renamed from: U */
-    public static final String f22250U;
-
-    /* renamed from: V */
-    public static final String f22251V;
-
-    /* renamed from: W */
-    public static final String f22252W;
-
-    /* renamed from: X */
-    public static final String f22253X;
-
-    /* renamed from: Y */
-    public static final String f22254Y;
-
-    /* renamed from: Z */
-    public static final String f22255Z;
-
-    /* renamed from: a0 */
-    public static final String f22256a0;
-
-    /* renamed from: b0 */
-    public static final String f22257b0;
-
-    /* renamed from: c0 */
-    public static final String f22258c0;
-
-    /* renamed from: d0 */
-    public static final String f22259d0;
-
-    /* renamed from: e0 */
-    public static final String f22260e0;
-
-    /* renamed from: f0 */
-    public static final String f22261f0;
-
-    /* renamed from: g0 */
-    public static final String f22262g0;
-
-    /* renamed from: h0 */
-    public static final String f22263h0;
-
-    /* renamed from: i0 */
-    public static final String f22264i0;
-
-    /* renamed from: j0 */
-    public static final String f22265j0;
-
-    /* renamed from: k0 */
-    public static final String f22266k0;
-
-    /* renamed from: l0 */
-    public static final String f22267l0;
-
-    /* renamed from: m0 */
-    public static final String f22268m0;
-
-    /* renamed from: n0 */
-    public static final String f22269n0;
-
-    /* renamed from: o0 */
-    public static final String f22270o0;
-
-    /* renamed from: A */
-    public final int f22271A;
-
     /* renamed from: B */
-    public final kp6 f22272B;
+    public static Paint f22151B;
 
     /* renamed from: C */
-    public final long f22273C;
+    public static final RectF f22152C = new RectF();
 
-    /* renamed from: D */
-    public final long f22274D;
-
-    /* renamed from: E */
-    public final long f22275E;
-
-    /* renamed from: F */
-    public final hyb f22276F;
-
-    /* renamed from: G */
-    public final eyb f22277G;
+    /* renamed from: A */
+    public int f22153A;
 
     /* renamed from: a */
-    public final i14 f22278a;
+    public final TextPaint f22154a;
 
     /* renamed from: b */
-    public final int f22279b;
+    public final TextPaint f22155b;
 
     /* renamed from: c */
-    public final y6a f22280c;
+    public final TextPaint f22156c;
 
     /* renamed from: d */
-    public final yd8 f22281d;
+    public final TextPaint f22157d;
 
     /* renamed from: e */
-    public final yd8 f22282e;
+    public final TextPaint f22158e;
 
     /* renamed from: f */
-    public final int f22283f;
+    public final Paint f22159f;
 
     /* renamed from: g */
-    public final kd8 f22284g;
+    public final Paint f22160g;
 
     /* renamed from: h */
-    public final int f22285h;
+    public final Paint f22161h;
 
     /* renamed from: i */
-    public final boolean f22286i;
+    public final Paint f22162i;
 
     /* renamed from: j */
-    public final dob f22287j;
+    private final Path f22163j;
 
     /* renamed from: k */
-    public final int f22288k;
+    public final Matrix f22164k;
 
     /* renamed from: l */
-    public final lcc f22289l;
+    public final RectF f22165l;
 
     /* renamed from: m */
-    public final kp6 f22290m;
+    public final RectF f22166m;
 
     /* renamed from: n */
-    public final float f22291n;
+    public final Rect f22167n;
 
     /* renamed from: o */
-    public final float f22292o;
+    public final ArrayList f22168o;
 
     /* renamed from: p */
-    public final int f22293p;
+    public final ArrayList f22169p;
 
     /* renamed from: q */
-    public final p00 f22294q;
+    public final RectF f22170q;
 
     /* renamed from: r */
-    public final g03 f22295r;
+    public final RectF f22171r;
 
     /* renamed from: s */
-    public final ja3 f22296s;
+    public final RectF f22172s;
 
     /* renamed from: t */
-    public final int f22297t;
+    public fe8 f22173t;
 
     /* renamed from: u */
-    public final boolean f22298u;
+    public boolean f22174u;
 
     /* renamed from: v */
-    public final boolean f22299v;
+    public float f22175v;
 
     /* renamed from: w */
-    public final int f22300w;
+    public float f22176w;
 
     /* renamed from: x */
-    public final boolean f22301x;
+    public de8 f22177x;
 
     /* renamed from: y */
-    public final boolean f22302y;
+    public BitmapShader f22178y;
 
     /* renamed from: z */
-    public final int f22303z;
+    public int f22179z;
 
-    static {
-        y6a y6aVar = y6a.f86180l;
-        yd8 yd8Var = y6a.f86179k;
-        kd8 kd8Var = kd8.f36617d;
-        lcc lccVar = lcc.f39062d;
-        znb znbVar = dob.f13309a;
-        kp6 kp6Var = kp6.f37357M;
-        f22237H = new ge8(null, 0, y6aVar, yd8Var, yd8Var, 0, kd8Var, 0, false, lccVar, znbVar, 0, kp6Var, 1.0f, 1.0f, p00.f55828i, 0, g03.f20085d, ja3.f33599c, 0, false, false, 1, 0, 1, false, false, kp6Var, 5000L, 15000L, 3000L, hyb.f28418b, eyb.f16850J);
-        String str = m8c.f41573a;
-        f22238I = "1";
-        f22239J = "2";
-        f22240K = "3";
-        f22241L = "4";
-        f22242M = "5";
-        f22243N = "6";
-        f22244O = "7";
-        f22245P = "x";
-        f22246Q = "8";
-        f22247R = "9";
-        f22248S = "a";
-        f22249T = "b";
-        f22250U = "c";
-        f22251V = "d";
-        f22252W = "e";
-        f22253X = "f";
-        f22254Y = "g";
-        f22255Z = "h";
-        f22256a0 = "i";
-        f22257b0 = "j";
-        f22258c0 = "k";
-        f22259d0 = "l";
-        f22260e0 = "m";
-        f22261f0 = "n";
-        f22262g0 = "o";
-        f22263h0 = "p";
-        f22264i0 = "q";
-        f22265j0 = "r";
-        f22266k0 = "s";
-        f22267l0 = "t";
-        f22268m0 = "u";
-        f22269n0 = "v";
-        f22270o0 = "y";
-    }
-
-    public ge8(i14 i14Var, int i, y6a y6aVar, yd8 yd8Var, yd8 yd8Var2, int i2, kd8 kd8Var, int i3, boolean z, lcc lccVar, dob dobVar, int i4, kp6 kp6Var, float f, float f2, p00 p00Var, int i5, g03 g03Var, ja3 ja3Var, int i6, boolean z2, boolean z3, int i7, int i8, int i9, boolean z4, boolean z5, kp6 kp6Var2, long j, long j2, long j3, hyb hybVar, eyb eybVar) {
-        this.f22278a = i14Var;
-        this.f22279b = i;
-        this.f22280c = y6aVar;
-        this.f22281d = yd8Var;
-        this.f22282e = yd8Var2;
-        this.f22283f = i2;
-        this.f22284g = kd8Var;
-        this.f22285h = i3;
-        this.f22286i = z;
-        this.f22289l = lccVar;
-        this.f22287j = dobVar;
-        this.f22288k = i4;
-        this.f22290m = kp6Var;
-        this.f22291n = f;
-        this.f22292o = f2;
-        this.f22293p = i5;
-        this.f22294q = p00Var;
-        this.f22295r = g03Var;
-        this.f22296s = ja3Var;
-        this.f22297t = i6;
-        this.f22298u = z2;
-        this.f22299v = z3;
-        this.f22300w = i7;
-        this.f22303z = i8;
-        this.f22271A = i9;
-        this.f22301x = z4;
-        this.f22302y = z5;
-        this.f22272B = kp6Var2;
-        this.f22273C = j;
-        this.f22274D = j2;
-        this.f22275E = j3;
-        this.f22276F = hybVar;
-        this.f22277G = eybVar;
-    }
-
-    /* renamed from: a */
-    public final ge8 m8945a(hyb hybVar) {
-        dob dobVar = this.f22287j;
-        boolean m5851p = dobVar.m5851p();
-        y6a y6aVar = this.f22280c;
-        yqe.m31874p(m5851p || y6aVar.f86191a.f86795b < dobVar.mo3123o());
-        return new ge8(this.f22278a, this.f22279b, y6aVar, this.f22281d, this.f22282e, this.f22283f, this.f22284g, this.f22285h, this.f22286i, this.f22289l, dobVar, this.f22288k, this.f22290m, this.f22291n, this.f22292o, this.f22294q, this.f22293p, this.f22295r, this.f22296s, this.f22297t, this.f22298u, this.f22299v, this.f22300w, this.f22303z, this.f22271A, this.f22301x, this.f22302y, this.f22272B, this.f22273C, this.f22274D, this.f22275E, hybVar, this.f22277G);
-    }
-
-    /* renamed from: b */
-    public final ge8 m8946b(int i, int i2, boolean z) {
-        int i3 = this.f22271A;
-        boolean z2 = i3 == 3 && z && i2 == 0;
-        dob dobVar = this.f22287j;
-        boolean m5851p = dobVar.m5851p();
-        y6a y6aVar = this.f22280c;
-        yqe.m31874p(m5851p || y6aVar.f86191a.f86795b < dobVar.mo3123o());
-        return new ge8(this.f22278a, this.f22279b, y6aVar, this.f22281d, this.f22282e, this.f22283f, this.f22284g, this.f22285h, this.f22286i, this.f22289l, dobVar, this.f22288k, this.f22290m, this.f22291n, this.f22292o, this.f22294q, this.f22293p, this.f22295r, this.f22296s, this.f22297t, this.f22298u, z, i, i2, i3, z2, this.f22302y, this.f22272B, this.f22273C, this.f22274D, this.f22275E, this.f22276F, this.f22277G);
+    public ge8() {
+        TextPaint textPaint = new TextPaint(1);
+        this.f22154a = textPaint;
+        TextPaint textPaint2 = new TextPaint(1);
+        this.f22155b = textPaint2;
+        TextPaint textPaint3 = new TextPaint(1);
+        this.f22156c = textPaint3;
+        TextPaint textPaint4 = new TextPaint(1);
+        this.f22157d = textPaint4;
+        TextPaint textPaint5 = new TextPaint(1);
+        this.f22158e = textPaint5;
+        this.f22159f = new Paint(3);
+        Paint paint = new Paint();
+        this.f22160g = paint;
+        this.f22161h = new Paint(1);
+        Paint paint2 = new Paint(1);
+        this.f22162i = paint2;
+        this.f22163j = new Path();
+        this.f22164k = new Matrix();
+        this.f22165l = new RectF();
+        this.f22166m = new RectF();
+        this.f22167n = new Rect();
+        this.f22168o = new ArrayList();
+        this.f22169p = new ArrayList();
+        this.f22170q = new RectF();
+        this.f22171r = new RectF();
+        this.f22172s = new RectF();
+        textPaint.setTextSize(AbstractC0361gm.m8796M(10.5f));
+        textPaint.setTypeface(AbstractC0361gm.m8940o());
+        textPaint2.setTextSize(AbstractC0361gm.m8796M(15.0f));
+        textPaint3.setTextSize(AbstractC0361gm.m8796M(22.0f));
+        textPaint4.setTextSize(AbstractC0361gm.m8796M(16.0f));
+        textPaint4.setTypeface(AbstractC0361gm.m8940o());
+        textPaint5.setTextSize(AbstractC0361gm.m8796M(12.0f));
+        textPaint5.setColor(-16777216);
+        paint.setFilterBitmap(false);
+        paint2.setStyle(Paint.Style.STROKE);
+        paint2.setStrokeWidth(AbstractC0361gm.m8796M(2.0f));
+        paint2.setStrokeCap(Paint.Cap.ROUND);
+        paint2.setStrokeJoin(Paint.Join.ROUND);
     }
 
     /* renamed from: c */
-    public final ge8 m8947c(dob dobVar, y6a y6aVar, int i) {
-        yqe.m31874p(dobVar.m5851p() || y6aVar.f86191a.f86795b < dobVar.mo3123o());
-        return new ge8(this.f22278a, this.f22279b, y6aVar, this.f22281d, this.f22282e, this.f22283f, this.f22284g, this.f22285h, this.f22286i, this.f22289l, dobVar, i, this.f22290m, this.f22291n, this.f22292o, this.f22294q, this.f22293p, this.f22295r, this.f22296s, this.f22297t, this.f22298u, this.f22299v, this.f22300w, this.f22303z, this.f22271A, this.f22301x, this.f22302y, this.f22272B, this.f22273C, this.f22274D, this.f22275E, this.f22276F, this.f22277G);
+    public static void m8369c(Canvas canvas, float f, float f2, float f3, float f4, float f5) {
+        RectF rectF = f22152C;
+        rectF.set(f, f2, f3 + f, f4 + f2);
+        canvas.drawRoundRect(rectF, f5, f5, f22151B);
+    }
+
+    /* renamed from: a */
+    public final void m8370a(Bitmap bitmap, float f, float f2, float f3, float f4) {
+        ee8 ee8Var = new ee8();
+        ee8Var.f15296a = bitmap;
+        ee8Var.f15297b.set(f, f2, f3 + f, f4 + f2);
+        this.f22169p.add(ee8Var);
+    }
+
+    /* renamed from: b */
+    public final fe8 m8371b(CharSequence charSequence, TextPaint textPaint, int i, float f, float f2, Layout.Alignment alignment, boolean z) {
+        if (TextUtils.isEmpty(charSequence) || i <= 0) {
+            return null;
+        }
+        CharSequence ellipsize = TextUtils.ellipsize(charSequence.toString().replace('\n', ' '), textPaint, i, TextUtils.TruncateAt.END);
+        int min = z ? Math.min(i, (int) Math.ceil(textPaint.measureText(ellipsize, 0, ellipsize.length()))) : i;
+        fe8 fe8Var = new fe8();
+        fe8Var.f18180a = new StaticLayout(ellipsize, textPaint, Math.max(1, min), alignment, 1.0f, 0.0f, false);
+        fe8Var.f18181b = f;
+        fe8Var.f18182c = f2;
+        this.f22168o.add(fe8Var);
+        return fe8Var;
     }
 
     /* renamed from: d */
-    public final ge8 m8948d(eyb eybVar) {
-        dob dobVar = this.f22287j;
-        boolean m5851p = dobVar.m5851p();
-        y6a y6aVar = this.f22280c;
-        yqe.m31874p(m5851p || y6aVar.f86191a.f86795b < dobVar.mo3123o());
-        return new ge8(this.f22278a, this.f22279b, y6aVar, this.f22281d, this.f22282e, this.f22283f, this.f22284g, this.f22285h, this.f22286i, this.f22289l, dobVar, this.f22288k, this.f22290m, this.f22291n, this.f22292o, this.f22294q, this.f22293p, this.f22295r, this.f22296s, this.f22297t, this.f22298u, this.f22299v, this.f22300w, this.f22303z, this.f22271A, this.f22301x, this.f22302y, this.f22272B, this.f22273C, this.f22274D, this.f22275E, this.f22276F, eybVar);
+    public final void m8372d(float f, float f2, float f3, Canvas canvas, RectF rectF) {
+        if (this.f22177x == null) {
+            return;
+        }
+        int i = (int) (255.0f * f3);
+        canvas.save();
+        canvas.translate(f, f2);
+        float f4 = rectF.left - f;
+        float f5 = rectF.top - f2;
+        float f6 = rectF.right - f;
+        float f7 = rectF.bottom - f2;
+        RectF rectF2 = this.f22165l;
+        rectF2.set(f4, f5, f6, f7);
+        int i2 = this.f22177x.f11936b;
+        Paint paint = this.f22161h;
+        paint.setColor(i2);
+        paint.setAlpha(i);
+        canvas.drawRect(rectF2, paint);
+        BitmapShader bitmapShader = this.f22178y;
+        Paint paint2 = this.f22159f;
+        if (bitmapShader != null) {
+            Bitmap bitmap = this.f22177x.f11948n;
+            float max = Math.max(rectF2.width() / bitmap.getWidth(), rectF2.height() / bitmap.getHeight());
+            Matrix matrix = this.f22164k;
+            matrix.setScale(max, max);
+            matrix.postTranslate(((rectF2.width() - (bitmap.getWidth() * max)) / 2.0f) + rectF2.left, ((rectF2.height() - (bitmap.getHeight() * max)) / 2.0f) + rectF2.top);
+            this.f22178y.setLocalMatrix(matrix);
+            paint2.setShader(this.f22178y);
+            paint2.setAlpha(i);
+            canvas.drawRect(rectF2, paint2);
+            paint2.setShader(null);
+        }
+        RectF rectF3 = this.f22172s;
+        int i3 = 0;
+        if (!rectF3.isEmpty()) {
+            float f8 = rectF2.left;
+            float f9 = rectF3.top;
+            float f10 = rectF2.right;
+            float f11 = rectF3.bottom;
+            RectF rectF4 = this.f22166m;
+            rectF4.set(f8, f9, f10, f11);
+            int width = this.f22177x.f11946l.getWidth();
+            int height = this.f22177x.f11946l.getHeight();
+            Rect rect = this.f22167n;
+            rect.set(0, 0, width, height);
+            int min = (int) Math.min(rect.height(), rect.width() * (rectF4.height() / rectF4.width()));
+            int height2 = (rect.height() - min) / 2;
+            rect.top = height2;
+            rect.bottom = height2 + min;
+            paint2.setAlpha(i);
+            canvas.drawBitmap(this.f22177x.f11946l, rect, rectF4, paint2);
+        }
+        paint2.setAlpha(i);
+        int i4 = 0;
+        while (true) {
+            ArrayList arrayList = this.f22169p;
+            if (i4 >= arrayList.size()) {
+                break;
+            }
+            ee8 ee8Var = (ee8) arrayList.get(i4);
+            canvas.drawBitmap(ee8Var.f15296a, (Rect) null, ee8Var.f15297b, paint2);
+            i4++;
+        }
+        int i5 = this.f22177x.f11938d;
+        TextPaint textPaint = this.f22154a;
+        textPaint.setColor(i5);
+        int i6 = this.f22177x.f11937c;
+        TextPaint textPaint2 = this.f22155b;
+        textPaint2.setColor(i6);
+        int i7 = this.f22177x.f11937c;
+        TextPaint textPaint3 = this.f22156c;
+        textPaint3.setColor(i7);
+        int i8 = this.f22177x.f11937c;
+        TextPaint textPaint4 = this.f22157d;
+        textPaint4.setColor(i8);
+        textPaint.setAlpha((int) (textPaint.getAlpha() * f3));
+        textPaint2.setAlpha(i);
+        textPaint3.setAlpha(i);
+        textPaint4.setAlpha(i);
+        while (true) {
+            ArrayList arrayList2 = this.f22168o;
+            if (i3 >= arrayList2.size()) {
+                break;
+            }
+            fe8 fe8Var = (fe8) arrayList2.get(i3);
+            canvas.save();
+            canvas.translate(fe8Var.f18181b, fe8Var.f18182c);
+            fe8Var.f18180a.draw(canvas);
+            canvas.restore();
+            i3++;
+        }
+        if (this.f22174u) {
+            int i9 = this.f22177x.f11937c;
+            Paint paint3 = this.f22162i;
+            paint3.setColor(i9);
+            paint3.setAlpha(i);
+            float m8796M = AbstractC0361gm.m8796M(12.0f);
+            this.f22163j.rewind();
+            this.f22163j.moveTo(this.f22175v - m8796M, this.f22176w);
+            this.f22163j.lineTo(this.f22175v + m8796M, this.f22176w);
+            this.f22163j.moveTo((this.f22175v + m8796M) - AbstractC0361gm.m8796M(6.0f), this.f22176w - AbstractC0361gm.m8796M(6.0f));
+            this.f22163j.lineTo(this.f22175v + m8796M, this.f22176w);
+            this.f22163j.lineTo((this.f22175v + m8796M) - AbstractC0361gm.m8796M(6.0f), this.f22176w + AbstractC0361gm.m8796M(6.0f));
+            canvas.drawPath(this.f22163j, paint3);
+        }
+        RectF rectF5 = this.f22170q;
+        if (!rectF5.isEmpty()) {
+            paint.setColor(-1);
+            paint.setAlpha(i);
+            canvas.drawRoundRect(rectF5, AbstractC0361gm.m8796M(6.0f), AbstractC0361gm.m8796M(6.0f), paint);
+            Paint paint4 = this.f22160g;
+            paint4.setAlpha(i);
+            canvas.drawBitmap(this.f22177x.f11951q, (Rect) null, this.f22171r, paint4);
+            if (this.f22173t != null) {
+                this.f22158e.setAlpha(i);
+                canvas.save();
+                fe8 fe8Var2 = this.f22173t;
+                canvas.translate(fe8Var2.f18181b, fe8Var2.f18182c);
+                this.f22173t.f18180a.draw(canvas);
+                canvas.restore();
+            }
+        }
+        canvas.restore();
     }
 
     /* renamed from: e */
-    public final ge8 m8949e(vd8 vd8Var, boolean z, boolean z2) {
-        float f;
-        float f2;
-        int i;
-        boolean z3;
-        int i2;
-        boolean m27440a = vd8Var.m27440a(16);
-        boolean m27440a2 = vd8Var.m27440a(17);
-        y6a y6aVar = this.f22280c;
-        y6a m31307a = y6aVar.m31307a(m27440a, m27440a2);
-        yd8 m31491b = this.f22281d.m31491b(m27440a, m27440a2);
-        yd8 m31491b2 = this.f22282e.m31491b(m27440a, m27440a2);
-        boolean z4 = true;
-        dob dobVar = this.f22287j;
-        if (!m27440a2 && m27440a && !dobVar.m5851p()) {
-            int i3 = y6aVar.f86191a.f86795b;
-            if (dobVar.mo3123o() != 1) {
-                cob mo3122m = dobVar.mo3122m(i3, new cob(), 0L);
-                yk5 m2952p = bl5.m2952p();
-                int i4 = mo3122m.f9389m;
-                while (true) {
-                    i2 = mo3122m.f9390n;
-                    if (i4 > i2) {
-                        break;
-                    }
-                    aob mo3118f = dobVar.mo3118f(i4, new aob(), true);
-                    mo3118f.f3107c = 0;
-                    m2952p.m25924c(mo3118f);
-                    i4++;
-                }
-                mo3122m.f9390n = i2 - mo3122m.f9389m;
-                mo3122m.f9389m = 0;
-                dobVar = new bob(bl5.m2956u(mo3122m), m2952p.m31707f(), new int[]{0});
+    public final float m8373e(ce8[] ce8VarArr, float f, int i, int i2, float f2, float f3) {
+        TextPaint textPaint;
+        int i3;
+        TextPaint textPaint2;
+        ge8 ge8Var = this;
+        int min = Math.min(ce8VarArr.length, 4);
+        if (min == 0) {
+            return f;
+        }
+        int m8796M = AbstractC0361gm.m8796M(10.0f);
+        float[] fArr = new float[min];
+        int i4 = 0;
+        int i5 = 0;
+        float f4 = 0.0f;
+        while (true) {
+            textPaint = ge8Var.f22155b;
+            i3 = i4;
+            textPaint2 = ge8Var.f22154a;
+            if (i5 >= min) {
+                break;
             }
-        } else if (z || !m27440a2) {
-            dobVar = dob.f13309a;
+            ce8 ce8Var = ce8VarArr[i5];
+            String str = (String) ce8Var.f8239b;
+            float measureText = str != null ? textPaint2.measureText(str) : 0.0f;
+            float ceil = (float) Math.ceil(Math.max(measureText, ((String) ce8Var.f8240c) != null ? textPaint.measureText(r7) : 0.0f));
+            fArr[i5] = ceil;
+            f4 += ceil;
+            i5++;
+            i4 = i3;
         }
-        dob dobVar2 = dobVar;
-        kp6 kp6Var = !vd8Var.m27440a(18) ? kp6.f37357M : this.f22290m;
-        if (vd8Var.m27440a(22)) {
-            f = this.f22291n;
-            f2 = this.f22292o;
-        } else {
-            f = 1.0f;
-            f2 = 1.0f;
+        int i6 = min - 1;
+        float f5 = i2 - (m8796M * i6);
+        float f6 = m8796M;
+        byte b = 1;
+        if (f4 > f5) {
+            float f7 = f5 / f4;
+            for (int i7 = i3; i7 < min; i7++) {
+                fArr[i7] = (float) Math.floor(fArr[i7] * f7);
+            }
+        } else if (min > 1) {
+            f6 += (f5 - f4) / i6;
         }
-        p00 p00Var = !vd8Var.m27440a(21) ? p00.f55828i : this.f22294q;
-        g03 g03Var = !vd8Var.m27440a(28) ? g03.f20085d : this.f22295r;
-        if (vd8Var.m27440a(23)) {
-            i = this.f22297t;
-            z3 = this.f22298u;
-        } else {
-            i = 0;
-            z3 = false;
+        float f8 = f6;
+        float f9 = i;
+        int i8 = i3;
+        while (i8 < min) {
+            ce8 ce8Var2 = ce8VarArr[i8];
+            int i9 = (int) fArr[i8];
+            if (min == b) {
+                i9 = i2;
+            }
+            byte b2 = ce8Var2.f8238a;
+            Layout.Alignment alignment = b2 == b ? Layout.Alignment.ALIGN_NORMAL : b2 == 3 ? Layout.Alignment.ALIGN_OPPOSITE : b2 == 2 ? Layout.Alignment.ALIGN_CENTER : (min <= b || i8 != i6) ? (min <= 2 || i8 <= 0) ? Layout.Alignment.ALIGN_NORMAL : Layout.Alignment.ALIGN_CENTER : Layout.Alignment.ALIGN_OPPOSITE;
+            ge8Var.m8371b((String) ce8Var2.f8239b, textPaint2, i9, f9, f, alignment, false);
+            m8371b((String) ce8Var2.f8240c, textPaint, i9, f9, f + f2, alignment, false);
+            f9 += fArr[i8] + f8;
+            i8++;
+            ge8Var = this;
+            textPaint2 = textPaint2;
+            b = 1;
         }
-        kp6 kp6Var2 = !vd8Var.m27440a(18) ? kp6.f37357M : this.f22272B;
-        hyb hybVar = (z2 || !vd8Var.m27440a(30)) ? hyb.f28418b : this.f22276F;
-        if (!dobVar2.m5851p() && m31307a.f86191a.f86795b >= dobVar2.mo3123o()) {
-            z4 = false;
-        }
-        yqe.m31874p(z4);
-        return new ge8(this.f22278a, this.f22279b, m31307a, m31491b, m31491b2, this.f22283f, this.f22284g, this.f22285h, this.f22286i, this.f22289l, dobVar2, this.f22288k, kp6Var, f, f2, p00Var, this.f22293p, g03Var, this.f22296s, i, z3, this.f22299v, this.f22300w, this.f22303z, this.f22271A, this.f22301x, this.f22302y, kp6Var2, this.f22273C, this.f22274D, this.f22275E, hybVar, this.f22277G);
+        return f + f2 + f3 + AbstractC0361gm.m8796M(12.0f);
     }
 
     /* renamed from: f */
-    public final Bundle m8950f(int i) {
-        Bundle bundle;
+    public final int m8374f(de8 de8Var, int i) {
+        BitmapShader bitmapShader;
+        float f;
+        float f2;
+        float f3;
+        float f4;
+        float f5;
+        float f6;
+        float f7;
+        float f8;
+        float max;
+        float f9;
+        float f10;
+        float f11;
         int i2;
-        boolean z;
-        Bundle bundle2;
-        ArrayList arrayList;
         int i3;
-        aob aobVar;
+        ge8 ge8Var;
+        float f12;
+        float f13;
+        float f14;
+        float m8796M;
+        float f15;
+        float m8796M2;
+        float min;
+        float f16;
+        float f17;
+        float f18;
+        boolean z;
         int i4;
-        Bundle bundle3 = new Bundle();
-        i14 i14Var = this.f22278a;
-        if (i14Var != null) {
-            Bundle bundle4 = new Bundle();
-            bundle4.putInt(i14.f28637w, i14Var.f28640a);
-            bundle4.putLong(i14.f28638x, i14Var.f28641b);
-            bundle4.putString(i14.f28639y, i14Var.getMessage());
-            bundle4.putBundle(i14.f28636G, i14Var.f28642c);
-            Throwable cause = i14Var.getCause();
-            if (cause != null) {
-                bundle4.putString(i14.f28634E, cause.getClass().getName());
-                bundle4.putString(i14.f28635F, cause.getMessage());
-            }
-            bundle3.putBundle(f22256a0, bundle4);
+        float f19;
+        float f20;
+        int i5;
+        if (this.f22177x == de8Var && this.f22179z == i) {
+            return this.f22153A;
         }
-        int i5 = this.f22279b;
-        if (i5 != 0) {
-            bundle3.putInt(f22258c0, i5);
-        }
-        y6a y6aVar = this.f22280c;
-        if (i < 3 || !y6aVar.equals(y6a.f86180l)) {
-            bundle3.putBundle(f22257b0, y6aVar.m31308b(i));
-        }
-        yd8 yd8Var = this.f22281d;
-        if (i < 3 || !y6a.f86179k.m31490a(yd8Var)) {
-            bundle3.putBundle(f22259d0, yd8Var.m31492c(i));
-        }
-        yd8 yd8Var2 = this.f22282e;
-        if (i < 3 || !y6a.f86179k.m31490a(yd8Var2)) {
-            bundle3.putBundle(f22260e0, yd8Var2.m31492c(i));
-        }
-        int i6 = this.f22283f;
-        if (i6 != 0) {
-            bundle3.putInt(f22261f0, i6);
-        }
-        kd8 kd8Var = kd8.f36617d;
-        kd8 kd8Var2 = this.f22284g;
-        if (!kd8Var2.equals(kd8Var)) {
-            Bundle bundle5 = new Bundle();
-            bundle5.putFloat(kd8.f36618e, kd8Var2.f36620a);
-            bundle5.putFloat(kd8.f36619f, kd8Var2.f36621b);
-            bundle3.putBundle(f22238I, bundle5);
-        }
-        int i7 = this.f22285h;
-        if (i7 != 0) {
-            bundle3.putInt(f22239J, i7);
-        }
-        boolean z2 = this.f22286i;
-        if (z2) {
-            bundle3.putBoolean(f22240K, z2);
-        }
-        znb znbVar = dob.f13309a;
-        dob dobVar = this.f22287j;
-        boolean z3 = false;
-        long j = 0;
-        boolean z4 = true;
-        if (dobVar.equals(znbVar)) {
-            bundle = bundle3;
+        this.f22177x = de8Var;
+        this.f22179z = i;
+        if (de8Var.f11948n != null) {
+            Bitmap bitmap = de8Var.f11948n;
+            Shader.TileMode tileMode = Shader.TileMode.CLAMP;
+            bitmapShader = new BitmapShader(bitmap, tileMode, tileMode);
         } else {
-            ArrayList arrayList2 = new ArrayList();
-            int mo3123o = dobVar.mo3123o();
-            cob cobVar = new cob();
-            int i8 = 0;
-            while (i8 < mo3123o) {
-                cob mo3122m = dobVar.mo3122m(i8, cobVar, 0L);
-                mo3122m.getClass();
-                Bundle bundle6 = new Bundle();
-                if (!cp6.f9874g.equals(mo3122m.f9378b)) {
-                    bundle6.putBundle(cob.f9368r, mo3122m.f9378b.m4521b(i, z3));
-                }
-                long j2 = mo3122m.f9380d;
-                if (j2 != -9223372036854775807L) {
-                    bundle6.putLong(cob.f9369s, j2);
-                }
-                long j3 = mo3122m.f9381e;
-                if (j3 != -9223372036854775807L) {
-                    bundle6.putLong(cob.f9370t, j3);
-                }
-                long j4 = mo3122m.f9382f;
-                if (j4 != -9223372036854775807L) {
-                    bundle6.putLong(cob.f9371u, j4);
-                }
-                boolean z5 = mo3122m.f9383g;
-                if (z5) {
-                    bundle6.putBoolean(cob.f9372v, z5);
-                }
-                boolean z6 = mo3122m.f9384h;
-                if (z6) {
-                    bundle6.putBoolean(cob.f9373w, z6);
-                }
-                wo6 wo6Var = mo3122m.f9385i;
-                if (wo6Var != null) {
-                    bundle6.putBundle(cob.f9374x, wo6Var.m29685b());
-                }
-                boolean z7 = mo3122m.f9386j;
-                if (z7) {
-                    bundle6.putBoolean(cob.f9375y, z7);
-                }
-                long j5 = mo3122m.f9387k;
-                if (j5 != 0) {
-                    bundle6.putLong(cob.f9376z, j5);
-                }
-                long j6 = mo3122m.f9388l;
-                if (j6 != -9223372036854775807L) {
-                    bundle6.putLong(cob.f9361A, j6);
-                }
-                int i9 = mo3122m.f9389m;
-                if (i9 != 0) {
-                    bundle6.putInt(cob.f9362B, i9);
-                }
-                int i10 = mo3122m.f9390n;
-                if (i10 != 0) {
-                    bundle6.putInt(cob.f9363C, i10);
-                }
-                long j7 = mo3122m.f9391o;
-                if (j7 != 0) {
-                    bundle6.putLong(cob.f9364D, j7);
-                }
-                Object obj = mo3122m.f9377a;
-                if (obj instanceof String) {
-                    bundle6.putString(cob.f9365E, (String) obj);
-                }
-                arrayList2.add(bundle6);
-                i8++;
-                z3 = false;
-            }
-            ArrayList arrayList3 = new ArrayList();
-            int mo3119h = dobVar.mo3119h();
-            aob aobVar2 = new aob();
-            int i11 = 0;
-            while (i11 < mo3119h) {
-                aob mo3118f = dobVar.mo3118f(i11, aobVar2, z4);
-                mo3118f.getClass();
-                Bundle bundle7 = new Bundle();
-                int i12 = mo3118f.f3107c;
-                if (i12 != 0) {
-                    bundle7.putInt(aob.f3098g, i12);
-                }
-                long j8 = j;
-                long j9 = mo3118f.f3108d;
-                if (j9 != -9223372036854775807L) {
-                    bundle7.putLong(aob.f3099h, j9);
-                }
-                long j10 = mo3118f.f3109e;
-                if (j10 != j8) {
-                    bundle7.putLong(aob.f3100i, j10);
-                }
-                boolean z8 = mo3118f.f3110f;
-                if (z8) {
-                    bundle7.putBoolean(aob.f3101j, z8);
-                }
-                C0239da c0239da = C0239da.f12090c;
-                if (c0239da.equals(c0239da)) {
-                    bundle2 = bundle3;
-                    arrayList = arrayList2;
-                    i3 = mo3119h;
-                    aobVar = aobVar2;
-                    i4 = i11;
-                } else {
-                    String str = aob.f3102k;
-                    Bundle bundle8 = new Bundle();
-                    ArrayList<? extends Parcelable> arrayList4 = new ArrayList<>();
-                    C0087ba[] c0087baArr = c0239da.f12094b;
-                    i3 = mo3119h;
-                    int length = c0087baArr.length;
-                    int i13 = 0;
-                    while (i13 < length) {
-                        int i14 = i13;
-                        C0087ba c0087ba = c0087baArr[i14];
-                        c0087ba.getClass();
-                        int i15 = length;
-                        Bundle bundle9 = new Bundle();
-                        aob aobVar3 = aobVar2;
-                        Bundle bundle10 = bundle3;
-                        ArrayList arrayList5 = arrayList2;
-                        bundle9.putLong(C0087ba.f5095h, j8);
-                        bundle9.putInt(C0087ba.f5096i, c0087ba.f5107a);
-                        bundle9.putInt(C0087ba.f5102o, -1);
-                        bundle9.putParcelableArrayList(C0087ba.f5097j, new ArrayList<>(Arrays.asList(c0087ba.f5108b)));
-                        String str2 = C0087ba.f5103p;
-                        ArrayList<? extends Parcelable> arrayList6 = new ArrayList<>();
-                        cp6[] cp6VarArr = c0087ba.f5109c;
-                        int i16 = i11;
-                        int length2 = cp6VarArr.length;
-                        int i17 = 0;
-                        while (i17 < length2) {
-                            cp6 cp6Var = cp6VarArr[i17];
-                            int i18 = i17;
-                            arrayList6.add(cp6Var == null ? null : cp6Var.m4521b(i, true));
-                            i17 = i18 + 1;
-                        }
-                        bundle9.putParcelableArrayList(str2, arrayList6);
-                        bundle9.putIntArray(C0087ba.f5098k, c0087ba.f5110d);
-                        bundle9.putLongArray(C0087ba.f5099l, c0087ba.f5111e);
-                        bundle9.putLong(C0087ba.f5100m, 0L);
-                        bundle9.putBoolean(C0087ba.f5101n, false);
-                        bundle9.putStringArrayList(C0087ba.f5104q, new ArrayList<>(Arrays.asList(c0087ba.f5112f)));
-                        String str3 = C0087ba.f5106s;
-                        ArrayList<? extends Parcelable> arrayList7 = new ArrayList<>();
-                        for (AbstractC0123ca abstractC0123ca : c0087ba.f5113g) {
-                            arrayList7.add(null);
-                        }
-                        bundle9.putParcelableArrayList(str3, arrayList7);
-                        bundle9.putBoolean(C0087ba.f5105r, false);
-                        arrayList4.add(bundle9);
-                        i13 = i14 + 1;
-                        length = i15;
-                        aobVar2 = aobVar3;
-                        bundle3 = bundle10;
-                        arrayList2 = arrayList5;
-                        i11 = i16;
-                        j8 = 0;
-                    }
-                    bundle2 = bundle3;
-                    arrayList = arrayList2;
-                    aobVar = aobVar2;
-                    i4 = i11;
-                    if (!arrayList4.isEmpty()) {
-                        bundle8.putParcelableArrayList(C0239da.f12092e, arrayList4);
-                    }
-                    bundle7.putBundle(str, bundle8);
-                }
-                Object obj2 = mo3118f.f3105a;
-                if (obj2 instanceof String) {
-                    bundle7.putString(aob.f3103l, (String) obj2);
-                }
-                Object obj3 = mo3118f.f3106b;
-                if (obj3 instanceof String) {
-                    bundle7.putString(aob.f3104m, (String) obj3);
-                }
-                arrayList3.add(bundle7);
-                i11 = i4 + 1;
-                mo3119h = i3;
-                aobVar2 = aobVar;
-                bundle3 = bundle2;
-                arrayList2 = arrayList;
-                j = 0;
-                z4 = true;
-            }
-            Bundle bundle11 = bundle3;
-            ArrayList arrayList8 = arrayList2;
-            int[] iArr = new int[mo3123o];
-            if (mo3123o > 0) {
-                z = true;
-                i2 = 0;
-                iArr[0] = dobVar.mo3114a(true);
+            bitmapShader = null;
+        }
+        this.f22178y = bitmapShader;
+        ArrayList arrayList = this.f22168o;
+        arrayList.clear();
+        this.f22169p.clear();
+        this.f22173t = null;
+        this.f22174u = false;
+        RectF rectF = this.f22172s;
+        rectF.setEmpty();
+        RectF rectF2 = this.f22170q;
+        rectF2.setEmpty();
+        int m8796M3 = AbstractC0361gm.m8796M(12.0f);
+        int i6 = this.f22179z;
+        int i7 = i6 - (m8796M3 << 1);
+        float f21 = m8796M3;
+        float f22 = i6 - m8796M3;
+        TextPaint textPaint = this.f22154a;
+        Paint.FontMetrics fontMetrics = textPaint.getFontMetrics();
+        float f23 = fontMetrics.descent - fontMetrics.ascent;
+        TextPaint textPaint2 = this.f22155b;
+        Paint.FontMetrics fontMetrics2 = textPaint2.getFontMetrics();
+        float f24 = fontMetrics2.descent - fontMetrics2.ascent;
+        ce8[] ce8VarArr = this.f22177x.f11940f;
+        float m8796M4 = AbstractC0361gm.m8796M(28.0f);
+        if (this.f22177x.f11945k != null) {
+            f = 12.0f;
+            float width = r7.getWidth() / this.f22177x.f11945k.getHeight();
+            f4 = m8796M4 * width;
+            f2 = 0.0f;
+            float f25 = i7 * 0.5f;
+            if (f4 > f25) {
+                f4 = f25;
+                f3 = f25 / width;
             } else {
-                i2 = 0;
-                z = true;
+                f3 = m8796M4;
             }
-            int i19 = z ? 1 : 0;
-            while (i19 < mo3123o) {
-                iArr[i19] = dobVar.mo3117e(iArr[i19 - 1], i2, z);
-                i19++;
-                i2 = 0;
-                z = true;
-            }
-            Bundle bundle12 = new Bundle();
-            bundle12.putBinder(dob.f13310b, new c01(arrayList8));
-            bundle12.putBinder(dob.f13311c, new c01(arrayList3));
-            bundle12.putIntArray(dob.f13312d, iArr);
-            bundle = bundle11;
-            bundle.putBundle(f22241L, bundle12);
+        } else {
+            f = 12.0f;
+            f2 = 0.0f;
+            f3 = 0.0f;
+            f4 = 0.0f;
         }
-        int i20 = this.f22288k;
-        if (i20 != 0) {
-            bundle.putInt(f22269n0, i20);
+        String str = this.f22177x.f11939e;
+        TextPaint textPaint3 = this.f22157d;
+        if (str != null) {
+            if (f4 > f2) {
+                f5 = f22;
+                i5 = AbstractC0361gm.m8796M(8.0f);
+            } else {
+                f5 = f22;
+                i5 = 0;
+            }
+            f6 = textPaint3.measureText(this.f22177x.f11939e) + i5;
+        } else {
+            f5 = f22;
+            f6 = f2;
         }
-        lcc lccVar = lcc.f39062d;
-        lcc lccVar2 = this.f22289l;
-        if (!lccVar2.equals(lccVar)) {
-            Bundle bundle13 = new Bundle();
-            int i21 = lccVar2.f39066a;
-            if (i21 != 0) {
-                bundle13.putInt(lcc.f39063e, i21);
-            }
-            int i22 = lccVar2.f39067b;
-            if (i22 != 0) {
-                bundle13.putInt(lcc.f39064f, i22);
-            }
-            float f = lccVar2.f39068c;
-            if (f != 1.0f) {
-                bundle13.putFloat(lcc.f39065g, f);
-            }
-            bundle.putBundle(f22242M, bundle13);
+        float f26 = f6 + f4;
+        TextPaint textPaint4 = textPaint3;
+        int min2 = Math.min(2, ce8VarArr.length);
+        if (min2 == 0) {
+            f7 = f21;
+            f8 = m8796M4;
+            max = f2;
+        } else {
+            float f27 = i7;
+            f7 = f21;
+            f8 = m8796M4;
+            max = Math.max(f27 / 4.0f, ((f27 - Math.min(f26, f27 * 0.5f)) - (AbstractC0361gm.m8796M(f) * min2)) / min2);
         }
-        kp6 kp6Var = kp6.f37357M;
-        kp6 kp6Var2 = this.f22290m;
-        if (!kp6Var2.equals(kp6Var)) {
-            bundle.putBundle(f22243N, kp6Var2.m14278c(i));
+        int length = ce8VarArr.length - 1;
+        float f28 = f2;
+        while (length >= 0 && length >= ce8VarArr.length - 2) {
+            ce8 ce8Var = ce8VarArr[length];
+            int i8 = (int) max;
+            float f29 = max;
+            String str2 = (String) ce8Var.f8239b;
+            float measureText = str2 != null ? textPaint.measureText(str2) : f2;
+            int i9 = length;
+            String str3 = (String) ce8Var.f8240c;
+            float max2 = Math.max(measureText, str3 != null ? textPaint2.measureText(str3) : f2);
+            float f30 = i8;
+            TextPaint textPaint5 = textPaint;
+            TextPaint textPaint6 = textPaint2;
+            float min3 = Math.min(f30, (float) Math.ceil(max2));
+            float f31 = f5 - min3;
+            String str4 = (String) ce8Var.f8239b;
+            int i10 = (int) min3;
+            float f32 = f28;
+            Layout.Alignment alignment = Layout.Alignment.ALIGN_OPPOSITE;
+            ce8[] ce8VarArr2 = ce8VarArr;
+            float f33 = f7;
+            m8371b(str4, textPaint5, i10, f31, f33, alignment, false);
+            m8371b((String) ce8Var.f8240c, textPaint6, i10, f31, f33 + f23, alignment, false);
+            f28 = Math.max(f32, f23 + f24);
+            f5 = f31 - AbstractC0361gm.m8796M(f);
+            length = i9 - 1;
+            textPaint2 = textPaint6;
+            f4 = f4;
+            ce8VarArr = ce8VarArr2;
+            m8796M3 = m8796M3;
+            max = f29;
+            textPaint4 = textPaint4;
+            f3 = f3;
+            f7 = f33;
+            textPaint = textPaint5;
         }
-        float f2 = this.f22291n;
-        if (f2 != 1.0f) {
-            bundle.putFloat(f22244O, f2);
+        TextPaint textPaint7 = textPaint;
+        float f34 = f3;
+        TextPaint textPaint8 = textPaint4;
+        float f35 = f7;
+        float f36 = f28;
+        float f37 = f4;
+        int i11 = m8796M3;
+        float f38 = f8;
+        if (this.f22177x.f11945k != null) {
+            float f39 = f37 / f34;
+            float max3 = Math.max(AbstractC0361gm.m8796M(40.0f), f5 - f35);
+            if (f37 > max3) {
+                f20 = max3 / f39;
+                f19 = max3;
+            } else {
+                f19 = f37;
+                f20 = f34;
+            }
+            m8370a(this.f22177x.f11945k, f35, ((Math.max(f36, f38) - f20) / 2.0f) + f35, f19, f20);
+            f9 = f35;
+            f11 = f19 + AbstractC0361gm.m8796M(8.0f) + f9;
+            f10 = Math.max(f36, f20);
+        } else {
+            f9 = f35;
+            f10 = f36;
+            f11 = f9;
         }
-        float f3 = this.f22292o;
-        if (f3 != 1.0f) {
-            bundle.putFloat(f22245P, f3);
+        if (this.f22177x.f11939e != null) {
+            Paint.FontMetrics fontMetrics3 = textPaint8.getFontMetrics();
+            float f40 = fontMetrics3.descent - fontMetrics3.ascent;
+            float max4 = Math.max(f10, f40);
+            m8371b(this.f22177x.f11939e, textPaint8, (int) (f5 - f11), f11, tc1.m27715x(max4, f40, 2.0f, f9), Layout.Alignment.ALIGN_NORMAL, true);
+            f10 = max4;
         }
-        int i23 = this.f22293p;
-        if (i23 != 0) {
-            bundle.putInt(f22270o0, i23);
+        float m8796M5 = f10 + AbstractC0361gm.m8796M(f) + f9;
+        de8 de8Var2 = this.f22177x;
+        ce8[] ce8VarArr3 = de8Var2.f11941g;
+        boolean z2 = de8Var2.f11946l != null && ((i4 = de8Var2.f11935a) == 2 || i4 == 3 || i4 == 4);
+        boolean z3 = !z2 && de8Var2.f11935a == 1 && ce8VarArr3.length >= 2;
+        float m8796M6 = z3 ? (i7 - AbstractC0361gm.m8796M(48.0f)) / 2.0f : i7;
+        if (!z2 && !z3 && this.f22177x.f11947m != null) {
+            m8796M6 -= AbstractC0361gm.m8796M(74.0f);
         }
-        p00 p00Var = p00.f55828i;
-        p00 p00Var2 = this.f22294q;
-        if (!p00Var2.equals(p00Var)) {
-            Bundle bundle14 = new Bundle();
-            int i24 = p00Var2.f55836a;
-            if (i24 != 0) {
-                bundle14.putInt(p00.f55829j, i24);
-            }
-            int i25 = p00Var2.f55837b;
-            if (i25 != 0) {
-                bundle14.putInt(p00.f55830k, i25);
-            }
-            int i26 = p00Var2.f55838c;
-            if (i26 != 1) {
-                bundle14.putInt(p00.f55831l, i26);
-            }
-            int i27 = p00Var2.f55839d;
-            if (i27 != 1) {
-                bundle14.putInt(p00.f55832m, i27);
-            }
-            int i28 = p00Var2.f55840e;
-            if (i28 != 0) {
-                bundle14.putInt(p00.f55833n, i28);
-            }
-            boolean z9 = p00Var2.f55841f;
-            if (z9) {
-                bundle14.putBoolean(p00.f55834o, z9);
-            }
-            boolean z10 = p00Var2.f55842g;
-            if (!z10) {
-                bundle14.putBoolean(p00.f55835p, z10);
-            }
-            bundle.putBundle(f22246Q, bundle14);
-        }
-        g03 g03Var = g03.f20085d;
-        g03 g03Var2 = this.f22295r;
-        if (!g03Var2.equals(g03Var)) {
-            Bundle bundle15 = new Bundle();
-            String str4 = g03.f20086e;
-            n69 n69Var = g03Var2.f20088a;
-            yk5 m2952p = bl5.m2952p();
-            for (int i29 = 0; i29 < n69Var.f44577d; i29++) {
-                if (((f03) n69Var.get(i29)).f17038d == null) {
-                    m2952p.m25924c((f03) n69Var.get(i29));
+        int i12 = z3 ? 2 : 1;
+        float m8796M7 = AbstractC0361gm.m8796M(22.0f);
+        float m8796M8 = AbstractC0361gm.m8796M(15.0f);
+        float f41 = m8796M6;
+        TextPaint textPaint9 = this.f22156c;
+        textPaint9.setTextSize(m8796M7);
+        int i13 = 0;
+        boolean z4 = z3;
+        while (i13 < Math.min(i12, ce8VarArr3.length)) {
+            String str5 = (String) ce8VarArr3[i13].f8240c;
+            if (str5 != null) {
+                if (textPaint9.measureText(str5) > f41) {
+                    z = z2;
+                    m8796M7 = Math.min(m8796M7, Math.max(m8796M8, (float) Math.floor((m8796M7 * f41) / r1)));
+                    i13++;
+                    z2 = z;
                 }
             }
-            n69 m31707f = m2952p.m31707f();
-            ArrayList<? extends Parcelable> arrayList9 = new ArrayList<>(m31707f.f44577d);
-            zk5 listIterator = m31707f.listIterator(0);
-            while (listIterator.hasNext()) {
-                f03 f03Var = (f03) listIterator.next();
-                Bundle m7105a = f03Var.m7105a();
-                Bitmap bitmap = f03Var.f17038d;
-                if (bitmap != null) {
-                    m7105a.putParcelable(f03.f17031w, bitmap);
+            z = z2;
+            i13++;
+            z2 = z;
+        }
+        boolean z5 = z2;
+        textPaint9.setTextSize(m8796M7);
+        Paint.FontMetrics fontMetrics4 = textPaint7.getFontMetrics();
+        float f42 = fontMetrics4.descent - fontMetrics4.ascent;
+        Paint.FontMetrics fontMetrics5 = textPaint9.getFontMetrics();
+        float f43 = fontMetrics5.descent - fontMetrics5.ascent;
+        if (z5) {
+            float min4 = Math.min(this.f22179z * (this.f22177x.f11946l.getHeight() / this.f22177x.f11946l.getWidth()), AbstractC0361gm.m8796M(150.0f));
+            rectF.set(f2, m8796M5, this.f22179z, m8796M5 + min4);
+            float max5 = Math.max(AbstractC0361gm.m8796M(8.0f), ((min4 - f42) - f43) - AbstractC0361gm.m8796M(10.0f)) + m8796M5;
+            if (ce8VarArr3.length > 0) {
+                ce8 ce8Var2 = ce8VarArr3[0];
+                String str6 = (String) ce8Var2.f8239b;
+                Layout.Alignment alignment2 = Layout.Alignment.ALIGN_NORMAL;
+                f18 = f9;
+                i3 = 3;
+                m8371b(str6, textPaint7, i7, f18, max5, alignment2, false);
+                m8371b((String) ce8Var2.f8240c, textPaint9, i7, f18, max5 + f42, alignment2, false);
+                i2 = i7;
+            } else {
+                f18 = f9;
+                i2 = i7;
+                i3 = 3;
+            }
+            ge8Var = this;
+            f13 = min4 + AbstractC0361gm.m8796M(10.0f) + m8796M5;
+            f12 = f18;
+        } else {
+            float f44 = f9;
+            i2 = i7;
+            i3 = 3;
+            if (z4) {
+                int m27882E = tj8.m27882E(48.0f, i2, 2);
+                ce8 ce8Var3 = ce8VarArr3[0];
+                ce8 ce8Var4 = ce8VarArr3[1];
+                String str7 = (String) ce8Var3.f8239b;
+                Layout.Alignment alignment3 = Layout.Alignment.ALIGN_NORMAL;
+                m8371b(str7, textPaint7, m27882E, f44, m8796M5, alignment3, false);
+                String str8 = (String) ce8Var3.f8240c;
+                float f45 = m8796M5 + f42;
+                ge8Var = this;
+                ge8Var.m8371b(str8, textPaint9, m27882E, f44, f45, alignment3, false);
+                f12 = f44;
+                String str9 = (String) ce8Var4.f8239b;
+                float f46 = (ge8Var.f22179z - i11) - m27882E;
+                Layout.Alignment alignment4 = Layout.Alignment.ALIGN_OPPOSITE;
+                ge8Var.m8371b(str9, textPaint7, m27882E, f46, m8796M5, alignment4, false);
+                ge8Var.m8371b((String) ce8Var4.f8240c, textPaint9, m27882E, (ge8Var.f22179z - i11) - m27882E, f45, alignment4, false);
+                ge8Var.f22174u = true;
+                ge8Var.f22175v = ge8Var.f22179z / 2.0f;
+                ge8Var.f22176w = (f43 / 2.0f) + f45;
+                m8796M = f42 + f43 + AbstractC0361gm.m8796M(f) + m8796M5;
+            } else {
+                ge8Var = this;
+                f12 = f44;
+                if (ce8VarArr3.length > 0) {
+                    float f47 = i2;
+                    float f48 = f42 + f43;
+                    if (ge8Var.f22177x.f11947m != null) {
+                        float width2 = r1.getWidth() / ge8Var.f22177x.f11947m.getHeight();
+                        float min5 = Math.min(AbstractC0361gm.m8796M(64.0f), AbstractC0361gm.m8796M(64.0f) * width2);
+                        float f49 = min5 / width2;
+                        ge8Var.m8370a(ge8Var.f22177x.f11947m, (ge8Var.f22179z - i11) - min5, m8796M5, min5, f49);
+                        f14 = m8796M5;
+                        f47 -= min5 + AbstractC0361gm.m8796M(10.0f);
+                        f48 = Math.max(f48, f49);
+                    } else {
+                        f14 = m8796M5;
+                    }
+                    ce8 ce8Var5 = ce8VarArr3[0];
+                    String str10 = (String) ce8Var5.f8239b;
+                    int i14 = (int) f47;
+                    Layout.Alignment alignment5 = Layout.Alignment.ALIGN_NORMAL;
+                    m8371b(str10, textPaint7, i14, f12, f14, alignment5, false);
+                    float f50 = f14;
+                    ge8Var = this;
+                    ge8Var.m8371b((String) ce8Var5.f8240c, textPaint9, i14, f12, f50 + f42, alignment5, false);
+                    f12 = f12;
+                    m8796M = f48 + AbstractC0361gm.m8796M(f) + f50;
+                } else {
+                    f13 = m8796M5;
                 }
-                arrayList9.add(m7105a);
             }
-            bundle15.putParcelableArrayList(str4, arrayList9);
-            bundle15.putLong(g03.f20087f, g03Var2.f20089b);
-            bundle.putBundle(f22262g0, bundle15);
+            f13 = m8796M;
         }
-        ja3 ja3Var = ja3.f33599c;
-        ja3 ja3Var2 = this.f22296s;
-        if (!ja3Var2.equals(ja3Var)) {
-            Bundle bundle16 = new Bundle();
-            int i30 = ja3Var2.f33602a;
-            if (i30 != 0) {
-                bundle16.putInt(ja3.f33600d, i30);
+        int i15 = i2;
+        float m8373e = ge8Var.m8373e(ge8Var.f22177x.f11943i, ge8Var.m8373e(ge8Var.f22177x.f11942h, f13, i11, i15, f23, f24), i11, i15, f23, f24);
+        if (ge8Var.f22177x.f11949o != null) {
+            float height = r2.getHeight() / ge8Var.f22177x.f11949o.getWidth();
+            float min6 = Math.min(Math.min(i2, AbstractC0361gm.m8796M(286.0f)) * height, AbstractC0361gm.m8796M(24.0f));
+            float f51 = min6 / height;
+            ge8Var.m8370a(ge8Var.f22177x.f11949o, (ge8Var.f22179z - f51) / 2.0f, m8373e, f51, min6);
+            f15 = min6 + AbstractC0361gm.m8796M(10.0f) + m8373e;
+        } else {
+            f15 = m8373e;
+        }
+        if (ge8Var.f22177x.f11951q != null) {
+            int m8796M9 = AbstractC0361gm.m8796M(8.0f);
+            int width3 = ge8Var.f22177x.f11951q.getWidth();
+            int height2 = ge8Var.f22177x.f11951q.getHeight();
+            int i16 = ge8Var.f22177x.f11950p;
+            if (i16 == 1 || i16 == i3) {
+                min = Math.min(AbstractC0361gm.m8796M(150.0f), i2 * 0.6f);
+                f16 = min;
+            } else if (i16 == 2) {
+                min = Math.min(i2 - (m8796M9 << 1), AbstractC0361gm.m8796M(260.0f));
+                f16 = Math.min(AbstractC0361gm.m8796M(90.0f), (height2 * min) / width3);
+            } else {
+                min = Math.min(i2 - (m8796M9 << 1), AbstractC0361gm.m8796M(260.0f));
+                f16 = AbstractC0361gm.m8796M(56.0f);
             }
-            int i31 = ja3Var2.f33603b;
-            if (i31 != 0) {
-                bundle16.putInt(ja3.f33601e, i31);
+            float f52 = width3;
+            float max6 = Math.max(1.0f, (float) Math.floor(min / f52));
+            de8 de8Var3 = ge8Var.f22177x;
+            int i17 = de8Var3.f11950p;
+            if (i17 == 4 || i17 == 2) {
+                float f53 = f52 * max6;
+                if (f53 <= i2 - (m8796M9 << 1)) {
+                    min = f53;
+                }
+            } else {
+                f16 = f52 * max6;
+                min = f16;
             }
-            bundle.putBundle(f22247R, bundle16);
+            float f54 = m8796M9 << 1;
+            float f55 = min + f54;
+            float f56 = f16 + f54;
+            boolean isEmpty = TextUtils.isEmpty(de8Var3.f11952r);
+            TextPaint textPaint10 = ge8Var.f22158e;
+            if (isEmpty) {
+                f17 = 0.0f;
+            } else {
+                Paint.FontMetrics fontMetrics6 = textPaint10.getFontMetrics();
+                f17 = AbstractC0361gm.m8796M(2.0f) + (fontMetrics6.descent - fontMetrics6.ascent);
+                f55 = Math.max(f55, Math.min(i2, textPaint10.measureText(ge8Var.f22177x.f11952r) + f54));
+            }
+            float f57 = f56 + f17;
+            float f58 = (ge8Var.f22179z - f55) / 2.0f;
+            rectF2.set(f58, f15, f58 + f55, f15 + f57);
+            float f59 = ge8Var.f22179z;
+            float f60 = m8796M9;
+            float f61 = f15 + f60;
+            RectF rectF3 = ge8Var.f22171r;
+            rectF3.set((f59 - min) / 2.0f, f61, (f59 + min) / 2.0f, f16 + f61);
+            if (f17 > 0.0f) {
+                fe8 m8371b = ge8Var.m8371b(ge8Var.f22177x.f11952r, textPaint10, (int) (f55 - f54), f58 + f60, rectF3.bottom + AbstractC0361gm.m8796M(2.0f), Layout.Alignment.ALIGN_CENTER, false);
+                ge8Var.f22173t = m8371b;
+                arrayList.remove(m8371b);
+            }
+            m8796M2 = f57 + f12 + f15;
+        } else {
+            m8796M2 = f15 + (i11 - AbstractC0361gm.m8796M(f));
         }
-        int i32 = this.f22297t;
-        if (i32 != 0) {
-            bundle.putInt(f22248S, i32);
-        }
-        boolean z11 = this.f22298u;
-        if (z11) {
-            bundle.putBoolean(f22249T, z11);
-        }
-        boolean z12 = this.f22299v;
-        if (z12) {
-            bundle.putBoolean(f22250U, z12);
-        }
-        int i33 = this.f22300w;
-        if (i33 != 1) {
-            bundle.putInt(f22251V, i33);
-        }
-        int i34 = this.f22303z;
-        if (i34 != 0) {
-            bundle.putInt(f22252W, i34);
-        }
-        int i35 = this.f22271A;
-        if (i35 != 1) {
-            bundle.putInt(f22253X, i35);
-        }
-        boolean z13 = this.f22301x;
-        if (z13) {
-            bundle.putBoolean(f22254Y, z13);
-        }
-        boolean z14 = this.f22302y;
-        if (z14) {
-            bundle.putBoolean(f22255Z, z14);
-        }
-        kp6 kp6Var3 = kp6.f37357M;
-        kp6 kp6Var4 = this.f22272B;
-        if (!kp6Var4.equals(kp6Var3)) {
-            bundle.putBundle(f22263h0, kp6Var4.m14278c(i));
-        }
-        long j11 = i < 6 ? 0L : 5000L;
-        long j12 = this.f22273C;
-        if (j12 != j11) {
-            bundle.putLong(f22264i0, j12);
-        }
-        long j13 = i < 6 ? 0L : 15000L;
-        long j14 = this.f22274D;
-        if (j14 != j13) {
-            bundle.putLong(f22265j0, j14);
-        }
-        long j15 = i < 6 ? 0L : 3000L;
-        long j16 = this.f22275E;
-        if (j16 != j15) {
-            bundle.putLong(f22266k0, j16);
-        }
-        hyb hybVar = hyb.f28418b;
-        hyb hybVar2 = this.f22276F;
-        if (!hybVar2.equals(hybVar)) {
-            Bundle bundle17 = new Bundle();
-            bundle17.putParcelableArrayList(hyb.f28419c, b01.m2051c(hybVar2.f28420a, new m01((byte) 20)));
-            bundle.putBundle(f22268m0, bundle17);
-        }
-        eyb eybVar = eyb.f16850J;
-        eyb eybVar2 = this.f22277G;
-        if (!eybVar2.equals(eybVar)) {
-            bundle.putBundle(f22267l0, eybVar2.mo7087c());
-        }
-        return bundle;
+        int ceil = (int) Math.ceil(m8796M2);
+        ge8Var.f22153A = ceil;
+        return ceil;
     }
 }

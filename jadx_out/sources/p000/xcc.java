@@ -1,40 +1,42 @@
 package p000;
 
-import org.webrtc.NativeLifecycleLock;
-import org.webrtc.VideoSink;
-import org.webrtc.VideoTrack;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class xcc implements NativeLifecycleLock.NativePointerRunnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class xcc extends lcc {
+    public boolean can_stop;
+    private int flags;
+    public boolean keep_on_stop;
+    public long random_id;
+    public qac rich_message;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f83449a;
-
-    /* renamed from: b */
-    public final /* synthetic */ VideoTrack f83450b;
-
-    /* renamed from: c */
-    public final /* synthetic */ VideoSink f83451c;
-
-    public /* synthetic */ xcc(VideoTrack videoTrack, VideoSink videoSink, byte b) {
-        this.f83449a = b;
-        this.f83450b = videoTrack;
-        this.f83451c = videoSink;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "sendMessageRichMessageDraftAction";
     }
 
-    @Override // org.webrtc.NativeLifecycleLock.NativePointerRunnable
-    public final void run(long j) {
-        byte b = this.f83449a;
-        VideoSink videoSink = this.f83451c;
-        VideoTrack videoTrack = this.f83450b;
-        switch (b) {
-            case 0:
-                videoTrack.lambda$removeSink$1(videoSink, j);
-                break;
-            default:
-                videoTrack.lambda$addSink$0(videoSink, j);
-                break;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.can_stop = TLObject.hasFlag(readInt32, 1);
+        this.keep_on_stop = TLObject.hasFlag(this.flags, 2);
+        this.random_id = inputSerializedData.readInt64(z);
+        this.rich_message = qac.m24641a(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1381386387);
+        int flag = TLObject.setFlag(this.flags, 1, this.can_stop);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.keep_on_stop);
+        this.flags = flag2;
+        outputSerializedData.writeInt32(flag2);
+        outputSerializedData.writeInt64(this.random_id);
+        this.rich_message.serializeToStream(outputSerializedData);
     }
 }

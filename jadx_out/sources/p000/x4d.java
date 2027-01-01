@@ -1,73 +1,47 @@
 package p000;
 
-import android.content.Context;
-import android.os.Bundle;
-import android.os.IBinder;
-import android.os.IInterface;
-import android.os.Looper;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class x4d extends fw4 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class x4d extends TLObject {
+    private int flags;
+    public zfc revenue_graph;
+    public ifc status;
+    public zfc top_hours_graph;
+    public double usd_rate;
 
-    /* renamed from: F */
-    public final rgb f82569F;
-
-    public x4d(Context context, Looper looper, do2 do2Var, rgb rgbVar, lw4 lw4Var, mw4 mw4Var) {
-        super(zk7.f90796s4, do2Var, lw4Var, mw4Var, context, looper);
-        this.f82569F = rgbVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "payments.starsRevenueStats";
     }
 
-    @Override // p000.td0
-    /* renamed from: b */
-    public final IInterface mo940b(IBinder iBinder) {
-        if (iBinder == null) {
-            return null;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        if (TLObject.hasFlag(readInt32, 1)) {
+            this.top_hours_graph = zfc.m34066a(inputSerializedData, inputSerializedData.readInt32(z), z);
         }
-        IInterface queryLocalInterface = iBinder.queryLocalInterface("com.google.android.gms.common.internal.service.IClientTelemetryService");
-        return queryLocalInterface instanceof p4d ? (p4d) queryLocalInterface : new p4d(iBinder, "com.google.android.gms.common.internal.service.IClientTelemetryService", (byte) 1);
+        this.revenue_graph = zfc.m34066a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        int readInt322 = inputSerializedData.readInt32(z);
+        this.status = (ifc) TLObject.TLdeserialize("starsRevenueStatus", -21080943 != readInt322 ? null : new ifc(), inputSerializedData, readInt322, z);
+        this.usd_rate = inputSerializedData.readDouble(z);
     }
 
-    @Override // p000.td0
-    /* renamed from: f */
-    public final a44[] mo3124f() {
-        return qed.f59667c;
-    }
-
-    @Override // p000.td0
-    /* renamed from: h */
-    public final Bundle mo941h() {
-        rgb rgbVar = this.f82569F;
-        rgbVar.getClass();
-        Bundle bundle = new Bundle();
-        String str = rgbVar.f63199a;
-        if (str != null) {
-            bundle.putString("api", str);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1814066038);
+        int flag = TLObject.setFlag(this.flags, 1, this.top_hours_graph != null);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.top_hours_graph.serializeToStream(outputSerializedData);
         }
-        return bundle;
-    }
-
-    @Override // p000.td0
-    /* renamed from: i */
-    public final int mo942i() {
-        return 203400000;
-    }
-
-    @Override // p000.td0
-    /* renamed from: l */
-    public final String mo943l() {
-        return "com.google.android.gms.common.internal.service.IClientTelemetryService";
-    }
-
-    @Override // p000.td0
-    /* renamed from: n */
-    public final String mo944n() {
-        return "com.google.android.gms.common.telemetry.service.START";
-    }
-
-    @Override // p000.td0
-    /* renamed from: p */
-    public final boolean mo3600p() {
-        return true;
+        this.revenue_graph.serializeToStream(outputSerializedData);
+        this.status.serializeToStream(outputSerializedData);
+        outputSerializedData.writeDouble(this.usd_rate);
     }
 }

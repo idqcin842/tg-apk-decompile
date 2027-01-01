@@ -1,72 +1,57 @@
 package p000;
 
-import org.telegram.messenger.AbstractApplicationC1159a;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.text.Layout;
+import android.text.Spanned;
+import android.text.TextPaint;
+import android.text.style.LeadingMarginSpan;
+import android.text.style.LineHeightSpan;
+import android.text.style.MetricAffectingSpan;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class g74 implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class g74 extends MetricAffectingSpan implements LeadingMarginSpan, LineHeightSpan {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f20705a;
+    public final float f20510a;
 
-    /* renamed from: b */
-    public final /* synthetic */ l74 f20706b;
-
-    /* renamed from: c */
-    public final /* synthetic */ boolean f20707c;
-
-    public /* synthetic */ g74(l74 l74Var, boolean z, byte b) {
-        this.f20705a = b;
-        this.f20706b = l74Var;
-        this.f20707c = z;
+    public g74(float f) {
+        this.f20510a = f;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f20705a;
-        boolean z = this.f20707c;
-        l74 l74Var = this.f20706b;
-        switch (b) {
-            case 0:
-                try {
-                    l74Var.m14661i(z, false);
-                    break;
-                } catch (Exception unused) {
-                    l74Var.m14660h(0, false);
-                    return;
-                }
-            case 1:
-                String str = l74Var.f38591P0;
-                if (cy0.f10488a) {
-                    f84.m7247b("finished downloading file to " + l74Var.f38583L0 + " time = " + (System.currentTimeMillis() - l74Var.f38623d1) + " dc = " + l74Var.f38598T + " size = " + AbstractC1097nl.m16761j0(l74Var.f38616b0, false, false));
-                }
-                if (z) {
-                    int i = l74Var.f38617b1;
-                    if (i == 50331648) {
-                        hya.m11176c(l74Var.f38594R).m11180g(AbstractApplicationC1159a.m18178f(), 3, 1);
-                    } else if (i == 33554432) {
-                        hya.m11176c(l74Var.f38594R).m11180g(AbstractApplicationC1159a.m18178f(), 2, 1);
-                    } else if (i == 16777216) {
-                        hya.m11176c(l74Var.f38594R).m11180g(AbstractApplicationC1159a.m18178f(), 4, 1);
-                    } else if (i == 67108864) {
-                        if (str == null || !(str.toLowerCase().endsWith("mp3") || str.toLowerCase().endsWith("m4a"))) {
-                            hya.m11176c(l74Var.f38594R).m11180g(AbstractApplicationC1159a.m18178f(), 5, 1);
-                        } else {
-                            hya.m11176c(l74Var.f38594R).m11180g(AbstractApplicationC1159a.m18178f(), 7, 1);
-                        }
-                    }
-                }
-                l74Var.f38631g0.m32123c(l74Var, l74Var.f38583L0);
-                break;
-            default:
-                l74Var.f38592Q = 0L;
-                l74Var.m14655c(null, true, true);
-                l74Var.f38670y = z;
-                if (l74Var.f38640j0 != 0 && !l74Var.f38624e && !l74Var.f38639j && !l74Var.f38657r0) {
-                    l74Var.m14668q();
-                }
-                l74Var.m14667p(-1);
-                break;
+    @Override // android.text.style.LineHeightSpan
+    public final void chooseHeight(CharSequence charSequence, int i, int i2, int i3, int i4, Paint.FontMetricsInt fontMetricsInt) {
+        if (charSequence instanceof Spanned) {
+            Spanned spanned = (Spanned) charSequence;
+            if (i <= spanned.getSpanStart(this)) {
+                fontMetricsInt.ascent -= AbstractC0361gm.m8796M(10.0f);
+                fontMetricsInt.top -= AbstractC0361gm.m8796M(10.0f);
+            }
+            if (i2 >= spanned.getSpanEnd(this)) {
+                fontMetricsInt.descent = AbstractC0361gm.m8796M(10.0f) + fontMetricsInt.descent;
+                fontMetricsInt.bottom = AbstractC0361gm.m8796M(10.0f) + fontMetricsInt.bottom;
+            }
         }
+    }
+
+    @Override // android.text.style.LeadingMarginSpan
+    public final int getLeadingMargin(boolean z) {
+        return AbstractC0361gm.m8796M(2.0f);
+    }
+
+    @Override // android.text.style.CharacterStyle
+    public final void updateDrawState(TextPaint textPaint) {
+        textPaint.setTextSize(this.f20510a);
+    }
+
+    @Override // android.text.style.MetricAffectingSpan
+    public final void updateMeasureState(TextPaint textPaint) {
+        textPaint.setTextSize(this.f20510a);
+        textPaint.setTextScaleX(1.0f);
+    }
+
+    @Override // android.text.style.LeadingMarginSpan
+    public final void drawLeadingMargin(Canvas canvas, Paint paint, int i, int i2, int i3, int i4, int i5, CharSequence charSequence, int i6, int i7, boolean z, Layout layout) {
     }
 }

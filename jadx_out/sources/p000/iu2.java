@@ -7,37 +7,37 @@ import android.content.res.Resources;
 import android.view.LayoutInflater;
 import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class iu2 extends ContextWrapper {
 
     /* renamed from: a */
-    public int f31247a;
+    public int f31253a;
 
     /* renamed from: b */
-    public Resources.Theme f31248b;
+    public Resources.Theme f31254b;
 
     /* renamed from: c */
-    public LayoutInflater f31249c;
+    public LayoutInflater f31255c;
 
     /* renamed from: d */
-    public Resources f31250d;
+    public Resources f31256d;
 
     public iu2(Context context, int i) {
         super(context);
-        this.f31247a = i;
+        this.f31253a = i;
     }
 
     /* renamed from: a */
-    public final void m12150a() {
-        if (this.f31248b == null) {
-            this.f31248b = getResources().newTheme();
+    public final void m12094a() {
+        if (this.f31254b == null) {
+            this.f31254b = getResources().newTheme();
             Resources.Theme theme = getBaseContext().getTheme();
             if (theme != null) {
-                this.f31248b.setTo(theme);
+                this.f31254b.setTo(theme);
             }
         }
-        this.f31248b.applyStyle(this.f31247a, true);
+        this.f31254b.applyStyle(this.f31253a, true);
     }
 
     @Override // android.content.ContextWrapper
@@ -52,12 +52,12 @@ public final class iu2 extends ContextWrapper {
 
     @Override // android.content.ContextWrapper, android.content.Context
     public final Resources getResources() {
-        Resources resources = this.f31250d;
+        Resources resources = this.f31256d;
         if (resources != null) {
             return resources;
         }
         Resources resources2 = super.getResources();
-        this.f31250d = resources2;
+        this.f31256d = resources2;
         return resources2;
     }
 
@@ -66,33 +66,33 @@ public final class iu2 extends ContextWrapper {
         if (!"layout_inflater".equals(str)) {
             return getBaseContext().getSystemService(str);
         }
-        LayoutInflater layoutInflater = this.f31249c;
+        LayoutInflater layoutInflater = this.f31255c;
         if (layoutInflater != null) {
             return layoutInflater;
         }
         LayoutInflater cloneInContext = LayoutInflater.from(getBaseContext()).cloneInContext(this);
-        this.f31249c = cloneInContext;
+        this.f31255c = cloneInContext;
         return cloneInContext;
     }
 
     @Override // android.content.ContextWrapper, android.content.Context
     public final Resources.Theme getTheme() {
-        Resources.Theme theme = this.f31248b;
+        Resources.Theme theme = this.f31254b;
         if (theme != null) {
             return theme;
         }
-        if (this.f31247a == 0) {
-            this.f31247a = R.style.Theme_AppCompat_Light;
+        if (this.f31253a == 0) {
+            this.f31253a = R.style.Theme_AppCompat_Light;
         }
-        m12150a();
-        return this.f31248b;
+        m12094a();
+        return this.f31254b;
     }
 
     @Override // android.content.ContextWrapper, android.content.Context
     public final void setTheme(int i) {
-        if (this.f31247a != i) {
-            this.f31247a = i;
-            m12150a();
+        if (this.f31253a != i) {
+            this.f31253a = i;
+            m12094a();
         }
     }
 }

@@ -1,786 +1,1001 @@
-.class public Lvo;
-.super Landroid/widget/AutoCompleteTextView;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ldpb;
-
-
-# static fields
-.field public static final d:[I
+.class public final Lvo;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Lcq4;
+.field public final synthetic a:B
 
-.field public final b:Lar;
+.field public b:[I
 
-.field public final c:Lve2;
+.field public c:I
+
+.field public d:I
+
+.field public e:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(B)V
+    .locals 0
 
     .line 1
-    const v0, 0x1010176
+    iput-byte p1, p0, Lvo;->a:B
 
     .line 2
     .line 3
-    .line 4
-    filled-new-array {v0}, [I
+    packed-switch p1, :pswitch_data_0
 
+    .line 4
     .line 5
     .line 6
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 7
-    move-result-object v0
-
-    .line 8
-    sput-object v0, Lvo;->d:[I
-
-    .line 9
-    .line 10
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
-    .locals 4
-
-    .line 1
-    invoke-static {p1}, Lbpb;->a(Landroid/content/Context;)V
-
-    .line 2
-    .line 3
-    .line 4
-    const v0, 0x7f040030
-
-    .line 5
-    .line 6
-    .line 7
-    invoke-direct {p0, p1, p2, v0}, Landroid/widget/AutoCompleteTextView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
-
     .line 8
     .line 9
+    const/4 p1, 0x7
+
     .line 10
-    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+    iput p1, p0, Lvo;->e:I
 
     .line 11
     .line 12
-    .line 13
-    move-result-object p1
+    const/16 p1, 0x8
 
+    .line 13
     .line 14
-    invoke-static {p1, p0}, Lknb;->a(Landroid/content/Context;Landroid/view/View;)V
+    new-array p1, p1, [I
 
     .line 15
     .line 16
+    iput-object p1, p0, Lvo;->b:[I
+
     .line 17
-    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
     .line 18
+    return-void
+
     .line 19
+    :pswitch_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 20
-    move-result-object p1
-
     .line 21
-    sget-object v1, Lvo;->d:[I
-
     .line 22
+    return-void
+
     .line 23
-    invoke-static {p1, p2, v1, v0}, Lefb;->s(Landroid/content/Context;Landroid/util/AttributeSet;[II)Lefb;
+    :pswitch_data_0
+    .packed-switch 0x3
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public constructor <init>(III[I)V
+    .locals 1
+
+    const/4 v0, 0x2
+
+    iput-byte v0, p0, Lvo;->a:B
+
+    .line 23
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 24
+    iput-object p4, p0, Lvo;->b:[I
+
     .line 25
+    iput p1, p0, Lvo;->c:I
+
     .line 26
-    move-result-object p1
+    iput p2, p0, Lvo;->d:I
 
     .line 27
-    iget-object v1, p1, Lefb;->c:Ljava/lang/Object;
+    iput p3, p0, Lvo;->e:I
+
+    return-void
+.end method
+
+.method public constructor <init>([I)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    iput-byte v0, p0, Lvo;->a:B
 
     .line 28
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 29
-    check-cast v1, Landroid/content/res/TypedArray;
+    sget v0, Lsue;->w0:I
+
+    iput v0, p0, Lvo;->c:I
+
+    const/4 v0, -0x1
 
     .line 30
+    iput v0, p0, Lvo;->d:I
+
     .line 31
-    const/4 v2, 0x0
+    iput v0, p0, Lvo;->e:I
 
     .line 32
-    invoke-virtual {v1, v2}, Landroid/content/res/TypedArray;->hasValue(I)Z
+    iput-object p1, p0, Lvo;->b:[I
 
-    .line 33
-    .line 34
-    .line 35
-    move-result v1
-
-    .line 36
-    if-eqz v1, :cond_0
-
-    .line 37
-    .line 38
-    invoke-virtual {p1, v2}, Lefb;->m(I)Landroid/graphics/drawable/Drawable;
-
-    .line 39
-    .line 40
-    .line 41
-    move-result-object v1
-
-    .line 42
-    invoke-virtual {p0, v1}, Landroid/widget/AutoCompleteTextView;->setDropDownBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
-
-    .line 43
-    .line 44
-    .line 45
-    :cond_0
-    invoke-virtual {p1}, Lefb;->u()V
-
-    .line 46
-    .line 47
-    .line 48
-    new-instance p1, Lcq4;
-
-    .line 49
-    .line 50
-    invoke-direct {p1, p0}, Lcq4;-><init>(Landroid/view/View;)V
-
-    .line 51
-    .line 52
-    .line 53
-    iput-object p1, p0, Lvo;->a:Lcq4;
-
-    .line 54
-    .line 55
-    invoke-virtual {p1, p2, v0}, Lcq4;->o(Landroid/util/AttributeSet;I)V
-
-    .line 56
-    .line 57
-    .line 58
-    new-instance p1, Lar;
-
-    .line 59
-    .line 60
-    invoke-direct {p1, p0}, Lar;-><init>(Landroid/widget/TextView;)V
-
-    .line 61
-    .line 62
-    .line 63
-    iput-object p1, p0, Lvo;->b:Lar;
-
-    .line 64
-    .line 65
-    invoke-virtual {p1, p2, v0}, Lar;->f(Landroid/util/AttributeSet;I)V
-
-    .line 66
-    .line 67
-    .line 68
-    invoke-virtual {p1}, Lar;->b()V
-
-    .line 69
-    .line 70
-    .line 71
-    new-instance p1, Lve2;
-
-    .line 72
-    .line 73
-    const/4 v1, 0x4
-
-    .line 74
-    invoke-direct {p1, p0, v1}, Lve2;-><init>(Landroid/widget/EditText;B)V
-
-    .line 75
-    .line 76
-    .line 77
-    iput-object p1, p0, Lvo;->c:Lve2;
-
-    .line 78
-    .line 79
-    invoke-virtual {p1, p2, v0}, Lve2;->K(Landroid/util/AttributeSet;I)V
-
-    .line 80
-    .line 81
-    .line 82
-    invoke-virtual {p0}, Landroid/widget/TextView;->getKeyListener()Landroid/text/method/KeyListener;
-
-    .line 83
-    .line 84
-    .line 85
-    move-result-object p2
-
-    .line 86
-    instance-of v0, p2, Landroid/text/method/NumberKeyListener;
-
-    .line 87
-    .line 88
-    if-nez v0, :cond_1
-
-    .line 89
-    .line 90
-    invoke-super {p0}, Landroid/widget/AutoCompleteTextView;->isFocusable()Z
-
-    .line 91
-    .line 92
-    .line 93
-    move-result v0
-
-    .line 94
-    invoke-super {p0}, Landroid/widget/AutoCompleteTextView;->isClickable()Z
-
-    .line 95
-    .line 96
-    .line 97
-    move-result v1
-
-    .line 98
-    invoke-super {p0}, Landroid/widget/AutoCompleteTextView;->isLongClickable()Z
-
-    .line 99
-    .line 100
-    .line 101
-    move-result v2
-
-    .line 102
-    invoke-super {p0}, Landroid/widget/AutoCompleteTextView;->getInputType()I
-
-    .line 103
-    .line 104
-    .line 105
-    move-result v3
-
-    .line 106
-    invoke-virtual {p1, p2}, Lve2;->I(Landroid/text/method/KeyListener;)Landroid/text/method/KeyListener;
-
-    .line 107
-    .line 108
-    .line 109
-    move-result-object p1
-
-    .line 110
-    if-eq p1, p2, :cond_1
-
-    .line 111
-    .line 112
-    invoke-super {p0, p1}, Landroid/widget/AutoCompleteTextView;->setKeyListener(Landroid/text/method/KeyListener;)V
-
-    .line 113
-    .line 114
-    .line 115
-    invoke-super {p0, v3}, Landroid/widget/AutoCompleteTextView;->setRawInputType(I)V
-
-    .line 116
-    .line 117
-    .line 118
-    invoke-super {p0, v0}, Landroid/widget/AutoCompleteTextView;->setFocusable(Z)V
-
-    .line 119
-    .line 120
-    .line 121
-    invoke-super {p0, v1}, Landroid/widget/AutoCompleteTextView;->setClickable(Z)V
-
-    .line 122
-    .line 123
-    .line 124
-    invoke-super {p0, v2}, Landroid/widget/AutoCompleteTextView;->setLongClickable(Z)V
-
-    .line 125
-    .line 126
-    .line 127
-    :cond_1
     return-void
 .end method
 
 
 # virtual methods
-.method public final drawableStateChanged()V
-    .locals 1
+.method public final a(I)V
+    .locals 6
 
     .line 1
-    invoke-super {p0}, Landroid/widget/AutoCompleteTextView;->drawableStateChanged()V
+    iget-object v0, p0, Lvo;->b:[I
 
     .line 2
     .line 3
+    iget v1, p0, Lvo;->d:I
+
     .line 4
-    iget-object v0, p0, Lvo;->a:Lcq4;
-
     .line 5
+    aput p1, v0, v1
+
     .line 6
-    if-eqz v0, :cond_0
-
     .line 7
-    .line 8
-    invoke-virtual {v0}, Lcq4;->b()V
+    add-int/lit8 v1, v1, 0x1
 
+    .line 8
     .line 9
+    iget p1, p0, Lvo;->e:I
+
     .line 10
     .line 11
+    and-int/2addr v1, p1
+
+    .line 12
+    iput v1, p0, Lvo;->d:I
+
+    .line 13
+    .line 14
+    iget p1, p0, Lvo;->c:I
+
+    .line 15
+    .line 16
+    if-ne v1, p1, :cond_0
+
+    .line 17
+    .line 18
+    array-length v1, v0
+
+    .line 19
+    sub-int v2, v1, p1
+
+    .line 20
+    .line 21
+    shl-int/lit8 v3, v1, 0x1
+
+    .line 22
+    .line 23
+    new-array v4, v3, [I
+
+    .line 24
+    .line 25
+    const/4 v5, 0x0
+
+    .line 26
+    invoke-static {v0, p1, v4, v5, v2}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    .line 27
+    .line 28
+    .line 29
+    iget-object p1, p0, Lvo;->b:[I
+
+    .line 30
+    .line 31
+    iget v0, p0, Lvo;->c:I
+
+    .line 32
+    .line 33
+    invoke-static {p1, v5, v4, v2, v0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    .line 34
+    .line 35
+    .line 36
+    iput-object v4, p0, Lvo;->b:[I
+
+    .line 37
+    .line 38
+    iput v5, p0, Lvo;->c:I
+
+    .line 39
+    .line 40
+    iput v1, p0, Lvo;->d:I
+
+    .line 41
+    .line 42
+    add-int/lit8 v3, v3, -0x1
+
+    .line 43
+    .line 44
+    iput v3, p0, Lvo;->e:I
+
+    .line 45
+    .line 46
     :cond_0
-    iget-object p0, p0, Lvo;->b:Lar;
+    return-void
+.end method
+
+.method public final b(II)V
+    .locals 5
+
+    .line 1
+    if-ltz p1, :cond_3
+
+    .line 2
+    .line 3
+    if-ltz p2, :cond_2
+
+    .line 4
+    .line 5
+    iget v0, p0, Lvo;->e:I
+
+    .line 6
+    .line 7
+    shl-int/lit8 v1, v0, 0x1
+
+    .line 8
+    .line 9
+    iget-object v2, p0, Lvo;->b:[I
+
+    .line 10
+    .line 11
+    if-nez v2, :cond_0
 
     .line 12
     .line 13
-    if-eqz p0, :cond_1
+    const/4 v0, 0x4
+
+    .line 14
+    new-array v0, v0, [I
+
+    .line 15
+    .line 16
+    iput-object v0, p0, Lvo;->b:[I
+
+    .line 17
+    .line 18
+    const/4 v2, -0x1
+
+    .line 19
+    invoke-static {v0, v2}, Ljava/util/Arrays;->fill([II)V
+
+    .line 20
+    .line 21
+    .line 22
+    goto :goto_0
+
+    .line 23
+    :cond_0
+    array-length v3, v2
+
+    .line 24
+    if-lt v1, v3, :cond_1
+
+    .line 25
+    .line 26
+    shl-int/lit8 v0, v0, 0x2
+
+    .line 27
+    .line 28
+    new-array v0, v0, [I
+
+    .line 29
+    .line 30
+    iput-object v0, p0, Lvo;->b:[I
+
+    .line 31
+    .line 32
+    array-length v3, v2
+
+    .line 33
+    const/4 v4, 0x0
+
+    .line 34
+    invoke-static {v2, v4, v0, v4, v3}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    .line 35
+    .line 36
+    .line 37
+    :cond_1
+    :goto_0
+    iget-object v0, p0, Lvo;->b:[I
+
+    .line 38
+    .line 39
+    aput p1, v0, v1
+
+    .line 40
+    .line 41
+    add-int/lit8 v1, v1, 0x1
+
+    .line 42
+    .line 43
+    aput p2, v0, v1
+
+    .line 44
+    .line 45
+    iget p1, p0, Lvo;->e:I
+
+    .line 46
+    .line 47
+    add-int/lit8 p1, p1, 0x1
+
+    .line 48
+    .line 49
+    iput p1, p0, Lvo;->e:I
+
+    .line 50
+    .line 51
+    return-void
+
+    .line 52
+    :cond_2
+    const-string p0, "Pixel distance must be non-negative"
+
+    .line 53
+    .line 54
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
+
+    .line 55
+    .line 56
+    .line 57
+    return-void
+
+    .line 58
+    :cond_3
+    const-string p0, "Layout positions must be non-negative"
+
+    .line 59
+    .line 60
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
+
+    .line 61
+    .line 62
+    .line 63
+    return-void
+.end method
+
+.method public final c(Landroidx/recyclerview/widget/RecyclerView;Z)V
+    .locals 8
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    iput v0, p0, Lvo;->e:I
+
+    .line 3
+    .line 4
+    iget-object v1, p0, Lvo;->b:[I
+
+    .line 5
+    .line 6
+    const/4 v2, -0x1
+
+    .line 7
+    if-eqz v1, :cond_0
+
+    .line 8
+    .line 9
+    invoke-static {v1, v2}, Ljava/util/Arrays;->fill([II)V
+
+    .line 10
+    .line 11
+    .line 12
+    :cond_0
+    iget-object v1, p1, Landroidx/recyclerview/widget/RecyclerView;->y:Lz59;
+
+    .line 13
+    .line 14
+    iget-object v3, p1, Landroidx/recyclerview/widget/RecyclerView;->x:Ls59;
+
+    .line 15
+    .line 16
+    if-eqz v3, :cond_9
+
+    .line 17
+    .line 18
+    if-eqz v1, :cond_9
+
+    .line 19
+    .line 20
+    iget-boolean v3, v1, Lz59;->h:Z
+
+    .line 21
+    .line 22
+    if-eqz v3, :cond_9
+
+    .line 23
+    .line 24
+    const/4 v3, 0x1
+
+    .line 25
+    if-eqz p2, :cond_5
+
+    .line 26
+    .line 27
+    iget-object v4, p1, Landroidx/recyclerview/widget/RecyclerView;->d:Lds4;
+
+    .line 28
+    .line 29
+    invoke-virtual {v4}, Lds4;->n()Z
+
+    .line 30
+    .line 31
+    .line 32
+    move-result v4
+
+    .line 33
+    if-nez v4, :cond_8
+
+    .line 34
+    .line 35
+    iget-object v4, p1, Landroidx/recyclerview/widget/RecyclerView;->x:Ls59;
+
+    .line 36
+    .line 37
+    invoke-virtual {v4}, Ls59;->b()I
+
+    .line 38
+    .line 39
+    .line 40
+    move-result v4
+
+    .line 41
+    move-object v5, v1
+
+    .line 42
+    check-cast v5, Ll36;
+
+    .line 43
+    .line 44
+    iget-object v6, v5, Ll36;->B:Lk36;
+
+    .line 45
+    .line 46
+    if-eqz v6, :cond_1
+
+    .line 47
+    .line 48
+    iget v7, v6, Lk36;->a:I
+
+    .line 49
+    .line 50
+    if-ltz v7, :cond_1
+
+    .line 51
+    .line 52
+    iget-boolean v6, v6, Lk36;->c:Z
+
+    .line 53
+    .line 54
+    goto :goto_0
+
+    .line 55
+    :cond_1
+    invoke-virtual {v5}, Ll36;->e1()V
+
+    .line 56
+    .line 57
+    .line 58
+    iget-boolean v6, v5, Ll36;->v:Z
+
+    .line 59
+    .line 60
+    iget v7, v5, Ll36;->y:I
+
+    .line 61
+    .line 62
+    if-ne v7, v2, :cond_3
+
+    .line 63
+    .line 64
+    if-eqz v6, :cond_2
+
+    .line 65
+    .line 66
+    add-int/lit8 v7, v4, -0x1
+
+    .line 67
+    .line 68
+    goto :goto_0
+
+    .line 69
+    :cond_2
+    move v7, v0
+
+    .line 70
+    :cond_3
+    :goto_0
+    if-nez v6, :cond_4
+
+    .line 71
+    .line 72
+    move v2, v3
+
+    .line 73
+    :cond_4
+    move v3, v0
+
+    .line 74
+    :goto_1
+    iget-byte v6, v5, Ll36;->E:B
+
+    .line 75
+    .line 76
+    if-ge v3, v6, :cond_8
+
+    .line 77
+    .line 78
+    if-ltz v7, :cond_8
+
+    .line 79
+    .line 80
+    if-ge v7, v4, :cond_8
+
+    .line 81
+    .line 82
+    invoke-virtual {p0, v7, v0}, Lvo;->b(II)V
+
+    .line 83
+    .line 84
+    .line 85
+    add-int/2addr v7, v2
+
+    .line 86
+    add-int/lit8 v3, v3, 0x1
+
+    .line 87
+    .line 88
+    goto :goto_1
+
+    .line 89
+    :cond_5
+    invoke-virtual {p1}, Landroidx/recyclerview/widget/RecyclerView;->d0()Z
+
+    .line 90
+    .line 91
+    .line 92
+    move-result v0
+
+    .line 93
+    if-nez v0, :cond_8
+
+    .line 94
+    .line 95
+    iget v0, p0, Lvo;->c:I
+
+    .line 96
+    .line 97
+    iget v4, p0, Lvo;->d:I
+
+    .line 98
+    .line 99
+    iget-object v5, p1, Landroidx/recyclerview/widget/RecyclerView;->y0:Ll69;
+
+    .line 100
+    .line 101
+    move-object v6, v1
+
+    .line 102
+    check-cast v6, Ll36;
+
+    .line 103
+    .line 104
+    iget-boolean v7, v6, Ll36;->o:Z
+
+    .line 105
+    .line 106
+    if-eqz v7, :cond_6
+
+    .line 107
+    .line 108
+    move v0, v4
+
+    .line 109
+    :cond_6
+    invoke-virtual {v6}, Lz59;->r()I
+
+    .line 110
+    .line 111
+    .line 112
+    move-result v4
+
+    .line 113
+    if-eqz v4, :cond_8
+
+    .line 114
+    .line 115
+    if-eqz v0, :cond_8
+
+    .line 116
+    .line 117
+    invoke-virtual {v6}, Ll36;->F0()V
+
+    .line 118
+    .line 119
+    .line 120
+    if-lez v0, :cond_7
+
+    .line 121
+    .line 122
+    move v2, v3
+
+    .line 123
+    :cond_7
+    invoke-static {v0}, Ljava/lang/Math;->abs(I)I
+
+    .line 124
+    .line 125
+    .line 126
+    move-result v0
+
+    .line 127
+    invoke-virtual {v6, v2, v0, v3, v5}, Ll36;->l1(IIZLl69;)V
+
+    .line 128
+    .line 129
+    .line 130
+    iget-object v0, v6, Ll36;->p:Lj36;
+
+    .line 131
+    .line 132
+    invoke-virtual {v6, v5, v0, p0}, Ll36;->z0(Ll69;Lj36;Lvo;)V
+
+    .line 133
+    .line 134
+    .line 135
+    :cond_8
+    iget p0, p0, Lvo;->e:I
+
+    .line 136
+    .line 137
+    iget v0, v1, Lz59;->i:I
+
+    .line 138
+    .line 139
+    if-le p0, v0, :cond_9
+
+    .line 140
+    .line 141
+    iput p0, v1, Lz59;->i:I
+
+    .line 142
+    .line 143
+    iput-boolean p2, v1, Lz59;->j:Z
+
+    .line 144
+    .line 145
+    iget-object p0, p1, Landroidx/recyclerview/widget/RecyclerView;->b:Lbf2;
+
+    .line 146
+    .line 147
+    invoke-virtual {p0}, Lbf2;->m()V
+
+    .line 148
+    .line 149
+    .line 150
+    :cond_9
+    return-void
+.end method
+
+.method public final d()V
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lvo;->b:[I
+
+    .line 2
+    .line 3
+    sget v1, Lsue;->w0:I
+
+    .line 4
+    .line 5
+    iget v2, p0, Lvo;->c:I
+
+    .line 6
+    .line 7
+    if-eq v2, v1, :cond_0
+
+    .line 8
+    .line 9
+    invoke-static {v1}, Lxm7;->f(I)Lxm7;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v2
+
+    .line 13
+    iget v3, p0, Lvo;->d:I
 
     .line 14
     .line 15
-    invoke-virtual {p0}, Lar;->b()V
+    invoke-virtual {v2, v3}, Lxm7;->j(I)V
 
     .line 16
     .line 17
     .line 18
-    :cond_1
+    const/4 v2, -0x1
+
+    .line 19
+    iput v2, p0, Lvo;->d:I
+
+    .line 20
+    .line 21
+    iput v1, p0, Lvo;->c:I
+
+    .line 22
+    .line 23
+    :cond_0
+    invoke-static {v1}, Lxm7;->f(I)Lxm7;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object v1
+
+    .line 27
+    iget v2, p0, Lvo;->d:I
+
+    .line 28
+    .line 29
+    const/4 v3, 0x1
+
+    .line 30
+    invoke-virtual {v1, v0, v2, v3}, Lxm7;->p([IIZ)I
+
+    .line 31
+    .line 32
+    .line 33
+    move-result v1
+
+    .line 34
+    iput v1, p0, Lvo;->d:I
+
+    .line 35
+    .line 36
+    invoke-static {}, Lxm7;->e()Lxm7;
+
+    .line 37
+    .line 38
+    .line 39
+    move-result-object v1
+
+    .line 40
+    iget v2, p0, Lvo;->e:I
+
+    .line 41
+    .line 42
+    invoke-virtual {v1, v0, v2, v3}, Lxm7;->p([IIZ)I
+
+    .line 43
+    .line 44
+    .line 45
+    move-result v0
+
+    .line 46
+    iput v0, p0, Lvo;->e:I
+
+    .line 47
+    .line 48
     return-void
 .end method
 
-.method public getCustomSelectionActionModeCallback()Landroid/view/ActionMode$Callback;
-    .locals 0
+.method public final e()V
+    .locals 2
 
     .line 1
-    invoke-super {p0}, Landroid/widget/AutoCompleteTextView;->getCustomSelectionActionModeCallback()Landroid/view/ActionMode$Callback;
+    iget v0, p0, Lvo;->c:I
 
     .line 2
     .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    invoke-static {p0}, Lcve;->d(Landroid/view/ActionMode$Callback;)Landroid/view/ActionMode$Callback;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    return-object p0
-.end method
-
-.method public getSupportBackgroundTintList()Landroid/content/res/ColorStateList;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lvo;->a:Lcq4;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-virtual {p0}, Lcq4;->l()Landroid/content/res/ColorStateList;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    return-object p0
-
-    .line 10
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 11
-    return-object p0
-.end method
-
-.method public getSupportBackgroundTintMode()Landroid/graphics/PorterDuff$Mode;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lvo;->a:Lcq4;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-virtual {p0}, Lcq4;->m()Landroid/graphics/PorterDuff$Mode;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    return-object p0
-
-    .line 10
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 11
-    return-object p0
-.end method
-
-.method public getSupportCompoundDrawablesTintList()Landroid/content/res/ColorStateList;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lvo;->b:Lar;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Lar;->d()Landroid/content/res/ColorStateList;
+    invoke-static {v0}, Lxm7;->f(I)Lxm7;
 
     .line 4
     .line 5
     .line 6
-    move-result-object p0
-
-    .line 7
-    return-object p0
-.end method
-
-.method public getSupportCompoundDrawablesTintMode()Landroid/graphics/PorterDuff$Mode;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lvo;->b:Lar;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Lar;->e()Landroid/graphics/PorterDuff$Mode;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    return-object p0
-.end method
-
-.method public onCreateInputConnection(Landroid/view/inputmethod/EditorInfo;)Landroid/view/inputmethod/InputConnection;
-    .locals 1
-
-    .line 1
-    invoke-super {p0, p1}, Landroid/widget/AutoCompleteTextView;->onCreateInputConnection(Landroid/view/inputmethod/EditorInfo;)Landroid/view/inputmethod/InputConnection;
-
-    .line 2
-    .line 3
-    .line 4
     move-result-object v0
 
-    .line 5
-    invoke-static {p1, v0, p0}, Llmd;->a(Landroid/view/inputmethod/EditorInfo;Landroid/view/inputmethod/InputConnection;Landroid/widget/TextView;)V
+    .line 7
+    iget v1, p0, Lvo;->d:I
 
+    .line 8
+    .line 9
+    invoke-virtual {v0, v1}, Lxm7;->j(I)V
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-static {}, Lxm7;->e()Lxm7;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v0
+
+    .line 16
+    iget p0, p0, Lvo;->e:I
+
+    .line 17
+    .line 18
+    invoke-virtual {v0, p0}, Lxm7;->j(I)V
+
+    .line 19
+    .line 20
+    .line 21
+    return-void
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 6
+
+    .line 1
+    iget-byte v0, p0, Lvo;->a:B
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
     .line 6
+    invoke-super {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
     .line 7
     .line 8
-    iget-object p0, p0, Lvo;->c:Lve2;
-
     .line 9
+    move-result-object p0
+
     .line 10
-    invoke-virtual {p0, v0, p1}, Lve2;->L(Landroid/view/inputmethod/InputConnection;Landroid/view/inputmethod/EditorInfo;)Lts3;
+    return-object p0
 
     .line 11
+    :pswitch_0
+    iget-object v0, p0, Lvo;->b:[I
+
     .line 12
     .line 13
-    move-result-object p0
+    new-instance v1, Ljava/lang/StringBuilder;
 
     .line 14
+    .line 15
+    const-string v2, "GalleryDiff["
+
+    .line 16
+    .line 17
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 18
+    .line 19
+    .line 20
+    const/4 v2, 0x0
+
+    .line 21
+    :goto_0
+    iget v3, p0, Lvo;->c:I
+
+    .line 22
+    .line 23
+    if-ge v2, v3, :cond_1
+
+    .line 24
+    .line 25
+    if-lez v2, :cond_0
+
+    .line 26
+    .line 27
+    const-string v3, ", "
+
+    .line 28
+    .line 29
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 30
+    .line 31
+    .line 32
+    :cond_0
+    mul-int/lit8 v3, v2, 0x3
+
+    .line 33
+    .line 34
+    aget v4, v0, v3
+
+    .line 35
+    .line 36
+    const-string v5, "RIC"
+
+    .line 37
+    .line 38
+    invoke-virtual {v5, v4}, Ljava/lang/String;->charAt(I)C
+
+    .line 39
+    .line 40
+    .line 41
+    move-result v4
+
+    .line 42
+    invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 43
+    .line 44
+    .line 45
+    add-int/lit8 v4, v3, 0x1
+
+    .line 46
+    .line 47
+    aget v4, v0, v4
+
+    .line 48
+    .line 49
+    invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 50
+    .line 51
+    .line 52
+    const/16 v4, 0x78
+
+    .line 53
+    .line 54
+    invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 55
+    .line 56
+    .line 57
+    add-int/lit8 v3, v3, 0x2
+
+    .line 58
+    .line 59
+    aget v3, v0, v3
+
+    .line 60
+    .line 61
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 62
+    .line 63
+    .line 64
+    add-int/lit8 v2, v2, 0x1
+
+    .line 65
+    .line 66
+    goto :goto_0
+
+    .line 67
+    :cond_1
+    const/16 p0, 0x5d
+
+    .line 68
+    .line 69
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 70
+    .line 71
+    .line 72
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 73
+    .line 74
+    .line 75
+    move-result-object p0
+
+    .line 76
     return-object p0
-.end method
 
-.method public setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
-    .locals 0
-
-    .line 1
-    invoke-super {p0, p1}, Landroid/widget/AutoCompleteTextView;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lvo;->a:Lcq4;
-
-    .line 5
-    .line 6
-    if-eqz p0, :cond_0
-
-    .line 7
-    .line 8
-    invoke-virtual {p0}, Lcq4;->q()V
-
-    .line 9
-    .line 10
-    .line 11
-    :cond_0
-    return-void
-.end method
-
-.method public setBackgroundResource(I)V
-    .locals 0
-
-    .line 1
-    invoke-super {p0, p1}, Landroid/widget/AutoCompleteTextView;->setBackgroundResource(I)V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lvo;->a:Lcq4;
-
-    .line 5
-    .line 6
-    if-eqz p0, :cond_0
-
-    .line 7
-    .line 8
-    invoke-virtual {p0, p1}, Lcq4;->r(I)V
-
-    .line 9
-    .line 10
-    .line 11
-    :cond_0
-    return-void
-.end method
-
-.method public final setCompoundDrawables(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
-    .locals 0
-
-    .line 1
-    invoke-super {p0, p1, p2, p3, p4}, Landroid/widget/AutoCompleteTextView;->setCompoundDrawables(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lvo;->b:Lar;
-
-    .line 5
-    .line 6
-    if-eqz p0, :cond_0
-
-    .line 7
-    .line 8
-    invoke-virtual {p0}, Lar;->b()V
-
-    .line 9
-    .line 10
-    .line 11
-    :cond_0
-    return-void
-.end method
-
-.method public final setCompoundDrawablesRelative(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
-    .locals 0
-
-    .line 1
-    invoke-super {p0, p1, p2, p3, p4}, Landroid/widget/AutoCompleteTextView;->setCompoundDrawablesRelative(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lvo;->b:Lar;
-
-    .line 5
-    .line 6
-    if-eqz p0, :cond_0
-
-    .line 7
-    .line 8
-    invoke-virtual {p0}, Lar;->b()V
-
-    .line 9
-    .line 10
-    .line 11
-    :cond_0
-    return-void
-.end method
-
-.method public setCustomSelectionActionModeCallback(Landroid/view/ActionMode$Callback;)V
-    .locals 0
-
-    .line 1
-    invoke-static {p1, p0}, Lcve;->e(Landroid/view/ActionMode$Callback;Landroid/widget/TextView;)Landroid/view/ActionMode$Callback;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p1
-
-    .line 5
-    invoke-super {p0, p1}, Landroid/widget/AutoCompleteTextView;->setCustomSelectionActionModeCallback(Landroid/view/ActionMode$Callback;)V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
-
-.method public setDropDownBackgroundResource(I)V
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    invoke-static {v0, p1}, Lmmd;->a(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p1
-
-    .line 9
-    invoke-virtual {p0, p1}, Landroid/widget/AutoCompleteTextView;->setDropDownBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
-
-    .line 10
-    .line 11
-    .line 12
-    return-void
-.end method
-
-.method public setEmojiCompatEnabled(Z)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lvo;->c:Lve2;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1}, Lve2;->R(Z)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public setKeyListener(Landroid/text/method/KeyListener;)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lvo;->c:Lve2;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0, p1}, Lve2;->I(Landroid/text/method/KeyListener;)Landroid/text/method/KeyListener;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p1
-
-    .line 7
-    invoke-super {p0, p1}, Landroid/widget/AutoCompleteTextView;->setKeyListener(Landroid/text/method/KeyListener;)V
-
-    .line 8
-    .line 9
-    .line 10
-    return-void
-.end method
-
-.method public setSupportBackgroundTintList(Landroid/content/res/ColorStateList;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lvo;->a:Lcq4;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-virtual {p0, p1}, Lcq4;->A(Landroid/content/res/ColorStateList;)V
-
-    .line 6
-    .line 7
-    .line 8
-    :cond_0
-    return-void
-.end method
-
-.method public setSupportBackgroundTintMode(Landroid/graphics/PorterDuff$Mode;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lvo;->a:Lcq4;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-virtual {p0, p1}, Lcq4;->B(Landroid/graphics/PorterDuff$Mode;)V
-
-    .line 6
-    .line 7
-    .line 8
-    :cond_0
-    return-void
-.end method
-
-.method public setSupportCompoundDrawablesTintList(Landroid/content/res/ColorStateList;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lvo;->b:Lar;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1}, Lar;->l(Landroid/content/res/ColorStateList;)V
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-virtual {p0}, Lar;->b()V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public setSupportCompoundDrawablesTintMode(Landroid/graphics/PorterDuff$Mode;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lvo;->b:Lar;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1}, Lar;->m(Landroid/graphics/PorterDuff$Mode;)V
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-virtual {p0}, Lar;->b()V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public final setTextAppearance(Landroid/content/Context;I)V
-    .locals 0
-
-    .line 1
-    invoke-super {p0, p1, p2}, Landroid/widget/AutoCompleteTextView;->setTextAppearance(Landroid/content/Context;I)V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lvo;->b:Lar;
-
-    .line 5
-    .line 6
-    if-eqz p0, :cond_0
-
-    .line 7
-    .line 8
-    invoke-virtual {p0, p1, p2}, Lar;->g(Landroid/content/Context;I)V
-
-    .line 9
-    .line 10
-    .line 11
-    :cond_0
-    return-void
+    .line 77
+    :pswitch_data_0
+    .packed-switch 0x2
+        :pswitch_0
+    .end packed-switch
 .end method

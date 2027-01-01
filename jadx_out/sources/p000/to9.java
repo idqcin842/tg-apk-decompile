@@ -1,29 +1,33 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class to9 {
+import android.content.DialogInterface;
 
-    /* renamed from: c */
-    public static final String f71002c;
-
-    /* renamed from: d */
-    public static final String f71003d;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class to9 implements DialogInterface.OnDismissListener {
 
     /* renamed from: a */
-    public final String f71004a;
+    public final /* synthetic */ byte f72859a;
 
     /* renamed from: b */
-    public final int f71005b;
+    public final /* synthetic */ gp9 f72860b;
 
-    static {
-        String str = m8c.f41573a;
-        f71002c = "0";
-        f71003d = "1";
+    public /* synthetic */ to9(gp9 gp9Var, byte b) {
+        this.f72859a = b;
+        this.f72860b = gp9Var;
     }
 
-    public to9(String str, int i) {
-        this.f71004a = str;
-        this.f71005b = i;
+    @Override // android.content.DialogInterface.OnDismissListener
+    public final void onDismiss(DialogInterface dialogInterface) {
+        byte b = this.f72859a;
+        gp9 gp9Var = this.f72860b;
+        switch (b) {
+            case 0:
+                gp9Var.dismiss();
+                break;
+            default:
+                gp9Var.f23354N0 = null;
+                break;
+        }
     }
 }

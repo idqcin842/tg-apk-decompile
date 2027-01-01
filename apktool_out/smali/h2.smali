@@ -1,138 +1,70 @@
 .class public final Lh2;
-.super Ljava/lang/Throwable;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+
+# static fields
+.field public static final b:Lh2;
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final a:Ljava/lang/Throwable;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/String;B)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 4
 
     .line 1
-    iput-byte p2, p0, Lh2;->a:B
+    new-instance v0, Lh2;
 
     .line 2
     .line 3
-    invoke-direct {p0, p1}, Ljava/lang/Throwable;-><init>(Ljava/lang/String;)V
+    new-instance v1, Lg2;
 
     .line 4
     .line 5
+    const-string v2, "Failure occurred while trying to finish a future."
+
     .line 6
-    return-void
-.end method
-
-.method private final declared-synchronized a()Ljava/lang/Throwable;
-    .locals 0
-
-    .line 1
-    monitor-enter p0
-
-    .line 2
-    monitor-exit p0
-
-    .line 3
-    return-object p0
-.end method
-
-.method private final declared-synchronized b()Ljava/lang/Throwable;
-    .locals 0
-
-    .line 1
-    monitor-enter p0
-
-    .line 2
-    monitor-exit p0
-
-    .line 3
-    return-object p0
-.end method
-
-.method private final declared-synchronized c()Ljava/lang/Throwable;
-    .locals 0
-
-    .line 1
-    monitor-enter p0
-
-    .line 2
-    monitor-exit p0
-
-    .line 3
-    return-object p0
-.end method
-
-.method private final declared-synchronized d()Ljava/lang/Throwable;
-    .locals 0
-
-    .line 1
-    monitor-enter p0
-
-    .line 2
-    monitor-exit p0
-
-    .line 3
-    return-object p0
-.end method
-
-
-# virtual methods
-.method public final declared-synchronized fillInStackTrace()Ljava/lang/Throwable;
-    .locals 1
-
-    .line 1
-    iget-byte v0, p0, Lh2;->a:B
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-direct {p0}, Lh2;->d()Ljava/lang/Throwable;
-
     .line 7
+    const/4 v3, 0x0
+
     .line 8
+    invoke-direct {v1, v2, v3}, Lg2;-><init>(Ljava/lang/String;B)V
+
     .line 9
-    return-object p0
-
     .line 10
-    :pswitch_0
-    invoke-direct {p0}, Lh2;->c()Ljava/lang/Throwable;
-
     .line 11
+    invoke-direct {v0, v1}, Lh2;-><init>(Ljava/lang/Throwable;)V
+
     .line 12
     .line 13
-    return-object p0
-
     .line 14
-    :pswitch_1
-    invoke-direct {p0}, Lh2;->b()Ljava/lang/Throwable;
+    sput-object v0, Lh2;->b:Lh2;
 
     .line 15
     .line 16
-    .line 17
-    return-object p0
+    return-void
+.end method
 
-    .line 18
-    :pswitch_2
-    invoke-direct {p0}, Lh2;->a()Ljava/lang/Throwable;
+.method public constructor <init>(Ljava/lang/Throwable;)V
+    .locals 0
 
-    .line 19
-    .line 20
-    .line 21
-    return-object p0
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 22
-    nop
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 23
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 5
+    .line 6
+    .line 7
+    iput-object p1, p0, Lh2;->a:Ljava/lang/Throwable;
+
+    .line 8
+    .line 9
+    return-void
 .end method

@@ -1,187 +1,65 @@
 package p000;
 
-import android.content.ComponentName;
-import android.content.Context;
-import android.content.Intent;
-import android.view.KeyEvent;
-import android.view.Menu;
-import android.view.MenuItem;
-import android.view.SubMenu;
+import java.util.ArrayList;
+import org.telegram.tgnet.ConnectionsManager;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ez6 extends AbstractC0953jp implements Menu {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ez6 implements Runnable {
+
+    /* renamed from: a */
+    public final /* synthetic */ kjb f16692a;
+
+    /* renamed from: b */
+    public final /* synthetic */ String f16693b;
 
     /* renamed from: c */
-    public final gy6 f16968c;
+    public final /* synthetic */ long f16694c;
 
-    public ez6(Context context, gy6 gy6Var) {
-        super(context);
-        if (gy6Var != null) {
-            this.f16968c = gy6Var;
-        } else {
-            ix5.m12226k("Wrapped Object can not be null.");
-            throw null;
+    /* renamed from: d */
+    public final /* synthetic */ ArrayList f16695d;
+
+    /* renamed from: e */
+    public final /* synthetic */ jg6 f16696e;
+
+    /* renamed from: f */
+    public final /* synthetic */ ra7 f16697f;
+
+    /* renamed from: h */
+    public final /* synthetic */ iz6 f16698h;
+
+    public ez6(iz6 iz6Var, kjb kjbVar, String str, long j, ArrayList arrayList, jg6 jg6Var, ra7 ra7Var) {
+        this.f16698h = iz6Var;
+        this.f16692a = kjbVar;
+        this.f16693b = str;
+        this.f16694c = j;
+        this.f16695d = arrayList;
+        this.f16696e = jg6Var;
+        this.f16697f = ra7Var;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        iz6 iz6Var = this.f16698h;
+        if (iz6Var.f31721I != this) {
+            return;
         }
-    }
-
-    @Override // android.view.Menu
-    public final MenuItem add(CharSequence charSequence) {
-        return m13463f(this.f16968c.m9926a(0, 0, 0, charSequence));
-    }
-
-    @Override // android.view.Menu
-    public final int addIntentOptions(int i, int i2, int i3, ComponentName componentName, Intent[] intentArr, Intent intent, int i4, MenuItem[] menuItemArr) {
-        MenuItem[] menuItemArr2 = menuItemArr != null ? new MenuItem[menuItemArr.length] : null;
-        int addIntentOptions = this.f16968c.addIntentOptions(i, i2, i3, componentName, intentArr, intent, i4, menuItemArr2);
-        if (menuItemArr2 != null) {
-            int length = menuItemArr2.length;
-            for (int i5 = 0; i5 < length; i5++) {
-                menuItemArr[i5] = m13463f(menuItemArr2[i5]);
-            }
+        tfd tfdVar = new tfd();
+        tfdVar.channel = ra7.m25526k1(this.f16692a);
+        tfdVar.limit = 20;
+        tfdVar.offset = 0;
+        ijb ijbVar = new ijb();
+        int i = ijbVar.flags;
+        ijbVar.flags = i | 1;
+        ijbVar.f15586q = this.f16693b;
+        long j = this.f16694c;
+        if (j != 0) {
+            ijbVar.flags = i | 3;
+            ijbVar.top_msg_id = (int) j;
         }
-        return addIntentOptions;
-    }
-
-    @Override // android.view.Menu
-    public final SubMenu addSubMenu(CharSequence charSequence) {
-        return this.f16968c.addSubMenu(0, 0, 0, charSequence);
-    }
-
-    @Override // android.view.Menu
-    public final void clear() {
-        fia fiaVar = (fia) this.f34721b;
-        if (fiaVar != null) {
-            fiaVar.clear();
-        }
-        this.f16968c.clear();
-    }
-
-    @Override // android.view.Menu
-    public final void close() {
-        this.f16968c.close();
-    }
-
-    @Override // android.view.Menu
-    public final MenuItem findItem(int i) {
-        return m13463f(this.f16968c.findItem(i));
-    }
-
-    @Override // android.view.Menu
-    public final MenuItem getItem(int i) {
-        return m13463f(this.f16968c.getItem(i));
-    }
-
-    @Override // android.view.Menu
-    public final boolean hasVisibleItems() {
-        return this.f16968c.hasVisibleItems();
-    }
-
-    @Override // android.view.Menu
-    public final boolean isShortcutKey(int i, KeyEvent keyEvent) {
-        return this.f16968c.isShortcutKey(i, keyEvent);
-    }
-
-    @Override // android.view.Menu
-    public final boolean performIdentifierAction(int i, int i2) {
-        return this.f16968c.performIdentifierAction(i, i2);
-    }
-
-    @Override // android.view.Menu
-    public final boolean performShortcut(int i, KeyEvent keyEvent, int i2) {
-        return this.f16968c.performShortcut(i, keyEvent, i2);
-    }
-
-    @Override // android.view.Menu
-    public final void removeGroup(int i) {
-        if (((fia) this.f34721b) != null) {
-            int i2 = 0;
-            while (true) {
-                fia fiaVar = (fia) this.f34721b;
-                if (i2 >= fiaVar.f18740c) {
-                    break;
-                }
-                if (((dcb) fiaVar.m7600e(i2)).getGroupId() == i) {
-                    ((fia) this.f34721b).m7601f(i2);
-                    i2--;
-                }
-                i2++;
-            }
-        }
-        this.f16968c.removeGroup(i);
-    }
-
-    @Override // android.view.Menu
-    public final void removeItem(int i) {
-        if (((fia) this.f34721b) != null) {
-            int i2 = 0;
-            while (true) {
-                fia fiaVar = (fia) this.f34721b;
-                if (i2 >= fiaVar.f18740c) {
-                    break;
-                }
-                if (((dcb) fiaVar.m7600e(i2)).getItemId() == i) {
-                    ((fia) this.f34721b).m7601f(i2);
-                    break;
-                }
-                i2++;
-            }
-        }
-        this.f16968c.removeItem(i);
-    }
-
-    @Override // android.view.Menu
-    public final void setGroupCheckable(int i, boolean z, boolean z2) {
-        this.f16968c.setGroupCheckable(i, z, z2);
-    }
-
-    @Override // android.view.Menu
-    public final void setGroupEnabled(int i, boolean z) {
-        this.f16968c.setGroupEnabled(i, z);
-    }
-
-    @Override // android.view.Menu
-    public final void setGroupVisible(int i, boolean z) {
-        this.f16968c.setGroupVisible(i, z);
-    }
-
-    @Override // android.view.Menu
-    public final void setQwertyMode(boolean z) {
-        this.f16968c.setQwertyMode(z);
-    }
-
-    @Override // android.view.Menu
-    public final int size() {
-        return this.f16968c.f25333f.size();
-    }
-
-    @Override // android.view.Menu
-    public final SubMenu addSubMenu(int i) {
-        return this.f16968c.addSubMenu(i);
-    }
-
-    @Override // android.view.Menu
-    public final SubMenu addSubMenu(int i, int i2, int i3, CharSequence charSequence) {
-        return this.f16968c.addSubMenu(i, i2, i3, charSequence);
-    }
-
-    @Override // android.view.Menu
-    public final SubMenu addSubMenu(int i, int i2, int i3, int i4) {
-        return this.f16968c.addSubMenu(i, i2, i3, i4);
-    }
-
-    @Override // android.view.Menu
-    public final MenuItem add(int i) {
-        return m13463f(this.f16968c.add(i));
-    }
-
-    @Override // android.view.Menu
-    public final MenuItem add(int i, int i2, int i3, CharSequence charSequence) {
-        return m13463f(this.f16968c.m9926a(i, i2, i3, charSequence));
-    }
-
-    @Override // android.view.Menu
-    public final MenuItem add(int i, int i2, int i3, int i4) {
-        return m13463f(this.f16968c.add(i, i2, i3, i4));
+        tfdVar.filter = ijbVar;
+        int i2 = iz6Var.f31765m0 + 1;
+        iz6Var.f31765m0 = i2;
+        iz6Var.f31767n0 = ConnectionsManager.getInstance(iz6Var.f31756f).sendRequest(tfdVar, new tr0((Object) this, i2, (Object) this.f16695d, (Object) this.f16696e, (Object) this.f16697f, (byte) 8));
     }
 }

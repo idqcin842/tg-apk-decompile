@@ -1,68 +1,70 @@
 package p000;
 
-import android.content.Context;
-import android.widget.LinearLayout;
-import java.util.HashSet;
-import org.telegram.messenger.web.R;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
+import android.os.Bundle;
+import android.os.Parcel;
+import android.os.Parcelable;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class p18 extends LinearLayout implements zjb {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class p18 extends AbstractC0005a4 {
+    public static final Parcelable.Creator<p18> CREATOR = new lvf((byte) 9);
 
     /* renamed from: a */
-    public final u26 f55915a;
+    public boolean f57713a;
 
     /* renamed from: b */
-    public final u26 f55916b;
+    public boolean f57714b;
 
     /* renamed from: c */
-    public final /* synthetic */ r18 f55917c;
+    public oa1 f57715c;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public p18(r18 r18Var, Context context) {
-        super(context);
-        ckb ckbVar;
-        ckb ckbVar2;
-        this.f55917c = r18Var;
-        setOrientation(1);
-        int i = gkb.f23741d6;
-        y18 y18Var = r18Var.f61943q0;
-        elb.m6707h(i, y18Var.getResourceProvider(), this);
-        qb0 qb0Var = new qb0(getContext());
-        qb0Var.setImageDrawable(new hz8(R.raw.utyan_draw, AbstractC1097nl.m16645M(120.0f), AbstractC1097nl.m16645M(120.0f)));
-        addView(qb0Var, ame.m1253t(zk7.f90520D1, zk7.f90520D1, 1, 0, 6, 0, 0));
-        Context context2 = getContext();
-        int i2 = gkb.f24244y6;
-        ckbVar = ((AbstractC1227e) y18Var).resourceProvider;
-        u26 m31027a = xue.m31027a(context2, 14.0f, i2, false, ckbVar);
-        this.f55915a = m31027a;
-        m31027a.setGravity(17);
-        m31027a.setText(s76.m24195M0(!r18Var.f61940n0 ? 2131750034 : 2131750033, null));
-        addView(m31027a, ame.m1253t(-1, -2, 1, 64, 8, 64, 8));
-        Context context3 = getContext();
-        int i3 = gkb.f23606Xc;
-        ckbVar2 = ((AbstractC1227e) y18Var).resourceProvider;
-        u26 m31027a2 = xue.m31027a(context3, 14.0f, i3, false, ckbVar2);
-        this.f55916b = m31027a2;
-        m31027a2.setGravity(17);
-        m31027a2.setText(AbstractC1097nl.m16623H2(AbstractC1097nl.m16663P2(s76.m24195M0(2131750035, null), -1, 0, new my7(this, (byte) 5), null), true, AbstractC1097nl.m16645M(2.6666667f), AbstractC1097nl.m16645M(1.33f), 1.0f, R.drawable.msg_mini_forumarrow));
-        addView(m31027a2, ame.m1253t(-1, -2, 1, 32, 4, 32, 24));
-    }
+    /* renamed from: d */
+    public boolean f57716d;
 
-    @Override // p000.zjb
-    public final void updateColors() {
-        y18 y18Var = this.f55917c.f61943q0;
-        setBackgroundColor(y18Var.getThemedColor(gkb.f23741d6));
-        this.f55915a.setTextColor(y18Var.getThemedColor(gkb.f24244y6));
-        int i = gkb.f23606Xc;
-        int themedColor = y18Var.getThemedColor(i);
-        u26 u26Var = this.f55916b;
-        u26Var.setTextColor(themedColor);
-        u26Var.setLinkTextColor(y18Var.getThemedColor(i));
-    }
+    /* renamed from: e */
+    public mga f57717e;
 
-    @Override // p000.zjb
-    public final void addColorKeys(HashSet hashSet) {
+    /* renamed from: f */
+    public ArrayList f57718f;
+
+    /* renamed from: h */
+    public s28 f57719h;
+
+    /* renamed from: n */
+    public hme f57720n;
+
+    /* renamed from: r */
+    public boolean f57721r;
+
+    /* renamed from: s */
+    public String f57722s;
+
+    /* renamed from: w */
+    public Bundle f57723w;
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int m14530r = kjh.m14530r(parcel, 20293);
+        boolean z = this.f57713a;
+        kjh.m14529q(parcel, 1, 4);
+        parcel.writeInt(z ? 1 : 0);
+        boolean z2 = this.f57714b;
+        kjh.m14529q(parcel, 2, 4);
+        parcel.writeInt(z2 ? 1 : 0);
+        kjh.m14523k(parcel, 3, this.f57715c, i);
+        boolean z3 = this.f57716d;
+        kjh.m14529q(parcel, 4, 4);
+        parcel.writeInt(z3 ? 1 : 0);
+        kjh.m14523k(parcel, 5, this.f57717e, i);
+        kjh.m14520h(parcel, 6, this.f57718f);
+        kjh.m14523k(parcel, 7, this.f57719h, i);
+        kjh.m14523k(parcel, 8, this.f57720n, i);
+        boolean z4 = this.f57721r;
+        kjh.m14529q(parcel, 9, 4);
+        parcel.writeInt(z4 ? 1 : 0);
+        kjh.m14524l(parcel, 10, this.f57722s);
+        kjh.m14514b(parcel, 11, this.f57723w);
+        kjh.m14531s(parcel, m14530r);
     }
 }

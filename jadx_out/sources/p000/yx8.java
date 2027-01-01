@@ -1,36 +1,37 @@
 package p000;
 
-import android.view.View;
-import java.io.Serializable;
+import android.graphics.Canvas;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class yx8 implements t8c, u8c {
+public final class yx8 extends o59 {
 
-    /* renamed from: a */
-    public final /* synthetic */ dy8 f88466a;
+    /* renamed from: i3 */
+    public ib4 f91487i3;
 
-    public /* synthetic */ yx8(dy8 dy8Var) {
-        this.f88466a = dy8Var;
-    }
+    /* renamed from: j3 */
+    public ly8 f91488j3;
 
-    @Override // p000.u8c
-    /* renamed from: d */
-    public final Boolean mo4207d(g4c g4cVar, View view, Integer num, Float f, Float f2) {
-        boolean z = false;
-        if (g4cVar.f29495a == 16) {
-            Object obj = g4cVar.f20489H;
-            if (!(obj instanceof gy8) || !((gy8) obj).f25361g) {
-                this.f88466a.m6013i0(g4cVar, view);
-                z = true;
-            }
+    @Override // p000.o59, android.view.ViewGroup, android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        Canvas canvas2;
+        int i;
+        if (this.f91488j3 != null) {
+            canvas2 = canvas;
+            i = canvas2.saveLayer(0.0f, 0.0f, getWidth(), getHeight(), null);
+        } else {
+            canvas2 = canvas;
+            i = -1;
         }
-        return Boolean.valueOf(z);
-    }
-
-    @Override // p000.t8c
-    /* renamed from: k */
-    public final void mo1175k(Object obj, Object obj2, Number number, Serializable serializable, Serializable serializable2) {
-        this.f88466a.m6012g0((g4c) obj, (View) obj2);
+        ib4 ib4Var = this.f91487i3;
+        if (ib4Var != null) {
+            ib4Var.m12716x(canvas2);
+        }
+        super.dispatchDraw(canvas2);
+        ly8 ly8Var = this.f91488j3;
+        if (ly8Var != null) {
+            ly8Var.m12716x(canvas2);
+            canvas2.restoreToCount(i);
+        }
     }
 }

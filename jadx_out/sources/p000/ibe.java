@@ -1,53 +1,45 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class ibe {
+public final class ibe implements od7 {
 
     /* renamed from: a */
-    public final yrd f29637a;
+    public final long f29831a;
 
-    /* renamed from: b */
-    public final String f29638b;
-
-    /* renamed from: c */
-    public final Object[] f29639c;
-
-    /* renamed from: d */
-    public final int f29640d;
-
-    public ibe(yrd yrdVar, String str, Object[] objArr) {
-        this.f29637a = yrdVar;
-        this.f29638b = str;
-        this.f29639c = objArr;
-        char charAt = str.charAt(0);
-        if (charAt < 55296) {
-            this.f29640d = charAt;
-            return;
-        }
-        int i = charAt & 8191;
-        int i2 = 1;
-        int i3 = 13;
-        while (true) {
-            int i4 = i2 + 1;
-            char charAt2 = str.charAt(i2);
-            if (charAt2 < 55296) {
-                this.f29640d = i | (charAt2 << i3);
-                return;
-            } else {
-                i |= (charAt2 & 8191) << i3;
-                i3 += 13;
-                i2 = i4;
-            }
-        }
+    public ibe(long j) {
+        this.f29831a = j;
     }
 
+    @Override // p000.od7
     /* renamed from: a */
-    public final int m11627a() {
-        int i = this.f29640d;
-        if ((i & 1) != 0) {
-            return 1;
+    public final nl4 mo4792a() {
+        return null;
+    }
+
+    @Override // p000.od7
+    /* renamed from: c */
+    public final byte[] mo4794c() {
+        return null;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        return (i & 4) == 4 ? 3 : 2;
+        return obj != null && ibe.class == obj.getClass() && this.f29831a == ((ibe) obj).f29831a;
+    }
+
+    public final int hashCode() {
+        return ydh.m32854b(this.f29831a) + 527;
+    }
+
+    public final String toString() {
+        return "ThumbnailMetadata: presentationTimeUs=" + this.f29831a;
+    }
+
+    @Override // p000.od7
+    /* renamed from: b */
+    public final void mo4793b(er6 er6Var) {
     }
 }

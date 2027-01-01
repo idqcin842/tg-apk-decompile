@@ -1,6 +1,6 @@
 .class public final Lorg/telegram/ui/WidgetConformanceActivity;
 .super Landroid/app/Activity;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # direct methods
@@ -32,7 +32,7 @@
     .line 5
     .line 6
     .line 7
-    sget-boolean p1, Lcy0;->a:Z
+    sget-boolean p1, Luy0;->a:Z
 
     .line 8
     .line 9
@@ -144,11 +144,11 @@
 
     .line 41
     .line 42
-    sget p1, Le7c;->t0:I
+    sget p1, Lsue;->w0:I
 
     .line 43
     .line 44
-    invoke-static {p1}, Ld97;->s1(I)Ld97;
+    invoke-static {p1}, Lra7;->w1(I)Lra7;
 
     .line 45
     .line 46
@@ -156,13 +156,13 @@
     move-result-object p1
 
     .line 48
-    invoke-virtual {p1, p0}, Ld97;->c2(Ljava/lang/String;)Lorg/telegram/tgnet/TLObject;
+    invoke-virtual {p1, p0}, Lra7;->g2(Ljava/lang/String;)Lorg/telegram/tgnet/TLObject;
 
     .line 49
     .line 50
     .line 51
     :cond_1
-    sget-boolean p0, Lcy0;->a:Z
+    sget-boolean p0, Luy0;->a:Z
 
     .line 52
     .line 53
@@ -170,81 +170,84 @@
 
     .line 54
     :cond_2
-    :goto_0
-    const/4 p0, 0x4
+    move p0, v0
 
     .line 55
-    if-ge v0, p0, :cond_4
+    :goto_0
+    const/4 p1, 0x4
 
     .line 56
-    .line 57
-    invoke-static {v0}, Le7c;->h(I)Le7c;
+    if-ge p0, p1, :cond_4
 
+    .line 57
     .line 58
+    invoke-static {p0}, Lsue;->h(I)Lsue;
+
     .line 59
     .line 60
-    move-result-object p1
-
     .line 61
-    invoke-virtual {p1}, Le7c;->o()Z
+    move-result-object p1
 
     .line 62
+    invoke-virtual {p1}, Lsue;->o()Z
+
     .line 63
     .line 64
+    .line 65
     move-result p1
 
-    .line 65
+    .line 66
     if-eqz p1, :cond_3
 
-    .line 66
     .line 67
-    invoke-static {v0}, Lsb7;->a0(I)Lsb7;
-
     .line 68
+    invoke-static {p0}, Lhd7;->b0(I)Lhd7;
+
     .line 69
     .line 70
+    .line 71
     move-result-object p1
 
-    .line 71
-    iget-object v1, p1, Lsb7;->a:Lhk3;
-
     .line 72
+    iget-object v1, p1, Lhd7;->a:Lwl3;
+
     .line 73
-    new-instance v2, Lp97;
-
     .line 74
-    .line 75
-    invoke-direct {v2, p1, p0}, Lp97;-><init>(Lsb7;B)V
+    new-instance v2, Lwa7;
 
+    .line 75
     .line 76
+    invoke-direct {v2, p1, v0}, Lwa7;-><init>(Lhd7;B)V
+
     .line 77
     .line 78
-    invoke-virtual {v1, v2}, Lhk3;->b(Ljava/lang/Runnable;)V
-
     .line 79
+    invoke-virtual {v1, v2}, Lwl3;->b(Ljava/lang/Runnable;)V
+
     .line 80
     .line 81
-    :cond_3
-    add-int/lit8 v0, v0, 0x1
-
     .line 82
+    :cond_3
+    add-int/lit8 p0, p0, 0x1
+
     .line 83
+    .line 84
     goto :goto_0
 
-    .line 84
+    .line 85
     :cond_4
     const-string p0, "WidgetConformance"
 
-    .line 85
     .line 86
+    .line 87
     const-string p1, "widget heights cleared"
 
-    .line 87
     .line 88
+    .line 89
     invoke-static {p0, p1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 89
     .line 90
     .line 91
+    .line 92
     return-void
 .end method

@@ -1,36 +1,38 @@
 package p000;
 
-import android.animation.ValueAnimator;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class pic implements ValueAnimator.AnimatorUpdateListener {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class pic extends rhc {
+    public long chat_id;
+    public int date;
+    public long inviter_id;
+    public long user_id;
+    public int version;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f57288a;
-
-    /* renamed from: b */
-    public final /* synthetic */ qic f57289b;
-
-    public /* synthetic */ pic(qic qicVar, byte b) {
-        this.f57288a = b;
-        this.f57289b = qicVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateChatParticipantAdd";
     }
 
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        byte b = this.f57288a;
-        qic qicVar = this.f57289b;
-        switch (b) {
-            case 0:
-                qicVar.getClass();
-                qicVar.f59985R = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                qicVar.m22739a(qicVar.f59986S, qicVar.f59987T);
-                break;
-            default:
-                qicVar.f59992a0 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                qicVar.invalidate();
-                break;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.chat_id = inputSerializedData.readInt64(z);
+        this.user_id = inputSerializedData.readInt64(z);
+        this.inviter_id = inputSerializedData.readInt64(z);
+        this.date = inputSerializedData.readInt32(z);
+        this.version = inputSerializedData.readInt32(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1037718609);
+        outputSerializedData.writeInt64(this.chat_id);
+        outputSerializedData.writeInt64(this.user_id);
+        outputSerializedData.writeInt64(this.inviter_id);
+        outputSerializedData.writeInt32(this.date);
+        outputSerializedData.writeInt32(this.version);
     }
 }

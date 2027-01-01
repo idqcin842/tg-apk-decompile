@@ -1,43 +1,36 @@
 package p000;
 
-import java.util.HashMap;
-import p003j$.util.Objects;
+import android.content.Context;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class qya {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class qya extends cya {
 
-    /* renamed from: a */
-    public final String f61702a;
+    /* renamed from: H */
+    public zl1 f64199H;
 
+    /* renamed from: w */
+    public final int f64200w;
+
+    /* renamed from: x */
+    public final int f64201x;
+
+    /* renamed from: y */
+    public int f64202y;
+
+    public qya(Context context, int i, int i2, vd0 vd0Var, int i3) {
+        super(context, i2, vd0Var, null);
+        this.f64200w = i;
+        this.f64201x = i3;
+    }
+
+    @Override // p000.cya
     /* renamed from: b */
-    public final fl5 f61703b;
-
-    /* renamed from: c */
-    public final fl5 f61704c;
-
-    /* renamed from: d */
-    public final fl5 f61705d;
-
-    public qya(String str, HashMap hashMap, HashMap hashMap2, HashMap hashMap3) {
-        this.f61702a = str;
-        this.f61703b = fl5.m7684a(hashMap);
-        this.f61704c = fl5.m7684a(hashMap2);
-        this.f61705d = fl5.m7684a(hashMap3);
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    public final void mo4231b(eya eyaVar) {
+        int i;
+        if (eyaVar == null || (i = this.f64202y) < 0) {
+            return;
         }
-        if (!(obj instanceof qya)) {
-            return false;
-        }
-        qya qyaVar = (qya) obj;
-        return Objects.equals(this.f61702a, qyaVar.f61702a) && this.f61703b.equals(qyaVar.f61703b) && this.f61704c.equals(qyaVar.f61704c) && this.f61705d.equals(qyaVar.f61705d);
-    }
-
-    public final int hashCode() {
-        return Objects.hash(this.f61702a, this.f61703b, this.f61704c, this.f61705d);
+        eyaVar.m6588a(this.f64200w, this.f64201x, i, this.f64199H);
     }
 }

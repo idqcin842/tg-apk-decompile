@@ -1,16 +1,16 @@
 package com.google.android.recaptcha.internal;
 
 import com.google.android.recaptcha.RecaptchaAction;
-import p000.bse;
 import p000.fv2;
-import p000.hcb;
 import p000.ju2;
-import p000.k5c;
-import p000.tn4;
+import p000.qih;
+import p000.ucb;
+import p000.vp4;
+import p000.yse;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-final class zzfq extends hcb implements tn4 {
+final class zzfq extends ucb implements vp4 {
     Object zza;
     double zzb;
     int zzc;
@@ -29,16 +29,16 @@ final class zzfq extends hcb implements tn4 {
         this.zzg = recaptchaAction;
     }
 
-    @Override // p000.cd0
+    @Override // p000.xd0
     public final ju2 create(Object obj, ju2 ju2Var) {
         zzfq zzfqVar = new zzfq(this.zzd, this.zze, this.zzf, this.zzg, ju2Var);
         zzfqVar.zzh = obj;
         return zzfqVar;
     }
 
-    @Override // p000.tn4
+    @Override // p000.vp4
     public final /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2) {
-        return ((zzfq) create((zzhk) obj, (ju2) obj2)).invokeSuspend(k5c.f35904a);
+        return ((zzfq) create((zzhk) obj, (ju2) obj2)).invokeSuspend(yse.f90766a);
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:20:0x011e, code lost:
@@ -51,7 +51,7 @@ final class zzfq extends hcb implements tn4 {
     /* JADX WARN: Removed duplicated region for block: B:38:0x00d2  */
     /* JADX WARN: Removed duplicated region for block: B:43:0x00c0  */
     /* JADX WARN: Removed duplicated region for block: B:48:0x0094  */
-    @Override // p000.cd0
+    @Override // p000.xd0
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
@@ -73,11 +73,11 @@ final class zzfq extends hcb implements tn4 {
         Object zzo;
         zzyg zzygVar2;
         int i = this.zzc;
-        fv2 fv2Var = fv2.f19799a;
+        fv2 fv2Var = fv2.f19384a;
         try {
             switch (i) {
                 case 0:
-                    bse.m3238b(obj);
+                    qih.m24862b(obj);
                     zzhkVar = (zzhk) this.zzh;
                     zzgb zzgbVar = this.zzd;
                     long j = this.zze;
@@ -151,7 +151,7 @@ final class zzfq extends hcb implements tn4 {
                 case 1:
                     zzhkVar = (zzhk) this.zza;
                     zzhkVar2 = (zzhk) this.zzh;
-                    bse.m3238b(obj);
+                    qih.m24862b(obj);
                     this.zzh = zzhkVar2;
                     this.zza = null;
                     this.zzc = 2;
@@ -161,7 +161,7 @@ final class zzfq extends hcb implements tn4 {
                     return fv2Var;
                 case 2:
                     zzhkVar3 = (zzhk) this.zzh;
-                    bse.m3238b(obj);
+                    qih.m24862b(obj);
                     double longValue2 = ((Number) obj).longValue();
                     zzfpVar = this.zzd.zza;
                     String str2 = this.zzf;
@@ -179,7 +179,7 @@ final class zzfq extends hcb implements tn4 {
                     d = this.zzb;
                     zzhkVar3 = (zzhk) this.zza;
                     zzhkVar4 = (zzhk) this.zzh;
-                    bse.m3238b(obj);
+                    qih.m24862b(obj);
                     this.zzh = zzhkVar4;
                     this.zza = null;
                     this.zzb = d;
@@ -191,7 +191,7 @@ final class zzfq extends hcb implements tn4 {
                 case 4:
                     d = this.zzb;
                     zzhkVar5 = (zzhk) this.zzh;
-                    bse.m3238b(obj);
+                    qih.m24862b(obj);
                     zzxx zzxxVar2 = (zzxx) obj;
                     zzgb zzgbVar22 = this.zzd;
                     zzfpVar2 = zzgbVar22.zza;
@@ -211,7 +211,7 @@ final class zzfq extends hcb implements tn4 {
                 case 5:
                     zzhkVar5 = (zzhk) this.zza;
                     zzhkVar6 = (zzhk) this.zzh;
-                    bse.m3238b(obj);
+                    qih.m24862b(obj);
                     this.zzh = zzhkVar6;
                     this.zza = null;
                     this.zzc = 6;
@@ -221,7 +221,7 @@ final class zzfq extends hcb implements tn4 {
                     return fv2Var;
                 case 6:
                     zzhkVar7 = (zzhk) this.zzh;
-                    bse.m3238b(obj);
+                    qih.m24862b(obj);
                     zzygVar = (zzyg) obj;
                     zzfpVar4 = this.zzd.zza;
                     this.zzh = zzygVar;
@@ -232,7 +232,7 @@ final class zzfq extends hcb implements tn4 {
                 case 7:
                     zzhkVar7 = (zzhk) this.zza;
                     zzyg zzygVar3 = (zzyg) this.zzh;
-                    bse.m3238b(obj);
+                    qih.m24862b(obj);
                     zzo = obj;
                     zzygVar = zzygVar3;
                     this.zzh = zzygVar;
@@ -245,7 +245,7 @@ final class zzfq extends hcb implements tn4 {
                     return fv2Var;
                 default:
                     zzygVar2 = (zzyg) this.zzh;
-                    bse.m3238b(obj);
+                    qih.m24862b(obj);
                     return zzygVar2.zzj();
             }
         } catch (zzcg e) {

@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_documentAttributeSticker;
 .super Lorg/telegram/tgnet/TLRPC$DocumentAttribute;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -34,7 +34,7 @@
 
 # virtual methods
 .method public readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
-    .locals 2
+    .locals 3
 
     .line 1
     invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
@@ -84,7 +84,7 @@
     move-result v0
 
     .line 24
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$InputStickerSet;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$InputStickerSet;
+    invoke-static {p1, v0, p2}, Lowb;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lowb;
 
     .line 25
     .line 26
@@ -92,7 +92,7 @@
     move-result-object v0
 
     .line 28
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->stickerset:Lorg/telegram/tgnet/TLRPC$InputStickerSet;
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->stickerset:Lowb;
 
     .line 29
     .line 30
@@ -111,7 +111,7 @@
     move-result v0
 
     .line 37
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     .line 38
     .line 39
@@ -123,19 +123,53 @@
     move-result v0
 
     .line 43
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$TL_maskCoords;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_maskCoords;
+    const v1, -0x5129244e
 
     .line 44
     .line 45
     .line 46
-    move-result-object p1
+    if-eq v1, v0, :cond_0
 
     .line 47
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->mask_coords:Lorg/telegram/tgnet/TLRPC$TL_maskCoords;
-
     .line 48
+    const/4 v1, 0x0
+
     .line 49
+    goto :goto_0
+
+    .line 50
     :cond_0
+    new-instance v1, Lkzb;
+
+    .line 51
+    .line 52
+    invoke-direct {v1}, Lorg/telegram/tgnet/TLObject;-><init>()V
+
+    .line 53
+    .line 54
+    .line 55
+    :goto_0
+    const-string v2, "maskCoords"
+
+    .line 56
+    .line 57
+    invoke-static {v2, v1, p1, v0, p2}, Lorg/telegram/tgnet/TLObject;->TLdeserialize(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+
+    .line 58
+    .line 59
+    .line 60
+    move-result-object p1
+
+    .line 61
+    check-cast p1, Lkzb;
+
+    .line 62
+    .line 63
+    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->mask_coords:Lkzb;
+
+    .line 64
+    .line 65
+    :cond_1
     return-void
 .end method
 
@@ -190,7 +224,7 @@
     .line 24
     .line 25
     .line 26
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->stickerset:Lorg/telegram/tgnet/TLRPC$InputStickerSet;
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->stickerset:Lowb;
 
     .line 27
     .line 28
@@ -218,11 +252,11 @@
 
     .line 39
     .line 40
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->mask_coords:Lorg/telegram/tgnet/TLRPC$TL_maskCoords;
+    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->mask_coords:Lkzb;
 
     .line 41
     .line 42
-    invoke-virtual {p0, p1}, Lorg/telegram/tgnet/TLRPC$TL_maskCoords;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    invoke-virtual {p0, p1}, Lkzb;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
     .line 43
     .line 44

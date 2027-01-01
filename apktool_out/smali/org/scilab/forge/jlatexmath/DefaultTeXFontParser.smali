@@ -1,6 +1,6 @@
 .class public Lorg/scilab/forge/jlatexmath/DefaultTeXFontParser;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -414,7 +414,7 @@
     const/4 v1, 0x0
 
     .line 21
-    invoke-static {v0, p1, p0, v1}, Lt53;->f(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p1, p0, v1}, Ly53;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 22
     .line 23
@@ -468,7 +468,7 @@
 
     .line 18
     .line 19
-    invoke-static {v1, p1, p0, v0}, Lt53;->f(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, p1, p0, v0}, Ly53;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 20
     .line 21
@@ -522,7 +522,7 @@
 
     .line 17
     .line 18
-    invoke-static {v1, p1, p0, v0}, Lt53;->f(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, p1, p0, v0}, Ly53;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 19
     .line 20
@@ -599,7 +599,7 @@
 
     .line 27
     .line 28
-    invoke-static {v0, p1, p0, p2}, Lt53;->f(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p1, p0, p2}, Ly53;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 29
     .line 30
@@ -673,7 +673,7 @@
 
     .line 26
     .line 27
-    invoke-static {v0, p1, p0, p2}, Lt53;->f(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p1, p0, p2}, Ly53;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 28
     .line 29
@@ -1036,7 +1036,7 @@
 
     .line 160
     .line 161
-    invoke-static {p0, v10, v0}, Lxf4;->x(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v10, v0}, Lfk6;->o(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 162
     .line 163
@@ -1048,7 +1048,7 @@
 
     .line 166
     .line 167
-    invoke-static {v0, v7, v13, p0}, Lt53;->f(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v7, v13, p0}, Ly53;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 168
     .line 169
@@ -1759,7 +1759,7 @@
 
     .line 102
     .line 103
-    invoke-static {v2, v4, v0, v6, v1}, Lpw;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v4, v0, v6, v1}, Lhx;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 104
     .line 105
@@ -1780,7 +1780,7 @@
 
     .line 112
     .line 113
-    invoke-static {p0, v4, v9}, Lxf4;->x(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v4, v9}, Lfk6;->o(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 114
     .line 115
@@ -1788,7 +1788,7 @@
     move-result-object p0
 
     .line 117
-    invoke-static {v10, v3, v5, p0}, Lt53;->f(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v10, v3, v5, p0}, Ly53;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 118
     .line 119
@@ -1801,7 +1801,7 @@
 
     .line 122
     .line 123
-    invoke-static {p0, v6, v9}, Lxf4;->x(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v6, v9}, Lfk6;->o(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 124
     .line 125
@@ -1809,7 +1809,7 @@
     move-result-object p0
 
     .line 127
-    invoke-static {v10, v3, v5, p0}, Lt53;->f(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v10, v3, v5, p0}, Ly53;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 128
     .line 129
@@ -2690,7 +2690,7 @@
 
     .line 308
     .line 309
-    invoke-static {v1, v5, v2}, Lxf4;->x(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v5, v2}, Lfk6;->o(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 310
     .line 311
@@ -2722,7 +2722,7 @@
 
     .line 323
     .line 324
-    invoke-static {v2, v3, v4}, Lbi8;->n(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v3, v4}, Ltj8;->o(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 325
     .line 326
@@ -3504,7 +3504,7 @@
 
     .line 181
     .line 182
-    invoke-static {v0, v4, v1}, Lxf4;->x(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v4, v1}, Lfk6;->o(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 183
     .line 184

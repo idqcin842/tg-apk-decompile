@@ -1,45 +1,30 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class v8f extends zef {
-    private static final v8f zzb;
-    private int zzd;
-    private long zze;
-    private fff zzf;
-    private fff zzg;
+import android.text.TextPaint;
+import android.text.style.CharacterStyle;
+import android.text.style.UpdateAppearance;
 
-    static {
-        v8f v8fVar = new v8f();
-        zzb = v8fVar;
-        zef.m32316e(v8f.class, v8fVar);
-    }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class v8f extends CharacterStyle implements UpdateAppearance {
 
-    public v8f() {
-        dgf dgfVar = dgf.f12601d;
-        this.zzf = dgfVar;
-        this.zzg = dgfVar;
-    }
+    /* renamed from: a */
+    public final /* synthetic */ byte f78190a;
 
-    @Override // p000.zef
-    /* renamed from: h */
-    public final Object mo451h(int i, zef zefVar) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
+    @Override // android.text.style.CharacterStyle
+    public final void updateDrawState(TextPaint textPaint) {
+        switch (this.f78190a) {
+            case 0:
+                int alpha = textPaint.getAlpha();
+                textPaint.setColor(y8f.f88767S3);
+                textPaint.setAlpha((int) (alpha * 1.0f));
+                break;
+            default:
+                int alpha2 = textPaint.getAlpha();
+                textPaint.setColor(k9f.f36728e2);
+                textPaint.setAlpha(alpha2 / 2);
+                textPaint.clearShadowLayer();
+                break;
         }
-        if (i2 == 2) {
-            return new vgf(zzb, "\u0001\u0003\u0000\u0001\u0001\u0003\u0003\u0000\u0002\u0000\u0001စ\u0000\u0002\u0017\u0003\u0017", new Object[]{"zzd", "zze", "zzf", "zzg"});
-        }
-        if (i2 == 3) {
-            return new v8f();
-        }
-        if (i2 == 4) {
-            return new i9e(zzb);
-        }
-        if (i2 != 5) {
-            return null;
-        }
-        return zzb;
     }
 }

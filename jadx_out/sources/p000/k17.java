@@ -1,98 +1,91 @@
 package p000;
 
 import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.LinearGradient;
+import android.graphics.Paint;
+import android.graphics.Shader;
 import android.view.View;
-import android.widget.FrameLayout;
+import android.view.ViewGroup;
 import java.util.ArrayList;
-import org.telegram.messenger.web.R;
-import org.telegram.tgnet.p005tl.TL_stars;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class k17 implements View.OnClickListener {
+public final class k17 extends View {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f35608a;
+    public final /* synthetic */ byte f35846a = 0;
 
     /* renamed from: b */
-    public final /* synthetic */ boolean f35609b;
+    public int f35847b;
 
     /* renamed from: c */
-    public final /* synthetic */ FrameLayout f35610c;
+    public final Object f35848c;
 
     /* renamed from: d */
-    public final /* synthetic */ Object f35611d;
+    public Object f35849d;
 
     /* renamed from: e */
-    public final /* synthetic */ Object f35612e;
+    public final Object f35850e;
 
-    /* renamed from: f */
-    public final /* synthetic */ Object f35613f;
-
-    public /* synthetic */ k17(FrameLayout frameLayout, boolean z, Object obj, Object obj2, Object obj3, byte b) {
-        this.f35608a = b;
-        this.f35610c = frameLayout;
-        this.f35609b = z;
-        this.f35611d = obj;
-        this.f35612e = obj2;
-        this.f35613f = obj3;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public k17(p0a p0aVar, Context context) {
+        super(context);
+        this.f35850e = p0aVar;
+        this.f35848c = new Paint(1);
+        this.f35847b = w7e.m30895u0(w7e.f81560b5, p0aVar.f6358K0);
+        this.f35849d = new LinearGradient(0.0f, 0.0f, 0.0f, AbstractC0361gm.m8796M(68.0f), new int[]{w7e.m30884q1(0.0f, this.f35847b), this.f35847b}, new float[]{0.0f, 0.2f}, Shader.TileMode.CLAMP);
     }
 
-    @Override // android.view.View.OnClickListener
-    public final void onClick(View view) {
-        byte b = this.f35608a;
-        Object obj = this.f35613f;
-        Object obj2 = this.f35612e;
-        Object obj3 = this.f35611d;
-        boolean z = this.f35609b;
-        FrameLayout frameLayout = this.f35610c;
-        byte b2 = 0;
+    /* renamed from: a */
+    public final void m13960a() {
+        qy6 qy6Var = (qy6) this.f35850e;
+        int i = this.f35847b;
+        ArrayList arrayList = (ArrayList) this.f35848c;
+        if (arrayList.isEmpty() && getVisibility() != 8) {
+            xm7.m32092f(i).f86835e.remove(qy6Var);
+            xm7.m32092f(i).m32097d(qy6Var);
+        } else {
+            if (arrayList.isEmpty() || getVisibility() == 0) {
+                return;
+            }
+            xm7.m32092f(i).f86835e.remove(qy6Var);
+            setVisibility(0);
+        }
+    }
+
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        byte b = this.f35846a;
+        Object obj = this.f35848c;
         switch (b) {
             case 0:
-                s17 s17Var = (s17) frameLayout;
-                Context context = (Context) obj3;
-                x17 x17Var = (x17) obj2;
-                x17 x17Var2 = (x17) obj;
-                y17 y17Var = s17Var.f65168d0;
-                a17 a17Var = y17Var.f85584d;
-                if (!z) {
-                    new a01(y17Var, y17Var.f85579G).m31Q(R.raw.star_premium_2, 36, AbstractC1097nl.m16663P2(s76.m24195M0(2131750536, null), -1, 0, new i17(s17Var, context, b2), null)).mo22340j();
-                    break;
-                } else {
-                    boolean z2 = a17Var.f89k;
-                    a17Var.f89k = !z2;
-                    y17Var.f85593y = false;
-                    if (z2) {
-                        a17Var.f90l = false;
-                        if (x17Var != null) {
-                            x17Var.m30030a(false, true);
-                        }
+                ArrayList arrayList = (ArrayList) obj;
+                if (!arrayList.isEmpty()) {
+                    for (int i = 0; i < arrayList.size(); i++) {
+                        ((j17) arrayList.get(i)).mo10099a(canvas);
                     }
-                    x17Var2.m30030a(a17Var.f89k, true);
-                    s17Var.m24065i();
-                    s17Var.m24068l(true);
                     break;
                 }
+                break;
             default:
-                TL_stars.TL_starGiftCollection tL_starGiftCollection = (TL_stars.TL_starGiftCollection) obj3;
-                TL_stars.SavedStarGift savedStarGift = (TL_stars.SavedStarGift) obj2;
-                rq5 rq5Var = (rq5) obj;
-                kca kcaVar = ((pr8) frameLayout).f57779a;
-                if (z) {
-                    kcaVar.f71334e.m6946k(tL_starGiftCollection.collection_id, savedStarGift);
-                    a01.m10b0(kcaVar.f71330a).m32R(savedStarGift.gift.getDocument(), AbstractC1097nl.m16688U2(s76.m24215a0(null, null, 2131749988, fra.m7805o1(savedStarGift.gift), tL_starGiftCollection.title))).mo22340j();
-                } else {
-                    eta etaVar = kcaVar.f71334e;
-                    int i = tL_starGiftCollection.collection_id;
-                    etaVar.getClass();
-                    ArrayList arrayList = new ArrayList();
-                    arrayList.add(savedStarGift);
-                    etaVar.m6936a(i, arrayList);
-                    a01.m10b0(kcaVar.f71330a).m32R(savedStarGift.gift.getDocument(), AbstractC1097nl.m16688U2(s76.m24215a0(null, null, 2131750347, fra.m7805o1(savedStarGift.gift), tL_starGiftCollection.title))).mo22340j();
+                Paint paint = (Paint) obj;
+                int m30895u0 = w7e.m30895u0(w7e.f81560b5, ((p0a) this.f35850e).f6358K0);
+                if (m30895u0 != this.f35847b) {
+                    this.f35847b = m30895u0;
+                    this.f35849d = new LinearGradient(0.0f, 0.0f, 0.0f, AbstractC0361gm.m8796M(68.0f), new int[]{w7e.m30884q1(0.0f, m30895u0), m30895u0}, new float[]{0.0f, 0.2f}, Shader.TileMode.CLAMP);
                 }
-                rq5Var.m23814v();
-                kcaVar.m26117r();
+                paint.setShader((LinearGradient) this.f35849d);
+                canvas.drawRect(0.0f, 0.0f, getWidth(), getHeight(), paint);
                 break;
         }
+    }
+
+    public k17(ViewGroup viewGroup, int i) {
+        super(viewGroup.getContext());
+        this.f35848c = new ArrayList();
+        this.f35850e = new qy6(this, (byte) 2);
+        this.f35849d = viewGroup;
+        this.f35847b = i;
     }
 }

@@ -1,33 +1,30 @@
 .class public final Ll6a;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/view/View$OnLongClickListener;
+.super Landroid/widget/LinearLayout;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Lorg/telegram/tgnet/TLRPC$TL_authorization;
+.field public final synthetic a:I
 
-.field public final synthetic b:Lr6a;
+.field public final synthetic b:I
 
 
 # direct methods
-.method public constructor <init>(Lr6a;Lorg/telegram/tgnet/TLRPC$TL_authorization;)V
+.method public constructor <init>(Landroid/content/Context;II)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p2, p0, Ll6a;->a:I
 
     .line 2
     .line 3
+    iput p3, p0, Ll6a;->b:I
+
     .line 4
-    iput-object p1, p0, Ll6a;->b:Lr6a;
-
     .line 5
-    .line 6
-    iput-object p2, p0, Ll6a;->a:Lorg/telegram/tgnet/TLRPC$TL_authorization;
+    invoke-direct {p0, p1}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
 
+    .line 6
     .line 7
     .line 8
     return-void
@@ -35,29 +32,101 @@
 
 
 # virtual methods
-.method public final onLongClick(Landroid/view/View;)Z
+.method public final getSuggestedMinimumWidth()I
     .locals 0
 
     .line 1
-    iget-object p1, p0, Ll6a;->a:Lorg/telegram/tgnet/TLRPC$TL_authorization;
+    const/high16 p0, 0x43820000    # 260.0f
 
     .line 2
     .line 3
-    iget-object p1, p1, Lorg/telegram/tgnet/TLRPC$TL_authorization;->country:Ljava/lang/String;
+    invoke-static {p0}, Lgm;->M(F)I
 
     .line 4
     .line 5
-    iget-object p0, p0, Ll6a;->b:Lr6a;
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final onMeasure(II)V
+    .locals 2
+
+    .line 1
+    invoke-static {p1}, Landroid/view/View$MeasureSpec;->getSize(I)I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p1
+
+    .line 5
+    iget v0, p0, Ll6a;->a:I
 
     .line 6
     .line 7
-    invoke-virtual {p0, p1}, Lr6a;->y0(Ljava/lang/String;)V
+    invoke-static {p1, v0}, Ljava/lang/Math;->min(II)I
 
     .line 8
     .line 9
     .line 10
-    const/4 p0, 0x1
+    move-result p1
 
     .line 11
-    return p0
+    const/high16 v0, -0x80000000
+
+    .line 12
+    .line 13
+    invoke-static {p1, v0}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    .line 14
+    .line 15
+    .line 16
+    move-result p1
+
+    .line 17
+    invoke-static {p2}, Landroid/view/View$MeasureSpec;->getSize(I)I
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v0
+
+    .line 21
+    iget v1, p0, Ll6a;->b:I
+
+    .line 22
+    .line 23
+    invoke-static {v0, v1}, Ljava/lang/Math;->min(II)I
+
+    .line 24
+    .line 25
+    .line 26
+    move-result v0
+
+    .line 27
+    invoke-static {p2}, Landroid/view/View$MeasureSpec;->getMode(I)I
+
+    .line 28
+    .line 29
+    .line 30
+    move-result p2
+
+    .line 31
+    invoke-static {v0, p2}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    .line 32
+    .line 33
+    .line 34
+    move-result p2
+
+    .line 35
+    invoke-super {p0, p1, p2}, Landroid/widget/LinearLayout;->onMeasure(II)V
+
+    .line 36
+    .line 37
+    .line 38
+    return-void
 .end method

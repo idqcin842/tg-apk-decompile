@@ -6,23 +6,23 @@ import java.util.Iterator;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
-import p000.c63;
-import p000.dj2;
-import p000.ej2;
-import p000.hn2;
-import p000.hy3;
+import p000.bj6;
+import p000.fj2;
+import p000.gj2;
 import p000.ju2;
-import p000.tg6;
+import p000.ln2;
+import p000.lz3;
+import p000.m63;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class zzaj extends zzg {
     private final List zza;
     private zzqm zzb;
     private final Map zzc;
 
-    public /* synthetic */ zzaj(List list, int i, c63 c63Var) {
-        this.zza = dj2.m5721b(new zzav(), new zzad(), new zzx(), new zzz(), new zzba(null, null, 3, null));
+    public /* synthetic */ zzaj(List list, int i, m63 m63Var) {
+        this.zza = fj2.m7103b(new zzav(), new zzad(), new zzx(), new zzz(), new zzba(null, null, 3, null));
         this.zzc = new LinkedHashMap();
     }
 
@@ -32,16 +32,16 @@ public final class zzaj extends zzg {
         List list = (List) this.zzc.remove(str);
         if (list != null) {
             List<zzat> list2 = list;
-            int m25719a = tg6.m25719a(ej2.m6618c(list2));
-            if (m25719a < 16) {
-                m25719a = 16;
+            int m2425a = bj6.m2425a(gj2.m8615c(list2));
+            if (m2425a < 16) {
+                m2425a = 16;
             }
-            map = new LinkedHashMap(m25719a);
+            map = new LinkedHashMap(m2425a);
             for (zzat zzatVar : list2) {
                 map.put(Integer.valueOf(zzatVar.zzb()), zzatVar);
             }
         } else {
-            map = hy3.f28365a;
+            map = lz3.f42061a;
         }
         zzyo zzr = zzr(map, str);
         zzxw zzf = zzxx.zzf();
@@ -65,7 +65,7 @@ public final class zzaj extends zzg {
             zzf.zzf(zzdn.zza(zzpp.zzh().zzi(zzd, 0, zzd.length), zzqmVar));
         } else {
             if (!(zzatVar instanceof zzak)) {
-                throw new hn2();
+                throw new ln2();
             }
             zzyt zza2 = ((zzak) zzatVar).zza();
             zzqm zzqmVar3 = this.zzb;
@@ -102,7 +102,7 @@ public final class zzaj extends zzg {
             }
         }
         Collection values = map.values();
-        ArrayList arrayList2 = new ArrayList(ej2.m6618c(values));
+        ArrayList arrayList2 = new ArrayList(gj2.m8615c(values));
         Iterator it = values.iterator();
         while (it.hasNext()) {
             arrayList2.add(zzq((zzat) it.next()));

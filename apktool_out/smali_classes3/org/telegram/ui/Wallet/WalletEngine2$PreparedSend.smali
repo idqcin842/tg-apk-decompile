@@ -1,6 +1,6 @@
 .class Lorg/telegram/ui/Wallet/WalletEngine2$PreparedSend;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -17,7 +17,7 @@
 # instance fields
 .field final encryptedCommentBody:Ljava/lang/String;
 
-.field final transfer:Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;
+.field final transfer:Ld1e;
 
 
 # direct methods
@@ -30,29 +30,29 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;
+    new-instance v0, Ld1e;
 
     .line 5
     .line 6
-    invoke-direct {v0}, Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;-><init>()V
+    invoke-direct {v0}, Lorg/telegram/tgnet/TLMethod;-><init>()V
 
     .line 7
     .line 8
     .line 9
-    iput-object v0, p0, Lorg/telegram/ui/Wallet/WalletEngine2$PreparedSend;->transfer:Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;
+    iput-object v0, p0, Lorg/telegram/ui/Wallet/WalletEngine2$PreparedSend;->transfer:Ld1e;
 
     .line 10
     .line 11
-    new-instance v1, Lorg/telegram/tgnet/TLRPC$TL_inputUserEmpty;
+    new-instance v1, Luxb;
 
     .line 12
     .line 13
-    invoke-direct {v1}, Lorg/telegram/tgnet/TLRPC$TL_inputUserEmpty;-><init>()V
+    invoke-direct {v1}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 14
     .line 15
     .line 16
-    iput-object v1, v0, Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;->user_id:Lorg/telegram/tgnet/TLRPC$InputUser;
+    iput-object v1, v0, Ld1e;->user_id:Lsxb;
 
     .line 17
     .line 18
@@ -68,7 +68,7 @@
     move-result-wide v1
 
     .line 24
-    iput-wide v1, v0, Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;->random_id:J
+    iput-wide v1, v0, Ld1e;->random_id:J
 
     .line 25
     .line 26
@@ -80,11 +80,11 @@
     move-result-object v1
 
     .line 30
-    iput-object v1, v0, Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;->data_normal:[B
+    iput-object v1, v0, Ld1e;->data_normal:[B
 
     .line 31
     .line 32
-    invoke-static {p1}, Lorg/telegram/ui/Wallet/WalletEngine2;->f0(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1}, Lorg/telegram/ui/Wallet/WalletEngine2;->j0(Ljava/lang/String;)Ljava/lang/String;
 
     .line 33
     .line 34
@@ -92,7 +92,7 @@
     move-result-object p1
 
     .line 36
-    iput-object p1, v0, Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;->normalMessageBodyHash:Ljava/lang/String;
+    iput-object p1, v0, Ld1e;->normalMessageBodyHash:Ljava/lang/String;
 
     .line 37
     .line 38
@@ -116,7 +116,7 @@
 
     .line 46
     :goto_0
-    iput-object p1, v0, Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;->data_gasless:[B
+    iput-object p1, v0, Ld1e;->data_gasless:[B
 
     .line 47
     .line 48
@@ -124,7 +124,7 @@
 
     .line 49
     .line 50
-    invoke-static {p2}, Lorg/telegram/ui/Wallet/WalletEngine2;->f0(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2}, Lorg/telegram/ui/Wallet/WalletEngine2;->j0(Ljava/lang/String;)Ljava/lang/String;
 
     .line 51
     .line 52
@@ -132,7 +132,7 @@
     move-result-object p1
 
     .line 54
-    iput-object p1, v0, Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;->gaslessMessageBodyHash:Ljava/lang/String;
+    iput-object p1, v0, Ld1e;->gaslessMessageBodyHash:Ljava/lang/String;
 
     .line 55
     .line 56
@@ -185,7 +185,7 @@
 
     .line 16
     .line 17
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 18
     .line 19

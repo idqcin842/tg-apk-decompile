@@ -1,32 +1,47 @@
 package p000;
 
-import android.os.Handler;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class i50 {
+public final /* synthetic */ class i50 implements Runnable {
 
     /* renamed from: a */
-    public final Handler f28968a;
+    public final /* synthetic */ byte f29215a;
 
     /* renamed from: b */
-    public final h50 f28969b;
+    public final /* synthetic */ ye2 f29216b;
 
     /* renamed from: c */
-    public final /* synthetic */ j50 f28970c;
+    public final /* synthetic */ k53 f29217c;
 
-    public i50(j50 j50Var) {
-        this.f28970c = j50Var;
-        Handler m15436q = m8c.m15436q(null);
-        this.f28968a = m15436q;
-        h50 h50Var = new h50(this);
-        this.f28969b = h50Var;
-        j50Var.f33128a.registerStreamEventCallback(new g50(m15436q, (byte) 0), h50Var);
+    public /* synthetic */ i50(ye2 ye2Var, k53 k53Var, byte b) {
+        this.f29215a = b;
+        this.f29216b = ye2Var;
+        this.f29217c = k53Var;
     }
 
-    /* renamed from: a */
-    public final void m11392a() {
-        this.f28970c.f33128a.unregisterStreamEventCallback(this.f28969b);
-        this.f28968a.removeCallbacksAndMessages(null);
+    @Override // java.lang.Runnable
+    public final void run() {
+        switch (this.f29215a) {
+            case 0:
+                ye2 ye2Var = this.f29216b;
+                k53 k53Var = this.f29217c;
+                synchronized (k53Var) {
+                }
+                m50 m50Var = (m50) ye2Var.f89408c;
+                String str = jwe.f35409a;
+                z53 z53Var = ((d34) m50Var).f10577a.f33011s;
+                C1612uk m33757R = z53Var.m33757R((mx6) z53Var.f92410d.f34944e);
+                z53Var.m33761V(m33757R, 1013, new w53(m33757R, k53Var, (byte) 8));
+                break;
+            default:
+                ye2 ye2Var2 = this.f29216b;
+                k53 k53Var2 = this.f29217c;
+                m50 m50Var2 = (m50) ye2Var2.f89408c;
+                String str2 = jwe.f35409a;
+                z53 z53Var2 = ((d34) m50Var2).f10577a.f33011s;
+                C1612uk m33760U = z53Var2.m33760U();
+                z53Var2.m33761V(m33760U, 1007, new w53(m33760U, k53Var2, (byte) 3));
+                break;
+        }
     }
 }

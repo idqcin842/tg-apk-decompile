@@ -1,65 +1,155 @@
 package p000;
 
-import android.animation.ValueAnimator;
-import org.telegram.messenger.Utilities;
+import java.io.Serializable;
+import java.util.Collection;
+import java.util.Iterator;
+import java.util.List;
+import java.util.ListIterator;
+import java.util.RandomAccess;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class kz3 implements ValueAnimator.AnimatorUpdateListener {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class kz3 implements List, Serializable, RandomAccess {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f38096a;
+    public static final kz3 f39211a = new kz3();
 
-    /* renamed from: b */
-    public final /* synthetic */ oz3 f38097b;
-
-    public /* synthetic */ kz3(oz3 oz3Var, byte b) {
-        this.f38096a = b;
-        this.f38097b = oz3Var;
+    @Override // java.util.List
+    public final /* bridge */ /* synthetic */ void add(int i, Object obj) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
     }
 
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        byte b = this.f38096a;
-        oz3 oz3Var = this.f38097b;
-        switch (b) {
-            case 0:
-                oz3Var.m21339g(AbstractC1097nl.m16728c2(oz3Var.f55765N, oz3Var.f55792k0, oz3Var.f55770S.getAnimatedFraction()));
-                break;
-            case 1:
-                float floatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                oz3Var.f55798p0 = floatValue;
-                oz3Var.setAlpha(floatValue);
-                nz3 nz3Var = oz3Var.f55761J;
-                if (nz3Var != null) {
-                    nz3Var.setScaleX(Utilities.m18154i(oz3Var.f55798p0 * 1.25f, 1.0f, 0.0f) * AbstractC1097nl.m16687U1(0.9f, 1.0f, oz3Var.f55793l0));
-                    oz3Var.f55761J.setScaleY(Utilities.m18154i(oz3Var.f55798p0 * 1.25f, 1.0f, 0.0f) * AbstractC1097nl.m16687U1(0.9f, 1.0f, oz3Var.f55793l0));
-                    oz3Var.f55761J.setAlpha(Math.max(0.0f, oz3Var.f55798p0 - 0.8f) * oz3Var.f55793l0 * 5.0f);
-                }
-                oz3Var.invalidate();
-                break;
-            case 2:
-                float floatValue2 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                oz3Var.f55793l0 = floatValue2;
-                nz3 nz3Var2 = oz3Var.f55761J;
-                if (nz3Var2 != null) {
-                    nz3Var2.setScaleX(Utilities.m18154i(oz3Var.f55798p0 * 1.25f, 1.0f, 0.0f) * AbstractC1097nl.m16687U1(0.9f, 1.0f, floatValue2));
-                    oz3Var.f55761J.setScaleY(Utilities.m18154i(oz3Var.f55798p0 * 1.25f, 1.0f, 0.0f) * AbstractC1097nl.m16687U1(0.9f, 1.0f, oz3Var.f55793l0));
-                    oz3Var.f55761J.setAlpha(Math.max(0.0f, oz3Var.f55798p0 - 0.8f) * oz3Var.f55793l0 * 5.0f);
-                    break;
-                }
-                break;
-            case 3:
-                oz3Var.mo7119k();
-                break;
-            case 4:
-                oz3Var.mo7119k();
-                break;
-            default:
-                float m16728c2 = AbstractC1097nl.m16728c2(oz3Var.f55792k0, oz3Var.f55765N, valueAnimator.getAnimatedFraction());
-                oz3Var.f55768Q = m16728c2;
-                oz3Var.m21339g(m16728c2);
-                break;
+    @Override // java.util.List
+    public final boolean addAll(int i, Collection collection) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.List, java.util.Collection
+    public final void clear() {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.List, java.util.Collection
+    public final /* bridge */ boolean contains(Object obj) {
+        return false;
+    }
+
+    @Override // java.util.List, java.util.Collection
+    public final boolean containsAll(Collection collection) {
+        collection.getClass();
+        return collection.isEmpty();
+    }
+
+    @Override // java.util.List, java.util.Collection
+    public final boolean equals(Object obj) {
+        return (obj instanceof List) && ((List) obj).isEmpty();
+    }
+
+    @Override // java.util.List
+    public final Object get(int i) {
+        throw new IndexOutOfBoundsException("Empty list doesn't contain element at index " + i + '.');
+    }
+
+    @Override // java.util.List, java.util.Collection
+    public final int hashCode() {
+        return 1;
+    }
+
+    @Override // java.util.List
+    public final /* bridge */ int indexOf(Object obj) {
+        return -1;
+    }
+
+    @Override // java.util.List, java.util.Collection
+    public final boolean isEmpty() {
+        return true;
+    }
+
+    @Override // java.util.List, java.util.Collection, java.lang.Iterable
+    public final Iterator iterator() {
+        return jz3.f35620a;
+    }
+
+    @Override // java.util.List
+    public final /* bridge */ int lastIndexOf(Object obj) {
+        return -1;
+    }
+
+    @Override // java.util.List
+    public final ListIterator listIterator(int i) {
+        if (i == 0) {
+            return jz3.f35620a;
         }
+        ru3.m26347i(kx8.m14955m(i, "Index: "));
+        return null;
+    }
+
+    @Override // java.util.List
+    public final /* bridge */ /* synthetic */ Object remove(int i) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.List, java.util.Collection
+    public final boolean removeAll(Collection collection) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.List, java.util.Collection
+    public final boolean retainAll(Collection collection) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.List
+    public final /* bridge */ /* synthetic */ Object set(int i, Object obj) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.List, java.util.Collection
+    public final int size() {
+        return 0;
+    }
+
+    @Override // java.util.List
+    public final List subList(int i, int i2) {
+        if (i == 0 && i2 == 0) {
+            return this;
+        }
+        ru3.m26347i(AbstractC0409hx.m11228i(i, i2, "fromIndex: ", ", toIndex: "));
+        return null;
+    }
+
+    @Override // java.util.List, java.util.Collection
+    public final Object[] toArray(Object[] objArr) {
+        objArr.getClass();
+        return aj6.m879c(this, objArr);
+    }
+
+    public final String toString() {
+        return "[]";
+    }
+
+    @Override // java.util.List, java.util.Collection
+    public final /* bridge */ /* synthetic */ boolean add(Object obj) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.List, java.util.Collection
+    public final boolean addAll(Collection collection) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.List, java.util.Collection
+    public final boolean remove(Object obj) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.List, java.util.Collection
+    public final Object[] toArray() {
+        return aj6.m878b(this);
+    }
+
+    @Override // java.util.List
+    public final ListIterator listIterator() {
+        return jz3.f35620a;
     }
 }

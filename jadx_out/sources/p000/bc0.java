@@ -1,62 +1,74 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
+import android.graphics.Bitmap;
+import android.graphics.Rect;
+import android.graphics.drawable.GradientDrawable;
+import org.telegram.messenger.Utilities;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class bc0 extends AbstractC0005a4 {
-    public static final Parcelable.Creator<bc0> CREATOR = new fhd(20);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class bc0 implements Runnable {
 
     /* renamed from: a */
-    public int f5222a;
+    public final /* synthetic */ byte f4864a = 0;
 
     /* renamed from: b */
-    public int f5223b;
+    public final /* synthetic */ gc0 f4865b;
 
     /* renamed from: c */
-    public int f5224c;
+    public final /* synthetic */ Runnable[] f4866c;
 
     /* renamed from: d */
-    public int f5225d;
+    public final /* synthetic */ pq5 f4867d;
 
     /* renamed from: e */
-    public int f5226e;
+    public final /* synthetic */ int f4868e;
 
     /* renamed from: f */
-    public int f5227f;
+    public final /* synthetic */ jeg[] f4869f;
 
-    /* renamed from: h */
-    public boolean f5228h;
+    public /* synthetic */ bc0(gc0 gc0Var, pq5 pq5Var, Runnable[] runnableArr, int i, jeg[] jegVarArr) {
+        this.f4865b = gc0Var;
+        this.f4867d = pq5Var;
+        this.f4866c = runnableArr;
+        this.f4868e = i;
+        this.f4869f = jegVarArr;
+    }
 
-    /* renamed from: n */
-    public String f5229n;
+    @Override // java.lang.Runnable
+    public final void run() {
+        switch (this.f4864a) {
+            case 0:
+                gc0 gc0Var = this.f4865b;
+                pq5 pq5Var = this.f4867d;
+                Runnable[] runnableArr = this.f4866c;
+                int i = this.f4868e;
+                jeg[] jegVarArr = this.f4869f;
+                try {
+                    GradientDrawable.Orientation orientation = gc0Var.getOrientation();
+                    int[] iArr = gc0Var.f21730a;
+                    int i2 = pq5Var.f60026a;
+                    int i3 = pq5Var.f60027b;
+                    Rect m8182d = gc0.m8182d(orientation, i2, i3);
+                    Bitmap createBitmap = Bitmap.createBitmap(i2, i3, Bitmap.Config.ARGB_8888);
+                    Utilities.drawDitheredGradient(createBitmap, iArr, m8182d.left, m8182d.top, m8182d.right, m8182d.bottom);
+                    AbstractC0361gm.m8909h3(new RunnableC1018lg((Object) gc0Var, (Object) runnableArr, (Object) createBitmap, (Object) pq5Var, i, (Object) jegVarArr, (byte) 2));
+                    return;
+                } catch (Throwable th) {
+                    AbstractC0361gm.m8909h3(new bc0(gc0Var, runnableArr, pq5Var, i, jegVarArr));
+                    throw th;
+                }
+            default:
+                this.f4865b.m8185e(this.f4866c, null, this.f4867d, this.f4868e, this.f4869f);
+                return;
+        }
+    }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        int i2 = this.f5222a;
-        wse.m29787q(parcel, 2, 4);
-        parcel.writeInt(i2);
-        int i3 = this.f5223b;
-        wse.m29787q(parcel, 3, 4);
-        parcel.writeInt(i3);
-        int i4 = this.f5224c;
-        wse.m29787q(parcel, 4, 4);
-        parcel.writeInt(i4);
-        int i5 = this.f5225d;
-        wse.m29787q(parcel, 5, 4);
-        parcel.writeInt(i5);
-        int i6 = this.f5226e;
-        wse.m29787q(parcel, 6, 4);
-        parcel.writeInt(i6);
-        int i7 = this.f5227f;
-        wse.m29787q(parcel, 7, 4);
-        parcel.writeInt(i7);
-        boolean z = this.f5228h;
-        wse.m29787q(parcel, 8, 4);
-        parcel.writeInt(z ? 1 : 0);
-        wse.m29782l(parcel, 9, this.f5229n);
-        wse.m29789s(parcel, m29788r);
+    public /* synthetic */ bc0(gc0 gc0Var, Runnable[] runnableArr, pq5 pq5Var, int i, jeg[] jegVarArr) {
+        this.f4865b = gc0Var;
+        this.f4866c = runnableArr;
+        this.f4867d = pq5Var;
+        this.f4868e = i;
+        this.f4869f = jegVarArr;
     }
 }

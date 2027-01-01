@@ -1,16 +1,17 @@
 package p000;
 
-import android.graphics.Bitmap;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public interface ih0 {
+public final class ih0 {
+
     /* renamed from: a */
-    int mo11210a(Bitmap bitmap);
+    public final jh0 f30478a;
 
     /* renamed from: b */
-    void mo11211b();
+    public final int f30479b;
 
-    /* renamed from: c */
-    void mo11212c();
+    public ih0(jh0 jh0Var, int i) {
+        this.f30478a = jh0Var;
+        this.f30479b = i;
+    }
 }

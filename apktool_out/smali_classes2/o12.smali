@@ -1,115 +1,310 @@
-.class public final synthetic Lo12;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.class public final Lo12;
+.super Le69;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lw12;
-
-.field public final synthetic c:Lkg5;
+.field public final synthetic b:Ls12;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lw12;Lkg5;B)V
+.method public synthetic constructor <init>(Ls12;B)V
     .locals 0
 
     .line 1
-    iput-byte p3, p0, Lo12;->a:B
+    iput-byte p2, p0, Lo12;->a:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Lo12;->b:Lw12;
+    iput-object p1, p0, Lo12;->b:Ls12;
 
     .line 4
     .line 5
-    iput-object p2, p0, Lo12;->c:Lkg5;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
     .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 8
-    .line 9
-    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 3
+.method public final a(Landroidx/recyclerview/widget/RecyclerView;I)V
+    .locals 4
 
     .line 1
-    iget-byte v0, p0, Lo12;->a:B
+    iget-byte p1, p0, Lo12;->a:B
 
     .line 2
     .line 3
-    iget-object v1, p0, Lo12;->c:Lkg5;
+    iget-object p0, p0, Lo12;->b:Ls12;
 
     .line 4
     .line 5
-    iget-object p0, p0, Lo12;->b:Lw12;
+    const/4 v0, 0x1
 
     .line 6
-    .line 7
-    packed-switch v0, :pswitch_data_0
+    packed-switch p1, :pswitch_data_0
 
+    .line 7
     .line 8
     .line 9
-    .line 10
-    invoke-virtual {p0, v1}, Lw12;->i0(Lkg5;)V
+    if-ne p2, v0, :cond_0
 
+    .line 10
     .line 11
+    iget-boolean p1, p0, Ls12;->x0:Z
+
     .line 12
     .line 13
-    return-void
+    if-eqz p1, :cond_0
 
     .line 14
-    :pswitch_0
-    :try_start_0
-    move-object v0, v1
-
     .line 15
-    check-cast v0, Lkj2;
+    iget-boolean p1, p0, Ls12;->y0:Z
 
     .line 16
     .line 17
-    invoke-virtual {v0}, Lkj2;->p()V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    if-eqz p1, :cond_0
 
     .line 18
     .line 19
+    iget-object p0, p0, Lby1;->d:Lny1;
+
     .line 20
-    :catch_0
-    new-instance v0, Lo12;
+    .line 21
+    invoke-virtual {p0}, Landroid/app/Dialog;->getCurrentFocus()Landroid/view/View;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object p1
+
+    .line 25
+    invoke-virtual {p0, p1}, Ltz;->j(Landroid/view/View;)V
+
+    .line 26
+    .line 27
+    .line 28
+    :cond_0
+    return-void
+
+    .line 29
+    :pswitch_0
+    iget-object p1, p0, Ls12;->j0:Ljv;
+
+    .line 30
+    .line 31
+    iget-object v1, p0, Lby1;->d:Lny1;
+
+    .line 32
+    .line 33
+    const/4 v2, 0x0
+
+    .line 34
+    if-nez p2, :cond_1
+
+    .line 35
+    .line 36
+    move v0, v2
+
+    .line 37
+    :cond_1
+    iput-boolean v0, p0, Ls12;->f0:Z
+
+    .line 38
+    .line 39
+    const/4 v3, 0x0
+
+    .line 40
+    if-nez v0, :cond_2
+
+    .line 41
+    .line 42
+    iget-object v0, p0, Ls12;->d0:Lni5;
+
+    .line 43
+    .line 44
+    if-eqz v0, :cond_2
+
+    .line 45
+    .line 46
+    iput-object v3, p0, Ls12;->d0:Lni5;
+
+    .line 47
+    .line 48
+    :cond_2
+    if-nez p2, :cond_3
+
+    .line 49
+    .line 50
+    invoke-virtual {v1}, Lny1;->q0()I
+
+    .line 51
+    .line 52
+    .line 53
+    move-result p0
+
+    .line 54
+    iget p2, v1, Ltz;->s:I
+
+    .line 55
+    .line 56
+    iget-object v0, v1, Lny1;->i3:Luz;
+
+    .line 57
+    .line 58
+    iget-object v0, v0, Luz;->b:[I
+
+    .line 59
+    .line 60
+    aget v0, v0, v2
+
+    .line 61
+    .line 62
+    sub-int/2addr v0, p2
+
+    .line 63
+    sub-int/2addr v0, p0
+
+    .line 64
+    add-int/2addr v0, p2
+
+    .line 65
+    invoke-virtual {v1}, Lny1;->N0()I
+
+    .line 66
+    .line 67
+    .line 68
+    move-result p0
+
+    .line 69
+    if-ge v0, p0, :cond_3
+
+    .line 70
+    .line 71
+    invoke-virtual {p1, v2}, Landroidx/recyclerview/widget/RecyclerView;->N(I)Lo69;
+
+    .line 72
+    .line 73
+    .line 74
+    move-result-object p0
+
+    .line 75
+    check-cast p0, Ly49;
+
+    .line 76
+    .line 77
+    if-eqz p0, :cond_3
+
+    .line 78
+    .line 79
+    iget-object p0, p0, Lo69;->a:Landroid/view/View;
+
+    .line 80
+    .line 81
+    invoke-virtual {p0}, Landroid/view/View;->getTop()I
+
+    .line 82
+    .line 83
+    .line 84
+    move-result p2
+
+    .line 85
+    if-lez p2, :cond_3
+
+    .line 86
+    .line 87
+    invoke-virtual {p0}, Landroid/view/View;->getTop()I
+
+    .line 88
+    .line 89
+    .line 90
+    move-result p0
+
+    .line 91
+    invoke-virtual {p1, v2, p0, v3}, Landroidx/recyclerview/widget/RecyclerView;->C0(IILandroid/view/animation/Interpolator;)V
+
+    .line 92
+    .line 93
+    .line 94
+    :cond_3
+    return-void
+
+    .line 95
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final b(Landroidx/recyclerview/widget/RecyclerView;II)V
+    .locals 0
+
+    .line 1
+    iget-byte p1, p0, Lo12;->a:B
+
+    .line 2
+    .line 3
+    packed-switch p1, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+
+    .line 7
+    :pswitch_0
+    iget-object p0, p0, Lo12;->b:Ls12;
+
+    .line 8
+    .line 9
+    invoke-virtual {p0}, Ls12;->x0()V
+
+    .line 10
+    .line 11
+    .line 12
+    iget-object p1, p0, Ls12;->d0:Lni5;
+
+    .line 13
+    .line 14
+    if-eqz p1, :cond_0
+
+    .line 15
+    .line 16
+    iget p1, p0, Ls12;->e0:F
+
+    .line 17
+    .line 18
+    int-to-float p2, p3
+
+    .line 19
+    add-float/2addr p1, p2
+
+    .line 20
+    iput p1, p0, Ls12;->e0:F
 
     .line 21
     .line 22
-    const/4 v2, 0x1
+    :cond_0
+    iget-object p1, p0, Lby1;->d:Lny1;
 
     .line 23
-    invoke-direct {v0, p0, v1, v2}, Lo12;-><init>(Lw12;Lkg5;B)V
-
     .line 24
+    invoke-virtual {p1, p0, p3}, Lny1;->q1(Lby1;I)V
+
     .line 25
     .line 26
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
-
     .line 27
-    .line 28
-    .line 29
     return-void
 
-    .line 30
+    .line 28
     nop
 
-    .line 31
+    .line 29
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

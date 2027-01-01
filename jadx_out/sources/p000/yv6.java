@@ -1,25 +1,62 @@
 package p000;
 
-import java.io.IOException;
+import android.text.TextUtils;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public interface yv6 {
-    /* renamed from: O */
-    void mo6999O(int i, uv6 uv6Var, o66 o66Var, gp6 gp6Var, int i2);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class yv6 implements fw6 {
+
+    /* renamed from: a */
+    public final /* synthetic */ byte f91224a;
+
+    /* renamed from: b */
+    public final /* synthetic */ gw6 f91225b;
 
     /* renamed from: c */
-    void mo7001c(int i, uv6 uv6Var, gp6 gp6Var);
+    public final /* synthetic */ Object f91226c;
 
-    /* renamed from: k */
-    void mo7002k(int i, uv6 uv6Var, gp6 gp6Var);
+    public /* synthetic */ yv6(gw6 gw6Var, Object obj, byte b) {
+        this.f91224a = b;
+        this.f91225b = gw6Var;
+        this.f91226c = obj;
+    }
 
-    /* renamed from: s */
-    void mo7003s(int i, uv6 uv6Var, o66 o66Var, gp6 gp6Var);
-
-    /* renamed from: u */
-    void mo7004u(int i, uv6 uv6Var, o66 o66Var, gp6 gp6Var);
-
-    /* renamed from: w */
-    void mo7005w(int i, uv6 uv6Var, o66 o66Var, gp6 gp6Var, IOException iOException, boolean z);
+    @Override // p000.fw6
+    /* renamed from: a */
+    public final void mo1709a(ou6 ou6Var) {
+        byte b = this.f91224a;
+        Object obj = this.f91226c;
+        gw6 gw6Var = this.f91225b;
+        switch (b) {
+            case 0:
+                pv6 pv6Var = gw6Var.f24157j;
+                pv6Var.m24098t();
+                ((pk2) obj).m23057e(pv6Var.f61172t);
+                break;
+            default:
+                String str = ((gq6) obj).f23485a;
+                if (TextUtils.isEmpty(str)) {
+                    y0g.m32563g("MediaSessionLegacyStub", "onRemoveQueueItem(): Media ID shouldn't be null");
+                    break;
+                } else {
+                    pv6 pv6Var2 = gw6Var.f24157j;
+                    pv6Var2.m24098t();
+                    cg8 cg8Var = pv6Var2.f61172t;
+                    if (cg8Var.mo3654m0(17)) {
+                        ube mo3678y0 = cg8Var.mo3678y0();
+                        tbe tbeVar = new tbe();
+                        for (int i = 0; i < mo3678y0.mo970o(); i++) {
+                            if (TextUtils.equals(mo3678y0.mo146m(i, tbeVar, 0L).f71859b.f90663a, str)) {
+                                cg8Var.mo3609O(i);
+                                break;
+                            }
+                        }
+                        break;
+                    } else {
+                        y0g.m32563g("MediaSessionLegacyStub", "Can't remove item by ID without COMMAND_GET_TIMELINE being available");
+                        break;
+                    }
+                }
+        }
+    }
 }

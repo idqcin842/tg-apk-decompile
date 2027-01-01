@@ -1,39 +1,63 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class qc6 implements Runnable {
+import android.os.Build;
+import android.text.TextUtils;
+import android.util.Log;
+import java.util.Locale;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class qc6 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f59488a;
+    public final String f62584a;
 
     /* renamed from: b */
-    public final /* synthetic */ xc6 f59489b;
+    public final boolean f62585b;
 
     /* renamed from: c */
-    public final /* synthetic */ int f59490c;
+    public final String f62586c;
 
-    public /* synthetic */ qc6(xc6 xc6Var, int i, byte b) {
-        this.f59488a = b;
-        this.f59489b = xc6Var;
-        this.f59490c = i;
+    public qc6(String str, String str2) {
+        chh.m3696g(str, "The log tag cannot be null or empty.");
+        this.f62584a = str;
+        this.f62585b = str.length() <= 23;
+        this.f62586c = TextUtils.isEmpty(str2) ? null : fk6.m7175o("[", str2, "] ");
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f59488a;
-        int i = this.f59490c;
-        xc6 xc6Var = this.f59489b;
-        switch (b) {
-            case 0:
-                AbstractC1097nl.m16739e3(new qc6(xc6Var, i, (byte) 1));
-                break;
-            case 1:
-                xc6Var.m30459z(i);
-                break;
-            default:
-                xc6Var.f83404f.f36845f[i].m31596E(1.0f);
-                break;
+    /* renamed from: a */
+    public final void m24655a(Exception exc, String str, Object... objArr) {
+        if (Build.TYPE.equals("user") || !this.f62585b) {
+            return;
         }
+        String str2 = this.f62584a;
+        if (Log.isLoggable(str2, 3)) {
+            Log.d(str2, m24658d(str, objArr), exc);
+        }
+    }
+
+    /* renamed from: b */
+    public final void m24656b(String str, Object... objArr) {
+        if (Build.TYPE.equals("user") || !this.f62585b) {
+            return;
+        }
+        String str2 = this.f62584a;
+        if (Log.isLoggable(str2, 3)) {
+            Log.d(str2, m24658d(str, objArr));
+        }
+    }
+
+    /* renamed from: c */
+    public final void m24657c(Object... objArr) {
+        Log.e(this.f62584a, m24658d("Bundle is null", objArr));
+    }
+
+    /* renamed from: d */
+    public final String m24658d(String str, Object... objArr) {
+        if (objArr.length != 0) {
+            str = String.format(Locale.ROOT, str, objArr);
+        }
+        String str2 = this.f62586c;
+        return !TextUtils.isEmpty(str2) ? String.valueOf(str2).concat(str) : str;
     }
 }

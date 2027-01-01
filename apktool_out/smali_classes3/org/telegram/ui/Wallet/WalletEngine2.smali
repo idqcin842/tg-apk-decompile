@@ -1,6 +1,6 @@
 .class public Lorg/telegram/ui/Wallet/WalletEngine2;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/AutoCloseable;
@@ -76,15 +76,15 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lw30;
+    new-instance v0, Lw40;
 
     .line 5
     .line 6
-    const/16 v1, 0xa
+    const/16 v1, 0x9
 
     .line 7
     .line 8
-    invoke-direct {v0, v1}, Lw30;-><init>(B)V
+    invoke-direct {v0, v1}, Lw40;-><init>(B)V
 
     .line 9
     .line 10
@@ -212,11 +212,11 @@
     return-void
 .end method
 
-.method public static synthetic A(Ls8c;)V
+.method public static synthetic A(Lmwe;Ljava/lang/String;Ljava/lang/String;)V
     .locals 0
 
     .line 1
-    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareRotateKey$36(Ls8c;)V
+    invoke-static {p0, p1, p2}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$decryptTransactionComment$47(Lmwe;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 2
     .line 3
@@ -224,11 +224,11 @@
     return-void
 .end method
 
-.method public static synthetic B(Lq8c;)V
+.method public static synthetic B(Lorg/telegram/ui/Wallet/WalletEngine2;Lmwe;Ld1e;Ljava/lang/String;)V
     .locals 0
 
     .line 1
-    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareSend$51(Lq8c;)V
+    invoke-direct {p0, p1, p2, p3}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareSendNFT$28(Lmwe;Ld1e;Ljava/lang/String;)V
 
     .line 2
     .line 3
@@ -236,11 +236,11 @@
     return-void
 .end method
 
-.method public static synthetic C(Lorg/telegram/ui/Wallet/WalletEngine2;Lo8c;)V
+.method public static synthetic C(Ltwe;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$emulateRotateKey$33(Lo8c;)V
+    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$previewSignMessage$12(Ltwe;)V
 
     .line 2
     .line 3
@@ -248,7 +248,43 @@
     return-void
 .end method
 
-.method public static synthetic D(Ljava/util/concurrent/atomic/AtomicBoolean;Ljava/util/concurrent/FutureTask;)V
+.method public static synthetic D(Lqwe;)V
+    .locals 0
+
+    .line 1
+    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareRotateKey$36(Lqwe;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static synthetic E(Lowe;)V
+    .locals 0
+
+    .line 1
+    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareSend$51(Lowe;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static synthetic F(Lorg/telegram/ui/Wallet/WalletEngine2;Lmwe;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$emulateRotateKey$33(Lmwe;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static synthetic G(Ljava/util/concurrent/atomic/AtomicBoolean;Ljava/util/concurrent/FutureTask;)V
     .locals 0
 
     .line 1
@@ -260,11 +296,11 @@
     return-void
 .end method
 
-.method public static synthetic E(Lorg/telegram/ui/Wallet/WalletEngine2;Lv8c;Ljava/lang/String;)V
+.method public static synthetic H(Lorg/telegram/ui/Wallet/WalletEngine2;Lowe;Ld1e;Ljava/lang/String;Ljava/lang/String;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p2, p1}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$getTransactionByHash$42(Ljava/lang/String;Lv8c;)V
+    invoke-direct {p0, p1, p2, p3, p4}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareSend$52(Lowe;Ld1e;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 2
     .line 3
@@ -272,11 +308,11 @@
     return-void
 .end method
 
-.method public static synthetic F(Lo8c;)V
+.method public static synthetic I(Lorg/telegram/ui/Wallet/WalletEngine2;Ltwe;Ljava/lang/String;)V
     .locals 0
 
     .line 1
-    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$decryptTransactionComment$49(Lo8c;)V
+    invoke-direct {p0, p2, p1}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$getTransactionByHash$42(Ljava/lang/String;Ltwe;)V
 
     .line 2
     .line 3
@@ -284,11 +320,11 @@
     return-void
 .end method
 
-.method public static synthetic G(Lo8c;)V
+.method public static synthetic J(Lmwe;)V
     .locals 0
 
     .line 1
-    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$emulateRotateKey$34(Lo8c;)V
+    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$decryptTransactionComment$49(Lmwe;)V
 
     .line 2
     .line 3
@@ -296,11 +332,11 @@
     return-void
 .end method
 
-.method public static synthetic H(Lo8c;)V
+.method public static synthetic K(Lmwe;)V
     .locals 0
 
     .line 1
-    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$decryptTransactionComment$45(Lo8c;)V
+    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$emulateRotateKey$34(Lmwe;)V
 
     .line 2
     .line 3
@@ -308,11 +344,11 @@
     return-void
 .end method
 
-.method public static synthetic I(Lo8c;)V
+.method public static synthetic L(Lmwe;)V
     .locals 0
 
     .line 1
-    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$decryptTransactionComment$44(Lo8c;)V
+    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$decryptTransactionComment$45(Lmwe;)V
 
     .line 2
     .line 3
@@ -320,11 +356,11 @@
     return-void
 .end method
 
-.method public static synthetic J(Lorg/telegram/ui/Wallet/WalletEngine2;[BLl15;Ljava/lang/String;Lo8c;)V
+.method public static synthetic M(Lmwe;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2, p3, p4}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareTonConnectTransfer$5([BLl15;Ljava/lang/String;Lo8c;)V
+    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$decryptTransactionComment$44(Lmwe;)V
 
     .line 2
     .line 3
@@ -332,11 +368,11 @@
     return-void
 .end method
 
-.method public static synthetic K(Lorg/telegram/ui/Wallet/WalletEngine2;[BLjava/lang/String;Ls8c;)V
+.method public static synthetic N(Lorg/telegram/ui/Wallet/WalletEngine2;[BLy45;Ljava/lang/String;Lmwe;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2, p3}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareRotateKey$38([BLjava/lang/String;Ls8c;)V
+    invoke-direct {p0, p1, p2, p3, p4}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareTonConnectTransfer$5([BLy45;Ljava/lang/String;Lmwe;)V
 
     .line 2
     .line 3
@@ -344,11 +380,11 @@
     return-void
 .end method
 
-.method public static synthetic L(Lorg/telegram/ui/Wallet/WalletEngine2;[BLl15;Ljava/lang/String;Lo8c;)V
+.method public static synthetic O(Lorg/telegram/ui/Wallet/WalletEngine2;[BLjava/lang/String;Lqwe;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2, p3, p4}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$signMessage$14([BLl15;Ljava/lang/String;Lo8c;)V
+    invoke-direct {p0, p1, p2, p3}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareRotateKey$38([BLjava/lang/String;Lqwe;)V
 
     .line 2
     .line 3
@@ -356,11 +392,11 @@
     return-void
 .end method
 
-.method public static synthetic M(Lorg/telegram/ui/Wallet/WalletEngine2;Lv8c;Ljava/lang/String;)V
+.method public static synthetic P(Lorg/telegram/ui/Wallet/WalletEngine2;[BLy45;Ljava/lang/String;Lmwe;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$previewSignMessage$10(Lv8c;Ljava/lang/String;)V
+    invoke-direct {p0, p1, p2, p3, p4}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$signMessage$14([BLy45;Ljava/lang/String;Lmwe;)V
 
     .line 2
     .line 3
@@ -368,11 +404,11 @@
     return-void
 .end method
 
-.method public static synthetic N(Lorg/telegram/ui/Wallet/WalletEngine2;Ll15;Lo8c;)V
+.method public static synthetic Q(Lorg/telegram/ui/Wallet/WalletEngine2;Ltwe;Ljava/lang/String;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$previewTonConnect$2(Ll15;Lo8c;)V
+    invoke-direct {p0, p1, p2}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$previewSignMessage$10(Ltwe;Ljava/lang/String;)V
 
     .line 2
     .line 3
@@ -380,11 +416,11 @@
     return-void
 .end method
 
-.method public static synthetic O(Lorg/telegram/ui/Wallet/WalletEngine2;Lo8c;Ljava/lang/String;Ljava/lang/String;)V
+.method public static synthetic R(Lorg/telegram/ui/Wallet/WalletEngine2;Ly45;Lmwe;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2, p3}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$signMessage$13(Lo8c;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p0, p1, p2}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$previewTonConnect$2(Ly45;Lmwe;)V
 
     .line 2
     .line 3
@@ -392,11 +428,11 @@
     return-void
 .end method
 
-.method public static synthetic P(Lorg/telegram/ui/Wallet/WalletEngine2;Lo8c;)V
+.method public static synthetic S(Lorg/telegram/ui/Wallet/WalletEngine2;Lmwe;Ljava/lang/String;Ljava/lang/String;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareSendNFT$27(Lo8c;)V
+    invoke-direct {p0, p1, p2, p3}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$signMessage$13(Lmwe;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 2
     .line 3
@@ -404,11 +440,11 @@
     return-void
 .end method
 
-.method public static synthetic Q(Lorg/telegram/ui/Wallet/WalletEngine2;Lo8c;Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;Ljava/lang/String;)V
+.method public static synthetic T(Lorg/telegram/ui/Wallet/WalletEngine2;Lmwe;Ld1e;Ljava/lang/String;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2, p3}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareTonConnectTransferPair$7(Lo8c;Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;Ljava/lang/String;)V
+    invoke-direct {p0, p1, p2, p3}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareTonConnectTransferPair$7(Lmwe;Ld1e;Ljava/lang/String;)V
 
     .line 2
     .line 3
@@ -416,7 +452,31 @@
     return-void
 .end method
 
-.method public static synthetic R(Ljava/util/concurrent/atomic/AtomicBoolean;Ljava/util/concurrent/FutureTask;)V
+.method public static synthetic U(Lorg/telegram/ui/Wallet/WalletEngine2;Lmwe;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareSendNFT$27(Lmwe;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static synthetic V(Lorg/telegram/ui/Wallet/WalletEngine2;Lmwe;Ld1e;Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1, p2, p3}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareTonConnectTransfer$4(Lmwe;Ld1e;Ljava/lang/String;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static synthetic W(Ljava/util/concurrent/atomic/AtomicBoolean;Ljava/util/concurrent/FutureTask;)V
     .locals 0
 
     .line 1
@@ -428,11 +488,11 @@
     return-void
 .end method
 
-.method public static synthetic S(Lorg/telegram/ui/Wallet/WalletEngine2;Ljava/util/concurrent/atomic/AtomicBoolean;Lo8c;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Ljava/lang/String;)V
+.method public static synthetic X(Lorg/telegram/ui/Wallet/WalletEngine2;Ljava/util/concurrent/atomic/AtomicBoolean;Lmwe;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Ljava/lang/String;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2, p3, p4}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$emulateSendNFT$22(Ljava/util/concurrent/atomic/AtomicBoolean;Lo8c;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Ljava/lang/String;)V
+    invoke-direct {p0, p1, p2, p3, p4}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$emulateSendNFT$22(Ljava/util/concurrent/atomic/AtomicBoolean;Lmwe;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Ljava/lang/String;)V
 
     .line 2
     .line 3
@@ -440,11 +500,11 @@
     return-void
 .end method
 
-.method public static synthetic T(Lq8c;)V
+.method public static synthetic Y(Lowe;)V
     .locals 0
 
     .line 1
-    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareSend$54(Lq8c;)V
+    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareSend$54(Lowe;)V
 
     .line 2
     .line 3
@@ -452,11 +512,11 @@
     return-void
 .end method
 
-.method public static synthetic U(Ljava/util/concurrent/atomic/AtomicBoolean;Lo8c;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Ljava/lang/String;)V
+.method public static synthetic Z(Ljava/util/concurrent/atomic/AtomicBoolean;Lmwe;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Ljava/lang/String;)V
     .locals 0
 
     .line 1
-    invoke-static {p0, p1, p2, p3}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$emulateSend$18(Ljava/util/concurrent/atomic/AtomicBoolean;Lo8c;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Ljava/lang/String;)V
+    invoke-static {p0, p1, p2, p3}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$emulateSend$18(Ljava/util/concurrent/atomic/AtomicBoolean;Lmwe;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Ljava/lang/String;)V
 
     .line 2
     .line 3
@@ -464,11 +524,11 @@
     return-void
 .end method
 
-.method public static synthetic V(Lo8c;)V
+.method public static synthetic a(Lmwe;)V
     .locals 0
 
     .line 1
-    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$signMessage$15(Lo8c;)V
+    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$decryptTransactionComment$46(Lmwe;)V
 
     .line 2
     .line 3
@@ -476,7 +536,31 @@
     return-void
 .end method
 
-.method public static synthetic W(Lorg/telegram/ui/Wallet/WalletEngine2;Lorg/telegram/ui/Wallet/WalletEngine2$RotationCallbacks;[BLjava/lang/String;)V
+.method public static synthetic a0(Lmwe;)V
+    .locals 0
+
+    .line 1
+    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$signMessage$15(Lmwe;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static synthetic b(Lmwe;Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    invoke-static {p0, p1}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareTonConnectTransfer$6(Lmwe;Ljava/lang/String;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static synthetic b0(Lorg/telegram/ui/Wallet/WalletEngine2;Lorg/telegram/ui/Wallet/WalletEngine2$RotationCallbacks;[BLjava/lang/String;)V
     .locals 0
 
     .line 1
@@ -488,7 +572,7 @@
     return-void
 .end method
 
-.method public static synthetic X(Lorg/telegram/ui/Wallet/WalletEngine2;)V
+.method public static synthetic c0(Lorg/telegram/ui/Wallet/WalletEngine2;)V
     .locals 0
 
     .line 1
@@ -500,110 +584,14 @@
     return-void
 .end method
 
-.method public static synthetic Y(Lorg/telegram/ui/Wallet/WalletEngine2;Lo8c;Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;Ljava/lang/String;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0, p1, p2, p3}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareSendNFT$28(Lo8c;Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;Ljava/lang/String;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static synthetic Z(Ljava/util/concurrent/atomic/AtomicBoolean;Lo8c;)V
-    .locals 0
-
-    .line 1
-    invoke-static {p0, p1}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$emulateSend$20(Ljava/util/concurrent/atomic/AtomicBoolean;Lo8c;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static synthetic a(Lo8c;)V
-    .locals 0
-
-    .line 1
-    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$decryptTransactionComment$46(Lo8c;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static synthetic a0(Lorg/telegram/ui/Wallet/WalletEngine2;Lo8c;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Ljava/lang/String;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0, p1, p2, p3}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$previewTonConnect$1(Lo8c;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Ljava/lang/String;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static synthetic b(Lo8c;Ljava/lang/String;)V
-    .locals 0
-
-    .line 1
-    invoke-static {p0, p1}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareTonConnectTransfer$6(Lo8c;Ljava/lang/String;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static synthetic b0(Lorg/telegram/ui/Wallet/WalletEngine2;[BLjava/lang/String;J[B[BLjava/lang/String;Lq8c;)V
-    .locals 0
-
-    .line 1
-    invoke-direct/range {p0 .. p8}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareSend$53([BLjava/lang/String;J[B[BLjava/lang/String;Lq8c;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static synthetic c(Ls8c;)V
-    .locals 0
-
-    .line 1
-    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareRotateKey$35(Ls8c;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static synthetic c0(Lv8c;)V
-    .locals 0
-
-    .line 1
-    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$getTransactionByHash$40(Lv8c;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static createImportProof(Lgz4;Ljava/lang/String;Ljava/lang/String;I)Lorg/telegram/ui/Wallet/WalletEngine2$ImportedWalletProof;
+.method public static createImportProof(Lx25;Ljava/lang/String;Ljava/lang/String;I)Lorg/telegram/ui/Wallet/WalletEngine2$ImportedWalletProof;
     .locals 1
 
     .line 1
     const/4 v0, 0x1
 
     .line 2
-    invoke-static {p0, p1, p2, p3, v0}, Lorg/telegram/ui/Wallet/WalletEngine2;->createProof(Lgz4;Ljava/lang/String;Ljava/lang/String;IZ)Lorg/telegram/ui/Wallet/WalletEngine2$ImportedWalletProof;
+    invoke-static {p0, p1, p2, p3, v0}, Lorg/telegram/ui/Wallet/WalletEngine2;->createProof(Lx25;Ljava/lang/String;Ljava/lang/String;IZ)Lorg/telegram/ui/Wallet/WalletEngine2$ImportedWalletProof;
 
     .line 3
     .line 4
@@ -614,14 +602,14 @@
     return-object p0
 .end method
 
-.method public static createOwnershipProof(Lgz4;Ljava/lang/String;Ljava/lang/String;I)Lorg/telegram/ui/Wallet/WalletEngine2$ImportedWalletProof;
+.method public static createOwnershipProof(Lx25;Ljava/lang/String;Ljava/lang/String;I)Lorg/telegram/ui/Wallet/WalletEngine2$ImportedWalletProof;
     .locals 1
 
     .line 1
     const/4 v0, 0x0
 
     .line 2
-    invoke-static {p0, p1, p2, p3, v0}, Lorg/telegram/ui/Wallet/WalletEngine2;->createProof(Lgz4;Ljava/lang/String;Ljava/lang/String;IZ)Lorg/telegram/ui/Wallet/WalletEngine2$ImportedWalletProof;
+    invoke-static {p0, p1, p2, p3, v0}, Lorg/telegram/ui/Wallet/WalletEngine2;->createProof(Lx25;Ljava/lang/String;Ljava/lang/String;IZ)Lorg/telegram/ui/Wallet/WalletEngine2$ImportedWalletProof;
 
     .line 3
     .line 4
@@ -632,7 +620,7 @@
     return-object p0
 .end method
 
-.method private static createProof(Lgz4;Ljava/lang/String;Ljava/lang/String;IZ)Lorg/telegram/ui/Wallet/WalletEngine2$ImportedWalletProof;
+.method private static createProof(Lx25;Ljava/lang/String;Ljava/lang/String;IZ)Lorg/telegram/ui/Wallet/WalletEngine2$ImportedWalletProof;
     .locals 2
 
     .line 1
@@ -643,7 +631,7 @@
 
     .line 3
     .line 4
-    invoke-virtual {p0}, Lgz4;->d()Z
+    invoke-virtual {p0}, Lx25;->e()Z
 
     .line 5
     .line 6
@@ -691,7 +679,7 @@
 
     .line 27
     .line 28
-    invoke-virtual {p0}, Lgz4;->c()[B
+    invoke-virtual {p0}, Lx25;->d()[B
 
     .line 29
     .line 30
@@ -758,7 +746,7 @@
 
     .line 57
     .line 58
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 59
     .line 60
@@ -771,7 +759,7 @@
 
     .line 63
     .line 64
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 65
     .line 66
@@ -824,11 +812,11 @@
     return-object v0
 .end method
 
-.method public static synthetic d(Lorg/telegram/ui/Wallet/WalletEngine2;Lo8c;Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;Ljava/lang/String;)V
+.method public static synthetic d(Lqwe;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2, p3}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareTonConnectTransfer$4(Lo8c;Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;Ljava/lang/String;)V
+    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareRotateKey$35(Lqwe;)V
 
     .line 2
     .line 3
@@ -836,11 +824,11 @@
     return-void
 .end method
 
-.method public static synthetic d0(Lorg/telegram/ui/Wallet/WalletEngine2;Ljava/lang/String;[BLo8c;)V
+.method public static synthetic d0(Ljava/util/concurrent/atomic/AtomicBoolean;Lmwe;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2, p3}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$decryptTransactionComment$48(Ljava/lang/String;[BLo8c;)V
+    invoke-static {p0, p1}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$emulateSend$20(Ljava/util/concurrent/atomic/AtomicBoolean;Lmwe;)V
 
     .line 2
     .line 3
@@ -955,7 +943,7 @@
 
     .line 48
     .line 49
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 50
     .line 51
@@ -968,7 +956,7 @@
 
     .line 54
     .line 55
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 56
     .line 57
@@ -976,7 +964,7 @@
     return-object v0
 .end method
 
-.method public static decryptComment(Lgz4;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+.method public static decryptComment(Lx25;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
     .locals 2
 
     .line 1
@@ -987,7 +975,7 @@
 
     .line 3
     .line 4
-    invoke-virtual {p0}, Lgz4;->d()Z
+    invoke-virtual {p0}, Lx25;->e()Z
 
     .line 5
     .line 6
@@ -1027,7 +1015,7 @@
     move-result-object p2
 
     .line 24
-    invoke-virtual {p0}, Lgz4;->c()[B
+    invoke-virtual {p0}, Lx25;->d()[B
 
     .line 25
     .line 26
@@ -1107,7 +1095,7 @@
 
     .line 60
     .line 61
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 62
     .line 63
@@ -1120,7 +1108,7 @@
 
     .line 66
     .line 67
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 68
     .line 69
@@ -1248,7 +1236,7 @@
 
     .line 55
     .line 56
-    invoke-static {p0}, Lwdb;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
 
     .line 57
     .line 58
@@ -1260,343 +1248,342 @@
     .locals 11
 
     .line 1
-    new-instance v0, Lorg/json/JSONObject;
+    new-instance v0, Ljava/lang/String;
 
     .line 2
     .line 3
-    new-instance v1, Ljava/lang/String;
+    sget-object v1, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
 
     .line 4
     .line 5
-    sget-object v2, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+    invoke-direct {v0, p2, v1}, Ljava/lang/String;-><init>([BLjava/nio/charset/Charset;)V
 
     .line 6
     .line 7
-    invoke-direct {v1, p2, v2}, Ljava/lang/String;-><init>([BLjava/nio/charset/Charset;)V
-
     .line 8
+    invoke-static {v0}, Lijh;->c(Ljava/lang/String;)Lorg/json/JSONObject;
+
     .line 9
     .line 10
-    invoke-direct {v0, v1}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
-
     .line 11
-    .line 12
-    .line 13
-    const-string p2, "transactions"
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, p2}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
-
-    .line 16
-    .line 17
-    .line 18
     move-result-object p2
 
-    .line 19
+    .line 12
+    const-string v0, "transactions"
+
+    .line 13
+    .line 14
+    invoke-virtual {p2, v0}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object p2
+
+    .line 18
     const/4 v0, 0x0
 
-    .line 20
+    .line 19
     if-eqz p2, :cond_9
 
+    .line 20
     .line 21
-    .line 22
     invoke-virtual {p2}, Lorg/json/JSONArray;->length()I
 
+    .line 22
     .line 23
     .line 24
-    .line 25
     move-result v1
 
-    .line 26
+    .line 25
     if-eqz v1, :cond_8
 
+    .line 26
     .line 27
-    .line 28
     const/4 v1, 0x0
 
-    .line 29
+    .line 28
     move-object v5, v0
 
-    .line 30
+    .line 29
     move-object v6, v5
 
-    .line 31
+    .line 30
     move v2, v1
 
-    .line 32
+    .line 31
     move v3, v2
 
-    .line 33
+    .line 32
     move v4, v3
 
-    .line 34
+    .line 33
     :goto_0
     invoke-virtual {p2}, Lorg/json/JSONArray;->length()I
 
+    .line 34
     .line 35
     .line 36
-    .line 37
     move-result v7
 
-    .line 38
+    .line 37
     if-ge v2, v7, :cond_3
 
+    .line 38
     .line 39
-    .line 40
     invoke-virtual {p2, v2}, Lorg/json/JSONArray;->getJSONObject(I)Lorg/json/JSONObject;
 
+    .line 40
     .line 41
     .line 42
-    .line 43
     move-result-object v7
 
-    .line 44
+    .line 43
     const-string v8, "in_msg"
 
+    .line 44
     .line 45
-    .line 46
     invoke-virtual {v7, v8}, Lorg/json/JSONObject;->optJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
 
+    .line 46
     .line 47
     .line 48
-    .line 49
     move-result-object v8
 
-    .line 50
+    .line 49
     invoke-static {v8}, Lorg/telegram/ui/Wallet/WalletEngine2;->isEncryptedComment(Lorg/json/JSONObject;)Z
 
+    .line 50
     .line 51
     .line 52
-    .line 53
     move-result v9
 
-    .line 54
+    .line 53
     if-eqz v9, :cond_0
 
+    .line 54
     .line 55
-    .line 56
     add-int/lit8 v3, v3, 0x1
 
+    .line 56
     .line 57
-    .line 58
     :try_start_0
     invoke-direct {p0, p1, v8}, Lorg/telegram/ui/Wallet/WalletEngine2;->decryptMessageComment([BLorg/json/JSONObject;)Ljava/lang/String;
 
+    .line 58
     .line 59
     .line 60
-    .line 61
     move-result-object v6
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 62
+    .line 61
     add-int/lit8 v4, v4, 0x1
 
+    .line 62
     .line 63
-    .line 64
     goto :goto_1
 
-    .line 65
+    .line 64
     :catch_0
     move-exception v5
 
-    .line 66
+    .line 65
     :cond_0
     :goto_1
     const-string v8, "out_msgs"
 
+    .line 66
     .line 67
-    .line 68
     invoke-virtual {v7, v8}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
 
+    .line 68
     .line 69
     .line 70
-    .line 71
     move-result-object v7
 
-    .line 72
+    .line 71
     if-eqz v7, :cond_2
 
+    .line 72
     .line 73
-    .line 74
     move v8, v1
 
-    .line 75
+    .line 74
     :goto_2
     invoke-virtual {v7}, Lorg/json/JSONArray;->length()I
 
+    .line 75
     .line 76
     .line 77
-    .line 78
     move-result v9
 
-    .line 79
+    .line 78
     if-ge v8, v9, :cond_2
 
+    .line 79
     .line 80
-    .line 81
     invoke-virtual {v7, v8}, Lorg/json/JSONArray;->getJSONObject(I)Lorg/json/JSONObject;
 
+    .line 81
     .line 82
     .line 83
-    .line 84
     move-result-object v9
 
-    .line 85
+    .line 84
     invoke-static {v9}, Lorg/telegram/ui/Wallet/WalletEngine2;->isEncryptedComment(Lorg/json/JSONObject;)Z
 
+    .line 85
     .line 86
     .line 87
-    .line 88
     move-result v10
 
-    .line 89
+    .line 88
     if-eqz v10, :cond_1
 
+    .line 89
     .line 90
-    .line 91
     add-int/lit8 v3, v3, 0x1
 
+    .line 91
     .line 92
-    .line 93
     :try_start_1
     invoke-direct {p0, p1, v9}, Lorg/telegram/ui/Wallet/WalletEngine2;->decryptMessageComment([BLorg/json/JSONObject;)Ljava/lang/String;
 
+    .line 93
     .line 94
     .line 95
-    .line 96
     move-result-object v6
     :try_end_1
     .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_1
 
-    .line 97
+    .line 96
     add-int/lit8 v4, v4, 0x1
 
+    .line 97
     .line 98
-    .line 99
     goto :goto_3
 
-    .line 100
+    .line 99
     :catch_1
     move-exception v5
 
-    .line 101
+    .line 100
     :cond_1
     :goto_3
     add-int/lit8 v8, v8, 0x1
 
+    .line 101
     .line 102
-    .line 103
     goto :goto_2
 
-    .line 104
+    .line 103
     :cond_2
     add-int/lit8 v2, v2, 0x1
 
+    .line 104
     .line 105
-    .line 106
     goto :goto_0
 
-    .line 107
+    .line 106
     :cond_3
     if-eqz v3, :cond_7
 
+    .line 107
     .line 108
-    .line 109
     if-nez v4, :cond_5
 
+    .line 109
     .line 110
-    .line 111
     if-nez v5, :cond_4
 
+    .line 111
     .line 112
-    .line 113
     new-instance v5, Ljava/lang/IllegalStateException;
 
+    .line 113
     .line 114
-    .line 115
     const-string p0, "Transaction comment could not be decrypted"
 
+    .line 115
     .line 116
-    .line 117
     invoke-direct {v5, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
+    .line 117
     .line 118
     .line 119
-    .line 120
     :cond_4
     throw v5
 
-    .line 121
+    .line 120
     :cond_5
     const/4 p0, 0x1
 
-    .line 122
+    .line 121
     if-ne v4, p0, :cond_6
 
+    .line 122
     .line 123
-    .line 124
     return-object v6
 
-    .line 125
+    .line 124
     :cond_6
     const-string p0, "Transaction contains multiple decryptable comments"
 
+    .line 125
     .line 126
-    .line 127
-    invoke-static {p0}, Lwdb;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
 
+    .line 127
     .line 128
     .line 129
-    .line 130
     return-object v0
 
-    .line 131
+    .line 130
     :cond_7
     const-string p0, "Transaction has no encrypted comment"
 
+    .line 131
     .line 132
-    .line 133
-    invoke-static {p0}, Lwdb;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
 
+    .line 133
     .line 134
     .line 135
-    .line 136
     return-object v0
 
-    .line 137
+    .line 136
     :cond_8
     const-string p0, "Transaction not found"
 
+    .line 137
     .line 138
-    .line 139
-    invoke-static {p0}, Lwdb;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
 
+    .line 139
     .line 140
     .line 141
-    .line 142
     return-object v0
 
-    .line 143
+    .line 142
     :cond_9
     const-string p0, "Toncenter returned an invalid transaction response"
 
+    .line 143
     .line 144
-    .line 145
-    invoke-static {p0}, Lwdb;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
 
+    .line 145
     .line 146
     .line 147
-    .line 148
     return-object v0
 .end method
 
-.method public static synthetic e(Lorg/telegram/ui/Wallet/WalletEngine2;Lq8c;Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;Ljava/lang/String;Ljava/lang/String;)V
+.method public static synthetic e(Lorg/telegram/ui/Wallet/WalletEngine2;Lmwe;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2, p3, p4}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareSend$52(Lq8c;Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$balance$17(Lmwe;)V
 
     .line 2
     .line 3
@@ -1604,11 +1591,11 @@
     return-void
 .end method
 
-.method public static synthetic e0(Lorg/telegram/ui/Wallet/WalletEngine2;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;[BLo8c;)V
+.method public static synthetic e0(Lorg/telegram/ui/Wallet/WalletEngine2;Lmwe;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Ljava/lang/String;)V
     .locals 0
 
     .line 1
-    invoke-direct/range {p0 .. p5}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareSendNFT$29(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;[BLo8c;)V
+    invoke-direct {p0, p1, p2, p3}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$previewTonConnect$1(Lmwe;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Ljava/lang/String;)V
 
     .line 2
     .line 3
@@ -1634,7 +1621,7 @@
     const/4 v3, 0x1
 
     .line 7
-    invoke-static {v0, v1, v2, v3}, Lbi8;->f(IIII)I
+    invoke-static {v0, v1, v2, v3}, Ltj8;->g(IIII)I
 
     .line 8
     .line 9
@@ -2337,7 +2324,7 @@
 
     .line 170
     .line 171
-    invoke-static {v0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {v0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 172
     .line 173
@@ -2358,7 +2345,7 @@
 
     .line 179
     .line 180
-    invoke-static {v0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {v0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 181
     .line 182
@@ -2443,7 +2430,7 @@
 
     .line 219
     .line 220
-    invoke-static {v0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {v0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 221
     .line 222
@@ -2528,7 +2515,7 @@
 
     .line 260
     .line 261
-    invoke-static {v0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {v0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 262
     .line 263
@@ -2541,7 +2528,7 @@
 
     .line 266
     .line 267
-    invoke-static {v0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {v0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 268
     .line 269
@@ -2558,7 +2545,7 @@
 
     .line 274
     .line 275
-    invoke-static {v0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {v0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 276
     .line 277
@@ -2575,7 +2562,7 @@
 
     .line 282
     .line 283
-    invoke-static {v0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {v0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 284
     .line 285
@@ -2592,7 +2579,7 @@
 
     .line 290
     .line 291
-    invoke-static {v0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {v0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 292
     .line 293
@@ -2609,7 +2596,7 @@
 
     .line 298
     .line 299
-    invoke-static {v0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {v0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 300
     .line 301
@@ -2626,7 +2613,7 @@
 
     .line 306
     .line 307
-    invoke-static {v0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {v0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 308
     .line 309
@@ -2643,7 +2630,7 @@
 
     .line 314
     .line 315
-    invoke-static {v0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {v0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 316
     .line 317
@@ -2693,7 +2680,7 @@
     const/4 v2, 0x1
 
     .line 19
-    invoke-static {p0, v0, v1, v2}, Lbi8;->f(IIII)I
+    invoke-static {p0, v0, v1, v2}, Ltj8;->g(IIII)I
 
     .line 20
     .line 21
@@ -2963,7 +2950,7 @@
 
     .line 141
     .line 142
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 143
     .line 144
@@ -3009,11 +2996,11 @@
     return-object p0
 .end method
 
-.method public static synthetic f(Lorg/telegram/ui/Wallet/WalletEngine2;Lo8c;)V
+.method public static synthetic f(Ljava/util/concurrent/atomic/AtomicBoolean;Lmwe;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$balance$17(Lo8c;)V
+    invoke-static {p0, p1}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$emulateSendNFT$24(Ljava/util/concurrent/atomic/AtomicBoolean;Lmwe;)V
 
     .line 2
     .line 3
@@ -3021,26 +3008,23 @@
     return-void
 .end method
 
-.method public static bridge synthetic f0(Ljava/lang/String;)Ljava/lang/String;
+.method public static synthetic f0(Lorg/telegram/ui/Wallet/WalletEngine2;[BLjava/lang/String;J[B[BLjava/lang/String;Lowe;)V
     .locals 0
 
     .line 1
-    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->nativeMessageBodyHash(Ljava/lang/String;)Ljava/lang/String;
+    invoke-direct/range {p0 .. p8}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareSend$53([BLjava/lang/String;J[B[BLjava/lang/String;Lowe;)V
 
     .line 2
     .line 3
     .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
+    return-void
 .end method
 
-.method public static synthetic g(Ljava/util/concurrent/atomic/AtomicBoolean;Lo8c;)V
+.method public static synthetic g0(Ltwe;)V
     .locals 0
 
     .line 1
-    invoke-static {p0, p1}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$emulateSendNFT$24(Ljava/util/concurrent/atomic/AtomicBoolean;Lo8c;)V
+    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$getTransactionByHash$40(Ltwe;)V
 
     .line 2
     .line 3
@@ -3076,11 +3060,11 @@
     return-object v0
 .end method
 
-.method public static synthetic h(Lv8c;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;)V
+.method public static synthetic h0(Lorg/telegram/ui/Wallet/WalletEngine2;Ljava/lang/String;[BLmwe;)V
     .locals 0
 
     .line 1
-    invoke-static {p0, p1}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$getTransactionByHash$41(Lv8c;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;)V
+    invoke-direct {p0, p1, p2, p3}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$decryptTransactionComment$48(Ljava/lang/String;[BLmwe;)V
 
     .line 2
     .line 3
@@ -3088,11 +3072,23 @@
     return-void
 .end method
 
-.method public static synthetic i(Lo8c;Ljava/lang/String;)V
+.method public static synthetic i(Ltwe;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;)V
     .locals 0
 
     .line 1
-    invoke-static {p0, p1}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$previewTonConnect$3(Lo8c;Ljava/lang/String;)V
+    invoke-static {p0, p1}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$getTransactionByHash$41(Ltwe;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static synthetic i0(Lorg/telegram/ui/Wallet/WalletEngine2;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;[BLmwe;)V
+    .locals 0
+
+    .line 1
+    invoke-direct/range {p0 .. p5}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareSendNFT$29(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;[BLmwe;)V
 
     .line 2
     .line 3
@@ -3391,12 +3387,12 @@
     return p0
 .end method
 
-.method public static isTgWalletSecretPhrase(Lgz4;)Z
+.method public static isTgWalletSecretPhrase(Lx25;)Z
     .locals 0
 
     .line 1
     :try_start_0
-    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->secretPhraseToPublicKey(Lgz4;)[B
+    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->secretPhraseToPublicKey(Lx25;)[B
     :try_end_0
     .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -3572,11 +3568,11 @@
     return v1
 .end method
 
-.method public static synthetic j(Lq8c;)V
+.method public static synthetic j(Lmwe;Ljava/lang/String;)V
     .locals 0
 
     .line 1
-    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareSend$50(Lq8c;)V
+    invoke-static {p0, p1}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$previewTonConnect$3(Lmwe;Ljava/lang/String;)V
 
     .line 2
     .line 3
@@ -3584,11 +3580,26 @@
     return-void
 .end method
 
-.method public static synthetic k(Ls8c;)V
+.method public static bridge synthetic j0(Ljava/lang/String;)Ljava/lang/String;
     .locals 0
 
     .line 1
-    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareRotateKey$39(Ls8c;)V
+    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->nativeMessageBodyHash(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static synthetic l(Lowe;)V
+    .locals 0
+
+    .line 1
+    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareSend$50(Lowe;)V
 
     .line 2
     .line 3
@@ -3596,11 +3607,11 @@
     return-void
 .end method
 
-.method public static synthetic l(Lo8c;Ljava/lang/String;)V
+.method private static synthetic lambda$balance$16(Lmwe;Ljava/lang/Long;Ljava/lang/String;)V
     .locals 0
 
     .line 1
-    invoke-static {p0, p1}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareTonConnectTransferPair$9(Lo8c;Ljava/lang/String;)V
+    invoke-interface {p0, p1, p2}, Lmwe;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 2
     .line 3
@@ -3608,19 +3619,7 @@
     return-void
 .end method
 
-.method private static synthetic lambda$balance$16(Lo8c;Ljava/lang/Long;Ljava/lang/String;)V
-    .locals 0
-
-    .line 1
-    invoke-interface {p0, p1, p2}, Lo8c;->a(Ljava/lang/Object;Ljava/lang/Object;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method private synthetic lambda$balance$17(Lo8c;)V
+.method private synthetic lambda$balance$17(Lmwe;)V
     .locals 4
 
     .line 1
@@ -3695,23 +3694,24 @@
 
     .line 30
     :goto_0
-    new-instance v1, Lpoc;
+    new-instance v1, Lk1f;
 
     .line 31
     .line 32
-    const/4 v2, 0x0
+    const/16 v2, 0xd
 
     .line 33
-    invoke-direct {v1, p1, v0, p0, v2}, Lpoc;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
-
     .line 34
+    invoke-direct {v1, p1, v0, p0, v2}, Lk1f;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+
     .line 35
     .line 36
-    invoke-static {v1}, Lnl;->e3(Ljava/lang/Runnable;)V
-
     .line 37
+    invoke-static {v1}, Lgm;->h3(Ljava/lang/Runnable;)V
+
     .line 38
     .line 39
+    .line 40
     return-void
 .end method
 
@@ -3788,7 +3788,7 @@
     throw v2
 .end method
 
-.method private static synthetic lambda$decryptTransactionComment$44(Lo8c;)V
+.method private static synthetic lambda$decryptTransactionComment$44(Lmwe;)V
     .locals 2
 
     .line 1
@@ -3799,7 +3799,7 @@
 
     .line 3
     .line 4
-    invoke-interface {p0, v0, v1}, Lo8c;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p0, v0, v1}, Lmwe;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 5
     .line 6
@@ -3807,7 +3807,7 @@
     return-void
 .end method
 
-.method private static synthetic lambda$decryptTransactionComment$45(Lo8c;)V
+.method private static synthetic lambda$decryptTransactionComment$45(Lmwe;)V
     .locals 2
 
     .line 1
@@ -3818,7 +3818,7 @@
 
     .line 3
     .line 4
-    invoke-interface {p0, v0, v1}, Lo8c;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p0, v0, v1}, Lmwe;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 5
     .line 6
@@ -3826,7 +3826,7 @@
     return-void
 .end method
 
-.method private static synthetic lambda$decryptTransactionComment$46(Lo8c;)V
+.method private static synthetic lambda$decryptTransactionComment$46(Lmwe;)V
     .locals 2
 
     .line 1
@@ -3837,7 +3837,7 @@
 
     .line 3
     .line 4
-    invoke-interface {p0, v0, v1}, Lo8c;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p0, v0, v1}, Lmwe;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 5
     .line 6
@@ -3845,11 +3845,11 @@
     return-void
 .end method
 
-.method private static synthetic lambda$decryptTransactionComment$47(Lo8c;Ljava/lang/String;Ljava/lang/String;)V
+.method private static synthetic lambda$decryptTransactionComment$47(Lmwe;Ljava/lang/String;Ljava/lang/String;)V
     .locals 0
 
     .line 1
-    invoke-interface {p0, p1, p2}, Lo8c;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p0, p1, p2}, Lmwe;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 2
     .line 3
@@ -3857,7 +3857,7 @@
     return-void
 .end method
 
-.method private synthetic lambda$decryptTransactionComment$48(Ljava/lang/String;[BLo8c;)V
+.method private synthetic lambda$decryptTransactionComment$48(Ljava/lang/String;[BLmwe;)V
     .locals 16
 
     .line 1
@@ -4036,40 +4036,44 @@
     .line 80
     .line 81
     :goto_1
-    new-instance v1, Lpoc;
+    new-instance v1, Lk1f;
 
     .line 82
     .line 83
-    move-object/from16 v2, p3
+    const/16 v2, 0xe
 
     .line 84
     .line 85
-    invoke-direct {v1, v2, v4, v0}, Lpoc;-><init>(Lo8c;Ljava/lang/String;Ljava/lang/String;)V
+    move-object/from16 v3, p3
 
     .line 86
     .line 87
-    .line 88
-    invoke-static {v1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-direct {v1, v3, v4, v0, v2}, Lk1f;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
+    .line 88
     .line 89
     .line 90
+    invoke-static {v1}, Lgm;->h3(Ljava/lang/Runnable;)V
+
     .line 91
+    .line 92
+    .line 93
     return-void
 
-    .line 92
+    .line 94
     :catchall_0
     move-exception v0
 
-    .line 93
+    .line 95
     invoke-static {v1, v3}, Ljava/util/Arrays;->fill([BB)V
 
-    .line 94
-    .line 95
     .line 96
+    .line 97
+    .line 98
     throw v0
 .end method
 
-.method private static synthetic lambda$decryptTransactionComment$49(Lo8c;)V
+.method private static synthetic lambda$decryptTransactionComment$49(Lmwe;)V
     .locals 2
 
     .line 1
@@ -4080,7 +4084,7 @@
 
     .line 3
     .line 4
-    invoke-interface {p0, v0, v1}, Lo8c;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p0, v0, v1}, Lmwe;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 5
     .line 6
@@ -4088,7 +4092,7 @@
     return-void
 .end method
 
-.method private static synthetic lambda$emulateRotateKey$31(Lo8c;)V
+.method private static synthetic lambda$emulateRotateKey$31(Lmwe;)V
     .locals 2
 
     .line 1
@@ -4099,7 +4103,7 @@
 
     .line 3
     .line 4
-    invoke-interface {p0, v0, v1}, Lo8c;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p0, v0, v1}, Lmwe;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 5
     .line 6
@@ -4107,7 +4111,7 @@
     return-void
 .end method
 
-.method private synthetic lambda$emulateRotateKey$32(Lo8c;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Ljava/lang/String;)V
+.method private synthetic lambda$emulateRotateKey$32(Lmwe;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Ljava/lang/String;)V
     .locals 1
 
     .line 1
@@ -4136,7 +4140,7 @@
     .line 11
     .line 12
     :cond_1
-    invoke-interface {p1, p2, p3}, Lo8c;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p1, p2, p3}, Lmwe;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 13
     .line 14
@@ -4144,7 +4148,7 @@
     return-void
 .end method
 
-.method private synthetic lambda$emulateRotateKey$33(Lo8c;)V
+.method private synthetic lambda$emulateRotateKey$33(Lmwe;)V
     .locals 8
 
     .line 1
@@ -4223,7 +4227,7 @@
 
     .line 32
     :goto_0
-    new-instance v2, Lnoc;
+    new-instance v2, Lwdf;
 
     .line 33
     .line 34
@@ -4236,12 +4240,12 @@
     move-object v4, p1
 
     .line 37
-    invoke-direct/range {v2 .. v7}, Lnoc;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;Lo8c;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Ljava/lang/String;B)V
+    invoke-direct/range {v2 .. v7}, Lwdf;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;Lmwe;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Ljava/lang/String;B)V
 
     .line 38
     .line 39
     .line 40
-    invoke-static {v2}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v2}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 41
     .line 42
@@ -4249,7 +4253,7 @@
     return-void
 .end method
 
-.method private static synthetic lambda$emulateRotateKey$34(Lo8c;)V
+.method private static synthetic lambda$emulateRotateKey$34(Lmwe;)V
     .locals 2
 
     .line 1
@@ -4260,7 +4264,7 @@
 
     .line 3
     .line 4
-    invoke-interface {p0, v0, v1}, Lo8c;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p0, v0, v1}, Lmwe;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 5
     .line 6
@@ -4268,7 +4272,7 @@
     return-void
 .end method
 
-.method private static synthetic lambda$emulateSend$18(Ljava/util/concurrent/atomic/AtomicBoolean;Lo8c;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Ljava/lang/String;)V
+.method private static synthetic lambda$emulateSend$18(Ljava/util/concurrent/atomic/AtomicBoolean;Lmwe;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Ljava/lang/String;)V
     .locals 0
 
     .line 1
@@ -4284,7 +4288,7 @@
 
     .line 6
     .line 7
-    invoke-interface {p1, p2, p3}, Lo8c;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p1, p2, p3}, Lmwe;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 8
     .line 9
@@ -4293,7 +4297,7 @@
     return-void
 .end method
 
-.method private synthetic lambda$emulateSend$19(Ljava/util/concurrent/atomic/AtomicBoolean;[B[BLjava/lang/String;JLo8c;)Ljava/lang/Void;
+.method private synthetic lambda$emulateSend$19(Ljava/util/concurrent/atomic/AtomicBoolean;[B[BLjava/lang/String;JLmwe;)Ljava/lang/Void;
     .locals 9
 
     .line 1
@@ -4382,56 +4386,65 @@
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 34
-    move-object p2, v1
+    move-object v5, p0
 
     .line 35
-    goto :goto_2
+    move-object v6, v1
 
     .line 36
+    goto :goto_2
+
+    .line 37
     :catch_0
     move-exception v0
 
-    .line 37
+    .line 38
     move-object p0, v0
 
-    .line 38
+    .line 39
     invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->errorMessage(Ljava/lang/Exception;)Ljava/lang/String;
 
-    .line 39
     .line 40
     .line 41
+    .line 42
     move-result-object p0
 
-    .line 42
-    move-object p2, p0
-
     .line 43
-    move-object p0, v1
+    move-object v6, p0
 
     .line 44
-    :goto_2
-    new-instance p3, Looc;
+    move-object v5, v1
 
     .line 45
-    .line 46
-    move-object/from16 p4, p7
+    :goto_2
+    new-instance v2, Lzaf;
 
+    .line 46
     .line 47
+    const/4 v7, 0x5
+
     .line 48
-    invoke-direct {p3, p1, p4, p0, p2}, Looc;-><init>(Ljava/util/concurrent/atomic/AtomicBoolean;Lo8c;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Ljava/lang/String;)V
+    move-object v3, p1
 
     .line 49
+    move-object/from16 v4, p7
+
     .line 50
     .line 51
-    invoke-static {p3}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-direct/range {v2 .. v7}, Lzaf;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 52
     .line 53
     .line 54
+    invoke-static {v2}, Lgm;->h3(Ljava/lang/Runnable;)V
+
+    .line 55
+    .line 56
+    .line 57
     return-object v1
 .end method
 
-.method private static synthetic lambda$emulateSend$20(Ljava/util/concurrent/atomic/AtomicBoolean;Lo8c;)V
+.method private static synthetic lambda$emulateSend$20(Ljava/util/concurrent/atomic/AtomicBoolean;Lmwe;)V
     .locals 1
 
     .line 1
@@ -4454,7 +4467,7 @@
 
     .line 9
     .line 10
-    invoke-interface {p1, p0, v0}, Lo8c;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p1, p0, v0}, Lmwe;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 11
     .line 12
@@ -4486,7 +4499,7 @@
     return-void
 .end method
 
-.method private synthetic lambda$emulateSendNFT$22(Ljava/util/concurrent/atomic/AtomicBoolean;Lo8c;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Ljava/lang/String;)V
+.method private synthetic lambda$emulateSendNFT$22(Ljava/util/concurrent/atomic/AtomicBoolean;Lmwe;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Ljava/lang/String;)V
     .locals 0
 
     .line 1
@@ -4527,7 +4540,7 @@
     .line 17
     .line 18
     :cond_1
-    invoke-interface {p2, p3, p4}, Lo8c;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p2, p3, p4}, Lmwe;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 19
     .line 20
@@ -4536,8 +4549,8 @@
     return-void
 .end method
 
-.method private synthetic lambda$emulateSendNFT$23(Ljava/util/concurrent/atomic/AtomicBoolean;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lo8c;)Ljava/lang/Void;
-    .locals 18
+.method private synthetic lambda$emulateSendNFT$23(Ljava/util/concurrent/atomic/AtomicBoolean;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lmwe;)Ljava/lang/Void;
+    .locals 17
 
     .line 1
     move-object/from16 v1, p0
@@ -4556,14 +4569,14 @@
     move-result v2
 
     .line 9
-    const/4 v7, 0x0
+    const/4 v6, 0x0
 
     .line 10
     if-eqz v2, :cond_0
 
     .line 11
     .line 12
-    return-object v7
+    return-object v6
 
     .line 13
     :cond_0
@@ -4589,10 +4602,10 @@
     .line 22
     .line 23
     .line 24
-    move-result-object v13
+    move-result-object v12
 
     .line 25
-    iget-wide v8, v1, Lorg/telegram/ui/Wallet/WalletEngine2;->ptr:J
+    iget-wide v7, v1, Lorg/telegram/ui/Wallet/WalletEngine2;->ptr:J
 
     .line 26
     .line 27
@@ -4600,7 +4613,7 @@
 
     .line 28
     .line 29
-    move-object v12, v7
+    move-object v11, v6
 
     .line 30
     goto :goto_0
@@ -4619,29 +4632,29 @@
     move-result-object v2
 
     .line 37
-    move-object v12, v2
+    move-object v11, v2
 
     .line 38
     :goto_0
-    const-wide/32 v14, 0x5f5e100
+    const-wide/32 v13, 0x5f5e100
 
     .line 39
     .line 40
     .line 41
-    const-wide/32 v16, 0x989680
+    const-wide/32 v15, 0x989680
 
     .line 42
     .line 43
     .line 44
-    move-object/from16 v10, p2
+    move-object/from16 v9, p2
 
     .line 45
     .line 46
-    move-object/from16 v11, p3
+    move-object/from16 v10, p3
 
     .line 47
     .line 48
-    invoke-static/range {v8 .. v17}, Lorg/telegram/ui/Wallet/WalletEngine2;->nativeEmulateSendNFT(JLjava/lang/String;Ljava/lang/String;[BLjava/lang/String;JJ)Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;
+    invoke-static/range {v7 .. v16}, Lorg/telegram/ui/Wallet/WalletEngine2;->nativeEmulateSendNFT(JLjava/lang/String;Ljava/lang/String;[BLjava/lang/String;JJ)Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;
 
     .line 49
     .line 50
@@ -4652,15 +4665,15 @@
 
     .line 52
     :try_start_1
-    iput-object v10, v1, Lorg/telegram/ui/Wallet/WalletEngine2;->nftPreviewRecipient:Ljava/lang/String;
+    iput-object v9, v1, Lorg/telegram/ui/Wallet/WalletEngine2;->nftPreviewRecipient:Ljava/lang/String;
 
     .line 53
     .line 54
-    move-object/from16 v11, p3
+    move-object/from16 v10, p3
 
     .line 55
     .line 56
-    iput-object v11, v1, Lorg/telegram/ui/Wallet/WalletEngine2;->nftPreviewAddress:Ljava/lang/String;
+    iput-object v10, v1, Lorg/telegram/ui/Wallet/WalletEngine2;->nftPreviewAddress:Ljava/lang/String;
 
     .line 57
     .line 58
@@ -4668,13 +4681,13 @@
 
     .line 59
     .line 60
-    iput-object v13, v1, Lorg/telegram/ui/Wallet/WalletEngine2;->nftPreviewOperationId:Ljava/lang/String;
+    iput-object v12, v1, Lorg/telegram/ui/Wallet/WalletEngine2;->nftPreviewOperationId:Ljava/lang/String;
     :try_end_1
     .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_0
 
     .line 61
     .line 62
-    move-object v5, v7
+    move-object v5, v6
 
     .line 63
     :goto_1
@@ -4715,7 +4728,7 @@
     move-exception v0
 
     .line 76
-    move-object v2, v7
+    move-object v2, v6
 
     .line 77
     :goto_2
@@ -4734,36 +4747,32 @@
 
     .line 83
     :goto_3
-    new-instance v0, Lvsa;
+    new-instance v0, Lata;
 
     .line 84
     .line 85
-    const/16 v6, 0xa
+    move-object/from16 v2, p1
 
     .line 86
     .line 87
-    move-object/from16 v2, p1
+    move-object/from16 v3, p5
 
     .line 88
     .line 89
-    move-object/from16 v3, p5
+    invoke-direct/range {v0 .. v5}, Lata;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;Ljava/util/concurrent/atomic/AtomicBoolean;Lmwe;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Ljava/lang/String;)V
 
     .line 90
     .line 91
-    invoke-direct/range {v0 .. v6}, Lvsa;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
-
     .line 92
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
+
     .line 93
     .line 94
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
-
     .line 95
-    .line 96
-    .line 97
-    return-object v7
+    return-object v6
 .end method
 
-.method private static synthetic lambda$emulateSendNFT$24(Ljava/util/concurrent/atomic/AtomicBoolean;Lo8c;)V
+.method private static synthetic lambda$emulateSendNFT$24(Ljava/util/concurrent/atomic/AtomicBoolean;Lmwe;)V
     .locals 1
 
     .line 1
@@ -4786,7 +4795,7 @@
 
     .line 9
     .line 10
-    invoke-interface {p1, p0, v0}, Lo8c;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p1, p0, v0}, Lmwe;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 11
     .line 12
@@ -4795,7 +4804,7 @@
     return-void
 .end method
 
-.method private static synthetic lambda$emulateSendNFT$25(Ljava/util/concurrent/atomic/AtomicBoolean;Lo8c;)V
+.method private static synthetic lambda$emulateSendNFT$25(Ljava/util/concurrent/atomic/AtomicBoolean;Lmwe;)V
     .locals 1
 
     .line 1
@@ -4818,7 +4827,7 @@
 
     .line 9
     .line 10
-    invoke-interface {p1, p0, v0}, Lo8c;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p1, p0, v0}, Lmwe;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 11
     .line 12
@@ -4850,14 +4859,14 @@
     return-void
 .end method
 
-.method private static synthetic lambda$getTransactionByHash$40(Lv8c;)V
+.method private static synthetic lambda$getTransactionByHash$40(Ltwe;)V
     .locals 1
 
     .line 1
     const/4 v0, 0x0
 
     .line 2
-    invoke-interface {p0, v0}, Lv8c;->a(Ljava/lang/Object;)V
+    invoke-interface {p0, v0}, Ltwe;->a(Ljava/lang/Object;)V
 
     .line 3
     .line 4
@@ -4865,11 +4874,11 @@
     return-void
 .end method
 
-.method private static synthetic lambda$getTransactionByHash$41(Lv8c;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;)V
+.method private static synthetic lambda$getTransactionByHash$41(Ltwe;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;)V
     .locals 0
 
     .line 1
-    invoke-interface {p0, p1}, Lv8c;->a(Ljava/lang/Object;)V
+    invoke-interface {p0, p1}, Ltwe;->a(Ljava/lang/Object;)V
 
     .line 2
     .line 3
@@ -4877,7 +4886,7 @@
     return-void
 .end method
 
-.method private lambda$getTransactionByHash$42(Ljava/lang/String;Lv8c;)V
+.method private lambda$getTransactionByHash$42(Ljava/lang/String;Ltwe;)V
     .locals 10
 
     .line 1
@@ -4991,7 +5000,7 @@
     move-object p0, v0
 
     .line 53
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 54
     .line 55
@@ -5000,34 +5009,35 @@
 
     .line 57
     :goto_0
-    new-instance p1, Lmnc;
+    new-instance p1, Lr9f;
 
     .line 58
     .line 59
-    const/4 v0, 0x3
+    const/16 v0, 0xd
 
     .line 60
-    invoke-direct {p1, p2, p0, v0}, Lmnc;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
-
     .line 61
+    invoke-direct {p1, p2, p0, v0}, Lr9f;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+
     .line 62
     .line 63
-    invoke-static {p1}, Lnl;->e3(Ljava/lang/Runnable;)V
-
     .line 64
+    invoke-static {p1}, Lgm;->h3(Ljava/lang/Runnable;)V
+
     .line 65
     .line 66
+    .line 67
     return-void
 .end method
 
-.method private static synthetic lambda$getTransactionByHash$43(Lv8c;)V
+.method private static synthetic lambda$getTransactionByHash$43(Ltwe;)V
     .locals 1
 
     .line 1
     const/4 v0, 0x0
 
     .line 2
-    invoke-interface {p0, v0}, Lv8c;->a(Ljava/lang/Object;)V
+    invoke-interface {p0, v0}, Ltwe;->a(Ljava/lang/Object;)V
 
     .line 3
     .line 4
@@ -5055,7 +5065,7 @@
     return-object v0
 .end method
 
-.method private static synthetic lambda$prepareRotateKey$35(Ls8c;)V
+.method private static synthetic lambda$prepareRotateKey$35(Lqwe;)V
     .locals 2
 
     .line 1
@@ -5066,7 +5076,7 @@
 
     .line 3
     .line 4
-    invoke-interface {p0, v0, v0, v0, v1}, Ls8c;->a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p0, v0, v0, v0, v1}, Lqwe;->a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 5
     .line 6
@@ -5074,7 +5084,7 @@
     return-void
 .end method
 
-.method private static synthetic lambda$prepareRotateKey$36(Ls8c;)V
+.method private static synthetic lambda$prepareRotateKey$36(Lqwe;)V
     .locals 2
 
     .line 1
@@ -5085,7 +5095,7 @@
 
     .line 3
     .line 4
-    invoke-interface {p0, v0, v0, v0, v1}, Ls8c;->a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p0, v0, v0, v0, v1}, Lqwe;->a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 5
     .line 6
@@ -5093,7 +5103,7 @@
     return-void
 .end method
 
-.method private synthetic lambda$prepareRotateKey$37(Ls8c;Lorg/telegram/ui/Wallet/WalletEngine2$PreparedRotation;Ljava/lang/String;)V
+.method private synthetic lambda$prepareRotateKey$37(Lqwe;Lorg/telegram/ui/Wallet/WalletEngine2$PreparedRotation;Ljava/lang/String;)V
     .locals 2
 
     .line 1
@@ -5113,7 +5123,7 @@
 
     .line 7
     .line 8
-    invoke-interface {p1, v0, v0, v0, p0}, Ls8c;->a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p1, v0, v0, v0, p0}, Lqwe;->a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 9
     .line 10
@@ -5126,7 +5136,7 @@
 
     .line 13
     .line 14
-    invoke-interface {p1, v0, v0, v0, p3}, Ls8c;->a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p1, v0, v0, v0, p3}, Lqwe;->a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 15
     .line 16
@@ -5135,11 +5145,11 @@
 
     .line 18
     :cond_1
-    iget-object p0, p2, Lorg/telegram/ui/Wallet/WalletEngine2$PreparedRotation;->transfer:Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;
+    iget-object p0, p2, Lorg/telegram/ui/Wallet/WalletEngine2$PreparedRotation;->transfer:Ld1e;
 
     .line 19
     .line 20
-    iget-object p3, p2, Lorg/telegram/ui/Wallet/WalletEngine2$PreparedRotation;->newSecretPhrase:Lgz4;
+    iget-object p3, p2, Lorg/telegram/ui/Wallet/WalletEngine2$PreparedRotation;->newSecretPhrase:Lx25;
 
     .line 21
     .line 22
@@ -5147,7 +5157,7 @@
 
     .line 23
     .line 24
-    invoke-interface {p1, p0, p3, v1, v0}, Ls8c;->a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p1, p0, p3, v1, v0}, Lqwe;->a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -5159,11 +5169,11 @@
 
     .line 28
     .line 29
-    iget-object p0, p2, Lorg/telegram/ui/Wallet/WalletEngine2$PreparedRotation;->newSecretPhrase:Lgz4;
+    iget-object p0, p2, Lorg/telegram/ui/Wallet/WalletEngine2$PreparedRotation;->newSecretPhrase:Lx25;
 
     .line 30
     .line 31
-    invoke-virtual {p0}, Lgz4;->close()V
+    invoke-virtual {p0}, Lx25;->close()V
 
     .line 32
     .line 33
@@ -5180,11 +5190,11 @@
 
     .line 37
     .line 38
-    iget-object p1, p2, Lorg/telegram/ui/Wallet/WalletEngine2$PreparedRotation;->newSecretPhrase:Lgz4;
+    iget-object p1, p2, Lorg/telegram/ui/Wallet/WalletEngine2$PreparedRotation;->newSecretPhrase:Lx25;
 
     .line 39
     .line 40
-    invoke-virtual {p1}, Lgz4;->close()V
+    invoke-virtual {p1}, Lx25;->close()V
 
     .line 41
     .line 42
@@ -5193,7 +5203,7 @@
     throw p0
 .end method
 
-.method private synthetic lambda$prepareRotateKey$38([BLjava/lang/String;Ls8c;)V
+.method private synthetic lambda$prepareRotateKey$38([BLjava/lang/String;Lqwe;)V
     .locals 9
 
     .line 1
@@ -5368,7 +5378,7 @@
     .line 69
     .line 70
     .line 71
-    invoke-static {v3}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v3}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 72
     .line 73
@@ -5391,7 +5401,7 @@
     throw p0
 .end method
 
-.method private static synthetic lambda$prepareRotateKey$39(Ls8c;)V
+.method private static synthetic lambda$prepareRotateKey$39(Lqwe;)V
     .locals 2
 
     .line 1
@@ -5402,7 +5412,7 @@
 
     .line 3
     .line 4
-    invoke-interface {p0, v0, v0, v0, v1}, Ls8c;->a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p0, v0, v0, v0, v1}, Lqwe;->a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 5
     .line 6
@@ -5410,7 +5420,7 @@
     return-void
 .end method
 
-.method private static synthetic lambda$prepareSend$50(Lq8c;)V
+.method private static synthetic lambda$prepareSend$50(Lowe;)V
     .locals 2
 
     .line 1
@@ -5421,7 +5431,7 @@
 
     .line 3
     .line 4
-    invoke-interface {p0, v0, v0, v1}, Lq8c;->a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p0, v0, v0, v1}, Lowe;->a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 5
     .line 6
@@ -5429,7 +5439,7 @@
     return-void
 .end method
 
-.method private static synthetic lambda$prepareSend$51(Lq8c;)V
+.method private static synthetic lambda$prepareSend$51(Lowe;)V
     .locals 2
 
     .line 1
@@ -5440,7 +5450,7 @@
 
     .line 3
     .line 4
-    invoke-interface {p0, v0, v0, v1}, Lq8c;->a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p0, v0, v0, v1}, Lowe;->a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 5
     .line 6
@@ -5448,7 +5458,7 @@
     return-void
 .end method
 
-.method private synthetic lambda$prepareSend$52(Lq8c;Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;Ljava/lang/String;Ljava/lang/String;)V
+.method private synthetic lambda$prepareSend$52(Lowe;Ld1e;Ljava/lang/String;Ljava/lang/String;)V
     .locals 2
 
     .line 1
@@ -5492,7 +5502,7 @@
     .line 17
     .line 18
     :cond_2
-    invoke-interface {p1, p2, p3, p4}, Lq8c;->a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p1, p2, p3, p4}, Lowe;->a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 19
     .line 20
@@ -5500,7 +5510,7 @@
     return-void
 .end method
 
-.method private synthetic lambda$prepareSend$53([BLjava/lang/String;J[B[BLjava/lang/String;Lq8c;)V
+.method private synthetic lambda$prepareSend$53([BLjava/lang/String;J[B[BLjava/lang/String;Lowe;)V
     .locals 13
 
     .line 1
@@ -5626,7 +5636,7 @@
     .line 56
     :goto_0
     :try_start_1
-    iget-object v0, v0, Lorg/telegram/ui/Wallet/WalletEngine2$PreparedSend;->transfer:Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;
+    iget-object v0, v0, Lorg/telegram/ui/Wallet/WalletEngine2$PreparedSend;->transfer:Ld1e;
     :try_end_1
     .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_0
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
@@ -5784,69 +5794,61 @@
 
     .line 107
     :cond_5
-    new-instance v2, Lvsa;
+    new-instance v2, Lata;
 
     .line 108
     .line 109
-    const/16 v3, 0xb
-
-    .line 110
-    .line 111
     move-object p2, p0
 
-    .line 112
+    .line 110
     move-object/from16 p3, p8
+
+    .line 111
+    .line 112
+    move-object/from16 p6, v0
 
     .line 113
     .line 114
-    move-object/from16 p6, v0
+    move-object/from16 p4, v1
 
     .line 115
     .line 116
-    move-object/from16 p4, v1
-
-    .line 117
-    .line 118
     move-object p1, v2
 
+    .line 117
+    move-object/from16 p5, v12
+
+    .line 118
     .line 119
-    move/from16 p7, v3
+    invoke-direct/range {p1 .. p6}, Lata;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;Lowe;Ld1e;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 120
     .line 121
-    move-object/from16 p5, v12
-
     .line 122
+    move-object v0, p1
+
     .line 123
-    invoke-direct/range {p1 .. p7}, Lvsa;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 124
     .line 125
     .line 126
-    move-object v0, p1
-
-    .line 127
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
-
-    .line 128
-    .line 129
-    .line 130
     return-void
 
-    .line 131
+    .line 127
     :catchall_0
     move-exception v0
 
-    .line 132
+    .line 128
     invoke-static {p1, v11}, Ljava/util/Arrays;->fill([BB)V
 
-    .line 133
-    .line 134
-    .line 135
+    .line 129
+    .line 130
+    .line 131
     throw v0
 .end method
 
-.method private static synthetic lambda$prepareSend$54(Lq8c;)V
+.method private static synthetic lambda$prepareSend$54(Lowe;)V
     .locals 2
 
     .line 1
@@ -5857,7 +5859,7 @@
 
     .line 3
     .line 4
-    invoke-interface {p0, v0, v0, v1}, Lq8c;->a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p0, v0, v0, v1}, Lowe;->a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 5
     .line 6
@@ -5865,7 +5867,7 @@
     return-void
 .end method
 
-.method private synthetic lambda$prepareSendNFT$27(Lo8c;)V
+.method private synthetic lambda$prepareSendNFT$27(Lmwe;)V
     .locals 1
 
     .line 1
@@ -5893,7 +5895,7 @@
     const/4 v0, 0x0
 
     .line 11
-    invoke-interface {p1, v0, p0}, Lo8c;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p1, v0, p0}, Lmwe;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 12
     .line 13
@@ -5901,7 +5903,7 @@
     return-void
 .end method
 
-.method private synthetic lambda$prepareSendNFT$28(Lo8c;Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;Ljava/lang/String;)V
+.method private synthetic lambda$prepareSendNFT$28(Lmwe;Ld1e;Ljava/lang/String;)V
     .locals 1
 
     .line 1
@@ -5930,7 +5932,7 @@
     .line 11
     .line 12
     :cond_1
-    invoke-interface {p1, p2, p3}, Lo8c;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p1, p2, p3}, Lmwe;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 13
     .line 14
@@ -5938,7 +5940,7 @@
     return-void
 .end method
 
-.method private synthetic lambda$prepareSendNFT$29(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;[BLo8c;)V
+.method private synthetic lambda$prepareSendNFT$29(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;[BLmwe;)V
     .locals 13
 
     .line 1
@@ -6171,7 +6173,7 @@
 
     .line 101
     .line 102
-    iget-object v1, v0, Lorg/telegram/ui/Wallet/WalletEngine2$PreparedSend;->transfer:Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;
+    iget-object v1, v0, Lorg/telegram/ui/Wallet/WalletEngine2$PreparedSend;->transfer:Ld1e;
     :try_end_3
     .catch Ljava/lang/RuntimeException; {:try_start_3 .. :try_end_3} :catch_1
     .catchall {:try_start_3 .. :try_end_3} :catchall_2
@@ -6327,7 +6329,7 @@
 
     .line 162
     :goto_4
-    new-instance v1, Ljoc;
+    new-instance v1, Lsdf;
 
     .line 163
     .line 164
@@ -6341,12 +6343,12 @@
 
     .line 167
     .line 168
-    invoke-direct/range {v1 .. v6}, Ljoc;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;Lo8c;Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;Ljava/lang/String;B)V
+    invoke-direct/range {v1 .. v6}, Lsdf;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;Lmwe;Ld1e;Ljava/lang/String;B)V
 
     .line 169
     .line 170
     .line 171
-    invoke-static {v1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v1}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 172
     .line 173
@@ -6370,7 +6372,7 @@
     throw p0
 .end method
 
-.method private static synthetic lambda$prepareSendNFT$30(Lo8c;)V
+.method private static synthetic lambda$prepareSendNFT$30(Lmwe;)V
     .locals 2
 
     .line 1
@@ -6381,7 +6383,7 @@
 
     .line 3
     .line 4
-    invoke-interface {p0, v0, v1}, Lo8c;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p0, v0, v1}, Lmwe;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 5
     .line 6
@@ -6389,7 +6391,7 @@
     return-void
 .end method
 
-.method private synthetic lambda$prepareTonConnectTransfer$4(Lo8c;Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;Ljava/lang/String;)V
+.method private synthetic lambda$prepareTonConnectTransfer$4(Lmwe;Ld1e;Ljava/lang/String;)V
     .locals 1
 
     .line 1
@@ -6418,7 +6420,7 @@
     .line 11
     .line 12
     :cond_1
-    invoke-interface {p1, p2, p3}, Lo8c;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p1, p2, p3}, Lmwe;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 13
     .line 14
@@ -6426,7 +6428,7 @@
     return-void
 .end method
 
-.method private synthetic lambda$prepareTonConnectTransfer$5([BLl15;Ljava/lang/String;Lo8c;)V
+.method private synthetic lambda$prepareTonConnectTransfer$5([BLy45;Ljava/lang/String;Lmwe;)V
     .locals 10
 
     .line 1
@@ -6482,7 +6484,7 @@
 
     .line 25
     .line 26
-    invoke-virtual {p2}, Ll15;->a()[Ljava/lang/String;
+    invoke-virtual {p2}, Ly45;->a()[Ljava/lang/String;
 
     .line 27
     .line 28
@@ -6490,7 +6492,7 @@
     move-result-object v6
 
     .line 30
-    iget-wide v7, p2, Ll15;->a:J
+    iget-wide v7, p2, Ly45;->a:J
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_2
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
@@ -6512,7 +6514,7 @@
     move-result-object p1
 
     .line 38
-    iget-object p1, p1, Lorg/telegram/ui/Wallet/WalletEngine2$PreparedSend;->transfer:Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;
+    iget-object p1, p1, Lorg/telegram/ui/Wallet/WalletEngine2$PreparedSend;->transfer:Ld1e;
     :try_end_1
     .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
@@ -6520,11 +6522,11 @@
     .line 39
     .line 40
     :try_start_2
-    iput-object v2, p1, Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;->data_gasless:[B
+    iput-object v2, p1, Ld1e;->data_gasless:[B
 
     .line 41
     .line 42
-    iput-object v2, p1, Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;->gaslessMessageBodyHash:Ljava/lang/String;
+    iput-object v2, p1, Ld1e;->gaslessMessageBodyHash:Ljava/lang/String;
     :try_end_2
     .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_0
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
@@ -6643,7 +6645,7 @@
 
     .line 83
     .line 84
-    invoke-static {p1, p2}, Lm15;->h(Ljava/lang/String;Ljava/lang/Exception;)Ljava/lang/String;
+    invoke-static {p1, p2}, Lz45;->h(Ljava/lang/String;Ljava/lang/Exception;)Ljava/lang/String;
 
     .line 85
     .line 86
@@ -6665,7 +6667,7 @@
 
     .line 93
     :goto_3
-    new-instance v3, Ljoc;
+    new-instance v3, Lsdf;
 
     .line 94
     .line 95
@@ -6678,12 +6680,12 @@
     move-object v5, p4
 
     .line 98
-    invoke-direct/range {v3 .. v8}, Ljoc;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;Lo8c;Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;Ljava/lang/String;B)V
+    invoke-direct/range {v3 .. v8}, Lsdf;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;Lmwe;Ld1e;Ljava/lang/String;B)V
 
     .line 99
     .line 100
     .line 101
-    invoke-static {v3}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v3}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 102
     .line 103
@@ -6707,14 +6709,14 @@
     throw p0
 .end method
 
-.method private static synthetic lambda$prepareTonConnectTransfer$6(Lo8c;Ljava/lang/String;)V
+.method private static synthetic lambda$prepareTonConnectTransfer$6(Lmwe;Ljava/lang/String;)V
     .locals 1
 
     .line 1
     const/4 v0, 0x0
 
     .line 2
-    invoke-interface {p0, v0, p1}, Lo8c;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p0, v0, p1}, Lmwe;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 3
     .line 4
@@ -6722,7 +6724,7 @@
     return-void
 .end method
 
-.method private synthetic lambda$prepareTonConnectTransferPair$7(Lo8c;Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;Ljava/lang/String;)V
+.method private synthetic lambda$prepareTonConnectTransferPair$7(Lmwe;Ld1e;Ljava/lang/String;)V
     .locals 1
 
     .line 1
@@ -6751,7 +6753,7 @@
     .line 11
     .line 12
     :cond_1
-    invoke-interface {p1, p2, p3}, Lo8c;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p1, p2, p3}, Lmwe;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 13
     .line 14
@@ -6759,7 +6761,7 @@
     return-void
 .end method
 
-.method private lambda$prepareTonConnectTransferPair$8([BLl15;Ljava/lang/String;Ll15;Lo8c;)V
+.method private lambda$prepareTonConnectTransferPair$8([BLy45;Ljava/lang/String;Ly45;Lmwe;)V
     .locals 10
 
     .line 1
@@ -6815,7 +6817,7 @@
 
     .line 25
     .line 26
-    invoke-virtual {p2}, Ll15;->a()[Ljava/lang/String;
+    invoke-virtual {p2}, Ly45;->a()[Ljava/lang/String;
 
     .line 27
     .line 28
@@ -6823,7 +6825,7 @@
     move-result-object v6
 
     .line 30
-    iget-wide v7, p2, Ll15;->a:J
+    iget-wide v7, p2, Ly45;->a:J
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_3
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
@@ -6845,7 +6847,7 @@
     move-result-object p1
 
     .line 38
-    iget-object p1, p1, Lorg/telegram/ui/Wallet/WalletEngine2$PreparedSend;->transfer:Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;
+    iget-object p1, p1, Lorg/telegram/ui/Wallet/WalletEngine2$PreparedSend;->transfer:Ld1e;
     :try_end_1
     .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_2
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
@@ -6853,11 +6855,11 @@
     .line 39
     .line 40
     :try_start_2
-    iput-object v2, p1, Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;->data_gasless:[B
+    iput-object v2, p1, Ld1e;->data_gasless:[B
 
     .line 41
     .line 42
-    iput-object v2, p1, Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;->gaslessMessageBodyHash:Ljava/lang/String;
+    iput-object v2, p1, Ld1e;->gaslessMessageBodyHash:Ljava/lang/String;
     :try_end_2
     .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_1
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
@@ -6869,7 +6871,7 @@
 
     .line 45
     .line 46
-    invoke-virtual {p4}, Ll15;->a()[Ljava/lang/String;
+    invoke-virtual {p4}, Ly45;->a()[Ljava/lang/String;
 
     .line 47
     .line 48
@@ -6877,7 +6879,7 @@
     move-result-object v6
 
     .line 50
-    iget-wide v7, p4, Ll15;->a:J
+    iget-wide v7, p4, Ly45;->a:J
 
     .line 51
     .line 52
@@ -6920,19 +6922,19 @@
     move-result-object p2
 
     .line 73
-    iget-object p2, p2, Lorg/telegram/ui/Wallet/WalletEngine2$PreparedSend;->transfer:Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;
+    iget-object p2, p2, Lorg/telegram/ui/Wallet/WalletEngine2$PreparedSend;->transfer:Ld1e;
 
     .line 74
     .line 75
-    iget-object p3, p2, Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;->data_gasless:[B
+    iget-object p3, p2, Ld1e;->data_gasless:[B
 
     .line 76
     .line 77
-    iput-object p3, p1, Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;->data_gasless:[B
+    iput-object p3, p1, Ld1e;->data_gasless:[B
 
     .line 78
     .line 79
-    iget-object p3, p2, Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;->data_gasless:[B
+    iget-object p3, p2, Ld1e;->data_gasless:[B
 
     .line 80
     .line 81
@@ -6947,12 +6949,12 @@
 
     .line 85
     :cond_0
-    iget-object p2, p2, Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;->gaslessMessageBodyHash:Ljava/lang/String;
+    iget-object p2, p2, Ld1e;->gaslessMessageBodyHash:Ljava/lang/String;
 
     .line 86
     .line 87
     :goto_0
-    iput-object p2, p1, Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;->gaslessMessageBodyHash:Ljava/lang/String;
+    iput-object p2, p1, Ld1e;->gaslessMessageBodyHash:Ljava/lang/String;
     :try_end_3
     .catch Ljava/lang/RuntimeException; {:try_start_3 .. :try_end_3} :catch_0
     .catchall {:try_start_3 .. :try_end_3} :catchall_1
@@ -6970,7 +6972,7 @@
 
     .line 92
     :try_start_4
-    invoke-static {p2}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p2}, Lu94;->g(Ljava/lang/Throwable;)V
     :try_end_4
     .catch Ljava/lang/RuntimeException; {:try_start_4 .. :try_end_4} :catch_1
     .catchall {:try_start_4 .. :try_end_4} :catchall_1
@@ -7091,7 +7093,7 @@
 
     .line 134
     .line 135
-    invoke-static {p1, p2}, Lm15;->h(Ljava/lang/String;Ljava/lang/Exception;)Ljava/lang/String;
+    invoke-static {p1, p2}, Lz45;->h(Ljava/lang/String;Ljava/lang/Exception;)Ljava/lang/String;
 
     .line 136
     .line 137
@@ -7113,7 +7115,7 @@
 
     .line 144
     :goto_5
-    new-instance v3, Ljoc;
+    new-instance v3, Lsdf;
 
     .line 145
     .line 146
@@ -7126,12 +7128,12 @@
     move-object v5, p5
 
     .line 149
-    invoke-direct/range {v3 .. v8}, Ljoc;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;Lo8c;Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;Ljava/lang/String;B)V
+    invoke-direct/range {v3 .. v8}, Lsdf;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;Lmwe;Ld1e;Ljava/lang/String;B)V
 
     .line 150
     .line 151
     .line 152
-    invoke-static {v3}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v3}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 153
     .line 154
@@ -7155,14 +7157,14 @@
     throw p0
 .end method
 
-.method private static synthetic lambda$prepareTonConnectTransferPair$9(Lo8c;Ljava/lang/String;)V
+.method private static synthetic lambda$prepareTonConnectTransferPair$9(Lmwe;Ljava/lang/String;)V
     .locals 1
 
     .line 1
     const/4 v0, 0x0
 
     .line 2
-    invoke-interface {p0, v0, p1}, Lo8c;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p0, v0, p1}, Lmwe;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 3
     .line 4
@@ -7170,7 +7172,7 @@
     return-void
 .end method
 
-.method private synthetic lambda$previewSignMessage$10(Lv8c;Ljava/lang/String;)V
+.method private synthetic lambda$previewSignMessage$10(Ltwe;Ljava/lang/String;)V
     .locals 0
 
     .line 1
@@ -7187,7 +7189,7 @@
     .line 6
     .line 7
     :cond_0
-    invoke-interface {p1, p2}, Lv8c;->a(Ljava/lang/Object;)V
+    invoke-interface {p1, p2}, Ltwe;->a(Ljava/lang/Object;)V
 
     .line 8
     .line 9
@@ -7195,7 +7197,7 @@
     return-void
 .end method
 
-.method private synthetic lambda$previewSignMessage$11(Ll15;Lv8c;)V
+.method private synthetic lambda$previewSignMessage$11(Ly45;Ltwe;)V
     .locals 5
 
     .line 1
@@ -7212,7 +7214,7 @@
 
     .line 6
     .line 7
-    invoke-virtual {p1}, Ll15;->a()[Ljava/lang/String;
+    invoke-virtual {p1}, Ly45;->a()[Ljava/lang/String;
 
     .line 8
     .line 9
@@ -7220,7 +7222,7 @@
     move-result-object v2
 
     .line 11
-    iget-wide v3, p1, Ll15;->a:J
+    iget-wide v3, p1, Ly45;->a:J
 
     .line 12
     .line 13
@@ -7262,7 +7264,7 @@
 
     .line 28
     .line 29
-    invoke-static {v0, p1}, Lm15;->h(Ljava/lang/String;Ljava/lang/Exception;)Ljava/lang/String;
+    invoke-static {v0, p1}, Lz45;->h(Ljava/lang/String;Ljava/lang/Exception;)Ljava/lang/String;
 
     .line 30
     .line 31
@@ -7271,16 +7273,16 @@
 
     .line 33
     :goto_0
-    new-instance v0, Lroc;
+    new-instance v0, Lydf;
 
     .line 34
     .line 35
-    invoke-direct {v0, p0, p2, p1}, Lroc;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;Lv8c;Ljava/lang/String;)V
+    invoke-direct {v0, p0, p2, p1}, Lydf;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;Ltwe;Ljava/lang/String;)V
 
     .line 36
     .line 37
     .line 38
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 39
     .line 40
@@ -7288,7 +7290,7 @@
     return-void
 .end method
 
-.method private static synthetic lambda$previewSignMessage$12(Lv8c;)V
+.method private static synthetic lambda$previewSignMessage$12(Ltwe;)V
     .locals 1
 
     .line 1
@@ -7296,7 +7298,7 @@
 
     .line 2
     .line 3
-    invoke-interface {p0, v0}, Lv8c;->a(Ljava/lang/Object;)V
+    invoke-interface {p0, v0}, Ltwe;->a(Ljava/lang/Object;)V
 
     .line 4
     .line 5
@@ -7304,7 +7306,7 @@
     return-void
 .end method
 
-.method private synthetic lambda$previewTonConnect$1(Lo8c;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Ljava/lang/String;)V
+.method private synthetic lambda$previewTonConnect$1(Lmwe;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Ljava/lang/String;)V
     .locals 1
 
     .line 1
@@ -7333,7 +7335,7 @@
     .line 11
     .line 12
     :cond_1
-    invoke-interface {p1, p2, p3}, Lo8c;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p1, p2, p3}, Lmwe;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 13
     .line 14
@@ -7341,7 +7343,7 @@
     return-void
 .end method
 
-.method private synthetic lambda$previewTonConnect$2(Ll15;Lo8c;)V
+.method private synthetic lambda$previewTonConnect$2(Ly45;Lmwe;)V
     .locals 8
 
     .line 1
@@ -7361,7 +7363,7 @@
 
     .line 7
     .line 8
-    invoke-virtual {p1}, Ll15;->a()[Ljava/lang/String;
+    invoke-virtual {p1}, Ly45;->a()[Ljava/lang/String;
 
     .line 9
     .line 10
@@ -7369,7 +7371,7 @@
     move-result-object v0
 
     .line 12
-    iget-wide v4, p1, Ll15;->a:J
+    iget-wide v4, p1, Ly45;->a:J
 
     .line 13
     .line 14
@@ -7420,7 +7422,7 @@
 
     .line 32
     .line 33
-    invoke-static {v0, p1}, Lm15;->h(Ljava/lang/String;Ljava/lang/Exception;)Ljava/lang/String;
+    invoke-static {v0, p1}, Lz45;->h(Ljava/lang/String;Ljava/lang/Exception;)Ljava/lang/String;
 
     .line 34
     .line 35
@@ -7435,7 +7437,7 @@
 
     .line 39
     :goto_0
-    new-instance v2, Lnoc;
+    new-instance v2, Lwdf;
 
     .line 40
     .line 41
@@ -7448,12 +7450,12 @@
     move-object v4, p2
 
     .line 44
-    invoke-direct/range {v2 .. v7}, Lnoc;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;Lo8c;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Ljava/lang/String;B)V
+    invoke-direct/range {v2 .. v7}, Lwdf;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;Lmwe;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Ljava/lang/String;B)V
 
     .line 45
     .line 46
     .line 47
-    invoke-static {v2}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v2}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 48
     .line 49
@@ -7461,14 +7463,14 @@
     return-void
 .end method
 
-.method private static synthetic lambda$previewTonConnect$3(Lo8c;Ljava/lang/String;)V
+.method private static synthetic lambda$previewTonConnect$3(Lmwe;Ljava/lang/String;)V
     .locals 1
 
     .line 1
     const/4 v0, 0x0
 
     .line 2
-    invoke-interface {p0, v0, p1}, Lo8c;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p0, v0, p1}, Lmwe;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 3
     .line 4
@@ -7565,7 +7567,7 @@
     throw p0
 .end method
 
-.method private synthetic lambda$signMessage$13(Lo8c;Ljava/lang/String;Ljava/lang/String;)V
+.method private synthetic lambda$signMessage$13(Lmwe;Ljava/lang/String;Ljava/lang/String;)V
     .locals 1
 
     .line 1
@@ -7594,7 +7596,7 @@
     .line 11
     .line 12
     :cond_1
-    invoke-interface {p1, p2, p3}, Lo8c;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p1, p2, p3}, Lmwe;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 13
     .line 14
@@ -7602,7 +7604,7 @@
     return-void
 .end method
 
-.method private synthetic lambda$signMessage$14([BLl15;Ljava/lang/String;Lo8c;)V
+.method private synthetic lambda$signMessage$14([BLy45;Ljava/lang/String;Lmwe;)V
     .locals 10
 
     .line 1
@@ -7625,7 +7627,7 @@
 
     .line 8
     .line 9
-    invoke-virtual {p2}, Ll15;->a()[Ljava/lang/String;
+    invoke-virtual {p2}, Ly45;->a()[Ljava/lang/String;
 
     .line 10
     .line 11
@@ -7633,7 +7635,7 @@
     move-result-object v6
 
     .line 13
-    iget-wide v7, p2, Ll15;->a:J
+    iget-wide v7, p2, Ly45;->a:J
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_1
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
@@ -7737,7 +7739,7 @@
 
     .line 47
     .line 48
-    invoke-static {p2, p1}, Lm15;->h(Ljava/lang/String;Ljava/lang/Exception;)Ljava/lang/String;
+    invoke-static {p2, p1}, Lz45;->h(Ljava/lang/String;Ljava/lang/Exception;)Ljava/lang/String;
 
     .line 49
     .line 50
@@ -7759,11 +7761,11 @@
 
     .line 57
     :goto_3
-    new-instance v3, Looc;
+    new-instance v3, Lzaf;
 
     .line 58
     .line 59
-    const/4 v8, 0x0
+    const/4 v8, 0x2
 
     .line 60
     move-object v4, p0
@@ -7772,12 +7774,12 @@
     move-object v5, p4
 
     .line 62
-    invoke-direct/range {v3 .. v8}, Looc;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct/range {v3 .. v8}, Lzaf;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 63
     .line 64
     .line 65
-    invoke-static {v3}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v3}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 66
     .line 67
@@ -7801,7 +7803,7 @@
     throw p0
 .end method
 
-.method private static synthetic lambda$signMessage$15(Lo8c;)V
+.method private static synthetic lambda$signMessage$15(Lmwe;)V
     .locals 2
 
     .line 1
@@ -7812,7 +7814,7 @@
 
     .line 3
     .line 4
-    invoke-interface {p0, v0, v1}, Lo8c;->a(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p0, v0, v1}, Lmwe;->a(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 5
     .line 6
@@ -7820,11 +7822,11 @@
     return-void
 .end method
 
-.method public static synthetic m(Ljava/util/concurrent/atomic/AtomicBoolean;Lo8c;)V
+.method public static synthetic m(Lqwe;)V
     .locals 0
 
     .line 1
-    invoke-static {p0, p1}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$emulateSendNFT$25(Ljava/util/concurrent/atomic/AtomicBoolean;Lo8c;)V
+    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareRotateKey$39(Lqwe;)V
 
     .line 2
     .line 3
@@ -7835,19 +7837,16 @@
 .method private static native mnemonicWordlist()[Ljava/lang/String;
 .end method
 
-.method public static synthetic n(Lorg/telegram/ui/Wallet/WalletEngine2;Ljava/util/concurrent/atomic/AtomicBoolean;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lo8c;)Ljava/lang/Void;
+.method public static synthetic n(Lmwe;Ljava/lang/String;)V
     .locals 0
 
     .line 1
-    invoke-direct/range {p0 .. p5}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$emulateSendNFT$23(Ljava/util/concurrent/atomic/AtomicBoolean;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lo8c;)Ljava/lang/Void;
+    invoke-static {p0, p1}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareTonConnectTransferPair$9(Lmwe;Ljava/lang/String;)V
 
     .line 2
     .line 3
     .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
+    return-void
 .end method
 
 .method private static native nativeBalance(J)J
@@ -7925,11 +7924,11 @@
 .method private static native nativeTransactionAddress(Ljava/lang/String;)Ljava/lang/String;
 .end method
 
-.method public static synthetic o(Lorg/telegram/ui/Wallet/WalletEngine2;Ll15;Lv8c;)V
+.method public static synthetic o(Ljava/util/concurrent/atomic/AtomicBoolean;Lmwe;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$previewSignMessage$11(Ll15;Lv8c;)V
+    invoke-static {p0, p1}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$emulateSendNFT$25(Ljava/util/concurrent/atomic/AtomicBoolean;Lmwe;)V
 
     .line 2
     .line 3
@@ -7937,640 +7936,642 @@
     return-void
 .end method
 
-.method public static synthetic p(Lo8c;)V
+.method public static synthetic p(Lorg/telegram/ui/Wallet/WalletEngine2;Ljava/util/concurrent/atomic/AtomicBoolean;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lmwe;)Ljava/lang/Void;
     .locals 0
 
     .line 1
-    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareSendNFT$30(Lo8c;)V
+    invoke-direct/range {p0 .. p5}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$emulateSendNFT$23(Ljava/util/concurrent/atomic/AtomicBoolean;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lmwe;)Ljava/lang/Void;
 
     .line 2
     .line 3
     .line 4
-    return-void
+    move-result-object p0
+
+    .line 5
+    return-object p0
 .end method
 
 .method private static parseTransactionResponse([B)Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;
     .locals 13
 
     .line 1
-    new-instance v0, Lorg/json/JSONObject;
+    new-instance v0, Ljava/lang/String;
 
     .line 2
     .line 3
-    new-instance v1, Ljava/lang/String;
+    sget-object v1, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
 
     .line 4
     .line 5
-    sget-object v2, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+    invoke-direct {v0, p0, v1}, Ljava/lang/String;-><init>([BLjava/nio/charset/Charset;)V
 
     .line 6
     .line 7
-    invoke-direct {v1, p0, v2}, Ljava/lang/String;-><init>([BLjava/nio/charset/Charset;)V
-
     .line 8
+    invoke-static {v0}, Lijh;->c(Ljava/lang/String;)Lorg/json/JSONObject;
+
     .line 9
     .line 10
-    invoke-direct {v0, v1}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
-
     .line 11
-    .line 12
-    .line 13
-    const-string p0, "transactions"
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, p0}, Lorg/json/JSONObject;->getJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
-
-    .line 16
-    .line 17
-    .line 18
     move-result-object p0
 
-    .line 19
+    .line 12
+    const-string v0, "transactions"
+
+    .line 13
+    .line 14
+    invoke-virtual {p0, v0}, Lorg/json/JSONObject;->getJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object p0
+
+    .line 18
     invoke-virtual {p0}, Lorg/json/JSONArray;->length()I
 
+    .line 19
     .line 20
     .line 21
-    .line 22
     move-result v0
 
-    .line 23
+    .line 22
     const/4 v1, 0x0
 
-    .line 24
+    .line 23
     const/4 v2, 0x1
 
-    .line 25
+    .line 24
     if-eq v0, v2, :cond_0
 
+    .line 25
     .line 26
-    .line 27
     return-object v1
 
-    .line 28
+    .line 27
     :cond_0
     const/4 v0, 0x0
 
-    .line 29
+    .line 28
     invoke-virtual {p0, v0}, Lorg/json/JSONArray;->getJSONObject(I)Lorg/json/JSONObject;
 
+    .line 29
     .line 30
     .line 31
-    .line 32
     move-result-object p0
 
-    .line 33
+    .line 32
     const-string v3, "in_msg"
 
+    .line 33
     .line 34
-    .line 35
     invoke-virtual {p0, v3}, Lorg/json/JSONObject;->optJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
 
+    .line 35
     .line 36
     .line 37
-    .line 38
     move-result-object v3
 
-    .line 39
+    .line 38
     const-string v4, "out_msgs"
 
+    .line 39
     .line 40
-    .line 41
     invoke-virtual {p0, v4}, Lorg/json/JSONObject;->getJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
 
+    .line 41
     .line 42
     .line 43
-    .line 44
     move-result-object v4
 
-    .line 45
+    .line 44
     const-string v5, "source"
 
+    .line 45
     .line 46
-    .line 47
     if-eqz v3, :cond_1
 
+    .line 47
     .line 48
-    .line 49
     invoke-virtual {v3, v5}, Lorg/json/JSONObject;->isNull(Ljava/lang/String;)Z
 
+    .line 49
     .line 50
     .line 51
-    .line 52
     move-result v6
+
+    .line 52
+    if-nez v6, :cond_1
 
     .line 53
-    if-nez v6, :cond_1
-
     .line 54
-    .line 55
     invoke-virtual {v3, v5}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
 
+    .line 55
     .line 56
     .line 57
-    .line 58
     move-result-object v6
 
-    .line 59
+    .line 58
     invoke-virtual {v6}, Ljava/lang/String;->isEmpty()Z
 
+    .line 59
     .line 60
     .line 61
-    .line 62
     move-result v6
 
-    .line 63
+    .line 62
     if-nez v6, :cond_1
 
+    .line 63
     .line 64
-    .line 65
     move v6, v2
 
-    .line 66
+    .line 65
     goto :goto_0
 
-    .line 67
+    .line 66
     :cond_1
     move v6, v0
 
-    .line 68
+    .line 67
     :goto_0
     if-eqz v6, :cond_2
 
+    .line 68
     .line 69
-    .line 70
     invoke-virtual {v4}, Lorg/json/JSONArray;->length()I
 
+    .line 70
     .line 71
     .line 72
-    .line 73
     move-result v4
 
-    .line 74
+    .line 73
     if-eqz v4, :cond_4
 
+    .line 74
     .line 75
-    .line 76
     goto :goto_1
 
-    .line 77
+    .line 76
     :cond_2
     invoke-virtual {v4}, Lorg/json/JSONArray;->length()I
 
+    .line 77
     .line 78
     .line 79
-    .line 80
     move-result v3
 
-    .line 81
+    .line 80
     if-eq v3, v2, :cond_3
 
+    .line 81
     .line 82
-    .line 83
     :goto_1
     return-object v1
 
-    .line 84
+    .line 83
     :cond_3
     invoke-virtual {v4, v0}, Lorg/json/JSONArray;->getJSONObject(I)Lorg/json/JSONObject;
 
+    .line 84
     .line 85
     .line 86
-    .line 87
     move-result-object v3
 
-    .line 88
+    .line 87
     const-string v5, "destination"
 
+    .line 88
     .line 89
-    .line 90
     :cond_4
     invoke-virtual {v3, v5}, Lorg/json/JSONObject;->isNull(Ljava/lang/String;)Z
 
+    .line 90
     .line 91
     .line 92
-    .line 93
     move-result v4
 
-    .line 94
+    .line 93
     if-eqz v4, :cond_5
 
+    .line 94
     .line 95
-    .line 96
     return-object v1
 
-    .line 97
+    .line 96
     :cond_5
     const-string v4, "value"
 
+    .line 97
     .line 98
-    .line 99
     invoke-virtual {v3, v4}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
 
+    .line 99
     .line 100
     .line 101
-    .line 102
     move-result-object v4
+
+    .line 102
+    invoke-static {v4}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
 
     .line 103
-    invoke-static {v4}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
-
     .line 104
     .line 105
-    .line 106
     move-result-wide v7
 
-    .line 107
+    .line 106
     const-string v4, "total_fees"
 
+    .line 107
     .line 108
-    .line 109
     invoke-virtual {p0, v4}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
 
+    .line 109
     .line 110
     .line 111
-    .line 112
     move-result-object v4
 
-    .line 113
+    .line 112
     invoke-static {v4}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
 
+    .line 113
     .line 114
     .line 115
-    .line 116
     move-result-wide v9
 
-    .line 117
+    .line 116
     const-wide/16 v11, 0x0
 
+    .line 117
     .line 118
-    .line 119
     cmp-long v4, v7, v11
 
+    .line 119
     .line 120
-    .line 121
     if-ltz v4, :cond_d
 
+    .line 121
     .line 122
-    .line 123
     cmp-long v4, v9, v11
 
+    .line 123
     .line 124
-    .line 125
     if-ltz v4, :cond_d
 
+    .line 125
     .line 126
-    .line 127
     invoke-virtual {v3, v5}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
 
+    .line 127
     .line 128
     .line 129
-    .line 130
     move-result-object v4
 
-    .line 131
+    .line 130
     invoke-static {v4, v7, v8}, Lorg/telegram/ui/Wallet/WalletEngine2;->createTransaction(Ljava/lang/String;J)Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;
 
+    .line 131
     .line 132
     .line 133
-    .line 134
     move-result-object v4
 
-    .line 135
+    .line 134
     iput-boolean v6, v4, Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;->incoming:Z
 
+    .line 135
     .line 136
-    .line 137
     const-string v5, "hash"
 
+    .line 137
     .line 138
-    .line 139
     invoke-virtual {p0, v5}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
 
+    .line 139
     .line 140
     .line 141
-    .line 142
     move-result-object v5
 
-    .line 143
+    .line 142
     iput-object v5, v4, Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;->tx_hash:Ljava/lang/String;
 
+    .line 143
     .line 144
-    .line 145
     new-instance v5, Ljava/lang/StringBuilder;
 
+    .line 145
     .line 146
-    .line 147
     const-string v7, "chain:"
 
+    .line 147
     .line 148
-    .line 149
     invoke-direct {v5, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
+    .line 149
     .line 150
     .line 151
-    .line 152
     iget-object v7, v4, Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;->tx_hash:Ljava/lang/String;
 
+    .line 152
     .line 153
-    .line 154
     invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 154
     .line 155
     .line 156
-    .line 157
     if-eqz v6, :cond_6
 
+    .line 157
     .line 158
-    .line 159
     const-string v6, ":in:0"
 
+    .line 159
     .line 160
-    .line 161
     goto :goto_2
 
-    .line 162
+    .line 161
     :cond_6
     const-string v6, ":out:0"
 
+    .line 162
     .line 163
-    .line 164
     :goto_2
     invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 164
     .line 165
     .line 166
-    .line 167
     invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
+    .line 167
     .line 168
     .line 169
-    .line 170
     move-result-object v5
 
-    .line 171
+    .line 170
     iput-object v5, v4, Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;->id:Ljava/lang/String;
 
+    .line 171
     .line 172
-    .line 173
     const-string v5, "now"
 
+    .line 173
     .line 174
-    .line 175
     invoke-virtual {p0, v5}, Lorg/json/JSONObject;->getLong(Ljava/lang/String;)J
 
+    .line 175
     .line 176
     .line 177
-    .line 178
     move-result-wide v5
 
-    .line 179
+    .line 178
     long-to-int v7, v5
 
-    .line 180
+    .line 179
     int-to-long v11, v7
 
-    .line 181
+    .line 180
     cmp-long v5, v5, v11
 
+    .line 181
     .line 182
-    .line 183
     if-nez v5, :cond_c
 
+    .line 183
     .line 184
-    .line 185
     iput v7, v4, Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;->date:I
 
+    .line 185
     .line 186
-    .line 187
     iput-wide v9, v4, Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;->fee:J
 
+    .line 187
     .line 188
-    .line 189
     const-string v5, "description"
 
+    .line 189
     .line 190
-    .line 191
     invoke-virtual {p0, v5}, Lorg/json/JSONObject;->getJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
 
+    .line 191
     .line 192
     .line 193
-    .line 194
     move-result-object p0
 
-    .line 195
+    .line 194
     const-string v5, "aborted"
 
+    .line 195
     .line 196
-    .line 197
     invoke-virtual {p0, v5}, Lorg/json/JSONObject;->getBoolean(Ljava/lang/String;)Z
 
+    .line 197
     .line 198
     .line 199
-    .line 200
     move-result p0
+
+    .line 200
+    if-nez p0, :cond_7
 
     .line 201
-    if-nez p0, :cond_7
-
     .line 202
-    .line 203
     const-string p0, "bounced"
 
+    .line 203
     .line 204
-    .line 205
     invoke-virtual {v3, p0, v0}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;Z)Z
 
+    .line 205
     .line 206
     .line 207
-    .line 208
     move-result p0
 
-    .line 209
+    .line 208
     if-nez p0, :cond_7
 
+    .line 209
     .line 210
-    .line 211
     move v2, v0
 
-    .line 212
+    .line 211
     :cond_7
     iput-boolean v2, v4, Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;->failed:Z
 
+    .line 212
     .line 213
-    .line 214
     if-eqz v2, :cond_8
 
+    .line 214
     .line 215
-    .line 216
     sget-object p0, Lorg/telegram/ui/Wallet/WalletEngine2$SendPhase;->FAILED:Lorg/telegram/ui/Wallet/WalletEngine2$SendPhase;
 
+    .line 216
     .line 217
-    .line 218
     goto :goto_3
 
-    .line 219
+    .line 218
     :cond_8
     sget-object p0, Lorg/telegram/ui/Wallet/WalletEngine2$SendPhase;->CONFIRMED:Lorg/telegram/ui/Wallet/WalletEngine2$SendPhase;
 
+    .line 219
     .line 220
-    .line 221
     :goto_3
     iput-object p0, v4, Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;->phase:Lorg/telegram/ui/Wallet/WalletEngine2$SendPhase;
 
+    .line 221
     .line 222
-    .line 223
     invoke-static {v3}, Lorg/telegram/ui/Wallet/WalletEngine2;->isEncryptedComment(Lorg/json/JSONObject;)Z
 
+    .line 223
     .line 224
     .line 225
-    .line 226
     move-result p0
 
-    .line 227
+    .line 226
     iput-boolean p0, v4, Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;->comment_encrypted:Z
 
+    .line 227
     .line 228
-    .line 229
     const-string p0, "message_content"
 
+    .line 229
     .line 230
-    .line 231
     invoke-virtual {v3, p0}, Lorg/json/JSONObject;->optJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
 
+    .line 231
     .line 232
     .line 233
-    .line 234
     move-result-object p0
 
-    .line 235
+    .line 234
     if-eqz p0, :cond_9
 
+    .line 235
     .line 236
-    .line 237
     const-string v0, "decoded"
 
+    .line 237
     .line 238
-    .line 239
     invoke-virtual {p0, v0}, Lorg/json/JSONObject;->optJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
 
+    .line 239
     .line 240
     .line 241
-    .line 242
     move-result-object v1
 
-    .line 243
+    .line 242
     :cond_9
     iget-boolean v0, v4, Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;->comment_encrypted:Z
 
+    .line 243
     .line 244
-    .line 245
     if-eqz v0, :cond_a
 
+    .line 245
     .line 246
-    .line 247
     const-string v0, "body"
 
+    .line 247
     .line 248
-    .line 249
     invoke-virtual {p0, v0}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
 
+    .line 249
     .line 250
     .line 251
-    .line 252
     move-result-object p0
 
-    .line 253
+    .line 252
     invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->encryptedCommentPayload(Ljava/lang/String;)Ljava/lang/String;
 
+    .line 253
     .line 254
     .line 255
-    .line 256
     move-result-object p0
 
-    .line 257
+    .line 256
     iput-object p0, v4, Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;->comment:Ljava/lang/String;
 
+    .line 257
     .line 258
-    .line 259
     return-object v4
 
-    .line 260
+    .line 259
     :cond_a
     if-eqz v1, :cond_b
 
+    .line 260
     .line 261
-    .line 262
     const-string p0, "type"
 
+    .line 262
     .line 263
-    .line 264
     invoke-virtual {v1, p0}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
+    .line 264
     .line 265
     .line 266
-    .line 267
     move-result-object p0
 
-    .line 268
+    .line 267
     const-string v0, "text_comment"
 
+    .line 268
     .line 269
-    .line 270
     invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
+    .line 270
     .line 271
     .line 272
-    .line 273
     move-result p0
 
-    .line 274
+    .line 273
     if-eqz p0, :cond_b
 
+    .line 274
     .line 275
-    .line 276
     const-string p0, "comment"
 
+    .line 276
     .line 277
-    .line 278
     invoke-virtual {v1, p0}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
 
+    .line 278
     .line 279
     .line 280
-    .line 281
     move-result-object p0
 
-    .line 282
+    .line 281
     iput-object p0, v4, Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;->comment:Ljava/lang/String;
 
+    .line 282
     .line 283
-    .line 284
     :cond_b
     return-object v4
 
-    .line 285
+    .line 284
     :cond_c
     new-instance p0, Ljava/lang/ArithmeticException;
 
+    .line 285
     .line 286
-    .line 287
     invoke-direct {p0}, Ljava/lang/ArithmeticException;-><init>()V
 
+    .line 287
     .line 288
     .line 289
-    .line 290
     throw p0
 
-    .line 291
+    .line 290
     :cond_d
     return-object v1
 .end method
 
-.method public static synthetic q(Lorg/telegram/ui/Wallet/WalletEngine2;Lo8c;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Ljava/lang/String;)V
+.method public static synthetic q(Lorg/telegram/ui/Wallet/WalletEngine2;Ly45;Ltwe;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2, p3}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$emulateRotateKey$32(Lo8c;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Ljava/lang/String;)V
+    invoke-direct {p0, p1, p2}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$previewSignMessage$11(Ly45;Ltwe;)V
 
     .line 2
     .line 3
@@ -8578,11 +8579,11 @@
     return-void
 .end method
 
-.method public static synthetic r(Lo8c;Ljava/lang/Long;Ljava/lang/String;)V
+.method public static synthetic r(Lmwe;)V
     .locals 0
 
     .line 1
-    invoke-static {p0, p1, p2}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$balance$16(Lo8c;Ljava/lang/Long;Ljava/lang/String;)V
+    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareSendNFT$30(Lmwe;)V
 
     .line 2
     .line 3
@@ -8677,7 +8678,7 @@
 
     .line 36
     .line 37
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 38
     .line 39
@@ -8694,7 +8695,7 @@
 
     .line 43
     .line 44
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 45
     .line 46
@@ -8722,7 +8723,7 @@
 
     .line 7
     .line 8
-    invoke-static {p0}, Lwdb;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -8741,11 +8742,11 @@
     return-wide v0
 .end method
 
-.method public static synthetic s(Lv8c;)V
+.method public static synthetic s(Lorg/telegram/ui/Wallet/WalletEngine2;Lmwe;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Ljava/lang/String;)V
     .locals 0
 
     .line 1
-    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$getTransactionByHash$43(Lv8c;)V
+    invoke-direct {p0, p1, p2, p3}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$emulateRotateKey$32(Lmwe;Lorg/telegram/tgnet/tl/TL_wallet$walletTransaction;Ljava/lang/String;)V
 
     .line 2
     .line 3
@@ -8822,7 +8823,7 @@
     return p0
 .end method
 
-.method public static secretPhraseToAddress(Lgz4;)Ljava/lang/String;
+.method public static secretPhraseToAddress(Lx25;)Ljava/lang/String;
     .locals 2
 
     .line 1
@@ -8830,7 +8831,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lgz4;->d()Z
+    invoke-virtual {p0}, Lx25;->e()Z
 
     .line 4
     .line 5
@@ -8842,7 +8843,7 @@
 
     .line 8
     .line 9
-    invoke-virtual {p0}, Lgz4;->c()[B
+    invoke-virtual {p0}, Lx25;->d()[B
 
     .line 10
     .line 11
@@ -8889,7 +8890,7 @@
 
     .line 28
     .line 29
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 30
     .line 31
@@ -8900,7 +8901,7 @@
     return-object p0
 .end method
 
-.method public static secretPhraseToAnchorPublicKey(Lgz4;)[B
+.method public static secretPhraseToAnchorPublicKey(Lx25;)[B
     .locals 7
 
     .line 1
@@ -8911,7 +8912,7 @@
 
     .line 3
     .line 4
-    invoke-virtual {p0}, Lgz4;->d()Z
+    invoke-virtual {p0}, Lx25;->e()Z
 
     .line 5
     .line 6
@@ -8923,7 +8924,7 @@
 
     .line 9
     .line 10
-    invoke-virtual {p0}, Lgz4;->g()I
+    invoke-virtual {p0}, Lx25;->j()I
 
     .line 11
     .line 12
@@ -8951,7 +8952,7 @@
 
     .line 23
     .line 24
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 25
     .line 26
@@ -8964,7 +8965,7 @@
 
     .line 29
     :try_start_0
-    invoke-virtual {p0}, Lgz4;->a()V
+    invoke-virtual {p0}, Lx25;->a()V
 
     .line 30
     .line 31
@@ -8976,7 +8977,7 @@
 
     .line 34
     :goto_0
-    iget-object v3, p0, Lgz4;->a:[B
+    iget-object v3, p0, Lx25;->a:[B
 
     .line 35
     .line 36
@@ -8991,7 +8992,7 @@
 
     .line 40
     .line 41
-    invoke-static {v3}, Lgz4;->e(B)Z
+    invoke-static {v3}, Lx25;->f(B)Z
 
     .line 42
     .line 43
@@ -9018,7 +9019,7 @@
 
     .line 52
     :cond_2
-    iget-object v5, p0, Lgz4;->a:[B
+    iget-object v5, p0, Lx25;->a:[B
 
     .line 53
     .line 54
@@ -9034,7 +9035,7 @@
     .line 58
     .line 59
     :goto_1
-    iget-object v5, p0, Lgz4;->a:[B
+    iget-object v5, p0, Lx25;->a:[B
 
     .line 60
     .line 61
@@ -9049,7 +9050,7 @@
 
     .line 65
     .line 66
-    invoke-static {v5}, Lgz4;->e(B)Z
+    invoke-static {v5}, Lx25;->f(B)Z
 
     .line 67
     .line 68
@@ -9078,7 +9079,7 @@
     .line 78
     .line 79
     :goto_2
-    iget-object v5, p0, Lgz4;->a:[B
+    iget-object v5, p0, Lx25;->a:[B
 
     .line 80
     .line 81
@@ -9093,7 +9094,7 @@
 
     .line 85
     .line 86
-    invoke-static {v5}, Lgz4;->e(B)Z
+    invoke-static {v5}, Lx25;->f(B)Z
 
     .line 87
     .line 88
@@ -9141,11 +9142,11 @@
 
     .line 107
     :try_start_1
-    new-instance v2, Lgz4;
+    new-instance v2, Lx25;
 
     .line 108
     .line 109
-    invoke-direct {v2, v1}, Lgz4;-><init>([B)V
+    invoke-direct {v2, v1}, Lx25;-><init>([B)V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_2
 
@@ -9164,7 +9165,7 @@
 
     .line 116
     :try_start_3
-    invoke-static {v2}, Lorg/telegram/ui/Wallet/WalletEngine2;->secretPhraseToPublicKey(Lgz4;)[B
+    invoke-static {v2}, Lorg/telegram/ui/Wallet/WalletEngine2;->secretPhraseToPublicKey(Lx25;)[B
 
     .line 117
     .line 118
@@ -9174,7 +9175,7 @@
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
     .line 120
-    invoke-virtual {v2}, Lgz4;->close()V
+    invoke-virtual {v2}, Lx25;->close()V
 
     .line 121
     .line 122
@@ -9187,7 +9188,7 @@
 
     .line 125
     :try_start_4
-    invoke-virtual {v2}, Lgz4;->close()V
+    invoke-virtual {v2}, Lx25;->close()V
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_1
 
@@ -9244,7 +9245,7 @@
 
     .line 144
     .line 145
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 146
     .line 147
@@ -9252,7 +9253,7 @@
     return-object v0
 .end method
 
-.method public static secretPhraseToPublicKey(Lgz4;)[B
+.method public static secretPhraseToPublicKey(Lx25;)[B
     .locals 2
 
     .line 1
@@ -9260,7 +9261,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lgz4;->d()Z
+    invoke-virtual {p0}, Lx25;->e()Z
 
     .line 4
     .line 5
@@ -9272,7 +9273,7 @@
 
     .line 8
     .line 9
-    invoke-virtual {p0}, Lgz4;->c()[B
+    invoke-virtual {p0}, Lx25;->d()[B
 
     .line 10
     .line 11
@@ -9319,7 +9320,7 @@
 
     .line 28
     .line 29
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 30
     .line 31
@@ -9400,7 +9401,7 @@
     return-void
 .end method
 
-.method public static signData(Lgz4;Lorg/telegram/tgnet/tl/TL_wallet$tonConnectSession;Ljava/lang/String;[BLorg/json/JSONObject;Ljava/lang/String;I)Lorg/json/JSONObject;
+.method public static signData(Lx25;Llhc;Ljava/lang/String;[BLorg/json/JSONObject;Ljava/lang/String;I)Lorg/json/JSONObject;
     .locals 2
 
     .line 1
@@ -9449,7 +9450,7 @@
     move-result-object v0
 
     .line 24
-    invoke-static {p0, p1, p2, p3, v0}, Lorg/telegram/ui/Wallet/WalletEngine2;->tonConnectCrypto(Lgz4;Lorg/telegram/tgnet/tl/TL_wallet$tonConnectSession;Ljava/lang/String;[BLorg/json/JSONObject;)Lorg/json/JSONObject;
+    invoke-static {p0, p1, p2, p3, v0}, Lorg/telegram/ui/Wallet/WalletEngine2;->tonConnectCrypto(Lx25;Llhc;Ljava/lang/String;[BLorg/json/JSONObject;)Lorg/json/JSONObject;
 
     .line 25
     .line 26
@@ -9541,11 +9542,11 @@
     return-object p0
 .end method
 
-.method public static synthetic t(Lo8c;)V
+.method public static synthetic t(Lmwe;Ljava/lang/Long;Ljava/lang/String;)V
     .locals 0
 
     .line 1
-    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$emulateRotateKey$31(Lo8c;)V
+    invoke-static {p0, p1, p2}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$balance$16(Lmwe;Ljava/lang/Long;Ljava/lang/String;)V
 
     .line 2
     .line 3
@@ -10290,7 +10291,7 @@
     return-object p0
 .end method
 
-.method public static tonConnectCrypto(Lgz4;Lorg/telegram/tgnet/tl/TL_wallet$tonConnectSession;Ljava/lang/String;[BLorg/json/JSONObject;)Lorg/json/JSONObject;
+.method public static tonConnectCrypto(Lx25;Llhc;Ljava/lang/String;[BLorg/json/JSONObject;)Lorg/json/JSONObject;
     .locals 4
 
     .line 1
@@ -10301,7 +10302,7 @@
 
     .line 3
     .line 4
-    iget-object v1, p1, Lorg/telegram/tgnet/tl/TL_wallet$tonConnectSession;->nonce:[B
+    iget-object v1, p1, Llhc;->nonce:[B
 
     .line 5
     .line 6
@@ -10309,7 +10310,7 @@
 
     .line 7
     .line 8
-    iget-object v1, p1, Lorg/telegram/tgnet/tl/TL_wallet$tonConnectSession;->dapp_client_id:Ljava/lang/String;
+    iget-object v1, p1, Llhc;->dapp_client_id:Ljava/lang/String;
 
     .line 9
     .line 10
@@ -10338,7 +10339,7 @@
     .line 21
     .line 22
     .line 23
-    iget-object v1, p1, Lorg/telegram/tgnet/tl/TL_wallet$tonConnectSession;->nonce:[B
+    iget-object v1, p1, Llhc;->nonce:[B
 
     .line 24
     .line 25
@@ -10366,7 +10367,7 @@
 
     .line 36
     .line 37
-    iget-object p1, p1, Lorg/telegram/tgnet/tl/TL_wallet$tonConnectSession;->client_id:Ljava/lang/String;
+    iget-object p1, p1, Llhc;->client_id:Ljava/lang/String;
 
     .line 38
     .line 39
@@ -10401,7 +10402,7 @@
     .line 54
     .line 55
     .line 56
-    invoke-virtual {p0}, Lgz4;->c()[B
+    invoke-virtual {p0}, Lx25;->d()[B
 
     .line 57
     .line 58
@@ -10506,7 +10507,7 @@
 
     .line 105
     .line 106
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 107
     .line 108
@@ -10514,11 +10515,11 @@
     return-object v0
 .end method
 
-.method public static synthetic u(Lorg/telegram/ui/Wallet/WalletEngine2;Ls8c;Lorg/telegram/ui/Wallet/WalletEngine2$PreparedRotation;Ljava/lang/String;)V
+.method public static synthetic u(Ltwe;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2, p3}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareRotateKey$37(Ls8c;Lorg/telegram/ui/Wallet/WalletEngine2$PreparedRotation;Ljava/lang/String;)V
+    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$getTransactionByHash$43(Ltwe;)V
 
     .line 2
     .line 3
@@ -10526,11 +10527,11 @@
     return-void
 .end method
 
-.method public static synthetic v(Lorg/telegram/ui/Wallet/WalletEngine2;[BLl15;Ljava/lang/String;Ll15;Lo8c;)V
+.method public static synthetic v(Lmwe;)V
     .locals 0
 
     .line 1
-    invoke-direct/range {p0 .. p5}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareTonConnectTransferPair$8([BLl15;Ljava/lang/String;Ll15;Lo8c;)V
+    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$emulateRotateKey$31(Lmwe;)V
 
     .line 2
     .line 3
@@ -10538,7 +10539,31 @@
     return-void
 .end method
 
-.method public static synthetic w(Ljava/lang/Runnable;)Ljava/lang/Thread;
+.method public static synthetic w(Lorg/telegram/ui/Wallet/WalletEngine2;Lqwe;Lorg/telegram/ui/Wallet/WalletEngine2$PreparedRotation;Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1, p2, p3}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareRotateKey$37(Lqwe;Lorg/telegram/ui/Wallet/WalletEngine2$PreparedRotation;Ljava/lang/String;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static synthetic x(Lorg/telegram/ui/Wallet/WalletEngine2;[BLy45;Ljava/lang/String;Ly45;Lmwe;)V
+    .locals 0
+
+    .line 1
+    invoke-direct/range {p0 .. p5}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$prepareTonConnectTransferPair$8([BLy45;Ljava/lang/String;Ly45;Lmwe;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static synthetic y(Ljava/lang/Runnable;)Ljava/lang/Thread;
     .locals 0
 
     .line 1
@@ -10553,11 +10578,11 @@
     return-object p0
 .end method
 
-.method public static synthetic x(Lorg/telegram/ui/Wallet/WalletEngine2;Ljava/util/concurrent/atomic/AtomicBoolean;[B[BLjava/lang/String;JLo8c;)Ljava/lang/Void;
+.method public static synthetic z(Lorg/telegram/ui/Wallet/WalletEngine2;Ljava/util/concurrent/atomic/AtomicBoolean;[B[BLjava/lang/String;JLmwe;)Ljava/lang/Void;
     .locals 0
 
     .line 1
-    invoke-direct/range {p0 .. p7}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$emulateSend$19(Ljava/util/concurrent/atomic/AtomicBoolean;[B[BLjava/lang/String;JLo8c;)Ljava/lang/Void;
+    invoke-direct/range {p0 .. p7}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$emulateSend$19(Ljava/util/concurrent/atomic/AtomicBoolean;[B[BLjava/lang/String;JLmwe;)Ljava/lang/Void;
 
     .line 2
     .line 3
@@ -10568,38 +10593,14 @@
     return-object p0
 .end method
 
-.method public static synthetic y(Lo8c;Ljava/lang/String;Ljava/lang/String;)V
-    .locals 0
-
-    .line 1
-    invoke-static {p0, p1, p2}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$decryptTransactionComment$47(Lo8c;Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static synthetic z(Lv8c;)V
-    .locals 0
-
-    .line 1
-    invoke-static {p0}, Lorg/telegram/ui/Wallet/WalletEngine2;->lambda$previewSignMessage$12(Lv8c;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
 
 # virtual methods
-.method public declared-synchronized balance(Lo8c;)V
+.method public declared-synchronized balance(Lmwe;)V
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lo8c;",
+            "Lmwe;",
             ")V"
         }
     .end annotation
@@ -10613,14 +10614,14 @@
 
     .line 3
     .line 4
-    new-instance v1, Lmoc;
+    new-instance v1, Lvdf;
 
     .line 5
     .line 6
     const/4 v2, 0x2
 
     .line 7
-    invoke-direct {v1, p0, p1, v2}, Lmoc;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;Lo8c;B)V
+    invoke-direct {v1, p0, p1, v2}, Lvdf;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;Lmwe;B)V
 
     .line 8
     .line 9
@@ -10701,15 +10702,15 @@
 
     .line 17
     .line 18
-    new-instance v1, Ljgc;
+    new-instance v1, Lb7f;
 
     .line 19
     .line 20
-    const/16 v2, 0x12
+    const/16 v2, 0xc
 
     .line 21
     .line 22
-    invoke-direct {v1, p0, v2}, Ljgc;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v1, p0, v2}, Lb7f;-><init>(Ljava/lang/Object;B)V
 
     .line 23
     .line 24
@@ -10744,14 +10745,14 @@
     goto :goto_0
 .end method
 
-.method public decryptTransactionComment(Lgz4;Ljava/lang/String;Lo8c;)V
-    .locals 2
+.method public decryptTransactionComment(Lx25;Ljava/lang/String;Lmwe;)V
+    .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lgz4;",
+            "Lx25;",
             "Ljava/lang/String;",
-            "Lo8c;",
+            "Lmwe;",
             ")V"
         }
     .end annotation
@@ -10765,7 +10766,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p1}, Lgz4;->d()Z
+    invoke-virtual {p1}, Lx25;->e()Z
 
     .line 6
     .line 7
@@ -10801,7 +10802,7 @@
 
     .line 22
     .line 23
-    new-instance p0, Lky4;
+    new-instance p0, Ly15;
 
     .line 24
     .line 25
@@ -10809,12 +10810,12 @@
 
     .line 26
     .line 27
-    invoke-direct {p0, p3, p1}, Lky4;-><init>(Lo8c;B)V
+    invoke-direct {p0, p3, p1}, Ly15;-><init>(Lmwe;B)V
 
     .line 28
     .line 29
     .line 30
-    invoke-static {p0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 31
     .line 32
@@ -10823,131 +10824,156 @@
 
     .line 34
     :cond_0
-    invoke-virtual {p1}, Lgz4;->c()[B
+    invoke-virtual {p1}, Lx25;->d()[B
 
     .line 35
     .line 36
     .line 37
-    move-result-object p1
+    move-result-object v3
 
     .line 38
     :try_start_0
-    iget-object v0, p0, Lorg/telegram/ui/Wallet/WalletEngine2;->worker:Ljava/util/concurrent/ScheduledExecutorService;
+    iget-object p1, p0, Lorg/telegram/ui/Wallet/WalletEngine2;->worker:Ljava/util/concurrent/ScheduledExecutorService;
 
     .line 39
     .line 40
-    new-instance v1, Looc;
-
-    .line 41
-    .line 42
-    invoke-direct {v1, p0, p2, p1, p3}, Looc;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;Ljava/lang/String;[BLo8c;)V
-
-    .line 43
-    .line 44
-    .line 45
-    invoke-interface {v0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+    new-instance v0, Lzaf;
     :try_end_0
     .catch Ljava/util/concurrent/RejectedExecutionException; {:try_start_0 .. :try_end_0} :catch_0
 
+    .line 41
+    .line 42
+    const/4 v5, 0x3
+
+    .line 43
+    move-object v1, p0
+
+    .line 44
+    move-object v2, p2
+
+    .line 45
+    move-object v4, p3
+
     .line 46
+    :try_start_1
+    invoke-direct/range {v0 .. v5}, Lzaf;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+
     .line 47
     .line 48
-    return-void
-
     .line 49
-    :catch_0
-    const/4 p0, 0x0
+    invoke-interface {p1, v0}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+    :try_end_1
+    .catch Ljava/util/concurrent/RejectedExecutionException; {:try_start_1 .. :try_end_1} :catch_1
 
     .line 50
-    invoke-static {p1, p0}, Ljava/util/Arrays;->fill([BB)V
-
     .line 51
     .line 52
+    return-void
+
     .line 53
-    new-instance p0, Lky4;
+    :catch_0
+    move-object v4, p3
 
     .line 54
+    :catch_1
+    const/4 p0, 0x0
+
     .line 55
-    const/16 p1, 0xe
+    invoke-static {v3, p0}, Ljava/util/Arrays;->fill([BB)V
 
     .line 56
     .line 57
-    invoke-direct {p0, p3, p1}, Lky4;-><init>(Lo8c;B)V
-
     .line 58
+    new-instance p0, Ly15;
+
     .line 59
     .line 60
-    invoke-static {p0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    const/16 p1, 0xe
 
     .line 61
     .line 62
+    invoke-direct {p0, v4, p1}, Ly15;-><init>(Lmwe;B)V
+
     .line 63
-    return-void
-
     .line 64
-    :cond_1
-    new-instance p0, Lky4;
-
     .line 65
-    .line 66
-    const/16 p1, 0xc
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
+    .line 66
     .line 67
     .line 68
-    invoke-direct {p0, p3, p1}, Lky4;-><init>(Lo8c;B)V
-
-    .line 69
-    .line 70
-    .line 71
-    invoke-static {p0}, Lnl;->e3(Ljava/lang/Runnable;)V
-
-    .line 72
-    .line 73
-    .line 74
     return-void
 
-    .line 75
-    :cond_2
-    new-instance p0, Lky4;
+    .line 69
+    :cond_1
+    move-object v4, p3
 
+    .line 70
+    new-instance p0, Ly15;
+
+    .line 71
+    .line 72
+    const/16 p1, 0xc
+
+    .line 73
+    .line 74
+    invoke-direct {p0, v4, p1}, Ly15;-><init>(Lmwe;B)V
+
+    .line 75
     .line 76
     .line 77
-    const/16 p1, 0xb
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 78
     .line 79
-    invoke-direct {p0, p3, p1}, Lky4;-><init>(Lo8c;B)V
-
     .line 80
+    return-void
+
     .line 81
+    :cond_2
+    move-object v4, p3
+
     .line 82
-    invoke-static {p0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    new-instance p0, Ly15;
 
     .line 83
     .line 84
-    .line 85
-    return-void
+    const/16 p1, 0xb
 
+    .line 85
     .line 86
-    :cond_3
-    const-string p0, "Result callback is required"
+    invoke-direct {p0, v4, p1}, Ly15;-><init>(Lmwe;B)V
 
     .line 87
     .line 88
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
-
     .line 89
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
+
     .line 90
     .line 91
+    .line 92
+    return-void
+
+    .line 93
+    :cond_3
+    const-string p0, "Result callback is required"
+
+    .line 94
+    .line 95
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
+
+    .line 96
+    .line 97
+    .line 98
     return-void
 .end method
 
-.method public emulateRotateKey(Lo8c;)V
+.method public emulateRotateKey(Lmwe;)V
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lo8c;",
+            "Lmwe;",
             ")V"
         }
     .end annotation
@@ -10965,7 +10991,7 @@
 
     .line 6
     .line 7
-    new-instance p0, Lky4;
+    new-instance p0, Ly15;
 
     .line 8
     .line 9
@@ -10973,12 +10999,12 @@
 
     .line 10
     .line 11
-    invoke-direct {p0, p1, v0}, Lky4;-><init>(Lo8c;B)V
+    invoke-direct {p0, p1, v0}, Ly15;-><init>(Lmwe;B)V
 
     .line 12
     .line 13
     .line 14
-    invoke-static {p0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 15
     .line 16
@@ -10992,14 +11018,14 @@
 
     .line 19
     .line 20
-    new-instance v1, Lmoc;
+    new-instance v1, Lvdf;
 
     .line 21
     .line 22
     const/4 v2, 0x0
 
     .line 23
-    invoke-direct {v1, p0, p1, v2}, Lmoc;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;Lo8c;B)V
+    invoke-direct {v1, p0, p1, v2}, Lvdf;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;Lmwe;B)V
 
     .line 24
     .line 25
@@ -11015,7 +11041,7 @@
 
     .line 30
     :catch_0
-    new-instance p0, Lky4;
+    new-instance p0, Ly15;
 
     .line 31
     .line 32
@@ -11023,12 +11049,12 @@
 
     .line 33
     .line 34
-    invoke-direct {p0, p1, v0}, Lky4;-><init>(Lo8c;B)V
+    invoke-direct {p0, p1, v0}, Ly15;-><init>(Lmwe;B)V
 
     .line 35
     .line 36
     .line 37
-    invoke-static {p0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 38
     .line 39
@@ -11041,7 +11067,7 @@
 
     .line 42
     .line 43
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 44
     .line 45
@@ -11049,7 +11075,7 @@
     return-void
 .end method
 
-.method public emulateSend(Ljava/lang/String;JLjava/lang/String;[BLo8c;)Ljava/lang/Runnable;
+.method public emulateSend(Ljava/lang/String;JLjava/lang/String;[BLmwe;)Ljava/lang/Runnable;
     .locals 9
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -11058,7 +11084,7 @@
             "J",
             "Ljava/lang/String;",
             "[B",
-            "Lo8c;",
+            "Lmwe;",
             ")",
             "Ljava/lang/Runnable;"
         }
@@ -11109,7 +11135,7 @@
 
     .line 19
     .line 20
-    new-instance v0, Lsoc;
+    new-instance v0, Lzdf;
 
     .line 21
     .line 22
@@ -11128,7 +11154,7 @@
     move-object v8, p6
 
     .line 27
-    invoke-direct/range {v0 .. v8}, Lsoc;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;Ljava/util/concurrent/atomic/AtomicBoolean;[B[BLjava/lang/String;JLo8c;)V
+    invoke-direct/range {v0 .. v8}, Lzdf;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;Ljava/util/concurrent/atomic/AtomicBoolean;[B[BLjava/lang/String;JLmwe;)V
 
     .line 28
     .line 29
@@ -11157,26 +11183,26 @@
 
     .line 40
     :catch_0
-    new-instance p1, Ltoc;
+    new-instance p1, Laef;
 
     .line 41
     .line 42
-    invoke-direct {p1, v2, v8, p0}, Ltoc;-><init>(Ljava/util/concurrent/atomic/AtomicBoolean;Lo8c;B)V
+    invoke-direct {p1, v2, v8, p0}, Laef;-><init>(Ljava/util/concurrent/atomic/AtomicBoolean;Lmwe;B)V
 
     .line 43
     .line 44
     .line 45
-    invoke-static {p1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p1}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 46
     .line 47
     .line 48
     :goto_2
-    new-instance p1, Luoc;
+    new-instance p1, Lbef;
 
     .line 49
     .line 50
-    invoke-direct {p1, v2, p4, p0}, Luoc;-><init>(Ljava/util/concurrent/atomic/AtomicBoolean;Ljava/util/concurrent/FutureTask;B)V
+    invoke-direct {p1, v2, p4, p0}, Lbef;-><init>(Ljava/util/concurrent/atomic/AtomicBoolean;Ljava/util/concurrent/FutureTask;B)V
 
     .line 51
     .line 52
@@ -11184,7 +11210,7 @@
     return-object p1
 .end method
 
-.method public declared-synchronized emulateSendNFT(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lo8c;)Ljava/lang/Runnable;
+.method public declared-synchronized emulateSendNFT(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lmwe;)Ljava/lang/Runnable;
     .locals 9
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -11192,7 +11218,7 @@
             "Ljava/lang/String;",
             "Ljava/lang/String;",
             "Ljava/lang/String;",
-            "Lo8c;",
+            "Lmwe;",
             ")",
             "Ljava/lang/Runnable;"
         }
@@ -11216,7 +11242,7 @@
 
     .line 8
     .line 9
-    new-instance v0, Lrwb;
+    new-instance v0, Like;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -11241,7 +11267,7 @@
 
     .line 17
     :try_start_1
-    invoke-direct/range {v0 .. v7}, Lrwb;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct/range {v0 .. v7}, Like;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 18
     .line 19
@@ -11259,19 +11285,19 @@
 
     .line 26
     .line 27
-    new-instance p0, Ltoc;
+    new-instance p0, Laef;
 
     .line 28
     .line 29
     const/4 p1, 0x1
 
     .line 30
-    invoke-direct {p0, v2, v6, p1}, Ltoc;-><init>(Ljava/util/concurrent/atomic/AtomicBoolean;Lo8c;B)V
+    invoke-direct {p0, v2, v6, p1}, Laef;-><init>(Ljava/util/concurrent/atomic/AtomicBoolean;Lmwe;B)V
 
     .line 31
     .line 32
     .line 33
-    invoke-static {p0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
@@ -11300,32 +11326,32 @@
     .line 43
     :catch_0
     :try_start_3
-    new-instance p0, Ltoc;
+    new-instance p0, Laef;
 
     .line 44
     .line 45
     const/4 p1, 0x2
 
     .line 46
-    invoke-direct {p0, v2, v6, p1}, Ltoc;-><init>(Ljava/util/concurrent/atomic/AtomicBoolean;Lo8c;B)V
+    invoke-direct {p0, v2, v6, p1}, Laef;-><init>(Ljava/util/concurrent/atomic/AtomicBoolean;Lmwe;B)V
 
     .line 47
     .line 48
     .line 49
-    invoke-static {p0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 50
     .line 51
     .line 52
     :goto_0
-    new-instance p0, Luoc;
+    new-instance p0, Lbef;
 
     .line 53
     .line 54
     const/4 p1, 0x1
 
     .line 55
-    invoke-direct {p0, v2, v8, p1}, Luoc;-><init>(Ljava/util/concurrent/atomic/AtomicBoolean;Ljava/util/concurrent/FutureTask;B)V
+    invoke-direct {p0, v2, v8, p1}, Lbef;-><init>(Ljava/util/concurrent/atomic/AtomicBoolean;Ljava/util/concurrent/FutureTask;B)V
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
@@ -11365,14 +11391,14 @@
     goto :goto_1
 .end method
 
-.method public declared-synchronized emulateSendNFT(Ljava/lang/String;Ljava/lang/String;Lo8c;)Ljava/lang/Runnable;
+.method public declared-synchronized emulateSendNFT(Ljava/lang/String;Ljava/lang/String;Lmwe;)Ljava/lang/Runnable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/String;",
             "Ljava/lang/String;",
-            "Lo8c;",
+            "Lmwe;",
             ")",
             "Ljava/lang/Runnable;"
         }
@@ -11384,7 +11410,7 @@
 
     .line 67
     :try_start_0
-    invoke-virtual {p0, p1, p2, v0, p3}, Lorg/telegram/ui/Wallet/WalletEngine2;->emulateSendNFT(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lo8c;)Ljava/lang/Runnable;
+    invoke-virtual {p0, p1, p2, v0, p3}, Lorg/telegram/ui/Wallet/WalletEngine2;->emulateSendNFT(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lmwe;)Ljava/lang/Runnable;
 
     move-result-object p1
     :try_end_0
@@ -11408,13 +11434,13 @@
     goto :goto_0
 .end method
 
-.method public getTransactionByHash(Ljava/lang/String;Lv8c;)V
+.method public getTransactionByHash(Ljava/lang/String;Ltwe;)V
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/String;",
-            "Lv8c;",
+            "Ltwe;",
             ")V"
         }
     .end annotation
@@ -11453,11 +11479,11 @@
 
     .line 16
     .line 17
-    new-instance v1, Lroc;
+    new-instance v1, Lydf;
 
     .line 18
     .line 19
-    invoke-direct {v1, p0, p1, p2}, Lroc;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;Ljava/lang/String;Lv8c;)V
+    invoke-direct {v1, p0, p1, p2}, Lydf;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;Ljava/lang/String;Ltwe;)V
 
     .line 20
     .line 21
@@ -11473,7 +11499,7 @@
 
     .line 26
     :catch_0
-    new-instance p0, Lh31;
+    new-instance p0, Ly31;
 
     .line 27
     .line 28
@@ -11481,12 +11507,12 @@
 
     .line 29
     .line 30
-    invoke-direct {p0, p2, p1}, Lh31;-><init>(Lv8c;B)V
+    invoke-direct {p0, p2, p1}, Ly31;-><init>(Ltwe;B)V
 
     .line 31
     .line 32
     .line 33
-    invoke-static {p0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 34
     .line 35
@@ -11495,7 +11521,7 @@
 
     .line 37
     :cond_0
-    new-instance p0, Lh31;
+    new-instance p0, Ly31;
 
     .line 38
     .line 39
@@ -11503,12 +11529,12 @@
 
     .line 40
     .line 41
-    invoke-direct {p0, p2, p1}, Lh31;-><init>(Lv8c;B)V
+    invoke-direct {p0, p2, p1}, Ly31;-><init>(Ltwe;B)V
 
     .line 42
     .line 43
     .line 44
-    invoke-static {p0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 45
     .line 46
@@ -11521,7 +11547,7 @@
 
     .line 49
     .line 50
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 51
     .line 52
@@ -11529,14 +11555,14 @@
     return-void
 .end method
 
-.method public prepareRotateKey(Lgz4;Ljava/lang/String;Ls8c;)V
+.method public prepareRotateKey(Lx25;Ljava/lang/String;Lqwe;)V
     .locals 8
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lgz4;",
+            "Lx25;",
             "Ljava/lang/String;",
-            "Ls8c;",
+            "Lqwe;",
             ")V"
         }
     .end annotation
@@ -11557,16 +11583,16 @@
 
     .line 7
     .line 8
-    new-instance p0, Lqoc;
+    new-instance p0, Lxdf;
 
     .line 9
     .line 10
-    invoke-direct {p0, p3, v1}, Lqoc;-><init>(Ls8c;B)V
+    invoke-direct {p0, p3, v1}, Lxdf;-><init>(Lqwe;B)V
 
     .line 11
     .line 12
     .line 13
-    invoke-static {p0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 14
     .line 15
@@ -11579,7 +11605,7 @@
 
     .line 18
     .line 19
-    invoke-virtual {p1}, Lgz4;->d()Z
+    invoke-virtual {p1}, Lx25;->e()Z
 
     .line 20
     .line 21
@@ -11591,7 +11617,7 @@
 
     .line 24
     .line 25
-    invoke-virtual {p1}, Lgz4;->c()[B
+    invoke-virtual {p1}, Lx25;->d()[B
 
     .line 26
     .line 27
@@ -11604,13 +11630,13 @@
 
     .line 30
     .line 31
-    new-instance v2, Looc;
+    new-instance v2, Lzaf;
     :try_end_0
     .catch Ljava/util/concurrent/RejectedExecutionException; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 32
     .line 33
-    const/4 v7, 0x2
+    const/4 v7, 0x4
 
     .line 34
     move-object v3, p0
@@ -11623,7 +11649,7 @@
 
     .line 37
     :try_start_1
-    invoke-direct/range {v2 .. v7}, Looc;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct/range {v2 .. v7}, Lzaf;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 38
     .line 39
@@ -11648,19 +11674,19 @@
     .line 46
     .line 47
     .line 48
-    new-instance p0, Lqoc;
+    new-instance p0, Lxdf;
 
     .line 49
     .line 50
     const/4 p1, 0x2
 
     .line 51
-    invoke-direct {p0, v6, p1}, Lqoc;-><init>(Ls8c;B)V
+    invoke-direct {p0, v6, p1}, Lxdf;-><init>(Lqwe;B)V
 
     .line 52
     .line 53
     .line 54
-    invoke-static {p0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 55
     .line 56
@@ -11672,19 +11698,19 @@
     move-object v6, p3
 
     .line 59
-    new-instance p0, Lqoc;
+    new-instance p0, Lxdf;
 
     .line 60
     .line 61
     const/4 p1, 0x1
 
     .line 62
-    invoke-direct {p0, v6, p1}, Lqoc;-><init>(Ls8c;B)V
+    invoke-direct {p0, v6, p1}, Lxdf;-><init>(Lqwe;B)V
 
     .line 63
     .line 64
     .line 65
-    invoke-static {p0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 66
     .line 67
@@ -11697,7 +11723,7 @@
 
     .line 70
     .line 71
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 72
     .line 73
@@ -11705,18 +11731,18 @@
     return-void
 .end method
 
-.method public prepareSend(Lgz4;Ljava/lang/String;JLjava/lang/String;[BLjava/lang/String;Lq8c;)V
+.method public prepareSend(Lx25;Ljava/lang/String;JLjava/lang/String;[BLjava/lang/String;Lowe;)V
     .locals 11
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lgz4;",
+            "Lx25;",
             "Ljava/lang/String;",
             "J",
             "Ljava/lang/String;",
             "[B",
             "Ljava/lang/String;",
-            "Lq8c;",
+            "Lowe;",
             ")V"
         }
     .end annotation
@@ -11742,19 +11768,19 @@
 
     .line 10
     .line 11
-    new-instance p0, Lkoc;
+    new-instance p0, Ltdf;
 
     .line 12
     .line 13
     const/4 p1, 0x1
 
     .line 14
-    invoke-direct {p0, v9, p1}, Lkoc;-><init>(Lq8c;B)V
+    invoke-direct {p0, v9, p1}, Ltdf;-><init>(Lowe;B)V
 
     .line 15
     .line 16
     .line 17
-    invoke-static {p0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 18
     .line 19
@@ -11767,7 +11793,7 @@
 
     .line 22
     .line 23
-    invoke-virtual {p1}, Lgz4;->d()Z
+    invoke-virtual {p1}, Lx25;->e()Z
 
     .line 24
     .line 25
@@ -11809,7 +11835,7 @@
 
     .line 41
     :goto_0
-    invoke-virtual {p1}, Lgz4;->c()[B
+    invoke-virtual {p1}, Lx25;->d()[B
 
     .line 42
     .line 43
@@ -11850,7 +11876,7 @@
 
     .line 57
     .line 58
-    new-instance v0, Lrc3;
+    new-instance v0, Lde3;
 
     .line 59
     .line 60
@@ -11870,7 +11896,7 @@
 
     .line 65
     .line 66
-    invoke-direct/range {v0 .. v10}, Lrc3;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;J[BLjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct/range {v0 .. v10}, Lde3;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;J[BLjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 67
     .line 68
@@ -11894,16 +11920,16 @@
     .line 75
     .line 76
     .line 77
-    new-instance p1, Lkoc;
+    new-instance p1, Ltdf;
 
     .line 78
     .line 79
-    invoke-direct {p1, v9, p0}, Lkoc;-><init>(Lq8c;B)V
+    invoke-direct {p1, v9, p0}, Ltdf;-><init>(Lowe;B)V
 
     .line 80
     .line 81
     .line 82
-    invoke-static {p1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p1}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 83
     .line 84
@@ -11912,19 +11938,19 @@
 
     .line 86
     :cond_3
-    new-instance p0, Lkoc;
+    new-instance p0, Ltdf;
 
     .line 87
     .line 88
     const/4 p1, 0x2
 
     .line 89
-    invoke-direct {p0, v9, p1}, Lkoc;-><init>(Lq8c;B)V
+    invoke-direct {p0, v9, p1}, Ltdf;-><init>(Lowe;B)V
 
     .line 90
     .line 91
     .line 92
-    invoke-static {p0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 93
     .line 94
@@ -11937,7 +11963,7 @@
 
     .line 97
     .line 98
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 99
     .line 100
@@ -11945,16 +11971,16 @@
     return-void
 .end method
 
-.method public declared-synchronized prepareSendNFT(Lgz4;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lo8c;)V
+.method public declared-synchronized prepareSendNFT(Lx25;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lmwe;)V
     .locals 9
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lgz4;",
+            "Lx25;",
             "Ljava/lang/String;",
             "Ljava/lang/String;",
             "Ljava/lang/String;",
-            "Lo8c;",
+            "Lmwe;",
             ")V"
         }
     .end annotation
@@ -11976,7 +12002,7 @@
 
     .line 7
     .line 8
-    invoke-virtual {p1}, Lgz4;->d()Z
+    invoke-virtual {p1}, Lx25;->e()Z
 
     .line 9
     .line 10
@@ -11988,7 +12014,7 @@
 
     .line 13
     .line 14
-    invoke-virtual {p1}, Lgz4;->c()[B
+    invoke-virtual {p1}, Lx25;->d()[B
 
     .line 15
     .line 16
@@ -12003,14 +12029,14 @@
 
     .line 19
     .line 20
-    new-instance v1, Lhv9;
+    new-instance v1, Lbs9;
     :try_end_1
     .catch Ljava/util/concurrent/RejectedExecutionException; {:try_start_1 .. :try_end_1} :catch_0
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     .line 21
     .line 22
-    const/16 v8, 0xf
+    const/16 v8, 0x11
 
     .line 23
     .line 24
@@ -12030,7 +12056,7 @@
 
     .line 29
     :try_start_2
-    invoke-direct/range {v1 .. v8}, Lhv9;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct/range {v1 .. v8}, Lbs9;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 30
     .line 31
@@ -12063,7 +12089,7 @@
     .line 40
     .line 41
     .line 42
-    new-instance p0, Lky4;
+    new-instance p0, Ly15;
 
     .line 43
     .line 44
@@ -12071,12 +12097,12 @@
 
     .line 45
     .line 46
-    invoke-direct {p0, v7, p1}, Lky4;-><init>(Lo8c;B)V
+    invoke-direct {p0, v7, p1}, Ly15;-><init>(Lmwe;B)V
 
     .line 47
     .line 48
     .line 49
-    invoke-static {p0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
@@ -12098,19 +12124,19 @@
 
     .line 56
     :try_start_4
-    new-instance p0, Lmoc;
+    new-instance p0, Lvdf;
 
     .line 57
     .line 58
     const/4 p1, 0x1
 
     .line 59
-    invoke-direct {p0, v2, v7, p1}, Lmoc;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;Lo8c;B)V
+    invoke-direct {p0, v2, v7, p1}, Lvdf;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;Lmwe;B)V
 
     .line 60
     .line 61
     .line 62
-    invoke-static {p0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_1
 
@@ -12150,15 +12176,15 @@
     goto :goto_1
 .end method
 
-.method public declared-synchronized prepareSendNFT(Lgz4;Ljava/lang/String;Ljava/lang/String;Lo8c;)V
+.method public declared-synchronized prepareSendNFT(Lx25;Ljava/lang/String;Ljava/lang/String;Lmwe;)V
     .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lgz4;",
+            "Lx25;",
             "Ljava/lang/String;",
             "Ljava/lang/String;",
-            "Lo8c;",
+            "Lmwe;",
             ")V"
         }
     .end annotation
@@ -12179,7 +12205,7 @@
 
     .line 74
     :try_start_0
-    invoke-virtual/range {v1 .. v6}, Lorg/telegram/ui/Wallet/WalletEngine2;->prepareSendNFT(Lgz4;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lo8c;)V
+    invoke-virtual/range {v1 .. v6}, Lorg/telegram/ui/Wallet/WalletEngine2;->prepareSendNFT(Lx25;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lmwe;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -12204,21 +12230,21 @@
     goto :goto_0
 .end method
 
-.method public prepareTonConnectTransfer(Lgz4;Ll15;Ljava/lang/String;Lo8c;)V
+.method public prepareTonConnectTransfer(Lx25;Ly45;Ljava/lang/String;Lmwe;)V
     .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lgz4;",
-            "Ll15;",
+            "Lx25;",
+            "Ly45;",
             "Ljava/lang/String;",
-            "Lo8c;",
+            "Lmwe;",
             ")V"
         }
     .end annotation
 
     .line 1
-    invoke-virtual {p1}, Lgz4;->c()[B
+    invoke-virtual {p1}, Lx25;->d()[B
 
     .line 2
     .line 3
@@ -12231,7 +12257,7 @@
 
     .line 6
     .line 7
-    new-instance v0, Lloc;
+    new-instance v0, Ludf;
     :try_end_0
     .catch Ljava/util/concurrent/RejectedExecutionException; {:try_start_0 .. :try_end_0} :catch_1
 
@@ -12253,7 +12279,7 @@
 
     .line 14
     :try_start_1
-    invoke-direct/range {v0 .. v6}, Lloc;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;[BLl15;Ljava/lang/String;Lo8c;B)V
+    invoke-direct/range {v0 .. v6}, Ludf;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;[BLy45;Ljava/lang/String;Lmwe;B)V
 
     .line 15
     .line 16
@@ -12302,7 +12328,7 @@
 
     .line 32
     .line 33
-    invoke-static {p1, p0}, Lm15;->h(Ljava/lang/String;Ljava/lang/Exception;)Ljava/lang/String;
+    invoke-static {p1, p0}, Lz45;->h(Ljava/lang/String;Ljava/lang/Exception;)Ljava/lang/String;
 
     .line 34
     .line 35
@@ -12310,19 +12336,19 @@
     move-result-object p0
 
     .line 37
-    new-instance p1, Lizb;
+    new-instance p1, Lene;
 
     .line 38
     .line 39
     const/4 p2, 0x2
 
     .line 40
-    invoke-direct {p1, v5, p0, p2}, Lizb;-><init>(Lo8c;Ljava/lang/String;B)V
+    invoke-direct {p1, v5, p0, p2}, Lene;-><init>(Lmwe;Ljava/lang/String;B)V
 
     .line 41
     .line 42
     .line 43
-    invoke-static {p1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p1}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 44
     .line 45
@@ -12330,22 +12356,22 @@
     return-void
 .end method
 
-.method public prepareTonConnectTransferPair(Lgz4;Ll15;Ll15;Ljava/lang/String;Lo8c;)V
-    .locals 7
+.method public prepareTonConnectTransferPair(Lx25;Ly45;Ly45;Ljava/lang/String;Lmwe;)V
+    .locals 8
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lgz4;",
-            "Ll15;",
-            "Ll15;",
+            "Lx25;",
+            "Ly45;",
+            "Ly45;",
             "Ljava/lang/String;",
-            "Lo8c;",
+            "Lmwe;",
             ")V"
         }
     .end annotation
 
     .line 1
-    invoke-virtual {p1}, Lgz4;->c()[B
+    invoke-virtual {p1}, Lx25;->d()[B
 
     .line 2
     .line 3
@@ -12358,112 +12384,116 @@
 
     .line 6
     .line 7
-    new-instance v0, Lhv9;
+    new-instance v0, Lbs9;
     :try_end_0
     .catch Ljava/util/concurrent/RejectedExecutionException; {:try_start_0 .. :try_end_0} :catch_1
 
     .line 8
     .line 9
-    move-object v1, p0
+    const/16 v7, 0x10
 
     .line 10
-    move-object v3, p2
-
     .line 11
-    move-object v5, p3
+    move-object v1, p0
 
     .line 12
-    move-object v4, p4
+    move-object v3, p2
 
     .line 13
-    move-object v6, p5
+    move-object v5, p3
 
     .line 14
-    :try_start_1
-    invoke-direct/range {v0 .. v6}, Lhv9;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;[BLl15;Ljava/lang/String;Ll15;Lo8c;)V
+    move-object v4, p4
 
     .line 15
+    move-object v6, p5
+
     .line 16
+    :try_start_1
+    invoke-direct/range {v0 .. v7}, Lbs9;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+
     .line 17
+    .line 18
+    .line 19
     invoke-interface {p1, v0}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
     :try_end_1
     .catch Ljava/util/concurrent/RejectedExecutionException; {:try_start_1 .. :try_end_1} :catch_0
 
-    .line 18
-    .line 19
     .line 20
+    .line 21
+    .line 22
     return-void
 
-    .line 21
+    .line 23
     :catch_0
     move-exception v0
 
-    .line 22
+    .line 24
     :goto_0
     move-object p0, v0
 
-    .line 23
+    .line 25
     goto :goto_1
 
-    .line 24
+    .line 26
     :catch_1
     move-exception v0
 
-    .line 25
+    .line 27
     move-object v6, p5
 
-    .line 26
+    .line 28
     goto :goto_0
 
-    .line 27
+    .line 29
     :goto_1
     const/4 p1, 0x0
 
-    .line 28
+    .line 30
     invoke-static {v2, p1}, Ljava/util/Arrays;->fill([BB)V
 
-    .line 29
-    .line 30
     .line 31
-    const-string p1, "schedule transaction signing"
-
     .line 32
     .line 33
-    invoke-static {p1, p0}, Lm15;->h(Ljava/lang/String;Ljava/lang/Exception;)Ljava/lang/String;
+    const-string p1, "schedule transaction signing"
 
     .line 34
     .line 35
+    invoke-static {p1, p0}, Lz45;->h(Ljava/lang/String;Ljava/lang/Exception;)Ljava/lang/String;
+
     .line 36
+    .line 37
+    .line 38
     move-result-object p0
 
-    .line 37
-    new-instance p1, Lizb;
-
-    .line 38
     .line 39
-    const/4 p2, 0x1
+    new-instance p1, Lene;
 
     .line 40
-    invoke-direct {p1, v6, p0, p2}, Lizb;-><init>(Lo8c;Ljava/lang/String;B)V
-
     .line 41
-    .line 42
-    .line 43
-    invoke-static {p1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    const/4 p2, 0x1
 
+    .line 42
+    invoke-direct {p1, v6, p0, p2}, Lene;-><init>(Lmwe;Ljava/lang/String;B)V
+
+    .line 43
     .line 44
     .line 45
+    invoke-static {p1}, Lgm;->h3(Ljava/lang/Runnable;)V
+
     .line 46
+    .line 47
+    .line 48
     return-void
 .end method
 
-.method public previewSignMessage(Ll15;Lv8c;)V
+.method public previewSignMessage(Ly45;Ltwe;)V
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ll15;",
-            "Lv8c;",
+            "Ly45;",
+            "Ltwe;",
             ")V"
         }
     .end annotation
@@ -12474,15 +12504,15 @@
 
     .line 2
     .line 3
-    new-instance v1, Lzob;
+    new-instance v1, Lk1f;
 
     .line 4
     .line 5
-    const/16 v2, 0x1d
+    const/16 v2, 0xc
 
     .line 6
     .line 7
-    invoke-direct {v1, p0, p1, p2, v2}, Lzob;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v1, p0, p1, p2, v2}, Lk1f;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 8
     .line 9
@@ -12498,7 +12528,7 @@
 
     .line 14
     :catch_0
-    new-instance p0, Lh31;
+    new-instance p0, Ly31;
 
     .line 15
     .line 16
@@ -12506,12 +12536,12 @@
 
     .line 17
     .line 18
-    invoke-direct {p0, p2, p1}, Lh31;-><init>(Lv8c;B)V
+    invoke-direct {p0, p2, p1}, Ly31;-><init>(Ltwe;B)V
 
     .line 19
     .line 20
     .line 21
-    invoke-static {p0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 22
     .line 23
@@ -12519,13 +12549,13 @@
     return-void
 .end method
 
-.method public previewTonConnect(Ll15;Lo8c;)V
-    .locals 2
+.method public previewTonConnect(Ly45;Lmwe;)V
+    .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ll15;",
-            "Lo8c;",
+            "Ly45;",
+            "Lmwe;",
             ")V"
         }
     .end annotation
@@ -12536,69 +12566,73 @@
 
     .line 2
     .line 3
-    new-instance v1, Lpoc;
+    new-instance v1, Lk1f;
 
     .line 4
     .line 5
-    invoke-direct {v1, p0, p1, p2}, Lpoc;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;Ll15;Lo8c;)V
+    const/16 v2, 0xf
 
     .line 6
     .line 7
+    invoke-direct {v1, p0, p1, p2, v2}, Lk1f;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+
     .line 8
+    .line 9
+    .line 10
     invoke-interface {v0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
     :try_end_0
     .catch Ljava/util/concurrent/RejectedExecutionException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 9
-    .line 10
     .line 11
+    .line 12
+    .line 13
     return-void
 
-    .line 12
+    .line 14
     :catch_0
     move-exception p0
 
-    .line 13
-    const-string p1, "schedule transaction preview"
-
-    .line 14
     .line 15
-    invoke-static {p1, p0}, Lm15;->h(Ljava/lang/String;Ljava/lang/Exception;)Ljava/lang/String;
+    const-string p1, "schedule transaction preview"
 
     .line 16
     .line 17
+    invoke-static {p1, p0}, Lz45;->h(Ljava/lang/String;Ljava/lang/Exception;)Ljava/lang/String;
+
     .line 18
+    .line 19
+    .line 20
     move-result-object p0
 
-    .line 19
-    new-instance p1, Lizb;
-
-    .line 20
     .line 21
-    const/4 v0, 0x3
+    new-instance p1, Lene;
 
     .line 22
-    invoke-direct {p1, p2, p0, v0}, Lizb;-><init>(Lo8c;Ljava/lang/String;B)V
-
     .line 23
-    .line 24
-    .line 25
-    invoke-static {p1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    const/4 v0, 0x3
 
+    .line 24
+    invoke-direct {p1, p2, p0, v0}, Lene;-><init>(Lmwe;Ljava/lang/String;B)V
+
+    .line 25
     .line 26
     .line 27
+    invoke-static {p1}, Lgm;->h3(Ljava/lang/Runnable;)V
+
     .line 28
+    .line 29
+    .line 30
     return-void
 .end method
 
-.method public rotateKey(Lgz4;Lo8c;Lo8c;)V
+.method public rotateKey(Lx25;Lmwe;Lmwe;)V
     .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lgz4;",
-            "Lo8c;",
-            "Lo8c;",
+            "Lx25;",
+            "Lmwe;",
+            "Lmwe;",
             ")V"
         }
     .end annotation
@@ -12608,7 +12642,7 @@
 
     .line 2
     .line 3
-    invoke-direct {v2, p3, p2}, Lorg/telegram/ui/Wallet/WalletEngine2$RotationCallbacks;-><init>(Lo8c;Lo8c;)V
+    invoke-direct {v2, p3, p2}, Lorg/telegram/ui/Wallet/WalletEngine2$RotationCallbacks;-><init>(Lmwe;Lmwe;)V
 
     .line 4
     .line 5
@@ -12617,7 +12651,7 @@
 
     .line 7
     .line 8
-    invoke-virtual {p1}, Lgz4;->d()Z
+    invoke-virtual {p1}, Lx25;->e()Z
 
     .line 9
     .line 10
@@ -12633,7 +12667,7 @@
 
     .line 15
     .line 16
-    invoke-virtual {p1}, Lgz4;->c()[B
+    invoke-virtual {p1}, Lx25;->d()[B
 
     .line 17
     .line 18
@@ -12721,21 +12755,21 @@
     return-void
 .end method
 
-.method public signMessage(Lgz4;Ll15;Ljava/lang/String;Lo8c;)V
+.method public signMessage(Lx25;Ly45;Ljava/lang/String;Lmwe;)V
     .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lgz4;",
-            "Ll15;",
+            "Lx25;",
+            "Ly45;",
             "Ljava/lang/String;",
-            "Lo8c;",
+            "Lmwe;",
             ")V"
         }
     .end annotation
 
     .line 1
-    invoke-virtual {p1}, Lgz4;->c()[B
+    invoke-virtual {p1}, Lx25;->d()[B
 
     .line 2
     .line 3
@@ -12748,7 +12782,7 @@
 
     .line 6
     .line 7
-    new-instance v0, Lloc;
+    new-instance v0, Ludf;
     :try_end_0
     .catch Ljava/util/concurrent/RejectedExecutionException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -12770,7 +12804,7 @@
 
     .line 14
     :try_start_1
-    invoke-direct/range {v0 .. v6}, Lloc;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;[BLl15;Ljava/lang/String;Lo8c;B)V
+    invoke-direct/range {v0 .. v6}, Ludf;-><init>(Lorg/telegram/ui/Wallet/WalletEngine2;[BLy45;Ljava/lang/String;Lmwe;B)V
 
     .line 15
     .line 16
@@ -12798,7 +12832,7 @@
     .line 24
     .line 25
     .line 26
-    new-instance p0, Lky4;
+    new-instance p0, Ly15;
 
     .line 27
     .line 28
@@ -12806,12 +12840,12 @@
 
     .line 29
     .line 30
-    invoke-direct {p0, v5, p1}, Lky4;-><init>(Lo8c;B)V
+    invoke-direct {p0, v5, p1}, Ly15;-><init>(Lmwe;B)V
 
     .line 31
     .line 32
     .line 33
-    invoke-static {p0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 34
     .line 35

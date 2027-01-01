@@ -1,66 +1,51 @@
 package p000;
 
-import org.telegram.messenger.voip.VoIPService;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class iic implements Runnable {
+public final class iic extends rhc {
+    public long channel_id;
+    private int flags;
+    public ArrayList<Integer> messages;
+    public u6c saved_peer_id;
+    public int top_msg_id;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f30147a = 0;
-
-    /* renamed from: b */
-    public final /* synthetic */ int f30148b;
-
-    /* renamed from: c */
-    public final /* synthetic */ Object f30149c;
-
-    /* renamed from: d */
-    public final /* synthetic */ Object f30150d;
-
-    /* renamed from: e */
-    public final /* synthetic */ Object f30151e;
-
-    /* renamed from: f */
-    public final /* synthetic */ Object f30152f;
-
-    public /* synthetic */ iic(int i, String str, VoIPService voIPService, TLObject tLObject, TLRPC.TL_error tL_error) {
-        this.f30149c = voIPService;
-        this.f30150d = tLObject;
-        this.f30148b = i;
-        this.f30151e = str;
-        this.f30152f = tL_error;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateChannelReadMessagesContents";
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f30147a;
-        Object obj = this.f30152f;
-        Object obj2 = this.f30151e;
-        Object obj3 = this.f30150d;
-        int i = this.f30148b;
-        Object obj4 = this.f30149c;
-        switch (b) {
-            case 0:
-                ((VoIPService) obj4).lambda$startConferenceGroupCall$36((TLObject) obj3, i, (String) obj2, (TLRPC.TL_error) obj);
-                break;
-            default:
-                e90 e90Var = (e90) obj3;
-                TLRPC.User user = (TLRPC.User) obj2;
-                ((int[]) obj4)[0] = i;
-                e90Var.m6266q(user);
-                ((qb0) obj).m22579g(user, e90Var);
-                break;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.channel_id = inputSerializedData.readInt64(z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.top_msg_id = inputSerializedData.readInt32(z);
         }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.saved_peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        this.messages = Vector.deserializeInt(inputSerializedData, z);
     }
 
-    public /* synthetic */ iic(int[] iArr, int i, e90 e90Var, TLRPC.User user, qb0 qb0Var) {
-        this.f30149c = iArr;
-        this.f30148b = i;
-        this.f30150d = e90Var;
-        this.f30151e = user;
-        this.f30152f = qb0Var;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(636691703);
+        int flag = TLObject.setFlag(this.flags, 2, this.saved_peer_id != null);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeInt64(this.channel_id);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeInt32(this.top_msg_id);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.saved_peer_id.serializeToStream(outputSerializedData);
+        }
+        Vector.serializeInt(outputSerializedData, this.messages);
     }
 }

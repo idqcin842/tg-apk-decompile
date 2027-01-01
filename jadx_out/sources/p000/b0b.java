@@ -1,140 +1,301 @@
 package p000;
 
+import android.graphics.Bitmap;
+import android.graphics.BlurMaskFilter;
 import android.graphics.Canvas;
-import android.graphics.ColorFilter;
-import android.graphics.Rect;
+import android.graphics.CornerPathEffect;
+import android.graphics.Paint;
+import android.graphics.Path;
+import android.graphics.PathMeasure;
+import android.graphics.PorterDuff;
+import android.graphics.PorterDuffXfermode;
 import android.graphics.RectF;
-import android.graphics.drawable.Drawable;
-import java.util.ArrayList;
-import org.telegram.tgnet.TLRPC;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class b0b extends Drawable {
-
-    /* renamed from: a */
-    public final int f4115a;
+public final class b0b {
 
     /* renamed from: b */
-    public final int f4116b;
+    public boolean f3809b;
 
     /* renamed from: c */
-    public final C0135cm[] f4117c;
+    public int f3810c;
+
+    /* renamed from: d */
+    public Bitmap f3811d;
 
     /* renamed from: e */
-    public final boolean f4119e;
-
-    /* renamed from: d */
-    public int f4118d = zk7.f90703d4;
+    public Bitmap f3812e;
 
     /* renamed from: f */
-    public final RectF f4120f = new RectF();
+    public Bitmap f3813f;
 
     /* renamed from: g */
-    public boolean f4121g = false;
+    public Bitmap f3814g;
 
-    public b0b(int i, ArrayList arrayList, boolean z) {
-        this.f4119e = z;
-        int max = (int) Math.max(1.0d, Math.sqrt(arrayList.size()));
-        this.f4115a = max;
-        int min = Math.min(max * max, arrayList.size());
-        this.f4116b = min;
-        this.f4117c = new C0135cm[min];
-        if (!arrayList.isEmpty()) {
-            w07.m28801I2((TLRPC.Document) arrayList.get(0));
-        }
-        int i2 = max < 2 ? 1 : 0;
-        for (int i3 = 0; i3 < this.f4116b; i3++) {
-            this.f4117c[i3] = C0135cm.m4227l(i, i2, (TLRPC.Document) arrayList.get(i3));
-        }
-    }
+    /* renamed from: j */
+    public float f3817j;
+
+    /* renamed from: k */
+    public float f3818k;
+
+    /* renamed from: n */
+    public int f3821n;
+
+    /* renamed from: o */
+    public float[] f3822o;
+
+    /* renamed from: r */
+    public final Paint f3825r;
+
+    /* renamed from: s */
+    public final Paint f3826s;
+
+    /* renamed from: t */
+    public final /* synthetic */ e0b f3827t;
 
     /* renamed from: a */
-    public final void m2071a(g92 g92Var) {
-        for (int i = 0; i < this.f4116b; i++) {
-            this.f4117c[i].m4241o(g92Var);
-        }
+    public final C1025ln f3808a = new C1025ln(0.0f, (View) null, 0, 320, b03.f3708h);
+
+    /* renamed from: h */
+    public final RectF f3815h = new RectF();
+
+    /* renamed from: i */
+    public final RectF f3816i = new RectF();
+
+    /* renamed from: l */
+    private final Path f3819l = new Path();
+
+    /* renamed from: m */
+    private final Path f3820m = new Path();
+
+    /* renamed from: p */
+    public final Paint f3823p = new Paint(1);
+
+    /* renamed from: q */
+    public final Paint f3824q = new Paint(1);
+
+    public b0b(e0b e0bVar) {
+        this.f3827t = e0bVar;
+        new Paint(1);
+        this.f3825r = new Paint(1);
+        this.f3826s = new Paint(1);
     }
 
     /* renamed from: b */
-    public final boolean m2072b(ArrayList arrayList) {
-        C0135cm[] c0135cmArr = this.f4117c;
-        if (c0135cmArr.length == arrayList.size()) {
-            for (int i = 0; i < c0135cmArr.length; i++) {
-                TLRPC.Document document = c0135cmArr[i].f9020e;
-                if ((document == null ? 0L : document.f50268id) == ((TLRPC.Document) arrayList.get(i)).f50268id) {
-                }
-            }
-            return true;
-        }
-        return false;
-    }
-
-    /* renamed from: c */
-    public final void m2073c() {
-        this.f4121g = false;
-    }
-
-    /* renamed from: d */
-    public final void m2074d() {
-        this.f4121g = true;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void draw(Canvas canvas) {
-        C0135cm c0135cm;
-        if (this.f4118d <= 0) {
+    public final void m1832b(Canvas canvas, float f, float f2, View view) {
+        int width;
+        int height;
+        float f3;
+        this.f3808a.f41044a = view;
+        if (this.f3827t.f13906M == null || f2 <= 0.0f) {
             return;
         }
-        Rect bounds = getBounds();
-        RectF rectF = this.f4120f;
-        rectF.set(bounds);
-        float centerX = rectF.centerX() - (AbstractC1097nl.m16645M(48.0f) / 2.0f);
-        float centerY = rectF.centerY() - (AbstractC1097nl.m16645M(48.0f) / 2.0f);
-        int m16645M = AbstractC1097nl.m16645M(48.0f);
-        int i = this.f4115a;
-        float f = m16645M / i;
-        float m16645M2 = AbstractC1097nl.m16645M(48.0f) / i;
+        float m8848W1 = AbstractC0361gm.m8848W1(1.0f, 1.05f, this.f3808a.m15743e(this.f3809b)) * AbstractC0361gm.m8848W1(1.0f, 1.065f, f2);
+        int i = (this.f3810c / 90) % 2;
+        Bitmap bitmap = this.f3827t.f13906M;
+        if (i != 0) {
+            width = bitmap.getHeight();
+            height = this.f3827t.f13906M.getWidth();
+        } else {
+            width = bitmap.getWidth();
+            height = this.f3827t.f13906M.getHeight();
+        }
         canvas.save();
-        canvas.clipRect(centerX, centerY, AbstractC1097nl.m16645M(48.0f) + centerX, AbstractC1097nl.m16645M(48.0f) + centerY);
-        for (int i2 = 0; i2 < i; i2++) {
-            for (int i3 = 0; i3 < i; i3++) {
-                int i4 = (i2 * i) + i3;
-                if (i4 >= 0) {
-                    C0135cm[] c0135cmArr = this.f4117c;
-                    if (i4 < c0135cmArr.length && (c0135cm = c0135cmArr[i4]) != null) {
-                        c0135cm.setBounds((int) ((i3 * f) + centerX), (int) ((i2 * m16645M2) + centerY), (int) (((i3 + 1) * f) + centerX), (int) (((i2 + 1) * m16645M2) + centerY));
-                        c0135cmArr[i4].setAlpha(this.f4118d);
-                        c0135cmArr[i4].setColorFilter(this.f4119e ? gkb.f24193w3 : gkb.f24169v3);
-                        c0135cmArr[i4].draw(canvas);
+        float f4 = width;
+        float centerX = this.f3816i.centerX() / f4;
+        float f5 = this.f3817j;
+        float f6 = (centerX * f5) - (f5 / 2.0f);
+        float f7 = height;
+        float centerY = this.f3816i.centerY() / f7;
+        float f8 = this.f3818k;
+        canvas.scale(m8848W1, m8848W1, f6, (centerY * f8) - (f8 / 2.0f));
+        float f9 = 0.6f;
+        if (this.f3822o != null) {
+            float f10 = this.f3821n;
+            int i2 = (int) (f * f10);
+            int min = Math.min(500, (int) (f10 * 0.6f)) + i2;
+            if (this.f3821n > 0) {
+                while (i2 <= min) {
+                    float f11 = 1.0f - ((min - i2) / this.f3821n);
+                    if (f11 > 0.0f) {
+                        this.f3826s.setAlpha((int) (f11 * 10.2f * f2));
+                        f3 = f9;
+                        canvas.drawPoints(this.f3822o, (i2 % this.f3821n) << 1, 2, this.f3826s);
+                    } else {
+                        f3 = f9;
                     }
+                    i2++;
+                    f9 = f3;
                 }
+            }
+        }
+        float f12 = f9;
+        if (m1835e() != null) {
+            canvas.save();
+            canvas.rotate(this.f3810c);
+            canvas.scale((1.0f / f4) * this.f3817j, (1.0f / f7) * this.f3818k);
+            canvas.drawBitmap(m1835e(), (-this.f3827t.f13906M.getWidth()) / 2.0f, (-this.f3827t.f13906M.getHeight()) / 2.0f, (Paint) null);
+            canvas.restore();
+        }
+        if (this.f3822o != null) {
+            float f13 = this.f3821n;
+            int i3 = (int) (f * f13);
+            int min2 = Math.min(500, (int) (f13 * f12)) + i3;
+            if (this.f3821n > 0) {
+                for (int i4 = i3; i4 <= min2; i4++) {
+                    float f14 = (i4 - i3) / (min2 - i3);
+                    this.f3825r.setAlpha((int) (Math.min(1.0f, Math.min(f14, 1.0f - f14) * 4.0f) * 255.0f * f2));
+                    canvas.drawPoints(this.f3822o, (i4 % this.f3821n) << 1, 2, this.f3825r);
+                }
+            }
+        } else {
+            this.f3827t.f13937n.setPath(this.f3819l, false);
+            this.f3820m.reset();
+            float length = this.f3827t.f13937n.getLength();
+            if (length == 0.0f) {
+                return;
+            }
+            this.f3827t.f13930h.setAlpha((int) (255.0f * f2));
+            this.f3827t.f13927f.setAlpha((int) (f2 * 64.0f));
+            canvas.drawPath(this.f3820m, this.f3827t.f13927f);
+            float f15 = f + 0.2f;
+            this.f3827t.f13937n.getSegment(length * f, length * f15, this.f3820m, true);
+            canvas.drawPath(this.f3820m, this.f3827t.f13930h);
+            canvas.drawPath(this.f3820m, this.f3827t.f13930h);
+            if (f15 > 1.0f) {
+                this.f3820m.reset();
+                this.f3827t.f13937n.setPath(this.f3819l, false);
+                this.f3827t.f13937n.getSegment(0.0f, (f15 - 1.0f) * length, this.f3820m, true);
+                canvas.drawPath(this.f3820m, this.f3827t.f13930h);
+                canvas.drawPath(this.f3820m, this.f3827t.f13930h);
             }
         }
         canvas.restore();
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final int getIntrinsicHeight() {
-        return AbstractC1097nl.m16645M(48.0f);
+    /* renamed from: c */
+    public final void m1833c(float f, float f2, Canvas canvas, boolean z) {
+        if (this.f3827t.f13939o0 == null) {
+            return;
+        }
+        canvas.save();
+        canvas.clipPath(this.f3827t.f13939o0);
+        if (this.f3827t.f13906M != null) {
+            Paint paint = z ? this.f3824q : this.f3823p;
+            paint.setAlpha((int) (f2 * 255.0f));
+            paint.setStrokeWidth(AbstractC0361gm.m8796M(f));
+            canvas.drawPath(this.f3819l, paint);
+            if (this.f3827t.f13939o0 != null && z) {
+                canvas.clipPath(this.f3819l);
+                paint.setStrokeWidth(AbstractC0361gm.m8796M(f * 2.0f));
+                canvas.drawPath(this.f3827t.f13939o0, paint);
+            }
+        }
+        canvas.restore();
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final int getIntrinsicWidth() {
-        return AbstractC1097nl.m16645M(48.0f);
+    /* renamed from: d */
+    public final Bitmap m1834d() {
+        Bitmap bitmap = this.f3814g;
+        return bitmap != null ? bitmap : this.f3813f;
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final int getOpacity() {
-        return -2;
+    /* renamed from: e */
+    public final Bitmap m1835e() {
+        Bitmap bitmap = this.f3812e;
+        return bitmap != null ? bitmap : this.f3811d;
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void setAlpha(int i) {
-        this.f4118d = i;
+    /* renamed from: f */
+    public final void m1836f() {
+        PathMeasure pathMeasure = new PathMeasure();
+        pathMeasure.setPath(this.f3819l, true);
+        float length = pathMeasure.getLength();
+        int ceil = (int) Math.ceil(length / AbstractC0361gm.m8796M(2.0f));
+        this.f3821n = ceil;
+        this.f3822o = new float[ceil << 1];
+        float[] fArr = new float[2];
+        int i = 0;
+        while (true) {
+            int i2 = this.f3821n;
+            if (i >= i2) {
+                Paint.Style style = Paint.Style.FILL;
+                Paint paint = this.f3823p;
+                paint.setStyle(style);
+                paint.setColor(-1);
+                Paint.Join join = Paint.Join.ROUND;
+                paint.setStrokeJoin(join);
+                Paint.Cap cap = Paint.Cap.ROUND;
+                paint.setStrokeCap(cap);
+                paint.setPathEffect(new CornerPathEffect(AbstractC0361gm.m8796M(10.0f)));
+                Paint.Style style2 = Paint.Style.STROKE;
+                Paint paint2 = this.f3824q;
+                paint2.setStyle(style2);
+                paint2.setColor(-1);
+                paint2.setStrokeJoin(join);
+                paint2.setStrokeCap(cap);
+                paint2.setPathEffect(new CornerPathEffect(AbstractC0361gm.m8796M(10.0f)));
+                Paint paint3 = this.f3825r;
+                paint3.setStyle(style2);
+                paint3.setStrokeWidth(AbstractC0361gm.m8796M(4.0f));
+                paint3.setColor(-1);
+                paint3.setStrokeCap(cap);
+                float m8796M = AbstractC0361gm.m8796M(0.33f);
+                BlurMaskFilter.Blur blur = BlurMaskFilter.Blur.NORMAL;
+                paint3.setMaskFilter(new BlurMaskFilter(m8796M, blur));
+                Paint paint4 = this.f3826s;
+                paint4.setStyle(style2);
+                paint4.setColor(w7e.m30884q1(0.04f, -1));
+                paint4.setStrokeCap(cap);
+                paint4.setStrokeWidth(AbstractC0361gm.m8796M(20.0f));
+                paint4.setColor(w7e.m30884q1(0.04f, -1));
+                paint4.setMaskFilter(new BlurMaskFilter(AbstractC0361gm.m8796M(60.0f), blur));
+                return;
+            }
+            pathMeasure.getPosTan(((i / i2) * length) % length, fArr, null);
+            float[] fArr2 = this.f3822o;
+            int i3 = i << 1;
+            fArr2[i3] = fArr[0];
+            fArr2[i3 + 1] = fArr[1];
+            i++;
+        }
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void setColorFilter(ColorFilter colorFilter) {
+    /* renamed from: g */
+    public final Bitmap m1837g() {
+        Bitmap createBitmap = Bitmap.createBitmap(m1835e().getWidth(), m1835e().getHeight(), Bitmap.Config.ARGB_8888);
+        Canvas canvas = new Canvas(createBitmap);
+        canvas.drawColor(-16777216);
+        Paint paint = new Paint(3);
+        paint.setXfermode(new PorterDuffXfermode(PorterDuff.Mode.DST_OUT));
+        canvas.drawBitmap(m1835e(), 0.0f, 0.0f, paint);
+        return createBitmap;
+    }
+
+    /* renamed from: h */
+    public final void m1838h() {
+        this.f3819l.reset();
+        Bitmap bitmap = this.f3812e;
+        if (bitmap != null) {
+            bitmap.recycle();
+            this.f3812e = null;
+        }
+        Bitmap bitmap2 = this.f3811d;
+        if (bitmap2 != null) {
+            bitmap2.recycle();
+            this.f3811d = null;
+        }
+        Bitmap bitmap3 = this.f3814g;
+        if (bitmap3 != null) {
+            bitmap3.recycle();
+            this.f3814g = null;
+        }
+        Bitmap bitmap4 = this.f3813f;
+        if (bitmap4 != null) {
+            bitmap4.recycle();
+            this.f3813f = null;
+        }
     }
 }

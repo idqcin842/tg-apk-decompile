@@ -1,52 +1,29 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.content.Context;
+import android.widget.TextView;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class ye1 implements Runnable {
+public final class ye1 extends u38 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f86899a;
+    /* renamed from: K */
+    public final /* synthetic */ ze1 f89402K;
 
-    /* renamed from: b */
-    public final /* synthetic */ hf1 f86900b;
-
-    public /* synthetic */ ye1(hf1 hf1Var, byte b) {
-        this.f86899a = b;
-        this.f86900b = hf1Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public ye1(ze1 ze1Var, Context context, int i, long j, s7e s7eVar) {
+        super(i, j, s7eVar, context);
+        this.f89402K = ze1Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f86899a;
-        hf1 hf1Var = this.f86900b;
-        switch (b) {
-            case 0:
-                hf1Var.m10513m0(true);
-                break;
-            case 1:
-                hf1Var.f26886l0 = true;
-                hf1Var.m10514n0();
-                break;
-            case 2:
-                hf1Var.f26846E = null;
-                hf1Var.f26847F = null;
-                hf1Var.f26889n0 = null;
-                hf1Var.f26890o0 = null;
-                hf1Var.f26892q0 = null;
-                hf1Var.f26891p0 = null;
-                hf1Var.f26894r0 = 0.0d;
-                hf1Var.m10510j0(false, true);
-                hf1Var.f26878f.m22584n(null, null, hf1Var.f26900w, null);
-                hf1Var.f26888n.setAnimation(hf1Var.f26853L);
-                hf1Var.f26853L.m11200I(0);
-                break;
-            default:
-                hf1Var.f26886l0 = true;
-                if (hf1Var.f26904y.length() > 0) {
-                    hf1Var.m10505e0(hf1Var.f26904y.getText().toString());
-                }
-                hf1Var.m10514n0();
-                break;
+    @Override // p000.u38
+    /* renamed from: b */
+    public final void mo28595b(int i, boolean z) {
+        super.mo28595b(i, z);
+        ze1 ze1Var = this.f89402K;
+        TextView textView = ze1Var.f93221d;
+        if (textView != null) {
+            textView.setTextColor(ze1Var.f93219b.f74246h.getTextColor());
         }
     }
 }

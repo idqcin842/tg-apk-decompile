@@ -1,99 +1,38 @@
 package p000;
 
-import android.net.Uri;
-import android.os.Parcel;
-import android.os.Parcelable;
-import java.util.Arrays;
-import java.util.Locale;
-import org.json.JSONException;
-import org.json.JSONObject;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class huc extends AbstractC0005a4 {
-    public static final Parcelable.Creator<huc> CREATOR = new p2d((byte) 9);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class huc extends TLObject {
 
     /* renamed from: a */
-    public final int f28166a;
+    public static final /* synthetic */ int f28279a = 0;
+    private int flags;
+    public byte[] future_auth_token;
 
-    /* renamed from: b */
-    public final Uri f28167b;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "auth.loggedOut";
+    }
 
-    /* renamed from: c */
-    public final int f28168c;
-
-    /* renamed from: d */
-    public final int f28169d;
-
-    /* JADX WARN: Illegal instructions before constructor call */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public huc(JSONObject jSONObject) {
-        this(r0, jSONObject.optInt("width", 0), jSONObject.optInt("height", 0));
-        Uri uri = Uri.EMPTY;
-        if (jSONObject.has("url")) {
-            try {
-                uri = Uri.parse(jSONObject.getString("url"));
-            } catch (JSONException unused) {
-            }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        if (TLObject.hasFlag(readInt32, 1)) {
+            this.future_auth_token = inputSerializedData.readByteArray(z);
         }
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1012759713);
+        outputSerializedData.writeInt32(this.flags);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeByteArray(this.future_auth_token);
         }
-        if (obj != null && (obj instanceof huc)) {
-            huc hucVar = (huc) obj;
-            if (aqe.m1694a(this.f28167b, hucVar.f28167b) && this.f28168c == hucVar.f28168c && this.f28169d == hucVar.f28169d) {
-                return true;
-            }
-        }
-        return false;
-    }
-
-    public final int hashCode() {
-        return Arrays.hashCode(new Object[]{this.f28167b, Integer.valueOf(this.f28168c), Integer.valueOf(this.f28169d)});
-    }
-
-    public final String toString() {
-        Locale locale = Locale.US;
-        String uri = this.f28167b.toString();
-        StringBuilder m17881n = op2.m17881n("Image ", this.f28168c, "x", this.f28169d, " ");
-        m17881n.append(uri);
-        return m17881n.toString();
-    }
-
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29787q(parcel, 1, 4);
-        parcel.writeInt(this.f28166a);
-        wse.m29781k(parcel, 2, this.f28167b, i);
-        wse.m29787q(parcel, 3, 4);
-        parcel.writeInt(this.f28168c);
-        wse.m29787q(parcel, 4, 4);
-        parcel.writeInt(this.f28169d);
-        wse.m29789s(parcel, m29788r);
-    }
-
-    public huc(Uri uri, int i, int i2) {
-        this(1, uri, i, i2);
-        if (uri == null) {
-            ix5.m12226k("url cannot be null");
-            throw null;
-        }
-        if (i < 0 || i2 < 0) {
-            ix5.m12226k("width and height must not be negative");
-            throw null;
-        }
-    }
-
-    public huc(int i, Uri uri, int i2, int i3) {
-        this.f28166a = i;
-        this.f28167b = uri;
-        this.f28168c = i2;
-        this.f28169d = i3;
     }
 }

@@ -1,265 +1,177 @@
 package p000;
 
-import android.graphics.Typeface;
-import android.graphics.fonts.Font;
-import android.graphics.fonts.SystemFonts;
-import android.os.Build;
-import android.text.TextUtils;
-import java.io.File;
-import java.io.RandomAccessFile;
-import java.nio.charset.StandardCharsets;
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.HashMap;
-import java.util.Iterator;
-import java.util.List;
-import org.telegram.messenger.Utilities;
+import android.content.Context;
+import android.text.InputFilter;
+import android.widget.FrameLayout;
+import android.widget.ImageView;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import org.telegram.messenger.web.R;
+import org.telegram.p006ui.Components.EditTextBoldCursor;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class it7 {
+public final class it7 extends bv0 {
 
-    /* renamed from: e */
-    public static final it7 f31205e;
+    /* renamed from: k1 */
+    public final long f31218k1;
 
-    /* renamed from: f */
-    public static final List f31206f;
+    /* renamed from: l1 */
+    public final long f31219l1;
 
-    /* renamed from: g */
-    public static final List f31207g;
+    /* renamed from: m1 */
+    public final EditTextBoldCursor f31220m1;
 
-    /* renamed from: h */
-    public static ArrayList f31208h;
+    /* renamed from: n1 */
+    public final TextView f31221n1;
 
-    /* renamed from: i */
-    public static boolean f31209i;
+    /* renamed from: o1 */
+    public final TextView f31222o1;
 
-    /* renamed from: a */
-    public final String f31210a;
+    /* renamed from: p1 */
+    public final s21 f31223p1;
 
-    /* renamed from: b */
-    public final String f31211b;
+    /* renamed from: q1 */
+    public final TextView f31224q1;
 
-    /* renamed from: c */
-    public final String f31212c;
+    /* renamed from: r1 */
+    public long f31225r1;
 
-    /* renamed from: d */
-    public final mx4 f31213d;
+    /* renamed from: s1 */
+    public int f31226s1;
 
-    static {
-        byte b = 9;
-        it7 it7Var = new it7("roboto", "PhotoEditorTypefaceRoboto", new mx4(new nw6((byte) 29), b));
-        f31205e = it7Var;
-        f31206f = Arrays.asList(it7Var, new it7("italic", "PhotoEditorTypefaceItalic", new mx4(new ct7((byte) 0), b)), new it7("serif", "PhotoEditorTypefaceSerif", new mx4(new ct7((byte) 1), b)), new it7("condensed", "PhotoEditorTypefaceCondensed", new mx4(new ct7((byte) 2), b)), new it7("mono", "PhotoEditorTypefaceMono", new mx4(new ct7((byte) 3), b)), new it7("mw_bold", "PhotoEditorTypefaceMerriweather", new mx4(new ct7((byte) 4), b)));
-        f31207g = Arrays.asList("Google Sans", "Dancing Script", "Carrois Gothic SC", "Cutive Mono", "Droid Sans Mono", "Coming Soon");
+    /* renamed from: t1 */
+    public boolean f31227t1;
+
+    /* renamed from: u1 */
+    public long f31228u1;
+
+    /* renamed from: v1 */
+    public boolean f31229v1;
+
+    /* renamed from: w1 */
+    public boolean f31230w1;
+
+    public it7(int i, s7e s7eVar, twe tweVar, Context context) {
+        super(1, s7eVar, context, true);
+        this.f6389a = i;
+        C0993ks c0993ks = ra7.m25539w1(i).f65581r4;
+        this.f31218k1 = Math.max(c0993ks.f38711q.m14426f(), 10000000L);
+        long m14426f = c0993ks.f38716r.m14426f();
+        this.f31219l1 = m14426f;
+        this.f6372R0 = true;
+        this.f6434y = true;
+        int i2 = w7e.f81399U6;
+        m2768q0(i2);
+        m2735G(i2);
+        this.f6399d0 = i2;
+        LinearLayout m14952j = kx8.m14952j(context, 1);
+        TextView textView = new TextView(context);
+        this.f31224q1 = textView;
+        textView.setText(x96.m31732M0(2131749377, null));
+        textView.setTextSize(1, 20.0f);
+        textView.setTypeface(AbstractC0361gm.m8940o());
+        textView.setGravity(8388627);
+        z8e.m33887W(textView, w7e.f80937A6, s7eVar);
+        m14952j.addView(textView, zch.m33995k(22.0f, 0.0f, 22.0f, 4.0f, -1, 52));
+        LinearLayout m11049z0 = ht7.m11049z0(context, s7eVar);
+        m14952j.addView(m11049z0, zch.m33995k(12.0f, 0.0f, 12.0f, 0.0f, -1, -2));
+        TextView textView2 = new TextView(context);
+        textView2.setText(x96.m31732M0(2131749383, null));
+        textView2.setTextSize(1, 15.0f);
+        textView2.setTypeface(AbstractC0361gm.m8940o());
+        z8e.m33887W(textView2, w7e.f81054F6, s7eVar);
+        m11049z0.addView(textView2, zch.m33995k(18.0f, 15.0f, 18.0f, 0.0f, -1, -2));
+        FrameLayout frameLayout = new FrameLayout(context);
+        m11049z0.addView(frameLayout, zch.m33995k(0.0f, 2.0f, 0.0f, 4.0f, -1, 52));
+        ImageView imageView = new ImageView(context);
+        imageView.setImageResource(R.drawable.mini_gram_72);
+        frameLayout.addView(imageView, zch.m33988d(22, 22.0f, 19, 18.0f, 0.0f, 0.0f, 0.0f));
+        EditTextBoldCursor editTextBoldCursor = new EditTextBoldCursor(context);
+        this.f31220m1 = editTextBoldCursor;
+        editTextBoldCursor.setCursorSize(AbstractC0361gm.m8796M(22.0f));
+        editTextBoldCursor.setCursorWidth(1.5f);
+        editTextBoldCursor.setImeOptions(268435462);
+        editTextBoldCursor.setTextSize(1, 20.0f);
+        editTextBoldCursor.setMaxLines(1);
+        editTextBoldCursor.setSingleLine(true);
+        editTextBoldCursor.setBackground(null);
+        editTextBoldCursor.setPadding(0, 0, 0, 0);
+        editTextBoldCursor.setInputType(8194);
+        editTextBoldCursor.setFilters(new InputFilter[]{new InputFilter.LengthFilter(Long.toString(m14426f / 1000000000).length() + 3)});
+        editTextBoldCursor.setCursorColor(w7e.m30895u0(w7e.f81729i6, s7eVar));
+        editTextBoldCursor.setHintText("0");
+        editTextBoldCursor.setHintColor(w7e.m30895u0(w7e.f80961B6, s7eVar));
+        frameLayout.addView(editTextBoldCursor, zch.m33988d(-1, -1.0f, xm7.f86493C1, 50.0f, 0.0f, 120.0f, 0.0f));
+        TextView textView3 = new TextView(context);
+        this.f31221n1 = textView3;
+        textView3.setTextSize(1, 17.0f);
+        textView3.setGravity(21);
+        textView3.setSingleLine(true);
+        z8e.m33887W(textView3, w7e.f81968s6, s7eVar);
+        TextView m27896l = tj8.m27896l(frameLayout, textView3, zch.m33988d(-2, -1.0f, 21, 0.0f, 0.0f, 18.0f, 0.0f), context);
+        this.f31222o1 = m27896l;
+        m27896l.setTextSize(1, 14.0f);
+        m14952j.addView(m27896l, zch.m33995k(24.0f, 9.0f, 24.0f, 0.0f, -1, -2));
+        s21 m15363h = lbb.m15363h(24, s7eVar, context, true);
+        this.f31223p1 = m15363h;
+        m15363h.setOnClickListener(new tc5(this, tweVar, (byte) 18));
+        m14952j.addView(m15363h, zch.m33995k(12.0f, 22.0f, 12.0f, 12.0f, -1, 48));
+        this.f6369Q = m14952j;
+        rc0 rc0Var = new rc0(context, i, EnumC1499rk.f66614b, s7eVar);
+        rc0Var.m25923a();
+        pjh.m23046a(rc0Var);
+        rc0Var.setOnClickListener(new w20((byte) 11));
+        this.f6395c.addView(rc0Var, zch.m33988d(-2, -2.0f, 49, 0.0f, (AbstractC0361gm.f23072m / AbstractC0361gm.f23078p) + 8.0f, 0.0f, 0.0f));
+        editTextBoldCursor.addTextChangedListener(new qu4(this, (byte) 12));
+        m12065z0(0L);
     }
 
-    public it7(final Font font, String str) {
-        this.f31210a = str;
-        this.f31212c = str;
-        this.f31211b = null;
-        this.f31213d = new mx4((Object) new gt7() { // from class: dt7
-            @Override // p000.gt7
-            /* renamed from: a */
-            public final Typeface mo4602a() {
-                Typeface createFromFile;
-                createFromFile = Typeface.createFromFile(font.getFile());
-                return createFromFile;
-            }
-        }, (byte) 9);
+    @Override // p000.bv0, android.app.Dialog
+    public final void show() {
+        super.show();
+        AbstractC0361gm.m8914i3(new qq7(this, (byte) 3), 50L);
     }
 
-    /* renamed from: a */
-    public static List m12139a() {
-        ArrayList arrayList = f31208h;
-        if (arrayList != null) {
-            return arrayList;
+    /* renamed from: z0 */
+    public final void m12065z0(long j) {
+        int i;
+        EnumC1499rk enumC1499rk = EnumC1499rk.f66614b;
+        this.f31225r1 = j;
+        boolean z = false;
+        this.f31226s1 = 0;
+        if (j > this.f31219l1) {
+            this.f31226s1 = 2;
+            i = 2;
+        } else {
+            i = 0;
         }
-        if (arrayList == null && !f31209i) {
-            f31209i = true;
-            Utilities.f50159i.m10678b(new wb6((byte) 13));
+        if (j > 0 && j < this.f31218k1) {
+            i |= 1;
+            this.f31226s1 = i;
         }
-        return f31206f;
-    }
-
-    /* JADX WARN: Code restructure failed: missing block: B:50:0x00d4, code lost:
-    
-        if (r7 == null) goto L36;
-     */
-    /* renamed from: c */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public static void m12140c() {
-        ft7 ft7Var;
-        RandomAccessFile randomAccessFile;
-        ArrayList arrayList = new ArrayList(f31206f);
-        if (Build.VERSION.SDK_INT >= 29) {
-            Iterator<Font> it = SystemFonts.getAvailableFonts().iterator();
-            HashMap hashMap = new HashMap();
-            while (true) {
-                ft7 ft7Var2 = null;
-                ft7Var2 = null;
-                ft7Var2 = null;
-                ft7Var2 = null;
-                RandomAccessFile randomAccessFile2 = null;
-                if (!it.hasNext()) {
-                    break;
-                }
-                Font m17087e = nw6.m17087e(it.next());
-                if (!m17087e.getFile().getName().contains("Noto")) {
-                    File file = m17087e.getFile();
-                    if (file != null) {
-                        try {
-                            randomAccessFile = new RandomAccessFile(file, "r");
-                            try {
-                                try {
-                                    int readInt = randomAccessFile.readInt();
-                                    if (readInt == 65536 || readInt == 1330926671) {
-                                        int readUnsignedShort = randomAccessFile.readUnsignedShort();
-                                        randomAccessFile.skipBytes(6);
-                                        int i = 0;
-                                        while (true) {
-                                            if (i < readUnsignedShort) {
-                                                int readInt2 = randomAccessFile.readInt();
-                                                randomAccessFile.skipBytes(4);
-                                                int readInt3 = randomAccessFile.readInt();
-                                                randomAccessFile.readInt();
-                                                if (readInt2 == 1851878757) {
-                                                    randomAccessFile.seek(readInt3 + 2);
-                                                    int readUnsignedShort2 = randomAccessFile.readUnsignedShort();
-                                                    int readUnsignedShort3 = randomAccessFile.readUnsignedShort();
-                                                    HashMap hashMap2 = new HashMap();
-                                                    for (int i2 = 0; i2 < readUnsignedShort2; i2++) {
-                                                        ht7 ht7Var = new ht7(randomAccessFile);
-                                                        hashMap2.put(Integer.valueOf(ht7Var.f28122b), ht7Var);
-                                                    }
-                                                    ft7 ft7Var3 = new ft7();
-                                                    ft7Var3.f19602a = m17087e;
-                                                    int i3 = readInt3 + readUnsignedShort3;
-                                                    ft7Var3.f19603b = m12142e(randomAccessFile, i3, (ht7) hashMap2.get(1));
-                                                    ft7Var3.f19604c = m12142e(randomAccessFile, i3, (ht7) hashMap2.get(2));
-                                                    try {
-                                                        randomAccessFile.close();
-                                                    } catch (Exception unused) {
-                                                    }
-                                                    ft7Var2 = ft7Var3;
-                                                } else {
-                                                    i++;
-                                                }
-                                            }
-                                        }
-                                    }
-                                } catch (Exception e) {
-                                    e = e;
-                                    f84.m7252g(e);
-                                }
-                            } catch (Throwable th) {
-                                th = th;
-                                randomAccessFile2 = randomAccessFile;
-                                if (randomAccessFile2 != null) {
-                                    try {
-                                        randomAccessFile2.close();
-                                    } catch (Exception unused2) {
-                                    }
-                                }
-                                throw th;
-                            }
-                        } catch (Exception e2) {
-                            e = e2;
-                            randomAccessFile = null;
-                        } catch (Throwable th2) {
-                            th = th2;
-                        }
-                        try {
-                            randomAccessFile.close();
-                            break;
-                        } catch (Exception unused3) {
-                        }
-                    }
-                    if (ft7Var2 != null) {
-                        et7 et7Var = (et7) hashMap.get(ft7Var2.f19603b);
-                        if (et7Var == null) {
-                            et7Var = new et7();
-                            et7Var.f16267a = new ArrayList();
-                            hashMap.put(ft7Var2.f19603b, et7Var);
-                        }
-                        et7Var.f16267a.add(ft7Var2);
-                    }
-                }
-            }
-            Iterator it2 = f31207g.iterator();
-            while (it2.hasNext()) {
-                et7 et7Var2 = (et7) hashMap.get((String) it2.next());
-                if (et7Var2 != null) {
-                    ArrayList arrayList2 = et7Var2.f16267a;
-                    int i4 = 0;
-                    while (true) {
-                        if (i4 >= arrayList2.size()) {
-                            ft7Var = null;
-                            break;
-                        } else {
-                            if ("Bold".equalsIgnoreCase(((ft7) arrayList2.get(i4)).f19604c)) {
-                                ft7Var = (ft7) arrayList2.get(i4);
-                                break;
-                            }
-                            i4++;
-                        }
-                    }
-                    if (ft7Var == null) {
-                        int i5 = 0;
-                        while (true) {
-                            if (i5 >= arrayList2.size()) {
-                                ft7Var = null;
-                                break;
-                            } else {
-                                if ("Regular".equalsIgnoreCase(((ft7) arrayList2.get(i5)).f19604c)) {
-                                    ft7Var = (ft7) arrayList2.get(i5);
-                                    break;
-                                }
-                                i5++;
-                            }
-                        }
-                        if (ft7Var == null && !arrayList2.isEmpty()) {
-                            ft7Var = (ft7) arrayList2.get(0);
-                        }
-                    }
-                    if (ft7Var != null) {
-                        arrayList.add(new it7(ft7Var.f19602a, ("Regular".equals(ft7Var.f19604c) || TextUtils.isEmpty(ft7Var.f19604c)) ? ft7Var.f19603b : ft7Var.f19603b + " " + ft7Var.f19604c));
-                    }
-                }
-            }
+        z8e.m33887W(this.f31220m1, i == 0 ? w7e.f80937A6 : w7e.f81777k7, this.f6358K0);
+        double d = (j / 1.0E9d) * ra7.m25539w1(this.f6389a).f65581r4.f38681k.f47766i;
+        TextView textView = this.f31221n1;
+        fg0.m6995e();
+        textView.setText(fg0.m6994c("USD", 2, (long) (d * 100.0d), false));
+        int i2 = this.f31226s1;
+        int i3 = i2 & 2;
+        TextView textView2 = this.f31222o1;
+        if (i3 != 0) {
+            kx8.m14960r(null, null, 2131749382, new Object[]{C1462qk.m24881j(this.f31219l1, enumC1499rk).m24888d()}, textView2);
+        } else if ((i2 & 1) != 0) {
+            kx8.m14960r(null, null, 2131749381, new Object[]{C1462qk.m24881j(this.f31218k1, enumC1499rk).m24888d()}, textView2);
+        } else {
+            textView2.setText(x96.m31732M0((this.f31227t1 || this.f31230w1) ? 2131749387 : 2131749388, null));
         }
-        AbstractC1097nl.m16739e3(new RunnableC0128cf(arrayList, (byte) 8));
-    }
-
-    /* renamed from: e */
-    public static String m12142e(RandomAccessFile randomAccessFile, int i, ht7 ht7Var) {
-        if (ht7Var == null) {
-            return null;
+        z8e.m33887W(this.f31222o1, this.f31226s1 == 0 ? w7e.f81968s6 : w7e.f81777k7, this.f6358K0);
+        this.f31223p1.m26608i(x96.m31752a0(null, null, this.f31227t1 ? 2131749518 : 2131749384, C1462qk.m24881j(j, enumC1499rk).m24886b()), true, true);
+        if (j > 0 && this.f31226s1 == 0 && (!this.f31227t1 || j != this.f31228u1)) {
+            z = true;
         }
-        randomAccessFile.seek(i + ht7Var.f28124d);
-        byte[] bArr = new byte[ht7Var.f28123c];
-        randomAccessFile.read(bArr);
-        return new String(bArr, ht7Var.f28121a == 1 ? StandardCharsets.UTF_16BE : StandardCharsets.UTF_8);
-    }
-
-    /* renamed from: b */
-    public final Typeface m12143b() {
-        mx4 mx4Var = this.f31213d;
-        Typeface typeface = (Typeface) mx4Var.f43715c;
-        if (typeface != null) {
-            return typeface;
-        }
-        Typeface mo4602a = ((gt7) mx4Var.f43714b).mo4602a();
-        mx4Var.f43715c = mo4602a;
-        return mo4602a;
-    }
-
-    public it7(String str, String str2, mx4 mx4Var) {
-        this.f31210a = str;
-        this.f31211b = str2;
-        this.f31212c = null;
-        this.f31213d = mx4Var;
+        this.f31223p1.setEnabled(z);
+        this.f31223p1.setClickable(z);
+        tj8.m27902r(this.f31223p1.animate(), z ? 1.0f : 0.6f, 180L);
     }
 }

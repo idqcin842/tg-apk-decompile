@@ -1,91 +1,85 @@
 package p000;
 
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
+import android.content.DialogInterface;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class n72 implements flb {
+public final /* synthetic */ class n72 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f44596a;
+    public final /* synthetic */ byte f46004a;
 
-    public /* synthetic */ n72(AbstractC1227e abstractC1227e, byte b) {
-        this.f44596a = b;
-    }
-
-    @Override // p000.flb
-    /* renamed from: a */
-    public final void mo5501a(float f) {
-        byte b = this.f44596a;
-    }
-
-    @Override // p000.flb
     /* renamed from: b */
-    public final void mo5502b() {
-        byte b = this.f44596a;
-    }
+    public final /* synthetic */ v72 f46005b;
 
     /* renamed from: c */
-    private final void m16149c() {
-    }
+    public final /* synthetic */ DialogC1643ve[] f46006c;
 
     /* renamed from: d */
-    private final void m16150d() {
+    public final /* synthetic */ int f46007d;
+
+    public /* synthetic */ n72(v72 v72Var, DialogC1643ve[] dialogC1643veArr, int i, byte b) {
+        this.f46004a = b;
+        this.f46005b = v72Var;
+        this.f46006c = dialogC1643veArr;
+        this.f46007d = i;
     }
 
-    /* renamed from: e */
-    private final void m16151e() {
-    }
-
-    /* renamed from: f */
-    private final void m16152f() {
-    }
-
-    /* renamed from: g */
-    private final void m16153g() {
-    }
-
-    /* renamed from: h */
-    private final void m16154h() {
-    }
-
-    /* renamed from: i */
-    private final void m16155i() {
-    }
-
-    /* renamed from: j */
-    private final void m16156j() {
-    }
-
-    /* renamed from: k */
-    private final void m16157k(float f) {
-    }
-
-    /* renamed from: l */
-    private final void m16158l(float f) {
-    }
-
-    /* renamed from: m */
-    private final void m16159m(float f) {
-    }
-
-    /* renamed from: n */
-    private final void m16160n(float f) {
-    }
-
-    /* renamed from: o */
-    private final void m16161o(float f) {
-    }
-
-    /* renamed from: p */
-    private final void m16162p(float f) {
-    }
-
-    /* renamed from: q */
-    private final void m16163q(float f) {
-    }
-
-    /* renamed from: r */
-    private final void m16164r(float f) {
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f46004a;
+        final int i = this.f46007d;
+        DialogC1643ve[] dialogC1643veArr = this.f46006c;
+        final v72 v72Var = this.f46005b;
+        final byte b2 = 0;
+        switch (b) {
+            case 0:
+                DialogC1643ve dialogC1643ve = dialogC1643veArr[0];
+                if (dialogC1643ve != null) {
+                    final byte b3 = 1;
+                    dialogC1643ve.setOnCancelListener(new DialogInterface.OnCancelListener() { // from class: o72
+                        @Override // android.content.DialogInterface.OnCancelListener
+                        public final void onCancel(DialogInterface dialogInterface) {
+                            byte b4 = b3;
+                            int i2 = i;
+                            v72 v72Var2 = v72Var;
+                            switch (b4) {
+                                case 0:
+                                    v72Var2.m29842j0(i2);
+                                    break;
+                                default:
+                                    v72Var2.m29840h0(i2);
+                                    break;
+                            }
+                        }
+                    });
+                    v72Var.showDialog(dialogC1643veArr[0]);
+                    break;
+                }
+                break;
+            default:
+                DialogC1643ve dialogC1643ve2 = dialogC1643veArr[0];
+                if (dialogC1643ve2 != null) {
+                    dialogC1643ve2.setOnCancelListener(new DialogInterface.OnCancelListener() { // from class: o72
+                        @Override // android.content.DialogInterface.OnCancelListener
+                        public final void onCancel(DialogInterface dialogInterface) {
+                            byte b4 = b2;
+                            int i2 = i;
+                            v72 v72Var2 = v72Var;
+                            switch (b4) {
+                                case 0:
+                                    v72Var2.m29842j0(i2);
+                                    break;
+                                default:
+                                    v72Var2.m29840h0(i2);
+                                    break;
+                            }
+                        }
+                    });
+                    v72Var.showDialog(dialogC1643veArr[0]);
+                    break;
+                }
+                break;
+        }
     }
 }

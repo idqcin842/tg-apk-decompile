@@ -1,25 +1,67 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class p3d {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: a */
-    public final ic7 f56073a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public class p3d extends n3d {
+    public static final int constructor = -512366993;
+    public int activated_count;
+    public int finish_date;
+    public int flags;
+    public String gift_code_slug;
+    public boolean refunded;
+    public long stars_prize;
+    public int start_date;
+    public boolean winner;
+    public int winners_count;
 
-    /* renamed from: b */
-    public final int f56074b;
+    @Override // org.telegram.tgnet.TLObject
+    public String getName() {
+        return "payments.giveawayInfoResults";
+    }
 
-    /* renamed from: c */
-    public final long f56075c;
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.winner = TLObject.hasFlag(readInt32, 1);
+        this.refunded = TLObject.hasFlag(this.flags, 2);
+        this.start_date = inputSerializedData.readInt32(z);
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.gift_code_slug = inputSerializedData.readString(z);
+        }
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.stars_prize = inputSerializedData.readInt64(z);
+        }
+        this.finish_date = inputSerializedData.readInt32(z);
+        this.winners_count = inputSerializedData.readInt32(z);
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.activated_count = inputSerializedData.readInt32(z);
+        }
+    }
 
-    /* renamed from: d */
-    public final int f56076d;
-
-    public p3d(ic7 ic7Var, int i, long j, int i2) {
-        this.f56073a = ic7Var;
-        this.f56074b = i;
-        this.f56075c = j;
-        this.f56076d = i2;
+    @Override // org.telegram.tgnet.TLObject
+    public void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(constructor);
+        int flag = TLObject.setFlag(this.flags, 1, this.winner);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.refunded);
+        this.flags = flag2;
+        outputSerializedData.writeInt32(flag2);
+        outputSerializedData.writeInt32(this.start_date);
+        if (TLObject.hasFlag(this.flags, 8)) {
+            outputSerializedData.writeString(this.gift_code_slug);
+        }
+        if (TLObject.hasFlag(this.flags, 16)) {
+            outputSerializedData.writeInt64(this.stars_prize);
+        }
+        outputSerializedData.writeInt32(this.finish_date);
+        outputSerializedData.writeInt32(this.winners_count);
+        if (TLObject.hasFlag(this.flags, 4)) {
+            outputSerializedData.writeInt32(this.activated_count);
+        }
     }
 }

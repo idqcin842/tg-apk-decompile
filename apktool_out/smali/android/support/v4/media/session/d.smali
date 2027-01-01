@@ -1,9 +1,9 @@
 .class public final Landroid/support/v4/media/session/d;
 .super Landroid/os/Binder;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lbh5;
+.implements Ljj5;
 
 
 # static fields
@@ -15,7 +15,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lbt6;)V
+.method public constructor <init>(Lvu6;)V
     .locals 1
 
     .line 1
@@ -51,7 +51,7 @@
 
 
 # virtual methods
-.method public final C(Lxg5;)V
+.method public final C(Lfj5;)V
     .locals 1
 
     .line 1
@@ -67,7 +67,7 @@
     move-result-object p0
 
     .line 7
-    check-cast p0, Lbt6;
+    check-cast p0, Lvu6;
 
     .line 8
     .line 9
@@ -79,7 +79,7 @@
 
     .line 12
     :cond_0
-    iget-object v0, p0, Lbt6;->e:Landroid/os/RemoteCallbackList;
+    iget-object v0, p0, Lvu6;->e:Landroid/os/RemoteCallbackList;
 
     .line 13
     .line 14
@@ -98,7 +98,7 @@
     .line 21
     .line 22
     .line 23
-    iget-object p0, p0, Lbt6;->d:Ljava/lang/Object;
+    iget-object p0, p0, Lvu6;->d:Ljava/lang/Object;
 
     .line 24
     .line 25
@@ -128,7 +128,7 @@
     goto :goto_0
 .end method
 
-.method public final F(Lxg5;)V
+.method public final F(Lfj5;)V
     .locals 4
 
     .line 1
@@ -144,7 +144,7 @@
     move-result-object p0
 
     .line 7
-    check-cast p0, Lbt6;
+    check-cast p0, Lvu6;
 
     .line 8
     .line 9
@@ -172,7 +172,7 @@
     move-result v1
 
     .line 20
-    new-instance v2, Lqu6;
+    new-instance v2, Liw6;
 
     .line 21
     .line 22
@@ -180,12 +180,12 @@
 
     .line 23
     .line 24
-    invoke-direct {v2, v3, v0, v1}, Lqu6;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v2, v3, v0, v1}, Liw6;-><init>(Ljava/lang/String;II)V
 
     .line 25
     .line 26
     .line 27
-    iget-object v0, p0, Lbt6;->e:Landroid/os/RemoteCallbackList;
+    iget-object v0, p0, Lvu6;->e:Landroid/os/RemoteCallbackList;
 
     .line 28
     .line 29
@@ -194,7 +194,7 @@
     .line 30
     .line 31
     .line 32
-    iget-object p0, p0, Lbt6;->d:Ljava/lang/Object;
+    iget-object p0, p0, Lvu6;->d:Ljava/lang/Object;
 
     .line 33
     .line 34
@@ -251,7 +251,7 @@
     move-result-object v0
 
     .line 9
-    check-cast v0, Lbt6;
+    check-cast v0, Lvu6;
 
     .line 10
     .line 11
@@ -259,11 +259,11 @@
 
     .line 12
     .line 13
-    iget-object v1, v0, Lbt6;->f:Landroid/support/v4/media/session/PlaybackStateCompat;
+    iget-object v1, v0, Lvu6;->f:Landroid/support/v4/media/session/PlaybackStateCompat;
 
     .line 14
     .line 15
-    iget-object v0, v0, Lbt6;->h:Landroid/support/v4/media/MediaMetadataCompat;
+    iget-object v0, v0, Lvu6;->h:Landroid/support/v4/media/MediaMetadataCompat;
 
     .line 16
     .line 17
@@ -628,7 +628,7 @@
 
     .line 39
     .line 40
-    invoke-static {p2, p0}, Lqje;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-static {p2, p0}, Liah;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
     .line 41
     .line 42
@@ -644,7 +644,7 @@
 
     .line 47
     .line 48
-    invoke-static {p2, p0}, Lqje;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-static {p2, p0}, Liah;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
     .line 49
     .line 50
@@ -656,7 +656,7 @@
 
     .line 53
     .line 54
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 55
     .line 56
@@ -673,7 +673,7 @@
     move-result-object p0
 
     .line 62
-    check-cast p0, Lbt6;
+    check-cast p0, Lvu6;
 
     .line 63
     .line 64
@@ -701,7 +701,7 @@
     .line 75
     .line 76
     .line 77
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 78
     .line 79
@@ -715,7 +715,7 @@
     .line 82
     .line 83
     .line 84
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 85
     .line 86
@@ -732,7 +732,7 @@
     move-result-object p0
 
     .line 92
-    check-cast p0, Lbt6;
+    check-cast p0, Lvu6;
 
     .line 93
     .line 94
@@ -740,7 +740,7 @@
 
     .line 95
     .line 96
-    iget v4, p0, Lbt6;->j:I
+    iget v4, p0, Lvu6;->j:I
 
     .line 97
     .line 98
@@ -764,7 +764,7 @@
     .line 106
     .line 107
     .line 108
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 109
     .line 110
@@ -781,7 +781,7 @@
     move-result-object p0
 
     .line 116
-    check-cast p0, Lbt6;
+    check-cast p0, Lvu6;
 
     .line 117
     .line 118
@@ -804,7 +804,7 @@
     .line 126
     .line 127
     .line 128
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 129
     .line 130
@@ -817,7 +817,7 @@
 
     .line 133
     .line 134
-    invoke-static {p2, p0}, Lqje;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-static {p2, p0}, Liah;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
     .line 135
     .line 136
@@ -829,7 +829,7 @@
 
     .line 139
     .line 140
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 141
     .line 142
@@ -842,7 +842,7 @@
 
     .line 145
     .line 146
-    invoke-static {p2, p0}, Lqje;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-static {p2, p0}, Liah;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
     .line 147
     .line 148
@@ -859,7 +859,7 @@
     .line 153
     .line 154
     .line 155
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 156
     .line 157
@@ -872,7 +872,7 @@
 
     .line 160
     .line 161
-    invoke-static {p2, p0}, Lqje;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-static {p2, p0}, Liah;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
     .line 162
     .line 163
@@ -884,7 +884,7 @@
 
     .line 166
     .line 167
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 168
     .line 169
@@ -912,7 +912,7 @@
     .line 179
     .line 180
     .line 181
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 182
     .line 183
@@ -943,7 +943,7 @@
     move-result-object p0
 
     .line 196
-    check-cast p0, Lbt6;
+    check-cast p0, Lvu6;
 
     .line 197
     .line 198
@@ -951,7 +951,7 @@
 
     .line 199
     .line 200
-    iget-byte v4, p0, Lbt6;->i:B
+    iget-byte v4, p0, Lvu6;->i:B
 
     .line 201
     .line 202
@@ -974,7 +974,7 @@
 
     .line 210
     .line 211
-    invoke-static {p2, p0}, Lqje;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-static {p2, p0}, Liah;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
     .line 212
     .line 213
@@ -990,7 +990,7 @@
 
     .line 218
     .line 219
-    invoke-static {p2, p0}, Lqje;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-static {p2, p0}, Liah;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
     .line 220
     .line 221
@@ -1002,7 +1002,7 @@
 
     .line 224
     .line 225
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 226
     .line 227
@@ -1020,7 +1020,7 @@
 
     .line 233
     .line 234
-    invoke-static {p2, p0}, Lqje;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-static {p2, p0}, Liah;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
     .line 235
     .line 236
@@ -1032,7 +1032,7 @@
 
     .line 239
     .line 240
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 241
     .line 242
@@ -1050,7 +1050,7 @@
 
     .line 248
     .line 249
-    invoke-static {p2, p0}, Lqje;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-static {p2, p0}, Liah;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
     .line 250
     .line 251
@@ -1062,7 +1062,7 @@
 
     .line 254
     .line 255
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 256
     .line 257
@@ -1071,7 +1071,7 @@
 
     .line 259
     :pswitch_12
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 260
     .line 261
@@ -1088,7 +1088,7 @@
     move-result-object p0
 
     .line 267
-    check-cast p0, Lbt6;
+    check-cast p0, Lvu6;
 
     .line 268
     .line 269
@@ -1106,7 +1106,7 @@
 
     .line 276
     :pswitch_14
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 277
     .line 278
@@ -1115,7 +1115,7 @@
 
     .line 280
     :pswitch_15
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 281
     .line 282
@@ -1178,7 +1178,7 @@
 
     .line 311
     :pswitch_18
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 312
     .line 313
@@ -1196,7 +1196,7 @@
 
     .line 319
     .line 320
-    invoke-static {p2, p0}, Lqje;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-static {p2, p0}, Liah;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
     .line 321
     .line 322
@@ -1208,7 +1208,7 @@
 
     .line 325
     .line 326
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 327
     .line 328
@@ -1221,7 +1221,7 @@
 
     .line 331
     .line 332
-    invoke-static {p2, p0}, Lqje;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-static {p2, p0}, Liah;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
     .line 333
     .line 334
@@ -1233,7 +1233,7 @@
 
     .line 337
     .line 338
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 339
     .line 340
@@ -1247,7 +1247,7 @@
     .line 343
     .line 344
     .line 345
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 346
     .line 347
@@ -1256,7 +1256,7 @@
 
     .line 349
     :pswitch_1c
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 350
     .line 351
@@ -1265,7 +1265,7 @@
 
     .line 353
     :pswitch_1d
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 354
     .line 355
@@ -1274,7 +1274,7 @@
 
     .line 357
     :pswitch_1e
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 358
     .line 359
@@ -1283,7 +1283,7 @@
 
     .line 361
     :pswitch_1f
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 362
     .line 363
@@ -1292,7 +1292,7 @@
 
     .line 365
     :pswitch_20
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 366
     .line 367
@@ -1301,7 +1301,7 @@
 
     .line 369
     :pswitch_21
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 370
     .line 371
@@ -1315,7 +1315,7 @@
     .line 374
     .line 375
     .line 376
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 377
     .line 378
@@ -1328,7 +1328,7 @@
 
     .line 381
     .line 382
-    invoke-static {p2, p0}, Lqje;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-static {p2, p0}, Liah;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
     .line 383
     .line 384
@@ -1344,7 +1344,7 @@
 
     .line 389
     .line 390
-    invoke-static {p2, p0}, Lqje;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-static {p2, p0}, Liah;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
     .line 391
     .line 392
@@ -1356,7 +1356,7 @@
 
     .line 395
     .line 396
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 397
     .line 398
@@ -1374,7 +1374,7 @@
 
     .line 404
     .line 405
-    invoke-static {p2, p0}, Lqje;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-static {p2, p0}, Liah;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
     .line 406
     .line 407
@@ -1386,7 +1386,7 @@
 
     .line 410
     .line 411
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 412
     .line 413
@@ -1404,7 +1404,7 @@
 
     .line 419
     .line 420
-    invoke-static {p2, p0}, Lqje;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-static {p2, p0}, Liah;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
     .line 421
     .line 422
@@ -1416,7 +1416,7 @@
 
     .line 425
     .line 426
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 427
     .line 428
@@ -1425,7 +1425,7 @@
 
     .line 430
     :pswitch_26
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 431
     .line 432
@@ -1449,7 +1449,7 @@
     .line 441
     .line 442
     .line 443
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 444
     .line 445
@@ -1473,7 +1473,7 @@
     .line 454
     .line 455
     .line 456
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 457
     .line 458
@@ -1482,7 +1482,7 @@
 
     .line 460
     :pswitch_29
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 461
     .line 462
@@ -1491,7 +1491,7 @@
 
     .line 464
     :pswitch_2a
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 465
     .line 466
@@ -1500,7 +1500,7 @@
 
     .line 468
     :pswitch_2b
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 469
     .line 470
@@ -1509,7 +1509,7 @@
 
     .line 472
     :pswitch_2c
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 473
     .line 474
@@ -1518,7 +1518,7 @@
 
     .line 476
     :pswitch_2d
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 477
     .line 478
@@ -1527,7 +1527,7 @@
 
     .line 480
     :pswitch_2e
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 481
     .line 482
@@ -1560,7 +1560,7 @@
 
     .line 495
     .line 496
-    instance-of p4, p2, Lxg5;
+    instance-of p4, p2, Lfj5;
 
     .line 497
     .line 498
@@ -1571,7 +1571,7 @@
     move-object v2, p2
 
     .line 501
-    check-cast v2, Lxg5;
+    check-cast v2, Lfj5;
 
     .line 502
     .line 503
@@ -1579,7 +1579,7 @@
 
     .line 504
     :cond_5
-    new-instance v2, Lvg5;
+    new-instance v2, Ldj5;
 
     .line 505
     .line 506
@@ -1588,13 +1588,13 @@
     .line 507
     .line 508
     .line 509
-    iput-object p1, v2, Lvg5;->a:Landroid/os/IBinder;
+    iput-object p1, v2, Ldj5;->a:Landroid/os/IBinder;
 
     .line 510
     .line 511
     :cond_6
     :goto_0
-    invoke-virtual {p0, v2}, Landroid/support/v4/media/session/d;->C(Lxg5;)V
+    invoke-virtual {p0, v2}, Landroid/support/v4/media/session/d;->C(Lfj5;)V
 
     .line 512
     .line 513
@@ -1632,7 +1632,7 @@
 
     .line 529
     .line 530
-    instance-of p4, p2, Lxg5;
+    instance-of p4, p2, Lfj5;
 
     .line 531
     .line 532
@@ -1643,7 +1643,7 @@
     move-object v2, p2
 
     .line 535
-    check-cast v2, Lxg5;
+    check-cast v2, Lfj5;
 
     .line 536
     .line 537
@@ -1651,7 +1651,7 @@
 
     .line 538
     :cond_7
-    new-instance v2, Lvg5;
+    new-instance v2, Ldj5;
 
     .line 539
     .line 540
@@ -1660,13 +1660,13 @@
     .line 541
     .line 542
     .line 543
-    iput-object p1, v2, Lvg5;->a:Landroid/os/IBinder;
+    iput-object p1, v2, Ldj5;->a:Landroid/os/IBinder;
 
     .line 544
     .line 545
     :cond_8
     :goto_1
-    invoke-virtual {p0, v2}, Landroid/support/v4/media/session/d;->F(Lxg5;)V
+    invoke-virtual {p0, v2}, Landroid/support/v4/media/session/d;->F(Lfj5;)V
 
     .line 546
     .line 547
@@ -1684,7 +1684,7 @@
 
     .line 553
     .line 554
-    invoke-static {p2, p0}, Lqje;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-static {p2, p0}, Liah;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
     .line 555
     .line 556
@@ -1696,7 +1696,7 @@
 
     .line 559
     .line 560
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 561
     .line 562
@@ -1714,7 +1714,7 @@
 
     .line 568
     .line 569
-    invoke-static {p2, p0}, Lqje;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-static {p2, p0}, Liah;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
     .line 570
     .line 571
@@ -1730,7 +1730,7 @@
 
     .line 576
     .line 577
-    invoke-static {p2, p0}, Lqje;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-static {p2, p0}, Liah;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
     .line 578
     .line 579
@@ -1742,7 +1742,7 @@
 
     .line 582
     .line 583
-    invoke-static {}, Lim4;->i()V
+    invoke-static {}, Lkp5;->g()V
 
     .line 584
     .line 585

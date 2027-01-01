@@ -1,206 +1,104 @@
 .class public final Lafd;
-.super Lzbd;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final transient h:Lq8d;
+.field public channel:Lyqb;
 
-.field public final transient n:[Ljava/lang/Object;
+.field private flags:I
 
-.field public final transient r:Z
+.field public for_everyone:Z
 
-
-# direct methods
-.method public constructor <init>(Lq8d;[Ljava/lang/Object;)V
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    invoke-direct {p0, v0}, Lfad;-><init>(B)V
-
-    .line 3
-    .line 4
-    .line 5
-    iput-object p1, p0, Lafd;->h:Lq8d;
-
-    .line 6
-    .line 7
-    iput-object p2, p0, Lafd;->n:[Ljava/lang/Object;
-
-    .line 8
-    .line 9
-    const/4 p1, 0x1
-
-    .line 10
-    iput-boolean p1, p0, Lafd;->r:Z
-
-    .line 11
-    .line 12
-    return-void
-.end method
+.field public max_id:I
 
 
 # virtual methods
-.method public final contains(Ljava/lang/Object;)Z
-    .locals 2
-
-    .line 1
-    instance-of v0, p1, Ljava/util/Map$Entry;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    if-eqz v0, :cond_0
-
-    .line 5
-    .line 6
-    check-cast p1, Ljava/util/Map$Entry;
-
-    .line 7
-    .line 8
-    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object v0
-
-    .line 12
-    invoke-interface {p1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-object p1
-
-    .line 16
-    if-eqz p1, :cond_0
-
-    .line 17
-    .line 18
-    iget-object p0, p0, Lafd;->h:Lq8d;
-
-    .line 19
-    .line 20
-    invoke-virtual {p0, v0}, Lq8d;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object p0
-
-    .line 24
-    invoke-virtual {p1, p0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    .line 25
-    .line 26
-    .line 27
-    move-result p0
-
-    .line 28
-    if-eqz p0, :cond_0
-
-    .line 29
-    .line 30
-    const/4 p0, 0x1
-
-    .line 31
-    return p0
-
-    .line 32
-    :cond_0
-    return v1
-.end method
-
-.method public final h([Ljava/lang/Object;)I
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lzbd;->f:Lebd;
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    new-instance v0, Lved;
-
-    .line 6
-    .line 7
-    invoke-direct {v0, p0}, Lved;-><init>(Lafd;)V
-
-    .line 8
-    .line 9
-    .line 10
-    iput-object v0, p0, Lzbd;->f:Lebd;
-
-    .line 11
-    .line 12
-    :cond_0
-    invoke-virtual {v0, p1}, Lebd;->h([Ljava/lang/Object;)I
-
-    .line 13
-    .line 14
-    .line 15
-    move-result p0
-
-    .line 16
-    return p0
-.end method
-
-.method public final iterator()Ljava/util/Iterator;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lzbd;->f:Lebd;
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    new-instance v0, Lved;
-
-    .line 6
-    .line 7
-    invoke-direct {v0, p0}, Lved;-><init>(Lafd;)V
-
-    .line 8
-    .line 9
-    .line 10
-    iput-object v0, p0, Lzbd;->f:Lebd;
-
-    .line 11
-    .line 12
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 13
-    invoke-virtual {v0, p0}, Lebd;->n(I)Lqad;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object p0
-
-    .line 17
-    return-object p0
-.end method
-
-.method public final size()I
+.method public final deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
     .locals 0
 
     .line 1
-    iget-boolean p0, p0, Lafd;->r:Z
+    invoke-static {p1, p2, p3}, Lwnc;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lwnc;
 
     .line 2
     .line 3
-    return p0
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public final getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "channels.deleteHistory"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 3
+
+    .line 1
+    const v0, -0x645569b9
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget v0, p0, Lafd;->flags:I
+
+    .line 8
+    .line 9
+    const/4 v1, 0x1
+
+    .line 10
+    iget-boolean v2, p0, Lafd;->for_everyone:Z
+
+    .line 11
+    .line 12
+    invoke-static {v0, v1, v2}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
+
+    .line 16
+    iput v0, p0, Lafd;->flags:I
+
+    .line 17
+    .line 18
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 19
+    .line 20
+    .line 21
+    iget-object v0, p0, Lafd;->channel:Lyqb;
+
+    .line 22
+    .line 23
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 24
+    .line 25
+    .line 26
+    iget p0, p0, Lafd;->max_id:I
+
+    .line 27
+    .line 28
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 29
+    .line 30
+    .line 31
+    return-void
 .end method

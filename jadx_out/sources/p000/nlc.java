@@ -1,34 +1,46 @@
 package p000;
 
-import android.animation.ValueAnimator;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class nlc implements ValueAnimator.AnimatorUpdateListener {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class nlc extends rhc {
+    public long channel_id;
+    private int flags;
+    public ArrayList<Integer> messages;
+    public boolean pinned;
+    public int pts;
+    public int pts_count;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f46209a;
-
-    /* renamed from: b */
-    public final /* synthetic */ cnc f46210b;
-
-    public /* synthetic */ nlc(cnc cncVar, byte b) {
-        this.f46209a = b;
-        this.f46210b = cncVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updatePinnedChannelMessages";
     }
 
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        byte b = this.f46209a;
-        cnc cncVar = this.f46210b;
-        switch (b) {
-            case 0:
-                cncVar.m4319S0(((Float) valueAnimator.getAnimatedValue()).floatValue());
-                break;
-            default:
-                cncVar.f9196Q0 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                cncVar.m4327b1();
-                break;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.pinned = TLObject.hasFlag(readInt32, 1);
+        this.channel_id = inputSerializedData.readInt64(z);
+        this.messages = Vector.deserializeInt(inputSerializedData, z);
+        this.pts = inputSerializedData.readInt32(z);
+        this.pts_count = inputSerializedData.readInt32(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1538885128);
+        int flag = TLObject.setFlag(this.flags, 1, this.pinned);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeInt64(this.channel_id);
+        Vector.serializeInt(outputSerializedData, this.messages);
+        outputSerializedData.writeInt32(this.pts);
+        outputSerializedData.writeInt32(this.pts_count);
     }
 }

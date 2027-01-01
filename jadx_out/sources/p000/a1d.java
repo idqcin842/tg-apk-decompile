@@ -1,60 +1,29 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class a1d extends b1d {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: r */
-    public final transient int f112r;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class a1d extends TLObject {
 
-    /* renamed from: s */
-    public final transient int f113s;
+    /* renamed from: id */
+    public long f183id;
 
-    /* renamed from: w */
-    public final /* synthetic */ b1d f114w;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public a1d(b1d b1dVar, int i, int i2) {
-        super((byte) 0);
-        this.f114w = b1dVar;
-        this.f112r = i;
-        this.f113s = i2;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.historyImport";
     }
 
-    @Override // java.util.List
-    public final Object get(int i) {
-        bye.m3369a(i, this.f113s);
-        return this.f114w.get(i + this.f112r);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.f183id = inputSerializedData.readInt64(z);
     }
 
-    @Override // p000.y0d
-    /* renamed from: i */
-    public final int mo107i() {
-        return this.f114w.mo108j() + this.f112r + this.f113s;
-    }
-
-    @Override // p000.y0d
-    /* renamed from: j */
-    public final int mo108j() {
-        return this.f114w.mo108j() + this.f112r;
-    }
-
-    @Override // p000.y0d
-    /* renamed from: k */
-    public final Object[] mo109k() {
-        return this.f114w.mo109k();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
-    public final int size() {
-        return this.f113s;
-    }
-
-    @Override // p000.b1d, java.util.List
-    /* renamed from: y, reason: merged with bridge method [inline-methods] */
-    public final b1d subList(int i, int i2) {
-        bye.m3370b(i, i2, this.f113s);
-        int i3 = this.f112r;
-        return this.f114w.subList(i + i3, i2 + i3);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(375566091);
+        outputSerializedData.writeInt64(this.f183id);
     }
 }

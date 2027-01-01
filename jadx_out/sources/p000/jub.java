@@ -1,53 +1,28 @@
 package p000;
 
-import android.content.SharedPreferences;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class jub implements Runnable {
-
-    /* renamed from: a */
-    public final /* synthetic */ byte f35152a;
-
-    /* renamed from: b */
-    public final /* synthetic */ uub f35153b;
-
-    public /* synthetic */ jub(uub uubVar, byte b) {
-        this.f35152a = b;
-        this.f35153b = uubVar;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public class jub extends gub {
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputPeerChannelFromMessage";
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f35152a;
-        uub uubVar = this.f35153b;
-        switch (b) {
-            case 0:
-                zk7 m32464f = zk7.m32464f(uubVar.currentAccount);
-                int i = d97.f11733w5;
-                m32464f.m32473k(2, 512);
-                break;
-            default:
-                uubVar.f74347a.m32273b();
-                uubVar.f74348b.m32273b();
-                uubVar.f74350d.clear();
-                SharedPreferences.Editor edit = uubVar.getUserConfig().m6223j().edit();
-                for (String str : uubVar.getUserConfig().m6223j().getAll().keySet()) {
-                    if (str.startsWith("topics_load_offset_message_id_")) {
-                        edit.remove(str);
-                    }
-                    if (str.startsWith("topics_load_offset_date_")) {
-                        edit.remove(str);
-                    }
-                    if (str.startsWith("topics_load_offset_topic_id_")) {
-                        edit.remove(str);
-                    }
-                    if (str.startsWith("topics_end_reached_")) {
-                        edit.remove(str);
-                    }
-                }
-                edit.apply();
-                break;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.peer = gub.m9282a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.msg_id = inputSerializedData.readInt32(z);
+        this.channel_id = inputSerializedData.readInt64(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1121318848);
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.msg_id);
+        outputSerializedData.writeInt64(this.channel_id);
     }
 }

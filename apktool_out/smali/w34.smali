@@ -1,67 +1,74 @@
-.class public final Lw34;
-.super Lq3;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-
-# instance fields
-.field public final b:Lv34;
-
-
-# direct methods
-.method public constructor <init>()V
-    .locals 2
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    new-instance v0, Lv34;
-
-    .line 5
-    .line 6
-    const/4 v1, 0x0
-
-    .line 7
-    invoke-direct {v0, v1}, Lv34;-><init>(B)V
-
-    .line 8
-    .line 9
-    .line 10
-    iput-object v0, p0, Lw34;->b:Lv34;
-
-    .line 11
-    .line 12
-    return-void
-.end method
+.class public interface abstract Lw34;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # virtual methods
-.method public final a()Ljava/util/Random;
-    .locals 0
+.method public abstract a(IJ)Z
+.end method
 
-    .line 1
-    iget-object p0, p0, Lw34;->b:Lv34;
+.method public abstract b(JJJLjava/util/List;[Lok6;)V
+.end method
 
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Ljava/lang/ThreadLocal;->get()Ljava/lang/Object;
+.method public abstract c()Lole;
+.end method
 
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
+.method public abstract d()I
+.end method
 
-    .line 7
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+.method public abstract e(Lnl4;)I
+.end method
 
-    .line 8
-    .line 9
-    .line 10
-    check-cast p0, Ljava/util/Random;
+.method public abstract enable()V
+.end method
 
-    .line 11
-    .line 12
-    return-object p0
+.method public abstract f()V
+.end method
+
+.method public abstract g(JLef2;Ljava/util/List;)Z
+.end method
+
+.method public abstract h(Z)V
+.end method
+
+.method public abstract i(I)Lnl4;
+.end method
+
+.method public abstract j(I)I
+.end method
+
+.method public abstract k(JLjava/util/List;)I
+.end method
+
+.method public abstract l()V
+.end method
+
+.method public abstract length()I
+.end method
+
+.method public abstract m()I
+.end method
+
+.method public abstract n()Lnl4;
+.end method
+
+.method public abstract o()I
+.end method
+
+.method public abstract p(IJ)Z
+.end method
+
+.method public abstract q(F)V
+.end method
+
+.method public abstract r()Ljava/lang/Object;
+.end method
+
+.method public abstract s()V
+.end method
+
+.method public abstract t()V
+.end method
+
+.method public abstract u(I)I
 .end method

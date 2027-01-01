@@ -1,23 +1,24 @@
 package com.google.android.gms.vision.internal;
 
-import p000.sf4;
-import p000.tf4;
-import p000.zia;
+import java.util.ArrayList;
+import p000.nh4;
+import p000.oh4;
+import p000.pja;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class Flags {
-    private static final tf4 zza;
+    private static final oh4 zza;
 
     static {
-        zia ziaVar;
-        sf4 sf4Var = new sf4();
-        zia ziaVar2 = zia.f90354b;
-        synchronized (zia.class) {
-            ziaVar = zia.f90354b;
+        pja pjaVar;
+        nh4 nh4Var = new nh4();
+        pja pjaVar2 = pja.f59498b;
+        synchronized (pja.class) {
+            pjaVar = pja.f59498b;
         }
-        ziaVar.f90355a.f72903a.add(sf4Var);
-        zza = sf4Var;
+        ((ArrayList) pjaVar.f59499a.f40328b).add(nh4Var);
+        zza = nh4Var;
     }
 
     private Flags() {

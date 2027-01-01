@@ -1,24 +1,32 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class x6c extends AbstractC0005a4 {
-    public static final Parcelable.Creator<x6c> CREATOR = new fie((byte) 29);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class x6c extends w6c {
+    public int distance;
+    public int expires;
+    public u6c peer;
 
-    /* renamed from: a */
-    public String f82762a;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "peerLocated";
+    }
 
-    /* renamed from: b */
-    public String f82763b;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.peer = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.expires = inputSerializedData.readInt32(z);
+        this.distance = inputSerializedData.readInt32(z);
+    }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29782l(parcel, 2, this.f82762a);
-        wse.m29782l(parcel, 3, this.f82763b);
-        wse.m29789s(parcel, m29788r);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-901375139);
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.expires);
+        outputSerializedData.writeInt32(this.distance);
     }
 }

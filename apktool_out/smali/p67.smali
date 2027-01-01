@@ -1,54 +1,66 @@
 .class public final synthetic Lp67;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Lorg/telegram/tgnet/RequestDelegate;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Ld97;
+.field public final synthetic b:Lra7;
 
-.field public final synthetic c:Lorg/telegram/tgnet/TLRPC$Updates;
+.field public final synthetic c:I
 
-.field public final synthetic d:Z
+.field public final synthetic d:I
+
+.field public final synthetic e:I
+
+.field public final synthetic f:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Ld97;Lorg/telegram/tgnet/TLRPC$Updates;ZB)V
+.method public synthetic constructor <init>(Lra7;IIIIB)V
     .locals 0
 
     .line 1
-    iput-byte p4, p0, Lp67;->a:B
+    iput-byte p6, p0, Lp67;->a:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Lp67;->b:Ld97;
+    iput-object p1, p0, Lp67;->b:Lra7;
 
     .line 4
     .line 5
-    iput-object p2, p0, Lp67;->c:Lorg/telegram/tgnet/TLRPC$Updates;
+    iput p2, p0, Lp67;->c:I
 
     .line 6
     .line 7
-    iput-boolean p3, p0, Lp67;->d:Z
+    iput p3, p0, Lp67;->d:I
 
     .line 8
     .line 9
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p4, p0, Lp67;->e:I
 
     .line 10
     .line 11
+    iput p5, p0, Lp67;->f:I
+
     .line 12
+    .line 13
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 14
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 5
+.method public final run(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
+    .locals 6
 
     .line 1
     iget-byte v0, p0, Lp67;->a:B
@@ -60,66 +72,154 @@
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, Lp67;->b:Ld97;
+    if-nez p2, :cond_0
 
     .line 7
     .line 8
-    iget-object v1, p0, Lp67;->c:Lorg/telegram/tgnet/TLRPC$Updates;
+    check-cast p1, Lxzc;
 
     .line 9
     .line 10
-    iget-boolean p0, p0, Lp67;->d:Z
+    iget-object v0, p0, Lp67;->b:Lra7;
 
     .line 11
     .line 12
-    invoke-virtual {v0, v1, p0}, Ld97;->Z3(Lorg/telegram/tgnet/TLRPC$Updates;Z)V
+    iput-object p1, v0, Lra7;->l2:Lxzc;
 
     .line 13
     .line 14
+    const/4 v1, 0x0
+
     .line 15
-    return-void
+    iget v2, p0, Lp67;->c:I
 
     .line 16
-    :pswitch_0
-    iget-object v0, p0, Lp67;->b:Ld97;
-
     .line 17
+    iget v3, p0, Lp67;->d:I
+
     .line 18
-    iget-object v1, p0, Lp67;->c:Lorg/telegram/tgnet/TLRPC$Updates;
-
     .line 19
+    iget v4, p0, Lp67;->e:I
+
     .line 20
-    iget-boolean p0, p0, Lp67;->d:Z
-
     .line 21
+    iget v5, p0, Lp67;->f:I
+
     .line 22
-    sget-object v2, Lorg/telegram/messenger/Utilities;->d:Lhk3;
-
     .line 23
-    .line 24
-    new-instance v3, Lp67;
+    invoke-virtual/range {v0 .. v5}, Lra7;->H4(ZIIII)V
 
+    .line 24
     .line 25
     .line 26
-    const/4 v4, 0x1
+    :cond_0
+    return-void
 
     .line 27
-    invoke-direct {v3, v0, v1, p0, v4}, Lp67;-><init>(Ld97;Lorg/telegram/tgnet/TLRPC$Updates;ZB)V
+    :pswitch_0
+    if-eqz p1, :cond_2
 
     .line 28
     .line 29
-    .line 30
-    invoke-virtual {v2, v3}, Lhk3;->b(Ljava/lang/Runnable;)V
+    check-cast p1, Ln1d;
 
+    .line 30
     .line 31
+    iget-object v0, p0, Lp67;->b:Lra7;
+
     .line 32
     .line 33
-    return-void
+    iput-object p1, v0, Lra7;->k2:Ln1d;
 
     .line 34
-    nop
-
     .line 35
+    const/4 p1, 0x0
+
+    .line 36
+    :goto_0
+    iget-object p2, v0, Lra7;->k2:Ln1d;
+
+    .line 37
+    .line 38
+    iget-object p2, p2, Ln1d;->dialogs:Ljava/util/ArrayList;
+
+    .line 39
+    .line 40
+    invoke-virtual {p2}, Ljava/util/ArrayList;->size()I
+
+    .line 41
+    .line 42
+    .line 43
+    move-result p2
+
+    .line 44
+    if-ge p1, p2, :cond_1
+
+    .line 45
+    .line 46
+    iget-object p2, v0, Lra7;->k2:Ln1d;
+
+    .line 47
+    .line 48
+    iget-object p2, p2, Ln1d;->dialogs:Ljava/util/ArrayList;
+
+    .line 49
+    .line 50
+    invoke-virtual {p2, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 51
+    .line 52
+    .line 53
+    move-result-object p2
+
+    .line 54
+    check-cast p2, Lpmb;
+
+    .line 55
+    .line 56
+    const/4 v1, 0x1
+
+    .line 57
+    iput-boolean v1, p2, Lpmb;->pinned:Z
+
+    .line 58
+    .line 59
+    add-int/lit8 p1, p1, 0x1
+
+    .line 60
+    .line 61
+    goto :goto_0
+
+    .line 62
+    :cond_1
+    const/4 v1, 0x0
+
+    .line 63
+    iget v2, p0, Lp67;->c:I
+
+    .line 64
+    .line 65
+    iget v3, p0, Lp67;->d:I
+
+    .line 66
+    .line 67
+    iget v4, p0, Lp67;->e:I
+
+    .line 68
+    .line 69
+    iget v5, p0, Lp67;->f:I
+
+    .line 70
+    .line 71
+    invoke-virtual/range {v0 .. v5}, Lra7;->H4(ZIIII)V
+
+    .line 72
+    .line 73
+    .line 74
+    :cond_2
+    return-void
+
+    .line 75
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

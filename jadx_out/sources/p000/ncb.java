@@ -1,756 +1,248 @@
 package p000;
 
-import android.graphics.Bitmap;
-import android.graphics.Canvas;
-import android.graphics.Matrix;
-import android.graphics.Paint;
-import android.graphics.Path;
-import android.graphics.RectF;
-import java.util.ArrayList;
-import java.util.HashMap;
-import java.util.List;
-import org.xml.sax.Attributes;
-import org.xml.sax.helpers.DefaultHandler;
+import android.content.Context;
+import android.content.res.ColorStateList;
+import android.graphics.PorterDuff;
+import android.os.Build;
+import android.util.Log;
+import android.view.InflateException;
+import android.view.Menu;
+import android.view.MenuItem;
+import android.view.View;
+import java.lang.reflect.Constructor;
+import java.lang.reflect.Method;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class ncb extends DefaultHandler {
+public final class ncb {
+
+    /* renamed from: A */
+    public CharSequence f46625A;
+
+    /* renamed from: B */
+    public CharSequence f46626B;
 
     /* renamed from: E */
-    public final HashMap f45179E;
-
-    /* renamed from: F */
-    public boolean f45180F;
-
-    /* renamed from: G */
-    public boolean f45181G;
-
-    /* renamed from: H */
-    public StringBuilder f45182H;
-
-    /* renamed from: I */
-    public boolean f45183I;
-
-    /* renamed from: J */
-    public int f45184J;
-
-    /* renamed from: K */
-    public ArrayList f45185K;
+    public final /* synthetic */ ocb f46629E;
 
     /* renamed from: a */
-    public Canvas f45186a;
-
-    /* renamed from: b */
-    public Bitmap f45187b;
-
-    /* renamed from: c */
-    public final pcb f45188c;
-
-    /* renamed from: d */
-    public final int f45189d;
-
-    /* renamed from: e */
-    public final int f45190e;
-
-    /* renamed from: f */
-    public float f45191f;
+    public final Menu f46630a;
 
     /* renamed from: h */
-    public final Paint f45192h;
+    public boolean f46637h;
+
+    /* renamed from: i */
+    public int f46638i;
+
+    /* renamed from: j */
+    public int f46639j;
+
+    /* renamed from: k */
+    public CharSequence f46640k;
+
+    /* renamed from: l */
+    public CharSequence f46641l;
+
+    /* renamed from: m */
+    public int f46642m;
 
     /* renamed from: n */
-    public final RectF f45193n;
+    public char f46643n;
+
+    /* renamed from: o */
+    public int f46644o;
+
+    /* renamed from: p */
+    public char f46645p;
+
+    /* renamed from: q */
+    public int f46646q;
 
     /* renamed from: r */
-    public final RectF f45194r;
+    public int f46647r;
 
     /* renamed from: s */
-    public final Integer f45195s;
+    public boolean f46648s;
+
+    /* renamed from: t */
+    public boolean f46649t;
+
+    /* renamed from: u */
+    public boolean f46650u;
+
+    /* renamed from: v */
+    public int f46651v;
 
     /* renamed from: w */
-    public final float f45196w;
+    public int f46652w;
 
     /* renamed from: x */
-    public final int f45197x;
+    public String f46653x;
 
     /* renamed from: y */
-    public boolean f45198y;
+    public String f46654y;
 
-    public ncb(int i, int i2, Integer num, boolean z, float f, int i3) {
-        this.f45191f = 1.0f;
-        this.f45192h = new Paint(1);
-        this.f45193n = new RectF();
-        this.f45194r = new RectF();
-        this.f45196w = 1.0f;
-        this.f45198y = false;
-        this.f45179E = new HashMap();
-        this.f45183I = false;
-        this.f45184J = 0;
-        this.f45196w = f;
-        this.f45189d = i;
-        this.f45190e = i2;
-        this.f45195s = num;
-        this.f45197x = i3;
-        if (z) {
-            this.f45188c = new pcb();
-        }
+    /* renamed from: z */
+    public zz6 f46655z;
+
+    /* renamed from: C */
+    public ColorStateList f46627C = null;
+
+    /* renamed from: D */
+    public PorterDuff.Mode f46628D = null;
+
+    /* renamed from: b */
+    public int f46631b = 0;
+
+    /* renamed from: c */
+    public int f46632c = 0;
+
+    /* renamed from: d */
+    public int f46633d = 0;
+
+    /* renamed from: e */
+    public int f46634e = 0;
+
+    /* renamed from: f */
+    public boolean f46635f = true;
+
+    /* renamed from: g */
+    public boolean f46636g = true;
+
+    public ncb(ocb ocbVar, Menu menu) {
+        this.f46629E = ocbVar;
+        this.f46630a = menu;
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:19:0x0049  */
-    /* JADX WARN: Removed duplicated region for block: B:22:0x004f  */
-    /* JADX WARN: Removed duplicated region for block: B:8:0x0031  */
     /* renamed from: a */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final void m16240a(ud5 ud5Var, Integer num, boolean z) {
-        Float valueOf;
-        Paint paint = this.f45192h;
-        Integer num2 = this.f45195s;
-        if (num2 != null) {
-            paint.setColor(num2.intValue());
-        } else {
-            paint.setColor((num.intValue() & 16777215) | (-16777216));
-        }
-        String m26503w = ud5Var.m26503w("opacity");
-        Float f = null;
-        if (m26503w != null) {
-            try {
-                valueOf = Float.valueOf(Float.parseFloat(m26503w));
-            } catch (NumberFormatException unused) {
-            }
-            if (valueOf == null) {
-                String m26503w2 = ud5Var.m26503w(z ? "fill-opacity" : "stroke-opacity");
-                if (m26503w2 != null) {
-                    try {
-                        f = Float.valueOf(Float.parseFloat(m26503w2));
-                    } catch (NumberFormatException unused2) {
-                    }
-                }
-                valueOf = f;
-            }
-            if (valueOf != null) {
-                paint.setAlpha(zk7.f90703d4);
-                return;
-            } else {
-                paint.setAlpha((int) (valueOf.floatValue() * 255.0f));
-                return;
-            }
-        }
-        valueOf = null;
-        if (valueOf == null) {
-        }
-        if (valueOf != null) {
+    public final Object m17523a(String str, Class[] clsArr, Object[] objArr) {
+        try {
+            Constructor<?> constructor = Class.forName(str, false, this.f46629E.f50382c.getClassLoader()).getConstructor(clsArr);
+            constructor.setAccessible(true);
+            return constructor.newInstance(objArr);
+        } catch (Exception e) {
+            Log.w("SupportMenuInflater", "Cannot instantiate class: " + str, e);
+            return null;
         }
     }
 
     /* renamed from: b */
-    public final boolean m16241b(ud5 ud5Var) {
-        if (!"none".equals(ud5Var.m26503w("display"))) {
-            String m26503w = ud5Var.m26503w("fill");
-            if (m26503w != null && m26503w.startsWith("url(#")) {
-                m26503w.substring(5, m26503w.length() - 1);
-                return false;
-            }
-            Integer m26505y = ud5Var.m26505y("fill");
-            Paint paint = this.f45192h;
-            if (m26505y != null) {
-                m16240a(ud5Var, m26505y, true);
-                paint.setStyle(Paint.Style.FILL);
-                return true;
-            }
-            if (ud5Var.m26503w("fill") == null && ud5Var.m26503w("stroke") == null) {
-                paint.setStyle(Paint.Style.FILL);
-                Integer num = this.f45195s;
-                if (num != null) {
-                    paint.setColor(num.intValue());
-                    return true;
-                }
-                paint.setColor(-16777216);
-                return true;
-            }
+    public final void m17524b(MenuItem menuItem) {
+        ocb ocbVar = this.f46629E;
+        Context context = ocbVar.f50382c;
+        boolean z = false;
+        menuItem.setChecked(this.f46648s).setVisible(this.f46649t).setEnabled(this.f46650u).setCheckable(this.f46647r >= 1).setTitleCondensed(this.f46641l).setIcon(this.f46642m);
+        int i = this.f46651v;
+        if (i >= 0) {
+            menuItem.setShowAsAction(i);
         }
-        return false;
-    }
-
-    /* JADX WARN: Removed duplicated region for block: B:10:0x0030  */
-    /* JADX WARN: Removed duplicated region for block: B:13:0x0045  */
-    /* JADX WARN: Removed duplicated region for block: B:16:0x0074  */
-    /* JADX WARN: Removed duplicated region for block: B:20:0x007a  */
-    /* JADX WARN: Removed duplicated region for block: B:26:0x004b  */
-    /* renamed from: c */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final boolean m16242c(ud5 ud5Var) {
-        Integer m26505y;
-        Float valueOf;
-        String m26503w;
-        String m26503w2;
-        if ("none".equals(ud5Var.m26503w("display")) || (m26505y = ud5Var.m26505y("stroke")) == null) {
-            return false;
-        }
-        m16240a(ud5Var, m26505y, false);
-        String m26503w3 = ud5Var.m26503w("stroke-width");
-        if (m26503w3 != null) {
-            try {
-                valueOf = Float.valueOf(Float.parseFloat(m26503w3));
-            } catch (NumberFormatException unused) {
-            }
-            Paint paint = this.f45192h;
-            if (valueOf != null) {
-                paint.setStrokeWidth(valueOf.floatValue());
-            }
-            m26503w = ud5Var.m26503w("stroke-linecap");
-            if (!"round".equals(m26503w)) {
-                paint.setStrokeCap(Paint.Cap.ROUND);
-            } else if ("square".equals(m26503w)) {
-                paint.setStrokeCap(Paint.Cap.SQUARE);
-            } else if ("butt".equals(m26503w)) {
-                paint.setStrokeCap(Paint.Cap.BUTT);
-            }
-            m26503w2 = ud5Var.m26503w("stroke-linejoin");
-            if (!"miter".equals(m26503w2)) {
-                paint.setStrokeJoin(Paint.Join.MITER);
-            } else if ("round".equals(m26503w2)) {
-                paint.setStrokeJoin(Paint.Join.ROUND);
-            } else if ("bevel".equals(m26503w2)) {
-                paint.setStrokeJoin(Paint.Join.BEVEL);
-            }
-            paint.setStyle(Paint.Style.STROKE);
-            return true;
-        }
-        valueOf = null;
-        Paint paint2 = this.f45192h;
-        if (valueOf != null) {
-        }
-        m26503w = ud5Var.m26503w("stroke-linecap");
-        if (!"round".equals(m26503w)) {
-        }
-        m26503w2 = ud5Var.m26503w("stroke-linejoin");
-        if (!"miter".equals(m26503w2)) {
-        }
-        paint2.setStyle(Paint.Style.STROKE);
-        return true;
-    }
-
-    @Override // org.xml.sax.helpers.DefaultHandler, org.xml.sax.ContentHandler
-    public final void characters(char[] cArr, int i, int i2) {
-        StringBuilder sb = this.f45182H;
-        if (sb != null) {
-            sb.append(cArr, i, i2);
-        }
-    }
-
-    /* renamed from: d */
-    public final Bitmap m16243d() {
-        return this.f45187b;
-    }
-
-    /* renamed from: e */
-    public final List m16244e() {
-        return this.f45185K;
-    }
-
-    @Override // org.xml.sax.helpers.DefaultHandler, org.xml.sax.ContentHandler
-    public final void endElement(String str, String str2, String str3) {
-        int indexOf;
-        if (this.f45183I) {
-            int i = this.f45184J - 1;
-            this.f45184J = i;
-            if (i == 0) {
-                this.f45183I = false;
-            }
-            return;
-        }
-        str2.getClass();
-        switch (str2) {
-            case "g":
-            case "defs":
-            case "clipPath":
-                this.f45181G = false;
-                break;
-            case "style":
-                StringBuilder sb = this.f45182H;
-                if (sb != null) {
-                    String[] split = sb.toString().split("\\}");
-                    for (int i2 = 0; i2 < split.length; i2++) {
-                        String replace = split[i2].trim().replace("\t", "").replace("\n", "");
-                        split[i2] = replace;
-                        if (replace.length() != 0 && split[i2].charAt(0) == '.' && (indexOf = split[i2].indexOf(123)) >= 0) {
-                            this.f45179E.put(split[i2].substring(1, indexOf).trim(), new ocb(split[i2].substring(indexOf + 1)));
-                        }
-                    }
-                    this.f45182H = null;
-                    break;
-                }
-                break;
-        }
-    }
-
-    /* renamed from: f */
-    public final void m16245f() {
-        if (this.f45198y) {
-            pcb pcbVar = this.f45188c;
-            if (pcbVar == null) {
-                this.f45186a.restore();
-            } else {
-                int[] iArr = pcb.f56797u;
-                pcbVar.f56803a.add(null);
-            }
-        }
-    }
-
-    /* renamed from: g */
-    public final void m16246g(Attributes attributes) {
-        String m22617k = qcb.m22617k("transform", attributes);
-        boolean z = m22617k != null;
-        this.f45198y = z;
-        if (z) {
-            Matrix m22620n = qcb.m22620n(m22617k);
-            pcb pcbVar = this.f45188c;
-            if (pcbVar != null) {
-                int[] iArr = pcb.f56797u;
-                pcbVar.f56803a.add(m22620n);
-            } else {
-                this.f45186a.save();
-                this.f45186a.concat(m22620n);
-            }
-        }
-    }
-
-    /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
-    /* JADX WARN: Removed duplicated region for block: B:75:0x022c  */
-    @Override // org.xml.sax.helpers.DefaultHandler, org.xml.sax.ContentHandler
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final void startElement(String str, String str2, String str3, Attributes attributes) {
-        asc ascVar;
-        af2 af2Var;
-        String m22617k;
-        float min;
-        Paint paint;
-        char c;
-        Float valueOf = Float.valueOf(0.0f);
-        if (!"g".equals(str3) || this.f45183I) {
-            if (this.f45183I) {
-                this.f45184J++;
-                if ("rect".equals(str3)) {
-                    float f = this.f45191f;
-                    try {
-                        float parseFloat = Float.parseFloat(attributes.getValue("x"));
-                        float parseFloat2 = Float.parseFloat(attributes.getValue("y"));
-                        RectF rectF = new RectF(parseFloat, parseFloat2, Float.parseFloat(attributes.getValue("width")) + parseFloat, Float.parseFloat(attributes.getValue("height")) + parseFloat2);
-                        Matrix m22620n = qcb.m22620n(attributes.getValue("transform"));
-                        m22620n.postScale(f, f);
-                        ascVar = new asc(rectF, m22620n);
-                    } catch (Exception e) {
-                        f84.m7252g(e);
-                        ascVar = null;
-                    }
-                    if (ascVar != null) {
-                        ArrayList arrayList = this.f45185K;
-                        if (arrayList == null) {
-                            arrayList = new ArrayList();
-                            this.f45185K = arrayList;
-                        }
-                        arrayList.add(ascVar);
-                        return;
-                    }
-                    return;
-                }
+        if (this.f46654y != null) {
+            if (context.isRestricted()) {
+                t1e.m27432h("The android:onClick attribute cannot be used within a restricted context");
                 return;
             }
-        } else if ("GiftPatterns".equals(attributes.getValue("id"))) {
-            this.f45183I = true;
-            this.f45184J = 1;
-        }
-        if (!this.f45181G || str2.equals("style")) {
-            str2.getClass();
-            char c2 = 65535;
-            switch (str2.hashCode()) {
-                case -1656480802:
-                    if (str2.equals("ellipse")) {
-                        c2 = 0;
-                        break;
-                    }
-                    break;
-                case -1360216880:
-                    if (str2.equals("circle")) {
-                        c2 = 1;
-                        break;
-                    }
-                    break;
-                case -397519558:
-                    if (str2.equals("polygon")) {
-                        c2 = 2;
-                        break;
-                    }
-                    break;
-                case zk7.f90754m1 /* 103 */:
-                    if (str2.equals("g")) {
-                        c2 = 3;
-                        break;
-                    }
-                    break;
-                case 114276:
-                    if (str2.equals("svg")) {
-                        c = 4;
-                        c2 = c;
-                        break;
-                    }
-                    break;
-                case 3079438:
-                    if (str2.equals("defs")) {
-                        c = 5;
-                        c2 = c;
-                        break;
-                    }
-                    break;
-                case 3321844:
-                    if (str2.equals("line")) {
-                        c = 6;
-                        c2 = c;
-                        break;
-                    }
-                    break;
-                case 3433509:
-                    if (str2.equals("path")) {
-                        c = 7;
-                        c2 = c;
-                        break;
-                    }
-                    break;
-                case 3496420:
-                    if (str2.equals("rect")) {
-                        c = '\b';
-                        c2 = c;
-                        break;
-                    }
-                    break;
-                case 109780401:
-                    if (str2.equals("style")) {
-                        c = '\t';
-                        c2 = c;
-                        break;
-                    }
-                    break;
-                case 561938880:
-                    if (str2.equals("polyline")) {
-                        c = '\n';
-                        c2 = c;
-                        break;
-                    }
-                    break;
-                case 917656469:
-                    if (str2.equals("clipPath")) {
-                        c = 11;
-                        c2 = c;
-                        break;
-                    }
-                    break;
+            Object obj = ocbVar.f50383d;
+            if (obj == null) {
+                obj = ocb.m18539a(context);
+                ocbVar.f50383d = obj;
             }
-            HashMap hashMap = this.f45179E;
-            pcb pcbVar = this.f45188c;
-            Paint paint2 = this.f45192h;
-            switch (c2) {
-                case 0:
-                    Float m22616j = qcb.m22616j("cx", attributes);
-                    Float m22616j2 = qcb.m22616j("cy", attributes);
-                    Float m22616j3 = qcb.m22616j("rx", attributes);
-                    Float m22616j4 = qcb.m22616j("ry", attributes);
-                    if (m22616j != null && m22616j2 != null && m22616j3 != null && m22616j4 != null) {
-                        m16246g(attributes);
-                        ud5 ud5Var = new ud5(attributes, hashMap);
-                        float floatValue = m22616j.floatValue() - m22616j3.floatValue();
-                        float floatValue2 = m22616j2.floatValue() - m22616j4.floatValue();
-                        float floatValue3 = m22616j3.floatValue() + m22616j.floatValue();
-                        float floatValue4 = m22616j4.floatValue() + m22616j2.floatValue();
-                        RectF rectF2 = this.f45193n;
-                        rectF2.set(floatValue, floatValue2, floatValue3, floatValue4);
-                        if (m16241b(ud5Var)) {
-                            if (pcbVar != null) {
-                                kcb kcbVar = new kcb(rectF2);
-                                int[] iArr = pcb.f56797u;
-                                pcbVar.m21686a(kcbVar, paint2);
-                            } else {
-                                this.f45186a.drawOval(rectF2, paint2);
-                            }
-                        }
-                        if (m16242c(ud5Var)) {
-                            if (pcbVar != null) {
-                                kcb kcbVar2 = new kcb(rectF2);
-                                int[] iArr2 = pcb.f56797u;
-                                pcbVar.m21686a(kcbVar2, paint2);
-                            } else {
-                                this.f45186a.drawOval(rectF2, paint2);
-                            }
-                        }
-                        m16245f();
-                        break;
-                    }
-                    break;
-                case 1:
-                    Float m22616j5 = qcb.m22616j("cx", attributes);
-                    Float m22616j6 = qcb.m22616j("cy", attributes);
-                    Float m22616j7 = qcb.m22616j("r", attributes);
-                    if (m22616j5 != null && m22616j6 != null && m22616j7 != null) {
-                        m16246g(attributes);
-                        ud5 ud5Var2 = new ud5(attributes, hashMap);
-                        if (m16241b(ud5Var2)) {
-                            if (pcbVar != null) {
-                                icb icbVar = new icb(m22616j5.floatValue(), m22616j6.floatValue(), m22616j7.floatValue());
-                                int[] iArr3 = pcb.f56797u;
-                                pcbVar.m21686a(icbVar, paint2);
-                            } else {
-                                this.f45186a.drawCircle(m22616j5.floatValue(), m22616j6.floatValue(), m22616j7.floatValue(), paint2);
-                            }
-                        }
-                        if (m16242c(ud5Var2)) {
-                            if (pcbVar != null) {
-                                icb icbVar2 = new icb(m22616j5.floatValue(), m22616j6.floatValue(), m22616j7.floatValue());
-                                int[] iArr4 = pcb.f56797u;
-                                pcbVar.m21686a(icbVar2, paint2);
-                            } else {
-                                this.f45186a.drawCircle(m22616j5.floatValue(), m22616j6.floatValue(), m22616j7.floatValue(), paint2);
-                            }
-                        }
-                        m16245f();
-                        break;
-                    }
-                    break;
-                case 2:
-                case '\n':
-                    int length = attributes.getLength();
-                    int i = 0;
-                    while (true) {
-                        if (i >= length) {
-                            af2Var = null;
-                        } else if (attributes.getLocalName(i).equals("points")) {
-                            af2Var = qcb.m22619m(attributes.getValue(i));
-                        } else {
-                            i++;
-                        }
-                    }
-                    if (af2Var != null) {
-                        Path path = new Path();
-                        ArrayList arrayList2 = af2Var.f1728a;
-                        if (arrayList2.size() > 1) {
-                            m16246g(attributes);
-                            ud5 ud5Var3 = new ud5(attributes, hashMap);
-                            path.moveTo(((Float) arrayList2.get(0)).floatValue(), ((Float) arrayList2.get(1)).floatValue());
-                            for (int i2 = 2; i2 < arrayList2.size(); i2 += 2) {
-                                path.lineTo(((Float) arrayList2.get(i2)).floatValue(), ((Float) arrayList2.get(i2 + 1)).floatValue());
-                            }
-                            if (str2.equals("polygon")) {
-                                path.close();
-                            }
-                            if (m16241b(ud5Var3)) {
-                                if (pcbVar != null) {
-                                    int[] iArr5 = pcb.f56797u;
-                                    pcbVar.m21686a(path, paint2);
-                                } else {
-                                    this.f45186a.drawPath(path, paint2);
-                                }
-                            }
-                            if (m16242c(ud5Var3)) {
-                                if (pcbVar != null) {
-                                    int[] iArr6 = pcb.f56797u;
-                                    pcbVar.m21686a(path, paint2);
-                                } else {
-                                    this.f45186a.drawPath(path, paint2);
-                                }
-                            }
-                            m16245f();
-                            break;
-                        }
-                    }
-                    break;
-                case 3:
-                    if ("bounds".equalsIgnoreCase(qcb.m22617k("id", attributes))) {
-                        this.f45181G = true;
-                        break;
-                    }
-                    break;
-                case 4:
-                    Float m22616j8 = qcb.m22616j("width", attributes);
-                    Float m22616j9 = qcb.m22616j("height", attributes);
-                    if ((m22616j8 == null || m22616j9 == null) && (m22617k = qcb.m22617k("viewBox", attributes)) != null) {
-                        String[] split = m22617k.split(" ");
-                        Float valueOf2 = Float.valueOf(Float.parseFloat(split[2]));
-                        m22616j9 = Float.valueOf(Float.parseFloat(split[3]));
-                        m22616j8 = valueOf2;
-                    }
-                    int i3 = this.f45190e;
-                    int i4 = this.f45189d;
-                    if (m22616j8 == null || m22616j9 == null) {
-                        m22616j8 = Float.valueOf(i4);
-                        m22616j9 = Float.valueOf(i3);
-                    }
-                    int ceil = (int) Math.ceil(m22616j8.floatValue());
-                    int ceil2 = (int) Math.ceil(m22616j9.floatValue());
-                    if (ceil != 0 && ceil2 != 0) {
-                        if (i4 == 0 || i3 == 0) {
-                            i4 = ceil;
-                            i3 = ceil2;
-                        } else {
-                            if (this.f45197x == 2) {
-                                min = i4 / ceil;
-                                this.f45191f = min;
-                            } else {
-                                min = Math.min(i4 / ceil, i3 / ceil2);
-                                this.f45191f = min;
-                            }
-                            i4 = (int) (ceil * min);
-                            i3 = (int) (ceil2 * min);
-                        }
-                    }
-                    if (pcbVar == null) {
-                        Bitmap createBitmap = Bitmap.createBitmap(i4, i3, this.f45180F ? Bitmap.Config.ALPHA_8 : Bitmap.Config.ARGB_8888);
-                        this.f45187b = createBitmap;
-                        createBitmap.eraseColor(0);
-                        Canvas canvas = new Canvas(this.f45187b);
-                        this.f45186a = canvas;
-                        float f2 = this.f45191f;
-                        if (f2 != 0.0f) {
-                            float f3 = this.f45196w * f2;
-                            canvas.scale(f3, f3);
-                            break;
-                        }
-                    } else {
-                        pcbVar.f56807e = i4;
-                        pcbVar.f56808f = i3;
-                        break;
-                    }
-                    break;
-                case 5:
-                case 11:
-                    this.f45181G = true;
-                    break;
-                case 6:
-                    Float m22616j10 = qcb.m22616j("x1", attributes);
-                    Float m22616j11 = qcb.m22616j("x2", attributes);
-                    Float m22616j12 = qcb.m22616j("y1", attributes);
-                    Float m22616j13 = qcb.m22616j("y2", attributes);
-                    if (m16242c(new ud5(attributes, hashMap))) {
-                        m16246g(attributes);
-                        if (pcbVar != null) {
-                            float floatValue5 = m22616j10.floatValue();
-                            float floatValue6 = m22616j12.floatValue();
-                            float floatValue7 = m22616j11.floatValue();
-                            float floatValue8 = m22616j13.floatValue();
-                            jcb jcbVar = new jcb();
-                            jcbVar.f33773a = floatValue5;
-                            jcbVar.f33774b = floatValue6;
-                            jcbVar.f33775c = floatValue7;
-                            jcbVar.f33776d = floatValue8;
-                            int[] iArr7 = pcb.f56797u;
-                            pcbVar.m21686a(jcbVar, paint2);
-                        } else {
-                            this.f45186a.drawLine(m22616j10.floatValue(), m22616j12.floatValue(), m22616j11.floatValue(), m22616j13.floatValue(), paint2);
-                        }
-                        m16245f();
-                        break;
-                    }
-                    break;
-                case 7:
-                    Path m22608b = qcb.m22608b(qcb.m22617k("d", attributes));
-                    m16246g(attributes);
-                    ud5 ud5Var4 = new ud5(attributes, hashMap);
-                    if (m16241b(ud5Var4)) {
-                        if (pcbVar != null) {
-                            int[] iArr8 = pcb.f56797u;
-                            pcbVar.m21686a(m22608b, paint2);
-                        } else {
-                            this.f45186a.drawPath(m22608b, paint2);
-                        }
-                    }
-                    if (m16242c(ud5Var4)) {
-                        if (pcbVar != null) {
-                            int[] iArr9 = pcb.f56797u;
-                            pcbVar.m21686a(m22608b, paint2);
-                        } else {
-                            this.f45186a.drawPath(m22608b, paint2);
-                        }
-                    }
-                    m16245f();
-                    break;
-                case '\b':
-                    Float m22616j14 = qcb.m22616j("x", attributes);
-                    if (m22616j14 == null) {
-                        m22616j14 = valueOf;
-                    }
-                    Float m22616j15 = qcb.m22616j("y", attributes);
-                    if (m22616j15 != null) {
-                        valueOf = m22616j15;
-                    }
-                    Float m22616j16 = qcb.m22616j("width", attributes);
-                    Float m22616j17 = qcb.m22616j("height", attributes);
-                    Float m22616j18 = qcb.m22616j("rx", attributes);
-                    m16246g(attributes);
-                    ud5 ud5Var5 = new ud5(attributes, hashMap);
-                    boolean m16241b = m16241b(ud5Var5);
-                    RectF rectF3 = this.f45194r;
-                    if (m16241b) {
-                        if (pcbVar == null) {
-                            if (m22616j18 == null) {
-                                this.f45186a.drawRect(m22616j14.floatValue(), valueOf.floatValue(), m22616j16.floatValue() + m22616j14.floatValue(), m22616j17.floatValue() + valueOf.floatValue(), paint2);
-                                paint = paint2;
-                                if (m16242c(ud5Var5)) {
-                                    if (pcbVar != null) {
-                                        if (m22616j18 != null) {
-                                            mcb mcbVar = new mcb(new RectF(m22616j14.floatValue(), valueOf.floatValue(), m22616j16.floatValue() + m22616j14.floatValue(), m22616j17.floatValue() + valueOf.floatValue()), m22616j18.floatValue());
-                                            int[] iArr10 = pcb.f56797u;
-                                            pcbVar.m21686a(mcbVar, paint);
-                                        } else {
-                                            RectF rectF4 = new RectF(m22616j14.floatValue(), valueOf.floatValue(), m22616j16.floatValue() + m22616j14.floatValue(), m22616j17.floatValue() + valueOf.floatValue());
-                                            int[] iArr11 = pcb.f56797u;
-                                            pcbVar.m21686a(rectF4, paint);
-                                        }
-                                    } else if (m22616j18 != null) {
-                                        rectF3.set(m22616j14.floatValue(), valueOf.floatValue(), m22616j16.floatValue() + m22616j14.floatValue(), m22616j17.floatValue() + valueOf.floatValue());
-                                        this.f45186a.drawRoundRect(rectF3, m22616j18.floatValue(), m22616j18.floatValue(), paint);
-                                    } else {
-                                        this.f45186a.drawRect(m22616j14.floatValue(), valueOf.floatValue(), m22616j16.floatValue() + m22616j14.floatValue(), m22616j17.floatValue() + valueOf.floatValue(), paint);
-                                    }
-                                }
-                                m16245f();
-                                break;
-                            } else {
-                                rectF3.set(m22616j14.floatValue(), valueOf.floatValue(), m22616j16.floatValue() + m22616j14.floatValue(), m22616j17.floatValue() + valueOf.floatValue());
-                                this.f45186a.drawRoundRect(rectF3, m22616j18.floatValue(), m22616j18.floatValue(), paint2);
-                            }
-                        } else if (m22616j18 != null) {
-                            mcb mcbVar2 = new mcb(new RectF(m22616j14.floatValue(), valueOf.floatValue(), m22616j16.floatValue() + m22616j14.floatValue(), m22616j17.floatValue() + valueOf.floatValue()), m22616j18.floatValue());
-                            int[] iArr12 = pcb.f56797u;
-                            pcbVar.m21686a(mcbVar2, paint2);
-                        } else {
-                            RectF rectF5 = new RectF(m22616j14.floatValue(), valueOf.floatValue(), m22616j16.floatValue() + m22616j14.floatValue(), m22616j17.floatValue() + valueOf.floatValue());
-                            int[] iArr13 = pcb.f56797u;
-                            pcbVar.m21686a(rectF5, paint2);
-                        }
-                    }
-                    paint = paint2;
-                    if (m16242c(ud5Var5)) {
-                    }
-                    m16245f();
-                case '\t':
-                    this.f45182H = new StringBuilder();
-                    break;
+            String str = this.f46654y;
+            mcb mcbVar = new mcb();
+            mcbVar.f43439b = obj;
+            Class<?> cls = obj.getClass();
+            try {
+                mcbVar.f43440c = cls.getMethod(str, mcb.f43437d);
+                menuItem.setOnMenuItemClickListener(mcbVar);
+            } catch (Exception e) {
+                StringBuilder m27899o = tj8.m27899o("Couldn't resolve menu item onClick handler ", str, " in class ");
+                m27899o.append(cls.getName());
+                InflateException inflateException = new InflateException(m27899o.toString());
+                inflateException.initCause(e);
+                throw inflateException;
             }
         }
-    }
-
-    @Override // org.xml.sax.helpers.DefaultHandler, org.xml.sax.ContentHandler
-    public final void endDocument() {
-    }
-
-    @Override // org.xml.sax.helpers.DefaultHandler, org.xml.sax.ContentHandler
-    public final void startDocument() {
-    }
-
-    public ncb(int i, int i2, Integer num, boolean z) {
-        this(i, i2, num, z, 1.0f, 1);
+        if (this.f46647r >= 2) {
+            if (menuItem instanceof yz6) {
+                yz6 yz6Var = (yz6) menuItem;
+                yz6Var.f91650x = (yz6Var.f91650x & (-5)) | 4;
+            } else if (menuItem instanceof c07) {
+                c07 c07Var = (c07) menuItem;
+                pcb pcbVar = c07Var.f7166c;
+                try {
+                    Method method = c07Var.f7167d;
+                    if (method == null) {
+                        method = pcbVar.getClass().getDeclaredMethod("setExclusiveCheckable", Boolean.TYPE);
+                        c07Var.f7167d = method;
+                    }
+                    method.invoke(pcbVar, Boolean.TRUE);
+                } catch (Exception e2) {
+                    Log.w("MenuItemWrapper", "Error while calling setExclusiveCheckable", e2);
+                }
+            }
+        }
+        String str2 = this.f46653x;
+        if (str2 != null) {
+            menuItem.setActionView((View) m17523a(str2, ocb.f50378e, ocbVar.f50380a));
+            z = true;
+        }
+        int i2 = this.f46652w;
+        if (i2 > 0) {
+            if (z) {
+                Log.w("SupportMenuInflater", "Ignoring attribute 'itemActionViewLayout'. Action view already specified.");
+            } else {
+                menuItem.setActionView(i2);
+            }
+        }
+        zz6 zz6Var = this.f46655z;
+        if (zz6Var != null) {
+            if (menuItem instanceof pcb) {
+                ((pcb) menuItem).mo22616a(zz6Var);
+            } else {
+                Log.w("MenuItemCompat", "setActionProvider: item does not implement SupportMenuItem; ignoring");
+            }
+        }
+        CharSequence charSequence = this.f46625A;
+        boolean z2 = menuItem instanceof pcb;
+        if (z2) {
+            ((pcb) menuItem).setContentDescription(charSequence);
+        } else if (Build.VERSION.SDK_INT >= 26) {
+            h20.m9609l(menuItem, charSequence);
+        }
+        CharSequence charSequence2 = this.f46626B;
+        if (z2) {
+            ((pcb) menuItem).setTooltipText(charSequence2);
+        } else if (Build.VERSION.SDK_INT >= 26) {
+            h20.m9613p(menuItem, charSequence2);
+        }
+        char c = this.f46643n;
+        int i3 = this.f46644o;
+        if (z2) {
+            ((pcb) menuItem).setAlphabeticShortcut(c, i3);
+        } else if (Build.VERSION.SDK_INT >= 26) {
+            h20.m9608k(menuItem, c, i3);
+        }
+        char c2 = this.f46645p;
+        int i4 = this.f46646q;
+        if (z2) {
+            ((pcb) menuItem).setNumericShortcut(c2, i4);
+        } else if (Build.VERSION.SDK_INT >= 26) {
+            h20.m9612o(menuItem, c2, i4);
+        }
+        PorterDuff.Mode mode = this.f46628D;
+        if (mode != null) {
+            if (z2) {
+                ((pcb) menuItem).setIconTintMode(mode);
+            } else if (Build.VERSION.SDK_INT >= 26) {
+                h20.m9611n(menuItem, mode);
+            }
+        }
+        ColorStateList colorStateList = this.f46627C;
+        if (colorStateList != null) {
+            if (z2) {
+                ((pcb) menuItem).setIconTintList(colorStateList);
+            } else if (Build.VERSION.SDK_INT >= 26) {
+                h20.m9610m(menuItem, colorStateList);
+            }
+        }
     }
 }

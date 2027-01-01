@@ -1,57 +1,55 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.ColorFilter;
-import android.graphics.drawable.Drawable;
+import android.widget.OverScroller;
+import org.telegram.p006ui.ActionBar.C1220a;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class ep9 extends Drawable {
+public final /* synthetic */ class ep9 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f16089a;
+    public final /* synthetic */ byte f16030a;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    public ep9(int i) {
-        this.f16089a = i;
+    /* renamed from: b */
+    public final /* synthetic */ fp9 f16031b;
+
+    public /* synthetic */ ep9(fp9 fp9Var, byte b) {
+        this.f16030a = b;
+        this.f16031b = fp9Var;
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void draw(Canvas canvas) {
-        gkb.f23480S1.setColor(gkb.m9656x0(null, gkb.f24053q7, false));
-        canvas.drawCircle(getIntrinsicWidth() / 2.0f, getIntrinsicHeight() / 2.0f, getIntrinsicWidth() / 2.0f, gkb.f23480S1);
-        int intrinsicWidth = gkb.f23594X0.getIntrinsicWidth();
-        int intrinsicHeight = gkb.f23594X0.getIntrinsicHeight();
-        if (this.f16089a < 18) {
-            intrinsicWidth = (int) (intrinsicWidth * 0.8f);
-            intrinsicHeight = (int) (intrinsicHeight * 0.8f);
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f16030a;
+        fp9 fp9Var = this.f16031b;
+        switch (b) {
+            case 0:
+                fp9Var.requestLayout();
+                break;
+            default:
+                gp9 gp9Var = fp9Var.f18977S;
+                OverScroller overScroller = fp9Var.f18986r;
+                if (!overScroller.computeScrollOffset()) {
+                    if (gp9Var.f23386h0 + gp9Var.f23390l0 < C1220a.getCurrentActionBarHeight() + gp9Var.f23366U.f41221b && gp9Var.f23390l0 > (-fp9Var.m7342f())) {
+                        fp9Var.m7348l(-fp9Var.m7342f(), 0.0f, 180.0f);
+                        break;
+                    }
+                } else {
+                    int currY = overScroller.getCurrY();
+                    float f = -fp9Var.m7342f();
+                    float f2 = currY;
+                    fp9Var.m7347k(f2);
+                    if ((f2 > f && currY < 0) || overScroller.isFinished()) {
+                        fp9Var.postOnAnimation(fp9Var.f18987s);
+                        break;
+                    } else {
+                        float min = currY >= 0 ? Math.min(overScroller.getCurrVelocity(), AbstractC0361gm.m8796M(1200.0f)) : -Math.min(overScroller.getCurrVelocity(), AbstractC0361gm.m8796M(2400.0f));
+                        overScroller.abortAnimation();
+                        fp9Var.m7348l(currY < 0 ? f : 0.0f, min, 380.0f);
+                        break;
+                    }
+                }
+                break;
         }
-        float f = intrinsicWidth / 2;
-        float f2 = intrinsicHeight / 2;
-        gkb.f23594X0.setBounds((int) ((getIntrinsicWidth() / 2.0f) - f), (int) ((getIntrinsicHeight() / 2.0f) - f2), (int) ((getIntrinsicWidth() / 2.0f) + f), (int) ((getIntrinsicHeight() / 2.0f) + f2));
-        gkb.f23594X0.draw(canvas);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getIntrinsicHeight() {
-        return AbstractC1097nl.m16645M(this.f16089a);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getIntrinsicWidth() {
-        return AbstractC1097nl.m16645M(this.f16089a);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getOpacity() {
-        return -2;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setAlpha(int i) {
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setColorFilter(ColorFilter colorFilter) {
     }
 }

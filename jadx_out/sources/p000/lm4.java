@@ -1,49 +1,72 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.app.Activity;
+import android.content.Context;
+import android.os.Handler;
+import android.view.View;
+import android.view.Window;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class lm4 {
+public final class lm4 extends j8h implements e3f, x16, ms9, qn4 {
 
     /* renamed from: a */
-    public int f39768a;
+    public final Activity f40991a;
 
     /* renamed from: b */
-    public qk4 f39769b;
+    public final Context f40992b;
 
     /* renamed from: c */
-    public boolean f39770c = false;
+    public final Handler f40993c;
 
     /* renamed from: d */
-    public int f39771d;
+    public final nn4 f40994d;
 
     /* renamed from: e */
-    public int f39772e;
+    public final /* synthetic */ mm4 f40995e;
 
-    /* renamed from: f */
-    public int f39773f;
-
-    /* renamed from: g */
-    public int f39774g;
-
-    /* renamed from: h */
-    public ez5 f39775h;
-
-    /* renamed from: i */
-    public ez5 f39776i;
-
-    public lm4(int i, qk4 qk4Var) {
-        this.f39768a = i;
-        this.f39769b = qk4Var;
-        ez5 ez5Var = ez5.f16966e;
-        this.f39775h = ez5Var;
-        this.f39776i = ez5Var;
+    public lm4(mm4 mm4Var) {
+        this.f40995e = mm4Var;
+        Handler handler = new Handler();
+        this.f40991a = mm4Var;
+        this.f40992b = mm4Var;
+        this.f40993c = handler;
+        this.f40994d = new nn4();
     }
 
-    public lm4(int i, qk4 qk4Var, int i2) {
-        this.f39768a = i;
-        this.f39769b = qk4Var;
-        ez5 ez5Var = ez5.f16966e;
-        this.f39775h = ez5Var;
-        this.f39776i = ez5Var;
+    @Override // p000.j8h
+    /* renamed from: b */
+    public final View mo13027b(int i) {
+        return this.f40995e.findViewById(i);
+    }
+
+    @Override // p000.j8h
+    /* renamed from: c */
+    public final boolean mo13028c() {
+        Window window = this.f40995e.getWindow();
+        return (window == null || window.peekDecorView() == null) ? false : true;
+    }
+
+    @Override // p000.e3f
+    /* renamed from: f */
+    public final d3f mo5727f() {
+        return this.f40995e.mo5727f();
+    }
+
+    @Override // p000.ms9
+    /* renamed from: g */
+    public final C1580tp mo2565g() {
+        return (C1580tp) this.f40995e.f93852e.f91505d;
+    }
+
+    @Override // p000.x16
+    /* renamed from: m */
+    public final z16 mo2566m() {
+        return this.f40995e.f44439O;
+    }
+
+    @Override // p000.qn4
+    /* renamed from: a */
+    public final void mo10872a() {
     }
 }

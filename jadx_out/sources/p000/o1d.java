@@ -1,24 +1,35 @@
 package p000;
 
-import android.util.Log;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class o1d {
-    static {
-        String[] strArr = {"TestSessionManager"};
-        if (strArr.length != 0) {
-            StringBuilder sb = new StringBuilder();
-            sb.append('[');
-            for (String str : strArr) {
-                if (sb.length() > 1) {
-                    sb.append(",");
-                }
-                sb.append(str);
-            }
-            sb.append("] ");
-        }
-        for (int i = 2; i <= 7 && !Log.isLoggable("fpnvsdk", i); i++) {
-        }
+public final class o1d extends TLObject {
+    public ArrayList<kjb> chats;
+    public c7c settings;
+    public ArrayList<ioc> users;
+
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.peerSettings";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.settings = c7c.m3215a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.chats = Vector.deserialize(inputSerializedData, new wod((byte) 24), z);
+        this.users = Vector.deserialize(inputSerializedData, new wod((byte) 17), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1753266509);
+        this.settings.serializeToStream(outputSerializedData);
+        Vector.serialize(outputSerializedData, this.chats);
+        Vector.serialize(outputSerializedData, this.users);
     }
 }

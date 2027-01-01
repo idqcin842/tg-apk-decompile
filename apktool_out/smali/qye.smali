@@ -1,891 +1,668 @@
 .class public final Lqye;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Llo7;
+.super Lorg/telegram/tgnet/TLObject;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
-.field public static final a:Lqye;
+.field public static final synthetic C:I
 
-.field public static final b:Lw64;
 
-.field public static final c:Lw64;
+# instance fields
+.field public B:Lorg/telegram/messenger/video/MediaCodecPlayer;
 
-.field public static final d:Lw64;
+.field public a:I
 
-.field public static final e:Lw64;
+.field public b:Z
 
-.field public static final f:Lw64;
+.field public c:Z
 
-.field public static final g:Lw64;
+.field public d:Ljava/lang/String;
 
-.field public static final h:Lw64;
+.field public e:F
 
-.field public static final i:Lw64;
+.field public f:J
 
-.field public static final j:Lw64;
+.field public i:Z
 
-.field public static final k:Lw64;
+.field public j:F
 
-.field public static final l:Lw64;
+.field public k:F
 
-.field public static final m:Lw64;
+.field public l:I
 
-.field public static final n:Lw64;
+.field public m:I
 
-.field public static final o:Lw64;
+.field public o:J
+
+.field public r:Lli2;
+
+.field public s:Ljava/nio/FloatBuffer;
+
+.field public t:Ljava/nio/FloatBuffer;
+
+.field public u:Lkn;
+
+.field public v:F
+
+.field public z:Landroid/graphics/SurfaceTexture;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 4
+.method public constructor <init>()V
+    .locals 2
 
     .line 1
-    new-instance v0, Lqye;
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    const/high16 v0, 0x3f800000    # 1.0f
+
     .line 5
     .line 6
-    sput-object v0, Lqye;->a:Lqye;
+    iput v0, p0, Lqye;->e:F
 
     .line 7
     .line 8
-    new-instance v0, Lygd;
+    const-wide/16 v0, 0x0
 
     .line 9
     .line 10
-    const/4 v1, 0x1
+    iput-wide v0, p0, Lqye;->f:J
 
     .line 11
-    invoke-direct {v0, v1}, Lygd;-><init>(I)V
-
     .line 12
+    const/4 v0, 0x1
+
     .line 13
+    iput-boolean v0, p0, Lqye;->i:Z
+
     .line 14
-    const-class v1, Lcjd;
-
     .line 15
-    .line 16
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
+    return-void
+.end method
 
+.method public static a(Ld5b;)Ljava/util/ArrayList;
+    .locals 6
+
+    .line 1
+    if-eqz p0, :cond_1
+
+    .line 2
+    .line 3
+    iget-object v0, p0, Ld5b;->T:Ljava/util/ArrayList;
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_1
+
+    .line 6
+    .line 7
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 8
+    .line 9
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 10
+    .line 11
+    .line 12
+    const/4 v1, 0x0
+
+    .line 13
+    :goto_0
+    iget-object v2, p0, Ld5b;->T:Ljava/util/ArrayList;
+
+    .line 14
+    .line 15
+    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
+
+    .line 16
     .line 17
     .line 18
+    move-result v2
+
     .line 19
-    move-result-object v0
+    if-ge v1, v2, :cond_0
 
     .line 20
-    new-instance v2, Lw64;
-
     .line 21
-    .line 22
-    invoke-static {v0}, Lpw;->p(Ljava/util/HashMap;)Ljava/util/Map;
+    iget-object v2, p0, Ld5b;->T:Ljava/util/ArrayList;
 
+    .line 22
     .line 23
+    invoke-virtual {v2, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
     .line 24
     .line 25
-    move-result-object v0
-
     .line 26
-    const-string v3, "appId"
+    move-result-object v2
 
     .line 27
-    .line 28
-    invoke-direct {v2, v3, v0}, Lw64;-><init>(Ljava/lang/String;Ljava/util/Map;)V
+    check-cast v2, Ld5b;
 
+    .line 28
     .line 29
+    new-instance v3, Lqye;
+
     .line 30
     .line 31
-    sput-object v2, Lqye;->b:Lw64;
+    invoke-direct {v3}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 32
     .line 33
-    new-instance v0, Lygd;
-
     .line 34
-    .line 35
-    const/4 v2, 0x2
+    const/high16 v4, 0x3f800000    # 1.0f
 
+    .line 35
     .line 36
-    invoke-direct {v0, v2}, Lygd;-><init>(I)V
+    iput v4, v3, Lqye;->e:F
 
     .line 37
     .line 38
-    .line 39
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
+    const-wide/16 v4, 0x0
 
+    .line 39
     .line 40
+    iput-wide v4, v3, Lqye;->f:J
+
     .line 41
     .line 42
-    move-result-object v0
+    const/4 v4, 0x1
 
     .line 43
-    new-instance v2, Lw64;
+    iput-boolean v4, v3, Lqye;->i:Z
 
     .line 44
     .line 45
-    invoke-static {v0}, Lpw;->p(Ljava/util/HashMap;)Ljava/util/Map;
+    iget-boolean v4, v2, Ld5b;->K:Z
 
     .line 46
     .line 47
-    .line 48
-    move-result-object v0
+    iput-boolean v4, v3, Lqye;->b:Z
 
+    .line 48
     .line 49
-    const-string v3, "appVersion"
+    iget-boolean v4, v2, Ld5b;->Y:Z
 
     .line 50
     .line 51
-    invoke-direct {v2, v3, v0}, Lw64;-><init>(Ljava/lang/String;Ljava/util/Map;)V
+    iput-boolean v4, v3, Lqye;->c:Z
 
     .line 52
     .line 53
+    iget-object v4, v2, Ld5b;->L:Ljava/io/File;
+
     .line 54
-    sput-object v2, Lqye;->c:Lw64;
-
     .line 55
-    .line 56
-    new-instance v0, Lygd;
+    invoke-virtual {v4}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
 
+    .line 56
     .line 57
     .line 58
-    const/4 v2, 0x3
+    move-result-object v4
 
     .line 59
-    invoke-direct {v0, v2}, Lygd;-><init>(I)V
+    iput-object v4, v3, Lqye;->d:Ljava/lang/String;
 
     .line 60
     .line 61
-    .line 62
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
+    iget v4, v2, Ld5b;->P:F
 
+    .line 62
     .line 63
+    iput v4, v3, Lqye;->e:F
+
     .line 64
     .line 65
-    move-result-object v0
+    iget-boolean v4, v2, Ld5b;->U:Z
 
     .line 66
-    new-instance v2, Lw64;
-
     .line 67
-    .line 68
-    invoke-static {v0}, Lpw;->p(Ljava/util/HashMap;)Ljava/util/Map;
+    iput-boolean v4, v3, Lqye;->i:Z
 
+    .line 68
     .line 69
+    iget-wide v4, v2, Ld5b;->X:J
+
     .line 70
     .line 71
-    move-result-object v0
+    iput-wide v4, v3, Lqye;->f:J
 
     .line 72
-    const-string v3, "firebaseProjectId"
-
     .line 73
-    .line 74
-    invoke-direct {v2, v3, v0}, Lw64;-><init>(Ljava/lang/String;Ljava/util/Map;)V
+    iget v4, v2, Ld5b;->V:F
 
+    .line 74
     .line 75
+    iput v4, v3, Lqye;->j:F
+
     .line 76
     .line 77
-    sput-object v2, Lqye;->d:Lw64;
+    iget v4, v2, Ld5b;->W:F
 
     .line 78
     .line 79
-    new-instance v0, Lygd;
+    iput v4, v3, Lqye;->k:F
 
     .line 80
     .line 81
-    const/4 v2, 0x4
+    iget v4, v2, Ld5b;->k0:I
 
     .line 82
-    invoke-direct {v0, v2}, Lygd;-><init>(I)V
-
     .line 83
+    iput v4, v3, Lqye;->l:I
+
     .line 84
     .line 85
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
+    iget v4, v2, Ld5b;->l0:I
 
     .line 86
     .line 87
-    .line 88
-    move-result-object v0
+    iput v4, v3, Lqye;->m:I
 
+    .line 88
     .line 89
-    new-instance v2, Lw64;
+    iget-wide v4, v2, Ld5b;->h0:J
 
     .line 90
     .line 91
-    invoke-static {v0}, Lpw;->p(Ljava/util/HashMap;)Ljava/util/Map;
+    iput-wide v4, v3, Lqye;->o:J
 
     .line 92
     .line 93
-    .line 94
-    move-result-object v0
+    iget-object v2, p0, Ld5b;->S:Lmi2;
 
+    .line 94
     .line 95
-    const-string v3, "mlSdkVersion"
+    iget-object v2, v2, Lmi2;->e:Ljava/util/ArrayList;
 
     .line 96
     .line 97
-    invoke-direct {v2, v3, v0}, Lw64;-><init>(Ljava/lang/String;Ljava/util/Map;)V
+    invoke-virtual {v2, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     .line 98
     .line 99
     .line 100
-    sput-object v2, Lqye;->e:Lw64;
+    move-result-object v2
 
     .line 101
+    check-cast v2, Lli2;
+
     .line 102
-    new-instance v0, Lygd;
-
     .line 103
-    .line 104
-    const/4 v2, 0x5
+    iput-object v2, v3, Lqye;->r:Lli2;
 
+    .line 104
     .line 105
-    invoke-direct {v0, v2}, Lygd;-><init>(I)V
+    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 106
     .line 107
     .line 108
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
+    add-int/lit8 v1, v1, 0x1
 
     .line 109
     .line 110
+    goto :goto_0
+
     .line 111
-    move-result-object v0
+    :cond_0
+    return-object v0
 
     .line 112
-    new-instance v2, Lw64;
+    :cond_1
+    const/4 p0, 0x0
 
     .line 113
-    .line 114
-    invoke-static {v0}, Lpw;->p(Ljava/util/HashMap;)Ljava/util/Map;
-
-    .line 115
-    .line 116
-    .line 117
-    move-result-object v0
-
-    .line 118
-    const-string v3, "tfliteSchemaVersion"
-
-    .line 119
-    .line 120
-    invoke-direct {v2, v3, v0}, Lw64;-><init>(Ljava/lang/String;Ljava/util/Map;)V
-
-    .line 121
-    .line 122
-    .line 123
-    sput-object v2, Lqye;->f:Lw64;
-
-    .line 124
-    .line 125
-    new-instance v0, Lygd;
-
-    .line 126
-    .line 127
-    const/4 v2, 0x6
-
-    .line 128
-    invoke-direct {v0, v2}, Lygd;-><init>(I)V
-
-    .line 129
-    .line 130
-    .line 131
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
-
-    .line 132
-    .line 133
-    .line 134
-    move-result-object v0
-
-    .line 135
-    new-instance v2, Lw64;
-
-    .line 136
-    .line 137
-    invoke-static {v0}, Lpw;->p(Ljava/util/HashMap;)Ljava/util/Map;
-
-    .line 138
-    .line 139
-    .line 140
-    move-result-object v0
-
-    .line 141
-    const-string v3, "gcmSenderId"
-
-    .line 142
-    .line 143
-    invoke-direct {v2, v3, v0}, Lw64;-><init>(Ljava/lang/String;Ljava/util/Map;)V
-
-    .line 144
-    .line 145
-    .line 146
-    sput-object v2, Lqye;->g:Lw64;
-
-    .line 147
-    .line 148
-    new-instance v0, Lygd;
-
-    .line 149
-    .line 150
-    const/4 v2, 0x7
-
-    .line 151
-    invoke-direct {v0, v2}, Lygd;-><init>(I)V
-
-    .line 152
-    .line 153
-    .line 154
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
-
-    .line 155
-    .line 156
-    .line 157
-    move-result-object v0
-
-    .line 158
-    new-instance v2, Lw64;
-
-    .line 159
-    .line 160
-    invoke-static {v0}, Lpw;->p(Ljava/util/HashMap;)Ljava/util/Map;
-
-    .line 161
-    .line 162
-    .line 163
-    move-result-object v0
-
-    .line 164
-    const-string v3, "apiKey"
-
-    .line 165
-    .line 166
-    invoke-direct {v2, v3, v0}, Lw64;-><init>(Ljava/lang/String;Ljava/util/Map;)V
-
-    .line 167
-    .line 168
-    .line 169
-    sput-object v2, Lqye;->h:Lw64;
-
-    .line 170
-    .line 171
-    new-instance v0, Lygd;
-
-    .line 172
-    .line 173
-    const/16 v2, 0x8
-
-    .line 174
-    .line 175
-    invoke-direct {v0, v2}, Lygd;-><init>(I)V
-
-    .line 176
-    .line 177
-    .line 178
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
-
-    .line 179
-    .line 180
-    .line 181
-    move-result-object v0
-
-    .line 182
-    new-instance v2, Lw64;
-
-    .line 183
-    .line 184
-    invoke-static {v0}, Lpw;->p(Ljava/util/HashMap;)Ljava/util/Map;
-
-    .line 185
-    .line 186
-    .line 187
-    move-result-object v0
-
-    .line 188
-    const-string v3, "languages"
-
-    .line 189
-    .line 190
-    invoke-direct {v2, v3, v0}, Lw64;-><init>(Ljava/lang/String;Ljava/util/Map;)V
-
-    .line 191
-    .line 192
-    .line 193
-    sput-object v2, Lqye;->i:Lw64;
-
-    .line 194
-    .line 195
-    new-instance v0, Lygd;
-
-    .line 196
-    .line 197
-    const/16 v2, 0x9
-
-    .line 198
-    .line 199
-    invoke-direct {v0, v2}, Lygd;-><init>(I)V
-
-    .line 200
-    .line 201
-    .line 202
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
-
-    .line 203
-    .line 204
-    .line 205
-    move-result-object v0
-
-    .line 206
-    new-instance v2, Lw64;
-
-    .line 207
-    .line 208
-    invoke-static {v0}, Lpw;->p(Ljava/util/HashMap;)Ljava/util/Map;
-
-    .line 209
-    .line 210
-    .line 211
-    move-result-object v0
-
-    .line 212
-    const-string v3, "mlSdkInstanceId"
-
-    .line 213
-    .line 214
-    invoke-direct {v2, v3, v0}, Lw64;-><init>(Ljava/lang/String;Ljava/util/Map;)V
-
-    .line 215
-    .line 216
-    .line 217
-    sput-object v2, Lqye;->j:Lw64;
-
-    .line 218
-    .line 219
-    new-instance v0, Lygd;
-
-    .line 220
-    .line 221
-    const/16 v2, 0xa
-
-    .line 222
-    .line 223
-    invoke-direct {v0, v2}, Lygd;-><init>(I)V
-
-    .line 224
-    .line 225
-    .line 226
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
-
-    .line 227
-    .line 228
-    .line 229
-    move-result-object v0
-
-    .line 230
-    new-instance v2, Lw64;
-
-    .line 231
-    .line 232
-    invoke-static {v0}, Lpw;->p(Ljava/util/HashMap;)Ljava/util/Map;
-
-    .line 233
-    .line 234
-    .line 235
-    move-result-object v0
-
-    .line 236
-    const-string v3, "isClearcutClient"
-
-    .line 237
-    .line 238
-    invoke-direct {v2, v3, v0}, Lw64;-><init>(Ljava/lang/String;Ljava/util/Map;)V
-
-    .line 239
-    .line 240
-    .line 241
-    sput-object v2, Lqye;->k:Lw64;
-
-    .line 242
-    .line 243
-    new-instance v0, Lygd;
-
-    .line 244
-    .line 245
-    const/16 v2, 0xb
-
-    .line 246
-    .line 247
-    invoke-direct {v0, v2}, Lygd;-><init>(I)V
-
-    .line 248
-    .line 249
-    .line 250
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
-
-    .line 251
-    .line 252
-    .line 253
-    move-result-object v0
-
-    .line 254
-    new-instance v2, Lw64;
-
-    .line 255
-    .line 256
-    invoke-static {v0}, Lpw;->p(Ljava/util/HashMap;)Ljava/util/Map;
-
-    .line 257
-    .line 258
-    .line 259
-    move-result-object v0
-
-    .line 260
-    const-string v3, "isStandaloneMlkit"
-
-    .line 261
-    .line 262
-    invoke-direct {v2, v3, v0}, Lw64;-><init>(Ljava/lang/String;Ljava/util/Map;)V
-
-    .line 263
-    .line 264
-    .line 265
-    sput-object v2, Lqye;->l:Lw64;
-
-    .line 266
-    .line 267
-    new-instance v0, Lygd;
-
-    .line 268
-    .line 269
-    const/16 v2, 0xc
-
-    .line 270
-    .line 271
-    invoke-direct {v0, v2}, Lygd;-><init>(I)V
-
-    .line 272
-    .line 273
-    .line 274
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
-
-    .line 275
-    .line 276
-    .line 277
-    move-result-object v0
-
-    .line 278
-    new-instance v2, Lw64;
-
-    .line 279
-    .line 280
-    invoke-static {v0}, Lpw;->p(Ljava/util/HashMap;)Ljava/util/Map;
-
-    .line 281
-    .line 282
-    .line 283
-    move-result-object v0
-
-    .line 284
-    const-string v3, "isJsonLogging"
-
-    .line 285
-    .line 286
-    invoke-direct {v2, v3, v0}, Lw64;-><init>(Ljava/lang/String;Ljava/util/Map;)V
-
-    .line 287
-    .line 288
-    .line 289
-    sput-object v2, Lqye;->m:Lw64;
-
-    .line 290
-    .line 291
-    new-instance v0, Lygd;
-
-    .line 292
-    .line 293
-    const/16 v2, 0xd
-
-    .line 294
-    .line 295
-    invoke-direct {v0, v2}, Lygd;-><init>(I)V
-
-    .line 296
-    .line 297
-    .line 298
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
-
-    .line 299
-    .line 300
-    .line 301
-    move-result-object v0
-
-    .line 302
-    new-instance v2, Lw64;
-
-    .line 303
-    .line 304
-    invoke-static {v0}, Lpw;->p(Ljava/util/HashMap;)Ljava/util/Map;
-
-    .line 305
-    .line 306
-    .line 307
-    move-result-object v0
-
-    .line 308
-    const-string v3, "buildLevel"
-
-    .line 309
-    .line 310
-    invoke-direct {v2, v3, v0}, Lw64;-><init>(Ljava/lang/String;Ljava/util/Map;)V
-
-    .line 311
-    .line 312
-    .line 313
-    sput-object v2, Lqye;->n:Lw64;
-
-    .line 314
-    .line 315
-    new-instance v0, Lygd;
-
-    .line 316
-    .line 317
-    const/16 v2, 0xe
-
-    .line 318
-    .line 319
-    invoke-direct {v0, v2}, Lygd;-><init>(I)V
-
-    .line 320
-    .line 321
-    .line 322
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
-
-    .line 323
-    .line 324
-    .line 325
-    move-result-object v0
-
-    .line 326
-    new-instance v1, Lw64;
-
-    .line 327
-    .line 328
-    invoke-static {v0}, Lpw;->p(Ljava/util/HashMap;)Ljava/util/Map;
-
-    .line 329
-    .line 330
-    .line 331
-    move-result-object v0
-
-    .line 332
-    const-string v2, "optionalModuleVersion"
-
-    .line 333
-    .line 334
-    invoke-direct {v1, v2, v0}, Lw64;-><init>(Ljava/lang/String;Ljava/util/Map;)V
-
-    .line 335
-    .line 336
-    .line 337
-    sput-object v1, Lqye;->o:Lw64;
-
-    .line 338
-    .line 339
-    return-void
+    return-object p0
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 2
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 4
 
     .line 1
-    check-cast p1, Lgdf;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 2
     .line 3
-    check-cast p2, Lmo7;
-
     .line 4
+    move-result v0
+
     .line 5
-    sget-object p0, Lqye;->b:Lw64;
+    iput v0, p0, Lqye;->a:I
 
     .line 6
     .line 7
-    iget-object v0, p1, Lgdf;->a:Ljava/lang/String;
+    and-int/lit8 v1, v0, 0x1
 
     .line 8
     .line 9
-    invoke-interface {p2, p0, v0}, Lmo7;->a(Lw64;Ljava/lang/Object;)Lmo7;
+    const/4 v2, 0x0
 
     .line 10
-    .line 11
-    .line 12
-    sget-object p0, Lqye;->c:Lw64;
+    const/4 v3, 0x1
 
+    .line 11
+    if-eqz v1, :cond_0
+
+    .line 12
     .line 13
+    move v1, v3
+
     .line 14
-    iget-object v0, p1, Lgdf;->b:Ljava/lang/String;
+    goto :goto_0
 
     .line 15
+    :cond_0
+    move v1, v2
+
     .line 16
-    invoke-interface {p2, p0, v0}, Lmo7;->a(Lw64;Ljava/lang/Object;)Lmo7;
+    :goto_0
+    iput-boolean v1, p0, Lqye;->b:Z
 
     .line 17
     .line 18
+    and-int/lit8 v1, v0, 0x2
+
     .line 19
-    sget-object p0, Lqye;->d:Lw64;
-
     .line 20
-    .line 21
-    const/4 v0, 0x0
+    if-eqz v1, :cond_1
 
+    .line 21
     .line 22
-    invoke-interface {p2, p0, v0}, Lmo7;->a(Lw64;Ljava/lang/Object;)Lmo7;
+    move v1, v3
 
     .line 23
+    goto :goto_1
+
     .line 24
+    :cond_1
+    move v1, v2
+
     .line 25
-    sget-object p0, Lqye;->e:Lw64;
+    :goto_1
+    iput-boolean v1, p0, Lqye;->i:Z
 
     .line 26
     .line 27
-    iget-object v1, p1, Lgdf;->c:Ljava/lang/String;
+    and-int/lit8 v0, v0, 0x4
 
     .line 28
     .line 29
-    invoke-interface {p2, p0, v1}, Lmo7;->a(Lw64;Ljava/lang/Object;)Lmo7;
+    if-eqz v0, :cond_2
 
     .line 30
     .line 31
+    move v2, v3
+
     .line 32
-    sget-object p0, Lqye;->f:Lw64;
+    :cond_2
+    iput-boolean v2, p0, Lqye;->c:Z
 
     .line 33
     .line 34
-    iget-object v1, p1, Lgdf;->d:Ljava/lang/String;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
 
     .line 35
     .line 36
-    invoke-interface {p2, p0, v1}, Lmo7;->a(Lw64;Ljava/lang/Object;)Lmo7;
-
     .line 37
+    move-result-object v0
+
     .line 38
+    iput-object v0, p0, Lqye;->d:Ljava/lang/String;
+
     .line 39
-    sget-object p0, Lqye;->g:Lw64;
-
     .line 40
-    .line 41
-    invoke-interface {p2, p0, v0}, Lmo7;->a(Lw64;Ljava/lang/Object;)Lmo7;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readFloat(Z)F
 
+    .line 41
     .line 42
     .line 43
+    move-result v0
+
     .line 44
-    sget-object p0, Lqye;->h:Lw64;
+    iput v0, p0, Lqye;->e:F
 
     .line 45
     .line 46
-    invoke-interface {p2, p0, v0}, Lmo7;->a(Lw64;Ljava/lang/Object;)Lmo7;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
 
     .line 47
     .line 48
     .line 49
-    sget-object p0, Lqye;->i:Lw64;
+    move-result-wide v0
 
     .line 50
+    iput-wide v0, p0, Lqye;->f:J
+
     .line 51
-    iget-object v0, p1, Lgdf;->e:Lred;
-
     .line 52
-    .line 53
-    invoke-interface {p2, p0, v0}, Lmo7;->a(Lw64;Ljava/lang/Object;)Lmo7;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readFloat(Z)F
 
+    .line 53
     .line 54
     .line 55
+    move-result v0
+
     .line 56
-    sget-object p0, Lqye;->j:Lw64;
+    iput v0, p0, Lqye;->j:F
 
     .line 57
     .line 58
-    iget-object v0, p1, Lgdf;->f:Ljava/lang/String;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readFloat(Z)F
 
     .line 59
     .line 60
-    invoke-interface {p2, p0, v0}, Lmo7;->a(Lw64;Ljava/lang/Object;)Lmo7;
-
     .line 61
+    move-result v0
+
     .line 62
+    iput v0, p0, Lqye;->k:F
+
     .line 63
-    sget-object p0, Lqye;->k:Lw64;
-
     .line 64
-    .line 65
-    iget-object v0, p1, Lgdf;->g:Ljava/lang/Boolean;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
+    .line 65
     .line 66
     .line 67
-    invoke-interface {p2, p0, v0}, Lmo7;->a(Lw64;Ljava/lang/Object;)Lmo7;
+    move-result v0
 
     .line 68
+    iput v0, p0, Lqye;->l:I
+
     .line 69
     .line 70
-    sget-object p0, Lqye;->l:Lw64;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 71
     .line 72
-    iget-object v0, p1, Lgdf;->h:Ljava/lang/Boolean;
-
     .line 73
+    move-result v0
+
     .line 74
-    invoke-interface {p2, p0, v0}, Lmo7;->a(Lw64;Ljava/lang/Object;)Lmo7;
+    iput v0, p0, Lqye;->m:I
 
     .line 75
     .line 76
-    .line 77
-    sget-object p0, Lqye;->m:Lw64;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
 
+    .line 77
     .line 78
     .line 79
-    iget-object v0, p1, Lgdf;->i:Ljava/lang/Boolean;
+    move-result-wide p1
 
     .line 80
+    iput-wide p1, p0, Lqye;->o:J
+
     .line 81
-    invoke-interface {p2, p0, v0}, Lmo7;->a(Lw64;Ljava/lang/Object;)Lmo7;
-
     .line 82
-    .line 83
-    .line 84
-    sget-object p0, Lqye;->n:Lw64;
+    return-void
+.end method
 
-    .line 85
-    .line 86
-    iget-object v0, p1, Lgdf;->j:Ljava/lang/Integer;
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 2
 
-    .line 87
-    .line 88
-    invoke-interface {p2, p0, v0}, Lmo7;->a(Lw64;Ljava/lang/Object;)Lmo7;
+    .line 1
+    iget-boolean v0, p0, Lqye;->b:Z
 
-    .line 89
-    .line 90
-    .line 91
-    sget-object p0, Lqye;->o:Lw64;
+    .line 2
+    .line 3
+    iget v1, p0, Lqye;->a:I
 
-    .line 92
-    .line 93
-    iget-object p1, p1, Lgdf;->k:Ljava/lang/Integer;
+    .line 4
+    .line 5
+    if-eqz v0, :cond_0
 
-    .line 94
-    .line 95
-    invoke-interface {p2, p0, p1}, Lmo7;->a(Lw64;Ljava/lang/Object;)Lmo7;
+    .line 6
+    .line 7
+    or-int/lit8 v1, v1, 0x1
 
-    .line 96
-    .line 97
-    .line 98
+    .line 8
+    .line 9
+    goto :goto_0
+
+    .line 10
+    :cond_0
+    and-int/lit8 v1, v1, -0x2
+
+    .line 11
+    .line 12
+    :goto_0
+    iput v1, p0, Lqye;->a:I
+
+    .line 13
+    .line 14
+    iget-boolean v0, p0, Lqye;->i:Z
+
+    .line 15
+    .line 16
+    if-eqz v0, :cond_1
+
+    .line 17
+    .line 18
+    or-int/lit8 v1, v1, 0x2
+
+    .line 19
+    .line 20
+    goto :goto_1
+
+    .line 21
+    :cond_1
+    and-int/lit8 v1, v1, -0x3
+
+    .line 22
+    .line 23
+    :goto_1
+    iput v1, p0, Lqye;->a:I
+
+    .line 24
+    .line 25
+    iget-boolean v0, p0, Lqye;->c:Z
+
+    .line 26
+    .line 27
+    if-eqz v0, :cond_2
+
+    .line 28
+    .line 29
+    or-int/lit8 v1, v1, 0x4
+
+    .line 30
+    .line 31
+    goto :goto_2
+
+    .line 32
+    :cond_2
+    and-int/lit8 v1, v1, -0x5
+
+    .line 33
+    .line 34
+    :goto_2
+    iput v1, p0, Lqye;->a:I
+
+    .line 35
+    .line 36
+    invoke-interface {p1, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 37
+    .line 38
+    .line 39
+    iget-object v0, p0, Lqye;->d:Ljava/lang/String;
+
+    .line 40
+    .line 41
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
+
+    .line 42
+    .line 43
+    .line 44
+    iget v0, p0, Lqye;->e:F
+
+    .line 45
+    .line 46
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeFloat(F)V
+
+    .line 47
+    .line 48
+    .line 49
+    iget-wide v0, p0, Lqye;->f:J
+
+    .line 50
+    .line 51
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
+
+    .line 52
+    .line 53
+    .line 54
+    iget v0, p0, Lqye;->j:F
+
+    .line 55
+    .line 56
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeFloat(F)V
+
+    .line 57
+    .line 58
+    .line 59
+    iget v0, p0, Lqye;->k:F
+
+    .line 60
+    .line 61
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeFloat(F)V
+
+    .line 62
+    .line 63
+    .line 64
+    iget v0, p0, Lqye;->l:I
+
+    .line 65
+    .line 66
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 67
+    .line 68
+    .line 69
+    iget v0, p0, Lqye;->m:I
+
+    .line 70
+    .line 71
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 72
+    .line 73
+    .line 74
+    iget-wide v0, p0, Lqye;->o:J
+
+    .line 75
+    .line 76
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
+
+    .line 77
+    .line 78
+    .line 79
     return-void
 .end method

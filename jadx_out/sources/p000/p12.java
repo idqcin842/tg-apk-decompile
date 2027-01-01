@@ -1,40 +1,61 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
+import android.content.Context;
+import android.widget.TextView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class p12 implements InterfaceC1503rj {
+public final class p12 extends fb6 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f55900a;
+    /* renamed from: H */
+    public final /* synthetic */ byte f57706H = 1;
 
-    /* renamed from: b */
-    public final /* synthetic */ w12 f55901b;
+    /* renamed from: I */
+    public final /* synthetic */ tm7 f57707I;
 
-    /* renamed from: c */
-    public final /* synthetic */ TLRPC.TL_messageMediaVenue f55902c;
-
-    public /* synthetic */ p12(w12 w12Var, TLRPC.TL_messageMediaVenue tL_messageMediaVenue, byte b) {
-        this.f55900a = b;
-        this.f55901b = w12Var;
-        this.f55902c = tL_messageMediaVenue;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public p12(db6 db6Var, Context context, s7e s7eVar, boolean z) {
+        super(s7eVar, context, false, z);
+        this.f57707I = db6Var;
     }
 
-    @Override // p000.InterfaceC1503rj
-    /* renamed from: l */
-    public final void mo135l(int i, int i2, boolean z) {
-        byte b = this.f55900a;
-        w12 w12Var = this.f55901b;
+    @Override // p000.s59
+    /* renamed from: f */
+    public final void mo801f() {
+        byte b = this.f57706H;
+        tm7 tm7Var = this.f57707I;
         switch (b) {
             case 0:
-                w12Var.f78876F0.mo16087b(this.f55902c, w12Var.f78877G0, z, i, 0L);
-                w12Var.f16819d.m23040W(true);
+                s12 s12Var = (s12) tm7Var;
+                p12 p12Var = s12Var.f67915l0;
+                nia niaVar = s12Var.f67883Q;
+                if (niaVar != null) {
+                    niaVar.setShowSearchProgress(p12Var.f85729w);
+                }
+                TextView textView = s12Var.f67881P;
+                if (textView != null) {
+                    textView.setText(x96.m31752a0(null, null, 2131747734, p12Var.f85725h));
+                }
+                super.mo801f();
                 break;
             default:
-                w12Var.f78876F0.mo16087b(this.f55902c, w12Var.f78877G0, z, i, 0L);
-                w12Var.f16819d.m23040W(true);
+                db6 db6Var = (db6) tm7Var;
+                nia niaVar2 = db6Var.f11680r;
+                if (niaVar2 != null) {
+                    niaVar2.setShowSearchProgress(db6Var.f11647W.f85729w);
+                }
+                TextView textView2 = db6Var.f11675n;
+                if (textView2 != null) {
+                    textView2.setText(x96.m31752a0(null, null, 2131747734, db6Var.f11647W.f85725h));
+                }
+                super.mo801f();
                 break;
         }
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public p12(s12 s12Var, Context context, s7e s7eVar, boolean z) {
+        super(s7eVar, context, z, false);
+        this.f57707I = s12Var;
     }
 }

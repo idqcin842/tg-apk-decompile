@@ -1,23 +1,24 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class nx4 extends ti8 {
+import android.opengl.EGLContext;
+import android.opengl.EGLDisplay;
+import android.opengl.EGLSurface;
 
-    /* renamed from: r */
-    public final /* synthetic */ byte f47163r;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public interface nx4 {
+    /* renamed from: b */
+    EGLContext mo18019b(EGLDisplay eGLDisplay, int i, int[] iArr);
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ nx4(int i, int i2, int i3, int i4, ckb ckbVar, byte b) {
-        super(i, i2, i3, i4, ckbVar);
-        this.f47163r = b;
-    }
+    /* renamed from: d */
+    EGLSurface mo18020d(EGLDisplay eGLDisplay, Object obj, int i, boolean z);
 
-    @Override // p000.ti8
-    /* renamed from: c */
-    public final int mo17104c(int i) {
-        switch (this.f47163r) {
-        }
-        return gkb.m9532E0(i);
-    }
+    /* renamed from: k */
+    ux4 mo18021k(int i, int i2, int i3);
+
+    /* renamed from: u */
+    EGLSurface mo18022u(EGLContext eGLContext, EGLDisplay eGLDisplay);
+
+    /* renamed from: w */
+    void mo18023w(EGLDisplay eGLDisplay);
 }

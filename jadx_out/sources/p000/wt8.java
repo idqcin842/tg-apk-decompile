@@ -1,59 +1,24 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class wt8 extends r61 implements lt5 {
+public final class wt8 {
 
     /* renamed from: a */
-    public final boolean f81436a;
+    public double f83885a;
 
-    public wt8(Object obj, Class cls, String str, String str2, int i) {
-        super(obj, cls, str, str2, (i & 1) == 1);
-        this.f81436a = false;
-    }
+    /* renamed from: b */
+    public double f83886b;
 
-    @Override // p000.r61
-    /* renamed from: b, reason: merged with bridge method [inline-methods] */
-    public final lt5 getReflected() {
-        if (this.f81436a) {
-            xub.m31021i("Kotlin reflection is not yet supported for synthetic Java properties. Please follow/upvote https://youtrack.jetbrains.com/issue/KT-55980");
-            return null;
-        }
-        it5 compute = compute();
-        if (compute != this) {
-            return (lt5) compute;
-        }
-        throw new iv2("Kotlin reflection implementation is not found at runtime. Make sure you have kotlin-reflect.jar in the classpath");
-    }
+    /* renamed from: c */
+    public double f83887c;
 
-    @Override // p000.r61
-    public final it5 compute() {
-        return this.f81436a ? this : super.compute();
-    }
+    /* renamed from: d */
+    public final double[] f83888d = new double[3];
 
-    public final boolean equals(Object obj) {
-        if (obj == this) {
-            return true;
-        }
-        if (obj instanceof wt8) {
-            wt8 wt8Var = (wt8) obj;
-            return getOwner().equals(wt8Var.getOwner()) && getName().equals(wt8Var.getName()) && getSignature().equals(wt8Var.getSignature()) && co5.m4355a(getBoundReceiver(), wt8Var.getBoundReceiver());
-        }
-        if (obj instanceof lt5) {
-            return obj.equals(compute());
-        }
-        return false;
-    }
+    /* renamed from: e */
+    public final double[] f83889e = new double[3];
 
-    public final int hashCode() {
-        return getSignature().hashCode() + ((getName().hashCode() + (getOwner().hashCode() * 31)) * 31);
-    }
-
-    public final String toString() {
-        it5 compute = compute();
-        if (compute != this) {
-            return compute.toString();
-        }
-        return "property " + getName() + " (Kotlin reflection is not available)";
-    }
+    /* renamed from: f */
+    public int f83890f;
 }

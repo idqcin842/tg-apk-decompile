@@ -1,117 +1,119 @@
 package p000;
 
-import android.animation.ValueAnimator;
-import android.content.Context;
 import android.graphics.Canvas;
+import android.graphics.ColorFilter;
+import android.graphics.LinearGradient;
+import android.graphics.Matrix;
+import android.graphics.Paint;
+import android.graphics.RadialGradient;
+import android.graphics.Rect;
 import android.graphics.RectF;
-import android.view.View;
-import android.widget.FrameLayout;
-import org.telegram.tgnet.TLObject;
+import android.graphics.Shader;
+import android.graphics.drawable.Drawable;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class vqa extends FrameLayout {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class vqa extends Drawable {
 
-    /* renamed from: a */
-    public final wna f76672a;
-
-    /* renamed from: b */
-    public final uqa f76673b;
-
-    /* renamed from: c */
-    public final uqa f76674c;
-
-    /* renamed from: d */
-    public final uqa f76675d;
-
-    /* renamed from: e */
-    public boolean f76676e;
-
-    /* renamed from: f */
-    public final ce4 f76677f;
+    /* renamed from: g */
+    public Drawable f79701g;
 
     /* renamed from: h */
-    public final RectF f76678h;
+    public int f79702h;
 
-    public vqa(Context context, ckb ckbVar, wna wnaVar) {
-        super(context);
-        this.f76677f = new ce4((byte) 5);
-        this.f76678h = new RectF();
-        this.f76672a = wnaVar;
-        uqa uqaVar = new uqa(context, ckbVar);
-        this.f76673b = uqaVar;
-        uqa uqaVar2 = new uqa(context, ckbVar);
-        this.f76674c = uqaVar2;
-        uqa uqaVar3 = new uqa(context, ckbVar);
-        this.f76675d = uqaVar3;
-        addView(uqaVar, ame.m1237d(-2, -2.0f, 51, 12.66f, 5.33f, 12.66f, 5.33f));
-        addView(uqaVar2, ame.m1237d(-2, -2.0f, 51, 12.66f, 5.33f, 12.66f, 5.33f));
-        addView(uqaVar3, ame.m1237d(-2, -2.0f, 51, 12.66f, 5.33f, 12.66f, 5.33f));
-    }
+    /* renamed from: i */
+    public int f79703i;
+
+    /* renamed from: b */
+    public final Paint f79696b = new Paint(1);
+
+    /* renamed from: c */
+    public final Shader[] f79697c = new Shader[2];
+
+    /* renamed from: d */
+    public final Matrix f79698d = new Matrix();
+
+    /* renamed from: e */
+    public final C1025ln f79699e = new C1025ln(1.0f, new lqa((Object) this, (byte) 4), 0, 420, b03.f3708h);
+
+    /* renamed from: f */
+    public final RectF f79700f = new RectF();
 
     /* renamed from: a */
-    public final void m27753a(lqa lqaVar, float f, boolean z, lqa lqaVar2, float f2, boolean z2, lqa lqaVar3, float f3, boolean z3) {
-        wna wnaVar = this.f76672a;
-        uqa uqaVar = this.f76673b;
-        if (lqaVar != null) {
-            if (z) {
-                f = Math.max(0.5f, f);
-            }
-            uqaVar.setVisibility(0);
-            uqaVar.m26981e(lqaVar.f40038a, lqaVar.f40039b, wnaVar);
-            uqaVar.setTranslationY(AbstractC1097nl.m16645M(36.0f) * ((f - 0.5f) / 1.5f));
-        } else {
-            uqaVar.setVisibility(4);
-        }
-        uqa uqaVar2 = this.f76674c;
-        if (lqaVar2 != null) {
-            float max = ((z2 ? Math.max(0.5f, f2) : f2) - 0.5f) / 1.5f;
-            uqaVar2.setVisibility(0);
-            uqaVar2.m26981e(lqaVar2.f40038a, lqaVar2.f40039b, wnaVar);
-            uqaVar2.setTranslationY(AbstractC1097nl.m16645M(36.0f) * max);
-            if (z2 && max <= 0.0f && !this.f76676e) {
-                this.f76676e = true;
-                ValueAnimator ofFloat = ValueAnimator.ofFloat(0.0f, 1.0f);
-                ofFloat.addUpdateListener(new C1617uk(uqaVar2, (byte) 1));
-                ofFloat.setDuration(180L);
-                ofFloat.start();
-            }
-        } else {
-            uqaVar2.setVisibility(4);
-        }
-        uqa uqaVar3 = this.f76675d;
-        if (lqaVar3 == null) {
-            uqaVar3.setVisibility(4);
+    public final boolean f79695a = true;
+
+    /* renamed from: a */
+    public final void m30305a(int i, int i2) {
+        if (this.f79702h == i && this.f79703i == i2) {
             return;
         }
-        float f4 = f3;
-        if (z3) {
-            f4 = Math.max(0.5f, f4);
+        Shader[] shaderArr = this.f79697c;
+        shaderArr[0] = shaderArr[1];
+        if (this.f79695a) {
+            float m8796M = AbstractC0361gm.m8796M(340.0f);
+            this.f79702h = i;
+            this.f79703i = i2;
+            shaderArr[1] = new RadialGradient(0.0f, 0.0f, m8796M, new int[]{i, i2}, new float[]{0.0f, 1.0f}, Shader.TileMode.CLAMP);
+        } else {
+            this.f79702h = i;
+            this.f79703i = i2;
+            shaderArr[1] = new LinearGradient(0.0f, 0.0f, 100.0f, 0.0f, new int[]{i, i2}, new float[]{0.0f, 1.0f}, Shader.TileMode.CLAMP);
         }
-        uqaVar3.setVisibility(0);
-        uqaVar3.m26981e(lqaVar3.f40038a, lqaVar3.f40039b, wnaVar);
-        uqaVar3.setTranslationY(AbstractC1097nl.m16645M(36.0f) * ((f4 - 0.5f) / 1.5f));
+        this.f79699e.m15744f(true, 0.0f);
+        invalidateSelf();
     }
 
-    @Override // android.view.ViewGroup, android.view.View
-    public final void dispatchDraw(Canvas canvas) {
-        canvas.saveLayerAlpha(0.0f, 0.0f, getWidth(), getHeight(), zk7.f90703d4, 31);
-        super.dispatchDraw(canvas);
-        canvas.save();
-        float width = getWidth();
-        float m16645M = AbstractC1097nl.m16645M(8.0f);
-        RectF rectF = this.f76678h;
-        rectF.set(0.0f, 0.0f, width, m16645M);
-        ce4 ce4Var = this.f76677f;
-        ce4Var.m3992t(canvas, rectF, 1, 1.0f);
-        rectF.set(0.0f, getHeight() - AbstractC1097nl.m16645M(8.0f), getWidth(), getHeight());
-        ce4Var.m3992t(canvas, rectF, 3, 1.0f);
-        canvas.restore();
-        canvas.restore();
+    @Override // android.graphics.drawable.Drawable
+    public final void draw(Canvas canvas) {
+        Rect bounds = getBounds();
+        RectF rectF = this.f79700f;
+        rectF.set(bounds);
+        rectF.right = rectF.width() + rectF.left;
+        int i = 0;
+        float m15744f = this.f79699e.m15744f(false, 1.0f);
+        while (true) {
+            Shader[] shaderArr = this.f79697c;
+            if (i >= shaderArr.length) {
+                break;
+            }
+            if (shaderArr[i] != null) {
+                float pow = (float) Math.pow(1.0f - Math.abs(i - m15744f), 0.25d);
+                if (pow > 0.0f) {
+                    Matrix matrix = this.f79698d;
+                    matrix.reset();
+                    if (this.f79695a) {
+                        matrix.postTranslate(rectF.centerX(), AbstractC0361gm.m8796M(145.0f));
+                    } else {
+                        matrix.postScale(getBounds().width() / 100.0f, 1.0f);
+                    }
+                    shaderArr[i].setLocalMatrix(matrix);
+                    Shader shader = shaderArr[i];
+                    Paint paint = this.f79696b;
+                    paint.setShader(shader);
+                    paint.setAlpha((int) (pow * 255.0f));
+                    canvas.drawRoundRect(rectF, 0.0f, 0.0f, paint);
+                }
+            }
+            i++;
+        }
+        if (this.f79701g != null) {
+            canvas.save();
+            canvas.translate(rectF.centerX(), AbstractC0361gm.m8796M(145.0f));
+            sna.m27237a(canvas, 0, this.f79701g, rectF.width(), AbstractC0361gm.m8796M(290.0f), 2.0f, 1.0f);
+            canvas.restore();
+        }
     }
 
-    @Override // android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(37.66f), TLObject.FLAG_30));
+    @Override // android.graphics.drawable.Drawable
+    public final int getOpacity() {
+        return -2;
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void setAlpha(int i) {
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void setColorFilter(ColorFilter colorFilter) {
     }
 }

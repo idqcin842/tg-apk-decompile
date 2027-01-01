@@ -1,64 +1,281 @@
 .class public final Lbh0;
-.super Lk53;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/util/concurrent/Executor;
 
 
 # instance fields
-.field public a:Landroid/graphics/Bitmap;
+.field public final synthetic a:B
 
-.field public final synthetic b:Ldh0;
+.field public final b:Landroid/os/Handler;
 
 
 # direct methods
-.method public constructor <init>(Ldh0;)V
-    .locals 0
+.method public constructor <init>(B)V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p1, p0, Lbh0;->a:B
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lbh0;->b:Ldh0;
+    packed-switch p1, :pswitch_data_0
 
+    .line 4
     .line 5
     .line 6
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 7
+    .line 8
+    .line 9
+    new-instance p1, Landroid/os/Handler;
+
+    .line 10
+    .line 11
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v0
+
+    .line 15
+    invoke-direct {p1, v0}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+
+    .line 16
+    .line 17
+    .line 18
+    iput-object p1, p0, Lbh0;->b:Landroid/os/Handler;
+
+    .line 19
+    .line 20
+    return-void
+
+    .line 21
+    :pswitch_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 22
+    .line 23
+    .line 24
+    new-instance p1, Landroid/os/Handler;
+
+    .line 25
+    .line 26
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object v0
+
+    .line 30
+    invoke-direct {p1, v0}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+
+    .line 31
+    .line 32
+    .line 33
+    iput-object p1, p0, Lbh0;->b:Landroid/os/Handler;
+
+    .line 34
+    .line 35
+    return-void
+
+    .line 36
+    nop
+
+    .line 37
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public synthetic constructor <init>(Landroid/os/Handler;B)V
+    .locals 0
+
+    .line 37
+    iput-byte p2, p0, Lbh0;->a:B
+
+    iput-object p1, p0, Lbh0;->b:Landroid/os/Handler;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     return-void
 .end method
 
 
 # virtual methods
-.method public final clear()V
-    .locals 1
+.method public final execute(Ljava/lang/Runnable;)V
+    .locals 2
 
     .line 1
-    const/4 v0, 0x0
+    iget-byte v0, p0, Lbh0;->a:B
 
     .line 2
-    iput-object v0, p0, Lbh0;->a:Landroid/graphics/Bitmap;
-
     .line 3
-    .line 4
-    invoke-super {p0}, Lk53;->clear()V
+    const-string v1, " is shutting down"
 
+    .line 4
     .line 5
+    iget-object p0, p0, Lbh0;->b:Landroid/os/Handler;
+
     .line 6
     .line 7
+    packed-switch v0, :pswitch_data_0
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-virtual {p0, p1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    .line 14
+    .line 15
+    .line 16
+    move-result p1
+
+    .line 17
+    if-eqz p1, :cond_0
+
+    .line 18
+    .line 19
     return-void
-.end method
 
-.method public final release()V
-    .locals 1
+    .line 20
+    :cond_0
+    new-instance p1, Ljava/util/concurrent/RejectedExecutionException;
 
-    .line 1
-    iget-object v0, p0, Lbh0;->b:Ldh0;
+    .line 21
+    .line 22
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    .line 2
-    .line 3
-    invoke-virtual {v0, p0}, Liia;->o(Lk53;)V
+    .line 23
+    .line 24
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 4
-    .line 5
-    .line 6
+    .line 25
+    .line 26
+    .line 27
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 28
+    .line 29
+    .line 30
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 31
+    .line 32
+    .line 33
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object p0
+
+    .line 37
+    invoke-direct {p1, p0}, Ljava/util/concurrent/RejectedExecutionException;-><init>(Ljava/lang/String;)V
+
+    .line 38
+    .line 39
+    .line 40
+    throw p1
+
+    .line 41
+    :pswitch_0
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 42
+    .line 43
+    .line 44
+    invoke-virtual {p0, p1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    .line 45
+    .line 46
+    .line 47
+    move-result p1
+
+    .line 48
+    if-eqz p1, :cond_1
+
+    .line 49
+    .line 50
     return-void
+
+    .line 51
+    :cond_1
+    new-instance p1, Ljava/util/concurrent/RejectedExecutionException;
+
+    .line 52
+    .line 53
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 54
+    .line 55
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 56
+    .line 57
+    .line 58
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 59
+    .line 60
+    .line 61
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 62
+    .line 63
+    .line 64
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 65
+    .line 66
+    .line 67
+    move-result-object p0
+
+    .line 68
+    invoke-direct {p1, p0}, Ljava/util/concurrent/RejectedExecutionException;-><init>(Ljava/lang/String;)V
+
+    .line 69
+    .line 70
+    .line 71
+    throw p1
+
+    .line 72
+    :pswitch_1
+    invoke-virtual {p0, p1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    .line 73
+    .line 74
+    .line 75
+    return-void
+
+    .line 76
+    :pswitch_2
+    invoke-virtual {p0, p1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    .line 77
+    .line 78
+    .line 79
+    return-void
+
+    .line 80
+    nop
+
+    .line 81
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

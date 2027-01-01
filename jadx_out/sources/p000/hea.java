@@ -1,40 +1,91 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.content.Context;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public class hea extends h49 implements v2b {
+public final class hea extends sfa {
 
-    /* renamed from: g3 */
-    public int f26821g3;
+    /* renamed from: K */
+    public final /* synthetic */ byte f26724K;
 
-    /* renamed from: h3 */
-    public int f26822h3;
+    /* renamed from: L */
+    public final /* synthetic */ Object f26725L;
 
-    /* renamed from: i3 */
-    public int f26823i3;
-
-    /* renamed from: j3 */
-    public int f26824j3;
-
-    /* renamed from: k3 */
-    public boolean f26825k3;
-
-    @Override // p000.v2b
-    /* renamed from: b */
-    public final void mo4026b(int[] iArr) {
-        if (this.f26825k3) {
-            iArr[0] = getPaddingTop() - AbstractC1097nl.m16645M(2.0f);
-            iArr[1] = getMeasuredHeight() - getPaddingBottom();
-        } else {
-            iArr[0] = (getPaddingTop() - AbstractC1097nl.m16645M(2.0f)) - this.f26823i3;
-            iArr[1] = (getMeasuredHeight() - getPaddingBottom()) - this.f26824j3;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public hea(ufa ufaVar, Context context, byte b) {
+        super(ufaVar, context, 0, false);
+        this.f26724K = b;
+        switch (b) {
+            case 1:
+                this.f26725L = ufaVar;
+                super(ufaVar, context, 0, true);
+                break;
+            default:
+                this.f26725L = ufaVar;
+                break;
         }
     }
 
-    @Override // android.view.View
-    public final void setPadding(int i, int i2, int i3, int i4) {
-        this.f26821g3 = i2;
-        this.f26822h3 = i4;
-        super.setPadding(i, i2, i3, i4);
+    @Override // p000.sfa, p000.s59
+    /* renamed from: f */
+    public final void mo801f() {
+        byte b = this.f26724K;
+        boolean z = false;
+        Object obj = this.f26725L;
+        switch (b) {
+            case 0:
+                super.mo801f();
+                ufa ufaVar = (ufa) obj;
+                sea m29010R = ufaVar.m29010R(8);
+                if (m29010R != null) {
+                    g02 g02Var = m29010R.f69248r;
+                    n2b n2bVar = this.f69325s;
+                    if (n2bVar != null && (n2bVar.mo10025k() || (ufaVar.m29037g0() && this.f69325s.mo10021g() > 0))) {
+                        z = true;
+                    }
+                    g02Var.mo7539e(z, true);
+                    break;
+                }
+                break;
+            case 1:
+                super.mo801f();
+                ufa ufaVar2 = (ufa) obj;
+                sea m29010R2 = ufaVar2.m29010R(9);
+                if (m29010R2 != null) {
+                    g02 g02Var2 = m29010R2.f69248r;
+                    n2b n2bVar2 = this.f69325s;
+                    if (n2bVar2 != null && (n2bVar2.mo10025k() || (ufaVar2.m29037g0() && this.f69325s.mo10021g() > 0))) {
+                        z = true;
+                    }
+                    g02Var2.mo7539e(z, true);
+                    break;
+                }
+                break;
+            default:
+                super.mo801f();
+                tfa tfaVar = (tfa) obj;
+                ufa ufaVar3 = tfaVar.f72169d;
+                int i = tfaVar.f72166a;
+                int[] iArr = ufa.f75402i2;
+                sea m29010R3 = ufaVar3.m29010R(i);
+                if (m29010R3 != null) {
+                    g02 g02Var3 = m29010R3.f69248r;
+                    n2b n2bVar3 = this.f69325s;
+                    if (n2bVar3 != null && (n2bVar3.mo10025k() || (ufaVar3.m29037g0() && this.f69325s.mo10021g() > 0))) {
+                        z = true;
+                    }
+                    g02Var3.mo7539e(z, true);
+                    break;
+                }
+                break;
+        }
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public hea(tfa tfaVar, Context context, int i) {
+        super(tfaVar.f72169d, context, i, false);
+        this.f26724K = (byte) 2;
+        this.f26725L = tfaVar;
     }
 }

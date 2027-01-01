@@ -1,27 +1,27 @@
 package com.google.android.play.core.integrity;
 
-import p000.f1d;
-import p000.j1d;
+import p000.iqf;
+import p000.mqf;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: com.google.android.play.core.integrity.au */
 /* loaded from: classes.dex */
-public final class C0160au implements f1d {
+public final class C0160au implements iqf {
 
     /* renamed from: a */
-    private final j1d f9737a;
+    private final mqf f9421a;
 
     /* renamed from: b */
-    private final j1d f9738b;
+    private final mqf f9422b;
 
-    public C0160au(j1d j1dVar, j1d j1dVar2) {
-        this.f9737a = j1dVar;
-        this.f9738b = j1dVar2;
+    public C0160au(mqf mqfVar, mqf mqfVar2) {
+        this.f9421a = mqfVar;
+        this.f9422b = mqfVar2;
     }
 
-    @Override // p000.j1d
+    @Override // p000.mqf
     /* renamed from: b, reason: merged with bridge method [inline-methods] */
-    public final C0159at mo4082a() {
-        return new C0159at(this.f9737a, this.f9738b);
+    public final C0159at mo3937a() {
+        return new C0159at(this.f9421a, this.f9422b);
     }
 }

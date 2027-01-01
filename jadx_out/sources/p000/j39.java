@@ -1,105 +1,49 @@
 package p000;
 
-import java.util.ArrayList;
+import java.util.Comparator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public abstract class j39 extends g49 {
+public final class j39 implements Comparator {
 
-    /* renamed from: c */
-    public boolean f33039c;
+    /* renamed from: a */
+    public long f33049a;
 
-    /* renamed from: d */
-    public boolean f33040d;
-
-    /* renamed from: e */
-    public ArrayList f33041e;
-
-    /* renamed from: f */
-    public ArrayList f33042f;
-
-    /* renamed from: E */
-    public final void m12981E() {
-        this.f33039c = false;
-        if (!this.f33040d && this.f33041e.isEmpty() && this.f33042f.isEmpty()) {
-            return;
-        }
-        ((eq1) this).m6822J(false);
-    }
-
-    @Override // p000.m49
-    /* renamed from: f */
-    public void mo2207f() {
-        if (this.f33039c) {
-            this.f33040d = true;
+    @Override // java.util.Comparator
+    public final int compare(Object obj, Object obj2) {
+        int i;
+        int i2;
+        int i3;
+        int i4;
+        k39 k39Var = (k39) obj;
+        k39 k39Var2 = (k39) obj2;
+        if (this.f33049a >= 0) {
+            boolean z = k39Var.f35997l;
+            if (z != k39Var2.f35997l) {
+                return z ? -1 : 1;
+            }
+            boolean z2 = k39Var.f35969P;
+            if (z2 != k39Var2.f35969P) {
+                return z2 ? -1 : 1;
+            }
+            if (z2 && (i3 = k39Var.f35995j) != (i4 = k39Var2.f35995j)) {
+                return i3 - i4;
+            }
+            i = k39Var.f35980a.lastDrawnPosition;
+            i2 = k39Var2.f35980a.lastDrawnPosition;
         } else {
-            super.mo2207f();
+            boolean z3 = k39Var.f35997l;
+            if (z3 != k39Var2.f35997l) {
+                return z3 ? -1 : 1;
+            }
+            int i5 = k39Var.f35994i;
+            int i6 = k39Var2.f35994i;
+            if (i5 != i6) {
+                return i6 - i5;
+            }
+            i = k39Var.f35980a.lastDrawnPosition;
+            i2 = k39Var2.f35980a.lastDrawnPosition;
         }
-    }
-
-    @Override // p000.m49
-    /* renamed from: g */
-    public void mo6828g(int i) {
-        if (this.f33039c) {
-            return;
-        }
-        super.mo6828g(i);
-    }
-
-    @Override // p000.m49
-    /* renamed from: i */
-    public void mo6829i(int i) {
-        ArrayList arrayList = this.f33041e;
-        if (!this.f33039c) {
-            super.mo6829i(i);
-        } else {
-            arrayList.add(Integer.valueOf(i));
-            arrayList.add(1);
-        }
-    }
-
-    @Override // p000.m49
-    /* renamed from: m */
-    public void mo6831m(int i, int i2) {
-        if (this.f33039c) {
-            return;
-        }
-        super.mo6831m(i, i2);
-    }
-
-    @Override // p000.m49
-    /* renamed from: p */
-    public void mo6832p(int i, int i2) {
-        ArrayList arrayList = this.f33041e;
-        if (!this.f33039c) {
-            super.mo6832p(i, i2);
-        } else {
-            arrayList.add(Integer.valueOf(i));
-            arrayList.add(Integer.valueOf(i2));
-        }
-    }
-
-    @Override // p000.m49
-    /* renamed from: q */
-    public void mo6833q(int i, int i2) {
-        ArrayList arrayList = this.f33042f;
-        if (!this.f33039c) {
-            super.mo6833q(i, i2);
-        } else {
-            arrayList.add(Integer.valueOf(i));
-            arrayList.add(Integer.valueOf(i2));
-        }
-    }
-
-    @Override // p000.m49
-    /* renamed from: s */
-    public void mo6834s(int i) {
-        ArrayList arrayList = this.f33042f;
-        if (!this.f33039c) {
-            super.mo6834s(i);
-        } else {
-            arrayList.add(Integer.valueOf(i));
-            arrayList.add(1);
-        }
+        return i - i2;
     }
 }

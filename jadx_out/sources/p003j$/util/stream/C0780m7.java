@@ -8,36 +8,36 @@ import p003j$.util.InterfaceC0916u0;
 import p003j$.util.Objects;
 import p003j$.util.Spliterator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.stream.m7 */
 /* loaded from: classes4.dex */
 public final class C0780m7 extends AbstractC0690d7 implements InterfaceC0916u0 {
     @Override // p003j$.util.InterfaceC0598d1
     public final void forEachRemaining(DoubleConsumer doubleConsumer) {
-        if (this.f32345h != null || this.f32346i) {
+        if (this.f32367h != null || this.f32368i) {
             while (tryAdvance(doubleConsumer)) {
             }
             return;
         }
         Objects.requireNonNull(doubleConsumer);
-        m12745c();
+        m12693c();
         Objects.requireNonNull(doubleConsumer);
         C0770l7 c0770l7 = new C0770l7(doubleConsumer, (byte) 0);
-        this.f32339b.m12689Q(this.f32341d, c0770l7);
-        this.f32346i = true;
+        this.f32361b.m12637Q(this.f32363d, c0770l7);
+        this.f32368i = true;
     }
 
     @Override // p003j$.util.InterfaceC0598d1
     public final boolean tryAdvance(DoubleConsumer doubleConsumer) {
         Objects.requireNonNull(doubleConsumer);
-        boolean m12743a = m12743a();
-        if (m12743a) {
-            C0829r6 c0829r6 = (C0829r6) this.f32345h;
-            long j = this.f32344g;
-            int m12852k = c0829r6.m12852k(j);
-            doubleConsumer.accept((c0829r6.f32316c == 0 && m12852k == 0) ? ((double[]) c0829r6.f32638e)[(int) j] : ((double[][]) c0829r6.f32639f)[m12852k][(int) (j - c0829r6.f32317d[m12852k])]);
+        boolean m12691a = m12691a();
+        if (m12691a) {
+            C0829r6 c0829r6 = (C0829r6) this.f32367h;
+            long j = this.f32366g;
+            int m12800k = c0829r6.m12800k(j);
+            doubleConsumer.accept((c0829r6.f32338c == 0 && m12800k == 0) ? ((double[]) c0829r6.f32660e)[(int) j] : ((double[][]) c0829r6.f32661f)[m12800k][(int) (j - c0829r6.f32339d[m12800k])]);
         }
-        return m12743a;
+        return m12691a;
     }
 
     @Override // p003j$.util.stream.AbstractC0690d7, p003j$.util.Spliterator
@@ -57,11 +57,11 @@ public final class C0780m7 extends AbstractC0690d7 implements InterfaceC0916u0 {
 
     @Override // p003j$.util.Spliterator
     public final /* synthetic */ void forEachRemaining(Consumer consumer) {
-        AbstractC0454a.m12418h(this, consumer);
+        AbstractC0454a.m12366h(this, consumer);
     }
 
     @Override // p003j$.util.Spliterator
     public final /* synthetic */ boolean tryAdvance(Consumer consumer) {
-        return AbstractC0454a.m12435y(this, consumer);
+        return AbstractC0454a.m12383y(this, consumer);
     }
 }

@@ -1,220 +1,194 @@
 .class public final Lvr2;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/text/TextWatcher;
+.super Lau9;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Lorg/telegram/ui/Components/EditTextBoldCursor;
+.field public final synthetic O:Lorg/telegram/ui/ContactsActivity;
 
 
 # direct methods
-.method public constructor <init>(Lorg/telegram/ui/Components/EditTextBoldCursor;)V
+.method public constructor <init>(Lorg/telegram/ui/ContactsActivity;Landroid/content/Context;Ljg6;ZZZ)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lvr2;->O:Lorg/telegram/ui/ContactsActivity;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lvr2;->a:Lorg/telegram/ui/Components/EditTextBoldCursor;
+    invoke-direct {p0}, Ls59;-><init>()V
 
+    .line 4
     .line 5
     .line 6
+    new-instance p1, Ljava/util/ArrayList;
+
+    .line 7
+    .line 8
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+
+    .line 9
+    .line 10
+    .line 11
+    iput-object p1, p0, Lau9;->d:Ljava/util/ArrayList;
+
+    .line 12
+    .line 13
+    new-instance p1, Ljava/util/ArrayList;
+
+    .line 14
+    .line 15
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+
+    .line 16
+    .line 17
+    .line 18
+    iput-object p1, p0, Lau9;->e:Ljava/util/ArrayList;
+
+    .line 19
+    .line 20
+    new-instance p1, Ljava/util/ArrayList;
+
+    .line 21
+    .line 22
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+
+    .line 23
+    .line 24
+    .line 25
+    iput-object p1, p0, Lau9;->L:Ljava/util/ArrayList;
+
+    .line 26
+    .line 27
+    iput-object p2, p0, Lau9;->c:Landroid/content/Context;
+
+    .line 28
+    .line 29
+    iput-object p3, p0, Lau9;->h:Ljg6;
+
+    .line 30
+    .line 31
+    iput-boolean p4, p0, Lau9;->r:Z
+
+    .line 32
+    .line 33
+    iput-boolean p5, p0, Lau9;->s:Z
+
+    .line 34
+    .line 35
+    const-wide/16 p1, 0x0
+
+    .line 36
+    .line 37
+    iput-wide p1, p0, Lau9;->y:J
+
+    .line 38
+    .line 39
+    iput-boolean p6, p0, Lau9;->w:Z
+
+    .line 40
+    .line 41
+    const/4 p1, 0x1
+
+    .line 42
+    iput-boolean p1, p0, Lau9;->x:Z
+
+    .line 43
+    .line 44
+    new-instance p2, Lhu9;
+
+    .line 45
+    .line 46
+    invoke-direct {p2, p1}, Lhu9;-><init>(Z)V
+
+    .line 47
+    .line 48
+    .line 49
+    iput-object p2, p0, Lau9;->f:Lhu9;
+
+    .line 50
+    .line 51
+    new-instance p1, Ld28;
+
+    .line 52
+    .line 53
+    const/16 p3, 0x11
+
+    .line 54
+    .line 55
+    invoke-direct {p1, p0, p3}, Ld28;-><init>(Ljava/lang/Object;B)V
+
+    .line 56
+    .line 57
+    .line 58
+    iput-object p1, p2, Lhu9;->a:Lgu9;
+
+    .line 59
+    .line 60
     return-void
 .end method
 
 
 # virtual methods
-.method public final afterTextChanged(Landroid/text/Editable;)V
+.method public final F()V
     .locals 2
 
     .line 1
-    :try_start_0
-    invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    iget-boolean v0, p0, Lau9;->H:Z
 
     .line 2
     .line 3
-    .line 4
-    move-result-object p1
+    if-nez v0, :cond_0
 
+    .line 4
     .line 5
-    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+    iget-object v0, p0, Lau9;->f:Lhu9;
 
     .line 6
     .line 7
+    invoke-virtual {v0}, Lhu9;->e()Z
+
     .line 8
+    .line 9
+    .line 10
     move-result v0
 
-    .line 9
-    if-nez v0, :cond_2
-
-    .line 10
     .line 11
-    invoke-static {p1}, Lorg/telegram/messenger/Utilities;->z(Ljava/lang/CharSequence;)Ljava/lang/Integer;
+    if-nez v0, :cond_0
 
     .line 12
     .line 13
+    invoke-virtual {p0}, Lau9;->b()I
+
     .line 14
-    move-result-object v0
-
     .line 15
-    invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
-
     .line 16
-    .line 17
-    .line 18
     move-result v0
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
+    .line 17
+    if-nez v0, :cond_0
+
+    .line 18
     .line 19
-    iget-object p0, p0, Lvr2;->a:Lorg/telegram/ui/Components/EditTextBoldCursor;
+    iget-object p0, p0, Lvr2;->O:Lorg/telegram/ui/ContactsActivity;
 
     .line 20
     .line 21
-    if-gez v0, :cond_0
+    iget-object p0, p0, Lorg/telegram/ui/ContactsActivity;->c:Lsza;
 
     .line 22
     .line 23
-    :try_start_1
-    const-string p1, "0"
+    const/4 v0, 0x0
 
     .line 24
+    const/4 v1, 0x1
+
     .line 25
-    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    invoke-virtual {p0, v0, v1}, Lsza;->e(ZZ)V
 
     .line 26
     .line 27
     .line 28
-    invoke-virtual {p0}, Landroid/widget/TextView;->length()I
-
-    .line 29
-    .line 30
-    .line 31
-    move-result p1
-
-    .line 32
-    invoke-virtual {p0, p1}, Lorg/telegram/ui/Components/EditTextBoldCursor;->setSelection(I)V
-
-    .line 33
-    .line 34
-    .line 35
-    return-void
-
-    .line 36
     :cond_0
-    const/16 v1, 0x12c
-
-    .line 37
-    .line 38
-    if-le v0, v1, :cond_1
-
-    .line 39
-    .line 40
-    const-string p1, "300"
-
-    .line 41
-    .line 42
-    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    .line 43
-    .line 44
-    .line 45
-    invoke-virtual {p0}, Landroid/widget/TextView;->length()I
-
-    .line 46
-    .line 47
-    .line 48
-    move-result p1
-
-    .line 49
-    invoke-virtual {p0, p1}, Lorg/telegram/ui/Components/EditTextBoldCursor;->setSelection(I)V
-
-    .line 50
-    .line 51
-    .line 52
-    return-void
-
-    .line 53
-    :cond_1
-    invoke-static {v0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
-
-    .line 54
-    .line 55
-    .line 56
-    move-result-object v1
-
-    .line 57
-    invoke-virtual {p1, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    .line 58
-    .line 59
-    .line 60
-    move-result p1
-
-    .line 61
-    if-nez p1, :cond_2
-
-    .line 62
-    .line 63
-    invoke-static {v0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
-
-    .line 64
-    .line 65
-    .line 66
-    move-result-object p1
-
-    .line 67
-    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    .line 68
-    .line 69
-    .line 70
-    invoke-virtual {p0}, Landroid/widget/TextView;->length()I
-
-    .line 71
-    .line 72
-    .line 73
-    move-result p1
-
-    .line 74
-    invoke-virtual {p0, p1}, Lorg/telegram/ui/Components/EditTextBoldCursor;->setSelection(I)V
-    :try_end_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
-
-    .line 75
-    .line 76
-    .line 77
-    :cond_2
-    return-void
-
-    .line 78
-    :catch_0
-    move-exception p0
-
-    .line 79
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
-
-    .line 80
-    .line 81
-    .line 82
-    return-void
-.end method
-
-.method public final beforeTextChanged(Ljava/lang/CharSequence;III)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public final onTextChanged(Ljava/lang/CharSequence;III)V
-    .locals 0
-
-    .line 1
     return-void
 .end method

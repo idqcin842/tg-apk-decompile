@@ -1,41 +1,31 @@
 package p000;
 
-import org.telegram.p006ui.LaunchActivity;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class qw5 implements v8c {
+public final /* synthetic */ class qw5 implements dr2 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f61284a;
+    public final /* synthetic */ byte f64057a;
 
     /* renamed from: b */
-    public final /* synthetic */ h2a f61285b;
+    public final /* synthetic */ tb8 f64058b;
 
-    public /* synthetic */ qw5(h2a h2aVar, byte b) {
-        this.f61284a = b;
-        this.f61285b = h2aVar;
+    public /* synthetic */ qw5(tb8 tb8Var, byte b) {
+        this.f64057a = b;
+        this.f64058b = tb8Var;
     }
 
-    @Override // p000.v8c
-    /* renamed from: a */
-    public final void mo82a(Object obj) {
-        byte b = this.f61284a;
-        h2a h2aVar = this.f61285b;
-        String str = (String) obj;
+    @Override // p000.dr2
+    public final void accept(Object obj) {
+        byte b = this.f64057a;
+        tb8 tb8Var = this.f64058b;
+        Integer num = (Integer) obj;
         switch (b) {
             case 0:
-                String str2 = LaunchActivity.f52606A1;
-                if (h2aVar != null && "paid".equals(str)) {
-                    h2aVar.run();
-                    break;
-                }
+                tb8Var.m18047g0(num);
                 break;
             default:
-                if (h2aVar != null && "paid".equals(str)) {
-                    h2aVar.run();
-                    break;
-                }
+                tb8Var.m18045f0(num);
                 break;
         }
     }

@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/ShortcutResultReceiver;
 .super Landroid/content/BroadcastReceiver;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -30,7 +30,7 @@
 
     .line 2
     .line 3
-    sget p1, Le7c;->t0:I
+    sget p1, Lsue;->w0:I
 
     .line 4
     .line 5
@@ -54,7 +54,7 @@
     move-result-object p1
 
     .line 15
-    invoke-static {p0}, Lho6;->d0(I)Lho6;
+    invoke-static {p0}, Ldq6;->e0(I)Ldq6;
 
     .line 16
     .line 17
@@ -62,7 +62,7 @@
     move-result-object p0
 
     .line 19
-    iget-object p0, p0, Lho6;->p1:Ljava/util/HashMap;
+    iget-object p0, p0, Ldq6;->s1:Ljava/util/HashMap;
 
     .line 20
     .line 21
@@ -74,7 +74,7 @@
     move-result-object p0
 
     .line 25
-    check-cast p0, Lv8c;
+    check-cast p0, Ltwe;
 
     .line 26
     .line 27
@@ -82,20 +82,20 @@
 
     .line 28
     .line 29
-    new-instance p1, Lh31;
+    new-instance p1, Ly31;
 
     .line 30
     .line 31
-    const/16 p2, 0xa
+    const/16 p2, 0x9
 
     .line 32
     .line 33
-    invoke-direct {p1, p0, p2}, Lh31;-><init>(Lv8c;B)V
+    invoke-direct {p1, p0, p2}, Ly31;-><init>(Ltwe;B)V
 
     .line 34
     .line 35
     .line 36
-    invoke-static {p1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p1}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 37
     .line 38

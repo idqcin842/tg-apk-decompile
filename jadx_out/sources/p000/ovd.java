@@ -1,28 +1,33 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ovd implements lo7 {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: a */
-    public static final ovd f55443a = new ovd();
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ovd extends TLMethod {
+    public boolean decline;
+    private int flags;
+    public int offer_msg_id;
 
-    /* renamed from: b */
-    public static final w64 f55444b = new w64("logEventKey", AbstractC1442pw.m22213p(eqb.m6867q(xkd.class, new yjd(1))));
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return wnc.m31181a(inputSerializedData, i, z);
+    }
 
-    /* renamed from: c */
-    public static final w64 f55445c = new w64("eventCount", AbstractC1442pw.m22213p(eqb.m6867q(xkd.class, new yjd(2))));
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "payments.resolveStarGiftOffer";
+    }
 
-    /* renamed from: d */
-    public static final w64 f55446d = new w64("inferenceDurationStats", AbstractC1442pw.m22213p(eqb.m6867q(xkd.class, new yjd(3))));
-
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final void mo111a(Object obj, Object obj2) {
-        vpd vpdVar = (vpd) obj;
-        mo7 mo7Var = (mo7) obj2;
-        mo7Var.mo6960a(f55444b, vpdVar.f76638a);
-        mo7Var.mo6960a(f55445c, vpdVar.f76639b);
-        mo7Var.mo6960a(f55446d, vpdVar.f76640c);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-372344804);
+        int flag = TLObject.setFlag(this.flags, 1, this.decline);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeInt32(this.offer_msg_id);
     }
 }

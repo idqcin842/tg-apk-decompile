@@ -1,127 +1,90 @@
 package p000;
 
-import android.os.SystemClock;
-import java.nio.charset.StandardCharsets;
-import org.json.JSONObject;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class bxc {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class bxc extends TLObject {
+    public long amount;
+    public u6c assigned_to;
+    public idc backdrop;
+    public boolean bot_allowed;
+    public ArrayList<kjb> chats;
+    public long crypto_amount;
+    public String crypto_currency;
+    public String currency;
+    private int flags;
+    public boolean is_assigned_to_my_wallet;
+    public String owner_address;
+    public int purchase_date;
+    public String url;
+    public ArrayList<ioc> users;
 
-    /* renamed from: m */
-    public static final String[] f7133m = {"t.me", "telegram.me", "telegram.dog"};
-
-    /* renamed from: a */
-    public final boolean f7134a;
-
-    /* renamed from: b */
-    public final boolean f7135b;
-
-    /* renamed from: c */
-    public final boolean f7136c;
-
-    /* renamed from: d */
-    public int f7137d;
-
-    /* renamed from: e */
-    public int f7138e;
-
-    /* renamed from: i */
-    public boolean f7142i;
-
-    /* renamed from: j */
-    public boolean f7143j;
-
-    /* renamed from: l */
-    public int f7145l;
-
-    /* renamed from: f */
-    public long f7139f = -4611686018427387904L;
-
-    /* renamed from: g */
-    public long f7140g = -4611686018427387904L;
-
-    /* renamed from: h */
-    public long f7141h = -4611686018427387904L;
-
-    /* renamed from: k */
-    public final long[] f7144k = new long[10];
-
-    public bxc(JSONObject jSONObject) {
-        boolean z = false;
-        boolean z2 = (jSONObject == null || (jSONObject != null && jSONObject.optBoolean("preview")) || !jSONObject.optBoolean("canQuery")) ? false : true;
-        this.f7134a = z2;
-        this.f7135b = z2 && jSONObject.optBoolean("backgroundQuery");
-        if (z2 && jSONObject.has("wallet") && !jSONObject.isNull("wallet")) {
-            z = true;
-        }
-        this.f7136c = z;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "fragment.collectibleInfo";
     }
 
-    /* renamed from: a */
-    public final synchronized boolean m3355a(boolean z) {
-        long elapsedRealtime = SystemClock.elapsedRealtime();
-        if (z) {
-            long[] jArr = this.f7144k;
-            int i = this.f7145l;
-            if (elapsedRealtime - jArr[i] >= 1000) {
-                jArr[i] = elapsedRealtime;
-                this.f7145l = (i + 1) % jArr.length;
-                return true;
-            }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.bot_allowed = TLObject.hasFlag(readInt32, 1);
+        this.is_assigned_to_my_wallet = TLObject.hasFlag(this.flags, 16);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            int readInt322 = inputSerializedData.readInt32(z);
+            this.backdrop = (idc) TLObject.TLdeserialize("shareThemeBackdropOption", 1170331218 != readInt322 ? null : new idc(), inputSerializedData, readInt322, z);
         }
-        return false;
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.assigned_to = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.owner_address = inputSerializedData.readString(z);
+        }
+        this.purchase_date = inputSerializedData.readInt32(z);
+        this.currency = inputSerializedData.readString(z);
+        this.amount = inputSerializedData.readInt64(z);
+        this.crypto_currency = inputSerializedData.readString(z);
+        this.crypto_amount = inputSerializedData.readInt64(z);
+        this.url = inputSerializedData.readString(z);
+        this.chats = Vector.deserialize(inputSerializedData, new wod((byte) 24), z);
+        this.users = Vector.deserialize(inputSerializedData, new wod((byte) 17), z);
     }
 
-    /* renamed from: b */
-    public final boolean m3356b(long j) {
-        return this.f7138e < this.f7137d && j - this.f7139f <= 10000;
-    }
-
-    /* renamed from: c */
-    public final synchronized boolean m3357c(boolean z) {
-        long elapsedRealtime = SystemClock.elapsedRealtime();
-        if (!z || !m3356b(elapsedRealtime)) {
-            return false;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1651093407);
+        int flag = TLObject.setFlag(this.flags, 1, this.bot_allowed);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 16, this.is_assigned_to_my_wallet);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 2, this.backdrop != null);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 4, this.assigned_to != null);
+        this.flags = flag4;
+        int flag5 = TLObject.setFlag(flag4, 8, this.owner_address != null);
+        this.flags = flag5;
+        outputSerializedData.writeInt32(flag5);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.backdrop.serializeToStream(outputSerializedData);
         }
-        this.f7138e = this.f7137d;
-        return true;
-    }
-
-    /* renamed from: d */
-    public final synchronized boolean m3358d(String str, boolean z, boolean z2) {
-        if (!this.f7134a || this.f7142i || str == null || str.getBytes(StandardCharsets.UTF_8).length > 64 || (z && !this.f7136c)) {
-            return false;
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.assigned_to.serializeToStream(outputSerializedData);
         }
-        long elapsedRealtime = SystemClock.elapsedRealtime();
-        if (z2 && m3356b(elapsedRealtime)) {
-            this.f7138e = this.f7137d;
-            this.f7141h = -4611686018427387904L;
-            this.f7143j = true;
-        } else {
-            if (!this.f7135b || z || elapsedRealtime - this.f7140g < 1000) {
-                return false;
-            }
-            this.f7140g = elapsedRealtime;
+        if (TLObject.hasFlag(this.flags, 8)) {
+            outputSerializedData.writeString(this.owner_address);
         }
-        this.f7142i = true;
-        return true;
-    }
-
-    /* renamed from: e */
-    public final synchronized boolean m3359e(String str, boolean z) {
-        if (!this.f7136c || this.f7142i || str == null || str.length() > 262144 || !z) {
-            return false;
-        }
-        long elapsedRealtime = SystemClock.elapsedRealtime();
-        if (m3356b(elapsedRealtime)) {
-            this.f7138e = this.f7137d;
-        } else if (elapsedRealtime - this.f7141h > 10000) {
-            return false;
-        }
-        this.f7141h = -4611686018427387904L;
-        this.f7143j = true;
-        this.f7142i = true;
-        return true;
+        outputSerializedData.writeInt32(this.purchase_date);
+        outputSerializedData.writeString(this.currency);
+        outputSerializedData.writeInt64(this.amount);
+        outputSerializedData.writeString(this.crypto_currency);
+        outputSerializedData.writeInt64(this.crypto_amount);
+        outputSerializedData.writeString(this.url);
+        Vector.serialize(outputSerializedData, this.chats);
+        Vector.serialize(outputSerializedData, this.users);
     }
 }

@@ -1,30 +1,43 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
+import android.graphics.Point;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class z9e extends AbstractC0005a4 {
-    public static final Parcelable.Creator<z9e> CREATOR = new xyd((byte) 14);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class z9e extends jeg {
 
     /* renamed from: a */
-    public final int f89685a;
+    public final /* synthetic */ byte f92867a;
 
     /* renamed from: b */
-    public final mfd f89686b;
+    public final /* synthetic */ tm7 f92868b;
 
-    public z9e(int i, mfd mfdVar) {
-        this.f89685a = i;
-        this.f89686b = mfdVar;
+    public /* synthetic */ z9e(tm7 tm7Var, byte b) {
+        this.f92867a = b;
+        this.f92868b = tm7Var;
     }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29787q(parcel, 2, 4);
-        parcel.writeInt(this.f89685a);
-        wse.m29781k(parcel, 3, this.f89686b, i);
-        wse.m29789s(parcel, m29788r);
+    @Override // p000.jeg
+    /* renamed from: a */
+    public final void mo4763a() {
+        switch (this.f92867a) {
+            case 1:
+                ((y5f) this.f92868b).f88525w.invalidate();
+                break;
+        }
+    }
+
+    @Override // p000.jeg
+    /* renamed from: b */
+    public final void mo13108b(int i, int i2) {
+        switch (this.f92867a) {
+            case 0:
+                Point point = AbstractC0361gm.f23080q;
+                if ((point.x <= point.y) == (i <= i2)) {
+                    ((oae) this.f92868b).f50057C0.invalidate();
+                    break;
+                }
+                break;
+        }
     }
 }

@@ -1,57 +1,26 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class qjc {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-    /* renamed from: a */
-    public String f60047a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class qjc extends rhc {
+    public c0d info;
 
-    /* renamed from: b */
-    public boolean f60048b;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateEmojiGameInfo";
+    }
 
-    /* renamed from: c */
-    public boolean f60049c;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.info = c0d.m3059a(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
 
-    /* renamed from: d */
-    public float f60050d;
-
-    /* renamed from: e */
-    public float f60051e;
-
-    /* renamed from: f */
-    public float f60052f;
-
-    /* renamed from: g */
-    public float f60053g;
-
-    /* renamed from: h */
-    public float f60054h;
-
-    /* renamed from: i */
-    public float f60055i;
-
-    /* renamed from: j */
-    public float f60056j;
-
-    /* renamed from: k */
-    public float f60057k;
-
-    /* renamed from: l */
-    public float f60058l;
-
-    /* renamed from: m */
-    public boolean f60059m;
-
-    /* renamed from: n */
-    public float f60060n;
-
-    /* renamed from: o */
-    public float f60061o;
-
-    /* renamed from: p */
-    public int f60062p;
-
-    /* renamed from: q */
-    public boolean f60063q;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-73640838);
+        this.info.serializeToStream(outputSerializedData);
+    }
 }

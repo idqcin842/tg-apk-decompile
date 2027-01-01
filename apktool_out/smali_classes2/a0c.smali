@@ -1,67 +1,65 @@
 .class public final La0c;
-.super Lbma;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lzzb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+
+# instance fields
+.field public boosts:I
 
 
 # virtual methods
-.method public final onDraw(Landroid/graphics/Canvas;)V
-    .locals 2
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    invoke-super {p0, p1}, Lbma;->onDraw(Landroid/graphics/Canvas;)V
+    const-string p0, "messageActionBoostApply"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 0
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
+    move-result p1
+
+    .line 5
+    iput p1, p0, La0c;->boosts:I
+
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, -0x33fd5593    # -3.4253236E7f
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
     .line 5
     .line 6
     .line 7
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingLeft()I
+    iget p0, p0, La0c;->boosts:I
 
     .line 8
     .line 9
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
     .line 10
-    move-result v0
-
     .line 11
-    int-to-float v0, v0
-
     .line 12
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
-
-    .line 13
-    .line 14
-    .line 15
-    move-result v1
-
-    .line 16
-    int-to-float v1, v1
-
-    .line 17
-    invoke-virtual {p1, v0, v1}, Landroid/graphics/Canvas;->translate(FF)V
-
-    .line 18
-    .line 19
-    .line 20
-    invoke-virtual {p0}, Landroid/widget/TextView;->getLayout()Landroid/text/Layout;
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object p0
-
-    .line 24
-    invoke-static {p1, p0}, Lfma;->a(Landroid/graphics/Canvas;Landroid/text/Layout;)V
-
-    .line 25
-    .line 26
-    .line 27
-    invoke-virtual {p1}, Landroid/graphics/Canvas;->restore()V
-
-    .line 28
-    .line 29
-    .line 30
     return-void
 .end method

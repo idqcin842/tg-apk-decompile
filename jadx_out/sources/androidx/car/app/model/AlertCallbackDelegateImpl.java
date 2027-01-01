@@ -4,23 +4,23 @@ import android.os.RemoteException;
 import androidx.car.app.IOnDoneCallback;
 import androidx.car.app.model.IAlertCallback;
 import androidx.car.app.utils.AbstractC0060e;
-import p000.InterfaceC1572tc;
-import p000.InterfaceC1609uc;
-import p000.pp7;
-import p000.xub;
+import p000.InterfaceC1492rd;
+import p000.InterfaceC1531sd;
+import p000.qr7;
+import p000.t1e;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public class AlertCallbackDelegateImpl implements InterfaceC1609uc {
+public class AlertCallbackDelegateImpl implements InterfaceC1531sd {
     private final IAlertCallback mCallback;
 
     /* JADX INFO: Access modifiers changed from: private */
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     static class AlertCallbackStub extends IAlertCallback.Stub {
-        private final InterfaceC1572tc mCallback;
+        private final InterfaceC1492rd mCallback;
 
-        public AlertCallbackStub(InterfaceC1572tc interfaceC1572tc) {
+        public AlertCallbackStub(InterfaceC1492rd interfaceC1492rd) {
         }
 
         /* JADX INFO: Access modifiers changed from: private */
@@ -35,40 +35,40 @@ public class AlertCallbackDelegateImpl implements InterfaceC1609uc {
 
         @Override // androidx.car.app.model.IAlertCallback
         public void onAlertCancelled(int i, IOnDoneCallback iOnDoneCallback) {
-            AbstractC0060e.m1417c(iOnDoneCallback, "onCancel", new C0048b(this, i, (byte) 0));
+            AbstractC0060e.m1152c(iOnDoneCallback, "onCancel", new C0048b(this, i, (byte) 0));
         }
 
         @Override // androidx.car.app.model.IAlertCallback
         public void onAlertDismissed(IOnDoneCallback iOnDoneCallback) {
-            AbstractC0060e.m1417c(iOnDoneCallback, "onDismiss", new C0047a(this, (byte) 0));
+            AbstractC0060e.m1152c(iOnDoneCallback, "onDismiss", new C0047a(this, (byte) 0));
         }
     }
 
-    private AlertCallbackDelegateImpl(InterfaceC1572tc interfaceC1572tc) {
-        this.mCallback = new AlertCallbackStub(interfaceC1572tc);
+    private AlertCallbackDelegateImpl(InterfaceC1492rd interfaceC1492rd) {
+        this.mCallback = new AlertCallbackStub(interfaceC1492rd);
     }
 
-    public static InterfaceC1609uc create(InterfaceC1572tc interfaceC1572tc) {
-        return new AlertCallbackDelegateImpl(interfaceC1572tc);
+    public static InterfaceC1531sd create(InterfaceC1492rd interfaceC1492rd) {
+        return new AlertCallbackDelegateImpl(interfaceC1492rd);
     }
 
-    public void sendCancel(int i, pp7 pp7Var) {
+    public void sendCancel(int i, qr7 qr7Var) {
         try {
             IAlertCallback iAlertCallback = this.mCallback;
             Objects.requireNonNull(iAlertCallback);
-            iAlertCallback.onAlertCancelled(i, AbstractC0060e.m1415a());
+            iAlertCallback.onAlertCancelled(i, AbstractC0060e.m1150a());
         } catch (RemoteException e) {
-            xub.m31024m(e);
+            t1e.m27433i(e);
         }
     }
 
-    public void sendDismiss(pp7 pp7Var) {
+    public void sendDismiss(qr7 qr7Var) {
         try {
             IAlertCallback iAlertCallback = this.mCallback;
             Objects.requireNonNull(iAlertCallback);
-            iAlertCallback.onAlertDismissed(AbstractC0060e.m1415a());
+            iAlertCallback.onAlertDismissed(AbstractC0060e.m1150a());
         } catch (RemoteException e) {
-            xub.m31024m(e);
+            t1e.m27433i(e);
         }
     }
 

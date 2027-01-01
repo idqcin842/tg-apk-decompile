@@ -1,72 +1,63 @@
 package p000;
 
 import android.content.Context;
-import android.graphics.Point;
-import android.widget.LinearLayout;
+import android.widget.FrameLayout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: bj */
 /* loaded from: classes2.dex */
-public final class C0096bj extends LinearLayout {
+public final class C0096bj extends FrameLayout {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f5918a;
+    public final /* synthetic */ byte f5425a;
 
     /* renamed from: b */
-    public boolean f5919b;
-
-    /* renamed from: c */
-    public final /* synthetic */ vn7 f5920c;
+    public final /* synthetic */ ge2[] f5426b;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ C0096bj(Context context, vn7 vn7Var, byte b) {
+    public /* synthetic */ C0096bj(Context context, ge2[] ge2VarArr, byte b) {
         super(context);
-        this.f5918a = b;
-        this.f5920c = vn7Var;
-        this.f5919b = false;
+        this.f5425a = b;
+        this.f5426b = ge2VarArr;
     }
 
-    @Override // android.widget.LinearLayout, android.view.View
+    @Override // android.widget.FrameLayout, android.view.View
     public final void onMeasure(int i, int i2) {
-        int i3;
-        byte b = this.f5918a;
-        vn7 vn7Var = this.f5920c;
+        byte b = this.f5425a;
+        ge2[] ge2VarArr = this.f5426b;
         switch (b) {
             case 0:
-                C0020aj c0020aj = (C0020aj) vn7Var;
-                this.f5919b = true;
-                Point point = AbstractC1097nl.f46119q;
-                i3 = point.x > point.y ? 3 : 5;
-                c0020aj.setItemCount(i3);
-                c0020aj.getLayoutParams().height = AbstractC1097nl.m16645M(42.0f) * i3;
-                this.f5919b = false;
                 super.onMeasure(i, i2);
+                if (ge2VarArr[0] != null) {
+                    setMeasuredDimension(getMeasuredWidth(), AbstractC0361gm.m8796M(7.0f) + ge2VarArr[0].getMeasuredHeight() + getMeasuredHeight());
+                    break;
+                }
                 break;
-            default:
-                C0358gj c0358gj = (C0358gj) vn7Var;
-                this.f5919b = true;
-                Point point2 = AbstractC1097nl.f46119q;
-                i3 = point2.x > point2.y ? 3 : 5;
-                c0358gj.setItemCount(i3);
-                c0358gj.getLayoutParams().height = AbstractC1097nl.m16645M(42.0f) * i3;
-                this.f5919b = false;
+            case 1:
                 super.onMeasure(i, i2);
+                if (ge2VarArr[0] != null) {
+                    setMeasuredDimension(getMeasuredWidth(), AbstractC0361gm.m8796M(7.0f) + ge2VarArr[0].getMeasuredHeight() + getMeasuredHeight());
+                    break;
+                }
                 break;
-        }
-    }
-
-    @Override // android.view.View, android.view.ViewParent
-    public final void requestLayout() {
-        switch (this.f5918a) {
-            case 0:
-                if (!this.f5919b) {
-                    super.requestLayout();
+            case 2:
+                super.onMeasure(i, i2);
+                if (ge2VarArr[0] != null) {
+                    setMeasuredDimension(getMeasuredWidth(), ge2VarArr[0].getMeasuredHeight() + getMeasuredHeight());
+                    break;
+                }
+                break;
+            case 3:
+                super.onMeasure(i, i2);
+                if (ge2VarArr[0] != null) {
+                    setMeasuredDimension(getMeasuredWidth(), AbstractC0361gm.m8796M(7.0f) + ge2VarArr[0].getMeasuredHeight() + getMeasuredHeight());
                     break;
                 }
                 break;
             default:
-                if (!this.f5919b) {
-                    super.requestLayout();
+                super.onMeasure(i, i2);
+                if (ge2VarArr[0] != null) {
+                    setMeasuredDimension(getMeasuredWidth(), AbstractC0361gm.m8796M(7.0f) + ge2VarArr[0].getMeasuredHeight() + getMeasuredHeight());
                     break;
                 }
                 break;

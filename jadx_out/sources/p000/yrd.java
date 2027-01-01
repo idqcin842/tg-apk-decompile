@@ -1,35 +1,32 @@
 package p000;
 
-import java.io.IOException;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class yrd {
-    protected int zza;
+public final class yrd extends TLMethod {
+    public gub peer;
+    public long random_id;
+    public kvb reply_to;
 
-    /* renamed from: a */
-    public final byte[] m31894a() {
-        try {
-            l2e l2eVar = (l2e) this;
-            int m14584e = l2eVar.m14584e();
-            byte[] bArr = new byte[m14584e];
-            iwd iwdVar = new iwd(m14584e, bArr);
-            obe m29407a = wae.f80054c.m29407a(l2eVar.getClass());
-            m79 m79Var = iwdVar.f31549a;
-            if (m79Var == null) {
-                m79Var = new m79(iwdVar);
-            }
-            m29407a.mo6371f(l2eVar, m79Var);
-            if (m14584e - iwdVar.f31552d == 0) {
-                return bArr;
-            }
-            throw new IllegalStateException("Did not write as much data as expected.");
-        } catch (IOException e) {
-            xub.m31022k(xf4.m30593x("Serializing ", getClass().getName(), " to a byte array threw an IOException (should never happen)."), e);
-            return null;
-        }
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return wnc.m31181a(inputSerializedData, i, z);
     }
 
-    /* renamed from: b */
-    public abstract int mo14583b(obe obeVar);
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.sendScreenshotNotification";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1589618665);
+        this.peer.serializeToStream(outputSerializedData);
+        this.reply_to.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt64(this.random_id);
+    }
 }

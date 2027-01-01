@@ -2,27 +2,27 @@ package androidx.core.app;
 
 import android.app.PendingIntent;
 import androidx.core.graphics.drawable.IconCompat;
-import p000.eac;
+import p000.cye;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class RemoteActionCompat implements eac {
+public final class RemoteActionCompat implements cye {
 
     /* renamed from: a */
-    public IconCompat f2775a;
+    public IconCompat f2451a;
 
     /* renamed from: b */
-    public CharSequence f2776b;
+    public CharSequence f2452b;
 
     /* renamed from: c */
-    public CharSequence f2777c;
+    public CharSequence f2453c;
 
     /* renamed from: d */
-    public PendingIntent f2778d;
+    public PendingIntent f2454d;
 
     /* renamed from: e */
-    public boolean f2779e;
+    public boolean f2455e;
 
     /* renamed from: f */
-    public boolean f2780f;
+    public boolean f2456f;
 }

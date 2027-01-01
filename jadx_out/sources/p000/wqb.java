@@ -1,28 +1,40 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public enum wqb extends vsb {
-    public wqb() {
-        super("ScriptDataEscapedLessthanSign", 24);
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class wqb extends TLObject {
+    public String description;
+    public int flags;
+    public yrb sticker;
+    public String title;
+
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputBusinessIntro";
     }
 
-    @Override // p000.vsb
-    /* renamed from: c */
-    public final void mo1735c(fqb fqbVar, fh1 fh1Var) {
-        if (fh1Var.m7550o()) {
-            fqbVar.m7771e();
-            fqbVar.f19379h.append(fh1Var.m7544i());
-            fqbVar.m7774h("<" + fh1Var.m7544i());
-            fqbVar.m7767a(vsb.f77710R);
-            return;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.title = inputSerializedData.readString(z);
+        this.description = inputSerializedData.readString(z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.sticker = yrb.m33184a(inputSerializedData, inputSerializedData.readInt32(z), z);
         }
-        if (fh1Var.m7548m('/')) {
-            fqbVar.m7771e();
-            fqbVar.m7767a(vsb.f77708P);
-        } else {
-            fqbVar.m7772f('<');
-            fqbVar.f19374c = vsb.f77704L;
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(163867085);
+        outputSerializedData.writeInt32(this.flags);
+        outputSerializedData.writeString(this.title);
+        outputSerializedData.writeString(this.description);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.sticker.serializeToStream(outputSerializedData);
         }
     }
 }

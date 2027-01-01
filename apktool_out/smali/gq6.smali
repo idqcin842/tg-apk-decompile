@@ -1,205 +1,319 @@
 .class public final Lgq6;
-.super Landroid/media/MediaRouter2$RouteCallback;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Landroid/os/Parcelable;
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lgq6;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final a:Ljava/lang/String;
 
-.field public final synthetic b:Liq6;
+.field public final b:Ljava/lang/CharSequence;
+
+.field public final c:Ljava/lang/CharSequence;
+
+.field public final d:Ljava/lang/CharSequence;
+
+.field public final e:Landroid/graphics/Bitmap;
+
+.field public f:[B
+
+.field public final h:Landroid/net/Uri;
+
+.field public final n:Landroid/os/Bundle;
+
+.field public final r:Landroid/net/Uri;
+
+.field public s:Landroid/media/MediaDescription;
 
 
 # direct methods
-.method public synthetic constructor <init>(Liq6;B)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    iput-byte p2, p0, Lgq6;->a:B
+    new-instance v0, Lt01;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lgq6;->b:Liq6;
+    const/16 v1, 0x1a
 
     .line 4
     .line 5
-    invoke-direct {p0}, Landroid/media/MediaRouter2$RouteCallback;-><init>()V
+    invoke-direct {v0, v1}, Lt01;-><init>(B)V
 
     .line 6
     .line 7
     .line 8
+    sput-object v0, Lgq6;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Landroid/graphics/Bitmap;Landroid/net/Uri;Landroid/os/Bundle;Landroid/net/Uri;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lgq6;->a:Ljava/lang/String;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Lgq6;->b:Ljava/lang/CharSequence;
+
+    .line 7
+    .line 8
+    iput-object p3, p0, Lgq6;->c:Ljava/lang/CharSequence;
+
+    .line 9
+    .line 10
+    iput-object p4, p0, Lgq6;->d:Ljava/lang/CharSequence;
+
+    .line 11
+    .line 12
+    iput-object p5, p0, Lgq6;->e:Landroid/graphics/Bitmap;
+
+    .line 13
+    .line 14
+    iput-object p6, p0, Lgq6;->h:Landroid/net/Uri;
+
+    .line 15
+    .line 16
+    iput-object p7, p0, Lgq6;->n:Landroid/os/Bundle;
+
+    .line 17
+    .line 18
+    iput-object p8, p0, Lgq6;->r:Landroid/net/Uri;
+
+    .line 19
+    .line 20
     return-void
 .end method
 
 
 # virtual methods
-.method public final onRoutesAdded(Ljava/util/List;)V
-    .locals 1
+.method public final a()Landroid/media/MediaDescription;
+    .locals 2
 
     .line 1
-    iget-byte v0, p0, Lgq6;->a:B
+    iget-object v0, p0, Lgq6;->s:Landroid/media/MediaDescription;
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    if-eqz v0, :cond_0
 
     .line 4
     .line 5
+    return-object v0
+
     .line 6
-    invoke-super {p0, p1}, Landroid/media/MediaRouter2$RouteCallback;->onRoutesAdded(Ljava/util/List;)V
+    :cond_0
+    new-instance v0, Landroid/media/MediaDescription$Builder;
 
     .line 7
     .line 8
+    invoke-direct {v0}, Landroid/media/MediaDescription$Builder;-><init>()V
+
     .line 9
-    return-void
-
     .line 10
-    :pswitch_0
-    iget-object p0, p0, Lgq6;->b:Liq6;
-
     .line 11
-    .line 12
-    invoke-virtual {p0}, Liq6;->q()V
+    iget-object v1, p0, Lgq6;->a:Ljava/lang/String;
 
+    .line 12
     .line 13
+    invoke-virtual {v0, v1}, Landroid/media/MediaDescription$Builder;->setMediaId(Ljava/lang/String;)Landroid/media/MediaDescription$Builder;
+
     .line 14
     .line 15
-    return-void
-
     .line 16
-    nop
+    iget-object v1, p0, Lgq6;->b:Ljava/lang/CharSequence;
 
     .line 17
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 18
+    invoke-virtual {v0, v1}, Landroid/media/MediaDescription$Builder;->setTitle(Ljava/lang/CharSequence;)Landroid/media/MediaDescription$Builder;
+
+    .line 19
+    .line 20
+    .line 21
+    iget-object v1, p0, Lgq6;->c:Ljava/lang/CharSequence;
+
+    .line 22
+    .line 23
+    invoke-virtual {v0, v1}, Landroid/media/MediaDescription$Builder;->setSubtitle(Ljava/lang/CharSequence;)Landroid/media/MediaDescription$Builder;
+
+    .line 24
+    .line 25
+    .line 26
+    iget-object v1, p0, Lgq6;->d:Ljava/lang/CharSequence;
+
+    .line 27
+    .line 28
+    invoke-virtual {v0, v1}, Landroid/media/MediaDescription$Builder;->setDescription(Ljava/lang/CharSequence;)Landroid/media/MediaDescription$Builder;
+
+    .line 29
+    .line 30
+    .line 31
+    iget-object v1, p0, Lgq6;->e:Landroid/graphics/Bitmap;
+
+    .line 32
+    .line 33
+    invoke-virtual {v0, v1}, Landroid/media/MediaDescription$Builder;->setIconBitmap(Landroid/graphics/Bitmap;)Landroid/media/MediaDescription$Builder;
+
+    .line 34
+    .line 35
+    .line 36
+    iget-object v1, p0, Lgq6;->h:Landroid/net/Uri;
+
+    .line 37
+    .line 38
+    invoke-virtual {v0, v1}, Landroid/media/MediaDescription$Builder;->setIconUri(Landroid/net/Uri;)Landroid/media/MediaDescription$Builder;
+
+    .line 39
+    .line 40
+    .line 41
+    iget-object v1, p0, Lgq6;->n:Landroid/os/Bundle;
+
+    .line 42
+    .line 43
+    invoke-virtual {v0, v1}, Landroid/media/MediaDescription$Builder;->setExtras(Landroid/os/Bundle;)Landroid/media/MediaDescription$Builder;
+
+    .line 44
+    .line 45
+    .line 46
+    iget-object v1, p0, Lgq6;->r:Landroid/net/Uri;
+
+    .line 47
+    .line 48
+    invoke-virtual {v0, v1}, Landroid/media/MediaDescription$Builder;->setMediaUri(Landroid/net/Uri;)Landroid/media/MediaDescription$Builder;
+
+    .line 49
+    .line 50
+    .line 51
+    invoke-virtual {v0}, Landroid/media/MediaDescription$Builder;->build()Landroid/media/MediaDescription;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object v0
+
+    .line 55
+    iput-object v0, p0, Lgq6;->s:Landroid/media/MediaDescription;
+
+    .line 56
+    .line 57
+    return-object v0
 .end method
 
-.method public final onRoutesChanged(Ljava/util/List;)V
-    .locals 1
+.method public final describeContents()I
+    .locals 0
 
     .line 1
-    iget-byte v0, p0, Lgq6;->a:B
+    const/4 p0, 0x0
 
     .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0, p1}, Landroid/media/MediaRouter2$RouteCallback;->onRoutesChanged(Ljava/util/List;)V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-
-    .line 10
-    :pswitch_0
-    iget-object p0, p0, Lgq6;->b:Liq6;
-
-    .line 11
-    .line 12
-    invoke-virtual {p0}, Liq6;->q()V
-
-    .line 13
-    .line 14
-    .line 15
-    return-void
-
-    .line 16
-    nop
-
-    .line 17
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return p0
 .end method
 
-.method public final onRoutesRemoved(Ljava/util/List;)V
-    .locals 1
+.method public final toString()Ljava/lang/String;
+    .locals 3
 
     .line 1
-    iget-byte v0, p0, Lgq6;->a:B
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
     .line 4
     .line 5
     .line 6
-    invoke-super {p0, p1}, Landroid/media/MediaRouter2$RouteCallback;->onRoutesRemoved(Ljava/util/List;)V
+    iget-object v1, p0, Lgq6;->b:Ljava/lang/CharSequence;
 
     .line 7
     .line 8
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
     .line 9
-    return-void
-
     .line 10
-    :pswitch_0
-    iget-object p0, p0, Lgq6;->b:Liq6;
-
     .line 11
-    .line 12
-    invoke-virtual {p0}, Liq6;->q()V
+    const-string v1, ", "
 
+    .line 12
     .line 13
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 14
     .line 15
-    return-void
-
     .line 16
-    nop
+    iget-object v2, p0, Lgq6;->c:Ljava/lang/CharSequence;
 
     .line 17
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 18
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 19
+    .line 20
+    .line 21
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 22
+    .line 23
+    .line 24
+    iget-object p0, p0, Lgq6;->d:Ljava/lang/CharSequence;
+
+    .line 25
+    .line 26
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 27
+    .line 28
+    .line 29
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object p0
+
+    .line 33
+    return-object p0
 .end method
 
-.method public final onRoutesUpdated(Ljava/util/List;)V
-    .locals 1
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 0
 
     .line 1
-    iget-byte v0, p0, Lgq6;->a:B
+    invoke-virtual {p0}, Lgq6;->a()Landroid/media/MediaDescription;
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
-
     .line 4
-    .line 5
-    .line 6
-    invoke-super {p0, p1}, Landroid/media/MediaRouter2$RouteCallback;->onRoutesUpdated(Ljava/util/List;)V
+    move-result-object p0
 
+    .line 5
+    invoke-virtual {p0, p1, p2}, Landroid/media/MediaDescription;->writeToParcel(Landroid/os/Parcel;I)V
+
+    .line 6
     .line 7
     .line 8
-    .line 9
     return-void
-
-    .line 10
-    :pswitch_0
-    iget-object p0, p0, Lgq6;->b:Liq6;
-
-    .line 11
-    .line 12
-    invoke-virtual {p0}, Liq6;->q()V
-
-    .line 13
-    .line 14
-    .line 15
-    return-void
-
-    .line 16
-    nop
-
-    .line 17
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
 .end method

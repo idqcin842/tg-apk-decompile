@@ -1,121 +1,59 @@
 package p000;
 
-import java.lang.reflect.Array;
-import java.util.Arrays;
-import java.util.Collection;
+import java.nio.ByteBuffer;
 import java.util.Iterator;
+import java.util.LinkedHashSet;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class co5 {
+public final class co5 implements oh7 {
 
     /* renamed from: a */
-    public static final Object[] f9259a = new Object[0];
-
-    /* renamed from: a */
-    public static boolean m4355a(Object obj, Object obj2) {
-        return obj == null ? obj2 == null : obj.equals(obj2);
-    }
+    public final sf7 f9059a;
 
     /* renamed from: b */
-    public static void m4356b(RuntimeException runtimeException, String str) {
-        StackTraceElement[] stackTrace = runtimeException.getStackTrace();
-        int length = stackTrace.length;
-        int i = -1;
-        for (int i2 = 0; i2 < length; i2++) {
-            if (str.equals(stackTrace[i2].getClassName())) {
-                i = i2;
-            }
-        }
-        runtimeException.setStackTrace((StackTraceElement[]) Arrays.copyOfRange(stackTrace, i + 1, length));
+    public final LinkedHashSet f9060b = new LinkedHashSet();
+
+    public co5(sf7 sf7Var) {
+        this.f9059a = sf7Var;
     }
 
-    /* renamed from: c */
-    public static void m4357c(String str) {
-        hn2 hn2Var = new hn2(xf4.m30593x("lateinit property ", str, " has not been initialized"));
-        m4356b(hn2Var, co5.class.getName());
-        throw hn2Var;
+    @Override // java.lang.AutoCloseable
+    public final void close() {
+        Iterator it = this.f9060b.iterator();
+        while (true) {
+            boolean hasNext = it.hasNext();
+            sf7 sf7Var = this.f9059a;
+            if (!hasNext) {
+                sf7Var.close();
+                return;
+            }
+            sf7Var.mo3878g((od7) it.next());
+        }
     }
 
-    /* renamed from: d */
-    public static final Object[] m4358d(Collection collection) {
-        int size = collection.size();
-        if (size != 0) {
-            Iterator it = collection.iterator();
-            if (it.hasNext()) {
-                Object[] objArr = new Object[size];
-                int i = 0;
-                while (true) {
-                    int i2 = i + 1;
-                    objArr[i] = it.next();
-                    if (i2 >= objArr.length) {
-                        if (!it.hasNext()) {
-                            return objArr;
-                        }
-                        int i3 = ((i2 * 3) + 1) >>> 1;
-                        if (i3 <= i2) {
-                            i3 = 2147483645;
-                            if (i2 >= 2147483645) {
-                                throw new OutOfMemoryError();
-                            }
-                        }
-                        objArr = Arrays.copyOf(objArr, i3);
-                    } else if (!it.hasNext()) {
-                        return Arrays.copyOf(objArr, i2);
-                    }
-                    i = i2;
-                }
-            }
+    @Override // p000.oh7
+    /* renamed from: g */
+    public final void mo3878g(od7 od7Var) {
+        if (ofh.m18594a(od7Var)) {
+            this.f9060b.add(od7Var);
         }
-        return f9259a;
     }
 
-    /* renamed from: e */
-    public static final Object[] m4359e(Collection collection, Object[] objArr) {
-        Object[] objArr2;
-        int size = collection.size();
-        int i = 0;
-        if (size != 0) {
-            Iterator it = collection.iterator();
-            if (it.hasNext()) {
-                if (size <= objArr.length) {
-                    objArr2 = objArr;
-                } else {
-                    Object newInstance = Array.newInstance(objArr.getClass().getComponentType(), size);
-                    newInstance.getClass();
-                    objArr2 = (Object[]) newInstance;
-                }
-                while (true) {
-                    int i2 = i + 1;
-                    objArr2[i] = it.next();
-                    if (i2 >= objArr2.length) {
-                        if (!it.hasNext()) {
-                            return objArr2;
-                        }
-                        int i3 = ((i2 * 3) + 1) >>> 1;
-                        if (i3 <= i2) {
-                            i3 = 2147483645;
-                            if (i2 >= 2147483645) {
-                                throw new OutOfMemoryError();
-                            }
-                        }
-                        objArr2 = Arrays.copyOf(objArr2, i3);
-                    } else if (!it.hasNext()) {
-                        if (objArr2 != objArr) {
-                            return Arrays.copyOf(objArr2, i2);
-                        }
-                        objArr[i2] = null;
-                        return objArr;
-                    }
-                    i = i2;
-                }
-            } else if (objArr.length > 0) {
-                objArr[0] = null;
-            }
-        } else if (objArr.length > 0) {
-            objArr[0] = null;
-            return objArr;
+    @Override // p000.oh7
+    /* renamed from: h */
+    public final void mo3879h(int i, ByteBuffer byteBuffer, my0 my0Var) {
+        this.f9059a.mo3879h(i, byteBuffer, my0Var);
+    }
+
+    @Override // p000.oh7
+    /* renamed from: k */
+    public final int mo3880k(nl4 nl4Var) {
+        sf7 sf7Var = this.f9059a;
+        int mo3880k = sf7Var.mo3880k(nl4Var);
+        if (zd7.m34039m(nl4Var.f47420t)) {
+            sf7Var.mo3878g(new tf7(nl4Var.f47382G));
         }
-        return objArr;
+        return mo3880k;
     }
 }

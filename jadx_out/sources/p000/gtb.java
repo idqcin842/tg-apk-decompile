@@ -1,38 +1,31 @@
 package p000;
 
-import androidx.appcompat.widget.Toolbar;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class gtb implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class gtb extends ctb {
+    public u8c option;
+    public dxb purpose;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f24931a;
-
-    /* renamed from: b */
-    public final /* synthetic */ Toolbar f24932b;
-
-    public /* synthetic */ gtb(Toolbar toolbar, byte b) {
-        this.f24931a = b;
-        this.f24932b = toolbar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputInvoicePremiumGiftCode";
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f24931a;
-        Toolbar toolbar = this.f24932b;
-        switch (b) {
-            case 0:
-                itb itbVar = toolbar.f2703f0;
-                ky6 ky6Var = itbVar == null ? null : itbVar.f31228b;
-                if (ky6Var != null) {
-                    ky6Var.collapseActionView();
-                    break;
-                }
-                break;
-            default:
-                toolbar.m1368m();
-                break;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.purpose = dxb.m5551a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.option = (u8c) TLObject.TLdeserialize("premiumGiftCodeOption", 629052971 != readInt32 ? null : new u8c(), inputSerializedData, readInt32, z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1734841331);
+        this.purpose.serializeToStream(outputSerializedData);
+        this.option.serializeToStream(outputSerializedData);
     }
 }

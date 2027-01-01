@@ -1,10 +1,10 @@
 .class public abstract Lwh2;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
-.field public static final a:Lpk8;
+.field public static final a:Lim8;
 
 .field public static final b:Ljava/util/LinkedHashMap;
 
@@ -20,42 +20,42 @@
     .locals 4
 
     .line 1
-    new-instance v0, Lpk8;
+    new-instance v0, Lim8;
 
     .line 2
     .line 3
-    new-instance v1, Lez1;
+    new-instance v1, Ltv1;
 
     .line 4
     .line 5
-    const/16 v2, 0xe
+    const/16 v2, 0x11
 
     .line 6
     .line 7
-    invoke-direct {v1, v2}, Lez1;-><init>(B)V
+    invoke-direct {v1, v2}, Ltv1;-><init>(B)V
 
     .line 8
     .line 9
     .line 10
-    new-instance v2, Lez1;
+    new-instance v2, Ltv1;
 
     .line 11
     .line 12
-    const/16 v3, 0xf
+    const/16 v3, 0x12
 
     .line 13
     .line 14
-    invoke-direct {v2, v3}, Lez1;-><init>(B)V
+    invoke-direct {v2, v3}, Ltv1;-><init>(B)V
 
     .line 15
     .line 16
     .line 17
-    invoke-direct {v0, v1, v2}, Lpk8;-><init>(Lez1;Lez1;)V
+    invoke-direct {v0, v1, v2}, Lim8;-><init>(Ltv1;Ltv1;)V
 
     .line 18
     .line 19
     .line 20
-    sput-object v0, Lwh2;->a:Lpk8;
+    sput-object v0, Lwh2;->a:Lim8;
 
     .line 21
     .line 22
@@ -112,7 +112,7 @@
     return-void
 .end method
 
-.method public static a(Landroid/text/Spannable;IILpy5;)V
+.method public static a(Landroid/text/Spannable;IILz06;)V
     .locals 7
 
     .line 1
@@ -285,7 +285,7 @@
 
     .line 77
     .line 78
-    invoke-virtual {p3}, Lpy5;->b()[I
+    invoke-virtual {p3}, Lz06;->b()[I
 
     .line 79
     .line 80
@@ -413,7 +413,7 @@
     .line 4
     .line 5
     :cond_0
-    invoke-static {p1}, Lpk8;->b(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1}, Lim8;->b(Ljava/lang/String;)Ljava/lang/String;
 
     .line 6
     .line 7
@@ -945,7 +945,7 @@
 
     .line 99
     .line 100
-    iget-object p0, p0, Lsh2;->b:Lok8;
+    iget-object p0, p0, Lsh2;->b:Lhm8;
 
     .line 101
     .line 102
@@ -953,7 +953,7 @@
 
     .line 103
     .line 104
-    iput-object v8, p0, Lok8;->a:Lmk8;
+    iput-object v8, p0, Lhm8;->a:Lfm8;
 
     .line 105
     .line 106
@@ -963,7 +963,7 @@
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
     .line 107
-    sget-object p0, Lwh2;->a:Lpk8;
+    sget-object p0, Lwh2;->a:Lim8;
 
     .line 108
     .line 109
@@ -974,7 +974,7 @@
     move-wide v3, v0
 
     .line 112
-    new-instance v1, Llh2;
+    new-instance v1, Lmh2;
 
     .line 113
     .line 114
@@ -987,12 +987,12 @@
     move v6, p1
 
     .line 117
-    invoke-direct/range {v1 .. v7}, Llh2;-><init>(Lvh2;JLsh2;II)V
+    invoke-direct/range {v1 .. v7}, Lmh2;-><init>(Lvh2;JLsh2;II)V
 
     .line 118
     .line 119
     .line 120
-    invoke-virtual {p0, v9, p3, v1}, Lpk8;->d(Ljava/lang/String;Ljava/lang/String;Lmk8;)Lok8;
+    invoke-virtual {p0, v9, p3, v1}, Lim8;->e(Ljava/lang/String;Ljava/lang/String;Lfm8;)Lhm8;
 
     .line 121
     .line 122
@@ -1032,7 +1032,7 @@
 
     .line 138
     .line 139
-    iput-object p0, v5, Lsh2;->b:Lok8;
+    iput-object p0, v5, Lsh2;->b:Lhm8;
 
     .line 140
     .line 141
@@ -1040,7 +1040,7 @@
 
     .line 142
     :cond_5
-    iput-object v8, p0, Lok8;->a:Lmk8;
+    iput-object v8, p0, Lhm8;->a:Lfm8;
 
     .line 143
     .line 144

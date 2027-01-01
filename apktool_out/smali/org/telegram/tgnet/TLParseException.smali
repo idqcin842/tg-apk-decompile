@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLParseException;
 .super Ljava/lang/RuntimeException;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # direct methods
@@ -97,7 +97,7 @@
     .line 34
     .line 35
     .line 36
-    invoke-static {p1}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p1}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 37
     .line 38
@@ -117,7 +117,7 @@
     .locals 3
 
     .line 1
-    invoke-static {}, Lzk7;->e()Lzk7;
+    invoke-static {}, Lxm7;->e()Lxm7;
 
     .line 2
     .line 3
@@ -139,11 +139,11 @@
 
     .line 10
     .line 11
-    sget p0, Lzk7;->R5:I
+    sget p0, Lxm7;->V5:I
 
     .line 12
     .line 13
-    invoke-virtual {v0, p0, v1}, Lzk7;->k(I[Ljava/lang/Object;)V
+    invoke-virtual {v0, p0, v1}, Lxm7;->k(I[Ljava/lang/Object;)V
 
     .line 14
     .line 15

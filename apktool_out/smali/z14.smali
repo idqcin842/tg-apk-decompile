@@ -1,24 +1,24 @@
-.class public final synthetic Lz14;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public abstract Lz14;
+.super Lzu2;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
-
-# instance fields
-.field public final synthetic a:Lg24;
+# interfaces
+.implements Ljava/io/Closeable;
+.implements Ljava/lang/AutoCloseable;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lg24;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    sget-object v0, Lzu2;->b:Lyu2;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lz14;->a:Lg24;
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 4
     .line 5
     .line 6
     return-void

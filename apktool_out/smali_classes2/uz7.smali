@@ -1,89 +1,86 @@
 .class public final synthetic Luz7;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Lne;
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final synthetic a:Lv08;
 
-.field public final synthetic b:Lorg/telegram/ui/p;
+.field public final synthetic b:Ldx9;
 
-.field public final synthetic c:Lorg/telegram/tgnet/TLObject;
+.field public final synthetic c:B
+
+.field public final synthetic d:Lt08;
+
+.field public final synthetic e:Ljava/lang/String;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lorg/telegram/ui/p;Lorg/telegram/tgnet/TLObject;B)V
+.method public synthetic constructor <init>(ILt08;Lv08;Ldx9;Ljava/lang/String;)V
     .locals 0
 
     .line 1
-    iput-byte p3, p0, Luz7;->a:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Luz7;->b:Lorg/telegram/ui/p;
-
     .line 4
+    iput-object p3, p0, Luz7;->a:Lv08;
+
     .line 5
-    iput-object p2, p0, Luz7;->c:Lorg/telegram/tgnet/TLObject;
-
     .line 6
-    .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p4, p0, Luz7;->b:Ldx9;
 
+    .line 7
     .line 8
+    iput-byte p1, p0, Luz7;->c:B
+
     .line 9
     .line 10
+    iput-object p2, p0, Luz7;->d:Lt08;
+
+    .line 11
+    .line 12
+    iput-object p5, p0, Luz7;->e:Ljava/lang/String;
+
+    .line 13
+    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
+.method public final u(Lve;I)V
     .locals 2
 
     .line 1
-    iget-byte v0, p0, Luz7;->a:B
+    iget-object p1, p0, Luz7;->d:Lt08;
 
     .line 2
     .line 3
-    iget-object v1, p0, Luz7;->c:Lorg/telegram/tgnet/TLObject;
+    iget-object p2, p0, Luz7;->e:Ljava/lang/String;
 
     .line 4
     .line 5
-    iget-object p0, p0, Luz7;->b:Lorg/telegram/ui/p;
+    iget-object v0, p0, Luz7;->a:Lv08;
 
     .line 6
     .line 7
-    packed-switch v0, :pswitch_data_0
+    iget-object v1, p0, Luz7;->b:Ldx9;
 
     .line 8
     .line 9
-    .line 10
-    invoke-virtual {p0, v1}, Lorg/telegram/ui/p;->s0(Lorg/telegram/tgnet/TLObject;)V
+    iget-byte p0, p0, Luz7;->c:B
 
+    .line 10
     .line 11
+    invoke-virtual {v0, v1, p0, p1, p2}, Lv08;->x1(Ldx9;ILt08;Ljava/lang/String;)V
+
     .line 12
     .line 13
-    return-void
-
     .line 14
-    :pswitch_0
-    invoke-virtual {p0, v1}, Lorg/telegram/ui/p;->q0(Lorg/telegram/tgnet/TLObject;)V
-
-    .line 15
-    .line 16
-    .line 17
     return-void
-
-    .line 18
-    nop
-
-    .line 19
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

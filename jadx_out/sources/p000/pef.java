@@ -1,60 +1,55 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class pef extends nff {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class pef {
 
-    /* renamed from: h */
-    public final transient int f56936h;
+    /* renamed from: a */
+    public float f58854a;
 
-    /* renamed from: n */
-    public final transient int f56937n;
+    /* renamed from: b */
+    public float f58855b;
 
-    /* renamed from: r */
-    public final /* synthetic */ nff f56938r;
+    /* renamed from: c */
+    public float f58856c;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public pef(nff nffVar, int i, int i2) {
-        super((byte) 3);
-        this.f56938r = nffVar;
-        this.f56936h = i;
-        this.f56937n = i2;
+    /* renamed from: d */
+    public float f58857d;
+
+    /* renamed from: e */
+    public float f58858e;
+
+    public pef(float f, float f2, float f3) {
+        this.f58855b = f;
+        this.f58854a = f;
+        this.f58857d = f2;
+        this.f58858e = f3;
     }
 
-    @Override // java.util.List
-    public final Object get(int i) {
-        b2f.m2194a(i, this.f56937n);
-        return this.f56938r.get(i + this.f56936h);
+    /* renamed from: a */
+    public final void m22640a(float f) {
+        this.f58855b = f;
+        this.f58854a = f;
+        this.f58856c = 0.0f;
     }
 
-    @Override // p000.fad
-    /* renamed from: i */
-    public final int mo3763i() {
-        return this.f56938r.mo3764j() + this.f56936h + this.f56937n;
-    }
-
-    @Override // p000.fad
-    /* renamed from: j */
-    public final int mo3764j() {
-        return this.f56938r.mo3764j() + this.f56936h;
-    }
-
-    @Override // p000.fad
-    /* renamed from: k */
-    public final Object[] mo3765k() {
-        return this.f56938r.mo3765k();
-    }
-
-    @Override // p000.nff, java.util.List
-    /* renamed from: l */
-    public final nff subList(int i, int i2) {
-        b2f.m2195b(i, i2, this.f56937n);
-        int i3 = this.f56936h;
-        return this.f56938r.subList(i + i3, i2 + i3);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
-    public final int size() {
-        return this.f56937n;
+    /* renamed from: b */
+    public final boolean m22641b(float f) {
+        float sqrt = this.f58858e * 2.0f * ((float) Math.sqrt(this.f58857d));
+        while (f > 0.0f) {
+            float min = Math.min(f, 0.0020833334f);
+            float f2 = this.f58856c;
+            float f3 = -this.f58857d;
+            float f4 = this.f58854a;
+            float f5 = ((((f4 - this.f58855b) * f3) - (sqrt * f2)) * min) + f2;
+            this.f58856c = f5;
+            this.f58854a = (f5 * min) + f4;
+            f -= min;
+        }
+        boolean z = Math.abs(this.f58854a - this.f58855b) > 0.002f || Math.abs(this.f58856c) > 0.02f;
+        if (!z) {
+            m22640a(this.f58855b);
+        }
+        return z;
     }
 }

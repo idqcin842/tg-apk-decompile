@@ -1,26 +1,27 @@
 package p000;
 
-import android.os.Bundle;
+import java.util.AbstractCollection;
+import java.util.Iterator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class ot5 extends a31 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ot5 extends jk4 {
 
-    /* renamed from: f */
-    public final /* synthetic */ gf3 f55239f;
+    /* renamed from: a */
+    public final /* synthetic */ AbstractCollection f57098a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ot5(Bundle bundle, gf3 gf3Var) {
-        super(bundle);
-        this.f55239f = gf3Var;
+    /* renamed from: b */
+    public final /* synthetic */ bj8 f57099b;
+
+    public ot5(AbstractCollection abstractCollection, bj8 bj8Var) {
+        this.f57098a = abstractCollection;
+        this.f57099b = bj8Var;
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final void onTransitionAnimationEnd(boolean z, boolean z2) {
-        super.onTransitionAnimationEnd(z, z2);
-        if (!z || z2) {
-            return;
-        }
-        this.f55239f.removeSelfFromStack();
+    @Override // java.lang.Iterable
+    public final Iterator iterator() {
+        Iterator it = this.f57098a.iterator();
+        it.getClass();
+        return new pt5(it, this.f57099b);
     }
 }

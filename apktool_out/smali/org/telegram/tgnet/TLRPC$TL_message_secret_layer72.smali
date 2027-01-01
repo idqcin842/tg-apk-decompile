@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_message_secret_layer72;
 .super Lorg/telegram/tgnet/TLRPC$TL_message;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -147,16 +147,16 @@
 
     .line 54
     .line 55
-    new-instance v0, Lorg/telegram/tgnet/TLRPC$TL_peerUser;
+    new-instance v0, Ll7c;
 
     .line 56
     .line 57
-    invoke-direct {v0}, Lorg/telegram/tgnet/TLRPC$TL_peerUser;-><init>()V
+    invoke-direct {v0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 58
     .line 59
     .line 60
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lu6c;
 
     .line 61
     .line 62
@@ -171,7 +171,7 @@
     int-to-long v1, v1
 
     .line 67
-    iput-wide v1, v0, Lorg/telegram/tgnet/TLRPC$Peer;->user_id:J
+    iput-wide v1, v0, Lu6c;->user_id:J
 
     .line 68
     .line 69
@@ -183,7 +183,7 @@
     move-result v0
 
     .line 73
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$Peer;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$Peer;
+    invoke-static {p1, v0, p2}, Lu6c;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lu6c;
 
     .line 74
     .line 75
@@ -191,7 +191,7 @@
     move-result-object v0
 
     .line 77
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lu6c;
 
     .line 78
     .line 79
@@ -272,122 +272,123 @@
     .line 116
     .line 117
     :cond_0
-    new-instance v0, Lnw6;
+    new-instance v0, Lax6;
 
     .line 118
     .line 119
-    const/4 v1, 0x6
+    const/16 v1, 0xb
 
     .line 120
-    invoke-direct {v0, v1}, Lnw6;-><init>(B)V
-
     .line 121
+    invoke-direct {v0, v1}, Lax6;-><init>(B)V
+
     .line 122
     .line 123
+    .line 124
     invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
 
-    .line 124
     .line 125
     .line 126
-    move-result-object v0
-
     .line 127
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->entities:Ljava/util/ArrayList;
+    move-result-object v0
 
     .line 128
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->entities:Ljava/util/ArrayList;
+
     .line 129
+    .line 130
     iget v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->flags:I
 
-    .line 130
     .line 131
+    .line 132
     const/16 v1, 0x800
 
-    .line 132
     .line 133
+    .line 134
     invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
-    .line 134
     .line 135
     .line 136
+    .line 137
     move-result v0
 
-    .line 137
+    .line 138
     if-eqz v0, :cond_1
 
-    .line 138
     .line 139
+    .line 140
     invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
 
-    .line 140
     .line 141
     .line 142
+    .line 143
     move-result-object v0
 
-    .line 143
+    .line 144
     iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->via_bot_name:Ljava/lang/String;
 
-    .line 144
     .line 145
+    .line 146
     :cond_1
     iget v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->flags:I
 
-    .line 146
     .line 147
+    .line 148
     const/16 v1, 0x8
 
-    .line 148
     .line 149
+    .line 150
     invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
-    .line 150
     .line 151
     .line 152
+    .line 153
     move-result v0
 
-    .line 153
+    .line 154
     if-eqz v0, :cond_2
 
-    .line 154
     .line 155
+    .line 156
     new-instance v0, Lorg/telegram/tgnet/TLRPC$TL_messageReplyHeader;
 
-    .line 156
     .line 157
+    .line 158
     invoke-direct {v0}, Lorg/telegram/tgnet/TLRPC$TL_messageReplyHeader;-><init>()V
 
-    .line 158
     .line 159
     .line 160
+    .line 161
     iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->reply_to:Lorg/telegram/tgnet/TLRPC$MessageReplyHeader;
 
-    .line 161
     .line 162
+    .line 163
     invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
 
-    .line 163
     .line 164
     .line 165
+    .line 166
     move-result-wide p1
 
-    .line 166
+    .line 167
     iput-wide p1, v0, Lorg/telegram/tgnet/TLRPC$MessageReplyHeader;->reply_to_random_id:J
 
-    .line 167
     .line 168
+    .line 169
     :cond_2
     iget-object p1, p0, Lorg/telegram/tgnet/TLRPC$Message;->entities:Ljava/util/ArrayList;
 
-    .line 169
     .line 170
+    .line 171
     iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$Message;->message:Ljava/lang/String;
 
-    .line 171
     .line 172
-    invoke-static {p0, p1}, Lepb;->i(Ljava/lang/String;Ljava/util/ArrayList;)V
-
     .line 173
+    invoke-static {p0, p1}, Lyce;->i(Ljava/lang/String;Ljava/util/ArrayList;)V
+
     .line 174
     .line 175
+    .line 176
     return-void
 .end method
 
@@ -510,11 +511,11 @@
     .line 58
     .line 59
     .line 60
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lu6c;
 
     .line 61
     .line 62
-    iget-wide v0, v0, Lorg/telegram/tgnet/TLRPC$Peer;->user_id:J
+    iget-wide v0, v0, Lu6c;->user_id:J
 
     .line 63
     .line 64
@@ -526,7 +527,7 @@
     .line 66
     .line 67
     .line 68
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lu6c;
 
     .line 69
     .line 70

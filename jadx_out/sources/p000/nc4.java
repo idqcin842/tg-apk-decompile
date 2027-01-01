@@ -1,33 +1,42 @@
 package p000;
 
-import android.content.Context;
+import android.graphics.Canvas;
+import android.view.View;
+import android.widget.FrameLayout;
+import android.widget.ImageView;
+import android.widget.TextView;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class nc4 extends fg4 {
+public final class nc4 extends FrameLayout {
 
-    /* renamed from: V */
-    public final /* synthetic */ byte f45163V;
+    /* renamed from: a */
+    public ImageView f46587a;
 
-    /* renamed from: W */
-    public final /* synthetic */ Object f45164W;
+    /* renamed from: b */
+    public TextView f46588b;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ nc4(byte b, Context context, Object obj) {
-        super(context, null);
-        this.f45163V = b;
-        this.f45164W = obj;
+    /* renamed from: c */
+    public int f46589c;
+
+    /* renamed from: d */
+    public boolean f46590d;
+
+    /* renamed from: e */
+    public Boolean f46591e;
+
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        TextView textView = this.f46588b;
+        super.onDraw(canvas);
+        if (this.f46590d) {
+            canvas.drawRect(textView.getLeft(), getMeasuredHeight() - 1, textView.getRight(), getMeasuredHeight(), w7e.f81699h0);
+        }
     }
 
-    @Override // p000.fg4
-    public final int getColumnsCount() {
-        byte b = this.f45163V;
-        Object obj = this.f45164W;
-        switch (b) {
-            case 0:
-                return ((ad4) obj).f1534s;
-            default:
-                return ((yc4) obj).f86696d.f1534s;
-        }
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(48.0f), TLObject.FLAG_30));
     }
 }

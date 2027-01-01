@@ -1,22 +1,45 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ure implements lo7 {
+import android.text.TextPaint;
 
-    /* renamed from: a */
-    public static final ure f74181a = new ure();
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ure extends xre {
 
-    static {
-        eqb.m6874x(eqb.m6866p(cjd.class, new ygd(1)));
+    /* renamed from: h */
+    public static boolean f76398h = true;
+
+    /* renamed from: e */
+    public final int f76399e;
+
+    /* renamed from: f */
+    public final o6e f76400f;
+
+    public ure(String str, int i, o6e o6eVar) {
+        super(str, (o6e) null);
+        this.f76399e = i;
+        this.f76400f = o6eVar;
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    @Override // p000.xre, android.text.style.ClickableSpan, android.text.style.CharacterStyle
+    public final void updateDrawState(TextPaint textPaint) {
+        super.updateDrawState(textPaint);
+        int i = this.f76399e;
+        if (i == 2) {
+            textPaint.setColor(-1);
+        } else {
+            boolean z = f76398h;
+            if (i == 1) {
+                textPaint.setColor(w7e.m30898v0(null, z ? w7e.f81359Sc : w7e.f81313Qc, false));
+            } else {
+                textPaint.setColor(w7e.m30898v0(null, z ? w7e.f81336Rc : w7e.f81290Pc, false));
+            }
         }
-        throw null;
+        o6e o6eVar = this.f76400f;
+        if (o6eVar != null) {
+            o6eVar.m18343a(textPaint);
+        } else {
+            textPaint.setUnderlineText(false);
+        }
     }
 }

@@ -1,47 +1,58 @@
 package p000;
 
-import org.telegram.p006ui.Components.RadialProgressView;
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+import android.view.SurfaceView;
+import android.view.View;
+import android.widget.ImageView;
 import org.telegram.p006ui.PhotoViewer;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class hb8 implements Runnable {
+public final class hb8 extends AnimatorListenerAdapter {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f26479a;
+    public final /* synthetic */ byte f26414a;
 
     /* renamed from: b */
-    public final /* synthetic */ jb8 f26480b;
+    public final /* synthetic */ View f26415b;
 
-    public /* synthetic */ hb8(jb8 jb8Var, byte b) {
-        this.f26479a = b;
-        this.f26480b = jb8Var;
+    /* renamed from: c */
+    public final /* synthetic */ PhotoViewer f26416c;
+
+    public /* synthetic */ hb8(PhotoViewer photoViewer, View view, byte b) {
+        this.f26414a = b;
+        this.f26416c = photoViewer;
+        this.f26415b = view;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f26479a;
-        jb8 jb8Var = this.f26480b;
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        byte b = this.f26414a;
+        View view = this.f26415b;
+        PhotoViewer photoViewer = this.f26416c;
         switch (b) {
             case 0:
-                ha8 ha8Var = jb8Var.f33650a;
-                RadialProgressView radialProgressView = ha8Var.f36449n;
-                C0009a8 c0009a8 = ha8Var.f36450r;
-                radialProgressView.setVisibility(4);
-                if (ha8Var.f36435G) {
-                    ha8Var.f36435G = false;
-                    ha8Var.setPlaybackSpeed(ha8Var.f36434F);
-                }
-                c0009a8.setEnabled(true);
-                c0009a8.setAlpha(1.0f);
-                PhotoViewer photoViewer = ha8Var.f36443b;
-                if (photoViewer != null) {
-                    photoViewer.m19803s();
-                    break;
-                }
+                photoViewer.f54718E3 = false;
+                photoViewer.f55050l4.run();
+                AbstractC0361gm.m8914i3(new d98(this, view, (byte) 6), 100L);
                 break;
             default:
-                jb8Var.f33650a.f36448h.setVisibility(4);
+                photoViewer.f54718E3 = false;
+                view.setOutlineProvider(null);
+                ImageView imageView = photoViewer.f54682A3;
+                if (imageView != null) {
+                    imageView.setOutlineProvider(null);
+                }
+                kc8 kc8Var = photoViewer.f54755I2;
+                if (kc8Var != null) {
+                    kc8Var.setOutlineProvider(null);
+                }
+                SurfaceView surfaceView = photoViewer.f54735G2;
+                if (surfaceView != null) {
+                    surfaceView.setVisibility(0);
+                    break;
+                }
                 break;
         }
     }

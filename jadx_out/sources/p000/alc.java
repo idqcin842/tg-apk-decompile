@@ -1,50 +1,27 @@
 package p000;
 
-import android.view.View;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class alc implements ao3 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class alc extends rhc {
+    public TLRPC.Message message;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f2313a;
-
-    /* renamed from: b */
-    public final /* synthetic */ hlc f2314b;
-
-    public /* synthetic */ alc(hlc hlcVar, byte b) {
-        this.f2313a = b;
-        this.f2314b = hlcVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateNewScheduledMessage";
     }
 
-    @Override // p000.ao3
-    /* renamed from: a */
-    public final void mo1177a(dma dmaVar, float f, float f2) {
-        byte b = this.f2313a;
-        hlc hlcVar = this.f2314b;
-        switch (b) {
-            case 0:
-                hlcVar.f27446C = f;
-                hlcVar.f27470a.invalidate();
-                break;
-            case 1:
-                hlcVar.f27475c0 = f;
-                ai1 ai1Var = hlcVar.f27470a;
-                ai1Var.invalidate();
-                if (ai1Var.getParent() instanceof View) {
-                    ((View) ai1Var.getParent()).invalidate();
-                    break;
-                }
-                break;
-            default:
-                hlcVar.f27471a0 = f;
-                ai1 ai1Var2 = hlcVar.f27470a;
-                ai1Var2.invalidate();
-                if (ai1Var2.getParent() instanceof View) {
-                    ((View) ai1Var2.getParent()).invalidate();
-                    break;
-                }
-                break;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.message = TLRPC.Message.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(967122427);
+        this.message.serializeToStream(outputSerializedData);
     }
 }

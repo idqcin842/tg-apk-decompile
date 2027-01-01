@@ -1,36 +1,40 @@
 package p000;
 
-import android.view.View;
+import org.telegram.tgnet.RequestDelegate;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class dd6 implements View.OnClickListener {
+public final /* synthetic */ class dd6 implements RequestDelegate {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f12375a = 0;
+    public final /* synthetic */ byte f11846a;
 
     /* renamed from: b */
-    public final /* synthetic */ gd6 f12376b;
+    public final /* synthetic */ md6 f11847b;
 
-    public /* synthetic */ dd6(gd6 gd6Var) {
-        this.f12376b = gd6Var;
+    /* renamed from: c */
+    public final /* synthetic */ String f11848c;
+
+    public /* synthetic */ dd6(md6 md6Var, String str, byte b) {
+        this.f11846a = b;
+        this.f11847b = md6Var;
+        this.f11848c = str;
     }
 
-    @Override // android.view.View.OnClickListener
-    public final void onClick(View view) {
-        byte b = this.f12375a;
-        gd6 gd6Var = this.f12376b;
+    @Override // org.telegram.tgnet.RequestDelegate
+    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
+        byte b = this.f11846a;
+        String str = this.f11848c;
+        md6 md6Var = this.f11847b;
         switch (b) {
             case 0:
-                gd6Var.m8907a();
+                AbstractC0361gm.m8909h3(new fd6(md6Var, tL_error, str, tLObject));
                 break;
             default:
-                gd6Var.m8907a();
+                AbstractC0361gm.m8909h3(new fd6(md6Var, tL_error, tLObject, str));
                 break;
         }
-    }
-
-    public /* synthetic */ dd6(gd6 gd6Var, wg4 wg4Var) {
-        this.f12376b = gd6Var;
     }
 }

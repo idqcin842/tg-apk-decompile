@@ -5,28 +5,28 @@ import java.util.NoSuchElementException;
 import java.util.function.Consumer;
 import p003j$.util.function.Consumer$CC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.f1 */
 /* loaded from: classes4.dex */
 public final class C0604f1 implements Iterator, Consumer {
 
     /* renamed from: a */
-    public boolean f32171a = false;
+    public boolean f32193a = false;
 
     /* renamed from: b */
-    public Object f32172b;
+    public Object f32194b;
 
     /* renamed from: c */
-    public final /* synthetic */ Spliterator f32173c;
+    public final /* synthetic */ Spliterator f32195c;
 
     public C0604f1(Spliterator spliterator) {
-        this.f32173c = spliterator;
+        this.f32195c = spliterator;
     }
 
     @Override // java.util.function.Consumer
     public final void accept(Object obj) {
-        this.f32171a = true;
-        this.f32172b = obj;
+        this.f32193a = true;
+        this.f32194b = obj;
     }
 
     public final /* synthetic */ Consumer andThen(Consumer consumer) {
@@ -35,18 +35,18 @@ public final class C0604f1 implements Iterator, Consumer {
 
     @Override // java.util.Iterator
     public final boolean hasNext() {
-        if (!this.f32171a) {
-            this.f32173c.tryAdvance(this);
+        if (!this.f32193a) {
+            this.f32195c.tryAdvance(this);
         }
-        return this.f32171a;
+        return this.f32193a;
     }
 
     @Override // java.util.Iterator
     public final Object next() {
-        if (!this.f32171a && !hasNext()) {
+        if (!this.f32193a && !hasNext()) {
             throw new NoSuchElementException();
         }
-        this.f32171a = false;
-        return this.f32172b;
+        this.f32193a = false;
+        return this.f32194b;
     }
 }

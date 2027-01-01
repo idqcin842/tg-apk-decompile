@@ -1,36 +1,40 @@
 package p000;
 
-import android.view.ViewGroup;
+import java.util.concurrent.Executor;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class ql3 implements Runnable {
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ql3 implements Executor {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f60153a;
+    public static final ql3 f63325a;
 
     /* renamed from: b */
-    public final /* synthetic */ rl3 f60154b;
+    public static final /* synthetic */ ql3[] f63326b;
 
-    public /* synthetic */ ql3(rl3 rl3Var, byte b) {
-        this.f60153a = b;
-        this.f60154b = rl3Var;
+    static {
+        ql3 ql3Var = new ql3("INSTANCE", 0);
+        f63325a = ql3Var;
+        f63326b = new ql3[]{ql3Var};
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f60153a;
-        rl3 rl3Var = this.f60154b;
-        switch (b) {
-            case 0:
-                if (rl3Var.getParent() instanceof ViewGroup) {
-                    ((ViewGroup) rl3Var.getParent()).removeView(rl3Var);
-                    break;
-                }
-                break;
-            default:
-                rl3Var.m23640a();
-                break;
-        }
+    public static ql3 valueOf(String str) {
+        return (ql3) Enum.valueOf(ql3.class, str);
+    }
+
+    public static ql3[] values() {
+        return (ql3[]) f63326b.clone();
+    }
+
+    @Override // java.util.concurrent.Executor
+    public final void execute(Runnable runnable) {
+        runnable.run();
+    }
+
+    @Override // java.lang.Enum
+    public final String toString() {
+        return "MoreExecutors.directExecutor()";
     }
 }

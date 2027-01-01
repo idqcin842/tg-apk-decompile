@@ -1,36 +1,28 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public enum qsb extends vsb {
-    public qsb() {
-        super("CdataSection", 66);
+public final class qsb extends gsb {
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputFileBig";
     }
 
-    @Override // p000.vsb
-    /* renamed from: c */
-    public final void mo1735c(fqb fqbVar, fh1 fh1Var) {
-        String m7536c;
-        StringBuilder sb = fqbVar.f19379h;
-        String[] strArr = fh1Var.f18569h;
-        char[] cArr = fh1Var.f18562a;
-        int m7551p = fh1Var.m7551p("]]>");
-        if (m7551p != -1) {
-            m7536c = fh1.m7536c(cArr, strArr, fh1Var.f18566e, m7551p);
-            fh1Var.f18566e += m7551p;
-        } else {
-            fh1Var.m7538b();
-            int i = fh1Var.f18566e;
-            m7536c = fh1.m7536c(cArr, strArr, i, fh1Var.f18564c - i);
-            fh1Var.f18566e = fh1Var.f18564c;
-        }
-        sb.append(m7536c);
-        if (fh1Var.m7546k("]]>") || fh1Var.m7545j()) {
-            String sb2 = sb.toString();
-            spb spbVar = new spb(5, (byte) 2);
-            spbVar.f71117e = sb2;
-            fqbVar.m7773g(spbVar);
-            fqbVar.f19374c = vsb.f77719a;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.f23838id = inputSerializedData.readInt64(z);
+        this.parts = inputSerializedData.readInt32(z);
+        this.name = inputSerializedData.readString(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-95482955);
+        outputSerializedData.writeInt64(this.f23838id);
+        outputSerializedData.writeInt32(this.parts);
+        outputSerializedData.writeString(this.name);
     }
 }

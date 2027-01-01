@@ -1,32 +1,92 @@
 package p000;
 
-import android.graphics.Typeface;
-import java.lang.reflect.Array;
-import java.lang.reflect.InvocationTargetException;
-import java.lang.reflect.Method;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class a4c extends z3c {
-    @Override // p000.z3c
-    /* renamed from: i */
-    public final Typeface mo387i(Object obj) {
-        try {
-            Object newInstance = Array.newInstance((Class<?>) this.f88999f, 1);
-            Array.set(newInstance, 0, obj);
-            return (Typeface) this.f89005l.invoke(null, newInstance, "sans-serif", -1, -1);
-        } catch (IllegalAccessException | InvocationTargetException e) {
-            xub.m31024m(e);
-            return null;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public class a4c extends z3c {
+    public static final int constructor = 1313731771;
+
+    @Override // org.telegram.tgnet.TLObject
+    public String getName() {
+        return "messageFwdHeader";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.imported = TLObject.hasFlag(readInt32, 128);
+        this.saved_out = TLObject.hasFlag(this.flags, 2048);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.from_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 32)) {
+            this.from_name = inputSerializedData.readString(z);
+        }
+        this.date = inputSerializedData.readInt32(z);
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.channel_post = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.post_author = inputSerializedData.readString(z);
+        }
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.saved_from_peer = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.saved_from_msg_id = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 256)) {
+            this.saved_from_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 512)) {
+            this.saved_from_name = inputSerializedData.readString(z);
+        }
+        if (TLObject.hasFlag(this.flags, 1024)) {
+            this.saved_date = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 64)) {
+            this.psa_type = inputSerializedData.readString(z);
         }
     }
 
-    @Override // p000.z3c
-    /* renamed from: l */
-    public final Method mo388l(Class cls) {
-        Class cls2 = Integer.TYPE;
-        Method declaredMethod = Typeface.class.getDeclaredMethod("createFromFamiliesWithDefault", Array.newInstance((Class<?>) cls, 1).getClass(), String.class, cls2, cls2);
-        declaredMethod.setAccessible(true);
-        return declaredMethod;
+    @Override // org.telegram.tgnet.TLObject
+    public void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(constructor);
+        int flag = TLObject.setFlag(this.flags, 128, this.imported);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2048, this.saved_out);
+        this.flags = flag2;
+        outputSerializedData.writeInt32(flag2);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.from_id.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 32)) {
+            outputSerializedData.writeString(this.from_name);
+        }
+        outputSerializedData.writeInt32(this.date);
+        if (TLObject.hasFlag(this.flags, 4)) {
+            outputSerializedData.writeInt32(this.channel_post);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            outputSerializedData.writeString(this.post_author);
+        }
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.saved_from_peer.serializeToStream(outputSerializedData);
+            outputSerializedData.writeInt32(this.saved_from_msg_id);
+        }
+        if (TLObject.hasFlag(this.flags, 256)) {
+            this.saved_from_id.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 512)) {
+            outputSerializedData.writeString(this.saved_from_name);
+        }
+        if (TLObject.hasFlag(this.flags, 1024)) {
+            outputSerializedData.writeInt32(this.saved_date);
+        }
+        if (TLObject.hasFlag(this.flags, 64)) {
+            outputSerializedData.writeString(this.psa_type);
+        }
     }
 }

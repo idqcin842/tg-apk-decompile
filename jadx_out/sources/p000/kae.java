@@ -1,48 +1,48 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class kae extends zef {
-    private static final kae zzb;
-    private int zzd;
-    private int zze;
-    private int zzf;
-    private int zzg;
-    private int zzh;
-    private int zzi;
-    private int zzj;
-    private int zzk;
-    private int zzl;
-    private int zzm;
-    private int zzn;
-    private int zzo;
-    private boolean zzp;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.view.View;
+import org.telegram.tgnet.TLObject;
 
-    static {
-        kae kaeVar = new kae();
-        zzb = kaeVar;
-        zef.m32316e(kae.class, kaeVar);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class kae extends View {
+
+    /* renamed from: a */
+    public final /* synthetic */ byte f36939a;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ kae(Context context, byte b) {
+        super(context);
+        this.f36939a = b;
     }
 
-    @Override // p000.zef
-    /* renamed from: h */
-    public final Object mo451h(int i, zef zefVar) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        switch (this.f36939a) {
+            case 1:
+                canvas.drawLine(x96.f85302a0 ? 0.0f : AbstractC0361gm.m8796M(20.0f), getMeasuredHeight() - 1, getMeasuredWidth() - (x96.f85302a0 ? AbstractC0361gm.m8796M(20.0f) : 0), getMeasuredHeight() - 1, w7e.f81699h0);
+                break;
+            default:
+                super.onDraw(canvas);
+                break;
         }
-        if (i2 == 2) {
-            return new vgf(zzb, "\u0001\f\u0000\u0001\u0001\f\f\u0000\u0000\u0000\u0001င\u0000\u0002င\u0001\u0003᠌\u0002\u0004᠌\u0003\u0005᠌\u0004\u0006᠌\u0005\u0007᠌\u0006\b᠌\u0007\tင\b\nင\t\u000bင\n\fဇ\u000b", new Object[]{"zzd", "zze", "zzf", "zzg", xc7.f83434f, "zzh", o6e.f48020f, "zzi", ah2.f1865f, "zzj", sze.f68852f, "zzk", r2f.f62038f, "zzl", gff.f22666f, "zzm", "zzn", "zzo", "zzp"});
+    }
+
+    @Override // android.view.View
+    public final void onMeasure(int i, int i2) {
+        switch (this.f36939a) {
+            case 0:
+                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(4.0f), TLObject.FLAG_30));
+                break;
+            case 1:
+            default:
+                super.onMeasure(i, i2);
+                break;
+            case 2:
+                super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec((int) (AbstractC0361gm.f23080q.y * 0.4f), TLObject.FLAG_30));
+                break;
         }
-        if (i2 == 3) {
-            return new kae();
-        }
-        if (i2 == 4) {
-            return new i9e(zzb);
-        }
-        if (i2 != 5) {
-            return null;
-        }
-        return zzb;
     }
 }

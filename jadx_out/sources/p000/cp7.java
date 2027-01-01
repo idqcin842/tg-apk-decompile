@@ -1,32 +1,21 @@
 package p000;
 
-import android.window.OnBackInvokedCallback;
-import android.window.OnBackInvokedDispatcher;
+import org.telegram.p006ui.NotificationsCustomSettingsActivity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class cp7 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class cp7 extends g83 {
 
-    /* renamed from: a */
-    public static final cp7 f9887a = new cp7();
+    /* renamed from: F */
+    public final /* synthetic */ NotificationsCustomSettingsActivity f9558F;
 
-    /* renamed from: a */
-    public final OnBackInvokedCallback m4522a(dn4 dn4Var) {
-        dn4Var.getClass();
-        return new C0327fp(dn4Var, (byte) 1);
+    public cp7(NotificationsCustomSettingsActivity notificationsCustomSettingsActivity) {
+        this.f9558F = notificationsCustomSettingsActivity;
     }
 
-    /* renamed from: b */
-    public final void m4523b(Object obj, int i, Object obj2) {
-        obj.getClass();
-        obj2.getClass();
-        ((OnBackInvokedDispatcher) obj).registerOnBackInvokedCallback(i, (OnBackInvokedCallback) obj2);
-    }
-
-    /* renamed from: c */
-    public final void m4524c(Object obj, Object obj2) {
-        obj.getClass();
-        obj2.getClass();
-        ((OnBackInvokedDispatcher) obj).unregisterOnBackInvokedCallback((OnBackInvokedCallback) obj2);
+    @Override // p000.g83
+    /* renamed from: P */
+    public final void mo1542P(o69 o69Var) {
+        this.f9558F.f54589a.invalidate();
     }
 }

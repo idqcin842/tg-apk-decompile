@@ -1,151 +1,142 @@
-.class public final enum Ljxb;
-.super Ljava/lang/Enum;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Ljxb;
+.super Ldxb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# static fields
-.field public static final enum a:Ljxb;
+# instance fields
+.field public amount:J
 
-.field public static final enum b:Ljxb;
+.field public currency:Ljava/lang/String;
 
-.field public static final enum c:Ljxb;
+.field public stars:J
 
-.field public static final synthetic d:[Ljxb;
+.field public user_id:Lsxb;
 
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 7
+# virtual methods
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    new-instance v0, Ljxb;
+    const-string p0, "inputStorePaymentStarsGift"
 
     .line 2
     .line 3
-    const-string v1, "TOP"
-
-    .line 4
-    .line 5
-    const/4 v2, 0x0
-
-    .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 7
-    .line 8
-    .line 9
-    sput-object v0, Ljxb;->a:Ljxb;
-
-    .line 10
-    .line 11
-    new-instance v1, Ljxb;
-
-    .line 12
-    .line 13
-    const-string v3, "LEFT"
-
-    .line 14
-    .line 15
-    const/4 v4, 0x1
-
-    .line 16
-    invoke-direct {v1, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 17
-    .line 18
-    .line 19
-    sput-object v1, Ljxb;->b:Ljxb;
-
-    .line 20
-    .line 21
-    new-instance v3, Ljxb;
-
-    .line 22
-    .line 23
-    const-string v5, "BOTTOM"
-
-    .line 24
-    .line 25
-    const/4 v6, 0x2
-
-    .line 26
-    invoke-direct {v3, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 27
-    .line 28
-    .line 29
-    sput-object v3, Ljxb;->c:Ljxb;
-
-    .line 30
-    .line 31
-    const/4 v5, 0x3
-
-    .line 32
-    new-array v5, v5, [Ljxb;
-
-    .line 33
-    .line 34
-    aput-object v0, v5, v2
-
-    .line 35
-    .line 36
-    aput-object v1, v5, v4
-
-    .line 37
-    .line 38
-    aput-object v3, v5, v6
-
-    .line 39
-    .line 40
-    sput-object v5, Ljxb;->d:[Ljxb;
-
-    .line 41
-    .line 42
-    return-void
-.end method
-
-.method public static valueOf(Ljava/lang/String;)Ljxb;
-    .locals 1
-
-    .line 1
-    const-class v0, Ljxb;
-
-    .line 2
-    .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    check-cast p0, Ljxb;
-
-    .line 8
-    .line 9
     return-object p0
 .end method
 
-.method public static values()[Ljxb;
-    .locals 1
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 2
 
     .line 1
-    sget-object v0, Ljxb;->d:[Ljxb;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 2
     .line 3
-    invoke-virtual {v0}, [Ljxb;->clone()Ljava/lang/Object;
-
     .line 4
+    move-result v0
+
     .line 5
+    invoke-static {p1, v0, p2}, Lsxb;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lsxb;
+
     .line 6
+    .line 7
+    .line 8
     move-result-object v0
 
+    .line 9
+    iput-object v0, p0, Ljxb;->user_id:Lsxb;
+
+    .line 10
+    .line 11
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-wide v0
+
+    .line 15
+    iput-wide v0, p0, Ljxb;->stars:J
+
+    .line 16
+    .line 17
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object v0
+
+    .line 21
+    iput-object v0, p0, Ljxb;->currency:Ljava/lang/String;
+
+    .line 22
+    .line 23
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-wide p1
+
+    .line 27
+    iput-wide p1, p0, Ljxb;->amount:J
+
+    .line 28
+    .line 29
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 2
+
+    .line 1
+    const v0, 0x1d741ef7
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
     .line 7
-    check-cast v0, [Ljxb;
+    iget-object v0, p0, Ljxb;->user_id:Lsxb;
 
     .line 8
     .line 9
-    return-object v0
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 10
+    .line 11
+    .line 12
+    iget-wide v0, p0, Ljxb;->stars:J
+
+    .line 13
+    .line 14
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
+
+    .line 15
+    .line 16
+    .line 17
+    iget-object v0, p0, Ljxb;->currency:Ljava/lang/String;
+
+    .line 18
+    .line 19
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
+
+    .line 20
+    .line 21
+    .line 22
+    iget-wide v0, p0, Ljxb;->amount:J
+
+    .line 23
+    .line 24
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
+
+    .line 25
+    .line 26
+    .line 27
+    return-void
 .end method

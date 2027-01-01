@@ -1,180 +1,121 @@
 package p000;
 
-import android.text.Editable;
-import android.text.TextWatcher;
-import org.telegram.p006ui.C1299p;
-import org.telegram.p006ui.Components.EditTextBoldCursor;
+import android.os.SystemClock;
+import org.telegram.messenger.Utilities;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.ActionBar.ActionBarLayout;
+import org.telegram.tgnet.ConnectionsManager;
+import org.telegram.tgnet.RequestDelegate;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class m08 implements TextWatcher {
+public final class m08 implements RequestDelegate {
 
     /* renamed from: a */
-    public final String[] f40877a = {"34", "37"};
+    public final /* synthetic */ boolean f42153a;
 
     /* renamed from: b */
-    public final String[] f40878b = {"300", "301", "302", "303", "304", "305", "309", "36", "38", "39"};
+    public final /* synthetic */ byte[] f42154b;
 
     /* renamed from: c */
-    public final String[] f40879c = {"2221", "2222", "2223", "2224", "2225", "2226", "2227", "2228", "2229", "2200", "2201", "2202", "2203", "2204", "8600", "9860", "223", "224", "225", "226", "227", "228", "229", "23", "24", "25", "26", "270", "271", "2720", "50", "51", "52", "53", "54", "55", "4", "60", "62", "64", "65", "35"};
+    public final /* synthetic */ r9d f42155c;
 
     /* renamed from: d */
-    public int f40880d = -1;
+    public final /* synthetic */ String f42156d;
 
     /* renamed from: e */
-    public int f40881e;
+    public final /* synthetic */ v08 f42157e;
 
-    /* renamed from: f */
-    public final /* synthetic */ C1299p f40882f;
-
-    public m08(C1299p c1299p) {
-        this.f40882f = c1299p;
+    public m08(v08 v08Var, boolean z, byte[] bArr, r9d r9dVar, String str) {
+        this.f42157e = v08Var;
+        this.f42153a = z;
+        this.f42154b = bArr;
+        this.f42155c = r9dVar;
+        this.f42156d = str;
     }
 
-    @Override // android.text.TextWatcher
-    public final void afterTextChanged(Editable editable) {
+    /* renamed from: a */
+    public final void m16041a() {
         int i;
-        boolean z;
+        rj5 rj5Var;
+        rj5 rj5Var2;
         int i2;
-        int i3;
-        String[] strArr;
-        int i4;
-        String str;
-        C1299p c1299p = this.f40882f;
-        if (c1299p.f54767p0) {
+        v08 v08Var = this.f42157e;
+        if (v08Var.f77212c0 == null) {
             return;
         }
-        int i5 = 0;
-        EditTextBoldCursor editTextBoldCursor = c1299p.f54752f[0];
-        int selectionStart = editTextBoldCursor.getSelectionStart();
-        String obj = editTextBoldCursor.getText().toString();
-        int i6 = 3;
-        int i7 = 1;
-        if (this.f40880d == 3) {
-            obj = obj.substring(0, this.f40881e).concat(obj.substring(this.f40881e + 1));
-            selectionStart--;
+        if (!this.f42153a) {
+            i2 = ((AbstractC1224e) v08Var).currentAccount;
+            sue m27337h = sue.m27337h(i2);
+            byte[] bArr = this.f42154b;
+            byte[] bArr2 = this.f42157e.f77229i1;
+            m27337h.f70523p0 = SystemClock.elapsedRealtime();
+            m27337h.f70521n0 = bArr;
+            m27337h.f70522o0 = bArr2;
         }
-        StringBuilder sb = new StringBuilder(obj.length());
-        int i8 = 0;
-        while (i8 < obj.length()) {
-            int i9 = i8 + 1;
-            String substring = obj.substring(i8, i9);
-            if ("0123456789".contains(substring)) {
-                sb.append(substring);
-            }
-            i8 = i9;
-        }
-        c1299p.f54767p0 = true;
-        String str2 = null;
-        int i10 = 100;
-        if (sb.length() > 0) {
-            String sb2 = sb.toString();
-            int i11 = 0;
-            while (true) {
-                if (i11 >= i6) {
-                    i = i7;
-                    break;
-                }
-                if (i11 == 0) {
-                    strArr = this.f40879c;
-                    i4 = 16;
-                    str = "xxxx xxxx xxxx xxxx";
-                } else if (i11 != i7) {
-                    strArr = this.f40878b;
-                    i4 = 14;
-                    str = "xxxx xxxx xxxx xx";
-                } else {
-                    strArr = this.f40877a;
-                    i4 = 15;
-                    str = "xxxx xxxx xxxx xxx";
-                }
-                i = i7;
-                for (int i12 = i5; i12 < strArr.length; i12++) {
-                    String str3 = strArr[i12];
-                    if (sb2.length() <= str3.length()) {
-                        if (str3.startsWith(sb2)) {
-                            i10 = i4;
-                            str2 = str;
-                            break;
-                        }
-                    } else {
-                        if (sb2.startsWith(str3)) {
-                            i10 = i4;
-                            str2 = str;
-                            break;
-                        }
-                    }
-                }
-                if (str2 != null) {
-                    break;
-                }
-                i11++;
-                i7 = i;
-                i5 = 0;
-                i6 = 3;
-            }
-            if (sb.length() > i10) {
-                sb.setLength(i10);
-            }
-        } else {
-            i = 1;
-        }
-        if (str2 != null) {
-            if (sb.length() == i10) {
-                c1299p.f54752f[i].requestFocus();
-            }
-            elb.m6694W(editTextBoldCursor, gkb.f23207G6, c1299p.f54736Z0);
-            int i13 = 0;
-            while (true) {
-                if (i13 >= sb.length()) {
-                    break;
-                }
-                if (i13 < str2.length()) {
-                    if (str2.charAt(i13) == ' ') {
-                        sb.insert(i13, ' ');
-                        i13++;
-                        if (selectionStart == i13 && (i3 = this.f40880d) != 2 && i3 != 3) {
-                            selectionStart++;
-                        }
-                    }
-                    i13++;
-                } else {
-                    sb.insert(i13, ' ');
-                    if (selectionStart == i13 + 1 && (i2 = this.f40880d) != 2 && i2 != 3) {
-                        selectionStart++;
-                    }
-                }
+        AbstractC0361gm.m8987x1(this.f42157e.f77212c0[0]);
+        v08 v08Var2 = this.f42157e;
+        v08Var2.f77231j1 = true;
+        long j = v08Var2.f77211c;
+        v08 v08Var3 = new v08(j == 0 ? 8 : 0, j, v08Var2.f77225h, v08Var2.f77247r, v08Var2.f77214d, v08Var2.f77217e, v08Var2.f77238n, v08Var2.f77154H, v08Var2.f77172N);
+        v08 v08Var4 = this.f42157e;
+        v08Var3.f77227h1 = v08Var4.f77227h1;
+        i = ((AbstractC1224e) v08Var4).currentAccount;
+        ((AbstractC1224e) v08Var3).currentAccount = i;
+        v08 v08Var5 = this.f42157e;
+        v08Var3.f77229i1 = v08Var5.f77229i1;
+        v08Var3.f77224g1 = v08Var5.f77224g1;
+        v08Var3.f77222f1 = v08Var5.f77222f1;
+        v08Var3.f77153G1 = v08Var5.f77153G1;
+        rj5Var = ((AbstractC1224e) v08Var5).parentLayout;
+        if (rj5Var != null) {
+            rj5Var2 = ((AbstractC1224e) this.f42157e).parentLayout;
+            if (((ActionBarLayout) rj5Var2).m19697h()) {
+                this.f42157e.f77235l1 = v08Var3;
+                return;
             }
         }
-        if (sb.toString().equals(editable.toString())) {
-            z = false;
-        } else {
-            z = false;
-            editable.replace(0, editable.length(), sb);
-        }
-        if (selectionStart >= 0) {
-            editTextBoldCursor.setSelection(Math.min(selectionStart, editTextBoldCursor.length()));
-        }
-        c1299p.f54767p0 = z;
+        this.f42157e.presentFragment(v08Var3, true);
     }
 
-    @Override // android.text.TextWatcher
-    public final void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
-        if (i2 == 0 && i3 == 1) {
-            this.f40880d = 1;
+    /* renamed from: b */
+    public final void m16042b() {
+        int i;
+        ccd ccdVar = new ccd();
+        v08 v08Var = this.f42157e;
+        hsc hscVar = v08Var.f77172N;
+        n6c n6cVar = hscVar.current_algo;
+        if (n6cVar instanceof o6c) {
+            ccdVar.password = fjh.m7139d(this.f42154b, hscVar.srp_id, hscVar.srp_B, (o6c) n6cVar);
+        }
+        isc iscVar = new isc();
+        ccdVar.new_settings = iscVar;
+        iscVar.new_secure_settings = new wbc();
+        wbc wbcVar = ccdVar.new_settings.new_secure_settings;
+        wbcVar.secure_secret = new byte[0];
+        wbcVar.secure_algo = new pbc();
+        isc iscVar2 = ccdVar.new_settings;
+        iscVar2.new_secure_settings.secure_secret_id = 0L;
+        iscVar2.flags |= 4;
+        i = ((AbstractC1224e) v08Var).currentAccount;
+        ConnectionsManager.getInstance(i).sendRequest(this.f42155c, new i08(this, (byte) 2));
+    }
+
+    @Override // org.telegram.tgnet.RequestDelegate
+    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
+        int i;
+        if (tL_error == null) {
+            Utilities.f52011e.m31119b(new v97((Object) this, tLObject, (Object) this.f42156d, this.f42153a, (byte) 9));
             return;
         }
-        if (i2 != 1 || i3 != 0) {
-            this.f40880d = -1;
-        } else if (charSequence.charAt(i) != ' ' || i <= 0) {
-            this.f40880d = 2;
-        } else {
-            this.f40880d = 3;
-            this.f40881e = i - 1;
+        if (!"SRP_ID_INVALID".equals(tL_error.text)) {
+            AbstractC0361gm.m8909h3(new tp6((Object) this, this.f42153a, (Object) tL_error, (byte) 9));
+            return;
         }
-    }
-
-    @Override // android.text.TextWatcher
-    public final void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+        q9d q9dVar = new q9d();
+        i = ((AbstractC1224e) this.f42157e).currentAccount;
+        ConnectionsManager.getInstance(i).sendRequest(q9dVar, new g61((byte) 7, this, this.f42153a), 8);
     }
 }

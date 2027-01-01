@@ -1,63 +1,51 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.drawable.Drawable;
-import androidx.mediarouter.app.MediaRouteButton;
-import java.lang.reflect.Field;
+import androidx.car.app.model.CarIconSpan;
+import androidx.car.app.model.CarText;
+import androidx.car.app.model.ClickableSpan;
+import androidx.car.app.model.DistanceSpan;
+import androidx.car.app.model.DurationSpan;
+import androidx.car.app.model.ForegroundCarColorSpan;
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.HashSet;
+import java.util.Iterator;
+import java.util.List;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public abstract class ja1 extends MediaRouteButton {
-
-    /* renamed from: a */
-    public boolean f33595a;
-
-    /* renamed from: a */
-    public final void m13098a() {
-        boolean m13099b = m13099b();
-        if (this.f33595a != m13099b) {
-            this.f33595a = m13099b;
-            mo13100c(m13099b);
-        }
-    }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ja1 {
 
     /* renamed from: b */
-    public final boolean m13099b() {
-        Field declaredField;
-        try {
-            declaredField = MediaRouteButton.class.getDeclaredField("mConnectionState");
-            declaredField.setAccessible(true);
-        } catch (Exception unused) {
+    public static final ja1 f33703b;
+
+    /* renamed from: a */
+    public final HashSet f33704a;
+
+    static {
+        new ja1(Collections.EMPTY_LIST);
+        new ja1(Arrays.asList(CarIconSpan.class, ClickableSpan.class, DistanceSpan.class, DurationSpan.class, ForegroundCarColorSpan.class));
+        new ja1(Arrays.asList(ClickableSpan.class, DistanceSpan.class, DurationSpan.class));
+        new ja1(Arrays.asList(ForegroundCarColorSpan.class));
+        f33703b = new ja1(Arrays.asList(DistanceSpan.class, DurationSpan.class));
+        new ja1(Arrays.asList(DistanceSpan.class, DurationSpan.class, CarIconSpan.class));
+        new ja1(Arrays.asList(DistanceSpan.class, DurationSpan.class, ForegroundCarColorSpan.class));
+        new ja1(Arrays.asList(DistanceSpan.class, DurationSpan.class, ForegroundCarColorSpan.class, CarIconSpan.class));
+    }
+
+    public ja1(List list) {
+        this.f33704a = new HashSet(list);
+    }
+
+    /* renamed from: a */
+    public final void m13038a(List list) {
+        Iterator it = list.iterator();
+        while (it.hasNext()) {
+            Class<?> cls = ((CarText.SpanWrapper) it.next()).getCarSpan().getClass();
+            if (!this.f33704a.contains(cls)) {
+                kp5.m14729j("CarSpan type is not allowed: ".concat(cls.getSimpleName()));
+                return;
+            }
         }
-        return ((Integer) declaredField.get(this)).intValue() > 0;
-    }
-
-    /* renamed from: c */
-    public abstract void mo13100c(boolean z);
-
-    @Override // android.view.View
-    public final void dispatchDraw(Canvas canvas) {
-        m13098a();
-    }
-
-    @Override // android.view.View
-    public final void invalidate() {
-        super.invalidate();
-        m13098a();
-    }
-
-    @Override // androidx.mediarouter.app.MediaRouteButton, android.view.View
-    public final void onAttachedToWindow() {
-        super.onAttachedToWindow();
-        m13098a();
-    }
-
-    @Override // androidx.mediarouter.app.MediaRouteButton, android.view.View
-    public final void onDraw(Canvas canvas) {
-        m13098a();
-    }
-
-    @Override // android.view.View
-    public void setBackground(Drawable drawable) {
     }
 }

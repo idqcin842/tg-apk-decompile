@@ -1,42 +1,33 @@
 package p000;
 
-import java.util.Iterator;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLEnumObject;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class tgd extends aed {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class tgd extends TLMethod {
+    public boolean active;
+    public yqb channel;
+    public String username;
 
-    /* renamed from: h */
-    public final transient dhd f70265h;
-
-    /* renamed from: n */
-    public final transient xgd f70266n;
-
-    public tgd(dhd dhdVar, xgd xgdVar) {
-        super((byte) 1);
-        this.f70265h = dhdVar;
-        this.f70266n = xgdVar;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return TLEnumObject.TLdeserialize(inputSerializedData, i, z, new q4d((byte) 25));
     }
 
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final boolean contains(Object obj) {
-        return this.f70265h.get(obj) != null;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "channels.toggleUsername";
     }
 
-    @Override // p000.fad
-    /* renamed from: h */
-    public final int mo863h(Object[] objArr) {
-        return this.f70266n.mo863h(objArr);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.Set
-    public final /* synthetic */ Iterator iterator() {
-        return this.f70266n.listIterator(0);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final int size() {
-        this.f70265h.getClass();
-        return 1;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1358053637);
+        this.channel.serializeToStream(outputSerializedData);
+        outputSerializedData.writeString(this.username);
+        outputSerializedData.writeBool(this.active);
     }
 }

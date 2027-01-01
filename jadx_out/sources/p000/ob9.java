@@ -1,32 +1,48 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.os.Parcel;
+import android.os.Parcelable;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class ob9 extends ur5 {
+public enum ob9 implements Parcelable {
+    /* JADX INFO: Fake field, exist only in values array */
+    RESIDENT_KEY_DISCOURAGED("discouraged"),
+    /* JADX INFO: Fake field, exist only in values array */
+    RESIDENT_KEY_PREFERRED("preferred"),
+    RESIDENT_KEY_REQUIRED("required");
 
-    /* renamed from: e */
-    public final vr5 f48544e;
+    public static final Parcelable.Creator<ob9> CREATOR = new tzf((byte) 5);
 
-    public ob9(vr5 vr5Var) {
-        this.f48544e = vr5Var;
+    /* renamed from: a */
+    public final String f50259a;
+
+    ob9(String str) {
+        this.f50259a = str;
     }
 
-    @Override // p000.ur5
-    /* renamed from: k */
-    public final boolean mo8943k() {
-        return false;
-    }
-
-    @Override // p000.ur5
-    /* renamed from: l */
-    public final void mo8944l(Throwable th) {
-        Object m6918v = m26984j().m6918v();
-        boolean z = m6918v instanceof gn2;
-        vr5 vr5Var = this.f48544e;
-        if (z) {
-            vr5Var.resumeWith(bse.m3237a(((gn2) m6918v).f24514a));
-        } else {
-            vr5Var.resumeWith(obd.m17423a(m6918v));
+    /* renamed from: a */
+    public static ob9 m18520a(String str) {
+        for (ob9 ob9Var : values()) {
+            if (str.equals(ob9Var.f50259a)) {
+                return ob9Var;
+            }
         }
+        throw new nb9(fk6.m7175o("Resident key requirement ", str, " not supported"));
+    }
+
+    @Override // android.os.Parcelable
+    public final int describeContents() {
+        return 0;
+    }
+
+    @Override // java.lang.Enum
+    public final String toString() {
+        return this.f50259a;
+    }
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        parcel.writeString(this.f50259a);
     }
 }

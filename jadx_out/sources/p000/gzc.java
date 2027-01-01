@@ -1,39 +1,37 @@
 package p000;
 
-import android.view.WindowInsets;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class gzc extends fzc {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class gzc extends TLObject {
+    private int flags;
+    public String result;
 
-    /* renamed from: s */
-    public static final kzc f25493s;
-
-    static {
-        WindowInsets windowInsets;
-        windowInsets = WindowInsets.CONSUMED;
-        f25493s = kzc.m14537h(null, windowInsets);
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.botWidgetQueryAnswer";
     }
 
-    public gzc(kzc kzcVar, WindowInsets windowInsets) {
-        super(kzcVar, windowInsets);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        if (TLObject.hasFlag(readInt32, 1)) {
+            this.result = inputSerializedData.readString(z);
+        }
     }
 
-    @Override // p000.fzc, p000.bzc, p000.hzc
-    /* renamed from: f */
-    public xm5 mo3393f(int i) {
-        return xm5.m30782c(this.f7229c.getInsets(jzc.m13659a(i)));
-    }
-
-    @Override // p000.fzc, p000.bzc, p000.hzc
-    /* renamed from: g */
-    public xm5 mo3394g(int i) {
-        return xm5.m30782c(this.f7229c.getInsetsIgnoringVisibility(jzc.m13659a(i)));
-    }
-
-    @Override // p000.fzc, p000.bzc, p000.hzc
-    /* renamed from: p */
-    public boolean mo3398p(int i) {
-        return this.f7229c.isVisible(jzc.m13659a(i));
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1783156701);
+        int flag = TLObject.setFlag(this.flags, 1, this.result != null);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeString(this.result);
+        }
     }
 }

@@ -1,74 +1,73 @@
 .class public final Lzuc;
-.super Landroid/animation/AnimatorListenerAdapter;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lkuc;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Lavc;
-
-
-# direct methods
-.method public synthetic constructor <init>(Lavc;B)V
-    .locals 0
-
-    .line 1
-    iput-byte p2, p0, Lzuc;->a:B
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lzuc;->b:Lavc;
-
-    .line 4
-    .line 5
-    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
+.field public authorization:Lbuc;
 
 
 # virtual methods
-.method public final onAnimationEnd(Landroid/animation/Animator;)V
-    .locals 1
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    iget-byte p1, p0, Lzuc;->a:B
+    const-string p0, "auth.sentCodeSuccess"
 
     .line 2
     .line 3
-    const/4 v0, 0x0
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 1
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 2
+    .line 3
     .line 4
-    iget-object p0, p0, Lzuc;->b:Lavc;
+    move-result v0
 
     .line 5
-    .line 6
-    packed-switch p1, :pswitch_data_0
+    invoke-static {p1, v0, p2}, Lbuc;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lbuc;
 
+    .line 6
     .line 7
     .line 8
+    move-result-object p1
+
     .line 9
-    iput-object v0, p0, Lavc;->E:Landroid/animation/AnimatorSet;
+    iput-object p1, p0, Lzuc;->authorization:Lbuc;
 
     .line 10
     .line 11
     return-void
+.end method
 
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, 0x2390fe44
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object p0, p0, Lzuc;->authorization:Lbuc;
+
+    .line 8
+    .line 9
+    invoke-virtual {p0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 10
+    .line 11
     .line 12
-    :pswitch_0
-    iput-object v0, p0, Lavc;->E:Landroid/animation/AnimatorSet;
-
-    .line 13
-    .line 14
     return-void
-
-    .line 15
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

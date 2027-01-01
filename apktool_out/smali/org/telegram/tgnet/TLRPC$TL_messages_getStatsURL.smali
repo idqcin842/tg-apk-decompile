@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_messages_getStatsURL;
-.super Lorg/telegram/tgnet/TLObject;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -11,6 +11,14 @@
 .annotation system Ldalvik/annotation/InnerClass;
     accessFlags = 0x9
     name = "TL_messages_getStatsURL"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lorg/telegram/tgnet/TLMethod<",
+        "Lhgc;",
+        ">;"
+    }
 .end annotation
 
 
@@ -25,7 +33,7 @@
 
 .field public params:Ljava/lang/String;
 
-.field public peer:Lorg/telegram/tgnet/TLRPC$InputPeer;
+.field public peer:Lgub;
 
 
 # direct methods
@@ -33,7 +41,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLObject;-><init>()V
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLMethod;-><init>()V
 
     .line 2
     .line 3
@@ -43,18 +51,74 @@
 
 
 # virtual methods
-.method public deserializeResponse(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
-    .locals 0
+.method public deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lhgc;
+    .locals 1
 
     .line 1
-    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$TL_statsURL;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_statsURL;
+    const p0, 0x47a971e0    # 86755.75f
 
     .line 2
     .line 3
     .line 4
-    move-result-object p0
+    if-eq p0, p2, :cond_0
 
     .line 5
+    .line 6
+    const/4 p0, 0x0
+
+    .line 7
+    goto :goto_0
+
+    .line 8
+    :cond_0
+    new-instance p0, Lhgc;
+
+    .line 9
+    .line 10
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLObject;-><init>()V
+
+    .line 11
+    .line 12
+    .line 13
+    :goto_0
+    const-string v0, "statsURL"
+
+    .line 14
+    .line 15
+    invoke-static {v0, p0, p1, p2, p3}, Lorg/telegram/tgnet/TLObject;->TLdeserialize(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object p0
+
+    .line 19
+    check-cast p0, Lhgc;
+
+    .line 20
+    .line 21
+    return-object p0
+.end method
+
+.method public bridge synthetic deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+    .locals 0
+
+    .line 22
+    invoke-virtual {p0, p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$TL_messages_getStatsURL;->deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lhgc;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "messages.getStatsURL"
+
+    .line 2
+    .line 3
     return-object p0
 .end method
 
@@ -100,7 +164,7 @@
     .line 19
     .line 20
     .line 21
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_getStatsURL;->peer:Lorg/telegram/tgnet/TLRPC$InputPeer;
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_getStatsURL;->peer:Lgub;
 
     .line 22
     .line 23

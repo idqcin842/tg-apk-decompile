@@ -1,46 +1,24 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class x70 extends ch7 {
+public final class x70 implements jq7 {
 
     /* renamed from: a */
-    public final bh7 f82770a;
+    public static final x70 f85055a = new x70();
 
     /* renamed from: b */
-    public final ah7 f82771b;
+    public static final m84 f85056b = new m84("eventsDroppedCount", AbstractC0409hx.m11235p(AbstractC0409hx.m11234o(rv8.class, new C0300ez(1))));
 
-    public x70(bh7 bh7Var, ah7 ah7Var) {
-        this.f82770a = bh7Var;
-        this.f82771b = ah7Var;
-    }
+    /* renamed from: c */
+    public static final m84 f85057c = new m84("reason", AbstractC0409hx.m11235p(AbstractC0409hx.m11234o(rv8.class, new C0300ez(3))));
 
-    public final boolean equals(Object obj) {
-        if (obj == this) {
-            return true;
-        }
-        if (obj instanceof ch7) {
-            ch7 ch7Var = (ch7) obj;
-            bh7 bh7Var = this.f82770a;
-            if (bh7Var != null ? bh7Var.equals(((x70) ch7Var).f82770a) : ((x70) ch7Var).f82770a == null) {
-                ah7 ah7Var = this.f82771b;
-                x70 x70Var = (x70) ch7Var;
-                if (ah7Var != null ? ah7Var.equals(x70Var.f82771b) : x70Var.f82771b == null) {
-                    return true;
-                }
-            }
-        }
-        return false;
-    }
-
-    public final int hashCode() {
-        bh7 bh7Var = this.f82770a;
-        int hashCode = ((bh7Var == null ? 0 : bh7Var.hashCode()) ^ 1000003) * 1000003;
-        ah7 ah7Var = this.f82771b;
-        return hashCode ^ (ah7Var != null ? ah7Var.hashCode() : 0);
-    }
-
-    public final String toString() {
-        return "NetworkConnectionInfo{networkType=" + this.f82770a + ", mobileSubtype=" + this.f82771b + "}";
+    @Override // p000.zz3
+    /* renamed from: a */
+    public final void mo141a(Object obj, Object obj2) {
+        lc6 lc6Var = (lc6) obj;
+        kq7 kq7Var = (kq7) obj2;
+        kq7Var.mo1803e(f85056b, lc6Var.f40270a);
+        kq7Var.mo1799a(f85057c, lc6Var.f40271b);
     }
 }

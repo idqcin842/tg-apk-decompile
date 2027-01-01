@@ -1,21 +1,23 @@
 package p000;
 
-import android.telephony.SubscriptionManager;
-import org.telegram.messenger.Utilities;
+import java.util.Arrays;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class jha extends SubscriptionManager.OnSubscriptionsChangedListener {
+public final class jha implements InterfaceC0217cp {
 
     /* renamed from: a */
-    public boolean f34197a;
+    public static final jha f34218a = new jha();
 
-    @Override // android.telephony.SubscriptionManager.OnSubscriptionsChangedListener
-    public final void onSubscriptionsChanged() {
-        if (this.f34197a) {
-            this.f34197a = false;
-        } else {
-            Utilities.f50154d.m10678b(new eba((byte) 2));
+    public final boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
         }
+        return (obj instanceof jha) && fgh.m7029a(null, null) && fgh.m7029a(null, null) && fgh.m7029a(null, null) && fgh.m7029a(null, null) && fgh.m7029a(null, null);
+    }
+
+    public final int hashCode() {
+        Boolean bool = Boolean.FALSE;
+        return Arrays.hashCode(new Object[]{bool, bool, null, bool, bool, null, null, null, null});
     }
 }

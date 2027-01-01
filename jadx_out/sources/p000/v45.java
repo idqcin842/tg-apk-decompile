@@ -1,36 +1,32 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class v45 extends AnimatorListenerAdapter {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class v45 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f75198a;
+    public final String f77505a;
 
     /* renamed from: b */
-    public final /* synthetic */ w55 f75199b;
+    public final String f77506b;
 
-    public /* synthetic */ v45(w55 w55Var, byte b) {
-        this.f75198a = b;
-        this.f75199b = w55Var;
-    }
+    /* renamed from: c */
+    public final String f77507c;
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        byte b = this.f75198a;
-        w55 w55Var = this.f75199b;
-        switch (b) {
-            case 0:
-                w55Var.f79468K1.setVisibility(4);
-                w55Var.f79472L1.setVisibility(4);
-                w55Var.f79464J1.setVisibility(4);
-                break;
-            default:
-                w55Var.f79516W1 = null;
-                break;
-        }
+    /* renamed from: d */
+    public final String f77508d;
+
+    /* renamed from: e */
+    public lhc f77509e;
+
+    /* renamed from: f */
+    public boolean f77510f;
+
+    public v45(lhc lhcVar, String str, String str2, String str3, String str4) {
+        this.f77509e = lhcVar;
+        this.f77505a = str;
+        this.f77506b = str2;
+        this.f77507c = str3;
+        this.f77508d = str4;
     }
 }

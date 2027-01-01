@@ -1,122 +1,86 @@
 package p000;
 
-import android.content.Context;
+import android.app.Activity;
 import android.graphics.Canvas;
-import android.graphics.LinearGradient;
-import android.graphics.Matrix;
-import android.graphics.Paint;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffXfermode;
-import android.graphics.Shader;
-import android.os.SystemClock;
-import android.view.MotionEvent;
+import android.graphics.drawable.Drawable;
+import android.text.SpannableStringBuilder;
+import android.view.ActionMode;
+import android.view.Menu;
+import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class h54 extends u26 {
+public final class h54 extends uq3 {
 
-    /* renamed from: M */
-    public final ckb f25999M;
+    /* renamed from: i2 */
+    public final C0987km f25828i2;
 
-    /* renamed from: N */
-    public final int f26000N;
+    /* renamed from: j2 */
+    public int f25829j2;
 
-    /* renamed from: O */
-    public boolean f26001O;
+    /* renamed from: k2 */
+    public final C1100no f25830k2;
 
-    /* renamed from: P */
-    public LinearGradient f26002P;
+    /* renamed from: l2 */
+    public final /* synthetic */ int f25831l2;
 
-    /* renamed from: Q */
-    public int f26003Q;
+    /* renamed from: m2 */
+    public final /* synthetic */ s7e f25832m2;
 
-    /* renamed from: R */
-    public Paint f26004R;
-
-    /* renamed from: S */
-    public final Matrix f26005S;
-
-    /* renamed from: T */
-    public float f26006T;
-
-    public h54(int i, ckb ckbVar, Context context) {
-        super(context, ckbVar);
-        this.f26005S = new Matrix();
-        this.f25999M = ckbVar;
-        this.f26000N = i;
-        elb.m6694W(this, i, ckbVar);
-        setIncludeFontPadding(false);
-        setGravity(8388627);
-        setDisablePaddingsOffset(true);
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public h54(Activity activity, s7e s7eVar, int i, s7e s7eVar2) {
+        super(activity, s7eVar);
+        this.f25831l2 = i;
+        this.f25832m2 = s7eVar2;
+        this.f25828i2 = new C0987km(this);
+        C1100no c1100no = new C1100no(false, true, true);
+        this.f25830k2 = c1100no;
+        c1100no.m17828n(0.2f, 160L, b03.f3708h);
+        c1100no.m17837w(AbstractC0361gm.m8796M(15.33f));
+        c1100no.setCallback(this);
+        c1100no.f47692b = 5;
     }
 
-    /* renamed from: e */
-    public final void m10142e() {
-        int m7629f;
-        float f = this.f26006T;
-        ckb ckbVar = this.f25999M;
-        int i = this.f26000N;
-        if (f <= 0.0f) {
-            m7629f = gkb.m9653w0(i, ckbVar);
-        } else {
-            m7629f = fk2.m7629f(this.f26006T, gkb.m9653w0(i, ckbVar), gkb.m9653w0(gkb.f23278J6, ckbVar));
-        }
-        if (getCurrentTextColor() == m7629f) {
+    @Override // android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        super.dispatchDraw(canvas);
+        int m14576a = this.f25828i2.m14576a(w7e.m30895u0(this.f25829j2 < 0 ? w7e.f81753j7 : w7e.f81145J5, this.f25832m2), false);
+        C1100no c1100no = this.f25830k2;
+        c1100no.m17835u(m14576a);
+        c1100no.setBounds(getScrollX(), 0, getWidth() + getScrollX(), getHeight());
+        c1100no.draw(canvas);
+    }
+
+    @Override // org.telegram.p006ui.Components.EditTextBoldCursor
+    /* renamed from: o */
+    public final void mo647o(ActionMode actionMode, Menu menu) {
+        if (menu.findItem(R.id.menu_bold) != null) {
             return;
         }
-        setTextColor(m7629f);
+        menu.removeItem(android.R.id.shareText);
+        SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder(x96.m31732M0(2131753626, null));
+        spannableStringBuilder.setSpan(new qre(AbstractC0361gm.m8940o()), 0, spannableStringBuilder.length(), 33);
+        menu.add(R.id.menu_groupbolditalic, R.id.menu_bold, 6, spannableStringBuilder);
+        SpannableStringBuilder spannableStringBuilder2 = new SpannableStringBuilder(x96.m31732M0(2131748729, null));
+        spannableStringBuilder2.setSpan(new qre(AbstractC0361gm.m8957r1("fonts/rmediumitalic.ttf")), 0, spannableStringBuilder2.length(), 33);
+        menu.add(R.id.menu_groupbolditalic, R.id.menu_italic, 7, spannableStringBuilder2);
+        menu.add(R.id.menu_groupbolditalic, R.id.menu_link, 8, x96.m31732M0(2131751667, null));
+        menu.add(R.id.menu_groupbolditalic, R.id.menu_regular, 9, x96.m31732M0(2131745901, null));
     }
 
-    @Override // p000.u26, android.widget.TextView, android.view.View
-    public final void onDraw(Canvas canvas) {
-        if (this.f26006T > 0.0f) {
-            m10142e();
+    @Override // org.telegram.p006ui.Components.EditTextBoldCursor, p000.yq3, android.widget.TextView
+    public final void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+        super.onTextChanged(charSequence, i, i2, i3);
+        C1100no c1100no = this.f25830k2;
+        if (c1100no != null) {
+            this.f25829j2 = this.f25831l2 - charSequence.length();
+            c1100no.m17816a();
+            c1100no.m17834t(this.f25829j2 > 4 ? "" : String.valueOf(this.f25829j2), true, true);
         }
-        if (!this.f26001O) {
-            super.onDraw(canvas);
-            return;
-        }
-        int i = this.f26000N;
-        ckb ckbVar = this.f25999M;
-        int m9653w0 = gkb.m9653w0(i, ckbVar);
-        if (this.f26002P == null || this.f26003Q != m9653w0) {
-            this.f26003Q = m9653w0;
-            this.f26002P = new LinearGradient(0.0f, 0.0f, 1.0f, 0.0f, new int[]{m9653w0, fk2.m7629f(0.75f, m9653w0, gkb.m9653w0(gkb.f23741d6, ckbVar)), m9653w0}, (float[]) null, Shader.TileMode.CLAMP);
-        }
-        float max = Math.max(1, getWidth());
-        float m16645M = AbstractC1097nl.m16645M(48.0f);
-        float min = Math.min(1.0f, (SystemClock.uptimeMillis() % 1700) / 1100.0f);
-        Matrix matrix = this.f26005S;
-        matrix.setScale(m16645M, 1.0f);
-        matrix.postTranslate(ug9.m26561u(max, m16645M, min, -m16645M), 0.0f);
-        this.f26002P.setLocalMatrix(matrix);
-        if (this.f26004R == null) {
-            Paint paint = new Paint(1);
-            this.f26004R = paint;
-            paint.setXfermode(new PorterDuffXfermode(PorterDuff.Mode.SRC_IN));
-        }
-        this.f26004R.setShader(this.f26002P);
-        int scrollX = getScrollX();
-        float f = scrollX;
-        float scrollY = getScrollY();
-        canvas.saveLayer(f, scrollY, getWidth() + scrollX, getHeight() + r1, null);
-        super.onDraw(canvas);
-        canvas.save();
-        canvas.translate(f, scrollY);
-        canvas.drawRect(0.0f, 0.0f, getWidth(), getHeight(), this.f26004R);
-        canvas.restore();
-        canvas.restore();
-        postInvalidateOnAnimation();
     }
 
-    @Override // p000.u26, android.widget.TextView, android.view.View
-    public final boolean onTouchEvent(MotionEvent motionEvent) {
-        if ((getVisibility() != 0 || getAlpha() < 0.5f) && motionEvent.getAction() == 0) {
-            return false;
-        }
-        if (motionEvent.getAction() == 0 && m26287b((int) motionEvent.getX(), (int) motionEvent.getY()) != null && getParent() != null) {
-            getParent().requestDisallowInterceptTouchEvent(true);
-        }
-        return super.onTouchEvent(motionEvent);
+    @Override // android.widget.TextView, android.view.View
+    public final boolean verifyDrawable(Drawable drawable) {
+        return drawable == this.f25830k2 || super.verifyDrawable(drawable);
     }
 }

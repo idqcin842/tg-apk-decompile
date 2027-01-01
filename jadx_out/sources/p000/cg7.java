@@ -1,75 +1,34 @@
 package p000;
 
-import java.io.InputStream;
-import java.io.OutputStream;
-import java.net.Socket;
-import java.net.SocketException;
-import java.net.SocketTimeoutException;
-import java.util.List;
-import java.util.logging.Level;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class cg7 implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class cg7 implements Runnable {
 
     /* renamed from: a */
-    public final InputStream f8374a;
+    public final /* synthetic */ byte f8443a;
 
     /* renamed from: b */
-    public final Socket f8375b;
+    public final /* synthetic */ ig7 f8444b;
 
-    /* renamed from: c */
-    public final /* synthetic */ jg7 f8376c;
-
-    public cg7(jg7 jg7Var, InputStream inputStream, Socket socket) {
-        this.f8376c = jg7Var;
-        this.f8374a = inputStream;
-        this.f8375b = socket;
+    public /* synthetic */ cg7(ig7 ig7Var, byte b) {
+        this.f8443a = b;
+        this.f8444b = ig7Var;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        OutputStream outputStream;
-        InputStream inputStream = this.f8374a;
-        jg7 jg7Var = this.f8376c;
-        Socket socket = this.f8375b;
-        OutputStream outputStream2 = null;
-        try {
-            try {
-                outputStream = socket.getOutputStream();
-            } catch (Throwable th) {
-                th = th;
-            }
-        } catch (Exception e) {
-            e = e;
+        byte b = this.f8443a;
+        ig7 ig7Var = this.f8444b;
+        switch (b) {
+            case 0:
+                ig7Var.dismiss();
+                break;
+            case 1:
+                ig7Var.m11846X0(true, false);
+                break;
+            default:
+                ig7Var.m11846X0(true, false);
+                break;
         }
-        try {
-            fg7 fg7Var = new fg7(jg7Var, new l64((byte) 1), this.f8374a, outputStream, socket.getInetAddress());
-            while (!socket.isClosed()) {
-                fg7Var.m7511c();
-            }
-            jg7.m13273c(outputStream);
-        } catch (Exception e2) {
-            e = e2;
-            outputStream2 = outputStream;
-            if ((!(e instanceof SocketException) || !"NanoHttpd Shutdown".equals(e.getMessage())) && !(e instanceof SocketTimeoutException)) {
-                jg7.f34141d.log(Level.SEVERE, "Communication with the client broken, or an bug in the handler code", (Throwable) e);
-            }
-            jg7.m13273c(outputStream2);
-            jg7.m13273c(inputStream);
-            jg7.m13273c(socket);
-            ((List) jg7Var.f34144c.f33881c).remove(this);
-        } catch (Throwable th2) {
-            th = th2;
-            outputStream2 = outputStream;
-            jg7.m13273c(outputStream2);
-            jg7.m13273c(inputStream);
-            jg7.m13273c(socket);
-            ((List) jg7Var.f34144c.f33881c).remove(this);
-            throw th;
-        }
-        jg7.m13273c(inputStream);
-        jg7.m13273c(socket);
-        ((List) jg7Var.f34144c.f33881c).remove(this);
     }
 }

@@ -1,9 +1,9 @@
 .class public Lorg/telegram/messenger/NotificationBadge$XiaomiHomeBadger;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lnk7;
+.implements Lkm7;
 
 
 # direct methods
@@ -139,7 +139,7 @@
     .line 53
     .line 54
     .line 55
-    sget-object v2, Lpk7;->d:Landroid/content/ComponentName;
+    sget-object v2, Lnm7;->d:Landroid/content/ComponentName;
 
     .line 56
     .line 57
@@ -165,7 +165,7 @@
     .line 67
     .line 68
     .line 69
-    sget-object v2, Lpk7;->d:Landroid/content/ComponentName;
+    sget-object v2, Lnm7;->d:Landroid/content/ComponentName;
 
     .line 70
     .line 71
@@ -229,7 +229,7 @@
     .line 100
     .line 101
     .line 102
-    invoke-static {v0}, Lpk7;->a(Landroid/content/Intent;)Z
+    invoke-static {v0}, Lnm7;->a(Landroid/content/Intent;)Z
 
     .line 103
     .line 104
@@ -241,19 +241,19 @@
 
     .line 107
     .line 108
-    new-instance p0, Lc17;
+    new-instance p0, Lmm6;
 
     .line 109
     .line 110
-    const/4 p1, 0x4
+    const/4 p1, 0x7
 
     .line 111
-    invoke-direct {p0, v0, p1}, Lc17;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {p0, v0, p1}, Lmm6;-><init>(Ljava/lang/Object;B)V
 
     .line 112
     .line 113
     .line 114
-    invoke-static {p0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 115
     .line 116

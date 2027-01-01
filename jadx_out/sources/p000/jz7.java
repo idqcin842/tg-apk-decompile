@@ -1,55 +1,95 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-import java.util.Arrays;
+import android.content.Context;
+import android.content.DialogInterface;
+import android.os.Bundle;
+import android.util.Base64;
+import org.json.JSONObject;
+import org.telegram.tgnet.ConnectionsManager;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public class jz7 extends AbstractC0005a4 {
-    public static final Parcelable.Creator<jz7> CREATOR = new fie(7);
+public final class jz7 implements xx2 {
 
     /* renamed from: a */
-    public final int f35511a;
+    public final /* synthetic */ uf6 f35685a;
 
     /* renamed from: b */
-    public final Float f35512b;
+    public final /* synthetic */ Context f35686b;
 
-    public jz7(int i, Float f) {
-        boolean z = true;
-        if (i != 1 && (f == null || f.floatValue() < 0.0f)) {
-            z = false;
+    /* renamed from: c */
+    public final /* synthetic */ int f35687c;
+
+    public jz7(uf6 uf6Var, Context context, int i) {
+        this.f35685a = uf6Var;
+        this.f35686b = context;
+        this.f35687c = i;
+    }
+
+    @Override // p000.xx2
+    public final void onResult(Object obj) {
+        final uf6 uf6Var = this.f35685a;
+        ux2 ux2Var = ((dt4) obj).f13252a;
+        jdd jddVar = new jdd();
+        jddVar.credential = new ytb();
+        try {
+            JSONObject jSONObject = new JSONObject(((Bundle) ux2Var.f76779a).getString("androidx.credentials.BUNDLE_KEY_AUTHENTICATION_RESPONSE_JSON"));
+            jddVar.credential.f90854id = jSONObject.getString("id");
+            jddVar.credential.raw_id = jSONObject.getString("rawId");
+            JSONObject jSONObject2 = jSONObject.getJSONObject("response");
+            aub aubVar = new aub();
+            mmb mmbVar = new mmb();
+            aubVar.client_data = mmbVar;
+            mmbVar.data = new String(Base64.decode(jSONObject2.getString("clientDataJSON"), 8));
+            aubVar.authenticator_data = Base64.decode(jSONObject2.getString("authenticatorData"), 8);
+            aubVar.signature = Base64.decode(jSONObject2.getString("signature"), 8);
+            String str = new String(Base64.decode(jSONObject2.getString("userHandle"), 8));
+            aubVar.user_handle = str;
+            int parseInt = Integer.parseInt(str.split(":")[0]);
+            final long parseLong = Long.parseLong(aubVar.user_handle.split(":")[1]);
+            jddVar.credential.response = aubVar;
+            DialogC1643ve dialogC1643ve = new DialogC1643ve(3, null, this.f35686b);
+            dialogC1643ve.mo2231r(500L);
+            int i = this.f35687c;
+            if (parseInt != ConnectionsManager.getInstance(i).getCurrentDatacenterId()) {
+                int currentDatacenterId = ConnectionsManager.getInstance(i).getCurrentDatacenterId();
+                long currentAuthKeyId = ConnectionsManager.getInstance(i).getCurrentAuthKeyId();
+                ConnectionsManager.getInstance(i).setDefaultDatacenterId(parseInt);
+                jddVar.flags |= 1;
+                jddVar.from_dc_id = currentDatacenterId;
+                jddVar.from_auth_key_id = currentAuthKeyId;
+            }
+            final int sendRequestTyped = ConnectionsManager.getInstance(i).sendRequestTyped(jddVar, new ExecutorC0388hc((byte) 0), new kt4(dialogC1643ve, uf6Var, parseLong, (byte) 4), parseInt, 72);
+            final int i2 = this.f35687c;
+            dialogC1643ve.setOnCancelListener(new DialogInterface.OnCancelListener() { // from class: iz7
+                @Override // android.content.DialogInterface.OnCancelListener
+                public final void onCancel(DialogInterface dialogInterface) {
+                    ConnectionsManager.getInstance(i2).cancelRequest(sendRequestTyped, true);
+                    uf6Var.mo4335a(Long.valueOf(parseLong), null, "CANCELLED");
+                }
+            });
+        } catch (Exception e) {
+            u94.m28732g(e);
+            uf6Var.mo4335a(0L, null, e.getMessage());
         }
-        vqe.m27767a("Invalid PatternItem: type=" + i + " length=" + f, z);
-        this.f35511a = i;
-        this.f35512b = f;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // p000.xx2
+    /* renamed from: w */
+    public final void mo1694w(Object obj) {
+        at4 at4Var = (at4) obj;
+        boolean z = at4Var instanceof am7;
+        uf6 uf6Var = this.f35685a;
+        if (z) {
+            uf6Var.mo4335a(0L, null, "EMPTY");
+            return;
         }
-        if (!(obj instanceof jz7)) {
-            return false;
+        if (at4Var instanceof xs4) {
+            uf6Var.mo4335a(0L, null, "CANCELLED");
+        } else if (at4Var instanceof bt4) {
+            uf6Var.mo4335a(0L, null, "CANCELLED");
+        } else if (at4Var != null) {
+            uf6Var.mo4335a(0L, null, at4Var.getMessage());
         }
-        jz7 jz7Var = (jz7) obj;
-        return this.f35511a == jz7Var.f35511a && aqe.m1694a(this.f35512b, jz7Var.f35512b);
-    }
-
-    public final int hashCode() {
-        return Arrays.hashCode(new Object[]{Integer.valueOf(this.f35511a), this.f35512b});
-    }
-
-    public String toString() {
-        return "[PatternItem: type=" + this.f35511a + " length=" + this.f35512b + "]";
-    }
-
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29787q(parcel, 2, 4);
-        parcel.writeInt(this.f35511a);
-        wse.m29775e(parcel, 3, this.f35512b);
-        wse.m29789s(parcel, m29788r);
     }
 }

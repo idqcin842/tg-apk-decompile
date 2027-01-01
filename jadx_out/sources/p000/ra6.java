@@ -1,56 +1,57 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import androidx.recyclerview.widget.RecyclerView;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class ra6 implements Runnable {
+public final class ra6 extends e69 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f62685a = 1;
+    public final /* synthetic */ byte f65309a;
 
     /* renamed from: b */
-    public final /* synthetic */ sd6 f62686b;
+    public final /* synthetic */ db6 f65310b;
 
-    /* renamed from: c */
-    public final /* synthetic */ boolean f62687c;
-
-    /* renamed from: d */
-    public final /* synthetic */ boolean f62688d;
-
-    /* renamed from: e */
-    public final /* synthetic */ boolean f62689e;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public /* synthetic */ ra6(sd6 sd6Var, int i, boolean z, boolean z2) {
-        this.f62686b = sd6Var;
-        this.f62687c = i;
-        this.f62688d = z;
-        this.f62689e = z2;
+    public /* synthetic */ ra6(db6 db6Var, byte b) {
+        this.f65309a = b;
+        this.f65310b = db6Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f62685a;
-        boolean z = this.f62689e;
-        boolean z2 = this.f62688d;
-        boolean z3 = this.f62687c;
-        sd6 sd6Var = this.f62686b;
+    @Override // p000.e69
+    /* renamed from: a */
+    public final void mo908a(RecyclerView recyclerView, int i) {
+        byte b = this.f65309a;
+        db6 db6Var = this.f65310b;
         switch (b) {
             case 0:
-                sd6Var.m24631I1(z3, z2, z);
+                if (i == 1 && db6Var.f11690x0 && db6Var.f11692y0) {
+                    AbstractC0361gm.m8987x1(db6Var.getParentActivity().getCurrentFocus());
+                    break;
+                }
                 break;
             default:
-                boolean z4 = sd6Var.f66344K;
-                sd6Var.f66344K = z3;
-                sd6Var.m24631I1(z2, z, true);
-                sd6Var.f66344K = z4;
+                boolean z = i != 0;
+                db6Var.f11635Q = z;
+                if (!z && db6Var.f11625L != null) {
+                    db6Var.f11625L = null;
+                    break;
+                }
                 break;
         }
     }
 
-    public /* synthetic */ ra6(sd6 sd6Var, boolean z, boolean z2, boolean z3) {
-        this.f62686b = sd6Var;
-        this.f62687c = z;
-        this.f62688d = z2;
-        this.f62689e = z3;
+    @Override // p000.e69
+    /* renamed from: b */
+    public final void mo909b(RecyclerView recyclerView, int i, int i2) {
+        switch (this.f65309a) {
+            case 1:
+                db6 db6Var = this.f65310b;
+                db6Var.m4733V0(false);
+                if (db6Var.f11625L != null) {
+                    db6Var.f11629N += i2;
+                    break;
+                }
+                break;
+        }
     }
 }

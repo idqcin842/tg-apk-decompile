@@ -1,54 +1,41 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.RectF;
+import android.view.ViewGroup;
+import android.widget.FrameLayout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class fb2 extends n19 {
+public final /* synthetic */ class fb2 implements qi8 {
 
-    /* renamed from: n1 */
-    public float f17970n1;
+    /* renamed from: a */
+    public final /* synthetic */ byte f17966a;
 
-    /* renamed from: o1 */
-    public long f17971o1;
+    /* renamed from: b */
+    public final /* synthetic */ ViewGroup f17967b;
 
-    @Override // android.view.View
-    public final void draw(Canvas canvas) {
-        long min = Math.min(16L, System.currentTimeMillis() - this.f17971o1);
-        this.f17971o1 = System.currentTimeMillis();
-        RectF rectF = AbstractC1097nl.f46076P;
-        rectF.set(0.0f, 0.0f, getWidth(), getHeight());
-        canvas.saveLayerAlpha(rectF, (int) (this.f17970n1 * 255.0f), 31);
-        super.draw(canvas);
-        canvas.restore();
-        if (!isEnabled()) {
-            float f = this.f17970n1;
-            if (f != 0.0f) {
-                this.f17970n1 = gc1.m8882w(min, 150.0f, f, 0.0f);
-                invalidate();
-                if (this.f17970n1 == 0.0f) {
-                    setVisibility(8);
-                    return;
-                }
-                return;
-            }
-        }
-        if (isEnabled()) {
-            float f2 = this.f17970n1;
-            if (f2 != 1.0f) {
-                this.f17970n1 = ws6.m29765w(min, 150.0f, f2, 1.0f);
-                invalidate();
-            }
-        }
+    public /* synthetic */ fb2(ViewGroup viewGroup, byte b) {
+        this.f17966a = b;
+        this.f17967b = viewGroup;
     }
 
-    @Override // android.view.View
-    public final void setVisibility(int i) {
-        super.setVisibility(i);
-        if (i != 8 || this.f17970n1 == 0.0f) {
-            return;
+    @Override // p000.qi8
+    /* renamed from: a */
+    public final void mo6871a(float f, float f2) {
+        byte b = this.f17966a;
+        ViewGroup viewGroup = this.f17967b;
+        switch (b) {
+            case 0:
+                gb2 gb2Var = (gb2) viewGroup;
+                FrameLayout frameLayout = gb2Var.f21680c;
+                if (frameLayout != null) {
+                    frameLayout.setAlpha(1.0f - f2);
+                }
+                gb2Var.f21683f = f2;
+                gb2Var.m8168b();
+                break;
+            default:
+                ((pia) viewGroup).invalidate();
+                break;
         }
-        this.f17970n1 = 0.0f;
     }
 }

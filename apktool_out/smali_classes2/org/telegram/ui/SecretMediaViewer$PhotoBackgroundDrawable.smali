@@ -1,6 +1,6 @@
 .class Lorg/telegram/ui/SecretMediaViewer$PhotoBackgroundDrawable;
 .super Landroid/graphics/drawable/ColorDrawable;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -15,7 +15,7 @@
 
 
 # instance fields
-.field public a:Lvb9;
+.field public a:Lqk9;
 
 .field public b:I
 
@@ -77,7 +77,7 @@
 
     .line 14
     .line 15
-    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer$PhotoBackgroundDrawable;->a:Lvb9;
+    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer$PhotoBackgroundDrawable;->a:Lqk9;
 
     .line 16
     .line 17
@@ -85,7 +85,7 @@
 
     .line 18
     .line 19
-    invoke-virtual {p1}, Lvb9;->run()V
+    invoke-virtual {p1}, Lqk9;->run()V
 
     .line 20
     .line 21
@@ -93,7 +93,7 @@
     const/4 p1, 0x0
 
     .line 23
-    iput-object p1, p0, Lorg/telegram/ui/SecretMediaViewer$PhotoBackgroundDrawable;->a:Lvb9;
+    iput-object p1, p0, Lorg/telegram/ui/SecretMediaViewer$PhotoBackgroundDrawable;->a:Lqk9;
 
     .line 24
     .line 25
@@ -131,7 +131,7 @@
 
     .line 2
     .line 3
-    iget-object v1, v0, Lorg/telegram/ui/SecretMediaViewer;->k1:Lky5;
+    iget-object v1, v0, Lorg/telegram/ui/SecretMediaViewer;->n1:Lu06;
 
     .line 4
     .line 5
@@ -139,7 +139,7 @@
 
     .line 6
     .line 7
-    iget-boolean v0, v0, Lorg/telegram/ui/SecretMediaViewer;->i0:Z
+    iget-boolean v0, v0, Lorg/telegram/ui/SecretMediaViewer;->l0:Z
 
     .line 8
     .line 9
@@ -166,7 +166,7 @@
 
     .line 18
     :goto_0
-    invoke-virtual {v1, v0}, Lky5;->b(Z)V
+    invoke-virtual {v1, v0}, Lu06;->b(Z)V
 
     .line 19
     .line 20
@@ -184,7 +184,7 @@
     .locals 1
 
     .line 12
-    sget v0, Lnl;->n:I
+    sget v0, Lgm;->n:I
 
     add-int/2addr p4, v0
 
@@ -201,7 +201,7 @@
 
     .line 2
     .line 3
-    sget v1, Lnl;->n:I
+    sget v1, Lgm;->n:I
 
     .line 4
     .line 5

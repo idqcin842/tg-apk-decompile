@@ -1,75 +1,40 @@
 package p000;
 
-import android.graphics.Rect;
-import android.view.MotionEvent;
-import android.view.View;
+import android.content.Context;
 import org.telegram.p006ui.Components.ChatActivityEnterView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class iu1 implements View.OnTouchListener {
+public final class iu1 extends f47 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f31244a = 2;
+    /* renamed from: H0 */
+    public final /* synthetic */ byte f31251H0;
 
-    /* renamed from: b */
-    public final Rect f31245b = new Rect();
+    /* renamed from: I0 */
+    public final /* synthetic */ Object f31252I0;
 
-    /* renamed from: c */
-    public final /* synthetic */ vk7 f31246c;
-
-    public iu1(n58 n58Var) {
-        this.f31246c = n58Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ iu1(Object obj, Context context, s7e s7eVar, byte b) {
+        super(context, s7eVar);
+        this.f31251H0 = b;
+        this.f31252I0 = obj;
     }
 
-    @Override // android.view.View.OnTouchListener
-    public final boolean onTouch(View view, MotionEvent motionEvent) {
-        ju1 ju1Var;
-        C1047m8 c1047m8;
-        C1047m8 c1047m82;
-        byte b = this.f31244a;
-        vk7 vk7Var = this.f31246c;
-        Rect rect = this.f31245b;
+    @Override // p000.f47
+    /* renamed from: m */
+    public final void mo6723m(long j) {
+        byte b = this.f31251H0;
+        Object obj = this.f31252I0;
         switch (b) {
             case 0:
-                ChatActivityEnterView chatActivityEnterView = (ChatActivityEnterView) vk7Var;
-                if (motionEvent.getActionMasked() == 0 && (ju1Var = chatActivityEnterView.f51027O0) != null && ju1Var.isShowing()) {
-                    view.getHitRect(rect);
-                    if (!rect.contains((int) motionEvent.getX(), (int) motionEvent.getY())) {
-                        chatActivityEnterView.f51027O0.dismiss();
-                        break;
-                    }
-                }
-                break;
-            case 1:
-                n58 n58Var = (n58) vk7Var;
-                if (motionEvent.getActionMasked() == 0 && (c1047m8 = n58Var.f44476L) != null && c1047m8.isShowing()) {
-                    view.getHitRect(rect);
-                    if (!rect.contains((int) motionEvent.getX(), (int) motionEvent.getY())) {
-                        n58Var.f44476L.mo15361d(true);
-                        break;
-                    }
-                }
+                ((ChatActivityEnterView) obj).setEffectId(j);
                 break;
             default:
-                a78 a78Var = (a78) vk7Var;
-                if (motionEvent.getActionMasked() == 0 && (c1047m82 = a78Var.f619n0) != null && c1047m82.isShowing()) {
-                    view.getHitRect(rect);
-                    if (!rect.contains((int) motionEvent.getX(), (int) motionEvent.getY())) {
-                        a78Var.f619n0.mo15361d(true);
-                        break;
-                    }
-                }
+                ny1 ny1Var = (ny1) obj;
+                rx1 rx1Var = ny1Var.f48644U1;
+                ny1Var.f48664Z1 = j;
+                rx1Var.setEffect(j);
                 break;
         }
-        return false;
-    }
-
-    public iu1(a78 a78Var) {
-        this.f31246c = a78Var;
-    }
-
-    public iu1(ChatActivityEnterView chatActivityEnterView) {
-        this.f31246c = chatActivityEnterView;
     }
 }

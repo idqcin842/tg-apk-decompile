@@ -1,58 +1,54 @@
 package p000;
 
-import android.app.Activity;
-import android.content.Context;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class bhc extends os5 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public class bhc extends ahc {
+    public static final int constructor = -94849324;
 
-    /* renamed from: i1 */
-    public final /* synthetic */ TLRPC.User f5769i1;
-
-    /* renamed from: j1 */
-    public final /* synthetic */ TLRPC.Chat f5770j1;
-
-    /* renamed from: k1 */
-    public final /* synthetic */ String f5771k1;
-
-    /* renamed from: l1 */
-    public final /* synthetic */ TLRPC.InputPeer f5772l1;
-
-    /* renamed from: m1 */
-    public final /* synthetic */ boolean f5773m1;
-
-    /* renamed from: n1 */
-    public final /* synthetic */ boolean f5774n1;
-
-    /* renamed from: o1 */
-    public final /* synthetic */ Activity f5775o1;
-
-    /* renamed from: p1 */
-    public final /* synthetic */ AbstractC1227e f5776p1;
-
-    /* renamed from: q1 */
-    public final /* synthetic */ C0418i5 f5777q1;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public bhc(Context context, TLRPC.Chat chat, TLRPC.User user, TLRPC.Chat chat2, String str, TLRPC.InputPeer inputPeer, boolean z, boolean z2, Activity activity, AbstractC1227e abstractC1227e, C0418i5 c0418i5) {
-        super(context, chat);
-        this.f5769i1 = user;
-        this.f5770j1 = chat2;
-        this.f5771k1 = str;
-        this.f5772l1 = inputPeer;
-        this.f5773m1 = z;
-        this.f5774n1 = z2;
-        this.f5775o1 = activity;
-        this.f5776p1 = abstractC1227e;
-        this.f5777q1 = c0418i5;
+    @Override // org.telegram.tgnet.TLObject
+    public String getName() {
+        return "themeSettings";
     }
 
-    @Override // p000.os5
-    /* renamed from: y0 */
-    public final void mo2771y0() {
-        dhc.m5664b(this.f5769i1, this.f5770j1, this.f5771k1, this.f5772l1, true, this.f5773m1, this.f5774n1, false, this.f5775o1, this.f5776p1, this.f5777q1, false, false, false);
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.message_colors_animated = TLObject.hasFlag(readInt32, 4);
+        this.base_theme = web.m31021a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.accent_color = inputSerializedData.readInt32(z);
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.outbox_accent_color = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.message_colors = Vector.deserializeInt(inputSerializedData, z);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.wallpaper = kqc.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(constructor);
+        int flag = TLObject.setFlag(this.flags, 4, this.message_colors_animated);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        this.base_theme.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.accent_color);
+        if (TLObject.hasFlag(this.flags, 8)) {
+            outputSerializedData.writeInt32(this.outbox_accent_color);
+        }
+        if (TLObject.hasFlag(this.flags, 1)) {
+            Vector.serializeInt(outputSerializedData, this.message_colors);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.wallpaper.serializeToStream(outputSerializedData);
+        }
     }
 }

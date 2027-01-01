@@ -1,23 +1,21 @@
-.class public final synthetic Lgn8;
+.class public final Lgn8;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+.implements Lo3f;
 
 
 # instance fields
-.field public final synthetic a:Lorg/telegram/ui/ProfileActivity;
+.field public a:I
 
-.field public final synthetic b:Landroid/animation/ValueAnimator;
+.field public b:B
 
-.field public final synthetic c:F
-
-.field public final synthetic d:Z
+.field public final synthetic c:Ljn8;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lorg/telegram/ui/ProfileActivity;Landroid/animation/ValueAnimator;FZ)V
+.method public constructor <init>(Ljn8;)V
     .locals 0
 
     .line 1
@@ -26,55 +24,146 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lgn8;->a:Lorg/telegram/ui/ProfileActivity;
+    iput-object p1, p0, Lgn8;->c:Ljn8;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lgn8;->b:Landroid/animation/ValueAnimator;
+    const/4 p1, 0x0
 
     .line 7
+    iput p1, p0, Lgn8;->a:I
+
     .line 8
-    iput p3, p0, Lgn8;->c:F
-
     .line 9
-    .line 10
-    iput-boolean p4, p0, Lgn8;->d:Z
-
-    .line 11
-    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 2
+.method public final a(I)V
+    .locals 5
 
     .line 1
-    sget-object p1, Lorg/telegram/ui/ProfileActivity;->s7:Landroid/graphics/RectF;
+    iget v0, p0, Lgn8;->a:I
 
     .line 2
     .line 3
-    iget-object p1, p0, Lgn8;->a:Lorg/telegram/ui/ProfileActivity;
+    iget-object v1, p0, Lgn8;->c:Ljn8;
 
     .line 4
     .line 5
-    iget-object v0, p0, Lgn8;->b:Landroid/animation/ValueAnimator;
+    iget-boolean v2, v1, Ljn8;->H:Z
 
     .line 6
     .line 7
-    iget v1, p0, Lgn8;->c:F
+    const/4 v3, 0x2
 
     .line 8
+    const/4 v4, 0x1
+
     .line 9
-    iget-boolean p0, p0, Lgn8;->d:Z
+    if-nez v0, :cond_1
 
     .line 10
     .line 11
-    invoke-virtual {p1, v0, v1, p0}, Lorg/telegram/ui/ProfileActivity;->S2(Landroid/animation/ValueAnimator;FZ)V
+    if-gt p1, v2, :cond_0
+
+    .line 12
+    .line 13
+    iput-byte v4, v1, Ljn8;->n:B
+
+    .line 14
+    .line 15
+    goto :goto_0
+
+    .line 16
+    :cond_0
+    iput-byte v3, v1, Ljn8;->n:B
+
+    .line 17
+    .line 18
+    :goto_0
+    invoke-virtual {v1}, Ljn8;->b()V
+
+    .line 19
+    .line 20
+    .line 21
+    return-void
+
+    .line 22
+    :cond_1
+    if-gt p1, v2, :cond_2
+
+    .line 23
+    .line 24
+    iput-byte v4, p0, Lgn8;->b:B
+
+    .line 25
+    .line 26
+    return-void
+
+    .line 27
+    :cond_2
+    iput-byte v3, p0, Lgn8;->b:B
+
+    .line 28
+    .line 29
+    return-void
+.end method
+
+.method public final b(FII)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lgn8;->c:Ljn8;
+
+    .line 2
+    .line 3
+    iput p2, p0, Ljn8;->y:I
+
+    .line 4
+    .line 5
+    iput p1, p0, Ljn8;->x:F
+
+    .line 6
+    .line 7
+    invoke-virtual {p0}, Ljn8;->d()V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method
+
+.method public final c(I)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lgn8;->a:I
+
+    .line 2
+    .line 3
+    if-nez p1, :cond_0
+
+    .line 4
+    .line 5
+    iget-byte p1, p0, Lgn8;->b:B
+
+    .line 6
+    .line 7
+    iget-object p0, p0, Lgn8;->c:Ljn8;
+
+    .line 8
+    .line 9
+    iput-byte p1, p0, Ljn8;->n:B
+
+    .line 10
+    .line 11
+    invoke-virtual {p0}, Ljn8;->b()V
 
     .line 12
     .line 13
     .line 14
+    :cond_0
     return-void
 .end method

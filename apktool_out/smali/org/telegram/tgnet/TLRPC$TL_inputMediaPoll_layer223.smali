@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_inputMediaPoll_layer223;
 .super Lorg/telegram/tgnet/TLRPC$TL_inputMediaPoll;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -49,122 +49,131 @@
 
     .line 6
     .line 7
-    invoke-static {p1, p2}, Lorg/telegram/tgnet/TLRPC$Poll;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;Z)Lorg/telegram/tgnet/TLRPC$Poll;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 8
     .line 9
     .line 10
-    move-result-object v0
+    move-result v0
 
     .line 11
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaPoll;->poll:Lorg/telegram/tgnet/TLRPC$Poll;
+    invoke-static {p1, v0, p2}, Lg8c;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lg8c;
 
     .line 12
     .line 13
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$InputMedia;->flags:I
-
     .line 14
+    move-result-object v0
+
     .line 15
-    const/4 v1, 0x1
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaPoll;->poll:Lg8c;
 
     .line 16
-    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
-
     .line 17
+    iget v0, p0, Lorg/telegram/tgnet/TLRPC$InputMedia;->flags:I
+
     .line 18
     .line 19
-    move-result v0
+    const/4 v1, 0x1
 
     .line 20
-    if-eqz v0, :cond_0
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 21
     .line 22
-    invoke-static {p1, p2}, Lorg/telegram/tgnet/TLRPC$TL_inputMediaPoll;->deserializeLegacyCorrectAnswers(Lorg/telegram/tgnet/InputSerializedData;Z)Ljava/util/ArrayList;
-
     .line 23
-    .line 24
-    .line 25
-    move-result-object v0
+    move-result v0
 
+    .line 24
+    if-eqz v0, :cond_0
+
+    .line 25
     .line 26
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaPoll;->correct_answers:Ljava/util/ArrayList;
+    invoke-static {p1, p2}, Lorg/telegram/tgnet/TLRPC$TL_inputMediaPoll;->deserializeLegacyCorrectAnswers(Lorg/telegram/tgnet/InputSerializedData;Z)Ljava/util/ArrayList;
 
     .line 27
     .line 28
+    .line 29
+    move-result-object v0
+
+    .line 30
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaPoll;->correct_answers:Ljava/util/ArrayList;
+
+    .line 31
+    .line 32
     :cond_0
     iget v0, p0, Lorg/telegram/tgnet/TLRPC$InputMedia;->flags:I
 
-    .line 29
-    .line 30
-    const/4 v1, 0x2
-
-    .line 31
-    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
-
-    .line 32
     .line 33
     .line 34
-    move-result v0
+    const/4 v1, 0x2
 
     .line 35
-    if-eqz v0, :cond_1
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 36
     .line 37
-    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
-
     .line 38
-    .line 39
-    .line 40
-    move-result-object v0
+    move-result v0
 
+    .line 39
+    if-eqz v0, :cond_1
+
+    .line 40
     .line 41
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaPoll;->solution:Ljava/lang/String;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
 
     .line 42
     .line 43
-    :cond_1
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$InputMedia;->flags:I
-
     .line 44
+    move-result-object v0
+
     .line 45
-    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaPoll;->solution:Ljava/lang/String;
 
     .line 46
     .line 47
-    .line 48
-    move-result v0
+    :cond_1
+    iget v0, p0, Lorg/telegram/tgnet/TLRPC$InputMedia;->flags:I
 
+    .line 48
     .line 49
-    if-eqz v0, :cond_2
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 50
     .line 51
-    new-instance v0, Lnw6;
-
     .line 52
+    move-result v0
+
     .line 53
-    const/4 v1, 0x6
+    if-eqz v0, :cond_2
 
     .line 54
-    invoke-direct {v0, v1}, Lnw6;-><init>(B)V
-
     .line 55
+    new-instance v0, Lax6;
+
     .line 56
     .line 57
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
+    const/16 v1, 0xb
 
     .line 58
     .line 59
+    invoke-direct {v0, v1}, Lax6;-><init>(B)V
+
     .line 60
+    .line 61
+    .line 62
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
+
+    .line 63
+    .line 64
+    .line 65
     move-result-object p1
 
-    .line 61
+    .line 66
     iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaPoll;->solution_entities:Ljava/util/ArrayList;
 
-    .line 62
-    .line 63
+    .line 67
+    .line 68
     :cond_2
     return-void
 .end method
@@ -192,7 +201,7 @@
     .line 10
     .line 11
     .line 12
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaPoll;->poll:Lorg/telegram/tgnet/TLRPC$Poll;
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaPoll;->poll:Lg8c;
 
     .line 13
     .line 14

@@ -1,201 +1,336 @@
 package p000;
 
-import android.os.Build;
-import android.os.Environment;
-import android.text.TextUtils;
-import java.io.File;
+import android.content.SharedPreferences;
+import android.graphics.RectF;
+import android.media.MediaMetadataRetriever;
+import android.os.Bundle;
+import android.text.SpannableStringBuilder;
+import android.view.View;
 import java.util.ArrayList;
-import java.util.concurrent.CountDownLatch;
-import org.telegram.messenger.MediaController;
-import org.telegram.tgnet.TLRPC;
+import java.util.Iterator;
+import java.util.concurrent.ExecutorService;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class fk6 implements Runnable {
-
-    /* renamed from: a */
-    public final /* synthetic */ byte f18915a;
-
-    /* renamed from: b */
-    public final /* synthetic */ gk6 f18916b;
-
-    public /* synthetic */ fk6(gk6 gk6Var, byte b) {
-        this.f18915a = b;
-        this.f18916b = gk6Var;
+public abstract /* synthetic */ class fk6 {
+    /* renamed from: A */
+    public static int m7157A(int i, int i2, int i3, int i4) {
+        return ((i * i2) / i3) + i4;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        File file;
-        File file2;
-        byte b = this.f18915a;
-        byte b2 = 0;
-        gk6 gk6Var = this.f18916b;
-        switch (b) {
-            case 0:
-                gk6Var.f23044s.mo745a(gk6Var.f23042n);
-                break;
-            case 1:
-                if (!gk6Var.f23041h) {
-                    gk6Var.f23036b.show();
-                    break;
-                }
-                break;
-            case 2:
-                boolean z = gk6Var.f23045w;
-                C0418i5 c0418i5 = gk6Var.f23035a;
-                ArrayList arrayList = gk6Var.f23037c;
-                try {
-                    byte b3 = 3;
-                    if (Build.VERSION.SDK_INT >= 29) {
-                        int size = arrayList.size();
-                        for (int i = 0; i < size; i++) {
-                            w07 w07Var = (w07) arrayList.get(i);
-                            if (!gk6Var.m9513b(w07Var)) {
-                                String str = w07Var.f78764k.attachPath;
-                                TLRPC.Document m28940F0 = w07Var.m28940F0();
-                                TLRPC.Document document = w07Var.f78743f3;
-                                if (document != null) {
-                                    str = null;
-                                    m28940F0 = document;
-                                }
-                                String m2443C = b84.m2443C(m28940F0);
-                                if (str != null && str.length() > 0 && !new File(str).exists()) {
-                                    str = null;
-                                }
-                                if (TextUtils.isEmpty(str)) {
-                                    b84.m2447H(c0418i5.f28967a);
-                                    TLRPC.MessageMedia m28890n1 = w07.m28890n1(w07Var);
-                                    TLRPC.Document document2 = w07Var.f78743f3;
-                                    if (document2 != null) {
-                                        file2 = b84.m2451L(document2, null, false, true);
-                                    } else {
-                                        File m2454O = b84.m2454O(w07Var.f78764k, false, true);
-                                        if (m28890n1 instanceof TLRPC.TL_messageMediaDocument) {
-                                            TLRPC.TL_messageMediaDocument tL_messageMediaDocument = (TLRPC.TL_messageMediaDocument) m28890n1;
-                                            if (!tL_messageMediaDocument.alt_documents.isEmpty()) {
-                                                file2 = b84.m2451L(tL_messageMediaDocument.alt_documents.get(0), null, false, true);
-                                            }
-                                        }
-                                        file2 = m2454O;
-                                    }
-                                    str = file2.toString();
-                                }
-                                File file3 = new File(str);
-                                if (!file3.exists()) {
-                                    gk6Var.f23043r = new CountDownLatch(1);
-                                    AbstractC1097nl.m16739e3(new oj6(gk6Var, w07Var, b3));
-                                    gk6Var.f23043r.await();
-                                }
-                                if (!gk6Var.f23040f) {
-                                    if (!file3.exists()) {
-                                        b84.m2447H(c0418i5.f28967a);
-                                        file3 = b84.m2451L(w07Var.f78764k, null, true, true);
-                                        StringBuilder sb = new StringBuilder();
-                                        sb.append("saving file: correcting path from ");
-                                        sb.append(str);
-                                        sb.append(" to ");
-                                        sb.append(file3 == null ? null : file3.getAbsolutePath());
-                                        f84.m7247b(sb.toString());
-                                    }
-                                    if (file3 != null && file3.exists()) {
-                                        MediaController.m18030h0(z ? 3 : 2, file3, m2443C);
-                                        gk6Var.f23042n++;
-                                    }
-                                }
-                            }
-                        }
-                    } else {
-                        File externalStoragePublicDirectory = z ? Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_MUSIC) : Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS);
-                        externalStoragePublicDirectory.mkdir();
-                        int size2 = arrayList.size();
-                        for (int i2 = 0; i2 < size2; i2++) {
-                            w07 w07Var2 = (w07) arrayList.get(i2);
-                            if (!gk6Var.m9513b(w07Var2)) {
-                                TLRPC.Document m28940F02 = w07Var2.m28940F0();
-                                TLRPC.Document document3 = w07Var2.f78743f3;
-                                if (document3 != null) {
-                                    m28940F02 = document3;
-                                }
-                                String m2443C2 = b84.m2443C(m28940F02);
-                                File file4 = new File(externalStoragePublicDirectory, m2443C2);
-                                if (file4.exists()) {
-                                    int lastIndexOf = m2443C2.lastIndexOf(46);
-                                    for (int i3 = 0; i3 < 10; i3++) {
-                                        file4 = new File(externalStoragePublicDirectory, lastIndexOf != -1 ? m2443C2.substring(0, lastIndexOf) + "(" + (i3 + 1) + ")" + m2443C2.substring(lastIndexOf) : m2443C2 + "(" + (i3 + 1) + ")");
-                                        if (file4.exists()) {
-                                        }
-                                    }
-                                }
-                                if (!file4.exists()) {
-                                    file4.createNewFile();
-                                }
-                                String str2 = w07Var2.f78764k.attachPath;
-                                if (w07Var2.f78743f3 != null) {
-                                    str2 = null;
-                                }
-                                if (str2 != null && str2.length() > 0 && !new File(str2).exists()) {
-                                    str2 = null;
-                                }
-                                if (w07Var2.f78743f3 != null) {
-                                    b84.m2447H(c0418i5.f28967a);
-                                    file = b84.m2451L(w07Var2.f78743f3, null, false, true);
-                                } else {
-                                    if (str2 == null || str2.length() == 0) {
-                                        b84.m2447H(c0418i5.f28967a);
-                                        str2 = b84.m2454O(w07Var2.f78764k, false, true).toString();
-                                    }
-                                    file = new File(str2);
-                                }
-                                if (!file.exists()) {
-                                    gk6Var.f23043r = new CountDownLatch(1);
-                                    AbstractC1097nl.m16739e3(new oj6((Object) gk6Var, (Object) w07Var2, (byte) 3));
-                                    gk6Var.f23043r.await();
-                                }
-                                if (file.exists()) {
-                                    gk6Var.m9512a(file, file4, w07Var2.m29122u1());
-                                    gk6Var.f23042n++;
-                                }
-                            }
-                        }
-                    }
-                    if (gk6Var.f23038d.isEmpty()) {
-                        AbstractC1097nl.m16739e3(new fk6(gk6Var, (byte) 4));
-                        break;
-                    }
-                } catch (Exception e) {
-                    f84.m7252g(e);
-                    return;
-                }
-                break;
-            case 3:
-                try {
-                    gk6Var.f23036b.dismiss();
-                    break;
-                } catch (Exception e2) {
-                    f84.m7252g(e2);
-                    return;
-                }
-            default:
-                DialogC1536sd dialogC1536sd = gk6Var.f23036b;
-                C0418i5 c0418i52 = gk6Var.f23035a;
-                try {
-                    if (dialogC1536sd.isShowing()) {
-                        dialogC1536sd.dismiss();
-                    } else {
-                        gk6Var.f23041h = true;
-                    }
-                    if (gk6Var.f23044s != null) {
-                        AbstractC1097nl.m16739e3(new fk6(gk6Var, b2));
-                    }
-                } catch (Exception e3) {
-                    f84.m7252g(e3);
-                }
-                int i4 = c0418i52.f28967a;
-                zk7.m32464f(i4).m32476n(gk6Var, zk7.f90674Z1);
-                zk7.m32464f(i4).m32476n(gk6Var, zk7.f90667Y1);
-                zk7.m32464f(i4).m32476n(gk6Var, zk7.f90681a2);
-                break;
+    /* renamed from: B */
+    public static float m7158B(float f, float f2, float f3, float f4) {
+        return Math.min(f4, (f / f2) + f3);
+    }
+
+    /* renamed from: C */
+    public static /* synthetic */ String m7159C(int i) {
+        if (i == 1) {
+            return "PAID";
         }
+        if (i == 2) {
+            return "CANCELLED";
+        }
+        if (i == 3) {
+            return "PENDING";
+        }
+        if (i == 4) {
+            return "FAILED";
+        }
+        throw null;
+    }
+
+    /* renamed from: D */
+    public static /* synthetic */ int m7160D(String str) {
+        if (str == null) {
+            omf.m18727j("Name is null");
+            return 0;
+        }
+        if (str.equals("GET")) {
+            return 1;
+        }
+        if (str.equals("PUT")) {
+            return 2;
+        }
+        if (str.equals("POST")) {
+            return 3;
+        }
+        if (str.equals("DELETE")) {
+            return 4;
+        }
+        if (str.equals("HEAD")) {
+            return 5;
+        }
+        if (str.equals("OPTIONS")) {
+            return 6;
+        }
+        if (str.equals("TRACE")) {
+            return 7;
+        }
+        if (str.equals("CONNECT")) {
+            return 8;
+        }
+        if (str.equals("PATCH")) {
+            return 9;
+        }
+        if (str.equals("PROPFIND")) {
+            return 10;
+        }
+        if (str.equals("PROPPATCH")) {
+            return 11;
+        }
+        if (str.equals("MKCOL")) {
+            return 12;
+        }
+        if (str.equals("MOVE")) {
+            return 13;
+        }
+        if (str.equals("COPY")) {
+            return 14;
+        }
+        if (str.equals("LOCK")) {
+            return 15;
+        }
+        if (str.equals("UNLOCK")) {
+            return 16;
+        }
+        kp5.m14729j("No enum constant fi.iki.elonen.NanoHTTPD.Method.".concat(str));
+        return 0;
+    }
+
+    /* renamed from: a */
+    public static void m7161a(d07 d07Var, RectF rectF) {
+        View menuLiftedView = d07Var.getMenuLiftedView();
+        rectF.set(0.0f, 0.0f, menuLiftedView.getWidth(), menuLiftedView.getHeight());
+    }
+
+    /* renamed from: b */
+    public static int m7162b(String str) {
+        if (str == null) {
+            return 0;
+        }
+        try {
+            return m7160D(str);
+        } catch (IllegalArgumentException unused) {
+            return 0;
+        }
+    }
+
+    /* renamed from: c */
+    public static /* synthetic */ String m7163c(int i) {
+        switch (i) {
+            case 1:
+                return "Switching Protocols";
+            case 2:
+                return "OK";
+            case 3:
+                return "Created";
+            case 4:
+                return "Accepted";
+            case 5:
+                return "No Content";
+            case 6:
+                return "Partial Content";
+            case 7:
+                return "Multi-Status";
+            case 8:
+                return "Moved Permanently";
+            case 9:
+                return "Found";
+            case 10:
+                return "See Other";
+            case 11:
+                return "Not Modified";
+            case 12:
+                return "Temporary Redirect";
+            case 13:
+                return "Bad Request";
+            case 14:
+                return "Unauthorized";
+            case 15:
+                return "Forbidden";
+            case 16:
+                return "Not Found";
+            case 17:
+                return "Method Not Allowed";
+            case 18:
+                return "Not Acceptable";
+            case 19:
+                return "Request Timeout";
+            case 20:
+                return "Conflict";
+            case 21:
+                return "Gone";
+            case 22:
+                return "Length Required";
+            case 23:
+                return "Precondition Failed";
+            case 24:
+                return "Payload Too Large";
+            case 25:
+                return "Unsupported Media Type";
+            case 26:
+                return "Requested Range Not Satisfiable";
+            case 27:
+                return "Expectation Failed";
+            case 28:
+                return "Too Many Requests";
+            case 29:
+                return "Internal Server Error";
+            case xm7.f86596R /* 30 */:
+                return "Not Implemented";
+            case 31:
+                return "Service Unavailable";
+            case 32:
+                return "HTTP Version Not Supported";
+            default:
+                throw null;
+        }
+    }
+
+    /* renamed from: d */
+    public static float m7164d(float f, float f2, float f3, float f4) {
+        return ((f * f2) / f3) + f4;
+    }
+
+    /* renamed from: e */
+    public static int m7165e(float f, int i, int i2) {
+        return Math.max(i2, AbstractC0361gm.m8796M(f) + i);
+    }
+
+    /* renamed from: f */
+    public static int m7166f(int i, int i2, int i3, int i4) {
+        return ji2.m13351h(i) + i2 + i3 + i4;
+    }
+
+    /* renamed from: g */
+    public static int m7167g(int i, int i2, int i3, ArrayList arrayList) {
+        arrayList.add(Integer.valueOf(i));
+        return i2 + i3;
+    }
+
+    /* renamed from: h */
+    public static int m7168h(String str, String str2, SharedPreferences sharedPreferences, int i) {
+        return sharedPreferences.getInt(str + str2, i);
+    }
+
+    /* renamed from: i */
+    public static y49 m7169i(View view, View view2, int i, int i2) {
+        view.setLayoutParams(new a69(i, i2));
+        return new y49(view2);
+    }
+
+    /* renamed from: j */
+    public static SharedPreferences.Editor m7170j(SharedPreferences.Editor editor, String str, String str2, String str3, String str4) {
+        return editor.remove(str).remove(str2).remove(str3).remove(str4);
+    }
+
+    /* renamed from: k */
+    public static Bundle m7171k(long j, String str) {
+        Bundle bundle = new Bundle();
+        bundle.putLong(str, j);
+        return bundle;
+    }
+
+    /* renamed from: l */
+    public static ClassCastException m7172l(Iterator it) {
+        it.next().getClass();
+        return new ClassCastException();
+    }
+
+    /* renamed from: m */
+    public static String m7173m(long j, char c, StringBuilder sb) {
+        sb.append(x96.m31717E(j, c));
+        return sb.toString();
+    }
+
+    /* renamed from: n */
+    public static String m7174n(long j, String str) {
+        return str + j;
+    }
+
+    /* renamed from: o */
+    public static String m7175o(String str, String str2, String str3) {
+        return str + str2 + str3;
+    }
+
+    /* renamed from: p */
+    public static String m7176p(String str, String str2, String str3, StringBuilder sb) {
+        sb.append(str);
+        sb.append(str2);
+        sb.append(str3);
+        return sb.toString();
+    }
+
+    /* renamed from: q */
+    public static String m7177q(StringBuilder sb, long j, String str) {
+        sb.append(j);
+        sb.append(str);
+        return sb.toString();
+    }
+
+    /* renamed from: r */
+    public static ArrayList m7178r(jg6 jg6Var, long j) {
+        ArrayList arrayList = new ArrayList();
+        jg6Var.m13139k(j, arrayList);
+        return arrayList;
+    }
+
+    /* renamed from: s */
+    public static ArrayList m7179s(h27 h27Var) {
+        ArrayList arrayList = new ArrayList();
+        arrayList.add(h27Var);
+        return arrayList;
+    }
+
+    /* renamed from: t */
+    public static /* synthetic */ void m7180t(MediaMetadataRetriever mediaMetadataRetriever) {
+        if (mediaMetadataRetriever instanceof AutoCloseable) {
+            mediaMetadataRetriever.close();
+        } else {
+            if (mediaMetadataRetriever instanceof ExecutorService) {
+                throw null;
+            }
+            if (tj8.m27878A(mediaMetadataRetriever)) {
+                mediaMetadataRetriever.release();
+            } else {
+                vr8.m30339c();
+            }
+        }
+    }
+
+    /* renamed from: u */
+    public static void m7181u(String str, String str2, int i, Object[] objArr, SpannableStringBuilder spannableStringBuilder) {
+        spannableStringBuilder.append((CharSequence) AbstractC0361gm.m8854X2(x96.m31752a0(str, str2, i, objArr)));
+    }
+
+    /* renamed from: v */
+    public static void m7182v(StringBuilder sb, char c, char c2, int i) {
+        sb.append(c);
+        sb.append(c2);
+        sb.append(x96.m31732M0(i, null));
+    }
+
+    /* renamed from: w */
+    public static void m7183w(StringBuilder sb, String str, String str2, String str3, String str4) {
+        sb.append(str);
+        sb.append(str2);
+        sb.append(str3);
+        sb.append(str4);
+    }
+
+    /* renamed from: x */
+    public static boolean m7184x(String str, long j, SharedPreferences sharedPreferences, boolean z) {
+        return sharedPreferences.getBoolean(str + j, z);
+    }
+
+    /* renamed from: y */
+    public static float m7185y(float f, float f2, float f3, float f4) {
+        return Math.max(f4, Math.min(f3, f / f2));
+    }
+
+    /* renamed from: z */
+    public static int m7186z(float f, int i, int i2) {
+        return (i - AbstractC0361gm.m8796M(f)) - i2;
     }
 }

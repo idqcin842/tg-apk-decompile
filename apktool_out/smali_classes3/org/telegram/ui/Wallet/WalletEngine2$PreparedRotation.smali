@@ -1,6 +1,6 @@
 .class Lorg/telegram/ui/Wallet/WalletEngine2$PreparedRotation;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -17,9 +17,9 @@
 # instance fields
 .field final newPublicKey:[B
 
-.field final newSecretPhrase:Lgz4;
+.field final newSecretPhrase:Lx25;
 
-.field final transfer:Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;
+.field final transfer:Ld1e;
 
 
 # direct methods
@@ -74,24 +74,24 @@
     .line 21
     .line 22
     .line 23
-    iget-object p1, v1, Lorg/telegram/ui/Wallet/WalletEngine2$PreparedSend;->transfer:Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;
+    iget-object p1, v1, Lorg/telegram/ui/Wallet/WalletEngine2$PreparedSend;->transfer:Ld1e;
 
     .line 24
     .line 25
-    iput-object p1, p0, Lorg/telegram/ui/Wallet/WalletEngine2$PreparedRotation;->transfer:Lorg/telegram/tgnet/tl/TL_wallet$sendTransfer;
+    iput-object p1, p0, Lorg/telegram/ui/Wallet/WalletEngine2$PreparedRotation;->transfer:Ld1e;
 
     .line 26
     .line 27
-    new-instance p1, Lgz4;
+    new-instance p1, Lx25;
 
     .line 28
     .line 29
-    invoke-direct {p1, p3}, Lgz4;-><init>([B)V
+    invoke-direct {p1, p3}, Lx25;-><init>([B)V
 
     .line 30
     .line 31
     .line 32
-    iput-object p1, p0, Lorg/telegram/ui/Wallet/WalletEngine2$PreparedRotation;->newSecretPhrase:Lgz4;
+    iput-object p1, p0, Lorg/telegram/ui/Wallet/WalletEngine2$PreparedRotation;->newSecretPhrase:Lx25;
 
     .line 33
     .line 34

@@ -1,16 +1,16 @@
 .class public final Landroidx/lifecycle/ProcessLifecycleInitializer;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lem5;
+.implements Lpo5;
 
 
 # annotations
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "Lem5;"
+        "Lpo5;"
     }
 .end annotation
 
@@ -34,7 +34,7 @@
     .locals 0
 
     .line 1
-    sget-object p0, Lgy3;->a:Lgy3;
+    sget-object p0, Lkz3;->a:Lkz3;
 
     .line 2
     .line 3
@@ -50,7 +50,7 @@
     .line 2
     .line 3
     .line 4
-    invoke-static {p1}, Lot6;->S(Landroid/content/Context;)Lot6;
+    invoke-static {p1}, Liv6;->M(Landroid/content/Context;)Liv6;
 
     .line 5
     .line 6
@@ -63,7 +63,7 @@
     .line 9
     .line 10
     .line 11
-    iget-object p0, p0, Lot6;->c:Ljava/lang/Object;
+    iget-object p0, p0, Liv6;->c:Ljava/lang/Object;
 
     .line 12
     .line 13
@@ -87,7 +87,7 @@
 
     .line 22
     .line 23
-    sget-object p0, Ljz5;->a:Ljava/util/concurrent/atomic/AtomicBoolean;
+    sget-object p0, Lt16;->a:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     .line 24
     .line 25
@@ -123,11 +123,11 @@
 
     .line 40
     .line 41
-    new-instance v0, Liz5;
+    new-instance v0, Ls16;
 
     .line 42
     .line 43
-    invoke-direct {v0}, Liz5;-><init>()V
+    invoke-direct {v0}, Ls16;-><init>()V
 
     .line 44
     .line 45
@@ -138,7 +138,7 @@
     .line 48
     .line 49
     :cond_0
-    sget-object p0, Lbm8;->r:Lbm8;
+    sget-object p0, Lsn8;->r:Lsn8;
 
     .line 50
     .line 51
@@ -156,19 +156,19 @@
     .line 57
     .line 58
     .line 59
-    iput-object v0, p0, Lbm8;->e:Landroid/os/Handler;
+    iput-object v0, p0, Lsn8;->e:Landroid/os/Handler;
 
     .line 60
     .line 61
-    iget-object v0, p0, Lbm8;->f:Lpz5;
+    iget-object v0, p0, Lsn8;->f:Lz16;
 
     .line 62
     .line 63
-    sget-object v1, Ldz5;->ON_CREATE:Ldz5;
+    sget-object v1, Ln16;->ON_CREATE:Ln16;
 
     .line 64
     .line 65
-    invoke-virtual {v0, v1}, Lpz5;->e(Ldz5;)V
+    invoke-virtual {v0, v1}, Lz16;->e(Ln16;)V
 
     .line 66
     .line 67
@@ -190,11 +190,11 @@
 
     .line 76
     .line 77
-    new-instance v0, Lzl8;
+    new-instance v0, Lrn8;
 
     .line 78
     .line 79
-    invoke-direct {v0, p0}, Lzl8;-><init>(Lbm8;)V
+    invoke-direct {v0, p0}, Lrn8;-><init>(Lsn8;)V
 
     .line 80
     .line 81
@@ -212,7 +212,7 @@
 
     .line 87
     .line 88
-    invoke-static {p0}, Lwdb;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
 
     .line 89
     .line 90

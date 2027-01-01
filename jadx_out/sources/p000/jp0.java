@@ -1,529 +1,361 @@
 package p000;
 
 import android.content.Context;
-import android.graphics.Bitmap;
-import android.os.Bundle;
-import android.view.ViewGroup;
+import android.graphics.Canvas;
+import android.graphics.Rect;
+import android.graphics.RectF;
+import android.view.View;
 import android.widget.FrameLayout;
-import android.widget.LinearLayout;
-import java.io.File;
-import org.telegram.messenger.Utilities;
-import org.telegram.tgnet.ConnectionsManager;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
-import org.webrtc.MediaStreamTrack;
+import java.util.Arrays;
+import java.util.Locale;
+import org.json.JSONObject;
+import p003j$.util.concurrent.ConcurrentHashMap;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class jp0 extends mv0 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class jp0 extends FrameLayout implements ymf, th5 {
 
-    /* renamed from: O1 */
-    public final int f34722O1;
+    /* renamed from: H */
+    public boolean f34869H;
 
-    /* renamed from: P1 */
-    public final String f34723P1;
+    /* renamed from: I */
+    public boolean f34870I;
 
-    /* renamed from: Q1 */
-    public p5c f34724Q1;
+    /* renamed from: J */
+    public boolean f34871J;
 
-    /* renamed from: R1 */
-    public final gp0 f34725R1;
+    /* renamed from: a */
+    public final int f34872a;
 
-    /* renamed from: S1 */
-    public boolean f34726S1;
+    /* renamed from: b */
+    public final long f34873b;
 
-    /* renamed from: T1 */
-    public boolean f34727T1;
+    /* renamed from: c */
+    public final s7e f34874c;
 
-    /* renamed from: U1 */
-    public final C1409p f34728U1;
+    /* renamed from: d */
+    public final bh6 f34875d;
 
-    /* renamed from: V1 */
-    public int f34729V1;
+    /* renamed from: e */
+    public final zmf f34876e;
 
-    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r11v1 */
-    /* JADX WARN: Type inference failed for: r11v11 */
-    /* JADX WARN: Type inference failed for: r11v2, types: [boolean, int] */
-    public jp0(Context context, int i, long j, TLRPC.TL_messages_preparedInlineMessage tL_messages_preparedInlineMessage, File file, TLRPC.WebPage webPage, ckb ckbVar, zq0 zq0Var, C1409p c1409p) {
-        super(context, null, false, false, ckbVar);
-        ?? r11;
-        int i2;
-        ip0 m13468T0;
-        String str;
-        String absolutePath;
-        boolean z;
-        char c;
-        TLRPC.TL_document tL_document;
-        TLRPC.TL_photo tL_photo;
-        int i3;
-        TLRPC.TL_photo tL_photo2;
-        this.f34726S1 = false;
-        this.f34727T1 = false;
-        this.f34722O1 = i;
-        this.f34723P1 = r7c.m23393r(d97.m5125s1(i).m5272X1(Long.valueOf(j)));
-        this.f34728U1 = c1409p;
-        m15926O0();
-        this.f43480y1 = AbstractC1097nl.m16645M(4.0f);
-        this.f43481z1 = AbstractC1097nl.m16645M(-10.0f);
-        TLRPC.BotInlineResult botInlineResult = tL_messages_preparedInlineMessage.result;
-        if (file != null && file.exists() && webPage == null) {
-            str = botInlineResult.type;
-            absolutePath = file.getAbsolutePath();
-            str.getClass();
-            z = true;
-            switch (str) {
-                case "sticker":
-                case "gif":
-                case "file":
-                case "audio":
-                case "video":
-                case "voice":
-                    TLRPC.TL_document tL_document2 = new TLRPC.TL_document();
-                    tL_document2.f50268id = 0L;
-                    tL_document2.size = 0L;
-                    tL_document2.dc_id = 0;
-                    tL_document2.mime_type = botInlineResult.content.mime_type;
-                    tL_document2.file_reference = new byte[0];
-                    tL_document2.date = ConnectionsManager.getInstance(i).getCurrentTime();
-                    TLRPC.TL_documentAttributeFilename tL_documentAttributeFilename = new TLRPC.TL_documentAttributeFilename();
-                    tL_document2.attributes.add(tL_documentAttributeFilename);
-                    switch (str.hashCode()) {
-                        case -1890252483:
-                            if (str.equals("sticker")) {
-                                c = 0;
-                                break;
-                            }
-                            c = 65535;
-                            break;
-                        case 102340:
-                            if (str.equals("gif")) {
-                                c = 1;
-                                break;
-                            }
-                            c = 65535;
-                            break;
-                        case 3143036:
-                            if (str.equals("file")) {
-                                c = 2;
-                                break;
-                            }
-                            c = 65535;
-                            break;
-                        case 93166550:
-                            if (str.equals(MediaStreamTrack.AUDIO_TRACK_KIND)) {
-                                c = 3;
-                                break;
-                            }
-                            c = 65535;
-                            break;
-                        case 112202875:
-                            if (str.equals(MediaStreamTrack.VIDEO_TRACK_KIND)) {
-                                c = 4;
-                                break;
-                            }
-                            c = 65535;
-                            break;
-                        case 112386354:
-                            if (str.equals("voice")) {
-                                c = 5;
-                                break;
-                            }
-                            c = 65535;
-                            break;
-                        default:
-                            c = 65535;
-                            break;
-                    }
-                    switch (c) {
-                        case 0:
-                            TLRPC.TL_documentAttributeSticker tL_documentAttributeSticker = new TLRPC.TL_documentAttributeSticker();
-                            tL_documentAttributeSticker.alt = "";
-                            tL_documentAttributeSticker.stickerset = new TLRPC.TL_inputStickerSetEmpty();
-                            tL_document2.attributes.add(tL_documentAttributeSticker);
-                            TLRPC.TL_documentAttributeImageSize tL_documentAttributeImageSize = new TLRPC.TL_documentAttributeImageSize();
-                            int[] m28876h1 = w07.m28876h1(botInlineResult);
-                            tL_documentAttributeImageSize.f50271w = m28876h1[0];
-                            tL_documentAttributeImageSize.f50270h = m28876h1[1];
-                            tL_document2.attributes.add(tL_documentAttributeImageSize);
-                            tL_documentAttributeFilename.file_name = "sticker.webp";
-                            try {
-                                if (botInlineResult.thumb != null) {
-                                    Bitmap m26757H = uj5.m26757H(new File(b84.m2441A(4), Utilities.m18146a(botInlineResult.thumb.url) + "." + uj5.m26778x(botInlineResult.thumb.url, "webp")).getAbsolutePath(), null, 90.0f, 90.0f, true);
-                                    if (m26757H != null) {
-                                        TLRPC.PhotoSize m26761V = uj5.m26761V(m26757H, 90.0f, 90.0f, 55, false);
-                                        if (m26761V != null) {
-                                            tL_document2.thumbs.add(m26761V);
-                                            tL_document2.flags |= 1;
-                                        }
-                                        m26757H.recycle();
-                                        break;
-                                    }
-                                }
-                            } catch (Throwable th) {
-                                f84.m7252g(th);
-                                break;
-                            }
-                            break;
-                        case 1:
-                            tL_documentAttributeFilename.file_name = "animation.gif";
-                            if (!absolutePath.endsWith("mp4")) {
-                                tL_document2.mime_type = "image/gif";
-                                break;
-                            } else {
-                                tL_document2.mime_type = "video/mp4";
-                                tL_document2.attributes.add(new TLRPC.TL_documentAttributeAnimated());
-                                break;
-                            }
-                        case 2:
-                            int lastIndexOf = botInlineResult.content.mime_type.lastIndexOf(47);
-                            if (lastIndexOf == -1) {
-                                tL_documentAttributeFilename.file_name = "file";
-                                break;
-                            } else {
-                                tL_documentAttributeFilename.file_name = "file.".concat(botInlineResult.content.mime_type.substring(lastIndexOf + 1));
-                                break;
-                            }
-                        case 3:
-                            TLRPC.TL_documentAttributeAudio tL_documentAttributeAudio = new TLRPC.TL_documentAttributeAudio();
-                            tL_documentAttributeAudio.duration = w07.m28869g1(botInlineResult);
-                            tL_documentAttributeAudio.title = botInlineResult.title;
-                            int i4 = tL_documentAttributeAudio.flags;
-                            tL_documentAttributeAudio.flags = i4 | 1;
-                            String str2 = botInlineResult.description;
-                            if (str2 != null) {
-                                tL_documentAttributeAudio.performer = str2;
-                                tL_documentAttributeAudio.flags = i4 | 3;
-                            }
-                            tL_documentAttributeFilename.file_name = "audio.mp3";
-                            tL_document2.attributes.add(tL_documentAttributeAudio);
-                            break;
-                        case 4:
-                            tL_documentAttributeFilename.file_name = "video.mp4";
-                            TLRPC.TL_documentAttributeVideo tL_documentAttributeVideo = new TLRPC.TL_documentAttributeVideo();
-                            int[] m28876h12 = w07.m28876h1(botInlineResult);
-                            tL_documentAttributeVideo.f50271w = m28876h12[0];
-                            tL_documentAttributeVideo.f50270h = m28876h12[1];
-                            tL_documentAttributeVideo.duration = w07.m28869g1(botInlineResult);
-                            tL_documentAttributeVideo.supports_streaming = true;
-                            tL_document2.attributes.add(tL_documentAttributeVideo);
-                            try {
-                                if (botInlineResult.thumb != null) {
-                                    Bitmap m26757H2 = uj5.m26757H(new File(b84.m2441A(4), Utilities.m18146a(botInlineResult.thumb.url) + "." + uj5.m26778x(botInlineResult.thumb.url, "jpg")).getAbsolutePath(), null, 90.0f, 90.0f, true);
-                                    if (m26757H2 != null) {
-                                        TLRPC.PhotoSize m26761V2 = uj5.m26761V(m26757H2, 90.0f, 90.0f, 55, false);
-                                        if (m26761V2 != null) {
-                                            tL_document2.thumbs.add(m26761V2);
-                                            tL_document2.flags |= 1;
-                                        }
-                                        m26757H2.recycle();
-                                        break;
-                                    }
-                                }
-                            } catch (Throwable th2) {
-                                f84.m7252g(th2);
-                                break;
-                            }
-                            break;
-                        case 5:
-                            TLRPC.TL_documentAttributeAudio tL_documentAttributeAudio2 = new TLRPC.TL_documentAttributeAudio();
-                            tL_documentAttributeAudio2.duration = w07.m28869g1(botInlineResult);
-                            tL_documentAttributeAudio2.voice = true;
-                            tL_documentAttributeFilename.file_name = "audio.ogg";
-                            tL_document2.attributes.add(tL_documentAttributeAudio2);
-                            break;
-                    }
-                    if (tL_documentAttributeFilename.file_name == null) {
-                        tL_documentAttributeFilename.file_name = "file";
-                    }
-                    if (tL_document2.mime_type == null) {
-                        tL_document2.mime_type = "application/octet-stream";
-                    }
-                    if (tL_document2.thumbs.isEmpty()) {
-                        TLRPC.TL_photoSize tL_photoSize = new TLRPC.TL_photoSize();
-                        int[] m28876h13 = w07.m28876h1(botInlineResult);
-                        tL_photoSize.f50293w = m28876h13[0];
-                        z = true;
-                        tL_photoSize.f50292h = m28876h13[1];
-                        tL_photoSize.size = 0;
-                        tL_photoSize.location = new TLRPC.TL_fileLocationUnavailable();
-                        tL_photoSize.type = "x";
-                        tL_document2.thumbs.add(tL_photoSize);
-                        tL_document2.flags |= 1;
-                    } else {
-                        z = true;
-                    }
-                    tL_document = tL_document2;
-                    tL_photo = null;
-                    break;
-                case "photo":
-                    if (file.exists()) {
-                        i3 = 0;
-                        tL_photo2 = h5a.m10147B(i).m10223z(absolutePath, null, false);
-                    } else {
-                        i3 = 0;
-                        tL_photo2 = null;
-                    }
-                    if (tL_photo2 == null) {
-                        tL_photo2 = new TLRPC.TL_photo();
-                        tL_photo2.date = ConnectionsManager.getInstance(i).getCurrentTime();
-                        tL_photo2.file_reference = new byte[i3];
-                        TLRPC.TL_photoSize tL_photoSize2 = new TLRPC.TL_photoSize();
-                        int[] m28876h14 = w07.m28876h1(botInlineResult);
-                        tL_photoSize2.f50293w = m28876h14[i3];
-                        tL_photoSize2.f50292h = m28876h14[1];
-                        tL_photoSize2.size = 1;
-                        tL_photoSize2.location = new TLRPC.TL_fileLocationUnavailable();
-                        tL_photoSize2.type = "x";
-                        tL_photo2.sizes.add(tL_photoSize2);
-                    }
-                    tL_photo = tL_photo2;
-                    tL_document = null;
-                    z = true;
-                    break;
-                default:
-                    tL_photo = null;
-                    tL_document = null;
-                    break;
-            }
-            i2 = i;
-            r11 = z;
-            m13468T0 = m13468T0(i2, j, botInlineResult, tL_photo, tL_document, null);
-        } else {
-            r11 = 1;
-            i2 = i;
-            m13468T0 = m13468T0(i2, j, botInlineResult, null, null, webPage);
-        }
-        ip0 ip0Var = m13468T0;
-        ai1 ai1Var = new ai1(ckbVar, context, false);
-        ai1Var.setDelegate(new dp0());
-        ai1Var.setCustomText(s76.m24195M0(2131752953, null));
-        ep0 ep0Var = new ep0(context, i2);
-        ep0Var.setDelegate(new fp0());
-        ep0Var.mo8758w3(ip0Var, null, false, false, false, false);
-        LinearLayout m26549i = ug9.m26549i(context, r11);
-        m26549i.addView(ai1Var, ame.m1248o(-1, -2));
-        m26549i.addView(ep0Var, ame.m1248o(-1, -2));
-        gp0 gp0Var = new gp0(context, null);
-        this.f34725R1 = gp0Var;
-        gp0Var.m7621P(hk8.m10719d(null, i2, j, gkb.f23248I.m7660o()));
-        gp0Var.addView(m26549i, ame.m1237d(-1, -1.0f, zk7.f90513C1, 4.0f, 8.0f, 4.0f, 8.0f));
+    /* renamed from: f */
+    public final C0243de f34877f;
+
+    /* renamed from: h */
+    public final C1453qb f34878h;
+
+    /* renamed from: n */
+    public final FrameLayout f34879n;
+
+    /* renamed from: r */
+    public final s21 f34880r;
+
+    /* renamed from: s */
+    public final int f34881s;
+
+    /* renamed from: w */
+    public umf f34882w;
+
+    /* renamed from: x */
+    public final Rect f34883x;
+
+    /* renamed from: y */
+    public int f34884y;
+
+    public jp0(Context context, int i, long j, s7e s7eVar, bh6 bh6Var) {
+        super(context);
+        this.f34883x = new Rect();
+        this.f34870I = true;
+        this.f34872a = i;
+        this.f34873b = j;
+        this.f34874c = s7eVar;
+        this.f34875d = bh6Var;
+        this.f34876e = new zmf(this, AbstractC0361gm.f23078p);
+        this.f34881s = w7e.m30895u0(w7e.f81467X5, s7eVar);
+        C0243de c0243de = new C0243de(context, bh6Var);
+        this.f34877f = c0243de;
+        c0243de.setFillViewport(true);
+        c0243de.setVerticalScrollBarEnabled(false);
+        c0243de.setOverScrollMode(2);
+        C1453qb c1453qb = new C1453qb((byte) 2, context, this);
+        this.f34878h = c1453qb;
+        c0243de.addView(c1453qb, new FrameLayout.LayoutParams(-1, -2));
+        addView(c0243de, zch.m33987c(-1.0f, -1));
         FrameLayout frameLayout = new FrameLayout(context);
-        a21 m6859i = eqb.m6859i(24, ckbVar, context, r11);
-        m6859i.m130i(s76.m24195M0(2131752952, null), false, r11);
-        m6859i.setOnClickListener(new wo0(this, tL_messages_preparedInlineMessage, c1409p, i2, j, zq0Var));
-        frameLayout.addView(m6859i, ame.m1237d(-1, 48.0f, zk7.f90513C1, 10.0f, 10.0f, 10.0f, 10.0f));
-        ViewGroup viewGroup = this.f40346b;
-        int i5 = this.f40377s0;
-        viewGroup.addView(frameLayout, ame.m1239f(-2.0f, -1, 87, i5, 0, i5, 0));
-        h49 h49Var = this.f43465j1;
-        int i6 = this.f40377s0;
-        h49Var.setPadding(i6, 0, i6, AbstractC1097nl.m16645M(68.0f) + r11);
-        this.f43465j1.m10133y1();
-        int i7 = gkb.f23670a7;
-        m15160o0(gkb.m9653w0(i7, this.f40306H0));
-        m15145H(i7);
-        this.f34724Q1.mo21494O(false);
+        this.f34879n = frameLayout;
+        s21 m15363h = lbb.m15363h(24, s7eVar, context, true);
+        this.f34880r = m15363h;
+        m15363h.setOnClickListener(new ViewOnClickListenerC0340g1(this, (byte) 24));
+        frameLayout.addView(m15363h, zch.m33988d(-1, 48.0f, xm7.f86493C1, 16.0f, 12.0f, 16.0f, 12.0f));
+        addView(frameLayout, zch.m33989e(-1, -2, 80));
+        m13623k();
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r8v7, types: [org.telegram.tgnet.TLRPC$Photo] */
-    /* JADX WARN: Type inference failed for: r9v0, types: [org.telegram.tgnet.TLRPC$TL_document] */
-    /* JADX WARN: Type inference failed for: r9v1, types: [org.telegram.tgnet.TLRPC$Document] */
-    /* JADX WARN: Type inference failed for: r9v2, types: [org.telegram.tgnet.TLRPC$Document] */
-    /* renamed from: T0 */
-    public static ip0 m13468T0(int i, long j, TLRPC.BotInlineResult botInlineResult, TLRPC.TL_photo tL_photo, TLRPC.TL_document tL_document, TLRPC.WebPage webPage) {
-        TLRPC.ReplyMarkup replyMarkup;
-        TLRPC.TL_photo tL_photo2 = tL_photo;
-        if (tL_photo == null) {
-            tL_photo2 = botInlineResult.photo;
+    @Override // p000.th5
+    /* renamed from: a */
+    public final void mo231a(nbb nbbVar, RectF rectF) {
+        nbbVar.f46562b = true;
+    }
+
+    @Override // p000.ymf
+    /* renamed from: b */
+    public final void mo10869b(boolean z) {
+        this.f34877f.requestDisallowInterceptTouchEvent(z);
+    }
+
+    @Override // p000.ymf
+    /* renamed from: d */
+    public final void mo10797d() {
+        this.f34878h.invalidate();
+        this.f34875d.m2328Y0();
+    }
+
+    @Override // p000.th5
+    /* renamed from: e */
+    public final void mo233e(Canvas canvas, RectF rectF) {
+        canvas.drawColor(this.f34881s);
+        if (canvas.isHardwareAccelerated()) {
+            canvas.save();
+            C1453qb c1453qb = this.f34878h;
+            int left = c1453qb.getLeft();
+            C0243de c0243de = this.f34877f;
+            canvas.translate(left - c0243de.getScrollX(), c1453qb.getTop() - c0243de.getScrollY());
+            this.f34876e.m34163c(canvas, c1453qb.getWidth());
+            canvas.restore();
         }
-        if (tL_document == 0) {
-            tL_document = botInlineResult.document;
-        }
-        TLRPC.TL_message tL_message = new TLRPC.TL_message();
-        tL_message.out = false;
-        tL_message.flags |= 2048;
-        tL_message.via_bot_id = j;
-        tL_message.date = ConnectionsManager.getInstance(i).getCurrentTime();
-        tL_message.peer_id = d97.m5125s1(i).m5437y1(e7c.m6212h(i).m6219e());
-        tL_message.from_id = d97.m5125s1(i).m5437y1(e7c.m6212h(i).m6219e());
-        TLRPC.BotInlineMessage botInlineMessage = botInlineResult.send_message;
-        if (botInlineMessage != null) {
-            if (botInlineMessage instanceof TLRPC.TL_botInlineMessageText) {
-                TLRPC.TL_botInlineMessageText tL_botInlineMessageText = (TLRPC.TL_botInlineMessageText) botInlineMessage;
-                tL_message.message = tL_botInlineMessageText.message;
-                tL_message.entities = tL_botInlineMessageText.entities;
-            } else if (botInlineMessage instanceof TLRPC.TL_botInlineMessageMediaContact) {
-                TLRPC.TL_botInlineMessageMediaContact tL_botInlineMessageMediaContact = (TLRPC.TL_botInlineMessageMediaContact) botInlineMessage;
-                TLRPC.TL_messageMediaContact tL_messageMediaContact = new TLRPC.TL_messageMediaContact();
-                tL_messageMediaContact.phone_number = tL_botInlineMessageMediaContact.phone_number;
-                tL_messageMediaContact.first_name = tL_botInlineMessageMediaContact.first_name;
-                tL_messageMediaContact.last_name = tL_botInlineMessageMediaContact.last_name;
-                tL_messageMediaContact.vcard = tL_botInlineMessageMediaContact.vcard;
-                tL_message.flags |= 512;
-                tL_message.media = tL_messageMediaContact;
-            } else if (botInlineMessage instanceof TLRPC.TL_botInlineMessageMediaGeo) {
-                TLRPC.TL_messageMediaGeo tL_messageMediaGeo = new TLRPC.TL_messageMediaGeo();
-                tL_messageMediaGeo.geo = ((TLRPC.TL_botInlineMessageMediaGeo) botInlineMessage).geo;
-                tL_message.flags |= 512;
-                tL_message.media = tL_messageMediaGeo;
-            } else if (botInlineMessage instanceof TLRPC.TL_botInlineMessageMediaVenue) {
-                TLRPC.TL_botInlineMessageMediaVenue tL_botInlineMessageMediaVenue = (TLRPC.TL_botInlineMessageMediaVenue) botInlineMessage;
-                TLRPC.TL_messageMediaVenue tL_messageMediaVenue = new TLRPC.TL_messageMediaVenue();
-                tL_messageMediaVenue.geo = tL_botInlineMessageMediaVenue.geo;
-                tL_messageMediaVenue.title = tL_botInlineMessageMediaVenue.title;
-                tL_messageMediaVenue.address = tL_botInlineMessageMediaVenue.address;
-                tL_messageMediaVenue.venue_id = tL_botInlineMessageMediaVenue.venue_id;
-                tL_messageMediaVenue.provider = tL_botInlineMessageMediaVenue.venue_type;
-                tL_message.flags |= 512;
-                tL_message.media = tL_messageMediaVenue;
-            } else if (botInlineMessage instanceof TLRPC.TL_botInlineMessageMediaAuto) {
-                TLRPC.TL_botInlineMessageMediaAuto tL_botInlineMessageMediaAuto = (TLRPC.TL_botInlineMessageMediaAuto) botInlineMessage;
-                tL_message.message = tL_botInlineMessageMediaAuto.message;
-                if (TLObject.hasFlag(tL_botInlineMessageMediaAuto.flags, 2)) {
-                    tL_message.flags |= 128;
-                    tL_message.entities = tL_botInlineMessageMediaAuto.entities;
-                }
-            } else if (botInlineMessage instanceof TLRPC.TL_botInlineMessageMediaInvoice) {
-                TLRPC.TL_botInlineMessageMediaInvoice tL_botInlineMessageMediaInvoice = (TLRPC.TL_botInlineMessageMediaInvoice) botInlineMessage;
-                TLRPC.TL_messageMediaInvoice tL_messageMediaInvoice = new TLRPC.TL_messageMediaInvoice();
-                tL_messageMediaInvoice.shipping_address_requested = tL_botInlineMessageMediaInvoice.shipping_address_requested;
-                tL_messageMediaInvoice.test = tL_botInlineMessageMediaInvoice.test;
-                tL_messageMediaInvoice.title = tL_botInlineMessageMediaInvoice.title;
-                tL_messageMediaInvoice.description = tL_botInlineMessageMediaInvoice.description;
-                if (TLObject.hasFlag(tL_botInlineMessageMediaInvoice.flags, 1)) {
-                    tL_messageMediaInvoice.flags |= 128;
-                    tL_messageMediaInvoice.webPhoto = tL_botInlineMessageMediaInvoice.photo;
-                }
-                tL_messageMediaInvoice.currency = tL_botInlineMessageMediaInvoice.currency;
-                tL_messageMediaInvoice.total_amount = tL_botInlineMessageMediaInvoice.total_amount;
-                tL_message.flags |= 512;
-                tL_message.media = tL_messageMediaInvoice;
-            } else if (botInlineMessage instanceof TLRPC.TL_botInlineMessageMediaWebPage) {
-                TLRPC.TL_botInlineMessageMediaWebPage tL_botInlineMessageMediaWebPage = (TLRPC.TL_botInlineMessageMediaWebPage) botInlineMessage;
-                TLRPC.TL_messageMediaWebPage tL_messageMediaWebPage = new TLRPC.TL_messageMediaWebPage();
-                tL_messageMediaWebPage.force_large_media = tL_botInlineMessageMediaWebPage.force_large_media;
-                tL_messageMediaWebPage.force_small_media = tL_botInlineMessageMediaWebPage.force_small_media;
-                tL_messageMediaWebPage.manual = tL_botInlineMessageMediaWebPage.manual;
-                tL_messageMediaWebPage.safe = tL_botInlineMessageMediaWebPage.safe;
-                tL_message.invert_media = tL_botInlineMessageMediaWebPage.invert_media;
-                tL_message.message = tL_botInlineMessageMediaWebPage.message;
-                if (webPage != null) {
-                    tL_messageMediaWebPage.webpage = webPage;
-                } else {
-                    TLRPC.TL_webPage tL_webPage = new TLRPC.TL_webPage();
-                    if (TLObject.hasFlag(tL_botInlineMessageMediaWebPage.flags, 2)) {
-                        tL_message.flags |= 128;
-                        tL_message.entities = tL_botInlineMessageMediaWebPage.entities;
-                    }
-                    String str = tL_botInlineMessageMediaWebPage.url;
-                    tL_webPage.display_url = str;
-                    tL_webPage.url = str;
-                    tL_messageMediaWebPage.webpage = tL_webPage;
-                }
-                tL_message.flags |= 512;
-                tL_message.media = tL_messageMediaWebPage;
-            } else if (botInlineMessage instanceof TLRPC.TL_botInlineMessageRichMessage) {
-                tL_message.flags2 |= TLObject.FLAG_13;
-                tL_message.rich_message = ((TLRPC.TL_botInlineMessageRichMessage) botInlineMessage).rich_message;
-            } else if (botInlineMessage instanceof TLRPC.TL_botInlineMessageWidget) {
-                TLRPC.TL_botInlineMessageWidget tL_botInlineMessageWidget = (TLRPC.TL_botInlineMessageWidget) botInlineMessage;
-                TLRPC.TL_messageMediaWidget tL_messageMediaWidget = new TLRPC.TL_messageMediaWidget();
-                tL_messageMediaWidget.width = tL_botInlineMessageWidget.width;
-                tL_messageMediaWidget.height = tL_botInlineMessageWidget.height;
-                tL_messageMediaWidget.payload = tL_botInlineMessageWidget.payload;
-                tL_messageMediaWidget.public_data = tL_botInlineMessageWidget.public_data;
-                tL_messageMediaWidget.public_data_hash = tL_botInlineMessageWidget.public_data_hash;
-                tL_messageMediaWidget.chat_data = tL_botInlineMessageWidget.chat_data;
-                tL_messageMediaWidget.widget_id = tL_botInlineMessageWidget.widget_id;
-                tL_message.message = tL_botInlineMessageWidget.message;
-                tL_message.entities = tL_botInlineMessageWidget.entities;
-                tL_message.invert_media = tL_botInlineMessageWidget.invert_media;
-                tL_message.flags |= 512;
-                tL_message.media = tL_messageMediaWidget;
+    }
+
+    /* renamed from: f */
+    public final void m13619f() {
+        m13621i();
+        umf umfVar = this.f34882w;
+        if (umfVar != null) {
+            kmf m17783g = nmf.m17783g(umfVar);
+            if (m17783g != null) {
+                m17783g.f38061p = null;
             }
+            umf umfVar2 = this.f34882w;
+            kmf m17783g2 = nmf.m17783g(umfVar2);
+            if (m17783g2 != null && m17783g2.f38060o) {
+                nmf.m17785i();
+                m17783g2.f38061p = null;
+                nmf.f47593a.remove(m17783g2.f38046a);
+                umfVar2.m29237n();
+                umfVar2.f75951f = null;
+                umfVar2.f75952g = null;
+                umfVar2.f75949d = null;
+                nmf.m17775E();
+            }
+            this.f34882w = null;
         }
-        boolean z = botInlineResult.send_message instanceof TLRPC.TL_botInlineMessageWidget;
-        if (tL_photo2 != null) {
-            TLRPC.TL_messageMediaPhoto tL_messageMediaPhoto = new TLRPC.TL_messageMediaPhoto();
-            tL_messageMediaPhoto.photo = tL_photo2;
-            tL_message.flags |= 512;
-            tL_message.media = tL_messageMediaPhoto;
-        } else if (tL_document != 0) {
-            TLRPC.TL_messageMediaDocument tL_messageMediaDocument = new TLRPC.TL_messageMediaDocument();
-            tL_messageMediaDocument.flags |= 1;
-            tL_messageMediaDocument.voice = "voice".equalsIgnoreCase(botInlineResult.type);
-            tL_messageMediaDocument.round = "round".equalsIgnoreCase(botInlineResult.type);
-            tL_messageMediaDocument.document = tL_document;
-            tL_message.flags |= 512;
-            tL_message.media = tL_messageMediaDocument;
-        }
-        TLRPC.BotInlineMessage botInlineMessage2 = botInlineResult.send_message;
-        if (botInlineMessage2 != null && (replyMarkup = botInlineMessage2.reply_markup) != null) {
-            tL_message.flags |= 64;
-            tL_message.reply_markup = replyMarkup;
-        }
-        return new ip0(i, tL_message, z, botInlineResult);
+        this.f34876e.m34177r();
     }
 
-    /* renamed from: U0 */
-    public static void m13469U0(Context context, int i, long j, String str, ckb ckbVar, zq0 zq0Var, C1409p c1409p) {
-        DialogC1536sd dialogC1536sd = new DialogC1536sd(3, null, context);
-        dialogC1536sd.mo24549t(500L);
-        TLRPC.TL_messages_getPreparedInlineMessage tL_messages_getPreparedInlineMessage = new TLRPC.TL_messages_getPreparedInlineMessage();
-        tL_messages_getPreparedInlineMessage.bot = d97.m5125s1(i).m5375o1(j);
-        tL_messages_getPreparedInlineMessage.f50374id = str;
-        ConnectionsManager.getInstance(i).sendRequest(tL_messages_getPreparedInlineMessage, new vo0(i, dialogC1536sd, context, j, ckbVar, zq0Var, c1409p));
-    }
-
-    @Override // p000.mv0
-    /* renamed from: B0 */
-    public final g49 mo702B0(h49 h49Var) {
-        p5c p5cVar = new p5c(h49Var, getContext(), this.f34722O1, 0, true, new C0112c(this, (byte) 17), this.f40306H0);
-        this.f34724Q1 = p5cVar;
-        return p5cVar;
-    }
-
-    @Override // p000.mv0
-    /* renamed from: E0 */
-    public final CharSequence mo703E0() {
-        return s76.m24195M0(2131752955, null);
-    }
-
-    @Override // p000.lu0, android.app.Dialog, android.content.DialogInterface, p000.md0
-    public final void dismiss() {
-        super.dismiss();
-        if (this.f34726S1 || this.f34727T1) {
+    /* renamed from: g */
+    public final void m13620g() {
+        String m7300d;
+        if (this.f34871J || this.f34882w == null || !this.f34869H || !this.f34870I || getWidth() <= 0 || getHeight() <= 0) {
             return;
         }
-        this.f34727T1 = true;
-        C1409p c1409p = this.f34728U1;
-        if (c1409p != null) {
-            c1409p.mo1633a("USER_DECLINED", null);
-        }
-    }
-
-    @Override // p000.lu0
-    /* renamed from: l0 */
-    public final void mo709l0() {
+        this.f34871J = true;
+        this.f34882w.m29236m(getWidth());
+        m13622j();
+        umf umfVar = this.f34882w;
+        int[] iArr = fnf.f18878a;
+        s7e s7eVar = this.f34874c;
+        boolean mo6978c = s7eVar != null ? s7eVar.mo6978c() : w7e.f81116I.m29867o();
         try {
-            super.mo709l0();
-            int m9653w0 = gkb.m9653w0(gkb.f23670a7, this.f40306H0);
-            if (m9653w0 != this.f34729V1) {
-                this.f34729V1 = m9653w0;
-                m15160o0(m9653w0);
+            JSONObject jSONObject = new JSONObject();
+            jSONObject.put("colorScheme", mo6978c ? "dark" : "light");
+            JSONObject m15908u = lu0.m15908u(s7eVar, true);
+            if (m15908u != null) {
+                jSONObject.put("params", m15908u);
             }
+            JSONObject m7302f = fnf.m7302f();
+            m7302f.put("padding", "8px 16px");
+            jSONObject.put("text", m7302f);
+            m7300d = jSONObject.toString();
         } catch (Exception e) {
-            f84.m7252g(e);
+            u94.m28732g(e);
+            m7300d = fnf.m7300d(mo6978c);
+        }
+        umfVar.m29234k(m7300d);
+        umf umfVar2 = this.f34882w;
+        zmf zmfVar = this.f34876e;
+        zmfVar.m34162b(umfVar2);
+        zmfVar.m34176q(true);
+        kmf m17783g = nmf.m17783g(this.f34882w);
+        if (m17783g != null) {
+            m17783g.f38061p = this;
+        }
+        nmf.m17797u(this.f34882w);
+        C1453qb c1453qb = this.f34878h;
+        c1453qb.requestLayout();
+        c1453qb.invalidate();
+    }
+
+    public View getBottomBar() {
+        return this.f34879n;
+    }
+
+    public View getWidgetView() {
+        return this.f34878h;
+    }
+
+    @Override // p000.ymf
+    /* renamed from: h */
+    public final void mo10798h() {
+        this.f34878h.requestLayout();
+    }
+
+    /* renamed from: i */
+    public final void m13621i() {
+        if (this.f34871J) {
+            this.f34871J = false;
+            zmf zmfVar = this.f34876e;
+            zmfVar.m34176q(false);
+            zmfVar.m34177r();
+            umf umfVar = this.f34882w;
+            if (umfVar != null) {
+                nmf.m17794r(umfVar);
+            }
         }
     }
 
-    @Override // p000.lu0, android.app.Dialog
-    public final void onCreate(Bundle bundle) {
-        super.onCreate(bundle);
-        h49 h49Var = this.f43465j1;
-        h49Var.m1610z0(Math.max((h49Var.getAdapter() == null ? 0 : h49Var.getAdapter().mo408b()) - 1, 0));
+    /* renamed from: j */
+    public final void m13622j() {
+        if (this.f34882w == null || getHeight() <= 0) {
+            return;
+        }
+        float f = AbstractC0361gm.f23078p;
+        float m8796M = AbstractC0361gm.m8796M(72.0f);
+        umf umfVar = this.f34882w;
+        Rect rect = this.f34883x;
+        float f2 = rect.top / f;
+        float f3 = rect.bottom / f;
+        float f4 = rect.left / f;
+        float f5 = rect.right / f;
+        float f6 = this.f34884y / f;
+        float f7 = m8796M / f;
+        float height = getHeight() / f;
+        synchronized (umfVar) {
+            String format = String.format(Locale.US, "{\"device\":{\"top\":%.2f,\"right\":%.2f,\"bottom\":%.2f,\"left\":%.2f},\"content\":{\"top\":%.2f,\"right\":0,\"bottom\":%.2f,\"left\":0,\"cornerLeft\":0,\"cornerRight\":0},\"viewportHeight\":%.2f}", Float.valueOf(f2), Float.valueOf(f5), Float.valueOf(f3), Float.valueOf(f4), Float.valueOf(f6), Float.valueOf(f7), Float.valueOf(height));
+            if (format.equals(umfVar.f75968w)) {
+                return;
+            }
+            umfVar.f75968w = format;
+            umfVar.f75969x = true;
+            AbstractC0361gm.m8909h3(new tmf(umfVar, (byte) 1));
+        }
+    }
+
+    /* renamed from: k */
+    public final void m13623k() {
+        String m31732M0;
+        bh6 bh6Var = this.f34875d;
+        ip0 ip0Var = (ip0) bh6Var.f5323a;
+        ip0 ip0Var2 = (ip0) bh6Var.f5323a;
+        pmb m25674U0 = ip0Var.getMessagesController().m25674U0(ip0Var.f30965a);
+        if (m25674U0 == null || m25674U0.top_message == 0 || ip0Var2.m11971m0()) {
+            m31732M0 = x96.m31732M0(2131744301, null);
+        } else {
+            ioc m25713b2 = ip0Var2.getMessagesController().m25713b2(Long.valueOf(ip0Var2.f30965a));
+            m31732M0 = (m25713b2 == null || !m25713b2.bot_has_main_app) ? x96.m31732M0(2131752955, null) : x96.m31732M0(2131746272, null);
+        }
+        this.f34880r.m26608i(m31732M0, false, true);
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public final void onAttachedToWindow() {
+        super.onAttachedToWindow();
+        this.f34869H = true;
+        m13620g();
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public final void onDetachedFromWindow() {
+        super.onDetachedFromWindow();
+        this.f34869H = false;
+        m13621i();
+    }
+
+    @Override // android.view.View
+    public final void onSizeChanged(int i, int i2, int i3, int i4) {
+        super.onSizeChanged(i, i2, i3, i4);
+        umf umfVar = this.f34882w;
+        if (umfVar != null && this.f34871J) {
+            umfVar.m29236m(i);
+            m13622j();
+        }
+        AbstractC0361gm.m8909h3(new RunnableC1074mz(this, (byte) 26));
+    }
+
+    public void setActive(boolean z) {
+        if (this.f34870I == z) {
+            return;
+        }
+        this.f34870I = z;
+        if (z) {
+            m13620g();
+        } else {
+            m13621i();
+        }
+    }
+
+    public void setChromeTop(int i) {
+        if (this.f34884y == i) {
+            return;
+        }
+        this.f34884y = i;
+        m13622j();
+    }
+
+    public void setWidget(egb egbVar) {
+        umf umfVar;
+        ConcurrentHashMap concurrentHashMap = nmf.f47593a;
+        if (egbVar == null || egbVar.payload == null) {
+            umfVar = null;
+        } else {
+            StringBuilder sb = new StringBuilder("tg-widget:profile/");
+            int i = this.f34872a;
+            sb.append(i);
+            sb.append("/");
+            long j = this.f34873b;
+            sb.append(j);
+            sb.append("/");
+            sb.append(Arrays.hashCode(egbVar.payload));
+            sb.append("/");
+            sb.append(egbVar.can_query ? 1 : 0);
+            sb.append(egbVar.background_query ? 1 : 0);
+            String sb2 = sb.toString();
+            ConcurrentHashMap concurrentHashMap2 = nmf.f47593a;
+            kmf kmfVar = (kmf) concurrentHashMap2.get(sb2);
+            if (kmfVar == null) {
+                kmf kmfVar2 = new kmf(sb2, i, j, egbVar);
+                concurrentHashMap2.put(sb2, kmfVar2);
+                hd7 m10382b0 = hd7.m10382b0(kmfVar2.f38047b);
+                m10382b0.f26607a.m31119b(new nkf(m10382b0, kmfVar2, (byte) 5));
+            } else {
+                kmfVar.f38064s = egbVar.public_data_hash;
+                nmf.m17777a(kmfVar, nmf.m17773C(egbVar.chat_data), nmf.m17773C(egbVar.public_data));
+            }
+            umfVar = nmf.m17784h(sb2);
+        }
+        if (umfVar == this.f34882w) {
+            return;
+        }
+        m13619f();
+        this.f34882w = umfVar;
+        m13620g();
+    }
+
+    @Override // p000.ymf
+    /* renamed from: c */
+    public final void mo10796c() {
+    }
+
+    @Override // p000.ymf
+    public void setCursor(String str) {
     }
 }

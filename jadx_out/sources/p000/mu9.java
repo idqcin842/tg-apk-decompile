@@ -1,94 +1,102 @@
 package p000;
 
-import android.graphics.Rect;
-import android.view.MotionEvent;
-import android.view.TouchDelegate;
-import android.view.View;
-import android.view.ViewConfiguration;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class mu9 extends TouchDelegate {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class mu9 extends b4h {
 
     /* renamed from: a */
-    public final View f43393a;
+    public final /* synthetic */ int f45036a;
 
     /* renamed from: b */
-    public final Rect f43394b;
+    public final /* synthetic */ int f45037b;
 
     /* renamed from: c */
-    public final Rect f43395c;
+    public final /* synthetic */ int f45038c;
 
     /* renamed from: d */
-    public final Rect f43396d;
+    public final /* synthetic */ int f45039d;
 
     /* renamed from: e */
-    public final int f43397e;
+    public final /* synthetic */ int f45040e;
 
     /* renamed from: f */
-    public boolean f43398f;
+    public final /* synthetic */ ArrayList f45041f;
 
-    public mu9(Rect rect, Rect rect2, View view) {
-        super(rect, view);
-        int scaledTouchSlop = ViewConfiguration.get(view.getContext()).getScaledTouchSlop();
-        this.f43397e = scaledTouchSlop;
-        Rect rect3 = new Rect();
-        this.f43394b = rect3;
-        Rect rect4 = new Rect();
-        this.f43396d = rect4;
-        Rect rect5 = new Rect();
-        this.f43395c = rect5;
-        rect3.set(rect);
-        rect4.set(rect);
-        int i = -scaledTouchSlop;
-        rect4.inset(i, i);
-        rect5.set(rect2);
-        this.f43393a = view;
+    /* renamed from: g */
+    public final /* synthetic */ int f45042g;
+
+    /* renamed from: h */
+    public final /* synthetic */ int f45043h;
+
+    /* renamed from: i */
+    public final /* synthetic */ ArrayList f45044i;
+
+    /* renamed from: j */
+    public final /* synthetic */ qu9 f45045j;
+
+    public mu9(qu9 qu9Var, int i, int i2, int i3, int i4, int i5, ArrayList arrayList, int i6, int i7, ArrayList arrayList2) {
+        this.f45045j = qu9Var;
+        this.f45036a = i;
+        this.f45037b = i2;
+        this.f45038c = i3;
+        this.f45039d = i4;
+        this.f45040e = i5;
+        this.f45041f = arrayList;
+        this.f45042g = i6;
+        this.f45043h = i7;
+        this.f45044i = arrayList2;
     }
 
-    @Override // android.view.TouchDelegate
-    public final boolean onTouchEvent(MotionEvent motionEvent) {
-        boolean z;
-        boolean z2;
-        int x = (int) motionEvent.getX();
-        int y = (int) motionEvent.getY();
-        int action = motionEvent.getAction();
-        boolean z3 = true;
-        if (action != 0) {
-            if (action == 1 || action == 2) {
-                z2 = this.f43398f;
-                if (z2 && !this.f43396d.contains(x, y)) {
-                    z3 = z2;
-                    z = false;
-                }
-            } else {
-                if (action == 3) {
-                    z2 = this.f43398f;
-                    this.f43398f = false;
-                }
-                z = true;
-                z3 = false;
+    @Override // p000.b4h
+    /* renamed from: a */
+    public final boolean mo1924a(int i, int i2) {
+        return mo1925b(i, i2);
+    }
+
+    @Override // p000.b4h
+    /* renamed from: b */
+    public final boolean mo1925b(int i, int i2) {
+        h27 h27Var;
+        qu9 qu9Var = this.f45045j;
+        if (i >= 0 && i2 >= 0) {
+            if (i == this.f45037b && i2 == qu9Var.f63967s) {
+                return true;
             }
-            z3 = z2;
-            z = true;
-        } else {
-            if (this.f43394b.contains(x, y)) {
-                this.f43398f = true;
-                z = true;
+            if (i == this.f45038c && i2 == qu9Var.f63970y) {
+                return true;
             }
-            z = true;
-            z3 = false;
         }
-        if (!z3) {
-            return false;
-        }
-        Rect rect = this.f43395c;
-        View view = this.f43393a;
-        if (!z || rect.contains(x, y)) {
-            motionEvent.setLocation(x - rect.left, y - rect.top);
+        h27 h27Var2 = null;
+        int i3 = this.f45039d;
+        if (i < i3 || i >= this.f45040e) {
+            int i4 = this.f45042g;
+            h27Var = (i < i4 || i >= this.f45043h) ? null : (h27) this.f45044i.get(i - i4);
         } else {
-            motionEvent.setLocation(view.getWidth() / 2, view.getHeight() / 2);
+            h27Var = (h27) this.f45041f.get(i - i3);
         }
-        return view.dispatchTouchEvent(motionEvent);
+        int i5 = qu9Var.f63968w;
+        if (i2 < i5 || i2 >= qu9Var.f63969x) {
+            int i6 = qu9Var.f63945H;
+            if (i2 >= i6 && i2 < qu9Var.f63946I) {
+                h27Var2 = (h27) qu9Var.f63963f.get(i2 - i6);
+            }
+        } else {
+            h27Var2 = (h27) qu9Var.f63962e.get(i2 - i5);
+        }
+        return (h27Var2 == null || h27Var == null || h27Var2.m9806I0() == null || h27Var.m9806I0() == null || h27Var2.m9806I0().f52117id != h27Var.m9806I0().f52117id) ? false : true;
+    }
+
+    @Override // p000.b4h
+    /* renamed from: c */
+    public final int mo1926c() {
+        return this.f45045j.f63966r;
+    }
+
+    @Override // p000.b4h
+    /* renamed from: d */
+    public final int mo1927d() {
+        return this.f45036a;
     }
 }

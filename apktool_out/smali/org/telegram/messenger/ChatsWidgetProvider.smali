@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/ChatsWidgetProvider;
 .super Landroid/appwidget/AppWidgetProvider;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # direct methods
@@ -228,7 +228,7 @@
     move-result-object v0
 
     .line 105
-    invoke-static {p2, v3}, Lug9;->j(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, v3}, Lkx8;->m(ILjava/lang/String;)Ljava/lang/String;
 
     .line 106
     .line 107
@@ -236,7 +236,7 @@
     move-result-object v3
 
     .line 109
-    sget v4, Le7c;->t0:I
+    sget v4, Lsue;->w0:I
 
     .line 110
     .line 111
@@ -298,7 +298,7 @@
 
     .line 141
     .line 142
-    invoke-static {v2}, Li5;->a(I)Li5;
+    invoke-static {v2}, Lh5;->a(I)Lh5;
 
     .line 143
     .line 144
@@ -306,11 +306,11 @@
     move-result-object v0
 
     .line 146
-    iget v0, v0, Li5;->a:I
+    iget v0, v0, Lh5;->a:I
 
     .line 147
     .line 148
-    invoke-static {v0}, Lsb7;->a0(I)Lsb7;
+    invoke-static {v0}, Lhd7;->b0(I)Lhd7;
 
     .line 149
     .line 150
@@ -330,7 +330,7 @@
     const/4 v4, 0x0
 
     .line 156
-    invoke-virtual/range {v0 .. v6}, Lsb7;->p0(IILjava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Z)V
+    invoke-virtual/range {v0 .. v6}, Lhd7;->q0(IILjava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Z)V
 
     .line 157
     .line 158
@@ -676,7 +676,7 @@
 
     .line 43
     .line 44
-    invoke-static {v1}, Li5;->a(I)Li5;
+    invoke-static {v1}, Lh5;->a(I)Lh5;
 
     .line 45
     .line 46
@@ -684,11 +684,11 @@
     move-result-object v1
 
     .line 48
-    iget v1, v1, Li5;->a:I
+    iget v1, v1, Lh5;->a:I
 
     .line 49
     .line 50
-    invoke-static {v1}, Lsb7;->a0(I)Lsb7;
+    invoke-static {v1}, Lhd7;->b0(I)Lhd7;
 
     .line 51
     .line 52
@@ -700,23 +700,23 @@
 
     .line 55
     .line 56
-    iget-object v4, v1, Lsb7;->a:Lhk3;
+    iget-object v4, v1, Lhd7;->a:Lwl3;
 
     .line 57
     .line 58
-    new-instance v5, Li97;
+    new-instance v5, Lya7;
 
     .line 59
     .line 60
-    const/4 v6, 0x2
+    const/4 v6, 0x1
 
     .line 61
-    invoke-direct {v5, v1, v3, v6}, Li97;-><init>(Lsb7;IB)V
+    invoke-direct {v5, v1, v3, v6}, Lya7;-><init>(Lhd7;IB)V
 
     .line 62
     .line 63
     .line 64
-    invoke-virtual {v4, v5}, Lhk3;->b(Ljava/lang/Runnable;)V
+    invoke-virtual {v4, v5}, Lwl3;->b(Ljava/lang/Runnable;)V
 
     .line 65
     .line 66

@@ -1,152 +1,90 @@
 package p000;
 
-import java.util.AbstractList;
-import java.util.ArrayList;
-import java.util.Collection;
-import java.util.List;
-import java.util.RandomAccess;
-import p003j$.util.DesugarCollections;
+import android.app.Dialog;
+import org.telegram.messenger.Utilities;
+import org.telegram.messenger.web.R;
+import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class cre extends bfe implements qre, RandomAccess {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class cre implements Runnable {
+
+    /* renamed from: a */
+    public final /* synthetic */ byte f9694a;
 
     /* renamed from: b */
-    public final ArrayList f9988b;
+    public final /* synthetic */ gre f9695b;
 
-    static {
-        new cre(10).f5683a = false;
+    /* renamed from: c */
+    public final /* synthetic */ TLRPC.TL_error f9696c;
+
+    public /* synthetic */ cre(gre greVar, TLRPC.TL_error tL_error, byte b) {
+        this.f9694a = b;
+        this.f9695b = greVar;
+        this.f9696c = tL_error;
     }
 
-    public cre(int i) {
-        this(new ArrayList(i));
-    }
-
-    @Override // java.util.AbstractList, java.util.List
-    public final /* synthetic */ void add(int i, Object obj) {
-        m2737h();
-        this.f9988b.add(i, (String) obj);
-        ((AbstractList) this).modCount++;
-    }
-
-    @Override // p000.bfe, java.util.AbstractList, java.util.List
-    public final boolean addAll(int i, Collection collection) {
-        m2737h();
-        if (collection instanceof qre) {
-            collection = ((qre) collection).zzd();
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f9694a;
+        TLRPC.TL_error tL_error = this.f9696c;
+        gre greVar = this.f9695b;
+        switch (b) {
+            case 0:
+                greVar.m9174E0();
+                if (tL_error != null) {
+                    if (!tL_error.text.startsWith("CODE_INVALID")) {
+                        if (!tL_error.text.startsWith("FLOOD_WAIT")) {
+                            greVar.m9184O0(x96.m31732M0(R.string.AppName, null), tL_error.text);
+                            break;
+                        } else {
+                            int intValue = Utilities.m19069A(tL_error.text).intValue();
+                            greVar.m9184O0(x96.m31732M0(R.string.AppName, null), x96.m31752a0("FloodWaitTime", null, 2131750604, intValue < 60 ? x96.m31720G(intValue, "Seconds", new Object[0]) : x96.m31720G(intValue / 60, "Minutes", new Object[0])));
+                            break;
+                        }
+                    } else {
+                        greVar.m9176G0();
+                        break;
+                    }
+                } else if (greVar.getParentActivity() != null) {
+                    greVar.m9188k0(new yqe(greVar, (byte) 5));
+                    break;
+                }
+                break;
+            case 1:
+                greVar.m9174E0();
+                if (tL_error != null) {
+                    if (!tL_error.text.startsWith("FLOOD_WAIT")) {
+                        greVar.m9184O0(x96.m31732M0(2131743313, null), tL_error.text);
+                        break;
+                    } else {
+                        int intValue2 = Utilities.m19069A(tL_error.text).intValue();
+                        greVar.m9184O0(x96.m31732M0(2131743313, null), x96.m31752a0("FloodWaitTime", null, 2131750604, intValue2 < 60 ? x96.m31720G(intValue2, "Seconds", new Object[0]) : x96.m31720G(intValue2 / 60, "Minutes", new Object[0])));
+                        break;
+                    }
+                } else {
+                    greVar.getMessagesController().m25558C4(0L, "VALIDATE_PASSWORD");
+                    AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(greVar.getParentActivity());
+                    alertDialog$Builder.m19728j(x96.m31732M0(2131747396, null), new zqe(greVar, (byte) 2));
+                    String m31732M0 = x96.m31732M0(2131747001, null);
+                    DialogC1643ve dialogC1643ve = alertDialog$Builder.f52302a;
+                    dialogC1643ve.f78616X = m31732M0;
+                    dialogC1643ve.f78612V = x96.m31732M0(2131743313, null);
+                    Dialog showDialog = greVar.showDialog(dialogC1643ve);
+                    if (showDialog != null) {
+                        showDialog.setCanceledOnTouchOutside(false);
+                        showDialog.setCancelable(false);
+                        break;
+                    }
+                }
+                break;
+            case 2:
+                greVar.m9195t0(tL_error);
+                break;
+            default:
+                greVar.m9200y0(tL_error);
+                break;
         }
-        boolean addAll = this.f9988b.addAll(i, collection);
-        ((AbstractList) this).modCount++;
-        return addAll;
-    }
-
-    @Override // p000.bfe, java.util.AbstractList, java.util.AbstractCollection, java.util.Collection, java.util.List
-    public final void clear() {
-        m2737h();
-        this.f9988b.clear();
-        ((AbstractList) this).modCount++;
-    }
-
-    @Override // p000.qre
-    /* renamed from: d */
-    public final Object mo4575d(int i) {
-        return this.f9988b.get(i);
-    }
-
-    @Override // p000.qre
-    /* renamed from: e */
-    public final void mo4576e(gje gjeVar) {
-        m2737h();
-        this.f9988b.add(gjeVar);
-        ((AbstractList) this).modCount++;
-    }
-
-    @Override // java.util.AbstractList, java.util.List
-    public final Object get(int i) {
-        ArrayList arrayList = this.f9988b;
-        Object obj = arrayList.get(i);
-        if (obj instanceof String) {
-            return (String) obj;
-        }
-        if (!(obj instanceof gje)) {
-            byte[] bArr = (byte[]) obj;
-            String str = new String(bArr, toe.f71019a);
-            if (a1f.f116a.m13696c(0, bArr.length, bArr)) {
-                arrayList.set(i, str);
-            }
-            return str;
-        }
-        gje gjeVar = (gje) obj;
-        String str2 = gjeVar.mo9504i() == 0 ? "" : new String(gjeVar.f22997b, gjeVar.mo9506m(), gjeVar.mo9504i(), toe.f71019a);
-        int mo9506m = gjeVar.mo9506m();
-        if (a1f.f116a.m13696c(mo9506m, gjeVar.mo9504i() + mo9506m, gjeVar.f22997b)) {
-            arrayList.set(i, str2);
-        }
-        return str2;
-    }
-
-    @Override // p000.bfe, java.util.AbstractList, java.util.List
-    public final Object remove(int i) {
-        m2737h();
-        Object remove = this.f9988b.remove(i);
-        ((AbstractList) this).modCount++;
-        if (remove instanceof String) {
-            return (String) remove;
-        }
-        if (!(remove instanceof gje)) {
-            return new String((byte[]) remove, toe.f71019a);
-        }
-        gje gjeVar = (gje) remove;
-        return gjeVar.mo9504i() == 0 ? "" : new String(gjeVar.f22997b, gjeVar.mo9506m(), gjeVar.mo9504i(), toe.f71019a);
-    }
-
-    @Override // java.util.AbstractList, java.util.List
-    public final Object set(int i, Object obj) {
-        m2737h();
-        Object obj2 = this.f9988b.set(i, (String) obj);
-        if (obj2 instanceof String) {
-            return (String) obj2;
-        }
-        if (!(obj2 instanceof gje)) {
-            return new String((byte[]) obj2, toe.f71019a);
-        }
-        gje gjeVar = (gje) obj2;
-        return gjeVar.mo9504i() == 0 ? "" : new String(gjeVar.f22997b, gjeVar.mo9506m(), gjeVar.mo9504i(), toe.f71019a);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
-    public final int size() {
-        return this.f9988b.size();
-    }
-
-    @Override // p000.ype
-    public final ype zza(int i) {
-        ArrayList arrayList = this.f9988b;
-        if (i < arrayList.size()) {
-            sw8.m24981e();
-            return null;
-        }
-        ArrayList arrayList2 = new ArrayList(i);
-        arrayList2.addAll(arrayList);
-        return new cre(arrayList2);
-    }
-
-    @Override // p000.qre
-    public final List zzd() {
-        return DesugarCollections.unmodifiableList(this.f9988b);
-    }
-
-    @Override // p000.qre
-    public final qre zze() {
-        return this.f5683a ? new e0f(this) : this;
-    }
-
-    public cre(ArrayList arrayList) {
-        this.f9988b = arrayList;
-    }
-
-    @Override // p000.bfe, java.util.AbstractCollection, java.util.Collection, java.util.List
-    public final boolean addAll(Collection collection) {
-        return addAll(this.f9988b.size(), collection);
     }
 }

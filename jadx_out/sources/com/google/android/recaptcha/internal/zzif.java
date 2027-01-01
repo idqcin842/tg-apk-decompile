@@ -1,27 +1,27 @@
 package com.google.android.recaptcha.internal;
 
 import org.telegram.tgnet.TLObject;
-import p000.bme;
-import p000.bse;
-import p000.cdb;
-import p000.dud;
+import p000.adh;
 import p000.fv2;
+import p000.i0h;
 import p000.ju2;
-import p000.ny5;
-import p000.wdb;
+import p000.qdb;
+import p000.qih;
+import p000.t1e;
+import p000.x06;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class zzif {
-    private final ny5 zza;
+    private final x06 zza;
 
     public zzif() {
         int i = zzby.zza;
-        this.zza = bme.m3023a(zzie.zza);
+        this.zza = adh.m619a(zzie.zza);
     }
 
     public static final /* synthetic */ zzhm zza(zzif zzifVar) {
-        return (zzhm) ((cdb) zzifVar.zza).m3964a();
+        return (zzhm) ((qdb) zzifVar.zza).m24675a();
     }
 
     /* JADX WARN: Removed duplicated region for block: B:14:0x002c  */
@@ -41,18 +41,18 @@ public final class zzif {
                 i = zzicVar.zzc;
                 if (i == 0) {
                     if (i == 1) {
-                        bse.m3238b(obj);
+                        qih.m24862b(obj);
                         return obj;
                     }
-                    wdb.m29485b("call to 'resume' before 'invoke' with coroutine");
+                    t1e.m27432h("call to 'resume' before 'invoke' with coroutine");
                     return null;
                 }
-                bse.m3238b(obj);
+                qih.m24862b(obj);
                 zzid zzidVar = new zzid(zzifVar, zzcyVar, zzyeVar, null);
                 zzicVar.zzc = 1;
-                Object m5951b = dud.m5951b(zzidVar, zzicVar);
-                fv2 fv2Var = fv2.f19799a;
-                return m5951b == fv2Var ? fv2Var : m5951b;
+                Object m11310b = i0h.m11310b(zzidVar, zzicVar);
+                fv2 fv2Var = fv2.f19384a;
+                return m11310b == fv2Var ? fv2Var : m11310b;
             }
         }
         zzicVar = new zzic(zzifVar, ju2Var);

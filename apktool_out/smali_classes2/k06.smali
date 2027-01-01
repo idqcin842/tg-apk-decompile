@@ -1,24 +1,33 @@
-.class public Lk06;
+.class public final synthetic Lk06;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Lorg/telegram/tgnet/RequestDelegate;
 
 
 # instance fields
-.field public final a:I
+.field public final synthetic a:Lorg/telegram/ui/LaunchActivity;
 
-.field public final b:I
+.field public final synthetic b:Ljava/lang/Integer;
 
-.field public final c:Ljava/lang/String;
+.field public final synthetic c:Ljava/lang/Integer;
 
-.field public final d:Ljava/lang/String;
+.field public final synthetic d:[B
 
-.field public final e:I
+.field public final synthetic e:J
 
-.field public f:Z
+.field public final synthetic f:Ljava/lang/Runnable;
+
+.field public final synthetic g:Ljava/lang/String;
+
+.field public final synthetic h:I
+
+.field public final synthetic i:I
 
 
 # direct methods
-.method public constructor <init>(IIILjava/lang/String;Ljava/lang/String;)V
+.method public synthetic constructor <init>(Lorg/telegram/ui/LaunchActivity;Ljava/lang/Integer;Ljava/lang/Integer;[BJLjava/lang/Runnable;Ljava/lang/String;II)V
     .locals 0
 
     .line 1
@@ -27,87 +36,107 @@
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Lk06;->a:I
+    iput-object p1, p0, Lk06;->a:Lorg/telegram/ui/LaunchActivity;
 
     .line 5
     .line 6
-    iput p2, p0, Lk06;->b:I
+    iput-object p2, p0, Lk06;->b:Ljava/lang/Integer;
 
     .line 7
     .line 8
-    iput-object p4, p0, Lk06;->c:Ljava/lang/String;
+    iput-object p3, p0, Lk06;->c:Ljava/lang/Integer;
 
     .line 9
     .line 10
-    iput-object p5, p0, Lk06;->d:Ljava/lang/String;
+    iput-object p4, p0, Lk06;->d:[B
 
     .line 11
     .line 12
-    iput p3, p0, Lk06;->e:I
+    iput-wide p5, p0, Lk06;->e:J
 
     .line 13
     .line 14
+    iput-object p7, p0, Lk06;->f:Ljava/lang/Runnable;
+
+    .line 15
+    .line 16
+    iput-object p8, p0, Lk06;->g:Ljava/lang/String;
+
+    .line 17
+    .line 18
+    iput p9, p0, Lk06;->h:I
+
+    .line 19
+    .line 20
+    iput p10, p0, Lk06;->i:I
+
+    .line 21
+    .line 22
     return-void
 .end method
 
-.method public static a(II)Lk06;
-    .locals 6
+
+# virtual methods
+.method public final run(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
+    .locals 12
 
     .line 1
-    new-instance v0, Lk06;
+    sget-object p2, Lorg/telegram/ui/LaunchActivity;->G1:Ljava/lang/String;
 
     .line 2
     .line 3
-    const/4 v5, 0x0
+    new-instance v0, Lez5;
 
     .line 4
-    const/4 v3, -0x1
-
     .line 5
-    const/4 v4, 0x0
+    iget-object v1, p0, Lk06;->a:Lorg/telegram/ui/LaunchActivity;
 
     .line 6
-    move v1, p0
-
     .line 7
-    move v2, p1
+    iget-object v3, p0, Lk06;->b:Ljava/lang/Integer;
 
     .line 8
-    invoke-direct/range {v0 .. v5}, Lk06;-><init>(IIILjava/lang/String;Ljava/lang/String;)V
-
     .line 9
+    iget-object v4, p0, Lk06;->c:Ljava/lang/Integer;
+
     .line 10
     .line 11
-    return-object v0
-.end method
+    iget-object v5, p0, Lk06;->d:[B
 
-.method public static b(IILjava/lang/String;)Lk06;
-    .locals 6
+    .line 12
+    .line 13
+    iget-wide v6, p0, Lk06;->e:J
 
-    .line 1
-    new-instance v0, Lk06;
+    .line 14
+    .line 15
+    iget-object v8, p0, Lk06;->f:Ljava/lang/Runnable;
 
-    .line 2
-    .line 3
-    const/4 v2, -0x1
+    .line 16
+    .line 17
+    iget-object v9, p0, Lk06;->g:Ljava/lang/String;
 
-    .line 4
-    const/4 v4, 0x0
+    .line 18
+    .line 19
+    iget v10, p0, Lk06;->h:I
 
-    .line 5
-    move v1, p0
+    .line 20
+    .line 21
+    iget v11, p0, Lk06;->i:I
 
-    .line 6
-    move v3, p1
+    .line 22
+    .line 23
+    move-object v2, p1
 
-    .line 7
-    move-object v5, p2
+    .line 24
+    invoke-direct/range {v0 .. v11}, Lez5;-><init>(Lorg/telegram/ui/LaunchActivity;Lorg/telegram/tgnet/TLObject;Ljava/lang/Integer;Ljava/lang/Integer;[BJLjava/lang/Runnable;Ljava/lang/String;II)V
 
-    .line 8
-    invoke-direct/range {v0 .. v5}, Lk06;-><init>(IIILjava/lang/String;Ljava/lang/String;)V
+    .line 25
+    .line 26
+    .line 27
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
-    .line 9
-    .line 10
-    .line 11
-    return-object v0
+    .line 28
+    .line 29
+    .line 30
+    return-void
 .end method

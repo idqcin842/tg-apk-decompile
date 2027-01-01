@@ -1,115 +1,200 @@
 package p000;
 
-import android.os.Bundle;
-import java.lang.reflect.Constructor;
+import android.content.Context;
+import android.graphics.Rect;
+import android.view.View;
+import android.widget.FrameLayout;
 import java.util.ArrayList;
-import java.util.HashSet;
-import java.util.Iterator;
-import java.util.LinkedHashMap;
+import org.telegram.messenger.web.R;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class d39 implements kz5 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class d39 extends AbstractC1224e implements tm7 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f11065a;
+    public o59 f10594a;
 
     /* renamed from: b */
-    public final Object f11066b;
+    public e42 f10595b;
 
-    public /* synthetic */ d39(Object obj, byte b) {
-        this.f11065a = b;
-        this.f11066b = obj;
+    /* renamed from: c */
+    public boolean f10596c;
+
+    /* renamed from: d */
+    public int f10597d;
+
+    /* renamed from: e */
+    public int f10598e;
+
+    /* renamed from: f */
+    public int f10599f;
+
+    /* renamed from: h */
+    public lkf f10600h;
+
+    /* renamed from: n */
+    public b39 f10601n;
+
+    public d39() {
+        super(null);
+        this.f10597d = -1;
     }
 
-    @Override // p000.kz5
-    /* renamed from: b */
-    public final void mo4574b(nz5 nz5Var, dz5 dz5Var) {
-        byte b = this.f11065a;
-        Object obj = this.f11066b;
-        switch (b) {
-            case 0:
-                ir9 ir9Var = (ir9) obj;
-                if (dz5Var != dz5.ON_CREATE) {
-                    nw6.m17088f("Next event must be ON_CREATE");
-                    return;
-                }
-                nz5Var.mo3014m().mo8107b(this);
-                Bundle m32537c = ir9Var.mo12116g().m32537c("androidx.savedstate.Restarter");
-                if (m32537c != null) {
-                    ArrayList<String> stringArrayList = m32537c.getStringArrayList("classes_to_restore");
-                    if (stringArrayList == null) {
-                        wdb.m29485b("Bundle with restored state for the component \"androidx.savedstate.Restarter\" must contain list of strings by the key \"classes_to_restore\"");
-                        return;
-                    }
-                    int size = stringArrayList.size();
-                    int i = 0;
-                    while (i < size) {
-                        String str = stringArrayList.get(i);
-                        i++;
-                        String str2 = str;
-                        try {
-                            Class<? extends U> asSubclass = Class.forName(str2, false, d39.class.getClassLoader()).asSubclass(gr9.class);
-                            asSubclass.getClass();
-                            try {
-                                Constructor declaredConstructor = asSubclass.getDeclaredConstructor(null);
-                                declaredConstructor.setAccessible(true);
-                                try {
-                                    Object newInstance = declaredConstructor.newInstance(null);
-                                    newInstance.getClass();
-                                    if (!(ir9Var instanceof wdc)) {
-                                        wdb.m29485b("Internal error: OnRecreation should be registered only on components that implement ViewModelStoreOwner");
-                                        return;
-                                    }
-                                    vdc mo22753f = ((wdc) ir9Var).mo22753f();
-                                    C1807zo mo12116g = ir9Var.mo12116g();
-                                    mo22753f.getClass();
-                                    LinkedHashMap linkedHashMap = mo22753f.f75805a;
-                                    Iterator it = new HashSet(linkedHashMap.keySet()).iterator();
-                                    while (it.hasNext()) {
-                                        String str3 = (String) it.next();
-                                        str3.getClass();
-                                        rdc rdcVar = (rdc) linkedHashMap.get(str3);
-                                        rdcVar.getClass();
-                                        eme.m6751a(rdcVar, mo12116g, ir9Var.mo3014m());
-                                    }
-                                    if (!new HashSet(linkedHashMap.keySet()).isEmpty()) {
-                                        mo12116g.m32541g();
-                                    }
-                                } catch (Exception e) {
-                                    xub.m31022k(AbstractC1442pw.m22208k("Failed to instantiate ", str2), e);
-                                    return;
-                                }
-                            } catch (NoSuchMethodException e2) {
-                                throw new IllegalStateException("Class " + asSubclass.getSimpleName() + " must have default constructor in order to be automatically recreated", e2);
-                            }
-                        } catch (ClassNotFoundException e3) {
-                            xub.m31022k(xf4.m30593x("Class ", str2, " wasn't found"), e3);
-                            return;
-                        }
-                    }
-                    return;
-                }
-                return;
-            case 1:
-                hq4[] hq4VarArr = (hq4[]) obj;
-                if (hq4VarArr.length > 0) {
-                    hq4 hq4Var = hq4VarArr[0];
-                    throw null;
-                }
-                if (hq4VarArr.length <= 0) {
-                    return;
-                }
-                hq4 hq4Var2 = hq4VarArr[0];
-                throw null;
-            default:
-                if (dz5Var == dz5.ON_CREATE) {
-                    nz5Var.mo3014m().mo8107b(this);
-                    ((dr9) obj).m5878a();
-                    return;
-                } else {
-                    throw new IllegalStateException(("Next event must be ON_CREATE, it was " + dz5Var).toString());
-                }
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final View createView(Context context) {
+        setHasOwnBackground(true);
+        this.simpleActionBar.setTitle(x96.m31732M0(2131745951, null));
+        this.simpleActionBar.setBackButtonImage(R.drawable.ic_ab_back);
+        this.simpleActionBar.setActionBarMenuOnItemClick(new sm8(this, (byte) 9));
+        FrameLayout frameLayout = new FrameLayout(context);
+        o59 o59Var = new o59(context, null);
+        this.f10594a = o59Var;
+        o59Var.m18302z1();
+        this.f10594a.setSectionsDrawBackground(true);
+        ((g83) this.f10594a.getItemAnimator()).f5481m = false;
+        this.f10594a.setLayoutManager(new l36());
+        o59 o59Var2 = this.f10594a;
+        e42 e42Var = new e42(this, context, false, (byte) 22);
+        this.f10595b = e42Var;
+        o59Var2.setAdapter(e42Var);
+        this.f10594a.setOnItemClickListener(new tx8(this, (byte) 3));
+        frameLayout.addView(this.f10594a, zch.m33987c(-1.0f, -1));
+        this.fragmentView = frameLayout;
+        this.f10595b.mo801f();
+        m4400p0();
+        return frameLayout;
+    }
+
+    @Override // p000.tm7
+    public final void didReceivedNotification(int i, int i2, Object... objArr) {
+        if (i2 == this.currentAccount) {
+            if (i == xm7.f86692e5) {
+                this.f10595b.mo801f();
+            } else if (i == xm7.f86754o5) {
+                m4400p0();
+                this.f10595b.mo801f();
+            }
         }
+    }
+
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final o59 getListViewForSimpleGlass() {
+        return this.f10594a;
+    }
+
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final ArrayList getThemeDescriptions() {
+        return ekh.m6166a(new s20(this, (byte) 16), w7e.f81467X5, w7e.f80937A6, w7e.f81992t6, w7e.f81585c6, w7e.f81399U6, w7e.f82040v6, w7e.f81753j7, w7e.f81513Z5, w7e.f81537a6, w7e.f81123I6, w7e.f81146J6, w7e.f81169K6, w7e.f81192L6);
+    }
+
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final boolean isSupportEdgeToEdge() {
+        return true;
+    }
+
+    /* renamed from: o0 */
+    public final void m4399o0(View view) {
+        int i;
+        int i2;
+        if (view instanceof j90) {
+            j90 j90Var = (j90) view;
+            if (j90Var.f33613n && !getUserConfig().m27352p()) {
+                showDialog(new jk8((AbstractC1224e) this, 4, true));
+                return;
+            } else {
+                dq6.m5214e0(this.currentAccount).m5318e2(j90Var.f33611f.reaction);
+                this.f10594a.getAdapter().mo4056m(0, this.f10594a.getAdapter().mo91b());
+                return;
+            }
+        }
+        if (view instanceof c39) {
+            c39 c39Var = (c39) view;
+            if (this.f10601n == null) {
+                wz9[] wz9VarArr = new wz9[1];
+                C1577tm c1577tm = c39Var.f7420a;
+                if (c1577tm != null) {
+                    c1577tm.m27979f();
+                    c39Var.m3134b();
+                    Rect rect = AbstractC0361gm.f23038Q;
+                    rect.set(c1577tm.getBounds());
+                    i2 = (-(c39Var.getHeight() - rect.centerY())) - AbstractC0361gm.m8796M(16.0f);
+                    float m8796M = AbstractC0361gm.m8796M(324.0f);
+                    i = rect.centerX() - ((AbstractC0361gm.f23080q.x - AbstractC0361gm.m8796M(12.0f)) - ((int) Math.min(m8796M, r4.x * 0.95f)));
+                } else {
+                    i = 0;
+                    i2 = 0;
+                }
+                a39 a39Var = new a39(this, this, getParentActivity(), Integer.valueOf(i), c39Var, wz9VarArr);
+                String m5285T = getMediaDataController().m5285T();
+                if (m5285T != null && m5285T.startsWith("animated_")) {
+                    try {
+                        a39Var.setSelected(Long.valueOf(Long.parseLong(m5285T.substring(9))));
+                    } catch (Exception unused) {
+                    }
+                }
+                ArrayList arrayList = getMediaDataController().f12967h;
+                ArrayList arrayList2 = new ArrayList(20);
+                for (int i3 = 0; i3 < arrayList.size(); i3++) {
+                    m39 m39Var = new m39();
+                    m39Var.f42359f = ((ueb) arrayList.get(i3)).reaction;
+                    arrayList2.add(m39Var);
+                }
+                a39Var.setRecentReactions(arrayList2);
+                a39Var.setSaveState(3);
+                a39Var.m6629x(c1577tm, c39Var);
+                b39 b39Var = new b39(this, a39Var);
+                this.f10601n = b39Var;
+                wz9VarArr[0] = b39Var;
+                b39Var.showAsDropDown(c39Var, 0, i2, 53);
+                wz9VarArr[0].m31472a();
+            }
+        }
+    }
+
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final boolean onFragmentCreate() {
+        lkf lkfVar = this.f10600h;
+        if (lkfVar != null) {
+            lkfVar.mo5410a();
+            this.f10600h = null;
+        }
+        xm7 notificationCenter = getNotificationCenter();
+        notificationCenter.getClass();
+        lkf lkfVar2 = new lkf(notificationCenter, this);
+        lkfVar2.m15622c(xm7.f86692e5);
+        lkfVar2.m15622c(xm7.f86754o5);
+        this.f10600h = lkfVar2;
+        return super.onFragmentCreate();
+    }
+
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final void onFragmentDestroy() {
+        super.onFragmentDestroy();
+        lkf lkfVar = this.f10600h;
+        if (lkfVar != null) {
+            lkfVar.mo5410a();
+            this.f10600h = null;
+        }
+    }
+
+    /* renamed from: p0 */
+    public final void m4400p0() {
+        this.f10599f = 2;
+        this.f10596c = true;
+        if (!sue.m27337h(this.currentAccount).m27352p()) {
+            this.f10598e = -1;
+            this.f10597d = this.f10599f;
+        } else {
+            this.f10597d = -1;
+            int i = this.f10599f;
+            this.f10599f = i + 1;
+            this.f10598e = i;
+        }
+    }
+
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final boolean useSimpleActionBar() {
+        return true;
     }
 }

@@ -1,6 +1,6 @@
 .class public Lorg/scilab/forge/jlatexmath/GeoGebraLogoBox;
 .super Lorg/scilab/forge/jlatexmath/Box;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -246,7 +246,7 @@
     .line 18
     .line 19
     .line 20
-    invoke-static {v2, v3, v4, p2}, Lxf4;->A(FFFF)F
+    invoke-static {v2, v3, v4, p2}, Lfk6;->d(FFFF)F
 
     .line 21
     .line 22

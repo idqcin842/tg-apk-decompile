@@ -1,51 +1,24 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class e80 {
+public final class e80 implements jq7 {
 
     /* renamed from: a */
-    public final long f14788a;
+    public static final e80 f14565a = new e80();
 
     /* renamed from: b */
-    public final long f14789b;
+    public static final m84 f14566b = new m84("startMs", AbstractC0409hx.m11235p(AbstractC0409hx.m11234o(rv8.class, new C0300ez(1))));
 
     /* renamed from: c */
-    public final long f14790c;
+    public static final m84 f14567c = new m84("endMs", AbstractC0409hx.m11235p(AbstractC0409hx.m11234o(rv8.class, new C0300ez(2))));
 
-    public e80(long j, long j2, long j3) {
-        this.f14788a = j;
-        this.f14789b = j2;
-        this.f14790c = j3;
-    }
-
-    public final boolean equals(Object obj) {
-        if (obj == this) {
-            return true;
-        }
-        if (obj instanceof e80) {
-            e80 e80Var = (e80) obj;
-            if (this.f14788a == e80Var.f14788a && this.f14789b == e80Var.f14789b && this.f14790c == e80Var.f14790c) {
-                return true;
-            }
-        }
-        return false;
-    }
-
-    public final int hashCode() {
-        long j = this.f14788a;
-        long j2 = this.f14789b;
-        int i = (((((int) ((j >>> 32) ^ j)) ^ 1000003) * 1000003) ^ ((int) ((j2 >>> 32) ^ j2))) * 1000003;
-        long j3 = this.f14790c;
-        return i ^ ((int) ((j3 >>> 32) ^ j3));
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("StartupTime{epochMillis=");
-        sb.append(this.f14788a);
-        sb.append(", elapsedRealtime=");
-        sb.append(this.f14789b);
-        sb.append(", uptimeMillis=");
-        return ws6.m29758p(sb, this.f14790c, "}");
+    @Override // p000.zz3
+    /* renamed from: a */
+    public final void mo141a(Object obj, Object obj2) {
+        obe obeVar = (obe) obj;
+        kq7 kq7Var = (kq7) obj2;
+        kq7Var.mo1803e(f14566b, obeVar.f50260a);
+        kq7Var.mo1803e(f14567c, obeVar.f50261b);
     }
 }

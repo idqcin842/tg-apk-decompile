@@ -1,23 +1,27 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
+import android.os.Parcel;
+import android.os.Parcelable;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class ti7 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ti7 extends View.BaseSavedState {
+    public static final Parcelable.Creator<ti7> CREATOR = new dv6((byte) 4);
 
     /* renamed from: a */
-    public final w07 f70577a;
+    public int f72352a;
 
-    /* renamed from: b */
-    public final TLRPC.PhotoSize f70578b;
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("HorizontalScrollView.SavedState{");
+        sb.append(Integer.toHexString(System.identityHashCode(this)));
+        sb.append(" scrollPosition=");
+        return lbb.m15365j(sb, this.f72352a, "}");
+    }
 
-    /* renamed from: c */
-    public final int f70579c;
-
-    public ti7(w07 w07Var, TLRPC.PhotoSize photoSize, int i) {
-        this.f70577a = w07Var;
-        this.f70578b = photoSize;
-        this.f70579c = i;
+    @Override // android.view.View.BaseSavedState, android.view.AbsSavedState, android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        super.writeToParcel(parcel, i);
+        parcel.writeInt(this.f72352a);
     }
 }

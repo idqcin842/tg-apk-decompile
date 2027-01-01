@@ -3,30 +3,30 @@ package org.telegram.messenger;
 import android.content.Intent;
 import java.util.Arrays;
 import java.util.List;
-import p000.AbstractC1097nl;
-import p000.RunnableC1133ok;
-import p000.nk7;
-import p000.pk7;
+import p000.AbstractC0361gm;
+import p000.RunnableC0360gl;
+import p000.km7;
+import p000.nm7;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public class NotificationBadge$AsusHomeBadger implements nk7 {
-    @Override // p000.nk7
+public class NotificationBadge$AsusHomeBadger implements km7 {
+    @Override // p000.km7
     /* renamed from: a */
-    public final void mo16576a(int i) {
+    public final void mo14579a(int i) {
         Intent intent = new Intent("android.intent.action.BADGE_COUNT_UPDATE");
         intent.putExtra("badge_count", i);
-        intent.putExtra("badge_count_package_name", pk7.f57378d.getPackageName());
-        intent.putExtra("badge_count_class_name", pk7.f57378d.getClassName());
+        intent.putExtra("badge_count_package_name", nm7.f47556d.getPackageName());
+        intent.putExtra("badge_count_class_name", nm7.f47556d.getClassName());
         intent.putExtra("badge_vip_count", 0);
-        if (pk7.m21892a(intent)) {
-            AbstractC1097nl.m16739e3(new RunnableC1133ok(intent, (byte) 3));
+        if (nm7.m17765a(intent)) {
+            AbstractC0361gm.m8909h3(new RunnableC0360gl(intent, (byte) 3));
         }
     }
 
-    @Override // p000.nk7
+    @Override // p000.km7
     /* renamed from: b */
-    public final List mo16577b() {
+    public final List mo14580b() {
         return Arrays.asList("com.asus.launcher");
     }
 }

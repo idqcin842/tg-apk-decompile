@@ -1,103 +1,105 @@
 .class public Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;
 .super Landroid/widget/HorizontalScrollView;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lzjb;
+.implements Lp7e;
 
 
 # static fields
-.field public static final synthetic p0:I
+.field public static final synthetic t0:I
 
 
 # instance fields
-.field public E:I
-
-.field public F:I
-
-.field public G:I
-
 .field public H:I
 
-.field public I:Z
+.field public I:I
 
-.field public J:F
+.field public J:I
 
 .field public K:I
 
-.field public final L:Landroid/graphics/drawable/GradientDrawable;
+.field public L:Z
 
-.field public M:I
+.field public M:F
 
 .field public N:I
 
-.field public final O:Ld03;
+.field public final O:Landroid/graphics/drawable/GradientDrawable;
 
-.field public final P:Landroid/util/SparseIntArray;
+.field public P:I
 
-.field public final Q:Landroid/util/SparseIntArray;
+.field public Q:I
 
-.field public final R:Landroid/util/SparseIntArray;
+.field public final R:Lb03;
 
 .field public final S:Landroid/util/SparseIntArray;
 
-.field public T:F
+.field public final T:Landroid/util/SparseIntArray;
 
-.field public U:I
+.field public final U:Landroid/util/SparseIntArray;
 
-.field public V:I
+.field public final V:Landroid/util/SparseIntArray;
 
-.field public W:I
+.field public W:F
 
-.field public final a:Lukb;
+.field public final a:Ll8e;
 
-.field public a0:F
+.field public a0:I
 
-.field public b:Lps9;
+.field public b:Lrt9;
 
-.field public b0:F
+.field public b0:I
 
-.field public final c:Lckb;
+.field public final c:Ls7e;
 
-.field public c0:S
+.field public c0:I
 
 .field public d:Z
 
-.field public d0:Landroid/view/View;
+.field public d0:F
 
 .field public e:Z
 
-.field public final e0:Lc17;
+.field public e0:F
 
 .field public f:Z
 
-.field public f0:Lni0;
+.field public f0:S
 
-.field public final g0:Landroid/graphics/Path;
+.field public g0:Landroid/view/View;
 
 .field public h:I
 
-.field public final h0:Landroid/graphics/RectF;
+.field public final h0:Lmm6;
 
-.field public final i0:Landroid/graphics/RectF;
+.field public i0:Lnj0;
 
-.field public final j0:Lsm;
+.field public final j0:Landroid/graphics/Path;
 
-.field public final k0:Lsm;
+.field public final k0:Landroid/graphics/RectF;
 
-.field public final l0:Lsm;
+.field public final l0:Landroid/graphics/RectF;
 
-.field public m0:Z
+.field public final m0:Lln;
 
 .field public n:I
 
-.field public n0:Z
+.field public final n0:Lln;
 
-.field public o0:Z
+.field public final o0:Lln;
+
+.field public p0:Z
+
+.field public q0:Z
 
 .field public r:I
 
+.field public r0:Z
+
 .field public s:I
+
+.field public s0:Z
 
 .field public w:I
 
@@ -107,7 +109,7 @@
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Lckb;)V
+.method public constructor <init>(Landroid/content/Context;Ls7e;)V
     .locals 7
 
     .line 1
@@ -123,31 +125,31 @@
 
     .line 6
     .line 7
-    iput v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->K:I
+    iput v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->N:I
 
     .line 8
     .line 9
-    sget v1, Lgkb;->I8:I
+    sget v1, Lw7e;->C8:I
 
     .line 10
     .line 11
-    iput v1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->M:I
+    iput v1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->P:I
 
     .line 12
     .line 13
-    sget v1, Lgkb;->J8:I
+    sget v1, Lw7e;->D8:I
 
     .line 14
     .line 15
-    iput v1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->N:I
+    iput v1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->Q:I
 
     .line 16
     .line 17
-    sget-object v1, Ld03;->h:Ld03;
+    sget-object v1, Lb03;->h:Lb03;
 
     .line 18
     .line 19
-    iput-object v1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->O:Ld03;
+    iput-object v1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->R:Lb03;
 
     .line 20
     .line 21
@@ -163,7 +165,7 @@
     .line 25
     .line 26
     .line 27
-    iput-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->P:Landroid/util/SparseIntArray;
+    iput-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->S:Landroid/util/SparseIntArray;
 
     .line 28
     .line 29
@@ -176,7 +178,7 @@
     .line 32
     .line 33
     .line 34
-    iput-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->Q:Landroid/util/SparseIntArray;
+    iput-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->T:Landroid/util/SparseIntArray;
 
     .line 35
     .line 36
@@ -189,7 +191,7 @@
     .line 39
     .line 40
     .line 41
-    iput-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->R:Landroid/util/SparseIntArray;
+    iput-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->U:Landroid/util/SparseIntArray;
 
     .line 42
     .line 43
@@ -202,7 +204,7 @@
     .line 46
     .line 47
     .line 48
-    iput-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->S:Landroid/util/SparseIntArray;
+    iput-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->V:Landroid/util/SparseIntArray;
 
     .line 49
     .line 50
@@ -210,24 +212,24 @@
 
     .line 51
     .line 52
-    iput-short v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->c0:S
+    iput-short v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->f0:S
 
     .line 53
     .line 54
-    new-instance v2, Lc17;
+    new-instance v2, Lmm6;
 
     .line 55
     .line 56
-    const/16 v4, 0x1a
+    const/16 v4, 0x1d
 
     .line 57
     .line 58
-    invoke-direct {v2, p0, v4}, Lc17;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v2, p0, v4}, Lmm6;-><init>(Ljava/lang/Object;B)V
 
     .line 59
     .line 60
     .line 61
-    iput-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->e0:Lc17;
+    iput-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->h0:Lmm6;
 
     .line 62
     .line 63
@@ -240,7 +242,7 @@
     .line 66
     .line 67
     .line 68
-    iput-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->g0:Landroid/graphics/Path;
+    iput-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->j0:Landroid/graphics/Path;
 
     .line 69
     .line 70
@@ -253,7 +255,7 @@
     .line 73
     .line 74
     .line 75
-    iput-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->h0:Landroid/graphics/RectF;
+    iput-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->k0:Landroid/graphics/RectF;
 
     .line 76
     .line 77
@@ -266,11 +268,11 @@
     .line 80
     .line 81
     .line 82
-    iput-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->i0:Landroid/graphics/RectF;
+    iput-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->l0:Landroid/graphics/RectF;
 
     .line 83
     .line 84
-    new-instance v2, Lsm;
+    new-instance v2, Lln;
 
     .line 85
     .line 86
@@ -278,49 +280,49 @@
 
     .line 87
     .line 88
-    invoke-direct {v2, v4, v5, p0, v1}, Lsm;-><init>(JLandroid/view/View;Landroid/view/animation/Interpolator;)V
+    invoke-direct {v2, v4, v5, p0, v1}, Lln;-><init>(JLandroid/view/View;Landroid/view/animation/Interpolator;)V
 
     .line 89
     .line 90
     .line 91
-    iput-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->j0:Lsm;
+    iput-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->m0:Lln;
 
     .line 92
     .line 93
-    new-instance v2, Lsm;
+    new-instance v2, Lln;
 
     .line 94
     .line 95
-    invoke-direct {v2, v4, v5, p0, v1}, Lsm;-><init>(JLandroid/view/View;Landroid/view/animation/Interpolator;)V
+    invoke-direct {v2, v4, v5, p0, v1}, Lln;-><init>(JLandroid/view/View;Landroid/view/animation/Interpolator;)V
 
     .line 96
     .line 97
     .line 98
-    iput-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->k0:Lsm;
+    iput-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->n0:Lln;
 
     .line 99
     .line 100
-    new-instance v2, Lsm;
+    new-instance v2, Lln;
 
     .line 101
     .line 102
-    invoke-direct {v2, v4, v5, p0, v1}, Lsm;-><init>(JLandroid/view/View;Landroid/view/animation/Interpolator;)V
+    invoke-direct {v2, v4, v5, p0, v1}, Lln;-><init>(JLandroid/view/View;Landroid/view/animation/Interpolator;)V
 
     .line 103
     .line 104
     .line 105
-    iput-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->l0:Lsm;
+    iput-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->o0:Lln;
 
     .line 106
     .line 107
     const/4 v1, 0x1
 
     .line 108
-    iput-boolean v1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->n0:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->r0:Z
 
     .line 109
     .line 110
-    iput-object p2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->c:Lckb;
+    iput-object p2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->c:Ls7e;
 
     .line 111
     .line 112
@@ -340,7 +342,7 @@
     .line 118
     .line 119
     .line 120
-    iput-object p2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->L:Landroid/graphics/drawable/GradientDrawable;
+    iput-object p2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->O:Landroid/graphics/drawable/GradientDrawable;
 
     .line 121
     .line 122
@@ -348,7 +350,7 @@
 
     .line 123
     .line 124
-    invoke-static {v2}, Lnl;->O(F)F
+    invoke-static {v2}, Lgm;->O(F)F
 
     .line 125
     .line 126
@@ -434,20 +436,20 @@
     .line 164
     .line 165
     .line 166
-    new-instance p2, Lukb;
+    new-instance p2, Ll8e;
 
     .line 167
     .line 168
-    const/16 v1, 0x10
+    const/16 v1, 0x11
 
     .line 169
     .line 170
-    invoke-direct {p2, v1, p1, p0}, Lukb;-><init>(BLandroid/content/Context;Ljava/lang/Object;)V
+    invoke-direct {p2, v1, p1, p0}, Ll8e;-><init>(BLandroid/content/Context;Ljava/lang/Object;)V
 
     .line 171
     .line 172
     .line 173
-    iput-object p2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Lukb;
+    iput-object p2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Ll8e;
 
     .line 174
     .line 175
@@ -460,7 +462,7 @@
 
     .line 179
     .line 180
-    invoke-static {p1}, Lnl;->M(F)I
+    invoke-static {p1}, Lgm;->M(F)I
 
     .line 181
     .line 182
@@ -468,7 +470,7 @@
     move-result v1
 
     .line 184
-    invoke-static {p1}, Lnl;->M(F)I
+    invoke-static {p1}, Lgm;->M(F)I
 
     .line 185
     .line 186
@@ -546,7 +548,7 @@
     .line 15
     .line 16
     :cond_0
-    iget-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->P:Landroid/util/SparseIntArray;
+    iget-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->S:Landroid/util/SparseIntArray;
 
     .line 17
     .line 18
@@ -555,7 +557,7 @@
     .line 19
     .line 20
     .line 21
-    iget-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->Q:Landroid/util/SparseIntArray;
+    iget-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->T:Landroid/util/SparseIntArray;
 
     .line 22
     .line 23
@@ -624,7 +626,7 @@
 
     .line 52
     .line 53
-    new-instance v4, Los9;
+    new-instance v4, Lqt9;
 
     .line 54
     .line 55
@@ -636,7 +638,7 @@
     move-result-object p3
 
     .line 59
-    invoke-direct {v4, p0, p3, p1}, Los9;-><init>(Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;Landroid/content/Context;I)V
+    invoke-direct {v4, p0, p3, p1}, Lqt9;-><init>(Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;Landroid/content/Context;I)V
 
     .line 60
     .line 61
@@ -680,7 +682,7 @@
     .line 81
     .line 82
     .line 83
-    invoke-static {}, Lnl;->o()Landroid/graphics/Typeface;
+    invoke-static {}, Lgm;->o()Landroid/graphics/Typeface;
 
     .line 84
     .line 85
@@ -697,7 +699,7 @@
 
     .line 91
     .line 92
-    invoke-static {p3}, Lnl;->M(F)I
+    invoke-static {p3}, Lgm;->M(F)I
 
     .line 93
     .line 94
@@ -705,7 +707,7 @@
     move-result v5
 
     .line 96
-    invoke-static {p3}, Lnl;->M(F)I
+    invoke-static {p3}, Lgm;->M(F)I
 
     .line 97
     .line 98
@@ -718,7 +720,7 @@
     .line 101
     .line 102
     .line 103
-    new-instance p3, Lw0;
+    new-instance p3, Lv0;
 
     .line 104
     .line 105
@@ -726,7 +728,7 @@
 
     .line 106
     .line 107
-    invoke-direct {p3, p0, p1, v5}, Lw0;-><init>(Ljava/lang/Object;IB)V
+    invoke-direct {p3, p0, p1, v5}, Lv0;-><init>(Ljava/lang/Object;IB)V
 
     .line 108
     .line 109
@@ -736,11 +738,11 @@
     .line 111
     .line 112
     .line 113
-    new-instance p3, Lms9;
+    new-instance p3, Lot9;
 
     .line 114
     .line 115
-    invoke-direct {p3, p0, p1}, Lms9;-><init>(Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;I)V
+    invoke-direct {p3, p0, p1}, Lot9;-><init>(Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;I)V
 
     .line 116
     .line 117
@@ -750,7 +752,7 @@
     .line 119
     .line 120
     .line 121
-    invoke-static {v4}, Lzk7;->i(Landroid/view/View;)V
+    invoke-static {v4}, Lxm7;->i(Landroid/view/View;)V
 
     .line 122
     .line 123
@@ -772,7 +774,7 @@
     move-result-object p1
 
     .line 132
-    invoke-static {p2, p1, v3, v2, v3}, Lxq3;->m(Ljava/lang/CharSequence;Landroid/graphics/Paint$FontMetricsInt;Z[II)Ljava/lang/CharSequence;
+    invoke-static {p2, p1, v3, v2, v3}, Lts3;->m(Ljava/lang/CharSequence;Landroid/graphics/Paint$FontMetricsInt;Z[II)Ljava/lang/CharSequence;
 
     .line 133
     .line 134
@@ -793,7 +795,7 @@
     move-result-object p2
 
     .line 143
-    invoke-static {p1, p2}, Lxc5;->h(Ljava/lang/CharSequence;Landroid/text/TextPaint;)F
+    invoke-static {p1, p2}, Lhf5;->h(Ljava/lang/CharSequence;Landroid/text/TextPaint;)F
 
     .line 144
     .line 145
@@ -819,7 +821,7 @@
 
     .line 154
     .line 155
-    invoke-static {p2}, Lnl;->M(F)I
+    invoke-static {p2}, Lgm;->M(F)I
 
     .line 156
     .line 157
@@ -830,11 +832,11 @@
     add-int/2addr p2, p1
 
     .line 160
-    iget-object p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Lukb;
+    iget-object p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Ll8e;
 
     .line 161
     .line 162
-    invoke-static {v3, v1}, Lame;->o(II)Landroid/widget/LinearLayout$LayoutParams;
+    invoke-static {v3, v1}, Lzch;->o(II)Landroid/widget/LinearLayout$LayoutParams;
 
     .line 163
     .line 164
@@ -858,7 +860,7 @@
 
     .line 173
     .line 174
-    iget-object p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->S:Landroid/util/SparseIntArray;
+    iget-object p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->V:Landroid/util/SparseIntArray;
 
     .line 175
     .line 176
@@ -879,7 +881,7 @@
     .locals 0
 
     .line 1
-    iget p0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->M:I
+    iget p0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->P:I
 
     .line 2
     .line 3
@@ -903,7 +905,7 @@
     .locals 8
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->j0:Lsm;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->m0:Lln;
 
     .line 2
     .line 3
@@ -914,7 +916,7 @@
 
     .line 5
     .line 6
-    invoke-virtual {v0, v1, v2}, Lsm;->e(ZF)F
+    invoke-virtual {v0, v1, v2}, Lln;->f(ZF)F
 
     .line 7
     .line 8
@@ -966,7 +968,7 @@
     int-to-float v5, v5
 
     .line 30
-    iget-object v6, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->i0:Landroid/graphics/RectF;
+    iget-object v6, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->l0:Landroid/graphics/RectF;
 
     .line 31
     .line 32
@@ -982,7 +984,7 @@
 
     .line 37
     .line 38
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 39
     .line 40
@@ -993,7 +995,7 @@
     int-to-float v4, v4
 
     .line 43
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 44
     .line 45
@@ -1013,7 +1015,7 @@
 
     .line 52
     .line 53
-    iget-object v4, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->h0:Landroid/graphics/RectF;
+    iget-object v4, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->k0:Landroid/graphics/RectF;
 
     .line 54
     .line 55
@@ -1030,7 +1032,7 @@
 
     .line 61
     :cond_0
-    invoke-static {v0, v4, v6, v6}, Lnl;->Y1(FLandroid/graphics/RectF;Landroid/graphics/RectF;Landroid/graphics/RectF;)V
+    invoke-static {v0, v4, v6, v6}, Lgm;->a2(FLandroid/graphics/RectF;Landroid/graphics/RectF;Landroid/graphics/RectF;)V
 
     .line 62
     .line 63
@@ -1051,7 +1053,7 @@
     div-float/2addr v0, v2
 
     .line 71
-    iget-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->g0:Landroid/graphics/Path;
+    iget-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->j0:Landroid/graphics/Path;
 
     .line 72
     .line 73
@@ -1060,7 +1062,7 @@
     .line 74
     .line 75
     .line 76
-    iget-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->g0:Landroid/graphics/Path;
+    iget-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->j0:Landroid/graphics/Path;
 
     .line 77
     .line 78
@@ -1073,7 +1075,7 @@
     .line 81
     .line 82
     .line 83
-    iget-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->f0:Lni0;
+    iget-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->i0:Lnj0;
 
     .line 84
     .line 85
@@ -1085,12 +1087,12 @@
 
     .line 88
     .line 89
-    invoke-virtual {v2, v4}, Llu4;->setAlpha(I)V
+    invoke-virtual {v2, v4}, Lay4;->setAlpha(I)V
 
     .line 90
     .line 91
     .line 92
-    iget-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->f0:Lni0;
+    iget-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->i0:Lnj0;
 
     .line 93
     .line 94
@@ -1101,7 +1103,7 @@
     float-to-int v4, v4
 
     .line 97
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 98
     .line 99
@@ -1119,7 +1121,7 @@
     float-to-int v5, v5
 
     .line 105
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 106
     .line 107
@@ -1143,11 +1145,11 @@
     .line 115
     .line 116
     .line 117
-    iget-object p0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->f0:Lni0;
+    iget-object p0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->i0:Lnj0;
 
     .line 118
     .line 119
-    invoke-virtual {p0, v0}, Lni0;->s(F)V
+    invoke-virtual {p0, v0}, Lnj0;->s(F)V
 
     .line 120
     .line 121
@@ -1160,7 +1162,7 @@
     .locals 9
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Lukb;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Ll8e;
 
     .line 2
     .line 3
@@ -1179,11 +1181,11 @@
 
     .line 9
     :goto_0
-    iget-object v4, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->R:Landroid/util/SparseIntArray;
+    iget-object v4, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->U:Landroid/util/SparseIntArray;
 
     .line 10
     .line 11
-    iget-object v5, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->S:Landroid/util/SparseIntArray;
+    iget-object v5, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->V:Landroid/util/SparseIntArray;
 
     .line 12
     .line 13
@@ -1211,7 +1213,7 @@
 
     .line 24
     .line 25
-    iget v7, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->M:I
+    iget v7, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->P:I
 
     .line 26
     .line 27
@@ -1219,7 +1221,7 @@
 
     .line 28
     :cond_0
-    iget v7, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->N:I
+    iget v7, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->Q:I
 
     .line 29
     .line 30
@@ -1245,7 +1247,7 @@
 
     .line 40
     .line 41
-    iget v7, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->M:I
+    iget v7, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->P:I
 
     .line 42
     .line 43
@@ -1253,16 +1255,16 @@
 
     .line 44
     :cond_1
-    iget v7, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->N:I
+    iget v7, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->Q:I
 
     .line 45
     .line 46
     :goto_2
-    iget-object v8, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->c:Lckb;
+    iget-object v8, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->c:Ls7e;
 
     .line 47
     .line 48
-    invoke-static {v7, v8}, Lgkb;->w0(ILckb;)I
+    invoke-static {v7, v8}, Lw7e;->u0(ILs7e;)I
 
     .line 49
     .line 50
@@ -1270,7 +1272,7 @@
     move-result v7
 
     .line 52
-    invoke-virtual {p0, v7}, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->e(I)I
+    invoke-virtual {p0, v7}, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->f(I)I
 
     .line 53
     .line 54
@@ -1468,39 +1470,77 @@
     return-void
 .end method
 
-.method public final d(I)Z
-    .locals 1
+.method public final d(I)I
+    .locals 2
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->Q:Landroid/util/SparseIntArray;
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->p0:Z
 
     .line 2
     .line 3
-    const/4 v0, -0x1
+    const/high16 v1, 0x40800000    # 4.0f
 
     .line 4
-    invoke-virtual {p0, p1, v0}, Landroid/util/SparseIntArray;->get(II)I
-
     .line 5
+    if-eqz v0, :cond_0
+
     .line 6
     .line 7
-    move-result p0
+    iget-object p0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->i0:Lnj0;
 
     .line 8
-    if-eq p0, v0, :cond_0
-
     .line 9
-    .line 10
-    const/4 p0, 0x1
+    if-nez p0, :cond_0
 
+    .line 10
     .line 11
-    return p0
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 12
-    :cond_0
-    const/4 p0, 0x0
-
     .line 13
+    .line 14
+    move-result p0
+
+    .line 15
+    const/high16 v0, 0x41e00000    # 28.0f
+
+    .line 16
+    .line 17
+    invoke-static {v0}, Lgm;->M(F)I
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v0
+
+    .line 21
+    sub-int/2addr p1, v0
+
+    .line 22
+    div-int/lit8 p1, p1, 0x2
+
+    .line 23
+    .line 24
+    invoke-static {p0, p1}, Ljava/lang/Math;->max(II)I
+
+    .line 25
+    .line 26
+    .line 27
+    move-result p0
+
+    .line 28
+    return p0
+
+    .line 29
+    :cond_0
+    invoke-static {v1}, Lgm;->M(F)I
+
+    .line 30
+    .line 31
+    .line 32
+    move-result p0
+
+    .line 33
     return p0
 .end method
 
@@ -1513,7 +1553,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->f0:Lni0;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->i0:Lnj0;
 
     .line 5
     .line 6
@@ -1521,7 +1561,7 @@
 
     .line 7
     .line 8
-    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->j0:Lsm;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->m0:Lln;
 
     .line 9
     .line 10
@@ -1532,7 +1572,7 @@
 
     .line 12
     .line 13
-    invoke-virtual {v0, v1, v2}, Lsm;->e(ZF)F
+    invoke-virtual {v0, v1, v2}, Lln;->f(ZF)F
 
     .line 14
     .line 15
@@ -1573,19 +1613,19 @@
     .line 31
     .line 32
     .line 33
-    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->f0:Lni0;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->i0:Lnj0;
 
     .line 34
     .line 35
-    iget-object v3, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->l0:Lsm;
+    iget-object v3, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->o0:Lln;
 
     .line 36
     .line 37
-    iget-boolean v4, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->n0:Z
+    iget-boolean v4, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->r0:Z
 
     .line 38
     .line 39
-    invoke-virtual {v3, v4}, Lsm;->d(Z)F
+    invoke-virtual {v3, v4}, Lln;->e(Z)F
 
     .line 40
     .line 41
@@ -1593,20 +1633,20 @@
     move-result v3
 
     .line 43
-    iput v3, v0, Lni0;->Z:F
+    iput v3, v0, Lnj0;->a0:F
 
     .line 44
     .line 45
-    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->f0:Lni0;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->i0:Lnj0;
 
     .line 46
     .line 47
-    invoke-virtual {v0, p1}, Lni0;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {v0, p1}, Lnj0;->draw(Landroid/graphics/Canvas;)V
 
     .line 48
     .line 49
     .line 50
-    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->g0:Landroid/graphics/Path;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->j0:Landroid/graphics/Path;
 
     .line 51
     .line 52
@@ -1634,11 +1674,11 @@
     .line 62
     .line 63
     .line 64
-    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->k0:Lsm;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->n0:Lln;
 
     .line 65
     .line 66
-    invoke-virtual {v0, v1, v2}, Lsm;->e(ZF)F
+    invoke-virtual {v0, v1, v2}, Lln;->f(ZF)F
 
     .line 67
     .line 68
@@ -1666,10 +1706,10 @@
 .end method
 
 .method public final drawChild(Landroid/graphics/Canvas;Landroid/view/View;J)Z
-    .locals 6
+    .locals 7
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Lukb;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Ll8e;
 
     .line 2
     .line 3
@@ -1700,7 +1740,7 @@
     int-to-float p4, p4
 
     .line 16
-    iget v1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a0:F
+    iget v1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->d0:F
 
     .line 17
     .line 18
@@ -1717,7 +1757,7 @@
     add-float/2addr v1, p4
 
     .line 23
-    iget v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->b0:F
+    iget v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->e0:F
 
     .line 24
     .line 25
@@ -1736,7 +1776,7 @@
     move-result-object v2
 
     .line 32
-    iget-boolean v3, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->o0:Z
+    iget-boolean v3, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->s0:Z
 
     .line 33
     .line 34
@@ -1771,7 +1811,7 @@
 
     .line 48
     :cond_0
-    iget-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->L:Landroid/graphics/drawable/GradientDrawable;
+    iget-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->O:Landroid/graphics/drawable/GradientDrawable;
 
     .line 49
     .line 50
@@ -1805,7 +1845,7 @@
     .line 62
     .line 63
     .line 64
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingLeft()I
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
 
     .line 65
     .line 66
@@ -1813,131 +1853,182 @@
     move-result v0
 
     .line 68
-    float-to-int p4, p4
+    sub-int v0, p3, v0
 
     .line 69
-    add-int/2addr v0, p4
-
     .line 70
-    const/high16 p4, 0x40800000    # 4.0f
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
 
     .line 71
     .line 72
-    invoke-static {p4}, Lnl;->M(F)I
-
     .line 73
-    .line 74
-    .line 75
     move-result v4
 
+    .line 74
+    sub-int/2addr v0, v4
+
+    .line 75
+    invoke-virtual {p0, v0}, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->d(I)I
+
     .line 76
-    add-int/2addr v4, v0
-
     .line 77
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
-
     .line 78
-    .line 79
-    .line 80
     move-result v0
 
-    .line 81
-    invoke-static {p4}, Lnl;->M(F)I
-
-    .line 82
-    .line 83
-    .line 84
-    move-result v5
-
-    .line 85
-    add-int/2addr v5, v0
-
-    .line 86
+    .line 79
     invoke-virtual {p0}, Landroid/view/View;->getPaddingLeft()I
 
+    .line 80
+    .line 81
+    .line 82
+    move-result v4
+
+    .line 83
+    float-to-int p4, p4
+
+    .line 84
+    add-int/2addr v4, p4
+
+    .line 85
+    const/high16 p4, 0x40800000    # 4.0f
+
+    .line 86
     .line 87
+    invoke-static {p4}, Lgm;->M(F)I
+
     .line 88
     .line 89
-    move-result v0
-
     .line 90
-    float-to-int v1, v1
+    move-result v5
 
     .line 91
-    add-int/2addr v0, v1
+    add-int/2addr v5, v4
 
     .line 92
-    invoke-static {p4}, Lnl;->M(F)I
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
 
     .line 93
     .line 94
     .line 95
-    move-result v1
+    move-result v4
 
     .line 96
-    sub-int/2addr v0, v1
+    add-int/2addr v4, v0
 
     .line 97
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingLeft()I
 
     .line 98
     .line 99
     .line 100
-    move-result p0
+    move-result v6
 
     .line 101
-    sub-int/2addr p3, p0
+    float-to-int v1, v1
 
     .line 102
-    invoke-static {p4}, Lnl;->M(F)I
+    add-int/2addr v6, v1
 
     .line 103
+    invoke-static {p4}, Lgm;->M(F)I
+
     .line 104
     .line 105
-    move-result p0
-
     .line 106
-    sub-int/2addr p3, p0
+    move-result p4
 
     .line 107
-    invoke-virtual {v2, v4, v5, v0, p3}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
+    sub-int/2addr v6, p4
 
     .line 108
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
+
     .line 109
     .line 110
-    invoke-virtual {v2, p1}, Landroid/graphics/drawable/GradientDrawable;->draw(Landroid/graphics/Canvas;)V
-
     .line 111
+    move-result p0
+
     .line 112
+    sub-int/2addr p3, p0
+
     .line 113
-    invoke-virtual {v2, v3}, Landroid/graphics/drawable/GradientDrawable;->setAlpha(I)V
+    sub-int/2addr p3, v0
 
     .line 114
+    invoke-virtual {v2, v5, v4, v6, p3}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
+
     .line 115
     .line 116
-    return p2
-
     .line 117
-    :cond_1
-    invoke-super {p0, p1, p2, p3, p4}, Landroid/widget/HorizontalScrollView;->drawChild(Landroid/graphics/Canvas;Landroid/view/View;J)Z
+    invoke-virtual {v2, p1}, Landroid/graphics/drawable/GradientDrawable;->draw(Landroid/graphics/Canvas;)V
 
     .line 118
     .line 119
     .line 120
-    move-result p0
+    invoke-virtual {v2, v3}, Landroid/graphics/drawable/GradientDrawable;->setAlpha(I)V
 
     .line 121
+    .line 122
+    .line 123
+    return p2
+
+    .line 124
+    :cond_1
+    invoke-super {p0, p1, p2, p3, p4}, Landroid/widget/HorizontalScrollView;->drawChild(Landroid/graphics/Canvas;Landroid/view/View;J)Z
+
+    .line 125
+    .line 126
+    .line 127
+    move-result p0
+
+    .line 128
     return p0
 .end method
 
-.method public e(I)I
+.method public final e(I)Z
+    .locals 1
+
+    .line 1
+    iget-object p0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->T:Landroid/util/SparseIntArray;
+
+    .line 2
+    .line 3
+    const/4 v0, -0x1
+
+    .line 4
+    invoke-virtual {p0, p1, v0}, Landroid/util/SparseIntArray;->get(II)I
+
+    .line 5
+    .line 6
+    .line 7
+    move-result p0
+
+    .line 8
+    if-eq p0, v0, :cond_0
+
+    .line 9
+    .line 10
+    const/4 p0, 0x1
+
+    .line 11
+    return p0
+
+    .line 12
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 13
+    return p0
+.end method
+
+.method public f(I)I
     .locals 0
 
     .line 1
     return p1
 .end method
 
-.method public final f()Landroid/util/SparseArray;
+.method public final g()Landroid/util/SparseArray;
     .locals 6
 
     .line 1
@@ -1957,7 +2048,7 @@
 
     .line 8
     :goto_0
-    iget-object v3, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Lukb;
+    iget-object v3, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Ll8e;
 
     .line 9
     .line 10
@@ -1969,7 +2060,7 @@
     move-result v4
 
     .line 14
-    iget-object v5, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->P:Landroid/util/SparseIntArray;
+    iget-object v5, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->S:Landroid/util/SparseIntArray;
 
     .line 15
     .line 16
@@ -2011,7 +2102,7 @@
     .line 33
     .line 34
     .line 35
-    iget-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->Q:Landroid/util/SparseIntArray;
+    iget-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->T:Landroid/util/SparseIntArray;
 
     .line 36
     .line 37
@@ -2020,7 +2111,7 @@
     .line 38
     .line 39
     .line 40
-    iget-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->R:Landroid/util/SparseIntArray;
+    iget-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->U:Landroid/util/SparseIntArray;
 
     .line 41
     .line 42
@@ -2029,7 +2120,7 @@
     .line 43
     .line 44
     .line 45
-    iget-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->S:Landroid/util/SparseIntArray;
+    iget-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->V:Landroid/util/SparseIntArray;
 
     .line 46
     .line 47
@@ -2054,244 +2145,11 @@
     return-object v0
 .end method
 
-.method public final g(Landroid/view/View;II)V
-    .locals 7
-
-    .line 1
-    if-ltz p3, :cond_6
-
-    .line 2
-    .line 3
-    if-nez p1, :cond_0
-
-    .line 4
-    .line 5
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->I:Z
-
-    .line 6
-    .line 7
-    if-nez v0, :cond_6
-
-    .line 8
-    .line 9
-    :cond_0
-    iget v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->n:I
-
-    .line 10
-    .line 11
-    if-ne p3, v0, :cond_1
-
-    .line 12
-    .line 13
-    iget-object v1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->b:Lps9;
-
-    .line 14
-    .line 15
-    if-eqz v1, :cond_1
-
-    .line 16
-    .line 17
-    invoke-interface {v1}, Lps9;->e()V
-
-    .line 18
-    .line 19
-    .line 20
-    return-void
-
-    .line 21
-    :cond_1
-    const/4 v1, 0x0
-
-    .line 22
-    const/4 v2, 0x1
-
-    .line 23
-    if-ge v0, p3, :cond_2
-
-    .line 24
-    .line 25
-    move v3, v2
-
-    .line 26
-    goto :goto_0
-
-    .line 27
-    :cond_2
-    move v3, v1
-
-    .line 28
-    :goto_0
-    const/4 v4, -0x1
-
-    .line 29
-    iput v4, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->K:I
-
-    .line 30
-    .line 31
-    iput v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->U:I
-
-    .line 32
-    .line 33
-    iput p3, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->n:I
-
-    .line 34
-    .line 35
-    iput p2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->r:I
-
-    .line 36
-    .line 37
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->I:Z
-
-    .line 38
-    .line 39
-    iget-object v4, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->e0:Lc17;
-
-    .line 40
-    .line 41
-    if-eqz v0, :cond_3
-
-    .line 42
-    .line 43
-    invoke-static {v4}, Lnl;->r(Ljava/lang/Runnable;)V
-
-    .line 44
-    .line 45
-    .line 46
-    iput-boolean v1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->I:Z
-
-    .line 47
-    .line 48
-    :cond_3
-    const/4 v0, 0x0
-
-    .line 49
-    iput v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->T:F
-
-    .line 50
-    .line 51
-    iput-boolean v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->I:Z
-
-    .line 52
-    .line 53
-    iget v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->w:I
-
-    .line 54
-    .line 55
-    iput v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->E:I
-
-    .line 56
-    .line 57
-    iget v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->x:I
-
-    .line 58
-    .line 59
-    iput v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->F:I
-
-    .line 60
-    .line 61
-    if-eqz p1, :cond_4
-
-    .line 62
-    .line 63
-    check-cast p1, Landroid/widget/TextView;
-
-    .line 64
-    .line 65
-    invoke-virtual {p1}, Landroid/widget/TextView;->getLayout()Landroid/text/Layout;
-
-    .line 66
-    .line 67
-    .line 68
-    invoke-virtual {p1}, Landroid/view/View;->getMeasuredWidth()I
-
-    .line 69
-    .line 70
-    .line 71
-    move-result v0
-
-    .line 72
-    iput v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->H:I
-
-    .line 73
-    .line 74
-    invoke-virtual {p1}, Landroid/view/View;->getLeft()I
-
-    .line 75
-    .line 76
-    .line 77
-    move-result v0
-
-    .line 78
-    invoke-virtual {p1}, Landroid/view/View;->getMeasuredWidth()I
-
-    .line 79
-    .line 80
-    .line 81
-    move-result p1
-
-    .line 82
-    iget v5, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->H:I
-
-    .line 83
-    .line 84
-    const/4 v6, 0x2
-
-    .line 85
-    invoke-static {p1, v5, v6, v0}, Lbi8;->f(IIII)I
-
-    .line 86
-    .line 87
-    .line 88
-    move-result p1
-
-    .line 89
-    iput p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->G:I
-
-    .line 90
-    .line 91
-    :cond_4
-    invoke-virtual {p0, v1}, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->setEnabled(Z)V
-
-    .line 92
-    .line 93
-    .line 94
-    const-wide/16 v0, 0x10
-
-    .line 95
-    .line 96
-    invoke-static {v4, v0, v1}, Lnl;->f3(Ljava/lang/Runnable;J)V
-
-    .line 97
-    .line 98
-    .line 99
-    iget-object p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->b:Lps9;
-
-    .line 100
-    .line 101
-    if-eqz p1, :cond_5
-
-    .line 102
-    .line 103
-    invoke-interface {p1, p2, v3}, Lps9;->c(IZ)V
-
-    .line 104
-    .line 105
-    .line 106
-    :cond_5
-    invoke-virtual {p0, p3, v2}, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->h(IZ)V
-
-    .line 107
-    .line 108
-    .line 109
-    :cond_6
-    return-void
-.end method
-
 .method public getAnimationIdicatorProgress()F
     .locals 0
 
     .line 1
-    iget p0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->J:F
+    iget p0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->M:F
 
     .line 2
     .line 3
@@ -2324,7 +2182,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->P:Landroid/util/SparseIntArray;
+    iget-object p0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->S:Landroid/util/SparseIntArray;
 
     .line 2
     .line 3
@@ -2346,7 +2204,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->L:Landroid/graphics/drawable/GradientDrawable;
+    iget-object p0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->O:Landroid/graphics/drawable/GradientDrawable;
 
     .line 2
     .line 3
@@ -2378,7 +2236,7 @@
 
     .line 7
     :goto_0
-    iget-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Lukb;
+    iget-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Ll8e;
 
     .line 8
     .line 9
@@ -2394,7 +2252,7 @@
 
     .line 14
     .line 15
-    iget-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->P:Landroid/util/SparseIntArray;
+    iget-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->S:Landroid/util/SparseIntArray;
 
     .line 16
     .line 17
@@ -2434,7 +2292,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Lukb;
+    iget-object p0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Ll8e;
 
     .line 2
     .line 3
@@ -2452,7 +2310,240 @@
     return p0
 .end method
 
-.method public final h(IZ)V
+.method public final h(Landroid/view/View;II)V
+    .locals 7
+
+    .line 1
+    if-ltz p3, :cond_6
+
+    .line 2
+    .line 3
+    if-nez p1, :cond_0
+
+    .line 4
+    .line 5
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->L:Z
+
+    .line 6
+    .line 7
+    if-nez v0, :cond_6
+
+    .line 8
+    .line 9
+    :cond_0
+    iget v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->n:I
+
+    .line 10
+    .line 11
+    if-ne p3, v0, :cond_1
+
+    .line 12
+    .line 13
+    iget-object v1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->b:Lrt9;
+
+    .line 14
+    .line 15
+    if-eqz v1, :cond_1
+
+    .line 16
+    .line 17
+    invoke-interface {v1}, Lrt9;->f()V
+
+    .line 18
+    .line 19
+    .line 20
+    return-void
+
+    .line 21
+    :cond_1
+    const/4 v1, 0x0
+
+    .line 22
+    const/4 v2, 0x1
+
+    .line 23
+    if-ge v0, p3, :cond_2
+
+    .line 24
+    .line 25
+    move v3, v2
+
+    .line 26
+    goto :goto_0
+
+    .line 27
+    :cond_2
+    move v3, v1
+
+    .line 28
+    :goto_0
+    const/4 v4, -0x1
+
+    .line 29
+    iput v4, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->N:I
+
+    .line 30
+    .line 31
+    iput v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a0:I
+
+    .line 32
+    .line 33
+    iput p3, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->n:I
+
+    .line 34
+    .line 35
+    iput p2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->r:I
+
+    .line 36
+    .line 37
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->L:Z
+
+    .line 38
+    .line 39
+    iget-object v4, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->h0:Lmm6;
+
+    .line 40
+    .line 41
+    if-eqz v0, :cond_3
+
+    .line 42
+    .line 43
+    invoke-static {v4}, Lgm;->r(Ljava/lang/Runnable;)V
+
+    .line 44
+    .line 45
+    .line 46
+    iput-boolean v1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->L:Z
+
+    .line 47
+    .line 48
+    :cond_3
+    const/4 v0, 0x0
+
+    .line 49
+    iput v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->W:F
+
+    .line 50
+    .line 51
+    iput-boolean v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->L:Z
+
+    .line 52
+    .line 53
+    iget v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->w:I
+
+    .line 54
+    .line 55
+    iput v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->H:I
+
+    .line 56
+    .line 57
+    iget v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->x:I
+
+    .line 58
+    .line 59
+    iput v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->I:I
+
+    .line 60
+    .line 61
+    if-eqz p1, :cond_4
+
+    .line 62
+    .line 63
+    check-cast p1, Landroid/widget/TextView;
+
+    .line 64
+    .line 65
+    invoke-virtual {p1}, Landroid/widget/TextView;->getLayout()Landroid/text/Layout;
+
+    .line 66
+    .line 67
+    .line 68
+    invoke-virtual {p1}, Landroid/view/View;->getMeasuredWidth()I
+
+    .line 69
+    .line 70
+    .line 71
+    move-result v0
+
+    .line 72
+    iput v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->K:I
+
+    .line 73
+    .line 74
+    invoke-virtual {p1}, Landroid/view/View;->getLeft()I
+
+    .line 75
+    .line 76
+    .line 77
+    move-result v0
+
+    .line 78
+    invoke-virtual {p1}, Landroid/view/View;->getMeasuredWidth()I
+
+    .line 79
+    .line 80
+    .line 81
+    move-result p1
+
+    .line 82
+    iget v5, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->K:I
+
+    .line 83
+    .line 84
+    const/4 v6, 0x2
+
+    .line 85
+    invoke-static {p1, v5, v6, v0}, Ltj8;->g(IIII)I
+
+    .line 86
+    .line 87
+    .line 88
+    move-result p1
+
+    .line 89
+    iput p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->J:I
+
+    .line 90
+    .line 91
+    :cond_4
+    invoke-virtual {p0, v1}, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->setEnabled(Z)V
+
+    .line 92
+    .line 93
+    .line 94
+    const-wide/16 v0, 0x10
+
+    .line 95
+    .line 96
+    invoke-static {v4, v0, v1}, Lgm;->i3(Ljava/lang/Runnable;J)V
+
+    .line 97
+    .line 98
+    .line 99
+    iget-object p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->b:Lrt9;
+
+    .line 100
+    .line 101
+    if-eqz p1, :cond_5
+
+    .line 102
+    .line 103
+    invoke-interface {p1, p2, v3}, Lrt9;->b(IZ)V
+
+    .line 104
+    .line 105
+    .line 106
+    :cond_5
+    invoke-virtual {p0, p3, v2}, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->i(IZ)V
+
+    .line 107
+    .line 108
+    .line 109
+    :cond_6
+    return-void
+.end method
+
+.method public final i(IZ)V
     .locals 6
 
     .line 1
@@ -2464,7 +2555,7 @@
 
     .line 4
     .line 5
-    iget v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->K:I
+    iget v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->N:I
 
     .line 6
     .line 7
@@ -2472,11 +2563,11 @@
 
     .line 8
     .line 9
-    iput p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->K:I
+    iput p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->N:I
 
     .line 10
     .line 11
-    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Lukb;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Ll8e;
 
     .line 12
     .line 13
@@ -2615,7 +2706,7 @@
 
     .line 75
     .line 76
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 77
     .line 78
@@ -2648,7 +2739,7 @@
     sub-int/2addr p1, v5
 
     .line 91
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 92
     .line 93
@@ -2709,11 +2800,11 @@
     return-void
 .end method
 
-.method public final i(FI)V
+.method public final j(FI)V
     .locals 9
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->Q:Landroid/util/SparseIntArray;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->T:Landroid/util/SparseIntArray;
 
     .line 2
     .line 3
@@ -2775,7 +2866,7 @@
     .line 28
     :cond_1
     :goto_0
-    iget-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Lukb;
+    iget-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Ll8e;
 
     .line 29
     .line 30
@@ -2824,7 +2915,7 @@
     move-result v5
 
     .line 53
-    iput v5, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->F:I
+    iput v5, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->I:I
 
     .line 54
     .line 55
@@ -2844,14 +2935,14 @@
     move-result v6
 
     .line 63
-    iget v7, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->F:I
+    iget v7, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->I:I
 
     .line 64
     .line 65
     const/4 v8, 0x2
 
     .line 66
-    invoke-static {v6, v7, v8, v5}, Lbi8;->f(IIII)I
+    invoke-static {v6, v7, v8, v5}, Ltj8;->g(IIII)I
 
     .line 67
     .line 68
@@ -2859,7 +2950,7 @@
     move-result v5
 
     .line 70
-    iput v5, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->E:I
+    iput v5, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->H:I
 
     .line 71
     .line 72
@@ -2876,7 +2967,7 @@
     move-result v5
 
     .line 79
-    iput v5, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->H:I
+    iput v5, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->K:I
 
     .line 80
     .line 81
@@ -2896,11 +2987,11 @@
     move-result v6
 
     .line 89
-    iget v7, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->H:I
+    iget v7, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->K:I
 
     .line 90
     .line 91
-    invoke-static {v6, v7, v8, v5}, Lbi8;->f(IIII)I
+    invoke-static {v6, v7, v8, v5}, Ltj8;->g(IIII)I
 
     .line 92
     .line 93
@@ -2908,11 +2999,11 @@
     move-result v5
 
     .line 95
-    iput v5, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->G:I
+    iput v5, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->J:I
 
     .line 96
     .line 97
-    invoke-virtual {p0, v3, v1, p1}, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->j(Landroid/widget/TextView;Landroid/widget/TextView;F)V
+    invoke-virtual {p0, v3, v1, p1}, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->k(Landroid/widget/TextView;Landroid/widget/TextView;F)V
 
     .line 98
     .line 99
@@ -2925,7 +3016,7 @@
 
     .line 103
     .line 104
-    iget v5, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->N:I
+    iget v5, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->Q:I
 
     .line 105
     .line 106
@@ -2942,7 +3033,7 @@
     .line 111
     .line 112
     .line 113
-    iget v1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->M:I
+    iget v1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->P:I
 
     .line 114
     .line 115
@@ -2971,7 +3062,7 @@
     const/4 v2, 0x1
 
     .line 127
-    invoke-virtual {p0, v1, v2}, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->h(IZ)V
+    invoke-virtual {p0, v1, v2}, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->i(IZ)V
 
     .line 128
     .line 129
@@ -2997,19 +3088,19 @@
     return-void
 .end method
 
-.method public final j(Landroid/widget/TextView;Landroid/widget/TextView;F)V
+.method public final k(Landroid/widget/TextView;Landroid/widget/TextView;F)V
     .locals 13
 
     .line 1
-    iget v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->M:I
+    iget v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->P:I
 
     .line 2
     .line 3
-    iget-object v1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->c:Lckb;
+    iget-object v1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->c:Ls7e;
 
     .line 4
     .line 5
-    invoke-static {v0, v1}, Lgkb;->w0(ILckb;)I
+    invoke-static {v0, v1}, Lw7e;->u0(ILs7e;)I
 
     .line 6
     .line 7
@@ -3017,7 +3108,7 @@
     move-result v0
 
     .line 9
-    invoke-virtual {p0, v0}, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->e(I)I
+    invoke-virtual {p0, v0}, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->f(I)I
 
     .line 10
     .line 11
@@ -3025,11 +3116,11 @@
     move-result v0
 
     .line 13
-    iget v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->N:I
+    iget v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->Q:I
 
     .line 14
     .line 15
-    invoke-static {v2, v1}, Lgkb;->w0(ILckb;)I
+    invoke-static {v2, v1}, Lw7e;->u0(ILs7e;)I
 
     .line 16
     .line 17
@@ -3037,7 +3128,7 @@
     move-result v1
 
     .line 19
-    invoke-virtual {p0, v1}, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->e(I)I
+    invoke-virtual {p0, v1}, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->f(I)I
 
     .line 20
     .line 21
@@ -3291,14 +3382,14 @@
     .line 127
     .line 128
     .line 129
-    iget p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->E:I
+    iget p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->H:I
 
     .line 130
     .line 131
     int-to-float p2, p1
 
     .line 132
-    iget v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->G:I
+    iget v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->J:I
 
     .line 133
     .line 134
@@ -3322,14 +3413,14 @@
 
     .line 141
     .line 142
-    iget p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->F:I
+    iget p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->I:I
 
     .line 143
     .line 144
     int-to-float p2, p1
 
     .line 145
-    iget v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->H:I
+    iget v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->K:I
 
     .line 146
     .line 147
@@ -3388,11 +3479,11 @@
     const/4 p1, -0x1
 
     .line 12
-    iput p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->K:I
+    iput p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->N:I
 
     .line 13
     .line 14
-    iget-boolean p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->I:Z
+    iget-boolean p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->L:Z
 
     .line 15
     .line 16
@@ -3403,16 +3494,16 @@
 
     .line 18
     .line 19
-    iget-object p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->e0:Lc17;
+    iget-object p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->h0:Lmm6;
 
     .line 20
     .line 21
-    invoke-static {p1}, Lnl;->r(Ljava/lang/Runnable;)V
+    invoke-static {p1}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 22
     .line 23
     .line 24
-    iput-boolean p2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->I:Z
+    iput-boolean p2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->L:Z
 
     .line 25
     .line 26
@@ -3424,7 +3515,7 @@
     .line 28
     .line 29
     .line 30
-    iget-object p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->b:Lps9;
+    iget-object p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->b:Lrt9;
 
     .line 31
     .line 32
@@ -3436,13 +3527,13 @@
 
     .line 35
     .line 36
-    invoke-interface {p1, p3}, Lps9;->a(F)V
+    invoke-interface {p1, p3}, Lrt9;->a(F)V
 
     .line 37
     .line 38
     .line 39
     :cond_0
-    iget-object p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Lukb;
+    iget-object p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Ll8e;
 
     .line 40
     .line 41
@@ -3506,7 +3597,7 @@
     const/4 p5, 0x2
 
     .line 71
-    invoke-static {p1, p4, p5, p3}, Lbi8;->f(IIII)I
+    invoke-static {p1, p4, p5, p3}, Ltj8;->g(IIII)I
 
     .line 72
     .line 73
@@ -3518,7 +3609,7 @@
 
     .line 76
     .line 77
-    iget p3, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->V:I
+    iget p3, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->b0:I
 
     .line 78
     .line 79
@@ -3526,7 +3617,7 @@
 
     .line 80
     .line 81
-    iget v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->W:I
+    iget v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->c0:I
 
     .line 82
     .line 83
@@ -3566,14 +3657,14 @@
     move-result-object p1
 
     .line 100
-    new-instance p4, Lnn;
+    new-instance p4, Lio;
 
     .line 101
     .line 102
     const/4 p5, 0x4
 
     .line 103
-    invoke-direct {p4, p0, p3, v0, p5}, Lnn;-><init>(Ljava/lang/Object;IIB)V
+    invoke-direct {p4, p0, p3, v0, p5}, Lio;-><init>(Ljava/lang/Object;IIB)V
 
     .line 104
     .line 105
@@ -3592,7 +3683,7 @@
     .line 112
     .line 113
     .line 114
-    sget-object p3, Ld03;->f:Ld03;
+    sget-object p3, Lb03;->f:Lb03;
 
     .line 115
     .line 116
@@ -3607,11 +3698,11 @@
     .line 121
     .line 122
     :cond_2
-    iput p2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->V:I
+    iput p2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->b0:I
 
     .line 123
     .line 124
-    iput p2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->W:I
+    iput p2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->c0:I
 
     .line 125
     .line 126
@@ -3654,7 +3745,7 @@
 
     .line 8
     .line 9
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 10
     .line 11
@@ -3665,7 +3756,7 @@
     sub-int/2addr v1, v2
 
     .line 14
-    iget-object v2, v0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Lukb;
+    iget-object v2, v0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Ll8e;
 
     .line 15
     .line 16
@@ -3726,7 +3817,7 @@
 
     .line 41
     .line 42
-    iget-object v14, v0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->S:Landroid/util/SparseIntArray;
+    iget-object v14, v0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->V:Landroid/util/SparseIntArray;
 
     .line 43
     .line 44
@@ -3860,7 +3951,7 @@
 
     .line 101
     .line 102
-    invoke-static {v7, v6, v8}, Lnl;->U1(FFF)F
+    invoke-static {v7, v6, v8}, Lgm;->W1(FFF)F
 
     .line 103
     .line 104
@@ -4059,7 +4150,7 @@
     .locals 3
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->J:F
+    iput p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->M:F
 
     .line 2
     .line 3
@@ -4067,7 +4158,7 @@
 
     .line 4
     .line 5
-    iget-object v1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Lukb;
+    iget-object v1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Ll8e;
 
     .line 6
     .line 7
@@ -4083,7 +4174,7 @@
 
     .line 12
     .line 13
-    iget v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->U:I
+    iget v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a0:I
 
     .line 14
     .line 15
@@ -4107,7 +4198,7 @@
 
     .line 24
     .line 25
-    invoke-virtual {p0, v0, v1, p1}, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->j(Landroid/widget/TextView;Landroid/widget/TextView;F)V
+    invoke-virtual {p0, v0, v1, p1}, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->k(Landroid/widget/TextView;Landroid/widget/TextView;F)V
 
     .line 26
     .line 27
@@ -4124,7 +4215,7 @@
 
     .line 33
     .line 34
-    iget v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->N:I
+    iget v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->Q:I
 
     .line 35
     .line 36
@@ -4141,7 +4232,7 @@
     .line 41
     .line 42
     .line 43
-    iget v1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->M:I
+    iget v1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->P:I
 
     .line 44
     .line 45
@@ -4159,7 +4250,7 @@
     .line 51
     .line 52
     :cond_0
-    iget-object p0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->b:Lps9;
+    iget-object p0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->b:Lrt9;
 
     .line 53
     .line 54
@@ -4167,7 +4258,7 @@
 
     .line 55
     .line 56
-    invoke-interface {p0, p1}, Lps9;->a(F)V
+    invoke-interface {p0, p1}, Lrt9;->a(F)V
 
     .line 57
     .line 58
@@ -4176,11 +4267,11 @@
     return-void
 .end method
 
-.method public setBlurredBackground(Lni0;)V
+.method public setBlurredBackground(Lnj0;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->f0:Lni0;
+    iput-object p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->i0:Lnj0;
 
     .line 2
     .line 3
@@ -4192,11 +4283,44 @@
     return-void
 .end method
 
-.method public setDelegate(Lps9;)V
+.method public setCompactPills(Z)V
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->p0:Z
+
+    .line 2
+    .line 3
+    if-ne v0, p1, :cond_0
+
+    .line 4
+    .line 5
+    return-void
+
+    .line 6
+    :cond_0
+    iput-boolean p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->p0:Z
+
+    .line 7
+    .line 8
+    invoke-virtual {p0}, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->updateColors()V
+
+    .line 9
+    .line 10
+    .line 11
+    invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
+
+    .line 12
+    .line 13
+    .line 14
+    return-void
+.end method
+
+.method public setDelegate(Lrt9;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->b:Lps9;
+    iput-object p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->b:Lrt9;
 
     .line 2
     .line 3
@@ -4212,7 +4336,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object p0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Lukb;
+    iget-object p0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Ll8e;
 
     .line 5
     .line 6
@@ -4263,7 +4387,7 @@
     const/4 v0, 0x1
 
     .line 2
-    iput-boolean v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->m0:Z
+    iput-boolean v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->q0:Z
 
     .line 3
     .line 4
@@ -4271,7 +4395,7 @@
 
     .line 5
     .line 6
-    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->Q:Landroid/util/SparseIntArray;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->T:Landroid/util/SparseIntArray;
 
     .line 7
     .line 8
@@ -4283,7 +4407,7 @@
     move-result p1
 
     .line 12
-    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Lukb;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Ll8e;
 
     .line 13
     .line 14
@@ -4332,7 +4456,7 @@
     .locals 5
 
     .line 1
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->n0:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->r0:Z
 
     .line 2
     .line 3
@@ -4344,7 +4468,7 @@
 
     .line 6
     :cond_0
-    iput-boolean p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->n0:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->r0:Z
 
     .line 7
     .line 8
@@ -4370,7 +4494,7 @@
 
     .line 16
     :goto_0
-    invoke-static {p1}, Lnl;->M(F)I
+    invoke-static {p1}, Lgm;->M(F)I
 
     .line 17
     .line 18
@@ -4386,7 +4510,7 @@
     move-result v2
 
     .line 24
-    iget-boolean v3, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->n0:Z
+    iget-boolean v3, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->r0:Z
 
     .line 25
     .line 26
@@ -4405,7 +4529,7 @@
 
     .line 31
     :goto_1
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 32
     .line 33
@@ -4439,11 +4563,11 @@
 
     .line 48
     .line 49
-    iget-object p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->h0:Landroid/graphics/RectF;
+    iget-object p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->k0:Landroid/graphics/RectF;
 
     .line 50
     .line 51
-    iget-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->i0:Landroid/graphics/RectF;
+    iget-object v2, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->l0:Landroid/graphics/RectF;
 
     .line 52
     .line 53
@@ -4452,19 +4576,19 @@
     .line 54
     .line 55
     .line 56
-    iget-object p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->j0:Lsm;
+    iget-object p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->m0:Lln;
 
     .line 57
     .line 58
     const/4 v2, 0x1
 
     .line 59
-    invoke-virtual {p1, v2, v1}, Lsm;->e(ZF)F
+    invoke-virtual {p1, v2, v1}, Lln;->f(ZF)F
 
     .line 60
     .line 61
     .line 62
-    iget-boolean p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->n0:Z
+    iget-boolean p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->r0:Z
 
     .line 63
     .line 64
@@ -4477,7 +4601,7 @@
     .line 67
     .line 68
     :cond_3
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 69
     .line 70
@@ -4488,11 +4612,11 @@
     int-to-float p1, p1
 
     .line 73
-    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->k0:Lsm;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->n0:Lln;
 
     .line 74
     .line 75
-    invoke-virtual {v0, v2, p1}, Lsm;->e(ZF)F
+    invoke-virtual {v0, v2, p1}, Lln;->f(ZF)F
 
     .line 76
     .line 77
@@ -4510,7 +4634,7 @@
     .locals 1
 
     .line 1
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->o0:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->s0:Z
 
     .line 2
     .line 3
@@ -4522,11 +4646,11 @@
 
     .line 6
     :cond_0
-    iput-boolean p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->o0:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->s0:Z
 
     .line 7
     .line 8
-    new-instance p1, Lgs;
+    new-instance p1, Lzs;
 
     .line 9
     .line 10
@@ -4534,16 +4658,16 @@
 
     .line 11
     .line 12
-    invoke-direct {p1, v0}, Lgs;-><init>(B)V
+    invoke-direct {p1, v0}, Lzs;-><init>(B)V
 
     .line 13
     .line 14
     .line 15
-    iget-object p0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Lukb;
+    iget-object p0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Ll8e;
 
     .line 16
     .line 17
-    invoke-static {p0, p1}, Lnl;->d0(Landroid/view/View;Lv8c;)V
+    invoke-static {p0, p1}, Lgm;->d0(Landroid/view/View;Ltwe;)V
 
     .line 18
     .line 19
@@ -4590,7 +4714,7 @@
     .line 14
     .line 15
     .line 16
-    iget-object p0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Lukb;
+    iget-object p0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Ll8e;
 
     .line 17
     .line 18
@@ -4614,10 +4738,10 @@
 .end method
 
 .method public final updateColors()V
-    .locals 13
+    .locals 9
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Lukb;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->a:Ll8e;
 
     .line 2
     .line 3
@@ -4632,188 +4756,189 @@
     const/4 v2, 0x0
 
     .line 8
-    :goto_0
-    const v3, 0x3e19999a    # 0.15f
+    move v3, v2
 
     .line 9
+    :goto_0
+    const v4, 0x3e19999a    # 0.15f
+
     .line 10
     .line 11
-    iget-object v4, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->c:Lckb;
-
     .line 12
+    iget-object v5, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->c:Ls7e;
+
     .line 13
-    if-ge v2, v1, :cond_1
-
     .line 14
-    .line 15
-    invoke-virtual {v0, v2}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    if-ge v3, v1, :cond_2
 
+    .line 15
     .line 16
+    invoke-virtual {v0, v3}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
     .line 17
     .line 18
-    move-result-object v5
-
     .line 19
-    check-cast v5, Landroid/widget/TextView;
+    move-result-object v6
 
     .line 20
+    check-cast v6, Landroid/widget/TextView;
+
     .line 21
-    iget v6, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->n:I
-
     .line 22
+    iget v7, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->n:I
+
     .line 23
-    if-ne v6, v2, :cond_0
-
     .line 24
-    .line 25
-    iget v6, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->M:I
+    if-ne v7, v3, :cond_0
 
+    .line 25
     .line 26
+    iget v7, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->P:I
+
     .line 27
+    .line 28
     goto :goto_1
 
-    .line 28
-    :cond_0
-    iget v6, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->N:I
-
     .line 29
-    .line 30
-    :goto_1
-    invoke-static {v6, v4}, Lgkb;->w0(ILckb;)I
+    :cond_0
+    iget v7, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->Q:I
 
+    .line 30
     .line 31
+    :goto_1
+    invoke-static {v7, v5}, Lw7e;->u0(ILs7e;)I
+
     .line 32
     .line 33
-    move-result v6
-
     .line 34
-    invoke-virtual {p0, v6}, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->e(I)I
+    move-result v7
 
     .line 35
+    invoke-virtual {p0, v7}, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->f(I)I
+
     .line 36
     .line 37
-    move-result v6
-
     .line 38
-    invoke-virtual {v5, v6}, Landroid/widget/TextView;->setTextColor(I)V
+    move-result v7
 
     .line 39
+    invoke-virtual {v6, v7}, Landroid/widget/TextView;->setTextColor(I)V
+
     .line 40
     .line 41
-    new-instance v7, Landroid/graphics/drawable/InsetDrawable;
-
     .line 42
+    new-instance v7, Lav0;
+
     .line 43
-    iget v6, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->M:I
-
     .line 44
-    .line 45
-    invoke-static {v6, v4}, Lgkb;->w0(ILckb;)I
+    iget v8, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->P:I
 
+    .line 45
     .line 46
+    invoke-static {v8, v5}, Lw7e;->u0(ILs7e;)I
+
     .line 47
     .line 48
-    move-result v4
-
     .line 49
-    invoke-virtual {p0, v4}, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->e(I)I
+    move-result v5
 
     .line 50
+    invoke-virtual {p0, v5}, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->f(I)I
+
     .line 51
     .line 52
-    move-result v4
-
     .line 53
-    invoke-static {v3, v4}, Lgkb;->r1(FI)I
+    move-result v5
 
     .line 54
+    invoke-static {v4, v5}, Lw7e;->q1(FI)I
+
     .line 55
     .line 56
-    move-result v3
-
     .line 57
-    const/high16 v4, 0x41600000    # 14.0f
-
-    .line 58
-    .line 59
-    invoke-static {v4}, Lnl;->M(F)I
-
-    .line 60
-    .line 61
-    .line 62
     move-result v4
 
+    .line 58
+    const/high16 v5, 0x41600000    # 14.0f
+
+    .line 59
+    .line 60
+    invoke-static {v5}, Lgm;->M(F)I
+
+    .line 61
+    .line 62
     .line 63
-    const/4 v6, 0x7
+    move-result v5
 
     .line 64
-    invoke-static {v3, v6, v4}, Lgkb;->f0(III)Ltc0;
+    const/4 v8, 0x7
 
     .line 65
+    invoke-static {v4, v8, v5}, Lw7e;->d0(III)Luk9;
+
     .line 66
     .line 67
-    move-result-object v8
-
     .line 68
-    const/high16 v3, 0x40800000    # 4.0f
+    move-result-object v4
 
     .line 69
-    .line 70
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-direct {v7, p0, v4}, Lav0;-><init>(Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;Luk9;)V
 
+    .line 70
     .line 71
     .line 72
+    invoke-virtual {v6, v7}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
+
     .line 73
-    move-result v9
-
     .line 74
-    invoke-static {v3}, Lnl;->M(F)I
-
     .line 75
+    iget-boolean v4, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->p0:Z
+
     .line 76
     .line 77
-    move-result v10
+    if-eqz v4, :cond_1
 
     .line 78
-    invoke-static {v3}, Lnl;->M(F)I
-
     .line 79
+    const/high16 v4, 0x41800000    # 16.0f
+
     .line 80
     .line 81
-    move-result v11
+    invoke-static {v4}, Lgm;->M(F)I
 
     .line 82
-    invoke-static {v3}, Lnl;->M(F)I
-
     .line 83
     .line 84
+    move-result v5
+
     .line 85
-    move-result v12
+    invoke-static {v4}, Lgm;->M(F)I
 
     .line 86
-    invoke-direct/range {v7 .. v12}, Landroid/graphics/drawable/InsetDrawable;-><init>(Landroid/graphics/drawable/Drawable;IIII)V
-
     .line 87
     .line 88
+    move-result v4
+
     .line 89
-    invoke-virtual {v5, v7}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {v6, v5, v2, v4, v2}, Landroid/widget/TextView;->setPadding(IIII)V
 
     .line 90
     .line 91
     .line 92
-    add-int/lit8 v2, v2, 0x1
+    :cond_1
+    add-int/lit8 v3, v3, 0x1
 
     .line 93
     .line 94
     goto :goto_0
 
     .line 95
-    :cond_1
-    iget v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->M:I
+    :cond_2
+    iget v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->P:I
 
     .line 96
     .line 97
-    invoke-static {v0, v4}, Lgkb;->w0(ILckb;)I
+    invoke-static {v0, v5}, Lw7e;->u0(ILs7e;)I
 
     .line 98
     .line 99
@@ -4821,7 +4946,7 @@
     move-result v0
 
     .line 101
-    invoke-virtual {p0, v0}, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->e(I)I
+    invoke-virtual {p0, v0}, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->f(I)I
 
     .line 102
     .line 103
@@ -4829,7 +4954,7 @@
     move-result v0
 
     .line 105
-    invoke-static {v3, v0}, Lgkb;->r1(FI)I
+    invoke-static {v4, v0}, Lw7e;->q1(FI)I
 
     .line 106
     .line 107
@@ -4837,7 +4962,7 @@
     move-result v0
 
     .line 109
-    iget-object v1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->L:Landroid/graphics/drawable/GradientDrawable;
+    iget-object v1, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->O:Landroid/graphics/drawable/GradientDrawable;
 
     .line 110
     .line 111
@@ -4846,20 +4971,20 @@
     .line 112
     .line 113
     .line 114
-    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->f0:Lni0;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->i0:Lnj0;
 
     .line 115
     .line 116
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_3
 
     .line 117
     .line 118
-    invoke-virtual {v0}, Lni0;->updateColors()V
+    invoke-virtual {v0}, Lnj0;->updateColors()V
 
     .line 119
     .line 120
     .line 121
-    :cond_2
+    :cond_3
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
     .line 122
@@ -4872,7 +4997,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->f0:Lni0;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ScrollSlidingTextTabStrip;->i0:Lnj0;
 
     .line 2
     .line 3

@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_forumTopic_layer215;
 .super Lorg/telegram/tgnet/TLRPC$TL_forumTopic;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -303,7 +303,7 @@
     move-result v0
 
     .line 132
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$Peer;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$Peer;
+    invoke-static {p1, v0, p2}, Lu6c;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lu6c;
 
     .line 133
     .line 134
@@ -311,7 +311,7 @@
     move-result-object v0
 
     .line 136
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_forumTopic;->from_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_forumTopic;->from_id:Lu6c;
 
     .line 137
     .line 138
@@ -323,7 +323,7 @@
     move-result v0
 
     .line 142
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$PeerNotifySettings;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$PeerNotifySettings;
+    invoke-static {p1, v0, p2}, Lz6c;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lz6c;
 
     .line 143
     .line 144
@@ -331,7 +331,7 @@
     move-result-object v0
 
     .line 146
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_forumTopic;->notify_settings:Lorg/telegram/tgnet/TLRPC$PeerNotifySettings;
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_forumTopic;->notify_settings:Lz6c;
 
     .line 147
     .line 148
@@ -363,7 +363,7 @@
     move-result v0
 
     .line 162
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$DraftMessage;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$DraftMessage;
+    invoke-static {p1, v0, p2}, Ldnb;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Ldnb;
 
     .line 163
     .line 164
@@ -371,7 +371,7 @@
     move-result-object p1
 
     .line 166
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$TL_forumTopic;->draft:Lorg/telegram/tgnet/TLRPC$DraftMessage;
+    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$TL_forumTopic;->draft:Ldnb;
 
     .line 167
     .line 168
@@ -619,7 +619,7 @@
     .line 122
     .line 123
     .line 124
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_forumTopic;->from_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_forumTopic;->from_id:Lu6c;
 
     .line 125
     .line 126
@@ -628,7 +628,7 @@
     .line 127
     .line 128
     .line 129
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_forumTopic;->notify_settings:Lorg/telegram/tgnet/TLRPC$PeerNotifySettings;
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_forumTopic;->notify_settings:Lz6c;
 
     .line 130
     .line 131
@@ -657,7 +657,7 @@
 
     .line 143
     .line 144
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_forumTopic;->draft:Lorg/telegram/tgnet/TLRPC$DraftMessage;
+    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_forumTopic;->draft:Ldnb;
 
     .line 145
     .line 146

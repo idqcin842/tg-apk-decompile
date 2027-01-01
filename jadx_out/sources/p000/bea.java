@@ -1,170 +1,260 @@
 package p000;
 
-import android.content.Context;
-import android.view.View;
-import android.view.ViewGroup;
-import java.util.ArrayList;
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+import android.animation.AnimatorSet;
+import android.animation.ValueAnimator;
+import android.graphics.drawable.Drawable;
+import android.widget.ImageView;
+import android.widget.TextView;
 import org.telegram.messenger.web.R;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class bea extends g49 {
+public final class bea extends AnimatorListenerAdapter {
+
+    /* renamed from: a */
+    public final /* synthetic */ byte f5116a;
+
+    /* renamed from: b */
+    public final /* synthetic */ boolean f5117b;
 
     /* renamed from: c */
-    public final Context f5592c;
+    public final /* synthetic */ Object f5118c;
 
-    /* renamed from: d */
-    public final ArrayList f5593d = new ArrayList();
-
-    /* renamed from: e */
-    public boolean f5594e;
-
-    /* renamed from: f */
-    public boolean f5595f;
-
-    /* renamed from: h */
-    public boolean f5596h;
-
-    /* renamed from: n */
-    public int f5597n;
-
-    /* renamed from: r */
-    public final /* synthetic */ nfa f5598r;
-
-    public bea(nfa nfaVar, Context context) {
-        this.f5598r = nfaVar;
-        this.f5592c = context;
+    public /* synthetic */ bea(byte b, Object obj, boolean z) {
+        this.f5116a = b;
+        this.f5118c = obj;
+        this.f5117b = z;
     }
 
-    @Override // p000.g49
-    /* renamed from: D */
-    public final boolean mo407D(j59 j59Var) {
-        int i = j59Var.f33193f;
-        return i == 14 || i == 25;
-    }
-
-    /* renamed from: E */
-    public final void m2687E(long j) {
-        AbstractC1227e abstractC1227e = this.f5598r.f45581y1;
-        if (this.f5594e) {
-            return;
-        }
-        TLRPC.TL_messages_getCommonChats tL_messages_getCommonChats = new TLRPC.TL_messages_getCommonChats();
-        TLRPC.InputUser m5375o1 = abstractC1227e.getMessagesController().m5375o1(m2688F());
-        tL_messages_getCommonChats.user_id = m5375o1;
-        if (m5375o1 instanceof TLRPC.TL_inputUserEmpty) {
-            return;
-        }
-        tL_messages_getCommonChats.limit = 100;
-        tL_messages_getCommonChats.max_id = j;
-        this.f5594e = true;
-        mo2207f();
-        this.f5597n = abstractC1227e.getConnectionsManager().sendRequest(tL_messages_getCommonChats, new wj9(this, (byte) 4));
-        abstractC1227e.getConnectionsManager().bindRequestToGuid(this.f5597n, abstractC1227e.getClassGuid());
-    }
-
-    /* renamed from: F */
-    public final long m2688F() {
-        nfa nfaVar = this.f5598r;
-        long j = nfaVar.f45539m1;
-        return ib3.m11586B(j) ? nfaVar.f45581y1.getMessagesController().m5288a1(Integer.valueOf((int) (j & 4294967295L))).user_id : j;
-    }
-
-    /* renamed from: G */
-    public final boolean m2689G() {
-        TLRPC.User m5272X1;
-        return (this.f5593d.isEmpty() || (m5272X1 = this.f5598r.f45581y1.getMessagesController().m5272X1(Long.valueOf(m2688F()))) == null || m5272X1.bot || m5272X1.self || r7c.m23401z(m5272X1)) ? false : true;
-    }
-
-    @Override // p000.m49
-    /* renamed from: b */
-    public final int mo408b() {
-        ArrayList arrayList = this.f5593d;
-        if (arrayList.isEmpty() && !this.f5594e) {
-            return 1;
-        }
-        int size = arrayList.size();
-        if (arrayList.isEmpty()) {
-            return size;
-        }
-        if (m2689G()) {
-            size++;
-        }
-        return !this.f5596h ? size + 1 : size;
-    }
-
-    @Override // p000.m49
-    /* renamed from: d */
-    public final int mo409d(int i) {
-        ArrayList arrayList = this.f5593d;
-        if (arrayList.isEmpty() && !this.f5594e) {
-            return 15;
-        }
-        if (m2689G()) {
-            if (i == 0) {
-                return 25;
-            }
-            i--;
-        }
-        return i < arrayList.size() ? 14 : 16;
-    }
-
-    @Override // p000.m49
-    /* renamed from: t */
-    public final void mo410t(j59 j59Var, int i) {
-        int i2 = j59Var.f33193f;
-        View view = j59Var.f33188a;
-        if (i2 != 14) {
-            if (i2 == 25 && (view instanceof if6)) {
-                ((if6) view).m11698b(R.drawable.msg_groups_create, 5, s76.m24215a0(null, null, 2131751703, r7c.m23386k(this.f5598r.f45581y1.getMessagesController().m5272X1(Long.valueOf(m2688F())), true)), true);
-                return;
-            }
-            return;
-        }
-        if (view instanceof qs8) {
-            qs8 qs8Var = (qs8) view;
-            if (m2689G()) {
-                i--;
-            }
-            ArrayList arrayList = this.f5593d;
-            qs8Var.m22863w((TLRPC.Chat) arrayList.get(i), null, null, null, false, false);
-            qs8Var.f60900M = (i == arrayList.size() - 1 && this.f5596h) ? false : true;
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationCancel(Animator animator) {
+        byte b = this.f5116a;
+        Object obj = this.f5118c;
+        switch (b) {
+            case 0:
+                ((ufa) obj).f75416E1 = null;
+                break;
+            case 10:
+                eue eueVar = (eue) obj;
+                AnimatorSet animatorSet = eueVar.f16444o1;
+                if (animatorSet != null && animatorSet.equals(animator)) {
+                    eueVar.f16444o1 = null;
+                    break;
+                }
+                break;
+            case 11:
+                awe aweVar = (awe) obj;
+                AnimatorSet animatorSet2 = aweVar.f3439r1;
+                if (animatorSet2 != null && animatorSet2.equals(animator)) {
+                    aweVar.f3439r1 = null;
+                    break;
+                }
+                break;
+            case 13:
+                dhf dhfVar = (dhf) obj;
+                AnimatorSet animatorSet3 = dhfVar.f12109f;
+                if (animatorSet3 != null && animatorSet3.equals(animator)) {
+                    dhfVar.f12109f = null;
+                    break;
+                }
+                break;
+            default:
+                super.onAnimationCancel(animator);
+                break;
         }
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    @Override // p000.m49
-    /* renamed from: x */
-    public final j59 mo411x(ViewGroup viewGroup, int i) {
-        qs8 qs8Var;
-        nfa nfaVar = this.f5598r;
-        ckb ckbVar = nfaVar.f45446I1;
-        Context context = this.f5592c;
-        if (i == 14) {
-            qs8 qs8Var2 = new qs8(context, ckbVar);
-            qs8Var2.f60887F0 = true;
-            qs8Var = qs8Var2;
-        } else {
-            if (i == 15) {
-                C1057mi m16329H = nfa.m16329H(6, nfaVar.f45539m1, ckbVar, context);
-                m16329H.setLayoutParams(new v49(-1, -1));
-                return new r39(m16329H);
-            }
-            if (i != 25) {
-                fg4 fg4Var = new fg4(context, ckbVar);
-                fg4Var.setIsSingleCell(true);
-                fg4Var.f18471x = false;
-                fg4Var.setViewType(1);
-                qs8Var = fg4Var;
-            } else {
-                if6 if6Var = new if6(context, ckbVar);
-                if6Var.m11697a(gkb.f24172v6, gkb.f24148u6);
-                if6Var.setTextLeft(AbstractC1097nl.f46063C);
-                qs8Var = if6Var;
-            }
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        Drawable[] drawableArr;
+        Drawable drawable;
+        float f;
+        byte b = this.f5116a;
+        boolean z = this.f5117b;
+        Object obj = this.f5118c;
+        switch (b) {
+            case 0:
+                ufa ufaVar = (ufa) obj;
+                if (ufaVar.f75416E1 != null) {
+                    ufaVar.f75416E1 = null;
+                    if (!z) {
+                        ufaVar.f75529s0.setVisibility(4);
+                        break;
+                    }
+                }
+                break;
+            case 1:
+                xfa xfaVar = (xfa) obj;
+                ValueAnimator valueAnimator = xfaVar.f85822E0;
+                if (valueAnimator != null && valueAnimator.equals(animator)) {
+                    xfaVar.f85823F0 = z ? 1.0f : 0.0f;
+                    xfaVar.f85822E0 = null;
+                    break;
+                }
+                break;
+            case 2:
+                o6b o6bVar = (o6b) obj;
+                if (z) {
+                    o6bVar.setVisibility(8);
+                }
+                o6bVar.f49602c = null;
+                break;
+            case 3:
+                r8b r8bVar = (r8b) obj;
+                if (!z) {
+                    r8bVar.f65088Z0.setVisibility(8);
+                }
+                r8bVar.f65126j2 = null;
+                break;
+            case 4:
+                k9b k9bVar = (k9b) obj;
+                k9bVar.f36628M0.m30257e();
+                k9bVar.f36678i0 = z ? k9bVar.f36712x.f77388c : 0.0f;
+                d68 currentPeerView = k9bVar.f36698r0.getCurrentPeerView();
+                if (currentPeerView != null) {
+                    currentPeerView.invalidate();
+                }
+                k9bVar.f36709w.invalidate();
+                k9bVar.f36717y1 = null;
+                break;
+            case 5:
+                super.onAnimationEnd(animator);
+                yae yaeVar = (yae) obj;
+                yaeVar.f89163Q = z ? 1.0f : 0.0f;
+                yaeVar.invalidate();
+                break;
+            case 6:
+                ((fde) obj).f18112H = z ? 1.0f : 0.0f;
+                break;
+            case 7:
+                fle fleVar = (fle) obj;
+                long j = fleVar.f18675f;
+                if (fleVar.f18679h0 == animator) {
+                    fleVar.f18668b0 = z ? 1.0f : 0.0f;
+                    fleVar.m7214m();
+                    fleVar.f18670c0 = false;
+                    ImageView imageView = fleVar.f18653L;
+                    boolean z2 = fleVar.f18664W;
+                    int i = R.drawable.menu_sidebar_top;
+                    imageView.setImageResource(z2 ? R.drawable.menu_sidebar_top : R.drawable.menu_sidebar_bottom);
+                    ImageView imageView2 = fleVar.f18652K;
+                    if (!fleVar.f18664W) {
+                        i = R.drawable.menu_sidebar_left;
+                    }
+                    imageView2.setImageResource(i);
+                    fleVar.f18679h0 = null;
+                    ra7.m25539w1(fleVar.f18673e).f65492d4.edit().putBoolean(fk6.m7174n(j, "topicssidetabs"), fleVar.f18666a0).putBoolean(fk6.m7174n(j, "topicssidetabsb"), fleVar.f18664W).apply();
+                    Boolean bool = fleVar.f18677g0;
+                    if (bool != null && z != bool.booleanValue()) {
+                        boolean booleanValue = fleVar.f18677g0.booleanValue();
+                        fleVar.f18677g0 = null;
+                        fleVar.m7203a(booleanValue);
+                    }
+                    AbstractC0361gm.m8909h3(new t7b(this, (byte) 26));
+                    break;
+                }
+                break;
+            case 8:
+                ale aleVar = (ale) obj;
+                aleVar.f1937J = z ? 1.0f : 0.0f;
+                aleVar.m961h();
+                break;
+            case 9:
+                ele eleVar = (ele) obj;
+                eleVar.f15787b0 = z ? 1.0f : 0.0f;
+                eleVar.m6199h();
+                eleVar.m6198g();
+                break;
+            case 10:
+                eue eueVar = (eue) obj;
+                AnimatorSet animatorSet = eueVar.f16444o1;
+                if (animatorSet != null && animatorSet.equals(animator)) {
+                    if (!z) {
+                        eueVar.f16445p1.setVisibility(4);
+                    }
+                    eueVar.f16444o1 = null;
+                    break;
+                }
+                break;
+            case 11:
+                awe aweVar = (awe) obj;
+                AnimatorSet animatorSet2 = aweVar.f3439r1;
+                if (animatorSet2 != null && animatorSet2.equals(animator)) {
+                    if (!z) {
+                        aweVar.f3438q1.setVisibility(4);
+                    }
+                    aweVar.f3439r1 = null;
+                    break;
+                }
+                break;
+            case 12:
+                x7f x7fVar = (x7f) obj;
+                x7fVar.f85179w = null;
+                if (z) {
+                    TextView[] textViewArr = x7fVar.f85175h;
+                    TextView textView = textViewArr[0];
+                    textViewArr[0] = textViewArr[1];
+                    textViewArr[1] = textView;
+                    textView.setVisibility(8);
+                }
+                if (!x7fVar.f85152K && (drawable = (drawableArr = x7fVar.f85173e)[1]) != null) {
+                    drawableArr[0] = drawable;
+                    drawableArr[1] = null;
+                }
+                x7fVar.f85152K = false;
+                if (!x7fVar.f85160S) {
+                    x7fVar.f85176n = x7fVar.f85177r;
+                }
+                x7fVar.f85178s = 0.0f;
+                x7fVar.invalidate();
+                break;
+            case 13:
+                dhf dhfVar = (dhf) obj;
+                AnimatorSet animatorSet3 = dhfVar.f12109f;
+                if (animatorSet3 != null && animatorSet3.equals(animator)) {
+                    dhfVar.f12109f = null;
+                    if (!z) {
+                        dhfVar.setBackgroundColor(0);
+                        break;
+                    }
+                }
+                break;
+            case 14:
+                ejf ejfVar = (ejf) obj;
+                C1530sc c1530sc = ejfVar.f15614c0;
+                if (!ejfVar.f15610a0) {
+                    c1530sc.setVisibility(8);
+                    c1530sc.setText("");
+                }
+                f = z ? 1.0f : 0.0f;
+                ejfVar.f15612b0 = f;
+                c1530sc.setAlpha(f);
+                ejfVar.invalidate();
+                if (!ejfVar.f15610a0) {
+                    c1530sc.clearFocus();
+                    AbstractC0361gm.m8987x1(c1530sc);
+                    break;
+                } else {
+                    c1530sc.requestFocus();
+                    AbstractC0361gm.m8785J3(c1530sc);
+                    break;
+                }
+            default:
+                C0071av c0071av = (C0071av) obj;
+                C1530sc c1530sc2 = c0071av.f15620f0;
+                if (!c0071av.f15616d0) {
+                    c1530sc2.setVisibility(8);
+                }
+                f = z ? 1.0f : 0.0f;
+                c0071av.f15618e0 = f;
+                c1530sc2.setAlpha(f);
+                c0071av.m1619j(c0071av.f15618e0);
+                c0071av.f15607V.setTranslationX(AbstractC0361gm.m8796M(56.0f) * c0071av.f15618e0);
+                c0071av.f15604S.setTranslationX(AbstractC0361gm.m8796M(112.0f) * c0071av.f15618e0);
+                c0071av.invalidate();
+                break;
         }
-        return ws6.m29750h(qs8Var, qs8Var, -1, -2);
     }
 }

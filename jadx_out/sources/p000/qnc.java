@@ -1,30 +1,28 @@
 package p000;
 
-import android.os.SystemClock;
-import java.util.WeakHashMap;
-import p003j$.util.Collection;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class qnc implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class qnc extends rhc {
+    public ArrayList<Long> session_ids;
 
-    /* renamed from: a */
-    public final /* synthetic */ rnc f60276a;
-
-    public qnc(rnc rncVar) {
-        this.f60276a = rncVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateWalletTonConnectPendingDisconnect";
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        long uptimeMillis = SystemClock.uptimeMillis();
-        rnc rncVar = this.f60276a;
-        WeakHashMap weakHashMap = rncVar.f64051e;
-        Collection.EL.removeIf(weakHashMap.entrySet(), new C1501rh((byte) 3, uptimeMillis));
-        if (weakHashMap.isEmpty()) {
-            rncVar.m23703a();
-        } else {
-            rncVar.f64050d.postDelayed(this, 250L);
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.session_ids = Vector.deserializeLong(inputSerializedData, z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-772898407);
+        Vector.serializeLong(outputSerializedData, this.session_ids);
     }
 }

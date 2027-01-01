@@ -1,16 +1,23 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ohe {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ohe extends vja {
 
-    /* renamed from: a */
-    public static final ym5 f49073a;
+    /* renamed from: a0 */
+    public boolean f50910a0;
 
-    static {
-        int i = ijd.f30235r;
-        Object[] objArr = emd.f15888F;
-        new knd("FIDO");
-        f49073a = new ym5(Boolean.FALSE);
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        mo10915J();
+        if (getKeyboardHeight() != 0 || this.f50910a0) {
+            this.f50910a0 = true;
+            setPadding(0, 0, 0, 0);
+        } else {
+            int i3 = ra7.m25521f1().getInt("kbd_height", AbstractC0361gm.m8796M(200.0f));
+            this.f79170f = i3;
+            setPadding(0, 0, 0, i3);
+        }
+        super.onMeasure(i, i2);
     }
 }

@@ -1,381 +1,359 @@
-.class public final Lky5;
+.class public final synthetic Lky5;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ltwe;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public b:Z
+.field public final synthetic b:Lorg/telegram/ui/LaunchActivity;
 
-.field public c:Z
+.field public final synthetic c:Lty5;
 
-.field public final d:Ljava/lang/Object;
+.field public final synthetic d:Ljava/lang/Long;
 
 
 # direct methods
-.method public constructor <init>(Lg9c;)V
-    .locals 1
-
-    const/4 v0, 0x1
-
-    iput-byte v0, p0, Lky5;->a:B
-
-    .line 15
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lky5;->d:Ljava/lang/Object;
-
-    return-void
-.end method
-
-.method public constructor <init>(Lorg/telegram/ui/LaunchActivity;Z)V
+.method public synthetic constructor <init>(Lorg/telegram/ui/LaunchActivity;Lty5;Ljava/lang/Long;B)V
     .locals 0
 
     .line 1
-    const/4 p2, 0x0
+    iput-byte p4, p0, Lky5;->a:B
 
     .line 2
-    iput-byte p2, p0, Lky5;->a:B
-
     .line 3
-    .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lky5;->b:Lorg/telegram/ui/LaunchActivity;
 
+    .line 4
     .line 5
+    iput-object p2, p0, Lky5;->c:Lty5;
+
     .line 6
     .line 7
-    new-instance p2, Ljava/lang/ref/WeakReference;
+    iput-object p3, p0, Lky5;->d:Ljava/lang/Long;
 
     .line 8
     .line 9
-    invoke-direct {p2, p1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 10
     .line 11
     .line 12
-    iput-object p2, p0, Lky5;->d:Ljava/lang/Object;
-
-    .line 13
-    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()V
-    .locals 1
+.method public final a(Ljava/lang/Object;)V
+    .locals 8
 
     .line 1
     iget-byte v0, p0, Lky5;->a:B
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    const v1, 0x7f0e0136
 
     .line 4
     .line 5
     .line 6
-    const/4 v0, 0x0
+    const v2, 0x7f0e0137
 
     .line 7
-    invoke-virtual {p0, v0}, Lky5;->b(Z)V
-
     .line 8
     .line 9
+    const/4 v3, 0x0
+
     .line 10
-    const/4 v0, 0x1
+    const v4, 0x7f0fd4f5
 
     .line 11
-    iput-boolean v0, p0, Lky5;->c:Z
-
     .line 12
     .line 13
-    return-void
+    const/16 v5, 0x24
 
     .line 14
-    :pswitch_0
-    const/4 v0, 0x0
-
     .line 15
-    invoke-virtual {p0, v0}, Lky5;->b(Z)V
+    iget-object v6, p0, Lky5;->d:Ljava/lang/Long;
 
     .line 16
     .line 17
-    .line 18
-    const/4 v0, 0x1
+    iget-object v7, p0, Lky5;->c:Lty5;
 
+    .line 18
     .line 19
-    iput-boolean v0, p0, Lky5;->c:Z
+    iget-object p0, p0, Lky5;->b:Lorg/telegram/ui/LaunchActivity;
 
     .line 20
     .line 21
-    return-void
+    check-cast p1, Lorg/telegram/tgnet/tl/TL_stories$StoryItem;
 
     .line 22
-    nop
-
     .line 23
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final b(Z)V
-    .locals 5
-
-    .line 1
-    iget-byte v0, p0, Lky5;->a:B
-
-    .line 2
-    .line 3
-    const/16 v1, 0x8
-
-    .line 4
-    .line 5
-    iget-object v2, p0, Lky5;->d:Ljava/lang/Object;
-
-    .line 6
-    .line 7
-    const/4 v3, 0x1
-
-    .line 8
-    const/4 v4, 0x0
-
-    .line 9
     packed-switch v0, :pswitch_data_0
 
-    .line 10
-    .line 11
-    .line 12
-    iget-boolean v0, p0, Lky5;->b:Z
-
-    .line 13
-    .line 14
-    if-eq v0, p1, :cond_3
-
-    .line 15
-    .line 16
-    iget-boolean v0, p0, Lky5;->c:Z
-
-    .line 17
-    .line 18
-    if-nez v0, :cond_3
-
-    .line 19
-    .line 20
-    iput-boolean p1, p0, Lky5;->b:Z
-
-    .line 21
-    .line 22
-    check-cast v2, Lg9c;
-
-    .line 23
     .line 24
-    if-eqz p1, :cond_0
-
     .line 25
     .line 26
-    iget p0, v2, Lg9c;->b:I
+    sget-object v0, Lorg/telegram/ui/LaunchActivity;->G1:Ljava/lang/String;
 
     .line 27
     .line 28
-    add-int/2addr p0, v3
+    :try_start_0
+    invoke-virtual {v7}, Lty5;->run()V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 29
-    iput p0, v2, Lg9c;->b:I
-
     .line 30
     .line 31
     goto :goto_0
 
     .line 32
-    :cond_0
-    iget p0, v2, Lg9c;->b:I
+    :catch_0
+    move-exception v0
 
     .line 33
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
+
     .line 34
-    sub-int/2addr p0, v3
-
     .line 35
-    iput p0, v2, Lg9c;->b:I
-
     .line 36
-    .line 37
     :goto_0
-    if-gtz p0, :cond_1
+    invoke-static {}, Lorg/telegram/ui/LaunchActivity;->Q()Lorg/telegram/ui/ActionBar/e;
 
+    .line 37
     .line 38
     .line 39
-    move v3, v4
+    move-result-object v0
 
     .line 40
-    :cond_1
-    iget-boolean p0, v2, Lg9c;->a:Z
+    if-nez p1, :cond_0
 
     .line 41
     .line 42
-    if-eq p0, v3, :cond_3
+    invoke-static {}, Lq01;->Y()Lq01;
 
     .line 43
     .line 44
-    iput-boolean v3, v2, Lg9c;->a:Z
-
     .line 45
+    move-result-object p0
+
     .line 46
-    iget-object p0, v2, Lg9c;->c:Ljava/lang/Object;
+    if-eqz p0, :cond_2
 
     .line 47
     .line 48
-    check-cast p0, Lo3c;
+    invoke-static {v3, v4, p0, v2, v5}, Lpp2;->u(Ljava/lang/String;ILq01;II)V
 
     .line 49
     .line 50
-    iget-object p0, p0, Lo3c;->b:Ljava/lang/Object;
-
     .line 51
+    goto :goto_1
+
     .line 52
-    check-cast p0, Ljava/lang/ref/WeakReference;
+    :cond_0
+    instance-of v2, p1, Lorg/telegram/tgnet/tl/TL_stories$TL_storyItemDeleted;
 
     .line 53
     .line 54
-    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+    if-eqz v2, :cond_1
 
     .line 55
     .line 56
+    invoke-static {}, Lq01;->Y()Lq01;
+
     .line 57
+    .line 58
+    .line 59
     move-result-object p0
 
-    .line 58
-    check-cast p0, Landroid/view/Window;
-
-    .line 59
     .line 60
-    if-eqz p0, :cond_3
+    if-eqz p0, :cond_2
 
     .line 61
     .line 62
-    invoke-virtual {p0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
+    invoke-static {v3, v4, p0, v1, v5}, Lpp2;->u(Ljava/lang/String;ILq01;II)V
 
     .line 63
     .line 64
     .line 65
-    move-result-object p0
+    goto :goto_1
 
     .line 66
-    if-nez v3, :cond_2
+    :cond_1
+    if-eqz v0, :cond_2
 
     .line 67
     .line 68
-    move v1, v4
+    invoke-virtual {v6}, Ljava/lang/Long;->longValue()J
 
     .line 69
-    :cond_2
-    invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
-
     .line 70
     .line 71
+    move-result-wide v1
+
     .line 72
-    :cond_3
-    return-void
+    iput-wide v1, p1, Lorg/telegram/tgnet/tl/TL_stories$StoryItem;->dialogId:J
 
     .line 73
-    :pswitch_0
-    iget-boolean v0, p0, Lky5;->b:Z
-
     .line 74
-    .line 75
-    if-eq v0, p1, :cond_7
+    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->createOverlayStoryViewer()Lk9b;
 
+    .line 75
     .line 76
     .line 77
-    iget-boolean v0, p0, Lky5;->c:Z
+    move-result-object v0
 
     .line 78
-    .line 79
-    if-nez v0, :cond_7
+    invoke-virtual {v0}, Lk9b;->z()V
 
+    .line 79
     .line 80
     .line 81
-    iput-boolean p1, p0, Lky5;->b:Z
+    invoke-virtual {v0, p0, p1, v3}, Lk9b;->J(Landroid/content/Context;Lorg/telegram/tgnet/tl/TL_stories$StoryItem;Lc3b;)V
 
     .line 82
     .line 83
-    check-cast v2, Ljava/lang/ref/WeakReference;
-
     .line 84
+    :cond_2
+    :goto_1
+    return-void
+
     .line 85
-    invoke-virtual {v2}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+    :pswitch_0
+    sget-object v0, Lorg/telegram/ui/LaunchActivity;->G1:Ljava/lang/String;
 
     .line 86
     .line 87
+    :try_start_1
+    invoke-virtual {v7}, Lty5;->run()V
+    :try_end_1
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
+
     .line 88
-    move-result-object p0
-
     .line 89
-    check-cast p0, Lorg/telegram/ui/LaunchActivity;
-
     .line 90
+    goto :goto_2
+
     .line 91
-    if-eqz p0, :cond_7
+    :catch_1
+    move-exception v0
 
     .line 92
-    .line 93
-    sget-object v0, Lorg/telegram/ui/LaunchActivity;->A1:Ljava/lang/String;
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
+    .line 93
     .line 94
     .line 95
-    iget v0, p0, Lorg/telegram/ui/LaunchActivity;->z1:I
+    :goto_2
+    invoke-static {}, Lorg/telegram/ui/LaunchActivity;->Q()Lorg/telegram/ui/ActionBar/e;
 
     .line 96
     .line 97
-    if-nez p1, :cond_4
-
     .line 98
+    move-result-object v0
+
     .line 99
-    const/4 v3, -0x1
+    if-nez p1, :cond_3
 
     .line 100
-    :cond_4
-    add-int/2addr v0, v3
-
     .line 101
-    iput v0, p0, Lorg/telegram/ui/LaunchActivity;->z1:I
+    invoke-static {}, Lq01;->Y()Lq01;
 
     .line 102
     .line 103
-    iget-object p1, p0, Lorg/telegram/ui/LaunchActivity;->v0:Ljy5;
-
     .line 104
+    move-result-object p0
+
     .line 105
-    if-eqz p1, :cond_6
+    if-eqz p0, :cond_5
 
     .line 106
     .line 107
-    if-gtz v0, :cond_5
+    invoke-static {v3, v4, p0, v2, v5}, Lpp2;->u(Ljava/lang/String;ILq01;II)V
 
     .line 108
     .line 109
-    move v1, v4
-
     .line 110
-    :cond_5
-    invoke-virtual {p1, v1}, Landroid/view/View;->setVisibility(I)V
+    goto :goto_3
 
     .line 111
+    :cond_3
+    instance-of v2, p1, Lorg/telegram/tgnet/tl/TL_stories$TL_storyItemDeleted;
+
     .line 112
     .line 113
-    :cond_6
-    invoke-virtual {p0}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
+    if-eqz v2, :cond_4
 
     .line 114
     .line 115
+    invoke-static {}, Lq01;->Y()Lq01;
+
     .line 116
-    :cond_7
+    .line 117
+    .line 118
+    move-result-object p0
+
+    .line 119
+    if-eqz p0, :cond_5
+
+    .line 120
+    .line 121
+    invoke-static {v3, v4, p0, v1, v5}, Lpp2;->u(Ljava/lang/String;ILq01;II)V
+
+    .line 122
+    .line 123
+    .line 124
+    goto :goto_3
+
+    .line 125
+    :cond_4
+    if-eqz v0, :cond_5
+
+    .line 126
+    .line 127
+    invoke-virtual {v6}, Ljava/lang/Long;->longValue()J
+
+    .line 128
+    .line 129
+    .line 130
+    move-result-wide v1
+
+    .line 131
+    iput-wide v1, p1, Lorg/telegram/tgnet/tl/TL_stories$StoryItem;->dialogId:J
+
+    .line 132
+    .line 133
+    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->createOverlayStoryViewer()Lk9b;
+
+    .line 134
+    .line 135
+    .line 136
+    move-result-object v0
+
+    .line 137
+    invoke-virtual {v0}, Lk9b;->z()V
+
+    .line 138
+    .line 139
+    .line 140
+    invoke-virtual {v0, p0, p1, v3}, Lk9b;->J(Landroid/content/Context;Lorg/telegram/tgnet/tl/TL_stories$StoryItem;Lc3b;)V
+
+    .line 141
+    .line 142
+    .line 143
+    :cond_5
+    :goto_3
     return-void
 
-    .line 117
+    .line 144
+    nop
+
+    .line 145
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

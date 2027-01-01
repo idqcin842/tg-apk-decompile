@@ -1,6 +1,6 @@
 .class public final synthetic Lks8;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -9,11 +9,11 @@
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Los8;
+.field public final synthetic b:Llda;
 
 
 # direct methods
-.method public synthetic constructor <init>(Los8;B)V
+.method public synthetic constructor <init>(Llda;B)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lks8;->b:Los8;
+    iput-object p1, p0, Lks8;->b:Llda;
 
     .line 4
     .line 5
@@ -36,14 +36,14 @@
 
 # virtual methods
 .method public final run()V
-    .locals 1
+    .locals 7
 
     .line 1
     iget-byte v0, p0, Lks8;->a:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Lks8;->b:Los8;
+    iget-object p0, p0, Lks8;->b:Llda;
 
     .line 4
     .line 5
@@ -52,96 +52,180 @@
     .line 6
     .line 7
     .line 8
-    iget-object v0, p0, Los8;->c:Lms8;
+    invoke-virtual {p0}, Lgt8;->s()V
 
     .line 9
     .line 10
-    if-eqz v0, :cond_0
-
     .line 11
+    return-void
+
     .line 12
-    iget p0, p0, Los8;->W:I
+    :pswitch_0
+    invoke-virtual {p0}, Lgt8;->a()V
 
     .line 13
     .line 14
-    invoke-virtual {v0, p0}, Lm49;->g(I)V
-
     .line 15
-    .line 16
-    .line 17
-    :cond_0
     return-void
+
+    .line 16
+    :pswitch_1
+    const/4 v0, 0x1
+
+    .line 17
+    invoke-virtual {p0, v0}, Lgt8;->setReorderingCollections(Z)V
 
     .line 18
-    :pswitch_0
-    iget-object v0, p0, Los8;->c:Lms8;
-
     .line 19
     .line 20
-    if-eqz v0, :cond_1
-
-    .line 21
-    .line 22
-    iget p0, p0, Los8;->K:I
-
-    .line 23
-    .line 24
-    invoke-virtual {v0, p0}, Lm49;->g(I)V
-
-    .line 25
-    .line 26
-    .line 27
-    :cond_1
     return-void
 
+    .line 21
+    :pswitch_2
+    iget-object p0, p0, Lgt8;->e:Lxta;
+
+    .line 22
+    .line 23
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 24
+    .line 25
+    .line 26
+    new-instance v0, Lnvd;
+
+    .line 27
     .line 28
-    :pswitch_1
-    iget-object v0, p0, Los8;->c:Lms8;
+    invoke-direct {v0}, Lorg/telegram/tgnet/TLMethod;-><init>()V
 
     .line 29
     .line 30
-    if-eqz v0, :cond_2
-
     .line 31
+    new-instance v1, Ljava/util/ArrayList;
+
     .line 32
-    iget p0, p0, Los8;->T:I
-
     .line 33
-    .line 34
-    invoke-virtual {v0, p0}, Lm49;->g(I)V
+    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
 
+    .line 34
     .line 35
     .line 36
-    .line 37
-    :cond_2
-    return-void
+    iput-object v1, v0, Lnvd;->order:Ljava/util/ArrayList;
 
+    .line 37
     .line 38
-    :pswitch_2
-    iget-object v0, p0, Los8;->c:Lms8;
+    iget v1, p0, Lxta;->a:I
 
     .line 39
     .line 40
-    if-eqz v0, :cond_3
+    invoke-static {v1}, Lra7;->w1(I)Lra7;
 
     .line 41
     .line 42
-    iget p0, p0, Los8;->I:I
-
     .line 43
+    move-result-object v2
+
     .line 44
-    invoke-virtual {v0, p0}, Lm49;->g(I)V
+    iget-wide v3, p0, Lxta;->b:J
 
     .line 45
     .line 46
+    invoke-virtual {v2, v3, v4}, Lra7;->n1(J)Lgub;
+
     .line 47
-    :cond_3
+    .line 48
+    .line 49
+    move-result-object v2
+
+    .line 50
+    iput-object v2, v0, Lnvd;->peer:Lgub;
+
+    .line 51
+    .line 52
+    iget-object v2, p0, Lxta;->e:Ljava/util/ArrayList;
+
+    .line 53
+    .line 54
+    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
+
+    .line 55
+    .line 56
+    .line 57
+    move-result v3
+
+    .line 58
+    const/4 v4, 0x0
+
+    .line 59
+    :goto_0
+    if-ge v4, v3, :cond_0
+
+    .line 60
+    .line 61
+    invoke-virtual {v2, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 62
+    .line 63
+    .line 64
+    move-result-object v5
+
+    .line 65
+    add-int/lit8 v4, v4, 0x1
+
+    .line 66
+    .line 67
+    check-cast v5, Lbfc;
+
+    .line 68
+    .line 69
+    iget-object v6, v0, Lnvd;->order:Ljava/util/ArrayList;
+
+    .line 70
+    .line 71
+    iget v5, v5, Lbfc;->collection_id:I
+
+    .line 72
+    .line 73
+    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 74
+    .line 75
+    .line 76
+    move-result-object v5
+
+    .line 77
+    invoke-virtual {v6, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 78
+    .line 79
+    .line 80
+    goto :goto_0
+
+    .line 81
+    :cond_0
+    invoke-static {v1}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
+
+    .line 82
+    .line 83
+    .line 84
+    move-result-object v1
+
+    .line 85
+    const/4 v2, 0x0
+
+    .line 86
+    invoke-virtual {v1, v0, v2}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLMethod;Lorg/telegram/tgnet/RequestDelegate;)I
+
+    .line 87
+    .line 88
+    .line 89
+    invoke-virtual {p0}, Lxta;->j()V
+
+    .line 90
+    .line 91
+    .line 92
     return-void
 
-    .line 48
-    nop
-
-    .line 49
+    .line 93
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_2

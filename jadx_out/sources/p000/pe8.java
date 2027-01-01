@@ -1,126 +1,165 @@
 package p000;
 
-import android.R;
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffColorFilter;
-import android.graphics.Rect;
-import android.graphics.drawable.Drawable;
-import android.text.Layout;
-import android.text.StaticLayout;
-import android.text.TextPaint;
+import android.graphics.SurfaceTexture;
+import android.opengl.EGL14;
+import android.opengl.EGLConfig;
+import android.opengl.EGLContext;
+import android.opengl.EGLDisplay;
+import android.opengl.EGLSurface;
+import android.opengl.GLES20;
+import android.os.Handler;
+import android.os.HandlerThread;
+import android.os.Message;
+import java.util.Locale;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class pe8 extends ef8 implements s34 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class pe8 extends HandlerThread implements Handler.Callback {
 
-    /* renamed from: d */
-    public final jj0 f56903d;
-
-    /* renamed from: e */
-    public final int[] f56904e;
-
-    /* renamed from: f */
-    public final Drawable f56905f;
-
-    /* renamed from: h */
-    public final TextPaint f56906h;
-
-    /* renamed from: n */
-    public StaticLayout f56907n;
-
-    /* renamed from: r */
-    public int f56908r;
-
-    /* renamed from: s */
-    public int f56909s;
-
-    public pe8(Context context, ckb ckbVar) {
-        super(ckbVar);
-        this.f56903d = new jj0(0, this, d03.f10810h, 320L, false);
-        this.f56904e = new int[]{R.attr.state_enabled, R.attr.state_pressed};
-        this.f56905f = AbstractC1442pw.m22203f(context, org.telegram.messenger.web.R.drawable.outline_poll_add_24);
-        this.f56906h = new TextPaint(gkb.f23412P2);
-        int m9653w0 = gkb.m9653w0(gkb.f23861i6, ckbVar);
-        if (this.f15392b != m9653w0) {
-            gkb.m9542H1(this.f15391a, m9653w0, false);
-            this.f15392b = m9653w0;
-        }
-        m21762b();
-        m21763c();
-    }
-
-    @Override // p000.ef8
     /* renamed from: a */
-    public final void mo6523a(int i) {
-        this.f15391a.setAlpha(i);
-        m21762b();
-        m21763c();
-    }
+    public wp3 f58830a;
 
     /* renamed from: b */
-    public final void m21762b() {
-        this.f56905f.setAlpha((int) ((1.0f - this.f56903d.f34297e) * this.f15393c));
-    }
+    public Handler f58831b;
 
     /* renamed from: c */
-    public final void m21763c() {
-        this.f56906h.setAlpha((int) ((1.0f - this.f56903d.f34297e) * this.f15393c));
-    }
+    public Error f58832c;
 
     /* renamed from: d */
-    public final void m21764d(boolean z, boolean z2) {
-        this.f56903d.m13368a(z, z2);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void draw(Canvas canvas) {
-        Rect bounds = getBounds();
-        this.f15391a.draw(canvas);
-        om3.m17839b(canvas, this.f56905f, 1.0f - this.f56903d.f34297e);
-        if (this.f56907n != null) {
-            canvas.save();
-            canvas.translate(AbstractC1097nl.m16645M(44.0f) + bounds.left, AbstractC1097nl.m16645M(13.66f) + bounds.top);
-            this.f56907n.draw(canvas);
-            canvas.restore();
-        }
-    }
+    public RuntimeException f58833d;
 
     /* renamed from: e */
-    public final void m21765e(int i) {
-        if (this.f56909s != i) {
-            this.f56909s = i;
-            this.f56906h.setColor(i);
-            this.f56905f.setColorFilter(new PorterDuffColorFilter(i, PorterDuff.Mode.SRC_IN));
-            m21763c();
+    public qe8 f58834e;
+
+    /* renamed from: a */
+    public final void m22633a(int i) {
+        EGLSurface eglCreatePbufferSurface;
+        this.f58830a.getClass();
+        wp3 wp3Var = this.f58830a;
+        int[] iArr = wp3Var.f83514b;
+        EGLDisplay eglGetDisplay = EGL14.eglGetDisplay(0);
+        m0g.m16049e("eglGetDisplay failed", eglGetDisplay != null);
+        int[] iArr2 = new int[2];
+        m0g.m16049e("eglInitialize failed", EGL14.eglInitialize(eglGetDisplay, iArr2, 0, iArr2, 1));
+        wp3Var.f83515c = eglGetDisplay;
+        EGLConfig[] eGLConfigArr = new EGLConfig[1];
+        int[] iArr3 = new int[1];
+        boolean eglChooseConfig = EGL14.eglChooseConfig(eglGetDisplay, wp3.f83512h, 0, eGLConfigArr, 0, 1, iArr3, 0);
+        boolean z = eglChooseConfig && iArr3[0] > 0 && eGLConfigArr[0] != null;
+        Object[] objArr = {Boolean.valueOf(eglChooseConfig), Integer.valueOf(iArr3[0]), eGLConfigArr[0]};
+        String str = jwe.f35409a;
+        m0g.m16049e(String.format(Locale.US, "eglChooseConfig failed: success=%b, numConfigs[0]=%d, configs[0]=%s", objArr), z);
+        EGLConfig eGLConfig = eGLConfigArr[0];
+        EGLContext eglCreateContext = EGL14.eglCreateContext(wp3Var.f83515c, eGLConfig, EGL14.EGL_NO_CONTEXT, i == 0 ? new int[]{12440, 2, 12344} : new int[]{12440, 2, 12992, 1, 12344}, 0);
+        m0g.m16049e("eglCreateContext failed", eglCreateContext != null);
+        wp3Var.f83516d = eglCreateContext;
+        EGLDisplay eGLDisplay = wp3Var.f83515c;
+        if (i == 1) {
+            eglCreatePbufferSurface = EGL14.EGL_NO_SURFACE;
+        } else {
+            eglCreatePbufferSurface = EGL14.eglCreatePbufferSurface(eGLDisplay, eGLConfig, i == 2 ? new int[]{12375, 1, 12374, 1, 12992, 1, 12344} : new int[]{12375, 1, 12374, 1, 12344}, 0);
+            m0g.m16049e("eglCreatePbufferSurface failed", eglCreatePbufferSurface != null);
+        }
+        m0g.m16049e("eglMakeCurrent failed", EGL14.eglMakeCurrent(eGLDisplay, eglCreatePbufferSurface, eglCreatePbufferSurface, eglCreateContext));
+        wp3Var.f83517e = eglCreatePbufferSurface;
+        GLES20.glGenTextures(1, iArr, 0);
+        m0g.m16048d();
+        SurfaceTexture surfaceTexture = new SurfaceTexture(iArr[0]);
+        wp3Var.f83518f = surfaceTexture;
+        surfaceTexture.setOnFrameAvailableListener(wp3Var);
+        SurfaceTexture surfaceTexture2 = this.f58830a.f83518f;
+        surfaceTexture2.getClass();
+        this.f58834e = new qe8(this, surfaceTexture2, i != 0);
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    /* renamed from: b */
+    public final void m22634b() {
+        this.f58830a.getClass();
+        wp3 wp3Var = this.f58830a;
+        wp3Var.f83513a.removeCallbacks(wp3Var);
+        try {
+            SurfaceTexture surfaceTexture = wp3Var.f83518f;
+            if (surfaceTexture != null) {
+                surfaceTexture.release();
+                GLES20.glDeleteTextures(1, wp3Var.f83514b, 0);
+            }
+        } finally {
+            EGLDisplay eGLDisplay = wp3Var.f83515c;
+            if (eGLDisplay != null && !eGLDisplay.equals(EGL14.EGL_NO_DISPLAY)) {
+                EGLDisplay eGLDisplay2 = wp3Var.f83515c;
+                EGLSurface eGLSurface = EGL14.EGL_NO_SURFACE;
+                EGL14.eglMakeCurrent(eGLDisplay2, eGLSurface, eGLSurface, EGL14.EGL_NO_CONTEXT);
+            }
+            EGLSurface eGLSurface2 = wp3Var.f83517e;
+            if (eGLSurface2 != null && !eGLSurface2.equals(EGL14.EGL_NO_SURFACE)) {
+                EGL14.eglDestroySurface(wp3Var.f83515c, wp3Var.f83517e);
+            }
+            EGLContext eGLContext = wp3Var.f83516d;
+            if (eGLContext != null) {
+                EGL14.eglDestroyContext(wp3Var.f83515c, eGLContext);
+            }
+            EGL14.eglReleaseThread();
+            EGLDisplay eGLDisplay3 = wp3Var.f83515c;
+            if (eGLDisplay3 != null && !eGLDisplay3.equals(EGL14.EGL_NO_DISPLAY)) {
+                EGL14.eglTerminate(wp3Var.f83515c);
+            }
+            wp3Var.f83515c = null;
+            wp3Var.f83516d = null;
+            wp3Var.f83517e = null;
+            wp3Var.f83518f = null;
         }
     }
 
-    @Override // p000.ef8, android.graphics.drawable.Drawable
-    public final void onBoundsChange(Rect rect) {
-        super.onBoundsChange(rect);
-        float exactCenterY = rect.exactCenterY();
-        float m16645M = AbstractC1097nl.m16645M(22.33f) + rect.left;
-        AbstractC1097nl.m16645M(27.0f);
-        om3.m17841d(this.f56905f, m16645M, exactCenterY, 17);
-        int width = rect.width() - AbstractC1097nl.m16645M(56.0f);
-        if (this.f56907n == null || this.f56908r != width) {
-            this.f56908r = width;
-            this.f56907n = new StaticLayout(s76.m24195M0(2131746859, null), this.f56906h, width, Layout.Alignment.ALIGN_NORMAL, 1.0f, 0.0f, false);
+    @Override // android.os.Handler.Callback
+    public final boolean handleMessage(Message message) {
+        int i = message.what;
+        try {
+            if (i == 1) {
+                try {
+                    try {
+                        m22633a(message.arg1);
+                        synchronized (this) {
+                            notify();
+                        }
+                        return true;
+                    } catch (RuntimeException e) {
+                        y0g.m32561e("PlaceholderSurface", "Failed to initialize placeholder surface", e);
+                        this.f58833d = e;
+                        synchronized (this) {
+                            notify();
+                        }
+                    }
+                } catch (Error e2) {
+                    y0g.m32561e("PlaceholderSurface", "Failed to initialize placeholder surface", e2);
+                    this.f58832c = e2;
+                    synchronized (this) {
+                        notify();
+                    }
+                } catch (wx4 e3) {
+                    y0g.m32561e("PlaceholderSurface", "Failed to initialize placeholder surface", e3);
+                    this.f58833d = new IllegalStateException(e3);
+                    synchronized (this) {
+                        notify();
+                    }
+                }
+            } else if (i == 2) {
+                try {
+                    m22634b();
+                } finally {
+                    try {
+                        return true;
+                    } finally {
+                    }
+                }
+                return true;
+            }
+            return true;
+        } catch (Throwable th) {
+            synchronized (this) {
+                notify();
+                throw th;
+            }
         }
-    }
-
-    @Override // p000.s34
-    /* renamed from: x */
-    public final void mo800x(int i, float f, float f2, t34 t34Var) {
-        m21762b();
-        m21763c();
-        invalidateSelf();
-    }
-
-    @Override // p000.s34
-    /* renamed from: O */
-    public final void mo791O(float f, int i) {
     }
 }

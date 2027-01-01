@@ -1,22 +1,98 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class vid implements lo7 {
+public final class vid extends TLMethod {
+    public boolean anchor;
+    public ArrayList<TLRPC.MessageEntity> entities;
+    private int flags;
+    public boolean invert_media;
+    public TLRPC.InputMedia media;
+    public String message;
+    public boolean noforwards;
+    public gub peer;
+    public long query_id;
+    public long random_id;
+    public sxb receiver_id;
+    public TLRPC.ReplyMarkup reply_markup;
+    public kvb reply_to;
+    public uvb rich_message;
+    public boolean transcribed;
+    public ArrayList<qhc> transcription_timestamps;
+    public boolean welcome;
 
-    /* renamed from: a */
-    public static final vid f76172a = new vid();
-
-    static {
-        eqb.m6874x(eqb.m6864n(r8d.class, eqb.m6868r(eqb.m6864n(r8d.class, eqb.m6868r(eqb.m6864n(r8d.class, new q7d(1)), 2)), 3)));
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return wnc.m31181a(inputSerializedData, i, z);
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "ephemeral.sendMessage";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-204290989);
+        int flag = TLObject.setFlag(this.flags, 64, this.invert_media);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 128, this.welcome);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 512, this.anchor);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 1024, this.noforwards);
+        this.flags = flag4;
+        int flag5 = TLObject.setFlag(flag4, 2048, this.transcribed);
+        this.flags = flag5;
+        int flag6 = TLObject.setFlag(flag5, 256, this.peer != null);
+        this.flags = flag6;
+        int flag7 = TLObject.setFlag(flag6, TLObject.FLAG_12, this.transcription_timestamps != null);
+        this.flags = flag7;
+        int flag8 = TLObject.setFlag(flag7, 2, this.entities != null);
+        this.flags = flag8;
+        int flag9 = TLObject.setFlag(flag8, 4, this.media != null);
+        this.flags = flag9;
+        int flag10 = TLObject.setFlag(flag9, 8, this.reply_markup != null);
+        this.flags = flag10;
+        int flag11 = TLObject.setFlag(flag10, 16, this.rich_message != null);
+        this.flags = flag11;
+        int flag12 = TLObject.setFlag(flag11, 32, this.reply_to != null);
+        this.flags = flag12;
+        outputSerializedData.writeInt32(flag12);
+        if (TLObject.hasFlag(this.flags, 256)) {
+            this.peer.serializeToStream(outputSerializedData);
         }
-        throw null;
+        this.receiver_id.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeInt64(this.query_id);
+        }
+        outputSerializedData.writeString(this.message);
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_12)) {
+            Vector.serialize(outputSerializedData, this.transcription_timestamps);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            Vector.serialize(outputSerializedData, this.entities);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.media.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.reply_markup.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.rich_message.serializeToStream(outputSerializedData);
+        }
+        outputSerializedData.writeInt64(this.random_id);
+        if (TLObject.hasFlag(this.flags, 32)) {
+            this.reply_to.serializeToStream(outputSerializedData);
+        }
     }
 }

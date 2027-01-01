@@ -1,43 +1,61 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class jle extends l2e {
-    private static final jle zzb;
-    private int zzd;
-    private int zzf;
-    private tje zzi;
-    private boolean zzj;
-    private boolean zzk;
-    private String zze = "";
-    private h3e zzg = q2e.f58825e;
-    private l3e zzh = cbe.f8039e;
+import java.util.ArrayDeque;
+import java.util.ArrayList;
+import java.util.HashMap;
 
-    static {
-        jle jleVar = new jle();
-        zzb = jleVar;
-        l2e.m14582k(jle.class, jleVar);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class jle {
+
+    /* renamed from: a */
+    public final int f34588a;
+
+    /* renamed from: b */
+    public final nl4 f34589b;
+
+    /* renamed from: i */
+    public boolean f34596i;
+
+    /* renamed from: j */
+    public byte[] f34597j;
+
+    /* renamed from: c */
+    public final ArrayList f34590c = new ArrayList();
+
+    /* renamed from: d */
+    public final ArrayList f34591d = new ArrayList();
+
+    /* renamed from: e */
+    public final ArrayList f34592e = new ArrayList();
+
+    /* renamed from: f */
+    public final ArrayDeque f34593f = new ArrayDeque();
+
+    /* renamed from: g */
+    public final ArrayDeque f34594g = new ArrayDeque();
+
+    /* renamed from: h */
+    public final HashMap f34595h = new HashMap();
+
+    /* renamed from: k */
+    public long f34598k = -9223372036854775807L;
+
+    public jle(int i, nl4 nl4Var) {
+        this.f34588a = i;
+        this.f34589b = nl4Var;
     }
 
-    @Override // p000.l2e
-    /* renamed from: d */
-    public final Object mo3204d(int i) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
+    /* renamed from: a */
+    public final int m13523a() {
+        nl4 nl4Var = this.f34589b;
+        if (!zd7.m34035i(nl4Var.f47420t)) {
+            return 90000;
         }
-        if (i2 == 2) {
-            return new ibe(zzb, "\u0004\u0007\u0000\u0001\u0001\u0007\u0007\u0000\u0002\u0000\u0001ဈ\u0000\u0002᠌\u0001\u0003ࠬ\u0004\u001b\u0005ဉ\u0002\u0006ဇ\u0003\u0007ဇ\u0004", new Object[]{"zzd", "zze", "zzf", frd.f19506f, "zzg", frd.f19505e, "zzh", xpe.class, "zzi", "zzj", "zzk"});
+        int i = nl4Var.f47391P;
+        if (i != -1) {
+            return i;
         }
-        if (i2 == 3) {
-            return new jle();
-        }
-        if (i2 == 4) {
-            return new lpd(zzb);
-        }
-        if (i2 == 5) {
-            return zzb;
-        }
-        throw null;
+        return 48000;
     }
 }

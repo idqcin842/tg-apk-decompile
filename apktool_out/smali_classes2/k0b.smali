@@ -1,67 +1,45 @@
-.class public final synthetic Lk0b;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lt8c;
-.implements Lu8c;
+.class public final Lk0b;
+.super Landroid/widget/LinearLayout;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Lorg/telegram/ui/StickersActivity;
+.field public a:Landroid/widget/TextView;
 
-
-# direct methods
-.method public synthetic constructor <init>(Lorg/telegram/ui/StickersActivity;)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Lk0b;->a:Lorg/telegram/ui/StickersActivity;
-
-    .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
+.field public b:Z
 
 
 # virtual methods
-.method public final d(Lg4c;Landroid/view/View;Ljava/lang/Integer;Ljava/lang/Float;Ljava/lang/Float;)Ljava/lang/Boolean;
-    .locals 0
+.method public final onMeasure(II)V
+    .locals 1
 
     .line 1
-    iget-object p0, p0, Lk0b;->a:Lorg/telegram/ui/StickersActivity;
+    invoke-static {p1}, Landroid/view/View$MeasureSpec;->getSize(I)I
 
     .line 2
     .line 3
-    iget-object p3, p0, Lorg/telegram/ui/StickersActivity;->x:Ljava/util/HashSet;
-
     .line 4
+    move-result p1
+
     .line 5
-    invoke-virtual {p3}, Ljava/util/HashSet;->isEmpty()Z
+    const/high16 v0, 0x40000000    # 2.0f
 
     .line 6
     .line 7
+    invoke-static {p1, v0}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
     .line 8
-    move-result p3
-
     .line 9
-    const/4 p4, 0x0
-
     .line 10
-    if-eqz p3, :cond_0
+    move-result p1
 
     .line 11
-    .line 12
-    iget-object p1, p1, Lg4c;->H:Ljava/lang/Object;
+    invoke-super {p0, p1, p2}, Landroid/widget/LinearLayout;->onMeasure(II)V
 
+    .line 12
     .line 13
     .line 14
-    instance-of p1, p1, Lorg/telegram/tgnet/TLRPC$TL_messages_stickerSet;
+    iget-boolean p1, p0, Lk0b;->b:Z
 
     .line 15
     .line 16
@@ -69,62 +47,124 @@
 
     .line 17
     .line 18
-    check-cast p2, Lzza;
+    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     .line 19
     .line 20
-    invoke-virtual {p0, p2}, Lorg/telegram/ui/StickersActivity;->r0(Lzza;)V
-
     .line 21
-    .line 22
-    .line 23
-    const/4 p4, 0x1
+    move-result-object p1
 
+    .line 22
+    check-cast p1, Landroid/view/View;
+
+    .line 23
     .line 24
-    :cond_0
-    invoke-static {p4}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    if-eqz p1, :cond_0
 
     .line 25
     .line 26
-    .line 27
-    move-result-object p0
+    invoke-virtual {p1}, Landroid/view/View;->getMeasuredHeight()I
 
+    .line 27
     .line 28
-    return-object p0
+    .line 29
+    move-result p2
+
+    .line 30
+    invoke-virtual {p1}, Landroid/view/View;->getPaddingBottom()I
+
+    .line 31
+    .line 32
+    .line 33
+    move-result v0
+
+    .line 34
+    sub-int/2addr p2, v0
+
+    .line 35
+    invoke-virtual {p1}, Landroid/view/View;->getPaddingTop()I
+
+    .line 36
+    .line 37
+    .line 38
+    move-result p1
+
+    .line 39
+    sub-int/2addr p2, p1
+
+    .line 40
+    const/high16 p1, 0x41c00000    # 24.0f
+
+    .line 41
+    .line 42
+    invoke-static {p1}, Lgm;->M(F)I
+
+    .line 43
+    .line 44
+    .line 45
+    move-result p1
+
+    .line 46
+    sub-int/2addr p2, p1
+
+    .line 47
+    invoke-virtual {p0}, Landroid/view/View;->getMeasuredHeight()I
+
+    .line 48
+    .line 49
+    .line 50
+    move-result p1
+
+    .line 51
+    if-ge p1, p2, :cond_0
+
+    .line 52
+    .line 53
+    invoke-virtual {p0}, Landroid/view/View;->getMeasuredWidth()I
+
+    .line 54
+    .line 55
+    .line 56
+    move-result p1
+
+    .line 57
+    invoke-virtual {p0, p1, p2}, Landroid/view/View;->setMeasuredDimension(II)V
+
+    .line 58
+    .line 59
+    .line 60
+    :cond_0
+    return-void
 .end method
 
-.method public final k(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Number;Ljava/io/Serializable;Ljava/io/Serializable;)V
+.method public setAddOnClickListener(Landroid/view/View$OnClickListener;)V
     .locals 0
 
     .line 1
-    check-cast p1, Lg4c;
+    iget-object p0, p0, Lk0b;->a:Landroid/widget/TextView;
 
     .line 2
     .line 3
-    check-cast p2, Landroid/view/View;
+    invoke-virtual {p0, p1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 4
     .line 5
-    check-cast p3, Ljava/lang/Integer;
-
     .line 6
-    .line 7
-    check-cast p4, Ljava/lang/Float;
+    return-void
+.end method
 
-    .line 8
-    .line 9
-    check-cast p5, Ljava/lang/Float;
+.method public setIsLast(Z)V
+    .locals 0
 
-    .line 10
-    .line 11
-    iget-object p0, p0, Lk0b;->a:Lorg/telegram/ui/StickersActivity;
+    .line 1
+    iput-boolean p1, p0, Lk0b;->b:Z
 
-    .line 12
-    .line 13
-    invoke-virtual {p0, p1, p2}, Lorg/telegram/ui/StickersActivity;->l0(Lg4c;Landroid/view/View;)V
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
 
-    .line 14
-    .line 15
-    .line 16
+    .line 4
+    .line 5
+    .line 6
     return-void
 .end method

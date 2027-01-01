@@ -1,8 +1,25 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public interface fp3 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class fp3 {
+
     /* renamed from: a */
-    void mo5970a(String str);
+    public final int f18947a;
+
+    /* renamed from: b */
+    public final boolean f18948b;
+
+    /* renamed from: c */
+    public final byte[] f18949c;
+
+    /* renamed from: d */
+    public final byte[] f18950d;
+
+    public fp3(int i, boolean z, byte[] bArr, byte[] bArr2) {
+        this.f18947a = i;
+        this.f18948b = z;
+        this.f18949c = bArr;
+        this.f18950d = bArr2;
+    }
 }

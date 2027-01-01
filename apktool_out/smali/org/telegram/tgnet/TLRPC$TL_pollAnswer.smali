@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_pollAnswer;
 .super Lorg/telegram/tgnet/TLRPC$PollAnswer;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -100,70 +100,78 @@
 
     .line 31
     .line 32
-    invoke-static {p1, p2}, Lorg/telegram/tgnet/TLRPC$MessageMedia;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;Z)Lorg/telegram/tgnet/TLRPC$MessageMedia;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 33
     .line 34
     .line 35
-    move-result-object v0
+    move-result v0
 
     .line 36
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$PollAnswer;->media:Lorg/telegram/tgnet/TLRPC$MessageMedia;
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$MessageMedia;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$MessageMedia;
 
     .line 37
     .line 38
+    .line 39
+    move-result-object v0
+
+    .line 40
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$PollAnswer;->media:Lorg/telegram/tgnet/TLRPC$MessageMedia;
+
+    .line 41
+    .line 42
     :cond_0
     iget v0, p0, Lorg/telegram/tgnet/TLRPC$PollAnswer;->flags:I
 
-    .line 39
-    .line 40
-    const/4 v1, 0x2
-
-    .line 41
-    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
-
-    .line 42
     .line 43
     .line 44
-    move-result v0
+    const/4 v1, 0x2
 
     .line 45
-    if-eqz v0, :cond_1
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 46
     .line 47
-    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
-
     .line 48
-    .line 49
-    .line 50
     move-result v0
 
+    .line 49
+    if-eqz v0, :cond_1
+
+    .line 50
     .line 51
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$Peer;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$Peer;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 52
     .line 53
     .line 54
-    move-result-object v0
+    move-result v0
 
     .line 55
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$PollAnswer;->added_by:Lorg/telegram/tgnet/TLRPC$Peer;
+    invoke-static {p1, v0, p2}, Lu6c;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lu6c;
 
     .line 56
     .line 57
-    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
-
     .line 58
-    .line 59
-    .line 60
-    move-result p1
+    move-result-object v0
 
+    .line 59
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$PollAnswer;->added_by:Lu6c;
+
+    .line 60
     .line 61
-    iput p1, p0, Lorg/telegram/tgnet/TLRPC$PollAnswer;->date:I
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 62
     .line 63
+    .line 64
+    move-result p1
+
+    .line 65
+    iput p1, p0, Lorg/telegram/tgnet/TLRPC$PollAnswer;->date:I
+
+    .line 66
+    .line 67
     :cond_1
     return-void
 .end method
@@ -223,7 +231,7 @@
 
     .line 23
     .line 24
-    iget-object v1, p0, Lorg/telegram/tgnet/TLRPC$PollAnswer;->added_by:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object v1, p0, Lorg/telegram/tgnet/TLRPC$PollAnswer;->added_by:Lu6c;
 
     .line 25
     .line 26
@@ -315,7 +323,7 @@
 
     .line 69
     .line 70
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$PollAnswer;->added_by:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$PollAnswer;->added_by:Lu6c;
 
     .line 71
     .line 72

@@ -1,57 +1,43 @@
 package p000;
 
-import java.util.Comparator;
-import java.util.Iterator;
-import java.util.SortedSet;
+import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
+import org.telegram.p006ui.SessionsActivity;
+import org.telegram.tgnet.ConnectionsManager;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class s7a extends r7a implements SortedSet {
-    @Override // java.util.SortedSet
-    public final Comparator comparator() {
-        return ((SortedSet) this.f62443a).comparator();
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class s7a extends bv0 {
+
+    /* renamed from: k1 */
+    public reb f68634k1;
+
+    /* renamed from: l1 */
+    public SessionsActivity f68635l1;
+
+    /* renamed from: m1 */
+    public x09 f68636m1;
+
+    /* renamed from: A0 */
+    public final void m26768A0() {
+        l8d l8dVar = new l8d();
+        reb rebVar = this.f68634k1;
+        l8dVar.encrypted_requests_disabled = rebVar.encrypted_requests_disabled;
+        l8dVar.call_requests_disabled = rebVar.call_requests_disabled;
+        l8dVar.flags = 3;
+        l8dVar.hash = rebVar.hash;
+        ConnectionsManager.getInstance(this.f6389a).sendRequest(l8dVar, new wb1((byte) 2));
     }
 
-    @Override // java.util.SortedSet
-    public final Object first() {
-        Iterator it = this.f62443a.iterator();
-        it.getClass();
-        jh8 jh8Var = this.f62444b;
-        jh8Var.getClass();
-        while (it.hasNext()) {
-            Object next = it.next();
-            if (jh8Var.apply(next)) {
-                return next;
-            }
-        }
-        ix5.m12223g();
-        return null;
+    @Override // p000.bv0, android.app.Dialog
+    public final void show() {
+        super.show();
+        this.f68636m1.m31481d();
     }
 
-    @Override // java.util.SortedSet
-    public final SortedSet headSet(Object obj) {
-        return new s7a(((SortedSet) this.f62443a).headSet(obj), this.f62444b);
-    }
-
-    @Override // java.util.SortedSet
-    public final Object last() {
-        SortedSet sortedSet = (SortedSet) this.f62443a;
-        while (true) {
-            Object last = sortedSet.last();
-            if (this.f62444b.apply(last)) {
-                return last;
-            }
-            sortedSet = sortedSet.headSet(last);
-        }
-    }
-
-    @Override // java.util.SortedSet
-    public final SortedSet subSet(Object obj, Object obj2) {
-        return new s7a(((SortedSet) this.f62443a).subSet(obj, obj2), this.f62444b);
-    }
-
-    @Override // java.util.SortedSet
-    public final SortedSet tailSet(Object obj) {
-        return new s7a(((SortedSet) this.f62443a).tailSet(obj), this.f62444b);
+    /* renamed from: z0 */
+    public final void m26769z0(String str) {
+        AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(getContext());
+        alertDialog$Builder.m19723e(new CharSequence[]{x96.m31732M0(2131751690, null)}, new DialogInterfaceOnClickListenerC1647vi((Object) this, (Object) str, (byte) 11));
+        alertDialog$Builder.m19733o();
     }
 }

@@ -1,31 +1,28 @@
-.class public final synthetic Lk8b;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+.class public final Lk8b;
+.super Lm8b;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final synthetic g:B
 
-.field public final synthetic b:Ln8b;
+.field public final synthetic h:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ln8b;B)V
+.method public synthetic constructor <init>(Ljava/lang/Object;B)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lk8b;->a:B
+    iput-byte p2, p0, Lk8b;->g:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Lk8b;->b:Ln8b;
+    iput-object p1, p0, Lk8b;->h:Ljava/lang/Object;
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Lm8b;-><init>()V
 
     .line 6
     .line 7
@@ -35,15 +32,15 @@
 
 
 # virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 1
+.method public final e()V
+    .locals 2
 
     .line 1
-    iget-byte v0, p0, Lk8b;->a:B
+    iget-byte v0, p0, Lk8b;->g:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Lk8b;->b:Ln8b;
+    iget-object p0, p0, Lk8b;->h:Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -52,84 +49,196 @@
     .line 6
     .line 7
     .line 8
-    iget-object p0, p0, Ln8b;->i0:Lz8b;
+    check-cast p0, Lmc0;
 
     .line 9
     .line 10
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    new-instance v0, Lt7b;
 
     .line 11
     .line 12
+    const/4 v1, 0x2
+
     .line 13
-    move-result-object p1
+    invoke-direct {v0, p0, v1}, Lt7b;-><init>(Ljava/lang/Object;B)V
 
     .line 14
-    check-cast p1, Ljava/lang/Float;
-
     .line 15
     .line 16
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    invoke-virtual {p0, v0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
     .line 17
     .line 18
     .line 19
-    move-result p1
+    return-void
 
     .line 20
-    iput p1, p0, Lz8b;->X:F
+    :pswitch_0
+    check-cast p0, Lk9b;
 
     .line 21
     .line 22
-    invoke-virtual {p0}, Lz8b;->V()V
+    invoke-virtual {p0}, Lk9b;->x()Ld68;
 
     .line 23
     .line 24
     .line 25
-    return-void
+    move-result-object p0
 
     .line 26
-    :pswitch_0
-    iget-object p0, p0, Ln8b;->i0:Lz8b;
+    if-eqz p0, :cond_0
 
     .line 27
     .line 28
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    const/4 v0, 0x1
 
     .line 29
+    invoke-virtual {p0, v0}, Ld68;->W(Z)V
+
     .line 30
     .line 31
-    move-result-object p1
-
     .line 32
-    check-cast p1, Ljava/lang/Float;
+    :cond_0
+    return-void
 
     .line 33
+    :pswitch_1
+    check-cast p0, Llp8;
+
     .line 34
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
-
     .line 35
-    .line 36
-    .line 37
-    move-result p1
+    const/4 v0, 0x0
 
+    .line 36
+    iput-boolean v0, p0, Lgq8;->U:Z
+
+    .line 37
     .line 38
-    iput p1, p0, Lz8b;->Y:F
+    invoke-virtual {p0}, Lgq8;->invalidate()V
 
     .line 39
     .line 40
-    invoke-virtual {p0}, Lz8b;->V()V
+    .line 41
+    return-void
+
+    .line 42
+    nop
+
+    .line 43
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final f(Z)V
+    .locals 2
+
+    .line 1
+    iget-byte p1, p0, Lk8b;->g:B
+
+    .line 2
+    .line 3
+    const/4 v0, 0x0
+
+    .line 4
+    iget-object v1, p0, Lk8b;->h:Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    packed-switch p1, :pswitch_data_0
+
+    .line 7
+    .line 8
+    .line 9
+    check-cast v1, Lmc0;
+
+    .line 10
+    .line 11
+    invoke-virtual {v1, v0}, Landroid/view/View;->setVisibility(I)V
+
+    .line 12
+    .line 13
+    .line 14
+    return-void
+
+    .line 15
+    :pswitch_0
+    check-cast v1, Lk9b;
+
+    .line 16
+    .line 17
+    invoke-virtual {v1}, Lk9b;->x()Ld68;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object p1
+
+    .line 21
+    if-eqz p1, :cond_0
+
+    .line 22
+    .line 23
+    invoke-virtual {p1, v0}, Ld68;->W(Z)V
+
+    .line 24
+    .line 25
+    .line 26
+    :cond_0
+    iget-object p1, p0, Lm8b;->f:Lj58;
+
+    .line 27
+    .line 28
+    if-eqz p1, :cond_1
+
+    .line 29
+    .line 30
+    const/4 v0, 0x0
+
+    .line 31
+    invoke-virtual {p1, v0}, Landroid/view/View;->setTranslationX(F)V
+
+    .line 32
+    .line 33
+    .line 34
+    iget-object p0, p0, Lm8b;->f:Lj58;
+
+    .line 35
+    .line 36
+    invoke-virtual {p0, v0}, Landroid/view/View;->setTranslationY(F)V
+
+    .line 37
+    .line 38
+    .line 39
+    :cond_1
+    return-void
+
+    .line 40
+    :pswitch_1
+    check-cast v1, Llp8;
 
     .line 41
     .line 42
+    const/4 p0, 0x1
+
     .line 43
-    return-void
+    iput-boolean p0, v1, Lgq8;->U:Z
 
     .line 44
-    nop
-
     .line 45
+    invoke-virtual {v1}, Lgq8;->invalidate()V
+
+    .line 46
+    .line 47
+    .line 48
+    return-void
+
+    .line 49
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

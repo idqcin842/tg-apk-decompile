@@ -8,142 +8,168 @@ import java.util.Arrays;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import org.telegram.messenger.AbstractApplicationC1159a;
-import org.telegram.tgnet.TLRPC;
-import p000.AbstractC1097nl;
-import p000.aj3;
-import p000.d97;
-import p000.dl6;
-import p000.ej3;
-import p000.f84;
-import p000.tg3;
-import p000.w30;
-import p000.xi3;
-import p000.yi3;
-import p000.zi3;
+import p000.AbstractC0361gm;
+import p000.bn6;
+import p000.gw2;
+import p000.jk3;
+import p000.kk3;
+import p000.kx8;
+import p000.nj3;
+import p000.nk3;
+import p000.ok3;
+import p000.phc;
+import p000.ra7;
+import p000.sk3;
+import p000.u94;
+import p000.w40;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 public abstract class DictationLid {
 
     /* renamed from: c */
-    public static volatile long f52562c;
+    public static volatile long f54436c;
 
     /* renamed from: d */
-    public static volatile String[] f52563d;
+    public static volatile String[] f54437d;
 
     /* renamed from: e */
-    public static boolean f52564e;
+    public static boolean f54438e;
 
     /* renamed from: f */
-    public static volatile boolean f52565f;
+    public static volatile boolean f54439f;
 
     /* renamed from: g */
-    public static volatile boolean f52566g;
+    public static volatile boolean f54440g;
 
     /* renamed from: h */
-    public static volatile boolean f52567h;
-
-    /* renamed from: a */
-    public static final ExecutorService f52560a = Executors.newSingleThreadExecutor(new w30((byte) 2));
-
-    /* renamed from: b */
-    public static final ExecutorService f52561b = Executors.newSingleThreadExecutor();
-
-    /* renamed from: i */
-    public static final Object f52568i = new Object();
+    public static volatile boolean f54441h;
 
     /* renamed from: j */
-    public static final int[] f52569j = {1000, 2000, 5000, 10000, 20000};
+    public static long f54443j;
+
+    /* renamed from: k */
+    public static long f54444k;
+
+    /* renamed from: l */
+    public static long f54445l;
 
     /* renamed from: a */
-    public static void m19440a(Context context, boolean z, boolean z2) {
+    public static final ExecutorService f54434a = Executors.newSingleThreadExecutor(new w40((byte) 2));
+
+    /* renamed from: b */
+    public static final ExecutorService f54435b = Executors.newSingleThreadExecutor();
+
+    /* renamed from: i */
+    public static final Object f54442i = new Object();
+
+    /* renamed from: m */
+    public static final int[] f54446m = {1000, 2000, 5000, 10000, 20000};
+
+    /* renamed from: a */
+    public static void m20458a(Context context, boolean z, boolean z2) {
         Context applicationContext = context.getApplicationContext();
         File file = new File(applicationContext.getFilesDir(), "tinylid.bin");
         byte b = 0;
         byte b2 = 1;
-        boolean z3 = System.currentTimeMillis() - d97.m5112e1().getLong("tinylid_checked", 0L) > 3600000;
-        if (z2 && file.exists() && !f52564e) {
+        boolean z3 = System.currentTimeMillis() - ra7.m25522g1().getLong("tinylid_checked", 0L) > 3600000;
+        if (z2 && file.exists() && !f54438e) {
             File file2 = new File(applicationContext.getApplicationContext().getFilesDir(), "tinylid.bin");
             if (file2.exists()) {
-                f52564e = true;
-                f52566g = true;
-                f52560a.execute(new xi3(file2, b2));
+                f54438e = true;
+                f54440g = true;
+                f54434a.execute(new jk3(file2, b2));
             }
         }
-        if (file.exists() || z || ej3.m6620b()) {
-            boolean m6627i = ej3.m6627i(ej3.m6624f(ej3.m6619a(), "tinylid"), file);
-            if (!file.exists() || z3 || m6627i) {
-                boolean z4 = m6627i && AbstractApplicationC1159a.m18188p();
-                if (f52565f) {
+        if (file.exists() || z || sk3.m27050b()) {
+            boolean m27057i = sk3.m27057i(sk3.m27054f(sk3.m27049a(), "tinylid"), file);
+            if (!file.exists() || z3 || m27057i) {
+                boolean z4 = m27057i && AbstractApplicationC1159a.m19117p();
+                if (f54439f) {
                     return;
                 }
-                f52565f = true;
-                f52567h = z4;
+                f54439f = true;
+                f54441h = z4;
                 File file3 = new File(applicationContext.getFilesDir(), "tinylid.bin");
                 if (!file3.exists()) {
-                    TLRPC.TL_transcriptionModel m6624f = ej3.m6624f(ej3.m6619a(), "tinylid");
-                    DictationAsr.f52558i.putIfAbsent("tinylid.bin", new long[]{0, Math.max(m6624f != null ? m6624f.document.size : 0L, 4400000L)});
-                    DictationAsr.m19420p();
+                    phc m27054f = sk3.m27054f(sk3.m27049a(), "tinylid");
+                    DictationAsr.f54431i.putIfAbsent("tinylid.bin", new long[]{0, Math.max(m27054f != null ? m27054f.document.size : 0L, 4400000L)});
+                    DictationAsr.m20448v();
                 }
-                f52561b.execute(new xi3(file3, b));
+                f54435b.execute(new jk3(file3, b));
             }
         }
     }
 
     /* renamed from: b */
-    public static void m19441b() {
-        d97.m5112e1().edit().remove("tinylid_lang").apply();
+    public static void m20459b() {
+        ra7.m25522g1().edit().remove("tinylid_lang").apply();
     }
 
     /* renamed from: c */
-    public static /* synthetic */ void m19442c() {
-        long j = f52562c;
-        f52562c = 0L;
+    public static /* synthetic */ void m20460c() {
+        long j = f54436c;
+        f54436c = 0L;
         if (j != 0) {
             nativeFree(j);
         }
     }
 
     /* renamed from: d */
-    public static /* synthetic */ void m19443d(int i, zi3 zi3Var, String str, byte[] bArr) {
-        long j = f52562c;
+    public static /* synthetic */ void m20461d(int i, nk3 nk3Var, String str, byte[] bArr) {
+        long j = f54436c;
         if (j == 0) {
             return;
         }
         long elapsedRealtime = SystemClock.elapsedRealtime();
-        byte[] m19450k = m19450k(bArr);
-        int min = Math.min(m19450k.length, 960000);
+        byte[] m20468k = m20468k(j, bArr, false);
+        int min = Math.min(m20468k.length, 960000);
         int i2 = min / 32;
         if (i2 < i) {
-            AbstractC1097nl.m16739e3(new tg3((Object) zi3Var, i2, (byte) 3));
+            AbstractC0361gm.m8909h3(new gw2((Object) nk3Var, i2, (byte) 3));
             return;
         }
-        float[] fArr = new float[f52563d.length];
-        boolean nativePredict = nativePredict(j, m19450k, 0, min, false, fArr);
+        float[] fArr = new float[f54437d.length];
+        boolean nativePredict = nativePredict(j, m20468k, 0, min, false, false, fArr);
         if (nativePredict && str != null && !str.isEmpty()) {
             nativeRestrict(j, fArr, str);
         }
-        AbstractC1097nl.m16739e3(new yi3(zi3Var, nativePredict, fArr, SystemClock.elapsedRealtime() - elapsedRealtime, i2));
+        long elapsedRealtime2 = SystemClock.elapsedRealtime() - elapsedRealtime;
+        u94.m28727b("Dictation: tinylid: " + i2 + " ms of speech heard in " + elapsedRealtime2 + " ms");
+        AbstractC0361gm.m8909h3(new kk3(nk3Var, nativePredict, fArr, elapsedRealtime2, i2));
     }
 
     /* renamed from: e */
-    public static /* synthetic */ float[] m19444e(byte[] bArr, int[] iArr) {
-        byte[] m19450k = m19450k(bArr);
-        int min = Math.min(m19450k.length, 960000);
-        iArr[0] = min / 32;
-        long j = f52562c;
-        if (iArr[0] < 500 || j == 0) {
+    public static /* synthetic */ float[] m20462e(byte[] bArr, int[] iArr, String str) {
+        long j = f54436c;
+        if (j == 0) {
             return null;
         }
-        float[] fArr = new float[f52563d.length];
-        if (nativePredict(j, m19450k, 0, min, false, fArr)) {
-            return fArr;
+        byte[] m20468k = m20468k(j, bArr, true);
+        int min = Math.min(m20468k.length, 960000);
+        int i = min / 32;
+        iArr[0] = i;
+        if (i < 500) {
+            return null;
         }
-        return null;
+        float[] fArr = new float[f54437d.length];
+        if (!nativePredict(j, m20468k, 0, min, false, true, fArr)) {
+            return null;
+        }
+        if (iArr[0] < 5000 && str != null && !str.isEmpty()) {
+            nativeRestrict(j, fArr, str);
+        }
+        return fArr;
     }
 
     /* renamed from: f */
-    public static void m19445f(File file) {
+    public static /* synthetic */ Integer m20463f(int i, float[] fArr) {
+        long j = f54436c;
+        return Integer.valueOf((j == 0 || !m20470m(j)) ? -1 : nativeSpeechMs(j, fArr, 0, i, true));
+    }
+
+    /* renamed from: g */
+    public static void m20464g(File file) {
         long elapsedRealtime = SystemClock.elapsedRealtime();
         try {
             FileInputStream fileInputStream = new FileInputStream(file);
@@ -161,15 +187,15 @@ public abstract class DictationLid {
                 }
                 long nativeLoad = nativeLoad(bArr);
                 if (nativeLoad == 0) {
-                    f84.m7249d("Dictation: tinylid: model rejected (" + file.length() + " bytes)");
+                    u94.m28729d("Dictation: tinylid: model rejected (" + file.length() + " bytes)");
                 } else {
-                    long j = f52562c;
-                    f52563d = nativeLanguages(nativeLoad);
-                    f52562c = nativeLoad;
+                    long j = f54436c;
+                    f54437d = nativeLanguages(nativeLoad);
+                    f54436c = nativeLoad;
                     if (j != 0) {
                         nativeFree(j);
                     }
-                    f84.m7247b("Dictation: tinylid: loaded " + f52563d.length + " classes in " + (SystemClock.elapsedRealtime() - elapsedRealtime) + " ms");
+                    u94.m28727b("Dictation: tinylid: loaded " + f54437d.length + " classes in " + (SystemClock.elapsedRealtime() - elapsedRealtime) + " ms");
                 }
                 fileInputStream.close();
             } finally {
@@ -181,16 +207,16 @@ public abstract class DictationLid {
         }
     }
 
-    /* renamed from: g */
-    public static void m19446g() {
-        Object obj = f52568i;
+    /* renamed from: h */
+    public static void m20465h() {
+        Object obj = f54442i;
         synchronized (obj) {
             obj.notifyAll();
         }
     }
 
-    /* renamed from: h */
-    public static float m19447h(int i) {
+    /* renamed from: i */
+    public static float m20466i(int i) {
         if (i < 1000) {
             return 2.0f;
         }
@@ -203,24 +229,40 @@ public abstract class DictationLid {
         return i < 10000 ? 0.6f : 0.5f;
     }
 
-    /* renamed from: i */
-    public static void m19448i(int i, zi3 zi3Var, String str, byte[] bArr) {
-        if (f52562c == 0) {
-            return;
-        }
-        f52560a.execute(new dl6((Object) bArr, i, (Object) zi3Var, (Object) str, (byte) 23));
-    }
-
     /* renamed from: j */
-    public static void m19449j(String str) {
-        if (str == null || str.equals(d97.m5112e1().getString("tinylid_lang", null))) {
+    public static void m20467j(int i, nk3 nk3Var, String str, byte[] bArr) {
+        if (f54436c == 0) {
             return;
         }
-        d97.m5112e1().edit().putString("tinylid_lang", str).apply();
+        f54434a.execute(new bn6((Object) bArr, i, (Object) nk3Var, (Object) str, (byte) 23));
     }
 
     /* renamed from: k */
-    public static byte[] m19450k(byte[] bArr) {
+    public static byte[] m20468k(long j, byte[] bArr, boolean z) {
+        byte[] bArr2;
+        byte[] bArr3;
+        if (j == 0 || !m20470m(j)) {
+            bArr2 = bArr;
+            bArr3 = null;
+        } else {
+            bArr2 = bArr;
+            bArr3 = nativeSpeech(j, bArr2, 0, bArr.length, z);
+        }
+        if (bArr3 != null) {
+            return bArr3;
+        }
+        byte[] m20469l = m20469l(bArr2, -55.0f);
+        if (m20469l.length < 16000 && bArr2.length >= 64000) {
+            byte[] m20469l2 = m20469l(bArr2, -65.0f);
+            if (m20469l2.length > m20469l.length) {
+                return m20469l2;
+            }
+        }
+        return m20469l;
+    }
+
+    /* renamed from: l */
+    public static byte[] m20469l(byte[] bArr, float f) {
         int i;
         int length = bArr.length / 960;
         if (length == 0) {
@@ -234,8 +276,8 @@ public abstract class DictationLid {
             while (true) {
                 i = i2 + 1;
                 if (i3 < i * 960) {
-                    float f = ((short) ((bArr[i3] & 255) | (bArr[i3 + 1] << 8))) / 32768.0f;
-                    d += f * f;
+                    float f2 = ((short) ((bArr[i3] & 255) | (bArr[i3 + 1] << 8))) / 32768.0f;
+                    d += f2 * f2;
                     i3 += 2;
                 }
             }
@@ -244,7 +286,7 @@ public abstract class DictationLid {
         }
         float[] fArr2 = (float[]) fArr.clone();
         Arrays.sort(fArr2);
-        float max = Math.max(fArr2[(int) (length * 0.1f)] + 12.0f, -55.0f);
+        float max = Math.max(fArr2[(int) (length * 0.1f)] + 12.0f, f);
         boolean[] zArr = new boolean[length];
         for (int i4 = 0; i4 < length; i4++) {
             if (fArr[i4] > max) {
@@ -270,9 +312,96 @@ public abstract class DictationLid {
         return bArr2;
     }
 
-    /* renamed from: l */
-    public static aj3 m19451l(float f, float[] fArr) {
-        String[] strArr = f52563d;
+    /* JADX WARN: Code restructure failed: missing block: B:23:0x0054, code lost:
+    
+        if (nativeSetVad(r11, r8) == false) goto L21;
+     */
+    /* JADX WARN: Removed duplicated region for block: B:27:0x0071  */
+    /* JADX WARN: Removed duplicated region for block: B:30:0x0081  */
+    /* JADX WARN: Removed duplicated region for block: B:33:0x0084  */
+    /* JADX WARN: Removed duplicated region for block: B:34:0x0074  */
+    /* renamed from: m */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public static boolean m20470m(long j) {
+        FileInputStream fileInputStream;
+        boolean z = true;
+        if (j == f54443j) {
+            return true;
+        }
+        nj3[] nj3VarArr = DictationAsr.f54423a;
+        File file = new File(DictationAsr.m20371D(), "silero_vad.onnx");
+        long lastModified = file.lastModified() ^ file.length();
+        boolean z2 = false;
+        if (!file.exists() || (j == f54444k && lastModified == f54445l)) {
+            return false;
+        }
+        long elapsedRealtime = SystemClock.elapsedRealtime();
+        try {
+            fileInputStream = new FileInputStream(file);
+        } catch (Throwable th) {
+            th = th;
+            u94.m28730e("Dictation: tinylid: can't read Silero VAD", th);
+            z = z2;
+            if (z) {
+            }
+            StringBuilder sb = new StringBuilder("Dictation: tinylid: Silero VAD ");
+            sb.append(z ? "set" : "rejected");
+            sb.append(" in ");
+            sb.append(SystemClock.elapsedRealtime() - elapsedRealtime);
+            kx8.m14961s(" ms", sb);
+            return z;
+        }
+        try {
+            int length = (int) file.length();
+            byte[] bArr = new byte[length];
+            int i = 0;
+            while (i < length) {
+                int read = fileInputStream.read(bArr, i, length - i);
+                if (read <= 0) {
+                    break;
+                }
+                i += read;
+            }
+            if (i == length) {
+            }
+            z = false;
+            try {
+                fileInputStream.close();
+            } catch (Throwable th2) {
+                th = th2;
+                z2 = z;
+                u94.m28730e("Dictation: tinylid: can't read Silero VAD", th);
+                z = z2;
+                if (z) {
+                }
+                StringBuilder sb2 = new StringBuilder("Dictation: tinylid: Silero VAD ");
+                sb2.append(z ? "set" : "rejected");
+                sb2.append(" in ");
+                sb2.append(SystemClock.elapsedRealtime() - elapsedRealtime);
+                kx8.m14961s(" ms", sb2);
+                return z;
+            }
+            if (z) {
+                f54443j = j;
+            } else {
+                f54444k = j;
+                f54445l = lastModified;
+            }
+            StringBuilder sb22 = new StringBuilder("Dictation: tinylid: Silero VAD ");
+            sb22.append(z ? "set" : "rejected");
+            sb22.append(" in ");
+            sb22.append(SystemClock.elapsedRealtime() - elapsedRealtime);
+            kx8.m14961s(" ms", sb22);
+            return z;
+        } finally {
+        }
+    }
+
+    /* renamed from: n */
+    public static ok3 m20471n(float f, float[] fArr) {
+        String[] strArr = f54437d;
         if (fArr == null || strArr == null || strArr.length != fArr.length) {
             return null;
         }
@@ -289,7 +418,7 @@ public abstract class DictationLid {
         if (z2 && f2 >= f) {
             z = true;
         }
-        return new aj3(str, f2, z);
+        return new ok3(str, f2, z);
     }
 
     private static native void nativeFree(long j);
@@ -298,7 +427,13 @@ public abstract class DictationLid {
 
     private static native long nativeLoad(byte[] bArr);
 
-    private static native boolean nativePredict(long j, byte[] bArr, int i, int i2, boolean z, float[] fArr);
+    private static native boolean nativePredict(long j, byte[] bArr, int i, int i2, boolean z, boolean z2, float[] fArr);
 
     private static native boolean nativeRestrict(long j, float[] fArr, String str);
+
+    private static native boolean nativeSetVad(long j, byte[] bArr);
+
+    private static native byte[] nativeSpeech(long j, byte[] bArr, int i, int i2, boolean z);
+
+    private static native int nativeSpeechMs(long j, float[] fArr, int i, int i2, boolean z);
 }

@@ -1,399 +1,1007 @@
 .class public final Lj73;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Lb54;
+
+
+# static fields
+.field public static final e:[I
+
+.field public static final f:Lhv6;
+
+.field public static final h:Lhv6;
 
 
 # instance fields
-.field public final synthetic a:B
+.field public a:Ls79;
 
-.field public final synthetic b:Ljava/util/ArrayList;
+.field public b:Lme7;
 
-.field public final synthetic c:Lp73;
+.field public c:Z
+
+.field public d:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(Lp73;Ljava/util/ArrayList;B)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 3
 
     .line 1
-    iput-byte p3, p0, Lj73;->a:B
+    const/16 v0, 0x15
 
     .line 2
     .line 3
-    iput-object p1, p0, Lj73;->c:Lp73;
+    new-array v0, v0, [I
 
     .line 4
     .line 5
-    iput-object p2, p0, Lj73;->b:Ljava/util/ArrayList;
+    fill-array-data v0, :array_0
 
     .line 6
     .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 8
+    sput-object v0, Lj73;->e:[I
+
     .line 9
     .line 10
+    new-instance v0, Lhv6;
+
+    .line 11
+    .line 12
+    new-instance v1, Ly53;
+
+    .line 13
+    .line 14
+    const/4 v2, 0x6
+
+    .line 15
+    invoke-direct {v1, v2}, Ly53;-><init>(B)V
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-direct {v0, v1}, Lhv6;-><init>(Ly53;)V
+
+    .line 19
+    .line 20
+    .line 21
+    sput-object v0, Lj73;->f:Lhv6;
+
+    .line 22
+    .line 23
+    new-instance v0, Lhv6;
+
+    .line 24
+    .line 25
+    new-instance v1, Ly53;
+
+    .line 26
+    .line 27
+    const/4 v2, 0x7
+
+    .line 28
+    invoke-direct {v1, v2}, Ly53;-><init>(B)V
+
+    .line 29
+    .line 30
+    .line 31
+    invoke-direct {v0, v1}, Lhv6;-><init>(Ly53;)V
+
+    .line 32
+    .line 33
+    .line 34
+    sput-object v0, Lj73;->h:Lhv6;
+
+    .line 35
+    .line 36
+    return-void
+
+    .line 37
+    :array_0
+    .array-data 4
+        0x5
+        0x4
+        0xc
+        0x8
+        0x3
+        0xa
+        0x9
+        0xb
+        0x6
+        0x2
+        0x0
+        0x1
+        0x7
+        0x10
+        0xf
+        0xe
+        0x11
+        0x12
+        0x13
+        0x14
+        0x15
+    .end array-data
+.end method
+
+.method public constructor <init>()V
+    .locals 2
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    new-instance v0, Lme7;
+
+    .line 5
+    .line 6
+    const/16 v1, 0x12
+
+    .line 7
+    .line 8
+    invoke-direct {v0, v1}, Lme7;-><init>(B)V
+
+    .line 9
+    .line 10
+    .line 11
+    iput-object v0, p0, Lj73;->b:Lme7;
+
+    .line 12
+    .line 13
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 12
+.method public final a(ILjava/util/ArrayList;)V
+    .locals 8
 
     .line 1
-    iget-byte v0, p0, Lj73;->a:B
+    const/4 v0, 0x1
 
     .line 2
+    const/4 v1, 0x0
+
     .line 3
-    iget-object v1, p0, Lj73;->b:Ljava/util/ArrayList;
+    packed-switch p1, :pswitch_data_0
 
     .line 4
     .line 5
-    iget-object p0, p0, Lj73;->c:Lp73;
-
     .line 6
+    :pswitch_0
+    goto :goto_0
+
     .line 7
-    packed-switch v0, :pswitch_data_0
+    :pswitch_1
+    new-instance p0, Leb0;
 
     .line 8
     .line 9
-    .line 10
-    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
+    invoke-direct {p0, v1}, Leb0;-><init>(B)V
 
+    .line 10
     .line 11
     .line 12
+    invoke-virtual {p2, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 13
-    move-result v0
-
     .line 14
-    const/4 v2, 0x1
-
     .line 15
-    sub-int/2addr v0, v2
+    return-void
 
     .line 16
-    const v3, 0x7fffffff
+    :pswitch_2
+    new-instance p1, Lte5;
 
     .line 17
     .line 18
+    iget-boolean p0, p0, Lj73;->d:Z
+
     .line 19
-    :goto_0
-    if-ltz v0, :cond_0
-
     .line 20
-    .line 21
-    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-direct {p1, p0, v1}, Lte5;-><init>(IB)V
 
+    .line 21
     .line 22
     .line 23
+    invoke-virtual {p2, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 24
-    move-result-object v4
-
     .line 25
-    check-cast v4, Lj59;
-
     .line 26
+    return-void
+
     .line 27
-    invoke-virtual {v4}, Lj59;->b()I
+    :pswitch_3
+    new-instance p0, Ldk0;
 
     .line 28
     .line 29
+    invoke-direct {p0, v1}, Ldk0;-><init>(B)V
+
     .line 30
-    move-result v4
-
     .line 31
-    invoke-static {v3, v4}, Ljava/lang/Math;->min(II)I
-
     .line 32
+    invoke-virtual {p2, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 33
     .line 34
-    move-result v3
-
     .line 35
-    add-int/lit8 v0, v0, -0x1
+    return-void
 
     .line 36
-    .line 37
-    goto :goto_0
+    :pswitch_4
+    new-instance p0, Leb0;
 
+    .line 37
     .line 38
-    :cond_0
-    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
+    invoke-direct {p0, v0}, Leb0;-><init>(B)V
 
     .line 39
     .line 40
     .line 41
-    move-result v0
+    invoke-virtual {p2, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 42
-    sub-int/2addr v0, v2
-
     .line 43
-    :goto_1
-    if-ltz v0, :cond_1
-
     .line 44
+    return-void
+
     .line 45
-    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    :pswitch_5
+    new-instance p0, Ldk0;
 
     .line 46
     .line 47
+    invoke-direct {p0, v0}, Ldk0;-><init>(B)V
+
     .line 48
-    move-result-object v4
-
     .line 49
-    check-cast v4, Lj59;
-
     .line 50
-    .line 51
-    invoke-virtual {v4}, Lj59;->b()I
+    invoke-virtual {p2, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
+    .line 51
     .line 52
     .line 53
+    return-void
+
     .line 54
-    move-result v5
+    :pswitch_6
+    new-instance p1, Lbb0;
 
     .line 55
-    sub-int/2addr v5, v3
-
     .line 56
-    int-to-long v5, v5
+    iget-object p0, p0, Lj73;->b:Lme7;
 
     .line 57
-    iget-byte v7, p0, Lp73;->D:B
-
     .line 58
+    invoke-direct {p1, v1, p0}, Lbb0;-><init>(ILme7;)V
+
     .line 59
-    int-to-long v7, v7
-
     .line 60
-    mul-long/2addr v5, v7
-
     .line 61
-    iget-object v7, v4, Lj59;->a:Landroid/view/View;
+    invoke-virtual {p2, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 62
     .line 63
-    invoke-virtual {v7}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
-
     .line 64
-    .line 65
-    .line 66
-    move-result-object v8
+    return-void
 
+    .line 65
+    :pswitch_7
+    sget-object p0, Lj73;->h:Lhv6;
+
+    .line 66
     .line 67
-    iget-object v9, p0, Lp73;->y:Ljava/util/ArrayList;
+    new-array p1, v1, [Ljava/lang/Object;
 
     .line 68
     .line 69
-    invoke-virtual {v9, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {p0, p1}, Lhv6;->w([Ljava/lang/Object;)Ly44;
 
     .line 70
     .line 71
     .line 72
-    const/high16 v9, 0x3f800000    # 1.0f
+    move-result-object p0
 
     .line 73
-    .line 74
-    invoke-virtual {v8, v9}, Landroid/view/ViewPropertyAnimator;->alpha(F)Landroid/view/ViewPropertyAnimator;
+    if-eqz p0, :cond_0
 
+    .line 74
     .line 75
+    invoke-virtual {p2, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 76
     .line 77
-    move-result-object v10
-
     .line 78
-    invoke-virtual {v10, v9}, Landroid/view/ViewPropertyAnimator;->scaleX(F)Landroid/view/ViewPropertyAnimator;
+    :cond_0
+    :goto_0
+    return-void
 
     .line 79
+    :pswitch_8
+    new-instance p1, Lte5;
+
     .line 80
     .line 81
-    move-result-object v10
+    iget-boolean p0, p0, Lj73;->c:Z
 
     .line 82
-    invoke-virtual {v10, v9}, Landroid/view/ViewPropertyAnimator;->scaleY(F)Landroid/view/ViewPropertyAnimator;
-
     .line 83
+    invoke-direct {p1, p0, v0}, Lte5;-><init>(IB)V
+
     .line 84
     .line 85
-    move-result-object v9
-
     .line 86
-    invoke-virtual {p0}, Lr49;->h()J
+    invoke-virtual {p2, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 87
     .line 88
     .line 89
-    move-result-wide v10
+    return-void
 
     .line 90
-    invoke-virtual {v9, v10, v11}, Landroid/view/ViewPropertyAnimator;->setDuration(J)Landroid/view/ViewPropertyAnimator;
+    :pswitch_9
+    new-instance p0, Lhif;
 
     .line 91
     .line 92
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 93
-    move-result-object v9
-
     .line 94
-    invoke-virtual {v9, v5, v6}, Landroid/view/ViewPropertyAnimator;->setStartDelay(J)Landroid/view/ViewPropertyAnimator;
-
     .line 95
+    iput-byte v1, p0, Lhif;->c:B
+
     .line 96
     .line 97
-    move-result-object v5
+    const-wide/16 v0, -0x1
 
     .line 98
-    iget-object v6, p0, Lr49;->h:Landroid/view/animation/Interpolator;
-
     .line 99
+    iput-wide v0, p0, Lhif;->d:J
+
     .line 100
-    invoke-virtual {v5, v6}, Landroid/view/ViewPropertyAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)Landroid/view/ViewPropertyAnimator;
-
     .line 101
+    const/4 p1, -0x1
+
     .line 102
+    iput p1, p0, Lhif;->f:I
+
     .line 103
-    new-instance v5, Lh73;
-
     .line 104
-    .line 105
-    invoke-direct {v5, p0, v4, v2}, Lh73;-><init>(Lp73;Lj59;B)V
+    iput-wide v0, p0, Lhif;->g:J
 
+    .line 105
     .line 106
+    invoke-virtual {p2, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 107
     .line 108
-    invoke-virtual {v8, v5}, Landroid/view/ViewPropertyAnimator;->setUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)Landroid/view/ViewPropertyAnimator;
-
     .line 109
+    return-void
+
     .line 110
+    :pswitch_a
+    iget-object p1, p0, Lj73;->a:Ls79;
+
     .line 111
-    new-instance v5, Lk73;
-
     .line 112
-    .line 113
-    invoke-direct {v5, p0, v4, v7, v8}, Lk73;-><init>(Lp73;Lj59;Landroid/view/View;Landroid/view/ViewPropertyAnimator;)V
+    if-nez p1, :cond_1
 
+    .line 113
     .line 114
+    sget-object p1, Lkn5;->b:Lhk4;
+
     .line 115
     .line 116
-    invoke-virtual {v8, v5}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
+    sget-object p1, Ls79;->e:Ls79;
 
     .line 117
     .line 118
-    .line 119
-    move-result-object v4
+    iput-object p1, p0, Lj73;->a:Ls79;
 
+    .line 119
     .line 120
-    invoke-virtual {v4}, Landroid/view/ViewPropertyAnimator;->start()V
+    :cond_1
+    new-instance v2, Ldqe;
 
     .line 121
     .line 122
+    iget-object v5, p0, Lj73;->b:Lme7;
+
     .line 123
-    add-int/lit8 v0, v0, -0x1
-
     .line 124
-    .line 125
-    goto :goto_1
+    new-instance v6, Lsce;
 
+    .line 125
     .line 126
-    :cond_1
-    invoke-virtual {v1}, Ljava/util/ArrayList;->clear()V
+    const-wide/16 v3, 0x0
 
     .line 127
     .line 128
-    .line 129
-    iget-object p0, p0, Lp73;->t:Ljava/util/ArrayList;
+    invoke-direct {v6, v3, v4}, Lsce;-><init>(J)V
 
+    .line 129
     .line 130
     .line 131
-    invoke-virtual {p0, v1}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
+    new-instance v7, Lje;
 
     .line 132
     .line 133
-    .line 134
-    return-void
+    iget-object p0, p0, Lj73;->a:Ls79;
 
+    .line 134
     .line 135
-    :pswitch_0
-    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
+    const/4 p1, 0x7
 
     .line 136
+    invoke-direct {v7, v1, p0, p1}, Lje;-><init>(ILjava/lang/Object;B)V
+
     .line 137
     .line 138
-    move-result v0
-
     .line 139
-    const/4 v2, 0x0
+    const/4 v3, 0x1
 
     .line 140
-    :goto_2
-    if-ge v2, v0, :cond_2
+    const/4 v4, 0x0
 
     .line 141
-    .line 142
-    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-direct/range {v2 .. v7}, Ldqe;-><init>(IILmbb;Lsce;Lje;)V
 
+    .line 142
     .line 143
     .line 144
+    invoke-virtual {p2, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 145
-    move-result-object v3
-
     .line 146
-    add-int/lit8 v2, v2, 0x1
-
     .line 147
+    return-void
+
     .line 148
-    check-cast v3, Lo73;
+    :pswitch_b
+    new-instance p0, Lrw8;
 
     .line 149
     .line 150
-    iget-object v4, v3, Lo73;->a:Lj59;
+    invoke-direct {p0}, Lrw8;-><init>()V
 
     .line 151
     .line 152
-    invoke-virtual {p0, v4, v3}, Lp73;->C(Lj59;Lo73;)V
-
     .line 153
+    invoke-virtual {p2, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 154
     .line 155
-    iget-object v4, p0, Lp73;->w:Ljava/util/ArrayList;
-
     .line 156
+    return-void
+
     .line 157
-    invoke-virtual {v4, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    :pswitch_c
+    new-instance p0, Luq7;
 
     .line 158
     .line 159
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 160
-    goto :goto_2
-
     .line 161
-    :cond_2
-    invoke-virtual {v1}, Ljava/util/ArrayList;->clear()V
-
     .line 162
+    invoke-virtual {p2, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 163
     .line 164
-    iget-object p0, p0, Lp73;->u:Ljava/util/ArrayList;
-
     .line 165
+    return-void
+
     .line 166
-    invoke-virtual {p0, v1}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
+    :pswitch_d
+    new-instance v2, Lso4;
 
     .line 167
     .line 168
-    .line 169
-    return-void
+    iget-object v3, p0, Lj73;->b:Lme7;
 
+    .line 169
     .line 170
-    nop
+    const/4 p1, 0x3
 
     .line 171
+    invoke-static {p1}, Lso4;->g(I)I
+
+    .line 172
+    .line 173
+    .line 174
+    move-result p1
+
+    .line 175
+    const/16 v0, 0x200
+
+    .line 176
+    .line 177
+    or-int v4, v0, p1
+
+    .line 178
+    .line 179
+    sget-object p1, Lkn5;->b:Lhk4;
+
+    .line 180
+    .line 181
+    sget-object v6, Ls79;->e:Ls79;
+
+    .line 182
+    .line 183
+    const/4 v7, 0x0
+
+    .line 184
+    const/4 v5, 0x0
+
+    .line 185
+    invoke-direct/range {v2 .. v7}, Lso4;-><init>(Lmbb;ILsce;Ljava/util/List;Ltf8;)V
+
+    .line 186
+    .line 187
+    .line 188
+    invoke-virtual {p2, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 189
+    .line 190
+    .line 191
+    new-instance p1, Lqf7;
+
+    .line 192
+    .line 193
+    iget-object p0, p0, Lj73;->b:Lme7;
+
+    .line 194
+    .line 195
+    or-int/lit16 v1, v1, 0xa0
+
+    .line 196
+    .line 197
+    invoke-direct {p1, p0, v1}, Lqf7;-><init>(Lmbb;I)V
+
+    .line 198
+    .line 199
+    .line 200
+    invoke-virtual {p2, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 201
+    .line 202
+    .line 203
+    return-void
+
+    .line 204
+    :pswitch_e
+    new-instance p0, Lif7;
+
+    .line 205
+    .line 206
+    invoke-direct {p0, v0}, Lif7;-><init>(I)V
+
+    .line 207
+    .line 208
+    .line 209
+    invoke-virtual {p2, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 210
+    .line 211
+    .line 212
+    return-void
+
+    .line 213
+    :pswitch_f
+    new-instance p1, Ldk6;
+
+    .line 214
+    .line 215
+    iget-object p0, p0, Lj73;->b:Lme7;
+
+    .line 216
+    .line 217
+    invoke-direct {p1, p0, v1}, Ldk6;-><init>(Lmbb;I)V
+
+    .line 218
+    .line 219
+    .line 220
+    invoke-virtual {p2, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 221
+    .line 222
+    .line 223
+    return-void
+
+    .line 224
+    :pswitch_10
+    new-instance p0, Lkk4;
+
+    .line 225
+    .line 226
+    invoke-direct {p0}, Lkk4;-><init>()V
+
+    .line 227
+    .line 228
+    .line 229
+    invoke-virtual {p2, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 230
+    .line 231
+    .line 232
+    return-void
+
+    .line 233
+    :pswitch_11
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 234
+    .line 235
+    .line 236
+    move-result-object p0
+
+    .line 237
+    new-array p1, v0, [Ljava/lang/Object;
+
+    .line 238
+    .line 239
+    aput-object p0, p1, v1
+
+    .line 240
+    .line 241
+    sget-object p0, Lj73;->f:Lhv6;
+
+    .line 242
+    .line 243
+    invoke-virtual {p0, p1}, Lhv6;->w([Ljava/lang/Object;)Ly44;
+
+    .line 244
+    .line 245
+    .line 246
+    move-result-object p0
+
+    .line 247
+    if-eqz p0, :cond_2
+
+    .line 248
+    .line 249
+    invoke-virtual {p2, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 250
+    .line 251
+    .line 252
+    return-void
+
+    .line 253
+    :cond_2
+    new-instance p0, Lkh4;
+
+    .line 254
+    .line 255
+    invoke-direct {p0}, Lkh4;-><init>()V
+
+    .line 256
+    .line 257
+    .line 258
+    invoke-virtual {p2, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 259
+    .line 260
+    .line 261
+    return-void
+
+    .line 262
+    :pswitch_12
+    new-instance p0, Lsk;
+
+    .line 263
+    .line 264
+    invoke-direct {p0, v0}, Lsk;-><init>(I)V
+
+    .line 265
+    .line 266
+    .line 267
+    invoke-virtual {p2, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 268
+    .line 269
+    .line 270
+    return-void
+
+    .line 271
+    :pswitch_13
+    new-instance p0, Lib;
+
+    .line 272
+    .line 273
+    invoke-direct {p0, v0}, Lib;-><init>(I)V
+
+    .line 274
+    .line 275
+    .line 276
+    invoke-virtual {p2, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 277
+    .line 278
+    .line 279
+    return-void
+
+    .line 280
+    :pswitch_14
+    new-instance p0, Lf4;
+
+    .line 281
+    .line 282
+    invoke-direct {p0}, Lf4;-><init>()V
+
+    .line 283
+    .line 284
+    .line 285
+    invoke-virtual {p2, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 286
+    .line 287
+    .line 288
+    return-void
+
+    .line 289
+    :pswitch_15
+    new-instance p0, Ld4;
+
+    .line 290
+    .line 291
+    invoke-direct {p0}, Ld4;-><init>()V
+
+    .line 292
+    .line 293
+    .line 294
+    invoke-virtual {p2, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 295
+    .line 296
+    .line 297
+    return-void
+
+    .line 298
+    nop
+
+    .line 299
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_15
+        :pswitch_14
+        :pswitch_13
+        :pswitch_12
+        :pswitch_11
+        :pswitch_10
+        :pswitch_f
+        :pswitch_e
+        :pswitch_d
+        :pswitch_c
+        :pswitch_b
+        :pswitch_a
+        :pswitch_9
         :pswitch_0
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
     .end packed-switch
+.end method
+
+.method public final declared-synchronized b()V
+    .locals 0
+
+    .line 1
+    monitor-enter p0
+
+    .line 2
+    monitor-exit p0
+
+    .line 3
+    return-void
+.end method
+
+.method public final declared-synchronized i(Landroid/net/Uri;Ljava/util/Map;)[Ly44;
+    .locals 6
+
+    .line 1
+    monitor-enter p0
+
+    .line 2
+    :try_start_0
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 3
+    .line 4
+    sget-object v1, Lj73;->e:[I
+
+    .line 5
+    .line 6
+    const/16 v2, 0x15
+
+    .line 7
+    .line 8
+    invoke-direct {v0, v2}, Ljava/util/ArrayList;-><init>(I)V
+
+    .line 9
+    .line 10
+    .line 11
+    const-string v3, "Content-Type"
+
+    .line 12
+    .line 13
+    invoke-interface {p2, v3}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p2
+
+    .line 17
+    check-cast p2, Ljava/util/List;
+
+    .line 18
+    .line 19
+    const/4 v3, 0x0
+
+    .line 20
+    if-eqz p2, :cond_0
+
+    .line 21
+    .line 22
+    invoke-interface {p2}, Ljava/util/List;->isEmpty()Z
+
+    .line 23
+    .line 24
+    .line 25
+    move-result v4
+
+    .line 26
+    if-nez v4, :cond_0
+
+    .line 27
+    .line 28
+    invoke-interface {p2, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object p2
+
+    .line 32
+    check-cast p2, Ljava/lang/String;
+
+    .line 33
+    .line 34
+    goto :goto_0
+
+    .line 35
+    :cond_0
+    const/4 p2, 0x0
+
+    .line 36
+    :goto_0
+    invoke-static {p2}, Lm6h;->a(Ljava/lang/String;)I
+
+    .line 37
+    .line 38
+    .line 39
+    move-result p2
+
+    .line 40
+    const/4 v4, -0x1
+
+    .line 41
+    if-eq p2, v4, :cond_1
+
+    .line 42
+    .line 43
+    invoke-virtual {p0, p2, v0}, Lj73;->a(ILjava/util/ArrayList;)V
+
+    .line 44
+    .line 45
+    .line 46
+    :cond_1
+    invoke-static {p1}, Lm6h;->b(Landroid/net/Uri;)I
+
+    .line 47
+    .line 48
+    .line 49
+    move-result p1
+
+    .line 50
+    if-eq p1, v4, :cond_2
+
+    .line 51
+    .line 52
+    if-eq p1, p2, :cond_2
+
+    .line 53
+    .line 54
+    invoke-virtual {p0, p1, v0}, Lj73;->a(ILjava/util/ArrayList;)V
+
+    .line 55
+    .line 56
+    .line 57
+    :cond_2
+    move v4, v3
+
+    .line 58
+    :goto_1
+    if-ge v4, v2, :cond_4
+
+    .line 59
+    .line 60
+    aget v5, v1, v4
+
+    .line 61
+    .line 62
+    if-eq v5, p2, :cond_3
+
+    .line 63
+    .line 64
+    if-eq v5, p1, :cond_3
+
+    .line 65
+    .line 66
+    invoke-virtual {p0, v5, v0}, Lj73;->a(ILjava/util/ArrayList;)V
+
+    .line 67
+    .line 68
+    .line 69
+    :cond_3
+    add-int/lit8 v4, v4, 0x1
+
+    .line 70
+    .line 71
+    goto :goto_1
+
+    .line 72
+    :cond_4
+    new-array p1, v3, [Ly44;
+
+    .line 73
+    .line 74
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    .line 75
+    .line 76
+    .line 77
+    move-result-object p1
+
+    .line 78
+    check-cast p1, [Ly44;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 79
+    .line 80
+    monitor-exit p0
+
+    .line 81
+    return-object p1
+
+    .line 82
+    :goto_2
+    :try_start_1
+    monitor-exit p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 83
+    throw p1
+
+    .line 84
+    :catchall_0
+    move-exception p1
+
+    .line 85
+    goto :goto_2
 .end method

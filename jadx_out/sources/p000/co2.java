@@ -1,68 +1,53 @@
 package p000;
 
-import android.content.Context;
-import android.content.SharedPreferences;
-import android.content.pm.ApplicationInfo;
-import android.content.pm.PackageManager;
-import android.os.Build;
-import android.os.Bundle;
+import android.util.Log;
+import com.google.firebase.components.ComponentRegistrar;
+import java.lang.reflect.InvocationTargetException;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class co2 implements iu8 {
+public final /* synthetic */ class co2 implements yv8 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f9256a;
+    public final /* synthetic */ byte f9046a;
 
     /* renamed from: b */
-    public final /* synthetic */ Object f9257b;
+    public final /* synthetic */ Object f9047b;
 
-    /* renamed from: c */
-    public final /* synthetic */ Object f9258c;
-
-    public /* synthetic */ co2(Object obj, Object obj2, byte b) {
-        this.f9256a = b;
-        this.f9257b = obj;
-        this.f9258c = obj2;
+    public /* synthetic */ co2(Object obj, byte b) {
+        this.f9046a = b;
+        this.f9047b = obj;
     }
 
-    @Override // p000.iu8
+    @Override // p000.yv8
     public final Object get() {
-        ApplicationInfo applicationInfo;
-        Bundle bundle;
-        byte b = this.f9256a;
-        Object obj = this.f9258c;
-        Object obj2 = this.f9257b;
+        byte b = this.f9046a;
+        Object obj = this.f9047b;
         switch (b) {
             case 0:
-                ln2 ln2Var = (ln2) obj;
-                return ln2Var.f39830f.mo3404g(new g6a(ln2Var, (do2) obj2));
-            case 1:
-                return new gc5((Context) obj2, (String) obj);
-            default:
-                ie4 ie4Var = (ie4) obj2;
-                Context context = (Context) obj;
-                String m11658d = ie4Var.m11658d();
-                i23 i23Var = new i23();
-                int i = Build.VERSION.SDK_INT;
-                if (i >= 24) {
-                    context = i >= 24 ? xe0.m30483d(context) : null;
-                }
-                SharedPreferences sharedPreferences = context.getSharedPreferences("com.google.firebase.common.prefs:".concat(m11658d), 0);
-                boolean z = true;
-                if (sharedPreferences.contains("firebase_data_collection_default_enabled")) {
-                    z = sharedPreferences.getBoolean("firebase_data_collection_default_enabled", true);
-                } else {
-                    try {
-                        PackageManager packageManager = context.getPackageManager();
-                        if (packageManager != null && (applicationInfo = packageManager.getApplicationInfo(context.getPackageName(), 128)) != null && (bundle = applicationInfo.metaData) != null && bundle.containsKey("firebase_data_collection_default_enabled")) {
-                            z = applicationInfo.metaData.getBoolean("firebase_data_collection_default_enabled");
-                        }
-                    } catch (PackageManager.NameNotFoundException unused) {
+                String str = (String) obj;
+                try {
+                    Class<?> cls = Class.forName(str);
+                    if (ComponentRegistrar.class.isAssignableFrom(cls)) {
+                        return (ComponentRegistrar) cls.getDeclaredConstructor(null).newInstance(null);
                     }
+                    throw new fr5("Class " + str + " is not an instance of com.google.firebase.components.ComponentRegistrar");
+                } catch (ClassNotFoundException unused) {
+                    Log.w("ComponentDiscovery", "Class " + str + " is not an found.");
+                    return null;
+                } catch (IllegalAccessException e) {
+                    throw new fr5(fk6.m7175o("Could not instantiate ", str, "."), e);
+                } catch (InstantiationException e2) {
+                    throw new fr5(fk6.m7175o("Could not instantiate ", str, "."), e2);
+                } catch (NoSuchMethodException e3) {
+                    throw new fr5(AbstractC0409hx.m11229j("Could not instantiate ", str), e3);
+                } catch (InvocationTargetException e4) {
+                    throw new fr5(AbstractC0409hx.m11229j("Could not instantiate ", str), e4);
                 }
-                i23Var.f28697a = z;
-                return i23Var;
+            case 1:
+                return (ComponentRegistrar) obj;
+            default:
+                return new xk5((dg4) obj);
         }
     }
 }

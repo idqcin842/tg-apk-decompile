@@ -1,17 +1,31 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.os.Parcel;
+import android.os.Parcelable;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class k36 {
+public final class k36 implements Parcelable {
+    public static final Parcelable.Creator<k36> CREATOR = new t01((byte) 24);
+
     /* renamed from: a */
-    public static wn5 m13722a(long j, Object obj) {
-        wn5 wn5Var = (wn5) h6c.m10281h(j, obj);
-        if (((AbstractC1487r3) wn5Var).f62047a) {
-            return wn5Var;
-        }
-        int size = wn5Var.size();
-        du8 m5941j = ((du8) wn5Var).m5941j(size == 0 ? 10 : size << 1);
-        h6c.m10288o(j, obj, m5941j);
-        return m5941j;
+    public int f35945a;
+
+    /* renamed from: b */
+    public int f35946b;
+
+    /* renamed from: c */
+    public boolean f35947c;
+
+    @Override // android.os.Parcelable
+    public final int describeContents() {
+        return 0;
+    }
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        parcel.writeInt(this.f35945a);
+        parcel.writeInt(this.f35946b);
+        parcel.writeInt(this.f35947c ? 1 : 0);
     }
 }

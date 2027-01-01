@@ -1,56 +1,71 @@
 package p000;
 
-import java.util.ArrayList;
-import java.util.Arrays;
+import android.os.Parcel;
+import android.os.Parcelable;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class xd7 extends uq5 {
+public final class xd7 extends AbstractC0005a4 {
+    public static final Parcelable.Creator<xd7> CREATOR = new srf(13);
+
+    /* renamed from: a */
+    public final int f85700a;
+
+    /* renamed from: b */
+    public final int f85701b;
+
+    /* renamed from: c */
+    public final int f85702c;
+
+    /* renamed from: d */
+    public final long f85703d;
 
     /* renamed from: e */
-    public final long f83506e;
+    public final long f85704e;
 
     /* renamed from: f */
-    public final ArrayList f83507f;
+    public final String f85705f;
 
-    /* renamed from: g */
-    public final ArrayList f83508g;
+    /* renamed from: h */
+    public final String f85706h;
 
-    public xd7(int i, long j) {
-        super(i, (byte) 1);
-        this.f83506e = j;
-        this.f83507f = new ArrayList();
-        this.f83508g = new ArrayList();
+    /* renamed from: n */
+    public final int f85707n;
+
+    /* renamed from: r */
+    public final int f85708r;
+
+    public xd7(int i, int i2, int i3, long j, long j2, String str, String str2, int i4, int i5) {
+        this.f85700a = i;
+        this.f85701b = i2;
+        this.f85702c = i3;
+        this.f85703d = j;
+        this.f85704e = j2;
+        this.f85705f = str;
+        this.f85706h = str2;
+        this.f85707n = i4;
+        this.f85708r = i5;
     }
 
-    @Override // p000.uq5
-    public final String toString() {
-        return uq5.m26974e(this.f74013b) + " leaves: " + Arrays.toString(this.f83507f.toArray()) + " containers: " + Arrays.toString(this.f83508g.toArray());
-    }
-
-    /* renamed from: u */
-    public final xd7 m30470u(int i) {
-        ArrayList arrayList = this.f83508g;
-        int size = arrayList.size();
-        for (int i2 = 0; i2 < size; i2++) {
-            xd7 xd7Var = (xd7) arrayList.get(i2);
-            if (xd7Var.f74013b == i) {
-                return xd7Var;
-            }
-        }
-        return null;
-    }
-
-    /* renamed from: v */
-    public final yd7 m30471v(int i) {
-        ArrayList arrayList = this.f83507f;
-        int size = arrayList.size();
-        for (int i2 = 0; i2 < size; i2++) {
-            yd7 yd7Var = (yd7) arrayList.get(i2);
-            if (yd7Var.f74013b == i) {
-                return yd7Var;
-            }
-        }
-        return null;
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14529q(parcel, 1, 4);
+        parcel.writeInt(this.f85700a);
+        kjh.m14529q(parcel, 2, 4);
+        parcel.writeInt(this.f85701b);
+        kjh.m14529q(parcel, 3, 4);
+        parcel.writeInt(this.f85702c);
+        kjh.m14529q(parcel, 4, 8);
+        parcel.writeLong(this.f85703d);
+        kjh.m14529q(parcel, 5, 8);
+        parcel.writeLong(this.f85704e);
+        kjh.m14524l(parcel, 6, this.f85705f);
+        kjh.m14524l(parcel, 7, this.f85706h);
+        kjh.m14529q(parcel, 8, 4);
+        parcel.writeInt(this.f85707n);
+        kjh.m14529q(parcel, 9, 4);
+        parcel.writeInt(this.f85708r);
+        kjh.m14531s(parcel, m14530r);
     }
 }

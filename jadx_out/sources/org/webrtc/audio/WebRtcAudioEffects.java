@@ -5,9 +5,9 @@ import android.media.audiofx.AudioEffect;
 import android.media.audiofx.NoiseSuppressor;
 import java.util.UUID;
 import org.webrtc.Logging;
-import p000.nw6;
+import p000.ax6;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 class WebRtcAudioEffects {
     private static final UUID AOSP_ACOUSTIC_ECHO_CANCELER = UUID.fromString("bb392ec0-8d4d-11e0-a896-0002a5d5c51b");
@@ -18,19 +18,19 @@ class WebRtcAudioEffects {
     private AcousticEchoCanceler aec;
 
     /* renamed from: ns */
-    private NoiseSuppressor f55106ns;
+    private NoiseSuppressor f56982ns;
     private boolean shouldEnableAec;
     private boolean shouldEnableNs;
 
     public WebRtcAudioEffects() {
-        Logging.m20926d(TAG, "ctor" + WebRtcAudioUtils.getThreadInfo());
+        Logging.m21928d(TAG, "ctor" + WebRtcAudioUtils.getThreadInfo());
     }
 
     private static void assertTrue(boolean z) {
         if (z) {
             return;
         }
-        nw6.m17088f("Expected condition to be true");
+        ax6.m1733e("Expected condition to be true");
     }
 
     private boolean effectTypeIsVoIP(UUID uuid) {
@@ -75,11 +75,11 @@ class WebRtcAudioEffects {
     }
 
     public void enable(int i) {
-        Logging.m20926d(TAG, "enable(audioSession=" + i + ")");
+        Logging.m21928d(TAG, "enable(audioSession=" + i + ")");
         AcousticEchoCanceler acousticEchoCanceler = this.aec;
         boolean z = DEBUG;
         assertTrue(acousticEchoCanceler == null);
-        assertTrue(this.f55106ns == null);
+        assertTrue(this.f56982ns == null);
         if (isAcousticEchoCancelerSupported()) {
             AcousticEchoCanceler create = AcousticEchoCanceler.create(i);
             this.aec = create;
@@ -87,7 +87,7 @@ class WebRtcAudioEffects {
                 boolean enabled = create.getEnabled();
                 boolean z2 = this.shouldEnableAec && isAcousticEchoCancelerSupported();
                 if (this.aec.setEnabled(z2) != 0) {
-                    Logging.m20927e(TAG, "Failed to set the AcousticEchoCanceler state");
+                    Logging.m21929e(TAG, "Failed to set the AcousticEchoCanceler state");
                 }
                 StringBuilder sb = new StringBuilder("AcousticEchoCanceler: was ");
                 sb.append(enabled ? "enabled" : "disabled");
@@ -95,53 +95,53 @@ class WebRtcAudioEffects {
                 sb.append(z2);
                 sb.append(", is now: ");
                 sb.append(this.aec.getEnabled() ? "enabled" : "disabled");
-                Logging.m20926d(TAG, sb.toString());
+                Logging.m21928d(TAG, sb.toString());
             } else {
-                Logging.m20927e(TAG, "Failed to create the AcousticEchoCanceler instance");
+                Logging.m21929e(TAG, "Failed to create the AcousticEchoCanceler instance");
             }
         }
         if (isNoiseSuppressorSupported()) {
             NoiseSuppressor create2 = NoiseSuppressor.create(i);
-            this.f55106ns = create2;
+            this.f56982ns = create2;
             if (create2 == null) {
-                Logging.m20927e(TAG, "Failed to create the NoiseSuppressor instance");
+                Logging.m21929e(TAG, "Failed to create the NoiseSuppressor instance");
                 return;
             }
             boolean enabled2 = create2.getEnabled();
             if (this.shouldEnableNs && isNoiseSuppressorSupported()) {
                 z = true;
             }
-            if (this.f55106ns.setEnabled(z) != 0) {
-                Logging.m20927e(TAG, "Failed to set the NoiseSuppressor state");
+            if (this.f56982ns.setEnabled(z) != 0) {
+                Logging.m21929e(TAG, "Failed to set the NoiseSuppressor state");
             }
             StringBuilder sb2 = new StringBuilder("NoiseSuppressor: was ");
             sb2.append(enabled2 ? "enabled" : "disabled");
             sb2.append(", enable: ");
             sb2.append(z);
             sb2.append(", is now: ");
-            sb2.append(this.f55106ns.getEnabled() ? "enabled" : "disabled");
-            Logging.m20926d(TAG, sb2.toString());
+            sb2.append(this.f56982ns.getEnabled() ? "enabled" : "disabled");
+            Logging.m21928d(TAG, sb2.toString());
         }
     }
 
     public void release() {
-        Logging.m20926d(TAG, "release");
+        Logging.m21928d(TAG, "release");
         AcousticEchoCanceler acousticEchoCanceler = this.aec;
         if (acousticEchoCanceler != null) {
             acousticEchoCanceler.release();
             this.aec = null;
         }
-        NoiseSuppressor noiseSuppressor = this.f55106ns;
+        NoiseSuppressor noiseSuppressor = this.f56982ns;
         if (noiseSuppressor != null) {
             noiseSuppressor.release();
-            this.f55106ns = null;
+            this.f56982ns = null;
         }
     }
 
     public boolean setAEC(boolean z) {
-        Logging.m20926d(TAG, "setAEC(" + z + ")");
+        Logging.m21928d(TAG, "setAEC(" + z + ")");
         if (!isAcousticEchoCancelerSupported()) {
-            Logging.m20930w(TAG, "Platform AEC is not supported");
+            Logging.m21932w(TAG, "Platform AEC is not supported");
             this.shouldEnableAec = DEBUG;
             return DEBUG;
         }
@@ -149,32 +149,32 @@ class WebRtcAudioEffects {
             this.shouldEnableAec = z;
             return true;
         }
-        Logging.m20927e(TAG, "Platform AEC state can't be modified while recording");
+        Logging.m21929e(TAG, "Platform AEC state can't be modified while recording");
         return DEBUG;
     }
 
     public boolean setNS(boolean z) {
-        Logging.m20926d(TAG, "setNS(" + z + ")");
+        Logging.m21928d(TAG, "setNS(" + z + ")");
         if (!isNoiseSuppressorSupported()) {
-            Logging.m20930w(TAG, "Platform NS is not supported");
+            Logging.m21932w(TAG, "Platform NS is not supported");
             this.shouldEnableNs = DEBUG;
             return DEBUG;
         }
-        if (this.f55106ns == null || z == this.shouldEnableNs) {
+        if (this.f56982ns == null || z == this.shouldEnableNs) {
             this.shouldEnableNs = z;
             return true;
         }
-        Logging.m20927e(TAG, "Platform NS state can't be modified while recording");
+        Logging.m21929e(TAG, "Platform NS state can't be modified while recording");
         return DEBUG;
     }
 
     public boolean toggleNS(boolean z) {
-        if (this.f55106ns == null) {
-            Logging.m20927e(TAG, "Attempting to enable or disable nonexistent NoiseSuppressor.");
+        if (this.f56982ns == null) {
+            Logging.m21929e(TAG, "Attempting to enable or disable nonexistent NoiseSuppressor.");
             return DEBUG;
         }
-        Logging.m20926d(TAG, "toggleNS(" + z + ")");
-        if (this.f55106ns.setEnabled(z) == 0) {
+        Logging.m21928d(TAG, "toggleNS(" + z + ")");
+        if (this.f56982ns.setEnabled(z) == 0) {
             return true;
         }
         return DEBUG;

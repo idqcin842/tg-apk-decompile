@@ -1,758 +1,936 @@
 .class public final Ldg8;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lwya;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;
+.field public a:Z
 
-.field public final b:Lorg/telegram/tgnet/TLRPC$TL_inputMediaPoll;
+.field public final b:Landroid/graphics/Paint;
 
-.field public final c:J
+.field public final c:I
 
-.field public final d:Ljava/lang/String;
+.field public d:J
 
-.field public final e:Ljava/util/ArrayList;
+.field public e:Z
+
+.field public final f:Landroid/graphics/RectF;
+
+.field public g:F
+
+.field public final h:Z
+
+.field public final i:Ls7e;
 
 
 # direct methods
-.method public constructor <init>(Lbf8;Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;JLjava/lang/String;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
-    .locals 6
+.method public constructor <init>(Ls7e;Z)V
+    .locals 3
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Landroid/graphics/drawable/Drawable;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    iput-wide p3, p0, Ldg8;->c:J
+    const/4 v0, 0x0
 
     .line 5
+    iput-boolean v0, p0, Ldg8;->a:Z
+
     .line 6
-    iput-object p5, p0, Ldg8;->d:Ljava/lang/String;
-
     .line 7
-    .line 8
-    iput-object p6, p0, Ldg8;->e:Ljava/util/ArrayList;
+    new-instance v1, Landroid/graphics/Paint;
 
+    .line 8
     .line 9
+    const/4 v2, 0x1
+
     .line 10
-    new-instance p3, Lorg/telegram/tgnet/TLRPC$TL_inputMediaPoll;
+    invoke-direct {v1, v2}, Landroid/graphics/Paint;-><init>(I)V
 
     .line 11
     .line 12
-    invoke-direct {p3}, Lorg/telegram/tgnet/TLRPC$TL_inputMediaPoll;-><init>()V
-
     .line 13
+    iput-object v1, p0, Ldg8;->b:Landroid/graphics/Paint;
+
     .line 14
     .line 15
-    new-instance p4, Lorg/telegram/tgnet/TLRPC$TL_poll;
+    sget v1, Lsue;->w0:I
 
     .line 16
     .line 17
-    invoke-direct {p4}, Lorg/telegram/tgnet/TLRPC$TL_poll;-><init>()V
+    iput v1, p0, Ldg8;->c:I
 
     .line 18
     .line 19
+    const-wide/16 v1, 0x0
+
     .line 20
-    iput-object p4, p3, Lorg/telegram/tgnet/TLRPC$TL_inputMediaPoll;->poll:Lorg/telegram/tgnet/TLRPC$Poll;
-
     .line 21
+    iput-wide v1, p0, Ldg8;->d:J
+
     .line 22
-    iget-object p5, p2, Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;->poll:Lorg/telegram/tgnet/TLRPC$Poll;
-
     .line 23
+    iput-boolean v0, p0, Ldg8;->e:Z
+
     .line 24
-    iget-wide v0, p5, Lorg/telegram/tgnet/TLRPC$Poll;->id:J
-
     .line 25
+    new-instance v0, Landroid/graphics/RectF;
+
     .line 26
-    iput-wide v0, p4, Lorg/telegram/tgnet/TLRPC$Poll;->id:J
-
     .line 27
-    .line 28
-    iget p6, p5, Lorg/telegram/tgnet/TLRPC$Poll;->flags:I
+    invoke-direct {v0}, Landroid/graphics/RectF;-><init>()V
 
+    .line 28
     .line 29
     .line 30
-    iput p6, p4, Lorg/telegram/tgnet/TLRPC$Poll;->flags:I
+    iput-object v0, p0, Ldg8;->f:Landroid/graphics/RectF;
 
     .line 31
     .line 32
-    iget-boolean p6, p5, Lorg/telegram/tgnet/TLRPC$Poll;->closed:Z
+    iput-boolean p2, p0, Ldg8;->h:Z
 
     .line 33
     .line 34
-    iput-boolean p6, p4, Lorg/telegram/tgnet/TLRPC$Poll;->closed:Z
+    iput-object p1, p0, Ldg8;->i:Ls7e;
 
     .line 35
     .line 36
-    iget-boolean p6, p5, Lorg/telegram/tgnet/TLRPC$Poll;->public_voters:Z
+    return-void
+.end method
 
+
+# virtual methods
+.method public final c(Z)V
+    .locals 0
+
+    .line 1
+    iput-boolean p1, p0, Ldg8;->a:Z
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public final d()V
+    .locals 2
+
+    .line 1
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-wide v0
+
+    .line 5
+    iput-wide v0, p0, Ldg8;->d:J
+
+    .line 6
+    .line 7
+    const/4 v0, 0x1
+
+    .line 8
+    iput-boolean v0, p0, Ldg8;->e:Z
+
+    .line 9
+    .line 10
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+.end method
+
+.method public final draw(Landroid/graphics/Canvas;)V
+    .locals 18
+
+    .line 1
+    move-object/from16 v0, p0
+
+    .line 2
+    .line 3
+    move-object/from16 v1, p1
+
+    .line 4
+    .line 5
+    const/high16 v2, 0x41200000    # 10.0f
+
+    .line 6
+    .line 7
+    invoke-static {v2}, Lgm;->M(F)I
+
+    .line 8
+    .line 9
+    .line 10
+    move-result v7
+
+    .line 11
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->getBounds()Landroid/graphics/Rect;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v2
+
+    .line 15
+    iget v2, v2, Landroid/graphics/Rect;->top:I
+
+    .line 16
+    .line 17
+    const/high16 v3, 0x41900000    # 18.0f
+
+    .line 18
+    .line 19
+    invoke-static {v3}, Lgm;->M(F)I
+
+    .line 20
+    .line 21
+    .line 22
+    move-result v3
+
+    .line 23
+    sub-int/2addr v3, v7
+
+    .line 24
+    const/4 v8, 0x2
+
+    .line 25
+    div-int/2addr v3, v8
+
+    .line 26
+    add-int/2addr v3, v2
+
+    .line 27
+    iget-boolean v2, v0, Ldg8;->a:Z
+
+    .line 28
+    .line 29
+    const/high16 v9, 0x3f800000    # 1.0f
+
+    .line 30
+    .line 31
+    if-eqz v2, :cond_0
+
+    .line 32
+    .line 33
+    :goto_0
+    move v10, v3
+
+    .line 34
+    goto :goto_1
+
+    .line 35
+    :cond_0
+    invoke-static {v9}, Lgm;->M(F)I
+
+    .line 36
     .line 37
     .line 38
-    iput-boolean p6, p4, Lorg/telegram/tgnet/TLRPC$Poll;->public_voters:Z
+    move-result v2
 
     .line 39
+    add-int/2addr v3, v2
+
     .line 40
-    iget-boolean p6, p5, Lorg/telegram/tgnet/TLRPC$Poll;->multiple_choice:Z
+    goto :goto_0
 
     .line 41
+    :goto_1
+    iget-boolean v11, v0, Ldg8;->h:Z
+
     .line 42
-    iput-boolean p6, p4, Lorg/telegram/tgnet/TLRPC$Poll;->multiple_choice:Z
-
     .line 43
+    if-eqz v11, :cond_1
+
     .line 44
-    iget-boolean p6, p5, Lorg/telegram/tgnet/TLRPC$Poll;->open_answers:Z
-
     .line 45
-    .line 46
-    iput-boolean p6, p4, Lorg/telegram/tgnet/TLRPC$Poll;->open_answers:Z
+    sget v2, Lw7e;->j9:I
 
+    .line 46
     .line 47
+    goto :goto_2
+
     .line 48
-    iget-boolean p6, p5, Lorg/telegram/tgnet/TLRPC$Poll;->revoting_disabled:Z
+    :cond_1
+    sget v2, Lw7e;->ja:I
 
     .line 49
     .line 50
-    iput-boolean p6, p4, Lorg/telegram/tgnet/TLRPC$Poll;->revoting_disabled:Z
+    :goto_2
+    iget-object v3, v0, Ldg8;->i:Ls7e;
 
     .line 51
     .line 52
-    iget-boolean p6, p5, Lorg/telegram/tgnet/TLRPC$Poll;->shuffle_answers:Z
+    invoke-static {v2, v3}, Lw7e;->u0(ILs7e;)I
 
     .line 53
     .line 54
-    iput-boolean p6, p4, Lorg/telegram/tgnet/TLRPC$Poll;->shuffle_answers:Z
-
     .line 55
+    move-result v2
+
     .line 56
-    iget-boolean p6, p5, Lorg/telegram/tgnet/TLRPC$Poll;->subscribers_only:Z
+    iget-object v6, v0, Ldg8;->b:Landroid/graphics/Paint;
 
     .line 57
     .line 58
-    iput-boolean p6, p4, Lorg/telegram/tgnet/TLRPC$Poll;->subscribers_only:Z
+    invoke-virtual {v6, v2}, Landroid/graphics/Paint;->setColor(I)V
 
     .line 59
     .line 60
-    iget-object p6, p5, Lorg/telegram/tgnet/TLRPC$Poll;->countries_iso2:Ljava/util/ArrayList;
-
     .line 61
+    int-to-float v2, v10
+
     .line 62
-    iput-object p6, p4, Lorg/telegram/tgnet/TLRPC$Poll;->countries_iso2:Ljava/util/ArrayList;
+    int-to-float v3, v7
 
     .line 63
-    .line 64
-    iget-boolean p6, p5, Lorg/telegram/tgnet/TLRPC$Poll;->hide_results_until_close:Z
+    add-int v4, v10, v7
 
+    .line 64
     .line 65
+    int-to-float v4, v4
+
     .line 66
-    iput-boolean p6, p4, Lorg/telegram/tgnet/TLRPC$Poll;->hide_results_until_close:Z
+    iget-object v5, v0, Ldg8;->f:Landroid/graphics/RectF;
 
     .line 67
     .line 68
-    iget-boolean p6, p5, Lorg/telegram/tgnet/TLRPC$Poll;->creator:Z
+    const/4 v12, 0x0
 
     .line 69
-    .line 70
-    iput-boolean p6, p4, Lorg/telegram/tgnet/TLRPC$Poll;->creator:Z
+    invoke-virtual {v5, v12, v2, v3, v4}, Landroid/graphics/RectF;->set(FFFF)V
 
+    .line 70
     .line 71
     .line 72
-    iget-boolean p5, p5, Lorg/telegram/tgnet/TLRPC$Poll;->quiz:Z
+    iget v2, v0, Ldg8;->g:F
 
     .line 73
     .line 74
-    iput-boolean p5, p4, Lorg/telegram/tgnet/TLRPC$Poll;->quiz:Z
+    const/high16 v3, 0x3f000000    # 0.5f
 
     .line 75
     .line 76
-    new-instance p5, Ljava/util/ArrayList;
+    cmpg-float v4, v2, v3
 
     .line 77
     .line 78
-    iget-object p6, p2, Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;->poll:Lorg/telegram/tgnet/TLRPC$Poll;
+    const/high16 v12, 0x420c0000    # 35.0f
 
     .line 79
     .line 80
-    iget-object p6, p6, Lorg/telegram/tgnet/TLRPC$Poll;->answers:Ljava/util/ArrayList;
+    if-gez v4, :cond_2
 
     .line 81
     .line 82
-    invoke-direct {p5, p6}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+    invoke-static {v2, v3, v9, v12}, Lkx8;->v(FFFF)F
 
     .line 83
     .line 84
     .line 85
-    iput-object p5, p4, Lorg/telegram/tgnet/TLRPC$Poll;->answers:Ljava/util/ArrayList;
+    move-result v2
 
     .line 86
+    :goto_3
+    float-to-int v2, v2
+
     .line 87
-    iget-object p4, p2, Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;->poll:Lorg/telegram/tgnet/TLRPC$Poll;
+    goto :goto_4
 
     .line 88
+    :cond_2
+    sub-float/2addr v2, v3
+
     .line 89
-    iget-object p4, p4, Lorg/telegram/tgnet/TLRPC$Poll;->answers:Ljava/util/ArrayList;
+    mul-float/2addr v2, v12
 
     .line 90
+    div-float/2addr v2, v3
+
     .line 91
-    invoke-virtual {p4}, Ljava/util/ArrayList;->size()I
+    goto :goto_3
 
     .line 92
+    :goto_4
+    const/4 v12, 0x0
+
     .line 93
+    move v4, v12
+
     .line 94
-    move-result p5
+    :goto_5
+    const/4 v13, 0x3
 
     .line 95
-    const/4 p6, 0x0
+    const/16 v14, 0xff
 
     .line 96
-    move v0, p6
-
     .line 97
-    :goto_0
-    if-ge v0, p5, :cond_0
+    if-ge v4, v13, :cond_6
 
     .line 98
     .line 99
-    invoke-virtual {p4, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    const/high16 v13, 0x40a00000    # 5.0f
 
     .line 100
     .line 101
+    invoke-static {v13}, Lgm;->M(F)I
+
     .line 102
-    move-result-object v1
-
     .line 103
-    add-int/lit8 v0, v0, 0x1
-
     .line 104
+    move-result v15
+
     .line 105
-    check-cast v1, Lorg/telegram/tgnet/TLRPC$PollAnswer;
+    mul-int/2addr v15, v4
 
     .line 106
-    .line 107
-    new-instance v2, Lorg/telegram/tgnet/TLRPC$TL_inputPollAnswer;
+    const v16, 0x41133333    # 9.2f
 
+    .line 107
     .line 108
     .line 109
-    invoke-direct {v2}, Lorg/telegram/tgnet/TLRPC$TL_inputPollAnswer;-><init>()V
+    invoke-static/range {v16 .. v16}, Lgm;->M(F)I
 
     .line 110
     .line 111
     .line 112
-    iget-object v1, v1, Lorg/telegram/tgnet/TLRPC$PollAnswer;->text:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
+    move-result v16
 
     .line 113
-    .line 114
-    iput-object v1, v2, Lorg/telegram/tgnet/TLRPC$PollAnswer;->text:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
+    add-int v15, v16, v15
 
+    .line 114
     .line 115
+    int-to-float v15, v15
+
     .line 116
-    goto :goto_0
+    invoke-static {v13}, Lgm;->M(F)I
 
     .line 117
-    :cond_0
-    iget-object p4, p3, Lorg/telegram/tgnet/TLRPC$TL_inputMediaPoll;->poll:Lorg/telegram/tgnet/TLRPC$Poll;
-
     .line 118
     .line 119
-    iget-object p5, p2, Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;->poll:Lorg/telegram/tgnet/TLRPC$Poll;
+    move-result v13
 
     .line 120
+    int-to-float v13, v13
+
     .line 121
-    iget-object v0, p5, Lorg/telegram/tgnet/TLRPC$Poll;->question:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
+    move/from16 v16, v3
 
     .line 122
     .line 123
-    iput-object v0, p4, Lorg/telegram/tgnet/TLRPC$Poll;->question:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
+    iget v3, v0, Ldg8;->g:F
 
     .line 124
     .line 125
-    iget v0, p5, Lorg/telegram/tgnet/TLRPC$Poll;->close_period:I
+    mul-float/2addr v13, v3
 
     .line 126
+    sub-float/2addr v15, v13
+
     .line 127
-    iput v0, p4, Lorg/telegram/tgnet/TLRPC$Poll;->close_period:I
+    const/high16 v13, 0x437f0000    # 255.0f
 
     .line 128
     .line 129
-    iget v0, p5, Lorg/telegram/tgnet/TLRPC$Poll;->close_date:I
+    if-ne v4, v8, :cond_3
 
     .line 130
     .line 131
-    iput v0, p4, Lorg/telegram/tgnet/TLRPC$Poll;->close_date:I
+    mul-float/2addr v3, v13
 
     .line 132
-    .line 133
-    iget-wide v0, p5, Lorg/telegram/tgnet/TLRPC$Poll;->hash:J
+    div-float v3, v3, v16
 
+    .line 133
     .line 134
+    float-to-int v3, v3
+
     .line 135
-    iput-wide v0, p4, Lorg/telegram/tgnet/TLRPC$Poll;->hash:J
+    invoke-static {v14, v3}, Ljava/lang/Math;->min(II)I
 
     .line 136
     .line 137
-    iget-object p4, p2, Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;->results:Lorg/telegram/tgnet/TLRPC$PollResults;
-
     .line 138
+    move-result v3
+
     .line 139
-    if-eqz p4, :cond_1
+    invoke-virtual {v6, v3}, Landroid/graphics/Paint;->setAlpha(I)V
 
     .line 140
     .line 141
-    iget-object p4, p4, Lorg/telegram/tgnet/TLRPC$PollResults;->solution:Ljava/lang/String;
-
     .line 142
+    goto :goto_6
+
     .line 143
-    invoke-static {p4}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+    :cond_3
+    if-nez v4, :cond_5
 
     .line 144
     .line 145
-    .line 146
-    move-result p4
+    cmpl-float v17, v3, v16
 
+    .line 146
     .line 147
-    if-nez p4, :cond_1
+    if-lez v17, :cond_4
 
     .line 148
     .line 149
-    iget-object p4, p2, Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;->results:Lorg/telegram/tgnet/TLRPC$PollResults;
+    sub-float v3, v3, v16
 
     .line 150
     .line 151
-    iget-object p5, p4, Lorg/telegram/tgnet/TLRPC$PollResults;->solution:Ljava/lang/String;
+    div-float v3, v3, v16
 
     .line 152
     .line 153
-    iput-object p5, p3, Lorg/telegram/tgnet/TLRPC$TL_inputMediaPoll;->solution:Ljava/lang/String;
+    sub-float v3, v9, v3
 
     .line 154
     .line 155
-    iget-object p4, p4, Lorg/telegram/tgnet/TLRPC$PollResults;->solution_entities:Ljava/util/ArrayList;
+    mul-float/2addr v3, v13
 
     .line 156
+    float-to-int v3, v3
+
     .line 157
-    iput-object p4, p3, Lorg/telegram/tgnet/TLRPC$TL_inputMediaPoll;->solution_entities:Ljava/util/ArrayList;
+    invoke-virtual {v6, v3}, Landroid/graphics/Paint;->setAlpha(I)V
 
     .line 158
     .line 159
-    iget p4, p3, Lorg/telegram/tgnet/TLRPC$InputMedia;->flags:I
-
     .line 160
+    goto :goto_6
+
     .line 161
-    or-int/lit8 p4, p4, 0x2
+    :cond_4
+    invoke-virtual {v6, v14}, Landroid/graphics/Paint;->setAlpha(I)V
 
     .line 162
     .line 163
-    iput p4, p3, Lorg/telegram/tgnet/TLRPC$InputMedia;->flags:I
-
     .line 164
+    goto :goto_6
+
     .line 165
-    :cond_1
-    const/4 p4, 0x1
+    :cond_5
+    invoke-virtual {v6, v14}, Landroid/graphics/Paint;->setAlpha(I)V
 
     .line 166
-    if-eqz p7, :cond_2
-
     .line 167
     .line 168
-    invoke-virtual {p7}, Ljava/util/ArrayList;->isEmpty()Z
+    :goto_6
+    div-int/lit8 v3, v7, 0x2
 
     .line 169
     .line 170
+    add-int/2addr v3, v10
+
     .line 171
-    move-result p5
+    int-to-float v3, v3
 
     .line 172
-    if-nez p5, :cond_2
+    const v13, 0x3f99999a    # 1.2f
 
     .line 173
     .line 174
-    new-instance p5, Ljava/util/ArrayList;
-
     .line 175
-    .line 176
-    invoke-direct {p5, p7}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+    invoke-static {v13}, Lgm;->M(F)I
 
+    .line 176
     .line 177
     .line 178
+    move-result v13
+
     .line 179
-    iput-object p5, p3, Lorg/telegram/tgnet/TLRPC$TL_inputMediaPoll;->correct_answers:Ljava/util/ArrayList;
+    int-to-float v13, v13
 
     .line 180
-    .line 181
-    iget p5, p3, Lorg/telegram/tgnet/TLRPC$InputMedia;->flags:I
+    invoke-virtual {v1, v15, v3, v13, v6}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
 
+    .line 181
     .line 182
     .line 183
-    or-int/2addr p5, p4
+    add-int/lit8 v4, v4, 0x1
 
     .line 184
-    iput p5, p3, Lorg/telegram/tgnet/TLRPC$InputMedia;->flags:I
-
     .line 185
-    .line 186
-    :cond_2
-    if-eqz p1, :cond_a
+    move/from16 v3, v16
 
+    .line 186
     .line 187
+    goto :goto_5
+
     .line 188
-    iget-object p1, p1, Lbf8;->a:Landroid/util/SparseArray;
+    :cond_6
+    invoke-virtual {v6, v14}, Landroid/graphics/Paint;->setAlpha(I)V
 
     .line 189
     .line 190
-    invoke-virtual {p1}, Landroid/util/SparseArray;->size()I
-
     .line 191
-    .line 192
-    .line 193
-    move-result p5
+    int-to-float v3, v2
 
+    .line 192
+    shl-int/lit8 v2, v2, 0x1
+
+    .line 193
     .line 194
-    move p7, p6
+    rsub-int v2, v2, 0x168
 
     .line 195
-    :goto_1
-    if-ge p7, p5, :cond_6
-
     .line 196
+    int-to-float v4, v2
+
     .line 197
-    invoke-virtual {p1, p7}, Landroid/util/SparseArray;->keyAt(I)I
+    move-object v2, v5
 
     .line 198
+    const/4 v5, 0x1
+
     .line 199
+    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawArc(Landroid/graphics/RectF;FFZLandroid/graphics/Paint;)V
+
     .line 200
-    move-result v0
-
     .line 201
-    invoke-virtual {p1, p7}, Landroid/util/SparseArray;->valueAt(I)Ljava/lang/Object;
-
     .line 202
+    if-eqz v11, :cond_7
+
     .line 203
     .line 204
-    move-result-object v1
+    sget v2, Lw7e;->X5:I
 
     .line 205
-    check-cast v1, Lse8;
-
     .line 206
+    goto :goto_7
+
     .line 207
-    instance-of v2, v1, Lxe8;
+    :cond_7
+    sget v2, Lw7e;->m8:I
 
     .line 208
     .line 209
-    if-eqz v2, :cond_3
+    :goto_7
+    const/4 v3, 0x0
 
     .line 210
-    .line 211
-    new-instance v2, Lorg/telegram/tgnet/TLRPC$TL_inputMediaWebPage;
+    invoke-static {v3, v2, v12}, Lw7e;->v0([ZIZ)I
 
+    .line 211
     .line 212
     .line 213
-    invoke-direct {v2}, Lorg/telegram/tgnet/TLRPC$TL_inputMediaWebPage;-><init>()V
+    move-result v2
 
     .line 214
+    invoke-virtual {v6, v2}, Landroid/graphics/Paint;->setColor(I)V
+
     .line 215
     .line 216
-    check-cast v1, Lxe8;
-
     .line 217
+    const/high16 v2, 0x40800000    # 4.0f
+
     .line 218
-    iget-object v1, v1, Lxe8;->b:Ljava/lang/String;
-
     .line 219
-    .line 220
-    iput-object v1, v2, Lorg/telegram/tgnet/TLRPC$TL_inputMediaWebPage;->url:Ljava/lang/String;
+    invoke-static {v2}, Lgm;->M(F)I
 
+    .line 220
     .line 221
     .line 222
-    iput-boolean p4, v2, Lorg/telegram/tgnet/TLRPC$TL_inputMediaWebPage;->optional:Z
+    move-result v2
 
     .line 223
+    int-to-float v2, v2
+
     .line 224
-    invoke-static {p3, v0, v2}, Lbf8;->k(Lorg/telegram/tgnet/TLRPC$TL_inputMediaPoll;ILorg/telegram/tgnet/TLRPC$InputMedia;)V
+    div-int/2addr v7, v8
 
     .line 225
-    .line 226
-    .line 227
-    goto :goto_2
+    add-int/2addr v7, v10
 
+    .line 226
+    const/high16 v3, 0x40000000    # 2.0f
+
+    .line 227
     .line 228
-    :cond_3
-    instance-of v2, v1, Lze8;
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 229
     .line 230
-    if-eqz v2, :cond_4
-
     .line 231
+    move-result v3
+
     .line 232
-    check-cast v1, Lze8;
+    sub-int/2addr v7, v3
 
     .line 233
+    int-to-float v3, v7
+
     .line 234
-    iget-object v1, v1, Lze8;->b:Lorg/telegram/tgnet/TLRPC$MessageMedia;
+    invoke-static {v9}, Lgm;->M(F)I
 
     .line 235
     .line 236
-    invoke-static {v1}, Lepb;->h(Lorg/telegram/tgnet/TLRPC$MessageMedia;)Lorg/telegram/tgnet/TLRPC$InputMedia;
-
     .line 237
+    move-result v4
+
     .line 238
+    int-to-float v4, v4
+
     .line 239
-    move-result-object v1
+    invoke-virtual {v1, v2, v3, v4, v6}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
 
     .line 240
-    invoke-static {p3, v0, v1}, Lbf8;->k(Lorg/telegram/tgnet/TLRPC$TL_inputMediaPoll;ILorg/telegram/tgnet/TLRPC$InputMedia;)V
-
     .line 241
     .line 242
+    invoke-virtual {v0}, Ldg8;->f()V
+
     .line 243
-    goto :goto_2
-
     .line 244
-    :cond_4
-    instance-of v2, v1, Lcf8;
-
     .line 245
-    .line 246
-    if-eqz v2, :cond_5
+    return-void
+.end method
 
-    .line 247
-    .line 248
-    check-cast v1, Lcf8;
+.method public final e()V
+    .locals 1
 
-    .line 249
-    .line 250
-    new-instance v2, Lorg/telegram/tgnet/TLRPC$TL_inputMediaDocument;
+    .line 1
+    const/4 v0, 0x0
 
-    .line 251
-    .line 252
-    invoke-direct {v2}, Lorg/telegram/tgnet/TLRPC$TL_inputMediaDocument;-><init>()V
+    .line 2
+    iput v0, p0, Ldg8;->g:F
 
-    .line 253
-    .line 254
-    .line 255
-    new-instance v3, Lorg/telegram/tgnet/TLRPC$TL_inputDocument;
+    .line 3
+    .line 4
+    const/4 v0, 0x0
 
-    .line 256
-    .line 257
-    invoke-direct {v3}, Lorg/telegram/tgnet/TLRPC$TL_inputDocument;-><init>()V
+    .line 5
+    iput-boolean v0, p0, Ldg8;->e:Z
 
-    .line 258
-    .line 259
-    .line 260
-    iget-object v1, v1, Lcf8;->b:Lorg/telegram/tgnet/TLRPC$Document;
+    .line 6
+    .line 7
+    return-void
+.end method
 
-    .line 261
-    .line 262
-    iget-wide v4, v1, Lorg/telegram/tgnet/TLRPC$Document;->id:J
+.method public final f()V
+    .locals 5
 
-    .line 263
-    .line 264
-    iput-wide v4, v3, Lorg/telegram/tgnet/TLRPC$InputDocument;->id:J
+    .line 1
+    iget-boolean v0, p0, Ldg8;->e:Z
 
-    .line 265
-    .line 266
-    iget-wide v4, v1, Lorg/telegram/tgnet/TLRPC$Document;->access_hash:J
+    .line 2
+    .line 3
+    if-eqz v0, :cond_4
 
-    .line 267
-    .line 268
-    iput-wide v4, v3, Lorg/telegram/tgnet/TLRPC$InputDocument;->access_hash:J
+    .line 4
+    .line 5
+    iget v0, p0, Ldg8;->c:I
 
-    .line 269
-    .line 270
-    iget-object v1, v1, Lorg/telegram/tgnet/TLRPC$Document;->file_reference:[B
+    .line 6
+    .line 7
+    invoke-static {v0}, Lxm7;->f(I)Lxm7;
 
-    .line 271
-    .line 272
-    iput-object v1, v3, Lorg/telegram/tgnet/TLRPC$InputDocument;->file_reference:[B
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v0
 
-    .line 273
-    .line 274
-    iput-object v3, v2, Lorg/telegram/tgnet/TLRPC$TL_inputMediaDocument;->id:Lorg/telegram/tgnet/TLRPC$InputDocument;
+    .line 11
+    invoke-virtual {v0}, Lxm7;->g()Z
 
-    .line 275
-    .line 276
-    invoke-static {p3, v0, v2}, Lbf8;->k(Lorg/telegram/tgnet/TLRPC$TL_inputMediaPoll;ILorg/telegram/tgnet/TLRPC$InputMedia;)V
+    .line 12
+    .line 13
+    .line 14
+    move-result v0
 
-    .line 277
-    .line 278
-    .line 279
-    :cond_5
-    :goto_2
-    add-int/lit8 p7, p7, 0x1
+    .line 15
+    if-nez v0, :cond_3
 
-    .line 280
-    .line 281
-    goto :goto_1
+    .line 16
+    .line 17
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
-    .line 282
-    :cond_6
-    invoke-virtual {p1}, Landroid/util/SparseArray;->size()I
+    .line 18
+    .line 19
+    .line 20
+    move-result-wide v0
 
-    .line 283
-    .line 284
-    .line 285
-    move-result p4
+    .line 21
+    iget-wide v2, p0, Ldg8;->d:J
 
-    .line 286
-    :goto_3
-    if-ge p6, p4, :cond_a
+    .line 22
+    .line 23
+    sub-long v2, v0, v2
 
-    .line 287
-    .line 288
-    invoke-virtual {p1, p6}, Landroid/util/SparseArray;->keyAt(I)I
+    .line 24
+    .line 25
+    iput-wide v0, p0, Ldg8;->d:J
 
-    .line 289
-    .line 290
-    .line 291
-    move-result p5
+    .line 26
+    .line 27
+    const-wide/16 v0, 0x32
 
-    .line 292
-    invoke-virtual {p1, p6}, Landroid/util/SparseArray;->valueAt(I)Ljava/lang/Object;
+    .line 28
+    .line 29
+    cmp-long v4, v2, v0
 
-    .line 293
-    .line 294
-    .line 295
-    move-result-object p7
+    .line 30
+    .line 31
+    if-lez v4, :cond_0
 
-    .line 296
-    check-cast p7, Lse8;
+    .line 32
+    .line 33
+    move-wide v2, v0
 
-    .line 297
-    .line 298
-    instance-of v0, p7, Lxe8;
+    .line 34
+    :cond_0
+    iget v0, p0, Ldg8;->g:F
 
-    .line 299
-    .line 300
-    if-eqz v0, :cond_7
+    .line 35
+    .line 36
+    const/high16 v1, 0x3f800000    # 1.0f
 
-    .line 301
-    .line 302
-    new-instance v0, Lorg/telegram/tgnet/TLRPC$TL_messageMediaWebPage;
+    .line 37
+    .line 38
+    cmpl-float v4, v0, v1
 
-    .line 303
-    .line 304
-    invoke-direct {v0}, Lorg/telegram/tgnet/TLRPC$TL_messageMediaWebPage;-><init>()V
+    .line 39
+    .line 40
+    if-ltz v4, :cond_1
 
-    .line 305
-    .line 306
-    .line 307
-    new-instance v1, Lorg/telegram/tgnet/TLRPC$TL_webPage;
+    .line 41
+    .line 42
+    const/4 v0, 0x0
 
-    .line 308
-    .line 309
-    invoke-direct {v1}, Lorg/telegram/tgnet/TLRPC$TL_webPage;-><init>()V
+    .line 43
+    iput v0, p0, Ldg8;->g:F
 
-    .line 310
-    .line 311
-    .line 312
-    iput-object v1, v0, Lorg/telegram/tgnet/TLRPC$MessageMedia;->webpage:Lorg/telegram/tgnet/TLRPC$WebPage;
+    .line 44
+    .line 45
+    :cond_1
+    long-to-float v2, v2
 
-    .line 313
-    .line 314
-    check-cast p7, Lxe8;
+    .line 46
+    const/high16 v3, 0x43960000    # 300.0f
 
-    .line 315
-    .line 316
-    iget-object p7, p7, Lxe8;->b:Ljava/lang/String;
+    .line 47
+    .line 48
+    div-float/2addr v2, v3
 
-    .line 317
-    .line 318
-    iput-object p7, v1, Lorg/telegram/tgnet/TLRPC$WebPage;->display_url:Ljava/lang/String;
+    .line 49
+    add-float/2addr v2, v0
 
-    .line 319
-    .line 320
-    iput-object p7, v1, Lorg/telegram/tgnet/TLRPC$WebPage;->url:Ljava/lang/String;
+    .line 50
+    iput v2, p0, Ldg8;->g:F
 
-    .line 321
-    .line 322
-    invoke-static {p2, p5, v0}, Lbf8;->l(Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;ILorg/telegram/tgnet/TLRPC$MessageMedia;)V
+    .line 51
+    .line 52
+    cmpl-float v0, v2, v1
 
-    .line 323
-    .line 324
-    .line 325
-    goto :goto_4
+    .line 53
+    .line 54
+    if-lez v0, :cond_2
 
-    .line 326
-    :cond_7
-    instance-of v0, p7, Lze8;
+    .line 55
+    .line 56
+    iput v1, p0, Ldg8;->g:F
 
-    .line 327
-    .line 328
-    if-eqz v0, :cond_8
+    .line 57
+    .line 58
+    :cond_2
+    invoke-virtual {p0}, Lwya;->a()V
 
-    .line 329
-    .line 330
-    check-cast p7, Lze8;
+    .line 59
+    .line 60
+    .line 61
+    return-void
 
-    .line 331
-    .line 332
-    iget-object p7, p7, Lze8;->b:Lorg/telegram/tgnet/TLRPC$MessageMedia;
+    .line 62
+    :cond_3
+    new-instance v0, Ldb8;
 
-    .line 333
-    .line 334
-    invoke-static {p2, p5, p7}, Lbf8;->l(Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;ILorg/telegram/tgnet/TLRPC$MessageMedia;)V
+    .line 63
+    .line 64
+    const/16 v1, 0x10
 
-    .line 335
-    .line 336
-    .line 337
-    goto :goto_4
+    .line 65
+    .line 66
+    invoke-direct {v0, p0, v1}, Ldb8;-><init>(Ljava/lang/Object;B)V
 
-    .line 338
-    :cond_8
-    instance-of v0, p7, Lcf8;
+    .line 67
+    .line 68
+    .line 69
+    const-wide/16 v1, 0x64
 
-    .line 339
-    .line 340
-    if-eqz v0, :cond_9
+    .line 70
+    .line 71
+    invoke-static {v0, v1, v2}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
-    .line 341
-    .line 342
-    check-cast p7, Lcf8;
+    .line 72
+    .line 73
+    .line 74
+    :cond_4
+    return-void
+.end method
 
-    .line 343
-    .line 344
-    new-instance v0, Lorg/telegram/tgnet/TLRPC$TL_messageMediaDocument;
+.method public final getIntrinsicHeight()I
+    .locals 0
 
-    .line 345
-    .line 346
-    invoke-direct {v0}, Lorg/telegram/tgnet/TLRPC$TL_messageMediaDocument;-><init>()V
+    .line 1
+    const/high16 p0, 0x41900000    # 18.0f
 
-    .line 347
-    .line 348
-    .line 349
-    iget-object p7, p7, Lcf8;->b:Lorg/telegram/tgnet/TLRPC$Document;
+    .line 2
+    .line 3
+    invoke-static {p0}, Lgm;->M(F)I
 
-    .line 350
-    .line 351
-    iput-object p7, v0, Lorg/telegram/tgnet/TLRPC$MessageMedia;->document:Lorg/telegram/tgnet/TLRPC$Document;
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
 
-    .line 352
-    .line 353
-    invoke-static {p2, p5, v0}, Lbf8;->l(Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;ILorg/telegram/tgnet/TLRPC$MessageMedia;)V
+    .line 7
+    return p0
+.end method
 
-    .line 354
-    .line 355
-    .line 356
-    :cond_9
-    :goto_4
-    add-int/lit8 p6, p6, 0x1
+.method public final getIntrinsicWidth()I
+    .locals 0
 
-    .line 357
-    .line 358
-    goto :goto_3
+    .line 1
+    const/high16 p0, 0x41a00000    # 20.0f
 
-    .line 359
-    :cond_a
-    iput-object p2, p0, Ldg8;->a:Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;
+    .line 2
+    .line 3
+    invoke-static {p0}, Lgm;->M(F)I
 
-    .line 360
-    .line 361
-    iput-object p3, p0, Ldg8;->b:Lorg/telegram/tgnet/TLRPC$TL_inputMediaPoll;
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
 
-    .line 362
-    .line 363
+    .line 7
+    return p0
+.end method
+
+.method public final getOpacity()I
+    .locals 0
+
+    .line 1
+    const/4 p0, -0x2
+
+    .line 2
+    return p0
+.end method
+
+.method public final setAlpha(I)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final setColorFilter(Landroid/graphics/ColorFilter;)V
+    .locals 0
+
+    .line 1
     return-void
 .end method

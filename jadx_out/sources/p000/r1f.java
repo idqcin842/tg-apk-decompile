@@ -1,26 +1,14 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class r1f {
+public final class r1f extends Exception {
+
     /* renamed from: a */
-    public static byte[] m23203a(byte[]... bArr) {
-        int i = 0;
-        int i2 = 0;
-        while (true) {
-            if (i >= bArr.length) {
-                break;
-            }
-            i2 += bArr[i].length;
-            i++;
-        }
-        byte[] bArr2 = new byte[i2];
-        int i3 = 0;
-        for (byte[] bArr3 : bArr) {
-            int length = bArr3.length;
-            System.arraycopy(bArr3, 0, bArr2, i3, length);
-            i3 += length;
-        }
-        return bArr2;
+    public final nl4 f64526a;
+
+    public r1f(Throwable th, nl4 nl4Var) {
+        super(th);
+        this.f64526a = nl4Var;
     }
 }

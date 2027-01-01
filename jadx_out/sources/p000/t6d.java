@@ -1,39 +1,27 @@
 package p000;
 
-import android.os.IBinder;
-import android.os.IInterface;
-import android.os.Parcel;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class t6d implements IInterface {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class t6d extends TLObject {
+    public mmb response;
 
-    /* renamed from: a */
-    public final IBinder f69555a;
-
-    public t6d(IBinder iBinder) {
-        this.f69555a = iBinder;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "toncenter.apiResponse";
     }
 
-    /* renamed from: a */
-    public final void m25570a(ynd yndVar, hr4 hr4Var) {
-        Parcel obtain = Parcel.obtain();
-        Parcel obtain2 = Parcel.obtain();
-        try {
-            obtain.writeInterfaceToken("com.google.android.gms.common.internal.IGmsServiceBroker");
-            obtain.writeStrongBinder(yndVar);
-            obtain.writeInt(1);
-            l0f.m14562a(hr4Var, obtain, 0);
-            this.f69555a.transact(46, obtain, obtain2, 0);
-            obtain2.readException();
-        } finally {
-            obtain2.recycle();
-            obtain.recycle();
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.response = mmb.m16922a(inputSerializedData, inputSerializedData.readInt32(z), z);
     }
 
-    @Override // android.os.IInterface
-    public final IBinder asBinder() {
-        return this.f69555a;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1399980519);
+        this.response.serializeToStream(outputSerializedData);
     }
 }

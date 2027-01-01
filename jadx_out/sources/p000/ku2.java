@@ -2,9 +2,9 @@ package p000;
 
 import sun.misc.Unsafe;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class ku2 extends cd0 {
+public abstract class ku2 extends xd0 {
     private final wu2 _context;
     private transient ju2 intercepted;
 
@@ -24,32 +24,32 @@ public abstract class ku2 extends cd0 {
         if (ju2Var != null) {
             return ju2Var;
         }
-        zu2 zu2Var = (zu2) getContext().get(ah2.f1861b);
-        ju2 mk3Var = zu2Var != null ? new mk3(zu2Var, this) : this;
-        this.intercepted = mk3Var;
-        return mk3Var;
+        zu2 zu2Var = (zu2) getContext().get(me5.f43679b);
+        ju2 bm3Var = zu2Var != null ? new bm3(zu2Var, this) : this;
+        this.intercepted = bm3Var;
+        return bm3Var;
     }
 
-    @Override // p000.cd0
+    @Override // p000.xd0
     public void releaseIntercepted() {
         Unsafe unsafe;
         long j;
         ju2 ju2Var = this.intercepted;
         if (ju2Var != null && ju2Var != this) {
-            uu2 uu2Var = getContext().get(ah2.f1861b);
+            uu2 uu2Var = getContext().get(me5.f43679b);
             uu2Var.getClass();
-            mk3 mk3Var = (mk3) ju2Var;
+            bm3 bm3Var = (bm3) ju2Var;
             do {
-                unsafe = AbstractC1556sx.f67886a;
-                j = mk3.f42577n;
-            } while (unsafe.getObjectVolatile(mk3Var, j) == bad.f5179b);
-            Object objectVolatile = unsafe.getObjectVolatile(mk3Var, j);
-            u71 u71Var = objectVolatile instanceof u71 ? (u71) objectVolatile : null;
-            if (u71Var != null) {
-                u71Var.m26400n();
+                unsafe = AbstractC0962jy.f35513a;
+                j = bm3.f5613n;
+            } while (unsafe.getObjectVolatile(bm3Var, j) == izf.f31807b);
+            Object objectVolatile = unsafe.getObjectVolatile(bm3Var, j);
+            h81 h81Var = objectVolatile instanceof h81 ? (h81) objectVolatile : null;
+            if (h81Var != null) {
+                h81Var.m10208n();
             }
         }
-        this.intercepted = fn2.f19184b;
+        this.intercepted = jn2.f34762b;
     }
 
     public ku2(ju2 ju2Var, wu2 wu2Var) {

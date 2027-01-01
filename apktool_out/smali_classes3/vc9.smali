@@ -1,6 +1,6 @@
 .class public final Lvc9;
-.super Lf4c;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lsre;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -16,12 +16,12 @@
 
     .line 2
     .line 3
-    invoke-direct {v0}, Lf4c;-><init>()V
+    invoke-direct {v0}, Lsre;-><init>()V
 
     .line 4
     .line 5
     .line 6
-    invoke-static {v0}, Lf4c;->h(Lf4c;)V
+    invoke-static {v0}, Lsre;->h(Lsre;)V
 
     .line 7
     .line 8
@@ -31,7 +31,7 @@
 
 
 # virtual methods
-.method public final b(Landroid/view/View;Lg4c;ZLp5c;Lu5c;)V
+.method public final b(Landroid/view/View;Ltre;ZLdte;Lite;)V
     .locals 0
 
     .line 1
@@ -39,47 +39,31 @@
 
     .line 2
     .line 3
-    iget-object p0, p2, Lg4c;->H:Ljava/lang/Object;
+    iget-object p0, p2, Ltre;->H:Ljava/lang/Object;
 
     .line 4
     .line 5
-    check-cast p0, Lsh0;
+    check-cast p0, Lsi0;
 
     .line 6
     .line 7
-    iget-object p2, p2, Lg4c;->I:Ljava/lang/Object;
+    iget-object p2, p2, Ltre;->I:Ljava/lang/Object;
 
     .line 8
     .line 9
-    check-cast p2, Loe9;
+    check-cast p2, Ldg9;
 
     .line 10
     .line 11
-    iput-object p0, p1, Lbc9;->a:Lsh0;
+    invoke-virtual {p1, p0, p2}, Lwc9;->i(Lsi0;Ldg9;)V
 
     .line 12
     .line 13
-    iput-object p2, p1, Lwc9;->w:Loe9;
-
     .line 14
-    .line 15
-    sget-boolean p2, Ls76;->a0:Z
-
-    .line 16
-    .line 17
-    iput-boolean p2, p1, Lwc9;->x:Z
-
-    .line 18
-    .line 19
-    invoke-virtual {p1, p0}, Lbc9;->c(Lsh0;)V
-
-    .line 20
-    .line 21
-    .line 22
     return-void
 .end method
 
-.method public final d(Landroid/content/Context;Lh49;ILckb;)Landroid/view/View;
+.method public final d(Landroid/content/Context;Lo59;ILs7e;)Landroid/view/View;
     .locals 0
 
     .line 1
@@ -87,11 +71,37 @@
 
     .line 2
     .line 3
-    invoke-direct {p0, p1, p4}, Lwc9;-><init>(Landroid/content/Context;Lckb;)V
+    invoke-direct {p0, p3, p4, p1}, Lwc9;-><init>(ILs7e;Landroid/content/Context;)V
 
     .line 4
     .line 5
     .line 6
+    new-instance p1, Lqe9;
+
+    .line 7
+    .line 8
+    sget p2, Lw7e;->X5:I
+
+    .line 9
+    .line 10
+    invoke-static {p2, p4}, Lw7e;->u0(ILs7e;)I
+
+    .line 11
+    .line 12
+    .line 13
+    move-result p2
+
+    .line 14
+    invoke-direct {p1, p2}, Lqe9;-><init>(I)V
+
+    .line 15
+    .line 16
+    .line 17
+    invoke-virtual {p0, p1}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
+
+    .line 18
+    .line 19
+    .line 20
     return-object p0
 .end method
 

@@ -1,12 +1,12 @@
 package androidx.car.app.model;
 
-import p000.AbstractC1442pw;
-import p000.s91;
-import p000.ug9;
-import p000.wdb;
+import p000.AbstractC0409hx;
+import p000.fa1;
+import p000.kx8;
+import p000.t1e;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class CarIconSpan extends CarSpan {
     public static final int ALIGN_BASELINE = 1;
@@ -25,12 +25,12 @@ public final class CarIconSpan extends CarSpan {
     }
 
     public static CarIconSpan create(CarIcon carIcon, int i) {
-        s91.f65787b.m24316b(carIcon);
+        fa1.f17886b.m6853b(carIcon);
         if (i == 1 || i == 0 || i == 2) {
             Objects.requireNonNull(carIcon);
             return new CarIconSpan(carIcon, i);
         }
-        wdb.m29485b(ug9.m26550j(i, "Invalid alignment value: "));
+        t1e.m27432h(kx8.m14955m(i, "Invalid alignment value: "));
         return null;
     }
 
@@ -62,7 +62,7 @@ public final class CarIconSpan extends CarSpan {
         StringBuilder sb = new StringBuilder("[icon: ");
         sb.append(this.mIcon);
         sb.append(", alignment: ");
-        return AbstractC1442pw.m22210m(sb, alignmentToString(this.mAlignment), "]");
+        return AbstractC0409hx.m11231l(sb, alignmentToString(this.mAlignment), "]");
     }
 
     private CarIconSpan(CarIcon carIcon, int i) {

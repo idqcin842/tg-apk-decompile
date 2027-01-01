@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_messageMediaWebPage;
 .super Lorg/telegram/tgnet/TLRPC$MessageMedia;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -131,7 +131,7 @@
     move-result v0
 
     .line 47
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$WebPage;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$WebPage;
+    invoke-static {p1, v0, p2}, Lbrc;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lbrc;
 
     .line 48
     .line 49
@@ -139,7 +139,7 @@
     move-result-object p1
 
     .line 51
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$MessageMedia;->webpage:Lorg/telegram/tgnet/TLRPC$WebPage;
+    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$MessageMedia;->webpage:Lbrc;
 
     .line 52
     .line 53
@@ -247,7 +247,7 @@
     .line 48
     .line 49
     .line 50
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$MessageMedia;->webpage:Lorg/telegram/tgnet/TLRPC$WebPage;
+    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$MessageMedia;->webpage:Lbrc;
 
     .line 51
     .line 52

@@ -8,12 +8,12 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import p000.AbstractC1442pw;
-import p000.t53;
+import p000.AbstractC0409hx;
+import p000.y53;
 import ru.noties.jlatexmath.JLatexMathAndroid;
 import ru.noties.jlatexmath.awt.Font;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class DefaultTeXFont implements TeXFont {
     protected static final int BOT = 3;
@@ -22,7 +22,7 @@ public class DefaultTeXFont implements TeXFont {
     protected static final int HEIGHT = 1;
 
     /* renamed from: IT */
-    protected static final int f49766IT = 3;
+    protected static final int f51627IT = 3;
     protected static final int MID = 1;
     protected static final int NONE = -1;
     protected static final int NUMBERS = 0;
@@ -67,7 +67,7 @@ public class DefaultTeXFont implements TeXFont {
                 return;
             }
         }
-        t53.m25528f(DefaultTeXFontParser.RESOURCE_NAME, DefaultTeXFontParser.GEN_SET_EL, DefaultTeXFontParser.MUFONTID_ATTR, "contains an unknown font id!");
+        y53.m32613e(DefaultTeXFontParser.RESOURCE_NAME, DefaultTeXFontParser.GEN_SET_EL, DefaultTeXFontParser.MUFONTID_ATTR, "contains an unknown font id!");
     }
 
     public DefaultTeXFont(float f) {
@@ -111,7 +111,7 @@ public class DefaultTeXFont implements TeXFont {
     }
 
     private Metrics getMetrics(CharFont charFont, float f) {
-        float[] metrics = fontInfo[charFont.fontId].getMetrics(charFont.f49765c);
+        float[] metrics = fontInfo[charFont.fontId].getMetrics(charFont.f51626c);
         return new Metrics(metrics[0], metrics[1], metrics[2], metrics[3], f * TeXFormula.PIXELS_PER_POINT, f);
     }
 
@@ -209,29 +209,29 @@ public class DefaultTeXFont implements TeXFont {
         if (z && charFont.fontId == charFont.boldFontId) {
             i2 = fontInfo2.getBoldId();
             fontInfo2 = fontInfo[i2];
-            charFont = new CharFont(charFont.f49765c, i2, i);
+            charFont = new CharFont(charFont.f51626c, i2, i);
         }
         if (this.isRoman) {
             i2 = fontInfo2.getRomanId();
             fontInfo2 = fontInfo[i2];
-            charFont = new CharFont(charFont.f49765c, i2, i);
+            charFont = new CharFont(charFont.f51626c, i2, i);
         }
         if (this.isSs) {
             i2 = fontInfo2.getSsId();
             fontInfo2 = fontInfo[i2];
-            charFont = new CharFont(charFont.f49765c, i2, i);
+            charFont = new CharFont(charFont.f51626c, i2, i);
         }
         if (this.isTt) {
             i2 = fontInfo2.getTtId();
             fontInfo2 = fontInfo[i2];
-            charFont = new CharFont(charFont.f49765c, i2, i);
+            charFont = new CharFont(charFont.f51626c, i2, i);
         }
         if (this.isIt) {
             i2 = fontInfo2.getItId();
             fontInfo2 = fontInfo[i2];
-            charFont = new CharFont(charFont.f49765c, i2, i);
+            charFont = new CharFont(charFont.f51626c, i2, i);
         }
-        return new Char(charFont.f49765c, fontInfo2.getFont(), i2, getMetrics(charFont, this.factor * sizeFactor));
+        return new Char(charFont.f51626c, fontInfo2.getFont(), i2, getMetrics(charFont, this.factor * sizeFactor));
     }
 
     @Override // org.scilab.forge.jlatexmath.TeXFont
@@ -286,7 +286,7 @@ public class DefaultTeXFont implements TeXFont {
     public float getKern(CharFont charFont, CharFont charFont2, int i) {
         int i2 = charFont.fontId;
         if (i2 == charFont2.fontId) {
-            return fontInfo[i2].getKern(charFont.f49765c, charFont2.f49765c, getSizeFactor(i) * TeXFormula.PIXELS_PER_POINT);
+            return fontInfo[i2].getKern(charFont.f51626c, charFont2.f51626c, getSizeFactor(i) * TeXFormula.PIXELS_PER_POINT);
         }
         return 0.0f;
     }
@@ -295,7 +295,7 @@ public class DefaultTeXFont implements TeXFont {
     public CharFont getLigature(CharFont charFont, CharFont charFont2) {
         int i = charFont.fontId;
         if (i == charFont2.fontId) {
-            return fontInfo[i].getLigature(charFont.f49765c, charFont2.f49765c);
+            return fontInfo[i].getLigature(charFont.f51626c, charFont2.f51626c);
         }
         return null;
     }
@@ -308,7 +308,7 @@ public class DefaultTeXFont implements TeXFont {
     @Override // org.scilab.forge.jlatexmath.TeXFont
     public Char getNextLarger(Char r5, int i) {
         CharFont nextLarger = fontInfo[r5.getFontCode()].getNextLarger(r5.getChar());
-        return new Char(nextLarger.f49765c, fontInfo[nextLarger.fontId].getFont(), nextLarger.fontId, getMetrics(nextLarger, getSizeFactor(i)));
+        return new Char(nextLarger.f51626c, fontInfo[nextLarger.fontId].getFont(), nextLarger.fontId, getMetrics(nextLarger, getSizeFactor(i)));
     }
 
     @Override // org.scilab.forge.jlatexmath.TeXFont
@@ -495,11 +495,11 @@ public class DefaultTeXFont implements TeXFont {
     }
 
     public static void addAlphabet(Character.UnicodeBlock unicodeBlock, String str) {
-        String m22209l = AbstractC1442pw.m22209l("fonts/", str, "/language_", str, ".xml");
-        String m22209l2 = AbstractC1442pw.m22209l("fonts/", str, "/symbols_", str, ".xml");
-        String m22209l3 = AbstractC1442pw.m22209l("fonts/", str, "/mappings_", str, ".xml");
+        String m11230k = AbstractC0409hx.m11230k("fonts/", str, "/language_", str, ".xml");
+        String m11230k2 = AbstractC0409hx.m11230k("fonts/", str, "/symbols_", str, ".xml");
+        String m11230k3 = AbstractC0409hx.m11230k("fonts/", str, "/mappings_", str, ".xml");
         try {
-            addAlphabet(unicodeBlock, JLatexMathAndroid.getResourceAsStream(m22209l), m22209l, JLatexMathAndroid.getResourceAsStream(m22209l2), m22209l2, JLatexMathAndroid.getResourceAsStream(m22209l3), m22209l3);
+            addAlphabet(unicodeBlock, JLatexMathAndroid.getResourceAsStream(m11230k), m11230k, JLatexMathAndroid.getResourceAsStream(m11230k2), m11230k2, JLatexMathAndroid.getResourceAsStream(m11230k3), m11230k3);
         } catch (FontAlreadyLoadedException unused) {
         }
     }
@@ -544,7 +544,7 @@ public class DefaultTeXFont implements TeXFont {
         if (charFont == null) {
             return getDefaultChar(c, i);
         }
-        return getChar(new CharFont((char) (charFont.f49765c + i2), charFont.fontId), i);
+        return getChar(new CharFont((char) (charFont.f51626c + i2), charFont.fontId), i);
     }
 
     @Override // org.scilab.forge.jlatexmath.TeXFont

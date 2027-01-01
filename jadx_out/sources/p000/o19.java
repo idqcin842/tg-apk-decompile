@@ -1,102 +1,89 @@
 package p000;
 
-import android.content.Context;
-import android.view.View;
-import android.view.ViewGroup;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.tgnet.TLRPC;
+import android.media.Rating;
+import android.os.Parcel;
+import android.os.Parcelable;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class o19 extends g49 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class o19 implements Parcelable {
+    public static final Parcelable.Creator<o19> CREATOR = new dv6((byte) 12);
+
+    /* renamed from: a */
+    public final int f49047a;
+
+    /* renamed from: b */
+    public final float f49048b;
 
     /* renamed from: c */
-    public final /* synthetic */ Context f47501c;
+    public Rating f49049c;
+
+    public o19(int i, float f) {
+        this.f49047a = i;
+        this.f49048b = f;
+    }
+
+    /* renamed from: c */
+    public static o19 m18202c(float f) {
+        if (f >= 0.0f && f <= 100.0f) {
+            return new o19(6, f);
+        }
+        y0g.m32560d("Rating", "Invalid percentage-based rating value");
+        return null;
+    }
 
     /* renamed from: d */
-    public final /* synthetic */ s19 f47502d;
-
-    public o19(s19 s19Var, Context context) {
-        this.f47502d = s19Var;
-        this.f47501c = context;
-    }
-
-    @Override // p000.g49
-    /* renamed from: D */
-    public final boolean mo407D(j59 j59Var) {
-        int i = j59Var.f33193f;
-        return i == 3 || i == 2;
-    }
-
-    @Override // p000.m49
-    /* renamed from: b */
-    public final int mo408b() {
-        s19 s19Var = this.f47502d;
-        return s19Var.f65193f + (s19Var.f65192e < 0 ? s19Var.getMediaDataController().f27754h.size() : 0) + 1;
-    }
-
-    @Override // p000.m49
-    /* renamed from: d */
-    public final int mo409d(int i) {
-        if (i == 0) {
-            return 0;
-        }
-        s19 s19Var = this.f47502d;
-        if (i == s19Var.f65190c) {
-            return 2;
-        }
-        if (i == s19Var.f65192e) {
-            return 3;
-        }
-        return i == mo408b() - 1 ? 4 : 1;
-    }
-
-    @Override // p000.m49
-    /* renamed from: t */
-    public final void mo410t(j59 j59Var, int i) {
-        int i2;
-        int i3;
-        if (mo409d(i) != 1) {
-            return;
-        }
-        k80 k80Var = (k80) j59Var.f33188a;
-        s19 s19Var = this.f47502d;
-        TLRPC.TL_availableReaction tL_availableReaction = (TLRPC.TL_availableReaction) s19Var.getMediaDataController().f27754h.get(i - s19Var.f65191d);
-        String str = tL_availableReaction.reaction;
-        i2 = ((AbstractC1227e) s19Var).currentAccount;
-        boolean contains = str.contains(ho6.m10857d0(i2).m10925S());
-        i3 = ((AbstractC1227e) s19Var).currentAccount;
-        k80Var.m13794a(tL_availableReaction, contains, i3);
-    }
-
-    @Override // p000.m49
-    /* renamed from: x */
-    public final j59 mo411x(ViewGroup viewGroup, int i) {
-        jh5 jh5Var;
-        View view;
-        s19 s19Var = this.f47502d;
-        Context context = this.f47501c;
-        if (i == 0) {
-            jh5Var = ((AbstractC1227e) s19Var).parentLayout;
-            zmb zmbVar = new zmb(context, jh5Var, 2);
-            zmbVar.setImportantForAccessibility(4);
-            zmbVar.f90990x = s19Var;
-            view = zmbVar;
-        } else if (i == 2) {
-            qhb qhbVar = new qhb(context);
-            qhbVar.setText(s76.m24195M0(2131751310, null));
-            view = qhbVar;
-        } else if (i == 3) {
-            r19 r19Var = new r19(s19Var, context);
-            r19Var.m23199a(false);
-            view = r19Var;
-        } else if (i != 4) {
-            view = new k80(context, true, true);
+    public static o19 m18203d(float f, int i) {
+        float f2;
+        if (i == 3) {
+            f2 = 3.0f;
+        } else if (i == 4) {
+            f2 = 4.0f;
         } else {
-            View b42Var = new b42(context, (byte) 22);
-            b42Var.setTag(-33024);
-            view = b42Var;
+            if (i != 5) {
+                y0g.m32560d("Rating", "Invalid rating style (" + i + ") for a star rating");
+                return null;
+            }
+            f2 = 5.0f;
         }
-        return new r39(view);
+        if (f >= 0.0f && f <= f2) {
+            return new o19(i, f);
+        }
+        y0g.m32560d("Rating", "Trying to set out of range star-based rating");
+        return null;
+    }
+
+    /* renamed from: a */
+    public final float m18204a() {
+        int i = this.f49047a;
+        if ((i == 3 || i == 4 || i == 5) && m18205b()) {
+            return this.f49048b;
+        }
+        return -1.0f;
+    }
+
+    /* renamed from: b */
+    public final boolean m18205b() {
+        return this.f49048b >= 0.0f;
+    }
+
+    @Override // android.os.Parcelable
+    public final int describeContents() {
+        return this.f49047a;
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("Rating:style=");
+        sb.append(this.f49047a);
+        sb.append(" rating=");
+        float f = this.f49048b;
+        sb.append(f < 0.0f ? "unrated" : String.valueOf(f));
+        return sb.toString();
+    }
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        parcel.writeInt(this.f49047a);
+        parcel.writeFloat(this.f49048b);
     }
 }

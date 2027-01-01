@@ -1,80 +1,111 @@
 package p000;
 
-import android.content.SharedPreferences;
-import org.telegram.tgnet.TLRPC;
+import android.view.View;
+import java.util.HashMap;
+import java.util.HashSet;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class lp2 extends jp2 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public abstract class lp2 {
+
+    /* renamed from: a */
+    public int f41215a = 1;
+
+    /* renamed from: b */
+    public Object f41216b;
+
+    /* renamed from: c */
+    public Object f41217c;
+
+    /* renamed from: a */
+    public abstract int mo15810a(View view);
+
+    /* renamed from: b */
+    public abstract int mo15811b(View view);
+
+    /* renamed from: c */
+    public abstract int mo15812c(View view);
 
     /* renamed from: d */
-    public final float f39951d;
+    public abstract int mo15813d(View view);
 
     /* renamed from: e */
-    public final int f39952e;
+    public abstract int mo15814e();
 
     /* renamed from: f */
-    public volatile float f39953f;
+    public abstract int mo15815f();
 
-    public lp2(String str, int i, float f) {
-        super(str);
-        this.f39951d = f;
-        this.f39952e = i;
-        this.f39953f = f;
+    /* renamed from: g */
+    public abstract int mo15816g();
+
+    /* renamed from: h */
+    public abstract int mo15817h();
+
+    /* renamed from: i */
+    public abstract int mo15818i();
+
+    /* renamed from: j */
+    public abstract int mo15819j();
+
+    /* renamed from: k */
+    public abstract int mo15820k();
+
+    /* renamed from: l */
+    public abstract int mo15821l(View view);
+
+    /* renamed from: m */
+    public abstract int mo15822m(View view);
+
+    /* renamed from: n */
+    public final void m15823n() {
+        this.f41215a = 2;
     }
 
-    @Override // p000.jp2
-    /* renamed from: b */
-    public final boolean mo827b(SharedPreferences.Editor editor, TLRPC.JSONValue jSONValue) {
-        if (!(jSONValue instanceof TLRPC.TL_jsonNumber)) {
-            return false;
-        }
-        float f = (float) ((TLRPC.TL_jsonNumber) jSONValue).value;
-        if (Float.isNaN(f) || Float.isInfinite(f)) {
-            return false;
-        }
-        float max = Math.max(-3.4028235E38f, Math.min(Float.MAX_VALUE, f));
-        if (max == this.f39953f) {
-            return false;
-        }
-        this.f39953f = max;
-        editor.putFloat(m13471e(), max);
-        return true;
+    /* renamed from: o */
+    public final void m15824o(String str) {
+        this.f41216b = str;
     }
 
-    @Override // p000.jp2
-    /* renamed from: c */
-    public final boolean mo828c(SharedPreferences.Editor editor) {
-        if (this.f39952e != 2) {
-            return false;
-        }
-        float f = this.f39953f;
-        float f2 = this.f39951d;
-        if (f == f2) {
-            return false;
-        }
-        this.f39953f = f2;
-        editor.remove(m13471e());
-        return true;
-    }
+    /* renamed from: p */
+    public abstract void mo15825p(int i);
 
-    @Override // p000.jp2
-    /* renamed from: d */
-    public final void mo829d(SharedPreferences sharedPreferences) {
-        try {
-            this.f39953f = Math.max(-3.4028235E38f, Math.min(Float.MAX_VALUE, sharedPreferences.getFloat(m13471e(), this.f39951d)));
-        } catch (ClassCastException e) {
-            f84.m7252g(e);
-            this.f39953f = this.f39951d;
+    /* renamed from: q */
+    public final void m15826q(iv6 iv6Var, op2 op2Var) {
+        String str = (String) this.f41217c;
+        if (str != null && !str.isEmpty()) {
+            op2Var.f51451b = (String) this.f41217c;
+        }
+        HashMap hashMap = (HashMap) iv6Var.f31339b;
+        String str2 = op2Var.f51450a;
+        if (hashMap.containsKey(str2)) {
+            t1e.m27432h(AbstractC0409hx.m11229j("Config key registered twice: ", str2));
+        } else if (((HashSet) iv6Var.f31340c).add(op2Var.m18781e())) {
+            hashMap.put(str2, op2Var);
+        } else {
+            kp5.m14733n(op2Var.m18781e(), "Config storage key used twice: ");
         }
     }
 
-    /* renamed from: f */
-    public final float m15050f() {
-        return this.f39953f;
+    /* renamed from: r */
+    public final void m15827r(boolean z, Number number) {
+        if (z) {
+            return;
+        }
+        throw new IllegalStateException("Config key " + m15828s() + ": default " + number + " is outside its range");
     }
 
-    public final String toString() {
-        return this.f34733a + "=" + this.f39953f;
+    /* renamed from: s */
+    public final String m15828s() {
+        String str = (String) this.f41216b;
+        if (str != null && !str.isEmpty()) {
+            return (String) this.f41216b;
+        }
+        t1e.m27432h("Config key without a name");
+        return null;
+    }
+
+    /* renamed from: t */
+    public final void m15829t(String str) {
+        this.f41217c = str;
     }
 }

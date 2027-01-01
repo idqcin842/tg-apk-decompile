@@ -1,102 +1,93 @@
 package p000;
 
-import java.util.ArrayList;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class kt9 extends nde {
+public final class kt9 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ int f37726a;
+    public final /* synthetic */ byte f38819a;
 
     /* renamed from: b */
-    public final /* synthetic */ int f37727b;
+    public final /* synthetic */ nt9 f38820b;
 
-    /* renamed from: c */
-    public final /* synthetic */ int f37728c;
-
-    /* renamed from: d */
-    public final /* synthetic */ int f37729d;
-
-    /* renamed from: e */
-    public final /* synthetic */ int f37730e;
-
-    /* renamed from: f */
-    public final /* synthetic */ ArrayList f37731f;
-
-    /* renamed from: g */
-    public final /* synthetic */ int f37732g;
-
-    /* renamed from: h */
-    public final /* synthetic */ int f37733h;
-
-    /* renamed from: i */
-    public final /* synthetic */ ArrayList f37734i;
-
-    /* renamed from: j */
-    public final /* synthetic */ ot9 f37735j;
-
-    public kt9(ot9 ot9Var, int i, int i2, int i3, int i4, int i5, ArrayList arrayList, int i6, int i7, ArrayList arrayList2) {
-        this.f37735j = ot9Var;
-        this.f37726a = i;
-        this.f37727b = i2;
-        this.f37728c = i3;
-        this.f37729d = i4;
-        this.f37730e = i5;
-        this.f37731f = arrayList;
-        this.f37732g = i6;
-        this.f37733h = i7;
-        this.f37734i = arrayList2;
+    public /* synthetic */ kt9(nt9 nt9Var, byte b) {
+        this.f38819a = b;
+        this.f38820b = nt9Var;
     }
 
-    @Override // p000.nde
-    /* renamed from: a */
-    public final boolean mo2264a(int i, int i2) {
-        return mo2265b(i, i2);
-    }
-
-    @Override // p000.nde
-    /* renamed from: b */
-    public final boolean mo2265b(int i, int i2) {
-        w07 w07Var;
-        ot9 ot9Var = this.f37735j;
-        if (i >= 0 && i2 >= 0) {
-            if (i == this.f37727b && i2 == ot9Var.f55279s) {
-                return true;
-            }
-            if (i == this.f37728c && i2 == ot9Var.f55282y) {
-                return true;
-            }
+    /* JADX WARN: Code restructure failed: missing block: B:14:0x0038, code lost:
+    
+        if (r8.f48160u0 != false) goto L17;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:16:0x0047, code lost:
+    
+        if (r8.f48160u0 == false) goto L16;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:6:0x0023, code lost:
+    
+        if (r8.f48160u0 != false) goto L17;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:7:0x0049, code lost:
+    
+        r2 = -1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:8:0x004a, code lost:
+    
+        r8.scrollBy(r0 * r2, 0);
+        p000.AbstractC0361gm.m8909h3(r8.f48163w0);
+     */
+    @Override // java.lang.Runnable
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final void run() {
+        int tabSize;
+        int max;
+        byte b = this.f38819a;
+        nt9 nt9Var = this.f38820b;
+        int i = 1;
+        switch (b) {
+            case 0:
+                l8e l8eVar = nt9Var.f48138e;
+                nt9Var.f48141f0 = false;
+                nt9Var.f48135c0 = nt9Var.getScrollX() + nt9Var.f48137d0;
+                tabSize = nt9Var.getTabSize();
+                int ceil = ((int) Math.ceil(r3 / tabSize)) - 1;
+                nt9Var.f48133b0 = ceil;
+                nt9Var.f48131a0 = ceil;
+                if (nt9Var.m17961e(ceil) && ceil >= 0 && ceil < l8eVar.getChildCount()) {
+                    try {
+                        nt9Var.performHapticFeedback(0);
+                    } catch (Exception unused) {
+                    }
+                    nt9Var.f48144h0 = 0.0f;
+                    nt9Var.f48162w = 0.0f;
+                    View childAt = l8eVar.getChildAt(ceil);
+                    nt9Var.f48157s = childAt;
+                    nt9Var.f48142g0 = childAt.getX() - nt9Var.getScrollX();
+                    nt9Var.f48157s.invalidate();
+                    l8eVar.invalidate();
+                    nt9Var.mo17966j();
+                    nt9Var.invalidate();
+                    break;
+                }
+                break;
+            default:
+                long currentTimeMillis = System.currentTimeMillis() - nt9Var.f48161v0;
+                if (currentTimeMillis >= 3000) {
+                    if (currentTimeMillis >= 5000) {
+                        max = Math.max(1, AbstractC0361gm.m8796M(4.0f));
+                        break;
+                    } else {
+                        max = Math.max(1, AbstractC0361gm.m8796M(2.0f));
+                        break;
+                    }
+                } else {
+                    max = Math.max(1, AbstractC0361gm.m8796M(1.0f));
+                    break;
+                }
         }
-        w07 w07Var2 = null;
-        int i3 = this.f37729d;
-        if (i < i3 || i >= this.f37730e) {
-            int i4 = this.f37732g;
-            w07Var = (i < i4 || i >= this.f37733h) ? null : (w07) this.f37734i.get(i - i4);
-        } else {
-            w07Var = (w07) this.f37731f.get(i - i3);
-        }
-        int i5 = ot9Var.f55280w;
-        if (i2 < i5 || i2 >= ot9Var.f55281x) {
-            int i6 = ot9Var.f55257E;
-            if (i2 >= i6 && i2 < ot9Var.f55258F) {
-                w07Var2 = (w07) ot9Var.f55275f.get(i2 - i6);
-            }
-        } else {
-            w07Var2 = (w07) ot9Var.f55274e.get(i2 - i5);
-        }
-        return (w07Var2 == null || w07Var == null || w07Var2.m28940F0() == null || w07Var.m28940F0() == null || w07Var2.m28940F0().f50268id != w07Var.m28940F0().f50268id) ? false : true;
-    }
-
-    @Override // p000.nde
-    /* renamed from: c */
-    public final int mo2266c() {
-        return this.f37735j.f55278r;
-    }
-
-    @Override // p000.nde
-    /* renamed from: d */
-    public final int mo2267d() {
-        return this.f37726a;
     }
 }

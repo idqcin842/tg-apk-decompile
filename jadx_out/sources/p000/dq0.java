@@ -1,124 +1,71 @@
 package p000;
 
-import java.util.ArrayList;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.tgnet.RequestDelegate;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import android.view.View;
+import androidx.recyclerview.widget.RecyclerView;
+import java.io.Serializable;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class dq0 implements RequestDelegate {
+public final /* synthetic */ class dq0 implements n54, cha, eha, InterfaceC1090ne, rwe {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f13349a;
+    public final /* synthetic */ pq0 f12861a;
 
+    public /* synthetic */ dq0(pq0 pq0Var) {
+        this.f12861a = pq0Var;
+    }
+
+    @Override // p000.n54
+    /* renamed from: A */
+    public final void mo1A(int i, float f, float f2, o54 o54Var) {
+        this.f12861a.m23271G0();
+    }
+
+    @Override // p000.cha
     /* renamed from: b */
-    public final /* synthetic */ long f13350b;
+    public final int mo3689b() {
+        return this.f12861a.f59997n;
+    }
 
-    /* renamed from: c */
-    public final /* synthetic */ Object f13351c;
-
-    /* renamed from: d */
-    public final /* synthetic */ Object f13352d;
-
+    @Override // p000.eha
     /* renamed from: e */
-    public final /* synthetic */ Object f13353e;
-
-    public /* synthetic */ dq0(DialogC1536sd dialogC1536sd, long j, C0418i5 c0418i5, jb7 jb7Var) {
-        this.f13349a = (byte) 2;
-        this.f13352d = dialogC1536sd;
-        this.f13350b = j;
-        this.f13351c = c0418i5;
-        this.f13353e = jb7Var;
+    public final float mo5184e(RecyclerView recyclerView) {
+        return gha.m8513j(recyclerView);
     }
 
-    @Override // org.telegram.tgnet.RequestDelegate
-    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
-        byte b = this.f13349a;
-        Object obj = this.f13353e;
-        Object obj2 = this.f13352d;
-        Object obj3 = this.f13351c;
-        switch (b) {
-            case 0:
-                AbstractC1097nl.m16739e3(new m67((iq0) obj3, (DialogC1536sd) obj2, tLObject, this.f13350b, (v8c) obj));
-                break;
-            case 1:
-                AbstractC1097nl.m16739e3(new kj1(obj3, (Object) tLObject, obj2, (TLObject) tL_error, obj, this.f13350b, (byte) 2));
-                break;
-            case 2:
-                AbstractC1097nl.m16739e3(new m67(obj2, (Object) tLObject, this.f13350b, obj3, obj, (byte) 8));
-                break;
-            case 3:
-                AbstractC1097nl.m16739e3(new m67(obj3, (Object) tLObject, this.f13350b, obj2, obj, (byte) 10));
-                break;
-            case 4:
-                d97 d97Var = (d97) obj3;
-                int[] iArr = (int[]) obj2;
-                TLRPC.InputPeer inputPeer = (TLRPC.InputPeer) obj;
-                if (tL_error == null) {
-                    TLRPC.TL_messages_affectedHistory tL_messages_affectedHistory = (TLRPC.TL_messages_affectedHistory) tLObject;
-                    int i = tL_messages_affectedHistory.offset;
-                    long j = this.f13350b;
-                    if (i > 0) {
-                        d97Var.m5324g0(j, iArr[0], inputPeer);
-                    }
-                    d97Var.m5273X3(tL_messages_affectedHistory.pts, -1, tL_messages_affectedHistory.pts_count);
-                    sb7 messagesStorage = d97Var.getMessagesStorage();
-                    messagesStorage.f66098a.m10678b(new ua7(messagesStorage, j, (byte) 4));
-                    break;
-                }
-                break;
-            case 5:
-                AbstractC1097nl.m16739e3(new kj1(obj3, (Object) tLObject, obj2, (TLObject) obj, (Object) tL_error, this.f13350b, (byte) 4));
-                break;
-            case 6:
-                AbstractC1097nl.m16739e3(new m67(obj3, (Object) tLObject, obj2, this.f13350b, obj, (byte) 17));
-                break;
-            default:
-                uub uubVar = (uub) obj3;
-                AbstractC1227e abstractC1227e = (AbstractC1227e) obj2;
-                ArrayList arrayList = (ArrayList) obj;
-                uubVar.getClass();
-                if (tL_error != null) {
-                    boolean equals = "PINNED_TOO_MUCH".equals(tL_error.text);
-                    long j2 = this.f13350b;
-                    if (!equals) {
-                        if ("PINNED_TOPIC_NOT_MODIFIED".equals(tL_error.text)) {
-                            AbstractC1097nl.m16739e3(new lm2((Object) uubVar, j2, false, (byte) 4));
-                            break;
-                        }
-                    } else if (abstractC1227e != null) {
-                        uubVar.m27053a(j2, arrayList, true);
-                        AbstractC1097nl.m16739e3(new gc2(uubVar, abstractC1227e, (byte) 14));
-                        break;
-                    }
-                }
-                break;
+    @Override // p000.eha
+    /* renamed from: g */
+    public final RecyclerView mo5185g(View view) {
+        pq0 pq0Var = this.f12861a;
+        if (pq0Var.f59977a) {
+            return ((oq0) view).f51519c;
         }
+        pq0Var.f59965O.getClass();
+        return ((hwa) view).f28437a;
     }
 
-    public /* synthetic */ dq0(d97 d97Var, long j, Object obj, TLObject tLObject, byte b) {
-        this.f13349a = b;
-        this.f13351c = d97Var;
-        this.f13350b = j;
-        this.f13352d = obj;
-        this.f13353e = tLObject;
+    @Override // p000.rwe
+    /* renamed from: k */
+    public final void mo5186k(Object obj, Object obj2, Number number, Serializable serializable, Serializable serializable2) {
+        this.f12861a.m23269D0((tre) obj);
     }
 
-    public /* synthetic */ dq0(Object obj, Object obj2, long j, Object obj3, byte b) {
-        this.f13349a = b;
-        this.f13351c = obj;
-        this.f13352d = obj2;
-        this.f13350b = j;
-        this.f13353e = obj3;
+    @Override // p000.eha
+    /* renamed from: q */
+    public final /* synthetic */ void mo5187q(RecyclerView recyclerView) {
+        kx8.m14943a(recyclerView);
     }
 
-    public /* synthetic */ dq0(Object obj, Object obj2, Object obj3, long j, byte b) {
-        this.f13349a = b;
-        this.f13351c = obj;
-        this.f13352d = obj2;
-        this.f13353e = obj3;
-        this.f13350b = j;
+    @Override // p000.InterfaceC1090ne
+    /* renamed from: u */
+    public final void mo188u(DialogC1643ve dialogC1643ve, int i) {
+        pq0 pq0Var = this.f12861a;
+        pq0Var.getClass();
+        pq0Var.presentFragment(new gre(6, null));
+    }
+
+    @Override // p000.n54
+    /* renamed from: l0 */
+    public final void mo12l0(float f, int i) {
     }
 }

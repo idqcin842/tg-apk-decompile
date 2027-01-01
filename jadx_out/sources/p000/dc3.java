@@ -1,35 +1,38 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.animation.ValueAnimator;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class dc3 implements lb7 {
+public final /* synthetic */ class dc3 implements ValueAnimator.AnimatorUpdateListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f12303a;
+    public final /* synthetic */ byte f11745a;
 
     /* renamed from: b */
-    public final /* synthetic */ gf3 f12304b;
+    public final /* synthetic */ mc3 f11746b;
 
-    public /* synthetic */ dc3(gf3 gf3Var, byte b) {
-        this.f12303a = b;
-        this.f12304b = gf3Var;
+    public /* synthetic */ dc3(mc3 mc3Var, byte b) {
+        this.f11745a = b;
+        this.f11746b = mc3Var;
     }
 
-    @Override // p000.lb7
-    /* renamed from: a */
-    public final void mo745a(int i) {
-        byte b = this.f12303a;
-        gf3 gf3Var = this.f12304b;
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+        byte b = this.f11745a;
+        mc3 mc3Var = this.f11746b;
         switch (b) {
             case 0:
-                gf3Var.f22477W1 = i != 0;
-                d97.m5114f1().edit().putBoolean("askAboutContacts", gf3Var.f22477W1).apply();
-                gf3Var.m9116B2(false);
+                mc3Var.f43271Z3 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                mc3Var.invalidate();
+                break;
+            case 1:
+                mc3Var.f43277a4 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                mc3Var.invalidate();
                 break;
             default:
-                gf3Var.f22477W1 = i != 0;
-                d97.m5114f1().edit().putBoolean("askAboutContacts", gf3Var.f22477W1).commit();
-                gf3Var.m9116B2(false);
+                mc3Var.f43141C4 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                mc3Var.invalidate();
                 break;
         }
     }

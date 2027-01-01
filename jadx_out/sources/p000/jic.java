@@ -1,34 +1,67 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class jic extends AnimatorListenerAdapter {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class jic extends rhc {
+    public long channel_id;
+    private int flags;
+    public TLRPC.Message last_message;
+    public int last_msg_date;
+    public int last_msg_id;
+    public int pts;
+    public int read_inbox_max_id;
+    public int read_outbox_max_id;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f34287a;
-
-    /* renamed from: b */
-    public final /* synthetic */ kic f34288b;
-
-    public /* synthetic */ jic(kic kicVar, byte b) {
-        this.f34287a = b;
-        this.f34288b = kicVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateChannelTooLong";
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        byte b = this.f34287a;
-        kic kicVar = this.f34288b;
-        switch (b) {
-            case 0:
-                kicVar.f36931b.setVisibility(8);
-                break;
-            default:
-                kicVar.f36932c.setVisibility(8);
-                break;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.channel_id = inputSerializedData.readInt64(z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.pts = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.last_msg_id = inputSerializedData.readInt32(z);
+            this.last_msg_date = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.last_message = TLRPC.Message.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.read_inbox_max_id = inputSerializedData.readInt32(z);
+            this.read_outbox_max_id = inputSerializedData.readInt32(z);
+        }
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1423884917);
+        int flag = TLObject.setFlag(this.flags, 4, this.last_message != null);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeInt64(this.channel_id);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeInt32(this.pts);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeInt32(this.last_msg_id);
+            outputSerializedData.writeInt32(this.last_msg_date);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.last_message.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            outputSerializedData.writeInt32(this.read_inbox_max_id);
+            outputSerializedData.writeInt32(this.read_outbox_max_id);
         }
     }
 }

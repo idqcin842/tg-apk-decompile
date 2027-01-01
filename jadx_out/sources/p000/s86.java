@@ -1,23 +1,37 @@
 package p000;
 
-import org.telegram.p006ui.ActionBar.ActionBarPopupWindow$ActionBarPopupWindowLayout;
+import android.net.Uri;
+import java.util.Map;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class s86 extends C1047m8 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class s86 {
 
-    /* renamed from: p */
-    public final /* synthetic */ y86 f65774p;
+    /* renamed from: a */
+    public long f68666a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public s86(y86 y86Var, ActionBarPopupWindow$ActionBarPopupWindowLayout actionBarPopupWindow$ActionBarPopupWindowLayout) {
-        super(actionBarPopupWindow$ActionBarPopupWindowLayout, -2, -2);
-        this.f65774p = y86Var;
-    }
+    /* renamed from: b */
+    public f33 f68667b;
 
-    @Override // p000.C1047m8, android.widget.PopupWindow
-    public final void dismiss() {
-        mo15361d(true);
-        this.f65774p.f86340P0 = null;
+    /* renamed from: c */
+    public long f68668c;
+
+    /* renamed from: d */
+    public Uri f68669d;
+
+    /* renamed from: e */
+    public Map f68670e = x79.f85135h;
+
+    /* renamed from: f */
+    public long f68671f;
+
+    /* renamed from: g */
+    public long f68672g;
+
+    public s86(long j, f33 f33Var, long j2) {
+        this.f68666a = j;
+        this.f68667b = f33Var;
+        this.f68669d = f33Var.f17104a;
+        this.f68668c = j2;
     }
 }

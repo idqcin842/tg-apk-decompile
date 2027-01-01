@@ -1,27 +1,37 @@
 package p000;
 
-import java.nio.charset.Charset;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* loaded from: classes.dex */
-public final class rod {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class rod extends TLMethod {
+    public long hash;
 
-    /* renamed from: b */
-    public static final ojd f64131b = new ojd((byte) 1);
-
-    /* renamed from: a */
-    public final epd f64132a;
-
-    public rod() {
-        wqd wqdVar;
-        try {
-            wqdVar = (wqd) Class.forName("com.google.protobuf.DescriptorMessageInfoFactory").getDeclaredMethod("getInstance", null).invoke(null, null);
-        } catch (Exception unused) {
-            wqdVar = f64131b;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        d2d d2dVar;
+        if (i != -2069878259) {
+            d2dVar = i != -402498398 ? null : new f2d();
+        } else {
+            e2d e2dVar = new e2d();
+            e2dVar.gifs = new ArrayList<>();
+            d2dVar = e2dVar;
         }
-        wqd[] wqdVarArr = {ojd.f49299b, wqdVar};
-        epd epdVar = new epd();
-        epdVar.f16095a = wqdVarArr;
-        Charset charset = akd.f2260a;
-        this.f64132a = epdVar;
+        return (d2d) TLObject.TLdeserialize("messages.SavedGifs", d2dVar, inputSerializedData, i, z);
+    }
+
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.getSavedGifs";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1559270965);
+        outputSerializedData.writeInt64(this.hash);
     }
 }

@@ -7,50 +7,50 @@ import java.util.function.LongConsumer;
 import p003j$.util.InterfaceC0598d1;
 import p003j$.util.Spliterator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.stream.i3 */
 /* loaded from: classes4.dex */
 public abstract class AbstractC0736i3 extends AbstractC0756k3 implements InterfaceC0598d1 {
     @Override // p003j$.util.InterfaceC0598d1
     public final void forEachRemaining(Object obj) {
-        if (this.f32430a == null) {
+        if (this.f32452a == null) {
             return;
         }
-        if (this.f32433d != null) {
+        if (this.f32455d != null) {
             while (tryAdvance(obj)) {
             }
             return;
         }
-        Spliterator spliterator = this.f32432c;
+        Spliterator spliterator = this.f32454c;
         if (spliterator != null) {
             ((InterfaceC0598d1) spliterator).forEachRemaining(obj);
             return;
         }
-        Deque m12764b = m12764b();
+        Deque m12712b = m12712b();
         while (true) {
-            InterfaceC0715g2 interfaceC0715g2 = (InterfaceC0715g2) AbstractC0756k3.m12763a(m12764b);
+            InterfaceC0715g2 interfaceC0715g2 = (InterfaceC0715g2) AbstractC0756k3.m12711a(m12712b);
             if (interfaceC0715g2 == null) {
-                this.f32430a = null;
+                this.f32452a = null;
                 return;
             }
-            interfaceC0715g2.mo12733d(obj);
+            interfaceC0715g2.mo12681d(obj);
         }
     }
 
     @Override // p003j$.util.InterfaceC0598d1
     public final boolean tryAdvance(Object obj) {
         InterfaceC0715g2 interfaceC0715g2;
-        if (!m12765c()) {
+        if (!m12713c()) {
             return false;
         }
-        boolean tryAdvance = ((InterfaceC0598d1) this.f32433d).tryAdvance(obj);
+        boolean tryAdvance = ((InterfaceC0598d1) this.f32455d).tryAdvance(obj);
         if (!tryAdvance) {
-            if (this.f32432c == null && (interfaceC0715g2 = (InterfaceC0715g2) AbstractC0756k3.m12763a(this.f32434e)) != null) {
+            if (this.f32454c == null && (interfaceC0715g2 = (InterfaceC0715g2) AbstractC0756k3.m12711a(this.f32456e)) != null) {
                 InterfaceC0598d1 spliterator = interfaceC0715g2.spliterator();
-                this.f32433d = spliterator;
+                this.f32455d = spliterator;
                 return spliterator.tryAdvance(obj);
             }
-            this.f32430a = null;
+            this.f32452a = null;
         }
         return tryAdvance;
     }

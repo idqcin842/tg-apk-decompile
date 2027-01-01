@@ -1,36 +1,38 @@
 package p000;
 
-import android.util.Base64InputStream;
-import java.io.BufferedInputStream;
-import java.io.File;
-import java.io.FilterInputStream;
-import java.util.HashMap;
+import org.telegram.p006ui.Components.EditTextBoldCursor;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ne6 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class ne6 implements Runnable {
 
     /* renamed from: a */
-    public final HashMap f45350a = new HashMap();
+    public final /* synthetic */ byte f46867a;
 
     /* renamed from: b */
-    public File f45351b;
+    public final /* synthetic */ pe6 f46868b;
 
-    /* renamed from: c */
-    public long f45352c;
+    public /* synthetic */ ne6(pe6 pe6Var, byte b) {
+        this.f46867a = b;
+        this.f46868b = pe6Var;
+    }
 
-    /* renamed from: d */
-    public long f45353d;
-
-    /* renamed from: a */
-    public final FilterInputStream m16311a() {
-        BufferedInputStream bufferedInputStream = new BufferedInputStream(new me6(this.f45352c, this.f45353d, this.f45351b));
-        HashMap hashMap = this.f45350a;
-        oe6 oe6Var = (oe6) hashMap.get("content-transfer-encoding");
-        if ("base64".equals(oe6Var == null ? null : oe6Var.f48741a)) {
-            return new Base64InputStream(bufferedInputStream, 0);
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f46867a;
+        pe6 pe6Var = this.f46868b;
+        switch (b) {
+            case 0:
+                x09 x09Var = pe6Var.f58821h;
+                x09Var.getAnimatedDrawable().m28421J(0, false, false);
+                x09Var.m31481d();
+                EditTextBoldCursor editTextBoldCursor = pe6Var.f58816b;
+                editTextBoldCursor.requestFocus();
+                AbstractC0361gm.m8785J3(editTextBoldCursor);
+                break;
+            default:
+                pe6Var.f58816b.requestFocus();
+                break;
         }
-        oe6 oe6Var2 = (oe6) hashMap.get("content-transfer-encoding");
-        return "quoted-printable".equalsIgnoreCase(oe6Var2 != null ? oe6Var2.f48741a : null) ? new pe6(bufferedInputStream, (byte) 0) : bufferedInputStream;
     }
 }

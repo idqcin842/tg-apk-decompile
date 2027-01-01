@@ -1,137 +1,64 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Point;
-import android.view.View;
-import org.telegram.tgnet.TLObject;
+import android.text.Editable;
+import android.text.TextWatcher;
+import android.text.style.ImageSpan;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class b42 extends View {
+public final class b42 implements TextWatcher {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f4507a;
+    public final /* synthetic */ a42 f4122a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ b42(Context context, byte b) {
-        super(context);
-        this.f4507a = b;
+    /* renamed from: b */
+    public final /* synthetic */ int f4123b;
+
+    /* renamed from: c */
+    public final /* synthetic */ e42 f4124c;
+
+    public b42(e42 e42Var, a42 a42Var, int i) {
+        this.f4124c = e42Var;
+        this.f4122a = a42Var;
+        this.f4123b = i;
     }
 
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        switch (this.f4507a) {
-            case 14:
-                canvas.drawLine(s76.f65639a0 ? 0.0f : AbstractC1097nl.m16645M(20.0f), getMeasuredHeight() - 1, getMeasuredWidth() - (s76.f65639a0 ? AbstractC1097nl.m16645M(20.0f) : 0), getMeasuredHeight() - 1, gkb.f23878j0);
-                break;
-            case 15:
-                canvas.drawLine(s76.f65639a0 ? 0.0f : AbstractC1097nl.m16645M(20.0f), getMeasuredHeight() - 1, getMeasuredWidth() - (s76.f65639a0 ? AbstractC1097nl.m16645M(20.0f) : 0), getMeasuredHeight() - 1, gkb.f23878j0);
-                break;
-            case 16:
-                canvas.drawLine(s76.f65639a0 ? 0.0f : AbstractC1097nl.m16645M(20.0f), getMeasuredHeight() - 1, getMeasuredWidth() - (s76.f65639a0 ? AbstractC1097nl.m16645M(20.0f) : 0), getMeasuredHeight() - 1, gkb.f23878j0);
-                break;
-            case 17:
-                canvas.drawLine(s76.f65639a0 ? 0.0f : AbstractC1097nl.m16645M(20.0f), getMeasuredHeight() - 1, getMeasuredWidth() - (s76.f65639a0 ? AbstractC1097nl.m16645M(20.0f) : 0), getMeasuredHeight() - 1, gkb.f23878j0);
-                break;
-            case 28:
-                super.onDraw(canvas);
-                canvas.drawLine(0.0f, AbstractC1097nl.m16645M(14.0f), 2.0f, getMeasuredHeight() - AbstractC1097nl.m16645M(14.0f), gkb.f23878j0);
-                break;
-            default:
-                super.onDraw(canvas);
-                break;
+    @Override // android.text.TextWatcher
+    public final void afterTextChanged(Editable editable) {
+        g42 g42Var = (g42) this.f4124c.f14271e;
+        a42 a42Var = this.f4122a;
+        if (a42Var.getTag() != null) {
+            return;
         }
+        int i = this.f4123b;
+        int i2 = i == 11 ? g42Var.f20136C0 : g42Var.f20134B0;
+        o69 m1297N = g42Var.f20155O.m1297N(i2);
+        if (m1297N != null && g42Var.f20161R != null) {
+            for (ImageSpan imageSpan : (ImageSpan[]) editable.getSpans(0, editable.length(), ImageSpan.class)) {
+                editable.removeSpan(imageSpan);
+            }
+            ts3.m28180l(editable, a42Var.getEditField().getPaint().getFontMetricsInt(), false);
+            g42Var.f20161R.setDirection(1);
+            g42Var.f20161R.setDelegate(a42Var);
+            g42Var.f20161R.setTranslationY(m1297N.f49577a.getY());
+            g42Var.f20161R.m30016e();
+        }
+        if (i == 11) {
+            g42Var.f20188g0 = editable;
+        } else {
+            g42Var.f20186f0 = editable;
+        }
+        if (m1297N != null) {
+            g42Var.m7716x0(i2, m1297N.f49577a);
+        }
+        g42Var.m7703h0();
     }
 
-    @Override // android.view.View
-    public final void onMeasure(int i, int i2) {
-        switch (this.f4507a) {
-            case 1:
-                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(6.0f), TLObject.FLAG_30));
-                break;
-            case 2:
-                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec((int) (AbstractC1097nl.f46119q.y * 0.4f), TLObject.FLAG_30));
-                break;
-            case 3:
-                super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(300.0f), TLObject.FLAG_30));
-                break;
-            case 4:
-                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(60.0f), TLObject.FLAG_30));
-                break;
-            case 5:
-                super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(52.0f), TLObject.FLAG_30));
-                break;
-            case 6:
-                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(4.0f), TLObject.FLAG_30));
-                break;
-            case 7:
-                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(81.0f), TLObject.FLAG_30));
-                break;
-            case 8:
-                Point point = AbstractC1097nl.f46119q;
-                int i3 = point.x;
-                int i4 = point.y;
-                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec((int) (i4 * (i3 < i4 ? 0.56f : 0.3f)), TLObject.FLAG_30));
-                break;
-            case 9:
-                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(w55.f79425q5 ? 0.0f : 8.0f), TLObject.FLAG_30));
-                break;
-            case 10:
-                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(5.0f), TLObject.FLAG_30));
-                break;
-            case 11:
-                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(16.0f), TLObject.FLAG_30));
-                break;
-            case 12:
-                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(52.0f), TLObject.FLAG_30));
-                break;
-            case 13:
-                super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(8.0f), TLObject.FLAG_30));
-                break;
-            case 14:
-            case 15:
-            case 16:
-            case 17:
-            case 28:
-            default:
-                super.onMeasure(i, i2);
-                break;
-            case 18:
-                super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(12.0f), TLObject.FLAG_30));
-                break;
-            case 19:
-                setMeasuredDimension(View.MeasureSpec.getSize(i), AbstractC1097nl.m16645M(36.0f));
-                break;
-            case 20:
-                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(68.0f), TLObject.FLAG_30));
-                break;
-            case 21:
-                super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(7.33f), TLObject.FLAG_30));
-                break;
-            case 22:
-                super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(16.0f), TLObject.FLAG_30));
-                break;
-            case 23:
-                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(88.0f), TLObject.FLAG_30));
-                break;
-            case 24:
-                super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(52.0f), TLObject.FLAG_30));
-                break;
-            case 25:
-                super.onMeasure(i, i2);
-                setPivotX(getMeasuredWidth() / 2);
-                setPivotY(getMeasuredHeight());
-                break;
-            case 26:
-                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(52.0f), TLObject.FLAG_30));
-                break;
-            case 27:
-                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(32.0f), TLObject.FLAG_30));
-                break;
-            case 29:
-                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(4.0f), TLObject.FLAG_30));
-                break;
-        }
+    @Override // android.text.TextWatcher
+    public final void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+    }
+
+    @Override // android.text.TextWatcher
+    public final void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
     }
 }

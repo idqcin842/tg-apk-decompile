@@ -1,49 +1,145 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class t2c {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.p005tl.TL_stars;
 
-    /* renamed from: d */
-    public static t2c f69163d;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public class t2c extends zzb {
+    public static final int constructor = -366202413;
+    public boolean auction_acquired;
+    public boolean can_upgrade;
+    public long convert_stars;
+    public boolean converted;
+    public boolean forceIn;
+    public u6c from_id;
+    public TL_stars.StarGift gift;
+    public int gift_msg_id;
+    public int gift_num;
+    public TLRPC.TL_textWithEntities message;
+    public boolean name_hidden;
+    public u6c peer;
+    public boolean prepaid_upgrade;
+    public String prepaid_upgrade_hash;
+    public boolean refunded;
+    public boolean saved;
+    public long saved_id;
+    public u6c to_id;
+    public int upgrade_msg_id;
+    public boolean upgrade_separate;
+    public long upgrade_stars;
+    public boolean upgraded;
 
-    /* renamed from: a */
-    public long f69164a;
+    @Override // org.telegram.tgnet.TLObject
+    public String getName() {
+        return "messageActionStarGift";
+    }
 
-    /* renamed from: b */
-    public long f69165b;
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.name_hidden = TLObject.hasFlag(readInt32, 1);
+        this.saved = TLObject.hasFlag(this.flags, 4);
+        this.converted = TLObject.hasFlag(this.flags, 8);
+        this.upgraded = TLObject.hasFlag(this.flags, 32);
+        this.refunded = TLObject.hasFlag(this.flags, 512);
+        this.can_upgrade = TLObject.hasFlag(this.flags, 1024);
+        this.prepaid_upgrade = TLObject.hasFlag(this.flags, TLObject.FLAG_13);
+        this.upgrade_separate = TLObject.hasFlag(this.flags, 65536);
+        this.auction_acquired = TLObject.hasFlag(this.flags, 131072);
+        this.gift = TL_stars.StarGift.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.message = TLRPC.TL_textWithEntities.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.convert_stars = inputSerializedData.readInt64(z);
+        }
+        if (TLObject.hasFlag(this.flags, 32)) {
+            this.upgrade_msg_id = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 256)) {
+            this.upgrade_stars = inputSerializedData.readInt64(z);
+        }
+        if (TLObject.hasFlag(this.flags, 2048)) {
+            this.from_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_12)) {
+            this.peer = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.saved_id = inputSerializedData.readInt64(z);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_14)) {
+            this.prepaid_upgrade_hash = inputSerializedData.readString(z);
+        }
+        if (TLObject.hasFlag(this.flags, 32768)) {
+            this.gift_msg_id = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 262144)) {
+            this.to_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_19)) {
+            this.gift_num = inputSerializedData.readInt32(z);
+        }
+    }
 
-    /* renamed from: c */
-    public boolean f69166c;
-
-    /* renamed from: a */
-    public final void m25418a(double d, double d2, long j) {
-        double d3 = (0.01720197f * ((j - 946728000000L) / 8.64E7f)) + 6.24006f;
-        double sin = (Math.sin(r3 * 3.0f) * 5.236000106378924E-6d) + (Math.sin(2.0f * r3) * 3.4906598739326E-4d) + (Math.sin(d3) * 0.03341960161924362d) + d3 + 1.796593063d + 3.141592653589793d;
-        double sin2 = (Math.sin(2.0d * sin) * (-0.0069d)) + (Math.sin(d3) * 0.0053d) + Math.round((r2 - 9.0E-4f) - r6) + 9.0E-4f + ((-d2) / 360.0d);
-        double asin = Math.asin(Math.sin(sin) * 0.3979486262630266d);
-        double d4 = d * 0.01745329238474369d;
-        double sin3 = ((-0.10452846616578243d) - (Math.sin(asin) * Math.sin(d4))) / (Math.cos(asin) * Math.cos(d4));
-        if (sin3 >= 1.0d) {
-            this.f69166c = true;
-            this.f69164a = -1L;
-            this.f69165b = -1L;
-        } else {
-            if (sin3 <= -1.0d) {
-                this.f69166c = false;
-                this.f69164a = -1L;
-                this.f69165b = -1L;
-                return;
-            }
-            double acos = (float) (Math.acos(sin3) / 6.283185307179586d);
-            this.f69164a = Math.round((sin2 + acos) * 8.64E7d) + 946728000000L;
-            long round = Math.round((sin2 - acos) * 8.64E7d) + 946728000000L;
-            this.f69165b = round;
-            if (round >= j || this.f69164a <= j) {
-                this.f69166c = true;
-            } else {
-                this.f69166c = false;
-            }
+    @Override // org.telegram.tgnet.TLObject
+    public void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(constructor);
+        int flag = TLObject.setFlag(this.flags, 1, this.name_hidden);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 4, this.saved);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 8, this.converted);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 32, this.upgraded);
+        this.flags = flag4;
+        int flag5 = TLObject.setFlag(flag4, 512, this.refunded);
+        this.flags = flag5;
+        int flag6 = TLObject.setFlag(flag5, 1024, this.can_upgrade);
+        this.flags = flag6;
+        int flag7 = TLObject.setFlag(flag6, TLObject.FLAG_13, this.prepaid_upgrade);
+        this.flags = flag7;
+        int flag8 = TLObject.setFlag(flag7, 65536, this.upgrade_separate);
+        this.flags = flag8;
+        int flag9 = TLObject.setFlag(flag8, 131072, this.auction_acquired);
+        this.flags = flag9;
+        int flag10 = TLObject.setFlag(flag9, 262144, this.to_id != null);
+        this.flags = flag10;
+        outputSerializedData.writeInt32(flag10);
+        this.gift.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.message.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 16)) {
+            outputSerializedData.writeInt64(this.convert_stars);
+        }
+        if (TLObject.hasFlag(this.flags, 32)) {
+            outputSerializedData.writeInt32(this.upgrade_msg_id);
+        }
+        if (TLObject.hasFlag(this.flags, 256)) {
+            outputSerializedData.writeInt64(this.upgrade_stars);
+        }
+        if (TLObject.hasFlag(this.flags, 2048)) {
+            this.from_id.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_12)) {
+            this.peer.serializeToStream(outputSerializedData);
+            outputSerializedData.writeInt64(this.saved_id);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_14)) {
+            outputSerializedData.writeString(this.prepaid_upgrade_hash);
+        }
+        if (TLObject.hasFlag(this.flags, 32768)) {
+            outputSerializedData.writeInt32(this.gift_msg_id);
+        }
+        if (TLObject.hasFlag(this.flags, 262144)) {
+            this.to_id.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_19)) {
+            outputSerializedData.writeInt32(this.gift_num);
         }
     }
 }

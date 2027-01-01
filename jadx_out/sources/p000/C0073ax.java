@@ -1,49 +1,42 @@
 package p000;
 
-import android.app.Activity;
-import android.view.View;
-import android.widget.FrameLayout;
-import android.widget.TextView;
-import org.telegram.p006ui.C1298o;
-import org.telegram.tgnet.TLObject;
+import org.telegram.messenger.video.VideoPlayerHolderBase;
+import org.telegram.tgnet.p005tl.TL_iv;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: ax */
 /* loaded from: classes2.dex */
-public final class C0073ax extends FrameLayout {
+public final class C0073ax extends VideoPlayerHolderBase {
 
     /* renamed from: a */
-    public final TextView f3843a;
+    public final /* synthetic */ C0110bx f3450a;
 
-    /* renamed from: b */
-    public final TextView f3844b;
-
-    /* renamed from: c */
-    public boolean f3845c;
-
-    /* renamed from: d */
-    public final boolean f3846d;
-
-    public C0073ax(C1298o c1298o, Activity activity, boolean z) {
-        super(activity);
-        this.f3846d = z;
-        setTag(90);
-        TextView textView = new TextView(activity);
-        this.f3843a = textView;
-        xf4.m30590u(12.0f, z ? 2131746593 : 2131746594, 1, textView, null);
-        textView.setGravity(17);
-        textView.setPadding(AbstractC1097nl.m16645M(18.0f), 0, AbstractC1097nl.m16645M(18.0f), 0);
-        addView(textView, ame.m1237d(-1, 34.0f, 51, 0.0f, 10.0f, 0.0f, 0.0f));
-        TextView textView2 = new TextView(activity);
-        this.f3844b = textView2;
-        textView2.setTextSize(1, 12.0f);
-        textView2.setGravity(19);
-        textView2.setPadding(AbstractC1097nl.m16645M(18.0f), 0, AbstractC1097nl.m16645M(18.0f), 0);
-        addView(textView2, ame.m1237d(-1, 34.0f, 51, 0.0f, 10.0f, 0.0f, 0.0f));
+    public C0073ax(C0110bx c0110bx) {
+        this.f3450a = c0110bx;
     }
 
-    @Override // android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(44.0f), TLObject.FLAG_30));
+    @Override // org.telegram.messenger.video.VideoPlayerHolderBase
+    public final boolean needRepeat() {
+        return true;
+    }
+
+    @Override // org.telegram.messenger.video.VideoPlayerHolderBase
+    public final void onRenderedFirstFrame() {
+        super.onRenderedFirstFrame();
+        if (this.firstFrameRendered) {
+            return;
+        }
+        this.firstFrameRendered = true;
+        C0110bx c0110bx = this.f3450a;
+        c0110bx.f6701n.setAlpha(1.0f);
+        TL_iv.pageBlockVideo pageblockvideo = c0110bx.f6684P;
+        if (pageblockvideo != null) {
+            sh5 sh5Var = c0110bx.f6692a;
+            jg6 jg6Var = sh5Var.f69428H;
+            long j = pageblockvideo.video_id;
+            C0225cx m4186a = C0225cx.m4186a(sh5Var.f69445x, c0110bx);
+            c0110bx.m2842c(m4186a);
+            jg6Var.m13139k(j, m4186a);
+        }
     }
 }

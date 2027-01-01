@@ -1,52 +1,41 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.Iterator;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class ei7 implements Runnable {
+public final class ei7 implements Iterable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f15593a;
+    public final HashMap f15508a = new HashMap();
 
     /* renamed from: b */
-    public final /* synthetic */ ui7 f15594b;
+    public final ArrayList f15509b = new ArrayList();
 
-    /* renamed from: c */
-    public final /* synthetic */ vi7 f15595c;
-
-    public /* synthetic */ ei7(ui7 ui7Var, vi7 vi7Var, byte b) {
-        this.f15593a = b;
-        this.f15594b = ui7Var;
-        this.f15595c = vi7Var;
+    public ei7(HashMap hashMap) {
+        String str = (String) hashMap.get("cookie");
+        if (str != null) {
+            for (String str2 : str.split(";")) {
+                String[] split = str2.trim().split("=");
+                if (split.length == 2) {
+                    this.f15508a.put(split[0], split[1]);
+                }
+            }
+        }
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f15593a;
-        vi7 vi7Var = this.f15595c;
-        ui7 ui7Var = this.f15594b;
-        switch (b) {
-            case 0:
-                ui7Var.m26724w0(vi7Var.f76068g);
-                break;
-            case 1:
-                ui7Var.m26724w0(vi7Var.f76069h);
-                break;
-            case 2:
-                ui7Var.m26724w0(vi7Var.f76065d);
-                break;
-            default:
-                ui7Var.getClass();
-                if (!vi7Var.f76071j) {
-                    vi7Var.f76071j = true;
-                    for (int i = 0; i < 2; i++) {
-                        pi7 pi7Var = ui7Var.f73300b[i].f59908g;
-                        if (pi7Var != null) {
-                            pi7Var.f72326h3.mo21494O(true);
-                        }
-                    }
-                    break;
-                }
-                break;
+    /* renamed from: c */
+    public final void m6048c() {
+        Iterator it = this.f15509b.iterator();
+        if (it.hasNext()) {
+            throw fk6.m7172l(it);
         }
+    }
+
+    @Override // java.lang.Iterable
+    public final Iterator iterator() {
+        return this.f15508a.keySet().iterator();
     }
 }

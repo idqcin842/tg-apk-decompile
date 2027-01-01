@@ -1,49 +1,29 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.drawable.Drawable;
-import android.view.View;
-import org.telegram.messenger.ImageReceiver;
-import org.telegram.messenger.web.R;
-import org.telegram.tgnet.TLObject;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class p86 extends View {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class p86 {
 
     /* renamed from: a */
-    public final Drawable f56478a;
+    public final wf8 f58422a;
 
     /* renamed from: b */
-    public final ImageReceiver f56479b;
+    public final ube f58423b;
 
-    public p86(x86 x86Var, Context context) {
-        super(context);
-        this.f56478a = getContext().getResources().getDrawable(R.drawable.map_pin_photo).mutate();
-        e90 e90Var = new e90((ckb) null);
-        ImageReceiver imageReceiver = new ImageReceiver(this);
-        this.f56479b = imageReceiver;
-        e90Var.m6266q(x86Var.getUserConfig().m6220f());
-        imageReceiver.m17959U(x86Var.getUserConfig().m6220f(), e90Var, null);
-    }
+    /* renamed from: c */
+    public final mx6 f58424c;
 
-    @Override // android.view.View
-    public final void dispatchDraw(Canvas canvas) {
-        int m16645M = AbstractC1097nl.m16645M(62.0f);
-        int m16645M2 = AbstractC1097nl.m16645M(85.0f);
-        Drawable drawable = this.f56478a;
-        drawable.setBounds(0, 0, m16645M, m16645M2);
-        drawable.draw(canvas);
-        int m16645M3 = AbstractC1097nl.m16645M(62.0f);
-        ImageReceiver imageReceiver = this.f56479b;
-        imageReceiver.m17997q0(m16645M3);
-        imageReceiver.m17981i0(AbstractC1097nl.m16645M(6.0f), AbstractC1097nl.m16645M(6.0f), AbstractC1097nl.m16645M(50.0f), AbstractC1097nl.m16645M(50.0f));
-        imageReceiver.m17979h(canvas, null);
-    }
+    /* renamed from: d */
+    public final long f58425d;
 
-    @Override // android.view.View
-    public final void onMeasure(int i, int i2) {
-        super.onMeasure(View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(62.0f), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(85.0f), TLObject.FLAG_30));
+    /* renamed from: e */
+    public final float f58426e;
+
+    public p86(wf8 wf8Var, ube ubeVar, mx6 mx6Var, long j, float f, boolean z, long j2) {
+        this.f58422a = wf8Var;
+        this.f58423b = ubeVar;
+        this.f58424c = mx6Var;
+        this.f58425d = j;
+        this.f58426e = f;
     }
 }

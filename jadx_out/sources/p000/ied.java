@@ -1,28 +1,29 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public abstract class ied {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-    /* renamed from: a */
-    public static final Object f29907a = new Object();
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ied extends TLMethod {
+    public sxb bot;
 
-    /* renamed from: b */
-    public static int f29908b;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return Vector.TLDeserialize(inputSerializedData, i, z, new ltc((byte) 6));
+    }
 
-    /* renamed from: c */
-    public static boolean f29909c;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "bots.getPreviewMedias";
+    }
 
-    /* renamed from: a */
-    public static void m11693a() {
-        synchronized (f29907a) {
-            if (f29909c) {
-                return;
-            }
-            f29909c = true;
-            Thread thread = new Thread(new eba((byte) 27), "widget-engine-memory");
-            thread.setDaemon(true);
-            thread.start();
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1566222003);
+        this.bot.serializeToStream(outputSerializedData);
     }
 }

@@ -1,12 +1,6 @@
 package p000;
 
-import android.media.MediaRouter2;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class jdb {
-    /* renamed from: a */
-    public static boolean m13170a(MediaRouter2 mediaRouter2) {
-        return mediaRouter2.showSystemOutputSwitcher();
-    }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public interface jdb {
 }

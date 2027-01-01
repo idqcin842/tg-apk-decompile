@@ -2,19 +2,19 @@ package com.google.android.recaptcha.internal;
 
 import java.util.Iterator;
 import java.util.List;
-import p000.bse;
 import p000.ev2;
 import p000.fv2;
-import p000.hb9;
-import p000.hcb;
-import p000.ib9;
+import p000.gc9;
+import p000.hc9;
 import p000.ju2;
-import p000.k5c;
-import p000.tn4;
+import p000.qih;
+import p000.ucb;
+import p000.vp4;
+import p000.yse;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-final class zzah extends hcb implements tn4 {
+final class zzah extends ucb implements vp4 {
     Object zza;
     Object zzb;
     Object zzc;
@@ -31,19 +31,19 @@ final class zzah extends hcb implements tn4 {
         this.zzg = zzhkVar;
     }
 
-    @Override // p000.cd0
+    @Override // p000.xd0
     public final ju2 create(Object obj, ju2 ju2Var) {
         return new zzah(this.zze, this.zzf, this.zzg, ju2Var);
     }
 
-    @Override // p000.tn4
+    @Override // p000.vp4
     public final /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2) {
-        return ((zzah) create((ev2) obj, (ju2) obj2)).invokeSuspend(k5c.f35904a);
+        return ((zzah) create((ev2) obj, (ju2) obj2)).invokeSuspend(yse.f90766a);
     }
 
     /* JADX WARN: Removed duplicated region for block: B:12:0x00b4  */
     /* JADX WARN: Unsupported multi-entry loop pattern (BACK_EDGE: B:12:0x00b4 -> B:5:0x0082). Please report as a decompilation issue!!! */
-    @Override // p000.cd0
+    @Override // p000.xd0
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
@@ -55,16 +55,16 @@ final class zzah extends hcb implements tn4 {
         Iterator it2;
         zzhk zzhkVar;
         int i = this.zzd;
-        fv2 fv2Var = fv2.f19799a;
+        fv2 fv2Var = fv2.f19384a;
         if (i == 0) {
-            bse.m3238b(obj);
+            qih.m24862b(obj);
             zzxn zzxnVar = this.zze;
             if (!zzxnVar.zzU()) {
-                return new ib9(new hb9(new zzcg(zzce.zzb, zzcd.zzab, null, null, 12, null)));
+                return new hc9(new gc9(new zzcg(zzce.zzb, zzcd.zzab, null, null, 12, null)));
             }
             zzk = zzxnVar.zzk();
             if (zzk.zzi().zzn()) {
-                return new ib9(new hb9(new zzcg(zzce.zzb, zzcd.zzab, null, null, 12, null)));
+                return new hc9(new gc9(new zzcg(zzce.zzb, zzcd.zzab, null, null, 12, null)));
             }
             zzaj zzajVar = this.zzf;
             zzajVar.zzb = zzk.zzi();
@@ -75,7 +75,7 @@ final class zzah extends hcb implements tn4 {
                 zzhkVar = (zzhk) this.zzc;
                 it2 = (Iterator) this.zzb;
                 zzxpVar = (zzxp) this.zza;
-                bse.m3238b(obj);
+                qih.m24862b(obj);
                 this.zza = zzxpVar;
                 this.zzb = it2;
                 this.zzc = null;
@@ -88,10 +88,10 @@ final class zzah extends hcb implements tn4 {
             }
             it = (Iterator) this.zzb;
             zzk = (zzxp) this.zza;
-            bse.m3238b(obj);
+            qih.m24862b(obj);
         }
         if (!it.hasNext()) {
-            return new ib9(k5c.f35904a);
+            return new hc9(yse.f90766a);
         }
         zzar zzarVar = (zzar) it.next();
         zzhk zzhkVar2 = this.zzg;

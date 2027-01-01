@@ -1,35 +1,12 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class as7 implements sf2 {
+import android.view.MotionEvent;
 
-    /* renamed from: a */
-    public final Class f3365a;
-
-    public as7(Class cls) {
-        cls.getClass();
-        this.f3365a = cls;
-    }
-
-    @Override // p000.sf2
-    /* renamed from: a */
-    public final Class mo1757a() {
-        return this.f3365a;
-    }
-
-    public final boolean equals(Object obj) {
-        if (obj instanceof as7) {
-            return co5.m4355a(this.f3365a, ((as7) obj).f3365a);
-        }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class as7 extends xw4 {
+    @Override // android.view.ViewGroup, android.view.View
+    public final boolean dispatchTouchEvent(MotionEvent motionEvent) {
         return false;
-    }
-
-    public final int hashCode() {
-        return this.f3365a.hashCode();
-    }
-
-    public final String toString() {
-        return this.f3365a + " (Kotlin reflection is not available)";
     }
 }

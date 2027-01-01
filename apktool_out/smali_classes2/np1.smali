@@ -1,160 +1,119 @@
 .class public final Lnp1;
-.super Lxib;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljc8;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic L:Lvr1;
+.field public final synthetic a:Landroid/graphics/Bitmap;
+
+.field public final synthetic b:Ljava/util/ArrayList;
+
+.field public final synthetic c:Lpr1;
 
 
 # direct methods
-.method public constructor <init>(Lvr1;Lckb;Landroid/app/Activity;)V
+.method public constructor <init>(Lpr1;Landroid/graphics/Bitmap;Ljava/util/ArrayList;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lnp1;->L:Lvr1;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0, p3, p2}, Lxib;-><init>(Landroid/app/Activity;Lckb;)V
-
     .line 4
+    iput-object p1, p0, Lnp1;->c:Lpr1;
+
     .line 5
     .line 6
+    iput-object p2, p0, Lnp1;->a:Landroid/graphics/Bitmap;
+
+    .line 7
+    .line 8
+    iput-object p3, p0, Lnp1;->b:Ljava/util/ArrayList;
+
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final d()V
-    .locals 4
+.method public final L(ILrye;ZIIZ)V
+    .locals 8
 
     .line 1
-    invoke-virtual {p0}, Landroid/view/View;->getMeasuredHeight()I
+    iget-object p1, p0, Lnp1;->b:Ljava/util/ArrayList;
 
     .line 2
     .line 3
+    const/4 p5, 0x0
+
     .line 4
-    move-result v0
+    invoke-virtual {p1, p5}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     .line 5
-    const/high16 v1, 0x41800000    # 16.0f
+    .line 6
+    .line 7
+    move-result-object p1
+
+    .line 8
+    move-object v1, p1
+
+    .line 9
+    check-cast v1, Lgm6;
+
+    .line 10
+    .line 11
+    const-wide/16 v6, 0x0
+
+    .line 12
+    .line 13
+    iget-object v0, p0, Lnp1;->c:Lpr1;
+
+    .line 14
+    .line 15
+    move-object v2, p2
+
+    .line 16
+    move v3, p3
+
+    .line 17
+    move v4, p4
+
+    .line 18
+    move v5, p6
+
+    .line 19
+    invoke-virtual/range {v0 .. v7}, Lpr1;->M(Lgm6;Lrye;ZIZJ)V
+
+    .line 20
+    .line 21
+    .line 22
+    return-void
+.end method
+
+.method public final k(I)Lhm5;
+    .locals 2
+
+    .line 1
+    new-instance p1, Lhm5;
+
+    .line 2
+    .line 3
+    const/4 v0, 0x0
+
+    .line 4
+    const/4 v1, 0x0
+
+    .line 5
+    iget-object p0, p0, Lnp1;->a:Landroid/graphics/Bitmap;
 
     .line 6
     .line 7
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-direct {p1, p0, v0, v1}, Lhm5;-><init>(Landroid/graphics/Bitmap;Ljava/lang/String;I)V
 
     .line 8
     .line 9
     .line 10
-    move-result v1
-
-    .line 11
-    add-int/2addr v1, v0
-
-    .line 12
-    neg-int v0, v1
-
-    .line 13
-    iget-object v1, p0, Lnp1;->L:Lvr1;
-
-    .line 14
-    .line 15
-    iget-object v2, v1, Lvr1;->a0:Lio1;
-
-    .line 16
-    .line 17
-    invoke-virtual {v2}, Landroid/view/View;->getTop()I
-
-    .line 18
-    .line 19
-    .line 20
-    move-result v2
-
-    .line 21
-    iget-object v1, v1, Lvr1;->m1:Ljq1;
-
-    .line 22
-    .line 23
-    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
-
-    .line 24
-    .line 25
-    .line 26
-    move-result v1
-
-    .line 27
-    sub-int/2addr v2, v1
-
-    .line 28
-    int-to-float v1, v2
-
-    .line 29
-    add-int/2addr v2, v0
-
-    .line 30
-    int-to-float v0, v2
-
-    .line 31
-    const/high16 v2, 0x3f800000    # 1.0f
-
-    .line 32
-    .line 33
-    invoke-virtual {p0}, Lxib;->getPrepareProgress()F
-
-    .line 34
-    .line 35
-    .line 36
-    move-result v3
-
-    .line 37
-    sub-float/2addr v2, v3
-
-    .line 38
-    mul-float/2addr v2, v0
-
-    .line 39
-    sub-float/2addr v1, v2
-
-    .line 40
-    invoke-virtual {p0, v1}, Landroid/view/View;->setTranslationY(F)V
-
-    .line 41
-    .line 42
-    .line 43
-    return-void
-.end method
-
-.method public final onDraw(Landroid/graphics/Canvas;)V
-    .locals 0
-
-    .line 1
-    invoke-super {p0, p1}, Lxib;->onDraw(Landroid/graphics/Canvas;)V
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-virtual {p0}, Lnp1;->d()V
-
-    .line 5
-    .line 6
-    .line 7
-    return-void
-.end method
-
-.method public final onMeasure(II)V
-    .locals 0
-
-    .line 1
-    invoke-super {p0, p1, p2}, Lxib;->onMeasure(II)V
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-virtual {p0}, Lnp1;->d()V
-
-    .line 5
-    .line 6
-    .line 7
-    return-void
+    return-object p1
 .end method

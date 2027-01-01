@@ -1,148 +1,85 @@
 package p000;
 
-import java.util.Collection;
-import java.util.Iterator;
-import java.util.List;
-import java.util.ListIterator;
-import java.util.RandomAccess;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class trd extends hrd implements List, RandomAccess {
+public final class trd extends TLMethod {
+    public boolean allow_paid_floodskip;
+    public long allow_paid_stars;
+    public boolean background;
+    public boolean clear_draft;
+    public long effect;
+    public int flags;
+    public boolean invert_media;
+    public ArrayList<kwb> multi_media = new ArrayList<>();
+    public boolean noforwards;
+    public gub peer;
+    public hvb quick_reply_shortcut;
+    public kvb reply_to;
+    public int schedule_date;
+    public gub send_as;
+    public boolean silent;
+    public boolean update_stickersets_order;
 
-    /* renamed from: b */
-    public static final lrd f71368b = new lrd(zrd.f91274e, 0);
-
-    @Override // java.util.List
-    public final void add(int i, Object obj) {
-        throw new UnsupportedOperationException();
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return wnc.m31181a(inputSerializedData, i, z);
     }
 
-    @Override // java.util.List
-    public final boolean addAll(int i, Collection collection) {
-        throw new UnsupportedOperationException();
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.sendMultiMedia";
     }
 
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
-    public final boolean contains(Object obj) {
-        return indexOf(obj) >= 0;
-    }
-
-    @Override // java.util.Collection, java.util.List
-    public final boolean equals(Object obj) {
-        if (obj == this) {
-            return true;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(469278068);
+        int flag = TLObject.setFlag(this.flags, 32, this.silent);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 64, this.background);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 128, this.clear_draft);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, TLObject.FLAG_14, this.noforwards);
+        this.flags = flag4;
+        int flag5 = TLObject.setFlag(flag4, 32768, this.update_stickersets_order);
+        this.flags = flag5;
+        int flag6 = TLObject.setFlag(flag5, 65536, this.invert_media);
+        this.flags = flag6;
+        int flag7 = TLObject.setFlag(flag6, TLObject.FLAG_19, this.allow_paid_floodskip);
+        this.flags = flag7;
+        int flag8 = TLObject.setFlag(flag7, 1, this.reply_to != null);
+        this.flags = flag8;
+        int flag9 = TLObject.setFlag(flag8, TLObject.FLAG_13, this.send_as != null);
+        this.flags = flag9;
+        int flag10 = TLObject.setFlag(flag9, 131072, this.quick_reply_shortcut != null);
+        this.flags = flag10;
+        outputSerializedData.writeInt32(flag10);
+        this.peer.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.reply_to.serializeToStream(outputSerializedData);
         }
-        if (obj instanceof List) {
-            List list = (List) obj;
-            int size = size();
-            if (size == list.size()) {
-                if (list instanceof RandomAccess) {
-                    for (int i = 0; i < size; i++) {
-                        if (f0f.m7123a(get(i), list.get(i))) {
-                        }
-                    }
-                    return true;
-                }
-                lrd listIterator = listIterator(0);
-                Iterator it = list.iterator();
-                while (true) {
-                    if (listIterator.hasNext()) {
-                        if (!it.hasNext() || !f0f.m7123a(listIterator.next(), it.next())) {
-                            break;
-                        }
-                    } else if (!it.hasNext()) {
-                        return true;
-                    }
-                }
-            }
+        Vector.serialize(outputSerializedData, this.multi_media);
+        if (TLObject.hasFlag(this.flags, 1024)) {
+            outputSerializedData.writeInt32(this.schedule_date);
         }
-        return false;
-    }
-
-    @Override // p000.hrd
-    /* renamed from: h */
-    public int mo11095h(Object[] objArr) {
-        int size = size();
-        for (int i = 0; i < size; i++) {
-            objArr[i] = get(i);
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
+            this.send_as.serializeToStream(outputSerializedData);
         }
-        return size;
-    }
-
-    @Override // java.util.Collection, java.util.List
-    public final int hashCode() {
-        int size = size();
-        int i = 1;
-        for (int i2 = 0; i2 < size; i2++) {
-            i = (i * 31) + get(i2).hashCode();
+        if (TLObject.hasFlag(this.flags, 131072)) {
+            this.quick_reply_shortcut.serializeToStream(outputSerializedData);
         }
-        return i;
-    }
-
-    @Override // java.util.List
-    public final int indexOf(Object obj) {
-        if (obj == null) {
-            return -1;
+        if (TLObject.hasFlag(this.flags, 262144)) {
+            outputSerializedData.writeInt64(this.effect);
         }
-        int size = size();
-        for (int i = 0; i < size; i++) {
-            if (obj.equals(get(i))) {
-                return i;
-            }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_21)) {
+            outputSerializedData.writeInt64(this.allow_paid_stars);
         }
-        return -1;
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.List
-    public final /* synthetic */ Iterator iterator() {
-        return listIterator(0);
-    }
-
-    @Override // java.util.List
-    public final int lastIndexOf(Object obj) {
-        if (obj == null) {
-            return -1;
-        }
-        for (int size = size() - 1; size >= 0; size--) {
-            if (obj.equals(get(size))) {
-                return size;
-            }
-        }
-        return -1;
-    }
-
-    @Override // java.util.List
-    public final /* synthetic */ ListIterator listIterator() {
-        return listIterator(0);
-    }
-
-    @Override // java.util.List
-    /* renamed from: m */
-    public trd subList(int i, int i2) {
-        q0f.m22387b(i, i2, size());
-        int i3 = i2 - i;
-        return i3 == size() ? this : i3 == 0 ? zrd.f91274e : new mrd(this, i, i3);
-    }
-
-    @Override // java.util.List
-    /* renamed from: n, reason: merged with bridge method [inline-methods] */
-    public final lrd listIterator(int i) {
-        int size = size();
-        if (i >= 0 && i <= size) {
-            return isEmpty() ? f71368b : new lrd(this, i);
-        }
-        t53.m25530i(q0f.m22388c(i, size, "index"));
-        return null;
-    }
-
-    @Override // java.util.List
-    public final Object remove(int i) {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.List
-    public final Object set(int i, Object obj) {
-        throw new UnsupportedOperationException();
     }
 }

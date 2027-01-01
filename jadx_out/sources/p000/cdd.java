@@ -1,48 +1,50 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class cdd implements pd1 {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: a */
-    public final r6e f8163a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class cdd extends TLMethod {
+    public boolean display_author;
+    public long emoji_id;
+    public int flags;
+    public String prompt;
+    public String title;
+    public iqb tone;
 
-    public cdd(r6e r6eVar) {
-        this.f8163a = r6eVar;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return ceb.m3413a(inputSerializedData, i, z);
     }
 
-    @Override // p000.pd1
-    /* renamed from: a */
-    public final void mo3968a(mfd mfdVar) {
-        vqe.m27775i(mfdVar, "channel must not be null");
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "aicompose.updateTone";
     }
 
-    @Override // p000.pd1
-    /* renamed from: b */
-    public final void mo3969b(mfd mfdVar) {
-        vqe.m27775i(mfdVar, "channel must not be null");
-    }
-
-    @Override // p000.pd1
-    /* renamed from: c */
-    public final void mo3970c(mfd mfdVar) {
-        vqe.m27775i(mfdVar, "channel must not be null");
-    }
-
-    @Override // p000.pd1
-    /* renamed from: d */
-    public final void mo3971d(mfd mfdVar) {
-        vqe.m27775i(mfdVar, "channel must not be null");
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1875128487);
+        int flag = TLObject.setFlag(this.flags, 4, this.title != null);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 8, this.prompt != null);
+        this.flags = flag2;
+        outputSerializedData.writeInt32(flag2);
+        this.tone.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeBool(this.display_author);
         }
-        return obj != null && cdd.class == obj.getClass() && this.f8163a == ((cdd) obj).f8163a;
-    }
-
-    public final int hashCode() {
-        return this.f8163a.hashCode();
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeInt64(this.emoji_id);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            outputSerializedData.writeString(this.title);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            outputSerializedData.writeString(this.prompt);
+        }
     }
 }

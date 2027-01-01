@@ -1,22 +1,19 @@
 .class public final Lk2;
-.super Lykd;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final a:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+.field public final a:Lr2;
 
-.field public final b:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
-.field public final c:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
-.field public final d:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
-.field public final e:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+.field public final b:Li66;
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;)V
+.method public constructor <init>(Lr2;Li66;)V
     .locals 0
 
     .line 1
@@ -25,251 +22,79 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lk2;->a:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    iput-object p1, p0, Lk2;->a:Lr2;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lk2;->b:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    iput-object p2, p0, Lk2;->b:Li66;
 
     .line 7
     .line 8
-    iput-object p3, p0, Lk2;->c:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
-    .line 9
-    .line 10
-    iput-object p4, p0, Lk2;->d:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
-    .line 11
-    .line 12
-    iput-object p5, p0, Lk2;->e:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
-    .line 13
-    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ls2;Lj2;Lj2;)Z
-    .locals 2
+.method public final run()V
+    .locals 3
 
     .line 1
-    :cond_0
-    iget-object v0, p0, Lk2;->d:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    iget-object v0, p0, Lk2;->a:Lr2;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1, p2, p3}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->compareAndSet(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Z
+    iget-object v0, v0, Lr2;->a:Ljava/lang/Object;
 
     .line 4
     .line 5
-    .line 6
-    move-result v1
+    if-ne v0, p0, :cond_0
 
+    .line 6
     .line 7
-    if-eqz v1, :cond_1
+    iget-object v0, p0, Lk2;->b:Li66;
 
     .line 8
     .line 9
-    const/4 p0, 0x1
+    invoke-static {v0}, Lr2;->i(Li66;)Ljava/lang/Object;
 
     .line 10
-    return p0
-
     .line 11
-    :cond_1
-    invoke-virtual {v0, p1}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
     .line 12
-    .line 13
-    .line 14
     move-result-object v0
 
+    .line 13
+    sget-object v1, Lr2;->f:Lxag;
+
+    .line 14
     .line 15
-    if-eq v0, p2, :cond_0
+    iget-object v2, p0, Lk2;->a:Lr2;
 
     .line 16
     .line 17
-    const/4 p0, 0x0
+    invoke-virtual {v1, v2, p0, v0}, Lxag;->b(Lr2;Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 18
-    return p0
-.end method
+    .line 19
+    .line 20
+    move-result v0
 
-.method public final b(Ls2;Ljava/lang/Object;Ljava/lang/Object;)Z
-    .locals 2
+    .line 21
+    if-eqz v0, :cond_0
 
-    .line 1
+    .line 22
+    .line 23
+    iget-object p0, p0, Lk2;->a:Lr2;
+
+    .line 24
+    .line 25
+    const/4 v0, 0x0
+
+    .line 26
+    invoke-static {p0, v0}, Lr2;->f(Lr2;Z)V
+
+    .line 27
+    .line 28
+    .line 29
     :cond_0
-    iget-object v0, p0, Lk2;->e:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0, p1, p2, p3}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->compareAndSet(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v1
-
-    .line 7
-    if-eqz v1, :cond_1
-
-    .line 8
-    .line 9
-    const/4 p0, 0x1
-
-    .line 10
-    return p0
-
-    .line 11
-    :cond_1
-    invoke-virtual {v0, p1}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object v0
-
-    .line 15
-    if-eq v0, p2, :cond_0
-
-    .line 16
-    .line 17
-    const/4 p0, 0x0
-
-    .line 18
-    return p0
-.end method
-
-.method public final c(Ls2;Lr2;Lr2;)Z
-    .locals 2
-
-    .line 1
-    :cond_0
-    iget-object v0, p0, Lk2;->c:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0, p1, p2, p3}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->compareAndSet(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v1
-
-    .line 7
-    if-eqz v1, :cond_1
-
-    .line 8
-    .line 9
-    const/4 p0, 0x1
-
-    .line 10
-    return p0
-
-    .line 11
-    :cond_1
-    invoke-virtual {v0, p1}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object v0
-
-    .line 15
-    if-eq v0, p2, :cond_0
-
-    .line 16
-    .line 17
-    const/4 p0, 0x0
-
-    .line 18
-    return p0
-.end method
-
-.method public final d(Ls2;)Lj2;
-    .locals 1
-
-    .line 1
-    sget-object v0, Lj2;->d:Lj2;
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lk2;->d:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
-    .line 4
-    .line 5
-    invoke-virtual {p0, p1, v0}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->getAndSet(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    check-cast p0, Lj2;
-
-    .line 10
-    .line 11
-    return-object p0
-.end method
-
-.method public final e(Ls2;)Lr2;
-    .locals 1
-
-    .line 1
-    sget-object v0, Lr2;->c:Lr2;
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lk2;->c:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
-    .line 4
-    .line 5
-    invoke-virtual {p0, p1, v0}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->getAndSet(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p0
-
-    .line 9
-    check-cast p0, Lr2;
-
-    .line 10
-    .line 11
-    return-object p0
-.end method
-
-.method public final f(Lr2;Lr2;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lk2;->b:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1, p2}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->lazySet(Ljava/lang/Object;Ljava/lang/Object;)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final g(Lr2;Ljava/lang/Thread;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lk2;->a:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1, p2}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->lazySet(Ljava/lang/Object;Ljava/lang/Object;)V
-
-    .line 4
-    .line 5
-    .line 6
     return-void
 .end method

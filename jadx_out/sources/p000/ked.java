@@ -1,67 +1,32 @@
 package p000;
 
-import com.google.android.gms.common.api.Status;
-import com.google.android.gms.common.api.internal.BasePendingResult;
-import java.util.Iterator;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class ked extends BasePendingResult {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class ked extends TLMethod {
+    public sxb bot;
+    public byte[] data;
+    public lrc query_type;
 
-    /* renamed from: o */
-    public yb9 f36670o;
-
-    /* renamed from: p */
-    public final boolean f36671p;
-
-    /* renamed from: q */
-    public final /* synthetic */ z69 f36672q;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ked(z69 z69Var, boolean z) {
-        super(null);
-        this.f36672q = z69Var;
-        this.f36671p = z;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (gzc) TLObject.TLdeserialize("messages.botWidgetQueryAnswer", -1783156701 != i ? null : new gzc(), inputSerializedData, i, z);
     }
 
-    @Override // com.google.android.gms.common.api.internal.BasePendingResult
-    /* renamed from: d */
-    public final /* synthetic */ jb9 mo2261d(Status status) {
-        return new vdd(status, (byte) 1);
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "bots.getProfileWidgetQueryAnswer";
     }
 
-    /* renamed from: n */
-    public abstract void mo14024n();
-
-    /* renamed from: o */
-    public final lad m14025o() {
-        yb9 yb9Var = this.f36670o;
-        if (yb9Var != null) {
-            return yb9Var;
-        }
-        yb9 yb9Var2 = new yb9((Object) this, (byte) 23);
-        this.f36670o = yb9Var2;
-        return yb9Var2;
-    }
-
-    /* renamed from: p */
-    public final void m14026p() {
-        if (!this.f36671p) {
-            Iterator it = this.f36672q.f89218h.iterator();
-            if (it.hasNext()) {
-                throw ws6.m29754l(it);
-            }
-            Iterator it2 = this.f36672q.f89219i.iterator();
-            while (it2.hasNext()) {
-                ((y69) it2.next()).mo26515f();
-            }
-        }
-        try {
-            synchronized (this.f36672q.f89211a) {
-                mo14024n();
-            }
-        } catch (v9d unused) {
-            mo4413a(new vdd(new Status(2100, null, null, null), (byte) 1));
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-2055962508);
+        this.bot.serializeToStream(outputSerializedData);
+        this.query_type.serializeToStream(outputSerializedData);
+        outputSerializedData.writeByteArray(this.data);
     }
 }

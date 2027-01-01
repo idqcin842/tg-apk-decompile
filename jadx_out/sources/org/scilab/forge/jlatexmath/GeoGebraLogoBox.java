@@ -1,21 +1,21 @@
 package org.scilab.forge.jlatexmath;
 
-import p000.xf4;
-import p000.zk7;
+import p000.fk6;
+import p000.xm7;
 import ru.noties.jlatexmath.awt.BasicStroke;
 import ru.noties.jlatexmath.awt.Color;
 import ru.noties.jlatexmath.awt.Graphics2D;
 import ru.noties.jlatexmath.awt.Stroke;
 import ru.noties.jlatexmath.awt.geom.AffineTransform;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class GeoGebraLogoBox extends Box {
-    private static final Color gray = new Color(zk7.f90748l1, zk7.f90748l1, zk7.f90748l1);
-    private static final Color blue = new Color(zk7.f90725h2, zk7.f90725h2, zk7.f90703d4);
+    private static final Color gray = new Color(xm7.f86732l1, xm7.f86732l1, xm7.f86732l1);
+    private static final Color blue = new Color(xm7.f86709h2, xm7.f86709h2, xm7.f86684d4);
 
     /* renamed from: st */
-    private static final BasicStroke f49773st = new BasicStroke(3.8f, 0, 0, 4.0f);
+    private static final BasicStroke f51634st = new BasicStroke(3.8f, 0, 0, 4.0f);
 
     public GeoGebraLogoBox(float f, float f2) {
         this.depth = 0.0f;
@@ -39,9 +39,9 @@ public class GeoGebraLogoBox extends Box {
         Color color = graphics2D.getColor();
         Stroke stroke = graphics2D.getStroke();
         float f3 = this.height;
-        graphics2D.translate(xf4.m30568A(f3, 0.25f, 2.15f, f), f2 - (f3 * 0.81395346f));
+        graphics2D.translate(fk6.m7164d(f3, 0.25f, 2.15f, f), f2 - (f3 * 0.81395346f));
         graphics2D.setColor(gray);
-        graphics2D.setStroke(f49773st);
+        graphics2D.setStroke(f51634st);
         float f4 = this.height;
         graphics2D.scale((f4 * 0.05f) / 2.15f, (f4 * 0.05f) / 2.15f);
         graphics2D.rotate(-0.4537856055185257d, 20.5d, 17.5d);

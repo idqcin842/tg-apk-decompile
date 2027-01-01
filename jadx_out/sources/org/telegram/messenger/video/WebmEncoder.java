@@ -22,56 +22,56 @@ import org.telegram.messenger.AbstractApplicationC1159a;
 import org.telegram.messenger.video.MediaCodecVideoConvertor;
 import org.telegram.p006ui.Components.RLottieNative;
 import org.telegram.tgnet.TLObject;
-import p000.AbstractC1097nl;
-import p000.C1098nm;
-import p000.C1135om;
-import p000.C1506rm;
-import p000.bi8;
-import p000.e7c;
-import p000.f84;
-import p000.gc1;
-import p000.it7;
-import p000.pac;
-import p000.qac;
-import p000.qk6;
-import p000.s76;
-import p000.sac;
-import p000.t60;
-import p000.up3;
-import p000.uq3;
-import p000.xq3;
+import p000.AbstractC0361gm;
+import p000.C0362gn;
+import p000.C0399hn;
+import p000.C0988kn;
+import p000.hr3;
+import p000.nm6;
+import p000.oye;
+import p000.pye;
+import p000.qs3;
+import p000.qv7;
+import p000.rye;
+import p000.s70;
+import p000.sue;
+import p000.tc1;
+import p000.tj8;
+import p000.ts3;
+import p000.u94;
+import p000.x96;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class WebmEncoder {
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class FrameDrawer {
 
         /* renamed from: H */
-        private final int f50224H;
+        private final int f52080H;
 
         /* renamed from: W */
-        private final int f50225W;
+        private final int f52081W;
         private final Paint bitmapPaint;
         private final Paint clearPaint;
         private final Path clipPath;
         private final int fps;
-        private final ArrayList<qac> mediaEntities;
+        private final ArrayList<pye> mediaEntities;
         Path path;
         private final Bitmap photo;
         Paint textColorPaint;
         Paint xRefPaint;
 
         public FrameDrawer(MediaCodecVideoConvertor.ConvertVideoParams convertVideoParams) {
-            ArrayList<qac> arrayList = new ArrayList<>();
+            ArrayList<pye> arrayList = new ArrayList<>();
             this.mediaEntities = arrayList;
             this.clearPaint = new Paint(1);
             this.bitmapPaint = new Paint(5);
             int i = convertVideoParams.resultWidth;
-            this.f50225W = i;
+            this.f52081W = i;
             int i2 = convertVideoParams.resultHeight;
-            this.f50224H = i2;
+            this.f52080H = i2;
             this.fps = convertVideoParams.framerate;
             Path path = new Path();
             this.clipPath = path;
@@ -80,28 +80,28 @@ public class WebmEncoder {
             arrayList.addAll(convertVideoParams.mediaEntities);
             int size = arrayList.size();
             for (int i3 = 0; i3 < size; i3++) {
-                qac qacVar = this.mediaEntities.get(i3);
-                byte b = qacVar.f59366a;
+                pye pyeVar = this.mediaEntities.get(i3);
+                byte b = pyeVar.f61411a;
                 if (b == 0 || b == 2 || b == 5) {
-                    initStickerEntity(qacVar);
+                    initStickerEntity(pyeVar);
                 } else if (b == 1) {
-                    initTextEntity(qacVar);
+                    initTextEntity(pyeVar);
                 }
             }
             this.clearPaint.setXfermode(new PorterDuffXfermode(PorterDuff.Mode.CLEAR));
         }
 
-        private void applyRoundRadius(qac qacVar, Bitmap bitmap, int i) {
-            if (bitmap == null || qacVar == null) {
+        private void applyRoundRadius(pye pyeVar, Bitmap bitmap, int i) {
+            if (bitmap == null || pyeVar == null) {
                 return;
             }
-            if (qacVar.f59385s == 0.0f && i == 0) {
+            if (pyeVar.f61430s == 0.0f && i == 0) {
                 return;
             }
-            if (qacVar.f59352M == null) {
-                qacVar.f59352M = new Canvas(bitmap);
+            if (pyeVar.f61397M == null) {
+                pyeVar.f61397M = new Canvas(bitmap);
             }
-            if (qacVar.f59385s != 0.0f) {
+            if (pyeVar.f61430s != 0.0f) {
                 if (this.path == null) {
                     this.path = new Path();
                 }
@@ -111,11 +111,11 @@ public class WebmEncoder {
                     paint.setColor(-16777216);
                     this.xRefPaint.setXfermode(new PorterDuffXfermode(PorterDuff.Mode.CLEAR));
                 }
-                float min = Math.min(bitmap.getWidth(), bitmap.getHeight()) * qacVar.f59385s;
+                float min = Math.min(bitmap.getWidth(), bitmap.getHeight()) * pyeVar.f61430s;
                 this.path.rewind();
                 this.path.addRoundRect(new RectF(0.0f, 0.0f, bitmap.getWidth(), bitmap.getHeight()), min, min, Path.Direction.CCW);
                 this.path.toggleInverseFillType();
-                qacVar.f59352M.drawPath(this.path, this.xRefPaint);
+                pyeVar.f61397M.drawPath(this.path, this.xRefPaint);
             }
             if (i != 0) {
                 if (this.textColorPaint == null) {
@@ -124,68 +124,68 @@ public class WebmEncoder {
                     paint2.setXfermode(new PorterDuffXfermode(PorterDuff.Mode.SRC_IN));
                 }
                 this.textColorPaint.setColor(i);
-                qacVar.f59352M.drawRect(0.0f, 0.0f, bitmap.getWidth(), bitmap.getHeight(), this.textColorPaint);
+                pyeVar.f61397M.drawRect(0.0f, 0.0f, bitmap.getWidth(), bitmap.getHeight(), this.textColorPaint);
             }
         }
 
-        private void drawEntity(Canvas canvas, qac qacVar, int i, long j) {
+        private void drawEntity(Canvas canvas, pye pyeVar, int i, long j) {
             FrameDrawer frameDrawer;
             Canvas canvas2;
             long j2;
-            qac qacVar2;
-            C1506rm c1506rm;
-            RLottieNative rLottieNative = qacVar.f59343D;
+            pye pyeVar2;
+            C0988kn c0988kn;
+            RLottieNative rLottieNative = pyeVar.f61388D;
             int i2 = 0;
             if (rLottieNative != null) {
-                Bitmap bitmap = qacVar.f59346G;
-                if (bitmap == null || qacVar.f59364Y <= 0 || qacVar.f59365Z <= 0) {
+                Bitmap bitmap = pyeVar.f61391G;
+                if (bitmap == null || pyeVar.f61409Y <= 0 || pyeVar.f61410Z <= 0) {
                     return;
                 }
-                rLottieNative.m19191c((int) qacVar.f59344E, bitmap, true);
-                Bitmap bitmap2 = qacVar.f59346G;
-                if ((qacVar.f59368b & 8) == 0) {
+                rLottieNative.m20156c((int) pyeVar.f61389E, bitmap, true);
+                Bitmap bitmap2 = pyeVar.f61391G;
+                if ((pyeVar.f61413b & 8) == 0) {
                     i = 0;
                 }
-                applyRoundRadius(qacVar, bitmap2, i);
-                canvas.drawBitmap(qacVar.f59346G, qacVar.f59347H, this.bitmapPaint);
-                float f = qacVar.f59344E + qacVar.f59345F;
-                qacVar.f59344E = f;
-                if (f >= qacVar.f59343D.f51923a[0]) {
-                    qacVar.f59344E = 0.0f;
+                applyRoundRadius(pyeVar, bitmap2, i);
+                canvas.drawBitmap(pyeVar.f61391G, pyeVar.f61392H, this.bitmapPaint);
+                float f = pyeVar.f61389E + pyeVar.f61390F;
+                pyeVar.f61389E = f;
+                if (f >= pyeVar.f61388D.f53668a[0]) {
+                    pyeVar.f61389E = 0.0f;
                     return;
                 }
                 return;
             }
-            if (qacVar.f59350K != null) {
-                float f2 = qacVar.f59344E;
+            if (pyeVar.f61395K != null) {
+                float f2 = pyeVar.f61389E;
                 int i3 = (int) f2;
-                float f3 = f2 + qacVar.f59345F;
-                qacVar.f59344E = f3;
+                float f3 = f2 + pyeVar.f61390F;
+                pyeVar.f61389E = f3;
                 int i4 = (int) f3;
                 while (true) {
-                    c1506rm = qacVar.f59350K;
+                    c0988kn = pyeVar.f61395K;
                     if (i3 == i4) {
                         break;
                     }
-                    c1506rm.m23669r(true);
+                    c0988kn.m14637r(true);
                     i4--;
                 }
-                C1135om c1135om = c1506rm.f63922w;
-                Bitmap bitmap3 = c1135om != null ? c1135om.f49521b : null;
+                C0399hn c0399hn = c0988kn.f38153w;
+                Bitmap bitmap3 = c0399hn != null ? c0399hn.f27582b : null;
                 if (bitmap3 != null) {
-                    canvas.drawBitmap(bitmap3, qacVar.f59347H, this.bitmapPaint);
+                    canvas.drawBitmap(bitmap3, pyeVar.f61392H, this.bitmapPaint);
                     return;
                 }
                 return;
             }
-            canvas.drawBitmap(qacVar.f59346G, qacVar.f59347H, this.bitmapPaint);
-            ArrayList arrayList = qacVar.f59377k;
+            canvas.drawBitmap(pyeVar.f61391G, pyeVar.f61392H, this.bitmapPaint);
+            ArrayList arrayList = pyeVar.f61422k;
             if (arrayList == null || arrayList.isEmpty()) {
                 return;
             }
-            while (i2 < qacVar.f59377k.size()) {
-                pac pacVar = (pac) qacVar.f59377k.get(i2);
-                if (pacVar == null || (qacVar2 = pacVar.f56662b) == null) {
+            while (i2 < pyeVar.f61422k.size()) {
+                oye oyeVar = (oye) pyeVar.f61422k.get(i2);
+                if (oyeVar == null || (pyeVar2 = oyeVar.f57523b) == null) {
                     frameDrawer = this;
                     canvas2 = canvas;
                     j2 = j;
@@ -193,7 +193,7 @@ public class WebmEncoder {
                     frameDrawer = this;
                     canvas2 = canvas;
                     j2 = j;
-                    frameDrawer.drawEntity(canvas2, qacVar2, qacVar.f59378l, j2);
+                    frameDrawer.drawEntity(canvas2, pyeVar2, pyeVar.f61423l, j2);
                 }
                 i2++;
                 this = frameDrawer;
@@ -203,219 +203,219 @@ public class WebmEncoder {
         }
 
         /* JADX INFO: Access modifiers changed from: private */
-        public void initStickerEntity(qac qacVar) {
-            int i = (int) (qacVar.f59372f * this.f50225W);
-            qacVar.f59364Y = i;
-            int i2 = (int) (qacVar.f59373g * this.f50224H);
-            qacVar.f59365Z = i2;
+        public void initStickerEntity(pye pyeVar) {
+            int i = (int) (pyeVar.f61417f * this.f52081W);
+            pyeVar.f61409Y = i;
+            int i2 = (int) (pyeVar.f61418g * this.f52080H);
+            pyeVar.f61410Z = i2;
             int i3 = 512;
             if (i > 512) {
                 i2 = (int) ((i2 / i) * 512.0f);
-                qacVar.f59365Z = i2;
-                qacVar.f59364Y = 512;
+                pyeVar.f61410Z = i2;
+                pyeVar.f61409Y = 512;
                 i = 512;
             }
             if (i2 > 512) {
                 i = (int) ((i / i2) * 512.0f);
-                qacVar.f59364Y = i;
-                qacVar.f59365Z = 512;
+                pyeVar.f61409Y = i;
+                pyeVar.f61410Z = 512;
             } else {
                 i3 = i2;
             }
-            byte b = qacVar.f59368b;
+            byte b = pyeVar.f61413b;
             if ((b & 1) != 0) {
                 if (i <= 0 || i3 <= 0) {
                     return;
                 }
-                qacVar.f59346G = Bitmap.createBitmap(i, i3, Bitmap.Config.ARGB_8888);
-                RLottieNative m19189a = RLottieNative.m19189a(qacVar.f59376j, null, null, null, 0, null);
-                qacVar.f59343D = m19189a;
-                qacVar.f59345F = m19189a != null ? m19189a.f51923a[1] / this.fps : 0.0f;
+                pyeVar.f61391G = Bitmap.createBitmap(i, i3, Bitmap.Config.ARGB_8888);
+                RLottieNative m20154a = RLottieNative.m20154a(pyeVar.f61421j, null, null, null, 0, null);
+                pyeVar.f61388D = m20154a;
+                pyeVar.f61390F = m20154a != null ? m20154a.f53668a[1] / this.fps : 0.0f;
             } else if ((b & 4) != 0) {
-                qacVar.f59351L = false;
-                C1506rm c1506rm = new C1506rm(new File(qacVar.f59376j), true, 0L, 0, null, null, null, 0L, e7c.f14729t0, true, 512, 512, null, 0, true);
-                qacVar.f59350K = c1506rm;
-                qacVar.f59345F = c1506rm.f63896d[5] / this.fps;
-                qacVar.f59344E = 1.0f;
-                c1506rm.m23669r(true);
+                pyeVar.f61396L = false;
+                C0988kn c0988kn = new C0988kn(new File(pyeVar.f61421j), true, 0L, 0, null, null, null, 0L, sue.f70479w0, true, 512, 512, null, 0, true);
+                pyeVar.f61395K = c0988kn;
+                pyeVar.f61390F = c0988kn.f38127d[5] / this.fps;
+                pyeVar.f61389E = 1.0f;
+                c0988kn.m14637r(true);
             } else {
-                String str = qacVar.f59376j;
-                if (!TextUtils.isEmpty(qacVar.f59386t) && (qacVar.f59368b & 16) != 0) {
-                    str = qacVar.f59386t;
+                String str = pyeVar.f61421j;
+                if (!TextUtils.isEmpty(pyeVar.f61431t) && (pyeVar.f61413b & 16) != 0) {
+                    str = pyeVar.f61431t;
                 }
                 BitmapFactory.Options options = new BitmapFactory.Options();
-                if (qacVar.f59366a == 2) {
+                if (pyeVar.f61411a == 2) {
                     options.inMutable = true;
                 }
                 Bitmap decodeFile = BitmapFactory.decodeFile(str, options);
-                qacVar.f59346G = decodeFile;
-                if (qacVar.f59366a == 2 && decodeFile != null) {
-                    qacVar.f59385s = AbstractC1097nl.m16645M(12.0f) / Math.min(qacVar.f59383q, qacVar.f59384r);
-                    Pair m16656O0 = AbstractC1097nl.m16656O0(qacVar.f59376j);
-                    qacVar.f59371e = (float) (qacVar.f59371e - Math.toRadians(((Integer) m16656O0.first).intValue()));
-                    if ((((Integer) m16656O0.first).intValue() / 90) % 2 == 1) {
-                        float f = qacVar.f59369c;
-                        float f2 = qacVar.f59372f;
+                pyeVar.f61391G = decodeFile;
+                if (pyeVar.f61411a == 2 && decodeFile != null) {
+                    pyeVar.f61430s = AbstractC0361gm.m8796M(12.0f) / Math.min(pyeVar.f61428q, pyeVar.f61429r);
+                    Pair m8812P0 = AbstractC0361gm.m8812P0(pyeVar.f61421j);
+                    pyeVar.f61416e = (float) (pyeVar.f61416e - Math.toRadians(((Integer) m8812P0.first).intValue()));
+                    if ((((Integer) m8812P0.first).intValue() / 90) % 2 == 1) {
+                        float f = pyeVar.f61414c;
+                        float f2 = pyeVar.f61417f;
                         float f3 = (f2 / 2.0f) + f;
-                        float f4 = qacVar.f59370d;
-                        float f5 = qacVar.f59373g;
+                        float f4 = pyeVar.f61415d;
+                        float f5 = pyeVar.f61418g;
                         float f6 = (f5 / 2.0f) + f4;
-                        float f7 = this.f50225W;
-                        float f8 = this.f50224H;
+                        float f7 = this.f52081W;
+                        float f8 = this.f52080H;
                         float f9 = (f2 * f7) / f8;
                         float f10 = (f5 * f8) / f7;
-                        qacVar.f59372f = f10;
-                        qacVar.f59373g = f9;
-                        qacVar.f59369c = f3 - (f10 / 2.0f);
-                        qacVar.f59370d = f6 - (f9 / 2.0f);
+                        pyeVar.f61417f = f10;
+                        pyeVar.f61418g = f9;
+                        pyeVar.f61414c = f3 - (f10 / 2.0f);
+                        pyeVar.f61415d = f6 - (f9 / 2.0f);
                     }
-                    applyRoundRadius(qacVar, qacVar.f59346G, 0);
+                    applyRoundRadius(pyeVar, pyeVar.f61391G, 0);
                 } else if (decodeFile != null) {
-                    float width = decodeFile.getWidth() / qacVar.f59346G.getHeight();
+                    float width = decodeFile.getWidth() / pyeVar.f61391G.getHeight();
                     if (width > 1.0f) {
-                        float f11 = qacVar.f59373g;
+                        float f11 = pyeVar.f61418g;
                         float f12 = f11 / width;
-                        qacVar.f59370d = gc1.m8884y(f11, f12, 2.0f, qacVar.f59370d);
-                        qacVar.f59373g = f12;
+                        pyeVar.f61415d = tc1.m27715x(f11, f12, 2.0f, pyeVar.f61415d);
+                        pyeVar.f61418g = f12;
                     } else if (width < 1.0f) {
-                        float f13 = qacVar.f59372f;
+                        float f13 = pyeVar.f61417f;
                         float f14 = width * f13;
-                        qacVar.f59369c = gc1.m8884y(f13, f14, 2.0f, qacVar.f59369c);
-                        qacVar.f59372f = f14;
+                        pyeVar.f61414c = tc1.m27715x(f13, f14, 2.0f, pyeVar.f61414c);
+                        pyeVar.f61417f = f14;
                     }
                 }
             }
-            setupMatrix(qacVar);
+            setupMatrix(pyeVar);
         }
 
-        private void initTextEntity(final qac qacVar) {
+        private void initTextEntity(final pye pyeVar) {
             int i;
-            uq3[] uq3VarArr;
-            Typeface m12143b;
-            final up3 up3Var = new up3(AbstractApplicationC1159a.f50188b);
-            up3Var.getPaint().setAntiAlias(true);
-            up3Var.f37325H = false;
-            up3Var.setBackgroundColor(0);
-            up3Var.setPadding(AbstractC1097nl.m16645M(7.0f), AbstractC1097nl.m16645M(7.0f), AbstractC1097nl.m16645M(7.0f), AbstractC1097nl.m16645M(7.0f));
-            it7 it7Var = qacVar.f59380n;
-            if (it7Var != null && (m12143b = it7Var.m12143b()) != null) {
-                up3Var.setTypeface(m12143b);
+            qs3[] qs3VarArr;
+            Typeface m25156b;
+            final hr3 hr3Var = new hr3(AbstractApplicationC1159a.f52044b);
+            hr3Var.getPaint().setAntiAlias(true);
+            hr3Var.f90621K = false;
+            hr3Var.setBackgroundColor(0);
+            hr3Var.setPadding(AbstractC0361gm.m8796M(7.0f), AbstractC0361gm.m8796M(7.0f), AbstractC0361gm.m8796M(7.0f), AbstractC0361gm.m8796M(7.0f));
+            qv7 qv7Var = pyeVar.f61425n;
+            if (qv7Var != null && (m25156b = qv7Var.m25156b()) != null) {
+                hr3Var.setTypeface(m25156b);
             }
-            up3Var.setTextSize(0, qacVar.f59379m);
-            SpannableString spannableString = new SpannableString(qacVar.f59376j);
-            ArrayList arrayList = qacVar.f59377k;
+            hr3Var.setTextSize(0, pyeVar.f61424m);
+            SpannableString spannableString = new SpannableString(pyeVar.f61421j);
+            ArrayList arrayList = pyeVar.f61422k;
             int size = arrayList.size();
             int i2 = 0;
             while (i2 < size) {
                 int i3 = i2 + 1;
-                final pac pacVar = (pac) arrayList.get(i2);
-                if (pacVar.f56661a != null) {
-                    qac qacVar2 = new qac();
-                    pacVar.f56662b = qacVar2;
-                    qacVar2.f59376j = pacVar.f56661a;
-                    qacVar2.f59368b = pacVar.f56663c;
-                    C1098nm c1098nm = new C1098nm(0L, 1.0f, up3Var.getPaint().getFontMetricsInt()) { // from class: org.telegram.messenger.video.WebmEncoder.FrameDrawer.1
-                        @Override // p000.C1098nm, android.text.style.ReplacementSpan
+                final oye oyeVar = (oye) arrayList.get(i2);
+                if (oyeVar.f57522a != null) {
+                    pye pyeVar2 = new pye();
+                    oyeVar.f57523b = pyeVar2;
+                    pyeVar2.f61421j = oyeVar.f57522a;
+                    pyeVar2.f61413b = oyeVar.f57524c;
+                    C0362gn c0362gn = new C0362gn(0L, 1.0f, hr3Var.getPaint().getFontMetricsInt()) { // from class: org.telegram.messenger.video.WebmEncoder.FrameDrawer.1
+                        @Override // p000.C0362gn, android.text.style.ReplacementSpan
                         public void draw(Canvas canvas, CharSequence charSequence, int i4, int i5, float f, int i6, int i7, int i8, Paint paint) {
                             super.draw(canvas, charSequence, i4, i5, f, i6, i7, i8, paint);
-                            qac qacVar3 = qacVar;
-                            float paddingLeft = ((((this.measuredSize / 2.0f) + (up3Var.getPaddingLeft() + f)) / qacVar3.f59383q) * qacVar3.f59372f) + qacVar.f59369c;
-                            float f2 = qacVar3.f59370d;
-                            qac qacVar4 = qacVar;
-                            float paddingTop = (((i8 - i6) / 2.0f) + (up3Var.getPaddingTop() + i6)) / qacVar4.f59384r;
-                            float f3 = qacVar4.f59373g;
+                            pye pyeVar3 = pyeVar;
+                            float paddingLeft = ((((this.measuredSize / 2.0f) + (hr3Var.getPaddingLeft() + f)) / pyeVar3.f61428q) * pyeVar3.f61417f) + pyeVar.f61414c;
+                            float f2 = pyeVar3.f61415d;
+                            pye pyeVar4 = pyeVar;
+                            float paddingTop = (((i8 - i6) / 2.0f) + (hr3Var.getPaddingTop() + i6)) / pyeVar4.f61429r;
+                            float f3 = pyeVar4.f61418g;
                             float f4 = (paddingTop * f3) + f2;
-                            if (qacVar4.f59371e != 0.0f) {
-                                float f5 = (qacVar4.f59372f / 2.0f) + qacVar4.f59369c;
-                                float f6 = (f3 / 2.0f) + qacVar4.f59370d;
-                                float f7 = FrameDrawer.this.f50225W / FrameDrawer.this.f50224H;
+                            if (pyeVar4.f61416e != 0.0f) {
+                                float f5 = (pyeVar4.f61417f / 2.0f) + pyeVar4.f61414c;
+                                float f6 = (f3 / 2.0f) + pyeVar4.f61415d;
+                                float f7 = FrameDrawer.this.f52081W / FrameDrawer.this.f52080H;
                                 double d = paddingLeft - f5;
                                 double d2 = (f4 - f6) / f7;
-                                paddingLeft = ((float) ((Math.cos(-qacVar.f59371e) * d) - (Math.sin(-qacVar.f59371e) * d2))) + f5;
-                                f4 = (((float) bi8.m2814c(-qacVar.f59371e, d2, Math.sin(-qacVar.f59371e) * d)) * f7) + f6;
+                                paddingLeft = ((float) ((Math.cos(-pyeVar.f61416e) * d) - (Math.sin(-pyeVar.f61416e) * d2))) + f5;
+                                f4 = (((float) tj8.m27887c(-pyeVar.f61416e, d2, Math.sin(-pyeVar.f61416e) * d)) * f7) + f6;
                             }
-                            qac qacVar5 = pacVar.f56662b;
+                            pye pyeVar5 = oyeVar.f57523b;
                             float f8 = this.measuredSize;
-                            qac qacVar6 = qacVar;
-                            float f9 = (f8 / qacVar6.f59383q) * qacVar6.f59372f;
-                            qacVar5.f59372f = f9;
-                            float f10 = (f8 / qacVar6.f59384r) * qacVar6.f59373g;
-                            qacVar5.f59373g = f10;
-                            qacVar5.f59369c = paddingLeft - (f9 / 2.0f);
-                            qacVar5.f59370d = f4 - (f10 / 2.0f);
-                            qacVar5.f59371e = qacVar6.f59371e;
-                            if (qacVar5.f59346G == null) {
-                                FrameDrawer.this.initStickerEntity(qacVar5);
+                            pye pyeVar6 = pyeVar;
+                            float f9 = (f8 / pyeVar6.f61428q) * pyeVar6.f61417f;
+                            pyeVar5.f61417f = f9;
+                            float f10 = (f8 / pyeVar6.f61429r) * pyeVar6.f61418g;
+                            pyeVar5.f61418g = f10;
+                            pyeVar5.f61414c = paddingLeft - (f9 / 2.0f);
+                            pyeVar5.f61415d = f4 - (f10 / 2.0f);
+                            pyeVar5.f61416e = pyeVar6.f61416e;
+                            if (pyeVar5.f61391G == null) {
+                                FrameDrawer.this.initStickerEntity(pyeVar5);
                             }
                         }
                     };
-                    int i4 = pacVar.offset;
-                    spannableString.setSpan(c1098nm, i4, pacVar.length + i4, 33);
+                    int i4 = oyeVar.offset;
+                    spannableString.setSpan(c0362gn, i4, oyeVar.length + i4, 33);
                 }
                 i2 = i3;
             }
-            CharSequence m30930m = xq3.m30930m(spannableString, up3Var.getPaint().getFontMetricsInt(), false, null, 0);
-            if ((m30930m instanceof Spanned) && (uq3VarArr = (uq3[]) ((Spanned) m30930m).getSpans(0, m30930m.length(), uq3.class)) != null) {
-                for (uq3 uq3Var : uq3VarArr) {
-                    uq3Var.f74002b = 0.85f;
+            CharSequence m28181m = ts3.m28181m(spannableString, hr3Var.getPaint().getFontMetricsInt(), false, null, 0);
+            if ((m28181m instanceof Spanned) && (qs3VarArr = (qs3[]) ((Spanned) m28181m).getSpans(0, m28181m.length(), qs3.class)) != null) {
+                for (qs3 qs3Var : qs3VarArr) {
+                    qs3Var.f63814b = 0.85f;
                 }
             }
-            up3Var.setText(m30930m);
-            up3Var.setTextColor(qacVar.f59378l);
-            int i5 = qacVar.f59382p;
-            up3Var.setGravity(i5 != 1 ? i5 != 2 ? 19 : 21 : 17);
-            int i6 = qacVar.f59382p;
+            hr3Var.setText(m28181m);
+            hr3Var.setTextColor(pyeVar.f61423l);
+            int i5 = pyeVar.f61427p;
+            hr3Var.setGravity(i5 != 1 ? i5 != 2 ? 19 : 21 : 17);
+            int i6 = pyeVar.f61427p;
             if (i6 != 1) {
-                boolean z = s76.f65639a0;
+                boolean z = x96.f85302a0;
                 i = (i6 == 2 ? !z : z) ? 3 : 2;
             } else {
                 i = 4;
             }
-            up3Var.setTextAlignment(i);
-            up3Var.setHorizontallyScrolling(false);
-            up3Var.setImeOptions(TLObject.FLAG_28);
-            up3Var.setFocusableInTouchMode(true);
-            up3Var.setInputType(up3Var.getInputType() | TLObject.FLAG_14);
-            setBreakStrategy(up3Var);
-            byte b = qacVar.f59368b;
+            hr3Var.setTextAlignment(i);
+            hr3Var.setHorizontallyScrolling(false);
+            hr3Var.setImeOptions(TLObject.FLAG_28);
+            hr3Var.setFocusableInTouchMode(true);
+            hr3Var.setInputType(hr3Var.getInputType() | TLObject.FLAG_14);
+            setBreakStrategy(hr3Var);
+            byte b = pyeVar.f61413b;
             if (b == 0) {
-                up3Var.setFrameColor(qacVar.f59378l);
-                up3Var.setTextColor(AbstractC1097nl.m16590B(qacVar.f59378l) >= 0.721f ? -16777216 : -1);
+                hr3Var.setFrameColor(pyeVar.f61423l);
+                hr3Var.setTextColor(AbstractC0361gm.m8741B(pyeVar.f61423l) >= 0.721f ? -16777216 : -1);
             } else if (b == 1) {
-                up3Var.setFrameColor(AbstractC1097nl.m16590B(qacVar.f59378l) >= 0.25f ? -1728053248 : -1711276033);
-                up3Var.setTextColor(qacVar.f59378l);
+                hr3Var.setFrameColor(AbstractC0361gm.m8741B(pyeVar.f61423l) >= 0.25f ? -1728053248 : -1711276033);
+                hr3Var.setTextColor(pyeVar.f61423l);
             } else if (b == 2) {
-                up3Var.setFrameColor(AbstractC1097nl.m16590B(qacVar.f59378l) >= 0.25f ? -16777216 : -1);
-                up3Var.setTextColor(qacVar.f59378l);
+                hr3Var.setFrameColor(AbstractC0361gm.m8741B(pyeVar.f61423l) >= 0.25f ? -16777216 : -1);
+                hr3Var.setTextColor(pyeVar.f61423l);
             } else if (b == 3) {
-                up3Var.setFrameColor(0);
-                up3Var.setTextColor(qacVar.f59378l);
+                hr3Var.setFrameColor(0);
+                hr3Var.setTextColor(pyeVar.f61423l);
             }
-            up3Var.measure(View.MeasureSpec.makeMeasureSpec(qacVar.f59383q, TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(qacVar.f59384r, TLObject.FLAG_30));
-            up3Var.layout(0, 0, qacVar.f59383q, qacVar.f59384r);
-            qacVar.f59346G = Bitmap.createBitmap(qacVar.f59383q, qacVar.f59384r, Bitmap.Config.ARGB_8888);
-            up3Var.draw(new Canvas(qacVar.f59346G));
-            setupMatrix(qacVar);
+            hr3Var.measure(View.MeasureSpec.makeMeasureSpec(pyeVar.f61428q, TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(pyeVar.f61429r, TLObject.FLAG_30));
+            hr3Var.layout(0, 0, pyeVar.f61428q, pyeVar.f61429r);
+            pyeVar.f61391G = Bitmap.createBitmap(pyeVar.f61428q, pyeVar.f61429r, Bitmap.Config.ARGB_8888);
+            hr3Var.draw(new Canvas(pyeVar.f61391G));
+            setupMatrix(pyeVar);
         }
 
-        private void setupMatrix(qac qacVar) {
-            C1506rm c1506rm;
+        private void setupMatrix(pye pyeVar) {
+            C0988kn c0988kn;
             Matrix matrix = new Matrix();
-            qacVar.f59347H = matrix;
-            Bitmap bitmap = qacVar.f59346G;
-            if (bitmap == null && (c1506rm = qacVar.f59350K) != null) {
-                C1135om c1135om = c1506rm.f63922w;
-                bitmap = c1135om != null ? c1135om.f49521b : null;
+            pyeVar.f61392H = matrix;
+            Bitmap bitmap = pyeVar.f61391G;
+            if (bitmap == null && (c0988kn = pyeVar.f61395K) != null) {
+                C0399hn c0399hn = c0988kn.f38153w;
+                bitmap = c0399hn != null ? c0399hn.f27582b : null;
             }
             if (bitmap != null) {
                 matrix.postScale(1.0f / bitmap.getWidth(), 1.0f / bitmap.getHeight());
             }
-            if (qacVar.f59366a != 1 && (qacVar.f59368b & 2) != 0) {
-                qacVar.f59347H.postScale(-1.0f, 1.0f, 0.5f, 0.5f);
+            if (pyeVar.f61411a != 1 && (pyeVar.f61413b & 2) != 0) {
+                pyeVar.f61392H.postScale(-1.0f, 1.0f, 0.5f, 0.5f);
             }
-            qacVar.f59347H.postScale(qacVar.f59372f * this.f50225W, qacVar.f59373g * this.f50224H);
-            qacVar.f59347H.postTranslate(qacVar.f59369c * this.f50225W, qacVar.f59370d * this.f50224H);
-            qacVar.f59347H.postRotate((float) (((-qacVar.f59371e) / 3.141592653589793d) * 180.0d), ((qacVar.f59372f / 2.0f) + qacVar.f59369c) * this.f50225W, ((qacVar.f59373g / 2.0f) + qacVar.f59370d) * this.f50224H);
+            pyeVar.f61392H.postScale(pyeVar.f61417f * this.f52081W, pyeVar.f61418g * this.f52080H);
+            pyeVar.f61392H.postTranslate(pyeVar.f61414c * this.f52081W, pyeVar.f61415d * this.f52080H);
+            pyeVar.f61392H.postRotate((float) (((-pyeVar.f61416e) / 3.141592653589793d) * 180.0d), ((pyeVar.f61417f / 2.0f) + pyeVar.f61414c) * this.f52081W, ((pyeVar.f61418g / 2.0f) + pyeVar.f61415d) * this.f52080H);
         }
 
         public void draw(Canvas canvas, int i) {
@@ -429,14 +429,14 @@ public class WebmEncoder {
             long j = (1000000000 / this.fps) * i;
             int size = this.mediaEntities.size();
             for (int i2 = 0; i2 < size; i2++) {
-                qac qacVar = this.mediaEntities.get(i2);
-                drawEntity(canvas, qacVar, qacVar.f59378l, j);
+                pye pyeVar = this.mediaEntities.get(i2);
+                drawEntity(canvas, pyeVar, pyeVar.f61423l, j);
             }
             canvas.restore();
         }
 
-        public void setBreakStrategy(up3 up3Var) {
-            up3Var.setBreakStrategy(0);
+        public void setBreakStrategy(hr3 hr3Var) {
+            hr3Var.setBreakStrategy(0);
         }
     }
 
@@ -450,10 +450,10 @@ public class WebmEncoder {
         boolean z;
         boolean z2;
         long length;
-        qk6 qk6Var;
+        nm6 nm6Var;
         int i2;
         Bitmap bitmap;
-        qk6 qk6Var2;
+        nm6 nm6Var2;
         int i3 = convertVideoParams.resultWidth;
         int i4 = convertVideoParams.resultHeight;
         long createEncoder = createEncoder(convertVideoParams.cacheFile.getAbsolutePath(), i3, i4, convertVideoParams.framerate, convertVideoParams.bitrate);
@@ -475,19 +475,19 @@ public class WebmEncoder {
                     bitmap2.copyPixelsToBuffer(allocateDirect);
                     allocateDirect.flip();
                     if (!writeFrame(createEncoder, allocateDirect, i3, i4)) {
-                        f84.m7247b("webm writeFile error at " + i5 + "/" + ceil);
+                        u94.m28727b("webm writeFile error at " + i5 + "/" + ceil);
                         stop(createEncoder);
                         bitmap2.recycle();
                         return z3;
                     }
-                    qk6 qk6Var3 = convertVideoParams.callback;
-                    if (qk6Var3 != null) {
+                    nm6 nm6Var3 = convertVideoParams.callback;
+                    if (nm6Var3 != null) {
                         z = z3;
                         try {
                             bitmap = bitmap2;
                         } catch (Exception e) {
                             e = e;
-                            f84.m7252g(e);
+                            u94.m28732g(e);
                             stop(createEncoder);
                             if (bitmap2 != null) {
                                 bitmap2.recycle();
@@ -496,19 +496,19 @@ public class WebmEncoder {
                             length = convertVideoParams.cacheFile.length();
                             if (i > 0) {
                             }
-                            qk6Var = convertVideoParams.callback;
-                            if (qk6Var != null) {
+                            nm6Var = convertVideoParams.callback;
+                            if (nm6Var != null) {
                             }
-                            f84.m7247b("webm encoded to " + convertVideoParams.cacheFile + " with size=" + length + " triesLeft=" + i);
+                            u94.m28727b("webm encoded to " + convertVideoParams.cacheFile + " with size=" + length + " triesLeft=" + i);
                             return z2;
                         }
                         try {
                             i2 = i3;
-                            ((t60) qk6Var3).m25555l(Math.min(261120L, convertVideoParams.cacheFile.length()), i5 / ceil);
+                            ((s70) nm6Var3).m26756r(Math.min(261120L, convertVideoParams.cacheFile.length()), i5 / ceil);
                         } catch (Exception e2) {
                             e = e2;
                             bitmap2 = bitmap;
-                            f84.m7252g(e);
+                            u94.m28732g(e);
                             stop(createEncoder);
                             if (bitmap2 != null) {
                             }
@@ -516,10 +516,10 @@ public class WebmEncoder {
                             length = convertVideoParams.cacheFile.length();
                             if (i > 0) {
                             }
-                            qk6Var = convertVideoParams.callback;
-                            if (qk6Var != null) {
+                            nm6Var = convertVideoParams.callback;
+                            if (nm6Var != null) {
                             }
-                            f84.m7247b("webm encoded to " + convertVideoParams.cacheFile + " with size=" + length + " triesLeft=" + i);
+                            u94.m28727b("webm encoded to " + convertVideoParams.cacheFile + " with size=" + length + " triesLeft=" + i);
                             return z2;
                         } catch (Throwable th) {
                             th = th;
@@ -535,8 +535,8 @@ public class WebmEncoder {
                         i2 = i3;
                         bitmap = bitmap2;
                     }
-                    if (i5 % 3 == 0 && (qk6Var2 = convertVideoParams.callback) != null) {
-                        boolean z4 = ((sac) ((t60) qk6Var2).f69489b).f66005V;
+                    if (i5 % 3 == 0 && (nm6Var2 = convertVideoParams.callback) != null) {
+                        boolean z4 = ((rye) ((s70) nm6Var2).f68554b).f67647W;
                     }
                     i5++;
                     z3 = z;
@@ -555,17 +555,17 @@ public class WebmEncoder {
         }
         length = convertVideoParams.cacheFile.length();
         if (i > 0 || length <= 261120) {
-            qk6Var = convertVideoParams.callback;
-            if (qk6Var != null) {
-                ((t60) qk6Var).m25555l(length, 1.0f);
+            nm6Var = convertVideoParams.callback;
+            if (nm6Var != null) {
+                ((s70) nm6Var).m26756r(length, 1.0f);
             }
-            f84.m7247b("webm encoded to " + convertVideoParams.cacheFile + " with size=" + length + " triesLeft=" + i);
+            u94.m28727b("webm encoded to " + convertVideoParams.cacheFile + " with size=" + length + " triesLeft=" + i);
             return z2;
         }
         int i6 = convertVideoParams.bitrate;
         convertVideoParams.bitrate = (int) ((261120.0f / length) * 0.9f * i6);
         convertVideoParams.cacheFile.delete();
-        f84.m7247b("webm encoded too much, got " + length + ", old bitrate = " + i6 + " new bitrate = " + convertVideoParams.bitrate);
+        u94.m28727b("webm encoded too much, got " + length + ", old bitrate = " + i6 + " new bitrate = " + convertVideoParams.bitrate);
         return convert(convertVideoParams, i - 1);
     }
 

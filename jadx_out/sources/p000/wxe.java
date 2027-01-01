@@ -1,21 +1,21 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public abstract class wxe {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class wxe {
+
     /* renamed from: a */
-    public abstract void mo15233a();
-
-    /* renamed from: c */
-    public abstract void mo15234c(boolean z);
-
-    /* renamed from: d */
-    public abstract void mo15235d();
-
-    /* renamed from: e */
-    public abstract void mo15236e();
+    public final float[] f84176a = new float[20];
 
     /* renamed from: b */
-    public void mo16032b() {
-    }
+    public final long[] f84177b = new long[20];
+
+    /* renamed from: c */
+    public float f84178c = 0.0f;
+
+    /* renamed from: d */
+    public int f84179d = 0;
+
+    /* renamed from: e */
+    public int f84180e = 0;
 }

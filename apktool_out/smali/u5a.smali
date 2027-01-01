@@ -1,17 +1,19 @@
 .class public final Lu5a;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lci4;
+.implements Lorg/telegram/tgnet/RequestDelegate;
 
 
 # instance fields
-.field public final a:Le2a;
+.field public final synthetic a:Lrpd;
+
+.field public final synthetic b:Lx5a;
 
 
 # direct methods
-.method public constructor <init>(Le2a;)V
+.method public constructor <init>(Lx5a;Lrpd;)V
     .locals 0
 
     .line 1
@@ -20,46 +22,53 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lu5a;->a:Le2a;
+    iput-object p1, p0, Lu5a;->b:Lx5a;
 
     .line 5
     .line 6
+    iput-object p2, p0, Lu5a;->a:Lrpd;
+
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final c(Ljava/lang/Object;Lju2;)Ljava/lang/Object;
-    .locals 0
+.method public final run(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
+    .locals 6
 
     .line 1
-    iget-object p0, p0, Lu5a;->a:Le2a;
+    new-instance v0, Lwo8;
 
     .line 2
     .line 3
-    invoke-interface {p0, p2, p1}, Le2a;->a(Lju2;Ljava/lang/Object;)Ljava/lang/Object;
+    const/16 v5, 0x10
 
     .line 4
     .line 5
-    .line 6
-    move-result-object p0
+    iget-object v3, p0, Lu5a;->a:Lrpd;
 
+    .line 6
     .line 7
-    sget-object p1, Lfv2;->a:Lfv2;
+    move-object v1, p0
 
     .line 8
+    move-object v2, p1
+
     .line 9
-    if-ne p0, p1, :cond_0
+    move-object v4, p2
 
     .line 10
+    invoke-direct/range {v0 .. v5}, Lwo8;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+
     .line 11
-    return-object p0
-
     .line 12
-    :cond_0
-    sget-object p0, Lk5c;->a:Lk5c;
-
     .line 13
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
+
     .line 14
-    return-object p0
+    .line 15
+    .line 16
+    return-void
 .end method

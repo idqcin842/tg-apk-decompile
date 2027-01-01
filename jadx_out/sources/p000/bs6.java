@@ -1,26 +1,39 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class bs6 {
+public final class bs6 extends st6 {
 
     /* renamed from: a */
-    public final hs6 f6640a;
+    public final String f6065a;
 
     /* renamed from: b */
-    public final as6 f6641b;
+    public final as6 f6066b;
 
-    /* renamed from: c */
-    public zr6 f6642c = zr6.f91238c;
+    public bs6(String str, as6 as6Var) {
+        this.f6065a = str;
+        this.f6066b = as6Var;
+    }
 
-    /* renamed from: d */
-    public int f6643d;
+    @Override // p000.st6
+    /* renamed from: f */
+    public final void mo1502f(int i) {
+        as6 as6Var;
+        String str = this.f6065a;
+        if (str == null || (as6Var = this.f6066b) == null) {
+            return;
+        }
+        as6Var.m1508q(i, str);
+    }
 
-    /* renamed from: e */
-    public long f6644e;
-
-    public bs6(hs6 hs6Var, as6 as6Var) {
-        this.f6640a = hs6Var;
-        this.f6641b = as6Var;
+    @Override // p000.st6
+    /* renamed from: i */
+    public final void mo1503i(int i) {
+        as6 as6Var;
+        String str = this.f6065a;
+        if (str == null || (as6Var = this.f6066b) == null) {
+            return;
+        }
+        as6Var.m1509r(i, str);
     }
 }

@@ -1,89 +1,119 @@
 package p000;
 
-import android.app.Activity;
-import android.view.View;
-import java.util.ArrayList;
+import org.telegram.tgnet.RequestDelegate;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class eg1 extends qec {
+public final /* synthetic */ class eg1 implements RequestDelegate {
 
     /* renamed from: a */
-    public final Activity f15416a;
+    public final /* synthetic */ byte f15390a;
 
     /* renamed from: b */
-    public final int f15417b;
+    public final /* synthetic */ vg1 f15391b;
 
-    /* renamed from: c */
-    public final int f15418c;
-
-    /* renamed from: d */
-    public final ckb f15419d;
-
-    /* renamed from: e */
-    public final ArrayList f15420e = new ArrayList();
-
-    /* renamed from: f */
-    public final /* synthetic */ fg1 f15421f;
-
-    public eg1(fg1 fg1Var, Activity activity, int i, long j, int i2, ckb ckbVar) {
-        this.f15421f = fg1Var;
-        this.f15416a = activity;
-        this.f15417b = i;
-        this.f15418c = i2;
-        this.f15419d = ckbVar;
-        m6550i();
+    public /* synthetic */ eg1(vg1 vg1Var, byte b) {
+        this.f15390a = b;
+        this.f15391b = vg1Var;
     }
 
-    @Override // p000.qec
-    /* renamed from: b */
-    public final void mo3182b(View view, int i, int i2) {
-        this.f15421f.f18422b.m13736L(view);
-    }
-
-    @Override // p000.qec
-    /* renamed from: d */
-    public final View mo3184d(int i) {
-        return new dg1(this.f15421f, this.f15416a, i, this.f15417b, this.f15418c, new RunnableC0942je((Object) this, i, (byte) 13), this.f15419d);
-    }
-
-    @Override // p000.qec
-    /* renamed from: e */
-    public final int mo3185e() {
-        return this.f15420e.size();
-    }
-
-    @Override // p000.qec
-    /* renamed from: g */
-    public final CharSequence mo3187g(int i) {
-        int mo3188h = mo3188h(i);
-        return mo3188h != 0 ? mo3188h != 1 ? "" : s76.m24195M0(2131748096, null) : s76.m24195M0(2131748097, null);
-    }
-
-    @Override // p000.qec
-    /* renamed from: h */
-    public final int mo3188h(int i) {
-        if (i < 0) {
-            return 1;
+    @Override // org.telegram.tgnet.RequestDelegate
+    public final void run(final TLObject tLObject, TLRPC.TL_error tL_error) {
+        byte b = this.f15390a;
+        final byte b2 = 0;
+        final vg1 vg1Var = this.f15391b;
+        switch (b) {
+            case 0:
+                if (tL_error == null) {
+                    if (tLObject instanceof wnc) {
+                        AbstractC0361gm.m8909h3(new ag1(vg1Var, (byte) 3));
+                        ra7.m25539w1(vg1Var.f78862r0).m25740f4((wnc) tLObject, false);
+                        break;
+                    }
+                } else {
+                    AbstractC0361gm.m8909h3(new gg1(tL_error, b2));
+                    break;
+                }
+                break;
+            case 1:
+                AbstractC0361gm.m8909h3(new Runnable() { // from class: hg1
+                    @Override // java.lang.Runnable
+                    public final void run() {
+                        byte b3 = b2;
+                        TLObject tLObject2 = tLObject;
+                        vg1 vg1Var2 = vg1Var;
+                        switch (b3) {
+                            case 0:
+                                if (tLObject2 instanceof x4d) {
+                                    x4d x4dVar = (x4d) tLObject2;
+                                    vg1Var2.f78857o1 = rya.m26407o0(x4dVar.top_hours_graph, x96.m31732M0(2131748036, null), 0, false);
+                                    zfc zfcVar = x4dVar.revenue_graph;
+                                    if (zfcVar != null) {
+                                        zfcVar.rate = (float) (1.0E7d / x4dVar.usd_rate);
+                                    }
+                                    vg1Var2.f78859p1 = rya.m26407o0(zfcVar, x96.m31732M0(2131748035, null), 2, false);
+                                    eya eyaVar = vg1Var2.f78857o1;
+                                    if (eyaVar != null) {
+                                        eyaVar.f16649n = true;
+                                    }
+                                    vg1Var2.f78852j1 = x4dVar.usd_rate;
+                                    vg1Var2.m30103M(true, x4dVar.status);
+                                    vg1Var2.f78844b1.animate().alpha(0.0f).setDuration(380L).setInterpolator(b03.f3708h).withEndAction(new ag1(vg1Var2, (byte) 6)).start();
+                                    vg1Var2.m30098F();
+                                    break;
+                                }
+                                break;
+                            default:
+                                if (tLObject2 instanceof x4d) {
+                                    vg1Var2.m30097E((x4d) tLObject2);
+                                    break;
+                                }
+                                break;
+                        }
+                    }
+                });
+                break;
+            default:
+                final byte b3 = 1;
+                AbstractC0361gm.m8909h3(new Runnable() { // from class: hg1
+                    @Override // java.lang.Runnable
+                    public final void run() {
+                        byte b32 = b3;
+                        TLObject tLObject2 = tLObject;
+                        vg1 vg1Var2 = vg1Var;
+                        switch (b32) {
+                            case 0:
+                                if (tLObject2 instanceof x4d) {
+                                    x4d x4dVar = (x4d) tLObject2;
+                                    vg1Var2.f78857o1 = rya.m26407o0(x4dVar.top_hours_graph, x96.m31732M0(2131748036, null), 0, false);
+                                    zfc zfcVar = x4dVar.revenue_graph;
+                                    if (zfcVar != null) {
+                                        zfcVar.rate = (float) (1.0E7d / x4dVar.usd_rate);
+                                    }
+                                    vg1Var2.f78859p1 = rya.m26407o0(zfcVar, x96.m31732M0(2131748035, null), 2, false);
+                                    eya eyaVar = vg1Var2.f78857o1;
+                                    if (eyaVar != null) {
+                                        eyaVar.f16649n = true;
+                                    }
+                                    vg1Var2.f78852j1 = x4dVar.usd_rate;
+                                    vg1Var2.m30103M(true, x4dVar.status);
+                                    vg1Var2.f78844b1.animate().alpha(0.0f).setDuration(380L).setInterpolator(b03.f3708h).withEndAction(new ag1(vg1Var2, (byte) 6)).start();
+                                    vg1Var2.m30098F();
+                                    break;
+                                }
+                                break;
+                            default:
+                                if (tLObject2 instanceof x4d) {
+                                    vg1Var2.m30097E((x4d) tLObject2);
+                                    break;
+                                }
+                                break;
+                        }
+                    }
+                });
+                break;
         }
-        ArrayList arrayList = this.f15420e;
-        if (i < arrayList.size()) {
-            return ((g4c) arrayList.get(i)).f20482A;
-        }
-        return 1;
-    }
-
-    /* renamed from: i */
-    public final void m6550i() {
-        ArrayList arrayList = this.f15420e;
-        arrayList.clear();
-        fg1 fg1Var = this.f15421f;
-        if (!fg1Var.f18428n.isEmpty()) {
-            arrayList.add(g4c.m8323E(1));
-        }
-        if (fg1Var.f18429r.isEmpty()) {
-            return;
-        }
-        arrayList.add(g4c.m8323E(0));
     }
 }

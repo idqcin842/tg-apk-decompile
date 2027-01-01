@@ -1,10 +1,42 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.messenger.MediaController;
+import org.telegram.messenger.VideoEncodingService;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class vye {
+public final /* synthetic */ class vye implements Runnable {
+
     /* renamed from: a */
-    public static int m28732a(Object obj) {
-        return (int) (Integer.rotateLeft((int) ((obj == null ? 0 : obj.hashCode()) * (-862048943)), 15) * 461845907);
+    public final /* synthetic */ byte f80297a;
+
+    /* renamed from: b */
+    public final /* synthetic */ VideoEncodingService f80298b;
+
+    public /* synthetic */ vye(VideoEncodingService videoEncodingService, byte b) {
+        this.f80297a = b;
+        this.f80298b = videoEncodingService;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f80297a;
+        VideoEncodingService videoEncodingService = this.f80298b;
+        switch (b) {
+            case 0:
+                VideoEncodingService videoEncodingService2 = VideoEncodingService.f52021e;
+                videoEncodingService.m19102b();
+                break;
+            default:
+                VideoEncodingService videoEncodingService3 = VideoEncodingService.f52021e;
+                lm6 lm6Var = MediaController.m18971x().f51920e0;
+                if (lm6Var == null) {
+                    videoEncodingService.stopSelf();
+                    break;
+                } else {
+                    videoEncodingService.m19101a(lm6Var);
+                    break;
+                }
+        }
     }
 }

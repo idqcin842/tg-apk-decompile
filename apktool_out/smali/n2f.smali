@@ -1,20 +1,73 @@
 .class public abstract Ln2f;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-
-# static fields
-.field public static final synthetic a:I
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public static a(Landroid/view/View;)Loof;
+    .locals 2
 
     .line 1
-    new-instance v0, Ljava/util/HashMap;
+    invoke-virtual {p0}, Landroid/view/View;->getRootWindowInsets()Landroid/view/WindowInsets;
 
     .line 2
     .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    const/4 v1, 0x0
+
+    .line 6
+    if-nez v0, :cond_0
+
+    .line 7
+    .line 8
+    return-object v1
+
+    .line 9
+    :cond_0
+    invoke-static {v1, v0}, Loof;->h(Landroid/view/View;Landroid/view/WindowInsets;)Loof;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v0
+
+    .line 13
+    iget-object v1, v0, Loof;->a:Llof;
+
+    .line 14
+    .line 15
+    invoke-virtual {v1, v0}, Llof;->r(Loof;)V
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-virtual {p0}, Landroid/view/View;->getRootView()Landroid/view/View;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object p0
+
+    .line 22
+    invoke-virtual {v1, p0}, Llof;->d(Landroid/view/View;)V
+
+    .line 23
+    .line 24
+    .line 25
+    return-object v0
+.end method
+
+.method public static b(Landroid/view/View;II)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1, p2}, Landroid/view/View;->setScrollIndicators(II)V
+
+    .line 2
+    .line 3
+    .line 4
     return-void
 .end method

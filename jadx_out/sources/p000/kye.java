@@ -1,31 +1,32 @@
 package p000;
 
-import android.content.Context;
-import java.util.concurrent.atomic.AtomicLong;
+import org.telegram.messenger.voip.VideoCapturerDevice;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class kye {
+public final /* synthetic */ class kye implements Runnable {
 
     /* renamed from: a */
-    public final u64 f38053a;
+    public final /* synthetic */ byte f39190a;
 
     /* renamed from: b */
-    public final AtomicLong f38054b;
+    public final /* synthetic */ VideoCapturerDevice f39191b;
 
-    public kye(Context context, byte b) {
+    public /* synthetic */ kye(VideoCapturerDevice videoCapturerDevice, byte b) {
+        this.f39190a = b;
+        this.f39191b = videoCapturerDevice;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f39190a;
+        VideoCapturerDevice videoCapturerDevice = this.f39191b;
         switch (b) {
-            case 1:
-                this.f38054b = new AtomicLong(-1L);
-                this.f38053a = new u64(context, u64.f72352o, new rgb("mlkit:vision"), hw4.f28270c);
-                break;
-            case 2:
-                this.f38054b = new AtomicLong(-1L);
-                this.f38053a = new u64(context, u64.f72352o, new rgb("mlkit:vision"), hw4.f28270c);
+            case 0:
+                videoCapturerDevice.lambda$onDestroy$8();
                 break;
             default:
-                this.f38054b = new AtomicLong(-1L);
-                this.f38053a = new u64(context, u64.f72352o, new rgb("mlkit:natural_language"), hw4.f28270c);
+                videoCapturerDevice.lambda$onDestroy$9();
                 break;
         }
     }

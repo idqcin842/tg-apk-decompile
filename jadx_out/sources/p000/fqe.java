@@ -1,35 +1,51 @@
 package p000;
 
-import java.nio.ByteBuffer;
-import java.nio.ByteOrder;
-import java.util.ArrayList;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class fqe {
+public final class fqe {
+
     /* renamed from: a */
-    public static ArrayList m7782a(byte[] bArr) {
-        ArrayList arrayList = new ArrayList(3);
-        arrayList.add(bArr);
-        arrayList.add(ByteBuffer.allocate(8).order(ByteOrder.nativeOrder()).putLong(((((bArr[11] & 255) << 8) | (bArr[10] & 255)) * 1000000000) / 48000).array());
-        arrayList.add(ByteBuffer.allocate(8).order(ByteOrder.nativeOrder()).putLong(80000000L).array());
-        return arrayList;
+    public final String f19066a;
+
+    /* renamed from: b */
+    public final int f19067b;
+
+    /* renamed from: c */
+    public final short f19068c;
+
+    /* renamed from: d */
+    public int f19069d;
+
+    /* renamed from: e */
+    public String f19070e;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public fqe(int i, int i2, int i3) {
+        this.f19066a = i != Integer.MIN_VALUE ? tc1.m27705n(i, "/") : "";
+        this.f19067b = i2;
+        this.f19068c = i3;
+        this.f19069d = TLObject.FLAG_31;
+        this.f19070e = "";
+    }
+
+    /* renamed from: a */
+    public final void m7377a() {
+        int i = this.f19069d;
+        this.f19069d = i == Integer.MIN_VALUE ? this.f19067b : i + this.f19068c;
+        this.f19070e = this.f19066a + this.f19069d;
     }
 
     /* renamed from: b */
-    public static long m7783b(byte b, byte b2) {
-        int i;
-        int i2 = b & 255;
-        int i3 = b & 3;
-        if (i3 != 0) {
-            i = 2;
-            if (i3 != 1 && i3 != 2) {
-                i = b2 & 63;
-            }
-        } else {
-            i = 1;
+    public final void m7378b() {
+        if (this.f19069d != Integer.MIN_VALUE) {
+            return;
         }
-        int i4 = i2 >> 3;
-        return i * (i4 >= 16 ? 2500 << r5 : i4 >= 12 ? 10000 << (i4 & 1) : (i4 & 3) == 3 ? 60000 : 10000 << r5);
+        t1e.m27432h("generateNewId() must be called before retrieving ids.");
+    }
+
+    public fqe(int i, int i2) {
+        this(TLObject.FLAG_31, i, i2);
     }
 }

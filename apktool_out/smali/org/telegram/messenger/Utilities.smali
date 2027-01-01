@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/Utilities;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -8,23 +8,23 @@
 
 .field public static final b:Ljava/security/SecureRandom;
 
-.field public static final c:Ll0d;
+.field public static final c:Lppf;
 
-.field public static volatile d:Lhk3;
+.field public static volatile d:Lwl3;
 
-.field public static volatile e:Lhk3;
+.field public static volatile e:Lwl3;
 
-.field public static volatile f:Lhk3;
+.field public static volatile f:Lwl3;
 
-.field public static volatile g:Lhk3;
+.field public static volatile g:Lwl3;
 
-.field public static volatile h:Lhk3;
+.field public static volatile h:Lwl3;
 
-.field public static volatile i:Lhk3;
+.field public static volatile i:Lwl3;
 
-.field public static volatile j:Lhk3;
+.field public static volatile j:Lwl3;
 
-.field public static volatile k:Lik3;
+.field public static volatile k:Lxl3;
 
 .field public static final l:[C
 
@@ -67,7 +67,7 @@
 
     .line 15
     .line 16
-    new-instance v1, Ll0d;
+    new-instance v1, Lppf;
 
     .line 17
     .line 18
@@ -88,7 +88,7 @@
     .line 25
     .line 26
     .line 27
-    invoke-static {v2, v3}, Lfpe;->a(J)J
+    invoke-static {v2, v3}, Llfh;->a(J)J
 
     .line 28
     .line 29
@@ -96,11 +96,11 @@
     move-result-wide v2
 
     .line 31
-    iput-wide v2, v1, Ll0d;->a:J
+    iput-wide v2, v1, Lppf;->a:J
 
     .line 32
     .line 33
-    invoke-static {v2, v3}, Lfpe;->a(J)J
+    invoke-static {v2, v3}, Llfh;->a(J)J
 
     .line 34
     .line 35
@@ -108,11 +108,11 @@
     move-result-wide v2
 
     .line 37
-    iput-wide v2, v1, Ll0d;->b:J
+    iput-wide v2, v1, Lppf;->b:J
 
     .line 38
     .line 39
-    iget-wide v6, v1, Ll0d;->a:J
+    iget-wide v6, v1, Lppf;->a:J
 
     .line 40
     .line 41
@@ -139,7 +139,7 @@
     .line 52
     .line 53
     .line 54
-    invoke-static {v2, v3}, Lfpe;->a(J)J
+    invoke-static {v2, v3}, Llfh;->a(J)J
 
     .line 55
     .line 56
@@ -147,11 +147,11 @@
     move-result-wide v2
 
     .line 58
-    iput-wide v2, v1, Ll0d;->a:J
+    iput-wide v2, v1, Lppf;->a:J
 
     .line 59
     .line 60
-    invoke-static {v2, v3}, Lfpe;->a(J)J
+    invoke-static {v2, v3}, Llfh;->a(J)J
 
     .line 61
     .line 62
@@ -159,16 +159,16 @@
     move-result-wide v2
 
     .line 64
-    iput-wide v2, v1, Ll0d;->b:J
+    iput-wide v2, v1, Lppf;->b:J
 
     .line 65
     .line 66
     :cond_0
-    sput-object v1, Lorg/telegram/messenger/Utilities;->c:Ll0d;
+    sput-object v1, Lorg/telegram/messenger/Utilities;->c:Lppf;
 
     .line 67
     .line 68
-    new-instance v1, Lhk3;
+    new-instance v1, Lwl3;
 
     .line 69
     .line 70
@@ -176,16 +176,16 @@
 
     .line 71
     .line 72
-    invoke-direct {v1, v2}, Lhk3;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Lwl3;-><init>(Ljava/lang/String;)V
 
     .line 73
     .line 74
     .line 75
-    sput-object v1, Lorg/telegram/messenger/Utilities;->d:Lhk3;
+    sput-object v1, Lorg/telegram/messenger/Utilities;->d:Lwl3;
 
     .line 76
     .line 77
-    new-instance v1, Lhk3;
+    new-instance v1, Lwl3;
 
     .line 78
     .line 79
@@ -193,16 +193,16 @@
 
     .line 80
     .line 81
-    invoke-direct {v1, v2}, Lhk3;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Lwl3;-><init>(Ljava/lang/String;)V
 
     .line 82
     .line 83
     .line 84
-    sput-object v1, Lorg/telegram/messenger/Utilities;->e:Lhk3;
+    sput-object v1, Lorg/telegram/messenger/Utilities;->e:Lwl3;
 
     .line 85
     .line 86
-    new-instance v1, Lhk3;
+    new-instance v1, Lwl3;
 
     .line 87
     .line 88
@@ -210,16 +210,16 @@
 
     .line 89
     .line 90
-    invoke-direct {v1, v2}, Lhk3;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Lwl3;-><init>(Ljava/lang/String;)V
 
     .line 91
     .line 92
     .line 93
-    sput-object v1, Lorg/telegram/messenger/Utilities;->f:Lhk3;
+    sput-object v1, Lorg/telegram/messenger/Utilities;->f:Lwl3;
 
     .line 94
     .line 95
-    new-instance v1, Lhk3;
+    new-instance v1, Lwl3;
 
     .line 96
     .line 97
@@ -227,16 +227,16 @@
 
     .line 98
     .line 99
-    invoke-direct {v1, v2}, Lhk3;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Lwl3;-><init>(Ljava/lang/String;)V
 
     .line 100
     .line 101
     .line 102
-    sput-object v1, Lorg/telegram/messenger/Utilities;->g:Lhk3;
+    sput-object v1, Lorg/telegram/messenger/Utilities;->g:Lwl3;
 
     .line 103
     .line 104
-    new-instance v1, Lhk3;
+    new-instance v1, Lwl3;
 
     .line 105
     .line 106
@@ -244,16 +244,16 @@
 
     .line 107
     .line 108
-    invoke-direct {v1, v2}, Lhk3;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Lwl3;-><init>(Ljava/lang/String;)V
 
     .line 109
     .line 110
     .line 111
-    sput-object v1, Lorg/telegram/messenger/Utilities;->h:Lhk3;
+    sput-object v1, Lorg/telegram/messenger/Utilities;->h:Lwl3;
 
     .line 112
     .line 113
-    new-instance v1, Lhk3;
+    new-instance v1, Lwl3;
 
     .line 114
     .line 115
@@ -261,16 +261,16 @@
 
     .line 116
     .line 117
-    invoke-direct {v1, v2}, Lhk3;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Lwl3;-><init>(Ljava/lang/String;)V
 
     .line 118
     .line 119
     .line 120
-    sput-object v1, Lorg/telegram/messenger/Utilities;->i:Lhk3;
+    sput-object v1, Lorg/telegram/messenger/Utilities;->i:Lwl3;
 
     .line 121
     .line 122
-    new-instance v1, Lhk3;
+    new-instance v1, Lwl3;
 
     .line 123
     .line 124
@@ -278,12 +278,12 @@
 
     .line 125
     .line 126
-    invoke-direct {v1, v2}, Lhk3;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Lwl3;-><init>(Ljava/lang/String;)V
 
     .line 127
     .line 128
     .line 129
-    sput-object v1, Lorg/telegram/messenger/Utilities;->j:Lhk3;
+    sput-object v1, Lorg/telegram/messenger/Utilities;->j:Lwl3;
 
     .line 130
     .line 131
@@ -359,7 +359,7 @@
     move-exception v0
 
     .line 167
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 168
     .line 169
@@ -420,20 +420,6 @@
     .line 189
     .line 190
     .line 191
-    .line 192
-    .line 193
-    .line 194
-    .line 195
-    .line 196
-    .line 197
-    .line 198
-    .line 199
-    .line 200
-    .line 201
-    .line 202
-    .line 203
-    .line 204
-    .line 205
     :array_1
     .array-data 2
         0x30s
@@ -455,7 +441,190 @@
     .end array-data
 .end method
 
-.method public static A(Ljava/lang/String;)Ljava/lang/Long;
+.method public static A(Ljava/lang/CharSequence;)Ljava/lang/Integer;
+    .locals 7
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    if-nez p0, :cond_0
+
+    .line 3
+    .line 4
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p0
+
+    .line 8
+    return-object p0
+
+    .line 9
+    :cond_0
+    const/4 v1, -0x1
+
+    .line 10
+    move v2, v0
+
+    .line 11
+    :goto_0
+    :try_start_0
+    invoke-interface {p0}, Ljava/lang/CharSequence;->length()I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v3
+
+    .line 15
+    const/16 v4, 0x2d
+
+    .line 16
+    .line 17
+    const/4 v5, 0x1
+
+    .line 18
+    if-ge v2, v3, :cond_5
+
+    .line 19
+    .line 20
+    invoke-interface {p0, v2}, Ljava/lang/CharSequence;->charAt(I)C
+
+    .line 21
+    .line 22
+    .line 23
+    move-result v3
+
+    .line 24
+    if-eq v3, v4, :cond_2
+
+    .line 25
+    .line 26
+    const/16 v6, 0x30
+
+    .line 27
+    .line 28
+    if-lt v3, v6, :cond_1
+
+    .line 29
+    .line 30
+    const/16 v6, 0x39
+
+    .line 31
+    .line 32
+    if-le v3, v6, :cond_2
+
+    .line 33
+    .line 34
+    :cond_1
+    move v3, v0
+
+    .line 35
+    goto :goto_1
+
+    .line 36
+    :cond_2
+    move v3, v5
+
+    .line 37
+    :goto_1
+    if-eqz v3, :cond_3
+
+    .line 38
+    .line 39
+    if-gez v1, :cond_4
+
+    .line 40
+    .line 41
+    move v1, v2
+
+    .line 42
+    goto :goto_2
+
+    .line 43
+    :cond_3
+    if-gez v1, :cond_5
+
+    .line 44
+    .line 45
+    :cond_4
+    :goto_2
+    add-int/lit8 v2, v2, 0x1
+
+    .line 46
+    .line 47
+    goto :goto_0
+
+    .line 48
+    :cond_5
+    if-ltz v1, :cond_7
+
+    .line 49
+    .line 50
+    sub-int v3, v2, v1
+
+    .line 51
+    .line 52
+    if-gt v3, v5, :cond_6
+
+    .line 53
+    .line 54
+    invoke-interface {p0, v1}, Ljava/lang/CharSequence;->charAt(I)C
+
+    .line 55
+    .line 56
+    .line 57
+    move-result v3
+
+    .line 58
+    if-eq v3, v4, :cond_7
+
+    .line 59
+    .line 60
+    :cond_6
+    invoke-interface {p0, v1, v2}, Ljava/lang/CharSequence;->subSequence(II)Ljava/lang/CharSequence;
+
+    .line 61
+    .line 62
+    .line 63
+    move-result-object p0
+
+    .line 64
+    invoke-interface {p0}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
+
+    .line 65
+    .line 66
+    .line 67
+    move-result-object p0
+
+    .line 68
+    invoke-static {p0}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    .line 69
+    .line 70
+    .line 71
+    move-result v0
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 72
+    :catch_0
+    :cond_7
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 73
+    .line 74
+    .line 75
+    move-result-object p0
+
+    .line 76
+    return-object p0
+.end method
+
+.method public static B(Ljava/lang/String;)Ljava/lang/Long;
     .locals 3
 
     .line 1
@@ -538,7 +707,7 @@
     return-object p0
 .end method
 
-.method public static varargs B(Ljava/lang/Runnable;[Lv8c;)V
+.method public static varargs C(Ljava/lang/Runnable;[Ltwe;)V
     .locals 4
 
     .line 1
@@ -569,15 +738,15 @@
     move-result-object v1
 
     .line 13
-    new-instance v2, Lzob;
+    new-instance v2, Lz4b;
 
     .line 14
     .line 15
-    const/16 v3, 0xa
+    const/16 v3, 0x17
 
     .line 16
     .line 17
-    invoke-direct {v2, v1, p1, p0, v3}, Lzob;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v2, v1, p1, p0, v3}, Lz4b;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 18
     .line 19
@@ -594,7 +763,7 @@
 
     .line 24
     .line 25
-    invoke-interface {p0, v2}, Lv8c;->a(Ljava/lang/Object;)V
+    invoke-interface {p0, v2}, Ltwe;->a(Ljava/lang/Object;)V
 
     .line 26
     .line 27
@@ -610,14 +779,14 @@
     return-void
 .end method
 
-.method public static C(Landroid/graphics/Bitmap;)Landroid/graphics/Bitmap;
+.method public static D(Landroid/graphics/Bitmap;)Landroid/graphics/Bitmap;
     .locals 1
 
     .line 1
     const/4 v0, 0x0
 
     .line 2
-    invoke-static {p0, v0}, Lorg/telegram/messenger/Utilities;->D(Landroid/graphics/Bitmap;Z)Landroid/graphics/Bitmap;
+    invoke-static {p0, v0}, Lorg/telegram/messenger/Utilities;->E(Landroid/graphics/Bitmap;Z)Landroid/graphics/Bitmap;
 
     .line 3
     .line 4
@@ -628,7 +797,7 @@
     return-object p0
 .end method
 
-.method public static D(Landroid/graphics/Bitmap;Z)Landroid/graphics/Bitmap;
+.method public static E(Landroid/graphics/Bitmap;Z)Landroid/graphics/Bitmap;
     .locals 9
 
     .line 1
@@ -636,7 +805,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 4
     .line 5
@@ -644,7 +813,7 @@
     move-result v1
 
     .line 7
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 8
     .line 9
@@ -912,7 +1081,7 @@
     return-object v2
 .end method
 
-.method public static E(FLandroid/graphics/Bitmap;)Landroid/graphics/Bitmap;
+.method public static F(FLandroid/graphics/Bitmap;)Landroid/graphics/Bitmap;
     .locals 6
 
     .line 1
@@ -920,7 +1089,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 4
     .line 5
@@ -956,7 +1125,7 @@
     float-to-int v1, v1
 
     .line 19
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 20
     .line 21
@@ -1203,7 +1372,7 @@
     .line 23
     .line 24
     :cond_1
-    invoke-static {p0}, Lnl;->i1(Ljava/lang/String;)[B
+    invoke-static {p0}, Lgm;->k1(Ljava/lang/String;)[B
 
     .line 25
     .line 26
@@ -1311,7 +1480,7 @@
     move-exception p0
 
     .line 73
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 74
     .line 75
@@ -2329,7 +2498,7 @@
     move-exception p0
 
     .line 18
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 19
     .line 20
@@ -2351,7 +2520,7 @@
 .method public static native needInvert(Ljava/lang/Object;)I
 .end method
 
-.method public static o(J[B)[B
+.method public static o(J[BI)[B
     .locals 1
 
     .line 1
@@ -2371,48 +2540,72 @@
     long-to-int p0, p0
 
     .line 8
-    const/4 p1, 0x0
+    invoke-virtual {v0, p2, p3, p0}, Ljava/security/MessageDigest;->update([BII)V
 
     .line 9
-    invoke-virtual {v0, p2, p1, p0}, Ljava/security/MessageDigest;->update([BII)V
-
     .line 10
     .line 11
-    .line 12
     invoke-virtual {v0}, Ljava/security/MessageDigest;->digest()[B
 
+    .line 12
     .line 13
     .line 14
-    .line 15
     move-result-object p0
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 16
+    .line 15
     return-object p0
 
-    .line 17
+    .line 16
     :catch_0
     move-exception p0
 
-    .line 18
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    .line 17
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
+    .line 18
     .line 19
     .line 20
-    .line 21
     const/16 p0, 0x20
 
+    .line 21
     .line 22
-    .line 23
     new-array p0, p0, [B
 
+    .line 23
     .line 24
-    .line 25
     return-object p0
 .end method
 
-.method public static p([BILjava/nio/ByteBuffer;II)[B
+.method public static p([B)[B
+    .locals 3
+
+    .line 1
+    array-length v0, p0
+
+    .line 2
+    int-to-long v0, v0
+
+    .line 3
+    const/4 v2, 0x0
+
+    .line 4
+    invoke-static {v0, v1, p0, v2}, Lorg/telegram/messenger/Utilities;->o(J[BI)[B
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p0
+
+    .line 8
+    return-object p0
+.end method
+
+.method private static native pbkdf2([B[B[BI)I
+.end method
+
+.method public static q([BILjava/nio/ByteBuffer;II)[B
     .locals 4
 
     .line 1
@@ -2498,7 +2691,7 @@
 
     .line 41
     :try_start_1
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -2539,10 +2732,7 @@
     throw p0
 .end method
 
-.method private static native pbkdf2([B[B[BI)I
-.end method
-
-.method public static varargs q([[B)[B
+.method public static varargs r([[B)[B
     .locals 5
 
     .line 1
@@ -2610,7 +2800,7 @@
     move-exception p0
 
     .line 27
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 28
     .line 29
@@ -2626,7 +2816,13 @@
     return-object p0
 .end method
 
-.method public static r([B[B)[B
+.method public static native readlink(Ljava/lang/String;)Ljava/lang/String;
+.end method
+
+.method public static native readlinkFd(I)Ljava/lang/String;
+.end method
+
+.method public static s([B[B)[B
     .locals 3
 
     .line 1
@@ -2679,7 +2875,7 @@
     move-exception p0
 
     .line 22
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 23
     .line 24
@@ -2695,13 +2891,10 @@
     return-object p0
 .end method
 
-.method public static native readlink(Ljava/lang/String;)Ljava/lang/String;
+.method public static native stackBlurBitmap(Landroid/graphics/Bitmap;I)V
 .end method
 
-.method public static native readlinkFd(I)Ljava/lang/String;
-.end method
-
-.method public static s([B[B[B)[B
+.method public static t([B[B[B)[B
     .locals 3
 
     .line 1
@@ -2762,7 +2955,7 @@
     move-exception p0
 
     .line 26
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 27
     .line 28
@@ -2778,10 +2971,7 @@
     return-object p0
 .end method
 
-.method public static native stackBlurBitmap(Landroid/graphics/Bitmap;I)V
-.end method
-
-.method public static t(FFFF)F
+.method public static u(FFFF)F
     .locals 0
 
     .line 1
@@ -2817,8 +3007,8 @@
     return p0
 .end method
 
-.method public static varargs u(I[Lv8c;)V
-    .locals 3
+.method public static varargs v(I[Ltwe;)V
+    .locals 2
 
     .line 1
     array-length v0, p1
@@ -2832,29 +3022,25 @@
 
     .line 5
     .line 6
-    new-instance v1, Lqa7;
+    new-instance v1, Lkwe;
 
     .line 7
     .line 8
-    const/16 v2, 0x1d
+    invoke-direct {v1, p0, p1}, Lkwe;-><init>(I[Ltwe;)V
 
     .line 9
     .line 10
-    invoke-direct {v1, p0, p1, v2}, Lqa7;-><init>(ILjava/lang/Object;B)V
-
     .line 11
+    invoke-interface {v0, v1}, Ltwe;->a(Ljava/lang/Object;)V
+
     .line 12
     .line 13
-    invoke-interface {v0, v1}, Lv8c;->a(Ljava/lang/Object;)V
-
     .line 14
-    .line 15
-    .line 16
     :cond_0
     return-void
 .end method
 
-.method public static v(Ljava/lang/String;)[B
+.method public static w(Ljava/lang/String;)[B
     .locals 7
 
     .line 1
@@ -2962,7 +3148,7 @@
     return-object v1
 .end method
 
-.method public static w(Ljava/math/BigInteger;Ljava/math/BigInteger;)Z
+.method public static x(Ljava/math/BigInteger;Ljava/math/BigInteger;)Z
     .locals 3
 
     .line 1
@@ -3031,7 +3217,7 @@
     return p0
 .end method
 
-.method public static x(Ljava/util/Collection;)Z
+.method public static y(Ljava/util/Collection;)Z
     .locals 0
 
     .line 1
@@ -3064,14 +3250,14 @@
     return p0
 .end method
 
-.method public static y(Landroid/graphics/Bitmap;Landroid/graphics/Bitmap;)V
+.method public static z(Landroid/graphics/Bitmap;Landroid/graphics/Bitmap;)V
     .locals 1
 
     .line 1
     const/4 v0, 0x4
 
     .line 2
-    invoke-static {v0}, Lbi8;->F(I)I
+    invoke-static {v0}, Ltj8;->F(I)I
 
     .line 3
     .line 4
@@ -3085,187 +3271,4 @@
     .line 8
     .line 9
     return-void
-.end method
-
-.method public static z(Ljava/lang/CharSequence;)Ljava/lang/Integer;
-    .locals 7
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    if-nez p0, :cond_0
-
-    .line 3
-    .line 4
-    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 5
-    .line 6
-    .line 7
-    move-result-object p0
-
-    .line 8
-    return-object p0
-
-    .line 9
-    :cond_0
-    const/4 v1, -0x1
-
-    .line 10
-    move v2, v0
-
-    .line 11
-    :goto_0
-    :try_start_0
-    invoke-interface {p0}, Ljava/lang/CharSequence;->length()I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result v3
-
-    .line 15
-    const/16 v4, 0x2d
-
-    .line 16
-    .line 17
-    const/4 v5, 0x1
-
-    .line 18
-    if-ge v2, v3, :cond_5
-
-    .line 19
-    .line 20
-    invoke-interface {p0, v2}, Ljava/lang/CharSequence;->charAt(I)C
-
-    .line 21
-    .line 22
-    .line 23
-    move-result v3
-
-    .line 24
-    if-eq v3, v4, :cond_2
-
-    .line 25
-    .line 26
-    const/16 v6, 0x30
-
-    .line 27
-    .line 28
-    if-lt v3, v6, :cond_1
-
-    .line 29
-    .line 30
-    const/16 v6, 0x39
-
-    .line 31
-    .line 32
-    if-le v3, v6, :cond_2
-
-    .line 33
-    .line 34
-    :cond_1
-    move v3, v0
-
-    .line 35
-    goto :goto_1
-
-    .line 36
-    :cond_2
-    move v3, v5
-
-    .line 37
-    :goto_1
-    if-eqz v3, :cond_3
-
-    .line 38
-    .line 39
-    if-gez v1, :cond_4
-
-    .line 40
-    .line 41
-    move v1, v2
-
-    .line 42
-    goto :goto_2
-
-    .line 43
-    :cond_3
-    if-gez v1, :cond_5
-
-    .line 44
-    .line 45
-    :cond_4
-    :goto_2
-    add-int/lit8 v2, v2, 0x1
-
-    .line 46
-    .line 47
-    goto :goto_0
-
-    .line 48
-    :cond_5
-    if-ltz v1, :cond_7
-
-    .line 49
-    .line 50
-    sub-int v3, v2, v1
-
-    .line 51
-    .line 52
-    if-gt v3, v5, :cond_6
-
-    .line 53
-    .line 54
-    invoke-interface {p0, v1}, Ljava/lang/CharSequence;->charAt(I)C
-
-    .line 55
-    .line 56
-    .line 57
-    move-result v3
-
-    .line 58
-    if-eq v3, v4, :cond_7
-
-    .line 59
-    .line 60
-    :cond_6
-    invoke-interface {p0, v1, v2}, Ljava/lang/CharSequence;->subSequence(II)Ljava/lang/CharSequence;
-
-    .line 61
-    .line 62
-    .line 63
-    move-result-object p0
-
-    .line 64
-    invoke-interface {p0}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
-
-    .line 65
-    .line 66
-    .line 67
-    move-result-object p0
-
-    .line 68
-    invoke-static {p0}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
-
-    .line 69
-    .line 70
-    .line 71
-    move-result v0
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 72
-    :catch_0
-    :cond_7
-    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 73
-    .line 74
-    .line 75
-    move-result-object p0
-
-    .line 76
-    return-object p0
 .end method

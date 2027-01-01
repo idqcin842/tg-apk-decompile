@@ -1,50 +1,65 @@
 package p000;
 
-import java.util.concurrent.ScheduledFuture;
-import java.util.concurrent.TimeUnit;
+import android.os.Build;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class l93 implements p93 {
+public final /* synthetic */ class l93 implements bj8 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f38777a;
+    public final /* synthetic */ x93 f40066a;
 
     /* renamed from: b */
-    public final /* synthetic */ o93 f38778b;
+    public final /* synthetic */ s93 f40067b;
 
-    /* renamed from: c */
-    public final /* synthetic */ Runnable f38779c;
-
-    /* renamed from: d */
-    public final /* synthetic */ long f38780d;
-
-    /* renamed from: e */
-    public final /* synthetic */ long f38781e;
-
-    /* renamed from: f */
-    public final /* synthetic */ TimeUnit f38782f;
-
-    public /* synthetic */ l93(o93 o93Var, Runnable runnable, long j, long j2, TimeUnit timeUnit, byte b) {
-        this.f38777a = b;
-        this.f38778b = o93Var;
-        this.f38779c = runnable;
-        this.f38780d = j;
-        this.f38781e = j2;
-        this.f38782f = timeUnit;
+    public /* synthetic */ l93(x93 x93Var, s93 s93Var) {
+        this.f40066a = x93Var;
+        this.f40067b = s93Var;
     }
 
-    @Override // p000.p93
-    /* renamed from: b */
-    public final ScheduledFuture mo14694b(re6 re6Var) {
-        byte b = this.f38777a;
-        Runnable runnable = this.f38779c;
-        o93 o93Var = this.f38778b;
-        switch (b) {
-            case 0:
-                return o93Var.f48257b.scheduleAtFixedRate(new m93(o93Var, runnable, re6Var, (byte) 0), this.f38780d, this.f38781e, this.f38782f);
-            default:
-                return o93Var.f48257b.scheduleWithFixedDelay(new m93(o93Var, runnable, re6Var, (byte) 2), this.f38780d, this.f38781e, this.f38782f);
+    /* JADX WARN: Code restructure failed: missing block: B:33:0x0064, code lost:
+    
+        if (r7.f37899b != false) goto L37;
+     */
+    @Override // p000.bj8
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final boolean apply(Object obj) {
+        Boolean bool;
+        kla klaVar;
+        nl4 nl4Var = (nl4) obj;
+        x93 x93Var = this.f40066a;
+        x93Var.getClass();
+        if (this.f40067b.f68811A0 && ((bool = x93Var.f85294k) == null || !bool.booleanValue())) {
+            int i = nl4Var.f47389N;
+            if (i != -1 && i > 2) {
+                String str = nl4Var.f47420t;
+                if (str != null) {
+                    switch (str) {
+                        case "audio/eac3-joc":
+                        case "audio/ac3":
+                        case "audio/ac4":
+                        case "audio/eac3":
+                            if (Build.VERSION.SDK_INT >= 32) {
+                                kla klaVar2 = x93Var.f85292i;
+                                if (klaVar2 != null) {
+                                    break;
+                                }
+                            }
+                            break;
+                        default:
+                            if (Build.VERSION.SDK_INT >= 32 || (klaVar = x93Var.f85292i) == null || !klaVar.f37899b || !klaVar.m14570c() || !x93Var.f85292i.m14571d() || !x93Var.f85292i.m14568a(x93Var.f85293j, nl4Var)) {
+                                return false;
+                            }
+                            break;
+                    }
+                }
+                if (Build.VERSION.SDK_INT >= 32) {
+                }
+                return false;
+            }
         }
+        return true;
     }
 }

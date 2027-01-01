@@ -1,62 +1,216 @@
 .class public final Lr66;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/util/AbstractList;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/util/RandomAccess;
+.implements Ljava/io/Serializable;
 
 
 # instance fields
-.field public final a:B
+.field public final a:Ljava/util/List;
 
-.field public final b:J
+.field public final b:Lrp4;
 
 
 # direct methods
-.method public constructor <init>(IJ)V
+.method public constructor <init>(Ljava/util/List;Lrp4;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Ljava/util/AbstractList;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    iput-byte p1, p0, Lr66;->a:B
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 5
     .line 6
-    iput-wide p2, p0, Lr66;->b:J
-
     .line 7
+    check-cast p1, Ljava/util/List;
+
     .line 8
+    .line 9
+    iput-object p1, p0, Lr66;->a:Ljava/util/List;
+
+    .line 10
+    .line 11
+    iput-object p2, p0, Lr66;->b:Lrp4;
+
+    .line 12
+    .line 13
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Z
+.method public final get(I)Ljava/lang/Object;
     .locals 1
 
     .line 1
-    const/4 v0, 0x1
+    iget-object v0, p0, Lr66;->a:Ljava/util/List;
 
     .line 2
-    iget-byte p0, p0, Lr66;->a:B
-
     .line 3
-    .line 4
-    if-eqz p0, :cond_0
+    invoke-interface {v0, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
+    .line 4
     .line 5
     .line 6
-    if-eq p0, v0, :cond_0
+    move-result-object p1
 
     .line 7
-    .line 8
-    const/4 p0, 0x0
+    iget-object p0, p0, Lr66;->b:Lrp4;
 
+    .line 8
     .line 9
-    return p0
+    invoke-interface {p0, p1}, Lrp4;->apply(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 10
-    :cond_0
-    return v0
+    .line 11
+    .line 12
+    move-result-object p0
+
+    .line 13
+    return-object p0
+.end method
+
+.method public final isEmpty()Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lr66;->a:Ljava/util/List;
+
+    .line 2
+    .line 3
+    invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final iterator()Ljava/util/Iterator;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Ljava/util/AbstractList;->listIterator()Ljava/util/ListIterator;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public final listIterator(I)Ljava/util/ListIterator;
+    .locals 2
+
+    .line 1
+    new-instance v0, Lq66;
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lr66;->a:Ljava/util/List;
+
+    .line 4
+    .line 5
+    invoke-interface {v1, p1}, Ljava/util/List;->listIterator(I)Ljava/util/ListIterator;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p1
+
+    .line 9
+    const/4 v1, 0x0
+
+    .line 10
+    invoke-direct {v0, p0, p1, v1}, Lq66;-><init>(Ljava/util/AbstractList;Ljava/util/ListIterator;B)V
+
+    .line 11
+    .line 12
+    .line 13
+    return-object v0
+.end method
+
+.method public final remove(I)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lr66;->a:Ljava/util/List;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1}, Ljava/util/List;->remove(I)Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    iget-object p0, p0, Lr66;->b:Lrp4;
+
+    .line 8
+    .line 9
+    invoke-interface {p0, p1}, Lrp4;->apply(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p0
+
+    .line 13
+    return-object p0
+.end method
+
+.method public final removeRange(II)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lr66;->a:Ljava/util/List;
+
+    .line 2
+    .line 3
+    invoke-interface {p0, p1, p2}, Ljava/util/List;->subList(II)Ljava/util/List;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    invoke-interface {p0}, Ljava/util/List;->clear()V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method
+
+.method public final size()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lr66;->a:Ljava/util/List;
+
+    .line 2
+    .line 3
+    invoke-interface {p0}, Ljava/util/List;->size()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
 .end method

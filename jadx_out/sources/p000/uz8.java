@@ -1,36 +1,37 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class uz8 implements Runnable {
+import java.util.HashSet;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class uz8 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f74791a;
+    public int f77018a;
 
     /* renamed from: b */
-    public final /* synthetic */ hl0 f74792b;
+    public String f77019b;
 
     /* renamed from: c */
-    public final /* synthetic */ kz8 f74793c;
+    public int f77020c;
 
-    public /* synthetic */ uz8(hl0 hl0Var, kz8 kz8Var, byte b) {
-        this.f74791a = b;
-        this.f74792b = hl0Var;
-        this.f74793c = kz8Var;
-    }
+    /* renamed from: d */
+    public int f77021d;
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f74791a;
-        kz8 kz8Var = this.f74793c;
-        hl0 hl0Var = this.f74792b;
-        switch (b) {
-            case 0:
-                AbstractC1097nl.m16739e3(new uz8(hl0Var, kz8Var, (byte) 1));
-                break;
-            default:
-                hl0Var.removeView(kz8Var);
-                break;
-        }
+    /* renamed from: e */
+    public h27 f77022e;
+
+    /* renamed from: f */
+    public int f77023f;
+
+    /* renamed from: g */
+    public boolean f77024g;
+
+    /* renamed from: h */
+    public final HashSet f77025h = new HashSet();
+
+    /* renamed from: a */
+    public final int m29514a() {
+        return this.f77024g ? this.f77025h.size() : this.f77023f;
     }
 }

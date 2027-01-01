@@ -1,52 +1,31 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
+import java.util.HashMap;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class ov8 implements Parcelable {
-
-    /* JADX INFO: Fake field, exist only in values array */
-    ov8 EF5;
+public abstract class ov8 {
 
     /* renamed from: a */
-    public static final /* synthetic */ ov8[] f55432a = {new ov8("PUBLIC_KEY", 0)};
-    public static final Parcelable.Creator<ov8> CREATOR = new pad(1);
+    public static final vv8 f57281a;
 
-    /* renamed from: a */
-    public static ov8 m21282a(String str) {
-        for (ov8 ov8Var : values()) {
-            ov8Var.getClass();
-            if (str.equals("public-key")) {
-                return ov8Var;
-            }
-        }
-        throw new nv8(xf4.m30593x("PublicKeyCredentialType ", str, " not supported"));
-    }
-
-    public static ov8 valueOf(String str) {
-        return (ov8) Enum.valueOf(ov8.class, str);
-    }
-
-    public static ov8[] values() {
-        return (ov8[]) f55432a.clone();
-    }
-
-    @Override // android.os.Parcelable
-    public final int describeContents() {
-        return 0;
-    }
-
-    @Override // java.lang.Enum
-    public final String toString() {
-        return "public-key";
-    }
-
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        parcel.writeString("public-key");
+    static {
+        HashMap hashMap = new HashMap();
+        HashMap hashMap2 = new HashMap();
+        hashMap.put(ov8.class, c80.f7746a);
+        hashMap2.remove(ov8.class);
+        hashMap.put(sg2.class, v70.f77796a);
+        hashMap2.remove(sg2.class);
+        hashMap.put(obe.class, e80.f14565a);
+        hashMap2.remove(obe.class);
+        hashMap.put(nc6.class, y70.f88654a);
+        hashMap2.remove(nc6.class);
+        hashMap.put(lc6.class, x70.f85055a);
+        hashMap2.remove(lc6.class);
+        hashMap.put(vz4.class, w70.f80873a);
+        hashMap2.remove(vz4.class);
+        hashMap.put(v1b.class, d80.f11376a);
+        hashMap2.remove(v1b.class);
+        f57281a = new vv8(new HashMap(hashMap), new HashMap(hashMap2));
     }
 }

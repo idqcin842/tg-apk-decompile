@@ -1,120 +1,136 @@
 package p000;
 
-import org.telegram.tgnet.RequestDelegate;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_stats;
+import java.util.concurrent.atomic.AtomicInteger;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class sf1 implements RequestDelegate {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class sf1 extends ucb implements vp4 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f66482a;
+    public final /* synthetic */ byte f69264a;
 
     /* renamed from: b */
-    public final /* synthetic */ jg1 f66483b;
+    public boolean f69265b;
 
-    public /* synthetic */ sf1(jg1 jg1Var, byte b) {
-        this.f66482a = b;
-        this.f66483b = jg1Var;
+    /* renamed from: c */
+    public /* synthetic */ Object f69266c;
+
+    /* renamed from: d */
+    public final /* synthetic */ Object f69267d;
+
+    /* renamed from: e */
+    public final /* synthetic */ Object f69268e;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ sf1(Object obj, Object obj2, ju2 ju2Var, byte b) {
+        super(2, ju2Var);
+        this.f69264a = b;
+        this.f69267d = obj;
+        this.f69268e = obj2;
     }
 
-    @Override // org.telegram.tgnet.RequestDelegate
-    public final void run(final TLObject tLObject, TLRPC.TL_error tL_error) {
-        byte b = this.f66482a;
-        final byte b2 = 0;
-        final jg1 jg1Var = this.f66483b;
+    @Override // p000.xd0
+    public final ju2 create(Object obj, ju2 ju2Var) {
+        byte b = this.f69264a;
+        Object obj2 = this.f69268e;
+        Object obj3 = this.f69267d;
         switch (b) {
             case 0:
-                if (tL_error == null) {
-                    if (tLObject instanceof TLRPC.Updates) {
-                        AbstractC1097nl.m16739e3(new of1(jg1Var, (byte) 3));
-                        d97.m5125s1(jg1Var.f34103o0).m5284Z3((TLRPC.Updates) tLObject, false);
-                        break;
+                sf1 sf1Var = new sf1((uj4) obj3, (uf1) obj2, ju2Var, (byte) 0);
+                sf1Var.f69266c = obj;
+                return sf1Var;
+            default:
+                sf1 sf1Var2 = new sf1((f43) obj3, (vp4) obj2, ju2Var, (byte) 1);
+                sf1Var2.f69266c = obj;
+                return sf1Var2;
+        }
+    }
+
+    @Override // p000.vp4
+    public final Object invoke(Object obj, Object obj2) {
+        byte b = this.f69264a;
+        yse yseVar = yse.f90766a;
+        ev2 ev2Var = (ev2) obj;
+        ju2 ju2Var = (ju2) obj2;
+        switch (b) {
+        }
+        return ((sf1) create(ev2Var, ju2Var)).invokeSuspend(yseVar);
+    }
+
+    @Override // p000.xd0
+    public final Object invokeSuspend(Object obj) {
+        byte b = this.f69264a;
+        Object obj2 = this.f69268e;
+        fv2 fv2Var = fv2.f19384a;
+        Object obj3 = this.f69267d;
+        switch (b) {
+            case 0:
+                boolean z = this.f69265b;
+                yse yseVar = yse.f90766a;
+                if (!z) {
+                    qih.m24862b(obj);
+                    ev2 ev2Var = (ev2) this.f69266c;
+                    uj4 uj4Var = (uj4) obj3;
+                    uf1 uf1Var = (uf1) obj2;
+                    wu2 wu2Var = uf1Var.f75358a;
+                    int i = uf1Var.f75359b;
+                    if (i == -3) {
+                        i = -2;
+                    }
+                    ny0 ny0Var = uf1Var.f75360c;
+                    vp4 tf1Var = new tf1(uf1Var, null, (byte) 0);
+                    tn8 tn8Var = new tn8(rzg.m26476b(ev2Var, wu2Var), mhg.m16652a(i, ny0Var, 4));
+                    tn8Var.m33384R(hv2.f28304b, tn8Var, tf1Var);
+                    this.f69265b = true;
+                    Object m26770a = s7h.m26770a(uj4Var, tn8Var, true, this);
+                    if (m26770a != fv2Var) {
+                        m26770a = yseVar;
+                    }
+                    if (m26770a == fv2Var) {
+                        return fv2Var;
                     }
                 } else {
-                    AbstractC1097nl.m16739e3(new uf1(tL_error, (byte) 0));
-                    break;
+                    if (!z) {
+                        t1e.m27432h("call to 'resume' before 'invoke' with coroutine");
+                        return null;
+                    }
+                    qih.m24862b(obj);
                 }
-                break;
-            case 1:
-                AbstractC1097nl.m16739e3(new Runnable() { // from class: vf1
-                    @Override // java.lang.Runnable
-                    public final void run() {
-                        byte b3 = b2;
-                        TLObject tLObject2 = tLObject;
-                        jg1 jg1Var2 = jg1Var;
-                        switch (b3) {
-                            case 0:
-                                if (tLObject2 instanceof TLRPC.TL_payments_starsRevenueStats) {
-                                    TLRPC.TL_payments_starsRevenueStats tL_payments_starsRevenueStats = (TLRPC.TL_payments_starsRevenueStats) tLObject2;
-                                    jg1Var2.f34098l1 = dya.m6027g0(tL_payments_starsRevenueStats.top_hours_graph, s76.m24195M0(2131748146, null), 0, false);
-                                    TL_stats.StatsGraph statsGraph = tL_payments_starsRevenueStats.revenue_graph;
-                                    if (statsGraph != null) {
-                                        statsGraph.rate = (float) (1.0E7d / tL_payments_starsRevenueStats.usd_rate);
-                                    }
-                                    jg1Var2.f34100m1 = dya.m6027g0(statsGraph, s76.m24195M0(2131748145, null), 2, false);
-                                    pxa pxaVar = jg1Var2.f34098l1;
-                                    if (pxaVar != null) {
-                                        pxaVar.f58428n = true;
-                                    }
-                                    jg1Var2.f34093g1 = tL_payments_starsRevenueStats.usd_rate;
-                                    jg1Var2.m13263M(true, tL_payments_starsRevenueStats.status);
-                                    jg1Var2.f34085Y0.animate().alpha(0.0f).setDuration(380L).setInterpolator(d03.f10810h).withEndAction(new of1(jg1Var2, (byte) 5)).start();
-                                    jg1Var2.m13258F();
-                                    break;
-                                }
-                                break;
-                            default:
-                                if (tLObject2 instanceof TLRPC.TL_payments_starsRevenueStats) {
-                                    jg1Var2.m13257E((TLRPC.TL_payments_starsRevenueStats) tLObject2);
-                                    break;
-                                }
-                                break;
-                        }
-                    }
-                });
-                break;
+                return yseVar;
             default:
-                final byte b3 = 1;
-                AbstractC1097nl.m16739e3(new Runnable() { // from class: vf1
-                    @Override // java.lang.Runnable
-                    public final void run() {
-                        byte b32 = b3;
-                        TLObject tLObject2 = tLObject;
-                        jg1 jg1Var2 = jg1Var;
-                        switch (b32) {
-                            case 0:
-                                if (tLObject2 instanceof TLRPC.TL_payments_starsRevenueStats) {
-                                    TLRPC.TL_payments_starsRevenueStats tL_payments_starsRevenueStats = (TLRPC.TL_payments_starsRevenueStats) tLObject2;
-                                    jg1Var2.f34098l1 = dya.m6027g0(tL_payments_starsRevenueStats.top_hours_graph, s76.m24195M0(2131748146, null), 0, false);
-                                    TL_stats.StatsGraph statsGraph = tL_payments_starsRevenueStats.revenue_graph;
-                                    if (statsGraph != null) {
-                                        statsGraph.rate = (float) (1.0E7d / tL_payments_starsRevenueStats.usd_rate);
-                                    }
-                                    jg1Var2.f34100m1 = dya.m6027g0(statsGraph, s76.m24195M0(2131748145, null), 2, false);
-                                    pxa pxaVar = jg1Var2.f34098l1;
-                                    if (pxaVar != null) {
-                                        pxaVar.f58428n = true;
-                                    }
-                                    jg1Var2.f34093g1 = tL_payments_starsRevenueStats.usd_rate;
-                                    jg1Var2.m13263M(true, tL_payments_starsRevenueStats.status);
-                                    jg1Var2.f34085Y0.animate().alpha(0.0f).setDuration(380L).setInterpolator(d03.f10810h).withEndAction(new of1(jg1Var2, (byte) 5)).start();
-                                    jg1Var2.m13258F();
-                                    break;
-                                }
-                                break;
-                            default:
-                                if (tLObject2 instanceof TLRPC.TL_payments_starsRevenueStats) {
-                                    jg1Var2.m13257E((TLRPC.TL_payments_starsRevenueStats) tLObject2);
-                                    break;
-                                }
-                                break;
+                f43 f43Var = (f43) obj3;
+                boolean z2 = this.f69265b;
+                if (!z2) {
+                    qih.m24862b(obj);
+                    ev2 ev2Var2 = (ev2) this.f69266c;
+                    hn2 m18190a = nyg.m18190a();
+                    z07 z07Var = new z07((vp4) obj2, m18190a, f43Var.f17180n.m25195x(), ev2Var2.mo6496c());
+                    m7a m7aVar = f43Var.f17184x;
+                    Object mo4062d = ((py0) m7aVar.f42764d).mo4062d(z07Var);
+                    if (mo4062d instanceof zg1) {
+                        Throwable th = ((zg1) mo4062d).f93342a;
+                        if (th == null) {
+                            throw new fh2("Channel was closed normally");
                         }
+                        throw th;
                     }
-                });
-                break;
+                    if (!(mo4062d instanceof ah1)) {
+                        if (((AtomicInteger) ((vk9) m7aVar.f42765e).f79269b).getAndIncrement() == 0) {
+                            ggg.m8487b((ev2) m7aVar.f42762b, new ria(m7aVar, null));
+                        }
+                        this.f69265b = true;
+                        Object m32347h = m18190a.m32347h(this);
+                        return m32347h == fv2Var ? fv2Var : m32347h;
+                    }
+                    t1e.m27432h("Check failed.");
+                } else {
+                    if (z2) {
+                        qih.m24862b(obj);
+                        return obj;
+                    }
+                    t1e.m27432h("call to 'resume' before 'invoke' with coroutine");
+                }
+                return null;
         }
     }
 }

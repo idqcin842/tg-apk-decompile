@@ -1,30 +1,30 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class ovb extends AbstractC0423ia {
-
-    /* renamed from: c */
-    public final TLRPC.TL_forumTopic f55441c;
-
-    public ovb(int i, TLRPC.TL_forumTopic tL_forumTopic) {
-        super(i, true);
-        this.f55441c = tL_forumTopic;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+public final class ovb extends mvb {
+    @Override // p000.mvb, org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z) & (-481);
+        this.reply_to_msg_id = inputSerializedData.readInt32(z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.top_msg_id = inputSerializedData.readInt32(z);
         }
-        if (obj != null && ovb.class == obj.getClass()) {
-            ovb ovbVar = (ovb) obj;
-            int i = this.f29495a;
-            if (i == ovbVar.f29495a && i == 0 && this.f55441c.f50321id == ovbVar.f55441c.f50321id) {
-                return true;
-            }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.reply_to_peer_id = gub.m9282a(inputSerializedData, inputSerializedData.readInt32(z), z);
         }
-        return false;
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.quote_text = inputSerializedData.readString(z);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.quote_entities = Vector.deserialize(inputSerializedData, new ax6((byte) 11), z);
+        }
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.quote_offset = inputSerializedData.readInt32(z);
+        }
     }
 }

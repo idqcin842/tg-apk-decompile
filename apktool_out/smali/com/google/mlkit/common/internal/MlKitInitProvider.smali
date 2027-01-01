@@ -1,6 +1,6 @@
 .class public Lcom/google/mlkit/common/internal/MlKitInitProvider;
 .super Landroid/content/ContentProvider;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # direct methods
@@ -46,7 +46,7 @@
 
     .line 12
     .line 13
-    invoke-static {v1, v0}, Lvqe;->j(Ljava/lang/String;Z)V
+    invoke-static {v1, v0}, Lchh;->j(Ljava/lang/String;Z)V
 
     .line 14
     .line 15
@@ -125,7 +125,7 @@
 
     .line 16
     :cond_0
-    sget-object v1, Lpc7;->b:Ljava/lang/Object;
+    sget-object v1, Lee7;->b:Ljava/lang/Object;
 
     .line 17
     .line 18
@@ -137,7 +137,7 @@
 
     .line 20
     .line 21
-    invoke-static {p0, v2}, Lpc7;->d(Landroid/content/Context;Ljava/util/concurrent/Executor;)Lpc7;
+    invoke-static {p0, v2}, Lee7;->d(Landroid/content/Context;Ljava/util/concurrent/Executor;)Lee7;
 
     .line 22
     .line 23

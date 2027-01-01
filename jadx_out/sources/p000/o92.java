@@ -2,120 +2,108 @@ package p000;
 
 import android.content.Context;
 import android.graphics.Canvas;
-import android.graphics.Paint;
+import android.graphics.RectF;
 import android.graphics.drawable.Drawable;
 import android.view.MotionEvent;
 import android.view.View;
 import java.util.HashSet;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class o92 extends View implements zjb {
+public final class o92 extends View implements p7e {
 
     /* renamed from: a */
-    public final j6c f48249a;
+    public final bue f49789a;
 
     /* renamed from: b */
-    public final ckb f48250b;
+    public final k7a f49790b;
 
     /* renamed from: c */
-    public int f48251c;
+    public int f49791c;
 
     /* renamed from: d */
-    public int f48252d;
+    public int f49792d;
 
     /* renamed from: e */
-    public a92 f48253e;
+    public z82 f49793e;
 
     /* renamed from: f */
-    public float f48254f;
+    public float f49794f;
 
     /* renamed from: h */
-    public int f48255h;
+    public int f49795h;
 
-    public o92(Context context, ckb ckbVar) {
+    public o92(Context context, s7e s7eVar) {
         super(context);
-        this.f48250b = ckbVar;
-        j6c j6cVar = new j6c();
-        this.f48249a = j6cVar;
-        j6cVar.setCallback(this);
-        j6cVar.f33341n = s76.m24195M0(2131743357, null);
-        j6cVar.f33342o = s76.m24195M0(2131743358, null);
-        j6cVar.f33343p = s76.m24195M0(2131743356, null);
-        j6cVar.f33337j = new fl1(this, (byte) 27);
+        this.f49790b = new k7a(s7eVar);
+        bue bueVar = new bue();
+        this.f49789a = bueVar;
+        bueVar.setCallback(this);
+        bueVar.f6323n = x96.m31732M0(2131743209, null);
+        bueVar.f6324o = x96.m31732M0(2131743210, null);
+        bueVar.f6325p = x96.m31732M0(2131743208, null);
+        bueVar.f6319j = new fl1(this, (byte) 29);
     }
 
     /* renamed from: a */
-    public final void m17303a(Canvas canvas) {
-        ckb ckbVar = this.f48250b;
-        if (ckbVar != null) {
-            ckbVar.mo2986c(0.0f, this.f48254f, getMeasuredWidth(), this.f48255h);
-        } else {
-            gkb.m9634q(0.0f, this.f48254f, getMeasuredWidth(), this.f48255h);
-        }
-        float m16645M = AbstractC1097nl.m16645M(18.0f);
-        float m16645M2 = AbstractC1097nl.m16645M(6.0f);
-        float m16645M3 = AbstractC1097nl.m16645M(18.0f) + this.f48251c;
-        float m16645M4 = AbstractC1097nl.m16645M(6.0f) + this.f48252d;
-        float m16645M5 = AbstractC1097nl.m16645M(18.0f);
-        float m16645M6 = AbstractC1097nl.m16645M(18.0f);
-        Paint mo2988e = ckbVar != null ? ckbVar.mo2988e("paintChatActionBackground") : null;
-        if (mo2988e == null) {
-            mo2988e = gkb.m9575U0("paintChatActionBackground");
-        }
-        canvas.drawRoundRect(m16645M, m16645M2, m16645M3, m16645M4, m16645M5, m16645M6, mo2988e);
-        if (ckbVar != null ? ckbVar.mo2991h() : gkb.m9597d1()) {
-            canvas.drawRoundRect(AbstractC1097nl.m16645M(18.0f), AbstractC1097nl.m16645M(6.0f), AbstractC1097nl.m16645M(18.0f) + this.f48251c, AbstractC1097nl.m16645M(6.0f) + this.f48252d, AbstractC1097nl.m16645M(18.0f), AbstractC1097nl.m16645M(18.0f), gkb.f23833h2);
-        }
+    public final void m18401a(Canvas canvas) {
+        float measuredWidth = getMeasuredWidth();
+        float f = this.f49795h;
+        float f2 = this.f49794f;
+        k7a k7aVar = this.f49790b;
+        k7aVar.m14186c(measuredWidth, f, 0.0f, f2);
+        RectF rectF = AbstractC0361gm.f23037P;
+        rectF.set(AbstractC0361gm.m8796M(18.0f), AbstractC0361gm.m8796M(6.0f), AbstractC0361gm.m8796M(18.0f) + this.f49791c, AbstractC0361gm.m8796M(6.0f) + this.f49792d);
+        canvas.drawRoundRect(rectF, AbstractC0361gm.m8796M(18.0f), AbstractC0361gm.m8796M(18.0f), k7aVar.m14185b(1.0f, 1));
     }
 
     /* renamed from: b */
-    public final void m17304b(float f, int i) {
-        this.f48254f = f;
-        this.f48255h = i;
+    public final void m18402b(float f, int i) {
+        this.f49794f = f;
+        this.f49795h = i;
     }
 
     @Override // android.view.View
     public final void onDraw(Canvas canvas) {
-        int m16645M = AbstractC1097nl.m16645M(18.0f);
-        int m16645M2 = AbstractC1097nl.m16645M(6.0f);
-        int m16645M3 = AbstractC1097nl.m16645M(18.0f) + this.f48251c;
-        int m16645M4 = AbstractC1097nl.m16645M(6.0f) + this.f48252d;
-        j6c j6cVar = this.f48249a;
-        j6cVar.setBounds(m16645M, m16645M2, m16645M3, m16645M4);
-        j6cVar.draw(canvas);
+        int m8796M = AbstractC0361gm.m8796M(18.0f);
+        int m8796M2 = AbstractC0361gm.m8796M(6.0f);
+        int m8796M3 = AbstractC0361gm.m8796M(18.0f) + this.f49791c;
+        int m8796M4 = AbstractC0361gm.m8796M(6.0f) + this.f49792d;
+        bue bueVar = this.f49789a;
+        bueVar.setBounds(m8796M, m8796M2, m8796M3, m8796M4);
+        bueVar.draw(canvas);
     }
 
     @Override // android.view.View
     public final void onMeasure(int i, int i2) {
         int size = View.MeasureSpec.getSize(i);
-        int m16645M = size - AbstractC1097nl.m16645M(36.0f);
-        this.f48251c = m16645M;
-        int m13058a = this.f48249a.m13058a(m16645M);
-        this.f48252d = m13058a;
-        setMeasuredDimension(size, AbstractC1097nl.m16645M(12.0f) + m13058a);
+        int m8796M = size - AbstractC0361gm.m8796M(36.0f);
+        this.f49791c = m8796M;
+        int m2724a = this.f49789a.m2724a(m8796M);
+        this.f49792d = m2724a;
+        setMeasuredDimension(size, AbstractC0361gm.m8796M(12.0f) + m2724a);
     }
 
     @Override // android.view.View
     public final boolean onTouchEvent(MotionEvent motionEvent) {
-        return this.f48249a.f33336i.m15621a(this, motionEvent);
+        return this.f49789a.f6318i.m17583a(this, motionEvent);
     }
 
-    public void setDelegate(a92 a92Var) {
-        this.f48253e = a92Var;
+    public void setDelegate(z82 z82Var) {
+        this.f49793e = z82Var;
     }
 
-    @Override // p000.zjb
+    @Override // p000.p7e
     public final void updateColors() {
-        this.f48249a.m13059b();
+        this.f49789a.m2725b();
     }
 
     @Override // android.view.View
     public final boolean verifyDrawable(Drawable drawable) {
-        return super.verifyDrawable(drawable) || drawable == this.f48249a;
+        return super.verifyDrawable(drawable) || drawable == this.f49789a;
     }
 
-    @Override // p000.zjb
+    @Override // p000.p7e
     public final void addColorKeys(HashSet hashSet) {
     }
 

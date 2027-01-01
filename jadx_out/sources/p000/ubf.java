@@ -1,18 +1,24 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.p005tl.TL_stars;
+import org.telegram.tgnet.p005tl.TL_wallet;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class ubf {
 
     /* renamed from: a */
-    public final Throwable f72684a;
+    public final /* synthetic */ TL_stars.TL_starGiftUnique f75121a;
 
-    static {
-        new ubf(new C0378h2("Failure occurred while trying to finish a future.", (byte) 3));
-    }
+    /* renamed from: b */
+    public final /* synthetic */ TL_wallet.nftItem f75122b;
 
-    public ubf(Throwable th) {
-        th.getClass();
-        this.f72684a = th;
+    /* renamed from: c */
+    public final /* synthetic */ mcf f75123c;
+
+    public ubf(mcf mcfVar, TL_stars.TL_starGiftUnique tL_starGiftUnique, TL_wallet.nftItem nftitem) {
+        this.f75123c = mcfVar;
+        this.f75121a = tL_starGiftUnique;
+        this.f75122b = nftitem;
     }
 }

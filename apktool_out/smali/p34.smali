@@ -1,16 +1,20 @@
 .class public final Lp34;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
 .field public final a:I
 
-.field public final b:J
+.field public final b:I
+
+.field public final c:I
+
+.field public final d:Lyga;
 
 
 # direct methods
-.method public constructor <init>(JIJ)V
+.method public constructor <init>(IIILyga;)V
     .locals 0
 
     .line 1
@@ -19,40 +23,21 @@
     .line 2
     .line 3
     .line 4
-    iput p3, p0, Lp34;->a:I
+    iput p1, p0, Lp34;->a:I
 
     .line 5
     .line 6
-    iput-wide p4, p0, Lp34;->b:J
+    iput p2, p0, Lp34;->b:I
 
     .line 7
     .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final hashCode()I
-    .locals 5
-
-    .line 1
-    const/16 v0, 0x20
-
-    .line 2
-    .line 3
-    iget-wide v1, p0, Lp34;->b:J
-
-    .line 4
-    .line 5
-    ushr-long v3, v1, v0
-
-    .line 6
-    .line 7
-    xor-long/2addr v1, v3
-
-    .line 8
-    long-to-int p0, v1
+    iput p3, p0, Lp34;->c:I
 
     .line 9
-    return p0
+    .line 10
+    iput-object p4, p0, Lp34;->d:Lyga;
+
+    .line 11
+    .line 12
+    return-void
 .end method

@@ -1,34 +1,45 @@
 package p000;
 
-import android.animation.ValueAnimator;
+import android.graphics.Outline;
+import android.graphics.Rect;
+import android.graphics.RectF;
+import android.view.View;
+import android.view.ViewOutlineProvider;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class s03 implements ValueAnimator.AnimatorUpdateListener {
+public final class s03 extends ViewOutlineProvider {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f65046a;
+    public final Rect f67779a = new Rect();
 
     /* renamed from: b */
-    public final /* synthetic */ x03 f65047b;
+    public final RectF f67780b = new RectF();
 
-    public /* synthetic */ s03(x03 x03Var, byte b) {
-        this.f65046a = b;
-        this.f65047b = x03Var;
+    /* renamed from: c */
+    public final RectF f67781c = new RectF();
+
+    /* renamed from: d */
+    public final /* synthetic */ v03 f67782d;
+
+    public s03(v03 v03Var) {
+        this.f67782d = v03Var;
     }
 
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        byte b = this.f65046a;
-        x03 x03Var = this.f65047b;
-        switch (b) {
-            case 0:
-                x03Var.getClass();
-                x03Var.f82126a.setAlpha(1.0f - ((Float) valueAnimator.getAnimatedValue()).floatValue());
-                break;
-            default:
-                x03Var.f82126a.invalidate();
-                break;
-        }
+    @Override // android.view.ViewOutlineProvider
+    public final void getOutline(View view, Outline outline) {
+        v03 v03Var = this.f67782d;
+        float m8848W1 = AbstractC0361gm.m8848W1(v03Var.f77054e, AbstractC0361gm.m8796M(8.0f), v03Var.f77059j);
+        float measuredWidth = view.getMeasuredWidth();
+        float measuredHeight = view.getMeasuredHeight();
+        RectF rectF = this.f67780b;
+        rectF.set(0.0f, 0.0f, measuredWidth, measuredHeight);
+        RectF rectF2 = v03Var.f77055f;
+        float f = v03Var.f77059j;
+        RectF rectF3 = this.f67781c;
+        AbstractC0361gm.m8869a2(f, rectF2, rectF, rectF3);
+        Rect rect = this.f67779a;
+        rectF3.round(rect);
+        outline.setRoundRect(rect, m8848W1);
     }
 }

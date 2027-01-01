@@ -1,129 +1,93 @@
-.class public final Lka8;
+.class public final synthetic Lka8;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Landroid/text/style/LineHeightSpan;
+.implements Ltwe;
 
 
 # instance fields
 .field public final synthetic a:B
 
+.field public final synthetic b:Lja8;
+
 
 # direct methods
-.method public synthetic constructor <init>(B)V
+.method public synthetic constructor <init>(Lja8;B)V
     .locals 0
 
     .line 1
-    iput-byte p1, p0, Lka8;->a:B
+    iput-byte p2, p0, Lka8;->a:B
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lka8;->b:Lja8;
 
     .line 4
     .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 6
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final chooseHeight(Ljava/lang/CharSequence;IIIILandroid/graphics/Paint$FontMetricsInt;)V
-    .locals 0
+.method public final a(Ljava/lang/Object;)V
+    .locals 1
 
     .line 1
-    iget-byte p0, p0, Lka8;->a:B
+    iget-byte v0, p0, Lka8;->a:B
 
     .line 2
     .line 3
-    packed-switch p0, :pswitch_data_0
+    iget-object p0, p0, Lka8;->b:Lja8;
 
     .line 4
     .line 5
+    check-cast p1, Landroid/net/Uri;
+
     .line 6
-    iget p0, p6, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
-
     .line 7
-    .line 8
-    const/high16 p1, 0x40000000    # 2.0f
+    packed-switch v0, :pswitch_data_0
 
+    .line 8
     .line 9
     .line 10
-    invoke-static {p1}, Lnl;->M(F)I
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 11
     .line 12
     .line 13
-    move-result p2
+    return-void
 
     .line 14
-    sub-int/2addr p0, p2
+    :pswitch_0
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 15
-    iput p0, p6, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
-
     .line 16
     .line 17
-    iget p0, p6, Landroid/graphics/Paint$FontMetricsInt;->top:I
+    return-void
 
     .line 18
-    .line 19
-    invoke-static {p1}, Lnl;->M(F)I
+    :pswitch_1
+    invoke-static {p0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
+    .line 19
     .line 20
     .line 21
+    return-void
+
     .line 22
-    move-result p1
+    nop
 
     .line 23
-    sub-int/2addr p0, p1
-
-    .line 24
-    iput p0, p6, Landroid/graphics/Paint$FontMetricsInt;->top:I
-
-    .line 25
-    .line 26
-    return-void
-
-    .line 27
-    :pswitch_0
-    iget p0, p6, Landroid/graphics/Paint$FontMetricsInt;->descent:I
-
-    .line 28
-    .line 29
-    const/high16 p1, 0x40800000    # 4.0f
-
-    .line 30
-    .line 31
-    invoke-static {p1}, Lnl;->M(F)I
-
-    .line 32
-    .line 33
-    .line 34
-    move-result p1
-
-    .line 35
-    add-int/2addr p1, p0
-
-    .line 36
-    iput p1, p6, Landroid/graphics/Paint$FontMetricsInt;->descent:I
-
-    .line 37
-    .line 38
-    iget p0, p6, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
-
-    .line 39
-    .line 40
-    iput p0, p6, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
-
-    .line 41
-    .line 42
-    return-void
-
-    .line 43
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

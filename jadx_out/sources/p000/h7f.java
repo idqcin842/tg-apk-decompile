@@ -1,52 +1,43 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.messenger.voip.VoIPService;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class h7f extends zef {
-    private static final h7f zzb;
-    private int zzd;
-    private int zze;
-    private int zzf;
-    private cff zzg;
-    private cff zzh;
-    private hff zzi;
-    private hff zzj;
-    private int zzk;
+public final /* synthetic */ class h7f implements Runnable {
 
-    static {
-        h7f h7fVar = new h7f();
-        zzb = h7fVar;
-        zef.m32316e(h7f.class, h7fVar);
+    /* renamed from: a */
+    public final /* synthetic */ byte f26108a;
+
+    /* renamed from: b */
+    public final /* synthetic */ VoIPService f26109b;
+
+    /* renamed from: c */
+    public final /* synthetic */ wnc f26110c;
+
+    /* renamed from: d */
+    public final /* synthetic */ long f26111d;
+
+    public /* synthetic */ h7f(VoIPService voIPService, wnc wncVar, long j, byte b) {
+        this.f26108a = b;
+        this.f26109b = voIPService;
+        this.f26110c = wncVar;
+        this.f26111d = j;
     }
 
-    public h7f() {
-        aff affVar = aff.f1786d;
-        this.zzg = affVar;
-        this.zzh = affVar;
-        ugf ugfVar = ugf.f72999d;
-        this.zzi = ugfVar;
-        this.zzj = ugfVar;
-    }
-
-    @Override // p000.zef
-    /* renamed from: h */
-    public final Object mo451h(int i, zef zefVar) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f26108a;
+        long j = this.f26111d;
+        wnc wncVar = this.f26110c;
+        VoIPService voIPService = this.f26109b;
+        switch (b) {
+            case 0:
+                voIPService.lambda$startConferenceGroupCall$49(wncVar, j);
+                break;
+            default:
+                voIPService.lambda$startConferenceGroupCall$41(wncVar, j);
+                break;
         }
-        if (i2 == 2) {
-            return new vgf(zzb, "\u0001\u0007\u0000\u0001\u0001\u0007\u0007\u0000\u0004\u0000\u0001င\u0000\u0002᠌\u0001\u0003\u0016\u0004\u0016\u0005\u001a\u0006\u001a\u0007᠌\u0002", new Object[]{"zzd", "zze", "zzf", xc7.f83437r, "zzg", "zzh", "zzi", "zzj", "zzk", x5f.f82649r});
-        }
-        if (i2 == 3) {
-            return new h7f();
-        }
-        if (i2 == 4) {
-            return new i9e(zzb);
-        }
-        if (i2 != 5) {
-            return null;
-        }
-        return zzb;
     }
 }

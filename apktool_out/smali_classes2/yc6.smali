@@ -1,6 +1,6 @@
 .class public final synthetic Lyc6;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -9,187 +9,117 @@
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lbd6;
+.field public final synthetic b:Lcg6;
+
+.field public final synthetic c:Landroid/os/Bundle;
+
+.field public final synthetic d:Lkuc;
+
+.field public final synthetic e:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(Lbd6;B)V
+.method public synthetic constructor <init>(BLcg6;Lkuc;Landroid/os/Bundle;Z)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lyc6;->a:B
+    iput-byte p1, p0, Lyc6;->a:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Lyc6;->b:Lbd6;
+    iput-object p2, p0, Lyc6;->b:Lcg6;
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p4, p0, Lyc6;->c:Landroid/os/Bundle;
 
     .line 6
     .line 7
+    iput-object p3, p0, Lyc6;->d:Lkuc;
+
     .line 8
+    .line 9
+    iput-boolean p5, p0, Lyc6;->e:Z
+
+    .line 10
+    .line 11
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 12
+    .line 13
+    .line 14
     return-void
 .end method
 
 
 # virtual methods
 .method public final run()V
-    .locals 6
+    .locals 3
 
     .line 1
     iget-byte v0, p0, Lyc6;->a:B
 
     .line 2
     .line 3
-    const v1, 0x7f0ff42b
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
     .line 6
-    const v2, 0x7f0fdbcf
+    iget-object v0, p0, Lyc6;->d:Lkuc;
 
     .line 7
     .line 8
-    .line 9
-    const/4 v3, 0x0
+    iget-boolean v1, p0, Lyc6;->e:Z
 
+    .line 9
     .line 10
-    const/4 v4, 0x1
+    iget-object v2, p0, Lyc6;->b:Lcg6;
 
     .line 11
-    const/4 v5, 0x0
-
     .line 12
-    iget-object p0, p0, Lyc6;->b:Lbd6;
+    iget-object p0, p0, Lyc6;->c:Landroid/os/Bundle;
 
     .line 13
     .line 14
-    packed-switch v0, :pswitch_data_0
+    invoke-virtual {v2, p0, v0, v1}, Lcg6;->C1(Landroid/os/Bundle;Lkuc;Z)V
 
     .line 15
     .line 16
     .line 17
-    new-instance v0, Lorg/telegram/ui/PremiumPreviewFragment;
+    return-void
 
     .line 18
+    :pswitch_0
+    iget-object v0, p0, Lyc6;->d:Lkuc;
+
     .line 19
-    const-string v1, "sms"
-
     .line 20
-    .line 21
-    invoke-direct {v0, v5, v1}, Lorg/telegram/ui/PremiumPreviewFragment;-><init>(ILjava/lang/String;)V
+    iget-boolean v1, p0, Lyc6;->e:Z
 
+    .line 21
     .line 22
+    iget-object v2, p0, Lyc6;->b:Lcg6;
+
     .line 23
     .line 24
-    iget-object p0, p0, Lbd6;->w:Lsd6;
+    iget-object p0, p0, Lyc6;->c:Landroid/os/Bundle;
 
     .line 25
     .line 26
-    invoke-static {p0}, Lsd6;->f1(Lsd6;)I
+    invoke-virtual {v2, p0, v0, v1}, Lcg6;->C1(Landroid/os/Bundle;Lkuc;Z)V
 
     .line 27
     .line 28
     .line 29
-    move-result v1
+    return-void
 
     .line 30
-    invoke-virtual {v0, v1}, Lorg/telegram/ui/ActionBar/e;->setCurrentAccount(I)V
+    nop
 
     .line 31
-    .line 32
-    .line 33
-    invoke-virtual {p0, v0}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
-
-    .line 34
-    .line 35
-    .line 36
-    return-void
-
-    .line 37
-    :pswitch_0
-    iget-object p0, p0, Lbd6;->w:Lsd6;
-
-    .line 38
-    .line 39
-    invoke-virtual {p0, v5, v4, v3, v4}, Lsd6;->G1(IZLandroid/os/Bundle;Z)V
-
-    .line 40
-    .line 41
-    .line 42
-    invoke-static {v2, v3}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
-
-    .line 43
-    .line 44
-    .line 45
-    move-result-object v0
-
-    .line 46
-    invoke-static {v1, v3}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
-
-    .line 47
-    .line 48
-    .line 49
-    move-result-object v1
-
-    .line 50
-    invoke-virtual {p0, v0, v1}, Lsd6;->w1(Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 51
-    .line 52
-    .line 53
-    return-void
-
-    .line 54
-    :pswitch_1
-    iget-object p0, p0, Lbd6;->w:Lsd6;
-
-    .line 55
-    .line 56
-    invoke-virtual {p0, v5, v4, v3, v4}, Lsd6;->G1(IZLandroid/os/Bundle;Z)V
-
-    .line 57
-    .line 58
-    .line 59
-    invoke-static {v2, v3}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
-
-    .line 60
-    .line 61
-    .line 62
-    move-result-object v0
-
-    .line 63
-    invoke-static {v1, v3}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
-
-    .line 64
-    .line 65
-    .line 66
-    move-result-object v1
-
-    .line 67
-    invoke-virtual {p0, v0, v1}, Lsd6;->w1(Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 68
-    .line 69
-    .line 70
-    return-void
-
-    .line 71
-    :pswitch_2
-    invoke-virtual {p0}, Lbd6;->o()V
-
-    .line 72
-    .line 73
-    .line 74
-    return-void
-
-    .line 75
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

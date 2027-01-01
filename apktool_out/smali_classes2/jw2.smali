@@ -1,19 +1,19 @@
 .class public final Ljw2;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Landroid/text/TextWatcher;
 
 
 # instance fields
-.field public final synthetic a:Lms2;
+.field public final synthetic a:Lns2;
 
 .field public final synthetic b:Lhw2;
 
 
 # direct methods
-.method public constructor <init>(Lms2;Lhw2;)V
+.method public constructor <init>(Lns2;Lhw2;)V
     .locals 0
 
     .line 1
@@ -22,7 +22,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Ljw2;->a:Lms2;
+    iput-object p1, p0, Ljw2;->a:Lns2;
 
     .line 5
     .line 6
@@ -39,11 +39,11 @@
     .locals 0
 
     .line 1
-    iget-object p1, p0, Ljw2;->a:Lms2;
+    iget-object p1, p0, Ljw2;->a:Lns2;
 
     .line 2
     .line 3
-    invoke-virtual {p1}, Lms2;->run()V
+    invoke-virtual {p1}, Lns2;->run()V
 
     .line 4
     .line 5

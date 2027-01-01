@@ -1,92 +1,108 @@
 package p000;
 
-import android.graphics.Paint;
-import android.view.View;
-import android.widget.FrameLayout;
-import org.telegram.tgnet.TLObject;
+import android.text.Editable;
+import java.util.ArrayList;
+import java.util.HashMap;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class d78 extends FrameLayout {
+public final class d78 implements q88 {
 
     /* renamed from: a */
-    public b78[] f11592a;
+    public final /* synthetic */ byte f11314a;
 
     /* renamed from: b */
-    public ak6[] f11593b;
+    public final /* synthetic */ HashMap f11315b;
 
     /* renamed from: c */
-    public int f11594c;
+    public final /* synthetic */ ArrayList f11316c;
 
     /* renamed from: d */
-    public c78 f11595d;
+    public final /* synthetic */ g78 f11317d;
 
+    public /* synthetic */ d78(g78 g78Var, HashMap hashMap, ArrayList arrayList, byte b) {
+        this.f11314a = b;
+        this.f11317d = g78Var;
+        this.f11315b = hashMap;
+        this.f11316c = arrayList;
+    }
+
+    @Override // p000.q88
+    /* renamed from: c */
+    public final boolean mo4639c() {
+        byte b = this.f11314a;
+        return true;
+    }
+
+    @Override // p000.q88
     /* renamed from: e */
-    public Paint f11596e;
+    public final void mo4640e() {
+        byte b = this.f11314a;
+    }
+
+    @Override // p000.q88
+    /* renamed from: g */
+    public final void mo4641g(Editable editable) {
+        byte b = this.f11314a;
+        g78 g78Var = this.f11317d;
+        switch (b) {
+            case 0:
+                gr3 gr3Var = g78Var.f20549S;
+                g78Var.f20557a = editable;
+                gr3Var.setText(editable);
+                break;
+            default:
+                gr3 gr3Var2 = g78Var.f20549S;
+                g78Var.f20557a = editable;
+                gr3Var2.setText(editable);
+                break;
+        }
+    }
+
+    @Override // p000.q88
+    /* renamed from: p */
+    public final void mo4642p() {
+        byte b = this.f11314a;
+    }
+
+    @Override // p000.q88
+    /* renamed from: s */
+    public final void mo4643s(int i, boolean z, boolean z2) {
+        byte b = this.f11314a;
+        ArrayList arrayList = this.f11316c;
+        HashMap hashMap = this.f11315b;
+        g78 g78Var = this.f11317d;
+        switch (b) {
+            case 0:
+                g78Var.removeSelfFromStack();
+                if (!z) {
+                    g78Var.m7786h0(hashMap, arrayList, z2, i);
+                    break;
+                }
+                break;
+            default:
+                g78Var.removeSelfFromStack();
+                if (!z) {
+                    g78Var.m7786h0(hashMap, arrayList, z2, i);
+                    break;
+                }
+                break;
+        }
+    }
 
     /* renamed from: a */
-    public final void m5059a(int i, ak6 ak6Var) {
-        this.f11593b[i] = ak6Var;
-        b78[] b78VarArr = this.f11592a;
-        if (ak6Var == null) {
-            b78VarArr[i].setVisibility(4);
-            return;
-        }
-        kk6 kk6Var = ak6Var.f2230d;
-        b78 b78Var = b78VarArr[i];
-        qb0 qb0Var = b78Var.f4770a;
-        qb0Var.m22588r();
-        if (kk6Var == null || kk6Var.f37064I == null) {
-            qb0Var.setImageDrawable(gkb.f23460R4);
-        } else {
-            qb0Var.m22589s(kk6Var.f37065J, kk6Var.f37066K, true);
-            boolean z = kk6Var.f12990b;
-            int i2 = kk6Var.f37058C;
-            if (z) {
-                StringBuilder m26552l = ug9.m26552l(i2, "vthumb://", ":");
-                m26552l.append(kk6Var.f37064I);
-                qb0Var.m22586p(m26552l.toString(), null, gkb.f23460R4);
-            } else {
-                StringBuilder m26552l2 = ug9.m26552l(i2, "thumb://", ":");
-                m26552l2.append(kk6Var.f37064I);
-                qb0Var.m22586p(m26552l2.toString(), null, gkb.f23460R4);
-            }
-        }
-        b78Var.f4771b.setText(ak6Var.f2229c);
-        b78Var.f4772c.setText(String.format("%d", Integer.valueOf(ak6Var.f2231e.size())));
+    private final void m4635a() {
     }
 
-    @Override // android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        View[] viewArr = this.f11592a;
-        int m16645M = AbstractC1097nl.m16672R1() ? ((AbstractC1097nl.m16645M(490.0f) - AbstractC1097nl.m16645M(12.0f)) - (AbstractC1097nl.m16645M(4.0f) * (this.f11594c - 1))) / this.f11594c : ((AbstractC1097nl.f46119q.x - AbstractC1097nl.m16645M(12.0f)) - (AbstractC1097nl.m16645M(4.0f) * (this.f11594c - 1))) / this.f11594c;
-        for (int i3 = 0; i3 < this.f11594c; i3++) {
-            FrameLayout.LayoutParams layoutParams = (FrameLayout.LayoutParams) viewArr[i3].getLayoutParams();
-            layoutParams.topMargin = AbstractC1097nl.m16645M(4.0f);
-            layoutParams.leftMargin = (AbstractC1097nl.m16645M(4.0f) + m16645M) * i3;
-            layoutParams.width = m16645M;
-            layoutParams.height = m16645M;
-            layoutParams.gravity = 51;
-            viewArr[i3].setLayoutParams(layoutParams);
-        }
-        super.onMeasure(i, bi8.m2805A(4.0f, m16645M, TLObject.FLAG_30));
+    /* renamed from: b */
+    private final void m4636b() {
     }
 
-    public void setAlbumsCount(int i) {
-        int i2 = 0;
-        while (true) {
-            b78[] b78VarArr = this.f11592a;
-            if (i2 >= b78VarArr.length) {
-                this.f11594c = i;
-                return;
-            } else {
-                b78VarArr[i2].setVisibility(i2 < i ? 0 : 4);
-                i2++;
-            }
-        }
+    /* renamed from: d */
+    private final void m4637d() {
     }
 
-    public void setDelegate(c78 c78Var) {
-        this.f11595d = c78Var;
+    /* renamed from: f */
+    private final void m4638f() {
     }
 }

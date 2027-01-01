@@ -1,113 +1,45 @@
 package p000;
 
-import android.content.Intent;
-import android.os.Bundle;
-import java.io.FileDescriptor;
-import java.io.PrintWriter;
-import java.util.Iterator;
-import java.util.Map;
-import java.util.WeakHashMap;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class xnd extends qk4 implements lz5 {
+public final class xnd extends TLMethod {
 
-    /* renamed from: m0 */
-    public static final WeakHashMap f84430m0 = new WeakHashMap();
+    /* renamed from: id */
+    public ArrayList<Integer> f86938id;
+    public boolean increment;
+    public gub peer;
 
-    /* renamed from: l0 */
-    public final lc8 f84431l0 = new lc8();
-
-    @Override // p000.qk4
-    /* renamed from: A */
-    public final void mo22745A() {
-        this.f60091V = true;
-        lc8 lc8Var = this.f84431l0;
-        lc8Var.f39052a = (byte) 5;
-        Iterator it = ((Map) lc8Var.f39053b).values().iterator();
-        while (it.hasNext()) {
-            ((hz5) it.next()).onDestroy();
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        g1d g1dVar;
+        if (-1228606141 != i) {
+            g1dVar = null;
+        } else {
+            g1dVar = new g1d();
+            g1dVar.views = new ArrayList<>();
+            g1dVar.chats = new ArrayList<>();
+            g1dVar.users = new ArrayList<>();
         }
+        return (g1d) TLObject.TLdeserialize("messages.messageViews", g1dVar, inputSerializedData, i, z);
     }
 
-    @Override // p000.qk4
-    /* renamed from: F */
-    public final void mo22747F() {
-        this.f60091V = true;
-        lc8 lc8Var = this.f84431l0;
-        lc8Var.f39052a = (byte) 3;
-        Iterator it = ((Map) lc8Var.f39053b).values().iterator();
-        while (it.hasNext()) {
-            ((hz5) it.next()).onResume();
-        }
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.getMessagesViews";
     }
 
-    @Override // p000.qk4
-    /* renamed from: G */
-    public final void mo7357G(Bundle bundle) {
-        this.f84431l0.m14767c(bundle);
-    }
-
-    @Override // p000.qk4
-    /* renamed from: H */
-    public final void mo7358H() {
-        this.f60091V = true;
-        lc8 lc8Var = this.f84431l0;
-        lc8Var.f39052a = (byte) 2;
-        Iterator it = ((Map) lc8Var.f39053b).values().iterator();
-        while (it.hasNext()) {
-            ((hz5) it.next()).onStart();
-        }
-    }
-
-    @Override // p000.qk4
-    /* renamed from: I */
-    public final void mo7359I() {
-        this.f60091V = true;
-        lc8 lc8Var = this.f84431l0;
-        lc8Var.f39052a = (byte) 4;
-        Iterator it = ((Map) lc8Var.f39053b).values().iterator();
-        while (it.hasNext()) {
-            ((hz5) it.next()).onStop();
-        }
-    }
-
-    @Override // p000.lz5
-    /* renamed from: a */
-    public final void mo2345a(String str, hz5 hz5Var) {
-        this.f84431l0.m14765a(str, hz5Var);
-    }
-
-    @Override // p000.lz5
-    /* renamed from: b */
-    public final hz5 mo2346b(Class cls, String str) {
-        return (hz5) cls.cast(((Map) this.f84431l0.f39053b).get(str));
-    }
-
-    @Override // p000.qk4
-    /* renamed from: i */
-    public final void mo22754i(String str, FileDescriptor fileDescriptor, PrintWriter printWriter, String[] strArr) {
-        super.mo22754i(str, fileDescriptor, printWriter, strArr);
-        Iterator it = ((Map) this.f84431l0.f39053b).values().iterator();
-        while (it.hasNext()) {
-            ((hz5) it.next()).dump(str, fileDescriptor, printWriter, strArr);
-        }
-    }
-
-    @Override // p000.qk4
-    /* renamed from: x */
-    public final void mo11726x(int i, int i2, Intent intent) {
-        super.mo11726x(i, i2, intent);
-        Iterator it = ((Map) this.f84431l0.f39053b).values().iterator();
-        while (it.hasNext()) {
-            ((hz5) it.next()).onActivityResult(i, i2, intent);
-        }
-    }
-
-    @Override // p000.qk4
-    /* renamed from: z */
-    public final void mo7366z(Bundle bundle) {
-        super.mo7366z(bundle);
-        this.f84431l0.m14766b(bundle);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1468322785);
+        this.peer.serializeToStream(outputSerializedData);
+        Vector.serializeInt(outputSerializedData, this.f86938id);
+        outputSerializedData.writeBool(this.increment);
     }
 }

@@ -1,177 +1,431 @@
-.class public final synthetic Lpz1;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lx39;
-.implements Luz1;
+.class public final Lpz1;
+.super Llb4;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Ld02;
+.field public final synthetic U:B
+
+.field public final synthetic V:Lby1;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ld02;)V
+.method public synthetic constructor <init>(Lby1;ILo59;B)V
     .locals 0
 
+    .line 11
+    iput-byte p4, p0, Lpz1;->U:B
+
+    iput-object p1, p0, Lpz1;->V:Lby1;
+
+    const/4 p1, 0x0
+
+    invoke-direct {p0, p2, p1, p3}, Llb4;-><init>(IILo59;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ls12;Ljv;)V
+    .locals 1
+
     .line 1
-    iput-object p1, p0, Lpz1;->a:Ld02;
+    const/4 v0, 0x2
 
     .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte v0, p0, Lpz1;->U:B
 
+    .line 3
     .line 4
+    iput-object p1, p0, Lpz1;->V:Lby1;
+
     .line 5
     .line 6
+    const/4 p1, 0x0
+
+    .line 7
+    invoke-direct {p0, p1, p1, p2}, Llb4;-><init>(IILo59;)V
+
+    .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/util/ArrayList;Ljava/lang/String;ZIJZ)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public final b(Lorg/telegram/tgnet/TLRPC$TL_userContact_old2;ZIJ)V
-    .locals 8
-
-    .line 1
-    iget-object p0, p0, Lpz1;->a:Ld02;
-
-    .line 2
-    .line 3
-    iget-object v0, p0, Ley1;->d:Lqy1;
-
-    .line 4
-    .line 5
-    const/4 v1, 0x1
-
-    .line 6
-    invoke-virtual {v0, v1}, Lqy1;->W(Z)V
-
-    .line 7
-    .line 8
-    .line 9
-    iget-object v2, p0, Ld02;->V:Luz1;
-
-    .line 10
-    .line 11
-    move-object v3, p1
-
-    .line 12
-    move v4, p2
-
-    .line 13
-    move v5, p3
-
-    .line 14
-    move-wide v6, p4
-
-    .line 15
-    invoke-interface/range {v2 .. v7}, Luz1;->b(Lorg/telegram/tgnet/TLRPC$TL_userContact_old2;ZIJ)V
-
-    .line 16
-    .line 17
-    .line 18
-    return-void
-.end method
-
-.method public final h(ILandroid/view/View;)Z
+.method public final t(Landroid/view/View;Landroid/graphics/Rect;)[I
     .locals 2
 
     .line 1
-    iget-object p0, p0, Lpz1;->a:Ld02;
+    iget-byte v0, p0, Lpz1;->U:B
 
     .line 2
     .line 3
-    iget-object v0, p0, Ld02;->L:Lsu;
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView;->getAdapter()Lm49;
-
     .line 6
+    invoke-super {p0, p1, p2}, Lz59;->t(Landroid/view/View;Landroid/graphics/Rect;)[I
+
     .line 7
     .line 8
-    move-result-object v0
-
     .line 9
-    iget-object v1, p0, Ld02;->R:Lzz1;
+    move-result-object p0
 
     .line 10
+    return-object p0
+
     .line 11
-    if-ne v0, v1, :cond_0
+    :pswitch_0
+    iget v0, p0, Lz59;->n:I
 
     .line 12
     .line 13
-    invoke-virtual {v1, p1}, Lzz1;->E(I)Ljava/lang/Object;
+    invoke-virtual {p0}, Lz59;->B()I
 
     .line 14
     .line 15
     .line 16
-    move-result-object p1
+    move-result p0
 
     .line 17
-    goto :goto_0
+    sub-int/2addr v0, p0
 
     .line 18
-    :cond_0
-    iget-object v0, p0, Ld02;->Q:Lxz1;
+    invoke-virtual {p1}, Landroid/view/View;->getTop()I
 
     .line 19
     .line 20
-    invoke-virtual {v0, p1}, Lc49;->S(I)I
-
     .line 21
-    .line 22
-    .line 23
-    move-result v1
+    move-result p0
 
+    .line 22
+    iget v1, p2, Landroid/graphics/Rect;->top:I
+
+    .line 23
     .line 24
-    invoke-virtual {v0, p1}, Lc49;->Q(I)I
+    add-int/2addr p0, v1
 
     .line 25
+    invoke-virtual {p1}, Landroid/view/View;->getScrollY()I
+
     .line 26
     .line 27
+    .line 28
     move-result p1
 
-    .line 28
-    invoke-virtual {v0, v1, p1}, Lxz1;->O(II)Ljava/lang/Object;
-
     .line 29
+    sub-int/2addr p0, p1
+
     .line 30
+    invoke-virtual {p2}, Landroid/graphics/Rect;->height()I
+
     .line 31
-    move-result-object p1
-
     .line 32
-    :goto_0
-    if-eqz p1, :cond_1
-
     .line 33
+    move-result p1
+
     .line 34
-    check-cast p2, Lc02;
+    add-int/2addr p1, p0
 
     .line 35
+    const/4 p2, 0x0
+
     .line 36
-    invoke-virtual {p0, p2, p1}, Ld02;->d0(Lc02;Ljava/lang/Object;)V
+    invoke-static {p2, p0}, Ljava/lang/Math;->min(II)I
 
     .line 37
     .line 38
     .line 39
-    const/4 p0, 0x1
+    move-result v1
 
     .line 40
-    return p0
+    sub-int/2addr p1, v0
 
     .line 41
-    :cond_1
-    const/4 p0, 0x0
+    invoke-static {p2, p1}, Ljava/lang/Math;->max(II)I
 
     .line 42
-    return p0
+    .line 43
+    .line 44
+    move-result p1
+
+    .line 45
+    if-nez v1, :cond_0
+
+    .line 46
+    .line 47
+    invoke-static {p0, p1}, Ljava/lang/Math;->min(II)I
+
+    .line 48
+    .line 49
+    .line 50
+    move-result v1
+
+    .line 51
+    :cond_0
+    filled-new-array {p2, v1}, [I
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object p0
+
+    .line 55
+    return-object p0
+
+    .line 56
+    nop
+
+    .line 57
+    :pswitch_data_0
+    .packed-switch 0x3
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final u0(Landroidx/recyclerview/widget/RecyclerView;Ll69;I)V
+    .locals 0
+
+    .line 1
+    iget-byte p2, p0, Lpz1;->U:B
+
+    .line 2
+    .line 3
+    packed-switch p2, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance p2, Lh42;
+
+    .line 7
+    .line 8
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p1
+
+    .line 12
+    invoke-direct {p2, p0, p1}, Lh42;-><init>(Lpz1;Landroid/content/Context;)V
+
+    .line 13
+    .line 14
+    .line 15
+    iput p3, p2, Lk69;->a:I
+
+    .line 16
+    .line 17
+    invoke-virtual {p0, p2}, Lz59;->v0(Lk69;)V
+
+    .line 18
+    .line 19
+    .line 20
+    return-void
+
+    .line 21
+    :pswitch_0
+    new-instance p2, Lw32;
+
+    .line 22
+    .line 23
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object p1
+
+    .line 27
+    invoke-direct {p2, p0, p1}, Lw32;-><init>(Lpz1;Landroid/content/Context;)V
+
+    .line 28
+    .line 29
+    .line 30
+    iput p3, p2, Lk69;->a:I
+
+    .line 31
+    .line 32
+    invoke-virtual {p0, p2}, Lz59;->v0(Lk69;)V
+
+    .line 33
+    .line 34
+    .line 35
+    return-void
+
+    .line 36
+    :pswitch_1
+    new-instance p2, Ln12;
+
+    .line 37
+    .line 38
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object p1
+
+    .line 42
+    invoke-direct {p2, p0, p1}, Ln12;-><init>(Lpz1;Landroid/content/Context;)V
+
+    .line 43
+    .line 44
+    .line 45
+    iput p3, p2, Lk69;->a:I
+
+    .line 46
+    .line 47
+    invoke-virtual {p0, p2}, Lz59;->v0(Lk69;)V
+
+    .line 48
+    .line 49
+    .line 50
+    return-void
+
+    .line 51
+    :pswitch_2
+    new-instance p2, Li02;
+
+    .line 52
+    .line 53
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 54
+    .line 55
+    .line 56
+    move-result-object p1
+
+    .line 57
+    invoke-direct {p2, p0, p1}, Li02;-><init>(Lpz1;Landroid/content/Context;)V
+
+    .line 58
+    .line 59
+    .line 60
+    iput p3, p2, Lk69;->a:I
+
+    .line 61
+    .line 62
+    invoke-virtual {p0, p2}, Lz59;->v0(Lk69;)V
+
+    .line 63
+    .line 64
+    .line 65
+    return-void
+
+    .line 66
+    :pswitch_3
+    new-instance p2, Loz1;
+
+    .line 67
+    .line 68
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 69
+    .line 70
+    .line 71
+    move-result-object p1
+
+    .line 72
+    invoke-direct {p2, p0, p1}, Loz1;-><init>(Lpz1;Landroid/content/Context;)V
+
+    .line 73
+    .line 74
+    .line 75
+    iput p3, p2, Lk69;->a:I
+
+    .line 76
+    .line 77
+    invoke-virtual {p0, p2}, Lz59;->v0(Lk69;)V
+
+    .line 78
+    .line 79
+    .line 80
+    return-void
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final y0(Ll69;[I)V
+    .locals 1
+
+    .line 1
+    iget-byte v0, p0, Lpz1;->U:B
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-super {p0, p1, p2}, Ll36;->y0(Ll69;[I)V
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+
+    .line 10
+    :pswitch_0
+    invoke-super {p0, p1, p2}, Ll36;->y0(Ll69;[I)V
+
+    .line 11
+    .line 12
+    .line 13
+    const/4 p1, 0x1
+
+    .line 14
+    aget v0, p2, p1
+
+    .line 15
+    .line 16
+    iget-object p0, p0, Lpz1;->V:Lby1;
+
+    .line 17
+    .line 18
+    check-cast p0, Ls12;
+
+    .line 19
+    .line 20
+    iget-object p0, p0, Ls12;->j0:Ljv;
+
+    .line 21
+    .line 22
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    .line 23
+    .line 24
+    .line 25
+    move-result p0
+
+    .line 26
+    invoke-static {v0, p0}, Ljava/lang/Math;->max(II)I
+
+    .line 27
+    .line 28
+    .line 29
+    move-result p0
+
+    .line 30
+    aput p0, p2, p1
+
+    .line 31
+    .line 32
+    return-void
+
+    .line 33
+    :pswitch_data_0
+    .packed-switch 0x2
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -1,6 +1,6 @@
 .class public final synthetic Lxv2;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/util/function/BiConsumer;
@@ -9,11 +9,11 @@
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lmv0;
+.field public final synthetic b:Lbw0;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lmv0;B)V
+.method public synthetic constructor <init>(Lbw0;B)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lxv2;->b:Lmv0;
+    iput-object p1, p0, Lxv2;->b:Lbw0;
 
     .line 4
     .line 5
@@ -43,7 +43,7 @@
 
     .line 2
     .line 3
-    iget-object p0, p0, Lxv2;->b:Lmv0;
+    iget-object p0, p0, Lxv2;->b:Lbw0;
 
     .line 4
     .line 5
@@ -52,7 +52,7 @@
     .line 6
     .line 7
     .line 8
-    check-cast p0, Li0a;
+    check-cast p0, Lh1a;
 
     .line 9
     .line 10
@@ -64,7 +64,7 @@
 
     .line 13
     .line 14
-    iget-object p0, p0, Li0a;->b2:Ljava/util/ArrayList;
+    iget-object p0, p0, Lh1a;->e2:Ljava/util/ArrayList;
 
     .line 15
     .line 16
@@ -89,7 +89,7 @@
 
     .line 25
     .line 26
-    iget-object p0, p0, Lbw2;->S1:Ljava/util/ArrayList;
+    iget-object p0, p0, Lbw2;->V1:Ljava/util/ArrayList;
 
     .line 27
     .line 28

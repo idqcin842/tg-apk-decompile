@@ -1,48 +1,42 @@
 package p000;
 
-import java.util.concurrent.locks.LockSupport;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class dpd {
-    /* renamed from: a */
-    public static Object m5859a(tn4 tn4Var) {
-        Thread currentThread = Thread.currentThread();
-        ah2 ah2Var = ah2.f1861b;
-        e04 m15036a = lnb.m15036a();
-        wu2 m21164a = osd.m21164a(dy3.f13886a, m15036a, true);
-        g83 g83Var = pk3.f57358a;
-        if (m21164a != g83Var && m21164a.get(ah2Var) == null) {
-            m21164a = m21164a.plus(g83Var);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class dpd extends TLMethod {
+    public String emoticon;
+    public long hash;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        x2d x2dVar;
+        if (i == -244016606) {
+            x2dVar = new x2d();
+        } else if (i != 816245886) {
+            x2dVar = null;
+        } else {
+            w2d w2dVar = new w2d();
+            w2dVar.stickers = new ArrayList<>();
+            x2dVar = w2dVar;
         }
-        vh0 vh0Var = new vh0(m21164a, currentThread, m15036a);
-        vh0Var.m118R(hv2.f28181a, vh0Var, tn4Var);
-        e04 e04Var = vh0Var.f76010f;
-        if (e04Var != null) {
-            int i = e04.f14113f;
-            e04Var.m6059g(false);
-        }
-        while (!Thread.interrupted()) {
-            try {
-                long mo6060h = e04Var != null ? e04Var.mo6060h() : Long.MAX_VALUE;
-                if (!(vh0Var.m6918v() instanceof tl5)) {
-                    Object m17423a = obd.m17423a(vh0Var.m6918v());
-                    gn2 gn2Var = m17423a instanceof gn2 ? (gn2) m17423a : null;
-                    if (gn2Var == null) {
-                        return m17423a;
-                    }
-                    throw gn2Var.f24514a;
-                }
-                LockSupport.parkNanos(vh0Var, mo6060h);
-            } finally {
-                if (e04Var != null) {
-                    int i2 = e04.f14113f;
-                    e04Var.m6058f(false);
-                }
-            }
-        }
-        InterruptedException interruptedException = new InterruptedException();
-        vh0Var.m6907i(interruptedException);
-        throw interruptedException;
+        return (v2d) TLObject.TLdeserialize("messages.Stickers", x2dVar, inputSerializedData, i, z);
+    }
+
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.getStickers";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-710552671);
+        outputSerializedData.writeString(this.emoticon);
+        outputSerializedData.writeInt64(this.hash);
     }
 }

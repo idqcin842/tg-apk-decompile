@@ -1,52 +1,26 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.content.res.Resources;
+import android.content.res.TypedArray;
+import android.graphics.drawable.Drawable;
+import android.util.AttributeSet;
+import org.xmlpull.v1.XmlPullParser;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class fn2 implements ju2 {
+public abstract class fn2 {
+    /* renamed from: a */
+    public static Drawable m7281a(Resources resources, XmlPullParser xmlPullParser, AttributeSet attributeSet, Resources.Theme theme) {
+        return Drawable.createFromXmlInner(resources, xmlPullParser, attributeSet, theme);
+    }
 
     /* renamed from: b */
-    public static final fn2 f19184b = new fn2(0);
+    public static int m7282b(TypedArray typedArray) {
+        return typedArray.getChangingConfigurations();
+    }
 
     /* renamed from: c */
-    public static final fn2 f19185c = new fn2(1);
-
-    /* renamed from: a */
-    public final /* synthetic */ byte f19186a;
-
-    public /* synthetic */ fn2(byte b) {
-        this.f19186a = b;
-    }
-
-    @Override // p000.ju2
-    public final wu2 getContext() {
-        switch (this.f19186a) {
-            case 0:
-                throw new IllegalStateException("This continuation is already complete");
-            default:
-                return dy3.f13886a;
-        }
-    }
-
-    @Override // p000.ju2
-    public final void resumeWith(Object obj) {
-        switch (this.f19186a) {
-            case 0:
-                throw new IllegalStateException("This continuation is already complete");
-            default:
-                return;
-        }
-    }
-
-    public final String toString() {
-        switch (this.f19186a) {
-            case 0:
-                return "This continuation is already complete";
-            default:
-                return super.toString();
-        }
-    }
-
-    /* renamed from: a */
-    private final void m7713a(Object obj) {
+    public static void m7283c(Drawable drawable, Resources resources, XmlPullParser xmlPullParser, AttributeSet attributeSet, Resources.Theme theme) {
+        drawable.inflate(resources, xmlPullParser, attributeSet, theme);
     }
 }

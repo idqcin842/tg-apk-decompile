@@ -1,102 +1,73 @@
-.class public final synthetic Lhib;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Liv5;
-.implements Lhv5;
+.class public final Lhib;
+.super Lvgb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Ldp3;
-
-.field public final synthetic b:Landroid/view/Menu;
-
-
-# direct methods
-.method public synthetic constructor <init>(Ldp3;Landroid/view/Menu;)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Lhib;->a:Ldp3;
-
-    .line 2
-    .line 3
-    iput-object p2, p0, Lhib;->b:Landroid/view/Menu;
-
-    .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
+.field public participant:Lupb;
 
 
 # virtual methods
-.method public final a(Ljava/lang/String;)V
-    .locals 1
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    iget-object v0, p0, Lhib;->a:Ldp3;
+    const-string p0, "channelAdminLogEventActionParticipantUnmute"
 
     .line 2
     .line 3
-    iput-object p1, v0, Ldp3;->b:Ljava/lang/Object;
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 1
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 2
+    .line 3
     .line 4
+    move-result v0
+
     .line 5
-    iget-object p0, p0, Lhib;->b:Landroid/view/Menu;
+    invoke-static {p1, v0, p2}, Lupb;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lupb;
 
     .line 6
     .line 7
-    invoke-virtual {v0, p0}, Ldp3;->b(Landroid/view/Menu;)V
-
     .line 8
+    move-result-object p1
+
     .line 9
+    iput-object p1, p0, Lhib;->participant:Lupb;
+
     .line 10
+    .line 11
     return-void
 .end method
 
-.method public final j(Ljava/lang/Exception;)V
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
     .locals 1
 
     .line 1
-    const-string v0, "mlkit: failed to detect language in selection"
+    const v0, -0x19bbd640
 
     .line 2
     .line 3
-    invoke-static {v0}, Lf84;->d(Ljava/lang/String;)V
-
     .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
     .line 5
     .line 6
-    invoke-static {p1}, Lf84;->g(Ljava/lang/Throwable;)V
-
     .line 7
+    iget-object p0, p0, Lhib;->participant:Lupb;
+
     .line 8
     .line 9
-    const/4 p1, 0x0
+    invoke-virtual {p0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
     .line 10
-    iget-object v0, p0, Lhib;->a:Ldp3;
-
     .line 11
     .line 12
-    iput-object p1, v0, Ldp3;->b:Ljava/lang/Object;
-
-    .line 13
-    .line 14
-    iget-object p0, p0, Lhib;->b:Landroid/view/Menu;
-
-    .line 15
-    .line 16
-    invoke-virtual {v0, p0}, Ldp3;->b(Landroid/view/Menu;)V
-
-    .line 17
-    .line 18
-    .line 19
     return-void
 .end method

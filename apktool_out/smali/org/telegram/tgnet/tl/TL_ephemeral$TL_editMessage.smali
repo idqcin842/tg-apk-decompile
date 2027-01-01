@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/tl/TL_ephemeral$TL_editMessage;
-.super Lorg/telegram/tgnet/TLRPC$TL_messages_editMessage;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lwld;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -15,7 +15,7 @@
 
 
 # static fields
-.field public static final constructor:I = -0x30638da5
+.field public static final constructor:I = 0x22bae135
 
 
 # instance fields
@@ -23,7 +23,7 @@
 
 .field public invert_media:Z
 
-.field public receiver_id:Lorg/telegram/tgnet/TLRPC$InputUser;
+.field public receiver_id:Lsxb;
 
 .field public welcome:Z
 
@@ -33,7 +33,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_messages_editMessage;-><init>()V
+    invoke-direct {p0}, Lwld;-><init>()V
 
     .line 2
     .line 3
@@ -43,11 +43,22 @@
 
 
 # virtual methods
-.method public serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
-    .locals 9
+.method public getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    const v0, -0x30638da5
+    const-string p0, "ephemeral.editMessage"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 10
+
+    .line 1
+    const v0, 0x22bae135
 
     .line 2
     .line 3
@@ -61,7 +72,7 @@
 
     .line 8
     .line 9
-    iget-object v1, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_editMessage;->message:Ljava/lang/String;
+    iget-object v1, p0, Lwld;->message:Ljava/lang/String;
 
     .line 10
     .line 11
@@ -98,7 +109,7 @@
 
     .line 23
     .line 24
-    iget-object v1, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_editMessage;->entities:Ljava/util/ArrayList;
+    iget-object v1, p0, Lwld;->entities:Ljava/util/ArrayList;
 
     .line 25
     .line 26
@@ -132,7 +143,7 @@
 
     .line 37
     .line 38
-    iget-object v1, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_editMessage;->reply_markup:Lorg/telegram/tgnet/TLRPC$ReplyMarkup;
+    iget-object v1, p0, Lwld;->reply_markup:Lorg/telegram/tgnet/TLRPC$ReplyMarkup;
 
     .line 39
     .line 40
@@ -166,7 +177,7 @@
 
     .line 51
     .line 52
-    iget-object v1, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_editMessage;->media:Lorg/telegram/tgnet/TLRPC$InputMedia;
+    iget-object v1, p0, Lwld;->media:Lorg/telegram/tgnet/TLRPC$InputMedia;
 
     .line 53
     .line 54
@@ -201,7 +212,7 @@
 
     .line 66
     .line 67
-    iget-object v1, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_editMessage;->rich_message:Lorg/telegram/tgnet/tl/TL_iv$TL_inputRichMessage;
+    iget-object v1, p0, Lwld;->rich_message:Luvb;
 
     .line 68
     .line 69
@@ -276,7 +287,7 @@
 
     .line 101
     .line 102
-    iget-object v1, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_editMessage;->peer:Lorg/telegram/tgnet/TLRPC$InputPeer;
+    iget-object v1, p0, Lwld;->peer:Lgub;
 
     .line 103
     .line 104
@@ -284,204 +295,285 @@
 
     .line 105
     .line 106
-    move v2, v3
+    move v1, v3
 
     .line 107
-    :cond_5
-    const/16 v1, 0x80
+    goto :goto_5
 
     .line 108
+    :cond_5
+    move v1, v2
+
     .line 109
-    invoke-static {v0, v1, v2}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+    :goto_5
+    const/16 v8, 0x80
 
     .line 110
     .line 111
+    invoke-static {v0, v8, v1}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+
     .line 112
+    .line 113
+    .line 114
     move-result v0
 
-    .line 113
-    iput v0, p0, Lorg/telegram/tgnet/tl/TL_ephemeral$TL_editMessage;->flags:I
-
-    .line 114
     .line 115
-    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+    iput v0, p0, Lorg/telegram/tgnet/tl/TL_ephemeral$TL_editMessage;->flags:I
 
     .line 116
     .line 117
+    const/16 v1, 0x100
+
     .line 118
-    iget v0, p0, Lorg/telegram/tgnet/tl/TL_ephemeral$TL_editMessage;->flags:I
-
     .line 119
-    .line 120
-    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+    iget-boolean v9, p0, Lwld;->transcribed:Z
 
+    .line 120
     .line 121
+    invoke-static {v0, v1, v9}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+
     .line 122
     .line 123
+    .line 124
     move-result v0
 
-    .line 124
-    if-eqz v0, :cond_6
-
     .line 125
+    iput v0, p0, Lorg/telegram/tgnet/tl/TL_ephemeral$TL_editMessage;->flags:I
+
     .line 126
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_editMessage;->peer:Lorg/telegram/tgnet/TLRPC$InputPeer;
-
     .line 127
-    .line 128
-    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    iget-object v1, p0, Lwld;->transcription_timestamps:Ljava/util/ArrayList;
 
+    .line 128
     .line 129
+    if-eqz v1, :cond_6
+
     .line 130
     .line 131
-    :cond_6
-    iget-object v0, p0, Lorg/telegram/tgnet/tl/TL_ephemeral$TL_editMessage;->receiver_id:Lorg/telegram/tgnet/TLRPC$InputUser;
+    move v2, v3
 
     .line 132
-    .line 133
-    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    :cond_6
+    const/16 v1, 0x200
 
+    .line 133
     .line 134
+    invoke-static {v0, v1, v2}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+
     .line 135
     .line 136
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_editMessage;->id:I
-
     .line 137
+    move-result v0
+
     .line 138
-    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+    iput v0, p0, Lorg/telegram/tgnet/tl/TL_ephemeral$TL_editMessage;->flags:I
 
     .line 139
     .line 140
-    .line 141
-    iget v0, p0, Lorg/telegram/tgnet/tl/TL_ephemeral$TL_editMessage;->flags:I
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
+    .line 141
     .line 142
     .line 143
-    invoke-static {v0, v3}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+    iget v0, p0, Lorg/telegram/tgnet/tl/TL_ephemeral$TL_editMessage;->flags:I
 
     .line 144
     .line 145
+    invoke-static {v0, v8}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
     .line 146
+    .line 147
+    .line 148
     move-result v0
 
-    .line 147
-    if-eqz v0, :cond_7
-
-    .line 148
     .line 149
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_editMessage;->message:Ljava/lang/String;
+    if-eqz v0, :cond_7
 
     .line 150
     .line 151
-    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
+    iget-object v0, p0, Lwld;->peer:Lgub;
 
     .line 152
     .line 153
-    .line 154
-    :cond_7
-    iget v0, p0, Lorg/telegram/tgnet/tl/TL_ephemeral$TL_editMessage;->flags:I
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
+    .line 154
     .line 155
     .line 156
-    invoke-static {v0, v6}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+    :cond_7
+    iget-object v0, p0, Lorg/telegram/tgnet/tl/TL_ephemeral$TL_editMessage;->receiver_id:Lsxb;
 
     .line 157
     .line 158
-    .line 159
-    move-result v0
-
-    .line 160
-    if-eqz v0, :cond_8
-
-    .line 161
-    .line 162
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_editMessage;->media:Lorg/telegram/tgnet/TLRPC$InputMedia;
-
-    .line 163
-    .line 164
     invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
+    .line 159
+    .line 160
+    .line 161
+    iget v0, p0, Lwld;->id:I
+
+    .line 162
+    .line 163
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 164
     .line 165
     .line 166
+    iget v0, p0, Lorg/telegram/tgnet/tl/TL_ephemeral$TL_editMessage;->flags:I
+
     .line 167
+    .line 168
+    invoke-static {v0, v3}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 169
+    .line 170
+    .line 171
+    move-result v0
+
+    .line 172
+    if-eqz v0, :cond_8
+
+    .line 173
+    .line 174
+    iget-object v0, p0, Lwld;->message:Ljava/lang/String;
+
+    .line 175
+    .line 176
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
+
+    .line 177
+    .line 178
+    .line 179
     :cond_8
     iget v0, p0, Lorg/telegram/tgnet/tl/TL_ephemeral$TL_editMessage;->flags:I
 
-    .line 168
-    .line 169
-    invoke-static {v0, v4}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+    .line 180
+    .line 181
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
-    .line 170
-    .line 171
-    .line 172
+    .line 182
+    .line 183
+    .line 184
     move-result v0
 
-    .line 173
+    .line 185
     if-eqz v0, :cond_9
 
-    .line 174
-    .line 175
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_editMessage;->entities:Ljava/util/ArrayList;
+    .line 186
+    .line 187
+    iget-object v0, p0, Lwld;->transcription_timestamps:Ljava/util/ArrayList;
 
-    .line 176
-    .line 177
+    .line 188
+    .line 189
     invoke-static {p1, v0}, Lorg/telegram/tgnet/Vector;->serialize(Lorg/telegram/tgnet/OutputSerializedData;Ljava/util/ArrayList;)V
 
-    .line 178
-    .line 179
-    .line 180
+    .line 190
+    .line 191
+    .line 192
     :cond_9
     iget v0, p0, Lorg/telegram/tgnet/tl/TL_ephemeral$TL_editMessage;->flags:I
 
-    .line 181
-    .line 182
-    invoke-static {v0, v5}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+    .line 193
+    .line 194
+    invoke-static {v0, v6}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
-    .line 183
-    .line 184
-    .line 185
+    .line 195
+    .line 196
+    .line 197
     move-result v0
 
-    .line 186
+    .line 198
     if-eqz v0, :cond_a
 
-    .line 187
-    .line 188
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_editMessage;->reply_markup:Lorg/telegram/tgnet/TLRPC$ReplyMarkup;
+    .line 199
+    .line 200
+    iget-object v0, p0, Lwld;->media:Lorg/telegram/tgnet/TLRPC$InputMedia;
 
-    .line 189
-    .line 190
+    .line 201
+    .line 202
     invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
-    .line 191
-    .line 192
-    .line 193
+    .line 203
+    .line 204
+    .line 205
     :cond_a
     iget v0, p0, Lorg/telegram/tgnet/tl/TL_ephemeral$TL_editMessage;->flags:I
 
-    .line 194
-    .line 195
-    invoke-static {v0, v7}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+    .line 206
+    .line 207
+    invoke-static {v0, v4}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
-    .line 196
-    .line 197
-    .line 198
+    .line 208
+    .line 209
+    .line 210
     move-result v0
 
-    .line 199
+    .line 211
     if-eqz v0, :cond_b
 
-    .line 200
-    .line 201
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_messages_editMessage;->rich_message:Lorg/telegram/tgnet/tl/TL_iv$TL_inputRichMessage;
+    .line 212
+    .line 213
+    iget-object v0, p0, Lwld;->entities:Ljava/util/ArrayList;
 
-    .line 202
-    .line 203
-    invoke-virtual {p0, p1}, Lorg/telegram/tgnet/tl/TL_iv$TL_inputRichMessage;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .line 214
+    .line 215
+    invoke-static {p1, v0}, Lorg/telegram/tgnet/Vector;->serialize(Lorg/telegram/tgnet/OutputSerializedData;Ljava/util/ArrayList;)V
 
-    .line 204
-    .line 205
-    .line 206
+    .line 216
+    .line 217
+    .line 218
     :cond_b
+    iget v0, p0, Lorg/telegram/tgnet/tl/TL_ephemeral$TL_editMessage;->flags:I
+
+    .line 219
+    .line 220
+    invoke-static {v0, v5}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 221
+    .line 222
+    .line 223
+    move-result v0
+
+    .line 224
+    if-eqz v0, :cond_c
+
+    .line 225
+    .line 226
+    iget-object v0, p0, Lwld;->reply_markup:Lorg/telegram/tgnet/TLRPC$ReplyMarkup;
+
+    .line 227
+    .line 228
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 229
+    .line 230
+    .line 231
+    :cond_c
+    iget v0, p0, Lorg/telegram/tgnet/tl/TL_ephemeral$TL_editMessage;->flags:I
+
+    .line 232
+    .line 233
+    invoke-static {v0, v7}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 234
+    .line 235
+    .line 236
+    move-result v0
+
+    .line 237
+    if-eqz v0, :cond_d
+
+    .line 238
+    .line 239
+    iget-object p0, p0, Lwld;->rich_message:Luvb;
+
+    .line 240
+    .line 241
+    invoke-virtual {p0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 242
+    .line 243
+    .line 244
+    :cond_d
     return-void
 .end method

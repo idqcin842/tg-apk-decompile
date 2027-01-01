@@ -1,19 +1,19 @@
 .class public final Ljc2;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Lorg/telegram/tgnet/ResultCallback;
 
 
 # instance fields
-.field public final synthetic a:Ljlb;
+.field public final synthetic a:Lf9e;
 
-.field public final synthetic b:Ldi1;
+.field public final synthetic b:Lji1;
 
 
 # direct methods
-.method public constructor <init>(Ljlb;Ldi1;)V
+.method public constructor <init>(Lf9e;Lji1;)V
     .locals 0
 
     .line 1
@@ -22,11 +22,11 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Ljc2;->a:Ljlb;
+    iput-object p1, p0, Ljc2;->a:Lf9e;
 
     .line 5
     .line 6
-    iput-object p2, p0, Ljc2;->b:Ldi1;
+    iput-object p2, p0, Ljc2;->b:Lji1;
 
     .line 7
     .line 8
@@ -60,7 +60,7 @@
     move-result v0
 
     .line 11
-    iget-object v1, p0, Ljc2;->b:Ldi1;
+    iget-object v1, p0, Ljc2;->b:Lji1;
 
     .line 12
     .line 13
@@ -76,19 +76,19 @@
     move-result-object v0
 
     .line 19
-    check-cast v0, Lnu3;
+    check-cast v0, Lew3;
 
     .line 20
     .line 21
-    iget-object v2, p0, Ljc2;->a:Ljlb;
+    iget-object v2, p0, Ljc2;->a:Lf9e;
 
     .line 22
     .line 23
-    iget-object v3, v0, Lnu3;->c:Ljlb;
+    iget-object v3, v0, Lew3;->c:Lf9e;
 
     .line 24
     .line 25
-    invoke-virtual {v2, v3}, Ljlb;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v2, v3}, Lf9e;->equals(Ljava/lang/Object;)Z
 
     .line 26
     .line 27
@@ -100,12 +100,12 @@
 
     .line 30
     .line 31
-    invoke-virtual {v0}, Lnu3;->k()V
+    invoke-virtual {v0}, Lew3;->l()V
 
     .line 32
     .line 33
     .line 34
-    invoke-virtual {v1, v0}, Ldi1;->onComplete(Ljava/lang/Object;)V
+    invoke-virtual {v1, v0}, Lji1;->onComplete(Ljava/lang/Object;)V
 
     .line 35
     .line 36
@@ -117,7 +117,7 @@
     const/4 p0, 0x0
 
     .line 39
-    invoke-virtual {v1, p0}, Ldi1;->onComplete(Ljava/lang/Object;)V
+    invoke-virtual {v1, p0}, Lji1;->onComplete(Ljava/lang/Object;)V
 
     .line 40
     .line 41
@@ -136,14 +136,14 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Ljc2;->b:Ldi1;
+    iget-object p0, p0, Ljc2;->b:Lji1;
 
     .line 2
     .line 3
     const/4 p1, 0x0
 
     .line 4
-    invoke-virtual {p0, p1}, Ldi1;->onComplete(Ljava/lang/Object;)V
+    invoke-virtual {p0, p1}, Lji1;->onComplete(Ljava/lang/Object;)V
 
     .line 5
     .line 6

@@ -1,141 +1,104 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.Path;
-import android.graphics.RectF;
-import android.view.MotionEvent;
+import java.util.List;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class dk0 extends zec {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class dk0 implements y44 {
 
-    /* renamed from: W */
-    private final Path f12957W;
+    /* renamed from: a */
+    public final /* synthetic */ byte f12319a;
 
-    /* renamed from: a0 */
-    public final Paint f12958a0;
+    /* renamed from: b */
+    public final lja f12320b;
 
-    /* renamed from: b0 */
-    public boolean f12959b0;
-
-    /* renamed from: c0 */
-    public boolean f12960c0;
-
-    /* renamed from: d0 */
-    public final boolean f12961d0;
-
-    /* renamed from: e0 */
-    public final /* synthetic */ i0a f12962e0;
-
-    /* renamed from: f0 */
-    public final /* synthetic */ ckb f12963f0;
-
-    /* renamed from: g0 */
-    public final /* synthetic */ yk0 f12964g0;
-
-    /* renamed from: h0 */
-    public final /* synthetic */ gk0 f12965h0;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public dk0(gk0 gk0Var, Context context, i0a i0aVar, ckb ckbVar, yk0 yk0Var) {
-        super(context, null);
-        this.f12965h0 = gk0Var;
-        this.f12962e0 = i0aVar;
-        this.f12963f0 = ckbVar;
-        this.f12964g0 = yk0Var;
-        this.f12957W = new Path();
-        this.f12958a0 = new Paint(1);
-        this.f12961d0 = AbstractC1097nl.m16672R1();
+    public dk0(byte b) {
+        this.f12319a = b;
+        switch (b) {
+            case 1:
+                this.f12320b = new lja(35152, 2, "image/png");
+                break;
+            default:
+                this.f12320b = new lja(16973, 2, "image/bmp");
+                break;
+        }
     }
 
-    @Override // android.view.ViewGroup, android.view.View
-    public final void dispatchDraw(Canvas canvas) {
-        float f;
-        gk0 gk0Var = this.f12965h0;
-        dk0 dk0Var = gk0Var.f23001h1;
-        int m9653w0 = gkb.m9653w0(gkb.f23836h5, this.f12963f0);
-        Paint paint = this.f12958a0;
-        paint.setColor(m9653w0);
-        if (!this.f12959b0) {
-            if (this.f12961d0 || gk0Var.f23003j1) {
-                canvas.clipRect(0, 0, getMeasuredWidth(), getMeasuredHeight());
-            }
-            super.dispatchDraw(canvas);
-            return;
-        }
-        int i = -AbstractC1097nl.m16645M(16.0f);
-        yk0 yk0Var = this.f12964g0;
-        int m16645M = AbstractC1097nl.m16645M(10.0f) + Math.max(i, yk0Var.f87520j2 - (yk0Var.f43466k1.getVisibility() == 0 ? AbstractC1097nl.m16645M(16.0f) + AbstractC1097nl.f46111m : 0));
-        i0a i0aVar = this.f12962e0;
-        int max = Math.max(0, i0aVar.f28607k2 - (i0aVar.f28600d2.f66986c == 1.0f ? AbstractC1097nl.f46111m : 0));
-        float abs = Math.abs(m16645M - max);
-        if (dk0Var.getCurrentPosition() == 0) {
-            float positionAnimated = dk0Var.getPositionAnimated() * abs;
-            f = m16645M < max ? m16645M + positionAnimated : m16645M - positionAnimated;
-        } else {
-            float positionAnimated2 = (1.0f - dk0Var.getPositionAnimated()) * abs;
-            f = max < m16645M ? max + positionAnimated2 : max - positionAnimated2;
-        }
-        int i2 = (int) f;
-        float m16645M2 = AbstractC1097nl.m16645M(14.0f);
-        RectF rectF = AbstractC1097nl.f46076P;
-        rectF.set(0.0f, i2, getWidth(), AbstractC1097nl.m16645M(8.0f) + getHeight());
-        canvas.drawRoundRect(rectF, m16645M2, m16645M2, paint);
-        canvas.save();
-        this.f12957W.rewind();
-        this.f12957W.addRoundRect(rectF, m16645M2, m16645M2, Path.Direction.CW);
-        canvas.clipPath(this.f12957W);
-        super.dispatchDraw(canvas);
-        canvas.restore();
+    @Override // p000.y44
+    /* renamed from: a */
+    public final y44 mo2102a() {
+        byte b = this.f12319a;
+        return this;
     }
 
-    @Override // p000.zec
+    @Override // p000.y44
+    /* renamed from: b */
+    public final int mo2103b(z44 z44Var, kz0 kz0Var) {
+        byte b = this.f12319a;
+        lja ljaVar = this.f12320b;
+        switch (b) {
+        }
+        return ljaVar.mo2103b(z44Var, kz0Var);
+    }
+
+    @Override // p000.y44
+    /* renamed from: c */
+    public final boolean mo2104c(z44 z44Var) {
+        byte b = this.f12319a;
+        lja ljaVar = this.f12320b;
+        switch (b) {
+        }
+        return ljaVar.mo2104c(z44Var);
+    }
+
+    @Override // p000.y44
+    /* renamed from: d */
+    public final void mo2105d(long j, long j2) {
+        byte b = this.f12319a;
+        lja ljaVar = this.f12320b;
+        switch (b) {
+            case 0:
+                ljaVar.mo2105d(j, j2);
+                break;
+            default:
+                ljaVar.mo2105d(j, j2);
+                break;
+        }
+    }
+
+    @Override // p000.y44
+    /* renamed from: e */
+    public final List mo2106e() {
+        byte b = this.f12319a;
+        hk4 hk4Var = kn5.f38170b;
+        return s79.f68631e;
+    }
+
+    @Override // p000.y44
     /* renamed from: f */
-    public final boolean mo5750f(MotionEvent motionEvent) {
-        return this.f12965h0.f23001h1.getCurrentPosition() == 1;
-    }
-
-    @Override // p000.zec
-    public final float getAvailableTranslationX() {
-        return (this.f12961d0 || this.f12965h0.f23003j1) ? getMeasuredWidth() : super.getAvailableTranslationX();
-    }
-
-    @Override // android.widget.FrameLayout, android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
-        super.onLayout(z, i, i2, i3, i4);
-        boolean z2 = this.f12960c0;
-        boolean z3 = this.f12965h0.f40352d;
-        if (z2 != z3) {
-            this.f12960c0 = z3;
-            if (z3) {
-                this.f12962e0.m11245Z0(true);
-            }
+    public final void mo2107f(a54 a54Var) {
+        byte b = this.f12319a;
+        lja ljaVar = this.f12320b;
+        switch (b) {
+            case 0:
+                ljaVar.mo2107f(a54Var);
+                break;
+            default:
+                ljaVar.mo2107f(a54Var);
+                break;
         }
     }
 
-    @Override // p000.zec
-    /* renamed from: u */
-    public final void mo3352u() {
-        this.f12959b0 = false;
-        this.f12965h0.f23001h1.invalidate();
+    @Override // p000.y44
+    public final void release() {
+        byte b = this.f12319a;
     }
 
-    @Override // p000.zec
-    /* renamed from: w */
-    public final void mo3353w(boolean z) {
-        gk0 gk0Var = this.f12965h0;
-        dk0 dk0Var = gk0Var.f23001h1;
-        float positionAnimated = dk0Var.getPositionAnimated();
-        if (positionAnimated <= 0.0f || positionAnimated >= 1.0f) {
-            this.f12959b0 = false;
-        } else if (!this.f12959b0) {
-            this.f12959b0 = true;
-            if (gk0Var.f40352d) {
-                AbstractC1097nl.m16822v1(gk0Var.f23002i1.f40346b);
-            }
-        }
-        dk0Var.invalidate();
+    /* renamed from: g */
+    private final void m4992g() {
+    }
+
+    /* renamed from: h */
+    private final void m4993h() {
     }
 }

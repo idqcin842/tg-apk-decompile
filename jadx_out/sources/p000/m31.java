@@ -1,113 +1,192 @@
 package p000;
 
-import android.content.Context;
-import android.text.TextUtils;
-import android.view.View;
-import android.widget.FrameLayout;
-import android.widget.TextView;
-import java.util.HashSet;
-import org.telegram.tgnet.TLObject;
+import android.graphics.Bitmap;
+import android.graphics.Canvas;
+import android.graphics.Matrix;
+import android.graphics.Paint;
+import android.graphics.Path;
+import android.graphics.PorterDuff;
+import android.graphics.PorterDuffXfermode;
+import android.graphics.RadialGradient;
+import android.graphics.RectF;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public class m31 extends FrameLayout implements zjb {
+public final class m31 {
+
+    /* renamed from: A */
+    public float f42294A;
+
+    /* renamed from: B */
+    public float f42295B;
+
+    /* renamed from: C */
+    public float f42296C;
+
+    /* renamed from: D */
+    public float f42297D;
+
+    /* renamed from: E */
+    public final /* synthetic */ o31 f42298E;
 
     /* renamed from: a */
-    public final C0389hd f41039a;
+    public final Paint f42299a;
 
     /* renamed from: b */
-    public final C1546sn f41040b;
+    public Bitmap f42300b;
 
     /* renamed from: c */
-    public final C1546sn f41041c;
+    public float f42301c;
 
-    public m31(Context context) {
-        super(context);
-        C0389hd c0389hd = new C0389hd((byte) 6, context, this);
-        this.f41039a = c0389hd;
-        int i = gkb.f23147Di;
-        c0389hd.setBackground(yjb.m31687f(i, 24.0f));
-        c0389hd.setImportantForAccessibility(1);
-        cte.m4608b(c0389hd, 0.02f, 1.2f);
-        if (s76.f65639a0) {
-            TextView textView = new TextView(context);
-            textView.setText(s76.m24195M0(2131752056, null));
-            textView.setGravity(17);
-            op2.m17885r(textView, 1, 14.0f);
-            elb.m6694W(textView, gkb.f23243Hi, null);
-            c0389hd.addView(textView, ame.m1238e(-2, -1, 17));
-        }
-        C1546sn c1546sn = new C1546sn(true, true, true);
-        this.f41040b = c1546sn;
-        d03 d03Var = d03.f10810h;
-        c1546sn.m24833n(0.25f, 300L, d03Var);
-        c1546sn.setCallback(c0389hd);
-        c1546sn.m24842w(AbstractC1097nl.m16645M(14.0f));
-        c1546sn.m24839t(s76.m24195M0(2131752056, null), true, true);
-        c1546sn.f67128b = 5;
-        c1546sn.m24843x(AbstractC1097nl.m16785o());
-        int i2 = gkb.f23243Hi;
-        c1546sn.m24840u(gkb.m9656x0(null, i2, false));
-        C1546sn c1546sn2 = new C1546sn(true, true, true);
-        this.f41041c = c1546sn2;
-        c1546sn2.m24833n(0.25f, 300L, d03Var);
-        c1546sn2.setCallback(c0389hd);
-        c1546sn2.m24842w(AbstractC1097nl.m16645M(14.0f));
-        c1546sn2.m24843x(AbstractC1097nl.m16785o());
-        c1546sn2.m24840u(gkb.m9649v(gkb.m9656x0(null, i, false), gkb.m9639r1(0.7f, gkb.m9656x0(null, i2, false))));
-        c1546sn2.m24839t("", true, true);
-        c0389hd.setContentDescription(TextUtils.concat(c1546sn.f67137i, "\t", c1546sn2.f67137i));
-        addView(c0389hd, ame.m1237d(-1, 48.0f, zk7.f90513C1, 16.0f, 16.0f, 16.0f, 16.0f));
+    /* renamed from: d */
+    public float f42302d;
+
+    /* renamed from: e */
+    public final C1025ln f42303e;
+
+    /* renamed from: f */
+    public final C1025ln f42304f;
+
+    /* renamed from: g */
+    public float f42305g;
+
+    /* renamed from: h */
+    public final C1025ln f42306h;
+
+    /* renamed from: i */
+    public float f42307i;
+
+    /* renamed from: j */
+    public final C1025ln f42308j;
+
+    /* renamed from: k */
+    public final C1100no f42309k;
+
+    /* renamed from: l */
+    public float f42310l;
+
+    /* renamed from: m */
+    public final C1025ln f42311m;
+
+    /* renamed from: n */
+    public boolean f42312n;
+
+    /* renamed from: o */
+    public final C1025ln f42313o;
+
+    /* renamed from: p */
+    Path f42314p;
+
+    /* renamed from: q */
+    public final Paint f42315q;
+
+    /* renamed from: r */
+    public final RectF f42316r;
+
+    /* renamed from: s */
+    public final Paint f42317s;
+
+    /* renamed from: t */
+    public final Paint f42318t;
+
+    /* renamed from: u */
+    public final RectF f42319u;
+
+    /* renamed from: v */
+    public RadialGradient f42320v;
+
+    /* renamed from: w */
+    public Matrix f42321w;
+
+    /* renamed from: x */
+    public float f42322x;
+
+    /* renamed from: y */
+    public float f42323y;
+
+    /* renamed from: z */
+    public float f42324z;
+
+    public m31(o31 o31Var) {
+        this.f42298E = o31Var;
+        Paint paint = new Paint(3);
+        this.f42299a = paint;
+        paint.setColor(-1);
+        b03 b03Var = b03.f3708h;
+        this.f42303e = new C1025ln(650L, o31Var, b03Var);
+        this.f42304f = new C1025ln(650L, o31Var, b03Var);
+        b03 b03Var2 = b03.f3707g;
+        this.f42306h = new C1025ln(o31Var, 0L, 150L, b03Var2);
+        this.f42307i = 1.0f;
+        this.f42308j = new C1025ln(o31Var, 0L, 150L, b03Var2);
+        C1100no c1100no = new C1100no(false, true, true);
+        this.f42309k = c1100no;
+        this.f42311m = new C1025ln(o31Var, 0L, 150L, b03Var2);
+        this.f42313o = new C1025ln(o31Var, 0L, 200L, b03Var);
+        c1100no.m17835u(-1);
+        c1100no.m17828n(0.35f, 200L, b03Var);
+        c1100no.m17838x(AbstractC0361gm.m8940o());
+        c1100no.m17837w(AbstractC0361gm.m8796M(15.0f));
+        c1100no.f47692b = 17;
+        this.f42314p = new Path();
+        Paint paint2 = new Paint(1);
+        this.f42315q = paint2;
+        this.f42316r = new RectF();
+        this.f42317s = new Paint(1);
+        Paint paint3 = new Paint(1);
+        this.f42318t = paint3;
+        paint3.setXfermode(new PorterDuffXfermode(PorterDuff.Mode.DST_OUT));
+        paint2.setXfermode(new PorterDuffXfermode(PorterDuff.Mode.SRC_IN));
+        paint.setXfermode(new PorterDuffXfermode(PorterDuff.Mode.SRC_ATOP));
+        this.f42319u = new RectF();
     }
 
     /* renamed from: a */
-    public final void m15297a(long j, boolean z) {
-        String m24195M0 = z ? s76.m24195M0(2131752056, null) : s76.m24195M0(2131752008, null);
-        C1546sn c1546sn = this.f41040b;
-        c1546sn.m24839t(m24195M0, true, true);
-        String m16761j0 = j <= 0 ? "" : AbstractC1097nl.m16761j0(j, false, false);
-        C1546sn c1546sn2 = this.f41041c;
-        c1546sn2.m24839t(m16761j0, true, true);
-        setDisabled(j <= 0);
-        C0389hd c0389hd = this.f41039a;
-        c0389hd.invalidate();
-        c0389hd.setContentDescription(TextUtils.concat(c1546sn.f67137i, "\t", c1546sn2.f67137i));
-    }
-
-    @Override // p000.zjb
-    public final void addColorKeys(HashSet hashSet) {
-        hashSet.add(Integer.valueOf(gkb.f23147Di));
-    }
-
-    @Override // android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), i2);
-    }
-
-    public void setDisabled(boolean z) {
-        C0389hd c0389hd = this.f41039a;
-        c0389hd.animate().cancel();
-        c0389hd.animate().alpha(z ? 0.65f : 1.0f).start();
-        c0389hd.setClickable(!z);
-    }
-
-    @Override // p000.zjb
-    public final void updateColors() {
-        try {
-            C1546sn c1546sn = this.f41040b;
-            if (c1546sn != null) {
-                c1546sn.m24840u(gkb.m9656x0(null, gkb.f23243Hi, false));
+    public final void m16094a(Canvas canvas, float f, float f2, float f3, float f4, float f5, float f6, float f7, float f8, float f9, float f10) {
+        if (f10 <= 0.0f || !rdh.m25977e(360928)) {
+            return;
+        }
+        long currentTimeMillis = System.currentTimeMillis();
+        long j = o31.f49178f0;
+        if (j < 0) {
+            o31.f49178f0 = currentTimeMillis;
+            j = currentTimeMillis;
+        }
+        float f11 = (currentTimeMillis - j) / 10000.0f;
+        Bitmap bitmap = this.f42300b;
+        if (bitmap != null) {
+            int width = bitmap.getWidth();
+            float f12 = width;
+            float m8806O = AbstractC0361gm.m8806O(15.0f) / f12;
+            float f13 = 7.0f;
+            int floor = (int) Math.floor((f5 % 360.0f) / 7.0f);
+            int ceil = (int) Math.ceil((f6 % 360.0f) / 7.0f);
+            while (floor <= ceil) {
+                float f14 = floor * f13;
+                float sin = (float) (((((Math.sin(2000.0f * f14) + 1.0d) * 0.25d) + 1.0d) * (100.0f + f11)) % 1.0d);
+                float f15 = 1.4142135f * f12;
+                float f16 = f11;
+                double m8848W1 = AbstractC0361gm.m8848W1(f7 - f15, f8 + f15, sin);
+                float m27887c = (float) tj8.m27887c(o31.m18229f(f14), m8848W1, f);
+                float sin2 = (float) ((Math.sin(o31.m18229f(f14)) * m8848W1) + f2);
+                int i = width;
+                float f17 = m8806O;
+                int max = (int) (Math.max(0.0f, Math.min(1.0f, AbstractC0361gm.m8848W1(1.0f, Math.min(feh.m6976a(m27887c, sin2, f3, f4) / AbstractC0361gm.m8806O(64.0f), 1.0f), f9) * lbb.m15353A((float) (Math.sin(sin * 3.141592653589793d) - 1.0d), 0.25f, 1.0f, ((Math.abs(sin - 0.5f) * (-1.75f)) + 1.0f) * 0.65f * f10))) * 255.0f);
+                Paint paint = this.f42299a;
+                paint.setAlpha(max);
+                float sin3 = ((float) ((((Math.sin(f14) + 1.0d) * 0.25d) + 0.800000011920929d) * lbb.m15353A((float) (Math.sin(r10) - 1.0d), 0.25f, 1.0f, 0.75f))) * f17;
+                canvas.save();
+                canvas.translate(m27887c, sin2);
+                canvas.scale(sin3, sin3);
+                float f18 = -(i >> 1);
+                canvas.drawBitmap(this.f42300b, f18, f18, paint);
+                canvas.restore();
+                floor++;
+                m8806O = f17;
+                width = i;
+                f11 = f16;
+                f13 = 7.0f;
             }
-            C1546sn c1546sn2 = this.f41041c;
-            if (c1546sn2 != null) {
-                c1546sn2.m24840u(gkb.m9649v(gkb.m9656x0(null, gkb.f23147Di, false), gkb.m9639r1(0.7f, gkb.m9656x0(null, gkb.f23243Hi, false))));
-            }
-            C0389hd c0389hd = this.f41039a;
-            if (c0389hd != null) {
-                c0389hd.invalidate();
-            }
-        } catch (Exception e) {
-            f84.m7252g(e);
         }
     }
 }

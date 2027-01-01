@@ -1,177 +1,75 @@
 package p000;
 
-import java.util.ArrayDeque;
+import android.os.SystemClock;
+import android.text.TextUtils;
+import java.util.AbstractCollection;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.Random;
+import java.util.regex.Pattern;
+import org.json.JSONObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class cb1 implements sab {
+public abstract class cb1 {
 
     /* renamed from: a */
-    public final ArrayDeque f7992a = new ArrayDeque();
+    public static final Pattern f7980a = Pattern.compile("urn:x-cast:[-A-Za-z0-9_]+(\\.[-A-Za-z0-9_]+)*");
 
     /* renamed from: b */
-    public final ArrayDeque f7993b;
+    public static final Random f7981b = new Random(SystemClock.elapsedRealtime());
+
+    /* renamed from: a */
+    public static String m3293a(String str, JSONObject jSONObject) {
+        if (jSONObject == null || !jSONObject.has(str)) {
+            return null;
+        }
+        return jSONObject.optString(str);
+    }
+
+    /* renamed from: b */
+    public static void m3294b(String str) {
+        if (TextUtils.isEmpty(str)) {
+            kp5.m14729j("Namespace cannot be null or empty");
+            return;
+        }
+        if (str.length() > 128) {
+            kp5.m14729j("Invalid namespace length");
+        } else if (!str.startsWith("urn:x-cast:")) {
+            kp5.m14729j("Namespace must begin with the prefix \"urn:x-cast:\"");
+        } else {
+            if (str.length() != 11) {
+                return;
+            }
+            kp5.m14729j("Namespace must begin with the prefix \"urn:x-cast:\" and have non-empty suffix");
+        }
+    }
 
     /* renamed from: c */
-    public final ArrayDeque f7994c;
+    public static ArrayList m3295c(int[] iArr) {
+        ArrayList arrayList = new ArrayList();
+        int length = iArr.length;
+        int i = 0;
+        while (i < length) {
+            i = fk6.m7167g(iArr[i], i, 1, arrayList);
+        }
+        return arrayList;
+    }
 
     /* renamed from: d */
-    public ab1 f7995d;
+    public static boolean m3296d(Object obj, Object obj2) {
+        return obj == null ? obj2 == null : obj2 != null && obj.equals(obj2);
+    }
 
     /* renamed from: e */
-    public long f7996e;
-
-    /* renamed from: f */
-    public long f7997f;
-
-    /* renamed from: g */
-    public long f7998g;
-
-    public cb1() {
-        byte b = 0;
-        for (int i = 0; i < 10; i++) {
-            this.f7992a.add(new ab1());
+    public static int[] m3297e(AbstractCollection abstractCollection) {
+        int[] iArr = new int[abstractCollection.size()];
+        Iterator it = abstractCollection.iterator();
+        int i = 0;
+        while (it.hasNext()) {
+            iArr[i] = ((Integer) it.next()).intValue();
+            i++;
         }
-        this.f7993b = new ArrayDeque();
-        for (int i2 = 0; i2 < 2; i2++) {
-            ArrayDeque arrayDeque = this.f7993b;
-            za1 za1Var = new za1(this, b);
-            bb1 bb1Var = new bb1();
-            bb1Var.f5189c = za1Var;
-            arrayDeque.add(bb1Var);
-        }
-        this.f7994c = new ArrayDeque();
-        this.f7998g = -9223372036854775807L;
-    }
-
-    @Override // p000.d53
-    /* renamed from: a */
-    public final void mo3747a(long j) {
-        this.f7998g = j;
-    }
-
-    @Override // p000.sab
-    /* renamed from: b */
-    public final void mo3748b(long j) {
-        this.f7996e = j;
-    }
-
-    @Override // p000.d53
-    /* renamed from: d */
-    public final Object mo3750d() {
-        yqe.m31874p(this.f7995d == null);
-        ArrayDeque arrayDeque = this.f7992a;
-        if (arrayDeque.isEmpty()) {
-            return null;
-        }
-        ab1 ab1Var = (ab1) arrayDeque.pollFirst();
-        this.f7995d = ab1Var;
-        return ab1Var;
-    }
-
-    @Override // p000.d53
-    /* renamed from: e */
-    public final void mo3751e(Object obj) {
-        xab xabVar = (xab) obj;
-        yqe.m31864f(xabVar == this.f7995d);
-        ab1 ab1Var = (ab1) xabVar;
-        if (!ab1Var.isEndOfStream()) {
-            long j = ab1Var.f29031e;
-            if (j != Long.MIN_VALUE) {
-                long j2 = this.f7998g;
-                if (j2 != -9223372036854775807L && j < j2) {
-                    ab1Var.clear();
-                    this.f7992a.add(ab1Var);
-                    this.f7995d = null;
-                }
-            }
-        }
-        long j3 = this.f7997f;
-        this.f7997f = 1 + j3;
-        ab1Var.f909s = j3;
-        this.f7994c.add(ab1Var);
-        this.f7995d = null;
-    }
-
-    /* renamed from: f */
-    public abstract db1 mo3752f();
-
-    @Override // p000.d53
-    public void flush() {
-        ArrayDeque arrayDeque;
-        this.f7997f = 0L;
-        this.f7996e = 0L;
-        while (true) {
-            ArrayDeque arrayDeque2 = this.f7994c;
-            boolean isEmpty = arrayDeque2.isEmpty();
-            arrayDeque = this.f7992a;
-            if (isEmpty) {
-                break;
-            }
-            ab1 ab1Var = (ab1) arrayDeque2.poll();
-            String str = m8c.f41573a;
-            ab1Var.clear();
-            arrayDeque.add(ab1Var);
-        }
-        ab1 ab1Var2 = this.f7995d;
-        if (ab1Var2 != null) {
-            ab1Var2.clear();
-            arrayDeque.add(ab1Var2);
-            this.f7995d = null;
-        }
-    }
-
-    /* renamed from: g */
-    public abstract void mo3753g(ab1 ab1Var);
-
-    @Override // p000.d53
-    /* renamed from: h, reason: merged with bridge method [inline-methods] */
-    public yab mo3749c() {
-        ArrayDeque arrayDeque = this.f7993b;
-        if (arrayDeque.isEmpty()) {
-            return null;
-        }
-        while (true) {
-            ArrayDeque arrayDeque2 = this.f7994c;
-            if (arrayDeque2.isEmpty()) {
-                return null;
-            }
-            ab1 ab1Var = (ab1) arrayDeque2.peek();
-            String str = m8c.f41573a;
-            if (ab1Var.f29031e > this.f7996e) {
-                return null;
-            }
-            ab1 ab1Var2 = (ab1) arrayDeque2.poll();
-            boolean isEndOfStream = ab1Var2.isEndOfStream();
-            ArrayDeque arrayDeque3 = this.f7992a;
-            if (isEndOfStream) {
-                yab yabVar = (yab) arrayDeque.pollFirst();
-                yabVar.addFlag(4);
-                ab1Var2.clear();
-                arrayDeque3.add(ab1Var2);
-                return yabVar;
-            }
-            mo3753g(ab1Var2);
-            if (mo3755i()) {
-                db1 mo3752f = mo3752f();
-                yab yabVar2 = (yab) arrayDeque.pollFirst();
-                long j = ab1Var2.f29031e;
-                yabVar2.timeUs = j;
-                yabVar2.f86568a = mo3752f;
-                yabVar2.f86569b = j;
-                ab1Var2.clear();
-                arrayDeque3.add(ab1Var2);
-                return yabVar2;
-            }
-            ab1Var2.clear();
-            arrayDeque3.add(ab1Var2);
-        }
-    }
-
-    /* renamed from: i */
-    public abstract boolean mo3755i();
-
-    @Override // p000.d53
-    public void release() {
+        return iArr;
     }
 }

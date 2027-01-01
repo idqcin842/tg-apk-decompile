@@ -1,45 +1,26 @@
 package p000;
 
-import java.nio.charset.Charset;
-import java.nio.charset.UnsupportedCharsetException;
+import android.content.Context;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class n9b {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class n9b extends ub6 {
 
-    /* renamed from: a */
-    public static final Charset f44995a = Charset.defaultCharset();
+    /* renamed from: V */
+    public final /* synthetic */ o9b f46424V;
 
-    /* renamed from: b */
-    public static final Charset f44996b;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public n9b(o9b o9bVar, Context context, float f) {
+        super(context, f);
+        this.f46424V = o9bVar;
+    }
 
-    /* renamed from: c */
-    public static final Charset f44997c;
-
-    /* renamed from: d */
-    public static final boolean f44998d;
-
-    static {
-        Charset charset;
-        Charset charset2;
-        Charset charset3 = null;
-        try {
-            charset = Charset.forName("SJIS");
-        } catch (UnsupportedCharsetException unused) {
-            charset = null;
+    @Override // android.view.View
+    public final void invalidate() {
+        View view = this.f46424V.f49851c;
+        if (view != null) {
+            view.invalidate();
         }
-        f44996b = charset;
-        try {
-            charset2 = Charset.forName("GB2312");
-        } catch (UnsupportedCharsetException unused2) {
-            charset2 = null;
-        }
-        f44997c = charset2;
-        try {
-            charset3 = Charset.forName("EUC_JP");
-        } catch (UnsupportedCharsetException unused3) {
-        }
-        Charset charset4 = f44996b;
-        f44998d = (charset4 != null && charset4.equals(f44995a)) || (charset3 != null && charset3.equals(f44995a));
     }
 }

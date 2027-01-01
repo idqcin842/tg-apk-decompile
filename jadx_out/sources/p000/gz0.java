@@ -1,13 +1,29 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class gz0 implements ao3 {
-    @Override // p000.ao3
+public interface gz0 {
     /* renamed from: a */
-    public final void mo1177a(dma dmaVar, float f, float f2) {
-        if (f <= 0.0f) {
-            dmaVar.m5800d();
-        }
-    }
+    boolean mo4067a();
+
+    /* renamed from: b */
+    void mo4068b(float f);
+
+    /* renamed from: c */
+    void mo4069c(j01 j01Var);
+
+    /* renamed from: d */
+    boolean mo4070d();
+
+    /* renamed from: e */
+    int mo4071e(int i);
+
+    /* renamed from: f */
+    boolean mo4072f(int i);
+
+    /* renamed from: g */
+    void mo4073g(j01 j01Var);
+
+    /* renamed from: h */
+    int mo4074h(int i);
 }

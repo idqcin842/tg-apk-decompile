@@ -1,41 +1,104 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.os.Parcel;
+import android.util.SparseIntArray;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class bye {
+public final class bye extends aye {
+
+    /* renamed from: d */
+    public final SparseIntArray f6841d;
+
+    /* renamed from: e */
+    public final Parcel f6842e;
+
+    /* renamed from: f */
+    public final int f6843f;
+
+    /* renamed from: g */
+    public final int f6844g;
+
+    /* renamed from: h */
+    public final String f6845h;
+
+    /* renamed from: i */
+    public int f6846i;
+
+    /* renamed from: j */
+    public int f6847j;
+
+    /* renamed from: k */
+    public int f6848k;
+
+    public bye(Parcel parcel) {
+        this(parcel, parcel.dataPosition(), parcel.dataSize(), "", new C1732xt(0), new C1732xt(0), new C1732xt(0));
+    }
+
+    @Override // p000.aye
     /* renamed from: a */
-    public static void m3369a(int i, int i2) {
-        String m7089a;
-        if (i < 0 || i >= i2) {
-            if (i < 0) {
-                m7089a = eye.m7089a("%s (%s) must not be negative", "index", Integer.valueOf(i));
-            } else {
-                if (i2 < 0) {
-                    ix5.m12226k(ug9.m26550j(i2, "negative size: "));
-                    return;
-                }
-                m7089a = eye.m7089a("%s (%s) must be less than size (%s)", "index", Integer.valueOf(i), Integer.valueOf(i2));
+    public final bye mo1768a() {
+        Parcel parcel = this.f6842e;
+        int dataPosition = parcel.dataPosition();
+        int i = this.f6847j;
+        if (i == this.f6843f) {
+            i = this.f6844g;
+        }
+        return new bye(parcel, dataPosition, i, AbstractC0409hx.m11231l(new StringBuilder(), this.f6845h, "  "), this.f3557a, this.f3558b, this.f3559c);
+    }
+
+    @Override // p000.aye
+    /* renamed from: e */
+    public final boolean mo1772e(int i) {
+        while (true) {
+            int i2 = this.f6847j;
+            int i3 = this.f6848k;
+            if (i2 >= this.f6844g) {
+                return i3 == i;
             }
-            throw new IndexOutOfBoundsException(m7089a);
+            if (i3 == i) {
+                return true;
+            }
+            if (String.valueOf(i3).compareTo(String.valueOf(i)) > 0) {
+                return false;
+            }
+            int i4 = this.f6847j;
+            Parcel parcel = this.f6842e;
+            parcel.setDataPosition(i4);
+            int readInt = parcel.readInt();
+            this.f6848k = parcel.readInt();
+            this.f6847j += readInt;
         }
     }
 
-    /* renamed from: b */
-    public static void m3370b(int i, int i2, int i3) {
-        if (i < 0 || i2 < i || i2 > i3) {
-            throw new IndexOutOfBoundsException((i < 0 || i > i3) ? m3371c(i, i3, "start index") : (i2 < 0 || i2 > i3) ? m3371c(i2, i3, "end index") : eye.m7089a("end index (%s) must not be less than start index (%s)", Integer.valueOf(i2), Integer.valueOf(i)));
-        }
-    }
-
-    /* renamed from: c */
-    public static String m3371c(int i, int i2, String str) {
-        if (i < 0) {
-            return eye.m7089a("%s (%s) must not be negative", str, Integer.valueOf(i));
-        }
+    @Override // p000.aye
+    /* renamed from: i */
+    public final void mo1776i(int i) {
+        int i2 = this.f6846i;
+        SparseIntArray sparseIntArray = this.f6841d;
+        Parcel parcel = this.f6842e;
         if (i2 >= 0) {
-            return eye.m7089a("%s (%s) must not be greater than size (%s)", str, Integer.valueOf(i), Integer.valueOf(i2));
+            int i3 = sparseIntArray.get(i2);
+            int dataPosition = parcel.dataPosition();
+            parcel.setDataPosition(i3);
+            parcel.writeInt(dataPosition - i3);
+            parcel.setDataPosition(dataPosition);
         }
-        ix5.m12226k(ug9.m26550j(i2, "negative size: "));
-        return null;
+        this.f6846i = i;
+        sparseIntArray.put(i, parcel.dataPosition());
+        parcel.writeInt(0);
+        parcel.writeInt(i);
+    }
+
+    public bye(Parcel parcel, int i, int i2, String str, C1732xt c1732xt, C1732xt c1732xt2, C1732xt c1732xt3) {
+        super(c1732xt, c1732xt2, c1732xt3);
+        this.f6841d = new SparseIntArray();
+        this.f6846i = -1;
+        this.f6848k = -1;
+        this.f6842e = parcel;
+        this.f6843f = i;
+        this.f6844g = i2;
+        this.f6847j = i;
+        this.f6845h = str;
     }
 }

@@ -1,23 +1,72 @@
 package p000;
 
-import android.app.Activity;
+import android.text.style.CharacterStyle;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class tp1 extends xc5 {
+public final class tp1 extends ay0 {
 
-    /* renamed from: l1 */
-    public final /* synthetic */ vr1 f71025l1;
+    /* renamed from: d */
+    public final /* synthetic */ byte f72892d = 1;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public tp1(vr1 vr1Var, Activity activity) {
-        super(activity, 3);
-        this.f71025l1 = vr1Var;
+    /* renamed from: e */
+    public final /* synthetic */ View f72893e;
+
+    /* renamed from: f */
+    public final /* synthetic */ Object f72894f;
+
+    public tp1(wp1 wp1Var, hi1 hi1Var) {
+        this.f72894f = wp1Var;
+        this.f72893e = hi1Var;
     }
 
-    @Override // p000.xc5, android.view.View
-    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
-        super.onLayout(z, i, i2, i3, i4);
-        setTranslationY(((-getTop()) - AbstractC1097nl.m16645M(120.0f)) + this.f71025l1.f76975R1);
+    @Override // p000.ay0
+    /* renamed from: c */
+    public final void mo1744c(boolean z) {
+        byte b = this.f72892d;
+        View view = this.f72893e;
+        switch (b) {
+            case 0:
+                if (!z) {
+                    AbstractC0361gm.m8914i3(new kf1(this, (hi1) view, (byte) 22), 250L);
+                    break;
+                }
+                break;
+            default:
+                if (!z) {
+                    AbstractC0361gm.m8914i3(new qy6((c56) view, (byte) 24), 240L);
+                    break;
+                }
+                break;
+        }
+    }
+
+    @Override // p000.ay0
+    /* renamed from: d */
+    public final void mo1745d() {
+        byte b = this.f72892d;
+        Object obj = this.f72894f;
+        View view = this.f72893e;
+        switch (b) {
+            case 0:
+                cq1 cq1Var = ((wp1) obj).f83511a;
+                hi1 hi1Var = (hi1) view;
+                cq1Var.f9600U.f60195Gc = hi1Var.getMessageObject().m9922j1();
+                pr1 pr1Var = cq1Var.f9600U;
+                pr1Var.f60210Hc = 4;
+                pr1Var.f60225Ic = null;
+                hi1Var.getMessageObject().f25380r = true;
+                hi1Var.invalidate();
+                break;
+            default:
+                ((c56) view).setLoading((CharacterStyle) obj);
+                break;
+        }
+    }
+
+    public tp1(c56 c56Var, CharacterStyle characterStyle) {
+        this.f72893e = c56Var;
+        this.f72894f = characterStyle;
     }
 }

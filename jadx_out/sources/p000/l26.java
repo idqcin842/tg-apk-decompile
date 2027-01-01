@@ -1,81 +1,67 @@
 package p000;
 
-import android.text.TextUtils;
-import org.telegram.tgnet.InputSerializedData;
-import org.telegram.tgnet.OutputSerializedData;
+import java.util.ArrayList;
+import org.telegram.tgnet.ConnectionsManager;
+import org.telegram.tgnet.RequestDelegate;
 import org.telegram.tgnet.TLObject;
 import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class l26 extends TLObject {
-
-    /* renamed from: j */
-    public static final /* synthetic */ int f38279j = 0;
+public final /* synthetic */ class l26 implements RequestDelegate {
 
     /* renamed from: a */
-    public int f38280a;
+    public final /* synthetic */ byte f39497a;
 
     /* renamed from: b */
-    public String f38281b;
+    public final /* synthetic */ z26 f39498b;
 
-    /* renamed from: c */
-    public String f38282c;
-
-    /* renamed from: d */
-    public TLRPC.WebPage f38283d;
-
-    /* renamed from: e */
-    public boolean f38284e;
-
-    /* renamed from: f */
-    public boolean f38285f = true;
-
-    /* renamed from: i */
-    public int f38286i;
-
-    @Override // org.telegram.tgnet.TLObject
-    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
-        int readInt32 = inputSerializedData.readInt32(z);
-        this.f38280a = readInt32;
-        this.f38284e = (readInt32 & 8) != 0;
-        this.f38285f = (readInt32 & 16) != 0;
-        this.f38282c = inputSerializedData.readString(z);
-        if ((this.f38280a & 1) != 0) {
-            this.f38283d = TLRPC.WebPage.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
-        }
-        if ((this.f38280a & 2) != 0) {
-            this.f38281b = inputSerializedData.readString(z);
-        }
-        if ((this.f38280a & 4) != 0) {
-            this.f38286i = inputSerializedData.readInt32(z);
-        }
+    public /* synthetic */ l26(z26 z26Var, byte b) {
+        this.f39497a = b;
+        this.f39498b = z26Var;
     }
 
-    @Override // org.telegram.tgnet.TLObject
-    public final void serializeToStream(OutputSerializedData outputSerializedData) {
-        outputSerializedData.writeInt32(-625858389);
-        TLRPC.WebPage webPage = this.f38283d;
-        int i = this.f38280a;
-        this.f38280a = webPage != null ? i | 1 : i & (-2);
-        boolean isEmpty = TextUtils.isEmpty(this.f38281b);
-        int i2 = this.f38280a;
-        int i3 = !isEmpty ? i2 | 2 : i2 & (-3);
-        this.f38280a = i3;
-        int i4 = this.f38284e ? i3 | 8 : i3 & (-9);
-        this.f38280a = i4;
-        int i5 = this.f38285f ? i4 | 16 : i4 & (-17);
-        this.f38280a = i5;
-        outputSerializedData.writeInt32(i5);
-        outputSerializedData.writeString(this.f38282c);
-        if ((this.f38280a & 1) != 0) {
-            this.f38283d.serializeToStream(outputSerializedData);
-        }
-        if ((this.f38280a & 2) != 0) {
-            outputSerializedData.writeString(this.f38281b);
-        }
-        if ((this.f38280a & 4) != 0) {
-            outputSerializedData.writeInt32(this.f38286i);
+    @Override // org.telegram.tgnet.RequestDelegate
+    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
+        byte b = this.f39497a;
+        z26 z26Var = this.f39498b;
+        switch (b) {
+            case 0:
+                AbstractC0361gm.m8909h3(new ty5(z26Var, tLObject, (byte) 9));
+                break;
+            case 1:
+                if (lbb.m15359d(yeb.boolTrue, tLObject)) {
+                    AbstractC0361gm.m8909h3(z26Var.f91962B2);
+                    break;
+                }
+                break;
+            default:
+                if (tL_error == null) {
+                    c1d c1dVar = (c1d) tLObject;
+                    ArrayList arrayList = new ArrayList();
+                    int min = Math.min(c1dVar.chats.size(), c1dVar.dates.size());
+                    int i = 0;
+                    while (true) {
+                        z26 z26Var2 = this.f39498b;
+                        if (i >= min) {
+                            AbstractC0361gm.m8909h3(new qz5((Object) z26Var2, (Object) arrayList, min, (Object) c1dVar, (byte) 1));
+                            break;
+                        } else {
+                            kjb kjbVar = c1dVar.chats.get(i);
+                            int currentTime = (ConnectionsManager.getInstance(z26Var2.f6389a).getCurrentTime() - c1dVar.dates.get(i).intValue()) / 86400;
+                            String m31720G = currentTime < 30 ? x96.m31720G(currentTime, "Days", new Object[0]) : currentTime < 365 ? x96.m31720G(currentTime / 30, "Months", new Object[0]) : x96.m31720G(currentTime / 365, "Years", new Object[0]);
+                            if (ia2.m11653n0(kjbVar)) {
+                                arrayList.add(x96.m31752a0("InactiveChatSignature", null, 2131748853, x96.m31720G(kjbVar.participants_count, "Members", new Object[0]), m31720G));
+                            } else if (ia2.m11619T(kjbVar)) {
+                                arrayList.add(x96.m31752a0("InactiveChannelSignature", null, 2131748854, m31720G));
+                            } else {
+                                arrayList.add(x96.m31752a0("InactiveChatSignature", null, 2131748853, x96.m31720G(kjbVar.participants_count, "Members", new Object[0]), m31720G));
+                            }
+                            i++;
+                        }
+                    }
+                }
+                break;
         }
     }
 }

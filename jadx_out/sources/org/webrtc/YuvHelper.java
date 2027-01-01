@@ -1,17 +1,17 @@
 package org.webrtc;
 
 import java.nio.ByteBuffer;
-import p000.ix5;
-import p000.rwc;
-import p000.ug9;
-import p000.xf4;
-import p000.zk7;
+import p000.hb4;
+import p000.kp5;
+import p000.lbb;
+import p000.omf;
+import p000.xm7;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 public class YuvHelper {
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     interface Natives {
         void abgrToI420(ByteBuffer byteBuffer, int i, ByteBuffer byteBuffer2, int i2, ByteBuffer byteBuffer3, int i3, ByteBuffer byteBuffer4, int i4, int i5, int i6);
 
@@ -36,7 +36,7 @@ public class YuvHelper {
         int i14 = (i8 * i9) + i12;
         int i15 = ((i10 - 1) * i8) + i14 + ((i4 + 1) / 2);
         if (byteBuffer4.capacity() < i15) {
-            rwc.m23951b(byteBuffer4.capacity(), ug9.m26552l(i15, "Expected destination buffer capacity to be at least ", " was "));
+            omf.m18725h(byteBuffer4.capacity(), lbb.m15367l(i15, "Expected destination buffer capacity to be at least ", " was "));
             return;
         }
         byteBuffer4.limit(i11);
@@ -55,7 +55,7 @@ public class YuvHelper {
         checkNotNull(byteBuffer2, "srcU");
         checkNotNull(byteBuffer3, "srcV");
         checkNotNull(byteBuffer4, "dst");
-        int i7 = i6 % zk7.f90556I2;
+        int i7 = i6 % xm7.f86536I2;
         int i8 = i7 == 0 ? i4 : i5;
         int i9 = i7 == 0 ? i5 : i4;
         int i10 = (i9 + 1) / 2;
@@ -64,7 +64,7 @@ public class YuvHelper {
         int i13 = i10 * i11;
         int i14 = (i13 << 1) + i12;
         if (byteBuffer4.capacity() < i14) {
-            rwc.m23951b(byteBuffer4.capacity(), ug9.m26552l(i14, "Expected destination buffer capacity to be at least ", " was "));
+            omf.m18725h(byteBuffer4.capacity(), lbb.m15367l(i14, "Expected destination buffer capacity to be at least ", " was "));
             return;
         }
         byteBuffer4.position(0);
@@ -81,7 +81,7 @@ public class YuvHelper {
         int i10 = i6 * i7;
         int i11 = ((((i5 + 1) / 2) * i8) << 1) + i10;
         if (byteBuffer4.capacity() < i11) {
-            rwc.m23951b(byteBuffer4.capacity(), ug9.m26552l(i11, "Expected destination buffer capacity to be at least ", " was "));
+            omf.m18725h(byteBuffer4.capacity(), lbb.m15367l(i11, "Expected destination buffer capacity to be at least ", " was "));
             return;
         }
         byteBuffer4.limit(i9);
@@ -96,7 +96,7 @@ public class YuvHelper {
         if (t != null) {
             return t;
         }
-        rwc.m23952c(xf4.m30584o(str, " should not be null"));
+        omf.m18727j(hb4.m10334q(str, " should not be null"));
         return null;
     }
 
@@ -122,7 +122,7 @@ public class YuvHelper {
         if (i7 > 0 && i8 > 0) {
             YuvHelperJni.get().i420Copy(byteBuffer, i, byteBuffer2, i2, byteBuffer3, i3, byteBuffer4, i4, byteBuffer5, i5, byteBuffer6, i6, i7, i8);
         } else {
-            ix5.m12226k("I420Copy: width and height should not be negative");
+            kp5.m14729j("I420Copy: width and height should not be negative");
         }
     }
 
@@ -139,7 +139,7 @@ public class YuvHelper {
         if (i6 > 0 && i7 > 0) {
             YuvHelperJni.get().i420ToNV12(byteBuffer, i, byteBuffer2, i2, byteBuffer3, i3, byteBuffer4, i4, byteBuffer5, i5, i6, i7);
         } else {
-            ix5.m12226k("I420ToNV12: width and height should not be negative");
+            kp5.m14729j("I420ToNV12: width and height should not be negative");
         }
     }
 

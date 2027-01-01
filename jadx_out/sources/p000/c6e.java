@@ -1,22 +1,33 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class c6e implements lo7 {
+import android.graphics.Path;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public class c6e extends Path {
 
     /* renamed from: a */
-    public static final c6e f7775a = new c6e();
+    public float f7644a;
 
-    static {
-        eqb.m6874x(eqb.m6864n(r8d.class, eqb.m6868r(eqb.m6864n(r8d.class, eqb.m6868r(eqb.m6864n(r8d.class, eqb.m6868r(eqb.m6864n(r8d.class, eqb.m6868r(eqb.m6864n(r8d.class, eqb.m6868r(eqb.m6864n(r8d.class, new q7d(1)), 2)), 3)), 4)), 5)), 6)));
+    private c6e() {
+        this.f7644a = 0.0f;
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    @Override // android.graphics.Path
+    public final void addRect(float f, float f2, float f3, float f4, Path.Direction direction) {
+        super.addRect(f, f2, f3, f4, direction);
+        if (f4 > this.f7644a) {
+            this.f7644a = f4;
         }
-        throw null;
+    }
+
+    @Override // android.graphics.Path
+    public final void reset() {
+        super.reset();
+        this.f7644a = 0.0f;
+    }
+
+    public /* synthetic */ c6e(int i) {
+        this();
     }
 }

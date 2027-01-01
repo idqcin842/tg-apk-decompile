@@ -1,55 +1,27 @@
 package p000;
 
-import android.graphics.RectF;
-import android.view.View;
-import java.util.WeakHashMap;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class szc implements Runnable {
+public final class szc extends TLObject {
+    public qac result;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f68844a;
-
-    /* renamed from: b */
-    public final /* synthetic */ tzc f68845b;
-
-    public /* synthetic */ szc(tzc tzcVar, byte b) {
-        this.f68844a = b;
-        this.f68845b = tzcVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.composedRichMessageWithAI";
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        kzc m12272a;
-        byte b = this.f68844a;
-        tzc tzcVar = this.f68845b;
-        switch (b) {
-            case 0:
-                if (tzcVar.f71895w != 0) {
-                    tzcVar.m26239i(false);
-                    break;
-                }
-                break;
-            default:
-                int i = tzcVar.f71883H;
-                if (i != 0) {
-                    int i2 = i - 1;
-                    tzcVar.f71883H = i2;
-                    if (i2 == 0) {
-                        if (tzcVar.f71884I) {
-                            m12272a = tzcVar.f71893r;
-                        } else {
-                            View view = tzcVar.f71881F;
-                            RectF rectF = iyc.f31717e;
-                            WeakHashMap weakHashMap = mdc.f42107a;
-                            m12272a = iyc.m12272a(fdc.m7424a(view), view, view.getRootView());
-                        }
-                        tzcVar.m26241k(m12272a, false);
-                        break;
-                    }
-                }
-                break;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.result = qac.m24641a(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1279604680);
+        this.result.serializeToStream(outputSerializedData);
     }
 }

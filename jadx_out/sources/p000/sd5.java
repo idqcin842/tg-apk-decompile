@@ -1,116 +1,56 @@
 package p000;
 
-import java.util.List;
-import java.util.Map;
+import android.view.View;
+import java.io.Serializable;
+import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class sd5 extends yd5 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class sd5 implements rwe, swe {
 
-    /* renamed from: d */
-    public final byte f66316d;
+    /* renamed from: a */
+    public final /* synthetic */ td5 f69159a;
 
-    /* renamed from: e */
-    public final long f66317e;
-
-    /* renamed from: f */
-    public final boolean f66318f;
-
-    /* renamed from: g */
-    public final boolean f66319g;
-
-    /* renamed from: h */
-    public final long f66320h;
-
-    /* renamed from: i */
-    public final boolean f66321i;
-
-    /* renamed from: j */
-    public final int f66322j;
-
-    /* renamed from: k */
-    public final long f66323k;
-
-    /* renamed from: l */
-    public final int f66324l;
-
-    /* renamed from: m */
-    public final long f66325m;
-
-    /* renamed from: n */
-    public final long f66326n;
-
-    /* renamed from: o */
-    public final boolean f66327o;
-
-    /* renamed from: p */
-    public final boolean f66328p;
-
-    /* renamed from: q */
-    public final um3 f66329q;
-
-    /* renamed from: r */
-    public final bl5 f66330r;
-
-    /* renamed from: s */
-    public final bl5 f66331s;
-
-    /* renamed from: t */
-    public final fl5 f66332t;
-
-    /* renamed from: u */
-    public final long f66333u;
-
-    /* renamed from: v */
-    public final rd5 f66334v;
-
-    /* renamed from: w */
-    public final bl5 f66335w;
-
-    /* renamed from: x */
-    public final pd5 f66336x;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public sd5(int i, String str, List list, long j, boolean z, long j2, boolean z2, int i2, long j3, int i3, long j4, long j5, boolean z3, boolean z4, boolean z5, um3 um3Var, List list2, List list3, rd5 rd5Var, Map map, List list4, pd5 pd5Var) {
-        super(str, list, z3);
-        long j6;
-        this.f66316d = i;
-        this.f66320h = j2;
-        this.f66319g = z;
-        this.f66321i = z2;
-        this.f66322j = i2;
-        this.f66323k = j3;
-        this.f66324l = i3;
-        this.f66325m = j4;
-        this.f66326n = j5;
-        this.f66327o = z4;
-        this.f66328p = z5;
-        this.f66329q = um3Var;
-        this.f66330r = bl5.m2953q(list2);
-        this.f66331s = bl5.m2953q(list3);
-        this.f66332t = fl5.m7684a(map);
-        this.f66335w = bl5.m2953q(list4);
-        this.f66336x = pd5Var;
-        if (!list3.isEmpty()) {
-            nd5 nd5Var = (nd5) gle.m9684b(list3);
-            j6 = nd5Var.f59549e + nd5Var.f59547c;
-            this.f66333u = j6;
-        } else if (list2.isEmpty()) {
-            this.f66333u = 0L;
-            j6 = 0;
-        } else {
-            pd5 pd5Var2 = (pd5) gle.m9684b(list2);
-            j6 = pd5Var2.f59549e + pd5Var2.f59547c;
-            this.f66333u = j6;
-        }
-        this.f66317e = j != -9223372036854775807L ? j >= 0 ? Math.min(j6, j) : Math.max(0L, j6 + j) : -9223372036854775807L;
-        this.f66318f = j >= 0;
-        this.f66334v = rd5Var;
+    public /* synthetic */ sd5(td5 td5Var) {
+        this.f69159a = td5Var;
     }
 
-    @Override // p000.ic4
-    /* renamed from: a */
-    public final Object mo11629a(List list) {
-        return this;
+    @Override // p000.swe
+    /* renamed from: f */
+    public final Boolean mo6465f(tre treVar, View view, Integer num, Float f, Float f2) {
+        int i = treVar.f73111d;
+        boolean z = false;
+        if (i != 0) {
+            td5 td5Var = this.f69159a;
+            String str = (String) td5Var.f71948c.get(i - 1);
+            AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(0, td5Var.f71947b, td5Var.getContext());
+            String m31732M0 = x96.m31732M0(2131751977, null);
+            DialogC1643ve dialogC1643ve = alertDialog$Builder.f52302a;
+            dialogC1643ve.f78612V = m31732M0;
+            dialogC1643ve.f78616X = x96.m31752a0(null, null, 2131751975, str);
+            alertDialog$Builder.m19728j(x96.m31732M0(2131751978, null), new vu3(td5Var, str, (byte) 10));
+            alertDialog$Builder.m19725g(x96.m31732M0(2131752532, null), null);
+            dialogC1643ve.show();
+            z = true;
+        }
+        return Boolean.valueOf(z);
+    }
+
+    @Override // p000.rwe
+    /* renamed from: k */
+    public final void mo5186k(Object obj, Object obj2, Number number, Serializable serializable, Serializable serializable2) {
+        int i = ((tre) obj).f73111d;
+        td5 td5Var = this.f69159a;
+        if (i == 0) {
+            ae5 m631a = ae5.m631a(td5Var.f71946a);
+            m631a.f1404f.clear();
+            m631a.m634d();
+            td5Var.f71951f.mo5498O(true);
+            return;
+        }
+        twe tweVar = td5Var.f71952h;
+        if (tweVar != null) {
+            tweVar.mo153a((String) td5Var.f71948c.get(i - 1));
+        }
     }
 }

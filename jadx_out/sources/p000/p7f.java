@@ -1,46 +1,45 @@
 package p000;
 
-import java.util.Collection;
-import java.util.Iterator;
-import java.util.Map;
+import org.telegram.messenger.voip.VoIPService;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class p7f implements Iterator {
+public final /* synthetic */ class p7f implements Runnable {
 
     /* renamed from: a */
-    public Map.Entry f56446a;
+    public final /* synthetic */ byte f58403a;
 
     /* renamed from: b */
-    public final /* synthetic */ Iterator f56447b;
+    public final /* synthetic */ VoIPService f58404b;
 
-    public p7f(h0f h0fVar, Iterator it) {
-        this.f56447b = it;
+    public /* synthetic */ p7f(VoIPService voIPService, byte b) {
+        this.f58403a = b;
+        this.f58404b = voIPService;
     }
 
-    @Override // java.util.Iterator
-    public final boolean hasNext() {
-        return this.f56447b.hasNext();
-    }
-
-    @Override // java.util.Iterator
-    public final Object next() {
-        Map.Entry entry = (Map.Entry) this.f56447b.next();
-        this.f56446a = entry;
-        return entry.getKey();
-    }
-
-    @Override // java.util.Iterator
-    public final void remove() {
-        Map.Entry entry = this.f56446a;
-        if (!(entry != null)) {
-            wdb.m29485b("no calls to next() since the last call to remove()");
-            return;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f58403a;
+        VoIPService voIPService = this.f58404b;
+        switch (b) {
+            case 0:
+                voIPService.destroyConverting();
+                break;
+            case 1:
+                voIPService.lambda$updateConnectionState$79();
+                break;
+            case 2:
+                voIPService.lambda$updateConnectionState$80();
+                break;
+            case 3:
+                voIPService.lambda$playConnectedSound$85();
+                break;
+            case 4:
+                voIPService.lambda$onConnectionStateChanged$114();
+                break;
+            default:
+                voIPService.lambda$onConnectionStateChanged$115();
+                break;
         }
-        Collection collection = (Collection) entry.getValue();
-        this.f56447b.remove();
-        collection.size();
-        collection.clear();
-        this.f56446a = null;
     }
 }

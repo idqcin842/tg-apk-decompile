@@ -1,20 +1,20 @@
-.class public abstract Lyl7;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Lyl7;
+.super Ljava/lang/RuntimeException;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# direct methods
-.method public static a(Landroid/app/Notification$Action$Builder;Z)Landroid/app/Notification$Action$Builder;
+# instance fields
+.field public a:Ljava/lang/Throwable;
+
+
+# virtual methods
+.method public final getCause()Ljava/lang/Throwable;
     .locals 0
 
     .line 1
-    invoke-virtual {p0, p1}, Landroid/app/Notification$Action$Builder;->setAllowGeneratedReplies(Z)Landroid/app/Notification$Action$Builder;
+    iget-object p0, p0, Lyl7;->a:Ljava/lang/Throwable;
 
     .line 2
     .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
     return-object p0
 .end method

@@ -1,74 +1,48 @@
 package p000;
 
-import android.content.Intent;
-import android.os.Bundle;
-import android.os.CancellationSignal;
-import android.os.Parcel;
-import android.os.ResultReceiver;
-import androidx.credentials.playservices.CredentialProviderPlayServicesImpl;
-import java.util.LinkedHashSet;
-import java.util.concurrent.Executor;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class iy2 {
+public final /* synthetic */ class iy2 implements Runnable {
 
     /* renamed from: a */
-    public static final dy2 f31682a = new dy2();
+    public final /* synthetic */ byte f31584a;
 
     /* renamed from: b */
-    public static final LinkedHashSet f31683b;
+    public final /* synthetic */ ly2 f31585b;
 
     /* renamed from: c */
-    public static final boolean f31684c;
+    public final /* synthetic */ Throwable f31586c;
 
-    /* renamed from: d */
-    public static final /* synthetic */ int f31685d = 0;
-
-    static {
-        Integer[] numArr = {7, 20};
-        LinkedHashSet linkedHashSet = new LinkedHashSet(tg6.m25719a(2));
-        for (int i = 0; i < 2; i++) {
-            linkedHashSet.add(numArr[i]);
-        }
-        f31683b = linkedHashSet;
-        f31684c = true;
+    public /* synthetic */ iy2(ly2 ly2Var, Throwable th, byte b) {
+        this.f31584a = b;
+        this.f31585b = ly2Var;
+        this.f31586c = th;
     }
 
-    /* renamed from: a */
-    public static void m12268a(ResultReceiver resultReceiver, Intent intent, String str) {
-        resultReceiver.getClass();
-        intent.putExtra("TYPE", str);
-        intent.putExtra("ACTIVITY_REQUEST_CODE", f31684c ? 1 : 0);
-        intent.putExtra("RESULT_RECEIVER", m12270c(resultReceiver));
-        intent.setFlags(65536);
-    }
-
-    /* renamed from: b */
-    public static boolean m12269b(Bundle bundle, tn4 tn4Var, Executor executor, zx2 zx2Var, CancellationSignal cancellationSignal) {
-        executor.getClass();
-        zx2Var.getClass();
-        if (!bundle.getBoolean("FAILURE_RESPONSE")) {
-            return false;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f31584a;
+        Throwable th = this.f31586c;
+        ly2 ly2Var = this.f31585b;
+        switch (b) {
+            case 0:
+                xx2 xx2Var = ly2Var.f41942f;
+                if (xx2Var != null) {
+                    xx2Var.mo1694w(new jx2(new C0266e1((byte) 26), th.getMessage()));
+                    return;
+                } else {
+                    xq5.m32175c("callback");
+                    throw null;
+                }
+            default:
+                xx2 xx2Var2 = ly2Var.f41942f;
+                if (xx2Var2 != null) {
+                    xx2Var2.mo1694w(new nw2(th.getMessage(), (byte) 2));
+                    return;
+                } else {
+                    xq5.m32175c("callback");
+                    throw null;
+                }
         }
-        Object invoke = tn4Var.invoke(bundle.getString("EXCEPTION_TYPE"), bundle.getString("EXCEPTION_MESSAGE"));
-        CredentialProviderPlayServicesImpl.Companion.getClass();
-        if (wy2.m29957a(cancellationSignal)) {
-            return true;
-        }
-        executor.execute(new ms2((Object) zx2Var, invoke, (byte) 14));
-        return true;
-    }
-
-    /* renamed from: c */
-    public static ResultReceiver m12270c(ResultReceiver resultReceiver) {
-        Parcel obtain = Parcel.obtain();
-        obtain.getClass();
-        resultReceiver.getClass();
-        resultReceiver.writeToParcel(obtain, 0);
-        obtain.setDataPosition(0);
-        ResultReceiver resultReceiver2 = (ResultReceiver) ResultReceiver.CREATOR.createFromParcel(obtain);
-        obtain.recycle();
-        return resultReceiver2;
     }
 }

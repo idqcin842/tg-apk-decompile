@@ -1,17 +1,18 @@
 package p000;
 
-import android.text.Spannable;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class zte {
+public final class zte extends UnsupportedOperationException {
+
     /* renamed from: a */
-    public static void m32651a(Spannable spannable, Object obj, int i, int i2) {
-        for (Object obj2 : spannable.getSpans(i, i2, obj.getClass())) {
-            if (spannable.getSpanStart(obj2) == i && spannable.getSpanEnd(obj2) == i2 && spannable.getSpanFlags(obj2) == 33) {
-                spannable.removeSpan(obj2);
-            }
-        }
-        spannable.setSpan(obj, i, i2, 33);
+    public final v54 f94280a;
+
+    public zte(v54 v54Var) {
+        this.f94280a = v54Var;
+    }
+
+    @Override // java.lang.Throwable
+    public final String getMessage() {
+        return "Missing ".concat(String.valueOf(this.f94280a));
     }
 }

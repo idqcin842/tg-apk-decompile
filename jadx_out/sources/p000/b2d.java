@@ -1,25 +1,26 @@
 package p000;
 
-import android.os.Bundle;
-import android.os.Parcel;
-import android.os.Parcelable;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class b2d extends h1d {
-    @Override // p000.h1d
-    /* renamed from: a */
-    public final boolean mo2192a(int i, Parcel parcel, Parcel parcel2, int i2) {
-        if (i != 2) {
-            return false;
-        }
-        Parcelable.Creator creator = Bundle.CREATOR;
-        Bundle bundle = (Bundle) m1d.m15286a(parcel);
-        m1d.m15287b(parcel);
-        mo2193b(bundle);
-        return true;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class b2d extends z1d {
+    public int count;
+
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.savedDialogsNotModified";
     }
 
-    /* renamed from: b */
-    public abstract void mo2193b(Bundle bundle);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.count = inputSerializedData.readInt32(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1071681560);
+        outputSerializedData.writeInt32(this.count);
+    }
 }

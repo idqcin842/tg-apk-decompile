@@ -1,6 +1,6 @@
 .class public abstract Lorg/telegram/tgnet/TLRPC$MessageReplyHeader;
 .super Lorg/telegram/tgnet/TLObject;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -19,7 +19,7 @@
 
 .field public forum_topic:Z
 
-.field public peer:Lorg/telegram/tgnet/TLRPC$Peer;
+.field public peer:Lu6c;
 
 .field public poll_option:[B
 
@@ -49,7 +49,7 @@
 
 .field public quote_text:Ljava/lang/String;
 
-.field public reply_from:Lorg/telegram/tgnet/TLRPC$MessageFwdHeader;
+.field public reply_from:Lz3c;
 
 .field public reply_media:Lorg/telegram/tgnet/TLRPC$MessageMedia;
 
@@ -57,7 +57,7 @@
 
 .field public reply_to_msg_id:I
 
-.field public reply_to_peer_id:Lorg/telegram/tgnet/TLRPC$Peer;
+.field public reply_to_peer_id:Lu6c;
 
 .field public reply_to_random_id:J
 

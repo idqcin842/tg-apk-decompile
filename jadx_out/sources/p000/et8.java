@@ -1,104 +1,45 @@
 package p000;
 
 import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.RectF;
 import android.view.View;
-import android.widget.FrameLayout;
-import android.widget.TextView;
-import org.telegram.tgnet.TLObject;
+import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class et8 extends FrameLayout {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class et8 extends sre {
 
-    /* renamed from: a */
-    public final /* synthetic */ gt8 f16268a;
+    /* renamed from: b */
+    public static final /* synthetic */ int f16337b = 0;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public et8(gt8 gt8Var, Context context) {
-        super(context);
-        this.f16268a = gt8Var;
+    static {
+        sre.m27314h(new et8());
     }
 
-    @Override // android.view.ViewGroup
-    public final boolean drawChild(Canvas canvas, View view, long j) {
-        gt8 gt8Var = this.f16268a;
-        ce4 ce4Var = gt8Var.f24871M;
-        RectF rectF = gt8Var.f24872N;
-        RectF rectF2 = gt8Var.f24873O;
-        pnc pncVar = gt8Var.f24890r;
-        if (view == pncVar && gt8Var.f24869K > 0.0f) {
-            rectF2.set(0.0f, 0.0f, pncVar.getWidth(), pncVar.getHeight());
-            pncVar.getMatrix().mapRect(rectF2);
-            rectF2.offset(pncVar.getLeft(), pncVar.getTop());
-            rectF2.inset(-AbstractC1097nl.m16645M(4.0f), -AbstractC1097nl.m16645M(4.0f));
-            float m16645M = AbstractC1097nl.m16645M(28.0f);
-            if (rectF2.top < gt8Var.f24869K + m16645M && rectF2.intersect(0.0f, 0.0f, getWidth(), getHeight())) {
-                int saveLayer = canvas.saveLayer(rectF2, null);
-                boolean drawChild = super.drawChild(canvas, view, j);
-                rectF.set(rectF2.left, rectF2.top, rectF2.right, Math.min(rectF2.bottom, gt8Var.f24869K));
-                if (rectF.height() > 0.0f) {
-                    canvas.drawRect(rectF, ce4Var.m3995w(1.0f, 1));
-                }
-                float f = rectF2.left;
-                float f2 = gt8Var.f24869K;
-                rectF.set(f, f2, rectF2.right, m16645M + f2);
-                ce4Var.m3992t(canvas, rectF, 1, 1.0f);
-                canvas.restoreToCount(saveLayer);
-                return drawChild;
-            }
+    @Override // p000.sre
+    /* renamed from: b */
+    public final void mo181b(View view, tre treVar, boolean z, dte dteVar, ite iteVar) {
+        c56 c56Var = (c56) view;
+        c56Var.setGravity(treVar.f73100A);
+        Object obj = treVar.f73108I;
+        if (obj instanceof Integer) {
+            int intValue = ((Integer) obj).intValue();
+            Object obj2 = treVar.f73107H;
+            z8e.m33887W(c56Var, intValue, obj2 instanceof s7e ? (s7e) obj2 : null);
+        } else {
+            y8e y8eVar = z8e.f92797a;
+            c56Var.setTag(R.id.theme_bind, null);
+            c56Var.setTextColor((int) treVar.f73102C);
         }
-        return super.drawChild(canvas, view, j);
+        c56Var.setTextSize(1, treVar.f73101B);
+        c56Var.setTypeface(treVar.f73125r ? AbstractC0361gm.m8940o() : null);
+        int i = treVar.f73116i;
+        c56Var.setPadding(i, 0, i, treVar.f73118k);
+        c56Var.setText(treVar.f73120m);
     }
 
-    @Override // android.widget.FrameLayout, android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
-        gt8 gt8Var = this.f16268a;
-        TextView textView = gt8Var.f24893x;
-        to8 to8Var = gt8Var.f24892w;
-        pnc pncVar = gt8Var.f24890r;
-        getLocationOnScreen(gt8Var.f24881W);
-        int i5 = gt8Var.f24867I.f84284a;
-        int width = getWidth();
-        xm5 xm5Var = gt8Var.f24867I;
-        int m2817f = bi8.m2817f(width - xm5Var.f84284a, xm5Var.f84286c, 2, i5);
-        int height = ((getHeight() - gt8Var.f24867I.f84287d) - AbstractC1097nl.m16645M(16.0f)) - (gt8Var.m9821c() ? to8Var.getMeasuredHeight() : 0);
-        to8Var.layout(m2817f - (to8Var.getMeasuredWidth() / 2), height, ((to8Var.getMeasuredWidth() + 1) / 2) + m2817f, to8Var.getMeasuredHeight() + height);
-        int m16645M = AbstractC1097nl.m16645M(36.0f) + Math.max(gt8Var.f24867I.f84285b, AbstractC1097nl.f46111m);
-        textView.layout(m2817f - (textView.getMeasuredWidth() / 2), m16645M, ((textView.getMeasuredWidth() + 1) / 2) + m2817f, textView.getMeasuredHeight() + m16645M);
-        gt8Var.m9822d();
-        int measuredHeight = (textView.getVisibility() == 0 ? textView.getMeasuredHeight() + AbstractC1097nl.m16645M(12.0f) : 0) + AbstractC1097nl.m16645M(24.0f) + Math.max(gt8Var.f24867I.f84285b, AbstractC1097nl.f46111m);
-        int max = Math.max(measuredHeight, Math.min(Math.max(measuredHeight, (height - AbstractC1097nl.m16645M(24.0f)) - pncVar.getMeasuredHeight()), (getHeight() - pncVar.getMeasuredHeight()) / 2));
-        int measuredWidth = m2817f - (pncVar.getMeasuredWidth() / 2);
-        pncVar.layout(measuredWidth, max, pncVar.getMeasuredWidth() + measuredWidth, pncVar.getMeasuredHeight() + max);
-        gt8Var.f24891s.layout(0, 0, getWidth(), getHeight());
-        gt8Var.f24889n.layout(0, 0, getWidth(), getHeight());
-        ai0.m975d(gt8Var.f24864F, this);
-        gt8Var.m9823e();
-    }
-
-    @Override // android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        int size = View.MeasureSpec.getSize(i);
-        int size2 = View.MeasureSpec.getSize(i2);
-        setMeasuredDimension(size, size2);
-        gt8 gt8Var = this.f16268a;
-        pnc pncVar = gt8Var.f24890r;
-        xm5 xm5Var = gt8Var.f24867I;
-        int max = Math.max(1, (size - xm5Var.f84284a) - xm5Var.f84286c);
-        gt8Var.f24892w.measure(View.MeasureSpec.makeMeasureSpec(Math.max(1, max - AbstractC1097nl.m16645M(24.0f)), TLObject.FLAG_31), View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(60.0f), TLObject.FLAG_30));
-        TextView textView = gt8Var.f24893x;
-        textView.measure(View.MeasureSpec.makeMeasureSpec(Math.max(1, max - AbstractC1097nl.m16645M(48.0f)), TLObject.FLAG_31), 0);
-        int min = Math.min(AbstractC1097nl.m16645M(420.0f), Math.max(1, max - AbstractC1097nl.m16645M(24.0f)));
-        int max2 = Math.max(1, (((size2 - Math.max(gt8Var.f24867I.f84285b, AbstractC1097nl.f46111m)) - gt8Var.f24867I.f84287d) - AbstractC1097nl.m16645M(gt8Var.m9821c() ? 120.0f : 48.0f)) - (textView.getVisibility() == 0 ? textView.getMeasuredHeight() + AbstractC1097nl.m16645M(12.0f) : 0));
-        pncVar.measure(View.MeasureSpec.makeMeasureSpec(min, TLObject.FLAG_30), 0);
-        if (pncVar.getMeasuredHeight() > max2) {
-            int paddingRight = pncVar.getPaddingRight() + pncVar.getPaddingLeft();
-            int paddingBottom = pncVar.getPaddingBottom() + pncVar.getPaddingTop();
-            pncVar.measure(View.MeasureSpec.makeMeasureSpec(Math.max(1, Math.round((Math.max(0, max2 - paddingBottom) * (min - paddingRight)) / Math.max(1, pncVar.getMeasuredHeight() - paddingBottom)) + paddingRight), TLObject.FLAG_30), 0);
-        }
-        gt8Var.f24891s.measure(View.MeasureSpec.makeMeasureSpec(size, TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(size2, TLObject.FLAG_30));
-        gt8Var.f24889n.measure(View.MeasureSpec.makeMeasureSpec(size, TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(size2, TLObject.FLAG_30));
+    @Override // p000.sre
+    /* renamed from: d */
+    public final View mo182d(Context context, o59 o59Var, int i, s7e s7eVar) {
+        return new C0285ek(context, null, (byte) 9);
     }
 }

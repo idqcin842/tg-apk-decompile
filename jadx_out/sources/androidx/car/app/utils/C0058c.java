@@ -1,34 +1,34 @@
 package androidx.car.app.utils;
 
 import android.graphics.Rect;
-import p000.d79;
+import p000.j89;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: androidx.car.app.utils.c */
 /* loaded from: classes.dex */
-public final /* synthetic */ class C0058c implements d79 {
+public final /* synthetic */ class C0058c implements j89 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f2768a;
+    public final /* synthetic */ byte f2444a;
 
     /* renamed from: b */
-    public final /* synthetic */ RemoteUtils$SurfaceCallbackStub f2769b;
+    public final /* synthetic */ RemoteUtils$SurfaceCallbackStub f2445b;
 
     /* renamed from: c */
-    public final /* synthetic */ Rect f2770c;
+    public final /* synthetic */ Rect f2446c;
 
     public /* synthetic */ C0058c(RemoteUtils$SurfaceCallbackStub remoteUtils$SurfaceCallbackStub, Rect rect, byte b) {
-        this.f2768a = b;
-        this.f2769b = remoteUtils$SurfaceCallbackStub;
-        this.f2770c = rect;
+        this.f2444a = b;
+        this.f2445b = remoteUtils$SurfaceCallbackStub;
+        this.f2446c = rect;
     }
 
-    @Override // p000.d79
+    @Override // p000.j89
     /* renamed from: a */
-    public final Object mo1388a() {
-        byte b = this.f2768a;
-        Rect rect = this.f2770c;
-        RemoteUtils$SurfaceCallbackStub remoteUtils$SurfaceCallbackStub = this.f2769b;
+    public final Object mo1123a() {
+        byte b = this.f2444a;
+        Rect rect = this.f2446c;
+        RemoteUtils$SurfaceCallbackStub remoteUtils$SurfaceCallbackStub = this.f2445b;
         switch (b) {
             case 0:
                 return remoteUtils$SurfaceCallbackStub.lambda$onVisibleAreaChanged$1(rect);

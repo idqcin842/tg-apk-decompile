@@ -1,42 +1,56 @@
-.class public final Lor6;
-.super Lj59;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lor6;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final v:Landroid/widget/TextView;
+.field public final synthetic a:Lqr6;
+
+.field public final synthetic b:Landroid/media/metrics/PlaybackStateEvent;
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/View;)V
-    .locals 1
+.method public synthetic constructor <init>(Lqr6;Landroid/media/metrics/PlaybackStateEvent;)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0, p1}, Lj59;-><init>(Landroid/view/View;)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    const v0, 0x7f09010d
+    iput-object p1, p0, Lor6;->a:Lqr6;
 
     .line 5
     .line 6
+    iput-object p2, p0, Lor6;->b:Landroid/media/metrics/PlaybackStateEvent;
+
     .line 7
-    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
     .line 8
-    .line 9
-    .line 10
-    move-result-object p1
+    return-void
+.end method
 
-    .line 11
-    check-cast p1, Landroid/widget/TextView;
 
-    .line 12
-    .line 13
-    iput-object p1, p0, Lor6;->v:Landroid/widget/TextView;
+# virtual methods
+.method public final run()V
+    .locals 1
 
-    .line 14
-    .line 15
+    .line 1
+    iget-object v0, p0, Lor6;->a:Lqr6;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lor6;->b:Landroid/media/metrics/PlaybackStateEvent;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p0}, Lqr6;->k(Landroid/media/metrics/PlaybackStateEvent;)V
+
+    .line 6
+    .line 7
+    .line 8
     return-void
 .end method

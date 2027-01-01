@@ -1,155 +1,117 @@
 .class public final synthetic Loe3;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lpd;
+.implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final synthetic a:Lpg3;
 
-.field public final synthetic b:Lpe3;
+.field public final synthetic b:J
+
+.field public final synthetic c:Ljava/lang/String;
+
+.field public final synthetic d:J
 
 
 # direct methods
-.method public synthetic constructor <init>(Lpe3;B)V
+.method public synthetic constructor <init>(Lpg3;JLjava/lang/String;J)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Loe3;->a:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Loe3;->b:Lpe3;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Loe3;->a:Lpg3;
 
+    .line 5
     .line 6
+    iput-wide p2, p0, Loe3;->b:J
+
     .line 7
     .line 8
+    iput-object p4, p0, Loe3;->c:Ljava/lang/String;
+
+    .line 9
+    .line 10
+    iput-wide p5, p0, Loe3;->d:J
+
+    .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final p(Lsd;I)V
-    .locals 0
+.method public final onClick(Landroid/view/View;)V
+    .locals 10
 
     .line 1
-    iget-byte p1, p0, Loe3;->a:B
+    new-instance v0, Lzva;
 
     .line 2
     .line 3
-    iget-object p0, p0, Loe3;->b:Lpe3;
+    iget-object p1, p0, Loe3;->a:Lpg3;
 
     .line 4
     .line 5
-    packed-switch p1, :pswitch_data_0
+    invoke-virtual {p1}, Lorg/telegram/ui/ActionBar/e;->getParentActivity()Landroid/app/Activity;
 
     .line 6
     .line 7
     .line 8
-    iget-object p0, p0, Lpe3;->a:Lgf3;
+    move-result-object v1
 
     .line 9
-    .line 10
-    iget-object p1, p0, Lgf3;->D0:Lne3;
+    invoke-virtual {p1}, Lorg/telegram/ui/ActionBar/e;->getResourceProvider()Ls7e;
 
+    .line 10
     .line 11
     .line 12
-    iget-object p1, p1, Lbv9;->e0:Luu9;
+    move-result-object v2
 
     .line 13
-    .line 14
-    invoke-virtual {p1}, Lfh3;->O()Z
+    new-instance v7, Lrd3;
 
+    .line 14
     .line 15
+    const/16 v3, 0x15
+
     .line 16
     .line 17
-    move-result p1
+    invoke-direct {v7, p1, v3}, Lrd3;-><init>(Lpg3;B)V
 
     .line 18
-    iget-object p0, p0, Lgf3;->D0:Lne3;
-
     .line 19
     .line 20
-    if-eqz p1, :cond_0
+    iget-wide v3, p0, Loe3;->b:J
 
     .line 21
     .line 22
-    iget-object p0, p0, Lbv9;->e0:Luu9;
+    const/4 v5, 0x2
 
     .line 23
-    .line 24
-    invoke-virtual {p0}, Lfh3;->E()V
+    iget-object v6, p0, Loe3;->c:Ljava/lang/String;
 
+    .line 24
     .line 25
+    iget-wide v8, p0, Loe3;->d:J
+
     .line 26
     .line 27
-    goto :goto_0
+    invoke-direct/range {v0 .. v9}, Lzva;-><init>(Landroid/content/Context;Ls7e;JILjava/lang/String;Ljava/lang/Runnable;J)V
 
     .line 28
-    :cond_0
-    iget-object p0, p0, Lbv9;->e0:Luu9;
-
     .line 29
     .line 30
-    iget-object p1, p0, Lfh3;->k0:Lyg3;
+    invoke-virtual {v0}, Lzva;->show()V
 
     .line 31
     .line 32
-    invoke-virtual {p1}, Lgt9;->c()V
-
     .line 33
-    .line 34
-    .line 35
-    iget-object p1, p0, Lfh3;->K:Ljava/util/ArrayList;
-
-    .line 36
-    .line 37
-    invoke-virtual {p1}, Ljava/util/ArrayList;->clear()V
-
-    .line 38
-    .line 39
-    .line 40
-    invoke-virtual {p0}, Luu9;->f()V
-
-    .line 41
-    .line 42
-    .line 43
-    :goto_0
     return-void
-
-    .line 44
-    :pswitch_0
-    iget-object p0, p0, Lpe3;->a:Lgf3;
-
-    .line 45
-    .line 46
-    iget-object p0, p0, Lgf3;->D0:Lne3;
-
-    .line 47
-    .line 48
-    iget-object p0, p0, Lbv9;->e0:Luu9;
-
-    .line 49
-    .line 50
-    invoke-virtual {p0}, Lfh3;->E()V
-
-    .line 51
-    .line 52
-    .line 53
-    return-void
-
-    .line 54
-    nop
-
-    .line 55
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

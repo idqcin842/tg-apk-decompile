@@ -1,70 +1,28 @@
 package p000;
 
-import android.content.Context;
-import android.view.MotionEvent;
-import android.view.View;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class d17 extends zec {
+public final class d17 extends C0362gn {
 
-    /* renamed from: W */
-    public final /* synthetic */ y17 f10917W;
+    /* renamed from: a */
+    public final /* synthetic */ e17 f10390a;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public d17(y17 y17Var, Context context, u17 u17Var) {
-        super(context, u17Var);
-        this.f10917W = y17Var;
+    public d17(e17 e17Var, TLRPC.Document document, Paint.FontMetricsInt fontMetricsInt) {
+        super(document, fontMetricsInt);
+        this.f10390a = e17Var;
     }
 
-    @Override // p000.zec, android.view.View
-    public final boolean onTouchEvent(MotionEvent motionEvent) {
-        boolean z;
-        int i = 0;
-        while (true) {
-            View[] viewArr = this.f10917W.f85586f.f90030e;
-            if (i >= viewArr.length) {
-                z = false;
-                break;
-            }
-            View view = viewArr[i];
-            if (view != null) {
-                s17 s17Var = (s17) view;
-                if (s17Var.f65161a == 0) {
-                    z = s17Var.f65169e.f76145i;
-                    break;
-                }
-            }
-            i++;
-        }
-        if (z) {
-            return false;
-        }
-        return mo13735B(motionEvent);
-    }
-
-    @Override // p000.zec
-    /* renamed from: u */
-    public final void mo3352u() {
-        View view = this.f90030e[0];
-        if (view instanceof s17) {
-            ((s17) view).f65169e.m27595U();
-        }
-    }
-
-    @Override // p000.zec
-    /* renamed from: w */
-    public final void mo3353w(boolean z) {
-        y17 y17Var = this.f10917W;
-        y17Var.f85585e.setSelectedTab(y17Var.f85586f.getPositionAnimated());
-        View[] viewArr = this.f90030e;
-        View view = viewArr[0];
-        if (view instanceof s17) {
-            ((s17) view).f65169e.m27588F();
-        }
-        View view2 = viewArr[1];
-        if (view2 instanceof s17) {
-            ((s17) view2).f65169e.m27588F();
-        }
+    @Override // p000.C0362gn, android.text.style.ReplacementSpan
+    public final void draw(Canvas canvas, CharSequence charSequence, int i, int i2, float f, int i3, int i4, int i5, Paint paint) {
+        e17 e17Var = this.f10390a;
+        int i6 = e17Var.f14049H;
+        int i7 = i5 + i3;
+        int i8 = this.measuredSize;
+        e17Var.f14063c.set((int) f, tj8.m27891g(i7, i8, 2, i6), (int) (f + i8), ((i7 + i8) / 2) + i6);
     }
 }

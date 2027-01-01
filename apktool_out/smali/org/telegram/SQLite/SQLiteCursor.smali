@@ -1,6 +1,6 @@
 .class public Lorg/telegram/SQLite/SQLiteCursor;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -488,7 +488,7 @@
     .line 18
     .line 19
     :try_start_0
-    sget-boolean v2, Lcy0;->a:Z
+    sget-boolean v2, Luy0;->a:Z
 
     .line 20
     .line 21
@@ -500,7 +500,7 @@
 
     .line 24
     .line 25
-    invoke-static {v2}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v2}, Lu94;->b(Ljava/lang/String;)V
 
     .line 26
     .line 27
@@ -544,7 +544,7 @@
     move-exception v2
 
     .line 44
-    invoke-static {v2}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v2}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 45
     .line 46
@@ -669,32 +669,36 @@
     move-result p1
 
     .line 13
-    invoke-interface {p2, p0, p1, p3}, Lorg/telegram/tgnet/Vector$TLDeserializer;->deserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+    invoke-interface {p2, p0, p1, p3}, Lorg/telegram/tgnet/Vector$TLDeserializer;->deserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Ljava/lang/Object;
 
     .line 14
     .line 15
     .line 16
     move-result-object p1
+
+    .line 17
+    check-cast p1, Lorg/telegram/tgnet/TLObject;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 17
-    invoke-virtual {p0}, Lorg/telegram/tgnet/NativeByteBuffer;->reuse()V
-
     .line 18
     .line 19
+    invoke-virtual {p0}, Lorg/telegram/tgnet/NativeByteBuffer;->reuse()V
+
     .line 20
+    .line 21
+    .line 22
     return-object p1
 
-    .line 21
+    .line 23
     :catchall_0
     move-exception p1
 
-    .line 22
+    .line 24
     invoke-virtual {p0}, Lorg/telegram/tgnet/NativeByteBuffer;->reuse()V
 
-    .line 23
-    .line 24
     .line 25
+    .line 26
+    .line 27
     throw p1
 .end method

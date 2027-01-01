@@ -1,69 +1,39 @@
 package p000;
 
-import android.os.Process;
-import java.util.ArrayDeque;
-import java.util.Deque;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class cq9 implements Runnable {
+public final class cq9 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f9929a;
+    public String f9626a;
 
     /* renamed from: b */
-    public final Runnable f9930b;
+    public String f9627b;
 
-    public /* synthetic */ cq9(Runnable runnable, byte b) {
-        this.f9929a = b;
-        this.f9930b = runnable;
-    }
+    /* renamed from: c */
+    public String f9628c;
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f9929a;
-        Runnable runnable = this.f9930b;
-        switch (b) {
-            case 0:
-                try {
-                    runnable.run();
-                    break;
-                } catch (Exception e) {
-                    xme.m30847b("Executor", "Background execution failure.", e);
-                    return;
-                }
-            case 1:
-                runnable.run();
-                break;
-            case 2:
-                Process.setThreadPriority(0);
-                runnable.run();
-                break;
-            case 3:
-                Deque deque = (Deque) rc7.f62832b.get();
-                vqe.m27774h(deque);
-                deque.add(runnable);
-                if (deque.size() <= 1) {
-                    do {
-                        runnable.run();
-                        deque.removeFirst();
-                        runnable = (Runnable) deque.peekFirst();
-                    } while (runnable != null);
-                }
-                break;
-            default:
-                rc7.f62832b.set(new ArrayDeque());
-                runnable.run();
-                break;
-        }
-    }
+    /* renamed from: d */
+    public int f9629d;
+
+    /* renamed from: e */
+    public int f9630e;
 
     public final String toString() {
-        switch (this.f9929a) {
-            case 1:
-                return this.f9930b.toString();
-            default:
-                return super.toString();
+        StringBuilder sb = new StringBuilder();
+        sb.append(this.f9626a);
+        sb.append(",");
+        String str = this.f9627b;
+        if (str == null) {
+            str = "";
         }
+        sb.append(str);
+        sb.append(",");
+        sb.append(this.f9630e);
+        sb.append(",");
+        sb.append(this.f9628c);
+        sb.append(",");
+        sb.append(this.f9629d);
+        return sb.toString();
     }
 }

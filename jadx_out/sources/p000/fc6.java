@@ -1,51 +1,93 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class fc6 implements Runnable {
+import sun.misc.Unsafe;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public class fc6 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f18113a;
+    public static final /* synthetic */ long f18027a = AbstractC0962jy.f35513a.objectFieldOffset(fc6.class.getDeclaredField("_cur$volatile"));
+    private volatile /* synthetic */ Object _cur$volatile = new hc6(8, false);
 
-    /* renamed from: b */
-    public final /* synthetic */ gc6 f18114b;
-
-    public /* synthetic */ fc6(gc6 gc6Var, byte b) {
-        this.f18113a = b;
-        this.f18114b = gc6Var;
+    /* renamed from: a */
+    public final boolean m6925a(Runnable runnable) {
+        fc6 fc6Var;
+        while (true) {
+            Unsafe unsafe = AbstractC0962jy.f35513a;
+            long j = f18027a;
+            hc6 hc6Var = (hc6) unsafe.getObjectVolatile(this, j);
+            int m10350a = hc6Var.m10350a(runnable);
+            if (m10350a == 0) {
+                return true;
+            }
+            if (m10350a == 1) {
+                hc6 m10352c = hc6Var.m10352c();
+                while (true) {
+                    Unsafe unsafe2 = AbstractC0962jy.f35513a;
+                    fc6Var = this;
+                    if (!unsafe2.compareAndSwapObject(fc6Var, f18027a, hc6Var, m10352c) && unsafe2.getObjectVolatile(fc6Var, j) == hc6Var) {
+                        this = fc6Var;
+                    }
+                }
+            } else {
+                if (m10350a == 2) {
+                    return false;
+                }
+                fc6Var = this;
+            }
+            this = fc6Var;
+        }
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f18113a;
-        gc6 gc6Var = this.f18114b;
-        switch (b) {
-            case 0:
-                hc6 hc6Var = gc6Var.f22077d;
-                if (gc6Var.f22075b) {
-                    boolean z = hc6Var.f26611M;
-                    hz8 hz8Var = hc6Var.f26610L;
-                    ef1 ef1Var = hc6Var.f26623n;
-                    if (z && System.currentTimeMillis() - gc6Var.f22074a >= 10000) {
-                        ef1Var.setAnimation(hz8Var);
-                        hz8Var.m11201J(0, false, false);
-                        hz8Var.f28526u0 = new fc6(gc6Var, (byte) 1);
-                        ef1Var.m14529d();
-                        gc6Var.f22074a = System.currentTimeMillis();
-                    }
-                    ef1Var.postDelayed(gc6Var.f22076c, 1000L);
-                    break;
+    /* renamed from: b */
+    public final void m6926b() {
+        fc6 fc6Var;
+        while (true) {
+            Unsafe unsafe = AbstractC0962jy.f35513a;
+            long j = f18027a;
+            hc6 hc6Var = (hc6) unsafe.getObjectVolatile(this, j);
+            if (hc6Var.m10351b()) {
+                return;
+            }
+            hc6 m10352c = hc6Var.m10352c();
+            while (true) {
+                fc6Var = this;
+                if (!AbstractC0962jy.f35513a.compareAndSwapObject(fc6Var, f18027a, hc6Var, m10352c) && AbstractC0962jy.f35513a.getObjectVolatile(fc6Var, j) == hc6Var) {
+                    this = fc6Var;
                 }
-                break;
-            case 1:
-                AbstractC1097nl.m16739e3(new fc6(gc6Var, (byte) 2));
-                break;
-            default:
-                hc6 hc6Var2 = gc6Var.f22077d;
-                hz8 hz8Var2 = hc6Var2.f26609K;
-                hz8Var2.m11201J(0, false, false);
-                hc6Var2.f26623n.setAnimation(hz8Var2);
-                break;
+            }
+            this = fc6Var;
+        }
+    }
+
+    /* renamed from: c */
+    public final int m6927c() {
+        hc6 hc6Var = (hc6) AbstractC0962jy.f35513a.getObjectVolatile(this, f18027a);
+        hc6Var.getClass();
+        long longVolatile = AbstractC0962jy.f35513a.getLongVolatile(hc6Var, hc6.f26472g);
+        return (((int) ((longVolatile & 1152921503533105152L) >> 30)) - ((int) (1073741823 & longVolatile))) & 1073741823;
+    }
+
+    /* renamed from: d */
+    public final Object m6928d() {
+        fc6 fc6Var;
+        while (true) {
+            Unsafe unsafe = AbstractC0962jy.f35513a;
+            long j = f18027a;
+            hc6 hc6Var = (hc6) unsafe.getObjectVolatile(this, j);
+            Object m10353d = hc6Var.m10353d();
+            if (m10353d != hc6.f26470e) {
+                return m10353d;
+            }
+            hc6 m10352c = hc6Var.m10352c();
+            while (true) {
+                fc6Var = this;
+                if (!AbstractC0962jy.f35513a.compareAndSwapObject(fc6Var, f18027a, hc6Var, m10352c) && AbstractC0962jy.f35513a.getObjectVolatile(fc6Var, j) == hc6Var) {
+                    this = fc6Var;
+                }
+            }
+            this = fc6Var;
         }
     }
 }

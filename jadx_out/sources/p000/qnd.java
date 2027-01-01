@@ -1,46 +1,42 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class qnd extends AbstractC0005a4 {
-    public static final Parcelable.Creator<qnd> CREATOR = new ypd((byte) 15);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class qnd extends TLMethod {
+    public sxb bot;
+    private int flags;
+    public wsb geo_point;
+    public String offset;
+    public gub peer;
+    public String query;
 
-    /* renamed from: a */
-    public final long f60277a;
-
-    /* renamed from: b */
-    public final ab5[] f60278b;
-
-    /* renamed from: c */
-    public final int f60279c;
-
-    /* renamed from: d */
-    public final boolean f60280d;
-
-    public qnd(long j, ab5[] ab5VarArr, int i, boolean z) {
-        this.f60277a = j;
-        this.f60278b = ab5VarArr;
-        this.f60280d = z;
-        if (z) {
-            this.f60279c = i;
-        } else {
-            this.f60279c = -1;
-        }
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return dzc.TLdeserialize(inputSerializedData, i, z);
     }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29787q(parcel, 2, 8);
-        parcel.writeLong(this.f60277a);
-        wse.m29785o(parcel, 3, this.f60278b, i);
-        wse.m29787q(parcel, 4, 4);
-        parcel.writeInt(this.f60279c);
-        wse.m29787q(parcel, 5, 4);
-        parcel.writeInt(this.f60280d ? 1 : 0);
-        wse.m29789s(parcel, m29788r);
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.getInlineBotResults";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1364105629);
+        int flag = TLObject.setFlag(this.flags, 1, this.geo_point != null);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        this.bot.serializeToStream(outputSerializedData);
+        this.peer.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.geo_point.serializeToStream(outputSerializedData);
+        }
+        outputSerializedData.writeString(this.query);
+        outputSerializedData.writeString(this.offset);
     }
 }

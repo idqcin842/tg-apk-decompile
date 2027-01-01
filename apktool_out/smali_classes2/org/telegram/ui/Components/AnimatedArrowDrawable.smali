@@ -1,6 +1,6 @@
 .class public Lorg/telegram/ui/Components/AnimatedArrowDrawable;
 .super Landroid/graphics/drawable/Drawable;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
@@ -76,7 +76,7 @@
     .line 25
     .line 26
     .line 27
-    invoke-static {v2}, Lnl;->O(F)F
+    invoke-static {v2}, Lgm;->O(F)F
 
     .line 28
     .line 29
@@ -176,7 +176,7 @@
     const/high16 v1, 0x40000000    # 2.0f
 
     .line 69
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     move-result v1
 
@@ -314,7 +314,7 @@
 
     .line 28
     .line 29
-    invoke-static {v0}, Lnl;->O(F)F
+    invoke-static {v0}, Lgm;->O(F)F
 
     .line 30
     .line 31
@@ -325,7 +325,7 @@
     div-float/2addr v0, v1
 
     .line 34
-    invoke-static {v2}, Lnl;->O(F)F
+    invoke-static {v2}, Lgm;->O(F)F
 
     .line 35
     .line 36
@@ -343,7 +343,7 @@
     div-float/2addr v3, v1
 
     .line 42
-    invoke-static {v4}, Lnl;->O(F)F
+    invoke-static {v4}, Lgm;->O(F)F
 
     .line 43
     .line 44
@@ -440,7 +440,7 @@
 
     .line 87
     .line 88
-    invoke-static {v4}, Lnl;->M(F)I
+    invoke-static {v4}, Lgm;->M(F)I
 
     .line 89
     .line 90
@@ -455,7 +455,7 @@
 
     .line 94
     .line 95
-    invoke-static {v5}, Lnl;->M(F)I
+    invoke-static {v5}, Lgm;->M(F)I
 
     .line 96
     .line 97
@@ -466,7 +466,7 @@
     int-to-float v6, v6
 
     .line 100
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 101
     .line 102
@@ -496,7 +496,7 @@
 
     .line 113
     .line 114
-    invoke-static {v4}, Lnl;->M(F)I
+    invoke-static {v4}, Lgm;->M(F)I
 
     .line 115
     .line 116
@@ -507,7 +507,7 @@
     int-to-float v4, v4
 
     .line 119
-    invoke-static {v5}, Lnl;->M(F)I
+    invoke-static {v5}, Lgm;->M(F)I
 
     .line 120
     .line 121
@@ -518,7 +518,7 @@
     int-to-float v6, v6
 
     .line 124
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 125
     .line 126
@@ -544,7 +544,7 @@
 
     .line 135
     .line 136
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 137
     .line 138
@@ -555,7 +555,7 @@
     int-to-float v2, v2
 
     .line 141
-    invoke-static {v5}, Lnl;->M(F)I
+    invoke-static {v5}, Lgm;->M(F)I
 
     .line 142
     .line 143
@@ -566,7 +566,7 @@
     int-to-float v3, v3
 
     .line 146
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 147
     .line 148
@@ -596,7 +596,7 @@
 
     .line 158
     .line 159
-    invoke-static {v4}, Lnl;->M(F)I
+    invoke-static {v4}, Lgm;->M(F)I
 
     .line 160
     .line 161
@@ -611,7 +611,7 @@
 
     .line 165
     .line 166
-    invoke-static {v5}, Lnl;->M(F)I
+    invoke-static {v5}, Lgm;->M(F)I
 
     .line 167
     .line 168
@@ -626,7 +626,7 @@
 
     .line 172
     .line 173
-    invoke-static {v7}, Lnl;->M(F)I
+    invoke-static {v7}, Lgm;->M(F)I
 
     .line 174
     .line 175
@@ -643,7 +643,7 @@
     sub-float/2addr v6, v8
 
     .line 180
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 181
     .line 182
@@ -673,7 +673,7 @@
 
     .line 193
     .line 194
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 195
     .line 196
@@ -684,7 +684,7 @@
     int-to-float v3, v3
 
     .line 199
-    invoke-static {v5}, Lnl;->M(F)I
+    invoke-static {v5}, Lgm;->M(F)I
 
     .line 200
     .line 201
@@ -695,7 +695,7 @@
     int-to-float v4, v4
 
     .line 204
-    invoke-static {v7}, Lnl;->M(F)I
+    invoke-static {v7}, Lgm;->M(F)I
 
     .line 205
     .line 206
@@ -712,7 +712,7 @@
     add-float/2addr v6, v4
 
     .line 211
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 212
     .line 213
@@ -746,7 +746,7 @@
 
     .line 226
     .line 227
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 228
     .line 229
@@ -757,7 +757,7 @@
     int-to-float v3, v3
 
     .line 232
-    invoke-static {v5}, Lnl;->M(F)I
+    invoke-static {v5}, Lgm;->M(F)I
 
     .line 233
     .line 234
@@ -768,7 +768,7 @@
     int-to-float v4, v4
 
     .line 237
-    invoke-static {v7}, Lnl;->M(F)I
+    invoke-static {v7}, Lgm;->M(F)I
 
     .line 238
     .line 239
@@ -785,7 +785,7 @@
     sub-float/2addr v4, v5
 
     .line 244
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 245
     .line 246
@@ -987,7 +987,7 @@
 
     .line 7
     .line 8
-    invoke-static {p0}, Lnl;->M(F)I
+    invoke-static {p0}, Lgm;->M(F)I
 
     .line 9
     .line 10
@@ -1003,7 +1003,7 @@
 
     .line 14
     .line 15
-    invoke-static {p0}, Lnl;->M(F)I
+    invoke-static {p0}, Lgm;->M(F)I
 
     .line 16
     .line 17
@@ -1033,7 +1033,7 @@
 
     .line 7
     .line 8
-    invoke-static {p0}, Lnl;->M(F)I
+    invoke-static {p0}, Lgm;->M(F)I
 
     .line 9
     .line 10
@@ -1049,7 +1049,7 @@
 
     .line 14
     .line 15
-    invoke-static {p0}, Lnl;->M(F)I
+    invoke-static {p0}, Lgm;->M(F)I
 
     .line 16
     .line 17

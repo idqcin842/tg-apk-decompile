@@ -1,56 +1,48 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Matrix;
-import android.view.View;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class zf4 extends View {
-
-    /* renamed from: a */
-    public final /* synthetic */ byte f90058a;
-
-    /* renamed from: b */
-    public final /* synthetic */ dg4 f90059b;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ zf4(dg4 dg4Var, Context context, byte b) {
-        super(context);
-        this.f90058a = b;
-        this.f90059b = dg4Var;
-    }
-
-    @Override // android.view.View
-    public final void dispatchDraw(Canvas canvas) {
-        byte b = this.f90058a;
-        dg4 dg4Var = this.f90059b;
-        switch (b) {
-            case 0:
-                dg4Var.f12559q.reset();
-                dg4Var.m5606b(canvas, true);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public class zf4 extends u50 {
+    /* JADX WARN: Illegal instructions before constructor call */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public zf4(int i, String str) {
+        super(str, r0);
+        String str2;
+        switch (i) {
+            case 55501:
+                str2 = "The carrier associated with this SIM is not supported.";
+                break;
+            case 55502:
+                str2 = "Invalid digital credential response.";
+                break;
+            case 55503:
+                str2 = "Integrity check failed in an unexpected place.";
+                break;
+            case 55504:
+                str2 = "Preflight check failed - we could not mint a digital credentials request on the server.";
+                break;
+            case 55505:
+                str2 = "The API is not supported - this API with the specified parameters is not intended to be called at this time.";
+                break;
+            case 55506:
+                str2 = "The Android Credential Manager has failed unexpectedly.";
+                break;
+            case 55507:
+                str2 = "Invalid test number ID(s) - might be empty, expired or duplicated.";
+                break;
+            case 55508:
+                str2 = "Test session already enabled - `enableTestSession` should only be called once.";
+                break;
+            case 55509:
+                str2 = "An Activity context is required to call this API.";
                 break;
             default:
-                Matrix matrix = dg4Var.f12559q;
-                matrix.reset();
-                matrix.postTranslate(-getX(), (-getY()) + AbstractC1097nl.f46111m);
-                matrix.postScale(1.0f / getScaleX(), 1.0f / getScaleY(), getPivotX(), getPivotY());
-                dg4Var.m5606b(canvas, false);
+                str2 = "An unexpected error has occurred.";
                 break;
         }
-    }
-
-    @Override // android.view.View
-    public final void onMeasure(int i, int i2) {
-        switch (this.f90058a) {
-            case 0:
-                super.onMeasure(i, i2);
-                this.f90059b.m5610g();
-                break;
-            default:
-                super.onMeasure(i, i2);
-                break;
-        }
+        Throwable th = new Throwable(str2);
+        chh.m3696g(str, "Detail message must not be empty");
     }
 }

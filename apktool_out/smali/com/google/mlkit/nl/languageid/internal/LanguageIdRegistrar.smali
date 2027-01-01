@@ -1,6 +1,6 @@
 .class public Lcom/google/mlkit/nl/languageid/internal/LanguageIdRegistrar;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Lcom/google/firebase/components/ComponentRegistrar;
@@ -25,11 +25,11 @@
     .locals 5
 
     .line 1
-    const-class p0, Lp6e;
+    const-class p0, Lwvg;
 
     .line 2
     .line 3
-    invoke-static {p0}, Lln2;->b(Ljava/lang/Class;)Lkn2;
+    invoke-static {p0}, Lpn2;->b(Ljava/lang/Class;)Lon2;
 
     .line 4
     .line 5
@@ -41,7 +41,7 @@
 
     .line 8
     .line 9
-    invoke-static {v1}, Lda3;->a(Ljava/lang/Class;)Lda3;
+    invoke-static {v1}, Lqb3;->a(Ljava/lang/Class;)Lqb3;
 
     .line 10
     .line 11
@@ -49,12 +49,12 @@
     move-result-object v1
 
     .line 13
-    invoke-virtual {v0, v1}, Lkn2;->a(Lda3;)V
+    invoke-virtual {v0, v1}, Lon2;->a(Lqb3;)V
 
     .line 14
     .line 15
     .line 16
-    new-instance v1, Lda3;
+    new-instance v1, Lqb3;
 
     .line 17
     .line 18
@@ -64,29 +64,29 @@
     const/4 v3, 0x0
 
     .line 20
-    const-class v4, Lj5d;
+    const-class v4, Lmuf;
 
     .line 21
     .line 22
-    invoke-direct {v1, v2, v3, v4}, Lda3;-><init>(IILjava/lang/Class;)V
+    invoke-direct {v1, v2, v3, v4}, Lqb3;-><init>(IILjava/lang/Class;)V
 
     .line 23
     .line 24
     .line 25
-    invoke-virtual {v0, v1}, Lkn2;->a(Lda3;)V
+    invoke-virtual {v0, v1}, Lon2;->a(Lqb3;)V
 
     .line 26
     .line 27
     .line 28
-    sget-object v1, Lxc7;->d:Lxc7;
+    sget-object v1, Ltoh;->d:Ltoh;
 
     .line 29
     .line 30
-    iput-object v1, v0, Lkn2;->f:Lzn2;
+    iput-object v1, v0, Lon2;->f:Ldo2;
 
     .line 31
     .line 32
-    invoke-virtual {v0}, Lkn2;->b()Lln2;
+    invoke-virtual {v0}, Lon2;->b()Lpn2;
 
     .line 33
     .line 34
@@ -94,11 +94,11 @@
     move-result-object v0
 
     .line 36
-    const-class v1, Llv5;
+    const-class v1, Lyx5;
 
     .line 37
     .line 38
-    invoke-static {v1}, Lln2;->b(Ljava/lang/Class;)Lkn2;
+    invoke-static {v1}, Lpn2;->b(Ljava/lang/Class;)Lon2;
 
     .line 39
     .line 40
@@ -106,7 +106,7 @@
     move-result-object v1
 
     .line 42
-    invoke-static {p0}, Lda3;->a(Ljava/lang/Class;)Lda3;
+    invoke-static {p0}, Lqb3;->a(Ljava/lang/Class;)Lqb3;
 
     .line 43
     .line 44
@@ -114,16 +114,16 @@
     move-result-object p0
 
     .line 46
-    invoke-virtual {v1, p0}, Lkn2;->a(Lda3;)V
+    invoke-virtual {v1, p0}, Lon2;->a(Lqb3;)V
 
     .line 47
     .line 48
     .line 49
-    const-class p0, Lu04;
+    const-class p0, Lb24;
 
     .line 50
     .line 51
-    invoke-static {p0}, Lda3;->a(Ljava/lang/Class;)Lda3;
+    invoke-static {p0}, Lqb3;->a(Ljava/lang/Class;)Lqb3;
 
     .line 52
     .line 53
@@ -131,20 +131,20 @@
     move-result-object p0
 
     .line 55
-    invoke-virtual {v1, p0}, Lkn2;->a(Lda3;)V
+    invoke-virtual {v1, p0}, Lon2;->a(Lqb3;)V
 
     .line 56
     .line 57
     .line 58
-    sget-object p0, Lr2f;->d:Lr2f;
+    sget-object p0, Lk3i;->e:Lk3i;
 
     .line 59
     .line 60
-    iput-object p0, v1, Lkn2;->f:Lzn2;
+    iput-object p0, v1, Lon2;->f:Ldo2;
 
     .line 61
     .line 62
-    invoke-virtual {v1}, Lkn2;->b()Lln2;
+    invoke-virtual {v1}, Lon2;->b()Lpn2;
 
     .line 63
     .line 64
@@ -172,7 +172,7 @@
 
     .line 74
     .line 75
-    sget-object p0, Lnff;->f:Lycf;
+    sget-object p0, Lo4i;->f:Lz1i;
 
     .line 76
     .line 77
@@ -196,7 +196,7 @@
 
     .line 85
     .line 86
-    invoke-static {v3, p0}, Lug9;->j(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v3, p0}, Lkx8;->m(ILjava/lang/String;)Ljava/lang/String;
 
     .line 87
     .line 88
@@ -204,7 +204,7 @@
     move-result-object p0
 
     .line 90
-    invoke-static {p0}, Lrwc;->c(Ljava/lang/String;)V
+    invoke-static {p0}, Lomf;->j(Ljava/lang/String;)V
 
     .line 91
     .line 92
@@ -216,15 +216,15 @@
 
     .line 95
     :cond_1
-    sget-object p0, Lnff;->f:Lycf;
+    sget-object p0, Lo4i;->f:Lz1i;
 
     .line 96
     .line 97
-    new-instance p0, Lvhf;
+    new-instance p0, Lw6i;
 
     .line 98
     .line 99
-    invoke-direct {p0, v2, v1}, Lvhf;-><init>(I[Ljava/lang/Object;)V
+    invoke-direct {p0, v2, v1}, Lw6i;-><init>(I[Ljava/lang/Object;)V
 
     .line 100
     .line 101

@@ -1,278 +1,65 @@
 package p000;
 
-import android.graphics.Paint;
-import android.text.TextPaint;
 import java.util.ArrayList;
-import org.json.JSONArray;
-import p003j$.util.concurrent.ConcurrentHashMap;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class gyc {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class gyc extends TLObject {
+    public ArrayList<TLRPC.MessageEntity> entities;
+    private int flags;
 
-    /* renamed from: b */
-    public static final TextPaint f25386b = new TextPaint();
+    /* renamed from: id */
+    public mmb f24323id;
+    public int min_age_confirm;
+    public boolean popup;
+    public String text;
 
     /* renamed from: a */
-    public final ArrayList f25387a;
-
-    public gyc(ArrayList arrayList) {
-        this.f25387a = arrayList;
+    public static gyc m9383a(InputSerializedData inputSerializedData, int i, boolean z) {
+        gyc gycVar;
+        if (2013922064 != i) {
+            gycVar = null;
+        } else {
+            gycVar = new gyc();
+            gycVar.entities = new ArrayList<>();
+        }
+        return (gyc) TLObject.TLdeserialize("help.termsOfService", gycVar, inputSerializedData, i, z);
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:60:0x0219  */
-    /* JADX WARN: Removed duplicated region for block: B:62:0x0221  */
-    /* JADX WARN: Removed duplicated region for block: B:66:0x022e  */
-    /* renamed from: a */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public static gyc m9950a(String str, o3c o3cVar, float f) {
-        eyc eycVar;
-        dyc dycVar;
-        int i;
-        ArrayList arrayList;
-        float f2;
-        float f3;
-        float f4;
-        float f5;
-        float f6;
-        float f7;
-        float f8;
-        Paint paint;
-        int i2;
-        float f9;
-        JSONArray jSONArray = new JSONArray(str);
-        if (jSONArray.length() == 0) {
-            return null;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "help.termsOfService";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.popup = TLObject.hasFlag(readInt32, 1);
+        this.f24323id = mmb.m16922a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.text = inputSerializedData.readString(z);
+        this.entities = Vector.deserialize(inputSerializedData, new ax6((byte) 11), z);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.min_age_confirm = inputSerializedData.readInt32(z);
         }
-        ArrayList arrayList2 = new ArrayList();
-        int i3 = 0;
-        int i4 = 0;
-        while (i4 < jSONArray.length()) {
-            int optInt = jSONArray.getJSONArray(i4).optInt(i3);
-            int i5 = i4;
-            while (i5 < jSONArray.length() && jSONArray.getJSONArray(i5).optInt(i3) == optInt) {
-                i5++;
-            }
-            ArrayList arrayList3 = new ArrayList();
-            float[] fArr = new float[64];
-            float f10 = Float.MAX_VALUE;
-            float f11 = -3.4028235E38f;
-            float f12 = -3.4028235E38f;
-            dyc dycVar2 = null;
-            float f13 = Float.MAX_VALUE;
-            while (i4 < i5) {
-                JSONArray jSONArray2 = jSONArray.getJSONArray(i4);
-                float optDouble = ((float) jSONArray2.optDouble(1)) * f;
-                JSONArray jSONArray3 = jSONArray;
-                ArrayList arrayList4 = arrayList2;
-                float optDouble2 = ((float) jSONArray2.optDouble(2)) * f;
-                int i6 = i4;
-                float optDouble3 = ((float) jSONArray2.optDouble(3)) * f;
-                float optDouble4 = ((float) jSONArray2.optDouble(4)) * f;
-                ArrayList arrayList5 = arrayList3;
-                float optDouble5 = ((float) jSONArray2.optDouble(7)) * f;
-                float optDouble6 = ((float) jSONArray2.optDouble(8)) * f;
-                String optString = jSONArray2.optString(9);
-                if (!optString.isEmpty()) {
-                    JSONArray optJSONArray = jSONArray2.optJSONArray(10);
-                    if (optJSONArray == null || optJSONArray.length() != 6 || Math.abs(optJSONArray.optDouble(1)) >= 1.0E-4d || Math.abs(optJSONArray.optDouble(2)) >= 1.0E-4d || optJSONArray.optDouble(0) <= 0.0d || optJSONArray.optDouble(3) <= 0.0d) {
-                        f2 = optDouble;
-                        f3 = optDouble4;
-                        f4 = optDouble3;
-                        f5 = optDouble5;
-                        f6 = 1.0f;
-                        f7 = optDouble2;
-                    } else {
-                        f6 = (float) optJSONArray.optDouble(0);
-                        float optDouble7 = (float) optJSONArray.optDouble(3);
-                        f2 = (((float) optJSONArray.optDouble(4)) * f) + (f6 * optDouble);
-                        f7 = (((float) optJSONArray.optDouble(5)) * f) + (optDouble7 * optDouble2);
-                        f4 = optDouble3 * f6;
-                        f3 = optDouble4 * optDouble7;
-                        f5 = optDouble5 * f6;
-                        optDouble6 *= f6;
-                    }
-                    if (f4 > 0.0f || f3 > 0.0f) {
-                        float f14 = (f3 / 2.0f) + f7;
-                        if (dycVar2 != null) {
-                            StringBuilder sb = dycVar2.f14021d;
-                            f8 = f3;
-                            if (f14 >= dycVar2.f14018a && f14 <= dycVar2.f14019b) {
-                                if (f2 - dycVar2.f14020c > 1.0f && ((sb.length() <= 0 || !Character.isWhitespace(sb.charAt(sb.length() - 1))) && !Character.isWhitespace(optString.charAt(0)))) {
-                                    sb.append(' ');
-                                    dycVar2.f14022e.add(Float.valueOf(dycVar2.f14020c));
-                                }
-                                dycVar = dycVar2;
-                                arrayList = arrayList5;
-                                dycVar.f14018a = Math.min(dycVar.f14018a, f7);
-                                float f15 = f4;
-                                float f16 = f7 + f8;
-                                dycVar.f14019b = Math.max(dycVar.f14019b, f16);
-                                float f17 = optDouble6;
-                                paint = (Paint) ((ConcurrentHashMap) o3cVar.f47747b).get(Integer.valueOf(jSONArray2.optInt(6)));
-                                i = i5;
-                                if (fArr.length < optString.length()) {
-                                    fArr = new float[optString.length()];
-                                }
-                                if (paint != null) {
-                                    paint.getTextWidths(optString, fArr);
-                                }
-                                float f18 = f2;
-                                i2 = 0;
-                                while (i2 < optString.length()) {
-                                    float[] fArr2 = fArr;
-                                    dycVar.f14021d.append(optString.charAt(i2));
-                                    dycVar.f14022e.add(Float.valueOf(f18));
-                                    if (paint == null) {
-                                        f9 = (((i2 + 1) * f15) / optString.length()) + f2;
-                                    } else {
-                                        f9 = (fArr2[i2] * f6) + (Character.isLowSurrogate(optString.charAt(i2)) ? 0.0f : f5) + f18;
-                                        if (optString.charAt(i2) == ' ' || optString.charAt(i2) == 160) {
-                                            f9 += f17;
-                                        }
-                                    }
-                                    f18 = f9;
-                                    i2++;
-                                    fArr = fArr2;
-                                }
-                                dycVar.f14020c = Math.max(f18, f2 + f15);
-                                float min = Math.min(f10, f2);
-                                float min2 = Math.min(f13, f7);
-                                float max = Math.max(f11, dycVar.f14020c);
-                                f13 = min2;
-                                f10 = min;
-                                f12 = Math.max(f12, f16);
-                                f11 = max;
-                                i4 = i6 + 1;
-                                arrayList3 = arrayList;
-                                jSONArray = jSONArray3;
-                                i5 = i;
-                                dycVar2 = dycVar;
-                                arrayList2 = arrayList4;
-                            }
-                        } else {
-                            f8 = f3;
-                        }
-                        if (dycVar2 != null) {
-                            StringBuilder sb2 = dycVar2.f14021d;
-                            if (sb2.length() > 0 && (sb2.length() <= 0 || !Character.isWhitespace(sb2.charAt(sb2.length() - 1)))) {
-                                sb2.append(' ');
-                                dycVar2.f14022e.add(Float.valueOf(dycVar2.f14020c));
-                            }
-                        }
-                        dycVar = new dyc();
-                        arrayList = arrayList5;
-                        arrayList.add(dycVar);
-                        dycVar.f14018a = Math.min(dycVar.f14018a, f7);
-                        float f152 = f4;
-                        float f162 = f7 + f8;
-                        dycVar.f14019b = Math.max(dycVar.f14019b, f162);
-                        float f172 = optDouble6;
-                        paint = (Paint) ((ConcurrentHashMap) o3cVar.f47747b).get(Integer.valueOf(jSONArray2.optInt(6)));
-                        i = i5;
-                        if (fArr.length < optString.length()) {
-                        }
-                        if (paint != null) {
-                        }
-                        float f182 = f2;
-                        i2 = 0;
-                        while (i2 < optString.length()) {
-                        }
-                        dycVar.f14020c = Math.max(f182, f2 + f152);
-                        float min3 = Math.min(f10, f2);
-                        float min22 = Math.min(f13, f7);
-                        float max2 = Math.max(f11, dycVar.f14020c);
-                        f13 = min22;
-                        f10 = min3;
-                        f12 = Math.max(f12, f162);
-                        f11 = max2;
-                        i4 = i6 + 1;
-                        arrayList3 = arrayList;
-                        jSONArray = jSONArray3;
-                        i5 = i;
-                        dycVar2 = dycVar;
-                        arrayList2 = arrayList4;
-                    } else if (dycVar2 != null) {
-                        dycVar2.f14021d.append('\n');
-                        dycVar2.f14022e.add(Float.valueOf(dycVar2.f14020c));
-                        dycVar = null;
-                        arrayList = arrayList5;
-                        i = i5;
-                        i4 = i6 + 1;
-                        arrayList3 = arrayList;
-                        jSONArray = jSONArray3;
-                        i5 = i;
-                        dycVar2 = dycVar;
-                        arrayList2 = arrayList4;
-                    }
-                }
-                dycVar = dycVar2;
-                arrayList = arrayList5;
-                i = i5;
-                i4 = i6 + 1;
-                arrayList3 = arrayList;
-                jSONArray = jSONArray3;
-                i5 = i;
-                dycVar2 = dycVar;
-                arrayList2 = arrayList4;
-            }
-            JSONArray jSONArray4 = jSONArray;
-            ArrayList arrayList6 = arrayList2;
-            ArrayList arrayList7 = arrayList3;
-            int i7 = i5;
-            if (arrayList7.isEmpty()) {
-                eycVar = null;
-            } else {
-                StringBuilder sb3 = new StringBuilder();
-                int[] iArr = new int[arrayList7.size() + 1];
-                int[] iArr2 = new int[arrayList7.size() + 1];
-                float[][] fArr3 = new float[arrayList7.size()][];
-                int floor = (int) Math.floor(f10);
-                int floor2 = (int) Math.floor(f13);
-                int i8 = 0;
-                while (i8 < arrayList7.size()) {
-                    dyc dycVar3 = (dyc) arrayList7.get(i8);
-                    iArr[i8] = sb3.length();
-                    StringBuilder sb4 = dycVar3.f14021d;
-                    ArrayList arrayList8 = dycVar3.f14022e;
-                    sb3.append((CharSequence) sb4);
-                    iArr2[i8] = Math.round(dycVar3.f14018a) - floor2;
-                    float[] fArr4 = new float[arrayList8.size() + 1];
-                    int i9 = 0;
-                    while (i9 < arrayList8.size()) {
-                        fArr4[i9] = ((Float) arrayList8.get(i9)).floatValue() - floor;
-                        i9++;
-                        sb3 = sb3;
-                    }
-                    fArr4[arrayList8.size()] = dycVar3.f14020c - floor;
-                    fArr3[i8] = fArr4;
-                    i8++;
-                    sb3 = sb3;
-                }
-                StringBuilder sb5 = sb3;
-                iArr[arrayList7.size()] = sb5.length();
-                iArr2[arrayList7.size()] = Math.round(f12) - floor2;
-                for (int i10 = 1; i10 < arrayList7.size(); i10++) {
-                    iArr2[i10] = Math.max(iArr2[i10 - 1], iArr2[i10]);
-                }
-                String sb6 = sb5.toString();
-                int ceil = ((int) Math.ceil(f11)) - floor;
-                int i11 = iArr2[arrayList7.size()];
-                eycVar = new eyc(sb6, floor, floor2, ceil, iArr, iArr2, fArr3);
-            }
-            arrayList2 = arrayList6;
-            if (eycVar != null) {
-                arrayList2.add(eycVar);
-            }
-            jSONArray = jSONArray4;
-            i4 = i7;
-            i3 = 0;
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(2013922064);
+        int flag = TLObject.setFlag(this.flags, 1, this.popup);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        this.f24323id.serializeToStream(outputSerializedData);
+        outputSerializedData.writeString(this.text);
+        Vector.serialize(outputSerializedData, this.entities);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeInt32(this.min_age_confirm);
         }
-        if (arrayList2.isEmpty()) {
-            return null;
-        }
-        return new gyc(arrayList2);
     }
 }

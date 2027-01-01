@@ -1,9 +1,9 @@
 package org.webrtc;
 
 import java.util.concurrent.atomic.AtomicInteger;
-import p000.wdb;
+import p000.t1e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 class RefCountDelegate implements RefCounted {
     private final AtomicInteger refCount = new AtomicInteger(1);
@@ -18,7 +18,7 @@ class RefCountDelegate implements RefCounted {
         Runnable runnable;
         int decrementAndGet = this.refCount.decrementAndGet();
         if (decrementAndGet < 0) {
-            wdb.m29485b("release() called on an object with refcount < 1");
+            t1e.m27432h("release() called on an object with refcount < 1");
         } else {
             if (decrementAndGet != 0 || (runnable = this.releaseCallback) == null) {
                 return;
@@ -32,7 +32,7 @@ class RefCountDelegate implements RefCounted {
         if (this.refCount.incrementAndGet() >= 2) {
             return;
         }
-        wdb.m29485b("retain() called on an object with refcount < 1");
+        t1e.m27432h("retain() called on an object with refcount < 1");
     }
 
     public boolean safeRetain() {

@@ -1,62 +1,65 @@
 package p000;
 
-import java.io.BufferedReader;
-import java.io.IOException;
-import java.io.InputStreamReader;
-import java.nio.charset.Charset;
-import java.util.HashMap;
-import java.util.Map;
-import java.util.regex.Matcher;
-import java.util.regex.Pattern;
+import android.os.Bundle;
+import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class re5 {
+public final class re5 extends m19 {
 
-    /* renamed from: a */
-    public static final Map f62983a;
+    /* renamed from: d */
+    public static final String f66003d;
+
+    /* renamed from: e */
+    public static final String f66004e;
 
     /* renamed from: b */
-    public static final Pattern f62984b;
+    public final boolean f66005b;
+
+    /* renamed from: c */
+    public final boolean f66006c;
 
     static {
-        HashMap hashMap = new HashMap();
-        try {
-            BufferedReader bufferedReader = new BufferedReader(new InputStreamReader(re5.class.getResourceAsStream("/org/commonmark/internal/util/entities.properties"), Charset.forName("UTF-8")));
-            while (true) {
-                try {
-                    String readLine = bufferedReader.readLine();
-                    if (readLine == null) {
-                        bufferedReader.close();
-                        hashMap.put("NewLine", "\n");
-                        f62983a = hashMap;
-                        f62984b = Pattern.compile("^&#[Xx]?");
-                        return;
-                    }
-                    if (readLine.length() != 0) {
-                        int indexOf = readLine.indexOf("=");
-                        hashMap.put(readLine.substring(0, indexOf), readLine.substring(indexOf + 1));
-                    }
-                } finally {
-                }
-            }
-        } catch (IOException e) {
-            t53.m25529h("Failed reading data for HTML named character references", e);
-        }
+        String str = jwe.f35409a;
+        f66003d = "1";
+        f66004e = "2";
     }
 
-    /* renamed from: a */
-    public static String m23458a(String str) {
-        Matcher matcher = f62984b.matcher(str);
-        if (!matcher.find()) {
-            String str2 = (String) f62983a.get(op2.m17880m(1, 1, str));
-            return str2 != null ? str2 : str;
+    public re5() {
+        this.f66005b = false;
+        this.f66006c = false;
+    }
+
+    @Override // p000.m19
+    /* renamed from: b */
+    public final boolean mo7424b() {
+        return this.f66005b;
+    }
+
+    @Override // p000.m19
+    /* renamed from: c */
+    public final Bundle mo7425c() {
+        Bundle bundle = new Bundle();
+        bundle.putInt(m19.f42216a, 0);
+        bundle.putBoolean(f66003d, this.f66005b);
+        bundle.putBoolean(f66004e, this.f66006c);
+        return bundle;
+    }
+
+    public final boolean equals(Object obj) {
+        if (!(obj instanceof re5)) {
+            return false;
         }
-        try {
-            int parseInt = Integer.parseInt(str.substring(matcher.end(), str.length() - 1), matcher.end() == 2 ? 10 : 16);
-            return parseInt == 0 ? "�" : new String(Character.toChars(parseInt));
-        } catch (IllegalArgumentException unused) {
-            return "�";
-        }
+        re5 re5Var = (re5) obj;
+        return this.f66006c == re5Var.f66006c && this.f66005b == re5Var.f66005b;
+    }
+
+    public final int hashCode() {
+        return Objects.hash(Boolean.valueOf(this.f66005b), Boolean.valueOf(this.f66006c));
+    }
+
+    public re5(boolean z) {
+        this.f66005b = true;
+        this.f66006c = z;
     }
 }

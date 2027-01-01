@@ -1,13 +1,30 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class x53 {
+public final /* synthetic */ class x53 implements m66 {
 
     /* renamed from: a */
-    public final /* synthetic */ z53 f82581a;
+    public final /* synthetic */ byte f84893a = 1;
 
-    public x53(z53 z53Var, r10 r10Var) {
-        this.f82581a = z53Var;
+    /* renamed from: b */
+    public final /* synthetic */ t1f f84894b;
+
+    @Override // p000.m66
+    public final void invoke(Object obj) {
+        switch (this.f84893a) {
+            case 0:
+                t1f t1fVar = this.f84894b;
+                ((InterfaceC1649vk) obj).mo25038s(t1fVar);
+                int i = t1fVar.f70948a;
+                break;
+            default:
+                ((pf8) obj).mo22679e(this.f84894b);
+                break;
+        }
+    }
+
+    public /* synthetic */ x53(t1f t1fVar) {
+        this.f84894b = t1fVar;
     }
 }

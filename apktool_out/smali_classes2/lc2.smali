@@ -1,10 +1,10 @@
 .class public final Llc2;
-.super Ldd0;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lyd0;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
-.field public static volatile s:Lhk3;
+.field public static volatile s:Lwl3;
 
 .field public static final w:[Llc2;
 
@@ -34,7 +34,7 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lhk3;
+    new-instance v0, Lwl3;
 
     .line 2
     .line 3
@@ -42,12 +42,12 @@
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Lhk3;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Lwl3;-><init>(Ljava/lang/String;)V
 
     .line 6
     .line 7
     .line 8
-    sput-object v0, Llc2;->s:Lhk3;
+    sput-object v0, Llc2;->s:Lwl3;
 
     .line 9
     .line 10
@@ -69,7 +69,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1}, Ldd0;-><init>(I)V
+    invoke-direct {p0, p1}, Lyd0;-><init>(I)V
 
     .line 2
     .line 3
@@ -232,7 +232,7 @@
     return-object v1
 .end method
 
-.method public static h(Lorg/telegram/tgnet/TLRPC$WallPaper;)Ljava/lang/String;
+.method public static h(Lkqc;)Ljava/lang/String;
     .locals 1
 
     .line 1
@@ -240,7 +240,7 @@
 
     .line 2
     .line 3
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    iget-object v0, p0, Lkqc;->settings:Llqc;
 
     .line 4
     .line 5
@@ -248,7 +248,7 @@
 
     .line 6
     .line 7
-    iget-object v0, v0, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->emoticon:Ljava/lang/String;
+    iget-object v0, v0, Llqc;->emoticon:Ljava/lang/String;
 
     .line 8
     .line 9
@@ -264,11 +264,11 @@
 
     .line 14
     .line 15
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    iget-object p0, p0, Lkqc;->settings:Llqc;
 
     .line 16
     .line 17
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->emoticon:Ljava/lang/String;
+    iget-object p0, p0, Llqc;->emoticon:Ljava/lang/String;
 
     .line 18
     .line 19
@@ -306,11 +306,11 @@
     .line 5
     .line 6
     .line 7
-    sget v1, Le7c;->t0:I
+    sget v1, Lsue;->w0:I
 
     .line 8
     .line 9
-    invoke-static {v1}, Lho6;->d0(I)Lho6;
+    invoke-static {v1}, Ldq6;->e0(I)Ldq6;
 
     .line 10
     .line 11
@@ -318,7 +318,7 @@
     move-result-object v1
 
     .line 13
-    invoke-virtual {v1, p0}, Lho6;->V(Ljava/lang/CharSequence;)Lorg/telegram/tgnet/TLRPC$Document;
+    invoke-virtual {v1, p0}, Ldq6;->W(Ljava/lang/CharSequence;)Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 14
     .line 15
@@ -326,7 +326,7 @@
     move-result-object v1
 
     .line 17
-    invoke-static {v1}, Lvj5;->b(Lorg/telegram/tgnet/TLRPC$Document;)Lvj5;
+    invoke-static {v1}, Lfm5;->b(Lorg/telegram/tgnet/TLRPC$Document;)Lfm5;
 
     .line 18
     .line 19
@@ -350,12 +350,12 @@
     const/4 v4, 0x0
 
     .line 27
-    invoke-virtual/range {v0 .. v6}, Lorg/telegram/messenger/ImageReceiver;->d0(Lvj5;Ljava/lang/String;Landroid/graphics/drawable/Drawable;Ljava/lang/String;Ljava/lang/Object;I)V
+    invoke-virtual/range {v0 .. v6}, Lorg/telegram/messenger/ImageReceiver;->b0(Lfm5;Ljava/lang/String;Landroid/graphics/drawable/Drawable;Ljava/lang/String;Ljava/lang/Object;I)V
 
     .line 28
     .line 29
     .line 30
-    invoke-static {p0}, Lxq3;->k(Ljava/lang/CharSequence;)V
+    invoke-static {p0}, Lts3;->k(Ljava/lang/CharSequence;)V
 
     .line 31
     .line 32
@@ -363,7 +363,7 @@
     return-void
 .end method
 
-.method public static t(Lorg/telegram/tgnet/TLRPC$WallPaper;Lorg/telegram/tgnet/TLRPC$WallPaper;)Z
+.method public static t(Lkqc;Lkqc;)Z
     .locals 5
 
     .line 1
@@ -382,7 +382,7 @@
 
     .line 7
     :cond_0
-    instance-of v1, p0, Lorg/telegram/tgnet/TLRPC$TL_wallPaper;
+    instance-of v1, p0, Loqc;
 
     .line 8
     .line 9
@@ -393,7 +393,7 @@
 
     .line 11
     .line 12
-    instance-of v1, p1, Lorg/telegram/tgnet/TLRPC$TL_wallPaper;
+    instance-of v1, p1, Loqc;
 
     .line 13
     .line 14
@@ -401,11 +401,11 @@
 
     .line 15
     .line 16
-    iget-wide v3, p0, Lorg/telegram/tgnet/TLRPC$WallPaper;->id:J
+    iget-wide v3, p0, Lkqc;->id:J
 
     .line 17
     .line 18
-    iget-wide p0, p1, Lorg/telegram/tgnet/TLRPC$WallPaper;->id:J
+    iget-wide p0, p1, Lkqc;->id:J
 
     .line 19
     .line 20
@@ -425,7 +425,7 @@
 
     .line 26
     :cond_2
-    instance-of v1, p0, Lorg/telegram/tgnet/TLRPC$TL_wallPaperNoFile;
+    instance-of v1, p0, Lpqc;
 
     .line 27
     .line 28
@@ -433,7 +433,7 @@
 
     .line 29
     .line 30
-    instance-of v1, p1, Lorg/telegram/tgnet/TLRPC$TL_wallPaperNoFile;
+    instance-of v1, p1, Lpqc;
 
     .line 31
     .line 32
@@ -441,7 +441,7 @@
 
     .line 33
     .line 34
-    iget-object v1, p0, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    iget-object v1, p0, Lkqc;->settings:Llqc;
 
     .line 35
     .line 36
@@ -449,7 +449,7 @@
 
     .line 37
     .line 38
-    iget-object v1, p1, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    iget-object v1, p1, Lkqc;->settings:Llqc;
 
     .line 39
     .line 40
@@ -457,7 +457,7 @@
 
     .line 41
     .line 42
-    invoke-static {p0}, Llc2;->h(Lorg/telegram/tgnet/TLRPC$WallPaper;)Ljava/lang/String;
+    invoke-static {p0}, Llc2;->h(Lkqc;)Ljava/lang/String;
 
     .line 43
     .line 44
@@ -465,7 +465,7 @@
     move-result-object p0
 
     .line 46
-    invoke-static {p1}, Llc2;->h(Lorg/telegram/tgnet/TLRPC$WallPaper;)Ljava/lang/String;
+    invoke-static {p1}, Llc2;->h(Lkqc;)Ljava/lang/String;
 
     .line 47
     .line 48
@@ -485,11 +485,11 @@
 
     .line 55
     :cond_3
-    iget-wide v3, p0, Lorg/telegram/tgnet/TLRPC$WallPaper;->id:J
+    iget-wide v3, p0, Lkqc;->id:J
 
     .line 56
     .line 57
-    iget-wide p0, p1, Lorg/telegram/tgnet/TLRPC$WallPaper;->id:J
+    iget-wide p0, p1, Lkqc;->id:J
 
     .line 58
     .line 59
@@ -514,11 +514,11 @@
     .locals 8
 
     .line 1
-    new-instance v0, Lorg/telegram/tgnet/TLRPC$TL_messages_setChatWallPaper;
+    new-instance v0, Ldsd;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Lorg/telegram/tgnet/TLRPC$TL_messages_setChatWallPaper;-><init>()V
+    invoke-direct {v0}, Lorg/telegram/tgnet/TLMethod;-><init>()V
 
     .line 4
     .line 5
@@ -531,7 +531,7 @@
 
     .line 9
     .line 10
-    iget v2, p0, Ldd0;->currentAccount:I
+    iget v2, p0, Lyd0;->currentAccount:I
 
     .line 11
     .line 12
@@ -551,7 +551,7 @@
 
     .line 17
     .line 18
-    invoke-static {v2}, Ld97;->s1(I)Ld97;
+    invoke-static {v2}, Lra7;->w1(I)Lra7;
 
     .line 19
     .line 20
@@ -567,7 +567,7 @@
     move-result-object v2
 
     .line 26
-    invoke-virtual {v1, v2}, Ld97;->X1(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$User;
+    invoke-virtual {v1, v2}, Lra7;->b2(Ljava/lang/Long;)Lioc;
 
     .line 27
     .line 28
@@ -575,7 +575,7 @@
     move-result-object v1
 
     .line 30
-    invoke-static {v1}, Ld97;->n1(Lorg/telegram/tgnet/TLRPC$User;)Lorg/telegram/tgnet/TLRPC$InputPeer;
+    invoke-static {v1}, Lra7;->q1(Lioc;)Lgub;
 
     .line 31
     .line 32
@@ -583,11 +583,11 @@
     move-result-object v1
 
     .line 34
-    iput-object v1, v0, Lorg/telegram/tgnet/TLRPC$TL_messages_setChatWallPaper;->peer:Lorg/telegram/tgnet/TLRPC$InputPeer;
+    iput-object v1, v0, Ldsd;->peer:Lgub;
 
     .line 35
     .line 36
-    iput-boolean p4, v0, Lorg/telegram/tgnet/TLRPC$TL_messages_setChatWallPaper;->revert:Z
+    iput-boolean p4, v0, Ldsd;->revert:Z
 
     .line 37
     .line 38
@@ -595,7 +595,7 @@
 
     .line 39
     .line 40
-    invoke-virtual {p0}, Ldd0;->getMessagesController()Ld97;
+    invoke-virtual {p0}, Lyd0;->getMessagesController()Lra7;
 
     .line 41
     .line 42
@@ -603,7 +603,7 @@
     move-result-object p4
 
     .line 44
-    invoke-virtual {p4, p1, p2}, Ld97;->Y1(J)Lorg/telegram/tgnet/TLRPC$UserFull;
+    invoke-virtual {p4, p1, p2}, Lra7;->c2(J)Ljoc;
 
     .line 45
     .line 46
@@ -615,11 +615,11 @@
 
     .line 49
     .line 50
-    iput-object v6, p4, Lorg/telegram/tgnet/TLRPC$UserFull;->wallpaper:Lorg/telegram/tgnet/TLRPC$WallPaper;
+    iput-object v6, p4, Ljoc;->wallpaper:Lkqc;
 
     .line 51
     .line 52
-    iget v1, p4, Lorg/telegram/tgnet/TLRPC$UserFull;->flags:I
+    iget v1, p4, Ljoc;->flags:I
 
     .line 53
     .line 54
@@ -631,11 +631,11 @@
     and-int/2addr v1, v2
 
     .line 58
-    iput v1, p4, Lorg/telegram/tgnet/TLRPC$UserFull;->flags:I
+    iput v1, p4, Ljoc;->flags:I
 
     .line 59
     .line 60
-    invoke-virtual {p0}, Ldd0;->getMessagesStorage()Lsb7;
+    invoke-virtual {p0}, Lyd0;->getMessagesStorage()Lhd7;
 
     .line 61
     .line 62
@@ -643,13 +643,13 @@
     move-result-object v1
 
     .line 64
-    invoke-virtual {v1, p4, v5}, Lsb7;->m2(Lorg/telegram/tgnet/TLRPC$UserFull;Z)V
+    invoke-virtual {v1, p4, v5}, Lhd7;->q2(Ljoc;Z)V
 
     .line 65
     .line 66
     .line 67
     :cond_0
-    invoke-virtual {p0, p1, p2, v6}, Llc2;->p(JLorg/telegram/tgnet/TLRPC$WallPaper;)V
+    invoke-virtual {p0, p1, p2, v6}, Llc2;->p(JLkqc;)V
 
     .line 68
     .line 69
@@ -658,11 +658,11 @@
 
     .line 71
     .line 72
-    iget p3, p0, Ldd0;->currentAccount:I
+    iget p3, p0, Lyd0;->currentAccount:I
 
     .line 73
     .line 74
-    invoke-static {p3}, Lzk7;->f(I)Lzk7;
+    invoke-static {p3}, Lxm7;->f(I)Lxm7;
 
     .line 75
     .line 76
@@ -690,11 +690,11 @@
 
     .line 87
     .line 88
-    sget p1, Lzk7;->F0:I
+    sget p1, Lxm7;->F0:I
 
     .line 89
     .line 90
-    invoke-virtual {p3, p1, p2}, Lzk7;->k(I[Ljava/lang/Object;)V
+    invoke-virtual {p3, p1, p2}, Lxm7;->k(I[Ljava/lang/Object;)V
 
     .line 91
     .line 92
@@ -703,7 +703,7 @@
 
     .line 94
     :cond_1
-    invoke-static {v2}, Ld97;->s1(I)Ld97;
+    invoke-static {v2}, Lra7;->w1(I)Lra7;
 
     .line 95
     .line 96
@@ -722,7 +722,7 @@
     move-result-object v7
 
     .line 103
-    invoke-virtual {p4, v7}, Ld97;->M0(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$Chat;
+    invoke-virtual {p4, v7}, Lra7;->O0(Ljava/lang/Long;)Lkjb;
 
     .line 104
     .line 105
@@ -730,7 +730,7 @@
     move-result-object p4
 
     .line 107
-    invoke-static {p4}, Ld97;->l1(Lorg/telegram/tgnet/TLRPC$Chat;)Lorg/telegram/tgnet/TLRPC$InputPeer;
+    invoke-static {p4}, Lra7;->o1(Lkjb;)Lgub;
 
     .line 108
     .line 109
@@ -738,11 +738,11 @@
     move-result-object p4
 
     .line 111
-    iput-object p4, v0, Lorg/telegram/tgnet/TLRPC$TL_messages_setChatWallPaper;->peer:Lorg/telegram/tgnet/TLRPC$InputPeer;
+    iput-object p4, v0, Ldsd;->peer:Lgub;
 
     .line 112
     .line 113
-    invoke-virtual {p0}, Ldd0;->getMessagesController()Ld97;
+    invoke-virtual {p0}, Lyd0;->getMessagesController()Lra7;
 
     .line 114
     .line 115
@@ -750,7 +750,7 @@
     move-result-object p4
 
     .line 117
-    invoke-virtual {p4, v1, v2}, Ld97;->N0(J)Lorg/telegram/tgnet/TLRPC$ChatFull;
+    invoke-virtual {p4, v1, v2}, Lra7;->P0(J)Lmjb;
 
     .line 118
     .line 119
@@ -762,11 +762,11 @@
 
     .line 122
     .line 123
-    iput-object v6, p4, Lorg/telegram/tgnet/TLRPC$ChatFull;->wallpaper:Lorg/telegram/tgnet/TLRPC$WallPaper;
+    iput-object v6, p4, Lmjb;->wallpaper:Lkqc;
 
     .line 124
     .line 125
-    iget v1, p4, Lorg/telegram/tgnet/TLRPC$ChatFull;->flags2:I
+    iget v1, p4, Lmjb;->flags2:I
 
     .line 126
     .line 127
@@ -774,11 +774,11 @@
 
     .line 128
     .line 129
-    iput v1, p4, Lorg/telegram/tgnet/TLRPC$ChatFull;->flags2:I
+    iput v1, p4, Lmjb;->flags2:I
 
     .line 130
     .line 131
-    invoke-virtual {p0}, Ldd0;->getMessagesStorage()Lsb7;
+    invoke-virtual {p0}, Lyd0;->getMessagesStorage()Lhd7;
 
     .line 132
     .line 133
@@ -786,13 +786,13 @@
     move-result-object v1
 
     .line 135
-    invoke-virtual {v1, p4, v5}, Lsb7;->Q1(Lorg/telegram/tgnet/TLRPC$ChatFull;Z)V
+    invoke-virtual {v1, p4, v5}, Lhd7;->T1(Lmjb;Z)V
 
     .line 136
     .line 137
     .line 138
     :cond_2
-    invoke-virtual {p0, p1, p2, v6}, Llc2;->p(JLorg/telegram/tgnet/TLRPC$WallPaper;)V
+    invoke-virtual {p0, p1, p2, v6}, Llc2;->p(JLkqc;)V
 
     .line 139
     .line 140
@@ -801,11 +801,11 @@
 
     .line 142
     .line 143
-    iget p1, p0, Ldd0;->currentAccount:I
+    iget p1, p0, Lyd0;->currentAccount:I
 
     .line 144
     .line 145
-    invoke-static {p1}, Lzk7;->f(I)Lzk7;
+    invoke-static {p1}, Lxm7;->f(I)Lxm7;
 
     .line 146
     .line 147
@@ -851,18 +851,18 @@
 
     .line 166
     .line 167
-    sget p2, Lzk7;->U:I
+    sget p2, Lxm7;->U:I
 
     .line 168
     .line 169
-    invoke-virtual {p1, p2, p3}, Lzk7;->k(I[Ljava/lang/Object;)V
+    invoke-virtual {p1, p2, p3}, Lxm7;->k(I[Ljava/lang/Object;)V
 
     .line 170
     .line 171
     .line 172
     :cond_3
     :goto_0
-    invoke-virtual {p0}, Ldd0;->getConnectionsManager()Lorg/telegram/tgnet/ConnectionsManager;
+    invoke-virtual {p0}, Lyd0;->getConnectionsManager()Lorg/telegram/tgnet/ConnectionsManager;
 
     .line 173
     .line 174
@@ -870,16 +870,16 @@
     move-result-object p0
 
     .line 176
-    new-instance p1, Lic2;
+    new-instance p1, Lwb1;
 
     .line 177
     .line 178
-    invoke-direct {p1, v5}, Lic2;-><init>(B)V
+    invoke-direct {p1, v4}, Lwb1;-><init>(B)V
 
     .line 179
     .line 180
     .line 181
-    invoke-virtual {p0, v0, p1}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/RequestDelegate;)I
+    invoke-virtual {p0, v0, p1}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLMethod;Lorg/telegram/tgnet/RequestDelegate;)I
 
     .line 182
     .line 183
@@ -970,7 +970,7 @@
 
     .line 40
     .line 41
-    invoke-static {v4}, Lorg/telegram/messenger/Utilities;->v(Ljava/lang/String;)[B
+    invoke-static {v4}, Lorg/telegram/messenger/Utilities;->w(Ljava/lang/String;)[B
 
     .line 42
     .line 43
@@ -1007,15 +1007,15 @@
 
     .line 58
     .line 59
-    new-instance v5, Lnu3;
+    new-instance v5, Lew3;
 
     .line 60
     .line 61
-    iget v6, p0, Ldd0;->currentAccount:I
+    iget v6, p0, Lyd0;->currentAccount:I
 
     .line 62
     .line 63
-    invoke-direct {v5, v6, v4}, Lnu3;-><init>(ILorg/telegram/tgnet/TLRPC$TL_theme;)V
+    invoke-direct {v5, v6, v4}, Lew3;-><init>(ILorg/telegram/tgnet/TLRPC$TL_theme;)V
 
     .line 64
     .line 65
@@ -1034,7 +1034,7 @@
     move-exception v4
 
     .line 71
-    invoke-static {v4}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v4}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 72
     .line 73
@@ -1052,7 +1052,7 @@
     return-object v3
 .end method
 
-.method public final c(J)Lorg/telegram/tgnet/TLRPC$WallPaper;
+.method public final c(J)Lkqc;
     .locals 3
 
     .line 1
@@ -1068,7 +1068,7 @@
 
     .line 6
     .line 7
-    invoke-virtual {p0}, Ldd0;->getMessagesController()Ld97;
+    invoke-virtual {p0}, Lyd0;->getMessagesController()Lra7;
 
     .line 8
     .line 9
@@ -1076,7 +1076,7 @@
     move-result-object v0
 
     .line 11
-    invoke-virtual {v0, p1, p2}, Ld97;->Y1(J)Lorg/telegram/tgnet/TLRPC$UserFull;
+    invoke-virtual {v0, p1, p2}, Lra7;->c2(J)Ljoc;
 
     .line 12
     .line 13
@@ -1088,7 +1088,7 @@
 
     .line 16
     .line 17
-    iget-object p0, v0, Lorg/telegram/tgnet/TLRPC$UserFull;->wallpaper:Lorg/telegram/tgnet/TLRPC$WallPaper;
+    iget-object p0, v0, Ljoc;->wallpaper:Lkqc;
 
     .line 18
     .line 19
@@ -1096,7 +1096,7 @@
 
     .line 20
     :cond_0
-    invoke-virtual {p0}, Ldd0;->getMessagesController()Ld97;
+    invoke-virtual {p0}, Lyd0;->getMessagesController()Lra7;
 
     .line 21
     .line 22
@@ -1107,7 +1107,7 @@
     neg-long v1, p1
 
     .line 25
-    invoke-virtual {v0, v1, v2}, Ld97;->N0(J)Lorg/telegram/tgnet/TLRPC$ChatFull;
+    invoke-virtual {v0, v1, v2}, Lra7;->P0(J)Lmjb;
 
     .line 26
     .line 27
@@ -1119,7 +1119,7 @@
 
     .line 30
     .line 31
-    iget-object p0, v0, Lorg/telegram/tgnet/TLRPC$ChatFull;->wallpaper:Lorg/telegram/tgnet/TLRPC$WallPaper;
+    iget-object p0, v0, Lmjb;->wallpaper:Lkqc;
 
     .line 32
     .line 33
@@ -1159,7 +1159,7 @@
     .line 48
     .line 49
     .line 50
-    iget p0, p0, Ldd0;->currentAccount:I
+    iget p0, p0, Lyd0;->currentAccount:I
 
     .line 51
     .line 52
@@ -1209,7 +1209,7 @@
 
     .line 75
     .line 76
-    invoke-static {p0}, Lorg/telegram/messenger/Utilities;->v(Ljava/lang/String;)[B
+    invoke-static {p0}, Lorg/telegram/messenger/Utilities;->w(Ljava/lang/String;)[B
 
     .line 77
     .line 78
@@ -1234,7 +1234,7 @@
     move-result v0
 
     .line 88
-    invoke-static {p2, v0, p0}, Lorg/telegram/tgnet/TLRPC$WallPaper;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$WallPaper;
+    invoke-static {p2, v0, p0}, Lkqc;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lkqc;
 
     .line 89
     .line 90
@@ -1251,7 +1251,7 @@
     move-exception p0
 
     .line 94
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 95
     .line 96
@@ -1377,11 +1377,11 @@
     move-result-object v1
 
     .line 56
-    check-cast v1, Lnu3;
+    check-cast v1, Lew3;
 
     .line 57
     .line 58
-    iget-boolean v1, v1, Lnu3;->a:Z
+    iget-boolean v1, v1, Lew3;->a:Z
 
     .line 59
     .line 60
@@ -1390,15 +1390,15 @@
     .line 61
     .line 62
     :cond_2
-    iget p0, p0, Ldd0;->currentAccount:I
+    iget p0, p0, Lyd0;->currentAccount:I
 
     .line 63
     .line 64
-    new-instance v1, Lnu3;
+    new-instance v1, Lew3;
 
     .line 65
     .line 66
-    invoke-direct {v1, p0}, Lnu3;-><init>(I)V
+    invoke-direct {v1, p0}, Lew3;-><init>(I)V
 
     .line 67
     .line 68
@@ -1407,11 +1407,11 @@
 
     .line 70
     .line 71
-    iput-object p0, v1, Lnu3;->e:Ljava/lang/String;
+    iput-object p0, v1, Lew3;->e:Ljava/lang/String;
 
     .line 72
     .line 73
-    invoke-static {p0}, Ljlb;->d(Ljava/lang/String;)Ljlb;
+    invoke-static {p0}, Lf9e;->d(Ljava/lang/String;)Lf9e;
 
     .line 74
     .line 75
@@ -1419,11 +1419,11 @@
     move-result-object v2
 
     .line 77
-    iput-object v2, v1, Lnu3;->c:Ljlb;
+    iput-object v2, v1, Lew3;->c:Lf9e;
 
     .line 78
     .line 79
-    invoke-static {p0}, Lorg/telegram/tgnet/TLRPC$ChatTheme;->ofEmoticon(Ljava/lang/String;)Lorg/telegram/tgnet/TLRPC$ChatTheme;
+    invoke-static {p0}, Lvkh;->a(Ljava/lang/String;)Lmlb;
 
     .line 80
     .line 81
@@ -1431,24 +1431,24 @@
     move-result-object p0
 
     .line 83
-    iput-object p0, v1, Lnu3;->d:Lorg/telegram/tgnet/TLRPC$ChatTheme;
+    iput-object p0, v1, Lew3;->d:Lllb;
 
     .line 84
     .line 85
-    iput-boolean v0, v1, Lnu3;->a:Z
+    iput-boolean v0, v1, Lew3;->a:Z
 
     .line 86
     .line 87
-    new-instance p0, Lmu3;
+    new-instance p0, Ldw3;
 
     .line 88
     .line 89
-    invoke-direct {p0}, Lmu3;-><init>()V
+    invoke-direct {p0}, Ldw3;-><init>()V
 
     .line 90
     .line 91
     .line 92
-    invoke-static {v0}, Lnu3;->d(Z)Lfkb;
+    invoke-static {v0}, Lew3;->d(Z)Lv7e;
 
     .line 93
     .line 94
@@ -1456,11 +1456,11 @@
     move-result-object v0
 
     .line 96
-    iput-object v0, p0, Lmu3;->a:Lfkb;
+    iput-object v0, p0, Ldw3;->a:Lv7e;
 
     .line 97
     .line 98
-    iget-object v0, v1, Lnu3;->f:Ljava/util/ArrayList;
+    iget-object v0, v1, Lew3;->f:Ljava/util/ArrayList;
 
     .line 99
     .line 100
@@ -1469,16 +1469,16 @@
     .line 101
     .line 102
     .line 103
-    new-instance p0, Lmu3;
+    new-instance p0, Ldw3;
 
     .line 104
     .line 105
-    invoke-direct {p0}, Lmu3;-><init>()V
+    invoke-direct {p0}, Ldw3;-><init>()V
 
     .line 106
     .line 107
     .line 108
-    invoke-static {p1}, Lnu3;->d(Z)Lfkb;
+    invoke-static {p1}, Lew3;->d(Z)Lv7e;
 
     .line 109
     .line 110
@@ -1486,7 +1486,7 @@
     move-result-object v2
 
     .line 112
-    iput-object v2, p0, Lmu3;->a:Lfkb;
+    iput-object v2, p0, Ldw3;->a:Lv7e;
 
     .line 113
     .line 114
@@ -1526,11 +1526,11 @@
 
     .line 131
     .line 132
-    check-cast v0, Lnu3;
+    check-cast v0, Lew3;
 
     .line 133
     .line 134
-    invoke-virtual {v0}, Lnu3;->k()V
+    invoke-virtual {v0}, Lew3;->l()V
 
     .line 135
     .line 136
@@ -1563,14 +1563,14 @@
     .line 8
     .line 9
     .line 10
-    iget p0, p0, Ldd0;->currentAccount:I
+    iget p0, p0, Lyd0;->currentAccount:I
 
     .line 11
     .line 12
     const/4 v2, 0x0
 
     .line 13
-    invoke-static {v1, p0, v0, v2}, Lgc1;->m(Ljava/lang/StringBuilder;ILandroid/content/Context;I)Landroid/content/SharedPreferences;
+    invoke-static {v1, p0, v0, v2}, Ltc1;->k(Ljava/lang/StringBuilder;ILandroid/content/Context;I)Landroid/content/SharedPreferences;
 
     .line 14
     .line 15
@@ -1581,7 +1581,7 @@
     return-object p0
 .end method
 
-.method public final g(Ljlb;)Lnu3;
+.method public final g(Lf9e;)Lew3;
     .locals 4
 
     .line 1
@@ -1589,7 +1589,7 @@
 
     .line 2
     .line 3
-    iget-object v0, p1, Ljlb;->b:Ljava/lang/String;
+    iget-object v0, p1, Lf9e;->b:Ljava/lang/String;
 
     .line 4
     .line 5
@@ -1617,7 +1617,7 @@
     move-result-object p0
 
     .line 17
-    check-cast p0, Lnu3;
+    check-cast p0, Lew3;
 
     .line 18
     .line 19
@@ -1657,15 +1657,15 @@
 
     .line 34
     .line 35
-    check-cast v2, Lnu3;
+    check-cast v2, Lew3;
 
     .line 36
     .line 37
-    iget-object v3, v2, Lnu3;->c:Ljlb;
+    iget-object v3, v2, Lew3;->c:Lf9e;
 
     .line 38
     .line 39
-    invoke-virtual {p1, v3}, Ljlb;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {p1, v3}, Lf9e;->equals(Ljava/lang/Object;)Z
 
     .line 40
     .line 41
@@ -1711,7 +1711,7 @@
 
     .line 10
     .line 11
-    invoke-virtual {p0}, Ldd0;->getUserConfig()Le7c;
+    invoke-virtual {p0}, Lyd0;->getUserConfig()Lsue;
 
     .line 12
     .line 13
@@ -1719,7 +1719,7 @@
     move-result-object v3
 
     .line 15
-    invoke-virtual {v3}, Le7c;->e()J
+    invoke-virtual {v3}, Lsue;->e()J
 
     .line 16
     .line 17
@@ -1819,7 +1819,7 @@
     move-exception v0
 
     .line 62
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 63
     .line 64
@@ -1837,7 +1837,7 @@
 
     .line 70
     .line 71
-    invoke-virtual {p0}, Ldd0;->getMessagesStorage()Lsb7;
+    invoke-virtual {p0}, Lyd0;->getMessagesStorage()Lhd7;
 
     .line 72
     .line 73
@@ -1845,14 +1845,14 @@
     move-result-object v0
 
     .line 75
-    new-instance v1, Lec2;
+    new-instance v1, Lfc2;
 
     .line 76
     .line 77
     const/4 v2, 0x0
 
     .line 78
-    invoke-direct {v1, p0, v2}, Lec2;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v1, p0, v2}, Lfc2;-><init>(Ljava/lang/Object;B)V
 
     .line 79
     .line 80
@@ -1862,20 +1862,20 @@
     .line 82
     .line 83
     .line 84
-    new-instance v3, Lu57;
+    new-instance v3, Lu47;
 
     .line 85
     .line 86
-    const/16 v4, 0xd
+    const/16 v4, 0x19
 
     .line 87
     .line 88
-    invoke-direct {v3, v0, v1, v4}, Lu57;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v3, v0, v1, v4}, Lu47;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 89
     .line 90
     .line 91
-    invoke-virtual {v0, v3}, Lsb7;->J(Ljava/lang/Runnable;)V
+    invoke-virtual {v0, v3}, Lhd7;->K(Ljava/lang/Runnable;)V
 
     .line 92
     .line 93
@@ -1934,11 +1934,11 @@
 
     .line 120
     .line 121
-    check-cast v1, Lnu3;
+    check-cast v1, Lew3;
 
     .line 122
     .line 123
-    iget-object v1, v1, Lnu3;->e:Ljava/lang/String;
+    iget-object v1, v1, Lew3;->e:Ljava/lang/String;
 
     .line 124
     .line 125
@@ -1991,11 +1991,11 @@
 
     .line 15
     .line 16
-    check-cast v2, Lnu3;
+    check-cast v2, Lew3;
 
     .line 17
     .line 18
-    invoke-virtual {v2, p1}, Lnu3;->h(I)J
+    invoke-virtual {v2, p1}, Lew3;->i(I)J
 
     .line 19
     .line 20
@@ -2015,7 +2015,7 @@
 
     .line 27
     .line 28
-    invoke-virtual {v2, p1}, Lnu3;->j(I)Lorg/telegram/tgnet/TLRPC$WallPaper;
+    invoke-virtual {v2, p1}, Lew3;->k(I)Lkqc;
 
     .line 29
     .line 30
@@ -2027,7 +2027,7 @@
 
     .line 33
     .line 34
-    iget-object v4, v3, Lorg/telegram/tgnet/TLRPC$WallPaper;->document:Lorg/telegram/tgnet/TLRPC$Document;
+    iget-object v4, v3, Lkqc;->document:Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 35
     .line 36
@@ -2035,7 +2035,7 @@
 
     .line 37
     .line 38
-    iget-boolean v4, v3, Lorg/telegram/tgnet/TLRPC$WallPaper;->pattern:Z
+    iget-boolean v4, v3, Lkqc;->pattern:Z
 
     .line 39
     .line 40
@@ -2043,7 +2043,7 @@
 
     .line 41
     .line 42
-    invoke-static {v3}, Ldsc;->b(Lorg/telegram/tgnet/TLRPC$WallPaper;)Ljava/lang/String;
+    invoke-static {v3}, Lmhf;->b(Lkqc;)Ljava/lang/String;
 
     .line 43
     .line 44
@@ -2051,7 +2051,7 @@
     move-result-object v3
 
     .line 46
-    invoke-static {v3}, Lsv7;->c(Ljava/lang/String;)Lsv7;
+    invoke-static {v3}, Lay7;->c(Ljava/lang/String;)Lay7;
 
     .line 47
     .line 48
@@ -2059,7 +2059,7 @@
     move-result-object v3
 
     .line 50
-    invoke-static {v3}, Lfsc;->b(Lsv7;)Ljava/io/File;
+    invoke-static {v3}, Lohf;->b(Lay7;)Ljava/io/File;
 
     .line 51
     .line 52
@@ -2079,11 +2079,11 @@
 
     .line 59
     :cond_1
-    iget-wide v3, v3, Lorg/telegram/tgnet/TLRPC$WallPaper;->id:J
+    iget-wide v3, v3, Lkqc;->id:J
 
     .line 60
     .line 61
-    invoke-static {v3, v4}, Lkxe;->c(J)Ljava/lang/String;
+    invoke-static {v3, v4}, Lhoh;->c(J)Ljava/lang/String;
 
     .line 62
     .line 63
@@ -2091,7 +2091,7 @@
     move-result-object v3
 
     .line 65
-    invoke-static {v3}, Lkxe;->a(Ljava/lang/String;)Ljava/io/File;
+    invoke-static {v3}, Lhoh;->a(Ljava/lang/String;)Ljava/io/File;
 
     .line 66
     .line 67
@@ -2122,7 +2122,7 @@
     const/4 v3, 0x0
 
     .line 78
-    invoke-virtual {v2, p1, v3}, Lnu3;->n(ILorg/telegram/tgnet/ResultCallback;)V
+    invoke-virtual {v2, p1, v3}, Lew3;->o(ILorg/telegram/tgnet/ResultCallback;)V
 
     .line 79
     .line 80
@@ -2171,11 +2171,11 @@
 
     .line 15
     .line 16
-    check-cast v3, Lnu3;
+    check-cast v3, Lew3;
 
     .line 17
     .line 18
-    invoke-virtual {v3, p1}, Lnu3;->h(I)J
+    invoke-virtual {v3, p1}, Lew3;->i(I)J
 
     .line 19
     .line 20
@@ -2219,20 +2219,20 @@
 
     .line 39
     .line 40
-    new-instance v4, Lza1;
+    new-instance v4, Lh91;
 
     .line 41
     .line 42
-    const/16 v5, 0x18
+    const/16 v5, 0x1a
 
     .line 43
     .line 44
-    invoke-direct {v4, p0, v5}, Lza1;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v4, p0, v5}, Lh91;-><init>(Ljava/lang/Object;B)V
 
     .line 45
     .line 46
     .line 47
-    invoke-virtual {v3, p1, v4}, Lnu3;->p(ILorg/telegram/tgnet/ResultCallback;)V
+    invoke-virtual {v3, p1, v4}, Lew3;->q(ILorg/telegram/tgnet/ResultCallback;)V
 
     .line 48
     .line 49
@@ -2244,15 +2244,15 @@
     return-void
 .end method
 
-.method public final m(Lorg/telegram/tgnet/tl/TL_update$TL_updatePeerWallpaper;)V
+.method public final m(Ljlc;)V
     .locals 11
 
     .line 1
-    iget-object v0, p1, Lorg/telegram/tgnet/tl/TL_update$TL_updatePeerWallpaper;->peer:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object v0, p1, Ljlc;->peer:Lu6c;
 
     .line 2
     .line 3
-    instance-of v0, v0, Lorg/telegram/tgnet/TLRPC$TL_peerUser;
+    instance-of v0, v0, Ll7c;
 
     .line 4
     .line 5
@@ -2266,7 +2266,7 @@
 
     .line 8
     .line 9
-    invoke-virtual {p0}, Ldd0;->getMessagesController()Ld97;
+    invoke-virtual {p0}, Lyd0;->getMessagesController()Lra7;
 
     .line 10
     .line 11
@@ -2274,15 +2274,15 @@
     move-result-object v0
 
     .line 13
-    iget-object v3, p1, Lorg/telegram/tgnet/tl/TL_update$TL_updatePeerWallpaper;->peer:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object v3, p1, Ljlc;->peer:Lu6c;
 
     .line 14
     .line 15
-    iget-wide v3, v3, Lorg/telegram/tgnet/TLRPC$Peer;->user_id:J
+    iget-wide v3, v3, Lu6c;->user_id:J
 
     .line 16
     .line 17
-    invoke-virtual {v0, v3, v4}, Ld97;->Y1(J)Lorg/telegram/tgnet/TLRPC$UserFull;
+    invoke-virtual {v0, v3, v4}, Lra7;->c2(J)Ljoc;
 
     .line 18
     .line 19
@@ -2294,15 +2294,15 @@
 
     .line 22
     .line 23
-    iget-object v0, v9, Lorg/telegram/tgnet/TLRPC$UserFull;->wallpaper:Lorg/telegram/tgnet/TLRPC$WallPaper;
+    iget-object v0, v9, Ljoc;->wallpaper:Lkqc;
 
     .line 24
     .line 25
-    iget-object v3, p1, Lorg/telegram/tgnet/tl/TL_update$TL_updatePeerWallpaper;->wallpaper:Lorg/telegram/tgnet/TLRPC$WallPaper;
+    iget-object v3, p1, Ljlc;->wallpaper:Lkqc;
 
     .line 26
     .line 27
-    invoke-static {v0, v3}, Llc2;->t(Lorg/telegram/tgnet/TLRPC$WallPaper;Lorg/telegram/tgnet/TLRPC$WallPaper;)Z
+    invoke-static {v0, v3}, Llc2;->t(Lkqc;Lkqc;)Z
 
     .line 28
     .line 29
@@ -2314,291 +2314,275 @@
 
     .line 32
     .line 33
-    iget-wide v7, v9, Lorg/telegram/tgnet/TLRPC$UserFull;->id:J
+    iget-wide v7, v9, Ljoc;->id:J
 
     .line 34
     .line 35
-    iget v0, p1, Lorg/telegram/tgnet/tl/TL_update$TL_updatePeerWallpaper;->flags:I
+    iget-object v0, p1, Ljlc;->wallpaper:Lkqc;
 
     .line 36
     .line 37
-    and-int/lit8 v0, v0, 0x1
+    if-eqz v0, :cond_0
 
     .line 38
     .line 39
-    if-eqz v0, :cond_0
+    iget-boolean p1, p1, Ljlc;->wallpaper_overridden:Z
 
     .line 40
     .line 41
-    iget-boolean v0, p1, Lorg/telegram/tgnet/tl/TL_update$TL_updatePeerWallpaper;->wallpaper_overridden:Z
+    iput-boolean p1, v9, Ljoc;->wallpaper_overridden:Z
 
     .line 42
     .line 43
-    iput-boolean v0, v9, Lorg/telegram/tgnet/TLRPC$UserFull;->wallpaper_overridden:Z
+    iput-object v0, v9, Ljoc;->wallpaper:Lkqc;
 
     .line 44
     .line 45
-    iget-object p1, p1, Lorg/telegram/tgnet/tl/TL_update$TL_updatePeerWallpaper;->wallpaper:Lorg/telegram/tgnet/TLRPC$WallPaper;
+    iget p1, v9, Ljoc;->flags:I
 
     .line 46
     .line 47
-    iput-object p1, v9, Lorg/telegram/tgnet/TLRPC$UserFull;->wallpaper:Lorg/telegram/tgnet/TLRPC$WallPaper;
+    const/high16 v0, 0x1000000
 
     .line 48
     .line 49
-    iget p1, v9, Lorg/telegram/tgnet/TLRPC$UserFull;->flags:I
-
-    .line 50
-    .line 51
-    const/high16 v0, 0x1000000
-
-    .line 52
-    .line 53
     or-int/2addr p1, v0
 
-    .line 54
-    iput p1, v9, Lorg/telegram/tgnet/TLRPC$UserFull;->flags:I
+    .line 50
+    iput p1, v9, Ljoc;->flags:I
 
-    .line 55
-    .line 56
+    .line 51
+    .line 52
     goto :goto_0
 
-    .line 57
+    .line 53
     :cond_0
-    iput-boolean v2, v9, Lorg/telegram/tgnet/TLRPC$UserFull;->wallpaper_overridden:Z
+    iput-boolean v2, v9, Ljoc;->wallpaper_overridden:Z
+
+    .line 54
+    .line 55
+    iput-object v1, v9, Ljoc;->wallpaper:Lkqc;
+
+    .line 56
+    .line 57
+    iget p1, v9, Ljoc;->flags:I
 
     .line 58
     .line 59
-    iput-object v1, v9, Lorg/telegram/tgnet/TLRPC$UserFull;->wallpaper:Lorg/telegram/tgnet/TLRPC$WallPaper;
+    const v0, -0x1000001
 
     .line 60
     .line 61
-    iget p1, v9, Lorg/telegram/tgnet/TLRPC$UserFull;->flags:I
-
     .line 62
+    and-int/2addr p1, v0
+
     .line 63
-    const v0, -0x1000001
+    iput p1, v9, Ljoc;->flags:I
 
     .line 64
     .line 65
-    .line 66
-    and-int/2addr p1, v0
-
-    .line 67
-    iput p1, v9, Lorg/telegram/tgnet/TLRPC$UserFull;->flags:I
-
-    .line 68
-    .line 69
     :goto_0
-    invoke-virtual {p0}, Ldd0;->getMessagesStorage()Lsb7;
+    invoke-virtual {p0}, Lyd0;->getMessagesStorage()Lhd7;
+
+    .line 66
+    .line 67
+    .line 68
+    move-result-object p1
+
+    .line 69
+    invoke-virtual {p1, v9, v2}, Lhd7;->q2(Ljoc;Z)V
 
     .line 70
     .line 71
     .line 72
-    move-result-object p1
+    iget-object p1, v9, Ljoc;->wallpaper:Lkqc;
 
     .line 73
-    invoke-virtual {p1, v9, v2}, Lsb7;->m2(Lorg/telegram/tgnet/TLRPC$UserFull;Z)V
-
     .line 74
+    invoke-virtual {p0, v7, v8, p1}, Llc2;->p(JLkqc;)V
+
     .line 75
     .line 76
-    iget-object p1, v9, Lorg/telegram/tgnet/TLRPC$UserFull;->wallpaper:Lorg/telegram/tgnet/TLRPC$WallPaper;
-
     .line 77
-    .line 78
-    invoke-virtual {p0, v7, v8, p1}, Llc2;->p(JLorg/telegram/tgnet/TLRPC$WallPaper;)V
+    new-instance v5, Lgc2;
 
+    .line 78
     .line 79
+    const/4 v10, 0x0
+
     .line 80
+    move-object v6, p0
+
     .line 81
-    new-instance v5, Lfc2;
+    invoke-direct/range {v5 .. v10}, Lgc2;-><init>(Ljava/lang/Object;JLjava/lang/Object;B)V
 
     .line 82
     .line 83
-    const/4 v10, 0x0
-
     .line 84
-    move-object v6, p0
+    invoke-static {v5}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 85
-    invoke-direct/range {v5 .. v10}, Lfc2;-><init>(Ljava/lang/Object;JLjava/lang/Object;B)V
-
     .line 86
     .line 87
-    .line 88
-    invoke-static {v5}, Lnl;->e3(Ljava/lang/Runnable;)V
-
-    .line 89
-    .line 90
-    .line 91
     return-void
 
-    .line 92
+    .line 88
     :cond_1
     move-object v6, p0
 
+    .line 89
+    invoke-virtual {v6}, Lyd0;->getMessagesController()Lra7;
+
+    .line 90
+    .line 91
+    .line 92
+    move-result-object p0
+
     .line 93
-    invoke-virtual {v6}, Ldd0;->getMessagesController()Ld97;
+    iget-object v0, p1, Ljlc;->peer:Lu6c;
 
     .line 94
     .line 95
+    invoke-static {v0}, Luc3;->n(Lu6c;)J
+
     .line 96
-    move-result-object p0
-
     .line 97
-    iget-object v0, p1, Lorg/telegram/tgnet/tl/TL_update$TL_updatePeerWallpaper;->peer:Lorg/telegram/tgnet/TLRPC$Peer;
-
     .line 98
-    .line 99
-    invoke-static {v0}, Lib3;->n(Lorg/telegram/tgnet/TLRPC$Peer;)J
-
-    .line 100
-    .line 101
-    .line 102
     move-result-wide v3
 
-    .line 103
+    .line 99
     neg-long v3, v3
 
+    .line 100
+    invoke-virtual {p0, v3, v4}, Lra7;->P0(J)Lmjb;
+
+    .line 101
+    .line 102
+    .line 103
+    move-result-object p0
+
     .line 104
-    invoke-virtual {p0, v3, v4}, Ld97;->N0(J)Lorg/telegram/tgnet/TLRPC$ChatFull;
+    if-eqz p0, :cond_3
 
     .line 105
     .line 106
-    .line 107
-    move-result-object p0
+    iget-object v0, p0, Lmjb;->wallpaper:Lkqc;
 
+    .line 107
     .line 108
-    if-eqz p0, :cond_3
+    iget-object v3, p1, Ljlc;->wallpaper:Lkqc;
 
     .line 109
     .line 110
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$ChatFull;->wallpaper:Lorg/telegram/tgnet/TLRPC$WallPaper;
+    invoke-static {v0, v3}, Llc2;->t(Lkqc;Lkqc;)Z
 
     .line 111
     .line 112
-    iget-object v3, p1, Lorg/telegram/tgnet/tl/TL_update$TL_updatePeerWallpaper;->wallpaper:Lorg/telegram/tgnet/TLRPC$WallPaper;
-
     .line 113
+    move-result v0
+
     .line 114
-    invoke-static {v0, v3}, Llc2;->t(Lorg/telegram/tgnet/TLRPC$WallPaper;Lorg/telegram/tgnet/TLRPC$WallPaper;)Z
+    if-nez v0, :cond_3
 
     .line 115
     .line 116
+    iget-wide v3, p0, Lmjb;->id:J
+
     .line 117
-    move-result v0
-
     .line 118
-    if-nez v0, :cond_3
-
-    .line 119
-    .line 120
-    iget-wide v3, p0, Lorg/telegram/tgnet/TLRPC$ChatFull;->id:J
-
-    .line 121
-    .line 122
     neg-long v3, v3
 
+    .line 119
+    iget-object p1, p1, Ljlc;->wallpaper:Lkqc;
+
+    .line 120
+    .line 121
+    if-eqz p1, :cond_2
+
+    .line 122
     .line 123
-    iget v0, p1, Lorg/telegram/tgnet/tl/TL_update$TL_updatePeerWallpaper;->flags:I
+    iput-object p1, p0, Lmjb;->wallpaper:Lkqc;
 
     .line 124
     .line 125
-    and-int/lit8 v0, v0, 0x1
+    iget p1, p0, Lmjb;->flags2:I
 
     .line 126
     .line 127
-    if-eqz v0, :cond_2
+    or-int/lit16 p1, p1, 0x80
 
     .line 128
     .line 129
-    iget-object p1, p1, Lorg/telegram/tgnet/tl/TL_update$TL_updatePeerWallpaper;->wallpaper:Lorg/telegram/tgnet/TLRPC$WallPaper;
+    iput p1, p0, Lmjb;->flags2:I
 
     .line 130
     .line 131
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$ChatFull;->wallpaper:Lorg/telegram/tgnet/TLRPC$WallPaper;
-
-    .line 132
-    .line 133
-    iget p1, p0, Lorg/telegram/tgnet/TLRPC$ChatFull;->flags2:I
-
-    .line 134
-    .line 135
-    or-int/lit16 p1, p1, 0x80
-
-    .line 136
-    .line 137
-    iput p1, p0, Lorg/telegram/tgnet/TLRPC$ChatFull;->flags2:I
-
-    .line 138
-    .line 139
     goto :goto_1
 
-    .line 140
+    .line 132
     :cond_2
-    iput-object v1, p0, Lorg/telegram/tgnet/TLRPC$ChatFull;->wallpaper:Lorg/telegram/tgnet/TLRPC$WallPaper;
+    iput-object v1, p0, Lmjb;->wallpaper:Lkqc;
+
+    .line 133
+    .line 134
+    iget p1, p0, Lmjb;->flags2:I
+
+    .line 135
+    .line 136
+    and-int/lit16 p1, p1, -0x81
+
+    .line 137
+    .line 138
+    iput p1, p0, Lmjb;->flags2:I
+
+    .line 139
+    .line 140
+    :goto_1
+    invoke-virtual {v6}, Lyd0;->getMessagesStorage()Lhd7;
 
     .line 141
     .line 142
-    iget p1, p0, Lorg/telegram/tgnet/TLRPC$ChatFull;->flags2:I
-
     .line 143
+    move-result-object p1
+
     .line 144
-    and-int/lit16 p1, p1, -0x81
+    invoke-virtual {p1, p0, v2}, Lhd7;->T1(Lmjb;Z)V
 
     .line 145
     .line 146
-    iput p1, p0, Lorg/telegram/tgnet/TLRPC$ChatFull;->flags2:I
-
     .line 147
-    .line 148
-    :goto_1
-    invoke-virtual {v6}, Ldd0;->getMessagesStorage()Lsb7;
+    iget-object p1, p0, Lmjb;->wallpaper:Lkqc;
 
+    .line 148
     .line 149
+    invoke-virtual {v6, v3, v4, p1}, Llc2;->p(JLkqc;)V
+
     .line 150
     .line 151
-    move-result-object p1
-
     .line 152
-    invoke-virtual {p1, p0, v2}, Lsb7;->Q1(Lorg/telegram/tgnet/TLRPC$ChatFull;Z)V
+    new-instance p1, Lhc2;
 
     .line 153
     .line 154
-    .line 155
-    iget-object p1, p0, Lorg/telegram/tgnet/TLRPC$ChatFull;->wallpaper:Lorg/telegram/tgnet/TLRPC$WallPaper;
+    invoke-direct {p1, v6, p0, v2}, Lhc2;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
+    .line 155
     .line 156
     .line 157
-    invoke-virtual {v6, v3, v4, p1}, Llc2;->p(JLorg/telegram/tgnet/TLRPC$WallPaper;)V
+    invoke-static {p1}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 158
     .line 159
     .line 160
-    new-instance p1, Lgc2;
-
-    .line 161
-    .line 162
-    invoke-direct {p1, v6, p0, v2}, Lgc2;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
-
-    .line 163
-    .line 164
-    .line 165
-    invoke-static {p1}, Lnl;->e3(Ljava/lang/Runnable;)V
-
-    .line 166
-    .line 167
-    .line 168
     :cond_3
     return-void
 .end method
 
-.method public final n(Lorg/telegram/tgnet/TLRPC$ChatTheme;)V
+.method public final n(Lllb;)V
     .locals 4
 
     .line 1
-    instance-of v0, p1, Lorg/telegram/tgnet/TLRPC$TL_chatThemeUniqueGift;
+    instance-of v0, p1, Lnlb;
 
     .line 2
     .line 3
@@ -2609,11 +2593,11 @@
     move-object v0, p1
 
     .line 6
-    check-cast v0, Lorg/telegram/tgnet/TLRPC$TL_chatThemeUniqueGift;
+    check-cast v0, Lnlb;
 
     .line 7
     .line 8
-    iget-object v1, v0, Lorg/telegram/tgnet/TLRPC$TL_chatThemeUniqueGift;->gift:Lorg/telegram/tgnet/tl/TL_stars$StarGift;
+    iget-object v1, v0, Lnlb;->gift:Lorg/telegram/tgnet/tl/TL_stars$StarGift;
 
     .line 9
     .line 10
@@ -2637,25 +2621,25 @@
 
     .line 19
     .line 20
-    new-instance v1, Lnu3;
+    new-instance v1, Lew3;
 
     .line 21
     .line 22
-    iget v3, p0, Ldd0;->currentAccount:I
+    iget v3, p0, Lyd0;->currentAccount:I
 
     .line 23
     .line 24
-    invoke-direct {v1, v3, v0}, Lnu3;-><init>(ILorg/telegram/tgnet/TLRPC$TL_chatThemeUniqueGift;)V
+    invoke-direct {v1, v3, v0}, Lew3;-><init>(ILnlb;)V
 
     .line 25
     .line 26
     .line 27
-    invoke-virtual {v1}, Lnu3;->k()V
+    invoke-virtual {v1}, Lew3;->l()V
 
     .line 28
     .line 29
     .line 30
-    iget-object v0, v0, Lorg/telegram/tgnet/TLRPC$TL_chatThemeUniqueGift;->gift:Lorg/telegram/tgnet/tl/TL_stars$StarGift;
+    iget-object v0, v0, Lnlb;->gift:Lorg/telegram/tgnet/tl/TL_stars$StarGift;
 
     .line 31
     .line 32
@@ -2668,7 +2652,7 @@
     .line 35
     .line 36
     .line 37
-    invoke-virtual {p0}, Ldd0;->getMessagesStorage()Lsb7;
+    invoke-virtual {p0}, Lyd0;->getMessagesStorage()Lhd7;
 
     .line 38
     .line 39
@@ -2689,24 +2673,23 @@
     move-result-object p1
 
     .line 48
-    new-instance v0, Lu57;
+    new-instance v0, Lqb7;
 
     .line 49
     .line 50
-    const/16 v1, 0x17
+    const/4 v1, 0x5
 
     .line 51
-    .line 52
-    invoke-direct {v0, p0, p1, v1}, Lu57;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, p1, v1}, Lqb7;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
+    .line 52
     .line 53
     .line 54
-    .line 55
-    invoke-virtual {p0, v0}, Lsb7;->J(Ljava/lang/Runnable;)V
+    invoke-virtual {p0, v0}, Lhd7;->K(Ljava/lang/Runnable;)V
 
+    .line 55
     .line 56
     .line 57
-    .line 58
     :cond_0
     return-void
 .end method
@@ -2817,11 +2800,11 @@
     .line 47
     .line 48
     :cond_3
-    new-instance v0, Lorg/telegram/tgnet/tl/TL_account$getChatThemes;
+    new-instance v0, Li9d;
 
     .line 49
     .line 50
-    invoke-direct {v0}, Lorg/telegram/tgnet/tl/TL_account$getChatThemes;-><init>()V
+    invoke-direct {v0}, Lorg/telegram/tgnet/TLMethod;-><init>()V
 
     .line 51
     .line 52
@@ -2830,11 +2813,11 @@
 
     .line 54
     .line 55
-    iput-wide v2, v0, Lorg/telegram/tgnet/tl/TL_account$getChatThemes;->hash:J
+    iput-wide v2, v0, Li9d;->hash:J
 
     .line 56
     .line 57
-    invoke-virtual {p0}, Ldd0;->getConnectionsManager()Lorg/telegram/tgnet/ConnectionsManager;
+    invoke-virtual {p0}, Lyd0;->getConnectionsManager()Lorg/telegram/tgnet/ConnectionsManager;
 
     .line 58
     .line 59
@@ -2842,7 +2825,7 @@
     move-result-object v2
 
     .line 61
-    sget-object v3, Llc2;->s:Lhk3;
+    sget-object v3, Llc2;->s:Lwl3;
 
     .line 62
     .line 63
@@ -2851,25 +2834,25 @@
     .line 64
     .line 65
     .line 66
-    new-instance v4, Lac2;
+    new-instance v4, Lbc2;
 
     .line 67
     .line 68
-    invoke-direct {v4, v3, v1}, Lac2;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v4, v3, v1}, Lbc2;-><init>(Ljava/lang/Object;B)V
 
     .line 69
     .line 70
     .line 71
-    new-instance v3, Ldc2;
+    new-instance v3, Lec2;
 
     .line 72
     .line 73
-    invoke-direct {v3, p0, p1, p2, v1}, Ldc2;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZB)V
+    invoke-direct {v3, p0, p1, p2, v1}, Lec2;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZB)V
 
     .line 74
     .line 75
     .line 76
-    invoke-virtual {v2, v0, v4, v3}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequestTyped(Lorg/telegram/tgnet/TLMethod;Ljava/util/concurrent/Executor;Lo8c;)I
+    invoke-virtual {v2, v0, v4, v3}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequestTyped(Lorg/telegram/tgnet/TLMethod;Ljava/util/concurrent/Executor;Lmwe;)I
 
     .line 77
     .line 78
@@ -2916,7 +2899,7 @@
     return-void
 .end method
 
-.method public final p(JLorg/telegram/tgnet/TLRPC$WallPaper;)V
+.method public final p(JLkqc;)V
     .locals 6
 
     .line 1
@@ -2939,7 +2922,7 @@
 
     .line 9
     .line 10
-    iget-object v4, p3, Lorg/telegram/tgnet/TLRPC$WallPaper;->document:Lorg/telegram/tgnet/TLRPC$Document;
+    iget-object v4, p3, Lkqc;->document:Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 11
     .line 12
@@ -3018,7 +3001,7 @@
     .line 48
     .line 49
     .line 50
-    iget p0, p0, Ldd0;->currentAccount:I
+    iget p0, p0, Lyd0;->currentAccount:I
 
     .line 51
     .line 52
@@ -3091,7 +3074,7 @@
     .line 86
     .line 87
     .line 88
-    iget p0, p0, Ldd0;->currentAccount:I
+    iget p0, p0, Lyd0;->currentAccount:I
 
     .line 89
     .line 90
@@ -3134,7 +3117,7 @@
     return-void
 .end method
 
-.method public final q(JLjlb;Lorg/telegram/tgnet/TLRPC$ChatTheme;Z)V
+.method public final q(JLf9e;Lllb;Z)V
     .locals 5
 
     .line 1
@@ -3150,11 +3133,11 @@
     move-result-object v1
 
     .line 7
-    check-cast v1, Ljlb;
+    check-cast v1, Lf9e;
 
     .line 8
     .line 9
-    invoke-static {v1, p3}, Ljlb;->a(Ljlb;Ljlb;)Z
+    invoke-static {v1, p3}, Lf9e;->a(Lf9e;Lf9e;)Z
 
     .line 10
     .line 11
@@ -3190,7 +3173,7 @@
     .line 24
     .line 25
     .line 26
-    iget-object v0, p3, Ljlb;->b:Ljava/lang/String;
+    iget-object v0, p3, Lf9e;->b:Ljava/lang/String;
 
     .line 27
     .line 28
@@ -3215,7 +3198,7 @@
 
     .line 37
     .line 38
-    invoke-virtual {p0}, Ldd0;->getMessagesController()Ld97;
+    invoke-virtual {p0}, Lyd0;->getMessagesController()Lra7;
 
     .line 39
     .line 40
@@ -3223,7 +3206,7 @@
     move-result-object v0
 
     .line 42
-    invoke-virtual {v0, p1, p2}, Ld97;->Y1(J)Lorg/telegram/tgnet/TLRPC$UserFull;
+    invoke-virtual {v0, p1, p2}, Lra7;->c2(J)Ljoc;
 
     .line 43
     .line 44
@@ -3239,7 +3222,7 @@
 
     .line 49
     .line 50
-    invoke-virtual {p3}, Ljlb;->b()Z
+    invoke-virtual {p3}, Lf9e;->b()Z
 
     .line 51
     .line 52
@@ -3256,11 +3239,11 @@
     .line 57
     .line 58
     :cond_1
-    iput-object p4, v0, Lorg/telegram/tgnet/TLRPC$UserFull;->theme:Lorg/telegram/tgnet/TLRPC$ChatTheme;
+    iput-object p4, v0, Ljoc;->theme:Lllb;
 
     .line 59
     .line 60
-    invoke-virtual {p0}, Ldd0;->getMessagesStorage()Lsb7;
+    invoke-virtual {p0}, Lyd0;->getMessagesStorage()Lhd7;
 
     .line 61
     .line 62
@@ -3268,7 +3251,7 @@
     move-result-object p4
 
     .line 64
-    invoke-virtual {p4, v0, v2}, Lsb7;->m2(Lorg/telegram/tgnet/TLRPC$UserFull;Z)V
+    invoke-virtual {p4, v0, v2}, Lhd7;->q2(Ljoc;Z)V
 
     .line 65
     .line 66
@@ -3277,7 +3260,7 @@
 
     .line 68
     :cond_2
-    invoke-virtual {p0}, Ldd0;->getMessagesController()Ld97;
+    invoke-virtual {p0}, Lyd0;->getMessagesController()Lra7;
 
     .line 69
     .line 70
@@ -3288,7 +3271,7 @@
     neg-long v3, p1
 
     .line 73
-    invoke-virtual {p4, v3, v4}, Ld97;->N0(J)Lorg/telegram/tgnet/TLRPC$ChatFull;
+    invoke-virtual {p4, v3, v4}, Lra7;->P0(J)Lmjb;
 
     .line 74
     .line 75
@@ -3304,7 +3287,7 @@
 
     .line 80
     .line 81
-    iget-object v0, p3, Ljlb;->a:Ljava/lang/String;
+    iget-object v0, p3, Lf9e;->a:Ljava/lang/String;
 
     .line 82
     .line 83
@@ -3316,11 +3299,11 @@
 
     .line 85
     :goto_1
-    iput-object v0, p4, Lorg/telegram/tgnet/TLRPC$ChatFull;->theme_emoticon:Ljava/lang/String;
+    iput-object v0, p4, Lmjb;->theme_emoticon:Ljava/lang/String;
 
     .line 86
     .line 87
-    invoke-virtual {p0}, Ldd0;->getMessagesStorage()Lsb7;
+    invoke-virtual {p0}, Lyd0;->getMessagesStorage()Lhd7;
 
     .line 88
     .line 89
@@ -3328,7 +3311,7 @@
     move-result-object v0
 
     .line 91
-    invoke-virtual {v0, p4, v2}, Lsb7;->Q1(Lorg/telegram/tgnet/TLRPC$ChatFull;Z)V
+    invoke-virtual {v0, p4, v2}, Lhd7;->T1(Lmjb;Z)V
 
     .line 92
     .line 93
@@ -3375,7 +3358,7 @@
     .line 112
     .line 113
     .line 114
-    iget v2, p0, Ldd0;->currentAccount:I
+    iget v2, p0, Lyd0;->currentAccount:I
 
     .line 115
     .line 116
@@ -3410,11 +3393,11 @@
 
     .line 132
     .line 133
-    iget-object v2, p3, Ljlb;->a:Ljava/lang/String;
+    iget-object v2, p3, Lf9e;->a:Ljava/lang/String;
 
     .line 134
     .line 135
-    iget-object v3, p3, Ljlb;->b:Ljava/lang/String;
+    iget-object v3, p3, Lf9e;->b:Ljava/lang/String;
 
     .line 136
     .line 137
@@ -3479,11 +3462,11 @@
 
     .line 164
     .line 165
-    new-instance p4, Lorg/telegram/tgnet/TLRPC$TL_messages_setChatTheme;
+    new-instance p4, Lcsd;
 
     .line 166
     .line 167
-    invoke-direct {p4}, Lorg/telegram/tgnet/TLRPC$TL_messages_setChatTheme;-><init>()V
+    invoke-direct {p4}, Lorg/telegram/tgnet/TLMethod;-><init>()V
 
     .line 168
     .line 169
@@ -3492,7 +3475,7 @@
 
     .line 171
     .line 172
-    iget-object p5, p3, Ljlb;->a:Ljava/lang/String;
+    iget-object p5, p3, Lf9e;->a:Ljava/lang/String;
 
     .line 173
     .line 174
@@ -3508,16 +3491,16 @@
 
     .line 179
     .line 180
-    new-instance p3, Lorg/telegram/tgnet/TLRPC$Tl_inputChatTheme;
+    new-instance p3, Ljrb;
 
     .line 181
     .line 182
-    invoke-direct {p3}, Lorg/telegram/tgnet/TLRPC$Tl_inputChatTheme;-><init>()V
+    invoke-direct {p3}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 183
     .line 184
     .line 185
-    iput-object p5, p3, Lorg/telegram/tgnet/TLRPC$Tl_inputChatTheme;->emoticon:Ljava/lang/String;
+    iput-object p5, p3, Ljrb;->emoticon:Ljava/lang/String;
 
     .line 186
     .line 187
@@ -3525,7 +3508,7 @@
 
     .line 188
     :cond_7
-    iget-object p3, p3, Ljlb;->b:Ljava/lang/String;
+    iget-object p3, p3, Lf9e;->b:Ljava/lang/String;
 
     .line 189
     .line 190
@@ -3541,16 +3524,16 @@
 
     .line 195
     .line 196
-    new-instance p5, Lorg/telegram/tgnet/TLRPC$Tl_inputChatThemeUniqueGift;
+    new-instance p5, Llrb;
 
     .line 197
     .line 198
-    invoke-direct {p5}, Lorg/telegram/tgnet/TLRPC$Tl_inputChatThemeUniqueGift;-><init>()V
+    invoke-direct {p5}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 199
     .line 200
     .line 201
-    iput-object p3, p5, Lorg/telegram/tgnet/TLRPC$Tl_inputChatThemeUniqueGift;->slug:Ljava/lang/String;
+    iput-object p3, p5, Llrb;->slug:Ljava/lang/String;
 
     .line 202
     .line 203
@@ -3561,21 +3544,21 @@
 
     .line 205
     :cond_8
-    new-instance p3, Lorg/telegram/tgnet/TLRPC$Tl_inputChatThemeEmpty;
+    new-instance p3, Lkrb;
 
     .line 206
     .line 207
-    invoke-direct {p3}, Lorg/telegram/tgnet/TLRPC$Tl_inputChatThemeEmpty;-><init>()V
+    invoke-direct {p3}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 208
     .line 209
     .line 210
     :goto_4
-    iput-object p3, p4, Lorg/telegram/tgnet/TLRPC$TL_messages_setChatTheme;->theme:Lorg/telegram/tgnet/TLRPC$InputChatTheme;
+    iput-object p3, p4, Lcsd;->theme:Lirb;
 
     .line 211
     .line 212
-    invoke-virtual {p0}, Ldd0;->getMessagesController()Ld97;
+    invoke-virtual {p0}, Lyd0;->getMessagesController()Lra7;
 
     .line 213
     .line 214
@@ -3583,7 +3566,7 @@
     move-result-object p3
 
     .line 216
-    invoke-virtual {p3, p1, p2}, Ld97;->j1(J)Lorg/telegram/tgnet/TLRPC$InputPeer;
+    invoke-virtual {p3, p1, p2}, Lra7;->n1(J)Lgub;
 
     .line 217
     .line 218
@@ -3591,11 +3574,11 @@
     move-result-object p1
 
     .line 220
-    iput-object p1, p4, Lorg/telegram/tgnet/TLRPC$TL_messages_setChatTheme;->peer:Lorg/telegram/tgnet/TLRPC$InputPeer;
+    iput-object p1, p4, Lcsd;->peer:Lgub;
 
     .line 221
     .line 222
-    invoke-virtual {p0}, Ldd0;->getConnectionsManager()Lorg/telegram/tgnet/ConnectionsManager;
+    invoke-virtual {p0}, Lyd0;->getConnectionsManager()Lorg/telegram/tgnet/ConnectionsManager;
 
     .line 223
     .line 224
@@ -3603,19 +3586,19 @@
     move-result-object p1
 
     .line 226
-    new-instance p2, Lv52;
+    new-instance p2, Lx52;
 
     .line 227
     .line 228
     const/4 p3, 0x2
 
     .line 229
-    invoke-direct {p2, p0, p3}, Lv52;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {p2, p0, p3}, Lx52;-><init>(Ljava/lang/Object;B)V
 
     .line 230
     .line 231
     .line 232
-    invoke-virtual {p1, p4, v1, p2}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequestTyped(Lorg/telegram/tgnet/TLMethod;Ljava/util/concurrent/Executor;Lo8c;)I
+    invoke-virtual {p1, p4, v1, p2}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequestTyped(Lorg/telegram/tgnet/TLMethod;Ljava/util/concurrent/Executor;Lmwe;)I
 
     .line 233
     .line 234
@@ -3809,7 +3792,7 @@
     return-void
 .end method
 
-.method public final s(JLjava/lang/String;Lbkb;Lw07;Lqc;)I
+.method public final s(JLjava/lang/String;Lr7e;Lh27;Lod;)I
     .locals 17
 
     .line 1
@@ -3833,11 +3816,11 @@
 
     .line 10
     .line 11
-    new-instance v7, Lorg/telegram/tgnet/TLRPC$TL_messages_setChatWallPaper;
+    new-instance v7, Ldsd;
 
     .line 12
     .line 13
-    invoke-direct {v7}, Lorg/telegram/tgnet/TLRPC$TL_messages_setChatWallPaper;-><init>()V
+    invoke-direct {v7}, Lorg/telegram/tgnet/TLMethod;-><init>()V
 
     .line 14
     .line 15
@@ -3850,7 +3833,7 @@
 
     .line 19
     .line 20
-    iget v8, v1, Ldd0;->currentAccount:I
+    iget v8, v1, Lyd0;->currentAccount:I
 
     .line 21
     .line 22
@@ -3858,7 +3841,7 @@
 
     .line 23
     .line 24
-    invoke-static {v8}, Ld97;->s1(I)Ld97;
+    invoke-static {v8}, Lra7;->w1(I)Lra7;
 
     .line 25
     .line 26
@@ -3874,7 +3857,7 @@
     move-result-object v9
 
     .line 32
-    invoke-virtual {v8, v9}, Ld97;->X1(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$User;
+    invoke-virtual {v8, v9}, Lra7;->b2(Ljava/lang/Long;)Lioc;
 
     .line 33
     .line 34
@@ -3882,7 +3865,7 @@
     move-result-object v8
 
     .line 36
-    invoke-static {v8}, Ld97;->n1(Lorg/telegram/tgnet/TLRPC$User;)Lorg/telegram/tgnet/TLRPC$InputPeer;
+    invoke-static {v8}, Lra7;->q1(Lioc;)Lgub;
 
     .line 37
     .line 38
@@ -3890,7 +3873,7 @@
     move-result-object v8
 
     .line 40
-    iput-object v8, v7, Lorg/telegram/tgnet/TLRPC$TL_messages_setChatWallPaper;->peer:Lorg/telegram/tgnet/TLRPC$InputPeer;
+    iput-object v8, v7, Ldsd;->peer:Lgub;
 
     .line 41
     .line 42
@@ -3898,7 +3881,7 @@
 
     .line 43
     :cond_0
-    invoke-static {v8}, Ld97;->s1(I)Ld97;
+    invoke-static {v8}, Lra7;->w1(I)Lra7;
 
     .line 44
     .line 45
@@ -3917,7 +3900,7 @@
     move-result-object v9
 
     .line 52
-    invoke-virtual {v8, v9}, Ld97;->M0(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$Chat;
+    invoke-virtual {v8, v9}, Lra7;->O0(Ljava/lang/Long;)Lkjb;
 
     .line 53
     .line 54
@@ -3925,7 +3908,7 @@
     move-result-object v8
 
     .line 56
-    invoke-static {v8}, Ld97;->l1(Lorg/telegram/tgnet/TLRPC$Chat;)Lorg/telegram/tgnet/TLRPC$InputPeer;
+    invoke-static {v8}, Lra7;->o1(Lkjb;)Lgub;
 
     .line 57
     .line 58
@@ -3933,16 +3916,16 @@
     move-result-object v8
 
     .line 60
-    iput-object v8, v7, Lorg/telegram/tgnet/TLRPC$TL_messages_setChatWallPaper;->peer:Lorg/telegram/tgnet/TLRPC$InputPeer;
+    iput-object v8, v7, Ldsd;->peer:Lgub;
 
     .line 61
     .line 62
     :goto_0
-    iget-boolean v8, v0, Lbkb;->o:Z
+    iget-boolean v8, v0, Lr7e;->o:Z
 
     .line 63
     .line 64
-    iput-boolean v8, v7, Lorg/telegram/tgnet/TLRPC$TL_messages_setChatWallPaper;->for_both:Z
+    iput-boolean v8, v7, Ldsd;->for_both:Z
 
     .line 65
     .line 66
@@ -3950,15 +3933,15 @@
 
     .line 67
     .line 68
-    iget-object v10, v4, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v10, v4, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 69
     .line 70
-    iget-object v10, v10, Lorg/telegram/tgnet/TLRPC$Message;->action:Lorg/telegram/tgnet/TLRPC$MessageAction;
+    iget-object v10, v10, Lorg/telegram/tgnet/TLRPC$Message;->action:Lzzb;
 
     .line 71
     .line 72
-    instance-of v10, v10, Lorg/telegram/tgnet/TLRPC$TL_messageActionSetChatWallPaper;
+    instance-of v10, v10, Lp2c;
 
     .line 73
     .line 74
@@ -3966,7 +3949,7 @@
 
     .line 75
     .line 76
-    iget v10, v7, Lorg/telegram/tgnet/TLRPC$TL_messages_setChatWallPaper;->flags:I
+    iget v10, v7, Ldsd;->flags:I
 
     .line 77
     .line 78
@@ -3976,11 +3959,11 @@
     or-int/2addr v10, v11
 
     .line 80
-    iput v10, v7, Lorg/telegram/tgnet/TLRPC$TL_messages_setChatWallPaper;->flags:I
+    iput v10, v7, Ldsd;->flags:I
 
     .line 81
     .line 82
-    invoke-virtual {v4}, Lw07;->f1()I
+    invoke-virtual {v4}, Lh27;->j1()I
 
     .line 83
     .line 84
@@ -3988,11 +3971,11 @@
     move-result v10
 
     .line 86
-    iput v10, v7, Lorg/telegram/tgnet/TLRPC$TL_messages_setChatWallPaper;->id:I
+    iput v10, v7, Ldsd;->id:I
 
     .line 87
     .line 88
-    iget v10, v1, Ldd0;->currentAccount:I
+    iget v10, v1, Lyd0;->currentAccount:I
 
     .line 89
     .line 90
@@ -4003,7 +3986,7 @@
 
     .line 92
     .line 93
-    invoke-static {v10}, Ld97;->s1(I)Ld97;
+    invoke-static {v10}, Lra7;->w1(I)Lra7;
 
     .line 94
     .line 95
@@ -4011,7 +3994,7 @@
     move-result-object v6
 
     .line 97
-    invoke-virtual {v6, v2, v3}, Ld97;->Y1(J)Lorg/telegram/tgnet/TLRPC$UserFull;
+    invoke-virtual {v6, v2, v3}, Lra7;->c2(J)Ljoc;
 
     .line 98
     .line 99
@@ -4026,7 +4009,7 @@
 
     .line 103
     :cond_1
-    invoke-static {v10}, Ld97;->s1(I)Ld97;
+    invoke-static {v10}, Lra7;->w1(I)Lra7;
 
     .line 104
     .line 105
@@ -4037,7 +4020,7 @@
     neg-long v13, v2
 
     .line 108
-    invoke-virtual {v6, v13, v14}, Ld97;->N0(J)Lorg/telegram/tgnet/TLRPC$ChatFull;
+    invoke-virtual {v6, v13, v14}, Lra7;->P0(J)Lmjb;
 
     .line 109
     .line 110
@@ -4052,28 +4035,28 @@
 
     .line 114
     :goto_1
-    iget-object v4, v4, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v4, v4, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 115
     .line 116
-    iget-object v4, v4, Lorg/telegram/tgnet/TLRPC$Message;->action:Lorg/telegram/tgnet/TLRPC$MessageAction;
+    iget-object v4, v4, Lorg/telegram/tgnet/TLRPC$Message;->action:Lzzb;
 
     .line 117
     .line 118
-    check-cast v4, Lorg/telegram/tgnet/TLRPC$TL_messageActionSetChatWallPaper;
+    check-cast v4, Lp2c;
 
     .line 119
     .line 120
-    new-instance v13, Lorg/telegram/tgnet/TLRPC$TL_wallPaper;
+    new-instance v13, Loqc;
 
     .line 121
     .line 122
-    invoke-direct {v13}, Lorg/telegram/tgnet/TLRPC$TL_wallPaper;-><init>()V
+    invoke-direct {v13}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 123
     .line 124
     .line 125
-    iget-object v14, v4, Lorg/telegram/tgnet/TLRPC$MessageAction;->wallpaper:Lorg/telegram/tgnet/TLRPC$WallPaper;
+    iget-object v14, v4, Lzzb;->wallpaper:Lkqc;
 
     .line 126
     .line 127
@@ -4084,36 +4067,36 @@
 
     .line 129
     .line 130
-    iget-wide v8, v14, Lorg/telegram/tgnet/TLRPC$WallPaper;->id:J
+    iget-wide v8, v14, Lkqc;->id:J
 
     .line 131
     .line 132
-    iput-wide v8, v13, Lorg/telegram/tgnet/TLRPC$WallPaper;->id:J
+    iput-wide v8, v13, Lkqc;->id:J
 
     .line 133
     .line 134
-    iget-object v8, v14, Lorg/telegram/tgnet/TLRPC$WallPaper;->document:Lorg/telegram/tgnet/TLRPC$Document;
+    iget-object v8, v14, Lkqc;->document:Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 135
     .line 136
-    iput-object v8, v13, Lorg/telegram/tgnet/TLRPC$WallPaper;->document:Lorg/telegram/tgnet/TLRPC$Document;
+    iput-object v8, v13, Lkqc;->document:Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 137
     .line 138
-    new-instance v8, Lorg/telegram/tgnet/TLRPC$TL_wallPaperSettings;
+    new-instance v8, Lmqc;
 
     .line 139
     .line 140
-    invoke-direct {v8}, Lorg/telegram/tgnet/TLRPC$TL_wallPaperSettings;-><init>()V
+    invoke-direct {v8}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 141
     .line 142
     .line 143
-    iput-object v8, v13, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    iput-object v8, v13, Lkqc;->settings:Llqc;
 
     .line 144
     .line 145
-    iget v9, v0, Lbkb;->k:F
+    iget v9, v0, Lr7e;->k:F
 
     .line 146
     .line 147
@@ -4127,67 +4110,67 @@
     float-to-int v9, v9
 
     .line 151
-    iput v9, v8, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->intensity:I
+    iput v9, v8, Llqc;->intensity:I
 
     .line 152
     .line 153
-    iget-boolean v9, v0, Lbkb;->j:Z
+    iget-boolean v9, v0, Lr7e;->j:Z
 
     .line 154
     .line 155
-    iput-boolean v9, v8, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->motion:Z
+    iput-boolean v9, v8, Llqc;->motion:Z
 
     .line 156
     .line 157
-    iget-boolean v9, v0, Lbkb;->i:Z
+    iget-boolean v9, v0, Lr7e;->i:Z
 
     .line 158
     .line 159
-    iput-boolean v9, v8, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->blur:Z
+    iput-boolean v9, v8, Llqc;->blur:Z
 
     .line 160
     .line 161
-    iget v9, v0, Lbkb;->d:I
+    iget v9, v0, Lr7e;->d:I
 
     .line 162
     .line 163
-    iput v9, v8, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->background_color:I
+    iput v9, v8, Llqc;->background_color:I
 
     .line 164
     .line 165
-    iget v9, v0, Lbkb;->e:I
+    iget v9, v0, Lr7e;->e:I
 
     .line 166
     .line 167
-    iput v9, v8, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->second_background_color:I
+    iput v9, v8, Llqc;->second_background_color:I
 
     .line 168
     .line 169
-    iget v9, v0, Lbkb;->f:I
+    iget v9, v0, Lr7e;->f:I
 
     .line 170
     .line 171
-    iput v9, v8, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->third_background_color:I
+    iput v9, v8, Llqc;->third_background_color:I
 
     .line 172
     .line 173
-    iget v9, v0, Lbkb;->g:I
+    iget v9, v0, Lr7e;->g:I
 
     .line 174
     .line 175
-    iput v9, v8, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->fourth_background_color:I
+    iput v9, v8, Llqc;->fourth_background_color:I
 
     .line 176
     .line 177
-    iget v9, v0, Lbkb;->h:I
+    iget v9, v0, Lr7e;->h:I
 
     .line 178
     .line 179
-    iput v9, v8, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->rotation:I
+    iput v9, v8, Llqc;->rotation:I
 
     .line 180
     .line 181
-    iput-object v5, v13, Lorg/telegram/tgnet/TLRPC$WallPaper;->uploadingImage:Ljava/lang/String;
+    iput-object v5, v13, Lkqc;->uploadingImage:Ljava/lang/String;
 
     .line 182
     .line 183
@@ -4195,7 +4178,7 @@
 
     .line 184
     .line 185
-    iget-object v12, v6, Lorg/telegram/tgnet/TLRPC$UserFull;->wallpaper:Lorg/telegram/tgnet/TLRPC$WallPaper;
+    iget-object v12, v6, Ljoc;->wallpaper:Lkqc;
 
     .line 186
     .line 187
@@ -4207,7 +4190,7 @@
 
     .line 189
     .line 190
-    iget-object v12, v10, Lorg/telegram/tgnet/TLRPC$ChatFull;->wallpaper:Lorg/telegram/tgnet/TLRPC$WallPaper;
+    iget-object v12, v10, Lmjb;->wallpaper:Lkqc;
 
     .line 191
     .line 192
@@ -4217,7 +4200,7 @@
 
     .line 193
     .line 194
-    iget-object v8, v12, Lorg/telegram/tgnet/TLRPC$WallPaper;->uploadingImage:Ljava/lang/String;
+    iget-object v8, v12, Lkqc;->uploadingImage:Ljava/lang/String;
 
     .line 195
     .line 196
@@ -4237,20 +4220,20 @@
 
     .line 203
     .line 204
-    iget-object v8, v12, Lorg/telegram/tgnet/TLRPC$WallPaper;->stripedThumb:Landroid/graphics/Bitmap;
+    iget-object v8, v12, Lkqc;->stripedThumb:Landroid/graphics/Bitmap;
 
     .line 205
     .line 206
-    iput-object v8, v13, Lorg/telegram/tgnet/TLRPC$WallPaper;->stripedThumb:Landroid/graphics/Bitmap;
+    iput-object v8, v13, Lkqc;->stripedThumb:Landroid/graphics/Bitmap;
 
     .line 207
     .line 208
     :cond_4
-    iget-object v8, v13, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    iget-object v8, v13, Lkqc;->settings:Llqc;
 
     .line 209
     .line 210
-    iget v9, v8, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->flags:I
+    iget v9, v8, Llqc;->flags:I
 
     .line 211
     .line 212
@@ -4258,114 +4241,114 @@
 
     .line 213
     .line 214
-    iput v9, v8, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->flags:I
+    iput v9, v8, Llqc;->flags:I
 
     .line 215
     .line 216
-    new-instance v8, Lorg/telegram/tgnet/TLRPC$TL_wallPaper;
+    new-instance v8, Loqc;
 
     .line 217
     .line 218
-    invoke-direct {v8}, Lorg/telegram/tgnet/TLRPC$TL_wallPaper;-><init>()V
+    invoke-direct {v8}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 219
     .line 220
     .line 221
-    iget-object v4, v4, Lorg/telegram/tgnet/TLRPC$MessageAction;->wallpaper:Lorg/telegram/tgnet/TLRPC$WallPaper;
+    iget-object v4, v4, Lzzb;->wallpaper:Lkqc;
 
     .line 222
     .line 223
-    iget-boolean v9, v4, Lorg/telegram/tgnet/TLRPC$WallPaper;->pattern:Z
+    iget-boolean v9, v4, Lkqc;->pattern:Z
 
     .line 224
     .line 225
-    iput-boolean v9, v8, Lorg/telegram/tgnet/TLRPC$WallPaper;->pattern:Z
+    iput-boolean v9, v8, Lkqc;->pattern:Z
 
     .line 226
     .line 227
-    iget-wide v11, v4, Lorg/telegram/tgnet/TLRPC$WallPaper;->id:J
+    iget-wide v11, v4, Lkqc;->id:J
 
     .line 228
     .line 229
-    iput-wide v11, v8, Lorg/telegram/tgnet/TLRPC$WallPaper;->id:J
+    iput-wide v11, v8, Lkqc;->id:J
 
     .line 230
     .line 231
-    iget-object v11, v4, Lorg/telegram/tgnet/TLRPC$WallPaper;->document:Lorg/telegram/tgnet/TLRPC$Document;
+    iget-object v11, v4, Lkqc;->document:Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 232
     .line 233
-    iput-object v11, v8, Lorg/telegram/tgnet/TLRPC$WallPaper;->document:Lorg/telegram/tgnet/TLRPC$Document;
+    iput-object v11, v8, Lkqc;->document:Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 234
     .line 235
-    iget v11, v4, Lorg/telegram/tgnet/TLRPC$WallPaper;->flags:I
+    iget v11, v4, Lkqc;->flags:I
 
     .line 236
     .line 237
-    iget-boolean v12, v4, Lorg/telegram/tgnet/TLRPC$WallPaper;->creator:Z
+    iget-boolean v12, v4, Lkqc;->creator:Z
 
     .line 238
     .line 239
-    iput-boolean v12, v8, Lorg/telegram/tgnet/TLRPC$WallPaper;->creator:Z
+    iput-boolean v12, v8, Lkqc;->creator:Z
 
     .line 240
     .line 241
-    iget-boolean v12, v4, Lorg/telegram/tgnet/TLRPC$WallPaper;->dark:Z
+    iget-boolean v12, v4, Lkqc;->dark:Z
 
     .line 242
     .line 243
-    iput-boolean v12, v8, Lorg/telegram/tgnet/TLRPC$WallPaper;->dark:Z
+    iput-boolean v12, v8, Lkqc;->dark:Z
 
     .line 244
     .line 245
-    iget-boolean v12, v4, Lorg/telegram/tgnet/TLRPC$WallPaper;->isDefault:Z
+    iget-boolean v12, v4, Lkqc;->isDefault:Z
 
     .line 246
     .line 247
-    iput-boolean v12, v8, Lorg/telegram/tgnet/TLRPC$WallPaper;->isDefault:Z
+    iput-boolean v12, v8, Lkqc;->isDefault:Z
 
     .line 248
     .line 249
-    iget-object v12, v4, Lorg/telegram/tgnet/TLRPC$WallPaper;->slug:Ljava/lang/String;
+    iget-object v12, v4, Lkqc;->slug:Ljava/lang/String;
 
     .line 250
     .line 251
-    iput-object v12, v8, Lorg/telegram/tgnet/TLRPC$WallPaper;->slug:Ljava/lang/String;
+    iput-object v12, v8, Lkqc;->slug:Ljava/lang/String;
 
     .line 252
     .line 253
     move-object v12, v10
 
     .line 254
-    iget-wide v9, v4, Lorg/telegram/tgnet/TLRPC$WallPaper;->access_hash:J
+    iget-wide v9, v4, Lkqc;->access_hash:J
 
     .line 255
     .line 256
-    iput-wide v9, v8, Lorg/telegram/tgnet/TLRPC$WallPaper;->access_hash:J
+    iput-wide v9, v8, Lkqc;->access_hash:J
 
     .line 257
     .line 258
-    iget-object v4, v4, Lorg/telegram/tgnet/TLRPC$WallPaper;->stripedThumb:Landroid/graphics/Bitmap;
+    iget-object v4, v4, Lkqc;->stripedThumb:Landroid/graphics/Bitmap;
 
     .line 259
     .line 260
-    iput-object v4, v8, Lorg/telegram/tgnet/TLRPC$WallPaper;->stripedThumb:Landroid/graphics/Bitmap;
+    iput-object v4, v8, Lkqc;->stripedThumb:Landroid/graphics/Bitmap;
 
     .line 261
     .line 262
-    iget-object v4, v13, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    iget-object v4, v13, Lkqc;->settings:Llqc;
 
     .line 263
     .line 264
-    iput-object v4, v8, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    iput-object v4, v8, Lkqc;->settings:Llqc;
 
     .line 265
     .line 266
     or-int/2addr v11, v15
 
     .line 267
-    iput v11, v8, Lorg/telegram/tgnet/TLRPC$WallPaper;->flags:I
+    iput v11, v8, Lkqc;->flags:I
 
     .line 268
     .line 269
@@ -4376,11 +4359,11 @@
 
     .line 271
     .line 272
-    iput-object v8, v6, Lorg/telegram/tgnet/TLRPC$UserFull;->wallpaper:Lorg/telegram/tgnet/TLRPC$WallPaper;
+    iput-object v8, v6, Ljoc;->wallpaper:Lkqc;
 
     .line 273
     .line 274
-    iget v8, v6, Lorg/telegram/tgnet/TLRPC$UserFull;->flags:I
+    iget v8, v6, Ljoc;->flags:I
 
     .line 275
     .line 276
@@ -4391,11 +4374,11 @@
     or-int/2addr v8, v9
 
     .line 279
-    iput v8, v6, Lorg/telegram/tgnet/TLRPC$UserFull;->flags:I
+    iput v8, v6, Ljoc;->flags:I
 
     .line 280
     .line 281
-    invoke-virtual {v1}, Ldd0;->getMessagesStorage()Lsb7;
+    invoke-virtual {v1}, Lyd0;->getMessagesStorage()Lhd7;
 
     .line 282
     .line 283
@@ -4403,16 +4386,16 @@
     move-result-object v8
 
     .line 285
-    invoke-virtual {v8, v6, v4}, Lsb7;->m2(Lorg/telegram/tgnet/TLRPC$UserFull;Z)V
+    invoke-virtual {v8, v6, v4}, Lhd7;->q2(Ljoc;Z)V
 
     .line 286
     .line 287
     .line 288
-    iget v8, v1, Ldd0;->currentAccount:I
+    iget v8, v1, Lyd0;->currentAccount:I
 
     .line 289
     .line 290
-    invoke-static {v8}, Lzk7;->f(I)Lzk7;
+    invoke-static {v8}, Lxm7;->f(I)Lxm7;
 
     .line 291
     .line 292
@@ -4443,11 +4426,11 @@
 
     .line 304
     .line 305
-    sget v6, Lzk7;->F0:I
+    sget v6, Lxm7;->F0:I
 
     .line 306
     .line 307
-    invoke-virtual {v8, v6, v10}, Lzk7;->k(I[Ljava/lang/Object;)V
+    invoke-virtual {v8, v6, v10}, Lxm7;->k(I[Ljava/lang/Object;)V
 
     .line 308
     .line 309
@@ -4460,11 +4443,11 @@
 
     .line 312
     .line 313
-    iput-object v8, v12, Lorg/telegram/tgnet/TLRPC$ChatFull;->wallpaper:Lorg/telegram/tgnet/TLRPC$WallPaper;
+    iput-object v8, v12, Lmjb;->wallpaper:Lkqc;
 
     .line 314
     .line 315
-    iget v6, v12, Lorg/telegram/tgnet/TLRPC$ChatFull;->flags2:I
+    iget v6, v12, Lmjb;->flags2:I
 
     .line 316
     .line 317
@@ -4472,11 +4455,11 @@
 
     .line 318
     .line 319
-    iput v6, v12, Lorg/telegram/tgnet/TLRPC$ChatFull;->flags2:I
+    iput v6, v12, Lmjb;->flags2:I
 
     .line 320
     .line 321
-    invoke-virtual {v1}, Ldd0;->getMessagesStorage()Lsb7;
+    invoke-virtual {v1}, Lyd0;->getMessagesStorage()Lhd7;
 
     .line 322
     .line 323
@@ -4484,16 +4467,16 @@
     move-result-object v6
 
     .line 325
-    invoke-virtual {v6, v12, v4}, Lsb7;->Q1(Lorg/telegram/tgnet/TLRPC$ChatFull;Z)V
+    invoke-virtual {v6, v12, v4}, Lhd7;->T1(Lmjb;Z)V
 
     .line 326
     .line 327
     .line 328
-    iget v6, v1, Ldd0;->currentAccount:I
+    iget v6, v1, Lyd0;->currentAccount:I
 
     .line 329
     .line 330
-    invoke-static {v6}, Lzk7;->f(I)Lzk7;
+    invoke-static {v6}, Lxm7;->f(I)Lxm7;
 
     .line 331
     .line 332
@@ -4539,11 +4522,11 @@
 
     .line 351
     .line 352
-    sget v8, Lzk7;->U:I
+    sget v8, Lxm7;->U:I
 
     .line 353
     .line 354
-    invoke-virtual {v6, v8, v10}, Lzk7;->k(I[Ljava/lang/Object;)V
+    invoke-virtual {v6, v8, v10}, Lxm7;->k(I[Ljava/lang/Object;)V
 
     .line 355
     .line 356
@@ -4556,7 +4539,7 @@
 
     .line 359
     .line 360
-    iget v4, v7, Lorg/telegram/tgnet/TLRPC$TL_messages_setChatWallPaper;->flags:I
+    iget v4, v7, Ldsd;->flags:I
 
     .line 361
     .line 362
@@ -4564,11 +4547,11 @@
 
     .line 363
     .line 364
-    iput v4, v7, Lorg/telegram/tgnet/TLRPC$TL_messages_setChatWallPaper;->flags:I
+    iput v4, v7, Ldsd;->flags:I
 
     .line 365
     .line 366
-    invoke-static {v0}, Ld97;->r1(Lbkb;)Lorg/telegram/tgnet/TLRPC$InputWallPaper;
+    invoke-static {v0}, Lra7;->v1(Lr7e;)Lzxb;
 
     .line 367
     .line 368
@@ -4576,7 +4559,7 @@
     move-result-object v4
 
     .line 370
-    iput-object v4, v7, Lorg/telegram/tgnet/TLRPC$TL_messages_setChatWallPaper;->wallpaper:Lorg/telegram/tgnet/TLRPC$InputWallPaper;
+    iput-object v4, v7, Ldsd;->wallpaper:Lzxb;
 
     .line 371
     .line 372
@@ -4586,7 +4569,7 @@
     .line 374
     :cond_7
     :goto_3
-    iget v6, v7, Lorg/telegram/tgnet/TLRPC$TL_messages_setChatWallPaper;->flags:I
+    iget v6, v7, Ldsd;->flags:I
 
     .line 375
     .line 376
@@ -4596,11 +4579,11 @@
     or-int/2addr v6, v15
 
     .line 378
-    iput v6, v7, Lorg/telegram/tgnet/TLRPC$TL_messages_setChatWallPaper;->flags:I
+    iput v6, v7, Ldsd;->flags:I
 
     .line 379
     .line 380
-    invoke-static {v0}, Ld97;->d2(Lbkb;)Lorg/telegram/tgnet/TLRPC$TL_wallPaperSettings;
+    invoke-static {v0}, Lra7;->h2(Lr7e;)Lmqc;
 
     .line 381
     .line 382
@@ -4608,11 +4591,11 @@
     move-result-object v0
 
     .line 384
-    iput-object v0, v7, Lorg/telegram/tgnet/TLRPC$TL_messages_setChatWallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    iput-object v0, v7, Ldsd;->settings:Llqc;
 
     .line 385
     .line 386
-    iget v0, v1, Ldd0;->currentAccount:I
+    iget v0, v1, Lyd0;->currentAccount:I
 
     .line 387
     .line 388
@@ -4624,7 +4607,7 @@
     move-result-object v8
 
     .line 392
-    new-instance v0, Lpp0;
+    new-instance v0, Lhq0;
 
     .line 393
     .line 394
@@ -4632,12 +4615,12 @@
 
     .line 395
     .line 396
-    invoke-direct/range {v0 .. v6}, Lpp0;-><init>(Llc2;JZLjava/lang/String;Lqc;)V
+    invoke-direct/range {v0 .. v6}, Lhq0;-><init>(Llc2;JZLjava/lang/String;Lod;)V
 
     .line 397
     .line 398
     .line 399
-    invoke-virtual {v8, v7, v0}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/RequestDelegate;)I
+    invoke-virtual {v8, v7, v0}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLMethod;Lorg/telegram/tgnet/RequestDelegate;)I
 
     .line 400
     .line 401

@@ -1,24 +1,55 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.content.res.Resources;
+import android.os.Build;
+import android.util.Base64;
+import androidx.media3.effect.DefaultVideoFrameProcessor$Factory$Builder;
+import java.util.concurrent.Executors;
+import p003j$.util.Objects;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class k60 implements lo7 {
+public final /* synthetic */ class k60 implements hcb {
 
     /* renamed from: a */
-    public static final k60 f35927a = new k60();
+    public final /* synthetic */ byte f36210a;
 
-    /* renamed from: b */
-    public static final w64 f35928b = w64.m29346c("networkType");
+    public /* synthetic */ k60(byte b) {
+        this.f36210a = b;
+    }
 
-    /* renamed from: c */
-    public static final w64 f35929c = w64.m29346c("mobileSubtype");
-
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final void mo111a(Object obj, Object obj2) {
-        ch7 ch7Var = (ch7) obj;
-        mo7 mo7Var = (mo7) obj2;
-        mo7Var.mo6960a(f35928b, ((x70) ch7Var).f82770a);
-        mo7Var.mo6960a(f35929c, ((x70) ch7Var).f82771b);
+    /* JADX WARN: Unreachable blocks removed: 2, instructions: 4 */
+    @Override // p000.hcb
+    public final Object get() {
+        switch (this.f36210a) {
+            case 0:
+                return Boolean.valueOf(Build.VERSION.SDK_INT > 37 && Objects.equals(jwe.m13811L("persist.audio.compressed_offload_implicit_aac"), "false"));
+            case 1:
+                return bfh.m2258a(Executors.newSingleThreadExecutor());
+            case 2:
+                byte[] bArr = new byte[12];
+                v83.f77929i.nextBytes(bArr);
+                return Base64.encodeToString(bArr, 10);
+            case 3:
+                return new l83(new ld0(), 50000, 1000, 50000, 50000, 1000, 1000, 2000, 1000, true, x79.f85135h);
+            case 4:
+                String m13811L = jwe.m13811L("ro.vendor.api_level");
+                if (m13811L == null) {
+                    m13811L = "";
+                }
+                return cbh.m3344g(m13811L);
+            case 5:
+                Resources system = Resources.getSystem();
+                int i = system.getDisplayMetrics().widthPixels;
+                try {
+                    i = system.getDimensionPixelSize(system.getIdentifier("config_mediaMetadataBitmapMaxSize", "dimen", "android"));
+                } catch (Resources.NotFoundException unused) {
+                }
+                return Integer.valueOf(i);
+            case 6:
+                return DefaultVideoFrameProcessor$Factory$Builder.class;
+            default:
+                throw new IllegalStateException();
+        }
     }
 }

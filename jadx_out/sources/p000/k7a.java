@@ -1,37 +1,95 @@
 package p000;
 
-import android.content.Context;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.p006ui.Components.UndoView;
-import org.telegram.p006ui.SessionsActivity;
-import org.telegram.tgnet.ConnectionsManager;
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_account;
+import android.graphics.Paint;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class k7a extends UndoView {
+public final class k7a {
 
-    /* renamed from: k0 */
-    public final /* synthetic */ SessionsActivity f36121k0;
+    /* renamed from: a */
+    public final Paint[] f36396a = new Paint[tj8.m27884G(3).length];
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public k7a(SessionsActivity sessionsActivity, Context context) {
-        super(context);
-        this.f36121k0 = sessionsActivity;
+    /* renamed from: b */
+    public s7e f36397b;
+
+    /* renamed from: c */
+    public float f36398c;
+
+    /* renamed from: d */
+    public float f36399d;
+
+    /* renamed from: e */
+    public float f36400e;
+
+    /* renamed from: f */
+    public float f36401f;
+
+    public k7a(s7e s7eVar) {
+        int i = 0;
+        while (true) {
+            Paint[] paintArr = this.f36396a;
+            if (i >= paintArr.length) {
+                this.f36397b = s7eVar;
+                return;
+            } else {
+                paintArr[i] = new Paint(5);
+                i++;
+            }
+        }
     }
 
-    @Override // org.telegram.p006ui.Components.UndoView
-    /* renamed from: d */
-    public final void mo13790d(int i, boolean z) {
-        int i2;
-        if (!z && getCurrentInfoObject() != null) {
-            TLRPC.TL_authorization tL_authorization = (TLRPC.TL_authorization) getCurrentInfoObject();
-            TL_account.resetAuthorization resetauthorization = new TL_account.resetAuthorization();
-            resetauthorization.hash = tL_authorization.hash;
-            i2 = ((AbstractC1227e) this.f36121k0).currentAccount;
-            ConnectionsManager.getInstance(i2).sendRequest(resetauthorization, new kh7(this, tL_authorization, (byte) 24));
+    /* renamed from: a */
+    public final void m14184a(Paint paint, float f) {
+        i7a m30804M0 = w7e.m30804M0(this.f36397b);
+        float f2 = this.f36398c;
+        if (f2 <= 0.0f) {
+            f2 = AbstractC0361gm.f23080q.x;
         }
-        super.mo13790d(i, z);
+        float f3 = f2;
+        float f4 = this.f36399d;
+        if (f4 <= 0.0f) {
+            f4 = AbstractC0361gm.f23080q.y;
+        }
+        float f5 = f4;
+        float f6 = this.f36400e;
+        float f7 = this.f36401f;
+        gz4 gz4Var = m30804M0.f29475e;
+        h7a m11537i = m30804M0.m11537i(1);
+        if (!i7a.m11529d(m11537i)) {
+            m11537i.f26090c.mo9392h(paint, f3, f5, f6, f7, f);
+            return;
+        }
+        gz4Var.m9390b(m11537i.f26096i);
+        fz4 fz4Var = m11537i.f26095h;
+        if (fz4Var == null) {
+            fz4Var = gz4.f24381s;
+        }
+        gz4Var.f24385d = fz4Var;
+        m30804M0.f29475e.mo9392h(paint, f3, f5, f6, f7, f * m11537i.f26098k);
+    }
+
+    /* renamed from: b */
+    public final Paint m14185b(float f, int i) {
+        Paint paint = this.f36396a[tj8.m27883F(i)];
+        i7a m30804M0 = w7e.m30804M0(this.f36397b);
+        float f2 = this.f36398c;
+        if (f2 <= 0.0f) {
+            f2 = AbstractC0361gm.f23080q.x;
+        }
+        float f3 = f2;
+        float f4 = this.f36399d;
+        if (f4 <= 0.0f) {
+            f4 = AbstractC0361gm.f23080q.y;
+        }
+        m30804M0.m11530a(i, paint, f3, f4, this.f36400e, this.f36401f, f);
+        return paint;
+    }
+
+    /* renamed from: c */
+    public final void m14186c(float f, float f2, float f3, float f4) {
+        this.f36398c = f;
+        this.f36399d = f2;
+        this.f36400e = f3;
+        this.f36401f = f4;
     }
 }

@@ -1,39 +1,17 @@
 package p000;
 
-import org.telegram.tgnet.p005tl.TL_chatlists;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class pa4 implements v8c {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class pa4 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f56605a;
+    public final String f58527a;
 
     /* renamed from: b */
-    public final /* synthetic */ ob4 f56606b;
+    public final String f58528b;
 
-    public /* synthetic */ pa4(ob4 ob4Var, byte b) {
-        this.f56605a = b;
-        this.f56606b = ob4Var;
-    }
-
-    @Override // p000.v8c
-    /* renamed from: a */
-    public final void mo82a(Object obj) {
-        byte b = this.f56605a;
-        ob4 ob4Var = this.f56606b;
-        switch (b) {
-            case 0:
-                ob4Var.finishFragment();
-                break;
-            case 1:
-            case 3:
-                ob4Var.m17374s0((TL_chatlists.TL_exportedChatlistInvite) obj);
-                break;
-            case 2:
-            default:
-                ob4Var.m17373r0((TL_chatlists.TL_exportedChatlistInvite) obj);
-                break;
-        }
+    public pa4(String str, String str2) {
+        this.f58527a = str;
+        this.f58528b = str2;
     }
 }

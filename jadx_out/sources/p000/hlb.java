@@ -1,42 +1,13 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
-import org.telegram.p006ui.Components.C1260s;
-import org.telegram.p006ui.Components.ThemeEditorView;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class hlb extends AnimatorListenerAdapter {
-
+public abstract class hlb extends TLObject {
     /* renamed from: a */
-    public final /* synthetic */ byte f27442a;
-
-    /* renamed from: b */
-    public final /* synthetic */ ThemeEditorView f27443b;
-
-    public /* synthetic */ hlb(ThemeEditorView themeEditorView, byte b) {
-        this.f27442a = b;
-        this.f27443b = themeEditorView;
-    }
-
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        byte b = this.f27442a;
-        ThemeEditorView themeEditorView = this.f27443b;
-        switch (b) {
-            case 0:
-                C1260s c1260s = themeEditorView.f52092c;
-                if (c1260s != null) {
-                    c1260s.setBackground(null);
-                    themeEditorView.f52099j.removeView(themeEditorView.f52092c);
-                    break;
-                }
-                break;
-            default:
-                gkb.m9657x1(themeEditorView.f52104o, true, false, false);
-                themeEditorView.m19227a();
-                break;
-        }
+    public static hlb m10835a(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (hlb) TLObject.TLdeserialize("ChatReactions", i != -352570692 ? i != 1385335754 ? i != 1713193015 ? null : new klb() : new ilb() : new jlb(), inputSerializedData, i, z);
     }
 }

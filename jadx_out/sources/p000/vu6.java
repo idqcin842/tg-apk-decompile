@@ -1,47 +1,102 @@
 package p000;
 
-import java.util.List;
+import android.content.Context;
+import android.media.session.MediaSession;
+import android.os.Handler;
+import android.os.RemoteCallbackList;
+import android.support.v4.media.MediaMetadataCompat;
+import android.support.v4.media.session.BinderC0029d;
+import android.support.v4.media.session.MediaSessionCompat$Token;
+import android.support.v4.media.session.PlaybackStateCompat;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class vu6 implements lv6, mv6, yq2 {
+public class vu6 {
 
     /* renamed from: a */
-    public final /* synthetic */ rv6 f77952a;
+    public final MediaSession f79896a;
 
     /* renamed from: b */
-    public final /* synthetic */ int f77953b;
+    public final BinderC0029d f79897b;
 
     /* renamed from: c */
-    public final /* synthetic */ int f77954c;
+    public final MediaSessionCompat$Token f79898c;
 
-    public /* synthetic */ vu6(rv6 rv6Var, int i, int i2) {
-        this.f77952a = rv6Var;
-        this.f77953b = i;
-        this.f77954c = i2;
+    /* renamed from: d */
+    public final Object f79899d = new Object();
+
+    /* renamed from: e */
+    public final RemoteCallbackList f79900e = new RemoteCallbackList();
+
+    /* renamed from: f */
+    public PlaybackStateCompat f79901f;
+
+    /* renamed from: g */
+    public ArrayList f79902g;
+
+    /* renamed from: h */
+    public MediaMetadataCompat f79903h;
+
+    /* renamed from: i */
+    public byte f79904i;
+
+    /* renamed from: j */
+    public int f79905j;
+
+    /* renamed from: k */
+    public uu6 f79906k;
+
+    /* renamed from: l */
+    public iw6 f79907l;
+
+    public vu6(Context context, String str) {
+        MediaSession mo2799a = mo2799a(context, str);
+        this.f79896a = mo2799a;
+        BinderC0029d binderC0029d = new BinderC0029d(this);
+        this.f79897b = binderC0029d;
+        this.f79898c = new MediaSessionCompat$Token(mo2799a.getSessionToken(), binderC0029d);
+        mo2799a.setFlags(3);
     }
 
-    @Override // p000.mv6
     /* renamed from: a */
-    public final void mo15946a(ke8 ke8Var, ts6 ts6Var, List list) {
-        rv6 rv6Var = this.f77952a;
-        ke8Var.mo14007r0(list, rv6Var.m23895f(ts6Var, ke8Var, this.f77953b), rv6Var.m23895f(ts6Var, ke8Var, this.f77954c));
+    public MediaSession mo2799a(Context context, String str) {
+        return new MediaSession(context, str);
     }
 
-    @Override // p000.yq2
-    public final void accept(Object obj) {
-        rv6 rv6Var = this.f77952a;
-        ((xt6) rv6Var.f64593a.get()).getClass();
-        pv6 pv6Var = rv6Var.f64604n;
-        if (pv6Var != null) {
-            pv6Var.setFixedSize(this.f77953b, this.f77954c);
+    /* renamed from: b */
+    public final uu6 m30392b() {
+        uu6 uu6Var;
+        synchronized (this.f79899d) {
+            uu6Var = this.f79906k;
+        }
+        return uu6Var;
+    }
+
+    /* renamed from: c */
+    public iw6 mo30393c() {
+        iw6 iw6Var;
+        synchronized (this.f79899d) {
+            iw6Var = this.f79907l;
+        }
+        return iw6Var;
+    }
+
+    /* renamed from: d */
+    public final void m30394d(uu6 uu6Var, Handler handler) {
+        synchronized (this.f79899d) {
+            this.f79906k = uu6Var;
+            this.f79896a.setCallback(uu6Var == null ? null : (tu6) uu6Var.f76575e, handler);
+            if (uu6Var != null) {
+                uu6Var.m29416c0(this, handler);
+            }
         }
     }
 
-    @Override // p000.lv6
     /* renamed from: e */
-    public final void mo15181e(ke8 ke8Var, ts6 ts6Var) {
-        rv6 rv6Var = this.f77952a;
-        ke8Var.mo13954P(rv6Var.m23895f(ts6Var, ke8Var, this.f77953b), rv6Var.m23895f(ts6Var, ke8Var, this.f77954c));
+    public void mo30395e(iw6 iw6Var) {
+        synchronized (this.f79899d) {
+            this.f79907l = iw6Var;
+        }
     }
 }

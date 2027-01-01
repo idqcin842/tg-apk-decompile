@@ -1,15 +1,22 @@
 package p000;
 
-import com.google.firebase.components.ComponentRegistrar;
-import java.util.List;
+import java.util.Set;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public interface ao2 {
-
-    /* renamed from: q */
-    public static final ez1 f3072q = new ez1((byte) 28);
-
     /* renamed from: a */
-    List mo1631a(ComponentRegistrar componentRegistrar);
+    Object mo1369a(Class cls);
+
+    /* renamed from: c */
+    Set mo1370c(jz8 jz8Var);
+
+    /* renamed from: d */
+    yv8 mo1371d(Class cls);
+
+    /* renamed from: g */
+    yv8 mo1372g(jz8 jz8Var);
+
+    /* renamed from: h */
+    Object mo1373h(jz8 jz8Var);
 }

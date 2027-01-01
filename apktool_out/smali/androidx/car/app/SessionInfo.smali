@@ -1,21 +1,21 @@
 .class public Landroidx/car/app/SessionInfo;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
-.field private static final CLUSTER_SUPPORTED_TEMPLATES_API_6:Lnl5;
+.field private static final CLUSTER_SUPPORTED_TEMPLATES_API_6:Lwn5;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lnl5;"
+            "Lwn5;"
         }
     .end annotation
 .end field
 
-.field private static final CLUSTER_SUPPORTED_TEMPLATES_LESS_THAN_API_6:Lnl5;
+.field private static final CLUSTER_SUPPORTED_TEMPLATES_LESS_THAN_API_6:Lwn5;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lnl5;"
+            "Lwn5;"
         }
     .end annotation
 .end field
@@ -40,11 +40,11 @@
     .locals 3
 
     .line 1
-    sget v0, Lnl5;->c:I
+    sget v0, Lwn5;->c:I
 
     .line 2
     .line 3
-    new-instance v0, Lyia;
+    new-instance v0, Loja;
 
     .line 4
     .line 5
@@ -52,20 +52,20 @@
 
     .line 6
     .line 7
-    invoke-direct {v0, v1}, Lyia;-><init>(Ljava/lang/Object;)V
+    invoke-direct {v0, v1}, Loja;-><init>(Ljava/lang/Object;)V
 
     .line 8
     .line 9
     .line 10
-    sput-object v0, Landroidx/car/app/SessionInfo;->CLUSTER_SUPPORTED_TEMPLATES_API_6:Lnl5;
+    sput-object v0, Landroidx/car/app/SessionInfo;->CLUSTER_SUPPORTED_TEMPLATES_API_6:Lwn5;
 
     .line 11
     .line 12
-    sget-object v0, Lu69;->s:Lu69;
+    sget-object v0, Lz79;->s:Lz79;
 
     .line 13
     .line 14
-    sput-object v0, Landroidx/car/app/SessionInfo;->CLUSTER_SUPPORTED_TEMPLATES_LESS_THAN_API_6:Lnl5;
+    sput-object v0, Landroidx/car/app/SessionInfo;->CLUSTER_SUPPORTED_TEMPLATES_LESS_THAN_API_6:Lwn5;
 
     .line 15
     .line 16
@@ -263,7 +263,7 @@
             "Ljava/util/Set<",
             "Ljava/lang/Class<",
             "+",
-            "Lsgb;",
+            "Lf4e;",
             ">;>;"
         }
     .end annotation
@@ -287,7 +287,7 @@
 
     .line 8
     .line 9
-    sget-object p0, Landroidx/car/app/SessionInfo;->CLUSTER_SUPPORTED_TEMPLATES_API_6:Lnl5;
+    sget-object p0, Landroidx/car/app/SessionInfo;->CLUSTER_SUPPORTED_TEMPLATES_API_6:Lwn5;
 
     .line 10
     .line 11
@@ -295,7 +295,7 @@
 
     .line 12
     :cond_0
-    sget-object p0, Landroidx/car/app/SessionInfo;->CLUSTER_SUPPORTED_TEMPLATES_LESS_THAN_API_6:Lnl5;
+    sget-object p0, Landroidx/car/app/SessionInfo;->CLUSTER_SUPPORTED_TEMPLATES_LESS_THAN_API_6:Lwn5;
 
     .line 13
     .line 14

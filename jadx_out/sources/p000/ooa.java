@@ -1,134 +1,86 @@
 package p000;
 
-import android.text.TextUtils;
-import java.util.HashMap;
-import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
-import org.telegram.p006ui.Wallet.C1270c;
+import android.content.Context;
 import org.telegram.tgnet.TLRPC;
 import org.telegram.tgnet.p005tl.TL_stars;
-import org.telegram.tgnet.p005tl.TL_wallet;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class ooa implements v8c {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class ooa implements twe {
 
     /* renamed from: a */
-    public final /* synthetic */ fra f49649a;
+    public final /* synthetic */ xra f51406a;
 
     /* renamed from: b */
-    public final /* synthetic */ long f49650b;
+    public final /* synthetic */ ov4 f51407b;
 
     /* renamed from: c */
-    public final /* synthetic */ jx0 f49651c;
+    public final /* synthetic */ EnumC1499rk f51408c;
 
     /* renamed from: d */
-    public final /* synthetic */ long f49652d;
+    public final /* synthetic */ TL_stars.TL_starGiftUnique f51409d;
 
     /* renamed from: e */
-    public final /* synthetic */ TL_stars.TL_starGiftUnique f49653e;
+    public final /* synthetic */ long f51410e;
 
     /* renamed from: f */
-    public final /* synthetic */ TL_wallet.nftItem f49654f;
+    public final /* synthetic */ TLRPC.TL_textWithEntities f51411f;
 
     /* renamed from: g */
-    public final /* synthetic */ ct4 f49655g;
+    public final /* synthetic */ boolean f51412g;
 
-    /* renamed from: h */
-    public final /* synthetic */ boolean f49656h;
-
-    /* renamed from: i */
-    public final /* synthetic */ String f49657i;
-
-    public /* synthetic */ ooa(fra fraVar, long j, jx0 jx0Var, long j2, TL_stars.TL_starGiftUnique tL_starGiftUnique, TL_wallet.nftItem nftitem, ct4 ct4Var, boolean z, String str) {
-        this.f49649a = fraVar;
-        this.f49650b = j;
-        this.f49651c = jx0Var;
-        this.f49652d = j2;
-        this.f49653e = tL_starGiftUnique;
-        this.f49654f = nftitem;
-        this.f49655g = ct4Var;
-        this.f49656h = z;
-        this.f49657i = str;
+    public /* synthetic */ ooa(xra xraVar, ov4 ov4Var, EnumC1499rk enumC1499rk, TL_stars.TL_starGiftUnique tL_starGiftUnique, long j, TLRPC.TL_textWithEntities tL_textWithEntities, boolean z) {
+        this.f51406a = xraVar;
+        this.f51407b = ov4Var;
+        this.f51408c = enumC1499rk;
+        this.f51409d = tL_starGiftUnique;
+        this.f51410e = j;
+        this.f51411f = tL_textWithEntities;
+        this.f51412g = z;
     }
 
-    @Override // p000.v8c
+    @Override // p000.twe
     /* renamed from: a */
-    public final void mo82a(Object obj) {
-        TL_stars.starGiftDepositPayload stargiftdepositpayload = (TL_stars.starGiftDepositPayload) obj;
-        long max = Math.max(0L, this.f49650b) + stargiftdepositpayload.amount;
-        fra fraVar = this.f49649a;
-        long m20460A = C1270c.m20430D(fraVar.f40343a).m20460A();
-        byte b = 1;
-        jx0 jx0Var = this.f49651c;
-        if (m20460A < max) {
-            jx0Var.mo12149b();
-            AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(0, fraVar.f40306H0, fraVar.getContext());
-            String m24195M0 = s76.m24195M0(2131742591, null);
-            DialogC1536sd dialogC1536sd = alertDialog$Builder.f50649a;
-            dialogC1536sd.f66220S = m24195M0;
-            dialogC1536sd.f66224U = s76.m24208V(null, null, 2131742590, C1270c.m20448r(max, false));
-            alertDialog$Builder.m18797g(s76.m24195M0(2131742589, null), null);
-            alertDialog$Builder.m18800j(s76.m24195M0(2131742437, null), new goa(fraVar, b));
-            alertDialog$Builder.m18805o();
+    public final void mo153a(Object obj) {
+        s3d s3dVar = (s3d) obj;
+        final xra xraVar = this.f51406a;
+        xraVar.f87274e2.setLoading(false);
+        final ov4 ov4Var = this.f51407b;
+        if (ov4Var != null) {
+            ov4Var.m22210A0(false);
+        }
+        if (s3dVar == null) {
             return;
         }
-        final long j = this.f49652d;
-        TLRPC.User m5272X1 = j > 0 ? d97.m5125s1(fraVar.f40343a).m5272X1(Long.valueOf(j)) : null;
-        final long m6219e = e7c.m6212h(fraVar.f40343a).m6219e();
-        final TL_stars.TL_starGiftUnique tL_starGiftUnique = this.f49653e;
-        final TLRPC.Document document = tL_starGiftUnique.getDocument();
-        final int i = fraVar.f40343a;
-        C1270c m20430D = C1270c.m20430D(i);
-        gj7 gj7Var = new gj7((Object) fraVar, (Object) jx0Var, (Object) this.f49655g, (byte) 10);
-        final boolean z = this.f49656h;
-        final String str = this.f49657i;
-        v8c v8cVar = j != m6219e ? z ? null : new v8c() { // from class: poa
-            @Override // p000.v8c
+        ara araVar = new ara(this.f51408c, s3dVar);
+        Context context = xraVar.getContext();
+        s7e s7eVar = xraVar.f6358K0;
+        int i = xraVar.f6389a;
+        String m32270r1 = xraVar.m32270r1();
+        final TL_stars.TL_starGiftUnique tL_starGiftUnique = this.f51409d;
+        final long j = this.f51410e;
+        final TLRPC.TL_textWithEntities tL_textWithEntities = this.f51411f;
+        final boolean z = this.f51412g;
+        cra craVar = new cra(context, s7eVar, tL_starGiftUnique, araVar, i, j, m32270r1, false, new mwe() { // from class: apa
+            @Override // p000.mwe
             /* renamed from: a */
-            public final void mo82a(Object obj2) {
-                Boolean bool = (Boolean) obj2;
-                if (bool.booleanValue()) {
-                    pta.m22117v(i, false).m22128M(m6219e);
-                }
-                boolean booleanValue = bool.booleanValue();
-                String str2 = str;
-                AbstractC1097nl.m16739e3(new voa((Object) null, document, booleanValue ? AbstractC1097nl.m16688U2(s76.m24215a0(null, null, 2131749837, str2, ib3.m11611s(j))) : s76.m24215a0(null, null, 2131749574, str2), (byte) 1));
+            public final void mo80a(Object obj2, Object obj3) {
+                ara araVar2 = (ara) obj2;
+                ay0 ay0Var = (ay0) obj3;
+                ay0Var.mo1745d();
+                xra xraVar2 = xra.this;
+                hua m11077u = hua.m11077u(xraVar2.f6389a, araVar2.f3060a);
+                s3d s3dVar2 = araVar2.f3061b;
+                TL_stars.TL_starGiftUnique tL_starGiftUnique2 = tL_starGiftUnique;
+                long j2 = j;
+                m11077u.m11110f(s3dVar2, tL_starGiftUnique2, j2, tL_textWithEntities, z, new w28(xraVar2, ay0Var, tL_starGiftUnique2, j2, ov4Var, (byte) 1));
             }
-        } : new v8c() { // from class: qoa
-            @Override // p000.v8c
-            /* renamed from: a */
-            public final void mo82a(Object obj2) {
-                boolean booleanValue = ((Boolean) obj2).booleanValue();
-                TLRPC.Document document2 = document;
-                if (!booleanValue) {
-                    if (z) {
-                        return;
-                    }
-                    AbstractC1097nl.m16739e3(new voa((Object) null, document2, s76.m24215a0(null, null, 2131749574, str), (byte) 1));
-                    return;
-                }
-                int i2 = i;
-                pta m22117v = pta.m22117v(i2, false);
-                long j2 = m6219e;
-                m22117v.m22128M(j2);
-                String str2 = tL_starGiftUnique.slug;
-                HashMap hashMap = vq7.f76665a;
-                if (!TextUtils.isEmpty(str2)) {
-                    AbstractC1097nl.m16744f3(new jl1(i2, 0, str2, false), vq7.f76667c[0]);
-                }
-                AbstractC1097nl.m16739e3(new voa(new sv6((byte) 3, j2), document2, s76.m24195M0(2131750054, null), (byte) 1));
-            }
-        };
-        try {
-            int indexOf = stargiftdepositpayload.nft_address.indexOf(58);
-            String str2 = stargiftdepositpayload.nft_address;
-            if (indexOf >= 0) {
-                str2 = C1270c.m20442i0(str2, true);
-            }
-            m20430D.m20504r0(m5272X1, str2, 0L, null, null, this.f49654f, null, gj7Var, v8cVar != null ? new zw1(m20430D, v8cVar, (byte) 26) : null, C1270c.m20441i(stargiftdepositpayload), null, null);
-        } catch (Exception e) {
-            C1270c.m20444n("depositNFT: invalid payload", e);
-            gj7Var.mo82a(e.getMessage() == null ? "NULL_ERROR" : e.getMessage());
+        });
+        craVar.f9688p = tL_textWithEntities;
+        craVar.f9689q = z;
+        if (ct7.m4119g(xraVar.f6389a, tL_starGiftUnique, j)) {
+            craVar.f9683k = new kq0(xraVar, tL_starGiftUnique, j, tL_textWithEntities, z, ov4Var, (byte) 7);
         }
+        craVar.m4085b();
     }
 }

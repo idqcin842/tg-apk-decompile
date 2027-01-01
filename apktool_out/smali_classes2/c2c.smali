@@ -1,295 +1,432 @@
-.class public final synthetic Lc2c;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/view/View$OnClickListener;
+.class public Lc2c;
+.super Lzzb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public charge:Lq6c;
 
-.field public final synthetic b:Ld2c;
+.field public info:Ls6c;
 
+.field public payload:[B
 
-# direct methods
-.method public synthetic constructor <init>(Ld2c;B)V
-    .locals 0
+.field public recurring_used:Z
 
-    .line 1
-    iput-byte p2, p0, Lc2c;->a:B
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lc2c;->b:Ld2c;
-
-    .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
+.field public shipping_option_id:Ljava/lang/String;
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 6
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    iget-byte v0, p0, Lc2c;->a:B
+    const-string p0, "messageActionPaymentSentMe"
 
     .line 2
     .line 3
-    iget-object p0, p0, Lc2c;->b:Ld2c;
+    return-object p0
+.end method
 
+.method public readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 2
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 2
+    .line 3
     .line 4
+    move-result v0
+
     .line 5
-    packed-switch v0, :pswitch_data_0
+    iput v0, p0, Lzzb;->flags:I
 
     .line 6
     .line 7
+    const/4 v1, 0x4
+
     .line 8
-    invoke-virtual {p1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 9
     .line 10
     .line 11
-    move-result-object p1
+    move-result v0
 
     .line 12
-    check-cast p1, Ld44;
+    iput-boolean v0, p0, Lzzb;->recurring_init:Z
 
     .line 13
     .line 14
-    invoke-virtual {p1}, Ld44;->getStickerSet()Lorg/telegram/tgnet/TLRPC$StickerSetCovered;
+    iget v0, p0, Lzzb;->flags:I
 
     .line 15
     .line 16
-    .line 17
-    move-result-object v0
+    const/16 v1, 0x8
 
+    .line 17
     .line 18
-    iget-object v1, p0, Ld2c;->y:Le2c;
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 19
     .line 20
-    iget-object v2, v1, Le2c;->d:Landroid/util/LongSparseArray;
-
     .line 21
+    move-result v0
+
     .line 22
-    iget-object v3, v1, Le2c;->e:Landroid/util/LongSparseArray;
+    iput-boolean v0, p0, Lc2c;->recurring_used:Z
 
     .line 23
     .line 24
-    iget-object v4, v0, Lorg/telegram/tgnet/TLRPC$StickerSetCovered;->set:Lorg/telegram/tgnet/TLRPC$StickerSet;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
 
     .line 25
     .line 26
-    iget-wide v4, v4, Lorg/telegram/tgnet/TLRPC$StickerSet;->id:J
+    .line 27
+    move-result-object v0
+
+    .line 28
+    iput-object v0, p0, Lzzb;->currency:Ljava/lang/String;
+
+    .line 29
+    .line 30
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-wide v0
+
+    .line 34
+    iput-wide v0, p0, Lzzb;->total_amount:J
+
+    .line 35
+    .line 36
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readByteArray(Z)[B
+
+    .line 37
+    .line 38
+    .line 39
+    move-result-object v0
+
+    .line 40
+    iput-object v0, p0, Lc2c;->payload:[B
+
+    .line 41
+    .line 42
+    iget v0, p0, Lzzb;->flags:I
+
+    .line 43
+    .line 44
+    const/4 v1, 0x1
+
+    .line 45
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 46
+    .line 47
+    .line 48
+    move-result v0
+
+    .line 49
+    if-eqz v0, :cond_0
+
+    .line 50
+    .line 51
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 52
+    .line 53
+    .line 54
+    move-result v0
+
+    .line 55
+    invoke-static {p1, v0, p2}, Ls6c;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Ls6c;
+
+    .line 56
+    .line 57
+    .line 58
+    move-result-object v0
+
+    .line 59
+    iput-object v0, p0, Lc2c;->info:Ls6c;
+
+    .line 60
+    .line 61
+    :cond_0
+    iget v0, p0, Lzzb;->flags:I
+
+    .line 62
+    .line 63
+    const/4 v1, 0x2
+
+    .line 64
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 65
+    .line 66
+    .line 67
+    move-result v0
+
+    .line 68
+    if-eqz v0, :cond_1
+
+    .line 69
+    .line 70
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
+
+    .line 71
+    .line 72
+    .line 73
+    move-result-object v0
+
+    .line 74
+    iput-object v0, p0, Lc2c;->shipping_option_id:Ljava/lang/String;
+
+    .line 75
+    .line 76
+    :cond_1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 77
+    .line 78
+    .line 79
+    move-result v0
+
+    .line 80
+    invoke-static {p1, v0, p2}, Lq6c;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lq6c;
+
+    .line 81
+    .line 82
+    .line 83
+    move-result-object v0
+
+    .line 84
+    iput-object v0, p0, Lc2c;->charge:Lq6c;
+
+    .line 85
+    .line 86
+    iget v0, p0, Lzzb;->flags:I
+
+    .line 87
+    .line 88
+    const/16 v1, 0x10
+
+    .line 89
+    .line 90
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 91
+    .line 92
+    .line 93
+    move-result v0
+
+    .line 94
+    if-eqz v0, :cond_2
+
+    .line 95
+    .line 96
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 97
+    .line 98
+    .line 99
+    move-result p1
+
+    .line 100
+    iput p1, p0, Lzzb;->subscription_until_date:I
+
+    .line 101
+    .line 102
+    :cond_2
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 3
+
+    .line 1
+    const v0, -0x5ff334
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget v0, p0, Lzzb;->flags:I
+
+    .line 8
+    .line 9
+    const/4 v1, 0x4
+
+    .line 10
+    iget-boolean v2, p0, Lzzb;->recurring_init:Z
+
+    .line 11
+    .line 12
+    invoke-static {v0, v1, v2}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
+
+    .line 16
+    iput v0, p0, Lzzb;->flags:I
+
+    .line 17
+    .line 18
+    const/16 v1, 0x8
+
+    .line 19
+    .line 20
+    iget-boolean v2, p0, Lc2c;->recurring_used:Z
+
+    .line 21
+    .line 22
+    invoke-static {v0, v1, v2}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+
+    .line 23
+    .line 24
+    .line 25
+    move-result v0
+
+    .line 26
+    iput v0, p0, Lzzb;->flags:I
 
     .line 27
     .line 28
-    invoke-virtual {v2, v4, v5}, Landroid/util/LongSparseArray;->indexOfKey(J)I
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
     .line 29
     .line 30
     .line 31
-    move-result v2
+    iget-object v0, p0, Lzzb;->currency:Ljava/lang/String;
 
     .line 32
-    if-gez v2, :cond_1
-
     .line 33
-    .line 34
-    iget-object v2, v0, Lorg/telegram/tgnet/TLRPC$StickerSetCovered;->set:Lorg/telegram/tgnet/TLRPC$StickerSet;
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
 
+    .line 34
     .line 35
     .line 36
-    iget-wide v4, v2, Lorg/telegram/tgnet/TLRPC$StickerSet;->id:J
+    iget-wide v0, p0, Lzzb;->total_amount:J
 
     .line 37
     .line 38
-    invoke-virtual {v3, v4, v5}, Landroid/util/LongSparseArray;->indexOfKey(J)I
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
 
     .line 39
     .line 40
     .line 41
-    move-result v2
+    iget-object v0, p0, Lc2c;->payload:[B
 
     .line 42
-    if-gez v2, :cond_1
-
     .line 43
-    .line 44
-    iget-boolean v2, p1, Ld44;->w:Z
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeByteArray([B)V
 
+    .line 44
     .line 45
     .line 46
-    if-eqz v2, :cond_0
+    iget v0, p0, Lzzb;->flags:I
 
     .line 47
     .line 48
-    iget-object p0, v0, Lorg/telegram/tgnet/TLRPC$StickerSetCovered;->set:Lorg/telegram/tgnet/TLRPC$StickerSet;
+    const/4 v1, 0x1
 
     .line 49
-    .line 50
-    iget-wide p0, p0, Lorg/telegram/tgnet/TLRPC$StickerSet;->id:J
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
+    .line 50
     .line 51
     .line 52
-    invoke-virtual {v3, p0, p1, v0}, Landroid/util/LongSparseArray;->put(JLjava/lang/Object;)V
+    move-result v0
 
     .line 53
+    if-eqz v0, :cond_0
+
     .line 54
     .line 55
-    iget-object p0, v1, Le2c;->b:Lb2c;
+    iget-object v0, p0, Lc2c;->info:Ls6c;
 
     .line 56
     .line 57
-    invoke-virtual {p0, v0}, Lb2c;->h(Lorg/telegram/tgnet/TLRPC$StickerSetCovered;)V
+    invoke-virtual {v0, p1}, Ls6c;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
     .line 58
     .line 59
     .line 60
-    goto :goto_0
+    :cond_0
+    iget v0, p0, Lzzb;->flags:I
 
     .line 61
-    :cond_0
-    invoke-virtual {p0, v0, p1}, Ld2c;->F(Lorg/telegram/tgnet/TLRPC$StickerSetCovered;Landroid/widget/FrameLayout;)V
-
     .line 62
+    const/4 v1, 0x2
+
     .line 63
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
     .line 64
-    :cond_1
-    :goto_0
-    return-void
-
     .line 65
-    :pswitch_0
-    invoke-virtual {p1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
     .line 66
-    .line 67
-    .line 68
-    move-result-object p1
+    move-result v0
 
+    .line 67
+    if-eqz v0, :cond_1
+
+    .line 68
     .line 69
-    check-cast p1, Lh44;
+    iget-object v0, p0, Lc2c;->shipping_option_id:Ljava/lang/String;
 
     .line 70
     .line 71
-    invoke-virtual {p1}, Lh44;->getStickerSet()Lorg/telegram/tgnet/TLRPC$StickerSetCovered;
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
 
     .line 72
     .line 73
     .line 74
-    move-result-object v0
+    :cond_1
+    iget-object v0, p0, Lc2c;->charge:Lq6c;
 
     .line 75
-    iget-object v1, p0, Ld2c;->y:Le2c;
-
     .line 76
-    .line 77
-    iget-object v2, v1, Le2c;->d:Landroid/util/LongSparseArray;
+    invoke-virtual {v0, p1}, Lq6c;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
+    .line 77
     .line 78
     .line 79
-    iget-object v3, v1, Le2c;->e:Landroid/util/LongSparseArray;
+    iget v0, p0, Lzzb;->flags:I
 
     .line 80
     .line 81
-    iget-object v4, v0, Lorg/telegram/tgnet/TLRPC$StickerSetCovered;->set:Lorg/telegram/tgnet/TLRPC$StickerSet;
+    const/16 v1, 0x10
 
     .line 82
     .line 83
-    iget-wide v4, v4, Lorg/telegram/tgnet/TLRPC$StickerSet;->id:J
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 84
     .line 85
-    invoke-virtual {v2, v4, v5}, Landroid/util/LongSparseArray;->indexOfKey(J)I
-
     .line 86
-    .line 87
-    .line 88
-    move-result v2
+    move-result v0
 
+    .line 87
+    if-eqz v0, :cond_2
+
+    .line 88
     .line 89
-    if-gez v2, :cond_3
+    iget p0, p0, Lzzb;->subscription_until_date:I
 
     .line 90
     .line 91
-    iget-object v2, v0, Lorg/telegram/tgnet/TLRPC$StickerSetCovered;->set:Lorg/telegram/tgnet/TLRPC$StickerSet;
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
     .line 92
     .line 93
-    iget-wide v4, v2, Lorg/telegram/tgnet/TLRPC$StickerSet;->id:J
-
     .line 94
-    .line 95
-    invoke-virtual {v3, v4, v5}, Landroid/util/LongSparseArray;->indexOfKey(J)I
-
-    .line 96
-    .line 97
-    .line 98
-    move-result v2
-
-    .line 99
-    if-gez v2, :cond_3
-
-    .line 100
-    .line 101
-    iget-boolean v2, p1, Lh44;->r:Z
-
-    .line 102
-    .line 103
-    if-eqz v2, :cond_2
-
-    .line 104
-    .line 105
-    iget-object p0, v0, Lorg/telegram/tgnet/TLRPC$StickerSetCovered;->set:Lorg/telegram/tgnet/TLRPC$StickerSet;
-
-    .line 106
-    .line 107
-    iget-wide p0, p0, Lorg/telegram/tgnet/TLRPC$StickerSet;->id:J
-
-    .line 108
-    .line 109
-    invoke-virtual {v3, p0, p1, v0}, Landroid/util/LongSparseArray;->put(JLjava/lang/Object;)V
-
-    .line 110
-    .line 111
-    .line 112
-    iget-object p0, v1, Le2c;->b:Lb2c;
-
-    .line 113
-    .line 114
-    invoke-virtual {p0, v0}, Lb2c;->h(Lorg/telegram/tgnet/TLRPC$StickerSetCovered;)V
-
-    .line 115
-    .line 116
-    .line 117
-    goto :goto_1
-
-    .line 118
     :cond_2
-    invoke-virtual {p0, v0, p1}, Ld2c;->F(Lorg/telegram/tgnet/TLRPC$StickerSetCovered;Landroid/widget/FrameLayout;)V
-
-    .line 119
-    .line 120
-    .line 121
-    :cond_3
-    :goto_1
     return-void
-
-    .line 122
-    nop
-
-    .line 123
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

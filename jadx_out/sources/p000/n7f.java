@@ -1,39 +1,36 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class n7f extends zef {
-    private static final n7f zzb;
-    private int zzd;
-    private int zze;
-    private int zzf;
-    private int zzg;
+import org.telegram.messenger.voip.Instance;
+import org.telegram.messenger.voip.NativeInstance;
+import org.telegram.messenger.voip.VoIPService;
 
-    static {
-        n7f n7fVar = new n7f();
-        zzb = n7fVar;
-        zef.m32316e(n7f.class, n7fVar);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class n7f implements NativeInstance.AudioLevelsCallback, NativeInstance.VideoSourcesCallback, Instance.OnStateUpdatedListener {
+
+    /* renamed from: a */
+    public final /* synthetic */ VoIPService f46089a;
+
+    /* renamed from: b */
+    public final /* synthetic */ int f46090b;
+
+    public /* synthetic */ n7f(VoIPService voIPService, int i) {
+        this.f46089a = voIPService;
+        this.f46090b = i;
     }
 
-    @Override // p000.zef
-    /* renamed from: h */
-    public final Object mo451h(int i, zef zefVar) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
-        }
-        if (i2 == 2) {
-            return new vgf(zzb, "\u0001\u0003\u0000\u0001\u0001\u0003\u0003\u0000\u0000\u0000\u0001᠌\u0000\u0002င\u0001\u0003င\u0002", new Object[]{"zzd", "zze", xc7.f83437r, "zzf", "zzg"});
-        }
-        if (i2 == 3) {
-            return new n7f();
-        }
-        if (i2 == 4) {
-            return new i9e(zzb);
-        }
-        if (i2 != 5) {
-            return null;
-        }
-        return zzb;
+    @Override // org.telegram.messenger.voip.Instance.OnStateUpdatedListener
+    public final void onStateUpdated(int i, boolean z) {
+        this.f46089a.lambda$createGroupInstance$75(this.f46090b, i, z);
+    }
+
+    @Override // org.telegram.messenger.voip.NativeInstance.VideoSourcesCallback
+    public final void run(long j, int[] iArr) {
+        this.f46089a.lambda$createGroupInstance$74(this.f46090b, j, iArr);
+    }
+
+    @Override // org.telegram.messenger.voip.NativeInstance.AudioLevelsCallback
+    public final void run(int[] iArr, float[] fArr, boolean[] zArr) {
+        this.f46089a.lambda$createGroupInstance$72(this.f46090b, iArr, fArr, zArr);
     }
 }

@@ -1,52 +1,33 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-import java.util.Arrays;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class dqb extends AbstractC0005a4 {
-    public static final Parcelable.Creator<dqb> CREATOR = new pad(9);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class dqb extends TLObject {
 
     /* renamed from: a */
-    public final bqb f13431a;
+    public static final /* synthetic */ int f13044a = 0;
+    public long client_id;
+    public long user_id;
 
-    /* renamed from: b */
-    public final String f13432b;
-
-    static {
-        new dqb("supported", null);
-        new dqb("not-supported", null);
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "importedContact";
     }
 
-    public dqb(String str, String str2) {
-        vqe.m27774h(str);
-        try {
-            this.f13431a = bqb.m3154a(str);
-            this.f13432b = str2;
-        } catch (cqb e) {
-            throw new IllegalArgumentException(e);
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.user_id = inputSerializedData.readInt64(z);
+        this.client_id = inputSerializedData.readInt64(z);
     }
 
-    public final boolean equals(Object obj) {
-        if (!(obj instanceof dqb)) {
-            return false;
-        }
-        dqb dqbVar = (dqb) obj;
-        return hze.m11237a(this.f13431a, dqbVar.f13431a) && hze.m11237a(this.f13432b, dqbVar.f13432b);
-    }
-
-    public final int hashCode() {
-        return Arrays.hashCode(new Object[]{this.f13431a, this.f13432b});
-    }
-
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29782l(parcel, 2, this.f13431a.f6466a);
-        wse.m29782l(parcel, 3, this.f13432b);
-        wse.m29789s(parcel, m29788r);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1052885936);
+        outputSerializedData.writeInt64(this.user_id);
+        outputSerializedData.writeInt64(this.client_id);
     }
 }

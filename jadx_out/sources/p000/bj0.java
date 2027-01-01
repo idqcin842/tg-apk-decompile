@@ -1,179 +1,77 @@
 package p000;
 
 import android.graphics.Bitmap;
-import android.graphics.BitmapShader;
 import android.graphics.Canvas;
-import android.graphics.ColorFilter;
-import android.graphics.Matrix;
 import android.graphics.Paint;
-import android.graphics.Path;
-import android.graphics.Rect;
-import android.graphics.RectF;
-import android.graphics.Shader;
-import android.graphics.drawable.Drawable;
+import org.telegram.messenger.Utilities;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class bj0 extends Drawable {
+public final class bj0 implements Runnable {
 
     /* renamed from: a */
-    public float f5921a = 1.0f;
+    public boolean f5427a;
 
     /* renamed from: b */
-    public final Paint f5922b = new Paint(1);
+    public int f5428b;
 
     /* renamed from: c */
-    public final Rect f5923c = new Rect();
+    public int f5429c;
 
     /* renamed from: d */
-    private final Path f5924d = new Path();
+    public final /* synthetic */ cj0 f5430d;
 
-    /* renamed from: e */
-    public final /* synthetic */ float f5925e;
-
-    /* renamed from: f */
-    public final /* synthetic */ float f5926f;
-
-    /* renamed from: g */
-    public final /* synthetic */ Drawable f5927g;
-
-    /* renamed from: h */
-    public final /* synthetic */ float f5928h;
-
-    /* renamed from: i */
-    public final /* synthetic */ cj0 f5929i;
-
-    public bj0(cj0 cj0Var, float f, float f2, Drawable drawable, float f3) {
-        this.f5929i = cj0Var;
-        this.f5925e = f;
-        this.f5926f = f2;
-        this.f5927g = drawable;
-        this.f5928h = f3;
+    public bj0(cj0 cj0Var) {
+        this.f5430d = cj0Var;
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void draw(Canvas canvas) {
-        Bitmap m31618b;
-        cj0 cj0Var = this.f5929i;
-        yi0 yi0Var = cj0Var.f8665a;
-        Matrix matrix = cj0Var.f8680p;
-        Paint paint = null;
-        if (yi0Var != null && (m31618b = yi0Var.m31618b()) != null) {
-            if (cj0Var.f8679o == null || cj0Var.f8678n != m31618b) {
-                cj0Var.f8678n = m31618b;
-                Shader.TileMode tileMode = Shader.TileMode.CLAMP;
-                BitmapShader bitmapShader = new BitmapShader(m31618b, tileMode, tileMode);
-                cj0Var.f8679o = bitmapShader;
-                cj0Var.f8672h.setShader(bitmapShader);
-            }
-            matrix.reset();
-            matrix.postTranslate((-0.0f) - this.f5925e, (-0.0f) - this.f5926f);
-            if (yi0Var.f87280b != null) {
-                matrix.preScale(r3.getWidth() / m31618b.getWidth(), yi0Var.f87280b.getHeight() / m31618b.getHeight());
-            }
-            cj0Var.f8679o.setLocalMatrix(matrix);
-            cj0Var.f8672h.setAlpha((int) (this.f5921a * 255.0f));
-            paint = cj0Var.f8672h;
+    @Override // java.lang.Runnable
+    public final void run() {
+        Bitmap bitmap;
+        cj0 cj0Var = this.f5430d;
+        Paint paint = cj0Var.f8618w;
+        if (cj0Var.f8601f == null) {
+            cj0Var.f8601f = new Bitmap[2];
+            cj0Var.f8604i = new Canvas[2];
         }
-        Paint paint2 = paint;
-        Rect bounds = getBounds();
-        Drawable drawable = this.f5927g;
-        Paint paint3 = this.f5922b;
-        float f = this.f5928h;
-        if (paint2 == null && (yi0Var == null || !yi0Var.m31619c())) {
-            if (drawable != null) {
-                drawable.setBounds(bounds);
-                drawable.draw(canvas);
-                return;
+        int i = (int) (this.f5428b / 15.0f);
+        int i2 = 0;
+        while (i2 < 2) {
+            int i3 = (int) ((i2 == 0 ? cj0Var.f8614s : this.f5429c) / 15.0f);
+            Bitmap bitmap2 = cj0Var.f8601f[i2];
+            if (bitmap2 != null && ((bitmap2.getHeight() != i3 || cj0Var.f8601f[i2].getWidth() != i) && (bitmap = cj0Var.f8601f[i2]) != null)) {
+                bitmap.recycle();
+                cj0Var.f8601f[i2] = null;
             }
-            paint3.setColor(-14145495);
-            if (f <= 0.0f) {
-                canvas.drawRect(bounds, paint3);
-                return;
+            System.currentTimeMillis();
+            Bitmap[] bitmapArr = cj0Var.f8601f;
+            if (bitmapArr[i2] == null) {
+                try {
+                    bitmapArr[i2] = Bitmap.createBitmap(i, i3, Bitmap.Config.ARGB_8888);
+                    cj0Var.f8604i[i2] = new Canvas(cj0Var.f8601f[i2]);
+                    cj0Var.f8604i[i2].scale(i / cj0Var.f8600e[i2].getWidth(), i3 / cj0Var.f8600e[i2].getHeight());
+                } catch (Throwable th) {
+                    u94.m28732g(th);
+                }
             }
-            RectF rectF = AbstractC1097nl.f46076P;
-            rectF.set(bounds);
-            canvas.drawRoundRect(rectF, f, f, paint3);
-            return;
-        }
-        if (drawable != null) {
-            canvas.saveLayerAlpha(bounds.left, bounds.top, bounds.right, bounds.bottom, zk7.f90703d4, 31);
-            drawable.setBounds(bounds);
-            drawable.draw(canvas);
-            Rect rect = this.f5923c;
-            if (yi0Var == null || !yi0Var.m31619c()) {
-                canvas.drawRect(bounds, paint2);
+            Bitmap[] bitmapArr2 = cj0Var.f8601f;
+            if (i2 == 1) {
+                bitmapArr2[i2].eraseColor(w7e.m30895u0(w7e.f81467X5, cj0Var.f8620y));
             } else {
-                canvas.save();
-                getPadding(rect);
-                RectF rectF2 = AbstractC1097nl.f46076P;
-                rectF2.set(bounds.left + rect.left, bounds.top + rect.top, bounds.right - rect.right, bounds.bottom - rect.bottom);
-                this.f5924d.rewind();
-                this.f5924d.addRoundRect(rectF2, f, f, Path.Direction.CW);
-                canvas.clipPath(this.f5924d);
-                cj0Var.m4162b(canvas, false);
-                canvas.restore();
+                bitmapArr2[i2].eraseColor(0);
             }
-            canvas.restore();
-            getPadding(rect);
-            RectF rectF3 = AbstractC1097nl.f46076P;
-            rectF3.set(bounds.left + rect.left, bounds.top + rect.top, bounds.right - rect.right, bounds.bottom - rect.bottom);
-            paint3.setColor(1711276032);
-            canvas.drawRoundRect(rectF3, f, f, paint3);
-            return;
-        }
-        if (f > 0.0f) {
-            RectF rectF4 = AbstractC1097nl.f46076P;
-            rectF4.set(bounds);
-            if (yi0Var == null || !yi0Var.m31619c()) {
-                canvas.drawRoundRect(rectF4, f, f, paint2);
+            paint.setAlpha(xm7.f86684d4);
+            Utilities.stackBlurBitmap(cj0Var.f8600e[i2], 15);
+            Canvas canvas = cj0Var.f8604i[i2];
+            if (canvas != null) {
+                canvas.drawBitmap(cj0Var.f8600e[i2], 0.0f, 0.0f, paint);
+            }
+            if (this.f5427a) {
+                return;
             } else {
-                canvas.save();
-                this.f5924d.rewind();
-                this.f5924d.addRoundRect(rectF4, f, f, Path.Direction.CW);
-                canvas.clipPath(this.f5924d);
-                cj0Var.m4162b(canvas, false);
-                canvas.restore();
+                i2++;
             }
-        } else if (yi0Var == null || !yi0Var.m31619c()) {
-            canvas.drawRect(bounds, paint2);
-        } else {
-            canvas.save();
-            canvas.clipRect(bounds);
-            cj0Var.m4162b(canvas, false);
-            canvas.restore();
         }
-        paint3.setColor(1711276032);
-        if (f <= 0.0f) {
-            canvas.drawRect(bounds, paint3);
-            return;
-        }
-        RectF rectF5 = AbstractC1097nl.f46076P;
-        rectF5.set(bounds);
-        canvas.drawRoundRect(rectF5, f, f, paint3);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getOpacity() {
-        return -2;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final boolean getPadding(Rect rect) {
-        Drawable drawable = this.f5927g;
-        if (drawable != null) {
-            return drawable.getPadding(rect);
-        }
-        rect.set(0, 0, 0, 0);
-        return true;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setAlpha(int i) {
-        this.f5921a = i / 255.0f;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setColorFilter(ColorFilter colorFilter) {
+        AbstractC0361gm.m8909h3(new RunnableC1074mz(this, (byte) 13));
     }
 }

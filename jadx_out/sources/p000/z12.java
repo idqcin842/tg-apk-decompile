@@ -1,94 +1,71 @@
 package p000;
 
-import android.os.Build;
-import org.telegram.p006ui.ActionBar.ActionBarPopupWindow$ActionBarPopupWindowLayout;
+import android.view.View;
+import java.util.ArrayList;
 import org.telegram.p006ui.Components.ChatAttachAlertPhotoLayout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class z12 implements Runnable {
+public final /* synthetic */ class z12 implements dr2 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f88684a;
+    public final /* synthetic */ byte f91825a;
 
     /* renamed from: b */
-    public final /* synthetic */ ChatAttachAlertPhotoLayout f88685b;
+    public final /* synthetic */ Object f91826b;
 
-    public /* synthetic */ z12(ChatAttachAlertPhotoLayout chatAttachAlertPhotoLayout, byte b) {
-        this.f88684a = b;
-        this.f88685b = chatAttachAlertPhotoLayout;
+    /* renamed from: c */
+    public final /* synthetic */ boolean f91827c;
+
+    public /* synthetic */ z12(byte b, Object obj, boolean z) {
+        this.f91825a = b;
+        this.f91826b = obj;
+        this.f91827c = z;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f88684a;
-        ChatAttachAlertPhotoLayout chatAttachAlertPhotoLayout = this.f88685b;
+    @Override // p000.dr2
+    public final void accept(Object obj) {
+        byte b = this.f91825a;
+        boolean z = false;
+        boolean z2 = this.f91827c;
+        Object obj2 = this.f91826b;
         switch (b) {
             case 0:
-                boolean z = ChatAttachAlertPhotoLayout.f51411J1;
-                chatAttachAlertPhotoLayout.f51443N.setVisibility(8);
+                ArrayList arrayList = (ArrayList) obj2;
+                View view = (View) obj;
+                boolean z3 = ChatAttachAlertPhotoLayout.f53147T1;
+                if (view instanceof n78) {
+                    n78 n78Var = (n78) view;
+                    gm6 photoEntry = n78Var.getPhotoEntry();
+                    if (photoEntry != null && arrayList.contains(Integer.valueOf(photoEntry.f23102C)) && z2) {
+                        z = true;
+                    }
+                    n78Var.setHasSpoiler(z);
+                    break;
+                }
                 break;
             case 1:
-                boolean z2 = ChatAttachAlertPhotoLayout.f51411J1;
-                chatAttachAlertPhotoLayout.m19092M0(false);
-                chatAttachAlertPhotoLayout.f51516z0 = null;
-                break;
-            case 2:
-                boolean z3 = ChatAttachAlertPhotoLayout.f51411J1;
-                chatAttachAlertPhotoLayout.m19092M0(false);
-                chatAttachAlertPhotoLayout.f51516z0 = null;
-                break;
-            case 3:
-                boolean z4 = ChatAttachAlertPhotoLayout.f51411J1;
-                chatAttachAlertPhotoLayout.f51453S.mo2207f();
-                break;
-            case 4:
-                boolean z5 = ChatAttachAlertPhotoLayout.f51411J1;
-                chatAttachAlertPhotoLayout.m19100g0();
-                break;
-            case 5:
-                boolean z6 = ChatAttachAlertPhotoLayout.f51411J1;
-                tha thaVar = chatAttachAlertPhotoLayout.f16819d.f61592h2;
-                ActionBarPopupWindow$ActionBarPopupWindowLayout popupLayout = chatAttachAlertPhotoLayout.f51443N.getPopupLayout();
-                cia menuOverlay = thaVar.getMenuOverlay();
-                if (menuOverlay != null && thaVar.f70389c.f66717a[0] != null && thaVar.getTitlesAlpha() > 0.0f) {
-                    if (!menuOverlay.m4154e(thaVar) || !menuOverlay.f8606I) {
-                        menuOverlay.m4155f(thaVar, null, popupLayout);
-                        break;
-                    } else {
-                        menuOverlay.m4150a(true);
-                        break;
+                ArrayList arrayList2 = (ArrayList) obj2;
+                View view2 = (View) obj;
+                boolean z4 = ChatAttachAlertPhotoLayout.f53147T1;
+                if (view2 instanceof n78) {
+                    n78 n78Var2 = (n78) view2;
+                    gm6 photoEntry2 = n78Var2.getPhotoEntry();
+                    if (photoEntry2 != null && arrayList2.contains(Integer.valueOf(photoEntry2.f23102C)) && z2) {
+                        z = true;
                     }
-                }
-                break;
-            case 6:
-                boolean z7 = ChatAttachAlertPhotoLayout.f51411J1;
-                qy1 qy1Var = chatAttachAlertPhotoLayout.f16819d;
-                if (AbstractC0105bs.m3206b(qy1Var.f61603k1.getParentActivity(), "android.permission.CAMERA") == 0) {
-                    chatAttachAlertPhotoLayout.m19082B0();
+                    n78Var2.setHighQuality(z);
                     break;
-                } else {
-                    try {
-                        qy1Var.f61603k1.getParentActivity().requestPermissions(new String[]{"android.permission.CAMERA"}, 18);
-                        break;
-                    } catch (Exception unused) {
-                        return;
-                    }
                 }
+                break;
             default:
-                boolean z8 = ChatAttachAlertPhotoLayout.f51411J1;
-                try {
-                    int i = Build.VERSION.SDK_INT;
-                    qy1 qy1Var2 = chatAttachAlertPhotoLayout.f16819d;
-                    if (i >= 33) {
-                        qy1Var2.f61603k1.getParentActivity().requestPermissions(new String[]{"android.permission.READ_MEDIA_VIDEO", "android.permission.READ_MEDIA_IMAGES"}, 4);
-                    } else {
-                        qy1Var2.f61603k1.getParentActivity().requestPermissions(new String[]{"android.permission.READ_EXTERNAL_STORAGE"}, 4);
-                    }
+                Float f = (Float) obj;
+                gz0 gz0Var = ((bz0) obj2).f6856b.f32728q;
+                if (gz0Var != null && !z2) {
+                    gz0Var.mo4068b(r4.f32716e.getHeight() - f.floatValue());
                     break;
-                } catch (Exception unused2) {
-                    return;
                 }
+                break;
         }
     }
 }

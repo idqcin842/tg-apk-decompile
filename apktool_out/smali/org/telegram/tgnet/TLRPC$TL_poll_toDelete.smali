@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_poll_toDelete;
-.super Lorg/telegram/tgnet/TLRPC$TL_poll;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ln8c;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -23,7 +23,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_poll;-><init>()V
+    invoke-direct {p0}, Lg8c;-><init>()V
 
     .line 2
     .line 3
@@ -45,7 +45,7 @@
     move-result-wide v0
 
     .line 5
-    iput-wide v0, p0, Lorg/telegram/tgnet/TLRPC$Poll;->id:J
+    iput-wide v0, p0, Lg8c;->id:J
 
     .line 6
     .line 7
@@ -57,7 +57,7 @@
     move-result v0
 
     .line 11
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$Poll;->flags:I
+    iput v0, p0, Lg8c;->flags:I
 
     .line 12
     .line 13
@@ -72,11 +72,11 @@
     move-result v0
 
     .line 18
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$Poll;->closed:Z
+    iput-boolean v0, p0, Lg8c;->closed:Z
 
     .line 19
     .line 20
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Poll;->flags:I
+    iget v0, p0, Lg8c;->flags:I
 
     .line 21
     .line 22
@@ -91,11 +91,11 @@
     move-result v0
 
     .line 27
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$Poll;->public_voters:Z
+    iput-boolean v0, p0, Lg8c;->public_voters:Z
 
     .line 28
     .line 29
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Poll;->flags:I
+    iget v0, p0, Lg8c;->flags:I
 
     .line 30
     .line 31
@@ -110,11 +110,11 @@
     move-result v0
 
     .line 36
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$Poll;->multiple_choice:Z
+    iput-boolean v0, p0, Lg8c;->multiple_choice:Z
 
     .line 37
     .line 38
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Poll;->flags:I
+    iget v0, p0, Lg8c;->flags:I
 
     .line 39
     .line 40
@@ -130,7 +130,7 @@
     move-result v0
 
     .line 46
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$Poll;->quiz:Z
+    iput-boolean v0, p0, Lg8c;->quiz:Z
 
     .line 47
     .line 48
@@ -143,7 +143,7 @@
     .line 51
     .line 52
     .line 53
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$Poll;->question:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
+    iput-object v0, p0, Lg8c;->question:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
 
     .line 54
     .line 55
@@ -159,62 +159,63 @@
 
     .line 60
     .line 61
-    new-instance v0, Lxub;
+    new-instance v0, Lt1e;
 
     .line 62
     .line 63
-    const/4 v1, 0x6
+    const/16 v1, 0x11
 
     .line 64
-    invoke-direct {v0, v1}, Lxub;-><init>(B)V
-
     .line 65
+    invoke-direct {v0, v1}, Lt1e;-><init>(B)V
+
     .line 66
     .line 67
+    .line 68
     invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
 
-    .line 68
     .line 69
     .line 70
+    .line 71
     move-result-object v0
 
-    .line 71
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$Poll;->answers:Ljava/util/ArrayList;
-
     .line 72
-    .line 73
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Poll;->flags:I
+    iput-object v0, p0, Lg8c;->answers:Ljava/util/ArrayList;
 
+    .line 73
     .line 74
+    iget v0, p0, Lg8c;->flags:I
+
     .line 75
+    .line 76
     const/16 v1, 0x10
 
-    .line 76
     .line 77
+    .line 78
     invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
-    .line 78
     .line 79
     .line 80
+    .line 81
     move-result v0
 
-    .line 81
+    .line 82
     if-eqz v0, :cond_0
 
-    .line 82
     .line 83
+    .line 84
     invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
-    .line 84
     .line 85
     .line 86
+    .line 87
     move-result p1
 
-    .line 87
-    iput p1, p0, Lorg/telegram/tgnet/TLRPC$Poll;->close_date:I
-
     .line 88
+    iput p1, p0, Lg8c;->close_date:I
+
     .line 89
+    .line 90
     :cond_0
     return-void
 .end method
@@ -233,7 +234,7 @@
     .line 5
     .line 6
     .line 7
-    iget-wide v0, p0, Lorg/telegram/tgnet/TLRPC$Poll;->id:J
+    iget-wide v0, p0, Lg8c;->id:J
 
     .line 8
     .line 9
@@ -242,14 +243,14 @@
     .line 10
     .line 11
     .line 12
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Poll;->flags:I
+    iget v0, p0, Lg8c;->flags:I
 
     .line 13
     .line 14
     const/4 v1, 0x1
 
     .line 15
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$Poll;->closed:Z
+    iget-boolean v2, p0, Lg8c;->closed:Z
 
     .line 16
     .line 17
@@ -261,14 +262,14 @@
     move-result v0
 
     .line 21
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$Poll;->flags:I
+    iput v0, p0, Lg8c;->flags:I
 
     .line 22
     .line 23
     const/4 v1, 0x2
 
     .line 24
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$Poll;->public_voters:Z
+    iget-boolean v2, p0, Lg8c;->public_voters:Z
 
     .line 25
     .line 26
@@ -280,14 +281,14 @@
     move-result v0
 
     .line 30
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$Poll;->flags:I
+    iput v0, p0, Lg8c;->flags:I
 
     .line 31
     .line 32
     const/4 v1, 0x4
 
     .line 33
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$Poll;->multiple_choice:Z
+    iget-boolean v2, p0, Lg8c;->multiple_choice:Z
 
     .line 34
     .line 35
@@ -299,7 +300,7 @@
     move-result v0
 
     .line 39
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$Poll;->flags:I
+    iput v0, p0, Lg8c;->flags:I
 
     .line 40
     .line 41
@@ -307,7 +308,7 @@
 
     .line 42
     .line 43
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$Poll;->quiz:Z
+    iget-boolean v2, p0, Lg8c;->quiz:Z
 
     .line 44
     .line 45
@@ -319,7 +320,7 @@
     move-result v0
 
     .line 49
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$Poll;->flags:I
+    iput v0, p0, Lg8c;->flags:I
 
     .line 50
     .line 51
@@ -328,7 +329,7 @@
     .line 52
     .line 53
     .line 54
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$Poll;->question:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
+    iget-object v0, p0, Lg8c;->question:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
 
     .line 55
     .line 56
@@ -354,7 +355,7 @@
     .line 64
     .line 65
     .line 66
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$Poll;->answers:Ljava/util/ArrayList;
+    iget-object v0, p0, Lg8c;->answers:Ljava/util/ArrayList;
 
     .line 67
     .line 68
@@ -363,7 +364,7 @@
     .line 69
     .line 70
     .line 71
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$Poll;->flags:I
+    iget v0, p0, Lg8c;->flags:I
 
     .line 72
     .line 73
@@ -383,7 +384,7 @@
 
     .line 80
     .line 81
-    iget p0, p0, Lorg/telegram/tgnet/TLRPC$Poll;->close_date:I
+    iget p0, p0, Lg8c;->close_date:I
 
     .line 82
     .line 83

@@ -1,14 +1,14 @@
 package com.google.android.recaptcha;
 
-import p000.pz3;
-import p000.qz3;
+import p000.w04;
+import p000.x04;
 
 /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
 /* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class RecaptchaErrorCode {
-    private static final /* synthetic */ pz3 $ENTRIES;
+    private static final /* synthetic */ w04 $ENTRIES;
     private static final /* synthetic */ RecaptchaErrorCode[] $VALUES;
     private final int errorCode;
     private final String errorMessage;
@@ -30,7 +30,7 @@ public final class RecaptchaErrorCode {
         RecaptchaErrorCode[] $values = $values();
         $VALUES = $values;
         $values.getClass();
-        $ENTRIES = new qz3($values);
+        $ENTRIES = new x04($values);
     }
 
     private RecaptchaErrorCode(String str, int i, int i2, String str2) {
@@ -38,7 +38,7 @@ public final class RecaptchaErrorCode {
         this.errorMessage = str2;
     }
 
-    public static pz3 getEntries() {
+    public static w04 getEntries() {
         return $ENTRIES;
     }
 

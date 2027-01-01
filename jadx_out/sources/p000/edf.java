@@ -1,32 +1,23 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class edf extends bcf implements Runnable {
+import android.content.Context;
 
-    /* renamed from: n */
-    public final Runnable f15285n;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class edf extends ldf {
 
-    public edf(Runnable runnable) {
-        runnable.getClass();
-        this.f15285n = runnable;
+    /* renamed from: H */
+    public final /* synthetic */ gdf f15245H;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public edf(gdf gdfVar, Context context, cdf cdfVar) {
+        super(context, cdfVar, 2);
+        this.f15245H = gdfVar;
     }
 
-    @Override // p000.bcf
-    /* renamed from: c */
-    public final String mo2619c() {
-        return xf4.m30593x("task=[", this.f15285n.toString(), "]");
-    }
-
-    @Override // java.lang.Runnable
-    public final void run() {
-        try {
-            this.f15285n.run();
-        } catch (Error | RuntimeException e) {
-            if (bcf.f5370f.mo14595f(this, null, new ubf(e))) {
-                bcf.m2616g(this);
-            }
-            throw e;
-        }
+    @Override // p000.ldf
+    /* renamed from: a */
+    public final void mo5981a() {
+        this.f15245H.f22093s = true;
     }
 }

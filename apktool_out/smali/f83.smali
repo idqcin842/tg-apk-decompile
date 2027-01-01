@@ -1,10 +1,10 @@
-.class public final Lf83;
+.class public Lf83;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:I
+.field public final a:Lo69;
 
 .field public final b:I
 
@@ -12,9 +12,11 @@
 
 .field public final d:I
 
+.field public final e:I
+
 
 # direct methods
-.method public constructor <init>(IIII)V
+.method public constructor <init>(Lo69;IIII)V
     .locals 0
 
     .line 1
@@ -23,7 +25,7 @@
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Lf83;->a:I
+    iput-object p1, p0, Lf83;->a:Lo69;
 
     .line 5
     .line 6
@@ -39,5 +41,9 @@
 
     .line 11
     .line 12
+    iput p5, p0, Lf83;->e:I
+
+    .line 13
+    .line 14
     return-void
 .end method

@@ -1,36 +1,19 @@
 package p000;
 
-import android.content.Context;
-import android.view.MotionEvent;
-import android.widget.EditText;
+import android.app.Activity;
+import android.content.Intent;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class v16 extends EditText {
-
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public interface v16 {
     /* renamed from: a */
-    public final /* synthetic */ byte f74980a;
+    void mo6536a(String str, r16 r16Var);
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ v16(Context context, byte b) {
-        super(context);
-        this.f74980a = b;
-    }
+    /* renamed from: b */
+    r16 mo6537b(Class cls, String str);
 
-    @Override // android.widget.TextView, android.view.View
-    public final boolean onTouchEvent(MotionEvent motionEvent) {
-        switch (this.f74980a) {
-            case 0:
-                if (motionEvent.getAction() == 1) {
-                    setCursorVisible(true);
-                }
-                break;
-            default:
-                if (motionEvent.getAction() == 1) {
-                    setCursorVisible(true);
-                }
-                break;
-        }
-        return super.onTouchEvent(motionEvent);
-    }
+    /* renamed from: e */
+    Activity mo6538e();
+
+    void startActivityForResult(Intent intent, int i);
 }

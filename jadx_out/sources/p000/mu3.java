@@ -1,83 +1,57 @@
 package p000;
 
-import android.util.SparseIntArray;
-import java.util.ArrayList;
-import org.telegram.tgnet.TLRPC;
+import android.os.Bundle;
+import android.text.Editable;
+import android.view.inputmethod.EditorInfo;
+import android.view.inputmethod.InputConnection;
+import android.view.inputmethod.InputConnectionWrapper;
+import android.widget.EditText;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class mu3 implements uh5 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class mu3 extends InputConnectionWrapper {
 
     /* renamed from: a */
-    public fkb f43370a;
+    public final EditText f45009a;
 
     /* renamed from: b */
-    public TLRPC.TL_theme f43371b;
+    public final toh f45010b;
 
-    /* renamed from: c */
-    public TLRPC.TL_chatThemeUniqueGift f43372c;
-
-    /* renamed from: d */
-    public int f43373d;
-
-    /* renamed from: e */
-    public int f43374e = -1;
-
-    /* renamed from: f */
-    public SparseIntArray f43375f;
-
-    /* renamed from: g */
-    public String f43376g;
-
-    /* renamed from: h */
-    public int f43377h;
-
-    /* renamed from: i */
-    public int f43378i;
-
-    /* renamed from: j */
-    public int f43379j;
-
-    /* renamed from: k */
-    public int f43380k;
-
-    /* renamed from: l */
-    public int f43381l;
-
-    /* renamed from: m */
-    public int f43382m;
-
-    /* renamed from: n */
-    public int f43383n;
-
-    /* renamed from: a */
-    public final long m15911a() {
-        TLRPC.TL_theme tL_theme = this.f43371b;
-        if (tL_theme != null) {
-            return tL_theme.f50414id;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public mu3(EditText editText, InputConnection inputConnection, EditorInfo editorInfo) {
+        super(inputConnection, false);
+        toh tohVar = new toh();
+        this.f45009a = editText;
+        this.f45010b = tohVar;
+        if (hu3.f28179j != null) {
+            hu3 m11052a = hu3.m11052a();
+            if (m11052a.m11053b() != 1 || editorInfo == null) {
+                return;
+            }
+            if (editorInfo.extras == null) {
+                editorInfo.extras = new Bundle();
+            }
+            zf0 zf0Var = m11052a.f28184e;
+            zf0Var.getClass();
+            Bundle bundle = editorInfo.extras;
+            ud7 ud7Var = (ud7) ((lkf) zf0Var.f93277c).f40786b;
+            int m5695a = ud7Var.m5695a(4);
+            bundle.putInt("android.support.text.emoji.emojiCompat_metadataVersion", m5695a != 0 ? ud7Var.f14160b.getInt(m5695a + ud7Var.f14159a) : 0);
+            editorInfo.extras.putBoolean("android.support.text.emoji.emojiCompat_replaceAll", false);
         }
-        TLRPC.TL_chatThemeUniqueGift tL_chatThemeUniqueGift = this.f43372c;
-        if (tL_chatThemeUniqueGift != null) {
-            return tL_chatThemeUniqueGift.gift.gift_id;
-        }
-        return 0L;
     }
 
-    /* renamed from: b */
-    public final TLRPC.ThemeSettings m15912b(int i) {
-        ArrayList<TLRPC.ThemeSettings> arrayList;
-        TLRPC.TL_theme tL_theme = this.f43371b;
-        if (tL_theme == null) {
-            TLRPC.TL_chatThemeUniqueGift tL_chatThemeUniqueGift = this.f43372c;
-            if (tL_chatThemeUniqueGift != null) {
-                arrayList = tL_chatThemeUniqueGift.theme_settings;
-            }
-            return null;
-        }
-        arrayList = tL_theme.settings;
-        if (arrayList != null && i >= 0 && arrayList.size() > i) {
-            return arrayList.get(i);
-        }
-        return null;
+    @Override // android.view.inputmethod.InputConnectionWrapper, android.view.inputmethod.InputConnection
+    public final boolean deleteSurroundingText(int i, int i2) {
+        Editable editableText = this.f45009a.getEditableText();
+        this.f45010b.getClass();
+        return hv6.m11169y(this, editableText, i, i2, false) || super.deleteSurroundingText(i, i2);
+    }
+
+    @Override // android.view.inputmethod.InputConnectionWrapper, android.view.inputmethod.InputConnection
+    public final boolean deleteSurroundingTextInCodePoints(int i, int i2) {
+        Editable editableText = this.f45009a.getEditableText();
+        this.f45010b.getClass();
+        return hv6.m11169y(this, editableText, i, i2, true) || super.deleteSurroundingTextInCodePoints(i, i2);
     }
 }

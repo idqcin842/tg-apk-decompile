@@ -4,11 +4,11 @@ import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Set;
-import p000.cj2;
-import p000.dj2;
-import p000.v9b;
+import p000.ej2;
+import p000.fj2;
+import p000.hab;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class zziq {
     private Set zza;
@@ -20,19 +20,19 @@ public final class zziq {
         List list;
         str.getClass();
         String valueOf = String.valueOf(new char[]{'.'}[0]);
-        int m27385b = v9b.m27385b(0, str, valueOf, false);
-        if (m27385b != -1) {
+        int m10297b = hab.m10297b(0, str, valueOf, false);
+        if (m10297b != -1) {
             ArrayList arrayList = new ArrayList(10);
             int i = 0;
             do {
-                arrayList.add(str.subSequence(i, m27385b).toString());
-                i = valueOf.length() + m27385b;
-                m27385b = v9b.m27385b(i, str, valueOf, false);
-            } while (m27385b != -1);
+                arrayList.add(str.subSequence(i, m10297b).toString());
+                i = valueOf.length() + m10297b;
+                m10297b = hab.m10297b(i, str, valueOf, false);
+            } while (m10297b != -1);
             arrayList.add(str.subSequence(i, str.length()).toString());
             list = arrayList;
         } else {
-            list = dj2.m5720a(str.toString());
+            list = fj2.m7102a(str.toString());
         }
         Iterator it = list.iterator();
         String str2 = "";
@@ -47,8 +47,8 @@ public final class zziq {
     }
 
     public final void zza(zzxg zzxgVar) {
-        this.zza = cj2.m4175m(zzxgVar.zzf().zzi());
-        this.zzb = cj2.m4175m(zzxgVar.zzg().zzi());
+        this.zza = ej2.m6067m(zzxgVar.zzf().zzi());
+        this.zzb = ej2.m6067m(zzxgVar.zzg().zzi());
     }
 
     public final boolean zzb(String str) {

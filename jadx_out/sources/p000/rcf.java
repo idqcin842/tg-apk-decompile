@@ -1,25 +1,40 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class rcf {
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Path;
+import android.widget.FrameLayout;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class rcf extends FrameLayout {
 
     /* renamed from: a */
-    public final Integer f62888a;
+    private final Path f65840a;
 
-    /* renamed from: b */
-    public final Integer f62889b;
+    public rcf(Context context) {
+        super(context);
+        this.f65840a = new Path();
+        setClipChildren(false);
+        setClipToPadding(false);
+    }
 
-    /* renamed from: c */
-    public final Integer f62890c;
+    @Override // android.view.ViewGroup, android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        int save = canvas.save();
+        canvas.clipPath(this.f65840a);
+        super.dispatchDraw(canvas);
+        canvas.restoreToCount(save);
+    }
 
-    /* renamed from: d */
-    public final Integer f62891d;
-
-    public /* synthetic */ rcf(g6a g6aVar) {
-        this.f62888a = (Integer) g6aVar.f20660b;
-        this.f62889b = (Integer) g6aVar.f20661c;
-        this.f62890c = (Integer) g6aVar.f20662d;
-        this.f62891d = (Integer) g6aVar.f20663e;
+    @Override // android.view.View
+    public final void onSizeChanged(int i, int i2, int i3, int i4) {
+        super.onSizeChanged(i, i2, i3, i4);
+        Path path = this.f65840a;
+        float paddingLeft = (i - getPaddingLeft()) - getPaddingRight();
+        float paddingTop = (i2 - getPaddingTop()) - getPaddingBottom();
+        path.rewind();
+        path.addRoundRect(0.0f, 0.0f, paddingLeft, paddingTop, (paddingLeft * 0.15f) / 2.0f, (0.15f * paddingTop) / 1.212122f, Path.Direction.CW);
+        this.f65840a.offset(getPaddingLeft(), getPaddingTop());
     }
 }

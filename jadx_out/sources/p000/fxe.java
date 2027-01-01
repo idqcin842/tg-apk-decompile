@@ -1,57 +1,64 @@
 package p000;
 
-import java.nio.charset.StandardCharsets;
+import android.os.Parcel;
+import android.os.Parcelable;
+import java.util.Arrays;
+import org.json.JSONException;
+import org.json.JSONObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class fxe {
+public final class fxe extends AbstractC0005a4 {
+    public static final Parcelable.Creator<fxe> CREATOR = new mfg(7);
+
     /* renamed from: a */
-    public static int m8081a(int i) {
-        int i2 = 0;
-        while (i > 0) {
-            i2++;
-            i >>>= 1;
-        }
-        return i2;
+    public final String f19600a;
+
+    /* renamed from: b */
+    public final String f19601b;
+
+    public fxe(String str, String str2) {
+        this.f19600a = str;
+        this.f19601b = str2;
     }
 
     /* renamed from: b */
-    public static m79 m8082b(rv7 rv7Var, boolean z, boolean z2) {
-        if (z) {
-            m8083c(3, rv7Var, false);
+    public final JSONObject m7518b() {
+        JSONObject jSONObject = new JSONObject();
+        try {
+            String str = this.f19600a;
+            if (str != null) {
+                jSONObject.put("adTagUrl", str);
+            }
+            String str2 = this.f19601b;
+            if (str2 != null) {
+                jSONObject.put("adsResponse", str2);
+            }
+        } catch (JSONException unused) {
         }
-        rv7Var.m23935y((int) rv7Var.m23928r(), StandardCharsets.UTF_8);
-        long m23928r = rv7Var.m23928r();
-        String[] strArr = new String[(int) m23928r];
-        for (int i = 0; i < m23928r; i++) {
-            strArr[i] = rv7Var.m23935y((int) rv7Var.m23928r(), StandardCharsets.UTF_8);
-        }
-        if (z2 && (rv7Var.m23899A() & 1) == 0) {
-            throw vv7.m28624a("framing bit expected to be set", null);
-        }
-        return new m79(strArr, (byte) 19);
+        return jSONObject;
     }
 
-    /* renamed from: c */
-    public static boolean m8083c(int i, rv7 rv7Var, boolean z) {
-        if (rv7Var.m23914a() < 7) {
-            if (z) {
-                return false;
-            }
-            throw vv7.m28624a("too short header: " + rv7Var.m23914a(), null);
-        }
-        if (rv7Var.m23899A() != i) {
-            if (z) {
-                return false;
-            }
-            throw vv7.m28624a("expected header type " + Integer.toHexString(i), null);
-        }
-        if (rv7Var.m23899A() == 118 && rv7Var.m23899A() == 111 && rv7Var.m23899A() == 114 && rv7Var.m23899A() == 98 && rv7Var.m23899A() == 105 && rv7Var.m23899A() == 115) {
+    public final boolean equals(Object obj) {
+        if (this == obj) {
             return true;
         }
-        if (z) {
+        if (!(obj instanceof fxe)) {
             return false;
         }
-        throw vv7.m28624a("expected characters 'vorbis'", null);
+        fxe fxeVar = (fxe) obj;
+        return cb1.m3296d(this.f19600a, fxeVar.f19600a) && cb1.m3296d(this.f19601b, fxeVar.f19601b);
+    }
+
+    public final int hashCode() {
+        return Arrays.hashCode(new Object[]{this.f19600a, this.f19601b});
+    }
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14524l(parcel, 2, this.f19600a);
+        kjh.m14524l(parcel, 3, this.f19601b);
+        kjh.m14531s(parcel, m14530r);
     }
 }

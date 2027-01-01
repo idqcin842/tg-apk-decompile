@@ -1,28 +1,28 @@
 package androidx.media3.decoder.ffmpeg;
 
-import p000.dp6;
-import p000.pbd;
+import p000.y0g;
+import p000.zq6;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class FfmpegLibrary {
 
     /* renamed from: a */
-    public static String f2934a;
+    public static String f2610a;
 
     /* renamed from: b */
-    public static int f2935b;
+    public static int f2611b;
 
     /* renamed from: c */
-    public static String f2936c;
+    public static String f2612c;
 
     static {
-        dp6.m5855a("media3.decoder.ffmpeg");
-        f2935b = -1;
+        zq6.m34271a("media3.decoder.ffmpeg");
+        f2611b = -1;
     }
 
     /* renamed from: a */
-    public static String m1508a(String str) {
+    public static String m1244a(String str) {
         str.getClass();
         switch (str) {
             case "audio/eac3-joc":
@@ -34,12 +34,12 @@ public final class FfmpegLibrary {
             case "video/3gpp":
                 return "h263";
             case "video/av01":
-                String str2 = f2936c;
+                String str2 = f2612c;
                 if (str2 != null) {
                     return str2;
                 }
                 String ffmpegGetAv1DecoderName = ffmpegGetAv1DecoderName();
-                f2936c = ffmpegGetAv1DecoderName;
+                f2612c = ffmpegGetAv1DecoderName;
                 return ffmpegGetAv1DecoderName;
             case "video/divx":
             case "video/mp4v-es":
@@ -106,37 +106,37 @@ public final class FfmpegLibrary {
     }
 
     /* renamed from: b */
-    public static int m1509b() {
-        int i = f2935b;
+    public static int m1245b() {
+        int i = f2611b;
         if (i != -1) {
             return i;
         }
         int ffmpegGetInputBufferPaddingSize = ffmpegGetInputBufferPaddingSize();
-        f2935b = ffmpegGetInputBufferPaddingSize;
+        f2611b = ffmpegGetInputBufferPaddingSize;
         return ffmpegGetInputBufferPaddingSize;
     }
 
     /* renamed from: c */
-    public static String m1510c() {
-        String str = f2934a;
+    public static String m1246c() {
+        String str = f2610a;
         if (str != null) {
             return str;
         }
         String ffmpegGetVersion = ffmpegGetVersion();
-        f2934a = ffmpegGetVersion;
+        f2610a = ffmpegGetVersion;
         return ffmpegGetVersion;
     }
 
     /* renamed from: d */
-    public static boolean m1511d(String str) {
-        String m1508a;
-        if (str == null || (m1508a = m1508a(str)) == null) {
+    public static boolean m1247d(String str) {
+        String m1244a;
+        if (str == null || (m1244a = m1244a(str)) == null) {
             return false;
         }
-        if (ffmpegHasDecoder(m1508a)) {
+        if (ffmpegHasDecoder(m1244a)) {
             return true;
         }
-        pbd.m21635f("FfmpegLibrary", "No " + m1508a + " decoder available. Check the FFmpeg build configuration.");
+        y0g.m32563g("FfmpegLibrary", "No " + m1244a + " decoder available. Check the FFmpeg build configuration.");
         return false;
     }
 

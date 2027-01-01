@@ -1,26 +1,38 @@
 package p000;
 
-import java.io.Serializable;
+import android.content.DialogInterface;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class ev5 implements do4, Serializable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class ev5 implements DialogInterface.OnDismissListener {
 
     /* renamed from: a */
-    public final byte f16445a;
+    public final /* synthetic */ byte f16466a;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    public ev5(int i) {
-        this.f16445a = i;
+    /* renamed from: b */
+    public final /* synthetic */ iv5 f16467b;
+
+    /* renamed from: c */
+    public final /* synthetic */ boolean f16468c;
+
+    public /* synthetic */ ev5(iv5 iv5Var, boolean z, byte b) {
+        this.f16466a = b;
+        this.f16467b = iv5Var;
+        this.f16468c = z;
     }
 
-    @Override // p000.do4
-    public final int getArity() {
-        return this.f16445a;
-    }
-
-    public final String toString() {
-        w59.f79674a.getClass();
-        return x59.m30104a(this);
+    @Override // android.content.DialogInterface.OnDismissListener
+    public final void onDismiss(DialogInterface dialogInterface) {
+        byte b = this.f16466a;
+        boolean z = this.f16468c;
+        iv5 iv5Var = this.f16467b;
+        switch (b) {
+            case 0:
+                iv5.m12099A0(iv5Var.getContext(), iv5Var.f31325m1, iv5Var.f31330r1, z);
+                break;
+            default:
+                iv5.m12099A0(iv5Var.getContext(), iv5Var.f31325m1, iv5Var.f31330r1, z);
+                break;
+        }
     }
 }

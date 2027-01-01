@@ -1,37 +1,45 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class b4f extends zef {
-    private static final b4f zzb;
-    private int zzd;
-    private int zze;
+import android.content.Context;
+import android.view.View;
 
-    static {
-        b4f b4fVar = new b4f();
-        zzb = b4fVar;
-        zef.m32316e(b4f.class, b4fVar);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class b4f extends m36 {
+
+    /* renamed from: q */
+    public final /* synthetic */ bd2 f4171q;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public b4f(bd2 bd2Var, Context context) {
+        super(context);
+        this.f4171q = bd2Var;
     }
 
-    @Override // p000.zef
-    /* renamed from: h */
-    public final Object mo451h(int i, zef zefVar) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
+    /* JADX WARN: Code restructure failed: missing block: B:10:0x0032, code lost:
+    
+        if ((p000.AbstractC0361gm.m8796M(21.0f) + r6.getRight()) > ((p000.g4f) r5.f4171q.f4951J).getMeasuredWidth()) goto L12;
+     */
+    @Override // p000.m36, p000.k69
+    /* renamed from: g */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final void mo1921g(View view, j69 j69Var) {
+        int m16095j = m16095j(m16098o(), view);
+        if (m16095j > 0 || (m16095j == 0 && view.getLeft() - AbstractC0361gm.m8796M(21.0f) < 0)) {
+            m16095j += AbstractC0361gm.m8796M(60.0f);
+        } else {
+            if (m16095j >= 0) {
+                if (m16095j == 0) {
+                }
+            }
+            m16095j -= AbstractC0361gm.m8796M(60.0f);
         }
-        if (i2 == 2) {
-            return new vgf(zzb, "\u0001\u0001\u0000\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0001᠌\u0000", new Object[]{"zzd", "zze", r2f.f62039h});
+        int mo10052k = mo10052k(mo5521p(), view);
+        int max = Math.max(xm7.f86536I2, mo7499m((int) Math.sqrt((mo10052k * mo10052k) + (m16095j * m16095j))));
+        if (max > 0) {
+            j69Var.m12985b(-m16095j, -mo10052k, max, this.f42337j);
         }
-        if (i2 == 3) {
-            return new b4f();
-        }
-        if (i2 == 4) {
-            return new i9e(zzb);
-        }
-        if (i2 != 5) {
-            return null;
-        }
-        return zzb;
     }
 }

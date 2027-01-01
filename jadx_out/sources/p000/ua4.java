@@ -1,42 +1,24 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.view.View;
-import android.widget.FrameLayout;
-import android.widget.ImageView;
-import android.widget.TextView;
-import org.telegram.tgnet.TLObject;
+import java.util.LinkedHashSet;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class ua4 extends FrameLayout {
-
-    /* renamed from: a */
-    public ImageView f72595a;
-
-    /* renamed from: b */
-    public TextView f72596b;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ua4 {
 
     /* renamed from: c */
-    public int f72597c;
+    public static final LinkedHashSet f74997c = new LinkedHashSet();
 
     /* renamed from: d */
-    public boolean f72598d;
+    public static final Object f74998d = new Object();
 
-    /* renamed from: e */
-    public Boolean f72599e;
+    /* renamed from: a */
+    public final hp4 f74999a = sa4.f68880c;
 
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        TextView textView = this.f72596b;
-        super.onDraw(canvas);
-        if (this.f72598d) {
-            canvas.drawRect(textView.getLeft(), getMeasuredHeight() - 1, textView.getRight(), getMeasuredHeight(), gkb.f23878j0);
-        }
-    }
+    /* renamed from: b */
+    public final ta4 f75000b;
 
-    @Override // android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(48.0f), TLObject.FLAG_30));
+    public ua4(ta4 ta4Var) {
+        this.f75000b = ta4Var;
     }
 }

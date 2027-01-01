@@ -1,41 +1,36 @@
 package p000;
 
-import android.animation.AnimatorSet;
+import android.location.Location;
+import android.location.LocationListener;
+import android.location.LocationManager;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class lo0 implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class lo0 implements LocationListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f39867a;
+    public final /* synthetic */ LocationManager f41102a;
 
     /* renamed from: b */
-    public final /* synthetic */ po0 f39868b;
+    public final /* synthetic */ LocationListener[] f41103b;
 
     /* renamed from: c */
-    public final /* synthetic */ AnimatorSet f39869c;
+    public final /* synthetic */ twe f41104c;
 
-    public /* synthetic */ lo0(po0 po0Var, AnimatorSet animatorSet, byte b) {
-        this.f39867a = b;
-        this.f39868b = po0Var;
-        this.f39869c = animatorSet;
+    /* renamed from: d */
+    public final /* synthetic */ no0 f41105d;
+
+    public lo0(no0 no0Var, LocationManager locationManager, LocationListener[] locationListenerArr, twe tweVar) {
+        this.f41105d = no0Var;
+        this.f41102a = locationManager;
+        this.f41103b = locationListenerArr;
+        this.f41104c = tweVar;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f39867a;
-        AnimatorSet animatorSet = this.f39869c;
-        po0 po0Var = this.f39868b;
-        switch (b) {
-            case 0:
-                po0Var.f57602c.postOnAnimation(new lo0(po0Var, animatorSet, (byte) 1));
-                break;
-            default:
-                if (po0Var.f57612y == animatorSet) {
-                    animatorSet.start();
-                    break;
-                }
-                break;
-        }
+    @Override // android.location.LocationListener
+    public final void onLocationChanged(Location location) {
+        this.f41102a.removeUpdates(this.f41103b[0]);
+        this.f41105d.getClass();
+        this.f41104c.mo153a(no0.m17841g(location));
     }
 }

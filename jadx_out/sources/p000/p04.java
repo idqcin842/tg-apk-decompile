@@ -1,47 +1,27 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.util.regex.Pattern;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class p04 {
+public final class p04 extends to5 {
 
-    /* renamed from: a */
-    public final double f55853a;
+    /* renamed from: e */
+    public static final Pattern f57638e = Pattern.compile("^&(?:#x[a-f0-9]{1,6}|#[0-9]{1,7}|[a-z][a-z0-9]{1,31});", 2);
 
+    @Override // p000.to5
     /* renamed from: b */
-    public final o04 f55854b = new o04(9.0d);
-
-    /* renamed from: c */
-    public final o04 f55855c = new o04(3.0d);
-
-    /* renamed from: d */
-    public final o04 f55856d = new o04(9.0d);
-
-    public p04(double d) {
-        this.f55853a = d;
-    }
-
-    /* renamed from: a */
-    public final double m21357a() {
-        o04 o04Var = this.f55855c;
-        return o04Var.f47425c >= 0.001d ? Math.min(o04Var.m17157a(), this.f55854b.m17157a()) : this.f55853a;
-    }
-
-    /* renamed from: b */
-    public final double m21358b() {
-        o04 o04Var = this.f55856d;
-        if (o04Var.f47425c >= 0.001d) {
-            return o04Var.m17157a();
+    public final ih6 mo783b() {
+        String m28037a = m28037a(f57638e);
+        if (m28037a != null) {
+            return m28039e(zg5.m34071a(m28037a));
         }
-        return 100.0d;
+        return null;
     }
 
+    @Override // p000.to5
     /* renamed from: c */
-    public final void m21359c(double d, long j) {
-        if (j <= 0) {
-            return;
-        }
-        double max = (j * 8.0d) / (Math.max(d, 50.0d) / 1000.0d);
-        this.f55855c.m17158b(1.0d, max);
-        this.f55854b.m17158b(1.0d, max);
+    public final char mo784c() {
+        return '&';
     }
 }

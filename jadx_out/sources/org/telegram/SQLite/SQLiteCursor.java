@@ -3,10 +3,10 @@ package org.telegram.SQLite;
 import org.telegram.tgnet.NativeByteBuffer;
 import org.telegram.tgnet.TLObject;
 import org.telegram.tgnet.Vector;
-import p000.cy0;
-import p000.f84;
+import p000.u94;
+import p000.uy0;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class SQLiteCursor {
     public static final int FIELD_TYPE_BYTEARRAY = 4;
@@ -111,13 +111,13 @@ public class SQLiteCursor {
                     break;
                 }
                 try {
-                    if (cy0.f10488a) {
-                        f84.m7247b("sqlite busy, waiting...");
+                    if (uy0.f76835a) {
+                        u94.m28727b("sqlite busy, waiting...");
                     }
                     Thread.sleep(500L);
                     step = this.preparedStatement.step();
                 } catch (Exception e) {
-                    f84.m7252g(e);
+                    u94.m28732g(e);
                 }
                 if (step == 0) {
                     break;

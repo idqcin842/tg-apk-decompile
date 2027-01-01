@@ -1,99 +1,85 @@
 package p000;
 
-import org.telegram.messenger.Utilities;
-import org.telegram.p006ui.Wallet.C1270c;
-import org.telegram.tgnet.ConnectionsManager;
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_wallet;
+import android.graphics.Canvas;
+import android.graphics.ColorFilter;
+import android.graphics.LinearGradient;
+import android.graphics.Matrix;
+import android.graphics.Paint;
+import android.graphics.PorterDuff;
+import android.graphics.PorterDuffColorFilter;
+import android.graphics.RectF;
+import android.graphics.Shader;
+import android.os.SystemClock;
+import java.lang.reflect.Array;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class sy4 implements o8c {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public abstract class sy4 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f68577a;
+    public static final Paint f70673a;
 
     /* renamed from: b */
-    public final /* synthetic */ boolean f68578b;
+    public static final LinearGradient f70674b;
 
     /* renamed from: c */
-    public final /* synthetic */ Object f68579c;
+    public static final Matrix f70675c;
 
     /* renamed from: d */
-    public final /* synthetic */ Object f68580d;
+    public static final RectF f70676d;
 
     /* renamed from: e */
-    public final /* synthetic */ Object f68581e;
+    public static int f70677e;
 
-    public /* synthetic */ sy4(Object obj, Object obj2, Object obj3, boolean z, byte b) {
-        this.f68577a = b;
-        this.f68579c = obj;
-        this.f68580d = obj2;
-        this.f68581e = obj3;
-        this.f68578b = z;
+    /* renamed from: f */
+    public static int f70678f;
+
+    /* renamed from: g */
+    public static final ColorFilter[][] f70679g;
+
+    static {
+        Paint paint = new Paint(1);
+        f70673a = paint;
+        Paint paint2 = new Paint(1);
+        Shader.TileMode tileMode = Shader.TileMode.CLAMP;
+        LinearGradient linearGradient = new LinearGradient(0.0f, 0.0f, 0.0f, 1.0f, 16777215, -1, tileMode);
+        f70674b = linearGradient;
+        LinearGradient linearGradient2 = new LinearGradient(0.0f, 0.0f, 0.0f, 1.0f, new int[]{-637534209, 872415231, 234881023, 654311423}, new float[]{0.0f, 0.4f, 0.75f, 1.0f}, tileMode);
+        f70675c = new Matrix();
+        f70676d = new RectF();
+        paint.setShader(linearGradient);
+        paint2.setShader(linearGradient2);
+        paint2.setStyle(Paint.Style.STROKE);
+        f70677e = -16733772;
+        f70678f = -14774554;
+        f70679g = (ColorFilter[][]) Array.newInstance((Class<?>) ColorFilter.class, 2, 49);
     }
 
-    @Override // p000.o8c
     /* renamed from: a */
-    public final void mo1633a(Object obj, Object obj2) {
-        switch (this.f68577a) {
-            case 0:
-                C1270c c1270c = (C1270c) this.f68579c;
-                gz4 gz4Var = (gz4) this.f68580d;
-                o8c o8cVar = (o8c) this.f68581e;
-                boolean z = this.f68578b;
-                TL_wallet.proofChallenge proofchallenge = (TL_wallet.proofChallenge) obj;
-                TLRPC.TL_error tL_error = (TLRPC.TL_error) obj2;
-                if (proofchallenge != null) {
-                    int currentTime = ConnectionsManager.getInstance(c1270c.f54428a).getCurrentTime();
-                    StringBuilder sb = new StringBuilder("received proof challenge, expires at ");
-                    op2.m17889v(sb, proofchallenge.expires, ", now = ", currentTime, ", expires in ");
-                    sb.append(proofchallenge.expires - currentTime);
-                    sb.append("s");
-                    C1270c.m20434S(sb.toString());
-                    Utilities.f50154d.m10678b(new uy4(c1270c, z, gz4Var, proofchallenge, currentTime, o8cVar));
-                    break;
-                } else {
-                    gz4Var.close();
-                    o8cVar.mo1633a(null, tL_error == null ? "NULL_ERROR" : tL_error.text);
-                    break;
-                }
-            default:
-                m15 m15Var = (m15) this.f68579c;
-                C1589tt c1589tt = (C1589tt) this.f68580d;
-                i15 i15Var = (i15) this.f68581e;
-                boolean z2 = this.f68578b;
-                gz4 gz4Var2 = (gz4) obj;
-                String str = (String) obj2;
-                if (gz4Var2 != null && str == null) {
-                    gz4 m9956b = gz4Var2.m9956b();
-                    h05 h05Var = new h05(m9956b, c1589tt, (byte) 4);
-                    String str2 = i15Var.f28654e;
-                    TL_wallet.tonConnectSession tonconnectsession = i15Var.f28650a;
-                    if (!"sendTransaction".equals(str2) || !d97.m5125s1(m15Var.f40909a).f11894a4.contains(m15.m15261k(tonconnectsession.f50510id, i15Var.f28651b).concat(".transfer"))) {
-                        e15 e15Var = new e15(m15Var, i15Var, h05Var, z2, m9956b);
-                        if (!tonconnectsession.closed) {
-                            TL_wallet.tonConnectRegisterKey tonconnectregisterkey = new TL_wallet.tonConnectRegisterKey();
-                            tonconnectregisterkey.session_id = tonconnectsession.f50510id;
-                            tonconnectregisterkey.client_id = tonconnectsession.client_id;
-                            m15Var.f40914f.sendRequestTyped(tonconnectregisterkey, new ExecutorC1125oc((byte) 0), new lr0((Object) h05Var, (Object) m9956b, (Object) i15Var, (Object) e15Var, (byte) 10));
-                            break;
-                        } else {
-                            e15Var.mo82a(null);
-                            break;
-                        }
-                    } else {
-                        m15Var.m15273B(i15Var, m9956b, h05Var);
-                        break;
-                    }
-                } else {
-                    if (str == null) {
-                        str = "Recovery phrase is unavailable";
-                    }
-                    c1589tt.mo82a(str);
-                    break;
-                }
-                break;
+    public static void m27374a(Canvas canvas, float f, float f2, float f3, float f4, float f5, boolean z, float f6, float f7) {
+        if (f6 <= 0.01f) {
+            return;
         }
+        int round = Math.round(((((float) Math.sin(((SystemClock.uptimeMillis() / 1000.0d) * 0.9d) + 1.3d)) * 0.5f) + 0.5f) * 48.0f);
+        ColorFilter[][] colorFilterArr = f70679g;
+        ColorFilter colorFilter = colorFilterArr[z ? 1 : 0][round];
+        if (colorFilter == null) {
+            float f8 = round / 48.0f;
+            int m8641e = z ? gk3.m8641e(jk2.m13434f(f8, -14717953, -7447553)) : jk2.m13434f(f8, f70677e, f70678f);
+            ColorFilter[] colorFilterArr2 = colorFilterArr[z ? 1 : 0];
+            colorFilter = new PorterDuffColorFilter(m8641e, PorterDuff.Mode.SRC_IN);
+            colorFilterArr2[round] = colorFilter;
+        }
+        Paint paint = f70673a;
+        paint.setColorFilter(colorFilter);
+        float f9 = f4 - f2;
+        Matrix matrix = f70675c;
+        matrix.setScale(1.0f, 0.65f * f9);
+        matrix.postTranslate(0.0f, (f9 * 0.35f) + f2);
+        f70674b.setLocalMatrix(matrix);
+        paint.setAlpha((int) (Math.min(1.0f, (f7 * 0.11f) + (z ? 0.26f : 0.2f)) * f6 * 255.0f));
+        RectF rectF = f70676d;
+        rectF.set(f, f2, f3, f4);
+        canvas.drawRoundRect(rectF, f5, f5, paint);
     }
 }

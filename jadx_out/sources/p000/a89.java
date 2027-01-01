@@ -1,33 +1,25 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class a89 {
+import java.util.concurrent.Executor;
+import java.util.concurrent.ExecutorService;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class a89 implements Executor {
 
     /* renamed from: a */
-    public final float f753a;
+    public final /* synthetic */ ExecutorService f703a;
 
     /* renamed from: b */
-    public final float f754b;
+    public final /* synthetic */ kp5 f704b;
 
-    /* renamed from: c */
-    public final float f755c;
-
-    /* renamed from: d */
-    public final float f756d;
-
-    /* renamed from: e */
-    public final boolean f757e;
-
-    public a89(float f, float f2, float f3, float f4) {
-        this.f753a = f;
-        this.f754b = f2;
-        this.f755c = f3;
-        this.f756d = f4;
+    public a89(ExecutorService executorService, kp5 kp5Var) {
+        this.f703a = executorService;
+        this.f704b = kp5Var;
     }
 
-    public a89(float f, float f2, float f3, float f4, int i) {
-        this(f, f2, f3, f4);
-        this.f757e = true;
+    @Override // java.util.concurrent.Executor
+    public final void execute(Runnable runnable) {
+        this.f703a.execute(runnable);
     }
 }

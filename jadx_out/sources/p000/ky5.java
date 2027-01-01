@@ -1,92 +1,106 @@
 package p000;
 
-import android.view.Window;
-import java.lang.ref.WeakReference;
+import org.telegram.messenger.web.R;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
 import org.telegram.p006ui.LaunchActivity;
+import org.telegram.tgnet.p005tl.TL_stories;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class ky5 {
+public final /* synthetic */ class ky5 implements twe {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f38009a = 1;
+    public final /* synthetic */ byte f39172a;
 
     /* renamed from: b */
-    public boolean f38010b;
+    public final /* synthetic */ LaunchActivity f39173b;
 
     /* renamed from: c */
-    public boolean f38011c;
+    public final /* synthetic */ ty5 f39174c;
 
     /* renamed from: d */
-    public final Object f38012d;
+    public final /* synthetic */ Long f39175d;
 
-    public ky5(LaunchActivity launchActivity, boolean z) {
-        this.f38012d = new WeakReference(launchActivity);
+    public /* synthetic */ ky5(LaunchActivity launchActivity, ty5 ty5Var, Long l, byte b) {
+        this.f39172a = b;
+        this.f39173b = launchActivity;
+        this.f39174c = ty5Var;
+        this.f39175d = l;
     }
 
+    @Override // p000.twe
     /* renamed from: a */
-    public final void m14508a() {
-        switch (this.f38009a) {
-            case 0:
-                m14509b(false);
-                this.f38011c = true;
-                break;
-            default:
-                m14509b(false);
-                this.f38011c = true;
-                break;
-        }
-    }
-
-    /* renamed from: b */
-    public final void m14509b(boolean z) {
-        int i;
-        byte b = this.f38009a;
-        Object obj = this.f38012d;
+    public final void mo153a(Object obj) {
+        byte b = this.f39172a;
+        Long l = this.f39175d;
+        ty5 ty5Var = this.f39174c;
+        LaunchActivity launchActivity = this.f39173b;
+        TL_stories.StoryItem storyItem = (TL_stories.StoryItem) obj;
         switch (b) {
             case 0:
-                if (this.f38010b != z && !this.f38011c) {
-                    this.f38010b = z;
-                    LaunchActivity launchActivity = (LaunchActivity) ((WeakReference) obj).get();
-                    if (launchActivity != null) {
-                        String str = LaunchActivity.f52606A1;
-                        int i2 = launchActivity.f52702z1 + (z ? 1 : -1);
-                        launchActivity.f52702z1 = i2;
-                        jy5 jy5Var = launchActivity.f52693v0;
-                        if (jy5Var != null) {
-                            jy5Var.setVisibility(i2 <= 0 ? 0 : 8);
+                String str = LaunchActivity.f54483G1;
+                try {
+                    ty5Var.run();
+                } catch (Exception e) {
+                    u94.m28732g(e);
+                }
+                AbstractC1224e m20503Q = LaunchActivity.m20503Q();
+                if (storyItem != null) {
+                    if (!(storyItem instanceof TL_stories.TL_storyItemDeleted)) {
+                        if (m20503Q != null) {
+                            storyItem.dialogId = l.longValue();
+                            k9b createOverlayStoryViewer = m20503Q.createOverlayStoryViewer();
+                            createOverlayStoryViewer.m14267z();
+                            createOverlayStoryViewer.m14243J(launchActivity, storyItem, null);
+                            break;
                         }
-                        launchActivity.getWindow();
+                    } else {
+                        q01 m24276Y = q01.m24276Y();
+                        if (m24276Y != null) {
+                            pp2.m23215u(null, 2131743989, m24276Y, R.raw.story_bomb1, 36);
+                            break;
+                        }
+                    }
+                } else {
+                    q01 m24276Y2 = q01.m24276Y();
+                    if (m24276Y2 != null) {
+                        pp2.m23215u(null, 2131743989, m24276Y2, R.raw.story_bomb2, 36);
                         break;
                     }
                 }
                 break;
             default:
-                if (this.f38010b != z && !this.f38011c) {
-                    this.f38010b = z;
-                    g9c g9cVar = (g9c) obj;
-                    if (z) {
-                        i = g9cVar.f21789b + 1;
-                        g9cVar.f21789b = i;
-                    } else {
-                        i = g9cVar.f21789b - 1;
-                        g9cVar.f21789b = i;
-                    }
-                    boolean z2 = i > 0;
-                    if (g9cVar.f21788a != z2) {
-                        g9cVar.f21788a = z2;
-                        Window window = (Window) ((WeakReference) ((o3c) g9cVar.f21790c).f47747b).get();
-                        if (window != null) {
-                            window.getDecorView().setVisibility(z2 ? 8 : 0);
+                String str2 = LaunchActivity.f54483G1;
+                try {
+                    ty5Var.run();
+                } catch (Exception e2) {
+                    u94.m28732g(e2);
+                }
+                AbstractC1224e m20503Q2 = LaunchActivity.m20503Q();
+                if (storyItem != null) {
+                    if (!(storyItem instanceof TL_stories.TL_storyItemDeleted)) {
+                        if (m20503Q2 != null) {
+                            storyItem.dialogId = l.longValue();
+                            k9b createOverlayStoryViewer2 = m20503Q2.createOverlayStoryViewer();
+                            createOverlayStoryViewer2.m14267z();
+                            createOverlayStoryViewer2.m14243J(launchActivity, storyItem, null);
                             break;
                         }
+                    } else {
+                        q01 m24276Y3 = q01.m24276Y();
+                        if (m24276Y3 != null) {
+                            pp2.m23215u(null, 2131743989, m24276Y3, R.raw.story_bomb1, 36);
+                            break;
+                        }
+                    }
+                } else {
+                    q01 m24276Y4 = q01.m24276Y();
+                    if (m24276Y4 != null) {
+                        pp2.m23215u(null, 2131743989, m24276Y4, R.raw.story_bomb2, 36);
+                        break;
                     }
                 }
                 break;
         }
-    }
-
-    public ky5(g9c g9cVar) {
-        this.f38012d = g9cVar;
     }
 }

@@ -1,279 +1,225 @@
 package p000;
 
-import android.util.Log;
+import android.util.SparseIntArray;
 import android.view.View;
-import androidx.recyclerview.widget.RecyclerView;
-import java.lang.ref.WeakReference;
 import java.util.ArrayList;
-import java.util.Collections;
-import java.util.List;
-import java.util.WeakHashMap;
+import org.telegram.tgnet.ConnectionsManager;
+import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class j59 {
-
-    /* renamed from: u */
-    public static final List f33187u = Collections.EMPTY_LIST;
-
-    /* renamed from: a */
-    public final View f33188a;
-
-    /* renamed from: b */
-    public WeakReference f33189b;
-
-    /* renamed from: l */
-    public int f33199l;
-
-    /* renamed from: t */
-    public RecyclerView f33207t;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public abstract class j59 extends w49 {
 
     /* renamed from: c */
-    public int f33190c = -1;
+    public SparseIntArray f33291c;
 
     /* renamed from: d */
-    public int f33191d = -1;
+    public SparseIntArray f33292d;
 
     /* renamed from: e */
-    public long f33192e = -1;
+    public SparseIntArray f33293e;
 
     /* renamed from: f */
-    public int f33193f = -1;
-
-    /* renamed from: g */
-    public int f33194g = -1;
+    public int f33294f;
 
     /* renamed from: h */
-    public int f33195h = -1;
-
-    /* renamed from: i */
-    public int f33196i = -1;
-
-    /* renamed from: j */
-    public j59 f33197j = null;
-
-    /* renamed from: k */
-    public j59 f33198k = null;
-
-    /* renamed from: m */
-    public ArrayList f33200m = null;
+    public int f33295h;
 
     /* renamed from: n */
-    public List f33201n = null;
+    public final ArrayList f33296n = new ArrayList();
 
-    /* renamed from: o */
-    public int f33202o = 0;
+    public j59() {
+        m12948L();
+    }
 
-    /* renamed from: p */
-    public ye2 f33203p = null;
+    @Override // p000.n59
+    /* renamed from: D */
+    public final boolean mo88D(o69 o69Var) {
+        int m18322b = o69Var.m18322b();
+        return mo4938V(m12951S(m18322b), m12950Q(m18322b), o69Var);
+    }
 
-    /* renamed from: q */
-    public boolean f33204q = false;
-
-    /* renamed from: r */
-    public int f33205r = 0;
-
-    /* renamed from: s */
-    public int f33206s = -1;
-
-    public j59(View view) {
-        if (view != null) {
-            this.f33188a = view;
+    /* renamed from: L */
+    public final void m12948L() {
+        SparseIntArray sparseIntArray = this.f33292d;
+        if (sparseIntArray == null) {
+            this.f33292d = new SparseIntArray();
+            this.f33291c = new SparseIntArray();
+            this.f33293e = new SparseIntArray();
         } else {
-            ix5.m12226k("itemView may not be null");
-            throw null;
+            sparseIntArray.clear();
+            this.f33291c.clear();
+            this.f33293e.clear();
         }
+        this.f33295h = -1;
+        this.f33294f = -1;
     }
 
-    /* renamed from: a */
-    public final void m13005a(int i) {
-        this.f33199l |= i;
+    /* renamed from: M */
+    public abstract int mo4933M(int i);
+
+    /* renamed from: N */
+    public int mo12949N(int i, int i2) {
+        return Objects.hash(Integer.valueOf((-49612) * i), mo4934O(i, i2));
     }
 
-    /* renamed from: b */
-    public final int m13006b() {
-        RecyclerView recyclerView = this.f33207t;
-        if (recyclerView == null) {
-            return -1;
+    /* renamed from: O */
+    public Object mo4934O(int i, int i2) {
+        return null;
+    }
+
+    /* renamed from: P */
+    public int mo4935P(int i, int i2) {
+        if (i == 0) {
+            return 1;
         }
-        return recyclerView.m1559O(this);
+        return i == 2 ? 2 : 0;
     }
 
-    /* renamed from: c */
-    public final int m13007c() {
-        int i = this.f33194g;
-        return i == -1 ? this.f33190c : i;
-    }
-
-    /* renamed from: d */
-    public final List m13008d() {
-        ArrayList arrayList;
-        return ((this.f33199l & 1024) != 0 || (arrayList = this.f33200m) == null || arrayList.size() == 0) ? f33187u : this.f33201n;
-    }
-
-    /* renamed from: e */
-    public final boolean m13009e(int i) {
-        return (this.f33199l & i) != 0;
-    }
-
-    /* renamed from: f */
-    public final boolean m13010f() {
-        View view = this.f33188a;
-        return (view.getParent() == null || view.getParent() == this.f33207t) ? false : true;
-    }
-
-    /* renamed from: g */
-    public final boolean m13011g() {
-        return (this.f33199l & 1) != 0;
-    }
-
-    /* renamed from: h */
-    public final boolean m13012h() {
-        return (this.f33199l & 4) != 0;
-    }
-
-    /* renamed from: i */
-    public final boolean m13013i() {
-        if ((this.f33199l & 16) != 0) {
-            return false;
+    /* renamed from: Q */
+    public final int m12950Q(int i) {
+        int i2 = this.f33291c.get(i, ConnectionsManager.DEFAULT_DATACENTER_ID);
+        if (i2 != Integer.MAX_VALUE) {
+            return i2;
         }
-        WeakHashMap weakHashMap = mdc.f42107a;
-        return !this.f33188a.hasTransientState();
-    }
-
-    /* renamed from: j */
-    public final boolean m13014j() {
-        return (this.f33199l & 8) != 0;
-    }
-
-    /* renamed from: k */
-    public final boolean m13015k() {
-        return this.f33203p != null;
-    }
-
-    /* renamed from: l */
-    public final boolean m13016l() {
-        return (this.f33199l & 256) != 0;
-    }
-
-    /* renamed from: m */
-    public final boolean m13017m() {
-        return (this.f33199l & 2) != 0;
-    }
-
-    /* renamed from: n */
-    public final void m13018n(int i, boolean z) {
-        if (this.f33191d == -1) {
-            this.f33191d = this.f33190c;
+        int i3 = this.f33294f;
+        if (i3 < 0) {
+            i3 = mo4936R();
+            this.f33294f = i3;
         }
-        int i2 = this.f33194g;
-        if (i2 == -1) {
-            i2 = this.f33190c;
-            this.f33194g = i2;
-        }
-        if (z) {
-            this.f33194g = i2 + i;
-        }
-        this.f33190c += i;
-        View view = this.f33188a;
-        if (view.getLayoutParams() != null) {
-            ((v49) view.getLayoutParams()).f75216c = true;
-        }
-    }
-
-    /* renamed from: o */
-    public final void m13019o() {
-        this.f33199l = 0;
-        int i = this.f33190c;
-        if (i != -1) {
-            this.f33195h = i;
-        }
-        this.f33190c = -1;
-        this.f33191d = -1;
-        this.f33192e = -1L;
-        this.f33194g = -1;
-        this.f33202o = 0;
-        this.f33197j = null;
-        this.f33198k = null;
-        ArrayList arrayList = this.f33200m;
-        if (arrayList != null) {
-            arrayList.clear();
-        }
-        this.f33199l &= -1025;
-        this.f33205r = 0;
-        this.f33206s = -1;
-        RecyclerView.m1538n(this);
-    }
-
-    /* renamed from: p */
-    public final void m13020p(int i, int i2) {
-        this.f33199l = (this.f33199l & (~i2)) | (i & i2);
-    }
-
-    /* renamed from: q */
-    public final void m13021q(boolean z) {
-        int i = this.f33202o;
-        int i2 = z ? i - 1 : i + 1;
-        this.f33202o = i2;
-        if (i2 < 0) {
-            this.f33202o = 0;
-            boolean z2 = cy0.f10488a;
-            Log.e("View", "isRecyclable decremented below 0: unmatched pair of setIsRecyable() calls for " + this);
-            return;
-        }
-        if (z) {
-            if (i2 == 0) {
-                this.f33199l &= -17;
+        int i4 = 0;
+        int i5 = 0;
+        while (i4 < i3) {
+            int m12952U = m12952U(i4) + i5;
+            if (i >= i5 && i < m12952U) {
+                int i6 = i - i5;
+                this.f33291c.put(i, i6);
+                return i6;
             }
-        } else if (i2 == 1) {
-            this.f33199l |= 16;
+            i4++;
+            i5 = m12952U;
+        }
+        return -1;
+    }
+
+    /* renamed from: R */
+    public int mo4936R() {
+        return 3;
+    }
+
+    /* renamed from: S */
+    public final int m12951S(int i) {
+        int i2 = this.f33292d.get(i, ConnectionsManager.DEFAULT_DATACENTER_ID);
+        if (i2 != Integer.MAX_VALUE) {
+            return i2;
+        }
+        int i3 = this.f33294f;
+        if (i3 < 0) {
+            i3 = mo4936R();
+            this.f33294f = i3;
+        }
+        int i4 = 0;
+        int i5 = 0;
+        while (i4 < i3) {
+            int m12952U = m12952U(i4) + i5;
+            if (i >= i5 && i < m12952U) {
+                this.f33292d.put(i, i4);
+                return i4;
+            }
+            i4++;
+            i5 = m12952U;
+        }
+        return -1;
+    }
+
+    /* renamed from: T */
+    public View mo4937T(int i, View view) {
+        return null;
+    }
+
+    /* renamed from: U */
+    public final int m12952U(int i) {
+        int i2 = this.f33293e.get(i, ConnectionsManager.DEFAULT_DATACENTER_ID);
+        if (i2 != Integer.MAX_VALUE) {
+            return i2;
+        }
+        int mo4933M = mo4933M(i);
+        this.f33293e.put(i, mo4933M);
+        return mo4933M;
+    }
+
+    /* renamed from: V */
+    public boolean mo4938V(int i, int i2, o69 o69Var) {
+        int i3 = o69Var.f49582f;
+        return i3 == 1 || i3 == 4;
+    }
+
+    /* renamed from: W */
+    public abstract void mo4939W(int i, int i2, o69 o69Var);
+
+    /* renamed from: X */
+    public final void m12953X(boolean z) {
+        ArrayList arrayList = this.f33296n;
+        ArrayList arrayList2 = new ArrayList(arrayList);
+        m12948L();
+        arrayList.clear();
+        int i = this.f33294f;
+        if (i < 0) {
+            i = mo4936R();
+            this.f33294f = i;
+        }
+        for (int i2 = 0; i2 < i; i2++) {
+            int m12952U = m12952U(i2);
+            for (int i3 = 0; i3 < m12952U; i3++) {
+                arrayList.add(Integer.valueOf(mo12949N(i2, i3)));
+            }
+        }
+        if (z) {
+            fzf.m7536a(new k22(this, arrayList2, (byte) 4), true).m18676c(this);
+        } else {
+            super.mo801f();
         }
     }
 
-    /* renamed from: r */
-    public final boolean m13022r() {
-        return (this.f33199l & 128) != 0;
+    @Override // p000.s59
+    /* renamed from: b */
+    public final int mo91b() {
+        int i = this.f33295h;
+        if (i >= 0) {
+            return i;
+        }
+        int i2 = 0;
+        this.f33295h = 0;
+        int i3 = this.f33294f;
+        if (i3 < 0) {
+            i3 = mo4936R();
+            this.f33294f = i3;
+        }
+        while (true) {
+            int i4 = this.f33295h;
+            if (i2 >= i3) {
+                return i4;
+            }
+            this.f33295h = m12952U(i2) + i4;
+            i2++;
+        }
     }
 
-    /* renamed from: s */
-    public final boolean m13023s() {
-        return (this.f33199l & 32) != 0;
+    @Override // p000.s59
+    /* renamed from: d */
+    public final int mo92d(int i) {
+        return mo4935P(m12951S(i), m12950Q(i));
     }
 
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("ViewHolder{" + Integer.toHexString(hashCode()) + " position=" + this.f33190c + " id=" + this.f33192e + ", oldPos=" + this.f33191d + ", pLpos:" + this.f33194g);
-        if (m13015k()) {
-            sb.append(" scrap ");
-            sb.append(this.f33204q ? "[changeScrap]" : "[attachedScrap]");
-        }
-        if (m13012h()) {
-            sb.append(" invalid");
-        }
-        if (!m13011g()) {
-            sb.append(" unbound");
-        }
-        if ((this.f33199l & 2) != 0) {
-            sb.append(" update");
-        }
-        if (m13014j()) {
-            sb.append(" removed");
-        }
-        if (m13022r()) {
-            sb.append(" ignored");
-        }
-        if (m13016l()) {
-            sb.append(" tmpDetached");
-        }
-        if (!m13013i()) {
-            sb.append(" not recyclable(" + this.f33202o + ")");
-        }
-        if ((this.f33199l & 512) != 0 || m13012h()) {
-            sb.append(" undefined adapter position");
-        }
-        if (this.f33188a.getParent() == null) {
-            sb.append(" no parent");
-        }
-        sb.append("}");
-        return sb.toString();
+    @Override // p000.s59
+    /* renamed from: f */
+    public void mo801f() {
+        m12953X(false);
+    }
+
+    @Override // p000.s59
+    /* renamed from: t */
+    public final void mo93t(o69 o69Var, int i) {
+        mo4939W(m12951S(i), m12950Q(i), o69Var);
     }
 }

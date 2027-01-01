@@ -1,37 +1,29 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class m14 implements e46, yq2 {
+public final class m14 extends o14 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f40907a;
+    /* renamed from: c */
+    public final h81 f42195c;
 
-    /* renamed from: b */
-    public final /* synthetic */ float f40908b;
+    /* renamed from: d */
+    public final /* synthetic */ q14 f42196d;
 
-    public /* synthetic */ m14(float f, byte b) {
-        this.f40907a = b;
-        this.f40908b = f;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public m14(q14 q14Var, long j, h81 h81Var) {
+        super(j);
+        this.f42196d = q14Var;
+        this.f42195c = h81Var;
     }
 
-    @Override // p000.yq2
-    public final void accept(Object obj) {
-        byte b = this.f40907a;
-        float f = this.f40908b;
-        ke8 ke8Var = (ke8) obj;
-        switch (b) {
-            case 1:
-                ke8Var.mo13974b(f);
-                break;
-            default:
-                ke8Var.mo13958R(f);
-                break;
-        }
+    @Override // java.lang.Runnable
+    public final void run() {
+        this.f42195c.m10202C(this.f42196d);
     }
 
-    @Override // p000.e46
-    public final void invoke(Object obj) {
-        ((xd8) obj).mo373q(this.f40908b);
+    @Override // p000.o14
+    public final String toString() {
+        return super.toString() + this.f42195c;
     }
 }

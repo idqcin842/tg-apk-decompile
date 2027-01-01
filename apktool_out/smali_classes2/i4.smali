@@ -1,6 +1,6 @@
 .class public final synthetic Li4;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
@@ -55,7 +55,7 @@
     .line 7
     .line 8
     .line 9
-    iget-object p0, p0, Lm4;->a0:Lmk5;
+    iget-object p0, p0, Lm4;->d0:Lwm5;
 
     .line 10
     .line 11
@@ -82,7 +82,7 @@
     int-to-double v0, p1
 
     .line 22
-    invoke-virtual {p0, v0, v1}, Lmk5;->b(D)V
+    invoke-virtual {p0, v0, v1}, Lwm5;->b(D)V
 
     .line 23
     .line 24
@@ -111,7 +111,7 @@
     move-result p1
 
     .line 36
-    iput p1, p0, Lm4;->L:F
+    iput p1, p0, Lm4;->O:F
 
     .line 37
     .line 38
@@ -120,7 +120,7 @@
     .line 39
     .line 40
     .line 41
-    iput-object v1, p0, Lm4;->Q:Landroid/animation/ValueAnimator;
+    iput-object v1, p0, Lm4;->T:Landroid/animation/ValueAnimator;
 
     .line 42
     .line 43
@@ -148,7 +148,7 @@
     move-result p1
 
     .line 54
-    iput p1, p0, Lm4;->K:F
+    iput p1, p0, Lm4;->N:F
 
     .line 55
     .line 56
@@ -157,7 +157,7 @@
     .line 57
     .line 58
     .line 59
-    iput-object v1, p0, Lm4;->P:Landroid/animation/ValueAnimator;
+    iput-object v1, p0, Lm4;->S:Landroid/animation/ValueAnimator;
 
     .line 60
     .line 61

@@ -1,51 +1,69 @@
-.class public abstract Lcdc;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public Lcdc;
+.super Llcc;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# direct methods
-.method public static a(Landroid/view/View;Landroid/view/WindowInsets;)Landroid/view/WindowInsets;
+# static fields
+.field public static final constructor:I = -0x55f3261c
+
+
+# instance fields
+.field public progress:I
+
+
+# virtual methods
+.method public getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "sendMessageUploadDocumentAction"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 0
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p1
+
+    .line 5
+    iput p1, p0, Lcdc;->progress:I
+
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method public serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
     .locals 1
 
     .line 1
-    sget v0, Lodc;->a:I
+    const v0, -0x55f3261c
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1}, Landroid/view/View;->dispatchApplyWindowInsets(Landroid/view/WindowInsets;)Landroid/view/WindowInsets;
-
     .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
     .line 5
     .line 6
-    move-result-object p0
-
     .line 7
-    return-object p0
-.end method
+    iget p0, p0, Lcdc;->progress:I
 
-.method public static b(Landroid/view/View;Landroid/view/WindowInsets;)Landroid/view/WindowInsets;
-    .locals 0
+    .line 8
+    .line 9
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/view/View;->onApplyWindowInsets(Landroid/view/WindowInsets;)Landroid/view/WindowInsets;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static c(Landroid/view/View;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/View;->requestApplyInsets()V
-
-    .line 2
-    .line 3
-    .line 4
+    .line 10
+    .line 11
+    .line 12
     return-void
 .end method

@@ -1,148 +1,59 @@
 package p000;
 
-import android.content.Context;
+import android.app.Activity;
 import android.graphics.Canvas;
-import android.os.SystemClock;
-import android.view.MotionEvent;
-import android.widget.ImageView;
-import org.telegram.p006ui.Components.C1234a;
+import android.graphics.PorterDuff;
+import android.graphics.PorterDuffColorFilter;
+import android.graphics.Rect;
+import android.graphics.drawable.Drawable;
+import org.telegram.messenger.web.R;
 import org.telegram.p006ui.Components.ChatActivityEnterView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class rt1 extends ImageView {
+public final class rt1 extends ew1 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f64431a;
+    /* renamed from: J */
+    public final Rect f67176J;
 
-    /* renamed from: b */
-    public final /* synthetic */ ChatActivityEnterView f64432b;
+    /* renamed from: K */
+    public final /* synthetic */ ChatActivityEnterView f67177K;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ rt1(ChatActivityEnterView chatActivityEnterView, Context context, byte b) {
-        super(context);
-        this.f64431a = b;
-        this.f64432b = chatActivityEnterView;
-    }
-
-    @Override // android.view.View
-    public final boolean dispatchTouchEvent(MotionEvent motionEvent) {
-        switch (this.f64431a) {
-            case 0:
-                if (getAlpha() < 0.5f || this.f64432b.f51332y1 > 0.0f) {
-                    return false;
-                }
-                return super.dispatchTouchEvent(motionEvent);
-            default:
-                return super.dispatchTouchEvent(motionEvent);
-        }
+    public rt1(ChatActivityEnterView chatActivityEnterView, Activity activity) {
+        super(activity, 24);
+        this.f67177K = chatActivityEnterView;
+        this.f67176J = new Rect();
     }
 
     @Override // android.view.View
     public final void draw(Canvas canvas) {
-        switch (this.f64431a) {
-            case 0:
-                ChatActivityEnterView chatActivityEnterView = this.f64432b;
-                if (chatActivityEnterView.f51332y1 < 1.0f) {
-                    long uptimeMillis = SystemClock.uptimeMillis();
-                    long j = chatActivityEnterView.f50911A7;
-                    if (uptimeMillis >= j) {
-                        if (chatActivityEnterView.f51332y1 <= 0.0f) {
-                            super.draw(canvas);
-                            break;
-                        } else {
-                            int saveLayerAlpha = canvas.saveLayerAlpha(0.0f, 0.0f, getWidth(), getHeight(), (int) ((1.0f - chatActivityEnterView.f51332y1) * 255.0f));
-                            super.draw(canvas);
-                            canvas.restoreToCount(saveLayerAlpha);
-                            break;
-                        }
-                    } else {
-                        postInvalidateDelayed(Math.max(1L, j - SystemClock.uptimeMillis()));
-                        break;
-                    }
-                }
-                break;
-            default:
-                super.draw(canvas);
-                break;
+        float f = ChatActivityEnterView.f52557s9;
+        ChatActivityEnterView chatActivityEnterView = this.f67177K;
+        if (chatActivityEnterView.m19955m0()) {
+            if (chatActivityEnterView.f53005s1 == null) {
+                Drawable mutate = getResources().getDrawable(R.drawable.input_dictation).mutate();
+                chatActivityEnterView.f53005s1 = mutate;
+                mutate.setColorFilter(new PorterDuffColorFilter(-1, PorterDuff.Mode.SRC_IN));
+            }
+            int measuredWidth = getMeasuredWidth() / 2;
+            int measuredHeight = getMeasuredHeight() / 2;
+            int m8796M = AbstractC0361gm.m8796M(12.0f);
+            chatActivityEnterView.f53005s1.setBounds(measuredWidth - m8796M, measuredHeight - m8796M, measuredWidth + m8796M, measuredHeight + m8796M);
+            chatActivityEnterView.f53005s1.draw(canvas);
+            return;
         }
-    }
-
-    @Override // android.view.View
-    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
-        switch (this.f64431a) {
-            case 1:
-                super.onLayout(z, i, i2, i3, i4);
-                post(new bt1(this.f64432b, (byte) 25));
-                break;
-            default:
-                super.onLayout(z, i, i2, i3, i4);
-                break;
+        if (!chatActivityEnterView.f52861e1) {
+            super.draw(canvas);
+            return;
         }
-    }
-
-    @Override // android.view.View
-    public final boolean onTouchEvent(MotionEvent motionEvent) {
-        switch (this.f64431a) {
-            case 3:
-                if (getAlpha() <= 0.0f) {
-                    return false;
-                }
-                return super.onTouchEvent(motionEvent);
-            default:
-                return super.onTouchEvent(motionEvent);
-        }
-    }
-
-    @Override // android.view.View
-    public final void setAlpha(float f) {
-        byte b = this.f64431a;
-        ChatActivityEnterView chatActivityEnterView = this.f64432b;
-        switch (b) {
-            case 1:
-                super.setAlpha(f);
-                yt1 yt1Var = chatActivityEnterView.f51333y2;
-                if (yt1Var != null) {
-                    yt1Var.setTranslationX(yt1Var.f88234a);
-                    break;
-                }
-                break;
-            case 2:
-                super.setAlpha(f);
-                yt1 yt1Var2 = chatActivityEnterView.f51333y2;
-                if (yt1Var2 != null) {
-                    yt1Var2.setTranslationX(yt1Var2.f88234a);
-                    break;
-                }
-                break;
-            case 3:
-                super.setAlpha(f);
-                C1234a c1234a = chatActivityEnterView.f51128a1;
-                if (c1234a != null) {
-                    c1234a.invalidate();
-                    break;
-                }
-                break;
-            default:
-                super.setAlpha(f);
-                break;
-        }
-    }
-
-    @Override // android.widget.ImageView, android.view.View
-    public final void setVisibility(int i) {
-        switch (this.f64431a) {
-            case 3:
-                super.setVisibility(i);
-                C1234a c1234a = this.f64432b.f51128a1;
-                if (c1234a != null) {
-                    c1234a.invalidate();
-                    break;
-                }
-                break;
-            default:
-                super.setVisibility(i);
-                break;
-        }
+        int measuredWidth2 = getMeasuredWidth();
+        int measuredHeight2 = getMeasuredHeight();
+        Rect rect = this.f67176J;
+        rect.set(0, 0, measuredWidth2, measuredHeight2);
+        rect.inset(AbstractC0361gm.m8796M(7.5f), AbstractC0361gm.m8796M(7.5f));
+        Drawable drawable = getCurrentState() == cw1.f10029b ? chatActivityEnterView.f52614F4 : chatActivityEnterView.f52605E4;
+        drawable.setBounds(rect);
+        drawable.draw(canvas);
     }
 }

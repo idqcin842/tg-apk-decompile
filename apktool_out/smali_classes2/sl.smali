@@ -1,33 +1,33 @@
-.class public final synthetic Lsl;
+.class public final Lsl;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lzl;
+.implements Landroid/view/View$OnLayoutChangeListener;
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final synthetic a:Lo59;
 
-.field public final synthetic b:Lcm;
+.field public final synthetic b:Ljava/lang/Runnable;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcm;B)V
+.method public constructor <init>(Lo59;Ljava/lang/Runnable;)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lsl;->a:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lsl;->b:Lcm;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lsl;->a:Lo59;
 
+    .line 5
     .line 6
+    iput-object p2, p0, Lsl;->b:Ljava/lang/Runnable;
+
     .line 7
     .line 8
     return-void
@@ -35,53 +35,27 @@
 
 
 # virtual methods
-.method public final a(Lorg/telegram/tgnet/TLRPC$Document;)V
-    .locals 2
+.method public final onLayoutChange(Landroid/view/View;IIIIIIII)V
+    .locals 0
 
     .line 1
-    iget-byte v0, p0, Lsl;->a:B
+    iget-object p1, p0, Lsl;->a:Lo59;
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    invoke-virtual {p1, p0}, Landroid/view/View;->removeOnLayoutChangeListener(Landroid/view/View$OnLayoutChangeListener;)V
 
     .line 4
-    iget-object p0, p0, Lsl;->b:Lcm;
-
     .line 5
     .line 6
-    packed-switch v0, :pswitch_data_0
+    iget-object p0, p0, Lsl;->b:Ljava/lang/Runnable;
 
     .line 7
     .line 8
-    .line 9
-    iput-object p1, p0, Lcm;->e:Lorg/telegram/tgnet/TLRPC$Document;
+    invoke-interface {p0}, Ljava/lang/Runnable;->run()V
 
+    .line 9
     .line 10
     .line 11
-    invoke-virtual {p0, v1}, Lcm;->i(Z)V
-
-    .line 12
-    .line 13
-    .line 14
     return-void
-
-    .line 15
-    :pswitch_0
-    iput-object p1, p0, Lcm;->e:Lorg/telegram/tgnet/TLRPC$Document;
-
-    .line 16
-    .line 17
-    invoke-virtual {p0, v1}, Lcm;->i(Z)V
-
-    .line 18
-    .line 19
-    .line 20
-    return-void
-
-    .line 21
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

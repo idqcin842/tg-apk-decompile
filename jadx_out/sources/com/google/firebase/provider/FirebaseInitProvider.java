@@ -9,26 +9,26 @@ import android.net.Uri;
 import android.os.SystemClock;
 import android.util.Log;
 import java.util.concurrent.atomic.AtomicBoolean;
-import p000.e80;
-import p000.ie4;
-import p000.vqe;
-import p000.wdb;
+import p000.chh;
+import p000.d90;
+import p000.dg4;
+import p000.t1e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class FirebaseInitProvider extends ContentProvider {
 
     /* renamed from: a */
-    public static final e80 f9849a = new e80(System.currentTimeMillis(), SystemClock.elapsedRealtime(), SystemClock.uptimeMillis());
+    public static final d90 f9533a = new d90(System.currentTimeMillis(), SystemClock.elapsedRealtime(), SystemClock.uptimeMillis());
 
     /* renamed from: b */
-    public static final AtomicBoolean f9850b = new AtomicBoolean(false);
+    public static final AtomicBoolean f9534b = new AtomicBoolean(false);
 
     @Override // android.content.ContentProvider
     public final void attachInfo(Context context, ProviderInfo providerInfo) {
-        vqe.m27775i(providerInfo, "FirebaseInitProvider ProviderInfo cannot be null.");
+        chh.m3698i(providerInfo, "FirebaseInitProvider ProviderInfo cannot be null.");
         if ("com.google.firebase.firebaseinitprovider".equals(providerInfo.authority)) {
-            wdb.m29485b("Incorrect provider authority in manifest. Most likely due to a missing applicationId variable in application's build.gradle.");
+            t1e.m27432h("Incorrect provider authority in manifest. Most likely due to a missing applicationId variable in application's build.gradle.");
         } else {
             super.attachInfo(context, providerInfo);
         }
@@ -51,10 +51,10 @@ public class FirebaseInitProvider extends ContentProvider {
 
     @Override // android.content.ContentProvider
     public final boolean onCreate() {
-        AtomicBoolean atomicBoolean = f9850b;
+        AtomicBoolean atomicBoolean = f9534b;
         try {
             atomicBoolean.set(true);
-            if (ie4.m11654f(getContext()) == null) {
+            if (dg4.m4866f(getContext()) == null) {
                 Log.i("FirebaseInitProvider", "FirebaseApp initialization unsuccessful");
             } else {
                 Log.i("FirebaseInitProvider", "FirebaseApp initialization successful");

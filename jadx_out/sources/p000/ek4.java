@@ -1,182 +1,104 @@
 package p000;
 
-import android.os.SystemClock;
-import android.view.MotionEvent;
-import android.view.View;
-import android.view.ViewConfiguration;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class ek4 implements View.OnTouchListener, View.OnAttachStateChangeListener {
+public final class ek4 implements uj4 {
 
     /* renamed from: a */
-    public final float f15674a;
+    public final /* synthetic */ n33 f15665a;
 
     /* renamed from: b */
-    public final int f15675b;
+    public final /* synthetic */ uj4 f15666b;
 
-    /* renamed from: c */
-    public final int f15676c;
-
-    /* renamed from: d */
-    public final View f15677d;
-
-    /* renamed from: e */
-    public dk4 f15678e;
-
-    /* renamed from: f */
-    public dk4 f15679f;
-
-    /* renamed from: h */
-    public boolean f15680h;
-
-    /* renamed from: n */
-    public int f15681n;
-
-    /* renamed from: r */
-    public final int[] f15682r = new int[2];
-
-    public ek4(View view) {
-        this.f15677d = view;
-        view.setLongClickable(true);
-        view.addOnAttachStateChangeListener(this);
-        this.f15674a = ViewConfiguration.get(view.getContext()).getScaledTouchSlop();
-        int tapTimeout = ViewConfiguration.getTapTimeout();
-        this.f15675b = tapTimeout;
-        this.f15676c = (ViewConfiguration.getLongPressTimeout() + tapTimeout) / 2;
+    public ek4(n33 n33Var, uj4 uj4Var) {
+        this.f15665a = n33Var;
+        this.f15666b = uj4Var;
     }
 
-    /* renamed from: a */
-    public final void m6639a() {
-        dk4 dk4Var = this.f15679f;
-        View view = this.f15677d;
-        if (dk4Var != null) {
-            view.removeCallbacks(dk4Var);
-        }
-        dk4 dk4Var2 = this.f15678e;
-        if (dk4Var2 != null) {
-            view.removeCallbacks(dk4Var2);
-        }
-    }
-
-    /* renamed from: b */
-    public abstract rga mo6640b();
-
-    /* renamed from: c */
-    public abstract boolean mo6641c();
-
-    /* renamed from: d */
-    public boolean mo6642d() {
-        rga mo6640b = mo6640b();
-        if (mo6640b == null || !mo6640b.mo4275a()) {
-            return true;
-        }
-        mo6640b.dismiss();
-        return true;
-    }
-
-    /* JADX WARN: Code restructure failed: missing block: B:16:0x0057, code lost:
+    /* JADX WARN: Code restructure failed: missing block: B:23:0x0060, code lost:
     
-        if (r14 != false) goto L21;
+        if (r8.mo2478c(r7, r0) == r5) goto L22;
      */
-    /* JADX WARN: Code restructure failed: missing block: B:35:0x0076, code lost:
+    /* JADX WARN: Code restructure failed: missing block: B:24:0x0062, code lost:
     
-        if (r4 != 3) goto L53;
+        return r5;
      */
-    /* JADX WARN: Removed duplicated region for block: B:50:0x00f4  */
-    @Override // android.view.View.OnTouchListener
+    /* JADX WARN: Code restructure failed: missing block: B:27:0x004a, code lost:
+    
+        if (r8 != r5) goto L18;
+     */
+    /* JADX WARN: Removed duplicated region for block: B:12:0x0066  */
+    /* JADX WARN: Removed duplicated region for block: B:15:0x0069  */
+    /* JADX WARN: Removed duplicated region for block: B:22:0x0054  */
+    /* JADX WARN: Removed duplicated region for block: B:25:0x0063  */
+    /* JADX WARN: Removed duplicated region for block: B:26:0x003b  */
+    /* JADX WARN: Removed duplicated region for block: B:8:0x0023  */
+    @Override // p000.uj4
+    /* renamed from: c */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
-    public final boolean onTouch(View view, MotionEvent motionEvent) {
+    public final Object mo2478c(Object obj, ju2 ju2Var) {
+        dk4 dk4Var;
+        Object obj2;
+        int i;
         boolean z;
-        in3 mo4276d;
-        boolean z2 = this.f15680h;
-        View view2 = this.f15677d;
-        if (z2) {
-            rga mo6640b = mo6640b();
-            if (mo6640b != null && mo6640b.mo4275a() && (mo4276d = mo6640b.mo4276d()) != null && mo4276d.isShown()) {
-                MotionEvent obtainNoHistory = MotionEvent.obtainNoHistory(motionEvent);
-                int[] iArr = this.f15682r;
-                view2.getLocationOnScreen(iArr);
-                obtainNoHistory.offsetLocation(iArr[0], iArr[1]);
-                mo4276d.getLocationOnScreen(iArr);
-                obtainNoHistory.offsetLocation(-iArr[0], -iArr[1]);
-                boolean m11892b = mo4276d.m11892b(this.f15681n, obtainNoHistory);
-                obtainNoHistory.recycle();
-                int actionMasked = motionEvent.getActionMasked();
-                boolean z3 = (actionMasked == 1 || actionMasked == 3) ? false : true;
-                if (m11892b) {
-                }
-            }
-            if (mo6642d()) {
-                z = false;
-            }
-            z = true;
-        } else {
-            if (view2.isEnabled()) {
-                int actionMasked2 = motionEvent.getActionMasked();
-                if (actionMasked2 != 0) {
-                    if (actionMasked2 != 1) {
-                        if (actionMasked2 == 2) {
-                            int findPointerIndex = motionEvent.findPointerIndex(this.f15681n);
-                            if (findPointerIndex >= 0) {
-                                float x = motionEvent.getX(findPointerIndex);
-                                float y = motionEvent.getY(findPointerIndex);
-                                float f = this.f15674a;
-                                float f2 = -f;
-                                if (x < f2 || y < f2 || x >= (view2.getRight() - view2.getLeft()) + f || y >= (view2.getBottom() - view2.getTop()) + f) {
-                                    m6639a();
-                                    view2.getParent().requestDisallowInterceptTouchEvent(true);
-                                    if (mo6641c()) {
-                                        z = true;
-                                        if (z) {
-                                            long uptimeMillis = SystemClock.uptimeMillis();
-                                            MotionEvent obtain = MotionEvent.obtain(uptimeMillis, uptimeMillis, 3, 0.0f, 0.0f, 0);
-                                            view2.onTouchEvent(obtain);
-                                            obtain.recycle();
-                                        }
-                                    }
-                                }
-                            }
-                        }
-                    }
-                    m6639a();
+        if (ju2Var instanceof dk4) {
+            dk4Var = (dk4) ju2Var;
+            int i2 = dk4Var.f12332c;
+            if ((i2 & TLObject.FLAG_31) != 0) {
+                dk4Var.f12332c = i2 - TLObject.FLAG_31;
+                obj2 = dk4Var.f12331b;
+                i = dk4Var.f12332c;
+                z = true;
+                fv2 fv2Var = fv2.f19384a;
+                if (i != 0) {
+                    qih.m24862b(obj2);
+                    dk4Var.f12330a = this;
+                    dk4Var.f12334e = obj;
+                    dk4Var.f12332c = 1;
+                    obj2 = this.f15665a.invoke(obj, dk4Var);
                 } else {
-                    this.f15681n = motionEvent.getPointerId(0);
-                    dk4 dk4Var = this.f15678e;
-                    if (dk4Var == null) {
-                        dk4Var = new dk4(this, (byte) 0);
-                        this.f15678e = dk4Var;
+                    if (i != 1) {
+                        if (i != 2) {
+                            t1e.m27432h("call to 'resume' before 'invoke' with coroutine");
+                            return null;
+                        }
+                        this = dk4Var.f12330a;
+                        qih.m24862b(obj2);
+                        if (z) {
+                            return yse.f90766a;
+                        }
+                        throw new C0303f1(this);
                     }
-                    view2.postDelayed(dk4Var, this.f15675b);
-                    dk4 dk4Var2 = this.f15679f;
-                    if (dk4Var2 == null) {
-                        dk4Var2 = new dk4(this, (byte) 1);
-                        this.f15679f = dk4Var2;
-                    }
-                    view2.postDelayed(dk4Var2, this.f15676c);
+                    obj = dk4Var.f12334e;
+                    this = dk4Var.f12330a;
+                    qih.m24862b(obj2);
+                }
+                if (((Boolean) obj2).booleanValue()) {
+                    z = false;
+                } else {
+                    uj4 uj4Var = this.f15666b;
+                    dk4Var.f12330a = this;
+                    dk4Var.f12334e = null;
+                    dk4Var.f12332c = 2;
+                }
+                if (z) {
                 }
             }
-            z = false;
-            if (z) {
-            }
         }
-        this.f15680h = z;
-        return z || z2;
-    }
-
-    @Override // android.view.View.OnAttachStateChangeListener
-    public final void onViewDetachedFromWindow(View view) {
-        this.f15680h = false;
-        this.f15681n = -1;
-        dk4 dk4Var = this.f15678e;
-        if (dk4Var != null) {
-            this.f15677d.removeCallbacks(dk4Var);
+        dk4Var = new dk4(this, ju2Var);
+        obj2 = dk4Var.f12331b;
+        i = dk4Var.f12332c;
+        z = true;
+        fv2 fv2Var2 = fv2.f19384a;
+        if (i != 0) {
         }
-    }
-
-    @Override // android.view.View.OnAttachStateChangeListener
-    public final void onViewAttachedToWindow(View view) {
+        if (((Boolean) obj2).booleanValue()) {
+        }
+        if (z) {
+        }
     }
 }

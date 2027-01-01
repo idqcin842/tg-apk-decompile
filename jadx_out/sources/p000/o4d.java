@@ -1,48 +1,45 @@
 package p000;
 
-import com.google.android.gms.common.api.Status;
-import com.google.android.gms.tasks.TaskCompletionSource;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class o4d extends n2d {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class o4d extends n4d {
+    private int flags;
+    public ArrayList<m4d> gasless_messages;
+    public ArrayList<m4d> messages;
+    public String sale_address;
 
-    /* renamed from: c */
-    public final /* synthetic */ byte f47910c;
-
-    /* renamed from: d */
-    public final /* synthetic */ TaskCompletionSource f47911d;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ o4d(u64 u64Var, TaskCompletionSource taskCompletionSource, byte b) {
-        super((byte) 0);
-        this.f47910c = b;
-        this.f47911d = taskCompletionSource;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "payments.starGiftOnchainFixedSalePayload";
     }
 
-    @Override // p000.n2d
-    /* renamed from: T */
-    public final void mo16083T(Status status, ad7 ad7Var) {
-        switch (this.f47910c) {
-            case 0:
-                vue.m28616b(status, ad7Var, this.f47911d);
-                break;
-            default:
-                super.mo16083T(status, ad7Var);
-                break;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.sale_address = inputSerializedData.readString(z);
+        byte b = 29;
+        this.messages = Vector.deserialize(inputSerializedData, new vyc(b), z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.gasless_messages = Vector.deserialize(inputSerializedData, new vyc(b), z);
         }
     }
 
-    @Override // p000.n2d
-    /* renamed from: V */
-    public final void mo16085V(Status status, cd7 cd7Var) {
-        switch (this.f47910c) {
-            case 1:
-                vue.m28616b(status, cd7Var, this.f47911d);
-                break;
-            default:
-                super.mo16085V(status, cd7Var);
-                break;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-2097560905);
+        int flag = TLObject.setFlag(this.flags, 1, this.gasless_messages != null);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeString(this.sale_address);
+        Vector.serialize(outputSerializedData, this.messages);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            Vector.serialize(outputSerializedData, this.gasless_messages);
         }
     }
 }

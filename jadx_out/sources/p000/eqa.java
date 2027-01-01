@@ -2,78 +2,106 @@ package p000;
 
 import android.content.Context;
 import android.graphics.Canvas;
-import android.graphics.PorterDuff;
-import android.graphics.drawable.Drawable;
+import android.view.MotionEvent;
 import android.view.View;
-import org.telegram.messenger.ImageReceiver;
-import org.telegram.messenger.web.R;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.p005tl.TL_stars;
+import android.widget.FrameLayout;
+import org.telegram.messenger.Utilities;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class eqa extends View {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class eqa extends h4f {
 
-    /* renamed from: a */
-    public final sqa f16175a;
+    /* renamed from: c0 */
+    public final /* synthetic */ xra f16061c0;
 
-    /* renamed from: b */
-    public final ImageReceiver f16176b;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public eqa(xra xraVar, Context context) {
+        super(context, null);
+        this.f16061c0 = xraVar;
+    }
 
+    @Override // p000.h4f
+    /* renamed from: D */
+    public final void mo6336D(View view, float f) {
+        View view2;
+        rw4 rw4Var;
+        rw4 rw4Var2;
+        gqa gqaVar;
+        gqa gqaVar2;
+        gqa gqaVar3;
+        if (getMeasuredWidth() <= 0) {
+            view.setTranslationX(f);
+            return;
+        }
+        float m19083i = Utilities.m19083i(f / getMeasuredWidth(), 1.0f, -1.0f);
+        xra xraVar = this.f16061c0;
+        view.setTranslationX(((-m19083i) * 2.0f * xraVar.f6429v0) + f);
+        view.setPivotX(m19083i <= 0.0f ? view.getMeasuredWidth() : 0.0f);
+        view.setCameraDistance(view.getMeasuredHeight() * 3.4f);
+        view.setScaleX(1.0f - Math.abs(0.25f * m19083i));
+        view.setRotationY(m19083i * 10.0f);
+        if (view instanceof FrameLayout) {
+            FrameLayout frameLayout = (FrameLayout) view;
+            if (frameLayout.getChildCount() > 0) {
+                view2 = frameLayout.getChildAt(0);
+                rw4Var = xraVar.f87258W1;
+                if (rw4Var != null && view2 == rw4Var.f87250S1 && (gqaVar3 = rw4Var.f87262Y1) != null) {
+                    gqaVar3.invalidate();
+                }
+                if (view2 == xraVar.f87250S1 && (gqaVar2 = xraVar.f87262Y1) != null) {
+                    gqaVar2.invalidate();
+                }
+                rw4Var2 = xraVar.f87260X1;
+                if (rw4Var2 == null && view2 == rw4Var2.f87250S1 && (gqaVar = rw4Var2.f87262Y1) != null) {
+                    gqaVar.invalidate();
+                    return;
+                }
+                return;
+            }
+        }
+        view2 = null;
+        rw4Var = xraVar.f87258W1;
+        if (rw4Var != null) {
+            gqaVar3.invalidate();
+        }
+        if (view2 == xraVar.f87250S1) {
+            gqaVar2.invalidate();
+        }
+        rw4Var2 = xraVar.f87260X1;
+        if (rw4Var2 == null) {
+        }
+    }
+
+    /* JADX WARN: Type inference failed for: r1v1, types: [boolean] */
+    @Override // p000.h4f
+    /* renamed from: E */
+    public final void mo6337E() {
+        super.mo6337E();
+        int i = this.f25787b;
+        xra xraVar = this.f16061c0;
+        if (i != xraVar.m32208B1(false)) {
+            AbstractC0361gm.m8909h3(new g38((byte) 16, (Object) this, this.f25787b > xraVar.m32208B1(false)));
+        }
+    }
+
+    @Override // p000.h4f
     /* renamed from: c */
-    public final Drawable f16177c;
-
-    public eqa(Context context, TL_stars.StarGift starGift, TLObject tLObject) {
-        super(context);
-        sqa sqaVar = new sqa(this, starGift, 60, 0.27f);
-        this.f16175a = sqaVar;
-        sqaVar.f67442L = (byte) 3;
-        e90 e90Var = new e90((ckb) null);
-        e90Var.m6260k(tLObject);
-        ImageReceiver imageReceiver = new ImageReceiver(this);
-        this.f16176b = imageReceiver;
-        imageReceiver.m17997q0(AbstractC1097nl.m16645M(30.0f));
-        imageReceiver.m17959U(tLObject, e90Var, null);
-        Drawable mutate = context.getDrawable(R.drawable.chats_undo).mutate();
-        this.f16177c = mutate;
-        elb.m6722w(this, mutate, gkb.f24268z6, null, PorterDuff.Mode.MULTIPLY);
-        mutate.setBounds(AbstractC1097nl.m16645M(-12.0f), AbstractC1097nl.m16645M(-12.0f), AbstractC1097nl.m16645M(12.0f), AbstractC1097nl.m16645M(12.0f));
+    public final boolean mo3830c(MotionEvent motionEvent) {
+        zqa zqaVar = this.f16061c0.f87271c3;
+        return zqaVar == null || zqaVar.m34278c(0);
     }
 
-    @Override // android.view.View
-    public final void onAttachedToWindow() {
-        super.onAttachedToWindow();
-        this.f16176b.m17947I();
-    }
-
-    @Override // android.view.View
-    public final void onDetachedFromWindow() {
-        super.onDetachedFromWindow();
-        this.f16176b.m17949K();
-    }
-
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        int width = (getWidth() / 2) - (AbstractC1097nl.m16645M(156.0f) / 2);
-        int height = (getHeight() / 2) - AbstractC1097nl.m16645M(30.0f);
-        int m16645M = AbstractC1097nl.m16645M(60.0f) + width;
-        int m16645M2 = AbstractC1097nl.m16645M(60.0f) + height;
-        sqa sqaVar = this.f16175a;
-        sqaVar.setBounds(width, height, m16645M, m16645M2);
-        sqaVar.draw(canvas);
+    @Override // android.view.ViewGroup, android.view.View
+    public final void dispatchDraw(Canvas canvas) {
         canvas.save();
-        canvas.translate(getWidth() / 2.0f, getHeight() / 2.0f);
-        this.f16177c.draw(canvas);
+        xra xraVar = this.f16061c0;
+        canvas.clipRect(xraVar.f6429v0, -getHeight(), getWidth() - xraVar.f6429v0, getHeight() << 1);
+        super.dispatchDraw(canvas);
         canvas.restore();
-        float m16645M3 = AbstractC1097nl.m16645M(60.0f);
-        float m16645M4 = AbstractC1097nl.m16645M(60.0f);
-        ImageReceiver imageReceiver = this.f16176b;
-        imageReceiver.m17981i0(AbstractC1097nl.m16645M(96.0f) + width, height, m16645M3, m16645M4);
-        imageReceiver.m17979h(canvas, null);
     }
 
-    @Override // android.view.View
-    public final void onMeasure(int i, int i2) {
-        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(100.0f), TLObject.FLAG_30));
+    @Override // p000.h4f
+    public final float getAvailableTranslationX() {
+        return Math.max(1, getMeasuredWidth() - (this.f16061c0.f6429v0 << 1));
     }
 }

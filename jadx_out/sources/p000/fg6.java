@@ -1,334 +1,265 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class fg6 {
+import android.app.Dialog;
+import android.content.Context;
+import android.view.View;
+import android.widget.FrameLayout;
+import java.util.ArrayList;
+import java.util.HashSet;
+import org.telegram.messenger.web.R;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.ActionBar.ActionBarLayout;
+import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
+import org.telegram.p006ui.PasscodeActivity;
+import org.telegram.p006ui.Wallet.C1268c;
+import org.telegram.tgnet.p005tl.TL_wallet;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class fg6 extends AbstractC1224e {
 
     /* renamed from: a */
-    public final ce4 f18473a;
+    public e42 f18291a;
 
-    public fg6(uzc uzcVar, wzc wzcVar, ci8 ci8Var) {
-        this.f18473a = new ce4((Object) uzcVar, (Object) wzcVar, (Object) ci8Var, (byte) 11);
+    /* renamed from: b */
+    public o59 f18292b;
+
+    /* renamed from: c */
+    public int f18293c;
+
+    /* renamed from: d */
+    public int f18294d;
+
+    /* renamed from: e */
+    public int f18295e;
+
+    /* renamed from: f */
+    public int f18296f;
+
+    /* renamed from: h */
+    public int f18297h;
+
+    /* renamed from: n */
+    public int f18298n;
+
+    /* renamed from: r */
+    public int f18299r;
+
+    /* renamed from: s */
+    public int f18300s;
+
+    /* renamed from: w */
+    public int f18301w;
+
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final void addThemeColorKeys(HashSet hashSet) {
+        super.addThemeColorKeys(hashSet);
+        hashSet.add(Integer.valueOf(w7e.f81681g6));
+        hashSet.add(Integer.valueOf(w7e.f81992t6));
+        hashSet.add(Integer.valueOf(w7e.f80937A6));
+        hashSet.add(Integer.valueOf(w7e.f82040v6));
+        hashSet.add(Integer.valueOf(w7e.f81422V6));
+        hashSet.add(Integer.valueOf(w7e.f81054F6));
+        hashSet.add(Integer.valueOf(w7e.f81753j7));
+        hashSet.add(Integer.valueOf(w7e.f81468X6));
+        hashSet.add(Integer.valueOf(w7e.f81585c6));
+        hashSet.add(Integer.valueOf(w7e.f81850n8));
+        hashSet.add(Integer.valueOf(w7e.f82018u8));
+        hashSet.add(Integer.valueOf(w7e.f81898p8));
+        hashSet.add(Integer.valueOf(w7e.f81826m8));
+        hashSet.add(Integer.valueOf(w7e.f81467X5));
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:12:0x0109  */
-    /* JADX WARN: Removed duplicated region for block: B:15:0x0112  */
-    /* JADX WARN: Removed duplicated region for block: B:17:0x0116  */
-    /* JADX WARN: Removed duplicated region for block: B:20:0x0127  */
-    /* JADX WARN: Removed duplicated region for block: B:21:0x0139  */
-    /* JADX WARN: Removed duplicated region for block: B:23:0x0142  */
-    /* JADX WARN: Removed duplicated region for block: B:25:0x014b  */
-    /* JADX WARN: Removed duplicated region for block: B:26:0x0159  */
-    /* JADX WARN: Removed duplicated region for block: B:27:0x0166  */
-    /* JADX WARN: Removed duplicated region for block: B:32:0x0182  */
-    /* JADX WARN: Removed duplicated region for block: B:33:0x0190  */
-    /* JADX WARN: Removed duplicated region for block: B:34:0x019a  */
-    /* JADX WARN: Removed duplicated region for block: B:38:0x01b2  */
-    /* JADX WARN: Removed duplicated region for block: B:39:0x01b9  */
-    /* JADX WARN: Removed duplicated region for block: B:40:0x01c0  */
-    /* JADX WARN: Removed duplicated region for block: B:41:0x01c8  */
-    /* JADX WARN: Removed duplicated region for block: B:42:0x01d5  */
-    /* JADX WARN: Removed duplicated region for block: B:43:0x01e1  */
-    /* JADX WARN: Removed duplicated region for block: B:44:0x01ed  */
-    /* JADX WARN: Removed duplicated region for block: B:45:0x01f5  */
-    /* renamed from: a */
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final View createView(Context context) {
+        setHasOwnBackground(true);
+        this.simpleActionBar.setBackButtonImage(R.drawable.ic_ab_back);
+        this.simpleActionBar.setTitle(x96.m31732M0(2131748380, null));
+        rj5 rj5Var = this.parentLayout;
+        if (rj5Var != null && ((ActionBarLayout) rj5Var).f52206W0) {
+            this.simpleActionBar.setOccupyStatusBar(false);
+        }
+        this.simpleActionBar.setActionBarMenuOnItemClick(new gr5(this, (byte) 6));
+        this.f18291a = new e42(this, context, (byte) 10);
+        FrameLayout frameLayout = new FrameLayout(context);
+        this.fragmentView = frameLayout;
+        o59 o59Var = new o59(context, null);
+        this.f18292b = o59Var;
+        o59Var.setVerticalScrollBarEnabled(false);
+        this.f18292b.setLayoutManager(new l36(1, false));
+        frameLayout.addView(this.f18292b, zch.m33989e(-1, -1, 51));
+        this.f18292b.setAdapter(this.f18291a);
+        this.f18292b.setOnItemClickListener(new eg6(this));
+        this.f18292b.m18302z1();
+        this.f18292b.setSectionsDrawBackground(true);
+        return this.fragmentView;
+    }
+
+    /* renamed from: g0 */
+    public final void m7017g0(int i) {
+        Integer num = null;
+        if (i == this.f18293c) {
+            int i2 = 0;
+            for (int i3 = 3; i3 >= 0; i3--) {
+                if (!sue.m27337h(i3).m27351o()) {
+                    i2++;
+                    if (num == null) {
+                        num = Integer.valueOf(i3);
+                    }
+                }
+            }
+            if (!sue.m27339n()) {
+                i2--;
+            }
+            if (i2 > 0 && num != null) {
+                presentFragment(new cg6(num.intValue()));
+                return;
+            } else {
+                if (sue.m27339n()) {
+                    return;
+                }
+                showDialog(new z26(7, this.currentAccount, null, getParentActivity(), this));
+                return;
+            }
+        }
+        if (i == this.f18294d) {
+            presentFragment(PasscodeActivity.m20634v0());
+            return;
+        }
+        if (i == this.f18295e) {
+            presentFragment(new p41());
+            return;
+        }
+        if (i == this.f18296f) {
+            presentFragment(new C1563t8(3));
+            return;
+        }
+        if (i == this.f18297h) {
+            showDialog(AbstractC1059mk.m16796R(this, null));
+            return;
+        }
+        if (i != this.f18299r || getParentActivity() == null) {
+            return;
+        }
+        DialogC1643ve dialogC1643ve = new DialogC1643ve(3, null, getParentActivity());
+        dialogC1643ve.mo2231r(500L);
+        int i4 = this.currentAccount;
+        ye6 ye6Var = new ye6(this, dialogC1643ve, (byte) 6);
+        C1268c[] c1268cArr = C1268c.f56282U;
+        if (ra7.m25539w1(i4).f65581r4.f38514C0.f38355f) {
+            AbstractC0361gm.m8909h3(new gw2(i4, ye6Var, (byte) 12));
+        } else {
+            ye6Var.run();
+        }
+    }
+
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final o59 getListViewForSimpleGlass() {
+        return this.f18292b;
+    }
+
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final ArrayList getThemeDescriptions() {
+        return new ArrayList();
+    }
+
+    /* JADX WARN: Code restructure failed: missing block: B:13:0x0049, code lost:
+    
+        if (r10.m21517f() == false) goto L18;
+     */
+    /* renamed from: h0 */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
-    public static int m7507a(ce4 ce4Var, Object obj, Object obj2) {
-        int m10568i;
-        int size;
-        int m10567h;
-        wzc wzcVar;
-        int size2;
-        int m10567h2;
-        uzc uzcVar = (uzc) ce4Var.f8189b;
-        int i = x64.f82671c;
-        int i2 = 1;
-        int m10566g = hi2.m10566g(1);
-        vzc vzcVar = yzc.f88619d;
-        if (uzcVar == vzcVar) {
-            m10566g <<= 1;
+    public final void m7018h0(DialogC1643ve dialogC1643ve) {
+        long j;
+        dialogC1643ve.dismiss();
+        if (ra7.m25539w1(this.currentAccount).f65581r4.f38514C0.f38355f) {
+            C1268c m21461F = C1268c.m21461F(this.currentAccount);
+            g35 m7635e = g35.m7635e(this.currentAccount);
+            TL_wallet.walletStakingInfo m7639d = m7635e.m7639d();
+            j = m7635e.m7640f() + (m7639d == null ? 0L : Math.max(0L, m7639d.pending_ton));
+            if (j > 0) {
+                sqc sqcVar = m21461F.f56310e;
+                if (!(!(sqcVar instanceof tqc) ? false : ((tqc) sqcVar).backup_enabled)) {
+                }
+            }
+            j = 0;
+            for (w25 w25Var : m21461F.f56297L) {
+                if (!w25Var.f80523e && !w25Var.f80522d) {
+                    long j2 = w25Var.f80521c;
+                    if (j2 > 0) {
+                        j += j2;
+                    }
+                }
+            }
+        } else {
+            j = 0;
         }
-        switch (uzcVar.ordinal()) {
-            case 0:
-                ((Double) obj).getClass();
-                m10568i = 8;
-                int i3 = m10568i + m10566g;
-                wzcVar = (wzc) ce4Var.f8190c;
-                int m10566g2 = hi2.m10566g(2);
-                if (wzcVar == vzcVar) {
-                    m10566g2 <<= 1;
-                }
-                switch (wzcVar.ordinal()) {
-                    case 0:
-                        ((Double) obj2).getClass();
-                        i2 = 8;
-                        break;
-                    case 1:
-                        ((Float) obj2).getClass();
-                        i2 = 4;
-                        break;
-                    case 2:
-                        i2 = hi2.m10568i(((Long) obj2).longValue());
-                        break;
-                    case 3:
-                        i2 = hi2.m10568i(((Long) obj2).longValue());
-                        break;
-                    case 4:
-                        i2 = hi2.m10568i(((Integer) obj2).intValue());
-                        break;
-                    case 5:
-                        ((Long) obj2).getClass();
-                        i2 = 8;
-                        break;
-                    case 6:
-                        ((Integer) obj2).getClass();
-                        i2 = 4;
-                        break;
-                    case 7:
-                        ((Boolean) obj2).getClass();
-                        break;
-                    case 8:
-                        if (obj2 instanceof l21) {
-                            size2 = ((l21) obj2).size();
-                            m10567h2 = hi2.m10567h(size2);
-                            i2 = m10567h2 + size2;
-                            break;
-                        } else {
-                            i2 = hi2.m10565f((String) obj2);
-                        }
-                    case 9:
-                        i2 = ((lq4) ((AbstractC1079n3) obj2)).mo15084a(null);
-                        break;
-                    case 10:
-                        size2 = ((lq4) ((AbstractC1079n3) obj2)).mo15084a(null);
-                        m10567h2 = hi2.m10567h(size2);
-                        i2 = m10567h2 + size2;
-                        break;
-                    case 11:
-                        if (obj2 instanceof l21) {
-                            size2 = ((l21) obj2).size();
-                            m10567h2 = hi2.m10567h(size2);
-                        } else {
-                            size2 = ((byte[]) obj2).length;
-                            m10567h2 = hi2.m10567h(size2);
-                        }
-                        i2 = m10567h2 + size2;
-                        break;
-                    case 12:
-                        i2 = hi2.m10567h(((Integer) obj2).intValue());
-                        break;
-                    case 13:
-                        i2 = hi2.m10568i(((Integer) obj2).intValue());
-                        break;
-                    case 14:
-                        ((Integer) obj2).getClass();
-                        i2 = 4;
-                        break;
-                    case 15:
-                        ((Long) obj2).getClass();
-                        i2 = 8;
-                        break;
-                    case 16:
-                        int intValue = ((Integer) obj2).intValue();
-                        i2 = hi2.m10567h((intValue << 1) ^ (intValue >> 31));
-                        break;
-                    case 17:
-                        long longValue = ((Long) obj2).longValue();
-                        i2 = hi2.m10568i((longValue << 1) ^ (longValue >> 63));
-                        break;
-                    default:
-                        im4.m11831l("There is no way to get here, but the compiler thinks otherwise.");
-                        break;
-                }
-            case 1:
-                ((Float) obj).getClass();
-                m10568i = 4;
-                int i32 = m10568i + m10566g;
-                wzcVar = (wzc) ce4Var.f8190c;
-                int m10566g22 = hi2.m10566g(2);
-                if (wzcVar == vzcVar) {
-                }
-                switch (wzcVar.ordinal()) {
-                }
-            case 2:
-                m10568i = hi2.m10568i(((Long) obj).longValue());
-                int i322 = m10568i + m10566g;
-                wzcVar = (wzc) ce4Var.f8190c;
-                int m10566g222 = hi2.m10566g(2);
-                if (wzcVar == vzcVar) {
-                }
-                switch (wzcVar.ordinal()) {
-                }
-            case 3:
-                m10568i = hi2.m10568i(((Long) obj).longValue());
-                int i3222 = m10568i + m10566g;
-                wzcVar = (wzc) ce4Var.f8190c;
-                int m10566g2222 = hi2.m10566g(2);
-                if (wzcVar == vzcVar) {
-                }
-                switch (wzcVar.ordinal()) {
-                }
-            case 4:
-                m10568i = hi2.m10568i(((Integer) obj).intValue());
-                int i32222 = m10568i + m10566g;
-                wzcVar = (wzc) ce4Var.f8190c;
-                int m10566g22222 = hi2.m10566g(2);
-                if (wzcVar == vzcVar) {
-                }
-                switch (wzcVar.ordinal()) {
-                }
-            case 5:
-                ((Long) obj).getClass();
-                m10568i = 8;
-                int i322222 = m10568i + m10566g;
-                wzcVar = (wzc) ce4Var.f8190c;
-                int m10566g222222 = hi2.m10566g(2);
-                if (wzcVar == vzcVar) {
-                }
-                switch (wzcVar.ordinal()) {
-                }
-            case 6:
-                ((Integer) obj).getClass();
-                m10568i = 4;
-                int i3222222 = m10568i + m10566g;
-                wzcVar = (wzc) ce4Var.f8190c;
-                int m10566g2222222 = hi2.m10566g(2);
-                if (wzcVar == vzcVar) {
-                }
-                switch (wzcVar.ordinal()) {
-                }
-            case 7:
-                ((Boolean) obj).getClass();
-                m10568i = 1;
-                int i32222222 = m10568i + m10566g;
-                wzcVar = (wzc) ce4Var.f8190c;
-                int m10566g22222222 = hi2.m10566g(2);
-                if (wzcVar == vzcVar) {
-                }
-                switch (wzcVar.ordinal()) {
-                }
-            case 8:
-                if (obj instanceof l21) {
-                    size = ((l21) obj).size();
-                    m10567h = hi2.m10567h(size);
-                    m10568i = size + m10567h;
-                    int i322222222 = m10568i + m10566g;
-                    wzcVar = (wzc) ce4Var.f8190c;
-                    int m10566g222222222 = hi2.m10566g(2);
-                    if (wzcVar == vzcVar) {
-                    }
-                    switch (wzcVar.ordinal()) {
-                    }
-                } else {
-                    m10568i = hi2.m10565f((String) obj);
-                    int i3222222222 = m10568i + m10566g;
-                    wzcVar = (wzc) ce4Var.f8190c;
-                    int m10566g2222222222 = hi2.m10566g(2);
-                    if (wzcVar == vzcVar) {
-                    }
-                    switch (wzcVar.ordinal()) {
-                    }
-                }
-            case 9:
-                m10568i = ((lq4) ((AbstractC1079n3) obj)).mo15084a(null);
-                int i32222222222 = m10568i + m10566g;
-                wzcVar = (wzc) ce4Var.f8190c;
-                int m10566g22222222222 = hi2.m10566g(2);
-                if (wzcVar == vzcVar) {
-                }
-                switch (wzcVar.ordinal()) {
-                }
-            case 10:
-                size = ((lq4) ((AbstractC1079n3) obj)).mo15084a(null);
-                m10567h = hi2.m10567h(size);
-                m10568i = size + m10567h;
-                int i322222222222 = m10568i + m10566g;
-                wzcVar = (wzc) ce4Var.f8190c;
-                int m10566g222222222222 = hi2.m10566g(2);
-                if (wzcVar == vzcVar) {
-                }
-                switch (wzcVar.ordinal()) {
-                }
-            case 11:
-                if (obj instanceof l21) {
-                    size = ((l21) obj).size();
-                    m10567h = hi2.m10567h(size);
-                } else {
-                    size = ((byte[]) obj).length;
-                    m10567h = hi2.m10567h(size);
-                }
-                m10568i = size + m10567h;
-                int i3222222222222 = m10568i + m10566g;
-                wzcVar = (wzc) ce4Var.f8190c;
-                int m10566g2222222222222 = hi2.m10566g(2);
-                if (wzcVar == vzcVar) {
-                }
-                switch (wzcVar.ordinal()) {
-                }
-            case 12:
-                m10568i = hi2.m10567h(((Integer) obj).intValue());
-                int i32222222222222 = m10568i + m10566g;
-                wzcVar = (wzc) ce4Var.f8190c;
-                int m10566g22222222222222 = hi2.m10566g(2);
-                if (wzcVar == vzcVar) {
-                }
-                switch (wzcVar.ordinal()) {
-                }
-            case 13:
-                m10568i = hi2.m10568i(((Integer) obj).intValue());
-                int i322222222222222 = m10568i + m10566g;
-                wzcVar = (wzc) ce4Var.f8190c;
-                int m10566g222222222222222 = hi2.m10566g(2);
-                if (wzcVar == vzcVar) {
-                }
-                switch (wzcVar.ordinal()) {
-                }
-            case 14:
-                ((Integer) obj).getClass();
-                m10568i = 4;
-                int i3222222222222222 = m10568i + m10566g;
-                wzcVar = (wzc) ce4Var.f8190c;
-                int m10566g2222222222222222 = hi2.m10566g(2);
-                if (wzcVar == vzcVar) {
-                }
-                switch (wzcVar.ordinal()) {
-                }
-            case 15:
-                ((Long) obj).getClass();
-                m10568i = 8;
-                int i32222222222222222 = m10568i + m10566g;
-                wzcVar = (wzc) ce4Var.f8190c;
-                int m10566g22222222222222222 = hi2.m10566g(2);
-                if (wzcVar == vzcVar) {
-                }
-                switch (wzcVar.ordinal()) {
-                }
-            case 16:
-                int intValue2 = ((Integer) obj).intValue();
-                m10568i = hi2.m10567h((intValue2 << 1) ^ (intValue2 >> 31));
-                int i322222222222222222 = m10568i + m10566g;
-                wzcVar = (wzc) ce4Var.f8190c;
-                int m10566g222222222222222222 = hi2.m10566g(2);
-                if (wzcVar == vzcVar) {
-                }
-                switch (wzcVar.ordinal()) {
-                }
-            case 17:
-                long longValue2 = ((Long) obj).longValue();
-                m10568i = hi2.m10568i((longValue2 << 1) ^ (longValue2 >> 63));
-                int i3222222222222222222 = m10568i + m10566g;
-                wzcVar = (wzc) ce4Var.f8190c;
-                int m10566g2222222222222222222 = hi2.m10566g(2);
-                if (wzcVar == vzcVar) {
-                }
-                switch (wzcVar.ordinal()) {
-                }
-            default:
-                im4.m11831l("There is no way to get here, but the compiler thinks otherwise.");
-                break;
+        AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(getParentActivity());
+        alertDialog$Builder.f52302a.f78612V = x96.m31732M0(2131748382, null);
+        alertDialog$Builder.f52302a.f78616X = AbstractC0361gm.m8854X2(j > 0 ? x96.m31752a0(null, null, 2131754034, C1268c.m21487z(C1268c.m21482v(j, false))) : x96.m31732M0(2131754035, null));
+        alertDialog$Builder.m19728j(x96.m31732M0(2131748382, null), new eg6(this));
+        alertDialog$Builder.m19725g(x96.m31732M0(2131752532, null), null);
+        alertDialog$Builder.m19721c(-1);
+        alertDialog$Builder.m19733o();
+    }
+
+    /* renamed from: i0 */
+    public final /* synthetic */ void m7019i0() {
+        ra7.m25539w1(this.currentAccount).m25652Q3(1);
+    }
+
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final boolean isSupportEdgeToEdge() {
+        return true;
+    }
+
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final void onDialogDismiss(Dialog dialog) {
+        mn3.m16923q(this.currentAccount).m16932g();
+    }
+
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final boolean onFragmentCreate() {
+        super.onFragmentCreate();
+        this.f18301w = 1;
+        if (sue.m27336c() < 4) {
+            int i = this.f18301w;
+            this.f18301w = i + 1;
+            this.f18293c = i;
+        } else {
+            this.f18293c = -1;
         }
-        return 0;
+        if (gca.f21873q.length() <= 0) {
+            int i2 = this.f18301w;
+            this.f18301w = i2 + 1;
+            this.f18294d = i2;
+        } else {
+            this.f18294d = -1;
+        }
+        int i3 = this.f18301w;
+        this.f18295e = i3;
+        this.f18296f = i3 + 1;
+        this.f18297h = i3 + 2;
+        this.f18298n = i3 + 3;
+        this.f18299r = i3 + 4;
+        this.f18301w = i3 + 6;
+        this.f18300s = i3 + 5;
+        return true;
+    }
+
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final void onResume() {
+        super.onResume();
+        e42 e42Var = this.f18291a;
+        if (e42Var != null) {
+            e42Var.mo801f();
+        }
+    }
+
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final boolean useSimpleActionBar() {
+        return true;
     }
 }

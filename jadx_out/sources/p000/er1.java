@@ -1,13 +1,21 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class er1 extends w07 {
-    @Override // p000.w07
-    /* renamed from: s */
-    public final boolean mo6882s(TLRPC.Chat chat, boolean z) {
-        return false;
-    }
+public final class er1 {
+
+    /* renamed from: a */
+    public int f16069a;
+
+    /* renamed from: b */
+    public int f16070b;
+
+    /* renamed from: c */
+    public int f16071c;
+
+    /* renamed from: d */
+    public float f16072d;
+
+    /* renamed from: e */
+    public float[] f16073e;
 }

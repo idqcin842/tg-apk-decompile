@@ -1,26 +1,49 @@
 package p000;
 
-import com.google.android.gms.common.api.Status;
-import com.google.android.gms.tasks.TaskCompletionSource;
+import android.content.Context;
+import android.text.Editable;
+import org.telegram.p006ui.UserInfoActivity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class vue {
-    /* renamed from: a */
-    public static void m28615a(Status status, Object obj, TaskCompletionSource taskCompletionSource) {
-        if (status.m4410b()) {
-            taskCompletionSource.setResult(obj);
-        } else {
-            taskCompletionSource.setException(hmd.m10832a(status));
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class vue extends wq3 {
+
+    /* renamed from: I */
+    public final /* synthetic */ byte f79927I;
+
+    /* renamed from: J */
+    public final /* synthetic */ UserInfoActivity f79928J;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public vue(UserInfoActivity userInfoActivity, Context context, String str, int i, s7e s7eVar) {
+        super(context, str, true, false, i, s7eVar);
+        this.f79927I = (byte) 2;
+        this.f79928J = userInfoActivity;
+    }
+
+    @Override // p000.wq3
+    /* renamed from: b */
+    public final void mo11453b(Editable editable) {
+        byte b = this.f79927I;
+        UserInfoActivity userInfoActivity = this.f79928J;
+        switch (b) {
+            case 0:
+                userInfoActivity.m21368n0(true);
+                break;
+            case 1:
+                userInfoActivity.m21368n0(true);
+                break;
+            default:
+                userInfoActivity.m21368n0(true);
+                userInfoActivity.m21372r0();
+                break;
         }
     }
 
-    /* renamed from: b */
-    public static void m28616b(Status status, Object obj, TaskCompletionSource taskCompletionSource) {
-        if (status.m4410b()) {
-            taskCompletionSource.trySetResult(obj);
-        } else {
-            taskCompletionSource.trySetException(hmd.m10832a(status));
-        }
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ vue(UserInfoActivity userInfoActivity, Context context, String str, s7e s7eVar, byte b) {
+        super(context, str, false, false, -1, s7eVar);
+        this.f79927I = b;
+        this.f79928J = userInfoActivity;
     }
 }

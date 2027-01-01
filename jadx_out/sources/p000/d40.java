@@ -1,33 +1,42 @@
 package p000;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class d40 {
+import java.util.ArrayList;
+import org.telegram.messenger.Utilities;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class d40 implements Runnable {
 
     /* renamed from: a */
-    public static final d40 f11131a;
+    public final /* synthetic */ byte f10650a;
 
     /* renamed from: b */
-    public static final d40 f11132b;
+    public final /* synthetic */ f40 f10651b;
 
     /* renamed from: c */
-    public static final /* synthetic */ d40[] f11133c;
+    public final /* synthetic */ String f10652c;
 
-    static {
-        d40 d40Var = new d40("DISABLED", 0);
-        f11131a = d40Var;
-        d40 d40Var2 = new d40("RNNOISE", 1);
-        f11132b = d40Var2;
-        f11133c = new d40[]{d40Var, d40Var2};
+    public /* synthetic */ d40(f40 f40Var, String str, byte b) {
+        this.f10650a = b;
+        this.f10651b = f40Var;
+        this.f10652c = str;
     }
 
-    public static d40 valueOf(String str) {
-        return (d40) Enum.valueOf(d40.class, str);
-    }
-
-    public static d40[] values() {
-        return (d40[]) f11133c.clone();
+    @Override // java.lang.Runnable
+    public final void run() {
+        switch (this.f10650a) {
+            case 0:
+                f40 f40Var = this.f10651b;
+                String str = this.f10652c;
+                f40Var.f17168f = null;
+                AbstractC0361gm.m8909h3(new d40(f40Var, str, (byte) 1));
+                break;
+            default:
+                f40 f40Var2 = this.f10651b;
+                String str2 = this.f10652c;
+                f40Var2.getClass();
+                Utilities.f52013g.m31119b(new e40(f40Var2, str2, new ArrayList(f40Var2.f17170n.f20109p2)));
+                break;
+        }
     }
 }

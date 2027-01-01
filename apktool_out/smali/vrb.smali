@@ -1,155 +1,73 @@
-.class public final enum Lvrb;
-.super Lvsb;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Lvrb;
+.super Lurb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# direct methods
-.method public constructor <init>()V
-    .locals 2
-
-    .line 1
-    const-string v0, "CommentEndDash"
-
-    .line 2
-    .line 3
-    const/16 v1, 0x2f
-
-    .line 4
-    .line 5
-    invoke-direct {p0, v0, v1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
+# instance fields
+.field public peer:Lgub;
 
 
 # virtual methods
-.method public final c(Lfqb;Lfh1;)V
-    .locals 4
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    iget-object v0, p1, Lfqb;->n:Lupb;
+    const-string p0, "inputDialogPeer"
 
     .line 2
     .line 3
-    invoke-virtual {p2}, Lfh1;->d()C
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 1
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 2
+    .line 3
     .line 4
+    move-result v0
+
     .line 5
+    invoke-static {p1, v0, p2}, Lgub;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lgub;
+
     .line 6
-    move-result p2
-
     .line 7
-    sget-object v1, Lvsb;->k0:Lurb;
-
     .line 8
+    move-result-object p1
+
     .line 9
-    const/16 v2, 0x2d
+    iput-object p1, p0, Lvrb;->peer:Lgub;
 
     .line 10
     .line 11
-    if-eqz p2, :cond_2
+    return-void
+.end method
 
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, -0x3550149
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object p0, p0, Lvrb;->peer:Lgub;
+
+    .line 8
+    .line 9
+    invoke-virtual {p0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 10
+    .line 11
     .line 12
-    .line 13
-    if-eq p2, v2, :cond_1
-
-    .line 14
-    .line 15
-    const v3, 0xffff
-
-    .line 16
-    .line 17
-    .line 18
-    if-eq p2, v3, :cond_0
-
-    .line 19
-    .line 20
-    iget-object p0, v0, Lupb;->e:Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    invoke-virtual {p0, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 23
-    .line 24
-    .line 25
-    invoke-virtual {p0, p2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 26
-    .line 27
-    .line 28
-    iput-object v1, p1, Lfqb;->c:Lvsb;
-
-    .line 29
-    .line 30
-    return-void
-
-    .line 31
-    :cond_0
-    invoke-virtual {p1, p0}, Lfqb;->l(Lvsb;)V
-
-    .line 32
-    .line 33
-    .line 34
-    invoke-virtual {p1}, Lfqb;->i()V
-
-    .line 35
-    .line 36
-    .line 37
-    sget-object p0, Lvsb;->a:Lqqb;
-
-    .line 38
-    .line 39
-    iput-object p0, p1, Lfqb;->c:Lvsb;
-
-    .line 40
-    .line 41
-    return-void
-
-    .line 42
-    :cond_1
-    sget-object p0, Lvsb;->m0:Lwrb;
-
-    .line 43
-    .line 44
-    iput-object p0, p1, Lfqb;->c:Lvsb;
-
-    .line 45
-    .line 46
-    return-void
-
-    .line 47
-    :cond_2
-    invoke-virtual {p1, p0}, Lfqb;->m(Lvsb;)V
-
-    .line 48
-    .line 49
-    .line 50
-    iget-object p0, v0, Lupb;->e:Ljava/lang/StringBuilder;
-
-    .line 51
-    .line 52
-    invoke-virtual {p0, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 53
-    .line 54
-    .line 55
-    const p2, 0xfffd
-
-    .line 56
-    .line 57
-    .line 58
-    invoke-virtual {p0, p2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 59
-    .line 60
-    .line 61
-    iput-object v1, p1, Lfqb;->c:Lvsb;
-
-    .line 62
-    .line 63
     return-void
 .end method

@@ -1,299 +1,440 @@
 .class public final synthetic Ldq7;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lpd;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Landroid/content/Context;
+.field public final synthetic H:Ls7e;
 
-.field public final synthetic b:I
+.field public final synthetic I:Z
 
-.field public final synthetic c:Lckb;
+.field public final synthetic J:Ljava/lang/String;
 
-.field public final synthetic d:La01;
+.field public final synthetic K:Let0;
 
-.field public final synthetic e:Lez4;
+.field public final synthetic a:Ls21;
 
-.field public final synthetic f:J
+.field public final synthetic b:Ls21;
 
-.field public final synthetic h:[Z
+.field public final synthetic c:Lhoc;
 
-.field public final synthetic n:J
+.field public final synthetic d:[Lrxb;
 
-.field public final synthetic r:Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftOnchainOffer;
+.field public final synthetic e:Lcrd;
+
+.field public final synthetic f:[Ljava/lang/String;
+
+.field public final synthetic h:Lt4e;
+
+.field public final synthetic n:[Z
+
+.field public final synthetic r:[Z
+
+.field public final synthetic s:[I
+
+.field public final synthetic w:[Z
+
+.field public final synthetic x:Lbv0;
+
+.field public final synthetic y:Ljava/lang/String;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroid/content/Context;ILckb;La01;Lez4;J[ZJLorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftOnchainOffer;)V
+.method public synthetic constructor <init>(Ls21;Ls21;Lhoc;[Lrxb;Lcrd;[Ljava/lang/String;Lt4e;[Z[Z[I[ZLbv0;Ljava/lang/String;Ls7e;ZLjava/lang/String;Let0;)V
     .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Ldq7;->a:Landroid/content/Context;
+    iput-object p1, p0, Ldq7;->a:Ls21;
 
-    .line 5
-    .line 6
-    iput p2, p0, Ldq7;->b:I
+    iput-object p2, p0, Ldq7;->b:Ls21;
 
-    .line 7
-    .line 8
-    iput-object p3, p0, Ldq7;->c:Lckb;
+    iput-object p3, p0, Ldq7;->c:Lhoc;
 
-    .line 9
-    .line 10
-    iput-object p4, p0, Ldq7;->d:La01;
+    iput-object p4, p0, Ldq7;->d:[Lrxb;
 
-    .line 11
-    .line 12
-    iput-object p5, p0, Ldq7;->e:Lez4;
+    iput-object p5, p0, Ldq7;->e:Lcrd;
 
-    .line 13
-    .line 14
-    iput-wide p6, p0, Ldq7;->f:J
+    iput-object p6, p0, Ldq7;->f:[Ljava/lang/String;
 
-    .line 15
-    .line 16
-    iput-object p8, p0, Ldq7;->h:[Z
+    iput-object p7, p0, Ldq7;->h:Lt4e;
 
-    .line 17
-    .line 18
-    iput-wide p9, p0, Ldq7;->n:J
+    iput-object p8, p0, Ldq7;->n:[Z
 
-    .line 19
-    .line 20
-    iput-object p11, p0, Ldq7;->r:Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftOnchainOffer;
+    iput-object p9, p0, Ldq7;->r:[Z
 
-    .line 21
-    .line 22
+    iput-object p10, p0, Ldq7;->s:[I
+
+    iput-object p11, p0, Ldq7;->w:[Z
+
+    iput-object p12, p0, Ldq7;->x:Lbv0;
+
+    iput-object p13, p0, Ldq7;->y:Ljava/lang/String;
+
+    iput-object p14, p0, Ldq7;->H:Ls7e;
+
+    iput-boolean p15, p0, Ldq7;->I:Z
+
+    move-object/from16 p1, p16
+
+    iput-object p1, p0, Ldq7;->J:Ljava/lang/String;
+
+    move-object/from16 p1, p17
+
+    iput-object p1, p0, Ldq7;->K:Let0;
+
     return-void
 .end method
 
 
 # virtual methods
-.method public final p(Lsd;I)V
-    .locals 21
+.method public final run()V
+    .locals 15
 
     .line 1
-    move-object/from16 v0, p0
+    iget-object v1, p0, Ldq7;->a:Ls21;
 
     .line 2
     .line 3
-    move-object/from16 v1, p1
+    iget-boolean v0, v1, Ls21;->U:Z
 
     .line 4
     .line 5
-    iget-object v2, v0, Ldq7;->e:Lez4;
+    if-nez v0, :cond_6
 
     .line 6
     .line 7
-    iget-wide v3, v2, Lez4;->b:J
+    iget-object v0, p0, Ldq7;->b:Ls21;
 
     .line 8
     .line 9
-    iget-wide v5, v0, Ldq7;->f:J
+    iget-boolean v0, v0, Ls21;->U:Z
 
     .line 10
     .line 11
-    add-long v10, v3, v5
+    if-nez v0, :cond_6
 
     .line 12
     .line 13
-    const v12, 0x7f0feac1
+    iget-object v11, p0, Ldq7;->c:Lhoc;
 
     .line 14
     .line 15
+    iget-boolean v0, v11, Lhoc;->request_wallet:Z
+
     .line 16
-    iget-object v7, v0, Ldq7;->a:Landroid/content/Context;
-
     .line 17
-    .line 18
-    iget v8, v0, Ldq7;->b:I
+    iget-object v2, p0, Ldq7;->d:[Lrxb;
 
+    .line 18
     .line 19
+    const/4 v3, 0x0
+
     .line 20
-    iget-object v9, v0, Ldq7;->c:Lckb;
+    if-eqz v0, :cond_0
 
     .line 21
     .line 22
-    invoke-static/range {v7 .. v12}, Lzp7;->T0(Landroid/content/Context;ILckb;JI)Z
+    aget-object v0, v2, v3
 
     .line 23
     .line 24
-    .line 25
-    move-result v3
+    if-eqz v0, :cond_6
 
+    .line 25
     .line 26
-    move-object/from16 v17, v7
+    :cond_0
+    const/4 v0, 0x1
 
     .line 27
-    .line 28
-    move/from16 v18, v8
+    invoke-virtual {v1, v0}, Ls21;->setLoading(Z)V
 
+    .line 28
     .line 29
     .line 30
-    move-object/from16 v19, v9
+    move-object v4, v2
 
     .line 31
+    new-instance v2, Lgkd;
+
     .line 32
-    if-nez v3, :cond_0
-
     .line 33
+    invoke-direct {v2}, Lorg/telegram/tgnet/TLMethod;-><init>()V
+
     .line 34
-    return-void
-
     .line 35
-    :cond_0
-    const/4 v3, 0x1
-
     .line 36
-    move/from16 v4, p2
+    iget-object v9, p0, Ldq7;->e:Lcrd;
 
     .line 37
     .line 38
-    invoke-virtual {v1, v4, v3, v3}, Lsd;->j(IZZ)Ljx0;
+    iget v5, v9, Lcrd;->flags:I
 
     .line 39
     .line 40
+    const/4 v6, 0x2
+
     .line 41
-    move-result-object v4
+    invoke-static {v5, v6}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 42
-    invoke-virtual {v4}, Ljx0;->d()V
-
     .line 43
     .line 44
+    move-result v5
+
     .line 45
-    new-array v5, v3, [Z
+    if-eqz v5, :cond_1
 
     .line 46
     .line 47
-    new-instance v7, Lra7;
+    iget v5, v2, Lgkd;->flags:I
 
     .line 48
     .line 49
-    const/16 v6, 0x12
+    or-int/2addr v5, v6
 
     .line 50
-    .line 51
-    invoke-direct {v7, v5, v4, v1, v6}, Lra7;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    iput v5, v2, Lgkd;->flags:I
 
+    .line 51
     .line 52
+    iget-object v5, v9, Lcrd;->peer:Lgub;
+
     .line 53
     .line 54
-    const/4 v1, 0x0
+    iput-object v5, v2, Lgkd;->peer:Lgub;
 
     .line 55
-    iget-object v4, v0, Ldq7;->h:[Z
-
     .line 56
+    iget v5, v9, Lcrd;->msg_id:I
+
     .line 57
-    aput-boolean v3, v4, v1
-
     .line 58
+    iput v5, v2, Lgkd;->msg_id:I
+
     .line 59
-    sget-object v1, Liq7;->b:Ljava/util/HashSet;
-
     .line 60
+    iget v5, v9, Lcrd;->button_id:I
+
     .line 61
-    iget-wide v14, v0, Ldq7;->n:J
-
     .line 62
-    .line 63
-    invoke-static {v14, v15}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    iput v5, v2, Lgkd;->button_id:I
 
+    .line 63
     .line 64
+    :cond_1
+    iget v5, v9, Lcrd;->flags:I
+
     .line 65
     .line 66
-    move-result-object v3
+    const/4 v6, 0x4
 
     .line 67
-    invoke-virtual {v1, v3}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+    invoke-static {v5, v6}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 68
     .line 69
     .line 70
-    const-wide/32 v3, 0x493e0
+    move-result v5
 
     .line 71
+    if-eqz v5, :cond_2
+
     .line 72
     .line 73
-    invoke-static {v14, v15, v3, v4}, Liq7;->j(JJ)V
+    iget v5, v2, Lgkd;->flags:I
 
     .line 74
     .line 75
+    or-int/2addr v5, v6
+
     .line 76
-    invoke-static/range {v18 .. v18}, Lorg/telegram/ui/Wallet/c;->D(I)Lorg/telegram/ui/Wallet/c;
+    iput v5, v2, Lgkd;->flags:I
 
     .line 77
     .line 78
-    .line 79
-    move-result-object v1
+    iget-object v5, v9, Lcrd;->url:Ljava/lang/String;
 
+    .line 79
     .line 80
-    new-instance v13, Led1;
+    iput-object v5, v2, Lgkd;->url:Ljava/lang/String;
 
     .line 81
     .line 82
-    iget-object v3, v0, Ldq7;->d:La01;
+    :cond_2
+    iget-object v5, p0, Ldq7;->f:[Ljava/lang/String;
 
     .line 83
     .line 84
-    move-object/from16 v20, v3
+    aget-object v5, v5, v3
 
     .line 85
     .line 86
-    move-object/from16 v16, v7
+    if-eqz v5, :cond_3
 
     .line 87
     .line 88
-    invoke-direct/range {v13 .. v20}, Led1;-><init>(JLra7;Landroid/content/Context;ILckb;La01;)V
+    iput-object v5, v2, Lgkd;->match_code:Ljava/lang/String;
 
     .line 89
     .line 90
+    :cond_3
+    iget-object v5, p0, Ldq7;->h:Lt4e;
+
     .line 91
-    new-instance v6, Lr0c;
-
     .line 92
-    .line 93
-    const/4 v11, 0x5
+    if-eqz v5, :cond_4
 
+    .line 93
     .line 94
-    iget-object v10, v0, Ldq7;->r:Lorg/telegram/tgnet/TLRPC$TL_messageActionStarGiftOnchainOffer;
+    iget-object v5, v5, Lt4e;->e:Lorg/telegram/ui/Components/Switch;
 
     .line 95
     .line 96
-    move-wide v8, v14
+    iget-boolean v5, v5, Lorg/telegram/ui/Components/Switch;->h:Z
 
     .line 97
-    invoke-direct/range {v6 .. v11}, Lr0c;-><init>(Ljava/lang/Object;JLorg/telegram/tgnet/TLObject;B)V
-
     .line 98
+    if-nez v5, :cond_5
+
     .line 99
     .line 100
-    new-instance v0, Lwt;
+    :cond_4
+    move v0, v3
 
     .line 101
+    :cond_5
+    iput-boolean v0, v2, Lgkd;->write_allowed:Z
+
     .line 102
-    const/16 v3, 0x16
-
     .line 103
-    .line 104
-    invoke-direct {v0, v14, v15, v7, v3}, Lwt;-><init>(JLjava/lang/Object;B)V
+    iget-object v0, p0, Ldq7;->n:[Z
 
+    .line 104
     .line 105
+    aget-boolean v0, v0, v3
+
     .line 106
     .line 107
-    invoke-virtual {v1, v2, v13, v6, v0}, Lorg/telegram/ui/Wallet/c;->s0(Lez4;Lv8c;Lv8c;Ljava/lang/Runnable;)V
+    iput-boolean v0, v2, Lgkd;->share_phone_number:Z
 
     .line 108
     .line 109
+    aget-object v0, v4, v3
+
     .line 110
+    .line 111
+    iput-object v0, v2, Lgkd;->tonconnect_session:Lrxb;
+
+    .line 112
+    .line 113
+    const/4 v5, 0x0
+
+    .line 114
+    aput-object v5, v4, v3
+
+    .line 115
+    .line 116
+    iget-object v4, p0, Ldq7;->r:[Z
+
+    .line 117
+    .line 118
+    aget-boolean v4, v4, v3
+
+    .line 119
+    .line 120
+    if-eqz v4, :cond_7
+
+    .line 121
+    .line 122
+    if-eqz v0, :cond_6
+
+    .line 123
+    .line 124
+    iget-object p0, v0, Lrxb;->challenge_answer:[B
+
+    .line 125
+    .line 126
+    invoke-static {p0, v3}, Ljava/util/Arrays;->fill([BB)V
+
+    .line 127
+    .line 128
+    .line 129
+    :cond_6
+    return-void
+
+    .line 130
+    :cond_7
+    iget-object v8, p0, Ldq7;->s:[I
+
+    .line 131
+    .line 132
+    aget v0, v8, v3
+
+    .line 133
+    .line 134
+    invoke-static {v0}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
+
+    .line 135
+    .line 136
+    .line 137
+    move-result-object v13
+
+    .line 138
+    new-instance v14, Lhc;
+
+    .line 139
+    .line 140
+    invoke-direct {v14, v3}, Lhc;-><init>(B)V
+
+    .line 141
+    .line 142
+    .line 143
+    new-instance v0, Laq7;
+
+    .line 144
+    .line 145
+    iget-object v3, p0, Ldq7;->w:[Z
+
+    .line 146
+    .line 147
+    iget-object v4, p0, Ldq7;->x:Lbv0;
+
+    .line 148
+    .line 149
+    iget-object v5, p0, Ldq7;->y:Ljava/lang/String;
+
+    .line 150
+    .line 151
+    iget-object v6, p0, Ldq7;->H:Ls7e;
+
+    .line 152
+    .line 153
+    iget-boolean v7, p0, Ldq7;->I:Z
+
+    .line 154
+    .line 155
+    iget-object v10, p0, Ldq7;->J:Ljava/lang/String;
+
+    .line 156
+    .line 157
+    iget-object v12, p0, Ldq7;->K:Let0;
+
+    .line 158
+    .line 159
+    invoke-direct/range {v0 .. v12}, Laq7;-><init>(Ls21;Lgkd;[ZLbv0;Ljava/lang/String;Ls7e;Z[ILcrd;Ljava/lang/String;Lhoc;Let0;)V
+
+    .line 160
+    .line 161
+    .line 162
+    invoke-virtual {v13, v2, v14, v0}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequestTyped(Lorg/telegram/tgnet/TLMethod;Ljava/util/concurrent/Executor;Lmwe;)I
+
+    .line 163
+    .line 164
+    .line 165
     return-void
 .end method

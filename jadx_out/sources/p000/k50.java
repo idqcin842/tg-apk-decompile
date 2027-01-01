@@ -1,64 +1,44 @@
 package p000;
 
-import android.content.res.Resources;
-import android.os.Build;
-import android.util.Base64;
-import java.util.concurrent.ExecutorService;
-import java.util.concurrent.Executors;
-import java.util.concurrent.ScheduledExecutorService;
-import p003j$.util.Objects;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class k50 implements vbb {
+public final /* synthetic */ class k50 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f35849a;
+    public final /* synthetic */ byte f36156a;
 
-    public /* synthetic */ k50(byte b) {
-        this.f35849a = b;
+    /* renamed from: b */
+    public final /* synthetic */ ye2 f36157b;
+
+    /* renamed from: c */
+    public final /* synthetic */ bh2 f36158c;
+
+    public /* synthetic */ k50(ye2 ye2Var, bh2 bh2Var, byte b) {
+        this.f36156a = b;
+        this.f36157b = ye2Var;
+        this.f36158c = bh2Var;
     }
 
-    @Override // p000.vbb
-    public final Object get() {
-        switch (this.f35849a) {
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f36156a;
+        bh2 bh2Var = this.f36158c;
+        ye2 ye2Var = this.f36157b;
+        switch (b) {
             case 0:
-                return Boolean.valueOf(Build.VERSION.SDK_INT > 37 && Objects.equals(m8c.m15394J("persist.audio.compressed_offload_implicit_aac"), "false"));
-            case 1:
-                ExecutorService newSingleThreadExecutor = Executors.newSingleThreadExecutor();
-                if (newSingleThreadExecutor instanceof fd7) {
-                    return (fd7) newSingleThreadExecutor;
-                }
-                return newSingleThreadExecutor instanceof ScheduledExecutorService ? new id7((ScheduledExecutorService) newSingleThreadExecutor) : new fd7(newSingleThreadExecutor);
-            case 2:
-                byte[] bArr = new byte[12];
-                d83.f11638i.nextBytes(bArr);
-                return Base64.encodeToString(bArr, 10);
-            case 3:
-                return new u73(new pc0(), 50000, 1000, 50000, 50000, 1000, 1000, 2000, 1000, true, s69.f65571h);
-            case 4:
-                String m15394J = m8c.m15394J("ro.vendor.api_level");
-                if (m15394J == null) {
-                    m15394J = "";
-                }
-                return tke.m25936f(m15394J);
-            case 5:
-                Resources system = Resources.getSystem();
-                int i = system.getDisplayMetrics().widthPixels;
-                try {
-                    i = system.getDimensionPixelSize(system.getIdentifier("config_mediaMetadataBitmapMaxSize", "dimen", "android"));
-                } catch (Resources.NotFoundException unused) {
-                }
-                return Integer.valueOf(i);
-            case 6:
-                try {
-                    return Class.forName("androidx.media3.effect.DefaultVideoFrameProcessor$Factory$Builder");
-                } catch (Exception e) {
-                    so9.m24858m(e);
-                    return null;
-                }
+                m50 m50Var = (m50) ye2Var.f89408c;
+                String str = jwe.f35409a;
+                z53 z53Var = ((d34) m50Var).f10577a.f33011s;
+                C1612uk m33760U = z53Var.m33760U();
+                z53Var.m33761V(m33760U, 1032, new y53(m33760U, bh2Var, (byte) 0));
+                break;
             default:
-                throw new IllegalStateException();
+                m50 m50Var2 = (m50) ye2Var.f89408c;
+                String str2 = jwe.f35409a;
+                z53 z53Var2 = ((d34) m50Var2).f10577a.f33011s;
+                C1612uk m33760U2 = z53Var2.m33760U();
+                z53Var2.m33761V(m33760U2, 1031, new w53(m33760U2, bh2Var, (byte) 13));
+                break;
         }
     }
 }

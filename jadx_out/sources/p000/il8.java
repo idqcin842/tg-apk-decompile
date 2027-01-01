@@ -1,129 +1,99 @@
 package p000;
 
-import android.app.Dialog;
-import android.widget.TextView;
-import org.telegram.messenger.web.R;
-import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
-import org.telegram.p006ui.PrivacySettingsActivity;
-import org.telegram.tgnet.TLRPC;
+import android.content.Context;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.FrameLayout;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class il8 implements InterfaceC1423pd {
+public final class il8 extends vk8 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f30320a;
+    /* renamed from: M2 */
+    public static il8 f30754M2;
 
-    /* renamed from: b */
-    public final /* synthetic */ PrivacySettingsActivity f30321b;
+    /* renamed from: K2 */
+    public final C1010l8 f30755K2;
 
-    public /* synthetic */ il8(PrivacySettingsActivity privacySettingsActivity, byte b) {
-        this.f30320a = b;
-        this.f30321b = privacySettingsActivity;
+    /* renamed from: L2 */
+    public final String f30756L2;
+
+    public il8(AbstractC1224e abstractC1224e, int i, ioc iocVar, xv4 xv4Var, String str, boolean z, s7e s7eVar) {
+        super(abstractC1224e, i, iocVar, xv4Var, null, s7eVar);
+        this.f30756L2 = str;
+        j01.m12816a((FrameLayout) this.f6392b, new l00((byte) 11));
+        if (!z) {
+            o59 o59Var = this.f6540m1;
+            int i2 = this.f6429v0;
+            o59Var.setPadding(i2, 0, i2, AbstractC0361gm.m8796M(68.0f));
+            C1010l8 c1010l8 = new C1010l8(getContext(), this.f6358K0);
+            this.f30755K2 = c1010l8;
+            c1010l8.setOnClickListener(new sh8(this, (byte) 4));
+            C1010l8 c1010l82 = this.f30755K2;
+            c1010l82.f39899e = true;
+            s21 s21Var = c1010l82.f39895a;
+            s21Var.setEnabled(true);
+            s21Var.m26608i(x96.m31732M0(2131749364, null), false, true);
+            z8e.m33900h(w7e.f81560b5, c1010l82.f39897c, c1010l82.f39896b);
+            this.f6392b.addView(this.f30755K2, zch.m33988d(-1, 68.0f, 80, 0.0f, 0.0f, 0.0f, 0.0f));
+        }
+        m2733E();
     }
 
-    /* renamed from: a */
-    public final void m11819a() {
-        int i;
-        byte b = this.f30320a;
-        PrivacySettingsActivity privacySettingsActivity = this.f30321b;
-        switch (b) {
-            case 2:
-                jl8 jl8Var = privacySettingsActivity.f53525a;
-                if (jl8Var != null && (i = privacySettingsActivity.f53538s) >= 0) {
-                    jl8Var.mo6828g(i);
-                    break;
-                }
-                break;
-            default:
-                privacySettingsActivity.m19955D0();
-                break;
-        }
+    @Override // p000.bv0
+    /* renamed from: D */
+    public final void mo1627D() {
+        super.mo1627D();
+        f30754M2 = null;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    @Override // p000.InterfaceC1423pd
-    /* renamed from: p */
-    public final void mo879p(DialogC1536sd dialogC1536sd, int i) {
-        String m24195M0;
-        byte b = this.f30320a;
-        Object[] objArr = 0;
-        byte b2 = 1;
-        PrivacySettingsActivity privacySettingsActivity = this.f30321b;
-        switch (b) {
-            case 0:
-                privacySettingsActivity.getClass();
-                try {
-                    Dialog dialog = privacySettingsActivity.visibleDialog;
-                    if (dialog != null) {
-                        dialog.dismiss();
-                    }
-                } catch (Exception e) {
-                    f84.m7252g(e);
-                }
-                AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(privacySettingsActivity.getParentActivity());
-                String m24195M02 = s76.m24195M0(2131746471, "PrivacyPaymentsClearAlertTitle");
-                DialogC1536sd dialogC1536sd2 = alertDialog$Builder.f50649a;
-                dialogC1536sd2.f66220S = m24195M02;
-                dialogC1536sd2.f66224U = s76.m24195M0(2131746473, "PrivacyPaymentsClearAlert");
-                alertDialog$Builder.m18800j(s76.m24195M0(2131752057, "ClearButton"), new il8(privacySettingsActivity, b2));
-                alertDialog$Builder.m18797g(s76.m24195M0(2131752563, "Cancel"), null);
-                privacySettingsActivity.showDialog(dialogC1536sd2);
-                privacySettingsActivity.showDialog(dialogC1536sd2);
-                TextView textView = (TextView) dialogC1536sd2.m24536f(-1);
-                if (textView != null) {
-                    elb.m6694W(textView, gkb.f24053q7, null);
-                    break;
-                }
-                break;
-            case 1:
-                privacySettingsActivity.getClass();
-                TLRPC.TL_payments_clearSavedInfo tL_payments_clearSavedInfo = new TLRPC.TL_payments_clearSavedInfo();
-                boolean[] zArr = privacySettingsActivity.f53526a0;
-                tL_payments_clearSavedInfo.credentials = zArr[1];
-                tL_payments_clearSavedInfo.info = zArr[0];
-                privacySettingsActivity.getUserConfig().f14784y = null;
-                privacySettingsActivity.getUserConfig().m6231u(false);
-                privacySettingsActivity.getConnectionsManager().sendRequest(tL_payments_clearSavedInfo, new ic2(objArr == true ? 1 : 0));
-                if (zArr[0]) {
-                    m24195M0 = zArr[1] ? s76.m24195M0(2131746469, "PrivacyPaymentsPaymentShippingCleared") : s76.m24195M0(2131746468, "PrivacyPaymentsShippingInfoCleared");
-                } else if (zArr[1]) {
-                    m24195M0 = s76.m24195M0(2131746470, "PrivacyPaymentsPaymentInfoCleared");
-                }
-                a01.m10b0(privacySettingsActivity).m31Q(R.raw.chats_infotip, 36, m24195M0).mo22340j();
-                break;
-            case 2:
-            case 3:
-            default:
-                DialogC1536sd m18805o = new AlertDialog$Builder(3, null, privacySettingsActivity.getParentActivity()).m18805o();
-                privacySettingsActivity.f53529c = m18805o;
-                m18805o.f66261j0 = false;
-                if (privacySettingsActivity.f53518T != privacySettingsActivity.f53519U) {
-                    e7c userConfig = privacySettingsActivity.getUserConfig();
-                    boolean z = privacySettingsActivity.f53519U;
-                    userConfig.f14748V = z;
-                    privacySettingsActivity.f53518T = z;
-                    privacySettingsActivity.getUserConfig().m6231u(false);
-                }
-                vs2 contactsController = privacySettingsActivity.getContactsController();
-                hl8 hl8Var = new hl8(privacySettingsActivity, b2);
-                contactsController.m28545K();
-                TLRPC.TL_contacts_deleteContacts tL_contacts_deleteContacts = new TLRPC.TL_contacts_deleteContacts();
-                int size = contactsController.f77644f0.size();
-                for (int i2 = 0; i2 < size; i2++) {
-                    tL_contacts_deleteContacts.f50313id.add(contactsController.getMessagesController().m5375o1(((TLRPC.TL_contact) contactsController.f77644f0.get(i2)).user_id));
-                }
-                contactsController.getConnectionsManager().sendRequest(tL_contacts_deleteContacts, new C1692wl(contactsController, hl8Var, (byte) 26));
-                break;
-            case 4:
-                privacySettingsActivity.getClass();
-                sd6 sd6Var = new sd6();
-                hl8 hl8Var2 = new hl8(privacySettingsActivity, (byte) 2);
-                sd6Var.f66340G = (byte) 3;
-                sd6Var.f66360a = 12;
-                sd6Var.f66369e0 = hl8Var2;
-                privacySettingsActivity.presentFragment(sd6Var);
-                break;
+    @Override // p000.vk8
+    /* renamed from: W0 */
+    public final int mo11933W0() {
+        return 6;
+    }
+
+    @Override // p000.vk8
+    /* renamed from: X0 */
+    public final void mo11934X0(View view) {
+        ((z36) view).setSlug(this.f30756L2);
+    }
+
+    @Override // p000.vk8
+    /* renamed from: Y0 */
+    public final View mo11935Y0(Context context, int i) {
+        if (i != 6) {
+            return null;
         }
+        z36 z36Var = new z36(context, this.f6358K0);
+        z36Var.setPadding(0, 0, 0, AbstractC0361gm.m8796M(8.0f));
+        return z36Var;
+    }
+
+    @Override // p000.vk8
+    /* renamed from: a1 */
+    public final void mo11936a1(boolean z) {
+        super.mo11936a1(z);
+        this.f79228J2.setLineSpacing(AbstractC0361gm.m8796M(2.0f), 1.0f);
+        ((ViewGroup.MarginLayoutParams) this.f79228J2.getLayoutParams()).bottomMargin = AbstractC0361gm.m8796M(14.0f);
+        ((ViewGroup.MarginLayoutParams) this.f79228J2.getLayoutParams()).topMargin = AbstractC0361gm.m8796M(12.0f);
+        this.f79228J2.setText(AbstractC0361gm.m8794L2(AbstractC0361gm.m8829S2(x96.m31732M0(2131749368, "GiftPremiumAboutThisLink"), w7e.f81336Rc, 0, new gl8(this, (byte) 0), null), AbstractC0361gm.m8854X2(x96.m31732M0(2131749367, "GiftPremiumAboutThisLinkEnd")), "%1$s"));
+    }
+
+    @Override // p000.vk8
+    /* renamed from: b1 */
+    public final void mo11937b1() {
+        int i = this.f79237Z1;
+        this.f79238a2 = i;
+        this.f79239b2 = i + 1;
+        int i2 = i + 2;
+        this.f79237Z1 = i2;
+        this.f79240c2 = i2;
+        this.f79241d2 = i2;
+        int size = this.f79229R1.size() + i2;
+        this.f79242e2 = size;
+        this.f79237Z1 = size + 1;
+        this.f79243f2 = size;
     }
 }

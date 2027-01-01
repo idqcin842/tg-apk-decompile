@@ -1,25 +1,22 @@
-.class public final synthetic Lkb3;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/view/animation/Interpolator;
+.class public final Lkb3;
+.super Lg83;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final synthetic F:Lmb3;
 
 
 # direct methods
-.method public synthetic constructor <init>(B)V
+.method public constructor <init>(Lmb3;)V
     .locals 0
 
     .line 1
-    iput-byte p1, p0, Lkb3;->a:B
+    iput-object p1, p0, Lkb3;->F:Lmb3;
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Lg83;-><init>()V
 
     .line 4
     .line 5
@@ -29,36 +26,22 @@
 
 
 # virtual methods
-.method public final getInterpolation(F)F
-    .locals 1
+.method public final P(Lo69;)V
+    .locals 0
 
     .line 1
-    iget-byte p0, p0, Lkb3;->a:B
+    iget-object p0, p0, Lkb3;->F:Lmb3;
 
     .line 2
     .line 3
-    const/high16 p0, 0x3f800000    # 1.0f
+    iget-object p0, p0, Lbv0;->b:Landroid/view/ViewGroup;
 
     .line 4
     .line 5
-    sub-float/2addr p1, p0
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
     .line 6
-    mul-float v0, p1, p1
-
     .line 7
     .line 8
-    mul-float/2addr v0, p1
-
-    .line 9
-    mul-float/2addr v0, p1
-
-    .line 10
-    mul-float/2addr v0, p1
-
-    .line 11
-    add-float/2addr v0, p0
-
-    .line 12
-    return v0
+    return-void
 .end method

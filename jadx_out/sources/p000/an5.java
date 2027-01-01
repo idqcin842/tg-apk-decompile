@@ -1,42 +1,45 @@
 package p000;
 
-import android.animation.ValueAnimator;
-import org.telegram.p006ui.Components.C1259r;
+import java.util.Set;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class an5 implements ValueAnimator.AnimatorUpdateListener {
-
-    /* renamed from: a */
-    public final /* synthetic */ byte f2409a;
-
-    /* renamed from: b */
-    public final /* synthetic */ C1259r f2410b;
-
-    public /* synthetic */ an5(C1259r c1259r, byte b) {
-        this.f2409a = b;
-        this.f2410b = c1259r;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class an5 extends C1431pq {
+    /* renamed from: C */
+    public final r79 m1014C() {
+        if (this.f59955b == 0) {
+            return r79.f64931r;
+        }
+        return new r79(this.f59955b, (Object[]) this.f59956c);
     }
 
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        byte b = this.f2409a;
-        C1259r c1259r = this.f2410b;
-        switch (b) {
-            case 0:
-                float floatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue() * c1259r.getMeasuredHeight() * 0.5f;
-                c1259r.f52424z0 = floatValue;
-                c1259r.f52418w.setTranslationY(floatValue + c1259r.f52423y0);
-                break;
-            default:
-                float floatValue2 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                c1259r.f52360B0 = floatValue2;
-                im9 im9Var = c1259r.f52384Q;
-                if (im9Var != null) {
-                    im9Var.m11884y(floatValue2);
-                    break;
-                }
-                break;
-        }
+    /* renamed from: D */
+    public final void m1015D(Object obj, Object obj2) {
+        super.mo1018w(obj, obj2);
+    }
+
+    /* renamed from: E */
+    public final void m1016E(Set set) {
+        super.mo1019x(set);
+    }
+
+    @Override // p000.C1431pq
+    /* renamed from: e */
+    public final on5 mo1017e() {
+        throw new UnsupportedOperationException("Not supported for bimaps");
+    }
+
+    @Override // p000.C1431pq
+    /* renamed from: w */
+    public final C1431pq mo1018w(Object obj, Object obj2) {
+        super.mo1018w(obj, obj2);
+        return this;
+    }
+
+    @Override // p000.C1431pq
+    /* renamed from: x */
+    public final C1431pq mo1019x(Set set) {
+        super.mo1019x(set);
+        return this;
     }
 }

@@ -1,18 +1,32 @@
 package p000;
 
-import com.google.android.gms.tasks.TaskCompletionSource;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class l2d extends r0d {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class l2d extends TLObject {
+    public int count;
+    public ArrayList<fbc> positions;
 
-    /* renamed from: b */
-    public final /* synthetic */ TaskCompletionSource f38303b;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.searchResultsPositions";
+    }
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public l2d(TaskCompletionSource taskCompletionSource) {
-        super((byte) 0, false);
-        this.f38303b = taskCompletionSource;
-        attachInterface(this, "com.google.firebase.pnv.internal.IFpnvCallbacks");
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.count = inputSerializedData.readInt32(z);
+        this.positions = Vector.deserialize(inputSerializedData, new vyc((byte) 15), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1404185519);
+        outputSerializedData.writeInt32(this.count);
+        Vector.serialize(outputSerializedData, this.positions);
     }
 }

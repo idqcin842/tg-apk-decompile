@@ -1,139 +1,197 @@
 package p000;
 
-import java.io.UnsupportedEncodingException;
-import java.nio.ByteBuffer;
-import java.util.HashMap;
-import org.chromium.support_lib_boundary.WebViewProviderFactoryBoundaryInterface;
-import p003j$.util.DesugarCollections;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.PorterDuff;
+import android.graphics.PorterDuffColorFilter;
+import android.text.TextUtils;
+import android.view.View;
+import android.view.accessibility.AccessibilityNodeInfo;
+import android.widget.FrameLayout;
+import android.widget.ImageView;
+import java.util.HashSet;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class va5 extends AbstractC0304f2 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public abstract class va5 extends FrameLayout implements p7e {
 
-    /* renamed from: E */
-    public static final /* synthetic */ bj4 f75567E;
+    /* renamed from: a */
+    public dja f78288a;
 
-    /* renamed from: F */
-    public static final /* synthetic */ bj4 f75568F;
+    /* renamed from: b */
+    public dja f78289b;
 
-    /* renamed from: G */
-    public static final /* synthetic */ bj4 f75569G;
+    /* renamed from: c */
+    public ImageView f78290c;
 
-    /* renamed from: x */
-    public static final /* synthetic */ bj4 f75570x;
-
-    /* renamed from: y */
-    public static final /* synthetic */ bj4 f75571y;
+    /* renamed from: d */
+    public ImageView f78291d;
 
     /* renamed from: e */
-    public String f75572e;
+    public byte f78292e;
 
     /* renamed from: f */
-    public String f75573f;
+    public boolean f78293f;
 
     /* renamed from: h */
-    public long f75574h;
+    public int f78294h;
 
     /* renamed from: n */
-    public long f75575n;
+    public byte f78295n;
 
     /* renamed from: r */
-    public long f75576r;
+    public Paint f78296r;
 
-    /* renamed from: s */
-    public boolean f75577s;
-
-    /* renamed from: w */
-    public long f75578w;
-
-    static {
-        u34 u34Var = new u34(va5.class, "HandlerBox.java");
-        f75570x = u34Var.m26294e(u34Var.m26293d("getHandlerType", "com.coremedia.iso.boxes.HandlerBox", "", "", "java.lang.String"));
-        f75571y = u34Var.m26294e(u34Var.m26293d("setName", "com.coremedia.iso.boxes.HandlerBox", "java.lang.String", "name", "void"));
-        f75567E = u34Var.m26294e(u34Var.m26293d("setHandlerType", "com.coremedia.iso.boxes.HandlerBox", "java.lang.String", "handlerType", "void"));
-        f75568F = u34Var.m26294e(u34Var.m26293d("getName", "com.coremedia.iso.boxes.HandlerBox", "", "", "java.lang.String"));
-        u34Var.m26294e(u34Var.m26293d("getHumanReadableTrackType", "com.coremedia.iso.boxes.HandlerBox", "", "", "java.lang.String"));
-        f75569G = u34Var.m26294e(u34Var.m26293d("toString", "com.coremedia.iso.boxes.HandlerBox", "", "", "java.lang.String"));
-        HashMap hashMap = new HashMap();
-        hashMap.put("odsm", "ObjectDescriptorStream - defined in ISO/IEC JTC1/SC29/WG11 - CODING OF MOVING PICTURES AND AUDIO");
-        hashMap.put("crsm", "ClockReferenceStream - defined in ISO/IEC JTC1/SC29/WG11 - CODING OF MOVING PICTURES AND AUDIO");
-        hashMap.put("sdsm", "SceneDescriptionStream - defined in ISO/IEC JTC1/SC29/WG11 - CODING OF MOVING PICTURES AND AUDIO");
-        hashMap.put("m7sm", "MPEG7Stream - defined in ISO/IEC JTC1/SC29/WG11 - CODING OF MOVING PICTURES AND AUDIO");
-        hashMap.put("ocsm", "ObjectContentInfoStream - defined in ISO/IEC JTC1/SC29/WG11 - CODING OF MOVING PICTURES AND AUDIO");
-        hashMap.put("ipsm", "IPMP Stream - defined in ISO/IEC JTC1/SC29/WG11 - CODING OF MOVING PICTURES AND AUDIO");
-        hashMap.put("mjsm", "MPEG-J Stream - defined in ISO/IEC JTC1/SC29/WG11 - CODING OF MOVING PICTURES AND AUDIO");
-        hashMap.put("mdir", "Apple Meta Data iTunes Reader");
-        hashMap.put("mp7b", "MPEG-7 binary XML");
-        hashMap.put("mp7t", "MPEG-7 XML");
-        hashMap.put("vide", "Video Track");
-        hashMap.put("soun", "Sound Track");
-        hashMap.put("hint", "Hint Track");
-        hashMap.put("appl", "Apple specific");
-        hashMap.put("meta", "Timed Metadata track - defined in ISO/IEC JTC1/SC29/WG11 - CODING OF MOVING PICTURES AND AUDIO");
-        DesugarCollections.unmodifiableMap(hashMap);
+    /* renamed from: a */
+    public final void m29999a(int i, int i2) {
+        dja djaVar = this.f78288a;
+        z8e.m33909q(djaVar);
+        ImageView imageView = this.f78290c;
+        z8e.m33909q(imageView);
+        djaVar.setTextColor(i2);
+        djaVar.setTag(null);
+        imageView.setColorFilter(new PorterDuffColorFilter(i, PorterDuff.Mode.MULTIPLY));
+        imageView.setTag(null);
     }
 
-    @Override // p000.AbstractC0304f2, p000.AbstractC1709x1
-    public final void _parseDetails(ByteBuffer byteBuffer) {
-        m7135f(byteBuffer);
-        this.f75578w = uke.m26840g(byteBuffer);
-        this.f75572e = uke.m26835b(byteBuffer);
-        this.f75574h = uke.m26840g(byteBuffer);
-        this.f75575n = uke.m26840g(byteBuffer);
-        this.f75576r = uke.m26840g(byteBuffer);
-        if (byteBuffer.remaining() <= 0) {
-            this.f75577s = false;
+    /* renamed from: b */
+    public final void m30000b(int i, String str, boolean z) {
+        this.f78288a.mo4987l(str, false);
+        dja djaVar = this.f78289b;
+        djaVar.mo4987l(null, false);
+        ImageView imageView = this.f78290c;
+        imageView.setImageResource(i);
+        imageView.setVisibility(0);
+        djaVar.setVisibility(8);
+        this.f78291d.setVisibility(8);
+        imageView.setPadding(0, AbstractC0361gm.m8796M(7.0f), 0, 0);
+        this.f78293f = z;
+        setWillNotDraw(!z);
+    }
+
+    public dja getTextView() {
+        return this.f78288a;
+    }
+
+    public ImageView getValueImageView() {
+        return this.f78291d;
+    }
+
+    public dja getValueTextView() {
+        return this.f78289b;
+    }
+
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        float m8796M;
+        int i;
+        ImageView imageView = this.f78290c;
+        if (this.f78293f) {
+            if (x96.f85302a0) {
+                m8796M = 0.0f;
+            } else {
+                m8796M = AbstractC0361gm.m8796M(imageView.getVisibility() == 0 ? 68.0f : 20.0f);
+            }
+            float f = m8796M;
+            float measuredHeight = getMeasuredHeight() - 1;
+            int measuredWidth = getMeasuredWidth();
+            if (x96.f85302a0) {
+                i = AbstractC0361gm.m8796M(imageView.getVisibility() == 0 ? 68.0f : 20.0f);
+            } else {
+                i = 0;
+            }
+            canvas.drawLine(f, measuredHeight, measuredWidth - i, getMeasuredHeight() - 1, this.f78296r);
+        }
+    }
+
+    @Override // android.view.View
+    public final void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo accessibilityNodeInfo) {
+        super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
+        CharSequence text = this.f78288a.getText();
+        if (TextUtils.isEmpty(text)) {
             return;
         }
-        byte[] bArr = new byte[byteBuffer.remaining()];
-        byteBuffer.get(bArr);
+        CharSequence text2 = this.f78289b.getText();
+        if (TextUtils.isEmpty(text2)) {
+            accessibilityNodeInfo.setText(text);
+            return;
+        }
+        accessibilityNodeInfo.setText(((Object) text) + ": " + ((Object) text2));
+    }
+
+    @Override // android.widget.FrameLayout, android.view.ViewGroup, android.view.View
+    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
+        int m8796M;
+        byte b = this.f78295n;
+        byte b2 = this.f78292e;
+        dja djaVar = this.f78288a;
+        ImageView imageView = this.f78291d;
+        ImageView imageView2 = this.f78290c;
+        int i5 = i4 - i2;
+        int i6 = i3 - i;
+        dja djaVar2 = this.f78289b;
+        int textHeight = (i5 - djaVar2.getTextHeight()) / 2;
+        int m8796M2 = x96.f85302a0 ? AbstractC0361gm.m8796M(b2) : 0;
+        djaVar2.layout(m8796M2, textHeight, djaVar2.getMeasuredWidth() + m8796M2, djaVar2.getMeasuredHeight() + textHeight);
+        int textHeight2 = (i5 - djaVar.getTextHeight()) / 2;
+        if (x96.f85302a0) {
+            m8796M = (getMeasuredWidth() - djaVar.getMeasuredWidth()) - AbstractC0361gm.m8796M(imageView2.getVisibility() == 0 ? this.f78294h : b2);
+        } else {
+            m8796M = AbstractC0361gm.m8796M(imageView2.getVisibility() == 0 ? this.f78294h : b2);
+        }
+        djaVar.layout(m8796M, textHeight2, djaVar.getMeasuredWidth() + m8796M, djaVar.getMeasuredHeight() + textHeight2);
+        if (imageView2.getVisibility() == 0) {
+            int m8796M3 = AbstractC0361gm.m8796M(5.0f);
+            int m8796M4 = !x96.f85302a0 ? AbstractC0361gm.m8796M(b) : (i6 - imageView2.getMeasuredWidth()) - AbstractC0361gm.m8796M(b);
+            imageView2.layout(m8796M4, m8796M3, imageView2.getMeasuredWidth() + m8796M4, imageView2.getMeasuredHeight() + m8796M3);
+        }
+        if (imageView.getVisibility() == 0) {
+            int measuredHeight = (i5 - imageView.getMeasuredHeight()) / 2;
+            int m8796M5 = x96.f85302a0 ? AbstractC0361gm.m8796M(23.0f) : (i6 - imageView.getMeasuredWidth()) - AbstractC0361gm.m8796M(23.0f);
+            imageView.layout(m8796M5, measuredHeight, imageView.getMeasuredWidth() + m8796M5, imageView.getMeasuredHeight() + measuredHeight);
+        }
+    }
+
+    @Override // android.widget.FrameLayout, android.view.View
+    public void onMeasure(int i, int i2) {
+        ImageView imageView = this.f78291d;
+        int size = View.MeasureSpec.getSize(i);
+        int m8796M = AbstractC0361gm.m8796M(48.0f);
+        dja djaVar = this.f78289b;
+        djaVar.measure(tj8.m27890f(this.f78292e, size, TLObject.FLAG_31), View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(20.0f), TLObject.FLAG_30));
+        this.f78288a.measure(View.MeasureSpec.makeMeasureSpec((size - AbstractC0361gm.m8796M(r2 + 71)) - djaVar.getTextWidth(), TLObject.FLAG_31), View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(20.0f), TLObject.FLAG_30));
+        ImageView imageView2 = this.f78290c;
+        if (imageView2.getVisibility() == 0) {
+            imageView2.measure(View.MeasureSpec.makeMeasureSpec(size, TLObject.FLAG_31), View.MeasureSpec.makeMeasureSpec(m8796M, TLObject.FLAG_31));
+        }
+        if (imageView.getVisibility() == 0) {
+            imageView.measure(View.MeasureSpec.makeMeasureSpec(size, TLObject.FLAG_31), View.MeasureSpec.makeMeasureSpec(m8796M, TLObject.FLAG_31));
+        }
+        setMeasuredDimension(size, AbstractC0361gm.m8796M(50.0f) + (this.f78293f ? 1 : 0));
+    }
+
+    public void setOffsetFromImage(int i) {
+        this.f78294h = i;
+    }
+
+    public void setTextColor(int i) {
+        dja djaVar = this.f78288a;
+        z8e.m33909q(djaVar);
+        djaVar.setTextColor(i);
+    }
+
+    @Override // p000.p7e
+    public final void updateColors() {
         try {
-            String str = new String(bArr, "UTF-8");
-            this.f75573f = str;
-            if (!str.endsWith(WebViewProviderFactoryBoundaryInterface.MULTI_COOKIE_VALUE_SEPARATOR)) {
-                this.f75577s = false;
-            } else {
-                this.f75573f = op2.m17880m(1, 0, this.f75573f);
-                this.f75577s = true;
-            }
-        } catch (UnsupportedEncodingException e) {
-            throw new Error(e);
+            this.f78296r.setColor(w7e.m30898v0(null, w7e.f81294Pg, false));
+            invalidate();
+        } catch (Exception e) {
+            u94.m28732g(e);
         }
     }
 
-    @Override // p000.AbstractC0304f2, p000.AbstractC1709x1
-    public final void getContent(ByteBuffer byteBuffer) {
-        m7138i(byteBuffer);
-        byteBuffer.putInt((int) this.f75578w);
-        byteBuffer.put(zp5.m32556d(this.f75572e));
-        byteBuffer.putInt((int) this.f75574h);
-        byteBuffer.putInt((int) this.f75575n);
-        byteBuffer.putInt((int) this.f75576r);
-        String str = this.f75573f;
-        if (str != null) {
-            byteBuffer.put(fwe.m8052a(str));
-        }
-        if (this.f75577s) {
-            byteBuffer.put((byte) 0);
-        }
-    }
-
-    @Override // p000.AbstractC1709x1
-    public final long getContentSize() {
-        boolean z = this.f75577s;
-        String str = this.f75573f;
-        return z ? fwe.m8053b(str) + 25 : fwe.m8053b(str) + 24;
-    }
-
-    public final String toString() {
-        g6a m26291b = u34.m26291b(f75569G, this, this);
-        a99.m624a().getClass();
-        a99.m625b(m26291b);
-        StringBuilder sb = new StringBuilder("HandlerBox[handlerType=");
-        gc1.m8878s(u34.m26291b(f75570x, this, this));
-        sb.append(this.f75572e);
-        sb.append(";name=");
-        gc1.m8878s(u34.m26291b(f75568F, this, this));
-        return AbstractC1442pw.m22210m(sb, this.f75573f, "]");
+    @Override // p000.p7e
+    public final void addColorKeys(HashSet hashSet) {
     }
 }

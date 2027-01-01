@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/KeepAliveJob;
 .super Lorg/telegram/messenger/support/JobIntentService;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -10,7 +10,7 @@
 
 .field public static final c:Ljava/lang/Object;
 
-.field public static final d:Lwh3;
+.field public static final d:Lmk3;
 
 
 # direct methods
@@ -31,20 +31,20 @@
 
     .line 7
     .line 8
-    new-instance v0, Lwh3;
+    new-instance v0, Lmk3;
 
     .line 9
     .line 10
-    const/16 v1, 0x12
+    const/16 v1, 0x10
 
     .line 11
     .line 12
-    invoke-direct {v0, v1}, Lwh3;-><init>(B)V
+    invoke-direct {v0, v1}, Lmk3;-><init>(B)V
 
     .line 13
     .line 14
     .line 15
-    sput-object v0, Lorg/telegram/messenger/KeepAliveJob;->d:Lwh3;
+    sput-object v0, Lorg/telegram/messenger/KeepAliveJob;->d:Lmk3;
 
     .line 16
     .line 17
@@ -83,7 +83,7 @@
 
     .line 7
     .line 8
-    sget-boolean v1, Lcy0;->a:Z
+    sget-boolean v1, Luy0;->a:Z
 
     .line 9
     .line 10
@@ -95,7 +95,7 @@
 
     .line 13
     .line 14
-    invoke-static {v1}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v1}, Lu94;->b(Ljava/lang/String;)V
 
     .line 15
     .line 16
@@ -119,7 +119,7 @@
 
     .line 25
     .line 26
-    sget-boolean v1, Lcy0;->a:Z
+    sget-boolean v1, Luy0;->a:Z
 
     .line 27
     .line 28
@@ -131,7 +131,7 @@
 
     .line 31
     .line 32
-    invoke-static {v1}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v1}, Lu94;->b(Ljava/lang/String;)V
 
     .line 33
     .line 34
@@ -217,7 +217,7 @@
     .catchall {:try_start_0 .. :try_end_0} :catchall_2
 
     .line 19
-    sget-boolean p0, Lcy0;->a:Z
+    sget-boolean p0, Luy0;->a:Z
 
     .line 20
     .line 21
@@ -229,17 +229,17 @@
 
     .line 24
     .line 25
-    invoke-static {p0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 26
     .line 27
     .line 28
     :cond_1
-    sget-object p0, Lorg/telegram/messenger/Utilities;->e:Lhk3;
+    sget-object p0, Lorg/telegram/messenger/Utilities;->e:Lwl3;
 
     .line 29
     .line 30
-    sget-object p1, Lorg/telegram/messenger/KeepAliveJob;->d:Lwh3;
+    sget-object p1, Lorg/telegram/messenger/KeepAliveJob;->d:Lmk3;
 
     .line 31
     .line 32
@@ -248,7 +248,7 @@
     .line 33
     .line 34
     .line 35
-    invoke-virtual {p0, p1, v0, v1}, Lhk3;->c(Ljava/lang/Runnable;J)Z
+    invoke-virtual {p0, p1, v0, v1}, Lwl3;->c(Ljava/lang/Runnable;J)Z
 
     .line 36
     .line 37
@@ -266,15 +266,15 @@
     .line 42
     .line 43
     :catchall_0
-    sget-object p0, Lorg/telegram/messenger/Utilities;->e:Lhk3;
+    sget-object p0, Lorg/telegram/messenger/Utilities;->e:Lwl3;
 
     .line 44
     .line 45
-    sget-object p1, Lorg/telegram/messenger/KeepAliveJob;->d:Lwh3;
+    sget-object p1, Lorg/telegram/messenger/KeepAliveJob;->d:Lmk3;
 
     .line 46
     .line 47
-    invoke-virtual {p0, p1}, Lhk3;->a(Ljava/lang/Runnable;)V
+    invoke-virtual {p0, p1}, Lwl3;->a(Ljava/lang/Runnable;)V
 
     .line 48
     .line 49
@@ -299,7 +299,7 @@
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
     .line 57
-    sget-boolean p0, Lcy0;->a:Z
+    sget-boolean p0, Luy0;->a:Z
 
     .line 58
     .line 59
@@ -311,7 +311,7 @@
 
     .line 62
     .line 63
-    invoke-static {p0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 64
     .line 65

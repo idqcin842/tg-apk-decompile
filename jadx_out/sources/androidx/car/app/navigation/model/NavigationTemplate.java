@@ -3,21 +3,21 @@ package androidx.car.app.navigation.model;
 import androidx.car.app.model.ActionStrip;
 import androidx.car.app.model.CarColor;
 import androidx.car.app.model.Toggle;
-import p000.jv7;
-import p000.pg7;
-import p000.qg7;
-import p000.sgb;
+import p000.f4e;
+import p000.oi7;
+import p000.pi7;
+import p000.rx7;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class NavigationTemplate implements sgb {
+public final class NavigationTemplate implements f4e {
     private final ActionStrip mActionStrip;
     private final CarColor mBackgroundColor;
     private final TravelEstimate mDestinationTravelEstimate;
     private final ActionStrip mMapActionStrip;
-    private final qg7 mNavigationInfo;
-    private final jv7 mPanModeDelegate;
+    private final pi7 mNavigationInfo;
+    private final rx7 mPanModeDelegate;
     private final Toggle mPanModeToggle;
 
     private NavigationTemplate() {
@@ -64,11 +64,11 @@ public final class NavigationTemplate implements sgb {
         return this.mMapActionStrip;
     }
 
-    public qg7 getNavigationInfo() {
+    public pi7 getNavigationInfo() {
         return this.mNavigationInfo;
     }
 
-    public jv7 getPanModeDelegate() {
+    public rx7 getPanModeDelegate() {
         return this.mPanModeDelegate;
     }
 
@@ -85,7 +85,7 @@ public final class NavigationTemplate implements sgb {
         return "NavigationTemplate";
     }
 
-    public NavigationTemplate(pg7 pg7Var) {
+    public NavigationTemplate(oi7 oi7Var) {
         throw null;
     }
 }

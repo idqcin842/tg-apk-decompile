@@ -1,23 +1,18 @@
 .class public final Ltf7;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Lod7;
 
 
 # instance fields
-.field public final a:S
-
-.field public b:Z
-
-.field public c:Z
-
-.field public d:[B
-
-.field public e:I
+.field public final a:I
 
 
 # direct methods
 .method public constructor <init>(I)V
-    .locals 1
+    .locals 2
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -25,229 +20,194 @@
     .line 2
     .line 3
     .line 4
-    iput-short p1, p0, Ltf7;->a:S
+    if-eqz p1, :cond_0
 
     .line 5
     .line 6
-    const/16 p1, 0x83
+    const/16 v0, 0x5a
 
     .line 7
     .line 8
-    new-array p1, p1, [B
+    if-eq p1, v0, :cond_0
 
     .line 9
     .line 10
-    iput-object p1, p0, Ltf7;->d:[B
+    const/16 v0, 0xb4
 
     .line 11
     .line 12
-    const/4 p0, 0x2
+    if-eq p1, v0, :cond_0
 
     .line 13
-    const/4 v0, 0x1
-
     .line 14
-    aput-byte v0, p1, p0
+    const/16 v0, 0x10e
 
     .line 15
     .line 16
+    if-eq p1, v0, :cond_0
+
+    .line 17
+    .line 18
+    const/4 v0, 0x0
+
+    .line 19
+    goto :goto_0
+
+    .line 20
+    :cond_0
+    const/4 v0, 0x1
+
+    .line 21
+    :goto_0
+    const-string v1, "Unsupported orientation"
+
+    .line 22
+    .line 23
+    invoke-static {v1, v0}, Lfhh;->e(Ljava/lang/Object;Z)V
+
+    .line 24
+    .line 25
+    .line 26
+    iput p1, p0, Ltf7;->a:I
+
+    .line 27
+    .line 28
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(II[B)V
+.method public final a()Lnl4;
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return-object p0
+.end method
+
+.method public final b(Ler6;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final c()[B
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return-object p0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
     .locals 3
 
     .line 1
-    iget-boolean v0, p0, Ltf7;->b:Z
+    const/4 v0, 0x1
 
     .line 2
-    .line 3
-    if-nez v0, :cond_0
+    if-ne p0, p1, :cond_0
 
+    .line 3
     .line 4
+    return v0
+
     .line 5
-    return-void
+    :cond_0
+    instance-of v1, p1, Ltf7;
 
     .line 6
-    :cond_0
-    sub-int/2addr p2, p1
-
     .line 7
-    iget-object v0, p0, Ltf7;->d:[B
+    const/4 v2, 0x0
 
     .line 8
-    .line 9
-    array-length v1, v0
+    if-nez v1, :cond_1
 
+    .line 9
     .line 10
-    iget v2, p0, Ltf7;->e:I
+    return v2
 
     .line 11
-    .line 12
-    add-int/2addr v2, p2
+    :cond_1
+    check-cast p1, Ltf7;
 
+    .line 12
     .line 13
-    if-ge v1, v2, :cond_1
+    iget p0, p0, Ltf7;->a:I
 
     .line 14
     .line 15
-    shl-int/lit8 v2, v2, 0x1
+    iget p1, p1, Ltf7;->a:I
 
     .line 16
     .line 17
-    invoke-static {v0, v2}, Ljava/util/Arrays;->copyOf([BI)[B
+    if-ne p0, p1, :cond_2
 
     .line 18
     .line 19
+    return v0
+
     .line 20
-    move-result-object v0
-
-    .line 21
-    iput-object v0, p0, Ltf7;->d:[B
-
-    .line 22
-    .line 23
-    :cond_1
-    iget v1, p0, Ltf7;->e:I
-
-    .line 24
-    .line 25
-    invoke-static {p3, p1, v0, v1, p2}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
-
-    .line 26
-    .line 27
-    .line 28
-    iget p1, p0, Ltf7;->e:I
-
-    .line 29
-    .line 30
-    add-int/2addr p1, p2
-
-    .line 31
-    iput p1, p0, Ltf7;->e:I
-
-    .line 32
-    .line 33
-    return-void
+    :cond_2
+    return v2
 .end method
 
-.method public final b(I)Z
-    .locals 2
-
-    .line 1
-    iget-boolean v0, p0, Ltf7;->b:Z
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    if-nez v0, :cond_0
-
-    .line 5
-    .line 6
-    return v1
-
-    .line 7
-    :cond_0
-    iget v0, p0, Ltf7;->e:I
-
-    .line 8
-    .line 9
-    sub-int/2addr v0, p1
-
-    .line 10
-    iput v0, p0, Ltf7;->e:I
-
-    .line 11
-    .line 12
-    iput-boolean v1, p0, Ltf7;->b:Z
-
-    .line 13
-    .line 14
-    const/4 p1, 0x1
-
-    .line 15
-    iput-boolean p1, p0, Ltf7;->c:Z
-
-    .line 16
-    .line 17
-    return p1
-.end method
-
-.method public final c()V
+.method public final hashCode()I
     .locals 1
 
     .line 1
-    const/4 v0, 0x0
+    const/16 v0, 0x20f
 
     .line 2
-    iput-boolean v0, p0, Ltf7;->b:Z
-
     .line 3
-    .line 4
-    iput-boolean v0, p0, Ltf7;->c:Z
+    iget p0, p0, Ltf7;->a:I
 
+    .line 4
     .line 5
+    add-int/2addr v0, p0
+
     .line 6
-    return-void
+    return v0
 .end method
 
-.method public final d(I)V
-    .locals 3
+.method public final toString()Ljava/lang/String;
+    .locals 2
 
     .line 1
-    iget-boolean v0, p0, Ltf7;->b:Z
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 2
     .line 3
-    const/4 v1, 0x1
+    const-string v1, "Orientation= "
 
     .line 4
-    xor-int/2addr v0, v1
-
     .line 5
-    invoke-static {v0}, Lyqe;->p(Z)V
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 6
     .line 7
     .line 8
-    iget-short v0, p0, Ltf7;->a:S
+    iget p0, p0, Ltf7;->a:I
 
     .line 9
     .line 10
-    const/4 v2, 0x0
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 11
-    if-eq p1, v0, :cond_0
-
     .line 12
     .line 13
-    move v1, v2
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 14
-    :cond_0
-    iput-boolean v1, p0, Ltf7;->b:Z
-
     .line 15
     .line 16
-    if-eqz v1, :cond_1
+    move-result-object p0
 
     .line 17
-    .line 18
-    const/4 p1, 0x3
-
-    .line 19
-    iput p1, p0, Ltf7;->e:I
-
-    .line 20
-    .line 21
-    iput-boolean v2, p0, Ltf7;->c:Z
-
-    .line 22
-    .line 23
-    :cond_1
-    return-void
+    return-object p0
 .end method

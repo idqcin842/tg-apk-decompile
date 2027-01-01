@@ -1,54 +1,70 @@
 .class public final Lir;
-.super Lhr;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Landroid/view/View$BaseSavedState;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lir;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# instance fields
+.field public a:Z
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Lhr;-><init>()V
+    new-instance v0, Lt01;
 
     .line 2
     .line 3
+    const/4 v1, 0x3
+
     .line 4
+    invoke-direct {v0, v1}, Lt01;-><init>(B)V
+
+    .line 5
+    .line 6
+    .line 7
+    sput-object v0, Lir;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 8
+    .line 9
     return-void
 .end method
 
 
 # virtual methods
-.method public a(Landroid/text/StaticLayout$Builder;Landroid/widget/TextView;)V
+.method public final writeToParcel(Landroid/os/Parcel;I)V
     .locals 0
 
     .line 1
-    invoke-virtual {p2}, Landroid/widget/TextView;->getTextDirectionHeuristic()Landroid/text/TextDirectionHeuristic;
+    invoke-super {p0, p1, p2}, Landroid/view/View$BaseSavedState;->writeToParcel(Landroid/os/Parcel;I)V
 
     .line 2
     .line 3
     .line 4
-    move-result-object p0
+    iget-boolean p0, p0, Lir;->a:Z
 
     .line 5
-    invoke-virtual {p1, p0}, Landroid/text/StaticLayout$Builder;->setTextDirection(Landroid/text/TextDirectionHeuristic;)Landroid/text/StaticLayout$Builder;
-
     .line 6
+    int-to-byte p0, p0
+
     .line 7
+    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeByte(B)V
+
     .line 8
+    .line 9
+    .line 10
     return-void
-.end method
-
-.method public b(Landroid/widget/TextView;)Z
-    .locals 0
-
-    .line 1
-    invoke-virtual {p1}, Landroid/widget/TextView;->isHorizontallyScrollable()Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
 .end method

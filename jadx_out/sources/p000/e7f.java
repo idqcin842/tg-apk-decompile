@@ -1,45 +1,47 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class e7f extends zef {
-    private static final dff zzb = new dzd();
-    private static final e7f zzd;
-    private int zze;
-    private boolean zzg;
-    private boolean zzh;
-    private obf zzi;
-    private boolean zzj;
-    private long zzl;
-    private long zzm;
-    private String zzf = "";
-    private cff zzk = aff.f1786d;
+import org.telegram.messenger.voip.Instance;
+import org.telegram.messenger.voip.NativeInstance;
+import org.telegram.messenger.voip.VoIPService;
 
-    static {
-        e7f e7fVar = new e7f();
-        zzd = e7fVar;
-        zef.m32316e(e7f.class, e7fVar);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class e7f implements NativeInstance.AudioLevelsCallback, Instance.OnStateUpdatedListener, Instance.OnSignalBarsUpdatedListener, Instance.OnSignalingDataListener, Instance.OnRemoteMediaStateUpdatedListener, NativeInstance.BroadcastStateCallback {
+
+    /* renamed from: a */
+    public final /* synthetic */ VoIPService f14560a;
+
+    public /* synthetic */ e7f(VoIPService voIPService) {
+        this.f14560a = voIPService;
     }
 
-    @Override // p000.zef
-    /* renamed from: h */
-    public final Object mo451h(int i, zef zefVar) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
-        }
-        if (i2 == 2) {
-            return new vgf(zzd, "\u0001\b\u0000\u0001\u0001\b\b\u0000\u0001\u0000\u0001ဈ\u0000\u0002ဇ\u0001\u0003ဉ\u0003\u0004ဇ\u0004\u0005ࠬ\u0006ဇ\u0002\u0007ဂ\u0005\bဂ\u0006", new Object[]{"zze", "zzf", "zzg", "zzi", "zzj", "zzk", gff.f22673y, "zzh", "zzl", "zzm"});
-        }
-        if (i2 == 3) {
-            return new e7f();
-        }
-        if (i2 == 4) {
-            return new i9e(zzd);
-        }
-        if (i2 != 5) {
-            return null;
-        }
-        return zzd;
+    @Override // org.telegram.messenger.voip.NativeInstance.BroadcastStateCallback
+    public final void onBroadcastStateChanged(boolean z, boolean z2) {
+        this.f14560a.lambda$createGroupInstance$77(z, z2);
+    }
+
+    @Override // org.telegram.messenger.voip.Instance.OnRemoteMediaStateUpdatedListener
+    public final void onMediaStateUpdated(int i, int i2) {
+        this.f14560a.lambda$initiateActualEncryptedCall$84(i, i2);
+    }
+
+    @Override // org.telegram.messenger.voip.Instance.OnSignalBarsUpdatedListener
+    public final void onSignalBarsUpdated(int i) {
+        this.f14560a.onSignalBarCountChanged(i);
+    }
+
+    @Override // org.telegram.messenger.voip.Instance.OnSignalingDataListener
+    public final void onSignalingData(byte[] bArr) {
+        this.f14560a.onSignalingData(bArr);
+    }
+
+    @Override // org.telegram.messenger.voip.Instance.OnStateUpdatedListener
+    public final void onStateUpdated(int i, boolean z) {
+        this.f14560a.onConnectionStateChanged(i, z);
+    }
+
+    @Override // org.telegram.messenger.voip.NativeInstance.AudioLevelsCallback
+    public final void run(int[] iArr, float[] fArr, boolean[] zArr) {
+        this.f14560a.lambda$initiateActualEncryptedCall$82(iArr, fArr, zArr);
     }
 }

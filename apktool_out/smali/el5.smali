@@ -1,18 +1,54 @@
 .class public final Lel5;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super La4;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lel5;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # instance fields
-.field public final a:Ljava/lang/Object;
+.field public final a:I
 
-.field public final b:Ljava/lang/Object;
+.field public final b:I
 
-.field public final c:Ljava/lang/Object;
+.field public final c:I
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, Lkog;
+
+    .line 2
+    .line 3
+    const/16 v1, 0x15
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Lkog;-><init>(B)V
+
+    .line 6
+    .line 7
+    .line 8
+    sput-object v0, Lel5;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+.method public constructor <init>(III)V
     .locals 0
 
     .line 1
@@ -21,15 +57,15 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lel5;->a:Ljava/lang/Object;
+    iput p1, p0, Lel5;->a:I
 
     .line 5
     .line 6
-    iput-object p2, p0, Lel5;->b:Ljava/lang/Object;
+    iput p2, p0, Lel5;->b:I
 
     .line 7
     .line 8
-    iput-object p3, p0, Lel5;->c:Ljava/lang/Object;
+    iput p3, p0, Lel5;->c:I
 
     .line 9
     .line 10
@@ -38,94 +74,77 @@
 
 
 # virtual methods
-.method public final a()Ljava/lang/IllegalArgumentException;
-    .locals 5
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 2
 
     .line 1
-    new-instance v0, Ljava/lang/IllegalArgumentException;
+    const/16 p2, 0x4f45
 
     .line 2
     .line 3
-    new-instance v1, Ljava/lang/StringBuilder;
+    invoke-static {p1, p2}, Lkjh;->r(Landroid/os/Parcel;I)I
 
     .line 4
     .line 5
-    const-string v2, "Multiple entries with same key: "
-
     .line 6
+    move-result p2
+
     .line 7
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    const/4 v0, 0x2
 
     .line 8
-    .line 9
-    .line 10
-    iget-object v2, p0, Lel5;->a:Ljava/lang/Object;
+    const/4 v1, 0x4
 
+    .line 9
+    invoke-static {p1, v0, v1}, Lkjh;->q(Landroid/os/Parcel;II)V
+
+    .line 10
     .line 11
     .line 12
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    iget v0, p0, Lel5;->a:I
 
     .line 13
     .line 14
-    .line 15
-    const-string v3, "="
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
 
+    .line 15
     .line 16
     .line 17
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const/4 v0, 0x3
 
     .line 18
+    invoke-static {p1, v0, v1}, Lkjh;->q(Landroid/os/Parcel;II)V
+
     .line 19
     .line 20
-    iget-object v4, p0, Lel5;->b:Ljava/lang/Object;
-
     .line 21
-    .line 22
-    invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    iget v0, p0, Lel5;->b:I
 
+    .line 22
     .line 23
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+
     .line 24
     .line 25
-    const-string v4, " and "
-
     .line 26
-    .line 27
-    invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, v1, v1}, Lkjh;->q(Landroid/os/Parcel;II)V
 
+    .line 27
     .line 28
     .line 29
-    .line 30
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    iget p0, p0, Lel5;->c:I
 
+    .line 30
     .line 31
+    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
+
     .line 32
     .line 33
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 34
+    invoke-static {p1, p2}, Lkjh;->s(Landroid/os/Parcel;I)V
+
     .line 35
     .line 36
-    iget-object p0, p0, Lel5;->c:Ljava/lang/Object;
-
     .line 37
-    .line 38
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 39
-    .line 40
-    .line 41
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 42
-    .line 43
-    .line 44
-    move-result-object p0
-
-    .line 45
-    invoke-direct {v0, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    .line 46
-    .line 47
-    .line 48
-    return-object v0
+    return-void
 .end method

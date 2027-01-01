@@ -1,6 +1,6 @@
 .class public Lorg/webrtc/CallSessionFileRotatingLogSink;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -78,7 +78,7 @@
 
     .line 29
     .line 30
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 31
     .line 32
@@ -133,7 +133,7 @@
 
     .line 13
     .line 14
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 15
     .line 16
@@ -174,15 +174,15 @@
 
     .line 2
     .line 3
-    new-instance v0, Luj0;
+    new-instance v0, Ltk0;
 
     .line 4
     .line 5
-    const/16 v1, 0x10
+    const/16 v1, 0x12
 
     .line 6
     .line 7
-    invoke-direct {v0, v1}, Luj0;-><init>(B)V
+    invoke-direct {v0, v1}, Ltk0;-><init>(B)V
 
     .line 8
     .line 9

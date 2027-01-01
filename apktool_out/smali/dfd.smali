@@ -1,31 +1,156 @@
-.class public abstract Ldfd;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Ldfd;
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# static fields
-.field public static final a:Ljava/lang/Object;
+# instance fields
+.field public admin_rights:Lorg/telegram/tgnet/TLRPC$TL_chatAdminRights;
 
-.field public static volatile b:Lu40;
+.field public channel:Lyqb;
+
+.field private flags:I
+
+.field public rank:Ljava/lang/String;
+
+.field public user_id:Lsxb;
 
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 1
+# virtual methods
+.method public final deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+    .locals 0
 
     .line 1
-    new-instance v0, Ljava/lang/Object;
+    invoke-static {p1, p2, p3}, Lwnc;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lwnc;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public final getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "channels.editAdmin"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 3
+
+    .line 1
+    const v0, -0x65675298
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
     .line 5
     .line 6
-    sput-object v0, Ldfd;->a:Ljava/lang/Object;
-
     .line 7
+    iget v0, p0, Ldfd;->flags:I
+
     .line 8
+    .line 9
+    iget-object v1, p0, Ldfd;->rank:Ljava/lang/String;
+
+    .line 10
+    .line 11
+    const/4 v2, 0x1
+
+    .line 12
+    if-eqz v1, :cond_0
+
+    .line 13
+    .line 14
+    move v1, v2
+
+    .line 15
+    goto :goto_0
+
+    .line 16
+    :cond_0
+    const/4 v1, 0x0
+
+    .line 17
+    :goto_0
+    invoke-static {v0, v2, v1}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v0
+
+    .line 21
+    iput v0, p0, Ldfd;->flags:I
+
+    .line 22
+    .line 23
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 24
+    .line 25
+    .line 26
+    iget-object v0, p0, Ldfd;->channel:Lyqb;
+
+    .line 27
+    .line 28
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 29
+    .line 30
+    .line 31
+    iget-object v0, p0, Ldfd;->user_id:Lsxb;
+
+    .line 32
+    .line 33
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 34
+    .line 35
+    .line 36
+    iget-object v0, p0, Ldfd;->admin_rights:Lorg/telegram/tgnet/TLRPC$TL_chatAdminRights;
+
+    .line 37
+    .line 38
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLRPC$TL_chatAdminRights;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 39
+    .line 40
+    .line 41
+    iget v0, p0, Ldfd;->flags:I
+
+    .line 42
+    .line 43
+    invoke-static {v0, v2}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 44
+    .line 45
+    .line 46
+    move-result v0
+
+    .line 47
+    if-eqz v0, :cond_1
+
+    .line 48
+    .line 49
+    iget-object p0, p0, Ldfd;->rank:Ljava/lang/String;
+
+    .line 50
+    .line 51
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
+
+    .line 52
+    .line 53
+    .line 54
+    :cond_1
     return-void
 .end method

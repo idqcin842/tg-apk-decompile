@@ -1,67 +1,78 @@
 package p000;
 
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+import android.widget.FrameLayout;
 import org.telegram.p006ui.Components.ChatActivityEnterView;
-import org.telegram.tgnet.p005tl.TL_iv;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class gt1 implements s8c {
+public final class gt1 extends AnimatorListenerAdapter {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f24852a;
+    public final /* synthetic */ byte f23848a;
 
     /* renamed from: b */
-    public final /* synthetic */ ChatActivityEnterView f24853b;
+    public final /* synthetic */ byte f23849b;
 
     /* renamed from: c */
-    public final /* synthetic */ long f24854c;
+    public final /* synthetic */ FrameLayout f23850c;
 
-    public /* synthetic */ gt1(ChatActivityEnterView chatActivityEnterView, long j, byte b) {
-        this.f24852a = b;
-        this.f24853b = chatActivityEnterView;
-        this.f24854c = j;
+    /* JADX WARN: Multi-variable type inference failed */
+    public /* synthetic */ gt1(FrameLayout frameLayout, int i, byte b) {
+        this.f23848a = b;
+        this.f23850c = frameLayout;
+        this.f23849b = i;
     }
 
-    @Override // p000.s8c
-    /* renamed from: a */
-    public final void mo9813a(Object obj, Object obj2, Object obj3, Object obj4) {
-        byte b = this.f24852a;
-        long j = this.f24854c;
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        byte b = this.f23848a;
+        byte b2 = this.f23849b;
+        FrameLayout frameLayout = this.f23850c;
         switch (b) {
             case 0:
-                Integer num = (Integer) obj2;
-                Integer num2 = (Integer) obj3;
-                Boolean bool = (Boolean) obj4;
-                int i = ChatActivityEnterView.f50903W7;
-                ChatActivityEnterView chatActivityEnterView = this.f24853b;
-                chatActivityEnterView.m18887B1((TL_iv.RichMessage) obj);
-                if (!chatActivityEnterView.mo18975c() || num.intValue() != 0) {
-                    chatActivityEnterView.mo18898E1(bool.booleanValue(), num.intValue(), num2.intValue(), 0L, true);
-                    break;
-                } else {
-                    AbstractC1579tj.m25844I(chatActivityEnterView.f50931D3, j, new du1(chatActivityEnterView), chatActivityEnterView.f50995K4);
-                    break;
+                ChatActivityEnterView chatActivityEnterView = (ChatActivityEnterView) frameLayout;
+                if (b2 == 0) {
+                    chatActivityEnterView.f53007s3 = 0;
                 }
+                chatActivityEnterView.f52806Z0 = null;
+                chatActivityEnterView.f53072z2.setTranslationY(0.0f);
+                chatActivityEnterView.f53072z2.setVisibility(8);
+                chatActivityEnterView.f52587C4.m30257e();
+                pv1 pv1Var = chatActivityEnterView.f52732R3;
+                if (pv1Var != null) {
+                    pv1Var.mo711j(0.0f);
+                }
+                chatActivityEnterView.requestLayout();
+                break;
+            case 1:
+                ux3 ux3Var = (ux3) frameLayout;
+                ux3Var.f76792r.setVisibility(b2 == 1 ? 0 : 8);
+                ux3Var.f76790h.setVisibility(b2 == 2 ? 0 : 8);
+                ux3Var.f76791n.setVisibility(b2 != 3 ? 8 : 0);
                 break;
             default:
-                Integer num3 = (Integer) obj2;
-                Integer num4 = (Integer) obj3;
-                Boolean bool2 = (Boolean) obj4;
-                int i2 = ChatActivityEnterView.f50903W7;
-                ChatActivityEnterView chatActivityEnterView2 = this.f24853b;
-                chatActivityEnterView2.f50946F0.setText((CharSequence) obj);
-                if (chatActivityEnterView2.f51029O2 == null) {
-                    if (!chatActivityEnterView2.mo18975c() || num3.intValue() != 0) {
-                        chatActivityEnterView2.mo18898E1(bool2.booleanValue(), num3.intValue(), num4.intValue(), 0L, true);
-                        break;
-                    } else {
-                        AbstractC1579tj.m25844I(chatActivityEnterView2.f50931D3, j, new au1(chatActivityEnterView2, (byte) 2), chatActivityEnterView2.f50995K4);
-                        break;
-                    }
-                } else {
-                    chatActivityEnterView2.m19043v0();
-                    break;
+                bb5 bb5Var = (bb5) frameLayout;
+                if (!bb5Var.m2110c()) {
+                    bb5Var.m2109b(b2);
                 }
+                bb5Var.f4809h0 = null;
+                break;
+        }
+    }
+
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationStart(Animator animator) {
+        switch (this.f23848a) {
+            case 1:
+                ux3 ux3Var = (ux3) this.f23850c;
+                ux3Var.f76792r.setVisibility(0);
+                ux3Var.f76790h.setVisibility(0);
+                ux3Var.f76791n.setVisibility(0);
+                break;
+            default:
+                super.onAnimationStart(animator);
                 break;
         }
     }

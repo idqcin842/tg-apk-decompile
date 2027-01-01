@@ -1,18 +1,9 @@
 package p000;
 
-import android.app.KeyguardManager;
-import android.content.Context;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class xt5 {
-    /* renamed from: a */
-    public static KeyguardManager m30976a(Context context) {
-        return (KeyguardManager) context.getSystemService(KeyguardManager.class);
-    }
+public final class xt5 extends n56 {
 
-    /* renamed from: b */
-    public static boolean m30977b(KeyguardManager keyguardManager) {
-        return keyguardManager.isDeviceSecure();
-    }
+    /* renamed from: g */
+    public String f87432g;
 }

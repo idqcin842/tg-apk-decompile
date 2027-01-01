@@ -1,29 +1,45 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ypb extends zpb {
-    @Override // p000.zpb
-    /* renamed from: B */
-    public final zpb mo26043s() {
-        super.mo26043s();
-        this.f91160m = new C0411hz();
-        return this;
-    }
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-    @Override // p000.zpb, p000.uq5
-    /* renamed from: s */
-    public final /* bridge */ /* synthetic */ uq5 mo26043s() {
-        mo26043s();
-        return this;
-    }
-
-    @Override // p000.uq5
-    public final String toString() {
-        C0411hz c0411hz = this.f91160m;
-        if (c0411hz == null || c0411hz.f28423a <= 0) {
-            return "<" + m32581z() + ">";
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ypb extends xpb {
+    @Override // p000.xpb, org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z) & (-65537);
+        this.flags = readInt32;
+        this.muted = TLObject.hasFlag(readInt32, 1);
+        this.left = TLObject.hasFlag(this.flags, 2);
+        this.can_self_unmute = TLObject.hasFlag(this.flags, 4);
+        this.just_joined = TLObject.hasFlag(this.flags, 16);
+        this.versioned = TLObject.hasFlag(this.flags, 32);
+        this.min = TLObject.hasFlag(this.flags, 256);
+        this.muted_by_you = TLObject.hasFlag(this.flags, 512);
+        this.volume_by_admin = TLObject.hasFlag(this.flags, 1024);
+        this.self = TLObject.hasFlag(this.flags, TLObject.FLAG_12);
+        this.video_joined = TLObject.hasFlag(this.flags, 32768);
+        this.peer = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.date = inputSerializedData.readInt32(z);
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.active_date = inputSerializedData.readInt32(z);
         }
-        return "<" + m32581z() + " " + this.f91160m.toString() + ">";
+        this.source = inputSerializedData.readInt32(z);
+        if (TLObject.hasFlag(this.flags, 128)) {
+            this.volume = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 2048)) {
+            this.about = inputSerializedData.readString(z);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
+            this.raise_hand_rating = inputSerializedData.readInt64(z);
+        }
+        if (TLObject.hasFlag(this.flags, 64)) {
+            this.video = vpb.m30269a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_14)) {
+            this.presentation = vpb.m30269a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
     }
 }

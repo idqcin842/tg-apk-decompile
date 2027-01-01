@@ -1,18 +1,31 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.util.concurrent.Executor;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: i2 */
 /* loaded from: classes.dex */
 public final class C0415i2 {
 
-    /* renamed from: b */
-    public static final C0415i2 f28685b = new C0415i2(new C0378h2("Failure occurred while trying to finish a future.", (byte) 0));
+    /* renamed from: d */
+    public static final C0415i2 f28927d = new C0415i2();
 
     /* renamed from: a */
-    public final Throwable f28686a;
+    public final Runnable f28928a;
 
-    public C0415i2(Throwable th) {
-        th.getClass();
-        this.f28686a = th;
+    /* renamed from: b */
+    public final Executor f28929b;
+
+    /* renamed from: c */
+    public C0415i2 f28930c;
+
+    public C0415i2() {
+        this.f28928a = null;
+        this.f28929b = null;
+    }
+
+    public C0415i2(Runnable runnable, Executor executor) {
+        this.f28928a = runnable;
+        this.f28929b = executor;
     }
 }

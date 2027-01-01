@@ -1,78 +1,98 @@
 package p000;
 
-import android.app.Dialog;
-import android.content.Context;
-import android.content.res.Configuration;
-import android.os.Bundle;
-import org.telegram.messenger.web.R;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public class nq6 extends fb3 {
+public class nq6 {
 
-    /* renamed from: B0 */
-    public boolean f46669B0 = false;
+    /* renamed from: i */
+    public static final nq6 f47821i = new nq6(new mq6());
 
-    /* renamed from: C0 */
-    public AbstractDialogC1138op f46670C0;
+    /* renamed from: j */
+    public static final String f47822j = "0";
 
-    /* renamed from: D0 */
-    public zr6 f46671D0;
+    /* renamed from: k */
+    public static final String f47823k = "1";
 
-    public nq6() {
-        this.f17979r0 = true;
-        Dialog dialog = this.f17984w0;
-        if (dialog != null) {
-            dialog.setCancelable(true);
-        }
+    /* renamed from: l */
+    public static final String f47824l = "2";
+
+    /* renamed from: m */
+    public static final String f47825m = "3";
+
+    /* renamed from: n */
+    public static final String f47826n = "4";
+
+    /* renamed from: o */
+    public static final String f47827o = "5";
+
+    /* renamed from: p */
+    public static final String f47828p = "6";
+
+    /* renamed from: q */
+    public static final String f47829q = "7";
+
+    /* renamed from: a */
+    public final long f47830a;
+
+    /* renamed from: b */
+    public final long f47831b;
+
+    /* renamed from: c */
+    public final long f47832c;
+
+    /* renamed from: d */
+    public final long f47833d;
+
+    /* renamed from: e */
+    public final boolean f47834e;
+
+    /* renamed from: f */
+    public final boolean f47835f;
+
+    /* renamed from: g */
+    public final boolean f47836g;
+
+    /* renamed from: h */
+    public final boolean f47837h;
+
+    public nq6(mq6 mq6Var) {
+        this.f47830a = jwe.m13853n0(mq6Var.f44726a);
+        this.f47832c = jwe.m13853n0(mq6Var.f44727b);
+        this.f47831b = mq6Var.f44726a;
+        this.f47833d = mq6Var.f44727b;
+        this.f47834e = mq6Var.f44728c;
+        this.f47835f = mq6Var.f44729d;
+        this.f47836g = mq6Var.f44730e;
+        this.f47837h = mq6Var.f44731f;
     }
 
-    @Override // p000.fb3
-    /* renamed from: P */
-    public final Dialog mo7362P() {
-        if (this.f46669B0) {
-            ir6 ir6Var = new ir6(m22758n());
-            this.f46670C0 = ir6Var;
-            m16941Q();
-            ir6Var.m12115f(this.f46671D0);
-        } else {
-            mq6 mq6Var = new mq6(m22758n());
-            this.f46670C0 = mq6Var;
-            m16941Q();
-            mq6Var.m15861h(this.f46671D0);
-        }
-        return this.f46670C0;
+    /* renamed from: a */
+    public final mq6 m17877a() {
+        mq6 mq6Var = new mq6();
+        mq6Var.f44726a = this.f47831b;
+        mq6Var.f44727b = this.f47833d;
+        mq6Var.f44728c = this.f47834e;
+        mq6Var.f44729d = this.f47835f;
+        mq6Var.f44730e = this.f47836g;
+        mq6Var.f44731f = this.f47837h;
+        return mq6Var;
     }
 
-    /* renamed from: Q */
-    public final void m16941Q() {
-        zr6 zr6Var = this.f46671D0;
-        if (zr6Var == null) {
-            Bundle bundle = this.f60106f;
-            if (bundle != null) {
-                zr6Var = zr6.m32599b(bundle.getBundle("selector"));
-                this.f46671D0 = zr6Var;
-            }
-            if (zr6Var == null) {
-                this.f46671D0 = zr6.f91238c;
-            }
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (!(obj instanceof nq6)) {
+            return false;
+        }
+        nq6 nq6Var = (nq6) obj;
+        return this.f47831b == nq6Var.f47831b && this.f47833d == nq6Var.f47833d && this.f47834e == nq6Var.f47834e && this.f47835f == nq6Var.f47835f && this.f47836g == nq6Var.f47836g && this.f47837h == nq6Var.f47837h;
     }
 
-    @Override // p000.qk4, android.content.ComponentCallbacks
-    public final void onConfigurationChanged(Configuration configuration) {
-        this.f60091V = true;
-        AbstractDialogC1138op abstractDialogC1138op = this.f46670C0;
-        if (abstractDialogC1138op == null) {
-            return;
-        }
-        if (!this.f46669B0) {
-            mq6 mq6Var = (mq6) abstractDialogC1138op;
-            mq6Var.getWindow().setLayout(moe.m15801a(mq6Var.getContext()), -2);
-        } else {
-            ir6 ir6Var = (ir6) abstractDialogC1138op;
-            Context context = ir6Var.f31072n;
-            ir6Var.getWindow().setLayout(!context.getResources().getBoolean(R.bool.is_tablet) ? -1 : moe.m15801a(context), context.getResources().getBoolean(R.bool.is_tablet) ? -2 : -1);
-        }
+    public final int hashCode() {
+        long j = this.f47831b;
+        int i = ((int) (j ^ (j >>> 32))) * 31;
+        long j2 = this.f47833d;
+        return ((((((((i + ((int) (j2 ^ (j2 >>> 32)))) * 31) + (this.f47834e ? 1 : 0)) * 31) + (this.f47835f ? 1 : 0)) * 31) + (this.f47836g ? 1 : 0)) * 31) + (this.f47837h ? 1 : 0);
     }
 }

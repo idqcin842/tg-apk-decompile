@@ -1,200 +1,225 @@
 package p000;
 
-import android.util.SparseArray;
-import android.view.View;
-import android.view.ViewGroup;
-import androidx.recyclerview.widget.RecyclerView;
+import android.os.Debug;
+import android.util.Log;
+import java.io.File;
+import java.io.FileOutputStream;
+import java.io.OutputStreamWriter;
+import java.util.Locale;
+import org.telegram.messenger.time.FastDateFormat;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public class u94 extends c16 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class u94 {
 
-    /* renamed from: I */
-    public final SparseArray f72519I;
+    /* renamed from: j */
+    public static volatile u94 f74821j;
 
-    /* renamed from: J */
-    public int f72520J;
+    /* renamed from: k */
+    public static long f74822k;
 
-    /* renamed from: K */
-    public int f72521K;
+    /* renamed from: a */
+    public OutputStreamWriter f74823a;
 
-    /* renamed from: L */
-    public int f72522L;
+    /* renamed from: b */
+    public FastDateFormat f74824b;
 
-    /* renamed from: M */
-    public int f72523M;
+    /* renamed from: c */
+    public FastDateFormat f74825c;
 
-    /* renamed from: N */
-    public final h49 f72524N;
+    /* renamed from: d */
+    public wl3 f74826d;
 
-    /* renamed from: O */
-    public boolean f72525O;
-
-    /* renamed from: P */
-    public boolean f72526P;
-
-    /* renamed from: Q */
-    public final boolean f72527Q;
-
-    /* renamed from: R */
-    public boolean f72528R;
-
-    /* renamed from: S */
-    public int f72529S;
-
-    /* renamed from: T */
-    public final boolean f72530T;
-
-    public u94(int i, int i2, h49 h49Var) {
-        super(1, false);
-        this.f72519I = new SparseArray();
-        this.f72520J = -1;
-        this.f72526P = true;
-        this.f72527Q = true;
-        this.f72530T = true;
-        this.f72524N = h49Var;
-        this.f72523M = i;
-    }
-
-    @Override // p000.u49
-    /* renamed from: O */
-    public final void mo26322O(View view) {
-        if (this.f72530T) {
-            h49 h49Var = this.f72524N;
-            View m1551G = h49Var.m1551G(view);
-            if ((m1551G == null ? null : h49Var.m1563U(m1551G)).m13006b() == m26312A() - 1) {
-                ((ViewGroup.MarginLayoutParams) ((v49) view.getLayoutParams())).height = Math.max(this.f72520J, 0);
-            }
-        }
-        super.mo26322O(view);
-    }
-
-    @Override // p000.u49
-    /* renamed from: P */
-    public final void mo25607P() {
-        this.f72519I.clear();
-        m26446o1();
-    }
-
-    @Override // p000.u49
-    /* renamed from: U */
-    public final void mo8225U(RecyclerView recyclerView, int i, int i2) {
-        m26446o1();
-    }
-
-    @Override // p000.u49
-    /* renamed from: V */
-    public final void mo8226V(RecyclerView recyclerView) {
-        this.f72519I.clear();
-        m26446o1();
-    }
-
-    @Override // p000.u49
-    /* renamed from: W */
-    public final void mo8227W(RecyclerView recyclerView, int i, int i2) {
-        m26446o1();
-    }
-
-    @Override // p000.u49
-    /* renamed from: X */
-    public final void mo8228X(RecyclerView recyclerView, int i, int i2) {
-        m26446o1();
-    }
-
-    @Override // p000.u49
-    /* renamed from: Y */
-    public final void mo25608Y() {
-        m26446o1();
-    }
-
-    @Override // p000.u49
-    /* renamed from: Z */
-    public final void mo8229Z(RecyclerView recyclerView, int i, int i2, Object obj) {
-        m26446o1();
-        m26446o1();
-    }
-
-    @Override // p000.u49
-    /* renamed from: c0 */
-    public final void mo25609c0(ye2 ye2Var, g59 g59Var, int i, int i2) {
-        int i3 = this.f72521K;
-        this.f72522L = View.MeasureSpec.getSize(i);
-        int size = View.MeasureSpec.getSize(i2);
-        this.f72521K = size;
-        if (i3 != size) {
-            m26446o1();
-        }
-        super.mo25609c0(ye2Var, g59Var, i, i2);
-    }
-
-    @Override // p000.c16, p000.u49
     /* renamed from: e */
-    public final boolean mo3490e() {
-        return this.f72527Q;
-    }
+    public File f74827e;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    /* renamed from: o1 */
-    public final void m26446o1() {
-        h49 h49Var;
-        m49 adapter;
-        if (this.f72521K <= 0 || (adapter = (h49Var = this.f72524N).getAdapter()) == null) {
+    /* renamed from: f */
+    public File f74828f;
+
+    /* renamed from: g */
+    public boolean f74829g;
+
+    /* renamed from: h */
+    public OutputStreamWriter f74830h;
+
+    /* renamed from: i */
+    public File f74831i;
+
+    /* renamed from: a */
+    public static void m28726a() {
+        File[] listFiles;
+        m28733h();
+        File m8822R0 = AbstractC0361gm.m8822R0();
+        if (m8822R0 == null || (listFiles = m8822R0.listFiles()) == null) {
             return;
         }
-        int mo408b = adapter.mo408b() - 1;
-        int i = 0;
-        int i2 = 0;
-        for (int i3 = this.f72525O; i3 < mo408b; i3++) {
-            int mo409d = adapter.mo409d(i3);
-            SparseArray sparseArray = this.f72519I;
-            j59 j59Var = (j59) sparseArray.get(mo409d, null);
-            if (j59Var == null) {
-                j59Var = adapter.m15304a(h49Var, mo409d);
-                View view = j59Var.f33188a;
-                sparseArray.put(mo409d, j59Var);
-                if (view.getLayoutParams() == null) {
-                    view.setLayoutParams(mo8231n());
-                }
+        for (File file : listFiles) {
+            if ((m28735j().f74827e == null || !file.getAbsolutePath().equals(m28735j().f74827e.getAbsolutePath())) && (m28735j().f74828f == null || !file.getAbsolutePath().equals(m28735j().f74828f.getAbsolutePath()))) {
+                m28735j();
+                file.delete();
             }
-            View view2 = j59Var.f33188a;
-            if (this.f72526P) {
-                adapter.mo410t(j59Var, i3);
-            }
-            v49 v49Var = (v49) view2.getLayoutParams();
-            view2.measure(u49.m26306s(mo3487d(), this.f72522L, this.f72209k, m26315D() + m26314C() + ((ViewGroup.MarginLayoutParams) v49Var).leftMargin + ((ViewGroup.MarginLayoutParams) v49Var).rightMargin, ((ViewGroup.MarginLayoutParams) v49Var).width), u49.m26306s(this.f72527Q, this.f72521K, this.f72210l, m26313B() + m26316E() + ((ViewGroup.MarginLayoutParams) v49Var).topMargin + ((ViewGroup.MarginLayoutParams) v49Var).bottomMargin, ((ViewGroup.MarginLayoutParams) v49Var).height));
-            i += view2.getMeasuredHeight();
-            if (i3 == 0) {
-                i2 = view2.getMeasuredHeight();
-            }
-            boolean z = this.f72528R;
-            int i4 = this.f72521K;
-            if (!z) {
-                if (i >= i4) {
-                    break;
-                }
-            } else {
-                if (i >= i4 + i2) {
-                    break;
-                }
-            }
-        }
-        boolean z2 = this.f72528R;
-        int i5 = this.f72529S;
-        int i6 = this.f72521K - i;
-        if (z2) {
-            this.f72520J = Math.max(i5, ((i6 - this.f72523M) - h49Var.getPaddingBottom()) + i2);
-        } else {
-            this.f72520J = Math.max(i5, (i6 - this.f72523M) - h49Var.getPaddingBottom());
         }
     }
 
-    public u94(int i, h49 h49Var) {
-        this.f72519I = new SparseArray();
-        this.f72520J = -1;
-        this.f72526P = true;
-        this.f72527Q = true;
-        this.f72530T = true;
-        this.f72524N = h49Var;
-        this.f72523M = i;
+    /* renamed from: b */
+    public static void m28727b(String str) {
+        if (uy0.f76835a) {
+            m28733h();
+            Log.d("tmessages", str);
+            if (m28735j().f74823a != null) {
+                m28735j().f74826d.m31119b(new cs2(str, (byte) 4));
+            }
+        }
+    }
+
+    /* renamed from: c */
+    public static void m28728c(boolean z) {
+        if (z || System.currentTimeMillis() - f74822k >= 30000) {
+            f74822k = System.currentTimeMillis();
+            try {
+                Debug.dumpHprofData(new File(AbstractC0361gm.m8822R0(), m28735j().f74824b.format(System.currentTimeMillis()) + "_heap.hprof").getAbsolutePath());
+            } catch (Exception e) {
+                m28732g(e);
+            }
+        }
+    }
+
+    /* renamed from: d */
+    public static void m28729d(String str) {
+        if (uy0.f76835a) {
+            m28733h();
+            Log.e("tmessages", str);
+            if (m28735j().f74823a != null) {
+                m28735j().f74826d.m31119b(new cs2(str, (byte) 3));
+            }
+        }
+    }
+
+    /* renamed from: e */
+    public static void m28730e(String str, Throwable th) {
+        if (uy0.f76835a) {
+            m28733h();
+            Log.e("tmessages", str, th);
+            if (m28735j().f74823a != null) {
+                m28735j().f74826d.m31119b(new vw3(str, th, (byte) 23));
+            }
+        }
+    }
+
+    /* renamed from: f */
+    public static void m28731f(Throwable th) {
+        m28732g(th);
+    }
+
+    /* renamed from: g */
+    public static void m28732g(Throwable th) {
+        if (uy0.f76835a) {
+            m28733h();
+            th.printStackTrace();
+            if (m28735j().f74823a != null) {
+                m28735j().f74826d.m31119b(new t94(th, (byte) 0));
+            } else {
+                th.printStackTrace();
+            }
+        }
+    }
+
+    /* renamed from: h */
+    public static void m28733h() {
+        m28735j().m28737k();
+    }
+
+    /* renamed from: i */
+    public static void m28734i(Throwable th) {
+        if (uy0.f76835a) {
+            if (th instanceof OutOfMemoryError) {
+                m28735j();
+                m28728c(false);
+            }
+            m28733h();
+            th.printStackTrace();
+            if (m28735j().f74823a != null) {
+                m28735j().f74826d.m31119b(new t94(th, (byte) 1));
+            } else {
+                th.printStackTrace();
+            }
+        }
+    }
+
+    /* renamed from: j */
+    public static u94 m28735j() {
+        u94 u94Var;
+        u94 u94Var2 = f74821j;
+        if (u94Var2 != null) {
+            return u94Var2;
+        }
+        synchronized (u94.class) {
+            u94Var = f74821j;
+            if (u94Var == null) {
+                u94Var = new u94();
+                u94Var.f74823a = null;
+                u94Var.f74824b = null;
+                u94Var.f74825c = null;
+                u94Var.f74826d = null;
+                u94Var.f74827e = null;
+                u94Var.f74828f = null;
+                u94Var.f74830h = null;
+                u94Var.f74831i = null;
+                f74821j = u94Var;
+                if (uy0.f76835a) {
+                    u94Var.m28737k();
+                }
+            }
+        }
+        return u94Var;
+    }
+
+    /* renamed from: l */
+    public static void m28736l(String str) {
+        if (uy0.f76835a) {
+            m28733h();
+            Log.w("tmessages", str);
+            if (m28735j().f74823a != null) {
+                m28735j().f74826d.m31119b(new cs2(str, (byte) 2));
+            }
+        }
+    }
+
+    /* renamed from: k */
+    public final void m28737k() {
+        File m8822R0;
+        if (this.f74829g) {
+            return;
+        }
+        Locale locale = Locale.US;
+        this.f74824b = FastDateFormat.getInstance("dd_MM_yyyy_HH_mm_ss.SSS", locale);
+        FastDateFormat fastDateFormat = FastDateFormat.getInstance("dd_MM_yyyy_HH_mm_ss", locale);
+        this.f74825c = fastDateFormat;
+        String format = fastDateFormat.format(System.currentTimeMillis());
+        try {
+            m8822R0 = AbstractC0361gm.m8822R0();
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+        if (m8822R0 == null) {
+            return;
+        }
+        this.f74827e = new File(m8822R0, format + ".txt");
+        this.f74831i = new File(m8822R0, format + "_mtproto.txt");
+        try {
+            this.f74826d = new wl3("logQueue");
+            this.f74827e.createNewFile();
+            OutputStreamWriter outputStreamWriter = new OutputStreamWriter(new FileOutputStream(this.f74827e));
+            this.f74823a = outputStreamWriter;
+            outputStreamWriter.write("-----start log " + format + "-----\n");
+            this.f74823a.flush();
+            OutputStreamWriter outputStreamWriter2 = new OutputStreamWriter(new FileOutputStream(this.f74831i));
+            this.f74830h = outputStreamWriter2;
+            outputStreamWriter2.write("-----start log " + format + "-----\n");
+            this.f74830h.flush();
+        } catch (Exception e2) {
+            e2.printStackTrace();
+        }
+        this.f74829g = true;
     }
 }

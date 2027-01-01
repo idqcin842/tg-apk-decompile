@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_payments_giveawayInfoResults_layer186;
-.super Lorg/telegram/tgnet/TLRPC$TL_payments_giveawayInfoResults;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lp3d;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -23,7 +23,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_payments_giveawayInfoResults;-><init>()V
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 2
     .line 3
@@ -45,7 +45,7 @@
     move-result v0
 
     .line 5
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$TL_payments_giveawayInfoResults;->flags:I
+    iput v0, p0, Lp3d;->flags:I
 
     .line 6
     .line 7
@@ -60,11 +60,11 @@
     move-result v0
 
     .line 12
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$TL_payments_giveawayInfoResults;->winner:Z
+    iput-boolean v0, p0, Lp3d;->winner:Z
 
     .line 13
     .line 14
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_payments_giveawayInfoResults;->flags:I
+    iget v0, p0, Lp3d;->flags:I
 
     .line 15
     .line 16
@@ -79,7 +79,7 @@
     move-result v0
 
     .line 21
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$TL_payments_giveawayInfoResults;->refunded:Z
+    iput-boolean v0, p0, Lp3d;->refunded:Z
 
     .line 22
     .line 23
@@ -91,11 +91,11 @@
     move-result v0
 
     .line 27
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$TL_payments_giveawayInfoResults;->start_date:I
+    iput v0, p0, Lp3d;->start_date:I
 
     .line 28
     .line 29
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_payments_giveawayInfoResults;->flags:I
+    iget v0, p0, Lp3d;->flags:I
 
     .line 30
     .line 31
@@ -119,7 +119,7 @@
     move-result-object v0
 
     .line 41
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_payments_giveawayInfoResults;->gift_code_slug:Ljava/lang/String;
+    iput-object v0, p0, Lp3d;->gift_code_slug:Ljava/lang/String;
 
     .line 42
     .line 43
@@ -132,7 +132,7 @@
     move-result v0
 
     .line 47
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$TL_payments_giveawayInfoResults;->finish_date:I
+    iput v0, p0, Lp3d;->finish_date:I
 
     .line 48
     .line 49
@@ -144,7 +144,7 @@
     move-result v0
 
     .line 53
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$TL_payments_giveawayInfoResults;->winners_count:I
+    iput v0, p0, Lp3d;->winners_count:I
 
     .line 54
     .line 55
@@ -156,7 +156,7 @@
     move-result p1
 
     .line 59
-    iput p1, p0, Lorg/telegram/tgnet/TLRPC$TL_payments_giveawayInfoResults;->activated_count:I
+    iput p1, p0, Lp3d;->activated_count:I
 
     .line 60
     .line 61
@@ -177,11 +177,11 @@
     .line 5
     .line 6
     .line 7
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_payments_giveawayInfoResults;->flags:I
+    iget v0, p0, Lp3d;->flags:I
 
     .line 8
     .line 9
-    iget-boolean v1, p0, Lorg/telegram/tgnet/TLRPC$TL_payments_giveawayInfoResults;->winner:Z
+    iget-boolean v1, p0, Lp3d;->winner:Z
 
     .line 10
     .line 11
@@ -196,14 +196,14 @@
     move-result v0
 
     .line 16
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$TL_payments_giveawayInfoResults;->flags:I
+    iput v0, p0, Lp3d;->flags:I
 
     .line 17
     .line 18
     const/4 v1, 0x2
 
     .line 19
-    iget-boolean v3, p0, Lorg/telegram/tgnet/TLRPC$TL_payments_giveawayInfoResults;->refunded:Z
+    iget-boolean v3, p0, Lp3d;->refunded:Z
 
     .line 20
     .line 21
@@ -215,7 +215,7 @@
     move-result v0
 
     .line 25
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$TL_payments_giveawayInfoResults;->flags:I
+    iput v0, p0, Lp3d;->flags:I
 
     .line 26
     .line 27
@@ -224,7 +224,7 @@
     .line 28
     .line 29
     .line 30
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_payments_giveawayInfoResults;->start_date:I
+    iget v0, p0, Lp3d;->start_date:I
 
     .line 31
     .line 32
@@ -233,7 +233,7 @@
     .line 33
     .line 34
     .line 35
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_payments_giveawayInfoResults;->flags:I
+    iget v0, p0, Lp3d;->flags:I
 
     .line 36
     .line 37
@@ -249,7 +249,7 @@
 
     .line 42
     .line 43
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_payments_giveawayInfoResults;->gift_code_slug:Ljava/lang/String;
+    iget-object v0, p0, Lp3d;->gift_code_slug:Ljava/lang/String;
 
     .line 44
     .line 45
@@ -259,7 +259,7 @@
     .line 47
     .line 48
     :cond_0
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_payments_giveawayInfoResults;->finish_date:I
+    iget v0, p0, Lp3d;->finish_date:I
 
     .line 49
     .line 50
@@ -268,7 +268,7 @@
     .line 51
     .line 52
     .line 53
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_payments_giveawayInfoResults;->winners_count:I
+    iget v0, p0, Lp3d;->winners_count:I
 
     .line 54
     .line 55
@@ -277,7 +277,7 @@
     .line 56
     .line 57
     .line 58
-    iget p0, p0, Lorg/telegram/tgnet/TLRPC$TL_payments_giveawayInfoResults;->activated_count:I
+    iget p0, p0, Lp3d;->activated_count:I
 
     .line 59
     .line 60

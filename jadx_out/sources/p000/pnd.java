@@ -1,15 +1,42 @@
 package p000;
 
-import android.os.Build;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class pnd {
+public final class pnd extends TLMethod {
+    public int add_offset;
+    public long hash;
+    public int limit;
+    public int max_id;
+    public int min_id;
+    public int offset_date;
+    public int offset_id;
+    public gub peer;
 
-    /* renamed from: a */
-    public static final int f57593a;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return h1d.TLdeserialize(inputSerializedData, i, z);
+    }
 
-    static {
-        f57593a = Build.VERSION.SDK_INT >= 31 ? 33554432 : 0;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.getHistory";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1143203525);
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.offset_id);
+        outputSerializedData.writeInt32(this.offset_date);
+        outputSerializedData.writeInt32(this.add_offset);
+        outputSerializedData.writeInt32(this.limit);
+        outputSerializedData.writeInt32(this.max_id);
+        outputSerializedData.writeInt32(this.min_id);
+        outputSerializedData.writeInt64(this.hash);
     }
 }

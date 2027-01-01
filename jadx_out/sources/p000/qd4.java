@@ -1,65 +1,35 @@
 package p000;
 
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import android.animation.ValueAnimator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class qd4 {
+public final /* synthetic */ class qd4 implements ValueAnimator.AnimatorUpdateListener {
 
     /* renamed from: a */
-    public final int f59537a;
+    public final /* synthetic */ byte f62635a;
 
     /* renamed from: b */
-    public final int f59538b;
+    public final /* synthetic */ xd4 f62636b;
 
-    /* renamed from: c */
-    public final String f59539c;
-
-    /* renamed from: d */
-    public final byte f59540d;
-
-    /* renamed from: e */
-    public final TLRPC.MessagesFilter f59541e;
-
-    /* renamed from: f */
-    public TLObject f59542f;
-
-    /* renamed from: g */
-    public od4 f59543g;
-
-    /* renamed from: h */
-    public boolean f59544h;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public qd4(int i, int i2, String str) {
-        this.f59544h = true;
-        this.f59537a = i;
-        this.f59539c = str;
-        this.f59541e = null;
-        this.f59540d = i2;
+    public /* synthetic */ qd4(xd4 xd4Var, byte b) {
+        this.f62635a = b;
+        this.f62636b = xd4Var;
     }
 
-    /* renamed from: a */
-    public final boolean m22639a() {
-        byte b = this.f59540d;
-        return b == 0 || b == 1 || b == 2 || b == 3 || b == 5;
-    }
-
-    /* renamed from: b */
-    public final boolean m22640b(qd4 qd4Var) {
-        if (this.f59540d != qd4Var.f59540d) {
-            return m22639a() && qd4Var.m22639a();
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+        byte b = this.f62635a;
+        xd4 xd4Var = this.f62636b;
+        switch (b) {
+            case 0:
+                xd4Var.f85689y = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                xd4Var.invalidate();
+                break;
+            default:
+                xd4Var.f85644H = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                xd4Var.invalidate();
+                break;
         }
-        return true;
-    }
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public qd4(int i, int i2, TLRPC.MessagesFilter messagesFilter, int i3) {
-        this.f59544h = true;
-        this.f59537a = i;
-        this.f59538b = i2;
-        this.f59541e = messagesFilter;
-        this.f59540d = i3;
     }
 }

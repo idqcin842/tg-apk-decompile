@@ -1,15 +1,21 @@
 package p000;
 
-import androidx.emoji2.text.EmojiCompatInitializer;
+import android.graphics.drawable.Drawable;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ps3 implements mz5 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public abstract class ps3 extends Drawable {
 
     /* renamed from: a */
-    public final /* synthetic */ fz5 f57890a;
+    public boolean f60952a = false;
 
-    public ps3(EmojiCompatInitializer emojiCompatInitializer, fz5 fz5Var) {
-        this.f57890a = fz5Var;
-    }
+    /* renamed from: b */
+    public int f60953b = TLObject.FLAG_28;
+
+    /* renamed from: a */
+    public abstract boolean mo24049a();
+
+    /* renamed from: b */
+    public abstract void mo24050b();
 }

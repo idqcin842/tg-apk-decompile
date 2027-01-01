@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/MusicPlayerReceiver;
 .super Landroid/content/BroadcastReceiver;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # direct methods
@@ -160,7 +160,7 @@
 
     .line 68
     .line 69
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 70
     .line 71
@@ -168,7 +168,7 @@
     move-result-object p0
 
     .line 73
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 74
     .line 75
@@ -176,11 +176,11 @@
     move-result-object p2
 
     .line 77
-    iget-object p2, p2, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p2, p2, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 78
     .line 79
-    invoke-virtual {p0, p2, p1}, Lorg/telegram/messenger/MediaController;->U(Lw07;Z)Z
+    invoke-virtual {p0, p2, p1}, Lorg/telegram/messenger/MediaController;->P(Lh27;Z)Z
 
     .line 80
     .line 81
@@ -189,7 +189,7 @@
 
     .line 83
     :cond_0
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 84
     .line 85
@@ -197,7 +197,7 @@
     move-result-object p0
 
     .line 87
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 88
     .line 89
@@ -205,11 +205,11 @@
     move-result-object p1
 
     .line 91
-    iget-object p1, p1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p1, p1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 92
     .line 93
-    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->V(Lw07;)Z
+    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->Q(Lh27;)Z
 
     .line 94
     .line 95
@@ -218,7 +218,7 @@
 
     .line 97
     :cond_1
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 98
     .line 99
@@ -226,7 +226,7 @@
     move-result-object p0
 
     .line 101
-    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->Y()V
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->T()V
 
     .line 102
     .line 103
@@ -235,7 +235,7 @@
 
     .line 105
     :cond_2
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 106
     .line 107
@@ -243,7 +243,7 @@
     move-result-object p0
 
     .line 109
-    invoke-virtual {p0, v0}, Lorg/telegram/messenger/MediaController;->X(Z)V
+    invoke-virtual {p0, v0}, Lorg/telegram/messenger/MediaController;->S(Z)V
 
     .line 110
     .line 111
@@ -252,7 +252,7 @@
 
     .line 113
     :cond_3
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 114
     .line 115
@@ -272,7 +272,7 @@
 
     .line 122
     .line 123
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 124
     .line 125
@@ -280,7 +280,7 @@
     move-result-object p0
 
     .line 127
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 128
     .line 129
@@ -288,11 +288,11 @@
     move-result-object p1
 
     .line 131
-    iget-object p1, p1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p1, p1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 132
     .line 133
-    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->V(Lw07;)Z
+    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->Q(Lh27;)Z
 
     .line 134
     .line 135
@@ -301,7 +301,7 @@
 
     .line 137
     :cond_4
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 138
     .line 139
@@ -309,7 +309,7 @@
     move-result-object p0
 
     .line 141
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 142
     .line 143
@@ -317,11 +317,11 @@
     move-result-object p2
 
     .line 145
-    iget-object p2, p2, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p2, p2, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 146
     .line 147
-    invoke-virtual {p0, p2, p1}, Lorg/telegram/messenger/MediaController;->U(Lw07;Z)Z
+    invoke-virtual {p0, p2, p1}, Lorg/telegram/messenger/MediaController;->P(Lh27;Z)Z
 
     .line 148
     .line 149
@@ -561,7 +561,7 @@
 
     .line 252
     :pswitch_0
-    sget-boolean p0, Lgba;->I0:Z
+    sget-boolean p0, Lgca;->J0:Z
 
     .line 253
     .line 254
@@ -569,7 +569,7 @@
 
     .line 255
     .line 256
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 257
     .line 258
@@ -577,7 +577,7 @@
     move-result-object p0
 
     .line 260
-    invoke-virtual {p0, v0}, Lorg/telegram/messenger/MediaController;->n0(I)V
+    invoke-virtual {p0, v0}, Lorg/telegram/messenger/MediaController;->j0(I)V
 
     .line 261
     .line 262
@@ -586,7 +586,7 @@
 
     .line 264
     :cond_8
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 265
     .line 266
@@ -594,7 +594,7 @@
     move-result-object p0
 
     .line 268
-    invoke-virtual {p0, v2}, Lorg/telegram/messenger/MediaController;->n0(I)V
+    invoke-virtual {p0, v2}, Lorg/telegram/messenger/MediaController;->j0(I)V
 
     .line 269
     .line 270
@@ -603,7 +603,7 @@
 
     .line 272
     :pswitch_1
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 273
     .line 274
@@ -611,7 +611,7 @@
     move-result-object p0
 
     .line 276
-    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->Y()V
+    invoke-virtual {p0}, Lorg/telegram/messenger/MediaController;->T()V
 
     .line 277
     .line 278
@@ -620,7 +620,7 @@
 
     .line 280
     :pswitch_2
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 281
     .line 282
@@ -628,7 +628,7 @@
     move-result-object p0
 
     .line 284
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 285
     .line 286
@@ -636,11 +636,11 @@
     move-result-object p1
 
     .line 288
-    iget-object p1, p1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p1, p1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 289
     .line 290
-    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->V(Lw07;)Z
+    invoke-virtual {p0, p1}, Lorg/telegram/messenger/MediaController;->Q(Lh27;)Z
 
     .line 291
     .line 292
@@ -649,7 +649,7 @@
 
     .line 294
     :pswitch_3
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 295
     .line 296
@@ -657,7 +657,7 @@
     move-result-object p0
 
     .line 298
-    invoke-virtual {p0, v0}, Lorg/telegram/messenger/MediaController;->X(Z)V
+    invoke-virtual {p0, v0}, Lorg/telegram/messenger/MediaController;->S(Z)V
 
     .line 299
     .line 300
@@ -666,7 +666,7 @@
 
     .line 302
     :pswitch_4
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 303
     .line 304
@@ -674,7 +674,7 @@
     move-result-object p0
 
     .line 306
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 307
     .line 308
@@ -682,11 +682,11 @@
     move-result-object p2
 
     .line 310
-    iget-object p2, p2, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p2, p2, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 311
     .line 312
-    invoke-virtual {p0, p2, p1}, Lorg/telegram/messenger/MediaController;->U(Lw07;Z)Z
+    invoke-virtual {p0, p2, p1}, Lorg/telegram/messenger/MediaController;->P(Lh27;Z)Z
 
     .line 313
     .line 314
@@ -695,7 +695,7 @@
 
     .line 316
     :pswitch_5
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 317
     .line 318
@@ -703,7 +703,7 @@
     move-result-object p0
 
     .line 320
-    invoke-virtual {p0, p1, p1, v0, v0}, Lorg/telegram/messenger/MediaController;->m(ZZZZ)V
+    invoke-virtual {p0, p1, p1, v0, v0}, Lorg/telegram/messenger/MediaController;->l(ZZZZ)V
 
     .line 321
     .line 322
@@ -712,7 +712,7 @@
 
     .line 324
     :pswitch_6
-    sget p0, Lgba;->N0:I
+    sget p0, Lgca;->O0:I
 
     .line 325
     .line 326
@@ -722,7 +722,7 @@
     rem-int/2addr p0, v1
 
     .line 328
-    invoke-static {p0}, Lgba;->E(I)V
+    invoke-static {p0}, Lgca;->G(I)V
 
     .line 329
     .line 330

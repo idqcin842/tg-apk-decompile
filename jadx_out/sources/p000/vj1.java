@@ -1,115 +1,62 @@
 package p000;
 
-import android.content.DialogInterface;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class vj1 implements Runnable {
+public final /* synthetic */ class vj1 implements dr2 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f76180a;
+    public final /* synthetic */ byte f79127a;
 
     /* renamed from: b */
-    public final /* synthetic */ vr1 f76181b;
+    public final /* synthetic */ pr1 f79128b;
 
-    /* renamed from: c */
-    public final /* synthetic */ DialogC1536sd[] f76182c;
-
-    /* renamed from: d */
-    public final /* synthetic */ int f76183d;
-
-    public /* synthetic */ vj1(vr1 vr1Var, DialogC1536sd[] dialogC1536sdArr, int i, byte b) {
-        this.f76180a = b;
-        this.f76181b = vr1Var;
-        this.f76182c = dialogC1536sdArr;
-        this.f76183d = i;
+    public /* synthetic */ vj1(pr1 pr1Var, byte b) {
+        this.f79127a = b;
+        this.f79128b = pr1Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f76180a;
-        final int i = this.f76183d;
-        DialogC1536sd[] dialogC1536sdArr = this.f76182c;
-        final vr1 vr1Var = this.f76181b;
-        final byte b2 = 0;
-        switch (b) {
+    @Override // p000.dr2
+    public final void accept(Object obj) {
+        switch (this.f79127a) {
             case 0:
-                DialogC1536sd dialogC1536sd = dialogC1536sdArr[0];
-                if (dialogC1536sd != null) {
-                    final byte b3 = 1;
-                    dialogC1536sd.setOnCancelListener(new DialogInterface.OnCancelListener() { // from class: ek1
-                        @Override // android.content.DialogInterface.OnCancelListener
-                        public final void onCancel(DialogInterface dialogInterface) {
-                            byte b4 = b3;
-                            int i2 = i;
-                            vr1 vr1Var2 = vr1Var;
-                            switch (b4) {
-                                case 0:
-                                    vr1Var2.getConnectionsManager().cancelRequest(i2, true);
-                                    break;
-                                case 1:
-                                    vr1Var2.getConnectionsManager().cancelRequest(i2, true);
-                                    break;
-                                default:
-                                    vr1Var2.getConnectionsManager().cancelRequest(i2, true);
-                                    break;
-                            }
-                        }
-                    });
-                    vr1Var.showDialog(dialogC1536sdArr[0]);
+                Integer num = (Integer) obj;
+                int intValue = num.intValue();
+                pr1 pr1Var = this.f79128b;
+                if (intValue != 0) {
+                    pr1Var.m23561Cd(true);
+                    pr1Var.mo9330l(num.intValue(), 0, false, 0, true, 0);
+                    break;
+                } else {
+                    pr1Var.f60156E1 = 0;
+                    pr1Var.m23561Cd(true);
+                    pr1Var.getMessagesController().m25585G3(pr1Var.f60718q6, pr1Var.mo9327d());
                     break;
                 }
-                break;
             case 1:
-                DialogC1536sd dialogC1536sd2 = dialogC1536sdArr[0];
-                if (dialogC1536sd2 != null) {
-                    dialogC1536sd2.setOnCancelListener(new DialogInterface.OnCancelListener() { // from class: ek1
-                        @Override // android.content.DialogInterface.OnCancelListener
-                        public final void onCancel(DialogInterface dialogInterface) {
-                            byte b4 = b2;
-                            int i2 = i;
-                            vr1 vr1Var2 = vr1Var;
-                            switch (b4) {
-                                case 0:
-                                    vr1Var2.getConnectionsManager().cancelRequest(i2, true);
-                                    break;
-                                case 1:
-                                    vr1Var2.getConnectionsManager().cancelRequest(i2, true);
-                                    break;
-                                default:
-                                    vr1Var2.getConnectionsManager().cancelRequest(i2, true);
-                                    break;
-                            }
-                        }
-                    });
-                    vr1Var.showDialog(dialogC1536sdArr[0]);
+                Integer num2 = (Integer) obj;
+                int intValue2 = num2.intValue();
+                pr1 pr1Var2 = this.f79128b;
+                if (intValue2 != 0) {
+                    int i = pr1Var2.f60170F1 - 1;
+                    pr1Var2.f60170F1 = i;
+                    if (i <= 0) {
+                        pr1Var2.getMessagesController().m25578F3(pr1Var2.f60718q6, pr1Var2.mo9327d());
+                    }
+                    pr1Var2.m23552Bd(true);
+                    pr1Var2.mo9330l(num2.intValue(), 0, false, 0, true, 0);
+                    break;
+                } else {
+                    pr1Var2.f60170F1 = 0;
+                    pr1Var2.m23552Bd(true);
+                    pr1Var2.getMessagesController().m25578F3(pr1Var2.f60718q6, pr1Var2.mo9327d());
                     break;
                 }
-                break;
             default:
-                DialogC1536sd dialogC1536sd3 = dialogC1536sdArr[0];
-                if (dialogC1536sd3 != null) {
-                    final byte b4 = 2;
-                    dialogC1536sd3.setOnCancelListener(new DialogInterface.OnCancelListener() { // from class: ek1
-                        @Override // android.content.DialogInterface.OnCancelListener
-                        public final void onCancel(DialogInterface dialogInterface) {
-                            byte b42 = b4;
-                            int i2 = i;
-                            vr1 vr1Var2 = vr1Var;
-                            switch (b42) {
-                                case 0:
-                                    vr1Var2.getConnectionsManager().cancelRequest(i2, true);
-                                    break;
-                                case 1:
-                                    vr1Var2.getConnectionsManager().cancelRequest(i2, true);
-                                    break;
-                                default:
-                                    vr1Var2.getConnectionsManager().cancelRequest(i2, true);
-                                    break;
-                            }
-                        }
-                    });
-                    vr1Var.showDialog(dialogC1536sdArr[0]);
+                boolean booleanValue = ((Boolean) obj).booleanValue();
+                pr1 pr1Var3 = this.f79128b;
+                pr1Var3.f60134C7 = booleanValue;
+                if (!booleanValue) {
+                    pr1Var3.m23761X6();
                     break;
                 }
                 break;

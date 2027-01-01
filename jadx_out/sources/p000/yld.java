@@ -1,63 +1,56 @@
 package p000;
 
-import p003j$.util.Objects;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class yld extends tid {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class yld extends TLMethod {
+    public int expire_date;
+    public int flags;
+    public boolean legacy_revoke_permanent;
+    public gub peer;
+    public boolean request_needed;
+    public kfc subscription_pricing;
+    public String title;
+    public int usage_limit;
 
-    /* renamed from: w */
-    public static final yld f87669w = new yld(0, new Object[0]);
-
-    /* renamed from: r */
-    public final transient Object[] f87670r;
-
-    /* renamed from: s */
-    public final transient int f87671s;
-
-    public yld(int i, Object[] objArr) {
-        super((byte) 4);
-        this.f87670r = objArr;
-        this.f87671s = i;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return oob.TLdeserialize(inputSerializedData, i, z);
     }
 
-    @Override // java.util.List
-    public final Object get(int i) {
-        lze.m15239a(i, this.f87671s);
-        Object obj = this.f87670r[i];
-        Objects.requireNonNull(obj);
-        return obj;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.exportChatInvite";
     }
 
-    @Override // p000.tid, p000.y0d
-    /* renamed from: p */
-    public final int mo3703p(Object[] objArr) {
-        Object[] objArr2 = this.f87670r;
-        int i = this.f87671s;
-        System.arraycopy(objArr2, 0, objArr, 0, i);
-        return i;
-    }
-
-    @Override // p000.y0d
-    /* renamed from: q */
-    public final int mo6749q() {
-        return this.f87671s;
-    }
-
-    @Override // p000.y0d
-    /* renamed from: s */
-    public final int mo2557s() {
-        return 0;
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
-    public final int size() {
-        return this.f87671s;
-    }
-
-    @Override // p000.y0d
-    /* renamed from: v */
-    public final Object[] mo6750v() {
-        return this.f87670r;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1537876336);
+        int flag = TLObject.setFlag(this.flags, 4, this.legacy_revoke_permanent);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 8, this.request_needed);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 16, this.title != null);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 32, this.subscription_pricing != null);
+        this.flags = flag4;
+        outputSerializedData.writeInt32(flag4);
+        this.peer.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeInt32(this.expire_date);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeInt32(this.usage_limit);
+        }
+        if (TLObject.hasFlag(this.flags, 16)) {
+            outputSerializedData.writeString(this.title);
+        }
+        if (TLObject.hasFlag(this.flags, 32)) {
+            this.subscription_pricing.serializeToStream(outputSerializedData);
+        }
     }
 }

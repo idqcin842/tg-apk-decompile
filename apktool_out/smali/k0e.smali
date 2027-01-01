@@ -1,94 +1,143 @@
 .class public final Lk0e;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Llo7;
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# static fields
-.field public static final a:Lk0e;
+# instance fields
+.field public bytes:Lorg/telegram/tgnet/NativeByteBuffer;
 
+.field public file_id:J
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.field public file_part:I
 
-    .line 1
-    new-instance v0, Lk0e;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    sput-object v0, Lk0e;->a:Lk0e;
-
-    .line 7
-    .line 8
-    new-instance v0, Lq7d;
-
-    .line 9
-    .line 10
-    const/4 v1, 0x1
-
-    .line 11
-    invoke-direct {v0, v1}, Lq7d;-><init>(I)V
-
-    .line 12
-    .line 13
-    .line 14
-    const-class v1, Lr8d;
-
-    .line 15
-    .line 16
-    invoke-static {v1, v0}, Leqb;->n(Ljava/lang/Class;Lq7d;)Ljava/util/HashMap;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object v0
-
-    .line 20
-    invoke-static {v0}, Leqb;->x(Ljava/util/HashMap;)V
-
-    .line 21
-    .line 22
-    .line 23
-    return-void
-.end method
+.field public file_total_parts:I
 
 
 # virtual methods
-.method public final synthetic a(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 0
+.method public final deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+    .locals 1
 
     .line 1
-    if-nez p1, :cond_0
+    new-instance p0, Lq4d;
 
     .line 2
     .line 3
-    check-cast p2, Lmo7;
+    const/16 v0, 0x19
 
     .line 4
     .line 5
-    const/4 p0, 0x0
+    invoke-direct {p0, v0}, Lq4d;-><init>(B)V
 
     .line 6
-    throw p0
-
     .line 7
-    :cond_0
-    new-instance p0, Ljava/lang/ClassCastException;
+    .line 8
+    invoke-static {p1, p2, p3, p0}, Lorg/telegram/tgnet/TLEnumObject;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZLorg/telegram/tgnet/Vector$TLDeserializer;)Lorg/telegram/tgnet/TLEnumObject;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p0
+
+    .line 12
+    return-object p0
+.end method
+
+.method public final freeResources()V
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Lorg/telegram/tgnet/TLObject;->disableFree:Z
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    iget-object v0, p0, Lk0e;->bytes:Lorg/telegram/tgnet/NativeByteBuffer;
+
+    .line 6
+    .line 7
+    if-eqz v0, :cond_0
 
     .line 8
     .line 9
-    invoke-direct {p0}, Ljava/lang/ClassCastException;-><init>()V
+    invoke-virtual {v0}, Lorg/telegram/tgnet/NativeByteBuffer;->reuse()V
 
     .line 10
     .line 11
     .line 12
-    throw p0
+    const/4 v0, 0x0
+
+    .line 13
+    iput-object v0, p0, Lk0e;->bytes:Lorg/telegram/tgnet/NativeByteBuffer;
+
+    .line 14
+    .line 15
+    :cond_0
+    return-void
+.end method
+
+.method public final getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "upload.saveBigFilePart"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 2
+
+    .line 1
+    const v0, -0x218498c3
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-wide v0, p0, Lk0e;->file_id:J
+
+    .line 8
+    .line 9
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
+
+    .line 10
+    .line 11
+    .line 12
+    iget v0, p0, Lk0e;->file_part:I
+
+    .line 13
+    .line 14
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 15
+    .line 16
+    .line 17
+    iget v0, p0, Lk0e;->file_total_parts:I
+
+    .line 18
+    .line 19
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 20
+    .line 21
+    .line 22
+    iget-object p0, p0, Lk0e;->bytes:Lorg/telegram/tgnet/NativeByteBuffer;
+
+    .line 23
+    .line 24
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeByteBuffer(Lorg/telegram/tgnet/NativeByteBuffer;)V
+
+    .line 25
+    .line 26
+    .line 27
+    return-void
 .end method

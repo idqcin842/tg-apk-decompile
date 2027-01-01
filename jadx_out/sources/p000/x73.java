@@ -1,40 +1,38 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.util.concurrent.Executor;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class x73 implements vbb {
+public final class x73 extends z14 implements Executor {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f82804a;
+    /* renamed from: c */
+    public static final x73 f85106c = new x73();
 
-    /* renamed from: b */
-    public final /* synthetic */ Object f82805b;
+    /* renamed from: d */
+    public static final zu2 f85107d;
 
-    public /* synthetic */ x73(Object obj, byte b) {
-        this.f82804a = b;
-        this.f82805b = obj;
+    static {
+        mte mteVar = mte.f44980c;
+        int i = zdb.f93203a;
+        if (64 >= i) {
+            i = 64;
+        }
+        f85107d = mteVar.mo17119f(ukh.m29186b(i, 12, "kotlinx.coroutines.io.parallelism"));
     }
 
-    @Override // p000.vbb
-    public final Object get() {
-        byte b = this.f82804a;
-        Object obj = this.f82805b;
-        switch (b) {
-            case 0:
-                try {
-                    return (tv6) ((Class) obj).getConstructor(null).newInstance(null);
-                } catch (Exception e) {
-                    so9.m24858m(e);
-                    return null;
-                }
-            case 1:
-                return (u73) obj;
-            case 2:
-                return (a93) obj;
-            case 3:
-                return (e83) obj;
-            default:
-                return (lo9) obj;
-        }
+    @Override // java.io.Closeable, java.lang.AutoCloseable
+    public final void close() {
+        throw new IllegalStateException("Cannot be invoked on Dispatchers.IO");
+    }
+
+    @Override // java.util.concurrent.Executor
+    public final void execute(Runnable runnable) {
+        mo149d(hz3.f28604a, runnable);
+    }
+
+    @Override // p000.zu2
+    public final String toString() {
+        return "Dispatchers.IO";
     }
 }

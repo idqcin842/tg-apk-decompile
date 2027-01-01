@@ -1,29 +1,25 @@
 package p000;
 
-import android.content.Context;
 import android.view.View;
+import java.io.Serializable;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class rl2 extends f4c {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class rl2 implements rwe, ar7 {
 
-    /* renamed from: b */
-    public static final /* synthetic */ int f63774b = 0;
+    /* renamed from: a */
+    public final /* synthetic */ vl2 f66684a;
 
-    static {
-        f4c.m7194h(new rl2());
+    @Override // p000.ar7
+    /* renamed from: P1 */
+    public final oof mo1378P1(View view, oof oofVar) {
+        this.f66684a.m30169g0(oofVar.f51419a.mo7318f(519).f41223d);
+        return oof.f51418b;
     }
 
-    @Override // p000.f4c
-    /* renamed from: b */
-    public final void mo477b(View view, g4c g4cVar, boolean z, p5c p5cVar, u5c u5cVar) {
-        long j = g4cVar.f20484C;
-        ((sl2) view).m24789a((int) j, (int) (j >>> 32), g4cVar.f20500k, g4cVar.f20502m, g4cVar.f20504o, g4cVar.f20507r);
-    }
-
-    @Override // p000.f4c
-    /* renamed from: d */
-    public final View mo479d(Context context, h49 h49Var, int i, ckb ckbVar) {
-        return new sl2(ckbVar, context, false);
+    @Override // p000.rwe
+    /* renamed from: k */
+    public final void mo5186k(Object obj, Object obj2, Number number, Serializable serializable, Serializable serializable2) {
+        this.f66684a.m30170h0((tre) obj);
     }
 }

@@ -24,155 +24,161 @@ import java.util.Map;
 import org.telegram.messenger.AbstractApplicationC1159a;
 import org.telegram.messenger.Utilities;
 import org.telegram.messenger.web.R;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
 import org.telegram.p006ui.ActionBar.ActionBarLayout;
 import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
 import org.telegram.tgnet.ConnectionsManager;
 import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_account;
-import p000.AbstractC1097nl;
-import p000.AbstractC1579tj;
-import p000.C1104ns;
-import p000.DialogC1536sd;
-import p000.ame;
-import p000.bn7;
-import p000.d97;
-import p000.e7c;
-import p000.ehb;
-import p000.elb;
-import p000.f84;
-import p000.flb;
-import p000.gba;
-import p000.gkb;
-import p000.glb;
-import p000.h49;
-import p000.ha2;
-import p000.ho6;
-import p000.ib3;
-import p000.ic2;
-import p000.in7;
-import p000.jh5;
-import p000.jn7;
-import p000.km7;
-import p000.kn7;
-import p000.lhb;
-import p000.lm7;
-import p000.lo5;
-import p000.ls2;
-import p000.p37;
-import p000.p97;
-import p000.pt6;
-import p000.qa7;
-import p000.qr2;
-import p000.r30;
+import p000.AbstractC0361gm;
+import p000.AbstractC1059mk;
+import p000.C0368gt;
+import p000.DialogC1643ve;
+import p000.a5e;
+import p000.a9e;
+import p000.ap7;
+import p000.b9d;
+import p000.b9e;
+import p000.dc7;
+import p000.dq6;
+import p000.e42;
+import p000.f57;
+import p000.fk6;
+import p000.gbd;
+import p000.gca;
+import p000.gr5;
+import p000.hd7;
+import p000.hp7;
+import p000.ia2;
+import p000.ie5;
+import p000.ioc;
+import p000.ip7;
+import p000.j9d;
+import p000.jo7;
+import p000.jp7;
+import p000.kjb;
+import p000.ko7;
+import p000.kr3;
+import p000.mhc;
+import p000.ms2;
+import p000.n6e;
+import p000.o59;
+import p000.pad;
 import p000.ra7;
-import p000.s76;
-import p000.sb7;
-import p000.tx4;
-import p000.vk7;
-import p000.w37;
-import p000.wp3;
-import p000.ws6;
+import p000.rh6;
+import p000.rj5;
+import p000.sue;
+import p000.t4e;
+import p000.tm7;
+import p000.tr2;
+import p000.u87;
+import p000.u94;
+import p000.uc3;
+import p000.v75;
+import p000.w47;
+import p000.w7e;
+import p000.wa7;
+import p000.wb1;
+import p000.wo7;
+import p000.x96;
 import p000.xm7;
-import p000.yb5;
-import p000.yib;
-import p000.zk7;
+import p000.z8e;
+import p000.zch;
 import p003j$.util.Comparator$CC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public class NotificationsSettingsActivity extends AbstractC1227e implements vk7 {
-
-    /* renamed from: E */
-    public int f52722E;
-
-    /* renamed from: F */
-    public int f52723F;
-
-    /* renamed from: G */
-    public int f52724G;
+public class NotificationsSettingsActivity extends AbstractC1224e implements tm7 {
 
     /* renamed from: H */
-    public int f52725H;
+    public int f54602H;
 
     /* renamed from: I */
-    public int f52726I;
+    public int f54603I;
 
     /* renamed from: J */
-    public int f52727J;
+    public int f54604J;
 
     /* renamed from: K */
-    public int f52728K;
+    public int f54605K;
 
     /* renamed from: L */
-    public int f52729L;
+    public int f54606L;
 
     /* renamed from: M */
-    public int f52730M;
+    public int f54607M;
 
     /* renamed from: N */
-    public int f52731N;
+    public int f54608N;
 
     /* renamed from: O */
-    public int f52732O;
+    public int f54609O;
 
     /* renamed from: P */
-    public int f52733P;
+    public int f54610P;
 
     /* renamed from: Q */
-    public int f52734Q;
+    public int f54611Q;
 
     /* renamed from: R */
-    public int f52735R;
+    public int f54612R;
 
     /* renamed from: S */
-    public int f52736S;
+    public int f54613S;
 
     /* renamed from: T */
-    public int f52737T;
+    public int f54614T;
 
     /* renamed from: U */
-    public int f52738U;
+    public int f54615U;
 
     /* renamed from: V */
-    public int f52739V;
+    public int f54616V;
 
     /* renamed from: W */
-    public boolean f52740W;
+    public int f54617W;
 
     /* renamed from: X */
-    public boolean f52741X;
+    public int f54618X;
 
     /* renamed from: Y */
-    public boolean f52742Y;
+    public int f54619Y;
+
+    /* renamed from: Z */
+    public boolean f54620Z;
 
     /* renamed from: a */
-    public h49 f52743a;
+    public o59 f54621a;
+
+    /* renamed from: a0 */
+    public boolean f54622a0;
     private int accountsAllRow;
 
     /* renamed from: b */
-    public boolean f52744b;
+    public boolean f54623b;
+
+    /* renamed from: b0 */
+    public boolean f54624b0;
     private int badgeNumberMessagesRow;
     private int badgeNumberMutedRow;
     private int badgeNumberShowRow;
 
     /* renamed from: c */
-    public r30 f52745c;
+    public e42 f54625c;
     private int channelsRow;
     private int contactJoinedRow;
 
     /* renamed from: d */
-    public ArrayList f52746d;
+    public ArrayList f54626d;
 
     /* renamed from: e */
-    public ArrayList f52747e;
+    public ArrayList f54627e;
 
     /* renamed from: f */
-    public ArrayList f52748f;
+    public ArrayList f54628f;
     private int groupRow;
 
     /* renamed from: h */
-    public ArrayList f52749h;
+    public ArrayList f54629h;
     private int inappPreviewRow;
     private int inappPriorityRow;
     private int inappSoundRow;
@@ -180,91 +186,389 @@ public class NotificationsSettingsActivity extends AbstractC1227e implements vk7
     private int inchatSoundRow;
 
     /* renamed from: n */
-    public ArrayList f52750n;
+    public ArrayList f54630n;
     private int pinnedMessageRow;
     private int privateRow;
 
     /* renamed from: r */
-    public int f52751r;
+    public int f54631r;
     private int reactionsRow;
     private int resetNotificationsRow;
 
     /* renamed from: s */
-    public int f52752s;
+    public int f54632s;
     private int storiesRow;
 
     /* renamed from: w */
-    public int f52753w;
+    public int f54633w;
 
     /* renamed from: x */
-    public int f52754x;
+    public int f54634x;
 
     /* renamed from: y */
-    public int f52755y;
+    public int f54635y;
 
     public NotificationsSettingsActivity() {
         super(null);
-        this.f52744b = false;
-        this.f52746d = null;
-        this.f52747e = null;
-        this.f52748f = null;
-        this.f52749h = null;
-        this.f52750n = null;
-        this.f52739V = 0;
+        this.f54623b = false;
+        this.f54626d = null;
+        this.f54627e = null;
+        this.f54628f = null;
+        this.f54629h = null;
+        this.f54630n = null;
+        this.f54619Y = 0;
     }
 
-    /* renamed from: A0 */
-    public final void m19592A0() {
-        getMessagesController().getClass();
-        this.f52744b = false;
-        SharedPreferences.Editor edit = d97.m5125s1(this.currentAccount).f11887Z3.edit();
-        edit.clear();
-        edit.commit();
-        this.f52747e.clear();
-        this.f52746d.clear();
-        this.f52745c.mo2207f();
-        if (getParentActivity() != null) {
-            Toast.makeText(getParentActivity(), s76.m24195M0(2131745766, "ResetNotificationsText"), 0).show();
-        }
-        sb7 messagesStorage = getMessagesStorage();
-        messagesStorage.f66098a.m10678b(new p97(messagesStorage, (byte) 13));
-    }
-
-    /* renamed from: B0 */
-    public final /* synthetic */ void m19593B0() {
-        if (this.f52744b) {
+    /* JADX WARN: Removed duplicated region for block: B:22:0x05cb  */
+    /* JADX WARN: Removed duplicated region for block: B:25:? A[RETURN, SYNTHETIC] */
+    /* renamed from: H0 */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final void m20614H0(float f, int i, View view) {
+        int i2;
+        boolean m31238v;
+        ArrayList arrayList;
+        ArrayList arrayList2;
+        ArrayList arrayList3;
+        String m31720G;
+        ArrayList arrayList4;
+        if (getParentActivity() == null) {
             return;
         }
-        this.f52744b = true;
-        ConnectionsManager.getInstance(this.currentAccount).sendRequest(new TL_account.resetNotifySettings(), new tx4(this, (byte) 17));
-    }
-
-    /* renamed from: C0 */
-    public final void m19594C0(int i, int i2) {
-        d97.m5125s1(this.currentAccount).f11887Z3.edit().putInt("repeat_messages", i2 != 1 ? i2 == 2 ? 10 : i2 == 3 ? 30 : i2 == 4 ? 60 : i2 == 5 ? zk7.f90520D1 : i2 == 6 ? zk7.f90599O3 : 0 : 5).commit();
-        this.f52742Y = true;
-        this.f52745c.mo6828g(i);
-    }
-
-    /* renamed from: D0 */
-    public final /* synthetic */ void m19595D0(ArrayList arrayList, ArrayList arrayList2, ArrayList arrayList3, ArrayList arrayList4, ArrayList arrayList5, ArrayList arrayList6, ArrayList arrayList7, ArrayList arrayList8, ls2 ls2Var) {
-        d97.m5125s1(this.currentAccount).m5352k4(arrayList, true);
-        d97.m5125s1(this.currentAccount).m5310d4(arrayList2, true);
-        d97.m5125s1(this.currentAccount).m5335h4(arrayList3);
-        this.f52746d = arrayList4;
-        this.f52747e = arrayList5;
-        this.f52748f = arrayList6;
-        this.f52749h = arrayList7;
-        this.f52750n = arrayList8;
-        r30 r30Var = this.f52745c;
-        if (r30Var != null) {
-            r30Var.mo6828g(this.privateRow);
-            this.f52745c.mo6828g(this.groupRow);
-            this.f52745c.mo6828g(this.channelsRow);
-            this.f52745c.mo6828g(this.storiesRow);
+        int i3 = this.privateRow;
+        byte b = 2;
+        Parcelable parcelable = null;
+        parcelable = null;
+        byte b2 = 1;
+        boolean z = false;
+        z = false;
+        z = false;
+        z = false;
+        z = false;
+        z = false;
+        z = false;
+        if (i != i3 && i != this.groupRow && i != this.channelsRow && i != this.storiesRow && i != this.reactionsRow) {
+            if (i == this.f54607M) {
+                try {
+                    SharedPreferences sharedPreferences = ra7.m25539w1(this.currentAccount).f65485c4;
+                    Intent intent = new Intent("android.intent.action.RINGTONE_PICKER");
+                    intent.putExtra("android.intent.extra.ringtone.TYPE", 1);
+                    intent.putExtra("android.intent.extra.ringtone.SHOW_DEFAULT", true);
+                    intent.putExtra("android.intent.extra.ringtone.SHOW_SILENT", true);
+                    intent.putExtra("android.intent.extra.ringtone.DEFAULT_URI", RingtoneManager.getDefaultUri(1));
+                    Uri uri = Settings.System.DEFAULT_RINGTONE_URI;
+                    String path = uri != null ? uri.getPath() : null;
+                    String string = sharedPreferences.getString("CallsRingtonePath", path);
+                    if (string != null && !string.equals("NoSound")) {
+                        parcelable = string.equals(path) ? uri : Uri.parse(string);
+                    }
+                    intent.putExtra("android.intent.extra.ringtone.EXISTING_URI", parcelable);
+                    startActivityForResult(intent, i);
+                } catch (Exception e) {
+                    u94.m28732g(e);
+                }
+            } else if (i == this.resetNotificationsRow) {
+                AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(getParentActivity());
+                alertDialog$Builder.f52302a.f78612V = x96.m31732M0(2131745656, "ResetNotificationsAlertTitle");
+                alertDialog$Builder.f52302a.f78616X = x96.m31732M0(2131745657, "ResetNotificationsAlert");
+                alertDialog$Builder.m19728j(x96.m31732M0(2131745679, "Reset"), new hp7(this));
+                alertDialog$Builder.m19725g(x96.m31732M0(2131752532, "Cancel"), null);
+                DialogC1643ve dialogC1643ve = alertDialog$Builder.f52302a;
+                showDialog(dialogC1643ve);
+                TextView textView = (TextView) dialogC1643ve.m30057d(-1);
+                if (textView != null) {
+                    z8e.m33887W(textView, w7e.f81777k7, null);
+                }
+            } else if (i == this.inappSoundRow) {
+                SharedPreferences sharedPreferences2 = ra7.m25539w1(this.currentAccount).f65485c4;
+                SharedPreferences.Editor edit = sharedPreferences2.edit();
+                z = sharedPreferences2.getBoolean("EnableInAppSounds", true);
+                edit.putBoolean("EnableInAppSounds", !z);
+                edit.commit();
+            } else if (i == this.inappVibrateRow) {
+                SharedPreferences sharedPreferences3 = ra7.m25539w1(this.currentAccount).f65485c4;
+                SharedPreferences.Editor edit2 = sharedPreferences3.edit();
+                z = sharedPreferences3.getBoolean("EnableInAppVibrate", true);
+                edit2.putBoolean("EnableInAppVibrate", !z);
+                edit2.commit();
+            } else if (i == this.inappPreviewRow) {
+                SharedPreferences sharedPreferences4 = ra7.m25539w1(this.currentAccount).f65485c4;
+                SharedPreferences.Editor edit3 = sharedPreferences4.edit();
+                z = sharedPreferences4.getBoolean("EnableInAppPreview", true);
+                edit3.putBoolean("EnableInAppPreview", !z);
+                edit3.commit();
+            } else if (i == this.inchatSoundRow) {
+                SharedPreferences sharedPreferences5 = ra7.m25539w1(this.currentAccount).f65485c4;
+                SharedPreferences.Editor edit4 = sharedPreferences5.edit();
+                z = sharedPreferences5.getBoolean("EnableInChatSound", true);
+                boolean z2 = !z;
+                edit4.putBoolean("EnableInChatSound", z2);
+                edit4.commit();
+                getNotificationsController().f83431Q = z2;
+            } else if (i == this.inappPriorityRow) {
+                SharedPreferences sharedPreferences6 = ra7.m25539w1(this.currentAccount).f65485c4;
+                SharedPreferences.Editor edit5 = sharedPreferences6.edit();
+                z = sharedPreferences6.getBoolean("EnableInAppPopup", true);
+                edit5.putBoolean("EnableInAppPopup", !z);
+                edit5.commit();
+            } else if (i == this.contactJoinedRow) {
+                SharedPreferences sharedPreferences7 = ra7.m25539w1(this.currentAccount).f65485c4;
+                SharedPreferences.Editor edit6 = sharedPreferences7.edit();
+                z = sharedPreferences7.getBoolean("EnableContactJoined", true);
+                ra7.m25539w1(this.currentAccount);
+                edit6.putBoolean("EnableContactJoined", !z);
+                edit6.commit();
+                gbd gbdVar = new gbd();
+                gbdVar.silent = z;
+                ConnectionsManager.getInstance(this.currentAccount).sendRequest(gbdVar, new wb1(b));
+            } else if (i == this.pinnedMessageRow) {
+                SharedPreferences sharedPreferences8 = ra7.m25539w1(this.currentAccount).f65485c4;
+                SharedPreferences.Editor edit7 = sharedPreferences8.edit();
+                z = sharedPreferences8.getBoolean("PinnedMessages", true);
+                edit7.putBoolean("PinnedMessages", !z);
+                edit7.commit();
+            } else if (i == this.f54614T) {
+                SharedPreferences sharedPreferences9 = ra7.m25539w1(this.currentAccount).f65485c4;
+                SharedPreferences.Editor edit8 = sharedPreferences9.edit();
+                z = sharedPreferences9.getBoolean("EnableAutoNotifications", false);
+                edit8.putBoolean("EnableAutoNotifications", !z);
+                edit8.commit();
+            } else {
+                byte b3 = 10;
+                if (i == this.badgeNumberShowRow) {
+                    SharedPreferences.Editor edit9 = ra7.m25539w1(this.currentAccount).f65485c4.edit();
+                    z = getNotificationsController().f83436V;
+                    getNotificationsController().f83436V = !z;
+                    edit9.putBoolean("badgeNumber", getNotificationsController().f83436V);
+                    edit9.commit();
+                    wo7 notificationsController = getNotificationsController();
+                    notificationsController.getClass();
+                    wo7.f83414o0.m31119b(new ko7(notificationsController, b3));
+                } else if (i == this.badgeNumberMutedRow) {
+                    SharedPreferences.Editor edit10 = ra7.m25539w1(this.currentAccount).f65485c4.edit();
+                    z = getNotificationsController().f83437W;
+                    getNotificationsController().f83437W = !z;
+                    edit10.putBoolean("badgeNumberMuted", getNotificationsController().f83437W);
+                    edit10.commit();
+                    wo7 notificationsController2 = getNotificationsController();
+                    notificationsController2.getClass();
+                    wo7.f83414o0.m31119b(new ko7(notificationsController2, b3));
+                    hd7 messagesStorage = getMessagesStorage();
+                    messagesStorage.f26607a.m31119b(new wa7(messagesStorage, (byte) 14));
+                } else if (i == this.badgeNumberMessagesRow) {
+                    SharedPreferences.Editor edit11 = ra7.m25539w1(this.currentAccount).f65485c4.edit();
+                    z = getNotificationsController().f83438X;
+                    getNotificationsController().f83438X = !z;
+                    edit11.putBoolean("badgeNumberMessages", getNotificationsController().f83438X);
+                    edit11.commit();
+                    wo7 notificationsController3 = getNotificationsController();
+                    notificationsController3.getClass();
+                    wo7.f83414o0.m31119b(new ko7(notificationsController3, b3));
+                } else if (i == this.f54634x) {
+                    SharedPreferences sharedPreferences10 = ra7.m25539w1(this.currentAccount).f65485c4;
+                    boolean z3 = sharedPreferences10.getBoolean("pushConnection", getMessagesController().f65581r4.f38592R3.f38355f);
+                    SharedPreferences.Editor edit12 = sharedPreferences10.edit();
+                    edit12.putBoolean("pushConnection", !z3);
+                    edit12.commit();
+                    int i4 = this.currentAccount;
+                    if (z3) {
+                        ConnectionsManager.getInstance(i4).setPushConnectionEnabled(false);
+                    } else {
+                        ConnectionsManager.getInstance(i4).setPushConnectionEnabled(true);
+                    }
+                    z = z3;
+                } else if (i == this.accountsAllRow) {
+                    SharedPreferences m25523h1 = ra7.m25523h1();
+                    m31238v = m25523h1.getBoolean("AllAccounts", true);
+                    SharedPreferences.Editor edit13 = m25523h1.edit();
+                    boolean z4 = !m31238v;
+                    edit13.putBoolean("AllAccounts", z4);
+                    edit13.commit();
+                    gca.f21798M0 = z4;
+                    for (int i5 = 0; i5 < 4; i5++) {
+                        if (gca.f21798M0) {
+                            wo7.m31194n(i5).m31218Y();
+                        } else if (i5 == this.currentAccount) {
+                            wo7.m31194n(i5).m31218Y();
+                        } else {
+                            wo7.f83414o0.m31119b(new ko7(wo7.m31194n(i5), (byte) 9));
+                        }
+                    }
+                } else if (i == this.f54633w) {
+                    SharedPreferences sharedPreferences11 = ra7.m25539w1(this.currentAccount).f65485c4;
+                    z = sharedPreferences11.getBoolean("pushService", getMessagesController().f65581r4.f38587Q3.f38355f);
+                    SharedPreferences.Editor edit14 = sharedPreferences11.edit();
+                    edit14.putBoolean("pushService", !z);
+                    edit14.commit();
+                    AbstractApplicationC1159a.m19121w();
+                } else {
+                    byte b4 = 5;
+                    if (i == this.f54606L) {
+                        if (getParentActivity() == null) {
+                            return;
+                        } else {
+                            showDialog(AbstractC1059mk.m16800V(getParentActivity(), 0L, 0L, i == this.f54606L ? "vibrate_calls" : null, new dc7(this, i, b4), null));
+                        }
+                    } else if (i == this.f54615U) {
+                        AlertDialog$Builder alertDialog$Builder2 = new AlertDialog$Builder(getParentActivity());
+                        alertDialog$Builder2.f52302a.f78612V = x96.m31732M0(2131745837, "RepeatNotifications");
+                        alertDialog$Builder2.m19723e(new CharSequence[]{x96.m31732M0(2131745839, "RepeatDisabled"), x96.m31720G(5, "Minutes", new Object[0]), x96.m31720G(10, "Minutes", new Object[0]), x96.m31720G(30, "Minutes", new Object[0]), x96.m31720G(1, "Hours", new Object[0]), x96.m31720G(2, "Hours", new Object[0]), x96.m31720G(4, "Hours", new Object[0])}, new kr3(this, i, b2));
+                        alertDialog$Builder2.m19725g(x96.m31732M0(2131752532, "Cancel"), null);
+                        showDialog(alertDialog$Builder2.f52302a);
+                    }
+                }
+            }
+            if (view instanceof t4e) {
+                return;
+            }
+            ((t4e) view).setChecked(!z);
+            return;
         }
-        if (ls2Var != null) {
-            ls2Var.run();
+        if (i == i3) {
+            ArrayList arrayList5 = this.f54626d;
+            m31238v = getNotificationsController().m31238v(1);
+            arrayList = arrayList5;
+            i2 = 1;
+        } else if (i == this.groupRow) {
+            ArrayList arrayList6 = this.f54627e;
+            m31238v = getNotificationsController().m31238v(0);
+            arrayList = arrayList6;
+            i2 = 0;
+        } else if (i == this.storiesRow) {
+            ArrayList arrayList7 = this.f54629h;
+            arrayList2 = this.f54630n;
+            arrayList = arrayList7;
+            m31238v = getNotificationsSettings().getBoolean("EnableAllStories", false);
+            i2 = 3;
+            if (arrayList != null && i2 != 4) {
+                return;
+            }
+            jo7 jo7Var = (jo7) view;
+            if ((x96.f85302a0 || f > AbstractC0361gm.m8796M(76.0f)) && (x96.f85302a0 || f < view.getMeasuredWidth() - AbstractC0361gm.m8796M(76.0f))) {
+                presentFragment(new NotificationsCustomSettingsActivity(i2, arrayList, arrayList2, false));
+            } else {
+                ip7 ip7Var = new ip7(this, i2, m31238v, jo7Var, i);
+                if (i == this.storiesRow) {
+                    arrayList3 = this.f54629h;
+                    arrayList4 = this.f54630n;
+                    m31720G = (arrayList3 == null || arrayList3.isEmpty()) ? null : x96.m31720G(arrayList3.size(), "ChatsException", new Object[0]);
+                } else if (i == this.privateRow) {
+                    arrayList3 = this.f54626d;
+                    if (arrayList3 != null && !arrayList3.isEmpty()) {
+                        m31720G = x96.m31720G(arrayList3.size(), "ChatsException", new Object[0]);
+                        arrayList4 = null;
+                    }
+                    m31720G = null;
+                    arrayList4 = null;
+                } else if (i == this.groupRow) {
+                    arrayList3 = this.f54627e;
+                    if (arrayList3 != null && !arrayList3.isEmpty()) {
+                        m31720G = x96.m31720G(arrayList3.size(), "Groups", new Object[0]);
+                        arrayList4 = null;
+                    }
+                    m31720G = null;
+                    arrayList4 = null;
+                } else if (i == this.reactionsRow) {
+                    ip7Var.run();
+                } else {
+                    arrayList3 = this.f54628f;
+                    if (arrayList3 != null && !arrayList3.isEmpty()) {
+                        m31720G = x96.m31720G(arrayList3.size(), "Channels", new Object[0]);
+                        arrayList4 = null;
+                    }
+                    m31720G = null;
+                    arrayList4 = null;
+                }
+                if (m31720G == null) {
+                    ip7Var.run();
+                } else {
+                    AlertDialog$Builder alertDialog$Builder3 = new AlertDialog$Builder(getParentActivity());
+                    if (arrayList3.size() == 1) {
+                        alertDialog$Builder3.f52302a.f78616X = AbstractC0361gm.m8854X2(x96.m31752a0(null, null, 2131747475, m31720G));
+                    } else {
+                        alertDialog$Builder3.f52302a.f78616X = AbstractC0361gm.m8854X2(x96.m31752a0(null, null, 2131747476, m31720G));
+                    }
+                    alertDialog$Builder3.f52302a.f78612V = x96.m31732M0(2131747477, "NotificationsExceptions");
+                    alertDialog$Builder3.m19726h(x96.m31732M0(2131742933, "ViewExceptions"), new tr2((Object) this, (Object) arrayList3, (Object) arrayList4, (byte) 19));
+                    alertDialog$Builder3.m19725g(x96.m31732M0(2131747396, "OK"), new rh6(ip7Var, (byte) 21));
+                    showDialog(alertDialog$Builder3.f52302a);
+                }
+            }
+        } else if (i == this.reactionsRow) {
+            m31238v = getNotificationsSettings().getBoolean("EnableReactionsMessages", true) || getNotificationsSettings().getBoolean("EnableReactionsStories", true);
+            i2 = 4;
+            arrayList = null;
+        } else {
+            ArrayList arrayList8 = this.f54628f;
+            i2 = 2;
+            m31238v = getNotificationsController().m31238v(2);
+            arrayList = arrayList8;
+        }
+        arrayList2 = null;
+        if (arrayList != null) {
+        }
+        jo7 jo7Var2 = (jo7) view;
+        if (x96.f85302a0) {
+        }
+        presentFragment(new NotificationsCustomSettingsActivity(i2, arrayList, arrayList2, false));
+        z = m31238v;
+        if (view instanceof t4e) {
+        }
+    }
+
+    /* renamed from: I0 */
+    public final void m20615I0() {
+        getMessagesController().getClass();
+        this.f54623b = false;
+        SharedPreferences.Editor edit = ra7.m25539w1(this.currentAccount).f65485c4.edit();
+        edit.clear();
+        edit.commit();
+        this.f54627e.clear();
+        this.f54626d.clear();
+        this.f54625c.mo801f();
+        if (getParentActivity() != null) {
+            Toast.makeText(getParentActivity(), x96.m31732M0(2131745655, "ResetNotificationsText"), 0).show();
+        }
+        hd7 messagesStorage = getMessagesStorage();
+        messagesStorage.f26607a.m31119b(new wa7(messagesStorage, (byte) 14));
+    }
+
+    /* renamed from: J0 */
+    public final void m20616J0() {
+        if (this.f54623b) {
+            return;
+        }
+        this.f54623b = true;
+        ConnectionsManager.getInstance(this.currentAccount).sendRequest(new pad(), new v75(this, (byte) 14));
+    }
+
+    /* renamed from: K0 */
+    public final void m20617K0(int i, int i2) {
+        ra7.m25539w1(this.currentAccount).f65485c4.edit().putInt("repeat_messages", i2 != 1 ? i2 == 2 ? 10 : i2 == 3 ? 30 : i2 == 4 ? 60 : i2 == 5 ? xm7.f86500D1 : i2 == 6 ? xm7.f86586P3 : 0 : 5).commit();
+        this.f54624b0 = true;
+        this.f54625c.mo4053g(i);
+    }
+
+    /* renamed from: L0 */
+    public final /* synthetic */ void m20618L0(ArrayList arrayList, ArrayList arrayList2, ArrayList arrayList3, ArrayList arrayList4, ArrayList arrayList5, ArrayList arrayList6, ArrayList arrayList7, ArrayList arrayList8, ms2 ms2Var) {
+        ra7.m25539w1(this.currentAccount).m25805q4(arrayList, true);
+        ra7.m25539w1(this.currentAccount).m25764j4(arrayList2, true);
+        ra7.m25539w1(this.currentAccount).m25788n4(arrayList3);
+        this.f54626d = arrayList4;
+        this.f54627e = arrayList5;
+        this.f54628f = arrayList6;
+        this.f54629h = arrayList7;
+        this.f54630n = arrayList8;
+        e42 e42Var = this.f54625c;
+        if (e42Var != null) {
+            e42Var.mo4053g(this.privateRow);
+            this.f54625c.mo4053g(this.groupRow);
+            this.f54625c.mo4053g(this.channelsRow);
+            this.f54625c.mo4053g(this.storiesRow);
+        }
+        if (ms2Var != null) {
+            ms2Var.run();
         }
     }
 
@@ -277,11 +581,11 @@ public class NotificationsSettingsActivity extends AbstractC1227e implements vk7
     /* JADX WARN: Removed duplicated region for block: B:185:0x037f  */
     /* JADX WARN: Removed duplicated region for block: B:194:0x0398 A[LOOP:5: B:193:0x0396->B:194:0x0398, LOOP_END] */
     /* JADX WARN: Removed duplicated region for block: B:198:0x03b2  */
-    /* renamed from: E0 */
+    /* renamed from: M0 */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
-    public final void m19596E0(ArrayList arrayList, ls2 ls2Var) {
+    public final void m20619M0(ArrayList arrayList, ms2 ms2Var) {
         ArrayList arrayList2;
         boolean z;
         ArrayList arrayList3;
@@ -301,7 +605,7 @@ public class NotificationsSettingsActivity extends AbstractC1227e implements vk7
         int i6;
         ArrayList arrayList8;
         ArrayList arrayList9;
-        Long m18141A;
+        Long m19070B;
         long longValue;
         ArrayList arrayList10;
         ArrayList arrayList11;
@@ -319,8 +623,8 @@ public class NotificationsSettingsActivity extends AbstractC1227e implements vk7
         ArrayList arrayList21 = new ArrayList();
         ArrayList arrayList22 = new ArrayList();
         ArrayList arrayList23 = new ArrayList();
-        long j = e7c.m6212h(this.currentAccount).f14773n;
-        SharedPreferences sharedPreferences = d97.m5125s1(this.currentAccount).f11887Z3;
+        long j = sue.m27337h(this.currentAccount).f70520n;
+        SharedPreferences sharedPreferences = ra7.m25539w1(this.currentAccount).f65485c4;
         Map<String, ?> all = sharedPreferences.getAll();
         Iterator<Map.Entry<String, ?>> it = all.entrySet().iterator();
         while (true) {
@@ -339,37 +643,37 @@ public class NotificationsSettingsActivity extends AbstractC1227e implements vk7
                     arrayList21 = arrayList24;
                     arrayList23 = arrayList12;
                 } else {
-                    Long m18141A2 = Utilities.m18141A(replace);
+                    Long m19070B2 = Utilities.m19070B(replace);
                     ArrayList arrayList25 = arrayList16;
                     arrayList11 = arrayList17;
-                    long longValue2 = m18141A2.longValue();
+                    long longValue2 = m19070B2.longValue();
                     if (longValue2 == 0 || longValue2 == j) {
                         arrayList10 = arrayList25;
                     } else {
                         arrayList10 = arrayList25;
-                        kn7 kn7Var = new kn7();
-                        kn7Var.f37250d = longValue2;
+                        jp7 jp7Var = new jp7();
+                        jp7Var.f34920d = longValue2;
                         ArrayList arrayList26 = arrayList14;
-                        kn7Var.f37248b = ws6.m29764v("custom_", longValue2, sharedPreferences, false);
+                        jp7Var.f34918b = fk6.m7184x("custom_", longValue2, sharedPreferences, false);
                         int intValue = ((Integer) next.getValue()).intValue();
-                        kn7Var.f37249c = intValue;
+                        jp7Var.f34919c = intValue;
                         if (intValue != 0 && (num = (Integer) all.get("notifyuntil_".concat(replace))) != null) {
-                            kn7Var.f37247a = num.intValue();
+                            jp7Var.f34917a = num.intValue();
                         }
-                        boolean m11586B = ib3.m11586B(longValue2);
+                        boolean m28826B = uc3.m28826B(longValue2);
                         int i7 = this.currentAccount;
-                        if (m11586B) {
+                        if (m28826B) {
                             int i8 = (int) (4294967295L & longValue2);
-                            TLRPC.EncryptedChat m5288a1 = d97.m5125s1(i7).m5288a1(Integer.valueOf(i8));
-                            if (m5288a1 == null) {
+                            TLRPC.EncryptedChat m25718c1 = ra7.m25539w1(i7).m25718c1(Integer.valueOf(i8));
+                            if (m25718c1 == null) {
                                 arrayList20.add(Integer.valueOf(i8));
-                                longSparseArray.put(longValue2, kn7Var);
+                                longSparseArray.put(longValue2, jp7Var);
                             } else {
-                                TLRPC.User m5272X1 = d97.m5125s1(this.currentAccount).m5272X1(Long.valueOf(m5288a1.user_id));
-                                if (m5272X1 == null) {
-                                    arrayList18.add(Long.valueOf(m5288a1.user_id));
-                                    longSparseArray.put(m5288a1.user_id, kn7Var);
-                                } else if (m5272X1.deleted) {
+                                ioc m25713b2 = ra7.m25539w1(this.currentAccount).m25713b2(Long.valueOf(m25718c1.user_id));
+                                if (m25713b2 == null) {
+                                    arrayList18.add(Long.valueOf(m25718c1.user_id));
+                                    longSparseArray.put(m25718c1.user_id, jp7Var);
+                                } else if (m25713b2.deleted) {
                                     arrayList22 = arrayList2;
                                     arrayList21 = arrayList24;
                                     arrayList23 = arrayList12;
@@ -378,14 +682,14 @@ public class NotificationsSettingsActivity extends AbstractC1227e implements vk7
                                     arrayList14 = arrayList26;
                                 }
                             }
-                            arrayList13.add(kn7Var);
+                            arrayList13.add(jp7Var);
                             arrayList14 = arrayList26;
-                        } else if (ib3.m11588D(longValue2)) {
-                            TLRPC.User m5272X12 = d97.m5125s1(i7).m5272X1(m18141A2);
-                            if (m5272X12 == null) {
-                                arrayList18.add(m18141A2);
-                                longSparseArray.put(longValue2, kn7Var);
-                            } else if (m5272X12.deleted) {
+                        } else if (uc3.m28828D(longValue2)) {
+                            ioc m25713b22 = ra7.m25539w1(i7).m25713b2(m19070B2);
+                            if (m25713b22 == null) {
+                                arrayList18.add(m19070B2);
+                                longSparseArray.put(longValue2, jp7Var);
+                            } else if (m25713b22.deleted) {
                                 arrayList22 = arrayList2;
                                 arrayList21 = arrayList24;
                                 arrayList23 = arrayList12;
@@ -393,20 +697,20 @@ public class NotificationsSettingsActivity extends AbstractC1227e implements vk7
                                 arrayList16 = arrayList10;
                                 arrayList14 = arrayList26;
                             }
-                            arrayList13.add(kn7Var);
+                            arrayList13.add(jp7Var);
                             arrayList14 = arrayList26;
                         } else {
                             long j2 = -longValue2;
-                            TLRPC.Chat m5212M0 = d97.m5125s1(i7).m5212M0(Long.valueOf(j2));
-                            if (m5212M0 == null) {
+                            kjb m25636O0 = ra7.m25539w1(i7).m25636O0(Long.valueOf(j2));
+                            if (m25636O0 == null) {
                                 arrayList19.add(Long.valueOf(j2));
-                                longSparseArray.put(longValue2, kn7Var);
-                            } else if (!m5212M0.left && !m5212M0.kicked && m5212M0.migrated_to == null) {
-                                if (!ha2.m10347T(m5212M0) || m5212M0.megagroup) {
+                                longSparseArray.put(longValue2, jp7Var);
+                            } else if (!m25636O0.left && !m25636O0.kicked && m25636O0.migrated_to == null) {
+                                if (!ia2.m11619T(m25636O0) || m25636O0.megagroup) {
                                     arrayList14 = arrayList26;
-                                    arrayList14.add(kn7Var);
+                                    arrayList14.add(jp7Var);
                                 } else {
-                                    arrayList15.add(kn7Var);
+                                    arrayList15.add(jp7Var);
                                     arrayList14 = arrayList26;
                                 }
                             }
@@ -445,25 +749,25 @@ public class NotificationsSettingsActivity extends AbstractC1227e implements vk7
             String key2 = next2.getKey();
             if (key2.startsWith("stories_")) {
                 try {
-                    m18141A = Utilities.m18141A(key2.substring(8));
-                    longValue = m18141A.longValue();
+                    m19070B = Utilities.m19070B(key2.substring(8));
+                    longValue = m19070B.longValue();
                 } catch (Exception unused) {
                 }
                 if (longValue != 0 && longValue != j) {
-                    kn7 kn7Var2 = new kn7();
-                    kn7Var2.f37250d = longValue;
-                    kn7Var2.f37249c = ((Boolean) next2.getValue()).booleanValue() ? 0 : ConnectionsManager.DEFAULT_DATACENTER_ID;
-                    kn7Var2.f37251e = true;
-                    if (ib3.m11588D(longValue)) {
-                        TLRPC.User m5272X13 = getMessagesController().m5272X1(m18141A);
-                        if (m5272X13 == null) {
-                            arrayList18.add(m18141A);
-                            longSparseArray.put(longValue, kn7Var2);
-                        } else if (!m5272X13.deleted) {
+                    jp7 jp7Var2 = new jp7();
+                    jp7Var2.f34920d = longValue;
+                    jp7Var2.f34919c = ((Boolean) next2.getValue()).booleanValue() ? 0 : ConnectionsManager.DEFAULT_DATACENTER_ID;
+                    jp7Var2.f34921e = true;
+                    if (uc3.m28828D(longValue)) {
+                        ioc m25713b23 = getMessagesController().m25713b2(m19070B);
+                        if (m25713b23 == null) {
+                            arrayList18.add(m19070B);
+                            longSparseArray.put(longValue, jp7Var2);
+                        } else if (!m25713b23.deleted) {
                         }
                         arrayList9 = arrayList27;
-                        arrayList9.add(kn7Var2);
-                        hashSet.add(m18141A);
+                        arrayList9.add(jp7Var2);
+                        hashSet.add(m19070B);
                         arrayList27 = arrayList9;
                     }
                 }
@@ -472,28 +776,28 @@ public class NotificationsSettingsActivity extends AbstractC1227e implements vk7
             arrayList27 = arrayList9;
         }
         ArrayList arrayList31 = arrayList27;
-        Collections.sort(arrayList, Comparator$CC.comparingDouble(new bn7((byte) 2)));
+        Collections.sort(arrayList, Comparator$CC.comparingDouble(new ap7((byte) 2)));
         int max = Math.max(0, arrayList.size() - 5);
         while (max < arrayList.size()) {
-            long m11606n = ib3.m11606n(((TLRPC.TL_topPeer) arrayList.get(max)).peer);
-            if (hashSet.contains(Long.valueOf(m11606n))) {
+            long m28846n = uc3.m28846n(((mhc) arrayList.get(max)).peer);
+            if (hashSet.contains(Long.valueOf(m28846n))) {
                 i6 = max;
             } else {
-                kn7 kn7Var3 = new kn7();
-                kn7Var3.f37250d = m11606n;
+                jp7 jp7Var3 = new jp7();
+                jp7Var3.f34920d = m28846n;
                 i6 = max;
-                kn7Var3.f37249c = 0;
-                kn7Var3.f37252f = z;
-                kn7Var3.f37251e = z;
-                if (ib3.m11588D(m11606n)) {
-                    TLRPC.User m5272X14 = getMessagesController().m5272X1(Long.valueOf(m11606n));
-                    if (m5272X14 == null) {
-                        arrayList18.add(Long.valueOf(m11606n));
-                        longSparseArray.put(m11606n, kn7Var3);
+                jp7Var3.f34919c = 0;
+                jp7Var3.f34922f = z;
+                jp7Var3.f34921e = z;
+                if (uc3.m28828D(m28846n)) {
+                    ioc m25713b24 = getMessagesController().m25713b2(Long.valueOf(m28846n));
+                    if (m25713b24 == null) {
+                        arrayList18.add(Long.valueOf(m28846n));
+                        longSparseArray.put(m28846n, jp7Var3);
                     }
                     arrayList8 = arrayList28;
-                    arrayList8.add(0, kn7Var3);
-                    hashSet.add(Long.valueOf(m11606n));
+                    arrayList8.add(0, jp7Var3);
+                    hashSet.add(Long.valueOf(m28846n));
                     arrayList28 = arrayList8;
                     max = i6 + 1;
                     z = true;
@@ -518,7 +822,7 @@ public class NotificationsSettingsActivity extends AbstractC1227e implements vk7
                         arrayList3 = arrayList2;
                         arrayList4 = arrayList29;
                         i = 0;
-                        f84.m7252g(e);
+                        u94.m28732g(e);
                         size = arrayList3.size();
                         i2 = i;
                         while (i2 < size) {
@@ -533,16 +837,16 @@ public class NotificationsSettingsActivity extends AbstractC1227e implements vk7
                         size4 = longSparseArray.size();
                         while (i5 < size4) {
                         }
-                        AbstractC1097nl.m16739e3(new w37(this, arrayList4, arrayList3, arrayList5, arrayList13, arrayList14, arrayList15, arrayList6, arrayList32, ls2Var));
+                        AbstractC0361gm.m8909h3(new f57(this, arrayList4, arrayList3, arrayList5, arrayList13, arrayList14, arrayList15, arrayList6, arrayList32, ms2Var));
                     }
                     try {
-                        sb7.m24352a0(this.currentAccount).m24421V(TextUtils.join(",", arrayList20), arrayList5, arrayList18);
+                        hd7.m10382b0(this.currentAccount).m10453W(TextUtils.join(",", arrayList20), arrayList5, arrayList18);
                     } catch (Exception e2) {
                         e = e2;
                         arrayList3 = arrayList2;
                         arrayList4 = arrayList29;
                         i = 0;
-                        f84.m7252g(e);
+                        u94.m28732g(e);
                         size = arrayList3.size();
                         i2 = i;
                         while (i2 < size) {
@@ -557,7 +861,7 @@ public class NotificationsSettingsActivity extends AbstractC1227e implements vk7
                         size4 = longSparseArray.size();
                         while (i5 < size4) {
                         }
-                        AbstractC1097nl.m16739e3(new w37(this, arrayList4, arrayList3, arrayList5, arrayList13, arrayList14, arrayList15, arrayList6, arrayList32, ls2Var));
+                        AbstractC0361gm.m8909h3(new f57(this, arrayList4, arrayList3, arrayList5, arrayList13, arrayList14, arrayList15, arrayList6, arrayList32, ms2Var));
                     }
                 }
                 if (arrayList18.isEmpty()) {
@@ -572,7 +876,7 @@ public class NotificationsSettingsActivity extends AbstractC1227e implements vk7
                         arrayList4 = arrayList29;
                         i = 0;
                         arrayList3 = arrayList2;
-                        f84.m7252g(e);
+                        u94.m28732g(e);
                         size = arrayList3.size();
                         i2 = i;
                         while (i2 < size) {
@@ -587,14 +891,14 @@ public class NotificationsSettingsActivity extends AbstractC1227e implements vk7
                         size4 = longSparseArray.size();
                         while (i5 < size4) {
                         }
-                        AbstractC1097nl.m16739e3(new w37(this, arrayList4, arrayList3, arrayList5, arrayList13, arrayList14, arrayList15, arrayList6, arrayList32, ls2Var));
+                        AbstractC0361gm.m8909h3(new f57(this, arrayList4, arrayList3, arrayList5, arrayList13, arrayList14, arrayList15, arrayList6, arrayList32, ms2Var));
                     }
                     try {
-                        sb7.m24352a0(this.currentAccount).m24480m0(arrayList18, arrayList4, false);
+                        hd7.m10382b0(this.currentAccount).m10513n0(arrayList18, arrayList4, false);
                     } catch (Exception e4) {
                         e = e4;
                         arrayList3 = arrayList2;
-                        f84.m7252g(e);
+                        u94.m28732g(e);
                         size = arrayList3.size();
                         i2 = i;
                         while (i2 < size) {
@@ -609,20 +913,20 @@ public class NotificationsSettingsActivity extends AbstractC1227e implements vk7
                         size4 = longSparseArray.size();
                         while (i5 < size4) {
                         }
-                        AbstractC1097nl.m16739e3(new w37(this, arrayList4, arrayList3, arrayList5, arrayList13, arrayList14, arrayList15, arrayList6, arrayList32, ls2Var));
+                        AbstractC0361gm.m8909h3(new f57(this, arrayList4, arrayList3, arrayList5, arrayList13, arrayList14, arrayList15, arrayList6, arrayList32, ms2Var));
                     }
                 }
                 if (arrayList19.isEmpty()) {
                     arrayList3 = arrayList2;
                 } else {
-                    sb7 m24352a0 = sb7.m24352a0(this.currentAccount);
+                    hd7 m10382b0 = hd7.m10382b0(this.currentAccount);
                     String join = TextUtils.join(",", arrayList19);
                     arrayList3 = arrayList2;
                     try {
-                        m24352a0.m24409R(join, arrayList3);
+                        m10382b0.m10441S(join, arrayList3);
                     } catch (Exception e5) {
                         e = e5;
-                        f84.m7252g(e);
+                        u94.m28732g(e);
                         size = arrayList3.size();
                         i2 = i;
                         while (i2 < size) {
@@ -637,7 +941,7 @@ public class NotificationsSettingsActivity extends AbstractC1227e implements vk7
                         size4 = longSparseArray.size();
                         while (i5 < size4) {
                         }
-                        AbstractC1097nl.m16739e3(new w37(this, arrayList4, arrayList3, arrayList5, arrayList13, arrayList14, arrayList15, arrayList6, arrayList32, ls2Var));
+                        AbstractC0361gm.m8909h3(new f57(this, arrayList4, arrayList3, arrayList5, arrayList13, arrayList14, arrayList15, arrayList6, arrayList32, ms2Var));
                     }
                 }
             } catch (Exception e6) {
@@ -649,18 +953,18 @@ public class NotificationsSettingsActivity extends AbstractC1227e implements vk7
             size = arrayList3.size();
             i2 = i;
             while (i2 < size) {
-                TLRPC.Chat chat = (TLRPC.Chat) arrayList3.get(i2);
-                if (chat.left || chat.kicked || chat.migrated_to != null) {
+                kjb kjbVar = (kjb) arrayList3.get(i2);
+                if (kjbVar.left || kjbVar.kicked || kjbVar.migrated_to != null) {
                     arrayList7 = arrayList31;
                 } else {
-                    kn7 kn7Var4 = (kn7) longSparseArray.get(-chat.f50260id);
+                    jp7 jp7Var4 = (jp7) longSparseArray.get(-kjbVar.f37727id);
                     arrayList7 = arrayList31;
-                    longSparseArray.remove(-chat.f50260id);
-                    if (kn7Var4 != null) {
-                        if (!ha2.m10347T(chat) || chat.megagroup) {
-                            arrayList14.add(kn7Var4);
+                    longSparseArray.remove(-kjbVar.f37727id);
+                    if (jp7Var4 != null) {
+                        if (!ia2.m11619T(kjbVar) || kjbVar.megagroup) {
+                            arrayList14.add(jp7Var4);
                         } else {
-                            arrayList15.add(kn7Var4);
+                            arrayList15.add(jp7Var4);
                         }
                     }
                 }
@@ -670,18 +974,18 @@ public class NotificationsSettingsActivity extends AbstractC1227e implements vk7
             arrayList6 = arrayList31;
             size2 = arrayList4.size();
             for (i3 = 0; i3 < size2; i3++) {
-                TLRPC.User user = (TLRPC.User) arrayList4.get(i3);
-                if (!user.deleted) {
-                    longSparseArray.remove(user.f50426id);
+                ioc iocVar = (ioc) arrayList4.get(i3);
+                if (!iocVar.deleted) {
+                    longSparseArray.remove(iocVar.f30950id);
                 }
             }
             size3 = arrayList5.size();
             for (i4 = 0; i4 < size3; i4++) {
-                longSparseArray.remove(ib3.m11589E(((TLRPC.EncryptedChat) arrayList5.get(i4)).f50272id));
+                longSparseArray.remove(uc3.m28829E(((TLRPC.EncryptedChat) arrayList5.get(i4)).f52121id));
             }
             size4 = longSparseArray.size();
             for (i5 = 0; i5 < size4; i5++) {
-                if (ib3.m11617y(longSparseArray.keyAt(i5))) {
+                if (uc3.m28857y(longSparseArray.keyAt(i5))) {
                     arrayList14.remove(longSparseArray.valueAt(i5));
                     arrayList15.remove(longSparseArray.valueAt(i5));
                 } else {
@@ -694,93 +998,93 @@ public class NotificationsSettingsActivity extends AbstractC1227e implements vk7
             arrayList4 = arrayList29;
             arrayList5 = arrayList30;
         }
-        AbstractC1097nl.m16739e3(new w37(this, arrayList4, arrayList3, arrayList5, arrayList13, arrayList14, arrayList15, arrayList6, arrayList32, ls2Var));
+        AbstractC0361gm.m8909h3(new f57(this, arrayList4, arrayList3, arrayList5, arrayList13, arrayList14, arrayList15, arrayList6, arrayList32, ms2Var));
     }
 
-    /* renamed from: F0 */
-    public final void m19597F0(ls2 ls2Var) {
-        ho6.m10857d0(this.currentAccount).m10917P0(true);
-        sb7.m24352a0(this.currentAccount).f66098a.m10678b(new ra7(this, new ArrayList(ho6.m10857d0(this.currentAccount).f27760j1), ls2Var, (byte) 16));
+    /* renamed from: N0 */
+    public final void m20620N0(ms2 ms2Var) {
+        dq6.m5214e0(this.currentAccount).m5277Q0(true);
+        hd7.m10382b0(this.currentAccount).f26607a.m31119b(new u87((Object) this, (Object) new ArrayList(dq6.m5214e0(this.currentAccount).f12979m1), (Object) ms2Var, (byte) 22));
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
     public final void addThemeColorKeys(HashSet hashSet) {
         super.addThemeColorKeys(hashSet);
-        hashSet.add(Integer.valueOf(gkb.f23278J6));
-        hashSet.add(Integer.valueOf(gkb.f23087B6));
-        hashSet.add(Integer.valueOf(gkb.f24268z6));
-        hashSet.add(Integer.valueOf(gkb.f23207G6));
-        hashSet.add(Integer.valueOf(gkb.f23255I6));
-        hashSet.add(Integer.valueOf(gkb.f23324L6));
-        hashSet.add(Integer.valueOf(gkb.f23742d7));
-        hashSet.add(Integer.valueOf(gkb.f23861i6));
-        hashSet.add(Integer.valueOf(gkb.f24126t8));
-        hashSet.add(Integer.valueOf(gkb.f23065A8));
-        hashSet.add(Integer.valueOf(gkb.f24174v8));
-        hashSet.add(Integer.valueOf(gkb.f24102s8));
+        hashSet.add(Integer.valueOf(w7e.f81008D6));
+        hashSet.add(Integer.valueOf(w7e.f82040v6));
+        hashSet.add(Integer.valueOf(w7e.f81992t6));
+        hashSet.add(Integer.valueOf(w7e.f80937A6));
+        hashSet.add(Integer.valueOf(w7e.f80985C6));
+        hashSet.add(Integer.valueOf(w7e.f81054F6));
+        hashSet.add(Integer.valueOf(w7e.f81468X6));
+        hashSet.add(Integer.valueOf(w7e.f81585c6));
+        hashSet.add(Integer.valueOf(w7e.f81850n8));
+        hashSet.add(Integer.valueOf(w7e.f82018u8));
+        hashSet.add(Integer.valueOf(w7e.f81898p8));
+        hashSet.add(Integer.valueOf(w7e.f81826m8));
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
     public final View createView(Context context) {
         int i = 1;
         setHasOwnBackground(true);
         this.simpleActionBar.setBackButtonImage(R.drawable.ic_ab_back);
-        this.simpleActionBar.setTitle(s76.m24195M0(2131747597, null));
-        this.simpleActionBar.setActionBarMenuOnItemClick(new lo5(this, (byte) 13));
-        jh5 jh5Var = this.parentLayout;
-        if (jh5Var != null && ((ActionBarLayout) jh5Var).f50552U0) {
+        this.simpleActionBar.setTitle(x96.m31732M0(2131747487, null));
+        this.simpleActionBar.setActionBarMenuOnItemClick(new gr5(this, (byte) 13));
+        rj5 rj5Var = this.parentLayout;
+        if (rj5Var != null && ((ActionBarLayout) rj5Var).f52207X0) {
             this.simpleActionBar.setBackButtonImage(R.drawable.ic_ab_close);
         }
         FrameLayout frameLayout = new FrameLayout(context);
         this.fragmentView = frameLayout;
-        h49 h49Var = new h49(context, null);
-        this.f52743a = h49Var;
-        h49Var.m10133y1();
-        this.f52743a.setItemAnimator(null);
-        this.f52743a.setSectionsDrawBackground(true);
-        this.f52743a.setLayoutAnimation(null);
-        this.f52743a.setLayoutManager(new C1104ns((byte) 9, i, false));
-        this.f52743a.setVerticalScrollBarEnabled(false);
-        frameLayout.addView(this.f52743a, ame.m1236c(-1.0f, -1));
-        h49 h49Var2 = this.f52743a;
-        r30 r30Var = new r30(this, context, (byte) 8);
-        this.f52745c = r30Var;
-        h49Var2.setAdapter(r30Var);
-        this.f52743a.setOnItemClickListener(new in7(this));
+        o59 o59Var = new o59(context, null);
+        this.f54621a = o59Var;
+        o59Var.m18302z1();
+        this.f54621a.setItemAnimator(null);
+        this.f54621a.setSectionsDrawBackground(true);
+        this.f54621a.setLayoutAnimation(null);
+        this.f54621a.setLayoutManager(new C0368gt((byte) 9, i, false));
+        this.f54621a.setVerticalScrollBarEnabled(false);
+        frameLayout.addView(this.f54621a, zch.m33987c(-1.0f, -1));
+        o59 o59Var2 = this.f54621a;
+        e42 e42Var = new e42(this, context, (byte) 12);
+        this.f54625c = e42Var;
+        o59Var2.setAdapter(e42Var);
+        this.f54621a.setOnItemClickListener(new hp7(this));
         return this.fragmentView;
     }
 
-    @Override // p000.vk7
+    @Override // p000.tm7
     public final void didReceivedNotification(int i, int i2, Object... objArr) {
-        if (i == zk7.f90717g0) {
-            this.f52745c.mo2207f();
+        if (i == xm7.f86701g0) {
+            this.f54625c.mo801f();
         }
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final h49 getListViewForSimpleGlass() {
-        return this.f52743a;
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final o59 getListViewForSimpleGlass() {
+        return this.f54621a;
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
     public final ArrayList getThemeDescriptions() {
         ArrayList arrayList = new ArrayList();
-        arrayList.add(new glb(this.f52743a, 16, new Class[]{yb5.class, ehb.class, lhb.class, yib.class, km7.class}, (Paint) null, (Drawable[]) null, (flb) null, gkb.f23741d6));
-        int i = gkb.f23347M6;
-        arrayList.add(new glb(this.f52743a, 0, new Class[]{km7.class}, new String[]{"checkBox"}, (Drawable[]) null, (flb) null, i));
-        int i2 = gkb.f23370N6;
-        arrayList.add(new glb(this.f52743a, 0, new Class[]{km7.class}, new String[]{"checkBox"}, (Drawable[]) null, (flb) null, i2));
-        arrayList.add(new glb(this.f52743a, 0, new Class[]{ehb.class}, new String[]{"checkBox"}, (Drawable[]) null, (flb) null, i));
-        arrayList.add(new glb(this.f52743a, 0, new Class[]{ehb.class}, new String[]{"checkBox"}, (Drawable[]) null, (flb) null, i2));
+        arrayList.add(new b9e(this.f54621a, 16, new Class[]{ie5.class, t4e.class, a5e.class, n6e.class, jo7.class}, (Paint) null, (Drawable[]) null, (a9e) null, w7e.f81467X5));
+        int i = w7e.f81077G6;
+        arrayList.add(new b9e(this.f54621a, 0, new Class[]{jo7.class}, new String[]{"checkBox"}, (Drawable[]) null, (a9e) null, i));
+        int i2 = w7e.f81100H6;
+        arrayList.add(new b9e(this.f54621a, 0, new Class[]{jo7.class}, new String[]{"checkBox"}, (Drawable[]) null, (a9e) null, i2));
+        arrayList.add(new b9e(this.f54621a, 0, new Class[]{t4e.class}, new String[]{"checkBox"}, (Drawable[]) null, (a9e) null, i));
+        arrayList.add(new b9e(this.f54621a, 0, new Class[]{t4e.class}, new String[]{"checkBox"}, (Drawable[]) null, (a9e) null, i2));
         return arrayList;
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
     public final boolean isSupportEdgeToEdge() {
         return true;
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
     public final void onActivityResultFragment(int i, int i2, Intent intent) {
         String str;
         Ringtone ringtone;
@@ -789,11 +1093,11 @@ public class NotificationsSettingsActivity extends AbstractC1227e implements vk7
             if (uri == null || (ringtone = RingtoneManager.getRingtone(getParentActivity(), uri)) == null) {
                 str = null;
             } else {
-                str = i == this.f52727J ? uri.equals(Settings.System.DEFAULT_RINGTONE_URI) ? s76.m24195M0(2131751557, "DefaultRingtone") : ringtone.getTitle(getParentActivity()) : uri.equals(Settings.System.DEFAULT_NOTIFICATION_URI) ? s76.m24195M0(2131744886, "SoundDefault") : ringtone.getTitle(getParentActivity());
+                str = i == this.f54607M ? uri.equals(Settings.System.DEFAULT_RINGTONE_URI) ? x96.m31732M0(2131751522, "DefaultRingtone") : ringtone.getTitle(getParentActivity()) : uri.equals(Settings.System.DEFAULT_NOTIFICATION_URI) ? x96.m31732M0(2131744740, "SoundDefault") : ringtone.getTitle(getParentActivity());
                 ringtone.stop();
             }
-            SharedPreferences.Editor edit = d97.m5125s1(this.currentAccount).f11887Z3.edit();
-            if (i == this.f52727J) {
+            SharedPreferences.Editor edit = ra7.m25539w1(this.currentAccount).f65485c4.edit();
+            if (i == this.f54607M) {
                 if (str == null || uri == null) {
                     edit.putString("CallsRingtone", "NoSound");
                     edit.putString("CallsRingtonePath", "NoSound");
@@ -801,391 +1105,93 @@ public class NotificationsSettingsActivity extends AbstractC1227e implements vk7
                     edit.putString("CallsRingtone", str);
                     edit.putString("CallsRingtonePath", uri.toString());
                 }
-                this.f52741X = true;
+                this.f54622a0 = true;
             }
             edit.commit();
-            this.f52745c.mo6828g(i);
+            this.f54625c.mo4053g(i);
         }
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
     public final boolean onFragmentCreate() {
-        d97 m5125s1 = d97.m5125s1(this.currentAccount);
-        if (!m5125s1.f11977n2) {
-            m5125s1.f11977n2 = true;
-            m5125s1.getConnectionsManager().sendRequest(new TL_account.getContactSignUpNotification(), new p37(m5125s1, (byte) 13));
+        ra7 m25539w1 = ra7.m25539w1(this.currentAccount);
+        if (!m25539w1.f65572q2) {
+            m25539w1.f65572q2 = true;
+            m25539w1.getConnectionsManager().sendRequest(new j9d(), new w47(m25539w1, (byte) 14));
         }
-        m19597F0(null);
-        if (e7c.m6211c() > 1) {
-            int i = this.f52739V;
-            this.f52751r = i;
+        m20620N0(null);
+        if (sue.m27336c() > 1) {
+            int i = this.f54619Y;
+            this.f54631r = i;
             this.accountsAllRow = i + 1;
-            this.f52739V = i + 3;
-            this.f52752s = i + 2;
+            this.f54619Y = i + 3;
+            this.f54632s = i + 2;
         } else {
-            this.f52751r = -1;
+            this.f54631r = -1;
             this.accountsAllRow = -1;
-            this.f52752s = -1;
+            this.f54632s = -1;
         }
-        int i2 = this.f52739V;
-        this.f52755y = i2;
+        int i2 = this.f54619Y;
+        this.f54635y = i2;
         this.privateRow = i2 + 1;
         this.groupRow = i2 + 2;
         this.channelsRow = i2 + 3;
         this.storiesRow = i2 + 4;
         this.reactionsRow = i2 + 5;
-        this.f52722E = i2 + 6;
-        this.f52725H = i2 + 7;
-        this.f52726I = i2 + 8;
-        this.f52727J = i2 + 9;
-        this.f52728K = i2 + 10;
-        this.f52732O = i2 + 11;
+        this.f54602H = i2 + 6;
+        this.f54605K = i2 + 7;
+        this.f54606L = i2 + 8;
+        this.f54607M = i2 + 9;
+        this.f54608N = i2 + 10;
+        this.f54612R = i2 + 11;
         this.badgeNumberShowRow = i2 + 12;
         this.badgeNumberMutedRow = i2 + 13;
         this.badgeNumberMessagesRow = i2 + 14;
-        this.f52733P = i2 + 15;
-        this.f52723F = i2 + 16;
+        this.f54613S = i2 + 15;
+        this.f54603I = i2 + 16;
         this.inappSoundRow = i2 + 17;
         this.inappVibrateRow = i2 + 18;
         this.inappPreviewRow = i2 + 19;
         this.inchatSoundRow = i2 + 20;
         this.inappPriorityRow = i2 + 21;
-        this.f52724G = i2 + 22;
-        this.f52729L = i2 + 23;
+        this.f54604J = i2 + 22;
+        this.f54609O = i2 + 23;
         this.contactJoinedRow = i2 + 24;
         this.pinnedMessageRow = i2 + 25;
-        this.f52730M = i2 + 26;
-        this.f52731N = i2 + 27;
-        this.f52753w = i2 + 28;
-        this.f52754x = i2 + 29;
-        this.f52734Q = -1;
-        this.f52735R = i2 + 30;
-        this.f52736S = i2 + 31;
-        this.f52737T = i2 + 32;
+        this.f54610P = i2 + 26;
+        this.f54611Q = i2 + 27;
+        this.f54633w = i2 + 28;
+        this.f54634x = i2 + 29;
+        this.f54614T = -1;
+        this.f54615U = i2 + 30;
+        this.f54616V = i2 + 31;
+        this.f54617W = i2 + 32;
         this.resetNotificationsRow = i2 + 33;
-        this.f52739V = i2 + 35;
-        this.f52738U = i2 + 34;
-        zk7.m32464f(this.currentAccount).m32467b(this, zk7.f90717g0);
-        d97 messagesController = getMessagesController();
-        messagesController.getConnectionsManager().sendRequest(new TL_account.getReactionsNotifySettings(), new p37(messagesController, (byte) 16));
+        this.f54619Y = i2 + 35;
+        this.f54618X = i2 + 34;
+        xm7.m32092f(this.currentAccount).m32095b(this, xm7.f86701g0);
+        ra7 messagesController = getMessagesController();
+        messagesController.getConnectionsManager().sendRequest(new b9d((byte) 9), new w47(messagesController, (byte) 18));
         return super.onFragmentCreate();
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
     public final void onFragmentDestroy() {
         super.onFragmentDestroy();
-        zk7.m32464f(this.currentAccount).m32476n(this, zk7.f90717g0);
+        xm7.m32092f(this.currentAccount).m32104n(this, xm7.f86701g0);
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
     public final void onResume() {
         super.onResume();
-        r30 r30Var = this.f52745c;
-        if (r30Var != null) {
-            r30Var.mo2207f();
+        e42 e42Var = this.f54625c;
+        if (e42Var != null) {
+            e42Var.mo801f();
         }
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
     public final boolean useSimpleActionBar() {
         return true;
-    }
-
-    /* JADX WARN: Removed duplicated region for block: B:22:0x05cc  */
-    /* JADX WARN: Removed duplicated region for block: B:25:? A[RETURN, SYNTHETIC] */
-    /* renamed from: z0 */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final void m19598z0(float f, int i, View view) {
-        int i2;
-        boolean m30837v;
-        ArrayList arrayList;
-        ArrayList arrayList2;
-        ArrayList arrayList3;
-        String m24183G;
-        ArrayList arrayList4;
-        if (getParentActivity() == null) {
-            return;
-        }
-        int i3 = this.privateRow;
-        Parcelable parcelable = null;
-        parcelable = null;
-        byte b = 1;
-        boolean z = false;
-        z = false;
-        z = false;
-        z = false;
-        z = false;
-        z = false;
-        z = false;
-        if (i != i3 && i != this.groupRow && i != this.channelsRow && i != this.storiesRow && i != this.reactionsRow) {
-            if (i == this.f52727J) {
-                try {
-                    SharedPreferences sharedPreferences = d97.m5125s1(this.currentAccount).f11887Z3;
-                    Intent intent = new Intent("android.intent.action.RINGTONE_PICKER");
-                    intent.putExtra("android.intent.extra.ringtone.TYPE", 1);
-                    intent.putExtra("android.intent.extra.ringtone.SHOW_DEFAULT", true);
-                    intent.putExtra("android.intent.extra.ringtone.SHOW_SILENT", true);
-                    intent.putExtra("android.intent.extra.ringtone.DEFAULT_URI", RingtoneManager.getDefaultUri(1));
-                    Uri uri = Settings.System.DEFAULT_RINGTONE_URI;
-                    String path = uri != null ? uri.getPath() : null;
-                    String string = sharedPreferences.getString("CallsRingtonePath", path);
-                    if (string != null && !string.equals("NoSound")) {
-                        parcelable = string.equals(path) ? uri : Uri.parse(string);
-                    }
-                    intent.putExtra("android.intent.extra.ringtone.EXISTING_URI", parcelable);
-                    startActivityForResult(intent, i);
-                } catch (Exception e) {
-                    f84.m7252g(e);
-                }
-            } else if (i == this.resetNotificationsRow) {
-                AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(getParentActivity());
-                alertDialog$Builder.f50649a.f66220S = s76.m24195M0(2131745767, "ResetNotificationsAlertTitle");
-                alertDialog$Builder.f50649a.f66224U = s76.m24195M0(2131745768, "ResetNotificationsAlert");
-                alertDialog$Builder.m18800j(s76.m24195M0(2131745790, "Reset"), new in7(this));
-                alertDialog$Builder.m18797g(s76.m24195M0(2131752563, "Cancel"), null);
-                DialogC1536sd dialogC1536sd = alertDialog$Builder.f50649a;
-                showDialog(dialogC1536sd);
-                TextView textView = (TextView) dialogC1536sd.m24536f(-1);
-                if (textView != null) {
-                    elb.m6694W(textView, gkb.f24053q7, null);
-                }
-            } else if (i == this.inappSoundRow) {
-                SharedPreferences sharedPreferences2 = d97.m5125s1(this.currentAccount).f11887Z3;
-                SharedPreferences.Editor edit = sharedPreferences2.edit();
-                z = sharedPreferences2.getBoolean("EnableInAppSounds", true);
-                edit.putBoolean("EnableInAppSounds", !z);
-                edit.commit();
-            } else if (i == this.inappVibrateRow) {
-                SharedPreferences sharedPreferences3 = d97.m5125s1(this.currentAccount).f11887Z3;
-                SharedPreferences.Editor edit2 = sharedPreferences3.edit();
-                z = sharedPreferences3.getBoolean("EnableInAppVibrate", true);
-                edit2.putBoolean("EnableInAppVibrate", !z);
-                edit2.commit();
-            } else if (i == this.inappPreviewRow) {
-                SharedPreferences sharedPreferences4 = d97.m5125s1(this.currentAccount).f11887Z3;
-                SharedPreferences.Editor edit3 = sharedPreferences4.edit();
-                z = sharedPreferences4.getBoolean("EnableInAppPreview", true);
-                edit3.putBoolean("EnableInAppPreview", !z);
-                edit3.commit();
-            } else if (i == this.inchatSoundRow) {
-                SharedPreferences sharedPreferences5 = d97.m5125s1(this.currentAccount).f11887Z3;
-                SharedPreferences.Editor edit4 = sharedPreferences5.edit();
-                z = sharedPreferences5.getBoolean("EnableInChatSound", true);
-                boolean z2 = !z;
-                edit4.putBoolean("EnableInChatSound", z2);
-                edit4.commit();
-                getNotificationsController().f84310N = z2;
-            } else if (i == this.inappPriorityRow) {
-                SharedPreferences sharedPreferences6 = d97.m5125s1(this.currentAccount).f11887Z3;
-                SharedPreferences.Editor edit5 = sharedPreferences6.edit();
-                z = sharedPreferences6.getBoolean("EnableInAppPopup", true);
-                edit5.putBoolean("EnableInAppPopup", !z);
-                edit5.commit();
-            } else if (i == this.contactJoinedRow) {
-                SharedPreferences sharedPreferences7 = d97.m5125s1(this.currentAccount).f11887Z3;
-                SharedPreferences.Editor edit6 = sharedPreferences7.edit();
-                boolean z3 = sharedPreferences7.getBoolean("EnableContactJoined", true);
-                d97.m5125s1(this.currentAccount);
-                edit6.putBoolean("EnableContactJoined", !z3);
-                edit6.commit();
-                TL_account.setContactSignUpNotification setcontactsignupnotification = new TL_account.setContactSignUpNotification();
-                setcontactsignupnotification.silent = z3;
-                ConnectionsManager.getInstance(this.currentAccount).sendRequest(setcontactsignupnotification, new ic2(z ? (byte) 1 : (byte) 0));
-                z = z3;
-            } else if (i == this.pinnedMessageRow) {
-                SharedPreferences sharedPreferences8 = d97.m5125s1(this.currentAccount).f11887Z3;
-                SharedPreferences.Editor edit7 = sharedPreferences8.edit();
-                z = sharedPreferences8.getBoolean("PinnedMessages", true);
-                edit7.putBoolean("PinnedMessages", !z);
-                edit7.commit();
-            } else if (i == this.f52734Q) {
-                SharedPreferences sharedPreferences9 = d97.m5125s1(this.currentAccount).f11887Z3;
-                SharedPreferences.Editor edit8 = sharedPreferences9.edit();
-                z = sharedPreferences9.getBoolean("EnableAutoNotifications", false);
-                edit8.putBoolean("EnableAutoNotifications", !z);
-                edit8.commit();
-            } else {
-                byte b2 = 10;
-                if (i == this.badgeNumberShowRow) {
-                    SharedPreferences.Editor edit9 = d97.m5125s1(this.currentAccount).f11887Z3.edit();
-                    z = getNotificationsController().f84315S;
-                    getNotificationsController().f84315S = !z;
-                    edit9.putBoolean("badgeNumber", getNotificationsController().f84315S);
-                    edit9.commit();
-                    xm7 notificationsController = getNotificationsController();
-                    notificationsController.getClass();
-                    xm7.f84293l0.m10678b(new lm7(notificationsController, b2));
-                } else if (i == this.badgeNumberMutedRow) {
-                    SharedPreferences.Editor edit10 = d97.m5125s1(this.currentAccount).f11887Z3.edit();
-                    z = getNotificationsController().f84316T;
-                    getNotificationsController().f84316T = !z;
-                    edit10.putBoolean("badgeNumberMuted", getNotificationsController().f84316T);
-                    edit10.commit();
-                    xm7 notificationsController2 = getNotificationsController();
-                    notificationsController2.getClass();
-                    xm7.f84293l0.m10678b(new lm7(notificationsController2, b2));
-                    sb7 messagesStorage = getMessagesStorage();
-                    messagesStorage.f66098a.m10678b(new p97(messagesStorage, (byte) 13));
-                } else if (i == this.badgeNumberMessagesRow) {
-                    SharedPreferences.Editor edit11 = d97.m5125s1(this.currentAccount).f11887Z3.edit();
-                    z = getNotificationsController().f84317U;
-                    getNotificationsController().f84317U = !z;
-                    edit11.putBoolean("badgeNumberMessages", getNotificationsController().f84317U);
-                    edit11.commit();
-                    xm7 notificationsController3 = getNotificationsController();
-                    notificationsController3.getClass();
-                    xm7.f84293l0.m10678b(new lm7(notificationsController3, b2));
-                } else if (i == this.f52754x) {
-                    SharedPreferences sharedPreferences10 = d97.m5125s1(this.currentAccount).f11887Z3;
-                    boolean z4 = sharedPreferences10.getBoolean("pushConnection", getMessagesController().f11979n4.f60561L3.f19289f);
-                    SharedPreferences.Editor edit12 = sharedPreferences10.edit();
-                    edit12.putBoolean("pushConnection", !z4);
-                    edit12.commit();
-                    int i4 = this.currentAccount;
-                    if (z4) {
-                        ConnectionsManager.getInstance(i4).setPushConnectionEnabled(false);
-                    } else {
-                        ConnectionsManager.getInstance(i4).setPushConnectionEnabled(true);
-                    }
-                    z = z4;
-                } else if (i == this.accountsAllRow) {
-                    SharedPreferences m5114f1 = d97.m5114f1();
-                    m30837v = m5114f1.getBoolean("AllAccounts", true);
-                    SharedPreferences.Editor edit13 = m5114f1.edit();
-                    boolean z5 = !m30837v;
-                    edit13.putBoolean("AllAccounts", z5);
-                    edit13.commit();
-                    gba.f21946L0 = z5;
-                    for (int i5 = 0; i5 < 4; i5++) {
-                        if (gba.f21946L0) {
-                            xm7.m30793n(i5).m30817Y();
-                        } else if (i5 == this.currentAccount) {
-                            xm7.m30793n(i5).m30817Y();
-                        } else {
-                            xm7.f84293l0.m10678b(new lm7(xm7.m30793n(i5), (byte) 9));
-                        }
-                    }
-                } else if (i == this.f52753w) {
-                    SharedPreferences sharedPreferences11 = d97.m5125s1(this.currentAccount).f11887Z3;
-                    z = sharedPreferences11.getBoolean("pushService", getMessagesController().f11979n4.f60556K3.f19289f);
-                    SharedPreferences.Editor edit14 = sharedPreferences11.edit();
-                    edit14.putBoolean("pushService", !z);
-                    edit14.commit();
-                    AbstractApplicationC1159a.m18192w();
-                } else {
-                    byte b3 = 5;
-                    if (i == this.f52726I) {
-                        if (getParentActivity() == null) {
-                            return;
-                        } else {
-                            showDialog(AbstractC1579tj.m25857V(getParentActivity(), 0L, 0L, i == this.f52726I ? "vibrate_calls" : null, new qa7(this, i, b3), null));
-                        }
-                    } else if (i == this.f52735R) {
-                        AlertDialog$Builder alertDialog$Builder2 = new AlertDialog$Builder(getParentActivity());
-                        alertDialog$Builder2.f50649a.f66220S = s76.m24195M0(2131745948, "RepeatNotifications");
-                        alertDialog$Builder2.m18795e(new CharSequence[]{s76.m24195M0(2131745950, "RepeatDisabled"), s76.m24183G(5, "Minutes", new Object[0]), s76.m24183G(10, "Minutes", new Object[0]), s76.m24183G(30, "Minutes", new Object[0]), s76.m24183G(1, "Hours", new Object[0]), s76.m24183G(2, "Hours", new Object[0]), s76.m24183G(4, "Hours", new Object[0])}, new wp3(this, i, b));
-                        alertDialog$Builder2.m18797g(s76.m24195M0(2131752563, "Cancel"), null);
-                        showDialog(alertDialog$Builder2.f50649a);
-                    }
-                }
-            }
-            if (view instanceof ehb) {
-                return;
-            }
-            ((ehb) view).setChecked(!z);
-            return;
-        }
-        if (i == i3) {
-            ArrayList arrayList5 = this.f52746d;
-            m30837v = getNotificationsController().m30837v(1);
-            arrayList = arrayList5;
-            i2 = 1;
-        } else if (i == this.groupRow) {
-            ArrayList arrayList6 = this.f52747e;
-            m30837v = getNotificationsController().m30837v(0);
-            arrayList = arrayList6;
-            i2 = 0;
-        } else if (i == this.storiesRow) {
-            ArrayList arrayList7 = this.f52749h;
-            arrayList2 = this.f52750n;
-            arrayList = arrayList7;
-            m30837v = getNotificationsSettings().getBoolean("EnableAllStories", false);
-            i2 = 3;
-            if (arrayList != null && i2 != 4) {
-                return;
-            }
-            km7 km7Var = (km7) view;
-            if ((s76.f65639a0 || f > AbstractC1097nl.m16645M(76.0f)) && (s76.f65639a0 || f < view.getMeasuredWidth() - AbstractC1097nl.m16645M(76.0f))) {
-                presentFragment(new NotificationsCustomSettingsActivity(i2, arrayList, arrayList2, false));
-            } else {
-                jn7 jn7Var = new jn7(this, i2, m30837v, km7Var, i);
-                if (i == this.storiesRow) {
-                    arrayList3 = this.f52749h;
-                    arrayList4 = this.f52750n;
-                    m24183G = (arrayList3 == null || arrayList3.isEmpty()) ? null : s76.m24183G(arrayList3.size(), "ChatsException", new Object[0]);
-                } else if (i == this.privateRow) {
-                    arrayList3 = this.f52746d;
-                    if (arrayList3 != null && !arrayList3.isEmpty()) {
-                        m24183G = s76.m24183G(arrayList3.size(), "ChatsException", new Object[0]);
-                        arrayList4 = null;
-                    }
-                    m24183G = null;
-                    arrayList4 = null;
-                } else if (i == this.groupRow) {
-                    arrayList3 = this.f52747e;
-                    if (arrayList3 != null && !arrayList3.isEmpty()) {
-                        m24183G = s76.m24183G(arrayList3.size(), "Groups", new Object[0]);
-                        arrayList4 = null;
-                    }
-                    m24183G = null;
-                    arrayList4 = null;
-                } else if (i == this.reactionsRow) {
-                    jn7Var.run();
-                } else {
-                    arrayList3 = this.f52748f;
-                    if (arrayList3 != null && !arrayList3.isEmpty()) {
-                        m24183G = s76.m24183G(arrayList3.size(), "Channels", new Object[0]);
-                        arrayList4 = null;
-                    }
-                    m24183G = null;
-                    arrayList4 = null;
-                }
-                if (m24183G == null) {
-                    jn7Var.run();
-                } else {
-                    AlertDialog$Builder alertDialog$Builder3 = new AlertDialog$Builder(getParentActivity());
-                    if (arrayList3.size() == 1) {
-                        alertDialog$Builder3.f50649a.f66224U = AbstractC1097nl.m16688U2(s76.m24215a0(null, null, 2131747585, m24183G));
-                    } else {
-                        alertDialog$Builder3.f50649a.f66224U = AbstractC1097nl.m16688U2(s76.m24215a0(null, null, 2131747586, m24183G));
-                    }
-                    alertDialog$Builder3.f50649a.f66220S = s76.m24195M0(2131747587, "NotificationsExceptions");
-                    alertDialog$Builder3.m18798h(s76.m24195M0(2131743081, "ViewExceptions"), new qr2((Object) this, (Object) arrayList3, (Object) arrayList4, (byte) 19));
-                    alertDialog$Builder3.m18797g(s76.m24195M0(2131747506, "OK"), new pt6(jn7Var, (byte) 17));
-                    showDialog(alertDialog$Builder3.f50649a);
-                }
-            }
-        } else if (i == this.reactionsRow) {
-            m30837v = getNotificationsSettings().getBoolean("EnableReactionsMessages", true) || getNotificationsSettings().getBoolean("EnableReactionsStories", true);
-            i2 = 4;
-            arrayList = null;
-        } else {
-            ArrayList arrayList8 = this.f52748f;
-            i2 = 2;
-            m30837v = getNotificationsController().m30837v(2);
-            arrayList = arrayList8;
-        }
-        arrayList2 = null;
-        if (arrayList != null) {
-        }
-        km7 km7Var2 = (km7) view;
-        if (s76.f65639a0) {
-        }
-        presentFragment(new NotificationsCustomSettingsActivity(i2, arrayList, arrayList2, false));
-        z = m30837v;
-        if (view instanceof ehb) {
-        }
     }
 }

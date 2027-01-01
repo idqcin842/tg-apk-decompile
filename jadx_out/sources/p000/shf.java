@@ -1,110 +1,135 @@
 package p000;
 
-import android.content.Intent;
-import android.os.Bundle;
-import android.os.Looper;
-import android.os.Message;
-import android.os.Messenger;
-import android.os.Parcelable;
-import android.util.Log;
-import java.util.regex.Matcher;
-import p003j$.util.Objects;
+import android.content.Context;
+import android.hardware.Sensor;
+import android.hardware.SensorEvent;
+import android.hardware.SensorEventListener;
+import android.hardware.SensorManager;
+import android.view.WindowManager;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class shf extends f69 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class shf implements SensorEventListener {
 
     /* renamed from: a */
-    public final /* synthetic */ tm9 f66783a;
+    public final float[] f69483a = new float[3];
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public shf(tm9 tm9Var, Looper looper) {
-        super(looper);
-        this.f66783a = tm9Var;
-        Looper.getMainLooper();
+    /* renamed from: b */
+    public final float[] f69484b = new float[3];
+
+    /* renamed from: c */
+    public int f69485c;
+
+    /* renamed from: d */
+    public final WindowManager f69486d;
+
+    /* renamed from: e */
+    public final SensorManager f69487e;
+
+    /* renamed from: f */
+    public final Sensor f69488f;
+
+    /* renamed from: h */
+    public boolean f69489h;
+
+    /* renamed from: n */
+    public rhf f69490n;
+
+    public shf(Context context) {
+        this.f69486d = (WindowManager) context.getSystemService("window");
+        SensorManager sensorManager = (SensorManager) context.getSystemService("sensor");
+        this.f69487e = sensorManager;
+        this.f69488f = sensorManager.getDefaultSensor(1);
     }
 
-    @Override // android.os.Handler
-    public final void handleMessage(Message message) {
-        tm9 tm9Var = this.f66783a;
-        tm9Var.getClass();
-        if (message != null) {
-            Object obj = message.obj;
-            if (obj instanceof Intent) {
-                Intent intent = (Intent) obj;
-                intent.setExtrasClassLoader(new zhd());
-                if (intent.hasExtra("google.messenger")) {
-                    Parcelable parcelableExtra = intent.getParcelableExtra("google.messenger");
-                    if (parcelableExtra instanceof snd) {
-                        tm9Var.f70874g = (snd) parcelableExtra;
-                    }
-                    if (parcelableExtra instanceof Messenger) {
-                        tm9Var.f70873f = (Messenger) parcelableExtra;
-                    }
+    /* renamed from: a */
+    public static float m26986a(int i, int i2) {
+        float f = i;
+        float m8796M = AbstractC0361gm.m8796M(16.0f) << 1;
+        float f2 = (f + m8796M) / f;
+        float f3 = i2;
+        return Math.max(f2, (m8796M + f3) / f3);
+    }
+
+    /* renamed from: b */
+    public final void m26987b(boolean z) {
+        if (this.f69489h != z) {
+            this.f69489h = z;
+            Sensor sensor = this.f69488f;
+            if (sensor != null) {
+                SensorManager sensorManager = this.f69487e;
+                if (z) {
+                    sensorManager.registerListener(this, sensor, 1);
+                } else {
+                    sensorManager.unregisterListener(this);
                 }
-                Intent intent2 = (Intent) message.obj;
-                String action = intent2.getAction();
-                if (!Objects.equals(action, "com.google.android.c2dm.intent.REGISTRATION")) {
-                    if (Log.isLoggable("Rpc", 3)) {
-                        Log.d("Rpc", "Unexpected response action: ".concat(String.valueOf(action)));
-                        return;
-                    }
-                    return;
-                }
-                String stringExtra = intent2.getStringExtra("registration_id");
-                if (stringExtra == null) {
-                    stringExtra = intent2.getStringExtra("unregistered");
-                }
-                if (stringExtra != null) {
-                    Matcher matcher = tm9.f70867j.matcher(stringExtra);
-                    if (!matcher.matches()) {
-                        if (Log.isLoggable("Rpc", 3)) {
-                            Log.d("Rpc", "Unexpected response string: ".concat(stringExtra));
-                            return;
-                        }
-                        return;
-                    }
-                    String group = matcher.group(1);
-                    String group2 = matcher.group(2);
-                    if (group != null) {
-                        Bundle extras = intent2.getExtras();
-                        extras.putString("registration_id", group2);
-                        tm9Var.m25971b(group, extras);
-                        return;
-                    }
-                    return;
-                }
-                String stringExtra2 = intent2.getStringExtra("error");
-                if (stringExtra2 == null) {
-                    Log.w("Rpc", "Unexpected response, no error or registration id ".concat(String.valueOf(intent2.getExtras())));
-                    return;
-                }
-                if (Log.isLoggable("Rpc", 3)) {
-                    Log.d("Rpc", "Received InstanceID error ".concat(stringExtra2));
-                }
-                if (!stringExtra2.startsWith("|")) {
-                    fia fiaVar = tm9Var.f70868a;
-                    synchronized (fiaVar) {
-                        for (int i = 0; i < fiaVar.f18740c; i++) {
-                            tm9Var.m25971b((String) fiaVar.m7600e(i), intent2.getExtras());
-                        }
-                    }
-                    return;
-                }
-                String[] split = stringExtra2.split("\\|");
-                if (split.length <= 2 || !Objects.equals(split[1], "ID")) {
-                    Log.w("Rpc", "Unexpected structured response ".concat(stringExtra2));
-                    return;
-                }
-                String str = split[2];
-                String str2 = split[3];
-                if (str2.startsWith(":")) {
-                    str2 = str2.substring(1);
-                }
-                tm9Var.m25971b(str, intent2.putExtra("error", str2).getExtras());
-                return;
             }
         }
-        Log.w("Rpc", "Dropping invalid message");
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:20:0x00a7  */
+    /* JADX WARN: Removed duplicated region for block: B:23:? A[RETURN, SYNTHETIC] */
+    @Override // android.hardware.SensorEventListener
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final void onSensorChanged(SensorEvent sensorEvent) {
+        rhf rhfVar;
+        float f;
+        int rotation = this.f69486d.getDefaultDisplay().getRotation();
+        float[] fArr = sensorEvent.values;
+        float f2 = fArr[0] / 9.80665f;
+        float f3 = fArr[1] / 9.80665f;
+        float f4 = fArr[2] / 9.80665f;
+        float f5 = f4 * f4;
+        float atan2 = (float) ((Math.atan2(f2, Math.sqrt((f3 * f3) + f5)) / 3.141592653589793d) * 2.0d);
+        float atan22 = (float) ((Math.atan2(f3, Math.sqrt((f2 * f2) + f5)) / 3.141592653589793d) * 2.0d);
+        if (rotation != 1) {
+            if (rotation == 2) {
+                float f6 = -atan22;
+                atan22 = -atan2;
+                atan2 = f6;
+            } else if (rotation != 3) {
+                atan2 = atan22;
+                atan22 = atan2;
+            } else {
+                atan2 = -atan2;
+            }
+        }
+        int i = this.f69485c;
+        float[] fArr2 = this.f69483a;
+        fArr2[i] = atan2;
+        float[] fArr3 = this.f69484b;
+        fArr3[i] = atan22;
+        this.f69485c = (i + 1) % fArr2.length;
+        float f7 = 0.0f;
+        float f8 = 0.0f;
+        for (int i2 = 0; i2 < fArr2.length; i2++) {
+            f7 += fArr2[i2];
+            f8 += fArr3[i2];
+        }
+        float length = f7 / fArr2.length;
+        float length2 = f8 / fArr2.length;
+        if (length <= 1.0f) {
+            f = length < -1.0f ? -2.0f : 2.0f;
+            int round = Math.round(AbstractC0361gm.m8806O(16.0f) * length2);
+            int round2 = Math.round(AbstractC0361gm.m8806O(16.0f) * length);
+            rhfVar = this.f69490n;
+            if (rhfVar == null) {
+                rhfVar.mo11597f(round, round2);
+                return;
+            }
+            return;
+        }
+        length = f - length;
+        int round3 = Math.round(AbstractC0361gm.m8806O(16.0f) * length2);
+        int round22 = Math.round(AbstractC0361gm.m8806O(16.0f) * length);
+        rhfVar = this.f69490n;
+        if (rhfVar == null) {
+        }
+    }
+
+    @Override // android.hardware.SensorEventListener
+    public final void onAccuracyChanged(Sensor sensor, int i) {
     }
 }

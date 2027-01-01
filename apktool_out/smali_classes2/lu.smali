@@ -1,16 +1,19 @@
-.class public final Llu;
-.super Lyue;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Llu;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lorg/telegram/ui/o;
+.field public final synthetic b:Lorg/telegram/ui/l;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lorg/telegram/ui/o;B)V
+.method public synthetic constructor <init>(Lorg/telegram/ui/l;B)V
     .locals 0
 
     .line 1
@@ -18,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Llu;->b:Lorg/telegram/ui/o;
+    iput-object p1, p0, Llu;->b:Lorg/telegram/ui/l;
 
     .line 4
     .line 5
@@ -32,70 +35,7 @@
 
 
 # virtual methods
-.method public final a(Z)V
-    .locals 1
-
-    .line 1
-    iget-byte v0, p0, Llu;->a:B
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Llu;->b:Lorg/telegram/ui/o;
-
-    .line 4
-    .line 5
-    packed-switch v0, :pswitch_data_0
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object p0, p0, Lkf5;->J:Llu0;
-
-    .line 9
-    .line 10
-    if-eqz p0, :cond_0
-
-    .line 11
-    .line 12
-    iput-boolean p1, p0, Llu0;->C0:Z
-
-    .line 13
-    .line 14
-    :cond_0
-    return-void
-
-    .line 15
-    :pswitch_0
-    if-eqz p1, :cond_1
-
-    .line 16
-    .line 17
-    iget-object p0, p0, Lorg/telegram/ui/o;->i0:Lju;
-
-    .line 18
-    .line 19
-    const/4 p1, 0x0
-
-    .line 20
-    invoke-virtual {p0, p1}, Lauc;->h(Z)V
-
-    .line 21
-    .line 22
-    .line 23
-    :cond_1
-    return-void
-
-    .line 24
-    nop
-
-    .line 25
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final b()V
+.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
     .locals 2
 
     .line 1
@@ -103,80 +43,115 @@
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    iget-object p0, p0, Llu;->b:Lorg/telegram/ui/l;
 
     .line 4
     .line 5
+    packed-switch v0, :pswitch_data_0
+
     .line 6
-    return-void
-
     .line 7
-    :pswitch_0
-    invoke-static {}, Lnl;->E3()Z
-
     .line 8
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+
     .line 9
     .line 10
-    move-result v0
-
     .line 11
-    if-eqz v0, :cond_0
+    move-result-object p1
 
     .line 12
+    check-cast p1, Ljava/lang/Float;
+
     .line 13
-    iget-object p0, p0, Llu;->b:Lorg/telegram/ui/o;
-
     .line 14
-    .line 15
-    iget-object p0, p0, Lorg/telegram/ui/o;->h0:Lorg/telegram/ui/a;
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
 
+    .line 15
     .line 16
     .line 17
-    new-instance v0, La01;
+    move-result p1
 
     .line 18
-    .line 19
-    const/4 v1, 0x0
+    iput p1, p0, Lorg/telegram/ui/l;->d1:F
 
+    .line 19
     .line 20
-    invoke-direct {v0, p0, v1}, La01;-><init>(Landroid/widget/FrameLayout;Lckb;)V
+    iget-object v0, p0, Lorg/telegram/ui/l;->u0:Ly5;
 
     .line 21
     .line 22
-    .line 23
-    const p0, 0x7f0fd3ea
+    iget p0, p0, Lorg/telegram/ui/l;->t0:F
 
+    .line 23
     .line 24
+    const/high16 v1, 0x3f800000    # 1.0f
+
     .line 25
     .line 26
-    invoke-static {p0, v1}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    sub-float/2addr v1, p1
 
     .line 27
+    const/high16 p1, 0x424c0000    # 51.0f
+
     .line 28
     .line 29
-    move-result-object p0
+    invoke-static {p1}, Lgm;->M(F)I
 
     .line 30
-    invoke-virtual {v0, p0}, La01;->i(Ljava/lang/String;)Lsz0;
-
     .line 31
     .line 32
+    move-result p1
+
     .line 33
-    move-result-object p0
+    int-to-float p1, p1
 
     .line 34
-    invoke-virtual {p0}, Lsz0;->j()Lsz0;
+    mul-float/2addr v1, p1
 
     .line 35
+    add-float/2addr v1, p0
+
     .line 36
+    invoke-virtual {v0, v1}, Landroid/view/View;->setTranslationY(F)V
+
     .line 37
-    :cond_0
+    .line 38
+    .line 39
     return-void
 
-    .line 38
+    .line 40
+    :pswitch_0
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+
+    .line 41
+    .line 42
+    .line 43
+    move-result-object p1
+
+    .line 44
+    check-cast p1, Ljava/lang/Integer;
+
+    .line 45
+    .line 46
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    .line 47
+    .line 48
+    .line 49
+    move-result p1
+
+    .line 50
+    invoke-virtual {p0, p1}, Lorg/telegram/ui/l;->V(I)V
+
+    .line 51
+    .line 52
+    .line 53
+    return-void
+
+    .line 54
     nop
 
-    .line 39
+    .line 55
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

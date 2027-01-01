@@ -1,31 +1,22 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class k51 implements Runnable {
+public final class k51 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f35850a;
+    public final String f36159a;
 
     /* renamed from: b */
-    public final /* synthetic */ h61 f35851b;
+    public final byte f36160b;
 
-    public /* synthetic */ k51(h61 h61Var, byte b) {
-        this.f35850a = b;
-        this.f35851b = h61Var;
-    }
+    /* renamed from: c */
+    public final y41 f36161c;
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f35850a;
-        h61 h61Var = this.f35851b;
-        switch (b) {
-            case 0:
-                h61Var.m10244l0(false);
-                break;
-            default:
-                h61Var.m10236c0();
-                break;
-        }
+    /* JADX WARN: Multi-variable type inference failed */
+    public k51(String str, int i, y41 y41Var) {
+        this.f36159a = str;
+        this.f36160b = i;
+        this.f36161c = y41Var;
     }
 }

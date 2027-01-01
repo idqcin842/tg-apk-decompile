@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_photo_layer82;
 .super Lorg/telegram/tgnet/TLRPC$TL_photo;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -100,30 +100,31 @@
 
     .line 31
     .line 32
-    new-instance v0, Lodb;
+    new-instance v0, Lwod;
 
     .line 33
     .line 34
-    const/4 v1, 0x2
+    const/16 v1, 0x15
 
     .line 35
-    invoke-direct {v0, v1}, Lodb;-><init>(B)V
-
     .line 36
+    invoke-direct {v0, v1}, Lwod;-><init>(B)V
+
     .line 37
     .line 38
+    .line 39
     invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
 
-    .line 39
     .line 40
     .line 41
+    .line 42
     move-result-object p1
 
-    .line 42
+    .line 43
     iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$Photo;->sizes:Ljava/util/ArrayList;
 
-    .line 43
     .line 44
+    .line 45
     return-void
 .end method
 

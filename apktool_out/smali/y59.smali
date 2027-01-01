@@ -1,71 +1,51 @@
-.class public final Ly59;
+.class public abstract Ly59;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/io/Serializable;
-
-
-# instance fields
-.field public final a:Ljava/util/regex/Pattern;
-
-
-# direct methods
-.method public constructor <init>()V
-    .locals 1
-
-    .line 1
-    const-string v0, "^[a-zA-Z0-9/_]{1,100}$"
-
-    .line 2
-    .line 3
-    invoke-static {v0}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 8
-    .line 9
-    .line 10
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 11
-    .line 12
-    .line 13
-    iput-object v0, p0, Ly59;->a:Ljava/util/regex/Pattern;
-
-    .line 14
-    .line 15
-    return-void
-.end method
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # virtual methods
-.method public final toString()Ljava/lang/String;
+.method public d(Landroid/graphics/Rect;Landroid/view/View;Landroidx/recyclerview/widget/RecyclerView;Ll69;)V
     .locals 0
 
     .line 1
-    iget-object p0, p0, Ly59;->a:Ljava/util/regex/Pattern;
+    invoke-virtual {p2}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Ljava/util/regex/Pattern;->toString()Ljava/lang/String;
-
     .line 4
-    .line 5
-    .line 6
     move-result-object p0
 
+    .line 5
+    check-cast p0, La69;
+
+    .line 6
     .line 7
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {p0}, La69;->a()I
 
     .line 8
     .line 9
     .line 10
-    return-object p0
+    const/4 p0, 0x0
+
+    .line 11
+    invoke-virtual {p1, p0, p0, p0, p0}, Landroid/graphics/Rect;->set(IIII)V
+
+    .line 12
+    .line 13
+    .line 14
+    return-void
+.end method
+
+.method public f(Landroid/graphics/Canvas;Landroidx/recyclerview/widget/RecyclerView;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public g(Landroid/graphics/Canvas;Landroidx/recyclerview/widget/RecyclerView;)V
+    .locals 0
+
+    .line 1
+    return-void
 .end method

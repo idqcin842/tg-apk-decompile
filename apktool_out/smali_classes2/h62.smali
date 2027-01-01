@@ -1,131 +1,197 @@
 .class public final synthetic Lh62;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lorg/telegram/tgnet/RequestDelegate;
+.implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lp62;
+.field public final synthetic b:Ls62;
+
+.field public final synthetic c:J
 
 
 # direct methods
-.method public synthetic constructor <init>(Lp62;B)V
+.method public synthetic constructor <init>(Ls62;JB)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lh62;->a:B
+    iput-byte p4, p0, Lh62;->a:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Lh62;->b:Lp62;
+    iput-object p1, p0, Lh62;->b:Ls62;
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-wide p2, p0, Lh62;->c:J
 
     .line 6
     .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final run(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
-    .locals 2
+.method public final onClick(Landroid/view/View;)V
+    .locals 7
 
     .line 1
-    iget-byte v0, p0, Lh62;->a:B
+    iget-byte p1, p0, Lh62;->a:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Lh62;->b:Lp62;
+    packed-switch p1, :pswitch_data_0
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
-
     .line 6
+    iget-wide v0, p0, Lh62;->c:J
+
     .line 7
     .line 8
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    const-string p1, "dialog_id"
 
     .line 9
     .line 10
-    .line 11
-    new-instance p1, Lj62;
+    invoke-static {v0, v1, p1}, Lfk6;->k(JLjava/lang/String;)Landroid/os/Bundle;
 
+    .line 11
     .line 12
     .line 13
-    const/4 p2, 0x4
+    move-result-object p1
 
     .line 14
-    invoke-direct {p1, p0, p2}, Lj62;-><init>(Lp62;B)V
+    new-instance v0, Lbl2;
 
     .line 15
     .line 16
-    .line 17
-    invoke-static {p1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-direct {v0, p1}, Lorg/telegram/ui/ActionBar/e;-><init>(Landroid/os/Bundle;)V
 
+    .line 17
     .line 18
     .line 19
-    .line 20
-    return-void
+    iget-object p0, p0, Lh62;->b:Ls62;
 
+    .line 20
     .line 21
-    :pswitch_0
-    new-instance p1, Lj62;
+    invoke-virtual {p0, v0}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
 
     .line 22
     .line 23
-    const/4 p2, 0x1
-
     .line 24
-    invoke-direct {p1, p0, p2}, Lj62;-><init>(Lp62;B)V
+    return-void
 
     .line 25
+    :pswitch_0
+    iget-object v2, p0, Lh62;->b:Ls62;
+
     .line 26
     .line 27
-    invoke-static {p1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-virtual {v2}, Lorg/telegram/ui/ActionBar/e;->getMessagesController()Lra7;
 
     .line 28
     .line 29
     .line 30
-    return-void
+    move-result-object p1
 
     .line 31
-    :pswitch_1
-    new-instance v0, Lkk1;
+    iget-wide v3, p0, Lh62;->c:J
 
     .line 32
     .line 33
-    const/16 v1, 0xf
+    invoke-static {v3, v4}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
     .line 34
     .line 35
-    invoke-direct {v0, p0, p2, p1, v1}, Lkk1;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
-
     .line 36
-    .line 37
-    .line 38
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    move-result-object p0
 
+    .line 37
+    invoke-virtual {p1, p0}, Lra7;->O0(Ljava/lang/Long;)Lkjb;
+
+    .line 38
     .line 39
     .line 40
+    move-result-object p0
+
     .line 41
-    return-void
+    invoke-static {p0}, Lia2;->N(Lkjb;)Z
 
     .line 42
-    nop
-
     .line 43
+    .line 44
+    move-result p0
+
+    .line 45
+    if-eqz p0, :cond_0
+
+    .line 46
+    .line 47
+    const-string p0, "community_id"
+
+    .line 48
+    .line 49
+    invoke-static {v3, v4, p0}, Lfk6;->k(JLjava/lang/String;)Landroid/os/Bundle;
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object p0
+
+    .line 53
+    new-instance p1, Lil2;
+
+    .line 54
+    .line 55
+    invoke-direct {p1, p0}, Lil2;-><init>(Landroid/os/Bundle;)V
+
+    .line 56
+    .line 57
+    .line 58
+    invoke-virtual {v2, p1}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
+
+    .line 59
+    .line 60
+    .line 61
+    goto :goto_0
+
+    .line 62
+    :cond_0
+    new-instance v1, Ljm2;
+
+    .line 63
+    .line 64
+    const/4 v5, 0x0
+
+    .line 65
+    const/4 v6, 0x0
+
+    .line 66
+    invoke-direct/range {v1 .. v6}, Ljm2;-><init>(Lorg/telegram/ui/ActionBar/e;JLjava/util/ArrayList;Lw31;)V
+
+    .line 67
+    .line 68
+    .line 69
+    invoke-virtual {v2, v1}, Lorg/telegram/ui/ActionBar/e;->showDialog(Landroid/app/Dialog;)Landroid/app/Dialog;
+
+    .line 70
+    .line 71
+    .line 72
+    :goto_0
+    return-void
+
+    .line 73
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

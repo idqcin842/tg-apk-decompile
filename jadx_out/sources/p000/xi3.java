@@ -1,97 +1,82 @@
 package p000;
 
-import android.content.SharedPreferences;
-import java.io.File;
-import java.util.concurrent.CountDownLatch;
-import java.util.concurrent.ExecutorService;
-import java.util.concurrent.TimeUnit;
-import org.telegram.messenger.voip.OpusDred;
-import org.telegram.p006ui.Dictation.DictationAsr;
-import org.telegram.p006ui.Dictation.DictationLid;
+import android.text.TextUtils;
+import java.util.ArrayList;
+import org.telegram.tgnet.ConnectionsManager;
 import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class xi3 implements Runnable {
+public final class xi3 {
+
+    /* renamed from: c */
+    public static final wi3 f86123c = new wi3(null, 0, null, true);
 
     /* renamed from: a */
-    public final /* synthetic */ byte f83871a;
+    public final int f86124a;
 
     /* renamed from: b */
-    public final /* synthetic */ File f83872b;
+    public int f86125b = -1;
 
-    public /* synthetic */ xi3(File file, byte b) {
-        this.f83871a = b;
-        this.f83872b = file;
+    public xi3(int i) {
+        this.f86124a = i;
+        try {
+            ra7.m25539w1(i).m25675U1().m17527b();
+        } catch (Exception unused) {
+        }
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        int m6621c;
-        byte b = this.f83871a;
-        File file = this.f83872b;
-        switch (b) {
-            case 0:
-                ExecutorService executorService = DictationLid.f52560a;
-                SharedPreferences m5112e1 = d97.m5112e1();
-                boolean z = true;
-                long[] jArr = {0};
-                try {
-                    CountDownLatch m6623e = ej3.m6623e();
-                    if (m6623e != null) {
-                        try {
-                            m6623e.await(20000L, TimeUnit.MILLISECONDS);
-                        } catch (InterruptedException unused) {
-                        }
-                    }
-                    TLRPC.TL_transcriptionModel m6624f = ej3.m6624f(ej3.m6619a(), "tinylid");
-                    if (m6624f == null && !file.exists()) {
-                        f84.m7247b("Dictation: tinylid: not on the server");
-                    }
-                    if (ej3.m6627i(m6624f, file)) {
-                        f84.m7247b("Dictation: tinylid: a newer model on the server, updating");
-                    }
-                    m6621c = ej3.m6621c(m6624f, file, true, new ir2(jArr, (byte) 24));
-                    if (m6621c >= 0) {
-                        m5112e1.edit().putLong("tinylid_checked", System.currentTimeMillis()).apply();
-                    }
-                } catch (Throwable th) {
-                    th = th;
-                    z = false;
-                }
-                if (m6621c > 0) {
-                    DictationLid.f52564e = true;
-                    DictationLid.f52566g = true;
-                    try {
-                        DictationLid.f52560a.execute(new xi3(file, (byte) 2));
-                    } catch (Throwable th2) {
-                        th = th2;
-                        try {
-                            f84.m7250e("Dictation: tinylid: download failed", th);
-                            break;
-                        } finally {
-                            if (!z) {
-                                DictationLid.f52567h = false;
-                            }
-                            DictationLid.f52565f = false;
-                            DictationLid.m19446g();
-                            DictationAsr.m19382S("tinylid.bin");
-                        }
-                    }
-                    return;
-                }
-                return;
-            case 1:
-                DictationLid.m19445f(file);
-                return;
-            case 2:
-                DictationLid.m19445f(file);
-                DictationLid.f52567h = false;
-                DictationLid.m19446g();
-                return;
-            default:
-                OpusDred.lambda$loadDocument$10(file);
-                return;
+    /* renamed from: a */
+    public final void m32015a(wi3 wi3Var, String str, vi3 vi3Var) {
+        m32016b();
+        boolean z = wi3Var.f83015d;
+        ceb cebVar = wi3Var.f83014c;
+        if (!z && cebVar == null && wi3Var.f83016e == null) {
+            AbstractC0361gm.m8909h3(new m93(vi3Var, (byte) 18));
+            return;
         }
+        long currentTimeMillis = System.currentTimeMillis();
+        rkd rkdVar = new rkd();
+        TLRPC.TL_textWithEntities tL_textWithEntities = new TLRPC.TL_textWithEntities();
+        tL_textWithEntities.text = str;
+        rkdVar.text = tL_textWithEntities;
+        String str2 = wi3Var.f83016e;
+        if (str2 != null) {
+            rkdVar.translate_to_lang = str2;
+        } else if (wi3Var.f83015d) {
+            jqb jqbVar = new jqb();
+            jqbVar.tone = "voice";
+            rkdVar.tone = jqbVar;
+        } else {
+            rkdVar.tone = xkh.m32039b(cebVar);
+        }
+        boolean[] zArr = new boolean[1];
+        AbstractC0361gm.m8914i3(new y83(this, zArr, vi3Var, (byte) 7), 25000L);
+        this.f86125b = ConnectionsManager.getInstance(this.f86124a).sendRequestTyped(rkdVar, new ExecutorC0388hc((byte) 0), new ui3(this, zArr, currentTimeMillis, vi3Var));
+    }
+
+    /* renamed from: b */
+    public final void m32016b() {
+        if (this.f86125b >= 0) {
+            ConnectionsManager.getInstance(this.f86124a).cancelRequest(this.f86125b, true);
+            this.f86125b = -1;
+        }
+    }
+
+    /* renamed from: c */
+    public final ArrayList m32017c() {
+        ArrayList arrayList = new ArrayList();
+        ArrayList arrayList2 = ra7.m25539w1(this.f86124a).m25675U1().f46676b;
+        int size = arrayList2.size();
+        int i = 0;
+        while (i < size) {
+            Object obj = arrayList2.get(i);
+            i++;
+            ceb cebVar = (ceb) obj;
+            if (cebVar != null && !TextUtils.isEmpty(cebVar.title)) {
+                arrayList.add(new wi3(cebVar.title, cebVar.emoji_id, cebVar, false));
+            }
+        }
+        return arrayList;
     }
 }

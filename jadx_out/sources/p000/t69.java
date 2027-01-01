@@ -1,52 +1,48 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class t69 extends ll5 {
+import android.view.View;
+import android.view.ViewParent;
+import android.widget.FrameLayout;
+import androidx.recyclerview.widget.RecyclerView;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: n */
-    public static final t69 f69531n;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class t69 extends FrameLayout {
 
-    /* renamed from: e */
-    public final transient io7 f69532e;
+    /* renamed from: a */
+    public View f71354a;
 
-    /* renamed from: f */
-    public final transient int f69533f;
-
-    /* renamed from: h */
-    public transient kl5 f69534h;
-
-    static {
-        io7 io7Var = new io7();
-        io7Var.m11958d(3);
-        f69531n = new t69(io7Var);
-    }
-
-    public t69(io7 io7Var) {
-        this.f69532e = io7Var;
-        long j = 0;
-        int i = 0;
-        while (true) {
-            int i2 = io7Var.f30652c;
-            if (i >= i2) {
-                this.f69533f = tke.m25934d(j);
-                return;
-            } else {
-                yqe.m31868j(i, i2);
-                j += io7Var.f30651b[i];
-                i++;
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        View view = this.f71354a;
+        if (view == null) {
+            ViewParent parent = getParent();
+            while (true) {
+                if (!(parent instanceof View)) {
+                    view = null;
+                    break;
+                } else {
+                    if (parent instanceof RecyclerView) {
+                        view = (RecyclerView) parent;
+                        break;
+                    }
+                    parent = parent.getParent();
+                }
             }
         }
+        int max = view != null ? Math.max(0, (view.getMeasuredHeight() - view.getPaddingTop()) - view.getPaddingBottom()) : 0;
+        if (max > 0) {
+            i2 = View.MeasureSpec.makeMeasureSpec(max, TLObject.FLAG_30);
+        }
+        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), i2);
     }
 
-    @Override // p000.vk5
-    /* renamed from: m */
-    public final boolean mo1160m() {
-        throw null;
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final int size() {
-        return this.f69533f;
+    public void setViewportView(View view) {
+        if (this.f71354a == view) {
+            return;
+        }
+        this.f71354a = view;
+        requestLayout();
     }
 }

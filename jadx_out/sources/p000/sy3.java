@@ -1,49 +1,37 @@
 package p000;
 
-import java.util.Arrays;
+import android.content.Context;
+import android.view.View;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class sy3 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class sy3 extends qza {
 
-    /* renamed from: a */
-    public final wy3 f68575a;
+    /* renamed from: S */
+    public final /* synthetic */ byte f70672S;
 
-    /* renamed from: b */
-    public final byte[] f68576b;
-
-    public sy3(wy3 wy3Var, byte[] bArr) {
-        if (wy3Var == null) {
-            rwc.m23952c("encoding is null");
-            throw null;
-        }
-        if (bArr == null) {
-            rwc.m23952c("bytes is null");
-            throw null;
-        }
-        this.f68575a = wy3Var;
-        this.f68576b = bArr;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ sy3(Context context, boolean z, s7e s7eVar, byte b) {
+        super(s7eVar, context, z);
+        this.f70672S = b;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        switch (this.f70672S) {
+            case 0:
+                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(82.0f), TLObject.FLAG_30));
+                break;
+            case 1:
+                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(82.0f), TLObject.FLAG_30));
+                break;
+            case 2:
+                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(82.0f), TLObject.FLAG_30));
+                break;
+            default:
+                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(82.0f), TLObject.FLAG_30));
+                break;
         }
-        if (!(obj instanceof sy3)) {
-            return false;
-        }
-        sy3 sy3Var = (sy3) obj;
-        if (this.f68575a.equals(sy3Var.f68575a)) {
-            return Arrays.equals(this.f68576b, sy3Var.f68576b);
-        }
-        return false;
-    }
-
-    public final int hashCode() {
-        return ((this.f68575a.hashCode() ^ 1000003) * 1000003) ^ Arrays.hashCode(this.f68576b);
-    }
-
-    public final String toString() {
-        return "EncodedPayload{encoding=" + this.f68575a + ", bytes=[...]}";
     }
 }

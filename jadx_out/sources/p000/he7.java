@@ -1,54 +1,47 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class he7 {
+import java.util.Arrays;
 
-    /* renamed from: a */
-    public byte f26802a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class he7 extends sk5 {
 
     /* renamed from: b */
-    public String f26803b;
+    public final int f26713b;
 
     /* renamed from: c */
-    public String f26804c;
+    public final int f26714c;
 
     /* renamed from: d */
-    public String f26805d;
+    public final int f26715d;
 
     /* renamed from: e */
-    public String f26806e;
+    public final int[] f26716e;
 
     /* renamed from: f */
-    public int f26807f;
+    public final int[] f26717f;
 
-    /* renamed from: g */
-    public int f26808g;
+    public he7(int i, int i2, int i3, int[] iArr, int[] iArr2) {
+        super("MLLT");
+        this.f26713b = i;
+        this.f26714c = i2;
+        this.f26715d = i3;
+        this.f26716e = iArr;
+        this.f26717f = iArr2;
+    }
 
-    /* renamed from: h */
-    public int f26809h;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj == null || he7.class != obj.getClass()) {
+            return false;
+        }
+        he7 he7Var = (he7) obj;
+        return this.f26713b == he7Var.f26713b && this.f26714c == he7Var.f26714c && this.f26715d == he7Var.f26715d && Arrays.equals(this.f26716e, he7Var.f26716e) && Arrays.equals(this.f26717f, he7Var.f26717f);
+    }
 
-    /* renamed from: i */
-    public int f26810i;
-
-    /* renamed from: j */
-    public int f26811j;
-
-    /* renamed from: k */
-    public int f26812k;
-
-    /* renamed from: l */
-    public String f26813l;
-
-    /* renamed from: m */
-    public String f26814m;
-
-    /* renamed from: n */
-    public int f26815n;
-
-    /* renamed from: o */
-    public boolean f26816o;
-
-    /* renamed from: p */
-    public String f26817p;
+    public final int hashCode() {
+        return Arrays.hashCode(this.f26717f) + ((Arrays.hashCode(this.f26716e) + ((((((527 + this.f26713b) * 31) + this.f26714c) * 31) + this.f26715d) * 31)) * 31);
+    }
 }

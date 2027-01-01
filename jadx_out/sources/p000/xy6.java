@@ -1,98 +1,87 @@
 package p000;
 
 import android.content.Context;
-import android.graphics.drawable.Drawable;
-import android.view.KeyEvent;
-import android.view.MotionEvent;
-import android.widget.HeaderViewListAdapter;
-import android.widget.ListAdapter;
-import androidx.appcompat.view.menu.ListMenuItemView;
+import android.graphics.Canvas;
+import android.view.View;
+import android.widget.Button;
+import android.widget.TextView;
+import org.telegram.p006ui.ActionBar.C1220a;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class xy6 extends in3 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class xy6 extends TextView {
 
-    /* renamed from: E */
-    public final byte f85343E;
+    /* renamed from: a */
+    public final /* synthetic */ byte f87973a;
 
-    /* renamed from: F */
-    public jy6 f85344F;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ xy6(Context context, byte b) {
+        super(context);
+        this.f87973a = b;
+    }
 
-    /* renamed from: G */
-    public ky6 f85345G;
-
-    /* renamed from: y */
-    public final byte f85346y;
-
-    public xy6(Context context, boolean z) {
-        super(context, z);
-        if (1 == wy6.m29958a(context.getResources().getConfiguration())) {
-            this.f85346y = (byte) 21;
-            this.f85343E = (byte) 22;
-        } else {
-            this.f85346y = (byte) 22;
-            this.f85343E = (byte) 21;
+    @Override // android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        switch (this.f87973a) {
+            case 5:
+                if (getPaddingLeft() > 0) {
+                    canvas.drawCircle((getPaddingLeft() - AbstractC0361gm.m8796M(2.5f)) / 2.0f, AbstractC0361gm.m8796M(10.0f), AbstractC0361gm.m8796M(2.5f), getPaint());
+                }
+                super.dispatchDraw(canvas);
+                break;
+            default:
+                super.dispatchDraw(canvas);
+                break;
         }
     }
 
-    @Override // p000.in3, android.view.View
-    public final boolean onHoverEvent(MotionEvent motionEvent) {
-        dy6 dy6Var;
-        int i;
-        int pointToPosition;
-        int i2;
-        if (this.f85344F != null) {
-            ListAdapter adapter = getAdapter();
-            if (adapter instanceof HeaderViewListAdapter) {
-                HeaderViewListAdapter headerViewListAdapter = (HeaderViewListAdapter) adapter;
-                i = headerViewListAdapter.getHeadersCount();
-                dy6Var = (dy6) headerViewListAdapter.getWrappedAdapter();
-            } else {
-                dy6Var = (dy6) adapter;
-                i = 0;
-            }
-            ky6 item = (motionEvent.getAction() == 10 || (pointToPosition = pointToPosition((int) motionEvent.getX(), (int) motionEvent.getY())) == -1 || (i2 = pointToPosition - i) < 0 || i2 >= dy6Var.getCount()) ? null : dy6Var.getItem(i2);
-            ky6 ky6Var = this.f85345G;
-            if (ky6Var != item) {
-                gy6 gy6Var = dy6Var.f13891a;
-                if (ky6Var != null) {
-                    this.f85344F.mo13650h(gy6Var, ky6Var);
-                }
-                this.f85345G = item;
-                if (item != null) {
-                    this.f85344F.mo13649Z(gy6Var, item);
-                }
-            }
+    @Override // android.widget.TextView, android.view.View
+    public final CharSequence getAccessibilityClassName() {
+        switch (this.f87973a) {
+            case 4:
+                return Button.class.getName();
+            default:
+                return super.getAccessibilityClassName();
         }
-        return super.onHoverEvent(motionEvent);
     }
 
-    @Override // android.widget.ListView, android.widget.AbsListView, android.view.View, android.view.KeyEvent.Callback
-    public final boolean onKeyDown(int i, KeyEvent keyEvent) {
-        ListMenuItemView listMenuItemView = (ListMenuItemView) getSelectedView();
-        if (listMenuItemView != null) {
-            if (i == this.f85346y) {
-                if (listMenuItemView.isEnabled() && listMenuItemView.getItemData().hasSubMenu()) {
-                    performItemClick(listMenuItemView, getSelectedItemPosition(), getSelectedItemId());
-                }
-                return true;
-            }
-            if (i == this.f85343E) {
-                setSelection(-1);
-                ListAdapter adapter = getAdapter();
-                (adapter instanceof HeaderViewListAdapter ? (dy6) ((HeaderViewListAdapter) adapter).getWrappedAdapter() : (dy6) adapter).f13891a.m9928c(false);
-                return true;
-            }
+    @Override // android.widget.TextView, android.view.View
+    public final void onMeasure(int i, int i2) {
+        switch (this.f87973a) {
+            case 1:
+                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(100.0f), TLObject.FLAG_31));
+                break;
+            case 2:
+                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(100.0f), TLObject.FLAG_31));
+                break;
+            case 6:
+                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(AbstractC0361gm.m8796M(26.0f)), TLObject.FLAG_30));
+                break;
+            case 8:
+                super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(C1220a.getCurrentActionBarHeight(), TLObject.FLAG_30));
+                break;
+            default:
+                super.onMeasure(i, i2);
+                break;
         }
-        return super.onKeyDown(i, keyEvent);
     }
 
-    public void setHoverListener(jy6 jy6Var) {
-        this.f85344F = jy6Var;
-    }
-
-    @Override // p000.in3, android.widget.AbsListView
-    public /* bridge */ /* synthetic */ void setSelector(Drawable drawable) {
-        super.setSelector(drawable);
+    @Override // android.widget.TextView
+    public final void setText(CharSequence charSequence, TextView.BufferType bufferType) {
+        switch (this.f87973a) {
+            case 0:
+                super.setText(ts3.m28181m(charSequence, getPaint().getFontMetricsInt(), false, null, 0), bufferType);
+                break;
+            case 7:
+                super.setText(ts3.m28181m(charSequence, getPaint().getFontMetricsInt(), false, null, 0), bufferType);
+                break;
+            case 9:
+                super.setText(ts3.m28181m(charSequence, getPaint().getFontMetricsInt(), false, null, 0), bufferType);
+                break;
+            default:
+                super.setText(charSequence, bufferType);
+                break;
+        }
     }
 }

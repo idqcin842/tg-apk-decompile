@@ -1,26 +1,87 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.RemoteException;
+import android.app.Activity;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.UserInfoActivity;
+import org.telegram.p006ui.UsersSelectActivity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class nte {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class nte extends AbstractC0007a6 {
+
     /* renamed from: a */
-    public static void m17047a(tg5 tg5Var) {
-        if (tg5Var != null) {
-            try {
-                sg5 sg5Var = (sg5) tg5Var;
-                Parcel obtain = Parcel.obtain();
-                try {
-                    obtain.writeInterfaceToken("androidx.media3.session.IMediaController");
-                    obtain.writeInt(0);
-                    sg5Var.f66556a.transact(3006, obtain, null, 1);
-                } finally {
-                    obtain.recycle();
+    public final /* synthetic */ byte f48171a;
+
+    /* renamed from: b */
+    public final /* synthetic */ Object f48172b;
+
+    public /* synthetic */ nte(Object obj, byte b) {
+        this.f48171a = b;
+        this.f48172b = obj;
+    }
+
+    @Override // p000.AbstractC0007a6
+    /* renamed from: b */
+    public final void mo52b(int i) {
+        int i2;
+        byte b = this.f48171a;
+        Object obj = this.f48172b;
+        switch (b) {
+            case 0:
+                if (i == 1) {
+                    ((pte) obj).dismiss();
+                    break;
                 }
-            } catch (RemoteException unused) {
-            }
+                break;
+            case 1:
+                UserInfoActivity userInfoActivity = (UserInfoActivity) obj;
+                if (i != -1) {
+                    if (i == 1) {
+                        userInfoActivity.m21370p0(true);
+                        break;
+                    }
+                } else if (userInfoActivity.onBackPressed(true)) {
+                    userInfoActivity.finishFragment();
+                    break;
+                }
+                break;
+            case 2:
+                if (i == -1) {
+                    ((vve) obj).dismiss();
+                    break;
+                }
+                break;
+            case 3:
+                UsersSelectActivity usersSelectActivity = (UsersSelectActivity) obj;
+                if (i != -1) {
+                    if (i == 1) {
+                        usersSelectActivity.m21376j0();
+                        break;
+                    }
+                } else {
+                    usersSelectActivity.finishFragment();
+                    break;
+                }
+                break;
+            default:
+                yff yffVar = (yff) obj;
+                if (i != -1) {
+                    if (i != 2) {
+                        if (i == 3) {
+                            yffVar.m32901B0();
+                            break;
+                        }
+                    } else {
+                        Activity parentActivity = yffVar.getParentActivity();
+                        i2 = ((AbstractC1224e) yffVar).currentAccount;
+                        mcf.m16368Y0(i2, yffVar.getResourceProvider(), parentActivity);
+                        break;
+                    }
+                } else {
+                    yffVar.finishFragment();
+                    break;
+                }
+                break;
         }
     }
 }

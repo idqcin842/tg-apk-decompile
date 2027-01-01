@@ -1,47 +1,55 @@
 package p000;
 
-import android.content.Context;
-import android.content.DialogInterface;
-import android.hardware.biometrics.BiometricPrompt;
-import android.hardware.biometrics.BiometricPrompt$AuthenticationCallback;
-import android.os.CancellationSignal;
-import java.util.concurrent.Executor;
+import java.util.concurrent.atomic.AtomicInteger;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class dg0 {
+public final /* synthetic */ class dg0 implements Runnable {
+
     /* renamed from: a */
-    public static void m5597a(BiometricPrompt biometricPrompt, BiometricPrompt.CryptoObject cryptoObject, CancellationSignal cancellationSignal, Executor executor, BiometricPrompt$AuthenticationCallback biometricPrompt$AuthenticationCallback) {
-        biometricPrompt.authenticate(cryptoObject, cancellationSignal, executor, biometricPrompt$AuthenticationCallback);
-    }
+    public final /* synthetic */ byte f12028a;
 
     /* renamed from: b */
-    public static void m5598b(BiometricPrompt biometricPrompt, CancellationSignal cancellationSignal, Executor executor, BiometricPrompt$AuthenticationCallback biometricPrompt$AuthenticationCallback) {
-        biometricPrompt.authenticate(cancellationSignal, executor, biometricPrompt$AuthenticationCallback);
-    }
+    public final /* synthetic */ AtomicInteger f12029b;
 
     /* renamed from: c */
-    public static BiometricPrompt m5599c(BiometricPrompt.Builder builder) {
-        return builder.build();
-    }
+    public final /* synthetic */ AtomicInteger f12030c;
 
     /* renamed from: d */
-    public static BiometricPrompt.Builder m5600d(Context context) {
-        return new BiometricPrompt.Builder(context);
+    public final /* synthetic */ up6 f12031d;
+
+    public /* synthetic */ dg0(AtomicInteger atomicInteger, AtomicInteger atomicInteger2, up6 up6Var, byte b) {
+        this.f12028a = b;
+        this.f12029b = atomicInteger;
+        this.f12030c = atomicInteger2;
+        this.f12031d = up6Var;
     }
 
-    /* renamed from: e */
-    public static void m5601e(BiometricPrompt.Builder builder, CharSequence charSequence) {
-        builder.setDescription(charSequence);
-    }
-
-    /* renamed from: f */
-    public static void m5602f(BiometricPrompt.Builder builder, CharSequence charSequence, Executor executor, DialogInterface.OnClickListener onClickListener) {
-        builder.setNegativeButton(charSequence, executor, onClickListener);
-    }
-
-    /* renamed from: g */
-    public static void m5603g(BiometricPrompt.Builder builder, CharSequence charSequence) {
-        builder.setTitle(charSequence);
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f12028a;
+        up6 up6Var = this.f12031d;
+        AtomicInteger atomicInteger = this.f12030c;
+        AtomicInteger atomicInteger2 = this.f12029b;
+        switch (b) {
+            case 0:
+                if (atomicInteger2.incrementAndGet() == atomicInteger.get() && up6Var != null) {
+                    up6Var.run();
+                    break;
+                }
+                break;
+            case 1:
+                if (atomicInteger2.incrementAndGet() == atomicInteger.get() && up6Var != null) {
+                    up6Var.run();
+                    break;
+                }
+                break;
+            default:
+                if (atomicInteger2.incrementAndGet() == atomicInteger.get() && up6Var != null) {
+                    up6Var.run();
+                    break;
+                }
+                break;
+        }
     }
 }

@@ -4,57 +4,56 @@ import android.content.Context;
 import android.view.View;
 import java.util.HashMap;
 import org.telegram.messenger.web.R;
-import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class yv2 implements v39 {
+public final class yv2 implements c59 {
 
     /* renamed from: a */
-    public final /* synthetic */ ckb f88355a;
+    public final /* synthetic */ s7e f91216a;
 
     /* renamed from: b */
-    public final /* synthetic */ Context f88356b;
+    public final /* synthetic */ Context f91217b;
 
     /* renamed from: c */
-    public final /* synthetic */ bw2 f88357c;
+    public final /* synthetic */ bw2 f91218c;
 
-    public yv2(bw2 bw2Var, ckb ckbVar, Context context) {
-        this.f88357c = bw2Var;
-        this.f88355a = ckbVar;
-        this.f88356b = context;
+    public yv2(bw2 bw2Var, s7e s7eVar, Context context) {
+        this.f91218c = bw2Var;
+        this.f91216a = s7eVar;
+        this.f91217b = context;
     }
 
-    @Override // p000.v39
-    /* renamed from: h */
-    public final void mo1657h(int i, View view) {
-        TLRPC.TL_help_country tL_help_country;
-        bw2 bw2Var = this.f88357c;
-        fm4 fm4Var = bw2Var.f6965Y1;
-        HashMap hashMap = bw2Var.f6967a2;
-        if (i == 0 || (tL_help_country = (TLRPC.TL_help_country) bw2Var.f6961U1.m21488G(i - 1).f20489H) == null) {
+    @Override // p000.c59
+    /* renamed from: f */
+    public final void mo461f(int i, View view) {
+        lxc lxcVar;
+        bw2 bw2Var = this.f91218c;
+        xn4 xn4Var = bw2Var.f6567b2;
+        HashMap hashMap = bw2Var.f6569d2;
+        if (i == 0 || (lxcVar = (lxc) bw2Var.f6563X1.m5491G(i - 1).f73107H) == null) {
             return;
         }
         boolean z = false;
-        if (hashMap.containsKey(tL_help_country.iso2)) {
-            fm4Var.mo7703c((m95) hashMap.remove(tL_help_country.iso2));
+        if (hashMap.containsKey(lxcVar.iso2)) {
+            xn4Var.mo14331c((yb5) hashMap.remove(lxcVar.iso2));
         } else {
             int size = hashMap.size();
-            int i2 = bw2Var.f6970d2;
+            int i2 = bw2Var.f6572g2;
             if (size >= i2) {
-                AbstractC1442pw.m22219v(s76.m24215a0(null, null, 2131746787, Integer.valueOf(i2)), new a01(bw2Var.f6971e2, this.f88355a), R.raw.info, 36);
+                AbstractC0409hx.m11241v(x96.m31752a0(null, null, 2131746676, Integer.valueOf(i2)), new q01(bw2Var.f6573h2, this.f91216a), R.raw.info, 36);
                 return;
             }
-            m95 m95Var = new m95(this.f88356b, tL_help_country);
-            m95Var.setOnClickListener(new vv2(bw2Var, (byte) 4));
-            fm4Var.mo7701a(m95Var);
-            hashMap.put(tL_help_country.iso2, m95Var);
+            yb5 yb5Var = new yb5(this.f91217b, lxcVar);
+            yb5Var.setOnClickListener(new vv2(bw2Var, (byte) 4));
+            xn4Var.mo14329a(yb5Var);
+            hashMap.put(lxcVar.iso2, yb5Var);
             z = true;
         }
-        if (view instanceof k0a) {
-            ((k0a) view).mo13678c(z, true);
+        if (view instanceof j1a) {
+            ((j1a) view).mo12849c(z, true);
         }
-        bw2Var.f6961U1.mo21494O(true);
-        bw2Var.f6962V1.m124c(hashMap.size(), true);
+        bw2Var.f6563X1.mo5498O(true);
+        bw2Var.f6564Y1.m26602c(hashMap.size(), true);
     }
 }

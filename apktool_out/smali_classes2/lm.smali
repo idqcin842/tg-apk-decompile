@@ -1,58 +1,87 @@
-.class public final Llm;
+.class public final synthetic Llm;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Lsm;
 
 
 # instance fields
-.field public a:Landroid/text/Layout;
+.field public final synthetic a:B
 
-.field public final b:Ljava/util/ArrayList;
+.field public final synthetic b:Lvm;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/ref/WeakReference;Landroid/text/Layout;)V
+.method public synthetic constructor <init>(Lvm;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p2, p0, Llm;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Llm;->b:Lvm;
+
     .line 4
-    new-instance p1, Ljava/util/ArrayList;
-
     .line 5
-    .line 6
-    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    .line 9
-    iput-object p1, p0, Llm;->b:Ljava/util/ArrayList;
-
-    .line 10
-    .line 11
-    iput-object p2, p0, Llm;->a:Landroid/text/Layout;
-
-    .line 12
-    .line 13
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()V
-    .locals 0
+.method public final a(Lorg/telegram/tgnet/TLRPC$Document;)V
+    .locals 2
 
     .line 1
-    iget-object p0, p0, Llm;->b:Ljava/util/ArrayList;
+    iget-byte v0, p0, Llm;->a:B
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
+    const/4 v1, 0x0
 
     .line 4
+    iget-object p0, p0, Llm;->b:Lvm;
+
     .line 5
     .line 6
+    packed-switch v0, :pswitch_data_0
+
+    .line 7
+    .line 8
+    .line 9
+    iput-object p1, p0, Lvm;->e:Lorg/telegram/tgnet/TLRPC$Document;
+
+    .line 10
+    .line 11
+    invoke-virtual {p0, v1}, Lvm;->i(Z)V
+
+    .line 12
+    .line 13
+    .line 14
     return-void
+
+    .line 15
+    :pswitch_0
+    iput-object p1, p0, Lvm;->e:Lorg/telegram/tgnet/TLRPC$Document;
+
+    .line 16
+    .line 17
+    invoke-virtual {p0, v1}, Lvm;->i(Z)V
+
+    .line 18
+    .line 19
+    .line 20
+    return-void
+
+    .line 21
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

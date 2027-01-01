@@ -1,147 +1,132 @@
 package p000;
 
-import android.app.Activity;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffColorFilter;
-import android.graphics.PorterDuffXfermode;
-import android.graphics.RectF;
-import android.graphics.drawable.Drawable;
-import android.view.MotionEvent;
-import android.view.View;
-import org.telegram.messenger.web.R;
+import android.view.ViewGroup;
+import java.util.ArrayList;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class zy3 extends View {
-
-    /* renamed from: a */
-    public tc0 f91739a;
-
-    /* renamed from: b */
-    public final Paint f91740b;
+public final class zy3 extends n59 {
 
     /* renamed from: c */
-    public final Paint f91741c;
+    public final boolean f94596c;
 
     /* renamed from: d */
-    public final Paint f91742d;
+    public final /* synthetic */ bz3 f94597d;
 
-    /* renamed from: e */
-    public final RectF f91743e;
-
-    /* renamed from: f */
-    public final Drawable f91744f;
-
-    /* renamed from: h */
-    public final String f91745h;
-
-    /* renamed from: n */
-    public int f91746n;
-
-    /* renamed from: r */
-    public int f91747r;
-
-    /* renamed from: s */
-    public int f91748s;
-
-    /* renamed from: w */
-    public int f91749w;
-
-    public zy3(Activity activity) {
-        super(activity);
-        this.f91740b = new Paint(1);
-        Paint paint = new Paint(1);
-        this.f91741c = paint;
-        Paint paint2 = new Paint(1);
-        this.f91742d = paint2;
-        this.f91743e = new RectF();
-        this.f91746n = -761748;
-        this.f91747r = AbstractC1097nl.m16645M(26.0f);
-        this.f91748s = zk7.f90703d4;
-        this.f91749w = 0;
-        Drawable mutate = getContext().getDrawable(R.drawable.calls_decline).mutate();
-        this.f91744f = mutate;
-        mutate.setColorFilter(new PorterDuffColorFilter(-1, PorterDuff.Mode.MULTIPLY));
-        paint.setTextSize(AbstractC1097nl.m16645M(18.0f));
-        paint.setTypeface(AbstractC1097nl.m16785o());
-        Paint.Align align = Paint.Align.CENTER;
-        paint.setTextAlign(align);
-        paint.setColor(-16777216);
-        paint.setXfermode(new PorterDuffXfermode(PorterDuff.Mode.DST_OUT));
-        paint2.setTextSize(AbstractC1097nl.m16645M(18.0f));
-        paint2.setTypeface(AbstractC1097nl.m16785o());
-        paint2.setTextAlign(align);
-        paint2.setColor(-16777216);
-        setLayerType(2, null);
-        setClickable(true);
-        this.f91745h = s76.m24195M0(2131751999, null);
+    public zy3(bz3 bz3Var, boolean z) {
+        this.f94597d = bz3Var;
+        this.f94596c = z;
     }
 
-    @Override // android.view.View
-    public final boolean dispatchTouchEvent(MotionEvent motionEvent) {
-        if (isEnabled()) {
-            return super.dispatchTouchEvent(motionEvent);
+    @Override // p000.n59
+    /* renamed from: D */
+    public final boolean mo88D(o69 o69Var) {
+        return true;
+    }
+
+    @Override // p000.s59
+    /* renamed from: b */
+    public final int mo91b() {
+        boolean z = this.f94596c;
+        bz3 bz3Var = this.f94597d;
+        return (z ? bz3Var.f7024r1 : bz3Var.f7020q1).size();
+    }
+
+    @Override // p000.s59
+    /* renamed from: d */
+    public final int mo92d(int i) {
+        return 0;
+    }
+
+    @Override // p000.s59
+    /* renamed from: t */
+    public final void mo93t(o69 o69Var, int i) {
+        ArrayList<TLRPC.Document> arrayList;
+        fm5 m7242k;
+        mc0 mc0Var = (mc0) o69Var.f49577a;
+        boolean z = this.f94596c;
+        bz3 bz3Var = this.f94597d;
+        kgc kgcVar = (kgc) (z ? bz3Var.f7024r1 : bz3Var.f7020q1).get(i);
+        mc0Var.setTag(kgcVar);
+        if (kgcVar instanceof mgc) {
+            arrayList = ((mgc) kgcVar).documents;
+        } else if (kgcVar instanceof ogc) {
+            TLRPC.TL_messages_stickerSet m5346o0 = dq6.m5214e0(bz3Var.f6988g1).m5346o0(dq6.m5211c0(kgcVar.set), false);
+            arrayList = m5346o0 == null ? null : m5346o0.documents;
+        } else {
+            arrayList = kgcVar.covers;
         }
-        return false;
-    }
-
-    @Override // android.view.View
-    public final void drawableStateChanged() {
-        super.drawableStateChanged();
-        tc0 tc0Var = this.f91739a;
-        if (tc0Var != null) {
-            tc0Var.setState(getDrawableState());
+        TLRPC.Document document = kgcVar.cover;
+        if (document == null) {
+            if (arrayList == null || arrayList.isEmpty()) {
+                document = null;
+            } else {
+                if (kgcVar.set != null) {
+                    for (int i2 = 0; i2 < arrayList.size(); i2++) {
+                        if (arrayList.get(i2).f52117id == kgcVar.set.thumb_document_id) {
+                            document = arrayList.get(i2);
+                            break;
+                        }
+                    }
+                }
+                document = null;
+                if (document == null) {
+                    document = arrayList.get(0);
+                }
+            }
+        }
+        if (document != null) {
+            if (z) {
+                mc0Var.setColorFilter(h27.m9661O4(document) ? w7e.m30871m0(bz3Var.f6978d2) : null);
+            }
+            TLObject m24569y = q94.m24569y(kgcVar.set.thumbs, 90, false, null, false);
+            cdb m18713d = om3.m18713d(kgcVar.set.thumbs, w7e.f81445W6, 0.2f, false);
+            if (m18713d != null) {
+                m18713d.f8185d = 512;
+                m18713d.f8186e = 512;
+            }
+            if (m24569y == null || h27.m9692a5(document)) {
+                m24569y = document;
+            }
+            boolean z2 = m24569y instanceof TLRPC.Document;
+            if (z2) {
+                m7242k = fm5.m7234c(q94.m24569y(document.thumbs, 90, false, null, false), document);
+            } else if (!(m24569y instanceof TLRPC.PhotoSize)) {
+                return;
+            } else {
+                m7242k = fm5.m7242k((TLRPC.PhotoSize) m24569y, document, kgcVar.set.thumb_version);
+            }
+            fm5 fm5Var = m7242k;
+            if (fm5Var != null) {
+                String str = !rdh.m25977e(z ? 16388 : 1) ? "30_30_firstframe" : "30_30";
+                if (z2 && (h27.m9673V2(document, true) || h27.m9692a5(document))) {
+                    if (m18713d != null) {
+                        mc0Var.m16320q(fm5.m7233b(document), str, m18713d, kgcVar);
+                        return;
+                    } else {
+                        mc0Var.m16314i(fm5.m7233b(document), str, fm5Var, null, 0, kgcVar);
+                        return;
+                    }
+                }
+                if (fm5Var.f18759p == 1) {
+                    mc0Var.m16318o(fm5Var, str, "tgs", m18713d, kgcVar);
+                } else {
+                    mc0Var.m16318o(fm5Var, null, "webp", m18713d, kgcVar);
+                }
+            }
         }
     }
 
-    @Override // android.view.View
-    public final void jumpDrawablesToCurrentState() {
-        super.jumpDrawablesToCurrentState();
-        tc0 tc0Var = this.f91739a;
-        if (tc0Var != null) {
-            tc0Var.jumpToCurrentState();
-        }
-    }
-
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        float width = getWidth() / 2.0f;
-        float height = getHeight() / 2.0f;
-        int i = this.f91746n;
-        Paint paint = this.f91740b;
-        paint.setColor(i);
-        float width2 = getWidth();
-        float height2 = getHeight();
-        RectF rectF = this.f91743e;
-        rectF.set(0.0f, 0.0f, width2, height2);
-        float f = this.f91747r;
-        canvas.drawRoundRect(rectF, f, f, paint);
-        Drawable drawable = this.f91744f;
-        drawable.setBounds((int) (width - (drawable.getIntrinsicWidth() / 2.0f)), (int) (height - (drawable.getIntrinsicHeight() / 2)), (int) ((drawable.getIntrinsicWidth() / 2) + width), (int) ((drawable.getIntrinsicHeight() / 2) + height));
-        drawable.setAlpha(this.f91748s);
-        drawable.draw(canvas);
-        int i2 = this.f91749w;
-        Paint paint2 = this.f91741c;
-        paint2.setAlpha(i2);
-        int i3 = (this.f91749w / zk7.f90703d4) * 38;
-        Paint paint3 = this.f91742d;
-        paint3.setAlpha(i3);
-        String str = this.f91745h;
-        canvas.drawText(str, width, AbstractC1097nl.m16645M(6.0f) + height, paint2);
-        canvas.drawText(str, width, height + AbstractC1097nl.m16645M(6.0f), paint3);
-        if (this.f91739a == null) {
-            tc0 m9582Y = gkb.m9582Y(gkb.m9656x0(null, gkb.f23861i6, false), 8, 8);
-            this.f91739a = m9582Y;
-            m9582Y.setCallback(this);
-        }
-        this.f91739a.setBounds(0, 0, getWidth(), getHeight());
-        this.f91739a.draw(canvas);
-    }
-
-    @Override // android.view.View
-    public final boolean verifyDrawable(Drawable drawable) {
-        return this.f91739a == drawable || super.verifyDrawable(drawable);
+    @Override // p000.s59
+    /* renamed from: x */
+    public final o69 mo94x(ViewGroup viewGroup, int i) {
+        yy3 yy3Var = new yy3(this, this.f94597d.getContext());
+        yy3Var.m16324u(AbstractC0361gm.m8796M(24.0f), AbstractC0361gm.m8796M(24.0f));
+        yy3Var.setLayerNum(1);
+        yy3Var.setAspectFit(true);
+        yy3Var.setLayoutParams(new a69(AbstractC0361gm.m8796M(34.0f), AbstractC0361gm.m8796M(34.0f)));
+        return new y49(yy3Var);
     }
 }

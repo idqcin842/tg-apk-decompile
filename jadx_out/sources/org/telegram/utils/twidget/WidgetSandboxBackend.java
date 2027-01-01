@@ -26,36 +26,37 @@ import java.util.zip.Inflater;
 import org.json.JSONArray;
 import org.json.JSONObject;
 import org.telegram.tgnet.TLObject;
-import p000.axc;
-import p000.ayc;
-import p000.bxc;
-import p000.cy0;
-import p000.f84;
-import p000.gyc;
-import p000.i10;
-import p000.ix5;
-import p000.lhc;
-import p000.med;
-import p000.nxc;
-import p000.o3c;
-import p000.rxc;
-import p000.sb4;
-import p000.twc;
-import p000.tyb;
-import p000.uwc;
-import p000.vwc;
-import p000.wdb;
-import p000.wxc;
-import p000.xxc;
-import p000.ywc;
-import p000.zk7;
-import p000.zwc;
+import p000.bnf;
+import p000.cmf;
+import p000.dmf;
+import p000.e9e;
+import p000.emf;
+import p000.enf;
+import p000.fmf;
+import p000.gmf;
+import p000.h20;
+import p000.ijh;
+import p000.jd4;
+import p000.knf;
+import p000.kp5;
+import p000.nkf;
+import p000.s6f;
+import p000.smf;
+import p000.t1e;
+import p000.u94;
+import p000.uy0;
+import p000.wmf;
+import p000.xlf;
+import p000.xm7;
+import p000.ylf;
+import p000.z3g;
+import p000.zlf;
 import p003j$.util.Objects;
 import p003j$.util.concurrent.ConcurrentHashMap;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-final class WidgetSandboxBackend implements rxc, twc {
+final class WidgetSandboxBackend implements wmf, xlf {
     private static final int MAX_CANVAS_WORDS = 2097152;
     private static final int MAX_COMPOSITION_LAYERS = 256;
     private static final int MAX_DISPLAY_OPS = 200000;
@@ -75,61 +76,34 @@ final class WidgetSandboxBackend implements rxc, twc {
     private long layerParseNanos;
     private int nextFont;
     private int nextRecord;
-    private final C1341z owner;
+    private final C1336z owner;
     private long pendingLayerBytes;
-    private gyc text;
+    private knf text;
     private final Object recordLock = new Object();
     private final long[] recordTimes = new long[240];
     private final ConcurrentHashMap<Integer, Paint> fonts = new ConcurrentHashMap<>();
     private final ConcurrentHashMap<Integer, Paint> deviceFonts = new ConcurrentHashMap<>();
     private final ConcurrentHashMap<Integer, Bitmap> images = new ConcurrentHashMap<>();
-    private final ConcurrentHashMap<Integer, uwc> canvases = new ConcurrentHashMap<>();
+    private final ConcurrentHashMap<Integer, ylf> canvases = new ConcurrentHashMap<>();
     private final Object canvasLock = new Object();
-    private final HashMap<Integer, vwc> pendingLayers = new HashMap<>();
-    private HashMap<Long, nxc> layerContents = new HashMap<>();
-    private final C1340y painter = new C1340y();
+    private final HashMap<Integer, zlf> pendingLayers = new HashMap<>();
+    private HashMap<Long, smf> layerContents = new HashMap<>();
+    private final C1335y painter = new C1335y();
 
-    public WidgetSandboxBackend(C1341z c1341z) {
-        this.owner = c1341z;
+    public WidgetSandboxBackend(C1336z c1336z) {
+        this.owner = c1336z;
     }
 
     private static void assertWorker() {
         if (Looper.myLooper() != Looper.getMainLooper()) {
             return;
         }
-        wdb.m29485b("Native layout and recording must run off UI");
+        t1e.m27432h("Native layout and recording must run off UI");
     }
 
     public static void checkJsonDepth(String str) {
-        int length = str.length();
-        int i = 0;
-        boolean z = false;
-        int i2 = 0;
-        while (i < length) {
-            char charAt = str.charAt(i);
-            if (z) {
-                if (charAt == '\\') {
-                    i++;
-                } else if (charAt == '\"') {
-                    z = false;
-                }
-            } else if (charAt == '\"') {
-                z = true;
-            } else if (charAt == '[' || charAt == '{') {
-                i2++;
-                if (i2 > 32) {
-                    ix5.m12226k("JSON nests too deep");
-                    return;
-                }
-            } else if (charAt == ']' || charAt == '}') {
-                if (i2 > 0) {
-                    i2--;
-                }
-            } else if (charAt == '\'' || charAt == '/' || charAt == '#') {
-                ix5.m12226k("Not JSON");
-                return;
-            }
-            i++;
+        if (ijh.m11907a(32, str)) {
+            kp5.m14729j("JSON nests too deep");
         }
     }
 
@@ -174,7 +148,7 @@ final class WidgetSandboxBackend implements rxc, twc {
         int i6;
         boolean z2;
         int i7;
-        long m15568a;
+        long m33493a;
         int i8;
         int indexOf = str.indexOf(44);
         if (!str.startsWith("data:") || indexOf < 0 || str.length() > 2097152) {
@@ -203,15 +177,15 @@ final class WidgetSandboxBackend implements rxc, twc {
             if (length >= 33) {
                 int i10 = 0;
                 while (true) {
-                    byte[] bArr4 = med.f42165a;
+                    byte[] bArr4 = z3g.f92241a;
                     if (i10 < 8) {
                         if (decode[i10] != bArr4[i10]) {
                             break;
                         }
                         i10++;
-                    } else if (med.m15570c(12, "IHDR", decode) && med.m15568a(8, decode) >= 13) {
-                        long m15568a2 = med.m15568a(16, decode);
-                        long m15568a3 = med.m15568a(20, decode);
+                    } else if (z3g.m33495c(12, "IHDR", decode) && z3g.m33493a(8, decode) >= 13) {
+                        long m33493a2 = z3g.m33493a(16, decode);
+                        long m33493a3 = z3g.m33493a(20, decode);
                         int i11 = decode[24] & 255;
                         int i12 = decode[25] & 255;
                         int i13 = decode[28] & 255;
@@ -221,39 +195,39 @@ final class WidgetSandboxBackend implements rxc, twc {
                                 if (i12 != 2) {
                                     i2 = i12 == 4 ? 2 : i12 == 6 ? 4 : 0;
                                 }
-                                if (i2 != 0 && i13 == 0 && m15568a2 > 0 && m15568a3 > 0 && m15568a2 * m15568a3 <= MAX_IMAGE_PIXELS) {
+                                if (i2 != 0 && i13 == 0 && m33493a2 > 0 && m33493a3 > 0 && m33493a2 * m33493a3 <= MAX_IMAGE_PIXELS) {
                                     CRC32 crc32 = new CRC32();
                                     i3 = 8;
                                     while (true) {
                                         if (i3 + 12 <= length) {
-                                            j2 = m15568a3;
+                                            j2 = m33493a3;
                                             bArr = bArr4;
                                             break;
                                         }
                                         bArr = bArr4;
-                                        m15568a = med.m15568a(i3, decode);
+                                        m33493a = z3g.m33493a(i3, decode);
                                         i8 = i3;
-                                        j2 = m15568a3;
-                                        if (m15568a > (length - i3) - 12) {
+                                        j2 = m33493a3;
+                                        if (m33493a > (length - i3) - 12) {
                                             break;
                                         }
                                         int i14 = i8 + 4;
-                                        if (med.m15570c(i14, "IEND", decode)) {
+                                        if (z3g.m33495c(i14, "IEND", decode)) {
                                             break;
                                         }
-                                        if (med.m15570c(i14, "IDAT", decode)) {
+                                        if (z3g.m33495c(i14, "IDAT", decode)) {
                                             crc32.reset();
-                                            int i15 = (int) m15568a;
+                                            int i15 = (int) m33493a;
                                             crc32.update(decode, i14, i15 + 4);
-                                            if (crc32.getValue() != med.m15568a(i8 + 8 + i15, decode)) {
+                                            if (crc32.getValue() != z3g.m33493a(i8 + 8 + i15, decode)) {
                                                 break;
                                             }
                                         }
-                                        i3 = ((int) m15568a) + 12 + i8;
+                                        i3 = ((int) m33493a) + 12 + i8;
                                         bArr4 = bArr;
-                                        m15568a3 = j2;
+                                        m33493a3 = j2;
                                     }
-                                    int i16 = (int) (((((i2 * m15568a2) * i11) + 7) / 8) + 1);
+                                    int i16 = (int) (((((i2 * m33493a2) * i11) + 7) / 8) + 1);
                                     byteArrayOutputStream = new ByteArrayOutputStream();
                                     ByteArrayOutputStream byteArrayOutputStream3 = new ByteArrayOutputStream();
                                     Inflater inflater = new Inflater(true);
@@ -266,19 +240,19 @@ final class WidgetSandboxBackend implements rxc, twc {
                                         if (i4 + 12 > length || j6 >= j2) {
                                             break;
                                         }
-                                        j3 = m15568a2;
+                                        j3 = m33493a2;
                                         try {
-                                            int m15568a4 = (int) med.m15568a(i4, decode);
-                                            if (m15568a4 > (length - i4) - 12) {
+                                            int m33493a4 = (int) z3g.m33493a(i4, decode);
+                                            if (m33493a4 > (length - i4) - 12) {
                                                 break;
                                             }
                                             int i17 = i4 + 4;
-                                            if (med.m15570c(i17, "IEND", decode)) {
+                                            if (z3g.m33495c(i17, "IEND", decode)) {
                                                 break;
                                             }
-                                            if (med.m15570c(i17, "IDAT", decode)) {
-                                                int min = z3 ? Math.min(2, m15568a4) : 0;
-                                                inflater.setInput(decode, i4 + 8 + min, m15568a4 - min);
+                                            if (z3g.m33495c(i17, "IDAT", decode)) {
+                                                int min = z3 ? Math.min(2, m33493a4) : 0;
+                                                inflater.setInput(decode, i4 + 8 + min, m33493a4 - min);
                                                 boolean z4 = false;
                                                 while (!inflater.needsInput() && !inflater.finished() && !z4) {
                                                     try {
@@ -291,13 +265,13 @@ final class WidgetSandboxBackend implements rxc, twc {
                                                                 if (j6 >= j2) {
                                                                     byteArrayOutputStream2 = byteArrayOutputStream;
                                                                     bArr3 = bArr2;
-                                                                    i6 = m15568a4;
+                                                                    i6 = m33493a4;
                                                                     z2 = z4;
                                                                     i7 = inflate;
                                                                     break;
                                                                 }
                                                                 bArr3 = bArr2;
-                                                                i6 = m15568a4;
+                                                                i6 = m33493a4;
                                                                 long j7 = i16;
                                                                 long j8 = j6 * j7;
                                                                 byteArrayOutputStream2 = byteArrayOutputStream;
@@ -311,7 +285,7 @@ final class WidgetSandboxBackend implements rxc, twc {
                                                                         j6++;
                                                                         z4 = z2;
                                                                         bArr2 = bArr3;
-                                                                        m15568a4 = i6;
+                                                                        m33493a4 = i6;
                                                                         byteArrayOutputStream = byteArrayOutputStream2;
                                                                         inflate = i7;
                                                                     } else {
@@ -327,7 +301,7 @@ final class WidgetSandboxBackend implements rxc, twc {
                                                             }
                                                             length = i5;
                                                             bArr2 = bArr3;
-                                                            m15568a4 = i6;
+                                                            m33493a4 = i6;
                                                             byteArrayOutputStream = byteArrayOutputStream2;
                                                         } else {
                                                             break;
@@ -336,14 +310,14 @@ final class WidgetSandboxBackend implements rxc, twc {
                                                         byteArrayOutputStream2 = byteArrayOutputStream;
                                                         i5 = length;
                                                         bArr3 = bArr2;
-                                                        i6 = m15568a4;
+                                                        i6 = m33493a4;
                                                         z4 = true;
                                                     }
                                                 }
                                                 byteArrayOutputStream2 = byteArrayOutputStream;
                                                 i5 = length;
                                                 bArr3 = bArr2;
-                                                i6 = m15568a4;
+                                                i6 = m33493a4;
                                                 z4 = z4;
                                                 if (z4) {
                                                     break;
@@ -353,15 +327,15 @@ final class WidgetSandboxBackend implements rxc, twc {
                                                 byteArrayOutputStream2 = byteArrayOutputStream;
                                                 i5 = length;
                                                 bArr3 = bArr2;
-                                                i6 = m15568a4;
-                                                if (byteArrayOutputStream2.size() == 0 && !med.m15570c(i17, "IHDR", decode)) {
+                                                i6 = m33493a4;
+                                                if (byteArrayOutputStream2.size() == 0 && !z3g.m33495c(i17, "IHDR", decode)) {
                                                     byteArrayOutputStream3.write(decode, i4, i6 + 12);
                                                 }
                                                 z = z3;
                                             }
                                             i4 += i6 + 12;
                                             length = i5;
-                                            m15568a2 = j3;
+                                            m33493a2 = j3;
                                             bArr2 = bArr3;
                                             byteArrayOutputStream = byteArrayOutputStream2;
                                         } catch (Throwable th) {
@@ -382,8 +356,8 @@ final class WidgetSandboxBackend implements rxc, twc {
                                             byteArrayOutputStream4.write(bArr, 0, 8);
                                             byte[] bArr6 = new byte[13];
                                             System.arraycopy(decode, 16, bArr6, 0, 13);
-                                            med.m15569b(j4, bArr6, 4);
-                                            med.m15571d(byteArrayOutputStream4, "IHDR", bArr6, crc32);
+                                            z3g.m33494b(j4, bArr6, 4);
+                                            z3g.m33496d(byteArrayOutputStream4, "IHDR", bArr6, crc32);
                                             byte[] byteArray2 = byteArrayOutputStream3.toByteArray();
                                             byteArrayOutputStream4.write(byteArray2, 0, byteArray2.length);
                                             Deflater deflater = new Deflater();
@@ -395,8 +369,8 @@ final class WidgetSandboxBackend implements rxc, twc {
                                                 byteArrayOutputStream5.write(bArr7, 0, deflater.deflate(bArr7));
                                             }
                                             deflater.end();
-                                            med.m15571d(byteArrayOutputStream4, "IDAT", byteArrayOutputStream5.toByteArray(), crc32);
-                                            med.m15571d(byteArrayOutputStream4, "IEND", new byte[0], crc32);
+                                            z3g.m33496d(byteArrayOutputStream4, "IDAT", byteArrayOutputStream5.toByteArray(), crc32);
+                                            z3g.m33496d(byteArrayOutputStream4, "IEND", new byte[0], crc32);
                                             byte[] byteArray3 = byteArrayOutputStream4.toByteArray();
                                             Bitmap decodeByteArray = BitmapFactory.decodeByteArray(byteArray3, 0, byteArray3.length);
                                             if (decodeByteArray != null) {
@@ -416,11 +390,11 @@ final class WidgetSandboxBackend implements rxc, twc {
                             while (true) {
                                 if (i3 + 12 <= length) {
                                 }
-                                i3 = ((int) m15568a) + 12 + i8;
+                                i3 = ((int) m33493a) + 12 + i8;
                                 bArr4 = bArr;
-                                m15568a3 = j2;
+                                m33493a3 = j2;
                             }
-                            int i162 = (int) (((((i2 * m15568a2) * i11) + 7) / 8) + 1);
+                            int i162 = (int) (((((i2 * m33493a2) * i11) + 7) / 8) + 1);
                             byteArrayOutputStream = new ByteArrayOutputStream();
                             ByteArrayOutputStream byteArrayOutputStream32 = new ByteArrayOutputStream();
                             Inflater inflater2 = new Inflater(true);
@@ -436,7 +410,7 @@ final class WidgetSandboxBackend implements rxc, twc {
                                 break;
                                 i4 += i6 + 12;
                                 length = i5;
-                                m15568a2 = j3;
+                                m33493a2 = j3;
                                 bArr2 = bArr3;
                                 byteArrayOutputStream = byteArrayOutputStream2;
                             }
@@ -499,15 +473,15 @@ final class WidgetSandboxBackend implements rxc, twc {
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
-    private ayc[] layers(JSONObject jSONObject, float f) {
+    private enf[] layers(JSONObject jSONObject, float f) {
         int i;
-        HashMap<Long, nxc> hashMap;
-        ayc[] aycVarArr;
+        HashMap<Long, smf> hashMap;
+        enf[] enfVarArr;
         int i2;
         int i3;
         JSONArray jSONArray;
         JSONArray optJSONArray;
-        HashMap<Long, nxc> hashMap2;
+        HashMap<Long, smf> hashMap2;
         boolean z;
         JSONObject jSONObject2;
         JSONArray jSONArray2;
@@ -516,12 +490,12 @@ final class WidgetSandboxBackend implements rxc, twc {
         float[] fArr2;
         int i4;
         int i5;
-        axc zwcVar;
+        fmf emfVar;
         float f2 = f;
         JSONArray optJSONArray2 = jSONObject.optJSONArray("l");
         int min = optJSONArray2 == null ? 0 : Math.min(optJSONArray2.length(), 256);
-        HashMap<Long, nxc> hashMap3 = new HashMap<>();
-        ayc[] aycVarArr2 = new ayc[min];
+        HashMap<Long, smf> hashMap3 = new HashMap<>();
+        enf[] enfVarArr2 = new enf[min];
         int i6 = 0;
         int i7 = 0;
         long j2 = 0;
@@ -529,7 +503,7 @@ final class WidgetSandboxBackend implements rxc, twc {
             if (i6 >= min) {
                 i = min;
                 hashMap = hashMap3;
-                aycVarArr = aycVarArr2;
+                enfVarArr = enfVarArr2;
                 i2 = i7;
                 break;
             }
@@ -539,10 +513,10 @@ final class WidgetSandboxBackend implements rxc, twc {
                 long optLong2 = optJSONObject.optLong("cv");
                 JSONArray optJSONArray3 = optJSONObject.optJSONArray("b");
                 if (optJSONArray3 != null && ((optJSONArray = optJSONObject.optJSONArray("k")) == null || optJSONArray.length() <= 8192)) {
-                    nxc nxcVar = this.layerContents.get(Long.valueOf(optLong));
+                    smf smfVar = this.layerContents.get(Long.valueOf(optLong));
                     i3 = i6;
-                    vwc vwcVar = this.pendingLayers.get(Integer.valueOf(i3));
-                    if (vwcVar != null) {
+                    zlf zlfVar = this.pendingLayers.get(Integer.valueOf(i3));
+                    if (zlfVar != null) {
                         int i8 = i7;
                         double d = f2;
                         int floor = (int) Math.floor(optJSONArray3.optDouble(0) * d);
@@ -555,62 +529,62 @@ final class WidgetSandboxBackend implements rxc, twc {
                         long j4 = ceil2 - floor2;
                         if (j3 <= 0 || j4 <= 0 || j3 > 2147483647L || j4 > 2147483647L) {
                             jSONArray = optJSONArray2;
-                            aycVarArr = aycVarArr2;
+                            enfVarArr = enfVarArr2;
                             i2 = i8;
                             i7 = i2;
                             i6 = i3 + 1;
                             f2 = f;
                             hashMap3 = hashMap;
-                            aycVarArr2 = aycVarArr;
+                            enfVarArr2 = enfVarArr;
                             min = i;
                             optJSONArray2 = jSONArray;
                         } else {
                             if (j3 * j4 > 33554432 - j2) {
-                                aycVarArr = aycVarArr2;
+                                enfVarArr = enfVarArr2;
                                 i2 = i8;
                                 break;
                             }
                             if (Build.VERSION.SDK_INT >= 29) {
                                 i5 = ceil;
                                 i4 = ceil2;
-                                zwcVar = new ywc(floor, floor2, ceil, ceil2, "widget-sandbox-layer");
+                                emfVar = new dmf(floor, floor2, ceil, ceil2, "widget-sandbox-layer");
                             } else {
                                 i4 = ceil2;
                                 i5 = ceil;
-                                zwcVar = new zwc(floor, floor2, i5, i4);
+                                emfVar = new emf(floor, floor2, i5, i4);
                             }
-                            Canvas mo1989a = zwcVar.mo1989a();
+                            Canvas mo5080a = emfVar.mo5080a();
                             try {
-                                mo1989a.translate(-floor, -floor2);
-                                mo1989a.scale(f2, f2);
+                                mo5080a.translate(-floor, -floor2);
+                                mo5080a.scale(f2, f2);
                                 jSONObject2 = optJSONObject;
-                                aycVarArr = aycVarArr2;
+                                enfVarArr = enfVarArr2;
                                 jSONArray = optJSONArray2;
                                 jSONArray2 = optJSONArray;
                                 i2 = i8;
                                 hashMap2 = hashMap;
-                                this.painter.m20776g(mo1989a, vwcVar, this, f2, floor / f2, floor2 / f2, i5 / f2, i4 / f2);
-                                zwcVar.mo1992d();
-                                nxcVar = new nxc(zwcVar, (int) optLong2);
+                                this.painter.m21778g(mo5080a, zlfVar, this, f2, floor / f2, floor2 / f2, i5 / f2, i4 / f2);
+                                emfVar.mo5083d();
+                                smfVar = new smf(emfVar, (int) optLong2);
                                 z = true;
-                                axc axcVar = nxcVar.f47239a;
-                                j = (axcVar.f3899c - axcVar.f3897a) * (axcVar.f3900d - axcVar.f3898b);
+                                fmf fmfVar = smfVar.f69960a;
+                                j = (fmfVar.f18802c - fmfVar.f18800a) * (fmfVar.f18803d - fmfVar.f18801b);
                                 if (j <= 33554432 - j2) {
                                     hashMap = hashMap2;
                                     break;
                                 }
                                 j2 += j;
                                 hashMap = hashMap2;
-                                hashMap.put(Long.valueOf(optLong), nxcVar);
+                                hashMap.put(Long.valueOf(optLong), smfVar);
                                 JSONArray optJSONArray4 = jSONObject2.optJSONArray("l");
                                 float[] fArr3 = null;
                                 if (optJSONArray4 != null) {
                                     float[] fArr4 = new float[4];
-                                    C1340y.m20767e(optJSONArray4, fArr4, 4, new float[0]);
+                                    C1335y.m21769e(optJSONArray4, fArr4, 4, new float[0]);
                                     JSONArray optJSONArray5 = jSONObject2.optJSONArray("q");
                                     if (optJSONArray5 != null) {
                                         fArr3 = new float[8];
-                                        C1340y.m20767e(optJSONArray5, fArr3, 8, new float[0]);
+                                        C1335y.m21769e(optJSONArray5, fArr3, 8, new float[0]);
                                     }
                                     fArr2 = fArr3;
                                     fArr = fArr4;
@@ -620,17 +594,17 @@ final class WidgetSandboxBackend implements rxc, twc {
                                 }
                                 int length = jSONArray2 == null ? 0 : (jSONArray2.length() / 8) << 3;
                                 float[] fArr5 = new float[length];
-                                C1340y.m20767e(jSONArray2, fArr5, length, new float[0]);
+                                C1335y.m21769e(jSONArray2, fArr5, length, new float[0]);
                                 i7 = i2 + 1;
-                                aycVarArr[i2] = new ayc(axcVar, fArr, fArr2, jSONObject2.optDouble("ts"), jSONObject2.optDouble("td"), jSONObject2.optInt("tr") != 0 ? z : false, fArr5);
+                                enfVarArr[i2] = new enf(fmfVar, fArr, fArr2, jSONObject2.optDouble("ts"), jSONObject2.optDouble("td"), jSONObject2.optInt("tr") != 0 ? z : false, fArr5);
                                 i6 = i3 + 1;
                                 f2 = f;
                                 hashMap3 = hashMap;
-                                aycVarArr2 = aycVarArr;
+                                enfVarArr2 = enfVarArr;
                                 min = i;
                                 optJSONArray2 = jSONArray;
                             } catch (Throwable th) {
-                                zwcVar.mo1992d();
+                                emfVar.mo5083d();
                                 throw th;
                             }
                         }
@@ -638,23 +612,23 @@ final class WidgetSandboxBackend implements rxc, twc {
                         jSONArray = optJSONArray2;
                         i = min;
                         hashMap2 = hashMap3;
-                        aycVarArr = aycVarArr2;
+                        enfVarArr = enfVarArr2;
                         z = true;
                         i2 = i7;
                         jSONObject2 = optJSONObject;
                         jSONArray2 = optJSONArray;
-                        if (nxcVar == null || nxcVar.f47240b != ((int) optLong2)) {
+                        if (smfVar == null || smfVar.f69961b != ((int) optLong2)) {
                             hashMap = hashMap2;
                             i7 = i2;
                             i6 = i3 + 1;
                             f2 = f;
                             hashMap3 = hashMap;
-                            aycVarArr2 = aycVarArr;
+                            enfVarArr2 = enfVarArr;
                             min = i;
                             optJSONArray2 = jSONArray;
                         }
-                        axc axcVar2 = nxcVar.f47239a;
-                        j = (axcVar2.f3899c - axcVar2.f3897a) * (axcVar2.f3900d - axcVar2.f3898b);
+                        fmf fmfVar2 = smfVar.f69960a;
+                        j = (fmfVar2.f18802c - fmfVar2.f18800a) * (fmfVar2.f18803d - fmfVar2.f18801b);
                         if (j <= 33554432 - j2) {
                         }
                     }
@@ -664,23 +638,23 @@ final class WidgetSandboxBackend implements rxc, twc {
             jSONArray = optJSONArray2;
             i = min;
             hashMap = hashMap3;
-            aycVarArr = aycVarArr2;
+            enfVarArr = enfVarArr2;
             i2 = i7;
             i7 = i2;
             i6 = i3 + 1;
             f2 = f;
             hashMap3 = hashMap;
-            aycVarArr2 = aycVarArr;
+            enfVarArr2 = enfVarArr;
             min = i;
             optJSONArray2 = jSONArray;
         }
         this.layerContents = hashMap;
         if (i2 == i) {
-            return aycVarArr;
+            return enfVarArr;
         }
-        ayc[] aycVarArr3 = new ayc[i2];
-        System.arraycopy(aycVarArr, 0, aycVarArr3, 0, i2);
-        return aycVarArr3;
+        enf[] enfVarArr3 = new enf[i2];
+        System.arraycopy(enfVarArr, 0, enfVarArr3, 0, i2);
+        return enfVarArr3;
     }
 
     public static float[] metrics(int i, Paint paint, float f, Rect rect) {
@@ -695,7 +669,7 @@ final class WidgetSandboxBackend implements rxc, twc {
         if (f <= 0.0f || f > 10000.0f) {
             f = 16.0f;
         }
-        Paint paint = new Paint(zk7.f90576L1);
+        Paint paint = new Paint(xm7.f86556L1);
         paint.setTextSize(f);
         paint.setTypeface(typeface(str, i, z));
         String featureSettings = featureSettings(str2);
@@ -721,16 +695,16 @@ final class WidgetSandboxBackend implements rxc, twc {
     /* JADX WARN: Finally extract failed */
     /* JADX WARN: Multi-variable type inference failed */
     /* JADX WARN: Type inference failed for: r1v0, types: [byte[]] */
-    /* JADX WARN: Type inference failed for: r1v1, types: [axc] */
+    /* JADX WARN: Type inference failed for: r1v1, types: [fmf] */
     /* JADX WARN: Type inference failed for: r1v2 */
     private void recordLocked(byte[] bArr, byte[] bArr2, double d, int i, int i2, float f, float f2, int i3, int i4) {
         int i5;
         int i6;
-        axc zwcVar;
+        fmf emfVar;
         ?? r1 = bArr;
         if (r1.length > MAX_LIST_BYTES) {
             clearPendingLayers();
-            ix5.m12226k("Display list");
+            kp5.m14729j("Display list");
             return;
         }
         long elapsedRealtime = SystemClock.elapsedRealtime();
@@ -747,37 +721,37 @@ final class WidgetSandboxBackend implements rxc, twc {
         Trace.beginSection("WidgetSandbox:Record");
         double nanoTime = d - (System.nanoTime() / 1.0E9d);
         if (Build.VERSION.SDK_INT >= 29) {
-            zwcVar = new ywc(0, 0, i, i2, "widget-sandbox-content");
+            emfVar = new dmf(0, 0, i, i2, "widget-sandbox-content");
             i5 = i;
             i6 = i2;
         } else {
             i5 = i;
             i6 = i2;
-            zwcVar = new zwc(0, 0, i5, i6);
+            emfVar = new emf(0, 0, i5, i6);
         }
-        axc axcVar = zwcVar;
+        fmf fmfVar = emfVar;
         try {
             try {
                 try {
-                    vwc m28657b = vwc.m28657b(r1);
+                    zlf m34147b = zlf.m34147b(r1);
                     String text = text(bArr2);
                     checkJsonDepth(text);
                     JSONObject jSONObject = new JSONObject(text);
                     System.nanoTime();
-                    this.painter.m20773c(i5, i6);
-                    Canvas mo1989a = axcVar.mo1989a();
+                    this.painter.m21775c(i5, i6);
+                    Canvas mo5080a = fmfVar.mo5080a();
                     try {
-                        mo1989a.scale(f, f);
-                        this.painter.m20776g(mo1989a, m28657b, this, f, 0.0f, 0.0f, i5 / f, i6 / f);
-                        axcVar.mo1992d();
-                        ayc[] layers = layers(jSONObject, f);
-                        C1341z c1341z = this.owner;
+                        mo5080a.scale(f, f);
+                        this.painter.m21778g(mo5080a, m34147b, this, f, 0.0f, 0.0f, i5 / f, i6 / f);
+                        fmfVar.mo5083d();
+                        enf[] layers = layers(jSONObject, f);
+                        C1336z c1336z = this.owner;
                         System.nanoTime();
-                        c1341z.getClass();
-                        c1341z.f55053S = null;
-                        this.owner.m20786c(axcVar, layers, nanoTime, i, i6, f2, (System.nanoTime() - r10) / 1000000.0f, i3, i4, m28657b.f78241b, this.text);
+                        c1336z.getClass();
+                        c1336z.f56929S = null;
+                        this.owner.m21788c(fmfVar, layers, nanoTime, i, i6, f2, (System.nanoTime() - r10) / 1000000.0f, i3, i4, m34147b.f93659b, this.text);
                     } catch (Throwable th) {
-                        axcVar.mo1992d();
+                        fmfVar.mo5083d();
                         throw th;
                     }
                 } finally {
@@ -786,43 +760,43 @@ final class WidgetSandboxBackend implements rxc, twc {
                 }
             } catch (Exception e) {
                 e = e;
-                r1 = axcVar;
-                r1.mo1990b();
+                r1 = fmfVar;
+                r1.mo5081b();
                 throw e;
             }
         } catch (Exception e2) {
             e = e2;
-            r1.mo1990b();
+            r1.mo5081b();
             throw e;
         }
     }
 
-    private uwc reserveCanvas(int i, int i2, int i3) {
-        uwc uwcVar;
+    private ylf reserveCanvas(int i, int i2, int i3) {
+        ylf ylfVar;
         long j = i2 * i3;
         if (j > MAX_IMAGE_PIXELS) {
-            ix5.m12226k("Canvas dimensions");
+            kp5.m14729j("Canvas dimensions");
             return null;
         }
         synchronized (this.canvasLock) {
             long j2 = j << 3;
             long imageBytes = imageBytes() + j2;
-            for (Map.Entry<Integer, uwc> entry : this.canvases.entrySet()) {
+            for (Map.Entry<Integer, ylf> entry : this.canvases.entrySet()) {
                 if (entry.getKey().intValue() != i) {
-                    imageBytes += entry.getValue().f74583W;
+                    imageBytes += entry.getValue().f90247W;
                 }
             }
             if (imageBytes > 33554432) {
                 throw new IllegalArgumentException("Canvas memory budget");
             }
-            uwcVar = this.canvases.get(Integer.valueOf(i));
-            if (uwcVar == null) {
-                uwcVar = new uwc(i);
-                this.canvases.put(Integer.valueOf(i), uwcVar);
+            ylfVar = this.canvases.get(Integer.valueOf(i));
+            if (ylfVar == null) {
+                ylfVar = new ylf(i);
+                this.canvases.put(Integer.valueOf(i), ylfVar);
             }
-            uwcVar.f74583W = j2;
+            ylfVar.f90247W = j2;
         }
-        return uwcVar;
+        return ylfVar;
     }
 
     public static String text(byte[] bArr) {
@@ -893,22 +867,22 @@ final class WidgetSandboxBackend implements rxc, twc {
         return Typeface.create(typeface2, (i < 600 ? 0 : 1) | (z ? 2 : 0));
     }
 
-    @Override // p000.rxc
+    @Override // p000.wmf
     public Bitmap canvas(int i) {
-        uwc uwcVar = this.canvases.get(Integer.valueOf(i));
-        if (uwcVar == null) {
+        ylf ylfVar = this.canvases.get(Integer.valueOf(i));
+        if (ylfVar == null) {
             return null;
         }
-        return uwcVar.m27170j();
+        return ylfVar.m33112j();
     }
 
-    @Override // p000.twc
+    @Override // p000.xlf
     public Bitmap canvasBitmap(int i) {
-        uwc uwcVar = this.canvases.get(Integer.valueOf(i));
-        if (uwcVar == null) {
+        ylf ylfVar = this.canvases.get(Integer.valueOf(i));
+        if (ylfVar == null) {
             return null;
         }
-        return uwcVar.m27170j();
+        return ylfVar.m33112j();
     }
 
     public byte[] canvasRead(int i, int i2, int i3, int i4, int i5) {
@@ -917,26 +891,26 @@ final class WidgetSandboxBackend implements rxc, twc {
         if (i4 <= 0 || i5 <= 0 || i4 * i5 > MAX_IMAGE_PIXELS) {
             return null;
         }
-        uwc uwcVar = this.canvases.get(Integer.valueOf(i));
-        if (uwcVar == null) {
+        ylf ylfVar = this.canvases.get(Integer.valueOf(i));
+        if (ylfVar == null) {
             return new byte[(i4 * i5) << 2];
         }
-        synchronized (uwcVar) {
+        synchronized (ylfVar) {
             byte[] bArr = new byte[(Math.max(i4, 0) * Math.max(i5, 0)) << 2];
-            if (uwcVar.f74599o == null) {
+            if (ylfVar.f90263o == null) {
                 return bArr;
             }
             int max = Math.max(0, i6);
             int max2 = Math.max(0, i3);
-            int min = Math.min(uwcVar.f74599o.getWidth(), i6 + i4);
-            int min2 = Math.min(uwcVar.f74599o.getHeight(), i5 + i3);
+            int min = Math.min(ylfVar.f90263o.getWidth(), i6 + i4);
+            int min2 = Math.min(ylfVar.f90263o.getHeight(), i5 + i3);
             if (min <= max || min2 <= max2) {
                 return bArr;
             }
             int i7 = min - max;
             int i8 = min2 - max2;
             int[] iArr = new int[i7 * i8];
-            uwcVar.f74599o.getPixels(iArr, 0, i7, max, max2, i7, i8);
+            ylfVar.f90263o.getPixels(iArr, 0, i7, max, max2, i7, i8);
             int i9 = max2;
             while (i9 < min2) {
                 int i10 = max;
@@ -958,13 +932,13 @@ final class WidgetSandboxBackend implements rxc, twc {
     }
 
     public void canvasRelease(int i) {
-        uwc remove;
+        ylf remove;
         assertWorker();
         synchronized (this.canvasLock) {
             remove = this.canvases.remove(Integer.valueOf(i));
         }
         if (remove != null) {
-            remove.m27169i();
+            remove.m33111i();
         }
     }
 
@@ -975,44 +949,44 @@ final class WidgetSandboxBackend implements rxc, twc {
             return;
         }
         if (iArr.length > 2097152) {
-            ix5.m12226k("Canvas batch");
+            kp5.m14729j("Canvas batch");
             return;
         }
-        uwc reserveCanvas = reserveCanvas(i, i2, i3);
+        ylf reserveCanvas = reserveCanvas(i, i2, i3);
         synchronized (reserveCanvas) {
-            Bitmap bitmap = reserveCanvas.f74599o;
-            if (bitmap == null || bitmap.getWidth() != i2 || reserveCanvas.f74599o.getHeight() != i3) {
-                Bitmap bitmap2 = reserveCanvas.f74599o;
+            Bitmap bitmap = reserveCanvas.f90263o;
+            if (bitmap == null || bitmap.getWidth() != i2 || reserveCanvas.f90263o.getHeight() != i3) {
+                Bitmap bitmap2 = reserveCanvas.f90263o;
                 if (bitmap2 != null) {
                     bitmap2.recycle();
                 }
-                reserveCanvas.f74599o = Bitmap.createBitmap(i2, i3, Bitmap.Config.ARGB_8888);
-                reserveCanvas.f74601q = new Canvas(reserveCanvas.f74599o);
+                reserveCanvas.f90263o = Bitmap.createBitmap(i2, i3, Bitmap.Config.ARGB_8888);
+                reserveCanvas.f90265q = new Canvas(reserveCanvas.f90263o);
             }
-            reserveCanvas.f74604t = iArr;
-            reserveCanvas.f74605u = 0;
-            reserveCanvas.f74584X = 0L;
-            int saveCount = reserveCanvas.f74601q.getSaveCount();
+            reserveCanvas.f90268t = iArr;
+            reserveCanvas.f90269u = 0;
+            reserveCanvas.f90248X = 0L;
+            int saveCount = reserveCanvas.f90265q.getSaveCount();
             while (true) {
                 try {
                     try {
-                        if (reserveCanvas.f74605u >= iArr.length) {
+                        if (reserveCanvas.f90269u >= iArr.length) {
                             break;
                         } else {
-                            reserveCanvas.m27168h(this);
+                            reserveCanvas.m33110h(this);
                         }
                     } catch (ArrayIndexOutOfBoundsException unused) {
                         throw new IllegalArgumentException("Canvas batch: truncated");
                     }
                 } finally {
-                    reserveCanvas.f74601q.restoreToCount(saveCount);
-                    reserveCanvas.f74604t = null;
-                    reserveCanvas.f74602r++;
+                    reserveCanvas.f90265q.restoreToCount(saveCount);
+                    reserveCanvas.f90268t = null;
+                    reserveCanvas.f90266r++;
                 }
             }
         }
         if (this.canvases.get(Integer.valueOf(i)) != reserveCanvas) {
-            reserveCanvas.m27169i();
+            reserveCanvas.m33111i();
         }
     }
 
@@ -1025,13 +999,13 @@ final class WidgetSandboxBackend implements rxc, twc {
 
     public float[] defineFont(int i, byte[] bArr, float f, int i2, boolean z, byte[] bArr2) {
         if (this.fonts.size() >= 4096 && !this.fonts.containsKey(Integer.valueOf(i))) {
-            ix5.m12226k("Too many fonts");
+            kp5.m14729j("Too many fonts");
             return null;
         }
-        Paint[] paints = paints(text(bArr), f, i2, z, text(bArr2), this.owner.f55078l);
+        Paint[] paints = paints(text(bArr), f, i2, z, text(bArr2), this.owner.f56954l);
         this.fonts.put(Integer.valueOf(i), paints[0]);
         this.deviceFonts.put(Integer.valueOf(i), paints[1]);
-        return metrics(i, paints[1], this.owner.f55078l, new Rect());
+        return metrics(i, paints[1], this.owner.f56954l, new Rect());
     }
 
     public void defineImage(int i, int i2, int i3, byte[] bArr) {
@@ -1071,21 +1045,21 @@ final class WidgetSandboxBackend implements rxc, twc {
         this.deviceFonts.remove(Integer.valueOf(i));
     }
 
-    @Override // p000.rxc
+    @Override // p000.wmf
     public Paint deviceFont(int i) {
         return this.deviceFonts.get(Integer.valueOf(i));
     }
 
-    @Override // p000.twc
+    @Override // p000.xlf
     public Paint font(int i) {
         return this.fonts.get(Integer.valueOf(i));
     }
 
     public byte[] formatIntl(byte[] bArr) {
-        return i10.m11254d(text(bArr)).getBytes(StandardCharsets.UTF_8);
+        return h20.m9601d(text(bArr)).getBytes(StandardCharsets.UTF_8);
     }
 
-    @Override // p000.rxc, p000.twc
+    @Override // p000.wmf, p000.xlf
     public Bitmap image(int i) {
         return this.images.get(Integer.valueOf(i));
     }
@@ -1110,10 +1084,10 @@ final class WidgetSandboxBackend implements rxc, twc {
         assertWorker();
         long nanoTime = System.nanoTime();
         if (i < 0 || i >= 256 || bArr.length > MAX_LIST_BYTES) {
-            ix5.m12226k("Layer");
+            kp5.m14729j("Layer");
             return;
         }
-        vwc m28657b = vwc.m28657b(bArr);
+        zlf m34147b = zlf.m34147b(bArr);
         synchronized (this.recordLock) {
             long j = this.pendingLayerBytes;
             if (bArr.length + j > MAX_PENDING_LAYER_BYTES) {
@@ -1121,29 +1095,29 @@ final class WidgetSandboxBackend implements rxc, twc {
                 throw new IllegalArgumentException("Layers");
             }
             this.pendingLayerBytes = j + bArr.length;
-            this.pendingLayers.put(Integer.valueOf(i), m28657b);
+            this.pendingLayers.put(Integer.valueOf(i), m34147b);
             this.layerParseNanos = (System.nanoTime() - nanoTime) + this.layerParseNanos;
         }
     }
 
     public void selectableText(byte[] bArr) {
-        gyc gycVar;
+        knf knfVar;
         assertWorker();
         String text = text(bArr);
         checkJsonDepth(text);
         try {
             ConcurrentHashMap<Integer, Paint> concurrentHashMap = this.deviceFonts;
             Objects.requireNonNull(concurrentHashMap);
-            gycVar = gyc.m9950a(text, new o3c(concurrentHashMap, (byte) 19), this.owner.f55078l);
+            knfVar = knf.m14711a(text, new cmf(concurrentHashMap, (byte) 2), this.owner.f56954l);
         } catch (Exception unused) {
-            gycVar = null;
+            knfVar = null;
         }
         synchronized (this.recordLock) {
-            this.text = gycVar;
+            this.text = knfVar;
         }
     }
 
-    public C1341z session() {
+    public C1336z session() {
         return this.owner;
     }
 
@@ -1155,13 +1129,14 @@ final class WidgetSandboxBackend implements rxc, twc {
         boolean z;
         boolean z2;
         boolean z3;
+        boolean z4;
         boolean isEmpty;
         String text = text(bArr);
         if (jsonSignal(i)) {
             checkJsonDepth(text);
         }
-        C1341z c1341z = this.owner;
-        c1341z.getClass();
+        C1336z c1336z = this.owner;
+        c1336z.getClass();
         byte b = 6;
         try {
             if (i == 8) {
@@ -1172,26 +1147,26 @@ final class WidgetSandboxBackend implements rxc, twc {
                 String optString = jSONObject2.optString("area");
                 JSONObject optJSONObject = jSONObject2.optJSONObject("values");
                 if ("local".equals(optString) || "session".equals(optString)) {
-                    synchronized (c1341z.f55089w) {
-                        isEmpty = c1341z.f55089w.isEmpty();
-                        HashMap hashMap = c1341z.f55089w;
+                    synchronized (c1336z.f56965w) {
+                        isEmpty = c1336z.f56965w.isEmpty();
+                        HashMap hashMap = c1336z.f56965w;
                         if (optJSONObject == null) {
                             optJSONObject = new JSONObject();
                         }
                         hashMap.put(optString, optJSONObject);
                     }
                     if (isEmpty) {
-                        c1341z.f55061a.post(new wxc(c1341z, b));
+                        c1336z.f56937a.post(new bnf(c1336z, b));
                         return;
                     }
                     return;
                 }
                 return;
             }
-            if (i == 10 || c1341z.f55035A) {
+            byte b2 = 10;
+            if (i == 10 || c1336z.f56911A) {
                 return;
             }
-            byte b2 = 0;
             if (i == 12 || i == 19) {
                 JSONObject jSONObject3 = new JSONObject(text);
                 long j2 = jSONObject3.getLong("id");
@@ -1206,70 +1181,70 @@ final class WidgetSandboxBackend implements rxc, twc {
                     optBoolean = jSONObject3.optBoolean("wallet");
                     j = j2;
                 }
-                bxc bxcVar = c1341z.f55067d;
-                if (i == 19 ? bxcVar.m3359e(jSONObject.toString(), c1341z.f55046L) : bxcVar.m3358d(string, optBoolean, c1341z.f55046L)) {
-                    c1341z.f55061a.post(new lhc(c1341z, i, j, jSONObject, string, optBoolean));
+                gmf gmfVar = c1336z.f56943d;
+                if (i == 19 ? gmfVar.m9022e(jSONObject.toString(), c1336z.f56922L) : gmfVar.m9021d(string, optBoolean, c1336z.f56922L)) {
+                    c1336z.f56937a.post(new s6f(c1336z, i, j, jSONObject, string, optBoolean));
                     return;
                 }
-                long j3 = c1341z.f55088v;
+                long j3 = c1336z.f56964v;
                 if (j3 != 0) {
-                    c1341z.f55065c.mo20704a(j3, j, 3, null);
+                    c1336z.f56941c.mo21734a(j3, j, 3, null);
                     return;
                 }
                 return;
             }
             if (i != 13) {
                 if (i != 14) {
+                    byte b3 = 9;
                     if (i == 11) {
-                        c1341z.f55061a.post(new xxc(c1341z, text, b2));
+                        c1336z.f56937a.post(new nkf(c1336z, text, b3));
                         return;
                     }
                     if (i == 18) {
                         JSONObject jSONObject4 = new JSONObject(text);
-                        c1341z.f55053S = new float[]{(float) jSONObject4.optDouble("receive"), (float) jSONObject4.optDouble("animate"), (float) jSONObject4.optDouble("paint"), (float) jSONObject4.optDouble("serialize"), 0.0f, 0.0f, (float) jSONObject4.optDouble("ticks"), (float) jSONObject4.optDouble("framesSent"), (float) jSONObject4.optDouble("opsLatency"), (float) jSONObject4.optDouble("validate", -1.0d), (float) jSONObject4.optDouble("hop", -1.0d)};
+                        c1336z.f56929S = new float[]{(float) jSONObject4.optDouble("receive"), (float) jSONObject4.optDouble("animate"), (float) jSONObject4.optDouble("paint"), (float) jSONObject4.optDouble("serialize"), 0.0f, 0.0f, (float) jSONObject4.optDouble("ticks"), (float) jSONObject4.optDouble("framesSent"), (float) jSONObject4.optDouble("opsLatency"), (float) jSONObject4.optDouble("validate", -1.0d), (float) jSONObject4.optDouble("hop", -1.0d)};
                         return;
                     }
-                    boolean z4 = false;
                     if (i == 16 || i == 17 || i == 9) {
                         return;
                     }
                     if (i == 3) {
                         JSONObject jSONObject5 = new JSONObject(text);
-                        c1341z.f55061a.post(new sb4(c1341z, jSONObject5.optBoolean("x"), jSONObject5.optBoolean("y"), jSONObject5.optBoolean("hold"), (byte) 1));
+                        c1336z.f56937a.post(new jd4(c1336z, jSONObject5.optBoolean("x"), jSONObject5.optBoolean("y"), jSONObject5.optBoolean("hold"), (byte) 1));
                         return;
                     }
                     if (i == 4) {
                         JSONObject jSONObject6 = new JSONObject(text);
                         if (jSONObject6.optBoolean("loaded")) {
-                            c1341z.f55036B = true;
+                            c1336z.f56912B = true;
                         }
-                        if (!c1341z.f55072f0 && jSONObject6.has("engine")) {
-                            c1341z.f55072f0 = true;
-                            if (cy0.f10488a) {
-                                f84.m7247b("widget engine: " + jSONObject6.optString("engine") + ", " + jSONObject6.optString("boot"));
+                        if (!c1336z.f56948f0 && jSONObject6.has("engine")) {
+                            c1336z.f56948f0 = true;
+                            if (uy0.f76835a) {
+                                u94.m28727b("widget engine: " + jSONObject6.optString("engine") + ", " + jSONObject6.optString("boot"));
                             }
                         }
-                        c1341z.f55041G = "bottom".equals(jSONObject6.optString("resizeAnchor"));
-                        if (jSONObject6.optBoolean("rendered") && !c1341z.f55039E) {
+                        c1336z.f56917G = "bottom".equals(jSONObject6.optString("resizeAnchor"));
+                        if (jSONObject6.optBoolean("rendered") && !c1336z.f56915E) {
                             double optDouble = jSONObject6.optDouble("height", -1.0d);
-                            double min = Math.min(c1341z.f55070e0 ? 4000.0f : 600.0f, Math.max(50.0f, c1341z.f55086t / c1341z.f55078l));
-                            if (c1341z.f55087u && optDouble > 0.0d && Math.abs(min - optDouble) <= 1.0d) {
-                                c1341z.f55040F = true;
-                                if (c1341z.f55038D == 0) {
-                                    c1341z.f55038D = SystemClock.uptimeMillis();
+                            double min = Math.min(c1336z.f56946e0 ? 4000.0f : 600.0f, Math.max(50.0f, c1336z.f56962t / c1336z.f56954l));
+                            if (c1336z.f56963u && optDouble > 0.0d && Math.abs(min - optDouble) <= 1.0d) {
+                                c1336z.f56916F = true;
+                                if (c1336z.f56914D == 0) {
+                                    c1336z.f56914D = SystemClock.uptimeMillis();
                                 }
                             }
-                            c1341z.f55039E = true;
+                            c1336z.f56915E = true;
                         }
-                        synchronized (c1341z.f55085s) {
+                        synchronized (c1336z.f56961s) {
                             try {
-                                if (c1341z.f55035A) {
+                                if (c1336z.f56911A) {
                                     return;
                                 }
-                                c1341z.f55050P = jSONObject6;
-                                if (!c1341z.f55051Q) {
-                                    c1341z.f55051Q = true;
-                                    c1341z.f55061a.post(c1341z.f55056V);
+                                c1336z.f56926P = jSONObject6;
+                                if (!c1336z.f56927Q) {
+                                    c1336z.f56927Q = true;
+                                    c1336z.f56937a.post(c1336z.f56932V);
                                 }
                                 return;
                             } finally {
@@ -1303,7 +1278,7 @@ final class WidgetSandboxBackend implements rxc, twc {
                                                 if (str.isEmpty() || str.length() > 63) {
                                                     break;
                                                 }
-                                                z4 = false;
+                                                z = false;
                                                 if (str.charAt(0) == '-' || str.charAt(str.length() - 1) == '-') {
                                                     break;
                                                 }
@@ -1315,75 +1290,80 @@ final class WidgetSandboxBackend implements rxc, twc {
                                                 }
                                                 i3++;
                                             } else {
-                                                z4 = false;
-                                                String[] strArr = bxc.f7133m;
+                                                z = false;
+                                                String[] strArr = gmf.f23188m;
                                                 boolean z5 = false;
                                                 for (int i5 = 0; i5 < 3; i5++) {
                                                     String str2 = strArr[i5];
                                                     if (!substring.equals(str2)) {
                                                         if (!substring.endsWith("." + str2)) {
-                                                            z3 = false;
-                                                            z5 |= z3;
+                                                            z4 = false;
+                                                            z5 |= z4;
                                                         }
                                                     }
-                                                    z3 = true;
-                                                    z5 |= z3;
+                                                    z4 = true;
+                                                    z5 |= z4;
                                                 }
-                                                if (z5 == equals && c1341z.f55067d.m3357c(c1341z.f55046L)) {
-                                                    z = true;
+                                                if (z5 == equals && c1336z.f56943d.m9020c(c1336z.f56922L)) {
+                                                    z2 = true;
                                                 }
                                             }
                                         }
+                                        z2 = z;
+                                        z3 = z2;
                                     }
-                                    z4 = false;
+                                    z = false;
+                                    z2 = z;
+                                    z3 = z2;
                                 }
                             }
-                            z = z4;
+                            z = false;
                             z2 = z;
+                            z3 = z2;
                         } else {
-                            z2 = "haptic".equals(optString2) ? c1341z.f55067d.m3355a(c1341z.f55046L) : "ready".equals(optString2);
+                            z3 = "haptic".equals(optString2) ? c1336z.f56943d.m9018a(c1336z.f56922L) : "ready".equals(optString2);
                         }
-                        if (z2) {
-                            c1341z.f55061a.post(new xxc(c1341z, jSONObject7, (byte) 1));
+                        if (z3) {
+                            c1336z.f56937a.post(new nkf(c1336z, jSONObject7, b2));
                             return;
                         }
                         return;
                     }
                     return;
                 }
-            } else if (text == null || text.length() > 256 || !c1341z.f55067d.m3357c(c1341z.f55046L)) {
+            } else if (text == null || text.length() > 256 || !c1336z.f56943d.m9020c(c1336z.f56922L)) {
                 return;
             }
-            c1341z.f55061a.post(new tyb((Object) c1341z, i, (Object) text, (byte) 9));
+            c1336z.f56937a.post(new e9e((Object) c1336z, i, (Object) text, (byte) 15));
         } catch (Exception unused) {
         }
     }
 
     public void state(int i, float f) {
-        C1341z c1341z = this.owner;
-        if (c1341z.f55035A) {
+        C1336z c1336z = this.owner;
+        if (c1336z.f56911A) {
             return;
         }
         if ((i & 8) != 0 && f == f) {
-            c1341z.f55083q.set(f == 0.0f);
-            c1341z.f55090x = f;
-            if (c1341z.f55091y.compareAndSet(false, true)) {
-                c1341z.f55061a.post(new wxc(c1341z, (byte) 5));
+            c1336z.f56959q.set(f == 0.0f);
+            c1336z.f56966x = f;
+            if (c1336z.f56967y.compareAndSet(false, true)) {
+                c1336z.f56937a.post(new bnf(c1336z, (byte) 5));
             }
         }
         if ((i & 4) != 0) {
-            c1341z.f55081o.set(false);
+            c1336z.f56957o.set(false);
         }
         if ((i & 2) != 0) {
-            c1341z.f55080n.set(true);
+            c1336z.f56956n.set(true);
         }
         if ((i & 6) != 0) {
-            c1341z.f55061a.removeCallbacks(c1341z.f55057W);
-            c1341z.f55061a.post(c1341z.f55057W);
+            c1336z.f56937a.removeCallbacks(c1336z.f56933W);
+            c1336z.f56937a.post(c1336z.f56933W);
         }
         if ((i & 1) != 0) {
-            c1341z.f55082p.set(true);
-            c1341z.f55061a.post(c1341z.f55068d0);
+            c1336z.f56958p.set(true);
+            c1336z.f56937a.post(c1336z.f56944d0);
         }
     }
 
@@ -1392,6 +1372,6 @@ final class WidgetSandboxBackend implements rxc, twc {
         if (paint == null) {
             return 0.0f;
         }
-        return paint.measureText(text(bArr)) / this.owner.f55078l;
+        return paint.measureText(text(bArr)) / this.owner.f56954l;
     }
 }

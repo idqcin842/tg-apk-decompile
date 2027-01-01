@@ -1,35 +1,24 @@
 package p000;
 
-import android.content.Context;
-import android.os.Handler;
+import java.util.Map;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class wi6 {
+public final class wi6 implements rp4 {
 
     /* renamed from: a */
-    public final Context f80619a;
+    public final /* synthetic */ yi6 f83020a;
 
-    /* renamed from: b */
-    public boolean f80620b;
+    public wi6(yi6 yi6Var) {
+        this.f83020a = yi6Var;
+    }
 
-    /* renamed from: c */
-    public ch0 f80621c;
-
-    /* renamed from: d */
-    public short f80622d;
-
-    /* renamed from: e */
-    public Handler f80623e;
-
-    /* renamed from: f */
-    public r14 f80624f;
-
-    /* renamed from: g */
-    public byte f80625g;
-
-    public wi6(Context context) {
-        this.f80619a = context;
-        this.f80621c = new ch0(context, (char) 0);
+    @Override // p000.rp4
+    public final Object apply(Object obj) {
+        Map.Entry entry = (Map.Entry) obj;
+        yi6 yi6Var = this.f83020a;
+        yi6Var.getClass();
+        entry.getClass();
+        return new vi6(entry, yi6Var);
     }
 }

@@ -2,21 +2,21 @@ package androidx.car.app.media;
 
 import android.os.RemoteException;
 import androidx.car.app.media.ICarAudioCallback;
-import p000.m91;
-import p000.xub;
+import p000.t1e;
+import p000.z91;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class CarAudioCallbackDelegate {
     private final ICarAudioCallback mCallback;
 
-    private CarAudioCallbackDelegate(m91 m91Var) {
-        this.mCallback = new CarAudioCallbackStub(m91Var);
+    private CarAudioCallbackDelegate(z91 z91Var) {
+        this.mCallback = new CarAudioCallbackStub(z91Var);
     }
 
-    public static CarAudioCallbackDelegate create(m91 m91Var) {
-        return new CarAudioCallbackDelegate(m91Var);
+    public static CarAudioCallbackDelegate create(z91 z91Var) {
+        return new CarAudioCallbackDelegate(z91Var);
     }
 
     public void onStopRecording() {
@@ -25,13 +25,13 @@ public class CarAudioCallbackDelegate {
             Objects.requireNonNull(iCarAudioCallback);
             iCarAudioCallback.onStopRecording();
         } catch (RemoteException e) {
-            xub.m31024m(e);
+            t1e.m27433i(e);
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     private static class CarAudioCallbackStub extends ICarAudioCallback.Stub {
-        private final m91 mCarAudioCallback;
+        private final z91 mCarAudioCallback;
 
         public CarAudioCallbackStub() {
             this.mCarAudioCallback = null;
@@ -42,8 +42,8 @@ public class CarAudioCallbackDelegate {
             Objects.requireNonNull(this.mCarAudioCallback);
         }
 
-        public CarAudioCallbackStub(m91 m91Var) {
-            this.mCarAudioCallback = m91Var;
+        public CarAudioCallbackStub(z91 z91Var) {
+            this.mCarAudioCallback = z91Var;
         }
     }
 

@@ -1,83 +1,72 @@
-.class public abstract Ljfd;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Ljfd;
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# static fields
-.field public static final a:La44;
+# instance fields
+.field public channel:Lyqb;
 
-.field public static final b:La44;
-
-.field public static final c:[La44;
+.field public title:Ljava/lang/String;
 
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 5
+# virtual methods
+.method public final deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+    .locals 0
 
     .line 1
-    new-instance v0, La44;
+    invoke-static {p1, p2, p3}, Lwnc;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lwnc;
 
     .line 2
     .line 3
-    const-string v1, "EXECUTE"
-
     .line 4
-    .line 5
-    const-wide/16 v2, 0x1
+    move-result-object p0
 
+    .line 5
+    return-object p0
+.end method
+
+.method public final getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "channels.editTitle"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, 0x566decd0
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
     .line 6
     .line 7
-    invoke-direct {v0, v1, v2, v3}, La44;-><init>(Ljava/lang/String;J)V
+    iget-object v0, p0, Ljfd;->channel:Lyqb;
 
     .line 8
     .line 9
-    .line 10
-    sput-object v0, Ljfd;->a:La44;
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
+    .line 10
     .line 11
     .line 12
-    new-instance v1, La44;
+    iget-object p0, p0, Ljfd;->title:Ljava/lang/String;
 
     .line 13
     .line 14
-    const-string v4, "INIT"
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
 
     .line 15
     .line 16
-    invoke-direct {v1, v4, v2, v3}, La44;-><init>(Ljava/lang/String;J)V
-
     .line 17
-    .line 18
-    .line 19
-    sput-object v1, Ljfd;->b:La44;
-
-    .line 20
-    .line 21
-    const/4 v2, 0x2
-
-    .line 22
-    new-array v2, v2, [La44;
-
-    .line 23
-    .line 24
-    const/4 v3, 0x0
-
-    .line 25
-    aput-object v0, v2, v3
-
-    .line 26
-    .line 27
-    const/4 v0, 0x1
-
-    .line 28
-    aput-object v1, v2, v0
-
-    .line 29
-    .line 30
-    sput-object v2, Ljfd;->c:[La44;
-
-    .line 31
-    .line 32
     return-void
 .end method

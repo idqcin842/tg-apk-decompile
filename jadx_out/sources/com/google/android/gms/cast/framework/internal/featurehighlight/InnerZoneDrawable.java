@@ -4,22 +4,22 @@ import android.graphics.Canvas;
 import android.graphics.ColorFilter;
 import android.graphics.drawable.Drawable;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 class InnerZoneDrawable extends Drawable {
 
     /* renamed from: a */
-    public float f9518a;
+    public float f9202a;
 
     /* renamed from: b */
-    public float f9519b;
+    public float f9203b;
 
     @Override // android.graphics.drawable.Drawable
     public final void draw(Canvas canvas) {
-        if (this.f9519b > 0.0f) {
+        if (this.f9203b > 0.0f) {
             throw null;
         }
-        canvas.drawCircle(0.0f, 0.0f, this.f9518a * 0.0f, null);
+        canvas.drawCircle(0.0f, 0.0f, this.f9202a * 0.0f, null);
     }
 
     @Override // android.graphics.drawable.Drawable
@@ -38,7 +38,7 @@ class InnerZoneDrawable extends Drawable {
     }
 
     public void setPulseAlpha(float f) {
-        this.f9519b = f;
+        this.f9203b = f;
         invalidateSelf();
     }
 
@@ -47,7 +47,7 @@ class InnerZoneDrawable extends Drawable {
     }
 
     public void setScale(float f) {
-        this.f9518a = f;
+        this.f9202a = f;
         invalidateSelf();
     }
 }

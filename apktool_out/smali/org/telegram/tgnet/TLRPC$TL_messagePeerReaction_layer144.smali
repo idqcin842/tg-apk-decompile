@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_messagePeerReaction_layer144;
-.super Lorg/telegram/tgnet/TLRPC$MessagePeerReaction;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ld4c;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -23,7 +23,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$MessagePeerReaction;-><init>()V
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 2
     .line 3
@@ -45,7 +45,7 @@
     move-result v0
 
     .line 5
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$MessagePeerReaction;->flags:I
+    iput v0, p0, Lc4c;->flags:I
 
     .line 6
     .line 7
@@ -60,11 +60,11 @@
     move-result v0
 
     .line 12
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$MessagePeerReaction;->big:Z
+    iput-boolean v0, p0, Lc4c;->big:Z
 
     .line 13
     .line 14
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessagePeerReaction;->flags:I
+    iget v0, p0, Lc4c;->flags:I
 
     .line 15
     .line 16
@@ -79,7 +79,7 @@
     move-result v0
 
     .line 21
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$MessagePeerReaction;->unread:Z
+    iput-boolean v0, p0, Lc4c;->unread:Z
 
     .line 22
     .line 23
@@ -91,7 +91,7 @@
     move-result v0
 
     .line 27
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$Peer;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$Peer;
+    invoke-static {p1, v0, p2}, Lu6c;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lu6c;
 
     .line 28
     .line 29
@@ -99,7 +99,7 @@
     move-result-object v0
 
     .line 31
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$MessagePeerReaction;->peer_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iput-object v0, p0, Lc4c;->peer_id:Lu6c;
 
     .line 32
     .line 33
@@ -112,7 +112,7 @@
     .line 36
     .line 37
     .line 38
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$MessagePeerReaction;->reaction:Lorg/telegram/tgnet/TLRPC$Reaction;
+    iput-object v0, p0, Lc4c;->reaction:Lorg/telegram/tgnet/TLRPC$Reaction;
 
     .line 39
     .line 40
@@ -145,14 +145,14 @@
     .line 5
     .line 6
     .line 7
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessagePeerReaction;->flags:I
+    iget v0, p0, Lc4c;->flags:I
 
     .line 8
     .line 9
     const/4 v1, 0x1
 
     .line 10
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$MessagePeerReaction;->big:Z
+    iget-boolean v2, p0, Lc4c;->big:Z
 
     .line 11
     .line 12
@@ -164,14 +164,14 @@
     move-result v0
 
     .line 16
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$MessagePeerReaction;->flags:I
+    iput v0, p0, Lc4c;->flags:I
 
     .line 17
     .line 18
     const/4 v1, 0x2
 
     .line 19
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$MessagePeerReaction;->unread:Z
+    iget-boolean v2, p0, Lc4c;->unread:Z
 
     .line 20
     .line 21
@@ -183,7 +183,7 @@
     move-result v0
 
     .line 25
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$MessagePeerReaction;->flags:I
+    iput v0, p0, Lc4c;->flags:I
 
     .line 26
     .line 27
@@ -192,7 +192,7 @@
     .line 28
     .line 29
     .line 30
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$MessagePeerReaction;->peer_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object v0, p0, Lc4c;->peer_id:Lu6c;
 
     .line 31
     .line 32
@@ -201,7 +201,7 @@
     .line 33
     .line 34
     .line 35
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$MessagePeerReaction;->reaction:Lorg/telegram/tgnet/TLRPC$Reaction;
+    iget-object p0, p0, Lc4c;->reaction:Lorg/telegram/tgnet/TLRPC$Reaction;
 
     .line 36
     .line 37

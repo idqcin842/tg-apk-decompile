@@ -1,25 +1,25 @@
 .class public Li3;
 .super Ld3;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/util/SortedSet;
 
 
 # instance fields
-.field public final synthetic d:Lye7;
+.field public final synthetic d:Lqg7;
 
 
 # direct methods
-.method public constructor <init>(Lye7;Ljava/util/SortedMap;)V
+.method public constructor <init>(Lqg7;Ljava/util/SortedMap;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Li3;->d:Lye7;
+    iput-object p1, p0, Li3;->d:Lqg7;
 
     .line 2
     .line 3
-    invoke-direct {p0, p1, p2}, Ld3;-><init>(Lye7;Ljava/util/Map;)V
+    invoke-direct {p0, p1, p2}, Ld3;-><init>(Lx2;Ljava/util/Map;)V
 
     .line 4
     .line 5
@@ -29,11 +29,26 @@
 
 
 # virtual methods
+.method public c()Ljava/util/SortedMap;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Ld3;->b:Ljava/util/Map;
+
+    .line 2
+    .line 3
+    check-cast p0, Ljava/util/SortedMap;
+
+    .line 4
+    .line 5
+    return-object p0
+.end method
+
 .method public final comparator()Ljava/util/Comparator;
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Li3;->h()Ljava/util/SortedMap;
+    invoke-virtual {p0}, Li3;->c()Ljava/util/SortedMap;
 
     .line 2
     .line 3
@@ -56,7 +71,7 @@
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Li3;->h()Ljava/util/SortedMap;
+    invoke-virtual {p0}, Li3;->c()Ljava/util/SortedMap;
 
     .line 2
     .line 3
@@ -75,21 +90,6 @@
     return-object p0
 .end method
 
-.method public h()Ljava/util/SortedMap;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Ld3;->b:Ljava/util/Map;
-
-    .line 2
-    .line 3
-    check-cast p0, Ljava/util/SortedMap;
-
-    .line 4
-    .line 5
-    return-object p0
-.end method
-
 .method public headSet(Ljava/lang/Object;)Ljava/util/SortedSet;
     .locals 2
 
@@ -98,7 +98,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Li3;->h()Ljava/util/SortedMap;
+    invoke-virtual {p0}, Li3;->c()Ljava/util/SortedMap;
 
     .line 4
     .line 5
@@ -114,11 +114,11 @@
     move-result-object p1
 
     .line 11
-    iget-object p0, p0, Li3;->d:Lye7;
+    iget-object p0, p0, Li3;->d:Lqg7;
 
     .line 12
     .line 13
-    invoke-direct {v0, p0, p1}, Li3;-><init>(Lye7;Ljava/util/SortedMap;)V
+    invoke-direct {v0, p0, p1}, Li3;-><init>(Lqg7;Ljava/util/SortedMap;)V
 
     .line 14
     .line 15
@@ -130,7 +130,7 @@
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Li3;->h()Ljava/util/SortedMap;
+    invoke-virtual {p0}, Li3;->c()Ljava/util/SortedMap;
 
     .line 2
     .line 3
@@ -157,7 +157,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Li3;->h()Ljava/util/SortedMap;
+    invoke-virtual {p0}, Li3;->c()Ljava/util/SortedMap;
 
     .line 4
     .line 5
@@ -173,11 +173,11 @@
     move-result-object p1
 
     .line 11
-    iget-object p0, p0, Li3;->d:Lye7;
+    iget-object p0, p0, Li3;->d:Lqg7;
 
     .line 12
     .line 13
-    invoke-direct {v0, p0, p1}, Li3;-><init>(Lye7;Ljava/util/SortedMap;)V
+    invoke-direct {v0, p0, p1}, Li3;-><init>(Lqg7;Ljava/util/SortedMap;)V
 
     .line 14
     .line 15
@@ -193,7 +193,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Li3;->h()Ljava/util/SortedMap;
+    invoke-virtual {p0}, Li3;->c()Ljava/util/SortedMap;
 
     .line 4
     .line 5
@@ -209,11 +209,11 @@
     move-result-object p1
 
     .line 11
-    iget-object p0, p0, Li3;->d:Lye7;
+    iget-object p0, p0, Li3;->d:Lqg7;
 
     .line 12
     .line 13
-    invoke-direct {v0, p0, p1}, Li3;-><init>(Lye7;Ljava/util/SortedMap;)V
+    invoke-direct {v0, p0, p1}, Li3;-><init>(Lqg7;Ljava/util/SortedMap;)V
 
     .line 14
     .line 15

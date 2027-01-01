@@ -1,62 +1,37 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.RectF;
-import android.os.Build;
+import org.telegram.p006ui.ProfileActivity;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class cq8 implements ov4, xu4 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class cq8 implements bb2 {
 
     /* renamed from: a */
-    public final pi0 f9928a;
-
-    public cq8(pi0 pi0Var) {
-        this.f9928a = pi0Var;
-    }
-
-    @Override // p000.ov4
-    /* renamed from: M */
-    public final void mo4563M(float f, float f2, float f3, float f4, Canvas canvas) {
-        m4565b().mo4563M(f, f2, f3, f4, canvas);
-    }
-
-    @Override // p000.xu4
-    /* renamed from: a */
-    public final int mo4564a() {
-        return ((xu4) m4565b()).mo4564a();
-    }
+    public final /* synthetic */ pg3 f9624a;
 
     /* renamed from: b */
-    public final ov4 m4565b() {
-        nv4 m29804f = wu4.m29804f();
-        boolean z = m29804f.f47053a;
-        pi0 pi0Var = this.f9928a;
-        return !z ? pi0Var.f57208c : (!m29804f.f47054b || Build.VERSION.SDK_INT < 33) ? pi0Var.f57207b : pi0Var.f57206a;
+    public final /* synthetic */ dq8 f9625b;
+
+    public cq8(dq8 dq8Var, pg3 pg3Var) {
+        this.f9625b = dq8Var;
+        this.f9624a = pg3Var;
     }
 
-    @Override // p000.xu4
-    /* renamed from: d */
-    public final void mo4566d(float f, float f2, int i, Canvas canvas, RectF rectF) {
-        ((xu4) m4565b()).mo4566d(f, f2, i, canvas, rectF);
+    @Override // p000.bb2
+    /* renamed from: b */
+    public final void mo602b(int i, TLRPC.TL_chatAdminRights tL_chatAdminRights, TLRPC.TL_chatBannedRights tL_chatBannedRights, String str) {
+        ProfileActivity profileActivity = this.f9625b.f13030b;
+        profileActivity.f55548Q1 = true;
+        this.f9624a.removeSelfFromStack();
+        xm7 notificationCenter = profileActivity.getNotificationCenter();
+        int i2 = xm7.f86768r;
+        notificationCenter.m32104n(profileActivity, i2);
+        profileActivity.getNotificationCenter().m32101k(i2, new Object[0]);
     }
 
-    @Override // p000.xu4
-    /* renamed from: e */
-    public final int mo4567e() {
-        return ((xu4) m4565b()).mo4567e();
-    }
-
-    @Override // p000.xu4
-    /* renamed from: f */
-    public final int mo4568f() {
-        return ((xu4) m4565b()).mo4568f();
-    }
-
-    @Override // p000.xu4
-    /* renamed from: g */
-    public final boolean mo4569g() {
-        ov4 m4565b = m4565b();
-        return (m4565b instanceof xu4) && ((xu4) m4565b).mo4569g();
+    @Override // p000.bb2
+    /* renamed from: a */
+    public final void mo601a(ioc iocVar) {
     }
 }

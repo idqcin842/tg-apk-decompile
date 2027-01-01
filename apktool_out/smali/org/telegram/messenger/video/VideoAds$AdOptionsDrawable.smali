@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/video/VideoAds$AdOptionsDrawable;
 .super Landroid/graphics/drawable/Drawable;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -23,7 +23,7 @@
 
 .field public final icon:Landroid/graphics/drawable/Drawable;
 
-.field public final text:Lxgb;
+.field public final text:Lm4e;
 
 
 # direct methods
@@ -52,11 +52,11 @@
 
     .line 11
     .line 12
-    new-instance v0, Lxgb;
+    new-instance v0, Lm4e;
 
     .line 13
     .line 14
-    const v1, 0x7f0fd816
+    const v1, 0x7f0fd784
 
     .line 15
     .line 16
@@ -64,7 +64,7 @@
     const/4 v2, 0x0
 
     .line 18
-    invoke-static {v1, v2}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 19
     .line 20
@@ -76,7 +76,7 @@
 
     .line 23
     .line 24
-    invoke-static {}, Lnl;->o()Landroid/graphics/Typeface;
+    invoke-static {}, Lgm;->o()Landroid/graphics/Typeface;
 
     .line 25
     .line 26
@@ -84,12 +84,12 @@
     move-result-object v3
 
     .line 28
-    invoke-direct {v0, v1, v2, v3}, Lxgb;-><init>(Ljava/lang/CharSequence;FLandroid/graphics/Typeface;)V
+    invoke-direct {v0, v1, v2, v3}, Lm4e;-><init>(Ljava/lang/CharSequence;FLandroid/graphics/Typeface;)V
 
     .line 29
     .line 30
     .line 31
-    iput-object v0, p0, Lorg/telegram/messenger/video/VideoAds$AdOptionsDrawable;->text:Lxgb;
+    iput-object v0, p0, Lorg/telegram/messenger/video/VideoAds$AdOptionsDrawable;->text:Lm4e;
 
     .line 32
     .line 33
@@ -105,12 +105,12 @@
 
     .line 38
     .line 39
-    const v0, 0x7f080212
+    const v0, 0x7f080215
 
     .line 40
     .line 41
     .line 42
-    invoke-static {p1, v0}, Lpw;->f(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {p1, v0}, Lhx;->f(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     .line 43
     .line 44
@@ -149,7 +149,7 @@
     .locals 10
 
     .line 1
-    sget-object v0, Lnl;->P:Landroid/graphics/RectF;
+    sget-object v0, Lgm;->P:Landroid/graphics/RectF;
 
     .line 2
     .line 3
@@ -174,7 +174,7 @@
 
     .line 13
     .line 14
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 15
     .line 16
@@ -212,7 +212,7 @@
     mul-float/2addr v4, v3
 
     .line 32
-    invoke-static {v4, v2}, Lgkb;->r1(FI)I
+    invoke-static {v4, v2}, Lw7e;->q1(FI)I
 
     .line 33
     .line 34
@@ -250,7 +250,7 @@
     .line 50
     .line 51
     .line 52
-    iget-object v4, p0, Lorg/telegram/messenger/video/VideoAds$AdOptionsDrawable;->text:Lxgb;
+    iget-object v4, p0, Lorg/telegram/messenger/video/VideoAds$AdOptionsDrawable;->text:Lm4e;
 
     .line 53
     .line 54
@@ -262,7 +262,7 @@
 
     .line 57
     .line 58
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 59
     .line 60
@@ -296,7 +296,7 @@
     move-object v9, p1
 
     .line 74
-    invoke-virtual/range {v4 .. v9}, Lxgb;->c(FFFILandroid/graphics/Canvas;)V
+    invoke-virtual/range {v4 .. v9}, Lm4e;->c(FFFILandroid/graphics/Canvas;)V
 
     .line 75
     .line 76
@@ -322,7 +322,7 @@
     .line 86
     .line 87
     .line 88
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 89
     .line 90
@@ -354,7 +354,7 @@
     .line 102
     .line 103
     .line 104
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 105
     .line 106
@@ -382,7 +382,7 @@
     .line 116
     .line 117
     .line 118
-    invoke-static {v4}, Lnl;->M(F)I
+    invoke-static {v4}, Lgm;->M(F)I
 
     .line 119
     .line 120
@@ -409,7 +409,7 @@
     move-result v4
 
     .line 131
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 132
     .line 133
@@ -468,7 +468,7 @@
 
     .line 2
     .line 3
-    invoke-static {p0}, Lnl;->M(F)I
+    invoke-static {p0}, Lgm;->M(F)I
 
     .line 4
     .line 5
@@ -487,7 +487,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 4
     .line 5
@@ -498,11 +498,11 @@
     int-to-float v0, v0
 
     .line 8
-    iget-object p0, p0, Lorg/telegram/messenger/video/VideoAds$AdOptionsDrawable;->text:Lxgb;
+    iget-object p0, p0, Lorg/telegram/messenger/video/VideoAds$AdOptionsDrawable;->text:Lm4e;
 
     .line 9
     .line 10
-    invoke-virtual {p0}, Lxgb;->j()F
+    invoke-virtual {p0}, Lm4e;->j()F
 
     .line 11
     .line 12
@@ -517,7 +517,7 @@
 
     .line 16
     .line 17
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 18
     .line 19

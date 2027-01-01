@@ -1,32 +1,139 @@
-.class public interface abstract Lhxe;
+.class public final synthetic Lhxe;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Luwe;
+
+
+# instance fields
+.field public final synthetic a:B
+
+.field public final synthetic b:Lorg/telegram/tgnet/InputSerializedData;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lorg/telegram/tgnet/InputSerializedData;B)V
+    .locals 0
+
+    .line 1
+    iput-byte p2, p0, Lhxe;->a:B
+
+    .line 2
+    .line 3
+    iput-object p1, p0, Lhxe;->b:Lorg/telegram/tgnet/InputSerializedData;
+
+    .line 4
+    .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
 
 
 # virtual methods
-.method public abstract a(Ljava/lang/Object;)Z
-.end method
+.method public final a(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
 
-.method public abstract b(Ljava/lang/Object;)V
-.end method
+    .line 1
+    iget-byte v0, p0, Lhxe;->a:B
 
-.method public abstract c(Ljava/lang/Object;Lt49;)V
-.end method
+    .line 2
+    .line 3
+    iget-object p0, p0, Lhxe;->b:Lorg/telegram/tgnet/InputSerializedData;
 
-.method public abstract d(Ljava/lang/Object;[BIILwbd;)V
-.end method
+    .line 4
+    .line 5
+    check-cast p1, Ljava/lang/Boolean;
 
-.method public abstract e(Laoe;Laoe;)V
-.end method
+    .line 6
+    .line 7
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
 
-.method public abstract f(Laoe;Laoe;)Z
-.end method
+    .line 8
+    .line 9
+    .line 10
+    move-result p1
 
-.method public abstract g(Laoe;)I
-.end method
+    .line 11
+    packed-switch v0, :pswitch_data_0
 
-.method public abstract zza()Ljava/lang/Object;
-.end method
+    .line 12
+    .line 13
+    .line 14
+    invoke-interface {p0, p1}, Lorg/telegram/tgnet/InputSerializedData;->readByteArray(Z)[B
 
-.method public abstract zzb(Ljava/lang/Object;)I
+    .line 15
+    .line 16
+    .line 17
+    move-result-object p0
+
+    .line 18
+    return-object p0
+
+    .line 19
+    :pswitch_0
+    invoke-interface {p0, p1}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object p0
+
+    .line 23
+    return-object p0
+
+    .line 24
+    :pswitch_1
+    invoke-interface {p0, p1}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 25
+    .line 26
+    .line 27
+    move-result p0
+
+    .line 28
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object p0
+
+    .line 32
+    return-object p0
+
+    .line 33
+    :pswitch_2
+    invoke-interface {p0, p1}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-wide p0
+
+    .line 37
+    invoke-static {p0, p1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object p0
+
+    .line 41
+    return-object p0
+
+    .line 42
+    nop
+
+    .line 43
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

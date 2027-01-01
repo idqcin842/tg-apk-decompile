@@ -1,17 +1,36 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class dgb implements Runnable {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class dgb extends TLObject {
+    public int date;
+    public TLRPC.MessageMedia media;
 
     /* renamed from: a */
-    public long f12596a;
+    public static dgb m4878a(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (dgb) TLObject.TLdeserialize("botPreviewMedia", 602479523 != i ? null : new dgb(), inputSerializedData, i, z);
+    }
 
-    /* renamed from: b */
-    public boolean f12597b;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "botPreviewMedia";
+    }
 
-    public dgb(long j, boolean z) {
-        this.f12596a = j;
-        this.f12597b = z;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.date = inputSerializedData.readInt32(z);
+        this.media = TLRPC.MessageMedia.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(602479523);
+        outputSerializedData.writeInt32(this.date);
+        this.media.serializeToStream(outputSerializedData);
     }
 }

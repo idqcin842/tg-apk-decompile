@@ -1,33 +1,26 @@
 package p000;
 
-import android.graphics.Path;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public class nib extends Path {
+public final class nib extends vgb {
+    public boolean new_value;
 
-    /* renamed from: a */
-    public float f45831a;
-
-    private nib() {
-        this.f45831a = 0.0f;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "channelAdminLogEventActionToggleAntiSpam";
     }
 
-    @Override // android.graphics.Path
-    public final void addRect(float f, float f2, float f3, float f4, Path.Direction direction) {
-        super.addRect(f, f2, f3, f4, direction);
-        if (f4 > this.f45831a) {
-            this.f45831a = f4;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.new_value = inputSerializedData.readBool(z);
     }
 
-    @Override // android.graphics.Path
-    public final void reset() {
-        super.reset();
-        this.f45831a = 0.0f;
-    }
-
-    public /* synthetic */ nib(int i) {
-        this();
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1693675004);
+        outputSerializedData.writeBool(this.new_value);
     }
 }

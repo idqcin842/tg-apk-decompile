@@ -1,77 +1,65 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.text.TextPaint;
-import android.view.View;
-import org.telegram.tgnet.TLObject;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class ks4 extends View {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public abstract class ks4 implements Cloneable {
 
     /* renamed from: a */
-    public final js4 f37678a;
+    public final ms4 f38771a;
 
-    public ks4(Context context) {
-        super(context);
-        js4 js4Var = new js4();
-        this.f37678a = js4Var;
-        js4Var.f35020r = this;
-        js4Var.f35006d.m17995p0(this);
+    /* renamed from: b */
+    public ms4 f38772b;
+
+    public ks4(ms4 ms4Var) {
+        this.f38771a = ms4Var;
+        if (ms4Var.m17083g()) {
+            kp5.m14729j("Default instance must be immutable.");
+            throw null;
+        }
+        this.f38772b = ms4Var.m17085i();
     }
 
-    public js4 getDrawable() {
-        return this.f37678a;
+    /* renamed from: a */
+    public final ms4 m14795a() {
+        ms4 m14796b = m14796b();
+        m14796b.getClass();
+        if (ms4.m17078f(m14796b, true)) {
+            return m14796b;
+        }
+        throw new xse();
     }
 
-    public TextPaint getTextPaint() {
-        return this.f37678a.f35005c;
+    /* renamed from: b */
+    public final ms4 m14796b() {
+        boolean m17083g = this.f38772b.m17083g();
+        ms4 ms4Var = this.f38772b;
+        if (!m17083g) {
+            return ms4Var;
+        }
+        ms4Var.getClass();
+        sv8 sv8Var = sv8.f70560c;
+        sv8Var.getClass();
+        sv8Var.m27363a(ms4Var.getClass()).mo7726c(ms4Var);
+        ms4Var.m17084h();
+        return this.f38772b;
     }
 
-    @Override // android.view.View
-    public final void onAttachedToWindow() {
-        super.onAttachedToWindow();
-        this.f37678a.f35006d.m17947I();
+    /* renamed from: c */
+    public final void m14797c() {
+        if (this.f38772b.m17083g()) {
+            return;
+        }
+        ms4 m17085i = this.f38771a.m17085i();
+        ms4 ms4Var = this.f38772b;
+        sv8 sv8Var = sv8.f70560c;
+        sv8Var.getClass();
+        sv8Var.m27363a(m17085i.getClass()).mo7725b(m17085i, ms4Var);
+        this.f38772b = m17085i;
     }
 
-    @Override // android.view.View
-    public final void onDetachedFromWindow() {
-        super.onDetachedFromWindow();
-        js4 js4Var = this.f37678a;
-        js4Var.f35006d.m17949K();
-        C1098nm.release((View) null, js4Var.f35019q);
-        js4Var.f35019q = null;
-    }
-
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        int paddingLeft = getPaddingLeft();
-        int paddingTop = getPaddingTop();
-        int width = getWidth() - getPaddingRight();
-        int height = getHeight() - getPaddingBottom();
-        js4 js4Var = this.f37678a;
-        js4Var.setBounds(paddingLeft, paddingTop, width, height);
-        js4Var.draw(canvas);
-    }
-
-    @Override // android.view.View
-    public final void onMeasure(int i, int i2) {
-        int size = (View.MeasureSpec.getSize(i) - getPaddingLeft()) - getPaddingRight();
-        js4 js4Var = this.f37678a;
-        js4Var.m13529b(size);
-        setMeasuredDimension(getPaddingRight() + getPaddingLeft() + js4Var.f35022t, getPaddingBottom() + getPaddingTop() + js4Var.f35023u);
-    }
-
-    public void setMessage(CharSequence charSequence) {
-        js4 js4Var = this.f37678a;
-        js4Var.f35015m = charSequence;
-        js4Var.f35021s = -1;
-        requestLayout();
-    }
-
-    public void setUser(TLObject tLObject) {
-        this.f37678a.m13530c(tLObject);
-        invalidate();
+    public final Object clone() {
+        ks4 ks4Var = (ks4) this.f38771a.mo17082c(5);
+        ks4Var.f38772b = m14796b();
+        return ks4Var;
     }
 }

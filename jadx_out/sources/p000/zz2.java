@@ -1,45 +1,40 @@
 package p000;
 
-import android.media.MediaCodec;
-import android.os.Build;
+import android.hardware.biometrics.BiometricPrompt;
+import java.security.Signature;
+import javax.crypto.Cipher;
+import javax.crypto.Mac;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class zz2 {
-
+public abstract class zz2 {
     /* renamed from: a */
-    public byte[] f91817a;
+    public static BiometricPrompt.CryptoObject m34409a(Signature signature) {
+        return new BiometricPrompt.CryptoObject(signature);
+    }
 
     /* renamed from: b */
-    public byte[] f91818b;
+    public static BiometricPrompt.CryptoObject m34410b(Cipher cipher) {
+        return new BiometricPrompt.CryptoObject(cipher);
+    }
 
     /* renamed from: c */
-    public byte f91819c;
+    public static BiometricPrompt.CryptoObject m34411c(Mac mac) {
+        return new BiometricPrompt.CryptoObject(mac);
+    }
 
     /* renamed from: d */
-    public int[] f91820d;
+    public static Cipher m34412d(BiometricPrompt.CryptoObject cryptoObject) {
+        return cryptoObject.getCipher();
+    }
 
     /* renamed from: e */
-    public int[] f91821e;
+    public static Mac m34413e(BiometricPrompt.CryptoObject cryptoObject) {
+        return cryptoObject.getMac();
+    }
 
     /* renamed from: f */
-    public int f91822f;
-
-    /* renamed from: g */
-    public int f91823g;
-
-    /* renamed from: h */
-    public int f91824h;
-
-    /* renamed from: i */
-    public final MediaCodec.CryptoInfo f91825i;
-
-    /* renamed from: j */
-    public final yz2 f91826j;
-
-    public zz2() {
-        MediaCodec.CryptoInfo cryptoInfo = new MediaCodec.CryptoInfo();
-        this.f91825i = cryptoInfo;
-        this.f91826j = Build.VERSION.SDK_INT >= 24 ? new yz2(cryptoInfo) : null;
+    public static Signature m34414f(BiometricPrompt.CryptoObject cryptoObject) {
+        return cryptoObject.getSignature();
     }
 }

@@ -1,33 +1,29 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class obd {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLEnumObject;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: a */
-    public static final zs5 f48601a = new zs5("COMPLETING_ALREADY", (byte) 1);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class obd extends TLMethod {
+    public boolean enabled;
 
-    /* renamed from: b */
-    public static final zs5 f48602b = new zs5("COMPLETING_WAITING_CHILDREN", (byte) 1);
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return TLEnumObject.TLdeserialize(inputSerializedData, i, z, new q4d((byte) 25));
+    }
 
-    /* renamed from: c */
-    public static final zs5 f48603c = new zs5("COMPLETING_RETRY", (byte) 1);
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "account.toggleSponsoredMessages";
+    }
 
-    /* renamed from: d */
-    public static final zs5 f48604d = new zs5("TOO_LATE_TO_CANCEL", (byte) 1);
-
-    /* renamed from: e */
-    public static final zs5 f48605e = new zs5("SEALED", (byte) 1);
-
-    /* renamed from: f */
-    public static final zx3 f48606f = new zx3(false);
-
-    /* renamed from: g */
-    public static final zx3 f48607g = new zx3(true);
-
-    /* renamed from: a */
-    public static final Object m17423a(Object obj) {
-        ul5 ul5Var = obj instanceof ul5 ? (ul5) obj : null;
-        return ul5Var != null ? ul5Var.f73657a : obj;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1176919155);
+        outputSerializedData.writeBool(this.enabled);
     }
 }

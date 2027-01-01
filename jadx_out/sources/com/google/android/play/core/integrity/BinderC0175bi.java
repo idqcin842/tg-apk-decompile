@@ -2,47 +2,47 @@ package com.google.android.play.core.integrity;
 
 import android.os.Bundle;
 import com.google.android.gms.tasks.TaskCompletionSource;
-import p000.u1d;
+import p000.xqf;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: com.google.android.play.core.integrity.bi */
 /* loaded from: classes.dex */
-class BinderC0175bi extends u1d {
+class BinderC0175bi extends xqf {
 
     /* renamed from: a */
-    final TaskCompletionSource f9764a;
+    final TaskCompletionSource f9448a;
 
     /* renamed from: b */
-    final /* synthetic */ C0180bn f9765b;
+    final /* synthetic */ C0180bn f9449b;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public BinderC0175bi(C0180bn c0180bn, TaskCompletionSource taskCompletionSource) {
         super("com.google.android.play.core.integrity.protocol.IExpressIntegrityServiceCallback");
-        this.f9765b = c0180bn;
-        this.f9764a = taskCompletionSource;
+        this.f9449b = c0180bn;
+        this.f9448a = taskCompletionSource;
     }
 
-    @Override // p000.u1d
+    @Override // p000.xqf
     /* renamed from: b */
-    public final void mo4457b(Bundle bundle) {
-        this.f9765b.f9773a.m27252d(this.f9764a);
+    public final void mo3963b(Bundle bundle) {
+        this.f9449b.f9457a.m33144d(this.f9448a);
     }
 
-    @Override // p000.u1d
+    @Override // p000.xqf
     /* renamed from: c */
-    public void mo4458c(Bundle bundle) {
-        this.f9765b.f9773a.m27252d(this.f9764a);
+    public void mo3964c(Bundle bundle) {
+        this.f9449b.f9457a.m33144d(this.f9448a);
     }
 
-    @Override // p000.u1d
+    @Override // p000.xqf
     /* renamed from: d */
-    public final void mo4459d(Bundle bundle) {
-        this.f9765b.f9773a.m27252d(this.f9764a);
+    public final void mo3965d(Bundle bundle) {
+        this.f9449b.f9457a.m33144d(this.f9448a);
     }
 
-    @Override // p000.u1d
+    @Override // p000.xqf
     /* renamed from: e */
-    public void mo4460e(Bundle bundle) {
-        this.f9765b.f9773a.m27252d(this.f9764a);
+    public void mo3966e(Bundle bundle) {
+        this.f9449b.f9457a.m33144d(this.f9448a);
     }
 }

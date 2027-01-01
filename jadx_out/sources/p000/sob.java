@@ -1,34 +1,30 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public class sob {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: c */
-    public final String f67261c;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class sob extends TLObject {
+    public int expires;
+    public String url;
 
-    /* renamed from: d */
-    public int f67262d;
-
-    /* renamed from: e */
-    public final /* synthetic */ tob f67263e;
-
-    /* renamed from: b */
-    public long f67260b = -1;
-
-    /* renamed from: a */
-    public final long f67259a = System.currentTimeMillis();
-
-    public sob(tob tobVar, String str) {
-        this.f67263e = tobVar;
-        this.f67261c = str;
-        tobVar.f71011a++;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "exportedContactToken";
     }
 
-    public String toString() {
-        StringBuilder sb = new StringBuilder(this.f67261c);
-        sb.append(": ");
-        sb.append(this.f67260b < 0 ? "not done" : ws6.m29758p(new StringBuilder(), this.f67260b - this.f67259a, "ms"));
-        return sb.toString();
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.url = inputSerializedData.readString(z);
+        this.expires = inputSerializedData.readInt32(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1103040667);
+        outputSerializedData.writeString(this.url);
+        outputSerializedData.writeInt32(this.expires);
     }
 }

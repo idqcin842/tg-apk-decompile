@@ -1,26 +1,47 @@
 package p000;
 
-import java.util.List;
+import android.animation.ValueAnimator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class pd5 extends qd5 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class pd5 implements ValueAnimator.AnimatorUpdateListener {
 
-    /* renamed from: x */
-    public final String f56840x;
+    /* renamed from: a */
+    public final /* synthetic */ byte f58768a;
 
-    /* renamed from: y */
-    public final bl5 f56841y;
+    /* renamed from: b */
+    public final /* synthetic */ rd5 f58769b;
 
-    public pd5(String str, pd5 pd5Var, String str2, long j, int i, long j2, um3 um3Var, String str3, String str4, long j3, long j4, boolean z, List list) {
-        super(str, pd5Var, j, i, j2, um3Var, str3, str4, j3, j4, z);
-        this.f56840x = str2;
-        this.f56841y = bl5.m2953q(list);
+    public /* synthetic */ pd5(rd5 rd5Var, byte b) {
+        this.f58768a = b;
+        this.f58769b = rd5Var;
     }
 
-    /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
-    public pd5(String str, long j, long j2, String str2, String str3) {
-        this(str, null, "", 0L, -1, -9223372036854775807L, null, str2, str3, j, j2, false, n69.f44575e);
-        zk5 zk5Var = bl5.f6061b;
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+        sd1 sd1Var;
+        C0959jv c0959jv;
+        byte b = this.f58768a;
+        rd5 rd5Var = this.f58769b;
+        switch (b) {
+            case 0:
+                float floatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                rd5Var.f65878x = floatValue;
+                rd5Var.f65871e.setTranslationY(floatValue * AbstractC0361gm.m8796M(48.0f));
+                rd5Var.f65871e.setPadding(0, 0, 0, (int) (rd5Var.f65878x * AbstractC0361gm.m8796M(48.0f)));
+                break;
+            default:
+                float floatValue2 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                rd5Var.f65865I = floatValue2;
+                rd5Var.f65874n.setScaleX(AbstractC0361gm.m8848W1(0.95f, 1.0f, floatValue2));
+                rd5Var.f65874n.setScaleY(AbstractC0361gm.m8848W1(0.95f, 1.0f, rd5Var.f65865I));
+                fo1 fo1Var = rd5Var.f65872f;
+                if (fo1Var != null && (sd1Var = fo1Var.f87172a) != null && (c0959jv = sd1Var.f60545e4) != null) {
+                    c0959jv.setScaleX(AbstractC0361gm.m8848W1(1.0f, 0.95f, rd5Var.f65865I));
+                    rd5Var.f65872f.f87172a.f60545e4.setScaleY(AbstractC0361gm.m8848W1(1.0f, 0.95f, rd5Var.f65865I));
+                }
+                rd5Var.f65873h.setAlpha(rd5Var.f65865I);
+                break;
+        }
     }
 }

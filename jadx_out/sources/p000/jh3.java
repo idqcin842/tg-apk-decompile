@@ -1,169 +1,151 @@
 package p000;
 
-import android.opengl.GLES20;
-import android.opengl.GLSurfaceView;
-import javax.microedition.khronos.egl.EGLConfig;
-import javax.microedition.khronos.opengles.GL10;
-import org.telegram.tgnet.TLObject;
+import android.app.Activity;
+import java.util.ArrayList;
+import org.telegram.tgnet.ConnectionsManager;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class jh3 implements GLSurfaceView.Renderer {
+public abstract class jh3 extends dte {
 
-    /* renamed from: a */
-    public long f34176a;
+    /* renamed from: T */
+    public final int f34178T;
 
-    /* renamed from: b */
-    public boolean f34177b;
+    /* renamed from: U */
+    public final int f34179U;
 
-    /* renamed from: c */
-    public int f34178c;
+    /* renamed from: V */
+    public final ArrayList f34180V;
 
-    /* renamed from: d */
-    public final /* synthetic */ lh3 f34179d;
+    /* renamed from: W */
+    public final ArrayList f34181W;
 
-    public jh3(lh3 lh3Var) {
-        this.f34179d = lh3Var;
+    /* renamed from: X */
+    public final ArrayList f34182X;
+
+    /* renamed from: Y */
+    public final ArrayList f34183Y;
+
+    /* renamed from: Z */
+    public boolean f34184Z;
+
+    /* renamed from: a0 */
+    public boolean f34185a0;
+
+    /* renamed from: b0 */
+    public final ArrayList f34186b0;
+
+    /* renamed from: c0 */
+    public boolean f34187c0;
+
+    /* renamed from: d0 */
+    public boolean f34188d0;
+
+    /* renamed from: e0 */
+    public boolean f34189e0;
+
+    /* renamed from: f0 */
+    public int f34190f0;
+
+    /* renamed from: g0 */
+    public int f34191g0;
+
+    /* renamed from: h0 */
+    public String f34192h0;
+
+    /* renamed from: i0 */
+    public final m93 f34193i0;
+
+    public jh3(o59 o59Var, Activity activity, int i, int i2) {
+        super(o59Var, activity, i, 0, false, null, null);
+        this.f34180V = new ArrayList();
+        this.f34181W = new ArrayList();
+        this.f34182X = new ArrayList();
+        this.f34183Y = new ArrayList();
+        this.f34186b0 = new ArrayList();
+        wv9 wv9Var = (wv9) this;
+        this.f34193i0 = new m93(wv9Var, (byte) 14);
+        this.f13355w = new x52(wv9Var, (byte) 20);
+        this.f34178T = i;
+        this.f34179U = i2;
+        mo5498O(false);
     }
 
-    @Override // android.opengl.GLSurfaceView.Renderer
-    public final void onDrawFrame(GL10 gl10) {
-        if (this.f34179d.f39381r) {
-            GLES20.glClearColor(0.0f, 0.0f, 0.0f, 0.0f);
-            GLES20.glClear(TLObject.FLAG_14);
-            return;
+    /* JADX WARN: Removed duplicated region for block: B:13:0x007a  */
+    /* JADX WARN: Removed duplicated region for block: B:16:0x0084  */
+    /* JADX WARN: Removed duplicated region for block: B:19:? A[RETURN, SYNTHETIC] */
+    /* JADX WARN: Removed duplicated region for block: B:20:0x007d  */
+    /* renamed from: W */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final void m13323W(boolean z) {
+        this.f34187c0 = true;
+        int i = this.f34191g0 + 1;
+        this.f34191g0 = i;
+        lrd lrdVar = new lrd();
+        lrdVar.broadcasts_only = true;
+        int i2 = this.f34179U;
+        if (i2 != 0) {
+            lrdVar.flags |= 1;
+            lrdVar.folder_id = i2;
         }
-        final byte b = 1;
-        if (!this.f34179d.f39385y) {
-            final byte b2 = 0;
-            GLES20.glBindFramebuffer(36160, 0);
-            GLES20.glClearColor(0.0f, 0.0f, 0.0f, 0.0f);
-            GLES20.glClear(TLObject.FLAG_14);
-            if (this.f34179d.f39366E) {
+        lrdVar.f41422q = this.f34192h0;
+        lrdVar.limit = 25;
+        lrdVar.filter = new t4c((byte) 2);
+        int i3 = this.f34178T;
+        if (z) {
+            ArrayList arrayList = this.f34180V;
+            if (!arrayList.isEmpty()) {
+                h27 h27Var = (h27) AbstractC0409hx.m11227h(1, arrayList);
+                lrdVar.offset_rate = this.f34190f0;
+                lrdVar.offset_id = h27Var.m9922j1();
+                if (h27Var.f25345k.peer_id == null) {
+                    lrdVar.offset_peer = new oub();
+                } else {
+                    lrdVar.offset_peer = ra7.m25539w1(i3).m25797p1(h27Var.f25345k.peer_id);
+                }
+                AbstractC0361gm.m8914i3(new jp1(this, i, lrdVar, z, (byte) 4), !z ? 800L : 0L);
+                if (z) {
+                    this.f34188d0 = true;
+                    lid lidVar = new lid();
+                    lidVar.limit = 20;
+                    lidVar.broadcasts = true;
+                    lidVar.f40633q = this.f34192h0;
+                    ConnectionsManager.getInstance(i3).sendRequestTyped(lidVar, new ExecutorC0388hc((byte) 0), new cc2(this, lidVar, (byte) 13));
+                    return;
+                }
                 return;
             }
-            this.f34179d.f39366E = true;
-            final int i = this.f34179d.f39367F;
-            this.f34179d.post(new Runnable(this) { // from class: ih3
-
-                /* renamed from: b */
-                public final /* synthetic */ jh3 f30043b;
-
-                {
-                    this.f30043b = this;
-                }
-
-                @Override // java.lang.Runnable
-                public final void run() {
-                    switch (b2) {
-                        case 0:
-                            jh3 jh3Var = this.f30043b;
-                            jh3Var.f34179d.m14883d(i);
-                            break;
-                        default:
-                            jh3 jh3Var2 = this.f30043b;
-                            int i2 = i;
-                            lh3 lh3Var = jh3Var2.f34179d;
-                            if (lh3Var.f39377e && !lh3Var.f39381r && i2 == jh3Var2.f34179d.f39369H) {
-                                lh3 lh3Var2 = jh3Var2.f34179d;
-                                lh3Var2.f39382s = true;
-                                Runnable runnable = lh3Var2.f39383w;
-                                lh3Var2.f39383w = null;
-                                if (runnable != null) {
-                                    runnable.run();
-                                    break;
-                                }
-                            }
-                            break;
-                    }
-                }
-            });
-            return;
         }
-        try {
-            long nanoTime = System.nanoTime();
-            this.f34179d.f39373a.f34666G = this.f34176a == 0 ? 0.016666668f : Math.min(0.1f, (nanoTime - r5) / 1.0E9f);
-            this.f34176a = nanoTime;
-            lh3 lh3Var = this.f34179d;
-            lh3Var.f39373a.f34669c.f5831A = lh3Var.f39384x;
-            this.f34179d.f39373a.onDrawFrame(gl10);
-            int glGetError = GLES20.glGetError();
-            if (glGetError != 0) {
-                throw new IllegalStateException("Diamond GL error: " + glGetError);
-            }
-            if (this.f34177b) {
-                return;
-            }
-            this.f34177b = true;
-            final int i2 = this.f34178c;
-            this.f34179d.post(new Runnable(this) { // from class: ih3
-
-                /* renamed from: b */
-                public final /* synthetic */ jh3 f30043b;
-
-                {
-                    this.f30043b = this;
-                }
-
-                @Override // java.lang.Runnable
-                public final void run() {
-                    switch (b) {
-                        case 0:
-                            jh3 jh3Var = this.f30043b;
-                            jh3Var.f34179d.m14883d(i2);
-                            break;
-                        default:
-                            jh3 jh3Var2 = this.f30043b;
-                            int i22 = i2;
-                            lh3 lh3Var2 = jh3Var2.f34179d;
-                            if (lh3Var2.f39377e && !lh3Var2.f39381r && i22 == jh3Var2.f34179d.f39369H) {
-                                lh3 lh3Var22 = jh3Var2.f34179d;
-                                lh3Var22.f39382s = true;
-                                Runnable runnable = lh3Var22.f39383w;
-                                lh3Var22.f39383w = null;
-                                if (runnable != null) {
-                                    runnable.run();
-                                    break;
-                                }
-                            }
-                            break;
-                    }
-                }
-            });
-        } catch (RuntimeException e) {
-            f84.m7252g(e);
-            this.f34179d.f39381r = true;
-            this.f34179d.post(new mc3(this, (byte) 13));
+        lrdVar.offset_rate = 0;
+        lrdVar.offset_id = 0;
+        lrdVar.offset_peer = new oub();
+        AbstractC0361gm.m8914i3(new jp1(this, i, lrdVar, z, (byte) 4), !z ? 800L : 0L);
+        if (z) {
         }
     }
 
-    @Override // android.opengl.GLSurfaceView.Renderer
-    public final void onSurfaceChanged(GL10 gl10, int i, int i2) {
-        this.f34177b = false;
-        this.f34178c = this.f34179d.f39369H;
-        if (this.f34179d.f39381r) {
-            return;
+    /* renamed from: X */
+    public final void m13324X() {
+        ArrayList arrayList = new ArrayList();
+        int i = this.f34178T;
+        ArrayList arrayList2 = ra7.m25539w1(i).f65622y;
+        int size = arrayList2.size();
+        int i2 = 0;
+        while (i2 < size) {
+            Object obj = arrayList2.get(i2);
+            i2++;
+            kjb m25636O0 = ra7.m25539w1(i).m25636O0(Long.valueOf(-((pmb) obj).f59693id));
+            if (m25636O0 != null && ia2.m11621V(m25636O0) && ia2.m11665t0(m25636O0) && !ia2.m11661r0(m25636O0)) {
+                arrayList.add(m25636O0);
+                if (arrayList.size() >= 100) {
+                    break;
+                }
+            }
         }
-        this.f34179d.f39373a.onSurfaceChanged(gl10, i, i2);
-    }
-
-    @Override // android.opengl.GLSurfaceView.Renderer
-    public final void onSurfaceCreated(GL10 gl10, EGLConfig eGLConfig) {
-        lh3 lh3Var = this.f34179d;
-        int i = lh3Var.f39369H + 1;
-        lh3Var.f39369H = i;
-        this.f34178c = i;
-        this.f34177b = false;
-        this.f34176a = 0L;
-        this.f34179d.f39381r = false;
-        jo4 jo4Var = this.f34179d.f39373a;
-        jo4Var.f34669c = null;
-        try {
-            jo4Var.onSurfaceCreated(gl10, eGLConfig);
-        } catch (RuntimeException e) {
-            f84.m7252g(e);
-            this.f34179d.f39381r = true;
-            this.f34179d.post(new mc3(this, (byte) 13));
-        }
+        ArrayList arrayList3 = this.f34186b0;
+        arrayList3.clear();
+        arrayList3.addAll(arrayList);
     }
 }

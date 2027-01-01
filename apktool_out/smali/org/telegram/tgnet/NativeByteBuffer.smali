@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/NativeByteBuffer;
 .super Lorg/telegram/tgnet/AbstractSerializedData;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -529,7 +529,7 @@
     move-exception p0
 
     .line 22
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 23
     .line 24
@@ -700,7 +700,7 @@
 
     .line 21
     .line 22
-    sget-boolean p1, Lcy0;->a:Z
+    sget-boolean p1, Luy0;->a:Z
 
     .line 23
     .line 24
@@ -708,7 +708,7 @@
 
     .line 25
     .line 26
-    invoke-static {p0}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {p0}, Lu94;->d(Ljava/lang/String;)V
 
     .line 27
     .line 28
@@ -718,7 +718,7 @@
 
     .line 30
     :cond_2
-    invoke-static {p0}, Lim4;->l(Ljava/lang/String;)V
+    invoke-static {p0}, Lui4;->n(Ljava/lang/String;)V
 
     .line 31
     .line 32
@@ -763,7 +763,7 @@
 
     .line 12
     .line 13
-    sget-boolean p1, Lcy0;->a:Z
+    sget-boolean p1, Luy0;->a:Z
 
     .line 14
     .line 15
@@ -771,12 +771,12 @@
 
     .line 16
     .line 17
-    invoke-static {v0}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->d(Ljava/lang/String;)V
 
     .line 18
     .line 19
     .line 20
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 21
     .line 22
@@ -789,7 +789,7 @@
 
     .line 25
     :cond_1
-    invoke-static {v0, p0}, Lxub;->k(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v0, p0}, Lwye;->f(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 26
     .line 27
@@ -1013,7 +1013,7 @@
 
     .line 96
     .line 97
-    sget-boolean p1, Lcy0;->a:Z
+    sget-boolean p1, Luy0;->a:Z
 
     .line 98
     .line 99
@@ -1021,12 +1021,12 @@
 
     .line 100
     .line 101
-    invoke-static {v0}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->d(Ljava/lang/String;)V
 
     .line 102
     .line 103
     .line 104
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 105
     .line 106
@@ -1043,7 +1043,7 @@
 
     .line 111
     :cond_4
-    invoke-static {v0, p0}, Lxub;->k(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v0, p0}, Lwye;->f(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 112
     .line 113
@@ -1332,7 +1332,7 @@
 
     .line 129
     .line 130
-    sget-boolean p1, Lcy0;->a:Z
+    sget-boolean p1, Luy0;->a:Z
 
     .line 131
     .line 132
@@ -1340,12 +1340,12 @@
 
     .line 133
     .line 134
-    invoke-static {v1}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {v1}, Lu94;->d(Ljava/lang/String;)V
 
     .line 135
     .line 136
     .line 137
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 138
     .line 139
@@ -1355,7 +1355,7 @@
 
     .line 141
     :cond_4
-    invoke-static {v1, p0}, Lxub;->k(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v1, p0}, Lwye;->f(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 142
     .line 143
@@ -1385,22 +1385,22 @@
     if-nez p4, :cond_1
 
     .line 29
-    sget-boolean p2, Lcy0;->a:Z
+    sget-boolean p2, Luy0;->a:Z
 
     if-eqz p2, :cond_0
 
     .line 30
-    invoke-static {p1}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->d(Ljava/lang/String;)V
 
     .line 31
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     :cond_0
     return-void
 
     .line 32
     :cond_1
-    invoke-static {p1, p0}, Lxub;->k(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {p1, p0}, Lwye;->f(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     return-void
 .end method
@@ -1436,7 +1436,7 @@
 
     .line 11
     .line 12
-    sget-boolean p2, Lcy0;->a:Z
+    sget-boolean p2, Luy0;->a:Z
 
     .line 13
     .line 14
@@ -1444,12 +1444,12 @@
 
     .line 15
     .line 16
-    invoke-static {p1}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->d(Ljava/lang/String;)V
 
     .line 17
     .line 18
     .line 19
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 20
     .line 21
@@ -1459,7 +1459,7 @@
 
     .line 23
     :cond_1
-    invoke-static {p1, p0}, Lxub;->k(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {p1, p0}, Lwye;->f(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 24
     .line 25
@@ -1521,7 +1521,7 @@
 
     .line 14
     .line 15
-    sget-boolean p1, Lcy0;->a:Z
+    sget-boolean p1, Luy0;->a:Z
 
     .line 16
     .line 17
@@ -1529,12 +1529,12 @@
 
     .line 18
     .line 19
-    invoke-static {v0}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->d(Ljava/lang/String;)V
 
     .line 20
     .line 21
     .line 22
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 23
     .line 24
@@ -1548,7 +1548,7 @@
 
     .line 28
     :cond_1
-    invoke-static {v0, p0}, Lxub;->k(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v0, p0}, Lwye;->f(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 29
     .line 30
@@ -1602,7 +1602,7 @@
 
     .line 16
     .line 17
-    sget-boolean p1, Lcy0;->a:Z
+    sget-boolean p1, Luy0;->a:Z
 
     .line 18
     .line 19
@@ -1610,12 +1610,12 @@
 
     .line 20
     .line 21
-    invoke-static {v0}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->d(Ljava/lang/String;)V
 
     .line 22
     .line 23
     .line 24
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 25
     .line 26
@@ -1628,7 +1628,7 @@
 
     .line 29
     :cond_1
-    invoke-static {v0, p0}, Lxub;->k(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v0, p0}, Lwye;->f(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 30
     .line 31
@@ -1673,7 +1673,7 @@
 
     .line 12
     .line 13
-    sget-boolean p1, Lcy0;->a:Z
+    sget-boolean p1, Luy0;->a:Z
 
     .line 14
     .line 15
@@ -1681,12 +1681,12 @@
 
     .line 16
     .line 17
-    invoke-static {v0}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->d(Ljava/lang/String;)V
 
     .line 18
     .line 19
     .line 20
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 21
     .line 22
@@ -1699,7 +1699,7 @@
 
     .line 25
     :cond_1
-    invoke-static {v0, p0}, Lxub;->k(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v0, p0}, Lwye;->f(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 26
     .line 27
@@ -1744,7 +1744,7 @@
 
     .line 12
     .line 13
-    sget-boolean p1, Lcy0;->a:Z
+    sget-boolean p1, Luy0;->a:Z
 
     .line 14
     .line 15
@@ -1752,12 +1752,12 @@
 
     .line 16
     .line 17
-    invoke-static {v0}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->d(Ljava/lang/String;)V
 
     .line 18
     .line 19
     .line 20
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 21
     .line 22
@@ -1771,7 +1771,7 @@
 
     .line 26
     :cond_1
-    invoke-static {v0, p0}, Lxub;->k(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v0, p0}, Lwye;->f(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 27
     .line 28
@@ -2017,7 +2017,7 @@
 
     .line 107
     .line 108
-    sget-boolean p1, Lcy0;->a:Z
+    sget-boolean p1, Luy0;->a:Z
 
     .line 109
     .line 110
@@ -2025,12 +2025,12 @@
 
     .line 111
     .line 112
-    invoke-static {v2}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {v2}, Lu94;->d(Ljava/lang/String;)V
 
     .line 113
     .line 114
     .line 115
-    invoke-static {v1}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v1}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 116
     .line 117
@@ -2049,7 +2049,7 @@
 
     .line 124
     :cond_4
-    invoke-static {v2, v1}, Lxub;->k(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v2, v1}, Lwye;->f(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 125
     .line 126
@@ -2339,7 +2339,7 @@
     move-exception p0
 
     .line 19
-    sget-boolean p1, Lcy0;->a:Z
+    sget-boolean p1, Luy0;->a:Z
 
     .line 20
     .line 21
@@ -2351,12 +2351,12 @@
 
     .line 24
     .line 25
-    invoke-static {p1}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->d(Ljava/lang/String;)V
 
     .line 26
     .line 27
     .line 28
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 29
     .line 30
@@ -2641,7 +2641,7 @@
     move-exception p0
 
     .line 112
-    sget-boolean p1, Lcy0;->a:Z
+    sget-boolean p1, Luy0;->a:Z
 
     .line 113
     .line 114
@@ -2653,12 +2653,12 @@
 
     .line 117
     .line 118
-    invoke-static {p1}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->d(Ljava/lang/String;)V
 
     .line 119
     .line 120
     .line 121
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 122
     .line 123
@@ -2820,17 +2820,17 @@
     move-exception p0
 
     .line 140
-    sget-boolean p1, Lcy0;->a:Z
+    sget-boolean p1, Luy0;->a:Z
 
     if-eqz p1, :cond_6
 
     .line 141
     const-string p1, "write byte array error"
 
-    invoke-static {p1}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->d(Ljava/lang/String;)V
 
     .line 142
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     :cond_6
     return-void
@@ -3099,7 +3099,7 @@
     move-exception p0
 
     .line 115
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 116
     .line 117
@@ -3191,7 +3191,7 @@
     move-exception p0
 
     .line 19
-    sget-boolean p1, Lcy0;->a:Z
+    sget-boolean p1, Luy0;->a:Z
 
     .line 20
     .line 21
@@ -3203,12 +3203,12 @@
 
     .line 24
     .line 25
-    invoke-static {p1}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->d(Ljava/lang/String;)V
 
     .line 26
     .line 27
     .line 28
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 29
     .line 30
@@ -3249,17 +3249,17 @@
     move-exception p0
 
     .line 35
-    sget-boolean p1, Lcy0;->a:Z
+    sget-boolean p1, Luy0;->a:Z
 
     if-eqz p1, :cond_1
 
     .line 36
     const-string p1, "write raw error"
 
-    invoke-static {p1}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->d(Ljava/lang/String;)V
 
     .line 37
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     :cond_1
     return-void
@@ -3292,7 +3292,7 @@
     move-exception p0
 
     .line 10
-    sget-boolean p1, Lcy0;->a:Z
+    sget-boolean p1, Luy0;->a:Z
 
     .line 11
     .line 12
@@ -3304,12 +3304,12 @@
 
     .line 15
     .line 16
-    invoke-static {p1}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->d(Ljava/lang/String;)V
 
     .line 17
     .line 18
     .line 19
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 20
     .line 21
@@ -3373,7 +3373,7 @@
     move-exception p0
 
     .line 23
-    sget-boolean p1, Lcy0;->a:Z
+    sget-boolean p1, Luy0;->a:Z
 
     .line 24
     .line 25
@@ -3385,12 +3385,12 @@
 
     .line 28
     .line 29
-    invoke-static {p1}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->d(Ljava/lang/String;)V
 
     .line 30
     .line 31
     .line 32
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 33
     .line 34
@@ -3446,7 +3446,7 @@
     move-exception p0
 
     .line 19
-    sget-boolean p1, Lcy0;->a:Z
+    sget-boolean p1, Luy0;->a:Z
 
     .line 20
     .line 21
@@ -3458,12 +3458,12 @@
 
     .line 24
     .line 25
-    invoke-static {p1}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->d(Ljava/lang/String;)V
 
     .line 26
     .line 27
     .line 28
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 29
     .line 30
@@ -3519,7 +3519,7 @@
     move-exception p0
 
     .line 19
-    sget-boolean p1, Lcy0;->a:Z
+    sget-boolean p1, Luy0;->a:Z
 
     .line 20
     .line 21
@@ -3531,12 +3531,12 @@
 
     .line 24
     .line 25
-    invoke-static {p1}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->d(Ljava/lang/String;)V
 
     .line 26
     .line 27
     .line 28
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 29
     .line 30
@@ -3553,7 +3553,7 @@
 
     .line 2
     .line 3
-    sget-boolean p1, Lcy0;->a:Z
+    sget-boolean p1, Luy0;->a:Z
 
     .line 4
     .line 5
@@ -3565,7 +3565,7 @@
 
     .line 8
     .line 9
-    invoke-static {p1}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->d(Ljava/lang/String;)V
 
     .line 10
     .line 11
@@ -3579,7 +3579,7 @@
     .line 15
     .line 16
     .line 17
-    invoke-static {p1}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p1}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 18
     .line 19
@@ -3617,7 +3617,7 @@
     move-exception p0
 
     .line 33
-    sget-boolean p1, Lcy0;->a:Z
+    sget-boolean p1, Luy0;->a:Z
 
     .line 34
     .line 35
@@ -3629,12 +3629,12 @@
 
     .line 38
     .line 39
-    invoke-static {p1}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->d(Ljava/lang/String;)V
 
     .line 40
     .line 41
     .line 42
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 43
     .line 44

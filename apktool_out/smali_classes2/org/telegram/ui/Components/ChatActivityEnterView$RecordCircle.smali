@@ -1,6 +1,6 @@
 .class public Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;
 .super Landroid/view/View;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -15,79 +15,87 @@
 
 
 # instance fields
-.field public E:I
+.field public H:I
 
-.field public final F:F
+.field public final I:F
 
-.field public G:F
-
-.field public H:F
-
-.field public I:F
-
-.field public J:Z
+.field public J:F
 
 .field public K:F
 
 .field public L:F
 
-.field public M:F
+.field public M:Z
 
-.field public N:Z
+.field public N:F
 
-.field public O:Z
+.field public O:F
 
-.field public P:Z
+.field public P:F
 
-.field public Q:F
+.field public Q:Z
 
-.field public final R:Landroid/graphics/Paint;
+.field public R:Z
 
-.field private final S:Landroid/graphics/Path;
+.field public S:Z
 
-.field public final T:Landroid/graphics/Paint;
+.field public T:Z
 
-.field public final U:Landroid/graphics/RectF;
+.field public U:F
 
-.field public final V:[I
+.field public V:F
 
-.field public final W:[I
+.field public W:F
 
 .field public a:F
 
-.field public final a0:[F
+.field public a0:F
 
 .field public b:F
 
-.field public final b0:[F
+.field public final b0:Landroid/graphics/Paint;
 
 .field public c:F
 
-.field public final c0:[I
+.field private final c0:Landroid/graphics/Path;
 
 .field public d:J
 
-.field public d0:F
+.field public final d0:Landroid/graphics/Paint;
 
 .field public e:F
 
-.field public e0:F
+.field public final e0:Landroid/graphics/RectF;
 
 .field public f:F
 
-.field public f0:J
+.field public final f0:[I
 
-.field public g0:J
+.field public final g0:[I
 
-.field public final h:Lmh0;
+.field public final h:Lmi0;
 
-.field public h0:F
+.field public final h0:[F
 
-.field public i0:F
+.field public final i0:[F
 
-.field public final synthetic j0:Lorg/telegram/ui/Components/ChatActivityEnterView;
+.field public final j0:[I
 
-.field public final n:Lmh0;
+.field public k0:F
+
+.field public l0:F
+
+.field public m0:J
+
+.field public final n:Lmi0;
+
+.field public n0:J
+
+.field public o0:F
+
+.field public p0:F
+
+.field public final synthetic q0:Lorg/telegram/ui/Components/ChatActivityEnterView;
 
 .field public final r:F
 
@@ -105,7 +113,7 @@
     .locals 4
 
     .line 1
-    iput-object p1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->j0:Lorg/telegram/ui/Components/ChatActivityEnterView;
+    iput-object p1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->q0:Lorg/telegram/ui/Components/ChatActivityEnterView;
 
     .line 2
     .line 3
@@ -114,7 +122,7 @@
     .line 4
     .line 5
     .line 6
-    new-instance p1, Lmh0;
+    new-instance p1, Lmi0;
 
     .line 7
     .line 8
@@ -127,16 +135,16 @@
     .line 11
     .line 12
     .line 13
-    invoke-direct {p1, v0, v1}, Lmh0;-><init>(II)V
+    invoke-direct {p1, v0, v1}, Lmi0;-><init>(II)V
 
     .line 14
     .line 15
     .line 16
-    iput-object p1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->h:Lmh0;
+    iput-object p1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->h:Lmi0;
 
     .line 17
     .line 18
-    new-instance v0, Lmh0;
+    new-instance v0, Lmi0;
 
     .line 19
     .line 20
@@ -144,12 +152,12 @@
 
     .line 21
     .line 22
-    invoke-direct {v0, v2, v1}, Lmh0;-><init>(II)V
+    invoke-direct {v0, v2, v1}, Lmi0;-><init>(II)V
 
     .line 23
     .line 24
     .line 25
-    iput-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->n:Lmh0;
+    iput-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->n:Lmi0;
 
     .line 26
     .line 27
@@ -157,7 +165,7 @@
 
     .line 28
     .line 29
-    invoke-static {v1}, Lnl;->O(F)F
+    invoke-static {v1}, Lgm;->O(F)F
 
     .line 30
     .line 31
@@ -173,7 +181,7 @@
 
     .line 36
     .line 37
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 38
     .line 39
@@ -204,14 +212,14 @@
     const/4 v1, 0x0
 
     .line 52
-    iput v1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->I:F
+    iput v1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->L:F
 
     .line 53
     .line 54
     const/4 v1, 0x1
 
     .line 55
-    iput-boolean v1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->J:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->M:Z
 
     .line 56
     .line 57
@@ -224,7 +232,7 @@
     .line 60
     .line 61
     .line 62
-    iput-object v2, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->R:Landroid/graphics/Paint;
+    iput-object v2, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->b0:Landroid/graphics/Paint;
 
     .line 63
     .line 64
@@ -237,7 +245,7 @@
     .line 67
     .line 68
     .line 69
-    iput-object v2, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->S:Landroid/graphics/Path;
+    iput-object v2, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->c0:Landroid/graphics/Path;
 
     .line 70
     .line 71
@@ -250,7 +258,7 @@
     .line 74
     .line 75
     .line 76
-    iput-object v2, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->T:Landroid/graphics/Paint;
+    iput-object v2, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->d0:Landroid/graphics/Paint;
 
     .line 77
     .line 78
@@ -263,7 +271,7 @@
     .line 81
     .line 82
     .line 83
-    iput-object v1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->U:Landroid/graphics/RectF;
+    iput-object v1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e0:Landroid/graphics/RectF;
 
     .line 84
     .line 85
@@ -274,7 +282,7 @@
 
     .line 87
     .line 88
-    iput-object v2, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->V:[I
+    iput-object v2, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->f0:[I
 
     .line 89
     .line 90
@@ -282,7 +290,7 @@
 
     .line 91
     .line 92
-    iput-object v2, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->W:[I
+    iput-object v2, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->g0:[I
 
     .line 93
     .line 94
@@ -293,7 +301,7 @@
 
     .line 96
     .line 97
-    iput-object v3, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->a0:[F
+    iput-object v3, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->h0:[F
 
     .line 98
     .line 99
@@ -301,7 +309,7 @@
 
     .line 100
     .line 101
-    iput-object v2, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->b0:[F
+    iput-object v2, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->i0:[F
 
     .line 102
     .line 103
@@ -309,7 +317,7 @@
 
     .line 104
     .line 105
-    iput-object v1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->c0:[I
+    iput-object v1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->j0:[I
 
     .line 106
     .line 107
@@ -317,7 +325,7 @@
 
     .line 108
     .line 109
-    iput v1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->h0:F
+    iput v1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->o0:F
 
     .line 110
     .line 111
@@ -325,7 +333,7 @@
 
     .line 112
     .line 113
-    iput v1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->i0:F
+    iput v1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->p0:F
 
     .line 114
     .line 115
@@ -342,7 +350,7 @@
 
     .line 121
     .line 122
-    invoke-static {p0, v1}, Lmdc;->l(Landroid/view/View;Lp4;)V
+    invoke-static {p0, v1}, Lu2f;->l(Landroid/view/View;Lp4;)V
 
     .line 123
     .line 124
@@ -351,7 +359,7 @@
 
     .line 126
     .line 127
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 128
     .line 129
@@ -362,7 +370,7 @@
     int-to-float v2, v2
 
     .line 132
-    iput v2, p1, Lmh0;->a:F
+    iput v2, p1, Lmi0;->a:F
 
     .line 133
     .line 134
@@ -370,7 +378,7 @@
 
     .line 135
     .line 136
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 137
     .line 138
@@ -381,16 +389,16 @@
     int-to-float v3, v3
 
     .line 141
-    iput v3, p1, Lmh0;->b:F
+    iput v3, p1, Lmi0;->b:F
 
     .line 142
     .line 143
-    invoke-virtual {p1}, Lmh0;->b()V
+    invoke-virtual {p1}, Lmi0;->b()V
 
     .line 144
     .line 145
     .line 146
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 147
     .line 148
@@ -401,11 +409,11 @@
     int-to-float p1, p1
 
     .line 151
-    iput p1, v0, Lmh0;->a:F
+    iput p1, v0, Lmi0;->a:F
 
     .line 152
     .line 153
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 154
     .line 155
@@ -416,11 +424,11 @@
     int-to-float p1, p1
 
     .line 158
-    iput p1, v0, Lmh0;->b:F
+    iput p1, v0, Lmi0;->b:F
 
     .line 159
     .line 160
-    invoke-virtual {v0}, Lmh0;->b()V
+    invoke-virtual {v0}, Lmi0;->b()V
 
     .line 161
     .line 162
@@ -447,7 +455,7 @@
     mul-float/2addr p1, p1
 
     .line 173
-    iput p1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->F:F
+    iput p1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->I:F
 
     .line 174
     .line 175
@@ -544,7 +552,7 @@
 
     .line 15
     .line 16
-    invoke-static {p0, v0, p0, p0}, Leqb;->B(FFFF)F
+    invoke-static {p0, v0, p0, p0}, Llbb;->C(FFFF)F
 
     .line 17
     .line 18
@@ -620,7 +628,7 @@
 
     .line 9
     .line 10
-    invoke-static {p0, p0, p0, v1}, Lgc1;->g(FFFF)F
+    invoke-static {p0, p0, p0, v1}, Ltc1;->e(FFFF)F
 
     .line 11
     .line 12
@@ -720,14 +728,14 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->j0:Lorg/telegram/ui/Components/ChatActivityEnterView;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->q0:Lorg/telegram/ui/Components/ChatActivityEnterView;
 
     .line 2
     .line 3
     const/4 v1, 0x1
 
     .line 4
-    iput-boolean v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->i5:Z
+    iput-boolean v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->l5:Z
 
     .line 5
     .line 6
@@ -735,7 +743,7 @@
 
     .line 7
     .line 8
-    iput v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->i0:F
+    iput v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->p0:F
 
     .line 9
     .line 10
@@ -746,15 +754,15 @@
     .locals 6
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->j0:Lorg/telegram/ui/Components/ChatActivityEnterView;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->q0:Lorg/telegram/ui/Components/ChatActivityEnterView;
 
     .line 2
     .line 3
-    iget-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->K4:Lckb;
+    iget-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->N4:Ls7e;
 
     .line 4
     .line 5
-    iget-object v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->D4:Landroid/graphics/drawable/Drawable;
+    iget-object v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->G4:Landroid/graphics/drawable/Drawable;
 
     .line 6
     .line 7
@@ -774,7 +782,7 @@
     move-result-object v2
 
     .line 14
-    const v3, 0x7f08031a
+    const v3, 0x7f08031d
 
     .line 15
     .line 16
@@ -795,11 +803,11 @@
     move-result-object v2
 
     .line 25
-    iput-object v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->D4:Landroid/graphics/drawable/Drawable;
+    iput-object v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->G4:Landroid/graphics/drawable/Drawable;
 
     .line 26
     .line 27
-    sget v3, Lgkb;->Tf:I
+    sget v3, Lw7e;->Nf:I
 
     .line 28
     .line 29
@@ -807,7 +815,7 @@
 
     .line 30
     .line 31
-    invoke-static {p0, v2, v3, v1, v4}, Lelb;->w(Landroid/view/View;Landroid/graphics/drawable/Drawable;ILckb;Landroid/graphics/PorterDuff$Mode;)V
+    invoke-static {p0, v2, v3, v1, v4}, Lz8e;->w(Landroid/view/View;Landroid/graphics/drawable/Drawable;ILs7e;Landroid/graphics/PorterDuff$Mode;)V
 
     .line 32
     .line 33
@@ -820,7 +828,7 @@
     move-result-object v2
 
     .line 38
-    const v5, 0x7f080322
+    const v5, 0x7f080325
 
     .line 39
     .line 40
@@ -841,11 +849,11 @@
     move-result-object v2
 
     .line 49
-    iput-object v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->E4:Landroid/graphics/drawable/Drawable;
+    iput-object v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->H4:Landroid/graphics/drawable/Drawable;
 
     .line 50
     .line 51
-    invoke-static {p0, v2, v3, v1, v4}, Lelb;->w(Landroid/view/View;Landroid/graphics/drawable/Drawable;ILckb;Landroid/graphics/PorterDuff$Mode;)V
+    invoke-static {p0, v2, v3, v1, v4}, Lz8e;->w(Landroid/view/View;Landroid/graphics/drawable/Drawable;ILs7e;Landroid/graphics/PorterDuff$Mode;)V
 
     .line 52
     .line 53
@@ -858,7 +866,7 @@
     move-result-object v2
 
     .line 58
-    const v5, 0x7f0807d4
+    const v5, 0x7f0807db
 
     .line 59
     .line 60
@@ -879,11 +887,11 @@
     move-result-object v2
 
     .line 69
-    iput-object v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->F4:Landroid/graphics/drawable/Drawable;
+    iput-object v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->I4:Landroid/graphics/drawable/Drawable;
 
     .line 70
     .line 71
-    invoke-static {p0, v2, v3, v1, v4}, Lelb;->w(Landroid/view/View;Landroid/graphics/drawable/Drawable;ILckb;Landroid/graphics/PorterDuff$Mode;)V
+    invoke-static {p0, v2, v3, v1, v4}, Lz8e;->w(Landroid/view/View;Landroid/graphics/drawable/Drawable;ILs7e;Landroid/graphics/PorterDuff$Mode;)V
 
     .line 72
     .line 73
@@ -896,7 +904,7 @@
     move-result-object v2
 
     .line 78
-    const v3, 0x7f080319
+    const v3, 0x7f08031c
 
     .line 79
     .line 80
@@ -917,15 +925,15 @@
     move-result-object v2
 
     .line 89
-    iput-object v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->B4:Landroid/graphics/drawable/Drawable;
+    iput-object v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->E4:Landroid/graphics/drawable/Drawable;
 
     .line 90
     .line 91
-    sget v3, Lgkb;->Ll:I
+    sget v3, Lw7e;->Fl:I
 
     .line 92
     .line 93
-    invoke-static {p0, v2, v3, v1, v4}, Lelb;->w(Landroid/view/View;Landroid/graphics/drawable/Drawable;ILckb;Landroid/graphics/PorterDuff$Mode;)V
+    invoke-static {p0, v2, v3, v1, v4}, Lz8e;->w(Landroid/view/View;Landroid/graphics/drawable/Drawable;ILs7e;Landroid/graphics/PorterDuff$Mode;)V
 
     .line 94
     .line 95
@@ -938,7 +946,7 @@
     move-result-object v2
 
     .line 100
-    const v5, 0x7f080321
+    const v5, 0x7f080324
 
     .line 101
     .line 102
@@ -959,11 +967,11 @@
     move-result-object v2
 
     .line 111
-    iput-object v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->C4:Landroid/graphics/drawable/Drawable;
+    iput-object v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->F4:Landroid/graphics/drawable/Drawable;
 
     .line 112
     .line 113
-    invoke-static {p0, v2, v3, v1, v4}, Lelb;->w(Landroid/view/View;Landroid/graphics/drawable/Drawable;ILckb;Landroid/graphics/PorterDuff$Mode;)V
+    invoke-static {p0, v2, v3, v1, v4}, Lz8e;->w(Landroid/view/View;Landroid/graphics/drawable/Drawable;ILs7e;Landroid/graphics/PorterDuff$Mode;)V
 
     .line 114
     .line 115
@@ -975,11 +983,11 @@
     .locals 6
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->j0:Lorg/telegram/ui/Components/ChatActivityEnterView;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->q0:Lorg/telegram/ui/Components/ChatActivityEnterView;
 
     .line 2
     .line 3
-    iget-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->F4:Landroid/graphics/drawable/Drawable;
+    iget-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->I4:Landroid/graphics/drawable/Drawable;
 
     .line 4
     .line 5
@@ -996,7 +1004,7 @@
     .line 10
     .line 11
     .line 12
-    iget v3, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->d0:F
+    iget v3, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->k0:F
 
     .line 13
     .line 14
@@ -1263,11 +1271,11 @@
 
     .line 139
     :cond_3
-    iget-boolean p3, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->i5:Z
+    iget-boolean p3, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->l5:Z
 
     .line 140
     .line 141
-    iget-object p4, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->a1:Lorg/telegram/ui/Components/a;
+    iget-object p4, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->d1:Lorg/telegram/ui/Components/a;
 
     .line 142
     .line 143
@@ -1275,7 +1283,7 @@
 
     .line 144
     .line 145
-    iget p3, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->X4:F
+    iget p3, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->a5:F
 
     .line 146
     .line 147
@@ -1287,7 +1295,7 @@
 
     .line 150
     .line 151
-    iget-object p2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->c1:Lvt1;
+    iget-object p2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->f1:Lrt1;
 
     .line 152
     .line 153
@@ -1400,7 +1408,7 @@
 
     .line 8
     .line 9
-    invoke-virtual {p0, p1}, Lp24;->f(Landroid/view/MotionEvent;)Z
+    invoke-virtual {p0, p1}, Ld44;->f(Landroid/view/MotionEvent;)Z
 
     .line 10
     .line 11
@@ -1437,27 +1445,27 @@
 
     .line 4
     .line 5
-    iget-object v6, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->j0:Lorg/telegram/ui/Components/ChatActivityEnterView;
+    iget-object v6, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->q0:Lorg/telegram/ui/Components/ChatActivityEnterView;
 
     .line 6
     .line 7
-    iget-object v3, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->R1:[I
+    iget-object v3, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->U1:[I
 
     .line 8
     .line 9
-    iget-object v4, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->Q1:[I
+    iget-object v4, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->T1:[I
 
     .line 10
     .line 11
-    iget-object v5, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->a1:Lorg/telegram/ui/Components/a;
+    iget-object v5, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->d1:Lorg/telegram/ui/Components/a;
 
     .line 12
     .line 13
-    iget v7, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->d5:F
+    iget v7, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->g5:F
 
     .line 14
     .line 15
-    iget-object v8, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->i1:Lb39;
+    iget-object v8, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->l1:Lj49;
 
     .line 16
     .line 17
@@ -1557,7 +1565,7 @@
 
     .line 60
     :cond_1
-    iget-object v8, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->i1:Lb39;
+    iget-object v8, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->l1:Lj49;
 
     .line 61
     .line 62
@@ -1583,7 +1591,7 @@
     sub-float/2addr v8, v10
 
     .line 72
-    iget-object v10, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->i1:Lb39;
+    iget-object v10, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->l1:Lj49;
 
     .line 73
     .line 74
@@ -1601,7 +1609,7 @@
     add-float/2addr v10, v8
 
     .line 80
-    iget-object v12, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->i1:Lb39;
+    iget-object v12, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->l1:Lj49;
 
     .line 81
     .line 82
@@ -1627,14 +1635,14 @@
     sub-float/2addr v12, v13
 
     .line 92
-    iget v13, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->J:F
+    iget v13, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->M:F
 
     .line 93
     .line 94
     add-float/2addr v12, v13
 
     .line 95
-    iget-object v13, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->i1:Lb39;
+    iget-object v13, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->l1:Lj49;
 
     .line 96
     .line 97
@@ -1646,7 +1654,7 @@
     move-result v13
 
     .line 101
-    iget-object v14, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->i1:Lb39;
+    iget-object v14, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->l1:Lj49;
 
     .line 102
     .line 103
@@ -1678,7 +1686,7 @@
     sub-float/2addr v13, v11
 
     .line 115
-    iget v11, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->J:F
+    iget v11, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->M:F
 
     .line 116
     .line 117
@@ -1693,7 +1701,7 @@
 
     .line 121
     .line 122
-    invoke-static {v14}, Lnl;->M(F)I
+    invoke-static {v14}, Lgm;->M(F)I
 
     .line 123
     .line 124
@@ -1726,7 +1734,7 @@
 
     .line 136
     .line 137
-    invoke-static {v14}, Lnl;->O(F)F
+    invoke-static {v14}, Lgm;->O(F)F
 
     .line 138
     .line 139
@@ -1734,11 +1742,11 @@
     move-result v14
 
     .line 141
-    iget-object v15, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->a0:[F
+    iget-object v15, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->h0:[F
 
     .line 142
     .line 143
-    invoke-virtual {v6, v15}, Lorg/telegram/ui/Components/ChatActivityEnterView;->H0([F)Z
+    invoke-virtual {v6, v15}, Lorg/telegram/ui/Components/ChatActivityEnterView;->L0([F)Z
 
     .line 144
     .line 145
@@ -1750,7 +1758,7 @@
 
     .line 148
     .line 149
-    iget-object v10, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->V:[I
+    iget-object v10, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->f0:[I
 
     .line 150
     .line 151
@@ -1846,7 +1854,7 @@
     .line 192
     .line 193
     .line 194
-    iget-object v9, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->W:[I
+    iget-object v9, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->g0:[I
 
     .line 195
     .line 196
@@ -1890,7 +1898,7 @@
 
     .line 215
     .line 216
-    invoke-static/range {v20 .. v20}, Lnl;->O(F)F
+    invoke-static/range {v20 .. v20}, Lgm;->O(F)F
 
     .line 217
     .line 218
@@ -1932,7 +1940,7 @@
     int-to-float v9, v9
 
     .line 236
-    invoke-static/range {v20 .. v20}, Lnl;->O(F)F
+    invoke-static/range {v20 .. v20}, Lgm;->O(F)F
 
     .line 237
     .line 238
@@ -2108,7 +2116,7 @@
 
     .line 322
     .line 323
-    invoke-static {v15, v14, v7}, Lnl;->U1(FFF)F
+    invoke-static {v15, v14, v7}, Lgm;->W1(FFF)F
 
     .line 324
     .line 325
@@ -2140,7 +2148,7 @@
 
     .line 338
     .line 339
-    invoke-static {v14, v5, v7}, Lnl;->U1(FFF)F
+    invoke-static {v14, v5, v7}, Lgm;->W1(FFF)F
 
     .line 340
     .line 341
@@ -2148,7 +2156,7 @@
     move-result v5
 
     .line 343
-    invoke-static {v2, v9, v7}, Lnl;->U1(FFF)F
+    invoke-static {v2, v9, v7}, Lgm;->W1(FFF)F
 
     .line 344
     .line 345
@@ -2215,7 +2223,7 @@
     move-result v1
 
     .line 378
-    invoke-static {v2, v11, v1}, Lnl;->U1(FFF)F
+    invoke-static {v2, v11, v1}, Lgm;->W1(FFF)F
 
     .line 379
     .line 380
@@ -2232,7 +2240,7 @@
 
     .line 386
     .line 387
-    invoke-static {v10, v2, v11, v1}, Leqb;->y(FFFF)F
+    invoke-static {v10, v2, v11, v1}, Llbb;->B(FFFF)F
 
     .line 388
     .line 389
@@ -2244,7 +2252,7 @@
 
     .line 392
     .line 393
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 394
     .line 395
@@ -2292,7 +2300,7 @@
     move-result v1
 
     .line 417
-    invoke-static {v13, v2, v1}, Lnl;->U1(FFF)F
+    invoke-static {v13, v2, v1}, Lgm;->W1(FFF)F
 
     .line 418
     .line 419
@@ -2433,7 +2441,7 @@
     move-result v13
 
     .line 488
-    invoke-static {v2, v12, v13}, Lnl;->U1(FFF)F
+    invoke-static {v2, v12, v13}, Lgm;->W1(FFF)F
 
     .line 489
     .line 490
@@ -2445,7 +2453,7 @@
 
     .line 493
     .line 494
-    invoke-static {v12}, Lnl;->M(F)I
+    invoke-static {v12}, Lgm;->M(F)I
 
     .line 495
     .line 496
@@ -2462,7 +2470,7 @@
     sub-float/2addr v2, v12
 
     .line 501
-    invoke-static {v9, v8, v14}, Lnl;->U1(FFF)F
+    invoke-static {v9, v8, v14}, Lgm;->W1(FFF)F
 
     .line 502
     .line 503
@@ -2494,7 +2502,7 @@
 
     .line 516
     .line 517
-    iget-object v14, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->U:Landroid/graphics/RectF;
+    iget-object v14, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e0:Landroid/graphics/RectF;
 
     .line 518
     .line 519
@@ -2503,11 +2511,11 @@
     .line 520
     .line 521
     .line 522
-    sget v2, Lgkb;->Uf:I
+    sget v2, Lw7e;->Of:I
 
     .line 523
     .line 524
-    invoke-virtual {v6, v2}, Lorg/telegram/ui/Components/ChatActivityEnterView;->I0(I)I
+    invoke-virtual {v6, v2}, Lorg/telegram/ui/Components/ChatActivityEnterView;->M0(I)I
 
     .line 525
     .line 526
@@ -2515,11 +2523,11 @@
     move-result v2
 
     .line 528
-    sget v12, Lgkb;->Pe:I
+    sget v12, Lw7e;->Je:I
 
     .line 529
     .line 530
-    invoke-virtual {v6, v12}, Lorg/telegram/ui/Components/ChatActivityEnterView;->I0(I)I
+    invoke-virtual {v6, v12}, Lorg/telegram/ui/Components/ChatActivityEnterView;->M0(I)I
 
     .line 531
     .line 532
@@ -2548,7 +2556,7 @@
     move-result v13
 
     .line 545
-    invoke-static {v13, v2, v12}, Lfk2;->f(FII)I
+    invoke-static {v13, v2, v12}, Ljk2;->f(FII)I
 
     .line 546
     .line 547
@@ -2556,7 +2564,7 @@
     move-result v2
 
     .line 549
-    iget-object v12, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->T:Landroid/graphics/Paint;
+    iget-object v12, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->d0:Landroid/graphics/Paint;
 
     .line 550
     .line 551
@@ -2565,7 +2573,7 @@
     .line 552
     .line 553
     .line 554
-    iget v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->E:I
+    iget v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->H:I
 
     .line 555
     .line 556
@@ -2588,7 +2596,7 @@
     .line 563
     .line 564
     .line 565
-    iget-object v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->S:Landroid/graphics/Path;
+    iget-object v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->c0:Landroid/graphics/Path;
 
     .line 566
     .line 567
@@ -2597,7 +2605,7 @@
     .line 568
     .line 569
     .line 570
-    iget-object v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->S:Landroid/graphics/Path;
+    iget-object v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->c0:Landroid/graphics/Path;
 
     .line 571
     .line 572
@@ -2617,7 +2625,7 @@
 
     .line 579
     .line 580
-    invoke-static/range {v24 .. v24}, Lnl;->O(F)F
+    invoke-static/range {v24 .. v24}, Lgm;->O(F)F
 
     .line 581
     .line 582
@@ -2700,7 +2708,7 @@
     move-result v2
 
     .line 623
-    iget-object v7, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->S:Landroid/graphics/Path;
+    iget-object v7, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->c0:Landroid/graphics/Path;
 
     .line 624
     .line 625
@@ -2991,7 +2999,7 @@
     .line 755
     .line 756
     .line 757
-    invoke-static {v1, v5, v7}, Lnl;->U1(FFF)F
+    invoke-static {v1, v5, v7}, Lgm;->W1(FFF)F
 
     .line 758
     .line 759
@@ -3012,7 +3020,7 @@
     .line 766
     .line 767
     .line 768
-    invoke-static {v11, v7, v9}, Lnl;->U1(FFF)F
+    invoke-static {v11, v7, v9}, Lgm;->W1(FFF)F
 
     .line 769
     .line 770
@@ -3025,7 +3033,7 @@
     .line 773
     .line 774
     .line 775
-    invoke-static {v5, v1, v11}, Lnl;->U1(FFF)F
+    invoke-static {v5, v1, v11}, Lgm;->W1(FFF)F
 
     .line 776
     .line 777
@@ -3050,7 +3058,7 @@
     .line 786
     .line 787
     .line 788
-    invoke-static {v5, v2, v11}, Lnl;->U1(FFF)F
+    invoke-static {v5, v2, v11}, Lgm;->W1(FFF)F
 
     .line 789
     .line 790
@@ -3063,7 +3071,7 @@
     .line 793
     .line 794
     .line 795
-    invoke-static {v2, v5, v11}, Lnl;->U1(FFF)F
+    invoke-static {v2, v5, v11}, Lgm;->W1(FFF)F
 
     .line 796
     .line 797
@@ -3071,7 +3079,7 @@
     move-result v33
 
     .line 799
-    invoke-static {v3, v7, v9}, Lnl;->U1(FFF)F
+    invoke-static {v3, v7, v9}, Lgm;->W1(FFF)F
 
     .line 800
     .line 801
@@ -3109,7 +3117,7 @@
     .line 817
     .line 818
     .line 819
-    invoke-static {v3, v5, v11}, Lnl;->U1(FFF)F
+    invoke-static {v3, v5, v11}, Lgm;->W1(FFF)F
 
     .line 820
     .line 821
@@ -3121,7 +3129,7 @@
 
     .line 824
     .line 825
-    invoke-static {v4, v7, v9}, Lnl;->U1(FFF)F
+    invoke-static {v4, v7, v9}, Lgm;->W1(FFF)F
 
     .line 826
     .line 827
@@ -3134,7 +3142,7 @@
     .line 830
     .line 831
     .line 832
-    invoke-static {v5, v3, v4}, Lnl;->U1(FFF)F
+    invoke-static {v5, v3, v4}, Lgm;->W1(FFF)F
 
     .line 833
     .line 834
@@ -3163,7 +3171,7 @@
 
     .line 846
     .line 847
-    invoke-static {v5, v1, v4}, Lnl;->U1(FFF)F
+    invoke-static {v5, v1, v4}, Lgm;->W1(FFF)F
 
     .line 848
     .line 849
@@ -3171,7 +3179,7 @@
     move-result v31
 
     .line 851
-    invoke-static {v1, v5, v11}, Lnl;->U1(FFF)F
+    invoke-static {v1, v5, v11}, Lgm;->W1(FFF)F
 
     .line 852
     .line 853
@@ -3179,7 +3187,7 @@
     move-result v33
 
     .line 855
-    invoke-static {v8, v2, v9}, Lnl;->U1(FFF)F
+    invoke-static {v8, v2, v9}, Lgm;->W1(FFF)F
 
     .line 856
     .line 857
@@ -3263,7 +3271,7 @@
 
     .line 894
     .line 895
-    iget-object v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->S:Landroid/graphics/Path;
+    iget-object v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->c0:Landroid/graphics/Path;
 
     .line 896
     .line 897
@@ -3272,11 +3280,11 @@
     .line 898
     .line 899
     .line 900
-    iget-object v2, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->i1:Lb39;
+    iget-object v2, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->l1:Lj49;
 
     .line 901
     .line 902
-    iget-object v3, v2, Lb39;->Q:Landroid/graphics/RectF;
+    iget-object v3, v2, Lj49;->T:Landroid/graphics/RectF;
 
     .line 903
     .line 904
@@ -3289,7 +3297,7 @@
 
     .line 908
     .line 909
-    iput v3, v2, Lb39;->R:F
+    iput v3, v2, Lj49;->U:F
 
     .line 910
     .line 911
@@ -3311,7 +3319,7 @@
     .line 918
     .line 919
     .line 920
-    iget-object v3, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->i1:Lb39;
+    iget-object v3, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->l1:Lj49;
 
     .line 921
     .line 922
@@ -3362,7 +3370,7 @@
     .line 943
     .line 944
     .line 945
-    iget-object v2, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->i1:Lb39;
+    iget-object v2, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->l1:Lj49;
 
     .line 946
     .line 947
@@ -3390,7 +3398,7 @@
 
     .line 958
     .line 959
-    iget-object v4, v2, Lb39;->Q:Landroid/graphics/RectF;
+    iget-object v4, v2, Lj49;->T:Landroid/graphics/RectF;
 
     .line 960
     .line 961
@@ -3399,7 +3407,7 @@
     .line 962
     .line 963
     .line 964
-    iput v3, v2, Lb39;->R:F
+    iput v3, v2, Lj49;->U:F
 
     .line 965
     .line 966
@@ -3498,7 +3506,7 @@
     .line 1012
     .line 1013
     .line 1014
-    iget-object v3, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->S:Landroid/graphics/Path;
+    iget-object v3, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->c0:Landroid/graphics/Path;
 
     .line 1015
     .line 1016
@@ -3511,7 +3519,7 @@
 
     .line 1020
     .line 1021
-    iget-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->S:Landroid/graphics/Path;
+    iget-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->c0:Landroid/graphics/Path;
 
     .line 1022
     .line 1023
@@ -3542,7 +3550,7 @@
     .line 1035
     :cond_a
     :goto_7
-    iget-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->S:Landroid/graphics/Path;
+    iget-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->c0:Landroid/graphics/Path;
 
     .line 1036
     .line 1037
@@ -3703,7 +3711,7 @@
 
     .line 1106
     .line 1107
-    invoke-static {v5, v3, v8}, Lnl;->U1(FFF)F
+    invoke-static {v5, v3, v8}, Lgm;->W1(FFF)F
 
     .line 1108
     .line 1109
@@ -3711,7 +3719,7 @@
     move-result v5
 
     .line 1111
-    invoke-static {v1, v4, v8}, Lnl;->U1(FFF)F
+    invoke-static {v1, v4, v8}, Lgm;->W1(FFF)F
 
     .line 1112
     .line 1113
@@ -3733,7 +3741,7 @@
     .line 1119
     .line 1120
     .line 1121
-    iget v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->d0:F
+    iget v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->k0:F
 
     .line 1122
     .line 1123
@@ -3753,7 +3761,7 @@
     move-result v1
 
     .line 1131
-    iput v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->d0:F
+    iput v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->k0:F
 
     .line 1132
     .line 1133
@@ -3809,11 +3817,11 @@
 
     .line 1156
     .line 1157
-    iget-object v0, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->i1:Lb39;
+    iget-object v0, v6, Lorg/telegram/ui/Components/ChatActivityEnterView;->l1:Lj49;
 
     .line 1158
     .line 1159
-    iget-object v1, v0, Lb39;->Q:Landroid/graphics/RectF;
+    iget-object v1, v0, Lj49;->T:Landroid/graphics/RectF;
 
     .line 1160
     .line 1161
@@ -3822,7 +3830,7 @@
     .line 1162
     .line 1163
     .line 1164
-    iput v11, v0, Lb39;->R:F
+    iput v11, v0, Lj49;->U:F
 
     .line 1165
     .line 1166
@@ -3839,11 +3847,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->j0:Lorg/telegram/ui/Components/ChatActivityEnterView;
+    iget-object p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->q0:Lorg/telegram/ui/Components/ChatActivityEnterView;
 
     .line 2
     .line 3
-    iget p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->W4:F
+    iget p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->Z4:F
 
     .line 4
     .line 5
@@ -3854,11 +3862,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->j0:Lorg/telegram/ui/Components/ChatActivityEnterView;
+    iget-object p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->q0:Lorg/telegram/ui/Components/ChatActivityEnterView;
 
     .line 2
     .line 3
-    iget p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->V4:F
+    iget p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->Y4:F
 
     .line 4
     .line 5
@@ -3877,79 +3885,79 @@
 .end method
 
 .method public final h(Z)V
-    .locals 5
+    .locals 6
 
     .line 1
     const/4 v0, 0x0
 
     .line 2
-    iput-boolean v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->P:Z
+    iput-boolean v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->S:Z
 
     .line 3
     .line 4
-    iget-object v1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->j0:Lorg/telegram/ui/Components/ChatActivityEnterView;
+    iget-object v1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->q0:Lorg/telegram/ui/Components/ChatActivityEnterView;
 
     .line 5
     .line 6
-    const/4 v2, 0x0
+    const/high16 v2, 0x3f800000    # 1.0f
 
     .line 7
-    if-nez p1, :cond_0
-
     .line 8
+    const/4 v3, 0x0
+
     .line 9
-    iput-boolean v0, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->j5:Z
+    if-nez p1, :cond_0
 
     .line 10
     .line 11
-    const/high16 p1, -0x40800000    # -1.0f
+    iput-boolean v0, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->m5:Z
 
     .line 12
     .line 13
-    iput p1, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->Z4:F
+    const/high16 v4, -0x40800000    # -1.0f
 
     .line 14
     .line 15
-    iput p1, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->Y4:F
+    iput v4, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->c5:F
 
     .line 16
     .line 17
-    const/high16 p1, 0x3f800000    # 1.0f
+    iput v4, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->b5:F
 
     .line 18
     .line 19
-    iput p1, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->X4:F
+    iput v2, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->a5:F
 
     .line 20
     .line 21
-    iput p1, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->e5:F
+    iput v2, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->h5:F
 
     .line 22
     .line 23
-    iput p1, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->f5:F
+    iput v2, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->i5:F
 
     .line 24
     .line 25
-    const/4 p1, 0x1
+    const/4 v4, 0x1
 
     .line 26
-    iput-boolean p1, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->g5:Z
+    iput-boolean v4, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->j5:Z
 
     .line 27
     .line 28
-    const-wide/16 v3, 0x0
+    const-wide/16 v4, 0x0
 
     .line 29
     .line 30
-    iput-wide v3, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->h5:J
+    iput-wide v4, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->k5:J
 
     .line 31
     .line 32
-    iput v2, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->b5:F
+    iput v3, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->e5:F
 
     .line 33
     .line 34
-    iput v2, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->W4:F
+    iput v3, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->Z4:F
 
     .line 35
     .line 36
@@ -3959,53 +3967,70 @@
     .line 37
     .line 38
     .line 39
-    iput v2, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->d5:F
+    iput v3, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->g5:F
 
     .line 40
     .line 41
-    invoke-virtual {v1}, Lorg/telegram/ui/Components/ChatActivityEnterView;->X0()V
+    invoke-virtual {v1}, Lorg/telegram/ui/Components/ChatActivityEnterView;->d1()V
 
     .line 42
     .line 43
     .line 44
-    iput v2, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->a5:F
+    iput v3, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->d5:F
 
     .line 45
     .line 46
-    iput v2, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->V4:F
+    iput v3, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->Y4:F
 
     .line 47
     .line 48
-    iput v2, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->U4:F
+    iput v3, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->X4:F
 
     .line 49
     .line 50
-    iput-boolean v0, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->S4:Z
+    iput-boolean v0, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->V4:Z
 
     .line 51
     .line 52
-    iput v2, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->f:F
+    if-eqz p1, :cond_1
 
     .line 53
     .line 54
-    iput-boolean v0, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->i5:Z
+    iget-boolean p1, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->G7:Z
 
     .line 55
     .line 56
-    iget-object p0, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->D2:Lorg/telegram/ui/Components/l;
+    if-nez p1, :cond_2
 
     .line 57
     .line 58
-    if-eqz p0, :cond_1
+    :cond_1
+    move v2, v3
 
     .line 59
-    .line 60
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+    :cond_2
+    iput v2, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->f:F
 
+    .line 60
     .line 61
+    iput-boolean v0, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->l5:Z
+
     .line 62
     .line 63
-    :cond_1
+    iget-object p0, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->G2:Lorg/telegram/ui/Components/l;
+
+    .line 64
+    .line 65
+    if-eqz p0, :cond_3
+
+    .line 66
+    .line 67
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    .line 68
+    .line 69
+    .line 70
+    :cond_3
     return-void
 .end method
 
@@ -4016,11 +4041,11 @@
     const/4 v0, 0x0
 
     .line 2
-    iget-object v1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->j0:Lorg/telegram/ui/Components/ChatActivityEnterView;
+    iget-object v1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->q0:Lorg/telegram/ui/Components/ChatActivityEnterView;
 
     .line 3
     .line 4
-    iput-boolean v0, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->j5:Z
+    iput-boolean v0, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->m5:Z
 
     .line 5
     .line 6
@@ -4029,7 +4054,7 @@
     .line 7
     .line 8
     .line 9
-    iget-object p0, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->D2:Lorg/telegram/ui/Components/l;
+    iget-object p0, v1, Lorg/telegram/ui/Components/ChatActivityEnterView;->G2:Lorg/telegram/ui/Components/l;
 
     .line 10
     .line 11
@@ -4055,11 +4080,11 @@
     .line 2
     .line 3
     .line 4
-    iget-object p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->j0:Lorg/telegram/ui/Components/ChatActivityEnterView;
+    iget-object p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->q0:Lorg/telegram/ui/Components/ChatActivityEnterView;
 
     .line 5
     .line 6
-    iget-object p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->D2:Lorg/telegram/ui/Components/l;
+    iget-object p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->G2:Lorg/telegram/ui/Components/l;
 
     .line 7
     .line 8
@@ -4080,19 +4105,19 @@
     .locals 6
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->j0:Lorg/telegram/ui/Components/ChatActivityEnterView;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->q0:Lorg/telegram/ui/Components/ChatActivityEnterView;
 
     .line 2
     .line 3
-    iget-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->A4:Landroid/graphics/Paint;
+    iget-object v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->D4:Landroid/graphics/Paint;
 
     .line 4
     .line 5
-    sget v2, Lgkb;->Uf:I
+    sget v2, Lw7e;->Of:I
 
     .line 6
     .line 7
-    invoke-virtual {v0, v2}, Lorg/telegram/ui/Components/ChatActivityEnterView;->I0(I)I
+    invoke-virtual {v0, v2}, Lorg/telegram/ui/Components/ChatActivityEnterView;->M0(I)I
 
     .line 8
     .line 9
@@ -4105,15 +4130,15 @@
     .line 12
     .line 13
     .line 14
-    iget-object v3, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->h:Lmh0;
+    iget-object v3, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->h:Lmi0;
 
     .line 15
     .line 16
-    iget-object v3, v3, Lmh0;->d:Landroid/graphics/Paint;
+    iget-object v3, v3, Lmi0;->d:Landroid/graphics/Paint;
 
     .line 17
     .line 18
-    invoke-virtual {v0, v2}, Lorg/telegram/ui/Components/ChatActivityEnterView;->I0(I)I
+    invoke-virtual {v0, v2}, Lorg/telegram/ui/Components/ChatActivityEnterView;->M0(I)I
 
     .line 19
     .line 20
@@ -4125,7 +4150,7 @@
 
     .line 23
     .line 24
-    invoke-static {v4, v5}, Lfk2;->o(II)I
+    invoke-static {v4, v5}, Ljk2;->p(II)I
 
     .line 25
     .line 26
@@ -4138,15 +4163,15 @@
     .line 29
     .line 30
     .line 31
-    iget-object v3, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->n:Lmh0;
+    iget-object v3, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->n:Lmi0;
 
     .line 32
     .line 33
-    iget-object v3, v3, Lmh0;->d:Landroid/graphics/Paint;
+    iget-object v3, v3, Lmi0;->d:Landroid/graphics/Paint;
 
     .line 34
     .line 35
-    invoke-virtual {v0, v2}, Lorg/telegram/ui/Components/ChatActivityEnterView;->I0(I)I
+    invoke-virtual {v0, v2}, Lorg/telegram/ui/Components/ChatActivityEnterView;->M0(I)I
 
     .line 36
     .line 37
@@ -4158,7 +4183,7 @@
 
     .line 40
     .line 41
-    invoke-static {v0, v2}, Lfk2;->o(II)I
+    invoke-static {v0, v2}, Ljk2;->p(II)I
 
     .line 42
     .line 43
@@ -4179,7 +4204,7 @@
     move-result v0
 
     .line 52
-    iput v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->E:I
+    iput v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->H:I
 
     .line 53
     .line 54
@@ -4187,7 +4212,7 @@
 .end method
 
 .method public final onDraw(Landroid/graphics/Canvas;)V
-    .locals 49
+    .locals 50
 
     .line 1
     move-object/from16 v0, p0
@@ -4198,1791 +4223,1783 @@
 
     .line 4
     .line 5
-    iget-object v7, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->j0:Lorg/telegram/ui/Components/ChatActivityEnterView;
+    const/4 v7, 0x0
 
     .line 6
+    iput-boolean v7, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->T:Z
+
     .line 7
-    iget-object v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->R1:[I
-
     .line 8
+    iget-boolean v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->R:Z
+
     .line 9
-    iget-object v3, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->Q1:[I
-
     .line 10
+    iget-object v8, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->q0:Lorg/telegram/ui/Components/ChatActivityEnterView;
+
     .line 11
-    iget-object v8, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->H4:Landroid/graphics/Rect;
-
     .line 12
+    if-nez v2, :cond_56
+
     .line 13
-    iget-object v9, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->A4:Landroid/graphics/Paint;
-
     .line 14
+    iget-boolean v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->S:Z
+
     .line 15
-    iget-boolean v4, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->O:Z
-
     .line 16
-    .line 17
-    if-eqz v4, :cond_0
+    const v3, 0x3d23d70a    # 0.04f
 
+    .line 17
     .line 18
     .line 19
-    return-void
+    const/high16 v9, 0x437f0000    # 255.0f
 
     .line 20
-    :cond_0
-    iget-boolean v4, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->P:Z
-
     .line 21
+    const/4 v10, 0x0
+
     .line 22
-    const v5, 0x3d23d70a    # 0.04f
+    const/high16 v11, 0x3f800000    # 1.0f
 
     .line 23
     .line 24
+    if-eqz v2, :cond_4
+
     .line 25
-    const/high16 v10, 0x437f0000    # 255.0f
-
     .line 26
-    .line 27
-    const/4 v11, 0x0
+    sget v2, Lorg/telegram/ui/Components/ChatActivityEnterView;->s9:F
 
+    .line 27
     .line 28
-    const/high16 v12, 0x3f800000    # 1.0f
+    iget-object v2, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->c6:Landroid/graphics/Paint;
 
     .line 29
     .line 30
-    if-eqz v4, :cond_5
+    iget-boolean v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->a6:Z
 
     .line 31
     .line 32
-    sget v2, Lorg/telegram/ui/Components/ChatActivityEnterView;->W7:I
+    if-eqz v4, :cond_3
 
     .line 33
     .line 34
-    iget-object v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->Z5:Landroid/graphics/Paint;
+    iget-object v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->R5:Landroid/graphics/Bitmap;
 
     .line 35
     .line 36
-    iget-boolean v3, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->X5:Z
+    if-eqz v4, :cond_2
 
     .line 37
     .line 38
-    if-eqz v3, :cond_4
+    iget v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->P5:F
 
     .line 39
     .line 40
-    iget-object v3, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->O5:Landroid/graphics/Bitmap;
+    cmpl-float v4, v4, v10
 
     .line 41
     .line 42
-    if-eqz v3, :cond_3
+    const/high16 v5, 0x447a0000    # 1000.0f
 
     .line 43
     .line 44
-    iget v3, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->M5:F
+    if-eqz v4, :cond_0
 
     .line 45
     .line 46
-    cmpl-float v3, v3, v11
+    invoke-static {}, Landroid/view/animation/AnimationUtils;->currentAnimationTimeMillis()J
 
     .line 47
     .line 48
-    const/high16 v4, 0x447a0000    # 1000.0f
-
     .line 49
+    move-result-wide v6
+
     .line 50
-    if-eqz v3, :cond_1
+    iget-wide v12, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->Q5:J
 
     .line 51
     .line 52
-    invoke-static {}, Landroid/view/animation/AnimationUtils;->currentAnimationTimeMillis()J
+    sub-long/2addr v6, v12
 
     .line 53
+    long-to-float v4, v6
+
     .line 54
+    :goto_0
+    div-float/2addr v4, v5
+
     .line 55
-    move-result-wide v8
+    goto :goto_1
 
     .line 56
-    iget-wide v13, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->N5:J
+    :cond_0
+    iget v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->W5:F
 
     .line 57
     .line 58
-    sub-long/2addr v8, v13
-
-    .line 59
-    long-to-float v3, v8
-
-    .line 60
-    :goto_0
-    div-float/2addr v3, v4
-
-    .line 61
-    goto :goto_1
-
-    .line 62
-    :cond_1
-    iget v3, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->T5:F
-
-    .line 63
-    .line 64
     goto :goto_0
 
-    .line 65
+    .line 59
     :goto_1
-    sub-float v4, v3, v5
+    sub-float v3, v4, v3
+
+    .line 60
+    .line 61
+    iget v5, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->P5:F
+
+    .line 62
+    .line 63
+    cmpl-float v5, v5, v10
+
+    .line 64
+    .line 65
+    if-eqz v5, :cond_1
 
     .line 66
     .line 67
-    iget v5, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->M5:F
+    const v5, 0x3df5c28f    # 0.12f
 
     .line 68
     .line 69
-    cmpl-float v5, v5, v11
-
     .line 70
+    goto :goto_2
+
     .line 71
-    if-eqz v5, :cond_2
+    :cond_1
+    const v5, 0x3e4ccccd    # 0.2f
 
     .line 72
     .line 73
-    const v5, 0x3df5c28f    # 0.12f
-
     .line 74
-    .line 75
-    .line 76
-    goto :goto_2
-
-    .line 77
-    :cond_2
-    const v5, 0x3e4ccccd    # 0.2f
-
-    .line 78
-    .line 79
-    .line 80
     :goto_2
-    div-float/2addr v4, v5
+    div-float/2addr v3, v5
 
+    .line 75
+    invoke-static {v3, v11, v10}, Lorg/telegram/messenger/Utilities;->i(FFF)F
+
+    .line 76
+    .line 77
+    .line 78
+    move-result v3
+
+    .line 79
+    iget v5, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->U5:F
+
+    .line 80
     .line 81
-    invoke-static {v4, v12, v11}, Lorg/telegram/messenger/Utilities;->i(FFF)F
+    iget v6, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->V5:F
 
     .line 82
     .line 83
+    invoke-static {v5, v6, v3}, Lgm;->W1(FFF)F
+
     .line 84
-    move-result v4
-
     .line 85
-    iget v5, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->R5:F
-
     .line 86
+    move-result v5
+
     .line 87
-    iget v6, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->S5:F
+    cmpg-float v3, v3, v11
 
     .line 88
     .line 89
-    invoke-static {v5, v6, v4}, Lnl;->U1(FFF)F
+    if-gez v3, :cond_2
 
     .line 90
     .line 91
-    .line 92
-    move-result v5
-
-    .line 93
-    cmpg-float v4, v4, v12
-
-    .line 94
-    .line 95
-    if-gez v4, :cond_3
-
-    .line 96
-    .line 97
     invoke-virtual {v1}, Landroid/graphics/Canvas;->save()I
 
-    .line 98
-    .line 99
-    .line 100
-    iget v4, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->M5:F
+    .line 92
+    .line 93
+    .line 94
+    iget v3, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->P5:F
 
-    .line 101
-    .line 102
+    .line 95
+    .line 96
     const v6, 0x3db851ec    # 0.09f
 
-    .line 103
-    .line 104
-    .line 105
-    invoke-static {v3, v6}, Ljava/lang/Math;->min(FF)F
+    .line 97
+    .line 98
+    .line 99
+    invoke-static {v4, v6}, Ljava/lang/Math;->min(FF)F
 
+    .line 100
+    .line 101
+    .line 102
+    move-result v7
+
+    .line 103
+    mul-float/2addr v7, v3
+
+    .line 104
+    invoke-virtual {v1, v7, v10}, Landroid/graphics/Canvas;->translate(FF)V
+
+    .line 105
     .line 106
     .line 107
-    .line 108
-    move-result v8
+    iget v3, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->T5:F
 
+    .line 108
     .line 109
-    mul-float/2addr v8, v4
+    iget v7, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->S5:F
 
     .line 110
-    invoke-virtual {v1, v8, v11}, Landroid/graphics/Canvas;->translate(FF)V
-
     .line 111
+    iget-object v10, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->R5:Landroid/graphics/Bitmap;
+
     .line 112
     .line 113
-    iget v4, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->Q5:F
+    invoke-virtual {v10}, Landroid/graphics/Bitmap;->getWidth()I
 
     .line 114
     .line 115
-    iget v8, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->P5:F
-
     .line 116
+    move-result v10
+
     .line 117
-    iget-object v9, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->O5:Landroid/graphics/Bitmap;
+    int-to-float v10, v10
 
     .line 118
+    add-float/2addr v7, v10
+
     .line 119
-    invoke-virtual {v9}, Landroid/graphics/Bitmap;->getWidth()I
+    iget v10, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->T5:F
 
     .line 120
     .line 121
-    .line 122
-    move-result v9
+    iget-object v12, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->R5:Landroid/graphics/Bitmap;
 
+    .line 122
     .line 123
-    int-to-float v9, v9
+    invoke-virtual {v12}, Landroid/graphics/Bitmap;->getHeight()I
 
     .line 124
-    add-float/2addr v8, v9
-
     .line 125
-    iget v9, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->Q5:F
-
     .line 126
+    move-result v12
+
     .line 127
-    iget-object v11, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->O5:Landroid/graphics/Bitmap;
+    int-to-float v12, v12
 
     .line 128
+    add-float/2addr v10, v12
+
     .line 129
-    invoke-virtual {v11}, Landroid/graphics/Bitmap;->getHeight()I
+    invoke-virtual {v1, v5, v3, v7, v10}, Landroid/graphics/Canvas;->clipRect(FFFF)Z
 
     .line 130
     .line 131
     .line 132
-    move-result v11
+    const v3, 0x3c75c28f    # 0.015f
 
     .line 133
-    int-to-float v11, v11
-
     .line 134
-    add-float/2addr v9, v11
-
     .line 135
-    invoke-virtual {v1, v5, v4, v8, v9}, Landroid/graphics/Canvas;->clipRect(FFFF)Z
+    invoke-static {v3, v6, v4}, Lorg/telegram/ui/Components/ChatActivityEnterView;->y3(FFF)F
 
     .line 136
     .line 137
     .line 138
-    const v4, 0x3c75c28f    # 0.015f
-
-    .line 139
-    .line 140
-    .line 141
-    invoke-static {v4, v6, v3}, Lorg/telegram/ui/Components/ChatActivityEnterView;->S2(FFF)F
-
-    .line 142
-    .line 143
-    .line 144
     move-result v3
 
-    .line 145
-    sub-float v3, v12, v3
+    .line 139
+    sub-float v3, v11, v3
 
-    .line 146
-    .line 147
-    mul-float/2addr v3, v10
+    .line 140
+    .line 141
+    mul-float/2addr v3, v9
 
-    .line 148
+    .line 142
     float-to-int v3, v3
 
-    .line 149
+    .line 143
     invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setAlpha(I)V
 
+    .line 144
+    .line 145
+    .line 146
+    iget-object v3, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->R5:Landroid/graphics/Bitmap;
+
+    .line 147
+    .line 148
+    iget v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->S5:F
+
+    .line 149
     .line 150
+    iget v5, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->T5:F
+
     .line 151
     .line 152
-    iget-object v3, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->O5:Landroid/graphics/Bitmap;
+    invoke-virtual {v1, v3, v4, v5, v2}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;FFLandroid/graphics/Paint;)V
 
     .line 153
     .line 154
-    iget v4, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->P5:F
-
     .line 155
-    .line 156
-    iget v5, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->Q5:F
+    invoke-virtual {v1}, Landroid/graphics/Canvas;->restore()V
 
+    .line 156
     .line 157
     .line 158
-    invoke-virtual {v1, v3, v4, v5, v2}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;FFLandroid/graphics/Paint;)V
+    :cond_2
+    iget-object v2, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->O5:Lmsa;
 
     .line 159
     .line 160
-    .line 161
-    invoke-virtual {v1}, Landroid/graphics/Canvas;->restore()V
+    if-eqz v2, :cond_3
 
+    .line 161
     .line 162
+    invoke-virtual {v2, v1, v11}, Lmsa;->b(Landroid/graphics/Canvas;F)Z
+
     .line 163
     .line 164
-    :cond_3
-    iget-object v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->L5:Lura;
-
     .line 165
+    move-result v1
+
     .line 166
-    if-eqz v2, :cond_4
+    if-eqz v1, :cond_3
 
     .line 167
     .line 168
-    invoke-virtual {v2, v1, v12}, Lura;->b(Landroid/graphics/Canvas;F)Z
+    invoke-virtual {v0}, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->invalidate()V
 
     .line 169
     .line 170
     .line 171
-    move-result v1
+    :cond_3
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     .line 172
-    if-eqz v1, :cond_4
-
     .line 173
     .line 174
-    invoke-virtual {v0}, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->invalidate()V
+    move-result-wide v1
 
     .line 175
+    iput-wide v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->d:J
+
     .line 176
     .line 177
-    :cond_4
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    goto/16 :goto_32
 
     .line 178
     .line 179
-    .line 180
-    move-result-wide v1
+    :cond_4
+    iget-boolean v2, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->G7:Z
 
+    .line 180
     .line 181
-    iput-wide v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->d:J
+    iget-object v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->U1:[I
 
     .line 182
     .line 183
-    return-void
+    iget-object v5, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->T1:[I
 
     .line 184
-    :cond_5
-    invoke-virtual {v0}, Landroid/view/View;->getMeasuredWidth()I
-
     .line 185
+    iget-object v12, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->K4:Landroid/graphics/Rect;
+
     .line 186
     .line 187
-    move-result v4
+    iget-object v13, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->D4:Landroid/graphics/Paint;
 
     .line 188
-    const/high16 v6, 0x41d00000    # 26.0f
-
     .line 189
-    .line 190
-    invoke-static {v6}, Lnl;->N(F)I
+    const v6, 0x3e99999a    # 0.3f
 
+    .line 190
     .line 191
     .line 192
-    .line 193
-    move-result v6
+    const/high16 v16, 0x41d00000    # 26.0f
 
+    .line 193
     .line 194
-    sub-int v13, v4, v6
+    const/high16 v17, 0x42340000    # 45.0f
 
     .line 195
     .line 196
-    const/high16 v4, 0x432a0000    # 170.0f
+    const v14, 0x3fb33333    # 1.4f
 
     .line 197
     .line 198
-    invoke-static {v4}, Lnl;->M(F)I
-
     .line 199
+    const/high16 v18, 0x432a0000    # 170.0f
+
     .line 200
     .line 201
-    move-result v4
+    const/4 v15, 0x1
 
     .line 202
-    int-to-float v4, v4
+    if-eqz v2, :cond_9
 
     .line 203
-    add-float/2addr v4, v11
-
     .line 204
-    float-to-int v4, v4
+    invoke-virtual {v8}, Lorg/telegram/ui/Components/ChatActivityEnterView;->V2()Z
 
     .line 205
-    iget v6, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->k5:I
-
     .line 206
     .line 207
-    add-int/2addr v6, v13
+    move-result v2
 
     .line 208
-    int-to-float v6, v6
+    if-eqz v2, :cond_5
 
     .line 209
-    iput v6, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->K:F
-
     .line 210
-    .line 211
-    move-object v6, v3
+    iget-boolean v2, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->H7:Z
 
+    .line 211
     .line 212
-    int-to-float v3, v4
+    if-eqz v2, :cond_8
 
     .line 213
-    iput v3, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->L:F
-
     .line 214
-    .line 215
-    iget v14, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->V4:F
+    invoke-static {}, Landroid/view/animation/AnimationUtils;->currentAnimationTimeMillis()J
 
+    .line 215
     .line 216
     .line 217
-    const/high16 v15, 0x3f000000    # 0.5f
+    move-result-wide v2
 
     .line 218
-    .line 219
-    cmpg-float v16, v14, v15
+    iget-wide v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->S7:J
 
+    .line 219
     .line 220
+    sub-long/2addr v2, v4
+
     .line 221
-    move/from16 v17, v5
+    const-wide/16 v4, 0x1e0
 
     .line 222
     .line 223
-    const/high16 v5, 0x3e800000    # 0.25f
+    cmp-long v2, v2, v4
 
     .line 224
     .line 225
-    if-gtz v16, :cond_6
+    if-gez v2, :cond_8
 
     .line 226
     .line 227
-    div-float/2addr v14, v15
+    :cond_5
+    invoke-virtual {v0}, Landroid/view/View;->getMeasuredWidth()I
 
     .line 228
-    goto :goto_3
-
     .line 229
-    :cond_6
-    const/high16 v16, 0x3f400000    # 0.75f
-
     .line 230
+    move-result v2
+
     .line 231
-    cmpg-float v18, v14, v16
+    invoke-static/range {v16 .. v16}, Lgm;->N(F)I
 
     .line 232
     .line 233
-    const v19, 0x3dcccccd    # 0.1f
-
     .line 234
+    move-result v3
+
     .line 235
+    sub-int/2addr v2, v3
+
     .line 236
-    if-gtz v18, :cond_7
+    int-to-float v2, v2
 
     .line 237
+    invoke-static/range {v18 .. v18}, Lgm;->M(F)I
+
     .line 238
-    sub-float/2addr v14, v15
-
     .line 239
-    div-float/2addr v14, v5
-
     .line 240
-    mul-float v14, v14, v19
+    move-result v3
 
     .line 241
+    int-to-float v3, v3
+
     .line 242
-    sub-float v14, v12, v14
+    invoke-virtual {v8, v7}, Lorg/telegram/ui/Components/ChatActivityEnterView;->c3(Z)Z
 
     .line 243
     .line 244
-    goto :goto_3
-
     .line 245
-    :cond_7
-    sub-float v14, v14, v16
+    iget-object v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->d8:[I
 
     .line 246
     .line 247
-    div-float/2addr v14, v5
+    invoke-virtual {v0, v4}, Landroid/view/View;->getLocationInWindow([I)V
 
     .line 248
-    mul-float v14, v14, v19
-
     .line 249
     .line 250
-    const v16, 0x3f666666    # 0.9f
+    iget-object v5, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->c8:[I
 
     .line 251
     .line 252
-    .line 253
-    add-float v14, v14, v16
+    invoke-virtual {v8, v5}, Landroid/view/View;->getLocationInWindow([I)V
 
+    .line 253
     .line 254
     .line 255
-    :goto_3
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    aget v9, v5, v7
 
     .line 256
     .line 257
-    .line 258
-    move-result-wide v18
+    aget v7, v4, v7
 
+    .line 258
     .line 259
-    move/from16 v16, v12
+    sub-int/2addr v9, v7
 
     .line 260
+    int-to-float v7, v9
+
     .line 261
-    move/from16 v20, v13
+    aget v5, v5, v15
 
     .line 262
     .line 263
-    iget-wide v12, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->d:J
+    aget v4, v4, v15
 
     .line 264
     .line 265
-    sub-long v12, v18, v12
+    sub-int/2addr v5, v4
 
     .line 266
+    int-to-float v4, v5
+
     .line 267
-    move/from16 v18, v15
+    iget v5, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->J7:F
 
     .line 268
     .line 269
-    iget v15, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->b:F
+    iget v9, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->K7:F
 
     .line 270
     .line 271
-    iget v10, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->a:F
+    invoke-static/range {v17 .. v17}, Lgm;->O(F)F
 
     .line 272
     .line 273
-    cmpl-float v21, v15, v10
-
     .line 274
+    move-result v12
+
     .line 275
-    if-eqz v21, :cond_a
+    iget-object v13, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->a8:Landroid/graphics/RectF;
 
     .line 276
     .line 277
-    iget v5, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->c:F
+    invoke-virtual {v13}, Landroid/graphics/RectF;->centerX()F
 
     .line 278
     .line 279
-    move/from16 v22, v11
-
     .line 280
+    move-result v15
+
     .line 281
-    long-to-float v11, v12
+    add-float/2addr v15, v7
 
     .line 282
-    mul-float/2addr v11, v5
+    invoke-static {v2, v15, v5}, Lgm;->W1(FFF)F
 
     .line 283
-    add-float/2addr v11, v10
-
     .line 284
-    iput v11, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->a:F
-
     .line 285
+    move-result v2
+
     .line 286
-    cmpl-float v5, v5, v22
+    invoke-virtual {v13}, Landroid/graphics/RectF;->centerY()F
 
     .line 287
     .line 288
-    if-lez v5, :cond_8
-
     .line 289
+    move-result v7
+
     .line 290
-    cmpl-float v5, v11, v15
+    add-float/2addr v7, v4
 
     .line 291
-    .line 292
-    if-lez v5, :cond_9
+    invoke-static {v3, v7, v5}, Lgm;->W1(FFF)F
 
+    .line 292
     .line 293
     .line 294
-    iput v15, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->a:F
+    move-result v3
 
     .line 295
-    .line 296
-    goto :goto_4
+    iget-object v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->T7:Ld0f;
 
+    .line 296
     .line 297
-    :cond_8
-    cmpg-float v5, v11, v15
+    if-nez v4, :cond_6
 
     .line 298
     .line 299
-    if-gez v5, :cond_9
+    new-instance v4, Ld0f;
 
     .line 300
     .line 301
-    iput v15, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->a:F
+    invoke-direct {v4}, Ld0f;-><init>()V
 
     .line 302
     .line 303
-    :cond_9
-    :goto_4
-    invoke-virtual {v0}, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->invalidate()V
-
     .line 304
+    iput-object v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->T7:Ld0f;
+
     .line 305
     .line 306
-    goto :goto_5
+    :cond_6
+    invoke-static {v11, v6, v9}, Lgm;->W1(FFF)F
 
     .line 307
-    :cond_a
-    move/from16 v22, v11
-
     .line 308
     .line 309
-    :goto_5
-    iget-boolean v5, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->i5:Z
+    move-result v5
 
     .line 310
-    .line 311
-    const v10, 0x3f333333    # 0.7f
+    sub-float v6, v11, v9
 
+    .line 311
     .line 312
+    invoke-static {v6, v11, v10}, Lorg/telegram/messenger/Utilities;->i(FFF)F
+
     .line 313
     .line 314
-    if-eqz v5, :cond_b
-
     .line 315
+    move-result v6
+
     .line 316
-    sget-object v5, Ld03;->g:Ld03;
+    sget v7, Lw7e;->Je:I
 
     .line 317
     .line 318
-    iget v11, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->X4:F
+    invoke-virtual {v8, v7}, Lorg/telegram/ui/Components/ChatActivityEnterView;->M0(I)I
 
     .line 319
     .line 320
-    sub-float v11, v16, v11
-
     .line 321
+    move-result v7
+
     .line 322
-    invoke-virtual {v5, v11}, Ld03;->getInterpolation(F)F
+    move/from16 v49, v7
 
     .line 323
     .line 324
+    move-object v7, v1
+
     .line 325
-    move-result v5
+    move-object v1, v4
 
     .line 326
-    mul-float/2addr v5, v10
+    move v4, v5
 
     .line 327
-    goto :goto_6
+    move v5, v6
 
     .line 328
-    :cond_b
-    iget v5, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->X4:F
+    move/from16 v6, v49
 
     .line 329
     .line 330
-    const v11, 0x3e99999a    # 0.3f
+    invoke-virtual/range {v1 .. v7}, Ld0f;->a(FFFFILandroid/graphics/Canvas;)V
 
     .line 331
     .line 332
     .line 333
-    mul-float/2addr v5, v11
+    move-object v1, v7
 
     .line 334
-    add-float/2addr v5, v10
+    const/high16 v4, 0x40000000    # 2.0f
 
     .line 335
-    :goto_6
-    iget v11, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->s:F
-
     .line 336
+    mul-float/2addr v12, v4
+
     .line 337
-    iget v15, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->a:F
+    const/high16 v5, 0x42180000    # 38.0f
 
     .line 338
     .line 339
-    mul-float/2addr v11, v15
+    invoke-static {v5}, Lgm;->M(F)I
 
     .line 340
-    iget v15, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->r:F
-
     .line 341
     .line 342
-    add-float/2addr v11, v15
+    move-result v6
 
     .line 343
-    mul-float/2addr v11, v14
+    int-to-float v6, v6
 
     .line 344
-    mul-float/2addr v11, v5
+    invoke-static {v12, v6, v9}, Lgm;->W1(FFF)F
 
     .line 345
-    move/from16 v5, v22
-
     .line 346
     .line 347
-    iput v5, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e:F
+    move-result v6
 
     .line 348
-    .line 349
-    iget v14, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->d5:F
+    invoke-static {v5}, Lgm;->M(F)I
 
+    .line 349
     .line 350
     .line 351
-    cmpl-float v23, v14, v5
+    move-result v5
 
     .line 352
+    int-to-float v5, v5
+
     .line 353
-    const v24, 0x581e0
+    invoke-static {v12, v5, v9}, Lgm;->W1(FFF)F
 
     .line 354
     .line 355
     .line 356
-    const/high16 v25, 0x41800000    # 16.0f
+    move-result v5
 
     .line 357
-    .line 358
-    move/from16 v26, v10
+    iget-object v7, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->E8:Landroid/graphics/RectF;
 
+    .line 358
     .line 359
+    div-float/2addr v6, v4
+
     .line 360
-    iget-object v10, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->b0:[F
+    sub-float v10, v2, v6
 
     .line 361
     .line 362
-    const/high16 v28, 0x41980000    # 19.0f
+    div-float/2addr v5, v4
 
     .line 363
-    .line 364
-    const v29, 0x3f19999a    # 0.6f
+    sub-float v4, v3, v5
 
+    .line 364
     .line 365
+    add-float/2addr v2, v6
+
     .line 366
+    add-float/2addr v3, v5
+
     .line 367
-    if-eqz v23, :cond_f
+    invoke-virtual {v7, v10, v4, v2, v3}, Landroid/graphics/RectF;->set(FFFF)V
 
     .line 368
     .line 369
-    const/16 v23, 0x2
-
     .line 370
-    .line 371
-    iget-object v5, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->i1:Lb39;
+    invoke-static {v14, v11, v9}, Lgm;->W1(FFF)F
 
+    .line 371
     .line 372
     .line 373
-    if-eqz v5, :cond_e
+    move-result v2
 
     .line 374
-    .line 375
-    const v5, 0x3ec28f5c    # 0.38f
+    invoke-virtual {v8}, Lorg/telegram/ui/Components/ChatActivityEnterView;->V2()Z
 
+    .line 375
     .line 376
     .line 377
+    move-result v3
+
     .line 378
-    cmpl-float v30, v14, v5
+    if-eqz v3, :cond_7
 
     .line 379
     .line 380
-    if-lez v30, :cond_c
+    iget v11, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->M7:F
 
     .line 381
     .line 382
-    move/from16 v31, v16
+    :cond_7
+    invoke-virtual {v8, v1, v7, v2, v11}, Lorg/telegram/ui/Components/ChatActivityEnterView;->X2(Landroid/graphics/Canvas;Landroid/graphics/RectF;FF)V
 
     .line 383
     .line 384
-    goto :goto_7
-
     .line 385
-    :cond_c
-    div-float v30, v14, v5
+    invoke-virtual {v0}, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->invalidate()V
 
     .line 386
     .line 387
-    move/from16 v31, v30
-
     .line 388
-    .line 389
-    :goto_7
-    const v30, 0x3f2147ae    # 0.63f
+    invoke-virtual {v8}, Landroid/view/View;->invalidate()V
 
+    .line 389
     .line 390
     .line 391
-    .line 392
-    cmpl-float v30, v14, v30
+    :cond_8
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
+    .line 392
     .line 393
     .line 394
-    move-object/from16 v21, v2
+    move-result-wide v1
 
     .line 395
+    iput-wide v1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->d:J
+
     .line 396
-    if-lez v30, :cond_d
-
     .line 397
+    goto/16 :goto_32
+
     .line 398
-    move/from16 v30, v15
-
     .line 399
-    .line 400
-    move/from16 v14, v16
+    :cond_9
+    invoke-virtual {v0}, Landroid/view/View;->getMeasuredWidth()I
 
+    .line 400
     .line 401
     .line 402
-    const/4 v2, 0x0
+    move-result v2
 
     .line 403
-    const/high16 v15, 0x3e800000    # 0.25f
+    invoke-static/range {v16 .. v16}, Lgm;->N(F)I
 
     .line 404
     .line 405
-    :goto_8
-    move/from16 v22, v5
-
     .line 406
+    move-result v16
+
     .line 407
-    goto :goto_9
+    sub-int v2, v2, v16
 
     .line 408
-    :cond_d
-    move/from16 v30, v15
-
     .line 409
-    .line 410
-    const/4 v2, 0x0
+    move/from16 v16, v3
 
+    .line 410
     .line 411
-    const/high16 v15, 0x3e800000    # 0.25f
+    invoke-static/range {v18 .. v18}, Lgm;->M(F)I
 
     .line 412
     .line 413
-    invoke-static {v14, v5, v15, v2}, Lop2;->B(FFFF)F
-
     .line 414
+    move-result v3
+
     .line 415
+    int-to-float v3, v3
+
     .line 416
-    move-result v14
+    add-float/2addr v3, v10
 
     .line 417
-    goto :goto_8
+    float-to-int v3, v3
 
     .line 418
-    :goto_9
-    iget v5, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->d5:F
+    move/from16 v18, v6
 
     .line 419
     .line 420
-    sub-float v5, v5, v22
+    iget v6, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->n5:I
 
     .line 421
     .line 422
-    sub-float/2addr v5, v15
+    add-int/2addr v6, v2
 
     .line 423
-    const v15, 0x3ebd70a4    # 0.37f
+    int-to-float v6, v6
 
     .line 424
+    iput v6, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->N:F
+
     .line 425
     .line 426
-    div-float/2addr v5, v15
+    int-to-float v6, v3
 
     .line 427
-    invoke-static {v2, v5}, Ljava/lang/Math;->max(FF)F
+    iput v6, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->O:F
 
     .line 428
     .line 429
-    .line 430
-    move-result v5
+    iget v9, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->Y4:F
 
+    .line 430
     .line 431
-    iput v5, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e:F
+    const/high16 v20, 0x3f000000    # 0.5f
 
     .line 432
     .line 433
-    sget-object v2, Ld03;->j:Ld03;
+    cmpg-float v21, v9, v20
 
     .line 434
     .line 435
-    move/from16 v5, v31
+    const/high16 v14, 0x3e800000    # 0.25f
 
     .line 436
     .line 437
-    invoke-virtual {v2, v5}, Ld03;->getInterpolation(F)F
+    if-gtz v21, :cond_a
 
     .line 438
     .line 439
-    .line 440
-    move-result v5
+    div-float v9, v9, v20
 
+    .line 440
     .line 441
-    invoke-virtual {v2, v14}, Ld03;->getInterpolation(F)F
+    goto :goto_3
 
     .line 442
+    :cond_a
+    const/high16 v21, 0x3f400000    # 0.75f
+
     .line 443
     .line 444
-    move-result v14
+    cmpg-float v22, v9, v21
 
     .line 445
-    iget v15, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e:F
-
     .line 446
-    .line 447
-    invoke-virtual {v2, v15}, Ld03;->getInterpolation(F)F
+    const v23, 0x3dcccccd    # 0.1f
 
+    .line 447
     .line 448
     .line 449
-    .line 450
-    move-result v2
+    if-gtz v22, :cond_b
 
+    .line 450
     .line 451
-    iput v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e:F
+    sub-float v9, v9, v20
 
     .line 452
     .line 453
-    invoke-static/range {v25 .. v25}, Lnl;->M(F)I
+    div-float/2addr v9, v14
 
     .line 454
+    mul-float v9, v9, v23
+
     .line 455
     .line 456
-    move-result v2
+    sub-float v9, v11, v9
 
     .line 457
-    int-to-float v2, v2
-
     .line 458
-    mul-float/2addr v2, v5
+    goto :goto_3
 
     .line 459
-    add-float/2addr v2, v11
+    :cond_b
+    sub-float v9, v9, v21
 
     .line 460
-    const/high16 v15, 0x41000000    # 8.0f
-
     .line 461
+    div-float/2addr v9, v14
+
     .line 462
-    invoke-static {v15}, Lnl;->M(F)I
+    mul-float v9, v9, v23
 
     .line 463
     .line 464
+    const v21, 0x3f666666    # 0.9f
+
     .line 465
-    move-result v15
-
     .line 466
-    int-to-float v15, v15
-
     .line 467
-    sub-float/2addr v2, v15
+    add-float v9, v9, v21
 
     .line 468
-    move/from16 v31, v5
-
     .line 469
-    .line 470
-    move/from16 v5, v16
+    :goto_3
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
+    .line 470
     .line 471
     .line 472
-    invoke-static {v5, v14, v2, v15}, Lxf4;->z(FFFF)F
+    move-result-wide v22
 
     .line 473
+    move/from16 v24, v11
+
     .line 474
     .line 475
-    move-result v2
+    move-object/from16 v21, v12
 
     .line 476
-    move v15, v14
-
     .line 477
-    move/from16 v5, v31
+    iget-wide v11, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->d:J
 
     .line 478
     .line 479
-    const/4 v14, 0x0
+    sub-long v11, v22, v11
 
     .line 480
-    const/16 v22, 0x0
-
     .line 481
+    iget v15, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->b:F
+
     .line 482
-    move-object/from16 v31, v6
-
     .line 483
-    .line 484
-    move v6, v2
+    iget v7, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->a:F
 
+    .line 484
     .line 485
-    :goto_a
-    const/high16 v2, 0x3f800000    # 1.0f
+    cmpl-float v25, v15, v7
 
     .line 486
     .line 487
-    goto/16 :goto_11
+    if-eqz v25, :cond_f
 
     .line 488
     .line 489
-    :cond_e
-    :goto_b
-    move-object/from16 v21, v2
+    iget v14, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->c:F
 
     .line 490
     .line 491
-    move/from16 v30, v15
+    move/from16 v26, v10
 
     .line 492
     .line 493
-    goto :goto_c
+    long-to-float v10, v11
 
     .line 494
-    :cond_f
-    const/16 v23, 0x2
+    mul-float/2addr v10, v14
 
     .line 495
+    add-float/2addr v10, v7
+
     .line 496
-    goto :goto_b
+    iput v10, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->a:F
 
     .line 497
-    :goto_c
-    iget v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->a5:F
-
     .line 498
+    cmpl-float v7, v14, v26
+
     .line 499
-    const/16 v22, 0x0
-
     .line 500
+    if-lez v7, :cond_c
+
     .line 501
-    cmpl-float v5, v2, v22
-
     .line 502
+    cmpl-float v7, v10, v15
+
     .line 503
-    if-eqz v5, :cond_17
-
     .line 504
+    if-lez v7, :cond_d
+
     .line 505
-    iget-boolean v5, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->E1:Z
-
     .line 506
-    .line 507
-    if-eqz v5, :cond_10
+    iput v15, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->a:F
 
+    .line 507
     .line 508
+    goto :goto_4
+
     .line 509
-    move-object/from16 v31, v6
+    :cond_c
+    cmpg-float v7, v10, v15
 
     .line 510
     .line 511
-    const/4 v2, 0x0
+    if-gez v7, :cond_d
 
     .line 512
-    const/4 v5, 0x0
-
     .line 513
-    const/4 v6, 0x0
+    iput v15, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->a:F
 
     .line 514
-    const/high16 v14, 0x3f800000    # 1.0f
-
     .line 515
+    :cond_d
+    :goto_4
+    invoke-virtual {v8}, Lorg/telegram/ui/Components/ChatActivityEnterView;->o3()Z
+
     .line 516
-    const/4 v15, 0x0
-
     .line 517
-    const/16 v22, 0x0
-
     .line 518
+    move-result v7
+
     .line 519
-    goto/16 :goto_11
+    if-eqz v7, :cond_e
 
     .line 520
     .line 521
-    :cond_10
-    cmpl-float v5, v2, v29
+    iget v7, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->l0:F
 
     .line 522
     .line 523
-    if-lez v5, :cond_11
+    cmpl-float v7, v7, v26
 
     .line 524
     .line 525
-    const/high16 v5, 0x3f800000    # 1.0f
+    if-lez v7, :cond_10
 
     .line 526
     .line 527
-    goto :goto_d
+    :cond_e
+    invoke-virtual {v0}, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->invalidate()V
 
     .line 528
-    :cond_11
-    div-float v5, v2, v29
-
     .line 529
     .line 530
-    :goto_d
-    iget-boolean v14, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->h0:Z
+    goto :goto_5
 
     .line 531
+    :cond_f
+    move/from16 v26, v10
+
     .line 532
-    move-object/from16 v31, v6
-
     .line 533
+    :cond_10
+    :goto_5
+    iget-boolean v7, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->l5:Z
+
     .line 534
-    if-eqz v14, :cond_12
-
     .line 535
+    const v10, 0x3f333333    # 0.7f
+
     .line 536
-    const/4 v6, 0x0
-
     .line 537
-    goto :goto_e
-
     .line 538
-    :cond_12
-    move/from16 v15, v29
+    if-eqz v7, :cond_11
 
     .line 539
     .line 540
-    const/4 v6, 0x0
+    sget-object v7, Lb03;->g:Lb03;
 
     .line 541
-    const v14, 0x3ecccccd    # 0.4f
-
     .line 542
+    iget v14, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->a5:F
+
     .line 543
     .line 544
-    invoke-static {v2, v15, v14, v6}, Lop2;->B(FFFF)F
+    sub-float v14, v24, v14
 
     .line 545
     .line 546
+    invoke-virtual {v7, v14}, Lb03;->getInterpolation(F)F
+
     .line 547
-    move-result v2
-
     .line 548
-    :goto_e
-    sget-object v14, Ld03;->j:Ld03;
-
     .line 549
+    move-result v7
+
     .line 550
-    invoke-virtual {v14, v5}, Ld03;->getInterpolation(F)F
+    mul-float/2addr v7, v10
 
     .line 551
-    .line 552
-    .line 553
-    move-result v5
+    goto :goto_6
 
+    .line 552
+    :cond_11
+    iget v7, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->a5:F
+
+    .line 553
     .line 554
-    invoke-virtual {v14, v2}, Ld03;->getInterpolation(F)F
+    mul-float v7, v7, v18
 
     .line 555
     .line 556
+    add-float/2addr v7, v10
+
     .line 557
-    move-result v2
+    :goto_6
+    iget v14, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->s:F
 
     .line 558
-    invoke-virtual {v7}, Lorg/telegram/ui/Components/ChatActivityEnterView;->k0()Z
-
     .line 559
+    iget v15, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->a:F
+
     .line 560
     .line 561
-    move-result v14
+    mul-float/2addr v14, v15
 
     .line 562
-    if-eqz v14, :cond_15
+    iget v15, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->r:F
 
     .line 563
     .line 564
-    iget v14, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->T6:F
+    add-float/2addr v14, v15
 
     .line 565
+    mul-float/2addr v14, v9
+
     .line 566
-    cmpl-float v14, v14, v6
+    mul-float/2addr v14, v7
 
     .line 567
-    .line 568
-    if-lez v14, :cond_14
+    invoke-virtual {v8}, Lorg/telegram/ui/Components/ChatActivityEnterView;->o3()Z
 
+    .line 568
     .line 569
     .line 570
-    invoke-static/range {v28 .. v28}, Lnl;->M(F)I
+    move-result v18
 
     .line 571
+    if-eqz v18, :cond_12
+
     .line 572
     .line 573
-    move-result v6
+    invoke-static/range {v17 .. v17}, Lgm;->O(F)F
 
     .line 574
-    int-to-float v6, v6
-
     .line 575
-    invoke-virtual {v7, v10}, Lorg/telegram/ui/Components/ChatActivityEnterView;->H0([F)Z
-
     .line 576
-    .line 577
-    .line 578
     move-result v14
 
+    .line 577
+    mul-float/2addr v14, v9
+
+    .line 578
+    mul-float/2addr v14, v7
+
     .line 579
-    if-eqz v14, :cond_13
+    :cond_12
+    move/from16 v7, v26
 
     .line 580
     .line 581
-    aget v6, v10, v23
+    iput v7, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e:F
 
     .line 582
     .line 583
-    :cond_13
-    iget v14, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->T6:F
+    iget v9, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->g5:F
 
     .line 584
     .line 585
-    invoke-static {v11, v6, v14}, Lnl;->U1(FFF)F
+    cmpl-float v17, v9, v7
 
     .line 586
     .line 587
+    const v27, 0x581e0
+
     .line 588
-    move-result v6
-
     .line 589
-    :goto_f
-    const/high16 v16, 0x3f800000    # 1.0f
-
     .line 590
-    .line 591
-    goto :goto_10
+    const/high16 v28, 0x41800000    # 16.0f
 
+    .line 591
     .line 592
-    :cond_14
-    move v6, v11
+    move/from16 v29, v10
 
     .line 593
-    goto :goto_f
-
     .line 594
-    :cond_15
-    invoke-static/range {v25 .. v25}, Lnl;->M(F)I
+    iget-object v10, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->i0:[F
 
     .line 595
     .line 596
-    .line 597
-    move-result v6
+    const/high16 v31, 0x41980000    # 19.0f
 
+    .line 597
     .line 598
-    int-to-float v6, v6
+    const v32, 0x3f19999a    # 0.6f
 
     .line 599
-    mul-float/2addr v6, v5
-
     .line 600
-    add-float/2addr v6, v11
-
     .line 601
-    goto :goto_f
+    if-eqz v17, :cond_16
 
     .line 602
-    :goto_10
-    sub-float v14, v16, v2
-
     .line 603
-    .line 604
-    mul-float/2addr v6, v14
+    const/16 v17, 0x2
 
+    .line 604
     .line 605
-    invoke-static/range {v24 .. v24}, Ll46;->e(I)Z
+    iget-object v7, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->l1:Lj49;
 
     .line 606
     .line 607
-    .line 608
-    move-result v14
+    if-eqz v7, :cond_15
 
+    .line 608
     .line 609
-    if-eqz v14, :cond_16
+    const v7, 0x3ec28f5c    # 0.38f
 
     .line 610
     .line 611
-    iget v14, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->a5:F
-
     .line 612
-    .line 613
-    const v29, 0x3f19999a    # 0.6f
+    cmpl-float v33, v9, v7
 
+    .line 613
     .line 614
+    if-lez v33, :cond_13
+
     .line 615
     .line 616
-    cmpl-float v15, v14, v29
+    move/from16 v34, v24
 
     .line 617
     .line 618
-    if-lez v15, :cond_16
+    goto :goto_7
 
     .line 619
+    :cond_13
+    div-float v33, v9, v7
+
     .line 620
-    sub-float v14, v14, v29
-
     .line 621
-    .line 622
-    const v27, 0x3ecccccd    # 0.4f
+    move/from16 v34, v33
 
+    .line 622
     .line 623
+    :goto_7
+    const v33, 0x3f2147ae    # 0.63f
+
     .line 624
     .line 625
-    div-float v14, v14, v27
-
     .line 626
+    cmpl-float v33, v9, v33
+
     .line 627
-    sub-float v14, v16, v14
-
     .line 628
-    .line 629
-    const/4 v15, 0x0
+    move-object/from16 v25, v4
 
+    .line 629
     .line 630
-    invoke-static {v15, v14}, Ljava/lang/Math;->max(FF)F
+    if-lez v33, :cond_14
 
     .line 631
     .line 632
-    .line 633
-    move-result v14
+    move/from16 v33, v15
 
+    .line 633
     .line 634
-    move/from16 v22, v14
+    move/from16 v9, v24
 
     .line 635
     .line 636
-    move v14, v2
+    const/4 v4, 0x0
 
     .line 637
-    move/from16 v2, v22
+    const/high16 v15, 0x3e800000    # 0.25f
 
     .line 638
     .line 639
-    move/from16 v22, v15
+    :goto_8
+    move/from16 v26, v7
 
     .line 640
     .line 641
-    goto :goto_11
+    goto :goto_9
 
     .line 642
-    :cond_16
-    const/4 v15, 0x0
+    :cond_14
+    move/from16 v33, v15
 
     .line 643
-    move v14, v2
-
     .line 644
-    move/from16 v22, v15
+    const/4 v4, 0x0
 
     .line 645
+    const/high16 v15, 0x3e800000    # 0.25f
+
     .line 646
-    goto/16 :goto_a
-
     .line 647
-    .line 648
-    :cond_17
-    move-object/from16 v31, v6
+    invoke-static {v9, v7, v15, v4}, Lpp2;->B(FFFF)F
 
+    .line 648
     .line 649
     .line 650
-    const/4 v15, 0x0
+    move-result v9
 
     .line 651
-    move v6, v11
+    goto :goto_8
 
     .line 652
-    move v5, v15
+    :goto_9
+    iget v7, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->g5:F
 
     .line 653
-    move v14, v5
-
     .line 654
-    move/from16 v22, v14
+    sub-float v7, v7, v26
 
     .line 655
     .line 656
-    goto/16 :goto_a
+    sub-float/2addr v7, v15
 
     .line 657
-    .line 658
-    :goto_11
-    invoke-virtual {v7}, Lorg/telegram/ui/Components/ChatActivityEnterView;->k0()Z
+    const v15, 0x3ebd70a4    # 0.37f
 
+    .line 658
     .line 659
     .line 660
+    div-float/2addr v7, v15
+
     .line 661
-    move-result v25
+    invoke-static {v4, v7}, Ljava/lang/Math;->max(FF)F
 
     .line 662
-    if-eqz v25, :cond_1a
-
     .line 663
     .line 664
-    move/from16 v25, v2
+    move-result v7
 
     .line 665
+    iput v7, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e:F
+
     .line 666
-    iget v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->T6:F
-
     .line 667
+    sget-object v4, Lb03;->j:Lb03;
+
     .line 668
-    cmpl-float v2, v2, v22
-
     .line 669
+    move/from16 v7, v34
+
     .line 670
-    if-lez v2, :cond_19
-
     .line 671
-    .line 672
-    iget v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->a5:F
+    invoke-virtual {v4, v7}, Lb03;->getInterpolation(F)F
 
+    .line 672
     .line 673
     .line 674
-    cmpl-float v2, v2, v22
+    move-result v7
 
     .line 675
-    .line 676
-    if-nez v2, :cond_19
+    invoke-virtual {v4, v9}, Lb03;->getInterpolation(F)F
 
+    .line 676
     .line 677
     .line 678
-    invoke-static/range {v28 .. v28}, Lnl;->M(F)I
+    move-result v9
 
     .line 679
+    iget v15, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e:F
+
     .line 680
     .line 681
-    move-result v2
+    invoke-virtual {v4, v15}, Lb03;->getInterpolation(F)F
 
     .line 682
-    int-to-float v2, v2
-
     .line 683
-    invoke-virtual {v7, v10}, Lorg/telegram/ui/Components/ChatActivityEnterView;->H0([F)Z
-
     .line 684
-    .line 685
-    .line 686
-    move-result v32
+    move-result v4
 
+    .line 685
+    iput v4, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e:F
+
+    .line 686
     .line 687
-    if-eqz v32, :cond_18
+    invoke-static/range {v28 .. v28}, Lgm;->M(F)I
 
     .line 688
     .line 689
-    aget v2, v10, v23
-
     .line 690
+    move-result v4
+
     .line 691
-    :cond_18
-    move/from16 v32, v5
+    int-to-float v4, v4
 
     .line 692
+    mul-float/2addr v4, v7
+
     .line 693
-    iget v5, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->T6:F
+    add-float/2addr v4, v14
 
     .line 694
-    .line 695
-    invoke-static {v6, v2, v5}, Lnl;->U1(FFF)F
+    const/high16 v15, 0x41000000    # 8.0f
 
+    .line 695
     .line 696
+    invoke-static {v15}, Lgm;->M(F)I
+
     .line 697
     .line 698
-    move-result v6
-
     .line 699
-    goto :goto_13
+    move-result v15
 
     .line 700
-    :cond_19
-    :goto_12
-    move/from16 v32, v5
+    int-to-float v15, v15
 
     .line 701
+    sub-float/2addr v4, v15
+
     .line 702
-    goto :goto_13
+    move/from16 v34, v7
 
     .line 703
-    :cond_1a
-    move/from16 v25, v2
-
     .line 704
-    .line 705
-    goto :goto_12
+    move/from16 v7, v24
 
+    .line 705
     .line 706
-    :goto_13
-    iget v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e:F
+    invoke-static {v7, v9, v4, v15}, Lhb4;->A(FFFF)F
 
     .line 707
     .line 708
-    const/16 v22, 0x0
-
     .line 709
+    move-result v4
+
     .line 710
-    cmpl-float v2, v2, v22
+    move-object v7, v5
 
     .line 711
+    move v5, v4
+
     .line 712
-    if-lez v2, :cond_1b
+    move/from16 v4, v34
 
     .line 713
     .line 714
-    sget v2, Lgkb;->Uf:I
+    move-object/from16 v34, v7
 
     .line 715
     .line 716
-    invoke-virtual {v7, v2}, Lorg/telegram/ui/Components/ChatActivityEnterView;->I0(I)I
+    move v15, v9
 
     .line 717
-    .line 718
-    .line 719
-    move-result v2
+    const/4 v7, 0x0
 
+    .line 718
+    const/high16 v9, 0x3f800000    # 1.0f
+
+    .line 719
     .line 720
-    sget v5, Lgkb;->bg:I
+    :goto_a
+    const/16 v26, 0x0
 
     .line 721
     .line 722
-    invoke-virtual {v7, v5}, Lorg/telegram/ui/Components/ChatActivityEnterView;->I0(I)I
+    goto/16 :goto_12
 
     .line 723
     .line 724
-    .line 725
-    move-result v5
+    :cond_15
+    :goto_b
+    move-object/from16 v25, v4
 
+    .line 725
     .line 726
-    move/from16 v33, v11
+    move/from16 v33, v15
 
     .line 727
     .line 728
-    iget v11, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e:F
+    goto :goto_c
 
     .line 729
+    :cond_16
+    const/16 v17, 0x2
+
     .line 730
-    invoke-static {v11, v2, v5}, Lfk2;->f(FII)I
-
     .line 731
-    .line 732
-    .line 733
-    move-result v2
+    goto :goto_b
 
+    .line 732
+    :goto_c
+    iget v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->d5:F
+
+    .line 733
     .line 734
-    invoke-virtual {v9, v2}, Landroid/graphics/Paint;->setColor(I)V
+    const/16 v26, 0x0
 
     .line 735
     .line 736
-    .line 737
-    goto :goto_14
+    cmpl-float v7, v4, v26
 
+    .line 737
     .line 738
-    :cond_1b
-    move/from16 v33, v11
+    if-eqz v7, :cond_1e
 
     .line 739
     .line 740
-    sget v2, Lgkb;->Uf:I
+    iget-boolean v7, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->H1:Z
 
     .line 741
     .line 742
-    invoke-virtual {v7, v2}, Lorg/telegram/ui/Components/ChatActivityEnterView;->I0(I)I
+    if-eqz v7, :cond_17
 
     .line 743
     .line 744
-    .line 745
-    move-result v2
+    move-object/from16 v34, v5
 
+    .line 745
     .line 746
-    invoke-virtual {v9, v2}, Landroid/graphics/Paint;->setColor(I)V
+    const/4 v4, 0x0
 
     .line 747
-    .line 748
-    .line 749
-    :goto_14
-    invoke-virtual {v0}, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->b()V
+    const/4 v5, 0x0
 
+    .line 748
+    const/high16 v7, 0x3f800000    # 1.0f
+
+    .line 749
     .line 750
+    const/4 v9, 0x0
+
     .line 751
+    const/4 v15, 0x0
+
     .line 752
-    iget-boolean v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->j5:Z
+    goto :goto_a
 
     .line 753
+    :cond_17
+    cmpl-float v7, v4, v32
+
     .line 754
-    const/16 v34, 0x0
-
     .line 755
+    if-lez v7, :cond_18
+
     .line 756
-    if-eqz v2, :cond_20
-
     .line 757
-    .line 758
-    iget v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->f:F
+    const/high16 v7, 0x3f800000    # 1.0f
 
+    .line 758
     .line 759
+    goto :goto_d
+
     .line 760
-    const/high16 v11, 0x3f800000    # 1.0f
+    :cond_18
+    div-float v7, v4, v32
 
     .line 761
     .line 762
-    const/high16 v35, 0x41400000    # 12.0f
+    :goto_d
+    iget-boolean v9, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->k0:Z
 
     .line 763
     .line 764
-    cmpl-float v16, v2, v11
+    move-object/from16 v34, v5
 
     .line 765
     .line 766
-    const/high16 v36, 0x43160000    # 150.0f
+    if-eqz v9, :cond_19
 
     .line 767
     .line 768
-    if-eqz v16, :cond_1e
+    const/4 v5, 0x0
 
     .line 769
+    goto :goto_e
+
     .line 770
-    long-to-float v5, v12
+    :cond_19
+    move/from16 v15, v32
 
     .line 771
-    div-float v5, v5, v36
-
     .line 772
+    const/4 v5, 0x0
+
     .line 773
-    add-float/2addr v5, v2
+    const v9, 0x3ecccccd    # 0.4f
 
     .line 774
-    iput v5, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->f:F
-
     .line 775
     .line 776
-    cmpl-float v2, v5, v11
+    invoke-static {v4, v15, v9, v5}, Lpp2;->B(FFFF)F
 
     .line 777
     .line 778
-    if-lez v2, :cond_1c
-
     .line 779
+    move-result v4
+
     .line 780
-    iput v11, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->f:F
+    :goto_e
+    sget-object v9, Lb03;->j:Lb03;
 
     .line 781
     .line 782
-    :cond_1c
-    iget-boolean v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->d1:Z
+    invoke-virtual {v9, v7}, Lb03;->getInterpolation(F)F
 
     .line 783
     .line 784
-    if-eqz v2, :cond_1d
-
     .line 785
+    move-result v7
+
     .line 786
-    iget-object v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->E4:Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v9, v4}, Lb03;->getInterpolation(F)F
 
     .line 787
     .line 788
-    :goto_15
-    move-object/from16 v34, v2
-
     .line 789
+    move-result v4
+
     .line 790
-    goto :goto_16
+    invoke-virtual {v8}, Lorg/telegram/ui/Components/ChatActivityEnterView;->m0()Z
 
     .line 791
-    :cond_1d
-    iget-object v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->D4:Landroid/graphics/drawable/Drawable;
-
     .line 792
     .line 793
-    goto :goto_15
+    move-result v9
 
     .line 794
-    :cond_1e
-    :goto_16
-    move-object/from16 v2, v34
+    if-eqz v9, :cond_1c
 
     .line 795
     .line 796
-    iget-object v5, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->F4:Landroid/graphics/drawable/Drawable;
+    iget v9, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->U6:F
 
     .line 797
     .line 798
-    move/from16 v11, v20
+    cmpl-float v9, v9, v5
 
     .line 799
     .line 800
-    move/from16 v20, v14
+    if-lez v9, :cond_1b
 
     .line 801
     .line 802
-    move/from16 v14, v23
+    invoke-static/range {v31 .. v31}, Lgm;->M(F)I
 
     .line 803
     .line 804
-    move-object/from16 v23, v10
-
     .line 805
+    move-result v5
+
     .line 806
-    invoke-static {v14, v11, v5}, Lgc1;->A(IILandroid/graphics/drawable/Drawable;)I
+    int-to-float v5, v5
 
     .line 807
+    invoke-virtual {v8, v10}, Lorg/telegram/ui/Components/ChatActivityEnterView;->L0([F)Z
+
     .line 808
     .line 809
-    move-result v10
-
     .line 810
-    move/from16 v37, v15
-
-    .line 811
-    .line 812
-    invoke-static {v14, v4, v5}, Lgc1;->z(IILandroid/graphics/drawable/Drawable;)I
-
-    .line 813
-    .line 814
-    .line 815
-    move-result v15
-
-    .line 816
-    move-object/from16 v38, v9
-
-    .line 817
-    .line 818
-    invoke-static {v14, v11, v5}, Lgc1;->x(IILandroid/graphics/drawable/Drawable;)I
-
-    .line 819
-    .line 820
-    .line 821
     move-result v9
 
-    .line 822
-    move/from16 v39, v6
+    .line 811
+    if-eqz v9, :cond_1a
 
+    .line 812
+    .line 813
+    aget v5, v10, v17
+
+    .line 814
+    .line 815
+    :cond_1a
+    iget v9, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->U6:F
+
+    .line 816
+    .line 817
+    invoke-static {v14, v5, v9}, Lgm;->W1(FFF)F
+
+    .line 818
+    .line 819
+    .line 820
+    move-result v5
+
+    .line 821
+    :goto_f
+    const/high16 v24, 0x3f800000    # 1.0f
+
+    .line 822
     .line 823
+    goto :goto_10
+
     .line 824
-    invoke-static {v14, v4, v5}, Lgc1;->k(IILandroid/graphics/drawable/Drawable;)I
+    :cond_1b
+    move v5, v14
 
     .line 825
+    goto :goto_f
+
     .line 826
+    :cond_1c
+    invoke-static/range {v28 .. v28}, Lgm;->M(F)I
+
     .line 827
-    move-result v6
-
     .line 828
-    invoke-virtual {v8, v10, v15, v9, v6}, Landroid/graphics/Rect;->set(IIII)V
-
     .line 829
+    move-result v5
+
     .line 830
+    int-to-float v5, v5
+
     .line 831
-    if-eqz v2, :cond_1f
+    mul-float/2addr v5, v7
 
     .line 832
+    add-float/2addr v5, v14
+
     .line 833
-    invoke-static {v14, v11, v2}, Lgc1;->A(IILandroid/graphics/drawable/Drawable;)I
+    goto :goto_f
 
     .line 834
+    :goto_10
+    sub-float v9, v24, v4
+
     .line 835
     .line 836
-    move-result v6
+    mul-float/2addr v5, v9
 
     .line 837
-    invoke-static {v14, v4, v2}, Lgc1;->z(IILandroid/graphics/drawable/Drawable;)I
+    invoke-static/range {v27 .. v27}, Lrdh;->e(I)Z
 
     .line 838
     .line 839
@@ -5990,246 +6007,249 @@
     move-result v9
 
     .line 841
-    invoke-static {v14, v11, v2}, Lgc1;->x(IILandroid/graphics/drawable/Drawable;)I
+    if-eqz v9, :cond_1d
 
     .line 842
     .line 843
-    .line 844
-    move-result v10
+    iget v9, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->d5:F
 
+    .line 844
     .line 845
-    invoke-static {v14, v4, v2}, Lgc1;->k(IILandroid/graphics/drawable/Drawable;)I
+    const v32, 0x3f19999a    # 0.6f
 
     .line 846
     .line 847
     .line 848
-    move-result v4
+    cmpl-float v15, v9, v32
 
     .line 849
-    invoke-virtual {v2, v6, v9, v10, v4}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
-
     .line 850
+    if-lez v15, :cond_1d
+
     .line 851
     .line 852
-    :cond_1f
-    move-object v6, v2
+    sub-float v9, v9, v32
 
     .line 853
-    :goto_17
-    move-object v2, v5
-
     .line 854
-    goto :goto_1a
+    const v30, 0x3ecccccd    # 0.4f
 
     .line 855
-    :cond_20
-    move/from16 v39, v6
-
     .line 856
     .line 857
-    move-object/from16 v38, v9
+    div-float v9, v9, v30
 
     .line 858
     .line 859
-    move-object/from16 v23, v10
+    sub-float v9, v24, v9
 
     .line 860
     .line 861
-    move/from16 v37, v15
+    const/4 v15, 0x0
 
     .line 862
-    .line 863
-    move/from16 v11, v20
+    invoke-static {v15, v9}, Ljava/lang/Math;->max(FF)F
 
+    .line 863
     .line 864
     .line 865
-    const/high16 v35, 0x41400000    # 12.0f
+    move-result v9
 
     .line 866
-    .line 867
-    const/high16 v36, 0x43160000    # 150.0f
+    move/from16 v26, v7
 
+    .line 867
     .line 868
+    move v7, v4
+
     .line 869
-    move/from16 v20, v14
+    move/from16 v4, v26
 
     .line 870
     .line 871
-    iget-boolean v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->d1:Z
+    move/from16 v26, v15
 
     .line 872
     .line 873
-    if-eqz v2, :cond_21
+    goto :goto_12
 
     .line 874
+    :cond_1d
+    const/4 v15, 0x0
+
     .line 875
-    iget-object v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->E4:Landroid/graphics/drawable/Drawable;
+    move v9, v7
 
     .line 876
+    move v7, v4
+
     .line 877
-    :goto_18
-    move-object v5, v2
+    move v4, v9
 
     .line 878
-    goto :goto_19
+    move/from16 v26, v15
 
     .line 879
-    :cond_21
-    iget-object v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->D4:Landroid/graphics/drawable/Drawable;
-
     .line 880
-    .line 881
-    goto :goto_18
+    :goto_11
+    const/high16 v9, 0x3f800000    # 1.0f
 
+    .line 881
     .line 882
-    :goto_19
-    invoke-static/range {v35 .. v35}, Lnl;->M(F)I
+    goto :goto_12
 
     .line 883
+    :cond_1e
+    move-object/from16 v34, v5
+
     .line 884
     .line 885
-    move-result v2
+    const/4 v15, 0x0
 
     .line 886
-    sub-int v2, v11, v2
+    move v5, v14
 
     .line 887
+    move v4, v15
+
     .line 888
-    invoke-static/range {v35 .. v35}, Lnl;->M(F)I
+    move v7, v4
 
     .line 889
+    move/from16 v26, v7
+
     .line 890
     .line 891
-    move-result v6
+    goto :goto_11
 
     .line 892
-    sub-int v6, v4, v6
+    :goto_12
+    invoke-virtual {v8}, Lorg/telegram/ui/Components/ChatActivityEnterView;->m0()Z
 
     .line 893
     .line 894
-    invoke-static/range {v35 .. v35}, Lnl;->M(F)I
-
     .line 895
-    .line 896
-    .line 897
-    move-result v9
+    move-result v28
 
+    .line 896
+    if-eqz v28, :cond_21
+
+    .line 897
     .line 898
-    add-int/2addr v9, v11
+    move/from16 v28, v4
 
     .line 899
-    invoke-static/range {v35 .. v35}, Lnl;->M(F)I
-
     .line 900
+    iget v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->U6:F
+
     .line 901
     .line 902
-    move-result v10
+    cmpl-float v4, v4, v26
 
     .line 903
-    add-int/2addr v10, v4
-
     .line 904
-    invoke-virtual {v8, v2, v6, v9, v10}, Landroid/graphics/Rect;->set(IIII)V
+    if-lez v4, :cond_20
 
     .line 905
     .line 906
+    iget v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->d5:F
+
     .line 907
-    move-object/from16 v6, v34
-
     .line 908
-    .line 909
-    goto :goto_17
+    cmpl-float v4, v4, v26
 
+    .line 909
     .line 910
-    :goto_1a
-    invoke-virtual {v2, v8}, Landroid/graphics/drawable/Drawable;->setBounds(Landroid/graphics/Rect;)V
+    if-nez v4, :cond_20
 
     .line 911
     .line 912
-    .line 913
-    iget-boolean v4, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->x:Z
+    invoke-static/range {v31 .. v31}, Lgm;->M(F)I
 
+    .line 913
     .line 914
     .line 915
-    iget v5, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->c5:F
+    move-result v4
 
     .line 916
+    int-to-float v4, v4
+
     .line 917
-    const v9, 0x3c23d70a    # 0.01f
+    invoke-virtual {v8, v10}, Lorg/telegram/ui/Components/ChatActivityEnterView;->L0([F)Z
 
     .line 918
     .line 919
     .line 920
-    const/4 v10, 0x1
+    move-result v35
 
     .line 921
-    const/4 v14, 0x0
+    if-eqz v35, :cond_1f
 
     .line 922
-    if-eqz v4, :cond_22
-
     .line 923
-    .line 924
-    add-float/2addr v5, v9
+    aget v4, v10, v17
 
+    .line 924
     .line 925
-    iput v5, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->c5:F
+    :cond_1f
+    move/from16 v35, v7
 
     .line 926
     .line 927
-    const/high16 v4, 0x3f800000    # 1.0f
+    iget v7, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->U6:F
 
     .line 928
     .line 929
-    cmpl-float v5, v5, v4
+    invoke-static {v5, v4, v7}, Lgm;->W1(FFF)F
 
     .line 930
     .line 931
-    if-lez v5, :cond_23
-
     .line 932
+    move-result v5
+
     .line 933
-    iput-boolean v14, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->x:Z
+    goto :goto_14
 
     .line 934
-    .line 935
-    iput v4, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->c5:F
+    :cond_20
+    :goto_13
+    move/from16 v35, v7
 
+    .line 935
     .line 936
+    goto :goto_14
+
     .line 937
-    goto :goto_1b
+    :cond_21
+    move/from16 v28, v4
 
     .line 938
-    :cond_22
-    sub-float/2addr v5, v9
-
     .line 939
-    iput v5, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->c5:F
+    goto :goto_13
 
     .line 940
-    .line 941
-    const/4 v15, 0x0
+    :goto_14
+    iget v4, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e:F
 
+    .line 941
     .line 942
-    cmpg-float v4, v5, v15
+    const/16 v26, 0x0
 
     .line 943
     .line 944
-    if-gez v4, :cond_23
+    cmpl-float v4, v4, v26
 
     .line 945
     .line 946
-    iput-boolean v10, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->x:Z
+    if-lez v4, :cond_22
 
     .line 947
     .line 948
-    iput v15, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->c5:F
+    sget v4, Lw7e;->Of:I
 
     .line 949
     .line 950
-    :cond_23
-    :goto_1b
-    invoke-static/range {v24 .. v24}, Ll46;->e(I)Z
+    invoke-virtual {v8, v4}, Lorg/telegram/ui/Components/ChatActivityEnterView;->M0(I)I
 
     .line 951
     .line 952
@@ -6237,3102 +6257,3790 @@
     move-result v4
 
     .line 954
-    const/high16 v5, 0x42480000    # 50.0f
+    sget v7, Lw7e;->Vf:I
 
     .line 955
     .line 956
-    iget-object v15, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->n:Lmh0;
+    invoke-virtual {v8, v7}, Lorg/telegram/ui/Components/ChatActivityEnterView;->M0(I)I
 
     .line 957
     .line 958
-    move/from16 v34, v9
-
     .line 959
+    move-result v7
+
     .line 960
-    iget-object v9, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->h:Lmh0;
+    move/from16 v36, v9
 
     .line 961
     .line 962
-    if-eqz v4, :cond_24
+    iget v9, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e:F
 
     .line 963
     .line 964
-    const/high16 v40, 0x423c0000    # 47.0f
+    invoke-static {v9, v4, v7}, Ljk2;->f(FII)I
 
     .line 965
     .line 966
-    invoke-static/range {v40 .. v40}, Lnl;->M(F)I
-
     .line 967
-    .line 968
-    .line 969
     move-result v4
 
-    .line 970
-    int-to-float v4, v4
+    .line 968
+    invoke-virtual {v13, v4}, Landroid/graphics/Paint;->setColor(I)V
 
+    .line 969
+    .line 970
     .line 971
-    iput v4, v9, Lmh0;->a:F
+    goto :goto_15
 
     .line 972
-    .line 973
-    invoke-static/range {v40 .. v40}, Lnl;->M(F)I
+    :cond_22
+    move/from16 v36, v9
 
+    .line 973
     .line 974
+    sget v4, Lw7e;->Of:I
+
     .line 975
     .line 976
-    move-result v4
+    invoke-virtual {v8, v4}, Lorg/telegram/ui/Components/ChatActivityEnterView;->M0(I)I
 
     .line 977
-    int-to-float v4, v4
-
     .line 978
-    const/high16 v40, 0x41700000    # 15.0f
-
     .line 979
+    move-result v4
+
     .line 980
-    move/from16 v41, v10
+    invoke-virtual {v13, v4}, Landroid/graphics/Paint;->setColor(I)V
 
     .line 981
     .line 982
-    invoke-static/range {v40 .. v40}, Lnl;->M(F)I
-
     .line 983
+    :goto_15
+    invoke-virtual {v0}, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->b()V
+
     .line 984
     .line 985
-    move-result v10
-
     .line 986
-    int-to-float v10, v10
+    iget-boolean v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->m5:Z
 
     .line 987
-    const v29, 0x3f19999a    # 0.6f
-
     .line 988
+    const/16 v37, 0x0
+
     .line 989
     .line 990
-    mul-float v10, v10, v29
+    if-eqz v4, :cond_27
 
     .line 991
     .line 992
-    add-float/2addr v10, v4
+    iget v4, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->f:F
 
     .line 993
-    iput v10, v9, Lmh0;->b:F
-
     .line 994
-    .line 995
-    invoke-static {v5}, Lnl;->M(F)I
+    const/high16 v9, 0x3f800000    # 1.0f
 
+    .line 995
     .line 996
+    const/high16 v38, 0x41400000    # 12.0f
+
     .line 997
     .line 998
-    move-result v4
+    cmpl-float v24, v4, v9
 
     .line 999
-    int-to-float v4, v4
-
     .line 1000
-    iput v4, v15, Lmh0;->a:F
+    const/high16 v39, 0x43160000    # 150.0f
 
     .line 1001
     .line 1002
-    invoke-static {v5}, Lnl;->M(F)I
+    if-eqz v24, :cond_25
 
     .line 1003
     .line 1004
+    long-to-float v7, v11
+
     .line 1005
-    move-result v4
+    div-float v7, v7, v39
 
     .line 1006
-    int-to-float v4, v4
-
     .line 1007
-    invoke-static/range {v35 .. v35}, Lnl;->M(F)I
+    add-float/2addr v7, v4
 
     .line 1008
+    iput v7, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->f:F
+
     .line 1009
     .line 1010
-    move-result v10
+    cmpl-float v4, v7, v9
 
     .line 1011
-    int-to-float v10, v10
-
     .line 1012
-    mul-float v10, v10, v29
+    if-lez v4, :cond_23
 
     .line 1013
     .line 1014
-    add-float/2addr v10, v4
+    iput v9, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->f:F
 
     .line 1015
-    iput v10, v15, Lmh0;->b:F
-
     .line 1016
-    .line 1017
-    invoke-virtual {v15, v12, v13}, Lmh0;->f(J)V
+    :cond_23
+    iget-boolean v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->g1:Z
 
+    .line 1017
     .line 1018
+    if-eqz v4, :cond_24
+
     .line 1019
     .line 1020
-    iget v4, v15, Lmh0;->t:F
+    iget-object v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->H4:Landroid/graphics/drawable/Drawable;
 
     .line 1021
     .line 1022
-    const v10, 0x3f8147ae    # 1.01f
+    :goto_16
+    move-object/from16 v37, v4
 
     .line 1023
     .line 1024
+    goto :goto_17
+
     .line 1025
-    invoke-virtual {v15, v4, v10}, Lmh0;->e(FF)V
+    :cond_24
+    iget-object v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->G4:Landroid/graphics/drawable/Drawable;
 
     .line 1026
     .line 1027
+    goto :goto_16
+
     .line 1028
-    invoke-virtual {v9, v12, v13}, Lmh0;->f(J)V
+    :cond_25
+    :goto_17
+    move-object/from16 v4, v37
 
     .line 1029
     .line 1030
+    iget-object v7, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->I4:Landroid/graphics/drawable/Drawable;
+
     .line 1031
-    iget v4, v9, Lmh0;->t:F
-
     .line 1032
-    .line 1033
-    const v10, 0x3f828f5c    # 1.02f
+    move/from16 v9, v17
 
+    .line 1033
     .line 1034
+    move/from16 v17, v14
+
     .line 1035
     .line 1036
-    invoke-virtual {v9, v4, v10}, Lmh0;->e(FF)V
+    invoke-static {v9, v2, v7}, Ltc1;->z(IILandroid/graphics/drawable/Drawable;)I
 
     .line 1037
     .line 1038
     .line 1039
-    goto :goto_1c
+    move-result v14
 
     .line 1040
-    :cond_24
-    move/from16 v41, v10
+    move-object/from16 v40, v10
 
     .line 1041
     .line 1042
-    :goto_1c
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    invoke-static {v9, v3, v7}, Ltc1;->y(IILandroid/graphics/drawable/Drawable;)I
 
     .line 1043
     .line 1044
     .line 1045
-    move-result-wide v12
+    move-result v10
 
     .line 1046
-    iput-wide v12, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->d:J
+    move/from16 v41, v15
 
     .line 1047
     .line 1048
-    iget v4, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->X4:F
+    invoke-static {v9, v2, v7}, Ltc1;->w(IILandroid/graphics/drawable/Drawable;)I
 
     .line 1049
     .line 1050
-    cmpl-float v10, v4, v26
-
     .line 1051
+    move-result v15
+
     .line 1052
-    if-lez v10, :cond_25
+    move-object/from16 v42, v13
 
     .line 1053
     .line 1054
-    const/high16 v4, 0x3f800000    # 1.0f
+    invoke-static {v9, v3, v7}, Ltc1;->i(IILandroid/graphics/drawable/Drawable;)I
 
     .line 1055
     .line 1056
-    goto :goto_1d
-
     .line 1057
-    :cond_25
-    div-float v4, v4, v26
+    move-result v13
 
     .line 1058
+    move-object/from16 v9, v21
+
     .line 1059
-    :goto_1d
-    iget-boolean v10, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->E1:Z
-
     .line 1060
-    .line 1061
-    if-eqz v10, :cond_26
+    invoke-virtual {v9, v14, v10, v15, v13}, Landroid/graphics/Rect;->set(IIII)V
 
+    .line 1061
     .line 1062
     .line 1063
-    iget v10, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->a5:F
+    if-eqz v4, :cond_26
 
     .line 1064
     .line 1065
-    const/16 v22, 0x0
+    const/4 v10, 0x2
 
     .line 1066
-    .line 1067
-    cmpl-float v12, v10, v22
+    invoke-static {v10, v2, v4}, Ltc1;->z(IILandroid/graphics/drawable/Drawable;)I
 
+    .line 1067
     .line 1068
     .line 1069
-    if-lez v12, :cond_26
+    move-result v13
 
     .line 1070
-    .line 1071
-    sget-object v12, Ld03;->g:Ld03;
+    invoke-static {v10, v3, v4}, Ltc1;->y(IILandroid/graphics/drawable/Drawable;)I
 
+    .line 1071
     .line 1072
     .line 1073
-    const/high16 v13, 0x3f800000    # 1.0f
+    move-result v14
 
     .line 1074
-    .line 1075
-    invoke-static {v13, v10}, Ljava/lang/Math;->min(FF)F
+    invoke-static {v10, v2, v4}, Ltc1;->w(IILandroid/graphics/drawable/Drawable;)I
 
+    .line 1075
     .line 1076
     .line 1077
+    move-result v15
+
     .line 1078
-    move-result v10
+    invoke-static {v10, v3, v4}, Ltc1;->i(IILandroid/graphics/drawable/Drawable;)I
 
     .line 1079
-    invoke-virtual {v12, v10}, Ld03;->getInterpolation(F)F
-
     .line 1080
     .line 1081
+    move-result v3
+
     .line 1082
-    move-result v10
+    invoke-virtual {v4, v13, v14, v15, v3}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
 
     .line 1083
-    sub-float v16, v13, v10
-
     .line 1084
     .line 1085
-    goto :goto_1e
+    :cond_26
+    move-object v3, v4
 
     .line 1086
-    :cond_26
-    const/high16 v13, 0x3f800000    # 1.0f
+    goto :goto_1a
 
     .line 1087
+    :cond_27
+    move-object/from16 v40, v10
+
     .line 1088
-    move/from16 v16, v13
-
     .line 1089
-    .line 1090
-    :goto_1e
-    invoke-virtual {v7}, Lorg/telegram/ui/Components/ChatActivityEnterView;->k0()Z
+    move-object/from16 v42, v13
 
+    .line 1090
     .line 1091
+    move/from16 v17, v14
+
     .line 1092
     .line 1093
-    move-result v10
+    move/from16 v41, v15
 
     .line 1094
-    if-eqz v10, :cond_27
-
     .line 1095
+    move-object/from16 v9, v21
+
     .line 1096
-    iget v10, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->T6:F
-
     .line 1097
+    const/high16 v38, 0x41400000    # 12.0f
+
     .line 1098
-    sub-float v10, v13, v10
-
     .line 1099
-    .line 1100
-    goto :goto_1f
+    const/high16 v39, 0x43160000    # 150.0f
 
+    .line 1100
     .line 1101
-    :cond_27
-    move v10, v13
+    iget-boolean v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->g1:Z
 
     .line 1102
-    :goto_1f
-    mul-float v10, v10, v16
-
     .line 1103
+    if-eqz v4, :cond_28
+
     .line 1104
-    sub-float v12, v13, v32
-
     .line 1105
-    .line 1106
-    mul-float v16, v10, v12
+    iget-object v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->H4:Landroid/graphics/drawable/Drawable;
 
+    .line 1106
     .line 1107
+    :goto_18
+    move-object v7, v4
+
     .line 1108
-    mul-float v26, v16, v4
+    goto :goto_19
 
     .line 1109
-    .line 1110
-    move/from16 v35, v14
+    :cond_28
+    iget-object v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->G4:Landroid/graphics/drawable/Drawable;
 
+    .line 1110
     .line 1111
+    goto :goto_18
+
     .line 1112
-    iget v14, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->d5:F
+    :goto_19
+    invoke-static/range {v38 .. v38}, Lgm;->M(F)I
 
     .line 1113
     .line 1114
-    const/16 v22, 0x0
-
     .line 1115
+    move-result v4
+
     .line 1116
-    cmpl-float v16, v14, v22
+    sub-int v4, v2, v4
 
     .line 1117
     .line 1118
-    if-eqz v16, :cond_28
+    invoke-static/range {v38 .. v38}, Lgm;->M(F)I
 
     .line 1119
     .line 1120
-    iget-object v5, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->i1:Lb39;
-
     .line 1121
+    move-result v10
+
     .line 1122
-    if-nez v5, :cond_28
+    sub-int v10, v3, v10
 
     .line 1123
     .line 1124
-    invoke-static {v13, v14}, Ljava/lang/Math;->min(FF)F
+    invoke-static/range {v38 .. v38}, Lgm;->M(F)I
 
     .line 1125
     .line 1126
     .line 1127
-    move-result v5
+    move-result v13
 
     .line 1128
-    sub-float v5, v13, v5
+    add-int/2addr v13, v2
 
     .line 1129
-    .line 1130
-    mul-float v26, v26, v5
+    invoke-static/range {v38 .. v38}, Lgm;->M(F)I
 
+    .line 1130
     .line 1131
     .line 1132
-    :cond_28
-    iget-boolean v5, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->i5:Z
+    move-result v14
 
     .line 1133
+    add-int/2addr v14, v3
+
     .line 1134
-    if-eqz v5, :cond_2a
+    invoke-virtual {v9, v4, v10, v13, v14}, Landroid/graphics/Rect;->set(IIII)V
 
     .line 1135
     .line 1136
-    iget v5, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->i0:F
-
     .line 1137
-    .line 1138
-    const/4 v13, 0x0
+    move-object/from16 v3, v37
 
+    .line 1138
     .line 1139
-    cmpg-float v14, v5, v13
+    :goto_1a
+    invoke-virtual {v7, v9}, Landroid/graphics/drawable/Drawable;->setBounds(Landroid/graphics/Rect;)V
 
     .line 1140
     .line 1141
-    if-gez v14, :cond_29
-
     .line 1142
+    iget-boolean v4, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->x:Z
+
     .line 1143
-    iget v5, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->X4:F
-
     .line 1144
-    .line 1145
-    const v14, 0x3f7fbe77    # 0.999f
+    iget v10, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->f5:F
 
+    .line 1145
     .line 1146
+    const v13, 0x3c23d70a    # 0.01f
+
     .line 1147
     .line 1148
-    invoke-static {v5, v14}, Ljava/lang/Math;->min(FF)F
-
     .line 1149
+    if-eqz v4, :cond_29
+
     .line 1150
     .line 1151
-    move-result v5
+    add-float/2addr v10, v13
 
     .line 1152
-    iput v5, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->i0:F
+    iput v10, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->f5:F
 
     .line 1153
     .line 1154
-    :cond_29
-    iget v14, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->X4:F
+    const/high16 v4, 0x3f800000    # 1.0f
 
     .line 1155
     .line 1156
-    const/high16 v16, 0x3f800000    # 1.0f
+    cmpl-float v10, v10, v4
 
     .line 1157
     .line 1158
-    sub-float v14, v16, v14
+    if-lez v10, :cond_2a
 
     .line 1159
     .line 1160
-    invoke-static {v13, v5}, Ljava/lang/Math;->max(FF)F
+    const/4 v10, 0x0
 
     .line 1161
+    iput-boolean v10, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->x:Z
+
     .line 1162
     .line 1163
-    move-result v5
+    iput v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->f5:F
 
     .line 1164
-    sub-float v5, v16, v5
-
     .line 1165
+    goto :goto_1b
+
     .line 1166
-    div-float/2addr v14, v5
+    :cond_29
+    sub-float/2addr v10, v13
 
     .line 1167
-    invoke-static {v14}, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->c(F)F
+    iput v10, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->f5:F
 
     .line 1168
     .line 1169
+    const/4 v15, 0x0
+
     .line 1170
-    move-result v5
+    cmpg-float v4, v10, v15
 
     .line 1171
-    mul-float v26, v26, v5
-
     .line 1172
-    .line 1173
-    goto :goto_20
+    if-gez v4, :cond_2a
 
+    .line 1173
     .line 1174
-    :cond_2a
-    const/high16 v5, -0x40800000    # -1.0f
+    const/4 v4, 0x1
 
     .line 1175
+    iput-boolean v4, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->x:Z
+
     .line 1176
-    iput v5, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->i0:F
-
     .line 1177
-    .line 1178
-    :goto_20
-    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
+    iput v15, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->f5:F
 
+    .line 1178
     .line 1179
+    :cond_2a
+    :goto_1b
+    invoke-static/range {v27 .. v27}, Lrdh;->e(I)Z
+
     .line 1180
     .line 1181
-    move-result-wide v13
-
     .line 1182
-    sget v5, Landroid/os/Build$VERSION;->SDK_INT:I
+    move-result v4
 
     .line 1183
+    const/high16 v10, 0x42480000    # 50.0f
+
     .line 1184
-    move-object/from16 v42, v2
-
     .line 1185
+    iget-object v14, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->n:Lmi0;
+
     .line 1186
-    const/16 v2, 0x21
-
     .line 1187
+    iget-object v15, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->h:Lmi0;
+
     .line 1188
-    if-lt v5, v2, :cond_2c
-
     .line 1189
+    if-eqz v4, :cond_2b
+
     .line 1190
-    iget-object v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->D2:Lorg/telegram/ui/Components/l;
-
     .line 1191
+    const/high16 v21, 0x423c0000    # 47.0f
+
     .line 1192
-    if-eqz v2, :cond_2c
-
     .line 1193
-    .line 1194
-    iget-boolean v2, v2, Lorg/telegram/ui/Components/l;->E0:Z
+    invoke-static/range {v21 .. v21}, Lgm;->M(F)I
 
+    .line 1194
     .line 1195
     .line 1196
-    if-eqz v2, :cond_2c
+    move-result v4
 
     .line 1197
+    int-to-float v4, v4
+
     .line 1198
-    sget-object v2, Lgkb;->I:Lfkb;
+    iput v4, v15, Lmi0;->a:F
 
     .line 1199
     .line 1200
-    invoke-virtual {v2}, Lfkb;->o()Z
+    invoke-static/range {v21 .. v21}, Lgm;->M(F)I
 
     .line 1201
     .line 1202
     .line 1203
-    move-result v2
+    move-result v4
 
     .line 1204
-    if-eqz v2, :cond_2c
+    int-to-float v4, v4
 
     .line 1205
+    const/high16 v21, 0x41700000    # 15.0f
+
     .line 1206
-    sget v2, Lgkb;->d6:I
-
     .line 1207
-    .line 1208
-    invoke-virtual {v7, v2}, Lorg/telegram/ui/Components/ChatActivityEnterView;->I0(I)I
+    move/from16 v37, v13
 
+    .line 1208
     .line 1209
+    invoke-static/range {v21 .. v21}, Lgm;->M(F)I
+
     .line 1210
     .line 1211
-    move-result v2
-
     .line 1212
-    invoke-static {v2}, Lnl;->B(I)F
+    move-result v13
 
     .line 1213
+    int-to-float v13, v13
+
     .line 1214
+    const v32, 0x3f19999a    # 0.6f
+
     .line 1215
-    move-result v2
-
     .line 1216
-    cmpg-float v2, v2, v18
-
     .line 1217
-    .line 1218
-    if-gez v2, :cond_2c
+    mul-float v13, v13, v32
 
+    .line 1218
     .line 1219
+    add-float/2addr v13, v4
+
     .line 1220
-    iget-boolean v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->u3:Z
+    iput v13, v15, Lmi0;->b:F
 
     .line 1221
     .line 1222
-    if-nez v2, :cond_2b
+    invoke-static {v10}, Lgm;->M(F)I
 
     .line 1223
     .line 1224
-    iget v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->a5:F
-
     .line 1225
+    move-result v4
+
     .line 1226
-    const/16 v22, 0x0
+    int-to-float v4, v4
 
     .line 1227
+    iput v4, v14, Lmi0;->a:F
+
     .line 1228
-    cmpl-float v2, v2, v22
-
     .line 1229
-    .line 1230
-    if-nez v2, :cond_2b
+    invoke-static {v10}, Lgm;->M(F)I
 
+    .line 1230
     .line 1231
     .line 1232
-    iget v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->d5:F
+    move-result v4
 
     .line 1233
+    int-to-float v4, v4
+
     .line 1234
-    cmpl-float v2, v2, v22
+    invoke-static/range {v38 .. v38}, Lgm;->M(F)I
 
     .line 1235
     .line 1236
-    if-nez v2, :cond_2b
-
     .line 1237
+    move-result v13
+
     .line 1238
-    iget-boolean v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->i5:Z
+    int-to-float v13, v13
 
     .line 1239
-    .line 1240
-    if-eqz v2, :cond_2c
+    mul-float v13, v13, v32
 
+    .line 1240
     .line 1241
+    add-float/2addr v13, v4
+
     .line 1242
-    :cond_2b
-    move/from16 v2, v41
+    iput v13, v14, Lmi0;->b:F
 
     .line 1243
     .line 1244
-    goto :goto_21
+    invoke-virtual {v14, v11, v12}, Lmi0;->f(J)V
 
     .line 1245
-    :cond_2c
-    move/from16 v2, v35
-
     .line 1246
     .line 1247
-    :goto_21
-    sget v5, Lorg/telegram/ui/Components/ChatActivityEnterView;->W7:I
+    iget v4, v14, Lmi0;->t:F
 
     .line 1248
     .line 1249
-    invoke-virtual {v7}, Lorg/telegram/ui/Components/ChatActivityEnterView;->F0()Lj72;
+    const v13, 0x3f8147ae    # 1.01f
 
     .line 1250
     .line 1251
     .line 1252
-    move-result-object v5
+    invoke-virtual {v14, v4, v13}, Lmi0;->e(FF)V
 
     .line 1253
-    move/from16 v43, v10
-
     .line 1254
     .line 1255
-    move/from16 v18, v11
+    invoke-virtual {v15, v11, v12}, Lmi0;->f(J)V
 
     .line 1256
     .line 1257
-    if-eqz v2, :cond_35
-
     .line 1258
+    iget v4, v15, Lmi0;->t:F
+
     .line 1259
-    if-eqz v5, :cond_35
-
     .line 1260
-    .line 1261
-    const-wide/16 v44, 0x0
+    const v11, 0x3f828f5c    # 1.02f
 
+    .line 1261
     .line 1262
     .line 1263
-    iget-wide v10, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->g0:J
+    invoke-virtual {v15, v4, v11}, Lmi0;->e(FF)V
 
     .line 1264
     .line 1265
-    cmp-long v2, v10, v44
-
     .line 1266
+    goto :goto_1c
+
     .line 1267
-    if-eqz v2, :cond_2d
+    :cond_2b
+    move/from16 v37, v13
 
     .line 1268
     .line 1269
-    iget-wide v10, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->f0:J
+    :goto_1c
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     .line 1270
     .line 1271
-    sub-long v10, v13, v10
-
     .line 1272
+    move-result-wide v11
+
     .line 1273
-    const-wide/16 v46, 0x12c
+    iput-wide v11, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->d:J
 
     .line 1274
     .line 1275
-    cmp-long v2, v10, v46
+    iget v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->a5:F
 
     .line 1276
     .line 1277
-    if-lez v2, :cond_31
+    cmpl-float v11, v4, v29
 
     .line 1278
     .line 1279
-    :cond_2d
-    iput-wide v13, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->g0:J
+    if-lez v11, :cond_2c
 
     .line 1280
     .line 1281
-    const/high16 v11, 0x3f800000    # 1.0f
+    const/high16 v4, 0x3f800000    # 1.0f
 
     .line 1282
     .line 1283
-    iput v11, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->h0:F
+    goto :goto_1d
 
     .line 1284
+    :cond_2c
+    div-float v4, v4, v29
+
     .line 1285
-    iget-object v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->M6:Lgkc;
-
     .line 1286
+    :goto_1d
+    iget-boolean v11, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->H1:Z
+
     .line 1287
-    if-nez v2, :cond_2e
-
     .line 1288
+    if-eqz v11, :cond_2d
+
     .line 1289
-    new-instance v2, Lgkc;
-
     .line 1290
-    .line 1291
-    invoke-direct {v2}, Lgkc;-><init>()V
+    iget v11, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->d5:F
 
+    .line 1291
     .line 1292
+    const/16 v26, 0x0
+
     .line 1293
     .line 1294
-    iput-object v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->M6:Lgkc;
+    cmpl-float v12, v11, v26
 
     .line 1295
     .line 1296
-    :cond_2e
-    iget-object v10, v5, Lj72;->h:Lw01;
+    if-lez v12, :cond_2d
 
     .line 1297
     .line 1298
-    if-nez v10, :cond_2f
+    sget-object v12, Lb03;->g:Lb03;
 
     .line 1299
     .line 1300
-    new-instance v10, Lw01;
+    const/high16 v13, 0x3f800000    # 1.0f
 
     .line 1301
     .line 1302
-    const/16 v11, 0x13
+    invoke-static {v13, v11}, Ljava/lang/Math;->min(FF)F
 
     .line 1303
     .line 1304
-    invoke-direct {v10, v7, v5, v11}, Lw01;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
-
     .line 1305
-    .line 1306
-    .line 1307
-    iput-object v10, v5, Lj72;->h:Lw01;
+    move-result v11
 
+    .line 1306
+    invoke-virtual {v12, v11}, Lb03;->getInterpolation(F)F
+
+    .line 1307
     .line 1308
     .line 1309
-    :cond_2f
-    iput-wide v13, v2, Lgkc;->e:J
+    move-result v11
 
     .line 1310
-    .line 1311
-    const/4 v10, 0x0
+    sub-float v24, v13, v11
 
+    .line 1311
     .line 1312
-    iput v10, v2, Lgkc;->c:F
+    goto :goto_1e
 
     .line 1313
+    :cond_2d
+    const/high16 v13, 0x3f800000    # 1.0f
+
     .line 1314
-    iput-wide v13, v2, Lgkc;->d:J
-
     .line 1315
+    move/from16 v24, v13
+
     .line 1316
-    move/from16 v11, v35
-
     .line 1317
-    .line 1318
-    :goto_22
-    const/16 v10, 0xa0
+    :goto_1e
+    invoke-virtual {v8}, Lorg/telegram/ui/Components/ChatActivityEnterView;->m0()Z
 
+    .line 1318
     .line 1319
     .line 1320
-    if-ge v11, v10, :cond_30
+    move-result v11
 
     .line 1321
+    if-eqz v11, :cond_2e
+
     .line 1322
-    iget-object v10, v2, Lgkc;->o:[Z
-
     .line 1323
+    iget v11, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->U6:F
+
     .line 1324
-    aput-boolean v35, v10, v11
-
     .line 1325
-    .line 1326
-    add-int/lit8 v11, v11, 0x1
+    sub-float v11, v13, v11
 
+    .line 1326
     .line 1327
+    goto :goto_1f
+
     .line 1328
-    goto :goto_22
+    :cond_2e
+    move v11, v13
 
     .line 1329
-    :cond_30
-    move-wide/from16 v10, v44
+    :goto_1f
+    mul-float v11, v11, v24
 
     .line 1330
     .line 1331
-    iput-wide v10, v2, Lgkc;->u:J
+    sub-float v12, v13, v28
 
     .line 1332
     .line 1333
-    const/4 v10, 0x0
+    mul-float v21, v11, v12
 
     .line 1334
-    iput v10, v2, Lgkc;->p:F
-
     .line 1335
+    mul-float v21, v21, v4
+
     .line 1336
-    :cond_31
-    iget-wide v10, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->f0:J
-
     .line 1337
+    iget v10, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->g5:F
+
     .line 1338
-    sub-long v10, v13, v10
-
     .line 1339
-    .line 1340
-    long-to-float v2, v10
+    const/16 v26, 0x0
 
+    .line 1340
     .line 1341
-    const/4 v10, 0x0
+    cmpl-float v24, v10, v26
 
     .line 1342
-    invoke-static {v10, v2}, Ljava/lang/Math;->max(FF)F
-
     .line 1343
+    move/from16 v38, v2
+
     .line 1344
     .line 1345
-    move-result v2
+    if-eqz v24, :cond_2f
 
     .line 1346
-    const/high16 v11, 0x42480000    # 50.0f
-
     .line 1347
-    .line 1348
-    invoke-static {v11, v2}, Ljava/lang/Math;->min(FF)F
+    iget-object v2, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->l1:Lj49;
 
+    .line 1348
     .line 1349
+    if-nez v2, :cond_2f
+
     .line 1350
     .line 1351
-    move-result v2
+    invoke-static {v13, v10}, Ljava/lang/Math;->min(FF)F
 
     .line 1352
-    iget-object v11, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->j1:Lqi3;
-
     .line 1353
     .line 1354
-    if-eqz v11, :cond_32
+    move-result v2
 
     .line 1355
-    .line 1356
-    invoke-virtual {v11}, Lqi3;->q()Z
+    sub-float v2, v13, v2
 
+    .line 1356
     .line 1357
+    mul-float v21, v21, v2
+
     .line 1358
     .line 1359
-    move-result v11
+    :cond_2f
+    iget-boolean v2, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->l5:Z
 
     .line 1360
-    if-eqz v11, :cond_32
-
     .line 1361
+    if-eqz v2, :cond_31
+
     .line 1362
-    iget-boolean v11, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->E1:Z
-
     .line 1363
-    .line 1364
-    if-nez v11, :cond_32
+    iget v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->p0:F
 
+    .line 1364
     .line 1365
+    const/4 v10, 0x0
+
     .line 1366
-    iget v11, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->h0:F
+    cmpg-float v13, v2, v10
 
     .line 1367
     .line 1368
-    move/from16 v40, v4
+    if-gez v13, :cond_30
 
     .line 1369
     .line 1370
-    move/from16 v4, v36
+    iget v2, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->a5:F
 
     .line 1371
     .line 1372
-    invoke-static {v2, v4, v11, v10}, Lgc1;->w(FFFF)F
+    const v13, 0x3f7fbe77    # 0.999f
 
     .line 1373
     .line 1374
     .line 1375
-    move-result v2
+    invoke-static {v2, v13}, Ljava/lang/Math;->min(FF)F
 
     .line 1376
-    iput v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->h0:F
-
     .line 1377
     .line 1378
-    goto :goto_23
+    move-result v2
 
     .line 1379
-    :cond_32
-    move/from16 v40, v4
+    iput v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->p0:F
 
     .line 1380
     .line 1381
-    :goto_23
-    sget-object v2, Ld03;->g:Ld03;
+    :cond_30
+    iget v13, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->a5:F
 
     .line 1382
     .line 1383
-    iget-wide v10, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->g0:J
+    const/high16 v24, 0x3f800000    # 1.0f
 
     .line 1384
     .line 1385
-    sub-long v10, v13, v10
+    sub-float v13, v24, v13
 
     .line 1386
     .line 1387
-    long-to-float v4, v10
+    invoke-static {v10, v2}, Ljava/lang/Math;->max(FF)F
 
     .line 1388
-    const/high16 v10, 0x43480000    # 200.0f
-
     .line 1389
     .line 1390
-    div-float/2addr v4, v10
+    move-result v2
 
     .line 1391
-    invoke-static {v4}, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->c(F)F
+    sub-float v2, v24, v2
 
     .line 1392
     .line 1393
+    div-float/2addr v13, v2
+
     .line 1394
-    move-result v4
+    invoke-static {v13}, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->c(F)F
 
     .line 1395
-    invoke-virtual {v2, v4}, Ld03;->getInterpolation(F)F
-
     .line 1396
     .line 1397
-    .line 1398
     move-result v2
 
-    .line 1399
-    invoke-static/range {v26 .. v26}, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->c(F)F
+    .line 1398
+    mul-float v21, v21, v2
 
+    .line 1399
     .line 1400
+    :goto_20
+    move-object v10, v3
+
     .line 1401
+    goto :goto_21
+
     .line 1402
-    move-result v4
+    :cond_31
+    const/high16 v2, -0x40800000    # -1.0f
 
     .line 1403
-    mul-float/2addr v4, v2
-
     .line 1404
-    iget v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->h0:F
+    iput v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->p0:F
 
     .line 1405
     .line 1406
-    mul-float/2addr v4, v2
+    goto :goto_20
 
     .line 1407
-    const/16 v22, 0x0
+    :goto_21
+    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
 
     .line 1408
     .line 1409
-    cmpl-float v2, v4, v22
-
     .line 1410
+    move-result-wide v2
+
     .line 1411
-    if-gtz v2, :cond_33
+    sget v13, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 1412
     .line 1413
-    iget v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e0:F
+    move/from16 v43, v4
 
     .line 1414
     .line 1415
-    cmpl-float v2, v2, v22
+    const/16 v4, 0x21
 
     .line 1416
     .line 1417
-    if-lez v2, :cond_34
+    if-lt v13, v4, :cond_33
 
     .line 1418
     .line 1419
-    :cond_33
-    invoke-virtual {v5}, Landroid/view/View;->invalidate()V
+    iget-object v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->G2:Lorg/telegram/ui/Components/l;
 
     .line 1420
     .line 1421
+    if-eqz v4, :cond_33
+
     .line 1422
-    :cond_34
-    iput v4, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e0:F
-
     .line 1423
+    iget-boolean v4, v4, Lorg/telegram/ui/Components/l;->T0:Z
+
     .line 1424
-    iput-wide v13, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->f0:J
-
     .line 1425
-    .line 1426
-    goto :goto_24
+    if-eqz v4, :cond_33
 
+    .line 1426
     .line 1427
-    :cond_35
-    move/from16 v40, v4
+    sget-object v4, Lw7e;->I:Lv7e;
 
     .line 1428
     .line 1429
-    iget v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e0:F
+    invoke-virtual {v4}, Lv7e;->o()Z
 
     .line 1430
     .line 1431
-    const/4 v10, 0x0
-
     .line 1432
-    cmpl-float v2, v2, v10
+    move-result v4
 
     .line 1433
+    if-eqz v4, :cond_33
+
     .line 1434
-    if-lez v2, :cond_36
-
     .line 1435
+    sget v4, Lw7e;->X5:I
+
     .line 1436
-    if-eqz v5, :cond_36
-
     .line 1437
-    .line 1438
-    invoke-virtual {v5}, Landroid/view/View;->invalidate()V
+    invoke-virtual {v8, v4}, Lorg/telegram/ui/Components/ChatActivityEnterView;->M0(I)I
 
+    .line 1438
     .line 1439
     .line 1440
+    move-result v4
+
     .line 1441
-    :cond_36
-    iput v10, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e0:F
+    invoke-static {v4}, Lgm;->B(I)F
 
     .line 1442
     .line 1443
-    const-wide/16 v10, 0x0
-
     .line 1444
+    move-result v4
+
     .line 1445
-    iput-wide v10, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->g0:J
+    cmpg-float v4, v4, v20
 
     .line 1446
     .line 1447
-    :goto_24
-    invoke-static/range {v24 .. v24}, Ll46;->e(I)Z
+    if-gez v4, :cond_33
 
     .line 1448
     .line 1449
-    .line 1450
-    move-result v2
+    iget-boolean v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->x3:Z
 
+    .line 1450
     .line 1451
-    if-eqz v2, :cond_3c
+    if-nez v4, :cond_32
 
     .line 1452
     .line 1453
-    const/high16 v16, 0x3f800000    # 1.0f
+    iget v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->d5:F
 
     .line 1454
     .line 1455
-    cmpl-float v2, v37, v16
+    const/16 v26, 0x0
 
     .line 1456
     .line 1457
-    if-eqz v2, :cond_3c
+    cmpl-float v4, v4, v26
 
     .line 1458
     .line 1459
-    const v27, 0x3ecccccd    # 0.4f
+    if-nez v4, :cond_32
 
     .line 1460
     .line 1461
+    iget v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->g5:F
+
     .line 1462
-    cmpg-float v2, v20, v27
-
     .line 1463
+    cmpl-float v4, v4, v26
+
     .line 1464
-    if-ltz v2, :cond_37
-
     .line 1465
+    if-nez v4, :cond_32
+
     .line 1466
-    iget-boolean v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->E1:Z
-
     .line 1467
+    iget-boolean v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->l5:Z
+
     .line 1468
-    if-eqz v2, :cond_3c
-
     .line 1469
-    .line 1470
-    cmpl-float v2, v43, v34
+    if-eqz v4, :cond_33
 
+    .line 1470
     .line 1471
+    :cond_32
+    const/4 v4, 0x1
+
     .line 1472
-    if-lez v2, :cond_3c
+    goto :goto_22
 
     .line 1473
+    :cond_33
+    const/4 v4, 0x0
+
     .line 1474
-    :cond_37
-    const/16 v22, 0x0
+    :goto_22
+    sget v13, Lorg/telegram/ui/Components/ChatActivityEnterView;->s9:F
 
     .line 1475
     .line 1476
-    cmpl-float v2, v40, v22
+    invoke-virtual {v8}, Lorg/telegram/ui/Components/ChatActivityEnterView;->I0()Ll72;
 
     .line 1477
     .line 1478
-    if-lez v2, :cond_3c
-
     .line 1479
+    move-result-object v13
+
     .line 1480
-    iget-boolean v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->i5:Z
+    move-object/from16 v44, v10
 
     .line 1481
     .line 1482
-    if-nez v2, :cond_3c
+    move/from16 v20, v11
 
     .line 1483
     .line 1484
-    iget-boolean v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->J:Z
+    if-eqz v4, :cond_3c
 
     .line 1485
     .line 1486
-    if-eqz v2, :cond_38
+    if-eqz v13, :cond_3c
 
     .line 1487
     .line 1488
-    iget v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->I:F
+    const-wide/16 v45, 0x0
 
     .line 1489
     .line 1490
-    const/high16 v11, 0x3f800000    # 1.0f
+    iget-wide v10, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->n0:J
 
     .line 1491
     .line 1492
-    cmpl-float v4, v2, v11
+    cmp-long v4, v10, v45
 
     .line 1493
     .line 1494
-    if-eqz v4, :cond_38
+    if-eqz v4, :cond_34
 
     .line 1495
     .line 1496
-    add-float v2, v2, v17
+    iget-wide v10, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->m0:J
 
     .line 1497
     .line 1498
-    iput v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->I:F
+    sub-long v10, v2, v10
 
     .line 1499
     .line 1500
-    cmpl-float v2, v2, v11
+    const-wide/16 v47, 0x12c
 
     .line 1501
     .line 1502
-    if-lez v2, :cond_38
+    cmp-long v4, v10, v47
 
     .line 1503
     .line 1504
-    iput v11, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->I:F
+    if-lez v4, :cond_38
 
     .line 1505
     .line 1506
-    :cond_38
-    iget v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->Q:F
+    :cond_34
+    iput-wide v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->n0:J
 
     .line 1507
     .line 1508
-    iget-boolean v4, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->t1:Z
+    const/high16 v4, 0x3f800000    # 1.0f
 
     .line 1509
     .line 1510
-    if-eqz v4, :cond_39
+    iput v4, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->o0:F
 
     .line 1511
     .line 1512
-    const/high16 v5, 0x3f800000    # 1.0f
+    iget-object v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->P6:Lo9f;
 
     .line 1513
     .line 1514
-    goto :goto_25
+    if-nez v4, :cond_35
 
     .line 1515
-    :cond_39
-    const/4 v5, 0x0
-
     .line 1516
-    :goto_25
-    const v10, 0x3e3851ec    # 0.18f
+    new-instance v4, Lo9f;
 
     .line 1517
     .line 1518
-    .line 1519
-    invoke-static {v5, v2, v10, v2}, Lxf4;->z(FFFF)F
+    invoke-direct {v4}, Lo9f;-><init>()V
 
+    .line 1519
     .line 1520
     .line 1521
-    .line 1522
-    move-result v2
+    iput-object v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->P6:Lo9f;
 
+    .line 1522
     .line 1523
-    iput v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->Q:F
+    :cond_35
+    iget-object v10, v13, Ll72;->h:Lm11;
 
     .line 1524
     .line 1525
-    if-eqz v4, :cond_3a
+    if-nez v10, :cond_36
 
     .line 1526
     .line 1527
-    const/high16 v4, 0x3f800000    # 1.0f
+    new-instance v10, Lm11;
 
     .line 1528
     .line 1529
-    goto :goto_26
+    const/16 v11, 0x13
 
     .line 1530
-    :cond_3a
-    const/4 v4, 0x0
-
     .line 1531
-    :goto_26
-    sub-float/2addr v4, v2
+    invoke-direct {v10, v8, v13, v11}, Lm11;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 1532
-    invoke-static {v4}, Ljava/lang/Math;->abs(F)F
-
     .line 1533
     .line 1534
-    .line 1535
-    move-result v2
+    iput-object v10, v13, Ll72;->h:Lm11;
 
+    .line 1535
     .line 1536
-    cmpl-float v2, v2, v34
+    :cond_36
+    iput-wide v2, v4, Lo9f;->e:J
 
     .line 1537
     .line 1538
-    if-lez v2, :cond_3b
+    const/4 v10, 0x0
 
     .line 1539
-    .line 1540
-    invoke-virtual {v0}, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->invalidate()V
+    iput v10, v4, Lo9f;->c:F
 
+    .line 1540
     .line 1541
+    iput-wide v2, v4, Lo9f;->d:J
+
     .line 1542
     .line 1543
-    :cond_3b
-    iget-boolean v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->N:Z
+    const/4 v11, 0x0
 
     .line 1544
+    :goto_23
+    const/16 v10, 0xa0
+
     .line 1545
-    if-nez v2, :cond_3c
-
     .line 1546
+    if-ge v11, v10, :cond_37
+
     .line 1547
-    iget v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->Q:F
-
     .line 1548
-    .line 1549
-    const v4, 0x3f7d70a4    # 0.99f
+    iget-object v10, v4, Lo9f;->o:[Z
 
+    .line 1549
     .line 1550
+    const/16 v23, 0x0
+
     .line 1551
     .line 1552
-    cmpg-float v2, v2, v4
+    aput-boolean v23, v10, v11
 
     .line 1553
     .line 1554
-    if-gez v2, :cond_3c
+    add-int/lit8 v11, v11, 0x1
 
     .line 1555
     .line 1556
-    sget-object v2, Ld03;->g:Ld03;
+    goto :goto_23
 
     .line 1557
+    :cond_37
+    move-wide/from16 v10, v45
+
     .line 1558
-    iget v4, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->I:F
-
     .line 1559
+    iput-wide v10, v4, Lo9f;->u:J
+
     .line 1560
-    invoke-virtual {v2, v4}, Ld03;->getInterpolation(F)F
-
     .line 1561
-    .line 1562
-    .line 1563
-    move-result v2
+    const/4 v10, 0x0
 
+    .line 1562
+    iput v10, v4, Lo9f;->p:F
+
+    .line 1563
     .line 1564
-    iget v4, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->Q:F
+    :cond_38
+    iget-wide v10, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->m0:J
 
     .line 1565
     .line 1566
-    const/high16 v16, 0x3f800000    # 1.0f
+    sub-long v10, v2, v10
 
     .line 1567
     .line 1568
-    sub-float v4, v16, v4
+    long-to-float v4, v10
 
     .line 1569
+    const/4 v10, 0x0
+
     .line 1570
-    mul-float/2addr v4, v2
+    invoke-static {v10, v4}, Ljava/lang/Math;->max(FF)F
 
     .line 1571
-    invoke-virtual {v1}, Landroid/graphics/Canvas;->save()I
-
     .line 1572
     .line 1573
+    move-result v4
+
     .line 1574
-    move-result v2
+    const/high16 v11, 0x42480000    # 50.0f
 
     .line 1575
-    iget v5, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->V4:F
-
     .line 1576
-    .line 1577
-    mul-float v10, v43, v5
+    invoke-static {v11, v4}, Ljava/lang/Math;->min(FF)F
 
+    .line 1577
     .line 1578
     .line 1579
-    mul-float/2addr v10, v12
+    move-result v4
 
     .line 1580
-    mul-float v10, v10, v40
+    iget-object v11, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->m1:Lck3;
 
     .line 1581
     .line 1582
-    mul-float/2addr v10, v4
+    if-eqz v11, :cond_39
 
     .line 1583
-    const v5, 0x3f60c49c    # 0.878f
-
     .line 1584
+    invoke-virtual {v11}, Lck3;->o()Z
+
     .line 1585
     .line 1586
-    iget v11, v15, Lmh0;->t:F
-
     .line 1587
+    move-result v11
+
     .line 1588
-    const v13, 0x3fb33333    # 1.4f
+    if-eqz v11, :cond_39
 
     .line 1589
     .line 1590
-    .line 1591
-    invoke-static {v11, v13, v5, v10}, Leqb;->f(FFFF)F
+    iget-boolean v11, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->H1:Z
 
+    .line 1591
     .line 1592
+    if-nez v11, :cond_39
+
     .line 1593
     .line 1594
-    move-result v5
+    iget v11, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->o0:F
 
     .line 1595
-    iget v10, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->k5:I
-
     .line 1596
+    move-object/from16 v29, v7
+
     .line 1597
-    add-int v10, v18, v10
-
     .line 1598
-    .line 1599
-    int-to-float v10, v10
+    move/from16 v7, v39
 
+    .line 1599
     .line 1600
-    invoke-virtual {v1, v5, v5, v10, v3}, Landroid/graphics/Canvas;->scale(FFFF)V
+    invoke-static {v4, v7, v11, v10}, Ltc1;->v(FFFF)F
 
     .line 1601
     .line 1602
     .line 1603
-    iget v5, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->k5:I
+    move-result v4
 
     .line 1604
-    .line 1605
-    add-int v5, v18, v5
+    iput v4, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->o0:F
 
+    .line 1605
     .line 1606
+    goto :goto_24
+
     .line 1607
-    int-to-float v5, v5
+    :cond_39
+    move-object/from16 v29, v7
 
     .line 1608
-    iget-object v10, v15, Lmh0;->d:Landroid/graphics/Paint;
-
     .line 1609
-    .line 1610
-    invoke-virtual {v15, v5, v3, v1, v10}, Lmh0;->a(FFLandroid/graphics/Canvas;Landroid/graphics/Paint;)V
+    :goto_24
+    sget-object v4, Lb03;->g:Lb03;
 
+    .line 1610
     .line 1611
+    iget-wide v10, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->n0:J
+
     .line 1612
     .line 1613
-    invoke-virtual {v1, v2}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    sub-long v10, v2, v10
 
     .line 1614
     .line 1615
+    long-to-float v7, v10
+
     .line 1616
-    iget v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->V4:F
+    const/high16 v10, 0x43480000    # 200.0f
 
     .line 1617
     .line 1618
-    mul-float v10, v43, v2
+    div-float/2addr v7, v10
 
     .line 1619
+    invoke-static {v7}, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->c(F)F
+
     .line 1620
-    mul-float/2addr v10, v12
-
     .line 1621
-    mul-float v10, v10, v40
-
     .line 1622
+    move-result v7
+
     .line 1623
-    mul-float/2addr v10, v4
+    invoke-virtual {v4, v7}, Lb03;->getInterpolation(F)F
 
     .line 1624
-    const v2, 0x3f6d0e56    # 0.926f
-
     .line 1625
     .line 1626
+    move-result v4
+
     .line 1627
-    iget v4, v9, Lmh0;->t:F
+    invoke-static/range {v21 .. v21}, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->c(F)F
 
     .line 1628
     .line 1629
-    invoke-static {v4, v13, v2, v10}, Leqb;->f(FFFF)F
-
     .line 1630
+    move-result v7
+
     .line 1631
+    mul-float/2addr v7, v4
+
     .line 1632
-    move-result v2
+    iget v4, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->o0:F
 
     .line 1633
-    invoke-virtual {v1}, Landroid/graphics/Canvas;->save()I
-
     .line 1634
-    .line 1635
-    .line 1636
-    move-result v4
+    mul-float/2addr v7, v4
 
+    .line 1635
+    const/16 v26, 0x0
+
+    .line 1636
     .line 1637
-    iget v5, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->k5:I
+    cmpl-float v4, v7, v26
 
     .line 1638
     .line 1639
-    add-int v13, v18, v5
+    if-gtz v4, :cond_3a
 
     .line 1640
     .line 1641
-    int-to-float v5, v13
+    iget v4, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->l0:F
 
     .line 1642
-    invoke-virtual {v1, v2, v2, v5, v3}, Landroid/graphics/Canvas;->scale(FFFF)V
-
     .line 1643
+    cmpl-float v4, v4, v26
+
     .line 1644
     .line 1645
-    iget v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->k5:I
+    if-lez v4, :cond_3b
 
     .line 1646
     .line 1647
-    add-int v13, v18, v2
+    :cond_3a
+    invoke-virtual {v13}, Landroid/view/View;->invalidate()V
 
     .line 1648
     .line 1649
-    int-to-float v2, v13
-
     .line 1650
-    iget-object v5, v9, Lmh0;->d:Landroid/graphics/Paint;
+    :cond_3b
+    iput v7, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->l0:F
 
     .line 1651
     .line 1652
-    invoke-virtual {v9, v2, v3, v1, v5}, Lmh0;->a(FFLandroid/graphics/Canvas;Landroid/graphics/Paint;)V
+    iput-wide v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->m0:J
 
     .line 1653
     .line 1654
+    goto :goto_25
+
     .line 1655
-    invoke-virtual {v1, v4}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    :cond_3c
+    move-object/from16 v29, v7
 
     .line 1656
     .line 1657
-    .line 1658
-    :cond_3c
-    iget-boolean v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->i5:Z
+    iget v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->l0:F
 
+    .line 1658
     .line 1659
+    const/4 v10, 0x0
+
     .line 1660
-    if-eqz v2, :cond_3d
+    cmpl-float v2, v2, v10
 
     .line 1661
     .line 1662
-    iget v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->X4:F
+    if-lez v2, :cond_3d
 
     .line 1663
     .line 1664
-    const/high16 v16, 0x3f800000    # 1.0f
+    if-eqz v13, :cond_3d
 
     .line 1665
     .line 1666
-    cmpg-float v2, v2, v16
+    invoke-virtual {v13}, Landroid/view/View;->invalidate()V
 
     .line 1667
     .line 1668
-    if-gez v2, :cond_3d
-
     .line 1669
-    .line 1670
-    invoke-static/range {v28 .. v28}, Lnl;->M(F)I
+    :cond_3d
+    iput v10, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->l0:F
 
+    .line 1670
     .line 1671
+    const-wide/16 v10, 0x0
+
     .line 1672
     .line 1673
-    move-result v2
+    iput-wide v10, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->n0:J
 
     .line 1674
-    int-to-float v2, v2
-
     .line 1675
-    move/from16 v4, v39
+    :goto_25
+    invoke-static/range {v27 .. v27}, Lrdh;->e(I)Z
 
     .line 1676
     .line 1677
-    invoke-static {v4, v2}, Ljava/lang/Math;->max(FF)F
-
     .line 1678
-    .line 1679
-    .line 1680
     move-result v2
 
+    .line 1679
+    if-eqz v2, :cond_45
+
+    .line 1680
     .line 1681
-    move v9, v2
+    const/high16 v24, 0x3f800000    # 1.0f
 
     .line 1682
-    goto :goto_27
-
     .line 1683
-    :cond_3d
-    move/from16 v4, v39
+    cmpl-float v2, v41, v24
 
     .line 1684
     .line 1685
-    move v9, v4
+    if-eqz v2, :cond_45
 
     .line 1686
-    :goto_27
-    iget-boolean v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->N:Z
-
     .line 1687
-    .line 1688
-    if-nez v2, :cond_4a
+    const v30, 0x3ecccccd    # 0.4f
 
+    .line 1688
     .line 1689
     .line 1690
-    iget v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->E:I
+    cmpg-float v2, v35, v30
 
     .line 1691
     .line 1692
-    int-to-float v2, v2
+    if-ltz v2, :cond_3e
 
     .line 1693
-    mul-float v2, v2, v25
-
     .line 1694
-    .line 1695
-    float-to-int v2, v2
+    iget-boolean v2, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->H1:Z
 
+    .line 1695
     .line 1696
-    move-object/from16 v10, v38
+    if-eqz v2, :cond_45
 
     .line 1697
     .line 1698
-    invoke-virtual {v10, v2}, Landroid/graphics/Paint;->setAlpha(I)V
+    cmpl-float v2, v20, v37
 
     .line 1699
     .line 1700
+    if-lez v2, :cond_45
+
     .line 1701
-    iget v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->V4:F
-
     .line 1702
-    .line 1703
-    const/high16 v16, 0x3f800000    # 1.0f
-
-    .line 1704
-    .line 1705
-    cmpl-float v2, v2, v16
-
-    .line 1706
-    .line 1707
-    if-nez v2, :cond_49
-
-    .line 1708
-    .line 1709
-    iget v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->d5:F
-
-    .line 1710
-    .line 1711
-    const/16 v22, 0x0
-
-    .line 1712
-    .line 1713
-    cmpl-float v2, v2, v22
-
-    .line 1714
-    .line 1715
-    if-eqz v2, :cond_3e
-
-    .line 1716
-    .line 1717
-    iget-boolean v4, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->J1:Z
-
-    .line 1718
-    .line 1719
-    if-eqz v4, :cond_3e
-
-    .line 1720
-    .line 1721
-    iget-boolean v4, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->d1:Z
-
-    .line 1722
-    .line 1723
-    if-nez v4, :cond_3e
-
-    .line 1724
-    .line 1725
-    iget-object v4, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->i1:Lb39;
-
-    .line 1726
-    .line 1727
-    if-eqz v4, :cond_3e
-
-    .line 1728
-    .line 1729
-    iget-boolean v4, v4, Lb39;->S:Z
-
-    .line 1730
-    .line 1731
-    if-nez v4, :cond_3e
-
-    .line 1732
-    .line 1733
-    move/from16 v11, v41
-
-    .line 1734
-    .line 1735
-    goto :goto_28
-
-    .line 1736
     :cond_3e
-    move/from16 v11, v35
+    const/16 v26, 0x0
+
+    .line 1703
+    .line 1704
+    cmpl-float v2, v43, v26
+
+    .line 1705
+    .line 1706
+    if-lez v2, :cond_45
+
+    .line 1707
+    .line 1708
+    iget-boolean v2, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->l5:Z
+
+    .line 1709
+    .line 1710
+    if-nez v2, :cond_45
+
+    .line 1711
+    .line 1712
+    iget-boolean v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->M:Z
+
+    .line 1713
+    .line 1714
+    if-eqz v2, :cond_3f
+
+    .line 1715
+    .line 1716
+    iget v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->L:F
+
+    .line 1717
+    .line 1718
+    const/high16 v4, 0x3f800000    # 1.0f
+
+    .line 1719
+    .line 1720
+    cmpl-float v3, v2, v4
+
+    .line 1721
+    .line 1722
+    if-eqz v3, :cond_3f
+
+    .line 1723
+    .line 1724
+    add-float v2, v2, v16
+
+    .line 1725
+    .line 1726
+    iput v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->L:F
+
+    .line 1727
+    .line 1728
+    cmpl-float v2, v2, v4
+
+    .line 1729
+    .line 1730
+    if-lez v2, :cond_3f
+
+    .line 1731
+    .line 1732
+    iput v4, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->L:F
+
+    .line 1733
+    .line 1734
+    :cond_3f
+    iget v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->a0:F
+
+    .line 1735
+    .line 1736
+    iget-boolean v3, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->w1:Z
 
     .line 1737
     .line 1738
-    :goto_28
-    if-eqz v11, :cond_3f
+    if-eqz v3, :cond_40
 
     .line 1739
     .line 1740
-    iget v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->k5:I
+    const/high16 v4, 0x3f800000    # 1.0f
 
     .line 1741
     .line 1742
-    add-int v13, v18, v2
+    goto :goto_26
 
     .line 1743
+    :cond_40
+    const/4 v4, 0x0
+
     .line 1744
-    int-to-float v2, v13
+    :goto_26
+    const v7, 0x3e3851ec    # 0.18f
 
     .line 1745
-    move/from16 v4, v33
-
     .line 1746
     .line 1747
-    move-object/from16 v5, v42
+    invoke-static {v4, v2, v7, v2}, Lhb4;->A(FFFF)F
 
     .line 1748
     .line 1749
-    invoke-virtual/range {v0 .. v6}, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e(Landroid/graphics/Canvas;FFFLandroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
-
     .line 1750
+    move-result v2
+
     .line 1751
+    iput v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->a0:F
+
     .line 1752
-    move-object/from16 v48, v6
-
     .line 1753
-    .line 1754
-    move v6, v3
+    if-eqz v3, :cond_41
 
+    .line 1754
     .line 1755
-    move-object/from16 v3, v48
+    const/high16 v3, 0x3f800000    # 1.0f
 
     .line 1756
     .line 1757
-    move-object/from16 v25, v3
+    goto :goto_27
 
     .line 1758
+    :cond_41
+    const/4 v3, 0x0
+
     .line 1759
-    move-object/from16 v27, v8
+    :goto_27
+    sub-float/2addr v3, v2
 
     .line 1760
-    .line 1761
-    move/from16 v24, v11
+    invoke-static {v3}, Ljava/lang/Math;->abs(F)F
 
+    .line 1761
     .line 1762
     .line 1763
-    move/from16 v26, v12
+    move-result v2
 
     .line 1764
+    cmpl-float v2, v2, v37
+
     .line 1765
-    :goto_29
-    const/high16 v11, 0x3f800000    # 1.0f
-
     .line 1766
+    if-lez v2, :cond_42
+
     .line 1767
-    goto/16 :goto_2b
-
     .line 1768
+    invoke-virtual {v0}, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->invalidate()V
+
     .line 1769
-    :cond_3f
-    move-object v5, v6
-
     .line 1770
-    move v6, v3
-
     .line 1771
-    move-object v3, v5
+    :cond_42
+    if-eqz v18, :cond_44
 
     .line 1772
-    move/from16 v15, v32
-
     .line 1773
+    iget-boolean v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->Q:Z
+
     .line 1774
-    move-object/from16 v5, v42
-
     .line 1775
-    .line 1776
-    if-eqz v2, :cond_45
-
-    .line 1777
-    .line 1778
-    iget-boolean v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->d1:Z
-
-    .line 1779
-    .line 1780
     if-nez v2, :cond_44
 
-    .line 1781
-    .line 1782
-    iget v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e:F
+    .line 1776
+    .line 1777
+    sget-object v2, Lb03;->g:Lb03;
 
+    .line 1778
+    .line 1779
+    iget v3, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->L:F
+
+    .line 1780
+    .line 1781
+    invoke-virtual {v2, v3}, Lb03;->getInterpolation(F)F
+
+    .line 1782
     .line 1783
     .line 1784
-    const/16 v22, 0x0
+    move-result v2
 
     .line 1785
+    const/4 v4, 0x1
+
     .line 1786
-    cmpl-float v2, v2, v22
+    iput-boolean v4, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->T:Z
 
     .line 1787
     .line 1788
-    if-lez v2, :cond_44
+    iget v3, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->n5:I
 
     .line 1789
     .line 1790
-    iget-object v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->i1:Lb39;
+    add-int v3, v38, v3
 
     .line 1791
     .line 1792
-    if-eqz v2, :cond_44
+    int-to-float v3, v3
 
     .line 1793
+    iput v3, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->U:F
+
     .line 1794
-    iget-boolean v4, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->J1:Z
-
     .line 1795
+    iput v6, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->V:F
+
     .line 1796
-    if-eqz v4, :cond_40
-
     .line 1797
+    iget v3, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->Y4:F
+
     .line 1798
-    iget-boolean v4, v2, Lb39;->S:Z
-
     .line 1799
-    .line 1800
-    if-nez v4, :cond_44
+    mul-float v11, v20, v3
 
+    .line 1800
     .line 1801
+    mul-float/2addr v11, v12
+
     .line 1802
-    :cond_40
-    add-float v4, v6, v9
+    mul-float v11, v11, v43
 
     .line 1803
     .line 1804
-    sub-float v14, v6, v9
+    mul-float/2addr v11, v2
 
     .line 1805
+    iput v11, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->W:F
+
     .line 1806
-    iget v13, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->k5:I
-
     .line 1807
+    iget v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->L:F
+
     .line 1808
-    add-int v13, v18, v13
-
     .line 1809
-    .line 1810
-    int-to-float v13, v13
+    const/high16 v24, 0x3f800000    # 1.0f
 
+    .line 1810
     .line 1811
-    move-object/from16 v17, v2
+    cmpg-float v2, v2, v24
 
     .line 1812
     .line 1813
-    add-float v2, v13, v9
+    if-ltz v2, :cond_43
 
     .line 1814
     .line 1815
-    sub-float/2addr v13, v9
+    iget v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->l0:F
 
     .line 1816
-    invoke-virtual/range {v17 .. v17}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
     .line 1817
+    const/16 v26, 0x0
+
     .line 1818
     .line 1819
-    move-result-object v24
+    cmpl-float v2, v2, v26
 
     .line 1820
-    check-cast v24, Landroid/view/View;
-
     .line 1821
+    if-lez v2, :cond_45
+
     .line 1822
-    move-object/from16 v25, v3
-
     .line 1823
-    .line 1824
-    move/from16 v26, v12
+    :cond_43
+    invoke-virtual {v0}, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->invalidate()V
 
+    .line 1824
     .line 1825
     .line 1826
-    move/from16 v32, v15
+    goto :goto_28
 
     .line 1827
+    :cond_44
+    iget-boolean v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->Q:Z
+
     .line 1828
-    move-object/from16 v3, v24
-
     .line 1829
+    if-nez v2, :cond_45
+
     .line 1830
-    move/from16 v12, v35
-
     .line 1831
+    iget v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->a0:F
+
     .line 1832
-    move/from16 v24, v11
-
     .line 1833
+    const v3, 0x3f7d70a4    # 0.99f
+
     .line 1834
-    move v11, v12
-
     .line 1835
-    :goto_2a
-    invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
     .line 1836
+    cmpg-float v2, v2, v3
+
     .line 1837
     .line 1838
-    move-result-object v15
+    if-gez v2, :cond_45
 
     .line 1839
-    if-eq v3, v15, :cond_41
-
     .line 1840
-    .line 1841
-    int-to-float v11, v11
+    sget-object v2, Lb03;->g:Lb03;
 
+    .line 1841
     .line 1842
-    invoke-virtual {v3}, Landroid/view/View;->getY()F
+    iget v3, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->L:F
 
     .line 1843
     .line 1844
+    invoke-virtual {v2, v3}, Lb03;->getInterpolation(F)F
+
     .line 1845
-    move-result v15
-
     .line 1846
-    add-float/2addr v15, v11
-
     .line 1847
-    float-to-int v11, v15
+    move-result v2
 
     .line 1848
-    int-to-float v12, v12
+    iget v3, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->a0:F
 
     .line 1849
-    invoke-virtual {v3}, Landroid/view/View;->getX()F
-
     .line 1850
+    const/high16 v24, 0x3f800000    # 1.0f
+
     .line 1851
     .line 1852
-    move-result v15
+    sub-float v11, v24, v3
 
     .line 1853
-    add-float/2addr v15, v12
-
     .line 1854
-    float-to-int v12, v15
+    mul-float/2addr v11, v2
 
     .line 1855
-    invoke-virtual {v3}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    invoke-virtual {v1}, Landroid/graphics/Canvas;->save()I
 
     .line 1856
     .line 1857
     .line 1858
-    move-result-object v3
+    move-result v2
 
     .line 1859
-    check-cast v3, Landroid/view/View;
+    iget v3, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->Y4:F
 
     .line 1860
     .line 1861
-    goto :goto_2a
+    mul-float v3, v3, v20
 
     .line 1862
-    :cond_41
-    invoke-virtual/range {v17 .. v17}, Landroid/view/View;->getY()F
-
     .line 1863
-    .line 1864
-    .line 1865
-    move-result v3
+    mul-float/2addr v3, v12
 
+    .line 1864
+    mul-float v3, v3, v43
+
+    .line 1865
     .line 1866
-    int-to-float v11, v11
+    mul-float/2addr v3, v11
 
     .line 1867
-    add-float/2addr v3, v11
+    const v4, 0x3f60c49c    # 0.878f
 
     .line 1868
-    invoke-virtual {v0}, Landroid/view/View;->getY()F
-
     .line 1869
     .line 1870
-    .line 1871
-    move-result v15
+    iget v7, v14, Lmi0;->t:F
 
+    .line 1871
     .line 1872
-    sub-float/2addr v3, v15
+    const v10, 0x3fb33333    # 1.4f
 
     .line 1873
-    invoke-virtual/range {v17 .. v17}, Landroid/view/View;->getY()F
-
     .line 1874
     .line 1875
+    invoke-static {v7, v10, v4, v3}, Llbb;->A(FFFF)F
+
     .line 1876
-    move-result v15
-
     .line 1877
-    move/from16 v27, v11
-
     .line 1878
+    move-result v3
+
     .line 1879
-    invoke-virtual/range {v17 .. v17}, Landroid/view/View;->getMeasuredHeight()I
+    iget v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->n5:I
 
     .line 1880
     .line 1881
-    .line 1882
-    move-result v11
+    add-int v4, v38, v4
 
+    .line 1882
     .line 1883
-    int-to-float v11, v11
+    int-to-float v4, v4
 
     .line 1884
-    add-float/2addr v15, v11
+    invoke-virtual {v1, v3, v3, v4, v6}, Landroid/graphics/Canvas;->scale(FFFF)V
 
     .line 1885
-    add-float v15, v15, v27
-
     .line 1886
     .line 1887
-    invoke-virtual {v0}, Landroid/view/View;->getY()F
+    iget v3, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->n5:I
 
     .line 1888
     .line 1889
-    .line 1890
-    move-result v11
+    add-int v3, v38, v3
 
+    .line 1890
     .line 1891
-    sub-float/2addr v15, v11
+    int-to-float v3, v3
 
     .line 1892
-    invoke-virtual/range {v17 .. v17}, Landroid/view/View;->getX()F
+    iget-object v4, v14, Lmi0;->d:Landroid/graphics/Paint;
 
     .line 1893
     .line 1894
+    invoke-virtual {v14, v3, v6, v1, v4}, Lmi0;->a(FFLandroid/graphics/Canvas;Landroid/graphics/Paint;)V
+
     .line 1895
-    move-result v11
-
     .line 1896
-    move/from16 v27, v11
-
     .line 1897
-    .line 1898
-    invoke-virtual/range {v17 .. v17}, Landroid/view/View;->getMeasuredWidth()I
+    invoke-virtual {v1, v2}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
+    .line 1898
     .line 1899
     .line 1900
-    .line 1901
-    move-result v11
+    iget v2, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->Y4:F
 
+    .line 1901
     .line 1902
-    int-to-float v11, v11
+    mul-float v2, v2, v20
 
     .line 1903
-    add-float v11, v27, v11
-
     .line 1904
+    mul-float/2addr v2, v12
+
     .line 1905
-    int-to-float v12, v12
+    mul-float v2, v2, v43
 
     .line 1906
-    add-float/2addr v11, v12
-
     .line 1907
-    invoke-virtual {v0}, Landroid/view/View;->getX()F
+    mul-float/2addr v2, v11
 
     .line 1908
+    const v3, 0x3f6d0e56    # 0.926f
+
     .line 1909
     .line 1910
-    move-result v27
-
     .line 1911
-    sub-float v11, v11, v27
+    iget v4, v15, Lmi0;->t:F
 
     .line 1912
     .line 1913
-    move/from16 v27, v11
+    const v10, 0x3fb33333    # 1.4f
 
     .line 1914
     .line 1915
-    iget v11, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->J:F
-
     .line 1916
-    .line 1917
-    sub-float v11, v27, v11
+    invoke-static {v4, v10, v3, v2}, Llbb;->A(FFFF)F
 
+    .line 1917
     .line 1918
     .line 1919
-    invoke-virtual/range {v17 .. v17}, Landroid/view/View;->getX()F
+    move-result v2
 
     .line 1920
+    invoke-virtual {v1}, Landroid/graphics/Canvas;->save()I
+
     .line 1921
     .line 1922
-    move-result v27
-
     .line 1923
-    add-float v27, v27, v12
+    move-result v3
 
     .line 1924
-    .line 1925
-    invoke-virtual {v0}, Landroid/view/View;->getX()F
+    iget v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->n5:I
 
+    .line 1925
     .line 1926
+    add-int v4, v38, v4
+
     .line 1927
     .line 1928
-    move-result v12
+    int-to-float v4, v4
 
     .line 1929
-    sub-float v27, v27, v12
+    invoke-virtual {v1, v2, v2, v4, v6}, Landroid/graphics/Canvas;->scale(FFFF)V
 
     .line 1930
     .line 1931
-    iget v12, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->J:F
-
     .line 1932
+    iget v2, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->n5:I
+
     .line 1933
-    add-float v12, v27, v12
-
     .line 1934
-    .line 1935
-    move-object/from16 v27, v8
+    add-int v2, v38, v2
 
+    .line 1935
     .line 1936
+    int-to-float v2, v2
+
     .line 1937
-    iget-boolean v8, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->d1:Z
+    iget-object v4, v15, Lmi0;->d:Landroid/graphics/Paint;
 
     .line 1938
     .line 1939
-    if-nez v8, :cond_42
+    invoke-virtual {v15, v2, v6, v1, v4}, Lmi0;->a(FFLandroid/graphics/Canvas;Landroid/graphics/Paint;)V
 
     .line 1940
     .line 1941
-    invoke-virtual/range {v17 .. v17}, Landroid/view/View;->getMeasuredHeight()I
-
     .line 1942
+    invoke-virtual {v1, v3}, Landroid/graphics/Canvas;->restoreToCount(I)V
+
     .line 1943
     .line 1944
-    :cond_42
-    iget v8, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e:F
-
     .line 1945
-    .line 1946
-    invoke-static {v14, v3, v8}, Lnl;->U1(FFF)F
+    :cond_45
+    :goto_28
+    iget-boolean v2, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->l5:Z
 
+    .line 1946
     .line 1947
+    if-eqz v2, :cond_46
+
     .line 1948
     .line 1949
-    move-result v3
+    iget v2, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->a5:F
 
     .line 1950
-    iget v8, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e:F
-
     .line 1951
-    .line 1952
-    invoke-static {v4, v15, v8}, Lnl;->U1(FFF)F
+    const/high16 v24, 0x3f800000    # 1.0f
 
+    .line 1952
     .line 1953
+    cmpg-float v2, v2, v24
+
     .line 1954
     .line 1955
-    move-result v4
+    if-gez v2, :cond_46
 
     .line 1956
-    iget v8, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e:F
-
     .line 1957
-    .line 1958
-    invoke-static {v13, v12, v8}, Lnl;->U1(FFF)F
+    invoke-static/range {v31 .. v31}, Lgm;->M(F)I
 
+    .line 1958
     .line 1959
     .line 1960
+    move-result v2
+
     .line 1961
-    move-result v8
+    int-to-float v2, v2
 
     .line 1962
-    iget v12, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e:F
+    invoke-static {v5, v2}, Ljava/lang/Math;->max(FF)F
 
     .line 1963
     .line 1964
-    invoke-static {v2, v11, v12}, Lnl;->U1(FFF)F
-
     .line 1965
+    move-result v5
+
     .line 1966
+    :cond_46
+    move v7, v5
+
     .line 1967
-    move-result v2
+    iget-boolean v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->Q:Z
 
     .line 1968
-    iget-object v11, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->w:Landroid/graphics/RectF;
-
     .line 1969
-    .line 1970
-    invoke-virtual {v11, v8, v3, v2, v4}, Landroid/graphics/RectF;->set(FFFF)V
+    if-nez v2, :cond_53
 
+    .line 1970
     .line 1971
+    iget v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->H:I
+
     .line 1972
     .line 1973
-    iget-boolean v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->J1:Z
+    int-to-float v2, v2
 
     .line 1974
-    .line 1975
-    if-eqz v2, :cond_43
+    mul-float v2, v2, v36
 
+    .line 1975
     .line 1976
+    float-to-int v2, v2
+
     .line 1977
-    move-object/from16 v2, v31
+    move-object/from16 v10, v42
 
     .line 1978
     .line 1979
-    invoke-virtual {v0, v2}, Landroid/view/View;->getLocationInWindow([I)V
+    invoke-virtual {v10, v2}, Landroid/graphics/Paint;->setAlpha(I)V
 
     .line 1980
     .line 1981
     .line 1982
-    iget-object v3, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->i1:Lb39;
+    iget v2, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->Y4:F
 
     .line 1983
     .line 1984
-    move-object/from16 v4, v21
+    const/high16 v24, 0x3f800000    # 1.0f
 
     .line 1985
     .line 1986
-    invoke-virtual {v3, v4}, Landroid/view/View;->getLocationInWindow([I)V
+    cmpl-float v2, v2, v24
 
     .line 1987
     .line 1988
+    if-nez v2, :cond_52
+
     .line 1989
-    aget v3, v2, v35
-
     .line 1990
+    iget v2, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->g5:F
+
     .line 1991
-    aget v8, v4, v35
-
     .line 1992
-    .line 1993
-    sub-int/2addr v3, v8
+    const/16 v26, 0x0
 
+    .line 1993
     .line 1994
-    int-to-float v3, v3
+    cmpl-float v2, v2, v26
 
     .line 1995
-    aget v2, v2, v41
-
     .line 1996
+    if-eqz v2, :cond_47
+
     .line 1997
-    aget v4, v4, v41
-
     .line 1998
-    .line 1999
-    sub-int/2addr v2, v4
+    iget-boolean v3, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->M1:Z
 
+    .line 1999
     .line 2000
-    int-to-float v2, v2
+    if-eqz v3, :cond_47
 
     .line 2001
-    invoke-virtual {v11, v3, v2}, Landroid/graphics/RectF;->offset(FF)V
-
     .line 2002
+    iget-boolean v3, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->g1:Z
+
     .line 2003
     .line 2004
-    iget-object v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->i1:Lb39;
+    if-nez v3, :cond_47
 
     .line 2005
     .line 2006
-    iget v3, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e:F
+    iget-object v3, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->l1:Lj49;
 
     .line 2007
     .line 2008
-    iget-object v4, v2, Lb39;->Q:Landroid/graphics/RectF;
+    if-eqz v3, :cond_47
 
     .line 2009
     .line 2010
-    invoke-virtual {v4, v11}, Landroid/graphics/RectF;->set(Landroid/graphics/RectF;)V
+    iget-boolean v3, v3, Lj49;->V:Z
 
     .line 2011
     .line 2012
-    .line 2013
-    iput v3, v2, Lb39;->R:F
+    if-nez v3, :cond_47
 
+    .line 2013
     .line 2014
+    const/4 v11, 0x1
+
     .line 2015
-    invoke-virtual {v2}, Landroid/view/View;->invalidate()V
+    goto :goto_29
 
     .line 2016
+    :cond_47
+    const/4 v11, 0x0
+
     .line 2017
+    :goto_29
+    if-eqz v11, :cond_48
+
     .line 2018
-    goto/16 :goto_29
-
     .line 2019
+    iget v2, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->n5:I
+
     .line 2020
-    :cond_43
-    iget-object v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->i1:Lb39;
-
     .line 2021
-    .line 2022
-    iget v3, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e:F
+    add-int v2, v38, v2
 
+    .line 2022
     .line 2023
+    int-to-float v2, v2
+
     .line 2024
-    invoke-virtual {v2, v1, v11, v3}, Lb39;->a(Landroid/graphics/Canvas;Landroid/graphics/RectF;F)V
+    move v3, v6
 
     .line 2025
+    move/from16 v4, v17
+
     .line 2026
     .line 2027
-    goto/16 :goto_29
+    move-object/from16 v5, v29
 
     .line 2028
     .line 2029
-    :cond_44
-    move-object/from16 v25, v3
+    move-object/from16 v6, v44
 
     .line 2030
     .line 2031
-    move-object/from16 v27, v8
+    invoke-virtual/range {v0 .. v6}, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e(Landroid/graphics/Canvas;FFFLandroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
 
     .line 2032
     .line 2033
-    move/from16 v24, v11
-
     .line 2034
-    .line 2035
-    move/from16 v26, v12
+    move-object/from16 v49, v6
 
+    .line 2035
     .line 2036
+    move v6, v3
+
     .line 2037
-    move/from16 v32, v15
+    move-object/from16 v3, v49
 
     .line 2038
     .line 2039
-    iget v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->k5:I
+    move-object/from16 v44, v3
 
     .line 2040
     .line 2041
-    add-int v13, v18, v2
+    move-object/from16 v21, v9
 
     .line 2042
     .line 2043
-    int-to-float v2, v13
+    move/from16 v18, v11
 
     .line 2044
-    iget v3, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e:F
-
     .line 2045
+    move/from16 v17, v12
+
     .line 2046
-    const/high16 v11, 0x3f800000    # 1.0f
-
     .line 2047
+    :goto_2a
+    const/high16 v4, 0x3f800000    # 1.0f
+
     .line 2048
-    sub-float v12, v11, v3
-
     .line 2049
-    .line 2050
-    mul-float/2addr v12, v9
+    goto/16 :goto_2c
 
+    .line 2050
     .line 2051
-    invoke-virtual {v1, v2, v6, v12, v10}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+    :cond_48
+    move/from16 v15, v28
 
     .line 2052
     .line 2053
-    .line 2054
-    goto :goto_2b
+    move-object/from16 v5, v29
 
+    .line 2054
     .line 2055
-    :cond_45
-    move-object/from16 v25, v3
+    move/from16 v13, v38
 
     .line 2056
     .line 2057
-    move-object/from16 v27, v8
+    move-object/from16 v3, v44
 
     .line 2058
     .line 2059
-    move/from16 v24, v11
+    if-eqz v2, :cond_4e
 
     .line 2060
     .line 2061
-    move/from16 v26, v12
+    iget-boolean v2, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->g1:Z
 
     .line 2062
     .line 2063
-    move/from16 v32, v15
+    if-nez v2, :cond_4d
 
     .line 2064
     .line 2065
-    const/high16 v11, 0x3f800000    # 1.0f
+    iget v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e:F
 
     .line 2066
     .line 2067
-    iget v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->k5:I
+    const/16 v26, 0x0
 
     .line 2068
     .line 2069
-    add-int v13, v18, v2
+    cmpl-float v2, v2, v26
 
     .line 2070
     .line 2071
-    int-to-float v2, v13
+    if-lez v2, :cond_4d
 
     .line 2072
-    invoke-virtual {v1, v2, v6, v9, v10}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
-
     .line 2073
+    iget-object v2, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->l1:Lj49;
+
     .line 2074
     .line 2075
-    :goto_2b
-    if-nez v24, :cond_48
+    if-eqz v2, :cond_4d
 
     .line 2076
     .line 2077
-    invoke-virtual {v1}, Landroid/graphics/Canvas;->save()I
+    iget-boolean v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->M1:Z
 
     .line 2078
     .line 2079
-    .line 2080
-    move-result v8
+    if-eqz v4, :cond_49
 
+    .line 2080
     .line 2081
-    sub-float v12, v11, v20
+    iget-boolean v4, v2, Lj49;->V:Z
 
     .line 2082
     .line 2083
-    iget v2, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->k5:I
+    if-nez v4, :cond_4d
 
     .line 2084
     .line 2085
-    int-to-float v2, v2
+    :cond_49
+    add-float v4, v6, v7
 
     .line 2086
-    const/4 v15, 0x0
-
     .line 2087
-    invoke-virtual {v1, v2, v15}, Landroid/graphics/Canvas;->translate(FF)V
+    sub-float v14, v6, v7
 
     .line 2088
     .line 2089
-    .line 2090
-    invoke-static/range {v28 .. v28}, Lnl;->M(F)I
+    move-object/from16 v16, v2
 
+    .line 2090
     .line 2091
+    iget v2, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->n5:I
+
     .line 2092
     .line 2093
-    move-result v2
+    add-int/2addr v2, v13
 
     .line 2094
     int-to-float v2, v2
 
     .line 2095
-    sub-float v2, v9, v2
+    move/from16 v17, v2
 
     .line 2096
     .line 2097
-    invoke-static/range {v28 .. v28}, Lnl;->M(F)I
+    add-float v2, v17, v7
 
     .line 2098
     .line 2099
-    .line 2100
-    move-result v3
+    move-object/from16 v44, v3
 
+    .line 2100
     .line 2101
-    int-to-float v3, v3
+    sub-float v3, v17, v7
 
     .line 2102
-    sub-float v15, v30, v3
-
     .line 2103
-    .line 2104
-    invoke-static {v11, v15}, Ljava/lang/Math;->max(FF)F
+    invoke-virtual/range {v16 .. v16}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
+    .line 2104
     .line 2105
     .line 2106
+    move-result-object v17
+
     .line 2107
-    move-result v3
+    check-cast v17, Landroid/view/View;
 
     .line 2108
-    div-float/2addr v2, v3
-
     .line 2109
-    invoke-static {v2}, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->c(F)F
+    move/from16 v18, v11
 
     .line 2110
     .line 2111
-    .line 2112
-    move-result v2
+    move/from16 v38, v13
 
+    .line 2112
     .line 2113
-    iput v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->d0:F
+    move/from16 v28, v15
 
     .line 2114
     .line 2115
-    move/from16 v15, v37
+    move-object/from16 v11, v17
 
     .line 2116
     .line 2117
-    const/high16 v2, 0x437f0000    # 255.0f
+    const/4 v13, 0x0
 
     .line 2118
+    move/from16 v17, v12
+
     .line 2119
-    invoke-static {v11, v15, v12, v2}, Lxf4;->y(FFFF)F
-
     .line 2120
+    const/4 v12, 0x0
+
     .line 2121
+    :goto_2b
+    invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
     .line 2122
-    move-result v3
-
     .line 2123
-    float-to-int v2, v3
-
     .line 2124
-    iget v3, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->d5:F
+    move-result-object v15
 
     .line 2125
-    .line 2126
-    const/16 v22, 0x0
+    if-eq v11, v15, :cond_4a
 
+    .line 2126
     .line 2127
+    int-to-float v13, v13
+
     .line 2128
-    cmpl-float v3, v3, v22
+    invoke-virtual {v11}, Landroid/view/View;->getY()F
 
     .line 2129
     .line 2130
-    if-eqz v3, :cond_46
-
     .line 2131
+    move-result v15
+
     .line 2132
-    iget-object v3, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->F4:Landroid/graphics/drawable/Drawable;
+    add-float/2addr v15, v13
 
     .line 2133
+    float-to-int v13, v15
+
     .line 2134
-    if-ne v5, v3, :cond_46
+    int-to-float v12, v12
 
     .line 2135
-    .line 2136
-    iget-boolean v3, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->J1:Z
+    invoke-virtual {v11}, Landroid/view/View;->getX()F
 
+    .line 2136
     .line 2137
     .line 2138
-    if-eqz v3, :cond_46
+    move-result v15
 
     .line 2139
+    add-float/2addr v15, v12
+
     .line 2140
-    move-object/from16 v3, v23
+    float-to-int v12, v15
 
     .line 2141
-    .line 2142
-    invoke-virtual {v7, v3}, Lorg/telegram/ui/Components/ChatActivityEnterView;->H0([F)Z
+    invoke-virtual {v11}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
+    .line 2142
     .line 2143
     .line 2144
+    move-result-object v11
+
     .line 2145
-    move-result v4
+    check-cast v11, Landroid/view/View;
 
     .line 2146
-    if-eqz v4, :cond_46
-
     .line 2147
+    goto :goto_2b
+
     .line 2148
-    iget-object v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->c0:[I
+    :cond_4a
+    invoke-virtual/range {v16 .. v16}, Landroid/view/View;->getY()F
 
     .line 2149
     .line 2150
-    invoke-virtual {v0, v2}, Landroid/view/View;->getLocationInWindow([I)V
-
     .line 2151
-    .line 2152
-    .line 2153
-    invoke-virtual {v5}, Landroid/graphics/drawable/Drawable;->getIntrinsicWidth()I
-
-    .line 2154
-    .line 2155
-    .line 2156
-    move-result v4
-
-    .line 2157
-    invoke-virtual {v5}, Landroid/graphics/drawable/Drawable;->getIntrinsicHeight()I
-
-    .line 2158
-    .line 2159
-    .line 2160
     move-result v11
 
-    .line 2161
-    const/4 v13, 0x3
+    .line 2152
+    int-to-float v13, v13
 
+    .line 2153
+    add-float/2addr v11, v13
+
+    .line 2154
+    invoke-virtual {v0}, Landroid/view/View;->getY()F
+
+    .line 2155
+    .line 2156
+    .line 2157
+    move-result v15
+
+    .line 2158
+    sub-float/2addr v11, v15
+
+    .line 2159
+    invoke-virtual/range {v16 .. v16}, Landroid/view/View;->getY()F
+
+    .line 2160
+    .line 2161
     .line 2162
-    aget v13, v3, v13
+    move-result v15
 
     .line 2163
+    move/from16 v20, v13
+
     .line 2164
-    aget v14, v2, v35
-
     .line 2165
+    invoke-virtual/range {v16 .. v16}, Landroid/view/View;->getMeasuredHeight()I
+
     .line 2166
-    int-to-float v14, v14
-
     .line 2167
-    sub-float/2addr v13, v14
-
     .line 2168
-    iget v14, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->k5:I
+    move-result v13
 
     .line 2169
+    int-to-float v13, v13
+
     .line 2170
-    int-to-float v14, v14
+    add-float/2addr v15, v13
 
     .line 2171
-    sub-float/2addr v13, v14
+    add-float v15, v15, v20
 
     .line 2172
-    const/4 v14, 0x4
-
     .line 2173
-    aget v3, v3, v14
+    invoke-virtual {v0}, Landroid/view/View;->getY()F
 
     .line 2174
     .line 2175
-    aget v2, v2, v41
-
     .line 2176
+    move-result v13
+
     .line 2177
-    int-to-float v2, v2
+    sub-float/2addr v15, v13
 
     .line 2178
-    sub-float/2addr v3, v2
+    invoke-virtual/range {v16 .. v16}, Landroid/view/View;->getX()F
 
     .line 2179
-    move-object/from16 v2, v27
-
     .line 2180
     .line 2181
-    iget v14, v2, Landroid/graphics/Rect;->left:I
+    move-result v13
 
     .line 2182
-    .line 2183
-    int-to-float v14, v14
+    move/from16 v20, v13
 
+    .line 2183
     .line 2184
-    iget v2, v2, Landroid/graphics/Rect;->top:I
+    invoke-virtual/range {v16 .. v16}, Landroid/view/View;->getMeasuredWidth()I
 
     .line 2185
     .line 2186
-    int-to-float v2, v2
-
     .line 2187
-    move/from16 v15, v32
+    move-result v13
 
     .line 2188
+    int-to-float v13, v13
+
     .line 2189
-    invoke-static {v14, v13, v15}, Lnl;->U1(FFF)F
+    add-float v13, v20, v13
 
     .line 2190
     .line 2191
+    int-to-float v12, v12
+
     .line 2192
-    move-result v13
+    add-float/2addr v13, v12
 
     .line 2193
-    invoke-static {v13}, Ljava/lang/Math;->round(F)I
+    invoke-virtual {v0}, Landroid/view/View;->getX()F
 
     .line 2194
     .line 2195
     .line 2196
-    move-result v13
+    move-result v20
 
     .line 2197
-    invoke-static {v2, v3, v15}, Lnl;->U1(FFF)F
+    sub-float v13, v13, v20
 
     .line 2198
     .line 2199
-    .line 2200
-    move-result v2
+    move/from16 v20, v12
 
+    .line 2200
     .line 2201
-    invoke-static {v2}, Ljava/lang/Math;->round(F)I
+    iget v12, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->M:F
 
     .line 2202
     .line 2203
+    sub-float/2addr v13, v12
+
     .line 2204
-    move-result v2
+    invoke-virtual/range {v16 .. v16}, Landroid/view/View;->getX()F
 
     .line 2205
-    add-int/2addr v4, v13
-
     .line 2206
-    add-int/2addr v11, v2
-
     .line 2207
-    invoke-virtual {v5, v13, v2, v4, v11}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
+    move-result v12
 
     .line 2208
+    add-float v12, v12, v20
+
     .line 2209
     .line 2210
-    move/from16 v2, v26
+    invoke-virtual {v0}, Landroid/view/View;->getX()F
 
     .line 2211
     .line 2212
-    iput v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->d0:F
-
     .line 2213
+    move-result v20
+
     .line 2214
-    const/high16 v19, 0x437f0000    # 255.0f
+    sub-float v12, v12, v20
 
     .line 2215
     .line 2216
-    mul-float v12, v12, v19
+    move/from16 v20, v12
 
     .line 2217
     .line 2218
-    float-to-int v2, v12
+    iget v12, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->M:F
 
     .line 2219
-    :cond_46
-    iget v3, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->Q:F
-
     .line 2220
+    add-float v12, v20, v12
+
     .line 2221
-    cmpl-float v4, v3, v34
-
     .line 2222
+    move-object/from16 v21, v9
+
     .line 2223
-    if-lez v4, :cond_47
-
     .line 2224
+    iget-boolean v9, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->g1:Z
+
     .line 2225
-    iget v4, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->d5:F
-
     .line 2226
+    if-nez v9, :cond_4b
+
     .line 2227
-    const/16 v22, 0x0
-
     .line 2228
-    .line 2229
-    cmpl-float v4, v4, v22
+    invoke-virtual/range {v16 .. v16}, Landroid/view/View;->getMeasuredHeight()I
 
+    .line 2229
     .line 2230
     .line 2231
-    if-nez v4, :cond_47
+    :cond_4b
+    iget v9, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e:F
 
     .line 2232
     .line 2233
-    iget v4, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->f:F
+    invoke-static {v14, v11, v9}, Lgm;->W1(FFF)F
 
     .line 2234
     .line 2235
-    int-to-float v11, v2
-
     .line 2236
-    const/high16 v13, 0x3f800000    # 1.0f
+    move-result v9
 
     .line 2237
+    iget v11, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e:F
+
     .line 2238
-    sub-float v12, v13, v3
-
     .line 2239
+    invoke-static {v4, v15, v11}, Lgm;->W1(FFF)F
+
     .line 2240
-    mul-float/2addr v12, v11
-
     .line 2241
-    float-to-int v2, v12
-
     .line 2242
-    move-object v3, v5
+    move-result v4
 
     .line 2243
-    move v5, v2
+    iget v11, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e:F
 
     .line 2244
-    move-object v2, v3
-
     .line 2245
-    move-object/from16 v3, v25
+    invoke-static {v3, v12, v11}, Lgm;->W1(FFF)F
 
     .line 2246
     .line 2247
-    invoke-virtual/range {v0 .. v5}, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->d(Landroid/graphics/Canvas;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;FI)V
-
     .line 2248
-    .line 2249
-    .line 2250
-    move-object v5, v2
+    move-result v3
 
+    .line 2249
+    iget v11, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e:F
+
+    .line 2250
     .line 2251
-    const/high16 v2, 0x40d00000    # 6.5f
+    invoke-static {v2, v13, v11}, Lgm;->W1(FFF)F
 
     .line 2252
     .line 2253
-    invoke-static {v2}, Lnl;->O(F)F
-
     .line 2254
-    .line 2255
-    .line 2256
     move-result v2
 
+    .line 2255
+    iget-object v11, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->w:Landroid/graphics/RectF;
+
+    .line 2256
     .line 2257
-    iget v4, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->Q:F
+    invoke-virtual {v11, v3, v9, v2, v4}, Landroid/graphics/RectF;->set(FFFF)V
 
     .line 2258
     .line 2259
-    const v15, 0x3f19999a    # 0.6f
-
     .line 2260
+    iget-boolean v2, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->M1:Z
+
     .line 2261
     .line 2262
-    invoke-static {v15, v13, v4}, Lnl;->U1(FFF)F
+    if-eqz v2, :cond_4c
 
     .line 2263
     .line 2264
-    .line 2265
-    move-result v4
+    move-object/from16 v2, v34
 
+    .line 2265
     .line 2266
-    mul-float/2addr v4, v2
+    invoke-virtual {v0, v2}, Landroid/view/View;->getLocationInWindow([I)V
 
     .line 2267
-    const/4 v2, -0x1
-
     .line 2268
-    iget-object v12, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->R:Landroid/graphics/Paint;
-
     .line 2269
-    .line 2270
-    invoke-virtual {v12, v2}, Landroid/graphics/Paint;->setColor(I)V
+    iget-object v3, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->l1:Lj49;
 
+    .line 2270
     .line 2271
+    move-object/from16 v4, v25
+
     .line 2272
     .line 2273
-    iget v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->Q:F
+    invoke-virtual {v3, v4}, Landroid/view/View;->getLocationInWindow([I)V
 
     .line 2274
     .line 2275
-    mul-float/2addr v11, v2
-
     .line 2276
-    float-to-int v2, v11
+    const/16 v23, 0x0
 
     .line 2277
-    invoke-virtual {v12, v2}, Landroid/graphics/Paint;->setAlpha(I)V
-
     .line 2278
+    aget v3, v2, v23
+
     .line 2279
     .line 2280
-    sget-object v2, Lnl;->P:Landroid/graphics/RectF;
+    aget v9, v4, v23
 
     .line 2281
     .line 2282
-    move/from16 v11, v18
+    sub-int/2addr v3, v9
 
     .line 2283
+    int-to-float v3, v3
+
     .line 2284
-    int-to-float v13, v11
+    const/16 v22, 0x1
 
     .line 2285
-    sub-float v14, v13, v4
-
     .line 2286
+    aget v2, v2, v22
+
     .line 2287
-    sub-float v15, v6, v4
-
     .line 2288
-    .line 2289
-    add-float/2addr v13, v4
+    aget v4, v4, v22
 
+    .line 2289
     .line 2290
-    add-float/2addr v4, v6
+    sub-int/2addr v2, v4
 
     .line 2291
-    invoke-virtual {v2, v14, v15, v13, v4}, Landroid/graphics/RectF;->set(FFFF)V
+    int-to-float v2, v2
 
     .line 2292
+    invoke-virtual {v11, v3, v2}, Landroid/graphics/RectF;->offset(FF)V
+
     .line 2293
     .line 2294
-    const/high16 v4, 0x40400000    # 3.0f
-
     .line 2295
-    .line 2296
-    invoke-static {v4}, Lnl;->O(F)F
+    iget-object v2, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->l1:Lj49;
 
+    .line 2296
     .line 2297
+    iget v3, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e:F
+
     .line 2298
     .line 2299
-    move-result v13
+    iget-object v4, v2, Lj49;->T:Landroid/graphics/RectF;
 
     .line 2300
-    invoke-static {v4}, Lnl;->O(F)F
-
     .line 2301
+    invoke-virtual {v4, v11}, Landroid/graphics/RectF;->set(Landroid/graphics/RectF;)V
+
     .line 2302
     .line 2303
-    move-result v4
-
     .line 2304
-    invoke-virtual {v1, v2, v13, v4, v12}, Landroid/graphics/Canvas;->drawRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Paint;)V
+    iput v3, v2, Lj49;->U:F
 
     .line 2305
     .line 2306
+    invoke-virtual {v2}, Landroid/view/View;->invalidate()V
+
     .line 2307
-    move-object v2, v5
-
     .line 2308
-    goto :goto_2c
-
     .line 2309
-    :cond_47
-    move/from16 v11, v18
+    goto/16 :goto_2a
 
     .line 2310
     .line 2311
-    move-object/from16 v3, v25
+    :cond_4c
+    iget-object v2, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->l1:Lj49;
 
     .line 2312
     .line 2313
-    iget v4, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->f:F
+    iget v3, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e:F
 
     .line 2314
     .line 2315
-    move-object/from16 v48, v5
+    invoke-virtual {v2, v1, v11, v3}, Lj49;->a(Landroid/graphics/Canvas;Landroid/graphics/RectF;F)V
 
     .line 2316
     .line 2317
-    move v5, v2
-
     .line 2318
-    move-object/from16 v2, v48
+    goto/16 :goto_2a
 
     .line 2319
     .line 2320
-    invoke-virtual/range {v0 .. v5}, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->d(Landroid/graphics/Canvas;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;FI)V
+    :cond_4d
+    move-object/from16 v44, v3
 
     .line 2321
     .line 2322
-    .line 2323
-    :goto_2c
-    invoke-virtual {v1, v8}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    move-object/from16 v21, v9
 
+    .line 2323
     .line 2324
+    move/from16 v18, v11
+
     .line 2325
     .line 2326
-    goto :goto_2e
+    move/from16 v17, v12
 
     .line 2327
-    :cond_48
-    move-object v2, v5
-
     .line 2328
-    move/from16 v11, v18
+    move/from16 v38, v13
 
     .line 2329
     .line 2330
-    move-object/from16 v3, v25
+    move/from16 v28, v15
 
     .line 2331
     .line 2332
-    goto :goto_2e
+    iget v2, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->n5:I
 
     .line 2333
-    :cond_49
-    move-object v2, v6
-
     .line 2334
-    move v6, v3
+    add-int v2, v38, v2
 
     .line 2335
-    move-object v3, v2
-
     .line 2336
-    move/from16 v11, v18
+    int-to-float v2, v2
 
     .line 2337
+    iget v3, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->e:F
+
     .line 2338
-    :goto_2d
-    move-object/from16 v2, v42
-
     .line 2339
-    .line 2340
-    goto :goto_2e
+    const/high16 v4, 0x3f800000    # 1.0f
 
+    .line 2340
     .line 2341
-    :cond_4a
-    move-object v2, v6
+    sub-float v11, v4, v3
 
     .line 2342
-    move v6, v3
-
     .line 2343
-    move-object v3, v2
+    mul-float/2addr v11, v7
 
     .line 2344
-    move/from16 v11, v18
+    invoke-virtual {v1, v2, v6, v11, v10}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
 
     .line 2345
     .line 2346
-    move-object/from16 v10, v38
-
     .line 2347
+    goto :goto_2c
+
     .line 2348
-    goto :goto_2d
+    :cond_4e
+    move-object/from16 v44, v3
 
     .line 2349
-    :goto_2e
-    iget v4, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->V4:F
-
     .line 2350
+    move-object/from16 v21, v9
+
     .line 2351
-    const/high16 v16, 0x3f800000    # 1.0f
-
     .line 2352
+    move/from16 v18, v11
+
     .line 2353
-    cmpl-float v4, v4, v16
-
     .line 2354
+    move/from16 v17, v12
+
     .line 2355
-    if-eqz v4, :cond_4c
-
     .line 2356
+    move/from16 v38, v13
+
     .line 2357
-    iget v4, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->k5:I
-
     .line 2358
+    move/from16 v28, v15
+
     .line 2359
-    add-int v13, v11, v4
-
     .line 2360
-    .line 2361
-    int-to-float v4, v13
+    const/high16 v4, 0x3f800000    # 1.0f
 
+    .line 2361
     .line 2362
-    invoke-virtual {v1, v4, v6, v9, v10}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+    iget v2, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->n5:I
 
     .line 2363
     .line 2364
-    .line 2365
-    iget-boolean v4, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->i5:Z
+    add-int v2, v38, v2
 
+    .line 2365
     .line 2366
+    int-to-float v2, v2
+
     .line 2367
-    if-eqz v4, :cond_4b
+    invoke-virtual {v1, v2, v6, v7, v10}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
 
     .line 2368
     .line 2369
-    iget v4, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->X4:F
-
     .line 2370
+    :goto_2c
+    if-nez v18, :cond_51
+
     .line 2371
-    sub-float v5, v16, v4
-
     .line 2372
-    .line 2373
-    goto :goto_2f
-
-    .line 2374
-    :cond_4b
-    const/high16 v5, 0x3f800000    # 1.0f
-
-    .line 2375
-    .line 2376
-    :goto_2f
     invoke-virtual {v1}, Landroid/graphics/Canvas;->save()I
+
+    .line 2373
+    .line 2374
+    .line 2375
+    move-result v9
+
+    .line 2376
+    sub-float v11, v4, v35
 
     .line 2377
     .line 2378
-    .line 2379
-    move-result v6
+    iget v2, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->n5:I
 
+    .line 2379
     .line 2380
-    iget v4, v7, Lorg/telegram/ui/Components/ChatActivityEnterView;->k5:I
+    int-to-float v2, v2
 
     .line 2381
+    const/4 v15, 0x0
+
     .line 2382
-    int-to-float v4, v4
+    invoke-virtual {v1, v2, v15}, Landroid/graphics/Canvas;->translate(FF)V
 
     .line 2383
-    const/4 v10, 0x0
-
     .line 2384
-    invoke-virtual {v1, v4, v10}, Landroid/graphics/Canvas;->translate(FF)V
-
     .line 2385
+    invoke-static/range {v31 .. v31}, Lgm;->M(F)I
+
     .line 2386
     .line 2387
-    invoke-static/range {v28 .. v28}, Lnl;->M(F)I
-
     .line 2388
+    move-result v2
+
     .line 2389
+    int-to-float v2, v2
+
     .line 2390
-    move-result v4
+    sub-float v2, v7, v2
 
     .line 2391
-    int-to-float v4, v4
-
     .line 2392
-    sub-float v4, v9, v4
+    invoke-static/range {v31 .. v31}, Lgm;->M(F)I
 
     .line 2393
     .line 2394
-    invoke-static/range {v28 .. v28}, Lnl;->M(F)I
-
     .line 2395
+    move-result v3
+
     .line 2396
+    int-to-float v3, v3
+
     .line 2397
-    move-result v7
+    sub-float v15, v33, v3
 
     .line 2398
-    int-to-float v7, v7
-
     .line 2399
-    sub-float v15, v30, v7
+    invoke-static {v4, v15}, Ljava/lang/Math;->max(FF)F
 
     .line 2400
     .line 2401
-    const/high16 v11, 0x3f800000    # 1.0f
-
     .line 2402
+    move-result v3
+
     .line 2403
-    invoke-static {v11, v15}, Ljava/lang/Math;->max(FF)F
+    div-float/2addr v2, v3
 
     .line 2404
+    invoke-static {v2}, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->c(F)F
+
     .line 2405
     .line 2406
-    move-result v7
-
     .line 2407
-    div-float/2addr v4, v7
+    move-result v2
 
     .line 2408
-    invoke-static {v4}, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->c(F)F
+    iput v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->k0:F
 
     .line 2409
     .line 2410
-    .line 2411
-    move-result v4
+    move/from16 v15, v41
 
+    .line 2411
     .line 2412
-    iput v4, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->d0:F
+    const/high16 v2, 0x437f0000    # 255.0f
 
     .line 2413
     .line 2414
-    iget v4, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->f:F
+    invoke-static {v4, v15, v11, v2}, Lhb4;->h(FFFF)F
 
     .line 2415
     .line 2416
-    const/high16 v19, 0x437f0000    # 255.0f
-
     .line 2417
+    move-result v3
+
     .line 2418
-    mul-float v5, v5, v19
+    float-to-int v2, v3
 
     .line 2419
-    .line 2420
-    float-to-int v5, v5
+    iget v3, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->g5:F
 
+    .line 2420
     .line 2421
-    invoke-virtual/range {v0 .. v5}, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->d(Landroid/graphics/Canvas;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;FI)V
+    const/16 v26, 0x0
 
     .line 2422
     .line 2423
-    .line 2424
-    invoke-virtual {v1, v6}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    cmpl-float v3, v3, v26
 
+    .line 2424
     .line 2425
+    if-eqz v3, :cond_4f
+
     .line 2426
     .line 2427
-    :cond_4c
-    iput v9, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->M:F
+    iget-object v3, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->I4:Landroid/graphics/drawable/Drawable;
 
     .line 2428
     .line 2429
+    if-ne v5, v3, :cond_4f
+
+    .line 2430
+    .line 2431
+    iget-boolean v3, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->M1:Z
+
+    .line 2432
+    .line 2433
+    if-eqz v3, :cond_4f
+
+    .line 2434
+    .line 2435
+    move-object/from16 v3, v40
+
+    .line 2436
+    .line 2437
+    invoke-virtual {v8, v3}, Lorg/telegram/ui/Components/ChatActivityEnterView;->L0([F)Z
+
+    .line 2438
+    .line 2439
+    .line 2440
+    move-result v4
+
+    .line 2441
+    if-eqz v4, :cond_4f
+
+    .line 2442
+    .line 2443
+    iget-object v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->j0:[I
+
+    .line 2444
+    .line 2445
+    invoke-virtual {v0, v2}, Landroid/view/View;->getLocationInWindow([I)V
+
+    .line 2446
+    .line 2447
+    .line 2448
+    invoke-virtual {v5}, Landroid/graphics/drawable/Drawable;->getIntrinsicWidth()I
+
+    .line 2449
+    .line 2450
+    .line 2451
+    move-result v4
+
+    .line 2452
+    invoke-virtual {v5}, Landroid/graphics/drawable/Drawable;->getIntrinsicHeight()I
+
+    .line 2453
+    .line 2454
+    .line 2455
+    move-result v12
+
+    .line 2456
+    const/4 v13, 0x3
+
+    .line 2457
+    aget v13, v3, v13
+
+    .line 2458
+    .line 2459
+    const/16 v23, 0x0
+
+    .line 2460
+    .line 2461
+    aget v14, v2, v23
+
+    .line 2462
+    .line 2463
+    int-to-float v14, v14
+
+    .line 2464
+    sub-float/2addr v13, v14
+
+    .line 2465
+    iget v14, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->n5:I
+
+    .line 2466
+    .line 2467
+    int-to-float v14, v14
+
+    .line 2468
+    sub-float/2addr v13, v14
+
+    .line 2469
+    const/4 v14, 0x4
+
+    .line 2470
+    aget v3, v3, v14
+
+    .line 2471
+    .line 2472
+    const/16 v22, 0x1
+
+    .line 2473
+    .line 2474
+    aget v2, v2, v22
+
+    .line 2475
+    .line 2476
+    int-to-float v2, v2
+
+    .line 2477
+    sub-float/2addr v3, v2
+
+    .line 2478
+    move-object/from16 v2, v21
+
+    .line 2479
+    .line 2480
+    iget v14, v2, Landroid/graphics/Rect;->left:I
+
+    .line 2481
+    .line 2482
+    int-to-float v14, v14
+
+    .line 2483
+    iget v2, v2, Landroid/graphics/Rect;->top:I
+
+    .line 2484
+    .line 2485
+    int-to-float v2, v2
+
+    .line 2486
+    move/from16 v15, v28
+
+    .line 2487
+    .line 2488
+    invoke-static {v14, v13, v15}, Lgm;->W1(FFF)F
+
+    .line 2489
+    .line 2490
+    .line 2491
+    move-result v13
+
+    .line 2492
+    invoke-static {v13}, Ljava/lang/Math;->round(F)I
+
+    .line 2493
+    .line 2494
+    .line 2495
+    move-result v13
+
+    .line 2496
+    invoke-static {v2, v3, v15}, Lgm;->W1(FFF)F
+
+    .line 2497
+    .line 2498
+    .line 2499
+    move-result v2
+
+    .line 2500
+    invoke-static {v2}, Ljava/lang/Math;->round(F)I
+
+    .line 2501
+    .line 2502
+    .line 2503
+    move-result v2
+
+    .line 2504
+    add-int/2addr v4, v13
+
+    .line 2505
+    add-int/2addr v12, v2
+
+    .line 2506
+    invoke-virtual {v5, v13, v2, v4, v12}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
+
+    .line 2507
+    .line 2508
+    .line 2509
+    move/from16 v2, v17
+
+    .line 2510
+    .line 2511
+    iput v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->k0:F
+
+    .line 2512
+    .line 2513
+    const/high16 v19, 0x437f0000    # 255.0f
+
+    .line 2514
+    .line 2515
+    mul-float v11, v11, v19
+
+    .line 2516
+    .line 2517
+    float-to-int v2, v11
+
+    .line 2518
+    :cond_4f
+    iget v3, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->a0:F
+
+    .line 2519
+    .line 2520
+    cmpl-float v4, v3, v37
+
+    .line 2521
+    .line 2522
+    if-lez v4, :cond_50
+
+    .line 2523
+    .line 2524
+    iget v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->g5:F
+
+    .line 2525
+    .line 2526
+    const/16 v26, 0x0
+
+    .line 2527
+    .line 2528
+    cmpl-float v4, v4, v26
+
+    .line 2529
+    .line 2530
+    if-nez v4, :cond_50
+
+    .line 2531
+    .line 2532
+    iget v4, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->f:F
+
+    .line 2533
+    .line 2534
+    int-to-float v11, v2
+
+    .line 2535
+    const/high16 v13, 0x3f800000    # 1.0f
+
+    .line 2536
+    .line 2537
+    sub-float v2, v13, v3
+
+    .line 2538
+    .line 2539
+    mul-float/2addr v2, v11
+
+    .line 2540
+    float-to-int v2, v2
+
+    .line 2541
+    move-object v3, v5
+
+    .line 2542
+    move v5, v2
+
+    .line 2543
+    move-object v2, v3
+
+    .line 2544
+    move-object/from16 v3, v44
+
+    .line 2545
+    .line 2546
+    invoke-virtual/range {v0 .. v5}, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->d(Landroid/graphics/Canvas;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;FI)V
+
+    .line 2547
+    .line 2548
+    .line 2549
+    move-object v5, v2
+
+    .line 2550
+    const/high16 v2, 0x40d00000    # 6.5f
+
+    .line 2551
+    .line 2552
+    invoke-static {v2}, Lgm;->O(F)F
+
+    .line 2553
+    .line 2554
+    .line 2555
+    move-result v2
+
+    .line 2556
+    iget v4, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->a0:F
+
+    .line 2557
+    .line 2558
+    const v15, 0x3f19999a    # 0.6f
+
+    .line 2559
+    .line 2560
+    .line 2561
+    invoke-static {v15, v13, v4}, Lgm;->W1(FFF)F
+
+    .line 2562
+    .line 2563
+    .line 2564
+    move-result v4
+
+    .line 2565
+    mul-float/2addr v4, v2
+
+    .line 2566
+    const/4 v2, -0x1
+
+    .line 2567
+    iget-object v12, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->b0:Landroid/graphics/Paint;
+
+    .line 2568
+    .line 2569
+    invoke-virtual {v12, v2}, Landroid/graphics/Paint;->setColor(I)V
+
+    .line 2570
+    .line 2571
+    .line 2572
+    iget v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->a0:F
+
+    .line 2573
+    .line 2574
+    mul-float/2addr v11, v2
+
+    .line 2575
+    float-to-int v2, v11
+
+    .line 2576
+    invoke-virtual {v12, v2}, Landroid/graphics/Paint;->setAlpha(I)V
+
+    .line 2577
+    .line 2578
+    .line 2579
+    sget-object v2, Lgm;->P:Landroid/graphics/RectF;
+
+    .line 2580
+    .line 2581
+    move/from16 v13, v38
+
+    .line 2582
+    .line 2583
+    int-to-float v11, v13
+
+    .line 2584
+    sub-float v14, v11, v4
+
+    .line 2585
+    .line 2586
+    sub-float v15, v6, v4
+
+    .line 2587
+    .line 2588
+    add-float/2addr v11, v4
+
+    .line 2589
+    add-float/2addr v4, v6
+
+    .line 2590
+    invoke-virtual {v2, v14, v15, v11, v4}, Landroid/graphics/RectF;->set(FFFF)V
+
+    .line 2591
+    .line 2592
+    .line 2593
+    const/high16 v4, 0x40400000    # 3.0f
+
+    .line 2594
+    .line 2595
+    invoke-static {v4}, Lgm;->O(F)F
+
+    .line 2596
+    .line 2597
+    .line 2598
+    move-result v11
+
+    .line 2599
+    invoke-static {v4}, Lgm;->O(F)F
+
+    .line 2600
+    .line 2601
+    .line 2602
+    move-result v4
+
+    .line 2603
+    invoke-virtual {v1, v2, v11, v4, v12}, Landroid/graphics/Canvas;->drawRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Paint;)V
+
+    .line 2604
+    .line 2605
+    .line 2606
+    move-object v2, v5
+
+    .line 2607
+    goto :goto_2d
+
+    .line 2608
+    :cond_50
+    move/from16 v13, v38
+
+    .line 2609
+    .line 2610
+    move-object/from16 v3, v44
+
+    .line 2611
+    .line 2612
+    iget v4, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->f:F
+
+    .line 2613
+    .line 2614
+    move-object/from16 v49, v5
+
+    .line 2615
+    .line 2616
+    move v5, v2
+
+    .line 2617
+    move-object/from16 v2, v49
+
+    .line 2618
+    .line 2619
+    invoke-virtual/range {v0 .. v5}, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->d(Landroid/graphics/Canvas;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;FI)V
+
+    .line 2620
+    .line 2621
+    .line 2622
+    :goto_2d
+    invoke-virtual {v1, v9}, Landroid/graphics/Canvas;->restoreToCount(I)V
+
+    .line 2623
+    .line 2624
+    .line 2625
+    goto :goto_30
+
+    .line 2626
+    :cond_51
+    move-object v2, v5
+
+    .line 2627
+    :goto_2e
+    move/from16 v13, v38
+
+    .line 2628
+    .line 2629
+    :goto_2f
+    move-object/from16 v3, v44
+
+    .line 2630
+    .line 2631
+    goto :goto_30
+
+    .line 2632
+    :cond_52
+    move-object/from16 v2, v29
+
+    .line 2633
+    .line 2634
+    goto :goto_2e
+
+    .line 2635
+    :cond_53
+    move-object/from16 v2, v29
+
+    .line 2636
+    .line 2637
+    move/from16 v13, v38
+
+    .line 2638
+    .line 2639
+    move-object/from16 v10, v42
+
+    .line 2640
+    .line 2641
+    goto :goto_2f
+
+    .line 2642
+    :goto_30
+    iget v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->Y4:F
+
+    .line 2643
+    .line 2644
+    const/high16 v24, 0x3f800000    # 1.0f
+
+    .line 2645
+    .line 2646
+    cmpl-float v4, v4, v24
+
+    .line 2647
+    .line 2648
+    if-eqz v4, :cond_55
+
+    .line 2649
+    .line 2650
+    iget v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->n5:I
+
+    .line 2651
+    .line 2652
+    add-int/2addr v4, v13
+
+    .line 2653
+    int-to-float v4, v4
+
+    .line 2654
+    invoke-virtual {v1, v4, v6, v7, v10}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+
+    .line 2655
+    .line 2656
+    .line 2657
+    iget-boolean v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->l5:Z
+
+    .line 2658
+    .line 2659
+    if-eqz v4, :cond_54
+
+    .line 2660
+    .line 2661
+    iget v4, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->a5:F
+
+    .line 2662
+    .line 2663
+    sub-float v4, v24, v4
+
+    .line 2664
+    .line 2665
+    goto :goto_31
+
+    .line 2666
+    :cond_54
+    const/high16 v4, 0x3f800000    # 1.0f
+
+    .line 2667
+    .line 2668
+    :goto_31
+    invoke-virtual {v1}, Landroid/graphics/Canvas;->save()I
+
+    .line 2669
+    .line 2670
+    .line 2671
+    move-result v6
+
+    .line 2672
+    iget v5, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->n5:I
+
+    .line 2673
+    .line 2674
+    int-to-float v5, v5
+
+    .line 2675
+    const/4 v10, 0x0
+
+    .line 2676
+    invoke-virtual {v1, v5, v10}, Landroid/graphics/Canvas;->translate(FF)V
+
+    .line 2677
+    .line 2678
+    .line 2679
+    invoke-static/range {v31 .. v31}, Lgm;->M(F)I
+
+    .line 2680
+    .line 2681
+    .line 2682
+    move-result v5
+
+    .line 2683
+    int-to-float v5, v5
+
+    .line 2684
+    sub-float v5, v7, v5
+
+    .line 2685
+    .line 2686
+    invoke-static/range {v31 .. v31}, Lgm;->M(F)I
+
+    .line 2687
+    .line 2688
+    .line 2689
+    move-result v9
+
+    .line 2690
+    int-to-float v9, v9
+
+    .line 2691
+    sub-float v15, v33, v9
+
+    .line 2692
+    .line 2693
+    const/high16 v13, 0x3f800000    # 1.0f
+
+    .line 2694
+    .line 2695
+    invoke-static {v13, v15}, Ljava/lang/Math;->max(FF)F
+
+    .line 2696
+    .line 2697
+    .line 2698
+    move-result v9
+
+    .line 2699
+    div-float/2addr v5, v9
+
+    .line 2700
+    invoke-static {v5}, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->c(F)F
+
+    .line 2701
+    .line 2702
+    .line 2703
+    move-result v5
+
+    .line 2704
+    iput v5, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->k0:F
+
+    .line 2705
+    .line 2706
+    move/from16 v24, v4
+
+    .line 2707
+    .line 2708
+    iget v4, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->f:F
+
+    .line 2709
+    .line 2710
+    const/high16 v19, 0x437f0000    # 255.0f
+
+    .line 2711
+    .line 2712
+    mul-float v5, v24, v19
+
+    .line 2713
+    .line 2714
+    float-to-int v5, v5
+
+    .line 2715
+    invoke-virtual/range {v0 .. v5}, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->d(Landroid/graphics/Canvas;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;FI)V
+
+    .line 2716
+    .line 2717
+    .line 2718
+    invoke-virtual {v1, v6}, Landroid/graphics/Canvas;->restoreToCount(I)V
+
+    .line 2719
+    .line 2720
+    .line 2721
+    :cond_55
+    iput v7, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->P:F
+
+    .line 2722
+    .line 2723
+    :cond_56
+    :goto_32
+    iget-object v1, v8, Lorg/telegram/ui/Components/ChatActivityEnterView;->U7:Lorg/telegram/ui/Components/n;
+
+    .line 2724
+    .line 2725
+    if-eqz v1, :cond_58
+
+    .line 2726
+    .line 2727
+    iget-boolean v2, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->T:Z
+
+    .line 2728
+    .line 2729
+    iget v3, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->U:F
+
+    .line 2730
+    .line 2731
+    iget v4, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->V:F
+
+    .line 2732
+    .line 2733
+    iget v0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->W:F
+
+    .line 2734
+    .line 2735
+    if-nez v2, :cond_57
+
+    .line 2736
+    .line 2737
+    iget-boolean v5, v1, Lorg/telegram/ui/Components/n;->d:Z
+
+    .line 2738
+    .line 2739
+    if-eqz v5, :cond_58
+
+    .line 2740
+    .line 2741
+    :cond_57
+    iput-boolean v2, v1, Lorg/telegram/ui/Components/n;->d:Z
+
+    .line 2742
+    .line 2743
+    iput v3, v1, Lorg/telegram/ui/Components/n;->a:F
+
+    .line 2744
+    .line 2745
+    iput v4, v1, Lorg/telegram/ui/Components/n;->b:F
+
+    .line 2746
+    .line 2747
+    iput v0, v1, Lorg/telegram/ui/Components/n;->c:F
+
+    .line 2748
+    .line 2749
+    invoke-virtual {v1}, Lorg/telegram/ui/Components/n;->a()V
+
+    .line 2750
+    .line 2751
+    .line 2752
+    invoke-virtual {v1}, Landroid/view/View;->invalidate()V
+
+    .line 2753
+    .line 2754
+    .line 2755
+    :cond_58
     return-void
 .end method
 
@@ -9349,7 +10057,7 @@
 
     .line 5
     .line 6
-    invoke-static {p2}, Lnl;->M(F)I
+    invoke-static {p2}, Lgm;->M(F)I
 
     .line 7
     .line 8
@@ -9397,7 +10105,7 @@
 
     .line 29
     .line 30
-    invoke-static {p2}, Lnl;->M(F)I
+    invoke-static {p2}, Lgm;->M(F)I
 
     .line 31
     .line 32
@@ -9416,7 +10124,7 @@
 
     .line 38
     .line 39
-    invoke-static {p2}, Lnl;->M(F)I
+    invoke-static {p2}, Lgm;->M(F)I
 
     .line 40
     .line 41
@@ -9435,11 +10143,11 @@
 
     .line 46
     .line 47
-    iget-object p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->j0:Lorg/telegram/ui/Components/ChatActivityEnterView;
+    iget-object p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->q0:Lorg/telegram/ui/Components/ChatActivityEnterView;
 
     .line 48
     .line 49
-    iget v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->X4:F
+    iget v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->a5:F
 
     .line 50
     .line 51
@@ -9452,7 +10160,7 @@
     float-to-int p1, p2
 
     .line 54
-    iput p1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->k5:I
+    iput p1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->n5:I
 
     .line 55
     .line 56
@@ -9487,11 +10195,11 @@
     const/4 v3, 0x1
 
     .line 13
-    iget-object v4, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->n:Lmh0;
+    iget-object v4, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->n:Lmi0;
 
     .line 14
     .line 15
-    invoke-virtual {v4, v3, v2}, Lmh0;->d(ZF)V
+    invoke-virtual {v4, v3, v2}, Lmi0;->d(ZF)V
 
     .line 16
     .line 17
@@ -9513,11 +10221,11 @@
     const/4 v3, 0x0
 
     .line 25
-    iget-object v4, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->h:Lmh0;
+    iget-object v4, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->h:Lmi0;
 
     .line 26
     .line 27
-    invoke-virtual {v4, v3, v2}, Lmh0;->d(ZF)V
+    invoke-virtual {v4, v3, v2}, Lmi0;->d(ZF)V
 
     .line 28
     .line 29
@@ -9571,15 +10279,15 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->j0:Lorg/telegram/ui/Components/ChatActivityEnterView;
+    iget-object p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->q0:Lorg/telegram/ui/Components/ChatActivityEnterView;
 
     .line 2
     .line 3
-    iput p1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->W4:F
+    iput p1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->Z4:F
 
     .line 4
     .line 5
-    iget-object p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->D2:Lorg/telegram/ui/Components/l;
+    iget-object p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->G2:Lorg/telegram/ui/Components/l;
 
     .line 6
     .line 7
@@ -9600,11 +10308,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->j0:Lorg/telegram/ui/Components/ChatActivityEnterView;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->q0:Lorg/telegram/ui/Components/ChatActivityEnterView;
 
     .line 2
     .line 3
-    iput p1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->V4:F
+    iput p1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->Y4:F
 
     .line 4
     .line 5
@@ -9620,11 +10328,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->j0:Lorg/telegram/ui/Components/ChatActivityEnterView;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->q0:Lorg/telegram/ui/Components/ChatActivityEnterView;
 
     .line 2
     .line 3
-    iput p1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->d5:F
+    iput p1, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->g5:F
 
     .line 4
     .line 5

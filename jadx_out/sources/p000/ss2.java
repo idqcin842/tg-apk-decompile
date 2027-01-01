@@ -1,54 +1,26 @@
 package p000;
 
-import android.text.TextUtils;
-import java.util.ArrayList;
-import org.telegram.tgnet.TLRPC;
+import java.text.CollationKey;
+import java.text.Collator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ss2 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ss2 extends Collator {
+    @Override // java.text.Collator
+    public final int compare(String str, String str2) {
+        if (str == null || str2 == null) {
+            return 0;
+        }
+        return str.compareTo(str2);
+    }
 
-    /* renamed from: a */
-    public int f67518a;
+    @Override // java.text.Collator
+    public final CollationKey getCollationKey(String str) {
+        return null;
+    }
 
-    /* renamed from: b */
-    public String f67519b;
-
-    /* renamed from: c */
-    public String f67520c;
-
-    /* renamed from: d */
-    public boolean f67521d;
-
-    /* renamed from: e */
-    public final ArrayList f67522e = new ArrayList(4);
-
-    /* renamed from: f */
-    public final ArrayList f67523f = new ArrayList(4);
-
-    /* renamed from: g */
-    public final ArrayList f67524g = new ArrayList(4);
-
-    /* renamed from: h */
-    public final ArrayList f67525h = new ArrayList(4);
-
-    /* renamed from: i */
-    public String f67526i;
-
-    /* renamed from: j */
-    public String f67527j;
-
-    /* renamed from: k */
-    public boolean f67528k;
-
-    /* renamed from: l */
-    public int f67529l;
-
-    /* renamed from: m */
-    public TLRPC.User f67530m;
-
-    /* renamed from: a */
-    public static String m24946a(String str, String str2) {
-        return !TextUtils.isEmpty(str) ? str.substring(0, 1) : !TextUtils.isEmpty(str2) ? str2.substring(0, 1) : "#";
+    @Override // java.text.Collator
+    public final int hashCode() {
+        return 0;
     }
 }

@@ -1,41 +1,37 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.RemoteException;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class x6d {
-
-    /* renamed from: a */
-    public final /* synthetic */ la1 f82764a;
-
-    public x6d(la1 la1Var) {
-        this.f82764a = la1Var;
+public final class x6d extends v6d {
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updates.channelDifferenceEmpty";
     }
 
-    /* renamed from: a */
-    public final void m30269a() {
-        la1 la1Var = this.f82764a;
-        o9d o9dVar = la1Var.f38847e;
-        if (o9dVar != null) {
-            try {
-                z69 z69Var = la1Var.f38852j;
-                if (z69Var != null) {
-                    z69Var.m32113u();
-                }
-                f9d f9dVar = (f9d) o9dVar;
-                Parcel m24014R = f9dVar.m24014R();
-                int i = ghd.f22850a;
-                m24014R.writeInt(0);
-                f9dVar.m24018V(m24014R, 1);
-            } catch (RemoteException e) {
-                la1.f38844m.m14716a(e, "Unable to call %s on %s.", "onConnected", o9d.class.getSimpleName());
-            }
-            lne lneVar = la1Var.f38854l;
-            if (lneVar != null) {
-                kj2.m14105C((kj2) lneVar.f39863a, new aif(new lc8(3)));
-            }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.isFinal = TLObject.hasFlag(readInt32, 1);
+        this.pts = inputSerializedData.readInt32(z);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.timeout = inputSerializedData.readInt32(z);
+        }
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1041346555);
+        int flag = TLObject.setFlag(this.flags, 1, this.isFinal);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeInt32(this.pts);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeInt32(this.timeout);
         }
     }
 }

@@ -1,43 +1,34 @@
 package p000;
 
-import android.app.Activity;
-import android.content.SharedPreferences;
+import org.telegram.tgnet.RequestDelegate;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class yh6 implements Runnable {
+public final /* synthetic */ class yh6 implements RequestDelegate {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f87253a;
+    public final /* synthetic */ byte f89802a;
 
     /* renamed from: b */
-    public final /* synthetic */ ci6 f87254b;
+    public final /* synthetic */ ki6 f89803b;
 
-    public /* synthetic */ yh6(ci6 ci6Var, byte b) {
-        this.f87253a = b;
-        this.f87254b = ci6Var;
+    public /* synthetic */ yh6(ki6 ki6Var, byte b) {
+        this.f89802a = b;
+        this.f89803b = ki6Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f87253a;
-        ci6 ci6Var = this.f87254b;
+    @Override // org.telegram.tgnet.RequestDelegate
+    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
+        byte b = this.f89802a;
+        ki6 ki6Var = this.f89803b;
         switch (b) {
             case 0:
-                ci6Var.m4111b0();
+                AbstractC0361gm.m8909h3(new ye6((Object) ki6Var, (Object) tL_error, (byte) 7));
                 break;
             default:
-                Activity parentActivity = ci6Var.getParentActivity();
-                Activity parentActivity2 = ci6Var.getParentActivity();
-                ik3 ik3Var = f9a.f17774m;
-                boolean z = parentActivity2.getSharedPreferences("shapedetector_conf", 0).getBoolean("learning", false);
-                SharedPreferences.Editor edit = parentActivity.getSharedPreferences("shapedetector_conf", 0).edit();
-                if (z) {
-                    edit.clear();
-                } else {
-                    edit.putBoolean("learning", true);
-                }
-                edit.apply();
+                AbstractC0361gm.m8909h3(new di6(ki6Var, tL_error, tLObject, (byte) 0));
                 break;
         }
     }

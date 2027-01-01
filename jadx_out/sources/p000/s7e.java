@@ -1,22 +1,41 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class s7e implements lo7 {
+import android.graphics.ColorFilter;
+import android.graphics.Paint;
+import android.graphics.drawable.Drawable;
 
-    /* renamed from: a */
-    public static final s7e f65730a = new s7e();
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public interface s7e {
+    /* renamed from: c */
+    boolean mo6978c();
 
-    static {
-        eqb.m6874x(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, new ygd(1)), 2)), 3)));
-    }
+    /* renamed from: d */
+    ColorFilter mo6979d();
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
-        }
-        throw null;
-    }
+    /* renamed from: e */
+    Paint mo6980e(String str);
+
+    /* renamed from: f */
+    i7a mo6981f();
+
+    /* renamed from: g */
+    boolean mo6982g();
+
+    Drawable getDrawable(String str);
+
+    /* renamed from: h */
+    int mo6983h(int i);
+
+    /* renamed from: i */
+    boolean mo6984i();
+
+    /* renamed from: j */
+    int mo6985j(int i);
+
+    /* renamed from: k */
+    void mo6986k(int i, int i2);
+
+    /* renamed from: l */
+    int mo6987l(int i);
 }

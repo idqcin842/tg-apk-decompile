@@ -1,85 +1,55 @@
 package p000;
 
-import android.os.Bundle;
-import android.view.View;
-import android.widget.LinearLayout;
-import java.util.ArrayList;
-import org.telegram.p006ui.ProfileActivity;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 import org.telegram.tgnet.TLObject;
 import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class jpb implements View.OnClickListener {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class jpb extends TLObject {
+    public long access_hash;
+    public String description;
+    public TLRPC.Document document;
+    public int flags;
 
-    /* renamed from: a */
-    public final /* synthetic */ g27 f34829a;
+    /* renamed from: id */
+    public long f34936id;
+    public TLRPC.Photo photo;
+    public String short_name;
+    public String title;
 
-    /* renamed from: b */
-    public final /* synthetic */ vr1 f34830b;
-
-    /* renamed from: c */
-    public final /* synthetic */ h49 f34831c;
-
-    /* renamed from: d */
-    public final /* synthetic */ LinearLayout f34832d;
-
-    /* renamed from: e */
-    public final /* synthetic */ rq5 f34833e;
-
-    /* renamed from: f */
-    public final /* synthetic */ rq5 f34834f;
-
-    /* renamed from: h */
-    public final /* synthetic */ npb f34835h;
-
-    public jpb(npb npbVar, g27 g27Var, vr1 vr1Var, h49 h49Var, LinearLayout linearLayout, rq5 rq5Var, rq5 rq5Var2) {
-        this.f34835h = npbVar;
-        this.f34829a = g27Var;
-        this.f34830b = vr1Var;
-        this.f34831c = h49Var;
-        this.f34832d = linearLayout;
-        this.f34833e = rq5Var;
-        this.f34834f = rq5Var2;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "game";
     }
 
-    @Override // android.view.View.OnClickListener
-    public final void onClick(View view) {
-        g27 g27Var = this.f34829a;
-        ArrayList arrayList = g27Var.f20265b;
-        ArrayList arrayList2 = g27Var.f20266c;
-        if (arrayList2.isEmpty()) {
-            return;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.f34936id = inputSerializedData.readInt64(z);
+        this.access_hash = inputSerializedData.readInt64(z);
+        this.short_name = inputSerializedData.readString(z);
+        this.title = inputSerializedData.readString(z);
+        this.description = inputSerializedData.readString(z);
+        this.photo = TLRPC.Photo.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.document = TLRPC.Document.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
         }
-        int size = arrayList2.size();
-        npb npbVar = this.f34835h;
-        vr1 vr1Var = this.f34830b;
-        if (size == 1 && (arrayList.size() <= 0 || ((Integer) arrayList.get(0)).intValue() <= 0)) {
-            TLObject tLObject = (TLObject) arrayList2.get(0);
-            if (tLObject == null) {
-                return;
-            }
-            Bundle bundle = new Bundle();
-            if (tLObject instanceof TLRPC.User) {
-                bundle.putLong("user_id", ((TLRPC.User) tLObject).f50426id);
-            } else if (tLObject instanceof TLRPC.Chat) {
-                bundle.putLong("chat_id", ((TLRPC.Chat) tLObject).f50260id);
-            }
-            vr1Var.presentFragment(new ProfileActivity(bundle, null));
-            npbVar.m16926b(false);
-            return;
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1107729093);
+        outputSerializedData.writeInt32(this.flags);
+        outputSerializedData.writeInt64(this.f34936id);
+        outputSerializedData.writeInt64(this.access_hash);
+        outputSerializedData.writeString(this.short_name);
+        outputSerializedData.writeString(this.title);
+        outputSerializedData.writeString(this.description);
+        this.photo.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.document.serializeToStream(outputSerializedData);
         }
-        if (gba.f21970X0 > 0 && vr1Var.f77275m1.getKeyboardHeight() < AbstractC1097nl.m16645M(20.0f)) {
-            sz0 m56t = new a01(ly0.m15207a(npbVar.getContext()), npbVar.f46602a).m56t(AbstractC1097nl.m16688U2(s76.m24195M0(2131748232, null)), null);
-            vr1Var.f76756C1 = m56t;
-            m56t.f68761j = 4000;
-            m56t.mo22340j();
-            gba.m8831P(gba.f21970X0 - 1);
-        }
-        h49 h49Var = this.f34831c;
-        h49Var.requestLayout();
-        this.f34832d.requestLayout();
-        h49Var.getAdapter().mo2207f();
-        this.f34833e.m23778N(this.f34834f);
     }
 }

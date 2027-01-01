@@ -1,40 +1,26 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public enum srb extends vsb {
-    public srb() {
-        super("CommentStart", 44);
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class srb extends qrb {
+    public String username;
+
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputCollectibleUsername";
     }
 
-    @Override // p000.vsb
-    /* renamed from: c */
-    public final void mo1735c(fqb fqbVar, fh1 fh1Var) {
-        upb upbVar = fqbVar.f19385n;
-        char m7539d = fh1Var.m7539d();
-        urb urbVar = vsb.f77736k0;
-        if (m7539d == 0) {
-            fqbVar.m7779m(this);
-            upbVar.f73973e.append((char) 65533);
-            fqbVar.f19374c = urbVar;
-            return;
-        }
-        if (m7539d == '-') {
-            fqbVar.f19374c = vsb.f77735j0;
-            return;
-        }
-        qqb qqbVar = vsb.f77719a;
-        if (m7539d == '>') {
-            fqbVar.m7779m(this);
-            fqbVar.m7775i();
-            fqbVar.f19374c = qqbVar;
-        } else if (m7539d != 65535) {
-            upbVar.f73973e.append(m7539d);
-            fqbVar.f19374c = urbVar;
-        } else {
-            fqbVar.m7778l(this);
-            fqbVar.m7775i();
-            fqbVar.f19374c = qqbVar;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.username = inputSerializedData.readString(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-476815191);
+        outputSerializedData.writeString(this.username);
     }
 }

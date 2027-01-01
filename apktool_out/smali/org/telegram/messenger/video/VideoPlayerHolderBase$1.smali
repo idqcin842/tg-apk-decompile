@@ -1,6 +1,6 @@
 .class Lorg/telegram/messenger/video/VideoPlayerHolderBase$1;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -48,7 +48,7 @@
 
     .line 2
     .line 3
-    iget-object v1, v0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object v1, v0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 4
     .line 5
@@ -79,7 +79,7 @@
 
     .line 17
     :cond_0
-    invoke-virtual {v1}, Lobc;->S()J
+    invoke-virtual {v1}, Ls0f;->S()J
 
     .line 18
     .line 19
@@ -95,11 +95,11 @@
 
     .line 24
     .line 25
-    iget-object v1, v0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Lobc;
+    iget-object v1, v0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->videoPlayer:Ls0f;
 
     .line 26
     .line 27
-    invoke-virtual {v1}, Lobc;->U()J
+    invoke-virtual {v1}, Ls0f;->U()J
 
     .line 28
     .line 29
@@ -135,7 +135,7 @@
     .line 42
     .line 43
     :cond_1
-    iget-object v1, v0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lik3;
+    iget-object v1, v0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lxl3;
 
     .line 44
     .line 45
@@ -143,7 +143,7 @@
 
     .line 46
     .line 47
-    invoke-virtual {v1, v0}, Lik3;->cancelRunnable(Ljava/lang/Runnable;)V
+    invoke-virtual {v1, v0}, Lxl3;->cancelRunnable(Ljava/lang/Runnable;)V
 
     .line 48
     .line 49
@@ -152,7 +152,7 @@
 
     .line 51
     .line 52
-    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lik3;
+    iget-object v0, p0, Lorg/telegram/messenger/video/VideoPlayerHolderBase;->dispatchQueue:Lxl3;
 
     .line 53
     .line 54
@@ -164,7 +164,7 @@
 
     .line 57
     .line 58
-    invoke-virtual {v0, p0, v1, v2}, Lik3;->postRunnable(Ljava/lang/Runnable;J)Z
+    invoke-virtual {v0, p0, v1, v2}, Lxl3;->postRunnable(Ljava/lang/Runnable;J)Z
 
     .line 59
     .line 60

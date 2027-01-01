@@ -1,140 +1,49 @@
 package p000;
 
-import android.content.ComponentName;
-import android.content.ServiceConnection;
-import android.os.IBinder;
-import android.os.IInterface;
-import android.os.RemoteException;
-import android.os.SystemClock;
-import android.util.Log;
-import org.telegram.utils.twidget.BinderC1329n;
-import org.telegram.utils.twidget.BinderC1330o;
-import org.telegram.utils.twidget.C1339x;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class mxc implements ServiceConnection, IBinder.DeathRecipient {
-
-    /* renamed from: E */
-    public final /* synthetic */ C1339x f43771E;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class mxc extends TLObject {
 
     /* renamed from: a */
-    public final int f43772a;
+    public static final /* synthetic */ int f45312a = 0;
+    public String country_code;
+    private int flags;
+    public ArrayList<String> patterns;
+    public ArrayList<String> prefixes;
 
-    /* renamed from: b */
-    public final boolean f43773b;
-
-    /* renamed from: c */
-    public final boolean f43774c;
-
-    /* renamed from: d */
-    public volatile xh5 f43775d;
-
-    /* renamed from: e */
-    public int f43776e;
-
-    /* renamed from: f */
-    public int f43777f;
-
-    /* renamed from: h */
-    public boolean f43778h;
-
-    /* renamed from: n */
-    public boolean f43779n;
-
-    /* renamed from: r */
-    public boolean f43780r;
-
-    /* renamed from: s */
-    public long f43781s;
-
-    /* renamed from: w */
-    public volatile int f43782w;
-
-    /* renamed from: x */
-    public final long f43783x = SystemClock.uptimeMillis();
-
-    /* renamed from: y */
-    public final fxc f43784y = new fxc(this, (byte) 2);
-
-    public mxc(C1339x c1339x, int i, boolean z, boolean z2) {
-        this.f43771E = c1339x;
-        this.f43772a = i;
-        this.f43773b = z;
-        this.f43774c = z2;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "help.countryCode";
     }
 
-    @Override // android.os.IBinder.DeathRecipient
-    public final void binderDied() {
-        this.f43771E.m20760r(this, "died");
-    }
-
-    @Override // android.content.ServiceConnection
-    public final void onBindingDied(ComponentName componentName) {
-        this.f43771E.m20760r(this, "died");
-    }
-
-    @Override // android.content.ServiceConnection
-    public final void onNullBinding(ComponentName componentName) {
-        this.f43771E.m20760r(this, "no binding");
-    }
-
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r1v8, types: [xh5] */
-    @Override // android.content.ServiceConnection
-    public final void onServiceConnected(ComponentName componentName, IBinder iBinder) {
-        wh5 wh5Var;
-        synchronized (this.f43771E.f54981a) {
-            if (this.f43779n) {
-                return;
-            }
-            try {
-                iBinder.linkToDeath(this, 0);
-                int i = BinderC1329n.f54928b;
-                IInterface queryLocalInterface = iBinder.queryLocalInterface("org.telegram.utils.twidget.IWidgetEngine");
-                if (queryLocalInterface == null || !(queryLocalInterface instanceof xh5)) {
-                    wh5 wh5Var2 = new wh5();
-                    wh5Var2.f80522a = iBinder;
-                    wh5Var = wh5Var2;
-                } else {
-                    wh5Var = (xh5) queryLocalInterface;
-                }
-                try {
-                    try {
-                        wh5Var.mo20729v(BinderC1330o.m20732b());
-                        this.f43775d = wh5Var;
-                        if (cy0.f10488a) {
-                            StringBuilder sb = new StringBuilder("process ");
-                            sb.append(this.f43772a);
-                            sb.append(" up in ");
-                            sb.append(SystemClock.uptimeMillis() - this.f43783x);
-                            sb.append(" ms");
-                            sb.append(this.f43773b ? " (app zygote)" : "");
-                            Log.d("WidgetEngine", sb.toString());
-                        }
-                        if (this.f43780r) {
-                            try {
-                                wh5Var.mo20722L();
-                            } catch (RemoteException unused) {
-                            }
-                        }
-                        this.f43771E.f54981a.notifyAll();
-                    } catch (RuntimeException e) {
-                        String message = e.getMessage();
-                        if (message != null && message.startsWith("Widget engine: libtwidget did not load")) {
-                            this.f43771E.m20762t("Widget engine: libtwidget did not load", message);
-                        }
-                        this.f43771E.m20758p(this);
-                    }
-                } catch (RemoteException unused2) {
-                }
-            } catch (RemoteException unused3) {
-            }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.country_code = inputSerializedData.readString(z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.prefixes = Vector.deserializeString(inputSerializedData, z);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.patterns = Vector.deserializeString(inputSerializedData, z);
         }
     }
 
-    @Override // android.content.ServiceConnection
-    public final void onServiceDisconnected(ComponentName componentName) {
-        this.f43771E.m20760r(this, "died");
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1107543535);
+        outputSerializedData.writeInt32(this.flags);
+        outputSerializedData.writeString(this.country_code);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            Vector.serializeString(outputSerializedData, this.prefixes);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            Vector.serializeString(outputSerializedData, this.patterns);
+        }
     }
 }

@@ -1,161 +1,199 @@
 package p000;
 
-import android.graphics.drawable.BitmapDrawable;
-import android.text.TextUtils;
-import org.telegram.tgnet.TLRPC;
+import android.R;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.LinearGradient;
+import android.graphics.Matrix;
+import android.graphics.Paint;
+import android.graphics.Path;
+import android.graphics.RectF;
+import android.graphics.drawable.Drawable;
+import android.view.MotionEvent;
+import android.view.View;
+import android.view.animation.LinearInterpolator;
+import android.widget.FrameLayout;
+import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class u5b extends AbstractC0423ia {
+public class u5b extends View {
+
+    /* renamed from: H */
+    public final boolean f74448H;
+
+    /* renamed from: I */
+    public boolean f74449I;
+
+    /* renamed from: J */
+    public long f74450J;
+
+    /* renamed from: K */
+    private final Path f74451K;
+
+    /* renamed from: L */
+    public final lqa f74452L;
+
+    /* renamed from: a */
+    public final C1025ln f74453a;
+
+    /* renamed from: b */
+    public final lzb f74454b;
 
     /* renamed from: c */
-    public byte f72310c;
+    public final Paint f74455c;
 
     /* renamed from: d */
-    public BitmapDrawable f72311d;
+    public final Paint f74456d;
 
     /* renamed from: e */
-    public CharSequence f72312e;
+    public LinearGradient f74457e;
 
     /* renamed from: f */
-    public CharSequence f72313f;
-
-    /* renamed from: g */
-    public TLRPC.User f72314g;
+    public LinearGradient f74458f;
 
     /* renamed from: h */
-    public TLRPC.Chat f72315h;
-
-    /* renamed from: i */
-    public byte f72316i;
-
-    /* renamed from: j */
-    public int f72317j;
-
-    /* renamed from: k */
-    public boolean f72318k;
-
-    /* renamed from: l */
-    public boolean f72319l;
-
-    /* renamed from: m */
-    public boolean f72320m;
+    public final Matrix f74459h;
 
     /* renamed from: n */
-    public boolean f72321n;
+    public final uk9 f74460n;
 
-    /* renamed from: o */
-    public int f72322o;
+    /* renamed from: r */
+    public final i21 f74461r;
 
-    /* renamed from: p */
-    public int f72323p;
+    /* renamed from: s */
+    public final boolean f74462s;
 
-    /* renamed from: q */
-    public byte f72324q;
+    /* renamed from: w */
+    public final boolean f74463w;
 
-    public u5b(int i, boolean z) {
-        super(i, z);
-        this.f72323p = -1;
+    /* renamed from: x */
+    public final boolean f74464x;
+
+    /* renamed from: y */
+    public final boolean f74465y;
+
+    public u5b(Context context, FrameLayout frameLayout, lzb lzbVar) {
+        super(context);
+        boolean z = true;
+        this.f74455c = new Paint(1);
+        Paint paint = new Paint(1);
+        this.f74456d = paint;
+        this.f74459h = new Matrix();
+        uk9 m30844d0 = w7e.m30844d0(1174405119, 2, -1);
+        this.f74460n = m30844d0;
+        this.f74461r = new i21(this);
+        this.f74462s = false;
+        this.f74463w = false;
+        this.f74449I = false;
+        this.f74451K = new Path();
+        this.f74452L = new lqa(this, (byte) 26);
+        this.f74454b = lzbVar;
+        boolean z2 = lzbVar instanceof szb;
+        this.f74462s = z2 || (lzbVar instanceof xzb) || (lzbVar instanceof wzb);
+        this.f74463w = z2 || (lzbVar instanceof xzb);
+        if (!z2 && !(lzbVar instanceof xzb) && (lzbVar.coordinates.flags & 1) == 0) {
+            z = false;
+        }
+        this.f74464x = z;
+        this.f74448H = z;
+        this.f74465y = z;
+        this.f74453a = new C1025ln(frameLayout, 0L, 120L, new LinearInterpolator());
+        paint.setStyle(Paint.Style.STROKE);
+        m30844d0.setCallback(this);
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
     /* renamed from: b */
-    public static u5b m26365b(String str, CharSequence charSequence, int i) {
-        u5b u5bVar = new u5b(9, false);
-        u5bVar.f72312e = str;
-        u5bVar.f72313f = charSequence;
-        u5bVar.f72324q = i;
-        return u5bVar;
+    public final void m28630b(Canvas canvas) {
+        if (this.f74448H) {
+            float innerRadius = getInnerRadius();
+            RectF rectF = AbstractC0361gm.f23037P;
+            rectF.set(0.0f, 0.0f, getWidth(), getHeight());
+            this.f74451K.rewind();
+            this.f74451K.addRoundRect(rectF, innerRadius, innerRadius, Path.Direction.CW);
+            canvas.save();
+            canvas.clipPath(this.f74451K);
+            int width = getWidth();
+            int height = getHeight();
+            uk9 uk9Var = this.f74460n;
+            uk9Var.setBounds(0, 0, width, height);
+            uk9Var.draw(canvas);
+            canvas.restore();
+        }
     }
 
-    /* renamed from: c */
-    public static u5b m26366c() {
-        return new u5b(0, false);
+    @Override // android.view.View
+    public final boolean dispatchTouchEvent(MotionEvent motionEvent) {
+        int action = motionEvent.getAction();
+        uk9 uk9Var = this.f74460n;
+        i21 i21Var = this.f74461r;
+        if (action == 0) {
+            if (getParent() instanceof View) {
+                View view = (View) getParent();
+                Objects.requireNonNull(view);
+                i21Var.f28939f = new RunnableC1791zd(view, (byte) 5);
+            }
+            i21Var.m11359c(true);
+            uk9Var.setHotspot(motionEvent.getX(), motionEvent.getY());
+            uk9Var.setState(new int[]{R.attr.state_pressed, R.attr.state_enabled});
+        } else if (motionEvent.getAction() == 1 || motionEvent.getAction() == 3) {
+            i21Var.m11359c(false);
+            uk9Var.setState(new int[0]);
+        }
+        super.dispatchTouchEvent(motionEvent);
+        return true;
     }
 
-    /* renamed from: d */
-    public static u5b m26367d() {
-        u5b u5bVar = new u5b(-1, false);
-        u5bVar.f72322o = -1;
-        return u5bVar;
+    public float getInnerRadius() {
+        lzb lzbVar;
+        mzb mzbVar;
+        return (!(getParent() instanceof View) || (lzbVar = this.f74454b) == null || (mzbVar = lzbVar.coordinates) == null) ? getMeasuredHeight() * 0.2f : (mzbVar.flags & 1) != 0 ? (float) (((mzbVar.radius / 100.0d) * getWidth()) / getScaleX()) : getMeasuredHeight() * 0.2f;
     }
 
-    /* renamed from: e */
-    public static u5b m26368e() {
-        return new u5b(1, false);
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        super.onDraw(canvas);
+        float innerRadius = getInnerRadius();
+        m28630b(canvas);
+        if (this.f74463w && this.f74449I && this.f74457e != null) {
+            float measuredWidth = getMeasuredWidth() * 0.7f;
+            float currentTimeMillis = (System.currentTimeMillis() - this.f74450J) / 600.0f;
+            float measuredWidth2 = ((getMeasuredWidth() + measuredWidth) * currentTimeMillis) - measuredWidth;
+            if (currentTimeMillis >= 1.0f) {
+                this.f74449I = false;
+                return;
+            }
+            Matrix matrix = this.f74459h;
+            matrix.reset();
+            matrix.postScale(measuredWidth / 40.0f, 1.0f);
+            matrix.postTranslate(measuredWidth2, 0.0f);
+            this.f74457e.setLocalMatrix(matrix);
+            LinearGradient linearGradient = this.f74457e;
+            Paint paint = this.f74455c;
+            paint.setShader(linearGradient);
+            RectF rectF = AbstractC0361gm.f23037P;
+            rectF.set(0.0f, 0.0f, getWidth(), getHeight());
+            canvas.drawRoundRect(rectF, innerRadius, innerRadius, paint);
+            this.f74458f.setLocalMatrix(matrix);
+            LinearGradient linearGradient2 = this.f74458f;
+            Paint paint2 = this.f74456d;
+            paint2.setShader(linearGradient2);
+            float m8806O = AbstractC0361gm.m8806O(1.5f);
+            paint2.setStrokeWidth(m8806O);
+            float f = m8806O / 2.0f;
+            rectF.inset(f, f);
+            float f2 = innerRadius - f;
+            canvas.drawRoundRect(rectF, f2, f2, paint2);
+            invalidate();
+        }
     }
 
-    /* renamed from: f */
-    public static u5b m26369f() {
-        return new u5b(2, false);
+    @Override // android.view.View
+    public final boolean verifyDrawable(Drawable drawable) {
+        return drawable == this.f74460n || super.verifyDrawable(drawable);
     }
 
-    /* renamed from: g */
-    public static u5b m26370g(CharSequence charSequence) {
-        u5b u5bVar = new u5b(6, false);
-        u5bVar.f72312e = charSequence;
-        return u5bVar;
-    }
-
-    /* JADX WARN: Multi-variable type inference failed */
-    /* renamed from: h */
-    public static u5b m26371h(int i, int i2, boolean z) {
-        u5b u5bVar = new u5b(3, false);
-        u5bVar.f72316i = i;
-        u5bVar.f72318k = z;
-        u5bVar.f72317j = i2;
-        return u5bVar;
-    }
-
-    /* renamed from: i */
-    public static u5b m26372i(TLRPC.User user, boolean z, boolean z2) {
-        u5b u5bVar = new u5b(3, true);
-        u5bVar.f72314g = user;
-        u5bVar.f72318k = z;
-        u5bVar.f72319l = z2;
-        return u5bVar;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (obj == null || u5b.class != obj.getClass()) {
-            return false;
-        }
-        u5b u5bVar = (u5b) obj;
-        int i = this.f29495a;
-        if (i != u5bVar.f29495a) {
-            return false;
-        }
-        if (i == -1 && (this.f72322o != u5bVar.f72322o || this.f72323p != u5bVar.f72323p)) {
-            return false;
-        }
-        if (i == 3 && (this.f72314g != u5bVar.f72314g || this.f72315h != u5bVar.f72315h || this.f72316i != u5bVar.f72316i || this.f72317j != u5bVar.f72317j || this.f72318k != u5bVar.f72318k || this.f72320m != u5bVar.f72320m || this.f72321n != u5bVar.f72321n)) {
-            return false;
-        }
-        if (i == 0 && this.f72310c != u5bVar.f72310c) {
-            return false;
-        }
-        if (i == 2 && !TextUtils.equals(this.f72312e, u5bVar.f72312e)) {
-            return false;
-        }
-        if (this.f29495a == 8 && !TextUtils.equals(this.f72312e, u5bVar.f72312e)) {
-            return false;
-        }
-        int i2 = this.f29495a;
-        if ((i2 == 4 || i2 == 11) && !(TextUtils.equals(this.f72312e, u5bVar.f72312e) && TextUtils.equals(this.f72313f, u5bVar.f72313f))) {
-            return false;
-        }
-        if (this.f29495a == 6 && (!TextUtils.equals(this.f72312e, u5bVar.f72312e) || this.f72310c != u5bVar.f72310c)) {
-            return false;
-        }
-        if (this.f29495a == 7 && (this.f72310c != u5bVar.f72310c || !TextUtils.equals(this.f72312e, u5bVar.f72312e) || this.f72318k != u5bVar.f72318k)) {
-            return false;
-        }
-        if (this.f29495a != 9 || (this.f72324q == u5bVar.f72324q && this.f72311d == u5bVar.f72311d && TextUtils.equals(this.f72312e, u5bVar.f72312e) && TextUtils.equals(this.f72313f, u5bVar.f72313f))) {
-            return this.f29495a != 10 || this.f72324q == u5bVar.f72324q;
-        }
-        return false;
+    /* renamed from: a */
+    public void mo28629a(Canvas canvas) {
     }
 }

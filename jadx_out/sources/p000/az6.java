@@ -1,31 +1,22 @@
 package p000;
 
-import android.content.Context;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public interface az6 {
-    /* renamed from: b */
-    void mo2028b(gy6 gy6Var, boolean z);
-
-    /* renamed from: c */
-    boolean mo2029c(jab jabVar);
-
-    /* renamed from: e */
-    boolean mo2030e();
-
-    /* renamed from: g */
-    boolean mo2031g(ky6 ky6Var);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class az6 extends C0954jq {
 
     /* renamed from: h */
-    void mo2032h(zy6 zy6Var);
+    public final /* synthetic */ iz6 f3656h;
 
-    /* renamed from: i */
-    boolean mo2033i(ky6 ky6Var);
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public az6(iz6 iz6Var, o73 o73Var) {
+        super(o73Var);
+        this.f3656h = iz6Var;
+    }
 
-    /* renamed from: j */
-    void mo2034j();
-
-    /* renamed from: k */
-    void mo2035k(Context context, gy6 gy6Var);
+    @Override // p000.C0954jq
+    /* renamed from: s */
+    public final void mo1796s() {
+        super.mo1796s();
+        this.f3656h.f31715D0 = null;
+    }
 }

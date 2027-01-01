@@ -1,333 +1,409 @@
 .class public final Lorg/telegram/ui/e;
 .super Landroid/animation/AnimatorListenerAdapter;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Lorg/telegram/ui/o;
+.field public final synthetic a:I
+
+.field public final synthetic b:Lorg/telegram/ui/l;
 
 
 # direct methods
-.method public constructor <init>(Lorg/telegram/ui/o;)V
+.method public constructor <init>(Lorg/telegram/ui/l;I)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lorg/telegram/ui/e;->a:Lorg/telegram/ui/o;
+    iput-object p1, p0, Lorg/telegram/ui/e;->b:Lorg/telegram/ui/l;
 
     .line 2
     .line 3
-    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+    iput p2, p0, Lorg/telegram/ui/e;->a:I
 
     .line 4
     .line 5
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+
     .line 6
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
 .method public final onAnimationEnd(Landroid/animation/Animator;)V
-    .locals 4
+    .locals 7
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/e;->a:Lorg/telegram/ui/o;
+    iget-object p1, p0, Lorg/telegram/ui/e;->b:Lorg/telegram/ui/l;
 
     .line 2
     .line 3
-    iget-object p1, p0, Lorg/telegram/ui/o;->g0:Lorg/telegram/ui/ArticleViewer$WindowView;
+    iget-object v0, p1, Lorg/telegram/ui/l;->j0:Lorg/telegram/ui/ArticleViewer$WindowView;
 
     .line 4
     .line 5
-    iget-boolean p1, p1, Lorg/telegram/ui/ArticleViewer$WindowView;->f:Z
+    iget-object v1, p1, Lorg/telegram/ui/l;->h0:Ljava/util/ArrayList;
 
     .line 6
     .line 7
-    const/4 v0, 0x0
+    iget-boolean v0, v0, Lorg/telegram/ui/ArticleViewer$WindowView;->f:Z
 
     .line 8
-    if-eqz p1, :cond_2
-
     .line 9
+    const/4 v2, 0x0
+
     .line 10
-    iget-object p1, p0, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    if-eqz v0, :cond_4
 
     .line 11
     .line 12
-    aget-object p1, p1, v0
+    new-instance v0, Ljava/util/ArrayList;
 
     .line 13
     .line 14
-    const/4 v1, 0x0
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
     .line 15
-    invoke-virtual {p1, v1}, Landroid/view/View;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
-
     .line 16
     .line 17
+    iget-object v3, p1, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
+
     .line 18
-    iget-object p1, p0, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
-
     .line 19
-    .line 20
-    const/4 v1, 0x1
+    aget-object v3, v3, v2
 
+    .line 20
     .line 21
-    aget-object v2, p1, v1
+    const/4 v4, 0x0
 
     .line 22
-    .line 23
-    aget-object v3, p1, v0
+    invoke-virtual {v3, v4}, Landroid/view/View;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
 
+    .line 23
     .line 24
     .line 25
-    aput-object v3, p1, v1
+    iget-object v3, p1, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 26
     .line 27
-    aput-object v2, p1, v0
+    const/4 v4, 0x1
 
     .line 28
+    aget-object v5, v3, v4
+
     .line 29
-    iget-object p1, p0, Lorg/telegram/ui/o;->i0:Lju;
-
     .line 30
-    .line 31
-    invoke-virtual {p1}, Lauc;->i()V
+    aget-object v6, v3, v2
 
+    .line 31
     .line 32
+    aput-object v6, v3, v4
+
     .line 33
     .line 34
-    iget-object p1, p0, Lorg/telegram/ui/o;->b1:Lrl;
+    aput-object v5, v3, v2
 
     .line 35
     .line 36
-    iget-object v2, p0, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object v3, p1, Lorg/telegram/ui/l;->l0:Lav;
 
     .line 37
     .line 38
-    aget-object v2, v2, v0
+    invoke-virtual {v3}, Lejf;->i()V
 
     .line 39
     .line 40
-    invoke-virtual {v2}, Lorg/telegram/ui/m;->getBackgroundColor()I
-
     .line 41
+    iget-object v3, p1, Lorg/telegram/ui/l;->e1:Lkm;
+
     .line 42
     .line 43
-    move-result v2
+    iget-object v5, p1, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 44
-    invoke-virtual {p1, v2, v1}, Lrl;->a(IZ)I
-
     .line 45
+    aget-object v5, v5, v2
+
     .line 46
     .line 47
-    iget-object p1, p0, Lorg/telegram/ui/o;->c1:Lrl;
+    invoke-virtual {v5}, Lorg/telegram/ui/k;->getBackgroundColor()I
 
     .line 48
     .line 49
-    iget-object v2, p0, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
-
     .line 50
+    move-result v5
+
     .line 51
-    aget-object v2, v2, v1
+    invoke-virtual {v3, v5, v4}, Lkm;->a(IZ)I
 
     .line 52
     .line 53
-    invoke-virtual {v2}, Lorg/telegram/ui/m;->getBackgroundColor()I
-
     .line 54
+    iget-object v3, p1, Lorg/telegram/ui/l;->f1:Lkm;
+
     .line 55
     .line 56
-    move-result v2
+    iget-object v5, p1, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 57
-    invoke-virtual {p1, v2, v1}, Lrl;->a(IZ)I
-
     .line 58
+    aget-object v5, v5, v4
+
     .line 59
     .line 60
-    iget-object p1, p0, Lorg/telegram/ui/o;->L:Lgx;
+    invoke-virtual {v5}, Lorg/telegram/ui/k;->getBackgroundColor()I
 
     .line 61
     .line 62
-    if-eqz p1, :cond_0
-
     .line 63
+    move-result v5
+
     .line 64
-    invoke-virtual {p1}, Lgx;->z()V
+    invoke-virtual {v3, v5, v4}, Lkm;->a(IZ)I
 
     .line 65
     .line 66
     .line 67
-    :cond_0
-    iget-object p1, p0, Lorg/telegram/ui/o;->e0:Ljava/util/ArrayList;
+    iget-object v3, p1, Lorg/telegram/ui/l;->O:Lwx;
 
     .line 68
     .line 69
-    invoke-static {v1, p1}, Lxf4;->l(ILjava/util/ArrayList;)Ljava/lang/Object;
+    if-eqz v3, :cond_0
 
     .line 70
     .line 71
+    invoke-virtual {v3}, Lwx;->z()V
+
     .line 72
-    move-result-object p1
-
     .line 73
-    iget-object v2, p0, Lorg/telegram/ui/o;->Q0:Ljib;
-
     .line 74
-    .line 75
-    iget-object v3, p0, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    :cond_0
+    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
 
+    .line 75
     .line 76
     .line 77
-    aget-object v3, v3, v0
+    move-result v3
 
     .line 78
+    sub-int/2addr v3, v4
+
     .line 79
-    iget-object v3, v3, Lorg/telegram/ui/m;->b:Lvw;
+    :goto_0
+    iget v5, p0, Lorg/telegram/ui/e;->a:I
 
     .line 80
     .line 81
-    invoke-virtual {v2, v3}, Lvib;->Q(Landroid/view/ViewGroup;)V
+    if-le v3, v5, :cond_1
 
     .line 82
     .line 83
-    .line 84
-    iget-object v2, p0, Lorg/telegram/ui/o;->Q0:Ljib;
+    invoke-virtual {v1, v3}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
 
+    .line 84
     .line 85
     .line 86
-    iget-object v3, p0, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    move-result-object v5
 
     .line 87
-    .line 88
-    aget-object v3, v3, v0
+    invoke-virtual {v0, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
+    .line 88
     .line 89
     .line 90
-    iget-object v3, v3, Lorg/telegram/ui/m;->d:Lc16;
+    add-int/lit8 v3, v3, -0x1
 
     .line 91
     .line 92
-    iput-object v3, v2, Ljib;->z0:Lc16;
+    goto :goto_0
 
     .line 93
-    .line 94
-    invoke-virtual {v2, v1}, Ljib;->e(Z)V
+    :cond_1
+    iget-object p0, p1, Lorg/telegram/ui/l;->T0:Ly5e;
 
+    .line 94
     .line 95
+    iget-object v1, p1, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
+
     .line 96
     .line 97
-    invoke-virtual {p0, v0}, Lorg/telegram/ui/o;->g0(Z)V
+    aget-object v1, v1, v2
 
     .line 98
     .line 99
-    .line 100
-    invoke-virtual {p0}, Lorg/telegram/ui/o;->d0()V
+    iget-object v1, v1, Lorg/telegram/ui/k;->b:Lmx;
 
+    .line 100
     .line 101
+    invoke-virtual {p0, v1}, Lk6e;->Q(Landroid/view/ViewGroup;)V
+
     .line 102
     .line 103
-    iget-object v2, p0, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
-
     .line 104
+    iget-object p0, p1, Lorg/telegram/ui/l;->T0:Ly5e;
+
     .line 105
-    aget-object v2, v2, v1
-
     .line 106
-    .line 107
-    invoke-virtual {v2}, Lorg/telegram/ui/m;->a()V
+    iget-object v1, p1, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
+    .line 107
     .line 108
+    aget-object v1, v1, v2
+
     .line 109
     .line 110
-    iget-object v2, p0, Lorg/telegram/ui/o;->v0:[Lorg/telegram/ui/m;
+    iget-object v1, v1, Lorg/telegram/ui/k;->d:Ll36;
 
     .line 111
     .line 112
-    aget-object v1, v2, v1
+    iput-object v1, p0, Ly5e;->z0:Ll36;
 
     .line 113
     .line 114
-    const/16 v2, 0x8
+    invoke-virtual {p0, v4}, Ly5e;->e(Z)V
 
     .line 115
     .line 116
-    invoke-virtual {v1, v2}, Landroid/view/View;->setVisibility(I)V
-
     .line 117
+    invoke-virtual {p1, v2}, Lorg/telegram/ui/l;->g0(Z)V
+
     .line 118
     .line 119
-    instance-of v1, p1, Lmw;
-
     .line 120
-    .line 121
-    if-eqz v1, :cond_1
+    invoke-virtual {p1}, Lorg/telegram/ui/l;->d0()V
 
+    .line 121
     .line 122
     .line 123
-    move-object v1, p1
+    iget-object p0, p1, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
 
     .line 124
-    check-cast v1, Lmw;
-
     .line 125
-    .line 126
-    invoke-virtual {v1}, Lwu0;->a()V
+    aget-object p0, p0, v4
 
+    .line 126
     .line 127
+    invoke-virtual {p0}, Lorg/telegram/ui/k;->a()V
+
     .line 128
     .line 129
-    :cond_1
-    instance-of v1, p1, Lorg/telegram/tgnet/TLRPC$WebPage;
-
     .line 130
+    iget-object p0, p1, Lorg/telegram/ui/l;->y0:[Lorg/telegram/ui/k;
+
     .line 131
-    if-eqz v1, :cond_3
-
     .line 132
+    aget-object p0, p0, v4
+
     .line 133
-    check-cast p1, Lorg/telegram/tgnet/TLRPC$WebPage;
-
     .line 134
-    .line 135
-    invoke-static {p1}, Louc;->o(Lorg/telegram/tgnet/TLRPC$WebPage;)V
+    const/16 v1, 0x8
 
+    .line 135
     .line 136
+    invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
+
     .line 137
     .line 138
-    goto :goto_0
-
     .line 139
-    :cond_2
-    invoke-virtual {p0}, Lorg/telegram/ui/o;->S()V
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
 
     .line 140
     .line 141
     .line 142
-    invoke-virtual {p0}, Lorg/telegram/ui/o;->K()V
+    move-result p0
 
     .line 143
+    move v1, v2
+
     .line 144
+    :cond_2
+    :goto_1
+    if-ge v1, p0, :cond_5
+
     .line 145
-    :cond_3
-    :goto_0
-    iget-object p1, p0, Lorg/telegram/ui/o;->g0:Lorg/telegram/ui/ArticleViewer$WindowView;
-
     .line 146
-    .line 147
-    iput-boolean v0, p1, Lorg/telegram/ui/ArticleViewer$WindowView;->f:Z
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
+    .line 147
     .line 148
     .line 149
-    iput-boolean v0, p1, Lorg/telegram/ui/ArticleViewer$WindowView;->d:Z
+    move-result-object v3
 
     .line 150
-    .line 151
-    iput-boolean v0, p0, Lorg/telegram/ui/o;->V0:Z
+    add-int/lit8 v1, v1, 0x1
 
+    .line 151
     .line 152
+    instance-of v4, v3, Ldx;
+
     .line 153
+    .line 154
+    if-eqz v4, :cond_3
+
+    .line 155
+    .line 156
+    move-object v4, v3
+
+    .line 157
+    check-cast v4, Ldx;
+
+    .line 158
+    .line 159
+    invoke-virtual {v4}, Llv0;->a()V
+
+    .line 160
+    .line 161
+    .line 162
+    :cond_3
+    instance-of v4, v3, Lbrc;
+
+    .line 163
+    .line 164
+    if-eqz v4, :cond_2
+
+    .line 165
+    .line 166
+    check-cast v3, Lbrc;
+
+    .line 167
+    .line 168
+    invoke-static {v3}, Lrjf;->o(Lbrc;)V
+
+    .line 169
+    .line 170
+    .line 171
+    goto :goto_1
+
+    .line 172
+    :cond_4
+    invoke-virtual {p1}, Lorg/telegram/ui/l;->S()V
+
+    .line 173
+    .line 174
+    .line 175
+    invoke-virtual {p1}, Lorg/telegram/ui/l;->K()V
+
+    .line 176
+    .line 177
+    .line 178
+    :cond_5
+    iget-object p0, p1, Lorg/telegram/ui/l;->j0:Lorg/telegram/ui/ArticleViewer$WindowView;
+
+    .line 179
+    .line 180
+    iput-boolean v2, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->f:Z
+
+    .line 181
+    .line 182
+    iput-boolean v2, p0, Lorg/telegram/ui/ArticleViewer$WindowView;->d:Z
+
+    .line 183
+    .line 184
+    iput-boolean v2, p1, Lorg/telegram/ui/l;->Y0:Z
+
+    .line 185
+    .line 186
     return-void
 .end method

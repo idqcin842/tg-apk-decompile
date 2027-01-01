@@ -1,27 +1,38 @@
 package p000;
 
-import android.app.PendingIntent;
-import android.os.Parcel;
-import android.os.Parcelable;
+import org.webrtc.MediaStreamTrack;
+import org.webrtc.NativeLifecycleLock;
+import org.webrtc.PeerConnectionFactory;
+import org.webrtc.RtpCapabilities;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class f48 extends AbstractC0005a4 {
-    public static final Parcelable.Creator<f48> CREATOR = new jt6((byte) 8);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class f48 implements NativeLifecycleLock.NativePointerCallable {
 
     /* renamed from: a */
-    public final PendingIntent f17305a;
+    public final /* synthetic */ byte f17259a;
 
-    public f48(PendingIntent pendingIntent) {
-        pendingIntent.getClass();
-        this.f17305a = pendingIntent;
+    /* renamed from: b */
+    public final /* synthetic */ MediaStreamTrack.MediaType f17260b;
+
+    public /* synthetic */ f48(MediaStreamTrack.MediaType mediaType, byte b) {
+        this.f17259a = b;
+        this.f17260b = mediaType;
     }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        parcel.getClass();
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29781k(parcel, 1, this.f17305a, i);
-        wse.m29789s(parcel, m29788r);
+    @Override // org.webrtc.NativeLifecycleLock.NativePointerCallable
+    public final Object call(long j) {
+        RtpCapabilities lambda$getRtpReceiverCapabilities$8;
+        RtpCapabilities lambda$getRtpSenderCapabilities$9;
+        byte b = this.f17259a;
+        MediaStreamTrack.MediaType mediaType = this.f17260b;
+        switch (b) {
+            case 0:
+                lambda$getRtpReceiverCapabilities$8 = PeerConnectionFactory.lambda$getRtpReceiverCapabilities$8(mediaType, j);
+                return lambda$getRtpReceiverCapabilities$8;
+            default:
+                lambda$getRtpSenderCapabilities$9 = PeerConnectionFactory.lambda$getRtpSenderCapabilities$9(mediaType, j);
+                return lambda$getRtpSenderCapabilities$9;
+        }
     }
 }

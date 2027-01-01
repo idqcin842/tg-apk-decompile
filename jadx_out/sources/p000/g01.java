@@ -1,94 +1,79 @@
 package p000;
 
-import android.os.Bundle;
-import android.os.SharedMemory;
-import android.system.OsConstants;
-import java.nio.ByteBuffer;
+import android.content.Context;
+import android.graphics.Typeface;
+import android.widget.ImageView;
+import android.widget.LinearLayout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class g01 {
-
-    /* renamed from: a */
-    public final SharedMemory f20081a;
-
-    public g01(SharedMemory sharedMemory) {
-        this.f20081a = sharedMemory;
-    }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class g01 extends fz0 {
 
     /* renamed from: a */
-    public static g01 m8120a(byte[] bArr) {
-        SharedMemory sharedMemory;
-        try {
-            sharedMemory = SharedMemory.create("BundleableByteArray", bArr.length);
-        } catch (Exception e) {
-            e = e;
-            sharedMemory = null;
-        }
-        try {
-            ByteBuffer mapReadWrite = sharedMemory.mapReadWrite();
-            mapReadWrite.put(bArr);
-            SharedMemory.unmap(mapReadWrite);
-            sharedMemory.setProtect(OsConstants.PROT_READ);
-            return new g01(sharedMemory);
-        } catch (Exception e2) {
-            e = e2;
-            pbd.m21636g("BundleableByteArray", "Failed to allocate shared memory for byte array, size=" + bArr.length, e);
-            if (sharedMemory != null) {
-                sharedMemory.close();
-            }
-            return null;
-        }
-    }
+    public final x09 f19754a;
 
-    /* JADX WARN: Removed duplicated region for block: B:21:0x003c  */
     /* renamed from: b */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public static byte[] m8121b(Bundle bundle) {
-        ByteBuffer byteBuffer;
-        Throwable th;
-        SharedMemory sharedMemory = (SharedMemory) bundle.getParcelable(i01.f28557f);
-        if (sharedMemory == null) {
-            return null;
+    public final c56 f19755b;
+
+    /* renamed from: c */
+    public final c56 f19756c;
+
+    /* renamed from: d */
+    public final LinearLayout f19757d;
+
+    /* renamed from: e */
+    public final int f19758e;
+
+    public g01(Context context, s7e s7eVar) {
+        super(context, s7eVar);
+        int i = w7e.f81933qj;
+        this.f19758e = getThemedColor(i);
+        setBackground(getThemedColor(w7e.f81885oj));
+        x09 x09Var = new x09(context);
+        this.f19754a = x09Var;
+        x09Var.setScaleType(ImageView.ScaleType.CENTER);
+        addView(x09Var, zch.m33992h(56.0f, 48.0f, 8388627));
+        getThemedColor(i);
+        int i2 = w7e.f81909pj;
+        getThemedColor(i2);
+        LinearLayout linearLayout = new LinearLayout(context);
+        this.f19757d = linearLayout;
+        linearLayout.setOrientation(1);
+        addView(linearLayout, zch.m33993i(-2.0f, -2.0f, 8388627, 52.0f, 8.0f, 8.0f, 8.0f));
+        c56 c56Var = new c56(context, null);
+        this.f19755b = c56Var;
+        c56Var.setPadding(AbstractC0361gm.m8796M(4.0f), 0, AbstractC0361gm.m8796M(4.0f), 0);
+        z8e.m33887W(c56Var, i, s7eVar);
+        c56Var.setTextSize(1, 14.0f);
+        c56Var.setTypeface(AbstractC0361gm.m8940o());
+        linearLayout.addView(c56Var);
+        c56 c56Var2 = new c56(context, null);
+        this.f19756c = c56Var2;
+        c56Var2.setPadding(AbstractC0361gm.m8796M(4.0f), 0, AbstractC0361gm.m8796M(4.0f), 0);
+        z8e.m33887W(c56Var2, i, s7eVar);
+        z8e.m33870F(c56Var2, i2, s7eVar);
+        c56Var2.setTypeface(Typeface.SANS_SERIF);
+        c56Var2.setTextSize(1, 13.0f);
+        linearLayout.addView(c56Var2);
+    }
+
+    /* renamed from: g */
+    public final void m7537g(int i, int i2, int i3, String... strArr) {
+        x09 x09Var = this.f19754a;
+        x09Var.m31483f(i, i2, i3, null);
+        for (String str : strArr) {
+            x09Var.m31485h(this.f19758e, str);
         }
-        try {
-            byteBuffer = sharedMemory.mapReadOnly();
-            try {
-                try {
-                    byte[] bArr = new byte[sharedMemory.getSize()];
-                    byteBuffer.get(bArr);
-                    SharedMemory.unmap(byteBuffer);
-                    sharedMemory.close();
-                    return bArr;
-                } catch (Exception e) {
-                    e = e;
-                    pbd.m21636g("BundleableByteArray", "Failed to read byte array from shared memory", e);
-                    if (byteBuffer != null) {
-                        SharedMemory.unmap(byteBuffer);
-                    }
-                    sharedMemory.close();
-                    return null;
-                }
-            } catch (Throwable th2) {
-                th = th2;
-                if (byteBuffer != null) {
-                    SharedMemory.unmap(byteBuffer);
-                }
-                sharedMemory.close();
-                throw th;
-            }
-        } catch (Exception e2) {
-            e = e2;
-            byteBuffer = null;
-        } catch (Throwable th3) {
-            byteBuffer = null;
-            th = th3;
-            if (byteBuffer != null) {
-            }
-            sharedMemory.close();
-            throw th;
-        }
+    }
+
+    @Override // p000.oz0
+    public CharSequence getAccessibilityText() {
+        return ((Object) this.f19755b.getText()) + ".\n" + ((Object) this.f19756c.getText());
+    }
+
+    @Override // p000.oz0
+    public final void onShow() {
+        super.onShow();
+        this.f19754a.m31481d();
     }
 }

@@ -1,28 +1,36 @@
 package p000;
 
-import android.os.Bundle;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public interface d3d {
-    /* renamed from: J1 */
-    void mo4909J1(hq2 hq2Var, C1026lo c1026lo, boolean z);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class d3d extends TLObject {
+    public ArrayList<kjb> chats;
+    public TLRPC.MessageMedia media;
+    public ArrayList<ioc> users;
 
-    /* renamed from: L */
-    void mo4910L(Bundle bundle);
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.webPagePreview";
+    }
 
-    /* renamed from: N0 */
-    void mo4911N0(int i);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.media = TLRPC.MessageMedia.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.chats = Vector.deserialize(inputSerializedData, new wod((byte) 24), z);
+        this.users = Vector.deserialize(inputSerializedData, new wod((byte) 17), z);
+    }
 
-    /* renamed from: U1 */
-    void mo4912U1();
-
-    /* renamed from: c */
-    void mo4913c();
-
-    /* renamed from: d */
-    vd0 mo4914d(vd0 vd0Var);
-
-    /* renamed from: w1 */
-    boolean mo4915w1();
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1936029524);
+        this.media.serializeToStream(outputSerializedData);
+        Vector.serialize(outputSerializedData, this.chats);
+        Vector.serialize(outputSerializedData, this.users);
+    }
 }

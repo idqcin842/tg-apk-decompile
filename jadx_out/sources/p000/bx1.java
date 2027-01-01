@@ -11,161 +11,66 @@ import android.util.Pair;
 import java.util.ArrayList;
 import org.telegram.messenger.ImageReceiver;
 import org.telegram.messenger.Utilities;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
 import org.telegram.p006ui.Components.ChatAttachAlertPhotoLayout;
 import org.telegram.p006ui.Components.FragmentContextView;
 import org.telegram.p006ui.LaunchActivity;
 import org.telegram.tgnet.ResultCallback;
 import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class bx1 implements InterfaceC1503rj, InterfaceC1423pd, nh3, ak5, u86, ov6, kf6, op9, qb7, y85, jb7, w23 {
+public final /* synthetic */ class bx1 implements InterfaceC0985kk, InterfaceC1090ne, vi3, km5, za6, gx6, wh6, rq9, fd7, mb5, yc7, x23 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f7086a;
+    public final /* synthetic */ byte f6707a;
 
     /* renamed from: b */
-    public final /* synthetic */ long f7087b;
+    public final /* synthetic */ long f6708b;
 
     /* renamed from: c */
-    public final /* synthetic */ Object f7088c;
+    public final /* synthetic */ Object f6709c;
 
-    public /* synthetic */ bx1(long j, g80 g80Var) {
-        this.f7086a = (byte) 11;
-        this.f7087b = j;
-        this.f7088c = g80Var;
+    public /* synthetic */ bx1(long j, f90 f90Var) {
+        this.f6707a = (byte) 12;
+        this.f6708b = j;
+        this.f6709c = f90Var;
     }
 
-    @Override // p000.ak5
-    /* renamed from: G0 */
-    public final void mo1091G0(int i, Drawable drawable) {
-        byte b = this.f7086a;
+    @Override // p000.km5
+    /* renamed from: I */
+    public final void mo2859I(ImageReceiver imageReceiver) {
+        byte b = this.f6707a;
     }
 
-    @Override // p000.ak5
-    /* renamed from: N */
-    public final void mo1092N(ImageReceiver imageReceiver) {
-        byte b = this.f7086a;
-    }
-
-    @Override // p000.qb7
-    /* renamed from: a */
-    public final void mo3344a(String str) {
-        e6b e6bVar = (e6b) this.f7088c;
-        d97.m5125s1(e6bVar.f14611a0.f40343a).m5225O1().m21450q(this.f7087b, str, new w5b(e6bVar, (byte) 2));
-    }
-
-    @Override // p000.op9
-    public final Object apply(Object obj) {
-        g80 g80Var = (g80) this.f7088c;
-        SQLiteDatabase sQLiteDatabase = (SQLiteDatabase) obj;
-        ContentValues contentValues = new ContentValues();
-        contentValues.put("next_request_ms", Long.valueOf(this.f7087b));
-        String str = g80Var.f20752a;
-        ik8 ik8Var = g80Var.f20754c;
-        if (sQLiteDatabase.update("transport_contexts", contentValues, "backend_name = ? and priority = ?", new String[]{str, String.valueOf(jk8.m13389a(ik8Var))}) < 1) {
-            contentValues.put("backend_name", str);
-            contentValues.put("priority", Integer.valueOf(jk8.m13389a(ik8Var)));
-            sQLiteDatabase.insert("transport_contexts", null, contentValues);
-        }
-        return null;
-    }
-
-    @Override // p000.u86
-    /* renamed from: b */
-    public final void mo3345b(TLRPC.MessageMedia messageMedia, int i, boolean z, int i2, long j) {
-        byte b = this.f7086a;
-        Object obj = this.f7088c;
-        switch (b) {
-            case 6:
-                float[] fArr = FragmentContextView.f51763W0;
-                h5a.m10147B(((l96) obj).f38802h.f78652K1).m10212q0(f5a.m7212d(messageMedia, this.f7087b, null, null, null, null, true, 0));
-                break;
-            default:
-                String str = LaunchActivity.f52606A1;
-                h5a.m10147B(((int[]) obj)[0]).m10212q0(f5a.m7212d(messageMedia, this.f7087b, null, null, null, null, true, 0));
-                break;
-        }
-    }
-
-    @Override // p000.kf6
-    /* renamed from: c */
-    public final boolean mo3346c(lf6 lf6Var, boolean z) {
-        o8c o8cVar = (o8c) this.f7088c;
-        if (!z) {
-            return true;
-        }
-        o8cVar.mo1633a(Long.valueOf(this.f7087b), lf6Var);
-        return true;
-    }
-
-    @Override // p000.w23
-    public final y23 createDataSource() {
-        return new kbc(((obc) this.f7088c).f48590h.createDataSource(), this.f7087b);
-    }
-
-    @Override // p000.nh3
-    /* renamed from: d */
-    public final void mo3347d(TLRPC.TL_error tL_error, String str) {
-        v8c v8cVar = (v8c) this.f7088c;
-        if (str == null) {
-            qi3.m22691K(tL_error);
-        }
-        AbstractC1097nl.m16744f3(new ni3(v8cVar, str), Math.max(0L, (this.f7087b + 1200) - SystemClock.uptimeMillis()));
-    }
-
-    @Override // p000.y85
-    /* renamed from: f */
-    public final void mo3349f(int i, ArrayList arrayList) {
-        hvb hvbVar = (hvb) this.f7088c;
-        AbstractC1227e abstractC1227e = hvbVar.f28215b;
-        int size = arrayList.size();
-        int[] iArr = new int[1];
-        TLRPC.TL_messages_invitedUsers tL_messages_invitedUsers = new TLRPC.TL_messages_invitedUsers();
-        tL_messages_invitedUsers.updates = new TLRPC.TL_updates();
-        int i2 = 0;
-        while (i2 < size) {
-            TLRPC.User user = (TLRPC.User) arrayList.get(i2);
-            d97 messagesController = abstractC1227e.getMessagesController();
-            RunnableC1459qc runnableC1459qc = new RunnableC1459qc((byte) 10);
-            long j = this.f7087b;
-            messagesController.m5342j(j, user, i, null, abstractC1227e, false, runnableC1459qc, null, new ed1(hvbVar, tL_messages_invitedUsers, iArr, size, arrayList, j), false);
-            i2++;
-            size = size;
-            iArr = iArr;
-            tL_messages_invitedUsers = tL_messages_invitedUsers;
-        }
-    }
-
-    @Override // p000.ak5
-    /* renamed from: g0 */
-    public final void mo1093g0(ImageReceiver imageReceiver, boolean z, boolean z2, boolean z3) {
-        switch (this.f7086a) {
+    @Override // p000.km5
+    /* renamed from: S */
+    public final void mo2860S(ImageReceiver imageReceiver, boolean z, boolean z2, boolean z3) {
+        switch (this.f6707a) {
             case 4:
-                w01 w01Var = (w01) this.f7088c;
-                long j = this.f7087b;
-                yj5 m17994p = imageReceiver.m17994p();
-                if (z && m17994p != null) {
-                    Bitmap bitmap = m17994p.f87460c;
+                m11 m11Var = (m11) this.f6709c;
+                long j = this.f6708b;
+                hm5 m18927o = imageReceiver.m18927o();
+                if (z && m18927o != null) {
+                    Bitmap bitmap = m18927o.f27538c;
                     if (bitmap == null) {
-                        Drawable drawable = m17994p.f87461d;
+                        Drawable drawable = m18927o.f27539d;
                         if (drawable instanceof BitmapDrawable) {
                             bitmap = ((BitmapDrawable) drawable).getBitmap();
                         }
                     }
-                    w01Var.onComplete(new Pair(Long.valueOf(j), bitmap));
+                    m11Var.onComplete(new Pair(Long.valueOf(j), bitmap));
                     break;
                 }
                 break;
             default:
-                ResultCallback resultCallback = (ResultCallback) this.f7088c;
-                long j2 = this.f7087b;
-                yj5 m17994p2 = imageReceiver.m17994p();
-                if (z && m17994p2 != null && !m17994p2.f87460c.isRecycled()) {
-                    Bitmap bitmap2 = m17994p2.f87460c;
+                ResultCallback resultCallback = (ResultCallback) this.f6709c;
+                long j2 = this.f6708b;
+                hm5 m18927o2 = imageReceiver.m18927o();
+                if (z && m18927o2 != null && !m18927o2.f27538c.isRecycled()) {
+                    Bitmap bitmap2 = m18927o2.f27538c;
                     if (bitmap2 == null) {
-                        Drawable drawable2 = m17994p2.f87461d;
+                        Drawable drawable2 = m18927o2.f27539d;
                         if (drawable2 instanceof BitmapDrawable) {
                             bitmap2 = ((BitmapDrawable) drawable2).getBitmap();
                         }
@@ -179,7 +84,7 @@ public final /* synthetic */ class bx1 implements InterfaceC1503rj, InterfaceC14
                         if (resultCallback != null) {
                             resultCallback.onComplete(new Pair(Long.valueOf(j2), bitmap2));
                         }
-                        Utilities.f50155e.m10678b(new hc2(j2, bitmap2, (byte) 1));
+                        Utilities.f52011e.m31119b(new ic2(j2, bitmap2, (byte) 1));
                         break;
                     }
                 }
@@ -187,106 +92,207 @@ public final /* synthetic */ class bx1 implements InterfaceC1503rj, InterfaceC14
         }
     }
 
-    @Override // p000.InterfaceC1503rj
-    /* renamed from: l */
-    public final void mo135l(int i, int i2, boolean z) {
-        boolean m23031R0;
-        qy1 qy1Var = (qy1) this.f7088c;
-        ey1 ey1Var = qy1Var.f61482H1;
-        ChatAttachAlertPhotoLayout chatAttachAlertPhotoLayout = qy1Var.f61623p1;
-        long j = this.f7087b;
-        if (ey1Var == chatAttachAlertPhotoLayout || ey1Var == qy1Var.f61656w1) {
-            m23031R0 = qy1Var.m23031R0(z, i, i2, j, qy1Var.m23095w0());
-        } else {
-            if (!ey1Var.mo2015W(z, i, i2, j, qy1Var.m23095w0())) {
-                qy1Var.f61475F4 = true;
-                qy1Var.dismiss();
-            }
-            m23031R0 = false;
+    @Override // p000.fd7
+    /* renamed from: a */
+    public final void mo2861a(String str) {
+        q6b q6bVar = (q6b) this.f6709c;
+        ra7.m25539w1(q6bVar.f62079d0.f6389a).m25664S1().m28541q(this.f6708b, str, new i6b(q6bVar, (byte) 2));
+    }
+
+    @Override // p000.rq9
+    public final Object apply(Object obj) {
+        f90 f90Var = (f90) this.f6709c;
+        SQLiteDatabase sQLiteDatabase = (SQLiteDatabase) obj;
+        ContentValues contentValues = new ContentValues();
+        contentValues.put("next_request_ms", Long.valueOf(this.f6708b));
+        String str = f90Var.f17780a;
+        bm8 bm8Var = f90Var.f17782c;
+        if (sQLiteDatabase.update("transport_contexts", contentValues, "backend_name = ? and priority = ?", new String[]{str, String.valueOf(cm8.m3848a(bm8Var))}) < 1) {
+            contentValues.put("backend_name", str);
+            contentValues.put("priority", Integer.valueOf(cm8.m3848a(bm8Var)));
+            sQLiteDatabase.insert("transport_contexts", null, contentValues);
         }
-        ku1 ku1Var = qy1Var.f61611m1;
-        if (ku1Var != null) {
-            ku1Var.m29236f(!m23031R0);
-            qy1Var.f61611m1 = null;
+        return null;
+    }
+
+    @Override // p000.za6
+    /* renamed from: b */
+    public final void mo2862b(TLRPC.MessageMedia messageMedia, int i, boolean z, int i2, long j) {
+        byte b = this.f6707a;
+        Object obj = this.f6709c;
+        switch (b) {
+            case 6:
+                float[] fArr = FragmentContextView.f53508Z0;
+                h6a.m10107B(((qb6) obj).f62532h.f25233K1).m10172q0(f6a.m6788e(messageMedia, this.f6708b, null, null, null, null, true, 0));
+                break;
+            default:
+                String str = LaunchActivity.f54483G1;
+                h6a.m10107B(((int[]) obj)[0]).m10172q0(f6a.m6788e(messageMedia, this.f6708b, null, null, null, null, true, 0));
+                break;
         }
     }
 
-    @Override // p000.InterfaceC1423pd
-    /* renamed from: p */
-    public final void mo879p(DialogC1536sd dialogC1536sd, int i) {
-        byte b = this.f7086a;
-        long j = this.f7087b;
-        Object obj = this.f7088c;
+    @Override // p000.wh6
+    /* renamed from: c */
+    public final boolean mo2863c(xh6 xh6Var, boolean z) {
+        mwe mweVar = (mwe) this.f6709c;
+        if (!z) {
+            return true;
+        }
+        mweVar.mo80a(Long.valueOf(this.f6708b), xh6Var);
+        return true;
+    }
+
+    @Override // p000.km5
+    /* renamed from: c0 */
+    public final void mo2864c0(int i, Drawable drawable) {
+        byte b = this.f6707a;
+    }
+
+    @Override // p000.x23
+    public final z23 createDataSource() {
+        return new o0f(((s0f) this.f6709c).f67841h.createDataSource(), this.f6708b);
+    }
+
+    @Override // p000.vi3
+    /* renamed from: d */
+    public final void mo2865d(TLRPC.TL_error tL_error, String str) {
+        twe tweVar = (twe) this.f6709c;
+        if (str == null) {
+            ck3.m3784K(tL_error);
+        }
+        AbstractC0361gm.m8914i3(new zj3(tweVar, str), Math.max(0L, (this.f6708b + 1200) - SystemClock.uptimeMillis()));
+    }
+
+    @Override // p000.mb5
+    /* renamed from: g */
+    public final void mo1380g(int i, ArrayList arrayList) {
+        yie yieVar = (yie) this.f6709c;
+        AbstractC1224e abstractC1224e = yieVar.f89977b;
+        int size = arrayList.size();
+        int[] iArr = new int[1];
+        d1d d1dVar = new d1d();
+        d1dVar.updates = new boc();
+        int i2 = 0;
+        while (i2 < size) {
+            ioc iocVar = (ioc) arrayList.get(i2);
+            ra7 messagesController = abstractC1224e.getMessagesController();
+            RunnableC1126od runnableC1126od = new RunnableC1126od((byte) 10);
+            long j = this.f6708b;
+            messagesController.m25759j(j, iocVar, i, null, abstractC1224e, false, runnableC1126od, null, new kd1(yieVar, d1dVar, iArr, size, arrayList, j), false);
+            i2++;
+            size = size;
+            iArr = iArr;
+            d1dVar = d1dVar;
+        }
+    }
+
+    @Override // p000.gx6
+    /* renamed from: i */
+    public final Object mo1736i(pv6 pv6Var, ou6 ou6Var, int i) {
+        try {
+            return pv6Var.m24093o(ou6Var, kn5.m14652u(yq6.m33166a(ou6Var.f57204c, (Bundle) this.f6709c)), 0, this.f6708b);
+        } catch (RuntimeException e) {
+            y0g.m32564h("MediaSessionStub", "Ignoring malformed Bundle for MediaItem", e);
+            return m8h.m16234b(e);
+        }
+    }
+
+    @Override // p000.yc7
+    /* renamed from: j */
+    public final void mo69j(boolean z) {
+        pr1 pr1Var = ((fle) this.f6709c).f18689s;
+        if (tj8.m27878A(pr1Var)) {
+            pr1Var.m23716Sa(this.f6708b, false);
+        }
+    }
+
+    /* renamed from: m */
+    public final void m2866m(long j, Bitmap bitmap) {
+        si8 si8Var = ((ll9) this.f6709c).f40923k;
+        ((kn9) si8Var.f69535b).f38253i.post(new ga6((Object) si8Var, this.f6708b + j, (Object) bitmap, (byte) 28));
+    }
+
+    @Override // p000.InterfaceC1090ne
+    /* renamed from: u */
+    public final void mo188u(DialogC1643ve dialogC1643ve, int i) {
+        byte b = this.f6707a;
+        long j = this.f6708b;
+        Object obj = this.f6709c;
         switch (b) {
             case 1:
-                uu9 uu9Var = ((gf3) obj).f22379D0.f6919e0;
-                eh3 eh3Var = (eh3) uu9Var.f18637y0.m32277f(j);
-                if (eh3Var != null) {
-                    uu9Var.f18637y0.m32283l(j);
-                    uu9Var.f18630u0.remove(eh3Var);
-                    uu9Var.f18633w0.remove(eh3Var);
-                    uu9Var.f18631v0.remove(eh3Var);
-                    uu9Var.mo2207f();
-                    sb7.m24352a0(uu9Var.f18629t0).f66098a.m10678b(new RunnableC1700wt((Object) uu9Var, j, (byte) 15));
+                uv9 uv9Var = ((pg3) obj).f59023G0.f6651h0;
+                mi3 mi3Var = (mi3) uv9Var.f47065B0.m13134f(j);
+                if (mi3Var != null) {
+                    uv9Var.f47065B0.m13140l(j);
+                    uv9Var.f47128x0.remove(mi3Var);
+                    uv9Var.f47131z0.remove(mi3Var);
+                    uv9Var.f47130y0.remove(mi3Var);
+                    uv9Var.mo801f();
+                    hd7.m10382b0(uv9Var.f47126w0).f26607a.m31119b(new RunnableC1398ou((Object) uv9Var, j, (byte) 14));
                     break;
                 }
                 break;
             default:
-                ((pe3) obj).f56901a.getMediaDataController().m10924R1(j);
+                ((te3) obj).f71973a.getMediaDataController().m5284S1(j);
                 break;
         }
     }
 
-    @Override // p000.ov6
-    /* renamed from: q */
-    public final Object mo3287q(xt6 xt6Var, ts6 ts6Var, int i) {
-        try {
-            return xt6Var.m30992o(ts6Var, bl5.m2956u(cp6.m4520a(ts6Var.f71389c, (Bundle) this.f7088c)), 0, this.f7087b);
-        } catch (RuntimeException e) {
-            pbd.m21636g("MediaSessionStub", "Ignoring malformed Bundle for MediaItem", e);
-            return ehe.m6590b(e);
+    @Override // p000.InterfaceC0985kk
+    /* renamed from: v */
+    public final void mo189v(int i, int i2, boolean z) {
+        boolean m18118R0;
+        ny1 ny1Var = (ny1) this.f6709c;
+        by1 by1Var = ny1Var.f48598K1;
+        ChatAttachAlertPhotoLayout chatAttachAlertPhotoLayout = ny1Var.f48739s1;
+        long j = this.f6708b;
+        if (by1Var == chatAttachAlertPhotoLayout || by1Var == ny1Var.f48772z1) {
+            m18118R0 = ny1Var.m18118R0(z, i, i2, j, ny1Var.m18182w0());
+        } else {
+            if (!by1Var.mo5W(z, i, i2, j, ny1Var.m18182w0())) {
+                ny1Var.f48591I4 = true;
+                ny1Var.dismiss();
+            }
+            m18118R0 = false;
+        }
+        iu1 iu1Var = ny1Var.f48727p1;
+        if (iu1Var != null) {
+            iu1Var.m6716f(!m18118R0);
+            ny1Var.f48727p1 = null;
         }
     }
 
-    @Override // p000.jb7
-    /* renamed from: s */
-    public final void mo3350s(boolean z) {
-        vr1 vr1Var = ((nxb) this.f7088c).f47235s;
-        if (bi8.m2837z(vr1Var)) {
-            vr1Var.m28095Ha(this.f7087b, false);
-        }
-    }
-
-    public /* synthetic */ bx1(qi3 qi3Var, long j, v8c v8cVar) {
-        this.f7086a = (byte) 3;
-        this.f7087b = j;
-        this.f7088c = v8cVar;
+    public /* synthetic */ bx1(ck3 ck3Var, long j, twe tweVar) {
+        this.f6707a = (byte) 3;
+        this.f6708b = j;
+        this.f6709c = tweVar;
     }
 
     public /* synthetic */ bx1(Object obj, long j, byte b) {
-        this.f7086a = b;
-        this.f7088c = obj;
-        this.f7087b = j;
+        this.f6707a = b;
+        this.f6709c = obj;
+        this.f6708b = j;
     }
 
-    /* renamed from: i */
-    private final void m3342i(ImageReceiver imageReceiver) {
+    /* renamed from: k */
+    private final void m2857k(ImageReceiver imageReceiver) {
     }
 
-    /* renamed from: j */
-    private final void m3343j(ImageReceiver imageReceiver) {
+    /* renamed from: l */
+    private final void m2858l(ImageReceiver imageReceiver) {
     }
 
-    @Override // p000.y85
+    @Override // p000.mb5
     /* renamed from: e */
-    public final void mo3348e(TLRPC.User user) {
+    public final void mo1379e(ioc iocVar) {
     }
 
-    /* renamed from: g */
-    private final void m3340g(int i, Drawable drawable) {
+    /* renamed from: f */
+    private final void m2855f(int i, Drawable drawable) {
     }
 
     /* renamed from: h */
-    private final void m3341h(int i, Drawable drawable) {
+    private final void m2856h(int i, Drawable drawable) {
     }
 }

@@ -1,115 +1,125 @@
 package p000;
 
-import android.animation.ValueAnimator;
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.Rect;
-import android.graphics.RectF;
 import android.view.View;
-import org.telegram.tgnet.TLObject;
+import android.view.ViewGroup;
+import java.lang.ref.WeakReference;
+import java.util.Iterator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class pj0 extends View {
+public class pj0 {
 
     /* renamed from: a */
-    public final C1546sn f57291a;
+    public final cz4 f59451a;
 
     /* renamed from: b */
-    public float f57292b;
+    public final cz4 f59452b;
 
     /* renamed from: c */
-    public ValueAnimator f57293c;
+    public final cz4 f59453c;
 
     /* renamed from: d */
-    public int f57294d;
+    public int f59454d;
 
     /* renamed from: e */
-    public final Paint f57295e;
+    public int f59455e;
 
-    public pj0(Context context) {
-        super(context);
-        this.f57292b = 1.0f;
-        C1546sn c1546sn = new C1546sn(false, false, true);
-        this.f57291a = c1546sn;
-        c1546sn.m24833n(0.3f, 250L, d03.f10810h);
-        c1546sn.setCallback(this);
-        c1546sn.m24842w(AbstractC1097nl.m16645M(11.5f));
-        c1546sn.m24843x(AbstractC1097nl.m16785o());
-        c1546sn.m24840u(-1);
-        c1546sn.m24839t("", true, true);
-        c1546sn.f67128b = 17;
-        Paint paint = new Paint(1);
-        this.f57295e = paint;
-        paint.setColor(-6915073);
-        setVisibility(8);
+    /* renamed from: f */
+    public a79 f59456f;
+
+    /* renamed from: g */
+    public a79 f59457g;
+
+    /* renamed from: h */
+    public k4f f59458h;
+
+    /* renamed from: i */
+    public ViewGroup f59459i;
+
+    /* renamed from: j */
+    public ky4 f59460j;
+
+    /* renamed from: k */
+    public boolean f59461k;
+
+    public pj0(cz4 cz4Var, cz4 cz4Var2, cz4 cz4Var3) {
+        this.f59451a = cz4Var;
+        this.f59452b = cz4Var2;
+        this.f59453c = cz4Var3;
     }
 
     /* renamed from: a */
-    public final void m21867a(int i, boolean z) {
-        if (!mk0.m15703i()) {
-            i = 0;
+    public final nj0 m23029a(View view) {
+        return mo23031c(view, null, false);
+    }
+
+    /* renamed from: b */
+    public final nj0 m23030b(View view, fj0 fj0Var) {
+        return mo23031c(view, fj0Var, false);
+    }
+
+    /* renamed from: c */
+    public nj0 mo23031c(View view, fj0 fj0Var, boolean z) {
+        nj0 nj0Var;
+        cz4 cz4Var = this.f59453c;
+        cz4 cz4Var2 = this.f59451a;
+        cz4 cz4Var3 = this.f59452b;
+        if (cz4Var2 == cz4Var3 && cz4Var3 == cz4Var) {
+            nj0Var = cz4Var2 instanceof oj0 ? ((oj0) cz4Var2).mo5173b() : new nj0(cz4Var2, cz4Var2, cz4Var2);
+        } else {
+            nj0 nj0Var2 = new nj0(cz4Var2, cz4Var3, cz4Var);
+            if (cz4Var2 instanceof oj0) {
+                ((oj0) cz4Var2).mo5174c(nj0Var2);
+            }
+            if (cz4Var3 != cz4Var2 && (cz4Var3 instanceof oj0)) {
+                ((oj0) cz4Var3).mo5174c(nj0Var2);
+            }
+            if (cz4Var != cz4Var2 && cz4Var != cz4Var3 && (cz4Var instanceof oj0)) {
+                ((oj0) cz4Var).mo5174c(nj0Var2);
+            }
+            nj0Var = nj0Var2;
         }
-        if (i > 0) {
-            setVisibility(0);
+        if (this.f59461k && !nj0Var.f47186b0) {
+            nj0Var.f47186b0 = true;
+            nj0Var.f47189e0 = true;
         }
-        C1546sn c1546sn = this.f57291a;
-        if (z) {
-            c1546sn.m24821a();
-            if (i != this.f57294d && i > 0) {
-                ValueAnimator valueAnimator = this.f57293c;
-                if (valueAnimator != null) {
-                    valueAnimator.cancel();
-                    this.f57293c = null;
-                }
-                ValueAnimator ofFloat = ValueAnimator.ofFloat(0.0f, 1.0f);
-                this.f57293c = ofFloat;
-                ofFloat.addUpdateListener(new C0339g0(this, (byte) 16));
-                this.f57293c.addListener(new C0376h0(this, (byte) 22));
-                AbstractC1442pw.m22214q(2.0f, this.f57293c);
-                this.f57293c.setDuration(200L);
-                this.f57293c.start();
+        nj0Var.m17690q(fj0Var);
+        int i = this.f59454d;
+        int i2 = this.f59455e;
+        nj0Var.f47173O = i;
+        nj0Var.f47174P = i2;
+        a79 a79Var = this.f59457g;
+        if (a79Var != null && view != null) {
+            a79Var.add(view);
+        }
+        ky4 ky4Var = this.f59460j;
+        if (ky4Var != null && view != null) {
+            ky4Var.f39148c.add(new jy4(view, nj0Var));
+        }
+        if (this.f59458h != null && this.f59459i != null && view != null) {
+            this.f59458h.m14108d(view, this.f59459i, new C1075n(nj0Var, new WeakReference(view), (byte) 17), z);
+        }
+        a79 a79Var2 = this.f59456f;
+        if (a79Var2 != null) {
+            a79Var2.add(nj0Var);
+        }
+        return nj0Var;
+    }
+
+    /* renamed from: d */
+    public final void m23032d() {
+        a79 a79Var = this.f59457g;
+        if (a79Var != null) {
+            Iterator it = a79Var.iterator();
+            while (it.hasNext()) {
+                ((View) it.next()).invalidate();
             }
         }
-        this.f57294d = i;
-        int length = c1546sn.f67137i.length();
-        c1546sn.m24839t("x" + i, z, true);
-        int length2 = c1546sn.f67137i.length();
-        invalidate();
-        if (length != length2) {
-            requestLayout();
-        }
     }
 
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        super.onDraw(canvas);
-        canvas.save();
-        canvas.translate(AbstractC1097nl.m16645M(3.0f), AbstractC1097nl.m16645M(3.0f));
-        Rect rect = AbstractC1097nl.f46077Q;
-        int m16645M = AbstractC1097nl.m16645M(8.0f);
-        C1546sn c1546sn = this.f57291a;
-        rect.set(0, 0, m16645M + ((int) c1546sn.m24823c()), AbstractC1097nl.m16645M(20.0f));
-        RectF rectF = AbstractC1097nl.f46076P;
-        rectF.set(rect);
-        if (this.f57292b != 1.0f) {
-            canvas.save();
-            float f = this.f57292b;
-            canvas.scale(f, f, rect.centerX(), rect.centerY());
-        }
-        canvas.drawRoundRect(rectF, AbstractC1097nl.m16645M(10.0f), AbstractC1097nl.m16645M(10.0f), this.f57295e);
-        rect.set(0, 0, (int) rectF.width(), AbstractC1097nl.m16645M(19.0f));
-        c1546sn.setBounds(rect);
-        c1546sn.draw(canvas);
-        if (this.f57292b != 1.0f) {
-            canvas.restore();
-        }
-        canvas.restore();
-    }
-
-    @Override // android.view.View
-    public final void onMeasure(int i, int i2) {
-        super.onMeasure(View.MeasureSpec.makeMeasureSpec((int) (this.f57291a.m24825e() + AbstractC1097nl.m16645M(15.0f)), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(26.0f), TLObject.FLAG_30));
+    /* renamed from: e */
+    public final void m23033e(k4f k4fVar, ViewGroup viewGroup) {
+        this.f59458h = k4fVar;
+        this.f59459i = viewGroup;
     }
 }

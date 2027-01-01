@@ -1,99 +1,131 @@
-.class public final synthetic Lcp9;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.class public final Lcp9;
+.super Lnj0;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Lkp9;
-
-.field public final synthetic c:Lorg/telegram/tgnet/TLRPC$TL_error;
-
-.field public final synthetic d:Lorg/telegram/tgnet/TLObject;
+.field public final m0:Landroid/graphics/RectF;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lkp9;Lorg/telegram/tgnet/TLRPC$TL_error;Lorg/telegram/tgnet/TLObject;B)V
+.method public constructor <init>(Ldp9;)V
     .locals 0
 
     .line 1
-    iput-byte p4, p0, Lcp9;->a:B
+    invoke-direct {p0, p1, p1, p1}, Lnj0;-><init>(Lcz4;Lcz4;Lcz4;)V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lcp9;->b:Lkp9;
-
     .line 4
+    new-instance p1, Landroid/graphics/RectF;
+
     .line 5
-    iput-object p2, p0, Lcp9;->c:Lorg/telegram/tgnet/TLRPC$TL_error;
-
     .line 6
-    .line 7
-    iput-object p3, p0, Lcp9;->d:Lorg/telegram/tgnet/TLObject;
+    invoke-direct {p1}, Landroid/graphics/RectF;-><init>()V
 
+    .line 7
     .line 8
     .line 9
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lcp9;->m0:Landroid/graphics/RectF;
 
     .line 10
     .line 11
-    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 3
+.method public final draw(Landroid/graphics/Canvas;)V
+    .locals 2
 
     .line 1
-    iget-byte v0, p0, Lcp9;->a:B
+    invoke-super {p0, p1}, Lnj0;->draw(Landroid/graphics/Canvas;)V
 
     .line 2
     .line 3
-    iget-object v1, p0, Lcp9;->d:Lorg/telegram/tgnet/TLObject;
-
     .line 4
+    iget-object v0, p0, Lnj0;->V:Lmj0;
+
     .line 5
-    iget-object v2, p0, Lcp9;->c:Lorg/telegram/tgnet/TLRPC$TL_error;
-
     .line 6
+    iget-object v0, v0, Lmj0;->m:Landroid/graphics/Rect;
+
     .line 7
-    iget-object p0, p0, Lcp9;->b:Lkp9;
-
     .line 8
-    .line 9
-    packed-switch v0, :pswitch_data_0
+    invoke-virtual {v0}, Landroid/graphics/Rect;->isEmpty()Z
 
+    .line 9
     .line 10
     .line 11
+    move-result v1
+
     .line 12
-    invoke-virtual {p0, v1, v2}, Lkp9;->Q0(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
+    if-nez v1, :cond_0
 
     .line 13
     .line 14
-    .line 15
-    return-void
+    iget v1, p0, Lay4;->c:I
 
+    .line 15
     .line 16
-    :pswitch_0
-    invoke-virtual {p0, v1, v2}, Lkp9;->K0(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
+    if-eqz v1, :cond_0
 
     .line 17
     .line 18
-    .line 19
-    return-void
+    iget-object v1, p0, Lcp9;->m0:Landroid/graphics/RectF;
 
+    .line 19
     .line 20
-    nop
+    invoke-virtual {v1, v0}, Landroid/graphics/RectF;->set(Landroid/graphics/Rect;)V
 
     .line 21
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 22
+    .line 23
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
+
+    .line 24
+    .line 25
+    .line 26
+    invoke-virtual {p0}, Lnj0;->m()Landroid/graphics/Path;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object v0
+
+    .line 30
+    invoke-virtual {p1, v0}, Landroid/graphics/Canvas;->clipPath(Landroid/graphics/Path;)Z
+
+    .line 31
+    .line 32
+    .line 33
+    iget p0, p0, Lay4;->c:I
+
+    .line 34
+    .line 35
+    int-to-float p0, p0
+
+    .line 36
+    const/high16 v0, 0x437f0000    # 255.0f
+
+    .line 37
+    .line 38
+    div-float/2addr p0, v0
+
+    .line 39
+    const/4 v0, 0x0
+
+    .line 40
+    invoke-static {p1, v1, v0, p0}, Lfy8;->c(Landroid/graphics/Canvas;Landroid/graphics/RectF;FF)V
+
+    .line 41
+    .line 42
+    .line 43
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->restore()V
+
+    .line 44
+    .line 45
+    .line 46
+    :cond_0
+    return-void
 .end method

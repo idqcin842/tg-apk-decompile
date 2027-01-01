@@ -1,34 +1,41 @@
 package p000;
 
-import android.text.Editable;
+import android.content.Context;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class bp3 implements v8c {
+public final class bp3 extends pd0 {
 
-    /* renamed from: a */
-    public final /* synthetic */ gp3 f6359a;
+    /* renamed from: s */
+    public final dja f5900s;
 
-    /* renamed from: b */
-    public final /* synthetic */ int f6360b;
+    /* renamed from: w */
+    public TLObject f5901w;
 
-    /* renamed from: c */
-    public final /* synthetic */ int f6361c;
-
-    public /* synthetic */ bp3(gp3 gp3Var, int i, int i2) {
-        this.f6359a = gp3Var;
-        this.f6360b = i;
-        this.f6361c = i2;
+    public bp3(Context context, s7e s7eVar) {
+        super(context, s7eVar);
+        this.f58742c.setVisibility(8);
+        dja djaVar = this.f58744e;
+        int i = w7e.f82040v6;
+        z8e.m33886V(djaVar, i, s7eVar);
+        dja djaVar2 = new dja(context);
+        this.f5900s = djaVar2;
+        djaVar2.setTextSize(16);
+        z8e.m33886V(djaVar2, i, s7eVar);
+        djaVar2.setGravity(x96.f85302a0 ? 3 : 5);
+        addView(djaVar2);
+        boolean z = x96.f85302a0;
+        djaVar2.setLayoutParams(zch.m33988d(-1, -2.0f, (z ? 3 : 5) | 16, z ? 20.0f : 0.0f, 0.0f, z ? 0.0f : 20.0f, 0.0f));
     }
 
-    @Override // p000.v8c
-    /* renamed from: a */
-    public final void mo82a(Object obj) {
-        CharSequence charSequence = (CharSequence) obj;
-        gp3 gp3Var = this.f6359a;
-        Editable text = gp3Var.getText();
-        int i = this.f6360b;
-        text.replace(i, this.f6361c, charSequence);
-        gp3Var.setSelection(i, charSequence.length() + i);
+    @Override // p000.pd0
+    /* renamed from: b */
+    public final boolean mo2582b() {
+        return true;
+    }
+
+    public Object getGifCode() {
+        return this.f5901w;
     }
 }

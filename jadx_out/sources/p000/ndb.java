@@ -1,29 +1,85 @@
 package p000;
 
-import org.telegram.tgnet.p005tl.TL_keyboard;
+import android.content.BroadcastReceiver;
+import android.content.Context;
+import android.content.Intent;
+import android.content.IntentFilter;
+import android.net.Uri;
+import android.os.Build;
+import android.util.Log;
+import com.google.firebase.messaging.FirebaseMessaging;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public abstract class ndb {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ndb extends BroadcastReceiver {
+
     /* renamed from: a */
-    public static TL_keyboard.ButtonTypeProto m16300a(TL_keyboard.KeyboardButtonProto keyboardButtonProto, Class cls) {
-        if (keyboardButtonProto == null) {
-            return null;
+    public final /* synthetic */ byte f46847a = 0;
+
+    /* renamed from: b */
+    public Context f46848b;
+
+    /* renamed from: c */
+    public Object f46849c;
+
+    public ndb(zoh zohVar) {
+        this.f46849c = zohVar;
+    }
+
+    /* renamed from: a */
+    public final void m17568a() {
+        if (Log.isLoggable("FirebaseMessaging", 3) || (Build.VERSION.SDK_INT == 23 && Log.isLoggable("FirebaseMessaging", 3))) {
+            Log.d("FirebaseMessaging", "Connectivity change received registered");
         }
-        TL_keyboard.ButtonTypeProto type = keyboardButtonProto.getType();
-        if (cls.isInstance(type)) {
-            return (TL_keyboard.ButtonTypeProto) cls.cast(type);
+        IntentFilter intentFilter = new IntentFilter("android.net.conn.CONNECTIVITY_CHANGE");
+        gp0 gp0Var = (gp0) this.f46849c;
+        if (gp0Var != null) {
+            Context context = ((FirebaseMessaging) gp0Var.f23307d).f9516b;
+            this.f46848b = context;
+            context.registerReceiver(this, intentFilter);
         }
-        return null;
     }
 
     /* renamed from: b */
-    public static boolean m16301b(TL_keyboard.KeyboardButtonProto keyboardButtonProto) {
-        return m16302c(keyboardButtonProto, TL_keyboard.TL_inlineButtonTypeWebView.class) || m16302c(keyboardButtonProto, TL_keyboard.TL_buttonTypeSimpleWebView.class);
+    public final synchronized void m17569b() {
+        Context context = this.f46848b;
+        if (context != null) {
+            context.unregisterReceiver(this);
+        }
+        this.f46848b = null;
     }
 
-    /* renamed from: c */
-    public static boolean m16302c(TL_keyboard.KeyboardButtonProto keyboardButtonProto, Class cls) {
-        return m16300a(keyboardButtonProto, cls) != null;
+    @Override // android.content.BroadcastReceiver
+    public final void onReceive(Context context, Intent intent) {
+        switch (this.f46847a) {
+            case 0:
+                gp0 gp0Var = (gp0) this.f46849c;
+                if (gp0Var != null && gp0Var.m9063a()) {
+                    if (Log.isLoggable("FirebaseMessaging", 3) || (Build.VERSION.SDK_INT == 23 && Log.isLoggable("FirebaseMessaging", 3))) {
+                        Log.d("FirebaseMessaging", "Connectivity changed. Starting background sync.");
+                    }
+                    gp0 gp0Var2 = (gp0) this.f46849c;
+                    Object obj = gp0Var2.f23307d;
+                    FirebaseMessaging.m4002b(gp0Var2, 0L);
+                    Context context2 = this.f46848b;
+                    if (context2 != null) {
+                        context2.unregisterReceiver(this);
+                    }
+                    this.f46849c = null;
+                    break;
+                }
+                break;
+            default:
+                Uri data = intent.getData();
+                if ("com.google.android.gms".equals(data != null ? data.getSchemeSpecificPart() : null)) {
+                    ((zoh) this.f46849c).mo4102a();
+                    m17569b();
+                    break;
+                }
+                break;
+        }
+    }
+
+    public /* synthetic */ ndb() {
     }
 }

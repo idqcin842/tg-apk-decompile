@@ -1,62 +1,57 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public enum hrb extends vsb {
-    public hrb() {
-        super("AttributeName", 34);
+public final class hrb extends erb {
+    public gsb file;
+    public int flags;
+    public gsb video;
+    public TLRPC.VideoSize video_emoji_markup;
+    public double video_start_ts;
+
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputChatUploadedPhoto";
     }
 
-    @Override // p000.vsb
-    /* renamed from: c */
-    public final void mo1735c(fqb fqbVar, fh1 fh1Var) {
-        String m7543h = fh1Var.m7543h(vsb.f77697H0);
-        zpb zpbVar = fqbVar.f19380i;
-        String str = zpbVar.f91154g;
-        if (str != null) {
-            m7543h = str.concat(m7543h);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        if (TLObject.hasFlag(readInt32, 1)) {
+            this.file = gsb.m9210a(inputSerializedData, inputSerializedData.readInt32(z), z);
         }
-        zpbVar.f91154g = m7543h;
-        char m7539d = fh1Var.m7539d();
-        if (m7539d == 0) {
-            fqbVar.m7779m(this);
-            fqbVar.f19380i.m32576u((char) 65533);
-            return;
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.video = gsb.m9210a(inputSerializedData, inputSerializedData.readInt32(z), z);
         }
-        if (m7539d != ' ') {
-            if (m7539d != '\"' && m7539d != '\'') {
-                if (m7539d == '/') {
-                    fqbVar.f19374c = vsb.f77730f0;
-                    return;
-                }
-                qqb qqbVar = vsb.f77719a;
-                if (m7539d == 65535) {
-                    fqbVar.m7778l(this);
-                    fqbVar.f19374c = qqbVar;
-                    return;
-                }
-                if (m7539d != '\t' && m7539d != '\n' && m7539d != '\f' && m7539d != '\r') {
-                    switch (m7539d) {
-                        case zk7.f90813v0 /* 60 */:
-                            break;
-                        case zk7.f90820w0 /* 61 */:
-                            fqbVar.f19374c = vsb.f77720a0;
-                            break;
-                        case zk7.f90827x0 /* 62 */:
-                            fqbVar.m7777k();
-                            fqbVar.f19374c = qqbVar;
-                            break;
-                        default:
-                            fqbVar.f19380i.m32576u(m7539d);
-                            break;
-                    }
-                    return;
-                }
-            }
-            fqbVar.m7779m(this);
-            fqbVar.f19380i.m32576u(m7539d);
-            return;
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.video_start_ts = inputSerializedData.readDouble(z);
         }
-        fqbVar.f19374c = vsb.f77718Z;
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.video_emoji_markup = TLRPC.VideoSize.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1110593856);
+        outputSerializedData.writeInt32(this.flags);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.file.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.video.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            outputSerializedData.writeDouble(this.video_start_ts);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.video_emoji_markup.serializeToStream(outputSerializedData);
+        }
     }
 }

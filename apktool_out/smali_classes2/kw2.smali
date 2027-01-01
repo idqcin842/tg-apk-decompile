@@ -1,9 +1,9 @@
 .class public final Lkw2;
 .super Landroid/widget/LinearLayout;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lzjb;
+.implements Lp7e;
 
 
 # virtual methods
@@ -11,7 +11,7 @@
     .locals 0
 
     .line 1
-    sget p0, Lgkb;->a7:I
+    sget p0, Lw7e;->U6:I
 
     .line 2
     .line 3
@@ -28,7 +28,7 @@
     .line 8
     .line 9
     .line 10
-    sget p0, Lgkb;->H6:I
+    sget p0, Lw7e;->B6:I
 
     .line 11
     .line 12

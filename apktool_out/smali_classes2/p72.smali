@@ -1,305 +1,146 @@
-.class public final Lp72;
-.super Landroid/widget/LinearLayout;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lp72;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lvk7;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public a:Lqb0;
+.field public final synthetic a:B
 
-.field public b:Le76;
-
-.field public c:I
+.field public final synthetic b:Lv72;
 
 
-# virtual methods
-.method public final a()V
-    .locals 6
-
-    .line 1
-    iget-object v0, p0, Lp72;->a:Lqb0;
-
-    .line 2
-    .line 3
-    iget v1, p0, Lp72;->c:I
-
-    .line 4
-    .line 5
-    invoke-static {v1}, Lho6;->d0(I)Lho6;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object v2
-
-    .line 9
-    const-string v3, "tg_placeholders_android"
-
-    .line 10
-    .line 11
-    invoke-virtual {v2, v3}, Lho6;->q0(Ljava/lang/String;)Lorg/telegram/tgnet/TLRPC$TL_messages_stickerSet;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object v2
-
-    .line 15
-    if-nez v2, :cond_0
-
-    .line 16
-    .line 17
-    invoke-static {v1}, Lho6;->d0(I)Lho6;
-
-    .line 18
-    .line 19
-    .line 20
-    move-result-object v2
-
-    .line 21
-    invoke-virtual {v2, v3}, Lho6;->o0(Ljava/lang/String;)Lorg/telegram/tgnet/TLRPC$TL_messages_stickerSet;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object v2
-
-    .line 25
-    :cond_0
-    move-object v5, v2
-
-    .line 26
-    if-eqz v5, :cond_1
-
-    .line 27
-    .line 28
-    iget-object v2, v5, Lorg/telegram/tgnet/TLRPC$messages_StickerSet;->documents:Ljava/util/ArrayList;
-
-    .line 29
-    .line 30
-    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
-
-    .line 31
-    .line 32
-    .line 33
-    move-result v2
-
-    .line 34
-    const/4 v4, 0x3
-
-    .line 35
-    if-lt v2, v4, :cond_1
-
-    .line 36
-    .line 37
-    iget-object v1, v5, Lorg/telegram/tgnet/TLRPC$messages_StickerSet;->documents:Ljava/util/ArrayList;
-
-    .line 38
-    .line 39
-    const/4 v2, 0x2
-
-    .line 40
-    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 41
-    .line 42
-    .line 43
-    move-result-object v1
-
-    .line 44
-    check-cast v1, Lorg/telegram/tgnet/TLRPC$Document;
-
-    .line 45
-    .line 46
-    invoke-static {v1}, Lvj5;->b(Lorg/telegram/tgnet/TLRPC$Document;)Lvj5;
-
-    .line 47
-    .line 48
-    .line 49
-    move-result-object v1
-
-    .line 50
-    const-string v3, "tgs"
-
-    .line 51
-    .line 52
-    iget-object v4, p0, Lp72;->b:Le76;
-
-    .line 53
-    .line 54
-    const-string v2, "104_104"
-
-    .line 55
-    .line 56
-    invoke-virtual/range {v0 .. v5}, Lqb0;->o(Lvj5;Ljava/lang/String;Ljava/lang/String;Landroid/graphics/drawable/Drawable;Ljava/lang/Object;)V
-
-    .line 57
-    .line 58
-    .line 59
-    return-void
-
-    .line 60
-    :cond_1
-    invoke-static {v1}, Lho6;->d0(I)Lho6;
-
-    .line 61
-    .line 62
-    .line 63
-    move-result-object v1
-
-    .line 64
-    const/4 v2, 0x0
-
-    .line 65
-    if-nez v5, :cond_2
-
-    .line 66
-    .line 67
-    const/4 v4, 0x1
-
-    .line 68
-    goto :goto_0
-
-    .line 69
-    :cond_2
-    move v4, v2
-
-    .line 70
-    :goto_0
-    invoke-virtual {v1, v3, v2, v4}, Lho6;->e1(Ljava/lang/String;ZZ)V
-
-    .line 71
-    .line 72
-    .line 73
-    iget-object p0, p0, Lp72;->b:Le76;
-
-    .line 74
-    .line 75
-    invoke-virtual {v0, p0}, Lqb0;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
-
-    .line 76
-    .line 77
-    .line 78
-    return-void
-.end method
-
-.method public final varargs didReceivedNotification(II[Ljava/lang/Object;)V
+# direct methods
+.method public synthetic constructor <init>(Lv72;B)V
     .locals 0
 
     .line 1
-    sget p2, Lzk7;->z0:I
+    iput-byte p2, p0, Lp72;->a:B
 
     .line 2
     .line 3
-    if-ne p1, p2, :cond_0
+    iput-object p1, p0, Lp72;->b:Lv72;
 
     .line 4
     .line 5
-    const/4 p1, 0x0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
-    aget-object p1, p3, p1
-
     .line 7
     .line 8
-    check-cast p1, Ljava/lang/String;
+    return-void
+.end method
 
+
+# virtual methods
+.method public final run()V
+    .locals 5
+
+    .line 1
+    iget-byte v0, p0, Lp72;->a:B
+
+    .line 2
+    .line 3
+    const/4 v1, 0x1
+
+    .line 4
+    const/4 v2, 0x0
+
+    .line 5
+    iget-object p0, p0, Lp72;->b:Lv72;
+
+    .line 6
+    .line 7
+    packed-switch v0, :pswitch_data_0
+
+    .line 8
     .line 9
     .line 10
-    const-string p2, "tg_placeholders_android"
+    iget-object v0, p0, Lv72;->r:Lve;
 
     .line 11
     .line 12
-    invoke-virtual {p2, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    if-eqz v0, :cond_0
 
     .line 13
     .line 14
-    .line 15
-    move-result p1
+    new-instance v1, Ltp0;
 
+    .line 15
     .line 16
-    if-eqz p1, :cond_0
+    const/4 v2, 0x7
 
     .line 17
-    .line 18
-    invoke-virtual {p0}, Lp72;->a()V
+    invoke-direct {v1, p0, v2}, Ltp0;-><init>(Ljava/lang/Object;B)V
 
+    .line 18
     .line 19
     .line 20
+    invoke-virtual {v0, v1}, Lve;->setOnCancelListener(Landroid/content/DialogInterface$OnCancelListener;)V
+
     .line 21
+    .line 22
+    .line 23
+    iget-object v0, p0, Lv72;->r:Lve;
+
+    .line 24
+    .line 25
+    invoke-virtual {p0, v0}, Lorg/telegram/ui/ActionBar/e;->showDialog(Landroid/app/Dialog;)Landroid/app/Dialog;
+
+    .line 26
+    .line 27
+    .line 28
     :cond_0
     return-void
-.end method
 
-.method public final onAttachedToWindow()V
-    .locals 2
+    .line 29
+    :pswitch_0
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getMessagesController()Lra7;
 
-    .line 1
-    invoke-super {p0}, Landroid/widget/LinearLayout;->onAttachedToWindow()V
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-virtual {p0}, Lp72;->a()V
-
-    .line 5
-    .line 6
-    .line 7
-    iget v0, p0, Lp72;->c:I
-
-    .line 8
-    .line 9
-    invoke-static {v0}, Lzk7;->f(I)Lzk7;
-
-    .line 10
-    .line 11
-    .line 12
+    .line 30
+    .line 31
+    .line 32
     move-result-object v0
 
-    .line 13
-    sget v1, Lzk7;->z0:I
+    .line 33
+    iget-wide v3, p0, Lv72;->I:J
 
-    .line 14
-    .line 15
-    invoke-virtual {v0, p0, v1}, Lzk7;->b(Lvk7;I)V
+    .line 34
+    .line 35
+    invoke-virtual {v0, v2, v3, v4, v1}, Lra7;->j3(IJZ)V
 
-    .line 16
-    .line 17
-    .line 18
+    .line 36
+    .line 37
+    .line 38
     return-void
-.end method
 
-.method public final onDetachedFromWindow()V
-    .locals 2
+    .line 39
+    :pswitch_1
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getMessagesController()Lra7;
 
-    .line 1
-    invoke-super {p0}, Landroid/widget/LinearLayout;->onDetachedFromWindow()V
-
-    .line 2
-    .line 3
-    .line 4
-    iget v0, p0, Lp72;->c:I
-
-    .line 5
-    .line 6
-    invoke-static {v0}, Lzk7;->f(I)Lzk7;
-
-    .line 7
-    .line 8
-    .line 9
+    .line 40
+    .line 41
+    .line 42
     move-result-object v0
 
-    .line 10
-    sget v1, Lzk7;->z0:I
+    .line 43
+    iget-wide v3, p0, Lv72;->I:J
 
-    .line 11
-    .line 12
-    invoke-virtual {v0, p0, v1}, Lzk7;->n(Lvk7;I)V
+    .line 44
+    .line 45
+    invoke-virtual {v0, v2, v3, v4, v1}, Lra7;->j3(IJZ)V
 
-    .line 13
-    .line 14
-    .line 15
+    .line 46
+    .line 47
+    .line 48
     return-void
+
+    .line 49
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

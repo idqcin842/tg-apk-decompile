@@ -1,43 +1,24 @@
 package p000;
 
-import android.app.Dialog;
-import android.view.ViewTreeObserver;
+import org.telegram.p006ui.ActionBar.ActionBarPopupWindow$ActionBarPopupWindowLayout;
 import org.telegram.p006ui.Components.ChatActivityEnterView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class gu1 implements ViewTreeObserver.OnPreDrawListener {
+public final class gu1 extends C0973k8 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f24936a;
+    /* renamed from: p */
+    public final /* synthetic */ ChatActivityEnterView f23915p;
 
-    /* renamed from: b */
-    public final /* synthetic */ Dialog f24937b;
-
-    /* renamed from: c */
-    public final /* synthetic */ ChatActivityEnterView f24938c;
-
-    public /* synthetic */ gu1(ChatActivityEnterView chatActivityEnterView, Dialog dialog, byte b) {
-        this.f24936a = b;
-        this.f24938c = chatActivityEnterView;
-        this.f24937b = dialog;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public gu1(ChatActivityEnterView chatActivityEnterView, ActionBarPopupWindow$ActionBarPopupWindowLayout actionBarPopupWindow$ActionBarPopupWindowLayout) {
+        super(actionBarPopupWindow$ActionBarPopupWindowLayout, -2, -2);
+        this.f23915p = chatActivityEnterView;
     }
 
-    @Override // android.view.ViewTreeObserver.OnPreDrawListener
-    public final boolean onPreDraw() {
-        byte b = this.f24936a;
-        Dialog dialog = this.f24937b;
-        ChatActivityEnterView chatActivityEnterView = this.f24938c;
-        switch (b) {
-            case 0:
-                chatActivityEnterView.f51262q0.getViewTreeObserver().removeOnPreDrawListener(this);
-                chatActivityEnterView.f51262q0.postDelayed(new fl1(dialog, (byte) 12), 100L);
-                break;
-            default:
-                chatActivityEnterView.f51262q0.getViewTreeObserver().removeOnPreDrawListener(this);
-                chatActivityEnterView.f51262q0.postDelayed(new fl1(dialog, (byte) 12), 100L);
-                break;
-        }
-        return true;
+    @Override // p000.C0973k8, android.widget.PopupWindow
+    public final void dismiss() {
+        mo14191d(true);
+        this.f23915p.f52689N0.invalidate();
     }
 }

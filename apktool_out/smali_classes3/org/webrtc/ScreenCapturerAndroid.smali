@@ -1,6 +1,6 @@
 .class public Lorg/webrtc/ScreenCapturerAndroid;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Lorg/webrtc/VideoCapturer;
@@ -112,7 +112,7 @@
 
     .line 7
     .line 8
-    invoke-static {p0}, Lim4;->l(Ljava/lang/String;)V
+    invoke-static {p0}, Lui4;->n(Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -417,45 +417,46 @@
     move-result-object p1
 
     .line 21
-    new-instance p2, Lrq9;
+    new-instance p2, Lsh9;
 
     .line 22
     .line 23
-    const/4 p3, 0x1
+    const/16 p3, 0x11
 
     .line 24
-    invoke-direct {p2, p0, p3}, Lrq9;-><init>(Ljava/lang/Object;B)V
-
     .line 25
+    invoke-direct {p2, p0, p3}, Lsh9;-><init>(Ljava/lang/Object;B)V
+
     .line 26
     .line 27
+    .line 28
     invoke-static {p1, p2}, Lorg/webrtc/ThreadUtils;->invokeAtFrontUninterruptibly(Landroid/os/Handler;Ljava/lang/Runnable;)V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 28
     .line 29
     .line 30
+    .line 31
     monitor-exit p0
 
-    .line 31
+    .line 32
     return-void
 
-    .line 32
+    .line 33
     :goto_0
     :try_start_2
     monitor-exit p0
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    .line 33
+    .line 34
     throw p1
 
-    .line 34
+    .line 35
     :catchall_0
     move-exception p1
 
-    .line 35
+    .line 36
     goto :goto_0
 .end method
 

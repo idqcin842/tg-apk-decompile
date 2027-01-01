@@ -1,28 +1,38 @@
 package p000;
 
-import android.util.Base64;
-import org.json.JSONObject;
-import org.telegram.tgnet.p005tl.TL_wallet;
+import org.telegram.tgnet.RequestDelegate;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class j15 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class j15 implements RequestDelegate {
 
     /* renamed from: a */
-    public final String f32887a;
+    public final /* synthetic */ byte f32801a;
 
     /* renamed from: b */
-    public final byte[] f32888b;
+    public final /* synthetic */ mwe f32802b;
 
-    /* renamed from: c */
-    public final byte[] f32889c;
+    public /* synthetic */ j15(mwe mweVar, byte b) {
+        this.f32801a = b;
+        this.f32802b = mweVar;
+    }
 
-    /* renamed from: d */
-    public TL_wallet.walletOwnershipProof f32890d;
-
-    public j15(JSONObject jSONObject) {
-        this.f32887a = jSONObject.getString("clientId");
-        this.f32888b = jSONObject.has("challengeAnswer") ? Base64.decode(jSONObject.getString("challengeAnswer"), 2) : null;
-        this.f32889c = jSONObject.has("body") ? Base64.decode(jSONObject.getString("body"), 2) : null;
+    @Override // org.telegram.tgnet.RequestDelegate
+    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
+        byte b = this.f32801a;
+        mwe mweVar = this.f32802b;
+        switch (b) {
+            case 0:
+                AbstractC0361gm.m8909h3(new nq2(mweVar, tLObject, tL_error, (byte) 1));
+                break;
+            case 1:
+                AbstractC0361gm.m8909h3(new nq2(mweVar, tLObject, tL_error, (byte) 3));
+                break;
+            default:
+                AbstractC0361gm.m8909h3(new nq2(mweVar, tLObject, tL_error, (byte) 2));
+                break;
+        }
     }
 }

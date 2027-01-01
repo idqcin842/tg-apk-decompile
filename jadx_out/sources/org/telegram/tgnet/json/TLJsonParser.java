@@ -4,16 +4,16 @@ import java.util.ArrayList;
 import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p000.f84;
-import p000.w8c;
-import p000.xk7;
+import p000.u94;
+import p000.uwe;
+import p000.vm7;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class TLJsonParser {
     private final JSONObject jsonObject;
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public interface Deserializable {
         void deserializeFromJson(TLJsonParser tLJsonParser);
     }
@@ -22,11 +22,11 @@ public class TLJsonParser {
         this.jsonObject = jSONObject;
     }
 
-    private static <T extends Deserializable> T parse(TLJsonParser tLJsonParser, w8c w8cVar) {
+    private static <T extends Deserializable> T parse(TLJsonParser tLJsonParser, uwe uweVar) {
         try {
-            return (T) w8cVar.mo4206a(tLJsonParser);
+            return (T) uweVar.mo5010a(tLJsonParser);
         } catch (Exception e) {
-            f84.m7252g(e);
+            u94.m28732g(e);
             return null;
         }
     }
@@ -35,7 +35,7 @@ public class TLJsonParser {
         try {
             return obj instanceof Boolean ? ((Boolean) obj).booleanValue() : obj instanceof String ? Boolean.parseBoolean((String) obj) : z;
         } catch (Exception e) {
-            f84.m7252g(e);
+            u94.m28732g(e);
             return z;
         }
     }
@@ -44,7 +44,7 @@ public class TLJsonParser {
         try {
             return obj instanceof Number ? ((Number) obj).intValue() : obj instanceof String ? Integer.parseInt((String) obj, 10) : i;
         } catch (Exception e) {
-            f84.m7252g(e);
+            u94.m28732g(e);
             return i;
         }
     }
@@ -53,7 +53,7 @@ public class TLJsonParser {
         try {
             return obj instanceof Number ? ((Number) obj).intValue() : obj instanceof String ? Long.parseLong((String) obj, 10) : j;
         } catch (Exception e) {
-            f84.m7252g(e);
+            u94.m28732g(e);
             return j;
         }
     }
@@ -74,10 +74,10 @@ public class TLJsonParser {
         return parseInt64(this.jsonObject.opt(str), i);
     }
 
-    public <T extends Deserializable> T readObject(String str, w8c w8cVar) {
+    public <T extends Deserializable> T readObject(String str, uwe uweVar) {
         JSONObject optJSONObject = this.jsonObject.optJSONObject(str);
         if (optJSONObject != null) {
-            return (T) parse(new TLJsonParser(optJSONObject), w8cVar);
+            return (T) parse(new TLJsonParser(optJSONObject), uweVar);
         }
         return null;
     }
@@ -86,23 +86,23 @@ public class TLJsonParser {
         return parseString(this.jsonObject.opt(str), str2);
     }
 
-    public <T extends Deserializable> ArrayList<T> readVector(String str, w8c w8cVar) {
-        xk7 xk7Var = (ArrayList<T>) new ArrayList();
+    public <T extends Deserializable> ArrayList<T> readVector(String str, uwe uweVar) {
+        vm7 vm7Var = (ArrayList<T>) new ArrayList();
         JSONArray optJSONArray = this.jsonObject.optJSONArray(str);
         if (optJSONArray != null) {
             int length = optJSONArray.length();
             for (int i = 0; i < length; i++) {
                 try {
-                    Deserializable parse = parse(new TLJsonParser(optJSONArray.getJSONObject(i)), w8cVar);
+                    Deserializable parse = parse(new TLJsonParser(optJSONArray.getJSONObject(i)), uweVar);
                     if (parse != null) {
-                        xk7Var.add(parse);
+                        vm7Var.add(parse);
                     }
                 } catch (JSONException e) {
-                    f84.m7252g(e);
+                    u94.m28732g(e);
                 }
             }
         }
-        return xk7Var;
+        return vm7Var;
     }
 
     public String readString(String str) {

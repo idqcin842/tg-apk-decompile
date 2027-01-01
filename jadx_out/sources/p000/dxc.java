@@ -1,39 +1,29 @@
 package p000;
 
-import org.telegram.tgnet.RequestDelegate;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class dxc implements RequestDelegate {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class dxc extends cxc {
+    public pyb config;
+    public int hash;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f13877a;
-
-    /* renamed from: b */
-    public final /* synthetic */ Object f13878b;
-
-    public /* synthetic */ dxc(Object obj, byte b) {
-        this.f13877a = b;
-        this.f13878b = obj;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "help.appConfig";
     }
 
-    @Override // org.telegram.tgnet.RequestDelegate
-    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
-        byte b = this.f13877a;
-        Object obj = this.f13878b;
-        switch (b) {
-            case 0:
-                AbstractC1097nl.m16739e3(new mnc(tLObject, (ixc) obj, (byte) 28));
-                break;
-            default:
-                dd4 dd4Var = (dd4) obj;
-                if (dd4Var != null) {
-                    AbstractC1097nl.m16739e3(dd4Var);
-                    break;
-                }
-                break;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.hash = inputSerializedData.readInt32(z);
+        this.config = pyb.m24163a(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-585598930);
+        outputSerializedData.writeInt32(this.hash);
+        this.config.serializeToStream(outputSerializedData);
     }
 }

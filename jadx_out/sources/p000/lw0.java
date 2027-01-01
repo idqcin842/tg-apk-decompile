@@ -1,35 +1,34 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public interface lw0 {
+public final class lw0 {
+
     /* renamed from: a */
-    void mo8054a(float f);
+    public final int f41854a;
 
     /* renamed from: b */
-    void mo8055b(sw0 sw0Var);
+    public final int f41855b;
 
     /* renamed from: c */
-    void mo8056c(String str);
+    public final short f41856c;
 
     /* renamed from: d */
-    void mo8057d(long j);
+    public final boolean f41857d;
 
     /* renamed from: e */
-    void mo8058e(cw0 cw0Var);
+    public final int f41858e;
 
     /* renamed from: f */
-    void mo8059f();
+    public final int f41859f;
 
-    /* renamed from: g */
-    void mo8060g(long j, int i, long j2);
-
-    /* renamed from: h */
-    long mo8061h();
-
-    /* renamed from: i */
-    C0356gh mo8062i(pw0 pw0Var, ow0 ow0Var);
-
-    /* renamed from: j */
-    kw0 mo8063j(Runnable runnable, long j);
+    /* JADX WARN: Multi-variable type inference failed */
+    public lw0(int i, long j, int i2, int i3, boolean z, int i4, int i5) {
+        this.f41854a = i;
+        this.f41855b = i2;
+        this.f41856c = i3;
+        this.f41857d = z;
+        this.f41858e = i4;
+        this.f41859f = i5;
+    }
 }

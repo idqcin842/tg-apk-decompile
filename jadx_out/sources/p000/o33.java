@@ -1,82 +1,97 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.Set;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class o33 extends hcb implements vn4 {
+public final class o33 extends ucb implements vp4 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f47645a = 1;
+    public final /* synthetic */ byte f49215a;
 
     /* renamed from: b */
-    public boolean f47646b;
+    public /* synthetic */ Object f49216b;
 
     /* renamed from: c */
-    public /* synthetic */ Object f47647c;
+    public final /* synthetic */ Object f49217c;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public o33(e43 e43Var, ju2 ju2Var) {
-        super(3, ju2Var);
-        this.f47647c = e43Var;
+    public /* synthetic */ o33(Object obj, ju2 ju2Var, byte b) {
+        super(2, ju2Var);
+        this.f49215a = b;
+        this.f49217c = obj;
     }
 
-    @Override // p000.vn4
-    /* renamed from: a */
-    public final Object mo3232a(Object obj, Object obj2, Object obj3) {
-        byte b = this.f47645a;
-        k5c k5cVar = k5c.f35904a;
+    @Override // p000.xd0
+    public final ju2 create(Object obj, ju2 ju2Var) {
+        byte b = this.f49215a;
+        Object obj2 = this.f49217c;
         switch (b) {
             case 0:
-                return new o33((e43) this.f47647c, (ju2) obj3).invokeSuspend(k5cVar);
+                o33 o33Var = new o33((fxa) obj2, ju2Var, (byte) 0);
+                o33Var.f49216b = obj;
+                return o33Var;
+            case 1:
+                o33 o33Var2 = new o33((hp4) obj2, ju2Var, (byte) 1);
+                o33Var2.f49216b = obj;
+                return o33Var2;
             default:
-                ((Boolean) obj2).getClass();
-                o33 o33Var = new o33(3, (ju2) obj3);
-                o33Var.f47647c = (o84) obj;
-                return o33Var.invokeSuspend(k5cVar);
+                o33 o33Var3 = new o33((Set) obj2, ju2Var, (byte) 2);
+                o33Var3.f49216b = obj;
+                return o33Var3;
         }
     }
 
-    @Override // p000.cd0
+    @Override // p000.vp4
+    public final Object invoke(Object obj, Object obj2) {
+        byte b = this.f49215a;
+        yse yseVar = yse.f90766a;
+        switch (b) {
+            case 0:
+                return ((o33) create((fxa) obj, (ju2) obj2)).invokeSuspend(yseVar);
+            case 1:
+                ((o33) create((hh7) obj, (ju2) obj2)).invokeSuspend(yseVar);
+                return yseVar;
+            default:
+                return ((o33) create((hh7) obj, (ju2) obj2)).invokeSuspend(yseVar);
+        }
+    }
+
+    @Override // p000.xd0
     public final Object invokeSuspend(Object obj) {
-        byte b = this.f47645a;
-        fv2 fv2Var = fv2.f19799a;
+        byte b = this.f49215a;
+        Object obj2 = this.f49217c;
         switch (b) {
             case 0:
-                boolean z = this.f47646b;
-                if (!z) {
-                    bse.m3238b(obj);
-                    e43 e43Var = (e43) this.f47647c;
-                    this.f47646b = true;
-                    if (e43Var.m6139a(this) == fv2Var) {
-                        return fv2Var;
-                    }
-                } else {
-                    if (!z) {
-                        wdb.m29485b("call to 'resume' before 'invoke' with coroutine");
-                        return null;
-                    }
-                    bse.m3238b(obj);
-                }
-                return k5c.f35904a;
+                qih.m24862b(obj);
+                fxa fxaVar = (fxa) this.f49216b;
+                return Boolean.valueOf((fxaVar instanceof e23) && fxaVar.f19599a <= ((fxa) obj2).f19599a);
+            case 1:
+                qih.m24862b(obj);
+                ((hp4) obj2).invoke((hh7) this.f49216b);
+                return yse.f90766a;
             default:
-                boolean z2 = this.f47646b;
-                if (z2) {
-                    if (z2) {
-                        bse.m3238b(obj);
-                        return obj;
-                    }
-                    wdb.m29485b("call to 'resume' before 'invoke' with coroutine");
-                    return null;
+                qih.m24862b(obj);
+                Set keySet = ((hh7) this.f49216b).m10663a().keySet();
+                ArrayList arrayList = new ArrayList(gj2.m8615c(keySet));
+                Iterator it = keySet.iterator();
+                while (it.hasNext()) {
+                    arrayList.add(((kj8) it.next()).f37718a);
                 }
-                bse.m3238b(obj);
-                o84 o84Var = (o84) this.f47647c;
-                this.f47646b = true;
-                o84Var.getClass();
-                Object m17298a = o84.m17298a(o84Var, this);
-                return m17298a == fv2Var ? fv2Var : m17298a;
+                Set set = (Set) obj2;
+                if (set != ega.f15408a) {
+                    if (!set.isEmpty()) {
+                        Iterator it2 = set.iterator();
+                        while (it2.hasNext()) {
+                            if (!arrayList.contains((String) it2.next())) {
+                            }
+                        }
+                    }
+                    r1 = false;
+                }
+                return Boolean.valueOf(r1);
         }
-    }
-
-    public /* synthetic */ o33(int i, ju2 ju2Var) {
-        super(i, ju2Var);
     }
 }

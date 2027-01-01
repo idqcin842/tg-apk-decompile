@@ -1,22 +1,14 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class vbe implements lo7 {
+import android.graphics.Bitmap;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class vbe {
 
     /* renamed from: a */
-    public static final vbe f75687a = new vbe();
+    public Bitmap f78431a;
 
-    static {
-        eqb.m6874x(eqb.m6864n(r8d.class, new q7d(1)));
-    }
-
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
-        }
-        throw null;
-    }
+    /* renamed from: b */
+    public long f78432b;
 }

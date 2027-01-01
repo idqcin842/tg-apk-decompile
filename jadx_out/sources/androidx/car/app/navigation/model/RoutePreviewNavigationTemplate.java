@@ -5,14 +5,14 @@ import androidx.car.app.model.ActionStrip;
 import androidx.car.app.model.CarText;
 import androidx.car.app.model.Header;
 import androidx.car.app.model.ItemList;
-import p000.jv7;
-import p000.qm9;
-import p000.sgb;
+import p000.f4e;
+import p000.rx7;
+import p000.zn9;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class RoutePreviewNavigationTemplate implements sgb {
+public final class RoutePreviewNavigationTemplate implements f4e {
     private final ActionStrip mActionStrip;
     private final Header mHeader;
 
@@ -22,7 +22,7 @@ public final class RoutePreviewNavigationTemplate implements sgb {
     private final ItemList mItemList;
     private final ActionStrip mMapActionStrip;
     private final Action mNavigateAction;
-    private final jv7 mPanModeDelegate;
+    private final rx7 mPanModeDelegate;
 
     @Deprecated
     private final CarText mTitle;
@@ -80,7 +80,7 @@ public final class RoutePreviewNavigationTemplate implements sgb {
         return this.mNavigateAction;
     }
 
-    public jv7 getPanModeDelegate() {
+    public rx7 getPanModeDelegate() {
         return this.mPanModeDelegate;
     }
 
@@ -101,7 +101,7 @@ public final class RoutePreviewNavigationTemplate implements sgb {
         return "RoutePreviewNavigationTemplate";
     }
 
-    public RoutePreviewNavigationTemplate(qm9 qm9Var) {
+    public RoutePreviewNavigationTemplate(zn9 zn9Var) {
         throw null;
     }
 }

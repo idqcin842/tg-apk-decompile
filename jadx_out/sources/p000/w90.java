@@ -1,105 +1,115 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.RectF;
+import android.app.Activity;
 import android.view.View;
-import org.telegram.tgnet.TLObject;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public class w90 extends View {
+public final class w90 extends o59 {
 
-    /* renamed from: a */
-    public final v90 f79905a;
+    /* renamed from: i3 */
+    public final ArrayList f82204i3;
 
-    /* renamed from: b */
-    public ti8 f79906b;
+    /* renamed from: j3 */
+    public final int f82205j3;
 
-    /* renamed from: c */
-    public xgb f79907c;
+    /* renamed from: k3 */
+    public int f82206k3;
 
-    /* renamed from: d */
-    public Paint f79908d;
+    /* renamed from: l3 */
+    public final C1104ns f82207l3;
 
-    public w90(Context context, boolean z) {
-        super(context);
-        this.f79905a = new v90(this, z);
-    }
+    /* renamed from: m3 */
+    public v90 f82208m3;
 
-    /* renamed from: a */
-    public final void m29379a(boolean z) {
-        this.f79905a.m27371a(z, true);
-    }
+    /* renamed from: n3 */
+    public final /* synthetic */ aa0 f82209n3;
 
-    /* renamed from: b */
-    public final void m29380b(int i, int i2, TLObject tLObject) {
-        this.f79905a.m27380j(i, i2, tLObject);
-    }
-
-    @Override // android.view.View
-    public final void onAttachedToWindow() {
-        super.onAttachedToWindow();
-        this.f79905a.m27375e();
-    }
-
-    @Override // android.view.View
-    public final void onDetachedFromWindow() {
-        super.onDetachedFromWindow();
-        this.f79905a.m27376f();
-    }
-
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        super.onDraw(canvas);
-        this.f79905a.m27377g(canvas);
-        if (this.f79907c != null) {
-            RectF rectF = AbstractC1097nl.f46076P;
-            rectF.set(getWidth() - AbstractC1097nl.m16645M(22.0f), getHeight() - AbstractC1097nl.m16645M(22.0f), getWidth() - AbstractC1097nl.m16645M(0.0f), getHeight() - AbstractC1097nl.m16645M(0.0f));
-            this.f79906b.m25826e(rectF);
-            canvas.drawCircle(rectF.centerX(), rectF.centerY(), (rectF.width() / 2.0f) + AbstractC1097nl.m16645M(1.33f), this.f79908d);
-            canvas.drawCircle(rectF.centerX(), rectF.centerY(), rectF.width() / 2.0f, this.f79906b.f70585f);
-            this.f79907c.m30620c(rectF.centerX() - (this.f79907c.f83759c / 2.0f), rectF.centerY(), 1.0f, -1, canvas);
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public w90(aa0 aa0Var, Activity activity) {
+        super(activity, null);
+        byte b;
+        byte b2;
+        this.f82209n3 = aa0Var;
+        this.f82204i3 = new ArrayList();
+        this.f82205j3 = xm7.f86676c3;
+        this.f82206k3 = -1;
+        l36 l36Var = new l36();
+        l36Var.m15198i1(0);
+        setLayoutManager(l36Var);
+        int i = 0;
+        while (true) {
+            b = 7;
+            b2 = 1;
+            if (i >= 7) {
+                break;
+            }
+            v90 v90Var = new v90();
+            int i2 = this.f82205j3;
+            this.f82205j3 = i2 + 1;
+            v90Var.f78197a = i2;
+            int[] iArr = aa0.f934i0[i];
+            v90Var.f78199c = iArr[0];
+            v90Var.f78200d = iArr[1];
+            v90Var.f78201e = iArr[2];
+            v90Var.f78202f = iArr[3];
+            this.f82204i3.add(v90Var);
+            i++;
         }
+        for (int i3 = 0; i3 < 30; i3++) {
+            v90 v90Var2 = new v90();
+            int i4 = this.f82205j3;
+            this.f82205j3 = i4 + 1;
+            v90Var2.f78197a = i4;
+            int[] iArr2 = aa0.f935j0[i3];
+            v90Var2.f78199c = iArr2[0];
+            v90Var2.f78200d = iArr2[1];
+            v90Var2.f78201e = 0;
+            v90Var2.f78202f = 0;
+            v90Var2.f78198b = true;
+            this.f82204i3.add(v90Var2);
+        }
+        setPadding(AbstractC0361gm.m8796M(4.0f), 0, AbstractC0361gm.m8796M(4.0f), 0);
+        setClipToPadding(false);
+        this.f49466j1 = true;
+        setOnItemClickListener(new C1554t(this, b));
+        C1104ns c1104ns = new C1104ns(this, b2);
+        this.f82207l3 = c1104ns;
+        setAdapter(c1104ns);
+        setOverScrollMode(1);
     }
 
-    @Override // android.view.View
-    public void onMeasure(int i, int i2) {
+    /* renamed from: I1 */
+    public final void m30913I1(v90 v90Var) {
+        int i = 0;
+        while (true) {
+            ArrayList arrayList = this.f82204i3;
+            if (i >= arrayList.size()) {
+                this.f82208m3 = v90Var;
+                this.f82206k3 = 1;
+                break;
+            } else {
+                if (((v90) arrayList.get(i)).equals(v90Var)) {
+                    this.f82206k3 = ((v90) arrayList.get(i)).f78197a;
+                    break;
+                }
+                i++;
+            }
+        }
+        this.f82207l3.mo801f();
+    }
+
+    @Override // p000.o59, androidx.recyclerview.widget.RecyclerView, android.view.View
+    public final void onMeasure(int i, int i2) {
+        int size = View.MeasureSpec.getSize(i) / this.f82207l3.mo91b();
+        aa0 aa0Var = this.f82209n3;
+        aa0Var.f947S = size;
+        if (size < AbstractC0361gm.m8796M(39.0f)) {
+            aa0Var.f947S = AbstractC0361gm.m8796M(39.0f);
+        } else if (aa0Var.f947S > AbstractC0361gm.m8796M(150.0f)) {
+            aa0Var.f947S = AbstractC0361gm.m8796M(48.0f);
+        }
         super.onMeasure(i, i2);
-        int measuredWidth = getMeasuredWidth();
-        v90 v90Var = this.f79905a;
-        v90Var.f75493p = measuredWidth;
-        v90Var.f75492o = getMeasuredHeight();
-    }
-
-    public void setAvatarsTextSize(int i) {
-        this.f79905a.m27378h(i);
-    }
-
-    public void setCentered(boolean z) {
-        this.f79905a.f75489l = z;
-    }
-
-    public void setCount(int i) {
-        this.f79905a.m27379i(i);
-    }
-
-    public void setDelegate(Runnable runnable) {
-        this.f79905a.f75487j = runnable;
-    }
-
-    public void setSize(int i) {
-        this.f79905a.f75496s = i;
-    }
-
-    public void setStepFactor(float f) {
-        this.f79905a.f75497t = f;
-    }
-
-    public void setStyle(int i) {
-        v90 v90Var = this.f79905a;
-        v90Var.f75488k = i;
-        v90Var.m27374d();
     }
 }

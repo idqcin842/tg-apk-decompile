@@ -1,61 +1,61 @@
 package p000;
 
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 public final /* synthetic */ class ib2 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f29591a;
+    public final /* synthetic */ byte f29794a;
 
     /* renamed from: b */
-    public final /* synthetic */ zb2 f29592b;
+    public final /* synthetic */ kb2 f29795b;
 
-    public /* synthetic */ ib2(zb2 zb2Var, byte b) {
-        this.f29591a = b;
-        this.f29592b = zb2Var;
+    public /* synthetic */ ib2(kb2 kb2Var, byte b) {
+        this.f29794a = b;
+        this.f29795b = kb2Var;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        byte b = this.f29591a;
-        zb2 zb2Var = this.f29592b;
+        byte b = this.f29794a;
+        kb2 kb2Var = this.f29795b;
         switch (b) {
             case 0:
-                zb2Var.f89788m1.mo2207f();
-                break;
-            case 1:
-                zb2Var.m32260z0(true);
-                break;
-            case 2:
-                vr1 vr1Var = zb2Var.f89792q1;
-                AbstractC1227e m6025e0 = dya.m6025e0(vr1Var.getMessagesController().m5212M0(Long.valueOf(-vr1Var.mo6991a())), true);
-                nd0 nd0Var = new nd0();
-                nd0Var.f45225a = true;
-                m6025e0.setResourceProvider(vr1Var.getResourceProvider());
-                nd0Var.f45227c = new RunnableC1459qc((byte) 23);
-                nd0Var.f45228d = new ib2(zb2Var, (byte) 3);
-                nd0Var.f45226b = new ib2(zb2Var, (byte) 4);
-                nd0Var.f45229e = true;
-                zb2Var.f89768M1 = m6025e0;
-                vr1Var.showAsSheet(m6025e0, nd0Var);
-                break;
-            case 3:
-                zb2Var.m32248D0();
-                break;
-            case 4:
-                zb2Var.f89768M1 = null;
-                break;
-            case 5:
-                zb2Var.m32248D0();
-                break;
-            case 6:
-                zb2Var.f89768M1 = null;
+                kb2Var.m14316c(true);
                 break;
             default:
-                zb2Var.f89765J1.m31473c(zb2Var.f89797v1);
-                break;
+                kb2Var.f36958e = kb2Var.m14315b();
+                byte b2 = kb2Var.f36959f;
+                byte b3 = kb2Var.f36960h;
+                pr1 pr1Var = kb2Var.f36954a;
+                if (kb2Var.f36955b == null) {
+                    jb2 jb2Var = new jb2((pr1Var.getUserConfig().m27344e() > pr1Var.mo9326a() ? 1 : (pr1Var.getUserConfig().m27344e() == pr1Var.mo9326a() ? 0 : -1)) == 0 ? 3 : 0, pr1Var.getCurrentAccount(), pr1Var.getResourceProvider(), kb2Var.getContext(), kb2Var.f36954a);
+                    jb2Var.f33794q1 = 1.0f;
+                    jb2Var.setWillNotDraw(false);
+                    kb2Var.f36955b = jb2Var;
+                    int m8796M = AbstractC0361gm.m8796M(4.0f) + (x96.f85302a0 ? (byte) 0 : b3);
+                    int m8796M2 = AbstractC0361gm.m8796M(4.0f);
+                    int m8796M3 = AbstractC0361gm.m8796M(4.0f);
+                    if (!x96.f85302a0) {
+                        b3 = 0;
+                    }
+                    jb2Var.setPadding(m8796M, m8796M2, m8796M3 + b3, AbstractC0361gm.m8796M(b2));
+                    kb2Var.f36955b.setDelegate(new bh6(kb2Var));
+                    kb2Var.f36955b.setClipChildren(false);
+                    kb2Var.f36955b.setClipToPadding(false);
+                    kb2Var.addView(kb2Var.f36955b, zch.m33989e(-2, b2 + 70, 5));
+                }
+                kb2Var.m14316c(false);
+                if (!kb2Var.f36955b.isEnabled()) {
+                    kb2Var.f36966y = false;
+                    kb2Var.f36955b.setTransitionProgress(1.0f);
+                    break;
+                } else {
+                    kb2Var.f36966y = true;
+                    kb2Var.f36955b.m33469m(kb2Var.f36958e, pr1Var.f60837y8, true);
+                    kb2Var.f36955b.m33472p(false);
+                    break;
+                }
         }
     }
 }

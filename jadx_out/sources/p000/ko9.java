@@ -1,12 +1,53 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class ko9 extends ii6 {
-    @Override // p000.ii6, p000.oi6
-    /* renamed from: M */
-    public final m53 mo11748M(li6 li6Var, uj4 uj4Var, uj4 uj4Var2, boolean z) {
-        m53 mo11748M = super.mo11748M(li6Var, uj4Var, uj4Var2, z);
-        return mo11748M.f41205d == 1 ? new m53(li6Var.f39500a, uj4Var, uj4Var2, 3, 0) : mo11748M;
+public final class ko9 {
+
+    /* renamed from: a */
+    public int f38323a;
+
+    /* renamed from: b */
+    public int f38324b;
+
+    /* renamed from: c */
+    public int f38325c;
+
+    /* renamed from: d */
+    public int f38326d;
+
+    /* renamed from: e */
+    public int f38327e;
+
+    /* renamed from: f */
+    public int f38328f;
+
+    /* renamed from: g */
+    public boolean f38329g;
+
+    /* renamed from: h */
+    public boolean f38330h;
+
+    /* renamed from: a */
+    public final void m14713a(int i, int i2) {
+        this.f38325c = i;
+        this.f38326d = i2;
+        this.f38330h = true;
+        if (this.f38329g) {
+            if (i2 != Integer.MIN_VALUE) {
+                this.f38323a = i2;
+            }
+            if (i != Integer.MIN_VALUE) {
+                this.f38324b = i;
+                return;
+            }
+            return;
+        }
+        if (i != Integer.MIN_VALUE) {
+            this.f38323a = i;
+        }
+        if (i2 != Integer.MIN_VALUE) {
+            this.f38324b = i2;
+        }
     }
 }

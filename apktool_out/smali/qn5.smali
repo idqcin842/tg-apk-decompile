@@ -1,248 +1,167 @@
-.class public abstract synthetic Lqn5;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Lqn5;
+.super Lfn5;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# static fields
-.field public static final synthetic a:[I
+# instance fields
+.field public final b:Lln5;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public constructor <init>(Lln5;)V
+    .locals 0
 
     .line 1
-    invoke-static {}, Ljava/math/RoundingMode;->values()[Ljava/math/RoundingMode;
+    invoke-direct {p0}, Ljava/util/AbstractCollection;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    move-result-object v0
+    iput-object p1, p0, Lqn5;->b:Lln5;
 
     .line 5
-    array-length v0, v0
-
     .line 6
-    new-array v0, v0, [I
+    return-void
+.end method
+
+
+# virtual methods
+.method public final contains(Ljava/lang/Object;)Z
+    .locals 2
+
+    .line 1
+    instance-of v0, p1, Ljava/util/Map$Entry;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    if-eqz v0, :cond_0
+
+    .line 5
+    .line 6
+    check-cast p1, Ljava/util/Map$Entry;
 
     .line 7
     .line 8
-    sput-object v0, Lqn5;->a:[I
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
 
     .line 9
     .line 10
-    :try_start_0
-    sget-object v1, Ljava/math/RoundingMode;->UNNECESSARY:Ljava/math/RoundingMode;
-
     .line 11
+    move-result-object v0
+
     .line 12
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
     .line 13
     .line 14
     .line 15
-    move-result v1
+    move-result-object p1
 
     .line 16
-    const/4 v2, 0x1
+    iget-object p0, p0, Lqn5;->b:Lln5;
 
     .line 17
-    aput v2, v0, v1
-    :try_end_0
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
-
     .line 18
-    .line 19
-    :catch_0
-    :try_start_1
-    sget-object v0, Lqn5;->a:[I
+    invoke-virtual {p0}, Lln5;->a()Ljava/util/Map;
 
+    .line 19
     .line 20
     .line 21
-    sget-object v1, Ljava/math/RoundingMode;->DOWN:Ljava/math/RoundingMode;
+    move-result-object p0
 
     .line 22
-    .line 23
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+    invoke-interface {p0, v0}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 23
     .line 24
     .line 25
+    move-result-object p0
+
     .line 26
-    move-result v1
+    check-cast p0, Ljava/util/Collection;
 
     .line 27
-    const/4 v2, 0x2
-
     .line 28
-    aput v2, v0, v1
-    :try_end_1
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
+    if-eqz p0, :cond_0
 
     .line 29
     .line 30
-    :catch_1
-    :try_start_2
-    sget-object v0, Lqn5;->a:[I
+    invoke-interface {p0, p1}, Ljava/util/Collection;->contains(Ljava/lang/Object;)Z
 
     .line 31
     .line 32
-    sget-object v1, Ljava/math/RoundingMode;->FLOOR:Ljava/math/RoundingMode;
-
     .line 33
+    move-result p0
+
     .line 34
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+    if-eqz p0, :cond_0
 
     .line 35
     .line 36
+    const/4 p0, 0x1
+
     .line 37
-    move-result v1
+    return p0
 
     .line 38
-    const/4 v2, 0x3
+    :cond_0
+    return v1
+.end method
 
-    .line 39
-    aput v2, v0, v1
-    :try_end_2
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
+.method public final bridge synthetic iterator()Ljava/util/Iterator;
+    .locals 0
 
-    .line 40
-    .line 41
-    :catch_2
-    :try_start_3
-    sget-object v0, Lqn5;->a:[I
+    .line 1
+    invoke-virtual {p0}, Lqn5;->n()Lqte;
 
-    .line 42
-    .line 43
-    sget-object v1, Ljava/math/RoundingMode;->UP:Ljava/math/RoundingMode;
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
 
-    .line 44
-    .line 45
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+    .line 5
+    return-object p0
+.end method
 
-    .line 46
-    .line 47
-    .line 48
-    move-result v1
+.method public final n()Lqte;
+    .locals 1
 
-    .line 49
-    const/4 v2, 0x4
+    .line 1
+    iget-object p0, p0, Lqn5;->b:Lln5;
 
-    .line 50
-    aput v2, v0, v1
-    :try_end_3
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_3 .. :try_end_3} :catch_3
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 51
-    .line 52
-    :catch_3
-    :try_start_4
-    sget-object v0, Lqn5;->a:[I
+    .line 4
+    .line 5
+    .line 6
+    new-instance v0, Lpn5;
 
-    .line 53
-    .line 54
-    sget-object v1, Ljava/math/RoundingMode;->CEILING:Ljava/math/RoundingMode;
+    .line 7
+    .line 8
+    invoke-direct {v0, p0}, Lpn5;-><init>(Lln5;)V
 
-    .line 55
-    .line 56
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+    .line 9
+    .line 10
+    .line 11
+    return-object v0
+.end method
 
-    .line 57
-    .line 58
-    .line 59
-    move-result v1
+.method public final size()I
+    .locals 0
 
-    .line 60
-    const/4 v2, 0x5
+    .line 1
+    iget-object p0, p0, Lqn5;->b:Lln5;
 
-    .line 61
-    aput v2, v0, v1
-    :try_end_4
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_4 .. :try_end_4} :catch_4
+    .line 2
+    .line 3
+    iget p0, p0, Lln5;->f:I
 
-    .line 62
-    .line 63
-    :catch_4
-    :try_start_5
-    sget-object v0, Lqn5;->a:[I
-
-    .line 64
-    .line 65
-    sget-object v1, Ljava/math/RoundingMode;->HALF_DOWN:Ljava/math/RoundingMode;
-
-    .line 66
-    .line 67
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
-
-    .line 68
-    .line 69
-    .line 70
-    move-result v1
-
-    .line 71
-    const/4 v2, 0x6
-
-    .line 72
-    aput v2, v0, v1
-    :try_end_5
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_5 .. :try_end_5} :catch_5
-
-    .line 73
-    .line 74
-    :catch_5
-    :try_start_6
-    sget-object v0, Lqn5;->a:[I
-
-    .line 75
-    .line 76
-    sget-object v1, Ljava/math/RoundingMode;->HALF_UP:Ljava/math/RoundingMode;
-
-    .line 77
-    .line 78
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
-
-    .line 79
-    .line 80
-    .line 81
-    move-result v1
-
-    .line 82
-    const/4 v2, 0x7
-
-    .line 83
-    aput v2, v0, v1
-    :try_end_6
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_6 .. :try_end_6} :catch_6
-
-    .line 84
-    .line 85
-    :catch_6
-    :try_start_7
-    sget-object v0, Lqn5;->a:[I
-
-    .line 86
-    .line 87
-    sget-object v1, Ljava/math/RoundingMode;->HALF_EVEN:Ljava/math/RoundingMode;
-
-    .line 88
-    .line 89
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
-
-    .line 90
-    .line 91
-    .line 92
-    move-result v1
-
-    .line 93
-    const/16 v2, 0x8
-
-    .line 94
-    .line 95
-    aput v2, v0, v1
-    :try_end_7
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_7 .. :try_end_7} :catch_7
-
-    .line 96
-    .line 97
-    :catch_7
-    return-void
+    .line 4
+    .line 5
+    return p0
 .end method

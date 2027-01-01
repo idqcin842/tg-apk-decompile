@@ -1,127 +1,50 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.ColorFilter;
-import android.graphics.Paint;
-import android.graphics.Path;
-import android.graphics.Rect;
-import android.graphics.RectF;
-import android.graphics.drawable.Drawable;
-import android.os.Build;
+import android.os.Bundle;
+import org.telegram.messenger.web.R;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class yt4 extends Drawable {
+public final class yt4 extends xt4 {
 
-    /* renamed from: a */
-    public final int f88247a;
+    /* renamed from: r */
+    public final /* synthetic */ zt4 f90789r;
 
-    /* renamed from: b */
-    public final RectF f88248b;
-
-    /* renamed from: c */
-    public final Path f88249c;
-
-    /* renamed from: d */
-    public final Paint f88250d;
-
-    /* renamed from: e */
-    public final fwa f88251e;
-
-    /* renamed from: f */
-    public boolean f88252f;
-
-    /* renamed from: g */
-    public ch4 f88253g;
-
-    /* renamed from: h */
-    public lf3 f88254h;
-
-    /* renamed from: i */
-    public boolean f88255i;
-
-    public yt4(int i, int i2) {
-        this.f88248b = new RectF();
-        this.f88249c = new Path();
-        Paint paint = new Paint(1);
-        this.f88250d = paint;
-        this.f88247a = i;
-        paint.setColor(i2);
-        if (Build.VERSION.SDK_INT >= 29) {
-            this.f88251e = new fwa(1, 25);
-        } else {
-            this.f88251e = null;
-        }
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public yt4(zt4 zt4Var, s7e s7eVar) {
+        super(s7eVar);
+        this.f90789r = zt4Var;
     }
 
-    /* renamed from: a */
-    public final void m31921a() {
-        boolean z = this.f88251e != null && this.f88255i && l46.m14612e(131072);
-        if (this.f88252f == z) {
+    @Override // p000.xt4
+    /* renamed from: E */
+    public final void mo32304E() {
+        zt4 zt4Var = this.f90789r;
+        String str = zt4Var.f94244U1;
+        new q01(zt4Var.f6395c, zt4Var.f6358K0).m24300Q(R.raw.chats_infotip, 36, ((str == null || str.isEmpty()) && zt4Var.f94241R1.to_id == -1) ? x96.m31732M0(2131753289, null) : x96.m31732M0(2131753288, null)).m12825k(true);
+    }
+
+    @Override // p000.xt4
+    /* renamed from: F */
+    public final void mo32305F(TLObject tLObject) {
+        zt4 zt4Var = this.f90789r;
+        TLRPC.TL_payments_checkedGiftCode tL_payments_checkedGiftCode = zt4Var.f94241R1;
+        AbstractC1224e abstractC1224e = zt4Var.f6544q1;
+        zt4Var.dismiss();
+        if (tLObject instanceof kjb) {
+            abstractC1224e.presentFragment(pr1.m23493ra(-((kjb) tLObject).f37727id));
             return;
         }
-        this.f88252f = z;
-        if (z) {
-            te2 m25683c = te2.m25683c();
-            ch4 ch4Var = new ch4(this, (byte) 18);
-            this.f88253g = ch4Var;
-            m25683c.m25684a(15, ch4Var);
-        } else {
-            te2.m25683c().m25688f(this.f88253g);
+        if (tLObject instanceof ioc) {
+            abstractC1224e.presentFragment(pr1.m23493ra(((ioc) tLObject).f30950id));
+            return;
         }
-        invalidateSelf();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void draw(Canvas canvas) {
-        canvas.drawPath(this.f88249c, this.f88250d);
-        fwa fwaVar = this.f88251e;
-        if (fwaVar != null) {
-            if (this.f88252f || !this.f88255i) {
-                canvas.save();
-                canvas.clipPath(this.f88249c);
-                if (this.f88253g == null) {
-                    fwaVar.m8046d();
-                }
-                fwaVar.m8043a(canvas, this.f88247a);
-                canvas.restore();
-                if (this.f88253g == null) {
-                    invalidateSelf();
-                }
-            }
-        }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getOpacity() {
-        return -2;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void onBoundsChange(Rect rect) {
-        super.onBoundsChange(rect);
-        float min = Math.min(rect.width(), rect.height()) / 2.0f;
-        RectF rectF = this.f88248b;
-        rectF.set(rect);
-        this.f88249c.rewind();
-        this.f88249c.addRoundRect(rectF, min, min, Path.Direction.CW);
-        fwa fwaVar = this.f88251e;
-        if (fwaVar != null) {
-            fwaVar.m8049g(rectF);
-        }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setAlpha(int i) {
-        this.f88250d.setAlpha(i);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setColorFilter(ColorFilter colorFilter) {
-        this.f88250d.setColorFilter(colorFilter);
-    }
-
-    public yt4(int i) {
-        this(fk2.m7638o(i, 128), i);
+        Bundle bundle = new Bundle();
+        bundle.putLong("chat_id", -uc3.m28846n(tL_payments_checkedGiftCode.from_id));
+        bundle.putInt("message_id", tL_payments_checkedGiftCode.giveaway_msg_id);
+        abstractC1224e.presentFragment(new pr1(bundle));
     }
 }

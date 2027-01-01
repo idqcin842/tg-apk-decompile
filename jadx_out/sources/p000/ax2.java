@@ -1,189 +1,232 @@
 package p000;
 
+import android.app.Activity;
 import android.content.Context;
-import android.text.TextUtils;
+import android.graphics.PorterDuff;
+import android.graphics.PorterDuffColorFilter;
+import android.graphics.drawable.ShapeDrawable;
+import android.text.SpannableStringBuilder;
 import android.view.View;
-import android.widget.TextView;
+import android.widget.FrameLayout;
+import android.widget.ImageView;
+import android.widget.LinearLayout;
 import java.util.ArrayList;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.tgnet.TLRPC;
+import java.util.HashSet;
+import org.telegram.messenger.Utilities;
+import org.telegram.messenger.web.R;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.tgnet.ConnectionsManager;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class ax2 extends mv0 {
-
-    /* renamed from: O1 */
-    public final ks5 f3852O1;
-
-    /* renamed from: P1 */
-    public final ArrayList f3853P1;
-
-    /* renamed from: Q1 */
-    public final boolean f3854Q1;
+public final class ax2 extends bw0 {
 
     /* renamed from: R1 */
-    public final boolean f3855R1;
+    public final FrameLayout f3454R1;
 
     /* renamed from: S1 */
-    public final boolean f3856S1;
+    public final s21 f3455S1;
 
     /* renamed from: T1 */
-    public boolean f3857T1;
+    public final s21 f3456T1;
 
     /* renamed from: U1 */
-    public TLRPC.Peer f3858U1;
+    public final ArrayList f3457U1;
 
     /* renamed from: V1 */
-    public TLRPC.InputPeer f3859V1;
+    public final HashSet f3458V1;
 
     /* renamed from: W1 */
-    public final AbstractC1227e f3860W1;
+    public boolean f3459W1;
 
     /* renamed from: X1 */
-    public final long f3861X1;
+    public dte f3460X1;
 
-    public ax2(AbstractC1227e abstractC1227e, ArrayList arrayList, long j, ks5 ks5Var) {
-        super(abstractC1227e, false);
-        boolean z;
-        String m24215a0;
-        TLRPC.Chat m5212M0 = d97.m5125s1(this.f40343a).m5212M0(Long.valueOf(-j));
-        this.f3860W1 = abstractC1227e;
-        this.f3861X1 = j;
-        this.f43472q1 = 0.26f;
-        ArrayList arrayList2 = new ArrayList(arrayList);
-        this.f3853P1 = arrayList2;
-        this.f3852O1 = ks5Var;
-        boolean m10350W = ha2.m10350W(m5212M0);
-        this.f3856S1 = m10350W;
-        this.f3858U1 = (TLRPC.Peer) arrayList2.get(0);
-        final byte b = 1;
-        this.f3854Q1 = arrayList2.size() > 1;
-        this.f3855R1 = ha2.m10398w(14, m5212M0);
-        Context context = this.f40346b.getContext();
-        this.f40346b.addView(new C1495rb((byte) 10, context, this), ame.m1237d(-1, 120.0f, 80, 0.0f, 0.0f, 0.0f, 0.0f));
-        TextView textView = new TextView(context);
-        textView.setGravity(17);
-        TextUtils.TruncateAt truncateAt = TextUtils.TruncateAt.END;
-        textView.setEllipsize(truncateAt);
-        textView.setSingleLine(true);
-        textView.setTextSize(1, 14.0f);
-        textView.setTypeface(AbstractC1097nl.m16785o());
-        textView.setText(m10350W ? s76.m24215a0(null, null, 2131742982, new Object[0]) : s76.m24215a0(null, null, 2131742851, new Object[0]));
-        elb.m6694W(textView, gkb.f23243Hi, null);
-        int m16645M = AbstractC1097nl.m16645M(8.0f);
-        int i = gkb.f23147Di;
-        int m9656x0 = gkb.m9656x0(null, i, false);
-        int i2 = gkb.f23741d6;
-        int m7638o = fk2.m7638o(gkb.m9656x0(null, i2, false), zk7.f90520D1);
-        tc0 m9611i0 = gkb.m9611i0(m16645M, m16645M, m16645M, m16645M, m9656x0, m7638o, m7638o);
-        alb m6683L = elb.m6683L(i);
-        alb m6706g = elb.m6706g(i2, zk7.f90520D1);
-        textView.setBackground(m9611i0);
-        elb.m6709j(textView, m9611i0, m6683L, m6706g, null);
-        this.f40346b.addView(textView, ame.m1237d(-1, 48.0f, 80, 16.0f, 0.0f, 16.0f, 60.0f));
-        TextView textView2 = new TextView(context);
-        textView2.setGravity(17);
-        textView2.setEllipsize(truncateAt);
-        textView2.setSingleLine(true);
-        textView2.setTextSize(1, 14.0f);
-        textView2.setTypeface(AbstractC1097nl.m16785o());
-        if (m10350W) {
-            z = false;
-            m24215a0 = s76.m24215a0(null, null, 2131742989, new Object[0]);
-        } else {
-            z = false;
-            m24215a0 = s76.m24215a0(null, null, 2131742868, new Object[0]);
-        }
-        textView2.setText(m24215a0);
-        textView2.setLetterSpacing(0.025f);
-        elb.m6694W(textView2, i, null);
-        int m16645M2 = AbstractC1097nl.m16645M(8.0f);
-        int m7638o2 = fk2.m7638o(gkb.m9656x0(null, i, z), zk7.f90520D1);
-        tc0 m9611i02 = gkb.m9611i0(m16645M2, m16645M2, m16645M2, m16645M2, 0, m7638o2, m7638o2);
-        alb m6706g2 = elb.m6706g(i, zk7.f90520D1);
-        textView2.setBackground(m9611i02);
-        elb.m6709j(textView2, m9611i02, null, m6706g2, null);
-        this.f40346b.addView(textView2, ame.m1237d(-1, 48.0f, 80, 16.0f, 0.0f, 16.0f, 6.0f));
-        final byte b2 = 0;
-        textView.setOnClickListener(new View.OnClickListener(this) { // from class: yw2
+    public ax2(Activity activity, HashSet hashSet) {
+        super((Context) activity, (AbstractC1224e) null, false, false, (s7e) new r13());
+        ArrayList arrayList = new ArrayList();
+        this.f3457U1 = arrayList;
+        HashSet hashSet2 = new HashSet();
+        this.f3458V1 = hashSet2;
+        arrayList.addAll(hashSet);
+        hashSet2.addAll(hashSet);
+        m2735G(w7e.f81560b5);
+        final byte b = 0;
+        this.f6423r = false;
+        FrameLayout frameLayout = new FrameLayout(activity);
+        this.f3454R1 = frameLayout;
+        final byte b2 = 1;
+        LinearLayout m10330m = hb4.m10330m(activity, 1);
+        frameLayout.addView(m10330m, zch.m33989e(-1, -1, xm7.f86493C1));
+        ImageView imageView = new ImageView(activity);
+        imageView.setImageResource(R.drawable.ic_close_white);
+        imageView.setColorFilter(new PorterDuffColorFilter(-8090220, PorterDuff.Mode.SRC_IN));
+        frameLayout.addView(imageView, zch.m33988d(24, 24.0f, 53, 0.0f, 14.0f, 14.0f, 0.0f));
+        pjh.m23046a(imageView);
+        imageView.setOnClickListener(new View.OnClickListener(this) { // from class: zw2
 
             /* renamed from: b */
-            public final /* synthetic */ ax2 f88403b;
+            public final /* synthetic */ ax2 f94418b;
 
             {
-                this.f88403b = this;
-            }
-
-            @Override // android.view.View.OnClickListener
-            public final void onClick(View view) {
-                byte b3 = b2;
-                ax2 ax2Var = this.f88403b;
-                switch (b3) {
-                    case 0:
-                        ax2Var.f3859V1 = d97.m5125s1(ax2Var.f40343a).m5344j1(w07.m28785C1(ax2Var.f3858U1));
-                        ax2Var.dismiss();
-                        break;
-                    default:
-                        ax2Var.f3859V1 = d97.m5125s1(ax2Var.f40343a).m5344j1(w07.m28785C1(ax2Var.f3858U1));
-                        ax2Var.f3857T1 = true;
-                        ax2Var.dismiss();
-                        break;
-                }
-            }
-        });
-        textView2.setOnClickListener(new View.OnClickListener(this) { // from class: yw2
-
-            /* renamed from: b */
-            public final /* synthetic */ ax2 f88403b;
-
-            {
-                this.f88403b = this;
+                this.f94418b = this;
             }
 
             @Override // android.view.View.OnClickListener
             public final void onClick(View view) {
                 byte b3 = b;
-                ax2 ax2Var = this.f88403b;
+                ax2 ax2Var = this.f94418b;
                 switch (b3) {
                     case 0:
-                        ax2Var.f3859V1 = d97.m5125s1(ax2Var.f40343a).m5344j1(w07.m28785C1(ax2Var.f3858U1));
                         ax2Var.dismiss();
                         break;
+                    case 1:
+                        ax2Var.m1721U0(false);
+                        break;
                     default:
-                        ax2Var.f3859V1 = d97.m5125s1(ax2Var.f40343a).m5344j1(w07.m28785C1(ax2Var.f3858U1));
-                        ax2Var.f3857T1 = true;
-                        ax2Var.dismiss();
+                        ax2Var.m1721U0(true);
                         break;
                 }
             }
         });
-        h49 h49Var = this.f43465j1;
-        int i3 = this.f40377s0;
-        h49Var.setPadding(i3, 0, i3, AbstractC1097nl.m16645M(120.0f));
-        this.f43465j1.setOnItemClickListener(new C1596u(this, (byte) 18));
-        m15143F();
-        mo15928R0();
-    }
-
-    @Override // p000.mv0
-    /* renamed from: B0 */
-    public final g49 mo702B0(h49 h49Var) {
-        return new zw2(this);
-    }
-
-    @Override // p000.lu0
-    /* renamed from: E */
-    public final void mo831E() {
-        super.mo831E();
-        TLRPC.InputPeer inputPeer = this.f3859V1;
-        if (inputPeer != null) {
-            this.f3852O1.mo14385a(inputPeer, this.f3853P1.size() > 1, this.f3857T1, false);
+        FrameLayout frameLayout2 = new FrameLayout(activity);
+        int m8796M = AbstractC0361gm.m8796M(80.0f);
+        int i = w7e.f82100xi;
+        ShapeDrawable m30791I = w7e.m30791I(m8796M, w7e.m30895u0(i, this.f6358K0));
+        v8e m33876L = z8e.m33876L(i);
+        s7e s7eVar = this.f6358K0;
+        frameLayout2.setBackground(m30791I);
+        z8e.m33902j(frameLayout2, m30791I, m33876L, null, s7eVar);
+        ImageView imageView2 = new ImageView(activity);
+        imageView2.setImageResource(R.drawable.filled_calls_users);
+        frameLayout2.addView(imageView2, zch.m33989e(56, 56, 17));
+        m10330m.addView(frameLayout2, zch.m34004t(80, 80, 1, 2, 21, 2, 13));
+        int i2 = w7e.f80937A6;
+        c56 m10838a = hlh.m10838a(activity, 20.0f, i2, true, this.f6358K0);
+        m10838a.setText(x96.m31732M0(2131749125, null));
+        m10838a.setGravity(17);
+        m10330m.addView(m10838a, zch.m34004t(-1, -2, 1, 2, 0, 2, 4));
+        c56 m10838a2 = hlh.m10838a(activity, 14.0f, i2, false, this.f6358K0);
+        m10838a2.setText(AbstractC0361gm.m8854X2(x96.m31732M0(2131749126, null)));
+        m10838a2.setGravity(17);
+        m10838a2.setMaxWidth(hf5.m10580a(m10838a2.getText(), m10838a2.getPaint()));
+        m10330m.addView(m10838a2, zch.m34004t(-1, -2, 1, 2, 0, 2, 23));
+        dte dteVar = this.f3460X1;
+        if (dteVar != null) {
+            dteVar.mo5498O(false);
         }
+        g83 g83Var = new g83();
+        g83Var.f5481m = false;
+        g83Var.f20609C = false;
+        g83Var.m31607o(b03.f3708h);
+        g83Var.m31606n(350L);
+        this.f6540m1.setItemAnimator(g83Var);
+        this.f6540m1.setOnItemClickListener(new rj2(this, (byte) 4));
+        FrameLayout frameLayout3 = new FrameLayout(activity);
+        LinearLayout m10330m2 = hb4.m10330m(activity, 0);
+        m10330m2.setPadding(AbstractC0361gm.m8796M(14.0f) + this.f6429v0, AbstractC0361gm.m8796M(14.0f), AbstractC0361gm.m8796M(14.0f) + this.f6429v0, AbstractC0361gm.m8796M(14.0f));
+        frameLayout3.addView(m10330m2, zch.m33989e(-1, -2, 87));
+        s21 s21Var = new s21(this.f6358K0, activity, true);
+        this.f3455S1 = s21Var;
+        SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder();
+        spannableStringBuilder.append((CharSequence) "x  ");
+        spannableStringBuilder.setSpan(new kk2(R.drawable.profile_phone, 0), 0, 1, 33);
+        spannableStringBuilder.append((CharSequence) x96.m31732M0(2131749123, null));
+        s21Var.m26608i(spannableStringBuilder, false, true);
+        m10330m2.addView(s21Var, zch.m34001q(-1, 48, 1.0f, xm7.f86493C1, 0, 0, 6, 0));
+        s21Var.setOnClickListener(new View.OnClickListener(this) { // from class: zw2
+
+            /* renamed from: b */
+            public final /* synthetic */ ax2 f94418b;
+
+            {
+                this.f94418b = this;
+            }
+
+            @Override // android.view.View.OnClickListener
+            public final void onClick(View view) {
+                byte b3 = b2;
+                ax2 ax2Var = this.f94418b;
+                switch (b3) {
+                    case 0:
+                        ax2Var.dismiss();
+                        break;
+                    case 1:
+                        ax2Var.m1721U0(false);
+                        break;
+                    default:
+                        ax2Var.m1721U0(true);
+                        break;
+                }
+            }
+        });
+        s21 s21Var2 = new s21(this.f6358K0, activity, true);
+        this.f3456T1 = s21Var2;
+        SpannableStringBuilder spannableStringBuilder2 = new SpannableStringBuilder();
+        spannableStringBuilder2.append((CharSequence) "x  ");
+        spannableStringBuilder2.setSpan(new kk2(R.drawable.profile_video, 0), 0, 1, 33);
+        spannableStringBuilder2.append((CharSequence) x96.m31732M0(2131749124, null));
+        s21Var2.m26608i(spannableStringBuilder2, false, true);
+        m10330m2.addView(s21Var2, zch.m34001q(-1, 48, 1.0f, xm7.f86493C1, 6, 0, 0, 0));
+        final byte b3 = 2;
+        s21Var2.setOnClickListener(new View.OnClickListener(this) { // from class: zw2
+
+            /* renamed from: b */
+            public final /* synthetic */ ax2 f94418b;
+
+            {
+                this.f94418b = this;
+            }
+
+            @Override // android.view.View.OnClickListener
+            public final void onClick(View view) {
+                byte b32 = b3;
+                ax2 ax2Var = this.f94418b;
+                switch (b32) {
+                    case 0:
+                        ax2Var.dismiss();
+                        break;
+                    case 1:
+                        ax2Var.m1721U0(false);
+                        break;
+                    default:
+                        ax2Var.m1721U0(true);
+                        break;
+                }
+            }
+        });
+        this.f6392b.addView(frameLayout3, zch.m33989e(-1, -2, 87));
+        o59 o59Var = this.f6540m1;
+        int i3 = this.f6429v0;
+        o59Var.setPadding(i3, 0, i3, AbstractC0361gm.m8796M(76.0f));
     }
 
-    @Override // p000.mv0
-    /* renamed from: E0 */
-    public final CharSequence mo703E0() {
-        return this.f3856S1 ? s76.m24195M0(2131744435, null) : s76.m24195M0(2131744432, null);
+    @Override // p000.bw0
+    /* renamed from: C0 */
+    public final n59 mo27C0(o59 o59Var) {
+        dte dteVar = new dte(o59Var, getContext(), this.f6389a, 0, true, new x52(this, (byte) 14), this.f6358K0);
+        this.f3460X1 = dteVar;
+        return dteVar;
+    }
+
+    @Override // p000.bw0
+    /* renamed from: F0 */
+    public final CharSequence mo28F0() {
+        return x96.m31732M0(2131749125, null);
+    }
+
+    /* renamed from: U0 */
+    public final void m1721U0(boolean z) {
+        if (this.f3459W1) {
+            return;
+        }
+        this.f3459W1 = true;
+        s21 s21Var = z ? this.f3456T1 : this.f3455S1;
+        s21Var.setLoading(true);
+        HashSet hashSet = new HashSet();
+        hashSet.addAll(this.f3458V1);
+        hwd hwdVar = new hwd();
+        hwdVar.random_id = Utilities.f52008b.nextInt();
+        ConnectionsManager.getInstance(this.f6389a).sendRequest(hwdVar, new fg1((Object) this, (Object) s21Var, z, (Object) hashSet, (byte) 3));
     }
 }

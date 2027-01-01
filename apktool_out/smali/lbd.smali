@@ -1,173 +1,95 @@
 .class public final Llbd;
-.super La4;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Llbd;",
-            ">;"
-        }
-    .end annotation
-.end field
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Ljava/lang/String;
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Lpad;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x7
-
-    .line 4
-    invoke-direct {v0, v1}, Lpad;-><init>(B)V
-
-    .line 5
-    .line 6
-    .line 7
-    sput-object v0, Llbd;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public constructor <init>(Ljava/lang/String;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Llbd;->a:Ljava/lang/String;
-
-    .line 5
-    .line 6
-    return-void
-.end method
+.field public settings:Lv9c;
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
+.method public final deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
     .locals 1
 
     .line 1
-    instance-of v0, p1, Llbd;
+    const p0, 0x71e4ea58
 
     .line 2
     .line 3
-    if-nez v0, :cond_0
-
     .line 4
+    if-eq p0, p2, :cond_0
+
     .line 5
+    .line 6
     const/4 p0, 0x0
 
-    .line 6
-    return p0
-
     .line 7
-    :cond_0
-    check-cast p1, Llbd;
+    goto :goto_0
 
     .line 8
+    :cond_0
+    new-instance p0, Lv9c;
+
     .line 9
-    iget-object p0, p0, Llbd;->a:Ljava/lang/String;
-
     .line 10
-    .line 11
-    iget-object p1, p1, Llbd;->a:Ljava/lang/String;
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
+    .line 11
     .line 12
     .line 13
-    invoke-static {p0, p1}, Laqe;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    :goto_0
+    const-string v0, "reactionsNotifySettings"
 
     .line 14
     .line 15
-    .line 16
-    move-result p0
+    invoke-static {v0, p0, p1, p2, p3}, Lorg/telegram/tgnet/TLObject;->TLdeserialize(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
 
+    .line 16
     .line 17
-    return p0
+    .line 18
+    move-result-object p0
+
+    .line 19
+    check-cast p0, Lv9c;
+
+    .line 20
+    .line 21
+    return-object p0
 .end method
 
-.method public final hashCode()I
-    .locals 2
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    const/4 v0, 0x1
+    const-string p0, "account.setReactionsNotifySettings"
 
     .line 2
-    new-array v0, v0, [Ljava/lang/Object;
-
     .line 3
-    .line 4
-    const/4 v1, 0x0
-
-    .line 5
-    iget-object p0, p0, Llbd;->a:Ljava/lang/String;
-
-    .line 6
-    .line 7
-    aput-object p0, v0, v1
-
-    .line 8
-    .line 9
-    invoke-static {v0}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
-
-    .line 10
-    .line 11
-    .line 12
-    move-result p0
-
-    .line 13
-    return p0
+    return-object p0
 .end method
 
-.method public final writeToParcel(Landroid/os/Parcel;I)V
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
     .locals 1
 
     .line 1
-    const/16 p2, 0x4f45
+    const v0, 0x316ce548
 
     .line 2
     .line 3
-    invoke-static {p1, p2}, Lwse;->r(Landroid/os/Parcel;I)I
-
     .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
     .line 5
     .line 6
-    move-result p2
-
     .line 7
-    const/4 v0, 0x1
+    iget-object p0, p0, Llbd;->settings:Lv9c;
 
     .line 8
-    iget-object p0, p0, Llbd;->a:Ljava/lang/String;
-
     .line 9
-    .line 10
-    invoke-static {p1, v0, p0}, Lwse;->l(Landroid/os/Parcel;ILjava/lang/String;)V
+    invoke-virtual {p0, p1}, Lv9c;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
+    .line 10
     .line 11
     .line 12
-    .line 13
-    invoke-static {p1, p2}, Lwse;->s(Landroid/os/Parcel;I)V
-
-    .line 14
-    .line 15
-    .line 16
     return-void
 .end method

@@ -1,29 +1,42 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class zv3 extends tre {
+import android.text.InputFilter;
+import android.widget.TextView;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class zv3 extends f5h {
 
     /* renamed from: a */
-    public final /* synthetic */ xx3 f91490a;
+    public final yv3 f94375a;
 
-    public zv3(xx3 xx3Var) {
-        this.f91490a = xx3Var;
+    public zv3(TextView textView) {
+        this.f94375a = new yv3(textView);
     }
 
-    @Override // p000.tre
+    @Override // p000.f5h
     /* renamed from: a */
-    public final void mo9780a() {
-        xx3 xx3Var = this.f91490a;
-        xx3Var.f85179g0 = false;
-        xx3Var.f85124Q.m13586I1();
+    public final InputFilter[] mo6777a(InputFilter[] inputFilterArr) {
+        return !(hu3.f28179j != null) ? inputFilterArr : this.f94375a.mo6777a(inputFilterArr);
     }
 
-    @Override // p000.tre
+    @Override // p000.f5h
     /* renamed from: b */
-    public final void mo11071b() {
-        xx3 xx3Var = this.f91490a;
-        xx3Var.f85124Q.m13586I1();
-        xx3Var.f85179g0 = true;
+    public final void mo6778b(boolean z) {
+        if (hu3.f28179j != null) {
+            this.f94375a.mo6778b(z);
+        }
+    }
+
+    @Override // p000.f5h
+    /* renamed from: c */
+    public final void mo6779c(boolean z) {
+        boolean z2 = hu3.f28179j != null;
+        yv3 yv3Var = this.f94375a;
+        if (z2) {
+            yv3Var.mo6779c(z);
+        } else {
+            yv3Var.f91221c = z;
+        }
     }
 }

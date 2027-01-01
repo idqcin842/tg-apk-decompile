@@ -1,208 +1,160 @@
 package p000;
 
-import android.os.Bundle;
-import org.telegram.messenger.Utilities;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
+import android.content.Context;
+import org.telegram.p006ui.Wallet.WalletEngine2;
+import org.telegram.tgnet.TLObject;
 import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.p005tl.TL_stars;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class de3 implements j95 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class de3 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ DialogC1536sd f12422a;
+    public final /* synthetic */ byte f11908a;
 
     /* renamed from: b */
-    public final /* synthetic */ gf3 f12423b;
+    public final /* synthetic */ long f11909b;
 
-    public de3(gf3 gf3Var, DialogC1536sd dialogC1536sd) {
-        this.f12423b = gf3Var;
-        this.f12422a = dialogC1536sd;
+    /* renamed from: c */
+    public final /* synthetic */ Object f11910c;
+
+    /* renamed from: d */
+    public final /* synthetic */ Object f11911d;
+
+    /* renamed from: e */
+    public final /* synthetic */ Object f11912e;
+
+    /* renamed from: f */
+    public final /* synthetic */ Object f11913f;
+
+    /* renamed from: h */
+    public final /* synthetic */ Object f11914h;
+
+    /* renamed from: n */
+    public final /* synthetic */ Object f11915n;
+
+    /* renamed from: r */
+    public final /* synthetic */ Object f11916r;
+
+    public /* synthetic */ de3(pg3 pg3Var, DialogC1643ve dialogC1643ve, TLObject tLObject, ioc iocVar, kjb kjbVar, long j, TLRPC.TL_error tL_error, mkd mkdVar) {
+        this.f11908a = (byte) 0;
+        this.f11910c = pg3Var;
+        this.f11911d = dialogC1643ve;
+        this.f11912e = tLObject;
+        this.f11913f = iocVar;
+        this.f11914h = kjbVar;
+        this.f11909b = j;
+        this.f11915n = tL_error;
+        this.f11916r = mkdVar;
     }
 
-    @Override // p000.j95
-    /* renamed from: a */
-    public final void mo5563a(k95 k95Var, final long j) {
-        final byte b = 0;
-        final byte b2 = 1;
-        final AbstractC1227e[] abstractC1227eArr = {k95Var, null};
-        final byte b3 = 0;
-        v8c v8cVar = new v8c(this) { // from class: be3
-
-            /* renamed from: b */
-            public final /* synthetic */ de3 f5546b;
-
-            {
-                this.f5546b = this;
-            }
-
-            @Override // p000.v8c
-            /* renamed from: a */
-            public final void mo82a(Object obj) {
-                byte b4 = b3;
-                AbstractC1227e[] abstractC1227eArr2 = abstractC1227eArr;
-                long j2 = j;
-                de3 de3Var = this.f5546b;
-                Runnable runnable = (Runnable) obj;
-                switch (b4) {
-                    case 0:
-                        gf3 gf3Var = de3Var.f12423b;
-                        Boolean bool = gf3Var.f22400H.has_username;
-                        if (bool != null && bool.booleanValue()) {
-                            Bundle bundle = new Bundle();
-                            bundle.putInt("step", 1);
-                            bundle.putLong("chat_id", j2);
-                            bundle.putBoolean("forcePublic", gf3Var.f22400H.has_username.booleanValue());
-                            hf1 hf1Var = new hf1(bundle);
-                            hf1Var.f26899v0 = new v52(runnable, (byte) 18);
-                            gf3Var.presentFragment(hf1Var);
-                            abstractC1227eArr2[1] = hf1Var;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f11908a;
+        Object obj = this.f11916r;
+        Object obj2 = this.f11915n;
+        Object obj3 = this.f11914h;
+        Object obj4 = this.f11913f;
+        Object obj5 = this.f11912e;
+        Object obj6 = this.f11911d;
+        Object obj7 = this.f11910c;
+        switch (b) {
+            case 0:
+                ((pg3) obj7).m22921a4((DialogC1643ve) obj6, (TLObject) obj5, (ioc) obj4, (kjb) obj3, this.f11909b, (TLRPC.TL_error) obj2, (mkd) obj);
+                break;
+            case 1:
+                Context context = (Context) obj6;
+                s7e s7eVar = (s7e) obj5;
+                v99 v99Var = new v99(context, s7eVar, this.f11909b, (byte[]) obj4);
+                v99Var.m29990F0((kvc) obj7);
+                v99Var.f78247t1 = new mj2((Runnable) obj3, (q01) obj2, context, s7eVar, (Runnable) obj);
+                v99Var.show();
+                break;
+            case 2:
+                xra xraVar = (xra) obj7;
+                TL_stars.TL_starGiftUnique tL_starGiftUnique = (TL_stars.TL_starGiftUnique) obj3;
+                TLRPC.TL_error tL_error = (TLRPC.TL_error) obj2;
+                CharSequence charSequence = (CharSequence) obj;
+                xraVar.getClass();
+                ((ay0) obj4).mo1744c(false);
+                ((DialogC1643ve) obj6).dismiss();
+                if (!(((TLObject) obj5) instanceof y3d)) {
+                    if (tL_error != null) {
+                        if (!"BALANCE_TOO_LOW".equalsIgnoreCase(tL_error.text)) {
+                            xraVar.mo2686i().m24313g0(tL_error, false);
                             break;
                         } else {
-                            runnable.run();
+                            new zva(xraVar.getContext(), xraVar.f6358K0, this.f11909b, 16, null, new mpa((Object) xraVar, (Object) charSequence, (byte) 3), 0L).show();
                             break;
                         }
-                    default:
-                        gf3 gf3Var2 = de3Var.f12423b;
-                        gf3Var2.m9238n5(gf3Var2.getMessagesController().m5212M0(Long.valueOf(j2)), runnable, new dd3(de3Var, abstractC1227eArr2, (byte) 2));
-                        break;
+                    }
+                } else {
+                    int i = 0;
+                    while (i < tL_starGiftUnique.attributes.size()) {
+                        if (tL_starGiftUnique.attributes.get(i) instanceof oec) {
+                            tL_starGiftUnique.attributes.remove(i);
+                            i--;
+                        }
+                        i++;
+                    }
+                    vac vacVar = xraVar.f87231C2;
+                    xraVar.m32265o2(tL_starGiftUnique, vacVar != null ? vacVar.refunded : false, null, null);
+                    AbstractC0361gm.m8909h3(new mpa((Object) xraVar, (Object) tL_starGiftUnique, (byte) 2));
+                    break;
                 }
-            }
-        };
-        final byte b4 = 1;
-        v8c v8cVar2 = new v8c(this) { // from class: be3
+                break;
+            case 3:
+                ape apeVar = (ape) obj7;
+                h27 h27Var = (h27) obj6;
+                kz0 kz0Var = (kz0) obj2;
+                apeVar.getClass();
+                TLRPC.Message message = h27Var.f25345k;
+                message.translatedToLanguage = (String) obj5;
+                message.translatedText = pne.m23146I0((TLRPC.TL_textWithEntities) obj4, (TLRPC.TL_textWithEntities) obj3);
+                apeVar.getMessagesStorage().m10476d2(kz0Var.f39197a, h27Var.f25345k);
+                apeVar.f2964R.remove(kz0Var);
+                AbstractC0361gm.m8914i3((y98) obj, Math.max(0L, 400 - (System.currentTimeMillis() - this.f11909b)));
+                break;
+            default:
+                ((WalletEngine2) obj7).lambda$prepareSend$53((byte[]) obj6, (String) obj5, this.f11909b, (byte[]) obj4, (byte[]) obj3, (String) obj2, (owe) obj);
+                break;
+        }
+    }
 
-            /* renamed from: b */
-            public final /* synthetic */ de3 f5546b;
+    public /* synthetic */ de3(xra xraVar, ay0 ay0Var, DialogC1643ve dialogC1643ve, TLObject tLObject, TL_stars.TL_starGiftUnique tL_starGiftUnique, TLRPC.TL_error tL_error, long j, CharSequence charSequence) {
+        this.f11908a = (byte) 2;
+        this.f11910c = xraVar;
+        this.f11913f = ay0Var;
+        this.f11911d = dialogC1643ve;
+        this.f11912e = tLObject;
+        this.f11914h = tL_starGiftUnique;
+        this.f11915n = tL_error;
+        this.f11909b = j;
+        this.f11916r = charSequence;
+    }
 
-            {
-                this.f5546b = this;
-            }
+    public /* synthetic */ de3(ape apeVar, h27 h27Var, String str, TLRPC.TL_textWithEntities tL_textWithEntities, TLRPC.TL_textWithEntities tL_textWithEntities2, kz0 kz0Var, y98 y98Var, long j) {
+        this.f11908a = (byte) 3;
+        this.f11910c = apeVar;
+        this.f11911d = h27Var;
+        this.f11912e = str;
+        this.f11913f = tL_textWithEntities;
+        this.f11914h = tL_textWithEntities2;
+        this.f11915n = kz0Var;
+        this.f11916r = y98Var;
+        this.f11909b = j;
+    }
 
-            @Override // p000.v8c
-            /* renamed from: a */
-            public final void mo82a(Object obj) {
-                byte b42 = b4;
-                AbstractC1227e[] abstractC1227eArr2 = abstractC1227eArr;
-                long j2 = j;
-                de3 de3Var = this.f5546b;
-                Runnable runnable = (Runnable) obj;
-                switch (b42) {
-                    case 0:
-                        gf3 gf3Var = de3Var.f12423b;
-                        Boolean bool = gf3Var.f22400H.has_username;
-                        if (bool != null && bool.booleanValue()) {
-                            Bundle bundle = new Bundle();
-                            bundle.putInt("step", 1);
-                            bundle.putLong("chat_id", j2);
-                            bundle.putBoolean("forcePublic", gf3Var.f22400H.has_username.booleanValue());
-                            hf1 hf1Var = new hf1(bundle);
-                            hf1Var.f26899v0 = new v52(runnable, (byte) 18);
-                            gf3Var.presentFragment(hf1Var);
-                            abstractC1227eArr2[1] = hf1Var;
-                            break;
-                        } else {
-                            runnable.run();
-                            break;
-                        }
-                    default:
-                        gf3 gf3Var2 = de3Var.f12423b;
-                        gf3Var2.m9238n5(gf3Var2.getMessagesController().m5212M0(Long.valueOf(j2)), runnable, new dd3(de3Var, abstractC1227eArr2, (byte) 2));
-                        break;
-                }
-            }
-        };
-        DialogC1536sd dialogC1536sd = this.f12422a;
-        Utilities.m18166u(0, v8cVar, v8cVar2, new r0c((Object) this, (Object) dialogC1536sd, j, (byte) 2), new v8c(this) { // from class: ce3
-
-            /* renamed from: b */
-            public final /* synthetic */ de3 f8186b;
-
-            {
-                this.f8186b = this;
-            }
-
-            @Override // p000.v8c
-            /* renamed from: a */
-            public final void mo82a(Object obj) {
-                byte b5 = b;
-                de3 de3Var = this.f8186b;
-                switch (b5) {
-                    case 0:
-                        Runnable runnable = (Runnable) obj;
-                        gf3 gf3Var = de3Var.f12423b;
-                        if (gf3Var.f22400H.bot_admin_rights == null) {
-                            runnable.run();
-                            break;
-                        } else {
-                            TLRPC.User m5272X1 = gf3Var.getMessagesController().m5272X1(Long.valueOf(gf3Var.f22405I));
-                            d97 messagesController = gf3Var.getMessagesController();
-                            TLRPC.RequestPeerType requestPeerType = gf3Var.f22400H;
-                            TLRPC.TL_chatAdminRights tL_chatAdminRights = requestPeerType.bot_admin_rights;
-                            Boolean bool = requestPeerType.bot_participant;
-                            messagesController.m5322f5(j, m5272X1, tL_chatAdminRights, null, false, gf3Var, bool == null || !bool.booleanValue(), true, null, runnable, new C0243de(runnable, (byte) 13));
-                            break;
-                        }
-                        break;
-                    default:
-                        Runnable runnable2 = (Runnable) obj;
-                        gf3 gf3Var2 = de3Var.f12423b;
-                        if (gf3Var2.f22400H.user_admin_rights == null) {
-                            runnable2.run();
-                            break;
-                        } else {
-                            d97 messagesController2 = gf3Var2.getMessagesController();
-                            long j2 = j;
-                            gf3Var2.getMessagesController().m5322f5(j2, e7c.m6212h(gf3Var2.getAccountInstance().f28967a).m6220f(), ab2.m646p0(messagesController2.m5212M0(Long.valueOf(j2)).admin_rights, gf3Var2.f22400H.user_admin_rights), null, false, gf3Var2, false, true, null, runnable2, new C0243de(runnable2, (byte) 12));
-                            break;
-                        }
-                }
-            }
-        }, new v8c(this) { // from class: ce3
-
-            /* renamed from: b */
-            public final /* synthetic */ de3 f8186b;
-
-            {
-                this.f8186b = this;
-            }
-
-            @Override // p000.v8c
-            /* renamed from: a */
-            public final void mo82a(Object obj) {
-                byte b5 = b2;
-                de3 de3Var = this.f8186b;
-                switch (b5) {
-                    case 0:
-                        Runnable runnable = (Runnable) obj;
-                        gf3 gf3Var = de3Var.f12423b;
-                        if (gf3Var.f22400H.bot_admin_rights == null) {
-                            runnable.run();
-                            break;
-                        } else {
-                            TLRPC.User m5272X1 = gf3Var.getMessagesController().m5272X1(Long.valueOf(gf3Var.f22405I));
-                            d97 messagesController = gf3Var.getMessagesController();
-                            TLRPC.RequestPeerType requestPeerType = gf3Var.f22400H;
-                            TLRPC.TL_chatAdminRights tL_chatAdminRights = requestPeerType.bot_admin_rights;
-                            Boolean bool = requestPeerType.bot_participant;
-                            messagesController.m5322f5(j, m5272X1, tL_chatAdminRights, null, false, gf3Var, bool == null || !bool.booleanValue(), true, null, runnable, new C0243de(runnable, (byte) 13));
-                            break;
-                        }
-                        break;
-                    default:
-                        Runnable runnable2 = (Runnable) obj;
-                        gf3 gf3Var2 = de3Var.f12423b;
-                        if (gf3Var2.f22400H.user_admin_rights == null) {
-                            runnable2.run();
-                            break;
-                        } else {
-                            d97 messagesController2 = gf3Var2.getMessagesController();
-                            long j2 = j;
-                            gf3Var2.getMessagesController().m5322f5(j2, e7c.m6212h(gf3Var2.getAccountInstance().f28967a).m6220f(), ab2.m646p0(messagesController2.m5212M0(Long.valueOf(j2)).admin_rights, gf3Var2.f22400H.user_admin_rights), null, false, gf3Var2, false, true, null, runnable2, new C0243de(runnable2, (byte) 12));
-                            break;
-                        }
-                }
-            }
-        }, new t0c((Object) this, (Object) dialogC1536sd, j, (Object) abstractC1227eArr, (byte) 3));
+    public /* synthetic */ de3(Object obj, Object obj2, Object obj3, long j, byte[] bArr, Object obj4, Object obj5, Object obj6, byte b) {
+        this.f11908a = b;
+        this.f11910c = obj;
+        this.f11911d = obj2;
+        this.f11912e = obj3;
+        this.f11909b = j;
+        this.f11913f = bArr;
+        this.f11914h = obj4;
+        this.f11915n = obj5;
+        this.f11916r = obj6;
     }
 }

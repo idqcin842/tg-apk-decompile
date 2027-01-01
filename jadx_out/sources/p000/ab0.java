@@ -1,118 +1,77 @@
 package p000;
 
-import java.util.ArrayList;
-import org.telegram.tgnet.TLRPC;
+import android.opengl.GLES20;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public abstract class ab0 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public class ab0 {
 
     /* renamed from: a */
-    public static String[] f901a = {"Rosewood", "Carmine", "Fire Engine", "Seal Brown", "Chestnut", "Coral Red", "Strawberry", "Chocolate", "Mystic Pearl", "Burnt Sienna", "Tomato", "Cappuccino", "Copper", "Carrot Juice", "Persimmon", "Desert Sand", "Orange", "Caramel", "Old Gold", "Mustard", "Satin Gold", "Amber", "Pure Gold", "Light Olive", "Khaki Green", "Lemongrass", "Malachite", "Camo Green", "Pistachio", "Shamrock Green", "Dark Green", "Ranger Green", "Hunter Green", "Mint Green", "Emerald", "Pine Green", "Gunship Green", "Pacific Green", "Tactical Pine", "Jade Green", "Aquamarine", "Pacific Cyan", "Deep Cyan", "Turquoise", "Moonstone", "Sky Blue", "Azure Blue", "Gunmetal", "Celtic Blue", "Sapphire", "Silver Blue", "Indigo Dye", "French Blue", "Navy Blue", "Cobalt Blue", "Marine Blue", "Midnight Blue", "Neon Blue", "Cyberpunk", "Electric Indigo", "Lavender", "Grape", "French Violet", "English Violet", "Purple", "Electric Purple", "Dark Lilac", "Fandango", "Mexican Pink", "Burgundy", "Raspberry", "Black", "Onyx Black", "Rifle Green", "Battleship Grey", "Feldgrau", "Steel Grey", "Roman Silver", "Platinum", "Ivory White"};
+    public int f1075a;
 
     /* renamed from: b */
-    public static int[] f902b = {-4752777, -2074806, -1024177, -10072763, -4296876, -2455189, -2257297, -6001064, -3110035, -2724036, -1672898, -5140354, -3111338, -2385817, -1595558, -5005438, -3040710, -3106510, -4879048, -2844659, -4220089, -2444475, -3364031, -4018332, -5394320, -5326758, -6966185, -9071539, -6836100, -7687837, -11443391, -10520503, -7360904, -8467582, -8862331, -9721476, -11171227, -9451629, -12287381, -11156324, -10440299, -10830170, -13519446, -10567496, -8474188, -10963768, -10636853, -11772573, -12207891, -10968120, -8346440, -11306607, -10708028, -9658659, -10450737, -11638628, -10720891, -9070855, -8024077, -5668621, -4748828, -6458175, -4038426, -5142853, -5346130, -3510074, -5145179, -1930570, -1874286, -6070682, -2065531, -13224136, -12170675, -10196644, -7566203, -7761272, -6839636, -6051659, -5067097, -4540751};
+    public int f1076b;
 
     /* renamed from: c */
-    public static int[] f903c = {-8303534, -5752773, -3917495, -12110290, -6731720, -3906225, -4760992, -9157573, -5220496, -4895955, -2863553, -8625322, -6462159, -3707057, -3840161, -8490149, -4165817, -4754383, -7050971, -3901678, -7506119, -5144534, -6784206, -7831995, -9732780, -11168955, -12740779, -11242687, -10714804, -11168955, -13941457, -12824773, -11828645, -12214694, -12410511, -12682896, -12753321, -12870524, -13671575, -12871305, -12145740, -12741190, -15166055, -12742002, -10976368, -11301950, -12285013, -13681854, -13072679, -11306558, -10453871, -12491655, -13143142, -10719543, -11443528, -12891270, -13287337, -9936156, -7970861, -10788136, -7710020, -8827488, -7254311, -7906671, -8108156, -6921516, -7579782, -6006645, -3585668, -9617078, -4826752, -15855857, -14144466, -11840959, -9671578, -10589341, -10259844, -8617846, -7830402, -6185577};
+    public int f1077c;
 
-    /* renamed from: d */
-    public static int[] f904d = {-11199454, -11599616, -9895927, -16120315, -10480376, -7794176, -5698548, -12711422, -6617818, -9762558, -8385792, -1321784, -10475263, -7462656, -5435904, -11516887, -6473465, -8571392, -11586814, -8772352, -10667264, -8769280, -9421824, -10925052, -13021157, -12162553, -16487674, -15321343, -14137573, -15570176, -16775935, -15719927, -14923489, -16618718, -16751310, -16037837, -16308707, -16752311, -16767452, -16496335, -16556185, -16620403, -16756913, -15641780, -15317678, -16293733, -16625548, -16513014, -16761211, -15907402, -15386805, -16573655, -16303268, -15582814, -15522692, -16709599, -16578024, -14145348, -12379994, -13163861, -10809173, -12711317, -11927158, -11263393, -12121017, -10350668, -10147758, -7469746, -9108944, -13368569, -7797192, -9672600, -16777216, -15789557, -13948384, -14932449, -13417134, -12630704, -12765139, -10068142};
-
-    /* renamed from: e */
-    public static int[] f905e = {-1193267, -18515, -18522, -2835275, -80199, -9774, -11309, -1788244, -74272, -13136, -13123, -11914714, -730946, -10294, -6953, -858675, -7741, -9805, -8820, -8548, -72535, -4665, -6741, -660548, -2890053, -2559294, -4001858, -3151687, -2493751, -2753592, -4206167, -4733771, -2558498, -4325428, -4589095, -2558491, -4857644, -3735568, -4725037, -4260121, -3670530, -4788225, -3014659, -4327182, -2427395, -3282691, -4854529, -4799028, -4003841, -4071681, -3545868, -4006674, -4070407, -2891265, -4008971, -4469774, -4207392, -3154433, -2041345, -2565889, -1519105, -2048514, -1325057, -1652755, -799757, -1323265, -998174, -14357, -10522, -1590080, -10522, -7565423, -6381150, -3946563, -3158332, -2168351, -2104088, -2433054, -1447966, -658190};
-
-    /* renamed from: f */
-    public static final String[] f906f = {"Black", "Onyx Black", "Gunmetal", "Midnight Blue", "Steel Grey", "Roman Silver", "Raspberry", "Carmine", "Fire Engine", "Burnt Sienna", "Tomato", "Copper", "Persimmon", "Orange", "Caramel", "Mustard", "Old Gold", "Satin Gold", "Amber", "Pure Gold", "Lemongrass", "Malachite", "Shamrock Green", "Mint Green", "Emerald", "Pacific Green", "Jade Green", "Deep Cyan", "Celtic Blue", "Cobalt Blue", "Neon Blue", "Cyberpunk", "Electric Indigo", "Lavender", "Grape", "French Violet", "Purple", "Electric Purple", "Fandango", "Mexican Pink", "Burgundy", "Rosewood", "Chestnut", "Coral Red", "Strawberry", "Mystic Pearl", "Carrot Juice", "Light Olive", "Khaki Green", "Camo Green", "Pistachio", "Hunter Green", "Pine Green", "Gunship Green", "Tactical Pine", "Aquamarine", "Pacific Cyan", "Turquoise", "Moonstone", "Sky Blue", "Azure Blue", "Sapphire", "Silver Blue", "Indigo Dye", "French Blue", "Navy Blue", "English Violet", "Dark Lilac", "Seal Brown", "Chocolate", "Cappuccino", "Desert Sand", "Dark Green", "Ranger Green", "Marine Blue", "Ivory White", "Platinum", "Battleship Grey", "Rifle Green", "Feldgrau"};
-
-    /* renamed from: g */
-    public static int[] f907g;
-
-    /* renamed from: h */
-    public static int[] f908h;
+    public ab0(String str, String str2) {
+        int m14588n = km9.m14588n(35633, str);
+        this.f1076b = m14588n;
+        int m14588n2 = km9.m14588n(35632, str2);
+        this.f1077c = m14588n2;
+        int m14587m = km9.m14587m(m14588n, m14588n2);
+        this.f1075a = m14587m;
+        int glGetUniformLocation = GLES20.glGetUniformLocation(m14587m, "sTexture");
+        GLES20.glUseProgram(m14587m);
+        GLES20.glUniform1i(glGetUniformLocation, 0);
+    }
 
     /* renamed from: a */
-    public static boolean m640a(ArrayList arrayList) {
-        if (arrayList != null && !arrayList.isEmpty()) {
-            int i = -1;
-            for (int i2 = 0; i2 < arrayList.size(); i2++) {
-                if ("Black".equals(((TLRPC.TL_shareThemeBackdropOption) arrayList.get(i2)).name)) {
-                    i = i2;
-                }
-            }
-            if (i >= 0) {
-                int size = arrayList.size();
-                f901a = new String[size];
-                f902b = new int[size];
-                f903c = new int[size];
-                f904d = new int[size];
-                f905e = new int[size];
-                f908h = new int[size];
-                for (int i3 = 0; i3 < size; i3++) {
-                    TLRPC.TL_shareThemeBackdropOption tL_shareThemeBackdropOption = (TLRPC.TL_shareThemeBackdropOption) arrayList.get(i3);
-                    f901a[i3] = tL_shareThemeBackdropOption.name;
-                    f902b[i3] = tL_shareThemeBackdropOption.center_color | (-16777216);
-                    f903c[i3] = tL_shareThemeBackdropOption.edge_color | (-16777216);
-                    f904d[i3] = tL_shareThemeBackdropOption.pattern_color | (-16777216);
-                    f905e[i3] = tL_shareThemeBackdropOption.text_color | (-16777216);
-                    f908h[i3] = tL_shareThemeBackdropOption.backdrop_id;
-                }
-                f907g = null;
-                int m641b = m641b("Neon Blue");
-                sx8.f68012G9 = i;
-                sx8.f68013H9 = m641b;
-                sx8.f68011F9 = null;
-                sx8.f68010E9 = null;
-                sx8.f68009D9 = null;
-                return true;
-            }
+    public static ab0 m443a(int i, byte[] bArr) {
+        vc5 vc5Var = new vc5();
+        vc5Var.f78457a = bArr;
+        vc5Var.f78458b = Math.min(i, bArr.length);
+        if (vc5Var.m30022b() != -1590787827) {
+            return null;
         }
-        return false;
+        vc5Var.m30023c();
+        vc5Var.m30022b();
+        int m30022b = vc5Var.m30022b();
+        if (vc5Var.f78460d || m30022b <= 0) {
+            return null;
+        }
+        int m30022b2 = vc5Var.m30022b();
+        vc5Var.m30023c();
+        int m30022b3 = vc5Var.m30022b();
+        vc5Var.m30022b();
+        if (vc5Var.f78460d || m30022b2 < 0) {
+            return null;
+        }
+        long j = vc5Var.f78459c + m30022b2;
+        if (j > i) {
+            return null;
+        }
+        int i2 = (int) j;
+        return new ab0(m30022b3, i2, i - i2);
     }
 
     /* renamed from: b */
-    public static int m641b(String str) {
-        int i = 0;
-        while (true) {
-            String[] strArr = f901a;
-            if (i >= strArr.length) {
-                return -1;
-            }
-            if (str.equals(strArr[i])) {
-                return i;
-            }
-            i++;
-        }
+    public final void m444b() {
+        GLES20.glDeleteProgram(this.f1075a);
+        GLES20.glDeleteShader(this.f1076b);
+        GLES20.glDeleteShader(this.f1077c);
     }
 
-    /* renamed from: c */
-    public static int m642c(int i) {
-        if (f908h != null) {
-            return i;
-        }
-        int[] iArr = f907g;
-        if (iArr == null) {
-            int length = f901a.length;
-            int[] iArr2 = new int[length];
-            boolean[] zArr = new boolean[length];
-            int i2 = 0;
-            for (int i3 = 0; i3 < 80; i3++) {
-                int m641b = m641b(f906f[i3]);
-                if (m641b >= 0 && !zArr[m641b]) {
-                    zArr[m641b] = true;
-                    iArr2[i2] = m641b;
-                    i2++;
-                }
-            }
-            for (int i4 = 0; i4 < length; i4++) {
-                if (!zArr[i4]) {
-                    iArr2[i2] = i4;
-                    i2++;
-                }
-            }
-            f907g = iArr2;
-            iArr = iArr2;
-        }
-        return iArr[i];
+    public /* synthetic */ ab0(int i, int i2, int i3) {
+        this.f1075a = i;
+        this.f1076b = i2;
+        this.f1077c = i3;
+    }
+
+    public ab0() {
+        this.f1075a = 0;
+        this.f1076b = 0;
+        this.f1077c = 0;
     }
 }

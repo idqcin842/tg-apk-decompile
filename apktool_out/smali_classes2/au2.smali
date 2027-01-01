@@ -1,20 +1,20 @@
 .class public final Lau2;
 .super Landroid/widget/LinearLayout;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Lqb0;
+.field public final a:Lmc0;
 
-.field public final b:Loia;
+.field public final b:Ldja;
 
-.field public final c:Lckb;
+.field public final c:Ls7e;
 
-.field public d:Lorg/telegram/tgnet/TLRPC$StickerSetCovered;
+.field public d:Lkgc;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Lckb;)V
+.method public constructor <init>(Landroid/content/Context;Ls7e;)V
     .locals 8
 
     .line 1
@@ -23,33 +23,33 @@
     .line 2
     .line 3
     .line 4
-    iput-object p2, p0, Lau2;->c:Lckb;
+    iput-object p2, p0, Lau2;->c:Ls7e;
 
     .line 5
     .line 6
-    new-instance p2, Lqb0;
+    new-instance p2, Lmc0;
 
     .line 7
     .line 8
-    invoke-direct {p2, p1}, Lqb0;-><init>(Landroid/content/Context;)V
+    invoke-direct {p2, p1}, Lmc0;-><init>(Landroid/content/Context;)V
 
     .line 9
     .line 10
     .line 11
-    iput-object p2, p0, Lau2;->a:Lqb0;
+    iput-object p2, p0, Lau2;->a:Lmc0;
 
     .line 12
     .line 13
-    new-instance v0, Loia;
+    new-instance v0, Ldja;
 
     .line 14
     .line 15
-    invoke-direct {v0, p1}, Loia;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, p1}, Ldja;-><init>(Landroid/content/Context;)V
 
     .line 16
     .line 17
     .line 18
-    iput-object v0, p0, Lau2;->b:Loia;
+    iput-object v0, p0, Lau2;->b:Ldja;
 
     .line 19
     .line 20
@@ -57,7 +57,7 @@
 
     .line 21
     .line 22
-    invoke-virtual {v0, p1}, Loia;->setTextSize(I)V
+    invoke-virtual {v0, p1}, Ldja;->setTextSize(I)V
 
     .line 23
     .line 24
@@ -65,7 +65,7 @@
     const/4 p1, -0x1
 
     .line 26
-    invoke-virtual {v0, p1}, Loia;->setTextColor(I)V
+    invoke-virtual {v0, p1}, Ldja;->setTextColor(I)V
 
     .line 27
     .line 28
@@ -104,7 +104,7 @@
     const/4 v5, 0x0
 
     .line 45
-    invoke-static/range {v1 .. v7}, Lame;->t(IIIIIII)Landroid/widget/LinearLayout$LayoutParams;
+    invoke-static/range {v1 .. v7}, Lzch;->t(IIIIIII)Landroid/widget/LinearLayout$LayoutParams;
 
     .line 46
     .line 47
@@ -130,7 +130,7 @@
     const/4 v4, 0x0
 
     .line 57
-    invoke-static/range {v1 .. v7}, Lame;->t(IIIIIII)Landroid/widget/LinearLayout$LayoutParams;
+    invoke-static/range {v1 .. v7}, Lzch;->t(IIIIIII)Landroid/widget/LinearLayout$LayoutParams;
 
     .line 58
     .line 59

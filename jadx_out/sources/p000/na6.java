@@ -1,43 +1,69 @@
 package p000;
 
-import android.animation.ValueAnimator;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class na6 implements ValueAnimator.AnimatorUpdateListener {
+public final /* synthetic */ class na6 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f45029a;
+    public final /* synthetic */ byte f46505a;
 
     /* renamed from: b */
-    public final /* synthetic */ sd6 f45030b;
+    public final /* synthetic */ db6 f46506b;
 
-    public /* synthetic */ na6(sd6 sd6Var, byte b) {
-        this.f45029a = b;
-        this.f45030b = sd6Var;
+    public /* synthetic */ na6(db6 db6Var, byte b) {
+        this.f46505a = b;
+        this.f46506b = db6Var;
     }
 
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        byte b = this.f45029a;
-        sd6 sd6Var = this.f45030b;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f46505a;
+        byte b2 = 1;
+        db6 db6Var = this.f46506b;
         switch (b) {
             case 0:
-                float floatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                sd6Var.f66364c.setAlpha(floatValue);
-                sd6Var.f66364c.setTranslationY((1.0f - floatValue) * AbstractC1097nl.m16645M(230.0f));
+                db6Var.m4715C0();
                 break;
             case 1:
-                float floatValue2 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                sd6Var.f66364c.setAlpha(floatValue2);
-                sd6Var.f66364c.setTranslationY((1.0f - floatValue2) * AbstractC1097nl.m16645M(230.0f));
+                ni5 ni5Var = db6Var.f11621J;
+                if (ni5Var != null) {
+                    db6Var.f11619I.m25231h(ni5Var);
+                    db6Var.f11621J = null;
+                    break;
+                }
+                break;
+            case 2:
+                db6Var.m4718F0();
+                break;
+            case 3:
+                db6Var.getLocationController().m25893o(0, db6Var.f11678p0, true);
+                db6Var.f11691y = false;
+                break;
+            case 4:
+                r05 r05Var = db6Var.f11619I;
+                if (r05Var != null) {
+                    r05Var.m25237n(AbstractC0361gm.m8796M(70.0f), 0, AbstractC0361gm.m8796M(70.0f), db6Var.m4749w0());
+                }
+                if (!db6Var.f11637R.getRadiusSet()) {
+                    double d = db6Var.f11633P;
+                    s14 s14Var = db6Var.f11631O;
+                    if (d > 0.0d) {
+                        s14Var.m26553O(d);
+                    } else if (s14Var != null) {
+                        s14Var.m26551M();
+                        db6Var.f11631O = null;
+                    }
+                }
+                db6Var.f11637R = null;
+                break;
+            case 5:
+                db6Var.m4723L0();
+                break;
+            case 6:
+                db6Var.m4723L0();
                 break;
             default:
-                float floatValue3 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                float f = (0.9f * floatValue3) + 0.1f;
-                sd6Var.f66356W.setScaleX(f);
-                sd6Var.f66356W.setScaleY(f);
-                sd6Var.f66356W.setAlpha(floatValue3);
+                AbstractC0361gm.m8909h3(new na6(db6Var, b2));
                 break;
         }
     }

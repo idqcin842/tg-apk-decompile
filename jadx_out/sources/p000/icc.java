@@ -1,20 +1,30 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public interface icc {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: C */
-    public static final cc5 f29701C = new cc5(27);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class icc extends TLObject {
+    public byte[] hash;
+    public jcc type;
 
-    /* renamed from: c0 */
-    void mo3905c0();
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "secureValueHash";
+    }
 
-    /* renamed from: d */
-    void mo3906d(lcc lccVar);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.type = jcc.m13066a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.hash = inputSerializedData.readByteArray(z);
+    }
 
-    void onFirstFrameRendered();
-
-    /* renamed from: p0 */
-    void mo3909p0();
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-316748368);
+        this.type.serializeToStream(outputSerializedData);
+        outputSerializedData.writeByteArray(this.hash);
+    }
 }

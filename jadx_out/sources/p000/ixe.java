@@ -1,63 +1,44 @@
 package p000;
 
-import java.nio.ByteBuffer;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLEnum;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class ixe {
+public final /* synthetic */ class ixe implements twe {
+
     /* renamed from: a */
-    public static boolean m12263a(int i, byte[] bArr) {
-        return ((bArr[i / 8] >> (7 - (i % 8))) & 1) != 0;
-    }
+    public final /* synthetic */ byte f31545a;
 
     /* renamed from: b */
-    public static int m12264b(byte[] bArr, int[] iArr) {
-        int i = 0;
-        if (m12263a(0, bArr) && !m12263a(1, bArr) && !m12263a(2, bArr) && !m12263a(3, bArr) && m12263a(4, bArr) && !m12263a(5, bArr) && !m12263a(6, bArr)) {
-            int i2 = 271;
-            int i3 = 0;
-            while (i < 4) {
-                i3 = (i3 << 1) | (m12263a(i2, bArr) ? 1 : 0);
-                i++;
-                i2++;
-            }
-            int i4 = i2 + (i3 << 3);
-            int i5 = i4 + 1;
-            if (m12263a(i4, bArr)) {
-                int i6 = i4 + 2;
-                if (m12263a(i5, bArr)) {
-                    i5 = i6;
-                } else {
-                    int i7 = i4 + 3;
-                    if (m12263a(i6, bArr)) {
-                        i7 = i4 + 8;
-                    }
-                    int i8 = i7 + 1;
-                    if (m12263a(i7, bArr)) {
-                        i8 = i7 + 3;
-                    }
-                    i5 = i8 + 3;
-                }
-            }
-            if (m12263a(i5, bArr) && iArr.length > 0) {
-                return iArr[iArr.length - 1];
-            }
-        }
-        return -1;
+    public final /* synthetic */ OutputSerializedData f31546b;
+
+    public /* synthetic */ ixe(OutputSerializedData outputSerializedData, byte b) {
+        this.f31545a = b;
+        this.f31546b = outputSerializedData;
     }
 
-    /* renamed from: c */
-    public static void m12265c(int i, byte[] bArr) {
-        int i2 = i / 8;
-        bArr[i2] = (byte) (bArr[i2] | ((byte) (1 << (7 - (i % 8)))));
-    }
-
-    /* renamed from: d */
-    public static long m12266d(int i, ByteBuffer byteBuffer) {
-        long j = 0;
-        for (int i2 = 0; i2 < i; i2++) {
-            j = (j << 8) | (byteBuffer.get() & 255);
+    @Override // p000.twe
+    /* renamed from: a */
+    public final void mo153a(Object obj) {
+        byte b = this.f31545a;
+        OutputSerializedData outputSerializedData = this.f31546b;
+        switch (b) {
+            case 0:
+                outputSerializedData.writeString((String) obj);
+                break;
+            case 1:
+                outputSerializedData.writeInt64(((Long) obj).longValue());
+                break;
+            case 2:
+                outputSerializedData.writeInt32(((Integer) obj).intValue());
+                break;
+            case 3:
+                ((TLEnum) obj).serializeToStream(outputSerializedData);
+                break;
+            default:
+                outputSerializedData.writeByteArray((byte[]) obj);
+                break;
         }
-        return j;
     }
 }

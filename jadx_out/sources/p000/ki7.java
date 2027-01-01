@@ -1,46 +1,61 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Color;
-import android.graphics.LinearGradient;
-import android.graphics.Paint;
-import android.graphics.Shader;
-import android.view.View;
+import java.io.Serializable;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class ki7 extends View implements pq5 {
-
-    /* renamed from: a */
-    public final Paint f36915a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ki7 extends xt7 implements Serializable {
 
     /* renamed from: b */
-    public int f36916b;
+    public static final ki7 f37613b = new ki7(0);
 
     /* renamed from: c */
-    public int f36917c;
+    public static final ki7 f37614c = new ki7(1);
 
-    /* renamed from: d */
-    public final /* synthetic */ ui7 f36918d;
+    /* renamed from: a */
+    public final /* synthetic */ byte f37615a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ki7(ui7 ui7Var, Context context) {
-        super(context);
-        this.f36918d = ui7Var;
-        this.f36915a = new Paint();
+    public /* synthetic */ ki7(byte b) {
+        this.f37615a = b;
     }
 
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        int themedColor = this.f36918d.getThemedColor(gkb.f23741d6);
-        Paint paint = this.f36915a;
-        if (paint.getShader() == null || this.f36916b != themedColor || this.f36917c != getHeight()) {
-            this.f36916b = themedColor;
-            this.f36917c = getHeight();
-            int alpha = Color.alpha(themedColor);
-            paint.setShader(new LinearGradient(0.0f, AbstractC1442pw.m22202e(60.0f, getHeight(), 0), 0.0f, getHeight(), new int[]{fk2.m7638o(themedColor, (alpha * zk7.f90550H3) / zk7.f90551H4), fk2.m7638o(themedColor, (alpha * zk7.f90528E2) / zk7.f90551H4), fk2.m7638o(themedColor, (alpha * 96) / zk7.f90551H4), fk2.m7638o(themedColor, 0)}, (float[]) null, Shader.TileMode.CLAMP));
+    @Override // p000.xt7
+    /* renamed from: a */
+    public final xt7 mo14482a() {
+        switch (this.f37615a) {
+            case 0:
+                return f37614c;
+            default:
+                return f37613b;
         }
-        canvas.drawRect(0.0f, 0.0f, getWidth(), getHeight(), paint);
+    }
+
+    @Override // java.util.Comparator
+    public final int compare(Object obj, Object obj2) {
+        switch (this.f37615a) {
+            case 0:
+                Comparable comparable = (Comparable) obj;
+                Comparable comparable2 = (Comparable) obj2;
+                comparable.getClass();
+                comparable2.getClass();
+                return comparable.compareTo(comparable2);
+            default:
+                Comparable comparable3 = (Comparable) obj;
+                Comparable comparable4 = (Comparable) obj2;
+                comparable3.getClass();
+                if (comparable3 == comparable4) {
+                    return 0;
+                }
+                return comparable4.compareTo(comparable3);
+        }
+    }
+
+    public final String toString() {
+        switch (this.f37615a) {
+            case 0:
+                return "Ordering.natural()";
+            default:
+                return "Ordering.natural().reverse()";
+        }
     }
 }

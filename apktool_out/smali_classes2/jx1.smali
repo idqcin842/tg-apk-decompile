@@ -1,12 +1,12 @@
 .class public final Ljx1;
 .super Landroid/widget/FrameLayout;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
 .field private final a:Landroid/graphics/Path;
 
-.field public final b:Lce4;
+.field public final b:Liq2;
 
 
 # direct methods
@@ -32,22 +32,23 @@
 
     .line 10
     .line 11
-    new-instance p1, Lce4;
+    new-instance p1, Liq2;
 
     .line 12
     .line 13
-    const/4 v0, 0x5
+    const/16 v0, 0xe
 
     .line 14
-    invoke-direct {p1, v0}, Lce4;-><init>(B)V
-
     .line 15
+    invoke-direct {p1, v0}, Liq2;-><init>(B)V
+
     .line 16
     .line 17
-    iput-object p1, p0, Ljx1;->b:Lce4;
-
     .line 18
+    iput-object p1, p0, Ljx1;->b:Liq2;
+
     .line 19
+    .line 20
     return-void
 .end method
 
@@ -61,7 +62,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 4
     .line 5
@@ -72,7 +73,7 @@
     int-to-float v0, v0
 
     .line 8
-    sget-object v1, Lnl;->P:Landroid/graphics/RectF;
+    sget-object v1, Lgm;->P:Landroid/graphics/RectF;
 
     .line 9
     .line 10
@@ -298,7 +299,7 @@
 
     .line 117
     .line 118
-    invoke-static {v5}, Lnl;->M(F)I
+    invoke-static {v5}, Lgm;->M(F)I
 
     .line 119
     .line 120
@@ -317,7 +318,7 @@
     .line 125
     .line 126
     .line 127
-    iget-object v0, p0, Ljx1;->b:Lce4;
+    iget-object v0, p0, Ljx1;->b:Liq2;
 
     .line 128
     .line 129
@@ -328,7 +329,7 @@
 
     .line 131
     .line 132
-    invoke-virtual {v0, p1, v1, v2, v3}, Lce4;->t(Landroid/graphics/Canvas;Landroid/graphics/RectF;IF)V
+    invoke-virtual {v0, p1, v1, v2, v3}, Liq2;->o(Landroid/graphics/Canvas;Landroid/graphics/RectF;IF)V
 
     .line 133
     .line 134
@@ -363,7 +364,7 @@
     sub-int/2addr v4, v6
 
     .line 149
-    invoke-static {v5}, Lnl;->M(F)I
+    invoke-static {v5}, Lgm;->M(F)I
 
     .line 150
     .line 151
@@ -429,7 +430,7 @@
     const/4 p0, 0x3
 
     .line 179
-    invoke-virtual {v0, p1, v1, p0, v3}, Lce4;->t(Landroid/graphics/Canvas;Landroid/graphics/RectF;IF)V
+    invoke-virtual {v0, p1, v1, p0, v3}, Liq2;->o(Landroid/graphics/Canvas;Landroid/graphics/RectF;IF)V
 
     .line 180
     .line 181

@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_wallPaperNoFile_layer128;
-.super Lorg/telegram/tgnet/TLRPC$TL_wallPaperNoFile;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lpqc;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -23,7 +23,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_wallPaperNoFile;-><init>()V
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 2
     .line 3
@@ -45,7 +45,7 @@
     move-result v0
 
     .line 5
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$WallPaper;->flags:I
+    iput v0, p0, Lkqc;->flags:I
 
     .line 6
     .line 7
@@ -60,11 +60,11 @@
     move-result v0
 
     .line 12
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$WallPaper;->isDefault:Z
+    iput-boolean v0, p0, Lkqc;->isDefault:Z
 
     .line 13
     .line 14
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WallPaper;->flags:I
+    iget v0, p0, Lkqc;->flags:I
 
     .line 15
     .line 16
@@ -80,11 +80,11 @@
     move-result v0
 
     .line 22
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$WallPaper;->dark:Z
+    iput-boolean v0, p0, Lkqc;->dark:Z
 
     .line 23
     .line 24
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WallPaper;->flags:I
+    iget v0, p0, Lkqc;->flags:I
 
     .line 25
     .line 26
@@ -111,7 +111,7 @@
     move-result v0
 
     .line 37
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    invoke-static {p1, v0, p2}, Llqc;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Llqc;
 
     .line 38
     .line 39
@@ -119,7 +119,7 @@
     move-result-object p1
 
     .line 41
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    iput-object p1, p0, Lkqc;->settings:Llqc;
 
     .line 42
     .line 43
@@ -141,14 +141,14 @@
     .line 5
     .line 6
     .line 7
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WallPaper;->flags:I
+    iget v0, p0, Lkqc;->flags:I
 
     .line 8
     .line 9
     const/4 v1, 0x2
 
     .line 10
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$WallPaper;->isDefault:Z
+    iget-boolean v2, p0, Lkqc;->isDefault:Z
 
     .line 11
     .line 12
@@ -160,7 +160,7 @@
     move-result v0
 
     .line 16
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$WallPaper;->flags:I
+    iput v0, p0, Lkqc;->flags:I
 
     .line 17
     .line 18
@@ -168,7 +168,7 @@
 
     .line 19
     .line 20
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$WallPaper;->dark:Z
+    iget-boolean v2, p0, Lkqc;->dark:Z
 
     .line 21
     .line 22
@@ -180,7 +180,7 @@
     move-result v0
 
     .line 26
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$WallPaper;->flags:I
+    iput v0, p0, Lkqc;->flags:I
 
     .line 27
     .line 28
@@ -189,7 +189,7 @@
     .line 29
     .line 30
     .line 31
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$WallPaper;->flags:I
+    iget v0, p0, Lkqc;->flags:I
 
     .line 32
     .line 33
@@ -208,7 +208,7 @@
 
     .line 39
     .line 40
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    iget-object p0, p0, Lkqc;->settings:Llqc;
 
     .line 41
     .line 42

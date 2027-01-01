@@ -1,45 +1,22 @@
 package p000;
 
-import java.util.Set;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class qk5 extends C1659vp {
-    /* renamed from: D */
-    public final m69 m22767D() {
-        if (this.f76564b == 0) {
-            return m69.f41355r;
-        }
-        return new m69(this.f76564b, (Object[]) this.f76565c);
-    }
+public final class qk5 {
 
-    /* renamed from: E */
-    public final void m22768E(vxb vxbVar, String str) {
-        super.mo22771w(vxbVar, str);
-    }
+    /* renamed from: a */
+    public final short f63257a;
 
-    /* renamed from: F */
-    public final void m22769F(Set set) {
-        super.mo22772x(set);
-    }
+    /* renamed from: b */
+    public final boolean f63258b;
 
-    @Override // p000.C1659vp
-    /* renamed from: d */
-    public final fl5 mo22770d() {
-        throw new UnsupportedOperationException("Not supported for bimaps");
-    }
+    /* renamed from: c */
+    public final int f63259c;
 
-    @Override // p000.C1659vp
-    /* renamed from: w */
-    public final C1659vp mo22771w(Object obj, Object obj2) {
-        super.mo22771w(obj, obj2);
-        return this;
-    }
-
-    @Override // p000.C1659vp
-    /* renamed from: x */
-    public final C1659vp mo22772x(Set set) {
-        super.mo22772x(set);
-        return this;
+    /* JADX WARN: Multi-variable type inference failed */
+    public qk5(int i, int i2, boolean z) {
+        this.f63257a = i;
+        this.f63258b = z;
+        this.f63259c = i2;
     }
 }

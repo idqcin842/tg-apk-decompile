@@ -1,42 +1,28 @@
 package p000;
 
-import java.util.ArrayList;
-import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class rub {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public class rub extends gub {
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputPeerUserFromMessage";
+    }
 
-    /* renamed from: a */
-    public int f64550a = -1;
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.peer = gub.m9282a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.msg_id = inputSerializedData.readInt32(z);
+        this.user_id = inputSerializedData.readInt64(z);
+    }
 
-    /* renamed from: b */
-    public long f64551b;
-
-    /* renamed from: c */
-    public long f64552c;
-
-    /* renamed from: d */
-    public int f64553d;
-
-    /* renamed from: e */
-    public int f64554e;
-
-    /* renamed from: f */
-    public int f64555f;
-
-    /* renamed from: g */
-    public TLRPC.Message f64556g;
-
-    /* renamed from: h */
-    public ArrayList f64557h;
-
-    /* renamed from: i */
-    public boolean f64558i;
-
-    /* renamed from: j */
-    public boolean f64559j;
-
-    /* renamed from: k */
-    public boolean f64560k;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1468331492);
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.msg_id);
+        outputSerializedData.writeInt64(this.user_id);
+    }
 }

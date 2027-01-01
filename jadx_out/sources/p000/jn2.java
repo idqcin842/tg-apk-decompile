@@ -1,24 +1,52 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class jn2 implements zn2 {
-
-    /* renamed from: a */
-    public final /* synthetic */ byte f34614a;
+public final class jn2 implements ju2 {
 
     /* renamed from: b */
-    public final /* synthetic */ Object f34615b;
+    public static final jn2 f34762b = new jn2(0);
 
-    public /* synthetic */ jn2(Object obj, byte b) {
-        this.f34614a = b;
-        this.f34615b = obj;
+    /* renamed from: c */
+    public static final jn2 f34763c = new jn2(1);
+
+    /* renamed from: a */
+    public final /* synthetic */ byte f34764a;
+
+    public /* synthetic */ jn2(byte b) {
+        this.f34764a = b;
     }
 
-    @Override // p000.zn2
-    /* renamed from: g */
-    public final Object mo3404g(g6a g6aVar) {
-        byte b = this.f34614a;
-        return this.f34615b;
+    @Override // p000.ju2
+    public final wu2 getContext() {
+        switch (this.f34764a) {
+            case 0:
+                throw new IllegalStateException("This continuation is already complete");
+            default:
+                return hz3.f28604a;
+        }
+    }
+
+    @Override // p000.ju2
+    public final void resumeWith(Object obj) {
+        switch (this.f34764a) {
+            case 0:
+                throw new IllegalStateException("This continuation is already complete");
+            default:
+                return;
+        }
+    }
+
+    public final String toString() {
+        switch (this.f34764a) {
+            case 0:
+                return "This continuation is already complete";
+            default:
+                return super.toString();
+        }
+    }
+
+    /* renamed from: a */
+    private final void m13573a(Object obj) {
     }
 }

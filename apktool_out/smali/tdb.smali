@@ -1,85 +1,98 @@
-.class public final synthetic Ltdb;
+.class public final Ltdb;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lorg/telegram/tgnet/Vector$TLDeserializer;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Lorg/telegram/tgnet/TLRPC$TL_photo;
-
-
-# direct methods
-.method public synthetic constructor <init>(Lorg/telegram/tgnet/TLRPC$TL_photo;B)V
-    .locals 0
-
-    .line 1
-    iput-byte p2, p0, Ltdb;->a:B
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Ltdb;->b:Lorg/telegram/tgnet/TLRPC$TL_photo;
-
-    .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
+.field public a:Landroid/os/Message;
 
 
 # virtual methods
-.method public final deserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
-    .locals 1
+.method public final a()V
+    .locals 3
 
     .line 1
-    iget-byte v0, p0, Ltdb;->a:B
+    const/4 v0, 0x0
 
     .line 2
+    iput-object v0, p0, Ltdb;->a:Landroid/os/Message;
+
     .line 3
-    iget-object p0, p0, Ltdb;->b:Lorg/telegram/tgnet/TLRPC$TL_photo;
-
     .line 4
+    sget-object v0, Ludb;->b:Ljava/util/ArrayList;
+
     .line 5
-    packed-switch v0, :pswitch_data_0
-
     .line 6
-    .line 7
-    .line 8
-    invoke-static {p0, p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$TL_photo;->a(Lorg/telegram/tgnet/TLRPC$TL_photo;Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$VideoSize;
+    monitor-enter v0
 
+    .line 7
+    :try_start_0
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    .line 8
     .line 9
     .line 10
+    move-result v1
+
     .line 11
-    move-result-object p0
+    const/16 v2, 0x32
 
     .line 12
-    return-object p0
-
     .line 13
-    :pswitch_0
-    invoke-static {p0, p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$TL_photo;->b(Lorg/telegram/tgnet/TLRPC$TL_photo;Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$PhotoSize;
+    if-ge v1, v2, :cond_0
 
     .line 14
     .line 15
+    invoke-virtual {v0, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 16
-    move-result-object p0
-
     .line 17
-    return-object p0
-
     .line 18
-    nop
+    :cond_0
+    monitor-exit v0
 
     .line 19
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-void
+
+    .line 20
+    :goto_0
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 21
+    throw p0
+
+    .line 22
+    :catchall_0
+    move-exception p0
+
+    .line 23
+    goto :goto_0
+.end method
+
+.method public final b()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ltdb;->a:Landroid/os/Message;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {v0}, Landroid/os/Message;->sendToTarget()V
+
+    .line 7
+    .line 8
+    .line 9
+    invoke-virtual {p0}, Ltdb;->a()V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
 .end method

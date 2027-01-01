@@ -1,84 +1,105 @@
 package p000;
 
-import android.os.Binder;
-import android.os.Bundle;
-import android.os.Handler;
-import android.os.IBinder;
-import android.os.IInterface;
-import android.os.Looper;
-import android.os.Parcel;
-import com.google.android.gms.common.api.Status;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class i13 extends Binder implements IInterface {
+public final class i13 extends k13 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f28632a = 0;
+    /* renamed from: c */
+    public static final i13 f28851c = new i13("", 0);
+
+    /* renamed from: d */
+    public static final i13 f28852d = new i13("", 1);
 
     /* renamed from: b */
-    public final Object f28633b;
+    public final /* synthetic */ byte f28853b;
 
-    public i13(cc5 cc5Var) {
-        attachInterface(this, "android.support.customtabs.ICustomTabsCallback");
-        this.f28633b = new Handler(Looper.getMainLooper());
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ i13(Comparable comparable, byte b) {
+        super(comparable);
+        this.f28853b = b;
     }
 
-    @Override // android.os.IInterface
-    public final IBinder asBinder() {
-        byte b = this.f28632a;
-        return this;
-    }
-
-    @Override // android.os.Binder
-    public final boolean onTransact(int i, Parcel parcel, Parcel parcel2, int i2) {
-        byte b = 4;
-        switch (this.f28632a) {
+    @Override // p000.k13
+    /* renamed from: a */
+    public final int compareTo(k13 k13Var) {
+        switch (this.f28853b) {
             case 0:
-                Handler handler = (Handler) this.f28633b;
-                if (i == 2) {
-                    parcel.enforceInterface("android.support.customtabs.ICustomTabsCallback");
-                    handler.post(new RunnableC0334fw(this, parcel.readInt(), parcel.readInt() != 0 ? (Bundle) Bundle.CREATOR.createFromParcel(parcel) : null));
-                    parcel2.writeNoException();
-                    break;
-                } else {
-                    byte b2 = 3;
-                    if (i == 3) {
-                        parcel.enforceInterface("android.support.customtabs.ICustomTabsCallback");
-                        handler.post(new RunnableC0334fw(this, parcel.readString(), parcel.readInt() != 0 ? (Bundle) Bundle.CREATOR.createFromParcel(parcel) : null, b2));
-                        parcel2.writeNoException();
-                        break;
-                    } else if (i == 4) {
-                        parcel.enforceInterface("android.support.customtabs.ICustomTabsCallback");
-                        handler.post(new RunnableC0334fw(this, parcel.readInt() != 0 ? (Bundle) Bundle.CREATOR.createFromParcel(parcel) : null, b));
-                        parcel2.writeNoException();
-                        break;
-                    } else {
-                        byte b3 = 5;
-                        if (i == 5) {
-                            parcel.enforceInterface("android.support.customtabs.ICustomTabsCallback");
-                            handler.post(new RunnableC0334fw(this, parcel.readString(), parcel.readInt() != 0 ? (Bundle) Bundle.CREATOR.createFromParcel(parcel) : null, b3));
-                            parcel2.writeNoException();
-                            break;
-                        } else if (i == 1598968902) {
-                            parcel2.writeString("android.support.customtabs.ICustomTabsCallback");
-                            break;
-                        } else {
-                            break;
-                        }
-                    }
-                }
+                return k13Var != this ? 1 : 0;
+            case 1:
+                return k13Var != this ? -1 : 0;
             default:
-                if (i <= 16777215) {
-                    parcel.enforceInterface(getInterfaceDescriptor());
-                } else if (super.onTransact(i, parcel, parcel2, i2)) {
-                }
-                if (i == 1) {
-                    ((p9f) this.f28633b).mo4413a((Status) mhd.m15651a(parcel, Status.CREATOR));
-                    break;
-                } else if (i == 2) {
-                    break;
-                } else if (i == 4) {
+                return super.compareTo(k13Var);
+        }
+    }
+
+    @Override // p000.k13
+    /* renamed from: b */
+    public final void mo11327b(StringBuilder sb) {
+        switch (this.f28853b) {
+            case 0:
+                throw new AssertionError();
+            case 1:
+                sb.append("(-∞");
+                return;
+            default:
+                sb.append('[');
+                sb.append(this.f35836a);
+                return;
+        }
+    }
+
+    @Override // p000.k13
+    /* renamed from: c */
+    public final void mo11328c(StringBuilder sb) {
+        switch (this.f28853b) {
+            case 0:
+                sb.append("+∞)");
+                return;
+            case 1:
+                throw new AssertionError();
+            default:
+                sb.append(this.f35836a);
+                sb.append(')');
+                return;
+        }
+    }
+
+    @Override // p000.k13, java.lang.Comparable
+    public final int compareTo(Object obj) {
+        switch (this.f28853b) {
+            case 0:
+                return ((k13) obj) == this ? 0 : 1;
+            case 1:
+                return ((k13) obj) == this ? 0 : -1;
+            default:
+                return super.compareTo(obj);
+        }
+    }
+
+    @Override // p000.k13
+    /* renamed from: d */
+    public final Comparable mo11329d() {
+        switch (this.f28853b) {
+            case 0:
+                throw new IllegalStateException("range unbounded on this side");
+            case 1:
+                throw new IllegalStateException("range unbounded on this side");
+            default:
+                return super.mo11329d();
+        }
+    }
+
+    @Override // p000.k13
+    /* renamed from: e */
+    public final boolean mo11330e(Comparable comparable) {
+        switch (this.f28853b) {
+            case 0:
+                break;
+            case 1:
+                break;
+            default:
+                int i = f19.f16981c;
+                if (this.f35836a.compareTo(comparable) <= 0) {
                     break;
                 }
                 break;
@@ -86,8 +107,26 @@ public final class i13 extends Binder implements IInterface {
         return true;
     }
 
-    public i13(p9f p9fVar) {
-        attachInterface(this, "com.google.android.gms.appdatasearch.internal.ILightweightAppDataSearchCallbacks");
-        this.f28633b = p9fVar;
+    @Override // p000.k13
+    public final int hashCode() {
+        switch (this.f28853b) {
+            case 0:
+                return System.identityHashCode(this);
+            case 1:
+                return System.identityHashCode(this);
+            default:
+                return this.f35836a.hashCode();
+        }
+    }
+
+    public final String toString() {
+        switch (this.f28853b) {
+            case 0:
+                return "+∞";
+            case 1:
+                return "-∞";
+            default:
+                return "\\" + this.f35836a + "/";
+        }
     }
 }

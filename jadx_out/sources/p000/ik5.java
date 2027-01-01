@@ -1,48 +1,16 @@
 package p000;
 
-import java.util.ArrayList;
-import org.telegram.tgnet.TLRPC;
+import android.os.Build;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class ik5 extends sa8 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public abstract class ik5 {
 
     /* renamed from: a */
-    public final /* synthetic */ ArrayList f30256a;
+    public static final wn5 f30674a;
 
-    /* renamed from: b */
-    public final /* synthetic */ lk5 f30257b;
-
-    public ik5(lk5 lk5Var, ArrayList arrayList) {
-        this.f30257b = lk5Var;
-        this.f30256a = arrayList;
-    }
-
-    @Override // p000.sa8, p000.ya8
-    /* renamed from: L */
-    public final void mo8787L(int i, sac sacVar, boolean z, int i2, int i3, boolean z2) {
-        this.f30257b.m15009s((kk6) this.f30256a.get(0));
-    }
-
-    @Override // p000.sa8, p000.ya8
-    /* renamed from: M */
-    public final za8 mo5769M(w07 w07Var, TLRPC.FileLocation fileLocation, int i, boolean z, boolean z2) {
-        kk5 kk5Var = this.f30257b.f39659b;
-        if (kk5Var == null) {
-            return null;
-        }
-        return kk5Var.getCloseIntoObject();
-    }
-
-    @Override // p000.sa8, p000.ya8
-    /* renamed from: T */
-    public final boolean mo11784T() {
-        return false;
-    }
-
-    @Override // p000.sa8, p000.ya8
-    /* renamed from: y */
-    public final boolean mo11785y() {
-        return false;
+    static {
+        Integer valueOf = Integer.valueOf(xm7.f86663a4);
+        f30674a = Build.VERSION.SDK_INT < 32 ? wn5.m31172p(4, 12, valueOf, 6396, 4) : wn5.m31174t(12, valueOf, 6396, 4, 3145980, 82172, 737532, 9126140, 33904892, 202070268, 744444, 67108860, 743676, 3152124, 88316, 81980, 205215996, 3890172);
     }
 }

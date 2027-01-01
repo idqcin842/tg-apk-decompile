@@ -1,168 +1,113 @@
 package p000;
 
-import android.graphics.Typeface;
-import java.util.ArrayList;
-import org.telegram.messenger.Utilities;
+import android.content.Context;
+import android.graphics.PorterDuff;
+import android.graphics.PorterDuffColorFilter;
+import android.graphics.RadialGradient;
+import android.graphics.Shader;
+import android.graphics.drawable.ShapeDrawable;
+import android.graphics.drawable.shapes.OvalShape;
+import android.widget.FrameLayout;
+import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class mqa {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class mqa extends FrameLayout {
 
     /* renamed from: a */
-    public final Runnable f43169a;
+    public final mc0 f44737a;
 
     /* renamed from: b */
-    public lqa f43170b;
+    public final rqa f44738b;
 
     /* renamed from: c */
-    public lqa f43171c;
+    public final C1137oo f44739c;
 
     /* renamed from: d */
-    public lqa f43172d;
+    public kec f44740d;
 
     /* renamed from: e */
-    public int f43173e;
+    public qec f44741e;
 
     /* renamed from: f */
-    public float f43174f;
+    public float f44742f;
 
-    /* renamed from: g */
-    public final ArrayList f43175g;
-
-    /* renamed from: h */
-    public final lqa f43176h;
-
-    /* renamed from: i */
-    public final lqa f43177i;
-
-    /* renamed from: j */
-    public final float f43178j;
-
-    /* renamed from: k */
-    public final byte f43179k;
-
-    /* renamed from: l */
-    public int f43180l;
-
-    /* renamed from: m */
-    public final C1545sm f43181m;
-
-    /* renamed from: n */
-    public int f43182n = -1;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public mqa(Runnable runnable, ArrayList arrayList, lqa lqaVar, lqa lqaVar2, float f, int i) {
-        this.f43174f = 0.0f;
-        this.f43169a = runnable;
-        this.f43175g = arrayList;
-        this.f43176h = lqaVar;
-        this.f43177i = lqaVar2;
-        this.f43178j = f;
-        this.f43179k = i;
-        C1545sm c1545sm = new C1545sm(runnable, 300L, d03.f10810h);
-        this.f43181m = c1545sm;
-        c1545sm.m24796a(true);
-        this.f43174f = -0.5f;
-        this.f43173e = 1;
-        this.f43180l = i;
-        this.f43170b = lqaVar;
-        this.f43171c = m15866d(false);
-        this.f43172d = m15866d(false);
+    public mqa(Context context) {
+        super(context);
+        mc0 mc0Var = new mc0(context);
+        this.f44737a = mc0Var;
+        mc0Var.setRoundRadius(AbstractC0361gm.m8796M(13.0f));
+        addView(mc0Var, zch.m33988d(26, 26.0f, 49, 0.0f, 11.33f, 0.0f, 0.0f));
+        rqa rqaVar = new rqa(context);
+        this.f44738b = rqaVar;
+        rqaVar.f67069e = AbstractC0361gm.m8796M(18.0f);
+        rqaVar.f67065a.setStrokeWidth(AbstractC0361gm.m8796M(3.0f));
+        addView(rqaVar, zch.m33988d(48, 48.0f, 49, 0.0f, 0.66f, 0.0f, 0.0f));
+        C1137oo c1137oo = new C1137oo(context, false, false, false);
+        this.f44739c = c1137oo;
+        c1137oo.setTypeface(AbstractC0361gm.m8940o());
+        c1137oo.setGravity(17);
+        c1137oo.setTextSize(AbstractC0361gm.m8796M(12.0f));
+        c1137oo.setTextColor(-1);
+        addView(c1137oo, zch.m33988d(-1, 14.0f, 48, 0.0f, 39.0f, 0.0f, 0.0f));
+        m17053c(false, 0.0f);
+        pjh.m23046a(this);
     }
 
     /* renamed from: a */
-    public final void m15863a() {
-        this.f43176h.mo15090a();
-        this.f43177i.mo15090a();
+    public final void m17051a(kec kecVar) {
+        this.f44740d = kecVar;
+        this.f44741e = null;
+        mc0 mc0Var = this.f44737a;
+        mc0Var.setScaleX(1.0f);
+        mc0Var.setScaleY(1.0f);
+        if (kecVar == null) {
+            mc0Var.setAlpha(1.0f);
+            mc0Var.setImageDrawable(w7e.m30791I(AbstractC0361gm.m8796M(26.0f), w7e.m30884q1(0.25f, -1)));
+            return;
+        }
+        mc0Var.setAlpha(1.0f);
+        OvalShape ovalShape = new OvalShape();
+        ovalShape.resize(AbstractC0361gm.m8796M(26.0f), AbstractC0361gm.m8796M(26.0f));
+        ShapeDrawable shapeDrawable = new ShapeDrawable(ovalShape);
+        shapeDrawable.setIntrinsicWidth(AbstractC0361gm.m8796M(26.0f));
+        shapeDrawable.setIntrinsicHeight(AbstractC0361gm.m8796M(26.0f));
+        shapeDrawable.getPaint().setShader(new RadialGradient(AbstractC0361gm.m8796M(13.0f), AbstractC0361gm.m8796M(13.0f), AbstractC0361gm.m8796M(13.0f), new int[]{kecVar.center_color | (-16777216), kecVar.edge_color | (-16777216)}, new float[]{0.0f, 1.0f}, Shader.TileMode.CLAMP));
+        mc0Var.setImageDrawable(shapeDrawable);
     }
 
     /* renamed from: b */
-    public final boolean m15864b(float f) {
-        return this.f43171c == this.f43177i && this.f43174f + f >= ((float) this.f43173e) + 0.5f;
+    public final void m17052b(qec qecVar) {
+        this.f44740d = null;
+        this.f44741e = qecVar;
+        mc0 mc0Var = this.f44737a;
+        if (qecVar == null) {
+            mc0Var.setAlpha(0.25f);
+            mc0Var.setScaleX(0.75f);
+            mc0Var.setScaleY(0.75f);
+            mc0Var.setTranslationY(0.0f);
+            mc0Var.setAnimatedEmojiDrawable(null);
+            mc0Var.setImageResource(R.drawable.mini_roll);
+            return;
+        }
+        mc0Var.setAlpha(1.0f);
+        mc0Var.setScaleX(0.95f);
+        mc0Var.setScaleY(0.95f);
+        mc0Var.setTranslationY(AbstractC0361gm.m8796M(2.0f));
+        C1651vm m30185l = C1651vm.m30185l(sue.f70479w0, 9, qecVar.document);
+        m30185l.setColorFilter(new PorterDuffColorFilter(-1, PorterDuff.Mode.SRC_IN));
+        mc0Var.setAnimatedEmojiDrawable(m30185l);
     }
 
     /* renamed from: c */
-    public final boolean m15865c() {
-        return this.f43171c == this.f43177i && this.f43174f >= ((float) this.f43173e) + 0.5f;
-    }
-
-    /* renamed from: d */
-    public final lqa m15866d(boolean z) {
-        ArrayList arrayList;
-        if (z) {
-            lqa lqaVar = this.f43177i;
-            if (lqaVar.mo15091b()) {
-                int i = this.f43180l;
-                if (i <= 0) {
-                    return lqaVar;
-                }
-                this.f43180l = i - 1;
-            }
+    public final void m17053c(boolean z, float f) {
+        this.f44742f = f;
+        rqa rqaVar = this.f44738b;
+        rqaVar.f67068d = f;
+        if (!z) {
+            rqaVar.f67066b.m15744f(true, f);
         }
-        ArrayList arrayList2 = new ArrayList();
-        int i2 = 0;
-        while (true) {
-            arrayList = this.f43175g;
-            if (i2 >= arrayList.size()) {
-                break;
-            }
-            if (i2 != this.f43182n && ((lqa) arrayList.get(i2)).mo15091b()) {
-                arrayList2.add(Integer.valueOf(i2));
-            }
-            i2++;
-        }
-        if (arrayList2.isEmpty()) {
-            for (int i3 = 0; i3 < arrayList.size(); i3++) {
-                if (((lqa) arrayList.get(i3)).mo15091b()) {
-                    arrayList2.add(Integer.valueOf(i3));
-                }
-            }
-            if (arrayList2.isEmpty()) {
-                return this.f43176h;
-            }
-        }
-        Typeface typeface = AbstractC1097nl.f46087a;
-        int intValue = ((Integer) (arrayList2.isEmpty() ? null : arrayList2.get(Math.abs(((int) Utilities.f50153c.nextLong()) % arrayList2.size())))).intValue();
-        this.f43182n = intValue;
-        return (lqa) arrayList.get(intValue);
-    }
-
-    /* renamed from: e */
-    public final void m15867e() {
-        this.f43170b = this.f43171c;
-        this.f43171c = this.f43177i;
-        this.f43172d = null;
-        int i = this.f43173e + 1;
-        this.f43173e = i;
-        this.f43174f = i + 0.5f;
-    }
-
-    /* renamed from: f */
-    public final float m15868f(boolean z, float f) {
-        long j;
-        lqa lqaVar;
-        int i = this.f43180l;
-        byte b = this.f43179k;
-        if (i >= b) {
-            j = 450;
-        } else {
-            j = b == 3 ? 4500 : 2500;
-        }
-        C1545sm c1545sm = this.f43181m;
-        c1545sm.f66990g = j;
-        float m16687U1 = (f * AbstractC1097nl.m16687U1(b == 3 ? 0.75f : 2.0f, 7.5f, c1545sm.m24799d(i >= b)) * this.f43178j) + this.f43174f;
-        this.f43174f = m16687U1;
-        lqa lqaVar2 = this.f43177i;
-        if (m16687U1 >= 0.0f) {
-            double d = m16687U1;
-            if (Math.floor(d) + 1.0d > this.f43173e && (lqaVar = this.f43171c) != lqaVar2) {
-                this.f43170b = lqaVar;
-                lqa lqaVar3 = this.f43172d;
-                this.f43171c = lqaVar3;
-                this.f43172d = lqaVar3 == lqaVar2 ? null : m15866d(z);
-                this.f43173e = ((int) Math.floor(d)) + 1;
-            }
-        }
-        return this.f43171c == lqaVar2 ? Math.min(m16687U1, this.f43173e + 0.5f) : m16687U1;
+        rqaVar.invalidate();
+        this.f44739c.m18762c(Math.round(f * 100.0f) + "%", z, true);
     }
 }

@@ -1,124 +1,82 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.text.Layout;
-import android.text.Spannable;
-import android.text.Spanned;
-import android.text.style.CharacterStyle;
-import android.text.style.ClickableSpan;
-import android.view.MotionEvent;
-import android.widget.TextView;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class i71 extends TextView {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class i71 {
 
     /* renamed from: a */
-    public k26 f29259a;
+    public ArrayList f29424a;
 
     /* renamed from: b */
-    public v26 f29260b;
+    public String f29425b;
 
     /* renamed from: c */
-    public final r26 f29261c;
+    public ArrayList f29426c;
 
     /* renamed from: d */
-    public final /* synthetic */ Paint f29262d;
+    public ArrayList f29427d;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public i71(Context context, Paint paint) {
-        super(context);
-        this.f29262d = paint;
-        this.f29261c = new r26(this);
-    }
+    /* renamed from: e */
+    public ArrayList f29428e;
 
-    @Override // android.widget.TextView, android.view.View
-    public final void onDraw(Canvas canvas) {
-        k26 k26Var = this.f29259a;
-        if (k26Var != null) {
-            canvas.drawPath(k26Var, this.f29262d);
-        }
-        if (this.f29261c.m23227g(canvas)) {
-            invalidate();
-        }
-        super.onDraw(canvas);
-    }
-
-    @Override // android.widget.TextView, android.view.View
-    public final void onMeasure(int i, int i2) {
-        super.onMeasure(i, i2);
-        if (getText() instanceof Spanned) {
-            Spanned spanned = (Spanned) getText();
-            k4c[] k4cVarArr = (k4c[]) spanned.getSpans(0, spanned.length(), k4c.class);
-            if (k4cVarArr == null || k4cVarArr.length <= 0) {
-                return;
-            }
-            k26 k26Var = new k26(true);
-            this.f29259a = k26Var;
-            k26Var.f35664n = false;
-            for (int i3 = 0; i3 < k4cVarArr.length; i3++) {
-                int spanStart = spanned.getSpanStart(k4cVarArr[i3]);
-                int spanEnd = spanned.getSpanEnd(k4cVarArr[i3]);
-                this.f29259a.m13708d(getLayout(), spanStart, 0.0f);
-                int i4 = getText() != null ? getPaint().baselineShift : 0;
-                k26 k26Var2 = this.f29259a;
-                k26Var2.f35665o = i4 != 0 ? AbstractC1097nl.m16645M(i4 > 0 ? 5.0f : -2.0f) + i4 : 0;
-                getLayout().getSelectionPath(spanStart, spanEnd, this.f29259a);
-            }
-            this.f29259a.f35664n = true;
-        }
-    }
-
-    @Override // android.widget.TextView, android.view.View
-    public final boolean onTouchEvent(MotionEvent motionEvent) {
-        Layout layout = getLayout();
-        int x = (int) (motionEvent.getX() - 0.0f);
-        int y = (int) (motionEvent.getY() - 0.0f);
-        int action = motionEvent.getAction();
-        r26 r26Var = this.f29261c;
-        if (action == 0 || motionEvent.getAction() == 1) {
-            int lineForVertical = layout.getLineForVertical(y);
-            float f = x;
-            int offsetForHorizontal = layout.getOffsetForHorizontal(lineForVertical, f);
-            float lineLeft = layout.getLineLeft(lineForVertical);
-            if (lineLeft <= f && layout.getLineWidth(lineForVertical) + lineLeft >= f && y >= 0 && y <= layout.getHeight()) {
-                Spannable spannable = (Spannable) layout.getText();
-                ClickableSpan[] clickableSpanArr = (ClickableSpan[]) spannable.getSpans(offsetForHorizontal, offsetForHorizontal, ClickableSpan.class);
-                if (clickableSpanArr.length != 0) {
-                    r26Var.m23225e(true);
-                    if (motionEvent.getAction() != 0) {
-                        if (motionEvent.getAction() == 1) {
-                            v26 v26Var = this.f29260b;
-                            if (v26Var != null) {
-                                CharacterStyle characterStyle = v26Var.f75031i;
-                                ClickableSpan clickableSpan = clickableSpanArr[0];
-                                if (characterStyle == clickableSpan) {
-                                    clickableSpan.onClick(this);
-                                }
-                            }
-                            this.f29260b = null;
-                        }
-                        return true;
-                    }
-                    v26 v26Var2 = new v26(clickableSpanArr[0], null, motionEvent.getX(), motionEvent.getY(), 0);
-                    this.f29260b = v26Var2;
-                    v26Var2.m27277d(771751935);
-                    r26Var.m23221a(this.f29260b, null);
-                    int spanStart = spannable.getSpanStart(this.f29260b.f75031i);
-                    int spanEnd = spannable.getSpanEnd(this.f29260b.f75031i);
-                    k26 m27275b = this.f29260b.m27275b();
-                    m27275b.m13708d(layout, spanStart, 0.0f);
-                    layout.getSelectionPath(spanStart, spanEnd, m27275b);
-                    return true;
+    /* renamed from: a */
+    public final String m11510a(String str) {
+        String str2;
+        String str3;
+        String str4;
+        String str5 = null;
+        if (str.startsWith(this.f29425b)) {
+            str4 = this.f29425b;
+            str3 = str.substring(str4.length());
+        } else {
+            ArrayList arrayList = this.f29426c;
+            int size = arrayList.size();
+            int i = 0;
+            while (true) {
+                if (i >= size) {
+                    str2 = null;
+                    break;
+                }
+                Object obj = arrayList.get(i);
+                i++;
+                str2 = (String) obj;
+                if (str.startsWith(str2)) {
+                    break;
                 }
             }
+            if (str2 != null) {
+                str3 = str.substring(str2.length());
+                str4 = null;
+                str5 = str2;
+            } else {
+                str3 = str;
+                str4 = null;
+            }
         }
-        if (motionEvent.getAction() == 1 || motionEvent.getAction() == 3) {
-            r26Var.m23225e(true);
-            this.f29260b = null;
+        ArrayList arrayList2 = this.f29428e;
+        int size2 = arrayList2.size();
+        int i2 = 0;
+        while (i2 < size2) {
+            Object obj2 = arrayList2.get(i2);
+            i2++;
+            String m34239a = ((zp9) obj2).m34239a(str3, str4, str5, true);
+            if (m34239a != null) {
+                return m34239a;
+            }
         }
-        return super.onTouchEvent(motionEvent);
+        ArrayList arrayList3 = this.f29428e;
+        int size3 = arrayList3.size();
+        int i3 = 0;
+        while (i3 < size3) {
+            Object obj3 = arrayList3.get(i3);
+            i3++;
+            String m34239a2 = ((zp9) obj3).m34239a(str3, str4, str5, false);
+            if (m34239a2 != null) {
+                return m34239a2;
+            }
+        }
+        return (str4 == null || str3.length() == 0) ? str : fk6.m7175o(str4, " ", str3);
     }
 }

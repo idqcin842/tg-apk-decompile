@@ -1,42 +1,63 @@
 package p000;
 
-import android.view.View;
+import android.content.Context;
+import android.content.pm.PackageManager;
+import android.util.Log;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
-public interface lg2 {
-    /* renamed from: C0 */
-    void mo11460C0();
+public final class lg2 {
 
-    /* renamed from: K */
-    void mo11461K(float f, float f2);
+    /* renamed from: j */
+    public static final C0327fp f40518j = new C0327fp("ClearcutLogger.API", new uq5(10), new C0253dp());
 
-    /* renamed from: R1 */
-    void mo11462R1(View view, float f, float f2);
+    /* renamed from: a */
+    public final Context f40519a;
 
-    long getLongPressDuration();
+    /* renamed from: b */
+    public final String f40520b;
 
-    /* renamed from: i1 */
-    boolean mo11464i1(float f, float f2);
+    /* renamed from: c */
+    public final int f40521c;
 
-    /* renamed from: j0 */
-    boolean mo11465j0();
+    /* renamed from: d */
+    public final String f40522d;
 
-    /* renamed from: k */
-    void mo11466k(View view, float f, float f2);
+    /* renamed from: e */
+    public final int f40523e;
 
-    /* renamed from: l1 */
-    boolean mo11467l1(View view, float f, float f2);
+    /* renamed from: f */
+    public final ywg f40524f;
 
-    /* renamed from: m2 */
-    boolean mo11468m2();
+    /* renamed from: g */
+    public final k84 f40525g;
 
-    /* renamed from: n */
-    void mo11469n(float f, float f2);
+    /* renamed from: h */
+    public final toh f40526h;
 
-    /* renamed from: s */
-    void mo11470s(View view, float f, float f2);
+    /* renamed from: i */
+    public final wwh f40527i;
 
-    /* renamed from: t0 */
-    void mo11471t0();
+    public lg2(Context context) {
+        k84 k84Var = new k84(context, f40518j, null, new xuh((byte) 13));
+        toh tohVar = toh.f72872b;
+        wwh wwhVar = new wwh(context);
+        this.f40523e = -1;
+        ywg ywgVar = ywg.DEFAULT;
+        this.f40524f = ywgVar;
+        this.f40519a = context;
+        this.f40520b = context.getPackageName();
+        int i = 0;
+        try {
+            i = context.getPackageManager().getPackageInfo(context.getPackageName(), 0).versionCode;
+        } catch (PackageManager.NameNotFoundException e) {
+            Log.wtf("ClearcutLogger", "This can't happen.", e);
+        }
+        this.f40521c = i;
+        this.f40523e = -1;
+        this.f40522d = "VISION";
+        this.f40525g = k84Var;
+        this.f40526h = tohVar;
+        this.f40524f = ywgVar;
+        this.f40527i = wwhVar;
+    }
 }

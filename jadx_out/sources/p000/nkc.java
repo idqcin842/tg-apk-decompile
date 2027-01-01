@@ -1,29 +1,60 @@
 package p000;
 
-import android.media.VolumeProvider;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class nkc extends VolumeProvider {
+public final class nkc extends rhc {
+    private int flags;
+    public int msg_id;
+    public u6c peer;
+    public g8c poll;
+    public long poll_id;
+    public j8c results;
+    public int top_msg_id;
 
-    /* renamed from: a */
-    public final /* synthetic */ wt3 f46060a;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public nkc(wt3 wt3Var, int i, int i2, int i3, String str) {
-        super(i, i2, i3, str);
-        this.f46060a = wt3Var;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateMessagePoll";
     }
 
-    @Override // android.media.VolumeProvider
-    public final void onAdjustVolume(int i) {
-        wt3 wt3Var = this.f46060a;
-        ((cw4) ((ce4) wt3Var.f81416f).f8191d).f10285a.post(new aw4(wt3Var, i, (byte) 1));
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        if (TLObject.hasFlag(readInt32, 2)) {
+            this.peer = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+            this.msg_id = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.top_msg_id = inputSerializedData.readInt32(z);
+        }
+        this.poll_id = inputSerializedData.readInt64(z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.poll = g8c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        this.results = j8c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
     }
 
-    @Override // android.media.VolumeProvider
-    public final void onSetVolumeTo(int i) {
-        wt3 wt3Var = this.f46060a;
-        ((cw4) ((ce4) wt3Var.f81416f).f8191d).f10285a.post(new aw4(wt3Var, i, (byte) 0));
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-699641301);
+        int flag = TLObject.setFlag(this.flags, 1, this.poll != null);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.peer.serializeToStream(outputSerializedData);
+            outputSerializedData.writeInt32(this.msg_id);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            outputSerializedData.writeInt32(this.top_msg_id);
+        }
+        outputSerializedData.writeInt64(this.poll_id);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.poll.serializeToStream(outputSerializedData);
+        }
+        this.results.serializeToStream(outputSerializedData);
     }
 }

@@ -8,11 +8,11 @@ import android.content.pm.PackageManager;
 import android.database.Cursor;
 import android.net.Uri;
 import android.os.Trace;
-import p000.hn2;
-import p000.nve;
-import p000.ot6;
+import p000.iv6;
+import p000.ln2;
+import p000.umh;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class InitializationProvider extends ContentProvider {
     @Override // android.content.ContentProvider
@@ -34,20 +34,20 @@ public class InitializationProvider extends ContentProvider {
     public final boolean onCreate() {
         Context context = getContext();
         if (context == null) {
-            throw new hn2("Context cannot be null");
+            throw new ln2("Context cannot be null");
         }
         if (context.getApplicationContext() == null) {
             return true;
         }
-        ot6 m21169S = ot6.m21169S(context);
-        Context context2 = (Context) m21169S.f55250d;
+        iv6 m12102M = iv6.m12102M(context);
+        Context context2 = (Context) m12102M.f31341d;
         try {
             try {
-                nve.m17084a("Startup");
-                m21169S.m21211p(context2.getPackageManager().getProviderInfo(new ComponentName(context2.getPackageName(), InitializationProvider.class.getName()), 128).metaData);
+                umh.m29238a("Startup");
+                m12102M.m12144y(context2.getPackageManager().getProviderInfo(new ComponentName(context2.getPackageName(), InitializationProvider.class.getName()), 128).metaData);
                 return true;
             } catch (PackageManager.NameNotFoundException e) {
-                throw new hn2(e);
+                throw new ln2(e);
             }
         } finally {
             Trace.endSection();

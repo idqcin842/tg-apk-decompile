@@ -1,104 +1,172 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class dv8 {
+import android.net.Uri;
+import java.io.InterruptedIOException;
+import java.util.Collections;
+import java.util.List;
+import java.util.Map;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f13704a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class dv8 implements y86 {
+
+    /* renamed from: H */
+    public final /* synthetic */ gv8 f13453H;
 
     /* renamed from: b */
-    public final xob f13705b;
+    public final Uri f13455b;
 
     /* renamed from: c */
-    public final rv7 f13706c;
+    public final uya f13456c;
 
     /* renamed from: d */
-    public boolean f13707d;
+    public final iv6 f13457d;
 
     /* renamed from: e */
-    public boolean f13708e;
+    public final gv8 f13458e;
 
     /* renamed from: f */
-    public boolean f13709f;
+    public final ep2 f13459f;
 
-    /* renamed from: g */
-    public long f13710g;
+    /* renamed from: n */
+    public volatile boolean f13461n;
+
+    /* renamed from: s */
+    public long f13463s;
+
+    /* renamed from: x */
+    public sle f13465x;
+
+    /* renamed from: y */
+    public boolean f13466y;
 
     /* renamed from: h */
-    public long f13711h;
+    public final kz0 f13460h = new kz0();
 
-    /* renamed from: i */
-    public long f13712i;
+    /* renamed from: r */
+    public boolean f13462r = true;
 
-    public dv8(byte b) {
-        this.f13704a = b;
-        switch (b) {
-            case 1:
-                this.f13705b = new xob(0L);
-                this.f13710g = -9223372036854775807L;
-                this.f13711h = -9223372036854775807L;
-                this.f13712i = -9223372036854775807L;
-                this.f13706c = new rv7();
-                break;
-            default:
-                this.f13705b = new xob(0L);
-                this.f13710g = -9223372036854775807L;
-                this.f13711h = -9223372036854775807L;
-                this.f13712i = -9223372036854775807L;
-                this.f13706c = new rv7();
-                break;
+    /* renamed from: a */
+    public final long f13454a = t86.f71490h.getAndIncrement();
+
+    /* renamed from: w */
+    public f33 f13464w = m5528b(0, null);
+
+    public dv8(gv8 gv8Var, Uri uri, z23 z23Var, iv6 iv6Var, gv8 gv8Var2, ep2 ep2Var) {
+        this.f13453H = gv8Var;
+        this.f13455b = uri;
+        this.f13456c = new uya(z23Var);
+        this.f13457d = iv6Var;
+        this.f13458e = gv8Var2;
+        this.f13459f = ep2Var;
+    }
+
+    @Override // p000.y86
+    /* renamed from: a */
+    public final void mo4106a() {
+        r23 r23Var;
+        y44 y44Var;
+        int i;
+        int i2 = 0;
+        String str = null;
+        while (i2 == 0 && !this.f13461n) {
+            try {
+                long j = this.f13460h.f39197a;
+                f33 m5528b = m5528b(j, str);
+                this.f13464w = m5528b;
+                long open = this.f13456c.open(m5528b);
+                if (this.f13461n) {
+                    return;
+                }
+                List list = (List) this.f13456c.f76865a.getResponseHeaders().get("ETag");
+                str = (list == null || list.isEmpty()) ? null : (String) list.get(0);
+                if (open != -1) {
+                    open += j;
+                    gv8 gv8Var = this.f13453H;
+                    gv8Var.f24055L.post(new av8(gv8Var, (byte) 0));
+                }
+                long j2 = open;
+                this.f13453H.f24057N = nk5.m17711d(this.f13456c.f76865a.getResponseHeaders());
+                uya uyaVar = this.f13456c;
+                nk5 nk5Var = this.f13453H.f24057N;
+                if (nk5Var == null || (i = nk5Var.f47282f) == -1) {
+                    r23Var = uyaVar;
+                } else {
+                    r23Var = new lk5(uyaVar, i, this);
+                    sle m9317z = this.f13453H.m9317z(new fv8(0, true));
+                    this.f13465x = m9317z;
+                    m9317z.mo2503g(gv8.f24050p0);
+                }
+                this.f13457d.m12117W(r23Var, this.f13455b, this.f13456c.f76865a.getResponseHeaders(), j, j2, this.f13458e);
+                if (this.f13453H.f24057N != null && (y44Var = (y44) this.f13457d.f31340c) != null) {
+                    y44 mo2102a = y44Var.mo2102a();
+                    if (mo2102a instanceof if7) {
+                        ((if7) mo2102a).f30245t = true;
+                    }
+                }
+                if (this.f13462r) {
+                    iv6 iv6Var = this.f13457d;
+                    long j3 = this.f13463s;
+                    y44 y44Var2 = (y44) iv6Var.f31340c;
+                    y44Var2.getClass();
+                    y44Var2.mo2105d(j, j3);
+                    this.f13462r = false;
+                }
+                while (i2 == 0 && !this.f13461n) {
+                    try {
+                        this.f13459f.m6296a();
+                        iv6 iv6Var2 = this.f13457d;
+                        kz0 kz0Var = this.f13460h;
+                        y44 y44Var3 = (y44) iv6Var2.f31340c;
+                        y44Var3.getClass();
+                        i73 i73Var = (i73) iv6Var2.f31341d;
+                        i73Var.getClass();
+                        i2 = y44Var3.mo2103b(i73Var, kz0Var);
+                        long m12111L = this.f13457d.m12111L();
+                        if (m12111L > this.f13453H.f24093s + j) {
+                            this.f13459f.m6299d();
+                            gv8 gv8Var2 = this.f13453H;
+                            gv8Var2.f24055L.post(gv8Var2.f24054K);
+                            j = m12111L;
+                        }
+                    } catch (InterruptedException unused) {
+                        throw new InterruptedIOException();
+                    }
+                }
+                if (i2 == 1) {
+                    i2 = 0;
+                } else if (this.f13457d.m12111L() != -1) {
+                    this.f13460h.f39197a = this.f13457d.m12111L();
+                }
+                y2h.m32601a(this.f13456c);
+            } finally {
+                if (i2 != 1 && this.f13457d.m12111L() != -1) {
+                    this.f13460h.f39197a = this.f13457d.m12111L();
+                }
+                y2h.m32601a(this.f13456c);
+            }
         }
     }
 
     /* renamed from: b */
-    public static int m5963b(int i, byte[] bArr) {
-        return ((bArr[i] & 255) << 24) | ((bArr[i + 1] & 255) << 16) | ((bArr[i + 2] & 255) << 8) | (bArr[i + 3] & 255);
+    public final f33 m5528b(long j, String str) {
+        Map map = gv8.f24049o0;
+        if (str != null && !str.startsWith("W/")) {
+            C1431pq c1431pq = new C1431pq(4);
+            c1431pq.mo1019x(map.entrySet());
+            c1431pq.mo1018w("If-Range", str);
+            map = c1431pq.mo1017e();
+        }
+        Map map2 = Collections.EMPTY_MAP;
+        String str2 = this.f13453H.f24092r;
+        Uri uri = this.f13455b;
+        fhh.m7052l(uri, "The uri must be set.");
+        return new f33(uri, 1, null, map, j, -1L, str2, 6);
     }
 
+    @Override // p000.y86
     /* renamed from: c */
-    public static long m5964c(rv7 rv7Var) {
-        int i = rv7Var.f64610b;
-        if (rv7Var.m23914a() < 9) {
-            return -9223372036854775807L;
-        }
-        byte[] bArr = new byte[9];
-        rv7Var.m23921k(0, 9, bArr);
-        rv7Var.m23912N(i);
-        byte b = bArr[0];
-        if ((b & 196) != 68) {
-            return -9223372036854775807L;
-        }
-        byte b2 = bArr[2];
-        if ((b2 & 4) != 4) {
-            return -9223372036854775807L;
-        }
-        byte b3 = bArr[4];
-        if ((b3 & 4) != 4 || (bArr[5] & 1) != 1 || (bArr[8] & 3) != 3) {
-            return -9223372036854775807L;
-        }
-        long j = b;
-        long j2 = b2;
-        return (((56 & j) >> 3) << 30) | ((j & 3) << 28) | ((bArr[1] & 255) << 20) | (((j2 & 248) >> 3) << 15) | ((j2 & 3) << 13) | ((bArr[3] & 255) << 5) | ((b3 & 248) >> 3);
-    }
-
-    /* renamed from: a */
-    public final void m5965a(s63 s63Var) {
-        byte b = this.f13704a;
-        rv7 rv7Var = this.f13706c;
-        switch (b) {
-            case 0:
-                byte[] bArr = m8c.f41574b;
-                rv7Var.m23910L(bArr.length, bArr);
-                this.f13707d = true;
-                s63Var.f65479f = 0;
-                break;
-            default:
-                byte[] bArr2 = m8c.f41574b;
-                rv7Var.m23910L(bArr2.length, bArr2);
-                this.f13707d = true;
-                s63Var.f65479f = 0;
-                break;
-        }
+    public final void mo4108c() {
+        this.f13461n = true;
     }
 }

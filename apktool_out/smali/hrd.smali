@@ -1,295 +1,117 @@
-.class public abstract Lhrd;
-.super Ljava/util/AbstractCollection;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/io/Serializable;
+.class public final Lhrd;
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# static fields
-.field public static final a:[Ljava/lang/Object;
+# instance fields
+.field public attached:Z
 
+.field private flags:I
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.field public id:Lyrb;
 
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    new-array v0, v0, [Ljava/lang/Object;
-
-    .line 3
-    .line 4
-    sput-object v0, Lhrd;->a:[Ljava/lang/Object;
-
-    .line 5
-    .line 6
-    return-void
-.end method
+.field public unsave:Z
 
 
 # virtual methods
-.method public final add(Ljava/lang/Object;)Z
-    .locals 0
-
-    .line 1
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    throw p0
-.end method
-
-.method public final addAll(Ljava/util/Collection;)Z
-    .locals 0
-
-    .line 1
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    throw p0
-.end method
-
-.method public final clear()V
-    .locals 0
-
-    .line 1
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    throw p0
-.end method
-
-.method public abstract h([Ljava/lang/Object;)I
-.end method
-
-.method public abstract i()I
-.end method
-
-.method public j()I
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public k()Z
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x1
-
-    .line 2
-    return p0
-.end method
-
-.method public abstract l()[Ljava/lang/Object;
-.end method
-
-.method public final remove(Ljava/lang/Object;)Z
-    .locals 0
-
-    .line 1
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    throw p0
-.end method
-
-.method public final removeAll(Ljava/util/Collection;)Z
-    .locals 0
-
-    .line 1
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    throw p0
-.end method
-
-.method public final retainAll(Ljava/util/Collection;)Z
-    .locals 0
-
-    .line 1
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    throw p0
-.end method
-
-.method public final toArray()[Ljava/lang/Object;
+.method public final deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
     .locals 1
 
-    .line 58
-    sget-object v0, Lhrd;->a:[Ljava/lang/Object;
+    .line 1
+    new-instance p0, Lq4d;
 
-    invoke-virtual {p0, v0}, Lhrd;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+    .line 2
+    .line 3
+    const/16 v0, 0x19
 
+    .line 4
+    .line 5
+    invoke-direct {p0, v0}, Lq4d;-><init>(B)V
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-static {p1, p2, p3, p0}, Lorg/telegram/tgnet/TLEnumObject;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZLorg/telegram/tgnet/Vector$TLDeserializer;)Lorg/telegram/tgnet/TLEnumObject;
+
+    .line 9
+    .line 10
+    .line 11
     move-result-object p0
 
+    .line 12
     return-object p0
 .end method
 
-.method public final toArray([Ljava/lang/Object;)[Ljava/lang/Object;
-    .locals 2
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    const-string p0, "messages.saveRecentSticker"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 3
+
+    .line 1
+    const v0, 0x392718f8
 
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p0}, Ljava/util/AbstractCollection;->size()I
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
     .line 5
     .line 6
     .line 7
-    move-result v0
+    iget v0, p0, Lhrd;->flags:I
 
     .line 8
-    array-length v1, p1
-
     .line 9
-    if-ge v1, v0, :cond_1
+    const/4 v1, 0x1
 
     .line 10
-    .line 11
-    invoke-virtual {p0}, Lhrd;->l()[Ljava/lang/Object;
+    iget-boolean v2, p0, Lhrd;->attached:Z
 
+    .line 11
     .line 12
+    invoke-static {v0, v1, v2}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+
     .line 13
     .line 14
-    move-result-object v1
-
     .line 15
-    if-nez v1, :cond_0
+    move-result v0
 
     .line 16
-    .line 17
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iput v0, p0, Lhrd;->flags:I
 
+    .line 17
     .line 18
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
     .line 19
     .line 20
-    move-result-object p1
-
     .line 21
-    invoke-virtual {p1}, Ljava/lang/Class;->getComponentType()Ljava/lang/Class;
+    iget-object v0, p0, Lhrd;->id:Lyrb;
 
     .line 22
     .line 23
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
     .line 24
-    move-result-object p1
-
     .line 25
-    invoke-static {p1, v0}, Ljava/lang/reflect/Array;->newInstance(Ljava/lang/Class;I)Ljava/lang/Object;
-
     .line 26
+    iget-boolean p0, p0, Lhrd;->unsave:Z
+
     .line 27
     .line 28
-    move-result-object p1
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeBool(Z)V
 
     .line 29
-    check-cast p1, [Ljava/lang/Object;
-
     .line 30
     .line 31
-    goto :goto_0
-
-    .line 32
-    :cond_0
-    invoke-virtual {p0}, Lhrd;->j()I
-
-    .line 33
-    .line 34
-    .line 35
-    move-result v0
-
-    .line 36
-    invoke-virtual {p0}, Lhrd;->i()I
-
-    .line 37
-    .line 38
-    .line 39
-    move-result p0
-
-    .line 40
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 41
-    .line 42
-    .line 43
-    move-result-object p1
-
-    .line 44
-    invoke-static {v1, v0, p0, p1}, Ljava/util/Arrays;->copyOfRange([Ljava/lang/Object;IILjava/lang/Class;)[Ljava/lang/Object;
-
-    .line 45
-    .line 46
-    .line 47
-    move-result-object p0
-
-    .line 48
-    return-object p0
-
-    .line 49
-    :cond_1
-    if-le v1, v0, :cond_2
-
-    .line 50
-    .line 51
-    const/4 v1, 0x0
-
-    .line 52
-    aput-object v1, p1, v0
-
-    .line 53
-    .line 54
-    :cond_2
-    :goto_0
-    invoke-virtual {p0, p1}, Lhrd;->h([Ljava/lang/Object;)I
-
-    .line 55
-    .line 56
-    .line 57
-    return-object p1
+    return-void
 .end method

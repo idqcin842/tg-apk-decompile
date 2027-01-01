@@ -3,7 +3,7 @@ package org.scilab.forge.jlatexmath;
 import ru.noties.jlatexmath.awt.Graphics2D;
 import ru.noties.jlatexmath.awt.geom.Point2D;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class RotateBox extends Box {
     public static final int BBC = 8;
@@ -11,31 +11,31 @@ public class RotateBox extends Box {
     public static final int BBR = 7;
 
     /* renamed from: BC */
-    public static final int f49795BC = 1;
+    public static final int f51656BC = 1;
 
     /* renamed from: BL */
-    public static final int f49796BL = 0;
+    public static final int f51657BL = 0;
 
     /* renamed from: BR */
-    public static final int f49797BR = 2;
+    public static final int f51658BR = 2;
 
     /* renamed from: CC */
-    public static final int f49798CC = 10;
+    public static final int f51659CC = 10;
 
     /* renamed from: CL */
-    public static final int f49799CL = 9;
+    public static final int f51660CL = 9;
 
     /* renamed from: CR */
-    public static final int f49800CR = 11;
+    public static final int f51661CR = 11;
 
     /* renamed from: TC */
-    public static final int f49801TC = 4;
+    public static final int f51662TC = 4;
 
     /* renamed from: TL */
-    public static final int f49802TL = 3;
+    public static final int f51663TL = 3;
 
     /* renamed from: TR */
-    public static final int f49803TR = 5;
+    public static final int f51664TR = 5;
     protected double angle;
     private Box box;
     private float shiftX;
@@ -87,52 +87,52 @@ public class RotateBox extends Box {
         Point2D.Float r0 = new Point2D.Float(0.0f, -box.depth);
         switch (i) {
             case 0:
-                r0.f64518x = 0.0f;
-                r0.f64519y = -box.depth;
+                r0.f67208x = 0.0f;
+                r0.f67209y = -box.depth;
                 break;
             case 1:
-                r0.f64518x = box.width / 2.0f;
-                r0.f64519y = -box.depth;
+                r0.f67208x = box.width / 2.0f;
+                r0.f67209y = -box.depth;
                 break;
             case 2:
-                r0.f64518x = box.width;
-                r0.f64519y = -box.depth;
+                r0.f67208x = box.width;
+                r0.f67209y = -box.depth;
                 break;
             case 3:
-                r0.f64518x = 0.0f;
-                r0.f64519y = box.height;
+                r0.f67208x = 0.0f;
+                r0.f67209y = box.height;
                 break;
             case 4:
-                r0.f64518x = box.width / 2.0f;
-                r0.f64519y = box.height;
+                r0.f67208x = box.width / 2.0f;
+                r0.f67209y = box.height;
                 break;
             case 5:
-                r0.f64518x = box.width;
-                r0.f64519y = box.height;
+                r0.f67208x = box.width;
+                r0.f67209y = box.height;
                 break;
             case 6:
-                r0.f64518x = 0.0f;
-                r0.f64519y = 0.0f;
+                r0.f67208x = 0.0f;
+                r0.f67209y = 0.0f;
                 break;
             case 7:
-                r0.f64518x = box.width;
-                r0.f64519y = 0.0f;
+                r0.f67208x = box.width;
+                r0.f67209y = 0.0f;
                 break;
             case 8:
-                r0.f64518x = box.width / 2.0f;
-                r0.f64519y = 0.0f;
+                r0.f67208x = box.width / 2.0f;
+                r0.f67209y = 0.0f;
                 break;
             case 9:
-                r0.f64518x = 0.0f;
-                r0.f64519y = (box.height - box.depth) / 2.0f;
+                r0.f67208x = 0.0f;
+                r0.f67209y = (box.height - box.depth) / 2.0f;
                 break;
             case 10:
-                r0.f64518x = box.width / 2.0f;
-                r0.f64519y = (box.height - box.depth) / 2.0f;
+                r0.f67208x = box.width / 2.0f;
+                r0.f67209y = (box.height - box.depth) / 2.0f;
                 break;
             case 11:
-                r0.f64518x = box.width;
-                r0.f64519y = (box.height - box.depth) / 2.0f;
+                r0.f67208x = box.width;
+                r0.f67209y = (box.height - box.depth) / 2.0f;
                 break;
         }
         return r0;
@@ -201,7 +201,7 @@ public class RotateBox extends Box {
     }
 
     public RotateBox(Box box, double d, Point2D.Float r10) {
-        this(box, d, r10.f64518x, r10.f64519y);
+        this(box, d, r10.f67208x, r10.f67209y);
     }
 
     public RotateBox(Box box, double d, int i) {

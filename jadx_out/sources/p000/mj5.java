@@ -1,43 +1,33 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class mj5 implements Runnable {
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class mj5 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f42506a;
+    public static final mj5 f44093a;
 
     /* renamed from: b */
-    public final /* synthetic */ pj5 f42507b;
+    public static final mj5 f44094b;
 
-    public /* synthetic */ mj5(pj5 pj5Var, byte b) {
-        this.f42506a = b;
-        this.f42507b = pj5Var;
+    /* renamed from: c */
+    public static final /* synthetic */ mj5[] f44095c;
+
+    static {
+        mj5 mj5Var = new mj5("BACK", 0);
+        f44093a = mj5Var;
+        mj5 mj5Var2 = new mj5("MENU", 1);
+        f44094b = mj5Var2;
+        f44095c = new mj5[]{mj5Var, mj5Var2};
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f42506a;
-        pj5 pj5Var = this.f42507b;
-        switch (b) {
-            case 0:
-                uj5 uj5Var = pj5Var.f57312h;
-                ThreadLocal threadLocal = uj5.f73464I;
-                uj5Var.m26791R(true);
-                break;
-            case 1:
-                pj5Var.f57312h.f73498u.remove(pj5Var.f57305a.f30171e);
-                AbstractC1097nl.m16739e3(new mj5(pj5Var, (byte) 3));
-                break;
-            case 2:
-                uj5 uj5Var2 = pj5Var.f57312h;
-                ThreadLocal threadLocal2 = uj5.f73464I;
-                uj5Var2.m26791R(true);
-                break;
-            default:
-                ij5 ij5Var = pj5Var.f57305a;
-                zk7.m32464f(ij5Var.f30181o).m32473k(zk7.f90681a2, ij5Var.f30171e, 1);
-                break;
-        }
+    public static mj5 valueOf(String str) {
+        return (mj5) Enum.valueOf(mj5.class, str);
+    }
+
+    public static mj5[] values() {
+        return (mj5[]) f44095c.clone();
     }
 }

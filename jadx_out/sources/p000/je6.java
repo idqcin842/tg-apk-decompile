@@ -1,125 +1,51 @@
 package p000;
 
-import java.util.Iterator;
-import java.util.LinkedHashMap;
-import java.util.List;
-import java.util.Map;
-import java.util.Set;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public class je6 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class je6 implements Runnable {
 
     /* renamed from: a */
-    public final byte f33936a;
+    public final /* synthetic */ byte f33975a;
 
     /* renamed from: b */
-    public final iu3 f33937b;
+    public final /* synthetic */ ke6 f33976b;
 
-    /* renamed from: c */
-    public final ah2 f33938c;
-
-    /* renamed from: d */
-    public int f33939d;
-
-    /* renamed from: e */
-    public int f33940e;
-
-    /* renamed from: f */
-    public int f33941f;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public je6(int i) {
-        this.f33936a = i;
-        if (i <= 0) {
-            ix5.m12226k("maxSize <= 0");
-            throw null;
-        }
-        this.f33937b = new iu3((byte) 14);
-        this.f33938c = new ah2((byte) 20);
+    public /* synthetic */ je6(ke6 ke6Var, byte b) {
+        this.f33975a = b;
+        this.f33976b = ke6Var;
     }
 
-    /* renamed from: a */
-    public final Object m13205a(Object obj) {
-        synchronized (this.f33938c) {
-            Object obj2 = ((LinkedHashMap) this.f33937b.f31254b).get(obj);
-            if (obj2 != null) {
-                this.f33940e++;
-                return obj2;
-            }
-            this.f33941f++;
-            return null;
-        }
-    }
-
-    /* renamed from: b */
-    public final Object m13206b(Object obj, Object obj2) {
-        Object put;
-        synchronized (this.f33938c) {
-            this.f33939d++;
-            put = ((LinkedHashMap) this.f33937b.f31254b).put(obj, obj2);
-            if (put != null) {
-                this.f33939d--;
-            }
-        }
-        m13207c(this.f33936a);
-        return put;
-    }
-
-    /* JADX WARN: Code restructure failed: missing block: B:12:0x0083, code lost:
-    
-        throw new java.lang.IllegalStateException("LruCache.sizeOf() is reporting inconsistent results!");
-     */
-    /* renamed from: c */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final void m13207c(int i) {
-        while (true) {
-            synchronized (this.f33938c) {
-                if (this.f33939d < 0 || (((LinkedHashMap) this.f33937b.f31254b).isEmpty() && this.f33939d != 0)) {
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f33975a;
+        ke6 ke6Var = this.f33976b;
+        switch (b) {
+            case 0:
+                le6 le6Var = ke6Var.f37267d;
+                if (ke6Var.f37265b) {
+                    boolean z = le6Var.f40396Q;
+                    u09 u09Var = le6Var.f40395P;
+                    nf1 nf1Var = le6Var.f40408n;
+                    if (z && System.currentTimeMillis() - ke6Var.f37264a >= 10000) {
+                        nf1Var.setAnimation(u09Var);
+                        u09Var.m28421J(0, false, false);
+                        u09Var.f73956v0 = new je6(ke6Var, (byte) 1);
+                        nf1Var.m31481d();
+                        ke6Var.f37264a = System.currentTimeMillis();
+                    }
+                    nf1Var.postDelayed(ke6Var.f37266c, 1000L);
                     break;
                 }
-                if (this.f33939d <= i || ((LinkedHashMap) this.f33937b.f31254b).isEmpty()) {
-                    break;
-                }
-                Set entrySet = ((LinkedHashMap) this.f33937b.f31254b).entrySet();
-                entrySet.getClass();
-                Object obj = null;
-                if (entrySet instanceof List) {
-                    List list = (List) entrySet;
-                    if (!list.isEmpty()) {
-                        obj = list.get(0);
-                    }
-                } else {
-                    Iterator it = entrySet.iterator();
-                    if (it.hasNext()) {
-                        obj = it.next();
-                    }
-                }
-                Map.Entry entry = (Map.Entry) obj;
-                if (entry == null) {
-                    return;
-                }
-                Object key = entry.getKey();
-                Object value = entry.getValue();
-                iu3 iu3Var = this.f33937b;
-                key.getClass();
-                ((LinkedHashMap) iu3Var.f31254b).remove(key);
-                int i2 = this.f33939d;
-                value.getClass();
-                this.f33939d = i2 - 1;
-            }
+                break;
+            case 1:
+                AbstractC0361gm.m8909h3(new je6(ke6Var, (byte) 2));
+                break;
+            default:
+                le6 le6Var2 = ke6Var.f37267d;
+                u09 u09Var2 = le6Var2.f40394O;
+                u09Var2.m28421J(0, false, false);
+                le6Var2.f40408n.setAnimation(u09Var2);
+                break;
         }
-    }
-
-    public final String toString() {
-        String str;
-        synchronized (this.f33938c) {
-            int i = this.f33940e;
-            int i2 = this.f33941f + i;
-            str = "LruCache[maxSize=" + ((int) this.f33936a) + ",hits=" + this.f33940e + ",misses=" + this.f33941f + ",hitRate=" + (i2 != 0 ? (i * 100) / i2 : 0) + "%]";
-        }
-        return str;
     }
 }

@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_webPageAttributeTheme;
 .super Lorg/telegram/tgnet/TLRPC$WebPageAttribute;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -29,7 +29,7 @@
     .end annotation
 .end field
 
-.field public settings:Lorg/telegram/tgnet/TLRPC$ThemeSettings;
+.field public settings:Lahc;
 
 
 # direct methods
@@ -91,15 +91,15 @@
 
     .line 13
     .line 14
-    new-instance v0, Lodb;
+    new-instance v0, Lwod;
 
     .line 15
     .line 16
-    const/16 v1, 0x9
+    const/16 v1, 0x16
 
     .line 17
     .line 18
-    invoke-direct {v0, v1}, Lodb;-><init>(B)V
+    invoke-direct {v0, v1}, Lwod;-><init>(B)V
 
     .line 19
     .line 20
@@ -144,7 +144,7 @@
     move-result v0
 
     .line 40
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$ThemeSettings;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$ThemeSettings;
+    invoke-static {p1, v0, p2}, Lahc;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lahc;
 
     .line 41
     .line 42
@@ -152,7 +152,7 @@
     move-result-object p1
 
     .line 44
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$TL_webPageAttributeTheme;->settings:Lorg/telegram/tgnet/TLRPC$ThemeSettings;
+    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$TL_webPageAttributeTheme;->settings:Lahc;
 
     .line 45
     .line 46
@@ -231,7 +231,7 @@
 
     .line 34
     .line 35
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_webPageAttributeTheme;->settings:Lorg/telegram/tgnet/TLRPC$ThemeSettings;
+    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_webPageAttributeTheme;->settings:Lahc;
 
     .line 36
     .line 37

@@ -4,18 +4,18 @@ import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
 import android.widget.Toast;
-import p000.AbstractC1097nl;
-import p000.s76;
+import p000.AbstractC0361gm;
+import p000.x96;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
 public class CustomTabsCopyReceiver extends BroadcastReceiver {
     @Override // android.content.BroadcastReceiver
     public final void onReceive(Context context, Intent intent) {
         String dataString = intent.getDataString();
         if (dataString != null) {
-            AbstractC1097nl.m16745g(dataString);
-            Toast.makeText(context, s76.m24195M0(2131748665, null), 0).show();
+            AbstractC0361gm.m8900g(dataString);
+            Toast.makeText(context, x96.m31732M0(2131748560, null), 0).show();
         }
     }
 }

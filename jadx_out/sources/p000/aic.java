@@ -1,44 +1,32 @@
 package p000;
 
-import java.util.HashSet;
-import org.telegram.messenger.voip.VoIPService;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class aic implements Runnable {
+public final class aic extends rhc {
+    public String payload;
+    public int qts;
+    public long user_id;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f2149a;
-
-    /* renamed from: b */
-    public final /* synthetic */ VoIPService f2150b;
-
-    /* renamed from: c */
-    public final /* synthetic */ HashSet f2151c;
-
-    /* renamed from: d */
-    public final /* synthetic */ String f2152d;
-
-    public /* synthetic */ aic(VoIPService voIPService, HashSet hashSet, String str, byte b) {
-        this.f2149a = b;
-        this.f2150b = voIPService;
-        this.f2151c = hashSet;
-        this.f2152d = str;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateBotPurchasedPaidMedia";
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f2149a;
-        String str = this.f2152d;
-        HashSet hashSet = this.f2151c;
-        VoIPService voIPService = this.f2150b;
-        switch (b) {
-            case 0:
-                voIPService.lambda$startConferenceGroupCall$53(hashSet, str);
-                break;
-            default:
-                voIPService.lambda$startConferenceGroupCall$45(hashSet, str);
-                break;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.user_id = inputSerializedData.readInt64(z);
+        this.payload = inputSerializedData.readString(z);
+        this.qts = inputSerializedData.readInt32(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(675009298);
+        outputSerializedData.writeInt64(this.user_id);
+        outputSerializedData.writeString(this.payload);
+        outputSerializedData.writeInt32(this.qts);
     }
 }

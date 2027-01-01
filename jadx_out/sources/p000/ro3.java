@@ -1,48 +1,42 @@
 package p000;
 
-import android.os.Build;
-import android.widget.EdgeEffect;
-import androidx.recyclerview.widget.RecyclerView;
-import java.util.ArrayList;
+import android.view.View;
+import android.widget.AbsListView;
+import android.widget.AdapterView;
+import java.lang.reflect.Method;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class ro3 extends q49 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public abstract class ro3 {
 
     /* renamed from: a */
-    public final qo3[] f64078a = new qo3[4];
+    public static final Method f66929a;
 
     /* renamed from: b */
-    public final ArrayList f64079b = new ArrayList();
+    public static final Method f66930b;
 
-    @Override // p000.q49
-    /* renamed from: a */
-    public final EdgeEffect mo22466a(RecyclerView recyclerView, int i) {
-        qo3[] qo3VarArr = this.f64078a;
-        qo3 qo3Var = qo3VarArr[i];
-        byte b = 0;
-        if (qo3Var != null) {
-            qo3Var.f60307c.removeCallbacks(qo3Var.f60308d);
-            if (qo3Var.f60309e) {
-                qo3Var.f60309e = false;
-                po3 po3Var = qo3Var.f60306b;
-                if (po3Var != null) {
-                    po3Var.m21960a(qo3Var.f60305a, false);
-                }
-            }
-            qo3Var.f60310f = true;
-        }
-        qo3 qo3Var2 = new qo3(recyclerView, i, new po3(this, b));
-        qo3VarArr[i] = qo3Var2;
-        return qo3Var2;
-    }
+    /* renamed from: c */
+    public static final Method f66931c;
 
-    /* renamed from: b */
-    public final float m23744b(int i) {
-        qo3 qo3Var = this.f64078a[i];
-        if (Build.VERSION.SDK_INT < 31 || qo3Var == null || qo3Var.isFinished()) {
-            return 0.0f;
+    /* renamed from: d */
+    public static final boolean f66932d;
+
+    static {
+        try {
+            Class cls = Integer.TYPE;
+            Class cls2 = Float.TYPE;
+            Method declaredMethod = AbsListView.class.getDeclaredMethod("positionSelector", cls, View.class, Boolean.TYPE, cls2, cls2);
+            f66929a = declaredMethod;
+            declaredMethod.setAccessible(true);
+            Method declaredMethod2 = AdapterView.class.getDeclaredMethod("setSelectedPositionInt", cls);
+            f66930b = declaredMethod2;
+            declaredMethod2.setAccessible(true);
+            Method declaredMethod3 = AdapterView.class.getDeclaredMethod("setNextSelectedPositionInt", cls);
+            f66931c = declaredMethod3;
+            declaredMethod3.setAccessible(true);
+            f66932d = true;
+        } catch (NoSuchMethodException e) {
+            e.printStackTrace();
         }
-        return qo3Var.getDistance();
     }
 }

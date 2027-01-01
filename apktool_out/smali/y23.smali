@@ -1,23 +1,14 @@
 .class public interface abstract Ly23;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lq23;
+.implements Ljava/io/Closeable;
 
 
 # virtual methods
-.method public abstract addTransferListener(Lyyb;)V
+.method public abstract position()J
 .end method
 
-.method public abstract close()V
-.end method
-
-.method public abstract getResponseHeaders()Ljava/util/Map;
-.end method
-
-.method public abstract getUri()Landroid/net/Uri;
-.end method
-
-.method public abstract open(Le33;)J
+.method public abstract position()V
 .end method

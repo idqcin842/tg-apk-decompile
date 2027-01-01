@@ -1,160 +1,134 @@
 .class public final synthetic Lpe;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Llb7;
+.implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
-.field public final synthetic a:Lorg/telegram/ui/ActionBar/e;
+.field public final synthetic a:B
 
-.field public final synthetic b:Z
-
-.field public final synthetic c:Lorg/telegram/tgnet/TLRPC$Chat;
-
-.field public final synthetic d:Lorg/telegram/tgnet/TLRPC$User;
-
-.field public final synthetic e:Z
-
-.field public final synthetic f:[Z
-
-.field public final synthetic g:Z
-
-.field public final synthetic h:Ljb7;
-
-.field public final synthetic i:Lckb;
+.field public final synthetic b:Lqe;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lorg/telegram/ui/ActionBar/e;ZLorg/telegram/tgnet/TLRPC$Chat;Lorg/telegram/tgnet/TLRPC$User;Z[ZZLjb7;Lckb;)V
+.method public synthetic constructor <init>(Lqe;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p2, p0, Lpe;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lpe;->b:Lqe;
+
     .line 4
-    iput-object p1, p0, Lpe;->a:Lorg/telegram/ui/ActionBar/e;
-
     .line 5
-    .line 6
-    iput-boolean p2, p0, Lpe;->b:Z
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    iput-object p3, p0, Lpe;->c:Lorg/telegram/tgnet/TLRPC$Chat;
-
-    .line 9
-    .line 10
-    iput-object p4, p0, Lpe;->d:Lorg/telegram/tgnet/TLRPC$User;
-
-    .line 11
-    .line 12
-    iput-boolean p5, p0, Lpe;->e:Z
-
-    .line 13
-    .line 14
-    iput-object p6, p0, Lpe;->f:[Z
-
-    .line 15
-    .line 16
-    iput-boolean p7, p0, Lpe;->g:Z
-
-    .line 17
-    .line 18
-    iput-object p8, p0, Lpe;->h:Ljb7;
-
-    .line 19
-    .line 20
-    iput-object p9, p0, Lpe;->i:Lckb;
-
-    .line 21
-    .line 22
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(I)V
-    .locals 13
+.method public final onClick(Landroid/view/View;)V
+    .locals 1
 
     .line 1
-    const/16 v0, 0x32
+    iget-byte p1, p0, Lpe;->a:B
 
     .line 2
     .line 3
-    iget-object v1, p0, Lpe;->f:[Z
+    iget-object p0, p0, Lpe;->b:Lqe;
 
     .line 4
     .line 5
-    iget-object v11, p0, Lpe;->h:Ljb7;
+    packed-switch p1, :pswitch_data_0
 
     .line 6
     .line 7
-    const/4 v2, 0x0
-
     .line 8
-    if-lt p1, v0, :cond_0
+    new-instance p1, Lawa;
 
     .line 9
     .line 10
-    const/4 v7, 0x0
+    iget-object p0, p0, Lqe;->o:Lve;
 
     .line 11
-    aget-boolean v9, v1, v2
-
     .line 12
-    .line 13
-    iget-object v2, p0, Lpe;->a:Lorg/telegram/ui/ActionBar/e;
+    invoke-virtual {p0}, Landroid/app/Dialog;->getContext()Landroid/content/Context;
 
+    .line 13
     .line 14
     .line 15
-    iget-boolean v3, p0, Lpe;->b:Z
+    move-result-object v0
 
     .line 16
-    .line 17
-    const/4 v4, 0x1
+    iget-object p0, p0, Lve;->S0:Ls7e;
 
+    .line 17
     .line 18
-    iget-object v5, p0, Lpe;->c:Lorg/telegram/tgnet/TLRPC$Chat;
+    invoke-direct {p1, v0, p0}, Lawa;-><init>(Landroid/content/Context;Ls7e;)V
 
     .line 19
     .line 20
-    iget-object v6, p0, Lpe;->d:Lorg/telegram/tgnet/TLRPC$User;
-
     .line 21
-    .line 22
-    iget-boolean v8, p0, Lpe;->e:Z
+    invoke-virtual {p1}, Lawa;->show()V
 
+    .line 22
     .line 23
     .line 24
-    iget-boolean v10, p0, Lpe;->g:Z
+    return-void
 
     .line 25
+    :pswitch_0
+    iget-object p0, p0, Lqe;->o:Lve;
+
     .line 26
-    iget-object v12, p0, Lpe;->i:Lckb;
-
     .line 27
-    .line 28
-    invoke-static/range {v2 .. v12}, Ltj;->s(Lorg/telegram/ui/ActionBar/e;ZZLorg/telegram/tgnet/TLRPC$Chat;Lorg/telegram/tgnet/TLRPC$User;ZZZZLjb7;Lckb;)V
+    iget-boolean p1, p0, Lve;->k1:Z
 
+    .line 28
     .line 29
+    if-eqz p1, :cond_0
+
     .line 30
     .line 31
-    return-void
+    iget-boolean p1, p0, Lve;->l1:Z
 
     .line 32
-    :cond_0
-    aget-boolean p0, v1, v2
-
     .line 33
-    .line 34
-    invoke-interface {v11, p0}, Ljb7;->s(Z)V
+    if-eqz p1, :cond_0
 
+    .line 34
     .line 35
+    invoke-virtual {p0}, Lve;->isShowing()Z
+
     .line 36
     .line 37
+    .line 38
+    move-result p1
+
+    .line 39
+    if-eqz p1, :cond_0
+
+    .line 40
+    .line 41
+    invoke-virtual {p0}, Landroid/app/Dialog;->cancel()V
+
+    .line 42
+    .line 43
+    .line 44
+    :cond_0
     return-void
+
+    .line 45
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -1,66 +1,97 @@
-.class public abstract Lmue;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Lmue;
+.super La4;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lmue;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# instance fields
+.field public a:Ljava/lang/String;
+
+.field public b:Ljava/lang/String;
 
 
 # direct methods
-.method public static a(Lvbb;)Lvbb;
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    instance-of v0, p0, Lxbb;
+    new-instance v0, Lh7h;
 
     .line 2
     .line 3
-    if-nez v0, :cond_2
+    const/16 v1, 0x1d
 
     .line 4
     .line 5
-    instance-of v0, p0, Lwbb;
+    invoke-direct {v0, v1}, Lh7h;-><init>(B)V
 
     .line 6
     .line 7
-    if-eqz v0, :cond_0
+    .line 8
+    sput-object v0, Lmue;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 2
+
+    .line 1
+    const/16 p2, 0x4f45
+
+    .line 2
+    .line 3
+    invoke-static {p1, p2}, Lkjh;->r(Landroid/os/Parcel;I)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p2
+
+    .line 7
+    const/4 v0, 0x2
 
     .line 8
-    .line 9
-    return-object p0
+    iget-object v1, p0, Lmue;->a:Ljava/lang/String;
 
+    .line 9
     .line 10
-    :cond_0
-    instance-of v0, p0, Ljava/io/Serializable;
+    invoke-static {p1, v0, v1}, Lkjh;->l(Landroid/os/Parcel;ILjava/lang/String;)V
 
     .line 11
     .line 12
-    if-eqz v0, :cond_1
-
     .line 13
+    const/4 v0, 0x3
+
     .line 14
-    new-instance v0, Lwbb;
+    iget-object p0, p0, Lmue;->b:Ljava/lang/String;
 
     .line 15
     .line 16
-    invoke-direct {v0, p0}, Lwbb;-><init>(Lvbb;)V
+    invoke-static {p1, v0, p0}, Lkjh;->l(Landroid/os/Parcel;ILjava/lang/String;)V
 
     .line 17
     .line 18
     .line 19
-    return-object v0
+    invoke-static {p1, p2}, Lkjh;->s(Landroid/os/Parcel;I)V
 
     .line 20
-    :cond_1
-    new-instance v0, Lxbb;
-
     .line 21
     .line 22
-    invoke-direct {v0, p0}, Lxbb;-><init>(Lvbb;)V
-
-    .line 23
-    .line 24
-    .line 25
-    return-object v0
-
-    .line 26
-    :cond_2
-    return-object p0
+    return-void
 .end method

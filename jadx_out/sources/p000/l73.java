@@ -1,127 +1,37 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
-import android.view.View;
-import android.view.ViewPropertyAnimator;
+import android.content.Context;
+import com.google.firebase.messaging.FirebaseMessaging;
+import com.google.firebase.messaging.FirebaseMessagingRegistrar;
+import java.util.concurrent.Executor;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class l73 extends AnimatorListenerAdapter {
-
-    /* renamed from: a */
-    public final /* synthetic */ byte f38550a;
-
-    /* renamed from: b */
-    public final /* synthetic */ j59 f38551b;
-
-    /* renamed from: c */
-    public final /* synthetic */ int f38552c;
-
-    /* renamed from: d */
-    public final /* synthetic */ View f38553d;
-
-    /* renamed from: e */
-    public final /* synthetic */ int f38554e;
-
-    /* renamed from: f */
-    public final /* synthetic */ ViewPropertyAnimator f38555f;
-
-    /* renamed from: h */
-    public final /* synthetic */ mia f38556h;
-
-    public /* synthetic */ l73(mia miaVar, j59 j59Var, int i, View view, int i2, ViewPropertyAnimator viewPropertyAnimator, byte b) {
-        this.f38550a = b;
-        this.f38556h = miaVar;
-        this.f38551b = j59Var;
-        this.f38552c = i;
-        this.f38553d = view;
-        this.f38554e = i2;
-        this.f38555f = viewPropertyAnimator;
-    }
-
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationCancel(Animator animator) {
-        byte b = this.f38550a;
-        int i = this.f38554e;
-        int i2 = this.f38552c;
-        View view = this.f38553d;
-        switch (b) {
-            case 0:
-                if (i2 != 0) {
-                    view.setTranslationX(0.0f);
-                }
-                if (i != 0) {
-                    view.setTranslationY(0.0f);
-                    break;
-                }
-                break;
-            default:
-                if (i2 != 0) {
-                    view.setTranslationX(0.0f);
-                }
-                if (i != 0) {
-                    view.setTranslationY(0.0f);
-                }
-                View view2 = this.f38551b.f33188a;
-                if (!(view2 instanceof ab3)) {
-                    if (view2 instanceof qf3) {
-                        ((qf3) view2).f59678a = false;
-                        break;
-                    }
-                } else {
-                    ((ab3) view2).setMoving(false);
-                    break;
-                }
-                break;
-        }
-    }
-
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        byte b = this.f38550a;
-        j59 j59Var = this.f38551b;
-        mia miaVar = this.f38556h;
-        ViewPropertyAnimator viewPropertyAnimator = this.f38555f;
-        switch (b) {
-            case 0:
-                viewPropertyAnimator.setListener(null);
-                p73 p73Var = (p73) miaVar;
-                p73Var.mo787P(j59Var);
-                p73Var.m15661v(j59Var);
-                p73Var.f56402z.remove(j59Var);
-                p73Var.m21560G();
-                p73Var.mo14454z(j59Var);
-                break;
-            default:
-                viewPropertyAnimator.setListener(null);
-                fd3 fd3Var = (fd3) miaVar;
-                fd3Var.m15661v(j59Var);
-                fd3Var.f18166w.remove(j59Var);
-                fd3Var.m7400A();
-                View view = j59Var.f33188a;
-                if (view instanceof ab3) {
-                    ((ab3) view).setMoving(false);
-                } else if (view instanceof qf3) {
-                    ((qf3) view).f59678a = false;
-                }
-                View view2 = this.f38553d;
-                view2.setTranslationX(0.0f);
-                view2.setTranslationY(0.0f);
-                break;
-        }
-    }
-
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationStart(Animator animator) {
-        byte b = this.f38550a;
-    }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class l73 implements do2 {
 
     /* renamed from: a */
-    private final void m14650a(Animator animator) {
-    }
+    public final /* synthetic */ byte f39847a;
 
     /* renamed from: b */
-    private final void m14651b(Animator animator) {
+    public final /* synthetic */ jz8 f39848b;
+
+    public /* synthetic */ l73(jz8 jz8Var, byte b) {
+        this.f39847a = b;
+        this.f39848b = jz8Var;
+    }
+
+    @Override // p000.do2
+    /* renamed from: g */
+    public final Object mo5148g(m7a m7aVar) {
+        FirebaseMessaging lambda$getComponents$0;
+        byte b = this.f39847a;
+        jz8 jz8Var = this.f39848b;
+        switch (b) {
+            case 0:
+                return new n73((Context) m7aVar.mo1369a(Context.class), ((dg4) m7aVar.mo1369a(dg4.class)).m4870d(), m7aVar.m16199H(me5.class), m7aVar.mo1371d(y93.class), (Executor) m7aVar.mo1373h(jz8Var));
+            default:
+                lambda$getComponents$0 = FirebaseMessagingRegistrar.lambda$getComponents$0(jz8Var, m7aVar);
+                return lambda$getComponents$0;
+        }
     }
 }

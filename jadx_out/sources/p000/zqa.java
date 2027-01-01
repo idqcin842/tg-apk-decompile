@@ -1,37 +1,52 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
-import org.telegram.tgnet.p005tl.TL_stars;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class zqa extends AnimatorListenerAdapter {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class zqa {
 
     /* renamed from: a */
-    public final /* synthetic */ bra f91198a;
+    public final byte f94087a;
 
-    public zqa(bra braVar) {
-        this.f91198a = braVar;
+    /* renamed from: b */
+    public final byte f94088b;
+
+    /* renamed from: c */
+    public float f94089c;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public zqa(int i, int i2) {
+        this.f94087a = i;
+        this.f94088b = i2;
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        bra braVar = this.f91198a;
-        yda ydaVar = braVar.f6584p0;
-        braVar.f6599z0 = braVar.f6598y0;
-        braVar.mo3193d(braVar.f6564b0);
-        TL_stars.starGiftAttributeModel[] stargiftattributemodelArr = braVar.f6569e;
-        int i = 2 - braVar.f6598y0;
-        stargiftattributemodelArr[i] = (TL_stars.starGiftAttributeModel) braVar.f6568d0.f69824f;
-        uva.m27128e1(braVar.f6567d[i].getImageReceiver(), stargiftattributemodelArr[2 - braVar.f6598y0].document, zk7.f90767o2);
-        TL_stars.starGiftAttributePattern stargiftattributepattern = (TL_stars.starGiftAttributePattern) braVar.f6570e0.f69824f;
-        if (stargiftattributepattern != null) {
-            C0135cm m4227l = C0135cm.m4227l(e7c.f14729t0, 7, stargiftattributepattern.document);
-            m4227l.f9028m = true;
-            m4227l.m4245u();
+    /* renamed from: a */
+    public final float m34276a(int i) {
+        byte b = this.f94088b;
+        byte b2 = this.f94087a;
+        if (b == i) {
+            if (b2 == i) {
+                return 1.0f;
+            }
+            return this.f94089c;
         }
-        AbstractC1097nl.m16800r(ydaVar);
-        AbstractC1097nl.m16744f3(ydaVar, 2500L);
+        if (b2 == i) {
+            return 1.0f - this.f94089c;
+        }
+        return 0.0f;
+    }
+
+    /* renamed from: b */
+    public final boolean m34277b(int i) {
+        return this.f94087a == i || this.f94088b == i;
+    }
+
+    /* renamed from: c */
+    public final boolean m34278c(int i) {
+        return this.f94088b == i;
+    }
+
+    /* renamed from: d */
+    public final boolean m34279d(int i) {
+        return this.f94088b == i;
     }
 }

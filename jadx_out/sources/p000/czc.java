@@ -1,53 +1,62 @@
 package p000;
 
-import android.view.WindowInsets;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public class czc extends bzc {
+public final class czc extends TLObject {
+    public boolean alert;
+    public int cache_time;
+    private int flags;
+    public boolean has_url;
+    public String message;
+    public boolean native_ui;
+    public String url;
 
-    /* renamed from: n */
-    public xm5 f10784n;
-
-    public czc(kzc kzcVar, WindowInsets windowInsets) {
-        super(kzcVar, windowInsets);
-        this.f10784n = null;
+    /* renamed from: a */
+    public static czc m4255a(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (czc) TLObject.TLdeserialize("messages.botCallbackAnswer", 911761060 != i ? null : new czc(), inputSerializedData, i, z);
     }
 
-    @Override // p000.hzc
-    /* renamed from: b */
-    public kzc mo4780b() {
-        return kzc.m14537h(null, this.f7229c.consumeStableInsets());
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.botCallbackAnswer";
     }
 
-    @Override // p000.hzc
-    /* renamed from: c */
-    public kzc mo4781c() {
-        return kzc.m14537h(null, this.f7229c.consumeSystemWindowInsets());
-    }
-
-    @Override // p000.hzc
-    /* renamed from: i */
-    public final xm5 mo4782i() {
-        xm5 xm5Var = this.f10784n;
-        if (xm5Var != null) {
-            return xm5Var;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.alert = TLObject.hasFlag(readInt32, 2);
+        this.has_url = TLObject.hasFlag(this.flags, 8);
+        this.native_ui = TLObject.hasFlag(this.flags, 16);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.message = inputSerializedData.readString(z);
         }
-        WindowInsets windowInsets = this.f7229c;
-        xm5 m30781b = xm5.m30781b(windowInsets.getStableInsetLeft(), windowInsets.getStableInsetTop(), windowInsets.getStableInsetRight(), windowInsets.getStableInsetBottom());
-        this.f10784n = m30781b;
-        return m30781b;
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.url = inputSerializedData.readString(z);
+        }
+        this.cache_time = inputSerializedData.readInt32(z);
     }
 
-    @Override // p000.hzc
-    /* renamed from: n */
-    public boolean mo4783n() {
-        return this.f7229c.isConsumed();
-    }
-
-    @Override // p000.hzc
-    /* renamed from: s */
-    public void mo4784s(xm5 xm5Var) {
-        this.f10784n = xm5Var;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(911761060);
+        int flag = TLObject.setFlag(this.flags, 2, this.alert);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 8, this.has_url);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 16, this.native_ui);
+        this.flags = flag3;
+        outputSerializedData.writeInt32(flag3);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeString(this.message);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            outputSerializedData.writeString(this.url);
+        }
+        outputSerializedData.writeInt32(this.cache_time);
     }
 }

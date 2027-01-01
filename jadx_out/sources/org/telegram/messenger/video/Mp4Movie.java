@@ -4,14 +4,14 @@ import android.media.MediaCodec;
 import android.media.MediaFormat;
 import java.io.File;
 import java.util.ArrayList;
-import p000.mh6;
+import p000.uj6;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class Mp4Movie {
     private File cacheFile;
     private int height;
-    private mh6 matrix = mh6.f42338j;
+    private uj6 matrix = uj6.f75727j;
     private ArrayList<Track> tracks = new ArrayList<>();
     private int width;
 
@@ -42,7 +42,7 @@ public class Mp4Movie {
         return this.tracks.get(i).getLastFrameTimestamp();
     }
 
-    public mh6 getMatrix() {
+    public uj6 getMatrix() {
         return this.matrix;
     }
 
@@ -60,15 +60,15 @@ public class Mp4Movie {
 
     public void setRotation(int i) {
         if (i == 0) {
-            this.matrix = mh6.f42338j;
+            this.matrix = uj6.f75727j;
             return;
         }
         if (i == 90) {
-            this.matrix = mh6.f42339k;
+            this.matrix = uj6.f75728k;
         } else if (i == 180) {
-            this.matrix = mh6.f42340l;
+            this.matrix = uj6.f75729l;
         } else if (i == 270) {
-            this.matrix = mh6.f42341m;
+            this.matrix = uj6.f75730m;
         }
     }
 

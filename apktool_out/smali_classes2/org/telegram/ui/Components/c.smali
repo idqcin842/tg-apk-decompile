@@ -1,6 +1,6 @@
 .class public final Lorg/telegram/ui/Components/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
@@ -50,7 +50,7 @@
     move-result-object v1
 
     .line 10
-    iget-object v2, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->b2:Lfja;
+    iget-object v2, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->e2:Lvja;
 
     .line 11
     .line 12
@@ -108,7 +108,7 @@
 
     .line 2
     .line 3
-    iget-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->i1:Lb39;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->l1:Lj49;
 
     .line 4
     .line 5
@@ -119,7 +119,7 @@
 
     .line 7
     .line 8
-    iget-object v2, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->Q3:Lorg/telegram/tgnet/TLRPC$TL_document;
+    iget-object v2, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->T3:Lorg/telegram/tgnet/TLRPC$TL_document;
 
     .line 9
     .line 10
@@ -139,11 +139,11 @@
 
     .line 17
     .line 18
-    iget-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->i1:Lb39;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->l1:Lj49;
 
     .line 19
     .line 20
-    invoke-virtual {v0}, Lb39;->getAudioLeft()F
+    invoke-virtual {v0}, Lj49;->getAudioLeft()F
 
     .line 21
     .line 22
@@ -155,11 +155,11 @@
 
     .line 25
     .line 26
-    iget-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->i1:Lb39;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->l1:Lj49;
 
     .line 27
     .line 28
-    invoke-virtual {v0}, Lb39;->getAudioRight()F
+    invoke-virtual {v0}, Lj49;->getAudioRight()F
 
     .line 29
     .line 30
@@ -174,11 +174,11 @@
 
     .line 34
     .line 35
-    iget-object p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->i1:Lb39;
+    iget-object p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->l1:Lj49;
 
     .line 36
     .line 37
-    iget-boolean p0, p0, Lb39;->p0:Z
+    iget-boolean p0, p0, Lj49;->s0:Z
 
     .line 38
     .line 39
@@ -217,7 +217,7 @@
 
     .line 2
     .line 3
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->u3:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->x3:Z
 
     .line 4
     .line 5
@@ -225,7 +225,7 @@
 
     .line 6
     .line 7
-    iget-object p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->Q3:Lorg/telegram/tgnet/TLRPC$TL_document;
+    iget-object p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->T3:Lorg/telegram/tgnet/TLRPC$TL_document;
 
     .line 8
     .line 9
@@ -233,7 +233,7 @@
 
     .line 10
     .line 11
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 12
     .line 13
@@ -270,7 +270,7 @@
     .locals 1
 
     .line 1
-    sget v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->W7:I
+    sget v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->s9:F
 
     .line 2
     .line 3
@@ -278,7 +278,7 @@
 
     .line 4
     .line 5
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->u3:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->x3:Z
 
     .line 6
     .line 7
@@ -286,7 +286,7 @@
 
     .line 8
     .line 9
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->N2:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->Q2:Z
 
     .line 10
     .line 11
@@ -294,7 +294,7 @@
 
     .line 12
     .line 13
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->Y2:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->b3:Z
 
     .line 14
     .line 15
@@ -302,7 +302,7 @@
 
     .line 16
     .line 17
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->T2:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->W2:Z
 
     .line 18
     .line 19
@@ -310,7 +310,7 @@
 
     .line 20
     .line 21
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->d1:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->g1:Z
 
     .line 22
     .line 23
@@ -319,7 +319,7 @@
     .line 24
     .line 25
     :cond_0
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->z0:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->C0:Z
 
     .line 26
     .line 27
@@ -327,7 +327,7 @@
 
     .line 28
     .line 29
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->l1:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->o1:Z
 
     .line 30
     .line 31
@@ -335,7 +335,7 @@
 
     .line 32
     .line 33
-    iget-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->E3:Lvr1;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->H3:Lpr1;
 
     .line 34
     .line 35
@@ -343,7 +343,7 @@
 
     .line 36
     .line 37
-    iget-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->F0:Lou1;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->I0:Llu1;
 
     .line 38
     .line 39
@@ -351,7 +351,7 @@
 
     .line 40
     .line 41
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 42
     .line 43
@@ -371,7 +371,7 @@
 
     .line 50
     .line 51
-    iget-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->j1:Lqi3;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->m1:Lck3;
 
     .line 52
     .line 53
@@ -379,7 +379,7 @@
 
     .line 54
     .line 55
-    invoke-virtual {v0}, Lqi3;->q()Z
+    invoke-virtual {v0}, Lck3;->o()Z
 
     .line 56
     .line 57
@@ -392,7 +392,7 @@
     .line 60
     .line 61
     :cond_1
-    iget-boolean p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->T1:Z
+    iget-boolean p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->W1:Z
 
     .line 62
     .line 63
@@ -421,7 +421,7 @@
 
     .line 2
     .line 3
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->u3:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->x3:Z
 
     .line 4
     .line 5
@@ -429,7 +429,7 @@
 
     .line 6
     .line 7
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 8
     .line 9
@@ -449,7 +449,7 @@
 
     .line 16
     .line 17
-    iget-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->C2:Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->F2:Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;
 
     .line 18
     .line 19
@@ -457,11 +457,11 @@
 
     .line 20
     .line 21
-    iget-object v0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->j0:Lorg/telegram/ui/Components/ChatActivityEnterView;
+    iget-object v0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->q0:Lorg/telegram/ui/Components/ChatActivityEnterView;
 
     .line 22
     .line 23
-    iget-boolean v0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->j5:Z
+    iget-boolean v0, v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->m5:Z
 
     .line 24
     .line 25
@@ -472,12 +472,12 @@
     const/4 v0, 0x1
 
     .line 28
-    iput-boolean v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->x4:Z
+    iput-boolean v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->A4:Z
 
     .line 29
     .line 30
     :cond_0
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 31
     .line 32
@@ -485,28 +485,28 @@
     move-result-object v0
 
     .line 34
-    iget-boolean v1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->P:Z
+    iget-boolean v1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->S:Z
 
     .line 35
     .line 36
-    invoke-virtual {v0, v1}, Lorg/telegram/messenger/MediaController;->H0(Z)V
+    invoke-virtual {v0, v1}, Lorg/telegram/messenger/MediaController;->B0(Z)V
 
     .line 37
     .line 38
     .line 39
-    iget-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->O3:Lsv1;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->R3:Lpv1;
 
     .line 40
     .line 41
     const/4 v1, 0x0
 
     .line 42
-    invoke-interface {v0, v1}, Lsv1;->a0(I)V
+    invoke-interface {v0, v1}, Lpv1;->C(I)V
 
     .line 43
     .line 44
     .line 45
-    iget-object p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->Z1:Lorg/telegram/ui/Components/ChatActivityEnterView$SlideTextView;
+    iget-object p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->c2:Lorg/telegram/ui/Components/ChatActivityEnterView$SlideTextView;
 
     .line 46
     .line 47
@@ -523,11 +523,11 @@
     return-void
 .end method
 
-.method public final f(Ljava/lang/Object;Ljava/lang/String;Lv8c;)V
+.method public final f(Ljava/lang/Object;Ljava/lang/String;Ltwe;)V
     .locals 4
 
     .line 1
-    instance-of v0, p1, Loh3;
+    instance-of v0, p1, Lwi3;
 
     .line 2
     .line 3
@@ -538,7 +538,7 @@
     const/4 p0, 0x0
 
     .line 6
-    invoke-interface {p3, p0}, Lv8c;->a(Ljava/lang/Object;)V
+    invoke-interface {p3, p0}, Ltwe;->a(Ljava/lang/Object;)V
 
     .line 7
     .line 8
@@ -547,7 +547,7 @@
 
     .line 10
     :cond_0
-    sget v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->W7:I
+    sget v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->s9:F
 
     .line 11
     .line 12
@@ -555,7 +555,7 @@
 
     .line 13
     .line 14
-    invoke-virtual {p0}, Lorg/telegram/ui/Components/ChatActivityEnterView;->C0()Lqi3;
+    invoke-virtual {p0}, Lorg/telegram/ui/Components/ChatActivityEnterView;->F0()Lck3;
 
     .line 15
     .line 16
@@ -563,11 +563,11 @@
     move-result-object p0
 
     .line 18
-    check-cast p1, Loh3;
+    check-cast p1, Lwi3;
 
     .line 19
     .line 20
-    invoke-virtual {p0}, Lqi3;->n()V
+    invoke-virtual {p0}, Lck3;->l()V
 
     .line 21
     .line 22
@@ -580,7 +580,7 @@
     move-result-wide v0
 
     .line 27
-    iget-object v2, p0, Lqi3;->H:Lph3;
+    iget-object v2, p0, Lck3;->K:Lxi3;
 
     .line 28
     .line 29
@@ -588,12 +588,12 @@
 
     .line 30
     .line 31
-    invoke-direct {v3, p0, v0, v1, p3}, Lbx1;-><init>(Lqi3;JLv8c;)V
+    invoke-direct {v3, p0, v0, v1, p3}, Lbx1;-><init>(Lck3;JLtwe;)V
 
     .line 32
     .line 33
     .line 34
-    invoke-virtual {v2, p1, p2, v3}, Lph3;->a(Loh3;Ljava/lang/String;Lnh3;)V
+    invoke-virtual {v2, p1, p2, v3}, Lxi3;->a(Lwi3;Ljava/lang/String;Lvi3;)V
 
     .line 35
     .line 36
@@ -605,7 +605,7 @@
     .locals 9
 
     .line 1
-    sget v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->W7:I
+    sget v0, Lorg/telegram/ui/Components/ChatActivityEnterView;->s9:F
 
     .line 2
     .line 3
@@ -613,15 +613,15 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->b2:Lfja;
+    iget-object v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->e2:Lvja;
 
     .line 6
     .line 7
-    iget-object v1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->G4:Landroid/graphics/RectF;
+    iget-object v1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->J4:Landroid/graphics/RectF;
 
     .line 8
     .line 9
-    iget-object v2, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->D2:Lorg/telegram/ui/Components/l;
+    iget-object v2, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->G2:Lorg/telegram/ui/Components/l;
 
     .line 10
     .line 11
@@ -678,7 +678,7 @@
 
     .line 35
     .line 36
-    iget-object v7, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->D2:Lorg/telegram/ui/Components/l;
+    iget-object v7, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->G2:Lorg/telegram/ui/Components/l;
 
     .line 37
     .line 38
@@ -706,7 +706,7 @@
     int-to-float v0, v0
 
     .line 50
-    iget-object v2, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->D2:Lorg/telegram/ui/Components/l;
+    iget-object v2, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->G2:Lorg/telegram/ui/Components/l;
 
     .line 51
     .line 52
@@ -721,7 +721,7 @@
     sub-float/2addr v0, v2
 
     .line 57
-    iget v2, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->c6:F
+    iget v2, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->f6:F
 
     .line 58
     .line 59
@@ -789,7 +789,7 @@
 
     .line 86
     .line 87
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 88
     .line 89
@@ -895,7 +895,7 @@
 
     .line 132
     .line 133
-    invoke-static {v2, v2, v2, v5}, Lgc1;->g(FFFF)F
+    invoke-static {v2, v2, v2, v5}, Ltc1;->e(FFFF)F
 
     .line 134
     .line 135
@@ -939,7 +939,7 @@
 
     .line 152
     :goto_1
-    iget-object v6, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->D2:Lorg/telegram/ui/Components/l;
+    iget-object v6, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->G2:Lorg/telegram/ui/Components/l;
 
     .line 153
     .line 154
@@ -956,7 +956,7 @@
     .line 159
     .line 160
     .line 161
-    iget-object v6, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->D2:Lorg/telegram/ui/Components/l;
+    iget-object v6, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->G2:Lorg/telegram/ui/Components/l;
 
     .line 162
     .line 163
@@ -999,7 +999,7 @@
 
     .line 179
     .line 180
-    iput v5, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->e6:F
+    iput v5, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->h6:F
 
     .line 181
     .line 182
@@ -1012,7 +1012,7 @@
 
     .line 185
     .line 186
-    iget-boolean v1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->h6:Z
+    iget-boolean v1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->k6:Z
 
     .line 187
     .line 188
@@ -1037,11 +1037,11 @@
 
     .line 197
     :cond_6
-    iput-boolean v3, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->h6:Z
+    iput-boolean v3, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->k6:Z
 
     .line 198
     .line 199
-    iget p1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->d6:F
+    iget p1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->g6:F
 
     .line 200
     .line 201
@@ -1077,7 +1077,7 @@
 
     .line 216
     .line 217
-    iget p1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->d6:F
+    iget p1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->g6:F
 
     .line 218
     .line 219
@@ -1090,22 +1090,22 @@
     .line 222
     .line 223
     :cond_7
-    iput v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->d6:F
+    iput v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->g6:F
 
     .line 224
     .line 225
-    iget-object p1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->D2:Lorg/telegram/ui/Components/l;
+    iget-object p1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->G2:Lorg/telegram/ui/Components/l;
 
     .line 226
     .line 227
-    iget v1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->c6:F
+    iget v1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->f6:F
 
     .line 228
     .line 229
     add-float/2addr v1, v0
 
     .line 230
-    iget v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->P7:F
+    iget v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->l9:F
 
     .line 231
     .line 232
@@ -1118,7 +1118,7 @@
     .line 235
     .line 236
     :cond_8
-    iget p1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->f6:F
+    iget p1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->i6:F
 
     .line 237
     .line 238
@@ -1147,7 +1147,7 @@
 
     .line 250
     .line 251
-    iget p1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->g6:F
+    iget p1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->j6:F
 
     .line 252
     .line 253
@@ -1176,15 +1176,15 @@
 
     .line 264
     :cond_a
-    iput p2, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->f6:F
+    iput p2, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->i6:F
 
     .line 265
     .line 266
-    iput v2, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->g6:F
+    iput v2, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->j6:F
 
     .line 267
     .line 268
-    iget-object p1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->D2:Lorg/telegram/ui/Components/l;
+    iget-object p1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->G2:Lorg/telegram/ui/Components/l;
 
     .line 269
     .line 270
@@ -1193,7 +1193,7 @@
     .line 271
     .line 272
     .line 273
-    iget-object p1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->D2:Lorg/telegram/ui/Components/l;
+    iget-object p1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->G2:Lorg/telegram/ui/Components/l;
 
     .line 274
     .line 275
@@ -1202,11 +1202,11 @@
     .line 276
     .line 277
     .line 278
-    iget-object p1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->D2:Lorg/telegram/ui/Components/l;
+    iget-object p1, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->G2:Lorg/telegram/ui/Components/l;
 
     .line 279
     .line 280
-    iget p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->e6:F
+    iget p0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView;->h6:F
 
     .line 281
     .line 282

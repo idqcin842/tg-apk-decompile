@@ -1,28 +1,28 @@
 package org.telegram.p006ui.web;
 
 import android.webkit.JavascriptInterface;
-import p000.AbstractC1097nl;
-import p000.ao6;
-import p000.f84;
-import p000.ps0;
+import p000.AbstractC0361gm;
+import p000.et0;
+import p000.u94;
+import p000.up6;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 public class BotWebViewContainer$BotWebViewProxy {
 
     /* renamed from: a */
-    public ps0 f54807a;
+    public et0 f56682a;
 
     @JavascriptInterface
     public void postEvent(String str, String str2) {
         try {
-            if (this.f54807a == null) {
-                f84.m7247b("webviewproxy.postEvent: no container");
+            if (this.f56682a == null) {
+                u94.m28727b("webviewproxy.postEvent: no container");
             } else {
-                AbstractC1097nl.m16739e3(new ao6(this, str, str2, (byte) 29));
+                AbstractC0361gm.m8909h3(new up6(this, str, str2, (byte) 28));
             }
         } catch (Exception e) {
-            f84.m7252g(e);
+            u94.m28732g(e);
         }
     }
 }

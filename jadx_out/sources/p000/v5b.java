@@ -1,59 +1,47 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.content.Context;
+import android.view.View;
+import android.widget.FrameLayout;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final /* synthetic */ class v5b implements Runnable {
+public final class v5b extends FrameLayout {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f75287a;
+    public final lzb f77653a;
 
     /* renamed from: b */
-    public final /* synthetic */ e6b f75288b;
+    public final ub6 f77654b;
 
-    public /* synthetic */ v5b(e6b e6bVar, byte b) {
-        this.f75287a = b;
-        this.f75288b = e6bVar;
+    public v5b(Context context, ub6 ub6Var, lzb lzbVar) {
+        super(context);
+        this.f77653a = lzbVar;
+        this.f77654b = ub6Var;
+        addView(ub6Var);
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f75287a;
-        e6b e6bVar = this.f75288b;
-        switch (b) {
-            case 0:
-                e6bVar.f14608V = false;
-                break;
-            case 1:
-                j6b j6bVar = e6bVar.f14611a0;
-                sz0.m25310h(j6bVar.f40349c);
-                super/*lu0*/.dismiss();
-                break;
-            case 2:
-                e6bVar.f14621w.setLoading(false);
-                j6b j6bVar2 = e6bVar.f14611a0;
-                j6bVar2.m13045A0();
-                j6bVar2.f33309h1.m32302E(0);
-                break;
-            case 3:
-                j6b j6bVar3 = e6bVar.f14611a0;
-                j6bVar3.f33292C1 = 6;
-                j6bVar3.f33309h1.m32302E(1);
-                break;
-            case 4:
-                e6bVar.f14618n.mo6828g(2);
-                e6bVar.f14616f.forceLayout();
-                e6bVar.m6189k();
-                break;
-            default:
-                int i = e6bVar.f14610a;
-                j6b j6bVar4 = e6bVar.f14611a0;
-                if (i != 0) {
-                    j6bVar4.onBackPressed();
-                    break;
-                } else {
-                    j6bVar4.dismiss();
-                    break;
-                }
-        }
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        ub6 ub6Var = this.f77654b;
+        ub6Var.measure(i, i2);
+        int measuredWidth = (ub6Var.getMeasuredWidth() - ub6Var.getPaddingLeft()) - ub6Var.getPaddingRight();
+        int measuredHeight = (ub6Var.getMeasuredHeight() - ub6Var.getPaddingTop()) - ub6Var.getPaddingBottom();
+        float f = measuredWidth;
+        float f2 = f / 2.0f;
+        ub6Var.setPivotX(ub6Var.getPaddingLeft() + f2);
+        float f3 = measuredHeight;
+        float f4 = f3 / 2.0f;
+        ub6Var.setPivotY(ub6Var.getPaddingTop() + f4);
+        int size = View.MeasureSpec.getSize(i);
+        int size2 = View.MeasureSpec.getSize(i2);
+        setMeasuredDimension(size, size2);
+        float f5 = size;
+        float f6 = size2;
+        float min = Math.min(f5 / f, f6 / f3);
+        ub6Var.setTranslationX((f5 / 2.0f) - (f2 + ub6Var.getPaddingLeft()));
+        ub6Var.setTranslationY((f6 / 2.0f) - (f4 + ub6Var.getPaddingTop()));
+        ub6Var.setScaleX(min);
+        ub6Var.setScaleY(min);
     }
 }

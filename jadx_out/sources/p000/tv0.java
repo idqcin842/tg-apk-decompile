@@ -1,14 +1,18 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.RectF;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
 public interface tv0 {
-    /* renamed from: a */
-    int mo26161a();
+    Context getContext();
 
-    /* renamed from: b */
-    int mo26162b();
+    RectF getRect();
 
-    /* renamed from: c */
-    int mo26163c();
+    void setDrawingFromOverlay(boolean z);
+
+    /* renamed from: y */
+    float mo7470y(Canvas canvas, RectF rectF, float f, RectF rectF2, float f2);
 }

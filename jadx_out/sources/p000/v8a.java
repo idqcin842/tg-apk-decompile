@@ -1,56 +1,34 @@
 package p000;
 
-import android.graphics.Color;
-import android.opengl.GLES20;
-import java.util.HashMap;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class v8a {
+public final /* synthetic */ class v8a implements Runnable {
 
     /* renamed from: a */
-    public int f75468a;
+    public final /* synthetic */ byte f78181a;
 
     /* renamed from: b */
-    public HashMap f75469b;
+    public final /* synthetic */ g9a f78182b;
 
-    /* renamed from: a */
-    public static void m27363a(int i, int i2) {
-        GLES20.glUniform4f(i, Color.red(i2) / 255.0f, Color.green(i2) / 255.0f, Color.blue(i2) / 255.0f, Color.alpha(i2) / 255.0f);
+    public /* synthetic */ v8a(g9a g9aVar, byte b) {
+        this.f78181a = b;
+        this.f78182b = g9aVar;
     }
 
-    /* renamed from: b */
-    public static sp6 m27364b(int i, String str) {
-        int glCreateShader = GLES20.glCreateShader(i);
-        GLES20.glShaderSource(glCreateShader, str);
-        GLES20.glCompileShader(glCreateShader);
-        int[] iArr = new int[1];
-        GLES20.glGetShaderiv(glCreateShader, 35713, iArr, 0);
-        if (iArr[0] == 0 && cy0.f10488a) {
-            f84.m7249d(GLES20.glGetShaderInfoLog(glCreateShader));
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f78181a;
+        g9a g9aVar = this.f78182b;
+        switch (b) {
+            case 0:
+                g9aVar.m8088j0();
+                break;
+            case 1:
+                by0.m2904u(g9aVar.getParentActivity(), x96.m31732M0(2131752077, null));
+                break;
+            default:
+                g9aVar.f21538c.f31238j3.mo5498O(true);
+                break;
         }
-        int i2 = iArr[0];
-        sp6 sp6Var = new sp6();
-        sp6Var.f67291a = glCreateShader;
-        sp6Var.f67292b = i2;
-        return sp6Var;
-    }
-
-    /* renamed from: c */
-    public static void m27365c(int i, int i2, int i3) {
-        if (i != 0) {
-            GLES20.glDeleteShader(i);
-        }
-        if (i2 != 0) {
-            GLES20.glDeleteShader(i2);
-        }
-        if (i3 != 0) {
-            GLES20.glDeleteProgram(i);
-        }
-    }
-
-    /* renamed from: d */
-    public final int m27366d(String str) {
-        return ((Integer) this.f75469b.get(str)).intValue();
     }
 }

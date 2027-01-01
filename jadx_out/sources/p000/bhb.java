@@ -1,61 +1,29 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.view.View;
-import android.view.accessibility.AccessibilityNodeInfo;
-import android.widget.FrameLayout;
-import android.widget.TextView;
-import org.telegram.p006ui.Components.CheckBoxSquare;
-import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class bhb extends FrameLayout {
+public final class bhb extends vgb {
+    public owb new_stickerset;
+    public owb prev_stickerset;
 
-    /* renamed from: a */
-    public TextView f5766a;
-
-    /* renamed from: b */
-    public CheckBoxSquare f5767b;
-
-    /* renamed from: c */
-    public boolean f5768c;
-
-    /* renamed from: a */
-    public final void m2770a(String str, boolean z, boolean z2) {
-        this.f5766a.setText(str);
-        this.f5767b.m19131a(z, false);
-        this.f5768c = z2;
-        setWillNotDraw(!z2);
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "channelAdminLogEventActionChangeEmojiStickerSet";
     }
 
-    @Override // android.view.View
-    public final void invalidate() {
-        super.invalidate();
-        this.f5767b.invalidate();
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.prev_stickerset = owb.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.new_stickerset = owb.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
     }
 
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        if (this.f5768c) {
-            canvas.drawLine(s76.f65639a0 ? 0.0f : AbstractC1097nl.m16645M(20.0f), getMeasuredHeight() - 1, getMeasuredWidth() - (s76.f65639a0 ? AbstractC1097nl.m16645M(20.0f) : 0), getMeasuredHeight() - 1, gkb.f23878j0);
-        }
-    }
-
-    @Override // android.view.View
-    public final void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo accessibilityNodeInfo) {
-        super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
-        accessibilityNodeInfo.setClassName("android.widget.CheckBox");
-        accessibilityNodeInfo.setCheckable(true);
-        accessibilityNodeInfo.setChecked(this.f5767b.f51581h);
-    }
-
-    @Override // android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(50.0f) + (this.f5768c ? 1 : 0), TLObject.FLAG_30));
-    }
-
-    public void setChecked(boolean z) {
-        this.f5767b.m19131a(z, true);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1188577451);
+        this.prev_stickerset.serializeToStream(outputSerializedData);
+        this.new_stickerset.serializeToStream(outputSerializedData);
     }
 }

@@ -1,51 +1,51 @@
 package p000;
 
-import android.app.Activity;
+import android.app.Dialog;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class qc3 implements v8c {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class qc3 extends j8h {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f59486a;
+    public final /* synthetic */ byte f62578a = 1;
 
     /* renamed from: b */
-    public final /* synthetic */ Activity f59487b;
+    public final /* synthetic */ jm4 f62579b;
 
-    public /* synthetic */ qc3(Activity activity, byte b) {
-        this.f59486a = b;
-        this.f59487b = activity;
+    public qc3(rc3 rc3Var, qc3 qc3Var) {
+        this.f62579b = rc3Var;
     }
 
-    @Override // p000.v8c
-    /* renamed from: a */
-    public final void mo82a(Object obj) {
-        byte b = this.f59486a;
-        Activity activity = this.f59487b;
-        Boolean bool = (Boolean) obj;
+    @Override // p000.j8h
+    /* renamed from: b */
+    public final View mo13027b(int i) {
+        byte b = this.f62578a;
+        jm4 jm4Var = this.f62579b;
         switch (b) {
             case 0:
-                if (bool.booleanValue()) {
-                    if (!pqe.m22021a()) {
-                        pqe.m22026f();
-                        break;
-                    } else {
-                        activity.requestPermissions(new String[]{"android.permission.POST_NOTIFICATIONS"}, 1);
-                        break;
-                    }
+                Dialog dialog = ((rc3) jm4Var).f65795z0;
+                if (dialog != null) {
+                    return dialog.findViewById(i);
                 }
-                break;
+                return null;
             default:
-                if (bool.booleanValue()) {
-                    if (!pqe.m22021a()) {
-                        pqe.m22026f();
-                        break;
-                    } else {
-                        activity.requestPermissions(new String[]{"android.permission.POST_NOTIFICATIONS"}, 1);
-                        break;
-                    }
-                }
-                break;
+                throw new IllegalStateException("Fragment " + jm4Var + " does not have a view");
         }
+    }
+
+    @Override // p000.j8h
+    /* renamed from: c */
+    public final boolean mo13028c() {
+        switch (this.f62578a) {
+            case 0:
+                return ((rc3) this.f62579b).f65783D0;
+            default:
+                return false;
+        }
+    }
+
+    public qc3(jm4 jm4Var) {
+        this.f62579b = jm4Var;
     }
 }

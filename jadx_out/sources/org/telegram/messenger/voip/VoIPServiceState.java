@@ -1,10 +1,12 @@
 package org.telegram.messenger.voip;
 
 import java.util.ArrayList;
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_phone;
+import p000.ioc;
+import p000.o7c;
+import p000.rpb;
+import p000.upb;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 public interface VoIPServiceState {
     void acceptIncomingCall();
@@ -15,13 +17,13 @@ public interface VoIPServiceState {
 
     int getCallState();
 
-    TLRPC.GroupCall getGroupCall();
+    rpb getGroupCall();
 
-    ArrayList<TLRPC.GroupCallParticipant> getGroupParticipants();
+    ArrayList<upb> getGroupParticipants();
 
-    TL_phone.PhoneCall getPrivateCall();
+    o7c getPrivateCall();
 
-    TLRPC.User getUser();
+    ioc getUser();
 
     boolean isCallingVideo();
 

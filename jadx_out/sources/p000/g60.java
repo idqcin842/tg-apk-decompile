@@ -1,18 +1,26 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.os.Handler;
+import java.util.concurrent.Executor;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class g60 implements lo7 {
+public final /* synthetic */ class g60 implements Executor {
 
     /* renamed from: a */
-    public static final g60 f20601a = new g60();
+    public final /* synthetic */ byte f20412a;
 
     /* renamed from: b */
-    public static final w64 f20602b = w64.m29346c("logRequest");
+    public final /* synthetic */ Handler f20413b;
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final void mo111a(Object obj, Object obj2) {
-        ((mo7) obj2).mo6960a(f20602b, ((k70) ((ne0) obj)).f36020a);
+    public /* synthetic */ g60(Handler handler, byte b) {
+        this.f20412a = b;
+        this.f20413b = handler;
+    }
+
+    @Override // java.util.concurrent.Executor
+    public final void execute(Runnable runnable) {
+        byte b = this.f20412a;
+        this.f20413b.post(runnable);
     }
 }

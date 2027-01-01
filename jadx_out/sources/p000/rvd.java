@@ -1,44 +1,43 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.p005tl.TL_stars;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class rvd implements lo7 {
+public final class rvd extends TLMethod {
+    public long allow_paid_stars;
+    public int duration;
+    public int flags;
+    public gub peer;
+    public TL_stars.StarsAmount price;
+    public long random_id;
+    public String slug;
 
-    /* renamed from: a */
-    public static final rvd f64634a = new rvd();
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return wnc.m31181a(inputSerializedData, i, z);
+    }
 
-    /* renamed from: b */
-    public static final w64 f64635b = new w64("durationMs", AbstractC1442pw.m22213p(eqb.m6864n(r8d.class, new q7d(1))));
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "payments.sendStarGiftOffer";
+    }
 
-    /* renamed from: c */
-    public static final w64 f64636c = new w64("imageSource", AbstractC1442pw.m22213p(eqb.m6864n(r8d.class, new q7d(2))));
-
-    /* renamed from: d */
-    public static final w64 f64637d = new w64("imageFormat", AbstractC1442pw.m22213p(eqb.m6864n(r8d.class, new q7d(3))));
-
-    /* renamed from: e */
-    public static final w64 f64638e = new w64("imageByteSize", AbstractC1442pw.m22213p(eqb.m6864n(r8d.class, new q7d(4))));
-
-    /* renamed from: f */
-    public static final w64 f64639f = new w64("imageWidth", AbstractC1442pw.m22213p(eqb.m6864n(r8d.class, new q7d(5))));
-
-    /* renamed from: g */
-    public static final w64 f64640g = new w64("imageHeight", AbstractC1442pw.m22213p(eqb.m6864n(r8d.class, new q7d(6))));
-
-    /* renamed from: h */
-    public static final w64 f64641h = new w64("rotationDegrees", AbstractC1442pw.m22213p(eqb.m6864n(r8d.class, new q7d(7))));
-
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final void mo111a(Object obj, Object obj2) {
-        lle lleVar = (lle) obj;
-        mo7 mo7Var = (mo7) obj2;
-        mo7Var.mo6960a(f64635b, lleVar.f39743a);
-        mo7Var.mo6960a(f64636c, lleVar.f39744b);
-        mo7Var.mo6960a(f64637d, lleVar.f39745c);
-        mo7Var.mo6960a(f64638e, lleVar.f39746d);
-        mo7Var.mo6960a(f64639f, lleVar.f39747e);
-        mo7Var.mo6960a(f64640g, lleVar.f39748f);
-        mo7Var.mo6960a(f64641h, lleVar.f39749g);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1883739327);
+        outputSerializedData.writeInt32(this.flags);
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeString(this.slug);
+        this.price.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.duration);
+        outputSerializedData.writeInt64(this.random_id);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeInt64(this.allow_paid_stars);
+        }
     }
 }

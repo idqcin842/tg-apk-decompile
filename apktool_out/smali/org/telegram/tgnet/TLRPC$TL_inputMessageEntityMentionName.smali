@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_inputMessageEntityMentionName;
 .super Lorg/telegram/tgnet/TLRPC$MessageEntity;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -21,7 +21,7 @@
 
 
 # instance fields
-.field public user_id:Lorg/telegram/tgnet/TLRPC$InputUser;
+.field public user_id:Lsxb;
 
 
 # direct methods
@@ -95,7 +95,7 @@
     move-result v0
 
     .line 17
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$InputUser;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$InputUser;
+    invoke-static {p1, v0, p2}, Lsxb;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lsxb;
 
     .line 18
     .line 19
@@ -103,7 +103,7 @@
     move-result-object p1
 
     .line 21
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMessageEntityMentionName;->user_id:Lorg/telegram/tgnet/TLRPC$InputUser;
+    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMessageEntityMentionName;->user_id:Lsxb;
 
     .line 22
     .line 23
@@ -162,7 +162,7 @@
     .line 15
     .line 16
     .line 17
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMessageEntityMentionName;->user_id:Lorg/telegram/tgnet/TLRPC$InputUser;
+    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMessageEntityMentionName;->user_id:Lsxb;
 
     .line 18
     .line 19

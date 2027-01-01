@@ -1,33 +1,18 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class jja {
-
-    /* renamed from: a */
-    public int f34338a;
-
-    /* renamed from: b */
-    public int f34339b;
-
-    /* renamed from: c */
-    public int[] f34340c = null;
-
-    /* renamed from: d */
-    public byte f34341d = 1;
-
-    /* renamed from: e */
-    public p8c f34342e;
-
-    /* renamed from: a */
-    public final int m13375a() {
-        int[] iArr = this.f34340c;
-        return iArr != null ? iArr[iArr.length - 1] : this.f34339b;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class jja extends ucb implements vp4 {
+    @Override // p000.xd0
+    public final ju2 create(Object obj, ju2 ju2Var) {
+        return new jja(2, ju2Var);
     }
 
-    /* renamed from: b */
-    public final int m13376b() {
-        int[] iArr = this.f34340c;
-        return iArr != null ? iArr[0] : this.f34338a;
+    @Override // p000.vp4
+    public final Object invoke(Object obj, Object obj2) {
+        jja jjaVar = (jja) create((uj4) obj, (ju2) obj2);
+        yse yseVar = yse.f90766a;
+        jjaVar.invokeSuspend(yseVar);
+        return yseVar;
     }
 }

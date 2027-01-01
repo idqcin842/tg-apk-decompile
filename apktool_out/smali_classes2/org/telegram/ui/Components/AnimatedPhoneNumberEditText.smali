@@ -1,36 +1,36 @@
 .class public Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;
-.super Lsc5;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lcf5;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
-.field public static final synthetic c2:I
+.field public static final synthetic f2:I
 
 
 # instance fields
-.field public final Q1:Ljava/util/ArrayList;
+.field public final T1:Ljava/util/ArrayList;
 
-.field public final R1:Ljava/util/ArrayList;
+.field public final U1:Ljava/util/ArrayList;
 
-.field public final S1:Landroid/text/TextPaint;
+.field public final V1:Landroid/text/TextPaint;
 
-.field public T1:Landroid/animation/ObjectAnimator;
+.field public W1:Landroid/animation/ObjectAnimator;
 
-.field public U1:F
+.field public X1:F
 
-.field public V1:Ljava/lang/String;
+.field public Y1:Ljava/lang/String;
 
-.field public final W1:Len;
+.field public final Z1:Lxn;
 
-.field public final X1:Ljava/util/ArrayList;
+.field public final a2:Ljava/util/ArrayList;
 
-.field public final Y1:Ljava/util/ArrayList;
+.field public final b2:Ljava/util/ArrayList;
 
-.field public Z1:Ljava/lang/Boolean;
+.field public c2:Ljava/lang/Boolean;
 
-.field public a2:Ljava/lang/String;
+.field public d2:Ljava/lang/String;
 
-.field public b2:Li67;
+.field public e2:Lp77;
 
 
 # direct methods
@@ -38,7 +38,7 @@
     .locals 1
 
     .line 1
-    invoke-direct {p0, p1}, Lsc5;-><init>(Landroid/content/Context;)V
+    invoke-direct {p0, p1}, Lcf5;-><init>(Landroid/content/Context;)V
 
     .line 2
     .line 3
@@ -52,7 +52,7 @@
     .line 7
     .line 8
     .line 9
-    iput-object p1, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->Q1:Ljava/util/ArrayList;
+    iput-object p1, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->T1:Ljava/util/ArrayList;
 
     .line 10
     .line 11
@@ -65,7 +65,7 @@
     .line 14
     .line 15
     .line 16
-    iput-object p1, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->R1:Ljava/util/ArrayList;
+    iput-object p1, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->U1:Ljava/util/ArrayList;
 
     .line 17
     .line 18
@@ -81,7 +81,7 @@
     .line 22
     .line 23
     .line 24
-    iput-object p1, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->S1:Landroid/text/TextPaint;
+    iput-object p1, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->V1:Landroid/text/TextPaint;
 
     .line 25
     .line 26
@@ -89,23 +89,23 @@
 
     .line 27
     .line 28
-    iput-object p1, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->V1:Ljava/lang/String;
+    iput-object p1, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->Y1:Ljava/lang/String;
 
     .line 29
     .line 30
-    new-instance p1, Len;
+    new-instance p1, Lxn;
 
     .line 31
     .line 32
     const/4 v0, 0x0
 
     .line 33
-    invoke-direct {p1, p0, v0}, Len;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {p1, p0, v0}, Lxn;-><init>(Ljava/lang/Object;B)V
 
     .line 34
     .line 35
     .line 36
-    iput-object p1, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->W1:Len;
+    iput-object p1, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->Z1:Lxn;
 
     .line 37
     .line 38
@@ -118,7 +118,7 @@
     .line 41
     .line 42
     .line 43
-    iput-object p1, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->X1:Ljava/util/ArrayList;
+    iput-object p1, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->a2:Ljava/util/ArrayList;
 
     .line 44
     .line 45
@@ -131,7 +131,7 @@
     .line 48
     .line 49
     .line 50
-    iput-object p1, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->Y1:Ljava/util/ArrayList;
+    iput-object p1, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->b2:Ljava/util/ArrayList;
 
     .line 51
     .line 52
@@ -144,7 +144,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->X1:Ljava/util/ArrayList;
+    iget-object v0, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->a2:Ljava/util/ArrayList;
 
     .line 2
     .line 3
@@ -190,7 +190,7 @@
     float-to-int p1, p1
 
     .line 23
-    iget-object p0, p0, Lsc5;->N1:Landroid/text/TextPaint;
+    iget-object p0, p0, Lcf5;->Q1:Landroid/text/TextPaint;
 
     .line 24
     .line 25
@@ -207,7 +207,7 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->X1:Ljava/util/ArrayList;
+    iget-object v0, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->a2:Ljava/util/ArrayList;
 
     .line 2
     .line 3
@@ -216,7 +216,7 @@
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->Y1:Ljava/util/ArrayList;
+    iget-object v0, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->b2:Ljava/util/ArrayList;
 
     .line 7
     .line 8
@@ -248,11 +248,11 @@
 
     .line 20
     .line 21
-    check-cast v3, Ldma;
+    check-cast v3, Ltma;
 
     .line 22
     .line 23
-    invoke-virtual {v3}, Ldma;->d()V
+    invoke-virtual {v3}, Ltma;->d()V
 
     .line 24
     .line 25
@@ -265,7 +265,7 @@
 
     .line 28
     .line 29
-    invoke-super {p0, p1}, Lsc5;->setHintText(Ljava/lang/String;)V
+    invoke-super {p0, p1}, Lcf5;->setHintText(Ljava/lang/String;)V
 
     .line 30
     .line 31
@@ -278,7 +278,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->a2:Ljava/lang/String;
+    iget-object p0, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->d2:Ljava/lang/String;
 
     .line 2
     .line 3
@@ -289,7 +289,7 @@
     .locals 0
 
     .line 1
-    iget p0, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->U1:F
+    iget p0, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->X1:F
 
     .line 2
     .line 3
@@ -320,15 +320,15 @@
 
     .line 10
     .line 11
-    iget-object v4, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->Z1:Ljava/lang/Boolean;
+    iget-object v4, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->c2:Ljava/lang/Boolean;
 
     .line 12
     .line 13
-    iget-object v5, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->X1:Ljava/util/ArrayList;
+    iget-object v5, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->a2:Ljava/util/ArrayList;
 
     .line 14
     .line 15
-    iget-object v6, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->Y1:Ljava/util/ArrayList;
+    iget-object v6, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->b2:Ljava/util/ArrayList;
 
     .line 16
     .line 17
@@ -391,11 +391,11 @@
 
     .line 43
     .line 44
-    check-cast v9, Ldma;
+    check-cast v9, Ltma;
 
     .line 45
     .line 46
-    invoke-virtual {v9}, Ldma;->d()V
+    invoke-virtual {v9}, Ltma;->d()V
 
     .line 47
     .line 48
@@ -417,7 +417,7 @@
     move-result-object v4
 
     .line 57
-    iput-object v4, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->Z1:Ljava/lang/Boolean;
+    iput-object v4, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->c2:Ljava/lang/Boolean;
 
     .line 58
     .line 59
@@ -449,7 +449,7 @@
 
     .line 71
     :cond_2
-    iget-object v8, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->a2:Ljava/lang/String;
+    iget-object v8, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->d2:Ljava/lang/String;
 
     .line 72
     .line 73
@@ -463,7 +463,7 @@
     .line 76
     .line 77
     :cond_3
-    iput-object v1, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->a2:Ljava/lang/String;
+    iput-object v1, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->d2:Ljava/lang/String;
 
     .line 78
     .line 79
@@ -476,7 +476,7 @@
     .line 82
     .line 83
     :cond_4
-    invoke-super/range {p0 .. p1}, Lsc5;->setHintText(Ljava/lang/String;)V
+    invoke-super/range {p0 .. p1}, Lcf5;->setHintText(Ljava/lang/String;)V
 
     .line 84
     .line 85
@@ -494,19 +494,19 @@
     move-result v4
 
     .line 92
-    new-instance v8, Li67;
+    new-instance v8, Lp77;
 
     .line 93
     .line 94
     const/4 v9, 0x5
 
     .line 95
-    invoke-direct {v8, v0, v3, v1, v9}, Li67;-><init>(Ljava/lang/Object;ZLjava/lang/Object;B)V
+    invoke-direct {v8, v0, v3, v1, v9}, Lp77;-><init>(Ljava/lang/Object;ZLjava/lang/Object;B)V
 
     .line 96
     .line 97
     .line 98
-    iget-object v1, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->b2:Li67;
+    iget-object v1, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->e2:Lp77;
 
     .line 99
     .line 100
@@ -550,7 +550,7 @@
 
     .line 116
     :goto_4
-    new-instance v12, Ldma;
+    new-instance v12, Ltma;
 
     .line 117
     .line 118
@@ -562,16 +562,16 @@
     move-result-object v13
 
     .line 122
-    iget-object v14, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->W1:Len;
+    iget-object v14, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->Z1:Lxn;
 
     .line 123
     .line 124
-    invoke-direct {v12, v13, v14}, Ldma;-><init>(Ljava/lang/Object;Lhg4;)V
+    invoke-direct {v12, v13, v14}, Ltma;-><init>(Ljava/lang/Object;Lai4;)V
 
     .line 125
     .line 126
     .line 127
-    new-instance v13, Lema;
+    new-instance v13, Luma;
 
     .line 128
     .line 129
@@ -582,7 +582,7 @@
     mul-float/2addr v1, v14
 
     .line 132
-    invoke-direct {v13, v1}, Lema;-><init>(F)V
+    invoke-direct {v13, v1}, Luma;-><init>(F)V
 
     .line 133
     .line 134
@@ -591,12 +591,12 @@
 
     .line 136
     .line 137
-    invoke-virtual {v13, v15}, Lema;->b(F)V
+    invoke-virtual {v13, v15}, Luma;->b(F)V
 
     .line 138
     .line 139
     .line 140
-    invoke-virtual {v13, v3}, Lema;->a(F)V
+    invoke-virtual {v13, v3}, Luma;->a(F)V
 
     .line 141
     .line 142
@@ -608,25 +608,25 @@
     float-to-double v9, v1
 
     .line 146
-    iput-wide v9, v13, Lema;->i:D
+    iput-wide v9, v13, Luma;->i:D
 
     .line 147
     .line 148
-    iput-object v13, v12, Ldma;->m:Lema;
+    iput-object v13, v12, Ltma;->m:Luma;
 
     .line 149
     .line 150
     mul-float/2addr v14, v11
 
     .line 151
-    iput v14, v12, Ldma;->b:F
+    iput v14, v12, Ltma;->b:F
 
     .line 152
     .line 153
     const/4 v1, 0x1
 
     .line 154
-    iput-boolean v1, v12, Ldma;->c:Z
+    iput-boolean v1, v12, Ltma;->c:Z
 
     .line 155
     .line 156
@@ -648,15 +648,15 @@
     .line 164
     .line 165
     .line 166
-    new-instance v1, Ln1;
+    new-instance v1, Lm1;
 
     .line 167
     .line 168
-    const/16 v3, 0xf
+    const/16 v3, 0x13
 
     .line 169
     .line 170
-    invoke-direct {v1, v12, v3}, Ln1;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v1, v12, v3}, Lm1;-><init>(Ljava/lang/Object;B)V
 
     .line 171
     .line 172
@@ -684,7 +684,7 @@
 
     .line 182
     .line 183
-    iput-object v8, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->b2:Li67;
+    iput-object v8, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->e2:Lp77;
 
     .line 184
     .line 185
@@ -722,7 +722,7 @@
 
     .line 4
     .line 5
-    iget-object v2, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->R1:Ljava/util/ArrayList;
+    iget-object v2, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->U1:Ljava/util/ArrayList;
 
     .line 6
     .line 7
@@ -730,7 +730,7 @@
 
     .line 8
     .line 9
-    iget-object v3, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->Q1:Ljava/util/ArrayList;
+    iget-object v3, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->T1:Ljava/util/ArrayList;
 
     .line 10
     .line 11
@@ -738,7 +738,7 @@
 
     .line 12
     .line 13
-    iget-object v4, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->V1:Ljava/lang/String;
+    iget-object v4, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->Y1:Ljava/lang/String;
 
     .line 14
     .line 15
@@ -754,7 +754,7 @@
 
     .line 20
     .line 21
-    iget-object v4, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->T1:Landroid/animation/ObjectAnimator;
+    iget-object v4, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->W1:Landroid/animation/ObjectAnimator;
 
     .line 22
     .line 23
@@ -770,7 +770,7 @@
     .line 27
     .line 28
     .line 29
-    iput-object v5, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->T1:Landroid/animation/ObjectAnimator;
+    iput-object v5, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->W1:Landroid/animation/ObjectAnimator;
 
     .line 30
     .line 31
@@ -790,7 +790,7 @@
     .line 38
     .line 39
     .line 40
-    iget-object v4, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->V1:Ljava/lang/String;
+    iget-object v4, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->Y1:Ljava/lang/String;
 
     .line 41
     .line 42
@@ -835,7 +835,7 @@
     const/4 v7, 0x0
 
     .line 59
-    iput v7, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->U1:F
+    iput v7, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->X1:F
 
     .line 60
     .line 61
@@ -876,7 +876,7 @@
 
     .line 78
     .line 79
-    iget-object v8, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->V1:Ljava/lang/String;
+    iget-object v8, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->Y1:Ljava/lang/String;
 
     .line 80
     .line 81
@@ -892,7 +892,7 @@
 
     .line 86
     .line 87
-    iget-object v8, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->V1:Ljava/lang/String;
+    iget-object v8, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->Y1:Ljava/lang/String;
 
     .line 88
     .line 89
@@ -958,7 +958,7 @@
 
     .line 118
     :cond_3
-    iget-object v10, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->S1:Landroid/text/TextPaint;
+    iget-object v10, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->V1:Landroid/text/TextPaint;
 
     .line 119
     .line 120
@@ -1115,7 +1115,7 @@
     move-result-object v2
 
     .line 191
-    iput-object v2, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->T1:Landroid/animation/ObjectAnimator;
+    iput-object v2, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->W1:Landroid/animation/ObjectAnimator;
 
     .line 192
     .line 193
@@ -1128,19 +1128,19 @@
     .line 196
     .line 197
     .line 198
-    iget-object v2, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->T1:Landroid/animation/ObjectAnimator;
+    iget-object v2, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->W1:Landroid/animation/ObjectAnimator;
 
     .line 199
     .line 200
-    new-instance v3, Lh0;
+    new-instance v3, Lg0;
 
     .line 201
     .line 202
-    const/16 v4, 0x8
+    const/16 v4, 0xa
 
     .line 203
     .line 204
-    invoke-direct {v3, v0, v4}, Lh0;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v3, v0, v4}, Lg0;-><init>(Ljava/lang/Object;B)V
 
     .line 205
     .line 206
@@ -1150,7 +1150,7 @@
     .line 208
     .line 209
     .line 210
-    iget-object v2, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->T1:Landroid/animation/ObjectAnimator;
+    iget-object v2, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->W1:Landroid/animation/ObjectAnimator;
 
     .line 211
     .line 212
@@ -1160,7 +1160,7 @@
     .line 214
     .line 215
     :cond_6
-    iput-object v1, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->V1:Ljava/lang/String;
+    iput-object v1, v0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->Y1:Ljava/lang/String;
 
     .line 216
     .line 217
@@ -1184,7 +1184,7 @@
     .locals 1
 
     .line 1
-    iget v0, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->U1:F
+    iget v0, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->X1:F
 
     .line 2
     .line 3
@@ -1200,7 +1200,7 @@
 
     .line 8
     :cond_0
-    iput p1, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->U1:F
+    iput p1, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->X1:F
 
     .line 9
     .line 10
@@ -1216,12 +1216,12 @@
     .locals 0
 
     .line 1
-    invoke-super {p0, p1}, Lkp3;->setTextColor(I)V
+    invoke-super {p0, p1}, Lyq3;->setTextColor(I)V
 
     .line 2
     .line 3
     .line 4
-    iget-object p0, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->S1:Landroid/text/TextPaint;
+    iget-object p0, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->V1:Landroid/text/TextPaint;
 
     .line 5
     .line 6
@@ -1237,7 +1237,7 @@
     .locals 1
 
     .line 1
-    invoke-super {p0, p1, p2}, Lsc5;->setTextSize(IF)V
+    invoke-super {p0, p1, p2}, Lcf5;->setTextSize(IF)V
 
     .line 2
     .line 3
@@ -1266,7 +1266,7 @@
     move-result p1
 
     .line 16
-    iget-object p0, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->S1:Landroid/text/TextPaint;
+    iget-object p0, p0, Lorg/telegram/ui/Components/AnimatedPhoneNumberEditText;->V1:Landroid/text/TextPaint;
 
     .line 17
     .line 18

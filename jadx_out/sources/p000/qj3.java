@@ -1,23 +1,21 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public interface qj3 {
+public final class qj3 {
+
     /* renamed from: a */
-    void mo22713a(String str, String str2);
+    public final String f63142a;
 
-    /* renamed from: e */
-    void mo22716e(String[] strArr, float[] fArr, int i);
+    /* renamed from: b */
+    public final int[] f63143b;
 
-    /* renamed from: f */
-    void mo22717f(float f);
+    /* renamed from: c */
+    public final int f63144c;
 
-    /* renamed from: g */
-    void mo22718g(String str);
-
-    /* renamed from: i */
-    void mo22719i(int i, String str);
-
-    /* renamed from: k */
-    void mo22721k(String str);
+    public qj3(int i, String str, int[] iArr) {
+        this.f63142a = str;
+        this.f63143b = iArr;
+        this.f63144c = i;
+    }
 }

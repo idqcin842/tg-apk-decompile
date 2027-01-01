@@ -1,212 +1,192 @@
 package p000;
 
-import android.content.res.ColorStateList;
-import android.graphics.Canvas;
-import android.graphics.ColorFilter;
-import android.graphics.PorterDuff;
-import android.graphics.Rect;
-import android.graphics.Region;
-import android.graphics.drawable.Drawable;
+import android.app.Activity;
+import android.net.Uri;
+import android.os.Build;
+import android.view.ViewPropertyAnimator;
+import android.widget.FrameLayout;
+import android.widget.ImageView;
+import java.io.File;
+import org.telegram.messenger.Utilities;
+import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class gn3 extends Drawable implements Drawable.Callback {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class gn3 extends ImageView {
 
     /* renamed from: a */
-    public Drawable f24515a;
+    public int f23211a;
 
     /* renamed from: b */
-    public boolean f24516b;
+    public FrameLayout f23212b;
+
+    /* renamed from: c */
+    public boolean f23213c;
+
+    /* renamed from: d */
+    public boolean f23214d;
+
+    /* renamed from: e */
+    public boolean f23215e;
+
+    /* renamed from: f */
+    public qf2 f23216f;
+
+    /* renamed from: h */
+    public b7b f23217h;
+
+    /* renamed from: n */
+    public fn3 f23218n;
+
+    /* renamed from: r */
+    public d5b f23219r;
+
+    /* renamed from: s */
+    public dn3 f23220s;
+
+    /* renamed from: w */
+    public Uri f23221w;
+
+    /* renamed from: x */
+    public boolean f23222x;
+
+    /* renamed from: y */
+    public boolean f23223y;
 
     /* renamed from: a */
-    public final void m9704a(Canvas canvas) {
-        this.f24515a.draw(canvas);
+    public final void m9039a() {
+        b7b b7bVar = this.f23217h;
+        int i = Build.VERSION.SDK_INT;
+        if ((i <= 28 || uy0.f76836b) && getContext().checkSelfPermission("android.permission.WRITE_EXTERNAL_STORAGE") != 0) {
+            Activity m8851X = AbstractC0361gm.m8851X(getContext());
+            if (m8851X != null) {
+                m8851X.requestPermissions(new String[]{"android.permission.WRITE_EXTERNAL_STORAGE"}, xm7.f86805w1);
+                return;
+            }
+            return;
+        }
+        if (this.f23213c || this.f23219r == null) {
+            return;
+        }
+        if (this.f23221w != null) {
+            if (i >= 30) {
+                getContext().getContentResolver().delete(this.f23221w, null);
+                this.f23221w = null;
+            } else if (i < 29) {
+                try {
+                    new File(this.f23221w.toString()).delete();
+                } catch (Exception e) {
+                    u94.m28732g(e);
+                }
+                this.f23221w = null;
+            }
+        }
+        this.f23213c = true;
+        fn3 fn3Var = this.f23218n;
+        if (fn3Var != null) {
+            fn3Var.m7284a();
+            this.f23218n = null;
+        }
+        dn3 dn3Var = this.f23220s;
+        if (dn3Var != null) {
+            dn3Var.m5088a(true);
+            this.f23220s = null;
+        }
+        if (b7bVar != null) {
+            this.f23215e = true;
+            b7bVar.mo153a(new an3(this, (byte) 0));
+        }
+        m9042d();
+        if (b7bVar == null) {
+            m9040b();
+        }
     }
 
     /* renamed from: b */
-    public final void m9705b(float f, float f2) {
-        this.f24515a.setHotspot(f, f2);
+    public final void m9040b() {
+        d5b d5bVar;
+        if (!this.f23215e || (d5bVar = this.f23219r) == null) {
+            return;
+        }
+        byte b = 0;
+        this.f23215e = false;
+        byte b2 = 1;
+        if (d5bVar.m4472D()) {
+            this.f23214d = true;
+            fn3 fn3Var = new fn3(getContext());
+            this.f23218n = fn3Var;
+            fn3Var.setOnCancelListener(new an3(this, (byte) 1));
+            this.f23212b.addView(this.f23218n);
+            File m8966t0 = AbstractC0361gm.m8966t0(false);
+            this.f23220s = new dn3(this.f23211a, this.f23219r, m8966t0, new bn3(this, m8966t0, b), new cn3(this, (byte) 0), new an3(this, (byte) 2));
+        } else {
+            this.f23214d = false;
+            File m8956r0 = AbstractC0361gm.m8956r0("png", false);
+            if (m8956r0 == null) {
+                this.f23218n.m7285b(R.raw.error, 3500, x96.m31734N0("UnknownError"));
+                this.f23213c = false;
+                m9042d();
+                return;
+            }
+            Utilities.f52015i.m31119b(new bn3(this, m8956r0, b2));
+        }
+        m9042d();
     }
 
     /* renamed from: c */
-    public final void m9706c(int i, int i2, int i3, int i4) {
-        this.f24515a.setHotspotBounds(i, i2, i3, i4);
+    public final void m9041c(String str) {
+        fn3 fn3Var = this.f23218n;
+        if (fn3Var != null) {
+            fn3Var.m7284a();
+            this.f23218n = null;
+        }
+        fn3 fn3Var2 = new fn3(getContext());
+        this.f23218n = fn3Var2;
+        fn3Var2.m7285b(R.raw.error, 3500, str);
+        this.f23212b.addView(this.f23218n);
     }
 
     /* renamed from: d */
-    public final boolean m9707d(boolean z, boolean z2) {
-        return super.setVisible(z, z2) || this.f24515a.setVisible(z, z2);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void draw(Canvas canvas) {
-        if (this.f24516b) {
-            m9704a(canvas);
+    public final void m9042d() {
+        boolean z = this.f23222x;
+        boolean z2 = this.f23213c;
+        boolean z3 = false;
+        if (z != (z2 && !this.f23214d)) {
+            boolean z4 = z2 && !this.f23214d;
+            this.f23222x = z4;
+            if (z4) {
+                AbstractC0361gm.m8825R3(this, this.f23216f);
+            } else {
+                AbstractC0361gm.m8820Q3(this, R.drawable.media_download);
+            }
+        }
+        if (this.f23223y != (this.f23213c && this.f23214d)) {
+            clearAnimation();
+            ViewPropertyAnimator animate = animate();
+            if (this.f23213c && this.f23214d) {
+                z3 = true;
+            }
+            this.f23223y = z3;
+            animate.alpha(z3 ? 0.4f : 1.0f).start();
         }
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final int getChangingConfigurations() {
-        return this.f24515a.getChangingConfigurations();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final Drawable getCurrent() {
-        return this.f24515a.getCurrent();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getIntrinsicHeight() {
-        return this.f24515a.getIntrinsicHeight();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getIntrinsicWidth() {
-        return this.f24515a.getIntrinsicWidth();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getMinimumHeight() {
-        return this.f24515a.getMinimumHeight();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getMinimumWidth() {
-        return this.f24515a.getMinimumWidth();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getOpacity() {
-        return this.f24515a.getOpacity();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final boolean getPadding(Rect rect) {
-        return this.f24515a.getPadding(rect);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int[] getState() {
-        return this.f24515a.getState();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final Region getTransparentRegion() {
-        return this.f24515a.getTransparentRegion();
-    }
-
-    @Override // android.graphics.drawable.Drawable.Callback
-    public final void invalidateDrawable(Drawable drawable) {
-        invalidateSelf();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final boolean isAutoMirrored() {
-        return this.f24515a.isAutoMirrored();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final boolean isStateful() {
-        return this.f24515a.isStateful();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void jumpToCurrentState() {
-        this.f24515a.jumpToCurrentState();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void onBoundsChange(Rect rect) {
-        this.f24515a.setBounds(rect);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final boolean onLevelChange(int i) {
-        return this.f24515a.setLevel(i);
-    }
-
-    @Override // android.graphics.drawable.Drawable.Callback
-    public final void scheduleDrawable(Drawable drawable, Runnable runnable, long j) {
-        scheduleSelf(runnable, j);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setAlpha(int i) {
-        this.f24515a.setAlpha(i);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setAutoMirrored(boolean z) {
-        this.f24515a.setAutoMirrored(z);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setChangingConfigurations(int i) {
-        this.f24515a.setChangingConfigurations(i);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setColorFilter(ColorFilter colorFilter) {
-        this.f24515a.setColorFilter(colorFilter);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setDither(boolean z) {
-        this.f24515a.setDither(z);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setFilterBitmap(boolean z) {
-        this.f24515a.setFilterBitmap(z);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setHotspot(float f, float f2) {
-        if (this.f24516b) {
-            m9705b(f, f2);
+    public void setEntry(d5b d5bVar) {
+        this.f23221w = null;
+        this.f23219r = d5bVar;
+        dn3 dn3Var = this.f23220s;
+        if (dn3Var != null) {
+            dn3Var.m5088a(true);
+            this.f23220s = null;
         }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setHotspotBounds(int i, int i2, int i3, int i4) {
-        if (this.f24516b) {
-            m9706c(i, i2, i3, i4);
+        fn3 fn3Var = this.f23218n;
+        if (fn3Var != null) {
+            fn3Var.m7284a();
+            this.f23218n = null;
         }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final boolean setState(int[] iArr) {
-        if (this.f24516b) {
-            return this.f24515a.setState(iArr);
+        if (d5bVar == null) {
+            this.f23213c = false;
+            m9042d();
         }
-        return false;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setTint(int i) {
-        this.f24515a.setTint(i);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setTintList(ColorStateList colorStateList) {
-        this.f24515a.setTintList(colorStateList);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setTintMode(PorterDuff.Mode mode) {
-        this.f24515a.setTintMode(mode);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final boolean setVisible(boolean z, boolean z2) {
-        if (this.f24516b) {
-            return m9707d(z, z2);
-        }
-        return false;
-    }
-
-    @Override // android.graphics.drawable.Drawable.Callback
-    public final void unscheduleDrawable(Drawable drawable, Runnable runnable) {
-        unscheduleSelf(runnable);
     }
 }

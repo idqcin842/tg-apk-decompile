@@ -1,69 +1,80 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.drawable.Drawable;
-import android.view.View;
-import org.telegram.p006ui.Components.EditTextBoldCursor;
-import org.telegram.tgnet.TLObject;
+import android.content.ComponentName;
+import android.content.Intent;
+import android.content.ServiceConnection;
+import android.os.Bundle;
+import android.os.IBinder;
+import android.os.IInterface;
+import android.os.Parcel;
+import android.util.Log;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class xt9 extends EditTextBoldCursor {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class xt9 implements ServiceConnection {
 
-    /* renamed from: N1 */
-    public final C1505rl f84825N1;
+    /* renamed from: a */
+    public ak5 f87463a;
 
-    /* renamed from: O1 */
-    public int f84826O1;
+    /* renamed from: b */
+    public final /* synthetic */ yt9 f87464b;
 
-    /* renamed from: P1 */
-    public final C1546sn f84827P1;
-
-    /* renamed from: Q1 */
-    public final /* synthetic */ ckb f84828Q1;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public xt9(Context context, ckb ckbVar) {
-        super(context);
-        this.f84828Q1 = ckbVar;
-        this.f84825N1 = new C1505rl(this);
-        C1546sn c1546sn = new C1546sn(false, true, true);
-        this.f84827P1 = c1546sn;
-        c1546sn.m24833n(0.2f, 160L, d03.f10810h);
-        c1546sn.m24842w(AbstractC1097nl.m16645M(15.33f));
-        c1546sn.setCallback(this);
-        c1546sn.f67128b = 5;
+    public xt9(yt9 yt9Var) {
+        this.f87464b = yt9Var;
     }
 
-    @Override // android.view.View
-    public final void dispatchDraw(Canvas canvas) {
-        super.dispatchDraw(canvas);
-        int m23639a = this.f84825N1.m23639a(gkb.m9653w0(this.f84826O1 < 0 ? gkb.f24029p7 : gkb.f23415P5, this.f84828Q1), false);
-        C1546sn c1546sn = this.f84827P1;
-        c1546sn.m24840u(m23639a);
-        c1546sn.setBounds(getScrollX(), 0, getWidth() + getScrollX(), getHeight());
-        c1546sn.draw(canvas);
+    /* renamed from: a */
+    public final boolean m32313a() {
+        return this.f87463a != null;
     }
 
-    @Override // org.telegram.p006ui.Components.EditTextBoldCursor, android.widget.TextView, android.view.View
-    public final void onMeasure(int i, int i2) {
-        super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(36.0f), TLObject.FLAG_30));
-    }
-
-    @Override // org.telegram.p006ui.Components.EditTextBoldCursor, p000.kp3, android.widget.TextView
-    public final void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
-        super.onTextChanged(charSequence, i, i2, i3);
-        C1546sn c1546sn = this.f84827P1;
-        if (c1546sn != null) {
-            this.f84826O1 = 12 - charSequence.length();
-            c1546sn.m24821a();
-            c1546sn.m24839t(this.f84826O1 > 4 ? "" : String.valueOf(this.f84826O1), true, true);
+    /* renamed from: b */
+    public final boolean m32314b(Intent intent, Bundle bundle) {
+        ak5 ak5Var = this.f87463a;
+        if (ak5Var != null) {
+            yj5 yj5Var = (yj5) ak5Var;
+            Parcel obtain = Parcel.obtain();
+            obtain.writeInterfaceToken("com.google.android.search.verification.api.ISearchActionVerificationService");
+            int i = ei2.f15487a;
+            if (intent == null) {
+                obtain.writeInt(0);
+            } else {
+                obtain.writeInt(1);
+                intent.writeToParcel(obtain, 0);
+            }
+            obtain.writeInt(1);
+            bundle.writeToParcel(obtain, 0);
+            Parcel m33028a = yj5Var.m33028a(obtain, 1);
+            boolean z = m33028a.readInt() != 0;
+            m33028a.recycle();
+            if (z) {
+                return true;
+            }
         }
+        return false;
     }
 
-    @Override // android.widget.TextView, android.view.View
-    public final boolean verifyDrawable(Drawable drawable) {
-        return drawable == this.f84827P1 || super.verifyDrawable(drawable);
+    @Override // android.content.ServiceConnection
+    public final void onServiceConnected(ComponentName componentName, IBinder iBinder) {
+        ak5 yj5Var;
+        if (this.f87464b.f90831a) {
+            Log.d("SAVerificationClientS", "onServiceConnected");
+        }
+        int i = zj5.f93521a;
+        if (iBinder == null) {
+            yj5Var = null;
+        } else {
+            IInterface queryLocalInterface = iBinder.queryLocalInterface("com.google.android.search.verification.api.ISearchActionVerificationService");
+            yj5Var = queryLocalInterface instanceof ak5 ? (ak5) queryLocalInterface : new yj5(iBinder);
+        }
+        this.f87463a = yj5Var;
+    }
+
+    @Override // android.content.ServiceConnection
+    public final void onServiceDisconnected(ComponentName componentName) {
+        this.f87463a = null;
+        if (this.f87464b.f90831a) {
+            Log.d("SAVerificationClientS", "onServiceDisconnected");
+        }
     }
 }

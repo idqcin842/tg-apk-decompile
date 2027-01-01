@@ -1,45 +1,47 @@
 package p000;
 
-import java.util.ArrayList;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import android.graphics.Canvas;
+import android.view.View;
+import org.telegram.messenger.Utilities;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class z9a implements dh3 {
+public final class z9a {
 
     /* renamed from: a */
-    public final /* synthetic */ saa f89680a;
+    public final RunnableC1791zd f92858a;
 
-    public z9a(saa saaVar) {
-        this.f89680a = saaVar;
+    /* renamed from: b */
+    public final long f92859b;
+
+    /* renamed from: c */
+    public final float f92860c;
+
+    /* renamed from: d */
+    public final float f92861d;
+
+    /* renamed from: e */
+    public final float f92862e;
+
+    public z9a(View view) {
+        RunnableC1791zd runnableC1791zd = new RunnableC1791zd(view, (byte) 5);
+        this.f92859b = System.currentTimeMillis();
+        this.f92858a = runnableC1791zd;
+        ppf ppfVar = Utilities.f52009c;
+        this.f92860c = AbstractC0361gm.m8848W1(5.0f, 9.0f, Utilities.m19086l(ppfVar.nextFloat()));
+        this.f92861d = AbstractC0361gm.m8848W1(2.5f, 5.0f, Utilities.m19086l(ppfVar.nextFloat()));
+        this.f92862e = AbstractC0361gm.m8848W1(2.5f, 5.2f, Utilities.m19086l(ppfVar.nextFloat()));
     }
 
-    @Override // p000.dh3
     /* renamed from: a */
-    public final void mo5620a(zd6 zd6Var, ArrayList arrayList) {
-        int i = 0;
-        while (i < arrayList.size()) {
-            TLObject tLObject = ((eh3) arrayList.get(i)).f15476a;
-            if ((tLObject instanceof TLRPC.Chat) && !ha2.m10329B((TLRPC.Chat) tLObject)) {
-                arrayList.remove(i);
-                i--;
-            }
-            i++;
+    public final void m33924a(Canvas canvas, float f) {
+        float currentTimeMillis = (System.currentTimeMillis() - this.f92859b) / 1000.0f;
+        canvas.translate(0.0f, 0.0f);
+        canvas.rotate(((float) Math.sin(this.f92860c * currentTimeMillis * 3.141592653589793d)) * 1.0f * f);
+        canvas.translate(((float) Math.cos(this.f92861d * currentTimeMillis * 3.141592653589793d)) * AbstractC0361gm.m8796M(0.5f) * f, ((float) Math.sin(currentTimeMillis * this.f92862e * 3.141592653589793d)) * AbstractC0361gm.m8796M(0.5f) * f);
+        canvas.translate(-0.0f, -0.0f);
+        if (f > 0.0f) {
+            this.f92858a.run();
         }
-        saa saaVar = this.f89680a;
-        saaVar.f65975v2 = arrayList;
-        for (int i2 = 0; i2 < saaVar.f65975v2.size(); i2++) {
-            eh3 eh3Var = (eh3) saaVar.f65975v2.get(i2);
-            TLObject tLObject2 = eh3Var.f15476a;
-            if (tLObject2 instanceof TLRPC.User) {
-                d97.m5125s1(saaVar.f40343a).m5347j4((TLRPC.User) eh3Var.f15476a, true, false);
-            } else if (tLObject2 instanceof TLRPC.Chat) {
-                d97.m5125s1(saaVar.f40343a).m5298b4((TLRPC.Chat) eh3Var.f15476a, true);
-            } else if (tLObject2 instanceof TLRPC.EncryptedChat) {
-                d97.m5125s1(saaVar.f40343a).m5328g4((TLRPC.EncryptedChat) eh3Var.f15476a, true);
-            }
-        }
-        saaVar.f65904D1.mo2207f();
     }
 }

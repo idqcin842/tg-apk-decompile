@@ -1,18 +1,17 @@
 .class public final Lwd7;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lzb7;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:I
+.field public final a:Landroid/util/SparseArray;
+
+.field public b:Lqu3;
 
 
 # direct methods
 .method public constructor <init>(I)V
-    .locals 0
+    .locals 1
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -20,139 +19,101 @@
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Lwd7;->a:I
+    new-instance v0, Landroid/util/SparseArray;
 
     .line 5
     .line 6
+    invoke-direct {v0, p1}, Landroid/util/SparseArray;-><init>(I)V
+
+    .line 7
+    .line 8
+    .line 9
+    iput-object v0, p0, Lwd7;->a:Landroid/util/SparseArray;
+
+    .line 10
+    .line 11
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Luj4;
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return-object p0
-.end method
-
-.method public final b(Lip6;)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public final c()[B
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return-object p0
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
+.method public final a(Lqu3;II)V
     .locals 3
 
     .line 1
-    const/4 v0, 0x1
+    invoke-virtual {p1, p2}, Lqu3;->a(I)I
 
     .line 2
-    if-ne p0, p1, :cond_0
-
     .line 3
     .line 4
-    return v0
+    move-result v0
 
     .line 5
-    :cond_0
-    instance-of v1, p1, Lwd7;
+    iget-object p0, p0, Lwd7;->a:Landroid/util/SparseArray;
 
     .line 6
     .line 7
-    const/4 v2, 0x0
+    invoke-virtual {p0, v0}, Landroid/util/SparseArray;->get(I)Ljava/lang/Object;
 
     .line 8
-    if-nez v1, :cond_1
-
     .line 9
     .line 10
-    return v2
+    move-result-object v0
 
     .line 11
-    :cond_1
-    check-cast p1, Lwd7;
+    check-cast v0, Lwd7;
 
     .line 12
     .line 13
-    iget p0, p0, Lwd7;->a:I
+    const/4 v1, 0x1
 
     .line 14
+    if-nez v0, :cond_0
+
     .line 15
-    iget p1, p1, Lwd7;->a:I
-
     .line 16
-    .line 17
-    if-ne p0, p1, :cond_2
+    new-instance v0, Lwd7;
 
+    .line 17
     .line 18
+    invoke-direct {v0, v1}, Lwd7;-><init>(I)V
+
     .line 19
-    return v0
-
     .line 20
-    :cond_2
-    return v2
-.end method
+    .line 21
+    invoke-virtual {p1, p2}, Lqu3;->a(I)I
 
-.method public final hashCode()I
-    .locals 0
+    .line 22
+    .line 23
+    .line 24
+    move-result v2
 
-    .line 1
-    iget p0, p0, Lwd7;->a:I
+    .line 25
+    invoke-virtual {p0, v2, v0}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
-    .line 2
-    .line 3
-    return p0
-.end method
+    .line 26
+    .line 27
+    .line 28
+    :cond_0
+    if-le p3, p2, :cond_1
 
-.method public final toString()Ljava/lang/String;
-    .locals 2
+    .line 29
+    .line 30
+    add-int/2addr p2, v1
 
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    .line 31
+    invoke-virtual {v0, p1, p2, p3}, Lwd7;->a(Lqu3;II)V
 
-    .line 2
-    .line 3
-    const-string v1, "Mp4AlternateGroup: "
+    .line 32
+    .line 33
+    .line 34
+    return-void
 
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    .line 35
+    :cond_1
+    iput-object p1, v0, Lwd7;->b:Lqu3;
 
-    .line 6
-    .line 7
-    .line 8
-    iget p0, p0, Lwd7;->a:I
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object p0
-
-    .line 17
-    return-object p0
+    .line 36
+    .line 37
+    return-void
 .end method

@@ -1,30 +1,43 @@
 package p000;
 
-import android.text.InputFilter;
-import android.text.Spanned;
+import java.io.IOException;
+import java.util.Locale;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public abstract class ii2 implements InputFilter {
-
-    /* renamed from: a */
-    public final short f30095a;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public ii2(int i) {
-        this.f30095a = i;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ii2 extends IOException {
+    /* JADX WARN: Illegal instructions before constructor call */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public ii2(int i, int i2) {
+        super(r0.toString());
+        StringBuilder sb = new StringBuilder(xm7.f86770r1);
+        sb.append("CodedOutputStream was writing to a flat byte array and ran out of space (pos ");
+        sb.append(i);
+        sb.append(" limit ");
+        sb.append(i2);
+        sb.append(").");
     }
 
-    @Override // android.text.InputFilter
-    public CharSequence filter(CharSequence charSequence, int i, int i2, Spanned spanned, int i3, int i4) {
-        int codePointCount = this.f30095a - (Character.codePointCount(spanned, 0, spanned.length()) - Character.codePointCount(spanned, i3, i4));
-        if (codePointCount <= 0) {
-            return "";
-        }
-        if (codePointCount >= Character.codePointCount(charSequence, i, i2)) {
-            return null;
-        }
-        int i5 = codePointCount + i;
-        return (Character.isHighSurrogate(charSequence.charAt(i5 + (-1))) && (i5 = i5 + (-1)) == i) ? "" : charSequence.subSequence(i, i5);
+    public /* synthetic */ ii2(IndexOutOfBoundsException indexOutOfBoundsException) {
+        super("CodedOutputStream was writing to a flat byte array and ran out of space.", indexOutOfBoundsException);
+    }
+
+    /* JADX WARN: Illegal instructions before constructor call */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public ii2(long j, long j2, int i, IndexOutOfBoundsException indexOutOfBoundsException) {
+        super("CodedOutputStream was writing to a flat byte array and ran out of space.: ".concat(r3.toString()), indexOutOfBoundsException);
+        Locale locale = Locale.US;
+        StringBuilder m27898n = tj8.m27898n(j, "Pos: ", ", limit: ");
+        m27898n.append(j2);
+        m27898n.append(", len: ");
+        m27898n.append(i);
+    }
+
+    public ii2(String str, IndexOutOfBoundsException indexOutOfBoundsException) {
+        super("CodedOutputStream was writing to a flat byte array and ran out of space.: ".concat(str), indexOutOfBoundsException);
     }
 }

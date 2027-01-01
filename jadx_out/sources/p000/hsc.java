@@ -1,26 +1,27 @@
 package p000;
 
-import android.graphics.Bitmap;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class hsc {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public abstract class hsc extends TLObject {
+    public n6c current_algo;
+    public String email_unconfirmed_pattern;
+    public boolean has_password;
+    public boolean has_recovery;
+    public boolean has_secure_values;
+    public String hint;
+    public String login_email_pattern;
+    public n6c new_algo;
+    public mbc new_secure_algo;
+    public int pending_reset_date;
+    public byte[] secure_random;
+    public byte[] srp_B;
+    public long srp_id;
 
     /* renamed from: a */
-    public Bitmap f28105a;
-
-    /* renamed from: b */
-    public Bitmap f28106b;
-
-    /* renamed from: c */
-    public int f28107c;
-
-    /* renamed from: d */
-    public int f28108d;
-
-    /* renamed from: e */
-    public int f28109e;
-
-    /* renamed from: f */
-    public boolean f28110f;
+    public static hsc m10984a(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (hsc) TLObject.TLdeserialize("account.Password", i != -1787080453 ? i != 408623183 ? null : new lsc() : new ksc(), inputSerializedData, i, z);
+    }
 }

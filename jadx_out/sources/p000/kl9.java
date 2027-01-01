@@ -1,73 +1,126 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.RectF;
-import android.widget.FrameLayout;
+import android.hardware.camera2.CameraDevice;
+import android.os.HandlerThread;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class kl9 extends FrameLayout {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class kl9 extends CameraDevice.StateCallback {
 
     /* renamed from: a */
-    public final Paint f37137a;
+    public final CameraDevice.StateCallback f37892a;
 
     /* renamed from: b */
-    public final rn8 f37138b;
+    public final boolean f37893b;
 
     /* renamed from: c */
-    public final RectF f37139c;
+    public boolean f37894c;
 
     /* renamed from: d */
-    public final float f37140d;
+    public boolean f37895d;
 
     /* renamed from: e */
-    public float f37141e;
+    public boolean f37896e;
 
-    public kl9(Context context) {
-        super(context);
-        Paint paint = new Paint(1);
-        this.f37137a = paint;
-        rn8 rn8Var = new rn8(this, (byte) 1);
-        this.f37138b = rn8Var;
-        this.f37139c = new RectF();
-        this.f37140d = (AbstractC1097nl.m16645M(3.0f) * 0.5f) + AbstractC1097nl.m16645M(5.0f);
-        m14228a(paint, 0.2f);
-        m14228a(rn8Var, 1.0f);
-        setWillNotDraw(false);
+    /* renamed from: f */
+    public final /* synthetic */ ll9 f37897f;
+
+    public kl9(ll9 ll9Var, CameraDevice.StateCallback stateCallback, boolean z) {
+        this.f37897f = ll9Var;
+        this.f37892a = stateCallback;
+        this.f37893b = z;
+        ll9Var.f40838A0++;
     }
 
     /* renamed from: a */
-    public static void m14228a(Paint paint, float f) {
-        paint.setColor(-1);
-        paint.setAlpha(Math.round(f * 255.0f));
-        paint.setStyle(Paint.Style.STROKE);
-        paint.setStrokeWidth(AbstractC1097nl.m16645M(3.0f));
-        paint.setStrokeCap(Paint.Cap.ROUND);
+    public final void m14565a() {
+        boolean z = this.f37893b;
+        ll9 ll9Var = this.f37897f;
+        if (z) {
+            if (ll9Var.f40969z0 == this) {
+                ll9Var.f40969z0 = null;
+            }
+        } else if (ll9Var.f40966y0 == this) {
+            ll9Var.f40966y0 = null;
+        }
     }
 
-    @Override // android.view.ViewGroup, android.view.View
-    public final void dispatchDraw(Canvas canvas) {
-        super.dispatchDraw(canvas);
-        float width = getWidth();
-        float f = this.f37140d;
-        RectF rectF = this.f37139c;
-        rectF.set(f, f, width - f, getHeight() - f);
-        canvas.drawOval(rectF, this.f37137a);
-        canvas.drawArc(rectF, -90.0f, this.f37141e * 360.0f, false, this.f37138b);
+    /* renamed from: b */
+    public final boolean m14566b() {
+        if (this.f37897f.f40963x0) {
+            return false;
+        }
+        boolean z = this.f37893b;
+        ll9 ll9Var = this.f37897f;
+        return (z ? ll9Var.f40969z0 : ll9Var.f40966y0) == this;
     }
 
-    public Paint getPaint() {
-        return this.f37138b;
-    }
-
-    public void setProgress(float f) {
-        float max = Math.max(0.0f, Math.min(1.0f, f));
-        if (this.f37141e == max) {
+    /* renamed from: c */
+    public final void m14567c() {
+        if (this.f37894c) {
             return;
         }
-        this.f37141e = max;
-        invalidate();
+        this.f37894c = true;
+        ll9 ll9Var = this.f37897f;
+        int i = ll9Var.f40838A0 - 1;
+        ll9Var.f40838A0 = i;
+        HandlerThread handlerThread = ll9Var.f40841B0;
+        if (i > 0 || handlerThread == null) {
+            return;
+        }
+        ll9Var.f40841B0 = null;
+        ll9Var.f40920j.m18693b("camera open results settled after release; quitting thread");
+        handlerThread.quitSafely();
+    }
+
+    @Override // android.hardware.camera2.CameraDevice.StateCallback
+    public final void onClosed(CameraDevice cameraDevice) {
+        if (!this.f37896e || this.f37897f.f40963x0) {
+            return;
+        }
+        this.f37892a.onClosed(cameraDevice);
+    }
+
+    @Override // android.hardware.camera2.CameraDevice.StateCallback
+    public final void onDisconnected(CameraDevice cameraDevice) {
+        boolean m14566b = m14566b();
+        m14567c();
+        if (this.f37897f.f40963x0 || !(this.f37895d || m14566b)) {
+            cameraDevice.close();
+            return;
+        }
+        m14565a();
+        this.f37896e = true;
+        this.f37892a.onDisconnected(cameraDevice);
+    }
+
+    @Override // android.hardware.camera2.CameraDevice.StateCallback
+    public final void onError(CameraDevice cameraDevice, int i) {
+        boolean m14566b = m14566b();
+        m14567c();
+        if (!this.f37897f.f40963x0 && (this.f37895d || m14566b)) {
+            m14565a();
+            this.f37896e = true;
+            this.f37892a.onError(cameraDevice, i);
+            return;
+        }
+        this.f37897f.f40920j.m18693b("stale camera error ignored: id=" + cameraDevice.getId() + ", error=" + ll9.m15663e(i) + ", warm=" + this.f37893b);
+        cameraDevice.close();
+    }
+
+    @Override // android.hardware.camera2.CameraDevice.StateCallback
+    public final void onOpened(CameraDevice cameraDevice) {
+        boolean m14566b = m14566b();
+        m14565a();
+        m14567c();
+        if (m14566b) {
+            this.f37895d = true;
+            this.f37896e = true;
+            this.f37897f.f40957v0.add(cameraDevice);
+            this.f37892a.onOpened(cameraDevice);
+            return;
+        }
+        this.f37897f.f40920j.m18693b("stale camera open closed: id=" + cameraDevice.getId() + ", warm=" + this.f37893b + ", released=" + this.f37897f.f40963x0);
+        cameraDevice.close();
     }
 }

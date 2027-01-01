@@ -1,73 +1,62 @@
 .class public final Lvh0;
-.super La2;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final e:Ljava/lang/Thread;
-
-.field public final f:Le04;
+.field public final a:Lvj5;
 
 
 # direct methods
-.method public constructor <init>(Lwu2;Ljava/lang/Thread;Le04;)V
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    invoke-direct {p0, p1, v0}, La2;-><init>(Lwu2;Z)V
-
-    .line 3
-    .line 4
-    .line 5
-    iput-object p2, p0, Lvh0;->e:Ljava/lang/Thread;
-
-    .line 6
-    .line 7
-    iput-object p3, p0, Lvh0;->f:Le04;
-
-    .line 8
-    .line 9
-    return-void
-.end method
-
-
-# virtual methods
-.method public final f(Ljava/lang/Object;)V
+.method public constructor <init>(Lvj5;B)V
     .locals 0
 
     .line 1
-    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+    packed-switch p2, :pswitch_data_0
 
     .line 2
     .line 3
     .line 4
-    move-result-object p1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
-    iget-object p0, p0, Lvh0;->e:Ljava/lang/Thread;
-
     .line 6
     .line 7
-    invoke-static {p1, p0}, Lco5;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p1}, Lchh;->h(Ljava/lang/Object;)V
 
     .line 8
     .line 9
     .line 10
-    move-result p1
+    iput-object p1, p0, Lvh0;->a:Lvj5;
 
     .line 11
-    if-nez p1, :cond_0
-
     .line 12
+    return-void
+
     .line 13
-    invoke-static {p0}, Ljava/util/concurrent/locks/LockSupport;->unpark(Ljava/lang/Thread;)V
+    :pswitch_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 14
     .line 15
     .line 16
-    :cond_0
+    invoke-static {p1}, Lchh;->h(Ljava/lang/Object;)V
+
+    .line 17
+    .line 18
+    .line 19
+    iput-object p1, p0, Lvh0;->a:Lvj5;
+
+    .line 20
+    .line 21
     return-void
+
+    .line 22
+    nop
+
+    .line 23
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_0
+    .end packed-switch
 .end method

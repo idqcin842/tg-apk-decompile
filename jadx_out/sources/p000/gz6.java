@@ -1,177 +1,116 @@
 package p000;
 
-import java.util.List;
+import android.content.Context;
+import android.graphics.drawable.ShapeDrawable;
+import android.view.View;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import java.util.HashSet;
+import org.telegram.messenger.web.R;
+import org.telegram.p006ui.PremiumPreviewFragment;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class gz6 implements i24 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class gz6 extends LinearLayout implements p7e {
 
     /* renamed from: a */
-    public final i24 f25417a;
+    public ShapeDrawable f24404a;
 
     /* renamed from: b */
-    public final vxb f25418b;
+    public final s7e f24405b;
 
-    public gz6(i24 i24Var, vxb vxbVar) {
-        this.f25417a = i24Var;
-        this.f25418b = vxbVar;
-    }
-
-    @Override // p000.i24
-    /* renamed from: a */
-    public final boolean mo9961a(int i, long j) {
-        return this.f25417a.mo9961a(i, j);
-    }
-
-    @Override // p000.i24
-    /* renamed from: b */
-    public final void mo5508b(long j, long j2, long j3, List list, ei6[] ei6VarArr) {
-        this.f25417a.mo5508b(j, j2, j3, list, ei6VarArr);
-    }
-
-    @Override // p000.i24
     /* renamed from: c */
-    public final vxb mo9962c() {
-        return this.f25418b;
-    }
+    public final mc0 f24406c;
 
-    @Override // p000.i24
     /* renamed from: d */
-    public final int mo5509d() {
-        return this.f25417a.mo5509d();
-    }
+    public final ca0 f24407d;
 
-    @Override // p000.i24
     /* renamed from: e */
-    public final int mo9963e(uj4 uj4Var) {
-        return this.f25417a.mo9977u(this.f25418b.m28663a(uj4Var));
-    }
+    public final TextView f24408e;
 
-    @Override // p000.i24
-    public final void enable() {
-        this.f25417a.enable();
-    }
-
-    public final boolean equals(Object obj) {
-        if (m9978v(obj) && (obj instanceof gz6)) {
-            return this.f25418b.equals(((gz6) obj).f25418b);
-        }
-        return false;
-    }
-
-    @Override // p000.i24
     /* renamed from: f */
-    public final void mo9964f() {
-        this.f25417a.mo9964f();
+    public final TextView f24409f;
+
+    public gz6(s7e s7eVar, Context context, boolean z) {
+        super(context);
+        this.f24407d = new ca0((s7e) null);
+        this.f24405b = s7eVar;
+        setOrientation(0);
+        mc0 mc0Var = new mc0(context);
+        this.f24406c = mc0Var;
+        mc0Var.setRoundRadius(AbstractC0361gm.m8796M(28.0f));
+        addView(mc0Var, zch.m34004t(28, 28, 19, 12, 0, 12, 0));
+        LinearLayout linearLayout = new LinearLayout(context);
+        linearLayout.setOrientation(1);
+        addView(linearLayout, zch.m34004t(-1, -2, 55, 0, 4, 12, 4));
+        TextView textView = new TextView(context);
+        this.f24408e = textView;
+        textView.setTextSize(1, 15.0f);
+        int i = w7e.f80937A6;
+        z8e.m33887W(textView, i, s7eVar);
+        linearLayout.addView(textView, zch.m33999o(-1, -2));
+        TextView textView2 = new TextView(context);
+        this.f24409f = textView2;
+        textView2.setTextSize(1, 13.0f);
+        z8e.m33888X(textView2, z ? z8e.m33874J(0.5f, i) : z8e.m33876L(w7e.f81992t6), s7eVar);
+        linearLayout.addView(textView2, zch.m33999o(-1, -2));
     }
 
-    @Override // p000.i24
-    /* renamed from: g */
-    public final boolean mo9965g(long j, bf2 bf2Var, List list) {
-        return this.f25417a.mo9965g(j, bf2Var, list);
-    }
-
-    @Override // p000.i24
-    /* renamed from: h */
-    public final void mo9966h(boolean z) {
-        this.f25417a.mo9966h(z);
-    }
-
-    public final int hashCode() {
-        return this.f25418b.hashCode() + (this.f25417a.hashCode() * 31);
-    }
-
-    @Override // p000.i24
-    /* renamed from: i */
-    public final uj4 mo9967i(int i) {
-        return this.f25418b.f78348d[this.f25417a.mo9968j(i)];
-    }
-
-    @Override // p000.i24
-    /* renamed from: j */
-    public final int mo9968j(int i) {
-        return this.f25417a.mo9968j(i);
-    }
-
-    @Override // p000.i24
-    /* renamed from: k */
-    public final int mo9969k(long j, List list) {
-        return this.f25417a.mo9969k(j, list);
-    }
-
-    @Override // p000.i24
-    /* renamed from: l */
-    public final void mo9970l() {
-        this.f25417a.mo9970l();
-    }
-
-    @Override // p000.i24
-    public final int length() {
-        return this.f25417a.length();
-    }
-
-    @Override // p000.i24
-    /* renamed from: m */
-    public final int mo9971m() {
-        return this.f25417a.mo9971m();
-    }
-
-    @Override // p000.i24
-    /* renamed from: n */
-    public final uj4 mo9972n() {
-        return this.f25418b.f78348d[this.f25417a.mo9971m()];
-    }
-
-    @Override // p000.i24
-    /* renamed from: o */
-    public final int mo5510o() {
-        return this.f25417a.mo5510o();
-    }
-
-    @Override // p000.i24
-    /* renamed from: p */
-    public final boolean mo9973p(int i, long j) {
-        return this.f25417a.mo9973p(i, j);
-    }
-
-    @Override // p000.i24
-    /* renamed from: q */
-    public final void mo9974q(float f) {
-        this.f25417a.mo9974q(f);
-    }
-
-    @Override // p000.i24
-    /* renamed from: r */
-    public final Object mo5511r() {
-        return this.f25417a.mo5511r();
-    }
-
-    @Override // p000.i24
-    /* renamed from: s */
-    public final void mo9975s() {
-        this.f25417a.mo9975s();
-    }
-
-    @Override // p000.i24
-    /* renamed from: t */
-    public final void mo9976t() {
-        this.f25417a.mo9976t();
-    }
-
-    @Override // p000.i24
-    /* renamed from: u */
-    public final int mo9977u(int i) {
-        return this.f25417a.mo9977u(i);
-    }
-
-    /* renamed from: v */
-    public final boolean m9978v(Object obj) {
-        if (this == obj) {
-            return true;
+    /* renamed from: a */
+    public final void m9393a(int i, String str, kjb kjbVar) {
+        if (str == null) {
+            return;
         }
-        if (obj instanceof gz6) {
-            return this.f25417a.equals(((gz6) obj).f25417a);
+        TextView textView = this.f24409f;
+        TextView textView2 = this.f24408e;
+        mc0 mc0Var = this.f24406c;
+        if (i != 0) {
+            ca0 ca0Var = this.f24407d;
+            ca0Var.m3280o(kjbVar);
+            mc0Var.m16312g(kjbVar, ca0Var);
+            StringBuilder m11232m = AbstractC0409hx.m11232m(str, "@");
+            m11232m.append(ia2.m11610K(kjbVar, false));
+            textView2.setText(PremiumPreviewFragment.m20894v0(8, x96.m31752a0(null, null, 2131748984, m11232m.toString())));
+            textView.setText(x96.m31732M0(2131748985, null));
+            return;
         }
-        return false;
+        ShapeDrawable m30832Z = w7e.m30832Z(AbstractC0361gm.m8796M(28.0f), w7e.m30895u0(w7e.f82100xi, this.f24405b));
+        this.f24404a = m30832Z;
+        nk2 nk2Var = new nk2(m30832Z, getContext().getResources().getDrawable(R.drawable.menu_hashtag).mutate());
+        nk2Var.f47273s = AbstractC0361gm.m8796M(-0.66f);
+        nk2Var.f47274w = 0;
+        int m8796M = AbstractC0361gm.m8796M(20.0f);
+        int m8796M2 = AbstractC0361gm.m8796M(20.0f);
+        nk2Var.f47268e = m8796M;
+        nk2Var.f47269f = m8796M2;
+        mc0Var.setImageDrawable(nk2Var);
+        textView2.setText(x96.m31752a0(null, null, 2131748986, str));
+        textView.setText(x96.m31732M0(2131748987, null));
+    }
+
+    @Override // android.widget.LinearLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), i2);
+    }
+
+    @Override // p000.p7e
+    public final void updateColors() {
+        try {
+            ShapeDrawable shapeDrawable = this.f24404a;
+            if (shapeDrawable != null) {
+                w7e.m30772B1(w7e.m30895u0(w7e.f82100xi, this.f24405b), shapeDrawable);
+                mc0 mc0Var = this.f24406c;
+                if (mc0Var != null) {
+                    mc0Var.invalidate();
+                }
+            }
+        } catch (Exception e) {
+            u94.m28732g(e);
+        }
+    }
+
+    @Override // p000.p7e
+    public final void addColorKeys(HashSet hashSet) {
     }
 }

@@ -1,141 +1,89 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class yqe {
+import org.telegram.p006ui.Components.EditTextBoldCursor;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class yqe implements Runnable {
+
     /* renamed from: a */
-    public static String m31859a(int i, int i2, String str) {
-        if (i < 0) {
-            return gue.m9865a("%s (%s) must not be negative", str, Integer.valueOf(i));
-        }
-        if (i2 >= 0) {
-            return gue.m9865a("%s (%s) must not be greater than size (%s)", str, Integer.valueOf(i), Integer.valueOf(i2));
-        }
-        ix5.m12226k(ug9.m26550j(i2, "negative size: "));
-        return null;
-    }
+    public final /* synthetic */ byte f90676a;
 
     /* renamed from: b */
-    public static void m31860b(int i, int i2, String str, boolean z) {
-        if (z) {
-            return;
-        }
-        ix5.m12226k(gue.m9865a(str, Integer.valueOf(i), Integer.valueOf(i2)));
+    public final /* synthetic */ gre f90677b;
+
+    public /* synthetic */ yqe(gre greVar, byte b) {
+        this.f90676a = b;
+        this.f90677b = greVar;
     }
 
-    /* renamed from: c */
-    public static void m31861c(int i, String str, boolean z) {
-        if (z) {
-            return;
-        }
-        ix5.m12226k(gue.m9865a(str, Integer.valueOf(i)));
-    }
-
-    /* renamed from: d */
-    public static void m31862d(long j, String str, boolean z) {
-        if (z) {
-            return;
-        }
-        ix5.m12226k(gue.m9865a(str, Long.valueOf(j)));
-    }
-
-    /* renamed from: e */
-    public static void m31863e(String str, boolean z) {
-        if (z) {
-            return;
-        }
-        ix5.m12226k(str);
-    }
-
-    /* renamed from: f */
-    public static void m31864f(boolean z) {
-        if (z) {
-            return;
-        }
-        sw8.m24981e();
-    }
-
-    /* renamed from: g */
-    public static void m31865g(boolean z, String str, long j, long j2) {
-        if (z) {
-            return;
-        }
-        ix5.m12226k(gue.m9865a(str, Long.valueOf(j), Long.valueOf(j2)));
-    }
-
-    /* renamed from: h */
-    public static void m31866h(boolean z, String str, Comparable comparable) {
-        if (z) {
-            return;
-        }
-        ix5.m12226k(gue.m9865a(str, comparable));
-    }
-
-    /* renamed from: i */
-    public static void m31867i(boolean z, String str, Object obj, Comparable comparable) {
-        if (z) {
-            return;
-        }
-        ix5.m12226k(gue.m9865a(str, obj, comparable));
-    }
-
-    /* renamed from: j */
-    public static void m31868j(int i, int i2) {
-        String m9865a;
-        if (i < 0 || i >= i2) {
-            if (i < 0) {
-                m9865a = gue.m9865a("%s (%s) must not be negative", "index", Integer.valueOf(i));
-            } else {
-                if (i2 < 0) {
-                    ix5.m12226k(ug9.m26550j(i2, "negative size: "));
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f90676a;
+        int i = 0;
+        gre greVar = this.f90677b;
+        switch (b) {
+            case 0:
+                EditTextBoldCursor editTextBoldCursor = greVar.f23743n;
+                if (editTextBoldCursor == null || editTextBoldCursor.getVisibility() != 0) {
                     return;
                 }
-                m9865a = gue.m9865a("%s (%s) must be less than size (%s)", "index", Integer.valueOf(i), Integer.valueOf(i2));
+                greVar.f23743n.requestFocus();
+                AbstractC0361gm.m8785J3(greVar.f23743n);
+                return;
+            case 1:
+                kd6 kd6Var = greVar.f23745s;
+                if (kd6Var == null || kd6Var.getVisibility() != 0) {
+                    return;
+                }
+                greVar.f23745s.f40582f[0].requestFocus();
+                return;
+            case 2:
+                break;
+            case 3:
+                EditTextBoldCursor editTextBoldCursor2 = greVar.f23743n;
+                if (editTextBoldCursor2 != null) {
+                    if (editTextBoldCursor2.length() == 0) {
+                        greVar.m9183N0(true);
+                        return;
+                    }
+                    greVar.f23737f0[2].m28423L(49);
+                    greVar.f23737f0[2].m28427P(false, 0.0f);
+                    greVar.f23726a.m31481d();
+                    return;
+                }
+                return;
+            case 4:
+                if (greVar.f23738g0 != null) {
+                    greVar.m9183N0(false);
+                    return;
+                }
+                return;
+            case 5:
+                greVar.m9199x0();
+                return;
+            case 6:
+                AbstractC0361gm.m8914i3(new yqe(greVar, (byte) 8), 150L);
+                return;
+            case 7:
+                greVar.m9186Q0();
+                return;
+            default:
+                yh2[] yh2VarArr = greVar.f23745s.f40582f;
+                int length = yh2VarArr.length;
+                while (i < length) {
+                    yh2VarArr[i].m32952B(0.0f);
+                    i++;
+                }
+                return;
+        }
+        while (true) {
+            yh2[] yh2VarArr2 = greVar.f23745s.f40582f;
+            if (i >= yh2VarArr2.length) {
+                return;
             }
-            throw new IndexOutOfBoundsException(m9865a);
+            yh2VarArr2[i].m32952B(0.0f);
+            i++;
         }
-    }
-
-    /* renamed from: k */
-    public static void m31869k(Object obj) {
-        obj.getClass();
-    }
-
-    /* renamed from: l */
-    public static void m31870l(Object obj, String str) {
-        if (obj != null) {
-            return;
-        }
-        rwc.m23952c(str);
-    }
-
-    /* renamed from: m */
-    public static void m31871m(int i, int i2) {
-        if (i < 0 || i > i2) {
-            t53.m25530i(m31859a(i, i2, "index"));
-        }
-    }
-
-    /* renamed from: n */
-    public static void m31872n(int i, int i2, int i3) {
-        if (i < 0 || i2 < i || i2 > i3) {
-            throw new IndexOutOfBoundsException((i < 0 || i > i3) ? m31859a(i, i3, "start index") : (i2 < 0 || i2 > i3) ? m31859a(i2, i3, "end index") : gue.m9865a("end index (%s) must not be less than start index (%s)", Integer.valueOf(i2), Integer.valueOf(i)));
-        }
-    }
-
-    /* renamed from: o */
-    public static void m31873o(String str, boolean z) {
-        if (z) {
-            return;
-        }
-        wdb.m29485b(str);
-    }
-
-    /* renamed from: p */
-    public static void m31874p(boolean z) {
-        if (z) {
-            return;
-        }
-        wdb.m29484a();
     }
 }

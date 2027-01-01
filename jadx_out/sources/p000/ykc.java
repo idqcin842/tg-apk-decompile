@@ -1,27 +1,33 @@
 package p000;
 
-import java.util.Arrays;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class ykc implements InterfaceC0436io {
+public final class ykc extends rhc {
+    public TLRPC.Message message;
+    public int pts;
+    public int pts_count;
 
-    /* renamed from: a */
-    public final byte f87587a;
-
-    public ykc(c10 c10Var) {
-        this.f87587a = c10Var.f7292a;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateNewMessage";
     }
 
-    public final boolean equals(Object obj) {
-        if (!(obj instanceof ykc) || !aqe.m1694a(Integer.valueOf(this.f87587a), Integer.valueOf(((ykc) obj).f87587a)) || !aqe.m1694a(1, 1) || !aqe.m1694a(null, null)) {
-            return false;
-        }
-        Boolean bool = Boolean.TRUE;
-        return aqe.m1694a(bool, bool);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.message = TLRPC.Message.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.pts = inputSerializedData.readInt32(z);
+        this.pts_count = inputSerializedData.readInt32(z);
     }
 
-    public final int hashCode() {
-        return Arrays.hashCode(new Object[]{Integer.valueOf(this.f87587a), 1, null, Boolean.TRUE});
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(522914557);
+        this.message.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.pts);
+        outputSerializedData.writeInt32(this.pts_count);
     }
 }

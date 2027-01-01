@@ -1,86 +1,97 @@
 .class public final synthetic Lwa2;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Landroid/app/TimePickerDialog$OnTimeSetListener;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Lab2;
+.field public final synthetic a:B
 
-.field public final synthetic b:I
+.field public final synthetic b:Leb2;
+
+.field public final synthetic c:J
 
 
 # direct methods
-.method public synthetic constructor <init>(Lab2;I)V
+.method public synthetic constructor <init>(Leb2;JB)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p4, p0, Lwa2;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lwa2;->b:Leb2;
+
     .line 4
-    iput-object p1, p0, Lwa2;->a:Lab2;
-
     .line 5
-    .line 6
-    iput p2, p0, Lwa2;->b:I
+    iput-wide p2, p0, Lwa2;->c:J
 
+    .line 6
     .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final onTimeSet(Landroid/widget/TimePicker;II)V
-    .locals 1
+.method public final run()V
+    .locals 3
 
     .line 1
-    iget-object p1, p0, Lwa2;->a:Lab2;
+    iget-byte v0, p0, Lwa2;->a:B
 
     .line 2
     .line 3
-    iget-object v0, p1, Lab2;->P:Lorg/telegram/tgnet/TLRPC$TL_chatBannedRights;
+    iget-wide v1, p0, Lwa2;->c:J
 
     .line 4
     .line 5
-    mul-int/lit16 p2, p2, 0xe10
+    iget-object p0, p0, Lwa2;->b:Leb2;
 
     .line 6
     .line 7
-    iget p0, p0, Lwa2;->b:I
+    packed-switch v0, :pswitch_data_0
 
     .line 8
     .line 9
-    add-int/2addr p2, p0
-
     .line 10
-    mul-int/lit8 p3, p3, 0x3c
+    invoke-virtual {p0, v1, v2}, Leb2;->q0(J)V
 
     .line 11
     .line 12
-    add-int/2addr p3, p2
-
     .line 13
-    iput p3, v0, Lorg/telegram/tgnet/TLRPC$TL_chatBannedRights;->until_date:I
+    return-void
 
     .line 14
-    .line 15
-    iget-object p0, p1, Lab2;->a:Lza2;
+    :pswitch_0
+    iput-wide v1, p0, Leb2;->n:J
 
+    .line 15
     .line 16
+    const/4 v0, 0x1
+
     .line 17
-    iget p1, p1, Lab2;->N0:I
+    iput-boolean v0, p0, Leb2;->r:Z
 
     .line 18
     .line 19
-    invoke-virtual {p0, p1}, Lm49;->g(I)V
+    invoke-virtual {p0}, Leb2;->k0()V
 
     .line 20
     .line 21
     .line 22
     return-void
+
+    .line 23
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -2,49 +2,49 @@ package org.telegram.p006ui;
 
 import android.content.Intent;
 import android.os.Bundle;
-import p000.AbstractC1097nl;
-import p000.bq3;
-import p000.xf4;
-import p000.za1;
+import p000.AbstractC0361gm;
+import p000.h91;
+import p000.hb4;
+import p000.or3;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 public class ChatsWidgetConfigActivity extends ExternalActionActivity {
 
-    /* renamed from: G */
-    public static final /* synthetic */ int f50875G = 0;
+    /* renamed from: J */
+    public static final /* synthetic */ int f52529J = 0;
 
-    /* renamed from: F */
-    public int f50876F = 0;
+    /* renamed from: I */
+    public int f52530I = 0;
 
     @Override // org.telegram.p006ui.ExternalActionActivity
     /* renamed from: d */
-    public final void mo18857d(Intent intent, boolean z, boolean z2, boolean z3, int i, int i2) {
-        if (m19452c(intent, z, z2, z3, i, i2)) {
+    public final void mo19784d(Intent intent, boolean z, boolean z2, boolean z3, int i, int i2) {
+        if (m20472c(intent, z, z2, z3, i, i2)) {
             Bundle extras = intent.getExtras();
             if (extras != null) {
-                this.f50876F = extras.getInt("appWidgetId", 0);
+                this.f52530I = extras.getInt("appWidgetId", 0);
             }
-            if (this.f50876F == 0) {
+            if (this.f52530I == 0) {
                 finish();
                 return;
             }
-            xf4.m30579j(10, "onlySelect", "dialogsType", true).putBoolean("allowSwitchAccount", true);
-            bq3 bq3Var = new bq3(0, this.f50876F);
-            bq3Var.f6396E = new za1(this, (byte) 27);
-            if (AbstractC1097nl.m16672R1()) {
-                if (this.f52575d.getFragmentStack().isEmpty()) {
-                    this.f52575d.m18756b(-1, bq3Var);
+            hb4.m10328k(10, "onlySelect", "dialogsType", true).putBoolean("allowSwitchAccount", true);
+            or3 or3Var = new or3(0, this.f52530I);
+            or3Var.f51583H = new h91(this, (byte) 29);
+            if (AbstractC0361gm.m8833T1()) {
+                if (this.f54452d.getFragmentStack().isEmpty()) {
+                    this.f54452d.m19686b(-1, or3Var);
                 }
-            } else if (this.f52574c.getFragmentStack().isEmpty()) {
-                this.f52574c.m18756b(-1, bq3Var);
+            } else if (this.f54451c.getFragmentStack().isEmpty()) {
+                this.f54451c.m19686b(-1, or3Var);
             }
-            if (!AbstractC1097nl.m16672R1()) {
-                this.f52576e.setVisibility(8);
+            if (!AbstractC0361gm.m8833T1()) {
+                this.f54453e.setVisibility(8);
             }
-            this.f52574c.m18761d0();
-            if (AbstractC1097nl.m16672R1()) {
-                this.f52575d.m18761d0();
+            this.f54451c.m19691d0();
+            if (AbstractC0361gm.m8833T1()) {
+                this.f54452d.m19691d0();
             }
             intent.setAction(null);
         }

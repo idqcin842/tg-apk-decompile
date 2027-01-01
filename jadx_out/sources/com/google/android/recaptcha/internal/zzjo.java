@@ -1,11 +1,11 @@
 package com.google.android.recaptcha.internal;
 
 import java.lang.reflect.Proxy;
-import p000.k5c;
-import p000.p0d;
-import p000.tn4;
+import p000.omf;
+import p000.vp4;
+import p000.yse;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class zzjo implements zzjt {
     public static final zzjo zza = new zzjo();
@@ -18,7 +18,7 @@ public final class zzjo implements zzjt {
         final int i2;
         int length = zzztVarArr.length;
         if (length != 4 && length != 5) {
-            p0d.m21366d(4, 3, null);
+            omf.m18722e(4, 3, null);
             return;
         }
         Object zza2 = zzizVar.zzc().zza(zzztVarArr[0]);
@@ -27,7 +27,7 @@ public final class zzjo implements zzjt {
         }
         final String str = (String) zza2;
         if (str == null) {
-            p0d.m21366d(4, 5, null);
+            omf.m18722e(4, 5, null);
             return;
         }
         Object zza3 = zzizVar.zzc().zza(zzztVarArr[1]);
@@ -35,7 +35,7 @@ public final class zzjo implements zzjt {
             zza3 = null;
         }
         if (zza3 == null) {
-            p0d.m21366d(4, 5, null);
+            omf.m18722e(4, 5, null);
             return;
         }
         Object zza4 = zzizVar.zzc().zza(zzztVarArr[2]);
@@ -44,7 +44,7 @@ public final class zzjo implements zzjt {
         }
         String str2 = (String) zza4;
         if (str2 == null) {
-            p0d.m21366d(4, 5, null);
+            omf.m18722e(4, 5, null);
             return;
         }
         String zza5 = zzizVar.zzh().zza(str2);
@@ -56,7 +56,7 @@ public final class zzjo implements zzjt {
             }
             Integer num = (Integer) zza7;
             if (num == null) {
-                p0d.m21366d(4, 5, null);
+                omf.m18722e(4, 5, null);
                 return;
             }
             i2 = num.intValue();
@@ -68,8 +68,8 @@ public final class zzjo implements zzjt {
                 zza3 = zzizVar.zzh().zza((String) zza3);
             }
             Class zza8 = zziy.zza(zza3);
-            zzizVar.zzc().zze(i, Proxy.newProxyInstance(zza8.getClassLoader(), new Class[]{zza8}, new zziu(new tn4() { // from class: com.google.android.recaptcha.internal.zzjn
-                @Override // p000.tn4
+            zzizVar.zzc().zze(i, Proxy.newProxyInstance(zza8.getClassLoader(), new Class[]{zza8}, new zziu(new vp4() { // from class: com.google.android.recaptcha.internal.zzjn
+                @Override // p000.vp4
                 public final Object invoke(Object obj, Object obj2) {
                     zziz zzizVar2 = zziz.this;
                     Object[] objArr = (Object[]) obj;
@@ -78,11 +78,11 @@ public final class zzjo implements zzjt {
                     if (i3 != -1) {
                         zzizVar2.zzc().zze(i3, objArr);
                     }
-                    return k5c.f35904a;
+                    return yse.f90766a;
                 }
             }, zza5, zza6)));
         } catch (Exception e) {
-            p0d.m21366d(6, 20, e);
+            omf.m18722e(6, 20, e);
         }
     }
 }

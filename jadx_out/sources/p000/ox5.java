@@ -1,55 +1,57 @@
 package p000;
 
-import org.telegram.p006ui.LaunchActivity;
-import org.telegram.tgnet.RequestDelegate;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class ox5 implements RequestDelegate {
-
-    /* renamed from: a */
-    public final /* synthetic */ byte f55565a = 1;
-
-    /* renamed from: b */
-    public final /* synthetic */ boolean f55566b;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ox5 {
 
     /* renamed from: c */
-    public final /* synthetic */ int f55567c;
+    public static final String f57391c;
 
     /* renamed from: d */
-    public final /* synthetic */ long f55568d;
+    public static final String f57392d;
 
-    /* renamed from: e */
-    public final /* synthetic */ Object f55569e;
+    /* renamed from: a */
+    public final String f57393a;
 
-    public /* synthetic */ ox5(int i, long j, v8c v8cVar, boolean z) {
-        this.f55566b = z;
-        this.f55567c = i;
-        this.f55568d = j;
-        this.f55569e = v8cVar;
+    /* renamed from: b */
+    public final String f57394b;
+
+    static {
+        String str = jwe.f35409a;
+        f57391c = "0";
+        f57392d = "1";
     }
 
-    @Override // org.telegram.tgnet.RequestDelegate
-    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
-        byte b = this.f55565a;
-        Object obj = this.f55569e;
-        switch (b) {
-            case 0:
-                String str = LaunchActivity.f52606A1;
-                AbstractC1097nl.m16739e3(new yi3((LaunchActivity) obj, tLObject, this.f55567c, this.f55568d, this.f55566b));
-                break;
-            default:
-                AbstractC1097nl.m16739e3(new yi3(tL_error, this.f55566b, this.f55567c, this.f55568d, (v8c) obj));
-                break;
+    public ox5(String str, String str2) {
+        this.f57393a = jwe.m13824Y(str);
+        this.f57394b = str2;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (obj != null && ox5.class == obj.getClass()) {
+            ox5 ox5Var = (ox5) obj;
+            if (Objects.equals(this.f57393a, ox5Var.f57393a) && Objects.equals(this.f57394b, ox5Var.f57394b)) {
+                return true;
+            }
+        }
+        return false;
     }
 
-    public /* synthetic */ ox5(LaunchActivity launchActivity, int i, long j, boolean z) {
-        this.f55569e = launchActivity;
-        this.f55567c = i;
-        this.f55568d = j;
-        this.f55566b = z;
+    public final int hashCode() {
+        int hashCode = this.f57394b.hashCode() * 31;
+        String str = this.f57393a;
+        return hashCode + (str != null ? str.hashCode() : 0);
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("{ lang=");
+        sb.append(this.f57393a);
+        sb.append(", '");
+        return AbstractC0409hx.m11231l(sb, this.f57394b, "' }");
     }
 }

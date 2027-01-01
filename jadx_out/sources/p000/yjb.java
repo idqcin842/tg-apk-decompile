@@ -1,109 +1,116 @@
 package p000;
 
-import android.content.res.ColorStateList;
-import android.graphics.Color;
-import android.graphics.Paint;
-import android.graphics.drawable.ColorDrawable;
-import android.graphics.drawable.ShapeDrawable;
-import android.graphics.drawable.shapes.RectShape;
-import android.graphics.drawable.shapes.RoundRectShape;
-import android.util.StateSet;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public abstract class yjb {
-
-    /* renamed from: a */
-    public static final int f87491a = gkb.f23741d6;
-
-    /* renamed from: b */
-    public static float[] f87492b;
-
-    /* renamed from: a */
-    public static float[] m31682a(float... fArr) {
-        return fArr.length == 0 ? new float[]{0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f} : fArr.length == 1 ? new float[]{AbstractC1097nl.m16645M(fArr[0]), AbstractC1097nl.m16645M(fArr[0]), AbstractC1097nl.m16645M(fArr[0]), AbstractC1097nl.m16645M(fArr[0]), AbstractC1097nl.m16645M(fArr[0]), AbstractC1097nl.m16645M(fArr[0]), AbstractC1097nl.m16645M(fArr[0]), AbstractC1097nl.m16645M(fArr[0])} : fArr.length == 2 ? new float[]{AbstractC1097nl.m16645M(fArr[0]), AbstractC1097nl.m16645M(fArr[0]), AbstractC1097nl.m16645M(fArr[0]), AbstractC1097nl.m16645M(fArr[0]), AbstractC1097nl.m16645M(fArr[1]), AbstractC1097nl.m16645M(fArr[1]), AbstractC1097nl.m16645M(fArr[1]), AbstractC1097nl.m16645M(fArr[1])} : fArr.length == 3 ? new float[]{AbstractC1097nl.m16645M(fArr[0]), AbstractC1097nl.m16645M(fArr[0]), AbstractC1097nl.m16645M(fArr[1]), AbstractC1097nl.m16645M(fArr[1]), AbstractC1097nl.m16645M(fArr[2]), AbstractC1097nl.m16645M(fArr[2]), AbstractC1097nl.m16645M(fArr[2]), AbstractC1097nl.m16645M(fArr[2])} : fArr.length < 8 ? new float[]{AbstractC1097nl.m16645M(fArr[0]), AbstractC1097nl.m16645M(fArr[0]), AbstractC1097nl.m16645M(fArr[1]), AbstractC1097nl.m16645M(fArr[1]), AbstractC1097nl.m16645M(fArr[2]), AbstractC1097nl.m16645M(fArr[2]), AbstractC1097nl.m16645M(fArr[3]), AbstractC1097nl.m16645M(fArr[3])} : new float[]{AbstractC1097nl.m16645M(fArr[0]), AbstractC1097nl.m16645M(fArr[1]), AbstractC1097nl.m16645M(fArr[2]), AbstractC1097nl.m16645M(fArr[3]), AbstractC1097nl.m16645M(fArr[4]), AbstractC1097nl.m16645M(fArr[5]), AbstractC1097nl.m16645M(fArr[6]), AbstractC1097nl.m16645M(fArr[7])};
-    }
-
-    /* renamed from: b */
-    public static int m31683b(int i) {
-        float[] fArr = f87492b;
-        if (fArr == null) {
-            fArr = new float[3];
-            f87492b = fArr;
+public final class yjb extends njb {
+    @Override // p000.njb, org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.can_view_participants = TLObject.hasFlag(readInt32, 8);
+        this.can_set_username = TLObject.hasFlag(this.flags, 64);
+        this.can_set_stickers = TLObject.hasFlag(this.flags, 128);
+        this.hidden_prehistory = TLObject.hasFlag(this.flags, 1024);
+        this.can_set_location = TLObject.hasFlag(this.flags, 65536);
+        this.has_scheduled = TLObject.hasFlag(this.flags, TLObject.FLAG_19);
+        this.can_view_stats = TLObject.hasFlag(this.flags, TLObject.FLAG_20);
+        this.blocked = TLObject.hasFlag(this.flags, TLObject.FLAG_22);
+        int readInt322 = inputSerializedData.readInt32(z) & (-67108737);
+        this.flags2 = readInt322;
+        this.can_delete_channel = TLObject.hasFlag(readInt322, 1);
+        this.antispam = TLObject.hasFlag(this.flags2, 2);
+        this.participants_hidden = TLObject.hasFlag(this.flags2, 4);
+        this.translations_disabled = TLObject.hasFlag(this.flags2, 8);
+        this.stories_pinned_available = TLObject.hasFlag(this.flags2, 32);
+        this.view_forum_as_messages = TLObject.hasFlag(this.flags2, 64);
+        this.f44121id = inputSerializedData.readInt64(z);
+        this.about = inputSerializedData.readString(z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.participants_count = inputSerializedData.readInt32(z);
         }
-        Color.colorToHSV(i, fArr);
-        float[] fArr2 = f87492b;
-        float f = fArr2[1];
-        if (f > 0.01f) {
-            fArr2[1] = Math.min(1.0f, Math.max(0.0f, f + (gkb.f23248I.m7660o() ? 0.25f : -0.25f)));
-            float[] fArr3 = f87492b;
-            fArr3[2] = Math.min(1.0f, Math.max(0.0f, fArr3[2] + (gkb.f23248I.m7660o() ? 0.05f : -0.05f)));
-        } else {
-            fArr2[2] = Math.min(1.0f, Math.max(0.0f, fArr2[2] + (gkb.f23248I.m7660o() ? 0.1f : -0.1f)));
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.admins_count = inputSerializedData.readInt32(z);
         }
-        return Color.HSVToColor(zk7.f90562J1, f87492b);
-    }
-
-    /* renamed from: c */
-    public static tc0 m31684c(km9 km9Var, int i) {
-        ColorStateList colorStateList = new ColorStateList(new int[][]{StateSet.WILD_CARD}, new int[]{i});
-        km9 km9Var2 = new km9((byte) 1);
-        if (km9.f37185c == null) {
-            Paint paint = new Paint(1);
-            km9.f37185c = paint;
-            paint.setColor(-1);
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.kicked_count = inputSerializedData.readInt32(z);
+            this.banned_count = inputSerializedData.readInt32(z);
         }
-        km9Var2.f37187b = km9.f37185c;
-        return new tc0(colorStateList, km9Var, km9Var2);
-    }
-
-    /* JADX WARN: Multi-variable type inference failed */
-    /* renamed from: d */
-    public static tc0 m31685d(int i, int i2, float... fArr) {
-        ColorDrawable colorDrawable;
-        ShapeDrawable shapeDrawable;
-        if (i != 0) {
-            int i3 = 0;
-            while (true) {
-                if (i3 >= Math.min(8, fArr.length)) {
-                    colorDrawable = new ColorDrawable(i);
-                    break;
-                }
-                if (fArr[i3] > 0.0f) {
-                    ShapeDrawable shapeDrawable2 = new ShapeDrawable(new RoundRectShape(m31682a(fArr), null, null));
-                    shapeDrawable2.getPaint().setColor(i);
-                    colorDrawable = shapeDrawable2;
-                    break;
-                }
-                i3++;
-            }
-        } else {
-            colorDrawable = null;
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_13)) {
+            this.online_count = inputSerializedData.readInt32(z);
         }
-        int i4 = 0;
-        while (true) {
-            if (i4 >= Math.min(8, fArr.length)) {
-                shapeDrawable = new ShapeDrawable(new RectShape());
-                shapeDrawable.getPaint().setColor(-1);
-                break;
-            }
-            if (fArr[i4] > 0.0f) {
-                shapeDrawable = new ShapeDrawable(new RoundRectShape(m31682a(fArr), null, null));
-                shapeDrawable.getPaint().setColor(-1);
-                break;
-            }
-            i4++;
+        this.read_inbox_max_id = inputSerializedData.readInt32(z);
+        this.read_outbox_max_id = inputSerializedData.readInt32(z);
+        this.unread_count = inputSerializedData.readInt32(z);
+        this.chat_photo = TLRPC.Photo.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.notify_settings = z6c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_23)) {
+            this.exported_invite = oob.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
         }
-        return new tc0(new ColorStateList(new int[][]{StateSet.WILD_CARD}, new int[]{i2}), colorDrawable, shapeDrawable);
-    }
-
-    /* renamed from: e */
-    public static tc0 m31686e(int i, float... fArr) {
-        return m31685d(i, m31683b(i), fArr);
-    }
-
-    /* renamed from: f */
-    public static tc0 m31687f(int i, float... fArr) {
-        return m31686e(gkb.m9656x0(null, i, false), fArr);
+        this.bot_info = Vector.deserialize(inputSerializedData, new wod((byte) 14), z);
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.migrated_from_chat_id = inputSerializedData.readInt64(z);
+            this.migrated_from_max_id = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 32)) {
+            this.pinned_msg_id = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 256)) {
+            this.stickerset = TLRPC.StickerSet.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 512)) {
+            this.available_min_id = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 2048)) {
+            this.folder_id = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_14)) {
+            this.linked_chat_id = inputSerializedData.readInt64(z);
+        }
+        if (TLObject.hasFlag(this.flags, 32768)) {
+            this.location = zib.m34104a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 131072)) {
+            this.slowmode_seconds = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 262144)) {
+            this.slowmode_next_send_date = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_12)) {
+            this.stats_dc = inputSerializedData.readInt32(z);
+        }
+        this.pts = inputSerializedData.readInt32(z);
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_21)) {
+            this.call = ysb.m33214a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 16777216)) {
+            this.ttl_period = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 33554432)) {
+            this.pending_suggestions = Vector.deserializeString(inputSerializedData, z);
+        }
+        if (TLObject.hasFlag(this.flags, 67108864)) {
+            this.groupcall_default_join_as = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_27)) {
+            this.theme_emoticon = inputSerializedData.readString(z);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_28)) {
+            this.requests_pending = inputSerializedData.readInt32(z);
+            this.recent_requesters = Vector.deserializeLong(inputSerializedData, z);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_29)) {
+            this.default_send_as = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, TLObject.FLAG_30)) {
+            this.available_reactions = hlb.m10835a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags2, 16)) {
+            this.stories = f7c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
     }
 }

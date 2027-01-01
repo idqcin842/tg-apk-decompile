@@ -1,51 +1,34 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLEnumObject;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class osd {
-    /* renamed from: a */
-    public static final wu2 m21164a(wu2 wu2Var, wu2 wu2Var2, boolean z) {
-        Boolean bool = Boolean.FALSE;
-        boolean booleanValue = ((Boolean) wu2Var.fold(bool, new hk2((byte) 2))).booleanValue();
-        boolean booleanValue2 = ((Boolean) wu2Var2.fold(bool, new hk2((byte) 2))).booleanValue();
-        if (!booleanValue && !booleanValue2) {
-            return wu2Var.plus(wu2Var2);
-        }
-        hk2 hk2Var = new hk2((byte) 3);
-        dy3 dy3Var = dy3.f13886a;
-        wu2 wu2Var3 = (wu2) wu2Var.fold(dy3Var, hk2Var);
-        Object obj = wu2Var2;
-        if (booleanValue2) {
-            obj = wu2Var2.fold(dy3Var, new hk2((byte) 4));
-        }
-        return wu2Var3.plus((wu2) obj);
+public final class osd extends TLMethod {
+    private int flags;
+    public urb peer;
+    public boolean pinned;
+
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return TLEnumObject.TLdeserialize(inputSerializedData, i, z, new q4d((byte) 25));
     }
 
-    /* renamed from: b */
-    public static final wu2 m21165b(ev2 ev2Var, wu2 wu2Var) {
-        wu2 m21164a = m21164a(ev2Var.mo119c(), wu2Var, true);
-        g83 g83Var = pk3.f57358a;
-        return (m21164a == g83Var || m21164a.get(ah2.f1861b) != null) ? m21164a : m21164a.plus(g83Var);
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.toggleDialogPin";
     }
 
-    /* renamed from: c */
-    public static final c5c m21166c(ju2 ju2Var, wu2 wu2Var, Object obj) {
-        c5c c5cVar = null;
-        if ((ju2Var instanceof gv2) && wu2Var.get(d5c.f11474a) != null) {
-            gv2 gv2Var = (gv2) ju2Var;
-            while (true) {
-                if ((gv2Var instanceof nk3) || (gv2Var = gv2Var.getCallerFrame()) == null) {
-                    break;
-                }
-                if (gv2Var instanceof c5c) {
-                    c5cVar = (c5c) gv2Var;
-                    break;
-                }
-            }
-            if (c5cVar != null) {
-                c5cVar.m3665T(wu2Var, obj);
-            }
-        }
-        return c5cVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1489903017);
+        int flag = TLObject.setFlag(this.flags, 1, this.pinned);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        this.peer.serializeToStream(outputSerializedData);
     }
 }

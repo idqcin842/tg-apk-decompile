@@ -9,15 +9,15 @@ import p003j$.util.InterfaceC0598d1;
 import p003j$.util.Objects;
 import p003j$.util.Spliterator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.stream.a8 */
 /* loaded from: classes4.dex */
 public abstract class AbstractC0661a8 extends AbstractC0691d8 implements InterfaceC0598d1 {
     /* renamed from: d */
-    public abstract void mo12704d(Object obj);
+    public abstract void mo12652d(Object obj);
 
     /* renamed from: e */
-    public AbstractC0730h7 mo12705e() {
+    public AbstractC0730h7 mo12653e() {
         return new C0720g7();
     }
 
@@ -26,20 +26,20 @@ public abstract class AbstractC0661a8 extends AbstractC0691d8 implements Interfa
         Objects.requireNonNull(obj);
         AbstractC0730h7 abstractC0730h7 = null;
         while (true) {
-            EnumC0681c8 m12749c = m12749c();
-            if (m12749c == EnumC0681c8.NO_MORE) {
+            EnumC0681c8 m12697c = m12697c();
+            if (m12697c == EnumC0681c8.NO_MORE) {
                 return;
             }
             EnumC0681c8 enumC0681c8 = EnumC0681c8.MAYBE_MORE;
-            Spliterator spliterator = this.f32347a;
-            if (m12749c != enumC0681c8) {
+            Spliterator spliterator = this.f32369a;
+            if (m12697c != enumC0681c8) {
                 ((InterfaceC0598d1) spliterator).forEachRemaining(obj);
                 return;
             }
             if (abstractC0730h7 == null) {
-                abstractC0730h7 = mo12705e();
+                abstractC0730h7 = mo12653e();
             } else {
-                abstractC0730h7.f32395b = 0;
+                abstractC0730h7.f32417b = 0;
             }
             long j = 0;
             while (((InterfaceC0598d1) spliterator).tryAdvance(abstractC0730h7)) {
@@ -51,7 +51,7 @@ public abstract class AbstractC0661a8 extends AbstractC0691d8 implements Interfa
             if (j == 0) {
                 return;
             } else {
-                abstractC0730h7.mo12754a(obj, m12748a(j));
+                abstractC0730h7.mo12702a(obj, m12696a(j));
             }
         }
     }
@@ -63,20 +63,20 @@ public abstract class AbstractC0661a8 extends AbstractC0691d8 implements Interfa
 
     @Override // p003j$.util.Spliterator
     public final /* synthetic */ long getExactSizeIfKnown() {
-        return AbstractC0454a.m12423m(this);
+        return AbstractC0454a.m12371m(this);
     }
 
     @Override // p003j$.util.Spliterator
     public final /* synthetic */ boolean hasCharacteristics(int i) {
-        return AbstractC0454a.m12425o(this, i);
+        return AbstractC0454a.m12373o(this, i);
     }
 
     @Override // p003j$.util.InterfaceC0598d1
     public final boolean tryAdvance(Object obj) {
         Objects.requireNonNull(obj);
-        while (m12749c() != EnumC0681c8.NO_MORE && ((InterfaceC0598d1) this.f32347a).tryAdvance(this)) {
-            if (m12748a(1L) == 1) {
-                mo12704d(obj);
+        while (m12697c() != EnumC0681c8.NO_MORE && ((InterfaceC0598d1) this.f32369a).tryAdvance(this)) {
+            if (m12696a(1L) == 1) {
+                mo12652d(obj);
                 return true;
             }
         }

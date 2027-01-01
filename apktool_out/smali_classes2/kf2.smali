@@ -1,205 +1,204 @@
 .class public final Lkf2;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Ljava/lang/Object;
-
-.field public final synthetic c:Ljava/lang/Object;
+.field public final a:Lulh;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+.method public constructor <init>(Lulh;)V
     .locals 0
 
     .line 1
-    iput-byte p3, p0, Lkf2;->a:B
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lkf2;->c:Ljava/lang/Object;
-
     .line 4
-    .line 5
-    iput-object p2, p0, Lkf2;->b:Ljava/lang/Object;
+    invoke-static {p1}, Lchh;->h(Ljava/lang/Object;)V
 
+    .line 5
     .line 6
     .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lkf2;->a:Lulh;
 
     .line 8
     .line 9
-    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
+.method public final equals(Ljava/lang/Object;)Z
     .locals 2
 
     .line 1
-    iget-byte v0, p0, Lkf2;->a:B
+    instance-of v0, p1, Lkf2;
 
     .line 2
     .line 3
-    iget-object v1, p0, Lkf2;->b:Ljava/lang/Object;
+    const/4 v1, 0x0
 
     .line 4
-    .line 5
-    iget-object p0, p0, Lkf2;->c:Ljava/lang/Object;
+    if-nez v0, :cond_0
 
+    .line 5
     .line 6
+    return v1
+
     .line 7
-    packed-switch v0, :pswitch_data_0
+    :cond_0
+    :try_start_0
+    iget-object p0, p0, Lkf2;->a:Lulh;
 
     .line 8
     .line 9
+    check-cast p1, Lkf2;
+
     .line 10
-    check-cast p0, Lzec;
-
     .line 11
+    iget-object p1, p1, Lkf2;->a:Lulh;
+
     .line 12
-    check-cast v1, Landroid/view/View;
-
     .line 13
-    .line 14
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    check-cast p0, Lech;
 
+    .line 14
     .line 15
+    invoke-virtual {p0}, Lvpf;->R()Landroid/os/Parcel;
+
     .line 16
     .line 17
-    move-result-object p1
-
     .line 18
-    check-cast p1, Ljava/lang/Float;
+    move-result-object v0
 
     .line 19
-    .line 20
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    invoke-static {v0, p1}, Lx6g;->c(Landroid/os/Parcel;Landroid/os/IInterface;)V
 
+    .line 20
     .line 21
     .line 22
-    .line 23
-    move-result p1
+    const/16 p1, 0x11
 
+    .line 23
     .line 24
-    invoke-virtual {p0, v1, p1}, Lzec;->F(Landroid/view/View;F)V
+    invoke-virtual {p0, v0, p1}, Lvpf;->Q(Landroid/os/Parcel;I)Landroid/os/Parcel;
 
     .line 25
     .line 26
     .line 27
-    return-void
+    move-result-object p0
 
     .line 28
-    :pswitch_0
-    check-cast p0, Le0b;
+    invoke-virtual {p0}, Landroid/os/Parcel;->readInt()I
 
     .line 29
     .line 30
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
-
     .line 31
-    .line 32
-    .line 33
-    move-result-object p1
-
-    .line 34
-    check-cast p1, Ljava/lang/Float;
-
-    .line 35
-    .line 36
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
-
-    .line 37
-    .line 38
-    .line 39
     move-result p1
 
+    .line 32
+    if-eqz p1, :cond_1
+
+    .line 33
+    .line 34
+    const/4 p1, 0x1
+
+    .line 35
+    goto :goto_0
+
+    .line 36
+    :cond_1
+    move p1, v1
+
+    .line 37
+    :goto_0
+    invoke-virtual {p0}, Landroid/os/Parcel;->recycle()V
+    :try_end_0
+    .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 38
+    .line 39
     .line 40
-    iput p1, p0, Le0b;->b:F
+    return p1
 
     .line 41
+    :catch_0
+    move-exception p0
+
     .line 42
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+    invoke-static {p0}, Lomf;->k(Ljava/lang/Throwable;)V
 
     .line 43
     .line 44
     .line 45
-    check-cast v1, Lls9;
+    return v1
+.end method
 
-    .line 46
-    .line 47
-    invoke-virtual {v1}, Landroid/view/View;->invalidate()V
+.method public final hashCode()I
+    .locals 2
 
-    .line 48
-    .line 49
-    .line 50
-    return-void
+    .line 1
+    :try_start_0
+    iget-object p0, p0, Lkf2;->a:Lulh;
 
-    .line 51
-    :pswitch_1
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    .line 2
+    .line 3
+    check-cast p0, Lech;
 
-    .line 52
-    .line 53
-    .line 54
-    move-result-object p1
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Lvpf;->R()Landroid/os/Parcel;
 
-    .line 55
-    check-cast p1, Ljava/lang/Float;
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
 
-    .line 56
-    .line 57
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    .line 9
+    const/16 v1, 0x12
 
-    .line 58
-    .line 59
-    .line 60
-    move-result p1
+    .line 10
+    .line 11
+    invoke-virtual {p0, v0, v1}, Lvpf;->Q(Landroid/os/Parcel;I)Landroid/os/Parcel;
 
-    .line 61
-    check-cast p0, Lof2;
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p0
 
-    .line 62
-    .line 63
-    check-cast v1, Lmf2;
+    .line 15
+    invoke-virtual {p0}, Landroid/os/Parcel;->readInt()I
 
-    .line 64
-    .line 65
-    invoke-static {p1, v1}, Lof2;->b(FLmf2;)V
+    .line 16
+    .line 17
+    .line 18
+    move-result v0
 
-    .line 66
-    .line 67
-    .line 68
-    const/4 v0, 0x0
+    .line 19
+    invoke-virtual {p0}, Landroid/os/Parcel;->recycle()V
+    :try_end_0
+    .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 69
-    invoke-virtual {p0, p1, v1, v0}, Lof2;->a(FLmf2;Z)V
+    .line 20
+    .line 21
+    .line 22
+    return v0
 
-    .line 70
-    .line 71
-    .line 72
-    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
+    .line 23
+    :catch_0
+    move-exception p0
 
-    .line 73
-    .line 74
-    .line 75
-    return-void
+    .line 24
+    invoke-static {p0}, Lomf;->k(Ljava/lang/Throwable;)V
 
-    .line 76
-    nop
+    .line 25
+    .line 26
+    .line 27
+    const/4 p0, 0x0
 
-    .line 77
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 28
+    return p0
 .end method

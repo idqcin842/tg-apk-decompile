@@ -1,37 +1,43 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.p005tl.TL_stars;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
 public final /* synthetic */ class uoa implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f73871a;
+    public final /* synthetic */ byte f76104a;
 
     /* renamed from: b */
-    public final /* synthetic */ fra f73872b;
+    public final /* synthetic */ zta f76105b;
 
     /* renamed from: c */
-    public final /* synthetic */ TLRPC.TL_payments_paymentResult f73873c;
+    public final /* synthetic */ TL_stars.TL_starGiftUnique f76106c;
 
-    public /* synthetic */ uoa(fra fraVar, TLRPC.TL_payments_paymentResult tL_payments_paymentResult, byte b) {
-        this.f73871a = b;
-        this.f73872b = fraVar;
-        this.f73873c = tL_payments_paymentResult;
+    public /* synthetic */ uoa(zta ztaVar, TL_stars.TL_starGiftUnique tL_starGiftUnique, byte b) {
+        this.f76104a = b;
+        this.f76105b = ztaVar;
+        this.f76106c = tL_starGiftUnique;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        byte b = this.f73871a;
-        TLRPC.TL_payments_paymentResult tL_payments_paymentResult = this.f73873c;
-        fra fraVar = this.f73872b;
+        byte b = this.f76104a;
+        TL_stars.TL_starGiftUnique tL_starGiftUnique = this.f76106c;
+        zta ztaVar = this.f76105b;
         switch (b) {
             case 0:
-                d97.m5125s1(fraVar.f40343a).m5284Z3(tL_payments_paymentResult.updates, false);
+                if (ztaVar instanceof cb9) {
+                    ((cb9) ztaVar).m3326s(tL_starGiftUnique);
+                    break;
+                }
                 break;
             default:
-                d97.m5125s1(fraVar.f40343a).m5284Z3(tL_payments_paymentResult.updates, false);
+                if (ztaVar instanceof cb9) {
+                    ((cb9) ztaVar).m3326s(tL_starGiftUnique);
+                    break;
+                }
                 break;
         }
     }

@@ -1,6 +1,6 @@
 .class public abstract Lorg/telegram/tgnet/TLRPC$InputMedia;
 .super Lorg/telegram/tgnet/TLObject;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -27,7 +27,7 @@
     .end annotation
 .end field
 
-.field public file:Lorg/telegram/tgnet/TLRPC$InputFile;
+.field public file:Lgsb;
 
 .field public first_name:Ljava/lang/String;
 
@@ -35,7 +35,7 @@
 
 .field public force_file:Z
 
-.field public geo_point:Lorg/telegram/tgnet/TLRPC$InputGeoPoint;
+.field public geo_point:Lwsb;
 
 .field public heading:I
 
@@ -61,7 +61,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/ArrayList<",
-            "Lorg/telegram/tgnet/TLRPC$InputDocument;",
+            "Lyrb;",
             ">;"
         }
     .end annotation
@@ -69,7 +69,7 @@
 
 .field public stopped:Z
 
-.field public thumb:Lorg/telegram/tgnet/TLRPC$InputFile;
+.field public thumb:Lgsb;
 
 .field public title:Ljava/lang/String;
 
@@ -81,9 +81,9 @@
 
 .field public venue_type:Ljava/lang/String;
 
-.field public video:Lorg/telegram/tgnet/TLRPC$InputDocument;
+.field public video:Lyrb;
 
-.field public video_cover:Lorg/telegram/tgnet/TLRPC$InputPhoto;
+.field public video_cover:Lvub;
 
 .field public video_timestamp:I
 

@@ -1,24 +1,28 @@
 package p000;
 
-import java.io.File;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class eod {
-    /* renamed from: a */
-    public static boolean m6794a(File file) {
-        if (!file.isDirectory()) {
-            file.delete();
-            return true;
-        }
-        File[] listFiles = file.listFiles();
-        if (listFiles == null) {
-            return false;
-        }
-        boolean z = true;
-        for (File file2 : listFiles) {
-            z = m6794a(file2) && z;
-        }
-        return z;
+public final class eod extends TLMethod {
+    public int folder_id;
+
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (n1d) TLObject.TLdeserialize("messages.peerDialogs", -1488325659 != i ? null : new n1d(), inputSerializedData, i, z);
+    }
+
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.getPinnedDialogs";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-692498958);
+        outputSerializedData.writeInt32(this.folder_id);
     }
 }

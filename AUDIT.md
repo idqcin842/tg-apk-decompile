@@ -1,6 +1,6 @@
 # Decompile completeness audit
 
-_generated: 2026-12-27T11:00:25Z_
+_generated: 2027-01-01T04:57:11Z_
 
 ## Verdict
 - **Complete for the layers that can be recovered** — 1 library name(s) referenced by the bytecode are not shipped in this build; 4 are present.
@@ -10,31 +10,31 @@ _generated: 2026-12-27T11:00:25Z_
 | metric | value |
 |---|---|
 | dex entries in APK | 4 |
-| smali classes | 11,447 |
-| smali_classes2 classes | 8,391 |
-| smali_classes3 classes | 1,962 |
+| smali classes | 10,868 |
+| smali_classes2 classes | 8,693 |
+| smali_classes3 classes | 2,032 |
 | smali_classes4 classes | 585 |
-| smali classes total | 22,385 |
-| smali top-level types | 17,590 |
-| jadx java files | 16,729 |
-| jadx declared types | 20,897 |
-| top-level coverage | 92.1% |
-| types with no java file (by base name) | 2,265 |
-| … of which obfuscated-name collisions (`a`, `a0`, …) | 2,237 |
-| … of which named classes | 28 |
+| smali classes total | 22,178 |
+| smali top-level types | 20,106 |
+| jadx java files | 19,227 |
+| jadx declared types | 20,674 |
+| top-level coverage | 93.0% |
+| types with no java file (by base name) | 2,281 |
+| … of which obfuscated-name collisions (`a`, `a0`, …) | 2,251 |
+| … of which named classes | 30 |
 | … dropped by jadx although the class exists in smali | 0 |
-| … outer class not present under that name in the dex (R8 artifact) | 28 |
-| java files containing JADX ERROR | 28 |
+| … outer class not present under that name in the dex (R8 artifact) | 30 |
+| java files containing JADX ERROR | 25 |
 | .so referenced in code | 3 |
-| .so present on disk | 4 (155.1 MB) |
+| .so present on disk | 4 (159.3 MB) |
 | .so entries in APK | 16 |
 
 ## Native ABIs
 
-- `x86_64` — 4 libs
-- `armeabi-v7a` — 4 libs
-- `x86` — 4 libs
 - `arm64-v8a` — 4 libs
+- `x86` — 4 libs
+- `armeabi-v7a` — 4 libs
+- `x86_64` — 4 libs
 
 ## Native libraries loaded by the code
 
@@ -69,6 +69,7 @@ under `a`, `b`, `c` … inside the same package.
 | `CarContext` | outer class absent from the dex under that name (R8 rename/merge artifact) |
 | `Choreographer` | outer class absent from the dex under that name (R8 rename/merge artifact) |
 | `DashMediaSource` | outer class absent from the dex under that name (R8 rename/merge artifact) |
+| `DefaultVideoFrameProcessor` | outer class absent from the dex under that name (R8 rename/merge artifact) |
 | `DynamiteModule` | outer class absent from the dex under that name (R8 rename/merge artifact) |
 | `HlsMediaSource` | outer class absent from the dex under that name (R8 rename/merge artifact) |
 | `LoudnessCodecController` | outer class absent from the dex under that name (R8 rename/merge artifact) |
@@ -81,6 +82,7 @@ under `a`, `b`, `c` … inside the same package.
 | `PaymentFormActivity` | outer class absent from the dex under that name (R8 rename/merge artifact) |
 | `PollVotesAlert` | outer class absent from the dex under that name (R8 rename/merge artifact) |
 | `RemoteUtils` | outer class absent from the dex under that name (R8 rename/merge artifact) |
+| `SingleInputVideoGraph` | outer class absent from the dex under that name (R8 rename/merge artifact) |
 | `Spatializer` | outer class absent from the dex under that name (R8 rename/merge artifact) |
 | `ThemesHorizontalListCell` | outer class absent from the dex under that name (R8 rename/merge artifact) |
 | `WebInstantView` | outer class absent from the dex under that name (R8 rename/merge artifact) |
@@ -92,41 +94,40 @@ under `a`, `b`, `c` … inside the same package.
 | file | reason |
 |---|---|
 | `com/google/android/recaptcha/internal/zztv` | Type inference failed |
-| `org/telegram/messenger/video/MediaCodecVideoConvertor` | Type inference failed |
-| `org/telegram/p006ui/LaunchActivity` | Type inference failed |
+| `org/telegram/p006ui/LaunchActivity` | Types fix failed |
 | `org/telegram/p006ui/Components/ChatActivityEnterView` | JadxRuntimeException in pass: IfRegionVisitor |
-| `p000/d97` | JadxRuntimeException in pass: IfRegionVisitor |
-| `p000/fb7` | Type inference failed |
-| `p000/g92` | Type inference failed |
-| `p000/vr1` | JadxRuntimeException in pass: IfRegionVisitor |
-| `p000/rn1` | NullPointerException in pass: LoopRegionVisitor |
-| `p000/AbstractC1579tj` | Method code generation error |
-| `p000/ot6` | NullPointerException in pass: BlockProcessor |
-| `p000/ot6` | NullPointerException in pass: BlockProcessor |
-| `p000/ot6` | NullPointerException in pass: BlockProcessor |
-| `p000/h5a` | Type inference failed |
-| `p000/sy7` | Type inference failed |
-| `p000/m8c` | Method code generation error |
-| `p000/sv9` | NullPointerException in pass: LoopRegionVisitor |
-| `p000/ipc` | Type inference failed |
-| `p000/nha` | JadxRuntimeException in pass: IfRegionVisitor |
-| `p000/y7c` | JadxRuntimeException in pass: SimplifyVisitor |
-| `p000/gw3` | JadxRuntimeException in pass: SimplifyVisitor |
-| `p000/d48` | NullPointerException in pass: LoopRegionVisitor |
-| `p000/C1518rx` | Type inference failed |
-| `p000/ff6` | NullPointerException in pass: InitCodeVariables |
-| `p000/xmd` | NullPointerException in pass: LoopRegionVisitor |
-| `p000/q8d` | Types fix failed |
-| `p000/ho6` | JadxRuntimeException in pass: IfRegionVisitor |
-| `p000/xm7` | JadxRuntimeException in pass: IfRegionVisitor |
-| `p000/sb7` | Type inference failed |
-| `p000/sb7` | Type inference failed |
-| `p000/sb7` | JadxRuntimeException in pass: IfRegionVisitor |
-| `p000/sb7` | Type inference failed |
-| `p000/sb7` | Type inference failed |
-| `p000/sb7` | JadxRuntimeException in pass: IfRegionVisitor |
-| `p000/sb7` | Type inference failed |
-| `p000/gf3` | Types fix failed |
+| `org/telegram/messenger/video/MediaCodecVideoConvertor` | NullPointerException in pass: ConstructorVisitor |
+| `org/telegram/messenger/video/MediaCodecVideoConvertor` | Method generation error |
+| `org/telegram/messenger/video/MediaCodecVideoConvertor` | NullPointerException in pass: ConstructorVisitor |
+| `p000/nx3` | JadxRuntimeException in pass: SimplifyVisitor |
+| `p000/pg3` | Type inference failed |
+| `p000/d68` | NullPointerException in pass: LoopRegionVisitor |
+| `p000/lve` | JadxRuntimeException in pass: SimplifyVisitor |
+| `p000/wo7` | JadxRuntimeException in pass: IfRegionVisitor |
+| `p000/dq6` | JadxRuntimeException in pass: IfRegionVisitor |
+| `p000/sdg` | NullPointerException in pass: LoopRegionVisitor |
+| `p000/sc7` | Type inference failed |
+| `p000/C0445iy` | Type inference failed |
+| `p000/ra7` | JadxRuntimeException in pass: IfRegionVisitor |
+| `p000/AbstractC1059mk` | Method code generation error |
+| `p000/qh6` | NullPointerException in pass: InitCodeVariables |
+| `p000/rw9` | NullPointerException in pass: LoopRegionVisitor |
+| `p000/AbstractC1522s4` | JadxRuntimeException in pass: IfRegionVisitor |
+| `p000/un1` | NullPointerException in pass: LoopRegionVisitor |
+| `p000/iv6` | NullPointerException in pass: BlockProcessor |
+| `p000/iv6` | NullPointerException in pass: BlockProcessor |
+| `p000/iv6` | NullPointerException in pass: BlockProcessor |
+| `p000/jwe` | Method code generation error |
+| `p000/txf` | Types fix failed |
+| `p000/ref` | Type inference failed |
+| `p000/h6a` | Type inference failed |
+| `p000/hd7` | Type inference failed |
+| `p000/hd7` | Type inference failed |
+| `p000/hd7` | JadxRuntimeException in pass: IfRegionVisitor |
+| `p000/hd7` | Type inference failed |
+| `p000/hd7` | JadxRuntimeException in pass: IfRegionVisitor |
+| `p000/hd7` | Type inference failed |
+| `p000/hd7` | Type inference failed |
 
 `logs/jadx.log`: 1 error lines
 

@@ -1,44 +1,36 @@
 package p000;
 
-import java.nio.ByteBuffer;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class ko3 extends AbstractC0231d2 {
+public final /* synthetic */ class ko3 implements Runnable {
 
-    /* renamed from: n */
-    public static final /* synthetic */ bj4 f37284n;
+    /* renamed from: a */
+    public final /* synthetic */ byte f38299a;
 
-    /* renamed from: r */
-    public static final /* synthetic */ bj4 f37285r;
+    /* renamed from: b */
+    public final /* synthetic */ mo3 f38300b;
 
-    static {
-        u34 u34Var = new u34(ko3.class, "ESDescriptorBox.java");
-        u34Var.m26294e(u34Var.m26293d("getEsDescriptor", "com.googlecode.mp4parser.boxes.mp4.ESDescriptorBox", "", "", "com.googlecode.mp4parser.boxes.mp4.objectdescriptors.ESDescriptor"));
-        u34Var.m26294e(u34Var.m26293d("setEsDescriptor", "com.googlecode.mp4parser.boxes.mp4.ESDescriptorBox", "com.googlecode.mp4parser.boxes.mp4.objectdescriptors.ESDescriptor", "esDescriptor", "void"));
-        f37284n = u34Var.m26294e(u34Var.m26293d("equals", "com.googlecode.mp4parser.boxes.mp4.ESDescriptorBox", "java.lang.Object", "o", "boolean"));
-        f37285r = u34Var.m26294e(u34Var.m26293d("hashCode", "com.googlecode.mp4parser.boxes.mp4.ESDescriptorBox", "", "", "int"));
+    /* renamed from: c */
+    public final /* synthetic */ no3 f38301c;
+
+    public /* synthetic */ ko3(mo3 mo3Var, no3 no3Var, byte b) {
+        this.f38299a = b;
+        this.f38300b = mo3Var;
+        this.f38301c = no3Var;
     }
 
-    public final boolean equals(Object obj) {
-        gc1.m8878s(u34.m26292c(f37284n, this, this, obj));
-        if (this == obj) {
-            return true;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f38299a;
+        no3 no3Var = this.f38301c;
+        mo3 mo3Var = this.f38300b;
+        switch (b) {
+            case 0:
+                no3Var.mo17850I(mo3Var.f44623a, mo3Var.f44624b);
+                break;
+            default:
+                no3Var.mo17854y(mo3Var.f44623a, mo3Var.f44624b);
+                break;
         }
-        if (obj == null || ko3.class != obj.getClass()) {
-            return false;
-        }
-        ByteBuffer byteBuffer = this.f10958e;
-        ByteBuffer byteBuffer2 = ((ko3) obj).f10958e;
-        return byteBuffer != null ? byteBuffer.equals(byteBuffer2) : byteBuffer2 == null;
-    }
-
-    public final int hashCode() {
-        gc1.m8878s(u34.m26291b(f37285r, this, this));
-        ByteBuffer byteBuffer = this.f10958e;
-        if (byteBuffer != null) {
-            return byteBuffer.hashCode();
-        }
-        return 0;
     }
 }

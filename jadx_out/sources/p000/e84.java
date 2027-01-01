@@ -1,69 +1,102 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.util.ArrayList;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class e84 implements Runnable {
+public final class e84 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f14804a;
+    public final z74 f14578a;
+
+    /* renamed from: c */
+    public final long f14580c;
+
+    /* renamed from: d */
+    public long f14581d;
+
+    /* renamed from: e */
+    public long f14582e;
+
+    /* renamed from: f */
+    public long f14583f;
+
+    /* renamed from: g */
+    public long f14584g;
+
+    /* renamed from: h */
+    public boolean f14585h;
+
+    /* renamed from: j */
+    public float f14587j;
+
+    /* renamed from: k */
+    public float f14588k;
+
+    /* renamed from: m */
+    public float f14590m;
+
+    /* renamed from: n */
+    public float f14591n;
+
+    /* renamed from: o */
+    public float f14592o;
+
+    /* renamed from: p */
+    public long f14593p;
+
+    /* renamed from: q */
+    public final /* synthetic */ f84 f14594q;
 
     /* renamed from: b */
-    public final /* synthetic */ Throwable f14805b;
+    public final long f14579b = f84.f17740g.nextLong();
 
-    public /* synthetic */ e84(Throwable th, byte b) {
-        this.f14804a = b;
-        this.f14805b = th;
+    /* renamed from: i */
+    public final ArrayList f14586i = new ArrayList();
+
+    /* renamed from: l */
+    public float f14589l = Float.MAX_VALUE;
+
+    public e84(f84 f84Var, z74 z74Var, long j) {
+        this.f14594q = f84Var;
+        this.f14578a = z74Var;
+        this.f14593p = j;
+        this.f14583f = j;
+        this.f14580c = j;
+        m5811b(z74Var, j);
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f14804a;
-        int i = 0;
-        Throwable th = this.f14805b;
-        switch (b) {
-            case 0:
-                try {
-                    f84.m7255j().f17644a.write(f84.m7255j().f17645b.format(System.currentTimeMillis()) + " E/tmessages: " + th + "\n");
-                    StackTraceElement[] stackTrace = th.getStackTrace();
-                    for (int i2 = 0; i2 < stackTrace.length; i2++) {
-                        f84.m7255j().f17644a.write(f84.m7255j().f17645b.format(System.currentTimeMillis()) + " E/tmessages: \tat " + stackTrace[i2] + "\n");
-                    }
-                    Throwable cause = th.getCause();
-                    if (cause != null) {
-                        f84.m7255j().f17644a.write(f84.m7255j().f17645b.format(System.currentTimeMillis()) + " E/tmessages: Caused by " + cause + "\n");
-                        StackTraceElement[] stackTrace2 = cause.getStackTrace();
-                        while (i < stackTrace2.length) {
-                            f84.m7255j().f17644a.write(f84.m7255j().f17645b.format(System.currentTimeMillis()) + " E/tmessages: \tat " + stackTrace2[i] + "\n");
-                            i++;
-                        }
-                    }
-                    f84.m7255j().f17644a.flush();
-                    break;
-                } catch (Exception e) {
-                    e.printStackTrace();
-                }
-            default:
-                try {
-                    f84.m7255j().f17644a.write(f84.m7255j().f17645b.format(System.currentTimeMillis()) + " FATAL/tmessages: " + th + "\n");
-                    StackTraceElement[] stackTrace3 = th.getStackTrace();
-                    for (int i3 = 0; i3 < stackTrace3.length; i3++) {
-                        f84.m7255j().f17644a.write(f84.m7255j().f17645b.format(System.currentTimeMillis()) + " FATAL/tmessages: \tat " + stackTrace3[i3] + "\n");
-                    }
-                    Throwable cause2 = th.getCause();
-                    if (cause2 != null) {
-                        f84.m7255j().f17644a.write(f84.m7255j().f17645b.format(System.currentTimeMillis()) + " E/tmessages: Caused by " + cause2 + "\n");
-                        StackTraceElement[] stackTrace4 = cause2.getStackTrace();
-                        while (i < stackTrace4.length) {
-                            f84.m7255j().f17644a.write(f84.m7255j().f17645b.format(System.currentTimeMillis()) + " E/tmessages: \tat " + stackTrace4[i] + "\n");
-                            i++;
-                        }
-                    }
-                    f84.m7255j().f17644a.flush();
-                } catch (Exception e2) {
-                    e2.printStackTrace();
-                }
-                boolean z = cy0.f10488a;
-                break;
+    /* renamed from: a */
+    public final void m5810a(long j) {
+        long j2 = this.f14583f;
+        if (j2 < 0 || this.f14585h) {
+            return;
         }
+        this.f14581d = (j - j2) + this.f14581d;
+        this.f14582e = Math.max(0L, Math.min(j, this.f14594q.f17746f + 15000) - this.f14583f) + this.f14582e;
+        this.f14583f = j;
+    }
+
+    /* renamed from: b */
+    public final void m5811b(z74 z74Var, long j) {
+        float f = z74Var.f92617g;
+        float f2 = z74Var.f92616f;
+        float f3 = this.f14590m;
+        if (f3 > 0.0f && (f2 > this.f14592o || f < this.f14591n)) {
+            if (j - this.f14593p >= 300) {
+                this.f14586i.add(new float[]{this.f14589l, f3});
+            }
+            this.f14589l = Float.MAX_VALUE;
+            this.f14590m = 0.0f;
+            this.f14593p = j;
+        }
+        float f4 = this.f14589l;
+        this.f14591n = f2;
+        this.f14589l = Math.min(f4, f2);
+        float f5 = this.f14590m;
+        this.f14592o = f;
+        this.f14590m = Math.max(f5, f);
+        this.f14587j = z74Var.f92618h;
+        this.f14588k = z74Var.f92619i;
     }
 }

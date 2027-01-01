@@ -1,72 +1,60 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import p003j$.util.Objects;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class kf7 {
+public final class kf7 implements od7 {
 
     /* renamed from: a */
-    public int[] f36717a;
+    public final float f37341a;
 
     /* renamed from: b */
-    public int f36718b;
+    public final jf7 f37342b;
+
+    /* renamed from: c */
+    public final jf7 f37343c;
+
+    public kf7(float f, jf7 jf7Var, jf7 jf7Var2) {
+        this.f37341a = f;
+        this.f37342b = jf7Var;
+        this.f37343c = jf7Var2;
+    }
+
+    @Override // p000.od7
+    /* renamed from: a */
+    public final nl4 mo4792a() {
+        return null;
+    }
+
+    @Override // p000.od7
+    /* renamed from: c */
+    public final byte[] mo4794c() {
+        return null;
+    }
 
     public final boolean equals(Object obj) {
-        if (obj instanceof kf7) {
-            kf7 kf7Var = (kf7) obj;
-            int i = kf7Var.f36718b;
-            int i2 = this.f36718b;
-            if (i == i2) {
-                int[] iArr = this.f36717a;
-                int[] iArr2 = kf7Var.f36717a;
-                sn5 m24942a = sre.m24942a(0, i2);
-                int i3 = m24942a.f67166a;
-                int i4 = m24942a.f67167b;
-                if (i3 > i4) {
-                    return true;
-                }
-                while (iArr[i3] == iArr2[i3]) {
-                    if (i3 == i4) {
-                        return true;
-                    }
-                    i3++;
-                }
-                return false;
-            }
+        if (!(obj instanceof kf7)) {
+            return false;
         }
-        return false;
+        kf7 kf7Var = (kf7) obj;
+        return Float.compare(this.f37341a, kf7Var.f37341a) == 0 && Objects.equals(this.f37342b, kf7Var.f37342b) && Objects.equals(this.f37343c, kf7Var.f37343c);
     }
 
     public final int hashCode() {
-        int[] iArr = this.f36717a;
-        int i = this.f36718b;
-        int i2 = 0;
-        for (int i3 = 0; i3 < i; i3++) {
-            i2 += iArr[i3] * 31;
-        }
-        return i2;
+        int floatToIntBits = Float.floatToIntBits(this.f37341a) * 31;
+        jf7 jf7Var = this.f37342b;
+        int hashCode = (floatToIntBits + (jf7Var != null ? jf7Var.hashCode() : 0)) * 31;
+        jf7 jf7Var2 = this.f37343c;
+        return hashCode + (jf7Var2 != null ? jf7Var2.hashCode() : 0);
     }
 
     public final String toString() {
-        StringBuilder sb = new StringBuilder("[");
-        int[] iArr = this.f36717a;
-        int i = this.f36718b;
-        int i2 = 0;
-        while (true) {
-            if (i2 >= i) {
-                sb.append((CharSequence) "]");
-                break;
-            }
-            int i3 = iArr[i2];
-            if (i2 == -1) {
-                sb.append((CharSequence) "...");
-                break;
-            }
-            if (i2 != 0) {
-                sb.append((CharSequence) ", ");
-            }
-            sb.append(i3);
-            i2++;
-        }
-        return sb.toString();
+        return "ReplayGain Xing/Info: peak=" + this.f37341a + ", field 1=" + this.f37342b + ", field 2=" + this.f37343c;
+    }
+
+    @Override // p000.od7
+    /* renamed from: b */
+    public final void mo4793b(er6 er6Var) {
     }
 }

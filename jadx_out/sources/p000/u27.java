@@ -1,54 +1,89 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.TLRPC;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class u27 extends k82 {
+public final class u27 extends z5e {
 
-    /* renamed from: W */
-    public Runnable f72093W;
+    /* renamed from: w0 */
+    public final /* synthetic */ z27 f74097w0;
 
-    @Override // p000.k82, p000.p73
-    /* renamed from: N */
-    public final void mo785N() {
-        super.mo785N();
-        Runnable runnable = this.f72093W;
-        if (runnable != null) {
-            AbstractC1097nl.m16800r(runnable);
-            this.f72093W = null;
-        }
-        t27 t27Var = new t27(this, (byte) 0);
-        this.f72093W = t27Var;
-        AbstractC1097nl.m16739e3(t27Var);
+    public u27(z27 z27Var) {
+        this.f74097w0 = z27Var;
+        this.f36302g0 = z27Var.f92041g0.f17117J;
     }
 
-    @Override // p000.k82
-    /* renamed from: V */
-    public final void mo13802V() {
-        Runnable runnable = this.f72093W;
-        if (runnable != null) {
-            AbstractC1097nl.m16800r(runnable);
-            this.f72093W = null;
+    @Override // p000.k6e
+    /* renamed from: H */
+    public final void mo11998H(int i, int i2, h27 h27Var) {
+        gr1 gr1Var;
+        h27 h27Var2;
+        z27 z27Var = this.f74097w0;
+        u27 u27Var = z27Var.f92037e;
+        int i3 = u27Var.f36325v - u27Var.f36324u;
+        f37 f37Var = z27Var.f92041g0;
+        if (i3 > ra7.m25539w1(f37Var.f17130x).f65581r4.f38654e2.m28055f()) {
+            z27Var.m33452f();
+            return;
         }
-        if (cy0.f10488a) {
-            f84.m7247b("chatItemAnimator disable notifications");
+        l27 l27Var = f37Var.f17122d;
+        l27Var.f39503e = u27Var.f36324u;
+        l27Var.f39504f = u27Var.f36325v;
+        h27 m33447a = z27Var.m33447a(h27Var);
+        if (m33447a != null && ((gr1Var = f37Var.f17122d.f39502d) == null || gr1Var.f23574m || (h27Var2 = gr1Var.f23562a) == null || h27Var2.m9922j1() != m33447a.m9922j1())) {
+            f37Var.f17122d.f39502d = gr1.m9127b(i, i2, m33447a);
+        }
+        f37Var.mo6294b();
+        f37Var.m6689a(true);
+    }
+
+    @Override // p000.k6e
+    /* renamed from: a */
+    public final boolean mo11999a() {
+        h27 m33447a;
+        TLRPC.Message message;
+        z27 z27Var = this.f74097w0;
+        if (z27Var.f92029a == 0 && (m33447a = z27Var.m33447a(null)) != null && (message = m33447a.f25345k) != null && message.rich_message != null) {
+            return false;
+        }
+        l27 l27Var = z27Var.f92041g0.f17122d;
+        return l27Var == null || !l27Var.f39517s;
+    }
+
+    @Override // p000.k6e
+    /* renamed from: d */
+    public final boolean mo12001d() {
+        h27 m33447a;
+        TLRPC.Message message;
+        z27 z27Var = this.f74097w0;
+        int i = z27Var.f92029a;
+        if (i != 0 || z27Var.f92041g0.f17122d.f39507i) {
+            return false;
+        }
+        return i != 0 || (m33447a = z27Var.m33447a(null)) == null || (message = m33447a.f25345k) == null || message.rich_message == null || gj9.m8618c(z27Var.m33447a(null));
+    }
+
+    @Override // p000.k6e
+    /* renamed from: p */
+    public final s7e mo12004p() {
+        return this.f36302g0;
+    }
+
+    @Override // p000.z5e, p000.k6e
+    /* renamed from: v */
+    public final void mo14158v() {
+        super.mo14158v();
+        C0959jv c0959jv = this.f74097w0.f92039f;
+        if (c0959jv != null) {
+            c0959jv.invalidate();
         }
     }
 
-    @Override // p000.k82, p000.p73, p000.r49
-    /* renamed from: g */
-    public final void mo7406g() {
-        super.mo7406g();
-        Runnable runnable = this.f72093W;
-        if (runnable != null) {
-            AbstractC1097nl.m16800r(runnable);
-        }
-        t27 t27Var = new t27(this, (byte) 1);
-        this.f72093W = t27Var;
-        AbstractC1097nl.m16739e3(t27Var);
-    }
-
-    @Override // p000.p73
-    /* renamed from: F */
-    public final void mo14453F() {
+    @Override // p000.k6e
+    /* renamed from: y */
+    public final boolean mo14160y(h27 h27Var) {
+        z27 z27Var = this.f74097w0;
+        return z27Var.f92029a == 0 && !z27Var.f92041g0.f17122d.f39507i && m14159w();
     }
 }

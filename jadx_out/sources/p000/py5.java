@@ -1,65 +1,53 @@
 package p000;
 
-import java.util.logging.Logger;
+import org.telegram.p006ui.LaunchActivity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class py5 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class py5 implements Runnable {
 
     /* renamed from: a */
-    public final Object f58495a;
+    public final /* synthetic */ byte f61366a;
 
     /* renamed from: b */
-    public final Object f58496b;
+    public final /* synthetic */ ty5 f61367b;
 
-    /* renamed from: c */
-    public volatile Object f58497c;
+    public /* synthetic */ py5(ty5 ty5Var, byte b) {
+        this.f61366a = b;
+        this.f61367b = ty5Var;
+    }
 
-    public py5(Class cls, byte b) {
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f61366a;
+        ty5 ty5Var = this.f61367b;
         switch (b) {
-            case 3:
-                this.f58496b = new q61();
-                this.f58495a = cls.getName();
-                break;
+            case 0:
+                String str = LaunchActivity.f54483G1;
+                try {
+                    ty5Var.run();
+                    break;
+                } catch (Exception e) {
+                    u94.m28732g(e);
+                    return;
+                }
+            case 1:
+                String str2 = LaunchActivity.f54483G1;
+                try {
+                    ty5Var.run();
+                    break;
+                } catch (Exception e2) {
+                    u94.m28732g(e2);
+                    return;
+                }
             default:
-                this.f58496b = new Object();
-                this.f58495a = cls.getName();
-                break;
+                String str3 = LaunchActivity.f54483G1;
+                try {
+                    ty5Var.run();
+                    break;
+                } catch (Exception e3) {
+                    u94.m28732g(e3);
+                }
         }
-    }
-
-    /* renamed from: a */
-    public final Logger m22344a() {
-        Logger logger = (Logger) this.f58497c;
-        if (logger != null) {
-            return logger;
-        }
-        synchronized (this.f58496b) {
-            Logger logger2 = (Logger) this.f58497c;
-            if (logger2 != null) {
-                return logger2;
-            }
-            Logger logger3 = Logger.getLogger((String) this.f58495a);
-            this.f58497c = logger3;
-            return logger3;
-        }
-    }
-
-    /* renamed from: b */
-    public final synchronized int[] m22345b() {
-        if (((int[]) this.f58497c) == null) {
-            this.f58497c = ((qk8) this.f58495a).m22774b(this);
-        }
-        return (int[]) this.f58497c;
-    }
-
-    public py5(String str, wg4 wg4Var, fn4 fn4Var, ev2 ev2Var) {
-        this.f58495a = str;
-        this.f58496b = new Object();
-    }
-
-    public py5(int[] iArr, qk8 qk8Var) {
-        this.f58496b = iArr;
-        this.f58495a = qk8Var;
     }
 }

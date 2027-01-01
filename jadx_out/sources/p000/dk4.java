@@ -1,50 +1,35 @@
 package p000;
 
-import android.os.SystemClock;
-import android.view.MotionEvent;
-import android.view.View;
-import android.view.ViewParent;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
 /* loaded from: classes.dex */
-public final class dk4 implements Runnable {
+public final class dk4 extends ku2 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f12978a;
+    public ek4 f12330a;
 
     /* renamed from: b */
-    public final /* synthetic */ ek4 f12979b;
+    public /* synthetic */ Object f12331b;
 
-    public /* synthetic */ dk4(ek4 ek4Var, byte b) {
-        this.f12978a = b;
-        this.f12979b = ek4Var;
+    /* renamed from: c */
+    public int f12332c;
+
+    /* renamed from: d */
+    public final /* synthetic */ ek4 f12333d;
+
+    /* renamed from: e */
+    public Object f12334e;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public dk4(ek4 ek4Var, ju2 ju2Var) {
+        super(ju2Var);
+        this.f12333d = ek4Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f12978a;
-        ek4 ek4Var = this.f12979b;
-        switch (b) {
-            case 0:
-                ViewParent parent = ek4Var.f15677d.getParent();
-                if (parent != null) {
-                    parent.requestDisallowInterceptTouchEvent(true);
-                    break;
-                }
-                break;
-            default:
-                ek4Var.m6639a();
-                View view = ek4Var.f15677d;
-                if (view.isEnabled() && !view.isLongClickable() && ek4Var.mo6641c()) {
-                    view.getParent().requestDisallowInterceptTouchEvent(true);
-                    long uptimeMillis = SystemClock.uptimeMillis();
-                    MotionEvent obtain = MotionEvent.obtain(uptimeMillis, uptimeMillis, 3, 0.0f, 0.0f, 0);
-                    view.onTouchEvent(obtain);
-                    obtain.recycle();
-                    ek4Var.f15680h = true;
-                    break;
-                }
-                break;
-        }
+    @Override // p000.xd0
+    public final Object invokeSuspend(Object obj) {
+        this.f12331b = obj;
+        this.f12332c |= TLObject.FLAG_31;
+        return this.f12333d.mo2478c(null, this);
     }
 }

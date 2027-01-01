@@ -1,6 +1,6 @@
 .class public Lorg/webrtc/SurfaceViewRenderer;
 .super Landroid/view/SurfaceView;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Landroid/view/SurfaceHolder$Callback;
@@ -578,7 +578,7 @@
 
     .line 115
     .line 116
-    invoke-static {v2, v4, v5, v0, v3}, Lop2;->v(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
+    invoke-static {v2, v4, v5, v0, v3}, Lpp2;->v(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
 
     .line 117
     .line 118
@@ -908,15 +908,15 @@
 
     .line 22
     :cond_3
-    new-instance p2, Lot;
+    new-instance p2, Lhu;
 
     .line 23
     .line 24
-    const/16 p3, 0xf
+    const/16 p3, 0x10
 
     .line 25
     .line 26
-    invoke-direct {p2, p0, v1, p1, p3}, Lot;-><init>(Ljava/lang/Object;IIB)V
+    invoke-direct {p2, p0, v1, p1, p3}, Lhu;-><init>(Ljava/lang/Object;IIB)V
 
     .line 27
     .line 28

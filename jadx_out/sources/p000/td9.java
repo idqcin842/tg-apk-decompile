@@ -1,79 +1,87 @@
 package p000;
 
 import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.RectF;
+import android.text.TextUtils;
 import android.view.View;
-import android.widget.HorizontalScrollView;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class td9 extends HorizontalScrollView {
-
-    /* renamed from: a */
-    public final ce4 f70049a;
+public final class td9 extends sre {
 
     /* renamed from: b */
-    public final C1545sm f70050b;
+    public static final /* synthetic */ int f71959b = 0;
 
-    /* renamed from: c */
-    public final C1545sm f70051c;
+    static {
+        sre.m27314h(new td9());
+    }
 
+    @Override // p000.sre
+    /* renamed from: b */
+    public final void mo181b(View view, tre treVar, boolean z, dte dteVar, ite iteVar) {
+        h27 h27Var;
+        hy6 hy6Var;
+        ud9 ud9Var = (ud9) view;
+        si0 si0Var = (si0) treVar.f73107H;
+        eg9 eg9Var = (eg9) treVar.f73108I;
+        ud9Var.f85594a = si0Var;
+        ud9Var.f75265W = eg9Var;
+        ud9Var.f75259Q = x96.f85302a0;
+        ud9Var.m31864c(si0Var);
+        ud9Var.f75252J.m8347b();
+        TLRPC.Document m28875i = ud9Var.m28875i();
+        if (ud9Var.f75267b0 != m28875i) {
+            ud9Var.f75267b0 = m28875i;
+            if (m28875i == null) {
+                h27Var = null;
+            } else {
+                TLRPC.TL_message tL_message = new TLRPC.TL_message();
+                tL_message.out = true;
+                tL_message.f52123id = -Long.valueOf(m28875i.f52117id).hashCode();
+                tL_message.peer_id = new l7c();
+                l7c l7cVar = new l7c();
+                tL_message.from_id = l7cVar;
+                u6c u6cVar = tL_message.peer_id;
+                int i = ud9Var.f75271n;
+                long m27344e = sue.m27337h(i).m27344e();
+                u6cVar.user_id = m27344e;
+                l7cVar.user_id = m27344e;
+                tL_message.date = (int) (System.currentTimeMillis() / 1000);
+                tL_message.message = "";
+                TLRPC.TL_messageMediaDocument tL_messageMediaDocument = new TLRPC.TL_messageMediaDocument();
+                tL_message.media = tL_messageMediaDocument;
+                tL_messageMediaDocument.flags |= 3;
+                tL_messageMediaDocument.document = m28875i;
+                tL_message.flags |= 768;
+                si0 si0Var2 = ud9Var.f85594a;
+                if (si0Var2 != null && (hy6Var = si0Var2.f69509g) != null && !TextUtils.isEmpty(hy6Var.f28521e)) {
+                    tL_message.attachPath = ud9Var.f85594a.f69509g.f28521e;
+                }
+                h27Var = new h27(i, tL_message, false, true);
+            }
+            ud9Var.f75266a0 = h27Var;
+        }
+        ud9Var.m28874g(m28875i);
+        ud9Var.m28877l();
+        if (ud9Var.f75260R) {
+            ud9Var.m28878m(false);
+        }
+        ud9Var.requestLayout();
+        ud9Var.invalidate();
+    }
+
+    @Override // p000.sre
     /* renamed from: d */
-    public final /* synthetic */ yd9 f70052d;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public td9(yd9 yd9Var, Context context) {
-        super(context);
-        this.f70052d = yd9Var;
-        this.f70049a = new ce4((byte) 5);
-        d03 d03Var = d03.f10810h;
-        this.f70050b = new C1545sm(300L, this, d03Var);
-        this.f70051c = new C1545sm(300L, this, d03Var);
+    public final View mo182d(Context context, o59 o59Var, int i, s7e s7eVar) {
+        ud9 ud9Var = new ud9(i, s7eVar, context);
+        ud9Var.setBackground(new qe9(w7e.m30895u0(w7e.f81467X5, s7eVar)));
+        ud9Var.f75269d0 = true;
+        return ud9Var;
     }
 
-    @Override // android.view.ViewGroup, android.view.View
-    public final void dispatchDraw(Canvas canvas) {
-        Canvas canvas2;
-        float m24799d = this.f70050b.m24799d(canScrollHorizontally(-1));
-        float m24799d2 = this.f70051c.m24799d(canScrollHorizontally(1));
-        if (m24799d > 0.0f || m24799d2 > 0.0f) {
-            canvas2 = canvas;
-            canvas2.saveLayerAlpha(getScrollX(), 0.0f, getWidth() + getScrollX(), getHeight(), zk7.f90703d4, 31);
-        } else {
-            canvas2 = canvas;
-        }
-        super.dispatchDraw(canvas2);
-        if (m24799d > 0.0f || m24799d2 > 0.0f) {
-            canvas2.save();
-            ce4 ce4Var = this.f70049a;
-            if (m24799d > 0.0f) {
-                RectF rectF = AbstractC1097nl.f46076P;
-                rectF.set(getScrollX(), 0.0f, AbstractC1097nl.m16645M(48.0f) + getScrollX(), getHeight());
-                ce4Var.m3992t(canvas2, rectF, 0, m24799d);
-            }
-            if (m24799d2 > 0.0f) {
-                RectF rectF2 = AbstractC1097nl.f46076P;
-                rectF2.set((getWidth() + getScrollX()) - AbstractC1097nl.m16645M(48.0f), 0.0f, getWidth() + getScrollX(), getHeight());
-                ce4Var.m3992t(canvas2, rectF2, 2, m24799d2);
-            }
-            canvas2.restore();
-        }
-    }
-
-    @Override // android.widget.HorizontalScrollView, android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        int mode = View.MeasureSpec.getMode(i);
-        if (mode == 1073741824) {
-            super.onMeasure(i, i2);
-            return;
-        }
-        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), 0), i2);
-        int measuredWidth = getMeasuredWidth();
-        int i3 = this.f70052d.f86870l0;
-        if (mode == Integer.MIN_VALUE) {
-            i3 = Math.min(i3, View.MeasureSpec.getSize(i));
-        }
-        setMeasuredDimension(Math.min(measuredWidth, i3), getMeasuredHeight());
+    @Override // p000.sre
+    /* renamed from: f */
+    public final boolean mo869f() {
+        return false;
     }
 }

@@ -1,25 +1,27 @@
 package p000;
 
-import androidx.recyclerview.widget.RecyclerView;
+import android.content.Context;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class oz9 extends z49 {
+public final class oz9 extends ok8 {
 
-    /* renamed from: a */
-    public final /* synthetic */ rz9 f55813a;
+    /* renamed from: Q */
+    public final /* synthetic */ pz9 f57595Q;
 
-    public oz9(rz9 rz9Var) {
-        this.f55813a = rz9Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public oz9(pz9 pz9Var, Context context) {
+        super(2, null, context);
+        this.f57595Q = pz9Var;
     }
 
-    @Override // p000.z49
-    /* renamed from: b */
-    public final void mo1931b(RecyclerView recyclerView, int i, int i2) {
-        rz9 rz9Var = this.f55813a;
-        if (rz9Var.f43465j1.f25874J1) {
-            AbstractC1097nl.m16822v1(rz9Var.f64978T1);
+    @Override // android.view.View
+    public final void invalidate() {
+        super.invalidate();
+        pz9 pz9Var = this.f57595Q;
+        if (pz9Var.getParent() instanceof View) {
+            ((View) pz9Var.getParent()).invalidate();
         }
-        rz9Var.m23981V0();
     }
 }

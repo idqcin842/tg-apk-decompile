@@ -1,37 +1,54 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
+import android.content.Context;
+import android.os.Build;
+import android.util.Log;
+import android.widget.PopupWindow;
+import java.lang.reflect.Method;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class m07 implements InterfaceC1803zl {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class m07 extends d66 implements xz6 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f40875a;
+    /* renamed from: X */
+    public static final Method f42151X;
 
-    /* renamed from: b */
-    public final /* synthetic */ Object f40876b;
+    /* renamed from: W */
+    public qz4 f42152W;
 
-    public /* synthetic */ m07(Object obj, byte b) {
-        this.f40875a = b;
-        this.f40876b = obj;
+    static {
+        try {
+            if (Build.VERSION.SDK_INT <= 28) {
+                f42151X = PopupWindow.class.getDeclaredMethod("setTouchModal", Boolean.TYPE);
+            }
+        } catch (NoSuchMethodException unused) {
+            Log.i("MenuPopupWindow", "Could not find method setTouchModal() on PopupWindow. Oh well.");
+        }
     }
 
-    @Override // p000.InterfaceC1803zl
-    /* renamed from: a */
-    public final void mo15246a(TLRPC.Document document) {
-        byte b = this.f40875a;
-        Object obj = this.f40876b;
-        switch (b) {
-            case 0:
-                AbstractC1097nl.m16739e3(new oj6((w07) obj, document));
-                break;
-            case 1:
-                AbstractC1097nl.m16739e3(new fw8((pw8) obj, document));
-                break;
-            default:
-                AbstractC1097nl.m16739e3(new woa(obj, (Object) document, (byte) 14));
-                break;
+    @Override // p000.xz6
+    /* renamed from: g */
+    public final void mo16039g(uz6 uz6Var, yz6 yz6Var) {
+        qz4 qz4Var = this.f42152W;
+        if (qz4Var != null) {
+            qz4Var.mo16039g(uz6Var, yz6Var);
         }
+    }
+
+    @Override // p000.xz6
+    /* renamed from: m */
+    public final void mo16040m(uz6 uz6Var, yz6 yz6Var) {
+        qz4 qz4Var = this.f42152W;
+        if (qz4Var != null) {
+            qz4Var.mo16040m(uz6Var, yz6Var);
+        }
+    }
+
+    @Override // p000.d66
+    /* renamed from: q */
+    public final vo3 mo4553q(Context context, boolean z) {
+        l07 l07Var = new l07(context, z);
+        l07Var.setHoverListener(this);
+        return l07Var;
     }
 }

@@ -1,127 +1,173 @@
 package p000;
 
-import java.nio.ByteBuffer;
+import android.media.AudioDescriptor;
+import android.media.AudioDeviceInfo;
+import android.media.AudioProfile;
+import android.os.Build;
 import java.util.ArrayList;
-import java.util.Collections;
+import java.util.Iterator;
 import java.util.List;
+import java.util.TreeSet;
+import org.telegram.tgnet.TLObject;
+import p003j$.util.Comparator$CC;
+import p003j$.util.Comparator$EL;
+import p003j$.util.List;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class lla extends xte {
+public abstract class lla {
 
     /* renamed from: a */
-    public final rv7 f39736a = new rv7();
+    public static final s79 f40971a = kn5.m14652u(12);
 
-    /* renamed from: b */
-    public final xa1 f39737b = new xa1();
-
-    /* renamed from: c */
-    public xob f39738c;
-
-    @Override // p000.xte
-    /* renamed from: b */
-    public final bc7 mo1738b(dc7 dc7Var, ByteBuffer byteBuffer) {
-        zb7 nlaVar;
-        long j;
-        xob xobVar = this.f39738c;
-        if (xobVar == null || dc7Var.f12315r != xobVar.m30875e()) {
-            xob xobVar2 = new xob(dc7Var.f29031e);
-            this.f39738c = xobVar2;
-            xobVar2.m30871a(dc7Var.f29031e - dc7Var.f12315r);
+    /* renamed from: a */
+    public static kn5 m15712a(AudioDeviceInfo audioDeviceInfo) {
+        List<AudioProfile> audioProfiles = audioDeviceInfo.getAudioProfiles();
+        TreeSet treeSet = new TreeSet(Comparator$EL.reversed(Comparator$CC.comparing(new s10((byte) 0))));
+        for (AudioProfile audioProfile : audioProfiles) {
+            if (audioProfile.getEncapsulationType() != 1 && jwe.m13815P(audioProfile.getFormat())) {
+                for (int i : audioProfile.getChannelMasks()) {
+                    treeSet.add(Integer.valueOf(i));
+                }
+            }
         }
-        byte[] array = byteBuffer.array();
-        int limit = byteBuffer.limit();
-        rv7 rv7Var = this.f39736a;
-        rv7Var.m23910L(limit, array);
-        xa1 xa1Var = this.f39737b;
-        xa1Var.m30327j(limit, array);
-        xa1Var.m30331n(39);
-        long m30323f = (xa1Var.m30323f(1) << 32) | xa1Var.m30323f(32);
-        xa1Var.m30331n(20);
-        int m30323f2 = xa1Var.m30323f(12);
-        int m30323f3 = xa1Var.m30323f(8);
-        rv7Var.m23913O(14);
-        if (m30323f3 == 0) {
-            nlaVar = new nla();
-        } else if (m30323f3 == 255) {
-            long m23901C = rv7Var.m23901C();
-            int i = m30323f2 - 4;
-            rv7Var.m23921k(0, i, new byte[i]);
-            nlaVar = new ol8(m23901C, m30323f, (byte) 0);
-        } else if (m30323f3 == 4) {
-            int m23899A = rv7Var.m23899A();
-            ArrayList arrayList = new ArrayList(m23899A);
-            for (int i2 = 0; i2 < m23899A; i2++) {
-                rv7Var.m23901C();
-                boolean z = (rv7Var.m23899A() & 128) != 0;
-                ArrayList arrayList2 = new ArrayList();
-                if (!z) {
-                    int m23899A2 = rv7Var.m23899A();
-                    boolean z2 = (m23899A2 & 64) != 0;
-                    boolean z3 = (m23899A2 & 32) != 0;
-                    if (z2) {
-                        rv7Var.m23901C();
-                    } else {
-                        int m23899A3 = rv7Var.m23899A();
-                        ArrayList arrayList3 = new ArrayList(m23899A3);
-                        for (int i3 = 0; i3 < m23899A3; i3++) {
-                            rv7Var.m23899A();
-                            rv7Var.m23901C();
-                            arrayList3.add(new gff((byte) 24));
+        return kn5.m14649q(treeSet);
+    }
+
+    /* renamed from: b */
+    public static kn5 m15713b(AudioDeviceInfo audioDeviceInfo) {
+        int type;
+        kn5 kn5Var;
+        int speakerLayoutChannelMask;
+        boolean m22339a = p3h.m22339a(audioDeviceInfo.getType());
+        s79 s79Var = f40971a;
+        if (!m22339a) {
+            if (audioDeviceInfo.getType() == 1) {
+                return kn5.m14652u(4);
+            }
+            int type2 = audioDeviceInfo.getType();
+            int i = Build.VERSION.SDK_INT;
+            if (type2 == 2) {
+                if (i >= 36 && (speakerLayoutChannelMask = audioDeviceInfo.getSpeakerLayoutChannelMask()) != 0 && speakerLayoutChannelMask != 1) {
+                    return kn5.m14652u(Integer.valueOf(speakerLayoutChannelMask));
+                }
+                y0g.m32563g("SpeakerLayoutUtil", "Built-in speaker's getSpeakerLayoutChannelMask not usable, defaulting to stereo.");
+                return s79Var;
+            }
+            if (i >= 31) {
+                if (audioDeviceInfo.getType() == 10) {
+                    kn5 m15712a = m15712a(audioDeviceInfo);
+                    if (!m15712a.isEmpty()) {
+                        return m15712a;
+                    }
+                    kn5 m26443n = AbstractC1516rz.m26443n(audioDeviceInfo.getAudioDescriptors());
+                    if (!m26443n.isEmpty()) {
+                        return m26443n;
+                    }
+                } else {
+                    int type3 = audioDeviceInfo.getType();
+                    if (i >= 31 && type3 == 29) {
+                        kn5 m15712a2 = m15712a(audioDeviceInfo);
+                        if (!m15712a2.isEmpty()) {
+                            return m15712a2;
                         }
-                        arrayList2 = arrayList3;
+                        List<AudioDescriptor> audioDescriptors = audioDeviceInfo.getAudioDescriptors();
+                        if (i >= 34) {
+                            if (i < 34 || audioDescriptors == null) {
+                                hk4 hk4Var = kn5.f38170b;
+                                kn5Var = s79.f68631e;
+                            } else {
+                                ArrayList arrayList = new ArrayList();
+                                Iterator<AudioDescriptor> it = audioDescriptors.iterator();
+                                while (it.hasNext()) {
+                                    AudioDescriptor m5593b = e00.m5593b(it.next());
+                                    if (m5593b.getStandard() == 2) {
+                                        byte[] descriptor = m5593b.getDescriptor();
+                                        if (descriptor.length != 3) {
+                                            y0g.m32563g("AudioDescriptorUtil", "Invalid SADB length: " + descriptor.length);
+                                        } else {
+                                            if (Build.VERSION.SDK_INT >= 34 && descriptor.length == 3) {
+                                                byte b = descriptor[0];
+                                                r10 = (b & 1) != 0 ? 12 : 0;
+                                                if ((b & 2) != 0) {
+                                                    r10 |= 32;
+                                                }
+                                                if ((b & 4) != 0) {
+                                                    r10 |= 16;
+                                                }
+                                                if ((b & 8) != 0) {
+                                                    r10 |= xm7.f86620U2;
+                                                }
+                                                if ((b & 16) != 0) {
+                                                    r10 |= 1024;
+                                                }
+                                                if ((b & 32) != 0) {
+                                                    r10 |= 768;
+                                                }
+                                                if ((b & 128) != 0) {
+                                                    r10 |= 201326592;
+                                                }
+                                                byte b2 = descriptor[1];
+                                                if ((b2 & 1) != 0) {
+                                                    r10 |= 81920;
+                                                }
+                                                if ((b2 & 2) != 0) {
+                                                    r10 |= TLObject.FLAG_13;
+                                                }
+                                                if ((b2 & 4) != 0) {
+                                                    r10 |= 32768;
+                                                }
+                                                if ((b2 & 8) != 0) {
+                                                    r10 |= 6144;
+                                                }
+                                                if ((b2 & 16) != 0) {
+                                                    r10 |= 33554432;
+                                                }
+                                                if ((b2 & 32) != 0) {
+                                                    r10 |= 262144;
+                                                }
+                                                if ((b2 & 64) != 0) {
+                                                    r10 |= 6144;
+                                                }
+                                                if ((b2 & 128) != 0) {
+                                                    r10 |= 3145728;
+                                                }
+                                                byte b3 = descriptor[2];
+                                                if ((b3 & 1) != 0) {
+                                                    r10 |= 655360;
+                                                }
+                                                if ((b3 & 2) != 0) {
+                                                    r10 |= TLObject.FLAG_23;
+                                                }
+                                                if ((b3 & 4) != 0) {
+                                                    r10 |= 20971520;
+                                                }
+                                            }
+                                            arrayList.add(Integer.valueOf(r10));
+                                        }
+                                    }
+                                }
+                                List.EL.sort(arrayList, new C1452qa((byte) 3));
+                                kn5Var = kn5.m14649q(arrayList);
+                            }
+                            if (!kn5Var.isEmpty()) {
+                                return kn5Var;
+                            }
+                        }
+                        kn5 m26443n2 = AbstractC1516rz.m26443n(audioDescriptors);
+                        if (!m26443n2.isEmpty()) {
+                            return m26443n2;
+                        }
                     }
-                    if (z3) {
-                        rv7Var.m23899A();
-                        rv7Var.m23901C();
-                    }
-                    rv7Var.m23906H();
-                    rv7Var.m23899A();
-                    rv7Var.m23899A();
                 }
-                arrayList.add(new db1(arrayList2));
             }
-            nlaVar = new ola(arrayList);
-        } else if (m30323f3 == 5) {
-            xob xobVar3 = this.f39738c;
-            rv7Var.m23901C();
-            boolean z4 = (rv7Var.m23899A() & 128) != 0;
-            List list = Collections.EMPTY_LIST;
-            if (z4) {
-                j = -9223372036854775807L;
-            } else {
-                int m23899A4 = rv7Var.m23899A();
-                boolean z5 = (m23899A4 & 64) != 0;
-                boolean z6 = (m23899A4 & 32) != 0;
-                boolean z7 = (m23899A4 & 16) != 0;
-                long m17826d = (!z5 || z7) ? -9223372036854775807L : ol8.m17826d(m30323f, rv7Var);
-                if (!z5) {
-                    int m23899A5 = rv7Var.m23899A();
-                    ArrayList arrayList4 = new ArrayList(m23899A5);
-                    for (int i4 = 0; i4 < m23899A5; i4++) {
-                        rv7Var.m23899A();
-                        xobVar3.m30872b(!z7 ? ol8.m17826d(m30323f, rv7Var) : -9223372036854775807L);
-                        arrayList4.add(new jef((byte) 24));
-                    }
-                    list = arrayList4;
+            if (i >= 31 && ((type = audioDeviceInfo.getType()) == 11 || type == 12 || (i >= 31 && type == 22))) {
+                kn5 m15712a3 = m15712a(audioDeviceInfo);
+                if (!m15712a3.isEmpty()) {
+                    return m15712a3;
                 }
-                if (z6) {
-                    rv7Var.m23899A();
-                    rv7Var.m23901C();
-                }
-                rv7Var.m23906H();
-                rv7Var.m23899A();
-                rv7Var.m23899A();
-                j = m17826d;
             }
-            nlaVar = new mla(j, xobVar3.m30872b(j), list);
-        } else if (m30323f3 != 6) {
-            nlaVar = null;
-        } else {
-            xob xobVar4 = this.f39738c;
-            long m17826d2 = ol8.m17826d(m30323f, rv7Var);
-            nlaVar = new ol8(m17826d2, xobVar4.m30872b(m17826d2), (byte) 1);
         }
-        return nlaVar == null ? new bc7(new zb7[0]) : new bc7(nlaVar);
+        return s79Var;
     }
 }

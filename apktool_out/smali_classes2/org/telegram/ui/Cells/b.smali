@@ -1,9 +1,9 @@
 .class public final synthetic Lorg/telegram/ui/Cells/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lx39;
+.implements Le59;
 
 
 # instance fields
@@ -29,7 +29,7 @@
 
 
 # virtual methods
-.method public final h(ILandroid/view/View;)Z
+.method public final f(ILandroid/view/View;)Z
     .locals 0
 
     .line 1
@@ -37,7 +37,7 @@
 
     .line 2
     .line 3
-    iget-object p1, p2, Lorg/telegram/ui/Cells/ThemesHorizontalListCell$InnerThemeView;->b:Lfkb;
+    iget-object p1, p2, Lorg/telegram/ui/Cells/ThemesHorizontalListCell$InnerThemeView;->b:Lv7e;
 
     .line 4
     .line 5
@@ -45,7 +45,7 @@
 
     .line 6
     .line 7
-    invoke-virtual {p0, p1}, Lorg/telegram/ui/Cells/f;->J1(Lfkb;)V
+    invoke-virtual {p0, p1}, Lorg/telegram/ui/Cells/f;->L1(Lv7e;)V
 
     .line 8
     .line 9

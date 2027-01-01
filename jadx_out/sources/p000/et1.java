@@ -1,39 +1,50 @@
 package p000;
 
-import android.view.View;
+import android.content.DialogInterface;
 import org.telegram.p006ui.Components.ChatActivityEnterView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class et1 implements View.OnLongClickListener {
+public final /* synthetic */ class et1 implements DialogInterface.OnDismissListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f16254a;
+    public final /* synthetic */ byte f16321a;
 
     /* renamed from: b */
-    public final /* synthetic */ ChatActivityEnterView f16255b;
+    public final /* synthetic */ boolean f16322b;
 
-    public /* synthetic */ et1(ChatActivityEnterView chatActivityEnterView, byte b) {
-        this.f16254a = b;
-        this.f16255b = chatActivityEnterView;
+    /* renamed from: c */
+    public final /* synthetic */ tm7 f16323c;
+
+    public /* synthetic */ et1(tm7 tm7Var, boolean z, byte b) {
+        this.f16321a = b;
+        this.f16323c = tm7Var;
+        this.f16322b = z;
     }
 
-    @Override // android.view.View.OnLongClickListener
-    public final boolean onLongClick(View view) {
-        byte b = this.f16254a;
-        ChatActivityEnterView chatActivityEnterView = this.f16255b;
+    @Override // android.content.DialogInterface.OnDismissListener
+    public final void onDismiss(DialogInterface dialogInterface) {
+        byte b = this.f16321a;
+        boolean z = this.f16322b;
+        tm7 tm7Var = this.f16323c;
         switch (b) {
             case 0:
-                int i = ChatActivityEnterView.f50903W7;
-                break;
+                ChatActivityEnterView chatActivityEnterView = (ChatActivityEnterView) tm7Var;
+                float f = ChatActivityEnterView.f52557s9;
+                boolean z2 = AbstractC0978kd.m14366b(chatActivityEnterView.f52758U, chatActivityEnterView.m19959n()) != null;
+                if (z2 || z) {
+                    AbstractC0361gm.m8914i3(new ms1(chatActivityEnterView, z2, (byte) 0), 180L);
+                    break;
+                }
             default:
-                int i2 = ChatActivityEnterView.f50903W7;
-                ou1 ou1Var = chatActivityEnterView.f50946F0;
-                if (ou1Var != null && ou1Var.length() > 0) {
+                r8b r8bVar = (r8b) tm7Var;
+                r8bVar.f65023E2 = false;
+                r8bVar.f65096b1.m999x(7, true);
+                if (z) {
+                    r8bVar.m25461p(true);
                     break;
                 }
                 break;
         }
-        return chatActivityEnterView.m18999j1(view);
     }
 }

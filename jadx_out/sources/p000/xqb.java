@@ -1,26 +1,57 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public enum xqb extends vsb {
-    public xqb() {
-        super("ScriptDataEscapedEndTagOpen", 25);
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class xqb extends TLObject {
+    public boolean contacts;
+    public boolean exclude_selected;
+    public boolean existing_chats;
+    public int flags;
+    public boolean new_chats;
+    public boolean non_contacts;
+    public ArrayList<sxb> users = new ArrayList<>();
+
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputBusinessRecipients";
     }
 
-    @Override // p000.vsb
-    /* renamed from: c */
-    public final void mo1735c(fqb fqbVar, fh1 fh1Var) {
-        if (!fh1Var.m7550o()) {
-            fqbVar.m7774h("</");
-            fqbVar.f19374c = vsb.f77704L;
-            return;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.existing_chats = TLObject.hasFlag(readInt32, 1);
+        this.new_chats = TLObject.hasFlag(this.flags, 2);
+        this.contacts = TLObject.hasFlag(this.flags, 4);
+        this.non_contacts = TLObject.hasFlag(this.flags, 8);
+        this.exclude_selected = TLObject.hasFlag(this.flags, 32);
+        if (TLObject.hasFlag(this.flags, 16)) {
+            this.users = Vector.deserialize(inputSerializedData, new vpa((byte) 20), z);
         }
-        fqbVar.m7770d(false);
-        zpb zpbVar = fqbVar.f19380i;
-        char m7544i = fh1Var.m7544i();
-        zpbVar.getClass();
-        zpbVar.m32580y(String.valueOf(m7544i));
-        fqbVar.f19379h.append(fh1Var.m7544i());
-        fqbVar.m7767a(vsb.f77709Q);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1871393450);
+        int flag = TLObject.setFlag(this.flags, 1, this.existing_chats);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.new_chats);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 4, this.contacts);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 8, this.non_contacts);
+        this.flags = flag4;
+        int flag5 = TLObject.setFlag(flag4, 32, this.exclude_selected);
+        this.flags = flag5;
+        outputSerializedData.writeInt32(flag5);
+        if (TLObject.hasFlag(this.flags, 16)) {
+            Vector.serialize(outputSerializedData, this.users);
+        }
     }
 }

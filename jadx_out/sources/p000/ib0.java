@@ -1,25 +1,30 @@
 package p000;
 
-import android.view.ViewGroup;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class ib0 extends hnd {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ib0 extends ku2 {
 
     /* renamed from: a */
-    public final /* synthetic */ ViewGroup f29585a;
+    public Object[] f29786a;
 
     /* renamed from: b */
-    public final /* synthetic */ lb0 f29586b;
+    public int f29787b;
 
-    public ib0(lb0 lb0Var, ViewGroup viewGroup) {
-        this.f29586b = lb0Var;
-        this.f29585a = viewGroup;
-    }
+    /* renamed from: c */
+    public int f29788c;
 
-    @Override // p000.hnd
-    /* renamed from: a */
-    public final void mo7709a() {
-        this.f29585a.invalidate();
+    /* renamed from: d */
+    public /* synthetic */ Object f29789d;
+
+    /* renamed from: e */
+    public int f29790e;
+
+    @Override // p000.xd0
+    public final Object invokeSuspend(Object obj) {
+        this.f29789d = obj;
+        this.f29790e |= TLObject.FLAG_31;
+        return deg.m4823c(null, this);
     }
 }

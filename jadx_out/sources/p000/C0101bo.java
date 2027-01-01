@@ -1,53 +1,42 @@
 package p000;
 
-import android.graphics.Paint;
-import android.graphics.drawable.Drawable;
-import android.graphics.drawable.ShapeDrawable;
+import android.animation.TimeInterpolator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: bo */
-/* loaded from: classes2.dex */
-public final class C0101bo extends AbstractC0137co {
+/* loaded from: classes.dex */
+public final class C0101bo implements TimeInterpolator {
+
+    /* renamed from: a */
+    public int[] f5856a;
 
     /* renamed from: b */
-    public final /* synthetic */ byte f6259b;
+    public int f5857b;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ C0101bo(String str, byte b) {
-        super(str, (byte) 1);
-        this.f6259b = b;
-    }
+    /* renamed from: c */
+    public int f5858c;
 
-    @Override // p000.AbstractC0137co
-    /* renamed from: b */
-    public final void mo3054b(int i, Object obj) {
-        switch (this.f6259b) {
-            case 0:
-                ((Paint) obj).setAlpha(i);
+    @Override // android.animation.TimeInterpolator
+    public final float getInterpolation(float f) {
+        float f2;
+        int i = (int) ((f * this.f5858c) + 0.5f);
+        int i2 = this.f5857b;
+        int[] iArr = this.f5856a;
+        int i3 = 0;
+        while (true) {
+            if (i3 < i2) {
+                int i4 = iArr[i3];
+                if (i < i4) {
+                    f2 = i / this.f5858c;
+                    break;
+                }
+                i -= i4;
+                i3++;
+            } else {
+                f2 = 0.0f;
                 break;
-            case 1:
-                ((Paint) obj).setColor(i);
-                break;
-            case 2:
-                ((Drawable) obj).setAlpha(i);
-                break;
-            default:
-                ((ShapeDrawable) obj).getPaint().setAlpha(i);
-                break;
+            }
         }
-    }
-
-    @Override // android.util.Property
-    public final Object get(Object obj) {
-        switch (this.f6259b) {
-            case 0:
-                return Integer.valueOf(((Paint) obj).getAlpha());
-            case 1:
-                return Integer.valueOf(((Paint) obj).getColor());
-            case 2:
-                return Integer.valueOf(((Drawable) obj).getAlpha());
-            default:
-                return Integer.valueOf(((ShapeDrawable) obj).getPaint().getAlpha());
-        }
+        return (i3 / i2) + f2;
     }
 }

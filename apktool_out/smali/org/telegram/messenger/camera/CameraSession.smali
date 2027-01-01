@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/camera/CameraSession;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -129,7 +129,7 @@
 
     .line 27
     .line 28
-    new-instance v0, Ll71;
+    new-instance v0, Ly71;
 
     .line 29
     .line 30
@@ -961,7 +961,7 @@
 
     .line 15
     :try_start_2
-    invoke-static {v2}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v2}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 16
     .line 17
@@ -1398,7 +1398,7 @@
     move-exception p0
 
     .line 216
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 217
     .line 218
@@ -1606,7 +1606,7 @@
 
     .line 90
     .line 91
-    invoke-static {p0}, Lwdb;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
 
     .line 92
     .line 93
@@ -1671,7 +1671,7 @@
 
     .line 21
     :try_start_2
-    invoke-static {v5}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v5}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 22
     .line 23
@@ -1705,7 +1705,7 @@
     .line 36
     .line 37
     :try_start_3
-    sget-boolean v7, Lcy0;->a:Z
+    sget-boolean v7, Luy0;->a:Z
 
     .line 38
     .line 39
@@ -1769,7 +1769,7 @@
     move-result-object v1
 
     .line 71
-    invoke-static {v1}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v1}, Lu94;->b(Ljava/lang/String;)V
 
     .line 72
     .line 73
@@ -1808,7 +1808,7 @@
 
     .line 90
     .line 91
-    sget-boolean p1, Lcy0;->a:Z
+    sget-boolean p1, Luy0;->a:Z
 
     .line 92
     .line 93
@@ -1872,7 +1872,7 @@
     move-result-object p1
 
     .line 125
-    invoke-static {p1}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->b(Ljava/lang/String;)V
 
     .line 126
     .line 127
@@ -2223,7 +2223,7 @@
     move-exception p0
 
     .line 278
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 279
     .line 280
@@ -2316,7 +2316,7 @@
 
     .line 16
     :try_start_2
-    invoke-static {v1}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v1}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 17
     .line 18
@@ -2434,7 +2434,7 @@
 
     .line 75
     :try_start_4
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
     :try_end_4
     .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_2
 
@@ -2448,7 +2448,7 @@
     move-exception p0
 
     .line 80
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 81
     .line 82
@@ -2566,7 +2566,7 @@
     move-exception p0
 
     .line 93
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     const/4 p0, 0x0
 
@@ -3033,7 +3033,7 @@
     move-exception p0
 
     .line 32
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 33
     .line 34
@@ -3421,7 +3421,7 @@
     move-exception p0
 
     .line 122
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 123
     .line 124

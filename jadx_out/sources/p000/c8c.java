@@ -1,33 +1,27 @@
 package p000;
 
-import android.content.Context;
-import android.view.MotionEvent;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class c8c extends bm4 {
-
-    /* renamed from: L */
-    public final C1009l7 f7877L;
-
-    /* renamed from: M */
-    public final /* synthetic */ d8c f7878M;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public c8c(d8c d8cVar, Context context, ckb ckbVar) {
-        super(context, ckbVar);
-        this.f7878M = d8cVar;
-        C1009l7 c1009l7 = this.f6146r;
-        this.f7877L = c1009l7;
-        c1009l7.setImeOptions(268435459);
-        c1009l7.setHint(s76.m24195M0(2131742866, null));
-        c1009l7.addTextChangedListener(new pd6(this, (byte) 22));
-        c1009l7.setOnEditorActionListener(new C1490r6(this, (byte) 27));
-    }
-
-    @Override // android.view.ViewGroup
-    public final boolean onInterceptTouchEvent(MotionEvent motionEvent) {
-        this.f7878M.mo5083z0(motionEvent, this.f7877L);
-        return super.onInterceptTouchEvent(motionEvent);
+public final class c8c extends w7c {
+    @Override // p000.w7c, org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z) & (-385);
+        this.flags = readInt32;
+        this.p2p_allowed = TLObject.hasFlag(readInt32, 32);
+        this.video = TLObject.hasFlag(this.flags, 64);
+        this.f49692id = inputSerializedData.readInt64(z);
+        this.access_hash = inputSerializedData.readInt64(z);
+        this.date = inputSerializedData.readInt32(z);
+        this.admin_id = inputSerializedData.readInt64(z);
+        this.participant_id = inputSerializedData.readInt64(z);
+        this.g_a_or_b = inputSerializedData.readByteArray(z);
+        this.key_fingerprint = inputSerializedData.readInt64(z);
+        this.protocol = u7c.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.connections = Vector.deserialize(inputSerializedData, new n3c((byte) 3), z);
+        this.start_date = inputSerializedData.readInt32(z);
     }
 }

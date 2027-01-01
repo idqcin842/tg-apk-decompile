@@ -1,72 +1,38 @@
 package p000;
 
-import android.os.Bundle;
-import p003j$.util.Objects;
+import android.content.Context;
+import android.text.SpannableStringBuilder;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class nra extends yz8 {
+public final class nra extends o21 {
 
-    /* renamed from: d */
-    public static final String f46813d;
+    /* renamed from: T */
+    public final s7e f47979T;
 
-    /* renamed from: e */
-    public static final String f46814e;
+    /* renamed from: U */
+    public String f47980U;
 
-    /* renamed from: b */
-    public final int f46815b;
+    /* renamed from: V */
+    public int f47981V;
 
-    /* renamed from: c */
-    public final float f46816c;
-
-    static {
-        String str = m8c.f41573a;
-        f46813d = "1";
-        f46814e = "2";
+    public nra(Context context, s7e s7eVar) {
+        super(context);
+        this.f47979T = s7eVar;
+        z8e.m33887W(this, w7e.f80937A6, s7eVar);
+        setTextSize(1, 14.0f);
+        setPadding(0, AbstractC0361gm.m8796M(4.0f), 0, AbstractC0361gm.m8796M(4.0f));
     }
 
-    public nra(int i, float f) {
-        boolean z = false;
-        yqe.m31863e("maxStars must be a positive integer", i > 0);
-        if (f >= 0.0f && f <= i) {
-            z = true;
+    /* renamed from: f */
+    public final void m17927f(String str, int i, noa noaVar) {
+        if (str == this.f47980U && this.f47981V == i) {
+            return;
         }
-        yqe.m31863e("starRating is out of range [0, maxStars]", z);
-        this.f46815b = i;
-        this.f46816c = f;
-    }
-
-    @Override // p000.yz8
-    /* renamed from: b */
-    public final boolean mo10441b() {
-        return this.f46816c != -1.0f;
-    }
-
-    @Override // p000.yz8
-    /* renamed from: c */
-    public final Bundle mo10442c() {
-        Bundle bundle = new Bundle();
-        bundle.putInt(yz8.f88604a, 2);
-        bundle.putInt(f46813d, this.f46815b);
-        bundle.putFloat(f46814e, this.f46816c);
-        return bundle;
-    }
-
-    public final boolean equals(Object obj) {
-        if (!(obj instanceof nra)) {
-            return false;
-        }
-        nra nraVar = (nra) obj;
-        return this.f46815b == nraVar.f46815b && this.f46816c == nraVar.f46816c;
-    }
-
-    public final int hashCode() {
-        return Objects.hash(Integer.valueOf(this.f46815b), Float.valueOf(this.f46816c));
-    }
-
-    public nra(int i) {
-        yqe.m31863e("maxStars must be a positive integer", i > 0);
-        this.f46815b = i;
-        this.f46816c = -1.0f;
+        SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder(ts3.m28181m(str, getPaint().getFontMetricsInt(), false, null, 0));
+        spannableStringBuilder.append((CharSequence) " ").append((CharSequence) p21.m22292b(C1789zb.m33936R0(i), noaVar != null ? new lo8(this, noaVar, i, (byte) 19) : null, this.f47979T, null));
+        setText(spannableStringBuilder);
+        this.f47980U = str;
+        this.f47981V = i;
     }
 }

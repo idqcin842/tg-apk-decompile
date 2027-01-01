@@ -1,54 +1,59 @@
 package p000;
 
-import android.view.View;
-import java.util.List;
-import org.telegram.messenger.voip.GroupCallMessage;
-import org.telegram.messenger.web.R;
+import org.telegram.messenger.voip.VoIPService;
+import org.telegram.tgnet.RequestDelegate;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class o65 extends p73 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class o65 implements RequestDelegate {
 
-    /* renamed from: F */
-    public final /* synthetic */ q65 f47981F;
+    /* renamed from: a */
+    public final /* synthetic */ byte f49557a;
 
-    public o65(q65 q65Var) {
-        this.f47981F = q65Var;
+    /* renamed from: b */
+    public final /* synthetic */ boolean f49558b;
+
+    /* renamed from: c */
+    public final /* synthetic */ int f49559c;
+
+    /* renamed from: d */
+    public final /* synthetic */ Object f49560d;
+
+    public /* synthetic */ o65(x96 x96Var, boolean z, int i) {
+        this.f49557a = (byte) 1;
+        this.f49560d = x96Var;
+        this.f49558b = z;
+        this.f49559c = i;
     }
 
-    @Override // p000.p73
-    /* renamed from: A */
-    public final float mo1997A(View view) {
-        return 0.6f;
+    @Override // org.telegram.tgnet.RequestDelegate
+    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
+        byte b = this.f49557a;
+        Object obj = this.f49560d;
+        switch (b) {
+            case 0:
+                AbstractC0361gm.m8909h3(new jp1(obj, (Object) tLObject, this.f49559c, this.f49558b, (byte) 5));
+                break;
+            case 1:
+                x96 x96Var = (x96) obj;
+                if (tLObject instanceof Vector) {
+                    AbstractC0361gm.m8909h3(new jp1((Object) x96Var, tLObject, this.f49558b, this.f49559c, (byte) 7));
+                    break;
+                }
+                break;
+            default:
+                ((VoIPService) obj).lambda$startGroupCall$32(this.f49559c, this.f49558b, tLObject, tL_error);
+                break;
+        }
     }
 
-    @Override // p000.mia
-    /* renamed from: w */
-    public final void mo15662w(j59 j59Var) {
-        b29 b29Var;
-        p65 p65Var;
-        q65 q65Var = this.f47981F;
-        n65 n65Var = q65Var.f59051T0;
-        int m13006b = j59Var.m13006b();
-        List list = n65Var.f33265c;
-        GroupCallMessage groupCallMessage = null;
-        if (list != null && m13006b >= 0 && m13006b < list.size()) {
-            groupCallMessage = (GroupCallMessage) n65Var.f33265c.get(m13006b);
-        }
-        if (groupCallMessage == null || (b29Var = groupCallMessage.visibleReaction) == null) {
-            return;
-        }
-        View view = j59Var.f33188a;
-        if (!(view instanceof i65) || (p65Var = q65Var.f59056Y0) == null) {
-            return;
-        }
-        w55 w55Var = ((z35) p65Var).f88945a;
-        x19 x19Var = new x19(w55Var.getContext(), null, w55Var.f79639z1, (i65) view, null, 0.0f, 0.0f, b29Var, w55Var.f40343a, 1, false);
-        x19.f82251B = x19Var;
-        u19 u19Var = x19Var.f82264i;
-        u19Var.setTag(R.id.parent_tag, 1);
-        w55Var.f40349c.addView(u19Var);
-        x19Var.f82274s = true;
-        x19Var.f82280y = System.currentTimeMillis();
+    public /* synthetic */ o65(tm7 tm7Var, int i, boolean z, byte b) {
+        this.f49557a = b;
+        this.f49560d = tm7Var;
+        this.f49559c = i;
+        this.f49558b = z;
     }
 }

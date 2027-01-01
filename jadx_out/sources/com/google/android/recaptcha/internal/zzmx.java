@@ -1,8 +1,8 @@
 package com.google.android.recaptcha.internal;
 
-import p000.AbstractC1442pw;
+import p000.AbstractC0409hx;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class zzmx {
     private final String zza;
@@ -27,12 +27,12 @@ public class zzmx {
         Class cls = this.zzb;
         String name = getClass().getName();
         String name2 = cls.getName();
-        StringBuilder m22211n = AbstractC1442pw.m22211n(name, "/");
-        m22211n.append(this.zza);
-        m22211n.append("[");
-        m22211n.append(name2);
-        m22211n.append("]");
-        return m22211n.toString();
+        StringBuilder m11232m = AbstractC0409hx.m11232m(name, "/");
+        m11232m.append(this.zza);
+        m11232m.append("[");
+        m11232m.append(name2);
+        m11232m.append("]");
+        return m11232m.toString();
     }
 
     public final boolean zzb() {

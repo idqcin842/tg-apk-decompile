@@ -1,137 +1,141 @@
-.class public final synthetic Lc82;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+.class public final Lc82;
+.super Landroid/animation/AnimatorListenerAdapter;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final synthetic a:Lg92;
 
-.field public final synthetic b:Ln92;
+.field public final synthetic b:F
 
-.field public final synthetic c:Lg92;
+.field public final synthetic c:F
+
+.field public final synthetic d:F
+
+.field public final synthetic e:F
+
+.field public final synthetic f:Li82;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ln92;Lg92;B)V
+.method public constructor <init>(Li82;Lg92;FFFF)V
     .locals 0
 
     .line 1
-    iput-byte p3, p0, Lc82;->a:B
+    iput-object p1, p0, Lc82;->f:Li82;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lc82;->b:Ln92;
+    iput-object p2, p0, Lc82;->a:Lg92;
 
     .line 4
     .line 5
-    iput-object p2, p0, Lc82;->c:Lg92;
+    iput p3, p0, Lc82;->b:F
 
     .line 6
     .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p4, p0, Lc82;->c:F
 
     .line 8
     .line 9
+    iput p5, p0, Lc82;->d:F
+
     .line 10
+    .line 11
+    iput p6, p0, Lc82;->e:F
+
+    .line 12
+    .line 13
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+
+    .line 14
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 2
+.method public final onAnimationEnd(Landroid/animation/Animator;)V
+    .locals 5
 
     .line 1
-    iget-byte v0, p0, Lc82;->a:B
+    iget-object p1, p0, Lc82;->a:Lg92;
 
     .line 2
     .line 3
-    iget-object v1, p0, Lc82;->c:Lg92;
+    invoke-virtual {p1}, Lg92;->getTransitionParams()Ln92;
 
     .line 4
     .line 5
-    iget-object p0, p0, Lc82;->b:Ln92;
-
     .line 6
+    move-result-object v0
+
     .line 7
-    packed-switch v0, :pswitch_data_0
+    invoke-virtual {v0}, Ln92;->e()V
 
     .line 8
     .line 9
     .line 10
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    invoke-virtual {p1}, Lg92;->getPhotoImage()Lorg/telegram/messenger/ImageReceiver;
 
     .line 11
     .line 12
     .line 13
-    move-result-object p1
+    move-result-object v0
 
     .line 14
-    check-cast p1, Ljava/lang/Float;
+    iget v1, p0, Lc82;->d:F
 
     .line 15
     .line 16
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    iget v2, p0, Lc82;->e:F
 
     .line 17
     .line 18
-    .line 19
-    move-result p1
+    iget v3, p0, Lc82;->b:F
 
+    .line 19
     .line 20
-    iput p1, p0, Ln92;->L1:F
+    iget v4, p0, Lc82;->c:F
 
     .line 21
     .line 22
-    invoke-virtual {v1}, Lg92;->invalidate()V
+    invoke-virtual {v0, v3, v4, v1, v2}, Lorg/telegram/messenger/ImageReceiver;->g0(FFFF)V
 
     .line 23
     .line 24
     .line 25
-    return-void
+    iget-object p0, p0, Lc82;->f:Li82;
 
     .line 26
-    :pswitch_0
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
-
     .line 27
+    iget-object p0, p0, Li82;->P:Lk72;
+
     .line 28
     .line 29
-    move-result-object p1
+    if-eqz p0, :cond_0
 
     .line 30
-    check-cast p1, Ljava/lang/Float;
-
     .line 31
-    .line 32
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    iget-object p0, p0, Lk72;->h:Lmc0;
 
+    .line 32
     .line 33
+    const/high16 v0, 0x3f800000    # 1.0f
+
     .line 34
     .line 35
-    move-result p1
+    invoke-virtual {p0, v0}, Landroid/view/View;->setAlpha(F)V
 
     .line 36
-    iput p1, p0, Ln92;->A0:F
-
     .line 37
     .line 38
-    invoke-virtual {v1}, Lg92;->invalidate()V
+    :cond_0
+    invoke-virtual {p1}, Lg92;->invalidate()V
 
     .line 39
     .line 40
     .line 41
     return-void
-
-    .line 42
-    nop
-
-    .line 43
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

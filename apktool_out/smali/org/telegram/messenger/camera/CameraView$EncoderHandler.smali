@@ -1,6 +1,6 @@
 .class Lorg/telegram/messenger/camera/CameraView$EncoderHandler;
 .super Landroid/os/Handler;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -200,7 +200,7 @@
 
     .line 57
     :cond_3
-    sget-boolean v0, Lcy0;->a:Z
+    sget-boolean v0, Luy0;->a:Z
 
     .line 58
     .line 59
@@ -212,7 +212,7 @@
 
     .line 62
     .line 63
-    invoke-static {v0}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->d(Ljava/lang/String;)V
 
     .line 64
     .line 65
@@ -232,7 +232,7 @@
     .line 72
     :cond_5
     :try_start_0
-    sget-boolean p1, Lcy0;->a:Z
+    sget-boolean p1, Luy0;->a:Z
 
     .line 73
     .line 74
@@ -244,7 +244,7 @@
 
     .line 77
     .line 78
-    invoke-static {p1}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->d(Ljava/lang/String;)V
 
     .line 79
     .line 80
@@ -264,7 +264,7 @@
     move-exception p1
 
     .line 86
-    invoke-static {p1}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p1}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 87
     .line 88

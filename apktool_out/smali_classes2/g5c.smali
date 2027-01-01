@@ -1,106 +1,111 @@
-.class public final synthetic Lg5c;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/view/View$OnClickListener;
+.class public final Lg5c;
+.super Lorg/telegram/tgnet/TLObject;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public country:Ljava/lang/String;
 
-.field public final synthetic b:Lorg/telegram/ui/Components/UndoView;
+.field public nearest_dc:I
 
-
-# direct methods
-.method public synthetic constructor <init>(Lorg/telegram/ui/Components/UndoView;B)V
-    .locals 0
-
-    .line 1
-    iput-byte p2, p0, Lg5c;->a:B
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lg5c;->b:Lorg/telegram/ui/Components/UndoView;
-
-    .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
+.field public this_dc:I
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 2
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    iget-byte p1, p0, Lg5c;->a:B
+    const-string p0, "nearestDc"
 
     .line 2
     .line 3
-    const/4 v0, 0x1
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 1
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
+
+    .line 2
+    .line 3
     .line 4
-    const/4 v1, 0x0
+    move-result-object v0
 
     .line 5
-    iget-object p0, p0, Lg5c;->b:Lorg/telegram/ui/Components/UndoView;
+    iput-object v0, p0, Lg5c;->country:Ljava/lang/String;
 
     .line 6
     .line 7
-    packed-switch p1, :pswitch_data_0
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 8
     .line 9
     .line 10
-    sget p1, Lorg/telegram/ui/Components/UndoView;->j0:I
+    move-result v0
 
     .line 11
+    iput v0, p0, Lg5c;->this_dc:I
+
     .line 12
-    invoke-virtual {p0, v0, v1}, Lorg/telegram/ui/Components/UndoView;->d(IZ)V
+    .line 13
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 14
+    .line 15
+    .line 16
+    move-result p1
+
+    .line 17
+    iput p1, p0, Lg5c;->nearest_dc:I
+
+    .line 18
+    .line 19
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, -0x71e5e88b
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object v0, p0, Lg5c;->country:Ljava/lang/String;
+
+    .line 8
+    .line 9
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
+
+    .line 10
+    .line 11
+    .line 12
+    iget v0, p0, Lg5c;->this_dc:I
 
     .line 13
     .line 14
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
     .line 15
-    return-void
-
     .line 16
-    :pswitch_0
-    sget p1, Lorg/telegram/ui/Components/UndoView;->j0:I
-
     .line 17
-    .line 18
-    invoke-virtual {p0}, Lorg/telegram/ui/Components/UndoView;->a()Z
+    iget p0, p0, Lg5c;->nearest_dc:I
 
+    .line 18
     .line 19
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
     .line 20
     .line 21
-    move-result p1
-
     .line 22
-    if-eqz p1, :cond_0
-
-    .line 23
-    .line 24
-    invoke-virtual {p0, v0, v1}, Lorg/telegram/ui/Components/UndoView;->d(IZ)V
-
-    .line 25
-    .line 26
-    .line 27
-    :cond_0
     return-void
-
-    .line 28
-    nop
-
-    .line 29
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

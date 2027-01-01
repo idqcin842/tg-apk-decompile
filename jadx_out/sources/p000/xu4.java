@@ -1,23 +1,38 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.RectF;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public interface xu4 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class xu4 implements View.OnClickListener {
+
     /* renamed from: a */
-    int mo4564a();
+    public final /* synthetic */ byte f87498a;
 
-    /* renamed from: d */
-    void mo4566d(float f, float f2, int i, Canvas canvas, RectF rectF);
+    /* renamed from: b */
+    public final /* synthetic */ bv4 f87499b;
 
-    /* renamed from: e */
-    int mo4567e();
+    /* renamed from: c */
+    public final /* synthetic */ Runnable f87500c;
 
-    /* renamed from: f */
-    int mo4568f();
+    public /* synthetic */ xu4(bv4 bv4Var, Runnable runnable, byte b) {
+        this.f87498a = b;
+        this.f87499b = bv4Var;
+        this.f87500c = runnable;
+    }
 
-    /* renamed from: g */
-    boolean mo4569g();
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        byte b = this.f87498a;
+        Runnable runnable = this.f87500c;
+        bv4 bv4Var = this.f87499b;
+        switch (b) {
+            case 0:
+                bv4Var.m2792c(runnable);
+                break;
+            default:
+                bv4Var.m2792c(runnable);
+                break;
+        }
+    }
 }

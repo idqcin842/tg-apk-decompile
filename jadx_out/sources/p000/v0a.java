@@ -1,98 +1,90 @@
 package p000;
 
-import android.text.Layout;
-import android.text.SpannableStringBuilder;
-import android.text.StaticLayout;
-import android.text.TextPaint;
-import java.util.ArrayList;
-import org.telegram.messenger.ImageReceiver;
-import org.telegram.tgnet.ConnectionsManager;
-import org.telegram.tgnet.p005tl.TL_stories;
+import android.app.Activity;
+import android.text.TextUtils;
+import android.view.ViewPropertyAnimator;
+import android.widget.FrameLayout;
+import android.widget.TextView;
+import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class v0a {
+public final class v0a extends FrameLayout {
 
     /* renamed from: a */
-    public final ImageReceiver f74923a;
+    public final int f77271a;
 
     /* renamed from: b */
-    public int f74924b;
+    public final ca0 f77272b;
 
     /* renamed from: c */
-    public StaticLayout f74925c;
+    public final mc0 f77273c;
 
     /* renamed from: d */
-    public final TextPaint f74926d;
+    public final TextView f77274d;
 
     /* renamed from: e */
-    public v1a f74927e;
+    public ViewPropertyAnimator f77275e;
 
-    /* renamed from: f */
-    public final /* synthetic */ w0a f74928f;
-
-    public v0a(w0a w0aVar) {
-        this.f74928f = w0aVar;
-        ImageReceiver imageReceiver = new ImageReceiver(w0aVar);
-        this.f74923a = imageReceiver;
-        TextPaint textPaint = new TextPaint(1);
-        this.f74926d = textPaint;
-        imageReceiver.f49853A1 = true;
-        imageReceiver.m17997q0(AbstractC1097nl.m16645M(6.0f));
-        textPaint.setColor(-1);
-        textPaint.setTextSize(AbstractC1097nl.m16645M(13.0f));
+    public v0a(Activity activity, int i) {
+        super(activity);
+        this.f77271a = i;
+        this.f77272b = new ca0((s7e) null);
+        mc0 mc0Var = new mc0(activity);
+        this.f77273c = mc0Var;
+        mc0Var.setRoundRadius(AbstractC0361gm.m8796M(15.0f));
+        addView(mc0Var, zch.m33988d(30, 30.0f, 19, 14.0f, 0.0f, 0.0f, 0.0f));
+        TextView textView = new TextView(activity);
+        this.f77274d = textView;
+        textView.setTextSize(1, 14.0f);
+        textView.setTextColor(-1);
+        textView.setTypeface(AbstractC0361gm.m8940o());
+        textView.setSingleLine();
+        textView.setLines(1);
+        textView.setEllipsize(TextUtils.TruncateAt.END);
+        addView(textView, zch.m33988d(-1, -2.0f, 51, 53.0f, 11.33f, 12.0f, 0.0f));
+        TextView textView2 = new TextView(activity);
+        textView2.setTextSize(1, 12.0f);
+        textView2.setTextColor(w7e.m30884q1(0.85f, -1));
+        addView(textView2, zch.m33988d(-1, -2.0f, 51, 53.0f, 29.33f, 12.0f, 0.0f));
+        textView2.setText(AbstractC0361gm.m8789K2(x96.m31732M0(2131748446, null), false, AbstractC0361gm.m8796M(2.6666667f), AbstractC0361gm.m8796M(0.33f), 1.0f, R.drawable.msg_mini_forumarrow));
+        set(null);
     }
 
     /* renamed from: a */
-    public final void m27247a(int i) {
-        w0a w0aVar = this.f74928f;
-        ArrayList arrayList = w0aVar.f78835F;
-        if (i < 0 || i >= arrayList.size()) {
-            return;
+    public final void m29644a(boolean z, boolean z2) {
+        ViewPropertyAnimator viewPropertyAnimator = this.f77275e;
+        if (viewPropertyAnimator != null) {
+            viewPropertyAnimator.cancel();
+            this.f77275e = null;
         }
-        this.f74927e = (v1a) arrayList.get(i);
-        boolean z = w0aVar.f78854w;
-        ImageReceiver imageReceiver = this.f74923a;
-        if (z) {
-            imageReceiver.m17947I();
-        }
-        v1a v1aVar = this.f74927e;
-        TL_stories.StoryItem storyItem = v1aVar.f74993a;
-        if (storyItem != null) {
-            g3b.m8287x(imageReceiver, storyItem);
+        if (!z2) {
+            setVisibility(z ? 0 : 8);
+            setAlpha(z ? 1.0f : 0.0f);
         } else {
-            o2b o2bVar = v1aVar.f74994b;
-            sx4[] sx4VarArr = g3b.f20366a;
-            if (o2bVar.f47610c.f47821K) {
-                imageReceiver.m17964Z(vj5.m27612g(o2bVar.f47613f), "320_180", null, null, null, 0L, null, null, 0);
-            } else {
-                imageReceiver.m17964Z(vj5.m27612g(o2bVar.f47612e), "320_180", null, null, null, 0L, null, null, 0);
-            }
+            setVisibility(0);
+            ViewPropertyAnimator duration = animate().alpha(z ? 1.0f : 0.0f).setInterpolator(b03.f3708h).withEndAction(new g38((byte) 10, (Object) this, z)).setDuration(320L);
+            this.f77275e = duration;
+            duration.start();
         }
-        m27248b();
     }
 
-    /* renamed from: b */
-    public final void m27248b() {
-        SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder();
-        TL_stories.StoryItem storyItem = this.f74927e.f74993a;
-        if (storyItem != null) {
-            w0a.m29147a(spannableStringBuilder, storyItem.views, false);
-        }
-        if (spannableStringBuilder.length() == 0) {
-            this.f74925c = null;
+    public void set(gub gubVar) {
+        int i = this.f77271a;
+        long m27344e = gubVar == null ? sue.m27337h(i).m27344e() : uc3.m28845m(gubVar);
+        TextView textView = this.f77274d;
+        mc0 mc0Var = this.f77273c;
+        ca0 ca0Var = this.f77272b;
+        if (m27344e >= 0) {
+            ioc m25713b2 = ra7.m25539w1(i).m25713b2(Long.valueOf(m27344e));
+            ca0Var.m3281p(m25713b2);
+            mc0Var.m16312g(m25713b2, ca0Var);
+            textView.setText(eve.m6527r(m25713b2));
             return;
         }
-        w0a w0aVar = this.f74928f;
-        int i = (int) (w0aVar.f78840K + 1.0f);
-        Layout.Alignment alignment = Layout.Alignment.ALIGN_CENTER;
-        TextPaint textPaint = this.f74926d;
-        StaticLayout m28654c = vwa.m28654c(spannableStringBuilder, textPaint, i, alignment, 0.0f, null, ConnectionsManager.DEFAULT_DATACENTER_ID, 1, true);
-        this.f74925c = m28654c;
-        if (m28654c.getLineCount() > 1) {
-            SpannableStringBuilder spannableStringBuilder2 = new SpannableStringBuilder("");
-            w0a.m29147a(spannableStringBuilder2, this.f74927e.f74993a.views, true);
-            this.f74925c = vwa.m28654c(spannableStringBuilder2, textPaint, (int) (w0aVar.f78840K + 1.0f), alignment, 0.0f, null, ConnectionsManager.DEFAULT_DATACENTER_ID, 2, true);
-        }
+        kjb m25636O0 = ra7.m25539w1(i).m25636O0(Long.valueOf(-m27344e));
+        ca0Var.m3280o(m25636O0);
+        mc0Var.m16312g(m25636O0, ca0Var);
+        textView.setText(m25636O0 == null ? "" : m25636O0.title);
     }
 }

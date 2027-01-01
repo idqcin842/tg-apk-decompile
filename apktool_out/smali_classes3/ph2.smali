@@ -1,6 +1,6 @@
 .class public final Lph2;
 .super Landroid/text/style/CharacterStyle;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
@@ -30,7 +30,7 @@
     .locals 2
 
     .line 1
-    sget-object v0, Lqk8;->b:Ljava/util/HashMap;
+    sget-object v0, Ljm8;->b:Ljava/util/HashMap;
 
     .line 2
     .line 3
@@ -102,7 +102,7 @@
 
     .line 27
     :pswitch_6
-    sget p0, Lgkb;->Dl:I
+    sget p0, Lw7e;->xl:I
 
     .line 28
     .line 29
@@ -110,7 +110,7 @@
 
     .line 30
     :pswitch_7
-    sget p0, Lgkb;->Cl:I
+    sget p0, Lw7e;->wl:I
 
     .line 31
     .line 32
@@ -118,7 +118,7 @@
 
     .line 33
     :pswitch_8
-    sget p0, Lgkb;->Bl:I
+    sget p0, Lw7e;->vl:I
 
     .line 34
     .line 35
@@ -126,7 +126,7 @@
 
     .line 36
     :pswitch_9
-    sget p0, Lgkb;->Al:I
+    sget p0, Lw7e;->ul:I
 
     .line 37
     .line 38
@@ -134,7 +134,7 @@
 
     .line 39
     :pswitch_a
-    sget p0, Lgkb;->zl:I
+    sget p0, Lw7e;->tl:I
 
     .line 40
     .line 41
@@ -142,7 +142,7 @@
 
     .line 42
     :pswitch_b
-    sget p0, Lgkb;->yl:I
+    sget p0, Lw7e;->sl:I
 
     .line 43
     .line 44
@@ -150,7 +150,7 @@
 
     .line 45
     :pswitch_c
-    sget p0, Lgkb;->xl:I
+    sget p0, Lw7e;->rl:I
 
     .line 46
     .line 47
@@ -165,7 +165,7 @@
     const/4 v1, 0x0
 
     .line 51
-    invoke-static {v0, p0, v1}, Lgkb;->x0([ZIZ)I
+    invoke-static {v0, p0, v1}, Lw7e;->v0([ZIZ)I
 
     .line 52
     .line 53
@@ -219,6 +219,7 @@
     .line 76
     .line 77
     .line 78
+    .line 79
     :pswitch_data_1
     .packed-switch 0x1
         :pswitch_c

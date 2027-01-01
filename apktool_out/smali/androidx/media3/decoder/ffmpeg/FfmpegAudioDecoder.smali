@@ -1,12 +1,12 @@
 .class public final Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;
-.super Liia;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lxia;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Liia;"
+        "Lxia;"
     }
 .end annotation
 
@@ -69,7 +69,7 @@
     .end array-data
 .end method
 
-.method public constructor <init>(ILuj4;Z)V
+.method public constructor <init>(ILnl4;Z)V
     .locals 16
 
     .line 1
@@ -85,7 +85,7 @@
 
     .line 6
     .line 7
-    new-array v3, v2, [Li53;
+    new-array v3, v2, [Ln53;
 
     .line 8
     .line 9
@@ -93,7 +93,7 @@
 
     .line 10
     .line 11
-    invoke-direct {v0, v3, v4}, Liia;-><init>([Li53;[Lk53;)V
+    invoke-direct {v0, v3, v4}, Lxia;-><init>([Ln53;[Lp53;)V
 
     .line 12
     .line 13
@@ -102,7 +102,7 @@
 
     .line 15
     .line 16
-    iget-object v3, v1, Luj4;->t:Ljava/lang/String;
+    iget-object v3, v1, Lnl4;->t:Ljava/lang/String;
 
     .line 17
     .line 18
@@ -111,7 +111,7 @@
     .line 19
     .line 20
     .line 21
-    iget-object v3, v1, Luj4;->t:Ljava/lang/String;
+    iget-object v3, v1, Lnl4;->t:Ljava/lang/String;
 
     .line 22
     .line 23
@@ -132,7 +132,7 @@
 
     .line 31
     .line 32
-    iget-object v4, v1, Luj4;->w:Ljava/util/List;
+    iget-object v4, v1, Lnl4;->w:Ljava/util/List;
 
     .line 33
     .line 34
@@ -821,11 +821,11 @@
 
     .line 335
     .line 336
-    iget v4, v1, Luj4;->P:I
+    iget v4, v1, Lnl4;->P:I
 
     .line 337
     .line 338
-    iget v5, v1, Luj4;->N:I
+    iget v5, v1, Lnl4;->N:I
 
     .line 339
     .line 340
@@ -860,7 +860,7 @@
 
     .line 354
     .line 355
-    invoke-virtual/range {p0 .. p1}, Liia;->q(I)V
+    invoke-virtual/range {p0 .. p1}, Lxia;->q(I)V
 
     .line 356
     .line 357
@@ -899,23 +899,6 @@
     .line 370
     .line 371
     .line 372
-    .line 373
-    .line 374
-    .line 375
-    .line 376
-    .line 377
-    .line 378
-    .line 379
-    .line 380
-    .line 381
-    .line 382
-    .line 383
-    .line 384
-    .line 385
-    .line 386
-    .line 387
-    .line 388
-    .line 389
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_3
@@ -987,7 +970,7 @@
 
     .line 18
     :goto_0
-    invoke-static {v0}, Lyqe;->f(Z)V
+    invoke-static {v0}, Lfhh;->f(Z)V
 
     .line 19
     .line 20
@@ -1053,11 +1036,11 @@
 
 
 # virtual methods
-.method public final f()Li53;
+.method public final f()Ln53;
     .locals 2
 
     .line 1
-    new-instance p0, Li53;
+    new-instance p0, Ln53;
 
     .line 2
     .line 3
@@ -1072,7 +1055,7 @@
     move-result v1
 
     .line 8
-    invoke-direct {p0, v0, v1}, Li53;-><init>(II)V
+    invoke-direct {p0, v0, v1}, Ln53;-><init>(II)V
 
     .line 9
     .line 10
@@ -1139,7 +1122,7 @@
     return-object p0
 .end method
 
-.method public final h(Ljava/lang/Throwable;)Lg53;
+.method public final h(Ljava/lang/Throwable;)Ll53;
     .locals 1
 
     .line 1
@@ -1159,7 +1142,7 @@
     return-object p0
 .end method
 
-.method public final i(Li53;Lk53;Z)Lg53;
+.method public final i(Ln53;Lp53;Z)Ll53;
     .locals 8
 
     .line 1
@@ -1223,11 +1206,11 @@
 
     .line 30
     :cond_0
-    iget-object v3, p1, Li53;->c:Ljava/nio/ByteBuffer;
+    iget-object v3, p1, Ln53;->c:Ljava/nio/ByteBuffer;
 
     .line 31
     .line 32
-    sget-object p2, Lm8c;->a:Ljava/lang/String;
+    sget-object p2, Ljwe;->a:Ljava/lang/String;
 
     .line 33
     .line 34
@@ -1239,7 +1222,7 @@
     move-result v4
 
     .line 38
-    iget-wide p1, p1, Li53;->e:J
+    iget-wide p1, p1, Ln53;->e:J
 
     .line 39
     .line 40
@@ -1247,7 +1230,7 @@
 
     .line 41
     .line 42
-    iput-wide p1, v5, Lk53;->timeUs:J
+    iput-wide p1, v5, Lp53;->timeUs:J
 
     .line 43
     .line 44
@@ -1382,7 +1365,7 @@
 
     .line 105
     .line 106
-    iput-boolean v1, v5, Lk53;->shouldBeSkipped:Z
+    iput-boolean v1, v5, Lp53;->shouldBeSkipped:Z
 
     .line 107
     .line 108
@@ -1394,7 +1377,7 @@
 
     .line 110
     .line 111
-    iput-boolean v1, v5, Lk53;->shouldBeSkipped:Z
+    iput-boolean v1, v5, Lp53;->shouldBeSkipped:Z
 
     .line 112
     .line 113
@@ -1479,7 +1462,7 @@
     .line 151
     .line 152
     .line 153
-    new-instance p1, Lrv7;
+    new-instance p1, Lzx7;
 
     .line 154
     .line 155
@@ -1487,7 +1470,7 @@
 
     .line 156
     .line 157
-    invoke-direct {p1, v2}, Lrv7;-><init>([B)V
+    invoke-direct {p1, v2}, Lzx7;-><init>([B)V
 
     .line 158
     .line 159
@@ -1503,12 +1486,12 @@
 
     .line 164
     .line 165
-    invoke-virtual {p1, v2}, Lrv7;->N(I)V
+    invoke-virtual {p1, v2}, Lzx7;->N(I)V
 
     .line 166
     .line 167
     .line 168
-    invoke-virtual {p1}, Lrv7;->E()I
+    invoke-virtual {p1}, Lzx7;->E()I
 
     .line 169
     .line 170
@@ -1552,7 +1535,7 @@
     .locals 2
 
     .line 1
-    invoke-super {p0}, Liia;->release()V
+    invoke-super {p0}, Lxia;->release()V
 
     .line 2
     .line 3

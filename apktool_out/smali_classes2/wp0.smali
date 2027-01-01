@@ -1,20 +1,23 @@
 .class public final Lwp0;
-.super Lqec;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ltm7;
 
 
 # instance fields
-.field public final a:[Lxp0;
+.field public final synthetic a:J
 
-.field public final synthetic b:Landroid/content/Context;
+.field public final synthetic b:[Ltm7;
 
-.field public final synthetic c:Lk49;
+.field public final synthetic c:I
 
-.field public final synthetic d:Lyp0;
+.field public final synthetic d:Lsp0;
 
 
 # direct methods
-.method public constructor <init>(Lyp0;Landroid/content/Context;Lk49;)V
+.method public constructor <init>(J[Ltm7;ILsp0;)V
     .locals 0
 
     .line 1
@@ -23,168 +26,144 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lwp0;->d:Lyp0;
+    iput-wide p1, p0, Lwp0;->a:J
 
     .line 5
     .line 6
-    iput-object p2, p0, Lwp0;->b:Landroid/content/Context;
+    iput-object p3, p0, Lwp0;->b:[Ltm7;
 
     .line 7
     .line 8
-    iput-object p3, p0, Lwp0;->c:Lk49;
+    iput p4, p0, Lwp0;->c:I
 
     .line 9
     .line 10
-    const/4 p1, 0x3
+    iput-object p5, p0, Lwp0;->d:Lsp0;
 
     .line 11
-    new-array p1, p1, [Lxp0;
-
     .line 12
-    .line 13
-    iput-object p1, p0, Lwp0;->a:[Lxp0;
-
-    .line 14
-    .line 15
     return-void
 .end method
 
 
 # virtual methods
-.method public final b(Landroid/view/View;II)V
-    .locals 0
+.method public final varargs didReceivedNotification(II[Ljava/lang/Object;)V
+    .locals 4
 
     .line 1
-    iget-object p0, p0, Lwp0;->c:Lk49;
+    sget p2, Lxm7;->x0:I
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1}, Lk49;->L(Landroid/view/View;)V
+    if-ne p1, p2, :cond_2
 
     .line 4
     .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final d(I)Landroid/view/View;
-    .locals 3
-
-    .line 1
-    iget-object v0, p0, Lwp0;->a:[Lxp0;
-
-    .line 2
-    .line 3
-    aget-object v1, v0, p1
-
-    .line 4
-    .line 5
-    if-nez v1, :cond_0
-
-    .line 6
-    .line 7
-    new-instance v1, Lxp0;
-
-    .line 8
-    .line 9
-    iget-object v2, p0, Lwp0;->d:Lyp0;
-
-    .line 10
-    .line 11
-    iget-object p0, p0, Lwp0;->b:Landroid/content/Context;
-
-    .line 12
-    .line 13
-    invoke-direct {v1, v2, p0, p1}, Lxp0;-><init>(Lyp0;Landroid/content/Context;I)V
-
-    .line 14
-    .line 15
-    .line 16
-    aput-object v1, v0, p1
-
-    .line 17
-    .line 18
-    :cond_0
-    aget-object p0, v0, p1
-
-    .line 19
-    .line 20
-    return-object p0
-.end method
-
-.method public final e()I
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lwp0;->a:[Lxp0;
-
-    .line 2
-    .line 3
-    array-length p0, p0
-
-    .line 4
-    return p0
-.end method
-
-.method public final g(I)Ljava/lang/CharSequence;
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x1
-
-    .line 2
-    if-ne p1, p0, :cond_0
-
-    .line 3
-    .line 4
-    const p0, 0x7f0fd6c3    # 1.911947E38f
-
-    .line 5
-    .line 6
-    .line 7
-    goto :goto_0
-
-    .line 8
-    :cond_0
-    const/4 p0, 0x2
-
-    .line 9
-    if-ne p1, p0, :cond_1
-
-    .line 10
-    .line 11
-    const p0, 0x7f0fd6c2
-
-    .line 12
-    .line 13
-    .line 14
-    goto :goto_0
-
-    .line 15
-    :cond_1
-    const p0, 0x7f0fd6c4
-
-    .line 16
-    .line 17
-    .line 18
-    :goto_0
     const/4 p1, 0x0
 
-    .line 19
-    invoke-static {p0, p1}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    .line 6
+    aget-object p3, p3, p1
 
+    .line 7
+    .line 8
+    check-cast p3, Ljg6;
+
+    .line 9
+    .line 10
+    if-eqz p3, :cond_2
+
+    .line 11
+    .line 12
+    iget-wide v0, p0, Lwp0;->a:J
+
+    .line 13
+    .line 14
+    invoke-virtual {p3, v0, v1}, Ljg6;->d(J)Z
+
+    .line 15
+    .line 16
+    .line 17
+    move-result v2
+
+    .line 18
+    if-eqz v2, :cond_2
+
+    .line 19
     .line 20
+    invoke-virtual {p3, v0, v1}, Ljg6;->f(J)Ljava/lang/Object;
+
     .line 21
     .line 22
-    move-result-object p0
-
     .line 23
-    return-object p0
-.end method
+    move-result-object p3
 
-.method public final h(I)I
-    .locals 0
+    .line 24
+    check-cast p3, Lbrc;
 
-    .line 1
-    return p1
+    .line 25
+    .line 26
+    iget-object v0, p0, Lwp0;->b:[Ltm7;
+
+    .line 27
+    .line 28
+    aget-object v1, v0, p1
+
+    .line 29
+    .line 30
+    const/4 v2, 0x0
+
+    .line 31
+    if-eqz v1, :cond_0
+
+    .line 32
+    .line 33
+    iget v1, p0, Lwp0;->c:I
+
+    .line 34
+    .line 35
+    invoke-static {v1}, Lxm7;->f(I)Lxm7;
+
+    .line 36
+    .line 37
+    .line 38
+    move-result-object v1
+
+    .line 39
+    aget-object v3, v0, p1
+
+    .line 40
+    .line 41
+    invoke-virtual {v1, v3, p2}, Lxm7;->n(Ltm7;I)V
+
+    .line 42
+    .line 43
+    .line 44
+    aput-object v2, v0, p1
+
+    .line 45
+    .line 46
+    :cond_0
+    instance-of p1, p3, Lcrc;
+
+    .line 47
+    .line 48
+    if-nez p1, :cond_1
+
+    .line 49
+    .line 50
+    move-object p3, v2
+
+    .line 51
+    :cond_1
+    iget-object p0, p0, Lwp0;->d:Lsp0;
+
+    .line 52
+    .line 53
+    invoke-virtual {p0, p3}, Lsp0;->a(Ljava/lang/Object;)V
+
+    .line 54
+    .line 55
+    .line 56
+    :cond_2
+    return-void
 .end method

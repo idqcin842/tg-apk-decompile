@@ -10,114 +10,115 @@ import android.widget.TextView;
 import java.util.ArrayList;
 import java.util.HashSet;
 import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
-import p000.AbstractC1097nl;
-import p000.C0023am;
-import p000.C0100bn;
-import p000.ame;
-import p000.ckb;
-import p000.e90;
-import p000.elb;
-import p000.f84;
-import p000.gkb;
-import p000.jya;
-import p000.og8;
-import p000.oia;
-import p000.qb0;
-import p000.s76;
-import p000.zjb;
+import p000.AbstractC0361gm;
+import p000.C1577tm;
+import p000.C1615un;
+import p000.ca0;
+import p000.dja;
+import p000.hi8;
+import p000.ioc;
+import p000.kjb;
+import p000.mc0;
+import p000.p7e;
+import p000.s7e;
+import p000.u94;
+import p000.vya;
+import p000.w7e;
+import p000.x96;
+import p000.z8e;
+import p000.zch;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public class PollVotesAlert$UserCell extends LinearLayout implements zjb {
+public class PollVotesAlert$UserCell extends LinearLayout implements p7e {
 
-    /* renamed from: E */
-    public ArrayList f51860E;
+    /* renamed from: H */
+    public ArrayList f53605H;
 
-    /* renamed from: F */
-    public final /* synthetic */ og8 f51861F;
+    /* renamed from: I */
+    public final /* synthetic */ hi8 f53606I;
 
     /* renamed from: a */
-    public final qb0 f51862a;
+    public final mc0 f53607a;
 
     /* renamed from: b */
-    public final oia f51863b;
+    public final dja f53608b;
 
     /* renamed from: c */
-    public final TextView f51864c;
+    public final TextView f53609c;
 
     /* renamed from: d */
-    public final TextView f51865d;
+    public final TextView f53610d;
 
     /* renamed from: e */
-    public final e90 f51866e;
+    public final ca0 f53611e;
 
     /* renamed from: f */
-    public final jya f51867f;
+    public final vya f53612f;
 
     /* renamed from: h */
-    public TLRPC.User f51868h;
+    public ioc f53613h;
 
     /* renamed from: n */
-    public TLRPC.Chat f51869n;
+    public kjb f53614n;
 
     /* renamed from: r */
-    public CharSequence f51870r;
+    public CharSequence f53615r;
 
     /* renamed from: s */
-    public boolean f51871s;
+    public boolean f53616s;
 
     /* renamed from: w */
-    public int f51872w;
+    public int f53617w;
 
     /* renamed from: x */
-    public boolean f51873x;
+    public boolean f53618x;
 
     /* renamed from: y */
-    public float f51874y;
+    public float f53619y;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public PollVotesAlert$UserCell(og8 og8Var, Context context) {
+    public PollVotesAlert$UserCell(hi8 hi8Var, Context context) {
         super(context);
-        this.f51861F = og8Var;
-        this.f51874y = 1.0f;
+        this.f53606I = hi8Var;
+        this.f53619y = 1.0f;
         setOrientation(0);
         setLayoutDirection(3);
         setWillNotDraw(false);
-        setPadding(AbstractC1097nl.m16645M(12.0f), 0, AbstractC1097nl.m16645M(12.0f), 0);
-        this.f51866e = new e90((ckb) null);
-        qb0 qb0Var = new qb0(context);
-        this.f51862a = qb0Var;
-        qb0Var.setRoundRadius(AbstractC1097nl.m16645M(18.0f));
-        addView(qb0Var, ame.m1253t(34, 34, 16, 0, 0, 11, 0));
-        oia oiaVar = new oia(context);
-        this.f51863b = oiaVar;
-        int i = gkb.f23883j5;
-        elb.m6693V(oiaVar, i, null);
-        oiaVar.setTypeface(AbstractC1097nl.m16785o());
-        oiaVar.setTextSize(16);
-        oiaVar.setGravity((s76.f65639a0 ? 5 : 3) | 16);
-        addView(oiaVar, ame.m1250q(0, 24, 1.0f, 16, 0, 0, 0, 0));
+        setPadding(AbstractC0361gm.m8796M(12.0f), 0, AbstractC0361gm.m8796M(12.0f), 0);
+        this.f53611e = new ca0((s7e) null);
+        mc0 mc0Var = new mc0(context);
+        this.f53607a = mc0Var;
+        mc0Var.setRoundRadius(AbstractC0361gm.m8796M(18.0f));
+        addView(mc0Var, zch.m34004t(34, 34, 16, 0, 0, 11, 0));
+        dja djaVar = new dja(context);
+        this.f53608b = djaVar;
+        int i = w7e.f81608d5;
+        z8e.m33886V(djaVar, i, null);
+        djaVar.setTypeface(AbstractC0361gm.m8940o());
+        djaVar.setTextSize(16);
+        djaVar.setGravity((x96.f85302a0 ? 5 : 3) | 16);
+        addView(djaVar, zch.m34001q(0, 24, 1.0f, 16, 0, 0, 0, 0));
         TextView textView = new TextView(context);
-        this.f51864c = textView;
-        elb.m6694W(textView, gkb.f24075r5, null);
+        this.f53609c = textView;
+        z8e.m33887W(textView, w7e.f81799l5, null);
         textView.setTextSize(1, 13.0f);
-        addView(textView, ame.m1250q(-2, -2, 0.0f, 21, 4, 0, 2, 0));
+        addView(textView, zch.m34001q(-2, -2, 0.0f, 21, 4, 0, 2, 0));
         TextView textView2 = new TextView(context);
-        this.f51865d = textView2;
-        elb.m6694W(textView2, i, null);
+        this.f53610d = textView2;
+        z8e.m33887W(textView2, i, null);
         textView2.setTextSize(1, 13.0f);
-        addView(textView2, ame.m1250q(-2, -2, 0.0f, 21, 2, 0, 4, 0));
-        this.f51867f = new jya(20, oiaVar);
+        addView(textView2, zch.m34001q(-2, -2, 0.0f, 21, 2, 0, 4, 0));
+        this.f53612f = new vya(20, djaVar);
     }
 
-    @Override // p000.zjb
+    @Override // p000.p7e
     public final void addColorKeys(HashSet hashSet) {
-        hashSet.add(Integer.valueOf(gkb.f24271z9));
+        hashSet.add(Integer.valueOf(w7e.f81995t9));
     }
 
     public float getPlaceholderAlpha() {
-        return this.f51874y;
+        return this.f53619y;
     }
 
     @Override // android.view.View
@@ -128,87 +129,87 @@ public class PollVotesAlert$UserCell extends LinearLayout implements zjb {
     @Override // android.view.ViewGroup, android.view.View
     public final void onAttachedToWindow() {
         super.onAttachedToWindow();
-        this.f51867f.f35471a.m1179a();
+        this.f53612f.f80294a.m27974a();
     }
 
     @Override // android.view.ViewGroup, android.view.View
     public final void onDetachedFromWindow() {
-        this.f51867f.f35471a.m1180b();
+        this.f53612f.f80294a.m27975b();
         super.onDetachedFromWindow();
     }
 
     @Override // android.widget.LinearLayout, android.view.View
     public final void onDraw(Canvas canvas) {
-        int m16645M;
-        int m16645M2;
-        int m16645M3;
-        int m16645M4;
-        og8 og8Var = this.f51861F;
-        RectF rectF = og8Var.f48928C1;
-        Paint paint = og8Var.f48948w1;
-        if (this.f51873x || this.f51874y != 0.0f) {
-            paint.setAlpha((int) (this.f51874y * 255.0f));
-            qb0 qb0Var = this.f51862a;
-            canvas.drawCircle((qb0Var.getMeasuredWidth() / 2) + qb0Var.getLeft(), (qb0Var.getMeasuredHeight() / 2) + qb0Var.getTop(), qb0Var.getMeasuredWidth() / 2, paint);
-            if (this.f51872w % 2 == 0) {
-                m16645M = AbstractC1097nl.m16645M(65.0f);
-                m16645M2 = AbstractC1097nl.m16645M(48.0f);
+        int m8796M;
+        int m8796M2;
+        int m8796M3;
+        int m8796M4;
+        hi8 hi8Var = this.f53606I;
+        RectF rectF = hi8Var.f27211F1;
+        Paint paint = hi8Var.f27231z1;
+        if (this.f53618x || this.f53619y != 0.0f) {
+            paint.setAlpha((int) (this.f53619y * 255.0f));
+            mc0 mc0Var = this.f53607a;
+            canvas.drawCircle((mc0Var.getMeasuredWidth() / 2) + mc0Var.getLeft(), (mc0Var.getMeasuredHeight() / 2) + mc0Var.getTop(), mc0Var.getMeasuredWidth() / 2, paint);
+            if (this.f53617w % 2 == 0) {
+                m8796M = AbstractC0361gm.m8796M(65.0f);
+                m8796M2 = AbstractC0361gm.m8796M(48.0f);
             } else {
-                m16645M = AbstractC1097nl.m16645M(65.0f);
-                m16645M2 = AbstractC1097nl.m16645M(60.0f);
+                m8796M = AbstractC0361gm.m8796M(65.0f);
+                m8796M2 = AbstractC0361gm.m8796M(60.0f);
             }
-            if (s76.f65639a0) {
-                m16645M = (getMeasuredWidth() - m16645M) - m16645M2;
+            if (x96.f85302a0) {
+                m8796M = (getMeasuredWidth() - m8796M) - m8796M2;
             }
-            rectF.set(m16645M, r6 - AbstractC1097nl.m16645M(4.0f), m16645M + m16645M2, AbstractC1097nl.m16645M(4.0f) + r6);
-            canvas.drawRoundRect(rectF, AbstractC1097nl.m16645M(4.0f), AbstractC1097nl.m16645M(4.0f), paint);
-            if (this.f51872w % 2 == 0) {
-                m16645M3 = AbstractC1097nl.m16645M(119.0f);
-                m16645M4 = AbstractC1097nl.m16645M(60.0f);
+            rectF.set(m8796M, r6 - AbstractC0361gm.m8796M(4.0f), m8796M + m8796M2, AbstractC0361gm.m8796M(4.0f) + r6);
+            canvas.drawRoundRect(rectF, AbstractC0361gm.m8796M(4.0f), AbstractC0361gm.m8796M(4.0f), paint);
+            if (this.f53617w % 2 == 0) {
+                m8796M3 = AbstractC0361gm.m8796M(119.0f);
+                m8796M4 = AbstractC0361gm.m8796M(60.0f);
             } else {
-                m16645M3 = AbstractC1097nl.m16645M(131.0f);
-                m16645M4 = AbstractC1097nl.m16645M(80.0f);
+                m8796M3 = AbstractC0361gm.m8796M(131.0f);
+                m8796M4 = AbstractC0361gm.m8796M(80.0f);
             }
-            if (s76.f65639a0) {
-                m16645M3 = (getMeasuredWidth() - m16645M3) - m16645M4;
+            if (x96.f85302a0) {
+                m8796M3 = (getMeasuredWidth() - m8796M3) - m8796M4;
             }
-            rectF.set(m16645M3, r6 - AbstractC1097nl.m16645M(4.0f), m16645M3 + m16645M4, AbstractC1097nl.m16645M(4.0f) + r6);
-            canvas.drawRoundRect(rectF, AbstractC1097nl.m16645M(4.0f), AbstractC1097nl.m16645M(4.0f), paint);
+            rectF.set(m8796M3, r6 - AbstractC0361gm.m8796M(4.0f), m8796M3 + m8796M4, AbstractC0361gm.m8796M(4.0f) + r6);
+            canvas.drawRoundRect(rectF, AbstractC0361gm.m8796M(4.0f), AbstractC0361gm.m8796M(4.0f), paint);
         }
-        if (this.f51871s) {
-            canvas.drawLine(s76.f65639a0 ? 0.0f : AbstractC1097nl.m16645M(64.0f), getMeasuredHeight() - 1, getMeasuredWidth() - (s76.f65639a0 ? AbstractC1097nl.m16645M(64.0f) : 0), getMeasuredHeight() - 1, gkb.f23878j0);
+        if (this.f53616s) {
+            canvas.drawLine(x96.f85302a0 ? 0.0f : AbstractC0361gm.m8796M(64.0f), getMeasuredHeight() - 1, getMeasuredWidth() - (x96.f85302a0 ? AbstractC0361gm.m8796M(64.0f) : 0), getMeasuredHeight() - 1, w7e.f81699h0);
         }
     }
 
     @Override // android.widget.LinearLayout, android.view.View
     public final void onMeasure(int i, int i2) {
-        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(48.0f) + (this.f51871s ? 1 : 0), TLObject.FLAG_30));
+        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC0361gm.m8796M(48.0f) + (this.f53616s ? 1 : 0), TLObject.FLAG_30));
     }
 
     public void setPlaceholderAlpha(float f) {
-        this.f51874y = f;
+        this.f53619y = f;
         invalidate();
     }
 
-    @Override // p000.zjb
+    @Override // p000.p7e
     public final void updateColors() {
-        jya jyaVar = this.f51867f;
-        if (jyaVar != null) {
+        vya vyaVar = this.f53612f;
+        if (vyaVar != null) {
             try {
-                C0023am c0023am = jyaVar.f35471a;
-                if (!(c0023am != null) || c0023am.f2318G == null) {
+                C1577tm c1577tm = vyaVar.f80294a;
+                if (!(c1577tm != null) || c1577tm.f72663J == null) {
                     return;
                 }
-                int i = gkb.f24271z9;
-                og8 og8Var = this.f51861F;
-                C0100bn c0100bn = og8.f48925H1;
-                c0023am.m1189k(Integer.valueOf(gkb.m9653w0(i, og8Var.f40306H0)));
-                oia oiaVar = this.f51863b;
-                if (oiaVar != null) {
-                    oiaVar.invalidate();
+                int i = w7e.f81995t9;
+                hi8 hi8Var = this.f53606I;
+                C1615un c1615un = hi8.f27205K1;
+                c1577tm.m27984k(Integer.valueOf(w7e.m30895u0(i, hi8Var.f6358K0)));
+                dja djaVar = this.f53608b;
+                if (djaVar != null) {
+                    djaVar.invalidate();
                 }
             } catch (Exception e) {
-                f84.m7252g(e);
+                u94.m28732g(e);
             }
         }
     }

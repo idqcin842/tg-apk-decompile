@@ -1,61 +1,45 @@
 package p000;
 
-import android.graphics.Bitmap;
-import android.graphics.BitmapShader;
-import android.graphics.Canvas;
-import android.graphics.Matrix;
-import android.graphics.Paint;
-import android.graphics.Shader;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.p005tl.TL_stars;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class v2c extends fo2 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class v2c extends zzb {
+    public boolean accepted;
+    public boolean declined;
+    public int expires_at;
+    public TL_stars.StarGift gift;
+    public TL_stars.StarsAmount price;
 
-    /* renamed from: d */
-    public final w8a f75070d;
-
-    /* renamed from: e */
-    public final Matrix f75071e;
-
-    /* renamed from: f */
-    public final Matrix f75072f;
-
-    public v2c() {
-        super((byte) 2);
-        this.f75070d = new w8a(Shader.TileMode.CLAMP);
-        this.f75071e = new Matrix();
-        this.f75072f = new Matrix();
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messageActionStarGiftPurchaseOffer";
     }
 
-    @Override // p000.ksc
-    /* renamed from: l */
-    public final void mo2878l(Canvas canvas, yrc yrcVar) {
-        Bitmap bitmap = yrcVar.f88137h;
-        Paint paint = (Paint) this.f19234a;
-        paint.setAlpha(yrcVar.f88130a);
-        canvas.save();
-        Matrix matrix = yrcVar.f88132c;
-        canvas.concat(matrix);
-        canvas.drawBitmap(bitmap, 0.0f, 0.0f, paint);
-        canvas.restore();
-        Bitmap m31892d = yrcVar.m31892d();
-        w8a w8aVar = this.f75070d;
-        w8aVar.m29378c(m31892d);
-        Matrix matrix2 = yrcVar.f88133d;
-        Matrix matrix3 = this.f75072f;
-        matrix2.invert(matrix3);
-        Matrix matrix4 = this.f75071e;
-        matrix4.set(matrix);
-        matrix4.postConcat(matrix3);
-        BitmapShader bitmapShader = w8aVar.f79882d;
-        bitmapShader.setLocalMatrix(matrix4);
-        Paint paint2 = (Paint) this.f19236c;
-        paint2.setShader(bitmapShader);
-        Bitmap bitmap2 = yrcVar.f88140k;
-        paint2.setAlpha(yrcVar.f88130a);
-        canvas.save();
-        canvas.concat(matrix2);
-        canvas.drawBitmap(bitmap2, 0.0f, 0.0f, paint2);
-        canvas.restore();
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.accepted = TLObject.hasFlag(readInt32, 1);
+        this.declined = TLObject.hasFlag(this.flags, 2);
+        this.gift = TL_stars.StarGift.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.price = TL_stars.StarsAmount.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.expires_at = inputSerializedData.readInt32(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(2000845012);
+        int flag = TLObject.setFlag(this.flags, 1, this.accepted);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.declined);
+        this.flags = flag2;
+        outputSerializedData.writeInt32(flag2);
+        this.gift.serializeToStream(outputSerializedData);
+        this.price.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.expires_at);
     }
 }

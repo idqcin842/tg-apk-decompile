@@ -1,204 +1,53 @@
 package p000;
 
-import android.animation.ValueAnimator;
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.Path;
-import android.graphics.RectF;
-import android.graphics.drawable.Drawable;
-import android.view.MotionEvent;
-import android.view.accessibility.AccessibilityNodeInfo;
-import android.widget.TextView;
-import java.util.HashSet;
+import android.view.animation.Interpolator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class s54 extends TextView implements zjb {
-
-    /* renamed from: a */
-    public C0023am f65424a;
-
-    /* renamed from: b */
-    public final Paint f65425b;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class s54 implements Interpolator {
 
     /* renamed from: c */
-    private final Path f65426c;
+    public static final float[] f68296c = {0.0f, 1.0E-4f, 2.0E-4f, 5.0E-4f, 8.0E-4f, 0.0013f, 0.0018f, 0.0024f, 0.0032f, 0.004f, 0.0049f, 0.0059f, 0.0069f, 0.0081f, 0.0093f, 0.0106f, 0.012f, 0.0135f, 0.0151f, 0.0167f, 0.0184f, 0.0201f, 0.022f, 0.0239f, 0.0259f, 0.0279f, 0.03f, 0.0322f, 0.0345f, 0.0368f, 0.0391f, 0.0416f, 0.0441f, 0.0466f, 0.0492f, 0.0519f, 0.0547f, 0.0574f, 0.0603f, 0.0632f, 0.0662f, 0.0692f, 0.0722f, 0.0754f, 0.0785f, 0.0817f, 0.085f, 0.0884f, 0.0917f, 0.0952f, 0.0986f, 0.1021f, 0.1057f, 0.1093f, 0.113f, 0.1167f, 0.1205f, 0.1243f, 0.1281f, 0.132f, 0.1359f, 0.1399f, 0.1439f, 0.148f, 0.1521f, 0.1562f, 0.1604f, 0.1647f, 0.1689f, 0.1732f, 0.1776f, 0.182f, 0.1864f, 0.1909f, 0.1954f, 0.1999f, 0.2045f, 0.2091f, 0.2138f, 0.2184f, 0.2232f, 0.2279f, 0.2327f, 0.2376f, 0.2424f, 0.2473f, 0.2523f, 0.2572f, 0.2622f, 0.2673f, 0.2723f, 0.2774f, 0.2826f, 0.2877f, 0.2929f, 0.2982f, 0.3034f, 0.3087f, 0.3141f, 0.3194f, 0.3248f, 0.3302f, 0.3357f, 0.3412f, 0.3467f, 0.3522f, 0.3578f, 0.3634f, 0.369f, 0.3747f, 0.3804f, 0.3861f, 0.3918f, 0.3976f, 0.4034f, 0.4092f, 0.4151f, 0.421f, 0.4269f, 0.4329f, 0.4388f, 0.4448f, 0.4508f, 0.4569f, 0.463f, 0.4691f, 0.4752f, 0.4814f, 0.4876f, 0.4938f, 0.5f, 0.5063f, 0.5126f, 0.5189f, 0.5252f, 0.5316f, 0.538f, 0.5444f, 0.5508f, 0.5573f, 0.5638f, 0.5703f, 0.5768f, 0.5834f, 0.59f, 0.5966f, 0.6033f, 0.6099f, 0.6166f, 0.6233f, 0.6301f, 0.6369f, 0.6436f, 0.6505f, 0.6573f, 0.6642f, 0.671f, 0.678f, 0.6849f, 0.6919f, 0.6988f, 0.7059f, 0.7129f, 0.7199f, 0.727f, 0.7341f, 0.7413f, 0.7484f, 0.7556f, 0.7628f, 0.77f, 0.7773f, 0.7846f, 0.7919f, 0.7992f, 0.8066f, 0.814f, 0.8214f, 0.8288f, 0.8363f, 0.8437f, 0.8513f, 0.8588f, 0.8664f, 0.874f, 0.8816f, 0.8892f, 0.8969f, 0.9046f, 0.9124f, 0.9201f, 0.928f, 0.9358f, 0.9437f, 0.9516f, 0.9595f, 0.9675f, 0.9755f, 0.9836f, 0.9918f, 1.0f};
 
     /* renamed from: d */
-    public final RectF f65427d;
-
-    /* renamed from: e */
-    public ValueAnimator f65428e;
-
-    /* renamed from: f */
-    public float f65429f;
-
-    /* renamed from: h */
-    public float f65430h;
-
-    /* renamed from: n */
-    public float f65431n;
-
-    /* renamed from: r */
-    public boolean f65432r;
-
-    /* renamed from: s */
-    public int f65433s;
-
-    /* renamed from: w */
-    public final /* synthetic */ x54 f65434w;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public s54(x54 x54Var, Context context) {
-        super(context);
-        this.f65434w = x54Var;
-        this.f65425b = new Paint(1);
-        this.f65426c = new Path();
-        this.f65427d = new RectF();
-        this.f65430h = -1.0f;
-        int m16645M = AbstractC1097nl.m16645M(14.0f);
-        int m9639r1 = gkb.m9639r1(0.25f, gkb.m9653w0(gkb.f23980n6, x54Var.f82595a));
-        setForeground(gkb.m9611i0(m16645M, m16645M, m16645M, m16645M, 0, m9639r1, m9639r1));
-    }
+    public static final float[] f68297d = {0.0f, 1.0E-4f, 2.0E-4f, 5.0E-4f, 9.0E-4f, 0.0014f, 0.002f, 0.0027f, 0.0036f, 0.0046f, 0.0058f, 0.0071f, 0.0085f, 0.0101f, 0.0118f, 0.0137f, 0.0158f, 0.018f, 0.0205f, 0.0231f, 0.0259f, 0.0289f, 0.0321f, 0.0355f, 0.0391f, 0.043f, 0.0471f, 0.0514f, 0.056f, 0.0608f, 0.066f, 0.0714f, 0.0771f, 0.083f, 0.0893f, 0.0959f, 0.1029f, 0.1101f, 0.1177f, 0.1257f, 0.1339f, 0.1426f, 0.1516f, 0.161f, 0.1707f, 0.1808f, 0.1913f, 0.2021f, 0.2133f, 0.2248f, 0.2366f, 0.2487f, 0.2611f, 0.2738f, 0.2867f, 0.2998f, 0.3131f, 0.3265f, 0.34f, 0.3536f, 0.3673f, 0.381f, 0.3946f, 0.4082f, 0.4217f, 0.4352f, 0.4485f, 0.4616f, 0.4746f, 0.4874f, 0.5f, 0.5124f, 0.5246f, 0.5365f, 0.5482f, 0.5597f, 0.571f, 0.582f, 0.5928f, 0.6033f, 0.6136f, 0.6237f, 0.6335f, 0.6431f, 0.6525f, 0.6616f, 0.6706f, 0.6793f, 0.6878f, 0.6961f, 0.7043f, 0.7122f, 0.7199f, 0.7275f, 0.7349f, 0.7421f, 0.7491f, 0.7559f, 0.7626f, 0.7692f, 0.7756f, 0.7818f, 0.7879f, 0.7938f, 0.7996f, 0.8053f, 0.8108f, 0.8162f, 0.8215f, 0.8266f, 0.8317f, 0.8366f, 0.8414f, 0.8461f, 0.8507f, 0.8551f, 0.8595f, 0.8638f, 0.8679f, 0.872f, 0.876f, 0.8798f, 0.8836f, 0.8873f, 0.8909f, 0.8945f, 0.8979f, 0.9013f, 0.9046f, 0.9078f, 0.9109f, 0.9139f, 0.9169f, 0.9198f, 0.9227f, 0.9254f, 0.9281f, 0.9307f, 0.9333f, 0.9358f, 0.9382f, 0.9406f, 0.9429f, 0.9452f, 0.9474f, 0.9495f, 0.9516f, 0.9536f, 0.9556f, 0.9575f, 0.9594f, 0.9612f, 0.9629f, 0.9646f, 0.9663f, 0.9679f, 0.9695f, 0.971f, 0.9725f, 0.9739f, 0.9753f, 0.9766f, 0.9779f, 0.9791f, 0.9803f, 0.9815f, 0.9826f, 0.9837f, 0.9848f, 0.9858f, 0.9867f, 0.9877f, 0.9885f, 0.9894f, 0.9902f, 0.991f, 0.9917f, 0.9924f, 0.9931f, 0.9937f, 0.9944f, 0.9949f, 0.9955f, 0.996f, 0.9964f, 0.9969f, 0.9973f, 0.9977f, 0.998f, 0.9984f, 0.9986f, 0.9989f, 0.9991f, 0.9993f, 0.9995f, 0.9997f, 0.9998f, 0.9999f, 0.9999f, 1.0f, 1.0f};
 
     /* renamed from: a */
-    public final void m24137a(boolean z, boolean z2) {
-        if (z2 && isSelected() == z) {
-            return;
-        }
-        setSelected(z);
-        ValueAnimator valueAnimator = this.f65428e;
-        if (valueAnimator != null) {
-            valueAnimator.cancel();
-        }
-        if (!z2) {
-            this.f65429f = z ? 1.0f : 0.0f;
-            m24138b();
-            invalidate();
-        } else {
-            ValueAnimator ofFloat = ValueAnimator.ofFloat(this.f65429f, z ? 1.0f : 0.0f);
-            this.f65428e = ofFloat;
-            ofFloat.setDuration(280L);
-            this.f65428e.setInterpolator(d03.f10810h);
-            this.f65428e.addUpdateListener(new z44((Object) this, (byte) 3));
-            this.f65428e.start();
-        }
-    }
+    public final float[] f68298a;
 
     /* renamed from: b */
-    public final void m24138b() {
-        this.f65432r = true;
-        int i = gkb.f23980n6;
-        ckb ckbVar = this.f65434w.f82595a;
-        int m7629f = fk2.m7629f(this.f65429f, gkb.m9653w0(i, ckbVar), gkb.m9653w0(gkb.f23243Hi, ckbVar));
-        if (getCurrentTextColor() != m7629f) {
-            setTextColor(m7629f);
+    public final float f68299b;
+
+    /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
+    public s54(byte b) {
+        this(f68296c);
+        switch (b) {
+            case 1:
+                this(f68297d);
+                break;
+            default:
+                break;
         }
     }
 
-    @Override // android.widget.TextView, android.view.View
-    public final void onAttachedToWindow() {
-        super.onAttachedToWindow();
-        C0023am c0023am = this.f65424a;
-        if (c0023am != null) {
-            c0023am.m1179a();
+    @Override // android.animation.TimeInterpolator
+    public final float getInterpolation(float f) {
+        if (f >= 1.0f) {
+            return 1.0f;
         }
-    }
-
-    @Override // android.view.View
-    public final void onDetachedFromWindow() {
-        ValueAnimator valueAnimator = this.f65428e;
-        if (valueAnimator != null) {
-            valueAnimator.cancel();
+        if (f <= 0.0f) {
+            return 0.0f;
         }
-        this.f65429f = isSelected() ? 1.0f : 0.0f;
-        m24138b();
-        C0023am c0023am = this.f65424a;
-        if (c0023am != null) {
-            c0023am.m1180b();
-        }
-        super.onDetachedFromWindow();
+        float[] fArr = this.f68298a;
+        int min = Math.min((int) ((fArr.length - 1) * f), fArr.length - 2);
+        float f2 = this.f68299b;
+        float m11223d = AbstractC0409hx.m11223d(min, f2, f, f2);
+        float f3 = fArr[min];
+        return hb4.m10316A(fArr[min + 1], f3, m11223d, f3);
     }
 
-    @Override // android.widget.TextView, android.view.View
-    public final void onDraw(Canvas canvas) {
-        int i = gkb.f23980n6;
-        ckb ckbVar = this.f65434w.f82595a;
-        int m9653w0 = gkb.m9653w0(i, ckbVar);
-        float width = getWidth();
-        float height = getHeight();
-        RectF rectF = this.f65427d;
-        rectF.set(0.0f, 0.0f, width, height);
-        this.f65426c.rewind();
-        Path path = this.f65426c;
-        float m16645M = AbstractC1097nl.m16645M(14.0f);
-        float m16645M2 = AbstractC1097nl.m16645M(14.0f);
-        Path.Direction direction = Path.Direction.CW;
-        path.addRoundRect(rectF, m16645M, m16645M2, direction);
-        canvas.save();
-        canvas.clipPath(this.f65426c);
-        int m9639r1 = gkb.m9639r1(0.1f, m9653w0);
-        Paint paint = this.f65425b;
-        paint.setColor(m9639r1);
-        canvas.drawRect(rectF, paint);
-        if (this.f65429f > 0.0f) {
-            float f = this.f65430h;
-            if (f < 0.0f) {
-                f = getWidth() / 2.0f;
-            }
-            float height2 = this.f65430h < 0.0f ? getHeight() / 2.0f : this.f65431n;
-            float hypot = (float) Math.hypot(Math.max(f, getWidth() - f), Math.max(height2, getHeight() - height2));
-            this.f65426c.rewind();
-            this.f65426c.addCircle(f, height2, hypot * this.f65429f, direction);
-            canvas.clipPath(this.f65426c);
-            paint.setColor(gkb.m9653w0(gkb.f23147Di, ckbVar));
-            canvas.drawRect(rectF, paint);
-        }
-        canvas.restore();
-        super.onDraw(canvas);
-    }
-
-    @Override // android.view.View
-    public final void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo accessibilityNodeInfo) {
-        super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
-        accessibilityNodeInfo.setClassName("android.widget.CheckBox");
-        accessibilityNodeInfo.setCheckable(true);
-        accessibilityNodeInfo.setChecked(isSelected());
-    }
-
-    @Override // android.widget.TextView, android.view.View
-    public final boolean onTouchEvent(MotionEvent motionEvent) {
-        if (motionEvent.getActionMasked() == 0) {
-            this.f65430h = motionEvent.getX();
-            this.f65431n = motionEvent.getY();
-        }
-        return super.onTouchEvent(motionEvent);
-    }
-
-    @Override // p000.zjb
-    public final void updateColors() {
-        try {
-            if (this.f65432r) {
-                m24138b();
-            }
-            int m9639r1 = gkb.m9639r1(0.25f, gkb.m9653w0(gkb.f23980n6, this.f65434w.f82595a));
-            if (m9639r1 != this.f65433s) {
-                this.f65433s = m9639r1;
-                gkb.m9542H1(getForeground(), m9639r1, true);
-            }
-            invalidate();
-        } catch (Exception e) {
-            f84.m7252g(e);
-        }
-    }
-
-    @Override // android.widget.TextView, android.view.View
-    public final boolean verifyDrawable(Drawable drawable) {
-        return drawable == this.f65424a || super.verifyDrawable(drawable);
-    }
-
-    @Override // p000.zjb
-    public final void addColorKeys(HashSet hashSet) {
+    public s54(float[] fArr) {
+        this.f68298a = fArr;
+        this.f68299b = 1.0f / (fArr.length - 1);
     }
 }

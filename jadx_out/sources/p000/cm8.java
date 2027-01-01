@@ -1,66 +1,46 @@
 package p000;
 
-import java.util.concurrent.CancellationException;
+import android.util.SparseArray;
+import java.util.HashMap;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class cm8 extends AbstractC0003a2 implements xb1, e2a {
+public abstract class cm8 {
 
-    /* renamed from: e */
-    public final xx0 f9074e;
-
-    public cm8(wu2 wu2Var, xx0 xx0Var) {
-        super(wu2Var, true);
-        this.f9074e = xx0Var;
-    }
-
-    @Override // p000.AbstractC0003a2
-    /* renamed from: P */
-    public final void mo116P(Throwable th, boolean z) {
-        if (this.f9074e.m31053c(th, false) || z) {
-            return;
-        }
-        xtd.m30999a(this.f117d, th);
-    }
-
-    @Override // p000.AbstractC0003a2
-    /* renamed from: Q */
-    public final void mo117Q(Object obj) {
-        this.f9074e.m31053c(null, false);
-    }
-
-    @Override // p000.e2a
     /* renamed from: a */
-    public final Object mo1686a(ju2 ju2Var, Object obj) {
-        return this.f9074e.mo1686a(ju2Var, obj);
+    public static final SparseArray f8951a = new SparseArray();
+
+    /* renamed from: b */
+    public static final HashMap f8952b;
+
+    static {
+        HashMap hashMap = new HashMap();
+        f8952b = hashMap;
+        hashMap.put(bm8.f5624a, 0);
+        hashMap.put(bm8.f5625b, 1);
+        hashMap.put(bm8.f5626c, 2);
+        for (bm8 bm8Var : hashMap.keySet()) {
+            f8951a.append(((Integer) f8952b.get(bm8Var)).intValue(), bm8Var);
+        }
     }
 
-    @Override // p000.es5, p000.qr5, p000.xb1
-    public final void cancel(CancellationException cancellationException) {
-        Object m6918v = m6918v();
-        if (m6918v instanceof gn2) {
-            return;
+    /* renamed from: a */
+    public static int m3848a(bm8 bm8Var) {
+        Integer num = (Integer) f8952b.get(bm8Var);
+        if (num != null) {
+            return num.intValue();
         }
-        if ((m6918v instanceof xr5) && ((xr5) m6918v).m30962d()) {
-            return;
-        }
-        if (cancellationException == null) {
-            cancellationException = new rr5(mo120l(), null, this);
-        }
-        mo4254j(cancellationException);
+        ui4.m29126m(bm8Var, "PriorityMapping is missing known Priority value ");
+        return 0;
     }
 
-    @Override // p000.e2a
-    /* renamed from: d */
-    public final Object mo1687d(Object obj) {
-        throw null;
-    }
-
-    @Override // p000.es5
-    /* renamed from: j */
-    public final void mo4254j(CancellationException cancellationException) {
-        CancellationException m6894M = es5.m6894M(this, cancellationException);
-        this.f9074e.m31053c(m6894M, true);
-        m6907i(m6894M);
+    /* renamed from: b */
+    public static bm8 m3849b(int i) {
+        bm8 bm8Var = (bm8) f8951a.get(i);
+        if (bm8Var != null) {
+            return bm8Var;
+        }
+        kp5.m14729j(kx8.m14955m(i, "Unknown Priority for value "));
+        return null;
     }
 }

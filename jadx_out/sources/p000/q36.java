@@ -1,52 +1,53 @@
 package p000;
 
-import android.view.View;
-import android.widget.AdapterView;
-import androidx.appcompat.widget.SearchView;
+import android.view.KeyEvent;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class q36 implements AdapterView.OnItemSelectedListener {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class q36 implements InterfaceC0421i8, InterfaceC1090ne {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f58847a;
+    public final /* synthetic */ byte f61770a;
 
     /* renamed from: b */
-    public final /* synthetic */ Object f58848b;
+    public final /* synthetic */ x36 f61771b;
 
-    public /* synthetic */ q36(Object obj, byte b) {
-        this.f58847a = b;
-        this.f58848b = obj;
+    public /* synthetic */ q36(x36 x36Var, byte b) {
+        this.f61770a = b;
+        this.f61771b = x36Var;
     }
 
-    @Override // android.widget.AdapterView.OnItemSelectedListener
-    public final void onItemSelected(AdapterView adapterView, View view, int i, long j) {
-        in3 in3Var;
-        byte b = this.f58847a;
-        Object obj = this.f58848b;
+    @Override // p000.InterfaceC0421i8
+    /* renamed from: q */
+    public final void mo3212q(KeyEvent keyEvent) {
+        if (keyEvent.getKeyCode() == 4 && keyEvent.getRepeatCount() == 0) {
+            x36 x36Var = this.f61771b;
+            if (x36Var.f84636s.isShowing()) {
+                x36Var.f84636s.mo14191d(true);
+            }
+        }
+    }
+
+    @Override // p000.InterfaceC1090ne
+    /* renamed from: u */
+    public final void mo188u(DialogC1643ve dialogC1643ve, int i) {
+        byte b = this.f61770a;
+        x36 x36Var = this.f61771b;
         switch (b) {
-            case 0:
-                if (i != -1 && (in3Var = ((v36) obj).f75113c) != null) {
-                    in3Var.setListSelectionHidden(false);
+            case 1:
+                w36 w36Var = x36Var.f84635r;
+                if (w36Var != null) {
+                    w36Var.mo24156g();
                     break;
                 }
                 break;
             default:
-                ((SearchView) obj).m1346n(i);
+                w36 w36Var2 = x36Var.f84635r;
+                if (w36Var2 != null) {
+                    w36Var2.mo24158v();
+                    break;
+                }
                 break;
         }
-    }
-
-    @Override // android.widget.AdapterView.OnItemSelectedListener
-    public final void onNothingSelected(AdapterView adapterView) {
-        byte b = this.f58847a;
-    }
-
-    /* renamed from: a */
-    private final void m22427a(AdapterView adapterView) {
-    }
-
-    /* renamed from: b */
-    private final void m22428b(AdapterView adapterView) {
     }
 }

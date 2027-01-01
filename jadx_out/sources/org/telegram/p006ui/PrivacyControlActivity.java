@@ -15,357 +15,1050 @@ import java.util.HashSet;
 import java.util.concurrent.atomic.AtomicInteger;
 import org.telegram.messenger.Utilities;
 import org.telegram.messenger.web.R;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
 import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
 import org.telegram.p006ui.PrivacyControlActivity;
 import org.telegram.tgnet.ConnectionsManager;
 import org.telegram.tgnet.RequestDelegate;
 import org.telegram.tgnet.TLObject;
 import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_account;
-import p000.AbstractC1097nl;
-import p000.AbstractC1579tj;
-import p000.C0356gh;
-import p000.DialogC1536sd;
-import p000.RunnableC1459qc;
-import p000.a01;
-import p000.a88;
-import p000.ahb;
-import p000.al8;
-import p000.ame;
-import p000.b84;
-import p000.bd4;
-import p000.bl8;
-import p000.bve;
-import p000.c16;
-import p000.d03;
-import p000.d97;
-import p000.e7c;
-import p000.e95;
-import p000.ehb;
-import p000.f84;
-import p000.fl8;
-import p000.flb;
-import p000.gkb;
-import p000.gl8;
-import p000.glb;
-import p000.h49;
-import p000.hz8;
-import p000.ib3;
-import p000.j59;
-import p000.kh7;
-import p000.kk5;
-import p000.lk5;
-import p000.lo5;
-import p000.lr2;
-import p000.o0d;
-import p000.oz8;
-import p000.p73;
-import p000.qb0;
-import p000.qi8;
-import p000.r78;
-import p000.r7c;
-import p000.s76;
-import p000.sz0;
-import p000.ug9;
-import p000.uj5;
-import p000.vj5;
-import p000.vk7;
-import p000.vk8;
-import p000.vs2;
-import p000.wha;
-import p000.wt0;
-import p000.xc5;
-import p000.xk8;
-import p000.yq0;
-import p000.z85;
-import p000.za8;
-import p000.zg8;
-import p000.zi7;
-import p000.zk7;
+import p000.AbstractC0361gm;
+import p000.AbstractC1059mk;
+import p000.C0983ki;
+import p000.DialogC1643ve;
+import p000.RunnableC1126od;
+import p000.a9e;
+import p000.avb;
+import p000.b03;
+import p000.b19;
+import p000.b47;
+import p000.b9e;
+import p000.be4;
+import p000.bvb;
+import p000.c9c;
+import p000.cnb;
+import p000.d98;
+import p000.d9c;
+import p000.dvb;
+import p000.e9c;
+import p000.em5;
+import p000.evb;
+import p000.eve;
+import p000.f9c;
+import p000.fm5;
+import p000.fvb;
+import p000.fzf;
+import p000.g83;
+import p000.gsb;
+import p000.gvb;
+import p000.h9c;
+import p000.hf5;
+import p000.i9c;
+import p000.ibd;
+import p000.ioc;
+import p000.j01;
+import p000.j9c;
+import p000.jia;
+import p000.jk8;
+import p000.joc;
+import p000.k9c;
+import p000.kbd;
+import p000.l36;
+import p000.l7c;
+import p000.l9c;
+import p000.lbb;
+import p000.m9c;
+import p000.mc0;
+import p000.msc;
+import p000.mu0;
+import p000.nm8;
+import p000.o59;
+import p000.o5d;
+import p000.o69;
+import p000.o87;
+import p000.o9c;
+import p000.oag;
+import p000.opb;
+import p000.or2;
+import p000.p48;
+import p000.p4e;
+import p000.ppb;
+import p000.pr0;
+import p000.q01;
+import p000.q94;
+import p000.qc8;
+import p000.qm8;
+import p000.ra7;
+import p000.s98;
+import p000.sb5;
+import p000.sm8;
+import p000.sue;
+import p000.t4e;
+import p000.tm7;
+import p000.tm8;
+import p000.u09;
+import p000.u94;
+import p000.uc3;
+import p000.um5;
+import p000.um8;
+import p000.vm5;
+import p000.w7e;
+import p000.ws2;
+import p000.wub;
+import p000.x96;
+import p000.xm7;
+import p000.xub;
+import p000.yk3;
+import p000.ym8;
+import p000.yub;
+import p000.zch;
+import p000.zm8;
+import p000.zub;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public class PrivacyControlActivity extends AbstractC1227e implements vk7, kk5 {
+public class PrivacyControlActivity extends AbstractC1224e implements tm7, um5 {
 
     /* renamed from: A0 */
-    public TLRPC.Photo f53425A0;
+    public mc0 f55306A0;
 
     /* renamed from: B0 */
-    public SpannableString f53426B0;
+    public or2 f55307B0;
 
     /* renamed from: C0 */
-    public boolean f53427C0;
+    public TLRPC.PhotoSize f55308C0;
 
     /* renamed from: D0 */
-    public boolean f53428D0;
-
-    /* renamed from: E */
-    public final int f53429E;
+    public TLRPC.Photo f55309D0;
 
     /* renamed from: E0 */
-    public boolean f53430E0;
-
-    /* renamed from: F */
-    public final boolean[] f53431F;
+    public SpannableString f55310E0;
 
     /* renamed from: F0 */
-    public boolean f53432F0;
-
-    /* renamed from: G */
-    public final boolean[] f53433G;
+    public boolean f55311F0;
 
     /* renamed from: G0 */
-    public boolean f53434G0;
+    public boolean f55312G0;
 
     /* renamed from: H */
-    public final boolean[] f53435H;
+    public final int f55313H;
 
     /* renamed from: H0 */
-    public boolean f53436H0;
+    public boolean f55314H0;
 
     /* renamed from: I */
-    public ArrayList f53437I;
+    public final boolean[] f55315I;
 
     /* renamed from: I0 */
-    public boolean f53438I0;
+    public boolean f55316I0;
 
     /* renamed from: J */
-    public ArrayList f53439J;
+    public final boolean[] f55317J;
 
     /* renamed from: J0 */
-    public boolean f53440J0;
+    public boolean f55318J0;
 
     /* renamed from: K */
-    public byte f53441K;
+    public final boolean[] f55319K;
 
     /* renamed from: K0 */
-    public boolean f53442K0;
+    public boolean f55320K0;
 
     /* renamed from: L */
-    public byte f53443L;
+    public ArrayList f55321L;
 
     /* renamed from: L0 */
-    public boolean f53444L0;
+    public boolean f55322L0;
 
     /* renamed from: M */
-    public long f53445M;
+    public ArrayList f55323M;
 
     /* renamed from: M0 */
-    public boolean f53446M0;
+    public boolean f55324M0;
 
     /* renamed from: N */
-    public long f53447N;
+    public byte f55325N;
 
     /* renamed from: N0 */
-    public boolean f53448N0;
+    public boolean f55326N0;
 
     /* renamed from: O */
-    public int f53449O;
+    public byte f55327O;
 
     /* renamed from: O0 */
-    public boolean f53450O0;
+    public boolean f55328O0;
 
     /* renamed from: P */
-    public int f53451P;
+    public long f55329P;
 
     /* renamed from: P0 */
-    public boolean f53452P0;
+    public boolean f55330P0;
 
     /* renamed from: Q */
-    public int f53453Q;
+    public long f55331Q;
 
     /* renamed from: Q0 */
-    public int f53454Q0;
+    public boolean f55332Q0;
 
     /* renamed from: R */
-    public int f53455R;
+    public int f55333R;
+
+    /* renamed from: R0 */
+    public boolean f55334R0;
 
     /* renamed from: S */
-    public int f53456S;
+    public int f55335S;
+
+    /* renamed from: S0 */
+    public boolean f55336S0;
 
     /* renamed from: T */
-    public int f53457T;
+    public int f55337T;
+
+    /* renamed from: T0 */
+    public int f55338T0;
 
     /* renamed from: U */
-    public int f53458U;
+    public int f55339U;
 
     /* renamed from: V */
-    public int f53459V;
+    public int f55340V;
 
     /* renamed from: W */
-    public int f53460W;
+    public int f55341W;
 
     /* renamed from: X */
-    public int f53461X;
+    public int f55342X;
 
     /* renamed from: Y */
-    public int f53462Y;
+    public int f55343Y;
 
     /* renamed from: Z */
-    public int f53463Z;
+    public int f55344Z;
 
     /* renamed from: a */
-    public fl8 f53464a;
+    public ym8 f55345a;
 
     /* renamed from: a0 */
-    public int f53465a0;
+    public int f55346a0;
 
     /* renamed from: b */
-    public wha f53466b;
+    public jia f55347b;
 
     /* renamed from: b0 */
-    public int f53467b0;
+    public int f55348b0;
 
     /* renamed from: c */
-    public h49 f53468c;
+    public o59 f55349c;
 
     /* renamed from: c0 */
-    public int f53469c0;
+    public int f55350c0;
     private int currentPhotoForRestRow;
 
     /* renamed from: d */
-    public gl8 f53470d;
+    public zm8 f55351d;
 
     /* renamed from: d0 */
-    public int f53471d0;
+    public int f55352d0;
 
     /* renamed from: e */
-    public xc5 f53472e;
+    public hf5 f55353e;
 
     /* renamed from: e0 */
-    public int f53473e0;
+    public int f55354e0;
     private int everybodyRow;
 
     /* renamed from: f */
-    public final int[] f53474f;
+    public final int[] f55355f;
 
     /* renamed from: f0 */
-    public int f53475f0;
+    public int f55356f0;
 
     /* renamed from: g0 */
-    public int f53476g0;
+    public int f55357g0;
     private int giftTypesHeaderRow;
 
     /* renamed from: h */
-    public byte f53477h;
+    public byte f55358h;
 
     /* renamed from: h0 */
-    public int f53478h0;
+    public int f55359h0;
 
     /* renamed from: i0 */
-    public int f53479i0;
+    public int f55360i0;
 
     /* renamed from: j0 */
-    public int f53480j0;
+    public int f55361j0;
 
     /* renamed from: k0 */
-    public int f53481k0;
+    public int f55362k0;
 
     /* renamed from: l0 */
-    public int f53482l0;
+    public int f55363l0;
 
     /* renamed from: m0 */
-    public int f53483m0;
+    public int f55364m0;
 
     /* renamed from: n */
-    public byte f53484n;
+    public byte f55365n;
 
     /* renamed from: n0 */
-    public int f53485n0;
+    public int f55366n0;
     private int nobodyRow;
 
     /* renamed from: o0 */
-    public int f53486o0;
+    public int f55367o0;
 
     /* renamed from: p0 */
-    public int f53487p0;
+    public int f55368p0;
     private int photoForRestRow;
     private int priceRow;
 
     /* renamed from: q0 */
-    public int f53488q0;
+    public int f55369q0;
 
     /* renamed from: r */
-    public final ArrayList f53489r;
+    public final ArrayList f55370r;
 
     /* renamed from: r0 */
-    public int f53490r0;
+    public int f55371r0;
     private int readRow;
 
     /* renamed from: s */
-    public final ArrayList f53491s;
+    public final ArrayList f55372s;
 
     /* renamed from: s0 */
-    public int f53492s0;
+    public int f55373s0;
     private int setBirthdayRow;
     private int showGiftIconRow;
 
     /* renamed from: t0 */
-    public int f53493t0;
+    public int f55374t0;
 
     /* renamed from: u0 */
-    public final lk5 f53494u0;
+    public int f55375u0;
 
     /* renamed from: v0 */
-    public hz8 f53495v0;
+    public int f55376v0;
 
     /* renamed from: w */
-    public final boolean[] f53496w;
+    public final boolean[] f55377w;
 
     /* renamed from: w0 */
-    public ahb f53497w0;
+    public int f55378w0;
 
     /* renamed from: x */
-    public final boolean[] f53498x;
+    public final boolean[] f55379x;
 
     /* renamed from: x0 */
-    public qb0 f53499x0;
+    public final vm5 f55380x0;
 
     /* renamed from: y */
-    public final boolean[] f53500y;
+    public final boolean[] f55381y;
 
     /* renamed from: y0 */
-    public lr2 f53501y0;
+    public u09 f55382y0;
 
     /* renamed from: z0 */
-    public TLRPC.PhotoSize f53502z0;
+    public p4e f55383z0;
 
     public PrivacyControlActivity(int i, boolean z) {
         super(null);
-        TLRPC.PhotoSize m2469x;
-        this.f53474f = new int[2];
-        this.f53489r = new ArrayList();
-        this.f53491s = new ArrayList();
-        this.f53496w = new boolean[4];
-        this.f53498x = new boolean[4];
-        this.f53500y = new boolean[4];
-        this.f53431F = new boolean[4];
-        this.f53433G = new boolean[4];
-        this.f53435H = new boolean[4];
-        this.f53447N = 10L;
-        this.f53454Q0 = 4;
-        this.f53429E = i;
+        TLRPC.PhotoSize m24569y;
+        this.f55355f = new int[2];
+        this.f55370r = new ArrayList();
+        this.f55372s = new ArrayList();
+        this.f55377w = new boolean[4];
+        this.f55379x = new boolean[4];
+        this.f55381y = new boolean[4];
+        this.f55315I = new boolean[4];
+        this.f55317J = new boolean[4];
+        this.f55319K = new boolean[4];
+        this.f55331Q = 10L;
+        this.f55338T0 = 4;
+        this.f55313H = i;
         if (z) {
-            vs2.m28531r(this.currentAccount).m28538D(false);
+            ws2.m31308r(this.currentAccount).m31315D(false);
         }
         if (i == 4) {
-            lk5 lk5Var = new lk5(0, true, true);
-            this.f53494u0 = lk5Var;
-            lk5Var.f39658a = this;
-            lk5Var.f39659b = this;
-            TLRPC.UserFull m5277Y1 = getMessagesController().m5277Y1(getUserConfig().f14773n);
-            if (!r7c.m23394s(m5277Y1) || (m2469x = b84.m2469x(m5277Y1.fallback_photo.sizes, 1000, false, null, false)) == null) {
+            vm5 vm5Var = new vm5(0, true, true);
+            this.f55380x0 = vm5Var;
+            vm5Var.f79412a = this;
+            vm5Var.f79414b = this;
+            joc m25719c2 = getMessagesController().m25719c2(getUserConfig().f70520n);
+            if (!eve.m6528s(m25719c2) || (m24569y = q94.m24569y(m25719c2.fallback_photo.sizes, 1000, false, null, false)) == null) {
                 return;
             }
-            this.f53502z0 = m2469x;
-            this.f53425A0 = m5277Y1.fallback_photo;
+            this.f55308C0 = m24569y;
+            this.f55309D0 = m25719c2.fallback_photo;
         }
     }
 
-    /* renamed from: A0 */
-    public final void m19906A0() {
-        TLRPC.DisallowedGiftsSettings disallowedGiftsSettings;
+    @Override // p000.um5
+    /* renamed from: C */
+    public final boolean mo764C() {
+        return false;
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    /* renamed from: F0 */
+    public final void m20929F0() {
+        final AtomicInteger atomicInteger;
+        byte b = 12;
+        Object[] objArr = 0;
+        final byte b2 = 1;
+        int i = this.f55313H;
+        if (i == 10) {
+            boolean[] zArr = {true, false};
+            if (this.f55325N == 3) {
+                ArrayList arrayList = this.f55370r;
+                Collections.sort(arrayList);
+                Collections.sort(this.f55321L);
+                if (!arrayList.equals(this.f55321L)) {
+                    zArr[0] = false;
+                    kbd kbdVar = new kbd();
+                    kbdVar.key = xub.inputPrivacyKeyNoPaidMessages;
+                    kbdVar.rules.add(new dvb());
+                    if (this.f55325N != 0 && this.f55321L.size() > 0) {
+                        evb evbVar = new evb();
+                        bvb bvbVar = new bvb();
+                        for (int i2 = 0; i2 < this.f55321L.size(); i2++) {
+                            Long l = (Long) this.f55321L.get(i2);
+                            long longValue = l.longValue();
+                            if (uc3.m28828D(longValue)) {
+                                ioc m25713b2 = ra7.m25539w1(this.currentAccount).m25713b2(l);
+                                if (m25713b2 != null) {
+                                    evbVar.users.add(ra7.m25539w1(this.currentAccount).m25827u1(m25713b2));
+                                }
+                            } else {
+                                bvbVar.chats.add(Long.valueOf(-longValue));
+                            }
+                        }
+                        kbdVar.rules.add(evbVar);
+                        kbdVar.rules.add(bvbVar);
+                    }
+                    getConnectionsManager().sendRequest(kbdVar, new o87(this, zArr, b));
+                }
+            }
+            ibd ibdVar = new ibd();
+            ibdVar.settings = new ppb();
+            opb opbVar = getContactsController().f83781b0;
+            if (opbVar != null) {
+                opb opbVar2 = ibdVar.settings;
+                opbVar2.flags = opbVar.flags;
+                opbVar2.disallowed_stargifts = opbVar.disallowed_stargifts;
+                opbVar2.archive_and_mute_new_noncontact_peers = opbVar.archive_and_mute_new_noncontact_peers;
+                opbVar2.noncontact_peers_paid_stars = opbVar.noncontact_peers_paid_stars;
+                opbVar2.keep_archived_folders = opbVar.keep_archived_folders;
+                opbVar2.keep_archived_unmuted = opbVar.keep_archived_unmuted;
+                opbVar2.hide_read_marks = opbVar.hide_read_marks;
+            }
+            byte b3 = this.f55325N;
+            opb opbVar3 = ibdVar.settings;
+            if (b3 == 3) {
+                opbVar3.flags |= 32;
+                opbVar3.noncontact_peers_paid_stars = this.f55331Q;
+                opbVar3.new_noncontact_peers_require_premium = false;
+            } else {
+                opbVar3.flags |= 32;
+                opbVar3.noncontact_peers_paid_stars = 0L;
+                opbVar3.new_noncontact_peers_require_premium = b3 == 2;
+            }
+            getConnectionsManager().sendRequest(ibdVar, new pr0((Object) this, (Object) zArr, (Object) opbVar, (Object) ibdVar, (byte) 16));
+            return;
+        }
+        final AtomicInteger atomicInteger2 = new AtomicInteger(0);
+        kbd kbdVar2 = new kbd();
+        if (i == 6) {
+            kbdVar2.key = xub.inputPrivacyKeyPhoneNumber;
+            if (this.f55325N == 1) {
+                kbd kbdVar3 = new kbd();
+                kbdVar3.key = xub.inputPrivacyKeyAddedByPhone;
+                byte b4 = this.f55327O;
+                ArrayList<yub> arrayList2 = kbdVar3.rules;
+                if (b4 == 0) {
+                    arrayList2.add(new zub());
+                } else {
+                    arrayList2.add(new dvb());
+                }
+                atomicInteger2.incrementAndGet();
+                ConnectionsManager connectionsManager = ConnectionsManager.getInstance(this.currentAccount);
+                final Object[] objArr2 = objArr == true ? 1 : 0;
+                connectionsManager.sendRequest(kbdVar3, new RequestDelegate(this) { // from class: lm8
+
+                    /* renamed from: b */
+                    public final /* synthetic */ PrivacyControlActivity f41001b;
+
+                    {
+                        this.f41001b = this;
+                    }
+
+                    @Override // org.telegram.tgnet.RequestDelegate
+                    public final void run(final TLObject tLObject, final TLRPC.TL_error tL_error) {
+                        switch (objArr2) {
+                            case 0:
+                                final byte b5 = 0;
+                                final PrivacyControlActivity privacyControlActivity = this.f41001b;
+                                final AtomicInteger atomicInteger3 = atomicInteger2;
+                                AbstractC0361gm.m8909h3(new Runnable() { // from class: om8
+                                    @Override // java.lang.Runnable
+                                    public final void run() {
+                                        byte b6 = b5;
+                                        AtomicInteger atomicInteger4 = atomicInteger3;
+                                        TLObject tLObject2 = tLObject;
+                                        TLRPC.TL_error tL_error2 = tL_error;
+                                        PrivacyControlActivity privacyControlActivity2 = privacyControlActivity;
+                                        switch (b6) {
+                                            case 0:
+                                                privacyControlActivity2.m20936M0(tL_error2, tLObject2, atomicInteger4);
+                                                break;
+                                            default:
+                                                privacyControlActivity2.m20937N0(tL_error2, tLObject2, atomicInteger4);
+                                                break;
+                                        }
+                                    }
+                                });
+                                break;
+                            default:
+                                final byte b6 = 1;
+                                final PrivacyControlActivity privacyControlActivity2 = this.f41001b;
+                                final AtomicInteger atomicInteger4 = atomicInteger2;
+                                AbstractC0361gm.m8909h3(new Runnable() { // from class: om8
+                                    @Override // java.lang.Runnable
+                                    public final void run() {
+                                        byte b62 = b6;
+                                        AtomicInteger atomicInteger42 = atomicInteger4;
+                                        TLObject tLObject2 = tLObject;
+                                        TLRPC.TL_error tL_error2 = tL_error;
+                                        PrivacyControlActivity privacyControlActivity22 = privacyControlActivity2;
+                                        switch (b62) {
+                                            case 0:
+                                                privacyControlActivity22.m20936M0(tL_error2, tLObject2, atomicInteger42);
+                                                break;
+                                            default:
+                                                privacyControlActivity22.m20937N0(tL_error2, tLObject2, atomicInteger42);
+                                                break;
+                                        }
+                                    }
+                                });
+                                break;
+                        }
+                    }
+                }, 2);
+            }
+        } else if (i == 5) {
+            kbdVar2.key = xub.inputPrivacyKeyForwards;
+        } else if (i == 4) {
+            kbdVar2.key = xub.inputPrivacyKeyProfilePhoto;
+        } else if (i == 9) {
+            kbdVar2.key = xub.inputPrivacyKeyAbout;
+        } else if (i == 14) {
+            kbdVar2.key = xub.inputPrivacyKeySavedMusic;
+        } else if (i == 3) {
+            kbdVar2.key = xub.inputPrivacyKeyPhoneP2P;
+        } else if (i == 2) {
+            kbdVar2.key = xub.inputPrivacyKeyPhoneCall;
+        } else if (i == 1) {
+            kbdVar2.key = xub.inputPrivacyKeyChatInvite;
+        } else if (i == 8) {
+            kbdVar2.key = xub.inputPrivacyKeyVoiceMessages;
+        } else if (i == 11) {
+            kbdVar2.key = xub.inputPrivacyKeyBirthday;
+        } else if (i == 12) {
+            kbdVar2.key = xub.inputPrivacyKeyStarGiftsAutoSave;
+        } else {
+            kbdVar2.key = xub.inputPrivacyKeyStatusTimestamp;
+        }
+        if (this.f55325N != 0 && this.f55321L.size() > 0) {
+            evb evbVar2 = new evb();
+            bvb bvbVar2 = new bvb();
+            for (int i3 = 0; i3 < this.f55321L.size(); i3++) {
+                Long l2 = (Long) this.f55321L.get(i3);
+                long longValue2 = l2.longValue();
+                if (uc3.m28828D(longValue2)) {
+                    ioc m25713b22 = ra7.m25539w1(this.currentAccount).m25713b2(l2);
+                    if (m25713b22 != null) {
+                        evbVar2.users.add(ra7.m25539w1(this.currentAccount).m25827u1(m25713b22));
+                    }
+                } else {
+                    bvbVar2.chats.add(Long.valueOf(-longValue2));
+                }
+            }
+            kbdVar2.rules.add(evbVar2);
+            kbdVar2.rules.add(bvbVar2);
+        }
+        if (this.f55325N != 1 && this.f55323M.size() > 0) {
+            gvb gvbVar = new gvb();
+            fvb fvbVar = new fvb();
+            for (int i4 = 0; i4 < this.f55323M.size(); i4++) {
+                Long l3 = (Long) this.f55323M.get(i4);
+                long longValue3 = l3.longValue();
+                if (uc3.m28828D(longValue3)) {
+                    ioc m25713b23 = getMessagesController().m25713b2(l3);
+                    if (m25713b23 != null) {
+                        gvbVar.users.add(getMessagesController().m25827u1(m25713b23));
+                    }
+                } else {
+                    fvbVar.chats.add(Long.valueOf(-longValue3));
+                }
+            }
+            kbdVar2.rules.add(gvbVar);
+            kbdVar2.rules.add(fvbVar);
+        }
+        byte b5 = this.f55325N;
+        if (b5 == 0) {
+            kbdVar2.rules.add(new zub());
+        } else if (b5 == 1) {
+            kbdVar2.rules.add(new avb((byte) 2));
+        } else if (b5 == 2) {
+            kbdVar2.rules.add(new dvb());
+        }
+        byte b6 = this.f55325N;
+        if (b6 != 0) {
+            if (this.f55315I[b6 == 2 ? (char) 0 : (char) 1]) {
+                kbdVar2.rules.add(new avb((byte) 1));
+            }
+        }
+        byte b7 = this.f55325N;
+        if (this.f55317J[b7]) {
+            ArrayList<yub> arrayList3 = kbdVar2.rules;
+            if (b7 == 0) {
+                arrayList3.add(new avb((byte) 3));
+            } else {
+                arrayList3.add(new avb((byte) 0));
+            }
+        }
+        atomicInteger2.incrementAndGet();
+        ConnectionsManager.getInstance(this.currentAccount).sendRequest(kbdVar2, new RequestDelegate(this) { // from class: lm8
+
+            /* renamed from: b */
+            public final /* synthetic */ PrivacyControlActivity f41001b;
+
+            {
+                this.f41001b = this;
+            }
+
+            @Override // org.telegram.tgnet.RequestDelegate
+            public final void run(final TLObject tLObject, final TLRPC.TL_error tL_error) {
+                switch (b2) {
+                    case 0:
+                        final byte b52 = 0;
+                        final PrivacyControlActivity privacyControlActivity = this.f41001b;
+                        final AtomicInteger atomicInteger3 = atomicInteger2;
+                        AbstractC0361gm.m8909h3(new Runnable() { // from class: om8
+                            @Override // java.lang.Runnable
+                            public final void run() {
+                                byte b62 = b52;
+                                AtomicInteger atomicInteger42 = atomicInteger3;
+                                TLObject tLObject2 = tLObject;
+                                TLRPC.TL_error tL_error2 = tL_error;
+                                PrivacyControlActivity privacyControlActivity22 = privacyControlActivity;
+                                switch (b62) {
+                                    case 0:
+                                        privacyControlActivity22.m20936M0(tL_error2, tLObject2, atomicInteger42);
+                                        break;
+                                    default:
+                                        privacyControlActivity22.m20937N0(tL_error2, tLObject2, atomicInteger42);
+                                        break;
+                                }
+                            }
+                        });
+                        break;
+                    default:
+                        final byte b62 = 1;
+                        final PrivacyControlActivity privacyControlActivity2 = this.f41001b;
+                        final AtomicInteger atomicInteger4 = atomicInteger2;
+                        AbstractC0361gm.m8909h3(new Runnable() { // from class: om8
+                            @Override // java.lang.Runnable
+                            public final void run() {
+                                byte b622 = b62;
+                                AtomicInteger atomicInteger42 = atomicInteger4;
+                                TLObject tLObject2 = tLObject;
+                                TLRPC.TL_error tL_error2 = tL_error;
+                                PrivacyControlActivity privacyControlActivity22 = privacyControlActivity2;
+                                switch (b622) {
+                                    case 0:
+                                        privacyControlActivity22.m20936M0(tL_error2, tLObject2, atomicInteger42);
+                                        break;
+                                    default:
+                                        privacyControlActivity22.m20937N0(tL_error2, tLObject2, atomicInteger42);
+                                        break;
+                                }
+                            }
+                        });
+                        break;
+                }
+            }
+        }, 2);
+        if (i != 0 || this.f55312G0 == this.f55311F0) {
+            atomicInteger = atomicInteger2;
+        } else {
+            atomicInteger2.incrementAndGet();
+            final ibd ibdVar2 = new ibd();
+            ibdVar2.settings = new ppb();
+            final opb opbVar4 = getContactsController().f83781b0;
+            opb opbVar5 = ibdVar2.settings;
+            opbVar5.archive_and_mute_new_noncontact_peers = opbVar4.archive_and_mute_new_noncontact_peers;
+            opbVar5.keep_archived_folders = opbVar4.keep_archived_folders;
+            opbVar5.keep_archived_unmuted = opbVar4.keep_archived_unmuted;
+            opbVar5.new_noncontact_peers_require_premium = opbVar4.new_noncontact_peers_require_premium;
+            opbVar5.noncontact_peers_paid_stars = opbVar4.noncontact_peers_paid_stars;
+            opbVar5.hide_read_marks = this.f55312G0;
+            opbVar5.display_gifts_button = opbVar4.display_gifts_button;
+            atomicInteger = atomicInteger2;
+            final byte b8 = 0;
+            getConnectionsManager().sendRequest(ibdVar2, new RequestDelegate(this) { // from class: mm8
+
+                /* renamed from: b */
+                public final /* synthetic */ PrivacyControlActivity f44460b;
+
+                {
+                    this.f44460b = this;
+                }
+
+                @Override // org.telegram.tgnet.RequestDelegate
+                public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
+                    switch (b8) {
+                        case 0:
+                            final byte b9 = 0;
+                            final PrivacyControlActivity privacyControlActivity = this.f44460b;
+                            final opb opbVar6 = opbVar4;
+                            final ibd ibdVar3 = ibdVar2;
+                            final AtomicInteger atomicInteger3 = atomicInteger;
+                            AbstractC0361gm.m8909h3(new Runnable() { // from class: pm8
+                                @Override // java.lang.Runnable
+                                public final void run() {
+                                    joc m25719c2;
+                                    byte b10 = b9;
+                                    AtomicInteger atomicInteger4 = atomicInteger3;
+                                    ibd ibdVar4 = ibdVar3;
+                                    opb opbVar7 = opbVar6;
+                                    PrivacyControlActivity privacyControlActivity2 = privacyControlActivity;
+                                    switch (b10) {
+                                        case 0:
+                                            boolean z = ibdVar4.settings.hide_read_marks;
+                                            privacyControlActivity2.f55311F0 = z;
+                                            opbVar7.hide_read_marks = z;
+                                            if (atomicInteger4.decrementAndGet() == 0) {
+                                                privacyControlActivity2.m20933J0();
+                                                break;
+                                            }
+                                            break;
+                                        default:
+                                            if (opbVar7.display_gifts_button != ibdVar4.settings.display_gifts_button && (m25719c2 = privacyControlActivity2.getMessagesController().m25719c2(privacyControlActivity2.getUserConfig().m27344e())) != null) {
+                                                m25719c2.display_gifts_button = ibdVar4.settings.display_gifts_button;
+                                                privacyControlActivity2.getMessagesStorage().m10527q2(m25719c2, false);
+                                            }
+                                            boolean z2 = ibdVar4.settings.display_gifts_button;
+                                            privacyControlActivity2.f55314H0 = z2;
+                                            opbVar7.display_gifts_button = z2;
+                                            cnb cnbVar = opbVar7.disallowed_stargifts;
+                                            if (cnbVar == null) {
+                                                cnbVar = new cnb();
+                                                opbVar7.disallowed_stargifts = cnbVar;
+                                            }
+                                            cnb cnbVar2 = ibdVar4.settings.disallowed_stargifts;
+                                            if (cnbVar2 != null) {
+                                                opbVar7.flags |= 64;
+                                                boolean z3 = cnbVar2.disallow_unlimited_stargifts;
+                                                cnbVar.disallow_unlimited_stargifts = z3;
+                                                privacyControlActivity2.f55318J0 = !z3;
+                                                boolean z4 = cnbVar2.disallow_limited_stargifts;
+                                                cnbVar.disallow_limited_stargifts = z4;
+                                                privacyControlActivity2.f55322L0 = !z4;
+                                                boolean z5 = cnbVar2.disallow_unique_stargifts;
+                                                cnbVar.disallow_unique_stargifts = z5;
+                                                privacyControlActivity2.f55326N0 = !z5;
+                                                boolean z6 = cnbVar2.disallow_stargifts_from_channels;
+                                                cnbVar.disallow_stargifts_from_channels = z6;
+                                                privacyControlActivity2.f55330P0 = !z6;
+                                                boolean z7 = cnbVar2.disallow_premium_gifts;
+                                                cnbVar.disallow_premium_gifts = z7;
+                                                privacyControlActivity2.f55334R0 = !z7;
+                                            }
+                                            if (atomicInteger4.decrementAndGet() == 0) {
+                                                privacyControlActivity2.m20933J0();
+                                                break;
+                                            }
+                                            break;
+                                    }
+                                }
+                            });
+                            break;
+                        default:
+                            final byte b10 = 1;
+                            final PrivacyControlActivity privacyControlActivity2 = this.f44460b;
+                            final opb opbVar7 = opbVar4;
+                            final ibd ibdVar4 = ibdVar2;
+                            final AtomicInteger atomicInteger4 = atomicInteger;
+                            AbstractC0361gm.m8909h3(new Runnable() { // from class: pm8
+                                @Override // java.lang.Runnable
+                                public final void run() {
+                                    joc m25719c2;
+                                    byte b102 = b10;
+                                    AtomicInteger atomicInteger42 = atomicInteger4;
+                                    ibd ibdVar42 = ibdVar4;
+                                    opb opbVar72 = opbVar7;
+                                    PrivacyControlActivity privacyControlActivity22 = privacyControlActivity2;
+                                    switch (b102) {
+                                        case 0:
+                                            boolean z = ibdVar42.settings.hide_read_marks;
+                                            privacyControlActivity22.f55311F0 = z;
+                                            opbVar72.hide_read_marks = z;
+                                            if (atomicInteger42.decrementAndGet() == 0) {
+                                                privacyControlActivity22.m20933J0();
+                                                break;
+                                            }
+                                            break;
+                                        default:
+                                            if (opbVar72.display_gifts_button != ibdVar42.settings.display_gifts_button && (m25719c2 = privacyControlActivity22.getMessagesController().m25719c2(privacyControlActivity22.getUserConfig().m27344e())) != null) {
+                                                m25719c2.display_gifts_button = ibdVar42.settings.display_gifts_button;
+                                                privacyControlActivity22.getMessagesStorage().m10527q2(m25719c2, false);
+                                            }
+                                            boolean z2 = ibdVar42.settings.display_gifts_button;
+                                            privacyControlActivity22.f55314H0 = z2;
+                                            opbVar72.display_gifts_button = z2;
+                                            cnb cnbVar = opbVar72.disallowed_stargifts;
+                                            if (cnbVar == null) {
+                                                cnbVar = new cnb();
+                                                opbVar72.disallowed_stargifts = cnbVar;
+                                            }
+                                            cnb cnbVar2 = ibdVar42.settings.disallowed_stargifts;
+                                            if (cnbVar2 != null) {
+                                                opbVar72.flags |= 64;
+                                                boolean z3 = cnbVar2.disallow_unlimited_stargifts;
+                                                cnbVar.disallow_unlimited_stargifts = z3;
+                                                privacyControlActivity22.f55318J0 = !z3;
+                                                boolean z4 = cnbVar2.disallow_limited_stargifts;
+                                                cnbVar.disallow_limited_stargifts = z4;
+                                                privacyControlActivity22.f55322L0 = !z4;
+                                                boolean z5 = cnbVar2.disallow_unique_stargifts;
+                                                cnbVar.disallow_unique_stargifts = z5;
+                                                privacyControlActivity22.f55326N0 = !z5;
+                                                boolean z6 = cnbVar2.disallow_stargifts_from_channels;
+                                                cnbVar.disallow_stargifts_from_channels = z6;
+                                                privacyControlActivity22.f55330P0 = !z6;
+                                                boolean z7 = cnbVar2.disallow_premium_gifts;
+                                                cnbVar.disallow_premium_gifts = z7;
+                                                privacyControlActivity22.f55334R0 = !z7;
+                                            }
+                                            if (atomicInteger42.decrementAndGet() == 0) {
+                                                privacyControlActivity22.m20933J0();
+                                                break;
+                                            }
+                                            break;
+                                    }
+                                }
+                            });
+                            break;
+                    }
+                }
+            });
+        }
+        if (i == 12 && (this.f55316I0 != this.f55314H0 || this.f55324M0 != this.f55322L0 || this.f55320K0 != this.f55318J0 || this.f55328O0 != this.f55326N0 || this.f55336S0 != this.f55334R0)) {
+            atomicInteger.incrementAndGet();
+            final ibd ibdVar3 = new ibd();
+            ibdVar3.settings = new ppb();
+            final opb opbVar6 = getContactsController().f83781b0;
+            opb opbVar7 = ibdVar3.settings;
+            opbVar7.archive_and_mute_new_noncontact_peers = opbVar6.archive_and_mute_new_noncontact_peers;
+            opbVar7.keep_archived_folders = opbVar6.keep_archived_folders;
+            opbVar7.keep_archived_unmuted = opbVar6.keep_archived_unmuted;
+            opbVar7.new_noncontact_peers_require_premium = opbVar6.new_noncontact_peers_require_premium;
+            opbVar7.noncontact_peers_paid_stars = opbVar6.noncontact_peers_paid_stars;
+            opbVar7.hide_read_marks = opbVar6.hide_read_marks;
+            opbVar7.display_gifts_button = this.f55316I0;
+            if (getUserConfig().m27352p()) {
+                opb opbVar8 = ibdVar3.settings;
+                opbVar8.flags |= 64;
+                opbVar8.disallowed_stargifts = new cnb();
+                cnb cnbVar = ibdVar3.settings.disallowed_stargifts;
+                cnbVar.disallow_unlimited_stargifts = !this.f55320K0;
+                cnbVar.disallow_limited_stargifts = !this.f55324M0;
+                cnbVar.disallow_unique_stargifts = !this.f55328O0;
+                cnbVar.disallow_premium_gifts = !this.f55336S0;
+            }
+            final byte b9 = 1;
+            getConnectionsManager().sendRequest(ibdVar3, new RequestDelegate(this) { // from class: mm8
+
+                /* renamed from: b */
+                public final /* synthetic */ PrivacyControlActivity f44460b;
+
+                {
+                    this.f44460b = this;
+                }
+
+                @Override // org.telegram.tgnet.RequestDelegate
+                public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
+                    switch (b9) {
+                        case 0:
+                            final byte b92 = 0;
+                            final PrivacyControlActivity privacyControlActivity = this.f44460b;
+                            final opb opbVar62 = opbVar6;
+                            final ibd ibdVar32 = ibdVar3;
+                            final AtomicInteger atomicInteger3 = atomicInteger;
+                            AbstractC0361gm.m8909h3(new Runnable() { // from class: pm8
+                                @Override // java.lang.Runnable
+                                public final void run() {
+                                    joc m25719c2;
+                                    byte b102 = b92;
+                                    AtomicInteger atomicInteger42 = atomicInteger3;
+                                    ibd ibdVar42 = ibdVar32;
+                                    opb opbVar72 = opbVar62;
+                                    PrivacyControlActivity privacyControlActivity22 = privacyControlActivity;
+                                    switch (b102) {
+                                        case 0:
+                                            boolean z = ibdVar42.settings.hide_read_marks;
+                                            privacyControlActivity22.f55311F0 = z;
+                                            opbVar72.hide_read_marks = z;
+                                            if (atomicInteger42.decrementAndGet() == 0) {
+                                                privacyControlActivity22.m20933J0();
+                                                break;
+                                            }
+                                            break;
+                                        default:
+                                            if (opbVar72.display_gifts_button != ibdVar42.settings.display_gifts_button && (m25719c2 = privacyControlActivity22.getMessagesController().m25719c2(privacyControlActivity22.getUserConfig().m27344e())) != null) {
+                                                m25719c2.display_gifts_button = ibdVar42.settings.display_gifts_button;
+                                                privacyControlActivity22.getMessagesStorage().m10527q2(m25719c2, false);
+                                            }
+                                            boolean z2 = ibdVar42.settings.display_gifts_button;
+                                            privacyControlActivity22.f55314H0 = z2;
+                                            opbVar72.display_gifts_button = z2;
+                                            cnb cnbVar2 = opbVar72.disallowed_stargifts;
+                                            if (cnbVar2 == null) {
+                                                cnbVar2 = new cnb();
+                                                opbVar72.disallowed_stargifts = cnbVar2;
+                                            }
+                                            cnb cnbVar22 = ibdVar42.settings.disallowed_stargifts;
+                                            if (cnbVar22 != null) {
+                                                opbVar72.flags |= 64;
+                                                boolean z3 = cnbVar22.disallow_unlimited_stargifts;
+                                                cnbVar2.disallow_unlimited_stargifts = z3;
+                                                privacyControlActivity22.f55318J0 = !z3;
+                                                boolean z4 = cnbVar22.disallow_limited_stargifts;
+                                                cnbVar2.disallow_limited_stargifts = z4;
+                                                privacyControlActivity22.f55322L0 = !z4;
+                                                boolean z5 = cnbVar22.disallow_unique_stargifts;
+                                                cnbVar2.disallow_unique_stargifts = z5;
+                                                privacyControlActivity22.f55326N0 = !z5;
+                                                boolean z6 = cnbVar22.disallow_stargifts_from_channels;
+                                                cnbVar2.disallow_stargifts_from_channels = z6;
+                                                privacyControlActivity22.f55330P0 = !z6;
+                                                boolean z7 = cnbVar22.disallow_premium_gifts;
+                                                cnbVar2.disallow_premium_gifts = z7;
+                                                privacyControlActivity22.f55334R0 = !z7;
+                                            }
+                                            if (atomicInteger42.decrementAndGet() == 0) {
+                                                privacyControlActivity22.m20933J0();
+                                                break;
+                                            }
+                                            break;
+                                    }
+                                }
+                            });
+                            break;
+                        default:
+                            final byte b10 = 1;
+                            final PrivacyControlActivity privacyControlActivity2 = this.f44460b;
+                            final opb opbVar72 = opbVar6;
+                            final ibd ibdVar4 = ibdVar3;
+                            final AtomicInteger atomicInteger4 = atomicInteger;
+                            AbstractC0361gm.m8909h3(new Runnable() { // from class: pm8
+                                @Override // java.lang.Runnable
+                                public final void run() {
+                                    joc m25719c2;
+                                    byte b102 = b10;
+                                    AtomicInteger atomicInteger42 = atomicInteger4;
+                                    ibd ibdVar42 = ibdVar4;
+                                    opb opbVar722 = opbVar72;
+                                    PrivacyControlActivity privacyControlActivity22 = privacyControlActivity2;
+                                    switch (b102) {
+                                        case 0:
+                                            boolean z = ibdVar42.settings.hide_read_marks;
+                                            privacyControlActivity22.f55311F0 = z;
+                                            opbVar722.hide_read_marks = z;
+                                            if (atomicInteger42.decrementAndGet() == 0) {
+                                                privacyControlActivity22.m20933J0();
+                                                break;
+                                            }
+                                            break;
+                                        default:
+                                            if (opbVar722.display_gifts_button != ibdVar42.settings.display_gifts_button && (m25719c2 = privacyControlActivity22.getMessagesController().m25719c2(privacyControlActivity22.getUserConfig().m27344e())) != null) {
+                                                m25719c2.display_gifts_button = ibdVar42.settings.display_gifts_button;
+                                                privacyControlActivity22.getMessagesStorage().m10527q2(m25719c2, false);
+                                            }
+                                            boolean z2 = ibdVar42.settings.display_gifts_button;
+                                            privacyControlActivity22.f55314H0 = z2;
+                                            opbVar722.display_gifts_button = z2;
+                                            cnb cnbVar2 = opbVar722.disallowed_stargifts;
+                                            if (cnbVar2 == null) {
+                                                cnbVar2 = new cnb();
+                                                opbVar722.disallowed_stargifts = cnbVar2;
+                                            }
+                                            cnb cnbVar22 = ibdVar42.settings.disallowed_stargifts;
+                                            if (cnbVar22 != null) {
+                                                opbVar722.flags |= 64;
+                                                boolean z3 = cnbVar22.disallow_unlimited_stargifts;
+                                                cnbVar2.disallow_unlimited_stargifts = z3;
+                                                privacyControlActivity22.f55318J0 = !z3;
+                                                boolean z4 = cnbVar22.disallow_limited_stargifts;
+                                                cnbVar2.disallow_limited_stargifts = z4;
+                                                privacyControlActivity22.f55322L0 = !z4;
+                                                boolean z5 = cnbVar22.disallow_unique_stargifts;
+                                                cnbVar2.disallow_unique_stargifts = z5;
+                                                privacyControlActivity22.f55326N0 = !z5;
+                                                boolean z6 = cnbVar22.disallow_stargifts_from_channels;
+                                                cnbVar2.disallow_stargifts_from_channels = z6;
+                                                privacyControlActivity22.f55330P0 = !z6;
+                                                boolean z7 = cnbVar22.disallow_premium_gifts;
+                                                cnbVar2.disallow_premium_gifts = z7;
+                                                privacyControlActivity22.f55334R0 = !z7;
+                                            }
+                                            if (atomicInteger42.decrementAndGet() == 0) {
+                                                privacyControlActivity22.m20933J0();
+                                                break;
+                                            }
+                                            break;
+                                    }
+                                }
+                            });
+                            break;
+                    }
+                }
+            });
+        }
+        if (atomicInteger.get() > 0) {
+            this.f55347b.m13388b(true);
+        }
+    }
+
+    /* renamed from: G0 */
+    public final boolean m20930G0() {
+        return (this.f55328O0 || this.f55320K0 || this.f55324M0) ? false : true;
+    }
+
+    /* renamed from: H0 */
+    public final boolean m20931H0(boolean z) {
+        if (!this.f55347b.f34312x.f30665f) {
+            return true;
+        }
+        byte b = 0;
+        if (z) {
+            AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(getParentActivity());
+            String m31732M0 = x96.m31732M0(2131743108, null);
+            DialogC1643ve dialogC1643ve = alertDialog$Builder.f52302a;
+            dialogC1643ve.f78612V = m31732M0;
+            dialogC1643ve.f78616X = x96.m31732M0(2131746336, null);
+            alertDialog$Builder.m19728j(x96.m31732M0(2131754169, null), new qm8(this, b));
+            alertDialog$Builder.m19725g(x96.m31732M0(2131747145, null), new qm8(this, (byte) 2));
+            showDialog(dialogC1643ve);
+        }
+        return false;
+    }
+
+    /* renamed from: I0 */
+    public final void m20932I0() {
+        cnb cnbVar;
         byte b;
         byte b2;
         boolean[] zArr;
@@ -373,56 +1066,56 @@ public class PrivacyControlActivity extends AbstractC1227e implements vk7, kk5 {
         boolean[] zArr2;
         boolean[] zArr3;
         Boolean bool;
-        ArrayList arrayList2 = this.f53489r;
-        int i = this.f53429E;
+        ArrayList arrayList2 = this.f55370r;
+        int i = this.f55313H;
         if (i == 10) {
-            TLRPC.GlobalPrivacySettings globalPrivacySettings = vs2.m28531r(this.currentAccount).f77631Y;
-            byte b3 = (globalPrivacySettings == null || !globalPrivacySettings.new_noncontact_peers_require_premium) ? (byte) 0 : (byte) 2;
-            this.f53441K = b3;
-            this.f53477h = b3;
-            this.f53439J = new ArrayList();
-            this.f53437I = new ArrayList();
-            if (globalPrivacySettings == null || (globalPrivacySettings.flags & 32) == 0) {
-                this.f53447N = 10L;
-                this.f53445M = 10L;
+            opb opbVar = ws2.m31308r(this.currentAccount).f83781b0;
+            byte b3 = (opbVar == null || !opbVar.new_noncontact_peers_require_premium) ? (byte) 0 : (byte) 2;
+            this.f55325N = b3;
+            this.f55358h = b3;
+            this.f55323M = new ArrayList();
+            this.f55321L = new ArrayList();
+            if (opbVar == null || (opbVar.flags & 32) == 0) {
+                this.f55331Q = 10L;
+                this.f55329P = 10L;
             } else {
-                long m18156k = Utilities.m18156k(globalPrivacySettings.noncontact_peers_paid_stars, getMessagesController().f11979n4.f60594S1.m830f(), 1L);
-                this.f53447N = m18156k;
-                this.f53445M = m18156k;
-                this.f53441K = (byte) 3;
-                this.f53477h = (byte) 3;
+                long m19085k = Utilities.m19085k(opbVar.noncontact_peers_paid_stars, getMessagesController().f65581r4.f38625Y1.m14426f(), 1L);
+                this.f55331Q = m19085k;
+                this.f55329P = m19085k;
+                this.f55325N = (byte) 3;
+                this.f55358h = (byte) 3;
             }
-            ArrayList m28563v = vs2.m28531r(this.currentAccount).m28563v(13);
-            this.f53437I = new ArrayList();
-            if (m28563v != null) {
-                for (int i2 = 0; i2 < m28563v.size(); i2++) {
-                    TLRPC.PrivacyRule privacyRule = (TLRPC.PrivacyRule) m28563v.get(i2);
-                    if (privacyRule instanceof TLRPC.TL_privacyValueAllowChatParticipants) {
-                        TLRPC.TL_privacyValueAllowChatParticipants tL_privacyValueAllowChatParticipants = (TLRPC.TL_privacyValueAllowChatParticipants) privacyRule;
-                        int size = tL_privacyValueAllowChatParticipants.chats.size();
+            ArrayList m31340v = ws2.m31308r(this.currentAccount).m31340v(13);
+            this.f55321L = new ArrayList();
+            if (m31340v != null) {
+                for (int i2 = 0; i2 < m31340v.size(); i2++) {
+                    c9c c9cVar = (c9c) m31340v.get(i2);
+                    if (c9cVar instanceof f9c) {
+                        f9c f9cVar = (f9c) c9cVar;
+                        int size = f9cVar.chats.size();
                         int i3 = 0;
                         while (i3 < size) {
-                            i3 = bve.m3324b(i3, 1, -tL_privacyValueAllowChatParticipants.chats.get(i3).longValue(), this.f53437I);
+                            i3 = oag.m18507f(i3, 1, -f9cVar.chats.get(i3).longValue(), this.f55321L);
                         }
-                    } else if (privacyRule instanceof TLRPC.TL_privacyValueAllowUsers) {
-                        this.f53437I.addAll(((TLRPC.TL_privacyValueAllowUsers) privacyRule).users);
+                    } else if (c9cVar instanceof j9c) {
+                        this.f55321L.addAll(((j9c) c9cVar).users);
                     }
                 }
             }
             arrayList2.clear();
-            arrayList2.addAll(this.f53437I);
+            arrayList2.addAll(this.f55321L);
             return;
         }
         boolean z = i == 1;
-        boolean[] zArr4 = this.f53496w;
+        boolean[] zArr4 = this.f55377w;
         zArr4[0] = z;
-        boolean[] zArr5 = this.f53431F;
+        boolean[] zArr5 = this.f55315I;
         zArr5[0] = z;
         zArr4[1] = false;
         zArr5[1] = false;
-        boolean[] zArr6 = this.f53498x;
+        boolean[] zArr6 = this.f55379x;
         zArr6[0] = false;
-        boolean[] zArr7 = this.f53433G;
+        boolean[] zArr7 = this.f55317J;
         zArr7[0] = false;
         boolean z2 = i == 12;
         zArr6[1] = z2;
@@ -431,9 +1124,9 @@ public class PrivacyControlActivity extends AbstractC1227e implements vk7, kk5 {
         zArr7[2] = false;
         zArr6[3] = false;
         zArr7[3] = false;
-        boolean[] zArr8 = this.f53500y;
+        boolean[] zArr8 = this.f55381y;
         zArr8[0] = false;
-        boolean[] zArr9 = this.f53435H;
+        boolean[] zArr9 = this.f55319K;
         zArr9[0] = false;
         boolean z3 = i == 12;
         zArr8[1] = z3;
@@ -442,66 +1135,66 @@ public class PrivacyControlActivity extends AbstractC1227e implements vk7, kk5 {
         zArr9[2] = false;
         zArr8[3] = false;
         zArr9[3] = false;
-        this.f53437I = new ArrayList();
-        this.f53439J = new ArrayList();
-        ArrayList m28563v2 = vs2.m28531r(this.currentAccount).m28563v(i);
-        if (m28563v2 == null || m28563v2.size() == 0) {
-            this.f53441K = (byte) 1;
+        this.f55321L = new ArrayList();
+        this.f55323M = new ArrayList();
+        ArrayList m31340v2 = ws2.m31308r(this.currentAccount).m31340v(i);
+        if (m31340v2 == null || m31340v2.size() == 0) {
+            this.f55325N = (byte) 1;
         } else {
             Boolean bool2 = null;
             int i4 = 0;
             boolean z4 = false;
             boolean z5 = false;
             char c = 65535;
-            while (i4 < m28563v2.size()) {
-                TLRPC.PrivacyRule privacyRule2 = (TLRPC.PrivacyRule) m28563v2.get(i4);
-                if (privacyRule2 instanceof TLRPC.TL_privacyValueAllowChatParticipants) {
-                    TLRPC.TL_privacyValueAllowChatParticipants tL_privacyValueAllowChatParticipants2 = (TLRPC.TL_privacyValueAllowChatParticipants) privacyRule2;
-                    int size2 = tL_privacyValueAllowChatParticipants2.chats.size();
+            while (i4 < m31340v2.size()) {
+                c9c c9cVar2 = (c9c) m31340v2.get(i4);
+                if (c9cVar2 instanceof f9c) {
+                    f9c f9cVar2 = (f9c) c9cVar2;
+                    int size2 = f9cVar2.chats.size();
                     int i5 = 0;
                     while (true) {
                         zArr = zArr6;
                         if (i5 >= size2) {
                             break;
                         }
-                        i5 = bve.m3324b(i5, 1, -tL_privacyValueAllowChatParticipants2.chats.get(i5).longValue(), this.f53437I);
+                        i5 = oag.m18507f(i5, 1, -f9cVar2.chats.get(i5).longValue(), this.f55321L);
                         zArr6 = zArr;
-                        m28563v2 = m28563v2;
-                        tL_privacyValueAllowChatParticipants2 = tL_privacyValueAllowChatParticipants2;
+                        m31340v2 = m31340v2;
+                        f9cVar2 = f9cVar2;
                         zArr4 = zArr4;
                     }
-                    arrayList = m28563v2;
+                    arrayList = m31340v2;
                     zArr2 = zArr4;
                 } else {
                     zArr = zArr6;
-                    arrayList = m28563v2;
+                    arrayList = m31340v2;
                     zArr2 = zArr4;
-                    if (privacyRule2 instanceof TLRPC.TL_privacyValueDisallowChatParticipants) {
-                        TLRPC.TL_privacyValueDisallowChatParticipants tL_privacyValueDisallowChatParticipants = (TLRPC.TL_privacyValueDisallowChatParticipants) privacyRule2;
+                    if (c9cVar2 instanceof m9c) {
+                        m9c m9cVar = (m9c) c9cVar2;
                         int i6 = 0;
-                        for (int size3 = tL_privacyValueDisallowChatParticipants.chats.size(); i6 < size3; size3 = size3) {
-                            i6 = bve.m3324b(i6, 1, -tL_privacyValueDisallowChatParticipants.chats.get(i6).longValue(), this.f53439J);
+                        for (int size3 = m9cVar.chats.size(); i6 < size3; size3 = size3) {
+                            i6 = oag.m18507f(i6, 1, -m9cVar.chats.get(i6).longValue(), this.f55323M);
                             zArr5 = zArr5;
                         }
                     } else {
                         zArr3 = zArr5;
-                        if (privacyRule2 instanceof TLRPC.TL_privacyValueAllowUsers) {
-                            this.f53437I.addAll(((TLRPC.TL_privacyValueAllowUsers) privacyRule2).users);
-                        } else if (privacyRule2 instanceof TLRPC.TL_privacyValueDisallowUsers) {
-                            this.f53439J.addAll(((TLRPC.TL_privacyValueDisallowUsers) privacyRule2).users);
-                        } else if (privacyRule2 instanceof TLRPC.TL_privacyValueAllowPremium) {
+                        if (c9cVar2 instanceof j9c) {
+                            this.f55321L.addAll(((j9c) c9cVar2).users);
+                        } else if (c9cVar2 instanceof o9c) {
+                            this.f55323M.addAll(((o9c) c9cVar2).users);
+                        } else if (c9cVar2 instanceof i9c) {
                             z4 = true;
                         } else {
-                            if (privacyRule2 instanceof TLRPC.TL_privacyValueAllowBots) {
+                            if (c9cVar2 instanceof e9c) {
                                 bool = Boolean.TRUE;
-                            } else if (privacyRule2 instanceof TLRPC.TL_privacyValueDisallowBots) {
+                            } else if (c9cVar2 instanceof l9c) {
                                 bool = Boolean.FALSE;
                             } else {
-                                boolean z6 = privacyRule2 instanceof TLRPC.TL_privacyValueAllowAll;
+                                boolean z6 = c9cVar2 instanceof d9c;
                                 if (!z6) {
-                                    boolean z7 = privacyRule2 instanceof TLRPC.TL_privacyValueDisallowAll;
+                                    boolean z7 = c9cVar2 instanceof k9c;
                                     if (!z7 || z5) {
-                                        if (privacyRule2 instanceof TLRPC.TL_privacyValueAllowContacts) {
+                                        if (c9cVar2 instanceof h9c) {
                                             c = 2;
                                             z5 = true;
                                         } else if (c == 65535) {
@@ -521,7 +1214,7 @@ public class PrivacyControlActivity extends AbstractC1227e implements vk7, kk5 {
                         i4++;
                         zArr5 = zArr3;
                         zArr6 = zArr;
-                        m28563v2 = arrayList;
+                        m31340v2 = arrayList;
                         zArr4 = zArr2;
                     }
                 }
@@ -529,32 +1222,32 @@ public class PrivacyControlActivity extends AbstractC1227e implements vk7, kk5 {
                 i4++;
                 zArr5 = zArr3;
                 zArr6 = zArr;
-                m28563v2 = arrayList;
+                m31340v2 = arrayList;
                 zArr4 = zArr2;
             }
             boolean[] zArr10 = zArr6;
             boolean[] zArr11 = zArr4;
             boolean[] zArr12 = zArr5;
-            if (c == 0 || (c == 65535 && (this.f53439J.size() > 0 || !(bool2 == null || bool2.booleanValue())))) {
+            if (c == 0 || (c == 65535 && (this.f55323M.size() > 0 || !(bool2 == null || bool2.booleanValue())))) {
                 b = 2;
-                this.f53441K = (byte) 0;
+                this.f55325N = (byte) 0;
             } else {
                 b = 2;
                 if (c != 2) {
-                    if (c != 65535 || this.f53439J.size() <= 0 || this.f53437I.size() <= 0) {
+                    if (c != 65535 || this.f55323M.size() <= 0 || this.f55321L.size() <= 0) {
                         if (c != 1) {
-                            b2 = (c == 65535 && (this.f53437I.size() > 0 || (bool2 != null && bool2.booleanValue()))) ? (byte) 1 : (byte) 1;
+                            b2 = (c == 65535 && (this.f55321L.size() > 0 || (bool2 != null && bool2.booleanValue()))) ? (byte) 1 : (byte) 1;
                             b = 2;
                         }
-                        this.f53441K = b2;
+                        this.f55325N = b2;
                         b = 2;
                     } else {
                         b = 2;
                     }
                 }
-                this.f53441K = b;
+                this.f55325N = b;
             }
-            byte b4 = this.f53441K;
+            byte b4 = this.f55325N;
             char c2 = b4 == b ? (char) 0 : (char) 1;
             zArr11[c2] = z4;
             zArr12[c2] = z4;
@@ -563,125 +1256,125 @@ public class PrivacyControlActivity extends AbstractC1227e implements vk7, kk5 {
             zArr7[b4] = z8;
             zArr8[b4] = false;
             zArr9[b4] = false;
-            wha whaVar = this.f53466b;
-            if (whaVar != null) {
-                whaVar.m29547a(false, false);
+            jia jiaVar = this.f55347b;
+            if (jiaVar != null) {
+                jiaVar.m13387a(false, false);
             }
         }
         arrayList2.clear();
-        ArrayList arrayList3 = this.f53491s;
+        ArrayList arrayList3 = this.f55372s;
         arrayList3.clear();
-        this.f53477h = this.f53441K;
-        arrayList2.addAll(this.f53437I);
-        arrayList3.addAll(this.f53439J);
+        this.f55358h = this.f55325N;
+        arrayList2.addAll(this.f55321L);
+        arrayList3.addAll(this.f55323M);
         if (i == 6) {
-            ArrayList m28563v3 = vs2.m28531r(this.currentAccount).m28563v(7);
-            if (m28563v3 == null || m28563v3.size() == 0) {
-                this.f53443L = (byte) 0;
+            ArrayList m31340v3 = ws2.m31308r(this.currentAccount).m31340v(7);
+            if (m31340v3 == null || m31340v3.size() == 0) {
+                this.f55327O = (byte) 0;
             } else {
                 int i7 = 0;
                 while (true) {
-                    if (i7 >= m28563v3.size()) {
+                    if (i7 >= m31340v3.size()) {
                         break;
                     }
-                    TLRPC.PrivacyRule privacyRule3 = (TLRPC.PrivacyRule) m28563v3.get(i7);
-                    if (privacyRule3 instanceof TLRPC.TL_privacyValueAllowAll) {
-                        this.f53443L = (byte) 0;
+                    c9c c9cVar3 = (c9c) m31340v3.get(i7);
+                    if (c9cVar3 instanceof d9c) {
+                        this.f55327O = (byte) 0;
                         break;
-                    } else if (privacyRule3 instanceof TLRPC.TL_privacyValueDisallowAll) {
-                        this.f53443L = (byte) 2;
+                    } else if (c9cVar3 instanceof k9c) {
+                        this.f55327O = (byte) 2;
                         break;
                     } else {
-                        if (privacyRule3 instanceof TLRPC.TL_privacyValueAllowContacts) {
-                            this.f53443L = (byte) 1;
+                        if (c9cVar3 instanceof h9c) {
+                            this.f55327O = (byte) 1;
                             break;
                         }
                         i7++;
                     }
                 }
             }
-            this.f53484n = this.f53443L;
+            this.f55365n = this.f55327O;
         }
         if (i == 0) {
-            TLRPC.GlobalPrivacySettings globalPrivacySettings2 = getContactsController().f77631Y;
-            boolean z9 = globalPrivacySettings2 != null && globalPrivacySettings2.hide_read_marks;
-            this.f53427C0 = z9;
-            this.f53428D0 = z9;
+            opb opbVar2 = getContactsController().f83781b0;
+            boolean z9 = opbVar2 != null && opbVar2.hide_read_marks;
+            this.f55311F0 = z9;
+            this.f55312G0 = z9;
         }
         if (i == 12) {
-            TLRPC.GlobalPrivacySettings globalPrivacySettings3 = getContactsController().f77631Y;
-            boolean z10 = globalPrivacySettings3 != null && globalPrivacySettings3.display_gifts_button;
-            this.f53430E0 = z10;
-            this.f53432F0 = z10;
-            if (globalPrivacySettings3 == null || (disallowedGiftsSettings = globalPrivacySettings3.disallowed_stargifts) == null) {
-                this.f53436H0 = true;
-                this.f53434G0 = true;
-                this.f53440J0 = true;
-                this.f53438I0 = true;
-                this.f53444L0 = true;
-                this.f53442K0 = true;
-                this.f53448N0 = true;
-                this.f53446M0 = true;
-                this.f53452P0 = true;
-                this.f53450O0 = true;
+            opb opbVar3 = getContactsController().f83781b0;
+            boolean z10 = opbVar3 != null && opbVar3.display_gifts_button;
+            this.f55314H0 = z10;
+            this.f55316I0 = z10;
+            if (opbVar3 == null || (cnbVar = opbVar3.disallowed_stargifts) == null) {
+                this.f55320K0 = true;
+                this.f55318J0 = true;
+                this.f55324M0 = true;
+                this.f55322L0 = true;
+                this.f55328O0 = true;
+                this.f55326N0 = true;
+                this.f55332Q0 = true;
+                this.f55330P0 = true;
+                this.f55336S0 = true;
+                this.f55334R0 = true;
             } else {
-                boolean z11 = !disallowedGiftsSettings.disallow_unlimited_stargifts;
-                this.f53436H0 = z11;
-                this.f53434G0 = z11;
-                boolean z12 = !disallowedGiftsSettings.disallow_limited_stargifts;
-                this.f53440J0 = z12;
-                this.f53438I0 = z12;
-                boolean z13 = !disallowedGiftsSettings.disallow_unique_stargifts;
-                this.f53444L0 = z13;
-                this.f53442K0 = z13;
-                boolean z14 = !disallowedGiftsSettings.disallow_stargifts_from_channels;
-                this.f53448N0 = z14;
-                this.f53446M0 = z14;
-                boolean z15 = !disallowedGiftsSettings.disallow_premium_gifts;
-                this.f53452P0 = z15;
-                this.f53450O0 = z15;
+                boolean z11 = !cnbVar.disallow_unlimited_stargifts;
+                this.f55320K0 = z11;
+                this.f55318J0 = z11;
+                boolean z12 = !cnbVar.disallow_limited_stargifts;
+                this.f55324M0 = z12;
+                this.f55322L0 = z12;
+                boolean z13 = !cnbVar.disallow_unique_stargifts;
+                this.f55328O0 = z13;
+                this.f55326N0 = z13;
+                boolean z14 = !cnbVar.disallow_stargifts_from_channels;
+                this.f55332Q0 = z14;
+                this.f55330P0 = z14;
+                boolean z15 = !cnbVar.disallow_premium_gifts;
+                this.f55336S0 = z15;
+                this.f55334R0 = z15;
             }
         }
-        m19922Q0(false);
-        AbstractC1097nl.m16704X3(this.f53468c);
+        m20948Y0(false);
+        AbstractC0361gm.m8871a4(this.f55349c);
     }
 
-    /* renamed from: B0 */
-    public final void m19907B0() {
-        TLRPC.GlobalPrivacySettings globalPrivacySettings;
-        TLRPC.PrivacyRule privacyRule;
-        this.f53466b.m29548b(false);
+    /* renamed from: J0 */
+    public final void m20933J0() {
+        opb opbVar;
+        c9c c9cVar;
+        this.f55347b.m13388b(false);
         byte b = 1;
-        int i = this.f53429E;
-        if ((i == 10 || i == 1 || i == 2) && this.f53441K != 0 && (globalPrivacySettings = vs2.m28531r(this.currentAccount).f77631Y) != null && (globalPrivacySettings.new_noncontact_peers_require_premium || globalPrivacySettings.noncontact_peers_paid_stars > 0)) {
+        int i = this.f55313H;
+        if ((i == 10 || i == 1 || i == 2) && this.f55325N != 0 && (opbVar = ws2.m31308r(this.currentAccount).f83781b0) != null && (opbVar.new_noncontact_peers_require_premium || opbVar.noncontact_peers_paid_stars > 0)) {
             int[] iArr = {1, 2};
             for (int i2 = 0; i2 < 2; i2++) {
                 int i3 = iArr[i2];
-                ArrayList m28563v = vs2.m28531r(this.currentAccount).m28563v(i3);
+                ArrayList m31340v = ws2.m31308r(this.currentAccount).m31340v(i3);
                 if (i3 != i) {
-                    if (m28563v != null) {
-                        int size = m28563v.size();
+                    if (m31340v != null) {
+                        int size = m31340v.size();
                         int i4 = 0;
                         while (i4 < size) {
-                            Object obj = m28563v.get(i4);
+                            Object obj = m31340v.get(i4);
                             i4++;
-                            TLRPC.PrivacyRule privacyRule2 = (TLRPC.PrivacyRule) obj;
-                            if (TLRPC.TL_privacyValueAllowAll.class.isInstance(privacyRule2)) {
-                                privacyRule = (TLRPC.PrivacyRule) TLRPC.TL_privacyValueAllowAll.class.cast(privacyRule2);
+                            c9c c9cVar2 = (c9c) obj;
+                            if (d9c.class.isInstance(c9cVar2)) {
+                                c9cVar = (c9c) d9c.class.cast(c9cVar2);
                                 break;
                             }
                         }
                     }
-                    privacyRule = null;
-                    if (privacyRule != null) {
+                    c9cVar = null;
+                    if (c9cVar != null) {
                         AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(0, this.resourceProvider, getParentActivity());
-                        String m24195M0 = s76.m24195M0(i3 == 1 ? 2131752105 : 2131752107, null);
-                        DialogC1536sd dialogC1536sd = alertDialog$Builder.f50649a;
-                        dialogC1536sd.f66220S = m24195M0;
-                        dialogC1536sd.f66224U = s76.m24195M0(i3 == 1 ? 2131752106 : 2131752108, null);
-                        alertDialog$Builder.m18800j(s76.m24195M0(2131752104, null), new C0356gh((Object) this, i3, (byte) 18));
-                        alertDialog$Builder.m18797g(s76.m24195M0(2131752563, null), new xk8(this, b));
-                        alertDialog$Builder.m18805o();
+                        String m31732M0 = x96.m31732M0(i3 == 1 ? 2131752070 : 2131752072, null);
+                        DialogC1643ve dialogC1643ve = alertDialog$Builder.f52302a;
+                        dialogC1643ve.f78612V = m31732M0;
+                        dialogC1643ve.f78616X = x96.m31732M0(i3 == 1 ? 2131752071 : 2131752073, null);
+                        alertDialog$Builder.m19728j(x96.m31732M0(2131752069, null), new C0983ki((Object) this, i3, (byte) 19));
+                        alertDialog$Builder.m19725g(x96.m31732M0(2131752532, null), new qm8(this, b));
+                        alertDialog$Builder.m19733o();
                         return;
                     }
                 }
@@ -692,33 +1385,33 @@ public class PrivacyControlActivity extends AbstractC1227e implements vk7, kk5 {
 
     /* JADX WARN: Code restructure failed: missing block: B:43:0x0068, code lost:
     
-        if (r10.f53496w[r3 == 2 ? 0 : 1] == r10.f53431F[r3 == 2 ? 0 : 1]) goto L45;
+        if (r10.f55377w[r3 == 2 ? 0 : 1] == r10.f55315I[r3 == 2 ? 0 : 1]) goto L45;
      */
-    /* renamed from: C0 */
+    /* renamed from: K0 */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
-    public final boolean m19908C0() {
+    public final boolean m20934K0() {
         ArrayList arrayList;
-        int i = this.f53429E;
-        if ((i != 0 || ((this.f53441K == 0 && ((arrayList = this.f53439J) == null || arrayList.isEmpty())) || this.f53427C0 == this.f53428D0)) && (i != 12 || (this.f53430E0 == this.f53432F0 && this.f53438I0 == this.f53440J0 && this.f53434G0 == this.f53436H0 && this.f53442K0 == this.f53444L0 && this.f53446M0 == this.f53448N0 && this.f53450O0 == this.f53452P0))) {
-            byte b = this.f53477h;
-            byte b2 = this.f53441K;
-            if (b == b2 && (i != 6 || b2 != 1 || this.f53484n == this.f53443L)) {
+        int i = this.f55313H;
+        if ((i != 0 || ((this.f55325N == 0 && ((arrayList = this.f55323M) == null || arrayList.isEmpty())) || this.f55311F0 == this.f55312G0)) && (i != 12 || (this.f55314H0 == this.f55316I0 && this.f55322L0 == this.f55324M0 && this.f55318J0 == this.f55320K0 && this.f55326N0 == this.f55328O0 && this.f55330P0 == this.f55332Q0 && this.f55334R0 == this.f55336S0))) {
+            byte b = this.f55358h;
+            byte b2 = this.f55325N;
+            if (b == b2 && (i != 6 || b2 != 1 || this.f55365n == this.f55327O)) {
                 if (b2 != 0) {
                 }
-                if ((i != 10 || b2 != 3 || this.f53447N == this.f53445M) && this.f53498x[b2] == this.f53433G[b2]) {
-                    ArrayList arrayList2 = this.f53491s;
-                    if (arrayList2.size() == this.f53439J.size()) {
-                        ArrayList arrayList3 = this.f53489r;
-                        if (arrayList3.size() == this.f53437I.size()) {
-                            if (i != 10 || this.f53441K == 3) {
+                if ((i != 10 || b2 != 3 || this.f55331Q == this.f55329P) && this.f55379x[b2] == this.f55317J[b2]) {
+                    ArrayList arrayList2 = this.f55372s;
+                    if (arrayList2.size() == this.f55323M.size()) {
+                        ArrayList arrayList3 = this.f55370r;
+                        if (arrayList3.size() == this.f55321L.size()) {
+                            if (i != 10 || this.f55325N == 3) {
                                 Collections.sort(arrayList3);
-                                Collections.sort(this.f53437I);
-                                if (arrayList3.equals(this.f53437I)) {
+                                Collections.sort(this.f55321L);
+                                if (arrayList3.equals(this.f55321L)) {
                                     Collections.sort(arrayList2);
-                                    Collections.sort(this.f53439J);
-                                    if (!arrayList2.equals(this.f53439J)) {
+                                    Collections.sort(this.f55323M);
+                                    if (!arrayList2.equals(this.f55323M)) {
                                     }
                                 }
                             }
@@ -731,82 +1424,82 @@ public class PrivacyControlActivity extends AbstractC1227e implements vk7, kk5 {
         return true;
     }
 
-    /* renamed from: D0 */
-    public final /* synthetic */ void m19909D0(TLRPC.TL_error tL_error, TLObject tLObject, boolean[] zArr) {
+    /* renamed from: L0 */
+    public final /* synthetic */ void m20935L0(TLRPC.TL_error tL_error, TLObject tLObject, boolean[] zArr) {
         if (tL_error != null) {
-            m19917L0();
+            m20943T0();
             return;
         }
-        TL_account.privacyRules privacyrules = (TL_account.privacyRules) tLObject;
-        d97.m5125s1(this.currentAccount).m5352k4(privacyrules.users, false);
-        d97.m5125s1(this.currentAccount).m5310d4(privacyrules.chats, false);
-        vs2.m28531r(this.currentAccount).m28547M(13, privacyrules.rules);
-        AbstractC1097nl.m16739e3(new zg8(this, zArr, (byte) 7));
+        msc mscVar = (msc) tLObject;
+        ra7.m25539w1(this.currentAccount).m25805q4(mscVar.users, false);
+        ra7.m25539w1(this.currentAccount).m25764j4(mscVar.chats, false);
+        ws2.m31308r(this.currentAccount).m31324M(13, mscVar.rules);
+        AbstractC0361gm.m8909h3(new d98(this, zArr, (byte) 24));
     }
 
-    /* renamed from: E0 */
-    public final void m19910E0(TLRPC.TL_error tL_error, TLObject tLObject, AtomicInteger atomicInteger) {
+    /* renamed from: M0 */
+    public final void m20936M0(TLRPC.TL_error tL_error, TLObject tLObject, AtomicInteger atomicInteger) {
         if (tL_error != null) {
-            a01.m10b0(this).m44g0(tL_error, false);
+            q01.m24279b0(this).m24313g0(tL_error, false);
             return;
         }
-        vs2.m28531r(this.currentAccount).m28547M(7, ((TL_account.privacyRules) tLObject).rules);
+        ws2.m31308r(this.currentAccount).m31324M(7, ((msc) tLObject).rules);
         if (atomicInteger.decrementAndGet() == 0) {
-            m19907B0();
+            m20933J0();
         }
     }
 
-    /* renamed from: F0 */
-    public final /* synthetic */ void m19911F0(TLRPC.TL_error tL_error, TLObject tLObject, AtomicInteger atomicInteger) {
+    /* renamed from: N0 */
+    public final /* synthetic */ void m20937N0(TLRPC.TL_error tL_error, TLObject tLObject, AtomicInteger atomicInteger) {
         if (tL_error != null) {
-            m19917L0();
+            m20943T0();
             return;
         }
-        TL_account.privacyRules privacyrules = (TL_account.privacyRules) tLObject;
-        d97.m5125s1(this.currentAccount).m5352k4(privacyrules.users, false);
-        d97.m5125s1(this.currentAccount).m5310d4(privacyrules.chats, false);
-        vs2.m28531r(this.currentAccount).m28547M(this.f53429E, privacyrules.rules);
+        msc mscVar = (msc) tLObject;
+        ra7.m25539w1(this.currentAccount).m25805q4(mscVar.users, false);
+        ra7.m25539w1(this.currentAccount).m25764j4(mscVar.chats, false);
+        ws2.m31308r(this.currentAccount).m31324M(this.f55313H, mscVar.rules);
         if (atomicInteger.decrementAndGet() == 0) {
-            m19907B0();
+            m20933J0();
         }
     }
 
-    /* renamed from: G0 */
-    public final /* synthetic */ void m19912G0() {
+    /* renamed from: O0 */
+    public final void m20938O0() {
         TLRPC.Photo photo;
-        this.f53502z0 = null;
-        this.f53425A0 = null;
-        TLRPC.UserFull m5277Y1 = getMessagesController().m5277Y1(getUserConfig().f14773n);
-        if (m5277Y1 == null || (photo = m5277Y1.fallback_photo) == null) {
+        this.f55308C0 = null;
+        this.f55309D0 = null;
+        joc m25719c2 = getMessagesController().m25719c2(getUserConfig().f70520n);
+        if (m25719c2 == null || (photo = m25719c2.fallback_photo) == null) {
             return;
         }
-        m5277Y1.flags &= -4194305;
-        m5277Y1.fallback_photo = null;
-        getMessagesStorage().m24482m2(m5277Y1, true);
-        m19919N0();
-        m19922Q0(true);
-        TLRPC.TL_inputPhoto tL_inputPhoto = new TLRPC.TL_inputPhoto();
-        tL_inputPhoto.f50284id = photo.f50291id;
-        tL_inputPhoto.access_hash = photo.access_hash;
+        m25719c2.flags &= -4194305;
+        m25719c2.fallback_photo = null;
+        getMessagesStorage().m10527q2(m25719c2, true);
+        m20945V0();
+        m20948Y0(true);
+        wub wubVar = new wub((byte) 0);
+        wubVar.f79926id = photo.f52125id;
+        wubVar.access_hash = photo.access_hash;
         byte[] bArr = photo.file_reference;
-        tL_inputPhoto.file_reference = bArr;
+        wubVar.file_reference = bArr;
         if (bArr == null) {
-            tL_inputPhoto.file_reference = new byte[0];
+            wubVar.file_reference = new byte[0];
         }
-        d97.m5125s1(this.currentAccount).m5343j0(tL_inputPhoto);
-        zk7.m32464f(this.currentAccount).m32473k(zk7.f90699d0, new Object[0]);
+        ra7.m25539w1(this.currentAccount).m25767k0(wubVar);
+        xm7.m32092f(this.currentAccount).m32101k(xm7.f86680d0, new Object[0]);
     }
 
-    /* renamed from: H0 */
-    public final void m19913H0(final int i, View view) {
+    /* renamed from: P0 */
+    public final void m20939P0(int i, View view) {
         boolean z;
         byte b;
-        wt0 wt0Var = wt0.APP_ERROR;
+        mu0 mu0Var = mu0.APP_ERROR;
         byte b2 = 1;
         if (i == this.currentPhotoForRestRow) {
-            DialogC1536sd dialogC1536sd = AbstractC1579tj.m25847L(getParentActivity(), s76.m24195M0(2131745964, null), s76.m24195M0(2131745965, null), s76.m24195M0(2131745996, null), new vk8(this, b2), null).f50649a;
-            dialogC1536sd.show();
-            dialogC1536sd.m24540k();
+            DialogC1643ve dialogC1643ve = AbstractC1059mk.m16790L(getParentActivity(), x96.m31732M0(2131745853, null), x96.m31732M0(2131745854, null), x96.m31732M0(2131745885, null), new nm8(this, b2), null).f52302a;
+            dialogC1643ve.show();
+            dialogC1643ve.m30061i();
             return;
         }
         byte b3 = 10;
@@ -814,127 +1507,96 @@ public class PrivacyControlActivity extends AbstractC1227e implements vk7, kk5 {
         r9 = false;
         boolean z2 = false;
         if (i == this.photoForRestRow) {
-            lk5 lk5Var = this.f53494u0;
-            if (lk5Var != null) {
-                lk5Var.m15004n(false, new RunnableC1459qc(b3), new a88(this, b4), 0);
-                this.f53495v0.m11200I(0);
-                this.f53495v0.m11203L(43);
-                this.f53497w0.f1920e.m14529d();
+            vm5 vm5Var = this.f55380x0;
+            if (vm5Var != null) {
+                vm5Var.m30220n(false, new RunnableC1126od(b3), new s98(this, b4), 0);
+                this.f55382y0.m28420I(0);
+                this.f55382y0.m28423L(43);
+                this.f55383z0.f58046e.m31481d();
                 return;
             }
             return;
         }
-        if (this.f53429E == 10 && i == this.f53453Q && !getMessagesController().f11979n4.f60747y2.f19289f && !getUserConfig().m6227p()) {
-            a01.m10b0(this).m26L(R.raw.star_premium_2, s76.m24195M0(2131747446, null), AbstractC1097nl.m16688U2(s76.m24195M0(2131747447, null)), s76.m24195M0(2131747448, null), new vk8(this, b4)).mo22340j();
-            wt0Var.m29790a();
-            int i2 = -this.f53454Q0;
-            this.f53454Q0 = i2;
-            AbstractC1097nl.m16599C3(i2, view, null);
+        if (this.f55313H == 10 && i == this.f55337T && !getMessagesController().f65581r4.f38526E2.f38355f && !getUserConfig().m27352p()) {
+            q01.m24279b0(this).m24295L(R.raw.star_premium_2, x96.m31732M0(2131747336, null), AbstractC0361gm.m8854X2(x96.m31732M0(2131747337, null)), x96.m31732M0(2131747338, null), new nm8(this, b4)).mo11281j();
+            mu0Var.m17124a();
+            int i2 = -this.f55338T0;
+            this.f55338T0 = i2;
+            AbstractC0361gm.m8765F3(i2, view, null);
             return;
         }
         byte b5 = 3;
-        if (this.f53429E == 8 && ((i == this.f53453Q || i == this.nobodyRow) && !getUserConfig().m6227p())) {
-            a01.m10b0(this).m26L(R.raw.star_premium_2, s76.m24195M0(2131747446, null), AbstractC1097nl.m16688U2(s76.m24195M0(2131747447, null)), s76.m24195M0(2131747448, null), new vk8(this, b5)).mo22340j();
-            wt0Var.m29790a();
-            int i3 = -this.f53454Q0;
-            this.f53454Q0 = i3;
-            AbstractC1097nl.m16599C3(i3, view, null);
+        if (this.f55313H == 8 && ((i == this.f55337T || i == this.nobodyRow) && !getUserConfig().m27352p())) {
+            q01.m24279b0(this).m24295L(R.raw.star_premium_2, x96.m31732M0(2131747336, null), AbstractC0361gm.m8854X2(x96.m31732M0(2131747337, null)), x96.m31732M0(2131747338, null), new nm8(this, b5)).mo11281j();
+            mu0Var.m17124a();
+            int i3 = -this.f55338T0;
+            this.f55338T0 = i3;
+            AbstractC0361gm.m8765F3(i3, view, null);
             return;
         }
-        if (i == this.nobodyRow || i == this.everybodyRow || i == this.f53453Q || i == this.f53479i0) {
-            if (this.f53429E == 12 && m19924y0()) {
-                int i4 = -this.f53454Q0;
-                this.f53454Q0 = i4;
-                AbstractC1097nl.m16599C3(i4, view, null);
+        if (i == this.nobodyRow || i == this.everybodyRow || i == this.f55337T || i == this.f55363l0) {
+            if (this.f55313H == 12 && m20930G0()) {
+                int i4 = -this.f55338T0;
+                this.f55338T0 = i4;
+                AbstractC0361gm.m8765F3(i4, view, null);
                 return;
             }
             if (i == this.nobodyRow) {
                 b4 = 1;
             } else if (i == this.everybodyRow) {
                 b4 = 0;
-            } else if (i == this.f53479i0) {
+            } else if (i == this.f55363l0) {
                 b4 = 3;
             }
-            if (b4 == this.f53441K) {
+            if (b4 == this.f55325N) {
                 return;
             }
-            this.f53441K = b4;
-            sz0.m25307e();
-            m19920O0();
-            m19922Q0(true);
+            this.f55325N = b4;
+            j01.m12818e();
+            m20946W0();
+            m20948Y0(true);
             return;
         }
-        if (i == this.f53463Z || i == this.f53462Y) {
-            byte b6 = i != this.f53462Y ? (byte) 1 : (byte) 0;
-            if (b6 != this.f53443L) {
-                this.f53443L = b6;
-                m19920O0();
-                m19922Q0(true);
+        if (i == this.f55350c0 || i == this.f55348b0) {
+            byte b6 = i != this.f55348b0 ? (byte) 1 : (byte) 0;
+            if (b6 != this.f55327O) {
+                this.f55327O = b6;
+                m20946W0();
+                m20948Y0(true);
                 return;
             }
             return;
         }
-        if (i == this.f53459V || i == this.f53458U) {
-            if (this.f53429E == 12 && m19924y0()) {
-                int i5 = -this.f53454Q0;
-                this.f53454Q0 = i5;
-                AbstractC1097nl.m16599C3(i5, view, null);
+        if (i == this.f55343Y || i == this.f55342X) {
+            if (this.f55313H == 12 && m20930G0()) {
+                int i5 = -this.f55338T0;
+                this.f55338T0 = i5;
+                AbstractC0361gm.m8765F3(i5, view, null);
                 return;
             }
-            ArrayList arrayList = i == this.f53459V ? this.f53439J : this.f53437I;
+            ArrayList arrayList = i == this.f55343Y ? this.f55323M : this.f55321L;
             Bundle bundle = new Bundle();
-            bundle.putBoolean(i == this.f53459V ? "isNeverShare" : "isAlwaysShare", true);
-            bundle.putInt("chatAddType", this.f53429E != 0 ? 1 : 0);
-            if (i == this.f53458U && this.f53429E == 1) {
+            bundle.putBoolean(i == this.f55343Y ? "isNeverShare" : "isAlwaysShare", true);
+            bundle.putInt("chatAddType", this.f55313H != 0 ? 1 : 0);
+            if (i == this.f55342X && this.f55313H == 1) {
                 bundle.putBoolean("allowPremium", true);
             }
-            final boolean z3 = this.f53429E == 12 && ((b = this.f53441K) != 1 ? !(b != 2 ? !(b == 0 && i == this.f53459V) : i != this.f53458U) : i == this.f53458U);
+            boolean z3 = this.f55313H == 12 && ((b = this.f55325N) != 1 ? !(b != 2 ? !(b == 0 && i == this.f55343Y) : i != this.f55342X) : i == this.f55342X);
             bundle.putBoolean("allowMiniapps", z3);
-            e95 e95Var = new e95(bundle);
-            if (this.f53429E == 10) {
-                e95Var.f14912M = s76.m24195M0(2131745966, null);
+            sb5 sb5Var = new sb5(bundle);
+            if (this.f55313H == 10) {
+                sb5Var.f68936P = x96.m31732M0(2131745855, null);
             }
-            if (i == this.f53458U) {
-                if (this.f53431F[this.f53441K == 2 ? (char) 0 : (char) 1]) {
+            if (i == this.f55342X) {
+                if (this.f55315I[this.f55325N == 2 ? (char) 0 : (char) 1]) {
                     z = true;
-                    if (z3 && this.f53433G[this.f53441K]) {
+                    if (z3 && this.f55317J[this.f55325N]) {
                         z2 = true;
                     }
-                    e95Var.m6322t0(arrayList, z, z2);
-                    e95Var.f14959x = new z85() { // from class: sk8
-                        @Override // p000.z85
-                        /* renamed from: a */
-                        public final void mo14227a(ArrayList arrayList2, boolean z4, boolean z5) {
-                            PrivacyControlActivity privacyControlActivity = PrivacyControlActivity.this;
-                            boolean[] zArr = privacyControlActivity.f53433G;
-                            int i6 = privacyControlActivity.f53459V;
-                            int i7 = i;
-                            boolean z6 = z3;
-                            int i8 = 0;
-                            if (i7 == i6) {
-                                privacyControlActivity.f53439J = arrayList2;
-                                zArr[privacyControlActivity.f53441K] = z6 && z5;
-                                while (i8 < privacyControlActivity.f53439J.size()) {
-                                    privacyControlActivity.f53437I.remove(privacyControlActivity.f53439J.get(i8));
-                                    i8++;
-                                }
-                            } else {
-                                boolean[] zArr2 = privacyControlActivity.f53431F;
-                                byte b7 = privacyControlActivity.f53441K;
-                                zArr2[b7 == 2 ? (char) 0 : (char) 1] = z4;
-                                zArr[b7] = z6 && z5;
-                                privacyControlActivity.f53437I = arrayList2;
-                                while (i8 < privacyControlActivity.f53437I.size()) {
-                                    privacyControlActivity.f53439J.remove(privacyControlActivity.f53437I.get(i8));
-                                    i8++;
-                                }
-                            }
-                            privacyControlActivity.m19920O0();
-                            privacyControlActivity.f53464a.mo2207f();
-                        }
-                    };
-                    e95Var.f14937f0 = true;
-                    presentFragment(e95Var);
+                    sb5Var.m26836B0(arrayList, z, z2);
+                    sb5Var.f68981x = new yk3(i, this, z3);
+                    sb5Var.f68962i0 = true;
+                    presentFragment(sb5Var);
                     return;
                 }
             }
@@ -942,1519 +1604,835 @@ public class PrivacyControlActivity extends AbstractC1227e implements vk7, kk5 {
             if (z3) {
                 z2 = true;
             }
-            e95Var.m6322t0(arrayList, z, z2);
-            e95Var.f14959x = new z85() { // from class: sk8
-                @Override // p000.z85
-                /* renamed from: a */
-                public final void mo14227a(ArrayList arrayList2, boolean z4, boolean z5) {
-                    PrivacyControlActivity privacyControlActivity = PrivacyControlActivity.this;
-                    boolean[] zArr = privacyControlActivity.f53433G;
-                    int i6 = privacyControlActivity.f53459V;
-                    int i7 = i;
-                    boolean z6 = z3;
-                    int i8 = 0;
-                    if (i7 == i6) {
-                        privacyControlActivity.f53439J = arrayList2;
-                        zArr[privacyControlActivity.f53441K] = z6 && z5;
-                        while (i8 < privacyControlActivity.f53439J.size()) {
-                            privacyControlActivity.f53437I.remove(privacyControlActivity.f53439J.get(i8));
-                            i8++;
-                        }
-                    } else {
-                        boolean[] zArr2 = privacyControlActivity.f53431F;
-                        byte b7 = privacyControlActivity.f53441K;
-                        zArr2[b7 == 2 ? (char) 0 : (char) 1] = z4;
-                        zArr[b7] = z6 && z5;
-                        privacyControlActivity.f53437I = arrayList2;
-                        while (i8 < privacyControlActivity.f53437I.size()) {
-                            privacyControlActivity.f53439J.remove(privacyControlActivity.f53437I.get(i8));
-                            i8++;
-                        }
-                    }
-                    privacyControlActivity.m19920O0();
-                    privacyControlActivity.f53464a.mo2207f();
-                }
-            };
-            e95Var.f14937f0 = true;
-            presentFragment(e95Var);
+            sb5Var.m26836B0(arrayList, z, z2);
+            sb5Var.f68981x = new yk3(i, this, z3);
+            sb5Var.f68962i0 = true;
+            presentFragment(sb5Var);
             return;
         }
-        if (i == this.f53471d0) {
+        if (i == this.f55357g0) {
             presentFragment(new PrivacyControlActivity(3, false));
             return;
         }
         if (i == this.readRow) {
-            this.f53428D0 = !this.f53428D0;
-            m19920O0();
-            ((ehb) view).setChecked(this.f53428D0);
+            this.f55312G0 = !this.f55312G0;
+            m20946W0();
+            ((t4e) view).setChecked(this.f55312G0);
             return;
         }
-        if (i == this.f53476g0) {
+        if (i == this.f55361j0) {
             presentFragment(new PremiumPreviewFragment(0, "lastseen"));
             return;
         }
         if (i == this.showGiftIconRow) {
-            this.f53432F0 = !this.f53432F0;
-            m19920O0();
-            ((ehb) view).setChecked(this.f53432F0);
+            this.f55316I0 = !this.f55316I0;
+            m20946W0();
+            ((t4e) view).setChecked(this.f55316I0);
             return;
         }
-        if (i == this.f53486o0) {
-            if (this.f53440J0 && !getUserConfig().m6227p()) {
-                int i6 = -this.f53454Q0;
-                this.f53454Q0 = i6;
-                AbstractC1097nl.m16599C3(i6, view, null);
-                m19918M0();
+        if (i == this.f55371r0) {
+            if (this.f55324M0 && !getUserConfig().m27352p()) {
+                int i6 = -this.f55338T0;
+                this.f55338T0 = i6;
+                AbstractC0361gm.m8765F3(i6, view, null);
+                m20944U0();
                 return;
             }
-            boolean m19924y0 = m19924y0();
-            this.f53440J0 = !this.f53440J0;
-            m19920O0();
-            ehb ehbVar = (ehb) view;
-            ehbVar.setChecked(this.f53440J0);
-            if (this.f53440J0 && !getUserConfig().m6227p()) {
-                ehbVar.setCheckBoxIcon(R.drawable.permission_locked);
+            boolean m20930G0 = m20930G0();
+            this.f55324M0 = !this.f55324M0;
+            m20946W0();
+            t4e t4eVar = (t4e) view;
+            t4eVar.setChecked(this.f55324M0);
+            if (this.f55324M0 && !getUserConfig().m27352p()) {
+                t4eVar.setCheckBoxIcon(R.drawable.permission_locked);
             }
-            if (m19924y0 != m19924y0()) {
-                m19922Q0(true);
-                AbstractC1097nl.m16704X3(this.f53468c);
-                return;
-            }
-            return;
-        }
-        if (i == this.f53485n0) {
-            if (this.f53436H0 && !getUserConfig().m6227p()) {
-                int i7 = -this.f53454Q0;
-                this.f53454Q0 = i7;
-                AbstractC1097nl.m16599C3(i7, view, null);
-                m19918M0();
-                return;
-            }
-            boolean m19924y02 = m19924y0();
-            this.f53436H0 = !this.f53436H0;
-            m19920O0();
-            ehb ehbVar2 = (ehb) view;
-            ehbVar2.setChecked(this.f53436H0);
-            if (this.f53436H0 && !getUserConfig().m6227p()) {
-                ehbVar2.setCheckBoxIcon(R.drawable.permission_locked);
-            }
-            if (m19924y02 != m19924y0()) {
-                m19922Q0(true);
-                AbstractC1097nl.m16704X3(this.f53468c);
+            if (m20930G0 != m20930G0()) {
+                m20948Y0(true);
+                AbstractC0361gm.m8871a4(this.f55349c);
                 return;
             }
             return;
         }
-        if (i == this.f53487p0) {
-            if (this.f53444L0 && !getUserConfig().m6227p()) {
-                int i8 = -this.f53454Q0;
-                this.f53454Q0 = i8;
-                AbstractC1097nl.m16599C3(i8, view, null);
-                m19918M0();
+        if (i == this.f55369q0) {
+            if (this.f55320K0 && !getUserConfig().m27352p()) {
+                int i7 = -this.f55338T0;
+                this.f55338T0 = i7;
+                AbstractC0361gm.m8765F3(i7, view, null);
+                m20944U0();
                 return;
             }
-            boolean m19924y03 = m19924y0();
-            this.f53444L0 = !this.f53444L0;
-            m19920O0();
-            ehb ehbVar3 = (ehb) view;
-            ehbVar3.setChecked(this.f53444L0);
-            if (this.f53444L0 && !getUserConfig().m6227p()) {
-                ehbVar3.setCheckBoxIcon(R.drawable.permission_locked);
+            boolean m20930G02 = m20930G0();
+            this.f55320K0 = !this.f55320K0;
+            m20946W0();
+            t4e t4eVar2 = (t4e) view;
+            t4eVar2.setChecked(this.f55320K0);
+            if (this.f55320K0 && !getUserConfig().m27352p()) {
+                t4eVar2.setCheckBoxIcon(R.drawable.permission_locked);
             }
-            if (m19924y03 != m19924y0()) {
-                m19922Q0(true);
-                AbstractC1097nl.m16704X3(this.f53468c);
-                return;
-            }
-            return;
-        }
-        if (i == this.f53488q0) {
-            if (this.f53448N0 && !getUserConfig().m6227p()) {
-                int i9 = -this.f53454Q0;
-                this.f53454Q0 = i9;
-                AbstractC1097nl.m16599C3(i9, view, null);
-                m19918M0();
-                return;
-            }
-            boolean m19924y04 = m19924y0();
-            this.f53448N0 = !this.f53448N0;
-            m19920O0();
-            ehb ehbVar4 = (ehb) view;
-            ehbVar4.setChecked(this.f53448N0);
-            if (this.f53448N0 && !getUserConfig().m6227p()) {
-                ehbVar4.setCheckBoxIcon(R.drawable.permission_locked);
-            }
-            if (m19924y04 != m19924y0()) {
-                m19922Q0(true);
-                AbstractC1097nl.m16704X3(this.f53468c);
+            if (m20930G02 != m20930G0()) {
+                m20948Y0(true);
+                AbstractC0361gm.m8871a4(this.f55349c);
                 return;
             }
             return;
         }
-        if (i == this.f53490r0) {
-            if (this.f53452P0 && !getUserConfig().m6227p()) {
-                int i10 = -this.f53454Q0;
-                this.f53454Q0 = i10;
-                AbstractC1097nl.m16599C3(i10, view, null);
-                m19918M0();
+        if (i == this.f55373s0) {
+            if (this.f55328O0 && !getUserConfig().m27352p()) {
+                int i8 = -this.f55338T0;
+                this.f55338T0 = i8;
+                AbstractC0361gm.m8765F3(i8, view, null);
+                m20944U0();
                 return;
             }
-            boolean m19924y05 = m19924y0();
-            this.f53452P0 = !this.f53452P0;
-            m19920O0();
-            ehb ehbVar5 = (ehb) view;
-            ehbVar5.setChecked(this.f53452P0);
-            if (this.f53452P0 && !getUserConfig().m6227p()) {
-                ehbVar5.setCheckBoxIcon(R.drawable.permission_locked);
+            boolean m20930G03 = m20930G0();
+            this.f55328O0 = !this.f55328O0;
+            m20946W0();
+            t4e t4eVar3 = (t4e) view;
+            t4eVar3.setChecked(this.f55328O0);
+            if (this.f55328O0 && !getUserConfig().m27352p()) {
+                t4eVar3.setCheckBoxIcon(R.drawable.permission_locked);
             }
-            if (m19924y05 != m19924y0()) {
-                m19922Q0(true);
-                AbstractC1097nl.m16704X3(this.f53468c);
+            if (m20930G03 != m20930G0()) {
+                m20948Y0(true);
+                AbstractC0361gm.m8871a4(this.f55349c);
+                return;
+            }
+            return;
+        }
+        if (i == this.f55374t0) {
+            if (this.f55332Q0 && !getUserConfig().m27352p()) {
+                int i9 = -this.f55338T0;
+                this.f55338T0 = i9;
+                AbstractC0361gm.m8765F3(i9, view, null);
+                m20944U0();
+                return;
+            }
+            boolean m20930G04 = m20930G0();
+            this.f55332Q0 = !this.f55332Q0;
+            m20946W0();
+            t4e t4eVar4 = (t4e) view;
+            t4eVar4.setChecked(this.f55332Q0);
+            if (this.f55332Q0 && !getUserConfig().m27352p()) {
+                t4eVar4.setCheckBoxIcon(R.drawable.permission_locked);
+            }
+            if (m20930G04 != m20930G0()) {
+                m20948Y0(true);
+                AbstractC0361gm.m8871a4(this.f55349c);
+                return;
+            }
+            return;
+        }
+        if (i == this.f55375u0) {
+            if (this.f55336S0 && !getUserConfig().m27352p()) {
+                int i10 = -this.f55338T0;
+                this.f55338T0 = i10;
+                AbstractC0361gm.m8765F3(i10, view, null);
+                m20944U0();
+                return;
+            }
+            boolean m20930G05 = m20930G0();
+            this.f55336S0 = !this.f55336S0;
+            m20946W0();
+            t4e t4eVar5 = (t4e) view;
+            t4eVar5.setChecked(this.f55336S0);
+            if (this.f55336S0 && !getUserConfig().m27352p()) {
+                t4eVar5.setCheckBoxIcon(R.drawable.permission_locked);
+            }
+            if (m20930G05 != m20930G0()) {
+                m20948Y0(true);
+                AbstractC0361gm.m8871a4(this.f55349c);
             }
         }
     }
 
-    /* renamed from: I0 */
-    public final void m19914I0(TLObject tLObject) {
+    /* renamed from: Q0 */
+    public final void m20940Q0(TLObject tLObject) {
         if (tLObject != null) {
-            TLRPC.TL_photos_photo tL_photos_photo = (TLRPC.TL_photos_photo) tLObject;
-            TLRPC.UserFull m5277Y1 = getMessagesController().m5277Y1(getUserConfig().f14773n);
-            m5277Y1.flags |= TLObject.FLAG_22;
-            m5277Y1.fallback_photo = tL_photos_photo.photo;
-            getMessagesStorage().m24482m2(m5277Y1, true);
-            zk7.m32464f(this.currentAccount).m32473k(zk7.f90699d0, new Object[0]);
-            TLRPC.PhotoSize m2469x = b84.m2469x(tL_photos_photo.photo.sizes, 100, false, null, false);
-            TLRPC.PhotoSize m2469x2 = b84.m2469x(tL_photos_photo.photo.sizes, 1000, false, null, false);
-            if (m2469x != null && this.f53502z0 != null) {
-                b84.m2447H(this.currentAccount);
-                File m2451L = b84.m2451L(m2469x, null, true, true);
-                b84.m2447H(this.currentAccount);
-                b84.m2451L(this.f53502z0, null, true, true).renameTo(m2451L);
+            o5d o5dVar = (o5d) tLObject;
+            joc m25719c2 = getMessagesController().m25719c2(getUserConfig().f70520n);
+            m25719c2.flags |= TLObject.FLAG_22;
+            m25719c2.fallback_photo = o5dVar.photo;
+            getMessagesStorage().m10527q2(m25719c2, true);
+            xm7.m32092f(this.currentAccount).m32101k(xm7.f86680d0, new Object[0]);
+            TLRPC.PhotoSize m24569y = q94.m24569y(o5dVar.photo.sizes, 100, false, null, false);
+            TLRPC.PhotoSize m24569y2 = q94.m24569y(o5dVar.photo.sizes, 1000, false, null, false);
+            if (m24569y != null && this.f55308C0 != null) {
+                q94.m24547I(this.currentAccount);
+                File m24551M = q94.m24551M(m24569y, null, true, true);
+                q94.m24547I(this.currentAccount);
+                q94.m24551M(this.f55308C0, null, true, true).renameTo(m24551M);
                 StringBuilder sb = new StringBuilder();
-                sb.append(this.f53502z0.location.volume_id);
+                sb.append(this.f55308C0.location.volume_id);
                 sb.append("_");
-                String m26551k = ug9.m26551k(sb, this.f53502z0.location.local_id, "@50_50");
+                String m15365j = lbb.m15365j(sb, this.f55308C0.location.local_id, "@50_50");
                 StringBuilder sb2 = new StringBuilder();
-                sb2.append(m2469x.location.volume_id);
+                sb2.append(m24569y.location.volume_id);
                 sb2.append("_");
-                uj5.m26779z().m26789P(m26551k, ug9.m26551k(sb2, m2469x.location.local_id, "@50_50"), vj5.m27610e(m2469x.location));
+                em5.m6228z().m6238P(m15365j, lbb.m15365j(sb2, m24569y.location.local_id, "@50_50"), fm5.m7236e(m24569y.location));
             }
-            if (m2469x2 == null || this.f53502z0 == null) {
+            if (m24569y2 == null || this.f55308C0 == null) {
                 return;
             }
-            b84.m2447H(this.currentAccount);
-            File m2451L2 = b84.m2451L(m2469x2, null, true, true);
-            b84.m2447H(this.currentAccount);
-            b84.m2451L(this.f53502z0.location, null, true, true).renameTo(m2451L2);
+            q94.m24547I(this.currentAccount);
+            File m24551M2 = q94.m24551M(m24569y2, null, true, true);
+            q94.m24547I(this.currentAccount);
+            q94.m24551M(this.f55308C0.location, null, true, true).renameTo(m24551M2);
         }
     }
 
-    /* renamed from: J0 */
-    public final void m19915J0() {
+    /* renamed from: R0 */
+    public final void m20941R0() {
         if (getParentActivity() == null) {
             return;
         }
-        int i = this.f53429E;
-        if (i == 10 && this.f53441K == 3 && !getUserConfig().m6227p()) {
-            showDialog(new qi8((AbstractC1227e) this, 27, true));
+        int i = this.f55313H;
+        if (i == 10 && this.f55325N == 3 && !getUserConfig().m27352p()) {
+            showDialog(new jk8((AbstractC1224e) this, 27, true));
             return;
         }
-        if (this.f53441K != 0 && i == 0 && !getUserConfig().m6227p()) {
-            SharedPreferences m5112e1 = d97.m5112e1();
-            if (!m5112e1.getBoolean("privacyAlertShowed", false)) {
+        if (this.f55325N != 0 && i == 0 && !getUserConfig().m27352p()) {
+            SharedPreferences m25522g1 = ra7.m25522g1();
+            if (!m25522g1.getBoolean("privacyAlertShowed", false)) {
                 AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(getParentActivity());
-                DialogC1536sd dialogC1536sd = alertDialog$Builder.f50649a;
+                DialogC1643ve dialogC1643ve = alertDialog$Builder.f52302a;
                 if (i == 1) {
-                    dialogC1536sd.f66224U = s76.m24195M0(2131742314, null);
+                    dialogC1643ve.f78616X = x96.m31732M0(2131742160, null);
                 } else {
-                    dialogC1536sd.f66224U = s76.m24195M0(2131751643, null);
+                    dialogC1643ve.f78616X = x96.m31732M0(2131751608, null);
                 }
-                dialogC1536sd.f66220S = s76.m24195M0(R.string.AppName, null);
-                alertDialog$Builder.m18800j(s76.m24195M0(2131747506, null), new r78((Object) this, (Object) m5112e1, (byte) 8));
-                alertDialog$Builder.m18797g(s76.m24195M0(2131752563, null), null);
-                showDialog(dialogC1536sd);
+                dialogC1643ve.f78612V = x96.m31732M0(R.string.AppName, null);
+                alertDialog$Builder.m19728j(x96.m31732M0(2131747396, null), new p48((Object) this, (Object) m25522g1, (byte) 13));
+                alertDialog$Builder.m19725g(x96.m31732M0(2131752532, null), null);
+                showDialog(dialogC1643ve);
                 return;
             }
         }
-        m19923x0();
+        m20929F0();
     }
 
-    /* renamed from: K0 */
-    public final void m19916K0() {
-        gl8 gl8Var;
-        gl8 gl8Var2 = this.f53470d;
-        if (gl8Var2 != null) {
-            gl8Var2.f24339e.f78764k.fwd_from.from_id = new TLRPC.TL_peerUser();
-            byte b = this.f53441K;
+    /* renamed from: S0 */
+    public final void m20942S0() {
+        zm8 zm8Var;
+        zm8 zm8Var2 = this.f55351d;
+        if (zm8Var2 != null) {
+            zm8Var2.f93727e.f25345k.fwd_from.from_id = new l7c();
+            byte b = this.f55325N;
             if (b == 0) {
-                String m24195M0 = s76.m24195M0(2131746512, null);
-                xc5 xc5Var = this.f53472e;
-                if (xc5Var != null) {
-                    xc5Var.m30442u(m24195M0);
+                String m31732M0 = x96.m31732M0(2131746401, null);
+                hf5 hf5Var = this.f55353e;
+                if (hf5Var != null) {
+                    hf5Var.m10603v(m31732M0);
                 }
-                gl8Var = this.f53470d;
-                gl8Var.f24339e.f78764k.fwd_from.from_id.user_id = 1L;
+                zm8Var = this.f55351d;
+                zm8Var.f93727e.f25345k.fwd_from.from_id.user_id = 1L;
             } else if (b == 1) {
-                String m24195M02 = s76.m24195M0(2131746508, null);
-                xc5 xc5Var2 = this.f53472e;
-                if (xc5Var2 != null) {
-                    xc5Var2.m30442u(m24195M02);
+                String m31732M02 = x96.m31732M0(2131746397, null);
+                hf5 hf5Var2 = this.f55353e;
+                if (hf5Var2 != null) {
+                    hf5Var2.m10603v(m31732M02);
                 }
-                gl8Var = this.f53470d;
-                gl8Var.f24339e.f78764k.fwd_from.from_id.user_id = 0L;
+                zm8Var = this.f55351d;
+                zm8Var.f93727e.f25345k.fwd_from.from_id.user_id = 0L;
             } else {
-                String m24195M03 = s76.m24195M0(2131746513, null);
-                xc5 xc5Var3 = this.f53472e;
-                if (xc5Var3 != null) {
-                    xc5Var3.m30442u(m24195M03);
+                String m31732M03 = x96.m31732M0(2131746402, null);
+                hf5 hf5Var3 = this.f55353e;
+                if (hf5Var3 != null) {
+                    hf5Var3.m10603v(m31732M03);
                 }
-                gl8Var = this.f53470d;
-                gl8Var.f24339e.f78764k.fwd_from.from_id.user_id = 1L;
+                zm8Var = this.f55351d;
+                zm8Var.f93727e.f25345k.fwd_from.from_id.user_id = 1L;
             }
-            gl8Var.f24336b.m8589I1();
+            zm8Var.f93724b.m7896N1();
         }
     }
 
-    /* renamed from: L0 */
-    public final void m19917L0() {
+    /* renamed from: T0 */
+    public final void m20943T0() {
         if (getParentActivity() == null) {
             return;
         }
         AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(getParentActivity());
-        String m24195M0 = s76.m24195M0(R.string.AppName, null);
-        DialogC1536sd dialogC1536sd = alertDialog$Builder.f50649a;
-        dialogC1536sd.f66220S = m24195M0;
-        dialogC1536sd.f66224U = s76.m24195M0(2131746515, null);
-        alertDialog$Builder.m18800j(s76.m24195M0(2131747506, null), null);
-        showDialog(dialogC1536sd);
+        String m31732M0 = x96.m31732M0(R.string.AppName, null);
+        DialogC1643ve dialogC1643ve = alertDialog$Builder.f52302a;
+        dialogC1643ve.f78612V = m31732M0;
+        dialogC1643ve.f78616X = x96.m31732M0(2131746404, null);
+        alertDialog$Builder.m19728j(x96.m31732M0(2131747396, null), null);
+        showDialog(dialogC1643ve);
     }
 
-    /* renamed from: M0 */
-    public final void m19918M0() {
-        a01.m10b0(this).m26L(R.raw.star_premium_2, s76.m24195M0(2131747446, null), AbstractC1097nl.m16688U2(s76.m24195M0(2131747447, null)), s76.m24195M0(2131747448, null), new vk8(this, (byte) 0)).mo22340j();
+    /* renamed from: U0 */
+    public final void m20944U0() {
+        q01.m24279b0(this).m24295L(R.raw.star_premium_2, x96.m31732M0(2131747336, null), AbstractC0361gm.m8854X2(x96.m31732M0(2131747337, null)), x96.m31732M0(2131747338, null), new nm8(this, (byte) 0)).mo11281j();
     }
 
-    /* renamed from: N0 */
-    public final void m19919N0() {
+    /* renamed from: V0 */
+    public final void m20945V0() {
         TLRPC.PhotoSize photoSize;
-        ahb ahbVar = this.f53497w0;
-        if (ahbVar != null) {
-            if (this.f53502z0 == null) {
-                ahbVar.getTextView().mo8096k(s76.m24215a0("SetPhotoForRest", null, 2131745190, new Object[0]));
-                this.f53497w0.setNeedDivider(false);
+        p4e p4eVar = this.f55383z0;
+        if (p4eVar != null) {
+            if (this.f55308C0 == null) {
+                p4eVar.getTextView().mo4986k(x96.m31752a0("SetPhotoForRest", null, 2131745073, new Object[0]));
+                this.f55383z0.setNeedDivider(false);
             } else {
-                ahbVar.getTextView().mo8096k(s76.m24215a0("UpdatePhotoForRest", null, 2131743347, new Object[0]));
-                this.f53497w0.setNeedDivider(true);
+                p4eVar.getTextView().mo4986k(x96.m31752a0("UpdatePhotoForRest", null, 2131743199, new Object[0]));
+                this.f55383z0.setNeedDivider(true);
             }
         }
-        qb0 qb0Var = this.f53499x0;
-        if (qb0Var == null || (photoSize = this.f53502z0) == null) {
+        mc0 mc0Var = this.f55306A0;
+        if (mc0Var == null || (photoSize = this.f55308C0) == null) {
             return;
         }
-        TLRPC.Photo photo = this.f53425A0;
+        TLRPC.Photo photo = this.f55309D0;
         if (photo != null) {
-            qb0Var.m22584n(vj5.m27614i(photoSize, photo), "50_50", null, e7c.m6212h(this.currentAccount).m6220f());
+            mc0Var.m16317m(fm5.m7240i(photoSize, photo), "50_50", null, sue.m27337h(this.currentAccount).m27345f());
         } else {
-            qb0Var.m22584n(vj5.m27610e(photoSize.location), "50_50", null, e7c.m6212h(this.currentAccount).m6220f());
+            mc0Var.m16317m(fm5.m7236e(photoSize.location), "50_50", null, sue.m27337h(this.currentAccount).m27345f());
         }
     }
 
-    /* renamed from: O0 */
-    public final void m19920O0() {
-        this.f53466b.m29547a(m19908C0(), true);
+    /* renamed from: W0 */
+    public final void m20946W0() {
+        this.f55347b.m13387a(m20934K0(), true);
     }
 
-    /* renamed from: P0 */
-    public final void m19921P0() {
-        gl8 gl8Var;
-        if (this.f53472e == null || (gl8Var = this.f53470d) == null || this.fragmentView == null) {
+    /* renamed from: X0 */
+    public final void m20947X0() {
+        zm8 zm8Var;
+        if (this.f55353e == null || (zm8Var = this.f55351d) == null || this.fragmentView == null) {
             return;
         }
-        if (gl8Var.getParent() != this.f53468c || !this.f53470d.isAttachedToWindow()) {
-            this.f53472e.m30428f(false);
+        if (zm8Var.getParent() != this.f55349c || !this.f55351d.isAttachedToWindow()) {
+            this.f55353e.m10588f(false);
             return;
         }
-        gl8 gl8Var2 = this.f53470d;
-        int[] iArr = this.f53474f;
-        gl8Var2.getLocationInWindow(iArr);
+        zm8 zm8Var2 = this.f55351d;
+        int[] iArr = this.f55355f;
+        zm8Var2.getLocationInWindow(iArr);
         int i = iArr[0];
         int i2 = iArr[1];
         this.fragmentView.getLocationInWindow(iArr);
-        this.f53472e.m30445x(this.f53470d.f24336b.getForwardNameCenterX() + this.f53470d.f24336b.getLeft() + (i - iArr[0]), AbstractC1097nl.m16645M(44.0f) + this.f53470d.getPaddingTop() + (i2 - iArr[1]), false);
+        this.f55353e.m10607z(this.f55351d.f93724b.getForwardNameCenterX() + this.f55351d.f93724b.getLeft() + (i - iArr[0]), AbstractC0361gm.m8796M(44.0f) + this.f55351d.getPaddingTop() + (i2 - iArr[1]), false);
     }
 
-    /* renamed from: Q0 */
-    public final void m19922Q0(boolean z) {
-        bl8 bl8Var;
+    /* renamed from: Y0 */
+    public final void m20948Y0(boolean z) {
+        um8 um8Var;
         int i;
         ArrayList arrayList;
         byte b;
-        TLRPC.UserFull m5277Y1;
+        joc m25719c2;
         if (z) {
-            bl8Var = new bl8(this);
-            bl8Var.m2966e(bl8Var.f6072b);
-            bl8Var.f6071a = this.f53493t0;
+            um8Var = new um8(this);
+            um8Var.m29218e(um8Var.f75906b);
+            um8Var.f75905a = this.f55378w0;
         } else {
-            bl8Var = null;
+            um8Var = null;
         }
         this.photoForRestRow = -1;
         this.currentPhotoForRestRow = -1;
-        this.f53467b0 = -1;
-        this.f53449O = -1;
+        this.f55354e0 = -1;
+        this.f55333R = -1;
         this.setBirthdayRow = -1;
-        this.f53465a0 = -1;
-        this.f53461X = -1;
-        this.f53462Y = -1;
-        this.f53463Z = -1;
-        this.f53458U = -1;
-        this.f53459V = -1;
-        this.f53469c0 = -1;
-        this.f53471d0 = -1;
-        this.f53455R = -1;
-        this.f53456S = -1;
-        this.f53473e0 = -1;
-        this.f53475f0 = -1;
+        this.f55352d0 = -1;
+        this.f55346a0 = -1;
+        this.f55348b0 = -1;
+        this.f55350c0 = -1;
+        this.f55342X = -1;
+        this.f55343Y = -1;
+        this.f55356f0 = -1;
+        this.f55357g0 = -1;
+        this.f55339U = -1;
+        this.f55340V = -1;
+        this.f55359h0 = -1;
+        this.f55360i0 = -1;
         this.readRow = -1;
         this.nobodyRow = -1;
-        this.f53457T = -1;
-        this.f53460W = -1;
-        this.f53479i0 = -1;
-        this.f53480j0 = -1;
+        this.f55341W = -1;
+        this.f55344Z = -1;
+        this.f55363l0 = -1;
+        this.f55364m0 = -1;
         this.priceRow = -1;
-        this.f53482l0 = -1;
-        this.f53481k0 = -1;
-        this.f53476g0 = -1;
-        this.f53478h0 = -1;
+        this.f55367o0 = -1;
+        this.f55366n0 = -1;
+        this.f55361j0 = -1;
+        this.f55362k0 = -1;
         this.showGiftIconRow = -1;
-        this.f53483m0 = -1;
+        this.f55368p0 = -1;
         this.giftTypesHeaderRow = -1;
-        this.f53485n0 = -1;
-        this.f53486o0 = -1;
-        this.f53487p0 = -1;
-        this.f53488q0 = -1;
-        this.f53490r0 = -1;
-        this.f53492s0 = -1;
-        this.f53493t0 = 0;
-        int i2 = this.f53429E;
+        this.f55369q0 = -1;
+        this.f55371r0 = -1;
+        this.f55373s0 = -1;
+        this.f55374t0 = -1;
+        this.f55375u0 = -1;
+        this.f55376v0 = -1;
+        this.f55378w0 = 0;
+        int i2 = this.f55313H;
         if (i2 == 12) {
             this.showGiftIconRow = 0;
-            this.f53493t0 = 2;
-            this.f53483m0 = 1;
+            this.f55378w0 = 2;
+            this.f55368p0 = 1;
         }
-        if (i2 == 11 && (m5277Y1 = getMessagesController().m5277Y1(getUserConfig().m6219e())) != null && m5277Y1.birthday == null) {
-            int i3 = this.f53493t0;
-            this.f53493t0 = i3 + 1;
+        if (i2 == 11 && (m25719c2 = getMessagesController().m25719c2(getUserConfig().m27344e())) != null && m25719c2.birthday == null) {
+            int i3 = this.f55378w0;
+            this.f55378w0 = i3 + 1;
             this.setBirthdayRow = i3;
         }
-        int i4 = this.f53429E;
+        int i4 = this.f55313H;
         if (i4 == 5) {
-            int i5 = this.f53493t0;
-            this.f53493t0 = i5 + 1;
-            this.f53449O = i5;
+            int i5 = this.f55378w0;
+            this.f55378w0 = i5 + 1;
+            this.f55333R = i5;
         }
-        int i6 = this.f53493t0;
-        this.f53451P = i6;
+        int i6 = this.f55378w0;
+        this.f55335S = i6;
         this.everybodyRow = i6 + 1;
         int i7 = i6 + 3;
-        this.f53493t0 = i7;
-        this.f53453Q = i6 + 2;
+        this.f55378w0 = i7;
+        this.f55337T = i6 + 2;
         if (i4 == 4 || i4 == 9 || i4 == 14 || i4 == 0 || i4 == 2 || i4 == 3 || i4 == 5 || i4 == 6 || i4 == 8 || i4 == 1 || i4 == 11 || i4 == 12) {
-            this.f53493t0 = i6 + 4;
+            this.f55378w0 = i6 + 4;
             this.nobodyRow = i7;
         }
-        if (getMessagesController().f11979n4.f60606V1.f19289f && this.f53429E == 10) {
-            int i8 = this.f53493t0;
-            this.f53493t0 = i8 + 1;
-            this.f53479i0 = i8;
+        if (getMessagesController().f65581r4.f38639b2.f38355f && this.f55313H == 10) {
+            int i8 = this.f55378w0;
+            this.f55378w0 = i8 + 1;
+            this.f55363l0 = i8;
         }
-        int i9 = this.f53429E;
-        if (i9 == 6 && this.f53441K == 1) {
-            int i10 = this.f53493t0;
-            this.f53465a0 = i10;
-            this.f53461X = i10 + 1;
-            this.f53462Y = i10 + 2;
-            this.f53493t0 = i10 + 4;
-            this.f53463Z = i10 + 3;
+        int i9 = this.f55313H;
+        if (i9 == 6 && this.f55325N == 1) {
+            int i10 = this.f55378w0;
+            this.f55352d0 = i10;
+            this.f55346a0 = i10 + 1;
+            this.f55348b0 = i10 + 2;
+            this.f55378w0 = i10 + 4;
+            this.f55350c0 = i10 + 3;
         }
-        if (i9 == 10 && this.f53441K == 3) {
-            int i11 = this.f53493t0;
+        if (i9 == 10 && this.f55325N == 3) {
+            int i11 = this.f55378w0;
             i = i11 + 1;
-            this.f53493t0 = i;
-            this.f53456S = i11;
+            this.f55378w0 = i;
+            this.f55340V = i11;
         } else {
-            int i12 = this.f53493t0;
+            int i12 = this.f55378w0;
             i = i12 + 1;
-            this.f53493t0 = i;
-            this.f53455R = i12;
+            this.f55378w0 = i;
+            this.f55339U = i12;
         }
         if (i9 == 10) {
-            if (this.f53441K == 3) {
-                this.f53480j0 = i;
-                this.f53493t0 = i + 2;
+            if (this.f55325N == 3) {
+                this.f55364m0 = i;
+                this.f55378w0 = i + 2;
                 this.priceRow = i + 1;
-                if (!getUserConfig().m6227p()) {
-                    int i13 = this.f53493t0;
-                    this.f53493t0 = i13 + 1;
-                    this.f53481k0 = i13;
+                if (!getUserConfig().m27352p()) {
+                    int i13 = this.f55378w0;
+                    this.f55378w0 = i13 + 1;
+                    this.f55366n0 = i13;
                 }
-                int i14 = this.f53493t0;
-                this.f53493t0 = i14 + 1;
-                this.f53482l0 = i14;
-                if (getUserConfig().m6227p()) {
-                    int i15 = this.f53493t0;
-                    this.f53457T = i15;
-                    this.f53458U = i15 + 1;
-                    this.f53493t0 = i15 + 3;
-                    this.f53460W = i15 + 2;
+                int i14 = this.f55378w0;
+                this.f55378w0 = i14 + 1;
+                this.f55367o0 = i14;
+                if (getUserConfig().m27352p()) {
+                    int i15 = this.f55378w0;
+                    this.f55341W = i15;
+                    this.f55342X = i15 + 1;
+                    this.f55378w0 = i15 + 3;
+                    this.f55344Z = i15 + 2;
                 }
             }
-        } else if (i9 != 8 || getUserConfig().m6227p()) {
-            int i16 = this.f53493t0;
+        } else if (i9 != 8 || getUserConfig().m27352p()) {
+            int i16 = this.f55378w0;
             int i17 = i16 + 1;
-            this.f53493t0 = i17;
-            this.f53457T = i16;
-            byte b2 = this.f53441K;
+            this.f55378w0 = i17;
+            this.f55341W = i16;
+            byte b2 = this.f55325N;
             if (b2 == 1 || b2 == 2) {
                 int i18 = i16 + 2;
-                this.f53493t0 = i18;
-                this.f53458U = i17;
+                this.f55378w0 = i18;
+                this.f55342X = i17;
                 i17 = i18;
             }
             if (b2 == 0 || b2 == 2) {
                 int i19 = i17 + 1;
-                this.f53493t0 = i19;
-                this.f53459V = i17;
+                this.f55378w0 = i19;
+                this.f55343Y = i17;
                 i17 = i19;
             }
             int i20 = i17 + 1;
-            this.f53493t0 = i20;
-            this.f53460W = i17;
-            int i21 = this.f53429E;
+            this.f55378w0 = i20;
+            this.f55344Z = i17;
+            int i21 = this.f55313H;
             if (i21 == 2) {
-                this.f53469c0 = i20;
-                this.f53471d0 = i17 + 2;
-                this.f53493t0 = i17 + 4;
-                this.f53473e0 = i17 + 3;
+                this.f55356f0 = i20;
+                this.f55357g0 = i17 + 2;
+                this.f55378w0 = i17 + 4;
+                this.f55359h0 = i17 + 3;
             }
-            if (i21 == 4 && (this.f53439J.size() > 0 || (b = this.f53441K) == 2 || b == 1)) {
-                int i22 = this.f53493t0;
+            if (i21 == 4 && (this.f55323M.size() > 0 || (b = this.f55325N) == 2 || b == 1)) {
+                int i22 = this.f55378w0;
                 int i23 = i22 + 1;
-                this.f53493t0 = i23;
+                this.f55378w0 = i23;
                 this.photoForRestRow = i22;
-                if (this.f53502z0 != null) {
+                if (this.f55308C0 != null) {
                     int i24 = i22 + 2;
-                    this.f53493t0 = i24;
+                    this.f55378w0 = i24;
                     this.currentPhotoForRestRow = i23;
                     i23 = i24;
                 }
-                this.f53493t0 = i23 + 1;
-                this.f53467b0 = i23;
+                this.f55378w0 = i23 + 1;
+                this.f55354e0 = i23;
             }
-            if (this.f53429E == 0 && (this.f53441K != 0 || ((arrayList = this.f53439J) != null && !arrayList.isEmpty()))) {
-                int i25 = this.f53493t0;
+            if (this.f55313H == 0 && (this.f55325N != 0 || ((arrayList = this.f55323M) != null && !arrayList.isEmpty()))) {
+                int i25 = this.f55378w0;
                 this.readRow = i25;
-                this.f53493t0 = i25 + 2;
-                this.f53475f0 = i25 + 1;
+                this.f55378w0 = i25 + 2;
+                this.f55360i0 = i25 + 1;
             }
-            if (this.f53429E == 0 && !getMessagesController().m5221N3()) {
-                int i26 = this.f53493t0;
-                this.f53476g0 = i26;
-                this.f53493t0 = i26 + 2;
-                this.f53478h0 = i26 + 1;
+            if (this.f55313H == 0 && !getMessagesController().m25671T3()) {
+                int i26 = this.f55378w0;
+                this.f55361j0 = i26;
+                this.f55378w0 = i26 + 2;
+                this.f55362k0 = i26 + 1;
             }
         }
-        if (this.f53429E == 12) {
-            int i27 = this.f53493t0;
+        if (this.f55313H == 12) {
+            int i27 = this.f55378w0;
             this.giftTypesHeaderRow = i27;
-            this.f53486o0 = i27 + 1;
-            this.f53485n0 = i27 + 2;
-            this.f53487p0 = i27 + 3;
-            this.f53488q0 = i27 + 4;
-            this.f53490r0 = i27 + 5;
-            this.f53493t0 = i27 + 7;
-            this.f53492s0 = i27 + 6;
+            this.f55371r0 = i27 + 1;
+            this.f55369q0 = i27 + 2;
+            this.f55373s0 = i27 + 3;
+            this.f55374t0 = i27 + 4;
+            this.f55375u0 = i27 + 5;
+            this.f55378w0 = i27 + 7;
+            this.f55376v0 = i27 + 6;
         }
-        m19916K0();
-        fl8 fl8Var = this.f53464a;
-        if (fl8Var != null) {
+        m20942S0();
+        ym8 ym8Var = this.f55345a;
+        if (ym8Var != null) {
             if (!z) {
-                fl8Var.mo2207f();
+                ym8Var.mo801f();
                 return;
             }
-            int childCount = this.f53468c.getChildCount();
+            int childCount = this.f55349c.getChildCount();
             for (int i28 = 0; i28 < childCount; i28++) {
-                View childAt = this.f53468c.getChildAt(i28);
-                if (childAt instanceof oz8) {
-                    h49 h49Var = this.f53468c;
-                    View m1551G = h49Var.m1551G(childAt);
-                    j59 m1563U = m1551G == null ? null : h49Var.m1563U(m1551G);
-                    if (m1563U != null) {
-                        int m13006b = m1563U.m13006b();
-                        oz8 oz8Var = (oz8) childAt;
+                View childAt = this.f55349c.getChildAt(i28);
+                if (childAt instanceof b19) {
+                    o59 o59Var = this.f55349c;
+                    View m1292I = o59Var.m1292I(childAt);
+                    o69 m1304W = m1292I == null ? null : o59Var.m1304W(m1292I);
+                    if (m1304W != null) {
+                        int m18322b = m1304W.m18322b();
+                        b19 b19Var = (b19) childAt;
                         int i29 = this.everybodyRow;
-                        if (m13006b == i29 || m13006b == this.f53453Q || m13006b == this.nobodyRow || m13006b == this.f53479i0) {
-                            oz8Var.m21349a(this.f53441K == (m13006b == i29 ? (byte) 0 : m13006b == this.f53453Q ? (byte) 2 : m13006b == this.nobodyRow ? (byte) 1 : (byte) 3), true);
+                        if (m18322b == i29 || m18322b == this.f55337T || m18322b == this.nobodyRow || m18322b == this.f55363l0) {
+                            b19Var.m1858a(this.f55325N == (m18322b == i29 ? (byte) 0 : m18322b == this.f55337T ? (byte) 2 : m18322b == this.nobodyRow ? (byte) 1 : (byte) 3), true);
                         } else {
-                            oz8Var.m21349a(this.f53443L == (m13006b == this.f53463Z ? (byte) 1 : (byte) 0), true);
+                            b19Var.m1858a(this.f55327O == (m18322b == this.f55350c0 ? (byte) 1 : (byte) 0), true);
                         }
                     }
                 }
             }
-            bl8Var.m2966e(bl8Var.f6073c);
-            o0d.m17161a(bl8Var, true).m14194c(this.f53464a);
-            AbstractC1097nl.m16704X3(this.f53468c);
+            um8Var.m29218e(um8Var.f75907c);
+            fzf.m7536a(um8Var, true).m18676c(this.f55345a);
+            AbstractC0361gm.m8871a4(this.f55349c);
         }
     }
 
-    @Override // p000.kk5
-    /* renamed from: V */
-    public final void mo7673V(final TLRPC.InputFile inputFile, final TLRPC.InputFile inputFile2, final double d, String str, final TLRPC.PhotoSize photoSize, final TLRPC.PhotoSize photoSize2, boolean z, final TLRPC.VideoSize videoSize) {
-        AbstractC1097nl.m16739e3(new Runnable() { // from class: zk8
-            @Override // java.lang.Runnable
-            public final void run() {
-                PrivacyControlActivity privacyControlActivity = PrivacyControlActivity.this;
-                TLRPC.PhotoSize photoSize3 = photoSize2;
-                privacyControlActivity.f53502z0 = photoSize3;
-                privacyControlActivity.f53425A0 = null;
-                privacyControlActivity.m19919N0();
-                TLRPC.InputFile inputFile3 = inputFile;
-                TLRPC.InputFile inputFile4 = inputFile2;
-                if (inputFile3 != null || inputFile4 != null) {
-                    TLRPC.TL_photos_uploadProfilePhoto tL_photos_uploadProfilePhoto = new TLRPC.TL_photos_uploadProfilePhoto();
-                    if (inputFile3 != null) {
-                        tL_photos_uploadProfilePhoto.file = inputFile3;
-                        tL_photos_uploadProfilePhoto.flags |= 1;
-                    }
-                    if (inputFile4 != null) {
-                        tL_photos_uploadProfilePhoto.video = inputFile4;
-                        int i = tL_photos_uploadProfilePhoto.flags;
-                        tL_photos_uploadProfilePhoto.video_start_ts = d;
-                        tL_photos_uploadProfilePhoto.flags = i | 6;
-                    }
-                    TLRPC.VideoSize videoSize2 = videoSize;
-                    if (videoSize2 != null) {
-                        tL_photos_uploadProfilePhoto.video_emoji_markup = videoSize2;
-                        tL_photos_uploadProfilePhoto.flags |= 16;
-                    }
-                    tL_photos_uploadProfilePhoto.fallback = true;
-                    tL_photos_uploadProfilePhoto.flags |= 8;
-                    privacyControlActivity.getConnectionsManager().sendRequest(tL_photos_uploadProfilePhoto, new tx4(privacyControlActivity, (byte) 22));
-                    TLRPC.TL_user tL_user = new TLRPC.TL_user();
-                    TLRPC.TL_userProfilePhoto tL_userProfilePhoto = new TLRPC.TL_userProfilePhoto();
-                    tL_user.photo = tL_userProfilePhoto;
-                    tL_userProfilePhoto.photo_small = photoSize3.location;
-                    tL_userProfilePhoto.photo_big = photoSize.location;
-                    tL_user.first_name = privacyControlActivity.getUserConfig().m6220f().first_name;
-                    tL_user.last_name = privacyControlActivity.getUserConfig().m6220f().last_name;
-                    tL_user.access_hash = privacyControlActivity.getUserConfig().m6220f().access_hash;
-                    a01.m10b0(privacyControlActivity).m35V(Collections.singletonList(tL_user), s76.m24195M0(2131746940, null), null, null).mo22340j();
-                }
-                privacyControlActivity.m19922Q0(false);
-            }
-        });
-    }
-
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
     public final void addThemeColorKeys(HashSet hashSet) {
         super.addThemeColorKeys(hashSet);
-        hashSet.add(Integer.valueOf(gkb.f23891jd));
-        hashSet.add(Integer.valueOf(gkb.f23140Db));
-        hashSet.add(Integer.valueOf(gkb.f23116Cb));
-        hashSet.add(Integer.valueOf(gkb.f23092Bb));
-        hashSet.add(Integer.valueOf(gkb.f23068Ab));
-        hashSet.add(Integer.valueOf(gkb.f24129tb));
-        hashSet.add(Integer.valueOf(gkb.f24105sb));
-        hashSet.add(Integer.valueOf(gkb.f24201wb));
-        hashSet.add(Integer.valueOf(gkb.f24177vb));
-        hashSet.add(Integer.valueOf(gkb.f24153ub));
-        hashSet.add(Integer.valueOf(gkb.f24081rb));
-        hashSet.add(Integer.valueOf(gkb.f24128ta));
-        hashSet.add(Integer.valueOf(gkb.f23537Uc));
-        hashSet.add(Integer.valueOf(gkb.f24080ra));
-        hashSet.add(Integer.valueOf(gkb.f23838h7));
-        hashSet.add(Integer.valueOf(gkb.f23814g7));
-        hashSet.add(Integer.valueOf(gkb.f23207G6));
-        hashSet.add(Integer.valueOf(gkb.f23324L6));
-        hashSet.add(Integer.valueOf(gkb.f23087B6));
-        hashSet.add(Integer.valueOf(gkb.f23255I6));
-        hashSet.add(Integer.valueOf(gkb.f23742d7));
-        hashSet.add(Integer.valueOf(gkb.f23861i6));
-        hashSet.add(Integer.valueOf(gkb.f24126t8));
-        hashSet.add(Integer.valueOf(gkb.f23065A8));
-        hashSet.add(Integer.valueOf(gkb.f24102s8));
-        hashSet.add(Integer.valueOf(gkb.f23741d6));
+        hashSet.add(Integer.valueOf(w7e.f81616dd));
+        hashSet.add(Integer.valueOf(w7e.f82093xb));
+        hashSet.add(Integer.valueOf(w7e.f82069wb));
+        hashSet.add(Integer.valueOf(w7e.f82045vb));
+        hashSet.add(Integer.valueOf(w7e.f82021ub));
+        hashSet.add(Integer.valueOf(w7e.f81853nb));
+        hashSet.add(Integer.valueOf(w7e.f81829mb));
+        hashSet.add(Integer.valueOf(w7e.f81925qb));
+        hashSet.add(Integer.valueOf(w7e.f81901pb));
+        hashSet.add(Integer.valueOf(w7e.f81877ob));
+        hashSet.add(Integer.valueOf(w7e.f81805lb));
+        hashSet.add(Integer.valueOf(w7e.f81852na));
+        hashSet.add(Integer.valueOf(w7e.f81267Oc));
+        hashSet.add(Integer.valueOf(w7e.f81804la));
+        hashSet.add(Integer.valueOf(w7e.f81562b7));
+        hashSet.add(Integer.valueOf(w7e.f81538a7));
+        hashSet.add(Integer.valueOf(w7e.f80937A6));
+        hashSet.add(Integer.valueOf(w7e.f81054F6));
+        hashSet.add(Integer.valueOf(w7e.f82040v6));
+        hashSet.add(Integer.valueOf(w7e.f80985C6));
+        hashSet.add(Integer.valueOf(w7e.f81468X6));
+        hashSet.add(Integer.valueOf(w7e.f81585c6));
+        hashSet.add(Integer.valueOf(w7e.f81850n8));
+        hashSet.add(Integer.valueOf(w7e.f82018u8));
+        hashSet.add(Integer.valueOf(w7e.f81826m8));
+        hashSet.add(Integer.valueOf(w7e.f81467X5));
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final boolean canBeginSlide() {
-        return m19925z0(true);
-    }
-
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final View createView(Context context) {
-        setHasOwnBackground(true);
-        int i = this.f53429E;
-        if (i == 5) {
-            this.f53470d = new gl8(this, context);
-        }
-        this.simpleActionBar.setBackButtonImage(R.drawable.ic_ab_back);
-        if (i == 6) {
-            this.simpleActionBar.setTitle(s76.m24195M0(2131746467, null));
-        } else if (i == 5) {
-            this.simpleActionBar.setTitle(s76.m24195M0(2131746514, null));
-        } else if (i == 4) {
-            this.simpleActionBar.setTitle(s76.m24195M0(2131746454, null));
-        } else if (i == 9) {
-            this.simpleActionBar.setTitle(s76.m24195M0(2131746544, null));
-        } else if (i == 14) {
-            this.simpleActionBar.setTitle(s76.m24195M0(2131746481, null));
-        } else if (i == 3) {
-            this.simpleActionBar.setTitle(s76.m24195M0(2131746477, null));
-        } else if (i == 2) {
-            this.simpleActionBar.setTitle(s76.m24195M0(2131752570, null));
-        } else if (i == 1) {
-            this.simpleActionBar.setTitle(s76.m24195M0(2131746494, null));
-        } else if (i == 8) {
-            this.simpleActionBar.setTitle(s76.m24195M0(2131746435, null));
-        } else if (i == 0) {
-            this.simpleActionBar.setTitle(s76.m24195M0(2131746492, null));
-        } else if (i == 10) {
-            this.simpleActionBar.setTitle(s76.m24195M0(2131746487, null));
-        } else if (i == 11) {
-            this.simpleActionBar.setTitle(s76.m24195M0(2131746537, null));
-        } else if (i == 12) {
-            this.simpleActionBar.setTitle(s76.m24195M0(2131746506, null));
-        }
-        this.simpleActionBar.setActionBarMenuOnItemClick(new lo5(this, (byte) 28));
-        this.simpleActionBar.m25750D();
-        wha m25749C = this.simpleActionBar.m25749C(1, s76.m24195M0(2131745619, null), null, null);
-        this.f53466b = m25749C;
-        m25749C.m29547a(m19908C0(), false);
-        this.f53464a = new fl8(this, context);
-        FrameLayout frameLayout = new FrameLayout(context);
-        this.fragmentView = frameLayout;
-        h49 h49Var = new h49(context, null);
-        this.f53468c = h49Var;
-        h49Var.m10133y1();
-        this.f53468c.setLayoutManager(new c16(1, false));
-        this.f53468c.setSectionsDrawBackground(true);
-        this.f53468c.setVerticalScrollBarEnabled(false);
-        ((p73) this.f53468c.getItemAnimator()).f56389C = false;
-        frameLayout.addView(this.f53468c, ame.m1236c(-1.0f, -1));
-        if (this.f53470d != null) {
-            xc5 xc5Var = new xc5(context, 1);
-            xc5Var.m30438q(true);
-            xc5Var.f83345h = AbstractC1097nl.m16645M(250.0f);
-            xc5Var.f83334d = -1L;
-            xc5Var.m30435n(11.0f, 6.0f, 11.0f, 7.0f);
-            xc5Var.f83316U = false;
-            this.f53472e = xc5Var;
-            xc5Var.setPadding(AbstractC1097nl.m16645M(19.0f), 0, AbstractC1097nl.m16645M(19.0f), 0);
-            this.f53472e.m30433l(getBaseSimpleGlass().f59514c);
-            frameLayout.addView(this.f53472e, ame.m1238e(-1, zk7.f90707e2, 55));
-            this.f53468c.m1578j(new zi7(this, (byte) 7));
-        }
-        this.f53468c.setAdapter(this.f53464a);
-        this.f53468c.setOnItemClickListener(new bd4(this, (byte) 24));
-        al8 al8Var = new al8(this);
-        al8Var.m23308n(350L);
-        al8Var.m23309o(d03.f10810h);
-        al8Var.f56389C = false;
-        this.f53468c.setItemAnimator(al8Var);
-        m19916K0();
-        return this.fragmentView;
-    }
-
-    @Override // p000.vk7
-    public final void didReceivedNotification(int i, int i2, Object... objArr) {
-        gl8 gl8Var;
-        if (i == zk7.f90747l0) {
-            m19906A0();
-            return;
-        }
-        if (i == zk7.f90763n4) {
-            this.f53468c.mo7084m1();
-        } else {
-            if (i != zk7.f90530E4 || (gl8Var = this.f53470d) == null) {
-                return;
-            }
-            gl8Var.invalidate();
-        }
-    }
-
-    @Override // p000.kk5
-    /* renamed from: f */
-    public final boolean mo7680f() {
+    @Override // p000.um5
+    /* renamed from: c */
+    public final boolean mo768c() {
         return true;
     }
 
-    @Override // p000.kk5
-    public final za8 getCloseIntoObject() {
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final boolean canBeginSlide() {
+        return m20931H0(true);
+    }
+
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final View createView(Context context) {
+        setHasOwnBackground(true);
+        int i = this.f55313H;
+        if (i == 5) {
+            this.f55351d = new zm8(this, context);
+        }
+        this.simpleActionBar.setBackButtonImage(R.drawable.ic_ab_back);
+        byte b = 10;
+        if (i == 6) {
+            this.simpleActionBar.setTitle(x96.m31732M0(2131746356, null));
+        } else if (i == 5) {
+            this.simpleActionBar.setTitle(x96.m31732M0(2131746403, null));
+        } else if (i == 4) {
+            this.simpleActionBar.setTitle(x96.m31732M0(2131746343, null));
+        } else if (i == 9) {
+            this.simpleActionBar.setTitle(x96.m31732M0(2131746433, null));
+        } else if (i == 14) {
+            this.simpleActionBar.setTitle(x96.m31732M0(2131746370, null));
+        } else if (i == 3) {
+            this.simpleActionBar.setTitle(x96.m31732M0(2131746366, null));
+        } else if (i == 2) {
+            this.simpleActionBar.setTitle(x96.m31732M0(2131752539, null));
+        } else if (i == 1) {
+            this.simpleActionBar.setTitle(x96.m31732M0(2131746383, null));
+        } else if (i == 8) {
+            this.simpleActionBar.setTitle(x96.m31732M0(2131746324, null));
+        } else if (i == 0) {
+            this.simpleActionBar.setTitle(x96.m31732M0(2131746381, null));
+        } else if (i == 10) {
+            this.simpleActionBar.setTitle(x96.m31732M0(2131746376, null));
+        } else if (i == 11) {
+            this.simpleActionBar.setTitle(x96.m31732M0(2131746426, null));
+        } else if (i == 12) {
+            this.simpleActionBar.setTitle(x96.m31732M0(2131746395, null));
+        }
+        this.simpleActionBar.setActionBarMenuOnItemClick(new sm8(this, (byte) 0));
+        this.simpleActionBar.m8575F();
+        jia m8574E = this.simpleActionBar.m8574E(1, x96.m31732M0(2131745508, null), null, null);
+        this.f55347b = m8574E;
+        m8574E.m13387a(m20934K0(), false);
+        this.f55345a = new ym8(this, context);
+        FrameLayout frameLayout = new FrameLayout(context);
+        this.fragmentView = frameLayout;
+        o59 o59Var = new o59(context, null);
+        this.f55349c = o59Var;
+        o59Var.m18302z1();
+        this.f55349c.setLayoutManager(new l36(1, false));
+        this.f55349c.setSectionsDrawBackground(true);
+        this.f55349c.setVerticalScrollBarEnabled(false);
+        ((g83) this.f55349c.getItemAnimator()).f20609C = false;
+        frameLayout.addView(this.f55349c, zch.m33987c(-1.0f, -1));
+        if (this.f55351d != null) {
+            hf5 hf5Var = new hf5(context, 1);
+            hf5Var.m10599r(true);
+            hf5Var.f26832h = AbstractC0361gm.m8796M(250.0f);
+            hf5Var.f26821d = -1L;
+            hf5Var.m10596o(11.0f, 6.0f, 11.0f, 7.0f);
+            hf5Var.f26813a0 = false;
+            this.f55353e = hf5Var;
+            hf5Var.setPadding(AbstractC0361gm.m8796M(19.0f), 0, AbstractC0361gm.m8796M(19.0f), 0);
+            this.f55353e.m10593l(getBaseSimpleGlass().f43648c, null);
+            frameLayout.addView(this.f55353e, zch.m33989e(-1, xm7.f86689e2, 55));
+            this.f55349c.m1321l(new b47(this, b));
+        }
+        this.f55349c.setAdapter(this.f55345a);
+        this.f55349c.setOnItemClickListener(new be4(this, (byte) 26));
+        tm8 tm8Var = new tm8(this);
+        tm8Var.m31606n(350L);
+        tm8Var.m31607o(b03.f3708h);
+        tm8Var.f20609C = false;
+        this.f55349c.setItemAnimator(tm8Var);
+        m20942S0();
+        return this.fragmentView;
+    }
+
+    @Override // p000.tm7
+    public final void didReceivedNotification(int i, int i2, Object... objArr) {
+        zm8 zm8Var;
+        if (i == xm7.f86731l0) {
+            m20932I0();
+            return;
+        }
+        if (i == xm7.f86773r4) {
+            this.f55349c.mo12228n1();
+        } else {
+            if (i != xm7.f86538I4 || (zm8Var = this.f55351d) == null) {
+                return;
+            }
+            zm8Var.invalidate();
+        }
+    }
+
+    @Override // p000.um5
+    public final qc8 getCloseIntoObject() {
         return null;
     }
 
-    @Override // p000.kk5
+    @Override // p000.um5
     public final String getInitialSearchString() {
         return null;
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
-    public final h49 getListViewForSimpleGlass() {
-        return this.f53468c;
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final o59 getListViewForSimpleGlass() {
+        return this.f55349c;
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
     public final ArrayList getThemeDescriptions() {
         ArrayList arrayList = new ArrayList();
-        arrayList.add(new glb(this.f53468c, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (flb) null, gkb.f23560Vc));
-        arrayList.add(new glb(this.f53468c, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (flb) null, gkb.f23583Wc));
-        arrayList.add(new glb(this.f53468c, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (flb) null, gkb.f23331Ld));
-        arrayList.add(new glb(this.f53468c, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (flb) null, gkb.f23467Rb));
-        arrayList.add(new glb(this.f53468c, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (flb) null, gkb.f23377Nd));
-        arrayList.add(new glb(this.f53468c, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (flb) null, gkb.f23513Tb));
-        arrayList.add(new glb(this.f53468c, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (flb) null, gkb.f23423Pd));
-        arrayList.add(new glb(this.f53468c, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (flb) null, gkb.f23536Ub));
-        arrayList.add(new glb(this.f53468c, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (flb) null, gkb.f23469Rd));
-        arrayList.add(new glb(this.f53468c, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (flb) null, gkb.f23582Wb));
-        arrayList.add(new glb(this.f53468c, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (flb) null, gkb.f23773ee));
-        arrayList.add(new glb(this.f53468c, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (flb) null, gkb.f23890jc));
-        arrayList.add(new glb(this.f53468c, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (flb) null, gkb.f23797fe));
-        arrayList.add(new glb(this.f53468c, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (flb) null, gkb.f23771ec));
+        arrayList.add(new b9e(this.f55349c, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (a9e) null, w7e.f81290Pc));
+        arrayList.add(new b9e(this.f55349c, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (a9e) null, w7e.f81313Qc));
+        arrayList.add(new b9e(this.f55349c, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (a9e) null, w7e.f81061Fd));
+        arrayList.add(new b9e(this.f55349c, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (a9e) null, w7e.f81197Lb));
+        arrayList.add(new b9e(this.f55349c, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (a9e) null, w7e.f81107Hd));
+        arrayList.add(new b9e(this.f55349c, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (a9e) null, w7e.f81243Nb));
+        arrayList.add(new b9e(this.f55349c, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (a9e) null, w7e.f81153Jd));
+        arrayList.add(new b9e(this.f55349c, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (a9e) null, w7e.f81266Ob));
+        arrayList.add(new b9e(this.f55349c, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (a9e) null, w7e.f81199Ld));
+        arrayList.add(new b9e(this.f55349c, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (a9e) null, w7e.f81312Qb));
+        arrayList.add(new b9e(this.f55349c, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (a9e) null, w7e.f81498Yd));
+        arrayList.add(new b9e(this.f55349c, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (a9e) null, w7e.f81615dc));
+        arrayList.add(new b9e(this.f55349c, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (a9e) null, w7e.f81521Zd));
+        arrayList.add(new b9e(this.f55349c, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (a9e) null, w7e.f81496Yb));
         return arrayList;
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
     public final boolean isSupportEdgeToEdge() {
         return true;
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
     public final boolean onBackPressed(boolean z) {
-        return m19925z0(z);
+        return m20931H0(z);
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
     public final boolean onFragmentCreate() {
         super.onFragmentCreate();
-        m19906A0();
-        m19922Q0(false);
-        zk7.m32464f(this.currentAccount).m32467b(this, zk7.f90747l0);
-        zk7.m32463e().m32467b(this, zk7.f90530E4);
-        zk7.m32463e().m32467b(this, zk7.f90763n4);
+        m20932I0();
+        m20948Y0(false);
+        xm7.m32092f(this.currentAccount).m32095b(this, xm7.f86731l0);
+        xm7.m32091e().m32095b(this, xm7.f86538I4);
+        xm7.m32091e().m32095b(this, xm7.f86773r4);
         return true;
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
     public final void onFragmentDestroy() {
         super.onFragmentDestroy();
-        zk7.m32464f(this.currentAccount).m32476n(this, zk7.f90747l0);
-        zk7.m32463e().m32476n(this, zk7.f90530E4);
-        zk7.m32463e().m32476n(this, zk7.f90763n4);
+        xm7.m32092f(this.currentAccount).m32104n(this, xm7.f86731l0);
+        xm7.m32091e().m32104n(this, xm7.f86538I4);
+        xm7.m32091e().m32104n(this, xm7.f86773r4);
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
     public final void onPause() {
         super.onPause();
-        lk5 lk5Var = this.f53494u0;
-        if (lk5Var != null) {
-            lk5Var.m14999i();
+        vm5 vm5Var = this.f55380x0;
+        if (vm5Var != null) {
+            vm5Var.m30215i();
         }
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
     public final void onResume() {
         super.onResume();
-        m19922Q0(false);
-        lk5 lk5Var = this.f53494u0;
-        if (lk5Var != null) {
-            lk5Var.m15001k();
+        m20948Y0(false);
+        vm5 vm5Var = this.f55380x0;
+        if (vm5Var != null) {
+            vm5Var.m30217k();
         }
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
     public final void onThemeColorsChanged() {
         try {
-            gl8 gl8Var = this.f53470d;
-            if (gl8Var != null) {
-                gl8Var.invalidate();
+            zm8 zm8Var = this.f55351d;
+            if (zm8Var != null) {
+                zm8Var.invalidate();
             }
         } catch (Exception e) {
-            f84.m7252g(e);
+            u94.m28732g(e);
         }
     }
 
-    @Override // org.telegram.p006ui.ActionBar.AbstractC1227e
+    @Override // p000.um5
+    /* renamed from: p */
+    public final void mo769p(final gsb gsbVar, final gsb gsbVar2, final double d, String str, final TLRPC.PhotoSize photoSize, final TLRPC.PhotoSize photoSize2, boolean z, final TLRPC.VideoSize videoSize) {
+        AbstractC0361gm.m8909h3(new Runnable() { // from class: rm8
+            @Override // java.lang.Runnable
+            public final void run() {
+                PrivacyControlActivity privacyControlActivity = PrivacyControlActivity.this;
+                TLRPC.PhotoSize photoSize3 = photoSize2;
+                privacyControlActivity.f55308C0 = photoSize3;
+                privacyControlActivity.f55309D0 = null;
+                privacyControlActivity.m20945V0();
+                gsb gsbVar3 = gsbVar;
+                gsb gsbVar4 = gsbVar2;
+                if (gsbVar3 != null || gsbVar4 != null) {
+                    yxd yxdVar = new yxd();
+                    if (gsbVar3 != null) {
+                        yxdVar.file = gsbVar3;
+                        yxdVar.flags |= 1;
+                    }
+                    if (gsbVar4 != null) {
+                        yxdVar.video = gsbVar4;
+                        int i = yxdVar.flags;
+                        yxdVar.video_start_ts = d;
+                        yxdVar.flags = i | 6;
+                    }
+                    TLRPC.VideoSize videoSize2 = videoSize;
+                    if (videoSize2 != null) {
+                        yxdVar.video_emoji_markup = videoSize2;
+                        yxdVar.flags |= 16;
+                    }
+                    yxdVar.fallback = true;
+                    yxdVar.flags |= 8;
+                    privacyControlActivity.getConnectionsManager().sendRequest(yxdVar, new v75(privacyControlActivity, (byte) 19));
+                    qpc qpcVar = new qpc();
+                    TLRPC.TL_userProfilePhoto tL_userProfilePhoto = new TLRPC.TL_userProfilePhoto();
+                    qpcVar.photo = tL_userProfilePhoto;
+                    tL_userProfilePhoto.photo_small = photoSize3.location;
+                    tL_userProfilePhoto.photo_big = photoSize.location;
+                    qpcVar.first_name = privacyControlActivity.getUserConfig().m27345f().first_name;
+                    qpcVar.last_name = privacyControlActivity.getUserConfig().m27345f().last_name;
+                    qpcVar.access_hash = privacyControlActivity.getUserConfig().m27345f().access_hash;
+                    q01.m24279b0(privacyControlActivity).m24304V(Collections.singletonList(qpcVar), x96.m31732M0(2131746830, null), null, null).mo11281j();
+                }
+                privacyControlActivity.m20948Y0(false);
+            }
+        });
+    }
+
+    @Override // org.telegram.p006ui.ActionBar.AbstractC1224e
     public final boolean useSimpleActionBar() {
         return true;
     }
 
-    /* renamed from: x0 */
-    public final void m19923x0() {
-        final byte b = 1;
-        int i = this.f53429E;
-        byte b2 = 10;
-        if (i == 10) {
-            boolean[] zArr = {true, false};
-            if (this.f53441K == 3) {
-                ArrayList arrayList = this.f53489r;
-                Collections.sort(arrayList);
-                Collections.sort(this.f53437I);
-                if (!arrayList.equals(this.f53437I)) {
-                    zArr[0] = false;
-                    TL_account.setPrivacy setprivacy = new TL_account.setPrivacy();
-                    setprivacy.key = new TLRPC.TL_inputPrivacyKeyNoPaidMessages();
-                    setprivacy.rules.add(new TLRPC.TL_inputPrivacyValueAllowContacts());
-                    if (this.f53441K != 0 && this.f53437I.size() > 0) {
-                        TLRPC.TL_inputPrivacyValueAllowUsers tL_inputPrivacyValueAllowUsers = new TLRPC.TL_inputPrivacyValueAllowUsers();
-                        TLRPC.TL_inputPrivacyValueAllowChatParticipants tL_inputPrivacyValueAllowChatParticipants = new TLRPC.TL_inputPrivacyValueAllowChatParticipants();
-                        for (int i2 = 0; i2 < this.f53437I.size(); i2++) {
-                            Long l = (Long) this.f53437I.get(i2);
-                            long longValue = l.longValue();
-                            if (ib3.m11588D(longValue)) {
-                                TLRPC.User m5272X1 = d97.m5125s1(this.currentAccount).m5272X1(l);
-                                if (m5272X1 != null) {
-                                    tL_inputPrivacyValueAllowUsers.users.add(d97.m5125s1(this.currentAccount).m5387q1(m5272X1));
-                                }
-                            } else {
-                                tL_inputPrivacyValueAllowChatParticipants.chats.add(Long.valueOf(-longValue));
-                            }
-                        }
-                        setprivacy.rules.add(tL_inputPrivacyValueAllowUsers);
-                        setprivacy.rules.add(tL_inputPrivacyValueAllowChatParticipants);
-                    }
-                    getConnectionsManager().sendRequest(setprivacy, new kh7(this, zArr, b2));
-                }
-            }
-            TL_account.setGlobalPrivacySettings setglobalprivacysettings = new TL_account.setGlobalPrivacySettings();
-            setglobalprivacysettings.settings = new TLRPC.TL_globalPrivacySettings();
-            TLRPC.GlobalPrivacySettings globalPrivacySettings = getContactsController().f77631Y;
-            if (globalPrivacySettings != null) {
-                TLRPC.GlobalPrivacySettings globalPrivacySettings2 = setglobalprivacysettings.settings;
-                globalPrivacySettings2.flags = globalPrivacySettings.flags;
-                globalPrivacySettings2.disallowed_stargifts = globalPrivacySettings.disallowed_stargifts;
-                globalPrivacySettings2.archive_and_mute_new_noncontact_peers = globalPrivacySettings.archive_and_mute_new_noncontact_peers;
-                globalPrivacySettings2.noncontact_peers_paid_stars = globalPrivacySettings.noncontact_peers_paid_stars;
-                globalPrivacySettings2.keep_archived_folders = globalPrivacySettings.keep_archived_folders;
-                globalPrivacySettings2.keep_archived_unmuted = globalPrivacySettings.keep_archived_unmuted;
-                globalPrivacySettings2.hide_read_marks = globalPrivacySettings.hide_read_marks;
-            }
-            byte b3 = this.f53441K;
-            TLRPC.GlobalPrivacySettings globalPrivacySettings3 = setglobalprivacysettings.settings;
-            if (b3 == 3) {
-                globalPrivacySettings3.flags |= 32;
-                globalPrivacySettings3.noncontact_peers_paid_stars = this.f53447N;
-                globalPrivacySettings3.new_noncontact_peers_require_premium = false;
-            } else {
-                globalPrivacySettings3.flags |= 32;
-                globalPrivacySettings3.noncontact_peers_paid_stars = 0L;
-                globalPrivacySettings3.new_noncontact_peers_require_premium = b3 == 2;
-            }
-            getConnectionsManager().sendRequest(setglobalprivacysettings, new yq0((Object) this, (Object) zArr, (Object) globalPrivacySettings, (Object) setglobalprivacysettings, (byte) 16));
-            return;
-        }
-        final AtomicInteger atomicInteger = new AtomicInteger(0);
-        TL_account.setPrivacy setprivacy2 = new TL_account.setPrivacy();
-        if (i == 6) {
-            setprivacy2.key = new TLRPC.TL_inputPrivacyKeyPhoneNumber();
-            if (this.f53441K == 1) {
-                TL_account.setPrivacy setprivacy3 = new TL_account.setPrivacy();
-                setprivacy3.key = new TLRPC.TL_inputPrivacyKeyAddedByPhone();
-                byte b4 = this.f53443L;
-                ArrayList<TLRPC.InputPrivacyRule> arrayList2 = setprivacy3.rules;
-                if (b4 == 0) {
-                    arrayList2.add(new TLRPC.TL_inputPrivacyValueAllowAll());
-                } else {
-                    arrayList2.add(new TLRPC.TL_inputPrivacyValueAllowContacts());
-                }
-                atomicInteger.incrementAndGet();
-                ConnectionsManager.getInstance(this.currentAccount).sendRequest(setprivacy3, new RequestDelegate(this) { // from class: tk8
-
-                    /* renamed from: b */
-                    public final /* synthetic */ PrivacyControlActivity f70730b;
-
-                    {
-                        this.f70730b = this;
-                    }
-
-                    @Override // org.telegram.tgnet.RequestDelegate
-                    public final void run(final TLObject tLObject, final TLRPC.TL_error tL_error) {
-                        switch (r3) {
-                            case 0:
-                                final byte b5 = 0;
-                                final PrivacyControlActivity privacyControlActivity = this.f70730b;
-                                final AtomicInteger atomicInteger2 = atomicInteger;
-                                AbstractC1097nl.m16739e3(new Runnable() { // from class: wk8
-                                    @Override // java.lang.Runnable
-                                    public final void run() {
-                                        byte b6 = b5;
-                                        AtomicInteger atomicInteger3 = atomicInteger2;
-                                        TLObject tLObject2 = tLObject;
-                                        TLRPC.TL_error tL_error2 = tL_error;
-                                        PrivacyControlActivity privacyControlActivity2 = privacyControlActivity;
-                                        switch (b6) {
-                                            case 0:
-                                                privacyControlActivity2.m19910E0(tL_error2, tLObject2, atomicInteger3);
-                                                break;
-                                            default:
-                                                privacyControlActivity2.m19911F0(tL_error2, tLObject2, atomicInteger3);
-                                                break;
-                                        }
-                                    }
-                                });
-                                break;
-                            default:
-                                final byte b6 = 1;
-                                final PrivacyControlActivity privacyControlActivity2 = this.f70730b;
-                                final AtomicInteger atomicInteger3 = atomicInteger;
-                                AbstractC1097nl.m16739e3(new Runnable() { // from class: wk8
-                                    @Override // java.lang.Runnable
-                                    public final void run() {
-                                        byte b62 = b6;
-                                        AtomicInteger atomicInteger32 = atomicInteger3;
-                                        TLObject tLObject2 = tLObject;
-                                        TLRPC.TL_error tL_error2 = tL_error;
-                                        PrivacyControlActivity privacyControlActivity22 = privacyControlActivity2;
-                                        switch (b62) {
-                                            case 0:
-                                                privacyControlActivity22.m19910E0(tL_error2, tLObject2, atomicInteger32);
-                                                break;
-                                            default:
-                                                privacyControlActivity22.m19911F0(tL_error2, tLObject2, atomicInteger32);
-                                                break;
-                                        }
-                                    }
-                                });
-                                break;
-                        }
-                    }
-                }, 2);
-            }
-        } else if (i == 5) {
-            setprivacy2.key = new TLRPC.TL_inputPrivacyKeyForwards();
-        } else if (i == 4) {
-            setprivacy2.key = new TLRPC.TL_inputPrivacyKeyProfilePhoto();
-        } else if (i == 9) {
-            setprivacy2.key = new TLRPC.TL_inputPrivacyKeyAbout();
-        } else if (i == 14) {
-            setprivacy2.key = new TLRPC.TL_inputPrivacyKeySavedMusic();
-        } else if (i == 3) {
-            setprivacy2.key = new TLRPC.TL_inputPrivacyKeyPhoneP2P();
-        } else if (i == 2) {
-            setprivacy2.key = new TLRPC.TL_inputPrivacyKeyPhoneCall();
-        } else if (i == 1) {
-            setprivacy2.key = new TLRPC.TL_inputPrivacyKeyChatInvite();
-        } else if (i == 8) {
-            setprivacy2.key = new TLRPC.TL_inputPrivacyKeyVoiceMessages();
-        } else if (i == 11) {
-            setprivacy2.key = new TLRPC.TL_inputPrivacyKeyBirthday();
-        } else if (i == 12) {
-            setprivacy2.key = new TLRPC.TL_inputPrivacyKeyStarGiftsAutoSave();
-        } else {
-            setprivacy2.key = new TLRPC.TL_inputPrivacyKeyStatusTimestamp();
-        }
-        if (this.f53441K != 0 && this.f53437I.size() > 0) {
-            TLRPC.TL_inputPrivacyValueAllowUsers tL_inputPrivacyValueAllowUsers2 = new TLRPC.TL_inputPrivacyValueAllowUsers();
-            TLRPC.TL_inputPrivacyValueAllowChatParticipants tL_inputPrivacyValueAllowChatParticipants2 = new TLRPC.TL_inputPrivacyValueAllowChatParticipants();
-            for (int i3 = 0; i3 < this.f53437I.size(); i3++) {
-                Long l2 = (Long) this.f53437I.get(i3);
-                long longValue2 = l2.longValue();
-                if (ib3.m11588D(longValue2)) {
-                    TLRPC.User m5272X12 = d97.m5125s1(this.currentAccount).m5272X1(l2);
-                    if (m5272X12 != null) {
-                        tL_inputPrivacyValueAllowUsers2.users.add(d97.m5125s1(this.currentAccount).m5387q1(m5272X12));
-                    }
-                } else {
-                    tL_inputPrivacyValueAllowChatParticipants2.chats.add(Long.valueOf(-longValue2));
-                }
-            }
-            setprivacy2.rules.add(tL_inputPrivacyValueAllowUsers2);
-            setprivacy2.rules.add(tL_inputPrivacyValueAllowChatParticipants2);
-        }
-        if (this.f53441K != 1 && this.f53439J.size() > 0) {
-            TLRPC.TL_inputPrivacyValueDisallowUsers tL_inputPrivacyValueDisallowUsers = new TLRPC.TL_inputPrivacyValueDisallowUsers();
-            TLRPC.TL_inputPrivacyValueDisallowChatParticipants tL_inputPrivacyValueDisallowChatParticipants = new TLRPC.TL_inputPrivacyValueDisallowChatParticipants();
-            for (int i4 = 0; i4 < this.f53439J.size(); i4++) {
-                Long l3 = (Long) this.f53439J.get(i4);
-                long longValue3 = l3.longValue();
-                if (ib3.m11588D(longValue3)) {
-                    TLRPC.User m5272X13 = getMessagesController().m5272X1(l3);
-                    if (m5272X13 != null) {
-                        tL_inputPrivacyValueDisallowUsers.users.add(getMessagesController().m5387q1(m5272X13));
-                    }
-                } else {
-                    tL_inputPrivacyValueDisallowChatParticipants.chats.add(Long.valueOf(-longValue3));
-                }
-            }
-            setprivacy2.rules.add(tL_inputPrivacyValueDisallowUsers);
-            setprivacy2.rules.add(tL_inputPrivacyValueDisallowChatParticipants);
-        }
-        byte b5 = this.f53441K;
-        if (b5 == 0) {
-            setprivacy2.rules.add(new TLRPC.TL_inputPrivacyValueAllowAll());
-        } else if (b5 == 1) {
-            setprivacy2.rules.add(new TLRPC.TL_inputPrivacyValueDisallowAll());
-        } else if (b5 == 2) {
-            setprivacy2.rules.add(new TLRPC.TL_inputPrivacyValueAllowContacts());
-        }
-        byte b6 = this.f53441K;
-        if (b6 != 0) {
-            if (this.f53431F[b6 != 2 ? (byte) 1 : (byte) 0]) {
-                setprivacy2.rules.add(new TLRPC.TL_inputPrivacyValueAllowPremium());
-            }
-        }
-        byte b7 = this.f53441K;
-        if (this.f53433G[b7]) {
-            ArrayList<TLRPC.InputPrivacyRule> arrayList3 = setprivacy2.rules;
-            if (b7 == 0) {
-                arrayList3.add(new TLRPC.TL_inputPrivacyValueDisallowBots());
-            } else {
-                arrayList3.add(new TLRPC.TL_inputPrivacyValueAllowBots());
-            }
-        }
-        atomicInteger.incrementAndGet();
-        ConnectionsManager.getInstance(this.currentAccount).sendRequest(setprivacy2, new RequestDelegate(this) { // from class: tk8
-
-            /* renamed from: b */
-            public final /* synthetic */ PrivacyControlActivity f70730b;
-
-            {
-                this.f70730b = this;
-            }
-
-            @Override // org.telegram.tgnet.RequestDelegate
-            public final void run(final TLObject tLObject, final TLRPC.TL_error tL_error) {
-                switch (b) {
-                    case 0:
-                        final byte b52 = 0;
-                        final PrivacyControlActivity privacyControlActivity = this.f70730b;
-                        final AtomicInteger atomicInteger2 = atomicInteger;
-                        AbstractC1097nl.m16739e3(new Runnable() { // from class: wk8
-                            @Override // java.lang.Runnable
-                            public final void run() {
-                                byte b62 = b52;
-                                AtomicInteger atomicInteger32 = atomicInteger2;
-                                TLObject tLObject2 = tLObject;
-                                TLRPC.TL_error tL_error2 = tL_error;
-                                PrivacyControlActivity privacyControlActivity22 = privacyControlActivity;
-                                switch (b62) {
-                                    case 0:
-                                        privacyControlActivity22.m19910E0(tL_error2, tLObject2, atomicInteger32);
-                                        break;
-                                    default:
-                                        privacyControlActivity22.m19911F0(tL_error2, tLObject2, atomicInteger32);
-                                        break;
-                                }
-                            }
-                        });
-                        break;
-                    default:
-                        final byte b62 = 1;
-                        final PrivacyControlActivity privacyControlActivity2 = this.f70730b;
-                        final AtomicInteger atomicInteger3 = atomicInteger;
-                        AbstractC1097nl.m16739e3(new Runnable() { // from class: wk8
-                            @Override // java.lang.Runnable
-                            public final void run() {
-                                byte b622 = b62;
-                                AtomicInteger atomicInteger32 = atomicInteger3;
-                                TLObject tLObject2 = tLObject;
-                                TLRPC.TL_error tL_error2 = tL_error;
-                                PrivacyControlActivity privacyControlActivity22 = privacyControlActivity2;
-                                switch (b622) {
-                                    case 0:
-                                        privacyControlActivity22.m19910E0(tL_error2, tLObject2, atomicInteger32);
-                                        break;
-                                    default:
-                                        privacyControlActivity22.m19911F0(tL_error2, tLObject2, atomicInteger32);
-                                        break;
-                                }
-                            }
-                        });
-                        break;
-                }
-            }
-        }, 2);
-        if (i == 0 && this.f53428D0 != this.f53427C0) {
-            atomicInteger.incrementAndGet();
-            final TL_account.setGlobalPrivacySettings setglobalprivacysettings2 = new TL_account.setGlobalPrivacySettings();
-            setglobalprivacysettings2.settings = new TLRPC.TL_globalPrivacySettings();
-            final TLRPC.GlobalPrivacySettings globalPrivacySettings4 = getContactsController().f77631Y;
-            TLRPC.GlobalPrivacySettings globalPrivacySettings5 = setglobalprivacysettings2.settings;
-            globalPrivacySettings5.archive_and_mute_new_noncontact_peers = globalPrivacySettings4.archive_and_mute_new_noncontact_peers;
-            globalPrivacySettings5.keep_archived_folders = globalPrivacySettings4.keep_archived_folders;
-            globalPrivacySettings5.keep_archived_unmuted = globalPrivacySettings4.keep_archived_unmuted;
-            globalPrivacySettings5.new_noncontact_peers_require_premium = globalPrivacySettings4.new_noncontact_peers_require_premium;
-            globalPrivacySettings5.noncontact_peers_paid_stars = globalPrivacySettings4.noncontact_peers_paid_stars;
-            globalPrivacySettings5.hide_read_marks = this.f53428D0;
-            globalPrivacySettings5.display_gifts_button = globalPrivacySettings4.display_gifts_button;
-            final byte b8 = 0;
-            getConnectionsManager().sendRequest(setglobalprivacysettings2, new RequestDelegate(this) { // from class: uk8
-
-                /* renamed from: b */
-                public final /* synthetic */ PrivacyControlActivity f73565b;
-
-                {
-                    this.f73565b = this;
-                }
-
-                @Override // org.telegram.tgnet.RequestDelegate
-                public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
-                    switch (b8) {
-                        case 0:
-                            final byte b9 = 0;
-                            final PrivacyControlActivity privacyControlActivity = this.f73565b;
-                            final TLRPC.GlobalPrivacySettings globalPrivacySettings6 = globalPrivacySettings4;
-                            final TL_account.setGlobalPrivacySettings setglobalprivacysettings3 = setglobalprivacysettings2;
-                            final AtomicInteger atomicInteger2 = atomicInteger;
-                            AbstractC1097nl.m16739e3(new Runnable() { // from class: yk8
-                                @Override // java.lang.Runnable
-                                public final void run() {
-                                    TLRPC.UserFull m5277Y1;
-                                    byte b10 = b9;
-                                    AtomicInteger atomicInteger3 = atomicInteger2;
-                                    TL_account.setGlobalPrivacySettings setglobalprivacysettings4 = setglobalprivacysettings3;
-                                    TLRPC.GlobalPrivacySettings globalPrivacySettings7 = globalPrivacySettings6;
-                                    PrivacyControlActivity privacyControlActivity2 = privacyControlActivity;
-                                    switch (b10) {
-                                        case 0:
-                                            boolean z = setglobalprivacysettings4.settings.hide_read_marks;
-                                            privacyControlActivity2.f53427C0 = z;
-                                            globalPrivacySettings7.hide_read_marks = z;
-                                            if (atomicInteger3.decrementAndGet() == 0) {
-                                                privacyControlActivity2.m19907B0();
-                                                break;
-                                            }
-                                            break;
-                                        default:
-                                            if (globalPrivacySettings7.display_gifts_button != setglobalprivacysettings4.settings.display_gifts_button && (m5277Y1 = privacyControlActivity2.getMessagesController().m5277Y1(privacyControlActivity2.getUserConfig().m6219e())) != null) {
-                                                m5277Y1.display_gifts_button = setglobalprivacysettings4.settings.display_gifts_button;
-                                                privacyControlActivity2.getMessagesStorage().m24482m2(m5277Y1, false);
-                                            }
-                                            boolean z2 = setglobalprivacysettings4.settings.display_gifts_button;
-                                            privacyControlActivity2.f53430E0 = z2;
-                                            globalPrivacySettings7.display_gifts_button = z2;
-                                            TLRPC.DisallowedGiftsSettings disallowedGiftsSettings = globalPrivacySettings7.disallowed_stargifts;
-                                            if (disallowedGiftsSettings == null) {
-                                                disallowedGiftsSettings = new TLRPC.DisallowedGiftsSettings();
-                                                globalPrivacySettings7.disallowed_stargifts = disallowedGiftsSettings;
-                                            }
-                                            TLRPC.DisallowedGiftsSettings disallowedGiftsSettings2 = setglobalprivacysettings4.settings.disallowed_stargifts;
-                                            if (disallowedGiftsSettings2 != null) {
-                                                globalPrivacySettings7.flags |= 64;
-                                                boolean z3 = disallowedGiftsSettings2.disallow_unlimited_stargifts;
-                                                disallowedGiftsSettings.disallow_unlimited_stargifts = z3;
-                                                privacyControlActivity2.f53434G0 = !z3;
-                                                boolean z4 = disallowedGiftsSettings2.disallow_limited_stargifts;
-                                                disallowedGiftsSettings.disallow_limited_stargifts = z4;
-                                                privacyControlActivity2.f53438I0 = !z4;
-                                                boolean z5 = disallowedGiftsSettings2.disallow_unique_stargifts;
-                                                disallowedGiftsSettings.disallow_unique_stargifts = z5;
-                                                privacyControlActivity2.f53442K0 = !z5;
-                                                boolean z6 = disallowedGiftsSettings2.disallow_stargifts_from_channels;
-                                                disallowedGiftsSettings.disallow_stargifts_from_channels = z6;
-                                                privacyControlActivity2.f53446M0 = !z6;
-                                                boolean z7 = disallowedGiftsSettings2.disallow_premium_gifts;
-                                                disallowedGiftsSettings.disallow_premium_gifts = z7;
-                                                privacyControlActivity2.f53450O0 = !z7;
-                                            }
-                                            if (atomicInteger3.decrementAndGet() == 0) {
-                                                privacyControlActivity2.m19907B0();
-                                                break;
-                                            }
-                                            break;
-                                    }
-                                }
-                            });
-                            break;
-                        default:
-                            final byte b10 = 1;
-                            final PrivacyControlActivity privacyControlActivity2 = this.f73565b;
-                            final TLRPC.GlobalPrivacySettings globalPrivacySettings7 = globalPrivacySettings4;
-                            final TL_account.setGlobalPrivacySettings setglobalprivacysettings4 = setglobalprivacysettings2;
-                            final AtomicInteger atomicInteger3 = atomicInteger;
-                            AbstractC1097nl.m16739e3(new Runnable() { // from class: yk8
-                                @Override // java.lang.Runnable
-                                public final void run() {
-                                    TLRPC.UserFull m5277Y1;
-                                    byte b102 = b10;
-                                    AtomicInteger atomicInteger32 = atomicInteger3;
-                                    TL_account.setGlobalPrivacySettings setglobalprivacysettings42 = setglobalprivacysettings4;
-                                    TLRPC.GlobalPrivacySettings globalPrivacySettings72 = globalPrivacySettings7;
-                                    PrivacyControlActivity privacyControlActivity22 = privacyControlActivity2;
-                                    switch (b102) {
-                                        case 0:
-                                            boolean z = setglobalprivacysettings42.settings.hide_read_marks;
-                                            privacyControlActivity22.f53427C0 = z;
-                                            globalPrivacySettings72.hide_read_marks = z;
-                                            if (atomicInteger32.decrementAndGet() == 0) {
-                                                privacyControlActivity22.m19907B0();
-                                                break;
-                                            }
-                                            break;
-                                        default:
-                                            if (globalPrivacySettings72.display_gifts_button != setglobalprivacysettings42.settings.display_gifts_button && (m5277Y1 = privacyControlActivity22.getMessagesController().m5277Y1(privacyControlActivity22.getUserConfig().m6219e())) != null) {
-                                                m5277Y1.display_gifts_button = setglobalprivacysettings42.settings.display_gifts_button;
-                                                privacyControlActivity22.getMessagesStorage().m24482m2(m5277Y1, false);
-                                            }
-                                            boolean z2 = setglobalprivacysettings42.settings.display_gifts_button;
-                                            privacyControlActivity22.f53430E0 = z2;
-                                            globalPrivacySettings72.display_gifts_button = z2;
-                                            TLRPC.DisallowedGiftsSettings disallowedGiftsSettings = globalPrivacySettings72.disallowed_stargifts;
-                                            if (disallowedGiftsSettings == null) {
-                                                disallowedGiftsSettings = new TLRPC.DisallowedGiftsSettings();
-                                                globalPrivacySettings72.disallowed_stargifts = disallowedGiftsSettings;
-                                            }
-                                            TLRPC.DisallowedGiftsSettings disallowedGiftsSettings2 = setglobalprivacysettings42.settings.disallowed_stargifts;
-                                            if (disallowedGiftsSettings2 != null) {
-                                                globalPrivacySettings72.flags |= 64;
-                                                boolean z3 = disallowedGiftsSettings2.disallow_unlimited_stargifts;
-                                                disallowedGiftsSettings.disallow_unlimited_stargifts = z3;
-                                                privacyControlActivity22.f53434G0 = !z3;
-                                                boolean z4 = disallowedGiftsSettings2.disallow_limited_stargifts;
-                                                disallowedGiftsSettings.disallow_limited_stargifts = z4;
-                                                privacyControlActivity22.f53438I0 = !z4;
-                                                boolean z5 = disallowedGiftsSettings2.disallow_unique_stargifts;
-                                                disallowedGiftsSettings.disallow_unique_stargifts = z5;
-                                                privacyControlActivity22.f53442K0 = !z5;
-                                                boolean z6 = disallowedGiftsSettings2.disallow_stargifts_from_channels;
-                                                disallowedGiftsSettings.disallow_stargifts_from_channels = z6;
-                                                privacyControlActivity22.f53446M0 = !z6;
-                                                boolean z7 = disallowedGiftsSettings2.disallow_premium_gifts;
-                                                disallowedGiftsSettings.disallow_premium_gifts = z7;
-                                                privacyControlActivity22.f53450O0 = !z7;
-                                            }
-                                            if (atomicInteger32.decrementAndGet() == 0) {
-                                                privacyControlActivity22.m19907B0();
-                                                break;
-                                            }
-                                            break;
-                                    }
-                                }
-                            });
-                            break;
-                    }
-                }
-            });
-        }
-        if (i == 12 && (this.f53432F0 != this.f53430E0 || this.f53440J0 != this.f53438I0 || this.f53436H0 != this.f53434G0 || this.f53444L0 != this.f53442K0 || this.f53452P0 != this.f53450O0)) {
-            atomicInteger.incrementAndGet();
-            final TL_account.setGlobalPrivacySettings setglobalprivacysettings3 = new TL_account.setGlobalPrivacySettings();
-            setglobalprivacysettings3.settings = new TLRPC.TL_globalPrivacySettings();
-            final TLRPC.GlobalPrivacySettings globalPrivacySettings6 = getContactsController().f77631Y;
-            TLRPC.GlobalPrivacySettings globalPrivacySettings7 = setglobalprivacysettings3.settings;
-            globalPrivacySettings7.archive_and_mute_new_noncontact_peers = globalPrivacySettings6.archive_and_mute_new_noncontact_peers;
-            globalPrivacySettings7.keep_archived_folders = globalPrivacySettings6.keep_archived_folders;
-            globalPrivacySettings7.keep_archived_unmuted = globalPrivacySettings6.keep_archived_unmuted;
-            globalPrivacySettings7.new_noncontact_peers_require_premium = globalPrivacySettings6.new_noncontact_peers_require_premium;
-            globalPrivacySettings7.noncontact_peers_paid_stars = globalPrivacySettings6.noncontact_peers_paid_stars;
-            globalPrivacySettings7.hide_read_marks = globalPrivacySettings6.hide_read_marks;
-            globalPrivacySettings7.display_gifts_button = this.f53432F0;
-            if (getUserConfig().m6227p()) {
-                TLRPC.GlobalPrivacySettings globalPrivacySettings8 = setglobalprivacysettings3.settings;
-                globalPrivacySettings8.flags |= 64;
-                globalPrivacySettings8.disallowed_stargifts = new TLRPC.DisallowedGiftsSettings();
-                TLRPC.DisallowedGiftsSettings disallowedGiftsSettings = setglobalprivacysettings3.settings.disallowed_stargifts;
-                disallowedGiftsSettings.disallow_unlimited_stargifts = !this.f53436H0;
-                disallowedGiftsSettings.disallow_limited_stargifts = !this.f53440J0;
-                disallowedGiftsSettings.disallow_unique_stargifts = !this.f53444L0;
-                disallowedGiftsSettings.disallow_premium_gifts = !this.f53452P0;
-            }
-            final byte b9 = 1;
-            getConnectionsManager().sendRequest(setglobalprivacysettings3, new RequestDelegate(this) { // from class: uk8
-
-                /* renamed from: b */
-                public final /* synthetic */ PrivacyControlActivity f73565b;
-
-                {
-                    this.f73565b = this;
-                }
-
-                @Override // org.telegram.tgnet.RequestDelegate
-                public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
-                    switch (b9) {
-                        case 0:
-                            final byte b92 = 0;
-                            final PrivacyControlActivity privacyControlActivity = this.f73565b;
-                            final TLRPC.GlobalPrivacySettings globalPrivacySettings62 = globalPrivacySettings6;
-                            final TL_account.setGlobalPrivacySettings setglobalprivacysettings32 = setglobalprivacysettings3;
-                            final AtomicInteger atomicInteger2 = atomicInteger;
-                            AbstractC1097nl.m16739e3(new Runnable() { // from class: yk8
-                                @Override // java.lang.Runnable
-                                public final void run() {
-                                    TLRPC.UserFull m5277Y1;
-                                    byte b102 = b92;
-                                    AtomicInteger atomicInteger32 = atomicInteger2;
-                                    TL_account.setGlobalPrivacySettings setglobalprivacysettings42 = setglobalprivacysettings32;
-                                    TLRPC.GlobalPrivacySettings globalPrivacySettings72 = globalPrivacySettings62;
-                                    PrivacyControlActivity privacyControlActivity22 = privacyControlActivity;
-                                    switch (b102) {
-                                        case 0:
-                                            boolean z = setglobalprivacysettings42.settings.hide_read_marks;
-                                            privacyControlActivity22.f53427C0 = z;
-                                            globalPrivacySettings72.hide_read_marks = z;
-                                            if (atomicInteger32.decrementAndGet() == 0) {
-                                                privacyControlActivity22.m19907B0();
-                                                break;
-                                            }
-                                            break;
-                                        default:
-                                            if (globalPrivacySettings72.display_gifts_button != setglobalprivacysettings42.settings.display_gifts_button && (m5277Y1 = privacyControlActivity22.getMessagesController().m5277Y1(privacyControlActivity22.getUserConfig().m6219e())) != null) {
-                                                m5277Y1.display_gifts_button = setglobalprivacysettings42.settings.display_gifts_button;
-                                                privacyControlActivity22.getMessagesStorage().m24482m2(m5277Y1, false);
-                                            }
-                                            boolean z2 = setglobalprivacysettings42.settings.display_gifts_button;
-                                            privacyControlActivity22.f53430E0 = z2;
-                                            globalPrivacySettings72.display_gifts_button = z2;
-                                            TLRPC.DisallowedGiftsSettings disallowedGiftsSettings2 = globalPrivacySettings72.disallowed_stargifts;
-                                            if (disallowedGiftsSettings2 == null) {
-                                                disallowedGiftsSettings2 = new TLRPC.DisallowedGiftsSettings();
-                                                globalPrivacySettings72.disallowed_stargifts = disallowedGiftsSettings2;
-                                            }
-                                            TLRPC.DisallowedGiftsSettings disallowedGiftsSettings22 = setglobalprivacysettings42.settings.disallowed_stargifts;
-                                            if (disallowedGiftsSettings22 != null) {
-                                                globalPrivacySettings72.flags |= 64;
-                                                boolean z3 = disallowedGiftsSettings22.disallow_unlimited_stargifts;
-                                                disallowedGiftsSettings2.disallow_unlimited_stargifts = z3;
-                                                privacyControlActivity22.f53434G0 = !z3;
-                                                boolean z4 = disallowedGiftsSettings22.disallow_limited_stargifts;
-                                                disallowedGiftsSettings2.disallow_limited_stargifts = z4;
-                                                privacyControlActivity22.f53438I0 = !z4;
-                                                boolean z5 = disallowedGiftsSettings22.disallow_unique_stargifts;
-                                                disallowedGiftsSettings2.disallow_unique_stargifts = z5;
-                                                privacyControlActivity22.f53442K0 = !z5;
-                                                boolean z6 = disallowedGiftsSettings22.disallow_stargifts_from_channels;
-                                                disallowedGiftsSettings2.disallow_stargifts_from_channels = z6;
-                                                privacyControlActivity22.f53446M0 = !z6;
-                                                boolean z7 = disallowedGiftsSettings22.disallow_premium_gifts;
-                                                disallowedGiftsSettings2.disallow_premium_gifts = z7;
-                                                privacyControlActivity22.f53450O0 = !z7;
-                                            }
-                                            if (atomicInteger32.decrementAndGet() == 0) {
-                                                privacyControlActivity22.m19907B0();
-                                                break;
-                                            }
-                                            break;
-                                    }
-                                }
-                            });
-                            break;
-                        default:
-                            final byte b10 = 1;
-                            final PrivacyControlActivity privacyControlActivity2 = this.f73565b;
-                            final TLRPC.GlobalPrivacySettings globalPrivacySettings72 = globalPrivacySettings6;
-                            final TL_account.setGlobalPrivacySettings setglobalprivacysettings4 = setglobalprivacysettings3;
-                            final AtomicInteger atomicInteger3 = atomicInteger;
-                            AbstractC1097nl.m16739e3(new Runnable() { // from class: yk8
-                                @Override // java.lang.Runnable
-                                public final void run() {
-                                    TLRPC.UserFull m5277Y1;
-                                    byte b102 = b10;
-                                    AtomicInteger atomicInteger32 = atomicInteger3;
-                                    TL_account.setGlobalPrivacySettings setglobalprivacysettings42 = setglobalprivacysettings4;
-                                    TLRPC.GlobalPrivacySettings globalPrivacySettings722 = globalPrivacySettings72;
-                                    PrivacyControlActivity privacyControlActivity22 = privacyControlActivity2;
-                                    switch (b102) {
-                                        case 0:
-                                            boolean z = setglobalprivacysettings42.settings.hide_read_marks;
-                                            privacyControlActivity22.f53427C0 = z;
-                                            globalPrivacySettings722.hide_read_marks = z;
-                                            if (atomicInteger32.decrementAndGet() == 0) {
-                                                privacyControlActivity22.m19907B0();
-                                                break;
-                                            }
-                                            break;
-                                        default:
-                                            if (globalPrivacySettings722.display_gifts_button != setglobalprivacysettings42.settings.display_gifts_button && (m5277Y1 = privacyControlActivity22.getMessagesController().m5277Y1(privacyControlActivity22.getUserConfig().m6219e())) != null) {
-                                                m5277Y1.display_gifts_button = setglobalprivacysettings42.settings.display_gifts_button;
-                                                privacyControlActivity22.getMessagesStorage().m24482m2(m5277Y1, false);
-                                            }
-                                            boolean z2 = setglobalprivacysettings42.settings.display_gifts_button;
-                                            privacyControlActivity22.f53430E0 = z2;
-                                            globalPrivacySettings722.display_gifts_button = z2;
-                                            TLRPC.DisallowedGiftsSettings disallowedGiftsSettings2 = globalPrivacySettings722.disallowed_stargifts;
-                                            if (disallowedGiftsSettings2 == null) {
-                                                disallowedGiftsSettings2 = new TLRPC.DisallowedGiftsSettings();
-                                                globalPrivacySettings722.disallowed_stargifts = disallowedGiftsSettings2;
-                                            }
-                                            TLRPC.DisallowedGiftsSettings disallowedGiftsSettings22 = setglobalprivacysettings42.settings.disallowed_stargifts;
-                                            if (disallowedGiftsSettings22 != null) {
-                                                globalPrivacySettings722.flags |= 64;
-                                                boolean z3 = disallowedGiftsSettings22.disallow_unlimited_stargifts;
-                                                disallowedGiftsSettings2.disallow_unlimited_stargifts = z3;
-                                                privacyControlActivity22.f53434G0 = !z3;
-                                                boolean z4 = disallowedGiftsSettings22.disallow_limited_stargifts;
-                                                disallowedGiftsSettings2.disallow_limited_stargifts = z4;
-                                                privacyControlActivity22.f53438I0 = !z4;
-                                                boolean z5 = disallowedGiftsSettings22.disallow_unique_stargifts;
-                                                disallowedGiftsSettings2.disallow_unique_stargifts = z5;
-                                                privacyControlActivity22.f53442K0 = !z5;
-                                                boolean z6 = disallowedGiftsSettings22.disallow_stargifts_from_channels;
-                                                disallowedGiftsSettings2.disallow_stargifts_from_channels = z6;
-                                                privacyControlActivity22.f53446M0 = !z6;
-                                                boolean z7 = disallowedGiftsSettings22.disallow_premium_gifts;
-                                                disallowedGiftsSettings2.disallow_premium_gifts = z7;
-                                                privacyControlActivity22.f53450O0 = !z7;
-                                            }
-                                            if (atomicInteger32.decrementAndGet() == 0) {
-                                                privacyControlActivity22.m19907B0();
-                                                break;
-                                            }
-                                            break;
-                                    }
-                                }
-                            });
-                            break;
-                    }
-                }
-            });
-        }
-        if (atomicInteger.get() > 0) {
-            this.f53466b.m29548b(true);
-        }
+    @Override // p000.um5
+    /* renamed from: b0 */
+    public final void mo767b0() {
     }
 
-    @Override // p000.kk5
-    /* renamed from: y */
-    public final boolean mo7682y() {
-        return false;
-    }
-
-    /* renamed from: y0 */
-    public final boolean m19924y0() {
-        return (this.f53444L0 || this.f53436H0 || this.f53440J0) ? false : true;
-    }
-
-    /* renamed from: z0 */
-    public final boolean m19925z0(boolean z) {
-        if (!this.f53466b.f80575x.f34298f) {
-            return true;
-        }
-        byte b = 0;
-        if (z) {
-            AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(getParentActivity());
-            String m24195M0 = s76.m24195M0(2131743256, null);
-            DialogC1536sd dialogC1536sd = alertDialog$Builder.f50649a;
-            dialogC1536sd.f66220S = m24195M0;
-            dialogC1536sd.f66224U = s76.m24195M0(2131746447, null);
-            alertDialog$Builder.m18800j(s76.m24195M0(2131754201, null), new xk8(this, b));
-            alertDialog$Builder.m18797g(s76.m24195M0(2131747255, null), new xk8(this, (byte) 2));
-            showDialog(dialogC1536sd);
-        }
-        return false;
-    }
-
-    @Override // p000.kk5
-    /* renamed from: I */
-    public final void mo7670I(float f) {
-    }
-
-    @Override // p000.kk5
-    /* renamed from: U */
-    public final void mo7672U() {
-    }
-
-    @Override // p000.kk5
+    @Override // p000.um5
     /* renamed from: N */
-    public final void mo7671N(boolean z, boolean z2) {
+    public final void mo765N(float f) {
+    }
+
+    @Override // p000.um5
+    /* renamed from: V */
+    public final void mo766V(boolean z, boolean z2) {
     }
 
     public PrivacyControlActivity(int i) {

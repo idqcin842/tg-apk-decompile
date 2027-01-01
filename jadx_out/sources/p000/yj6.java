@@ -1,35 +1,19 @@
 package p000;
 
-import org.telegram.messenger.AbstractApplicationC1159a;
+import android.graphics.Matrix;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class yj6 implements Runnable {
-
+public interface yj6 extends mx4 {
     /* renamed from: a */
-    public final /* synthetic */ byte f87463a;
+    Matrix mo2012a();
 
     /* renamed from: b */
-    public final /* synthetic */ String f87464b;
+    float[] mo2013b(long j);
 
     /* renamed from: c */
-    public final /* synthetic */ float f87465c;
+    int mo2014c();
 
-    public /* synthetic */ yj6(String str, float f, byte b) {
-        this.f87463a = b;
-        this.f87464b = str;
-        this.f87465c = f;
-    }
-
-    @Override // java.lang.Runnable
-    public final void run() {
-        switch (this.f87463a) {
-            case 0:
-                AbstractApplicationC1159a.f50188b.getSharedPreferences("media_saved_pos", 0).edit().putFloat(this.f87464b, this.f87465c).commit();
-                break;
-            default:
-                AbstractApplicationC1159a.f50188b.getSharedPreferences("media_saved_pos", 0).edit().putFloat(this.f87464b, this.f87465c).commit();
-                break;
-        }
-    }
+    /* renamed from: e */
+    rja mo2016e(int i, int i2);
 }

@@ -3,10 +3,10 @@ package androidx.car.app.model;
 import androidx.car.app.model.CarText;
 import java.util.Iterator;
 import java.util.List;
-import p000.w91;
+import p000.ja1;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class SectionedItemList {
     private final CarText mHeader;
@@ -20,12 +20,12 @@ public final class SectionedItemList {
     public static SectionedItemList create(ItemList itemList, CharSequence charSequence) {
         Objects.requireNonNull(charSequence);
         CarText create = CarText.create(charSequence);
-        w91 w91Var = w91.f79909b;
-        w91Var.getClass();
-        w91Var.m29381a(create.getSpans());
+        ja1 ja1Var = ja1.f33703b;
+        ja1Var.getClass();
+        ja1Var.m13038a(create.getSpans());
         Iterator<List<CarText.SpanWrapper>> it = create.getSpansForVariants().iterator();
         while (it.hasNext()) {
-            w91Var.m29381a(it.next());
+            ja1Var.m13038a(it.next());
         }
         Objects.requireNonNull(itemList);
         return new SectionedItemList(itemList, create);

@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/WearReplyReceiver;
 .super Landroid/content/BroadcastReceiver;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -20,7 +20,7 @@
     return-void
 .end method
 
-.method public static a(Li5;Ljava/lang/CharSequence;JJI[I)V
+.method public static a(Lh5;Ljava/lang/CharSequence;JJI[I)V
     .locals 20
 
     .line 1
@@ -40,7 +40,7 @@
 
     .line 8
     .line 9
-    iget v0, v0, Li5;->a:I
+    iget v0, v0, Lh5;->a:I
 
     .line 10
     .line 11
@@ -75,7 +75,7 @@
 
     .line 25
     .line 26
-    invoke-static {v0}, Ld97;->s1(I)Ld97;
+    invoke-static {v0}, Lra7;->w1(I)Lra7;
 
     .line 27
     .line 28
@@ -83,7 +83,7 @@
     move-result-object v9
 
     .line 30
-    invoke-virtual {v9, v1, v2}, Ld97;->y1(J)Lorg/telegram/tgnet/TLRPC$Peer;
+    invoke-virtual {v9, v1, v2}, Lra7;->C1(J)Lu6c;
 
     .line 31
     .line 32
@@ -91,15 +91,15 @@
     move-result-object v9
 
     .line 34
-    iput-object v9, v8, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iput-object v9, v8, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lu6c;
 
     .line 35
     .line 36
-    new-instance v9, Lw07;
+    new-instance v9, Lh27;
 
     .line 37
     .line 38
-    invoke-direct {v9, v0, v8, v6, v6}, Lw07;-><init>(ILorg/telegram/tgnet/TLRPC$Message;ZZ)V
+    invoke-direct {v9, v0, v8, v6, v6}, Lh27;-><init>(ILorg/telegram/tgnet/TLRPC$Message;ZZ)V
 
     .line 39
     .line 40
@@ -144,7 +144,7 @@
 
     .line 58
     .line 59
-    invoke-static {v0}, Ld97;->s1(I)Ld97;
+    invoke-static {v0}, Lra7;->w1(I)Lra7;
 
     .line 60
     .line 61
@@ -152,7 +152,7 @@
     move-result-object v8
 
     .line 63
-    invoke-virtual {v8, v1, v2}, Ld97;->y1(J)Lorg/telegram/tgnet/TLRPC$Peer;
+    invoke-virtual {v8, v1, v2}, Lra7;->C1(J)Lu6c;
 
     .line 64
     .line 65
@@ -160,32 +160,32 @@
     move-result-object v8
 
     .line 67
-    iput-object v8, v7, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iput-object v8, v7, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lu6c;
 
     .line 68
     .line 69
-    new-instance v8, Lorg/telegram/tgnet/TLRPC$TL_messageActionTopicCreate;
+    new-instance v8, Lq3c;
 
     .line 70
     .line 71
-    invoke-direct {v8}, Lorg/telegram/tgnet/TLRPC$TL_messageActionTopicCreate;-><init>()V
+    invoke-direct {v8}, Lzzb;-><init>()V
 
     .line 72
     .line 73
     .line 74
-    iput-object v8, v7, Lorg/telegram/tgnet/TLRPC$Message;->action:Lorg/telegram/tgnet/TLRPC$MessageAction;
+    iput-object v8, v7, Lorg/telegram/tgnet/TLRPC$Message;->action:Lzzb;
 
     .line 75
     .line 76
-    iput-object v5, v8, Lorg/telegram/tgnet/TLRPC$MessageAction;->title:Ljava/lang/String;
+    iput-object v5, v8, Lzzb;->title:Ljava/lang/String;
 
     .line 77
     .line 78
-    new-instance v5, Lw07;
+    new-instance v5, Lh27;
 
     .line 79
     .line 80
-    invoke-direct {v5, v0, v7, v6, v6}, Lw07;-><init>(ILorg/telegram/tgnet/TLRPC$Message;ZZ)V
+    invoke-direct {v5, v0, v7, v6, v6}, Lh27;-><init>(ILorg/telegram/tgnet/TLRPC$Message;ZZ)V
 
     .line 81
     .line 82
@@ -194,7 +194,7 @@
 
     .line 84
     :cond_1
-    invoke-static {v0}, Lh5a;->B(I)Lh5a;
+    invoke-static {v0}, Lh6a;->B(I)Lh6a;
 
     .line 85
     .line 86
@@ -277,7 +277,7 @@
 
     .line 116
     .line 117
-    invoke-static/range {v0 .. v14}, Lf5a;->b(Ljava/lang/String;JLw07;Lw07;Lorg/telegram/tgnet/TLRPC$WebPage;ZLjava/util/ArrayList;Lorg/telegram/tgnet/TLRPC$ReplyMarkup;Ljava/util/HashMap;ZIILs07;Z)Lf5a;
+    invoke-static/range {v0 .. v14}, Lf6a;->c(Ljava/lang/String;JLh27;Lh27;Lbrc;ZLjava/util/ArrayList;Lorg/telegram/tgnet/TLRPC$ReplyMarkup;Ljava/util/HashMap;ZIILd27;Z)Lf6a;
 
     .line 118
     .line 119
@@ -285,7 +285,7 @@
     move-result-object v0
 
     .line 121
-    invoke-virtual {v15, v0}, Lh5a;->q0(Lf5a;)V
+    invoke-virtual {v15, v0}, Lh6a;->q0(Lf6a;)V
 
     .line 122
     .line 123
@@ -336,7 +336,7 @@
     const/4 v4, 0x1
 
     .line 145
-    invoke-static {v3, v6, v4, v2}, Lxf4;->g(IIILjava/util/ArrayList;)I
+    invoke-static {v3, v6, v4, v2}, Lfk6;->g(IIILjava/util/ArrayList;)I
 
     .line 146
     .line 147
@@ -348,7 +348,7 @@
 
     .line 150
     :cond_2
-    invoke-static/range {v19 .. v19}, Lsb7;->a0(I)Lsb7;
+    invoke-static/range {v19 .. v19}, Lhd7;->b0(I)Lhd7;
 
     .line 151
     .line 152
@@ -368,11 +368,11 @@
 
     .line 159
     .line 160
-    iget-object v6, v1, Lsb7;->a:Lhk3;
+    iget-object v6, v1, Lhd7;->a:Lwl3;
 
     .line 161
     .line 162
-    new-instance v0, Lab7;
+    new-instance v0, Loc7;
 
     .line 163
     .line 164
@@ -383,12 +383,12 @@
 
     .line 166
     .line 167
-    invoke-direct/range {v0 .. v5}, Lab7;-><init>(Lsb7;Ljava/util/ArrayList;JB)V
+    invoke-direct/range {v0 .. v5}, Loc7;-><init>(Lhd7;Ljava/util/ArrayList;JB)V
 
     .line 168
     .line 169
     .line 170
-    invoke-virtual {v6, v0}, Lhk3;->b(Ljava/lang/Runnable;)V
+    invoke-virtual {v6, v0}, Lwl3;->b(Ljava/lang/Runnable;)V
 
     .line 171
     .line 172
@@ -398,7 +398,7 @@
 
     .line 174
     .line 175
-    invoke-static/range {v19 .. v19}, Ld97;->s1(I)Ld97;
+    invoke-static/range {v19 .. v19}, Lra7;->w1(I)Lra7;
 
     .line 176
     .line 177
@@ -437,7 +437,7 @@
 
     .line 191
     .line 192
-    invoke-virtual/range {v0 .. v11}, Ld97;->r3(JIIIZJIZI)V
+    invoke-virtual/range {v0 .. v11}, Lra7;->w3(JIIIZJIZI)V
 
     .line 193
     .line 194
@@ -572,7 +572,7 @@
 
     .line 60
     .line 61
-    invoke-static {p1}, Le7c;->q(I)Z
+    invoke-static {p1}, Lsue;->q(I)Z
 
     .line 62
     .line 63
@@ -584,7 +584,7 @@
 
     .line 66
     .line 67
-    invoke-static {p1}, Li5;->a(I)Li5;
+    invoke-static {p1}, Lh5;->a(I)Lh5;
 
     .line 68
     .line 69
@@ -592,7 +592,7 @@
     move-result-object v3
 
     .line 71
-    invoke-static {v4, v5}, Lib3;->D(J)Z
+    invoke-static {v4, v5}, Luc3;->D(J)Z
 
     .line 72
     .line 73
@@ -604,11 +604,11 @@
 
     .line 76
     .line 77
-    iget p1, v3, Li5;->a:I
+    iget p1, v3, Lh5;->a:I
 
     .line 78
     .line 79
-    invoke-static {p1}, Ld97;->s1(I)Ld97;
+    invoke-static {p1}, Lra7;->w1(I)Lra7;
 
     .line 80
     .line 81
@@ -624,7 +624,7 @@
     move-result-object p2
 
     .line 87
-    invoke-virtual {p1, p2}, Ld97;->X1(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$User;
+    invoke-virtual {p1, p2}, Lra7;->b2(Ljava/lang/Long;)Lioc;
 
     .line 88
     .line 89
@@ -636,11 +636,11 @@
 
     .line 92
     .line 93
-    sget-object p1, Lorg/telegram/messenger/Utilities;->e:Lhk3;
+    sget-object p1, Lorg/telegram/messenger/Utilities;->e:Lwl3;
 
     .line 94
     .line 95
-    new-instance v1, Litc;
+    new-instance v1, Lnif;
 
     .line 96
     .line 97
@@ -650,12 +650,12 @@
     move-object v2, p0
 
     .line 99
-    invoke-direct/range {v1 .. v11}, Litc;-><init>(Lorg/telegram/messenger/WearReplyReceiver;Li5;JLjava/lang/CharSequence;JI[IB)V
+    invoke-direct/range {v1 .. v11}, Lnif;-><init>(Lorg/telegram/messenger/WearReplyReceiver;Lh5;JLjava/lang/CharSequence;JI[IB)V
 
     .line 100
     .line 101
     .line 102
-    invoke-virtual {p1, v1}, Lhk3;->b(Ljava/lang/Runnable;)V
+    invoke-virtual {p1, v1}, Lwl3;->b(Ljava/lang/Runnable;)V
 
     .line 103
     .line 104
@@ -667,7 +667,7 @@
     move-object v2, p0
 
     .line 107
-    invoke-static {v4, v5}, Lib3;->y(J)Z
+    invoke-static {v4, v5}, Luc3;->y(J)Z
 
     .line 108
     .line 109
@@ -679,11 +679,11 @@
 
     .line 112
     .line 113
-    iget p0, v3, Li5;->a:I
+    iget p0, v3, Lh5;->a:I
 
     .line 114
     .line 115
-    invoke-static {p0}, Ld97;->s1(I)Ld97;
+    invoke-static {p0}, Lra7;->w1(I)Lra7;
 
     .line 116
     .line 117
@@ -702,7 +702,7 @@
     move-result-object p1
 
     .line 124
-    invoke-virtual {p0, p1}, Ld97;->M0(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$Chat;
+    invoke-virtual {p0, p1}, Lra7;->O0(Ljava/lang/Long;)Lkjb;
 
     .line 125
     .line 126
@@ -714,23 +714,23 @@
 
     .line 129
     .line 130
-    sget-object p0, Lorg/telegram/messenger/Utilities;->e:Lhk3;
+    sget-object p0, Lorg/telegram/messenger/Utilities;->e:Lwl3;
 
     .line 131
     .line 132
-    new-instance v1, Litc;
+    new-instance v1, Lnif;
 
     .line 133
     .line 134
     const/4 v11, 0x1
 
     .line 135
-    invoke-direct/range {v1 .. v11}, Litc;-><init>(Lorg/telegram/messenger/WearReplyReceiver;Li5;JLjava/lang/CharSequence;JI[IB)V
+    invoke-direct/range {v1 .. v11}, Lnif;-><init>(Lorg/telegram/messenger/WearReplyReceiver;Lh5;JLjava/lang/CharSequence;JI[IB)V
 
     .line 136
     .line 137
     .line 138
-    invoke-virtual {p0, v1}, Lhk3;->b(Ljava/lang/Runnable;)V
+    invoke-virtual {p0, v1}, Lwl3;->b(Ljava/lang/Runnable;)V
 
     .line 139
     .line 140
@@ -757,7 +757,7 @@
     move-object v8, v10
 
     .line 148
-    invoke-static/range {v1 .. v8}, Lorg/telegram/messenger/WearReplyReceiver;->a(Li5;Ljava/lang/CharSequence;JJI[I)V
+    invoke-static/range {v1 .. v8}, Lorg/telegram/messenger/WearReplyReceiver;->a(Lh5;Ljava/lang/CharSequence;JJI[I)V
 
     .line 149
     .line 150

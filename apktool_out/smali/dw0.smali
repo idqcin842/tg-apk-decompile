@@ -1,523 +1,443 @@
-.class public final synthetic Ldw0;
+.class public abstract Ldw0;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Low0;
-.implements Lfp3;
-.implements Lyq2;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# instance fields
-.field public final synthetic a:B
+# static fields
+.field public static final a:[I
 
-.field public final synthetic b:Ljava/lang/Object;
+.field public static final b:[I
 
-.field public final synthetic c:I
+.field public static final c:[I
 
-.field public final synthetic d:I
+.field public static final d:[I
 
-.field public final synthetic e:Ljava/lang/Object;
+.field public static final e:[I
+
+.field public static final f:[I
+
+.field public static final g:[I
+
+.field public static final h:[I
+
+.field public static final i:[I
+
+.field public static final j:[I
+
+.field public static final k:[I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lgp3;IILw42;)V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    const/4 v0, 0x2
-
-    .line 2
-    iput-byte v0, p0, Ldw0;->a:B
-
-    .line 3
-    .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 5
-    .line 6
-    .line 7
-    iput-object p1, p0, Ldw0;->b:Ljava/lang/Object;
-
-    .line 8
-    .line 9
-    iput p2, p0, Ldw0;->c:I
-
-    .line 10
-    .line 11
-    iput p3, p0, Ldw0;->d:I
-
-    .line 12
-    .line 13
-    iput-object p4, p0, Ldw0;->e:Ljava/lang/Object;
-
-    .line 14
-    .line 15
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Lrv6;Landroid/view/Surface;II)V
-    .locals 1
-
-    .line 17
-    const/4 v0, 0x3
-
-    iput-byte v0, p0, Ldw0;->a:B
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Ldw0;->b:Ljava/lang/Object;
-
-    iput-object p2, p0, Ldw0;->e:Ljava/lang/Object;
-
-    iput p3, p0, Ldw0;->c:I
-
-    iput p4, p0, Ldw0;->d:I
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Lww0;ILjava/lang/Object;IB)V
-    .locals 0
-
-    .line 16
-    iput-byte p5, p0, Ldw0;->a:B
-
-    iput-object p1, p0, Ldw0;->b:Ljava/lang/Object;
-
-    iput p2, p0, Ldw0;->c:I
-
-    iput-object p3, p0, Ldw0;->e:Ljava/lang/Object;
-
-    iput p4, p0, Ldw0;->d:I
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a(Ljava/lang/String;)V
-    .locals 11
-
-    .line 1
-    iget-object v0, p0, Ldw0;->b:Ljava/lang/Object;
+    const/16 v0, 0x9
 
     .line 2
     .line 3
-    check-cast v0, Lgp3;
+    new-array v0, v0, [I
 
     .line 4
     .line 5
-    iget-object v1, p0, Ldw0;->e:Ljava/lang/Object;
+    fill-array-data v0, :array_0
 
     .line 6
     .line 7
-    check-cast v1, Lw42;
-
     .line 8
-    .line 9
-    invoke-virtual {v0}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
+    sput-object v0, Ldw0;->a:[I
 
+    .line 9
     .line 10
+    const/16 v0, 0x8
+
     .line 11
     .line 12
-    move-result-object v2
+    new-array v1, v0, [I
 
     .line 13
-    const-class v3, Landroid/text/style/CharacterStyle;
-
     .line 14
-    .line 15
-    iget v4, p0, Ldw0;->c:I
+    fill-array-data v1, :array_1
 
+    .line 15
     .line 16
     .line 17
-    iget p0, p0, Ldw0;->d:I
+    sput-object v1, Ldw0;->b:[I
 
     .line 18
     .line 19
-    invoke-interface {v2, v4, p0, v3}, Landroid/text/Spanned;->getSpans(IILjava/lang/Class;)[Ljava/lang/Object;
+    const/16 v1, 0xe
 
     .line 20
     .line 21
-    .line 22
-    move-result-object v3
+    new-array v1, v1, [I
 
+    .line 22
     .line 23
-    check-cast v3, [Landroid/text/style/CharacterStyle;
+    fill-array-data v1, :array_2
 
     .line 24
     .line 25
-    const/16 v5, 0x21
-
     .line 26
+    sput-object v1, Ldw0;->c:[I
+
     .line 27
-    if-eqz v3, :cond_2
-
     .line 28
+    const v1, 0x1010003
+
     .line 29
-    array-length v6, v3
-
     .line 30
-    if-lez v6, :cond_2
-
     .line 31
+    const v2, 0x1010405
+
     .line 32
-    array-length v6, v3
-
     .line 33
-    const/4 v7, 0x0
-
     .line 34
-    :goto_0
-    if-ge v7, v6, :cond_2
+    const v3, 0x101051e
 
     .line 35
     .line 36
-    aget-object v8, v3, v7
-
     .line 37
-    .line 38
-    instance-of v9, v8, Lnm;
+    filled-new-array {v1, v2, v3}, [I
 
+    .line 38
     .line 39
     .line 40
-    if-nez v9, :cond_1
+    move-result-object v3
 
     .line 41
+    sput-object v3, Ldw0;->d:[I
+
     .line 42
-    instance-of v9, v8, Lwy8;
-
     .line 43
-    .line 44
-    if-nez v9, :cond_1
+    const v3, 0x1010199
 
+    .line 44
     .line 45
     .line 46
-    invoke-interface {v2, v8}, Landroid/text/Spanned;->getSpanStart(Ljava/lang/Object;)I
+    filled-new-array {v3}, [I
 
     .line 47
     .line 48
     .line 49
-    move-result v9
+    move-result-object v3
 
     .line 50
-    invoke-interface {v2, v8}, Landroid/text/Spanned;->getSpanEnd(Ljava/lang/Object;)I
+    sput-object v3, Ldw0;->e:[I
 
     .line 51
     .line 52
+    const v3, 0x10101cd
+
     .line 53
-    move-result v10
-
     .line 54
-    invoke-interface {v2, v8}, Landroid/text/Spannable;->removeSpan(Ljava/lang/Object;)V
-
     .line 55
+    filled-new-array {v1, v3}, [I
+
     .line 56
     .line 57
-    if-ge v9, v4, :cond_0
-
     .line 58
+    move-result-object v1
+
     .line 59
-    invoke-interface {v2, v8, v9, v4, v5}, Landroid/text/Spannable;->setSpan(Ljava/lang/Object;III)V
+    sput-object v1, Ldw0;->f:[I
 
     .line 60
     .line 61
+    new-array v0, v0, [I
+
     .line 62
-    :cond_0
-    if-le v10, p0, :cond_1
-
     .line 63
-    .line 64
-    invoke-interface {v2, v8, p0, v10, v5}, Landroid/text/Spannable;->setSpan(Ljava/lang/Object;III)V
+    fill-array-data v0, :array_3
 
+    .line 64
     .line 65
     .line 66
+    sput-object v0, Ldw0;->g:[I
+
     .line 67
-    :cond_1
-    add-int/lit8 v7, v7, 0x1
-
     .line 68
+    const v0, 0x10102e2
+
     .line 69
-    goto :goto_0
-
     .line 70
-    :cond_2
-    :try_start_0
-    invoke-virtual {v0, p1}, Lgp3;->C(Ljava/lang/String;)Lm4c;
-
     .line 71
+    filled-new-array {v0}, [I
+
     .line 72
     .line 73
-    move-result-object p1
-
     .line 74
-    invoke-interface {v2, p1, v4, p0, v5}, Landroid/text/Spannable;->setSpan(Ljava/lang/Object;III)V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    move-result-object v0
 
     .line 75
+    sput-object v0, Ldw0;->h:[I
+
     .line 76
     .line 77
-    :catch_0
-    iget-object p0, v0, Lgp3;->U1:Lep3;
+    const v0, 0x10102de
 
     .line 78
     .line 79
-    if-eqz p0, :cond_3
-
     .line 80
-    .line 81
-    invoke-interface {p0}, Lep3;->o()V
+    const v1, 0x10102df
 
+    .line 81
     .line 82
     .line 83
-    .line 84
-    :cond_3
-    if-eqz v1, :cond_4
+    const v3, 0x10102e0
 
+    .line 84
     .line 85
     .line 86
-    invoke-virtual {v1}, Lw42;->run()V
+    const v4, 0x10102e1
 
     .line 87
     .line 88
     .line 89
-    :cond_4
+    filled-new-array {v0, v1, v3, v4}, [I
+
+    .line 90
+    .line 91
+    .line 92
+    move-result-object v0
+
+    .line 93
+    sput-object v0, Ldw0;->i:[I
+
+    .line 94
+    .line 95
+    const v0, 0x1010024
+
+    .line 96
+    .line 97
+    .line 98
+    const v1, 0x10104d8
+
+    .line 99
+    .line 100
+    .line 101
+    const v5, 0x1010141
+
+    .line 102
+    .line 103
+    .line 104
+    filled-new-array {v0, v5, v3, v1}, [I
+
+    .line 105
+    .line 106
+    .line 107
+    move-result-object v0
+
+    .line 108
+    sput-object v0, Ldw0;->j:[I
+
+    .line 109
+    .line 110
+    const v0, 0x1010474
+
+    .line 111
+    .line 112
+    .line 113
+    const v1, 0x1010475
+
+    .line 114
+    .line 115
+    .line 116
+    filled-new-array {v4, v2, v0, v1}, [I
+
+    .line 117
+    .line 118
+    .line 119
+    move-result-object v0
+
+    .line 120
+    sput-object v0, Ldw0;->k:[I
+
+    .line 121
+    .line 122
     return-void
+
+    .line 123
+    :array_0
+    .array-data 4
+        0x1010003
+        0x1010121
+        0x1010155
+        0x1010159
+        0x101031f
+        0x10103ea
+        0x10103fb
+        0x1010402
+        0x1010403
+    .end array-data
+
+    .line 124
+    .line 125
+    .line 126
+    .line 127
+    .line 128
+    .line 129
+    .line 130
+    .line 131
+    .line 132
+    .line 133
+    .line 134
+    .line 135
+    .line 136
+    .line 137
+    .line 138
+    .line 139
+    .line 140
+    .line 141
+    .line 142
+    .line 143
+    .line 144
+    .line 145
+    :array_1
+    .array-data 4
+        0x1010003
+        0x10101b5
+        0x10101b6
+        0x1010324
+        0x1010325
+        0x1010326
+        0x101045a
+        0x101045b
+    .end array-data
+
+    .line 146
+    .line 147
+    .line 148
+    .line 149
+    .line 150
+    .line 151
+    .line 152
+    .line 153
+    .line 154
+    .line 155
+    .line 156
+    .line 157
+    .line 158
+    .line 159
+    .line 160
+    .line 161
+    .line 162
+    .line 163
+    .line 164
+    .line 165
+    :array_2
+    .array-data 4
+        0x1010003
+        0x1010404
+        0x1010405
+        0x1010406
+        0x1010407
+        0x1010408
+        0x1010409
+        0x101040a
+        0x101040b
+        0x101040c
+        0x101040d
+        0x10104cb
+        0x10104cc
+        0x101051e
+    .end array-data
+
+    .line 166
+    .line 167
+    .line 168
+    .line 169
+    .line 170
+    .line 171
+    .line 172
+    .line 173
+    .line 174
+    .line 175
+    .line 176
+    .line 177
+    .line 178
+    .line 179
+    .line 180
+    .line 181
+    .line 182
+    .line 183
+    .line 184
+    .line 185
+    .line 186
+    .line 187
+    .line 188
+    .line 189
+    .line 190
+    .line 191
+    :array_3
+    .array-data 4
+        0x1010141
+        0x1010198
+        0x10101be
+        0x10101bf
+        0x10101c0
+        0x10102de
+        0x10102df
+        0x10102e0
+    .end array-data
 .end method
 
-.method public final accept(Ljava/lang/Object;)V
-    .locals 4
+.method public static a(Ljava/lang/Class;Ljava/lang/reflect/InvocationHandler;)Ljava/lang/Object;
+    .locals 3
 
     .line 1
-    iget-object v0, p0, Ldw0;->b:Ljava/lang/Object;
+    if-nez p1, :cond_0
 
     .line 2
     .line 3
-    check-cast v0, Lrv6;
-
-    .line 4
-    .line 5
-    iget-object v1, p0, Ldw0;->e:Ljava/lang/Object;
-
-    .line 6
-    .line 7
-    check-cast v1, Landroid/view/Surface;
-
-    .line 8
-    .line 9
-    check-cast p1, Lke8;
-
-    .line 10
-    .line 11
-    iget-object v2, v0, Lrv6;->a:Ljava/lang/ref/WeakReference;
-
-    .line 12
-    .line 13
-    invoke-virtual {v2}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object v2
-
-    .line 17
-    check-cast v2, Lxt6;
-
-    .line 18
-    .line 19
-    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 20
-    .line 21
-    .line 22
-    if-nez v1, :cond_0
-
-    .line 23
-    .line 24
     const/4 p0, 0x0
 
-    .line 25
-    invoke-virtual {p1, p0}, Lke8;->Q(Landroid/view/SurfaceHolder;)V
-
-    .line 26
-    .line 27
-    .line 28
-    iput-object p0, v0, Lrv6;->n:Lpv6;
-
-    .line 29
-    .line 30
-    return-void
-
-    .line 31
-    :cond_0
-    new-instance v2, Lpv6;
-
-    .line 32
-    .line 33
-    iget v3, p0, Ldw0;->c:I
-
-    .line 34
-    .line 35
-    iget p0, p0, Ldw0;->d:I
-
-    .line 36
-    .line 37
-    invoke-direct {v2, v1, v3, p0}, Lpv6;-><init>(Landroid/view/Surface;II)V
-
-    .line 38
-    .line 39
-    .line 40
-    iput-object v2, v0, Lrv6;->n:Lpv6;
-
-    .line 41
-    .line 42
-    invoke-virtual {p1, v2}, Lke8;->Q(Landroid/view/SurfaceHolder;)V
-
-    .line 43
-    .line 44
-    .line 45
-    return-void
-.end method
-
-.method public final b(Lnw0;)V
-    .locals 13
-
-    .line 1
-    iget-byte v0, p0, Ldw0;->a:B
-
-    .line 2
-    .line 3
-    const-wide/16 v1, 0x0
-
     .line 4
+    return-object p0
+
     .line 5
-    iget-object v3, p0, Ldw0;->e:Ljava/lang/Object;
+    :cond_0
+    const-class v0, Ldw0;
 
     .line 6
     .line 7
-    iget-object v4, p0, Ldw0;->b:Ljava/lang/Object;
+    invoke-virtual {v0}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
 
     .line 8
     .line 9
-    packed-switch v0, :pswitch_data_0
-
     .line 10
+    move-result-object v0
+
     .line 11
+    const/4 v1, 0x1
+
     .line 12
-    move-object v6, v4
+    new-array v1, v1, [Ljava/lang/Class;
 
     .line 13
-    check-cast v6, Lww0;
-
     .line 14
+    const/4 v2, 0x0
+
     .line 15
-    move-object v8, v3
+    aput-object p0, v1, v2
 
     .line 16
-    check-cast v8, Lrw0;
-
     .line 17
-    .line 18
-    iget-object v0, v6, Lww0;->a:Llw0;
+    invoke-static {v0, v1, p1}, Ljava/lang/reflect/Proxy;->newProxyInstance(Ljava/lang/ClassLoader;[Ljava/lang/Class;Ljava/lang/reflect/InvocationHandler;)Ljava/lang/Object;
 
+    .line 18
     .line 19
     .line 20
-    new-instance v5, Lgw0;
+    move-result-object p1
 
     .line 21
+    invoke-virtual {p0, p1}, Ljava/lang/Class;->cast(Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 22
-    const/4 v11, 0x0
-
     .line 23
-    iget v7, p0, Ldw0;->c:I
-
     .line 24
+    move-result-object p0
+
     .line 25
-    iget v9, p0, Ldw0;->d:I
-
-    .line 26
-    .line 27
-    move-object v10, p1
-
-    .line 28
-    invoke-direct/range {v5 .. v11}, Lgw0;-><init>(Lww0;ILjava/lang/Object;ILnw0;B)V
-
-    .line 29
-    .line 30
-    .line 31
-    invoke-interface {v0, v5, v1, v2}, Llw0;->j(Ljava/lang/Runnable;J)Lkw0;
-
-    .line 32
-    .line 33
-    .line 34
-    return-void
-
-    .line 35
-    :pswitch_0
-    move-object v10, p1
-
-    .line 36
-    move-object v7, v4
-
-    .line 37
-    check-cast v7, Lww0;
-
-    .line 38
-    .line 39
-    move-object v9, v3
-
-    .line 40
-    check-cast v9, Lmw0;
-
-    .line 41
-    .line 42
-    iget-object p1, v7, Lww0;->a:Llw0;
-
-    .line 43
-    .line 44
-    new-instance v6, Lgw0;
-
-    .line 45
-    .line 46
-    const/4 v12, 0x1
-
-    .line 47
-    iget v8, p0, Ldw0;->c:I
-
-    .line 48
-    .line 49
-    iget p0, p0, Ldw0;->d:I
-
-    .line 50
-    .line 51
-    move-object v11, v10
-
-    .line 52
-    move v10, p0
-
-    .line 53
-    invoke-direct/range {v6 .. v12}, Lgw0;-><init>(Lww0;ILjava/lang/Object;ILnw0;B)V
-
-    .line 54
-    .line 55
-    .line 56
-    invoke-interface {p1, v6, v1, v2}, Llw0;->j(Ljava/lang/Runnable;J)Lkw0;
-
-    .line 57
-    .line 58
-    .line 59
-    return-void
-
-    .line 60
-    nop
-
-    .line 61
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-object p0
 .end method

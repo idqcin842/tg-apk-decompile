@@ -7,84 +7,84 @@ import android.os.Parcelable;
 import android.text.TextUtils;
 import java.util.ArrayList;
 import java.util.List;
-import p000.jt6;
-import p000.ld8;
-import p000.md8;
-import p000.ot6;
-import p000.ws6;
+import p000.cf8;
+import p000.df8;
+import p000.dv6;
+import p000.fk6;
+import p000.iv6;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class PlaybackStateCompat implements Parcelable {
-    public static final Parcelable.Creator<PlaybackStateCompat> CREATOR = new jt6((byte) 10);
+    public static final Parcelable.Creator<PlaybackStateCompat> CREATOR = new dv6((byte) 10);
 
     /* renamed from: a */
-    public final int f2485a;
+    public final int f2161a;
 
     /* renamed from: b */
-    public final long f2486b;
+    public final long f2162b;
 
     /* renamed from: c */
-    public final long f2487c;
+    public final long f2163c;
 
     /* renamed from: d */
-    public final float f2488d;
+    public final float f2164d;
 
     /* renamed from: e */
-    public final long f2489e;
+    public final long f2165e;
 
     /* renamed from: f */
-    public final int f2490f;
+    public final int f2166f;
 
     /* renamed from: h */
-    public final CharSequence f2491h;
+    public final CharSequence f2167h;
 
     /* renamed from: n */
-    public final long f2492n;
+    public final long f2168n;
 
     /* renamed from: r */
-    public final ArrayList f2493r;
+    public final ArrayList f2169r;
 
     /* renamed from: s */
-    public final long f2494s;
+    public final long f2170s;
 
     /* renamed from: w */
-    public final Bundle f2495w;
+    public final Bundle f2171w;
 
     /* renamed from: x */
-    public PlaybackState f2496x;
+    public PlaybackState f2172x;
 
     public PlaybackStateCompat(Parcel parcel) {
-        this.f2485a = parcel.readInt();
-        this.f2486b = parcel.readLong();
-        this.f2488d = parcel.readFloat();
-        this.f2492n = parcel.readLong();
-        this.f2487c = parcel.readLong();
-        this.f2489e = parcel.readLong();
-        this.f2491h = (CharSequence) TextUtils.CHAR_SEQUENCE_CREATOR.createFromParcel(parcel);
-        this.f2493r = parcel.createTypedArrayList(CustomAction.CREATOR);
-        this.f2494s = parcel.readLong();
-        this.f2495w = parcel.readBundle(ot6.class.getClassLoader());
-        this.f2490f = parcel.readInt();
+        this.f2161a = parcel.readInt();
+        this.f2162b = parcel.readLong();
+        this.f2164d = parcel.readFloat();
+        this.f2168n = parcel.readLong();
+        this.f2163c = parcel.readLong();
+        this.f2165e = parcel.readLong();
+        this.f2167h = (CharSequence) TextUtils.CHAR_SEQUENCE_CREATOR.createFromParcel(parcel);
+        this.f2169r = parcel.createTypedArrayList(CustomAction.CREATOR);
+        this.f2170s = parcel.readLong();
+        this.f2171w = parcel.readBundle(iv6.class.getClassLoader());
+        this.f2166f = parcel.readInt();
     }
 
     /* renamed from: a */
-    public static PlaybackStateCompat m1299a(PlaybackState playbackState) {
+    public static PlaybackStateCompat m1032a(PlaybackState playbackState) {
         ArrayList arrayList;
         CustomAction customAction;
         if (playbackState == null) {
             return null;
         }
-        List<PlaybackState.CustomAction> m14793j = ld8.m14793j(playbackState);
-        if (m14793j != null) {
-            ArrayList arrayList2 = new ArrayList(m14793j.size());
-            for (PlaybackState.CustomAction customAction2 : m14793j) {
+        List<PlaybackState.CustomAction> m3460j = cf8.m3460j(playbackState);
+        if (m3460j != null) {
+            ArrayList arrayList2 = new ArrayList(m3460j.size());
+            for (PlaybackState.CustomAction customAction2 : m3460j) {
                 if (customAction2 != null) {
                     PlaybackState.CustomAction customAction3 = customAction2;
-                    Bundle m14795l = ld8.m14795l(customAction3);
-                    ot6.m21172t(m14795l);
-                    customAction = new CustomAction(ld8.m14789f(customAction3), ld8.m14798o(customAction3), ld8.m14796m(customAction3), m14795l);
-                    customAction.f2501e = customAction3;
+                    Bundle m3462l = cf8.m3462l(customAction3);
+                    iv6.m12101A(m3462l);
+                    customAction = new CustomAction(cf8.m3456f(customAction3), cf8.m3465o(customAction3), cf8.m3463m(customAction3), m3462l);
+                    customAction.f2177e = customAction3;
                 } else {
                     customAction = null;
                 }
@@ -94,10 +94,10 @@ public final class PlaybackStateCompat implements Parcelable {
         } else {
             arrayList = null;
         }
-        Bundle m15531a = md8.m15531a(playbackState);
-        ot6.m21172t(m15531a);
-        PlaybackStateCompat playbackStateCompat = new PlaybackStateCompat(ld8.m14801r(playbackState), ld8.m14800q(playbackState), ld8.m14792i(playbackState), ld8.m14799p(playbackState), ld8.m14790g(playbackState), 0, ld8.m14794k(playbackState), ld8.m14797n(playbackState), arrayList, ld8.m14791h(playbackState), m15531a);
-        playbackStateCompat.f2496x = playbackState;
+        Bundle m4849a = df8.m4849a(playbackState);
+        iv6.m12101A(m4849a);
+        PlaybackStateCompat playbackStateCompat = new PlaybackStateCompat(cf8.m3468r(playbackState), cf8.m3467q(playbackState), cf8.m3459i(playbackState), cf8.m3466p(playbackState), cf8.m3457g(playbackState), 0, cf8.m3461k(playbackState), cf8.m3464n(playbackState), arrayList, cf8.m3458h(playbackState), m4849a);
+        playbackStateCompat.f2172x = playbackState;
         return playbackStateCompat;
     }
 
@@ -108,66 +108,66 @@ public final class PlaybackStateCompat implements Parcelable {
 
     public final String toString() {
         StringBuilder sb = new StringBuilder("PlaybackState {state=");
-        sb.append(this.f2485a);
+        sb.append(this.f2161a);
         sb.append(", position=");
-        sb.append(this.f2486b);
+        sb.append(this.f2162b);
         sb.append(", buffered position=");
-        sb.append(this.f2487c);
+        sb.append(this.f2163c);
         sb.append(", speed=");
-        sb.append(this.f2488d);
+        sb.append(this.f2164d);
         sb.append(", updated=");
-        sb.append(this.f2492n);
+        sb.append(this.f2168n);
         sb.append(", actions=");
-        sb.append(this.f2489e);
+        sb.append(this.f2165e);
         sb.append(", error code=");
-        sb.append(this.f2490f);
+        sb.append(this.f2166f);
         sb.append(", error message=");
-        sb.append(this.f2491h);
+        sb.append(this.f2167h);
         sb.append(", custom actions=");
-        sb.append(this.f2493r);
+        sb.append(this.f2169r);
         sb.append(", active item id=");
-        return ws6.m29758p(sb, this.f2494s, "}");
+        return fk6.m7177q(sb, this.f2170s, "}");
     }
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
-        parcel.writeInt(this.f2485a);
-        parcel.writeLong(this.f2486b);
-        parcel.writeFloat(this.f2488d);
-        parcel.writeLong(this.f2492n);
-        parcel.writeLong(this.f2487c);
-        parcel.writeLong(this.f2489e);
-        TextUtils.writeToParcel(this.f2491h, parcel, i);
-        parcel.writeTypedList(this.f2493r);
-        parcel.writeLong(this.f2494s);
-        parcel.writeBundle(this.f2495w);
-        parcel.writeInt(this.f2490f);
+        parcel.writeInt(this.f2161a);
+        parcel.writeLong(this.f2162b);
+        parcel.writeFloat(this.f2164d);
+        parcel.writeLong(this.f2168n);
+        parcel.writeLong(this.f2163c);
+        parcel.writeLong(this.f2165e);
+        TextUtils.writeToParcel(this.f2167h, parcel, i);
+        parcel.writeTypedList(this.f2169r);
+        parcel.writeLong(this.f2170s);
+        parcel.writeBundle(this.f2171w);
+        parcel.writeInt(this.f2166f);
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static final class CustomAction implements Parcelable {
         public static final Parcelable.Creator<CustomAction> CREATOR = new C0032g();
 
         /* renamed from: a */
-        public final String f2497a;
+        public final String f2173a;
 
         /* renamed from: b */
-        public final CharSequence f2498b;
+        public final CharSequence f2174b;
 
         /* renamed from: c */
-        public final int f2499c;
+        public final int f2175c;
 
         /* renamed from: d */
-        public final Bundle f2500d;
+        public final Bundle f2176d;
 
         /* renamed from: e */
-        public PlaybackState.CustomAction f2501e;
+        public PlaybackState.CustomAction f2177e;
 
         public CustomAction(Parcel parcel) {
-            this.f2497a = parcel.readString();
-            this.f2498b = (CharSequence) TextUtils.CHAR_SEQUENCE_CREATOR.createFromParcel(parcel);
-            this.f2499c = parcel.readInt();
-            this.f2500d = parcel.readBundle(ot6.class.getClassLoader());
+            this.f2173a = parcel.readString();
+            this.f2174b = (CharSequence) TextUtils.CHAR_SEQUENCE_CREATOR.createFromParcel(parcel);
+            this.f2175c = parcel.readInt();
+            this.f2176d = parcel.readBundle(iv6.class.getClassLoader());
         }
 
         @Override // android.os.Parcelable
@@ -176,36 +176,36 @@ public final class PlaybackStateCompat implements Parcelable {
         }
 
         public final String toString() {
-            return "Action:mName='" + ((Object) this.f2498b) + ", mIcon=" + this.f2499c + ", mExtras=" + this.f2500d;
+            return "Action:mName='" + ((Object) this.f2174b) + ", mIcon=" + this.f2175c + ", mExtras=" + this.f2176d;
         }
 
         @Override // android.os.Parcelable
         public final void writeToParcel(Parcel parcel, int i) {
-            parcel.writeString(this.f2497a);
-            TextUtils.writeToParcel(this.f2498b, parcel, i);
-            parcel.writeInt(this.f2499c);
-            parcel.writeBundle(this.f2500d);
+            parcel.writeString(this.f2173a);
+            TextUtils.writeToParcel(this.f2174b, parcel, i);
+            parcel.writeInt(this.f2175c);
+            parcel.writeBundle(this.f2176d);
         }
 
         public CustomAction(String str, CharSequence charSequence, int i, Bundle bundle) {
-            this.f2497a = str;
-            this.f2498b = charSequence;
-            this.f2499c = i;
-            this.f2500d = bundle;
+            this.f2173a = str;
+            this.f2174b = charSequence;
+            this.f2175c = i;
+            this.f2176d = bundle;
         }
     }
 
     public PlaybackStateCompat(int i, long j, long j2, float f, long j3, int i2, CharSequence charSequence, long j4, ArrayList arrayList, long j5, Bundle bundle) {
-        this.f2485a = i;
-        this.f2486b = j;
-        this.f2487c = j2;
-        this.f2488d = f;
-        this.f2489e = j3;
-        this.f2490f = i2;
-        this.f2491h = charSequence;
-        this.f2492n = j4;
-        this.f2493r = new ArrayList(arrayList);
-        this.f2494s = j5;
-        this.f2495w = bundle;
+        this.f2161a = i;
+        this.f2162b = j;
+        this.f2163c = j2;
+        this.f2164d = f;
+        this.f2165e = j3;
+        this.f2166f = i2;
+        this.f2167h = charSequence;
+        this.f2168n = j4;
+        this.f2169r = new ArrayList(arrayList);
+        this.f2170s = j5;
+        this.f2171w = bundle;
     }
 }

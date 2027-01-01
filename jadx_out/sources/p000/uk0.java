@@ -1,50 +1,41 @@
 package p000;
 
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
 import org.telegram.p006ui.LaunchActivity;
-import org.telegram.tgnet.p005tl.TL_stories;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class uk0 implements v8c {
+public final /* synthetic */ class uk0 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ yk0 f73535a;
+    public final /* synthetic */ byte f75763a = 0;
 
     /* renamed from: b */
-    public final /* synthetic */ TL_stories.TL_prepaidStarsGiveaway f73536b;
+    public final /* synthetic */ kjb f75764b;
 
-    /* renamed from: c */
-    public final /* synthetic */ long f73537c;
-
-    /* renamed from: d */
-    public final /* synthetic */ long f73538d;
-
-    /* renamed from: e */
-    public final /* synthetic */ TL_stories.PrepaidGiveaway f73539e;
-
-    public /* synthetic */ uk0(yk0 yk0Var, TL_stories.TL_prepaidStarsGiveaway tL_prepaidStarsGiveaway, long j, long j2, TL_stories.PrepaidGiveaway prepaidGiveaway) {
-        this.f73535a = yk0Var;
-        this.f73536b = tL_prepaidStarsGiveaway;
-        this.f73537c = j;
-        this.f73538d = j2;
-        this.f73539e = prepaidGiveaway;
+    public /* synthetic */ uk0(xra xraVar, kjb kjbVar) {
+        this.f75764b = kjbVar;
     }
 
-    @Override // p000.v8c
-    /* renamed from: a */
-    public final void mo82a(Object obj) {
-        yk0 yk0Var = this.f73535a;
-        yk0Var.dismiss();
-        if (this.f73536b == null) {
-            AbstractC1097nl.m16744f3(new y30(yk0Var, this.f73539e, (byte) 13), 220L);
-            return;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f75763a;
+        kjb kjbVar = this.f75764b;
+        switch (b) {
+            case 0:
+                if (kjbVar != null) {
+                    je0 je0Var = new je0();
+                    je0Var.f33961a = true;
+                    LaunchActivity.m20503Q().showAsSheet(new fm0(-kjbVar.f37727id), je0Var);
+                    break;
+                }
+                break;
+            default:
+                xra.m32199h2(rya.m26405m0(kjbVar, true));
+                break;
         }
-        AbstractC1227e m19484R = LaunchActivity.m19484R();
-        if (m19484R != null) {
-            vr1 m27927ga = vr1.m27927ga(this.f73537c);
-            m27927ga.whenFullyVisible(new vk0(m27927ga, this.f73538d, (byte) 0));
-            m19484R.presentFragment(m27927ga);
-        }
+    }
+
+    public /* synthetic */ uk0(kjb kjbVar) {
+        this.f75764b = kjbVar;
     }
 }

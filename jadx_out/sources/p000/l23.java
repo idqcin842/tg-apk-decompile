@@ -1,47 +1,24 @@
 package p000;
 
-import java.nio.ByteBuffer;
-import java.nio.channels.WritableByteChannel;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class l23 extends AbstractC1783z1 {
+public final class l23 extends AbstractC0267e2 {
 
-    /* renamed from: f */
-    public final /* synthetic */ byte f38275f;
+    /* renamed from: e */
+    public static final /* synthetic */ ld4 f39486e;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ l23(String str, byte b) {
-        super(str);
-        this.f38275f = b;
+    static {
+        p54 p54Var = new p54(l23.class, "DataEntryUrlBox.java");
+        f39486e = p54Var.m22410e(p54Var.m22409d("toString", "com.coremedia.iso.boxes.DataEntryUrlBox", "", "", "java.lang.String"));
     }
 
-    @Override // p000.AbstractC1783z1, p000.pv0
-    public final void getBox(WritableByteChannel writableByteChannel) {
-        switch (this.f38275f) {
-            case 1:
-                writableByteChannel.write(m31989d());
-                ByteBuffer allocate = ByteBuffer.allocate(8);
-                ble.m3002f(0, allocate);
-                ble.m3001e(0, allocate);
-                allocate.putInt(this.f39148b.size());
-                writableByteChannel.write((ByteBuffer) allocate.rewind());
-                m14815c(writableByteChannel);
-                break;
-            default:
-                super.getBox(writableByteChannel);
-                break;
-        }
+    @Override // p000.AbstractC1667w1
+    public final long getContentSize() {
+        return 4L;
     }
 
-    @Override // p000.AbstractC1783z1, p000.pv0
-    public final long getSize() {
-        switch (this.f38275f) {
-            case 1:
-                long m14814b = m14814b();
-                return 8 + m14814b + (m14814b + 16 >= 4294967296L ? 16 : 8);
-            default:
-                return super.getSize();
-        }
+    public final String toString() {
+        tc1.m27708q(p54.m22407b(f39486e, this, this));
+        return "DataEntryUrlBox[]";
     }
 }

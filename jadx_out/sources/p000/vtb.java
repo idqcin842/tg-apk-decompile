@@ -1,34 +1,26 @@
 package p000;
 
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class vtb implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class vtb extends ttb {
+    public yqb community;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f77925a;
-
-    /* renamed from: b */
-    public final /* synthetic */ aub f77926b;
-
-    public /* synthetic */ vtb(aub aubVar, byte b) {
-        this.f77925a = b;
-        this.f77926b = aubVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputNotifyCommunity";
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f77925a;
-        aub aubVar = this.f77926b;
-        switch (b) {
-            case 0:
-                new qi8((AbstractC1227e) aubVar, 11, false).show();
-                break;
-            default:
-                aubVar.f3528e.requestFocus();
-                AbstractC1097nl.m16619G3(aubVar.f3528e);
-                break;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.community = yqb.m33168a(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(666573532);
+        this.community.serializeToStream(outputSerializedData);
     }
 }

@@ -1,87 +1,85 @@
-.class public abstract Ldud;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Ldud;
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# direct methods
-.method public static final a(Lwu2;)Lhu2;
-    .locals 2
+# instance fields
+.field public peer:Lgub;
+
+.field public subscription_id:Ljava/lang/String;
+
+
+# virtual methods
+.method public final deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+    .locals 1
 
     .line 1
-    new-instance v0, Lhu2;
+    new-instance p0, Lq4d;
 
     .line 2
     .line 3
-    sget-object v1, Lcc5;->c:Lcc5;
+    const/16 v0, 0x19
 
     .line 4
     .line 5
-    invoke-interface {p0, v1}, Lwu2;->get(Lvu2;)Luu2;
+    invoke-direct {p0, v0}, Lq4d;-><init>(B)V
 
     .line 6
     .line 7
     .line 8
-    move-result-object v1
+    invoke-static {p1, p2, p3, p0}, Lorg/telegram/tgnet/TLEnumObject;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZLorg/telegram/tgnet/Vector$TLDeserializer;)Lorg/telegram/tgnet/TLEnumObject;
 
     .line 9
-    if-nez v1, :cond_0
-
     .line 10
     .line 11
-    new-instance v1, Lsr5;
-
-    .line 12
-    .line 13
-    invoke-direct {v1}, Lsr5;-><init>()V
-
-    .line 14
-    .line 15
-    .line 16
-    invoke-interface {p0, v1}, Lwu2;->plus(Lwu2;)Lwu2;
-
-    .line 17
-    .line 18
-    .line 19
     move-result-object p0
 
-    .line 20
-    :cond_0
-    invoke-direct {v0, p0}, Lhu2;-><init>(Lwu2;)V
-
-    .line 21
-    .line 22
-    .line 23
-    return-object v0
+    .line 12
+    return-object p0
 .end method
 
-.method public static final b(Ltn4;Lju2;)Ljava/lang/Object;
-    .locals 2
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    new-instance v0, Lwr9;
+    const-string p0, "payments.fulfillStarsSubscription"
 
     .line 2
     .line 3
-    invoke-interface {p1}, Lju2;->getContext()Lwu2;
+    return-object p0
+.end method
 
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, -0x33a4144d    # -5.7650892E7f
+
+    .line 2
+    .line 3
     .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
     .line 5
     .line 6
-    move-result-object v1
-
     .line 7
-    invoke-direct {v0, p1, v1}, Lwr9;-><init>(Lju2;Lwu2;)V
+    iget-object v0, p0, Ldud;->peer:Lgub;
 
     .line 8
     .line 9
-    .line 10
-    invoke-static {v0, v0, p0}, Lxve;->a(Lwr9;Lwr9;Ltn4;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
+    .line 10
     .line 11
     .line 12
-    .line 13
-    move-result-object p0
+    iget-object p0, p0, Ldud;->subscription_id:Ljava/lang/String;
 
+    .line 13
     .line 14
-    return-object p0
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
+
+    .line 15
+    .line 16
+    .line 17
+    return-void
 .end method

@@ -1,40 +1,37 @@
 package p000;
 
-import android.content.Context;
+import android.text.TextUtils;
+import android.view.View;
 import org.telegram.p006ui.Components.ChatActivityEnterView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class ku1 extends w27 {
+public final class ku1 implements c59 {
 
-    /* renamed from: E0 */
-    public final /* synthetic */ byte f37759E0;
+    /* renamed from: a */
+    public final /* synthetic */ ChatActivityEnterView f38849a;
 
-    /* renamed from: F0 */
-    public final /* synthetic */ Object f37760F0;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ ku1(Object obj, Context context, ckb ckbVar, byte b) {
-        super(context, ckbVar);
-        this.f37759E0 = b;
-        this.f37760F0 = obj;
+    public ku1(ChatActivityEnterView chatActivityEnterView) {
+        this.f38849a = chatActivityEnterView;
     }
 
-    @Override // p000.w27
-    /* renamed from: m */
-    public final void mo14399m(long j) {
-        byte b = this.f37759E0;
-        Object obj = this.f37760F0;
-        switch (b) {
-            case 0:
-                ((ChatActivityEnterView) obj).setEffectId(j);
-                break;
-            default:
-                qy1 qy1Var = (qy1) obj;
-                sx1 sx1Var = qy1Var.f61528R1;
-                qy1Var.f61548W1 = j;
-                sx1Var.setEffect(j);
-                break;
+    @Override // p000.c59
+    /* renamed from: f */
+    public final void mo461f(int i, View view) {
+        if (view instanceof wm0) {
+            String command = ((wm0) view).getCommand();
+            if (TextUtils.isEmpty(command)) {
+                return;
+            }
+            ChatActivityEnterView chatActivityEnterView = this.f38849a;
+            if (chatActivityEnterView.mo11355e()) {
+                AbstractC1059mk.m16787I(chatActivityEnterView.f52622G3, chatActivityEnterView.f52642I3, new m11(this, command, (byte) 20), chatActivityEnterView.f52693N4);
+                return;
+            }
+            pr1 pr1Var = chatActivityEnterView.f52632H3;
+            if (pr1Var == null || !pr1Var.m23986x5(view)) {
+                AbstractC1059mk.m16802X(chatActivityEnterView.f52758U, chatActivityEnterView.f52642I3, 1, new ft1(this, command, (byte) 1));
+            }
         }
     }
 }

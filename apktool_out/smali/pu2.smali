@@ -1,6 +1,6 @@
 .class public final Lpu2;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Landroid/text/Html$TagHandler;
@@ -16,7 +16,7 @@
 
 
 # direct methods
-.method public constructor <init>(Ljef;)V
+.method public constructor <init>(Ltoh;)V
     .locals 0
 
     .line 1
@@ -193,7 +193,7 @@
     const/4 p3, 0x0
 
     .line 24
-    invoke-static {p3, p2, p0, p1}, Ljef;->m1(ZLjava/lang/String;Landroid/text/Editable;Lorg/xml/sax/Attributes;)Z
+    invoke-static {p3, p2, p0, p1}, Ltoh;->e0(ZLjava/lang/String;Landroid/text/Editable;Lorg/xml/sax/Attributes;)Z
 
     .line 25
     .line 26
@@ -358,7 +358,7 @@
 
     .line 3
     .line 4
-    invoke-static {v0, p2, v1, p4}, Ljef;->m1(ZLjava/lang/String;Landroid/text/Editable;Lorg/xml/sax/Attributes;)Z
+    invoke-static {v0, p2, v1, p4}, Ltoh;->e0(ZLjava/lang/String;Landroid/text/Editable;Lorg/xml/sax/Attributes;)Z
 
     .line 5
     .line 6

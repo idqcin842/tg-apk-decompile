@@ -1,34 +1,40 @@
 package p000;
 
-import android.content.Context;
-import android.view.View;
-import org.telegram.tgnet.TLRPC;
+import com.google.android.gms.tasks.TaskCompletionSource;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class ws4 extends f4c {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ws4 implements jxa {
+
+    /* renamed from: a */
+    public final xwe f83827a;
 
     /* renamed from: b */
-    public static final /* synthetic */ int f81352b = 0;
+    public final TaskCompletionSource f83828b;
 
-    static {
-        f4c.m7194h(new ws4());
+    public ws4(xwe xweVar, TaskCompletionSource taskCompletionSource) {
+        this.f83827a = xweVar;
+        this.f83828b = taskCompletionSource;
     }
 
-    @Override // p000.f4c
+    @Override // p000.jxa
+    /* renamed from: a */
+    public final boolean mo7436a(Exception exc) {
+        this.f83828b.trySetException(exc);
+        return true;
+    }
+
+    @Override // p000.jxa
     /* renamed from: b */
-    public final void mo477b(View view, g4c g4cVar, boolean z, p5c p5cVar, u5c u5cVar) {
-        t0a t0aVar = (t0a) view;
-        TLRPC.Chat chat = (TLRPC.Chat) g4cVar.f20489H;
-        t0aVar.m25372h(chat.participants_count, chat);
-        t0aVar.setDivider(z);
-    }
-
-    @Override // p000.f4c
-    /* renamed from: d */
-    public final View mo479d(Context context, h49 h49Var, int i, ckb ckbVar) {
-        t0a t0aVar = new t0a(context, false, false, ckbVar, false);
-        t0aVar.setCellBackgroundVisible(false);
-        return t0aVar;
+    public final boolean mo7437b(z80 z80Var) {
+        if (z80Var.f92715b == 4 && !this.f83827a.m32527a(z80Var)) {
+            String str = z80Var.f92716c;
+            if (str != null) {
+                this.f83828b.setResult(new r80(z80Var.f92718e, z80Var.f92719f, str));
+                return true;
+            }
+            omf.m18727j("Null token");
+        }
+        return false;
     }
 }

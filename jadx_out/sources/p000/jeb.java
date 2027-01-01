@@ -1,141 +1,59 @@
 package p000;
 
-import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class jeb extends AbstractC1672w1 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public class jeb extends geb {
+    public static final int constructor = -653423106;
 
-    /* renamed from: c */
-    public final ArrayList f33968c;
-
-    /* renamed from: d */
-    public final ArrayList f33969d;
-
-    /* renamed from: a */
-    public final ieb f33966a = new ieb();
-
-    /* renamed from: b */
-    public final ArrayList f33967b = new ArrayList();
-
-    /* renamed from: e */
-    public boolean f33970e = true;
-
-    public jeb(ArrayList arrayList, ArrayList arrayList2) {
-        this.f33968c = arrayList;
-        this.f33969d = arrayList2;
+    @Override // org.telegram.tgnet.TLObject
+    public String getName() {
+        return "attachMenuBot";
     }
 
-    /* renamed from: i */
-    public static ArrayList m13212i(CharSequence charSequence) {
-        String trim = charSequence.toString().trim();
-        if (trim.startsWith("|")) {
-            trim = trim.substring(1);
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.inactive = TLObject.hasFlag(readInt32, 1);
+        this.has_settings = TLObject.hasFlag(this.flags, 2);
+        this.request_write_access = TLObject.hasFlag(this.flags, 4);
+        this.show_in_attach_menu = TLObject.hasFlag(this.flags, 8);
+        this.show_in_side_menu = TLObject.hasFlag(this.flags, 16);
+        this.side_menu_disclaimer_needed = TLObject.hasFlag(this.flags, 32);
+        this.bot_id = inputSerializedData.readInt64(z);
+        this.short_name = inputSerializedData.readString(z);
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.peer_types = Vector.deserializeEnum(inputSerializedData, new wod((byte) 12), z);
         }
-        ArrayList arrayList = new ArrayList();
-        StringBuilder sb = new StringBuilder();
-        int i = 0;
-        while (i < trim.length()) {
-            char charAt = trim.charAt(i);
-            if (charAt == '\\') {
-                int i2 = i + 1;
-                if (i2 >= trim.length() || trim.charAt(i2) != '|') {
-                    sb.append('\\');
-                } else {
-                    sb.append('|');
-                    i = i2;
-                }
-            } else if (charAt != '|') {
-                sb.append(charAt);
-            } else {
-                arrayList.add(sb.toString());
-                sb.setLength(0);
-            }
-            i++;
-        }
-        if (sb.length() > 0) {
-            arrayList.add(sb.toString());
-        }
-        return arrayList;
+        this.icons = Vector.deserialize(inputSerializedData, new wod((byte) 13), z);
     }
 
-    @Override // p000.AbstractC1672w1
-    /* renamed from: a */
-    public final void mo2603a(CharSequence charSequence) {
-        if (this.f33970e) {
-            this.f33970e = false;
-        } else {
-            this.f33967b.add(charSequence);
+    @Override // org.telegram.tgnet.TLObject
+    public void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(constructor);
+        int flag = TLObject.setFlag(this.flags, 1, this.inactive);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.has_settings);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 4, this.request_write_access);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 8, this.show_in_attach_menu);
+        this.flags = flag4;
+        int flag5 = TLObject.setFlag(flag4, 16, this.show_in_side_menu);
+        this.flags = flag5;
+        int flag6 = TLObject.setFlag(flag5, 32, this.side_menu_disclaimer_needed);
+        this.flags = flag6;
+        outputSerializedData.writeInt32(flag6);
+        outputSerializedData.writeInt64(this.bot_id);
+        outputSerializedData.writeString(this.short_name);
+        if (TLObject.hasFlag(this.flags, 8)) {
+            Vector.serializeEnum(outputSerializedData, this.peer_types);
         }
-    }
-
-    @Override // p000.AbstractC1672w1
-    /* renamed from: e */
-    public final nh0 mo2605e() {
-        return this.f33966a;
-    }
-
-    @Override // p000.AbstractC1672w1
-    /* renamed from: g */
-    public final void mo2606g(fm5 fm5Var) {
-        ArrayList arrayList;
-        ArrayList arrayList2 = this.f33969d;
-        int size = arrayList2.size();
-        seb sebVar = new seb();
-        ieb iebVar = this.f33966a;
-        iebVar.m31543b(sebVar);
-        ye6 kfbVar = new kfb();
-        sebVar.m31543b(kfbVar);
-        int i = 0;
-        while (true) {
-            arrayList = this.f33968c;
-            if (i >= size) {
-                break;
-            }
-            String str = (String) arrayList2.get(i);
-            qeb qebVar = new qeb();
-            if (i < arrayList.size()) {
-                qebVar.f59664h = (oeb) arrayList.get(i);
-            }
-            fm5Var.mo6564a(str.trim(), qebVar);
-            qebVar.f59663g = true;
-            kfbVar.m31543b(qebVar);
-            i++;
-        }
-        ArrayList arrayList3 = this.f33967b;
-        int size2 = arrayList3.size();
-        ye6 ye6Var = null;
-        int i2 = 0;
-        while (i2 < size2) {
-            Object obj = arrayList3.get(i2);
-            i2++;
-            ArrayList m13212i = m13212i((CharSequence) obj);
-            ye6 kfbVar2 = new kfb();
-            int i3 = 0;
-            while (i3 < size) {
-                String str2 = i3 < m13212i.size() ? (String) m13212i.get(i3) : "";
-                qeb qebVar2 = new qeb();
-                if (i3 < arrayList.size()) {
-                    qebVar2.f59664h = (oeb) arrayList.get(i3);
-                }
-                fm5Var.mo6564a(str2.trim(), qebVar2);
-                kfbVar2.m31543b(qebVar2);
-                i3++;
-            }
-            if (ye6Var == null) {
-                ye6Var = new keb();
-                iebVar.m31543b(ye6Var);
-            }
-            ye6Var.m31543b(kfbVar2);
-        }
-    }
-
-    @Override // p000.AbstractC1672w1
-    /* renamed from: h */
-    public final ai2 mo2607h(al3 al3Var) {
-        if (al3Var.f2275a.toString().contains("|")) {
-            return ai2.m1020a(al3Var.f2276b);
-        }
-        return null;
+        Vector.serialize(outputSerializedData, this.icons);
     }
 }

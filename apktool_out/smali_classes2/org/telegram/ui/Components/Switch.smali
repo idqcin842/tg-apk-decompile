@@ -1,59 +1,59 @@
 .class public Lorg/telegram/ui/Components/Switch;
 .super Landroid/view/View;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lzjb;
+.implements Lp7e;
 
 
 # instance fields
-.field public E:I
-
-.field public F:I
-
-.field public G:Landroid/graphics/drawable/Drawable;
-
 .field public H:I
 
-.field public I:Z
+.field public I:I
 
-.field public J:Ltc0;
+.field public J:Landroid/graphics/drawable/Drawable;
 
-.field public final K:[I
+.field public K:I
 
-.field public L:B
+.field public L:Z
 
-.field public M:Z
+.field public M:Luk9;
 
-.field public N:[Landroid/graphics/Bitmap;
+.field public final N:[I
 
-.field public O:[Landroid/graphics/Canvas;
+.field public O:B
 
-.field public P:Landroid/graphics/Bitmap;
+.field public P:Z
 
-.field public Q:Landroid/graphics/Canvas;
+.field public Q:[Landroid/graphics/Bitmap;
 
-.field public R:F
+.field public R:[Landroid/graphics/Canvas;
 
-.field public S:F
+.field public S:Landroid/graphics/Bitmap;
 
-.field public T:F
+.field public T:Landroid/graphics/Canvas;
 
-.field public U:Landroid/graphics/Paint;
+.field public U:F
 
-.field public V:Landroid/graphics/Paint;
+.field public V:F
 
-.field public final W:Lckb;
+.field public W:F
 
-.field public final a:Ljj0;
+.field public final a:Lik0;
 
-.field public a0:I
+.field public a0:Landroid/graphics/Paint;
 
 .field public final b:Landroid/graphics/RectF;
 
+.field public b0:Landroid/graphics/Paint;
+
 .field public c:F
 
+.field public final c0:Ls7e;
+
 .field public d:Landroid/animation/ObjectAnimator;
+
+.field public d0:I
 
 .field public e:Landroid/animation/ObjectAnimator;
 
@@ -75,7 +75,7 @@
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Lckb;)V
+.method public constructor <init>(Landroid/content/Context;Ls7e;)V
     .locals 7
 
     .line 1
@@ -84,22 +84,22 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Ljj0;
+    new-instance v0, Lik0;
 
     .line 5
     .line 6
-    sget-object v3, Ld03;->h:Ld03;
+    sget-object v3, Lb03;->h:Lb03;
 
     .line 7
     .line 8
-    new-instance v2, Lfe0;
+    new-instance v2, Lkc0;
 
     .line 9
     .line 10
-    const/4 p1, 0x2
+    const/4 p1, 0x5
 
     .line 11
-    invoke-direct {v2, p0, p1}, Lfe0;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v2, p0, p1}, Lkc0;-><init>(Ljava/lang/Object;B)V
 
     .line 12
     .line 13
@@ -114,12 +114,12 @@
     const/4 v6, 0x1
 
     .line 18
-    invoke-direct/range {v0 .. v6}, Ljj0;-><init>(ILs34;Landroid/view/animation/Interpolator;JZ)V
+    invoke-direct/range {v0 .. v6}, Lik0;-><init>(ILn54;Landroid/view/animation/Interpolator;JZ)V
 
     .line 19
     .line 20
     .line 21
-    iput-object v0, p0, Lorg/telegram/ui/Components/Switch;->a:Ljj0;
+    iput-object v0, p0, Lorg/telegram/ui/Components/Switch;->a:Lik0;
 
     .line 22
     .line 23
@@ -131,7 +131,7 @@
 
     .line 26
     .line 27
-    sget p1, Lgkb;->r7:I
+    sget p1, Lw7e;->l7:I
 
     .line 28
     .line 29
@@ -139,7 +139,7 @@
 
     .line 30
     .line 31
-    sget p1, Lgkb;->V6:I
+    sget p1, Lw7e;->P6:I
 
     .line 32
     .line 33
@@ -147,15 +147,15 @@
 
     .line 34
     .line 35
-    sget p1, Lgkb;->d6:I
+    sget p1, Lw7e;->X5:I
 
     .line 36
     .line 37
-    iput p1, p0, Lorg/telegram/ui/Components/Switch;->E:I
+    iput p1, p0, Lorg/telegram/ui/Components/Switch;->H:I
 
     .line 38
     .line 39
-    iput p1, p0, Lorg/telegram/ui/Components/Switch;->F:I
+    iput p1, p0, Lorg/telegram/ui/Components/Switch;->I:I
 
     .line 40
     .line 41
@@ -177,11 +177,11 @@
     move-result-object p1
 
     .line 51
-    iput-object p1, p0, Lorg/telegram/ui/Components/Switch;->K:[I
+    iput-object p1, p0, Lorg/telegram/ui/Components/Switch;->N:[I
 
     .line 52
     .line 53
-    iput-object p2, p0, Lorg/telegram/ui/Components/Switch;->W:Lckb;
+    iput-object p2, p0, Lorg/telegram/ui/Components/Switch;->c0:Ls7e;
 
     .line 54
     .line 55
@@ -249,7 +249,7 @@
 
     .line 88
     .line 89
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 90
     .line 91
@@ -385,11 +385,11 @@
 
     .line 42
     .line 43
-    new-instance v0, Lvcb;
+    new-instance v0, Lidb;
 
     .line 44
     .line 45
-    invoke-direct {v0, p0, v1}, Lvcb;-><init>(Lorg/telegram/ui/Components/Switch;B)V
+    invoke-direct {v0, p0, v1}, Lidb;-><init>(Lorg/telegram/ui/Components/Switch;B)V
 
     .line 46
     .line 47
@@ -532,11 +532,11 @@
 
     .line 110
     .line 111
-    new-instance p2, Lvcb;
+    new-instance p2, Lidb;
 
     .line 112
     .line 113
-    invoke-direct {p2, p0, v2}, Lvcb;-><init>(Lorg/telegram/ui/Components/Switch;B)V
+    invoke-direct {p2, p0, v2}, Lidb;-><init>(Lorg/telegram/ui/Components/Switch;B)V
 
     .line 114
     .line 115
@@ -622,11 +622,11 @@
 
     .line 4
     .line 5
-    iput p3, p0, Lorg/telegram/ui/Components/Switch;->E:I
+    iput p3, p0, Lorg/telegram/ui/Components/Switch;->H:I
 
     .line 6
     .line 7
-    iput p4, p0, Lorg/telegram/ui/Components/Switch;->F:I
+    iput p4, p0, Lorg/telegram/ui/Components/Switch;->I:I
 
     .line 8
     .line 9
@@ -721,7 +721,7 @@
 
     .line 12
     .line 13
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 14
     .line 15
@@ -761,7 +761,7 @@
 
     .line 30
     .line 31
-    invoke-static {v6}, Lnl;->O(F)F
+    invoke-static {v6}, Lgm;->O(F)F
 
     .line 32
     .line 33
@@ -783,7 +783,7 @@
 
     .line 40
     .line 41
-    invoke-static {v8}, Lnl;->M(F)I
+    invoke-static {v8}, Lgm;->M(F)I
 
     .line 42
     .line 43
@@ -798,7 +798,7 @@
 
     .line 47
     .line 48
-    invoke-static {v10}, Lnl;->M(F)I
+    invoke-static {v10}, Lgm;->M(F)I
 
     .line 49
     .line 50
@@ -840,7 +840,7 @@
 
     .line 65
     :goto_0
-    iget-object v13, v0, Lorg/telegram/ui/Components/Switch;->W:Lckb;
+    iget-object v13, v0, Lorg/telegram/ui/Components/Switch;->c0:Ls7e;
 
     .line 66
     .line 67
@@ -879,7 +879,7 @@
 
     .line 83
     .line 84
-    iget v8, v0, Lorg/telegram/ui/Components/Switch;->a0:I
+    iget v8, v0, Lorg/telegram/ui/Components/Switch;->d0:I
 
     .line 85
     .line 86
@@ -911,7 +911,7 @@
 
     .line 98
     :cond_1
-    iget-object v8, v0, Lorg/telegram/ui/Components/Switch;->O:[Landroid/graphics/Canvas;
+    iget-object v8, v0, Lorg/telegram/ui/Components/Switch;->R:[Landroid/graphics/Canvas;
 
     .line 99
     .line 100
@@ -924,7 +924,7 @@
 
     .line 103
     .line 104
-    iget-object v6, v0, Lorg/telegram/ui/Components/Switch;->N:[Landroid/graphics/Bitmap;
+    iget-object v6, v0, Lorg/telegram/ui/Components/Switch;->Q:[Landroid/graphics/Bitmap;
 
     .line 105
     .line 106
@@ -946,7 +946,7 @@
     .line 114
     .line 115
     .line 116
-    iget-object v6, v0, Lorg/telegram/ui/Components/Switch;->Q:Landroid/graphics/Canvas;
+    iget-object v6, v0, Lorg/telegram/ui/Components/Switch;->T:Landroid/graphics/Canvas;
 
     .line 117
     .line 118
@@ -954,7 +954,7 @@
 
     .line 119
     .line 120
-    iget-object v11, v0, Lorg/telegram/ui/Components/Switch;->P:Landroid/graphics/Bitmap;
+    iget-object v11, v0, Lorg/telegram/ui/Components/Switch;->S:Landroid/graphics/Bitmap;
 
     .line 121
     .line 122
@@ -969,7 +969,7 @@
     int-to-float v11, v11
 
     .line 127
-    iget-object v4, v0, Lorg/telegram/ui/Components/Switch;->P:Landroid/graphics/Bitmap;
+    iget-object v4, v0, Lorg/telegram/ui/Components/Switch;->S:Landroid/graphics/Bitmap;
 
     .line 128
     .line 129
@@ -1017,11 +1017,11 @@
 
     .line 150
     .line 151
-    iget-object v6, v0, Lorg/telegram/ui/Components/Switch;->Q:Landroid/graphics/Canvas;
+    iget-object v6, v0, Lorg/telegram/ui/Components/Switch;->T:Landroid/graphics/Canvas;
 
     .line 152
     .line 153
-    iget v11, v0, Lorg/telegram/ui/Components/Switch;->R:F
+    iget v11, v0, Lorg/telegram/ui/Components/Switch;->U:F
 
     .line 154
     .line 155
@@ -1036,7 +1036,7 @@
     sub-float/2addr v11, v15
 
     .line 160
-    iget v15, v0, Lorg/telegram/ui/Components/Switch;->S:F
+    iget v15, v0, Lorg/telegram/ui/Components/Switch;->V:F
 
     .line 161
     .line 162
@@ -1052,7 +1052,7 @@
 
     .line 167
     .line 168
-    iget v7, v0, Lorg/telegram/ui/Components/Switch;->T:F
+    iget v7, v0, Lorg/telegram/ui/Components/Switch;->W:F
 
     .line 169
     .line 170
@@ -1060,7 +1060,7 @@
 
     .line 171
     .line 172
-    iget-object v2, v0, Lorg/telegram/ui/Components/Switch;->U:Landroid/graphics/Paint;
+    iget-object v2, v0, Lorg/telegram/ui/Components/Switch;->a0:Landroid/graphics/Paint;
 
     .line 173
     .line 174
@@ -1085,7 +1085,7 @@
 
     .line 183
     :goto_2
-    iget v2, v0, Lorg/telegram/ui/Components/Switch;->a0:I
+    iget v2, v0, Lorg/telegram/ui/Components/Switch;->d0:I
 
     .line 184
     .line 185
@@ -1138,7 +1138,7 @@
 
     .line 204
     .line 205
-    invoke-static {v2, v13}, Lgkb;->w0(ILckb;)I
+    invoke-static {v2, v13}, Lw7e;->u0(ILs7e;)I
 
     .line 206
     .line 207
@@ -1158,7 +1158,7 @@
 
     .line 214
     .line 215
-    invoke-static {v6, v13}, Lgkb;->w0(ILckb;)I
+    invoke-static {v6, v13}, Lw7e;->u0(ILs7e;)I
 
     .line 216
     .line 217
@@ -1178,7 +1178,7 @@
 
     .line 224
     .line 225
-    iget-object v7, v0, Lorg/telegram/ui/Components/Switch;->G:Landroid/graphics/drawable/Drawable;
+    iget-object v7, v0, Lorg/telegram/ui/Components/Switch;->J:Landroid/graphics/drawable/Drawable;
 
     .line 226
     .line 227
@@ -1186,7 +1186,7 @@
 
     .line 228
     .line 229
-    iget v11, v0, Lorg/telegram/ui/Components/Switch;->H:I
+    iget v11, v0, Lorg/telegram/ui/Components/Switch;->K:I
 
     .line 230
     .line 231
@@ -1236,7 +1236,7 @@
 
     .line 249
     :goto_6
-    iput v13, v0, Lorg/telegram/ui/Components/Switch;->H:I
+    iput v13, v0, Lorg/telegram/ui/Components/Switch;->K:I
 
     .line 250
     .line 251
@@ -1467,7 +1467,7 @@
     int-to-float v6, v6
 
     .line 355
-    invoke-static/range {v16 .. v16}, Lnl;->O(F)F
+    invoke-static/range {v16 .. v16}, Lgm;->O(F)F
 
     .line 356
     .line 357
@@ -1487,7 +1487,7 @@
     .line 363
     .line 364
     .line 365
-    invoke-static/range {v28 .. v28}, Lnl;->O(F)F
+    invoke-static/range {v28 .. v28}, Lgm;->O(F)F
 
     .line 366
     .line 367
@@ -1495,7 +1495,7 @@
     move-result v2
 
     .line 369
-    invoke-static/range {v28 .. v28}, Lnl;->O(F)F
+    invoke-static/range {v28 .. v28}, Lgm;->O(F)F
 
     .line 370
     .line 371
@@ -1518,7 +1518,7 @@
 
     .line 379
     .line 380
-    invoke-static {v7}, Lnl;->O(F)F
+    invoke-static {v7}, Lgm;->O(F)F
 
     .line 381
     .line 382
@@ -1535,7 +1535,7 @@
 
     .line 388
     .line 389
-    iget-object v2, v0, Lorg/telegram/ui/Components/Switch;->J:Ltc0;
+    iget-object v2, v0, Lorg/telegram/ui/Components/Switch;->M:Luk9;
 
     .line 390
     .line 391
@@ -1547,7 +1547,7 @@
 
     .line 394
     .line 395
-    invoke-static {v4}, Lnl;->M(F)I
+    invoke-static {v4}, Lgm;->M(F)I
 
     .line 396
     .line 397
@@ -1559,7 +1559,7 @@
 
     .line 400
     .line 401
-    invoke-static {v4}, Lnl;->M(F)I
+    invoke-static {v4}, Lgm;->M(F)I
 
     .line 402
     .line 403
@@ -1571,7 +1571,7 @@
 
     .line 406
     .line 407
-    invoke-static {v4}, Lnl;->M(F)I
+    invoke-static {v4}, Lgm;->M(F)I
 
     .line 408
     .line 409
@@ -1582,7 +1582,7 @@
     add-int/2addr v11, v9
 
     .line 412
-    invoke-static {v4}, Lnl;->M(F)I
+    invoke-static {v4}, Lgm;->M(F)I
 
     .line 413
     .line 414
@@ -1598,11 +1598,11 @@
     .line 418
     .line 419
     .line 420
-    iget-object v2, v0, Lorg/telegram/ui/Components/Switch;->J:Ltc0;
+    iget-object v2, v0, Lorg/telegram/ui/Components/Switch;->M:Luk9;
 
     .line 421
     .line 422
-    invoke-virtual {v2, v8}, Ltc0;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {v2, v8}, Luk9;->draw(Landroid/graphics/Canvas;)V
 
     .line 423
     .line 424
@@ -1618,11 +1618,11 @@
 
     .line 428
     .line 429
-    iget-object v2, v0, Lorg/telegram/ui/Components/Switch;->P:Landroid/graphics/Bitmap;
+    iget-object v2, v0, Lorg/telegram/ui/Components/Switch;->S:Landroid/graphics/Bitmap;
 
     .line 430
     .line 431
-    iget-object v4, v0, Lorg/telegram/ui/Components/Switch;->V:Landroid/graphics/Paint;
+    iget-object v4, v0, Lorg/telegram/ui/Components/Switch;->b0:Landroid/graphics/Paint;
 
     .line 432
     .line 433
@@ -1678,7 +1678,7 @@
     const/4 v6, 0x0
 
     .line 456
-    iget v2, v0, Lorg/telegram/ui/Components/Switch;->a0:I
+    iget v2, v0, Lorg/telegram/ui/Components/Switch;->d0:I
 
     .line 457
     .line 458
@@ -1689,7 +1689,7 @@
 
     .line 460
     .line 461
-    iget-object v2, v0, Lorg/telegram/ui/Components/Switch;->N:[Landroid/graphics/Bitmap;
+    iget-object v2, v0, Lorg/telegram/ui/Components/Switch;->Q:[Landroid/graphics/Bitmap;
 
     .line 462
     .line 463
@@ -1722,7 +1722,7 @@
 
     .line 475
     .line 476
-    iget v5, v0, Lorg/telegram/ui/Components/Switch;->a0:I
+    iget v5, v0, Lorg/telegram/ui/Components/Switch;->d0:I
 
     .line 477
     .line 478
@@ -1757,7 +1757,7 @@
 
     .line 491
     :cond_e
-    iget-object v5, v0, Lorg/telegram/ui/Components/Switch;->O:[Landroid/graphics/Canvas;
+    iget-object v5, v0, Lorg/telegram/ui/Components/Switch;->R:[Landroid/graphics/Canvas;
 
     .line 492
     .line 493
@@ -1770,7 +1770,7 @@
 
     .line 496
     .line 497
-    iget-object v7, v0, Lorg/telegram/ui/Components/Switch;->N:[Landroid/graphics/Bitmap;
+    iget-object v7, v0, Lorg/telegram/ui/Components/Switch;->Q:[Landroid/graphics/Bitmap;
 
     .line 498
     .line 499
@@ -1788,7 +1788,7 @@
     .line 505
     .line 506
     :cond_f
-    iget v7, v0, Lorg/telegram/ui/Components/Switch;->a0:I
+    iget v7, v0, Lorg/telegram/ui/Components/Switch;->d0:I
 
     .line 507
     .line 508
@@ -1837,11 +1837,11 @@
     .line 524
     .line 525
     :goto_b
-    iget v7, v0, Lorg/telegram/ui/Components/Switch;->E:I
+    iget v7, v0, Lorg/telegram/ui/Components/Switch;->H:I
 
     .line 526
     .line 527
-    invoke-static {v7, v13}, Lgkb;->w0(ILckb;)I
+    invoke-static {v7, v13}, Lw7e;->u0(ILs7e;)I
 
     .line 528
     .line 529
@@ -1849,11 +1849,11 @@
     move-result v7
 
     .line 531
-    iget v11, v0, Lorg/telegram/ui/Components/Switch;->F:I
+    iget v11, v0, Lorg/telegram/ui/Components/Switch;->I:I
 
     .line 532
     .line 533
-    invoke-static {v11, v13}, Lgkb;->w0(ILckb;)I
+    invoke-static {v11, v13}, Lw7e;->u0(ILs7e;)I
 
     .line 534
     .line 535
@@ -2067,7 +2067,7 @@
 
     .line 628
     .line 629
-    invoke-static {v6}, Lnl;->M(F)I
+    invoke-static {v6}, Lgm;->M(F)I
 
     .line 630
     .line 631
@@ -2087,7 +2087,7 @@
 
     .line 638
     .line 639
-    iget-object v6, v0, Lorg/telegram/ui/Components/Switch;->G:Landroid/graphics/drawable/Drawable;
+    iget-object v6, v0, Lorg/telegram/ui/Components/Switch;->J:Landroid/graphics/drawable/Drawable;
 
     .line 640
     .line 641
@@ -2095,11 +2095,11 @@
 
     .line 642
     .line 643
-    iget-object v6, v0, Lorg/telegram/ui/Components/Switch;->a:Ljj0;
+    iget-object v6, v0, Lorg/telegram/ui/Components/Switch;->a:Lik0;
 
     .line 644
     .line 645
-    iget v6, v6, Ljj0;->e:F
+    iget v6, v6, Lik0;->e:F
 
     .line 646
     .line 647
@@ -2149,14 +2149,14 @@
     .line 667
     .line 668
     :cond_15
-    iget-object v3, v0, Lorg/telegram/ui/Components/Switch;->G:Landroid/graphics/drawable/Drawable;
+    iget-object v3, v0, Lorg/telegram/ui/Components/Switch;->J:Landroid/graphics/drawable/Drawable;
 
     .line 669
     .line 670
     const/4 v6, 0x2
 
     .line 671
-    invoke-static {v6, v9, v3}, Lgc1;->A(IILandroid/graphics/drawable/Drawable;)I
+    invoke-static {v6, v9, v3}, Ltc1;->z(IILandroid/graphics/drawable/Drawable;)I
 
     .line 672
     .line 673
@@ -2164,11 +2164,11 @@
     move-result v8
 
     .line 675
-    iget-object v11, v0, Lorg/telegram/ui/Components/Switch;->G:Landroid/graphics/drawable/Drawable;
+    iget-object v11, v0, Lorg/telegram/ui/Components/Switch;->J:Landroid/graphics/drawable/Drawable;
 
     .line 676
     .line 677
-    invoke-static {v6, v10, v11}, Lgc1;->z(IILandroid/graphics/drawable/Drawable;)I
+    invoke-static {v6, v10, v11}, Ltc1;->y(IILandroid/graphics/drawable/Drawable;)I
 
     .line 678
     .line 679
@@ -2176,11 +2176,11 @@
     move-result v11
 
     .line 681
-    iget-object v12, v0, Lorg/telegram/ui/Components/Switch;->G:Landroid/graphics/drawable/Drawable;
+    iget-object v12, v0, Lorg/telegram/ui/Components/Switch;->J:Landroid/graphics/drawable/Drawable;
 
     .line 682
     .line 683
-    invoke-static {v6, v9, v12}, Lgc1;->x(IILandroid/graphics/drawable/Drawable;)I
+    invoke-static {v6, v9, v12}, Ltc1;->w(IILandroid/graphics/drawable/Drawable;)I
 
     .line 684
     .line 685
@@ -2188,11 +2188,11 @@
     move-result v12
 
     .line 687
-    iget-object v15, v0, Lorg/telegram/ui/Components/Switch;->G:Landroid/graphics/drawable/Drawable;
+    iget-object v15, v0, Lorg/telegram/ui/Components/Switch;->J:Landroid/graphics/drawable/Drawable;
 
     .line 688
     .line 689
-    invoke-static {v6, v10, v15}, Lgc1;->k(IILandroid/graphics/drawable/Drawable;)I
+    invoke-static {v6, v10, v15}, Ltc1;->i(IILandroid/graphics/drawable/Drawable;)I
 
     .line 690
     .line 691
@@ -2205,7 +2205,7 @@
     .line 694
     .line 695
     .line 696
-    iget-object v3, v0, Lorg/telegram/ui/Components/Switch;->G:Landroid/graphics/drawable/Drawable;
+    iget-object v3, v0, Lorg/telegram/ui/Components/Switch;->J:Landroid/graphics/drawable/Drawable;
 
     .line 697
     .line 698
@@ -2244,7 +2244,7 @@
     .line 714
     .line 715
     .line 716
-    invoke-static {v6}, Lnl;->M(F)I
+    invoke-static {v6}, Lgm;->M(F)I
 
     .line 717
     .line 718
@@ -2260,7 +2260,7 @@
     .line 722
     .line 723
     .line 724
-    invoke-static {v7}, Lnl;->M(F)I
+    invoke-static {v7}, Lgm;->M(F)I
 
     .line 725
     .line 726
@@ -2291,7 +2291,7 @@
 
     .line 736
     .line 737
-    invoke-static {v6}, Lnl;->M(F)I
+    invoke-static {v6}, Lgm;->M(F)I
 
     .line 738
     .line 739
@@ -2306,7 +2306,7 @@
 
     .line 743
     .line 744
-    invoke-static {v7}, Lnl;->M(F)I
+    invoke-static {v7}, Lgm;->M(F)I
 
     .line 745
     .line 746
@@ -2338,7 +2338,7 @@
     .line 756
     .line 757
     .line 758
-    invoke-static {v3}, Lnl;->O(F)F
+    invoke-static {v3}, Lgm;->O(F)F
 
     .line 759
     .line 760
@@ -2356,7 +2356,7 @@
 
     .line 765
     .line 766
-    invoke-static {v6}, Lnl;->O(F)F
+    invoke-static {v6}, Lgm;->O(F)F
 
     .line 767
     .line 768
@@ -2373,7 +2373,7 @@
     float-to-int v6, v6
 
     .line 773
-    invoke-static/range {v27 .. v27}, Lnl;->M(F)I
+    invoke-static/range {v27 .. v27}, Lgm;->M(F)I
 
     .line 774
     .line 775
@@ -2384,7 +2384,7 @@
     add-int/2addr v7, v3
 
     .line 778
-    invoke-static/range {v27 .. v27}, Lnl;->M(F)I
+    invoke-static/range {v27 .. v27}, Lgm;->M(F)I
 
     .line 779
     .line 780
@@ -2399,7 +2399,7 @@
 
     .line 784
     .line 785
-    invoke-static {v11}, Lnl;->O(F)F
+    invoke-static {v11}, Lgm;->O(F)F
 
     .line 786
     .line 787
@@ -2418,7 +2418,7 @@
     .line 792
     .line 793
     .line 794
-    invoke-static {v15}, Lnl;->O(F)F
+    invoke-static {v15}, Lgm;->O(F)F
 
     .line 795
     .line 796
@@ -2432,7 +2432,7 @@
     add-int/2addr v15, v10
 
     .line 800
-    invoke-static/range {v28 .. v28}, Lnl;->M(F)I
+    invoke-static/range {v28 .. v28}, Lgm;->M(F)I
 
     .line 801
     .line 802
@@ -2448,7 +2448,7 @@
 
     .line 807
     .line 808
-    invoke-static/range {v28 .. v28}, Lnl;->M(F)I
+    invoke-static/range {v28 .. v28}, Lgm;->M(F)I
 
     .line 809
     .line 810
@@ -2593,7 +2593,7 @@
     .line 867
     .line 868
     .line 869
-    invoke-static/range {v23 .. v23}, Lnl;->O(F)F
+    invoke-static/range {v23 .. v23}, Lgm;->O(F)F
 
     .line 870
     .line 871
@@ -2611,7 +2611,7 @@
 
     .line 876
     .line 877
-    invoke-static {v4}, Lnl;->O(F)F
+    invoke-static {v4}, Lgm;->O(F)F
 
     .line 878
     .line 879
@@ -2625,7 +2625,7 @@
     add-int/2addr v4, v10
 
     .line 883
-    invoke-static/range {v28 .. v28}, Lnl;->M(F)I
+    invoke-static/range {v28 .. v28}, Lgm;->M(F)I
 
     .line 884
     .line 885
@@ -2636,7 +2636,7 @@
     add-int/2addr v5, v3
 
     .line 888
-    invoke-static/range {v28 .. v28}, Lnl;->M(F)I
+    invoke-static/range {v28 .. v28}, Lgm;->M(F)I
 
     .line 889
     .line 890
@@ -2749,7 +2749,7 @@
 
     .line 936
     .line 937
-    invoke-static {v6}, Lnl;->M(F)I
+    invoke-static {v6}, Lgm;->M(F)I
 
     .line 938
     .line 939
@@ -2810,7 +2810,7 @@
 
     .line 967
     .line 968
-    invoke-static {v4}, Lnl;->M(F)I
+    invoke-static {v4}, Lgm;->M(F)I
 
     .line 969
     .line 970
@@ -2866,11 +2866,11 @@
 
     .line 992
     .line 993
-    iget-object v3, v0, Lorg/telegram/ui/Components/Switch;->P:Landroid/graphics/Bitmap;
+    iget-object v3, v0, Lorg/telegram/ui/Components/Switch;->S:Landroid/graphics/Bitmap;
 
     .line 994
     .line 995
-    iget-object v4, v0, Lorg/telegram/ui/Components/Switch;->V:Landroid/graphics/Paint;
+    iget-object v4, v0, Lorg/telegram/ui/Components/Switch;->b0:Landroid/graphics/Paint;
 
     .line 996
     .line 997
@@ -2911,7 +2911,7 @@
     const/4 v6, 0x0
 
     .line 1013
-    iget v2, v0, Lorg/telegram/ui/Components/Switch;->a0:I
+    iget v2, v0, Lorg/telegram/ui/Components/Switch;->d0:I
 
     .line 1014
     .line 1015
@@ -2919,7 +2919,7 @@
 
     .line 1016
     .line 1017
-    iget-object v0, v0, Lorg/telegram/ui/Components/Switch;->N:[Landroid/graphics/Bitmap;
+    iget-object v0, v0, Lorg/telegram/ui/Components/Switch;->Q:[Landroid/graphics/Bitmap;
 
     .line 1018
     .line 1019
@@ -2996,7 +2996,7 @@
     .locals 8
 
     .line 1
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/Switch;->I:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/Switch;->L:Z
 
     .line 2
     .line 3
@@ -3008,11 +3008,11 @@
 
     .line 6
     :cond_0
-    iput-boolean p1, p0, Lorg/telegram/ui/Components/Switch;->I:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/Components/Switch;->L:Z
 
     .line 7
     .line 8
-    iget-object v0, p0, Lorg/telegram/ui/Components/Switch;->J:Ltc0;
+    iget-object v0, p0, Lorg/telegram/ui/Components/Switch;->M:Luk9;
 
     .line 9
     .line 10
@@ -3076,7 +3076,7 @@
     .line 38
     .line 39
     .line 40
-    new-instance v4, Ltc0;
+    new-instance v4, Luk9;
 
     .line 41
     .line 42
@@ -3088,11 +3088,11 @@
     .line 44
     .line 45
     .line 46
-    iput-object v4, p0, Lorg/telegram/ui/Components/Switch;->J:Ltc0;
+    iput-object v4, p0, Lorg/telegram/ui/Components/Switch;->M:Luk9;
 
     .line 47
     .line 48
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 49
     .line 50
@@ -3105,7 +3105,7 @@
     .line 53
     .line 54
     .line 55
-    iget-object v0, p0, Lorg/telegram/ui/Components/Switch;->J:Ltc0;
+    iget-object v0, p0, Lorg/telegram/ui/Components/Switch;->M:Luk9;
 
     .line 56
     .line 57
@@ -3119,7 +3119,7 @@
 
     .line 61
     .line 62
-    iget-byte v4, p0, Lorg/telegram/ui/Components/Switch;->L:B
+    iget-byte v4, p0, Lorg/telegram/ui/Components/Switch;->O:B
 
     .line 63
     .line 64
@@ -3134,7 +3134,7 @@
 
     .line 68
     .line 69
-    sget v0, Lgkb;->T6:I
+    sget v0, Lw7e;->N6:I
 
     .line 70
     .line 71
@@ -3146,16 +3146,16 @@
 
     .line 73
     .line 74
-    sget v0, Lgkb;->S6:I
+    sget v0, Lw7e;->M6:I
 
     .line 75
     .line 76
     :goto_0
-    iget-object v4, p0, Lorg/telegram/ui/Components/Switch;->W:Lckb;
+    iget-object v4, p0, Lorg/telegram/ui/Components/Switch;->c0:Ls7e;
 
     .line 77
     .line 78
-    invoke-static {v0, v4}, Lgkb;->w0(ILckb;)I
+    invoke-static {v0, v4}, Lw7e;->u0(ILs7e;)I
 
     .line 79
     .line 80
@@ -3200,7 +3200,7 @@
     .line 99
     .line 100
     .line 101
-    iget-object v0, p0, Lorg/telegram/ui/Components/Switch;->J:Ltc0;
+    iget-object v0, p0, Lorg/telegram/ui/Components/Switch;->M:Luk9;
 
     .line 102
     .line 103
@@ -3221,7 +3221,7 @@
 
     .line 111
     :cond_3
-    iput-byte v3, p0, Lorg/telegram/ui/Components/Switch;->L:B
+    iput-byte v3, p0, Lorg/telegram/ui/Components/Switch;->O:B
 
     .line 112
     .line 113
@@ -3242,7 +3242,7 @@
 
     .line 120
     .line 121
-    iget-object v1, p0, Lorg/telegram/ui/Components/Switch;->J:Ltc0;
+    iget-object v1, p0, Lorg/telegram/ui/Components/Switch;->M:Luk9;
 
     .line 122
     .line 123
@@ -3261,7 +3261,7 @@
 
     .line 128
     .line 129
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 130
     .line 131
@@ -3273,7 +3273,7 @@
 
     .line 134
     :goto_1
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 135
     .line 136
@@ -3290,7 +3290,7 @@
     .line 141
     .line 142
     :cond_6
-    iget-object v0, p0, Lorg/telegram/ui/Components/Switch;->J:Ltc0;
+    iget-object v0, p0, Lorg/telegram/ui/Components/Switch;->M:Luk9;
 
     .line 143
     .line 144
@@ -3298,7 +3298,7 @@
 
     .line 145
     .line 146
-    iget-object p1, p0, Lorg/telegram/ui/Components/Switch;->K:[I
+    iget-object p1, p0, Lorg/telegram/ui/Components/Switch;->N:[I
 
     .line 147
     .line 148
@@ -3356,7 +3356,7 @@
     move-result-object p1
 
     .line 15
-    iput-object p1, p0, Lorg/telegram/ui/Components/Switch;->G:Landroid/graphics/drawable/Drawable;
+    iput-object p1, p0, Lorg/telegram/ui/Components/Switch;->J:Landroid/graphics/drawable/Drawable;
 
     .line 16
     .line 17
@@ -3389,11 +3389,11 @@
     .line 29
     .line 30
     :goto_0
-    iget-object v2, p0, Lorg/telegram/ui/Components/Switch;->W:Lckb;
+    iget-object v2, p0, Lorg/telegram/ui/Components/Switch;->c0:Ls7e;
 
     .line 31
     .line 32
-    invoke-static {v1, v2}, Lgkb;->w0(ILckb;)I
+    invoke-static {v1, v2}, Lw7e;->u0(ILs7e;)I
 
     .line 33
     .line 34
@@ -3401,7 +3401,7 @@
     move-result v1
 
     .line 36
-    iput v1, p0, Lorg/telegram/ui/Components/Switch;->H:I
+    iput v1, p0, Lorg/telegram/ui/Components/Switch;->K:I
 
     .line 37
     .line 38
@@ -3426,7 +3426,7 @@
     const/4 p1, 0x0
 
     .line 48
-    iput-object p1, p0, Lorg/telegram/ui/Components/Switch;->G:Landroid/graphics/drawable/Drawable;
+    iput-object p1, p0, Lorg/telegram/ui/Components/Switch;->J:Landroid/graphics/drawable/Drawable;
 
     .line 49
     .line 50
@@ -3472,7 +3472,7 @@
     return-void
 .end method
 
-.method public setOnCheckedChangeListener(Lwcb;)V
+.method public setOnCheckedChangeListener(Ljdb;)V
     .locals 0
 
     .line 1
@@ -3483,7 +3483,7 @@
     .locals 6
 
     .line 1
-    iget v0, p0, Lorg/telegram/ui/Components/Switch;->a0:I
+    iget v0, p0, Lorg/telegram/ui/Components/Switch;->d0:I
 
     .line 2
     .line 3
@@ -3491,7 +3491,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Lorg/telegram/ui/Components/Switch;->N:[Landroid/graphics/Bitmap;
+    iget-object v0, p0, Lorg/telegram/ui/Components/Switch;->Q:[Landroid/graphics/Bitmap;
 
     .line 6
     .line 7
@@ -3507,7 +3507,7 @@
 
     .line 11
     .line 12
-    iput-object v1, p0, Lorg/telegram/ui/Components/Switch;->N:[Landroid/graphics/Bitmap;
+    iput-object v1, p0, Lorg/telegram/ui/Components/Switch;->Q:[Landroid/graphics/Bitmap;
 
     .line 13
     .line 14
@@ -3515,7 +3515,7 @@
 
     .line 15
     .line 16
-    iput-object v1, p0, Lorg/telegram/ui/Components/Switch;->O:[Landroid/graphics/Canvas;
+    iput-object v1, p0, Lorg/telegram/ui/Components/Switch;->R:[Landroid/graphics/Canvas;
 
     .line 17
     .line 18
@@ -3527,7 +3527,7 @@
 
     .line 20
     .line 21
-    iget-object v2, p0, Lorg/telegram/ui/Components/Switch;->N:[Landroid/graphics/Bitmap;
+    iget-object v2, p0, Lorg/telegram/ui/Components/Switch;->Q:[Landroid/graphics/Bitmap;
 
     .line 22
     .line 23
@@ -3563,7 +3563,7 @@
 
     .line 38
     .line 39
-    iget-object v2, p0, Lorg/telegram/ui/Components/Switch;->O:[Landroid/graphics/Canvas;
+    iget-object v2, p0, Lorg/telegram/ui/Components/Switch;->R:[Landroid/graphics/Canvas;
 
     .line 40
     .line 41
@@ -3571,7 +3571,7 @@
 
     .line 42
     .line 43
-    iget-object v4, p0, Lorg/telegram/ui/Components/Switch;->N:[Landroid/graphics/Bitmap;
+    iget-object v4, p0, Lorg/telegram/ui/Components/Switch;->Q:[Landroid/graphics/Bitmap;
 
     .line 44
     .line 45
@@ -3624,7 +3624,7 @@
     move-result-object v0
 
     .line 69
-    iput-object v0, p0, Lorg/telegram/ui/Components/Switch;->P:Landroid/graphics/Bitmap;
+    iput-object v0, p0, Lorg/telegram/ui/Components/Switch;->S:Landroid/graphics/Bitmap;
 
     .line 70
     .line 71
@@ -3632,7 +3632,7 @@
 
     .line 72
     .line 73
-    iget-object v1, p0, Lorg/telegram/ui/Components/Switch;->P:Landroid/graphics/Bitmap;
+    iget-object v1, p0, Lorg/telegram/ui/Components/Switch;->S:Landroid/graphics/Bitmap;
 
     .line 74
     .line 75
@@ -3641,7 +3641,7 @@
     .line 76
     .line 77
     .line 78
-    iput-object v0, p0, Lorg/telegram/ui/Components/Switch;->Q:Landroid/graphics/Canvas;
+    iput-object v0, p0, Lorg/telegram/ui/Components/Switch;->T:Landroid/graphics/Canvas;
 
     .line 79
     .line 80
@@ -3657,7 +3657,7 @@
     .line 84
     .line 85
     .line 86
-    iput-object v0, p0, Lorg/telegram/ui/Components/Switch;->U:Landroid/graphics/Paint;
+    iput-object v0, p0, Lorg/telegram/ui/Components/Switch;->a0:Landroid/graphics/Paint;
 
     .line 87
     .line 88
@@ -3688,7 +3688,7 @@
     .line 101
     .line 102
     .line 103
-    iput-object v0, p0, Lorg/telegram/ui/Components/Switch;->V:Landroid/graphics/Paint;
+    iput-object v0, p0, Lorg/telegram/ui/Components/Switch;->b0:Landroid/graphics/Paint;
 
     .line 104
     .line 105
@@ -3710,14 +3710,14 @@
     .line 113
     .line 114
     .line 115
-    iput-boolean v1, p0, Lorg/telegram/ui/Components/Switch;->M:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/Components/Switch;->P:Z
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 116
     .line 117
     :cond_1
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/Switch;->M:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/Switch;->P:Z
 
     .line 118
     .line 119
@@ -3731,22 +3731,22 @@
 
     .line 122
     :cond_3
-    iput p1, p0, Lorg/telegram/ui/Components/Switch;->a0:I
+    iput p1, p0, Lorg/telegram/ui/Components/Switch;->d0:I
 
     .line 123
     .line 124
     const/4 p1, 0x0
 
     .line 125
-    iput p1, p0, Lorg/telegram/ui/Components/Switch;->R:F
+    iput p1, p0, Lorg/telegram/ui/Components/Switch;->U:F
 
     .line 126
     .line 127
-    iput p1, p0, Lorg/telegram/ui/Components/Switch;->S:F
+    iput p1, p0, Lorg/telegram/ui/Components/Switch;->V:F
 
     .line 128
     .line 129
-    iput p1, p0, Lorg/telegram/ui/Components/Switch;->T:F
+    iput p1, p0, Lorg/telegram/ui/Components/Switch;->W:F
 
     .line 130
     .line 131
@@ -3797,7 +3797,7 @@
     const/4 v0, 0x0
 
     .line 2
-    iput-byte v0, p0, Lorg/telegram/ui/Components/Switch;->L:B
+    iput-byte v0, p0, Lorg/telegram/ui/Components/Switch;->O:B
 
     .line 3
     .line 4
@@ -3820,7 +3820,7 @@
 
     .line 6
     .line 7
-    iget-object p0, p0, Lorg/telegram/ui/Components/Switch;->J:Ltc0;
+    iget-object p0, p0, Lorg/telegram/ui/Components/Switch;->M:Luk9;
 
     .line 8
     .line 9

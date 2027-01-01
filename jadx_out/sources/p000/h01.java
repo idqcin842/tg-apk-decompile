@@ -1,62 +1,144 @@
 package p000;
 
-import android.os.Bundle;
-import android.os.IBinder;
-import java.util.Arrays;
+import android.content.Context;
+import android.graphics.PorterDuff;
+import android.graphics.drawable.Drawable;
+import android.widget.ImageView;
+import android.widget.TextView;
+import java.util.HashSet;
+import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class h01 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class h01 extends ez0 implements p7e {
+
+    /* renamed from: a */
+    public final s7e f24987a;
 
     /* renamed from: b */
-    public static final int f25505b = m21.f40954a;
+    public Runnable f24988b;
 
-    /* renamed from: a */
-    public final c01 f25506a;
+    /* renamed from: c */
+    public Runnable f24989c;
 
-    public h01(byte[] bArr) {
-        yk5 m2952p = bl5.m2952p();
-        int length = bArr.length;
-        int i = f25505b;
-        int m15423g = m8c.m15423g(length, i);
-        for (int i2 = 0; i2 < m15423g; i2++) {
-            Bundle bundle = new Bundle();
-            int i3 = i2 * i;
-            bundle.putByteArray("bytes", Arrays.copyOfRange(bArr, i3, Math.min(i3 + i, bArr.length)));
-            m2952p.m25924c(bundle);
+    /* renamed from: d */
+    public j01 f24990d;
+
+    /* renamed from: e */
+    public final TextView f24991e;
+
+    /* renamed from: f */
+    public boolean f24992f;
+
+    /* renamed from: h */
+    public final Drawable f24993h;
+
+    /* renamed from: n */
+    public final Drawable f24994n;
+
+    public h01(s7e s7eVar, Context context, boolean z, boolean z2) {
+        super(context);
+        float f;
+        this.f24987a = s7eVar;
+        int i = w7e.f81909pj;
+        int mo6985j = s7eVar != null ? s7eVar.mo6985j(i) : w7e.m30898v0(null, i, false);
+        if (z) {
+            TextView textView = new TextView(context);
+            this.f24991e = textView;
+            textView.setBackground(w7e.m30844d0((mo6985j & 16777215) | 419430400, 7, -1));
+            this.f24993h = textView.getBackground();
+            pp2.m23213s(textView, 1, 14.0f);
+            tj8.m27907w(textView, i, s7eVar, null, 2131743267);
+            textView.setGravity(16);
+            float f2 = z2 ? 34.0f : 12.0f;
+            if (x96.f85302a0) {
+                f = 12.0f;
+            } else {
+                f = f2;
+                f2 = 12.0f;
+            }
+            wnh.m31183a(textView, f, 8.0f, f2, 8.0f);
+            addView(textView, zch.m33993i(-2.0f, -2.0f, 16, 8.0f, 0.0f, 8.0f, 0.0f));
         }
-        this.f25506a = new c01(m2952p.m31707f());
+        if (z2) {
+            ImageView imageView = new ImageView(getContext());
+            imageView.setImageResource(R.drawable.chats_undo);
+            z8e.m33910r(imageView, i, s7eVar, PorterDuff.Mode.MULTIPLY);
+            if (!z) {
+                imageView.setBackground(w7e.m30844d0((mo6985j & 16777215) | 419430400, 1, -1));
+                this.f24994n = imageView.getBackground();
+            }
+            wnh.m31183a(imageView, 0.0f, 12.0f, 0.0f, 12.0f);
+            addView(imageView, zch.m33992h(56.0f, 48.0f, 16));
+        }
+        setOnClickListener(new ViewOnClickListenerC0340g1(this, (byte) 26));
     }
 
-    /* renamed from: a */
-    public static byte[] m10001a(Bundle bundle) {
-        IBinder binder = bundle.getBinder(i01.f28558g);
-        if (binder != null) {
-            try {
-                bl5 m3415a = c01.m3415a(binder);
-                if (m3415a.isEmpty()) {
-                    return m8c.f41574b;
-                }
-                byte[] byteArray = ((Bundle) gle.m9684b(m3415a)).getByteArray("bytes");
-                if (byteArray != null) {
-                    int size = m3415a.size() - 1;
-                    int i = f25505b;
-                    int i2 = size * i;
-                    byte[] bArr = new byte[byteArray.length + i2];
-                    System.arraycopy(byteArray, 0, bArr, i2, byteArray.length);
-                    for (int i3 = 0; i3 < size; i3++) {
-                        byte[] byteArray2 = ((Bundle) m3415a.get(i3)).getByteArray("bytes");
-                        if (byteArray2 != null && byteArray2.length == i) {
-                            System.arraycopy(byteArray2, 0, bArr, i3 * i, i);
-                        }
-                    }
-                    return bArr;
-                }
-            } catch (RuntimeException e) {
-                pbd.m21636g("BundleableByteArray", "Failed to read byte array from bundle list retriever", e);
-                return null;
+    @Override // p000.jz0
+    /* renamed from: c */
+    public final void mo9533c() {
+        this.f24990d = null;
+        Runnable runnable = this.f24989c;
+        if (runnable == null || this.f24992f) {
+            return;
+        }
+        runnable.run();
+    }
+
+    @Override // p000.jz0
+    /* renamed from: d */
+    public final void mo9534d(j01 j01Var) {
+        this.f24990d = j01Var;
+    }
+
+    /* renamed from: e */
+    public final void m9535e(String str) {
+        TextView textView = this.f24991e;
+        if (textView != null) {
+            textView.setText(str);
+        }
+    }
+
+    /* renamed from: f */
+    public final void m9536f() {
+        if (this.f24990d != null) {
+            this.f24992f = true;
+            Runnable runnable = this.f24988b;
+            if (runnable != null) {
+                runnable.run();
+            }
+            j01 j01Var = this.f24990d;
+            if (j01Var != null) {
+                j01Var.m12822b();
             }
         }
-        return null;
+    }
+
+    @Override // p000.p7e
+    public final void updateColors() {
+        Drawable drawable;
+        try {
+            int i = w7e.f81909pj;
+            s7e s7eVar = this.f24987a;
+            int mo6985j = ((s7eVar != null ? s7eVar.mo6985j(i) : w7e.m30898v0(null, i, false)) & 16777215) | 419430400;
+            TextView textView = this.f24991e;
+            if (textView != null && (drawable = this.f24993h) != null && textView.getBackground() == drawable) {
+                w7e.m30787G1(drawable, mo6985j, true);
+            }
+            Drawable drawable2 = this.f24994n;
+            if (drawable2 != null) {
+                w7e.m30787G1(drawable2, mo6985j, true);
+            }
+        } catch (Exception e) {
+            u94.m28732g(e);
+        }
+    }
+
+    @Override // p000.p7e
+    public final void addColorKeys(HashSet hashSet) {
+    }
+
+    public h01(s7e s7eVar, Context context, boolean z) {
+        this(s7eVar, context, z, !z);
     }
 }

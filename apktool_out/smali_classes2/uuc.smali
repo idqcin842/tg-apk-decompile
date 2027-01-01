@@ -1,55 +1,61 @@
 .class public final Luuc;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lluc;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# instance fields
-.field public final a:I
-
-.field public final b:Ljava/util/HashMap;
-
-.field public final c:Ljava/util/HashMap;
-
-
-# direct methods
-.method public constructor <init>(I)V
-    .locals 1
+# virtual methods
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-string p0, "auth.sentCodeTypeSms"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 0
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 2
     .line 3
     .line 4
-    new-instance v0, Ljava/util/HashMap;
+    move-result p1
+
+    .line 5
+    iput p1, p0, Lluc;->length:I
+
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, -0x3fff445e
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
     .line 5
     .line 6
-    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
-
     .line 7
+    iget p0, p0, Lluc;->length:I
+
     .line 8
     .line 9
-    iput-object v0, p0, Luuc;->b:Ljava/util/HashMap;
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
     .line 10
     .line 11
-    new-instance v0, Ljava/util/HashMap;
-
     .line 12
-    .line 13
-    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
-
-    .line 14
-    .line 15
-    .line 16
-    iput-object v0, p0, Luuc;->c:Ljava/util/HashMap;
-
-    .line 17
-    .line 18
-    iput p1, p0, Luuc;->a:I
-
-    .line 19
-    .line 20
     return-void
 .end method

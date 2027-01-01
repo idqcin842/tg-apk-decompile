@@ -1,71 +1,65 @@
 .class public Lorg/telegram/ui/WallpapersListActivity;
 .super Lorg/telegram/ui/ActionBar/e;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lvk7;
+.implements Ltm7;
 
 
 # static fields
-.field public static final h0:[[I
+.field public static final k0:[[I
 
-.field public static final i0:[[I
+.field public static final l0:[[I
 
-.field public static final j0:[I
+.field public static final m0:[I
 
-.field public static final k0:[Ljava/lang/String;
+.field public static final n0:[Ljava/lang/String;
 
-.field public static final l0:[I
+.field public static final o0:[I
 
 
 # instance fields
-.field public E:Lusc;
+.field public H:Laif;
 
-.field public F:Lvsc;
+.field public I:Lbif;
 
-.field public G:Lh49;
+.field public J:Lo59;
 
-.field public H:Lwsc;
+.field public K:Lcif;
 
-.field public I:Lysc;
+.field public L:Ldif;
 
-.field public J:Lns;
+.field public M:Lgt;
 
-.field public K:Laia;
+.field public N:Lnia;
 
-.field public L:Lky3;
+.field public O:Loz3;
 
-.field public M:Lsd;
+.field public P:Lve;
 
-.field public N:Lkj2;
+.field public Q:Lmj2;
 
-.field public O:B
+.field public R:B
 
-.field public P:Ljava/lang/String;
-
-.field public Q:I
-
-.field public R:I
-
-.field public S:I
+.field public S:Ljava/lang/String;
 
 .field public T:I
 
 .field public U:I
 
-.field public V:F
+.field public V:I
 
-.field public W:Z
+.field public W:I
 
-.field public X:Z
+.field public X:I
 
-.field public final Y:Ljava/util/ArrayList;
+.field public Y:F
 
-.field public final Z:Ljava/util/HashMap;
+.field public Z:Z
 
 .field public a:I
 
-.field public final a0:Ljava/util/HashMap;
+.field public a0:Z
 
 .field public b:I
 
@@ -73,23 +67,29 @@
 
 .field public c:I
 
-.field public final c0:Ljava/util/ArrayList;
+.field public final c0:Ljava/util/HashMap;
 
 .field public d:I
 
-.field public d0:Ljava/util/ArrayList;
+.field public final d0:Ljava/util/HashMap;
 
 .field public e:I
 
-.field public final e0:Ljava/util/HashMap;
+.field public final e0:Ljava/util/ArrayList;
 
 .field public f:I
 
-.field public final f0:Landroid/util/LongSparseArray;
+.field public final f0:Ljava/util/ArrayList;
 
-.field public g0:Z
+.field public g0:Ljava/util/ArrayList;
 
 .field public h:I
+
+.field public final h0:Ljava/util/HashMap;
+
+.field public final i0:Landroid/util/LongSparseArray;
+
+.field public j0:Z
 
 .field public n:I
 
@@ -101,9 +101,9 @@
 
 .field public w:Landroid/graphics/Paint;
 
-.field public x:Lusc;
+.field public x:Laif;
 
-.field public y:Lvsc;
+.field public y:Lbif;
 
 
 # direct methods
@@ -994,7 +994,7 @@
 
     .line 467
     .line 468
-    sput-object v1, Lorg/telegram/ui/WallpapersListActivity;->h0:[[I
+    sput-object v1, Lorg/telegram/ui/WallpapersListActivity;->k0:[[I
 
     .line 469
     .line 470
@@ -1824,7 +1824,7 @@
 
     .line 913
     .line 914
-    sput-object v0, Lorg/telegram/ui/WallpapersListActivity;->i0:[[I
+    sput-object v0, Lorg/telegram/ui/WallpapersListActivity;->l0:[[I
 
     .line 915
     .line 916
@@ -1837,7 +1837,7 @@
     .line 919
     .line 920
     .line 921
-    sput-object v0, Lorg/telegram/ui/WallpapersListActivity;->j0:[I
+    sput-object v0, Lorg/telegram/ui/WallpapersListActivity;->m0:[I
 
     .line 922
     .line 923
@@ -1897,7 +1897,7 @@
     move-result-object v0
 
     .line 951
-    sput-object v0, Lorg/telegram/ui/WallpapersListActivity;->k0:[Ljava/lang/String;
+    sput-object v0, Lorg/telegram/ui/WallpapersListActivity;->n0:[Ljava/lang/String;
 
     .line 952
     .line 953
@@ -1910,7 +1910,7 @@
     .line 956
     .line 957
     .line 958
-    sput-object v0, Lorg/telegram/ui/WallpapersListActivity;->l0:[I
+    sput-object v0, Lorg/telegram/ui/WallpapersListActivity;->o0:[I
 
     .line 959
     .line 960
@@ -1963,18 +1963,18 @@
     .line 989
     :array_1
     .array-data 4
-        0x7f0ffabd
-        0x7f0fdce2
-        0x7f0fe273
-        0x7f0fce47
-        0x7f0fe982
-        0x7f0fd425
-        0x7f0fddcb
-        0x7f0fe05d
-        0x7f0ff795
-        0x7f0ffad2
-        0x7f0fe983
-        0x7f0fce6c
+        0x7f0ffa9e
+        0x7f0fdc73
+        0x7f0fe205
+        0x7f0fcdad
+        0x7f0fe919
+        0x7f0fd393
+        0x7f0fdd5c
+        0x7f0fdfee
+        0x7f0ff776
+        0x7f0ffab3
+        0x7f0fe91a
+        0x7f0fcdd2
     .end array-data
 .end method
 
@@ -1993,7 +1993,7 @@
     const/4 v0, 0x3
 
     .line 6
-    iput-byte v0, p0, Lorg/telegram/ui/WallpapersListActivity;->O:B
+    iput-byte v0, p0, Lorg/telegram/ui/WallpapersListActivity;->R:B
 
     .line 7
     .line 8
@@ -2001,7 +2001,7 @@
 
     .line 9
     .line 10
-    iput-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->P:Ljava/lang/String;
+    iput-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->S:Ljava/lang/String;
 
     .line 11
     .line 12
@@ -2014,7 +2014,7 @@
     .line 15
     .line 16
     .line 17
-    iput-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->Y:Ljava/util/ArrayList;
+    iput-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->b0:Ljava/util/ArrayList;
 
     .line 18
     .line 19
@@ -2027,7 +2027,7 @@
     .line 22
     .line 23
     .line 24
-    iput-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->Z:Ljava/util/HashMap;
+    iput-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->c0:Ljava/util/HashMap;
 
     .line 25
     .line 26
@@ -2040,7 +2040,7 @@
     .line 29
     .line 30
     .line 31
-    iput-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->a0:Ljava/util/HashMap;
+    iput-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->d0:Ljava/util/HashMap;
 
     .line 32
     .line 33
@@ -2053,7 +2053,7 @@
     .line 36
     .line 37
     .line 38
-    iput-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->b0:Ljava/util/ArrayList;
+    iput-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->e0:Ljava/util/ArrayList;
 
     .line 39
     .line 40
@@ -2066,7 +2066,7 @@
     .line 43
     .line 44
     .line 45
-    iput-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->c0:Ljava/util/ArrayList;
+    iput-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->f0:Ljava/util/ArrayList;
 
     .line 46
     .line 47
@@ -2079,7 +2079,7 @@
     .line 50
     .line 51
     .line 52
-    iput-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->d0:Ljava/util/ArrayList;
+    iput-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->g0:Ljava/util/ArrayList;
 
     .line 53
     .line 54
@@ -2092,7 +2092,7 @@
     .line 57
     .line 58
     .line 59
-    iput-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->e0:Ljava/util/HashMap;
+    iput-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->h0:Ljava/util/HashMap;
 
     .line 60
     .line 61
@@ -2105,7 +2105,7 @@
     .line 64
     .line 65
     .line 66
-    iput-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->f0:Landroid/util/LongSparseArray;
+    iput-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->i0:Landroid/util/LongSparseArray;
 
     .line 67
     .line 68
@@ -2116,7 +2116,95 @@
     return-void
 .end method
 
-.method public static A0(Ljava/util/ArrayList;Z)V
+.method public static synthetic A0(Lorg/telegram/ui/WallpapersListActivity;)Lgia;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public static synthetic B0(Lorg/telegram/ui/WallpapersListActivity;)Lgia;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public static synthetic C0(Lorg/telegram/ui/WallpapersListActivity;)I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lorg/telegram/ui/ActionBar/e;->currentAccount:I
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public static synthetic D0(Lorg/telegram/ui/WallpapersListActivity;)I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lorg/telegram/ui/ActionBar/e;->currentAccount:I
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public static synthetic E0(Lorg/telegram/ui/WallpapersListActivity;)I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lorg/telegram/ui/ActionBar/e;->currentAccount:I
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public static synthetic F0(Lorg/telegram/ui/WallpapersListActivity;)I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lorg/telegram/ui/ActionBar/e;->currentAccount:I
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public static synthetic G0(Lorg/telegram/ui/WallpapersListActivity;)I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lorg/telegram/ui/ActionBar/e;->currentAccount:I
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public static synthetic H0(Lorg/telegram/ui/WallpapersListActivity;)I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lorg/telegram/ui/ActionBar/e;->currentAccount:I
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public static I0(Ljava/util/ArrayList;Z)V
     .locals 12
 
     .line 1
@@ -2124,7 +2212,7 @@
 
     .line 2
     .line 3
-    sget-object p1, Lorg/telegram/ui/WallpapersListActivity;->i0:[[I
+    sget-object p1, Lorg/telegram/ui/WallpapersListActivity;->l0:[[I
 
     .line 4
     .line 5
@@ -2132,7 +2220,7 @@
 
     .line 6
     :cond_0
-    sget-object p1, Lorg/telegram/ui/WallpapersListActivity;->h0:[[I
+    sget-object p1, Lorg/telegram/ui/WallpapersListActivity;->k0:[[I
 
     .line 7
     .line 8
@@ -2165,7 +2253,7 @@
 
     .line 18
     .line 19
-    new-instance v3, Lusc;
+    new-instance v3, Laif;
 
     .line 20
     .line 21
@@ -2181,7 +2269,7 @@
 
     .line 26
     .line 27
-    invoke-direct {v3, v2, v0, v4, v5}, Lusc;-><init>(IIILjava/lang/String;)V
+    invoke-direct {v3, v2, v0, v4, v5}, Laif;-><init>(IIILjava/lang/String;)V
 
     .line 28
     .line 29
@@ -2195,7 +2283,7 @@
 
     .line 34
     :cond_1
-    new-instance v6, Lusc;
+    new-instance v6, Laif;
 
     .line 35
     .line 36
@@ -2225,7 +2313,7 @@
 
     .line 47
     .line 48
-    invoke-direct/range {v6 .. v11}, Lusc;-><init>(IIIILjava/lang/String;)V
+    invoke-direct/range {v6 .. v11}, Laif;-><init>(IIIILjava/lang/String;)V
 
     .line 49
     .line 50
@@ -2247,7 +2335,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic Z(Lorg/telegram/ui/WallpapersListActivity;)I
+.method public static bridge synthetic g0(Lorg/telegram/ui/WallpapersListActivity;)I
     .locals 0
 
     .line 1
@@ -2258,103 +2346,26 @@
     return p0
 .end method
 
-.method public static synthetic a0(Lorg/telegram/ui/WallpapersListActivity;)Ltha;
+.method public static synthetic h0(Lorg/telegram/ui/WallpapersListActivity;)Lgia;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
 
     .line 2
     .line 3
     return-object p0
 .end method
 
-.method public static synthetic b0(Lorg/telegram/ui/WallpapersListActivity;)Ltha;
+.method public static synthetic i0(Lorg/telegram/ui/WallpapersListActivity;)Lgia;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
 
     .line 2
     .line 3
     return-object p0
-.end method
-
-.method public static synthetic c0(Lorg/telegram/ui/WallpapersListActivity;)I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lorg/telegram/ui/ActionBar/e;->currentAccount:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public static synthetic d0(Lorg/telegram/ui/WallpapersListActivity;)Ltha;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public static synthetic e0(Lorg/telegram/ui/WallpapersListActivity;)Ltha;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public static synthetic f0(Lorg/telegram/ui/WallpapersListActivity;)I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lorg/telegram/ui/ActionBar/e;->currentAccount:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public static synthetic g0(Lorg/telegram/ui/WallpapersListActivity;)I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lorg/telegram/ui/ActionBar/e;->currentAccount:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public static synthetic h0(Lorg/telegram/ui/WallpapersListActivity;)I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lorg/telegram/ui/ActionBar/e;->currentAccount:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public static synthetic i0(Lorg/telegram/ui/WallpapersListActivity;)I
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lorg/telegram/ui/ActionBar/e;->currentAccount:I
-
-    .line 2
-    .line 3
-    return p0
 .end method
 
 .method public static synthetic j0(Lorg/telegram/ui/WallpapersListActivity;)I
@@ -2368,37 +2379,26 @@
     return p0
 .end method
 
-.method public static synthetic k0(Lorg/telegram/ui/WallpapersListActivity;)I
+.method public static synthetic k0(Lorg/telegram/ui/WallpapersListActivity;)Lgia;
     .locals 0
 
     .line 1
-    iget p0, p0, Lorg/telegram/ui/ActionBar/e;->currentAccount:I
-
-    .line 2
-    .line 3
-    return p0
-.end method
-
-.method public static synthetic l0(Lorg/telegram/ui/WallpapersListActivity;)Ltha;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
 
     .line 2
     .line 3
     return-object p0
 .end method
 
-.method public static synthetic m0(Lorg/telegram/ui/WallpapersListActivity;)I
+.method public static synthetic m0(Lorg/telegram/ui/WallpapersListActivity;)Lgia;
     .locals 0
 
     .line 1
-    iget p0, p0, Lorg/telegram/ui/ActionBar/e;->currentAccount:I
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
 
     .line 2
     .line 3
-    return p0
+    return-object p0
 .end method
 
 .method public static synthetic n0(Lorg/telegram/ui/WallpapersListActivity;)I
@@ -2416,7 +2416,7 @@
     .locals 0
 
     .line 1
-    iget p0, p0, Lorg/telegram/ui/ActionBar/e;->classGuid:I
+    iget p0, p0, Lorg/telegram/ui/ActionBar/e;->currentAccount:I
 
     .line 2
     .line 3
@@ -2456,22 +2456,22 @@
     return p0
 .end method
 
-.method public static synthetic s0(Lorg/telegram/ui/WallpapersListActivity;)Ltha;
+.method public static synthetic s0(Lorg/telegram/ui/WallpapersListActivity;)I
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
+    iget p0, p0, Lorg/telegram/ui/ActionBar/e;->currentAccount:I
 
     .line 2
     .line 3
-    return-object p0
+    return p0
 .end method
 
-.method public static synthetic t0(Lorg/telegram/ui/WallpapersListActivity;)Ltha;
+.method public static synthetic t0(Lorg/telegram/ui/WallpapersListActivity;)Lgia;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
 
     .line 2
     .line 3
@@ -2504,7 +2504,7 @@
     .locals 0
 
     .line 1
-    iget p0, p0, Lorg/telegram/ui/ActionBar/e;->currentAccount:I
+    iget p0, p0, Lorg/telegram/ui/ActionBar/e;->classGuid:I
 
     .line 2
     .line 3
@@ -2546,7 +2546,7 @@
 
 
 # virtual methods
-.method public final B0()V
+.method public final J0()V
     .locals 23
 
     .line 1
@@ -2573,19 +2573,19 @@
 
     .line 11
     :cond_0
-    invoke-static {}, Ld97;->e1()Landroid/content/SharedPreferences;
+    invoke-static {}, Lra7;->g1()Landroid/content/SharedPreferences;
 
     .line 12
     .line 13
     .line 14
-    iget-object v0, v1, Lorg/telegram/ui/WallpapersListActivity;->x:Lusc;
+    iget-object v0, v1, Lorg/telegram/ui/WallpapersListActivity;->x:Laif;
 
     .line 15
     .line 16
     const/4 v6, 0x0
 
     .line 17
-    iget-object v7, v1, Lorg/telegram/ui/WallpapersListActivity;->b0:Ljava/util/ArrayList;
+    iget-object v7, v1, Lorg/telegram/ui/WallpapersListActivity;->e0:Ljava/util/ArrayList;
 
     .line 18
     .line 19
@@ -2598,12 +2598,12 @@
     .line 22
     .line 23
     .line 24
-    iput-object v6, v1, Lorg/telegram/ui/WallpapersListActivity;->x:Lusc;
+    iput-object v6, v1, Lorg/telegram/ui/WallpapersListActivity;->x:Laif;
 
     .line 25
     .line 26
     :cond_1
-    iget-object v0, v1, Lorg/telegram/ui/WallpapersListActivity;->y:Lvsc;
+    iget-object v0, v1, Lorg/telegram/ui/WallpapersListActivity;->y:Lbif;
 
     .line 27
     .line 28
@@ -2616,12 +2616,12 @@
     .line 31
     .line 32
     .line 33
-    iput-object v6, v1, Lorg/telegram/ui/WallpapersListActivity;->y:Lvsc;
+    iput-object v6, v1, Lorg/telegram/ui/WallpapersListActivity;->y:Lbif;
 
     .line 34
     .line 35
     :cond_2
-    iget-object v0, v1, Lorg/telegram/ui/WallpapersListActivity;->E:Lusc;
+    iget-object v0, v1, Lorg/telegram/ui/WallpapersListActivity;->H:Laif;
 
     .line 36
     .line 37
@@ -2629,7 +2629,7 @@
 
     .line 38
     .line 39
-    new-instance v8, Lusc;
+    new-instance v8, Laif;
 
     .line 40
     .line 41
@@ -2657,12 +2657,12 @@
 
     .line 54
     .line 55
-    invoke-direct/range {v8 .. v13}, Lusc;-><init>(IIIILjava/lang/String;)V
+    invoke-direct/range {v8 .. v13}, Laif;-><init>(IIIILjava/lang/String;)V
 
     .line 56
     .line 57
     .line 58
-    iput-object v8, v1, Lorg/telegram/ui/WallpapersListActivity;->E:Lusc;
+    iput-object v8, v1, Lorg/telegram/ui/WallpapersListActivity;->H:Laif;
 
     .line 59
     .line 60
@@ -2671,7 +2671,7 @@
     .line 61
     .line 62
     .line 63
-    iput v0, v8, Lusc;->h:F
+    iput v0, v8, Laif;->h:F
 
     .line 64
     .line 65
@@ -2685,7 +2685,7 @@
     .line 68
     .line 69
     :goto_0
-    iget-object v0, v1, Lorg/telegram/ui/WallpapersListActivity;->F:Lvsc;
+    iget-object v0, v1, Lorg/telegram/ui/WallpapersListActivity;->I:Lbif;
 
     .line 70
     .line 71
@@ -2723,7 +2723,7 @@
 
     .line 86
     .line 87
-    iget-object v9, v1, Lorg/telegram/ui/WallpapersListActivity;->Z:Ljava/util/HashMap;
+    iget-object v9, v1, Lorg/telegram/ui/WallpapersListActivity;->c0:Ljava/util/HashMap;
 
     .line 88
     .line 89
@@ -2743,7 +2743,7 @@
     move-result-object v5
 
     .line 97
-    instance-of v11, v5, Lusc;
+    instance-of v11, v5, Laif;
 
     .line 98
     .line 99
@@ -2751,11 +2751,11 @@
 
     .line 100
     .line 101
-    check-cast v5, Lusc;
+    check-cast v5, Laif;
 
     .line 102
     .line 103
-    iget-object v11, v5, Lusc;->a:Ljava/lang/String;
+    iget-object v11, v5, Laif;->a:Ljava/lang/String;
 
     .line 104
     .line 105
@@ -2771,16 +2771,16 @@
     move-result-object v11
 
     .line 111
-    check-cast v11, Lorg/telegram/tgnet/TLRPC$TL_wallPaper;
+    check-cast v11, Loqc;
 
     .line 112
     .line 113
-    iput-object v11, v5, Lusc;->g:Lorg/telegram/tgnet/TLRPC$TL_wallPaper;
+    iput-object v11, v5, Laif;->g:Loqc;
 
     .line 114
     .line 115
     :cond_5
-    iget-object v11, v5, Lusc;->a:Ljava/lang/String;
+    iget-object v11, v5, Laif;->a:Ljava/lang/String;
 
     .line 116
     .line 117
@@ -2796,7 +2796,7 @@
 
     .line 122
     .line 123
-    iget-object v11, v5, Lusc;->a:Ljava/lang/String;
+    iget-object v11, v5, Laif;->a:Ljava/lang/String;
 
     .line 124
     .line 125
@@ -2804,7 +2804,7 @@
 
     .line 126
     .line 127
-    iget-object v12, v1, Lorg/telegram/ui/WallpapersListActivity;->P:Ljava/lang/String;
+    iget-object v12, v1, Lorg/telegram/ui/WallpapersListActivity;->S:Ljava/lang/String;
 
     .line 128
     .line 129
@@ -2821,11 +2821,11 @@
     .line 134
     .line 135
     :cond_6
-    iget v11, v1, Lorg/telegram/ui/WallpapersListActivity;->Q:I
+    iget v11, v1, Lorg/telegram/ui/WallpapersListActivity;->T:I
 
     .line 136
     .line 137
-    iget v12, v5, Lusc;->b:I
+    iget v12, v5, Laif;->b:I
 
     .line 138
     .line 139
@@ -2833,11 +2833,11 @@
 
     .line 140
     .line 141
-    iget v11, v1, Lorg/telegram/ui/WallpapersListActivity;->R:I
+    iget v11, v1, Lorg/telegram/ui/WallpapersListActivity;->U:I
 
     .line 142
     .line 143
-    iget v12, v5, Lusc;->c:I
+    iget v12, v5, Laif;->c:I
 
     .line 144
     .line 145
@@ -2845,11 +2845,11 @@
 
     .line 146
     .line 147
-    iget v12, v1, Lorg/telegram/ui/WallpapersListActivity;->S:I
+    iget v12, v1, Lorg/telegram/ui/WallpapersListActivity;->V:I
 
     .line 148
     .line 149
-    iget v13, v5, Lusc;->d:I
+    iget v13, v5, Laif;->d:I
 
     .line 150
     .line 151
@@ -2857,11 +2857,11 @@
 
     .line 152
     .line 153
-    iget v12, v1, Lorg/telegram/ui/WallpapersListActivity;->T:I
+    iget v12, v1, Lorg/telegram/ui/WallpapersListActivity;->W:I
 
     .line 154
     .line 155
-    iget v13, v5, Lusc;->e:I
+    iget v13, v5, Laif;->e:I
 
     .line 156
     .line 157
@@ -2873,11 +2873,11 @@
 
     .line 160
     .line 161
-    iget v11, v1, Lorg/telegram/ui/WallpapersListActivity;->U:I
+    iget v11, v1, Lorg/telegram/ui/WallpapersListActivity;->X:I
 
     .line 162
     .line 163
-    iget v12, v5, Lusc;->f:I
+    iget v12, v5, Laif;->f:I
 
     .line 164
     .line 165
@@ -2889,7 +2889,7 @@
 
     .line 168
     :cond_7
-    instance-of v11, v5, Lorg/telegram/tgnet/TLRPC$TL_wallPaper;
+    instance-of v11, v5, Loqc;
 
     .line 169
     .line 170
@@ -2897,11 +2897,11 @@
 
     .line 171
     .line 172
-    check-cast v5, Lorg/telegram/tgnet/TLRPC$TL_wallPaper;
+    check-cast v5, Loqc;
 
     .line 173
     .line 174
-    iget-object v11, v5, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    iget-object v11, v5, Lkqc;->settings:Llqc;
 
     .line 175
     .line 176
@@ -2909,11 +2909,11 @@
 
     .line 177
     .line 178
-    iget-object v11, v1, Lorg/telegram/ui/WallpapersListActivity;->P:Ljava/lang/String;
+    iget-object v11, v1, Lorg/telegram/ui/WallpapersListActivity;->S:Ljava/lang/String;
 
     .line 179
     .line 180
-    iget-object v12, v5, Lorg/telegram/tgnet/TLRPC$WallPaper;->slug:Ljava/lang/String;
+    iget-object v12, v5, Lkqc;->slug:Ljava/lang/String;
 
     .line 181
     .line 182
@@ -2929,19 +2929,19 @@
 
     .line 187
     .line 188
-    iget v11, v1, Lorg/telegram/ui/WallpapersListActivity;->Q:I
+    iget v11, v1, Lorg/telegram/ui/WallpapersListActivity;->T:I
 
     .line 189
     .line 190
-    iget-object v12, v5, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    iget-object v12, v5, Lkqc;->settings:Llqc;
 
     .line 191
     .line 192
-    iget v12, v12, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->background_color:I
+    iget v12, v12, Llqc;->background_color:I
 
     .line 193
     .line 194
-    invoke-static {v12}, Lgkb;->Z0(I)I
+    invoke-static {v12}, Lw7e;->a1(I)I
 
     .line 195
     .line 196
@@ -2953,19 +2953,19 @@
 
     .line 199
     .line 200
-    iget v11, v1, Lorg/telegram/ui/WallpapersListActivity;->R:I
+    iget v11, v1, Lorg/telegram/ui/WallpapersListActivity;->U:I
 
     .line 201
     .line 202
-    iget-object v12, v5, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    iget-object v12, v5, Lkqc;->settings:Llqc;
 
     .line 203
     .line 204
-    iget v12, v12, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->second_background_color:I
+    iget v12, v12, Llqc;->second_background_color:I
 
     .line 205
     .line 206
-    invoke-static {v12}, Lgkb;->Z0(I)I
+    invoke-static {v12}, Lw7e;->a1(I)I
 
     .line 207
     .line 208
@@ -2977,19 +2977,19 @@
 
     .line 211
     .line 212
-    iget v11, v1, Lorg/telegram/ui/WallpapersListActivity;->S:I
+    iget v11, v1, Lorg/telegram/ui/WallpapersListActivity;->V:I
 
     .line 213
     .line 214
-    iget-object v12, v5, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    iget-object v12, v5, Lkqc;->settings:Llqc;
 
     .line 215
     .line 216
-    iget v12, v12, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->third_background_color:I
+    iget v12, v12, Llqc;->third_background_color:I
 
     .line 217
     .line 218
-    invoke-static {v12}, Lgkb;->Z0(I)I
+    invoke-static {v12}, Lw7e;->a1(I)I
 
     .line 219
     .line 220
@@ -3001,19 +3001,19 @@
 
     .line 223
     .line 224
-    iget v11, v1, Lorg/telegram/ui/WallpapersListActivity;->T:I
+    iget v11, v1, Lorg/telegram/ui/WallpapersListActivity;->W:I
 
     .line 225
     .line 226
-    iget-object v12, v5, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    iget-object v12, v5, Lkqc;->settings:Llqc;
 
     .line 227
     .line 228
-    iget v12, v12, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->fourth_background_color:I
+    iget v12, v12, Llqc;->fourth_background_color:I
 
     .line 229
     .line 230
-    invoke-static {v12}, Lgkb;->Z0(I)I
+    invoke-static {v12}, Lw7e;->a1(I)I
 
     .line 231
     .line 232
@@ -3025,7 +3025,7 @@
 
     .line 235
     .line 236
-    iget v11, v1, Lorg/telegram/ui/WallpapersListActivity;->R:I
+    iget v11, v1, Lorg/telegram/ui/WallpapersListActivity;->U:I
 
     .line 237
     .line 238
@@ -3033,19 +3033,19 @@
 
     .line 239
     .line 240
-    iget v11, v1, Lorg/telegram/ui/WallpapersListActivity;->U:I
+    iget v11, v1, Lorg/telegram/ui/WallpapersListActivity;->X:I
 
     .line 241
     .line 242
-    iget-object v12, v5, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    iget-object v12, v5, Lkqc;->settings:Llqc;
 
     .line 243
     .line 244
-    iget v12, v12, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->rotation:I
+    iget v12, v12, Llqc;->rotation:I
 
     .line 245
     .line 246
-    invoke-static {v12, v8}, Lnl;->s1(IZ)I
+    invoke-static {v12, v8}, Lgm;->u1(IZ)I
 
     .line 247
     .line 248
@@ -3058,11 +3058,11 @@
     .line 251
     .line 252
     :cond_8
-    iget-object v11, v5, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    iget-object v11, v5, Lkqc;->settings:Llqc;
 
     .line 253
     .line 254
-    iget v11, v11, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->intensity:I
+    iget v11, v11, Llqc;->intensity:I
 
     .line 255
     .line 256
@@ -3072,7 +3072,7 @@
     div-float/2addr v11, v4
 
     .line 258
-    invoke-static {v11}, Lgkb;->T0(F)F
+    invoke-static {v11}, Lw7e;->U0(F)F
 
     .line 259
     .line 260
@@ -3080,7 +3080,7 @@
     move-result v11
 
     .line 262
-    iget v12, v1, Lorg/telegram/ui/WallpapersListActivity;->V:F
+    iget v12, v1, Lorg/telegram/ui/WallpapersListActivity;->Y:F
 
     .line 263
     .line 264
@@ -3118,7 +3118,7 @@
     .line 278
     :cond_b
     :goto_2
-    instance-of v0, v5, Lorg/telegram/tgnet/TLRPC$WallPaper;
+    instance-of v0, v5, Lkqc;
 
     .line 279
     .line 280
@@ -3129,19 +3129,19 @@
     move-object v0, v5
 
     .line 283
-    check-cast v0, Lorg/telegram/tgnet/TLRPC$TL_wallPaper;
+    check-cast v0, Loqc;
 
     .line 284
     .line 285
-    sget-object v2, Lgkb;->I:Lfkb;
+    sget-object v2, Lw7e;->I:Lv7e;
 
     .line 286
     .line 287
-    iget-object v2, v2, Lfkb;->j0:Lbkb;
+    iget-object v2, v2, Lv7e;->m0:Lr7e;
 
     .line 288
     .line 289
-    iget-object v2, v0, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    iget-object v2, v0, Lkqc;->settings:Llqc;
 
     .line 290
     .line 291
@@ -3149,15 +3149,15 @@
 
     .line 292
     .line 293
-    iget v11, v1, Lorg/telegram/ui/WallpapersListActivity;->Q:I
+    iget v11, v1, Lorg/telegram/ui/WallpapersListActivity;->T:I
 
     .line 294
     .line 295
-    iget v2, v2, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->background_color:I
+    iget v2, v2, Llqc;->background_color:I
 
     .line 296
     .line 297
-    invoke-static {v2}, Lgkb;->Z0(I)I
+    invoke-static {v2}, Lw7e;->a1(I)I
 
     .line 298
     .line 299
@@ -3169,19 +3169,19 @@
 
     .line 302
     .line 303
-    iget v2, v1, Lorg/telegram/ui/WallpapersListActivity;->R:I
+    iget v2, v1, Lorg/telegram/ui/WallpapersListActivity;->U:I
 
     .line 304
     .line 305
-    iget-object v11, v0, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    iget-object v11, v0, Lkqc;->settings:Llqc;
 
     .line 306
     .line 307
-    iget v11, v11, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->second_background_color:I
+    iget v11, v11, Llqc;->second_background_color:I
 
     .line 308
     .line 309
-    invoke-static {v11}, Lgkb;->Z0(I)I
+    invoke-static {v11}, Lw7e;->a1(I)I
 
     .line 310
     .line 311
@@ -3193,19 +3193,19 @@
 
     .line 314
     .line 315
-    iget v2, v1, Lorg/telegram/ui/WallpapersListActivity;->S:I
+    iget v2, v1, Lorg/telegram/ui/WallpapersListActivity;->V:I
 
     .line 316
     .line 317
-    iget-object v11, v0, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    iget-object v11, v0, Lkqc;->settings:Llqc;
 
     .line 318
     .line 319
-    iget v11, v11, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->third_background_color:I
+    iget v11, v11, Llqc;->third_background_color:I
 
     .line 320
     .line 321
-    invoke-static {v11}, Lgkb;->Z0(I)I
+    invoke-static {v11}, Lw7e;->a1(I)I
 
     .line 322
     .line 323
@@ -3217,19 +3217,19 @@
 
     .line 326
     .line 327
-    iget v2, v1, Lorg/telegram/ui/WallpapersListActivity;->T:I
+    iget v2, v1, Lorg/telegram/ui/WallpapersListActivity;->W:I
 
     .line 328
     .line 329
-    iget-object v11, v0, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    iget-object v11, v0, Lkqc;->settings:Llqc;
 
     .line 330
     .line 331
-    iget v11, v11, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->fourth_background_color:I
+    iget v11, v11, Llqc;->fourth_background_color:I
 
     .line 332
     .line 333
-    invoke-static {v11}, Lgkb;->Z0(I)I
+    invoke-static {v11}, Lw7e;->a1(I)I
 
     .line 334
     .line 335
@@ -3241,7 +3241,7 @@
 
     .line 338
     .line 339
-    iget v2, v1, Lorg/telegram/ui/WallpapersListActivity;->R:I
+    iget v2, v1, Lorg/telegram/ui/WallpapersListActivity;->U:I
 
     .line 340
     .line 341
@@ -3249,7 +3249,7 @@
 
     .line 342
     .line 343
-    iget v2, v1, Lorg/telegram/ui/WallpapersListActivity;->S:I
+    iget v2, v1, Lorg/telegram/ui/WallpapersListActivity;->V:I
 
     .line 344
     .line 345
@@ -3257,19 +3257,19 @@
 
     .line 346
     .line 347
-    iget v2, v1, Lorg/telegram/ui/WallpapersListActivity;->U:I
+    iget v2, v1, Lorg/telegram/ui/WallpapersListActivity;->X:I
 
     .line 348
     .line 349
-    iget-object v11, v0, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    iget-object v11, v0, Lkqc;->settings:Llqc;
 
     .line 350
     .line 351
-    iget v11, v11, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->rotation:I
+    iget v11, v11, Llqc;->rotation:I
 
     .line 352
     .line 353
-    invoke-static {v11, v8}, Lnl;->s1(IZ)I
+    invoke-static {v11, v8}, Lgm;->u1(IZ)I
 
     .line 354
     .line 355
@@ -3281,11 +3281,11 @@
 
     .line 358
     .line 359
-    iget-object v2, v0, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    iget-object v2, v0, Lkqc;->settings:Llqc;
 
     .line 360
     .line 361
-    iget v2, v2, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->intensity:I
+    iget v2, v2, Llqc;->intensity:I
 
     .line 362
     .line 363
@@ -3295,7 +3295,7 @@
     div-float/2addr v2, v4
 
     .line 365
-    invoke-static {v2}, Lgkb;->T0(F)F
+    invoke-static {v2}, Lw7e;->U0(F)F
 
     .line 366
     .line 367
@@ -3303,7 +3303,7 @@
     move-result v2
 
     .line 369
-    iget v4, v1, Lorg/telegram/ui/WallpapersListActivity;->V:F
+    iget v4, v1, Lorg/telegram/ui/WallpapersListActivity;->Y:F
 
     .line 370
     .line 371
@@ -3327,7 +3327,7 @@
     .line 379
     .line 380
     :cond_c
-    iget-object v2, v1, Lorg/telegram/ui/WallpapersListActivity;->P:Ljava/lang/String;
+    iget-object v2, v1, Lorg/telegram/ui/WallpapersListActivity;->S:Ljava/lang/String;
 
     .line 381
     .line 382
@@ -3349,7 +3349,7 @@
 
     .line 388
     :goto_3
-    iget-wide v11, v0, Lorg/telegram/tgnet/TLRPC$WallPaper;->id:J
+    iget-wide v11, v0, Lkqc;->id:J
 
     .line 389
     .line 390
@@ -3374,11 +3374,11 @@
 
     .line 398
     :cond_e
-    iget-object v2, v1, Lorg/telegram/ui/WallpapersListActivity;->P:Ljava/lang/String;
+    iget-object v2, v1, Lorg/telegram/ui/WallpapersListActivity;->S:Ljava/lang/String;
 
     .line 399
     .line 400
-    instance-of v0, v5, Lusc;
+    instance-of v0, v5, Laif;
 
     .line 401
     .line 402
@@ -3389,11 +3389,11 @@
     move-object v0, v5
 
     .line 405
-    check-cast v0, Lusc;
+    check-cast v0, Laif;
 
     .line 406
     .line 407
-    iget-object v0, v0, Lusc;->k:Lorg/telegram/tgnet/TLRPC$WallPaper;
+    iget-object v0, v0, Laif;->k:Lkqc;
 
     .line 408
     .line 409
@@ -3401,7 +3401,7 @@
 
     .line 410
     .line 411
-    iget-wide v11, v0, Lorg/telegram/tgnet/TLRPC$WallPaper;->id:J
+    iget-wide v11, v0, Lkqc;->id:J
 
     .line 412
     .line 413
@@ -3430,7 +3430,7 @@
 
     .line 421
     :goto_5
-    invoke-static {}, Lgkb;->C0()Lfkb;
+    invoke-static {}, Lw7e;->B0()Lv7e;
 
     .line 422
     .line 423
@@ -3438,7 +3438,7 @@
     move-result-object v0
 
     .line 425
-    invoke-virtual {v0}, Lfkb;->o()Z
+    invoke-virtual {v0}, Lv7e;->o()Z
 
     .line 426
     .line 427
@@ -3447,11 +3447,11 @@
 
     .line 429
     :try_start_0
-    new-instance v0, Lmsc;
+    new-instance v0, Lvhf;
 
     .line 430
     .line 431
-    invoke-direct/range {v0 .. v5}, Lmsc;-><init>(Lorg/telegram/ui/WallpapersListActivity;JLjava/lang/String;Z)V
+    invoke-direct/range {v0 .. v5}, Lvhf;-><init>(Lorg/telegram/ui/WallpapersListActivity;JLjava/lang/String;Z)V
 
     .line 432
     .line 433
@@ -3470,13 +3470,13 @@
     move-exception v0
 
     .line 439
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 440
     .line 441
     .line 442
     :goto_6
-    invoke-static {}, Lgkb;->g1()Z
+    invoke-static {}, Lw7e;->f1()Z
 
     .line 443
     .line 444
@@ -3488,7 +3488,7 @@
 
     .line 447
     .line 448
-    sget-object v0, Lgkb;->g0:Ljava/lang/String;
+    sget-object v0, Lw7e;->e0:Ljava/lang/String;
 
     .line 449
     .line 450
@@ -3504,7 +3504,7 @@
 
     .line 455
     .line 456
-    iget-object v0, v1, Lorg/telegram/ui/WallpapersListActivity;->F:Lvsc;
+    iget-object v0, v1, Lorg/telegram/ui/WallpapersListActivity;->I:Lbif;
 
     .line 457
     .line 458
@@ -3512,7 +3512,7 @@
 
     .line 459
     .line 460
-    new-instance v0, Lvsc;
+    new-instance v0, Lbif;
 
     .line 461
     .line 462
@@ -3525,22 +3525,22 @@
 
     .line 466
     .line 467
-    iput-object v2, v0, Lvsc;->a:Ljava/lang/String;
+    iput-object v2, v0, Lbif;->a:Ljava/lang/String;
 
     .line 468
     .line 469
     const/4 v2, -0x2
 
     .line 470
-    iput v2, v0, Lvsc;->b:I
+    iput v2, v0, Lbif;->b:I
 
     .line 471
     .line 472
-    iput v2, v0, Lvsc;->c:I
+    iput v2, v0, Lbif;->c:I
 
     .line 473
     .line 474
-    iput-object v0, v1, Lorg/telegram/ui/WallpapersListActivity;->F:Lvsc;
+    iput-object v0, v1, Lorg/telegram/ui/WallpapersListActivity;->I:Lbif;
 
     .line 475
     .line 476
@@ -3554,16 +3554,16 @@
 
     .line 480
     :cond_11
-    iput-object v6, v1, Lorg/telegram/ui/WallpapersListActivity;->F:Lvsc;
+    iput-object v6, v1, Lorg/telegram/ui/WallpapersListActivity;->I:Lbif;
 
     .line 481
     .line 482
     :goto_7
-    sget-object v0, Lgkb;->I:Lfkb;
+    sget-object v0, Lw7e;->I:Lv7e;
 
     .line 483
     .line 484
-    iget-object v2, v1, Lorg/telegram/ui/WallpapersListActivity;->P:Ljava/lang/String;
+    iget-object v2, v1, Lorg/telegram/ui/WallpapersListActivity;->S:Ljava/lang/String;
 
     .line 485
     .line 486
@@ -3586,7 +3586,7 @@
 
     .line 494
     .line 495
-    iget-object v2, v1, Lorg/telegram/ui/WallpapersListActivity;->P:Ljava/lang/String;
+    iget-object v2, v1, Lorg/telegram/ui/WallpapersListActivity;->S:Ljava/lang/String;
 
     .line 496
     .line 497
@@ -3611,7 +3611,7 @@
 
     .line 506
     .line 507
-    iget v0, v1, Lorg/telegram/ui/WallpapersListActivity;->Q:I
+    iget v0, v1, Lorg/telegram/ui/WallpapersListActivity;->T:I
 
     .line 508
     .line 509
@@ -3619,7 +3619,7 @@
 
     .line 510
     .line 511
-    iget-object v0, v1, Lorg/telegram/ui/WallpapersListActivity;->P:Ljava/lang/String;
+    iget-object v0, v1, Lorg/telegram/ui/WallpapersListActivity;->S:Ljava/lang/String;
 
     .line 512
     .line 513
@@ -3635,7 +3635,7 @@
 
     .line 518
     .line 519
-    iget v11, v1, Lorg/telegram/ui/WallpapersListActivity;->R:I
+    iget v11, v1, Lorg/telegram/ui/WallpapersListActivity;->U:I
 
     .line 520
     .line 521
@@ -3643,7 +3643,7 @@
 
     .line 522
     .line 523
-    iget v12, v1, Lorg/telegram/ui/WallpapersListActivity;->S:I
+    iget v12, v1, Lorg/telegram/ui/WallpapersListActivity;->V:I
 
     .line 524
     .line 525
@@ -3651,7 +3651,7 @@
 
     .line 526
     .line 527
-    iget v13, v1, Lorg/telegram/ui/WallpapersListActivity;->T:I
+    iget v13, v1, Lorg/telegram/ui/WallpapersListActivity;->W:I
 
     .line 528
     .line 529
@@ -3659,32 +3659,32 @@
 
     .line 530
     .line 531
-    new-instance v9, Lusc;
+    new-instance v9, Laif;
 
     .line 532
     .line 533
-    iget-object v14, v1, Lorg/telegram/ui/WallpapersListActivity;->P:Ljava/lang/String;
+    iget-object v14, v1, Lorg/telegram/ui/WallpapersListActivity;->S:Ljava/lang/String;
 
     .line 534
     .line 535
-    iget v10, v1, Lorg/telegram/ui/WallpapersListActivity;->Q:I
+    iget v10, v1, Lorg/telegram/ui/WallpapersListActivity;->T:I
 
     .line 536
     .line 537
-    invoke-direct/range {v9 .. v14}, Lusc;-><init>(IIIILjava/lang/String;)V
+    invoke-direct/range {v9 .. v14}, Laif;-><init>(IIIILjava/lang/String;)V
 
     .line 538
     .line 539
     .line 540
-    iput-object v9, v1, Lorg/telegram/ui/WallpapersListActivity;->x:Lusc;
+    iput-object v9, v1, Lorg/telegram/ui/WallpapersListActivity;->x:Laif;
 
     .line 541
     .line 542
-    iget v0, v1, Lorg/telegram/ui/WallpapersListActivity;->U:I
+    iget v0, v1, Lorg/telegram/ui/WallpapersListActivity;->X:I
 
     .line 543
     .line 544
-    iput v0, v9, Lusc;->f:I
+    iput v0, v9, Laif;->f:I
 
     .line 545
     .line 546
@@ -3692,28 +3692,28 @@
 
     .line 547
     :cond_13
-    new-instance v9, Lusc;
+    new-instance v9, Laif;
 
     .line 548
     .line 549
-    iget-object v0, v1, Lorg/telegram/ui/WallpapersListActivity;->P:Ljava/lang/String;
+    iget-object v0, v1, Lorg/telegram/ui/WallpapersListActivity;->S:Ljava/lang/String;
 
     .line 550
     .line 551
-    iget v2, v1, Lorg/telegram/ui/WallpapersListActivity;->Q:I
+    iget v2, v1, Lorg/telegram/ui/WallpapersListActivity;->T:I
 
     .line 552
     .line 553
-    iget v5, v1, Lorg/telegram/ui/WallpapersListActivity;->U:I
+    iget v5, v1, Lorg/telegram/ui/WallpapersListActivity;->X:I
 
     .line 554
     .line 555
-    invoke-direct {v9, v2, v11, v5, v0}, Lusc;-><init>(IIILjava/lang/String;)V
+    invoke-direct {v9, v2, v11, v5, v0}, Laif;-><init>(IIILjava/lang/String;)V
 
     .line 556
     .line 557
     .line 558
-    iput-object v9, v1, Lorg/telegram/ui/WallpapersListActivity;->x:Lusc;
+    iput-object v9, v1, Lorg/telegram/ui/WallpapersListActivity;->x:Laif;
 
     .line 559
     .line 560
@@ -3728,7 +3728,7 @@
     .line 564
     .line 565
     :cond_14
-    iget-object v2, v1, Lorg/telegram/ui/WallpapersListActivity;->P:Ljava/lang/String;
+    iget-object v2, v1, Lorg/telegram/ui/WallpapersListActivity;->S:Ljava/lang/String;
 
     .line 566
     .line 567
@@ -3744,7 +3744,7 @@
 
     .line 572
     .line 573
-    iget v14, v1, Lorg/telegram/ui/WallpapersListActivity;->Q:I
+    iget v14, v1, Lorg/telegram/ui/WallpapersListActivity;->T:I
 
     .line 574
     .line 575
@@ -3752,7 +3752,7 @@
 
     .line 576
     .line 577
-    iget-object v0, v0, Lfkb;->j0:Lbkb;
+    iget-object v0, v0, Lv7e;->m0:Lr7e;
 
     .line 578
     .line 579
@@ -3760,35 +3760,35 @@
 
     .line 580
     .line 581
-    new-instance v12, Lusc;
+    new-instance v12, Laif;
 
     .line 582
     .line 583
-    iget-object v13, v1, Lorg/telegram/ui/WallpapersListActivity;->P:Ljava/lang/String;
+    iget-object v13, v1, Lorg/telegram/ui/WallpapersListActivity;->S:Ljava/lang/String;
 
     .line 584
     .line 585
-    iget v15, v1, Lorg/telegram/ui/WallpapersListActivity;->R:I
+    iget v15, v1, Lorg/telegram/ui/WallpapersListActivity;->U:I
 
     .line 586
     .line 587
-    iget v0, v1, Lorg/telegram/ui/WallpapersListActivity;->S:I
+    iget v0, v1, Lorg/telegram/ui/WallpapersListActivity;->V:I
 
     .line 588
     .line 589
-    iget v2, v1, Lorg/telegram/ui/WallpapersListActivity;->T:I
+    iget v2, v1, Lorg/telegram/ui/WallpapersListActivity;->W:I
 
     .line 590
     .line 591
-    iget v5, v1, Lorg/telegram/ui/WallpapersListActivity;->U:I
+    iget v5, v1, Lorg/telegram/ui/WallpapersListActivity;->X:I
 
     .line 592
     .line 593
-    iget v6, v1, Lorg/telegram/ui/WallpapersListActivity;->V:F
+    iget v6, v1, Lorg/telegram/ui/WallpapersListActivity;->Y:F
 
     .line 594
     .line 595
-    iget-boolean v9, v1, Lorg/telegram/ui/WallpapersListActivity;->W:Z
+    iget-boolean v9, v1, Lorg/telegram/ui/WallpapersListActivity;->Z:Z
 
     .line 596
     .line 597
@@ -3812,16 +3812,16 @@
 
     .line 606
     .line 607
-    invoke-direct/range {v12 .. v20}, Lusc;-><init>(Ljava/lang/String;IIIIIFZ)V
+    invoke-direct/range {v12 .. v20}, Laif;-><init>(Ljava/lang/String;IIIIIFZ)V
 
     .line 608
     .line 609
     .line 610
-    iput-object v12, v1, Lorg/telegram/ui/WallpapersListActivity;->x:Lusc;
+    iput-object v12, v1, Lorg/telegram/ui/WallpapersListActivity;->x:Laif;
 
     .line 611
     .line 612
-    iput-object v11, v12, Lusc;->g:Lorg/telegram/tgnet/TLRPC$TL_wallPaper;
+    iput-object v11, v12, Laif;->g:Loqc;
 
     .line 613
     .line 614
@@ -3834,7 +3834,7 @@
 
     .line 618
     :cond_15
-    iget v14, v1, Lorg/telegram/ui/WallpapersListActivity;->Q:I
+    iget v14, v1, Lorg/telegram/ui/WallpapersListActivity;->T:I
 
     .line 619
     .line 620
@@ -3842,7 +3842,7 @@
 
     .line 621
     .line 622
-    iget v15, v1, Lorg/telegram/ui/WallpapersListActivity;->R:I
+    iget v15, v1, Lorg/telegram/ui/WallpapersListActivity;->U:I
 
     .line 623
     .line 624
@@ -3850,7 +3850,7 @@
 
     .line 625
     .line 626
-    iget v0, v1, Lorg/telegram/ui/WallpapersListActivity;->S:I
+    iget v0, v1, Lorg/telegram/ui/WallpapersListActivity;->V:I
 
     .line 627
     .line 628
@@ -3858,15 +3858,15 @@
 
     .line 629
     .line 630
-    new-instance v13, Lusc;
+    new-instance v13, Laif;
 
     .line 631
     .line 632
-    iget-object v2, v1, Lorg/telegram/ui/WallpapersListActivity;->P:Ljava/lang/String;
+    iget-object v2, v1, Lorg/telegram/ui/WallpapersListActivity;->S:Ljava/lang/String;
 
     .line 633
     .line 634
-    iget v5, v1, Lorg/telegram/ui/WallpapersListActivity;->T:I
+    iget v5, v1, Lorg/telegram/ui/WallpapersListActivity;->W:I
 
     .line 635
     .line 636
@@ -3882,20 +3882,20 @@
 
     .line 641
     .line 642
-    invoke-direct/range {v13 .. v18}, Lusc;-><init>(IIIILjava/lang/String;)V
+    invoke-direct/range {v13 .. v18}, Laif;-><init>(IIIILjava/lang/String;)V
 
     .line 643
     .line 644
     .line 645
-    iput-object v13, v1, Lorg/telegram/ui/WallpapersListActivity;->x:Lusc;
+    iput-object v13, v1, Lorg/telegram/ui/WallpapersListActivity;->x:Laif;
 
     .line 646
     .line 647
-    iget v0, v1, Lorg/telegram/ui/WallpapersListActivity;->U:I
+    iget v0, v1, Lorg/telegram/ui/WallpapersListActivity;->X:I
 
     .line 648
     .line 649
-    iput v0, v13, Lusc;->f:I
+    iput v0, v13, Laif;->f:I
 
     .line 650
     .line 651
@@ -3903,24 +3903,24 @@
 
     .line 652
     :cond_16
-    new-instance v13, Lusc;
+    new-instance v13, Laif;
 
     .line 653
     .line 654
-    iget-object v0, v1, Lorg/telegram/ui/WallpapersListActivity;->P:Ljava/lang/String;
+    iget-object v0, v1, Lorg/telegram/ui/WallpapersListActivity;->S:Ljava/lang/String;
 
     .line 655
     .line 656
-    iget v2, v1, Lorg/telegram/ui/WallpapersListActivity;->U:I
+    iget v2, v1, Lorg/telegram/ui/WallpapersListActivity;->X:I
 
     .line 657
     .line 658
-    invoke-direct {v13, v14, v15, v2, v0}, Lusc;-><init>(IIILjava/lang/String;)V
+    invoke-direct {v13, v14, v15, v2, v0}, Laif;-><init>(IIILjava/lang/String;)V
 
     .line 659
     .line 660
     .line 661
-    iput-object v13, v1, Lorg/telegram/ui/WallpapersListActivity;->x:Lusc;
+    iput-object v13, v1, Lorg/telegram/ui/WallpapersListActivity;->x:Laif;
 
     .line 662
     .line 663
@@ -3934,7 +3934,7 @@
 
     .line 667
     :cond_17
-    iget-object v2, v0, Lfkb;->j0:Lbkb;
+    iget-object v2, v0, Lv7e;->m0:Lr7e;
 
     .line 668
     .line 669
@@ -3942,7 +3942,7 @@
 
     .line 670
     .line 671
-    iget-object v2, v1, Lorg/telegram/ui/WallpapersListActivity;->P:Ljava/lang/String;
+    iget-object v2, v1, Lorg/telegram/ui/WallpapersListActivity;->S:Ljava/lang/String;
 
     .line 672
     .line 673
@@ -3958,23 +3958,23 @@
 
     .line 678
     .line 679
-    new-instance v2, Lvsc;
+    new-instance v2, Lbif;
 
     .line 680
     .line 681
-    iget-object v5, v1, Lorg/telegram/ui/WallpapersListActivity;->P:Ljava/lang/String;
+    iget-object v5, v1, Lorg/telegram/ui/WallpapersListActivity;->S:Ljava/lang/String;
 
     .line 682
     .line 683
-    iget-object v6, v0, Lfkb;->j0:Lbkb;
+    iget-object v6, v0, Lv7e;->m0:Lr7e;
 
     .line 684
     .line 685
-    iget-object v6, v6, Lbkb;->a:Ljava/lang/String;
+    iget-object v6, v6, Lr7e;->a:Ljava/lang/String;
 
     .line 686
     .line 687
-    invoke-static {v6}, Lxrc;->e(Ljava/lang/String;)Ljava/io/File;
+    invoke-static {v6}, Lghf;->e(Ljava/lang/String;)Ljava/io/File;
 
     .line 688
     .line 689
@@ -3982,15 +3982,15 @@
     move-result-object v6
 
     .line 691
-    iget-object v0, v0, Lfkb;->j0:Lbkb;
+    iget-object v0, v0, Lv7e;->m0:Lr7e;
 
     .line 692
     .line 693
-    iget-object v0, v0, Lbkb;->b:Ljava/lang/String;
+    iget-object v0, v0, Lr7e;->b:Ljava/lang/String;
 
     .line 694
     .line 695
-    invoke-static {v0}, Lxrc;->e(Ljava/lang/String;)Ljava/io/File;
+    invoke-static {v0}, Lghf;->e(Ljava/lang/String;)Ljava/io/File;
 
     .line 696
     .line 697
@@ -3998,16 +3998,16 @@
     move-result-object v0
 
     .line 699
-    invoke-direct {v2, v6, v0, v5}, Lvsc;-><init>(Ljava/io/File;Ljava/io/File;Ljava/lang/String;)V
+    invoke-direct {v2, v6, v0, v5}, Lbif;-><init>(Ljava/io/File;Ljava/io/File;Ljava/lang/String;)V
 
     .line 700
     .line 701
     .line 702
-    iput-object v2, v1, Lorg/telegram/ui/WallpapersListActivity;->y:Lvsc;
+    iput-object v2, v1, Lorg/telegram/ui/WallpapersListActivity;->y:Lbif;
 
     .line 703
     .line 704
-    iget-object v0, v1, Lorg/telegram/ui/WallpapersListActivity;->F:Lvsc;
+    iget-object v0, v1, Lorg/telegram/ui/WallpapersListActivity;->I:Lbif;
 
     .line 705
     .line 706
@@ -4033,7 +4033,7 @@
     .line 714
     :cond_19
     :goto_b
-    iget-object v0, v1, Lorg/telegram/ui/WallpapersListActivity;->P:Ljava/lang/String;
+    iget-object v0, v1, Lorg/telegram/ui/WallpapersListActivity;->S:Ljava/lang/String;
 
     .line 715
     .line 716
@@ -4061,7 +4061,7 @@
 
     .line 727
     .line 728
-    iget-object v0, v1, Lorg/telegram/ui/WallpapersListActivity;->E:Lusc;
+    iget-object v0, v1, Lorg/telegram/ui/WallpapersListActivity;->H:Laif;
 
     .line 729
     .line 730
@@ -4074,7 +4074,7 @@
 
     .line 734
     :cond_1a
-    iget-object v0, v1, Lorg/telegram/ui/WallpapersListActivity;->E:Lusc;
+    iget-object v0, v1, Lorg/telegram/ui/WallpapersListActivity;->H:Laif;
 
     .line 735
     .line 736
@@ -4084,7 +4084,7 @@
     .line 738
     .line 739
     :goto_c
-    invoke-virtual {v1}, Lorg/telegram/ui/WallpapersListActivity;->H0()V
+    invoke-virtual {v1}, Lorg/telegram/ui/WallpapersListActivity;->P0()V
 
     .line 740
     .line 741
@@ -4092,15 +4092,15 @@
     return-void
 .end method
 
-.method public final C0()V
+.method public final K0()V
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Ltha;->L()Z
+    invoke-virtual {v0}, Lgia;->N()Z
 
     .line 4
     .line 5
@@ -4112,7 +4112,7 @@
 
     .line 8
     .line 9
-    iget-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->f0:Landroid/util/LongSparseArray;
+    iget-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->i0:Landroid/util/LongSparseArray;
 
     .line 10
     .line 11
@@ -4121,22 +4121,22 @@
     .line 12
     .line 13
     .line 14
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
 
     .line 15
     .line 16
-    invoke-virtual {v0}, Ltha;->K()V
+    invoke-virtual {v0}, Lgia;->M()V
 
     .line 17
     .line 18
     .line 19
-    invoke-virtual {p0}, Lorg/telegram/ui/WallpapersListActivity;->I0()V
+    invoke-virtual {p0}, Lorg/telegram/ui/WallpapersListActivity;->Q0()V
 
     .line 20
     .line 21
     .line 22
     :cond_0
-    new-instance v0, Lsd;
+    new-instance v0, Lve;
 
     .line 23
     .line 24
@@ -4154,32 +4154,32 @@
     const/4 v3, 0x0
 
     .line 30
-    invoke-direct {v0, v2, v3, v1}, Lsd;-><init>(ILckb;Landroid/content/Context;)V
+    invoke-direct {v0, v2, v3, v1}, Lve;-><init>(ILs7e;Landroid/content/Context;)V
 
     .line 31
     .line 32
     .line 33
-    iput-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->M:Lsd;
+    iput-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->P:Lve;
 
     .line 34
     .line 35
     const/4 v1, 0x0
 
     .line 36
-    iput-boolean v1, v0, Lsd;->j0:Z
+    iput-boolean v1, v0, Lve;->m0:Z
 
     .line 37
     .line 38
-    invoke-virtual {v0}, Lsd;->show()V
+    invoke-virtual {v0}, Lve;->show()V
 
     .line 39
     .line 40
     .line 41
-    new-instance v0, Lorg/telegram/tgnet/tl/TL_account$resetWallPapers;
+    new-instance v0, Lqad;
 
     .line 42
     .line 43
-    invoke-direct {v0}, Lorg/telegram/tgnet/tl/TL_account$resetWallPapers;-><init>()V
+    invoke-direct {v0}, Lorg/telegram/tgnet/TLMethod;-><init>()V
 
     .line 44
     .line 45
@@ -4196,20 +4196,20 @@
     move-result-object v1
 
     .line 52
-    new-instance v2, Lwj9;
+    new-instance v2, Li0a;
 
     .line 53
     .line 54
-    const/16 v3, 0x1b
+    const/16 v3, 0x19
 
     .line 55
     .line 56
-    invoke-direct {v2, p0, v3}, Lwj9;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v2, p0, v3}, Li0a;-><init>(Ljava/lang/Object;B)V
 
     .line 57
     .line 58
     .line 59
-    invoke-virtual {v1, v0, v2}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/RequestDelegate;)I
+    invoke-virtual {v1, v0, v2}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLMethod;Lorg/telegram/tgnet/RequestDelegate;)I
 
     .line 60
     .line 61
@@ -4217,7 +4217,7 @@
     return-void
 .end method
 
-.method public final D0(I)V
+.method public final L0(I)V
     .locals 4
 
     .line 1
@@ -4233,11 +4233,11 @@
 
     .line 6
     .line 7
-    iget-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->G:Lh49;
+    iget-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->J:Lo59;
 
     .line 8
     .line 9
-    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView;->getAdapter()Lm49;
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView;->getAdapter()Ls59;
 
     .line 10
     .line 11
@@ -4245,7 +4245,7 @@
     move-result-object v0
 
     .line 13
-    iget-object v1, p0, Lorg/telegram/ui/WallpapersListActivity;->I:Lysc;
+    iget-object v1, p0, Lorg/telegram/ui/WallpapersListActivity;->L:Ldif;
 
     .line 14
     .line 15
@@ -4261,11 +4261,11 @@
 
     .line 20
     .line 21
-    iget-object p0, p0, Lorg/telegram/ui/WallpapersListActivity;->N:Lkj2;
+    iget-object p0, p0, Lorg/telegram/ui/WallpapersListActivity;->Q:Lmj2;
 
     .line 22
     .line 23
-    invoke-virtual {p0}, Lkj2;->t()V
+    invoke-virtual {p0}, Lmj2;->z()V
 
     .line 24
     .line 25
@@ -4294,11 +4294,11 @@
     .line 35
     .line 36
     .line 37
-    iget-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->d0:Ljava/util/ArrayList;
+    iget-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->g0:Ljava/util/ArrayList;
 
     .line 38
     .line 39
-    iput-object v0, p1, Lorg/telegram/ui/WallpapersListActivity;->d0:Ljava/util/ArrayList;
+    iput-object v0, p1, Lorg/telegram/ui/WallpapersListActivity;->g0:Ljava/util/ArrayList;
 
     .line 40
     .line 41
@@ -4336,7 +4336,7 @@
     .line 56
     .line 57
     .line 58
-    const v0, 0x7f0fdbf2
+    const v0, 0x7f0fdb83
 
     .line 59
     .line 60
@@ -4344,7 +4344,7 @@
     const/4 v1, 0x0
 
     .line 62
-    invoke-static {v0, v1}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 63
     .line 64
@@ -4352,20 +4352,20 @@
     move-result-object v0
 
     .line 66
-    iget-object v2, p1, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;->a:Lsd;
+    iget-object v2, p1, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;->a:Lve;
 
     .line 67
     .line 68
-    iput-object v0, v2, Lsd;->S:Ljava/lang/CharSequence;
+    iput-object v0, v2, Lve;->V:Ljava/lang/CharSequence;
 
     .line 69
     .line 70
-    const v0, 0x7f0fdbf3
+    const v0, 0x7f0fdb84
 
     .line 71
     .line 72
     .line 73
-    invoke-static {v0, v1}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 74
     .line 75
@@ -4373,16 +4373,16 @@
     move-result-object v0
 
     .line 77
-    iput-object v0, v2, Lsd;->U:Ljava/lang/CharSequence;
+    iput-object v0, v2, Lve;->X:Ljava/lang/CharSequence;
 
     .line 78
     .line 79
-    const v0, 0x7f0fdbfe
+    const v0, 0x7f0fdb8f
 
     .line 80
     .line 81
     .line 82
-    invoke-static {v0, v1}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 83
     .line 84
@@ -4390,26 +4390,26 @@
     move-result-object v0
 
     .line 86
-    new-instance v3, Losc;
+    new-instance v3, Lwhf;
 
     .line 87
     .line 88
-    invoke-direct {v3, p0}, Losc;-><init>(Lorg/telegram/ui/WallpapersListActivity;)V
+    invoke-direct {v3, p0}, Lwhf;-><init>(Lorg/telegram/ui/WallpapersListActivity;)V
 
     .line 89
     .line 90
     .line 91
-    invoke-virtual {p1, v0, v3}, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;->j(Ljava/lang/CharSequence;Lpd;)V
+    invoke-virtual {p1, v0, v3}, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;->j(Ljava/lang/CharSequence;Lne;)V
 
     .line 92
     .line 93
     .line 94
-    const v0, 0x7f0ff673
+    const v0, 0x7f0ff654
 
     .line 95
     .line 96
     .line 97
-    invoke-static {v0, v1}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 98
     .line 99
@@ -4417,7 +4417,7 @@
     move-result-object v0
 
     .line 101
-    invoke-virtual {p1, v0, v1}, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;->g(Ljava/lang/String;Lpd;)V
+    invoke-virtual {p1, v0, v1}, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;->g(Ljava/lang/String;Lne;)V
 
     .line 102
     .line 103
@@ -4430,7 +4430,7 @@
     const/4 p0, -0x1
 
     .line 108
-    invoke-virtual {v2, p0}, Lsd;->f(I)Landroid/view/View;
+    invoke-virtual {v2, p0}, Lve;->d(I)Landroid/view/View;
 
     .line 109
     .line 110
@@ -4446,11 +4446,11 @@
 
     .line 115
     .line 116
-    sget p1, Lgkb;->q7:I
+    sget p1, Lw7e;->k7:I
 
     .line 117
     .line 118
-    invoke-static {p0, p1, v1}, Lelb;->W(Landroid/widget/TextView;ILckb;)V
+    invoke-static {p0, p1, v1}, Lz8e;->W(Landroid/widget/TextView;ILs7e;)V
 
     .line 119
     .line 120
@@ -4459,7 +4459,7 @@
     return-void
 .end method
 
-.method public final E0(Z)V
+.method public final M0(Z)V
     .locals 10
 
     .line 1
@@ -4471,7 +4471,7 @@
 
     .line 4
     .line 5
-    iget-object v2, p0, Lorg/telegram/ui/WallpapersListActivity;->Y:Ljava/util/ArrayList;
+    iget-object v2, p0, Lorg/telegram/ui/WallpapersListActivity;->b0:Ljava/util/ArrayList;
 
     .line 6
     .line 7
@@ -4502,7 +4502,7 @@
     move-result-object v7
 
     .line 19
-    instance-of v8, v7, Lorg/telegram/tgnet/TLRPC$WallPaper;
+    instance-of v8, v7, Lkqc;
 
     .line 20
     .line 21
@@ -4510,11 +4510,11 @@
 
     .line 22
     .line 23
-    check-cast v7, Lorg/telegram/tgnet/TLRPC$WallPaper;
+    check-cast v7, Lkqc;
 
     .line 24
     .line 25
-    iget-wide v7, v7, Lorg/telegram/tgnet/TLRPC$WallPaper;->id:J
+    iget-wide v7, v7, Lkqc;->id:J
 
     .line 26
     .line 27
@@ -4526,7 +4526,7 @@
 
     .line 30
     .line 31
-    invoke-static {v5, v6, v7, v8}, Lho6;->r(JJ)J
+    invoke-static {v5, v6, v7, v8}, Ldq6;->s(JJ)J
 
     .line 32
     .line 33
@@ -4547,16 +4547,16 @@
 
     .line 39
     :cond_2
-    new-instance v2, Lorg/telegram/tgnet/tl/TL_account$getWallPapers;
+    new-instance v2, Lbad;
 
     .line 40
     .line 41
-    invoke-direct {v2}, Lorg/telegram/tgnet/tl/TL_account$getWallPapers;-><init>()V
+    invoke-direct {v2}, Lorg/telegram/tgnet/TLMethod;-><init>()V
 
     .line 42
     .line 43
     .line 44
-    iput-wide v0, v2, Lorg/telegram/tgnet/tl/TL_account$getWallPapers;->hash:J
+    iput-wide v0, v2, Lbad;->hash:J
 
     .line 45
     .line 46
@@ -4572,7 +4572,7 @@
     move-result-object v0
 
     .line 52
-    new-instance v1, Lp51;
+    new-instance v1, Lg61;
 
     .line 53
     .line 54
@@ -4580,12 +4580,12 @@
 
     .line 55
     .line 56
-    invoke-direct {v1, v3, p0, p1}, Lp51;-><init>(BLjava/lang/Object;Z)V
+    invoke-direct {v1, v3, p0, p1}, Lg61;-><init>(BLjava/lang/Object;Z)V
 
     .line 57
     .line 58
     .line 59
-    invoke-virtual {v0, v2, v1}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/RequestDelegate;)I
+    invoke-virtual {v0, v2, v1}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLMethod;Lorg/telegram/tgnet/RequestDelegate;)I
 
     .line 60
     .line 61
@@ -4617,7 +4617,7 @@
     return-void
 .end method
 
-.method public final F0(Lnz1;Ljava/lang/Object;I)V
+.method public final N0(Lkz1;Ljava/lang/Object;I)V
     .locals 17
 
     .line 1
@@ -4629,11 +4629,11 @@
 
     .line 4
     .line 5
-    iget-object v2, v0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
+    iget-object v2, v0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
 
     .line 6
     .line 7
-    invoke-virtual {v2}, Ltha;->L()Z
+    invoke-virtual {v2}, Lgia;->N()Z
 
     .line 8
     .line 9
@@ -4651,7 +4651,7 @@
 
     .line 14
     .line 15
-    instance-of v2, v1, Lusc;
+    instance-of v2, v1, Laif;
 
     .line 16
     .line 17
@@ -4662,11 +4662,11 @@
     move-object v2, v1
 
     .line 20
-    check-cast v2, Lusc;
+    check-cast v2, Laif;
 
     .line 21
     .line 22
-    iget-object v2, v2, Lusc;->k:Lorg/telegram/tgnet/TLRPC$WallPaper;
+    iget-object v2, v2, Laif;->k:Lkqc;
 
     .line 23
     .line 24
@@ -4678,7 +4678,7 @@
 
     .line 26
     :goto_0
-    instance-of v5, v2, Lorg/telegram/tgnet/TLRPC$WallPaper;
+    instance-of v5, v2, Lkqc;
 
     .line 27
     .line 28
@@ -4690,15 +4690,15 @@
 
     .line 31
     :cond_1
-    check-cast v2, Lorg/telegram/tgnet/TLRPC$WallPaper;
+    check-cast v2, Lkqc;
 
     .line 32
     .line 33
-    iget-wide v5, v2, Lorg/telegram/tgnet/TLRPC$WallPaper;->id:J
+    iget-wide v5, v2, Lkqc;->id:J
 
     .line 34
     .line 35
-    iget-object v7, v0, Lorg/telegram/ui/WallpapersListActivity;->f0:Landroid/util/LongSparseArray;
+    iget-object v7, v0, Lorg/telegram/ui/WallpapersListActivity;->i0:Landroid/util/LongSparseArray;
 
     .line 36
     .line 37
@@ -4710,7 +4710,7 @@
     move-result v5
 
     .line 41
-    iget-wide v8, v2, Lorg/telegram/tgnet/TLRPC$WallPaper;->id:J
+    iget-wide v8, v2, Lkqc;->id:J
 
     .line 42
     .line 43
@@ -4741,7 +4741,7 @@
     move-result v1
 
     .line 56
-    iget-object v5, v0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
+    iget-object v5, v0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
 
     .line 57
     .line 58
@@ -4749,7 +4749,7 @@
 
     .line 59
     .line 60
-    invoke-virtual {v5}, Ltha;->K()V
+    invoke-virtual {v5}, Lgia;->M()V
 
     .line 61
     .line 62
@@ -4766,17 +4766,17 @@
     move-result v1
 
     .line 68
-    invoke-virtual {v5, v1, v4}, Ltha;->Y(IZ)V
+    invoke-virtual {v5, v1, v4}, Lgia;->Z(IZ)V
 
     .line 69
     .line 70
     .line 71
     :goto_2
-    iput-boolean v3, v0, Lorg/telegram/ui/WallpapersListActivity;->g0:Z
+    iput-boolean v3, v0, Lorg/telegram/ui/WallpapersListActivity;->j0:Z
 
     .line 72
     .line 73
-    iget-wide v0, v2, Lorg/telegram/tgnet/TLRPC$WallPaper;->id:J
+    iget-wide v0, v2, Lkqc;->id:J
 
     .line 74
     .line 75
@@ -4804,7 +4804,7 @@
 
     .line 85
     .line 86
-    invoke-virtual {v0, v1, v3, v4}, Lvrc;->c(IZZ)V
+    invoke-virtual {v0, v1, v3, v4}, Lehf;->c(IZZ)V
 
     .line 87
     .line 88
@@ -4813,7 +4813,7 @@
 
     .line 90
     :cond_5
-    instance-of v2, v1, Lorg/telegram/tgnet/TLRPC$TL_wallPaper;
+    instance-of v2, v1, Loqc;
 
     .line 91
     .line 92
@@ -4827,11 +4827,11 @@
     move-object v6, v1
 
     .line 96
-    check-cast v6, Lorg/telegram/tgnet/TLRPC$TL_wallPaper;
+    check-cast v6, Loqc;
 
     .line 97
     .line 98
-    iget-object v6, v6, Lorg/telegram/tgnet/TLRPC$WallPaper;->slug:Ljava/lang/String;
+    iget-object v6, v6, Lkqc;->slug:Ljava/lang/String;
 
     .line 99
     .line 100
@@ -4839,7 +4839,7 @@
 
     .line 101
     :cond_6
-    instance-of v6, v1, Lusc;
+    instance-of v6, v1, Laif;
 
     .line 102
     .line 103
@@ -4850,11 +4850,11 @@
     move-object v6, v1
 
     .line 106
-    check-cast v6, Lusc;
+    check-cast v6, Laif;
 
     .line 107
     .line 108
-    iget-object v6, v6, Lusc;->a:Ljava/lang/String;
+    iget-object v6, v6, Laif;->a:Ljava/lang/String;
 
     .line 109
     .line 110
@@ -4862,7 +4862,7 @@
 
     .line 111
     :cond_7
-    instance-of v6, v1, Lvsc;
+    instance-of v6, v1, Lbif;
 
     .line 112
     .line 113
@@ -4873,11 +4873,11 @@
     move-object v6, v1
 
     .line 116
-    check-cast v6, Lvsc;
+    check-cast v6, Lbif;
 
     .line 117
     .line 118
-    iget-object v6, v6, Lvsc;->a:Ljava/lang/String;
+    iget-object v6, v6, Lbif;->a:Ljava/lang/String;
 
     .line 119
     .line 120
@@ -4896,11 +4896,11 @@
     move-object v2, v1
 
     .line 125
-    check-cast v2, Lorg/telegram/tgnet/TLRPC$TL_wallPaper;
+    check-cast v2, Loqc;
 
     .line 126
     .line 127
-    iget-boolean v7, v2, Lorg/telegram/tgnet/TLRPC$WallPaper;->pattern:Z
+    iget-boolean v7, v2, Lkqc;->pattern:Z
 
     .line 128
     .line 129
@@ -4908,39 +4908,39 @@
 
     .line 130
     .line 131
-    new-instance v8, Lusc;
+    new-instance v8, Laif;
 
     .line 132
     .line 133
-    iget-object v9, v2, Lorg/telegram/tgnet/TLRPC$WallPaper;->slug:Ljava/lang/String;
+    iget-object v9, v2, Lkqc;->slug:Ljava/lang/String;
 
     .line 134
     .line 135
-    iget-object v1, v2, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    iget-object v1, v2, Lkqc;->settings:Llqc;
 
     .line 136
     .line 137
-    iget v10, v1, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->background_color:I
+    iget v10, v1, Llqc;->background_color:I
 
     .line 138
     .line 139
-    iget v11, v1, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->second_background_color:I
+    iget v11, v1, Llqc;->second_background_color:I
 
     .line 140
     .line 141
-    iget v12, v1, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->third_background_color:I
+    iget v12, v1, Llqc;->third_background_color:I
 
     .line 142
     .line 143
-    iget v13, v1, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->fourth_background_color:I
+    iget v13, v1, Llqc;->fourth_background_color:I
 
     .line 144
     .line 145
-    iget v1, v1, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->rotation:I
+    iget v1, v1, Llqc;->rotation:I
 
     .line 146
     .line 147
-    invoke-static {v1, v3}, Lnl;->s1(IZ)I
+    invoke-static {v1, v3}, Lgm;->u1(IZ)I
 
     .line 148
     .line 149
@@ -4948,11 +4948,11 @@
     move-result v14
 
     .line 151
-    iget-object v1, v2, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    iget-object v1, v2, Lkqc;->settings:Llqc;
 
     .line 152
     .line 153
-    iget v3, v1, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->intensity:I
+    iget v3, v1, Llqc;->intensity:I
 
     .line 154
     .line 155
@@ -4967,7 +4967,7 @@
 
     .line 159
     .line 160
-    iget-boolean v1, v1, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->motion:Z
+    iget-boolean v1, v1, Llqc;->motion:Z
 
     .line 161
     .line 162
@@ -4975,16 +4975,16 @@
 
     .line 163
     .line 164
-    invoke-direct/range {v8 .. v16}, Lusc;-><init>(Ljava/lang/String;IIIIIFZ)V
+    invoke-direct/range {v8 .. v16}, Laif;-><init>(Ljava/lang/String;IIIIIFZ)V
 
     .line 165
     .line 166
     .line 167
-    iput-object v2, v8, Lusc;->g:Lorg/telegram/tgnet/TLRPC$TL_wallPaper;
+    iput-object v2, v8, Laif;->g:Loqc;
 
     .line 168
     .line 169
-    iput-object v2, v8, Lusc;->k:Lorg/telegram/tgnet/TLRPC$WallPaper;
+    iput-object v2, v8, Laif;->k:Lkqc;
 
     .line 170
     .line 171
@@ -4992,14 +4992,14 @@
 
     .line 172
     :cond_9
-    new-instance v2, Lpb2;
+    new-instance v2, Lsb2;
 
     .line 173
     .line 174
     const/4 v3, 0x4
 
     .line 175
-    invoke-direct {v2, v1, v5, v4, v3}, Lpb2;-><init>(Ljava/lang/Object;Landroid/graphics/Bitmap;ZB)V
+    invoke-direct {v2, v1, v5, v4, v3}, Lsb2;-><init>(Ljava/lang/Object;Landroid/graphics/Bitmap;ZB)V
 
     .line 176
     .line 177
@@ -5012,21 +5012,21 @@
 
     .line 181
     .line 182
-    new-instance v1, Losc;
+    new-instance v1, Lwhf;
 
     .line 183
     .line 184
-    invoke-direct {v1, v0}, Losc;-><init>(Lorg/telegram/ui/WallpapersListActivity;)V
+    invoke-direct {v1, v0}, Lwhf;-><init>(Lorg/telegram/ui/WallpapersListActivity;)V
 
     .line 185
     .line 186
     .line 187
-    iput-object v1, v2, Lwmb;->K1:Lvmb;
+    iput-object v1, v2, Loae;->N1:Lnae;
 
     .line 188
     .line 189
     :cond_a
-    iget-object v1, v0, Lorg/telegram/ui/WallpapersListActivity;->P:Ljava/lang/String;
+    iget-object v1, v0, Lorg/telegram/ui/WallpapersListActivity;->S:Ljava/lang/String;
 
     .line 190
     .line 191
@@ -5042,40 +5042,40 @@
 
     .line 196
     .line 197
-    iget-boolean v1, v0, Lorg/telegram/ui/WallpapersListActivity;->X:Z
+    iget-boolean v1, v0, Lorg/telegram/ui/WallpapersListActivity;->a0:Z
 
     .line 198
     .line 199
-    iget-boolean v3, v0, Lorg/telegram/ui/WallpapersListActivity;->W:Z
+    iget-boolean v3, v0, Lorg/telegram/ui/WallpapersListActivity;->Z:Z
 
     .line 200
     .line 201
-    iget v5, v0, Lorg/telegram/ui/WallpapersListActivity;->V:F
+    iget v5, v0, Lorg/telegram/ui/WallpapersListActivity;->Y:F
 
     .line 202
     .line 203
-    iput-boolean v1, v2, Lwmb;->H1:Z
+    iput-boolean v1, v2, Loae;->K1:Z
 
     .line 204
     .line 205
-    iput-boolean v3, v2, Lwmb;->G1:Z
+    iput-boolean v3, v2, Loae;->J1:Z
 
     .line 206
     .line 207
-    iput v5, v2, Lwmb;->p1:F
+    iput v5, v2, Loae;->s1:F
 
     .line 208
     .line 209
     :cond_b
-    iget-object v1, v0, Lorg/telegram/ui/WallpapersListActivity;->d0:Ljava/util/ArrayList;
+    iget-object v1, v0, Lorg/telegram/ui/WallpapersListActivity;->g0:Ljava/util/ArrayList;
 
     .line 210
     .line 211
-    iput-object v1, v2, Lwmb;->W0:Ljava/util/ArrayList;
+    iput-object v1, v2, Loae;->Z0:Ljava/util/ArrayList;
 
     .line 212
     .line 213
-    iget-byte v1, v2, Lwmb;->b:B
+    iget-byte v1, v2, Loae;->b:B
 
     .line 214
     .line 215
@@ -5083,11 +5083,11 @@
 
     .line 216
     .line 217
-    iget-object v1, v2, Lwmb;->D1:Ljava/lang/Object;
+    iget-object v1, v2, Loae;->G1:Ljava/lang/Object;
 
     .line 218
     .line 219
-    instance-of v1, v1, Lusc;
+    instance-of v1, v1, Laif;
 
     .line 220
     .line 221
@@ -5096,11 +5096,11 @@
     .line 222
     .line 223
     :cond_c
-    iget-object v1, v2, Lwmb;->D1:Ljava/lang/Object;
+    iget-object v1, v2, Loae;->G1:Ljava/lang/Object;
 
     .line 224
     .line 225
-    check-cast v1, Lusc;
+    check-cast v1, Laif;
 
     .line 226
     .line 227
@@ -5114,12 +5114,12 @@
 
     .line 231
     .line 232
-    invoke-virtual {v2, v5, v6}, Lwmb;->h1(J)V
+    invoke-virtual {v2, v5, v6}, Loae;->p1(J)V
 
     .line 233
     .line 234
     .line 235
-    new-instance v1, Lnd0;
+    new-instance v1, Lje0;
 
     .line 236
     .line 237
@@ -5128,44 +5128,44 @@
     .line 238
     .line 239
     .line 240
-    iput-boolean v4, v1, Lnd0;->a:Z
+    iput-boolean v4, v1, Lje0;->a:Z
 
     .line 241
     .line 242
-    iget-object v3, v0, Lorg/telegram/ui/ActionBar/e;->resourceProvider:Lckb;
+    iget-object v3, v0, Lorg/telegram/ui/ActionBar/e;->resourceProvider:Ls7e;
 
     .line 243
     .line 244
-    iget-object v5, v2, Lwmb;->a:Lylb;
+    iget-object v5, v2, Loae;->a:Lu9e;
 
     .line 245
     .line 246
-    iput-object v3, v5, Lylb;->a:Lckb;
+    iput-object v3, v5, Lu9e;->a:Ls7e;
 
     .line 247
     .line 248
-    new-instance v3, Leba;
+    new-instance v3, Luha;
 
     .line 249
     .line 250
-    const/16 v5, 0x19
+    const/16 v5, 0x17
 
     .line 251
     .line 252
-    invoke-direct {v3, v5}, Leba;-><init>(B)V
+    invoke-direct {v3, v5}, Luha;-><init>(B)V
 
     .line 253
     .line 254
     .line 255
-    iput-object v3, v1, Lnd0;->c:Ljava/lang/Runnable;
+    iput-object v3, v1, Lje0;->c:Ljava/lang/Runnable;
 
     .line 256
     .line 257
-    iput-boolean v4, v1, Lnd0;->e:Z
+    iput-boolean v4, v1, Lje0;->e:Z
 
     .line 258
     .line 259
-    invoke-virtual {v0, v2, v1}, Lorg/telegram/ui/ActionBar/e;->showAsSheet(Lorg/telegram/ui/ActionBar/e;Lnd0;)[Ljh5;
+    invoke-virtual {v0, v2, v1}, Lorg/telegram/ui/ActionBar/e;->showAsSheet(Lorg/telegram/ui/ActionBar/e;Lje0;)[Lrj5;
 
     .line 260
     .line 261
@@ -5173,7 +5173,7 @@
     return-void
 .end method
 
-.method public final G0(Lnz1;Ljava/lang/Object;I)Z
+.method public final O0(Lkz1;Ljava/lang/Object;I)Z
     .locals 5
 
     .line 1
@@ -5198,7 +5198,7 @@
 
     .line 9
     .line 10
-    instance-of v0, p2, Lusc;
+    instance-of v0, p2, Laif;
 
     .line 11
     .line 12
@@ -5209,11 +5209,11 @@
     move-object v0, p2
 
     .line 15
-    check-cast v0, Lusc;
+    check-cast v0, Laif;
 
     .line 16
     .line 17
-    iget-object v0, v0, Lusc;->k:Lorg/telegram/tgnet/TLRPC$WallPaper;
+    iget-object v0, v0, Laif;->k:Lkqc;
 
     .line 18
     .line 19
@@ -5225,11 +5225,11 @@
 
     .line 21
     :goto_0
-    iget-object v2, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
+    iget-object v2, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
 
     .line 22
     .line 23
-    invoke-virtual {v2}, Ltha;->L()Z
+    invoke-virtual {v2}, Lgia;->N()Z
 
     .line 24
     .line 25
@@ -5253,7 +5253,7 @@
 
     .line 34
     .line 35
-    instance-of v2, v0, Lorg/telegram/tgnet/TLRPC$WallPaper;
+    instance-of v2, v0, Lkqc;
 
     .line 36
     .line 37
@@ -5261,7 +5261,7 @@
 
     .line 38
     .line 39
-    check-cast v0, Lorg/telegram/tgnet/TLRPC$WallPaper;
+    check-cast v0, Lkqc;
 
     .line 40
     .line 41
@@ -5281,16 +5281,16 @@
     move-result-object v2
 
     .line 49
-    invoke-static {v2}, Lnl;->v1(Landroid/view/View;)V
+    invoke-static {v2}, Lgm;->x1(Landroid/view/View;)V
 
     .line 50
     .line 51
     .line 52
-    iget-object v2, p0, Lorg/telegram/ui/WallpapersListActivity;->f0:Landroid/util/LongSparseArray;
+    iget-object v2, p0, Lorg/telegram/ui/WallpapersListActivity;->i0:Landroid/util/LongSparseArray;
 
     .line 53
     .line 54
-    iget-wide v3, v0, Lorg/telegram/tgnet/TLRPC$WallPaper;->id:J
+    iget-wide v3, v0, Lkqc;->id:J
 
     .line 55
     .line 56
@@ -5299,32 +5299,32 @@
     .line 57
     .line 58
     .line 59
-    iget-object p2, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
+    iget-object p2, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
 
     .line 60
     .line 61
     const/4 v0, 0x1
 
     .line 62
-    invoke-virtual {p2, v0, v1}, Ltha;->Y(IZ)V
+    invoke-virtual {p2, v0, v1}, Lgia;->Z(IZ)V
 
     .line 63
     .line 64
     .line 65
-    iput-boolean v1, p0, Lorg/telegram/ui/WallpapersListActivity;->g0:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/WallpapersListActivity;->j0:Z
 
     .line 66
     .line 67
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
 
     .line 68
     .line 69
-    invoke-virtual {p0}, Ltha;->f0()V
+    invoke-virtual {p0}, Lgia;->g0()V
 
     .line 70
     .line 71
     .line 72
-    invoke-virtual {p1, p3, v0, v0}, Lvrc;->c(IZZ)V
+    invoke-virtual {p1, p3, v0, v0}, Lehf;->c(IZZ)V
 
     .line 73
     .line 74
@@ -5336,7 +5336,7 @@
     return v1
 .end method
 
-.method public final H0()V
+.method public final P0()V
     .locals 7
 
     .line 1
@@ -5433,7 +5433,7 @@
     .line 42
     .line 43
     :goto_0
-    iget-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->b0:Ljava/util/ArrayList;
+    iget-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->e0:Ljava/util/ArrayList;
 
     .line 44
     .line 45
@@ -5460,7 +5460,7 @@
     int-to-float v0, v0
 
     .line 56
-    iget-byte v5, p0, Lorg/telegram/ui/WallpapersListActivity;->O:B
+    iget-byte v5, p0, Lorg/telegram/ui/WallpapersListActivity;->R:B
 
     .line 57
     .line 58
@@ -5552,7 +5552,7 @@
     .line 95
     .line 96
     :goto_2
-    iget-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->H:Lwsc;
+    iget-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->K:Lcif;
 
     .line 97
     .line 98
@@ -5560,11 +5560,11 @@
 
     .line 99
     .line 100
-    iput-boolean v2, p0, Lorg/telegram/ui/WallpapersListActivity;->g0:Z
+    iput-boolean v2, p0, Lorg/telegram/ui/WallpapersListActivity;->j0:Z
 
     .line 101
     .line 102
-    invoke-virtual {v0}, Lm49;->f()V
+    invoke-virtual {v0}, Ls59;->f()V
 
     .line 103
     .line 104
@@ -5573,11 +5573,11 @@
     return-void
 .end method
 
-.method public final I0()V
+.method public final Q0()V
     .locals 6
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->G:Lh49;
+    iget-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->J:Lo59;
 
     .line 2
     .line 3
@@ -5600,7 +5600,7 @@
 
     .line 10
     .line 11
-    iget-object v3, p0, Lorg/telegram/ui/WallpapersListActivity;->G:Lh49;
+    iget-object v3, p0, Lorg/telegram/ui/WallpapersListActivity;->J:Lo59;
 
     .line 12
     .line 13
@@ -5612,7 +5612,7 @@
     move-result-object v3
 
     .line 17
-    instance-of v4, v3, Lvrc;
+    instance-of v4, v3, Lehf;
 
     .line 18
     .line 19
@@ -5620,7 +5620,7 @@
 
     .line 20
     .line 21
-    check-cast v3, Lvrc;
+    check-cast v3, Lehf;
 
     .line 22
     .line 23
@@ -5638,7 +5638,7 @@
     const/4 v5, 0x1
 
     .line 28
-    invoke-virtual {v3, v4, v1, v5}, Lvrc;->c(IZZ)V
+    invoke-virtual {v3, v4, v1, v5}, Lehf;->c(IZZ)V
 
     .line 29
     .line 30
@@ -5671,7 +5671,7 @@
     .line 2
     .line 3
     .line 4
-    sget p0, Lgkb;->e7:I
+    sget p0, Lw7e;->Y6:I
 
     .line 5
     .line 6
@@ -5688,7 +5688,7 @@
     .line 11
     .line 12
     .line 13
-    sget p0, Lgkb;->f7:I
+    sget p0, Lw7e;->Z6:I
 
     .line 14
     .line 15
@@ -5705,7 +5705,7 @@
     .line 20
     .line 21
     .line 22
-    sget p0, Lgkb;->m6:I
+    sget p0, Lw7e;->g6:I
 
     .line 23
     .line 24
@@ -5722,7 +5722,7 @@
     .line 29
     .line 30
     .line 31
-    sget p0, Lgkb;->I6:I
+    sget p0, Lw7e;->C6:I
 
     .line 32
     .line 33
@@ -5739,7 +5739,7 @@
     .line 38
     .line 39
     .line 40
-    sget p0, Lgkb;->G6:I
+    sget p0, Lw7e;->A6:I
 
     .line 41
     .line 42
@@ -5756,7 +5756,7 @@
     .line 47
     .line 48
     .line 49
-    sget p0, Lgkb;->B6:I
+    sget p0, Lw7e;->v6:I
 
     .line 50
     .line 51
@@ -5773,7 +5773,7 @@
     .line 56
     .line 57
     .line 58
-    sget p0, Lgkb;->i6:I
+    sget p0, Lw7e;->c6:I
 
     .line 59
     .line 60
@@ -5790,7 +5790,7 @@
     .line 65
     .line 66
     .line 67
-    sget p0, Lgkb;->A8:I
+    sget p0, Lw7e;->u8:I
 
     .line 68
     .line 69
@@ -5807,7 +5807,7 @@
     .line 74
     .line 75
     .line 76
-    sget p0, Lgkb;->d6:I
+    sget p0, Lw7e;->X5:I
 
     .line 77
     .line 78
@@ -5864,7 +5864,7 @@
 
     .line 17
     .line 18
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 19
     .line 20
@@ -5906,7 +5906,7 @@
     .line 38
     .line 39
     .line 40
-    new-instance v0, Lkj2;
+    new-instance v0, Lmj2;
 
     .line 41
     .line 42
@@ -5918,654 +5918,653 @@
     move-result-object v2
 
     .line 46
-    new-instance v3, Lpsc;
+    new-instance v3, Lfbb;
 
     .line 47
     .line 48
-    invoke-direct {v3, p0}, Lpsc;-><init>(Lorg/telegram/ui/WallpapersListActivity;)V
+    const/4 v4, 0x7
 
     .line 49
+    invoke-direct {v3, p0, v4}, Lfbb;-><init>(Ljava/lang/Object;B)V
+
     .line 50
     .line 51
-    invoke-direct {v0, v2, p0, v3}, Lkj2;-><init>(Landroid/app/Activity;Lorg/telegram/ui/WallpapersListActivity;Llsc;)V
-
     .line 52
+    invoke-direct {v0, v2, p0, v3}, Lmj2;-><init>(Landroid/app/Activity;Lorg/telegram/ui/WallpapersListActivity;Luhf;)V
+
     .line 53
     .line 54
-    iput-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->N:Lkj2;
-
     .line 55
+    iput-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->Q:Lmj2;
+
     .line 56
+    .line 57
     iput-boolean v1, p0, Lorg/telegram/ui/ActionBar/e;->hasOwnBackground:Z
 
-    .line 57
     .line 58
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
-
     .line 59
-    .line 60
-    const v2, 0x7f08020e
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
 
+    .line 60
     .line 61
+    const v2, 0x7f080211
+
     .line 62
     .line 63
-    invoke-virtual {v0, v2}, Ltha;->setBackButtonImage(I)V
-
     .line 64
+    invoke-virtual {v0, v2}, Lgia;->setBackButtonImage(I)V
+
     .line 65
     .line 66
+    .line 67
     const/4 v0, 0x0
 
-    .line 67
+    .line 68
     iget-boolean v2, p0, Lorg/telegram/ui/WallpapersListActivity;->r:Z
 
-    .line 68
     .line 69
+    .line 70
     if-nez v2, :cond_0
 
-    .line 70
     .line 71
-    iget-object v3, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
-
     .line 72
-    .line 73
-    const v4, 0x7f0ff50a
+    iget-object v3, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
 
+    .line 73
     .line 74
+    const v4, 0x7f0ff4e8
+
     .line 75
     .line 76
-    invoke-static {v4, v0}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
-
     .line 77
+    invoke-static {v4, v0}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
+
     .line 78
     .line 79
+    .line 80
     move-result-object v4
 
-    .line 80
-    invoke-virtual {v3, v4}, Ltha;->setTitle(Ljava/lang/CharSequence;)V
-
     .line 81
+    invoke-virtual {v3, v4}, Lgia;->setTitle(Ljava/lang/CharSequence;)V
+
     .line 82
     .line 83
+    .line 84
     goto :goto_0
 
-    .line 84
+    .line 85
     :cond_0
     const/4 v3, 0x2
 
-    .line 85
+    .line 86
     if-ne v2, v3, :cond_1
 
-    .line 86
     .line 87
-    iget-object v3, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
-
     .line 88
+    iget-object v3, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
+
     .line 89
+    .line 90
     const-string v4, "Channel Wallpaper"
 
-    .line 90
     .line 91
-    invoke-virtual {v3, v4}, Ltha;->setTitle(Ljava/lang/CharSequence;)V
-
     .line 92
+    invoke-virtual {v3, v4}, Lgia;->setTitle(Ljava/lang/CharSequence;)V
+
     .line 93
     .line 94
+    .line 95
     goto :goto_0
 
-    .line 95
+    .line 96
     :cond_1
     if-ne v2, v1, :cond_2
 
-    .line 96
     .line 97
-    iget-object v3, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
-
     .line 98
-    .line 99
-    const v4, 0x7f0fda37
+    iget-object v3, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
 
+    .line 99
     .line 100
+    const v4, 0x7f0fd9c2
+
     .line 101
     .line 102
-    invoke-static {v4, v0}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
-
     .line 103
+    invoke-static {v4, v0}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
+
     .line 104
     .line 105
-    move-result-object v4
-
     .line 106
-    invoke-virtual {v3, v4}, Ltha;->setTitle(Ljava/lang/CharSequence;)V
+    move-result-object v4
 
     .line 107
+    invoke-virtual {v3, v4}, Lgia;->setTitle(Ljava/lang/CharSequence;)V
+
     .line 108
     .line 109
+    .line 110
     :cond_2
     :goto_0
-    iget-object v3, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
+    iget-object v3, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
 
-    .line 110
     .line 111
-    new-instance v4, Lssc;
-
     .line 112
-    .line 113
-    invoke-direct {v4, p0}, Lssc;-><init>(Lorg/telegram/ui/WallpapersListActivity;)V
+    new-instance v4, Lyhf;
 
+    .line 113
     .line 114
+    invoke-direct {v4, p0}, Lyhf;-><init>(Lorg/telegram/ui/WallpapersListActivity;)V
+
     .line 115
     .line 116
-    invoke-virtual {v3, v4}, Ltha;->setActionBarMenuOnItemClick(Lb6;)V
-
     .line 117
+    invoke-virtual {v3, v4}, Lgia;->setActionBarMenuOnItemClick(La6;)V
+
     .line 118
     .line 119
+    .line 120
     const/4 v3, 0x0
 
-    .line 120
+    .line 121
     if-nez v2, :cond_3
 
-    .line 121
     .line 122
-    iget-object v2, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
-
     .line 123
-    .line 124
-    invoke-virtual {v2}, Ltha;->D()Lzha;
+    iget-object v2, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
 
+    .line 124
     .line 125
+    invoke-virtual {v2}, Lgia;->F()Lmia;
+
     .line 126
     .line 127
-    move-result-object v2
-
     .line 128
-    const v4, 0x7f080703
+    move-result-object v2
 
     .line 129
+    const v4, 0x7f08070a
+
     .line 130
     .line 131
-    invoke-virtual {v2, v3, v4}, Lzha;->a(II)Laia;
-
     .line 132
+    invoke-virtual {v2, v3, v4}, Lmia;->a(II)Lnia;
+
     .line 133
     .line 134
-    move-result-object v2
-
     .line 135
-    invoke-virtual {v2}, Laia;->N()Lr7;
+    move-result-object v2
 
     .line 136
+    invoke-virtual {v2}, Lnia;->N()Lp7;
+
     .line 137
     .line 138
-    new-instance v4, Lq20;
-
     .line 139
+    new-instance v4, Lp30;
+
     .line 140
+    .line 141
     const/16 v5, 0x1a
 
-    .line 141
     .line 142
-    invoke-direct {v4, p0, v5}, Lq20;-><init>(Ljava/lang/Object;B)V
-
     .line 143
+    invoke-direct {v4, p0, v5}, Lp30;-><init>(Ljava/lang/Object;B)V
+
     .line 144
     .line 145
-    iput-object v4, v2, Laia;->E0:Ln7;
-
     .line 146
+    iput-object v4, v2, Lnia;->H0:Ll7;
+
     .line 147
-    iput-object v2, p0, Lorg/telegram/ui/WallpapersListActivity;->K:Laia;
-
     .line 148
-    .line 149
-    const v4, 0x7f0fdad1
+    iput-object v2, p0, Lorg/telegram/ui/WallpapersListActivity;->N:Lnia;
 
+    .line 149
     .line 150
+    const v4, 0x7f0fda62
+
     .line 151
     .line 152
-    invoke-static {v4, v0}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
-
     .line 153
+    invoke-static {v4, v0}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
+
     .line 154
     .line 155
+    .line 156
     move-result-object v4
 
-    .line 156
-    invoke-virtual {v2, v4}, Laia;->setSearchFieldHint(Ljava/lang/CharSequence;)V
-
     .line 157
+    invoke-virtual {v2, v4}, Lnia;->setSearchFieldHint(Ljava/lang/CharSequence;)V
+
     .line 158
     .line 159
-    iget-object v2, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
-
     .line 160
-    .line 161
-    invoke-virtual {v2}, Ltha;->A()Lzha;
+    iget-object v2, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
 
+    .line 161
     .line 162
+    invoke-virtual {v2}, Lgia;->C()Lmia;
+
     .line 163
     .line 164
+    .line 165
     move-result-object v2
 
-    .line 165
+    .line 166
     const/high16 v4, 0x42580000    # 54.0f
 
-    .line 166
     .line 167
-    invoke-static {v4}, Lnl;->M(F)I
-
     .line 168
+    invoke-static {v4}, Lgm;->M(F)I
+
     .line 169
     .line 170
+    .line 171
     move-result v5
 
-    .line 171
-    const v6, 0x7f0fee8c
-
     .line 172
+    const v6, 0x7f0fee69
+
     .line 173
     .line 174
-    invoke-static {v6, v0}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
-
     .line 175
+    invoke-static {v6, v0}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
+
     .line 176
     .line 177
+    .line 178
     move-result-object v6
 
-    .line 178
+    .line 179
     const/4 v7, 0x3
 
-    .line 179
-    const v8, 0x7f0805b2
-
     .line 180
+    const v8, 0x7f0805b9
+
     .line 181
     .line 182
-    invoke-virtual {v2, v7, v8, v5, v6}, Lzha;->c(IIILjava/lang/String;)V
-
     .line 183
+    invoke-virtual {v2, v7, v8, v5, v6}, Lmia;->c(IIILjava/lang/String;)Lnia;
+
     .line 184
     .line 185
-    invoke-static {v4}, Lnl;->M(F)I
-
     .line 186
+    invoke-static {v4}, Lgm;->M(F)I
+
     .line 187
     .line 188
+    .line 189
     move-result v4
 
-    .line 189
-    const v5, 0x7f0ff284
-
     .line 190
+    const v5, 0x7f0ff261
+
     .line 191
     .line 192
-    invoke-static {v5, v0}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
-
     .line 193
+    invoke-static {v5, v0}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
+
     .line 194
     .line 195
+    .line 196
     move-result-object v5
 
-    .line 196
+    .line 197
     const/4 v6, 0x4
 
-    .line 197
-    const v7, 0x7f080579
-
     .line 198
+    const v7, 0x7f080580
+
     .line 199
     .line 200
-    invoke-virtual {v2, v6, v7, v4, v5}, Lzha;->c(IIILjava/lang/String;)V
-
     .line 201
+    invoke-virtual {v2, v6, v7, v4, v5}, Lmia;->c(IIILjava/lang/String;)Lnia;
+
     .line 202
     .line 203
-    iget-object v2, p0, Lorg/telegram/ui/WallpapersListActivity;->f0:Landroid/util/LongSparseArray;
-
     .line 204
+    iget-object v2, p0, Lorg/telegram/ui/WallpapersListActivity;->i0:Landroid/util/LongSparseArray;
+
     .line 205
+    .line 206
     invoke-virtual {v2}, Landroid/util/LongSparseArray;->clear()V
 
-    .line 206
     .line 207
     .line 208
+    .line 209
     :cond_3
     new-instance v2, Landroid/widget/FrameLayout;
 
-    .line 209
     .line 210
+    .line 211
     invoke-direct {v2, p1}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
 
-    .line 211
     .line 212
     .line 213
+    .line 214
     iput-object v2, p0, Lorg/telegram/ui/ActionBar/e;->fragmentView:Landroid/view/View;
 
-    .line 214
     .line 215
-    new-instance v4, Lh49;
-
     .line 216
-    .line 217
-    invoke-direct {v4, p1, v0}, Lh49;-><init>(Landroid/content/Context;Lckb;)V
+    new-instance v4, Lo59;
 
+    .line 217
     .line 218
+    invoke-direct {v4, p1, v0}, Lo59;-><init>(Landroid/content/Context;Ls7e;)V
+
     .line 219
     .line 220
-    iput-object v4, p0, Lorg/telegram/ui/WallpapersListActivity;->G:Lh49;
-
     .line 221
-    .line 222
-    invoke-virtual {v4}, Lh49;->y1()V
+    iput-object v4, p0, Lorg/telegram/ui/WallpapersListActivity;->J:Lo59;
 
+    .line 222
     .line 223
+    invoke-virtual {v4}, Lo59;->z1()V
+
     .line 224
     .line 225
-    iget-object v4, p0, Lorg/telegram/ui/WallpapersListActivity;->G:Lh49;
-
     .line 226
+    iget-object v4, p0, Lorg/telegram/ui/WallpapersListActivity;->J:Lo59;
+
     .line 227
-    sget v5, Lgkb;->a7:I
-
     .line 228
-    .line 229
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getResourceProvider()Lckb;
+    sget v5, Lw7e;->U6:I
 
+    .line 229
     .line 230
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getResourceProvider()Ls7e;
+
     .line 231
     .line 232
+    .line 233
     move-result-object v6
 
-    .line 233
-    invoke-static {v5, v6, v4}, Lelb;->h(ILckb;Landroid/view/View;)V
-
     .line 234
+    invoke-static {v5, v6, v4}, Lz8e;->h(ILs7e;Landroid/view/View;)V
+
     .line 235
     .line 236
-    iget-object v4, p0, Lorg/telegram/ui/WallpapersListActivity;->G:Lh49;
-
     .line 237
+    iget-object v4, p0, Lorg/telegram/ui/WallpapersListActivity;->J:Lo59;
+
     .line 238
+    .line 239
     invoke-virtual {v4, v3}, Landroid/view/View;->setHorizontalScrollBarEnabled(Z)V
 
-    .line 239
     .line 240
     .line 241
-    iget-object v4, p0, Lorg/telegram/ui/WallpapersListActivity;->G:Lh49;
-
     .line 242
-    .line 243
-    invoke-virtual {v4, v3}, Lh49;->setVerticalScrollBarEnabled(Z)V
+    iget-object v4, p0, Lorg/telegram/ui/WallpapersListActivity;->J:Lo59;
 
+    .line 243
     .line 244
+    invoke-virtual {v4, v3}, Lo59;->setVerticalScrollBarEnabled(Z)V
+
     .line 245
     .line 246
-    iget-object v4, p0, Lorg/telegram/ui/WallpapersListActivity;->G:Lh49;
-
     .line 247
-    .line 248
-    invoke-virtual {v4, v0}, Lh49;->setItemAnimator(Lr49;)V
+    iget-object v4, p0, Lorg/telegram/ui/WallpapersListActivity;->J:Lo59;
 
+    .line 248
     .line 249
+    invoke-virtual {v4, v0}, Lo59;->setItemAnimator(Lx59;)V
+
     .line 250
     .line 251
-    iget-object v4, p0, Lorg/telegram/ui/WallpapersListActivity;->G:Lh49;
-
     .line 252
+    iget-object v4, p0, Lorg/telegram/ui/WallpapersListActivity;->J:Lo59;
+
     .line 253
+    .line 254
     invoke-virtual {v4, v0}, Landroid/view/ViewGroup;->setLayoutAnimation(Landroid/view/animation/LayoutAnimationController;)V
 
-    .line 254
     .line 255
     .line 256
-    iget-object v4, p0, Lorg/telegram/ui/WallpapersListActivity;->G:Lh49;
-
     .line 257
-    .line 258
-    new-instance v6, Lns;
+    iget-object v4, p0, Lorg/telegram/ui/WallpapersListActivity;->J:Lo59;
 
+    .line 258
     .line 259
+    new-instance v6, Lgt;
+
     .line 260
+    .line 261
     const/16 v7, 0x13
 
-    .line 261
     .line 262
-    invoke-direct {v6, v7, v1, v3}, Lns;-><init>(BIZ)V
-
     .line 263
+    invoke-direct {v6, v7, v1, v3}, Lgt;-><init>(BIZ)V
+
     .line 264
     .line 265
-    iput-object v6, p0, Lorg/telegram/ui/WallpapersListActivity;->J:Lns;
-
     .line 266
-    .line 267
-    invoke-virtual {v4, v6}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Lu49;)V
+    iput-object v6, p0, Lorg/telegram/ui/WallpapersListActivity;->M:Lgt;
 
+    .line 267
     .line 268
+    invoke-virtual {v4, v6}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Lz59;)V
+
     .line 269
     .line 270
-    iget-object v3, p0, Lorg/telegram/ui/WallpapersListActivity;->G:Lh49;
-
     .line 271
+    iget-object v4, p0, Lorg/telegram/ui/WallpapersListActivity;->J:Lo59;
+
     .line 272
-    const/16 v4, 0x33
-
     .line 273
-    .line 274
-    const/4 v6, -0x1
+    const/16 v6, 0x33
 
+    .line 274
     .line 275
-    invoke-static {v6, v6, v4}, Lame;->e(III)Landroid/widget/FrameLayout$LayoutParams;
+    const/4 v7, -0x1
 
     .line 276
+    invoke-static {v7, v7, v6}, Lzch;->e(III)Landroid/widget/FrameLayout$LayoutParams;
+
     .line 277
     .line 278
-    move-result-object v4
-
     .line 279
-    invoke-virtual {v2, v3, v4}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+    move-result-object v6
 
     .line 280
+    invoke-virtual {v2, v4, v6}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
     .line 281
     .line 282
-    iget-object v3, p0, Lorg/telegram/ui/WallpapersListActivity;->G:Lh49;
-
     .line 283
+    iget-object v4, p0, Lorg/telegram/ui/WallpapersListActivity;->J:Lo59;
+
     .line 284
-    new-instance v4, Lwsc;
-
     .line 285
-    .line 286
-    invoke-direct {v4, p0, p1}, Lwsc;-><init>(Lorg/telegram/ui/WallpapersListActivity;Landroid/content/Context;)V
+    new-instance v6, Lcif;
 
+    .line 286
     .line 287
+    invoke-direct {v6, v3, p1, p0}, Lcif;-><init>(BLandroid/content/Context;Ljava/lang/Object;)V
+
     .line 288
     .line 289
-    iput-object v4, p0, Lorg/telegram/ui/WallpapersListActivity;->H:Lwsc;
-
     .line 290
-    .line 291
-    invoke-virtual {v3, v4}, Lh49;->setAdapter(Lm49;)V
+    iput-object v6, p0, Lorg/telegram/ui/WallpapersListActivity;->K:Lcif;
 
+    .line 291
     .line 292
+    invoke-virtual {v4, v6}, Lo59;->setAdapter(Ls59;)V
+
     .line 293
     .line 294
-    new-instance v3, Lysc;
-
     .line 295
-    .line 296
-    invoke-direct {v3, p0, p1}, Lysc;-><init>(Lorg/telegram/ui/WallpapersListActivity;Landroid/content/Context;)V
+    new-instance v3, Ldif;
 
+    .line 296
     .line 297
+    invoke-direct {v3, p0, p1}, Ldif;-><init>(Lorg/telegram/ui/WallpapersListActivity;Landroid/content/Context;)V
+
     .line 298
     .line 299
-    iput-object v3, p0, Lorg/telegram/ui/WallpapersListActivity;->I:Lysc;
-
     .line 300
+    iput-object v3, p0, Lorg/telegram/ui/WallpapersListActivity;->L:Ldif;
+
     .line 301
-    iget-object v3, p0, Lorg/telegram/ui/WallpapersListActivity;->G:Lh49;
-
     .line 302
+    iget-object v3, p0, Lorg/telegram/ui/WallpapersListActivity;->J:Lo59;
+
     .line 303
-    sget v4, Lgkb;->e8:I
-
     .line 304
-    .line 305
-    invoke-static {v3, v4, v0}, Lelb;->G(Landroidx/recyclerview/widget/RecyclerView;ILckb;)V
+    sget v4, Lw7e;->Y7:I
 
+    .line 305
     .line 306
+    invoke-static {v3, v4, v0}, Lz8e;->G(Landroidx/recyclerview/widget/RecyclerView;ILs7e;)V
+
     .line 307
     .line 308
-    iget-object v3, p0, Lorg/telegram/ui/WallpapersListActivity;->G:Lh49;
-
     .line 309
+    iget-object v3, p0, Lorg/telegram/ui/WallpapersListActivity;->J:Lo59;
+
     .line 310
-    new-instance v4, Ly09;
-
     .line 311
+    new-instance v4, Ltqe;
+
     .line 312
-    const/16 v7, 0x1d
-
     .line 313
-    .line 314
-    invoke-direct {v4, p0, v7}, Ly09;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v4, p0, v1}, Ltqe;-><init>(Ljava/lang/Object;B)V
 
+    .line 314
     .line 315
     .line 316
-    .line 317
-    invoke-virtual {v3, v4}, Lh49;->setOnItemClickListener(Lv39;)V
+    invoke-virtual {v3, v4}, Lo59;->setOnItemClickListener(Lc59;)V
 
+    .line 317
     .line 318
     .line 319
+    iget-object v3, p0, Lorg/telegram/ui/WallpapersListActivity;->J:Lo59;
+
     .line 320
-    iget-object v3, p0, Lorg/telegram/ui/WallpapersListActivity;->G:Lh49;
-
     .line 321
+    new-instance v4, Lbha;
+
     .line 322
-    new-instance v4, Lqva;
-
     .line 323
+    const/16 v6, 0x19
+
     .line 324
-    const/16 v7, 0xf
-
     .line 325
-    .line 326
-    invoke-direct {v4, p0, v7}, Lqva;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v4, p0, v6}, Lbha;-><init>(Ljava/lang/Object;B)V
 
+    .line 326
     .line 327
     .line 328
-    .line 329
-    invoke-virtual {v3, v4}, Lh49;->setOnScrollListener(Lz49;)V
+    invoke-virtual {v3, v4}, Lo59;->setOnScrollListener(Le69;)V
 
+    .line 329
     .line 330
     .line 331
+    new-instance v3, Loz3;
+
     .line 332
-    new-instance v3, Lky3;
-
     .line 333
-    .line 334
-    invoke-direct {v3, p1, v0}, Lky3;-><init>(Landroid/content/Context;Lckb;)V
+    invoke-direct {v3, p1, v0}, Loz3;-><init>(Landroid/content/Context;Ls7e;)V
 
+    .line 334
     .line 335
     .line 336
-    .line 337
-    iput-object v3, p0, Lorg/telegram/ui/WallpapersListActivity;->L:Lky3;
+    iput-object v3, p0, Lorg/telegram/ui/WallpapersListActivity;->O:Loz3;
 
+    .line 337
     .line 338
-    .line 339
     const/16 p1, 0x8
 
+    .line 339
     .line 340
-    .line 341
     invoke-virtual {v3, p1}, Landroid/view/View;->setVisibility(I)V
 
+    .line 341
     .line 342
     .line 343
+    iget-object p1, p0, Lorg/telegram/ui/WallpapersListActivity;->O:Loz3;
+
     .line 344
-    iget-object p1, p0, Lorg/telegram/ui/WallpapersListActivity;->L:Lky3;
-
     .line 345
-    .line 346
-    invoke-virtual {p1, v1}, Lky3;->setShowAtCenter(Z)V
+    invoke-virtual {p1, v1}, Loz3;->setShowAtCenter(Z)V
 
+    .line 346
     .line 347
     .line 348
+    iget-object p1, p0, Lorg/telegram/ui/WallpapersListActivity;->O:Loz3;
+
     .line 349
-    iget-object p1, p0, Lorg/telegram/ui/WallpapersListActivity;->L:Lky3;
-
     .line 350
-    .line 351
-    invoke-static {v5, v0, p1}, Lelb;->h(ILckb;Landroid/view/View;)V
+    invoke-static {v5, v0, p1}, Lz8e;->h(ILs7e;Landroid/view/View;)V
 
+    .line 351
     .line 352
     .line 353
+    iget-object p1, p0, Lorg/telegram/ui/WallpapersListActivity;->O:Loz3;
+
     .line 354
-    iget-object p1, p0, Lorg/telegram/ui/WallpapersListActivity;->L:Lky3;
-
     .line 355
-    .line 356
-    const v1, 0x7f0fe406
+    const v1, 0x7f0fe398
 
+    .line 356
     .line 357
     .line 358
-    .line 359
-    invoke-static {v1, v0}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v0}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
+    .line 359
     .line 360
     .line 361
-    .line 362
     move-result-object v0
+
+    .line 362
+    invoke-virtual {p1, v0}, Loz3;->setText(Ljava/lang/String;)V
 
     .line 363
-    invoke-virtual {p1, v0}, Lky3;->setText(Ljava/lang/String;)V
-
     .line 364
     .line 365
+    iget-object p1, p0, Lorg/telegram/ui/WallpapersListActivity;->J:Lo59;
+
     .line 366
-    iget-object p1, p0, Lorg/telegram/ui/WallpapersListActivity;->G:Lh49;
-
     .line 367
+    iget-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->O:Loz3;
+
     .line 368
-    iget-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->L:Lky3;
-
     .line 369
-    .line 370
-    invoke-virtual {p1, v0}, Lh49;->setEmptyView(Landroid/view/View;)V
+    invoke-virtual {p1, v0}, Lo59;->setEmptyView(Landroid/view/View;)V
 
+    .line 370
     .line 371
     .line 372
-    .line 373
-    iget-object p1, p0, Lorg/telegram/ui/WallpapersListActivity;->L:Lky3;
+    iget-object p1, p0, Lorg/telegram/ui/WallpapersListActivity;->O:Loz3;
 
+    .line 373
     .line 374
-    .line 375
     const/high16 v0, -0x40800000    # -1.0f
 
+    .line 375
     .line 376
-    .line 377
-    invoke-static {v0, v6}, Lame;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static {v0, v7}, Lzch;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
 
+    .line 377
     .line 378
     .line 379
-    .line 380
     move-result-object v0
 
-    .line 381
+    .line 380
     invoke-virtual {v2, p1, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
+    .line 381
     .line 382
     .line 383
-    .line 384
-    invoke-virtual {p0}, Lorg/telegram/ui/WallpapersListActivity;->H0()V
+    invoke-virtual {p0}, Lorg/telegram/ui/WallpapersListActivity;->P0()V
 
+    .line 384
     .line 385
     .line 386
-    .line 387
     iget-object p0, p0, Lorg/telegram/ui/ActionBar/e;->fragmentView:Landroid/view/View;
 
+    .line 387
     .line 388
-    .line 389
     return-object p0
 .end method
 
@@ -6581,7 +6580,7 @@
 
     .line 4
     .line 5
-    sget v2, Lzk7;->j4:I
+    sget v2, Lxm7;->n4:I
 
     .line 6
     .line 7
@@ -6603,7 +6602,7 @@
 
     .line 14
     .line 15
-    iget-object v4, v0, Lorg/telegram/ui/WallpapersListActivity;->d0:Ljava/util/ArrayList;
+    iget-object v4, v0, Lorg/telegram/ui/WallpapersListActivity;->g0:Ljava/util/ArrayList;
 
     .line 16
     .line 17
@@ -6612,7 +6611,7 @@
     .line 18
     .line 19
     .line 20
-    iget-object v4, v0, Lorg/telegram/ui/WallpapersListActivity;->e0:Ljava/util/HashMap;
+    iget-object v4, v0, Lorg/telegram/ui/WallpapersListActivity;->h0:Ljava/util/HashMap;
 
     .line 21
     .line 22
@@ -6621,11 +6620,11 @@
     .line 23
     .line 24
     .line 25
-    iget-object v5, v0, Lorg/telegram/ui/WallpapersListActivity;->Z:Ljava/util/HashMap;
+    iget-object v5, v0, Lorg/telegram/ui/WallpapersListActivity;->c0:Ljava/util/HashMap;
 
     .line 26
     .line 27
-    iget-object v6, v0, Lorg/telegram/ui/WallpapersListActivity;->c0:Ljava/util/ArrayList;
+    iget-object v6, v0, Lorg/telegram/ui/WallpapersListActivity;->f0:Ljava/util/ArrayList;
 
     .line 28
     .line 29
@@ -6636,11 +6635,11 @@
 
     .line 31
     .line 32
-    iget-object v9, v0, Lorg/telegram/ui/WallpapersListActivity;->a0:Ljava/util/HashMap;
+    iget-object v9, v0, Lorg/telegram/ui/WallpapersListActivity;->d0:Ljava/util/HashMap;
 
     .line 33
     .line 34
-    iget-object v10, v0, Lorg/telegram/ui/WallpapersListActivity;->b0:Ljava/util/ArrayList;
+    iget-object v10, v0, Lorg/telegram/ui/WallpapersListActivity;->e0:Ljava/util/ArrayList;
 
     .line 35
     .line 36
@@ -6667,7 +6666,7 @@
     .line 47
     .line 48
     .line 49
-    iget-object v11, v0, Lorg/telegram/ui/WallpapersListActivity;->Y:Ljava/util/ArrayList;
+    iget-object v11, v0, Lorg/telegram/ui/WallpapersListActivity;->b0:Ljava/util/ArrayList;
 
     .line 50
     .line 51
@@ -6714,7 +6713,7 @@
     move-result-object v15
 
     .line 72
-    check-cast v15, Lorg/telegram/tgnet/TLRPC$WallPaper;
+    check-cast v15, Lkqc;
 
     .line 73
     .line 74
@@ -6722,7 +6721,7 @@
 
     .line 75
     .line 76
-    iget-object v12, v15, Lorg/telegram/tgnet/TLRPC$WallPaper;->slug:Ljava/lang/String;
+    iget-object v12, v15, Lkqc;->slug:Ljava/lang/String;
 
     .line 77
     .line 78
@@ -6754,7 +6753,7 @@
     .line 90
     .line 91
     :cond_1
-    instance-of v1, v15, Lorg/telegram/tgnet/TLRPC$TL_wallPaper;
+    instance-of v1, v15, Loqc;
 
     .line 92
     .line 93
@@ -6762,7 +6761,7 @@
 
     .line 94
     .line 95
-    iget-object v1, v15, Lorg/telegram/tgnet/TLRPC$WallPaper;->document:Lorg/telegram/tgnet/TLRPC$Document;
+    iget-object v1, v15, Lkqc;->document:Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 96
     .line 97
@@ -6774,7 +6773,7 @@
 
     .line 100
     .line 101
-    iget-boolean v12, v15, Lorg/telegram/tgnet/TLRPC$WallPaper;->pattern:Z
+    iget-boolean v12, v15, Lkqc;->pattern:Z
 
     .line 102
     .line 103
@@ -6813,7 +6812,7 @@
 
     .line 119
     .line 120
-    iget-object v1, v0, Lorg/telegram/ui/WallpapersListActivity;->d0:Ljava/util/ArrayList;
+    iget-object v1, v0, Lorg/telegram/ui/WallpapersListActivity;->g0:Ljava/util/ArrayList;
 
     .line 121
     .line 122
@@ -6822,7 +6821,7 @@
     .line 123
     .line 124
     .line 125
-    iget-object v1, v15, Lorg/telegram/tgnet/TLRPC$WallPaper;->document:Lorg/telegram/tgnet/TLRPC$Document;
+    iget-object v1, v15, Lkqc;->document:Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 126
     .line 127
@@ -6852,7 +6851,7 @@
     .line 138
     :cond_3
     :goto_1
-    iget-object v1, v15, Lorg/telegram/tgnet/TLRPC$WallPaper;->slug:Ljava/lang/String;
+    iget-object v1, v15, Lkqc;->slug:Ljava/lang/String;
 
     .line 139
     .line 140
@@ -6865,7 +6864,7 @@
 
     .line 144
     .line 145
-    iget-boolean v1, v15, Lorg/telegram/tgnet/TLRPC$WallPaper;->pattern:Z
+    iget-boolean v1, v15, Lkqc;->pattern:Z
 
     .line 146
     .line 147
@@ -6873,7 +6872,7 @@
 
     .line 148
     .line 149
-    iget-object v7, v15, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    iget-object v7, v15, Lkqc;->settings:Llqc;
 
     .line 150
     .line 151
@@ -6881,7 +6880,7 @@
 
     .line 152
     .line 153
-    iget v7, v7, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->background_color:I
+    iget v7, v7, Llqc;->background_color:I
 
     .line 154
     .line 155
@@ -6902,11 +6901,11 @@
     .line 161
     .line 162
     :cond_5
-    sget-object v1, Lgkb;->I:Lfkb;
+    sget-object v1, Lw7e;->I:Lv7e;
 
     .line 163
     .line 164
-    invoke-virtual {v1}, Lfkb;->o()Z
+    invoke-virtual {v1}, Lv7e;->o()Z
 
     .line 165
     .line 166
@@ -6918,7 +6917,7 @@
 
     .line 169
     .line 170
-    iget-object v1, v15, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    iget-object v1, v15, Lkqc;->settings:Llqc;
 
     .line 171
     .line 172
@@ -6926,7 +6925,7 @@
 
     .line 173
     .line 174
-    iget v1, v1, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->intensity:I
+    iget v1, v1, Llqc;->intensity:I
 
     .line 175
     .line 176
@@ -6957,11 +6956,11 @@
     move v12, v8
 
     .line 188
-    iget-object v1, v15, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    iget-object v1, v15, Lkqc;->settings:Llqc;
 
     .line 189
     .line 190
-    iget v8, v1, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->background_color:I
+    iget v8, v1, Llqc;->background_color:I
 
     .line 191
     .line 192
@@ -6969,7 +6968,7 @@
 
     .line 193
     .line 194
-    iget v7, v1, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->second_background_color:I
+    iget v7, v1, Llqc;->second_background_color:I
 
     .line 195
     .line 196
@@ -6977,7 +6976,7 @@
 
     .line 197
     .line 198
-    iget v3, v1, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->third_background_color:I
+    iget v3, v1, Llqc;->third_background_color:I
 
     .line 199
     .line 200
@@ -6985,7 +6984,7 @@
 
     .line 201
     .line 202
-    new-instance v16, Lusc;
+    new-instance v16, Laif;
 
     .line 203
     .line 204
@@ -6997,7 +6996,7 @@
 
     .line 207
     .line 208
-    iget v2, v1, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->fourth_background_color:I
+    iget v2, v1, Llqc;->fourth_background_color:I
 
     .line 209
     .line 210
@@ -7017,7 +7016,7 @@
 
     .line 217
     .line 218
-    invoke-direct/range {v16 .. v21}, Lusc;-><init>(IIIILjava/lang/String;)V
+    invoke-direct/range {v16 .. v21}, Laif;-><init>(IIIILjava/lang/String;)V
 
     .line 219
     .line 220
@@ -7044,11 +7043,11 @@
     move v2, v8
 
     .line 230
-    new-instance v7, Lusc;
+    new-instance v7, Laif;
 
     .line 231
     .line 232
-    iget v8, v1, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->rotation:I
+    iget v8, v1, Llqc;->rotation:I
 
     .line 233
     .line 234
@@ -7059,21 +7058,21 @@
     const/4 v4, 0x0
 
     .line 237
-    invoke-direct {v7, v2, v3, v8, v4}, Lusc;-><init>(IIILjava/lang/String;)V
+    invoke-direct {v7, v2, v3, v8, v4}, Laif;-><init>(IIILjava/lang/String;)V
 
     .line 238
     .line 239
     .line 240
     :goto_2
-    iget-object v2, v15, Lorg/telegram/tgnet/TLRPC$WallPaper;->slug:Ljava/lang/String;
+    iget-object v2, v15, Lkqc;->slug:Ljava/lang/String;
 
     .line 241
     .line 242
-    iput-object v2, v7, Lusc;->a:Ljava/lang/String;
+    iput-object v2, v7, Laif;->a:Ljava/lang/String;
 
     .line 243
     .line 244
-    iget v2, v1, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->intensity:I
+    iget v2, v1, Llqc;->intensity:I
 
     .line 245
     .line 246
@@ -7087,18 +7086,18 @@
     div-float/2addr v2, v3
 
     .line 250
-    iput v2, v7, Lusc;->h:F
+    iput v2, v7, Laif;->h:F
 
     .line 251
     .line 252
-    iget v1, v1, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->rotation:I
+    iget v1, v1, Llqc;->rotation:I
 
     .line 253
     .line 254
     const/4 v2, 0x0
 
     .line 255
-    invoke-static {v1, v2}, Lnl;->s1(IZ)I
+    invoke-static {v1, v2}, Lgm;->u1(IZ)I
 
     .line 256
     .line 257
@@ -7106,15 +7105,15 @@
     move-result v1
 
     .line 259
-    iput v1, v7, Lusc;->f:I
+    iput v1, v7, Laif;->f:I
 
     .line 260
     .line 261
-    iput-object v15, v7, Lusc;->k:Lorg/telegram/tgnet/TLRPC$WallPaper;
+    iput-object v15, v7, Laif;->k:Lkqc;
 
     .line 262
     .line 263
-    iget-wide v1, v15, Lorg/telegram/tgnet/TLRPC$WallPaper;->id:J
+    iget-wide v1, v15, Lkqc;->id:J
 
     .line 264
     .line 265
@@ -7130,7 +7129,7 @@
 
     .line 270
     .line 271
-    invoke-virtual {v7}, Lusc;->a()Ljava/lang/String;
+    invoke-virtual {v7}, Laif;->a()Ljava/lang/String;
 
     .line 272
     .line 273
@@ -7187,11 +7186,11 @@
     .line 298
     .line 299
     :cond_c
-    sget-object v1, Lgkb;->I:Lfkb;
+    sget-object v1, Lw7e;->I:Lv7e;
 
     .line 300
     .line 301
-    invoke-virtual {v1}, Lfkb;->o()Z
+    invoke-virtual {v1}, Lv7e;->o()Z
 
     .line 302
     .line 303
@@ -7203,7 +7202,7 @@
 
     .line 306
     .line 307
-    iget-object v1, v15, Lorg/telegram/tgnet/TLRPC$WallPaper;->settings:Lorg/telegram/tgnet/TLRPC$WallPaperSettings;
+    iget-object v1, v15, Lkqc;->settings:Llqc;
 
     .line 308
     .line 309
@@ -7211,7 +7210,7 @@
 
     .line 310
     .line 311
-    iget v1, v1, Lorg/telegram/tgnet/TLRPC$WallPaperSettings;->intensity:I
+    iget v1, v1, Llqc;->intensity:I
 
     .line 312
     .line 313
@@ -7270,7 +7269,7 @@
 
     .line 336
     .line 337
-    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getMessagesStorage()Lsb7;
+    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getMessagesStorage()Lhd7;
 
     .line 338
     .line 339
@@ -7286,31 +7285,31 @@
     move-result-object v4
 
     .line 345
-    check-cast v4, Lorg/telegram/tgnet/TLRPC$WallPaper;
+    check-cast v4, Lkqc;
 
     .line 346
     .line 347
-    iget-wide v4, v4, Lorg/telegram/tgnet/TLRPC$WallPaper;->id:J
+    iget-wide v4, v4, Lkqc;->id:J
 
     .line 348
     .line 349
-    iget-object v6, v3, Lsb7;->a:Lhk3;
+    iget-object v6, v3, Lhd7;->a:Lwl3;
 
     .line 350
     .line 351
-    new-instance v7, Lua7;
+    new-instance v7, Lic7;
 
     .line 352
     .line 353
     const/4 v8, 0x3
 
     .line 354
-    invoke-direct {v7, v3, v4, v5, v8}, Lua7;-><init>(Lsb7;JB)V
+    invoke-direct {v7, v3, v4, v5, v8}, Lic7;-><init>(Lhd7;JB)V
 
     .line 355
     .line 356
     .line 357
-    invoke-virtual {v6, v7}, Lhk3;->b(Ljava/lang/Runnable;)V
+    invoke-virtual {v6, v7}, Lwl3;->b(Ljava/lang/Runnable;)V
 
     .line 358
     .line 359
@@ -7323,7 +7322,7 @@
 
     .line 363
     :cond_10
-    invoke-static {}, Lgkb;->J0()Ljava/lang/String;
+    invoke-static {}, Lw7e;->I0()Ljava/lang/String;
 
     .line 364
     .line 365
@@ -7331,11 +7330,11 @@
     move-result-object v1
 
     .line 367
-    iput-object v1, v0, Lorg/telegram/ui/WallpapersListActivity;->P:Ljava/lang/String;
+    iput-object v1, v0, Lorg/telegram/ui/WallpapersListActivity;->S:Ljava/lang/String;
 
     .line 368
     .line 369
-    invoke-virtual {v0}, Lorg/telegram/ui/WallpapersListActivity;->B0()V
+    invoke-virtual {v0}, Lorg/telegram/ui/WallpapersListActivity;->J0()V
 
     .line 370
     .line 371
@@ -7343,7 +7342,7 @@
     const/4 v2, 0x0
 
     .line 373
-    invoke-virtual {v0, v2}, Lorg/telegram/ui/WallpapersListActivity;->E0(Z)V
+    invoke-virtual {v0, v2}, Lorg/telegram/ui/WallpapersListActivity;->M0(Z)V
 
     .line 374
     .line 375
@@ -7352,7 +7351,7 @@
 
     .line 377
     :cond_11
-    sget v2, Lzk7;->E4:I
+    sget v2, Lxm7;->I4:I
 
     .line 378
     .line 379
@@ -7360,7 +7359,7 @@
 
     .line 380
     .line 381
-    iget-object v1, v0, Lorg/telegram/ui/WallpapersListActivity;->G:Lh49;
+    iget-object v1, v0, Lorg/telegram/ui/WallpapersListActivity;->J:Lo59;
 
     .line 382
     .line 383
@@ -7368,13 +7367,13 @@
 
     .line 384
     .line 385
-    invoke-virtual {v1}, Lh49;->m1()V
+    invoke-virtual {v1}, Lo59;->n1()V
 
     .line 386
     .line 387
     .line 388
     :cond_12
-    iget-object v0, v0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
+    iget-object v0, v0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
 
     .line 389
     .line 390
@@ -7385,7 +7384,7 @@
     const/4 v1, 0x1
 
     .line 393
-    invoke-virtual {v0, v1}, Ltha;->w(Z)V
+    invoke-virtual {v0, v1}, Lgia;->y(Z)V
 
     .line 394
     .line 395
@@ -7394,7 +7393,7 @@
 
     .line 397
     :cond_13
-    sget v2, Lzk7;->k4:I
+    sget v2, Lxm7;->o4:I
 
     .line 398
     .line 399
@@ -7402,7 +7401,7 @@
 
     .line 400
     .line 401
-    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getMessagesStorage()Lsb7;
+    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getMessagesStorage()Lhd7;
 
     .line 402
     .line 403
@@ -7410,7 +7409,7 @@
     move-result-object v0
 
     .line 405
-    invoke-virtual {v0}, Lsb7;->o0()V
+    invoke-virtual {v0}, Lhd7;->p0()V
 
     .line 406
     .line 407
@@ -7419,11 +7418,11 @@
     return-void
 .end method
 
-.method public final getListViewForSimpleGlass()Lh49;
+.method public final getListViewForSimpleGlass()Lo59;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/WallpapersListActivity;->G:Lh49;
+    iget-object p0, p0, Lorg/telegram/ui/WallpapersListActivity;->J:Lo59;
 
     .line 2
     .line 3
@@ -7443,7 +7442,7 @@
     .line 4
     .line 5
     .line 6
-    new-instance v1, Lglb;
+    new-instance v1, Lb9e;
 
     .line 7
     .line 8
@@ -7454,7 +7453,7 @@
     const/4 v7, 0x0
 
     .line 11
-    sget v8, Lgkb;->a7:I
+    sget v8, Lw7e;->U6:I
 
     .line 12
     .line 13
@@ -7470,7 +7469,7 @@
     const/4 v6, 0x0
 
     .line 17
-    invoke-direct/range {v1 .. v8}, Lglb;-><init>(Landroid/view/View;I[Ljava/lang/Class;Landroid/graphics/Paint;[Landroid/graphics/drawable/Drawable;Lflb;I)V
+    invoke-direct/range {v1 .. v8}, Lb9e;-><init>(Landroid/view/View;I[Ljava/lang/Class;Landroid/graphics/Paint;[Landroid/graphics/drawable/Drawable;La9e;I)V
 
     .line 18
     .line 19
@@ -7480,25 +7479,25 @@
     .line 21
     .line 22
     .line 23
-    new-instance v2, Lglb;
+    new-instance v2, Lb9e;
 
     .line 24
     .line 25
-    iget-object v3, p0, Lorg/telegram/ui/WallpapersListActivity;->L:Lky3;
+    iget-object v3, p0, Lorg/telegram/ui/WallpapersListActivity;->O:Loz3;
 
     .line 26
     .line 27
     const/4 v8, 0x0
 
     .line 28
-    sget v9, Lgkb;->c7:I
+    sget v9, Lw7e;->W6:I
 
     .line 29
     .line 30
     const/4 v4, 0x4
 
     .line 31
-    invoke-direct/range {v2 .. v9}, Lglb;-><init>(Landroid/view/View;I[Ljava/lang/Class;Landroid/graphics/Paint;[Landroid/graphics/drawable/Drawable;Lflb;I)V
+    invoke-direct/range {v2 .. v9}, Lb9e;-><init>(Landroid/view/View;I[Ljava/lang/Class;Landroid/graphics/Paint;[Landroid/graphics/drawable/Drawable;La9e;I)V
 
     .line 32
     .line 33
@@ -7508,18 +7507,18 @@
     .line 35
     .line 36
     .line 37
-    new-instance v3, Lglb;
+    new-instance v3, Lb9e;
 
     .line 38
     .line 39
-    iget-object v4, p0, Lorg/telegram/ui/WallpapersListActivity;->L:Lky3;
+    iget-object v4, p0, Lorg/telegram/ui/WallpapersListActivity;->O:Loz3;
 
     .line 40
     .line 41
     const/4 v9, 0x0
 
     .line 42
-    sget v10, Lgkb;->h6:I
+    sget v10, Lw7e;->b6:I
 
     .line 43
     .line 44
@@ -7527,7 +7526,7 @@
 
     .line 45
     .line 46
-    invoke-direct/range {v3 .. v10}, Lglb;-><init>(Landroid/view/View;I[Ljava/lang/Class;Landroid/graphics/Paint;[Landroid/graphics/drawable/Drawable;Lflb;I)V
+    invoke-direct/range {v3 .. v10}, Lb9e;-><init>(Landroid/view/View;I[Ljava/lang/Class;Landroid/graphics/Paint;[Landroid/graphics/drawable/Drawable;La9e;I)V
 
     .line 47
     .line 48
@@ -7537,25 +7536,25 @@
     .line 50
     .line 51
     .line 52
-    new-instance v4, Lglb;
+    new-instance v4, Lb9e;
 
     .line 53
     .line 54
-    iget-object v5, p0, Lorg/telegram/ui/WallpapersListActivity;->L:Lky3;
+    iget-object v5, p0, Lorg/telegram/ui/WallpapersListActivity;->O:Loz3;
 
     .line 55
     .line 56
     const/4 v10, 0x0
 
     .line 57
-    sget v11, Lgkb;->d6:I
+    sget v11, Lw7e;->X5:I
 
     .line 58
     .line 59
     const/4 v6, 0x1
 
     .line 60
-    invoke-direct/range {v4 .. v11}, Lglb;-><init>(Landroid/view/View;I[Ljava/lang/Class;Landroid/graphics/Paint;[Landroid/graphics/drawable/Drawable;Lflb;I)V
+    invoke-direct/range {v4 .. v11}, Lb9e;-><init>(Landroid/view/View;I[Ljava/lang/Class;Landroid/graphics/Paint;[Landroid/graphics/drawable/Drawable;La9e;I)V
 
     .line 61
     .line 62
@@ -7582,11 +7581,11 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/WallpapersListActivity;->N:Lkj2;
+    iget-object p0, p0, Lorg/telegram/ui/WallpapersListActivity;->Q:Lmj2;
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1, p2, p3}, Lkj2;->o(IILandroid/content/Intent;)V
+    invoke-virtual {p0, p1, p2, p3}, Lmj2;->q(IILandroid/content/Intent;)V
 
     .line 4
     .line 5
@@ -7603,7 +7602,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object p1, p0, Lorg/telegram/ui/WallpapersListActivity;->G:Lh49;
+    iget-object p1, p0, Lorg/telegram/ui/WallpapersListActivity;->J:Lo59;
 
     .line 5
     .line 6
@@ -7619,15 +7618,15 @@
     move-result-object p1
 
     .line 12
-    new-instance v0, Leb;
+    new-instance v0, Ldb;
 
     .line 13
     .line 14
-    const/16 v1, 0xc
+    const/16 v1, 0xb
 
     .line 15
     .line 16
-    invoke-direct {v0, p0, v1}, Leb;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, v1}, Ldb;-><init>(Ljava/lang/Object;B)V
 
     .line 17
     .line 18
@@ -7645,7 +7644,7 @@
     .locals 4
 
     .line 1
-    sget v0, Lzk7;->j4:I
+    sget v0, Lxm7;->n4:I
 
     .line 2
     .line 3
@@ -7664,11 +7663,11 @@
 
     .line 9
     .line 10
-    sget-object v2, Lgkb;->I:Lfkb;
+    sget-object v2, Lw7e;->I:Lv7e;
 
     .line 11
     .line 12
-    invoke-virtual {v2}, Lfkb;->o()Z
+    invoke-virtual {v2}, Lv7e;->o()Z
 
     .line 13
     .line 14
@@ -7676,11 +7675,11 @@
     move-result v2
 
     .line 16
-    iget-object v3, p0, Lorg/telegram/ui/WallpapersListActivity;->b0:Ljava/util/ArrayList;
+    iget-object v3, p0, Lorg/telegram/ui/WallpapersListActivity;->e0:Ljava/util/ArrayList;
 
     .line 17
     .line 18
-    invoke-static {v3, v2}, Lorg/telegram/ui/WallpapersListActivity;->A0(Ljava/util/ArrayList;Z)V
+    invoke-static {v3, v2}, Lorg/telegram/ui/WallpapersListActivity;->I0(Ljava/util/ArrayList;Z)V
 
     .line 19
     .line 20
@@ -7692,7 +7691,7 @@
 
     .line 23
     .line 24
-    iget-object v1, p0, Lorg/telegram/ui/WallpapersListActivity;->d0:Ljava/util/ArrayList;
+    iget-object v1, p0, Lorg/telegram/ui/WallpapersListActivity;->g0:Ljava/util/ArrayList;
 
     .line 25
     .line 26
@@ -7708,7 +7707,7 @@
 
     .line 31
     .line 32
-    invoke-static {}, Lzk7;->e()Lzk7;
+    invoke-static {}, Lxm7;->e()Lxm7;
 
     .line 33
     .line 34
@@ -7716,12 +7715,12 @@
     move-result-object v1
 
     .line 36
-    invoke-virtual {v1, p0, v0}, Lzk7;->b(Lvk7;I)V
+    invoke-virtual {v1, p0, v0}, Lxm7;->b(Ltm7;I)V
 
     .line 37
     .line 38
     .line 39
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getMessagesStorage()Lsb7;
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getMessagesStorage()Lhd7;
 
     .line 40
     .line 41
@@ -7729,7 +7728,7 @@
     move-result-object v0
 
     .line 43
-    invoke-virtual {v0}, Lsb7;->o0()V
+    invoke-virtual {v0}, Lhd7;->p0()V
 
     .line 44
     .line 45
@@ -7738,7 +7737,7 @@
 
     .line 47
     :cond_0
-    invoke-static {}, Lzk7;->e()Lzk7;
+    invoke-static {}, Lxm7;->e()Lxm7;
 
     .line 48
     .line 49
@@ -7746,12 +7745,12 @@
     move-result-object v1
 
     .line 51
-    invoke-virtual {v1, p0, v0}, Lzk7;->b(Lvk7;I)V
+    invoke-virtual {v1, p0, v0}, Lxm7;->b(Ltm7;I)V
 
     .line 52
     .line 53
     .line 54
-    invoke-static {}, Lzk7;->e()Lzk7;
+    invoke-static {}, Lxm7;->e()Lxm7;
 
     .line 55
     .line 56
@@ -7759,16 +7758,16 @@
     move-result-object v0
 
     .line 58
-    sget v1, Lzk7;->E4:I
+    sget v1, Lxm7;->I4:I
 
     .line 59
     .line 60
-    invoke-virtual {v0, p0, v1}, Lzk7;->b(Lvk7;I)V
+    invoke-virtual {v0, p0, v1}, Lxm7;->b(Ltm7;I)V
 
     .line 61
     .line 62
     .line 63
-    invoke-static {}, Lzk7;->e()Lzk7;
+    invoke-static {}, Lxm7;->e()Lxm7;
 
     .line 64
     .line 65
@@ -7776,16 +7775,16 @@
     move-result-object v0
 
     .line 67
-    sget v1, Lzk7;->k4:I
+    sget v1, Lxm7;->o4:I
 
     .line 68
     .line 69
-    invoke-virtual {v0, p0, v1}, Lzk7;->b(Lvk7;I)V
+    invoke-virtual {v0, p0, v1}, Lxm7;->b(Ltm7;I)V
 
     .line 70
     .line 71
     .line 72
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getMessagesStorage()Lsb7;
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getMessagesStorage()Lhd7;
 
     .line 73
     .line 74
@@ -7793,7 +7792,7 @@
     move-result-object v0
 
     .line 76
-    invoke-virtual {v0}, Lsb7;->o0()V
+    invoke-virtual {v0}, Lhd7;->p0()V
 
     .line 77
     .line 78
@@ -7815,7 +7814,7 @@
     .locals 5
 
     .line 1
-    sget v0, Lzk7;->j4:I
+    sget v0, Lxm7;->n4:I
 
     .line 2
     .line 3
@@ -7841,7 +7840,7 @@
 
     .line 12
     .line 13
-    invoke-static {}, Lzk7;->e()Lzk7;
+    invoke-static {}, Lxm7;->e()Lxm7;
 
     .line 14
     .line 15
@@ -7849,7 +7848,7 @@
     move-result-object v1
 
     .line 17
-    invoke-virtual {v1, p0, v0}, Lzk7;->n(Lvk7;I)V
+    invoke-virtual {v1, p0, v0}, Lxm7;->n(Ltm7;I)V
 
     .line 18
     .line 19
@@ -7858,11 +7857,11 @@
 
     .line 21
     :cond_0
-    iget-object v2, p0, Lorg/telegram/ui/WallpapersListActivity;->I:Lysc;
+    iget-object v2, p0, Lorg/telegram/ui/WallpapersListActivity;->L:Ldif;
 
     .line 22
     .line 23
-    iget v3, v2, Lysc;->s:I
+    iget v3, v2, Ldif;->s:I
 
     .line 24
     .line 25
@@ -7870,7 +7869,7 @@
 
     .line 26
     .line 27
-    iget-object v3, v2, Lysc;->F:Lorg/telegram/ui/WallpapersListActivity;
+    iget-object v3, v2, Ldif;->I:Lorg/telegram/ui/WallpapersListActivity;
 
     .line 28
     .line 29
@@ -7886,7 +7885,7 @@
     move-result-object v3
 
     .line 35
-    iget v4, v2, Lysc;->s:I
+    iget v4, v2, Ldif;->s:I
 
     .line 36
     .line 37
@@ -7898,12 +7897,12 @@
     const/4 v1, 0x0
 
     .line 41
-    iput v1, v2, Lysc;->s:I
+    iput v1, v2, Ldif;->s:I
 
     .line 42
     .line 43
     :cond_1
-    invoke-static {}, Lzk7;->e()Lzk7;
+    invoke-static {}, Lxm7;->e()Lxm7;
 
     .line 44
     .line 45
@@ -7911,12 +7910,12 @@
     move-result-object v1
 
     .line 47
-    invoke-virtual {v1, p0, v0}, Lzk7;->n(Lvk7;I)V
+    invoke-virtual {v1, p0, v0}, Lxm7;->n(Ltm7;I)V
 
     .line 48
     .line 49
     .line 50
-    invoke-static {}, Lzk7;->e()Lzk7;
+    invoke-static {}, Lxm7;->e()Lxm7;
 
     .line 51
     .line 52
@@ -7924,16 +7923,16 @@
     move-result-object v0
 
     .line 54
-    sget v1, Lzk7;->E4:I
+    sget v1, Lxm7;->I4:I
 
     .line 55
     .line 56
-    invoke-virtual {v0, p0, v1}, Lzk7;->n(Lvk7;I)V
+    invoke-virtual {v0, p0, v1}, Lxm7;->n(Ltm7;I)V
 
     .line 57
     .line 58
     .line 59
-    invoke-static {}, Lzk7;->e()Lzk7;
+    invoke-static {}, Lxm7;->e()Lxm7;
 
     .line 60
     .line 61
@@ -7941,18 +7940,18 @@
     move-result-object v0
 
     .line 63
-    sget v1, Lzk7;->k4:I
+    sget v1, Lxm7;->o4:I
 
     .line 64
     .line 65
-    invoke-virtual {v0, p0, v1}, Lzk7;->n(Lvk7;I)V
+    invoke-virtual {v0, p0, v1}, Lxm7;->n(Ltm7;I)V
 
     .line 66
     .line 67
     .line 68
     :cond_2
     :goto_0
-    iget-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->N:Lkj2;
+    iget-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->Q:Lmj2;
 
     .line 69
     .line 70
@@ -7978,16 +7977,16 @@
     .line 2
     .line 3
     .line 4
-    invoke-static {}, Ld97;->e1()Landroid/content/SharedPreferences;
+    invoke-static {}, Lra7;->g1()Landroid/content/SharedPreferences;
 
     .line 5
     .line 6
     .line 7
-    sget-object v0, Lgkb;->I:Lfkb;
+    sget-object v0, Lw7e;->I:Lv7e;
 
     .line 8
     .line 9
-    iget-object v0, v0, Lfkb;->j0:Lbkb;
+    iget-object v0, v0, Lv7e;->m0:Lr7e;
 
     .line 10
     .line 11
@@ -7995,11 +7994,11 @@
 
     .line 12
     .line 13
-    iget-object v1, v0, Lbkb;->c:Ljava/lang/String;
+    iget-object v1, v0, Lr7e;->c:Ljava/lang/String;
 
     .line 14
     .line 15
-    iput-object v1, p0, Lorg/telegram/ui/WallpapersListActivity;->P:Ljava/lang/String;
+    iput-object v1, p0, Lorg/telegram/ui/WallpapersListActivity;->S:Ljava/lang/String;
 
     .line 16
     .line 17
@@ -8011,72 +8010,72 @@
 
     .line 20
     .line 21
-    iput-object v1, p0, Lorg/telegram/ui/WallpapersListActivity;->P:Ljava/lang/String;
+    iput-object v1, p0, Lorg/telegram/ui/WallpapersListActivity;->S:Ljava/lang/String;
 
     .line 22
     .line 23
     :cond_0
-    iget v1, v0, Lbkb;->d:I
+    iget v1, v0, Lr7e;->d:I
 
     .line 24
     .line 25
-    iput v1, p0, Lorg/telegram/ui/WallpapersListActivity;->Q:I
+    iput v1, p0, Lorg/telegram/ui/WallpapersListActivity;->T:I
 
     .line 26
     .line 27
-    iget v1, v0, Lbkb;->e:I
+    iget v1, v0, Lr7e;->e:I
 
     .line 28
     .line 29
-    iput v1, p0, Lorg/telegram/ui/WallpapersListActivity;->R:I
+    iput v1, p0, Lorg/telegram/ui/WallpapersListActivity;->U:I
 
     .line 30
     .line 31
-    iget v1, v0, Lbkb;->f:I
+    iget v1, v0, Lr7e;->f:I
 
     .line 32
     .line 33
-    iput v1, p0, Lorg/telegram/ui/WallpapersListActivity;->S:I
+    iput v1, p0, Lorg/telegram/ui/WallpapersListActivity;->V:I
 
     .line 34
     .line 35
-    iget v1, v0, Lbkb;->g:I
+    iget v1, v0, Lr7e;->g:I
 
     .line 36
     .line 37
-    iput v1, p0, Lorg/telegram/ui/WallpapersListActivity;->T:I
+    iput v1, p0, Lorg/telegram/ui/WallpapersListActivity;->W:I
 
     .line 38
     .line 39
-    iget v1, v0, Lbkb;->h:I
+    iget v1, v0, Lr7e;->h:I
 
     .line 40
     .line 41
-    iput v1, p0, Lorg/telegram/ui/WallpapersListActivity;->U:I
+    iput v1, p0, Lorg/telegram/ui/WallpapersListActivity;->X:I
 
     .line 42
     .line 43
-    iget v1, v0, Lbkb;->k:F
+    iget v1, v0, Lr7e;->k:F
 
     .line 44
     .line 45
-    iput v1, p0, Lorg/telegram/ui/WallpapersListActivity;->V:F
+    iput v1, p0, Lorg/telegram/ui/WallpapersListActivity;->Y:F
 
     .line 46
     .line 47
-    iget-boolean v1, v0, Lbkb;->j:Z
+    iget-boolean v1, v0, Lr7e;->j:Z
 
     .line 48
     .line 49
-    iput-boolean v1, p0, Lorg/telegram/ui/WallpapersListActivity;->W:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/WallpapersListActivity;->Z:Z
 
     .line 50
     .line 51
-    iget-boolean v0, v0, Lbkb;->i:Z
+    iget-boolean v0, v0, Lr7e;->i:Z
 
     .line 52
     .line 53
-    iput-boolean v0, p0, Lorg/telegram/ui/WallpapersListActivity;->X:Z
+    iput-boolean v0, p0, Lorg/telegram/ui/WallpapersListActivity;->a0:Z
 
     .line 54
     .line 55
@@ -8084,7 +8083,7 @@
 
     .line 56
     :cond_1
-    invoke-static {}, Lgkb;->g1()Z
+    invoke-static {}, Lw7e;->f1()Z
 
     .line 57
     .line 58
@@ -8109,26 +8108,26 @@
     .line 66
     .line 67
     :goto_0
-    iput-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->P:Ljava/lang/String;
+    iput-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->S:Ljava/lang/String;
 
     .line 68
     .line 69
     const/4 v0, 0x0
 
     .line 70
-    iput v0, p0, Lorg/telegram/ui/WallpapersListActivity;->Q:I
+    iput v0, p0, Lorg/telegram/ui/WallpapersListActivity;->T:I
 
     .line 71
     .line 72
-    iput v0, p0, Lorg/telegram/ui/WallpapersListActivity;->R:I
+    iput v0, p0, Lorg/telegram/ui/WallpapersListActivity;->U:I
 
     .line 73
     .line 74
-    iput v0, p0, Lorg/telegram/ui/WallpapersListActivity;->S:I
+    iput v0, p0, Lorg/telegram/ui/WallpapersListActivity;->V:I
 
     .line 75
     .line 76
-    iput v0, p0, Lorg/telegram/ui/WallpapersListActivity;->T:I
+    iput v0, p0, Lorg/telegram/ui/WallpapersListActivity;->W:I
 
     .line 77
     .line 78
@@ -8136,7 +8135,7 @@
 
     .line 79
     .line 80
-    iput v1, p0, Lorg/telegram/ui/WallpapersListActivity;->U:I
+    iput v1, p0, Lorg/telegram/ui/WallpapersListActivity;->X:I
 
     .line 81
     .line 82
@@ -8144,25 +8143,25 @@
 
     .line 83
     .line 84
-    iput v1, p0, Lorg/telegram/ui/WallpapersListActivity;->V:F
+    iput v1, p0, Lorg/telegram/ui/WallpapersListActivity;->Y:F
 
     .line 85
     .line 86
-    iput-boolean v0, p0, Lorg/telegram/ui/WallpapersListActivity;->W:Z
+    iput-boolean v0, p0, Lorg/telegram/ui/WallpapersListActivity;->Z:Z
 
     .line 87
     .line 88
-    iput-boolean v0, p0, Lorg/telegram/ui/WallpapersListActivity;->X:Z
+    iput-boolean v0, p0, Lorg/telegram/ui/WallpapersListActivity;->a0:Z
 
     .line 89
     .line 90
     :goto_1
-    invoke-virtual {p0}, Lorg/telegram/ui/WallpapersListActivity;->B0()V
+    invoke-virtual {p0}, Lorg/telegram/ui/WallpapersListActivity;->J0()V
 
     .line 91
     .line 92
     .line 93
-    iget-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->G:Lh49;
+    iget-object v0, p0, Lorg/telegram/ui/WallpapersListActivity;->J:Lo59;
 
     .line 94
     .line 95
@@ -8178,15 +8177,15 @@
     move-result-object v0
 
     .line 101
-    new-instance v1, Leb;
+    new-instance v1, Ldb;
 
     .line 102
     .line 103
-    const/16 v2, 0xc
+    const/16 v2, 0xb
 
     .line 104
     .line 105
-    invoke-direct {v1, p0, v2}, Leb;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v1, p0, v2}, Ldb;-><init>(Ljava/lang/Object;B)V
 
     .line 106
     .line 107
@@ -8204,7 +8203,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/WallpapersListActivity;->N:Lkj2;
+    iget-object p0, p0, Lorg/telegram/ui/WallpapersListActivity;->Q:Lmj2;
 
     .line 2
     .line 3
@@ -8220,7 +8219,7 @@
     move-result-object p1
 
     .line 9
-    iput-object p1, p0, Lkj2;->a:Ljava/lang/Object;
+    iput-object p1, p0, Lmj2;->a:Ljava/lang/Object;
 
     .line 10
     .line 11
@@ -8231,11 +8230,11 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/WallpapersListActivity;->N:Lkj2;
+    iget-object p0, p0, Lorg/telegram/ui/WallpapersListActivity;->Q:Lmj2;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lkj2;->a:Ljava/lang/Object;
+    iget-object p0, p0, Lmj2;->a:Ljava/lang/Object;
 
     .line 4
     .line 5

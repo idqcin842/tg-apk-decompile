@@ -21,304 +21,304 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import org.telegram.messenger.AbstractApplicationC1159a;
 import org.telegram.messenger.web.R;
-import org.telegram.p006ui.ActionBar.C1223a;
+import org.telegram.p006ui.ActionBar.C1220a;
 import org.telegram.p006ui.Components.ThemeEditorView;
 import org.telegram.p006ui.LaunchActivity;
-import p000.AbstractC1097nl;
-import p000.AbstractC1442pw;
-import p000.ame;
-import p000.c16;
-import p000.cga;
-import p000.f84;
-import p000.fkb;
-import p000.flb;
-import p000.gkb;
-import p000.glb;
-import p000.kj2;
-import p000.ky3;
-import p000.lu0;
-import p000.r39;
-import p000.s76;
-import p000.y09;
+import p000.AbstractC0361gm;
+import p000.AbstractC0409hx;
+import p000.a9e;
+import p000.b9e;
+import p000.bv0;
+import p000.f1a;
+import p000.l36;
+import p000.mj2;
+import p000.oz3;
+import p000.tx8;
+import p000.u94;
+import p000.v7e;
+import p000.w7e;
+import p000.x96;
+import p000.y49;
+import p000.zch;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 public class ThemeEditorView {
 
     /* renamed from: p */
-    public static volatile ThemeEditorView f52089p;
+    public static volatile ThemeEditorView f53835p;
 
     /* renamed from: a */
-    public boolean f52090a;
+    public boolean f53836a;
 
     /* renamed from: c */
-    public C1260s f52092c;
+    public C1259t f53838c;
 
     /* renamed from: d */
-    public Activity f52093d;
+    public Activity f53839d;
 
     /* renamed from: e */
-    public ArrayList f52094e;
+    public ArrayList f53840e;
 
     /* renamed from: f */
-    public int f52095f;
+    public int f53841f;
 
     /* renamed from: i */
-    public WindowManager.LayoutParams f52098i;
+    public WindowManager.LayoutParams f53844i;
 
     /* renamed from: j */
-    public WindowManager f52099j;
+    public WindowManager f53845j;
 
     /* renamed from: k */
-    public DecelerateInterpolator f52100k;
+    public DecelerateInterpolator f53846k;
 
     /* renamed from: l */
-    public SharedPreferences f52101l;
+    public SharedPreferences f53847l;
 
     /* renamed from: m */
-    public kj2 f52102m;
+    public mj2 f53848m;
 
     /* renamed from: n */
-    public EditorAlert f52103n;
+    public EditorAlert f53849n;
 
     /* renamed from: o */
-    public fkb f52104o;
+    public v7e f53850o;
 
     /* renamed from: b */
-    public final cga f52091b = new cga((Object) this, (byte) 8);
+    public final f1a f53837b = new f1a((Object) this, (byte) 12);
 
     /* renamed from: g */
-    public final int f52096g = AbstractC1097nl.m16645M(54.0f);
+    public final int f53842g = AbstractC0361gm.m8796M(54.0f);
 
     /* renamed from: h */
-    public final int f52097h = AbstractC1097nl.m16645M(54.0f);
+    public final int f53843h = AbstractC0361gm.m8796M(54.0f);
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-    public class EditorAlert extends lu0 {
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+    public class EditorAlert extends bv0 {
 
-        /* renamed from: C1 */
-        public static final /* synthetic */ int f52105C1 = 0;
+        /* renamed from: F1 */
+        public static final /* synthetic */ int f53851F1 = 0;
 
         /* renamed from: A1 */
-        public boolean f52106A1;
+        public boolean f53852A1;
 
-        /* renamed from: h1 */
-        public final C1237b0 f52108h1;
+        /* renamed from: B1 */
+        public AnimatorSet f53853B1;
 
-        /* renamed from: i1 */
-        public final C1263v f52109i1;
+        /* renamed from: C1 */
+        public boolean f53854C1;
 
-        /* renamed from: j1 */
-        public final FrameLayout f52110j1;
+        /* renamed from: D1 */
+        public boolean f53855D1;
 
         /* renamed from: k1 */
-        public final ky3 f52111k1;
+        public final C1236c0 f53857k1;
 
         /* renamed from: l1 */
-        public final C1249h0 f52112l1;
+        public final C1262w f53858l1;
 
         /* renamed from: m1 */
-        public final c16 f52113m1;
+        public final FrameLayout f53859m1;
 
         /* renamed from: n1 */
-        public final C1239c0 f52114n1;
+        public final oz3 f53860n1;
 
         /* renamed from: o1 */
-        public final C1241d0 f52115o1;
+        public final C1248i0 f53861o1;
 
         /* renamed from: p1 */
-        public final FrameLayout f52116p1;
+        public final l36 f53862p1;
 
         /* renamed from: q1 */
-        public final FrameLayout f52117q1;
+        public final C1238d0 f53863q1;
 
         /* renamed from: r1 */
-        public final View[] f52118r1;
+        public final C1240e0 f53864r1;
 
         /* renamed from: s1 */
-        public final AnimatorSet[] f52119s1;
+        public final FrameLayout f53865s1;
 
         /* renamed from: t1 */
-        public final Drawable f52120t1;
+        public final FrameLayout f53866t1;
 
         /* renamed from: u1 */
-        public int f52121u1;
+        public final View[] f53867u1;
 
         /* renamed from: v1 */
-        public int f52122v1;
+        public final AnimatorSet[] f53868v1;
 
         /* renamed from: w1 */
-        public int f52123w1;
+        public final Drawable f53869w1;
 
         /* renamed from: x1 */
-        public boolean f52124x1;
+        public int f53870x1;
 
         /* renamed from: y1 */
-        public AnimatorSet f52125y1;
+        public int f53871y1;
 
         /* renamed from: z1 */
-        public boolean f52126z1;
+        public int f53872z1;
 
         /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
         public EditorAlert(Context context, ArrayList arrayList) {
             super(context, true);
             final byte b = 1;
-            this.f52118r1 = new View[2];
-            this.f52119s1 = new AnimatorSet[2];
-            this.f52120t1 = AbstractC1442pw.m22203f(context, R.drawable.sheet_shadow_round);
-            C1262u c1262u = new C1262u(this, context);
-            this.f40346b = c1262u;
+            this.f53867u1 = new View[2];
+            this.f53868v1 = new AnimatorSet[2];
+            this.f53869w1 = AbstractC0409hx.m11225f(context, R.drawable.sheet_shadow_round);
+            C1261v c1261v = new C1261v(this, context);
+            this.f6392b = c1261v;
             final byte b2 = 0;
-            c1262u.setWillNotDraw(false);
-            ViewGroup viewGroup = this.f40346b;
-            int i = this.f40377s0;
+            c1261v.setWillNotDraw(false);
+            ViewGroup viewGroup = this.f6392b;
+            int i = this.f6429v0;
             viewGroup.setPadding(i, 0, i, 0);
             FrameLayout frameLayout = new FrameLayout(context);
-            this.f52110j1 = frameLayout;
+            this.f53859m1 = frameLayout;
             frameLayout.setBackgroundColor(-1);
-            C1249h0 c1249h0 = new C1249h0(this, context);
-            this.f52112l1 = c1249h0;
-            frameLayout.addView(c1249h0, ame.m1238e(-1, -1, 51));
-            C1263v c1263v = new C1263v(this, context);
-            this.f52109i1 = c1263v;
-            c1263v.setSelectorDrawableColor(251658240);
+            C1248i0 c1248i0 = new C1248i0(this, context);
+            this.f53861o1 = c1248i0;
+            frameLayout.addView(c1248i0, zch.m33989e(-1, -1, 51));
+            C1262w c1262w = new C1262w(this, context);
+            this.f53858l1 = c1262w;
+            c1262w.setSelectorDrawableColor(251658240);
             float f = 48.0f;
-            c1263v.setPadding(0, 0, 0, AbstractC1097nl.m16645M(48.0f));
-            c1263v.setClipToPadding(false);
+            c1262w.setPadding(0, 0, 0, AbstractC0361gm.m8796M(48.0f));
+            c1262w.setClipToPadding(false);
             getContext();
-            c16 c16Var = new c16();
-            this.f52113m1 = c16Var;
-            c1263v.setLayoutManager(c16Var);
-            c1263v.setHorizontalScrollBarEnabled(false);
-            c1263v.setVerticalScrollBarEnabled(false);
-            this.f40346b.addView(c1263v, ame.m1238e(-1, -1, 51));
-            C1239c0 c1239c0 = new C1239c0();
-            c1239c0.f52197d = new ArrayList();
-            c1239c0.f52196c = context;
+            l36 l36Var = new l36();
+            this.f53862p1 = l36Var;
+            c1262w.setLayoutManager(l36Var);
+            c1262w.setHorizontalScrollBarEnabled(false);
+            c1262w.setVerticalScrollBarEnabled(false);
+            this.f6392b.addView(c1262w, zch.m33989e(-1, -1, 51));
+            C1238d0 c1238d0 = new C1238d0();
+            c1238d0.f53944d = new ArrayList();
+            c1238d0.f53943c = context;
             HashMap hashMap = new HashMap();
             int size = arrayList.size();
             int i2 = 0;
             while (i2 < size) {
-                glb glbVar = (glb) arrayList.get(i2);
-                int i3 = glbVar.f24353e;
+                b9e b9eVar = (b9e) arrayList.get(i2);
+                int i3 = b9eVar.f4650e;
                 float f2 = f;
                 ArrayList arrayList2 = (ArrayList) hashMap.get(Integer.valueOf(i3));
                 if (arrayList2 == null) {
                     arrayList2 = new ArrayList();
                     hashMap.put(Integer.valueOf(i3), arrayList2);
-                    c1239c0.f52197d.add(arrayList2);
+                    c1238d0.f53944d.add(arrayList2);
                 }
-                arrayList2.add(glbVar);
+                arrayList2.add(b9eVar);
                 i2++;
                 f = f2;
             }
             float f3 = f;
             if (Build.VERSION.SDK_INT >= 26) {
-                int i4 = gkb.f23670a7;
+                int i4 = w7e.f81399U6;
                 if (!hashMap.containsKey(Integer.valueOf(i4))) {
                     ArrayList arrayList3 = new ArrayList();
-                    arrayList3.add(new glb((View) null, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (flb) null, i4));
-                    c1239c0.f52197d.add(arrayList3);
+                    arrayList3.add(new b9e((View) null, 0, (Class[]) null, (Paint) null, (Drawable[]) null, (a9e) null, i4));
+                    c1238d0.f53944d.add(arrayList3);
                 }
             }
-            this.f52114n1 = c1239c0;
-            c1263v.setAdapter(c1239c0);
-            this.f52115o1 = new C1241d0(this, context);
-            this.f52109i1.setGlowColor(-657673);
-            this.f52109i1.setItemAnimator(null);
-            this.f52109i1.setLayoutAnimation(null);
-            this.f52109i1.setOnItemClickListener(new y09(this, (byte) 21));
-            this.f52109i1.setOnScrollListener(new C1264w(this));
-            ky3 ky3Var = new ky3(context, null);
-            this.f52111k1 = ky3Var;
-            ky3Var.setShowAtCenter(true);
-            ky3Var.m14507c();
-            ky3Var.setText(s76.m24195M0(2131747846, null));
-            this.f52109i1.setEmptyView(ky3Var);
-            this.f40346b.addView(ky3Var, ame.m1237d(-1, -1.0f, 51, 0.0f, 52.0f, 0.0f, 0.0f));
-            FrameLayout.LayoutParams layoutParams = new FrameLayout.LayoutParams(-1, AbstractC1097nl.m16747g1(), 51);
-            layoutParams.topMargin = AbstractC1097nl.m16645M(58.0f);
-            this.f52118r1[0] = new View(context);
-            this.f52118r1[0].setBackgroundColor(301989888);
-            this.f52118r1[0].setAlpha(0.0f);
-            this.f52118r1[0].setTag(1);
-            this.f40346b.addView(this.f52118r1[0], layoutParams);
-            this.f40346b.addView(this.f52110j1, ame.m1238e(-1, 58, 51));
-            C1237b0 c1237b0 = new C1237b0(this, context);
-            this.f52108h1 = c1237b0;
-            c1237b0.setVisibility(8);
-            this.f40346b.addView(c1237b0, ame.m1238e(-1, -1, 1));
-            FrameLayout.LayoutParams layoutParams2 = new FrameLayout.LayoutParams(-1, AbstractC1097nl.m16747g1(), 83);
-            layoutParams2.bottomMargin = AbstractC1097nl.m16645M(f3);
-            this.f52118r1[1] = new View(context);
-            this.f52118r1[1].setBackgroundColor(301989888);
-            this.f40346b.addView(this.f52118r1[1], layoutParams2);
+            this.f53863q1 = c1238d0;
+            c1262w.setAdapter(c1238d0);
+            this.f53864r1 = new C1240e0(this, context);
+            this.f53858l1.setGlowColor(-657673);
+            this.f53858l1.setItemAnimator(null);
+            this.f53858l1.setLayoutAnimation(null);
+            this.f53858l1.setOnItemClickListener(new tx8(this, (byte) 23));
+            this.f53858l1.setOnScrollListener(new C1263x(this));
+            oz3 oz3Var = new oz3(context, null);
+            this.f53860n1 = oz3Var;
+            oz3Var.setShowAtCenter(true);
+            oz3Var.m22264c();
+            oz3Var.setText(x96.m31732M0(2131747736, null));
+            this.f53858l1.setEmptyView(oz3Var);
+            this.f6392b.addView(oz3Var, zch.m33988d(-1, -1.0f, 51, 0.0f, 52.0f, 0.0f, 0.0f));
+            FrameLayout.LayoutParams layoutParams = new FrameLayout.LayoutParams(-1, AbstractC0361gm.m8912i1(), 51);
+            layoutParams.topMargin = AbstractC0361gm.m8796M(58.0f);
+            this.f53867u1[0] = new View(context);
+            this.f53867u1[0].setBackgroundColor(301989888);
+            this.f53867u1[0].setAlpha(0.0f);
+            this.f53867u1[0].setTag(1);
+            this.f6392b.addView(this.f53867u1[0], layoutParams);
+            this.f6392b.addView(this.f53859m1, zch.m33989e(-1, 58, 51));
+            C1236c0 c1236c0 = new C1236c0(this, context);
+            this.f53857k1 = c1236c0;
+            c1236c0.setVisibility(8);
+            this.f6392b.addView(c1236c0, zch.m33989e(-1, -1, 1));
+            FrameLayout.LayoutParams layoutParams2 = new FrameLayout.LayoutParams(-1, AbstractC0361gm.m8912i1(), 83);
+            layoutParams2.bottomMargin = AbstractC0361gm.m8796M(f3);
+            this.f53867u1[1] = new View(context);
+            this.f53867u1[1].setBackgroundColor(301989888);
+            this.f6392b.addView(this.f53867u1[1], layoutParams2);
             FrameLayout frameLayout2 = new FrameLayout(context);
-            this.f52116p1 = frameLayout2;
+            this.f53865s1 = frameLayout2;
             frameLayout2.setBackgroundColor(-1);
-            this.f40346b.addView(frameLayout2, ame.m1238e(-1, 48, 83));
+            this.f6392b.addView(frameLayout2, zch.m33989e(-1, 48, 83));
             TextView textView = new TextView(context);
             textView.setTextSize(1, 14.0f);
             textView.setTextColor(-15095832);
             textView.setGravity(17);
-            textView.setBackgroundDrawable(gkb.m9602f0(788529152, 0, -1));
-            textView.setPadding(AbstractC1097nl.m16645M(18.0f), 0, AbstractC1097nl.m16645M(18.0f), 0);
-            textView.setText(s76.m24195M0(2131751998, null).toUpperCase());
-            textView.setTypeface(AbstractC1097nl.m16785o());
-            frameLayout2.addView(textView, ame.m1238e(-2, -1, 51));
-            textView.setOnClickListener(new View.OnClickListener(this) { // from class: ilb
+            textView.setBackgroundDrawable(w7e.m30844d0(788529152, 0, -1));
+            textView.setPadding(AbstractC0361gm.m8796M(18.0f), 0, AbstractC0361gm.m8796M(18.0f), 0);
+            textView.setText(x96.m31732M0(2131751963, null).toUpperCase());
+            textView.setTypeface(AbstractC0361gm.m8940o());
+            frameLayout2.addView(textView, zch.m33989e(-2, -1, 51));
+            textView.setOnClickListener(new View.OnClickListener(this) { // from class: d9e
 
                 /* renamed from: b */
-                public final /* synthetic */ ThemeEditorView.EditorAlert f30332b;
+                public final /* synthetic */ ThemeEditorView.EditorAlert f11503b;
 
                 {
-                    this.f30332b = this;
+                    this.f11503b = this;
                 }
 
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view) {
                     byte b3 = b2;
-                    ThemeEditorView.EditorAlert editorAlert = this.f30332b;
+                    ThemeEditorView.EditorAlert editorAlert = this.f11503b;
                     switch (b3) {
                         case 0:
-                            int i5 = ThemeEditorView.EditorAlert.f52105C1;
+                            int i5 = ThemeEditorView.EditorAlert.f53851F1;
                             editorAlert.dismiss();
                             break;
                         case 1:
-                            int i6 = ThemeEditorView.EditorAlert.f52105C1;
+                            int i6 = ThemeEditorView.EditorAlert.f53851F1;
                             ThemeEditorView themeEditorView = ThemeEditorView.this;
-                            gkb.m9657x1(themeEditorView.f52104o, true, false, false);
+                            w7e.m30902w1(themeEditorView.f53850o, true, false, false);
                             editorAlert.setOnDismissListener(null);
                             editorAlert.dismiss();
                             try {
-                                themeEditorView.f52099j.removeView(themeEditorView.f52092c);
+                                themeEditorView.f53845j.removeView(themeEditorView.f53838c);
                             } catch (Exception unused) {
                             }
-                            themeEditorView.f52093d = null;
+                            themeEditorView.f53839d = null;
                             break;
                         case 2:
-                            int i7 = ThemeEditorView.EditorAlert.f52105C1;
+                            int i7 = ThemeEditorView.EditorAlert.f53851F1;
                             ThemeEditorView themeEditorView2 = ThemeEditorView.this;
-                            for (int i8 = 0; i8 < themeEditorView2.f52094e.size(); i8++) {
-                                glb glbVar2 = (glb) themeEditorView2.f52094e.get(i8);
-                                glbVar2.m9675e(glbVar2.f24356h, glbVar2.f24357i[0], true);
+                            for (int i8 = 0; i8 < themeEditorView2.f53840e.size(); i8++) {
+                                b9e b9eVar2 = (b9e) themeEditorView2.f53840e.get(i8);
+                                b9eVar2.m2056e(b9eVar2.f4653h, b9eVar2.f4654i[0], true);
                             }
-                            themeEditorView2.m19228c();
-                            editorAlert.m19231A0(false);
+                            themeEditorView2.m20194c();
+                            editorAlert.m20198B0(false);
                             break;
                         case 3:
-                            int i9 = ThemeEditorView.EditorAlert.f52105C1;
+                            int i9 = ThemeEditorView.EditorAlert.f53851F1;
                             ThemeEditorView themeEditorView3 = ThemeEditorView.this;
-                            for (int i10 = 0; i10 < themeEditorView3.f52094e.size(); i10++) {
-                                glb glbVar3 = (glb) themeEditorView3.f52094e.get(i10);
-                                glbVar3.m9675e(gkb.m9532E0(glbVar3.f24353e), true, true);
+                            for (int i10 = 0; i10 < themeEditorView3.f53840e.size(); i10++) {
+                                b9e b9eVar3 = (b9e) themeEditorView3.f53840e.get(i10);
+                                b9eVar3.m2056e(w7e.m30777D0(b9eVar3.f4650e), true, true);
                             }
-                            themeEditorView3.m19228c();
-                            editorAlert.m19231A0(false);
+                            themeEditorView3.m20194c();
+                            editorAlert.m20198B0(false);
                             break;
                         default:
-                            int i11 = ThemeEditorView.EditorAlert.f52105C1;
-                            editorAlert.m19231A0(false);
+                            int i11 = ThemeEditorView.EditorAlert.f53851F1;
+                            editorAlert.m20198B0(false);
                             break;
                     }
                 }
@@ -327,206 +327,206 @@ public class ThemeEditorView {
             textView2.setTextSize(1, 14.0f);
             textView2.setTextColor(-15095832);
             textView2.setGravity(17);
-            textView2.setBackgroundDrawable(gkb.m9602f0(788529152, 0, -1));
-            textView2.setPadding(AbstractC1097nl.m16645M(18.0f), 0, AbstractC1097nl.m16645M(18.0f), 0);
-            textView2.setText(s76.m24195M0(2131745605, null).toUpperCase());
-            textView2.setTypeface(AbstractC1097nl.m16785o());
-            frameLayout2.addView(textView2, ame.m1238e(-2, -1, 53));
-            textView2.setOnClickListener(new View.OnClickListener(this) { // from class: ilb
+            textView2.setBackgroundDrawable(w7e.m30844d0(788529152, 0, -1));
+            textView2.setPadding(AbstractC0361gm.m8796M(18.0f), 0, AbstractC0361gm.m8796M(18.0f), 0);
+            textView2.setText(x96.m31732M0(2131745494, null).toUpperCase());
+            textView2.setTypeface(AbstractC0361gm.m8940o());
+            frameLayout2.addView(textView2, zch.m33989e(-2, -1, 53));
+            textView2.setOnClickListener(new View.OnClickListener(this) { // from class: d9e
 
                 /* renamed from: b */
-                public final /* synthetic */ ThemeEditorView.EditorAlert f30332b;
+                public final /* synthetic */ ThemeEditorView.EditorAlert f11503b;
 
                 {
-                    this.f30332b = this;
+                    this.f11503b = this;
                 }
 
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view) {
                     byte b3 = b;
-                    ThemeEditorView.EditorAlert editorAlert = this.f30332b;
+                    ThemeEditorView.EditorAlert editorAlert = this.f11503b;
                     switch (b3) {
                         case 0:
-                            int i5 = ThemeEditorView.EditorAlert.f52105C1;
+                            int i5 = ThemeEditorView.EditorAlert.f53851F1;
                             editorAlert.dismiss();
                             break;
                         case 1:
-                            int i6 = ThemeEditorView.EditorAlert.f52105C1;
+                            int i6 = ThemeEditorView.EditorAlert.f53851F1;
                             ThemeEditorView themeEditorView = ThemeEditorView.this;
-                            gkb.m9657x1(themeEditorView.f52104o, true, false, false);
+                            w7e.m30902w1(themeEditorView.f53850o, true, false, false);
                             editorAlert.setOnDismissListener(null);
                             editorAlert.dismiss();
                             try {
-                                themeEditorView.f52099j.removeView(themeEditorView.f52092c);
+                                themeEditorView.f53845j.removeView(themeEditorView.f53838c);
                             } catch (Exception unused) {
                             }
-                            themeEditorView.f52093d = null;
+                            themeEditorView.f53839d = null;
                             break;
                         case 2:
-                            int i7 = ThemeEditorView.EditorAlert.f52105C1;
+                            int i7 = ThemeEditorView.EditorAlert.f53851F1;
                             ThemeEditorView themeEditorView2 = ThemeEditorView.this;
-                            for (int i8 = 0; i8 < themeEditorView2.f52094e.size(); i8++) {
-                                glb glbVar2 = (glb) themeEditorView2.f52094e.get(i8);
-                                glbVar2.m9675e(glbVar2.f24356h, glbVar2.f24357i[0], true);
+                            for (int i8 = 0; i8 < themeEditorView2.f53840e.size(); i8++) {
+                                b9e b9eVar2 = (b9e) themeEditorView2.f53840e.get(i8);
+                                b9eVar2.m2056e(b9eVar2.f4653h, b9eVar2.f4654i[0], true);
                             }
-                            themeEditorView2.m19228c();
-                            editorAlert.m19231A0(false);
+                            themeEditorView2.m20194c();
+                            editorAlert.m20198B0(false);
                             break;
                         case 3:
-                            int i9 = ThemeEditorView.EditorAlert.f52105C1;
+                            int i9 = ThemeEditorView.EditorAlert.f53851F1;
                             ThemeEditorView themeEditorView3 = ThemeEditorView.this;
-                            for (int i10 = 0; i10 < themeEditorView3.f52094e.size(); i10++) {
-                                glb glbVar3 = (glb) themeEditorView3.f52094e.get(i10);
-                                glbVar3.m9675e(gkb.m9532E0(glbVar3.f24353e), true, true);
+                            for (int i10 = 0; i10 < themeEditorView3.f53840e.size(); i10++) {
+                                b9e b9eVar3 = (b9e) themeEditorView3.f53840e.get(i10);
+                                b9eVar3.m2056e(w7e.m30777D0(b9eVar3.f4650e), true, true);
                             }
-                            themeEditorView3.m19228c();
-                            editorAlert.m19231A0(false);
+                            themeEditorView3.m20194c();
+                            editorAlert.m20198B0(false);
                             break;
                         default:
-                            int i11 = ThemeEditorView.EditorAlert.f52105C1;
-                            editorAlert.m19231A0(false);
+                            int i11 = ThemeEditorView.EditorAlert.f53851F1;
+                            editorAlert.m20198B0(false);
                             break;
                     }
                 }
             });
             FrameLayout frameLayout3 = new FrameLayout(context);
-            this.f52117q1 = frameLayout3;
+            this.f53866t1 = frameLayout3;
             frameLayout3.setVisibility(8);
             frameLayout3.setBackgroundColor(-1);
-            this.f40346b.addView(frameLayout3, ame.m1238e(-1, 48, 83));
+            this.f6392b.addView(frameLayout3, zch.m33989e(-1, 48, 83));
             TextView textView3 = new TextView(context);
             textView3.setTextSize(1, 14.0f);
             textView3.setTextColor(-15095832);
             textView3.setGravity(17);
-            textView3.setBackgroundDrawable(gkb.m9602f0(788529152, 0, -1));
-            textView3.setPadding(AbstractC1097nl.m16645M(18.0f), 0, AbstractC1097nl.m16645M(18.0f), 0);
-            textView3.setText(s76.m24195M0(2131752563, null).toUpperCase());
-            textView3.setTypeface(AbstractC1097nl.m16785o());
-            frameLayout3.addView(textView3, ame.m1238e(-2, -1, 51));
+            textView3.setBackgroundDrawable(w7e.m30844d0(788529152, 0, -1));
+            textView3.setPadding(AbstractC0361gm.m8796M(18.0f), 0, AbstractC0361gm.m8796M(18.0f), 0);
+            textView3.setText(x96.m31732M0(2131752532, null).toUpperCase());
+            textView3.setTypeface(AbstractC0361gm.m8940o());
+            frameLayout3.addView(textView3, zch.m33989e(-2, -1, 51));
             final byte b3 = 2;
-            textView3.setOnClickListener(new View.OnClickListener(this) { // from class: ilb
+            textView3.setOnClickListener(new View.OnClickListener(this) { // from class: d9e
 
                 /* renamed from: b */
-                public final /* synthetic */ ThemeEditorView.EditorAlert f30332b;
+                public final /* synthetic */ ThemeEditorView.EditorAlert f11503b;
 
                 {
-                    this.f30332b = this;
+                    this.f11503b = this;
                 }
 
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view) {
                     byte b32 = b3;
-                    ThemeEditorView.EditorAlert editorAlert = this.f30332b;
+                    ThemeEditorView.EditorAlert editorAlert = this.f11503b;
                     switch (b32) {
                         case 0:
-                            int i5 = ThemeEditorView.EditorAlert.f52105C1;
+                            int i5 = ThemeEditorView.EditorAlert.f53851F1;
                             editorAlert.dismiss();
                             break;
                         case 1:
-                            int i6 = ThemeEditorView.EditorAlert.f52105C1;
+                            int i6 = ThemeEditorView.EditorAlert.f53851F1;
                             ThemeEditorView themeEditorView = ThemeEditorView.this;
-                            gkb.m9657x1(themeEditorView.f52104o, true, false, false);
+                            w7e.m30902w1(themeEditorView.f53850o, true, false, false);
                             editorAlert.setOnDismissListener(null);
                             editorAlert.dismiss();
                             try {
-                                themeEditorView.f52099j.removeView(themeEditorView.f52092c);
+                                themeEditorView.f53845j.removeView(themeEditorView.f53838c);
                             } catch (Exception unused) {
                             }
-                            themeEditorView.f52093d = null;
+                            themeEditorView.f53839d = null;
                             break;
                         case 2:
-                            int i7 = ThemeEditorView.EditorAlert.f52105C1;
+                            int i7 = ThemeEditorView.EditorAlert.f53851F1;
                             ThemeEditorView themeEditorView2 = ThemeEditorView.this;
-                            for (int i8 = 0; i8 < themeEditorView2.f52094e.size(); i8++) {
-                                glb glbVar2 = (glb) themeEditorView2.f52094e.get(i8);
-                                glbVar2.m9675e(glbVar2.f24356h, glbVar2.f24357i[0], true);
+                            for (int i8 = 0; i8 < themeEditorView2.f53840e.size(); i8++) {
+                                b9e b9eVar2 = (b9e) themeEditorView2.f53840e.get(i8);
+                                b9eVar2.m2056e(b9eVar2.f4653h, b9eVar2.f4654i[0], true);
                             }
-                            themeEditorView2.m19228c();
-                            editorAlert.m19231A0(false);
+                            themeEditorView2.m20194c();
+                            editorAlert.m20198B0(false);
                             break;
                         case 3:
-                            int i9 = ThemeEditorView.EditorAlert.f52105C1;
+                            int i9 = ThemeEditorView.EditorAlert.f53851F1;
                             ThemeEditorView themeEditorView3 = ThemeEditorView.this;
-                            for (int i10 = 0; i10 < themeEditorView3.f52094e.size(); i10++) {
-                                glb glbVar3 = (glb) themeEditorView3.f52094e.get(i10);
-                                glbVar3.m9675e(gkb.m9532E0(glbVar3.f24353e), true, true);
+                            for (int i10 = 0; i10 < themeEditorView3.f53840e.size(); i10++) {
+                                b9e b9eVar3 = (b9e) themeEditorView3.f53840e.get(i10);
+                                b9eVar3.m2056e(w7e.m30777D0(b9eVar3.f4650e), true, true);
                             }
-                            themeEditorView3.m19228c();
-                            editorAlert.m19231A0(false);
+                            themeEditorView3.m20194c();
+                            editorAlert.m20198B0(false);
                             break;
                         default:
-                            int i11 = ThemeEditorView.EditorAlert.f52105C1;
-                            editorAlert.m19231A0(false);
+                            int i11 = ThemeEditorView.EditorAlert.f53851F1;
+                            editorAlert.m20198B0(false);
                             break;
                     }
                 }
             });
             LinearLayout linearLayout = new LinearLayout(context);
             linearLayout.setOrientation(0);
-            frameLayout3.addView(linearLayout, ame.m1238e(-2, -1, 53));
+            frameLayout3.addView(linearLayout, zch.m33989e(-2, -1, 53));
             TextView textView4 = new TextView(context);
             textView4.setTextSize(1, 14.0f);
             textView4.setTextColor(-15095832);
             textView4.setGravity(17);
-            textView4.setBackgroundDrawable(gkb.m9602f0(788529152, 0, -1));
-            textView4.setPadding(AbstractC1097nl.m16645M(18.0f), 0, AbstractC1097nl.m16645M(18.0f), 0);
-            textView4.setText(s76.m24195M0(2131751558, null).toUpperCase());
-            textView4.setTypeface(AbstractC1097nl.m16785o());
-            linearLayout.addView(textView4, ame.m1238e(-2, -1, 51));
+            textView4.setBackgroundDrawable(w7e.m30844d0(788529152, 0, -1));
+            textView4.setPadding(AbstractC0361gm.m8796M(18.0f), 0, AbstractC0361gm.m8796M(18.0f), 0);
+            textView4.setText(x96.m31732M0(2131751523, null).toUpperCase());
+            textView4.setTypeface(AbstractC0361gm.m8940o());
+            linearLayout.addView(textView4, zch.m33989e(-2, -1, 51));
             final byte b4 = 3;
-            textView4.setOnClickListener(new View.OnClickListener(this) { // from class: ilb
+            textView4.setOnClickListener(new View.OnClickListener(this) { // from class: d9e
 
                 /* renamed from: b */
-                public final /* synthetic */ ThemeEditorView.EditorAlert f30332b;
+                public final /* synthetic */ ThemeEditorView.EditorAlert f11503b;
 
                 {
-                    this.f30332b = this;
+                    this.f11503b = this;
                 }
 
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view) {
                     byte b32 = b4;
-                    ThemeEditorView.EditorAlert editorAlert = this.f30332b;
+                    ThemeEditorView.EditorAlert editorAlert = this.f11503b;
                     switch (b32) {
                         case 0:
-                            int i5 = ThemeEditorView.EditorAlert.f52105C1;
+                            int i5 = ThemeEditorView.EditorAlert.f53851F1;
                             editorAlert.dismiss();
                             break;
                         case 1:
-                            int i6 = ThemeEditorView.EditorAlert.f52105C1;
+                            int i6 = ThemeEditorView.EditorAlert.f53851F1;
                             ThemeEditorView themeEditorView = ThemeEditorView.this;
-                            gkb.m9657x1(themeEditorView.f52104o, true, false, false);
+                            w7e.m30902w1(themeEditorView.f53850o, true, false, false);
                             editorAlert.setOnDismissListener(null);
                             editorAlert.dismiss();
                             try {
-                                themeEditorView.f52099j.removeView(themeEditorView.f52092c);
+                                themeEditorView.f53845j.removeView(themeEditorView.f53838c);
                             } catch (Exception unused) {
                             }
-                            themeEditorView.f52093d = null;
+                            themeEditorView.f53839d = null;
                             break;
                         case 2:
-                            int i7 = ThemeEditorView.EditorAlert.f52105C1;
+                            int i7 = ThemeEditorView.EditorAlert.f53851F1;
                             ThemeEditorView themeEditorView2 = ThemeEditorView.this;
-                            for (int i8 = 0; i8 < themeEditorView2.f52094e.size(); i8++) {
-                                glb glbVar2 = (glb) themeEditorView2.f52094e.get(i8);
-                                glbVar2.m9675e(glbVar2.f24356h, glbVar2.f24357i[0], true);
+                            for (int i8 = 0; i8 < themeEditorView2.f53840e.size(); i8++) {
+                                b9e b9eVar2 = (b9e) themeEditorView2.f53840e.get(i8);
+                                b9eVar2.m2056e(b9eVar2.f4653h, b9eVar2.f4654i[0], true);
                             }
-                            themeEditorView2.m19228c();
-                            editorAlert.m19231A0(false);
+                            themeEditorView2.m20194c();
+                            editorAlert.m20198B0(false);
                             break;
                         case 3:
-                            int i9 = ThemeEditorView.EditorAlert.f52105C1;
+                            int i9 = ThemeEditorView.EditorAlert.f53851F1;
                             ThemeEditorView themeEditorView3 = ThemeEditorView.this;
-                            for (int i10 = 0; i10 < themeEditorView3.f52094e.size(); i10++) {
-                                glb glbVar3 = (glb) themeEditorView3.f52094e.get(i10);
-                                glbVar3.m9675e(gkb.m9532E0(glbVar3.f24353e), true, true);
+                            for (int i10 = 0; i10 < themeEditorView3.f53840e.size(); i10++) {
+                                b9e b9eVar3 = (b9e) themeEditorView3.f53840e.get(i10);
+                                b9eVar3.m2056e(w7e.m30777D0(b9eVar3.f4650e), true, true);
                             }
-                            themeEditorView3.m19228c();
-                            editorAlert.m19231A0(false);
+                            themeEditorView3.m20194c();
+                            editorAlert.m20198B0(false);
                             break;
                         default:
-                            int i11 = ThemeEditorView.EditorAlert.f52105C1;
-                            editorAlert.m19231A0(false);
+                            int i11 = ThemeEditorView.EditorAlert.f53851F1;
+                            editorAlert.m20198B0(false);
                             break;
                     }
                 }
@@ -535,136 +535,157 @@ public class ThemeEditorView {
             textView5.setTextSize(1, 14.0f);
             textView5.setTextColor(-15095832);
             textView5.setGravity(17);
-            textView5.setBackgroundDrawable(gkb.m9602f0(788529152, 0, -1));
-            textView5.setPadding(AbstractC1097nl.m16645M(18.0f), 0, AbstractC1097nl.m16645M(18.0f), 0);
-            textView5.setText(s76.m24195M0(2131745619, null).toUpperCase());
-            textView5.setTypeface(AbstractC1097nl.m16785o());
-            linearLayout.addView(textView5, ame.m1238e(-2, -1, 51));
+            textView5.setBackgroundDrawable(w7e.m30844d0(788529152, 0, -1));
+            textView5.setPadding(AbstractC0361gm.m8796M(18.0f), 0, AbstractC0361gm.m8796M(18.0f), 0);
+            textView5.setText(x96.m31732M0(2131745508, null).toUpperCase());
+            textView5.setTypeface(AbstractC0361gm.m8940o());
+            linearLayout.addView(textView5, zch.m33989e(-2, -1, 51));
             final byte b5 = 4;
-            textView5.setOnClickListener(new View.OnClickListener(this) { // from class: ilb
+            textView5.setOnClickListener(new View.OnClickListener(this) { // from class: d9e
 
                 /* renamed from: b */
-                public final /* synthetic */ ThemeEditorView.EditorAlert f30332b;
+                public final /* synthetic */ ThemeEditorView.EditorAlert f11503b;
 
                 {
-                    this.f30332b = this;
+                    this.f11503b = this;
                 }
 
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view) {
                     byte b32 = b5;
-                    ThemeEditorView.EditorAlert editorAlert = this.f30332b;
+                    ThemeEditorView.EditorAlert editorAlert = this.f11503b;
                     switch (b32) {
                         case 0:
-                            int i5 = ThemeEditorView.EditorAlert.f52105C1;
+                            int i5 = ThemeEditorView.EditorAlert.f53851F1;
                             editorAlert.dismiss();
                             break;
                         case 1:
-                            int i6 = ThemeEditorView.EditorAlert.f52105C1;
+                            int i6 = ThemeEditorView.EditorAlert.f53851F1;
                             ThemeEditorView themeEditorView = ThemeEditorView.this;
-                            gkb.m9657x1(themeEditorView.f52104o, true, false, false);
+                            w7e.m30902w1(themeEditorView.f53850o, true, false, false);
                             editorAlert.setOnDismissListener(null);
                             editorAlert.dismiss();
                             try {
-                                themeEditorView.f52099j.removeView(themeEditorView.f52092c);
+                                themeEditorView.f53845j.removeView(themeEditorView.f53838c);
                             } catch (Exception unused) {
                             }
-                            themeEditorView.f52093d = null;
+                            themeEditorView.f53839d = null;
                             break;
                         case 2:
-                            int i7 = ThemeEditorView.EditorAlert.f52105C1;
+                            int i7 = ThemeEditorView.EditorAlert.f53851F1;
                             ThemeEditorView themeEditorView2 = ThemeEditorView.this;
-                            for (int i8 = 0; i8 < themeEditorView2.f52094e.size(); i8++) {
-                                glb glbVar2 = (glb) themeEditorView2.f52094e.get(i8);
-                                glbVar2.m9675e(glbVar2.f24356h, glbVar2.f24357i[0], true);
+                            for (int i8 = 0; i8 < themeEditorView2.f53840e.size(); i8++) {
+                                b9e b9eVar2 = (b9e) themeEditorView2.f53840e.get(i8);
+                                b9eVar2.m2056e(b9eVar2.f4653h, b9eVar2.f4654i[0], true);
                             }
-                            themeEditorView2.m19228c();
-                            editorAlert.m19231A0(false);
+                            themeEditorView2.m20194c();
+                            editorAlert.m20198B0(false);
                             break;
                         case 3:
-                            int i9 = ThemeEditorView.EditorAlert.f52105C1;
+                            int i9 = ThemeEditorView.EditorAlert.f53851F1;
                             ThemeEditorView themeEditorView3 = ThemeEditorView.this;
-                            for (int i10 = 0; i10 < themeEditorView3.f52094e.size(); i10++) {
-                                glb glbVar3 = (glb) themeEditorView3.f52094e.get(i10);
-                                glbVar3.m9675e(gkb.m9532E0(glbVar3.f24353e), true, true);
+                            for (int i10 = 0; i10 < themeEditorView3.f53840e.size(); i10++) {
+                                b9e b9eVar3 = (b9e) themeEditorView3.f53840e.get(i10);
+                                b9eVar3.m2056e(w7e.m30777D0(b9eVar3.f4650e), true, true);
                             }
-                            themeEditorView3.m19228c();
-                            editorAlert.m19231A0(false);
+                            themeEditorView3.m20194c();
+                            editorAlert.m20198B0(false);
                             break;
                         default:
-                            int i11 = ThemeEditorView.EditorAlert.f52105C1;
-                            editorAlert.m19231A0(false);
+                            int i11 = ThemeEditorView.EditorAlert.f53851F1;
+                            editorAlert.m20198B0(false);
                             break;
                     }
                 }
             });
         }
 
-        @Override // p000.lu0
-        /* renamed from: A */
-        public final boolean mo3515A() {
-            return false;
+        /* renamed from: A0 */
+        public final void m20197A0(boolean z) {
+            View[] viewArr = this.f53867u1;
+            if (z) {
+                if (viewArr[0].getTag() == null) {
+                    return;
+                }
+            } else if (viewArr[0].getTag() != null) {
+                return;
+            }
+            viewArr[0].setTag(z ? null : 1);
+            if (z) {
+                viewArr[0].setVisibility(0);
+            }
+            AnimatorSet[] animatorSetArr = this.f53868v1;
+            AnimatorSet animatorSet = animatorSetArr[0];
+            if (animatorSet != null) {
+                animatorSet.cancel();
+            }
+            AnimatorSet animatorSet2 = new AnimatorSet();
+            animatorSetArr[0] = animatorSet2;
+            animatorSet2.playTogether(ObjectAnimator.ofFloat(viewArr[0], (Property<View, Float>) View.ALPHA, z ? 1.0f : 0.0f));
+            animatorSetArr[0].setDuration(150L);
+            animatorSetArr[0].addListener(new C1264y(this, z));
+            animatorSetArr[0].start();
         }
 
         /* JADX WARN: Multi-variable type inference failed */
         /* JADX WARN: Type inference failed for: r6v1 */
         /* JADX WARN: Type inference failed for: r6v2, types: [boolean, int] */
         /* JADX WARN: Type inference failed for: r6v5 */
-        /* renamed from: A0 */
-        public final void m19231A0(boolean z) {
+        /* renamed from: B0 */
+        public final void m20198B0(boolean z) {
             ?? r6;
-            ky3 ky3Var = this.f52111k1;
-            View[] viewArr = this.f52118r1;
-            FrameLayout frameLayout = this.f52110j1;
-            FrameLayout frameLayout2 = this.f52116p1;
-            FrameLayout frameLayout3 = this.f52117q1;
-            C1237b0 c1237b0 = this.f52108h1;
+            oz3 oz3Var = this.f53860n1;
+            View[] viewArr = this.f53867u1;
+            FrameLayout frameLayout = this.f53859m1;
+            FrameLayout frameLayout2 = this.f53865s1;
+            FrameLayout frameLayout3 = this.f53866t1;
+            C1236c0 c1236c0 = this.f53857k1;
             ThemeEditorView themeEditorView = ThemeEditorView.this;
-            C1263v c1263v = this.f52109i1;
+            C1262w c1262w = this.f53858l1;
             if (z) {
-                this.f52124x1 = true;
-                c1237b0.setVisibility(0);
+                this.f53852A1 = true;
+                c1236c0.setVisibility(0);
                 frameLayout3.setVisibility(0);
-                c1237b0.setAlpha(0.0f);
+                c1236c0.setAlpha(0.0f);
                 frameLayout3.setAlpha(0.0f);
-                this.f52123w1 = this.f52121u1;
+                this.f53872z1 = this.f53870x1;
                 AnimatorSet animatorSet = new AnimatorSet();
                 Property property = View.ALPHA;
-                animatorSet.playTogether(ObjectAnimator.ofFloat(c1237b0, (Property<C1237b0, Float>) property, 1.0f), ObjectAnimator.ofFloat(frameLayout3, (Property<FrameLayout, Float>) property, 1.0f), ObjectAnimator.ofFloat(c1263v, (Property<C1263v, Float>) property, 0.0f), ObjectAnimator.ofFloat(frameLayout, (Property<FrameLayout, Float>) property, 0.0f), ObjectAnimator.ofFloat(viewArr[0], (Property<View, Float>) property, 0.0f), ObjectAnimator.ofFloat(ky3Var, (Property<ky3, Float>) property, 0.0f), ObjectAnimator.ofFloat(frameLayout2, (Property<FrameLayout, Float>) property, 0.0f), ObjectAnimator.ofInt(this, "scrollOffsetY", c1263v.getPaddingTop()));
+                animatorSet.playTogether(ObjectAnimator.ofFloat(c1236c0, (Property<C1236c0, Float>) property, 1.0f), ObjectAnimator.ofFloat(frameLayout3, (Property<FrameLayout, Float>) property, 1.0f), ObjectAnimator.ofFloat(c1262w, (Property<C1262w, Float>) property, 0.0f), ObjectAnimator.ofFloat(frameLayout, (Property<FrameLayout, Float>) property, 0.0f), ObjectAnimator.ofFloat(viewArr[0], (Property<View, Float>) property, 0.0f), ObjectAnimator.ofFloat(oz3Var, (Property<oz3, Float>) property, 0.0f), ObjectAnimator.ofFloat(frameLayout2, (Property<FrameLayout, Float>) property, 0.0f), ObjectAnimator.ofInt(this, "scrollOffsetY", c1262w.getPaddingTop()));
                 animatorSet.setDuration(150L);
-                animatorSet.setInterpolator(themeEditorView.f52100k);
-                animatorSet.addListener(new C1266y(this));
+                animatorSet.setInterpolator(themeEditorView.f53846k);
+                animatorSet.addListener(new C1265z(this));
                 animatorSet.start();
                 return;
             }
             float f = 0.0f;
-            Activity activity = themeEditorView.f52093d;
+            Activity activity = themeEditorView.f53839d;
             if (activity != null) {
                 r6 = 0;
-                ((LaunchActivity) activity).m19543x0(false);
+                ((LaunchActivity) activity).m20566y0(false);
             } else {
                 r6 = 0;
             }
-            gkb.m9657x1(themeEditorView.f52104o, r6, r6, r6);
-            if (c1263v.getAdapter() == this.f52114n1) {
-                AbstractC1097nl.m16822v1(getCurrentFocus());
+            w7e.m30902w1(themeEditorView.f53850o, r6, r6, r6);
+            if (c1262w.getAdapter() == this.f53863q1) {
+                AbstractC0361gm.m8987x1(getCurrentFocus());
             }
-            this.f52124x1 = true;
-            c1263v.setVisibility(r6);
+            this.f53852A1 = true;
+            c1262w.setVisibility(r6);
             frameLayout2.setVisibility(r6);
-            this.f52112l1.setVisibility(r6);
-            c1263v.setAlpha(0.0f);
+            this.f53861o1.setVisibility(r6);
+            c1262w.setAlpha(0.0f);
             AnimatorSet animatorSet2 = new AnimatorSet();
             Property property2 = View.ALPHA;
             float[] fArr = new float[1];
             fArr[r6] = 0.0f;
-            ObjectAnimator ofFloat = ObjectAnimator.ofFloat(c1237b0, (Property<C1237b0, Float>) property2, fArr);
+            ObjectAnimator ofFloat = ObjectAnimator.ofFloat(c1236c0, (Property<C1236c0, Float>) property2, fArr);
             float[] fArr2 = new float[1];
             fArr2[r6] = 0.0f;
             ObjectAnimator ofFloat2 = ObjectAnimator.ofFloat(frameLayout3, (Property<FrameLayout, Float>) property2, fArr2);
             float[] fArr3 = new float[1];
             fArr3[r6] = 1.0f;
-            ObjectAnimator ofFloat3 = ObjectAnimator.ofFloat(c1263v, (Property<C1263v, Float>) property2, fArr3);
+            ObjectAnimator ofFloat3 = ObjectAnimator.ofFloat(c1262w, (Property<C1262w, Float>) property2, fArr3);
             char c = r6;
             float[] fArr4 = new float[1];
             fArr4[c] = 1.0f;
@@ -678,11 +699,11 @@ public class ThemeEditorView {
             ObjectAnimator ofFloat5 = ObjectAnimator.ofFloat(view, (Property<View, Float>) property2, fArr5);
             float[] fArr6 = new float[1];
             fArr6[c] = 1.0f;
-            ObjectAnimator ofFloat6 = ObjectAnimator.ofFloat(ky3Var, (Property<ky3, Float>) property2, fArr6);
+            ObjectAnimator ofFloat6 = ObjectAnimator.ofFloat(oz3Var, (Property<oz3, Float>) property2, fArr6);
             float[] fArr7 = new float[1];
             fArr7[c] = 1.0f;
             ObjectAnimator ofFloat7 = ObjectAnimator.ofFloat(frameLayout2, (Property<FrameLayout, Float>) property2, fArr7);
-            ObjectAnimator ofInt = ObjectAnimator.ofInt(this, "scrollOffsetY", this.f52123w1);
+            ObjectAnimator ofInt = ObjectAnimator.ofInt(this, "scrollOffsetY", this.f53872z1);
             Animator[] animatorArr = new Animator[8];
             animatorArr[c] = ofFloat;
             animatorArr[1] = ofFloat2;
@@ -694,216 +715,195 @@ public class ThemeEditorView {
             animatorArr[7] = ofInt;
             animatorSet2.playTogether(animatorArr);
             animatorSet2.setDuration(150L);
-            animatorSet2.setInterpolator(themeEditorView.f52100k);
-            animatorSet2.addListener(new C1267z(this));
+            animatorSet2.setInterpolator(themeEditorView.f53846k);
+            animatorSet2.addListener(new C1232a0(this));
             animatorSet2.start();
-            c1263v.getAdapter().mo6828g(themeEditorView.f52095f);
+            c1262w.getAdapter().mo4053g(themeEditorView.f53841f);
         }
 
-        /* renamed from: B0 */
-        public final void m19232B0() {
-            C1263v c1263v = this.f52109i1;
-            if (c1263v.getChildCount() <= 0 || c1263v.getVisibility() != 0 || this.f52124x1) {
+        /* renamed from: C0 */
+        public final void m20199C0() {
+            C1262w c1262w = this.f53858l1;
+            if (c1262w.getChildCount() <= 0 || c1262w.getVisibility() != 0 || this.f53852A1) {
                 return;
             }
             int i = 0;
-            View childAt = c1263v.getChildAt(0);
-            r39 r39Var = (r39) c1263v.m1553H(childAt);
-            int paddingTop = (c1263v.getVisibility() != 0 || this.f52124x1) ? c1263v.getPaddingTop() : childAt.getTop() - AbstractC1097nl.m16645M(8.0f);
-            if (paddingTop <= (-AbstractC1097nl.m16645M(1.0f)) || r39Var == null || r39Var.m13006b() != 0) {
-                m19234z0(true);
+            View childAt = c1262w.getChildAt(0);
+            y49 y49Var = (y49) c1262w.m1294J(childAt);
+            int paddingTop = (c1262w.getVisibility() != 0 || this.f53852A1) ? c1262w.getPaddingTop() : childAt.getTop() - AbstractC0361gm.m8796M(8.0f);
+            if (paddingTop <= (-AbstractC0361gm.m8796M(1.0f)) || y49Var == null || y49Var.m18322b() != 0) {
+                m20197A0(true);
             } else {
-                m19234z0(false);
+                m20197A0(false);
                 i = paddingTop;
             }
-            if (this.f52121u1 != i) {
+            if (this.f53870x1 != i) {
                 setScrollOffsetY(i);
             }
         }
 
-        @Override // p000.lu0
-        /* renamed from: E */
-        public final void mo831E() {
-            super.mo831E();
-            C1249h0 c1249h0 = this.f52112l1;
-            if (c1249h0.f52213b.isFocused()) {
-                AbstractC1097nl.m16822v1(c1249h0.f52213b);
+        @Override // p000.bv0
+        /* renamed from: D */
+        public final void mo1627D() {
+            super.mo1627D();
+            C1248i0 c1248i0 = this.f53861o1;
+            if (c1248i0.f53961b.isFocused()) {
+                AbstractC0361gm.m8987x1(c1248i0.f53961b);
             }
         }
 
         public int getScrollOffsetY() {
-            return this.f52121u1;
+            return this.f53870x1;
         }
 
         public void setScrollOffsetY(int i) {
-            this.f52121u1 = i;
-            this.f52109i1.setTopGlowOffset(i);
-            this.f52110j1.setTranslationY(this.f52121u1);
-            this.f52108h1.setTranslationY(this.f52121u1);
-            this.f52111k1.setTranslationY(this.f52121u1);
-            this.f40346b.invalidate();
+            this.f53870x1 = i;
+            this.f53858l1.setTopGlowOffset(i);
+            this.f53859m1.setTranslationY(this.f53870x1);
+            this.f53857k1.setTranslationY(this.f53870x1);
+            this.f53860n1.setTranslationY(this.f53870x1);
+            this.f6392b.invalidate();
         }
 
-        /* renamed from: y0 */
-        public final int m19233y0() {
-            C1263v c1263v = this.f52109i1;
-            if (c1263v.getChildCount() == 0) {
+        @Override // p000.bv0
+        /* renamed from: z */
+        public final boolean mo1556z() {
+            return false;
+        }
+
+        /* renamed from: z0 */
+        public final int m20200z0() {
+            C1262w c1262w = this.f53858l1;
+            if (c1262w.getChildCount() == 0) {
                 return -1000;
             }
             int i = 0;
-            View childAt = c1263v.getChildAt(0);
-            r39 r39Var = (r39) c1263v.m1553H(childAt);
-            if (r39Var == null) {
+            View childAt = c1262w.getChildAt(0);
+            y49 y49Var = (y49) c1262w.m1294J(childAt);
+            if (y49Var == null) {
                 return -1000;
             }
-            int paddingTop = c1263v.getPaddingTop();
-            if (r39Var.m13006b() == 0 && childAt.getTop() >= 0) {
+            int paddingTop = c1262w.getPaddingTop();
+            if (y49Var.m18322b() == 0 && childAt.getTop() >= 0) {
                 i = childAt.getTop();
             }
             return paddingTop - i;
         }
-
-        /* renamed from: z0 */
-        public final void m19234z0(boolean z) {
-            View[] viewArr = this.f52118r1;
-            if (z) {
-                if (viewArr[0].getTag() == null) {
-                    return;
-                }
-            } else if (viewArr[0].getTag() != null) {
-                return;
-            }
-            viewArr[0].setTag(z ? null : 1);
-            if (z) {
-                viewArr[0].setVisibility(0);
-            }
-            AnimatorSet[] animatorSetArr = this.f52119s1;
-            AnimatorSet animatorSet = animatorSetArr[0];
-            if (animatorSet != null) {
-                animatorSet.cancel();
-            }
-            AnimatorSet animatorSet2 = new AnimatorSet();
-            animatorSetArr[0] = animatorSet2;
-            animatorSet2.playTogether(ObjectAnimator.ofFloat(viewArr[0], (Property<View, Float>) View.ALPHA, z ? 1.0f : 0.0f));
-            animatorSetArr[0].setDuration(150L);
-            animatorSetArr[0].addListener(new C1265x(this, z));
-            animatorSetArr[0].start();
-        }
     }
 
     /* renamed from: b */
-    public static int m19226b(float f, int i, int i2, boolean z) {
+    public static int m20192b(float f, int i, int i2, boolean z) {
         int i3;
         if (z) {
-            i3 = AbstractC1097nl.f46119q.x;
+            i3 = AbstractC0361gm.f23080q.x;
         } else {
-            i3 = AbstractC1097nl.f46119q.y - i2;
-            i2 = C1223a.getCurrentActionBarHeight();
+            i3 = AbstractC0361gm.f23080q.y - i2;
+            i2 = C1220a.getCurrentActionBarHeight();
         }
-        int m16645M = i == 0 ? AbstractC1097nl.m16645M(10.0f) : i == 1 ? (i3 - i2) - AbstractC1097nl.m16645M(10.0f) : Math.round((r0 - AbstractC1097nl.m16645M(20.0f)) * f) + AbstractC1097nl.m16645M(10.0f);
-        return !z ? C1223a.getCurrentActionBarHeight() + m16645M : m16645M;
+        int m8796M = i == 0 ? AbstractC0361gm.m8796M(10.0f) : i == 1 ? (i3 - i2) - AbstractC0361gm.m8796M(10.0f) : Math.round((r0 - AbstractC0361gm.m8796M(20.0f)) * f) + AbstractC0361gm.m8796M(10.0f);
+        return !z ? C1220a.getCurrentActionBarHeight() + m8796M : m8796M;
     }
 
     /* renamed from: a */
-    public final void m19227a() {
-        C1260s c1260s;
-        this.f52102m.getClass();
-        if (this.f52093d == null || (c1260s = this.f52092c) == null) {
+    public final void m20193a() {
+        C1259t c1259t;
+        this.f53848m.getClass();
+        if (this.f53839d == null || (c1259t = this.f53838c) == null) {
             return;
         }
         try {
-            this.f52099j.removeViewImmediate(c1260s);
-            this.f52092c = null;
+            this.f53845j.removeViewImmediate(c1259t);
+            this.f53838c = null;
         } catch (Exception e) {
-            f84.m7252g(e);
+            u94.m28732g(e);
         }
         try {
-            EditorAlert editorAlert = this.f52103n;
+            EditorAlert editorAlert = this.f53849n;
             if (editorAlert != null) {
                 editorAlert.dismiss();
-                this.f52103n = null;
+                this.f53849n = null;
             }
         } catch (Exception e2) {
-            f84.m7252g(e2);
+            u94.m28732g(e2);
         }
-        this.f52093d = null;
-        f52089p = null;
+        this.f53839d = null;
+        f53835p = null;
     }
 
     /* renamed from: c */
-    public final void m19228c() {
-        if (this.f52090a) {
+    public final void m20194c() {
+        if (this.f53836a) {
             return;
         }
-        this.f52090a = true;
-        AbstractC1097nl.m16739e3(this.f52091b);
+        this.f53836a = true;
+        AbstractC0361gm.m8909h3(this.f53837b);
     }
 
     /* renamed from: d */
-    public final void m19229d(Activity activity, fkb fkbVar) {
-        if (f52089p != null) {
-            f52089p.m19227a();
+    public final void m20195d(Activity activity, v7e v7eVar) {
+        if (f53835p != null) {
+            f53835p.m20193a();
         }
-        this.f52104o = fkbVar;
-        this.f52092c = new C1260s(this, activity);
-        this.f52099j = (WindowManager) activity.getSystemService("window");
-        SharedPreferences sharedPreferences = AbstractApplicationC1159a.f50188b.getSharedPreferences("themeconfig", 0);
-        this.f52101l = sharedPreferences;
+        this.f53850o = v7eVar;
+        this.f53838c = new C1259t(this, activity);
+        this.f53845j = (WindowManager) activity.getSystemService("window");
+        SharedPreferences sharedPreferences = AbstractApplicationC1159a.f52044b.getSharedPreferences("themeconfig", 0);
+        this.f53847l = sharedPreferences;
         int i = sharedPreferences.getInt("sidex", 1);
-        int i2 = this.f52101l.getInt("sidey", 0);
-        float f = this.f52101l.getFloat("px", 0.0f);
-        float f2 = this.f52101l.getFloat("py", 0.0f);
+        int i2 = this.f53847l.getInt("sidey", 0);
+        float f = this.f53847l.getFloat("px", 0.0f);
+        float f2 = this.f53847l.getFloat("py", 0.0f);
         try {
             WindowManager.LayoutParams layoutParams = new WindowManager.LayoutParams();
-            this.f52098i = layoutParams;
-            int i3 = this.f52096g;
+            this.f53844i = layoutParams;
+            int i3 = this.f53842g;
             layoutParams.width = i3;
-            layoutParams.height = this.f52097h;
-            layoutParams.x = m19226b(f, i, i3, true);
-            this.f52098i.y = m19226b(f2, i2, this.f52097h, false);
-            WindowManager.LayoutParams layoutParams2 = this.f52098i;
+            layoutParams.height = this.f53843h;
+            layoutParams.x = m20192b(f, i, i3, true);
+            this.f53844i.y = m20192b(f2, i2, this.f53843h, false);
+            WindowManager.LayoutParams layoutParams2 = this.f53844i;
             layoutParams2.format = -3;
             layoutParams2.gravity = 51;
             layoutParams2.type = 99;
             layoutParams2.flags = 16777736;
-            AbstractC1097nl.m16819u3(this.f52099j, this.f52092c, layoutParams2);
-            this.f52099j.addView(this.f52092c, this.f52098i);
-            this.f52102m = new kj2(activity, null, new C1261t(this));
-            f52089p = this;
-            this.f52093d = activity;
-            m19230e();
+            AbstractC0361gm.m8989x3(this.f53845j, this.f53838c, layoutParams2);
+            this.f53845j.addView(this.f53838c, this.f53844i);
+            this.f53848m = new mj2(activity, null, new C1260u(this));
+            f53835p = this;
+            this.f53839d = activity;
+            m20196e();
         } catch (Exception e) {
-            f84.m7252g(e);
+            u94.m28732g(e);
         }
     }
 
     /* renamed from: e */
-    public final void m19230e() {
-        this.f52092c.setBackgroundResource(R.drawable.theme_picker);
+    public final void m20196e() {
+        this.f53838c.setBackgroundResource(R.drawable.theme_picker);
         AnimatorSet animatorSet = new AnimatorSet();
-        animatorSet.playTogether(ObjectAnimator.ofFloat(this.f52092c, (Property<C1260s, Float>) View.ALPHA, 0.0f, 1.0f), ObjectAnimator.ofFloat(this.f52092c, (Property<C1260s, Float>) View.SCALE_X, 0.0f, 1.0f), ObjectAnimator.ofFloat(this.f52092c, (Property<C1260s, Float>) View.SCALE_Y, 0.0f, 1.0f));
-        animatorSet.setInterpolator(this.f52100k);
+        animatorSet.playTogether(ObjectAnimator.ofFloat(this.f53838c, (Property<C1259t, Float>) View.ALPHA, 0.0f, 1.0f), ObjectAnimator.ofFloat(this.f53838c, (Property<C1259t, Float>) View.SCALE_X, 0.0f, 1.0f), ObjectAnimator.ofFloat(this.f53838c, (Property<C1259t, Float>) View.SCALE_Y, 0.0f, 1.0f));
+        animatorSet.setInterpolator(this.f53846k);
         animatorSet.setDuration(150L);
         animatorSet.start();
     }
 
     public int getX() {
-        return this.f52098i.x;
+        return this.f53844i.x;
     }
 
     public int getY() {
-        return this.f52098i.y;
+        return this.f53844i.y;
     }
 
     public void setX(int i) {
-        WindowManager.LayoutParams layoutParams = this.f52098i;
+        WindowManager.LayoutParams layoutParams = this.f53844i;
         layoutParams.x = i;
-        this.f52099j.updateViewLayout(this.f52092c, layoutParams);
+        this.f53845j.updateViewLayout(this.f53838c, layoutParams);
     }
 
     public void setY(int i) {
-        WindowManager.LayoutParams layoutParams = this.f52098i;
+        WindowManager.LayoutParams layoutParams = this.f53844i;
         layoutParams.y = i;
-        this.f52099j.updateViewLayout(this.f52092c, layoutParams);
+        this.f53845j.updateViewLayout(this.f53838c, layoutParams);
     }
 }

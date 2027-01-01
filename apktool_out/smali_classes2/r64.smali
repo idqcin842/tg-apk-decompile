@@ -1,36 +1,24 @@
 .class public final Lr64;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Landroid/widget/HorizontalScrollView;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Lb64;
-
-.field public b:Lk64;
-
-.field public c:J
-
-.field public d:Z
-
-.field public e:Z
-
-.field public f:Z
-
-.field public g:Lorg/telegram/ui/ActionBar/e;
+.field public final synthetic a:B
 
 
 # direct methods
-.method public constructor <init>(Lv04;Lb64;)V
+.method public synthetic constructor <init>(Landroid/content/Context;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p2, p0, Lr64;->a:B
 
     .line 2
     .line 3
-    .line 4
-    iput-object p2, p0, Lr64;->a:Lb64;
+    invoke-direct {p0, p1}, Landroid/widget/HorizontalScrollView;-><init>(Landroid/content/Context;)V
 
+    .line 4
     .line 5
     .line 6
     return-void
@@ -38,423 +26,381 @@
 
 
 # virtual methods
-.method public final a(Lk64;ZZ)V
+.method public final onInterceptTouchEvent(Landroid/view/MotionEvent;)Z
     .locals 2
 
     .line 1
-    invoke-virtual {p0}, Lr64;->b()V
+    iget-byte v0, p0, Lr64;->a:B
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lr64;->b:Lk64;
+    packed-switch v0, :pswitch_data_0
 
+    .line 4
     .line 5
     .line 6
-    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
+    invoke-super {p0, p1}, Landroid/widget/HorizontalScrollView;->onInterceptTouchEvent(Landroid/view/MotionEvent;)Z
 
     .line 7
     .line 8
     .line 9
-    move-result-wide v0
+    move-result p0
 
     .line 10
-    iput-wide v0, p0, Lr64;->c:J
+    return p0
 
     .line 11
+    :pswitch_0
+    const/4 v0, 0x1
+
     .line 12
-    iput-boolean p2, p0, Lr64;->d:Z
-
-    .line 13
-    .line 14
-    const/4 p1, 0x1
-
-    .line 15
-    if-eqz p2, :cond_0
-
-    .line 16
-    .line 17
-    if-eqz p3, :cond_0
-
-    .line 18
-    .line 19
-    move p2, p1
-
-    .line 20
-    goto :goto_0
-
-    .line 21
-    :cond_0
-    const/4 p2, 0x0
-
-    .line 22
-    :goto_0
-    iput-boolean p2, p0, Lr64;->e:Z
-
-    .line 23
-    .line 24
-    const/4 p2, 0x0
-
-    .line 25
-    iput-object p2, p0, Lr64;->g:Lorg/telegram/ui/ActionBar/e;
-
-    .line 26
-    .line 27
-    iput-boolean p1, p0, Lr64;->f:Z
-
-    .line 28
-    .line 29
-    return-void
-.end method
-
-.method public final b()V
-    .locals 6
-
-    .line 1
-    iget-object v0, p0, Lr64;->b:Lk64;
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_2
-
-    .line 4
-    .line 5
-    const/4 v1, 0x0
-
-    .line 6
-    iput-object v1, p0, Lr64;->b:Lk64;
-
-    .line 7
-    .line 8
-    iget-boolean v2, p0, Lr64;->e:Z
-
-    .line 9
-    .line 10
-    if-eqz v2, :cond_0
-
-    .line 11
-    .line 12
-    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
+    invoke-virtual {p0, v0}, Landroid/view/View;->canScrollHorizontally(I)Z
 
     .line 13
     .line 14
     .line 15
-    move-result-wide v2
+    move-result v1
 
     .line 16
-    iget-wide v4, p0, Lr64;->c:J
+    if-nez v1, :cond_0
 
     .line 17
     .line 18
-    sub-long/2addr v2, v4
+    const/4 v1, -0x1
 
     .line 19
-    long-to-int v2, v2
+    invoke-virtual {p0, v1}, Landroid/view/View;->canScrollHorizontally(I)Z
 
     .line 20
-    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
     .line 21
     .line 22
+    move-result v1
+
     .line 23
-    move-result-object v2
+    if-eqz v1, :cond_1
 
     .line 24
-    goto :goto_0
-
     .line 25
     :cond_0
-    move-object v2, v1
+    invoke-super {p0, p1}, Landroid/widget/HorizontalScrollView;->onInterceptTouchEvent(Landroid/view/MotionEvent;)Z
 
     .line 26
-    :goto_0
-    iget-object p0, p0, Lr64;->a:Lb64;
-
     .line 27
     .line 28
-    iget-object p0, p0, Lb64;->b:Ljava/lang/String;
+    move-result p0
 
     .line 29
+    if-nez p0, :cond_2
+
     .line 30
-    sget-object v3, Lh64;->h:Lk64;
-
     .line 31
+    :cond_1
+    const/4 v0, 0x0
+
     .line 32
-    if-ne v0, v3, :cond_1
+    :cond_2
+    return v0
 
     .line 33
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final onMeasure(II)V
+    .locals 3
+
+    .line 1
+    iget-byte v0, p0, Lr64;->a:B
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-super {p0, p1, p2}, Landroid/widget/HorizontalScrollView;->onMeasure(II)V
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+
+    .line 10
+    :pswitch_0
+    invoke-static {p1}, Landroid/view/View$MeasureSpec;->getMode(I)I
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v0
+
+    .line 14
+    invoke-static {p1}, Landroid/view/View$MeasureSpec;->getSize(I)I
+
+    .line 15
+    .line 16
+    .line 17
+    move-result v1
+
+    .line 18
+    const/high16 v2, 0x40000000    # 2.0f
+
+    .line 19
+    .line 20
+    if-ne v0, v2, :cond_0
+
+    .line 21
+    .line 22
+    invoke-super {p0, p1, p2}, Landroid/widget/HorizontalScrollView;->onMeasure(II)V
+
+    .line 23
+    .line 24
+    .line 25
+    goto :goto_0
+
+    .line 26
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 27
+    invoke-static {v1, p1}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    .line 28
+    .line 29
+    .line 30
+    move-result p1
+
+    .line 31
+    invoke-super {p0, p1, p2}, Landroid/widget/HorizontalScrollView;->onMeasure(II)V
+
+    .line 32
+    .line 33
     .line 34
-    sput-object v1, Lh64;->h:Lk64;
+    invoke-virtual {p0}, Landroid/view/View;->getMeasuredWidth()I
 
     .line 35
     .line 36
-    :cond_1
-    iput-object v2, v0, Lk64;->i:Ljava/lang/Integer;
-
     .line 37
+    move-result p1
+
     .line 38
-    if-eqz p0, :cond_2
+    const/high16 p2, -0x80000000
 
     .line 39
     .line 40
-    sget-object v1, Lh64;->e:Lik3;
+    if-ne v0, p2, :cond_1
 
     .line 41
     .line 42
-    new-instance v2, La64;
+    invoke-static {p1, v1}, Ljava/lang/Math;->min(II)I
 
     .line 43
     .line 44
-    const/4 v3, 0x0
-
     .line 45
-    invoke-direct {v2, p0, v0, v3}, La64;-><init>(Ljava/lang/String;Lk64;B)V
+    move-result p1
 
     .line 46
-    .line 47
-    .line 48
-    invoke-virtual {v1, v2}, Lik3;->postRunnable(Ljava/lang/Runnable;)Z
-
-    .line 49
-    .line 50
-    .line 51
-    :cond_2
-    return-void
-.end method
-
-.method public final c(ZZZLorg/telegram/ui/ActionBar/e;)V
-    .locals 7
-
-    .line 1
-    iget-object v0, p0, Lr64;->b:Lk64;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    const/4 v2, 0x1
-
-    .line 5
-    if-eqz v0, :cond_0
-
-    .line 6
-    .line 7
-    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-wide v3
-
-    .line 11
-    iget-wide v5, p0, Lr64;->c:J
-
-    .line 12
-    .line 13
-    sub-long/2addr v3, v5
-
-    .line 14
-    const-wide/32 v5, 0x36ee80
-
-    .line 15
-    .line 16
-    .line 17
-    cmp-long v0, v3, v5
-
-    .line 18
-    .line 19
-    if-ltz v0, :cond_0
-
-    .line 20
-    .line 21
-    move v0, v2
-
-    .line 22
-    goto :goto_0
-
-    .line 23
-    :cond_0
-    move v0, v1
-
-    .line 24
-    :goto_0
-    iget-object v3, p0, Lr64;->b:Lk64;
-
-    .line 25
-    .line 26
-    if-eqz v3, :cond_2
-
-    .line 27
-    .line 28
-    if-eqz p1, :cond_1
-
-    .line 29
-    .line 30
-    if-eqz v0, :cond_2
-
-    .line 31
-    .line 32
     :cond_1
-    iput-boolean v2, p0, Lr64;->e:Z
-
-    .line 33
-    .line 34
-    :cond_2
-    if-eqz v3, :cond_3
-
-    .line 35
-    .line 36
-    if-nez p1, :cond_3
-
-    .line 37
-    .line 38
-    iget-object p1, p0, Lr64;->g:Lorg/telegram/ui/ActionBar/e;
-
-    .line 39
-    .line 40
-    if-nez p1, :cond_3
-
-    .line 41
-    .line 42
-    iput-object p4, p0, Lr64;->g:Lorg/telegram/ui/ActionBar/e;
-
-    .line 43
-    .line 44
-    :cond_3
-    iget-object p1, p0, Lr64;->g:Lorg/telegram/ui/ActionBar/e;
-
-    .line 45
-    .line 46
-    if-eqz p1, :cond_4
+    invoke-virtual {p0}, Landroid/view/View;->getMeasuredHeight()I
 
     .line 47
     .line 48
-    if-eq p4, p1, :cond_4
-
     .line 49
+    move-result p2
+
     .line 50
-    move v1, v2
+    invoke-virtual {p0, p1, p2}, Landroid/view/View;->setMeasuredDimension(II)V
 
     .line 51
-    :cond_4
-    if-eqz v3, :cond_8
-
     .line 52
     .line 53
-    iget-boolean p1, p0, Lr64;->e:Z
+    :goto_0
+    return-void
 
     .line 54
-    .line 55
-    if-eqz p1, :cond_8
+    :pswitch_1
+    invoke-static {p1}, Landroid/view/View$MeasureSpec;->getMode(I)I
 
+    .line 55
     .line 56
     .line 57
-    if-nez v0, :cond_7
+    move-result v0
 
     .line 58
-    .line 59
-    iget-boolean p1, p0, Lr64;->d:Z
+    invoke-static {p1}, Landroid/view/View$MeasureSpec;->getSize(I)I
 
+    .line 59
     .line 60
     .line 61
-    if-eqz p1, :cond_5
+    move-result v1
 
     .line 62
+    const/high16 v2, 0x40000000    # 2.0f
+
     .line 63
-    if-nez p3, :cond_8
-
     .line 64
-    .line 65
-    goto :goto_1
+    if-ne v0, v2, :cond_2
 
+    .line 65
     .line 66
-    :cond_5
-    if-eqz p2, :cond_6
+    invoke-super {p0, p1, p2}, Landroid/widget/HorizontalScrollView;->onMeasure(II)V
 
     .line 67
     .line 68
-    iget-boolean p1, p0, Lr64;->f:Z
-
     .line 69
+    goto :goto_1
+
     .line 70
-    if-eqz p1, :cond_7
+    :cond_2
+    const/4 p1, 0x0
 
     .line 71
-    .line 72
-    :cond_6
-    if-eqz v1, :cond_8
+    invoke-static {v1, p1}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
+    .line 72
     .line 73
     .line 74
-    :cond_7
-    :goto_1
-    invoke-virtual {p0}, Lr64;->b()V
+    move-result p1
 
     .line 75
+    invoke-super {p0, p1, p2}, Landroid/widget/HorizontalScrollView;->onMeasure(II)V
+
     .line 76
     .line 77
-    :cond_8
-    iput-boolean p2, p0, Lr64;->f:Z
-
     .line 78
+    invoke-virtual {p0}, Landroid/view/View;->getMeasuredWidth()I
+
     .line 79
+    .line 80
+    .line 81
+    move-result p1
+
+    .line 82
+    const/high16 p2, -0x80000000
+
+    .line 83
+    .line 84
+    if-ne v0, p2, :cond_3
+
+    .line 85
+    .line 86
+    invoke-static {p1, v1}, Ljava/lang/Math;->min(II)I
+
+    .line 87
+    .line 88
+    .line 89
+    move-result p1
+
+    .line 90
+    :cond_3
+    invoke-virtual {p0}, Landroid/view/View;->getMeasuredHeight()I
+
+    .line 91
+    .line 92
+    .line 93
+    move-result p2
+
+    .line 94
+    invoke-virtual {p0, p1, p2}, Landroid/view/View;->setMeasuredDimension(II)V
+
+    .line 95
+    .line 96
+    .line 97
+    :goto_1
     return-void
+
+    .line 98
+    nop
+
+    .line 99
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method
 
-.method public final d(J)V
-    .locals 4
+.method public final onTouchEvent(Landroid/view/MotionEvent;)Z
+    .locals 2
 
     .line 1
-    iget-object v0, p0, Lr64;->b:Lk64;
+    iget-byte v0, p0, Lr64;->a:B
 
     .line 2
     .line 3
-    if-eqz v0, :cond_1
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    iget-boolean v0, p0, Lr64;->d:Z
-
     .line 6
-    .line 7
-    if-eqz v0, :cond_0
+    invoke-super {p0, p1}, Landroid/widget/HorizontalScrollView;->onTouchEvent(Landroid/view/MotionEvent;)Z
 
+    .line 7
     .line 8
     .line 9
-    iget-boolean v0, p0, Lr64;->e:Z
+    move-result p0
 
     .line 10
+    return p0
+
     .line 11
-    if-nez v0, :cond_1
+    :pswitch_0
+    const/4 v0, 0x1
 
     .line 12
-    .line 13
-    :cond_0
-    iget-wide v0, p0, Lr64;->c:J
+    invoke-virtual {p0, v0}, Landroid/view/View;->canScrollHorizontally(I)Z
 
+    .line 13
     .line 14
     .line 15
-    const-wide/16 v2, 0x3e8
+    move-result v1
 
     .line 16
-    .line 17
-    add-long/2addr v0, v2
+    if-nez v1, :cond_0
 
+    .line 17
     .line 18
-    cmp-long p1, p1, v0
+    const/4 v1, -0x1
 
     .line 19
-    .line 20
-    if-ltz p1, :cond_1
+    invoke-virtual {p0, v1}, Landroid/view/View;->canScrollHorizontally(I)Z
 
+    .line 20
     .line 21
     .line 22
-    invoke-virtual {p0}, Lr64;->b()V
+    move-result v1
 
     .line 23
+    if-eqz v1, :cond_1
+
     .line 24
     .line 25
+    :cond_0
+    invoke-super {p0, p1}, Landroid/widget/HorizontalScrollView;->onTouchEvent(Landroid/view/MotionEvent;)Z
+
+    .line 26
+    .line 27
+    .line 28
+    move-result p0
+
+    .line 29
+    if-nez p0, :cond_2
+
+    .line 30
+    .line 31
     :cond_1
-    return-void
+    const/4 v0, 0x0
+
+    .line 32
+    :cond_2
+    return v0
+
+    .line 33
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

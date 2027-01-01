@@ -1,133 +1,225 @@
-.class public final Le41;
+.class public final synthetic Le41;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lv39;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Lh49;
+.field public final synthetic a:B
 
-.field public final synthetic b:Lf41;
+.field public final synthetic b:[Z
+
+.field public final synthetic c:Lfx9;
+
+.field public final synthetic d:[J
+
+.field public final synthetic e:Lf41;
 
 
 # direct methods
-.method public constructor <init>(Lf41;Lh49;)V
+.method public synthetic constructor <init>([ZLfx9;[JLf41;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p5, p0, Le41;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Le41;->b:[Z
+
     .line 4
-    iput-object p1, p0, Le41;->b:Lf41;
-
     .line 5
-    .line 6
-    iput-object p2, p0, Le41;->a:Lh49;
+    iput-object p2, p0, Le41;->c:Lfx9;
 
+    .line 6
     .line 7
+    iput-object p3, p0, Le41;->d:[J
+
     .line 8
+    .line 9
+    iput-object p4, p0, Le41;->e:Lf41;
+
+    .line 10
+    .line 11
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 12
+    .line 13
+    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final h(ILandroid/view/View;)V
-    .locals 3
+.method public final run()V
+    .locals 10
 
     .line 1
-    iget-object v0, p0, Le41;->b:Lf41;
+    iget-byte v0, p0, Le41;->a:B
 
     .line 2
     .line 3
-    iget-object v0, v0, Lf41;->f:Lu41;
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    iget-object p0, p0, Le41;->a:Lh49;
-
     .line 6
+    const/4 v0, 0x1
+
     .line 7
-    invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView;->getAdapter()Lm49;
+    iget-object v1, p0, Le41;->b:[Z
 
     .line 8
     .line 9
+    const/4 v2, 0x0
+
     .line 10
-    move-result-object v1
+    aput-boolean v0, v1, v2
 
     .line 11
-    check-cast v1, Lg41;
-
     .line 12
+    const/high16 v0, 0x3f800000    # 1.0f
+
     .line 13
-    iget-object v2, v1, Lg41;->e:Ljava/util/ArrayList;
-
     .line 14
-    .line 15
-    invoke-virtual {v2, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    iget-object v1, p0, Le41;->c:Lfx9;
 
+    .line 15
     .line 16
+    invoke-virtual {v1, v0}, Lfx9;->f(F)V
+
     .line 17
     .line 18
-    move-result-object p1
-
     .line 19
-    check-cast p1, Ln41;
+    iget-object v0, p0, Le41;->d:[J
 
     .line 20
     .line 21
-    instance-of p2, p2, Lrfa;
+    aget-wide v3, v0, v2
 
     .line 22
     .line 23
-    if-eqz p2, :cond_0
+    const-wide/16 v5, 0x0
 
     .line 24
     .line 25
-    check-cast v1, Lp41;
+    cmp-long v1, v3, v5
 
     .line 26
     .line 27
-    sget p2, Lu41;->H:I
+    iget-object p0, p0, Le41;->e:Lf41;
 
     .line 28
     .line 29
-    invoke-virtual {v0, p1, v1, p0}, Lu41;->c(Ln41;Lp41;Lh49;)V
+    if-lez v1, :cond_0
 
     .line 30
     .line 31
-    .line 32
-    return-void
+    new-instance v1, Lmp0;
 
+    .line 32
     .line 33
-    :cond_0
-    iget-object p0, v0, Lu41;->G:Lj41;
+    const/16 v3, 0xf
 
     .line 34
     .line 35
-    if-eqz p0, :cond_1
+    invoke-direct {v1, p0, v3}, Lmp0;-><init>(Ljava/lang/Object;B)V
 
     .line 36
     .line 37
-    iget-object p2, p1, Ln41;->c:Lr31;
-
     .line 38
-    .line 39
-    iget-object p1, p1, Ln41;->d:La41;
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
+    .line 39
     .line 40
     .line 41
-    const/4 v0, 0x0
+    move-result-wide v3
 
     .line 42
-    invoke-interface {p0, p2, p1, v0}, Lj41;->f(Lr31;La41;Z)V
+    aget-wide v7, v0, v2
 
     .line 43
     .line 44
+    sub-long/2addr v3, v7
+
     .line 45
-    :cond_1
+    const-wide/16 v7, 0x3e8
+
+    .line 46
+    .line 47
+    sub-long/2addr v7, v3
+
+    .line 48
+    invoke-static {v5, v6, v7, v8}, Ljava/lang/Math;->max(JJ)J
+
+    .line 49
+    .line 50
+    .line 51
+    move-result-wide v2
+
+    .line 52
+    invoke-static {v1, v2, v3}, Lgm;->i3(Ljava/lang/Runnable;J)V
+
+    .line 53
+    .line 54
+    .line 55
+    goto :goto_0
+
+    .line 56
+    :cond_0
+    invoke-virtual {p0}, Lbv0;->dismiss()V
+
+    .line 57
+    .line 58
+    .line 59
+    :goto_0
     return-void
+
+    .line 60
+    :pswitch_0
+    new-instance v4, Le41;
+
+    .line 61
+    .line 62
+    const/4 v9, 0x1
+
+    .line 63
+    iget-object v5, p0, Le41;->b:[Z
+
+    .line 64
+    .line 65
+    iget-object v6, p0, Le41;->c:Lfx9;
+
+    .line 66
+    .line 67
+    iget-object v7, p0, Le41;->d:[J
+
+    .line 68
+    .line 69
+    iget-object v8, p0, Le41;->e:Lf41;
+
+    .line 70
+    .line 71
+    invoke-direct/range {v4 .. v9}, Le41;-><init>([ZLfx9;[JLf41;B)V
+
+    .line 72
+    .line 73
+    .line 74
+    invoke-static {v4}, Lgm;->h3(Ljava/lang/Runnable;)V
+
+    .line 75
+    .line 76
+    .line 77
+    return-void
+
+    .line 78
+    nop
+
+    .line 79
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

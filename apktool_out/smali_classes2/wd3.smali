@@ -1,61 +1,99 @@
-.class public final Lwd3;
-.super Lxi0;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lwd3;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
-# virtual methods
-.method public final G1()I
+# instance fields
+.field public final synthetic a:B
+
+.field public final synthetic b:Lpg3;
+
+.field public final synthetic c:Lgeb;
+
+.field public final synthetic d:Lorg/telegram/ui/LaunchActivity;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lpg3;Lgeb;Lorg/telegram/ui/LaunchActivity;B)V
     .locals 0
 
     .line 1
-    const/high16 p0, 0x42400000    # 48.0f
+    iput-byte p4, p0, Lwd3;->a:B
 
     .line 2
     .line 3
-    invoke-static {p0}, Lnl;->M(F)I
+    iput-object p1, p0, Lwd3;->b:Lpg3;
 
     .line 4
     .line 5
+    iput-object p2, p0, Lwd3;->c:Lgeb;
+
     .line 6
-    move-result p0
-
     .line 7
-    return p0
-.end method
+    iput-object p3, p0, Lwd3;->d:Lorg/telegram/ui/LaunchActivity;
 
-.method public final dispatchDraw(Landroid/graphics/Canvas;)V
-    .locals 0
+    .line 8
+    .line 9
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 1
+    .line 10
+    .line 11
+    .line 12
     return-void
 .end method
 
-.method public final dispatchTouchEvent(Landroid/view/MotionEvent;)Z
-    .locals 0
+
+# virtual methods
+.method public final run()V
+    .locals 3
 
     .line 1
-    const/4 p0, 0x0
+    iget-byte v0, p0, Lwd3;->a:B
 
     .line 2
-    return p0
-.end method
+    .line 3
+    iget-object v1, p0, Lwd3;->d:Lorg/telegram/ui/LaunchActivity;
 
-.method public final onInterceptTouchEvent(Landroid/view/MotionEvent;)Z
-    .locals 0
+    .line 4
+    .line 5
+    iget-object v2, p0, Lwd3;->c:Lgeb;
 
-    .line 1
-    const/4 p0, 0x0
+    .line 6
+    .line 7
+    iget-object p0, p0, Lwd3;->b:Lpg3;
 
-    .line 2
-    return p0
-.end method
+    .line 8
+    .line 9
+    packed-switch v0, :pswitch_data_0
 
-.method public final onTouchEvent(Landroid/view/MotionEvent;)Z
-    .locals 0
+    .line 10
+    .line 11
+    .line 12
+    invoke-virtual {p0, v2, v1}, Lpg3;->j4(Lgeb;Lorg/telegram/ui/LaunchActivity;)V
 
-    .line 1
-    const/4 p0, 0x0
+    .line 13
+    .line 14
+    .line 15
+    return-void
 
-    .line 2
-    return p0
+    .line 16
+    :pswitch_0
+    invoke-virtual {p0, v2, v1}, Lpg3;->l4(Lgeb;Lorg/telegram/ui/LaunchActivity;)V
+
+    .line 17
+    .line 18
+    .line 19
+    return-void
+
+    .line 20
+    nop
+
+    .line 21
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

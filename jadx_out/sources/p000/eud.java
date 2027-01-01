@@ -1,30 +1,36 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class eud extends AbstractC0005a4 {
-    public static final Parcelable.Creator<eud> CREATOR = new ypd((byte) 20);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class eud extends TLMethod {
+    public String number;
 
-    /* renamed from: a */
-    public final int f16412a;
-
-    /* renamed from: b */
-    public final String f16413b;
-
-    public eud(int i, String str) {
-        this.f16412a = i;
-        this.f16413b = str;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        h3d h3dVar;
+        if (1042605427 != i) {
+            h3dVar = null;
+        } else {
+            h3dVar = new h3d();
+            h3dVar.open_urls = new ArrayList<>();
+        }
+        return (h3d) TLObject.TLdeserialize("payments.bankCardData", h3dVar, inputSerializedData, i, z);
     }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29787q(parcel, 2, 4);
-        parcel.writeInt(this.f16412a);
-        wse.m29782l(parcel, 3, this.f16413b);
-        wse.m29789s(parcel, m29788r);
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "payments.getBankCardData";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(779736953);
+        outputSerializedData.writeString(this.number);
     }
 }

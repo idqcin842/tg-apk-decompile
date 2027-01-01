@@ -1,66 +1,199 @@
 .class public final Ldmb;
-.super Landroid/animation/AnimatorListenerAdapter;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lorg/telegram/tgnet/TLObject;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+
+# static fields
+.field public static final synthetic a:I
 
 
 # instance fields
-.field public final synthetic a:Lwmb;
+.field public can_view_history:Z
 
+.field public flags:I
 
-# direct methods
-.method public constructor <init>(Lwmb;)V
-    .locals 0
+.field public peer:Lu6c;
 
-    .line 1
-    iput-object p1, p0, Ldmb;->a:Lwmb;
-
-    .line 2
-    .line 3
-    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
+.field public visible:Z
 
 
 # virtual methods
-.method public final onAnimationEnd(Landroid/animation/Animator;)V
+.method public final getName()Ljava/lang/String;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Ldmb;->a:Lwmb;
+    const-string p0, "communityPeer"
 
     .line 2
     .line 3
-    iget-object p1, p0, Lwmb;->Y0:Lorg/telegram/tgnet/TLRPC$TL_wallPaper;
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 2
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 2
+    .line 3
     .line 4
+    move-result v0
+
     .line 5
-    if-nez p1, :cond_0
+    iput v0, p0, Ldmb;->flags:I
 
     .line 6
     .line 7
-    iget-object p0, p0, Lwmb;->L0:[Lwrc;
+    const/4 v1, 0x4
+
+    .line 8
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 9
+    .line 10
+    .line 11
+    move-result v0
+
+    .line 12
+    iput-boolean v0, p0, Ldmb;->can_view_history:Z
+
+    .line 13
+    .line 14
+    iget v0, p0, Ldmb;->flags:I
+
+    .line 15
+    .line 16
+    const/4 v1, 0x1
+
+    .line 17
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v0
+
+    .line 21
+    if-eqz v0, :cond_0
+
+    .line 22
+    .line 23
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readBool(Z)Z
+
+    .line 24
+    .line 25
+    .line 26
+    move-result v0
+
+    .line 27
+    iput-boolean v0, p0, Ldmb;->visible:Z
+
+    .line 28
+    .line 29
+    :cond_0
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 30
+    .line 31
+    .line 32
+    move-result v0
+
+    .line 33
+    invoke-static {p1, v0, p2}, Lu6c;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lu6c;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object p1
+
+    .line 37
+    iput-object p1, p0, Ldmb;->peer:Lu6c;
+
+    .line 38
+    .line 39
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 3
+
+    .line 1
+    const v0, 0x76141ebd
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget v0, p0, Ldmb;->flags:I
 
     .line 8
     .line 9
-    const/4 p1, 0x0
+    const/4 v1, 0x4
 
     .line 10
-    aget-object p0, p0, p1
+    iget-boolean v2, p0, Ldmb;->can_view_history:Z
 
     .line 11
     .line 12
-    const/4 p1, 0x4
+    invoke-static {v0, v1, v2}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
 
     .line 13
-    invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
-
     .line 14
     .line 15
+    move-result v0
+
     .line 16
+    iput v0, p0, Ldmb;->flags:I
+
+    .line 17
+    .line 18
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 19
+    .line 20
+    .line 21
+    iget v0, p0, Ldmb;->flags:I
+
+    .line 22
+    .line 23
+    const/4 v1, 0x1
+
+    .line 24
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 25
+    .line 26
+    .line 27
+    move-result v0
+
+    .line 28
+    if-eqz v0, :cond_0
+
+    .line 29
+    .line 30
+    iget-boolean v0, p0, Ldmb;->visible:Z
+
+    .line 31
+    .line 32
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeBool(Z)V
+
+    .line 33
+    .line 34
+    .line 35
     :cond_0
+    iget-object p0, p0, Ldmb;->peer:Lu6c;
+
+    .line 36
+    .line 37
+    invoke-virtual {p0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 38
+    .line 39
+    .line 40
     return-void
 .end method

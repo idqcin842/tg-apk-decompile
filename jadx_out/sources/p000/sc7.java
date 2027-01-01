@@ -1,47 +1,60 @@
 package p000;
 
-import java.util.Arrays;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class sc7 extends ki5 {
+public final /* synthetic */ class sc7 implements Runnable {
+
+    /* renamed from: a */
+    public final /* synthetic */ hd7 f69082a;
 
     /* renamed from: b */
-    public final int f66168b;
+    public final /* synthetic */ String f69083b;
 
     /* renamed from: c */
-    public final int f66169c;
+    public final /* synthetic */ long f69084c;
 
     /* renamed from: d */
-    public final int f66170d;
+    public final /* synthetic */ TLRPC.Reaction f69085d;
 
     /* renamed from: e */
-    public final int[] f66171e;
+    public final /* synthetic */ short f69086e;
 
     /* renamed from: f */
-    public final int[] f66172f;
+    public final /* synthetic */ int f69087f;
 
-    public sc7(int i, int i2, int i3, int[] iArr, int[] iArr2) {
-        super("MLLT");
-        this.f66168b = i;
-        this.f66169c = i2;
-        this.f66170d = i3;
-        this.f66171e = iArr;
-        this.f66172f = iArr2;
+    /* renamed from: h */
+    public final /* synthetic */ boolean f69088h;
+
+    /* renamed from: n */
+    public final /* synthetic */ qwe f69089n;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public /* synthetic */ sc7(hd7 hd7Var, String str, long j, TLRPC.Reaction reaction, int i, int i2, boolean z, qwe qweVar) {
+        this.f69082a = hd7Var;
+        this.f69083b = str;
+        this.f69084c = j;
+        this.f69085d = reaction;
+        this.f69086e = i;
+        this.f69087f = i2;
+        this.f69088h = z;
+        this.f69089n = qweVar;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (obj == null || sc7.class != obj.getClass()) {
-            return false;
-        }
-        sc7 sc7Var = (sc7) obj;
-        return this.f66168b == sc7Var.f66168b && this.f66169c == sc7Var.f66169c && this.f66170d == sc7Var.f66170d && Arrays.equals(this.f66171e, sc7Var.f66171e) && Arrays.equals(this.f66172f, sc7Var.f66172f);
-    }
-
-    public final int hashCode() {
-        return Arrays.hashCode(this.f66172f) + ((Arrays.hashCode(this.f66171e) + ((((((527 + this.f66168b) * 31) + this.f66169c) * 31) + this.f66170d) * 31)) * 31);
+    /*  JADX ERROR: Type inference failed
+        jadx.core.utils.exceptions.JadxOverflowException: Type inference error: updates count limit reached
+        	at jadx.core.utils.ErrorsCounter.addError(ErrorsCounter.java:59)
+        	at jadx.core.utils.ErrorsCounter.error(ErrorsCounter.java:31)
+        	at jadx.core.dex.attributes.nodes.NotificationAttrNode.addError(NotificationAttrNode.java:19)
+        	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.visit(TypeInferenceVisitor.java:77)
+        */
+    @Override // java.lang.Runnable
+    public final void run() {
+        /*
+            Method dump skipped, instructions count: 662
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: p000.sc7.run():void");
     }
 }

@@ -1,24 +1,40 @@
 package p000;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class n9d {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: a */
-    public static final n9d f44999a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class n9d extends TLMethod {
+    public boolean compare_sound;
+    public boolean compare_stories;
+    private int flags;
+    public ttb peer;
 
-    /* renamed from: b */
-    public static final /* synthetic */ n9d[] f45000b;
-
-    static {
-        n9d n9dVar = new n9d("DEFAULT", 0);
-        f44999a = n9dVar;
-        f45000b = new n9d[]{n9dVar, new n9d("SIGNED", 1), new n9d("FIXED", 2)};
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return wnc.m31181a(inputSerializedData, i, z);
     }
 
-    public static n9d[] values() {
-        return (n9d[]) f45000b.clone();
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "account.getNotifyExceptions";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1398240377);
+        int flag = TLObject.setFlag(this.flags, 2, this.compare_sound);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 4, this.compare_stories);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 1, this.peer != null);
+        this.flags = flag3;
+        outputSerializedData.writeInt32(flag3);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.peer.serializeToStream(outputSerializedData);
+        }
     }
 }

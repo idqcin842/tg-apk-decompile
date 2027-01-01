@@ -1,51 +1,31 @@
-.class public abstract Lkt6;
+.class public final Lkt6;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+
+# instance fields
+.field public final a:Ljava/lang/Object;
+
+.field public final b:B
 
 
 # direct methods
-.method public static a(Landroid/media/MediaDescription;J)Landroid/media/session/MediaSession$QueueItem;
-    .locals 1
-
-    .line 1
-    new-instance v0, Landroid/media/session/MediaSession$QueueItem;
-
-    .line 2
-    .line 3
-    invoke-direct {v0, p0, p1, p2}, Landroid/media/session/MediaSession$QueueItem;-><init>(Landroid/media/MediaDescription;J)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-object v0
-.end method
-
-.method public static b(Landroid/media/session/MediaSession$QueueItem;)Landroid/media/MediaDescription;
+.method public constructor <init>(Ljava/lang/Object;I)V
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Landroid/media/session/MediaSession$QueueItem;->getDescription()Landroid/media/MediaDescription;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    move-result-object p0
+    iput-object p1, p0, Lkt6;->a:Ljava/lang/Object;
 
     .line 5
-    return-object p0
-.end method
+    .line 6
+    iput-byte p2, p0, Lkt6;->b:B
 
-.method public static c(Landroid/media/session/MediaSession$QueueItem;)J
-    .locals 2
-
-    .line 1
-    invoke-virtual {p0}, Landroid/media/session/MediaSession$QueueItem;->getQueueId()J
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-wide v0
-
-    .line 5
-    return-wide v0
+    .line 7
+    .line 8
+    return-void
 .end method

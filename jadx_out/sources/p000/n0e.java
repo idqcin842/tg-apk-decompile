@@ -1,62 +1,32 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class n0e implements Cloneable {
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-    /* renamed from: a */
-    public final l2e f43983a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class n0e extends TLMethod {
 
-    /* renamed from: b */
-    public l2e f43984b;
+    /* renamed from: id */
+    public ArrayList<sxb> f45483id = new ArrayList<>();
 
-    public n0e(l2e l2eVar) {
-        this.f43983a = l2eVar;
-        if (l2eVar.m14589m()) {
-            ix5.m12226k("Default instance must be immutable.");
-            throw null;
-        }
-        this.f43984b = (l2e) l2eVar.mo3204d(4);
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return Vector.TLDeserialize(inputSerializedData, i, z, new wod((byte) 10));
     }
 
-    /* renamed from: a */
-    public final l2e m16040a() {
-        boolean m14589m = this.f43984b.m14589m();
-        l2e l2eVar = this.f43984b;
-        if (m14589m) {
-            l2eVar.getClass();
-            wae.f80054c.m29407a(l2eVar.getClass()).zzf(l2eVar);
-            l2eVar.m14587j();
-            l2eVar = this.f43984b;
-        }
-        l2eVar.getClass();
-        if (l2e.m14579c(l2eVar, true)) {
-            return l2eVar;
-        }
-        throw new iee();
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "users.getRequirementsToContact";
     }
 
-    /* renamed from: b */
-    public final void m16041b() {
-        if (this.f43984b.m14589m()) {
-            return;
-        }
-        l2e l2eVar = (l2e) this.f43983a.mo3204d(4);
-        wae.f80054c.m29407a(l2eVar.getClass()).zzg(l2eVar, this.f43984b);
-        this.f43984b = l2eVar;
-    }
-
-    public final Object clone() {
-        n0e n0eVar = (n0e) this.f43983a.mo3204d(5);
-        boolean m14589m = this.f43984b.m14589m();
-        l2e l2eVar = this.f43984b;
-        if (m14589m) {
-            l2eVar.getClass();
-            wae.f80054c.m29407a(l2eVar.getClass()).zzf(l2eVar);
-            l2eVar.m14587j();
-            l2eVar = this.f43984b;
-        }
-        n0eVar.f43984b = l2eVar;
-        return n0eVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-660962397);
+        Vector.serialize(outputSerializedData, this.f45483id);
     }
 }

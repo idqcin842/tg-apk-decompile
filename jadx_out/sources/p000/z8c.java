@@ -1,32 +1,33 @@
 package p000;
 
-import android.text.TextUtils;
-import java.util.regex.Pattern;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class z8c {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class z8c extends y8c {
+    public int date;
+    public int months;
 
-    /* renamed from: b */
-    public static final Pattern f89578b = Pattern.compile("\\AA[\\w-]{38}\\z");
-
-    /* renamed from: c */
-    public static z8c f89579c;
-
-    /* renamed from: a */
-    public final jef f89580a;
-
-    public z8c(jef jefVar) {
-        this.f89580a = jefVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "prepaidGiveaway";
     }
 
-    /* renamed from: a */
-    public final boolean m32194a(a80 a80Var) {
-        if (TextUtils.isEmpty(a80Var.f706c)) {
-            return true;
-        }
-        long j = a80Var.f709f + a80Var.f708e;
-        this.f89580a.getClass();
-        return j < (System.currentTimeMillis() / 1000) + 3600;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.f88759id = inputSerializedData.readInt64(z);
+        this.months = inputSerializedData.readInt32(z);
+        this.quantity = inputSerializedData.readInt32(z);
+        this.date = inputSerializedData.readInt32(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1303143084);
+        outputSerializedData.writeInt64(this.f88759id);
+        outputSerializedData.writeInt32(this.months);
+        outputSerializedData.writeInt32(this.quantity);
+        outputSerializedData.writeInt32(this.date);
     }
 }

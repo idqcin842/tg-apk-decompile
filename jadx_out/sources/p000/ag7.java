@@ -1,17 +1,17 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ag7 {
+import android.graphics.drawable.Drawable;
 
-    /* renamed from: a */
-    public final int f1825a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ag7 extends Drawable.ConstantState {
+    @Override // android.graphics.drawable.Drawable.ConstantState
+    public final int getChangingConfigurations() {
+        return 0;
+    }
 
-    /* renamed from: b */
-    public final boolean f1826b;
-
-    public ag7(int i, int i2, boolean z) {
-        this.f1825a = i2;
-        this.f1826b = z;
+    @Override // android.graphics.drawable.Drawable.ConstantState
+    public final Drawable newDrawable() {
+        return new bg7();
     }
 }

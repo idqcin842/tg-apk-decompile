@@ -1,31 +1,38 @@
 package p000;
 
-import java.lang.reflect.InvocationHandler;
-import java.lang.reflect.InvocationTargetException;
-import java.lang.reflect.Method;
-import org.chromium.support_lib_boundary.FeatureFlagHolderBoundaryInterface;
+import android.animation.ValueAnimator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class nv0 implements InvocationHandler {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class nv0 implements ValueAnimator.AnimatorUpdateListener {
 
     /* renamed from: a */
-    public final FeatureFlagHolderBoundaryInterface f47015a;
+    public final /* synthetic */ byte f48221a;
 
-    public nv0(FeatureFlagHolderBoundaryInterface featureFlagHolderBoundaryInterface) {
-        this.f47015a = featureFlagHolderBoundaryInterface;
+    /* renamed from: b */
+    public final /* synthetic */ vv0 f48222b;
+
+    public /* synthetic */ nv0(vv0 vv0Var, byte b) {
+        this.f48221a = b;
+        this.f48222b = vv0Var;
     }
 
-    @Override // java.lang.reflect.InvocationHandler
-    public final Object invoke(Object obj, Method method, Object[] objArr) {
-        FeatureFlagHolderBoundaryInterface featureFlagHolderBoundaryInterface = this.f47015a;
-        try {
-            return Class.forName(method.getDeclaringClass().getName(), true, featureFlagHolderBoundaryInterface.getClass().getClassLoader()).getDeclaredMethod(method.getName(), method.getParameterTypes()).invoke(featureFlagHolderBoundaryInterface, objArr);
-        } catch (InvocationTargetException e) {
-            throw e.getTargetException();
-        } catch (ReflectiveOperationException e2) {
-            so9.m24857l("Reflection failed for method ", method, e2);
-            return null;
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+        byte b = this.f48221a;
+        vv0 vv0Var = this.f48222b;
+        switch (b) {
+            case 0:
+                vv0Var.f79963c0 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                vv0Var.invalidate();
+                break;
+            case 1:
+                vv0Var.f79950P = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                break;
+            default:
+                vv0Var.f79966e = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                vv0Var.invalidate();
+                break;
         }
     }
 }

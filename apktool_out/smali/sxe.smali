@@ -1,58 +1,87 @@
-.class public final synthetic Lsxe;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/util/concurrent/Callable;
+.class public final Lsxe;
+.super Landroid/graphics/drawable/Drawable$ConstantState;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Ltfa;
+.field public final a:Landroid/graphics/drawable/Drawable$ConstantState;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ltfa;B)V
+.method public constructor <init>(Landroid/graphics/drawable/Drawable$ConstantState;)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lsxe;->a:B
+    invoke-direct {p0}, Landroid/graphics/drawable/Drawable$ConstantState;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lsxe;->b:Ltfa;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lsxe;->a:Landroid/graphics/drawable/Drawable$ConstantState;
 
+    .line 5
     .line 6
-    .line 7
-    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final call()Ljava/lang/Object;
-    .locals 1
+.method public final canApplyTheme()Z
+    .locals 0
 
     .line 1
-    iget-byte v0, p0, Lsxe;->a:B
+    iget-object p0, p0, Lsxe;->a:Landroid/graphics/drawable/Drawable$ConstantState;
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable$ConstantState;->canApplyTheme()Z
 
     .line 4
     .line 5
     .line 6
-    iget-object p0, p0, Lsxe;->b:Ltfa;
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public getChangingConfigurations()I
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lsxe;->a:Landroid/graphics/drawable/Drawable$ConstantState;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable$ConstantState;->getChangingConfigurations()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public final newDrawable()Landroid/graphics/drawable/Drawable;
+    .locals 1
+
+    .line 1
+    new-instance v0, Ltxe;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ltxe;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object p0, p0, Lsxe;->a:Landroid/graphics/drawable/Drawable$ConstantState;
 
     .line 7
     .line 8
-    invoke-virtual {p0}, Ltfa;->a()Ljava/lang/String;
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable$ConstantState;->newDrawable()Landroid/graphics/drawable/Drawable;
 
     .line 9
     .line 10
@@ -60,78 +89,58 @@
     move-result-object p0
 
     .line 12
-    return-object p0
+    check-cast p0, Landroid/graphics/drawable/VectorDrawable;
 
     .line 13
-    :pswitch_0
-    iget-object p0, p0, Lsxe;->b:Ltfa;
-
     .line 14
-    .line 15
-    invoke-virtual {p0}, Ltfa;->a()Ljava/lang/String;
+    iput-object p0, v0, Ldn2;->b:Ljava/lang/Object;
 
+    .line 15
     .line 16
+    return-object v0
+.end method
+
+.method public final newDrawable(Landroid/content/res/Resources;)Landroid/graphics/drawable/Drawable;
+    .locals 1
+
     .line 17
+    new-instance v0, Ltxe;
+
+    invoke-direct {v0}, Ltxe;-><init>()V
+
     .line 18
+    iget-object p0, p0, Lsxe;->a:Landroid/graphics/drawable/Drawable$ConstantState;
+
+    invoke-virtual {p0, p1}, Landroid/graphics/drawable/Drawable$ConstantState;->newDrawable(Landroid/content/res/Resources;)Landroid/graphics/drawable/Drawable;
+
     move-result-object p0
+
+    check-cast p0, Landroid/graphics/drawable/VectorDrawable;
+
+    iput-object p0, v0, Ldn2;->b:Ljava/lang/Object;
+
+    return-object v0
+.end method
+
+.method public final newDrawable(Landroid/content/res/Resources;Landroid/content/res/Resources$Theme;)Landroid/graphics/drawable/Drawable;
+    .locals 1
 
     .line 19
-    return-object p0
+    new-instance v0, Ltxe;
+
+    invoke-direct {v0}, Ltxe;-><init>()V
 
     .line 20
-    :pswitch_1
-    iget-object p0, p0, Lsxe;->b:Ltfa;
+    iget-object p0, p0, Lsxe;->a:Landroid/graphics/drawable/Drawable$ConstantState;
 
     .line 21
-    .line 22
-    invoke-virtual {p0}, Ltfa;->a()Ljava/lang/String;
+    invoke-virtual {p0, p1, p2}, Landroid/graphics/drawable/Drawable$ConstantState;->newDrawable(Landroid/content/res/Resources;Landroid/content/res/Resources$Theme;)Landroid/graphics/drawable/Drawable;
 
-    .line 23
-    .line 24
-    .line 25
     move-result-object p0
 
-    .line 26
-    return-object p0
+    check-cast p0, Landroid/graphics/drawable/VectorDrawable;
 
-    .line 27
-    :pswitch_2
-    iget-object p0, p0, Lsxe;->b:Ltfa;
+    iput-object p0, v0, Ldn2;->b:Ljava/lang/Object;
 
-    .line 28
-    .line 29
-    invoke-virtual {p0}, Ltfa;->a()Ljava/lang/String;
-
-    .line 30
-    .line 31
-    .line 32
-    move-result-object p0
-
-    .line 33
-    return-object p0
-
-    .line 34
-    :pswitch_3
-    iget-object p0, p0, Lsxe;->b:Ltfa;
-
-    .line 35
-    .line 36
-    invoke-virtual {p0}, Ltfa;->a()Ljava/lang/String;
-
-    .line 37
-    .line 38
-    .line 39
-    move-result-object p0
-
-    .line 40
-    return-object p0
-
-    .line 41
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    return-object v0
 .end method

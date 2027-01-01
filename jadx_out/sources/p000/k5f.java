@@ -1,84 +1,92 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-import java.util.Arrays;
+import android.view.View;
+import android.view.WindowInsets;
+import android.widget.FrameLayout;
+import org.telegram.messenger.voip.VoIPService;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class k5f extends AbstractC0005a4 {
-    public static final Parcelable.Creator<k5f> CREATOR = new l0f((byte) 14);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class k5f implements InterfaceC1090ne, h5f, ar7, p8f {
 
     /* renamed from: a */
-    public final String f35916a;
+    public final /* synthetic */ byte f36204a;
 
     /* renamed from: b */
-    public final String f35917b;
+    public final /* synthetic */ y5f f36205b;
 
+    public /* synthetic */ k5f(y5f y5fVar, byte b) {
+        this.f36204a = b;
+        this.f36205b = y5fVar;
+    }
+
+    @Override // p000.ar7
+    /* renamed from: P1 */
+    public final oof mo1378P1(View view, oof oofVar) {
+        WindowInsets m18771g = oofVar.m18771g();
+        y5f y5fVar = this.f36205b;
+        y5fVar.f88523u0 = m18771g;
+        ((FrameLayout.LayoutParams) y5fVar.f88509m0.getLayoutParams()).bottomMargin = y5fVar.f88523u0.getSystemWindowInsetBottom();
+        ((FrameLayout.LayoutParams) y5fVar.f88501i0.getLayoutParams()).bottomMargin = y5fVar.f88523u0.getSystemWindowInsetBottom();
+        ((FrameLayout.LayoutParams) y5fVar.f88448L.getLayoutParams()).topMargin = y5fVar.f88523u0.getSystemWindowInsetTop();
+        ((FrameLayout.LayoutParams) y5fVar.f88450M.getLayoutParams()).topMargin = y5fVar.f88523u0.getSystemWindowInsetTop();
+        ((FrameLayout.LayoutParams) y5fVar.f88454O.getLayoutParams()).topMargin = y5fVar.f88523u0.getSystemWindowInsetTop() + AbstractC0361gm.m8796M(56.0f);
+        ((FrameLayout.LayoutParams) y5fVar.f88482b0.getLayoutParams()).topMargin = y5fVar.f88523u0.getSystemWindowInsetTop() + AbstractC0361gm.m8796M(135.0f);
+        ((FrameLayout.LayoutParams) y5fVar.f88460R.getLayoutParams()).topMargin = y5fVar.f88523u0.getSystemWindowInsetTop() + AbstractC0361gm.m8796M(17.0f);
+        ((FrameLayout.LayoutParams) y5fVar.f88440H.getLayoutParams()).topMargin = y5fVar.f88523u0.getSystemWindowInsetTop() + AbstractC0361gm.m8796M(93.0f);
+        ((FrameLayout.LayoutParams) y5fVar.f88462S.getLayoutParams()).topMargin = y5fVar.f88523u0.getSystemWindowInsetTop();
+        ((FrameLayout.LayoutParams) y5fVar.f88468V.getLayoutParams()).topMargin = y5fVar.f88523u0.getSystemWindowInsetTop() + AbstractC0361gm.m8796M(118.0f);
+        ((FrameLayout.LayoutParams) y5fVar.f88466U.getLayoutParams()).topMargin = y5fVar.f88523u0.getSystemWindowInsetTop() + AbstractC0361gm.m8796M(380.0f);
+        ((FrameLayout.LayoutParams) y5fVar.f88488d0.getLayoutParams()).bottomMargin = y5fVar.f88523u0.getSystemWindowInsetBottom();
+        ((FrameLayout.LayoutParams) y5fVar.f88457P0.getLayoutParams()).bottomMargin = y5fVar.f88523u0.getSystemWindowInsetBottom();
+        y5fVar.f88485c0.setInsets(y5fVar.f88523u0);
+        y5fVar.f88488d0.setInsets(y5fVar.f88523u0);
+        y5fVar.f88520s.requestLayout();
+        u5f u5fVar = y5fVar.f88519r0;
+        if (u5fVar != null) {
+            u5fVar.setBottomPadding(y5fVar.f88523u0.getSystemWindowInsetBottom());
+        }
+        return oof.f51418b;
+    }
+
+    @Override // p000.p8f
     /* renamed from: c */
-    public final nme f35918c;
-
-    /* renamed from: d */
-    public final String f35919d;
-
-    /* renamed from: e */
-    public final String f35920e;
-
-    /* renamed from: f */
-    public final Float f35921f;
-
-    /* renamed from: h */
-    public final cdf f35922h;
-
-    public k5f(String str, String str2, nme nmeVar, String str3, String str4, Float f, cdf cdfVar) {
-        this.f35916a = str;
-        this.f35917b = str2;
-        this.f35918c = nmeVar;
-        this.f35919d = str3;
-        this.f35920e = str4;
-        this.f35921f = f;
-        this.f35922h = cdfVar;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    public final void mo14110c(q8f q8fVar) {
+        byte b = this.f36204a;
+        y5f y5fVar = this.f36205b;
+        switch (b) {
+            case 4:
+                VoIPService sharedInstance = VoIPService.getSharedInstance();
+                if (sharedInstance != null) {
+                    AbstractC0361gm.m8955r(y5fVar.f88469V0);
+                    y5fVar.f88467U0 = false;
+                    boolean isMicMute = sharedInstance.isMicMute();
+                    boolean z = !isMicMute;
+                    if (y5fVar.f88531z0.isTouchExplorationEnabled()) {
+                        q8fVar.announceForAccessibility(x96.m31732M0(!isMicMute ? 2131754724 : 2131754723, null));
+                    }
+                    sharedInstance.setMicMute(z, false, true);
+                    y5fVar.f88522t0 = y5fVar.f88521s0;
+                    y5fVar.m32661y();
+                    break;
+                }
+                break;
+            default:
+                AbstractC0361gm.m8955r(y5fVar.f88469V0);
+                y5fVar.f88467U0 = false;
+                if (y5fVar.f88481b.checkSelfPermission("android.permission.CAMERA") == 0) {
+                    y5fVar.m32656t();
+                    break;
+                } else {
+                    y5fVar.f88481b.requestPermissions(new String[]{"android.permission.CAMERA"}, xm7.f86732l1);
+                    break;
+                }
         }
-        if (obj != null && k5f.class == obj.getClass()) {
-            k5f k5fVar = (k5f) obj;
-            if (i2f.m11304b(this.f35916a, k5fVar.f35916a) && i2f.m11304b(this.f35917b, k5fVar.f35917b) && i2f.m11304b(this.f35918c, k5fVar.f35918c) && i2f.m11304b(this.f35919d, k5fVar.f35919d) && i2f.m11304b(this.f35920e, k5fVar.f35920e) && i2f.m11304b(this.f35921f, k5fVar.f35921f) && i2f.m11304b(this.f35922h, k5fVar.f35922h)) {
-                return true;
-            }
-        }
-        return false;
     }
 
-    public final int hashCode() {
-        return Arrays.hashCode(new Object[]{this.f35916a, this.f35917b, this.f35918c, this.f35919d, this.f35920e, this.f35921f, this.f35922h});
-    }
-
-    public final String toString() {
-        String valueOf = String.valueOf(this.f35922h);
-        String valueOf2 = String.valueOf(this.f35918c);
-        StringBuilder m6862l = eqb.m6862l("AppParcelable{title='", this.f35917b, "', developerName='", this.f35919d, "', formattedPrice='");
-        m6862l.append(this.f35920e);
-        m6862l.append("', starRating=");
-        m6862l.append(this.f35921f);
-        m6862l.append(", wearDetails=");
-        ws6.m29763u(m6862l, valueOf, ", deepLinkUri='", this.f35916a, "', icon=");
-        return AbstractC1442pw.m22210m(m6862l, valueOf2, "}");
-    }
-
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29782l(parcel, 1, this.f35916a);
-        wse.m29782l(parcel, 2, this.f35917b);
-        wse.m29781k(parcel, 3, this.f35918c, i);
-        wse.m29782l(parcel, 4, this.f35919d);
-        wse.m29782l(parcel, 5, this.f35920e);
-        wse.m29775e(parcel, 6, this.f35921f);
-        wse.m29781k(parcel, 7, this.f35922h, i);
-        wse.m29789s(parcel, m29788r);
+    @Override // p000.InterfaceC1090ne
+    /* renamed from: u */
+    public final void mo188u(DialogC1643ve dialogC1643ve, int i) {
+        this.f36205b.f88528x0.m4677b();
     }
 }

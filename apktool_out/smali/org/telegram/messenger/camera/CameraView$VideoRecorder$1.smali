@@ -1,6 +1,6 @@
 .class Lorg/telegram/messenger/camera/CameraView$VideoRecorder$1;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -417,7 +417,7 @@
     .line 157
     .line 158
     .line 159
-    invoke-static {v13}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v13}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 160
     .line 161
@@ -689,7 +689,7 @@
     move-exception v0
 
     .line 282
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 283
     .line 284

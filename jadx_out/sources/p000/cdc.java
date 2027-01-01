@@ -1,24 +1,27 @@
 package p000;
 
-import android.view.View;
-import android.view.WindowInsets;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class cdc {
-    /* renamed from: a */
-    public static WindowInsets m3965a(View view, WindowInsets windowInsets) {
-        int i = odc.f48711a;
-        return view.dispatchApplyWindowInsets(windowInsets);
+public class cdc extends lcc {
+    public static final int constructor = -1441998364;
+    public int progress;
+
+    @Override // org.telegram.tgnet.TLObject
+    public String getName() {
+        return "sendMessageUploadDocumentAction";
     }
 
-    /* renamed from: b */
-    public static WindowInsets m3966b(View view, WindowInsets windowInsets) {
-        return view.onApplyWindowInsets(windowInsets);
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.progress = inputSerializedData.readInt32(z);
     }
 
-    /* renamed from: c */
-    public static void m3967c(View view) {
-        view.requestApplyInsets();
+    @Override // org.telegram.tgnet.TLObject
+    public void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(constructor);
+        outputSerializedData.writeInt32(this.progress);
     }
 }

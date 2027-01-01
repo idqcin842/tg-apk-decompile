@@ -1,63 +1,31 @@
 package p000;
 
-import java.util.List;
+import android.media.session.MediaSessionManager;
+import android.text.TextUtils;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class zu6 implements lv6, mv6 {
-
-    /* renamed from: a */
-    public final /* synthetic */ byte f91458a;
-
-    /* renamed from: b */
-    public final /* synthetic */ rv6 f91459b;
-
+public class zu6 extends vu6 {
+    @Override // p000.vu6
     /* renamed from: c */
-    public final /* synthetic */ int f91460c;
-
-    public /* synthetic */ zu6(rv6 rv6Var, int i, byte b) {
-        this.f91458a = b;
-        this.f91459b = rv6Var;
-        this.f91460c = i;
-    }
-
-    @Override // p000.mv6
-    /* renamed from: a */
-    public final void mo15946a(ke8 ke8Var, ts6 ts6Var, List list) {
-        byte b = this.f91458a;
-        int i = this.f91460c;
-        rv6 rv6Var = this.f91459b;
-        switch (b) {
-            case 1:
-                ke8Var.mo13971Z(rv6Var.m23895f(ts6Var, ke8Var, i), list);
-                break;
-            case 2:
-                if (list.size() != 1) {
-                    ke8Var.mo14007r0(list, rv6Var.m23895f(ts6Var, ke8Var, i), rv6Var.m23895f(ts6Var, ke8Var, i + 1));
-                    break;
-                } else {
-                    ke8Var.mo13925A0(rv6Var.m23895f(ts6Var, ke8Var, i), (cp6) list.get(0));
-                    break;
-                }
-            default:
-                ke8Var.mo13971Z(rv6Var.m23895f(ts6Var, ke8Var, i), list);
-                break;
+    public final iw6 mo30393c() {
+        MediaSessionManager.RemoteUserInfo currentControllerInfo = this.f79896a.getCurrentControllerInfo();
+        iw6 iw6Var = new iw6();
+        String packageName = currentControllerInfo.getPackageName();
+        if (packageName == null) {
+            omf.m18727j("package shouldn't be null");
+            return null;
         }
+        if (TextUtils.isEmpty(packageName)) {
+            kp5.m14729j("packageName should be nonempty");
+            return null;
+        }
+        iw6Var.f31405a = new lw6(currentControllerInfo.getPackageName(), currentControllerInfo.getPid(), currentControllerInfo.getUid());
+        return iw6Var;
     }
 
-    @Override // p000.lv6
+    @Override // p000.vu6
     /* renamed from: e */
-    public final void mo15181e(ke8 ke8Var, ts6 ts6Var) {
-        byte b = this.f91458a;
-        int i = this.f91460c;
-        rv6 rv6Var = this.f91459b;
-        switch (b) {
-            case 0:
-                ke8Var.mo13968W(rv6Var.m23895f(ts6Var, ke8Var, i));
-                break;
-            default:
-                ke8Var.mo13952O(rv6Var.m23895f(ts6Var, ke8Var, i));
-                break;
-        }
+    public final void mo30395e(iw6 iw6Var) {
     }
 }

@@ -17,35 +17,35 @@ import java.util.List;
 import java.util.WeakHashMap;
 import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: o4 */
 /* loaded from: classes.dex */
 public final class C1117o4 extends View.AccessibilityDelegate {
 
     /* renamed from: a */
-    public final C1414p4 f47754a;
+    public final C1409p4 f49272a;
 
-    public C1117o4(C1414p4 c1414p4) {
-        this.f47754a = c1414p4;
+    public C1117o4(C1409p4 c1409p4) {
+        this.f49272a = c1409p4;
     }
 
     @Override // android.view.View.AccessibilityDelegate
     public final boolean dispatchPopulateAccessibilityEvent(View view, AccessibilityEvent accessibilityEvent) {
-        return this.f47754a.f56079a.dispatchPopulateAccessibilityEvent(view, accessibilityEvent);
+        return this.f49272a.f57913a.dispatchPopulateAccessibilityEvent(view, accessibilityEvent);
     }
 
     @Override // android.view.View.AccessibilityDelegate
     public final AccessibilityNodeProvider getAccessibilityNodeProvider(View view) {
-        re6 mo21386a = this.f47754a.mo21386a(view);
-        if (mo21386a != null) {
-            return (AccessibilityNodeProvider) mo21386a.f62989b;
+        bh6 mo4426a = this.f49272a.mo4426a(view);
+        if (mo4426a != null) {
+            return (AccessibilityNodeProvider) mo4426a.f5323a;
         }
         return null;
     }
 
     @Override // android.view.View.AccessibilityDelegate
     public final void onInitializeAccessibilityEvent(View view, AccessibilityEvent accessibilityEvent) {
-        this.f47754a.mo13741b(view, accessibilityEvent);
+        this.f49272a.mo22340b(view, accessibilityEvent);
     }
 
     @Override // android.view.View.AccessibilityDelegate
@@ -55,10 +55,10 @@ public final class C1117o4 extends View.AccessibilityDelegate {
         Object tag3;
         Object obj;
         int i;
-        C1564t4 c1564t4 = new C1564t4(accessibilityNodeInfo);
-        WeakHashMap weakHashMap = mdc.f42107a;
+        C1559t4 c1559t4 = new C1559t4(accessibilityNodeInfo);
+        WeakHashMap weakHashMap = u2f.f74178a;
         if (Build.VERSION.SDK_INT >= 28) {
-            tag = Boolean.valueOf(hdc.m10480c(view));
+            tag = Boolean.valueOf(p2f.m22298c(view));
         } else {
             tag = view.getTag(R.id.tag_screen_reader_focusable);
             if (!Boolean.class.isInstance(tag)) {
@@ -66,9 +66,9 @@ public final class C1117o4 extends View.AccessibilityDelegate {
             }
         }
         Boolean bool = (Boolean) tag;
-        c1564t4.m25500n(bool != null && bool.booleanValue());
+        c1559t4.m27558n(bool != null && bool.booleanValue());
         if (Build.VERSION.SDK_INT >= 28) {
-            tag2 = Boolean.valueOf(hdc.m10479b(view));
+            tag2 = Boolean.valueOf(p2f.m22297b(view));
         } else {
             tag2 = view.getTag(R.id.tag_accessibility_heading);
             if (!Boolean.class.isInstance(tag2)) {
@@ -76,30 +76,30 @@ public final class C1117o4 extends View.AccessibilityDelegate {
             }
         }
         Boolean bool2 = (Boolean) tag2;
-        c1564t4.m25497k(bool2 != null && bool2.booleanValue());
+        c1559t4.m27555k(bool2 != null && bool2.booleanValue());
         int i2 = Build.VERSION.SDK_INT;
         if (i2 >= 28) {
-            tag3 = hdc.m10478a(view);
+            tag3 = p2f.m22296a(view);
         } else {
             tag3 = view.getTag(R.id.tag_accessibility_pane_title);
             if (!CharSequence.class.isInstance(tag3)) {
                 tag3 = null;
             }
         }
-        c1564t4.m25499m((CharSequence) tag3);
+        c1559t4.m27557m((CharSequence) tag3);
         if (i2 >= 30) {
-            obj = jdc.m13172b(view);
+            obj = r2f.m25271b(view);
         } else {
             Object tag4 = view.getTag(R.id.tag_state_description);
             obj = CharSequence.class.isInstance(tag4) ? tag4 : null;
         }
         CharSequence charSequence = (CharSequence) obj;
         if (i2 >= 30) {
-            pga.m21824v(accessibilityNodeInfo, charSequence);
+            uga.m29103w(accessibilityNodeInfo, charSequence);
         } else {
             accessibilityNodeInfo.getExtras().putCharSequence("androidx.view.accessibility.AccessibilityNodeInfoCompat.STATE_DESCRIPTION_KEY", charSequence);
         }
-        this.f47754a.mo13742c(view, c1564t4);
+        this.f49272a.mo4427c(view, c1559t4);
         CharSequence text = accessibilityNodeInfo.getText();
         if (i2 < 26) {
             accessibilityNodeInfo.getExtras().remove("androidx.view.accessibility.AccessibilityNodeInfoCompat.SPANS_START_KEY");
@@ -131,8 +131,8 @@ public final class C1117o4 extends View.AccessibilityDelegate {
                     int i6 = 0;
                     while (true) {
                         if (i6 >= sparseArray2.size()) {
-                            i = C1564t4.f69307c;
-                            C1564t4.f69307c = i + 1;
+                            i = C1559t4.f71124c;
+                            C1559t4.f71124c = i + 1;
                             break;
                         } else {
                             if (clickableSpan.equals((ClickableSpan) ((WeakReference) sparseArray2.valueAt(i6)).get())) {
@@ -145,10 +145,10 @@ public final class C1117o4 extends View.AccessibilityDelegate {
                     sparseArray2.put(i, new WeakReference(clickableSpanArr[i5]));
                     ClickableSpan clickableSpan2 = clickableSpanArr[i5];
                     Spanned spanned = (Spanned) text;
-                    c1564t4.m25490c("androidx.view.accessibility.AccessibilityNodeInfoCompat.SPANS_START_KEY").add(Integer.valueOf(spanned.getSpanStart(clickableSpan2)));
-                    c1564t4.m25490c("androidx.view.accessibility.AccessibilityNodeInfoCompat.SPANS_END_KEY").add(Integer.valueOf(spanned.getSpanEnd(clickableSpan2)));
-                    c1564t4.m25490c("androidx.view.accessibility.AccessibilityNodeInfoCompat.SPANS_FLAGS_KEY").add(Integer.valueOf(spanned.getSpanFlags(clickableSpan2)));
-                    c1564t4.m25490c("androidx.view.accessibility.AccessibilityNodeInfoCompat.SPANS_ID_KEY").add(Integer.valueOf(i));
+                    c1559t4.m27548c("androidx.view.accessibility.AccessibilityNodeInfoCompat.SPANS_START_KEY").add(Integer.valueOf(spanned.getSpanStart(clickableSpan2)));
+                    c1559t4.m27548c("androidx.view.accessibility.AccessibilityNodeInfoCompat.SPANS_END_KEY").add(Integer.valueOf(spanned.getSpanEnd(clickableSpan2)));
+                    c1559t4.m27548c("androidx.view.accessibility.AccessibilityNodeInfoCompat.SPANS_FLAGS_KEY").add(Integer.valueOf(spanned.getSpanFlags(clickableSpan2)));
+                    c1559t4.m27548c("androidx.view.accessibility.AccessibilityNodeInfoCompat.SPANS_ID_KEY").add(Integer.valueOf(i));
                 }
             }
         }
@@ -157,32 +157,32 @@ public final class C1117o4 extends View.AccessibilityDelegate {
             list = Collections.EMPTY_LIST;
         }
         for (int i7 = 0; i7 < list.size(); i7++) {
-            c1564t4.m25489b((C1451q4) list.get(i7));
+            c1559t4.m27547b((C1446q4) list.get(i7));
         }
     }
 
     @Override // android.view.View.AccessibilityDelegate
     public final void onPopulateAccessibilityEvent(View view, AccessibilityEvent accessibilityEvent) {
-        this.f47754a.f56079a.onPopulateAccessibilityEvent(view, accessibilityEvent);
+        this.f49272a.f57913a.onPopulateAccessibilityEvent(view, accessibilityEvent);
     }
 
     @Override // android.view.View.AccessibilityDelegate
     public final boolean onRequestSendAccessibilityEvent(ViewGroup viewGroup, View view, AccessibilityEvent accessibilityEvent) {
-        return this.f47754a.f56079a.onRequestSendAccessibilityEvent(viewGroup, view, accessibilityEvent);
+        return this.f49272a.f57913a.onRequestSendAccessibilityEvent(viewGroup, view, accessibilityEvent);
     }
 
     @Override // android.view.View.AccessibilityDelegate
     public final boolean performAccessibilityAction(View view, int i, Bundle bundle) {
-        return this.f47754a.mo13743d(view, i, bundle);
+        return this.f49272a.mo22341d(view, i, bundle);
     }
 
     @Override // android.view.View.AccessibilityDelegate
     public final void sendAccessibilityEvent(View view, int i) {
-        this.f47754a.f56079a.sendAccessibilityEvent(view, i);
+        this.f49272a.f57913a.sendAccessibilityEvent(view, i);
     }
 
     @Override // android.view.View.AccessibilityDelegate
     public final void sendAccessibilityEventUnchecked(View view, AccessibilityEvent accessibilityEvent) {
-        this.f47754a.f56079a.sendAccessibilityEventUnchecked(view, accessibilityEvent);
+        this.f49272a.f57913a.sendAccessibilityEventUnchecked(view, accessibilityEvent);
     }
 }

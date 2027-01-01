@@ -1,177 +1,203 @@
-.class public final Lf00;
-.super Lb6;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lf00;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
-.field public final synthetic a:Lorg/telegram/tgnet/tl/TL_stars$StarGift;
+.field public final synthetic a:B
 
-.field public final synthetic b:Landroid/content/Context;
-
-.field public final synthetic c:Lckb;
+.field public final synthetic b:Lq00;
 
 
 # direct methods
-.method public constructor <init>(Lckb;Landroid/content/Context;Lorg/telegram/tgnet/tl/TL_stars$StarGift;)V
+.method public synthetic constructor <init>(Lq00;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p2, p0, Lf00;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lf00;->b:Lq00;
+
     .line 4
-    iput-object p3, p0, Lf00;->a:Lorg/telegram/tgnet/tl/TL_stars$StarGift;
-
     .line 5
-    .line 6
-    iput-object p2, p0, Lf00;->b:Landroid/content/Context;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    iput-object p1, p0, Lf00;->c:Lckb;
-
-    .line 9
-    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final b(I)V
-    .locals 4
+.method public final onClick(Landroid/view/View;)V
+    .locals 2
 
     .line 1
-    iget-object v0, p0, Lf00;->b:Landroid/content/Context;
+    iget-byte p1, p0, Lf00;->a:B
 
     .line 2
     .line 3
-    iget-object v1, p0, Lf00;->a:Lorg/telegram/tgnet/tl/TL_stars$StarGift;
+    iget-object p0, p0, Lf00;->b:Lq00;
 
     .line 4
     .line 5
-    const/4 v2, 0x3
+    packed-switch p1, :pswitch_data_0
 
     .line 6
-    if-eq p1, v2, :cond_1
-
     .line 7
     .line 8
-    const/4 v3, 0x2
+    iget-object p1, p0, Lq00;->W1:Lk00;
 
     .line 9
-    if-eq p1, v3, :cond_1
-
     .line 10
-    .line 11
-    const/4 v2, 0x4
+    iget-object p0, p0, Lq00;->f2:Lmt4;
 
+    .line 11
     .line 12
-    if-ne p1, v2, :cond_0
+    invoke-virtual {p0}, Lmt4;->e()J
 
     .line 13
     .line 14
-    iget-object p0, p0, Lf00;->c:Lckb;
-
     .line 15
+    move-result-wide v0
+
     .line 16
-    invoke-static {p0, v0, v1}, Lg00;->W0(Lckb;Landroid/content/Context;Lorg/telegram/tgnet/tl/TL_stars$StarGift;)V
+    long-to-int p0, v0
 
     .line 17
+    invoke-virtual {p1, p0}, Lywa;->setValueAnimated(I)V
+
     .line 18
     .line 19
-    :cond_0
+    .line 20
     return-void
 
-    .line 20
-    :cond_1
-    new-instance p0, Ljava/lang/StringBuilder;
-
     .line 21
-    .line 22
-    invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
+    :pswitch_0
+    iget-object p1, p0, Lq00;->W1:Lk00;
 
+    .line 22
     .line 23
+    invoke-virtual {p1}, Lywa;->getValue()I
+
     .line 24
     .line 25
-    sget v3, Le7c;->t0:I
-
     .line 26
+    move-result p1
+
     .line 27
-    invoke-static {v3}, Ld97;->s1(I)Ld97;
+    iget-object v0, p0, Lq00;->f2:Lmt4;
 
     .line 28
     .line 29
+    invoke-virtual {v0}, Lmt4;->e()J
+
     .line 30
-    move-result-object v3
-
     .line 31
-    iget-object v3, v3, Ld97;->P2:Ljava/lang/String;
-
     .line 32
+    move-result-wide v0
+
     .line 33
-    invoke-virtual {p0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    long-to-int v0, v0
 
     .line 34
+    if-ge p1, v0, :cond_0
+
     .line 35
     .line 36
-    const-string v3, "/auction/"
+    iget-object p1, p0, Lq00;->U1:Lrb;
 
     .line 37
     .line 38
-    invoke-virtual {p0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1}, Lgm;->E3(Landroid/view/View;)V
 
     .line 39
     .line 40
     .line 41
-    iget-object v1, v1, Lorg/telegram/tgnet/tl/TL_stars$StarGift;->auction_slug:Ljava/lang/String;
+    iget-object p1, p0, Lbv0;->c:Lsu0;
 
     .line 42
     .line 43
-    invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iget-object p0, p0, Lbv0;->K0:Ls7e;
 
     .line 44
     .line 45
-    .line 46
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    new-instance v1, Lq01;
 
+    .line 46
     .line 47
+    invoke-direct {v1, p1, p0}, Lq01;-><init>(Landroid/widget/FrameLayout;Ls7e;)V
+
     .line 48
     .line 49
-    move-result-object p0
-
     .line 50
-    if-ne p1, v2, :cond_2
+    const/4 p0, 0x0
 
     .line 51
-    .line 52
-    invoke-static {p0}, Lnl;->g(Ljava/lang/CharSequence;)Z
+    new-array p0, p0, [Ljava/lang/Object;
 
+    .line 52
     .line 53
+    const-string p1, "Gift2AuctionMinimumBidIncreased"
+
     .line 54
     .line 55
-    return-void
+    invoke-static {v0, p1, p0}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 56
-    :cond_2
-    const/4 p1, 0x0
-
     .line 57
-    const/4 v1, 0x0
-
     .line 58
-    invoke-static {v0, p1, p0, v1, p0}, Lsaa;->B0(Landroid/content/Context;Lw07;Ljava/lang/String;ZLjava/lang/String;)Lsaa;
-
-    .line 59
-    .line 60
-    .line 61
     move-result-object p0
 
-    .line 62
-    invoke-virtual {p0}, Llu0;->show()V
+    .line 59
+    const/16 p1, 0x24
 
+    .line 60
+    .line 61
+    const v0, 0x7f0e0093
+
+    .line 62
     .line 63
     .line 64
+    invoke-static {p0, v1, v0, p1}, Lhx;->v(Ljava/lang/String;Lq01;II)V
+
     .line 65
+    .line 66
+    .line 67
+    goto :goto_0
+
+    .line 68
+    :cond_0
+    invoke-virtual {p0, p1}, Lq00;->X0(I)V
+
+    .line 69
+    .line 70
+    .line 71
+    :goto_0
     return-void
+
+    .line 72
+    :pswitch_1
+    invoke-virtual {p0}, Lq00;->dismiss()V
+
+    .line 73
+    .line 74
+    .line 75
+    return-void
+
+    .line 76
+    nop
+
+    .line 77
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

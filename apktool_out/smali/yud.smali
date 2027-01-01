@@ -1,132 +1,156 @@
 .class public final Lyud;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Llo7;
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# static fields
-.field public static final a:Lyud;
+# instance fields
+.field public hash:I
 
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 3
+# virtual methods
+.method public final deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+    .locals 1
 
     .line 1
-    new-instance v0, Lyud;
+    const p0, -0x5c775c98
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    if-eq p2, p0, :cond_1
+
     .line 5
     .line 6
-    sput-object v0, Lyud;->a:Lyud;
+    const p0, 0x2ed82995
 
     .line 7
     .line 8
-    new-instance v0, Lyjd;
-
     .line 9
-    .line 10
-    const/4 v1, 0x1
+    if-eq p2, p0, :cond_0
 
+    .line 10
     .line 11
-    invoke-direct {v0, v1}, Lyjd;-><init>(I)V
+    const/4 p0, 0x0
 
     .line 12
+    goto :goto_0
+
     .line 13
+    :cond_0
+    new-instance p0, Lu4d;
+
     .line 14
-    const-class v1, Lxkd;
-
     .line 15
-    .line 16
-    invoke-static {v1, v0}, Leqb;->q(Ljava/lang/Class;Lyjd;)Ljava/util/HashMap;
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
+    .line 16
     .line 17
     .line 18
-    .line 19
-    move-result-object v0
+    new-instance v0, Ljava/util/ArrayList;
 
+    .line 19
     .line 20
-    const/4 v2, 0x2
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
     .line 21
-    invoke-static {v0, v2}, Leqb;->u(Ljava/util/HashMap;I)Lyjd;
-
     .line 22
     .line 23
-    .line 24
-    move-result-object v0
+    iput-object v0, p0, Lu4d;->gifts:Ljava/util/ArrayList;
 
+    .line 24
     .line 25
-    invoke-static {v1, v0}, Leqb;->q(Ljava/lang/Class;Lyjd;)Ljava/util/HashMap;
+    new-instance v0, Ljava/util/ArrayList;
 
     .line 26
     .line 27
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
     .line 28
-    move-result-object v0
-
     .line 29
-    const/4 v2, 0x3
-
     .line 30
-    invoke-static {v0, v2}, Leqb;->u(Ljava/util/HashMap;I)Lyjd;
+    iput-object v0, p0, Lu4d;->chats:Ljava/util/ArrayList;
 
     .line 31
     .line 32
-    .line 33
-    move-result-object v0
+    new-instance v0, Ljava/util/ArrayList;
 
+    .line 33
     .line 34
-    invoke-static {v1, v0}, Leqb;->q(Ljava/lang/Class;Lyjd;)Ljava/util/HashMap;
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
     .line 35
     .line 36
     .line 37
-    move-result-object v0
+    iput-object v0, p0, Lu4d;->users:Ljava/util/ArrayList;
 
     .line 38
-    invoke-static {v0}, Leqb;->x(Ljava/util/HashMap;)V
-
     .line 39
+    goto :goto_0
+
     .line 40
+    :cond_1
+    new-instance p0, Lv4d;
+
     .line 41
-    return-void
+    .line 42
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLObject;-><init>()V
+
+    .line 43
+    .line 44
+    .line 45
+    :goto_0
+    const-string v0, "payments.StarGifts"
+
+    .line 46
+    .line 47
+    invoke-static {v0, p0, p1, p2, p3}, Lorg/telegram/tgnet/TLObject;->TLdeserialize(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+
+    .line 48
+    .line 49
+    .line 50
+    move-result-object p0
+
+    .line 51
+    check-cast p0, Lt4d;
+
+    .line 52
+    .line 53
+    return-object p0
 .end method
 
-
-# virtual methods
-.method public final synthetic a(Ljava/lang/Object;Ljava/lang/Object;)V
+.method public final getName()Ljava/lang/String;
     .locals 0
 
     .line 1
-    if-nez p1, :cond_0
+    const-string p0, "payments.getStarGifts"
 
     .line 2
     .line 3
-    check-cast p2, Lmo7;
+    return-object p0
+.end method
 
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, -0x3ba9ca70
+
+    .line 2
+    .line 3
     .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
     .line 5
-    const/4 p0, 0x0
-
     .line 6
-    throw p0
-
     .line 7
-    :cond_0
-    new-instance p0, Ljava/lang/ClassCastException;
+    iget p0, p0, Lyud;->hash:I
 
     .line 8
     .line 9
-    invoke-direct {p0}, Ljava/lang/ClassCastException;-><init>()V
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
     .line 10
     .line 11
     .line 12
-    throw p0
+    return-void
 .end method

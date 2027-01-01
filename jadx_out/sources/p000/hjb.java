@@ -1,24 +1,24 @@
 package p000;
 
-import org.telegram.messenger.voip.OrientationHelper;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class hjb extends OrientationHelper {
-
-    /* renamed from: a */
-    public final /* synthetic */ jjb f27237a;
-
-    public hjb(jjb jjbVar) {
-        this.f27237a = jjbVar;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class hjb extends ejb {
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "channelParticipantsContacts";
     }
 
-    @Override // org.telegram.messenger.voip.OrientationHelper
-    public final void onOrientationUpdate(int i) {
-        jjb jjbVar = this.f27237a;
-        if (jjbVar.f34362x) {
-            return;
-        }
-        jjbVar.m13382f();
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.f15586q = inputSerializedData.readString(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1150621555);
+        outputSerializedData.writeString(this.f15586q);
     }
 }

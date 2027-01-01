@@ -1,55 +1,55 @@
 package p000;
 
-import android.os.Bundle;
-import android.os.Parcel;
-import android.os.Parcelable;
-import android.util.ArrayMap;
-import android.util.Log;
-import java.util.ArrayDeque;
+import android.content.Context;
+import android.graphics.Typeface;
+import android.widget.LinearLayout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class e01 implements Parcelable {
-    public static final Parcelable.Creator<e01> CREATOR = new d01(0);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class e01 extends fz0 {
 
     /* renamed from: a */
-    public final Bundle f14086a;
+    public final mc0 f13816a;
 
-    public e01(Object obj) {
-        ArrayMap arrayMap = s01.f65042a;
-        String m24001i = s01.m24001i(obj.getClass());
-        if (Log.isLoggable("CarApp.Bun", 3)) {
-            Log.d("CarApp.Bun", "Bundling ".concat(m24001i));
-        }
-        this.f14086a = s01.m24007o(obj, m24001i, new q01(null, "", new ArrayDeque()));
+    /* renamed from: b */
+    public final c56 f13817b;
+
+    /* renamed from: c */
+    public final c56 f13818c;
+
+    public e01(Context context, s7e s7eVar) {
+        super(context, s7eVar);
+        int i = w7e.f81933qj;
+        getThemedColor(i);
+        setBackground(getThemedColor(w7e.f81885oj));
+        mc0 mc0Var = new mc0(context);
+        this.f13816a = mc0Var;
+        addView(mc0Var, zch.m33993i(32.0f, 32.0f, 8388627, 12.0f, 0.0f, 12.0f, 0.0f));
+        getThemedColor(i);
+        int i2 = w7e.f81909pj;
+        getThemedColor(i2);
+        LinearLayout linearLayout = new LinearLayout(context);
+        linearLayout.setOrientation(1);
+        addView(linearLayout, zch.m33993i(-2.0f, -2.0f, 8388627, 52.0f, 8.0f, 8.0f, 8.0f));
+        c56 c56Var = new c56(context, null);
+        this.f13817b = c56Var;
+        c56Var.setPadding(AbstractC0361gm.m8796M(4.0f), 0, AbstractC0361gm.m8796M(4.0f), 0);
+        z8e.m33887W(c56Var, i, s7eVar);
+        c56Var.setTextSize(1, 14.0f);
+        c56Var.setTypeface(AbstractC0361gm.m8940o());
+        linearLayout.addView(c56Var);
+        c56 c56Var2 = new c56(context, null);
+        this.f13818c = c56Var2;
+        c56Var2.setPadding(AbstractC0361gm.m8796M(4.0f), 0, AbstractC0361gm.m8796M(4.0f), 0);
+        z8e.m33887W(c56Var2, i, s7eVar);
+        z8e.m33870F(c56Var2, i2, s7eVar);
+        c56Var2.setTypeface(Typeface.SANS_SERIF);
+        c56Var2.setTextSize(1, 13.0f);
+        linearLayout.addView(c56Var2);
     }
 
-    /* renamed from: a */
-    public final Object m6056a() {
-        ArrayMap arrayMap = s01.f65042a;
-        boolean isLoggable = Log.isLoggable("CarApp.Bun", 3);
-        Bundle bundle = this.f14086a;
-        if (isLoggable) {
-            String str = (String) s01.f65043b.get(Integer.valueOf(bundle.getInt("tag_class_type")));
-            if (str == null) {
-                str = "unknown";
-            }
-            Log.d("CarApp.Bun", "Unbundling ".concat(str));
-        }
-        return s01.m23998f(bundle, new q01(null, "", new ArrayDeque()));
-    }
-
-    @Override // android.os.Parcelable
-    public final int describeContents() {
-        return 0;
-    }
-
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        parcel.writeBundle(this.f14086a);
-    }
-
-    public e01(Bundle bundle) {
-        this.f14086a = bundle;
+    @Override // p000.oz0
+    public CharSequence getAccessibilityText() {
+        return ((Object) this.f13817b.getText()) + ".\n" + ((Object) this.f13818c.getText());
     }
 }

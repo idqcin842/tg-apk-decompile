@@ -1,33 +1,27 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class fnc implements Runnable {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLRPC;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f19226a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class fnc extends rhc {
+    public TLRPC.TL_theme theme;
 
-    /* renamed from: b */
-    public final /* synthetic */ inc f19227b;
-
-    public /* synthetic */ fnc(inc incVar, byte b) {
-        this.f19226a = b;
-        this.f19227b = incVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateTheme";
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f19226a;
-        inc incVar = this.f19227b;
-        switch (b) {
-            case 0:
-                incVar.performClick();
-                break;
-            default:
-                incVar.f30594h.invalidate();
-                incVar.f30601n.invalidate();
-                incVar.f30589e.invalidate();
-                break;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.theme = TLRPC.Theme.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-2112423005);
+        this.theme.serializeToStream(outputSerializedData);
     }
 }

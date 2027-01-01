@@ -1,15 +1,15 @@
 package org.webrtc;
 
 import org.webrtc.NativeLifecycleLock;
-import p000.jn3;
-import p000.t53;
+import p000.wo3;
+import p000.y53;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 public class DtmfSender {
     private final NativeLifecycleLock lifecycleLock;
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     interface Natives {
         boolean canInsertDtmf(long j);
 
@@ -52,26 +52,26 @@ public class DtmfSender {
     }
 
     public boolean canInsertDtmf() {
-        return ((Boolean) this.lifecycleLock.call(new t53((byte) 16))).booleanValue();
+        return ((Boolean) this.lifecycleLock.call(new y53((byte) 21))).booleanValue();
     }
 
     public void dispose() {
-        this.lifecycleLock.dispose(new t53((byte) 19));
+        this.lifecycleLock.dispose(new y53((byte) 24));
     }
 
     public int duration() {
-        return ((Integer) this.lifecycleLock.call(new t53((byte) 18))).intValue();
+        return ((Integer) this.lifecycleLock.call(new y53((byte) 23))).intValue();
     }
 
     public boolean insertDtmf(String str, int i, int i2) {
-        return ((Boolean) this.lifecycleLock.call((NativeLifecycleLock.NativePointerCallable) new jn3(i, i2, str))).booleanValue();
+        return ((Boolean) this.lifecycleLock.call((NativeLifecycleLock.NativePointerCallable) new wo3(i, i2, str))).booleanValue();
     }
 
     public int interToneGap() {
-        return ((Integer) this.lifecycleLock.call(new t53((byte) 20))).intValue();
+        return ((Integer) this.lifecycleLock.call(new y53((byte) 25))).intValue();
     }
 
     public String tones() {
-        return (String) this.lifecycleLock.call(new t53((byte) 17));
+        return (String) this.lifecycleLock.call(new y53((byte) 22));
     }
 }

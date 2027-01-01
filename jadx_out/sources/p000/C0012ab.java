@@ -1,145 +1,127 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffColorFilter;
 import android.text.TextUtils;
-import android.view.View;
-import android.widget.FrameLayout;
-import android.widget.ImageView;
-import android.widget.LinearLayout;
-import android.widget.TextView;
-import java.util.HashSet;
-import org.telegram.messenger.web.R;
-import org.telegram.tgnet.TLObject;
+import java.util.ArrayList;
+import org.telegram.tgnet.ConnectionsManager;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: ab */
 /* loaded from: classes2.dex */
-public final class C0012ab extends FrameLayout implements zjb {
-
-    /* renamed from: a */
-    public final ckb f889a;
+public final class C0012ab implements tm7 {
 
     /* renamed from: b */
-    public final qb0 f890b;
+    public final int f1068b;
 
     /* renamed from: c */
-    public final LinearLayout f891c;
+    public final Runnable f1069c;
 
     /* renamed from: d */
-    public final FrameLayout.LayoutParams f892d;
-
-    /* renamed from: e */
-    public final TextView f893e;
+    public final String f1070d;
 
     /* renamed from: f */
-    public final TextView f894f;
+    public boolean f1072f;
 
     /* renamed from: h */
-    public final TextView f895h;
+    public boolean f1073h;
 
     /* renamed from: n */
-    public final ImageView f896n;
+    public boolean f1074n;
 
-    /* renamed from: r */
-    public final C1718xa f897r;
+    /* renamed from: a */
+    public final ArrayList f1067a = new ArrayList();
 
-    /* renamed from: s */
-    public int f898s;
+    /* renamed from: e */
+    public final int f1071e = ConnectionsManager.generateClassGuid();
 
-    /* renamed from: w */
-    public final Paint f899w;
-
-    /* renamed from: x */
-    public boolean f900x;
-
-    public C0012ab(Context context, ckb ckbVar) {
-        super(context);
-        this.f899w = new Paint(1);
-        this.f889a = ckbVar;
-        cte.m4608b(this, 0.03f, 1.25f);
-        qb0 qb0Var = new qb0(context);
-        this.f890b = qb0Var;
-        qb0Var.setRoundRadius(AbstractC1097nl.m16645M(6.0f));
-        addView(qb0Var, ame.m1237d(32, 32.0f, 19, 10.0f, 8.0f, 8.0f, 8.0f));
-        LinearLayout linearLayout = new LinearLayout(context);
-        this.f891c = linearLayout;
-        linearLayout.setOrientation(1);
-        TextView textView = new TextView(context);
-        this.f893e = textView;
-        textView.setTextSize(1, 16.0f);
-        textView.setMaxLines(1);
-        TextUtils.TruncateAt truncateAt = TextUtils.TruncateAt.END;
-        textView.setEllipsize(truncateAt);
-        linearLayout.addView(textView, ame.m1251r(-1, -2, 51));
-        TextView textView2 = new TextView(context);
-        this.f894f = textView2;
-        textView2.setTextSize(1, 13.0f);
-        textView2.setMaxLines(1);
-        textView2.setEllipsize(truncateAt);
-        linearLayout.addView(textView2, ame.m1253t(-1, -2, 51, 0, 3, 0, 0));
-        FrameLayout.LayoutParams m1237d = ame.m1237d(-1, -2.0f, 19, 64.0f, 0.0f, 70.0f, 0.0f);
-        this.f892d = m1237d;
-        addView(linearLayout, m1237d);
-        TextView textView3 = new TextView(context);
-        this.f895h = textView3;
-        textView3.setTextSize(1, 13.0f);
-        textView3.setMaxLines(1);
-        textView3.setEllipsize(truncateAt);
-        textView3.setGravity(5);
-        textView3.setTextAlignment(6);
-        addView(textView3, ame.m1237d(-2, -2.0f, 21, 64.0f, -10.0f, 12.0f, 0.0f));
-        ImageView imageView = new ImageView(context);
-        this.f896n = imageView;
-        imageView.setScaleType(ImageView.ScaleType.CENTER);
-        imageView.setImageResource(R.drawable.attach_arrow_right);
-        addView(imageView, ame.m1237d(32, 32.0f, 21, 8.0f, 8.0f, 8.0f, 8.0f));
-        C1718xa c1718xa = new C1718xa(this, getContext(), ckbVar, (byte) 0);
-        this.f897r = c1718xa;
-        c1718xa.m31488b(-1, gkb.f23741d6, gkb.f23909k7);
-        c1718xa.setDrawUnchecked(false);
-        c1718xa.setDrawBackgroundAsArc(3);
-        addView(c1718xa, ame.m1237d(24, 24.0f, 19, 26.0f, 12.0f, 0.0f, 0.0f));
+    public C0012ab(String str, int i, Runnable runnable) {
+        this.f1068b = i;
+        this.f1070d = str;
+        this.f1069c = runnable;
     }
 
-    @Override // p000.zjb
-    public final void addColorKeys(HashSet hashSet) {
-        hashSet.add(Integer.valueOf(gkb.f23741d6));
-        hashSet.add(Integer.valueOf(gkb.f23207G6));
-    }
-
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        super.onDraw(canvas);
-        if (this.f900x) {
-            canvas.drawRect(AbstractC1097nl.m16645M(59.0f), getHeight() - Math.max(AbstractC1097nl.m16645M(0.66f), 1), getWidth(), getHeight(), this.f899w);
+    /* renamed from: a */
+    public final void m439a() {
+        if (this.f1073h) {
+            return;
+        }
+        this.f1073h = true;
+        int i = this.f1068b;
+        xm7.m32092f(i).m32095b(this, xm7.f86631W);
+        xm7.m32092f(i).m32095b(this, xm7.f86535I1);
+        if (TextUtils.isEmpty(this.f1070d)) {
+            m442d();
         }
     }
 
-    @Override // android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i, int i2) {
-        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(56.0f), TLObject.FLAG_30));
+    /* renamed from: b */
+    public final void m440b(ArrayList arrayList) {
+        int i = 0;
+        while (true) {
+            ArrayList arrayList2 = this.f1067a;
+            if (i >= arrayList2.size()) {
+                return;
+            }
+            if (arrayList.contains(Integer.valueOf(((h27) arrayList2.get(i)).m9922j1()))) {
+                arrayList2.remove(i);
+                i--;
+            }
+            i++;
+        }
     }
 
-    public void setChecked(boolean z) {
-        this.f897r.m31487a(z, true);
+    /* renamed from: c */
+    public final void m441c() {
+        if (this.f1073h) {
+            this.f1073h = false;
+            int i = this.f1068b;
+            xm7.m32092f(i).m32104n(this, xm7.f86631W);
+            xm7.m32092f(i).m32104n(this, xm7.f86535I1);
+            ConnectionsManager.getInstance(i).cancelRequestsForGuid(this.f1071e);
+            this.f1074n = false;
+        }
     }
 
-    @Override // p000.zjb
-    public final void updateColors() {
-        int i = gkb.f23741d6;
-        ckb ckbVar = this.f889a;
-        int m9653w0 = gkb.m9653w0(i, ckbVar);
-        int m9653w02 = gkb.m9653w0(gkb.f23207G6, ckbVar);
-        this.f898s = m9653w02;
-        this.f893e.setTextColor(m9653w02);
-        this.f894f.setTextColor(gkb.m9649v(m9653w0, gkb.m9639r1(0.55f, m9653w02)));
-        this.f895h.setTextColor(gkb.m9639r1(0.55f, m9653w02));
-        this.f896n.setColorFilter(new PorterDuffColorFilter(gkb.m9639r1(0.6f, m9653w02), PorterDuff.Mode.SRC_IN));
-        this.f899w.setColor(gkb.m9639r1(0.1f, m9653w02));
-        this.f890b.invalidate();
+    /* renamed from: d */
+    public final void m442d() {
+        ArrayList arrayList;
+        if (this.f1074n || this.f1072f) {
+            return;
+        }
+        this.f1074n = true;
+        int i = this.f1068b;
+        long m27344e = sue.m27337h(i).m27344e();
+        int i2 = 0;
+        int i3 = Integer.MAX_VALUE;
+        while (true) {
+            arrayList = this.f1067a;
+            if (i2 >= arrayList.size()) {
+                break;
+            }
+            i3 = Math.min(i3, ((h27) arrayList.get(i2)).m9922j1());
+            i2++;
+        }
+        dq6 m5214e0 = dq6.m5214e0(i);
+        int i4 = arrayList.isEmpty() ? 30 : 50;
+        if (i3 == Integer.MAX_VALUE) {
+            i3 = 0;
+        }
+        m5214e0.m5280R0(m27344e, i4, i3, 0, 3, 0L, 1, this.f1071e, 0, null, this.f1070d);
+    }
+
+    @Override // p000.tm7
+    public final void didReceivedNotification(int i, int i2, Object... objArr) {
+        int i3 = xm7.f86631W;
+        ArrayList arrayList = this.f1067a;
+        if (i != i3) {
+            if (i == xm7.f86535I1) {
+                arrayList.add(0, (h27) objArr[0]);
+            }
+        } else if (((Integer) objArr[3]).intValue() == this.f1071e) {
+            this.f1074n = false;
+            ArrayList arrayList2 = (ArrayList) objArr[2];
+            this.f1072f = ((Boolean) objArr[5]).booleanValue();
+            arrayList.addAll(arrayList2);
+            this.f1069c.run();
+        }
     }
 }

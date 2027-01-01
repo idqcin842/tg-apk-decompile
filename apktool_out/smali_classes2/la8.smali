@@ -1,70 +1,125 @@
-.class public final Lla8;
+.class public final synthetic Lla8;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
-
-# static fields
-.field public static final e:Lla8;
+# interfaces
+.implements Ltwe;
 
 
 # instance fields
-.field public a:S
+.field public final synthetic a:B
 
-.field public b:Landroid/view/animation/DecelerateInterpolator;
+.field public final synthetic b:Lqa8;
 
-.field public c:Z
-
-.field public d:Z
+.field public final synthetic c:Z
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public synthetic constructor <init>(Lqa8;ZB)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lla8;
+    iput-byte p3, p0, Lla8;->a:B
 
     .line 2
     .line 3
-    invoke-direct {v0}, Lla8;-><init>()V
+    iput-object p1, p0, Lla8;->b:Lqa8;
 
     .line 4
     .line 5
-    .line 6
-    sput-object v0, Lla8;->e:Lla8;
+    iput-boolean p2, p0, Lla8;->c:Z
 
+    .line 6
     .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
-.method public constructor <init>()V
-    .locals 1
+
+# virtual methods
+.method public final a(Ljava/lang/Object;)V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iget-byte v0, p0, Lla8;->a:B
 
     .line 2
     .line 3
+    iget-boolean v1, p0, Lla8;->c:Z
+
     .line 4
-    const/16 v0, 0xc8
-
     .line 5
+    iget-object p0, p0, Lla8;->b:Lqa8;
+
     .line 6
-    iput-short v0, p0, Lla8;->a:S
-
     .line 7
-    .line 8
-    const/4 v0, 0x1
+    check-cast p1, Landroid/net/Uri;
 
+    .line 8
     .line 9
-    iput-boolean v0, p0, Lla8;->c:Z
+    packed-switch v0, :pswitch_data_0
 
     .line 10
     .line 11
-    iput-boolean v0, p0, Lla8;->d:Z
-
     .line 12
+    iget-object p0, p0, Lqa8;->b:Lorg/telegram/ui/PhotoViewer;
+
     .line 13
+    .line 14
+    iget-object p0, p0, Lorg/telegram/ui/PhotoViewer;->i0:Llc8;
+
+    .line 15
+    .line 16
+    invoke-static {p0, v1}, Lq01;->F(Landroid/widget/FrameLayout;Z)Lj01;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object p0
+
+    .line 20
+    invoke-virtual {p0}, Lj01;->j()Lj01;
+
+    .line 21
+    .line 22
+    .line 23
     return-void
+
+    .line 24
+    :pswitch_0
+    iget-object p0, p0, Lqa8;->b:Lorg/telegram/ui/PhotoViewer;
+
+    .line 25
+    .line 26
+    iget-object p0, p0, Lorg/telegram/ui/PhotoViewer;->i0:Llc8;
+
+    .line 27
+    .line 28
+    invoke-static {p0, v1}, Lq01;->F(Landroid/widget/FrameLayout;Z)Lj01;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object p0
+
+    .line 32
+    invoke-virtual {p0}, Lj01;->j()Lj01;
+
+    .line 33
+    .line 34
+    .line 35
+    return-void
+
+    .line 36
+    nop
+
+    .line 37
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

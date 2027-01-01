@@ -1,70 +1,135 @@
 package p000;
 
-import java.util.Map;
+import android.os.Bundle;
+import android.view.View;
+import android.view.accessibility.AccessibilityEvent;
+import android.view.accessibility.AccessibilityNodeInfo;
+import androidx.recyclerview.widget.RecyclerView;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class p69 extends nl5 {
+public final class p69 extends C1409p4 {
 
     /* renamed from: d */
-    public final transient fl5 f56339d;
+    public final /* synthetic */ byte f58204d = 1;
 
     /* renamed from: e */
-    public final transient Object[] f56340e;
+    public final Object f58205e;
 
-    /* renamed from: f */
-    public final transient boolean f56341f;
-
-    /* renamed from: h */
-    public final transient int f56342h;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public p69(fl5 fl5Var, Object[] objArr, int i, int i2) {
-        this.f56339d = fl5Var;
-        this.f56340e = objArr;
-        this.f56341f = i;
-        this.f56342h = i2;
+    public p69(q69 q69Var) {
+        this.f58205e = q69Var;
     }
 
-    @Override // p000.vk5, java.util.AbstractCollection, java.util.Collection, java.util.List
-    public final boolean contains(Object obj) {
-        if (obj instanceof Map.Entry) {
-            Map.Entry entry = (Map.Entry) obj;
-            Object key = entry.getKey();
-            Object value = entry.getValue();
-            if (value != null && value.equals(this.f56339d.get(key))) {
-                return true;
-            }
+    /* JADX WARN: Code restructure failed: missing block: B:9:0x0022, code lost:
+    
+        if (r1.mo6384b() <= 1) goto L10;
+     */
+    @Override // p000.C1409p4
+    /* renamed from: b */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final void mo22340b(View view, AccessibilityEvent accessibilityEvent) {
+        boolean z;
+        qu7 qu7Var;
+        switch (this.f58204d) {
+            case 1:
+                q3f q3fVar = (q3f) this.f58205e;
+                super.mo22340b(view, accessibilityEvent);
+                accessibilityEvent.setClassName(q3f.class.getName());
+                qu7 qu7Var2 = q3fVar.f61848e;
+                if (qu7Var2 != null) {
+                    z = true;
+                    break;
+                }
+                z = false;
+                accessibilityEvent.setScrollable(z);
+                if (accessibilityEvent.getEventType() == 4096 && (qu7Var = q3fVar.f61848e) != null) {
+                    accessibilityEvent.setItemCount(qu7Var.mo6384b());
+                    accessibilityEvent.setFromIndex(q3fVar.f61850f);
+                    accessibilityEvent.setToIndex(q3fVar.f61850f);
+                    break;
+                }
+                break;
+            default:
+                super.mo22340b(view, accessibilityEvent);
+                break;
+        }
+    }
+
+    @Override // p000.C1409p4
+    /* renamed from: c */
+    public final void mo4427c(View view, C1559t4 c1559t4) {
+        byte b = this.f58204d;
+        Object obj = this.f58205e;
+        View.AccessibilityDelegate accessibilityDelegate = this.f57913a;
+        switch (b) {
+            case 0:
+                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, c1559t4.f71125a);
+                q69 q69Var = (q69) obj;
+                boolean m24455e = q69Var.m24455e();
+                RecyclerView recyclerView = q69Var.f62050d;
+                if (!m24455e && recyclerView.getLayoutManager() != null) {
+                    recyclerView.getLayoutManager().m33782T(view, c1559t4);
+                    break;
+                }
+                break;
+            default:
+                AccessibilityNodeInfo accessibilityNodeInfo = c1559t4.f71125a;
+                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo);
+                c1559t4.m27553i(q3f.class.getName());
+                q3f q3fVar = (q3f) obj;
+                qu7 qu7Var = q3fVar.f61848e;
+                accessibilityNodeInfo.setScrollable(qu7Var != null && qu7Var.mo6384b() > 1);
+                if (q3fVar.canScrollHorizontally(1)) {
+                    c1559t4.m27546a(TLObject.FLAG_12);
+                }
+                if (q3fVar.canScrollHorizontally(-1)) {
+                    c1559t4.m27546a(TLObject.FLAG_13);
+                    break;
+                }
+                break;
+        }
+    }
+
+    @Override // p000.C1409p4
+    /* renamed from: d */
+    public final boolean mo22341d(View view, int i, Bundle bundle) {
+        byte b = this.f58204d;
+        Object obj = this.f58205e;
+        switch (b) {
+            case 0:
+                q69 q69Var = (q69) obj;
+                if (!super.mo22341d(view, i, bundle)) {
+                    boolean m24455e = q69Var.m24455e();
+                    RecyclerView recyclerView = q69Var.f62050d;
+                    if (!m24455e && recyclerView.getLayoutManager() != null) {
+                        bf2 bf2Var = recyclerView.getLayoutManager().f92427b.f2699b;
+                    }
+                    break;
+                }
+                break;
+            default:
+                q3f q3fVar = (q3f) obj;
+                if (!super.mo22341d(view, i, bundle)) {
+                    if (i == 4096) {
+                        if (q3fVar.canScrollHorizontally(1)) {
+                            q3fVar.setCurrentItem(q3fVar.f61850f + 1);
+                            break;
+                        }
+                    } else if (i == 8192 && q3fVar.canScrollHorizontally(-1)) {
+                        q3fVar.setCurrentItem(q3fVar.f61850f - 1);
+                        break;
+                    }
+                    break;
+                }
+                break;
         }
         return false;
     }
 
-    @Override // p000.vk5
-    /* renamed from: i */
-    public final int mo2960i(int i, Object[] objArr) {
-        return mo2959h().mo2960i(i, objArr);
-    }
-
-    @Override // p000.vk5
-    /* renamed from: m */
-    public final boolean mo1160m() {
-        return true;
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.Set
-    /* renamed from: n */
-    public final z5c iterator() {
-        return mo2959h().listIterator(0);
-    }
-
-    @Override // p000.nl5
-    /* renamed from: r */
-    public final bl5 mo14226r() {
-        return new o69(this);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final int size() {
-        return this.f56342h;
+    public p69(q3f q3fVar) {
+        this.f58205e = q3fVar;
     }
 }

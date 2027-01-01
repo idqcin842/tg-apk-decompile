@@ -1,68 +1,61 @@
 package p000;
 
-import java.util.concurrent.Delayed;
-import java.util.concurrent.Executor;
-import java.util.concurrent.Future;
-import java.util.concurrent.ScheduledFuture;
-import java.util.concurrent.TimeUnit;
+import android.content.Context;
+import android.graphics.Canvas;
+import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class vcf extends g1f implements ScheduledFuture, a46, Future {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class vcf extends C1137oo {
 
-    /* renamed from: b */
-    public final bcf f75768b;
+    /* renamed from: s */
+    public final /* synthetic */ byte f78491s;
 
-    /* renamed from: c */
-    public final ScheduledFuture f75769c;
+    /* renamed from: w */
+    public final /* synthetic */ ycf f78492w;
 
-    public vcf(bcf bcfVar, ScheduledFuture scheduledFuture) {
-        this.f75768b = bcfVar;
-        this.f75769c = scheduledFuture;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ vcf(ycf ycfVar, Context context, byte b) {
+        super(context, false, true, true, true, true);
+        this.f78491s = b;
+        this.f78492w = ycfVar;
     }
 
-    @Override // p000.a46
-    /* renamed from: a */
-    public final void mo382a(Runnable runnable, Executor executor) {
-        this.f75768b.mo382a(runnable, executor);
+    /* renamed from: e */
+    public final /* synthetic */ void m30028e(Canvas canvas) {
+        super.onDraw(canvas);
     }
 
-    @Override // java.util.concurrent.Future
-    public final boolean cancel(boolean z) {
-        boolean cancel = this.f75768b.cancel(z);
-        if (cancel) {
-            this.f75769c.cancel(z);
+    /* renamed from: f */
+    public final /* synthetic */ void m30029f(Canvas canvas) {
+        super.onDraw(canvas);
+    }
+
+    @Override // p000.C1137oo, android.view.View
+    public final void onDraw(Canvas canvas) {
+        byte b = this.f78491s;
+        byte b2 = 25;
+        ycf ycfVar = this.f78492w;
+        switch (b) {
+            case 0:
+                float m17818c = getDrawable().m17818c();
+                float m32822a = ycfVar.m32822a();
+                float min = (((m17818c > 0.0f ? Math.min(1.0f, ycfVar.f89344c0 / m17818c) : 1.0f) - m32822a) * ycfVar.f89342b0) + m32822a;
+                ycfVar.f89341b = min;
+                int save = canvas.save();
+                canvas.scale(min, min, 0.0f, getHeight() / 2.0f);
+                float m15744f = (1.0f - ycfVar.f89342b0) * ycfVar.f89356k0.m15744f(false, ycfVar.f89354i0);
+                C1100no drawable = getDrawable();
+                Objects.requireNonNull(drawable);
+                ycfVar.m32824c(m15744f, new g8e(drawable, b2), new r9f(this, canvas, (byte) 9));
+                canvas.restoreToCount(save);
+                break;
+            default:
+                float m15744f2 = (1.0f - ycfVar.f89342b0) * ycfVar.f89356k0.m15744f(false, ycfVar.f89354i0);
+                C1100no drawable2 = getDrawable();
+                Objects.requireNonNull(drawable2);
+                ycfVar.m32824c(m15744f2, new g8e(drawable2, b2), new r9f(this, canvas, (byte) 10));
+                break;
         }
-        return cancel;
-    }
-
-    @Override // java.lang.Comparable
-    public final /* bridge */ /* synthetic */ int compareTo(Delayed delayed) {
-        return this.f75769c.compareTo(delayed);
-    }
-
-    @Override // java.util.concurrent.Future
-    public final Object get() {
-        return this.f75768b.get();
-    }
-
-    @Override // java.util.concurrent.Delayed
-    public final long getDelay(TimeUnit timeUnit) {
-        return this.f75769c.getDelay(timeUnit);
-    }
-
-    @Override // java.util.concurrent.Future
-    public final boolean isCancelled() {
-        return this.f75768b.f5372a instanceof tbf;
-    }
-
-    @Override // java.util.concurrent.Future
-    public final boolean isDone() {
-        return this.f75768b.isDone();
-    }
-
-    @Override // java.util.concurrent.Future
-    public final Object get(long j, TimeUnit timeUnit) {
-        return this.f75768b.get(j, timeUnit);
     }
 }

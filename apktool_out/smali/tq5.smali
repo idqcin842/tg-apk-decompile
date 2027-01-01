@@ -1,357 +1,267 @@
 .class public final Ltq5;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/animation/Animator$AnimatorListener;
+.super Lsk5;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic E:I
+.field public final b:Ljava/lang/String;
 
-.field public final synthetic F:Lj59;
+.field public final c:Ljava/lang/String;
 
-.field public final synthetic G:Lxq5;
-
-.field public final a:F
-
-.field public final b:F
-
-.field public final c:F
-
-.field public final d:F
-
-.field public final e:Lj59;
-
-.field public final f:B
-
-.field public final h:Landroid/animation/ValueAnimator;
-
-.field public n:Z
-
-.field public r:F
-
-.field public s:F
-
-.field public w:Z
-
-.field public x:Z
-
-.field public y:F
+.field public final d:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(Lxq5;Lj59;IFFFFILj59;)V
-    .locals 0
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-string v0, "----"
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Ltq5;->G:Lxq5;
+    invoke-direct {p0, v0}, Lsk5;-><init>(Ljava/lang/String;)V
 
+    .line 4
     .line 5
     .line 6
-    iput p8, p0, Ltq5;->E:I
+    iput-object p1, p0, Ltq5;->b:Ljava/lang/String;
 
     .line 7
     .line 8
-    iput-object p9, p0, Ltq5;->F:Lj59;
+    iput-object p2, p0, Ltq5;->c:Ljava/lang/String;
 
     .line 9
     .line 10
-    const/4 p1, 0x0
+    iput-object p3, p0, Ltq5;->d:Ljava/lang/String;
 
     .line 11
-    iput-boolean p1, p0, Ltq5;->w:Z
-
     .line 12
-    .line 13
-    iput-boolean p1, p0, Ltq5;->x:Z
-
-    .line 14
-    .line 15
-    iput-byte p3, p0, Ltq5;->f:B
-
-    .line 16
-    .line 17
-    iput-object p2, p0, Ltq5;->e:Lj59;
-
-    .line 18
-    .line 19
-    iput p4, p0, Ltq5;->a:F
-
-    .line 20
-    .line 21
-    iput p5, p0, Ltq5;->b:F
-
-    .line 22
-    .line 23
-    iput p6, p0, Ltq5;->c:F
-
-    .line 24
-    .line 25
-    iput p7, p0, Ltq5;->d:F
-
-    .line 26
-    .line 27
-    const/4 p1, 0x2
-
-    .line 28
-    new-array p1, p1, [F
-
-    .line 29
-    .line 30
-    fill-array-data p1, :array_0
-
-    .line 31
-    .line 32
-    .line 33
-    invoke-static {p1}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
-
-    .line 34
-    .line 35
-    .line 36
-    move-result-object p1
-
-    .line 37
-    iput-object p1, p0, Ltq5;->h:Landroid/animation/ValueAnimator;
-
-    .line 38
-    .line 39
-    new-instance p3, Lpb0;
-
-    .line 40
-    .line 41
-    const/4 p4, 0x7
-
-    .line 42
-    invoke-direct {p3, p0, p4}, Lpb0;-><init>(Ljava/lang/Object;B)V
-
-    .line 43
-    .line 44
-    .line 45
-    invoke-virtual {p1, p3}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
-
-    .line 46
-    .line 47
-    .line 48
-    iget-object p2, p2, Lj59;->a:Landroid/view/View;
-
-    .line 49
-    .line 50
-    invoke-virtual {p1, p2}, Landroid/animation/Animator;->setTarget(Ljava/lang/Object;)V
-
-    .line 51
-    .line 52
-    .line 53
-    invoke-virtual {p1, p0}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
-
-    .line 54
-    .line 55
-    .line 56
-    const/4 p1, 0x0
-
-    .line 57
-    iput p1, p0, Ltq5;->y:F
-
-    .line 58
-    .line 59
     return-void
-
-    .line 60
-    nop
-
-    .line 61
-    :array_0
-    .array-data 4
-        0x0
-        0x3f800000    # 1.0f
-    .end array-data
 .end method
 
 
 # virtual methods
-.method public final a(Landroid/animation/Animator;)V
-    .locals 1
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
 
     .line 1
-    iget-boolean p1, p0, Ltq5;->x:Z
+    if-eq p0, p1, :cond_0
 
     .line 2
     .line 3
-    const/4 v0, 0x1
+    if-eqz p1, :cond_1
 
     .line 4
-    if-nez p1, :cond_0
-
     .line 5
+    const-class v0, Ltq5;
+
     .line 6
-    iget-object p1, p0, Ltq5;->e:Lj59;
-
     .line 7
-    .line 8
-    invoke-virtual {p1, v0}, Lj59;->q(Z)V
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 8
     .line 9
     .line 10
+    move-result-object v1
+
     .line 11
-    :cond_0
-    iput-boolean v0, p0, Ltq5;->x:Z
+    if-ne v0, v1, :cond_1
 
     .line 12
     .line 13
-    return-void
-.end method
+    check-cast p1, Ltq5;
 
-.method public final onAnimationCancel(Landroid/animation/Animator;)V
-    .locals 0
-
-    .line 1
-    const/high16 p1, 0x3f800000    # 1.0f
-
-    .line 2
-    .line 3
-    iput p1, p0, Ltq5;->y:F
-
-    .line 4
-    .line 5
-    return-void
-.end method
-
-.method public final onAnimationEnd(Landroid/animation/Animator;)V
-    .locals 4
-
-    .line 1
-    invoke-virtual {p0, p1}, Ltq5;->a(Landroid/animation/Animator;)V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-boolean p1, p0, Ltq5;->w:Z
-
-    .line 5
-    .line 6
-    if-nez p1, :cond_2
-
-    .line 7
-    .line 8
-    iget p1, p0, Ltq5;->E:I
-
-    .line 9
-    .line 10
-    iget-object v0, p0, Ltq5;->F:Lj59;
-
-    .line 11
-    .line 12
-    iget-object v1, p0, Ltq5;->G:Lxq5;
-
-    .line 13
     .line 14
-    if-gtz p1, :cond_0
+    .line 15
+    iget-object v0, p0, Ltq5;->c:Ljava/lang/String;
 
+    .line 16
+    .line 17
+    iget-object v1, p1, Ltq5;->c:Ljava/lang/String;
+
+    .line 18
+    .line 19
+    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 20
+    .line 21
+    .line 22
+    move-result v0
+
+    .line 23
+    if-eqz v0, :cond_1
+
+    .line 24
+    .line 25
+    iget-object v0, p0, Ltq5;->b:Ljava/lang/String;
+
+    .line 26
+    .line 27
+    iget-object v1, p1, Ltq5;->b:Ljava/lang/String;
+
+    .line 28
+    .line 29
+    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 30
+    .line 31
+    .line 32
+    move-result v0
+
+    .line 33
+    if-eqz v0, :cond_1
+
+    .line 34
+    .line 35
+    iget-object p0, p0, Ltq5;->d:Ljava/lang/String;
+
+    .line 36
+    .line 37
+    iget-object p1, p1, Ltq5;->d:Ljava/lang/String;
+
+    .line 38
+    .line 39
+    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 40
+    .line 41
+    .line 42
+    move-result p0
+
+    .line 43
+    if-eqz p0, :cond_1
+
+    .line 44
+    .line 45
+    :cond_0
+    const/4 p0, 0x1
+
+    .line 46
+    return p0
+
+    .line 47
+    :cond_1
+    const/4 p0, 0x0
+
+    .line 48
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 3
+
+    .line 1
+    const/16 v0, 0x20f
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Ltq5;->b:Ljava/lang/String;
+
+    .line 4
+    .line 5
+    const/16 v2, 0x1f
+
+    .line 6
+    .line 7
+    invoke-static {v0, v2, v1}, Lpp2;->k(IILjava/lang/String;)I
+
+    .line 8
+    .line 9
+    .line 10
+    move-result v0
+
+    .line 11
+    iget-object v1, p0, Ltq5;->c:Ljava/lang/String;
+
+    .line 12
+    .line 13
+    invoke-static {v0, v2, v1}, Lpp2;->k(IILjava/lang/String;)I
+
+    .line 14
     .line 15
     .line 16
-    iget-object p0, v1, Lxq5;->y:Luq5;
+    move-result v0
 
     .line 17
+    iget-object p0, p0, Ltq5;->d:Ljava/lang/String;
+
     .line 18
-    iget-object p1, v1, Lxq5;->I:Landroidx/recyclerview/widget/RecyclerView;
+    .line 19
+    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
+
+    .line 20
+    .line 21
+    .line 22
+    move-result p0
+
+    .line 23
+    add-int/2addr p0, v0
+
+    .line 24
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lsk5;->a:Ljava/lang/String;
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    const-string v1, ": domain="
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    .line 13
+    iget-object v1, p0, Ltq5;->b:Ljava/lang/String;
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    const-string v1, ", description="
 
     .line 19
     .line 20
-    invoke-virtual {p0, p1, v0}, Luq5;->a(Landroidx/recyclerview/widget/RecyclerView;Lj59;)V
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 21
     .line 22
     .line 23
-    goto :goto_0
+    iget-object p0, p0, Ltq5;->c:Ljava/lang/String;
 
     .line 24
-    :cond_0
-    iget-object v2, v1, Lxq5;->a:Ljava/util/ArrayList;
-
     .line 25
-    .line 26
-    iget-object v3, v0, Lj59;->a:Landroid/view/View;
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 26
     .line 27
     .line 28
-    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 29
     .line 30
     .line 31
-    const/4 v2, 0x1
+    move-result-object p0
 
     .line 32
-    iput-boolean v2, p0, Ltq5;->n:Z
-
-    .line 33
-    .line 34
-    if-lez p1, :cond_1
-
-    .line 35
-    .line 36
-    iget-object v2, v1, Lxq5;->I:Landroidx/recyclerview/widget/RecyclerView;
-
-    .line 37
-    .line 38
-    new-instance v3, Lio4;
-
-    .line 39
-    .line 40
-    invoke-direct {v3, v1, p0, p1}, Lio4;-><init>(Lxq5;Ltq5;I)V
-
-    .line 41
-    .line 42
-    .line 43
-    invoke-virtual {v2, v3}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
-
-    .line 44
-    .line 45
-    .line 46
-    :cond_1
-    :goto_0
-    iget-object p0, v1, Lxq5;->N:Landroid/view/View;
-
-    .line 47
-    .line 48
-    iget-object p1, v0, Lj59;->a:Landroid/view/View;
-
-    .line 49
-    .line 50
-    if-ne p0, p1, :cond_2
-
-    .line 51
-    .line 52
-    if-ne p1, p0, :cond_2
-
-    .line 53
-    .line 54
-    const/4 p0, 0x0
-
-    .line 55
-    iput-object p0, v1, Lxq5;->N:Landroid/view/View;
-
-    .line 56
-    .line 57
-    :cond_2
-    return-void
-.end method
-
-.method public final onAnimationRepeat(Landroid/animation/Animator;)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public final onAnimationStart(Landroid/animation/Animator;)V
-    .locals 0
-
-    .line 1
-    return-void
+    return-object p0
 .end method

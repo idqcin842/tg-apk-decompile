@@ -1,47 +1,54 @@
 package p000;
 
-import org.telegram.tgnet.p005tl.TL_stories;
+import android.graphics.Canvas;
+import android.graphics.RectF;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class jb2 implements v8c {
+public final class jb2 extends z29 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f33644a;
+    /* renamed from: q1 */
+    public float f33794q1;
 
-    /* renamed from: b */
-    public final /* synthetic */ zb2 f33645b;
+    /* renamed from: r1 */
+    public long f33795r1;
 
-    public /* synthetic */ jb2(zb2 zb2Var, byte b) {
-        this.f33644a = b;
-        this.f33645b = zb2Var;
+    @Override // android.view.View
+    public final void draw(Canvas canvas) {
+        long min = Math.min(16L, System.currentTimeMillis() - this.f33795r1);
+        this.f33795r1 = System.currentTimeMillis();
+        RectF rectF = AbstractC0361gm.f23037P;
+        rectF.set(0.0f, 0.0f, getWidth(), getHeight());
+        canvas.saveLayerAlpha(rectF, (int) (this.f33794q1 * 255.0f), 31);
+        super.draw(canvas);
+        canvas.restore();
+        if (!isEnabled()) {
+            float f = this.f33794q1;
+            if (f != 0.0f) {
+                this.f33794q1 = tc1.m27713v(min, 150.0f, f, 0.0f);
+                invalidate();
+                if (this.f33794q1 == 0.0f) {
+                    setVisibility(8);
+                    return;
+                }
+                return;
+            }
+        }
+        if (isEnabled()) {
+            float f2 = this.f33794q1;
+            if (f2 != 1.0f) {
+                this.f33794q1 = fk6.m7158B(min, 150.0f, f2, 1.0f);
+                invalidate();
+            }
+        }
     }
 
-    @Override // p000.v8c
-    /* renamed from: a */
-    public final void mo82a(Object obj) {
-        byte b = this.f33644a;
-        zb2 zb2Var = this.f33645b;
-        switch (b) {
-            case 0:
-                zb2Var.f89776U1 = (TL_stories.TL_premium_boostsStatus) obj;
-                zb2Var.f89775T1 = true;
-                zb2Var.m32259P0(true);
-                zb2Var.f89774S1 = false;
-                break;
-            default:
-                xd1 xd1Var = (xd1) obj;
-                if (zb2Var.getContext() != null) {
-                    vr1 vr1Var = zb2Var.f89792q1;
-                    q06 q06Var = new q06(22, zb2Var.f40343a, zb2Var.f40306H0, zb2Var.getContext(), vr1Var);
-                    q06Var.m22377m1(xd1Var);
-                    q06Var.m22376l1(zb2Var.f89776U1, true);
-                    q06Var.m22378n1(zb2Var.f89792q1.mo6991a());
-                    q06Var.f58603H2 = new ib2(zb2Var, (byte) 2);
-                    q06Var.show();
-                    break;
-                }
-                break;
+    @Override // android.view.View
+    public final void setVisibility(int i) {
+        super.setVisibility(i);
+        if (i != 8 || this.f33794q1 == 0.0f) {
+            return;
         }
+        this.f33794q1 = 0.0f;
     }
 }

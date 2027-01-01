@@ -5,46 +5,46 @@ import android.content.Intent;
 import android.os.IBinder;
 import android.os.Parcel;
 import android.os.RemoteException;
-import p000.e8d;
-import p000.ed7;
-import p000.ghd;
-import p000.ha1;
-import p000.jad;
-import p000.k7d;
-import p000.la6;
-import p000.nh5;
-import p000.no7;
-import p000.rbd;
-import p000.sad;
-import p000.vqe;
-import p000.w6a;
-import p000.z8d;
-import p000.z9d;
+import p000.chh;
+import p000.cyf;
+import p000.czf;
+import p000.hxf;
+import p000.lq7;
+import p000.nwf;
+import p000.nzf;
+import p000.o6g;
+import p000.qc6;
+import p000.te7;
+import p000.ua1;
+import p000.v0g;
+import p000.vj5;
+import p000.wzf;
+import p000.x7a;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class ReconnectionService extends Service {
 
     /* renamed from: b */
-    public static final la6 f9516b = new la6("ReconnectionService", null);
+    public static final qc6 f9200b = new qc6("ReconnectionService", null);
 
     /* renamed from: a */
-    public sad f9517a;
+    public wzf f9201a;
 
     @Override // android.app.Service
     public final IBinder onBind(Intent intent) {
-        sad sadVar = this.f9517a;
-        if (sadVar != null) {
+        wzf wzfVar = this.f9201a;
+        if (wzfVar != null) {
             try {
-                jad jadVar = (jad) sadVar;
-                Parcel m24014R = jadVar.m24014R();
-                ghd.m9450c(m24014R, intent);
-                Parcel m24016T = jadVar.m24016T(m24014R, 3);
-                IBinder readStrongBinder = m24016T.readStrongBinder();
-                m24016T.recycle();
+                nzf nzfVar = (nzf) wzfVar;
+                Parcel m30272R = nzfVar.m30272R();
+                o6g.m18348c(m30272R, intent);
+                Parcel m30274T = nzfVar.m30274T(m30272R, 3);
+                IBinder readStrongBinder = m30274T.readStrongBinder();
+                m30274T.recycle();
                 return readStrongBinder;
             } catch (RemoteException e) {
-                f9516b.m14716a(e, "Unable to call %s on %s.", "onBind", sad.class.getSimpleName());
+                f9200b.m24655a(e, "Unable to call %s on %s.", "onBind", wzf.class.getSimpleName());
             }
         }
         return null;
@@ -52,48 +52,48 @@ public class ReconnectionService extends Service {
 
     @Override // android.app.Service
     public final void onCreate() {
-        nh5 nh5Var;
-        nh5 nh5Var2;
-        ha1 m10324c = ha1.m10324c(this);
-        w6a m10327b = m10324c.m10327b();
-        m10327b.getClass();
-        sad sadVar = null;
+        vj5 vj5Var;
+        vj5 vj5Var2;
+        ua1 m28771c = ua1.m28771c(this);
+        x7a m28774b = m28771c.m28774b();
+        m28774b.getClass();
+        wzf wzfVar = null;
         try {
-            rbd rbdVar = m10327b.f79725a;
-            Parcel m24016T = rbdVar.m24016T(rbdVar.m24014R(), 7);
-            nh5Var = no7.m16903T(m24016T.readStrongBinder());
-            m24016T.recycle();
+            v0g v0gVar = m28774b.f85140a;
+            Parcel m30274T = v0gVar.m30274T(v0gVar.m30272R(), 7);
+            vj5Var = lq7.m15847T(m30274T.readStrongBinder());
+            m30274T.recycle();
         } catch (RemoteException e) {
-            w6a.f79724c.m14716a(e, "Unable to call %s on %s.", "getWrappedThis", rbd.class.getSimpleName());
-            nh5Var = null;
+            x7a.f85139c.m24655a(e, "Unable to call %s on %s.", "getWrappedThis", v0g.class.getSimpleName());
+            vj5Var = null;
         }
-        vqe.m27771e("Must be called from the main thread.");
-        k7d k7dVar = m10324c.f26362d;
-        k7dVar.getClass();
+        chh.m3694e("Must be called from the main thread.");
+        nwf nwfVar = m28771c.f74978d;
+        nwfVar.getClass();
         try {
-            z9d z9dVar = k7dVar.f36134a;
-            Parcel m24016T2 = z9dVar.m24016T(z9dVar.m24014R(), 5);
-            nh5Var2 = no7.m16903T(m24016T2.readStrongBinder());
-            m24016T2.recycle();
+            czf czfVar = nwfVar.f48379a;
+            Parcel m30274T2 = czfVar.m30274T(czfVar.m30272R(), 5);
+            vj5Var2 = lq7.m15847T(m30274T2.readStrongBinder());
+            m30274T2.recycle();
         } catch (RemoteException e2) {
-            k7d.f36133b.m14716a(e2, "Unable to call %s on %s.", "getWrappedThis", z9d.class.getSimpleName());
-            nh5Var2 = null;
+            nwf.f48378b.m24655a(e2, "Unable to call %s on %s.", "getWrappedThis", czf.class.getSimpleName());
+            vj5Var2 = null;
         }
-        la6 la6Var = e8d.f14835a;
-        if (nh5Var != null && nh5Var2 != null) {
+        qc6 qc6Var = hxf.f28487a;
+        if (vj5Var != null && vj5Var2 != null) {
             try {
-                sadVar = e8d.m6246b(getApplicationContext()).m32196Y(new no7(this), nh5Var, nh5Var2);
-            } catch (RemoteException | ed7 e3) {
-                e8d.f14835a.m14716a(e3, "Unable to call %s on %s.", "newReconnectionServiceImpl", z8d.class.getSimpleName());
+                wzfVar = hxf.m11252b(getApplicationContext()).m4239Y(new lq7(this), vj5Var, vj5Var2);
+            } catch (RemoteException | te7 e3) {
+                hxf.f28487a.m24655a(e3, "Unable to call %s on %s.", "newReconnectionServiceImpl", cyf.class.getSimpleName());
             }
         }
-        this.f9517a = sadVar;
-        if (sadVar != null) {
+        this.f9201a = wzfVar;
+        if (wzfVar != null) {
             try {
-                jad jadVar = (jad) sadVar;
-                jadVar.m24018V(jadVar.m24014R(), 1);
+                nzf nzfVar = (nzf) wzfVar;
+                nzfVar.m30276V(nzfVar.m30272R(), 1);
             } catch (RemoteException e4) {
-                f9516b.m14716a(e4, "Unable to call %s on %s.", "onCreate", sad.class.getSimpleName());
+                f9200b.m24655a(e4, "Unable to call %s on %s.", "onCreate", wzf.class.getSimpleName());
             }
             super.onCreate();
         }
@@ -101,13 +101,13 @@ public class ReconnectionService extends Service {
 
     @Override // android.app.Service
     public final void onDestroy() {
-        sad sadVar = this.f9517a;
-        if (sadVar != null) {
+        wzf wzfVar = this.f9201a;
+        if (wzfVar != null) {
             try {
-                jad jadVar = (jad) sadVar;
-                jadVar.m24018V(jadVar.m24014R(), 4);
+                nzf nzfVar = (nzf) wzfVar;
+                nzfVar.m30276V(nzfVar.m30272R(), 4);
             } catch (RemoteException e) {
-                f9516b.m14716a(e, "Unable to call %s on %s.", "onDestroy", sad.class.getSimpleName());
+                f9200b.m24655a(e, "Unable to call %s on %s.", "onDestroy", wzf.class.getSimpleName());
             }
             super.onDestroy();
         }
@@ -115,20 +115,20 @@ public class ReconnectionService extends Service {
 
     @Override // android.app.Service
     public final int onStartCommand(Intent intent, int i, int i2) {
-        sad sadVar = this.f9517a;
-        if (sadVar != null) {
+        wzf wzfVar = this.f9201a;
+        if (wzfVar != null) {
             try {
-                jad jadVar = (jad) sadVar;
-                Parcel m24014R = jadVar.m24014R();
-                ghd.m9450c(m24014R, intent);
-                m24014R.writeInt(i);
-                m24014R.writeInt(i2);
-                Parcel m24016T = jadVar.m24016T(m24014R, 2);
-                int readInt = m24016T.readInt();
-                m24016T.recycle();
+                nzf nzfVar = (nzf) wzfVar;
+                Parcel m30272R = nzfVar.m30272R();
+                o6g.m18348c(m30272R, intent);
+                m30272R.writeInt(i);
+                m30272R.writeInt(i2);
+                Parcel m30274T = nzfVar.m30274T(m30272R, 2);
+                int readInt = m30274T.readInt();
+                m30274T.recycle();
                 return readInt;
             } catch (RemoteException e) {
-                f9516b.m14716a(e, "Unable to call %s on %s.", "onStartCommand", sad.class.getSimpleName());
+                f9200b.m24655a(e, "Unable to call %s on %s.", "onStartCommand", wzf.class.getSimpleName());
             }
         }
         return 2;

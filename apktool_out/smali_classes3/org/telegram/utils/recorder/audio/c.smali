@@ -1,6 +1,6 @@
 .class public final synthetic Lorg/telegram/utils/recorder/audio/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -58,7 +58,7 @@
 
     .line 7
     .line 8
-    check-cast v0, Lg40;
+    check-cast v0, Lf50;
 
     .line 9
     .line 10
@@ -66,12 +66,12 @@
 
     .line 11
     .line 12
-    check-cast p0, Le40;
+    check-cast p0, Ld50;
 
     .line 13
     .line 14
     :try_start_0
-    iget-object v1, p0, Le40;->b:Ljava/io/File;
+    iget-object v1, p0, Ld50;->b:Ljava/io/File;
 
     .line 15
     .line 16
@@ -100,7 +100,7 @@
     move-exception v1
 
     .line 26
-    iget-object v2, v0, Lg40;->h:Lp30;
+    iget-object v2, v0, Lf50;->h:Lo40;
 
     .line 27
     .line 28
@@ -108,7 +108,7 @@
 
     .line 29
     .line 30
-    invoke-virtual {v2, v3, v1}, Lp30;->a(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {v2, v3, v1}, Lo40;->a(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 31
     .line 32
@@ -117,11 +117,11 @@
 
     .line 34
     :goto_0
-    iget-object v2, v0, Lg40;->i:Landroid/os/Handler;
+    iget-object v2, v0, Lf50;->i:Landroid/os/Handler;
 
     .line 35
     .line 36
-    new-instance v3, Lao6;
+    new-instance v3, Lup6;
 
     .line 37
     .line 38
@@ -129,7 +129,7 @@
 
     .line 39
     .line 40
-    invoke-direct {v3, v0, p0, v1, v4}, Lao6;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v3, v0, p0, v1, v4}, Lup6;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 41
     .line 42
@@ -374,27 +374,27 @@
 
     .line 161
     .line 162
-    iget-object v1, v0, Lorg/telegram/utils/recorder/audio/d;->g:Ll30;
+    iget-object v1, v0, Lorg/telegram/utils/recorder/audio/d;->g:Lk40;
 
     .line 163
     .line 164
-    iget-object v2, v1, Ll30;->c:Ljava/lang/Object;
+    iget-object v2, v1, Lk40;->c:Ljava/lang/Object;
 
     .line 165
     .line 166
-    check-cast v2, Lg40;
+    check-cast v2, Lf50;
 
     .line 167
     .line 168
-    iget-object v1, v1, Ll30;->b:Ljava/lang/Object;
+    iget-object v1, v1, Lk40;->b:Ljava/lang/Object;
 
     .line 169
     .line 170
-    check-cast v1, Le40;
+    check-cast v1, Ld50;
 
     .line 171
     .line 172
-    invoke-virtual {v2, v1, v3, v4}, Lg40;->a(Le40;J)V
+    invoke-virtual {v2, v1, v3, v4}, Lf50;->a(Ld50;J)V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
@@ -417,7 +417,7 @@
 
     .line 180
     .line 181
-    iget-object v2, v0, Lorg/telegram/utils/recorder/audio/d;->f:Lp30;
+    iget-object v2, v0, Lorg/telegram/utils/recorder/audio/d;->f:Lo40;
 
     .line 182
     .line 183
@@ -425,7 +425,7 @@
 
     .line 184
     .line 185
-    invoke-virtual {v2, v3, v1}, Lp30;->a(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {v2, v3, v1}, Lo40;->a(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 186
     .line 187

@@ -1,59 +1,78 @@
 package p000;
 
-import android.os.Build;
-import android.util.SparseBooleanArray;
+import android.hardware.fingerprint.FingerprintManager;
+import java.lang.ref.WeakReference;
+import java.security.Signature;
+import javax.crypto.Cipher;
+import javax.crypto.Mac;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class wf4 {
+public final class wf4 extends FingerprintManager.AuthenticationCallback {
 
     /* renamed from: a */
-    public final SparseBooleanArray f80422a;
+    public final /* synthetic */ vk9 f82781a;
 
-    public wf4(SparseBooleanArray sparseBooleanArray) {
-        this.f80422a = sparseBooleanArray;
+    public wf4(vk9 vk9Var) {
+        this.f82781a = vk9Var;
     }
 
-    /* renamed from: a */
-    public final int m29503a(int i) {
-        SparseBooleanArray sparseBooleanArray = this.f80422a;
-        yqe.m31868j(i, sparseBooleanArray.size());
-        return sparseBooleanArray.keyAt(i);
+    @Override // android.hardware.fingerprint.FingerprintManager.AuthenticationCallback
+    public final void onAuthenticationError(int i, CharSequence charSequence) {
+        ((t60) this.f82781a.f79269b).f71304c.mo16632a(i, charSequence);
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // android.hardware.fingerprint.FingerprintManager.AuthenticationCallback
+    public final void onAuthenticationFailed() {
+        WeakReference weakReference = ((t60) this.f82781a.f79269b).f71304c.f43908a;
+        if (weakReference.get() == null || !((oh0) weakReference.get()).f50859l) {
+            return;
         }
-        if (obj instanceof wf4) {
-            wf4 wf4Var = (wf4) obj;
-            SparseBooleanArray sparseBooleanArray = wf4Var.f80422a;
-            int i = Build.VERSION.SDK_INT;
-            SparseBooleanArray sparseBooleanArray2 = this.f80422a;
-            if (i >= 24) {
-                return sparseBooleanArray2.equals(sparseBooleanArray);
+        oh0 oh0Var = (oh0) weakReference.get();
+        gh7 gh7Var = oh0Var.f50866s;
+        if (gh7Var == null) {
+            gh7Var = new gh7();
+            oh0Var.f50866s = gh7Var;
+        }
+        oh0.m18616f(gh7Var, Boolean.TRUE);
+    }
+
+    @Override // android.hardware.fingerprint.FingerprintManager.AuthenticationCallback
+    public final void onAuthenticationHelp(int i, CharSequence charSequence) {
+        WeakReference weakReference = ((t60) this.f82781a.f79269b).f71304c.f43908a;
+        if (weakReference.get() != null) {
+            oh0 oh0Var = (oh0) weakReference.get();
+            gh7 gh7Var = oh0Var.f50865r;
+            if (gh7Var == null) {
+                gh7Var = new gh7();
+                oh0Var.f50865r = gh7Var;
             }
-            if (sparseBooleanArray2.size() == sparseBooleanArray.size()) {
-                for (int i2 = 0; i2 < sparseBooleanArray2.size(); i2++) {
-                    if (m29503a(i2) == wf4Var.m29503a(i2)) {
+            oh0.m18616f(gh7Var, charSequence);
+        }
+    }
+
+    @Override // android.hardware.fingerprint.FingerprintManager.AuthenticationCallback
+    public final void onAuthenticationSucceeded(FingerprintManager.AuthenticationResult authenticationResult) {
+        vk9 vk9Var = this.f82781a;
+        iq2 m31931f = xf4.m31931f(xf4.m31927b(authenticationResult));
+        vk9Var.getClass();
+        jh0 jh0Var = null;
+        if (m31931f != null) {
+            Cipher cipher = (Cipher) m31931f.f31048c;
+            if (cipher != null) {
+                jh0Var = new jh0(cipher);
+            } else {
+                Signature signature = (Signature) m31931f.f31047b;
+                if (signature != null) {
+                    jh0Var = new jh0(signature);
+                } else {
+                    Mac mac = (Mac) m31931f.f31049d;
+                    if (mac != null) {
+                        jh0Var = new jh0(mac);
                     }
                 }
-                return true;
             }
         }
-        return false;
-    }
-
-    public final int hashCode() {
-        int i = Build.VERSION.SDK_INT;
-        SparseBooleanArray sparseBooleanArray = this.f80422a;
-        if (i >= 24) {
-            return sparseBooleanArray.hashCode();
-        }
-        int size = sparseBooleanArray.size();
-        for (int i2 = 0; i2 < sparseBooleanArray.size(); i2++) {
-            size = (size * 31) + m29503a(i2);
-        }
-        return size;
+        ((t60) vk9Var.f79269b).f71304c.mo16633b(new ih0(jh0Var, 2));
     }
 }

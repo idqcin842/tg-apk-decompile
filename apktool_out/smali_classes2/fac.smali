@@ -1,278 +1,448 @@
-.class public final Lfac;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final enum Lfac;
+.super Ljava/lang/Enum;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Landroid/view/View$OnLayoutChangeListener;
+.implements Lorg/telegram/tgnet/TLEnum;
+
+
+# static fields
+.field public static final enum a:Lfac;
+
+.field public static final enum b:Lfac;
+
+.field public static final enum c:Lfac;
+
+.field public static final enum d:Lfac;
+
+.field public static final enum e:Lfac;
+
+.field public static final enum f:Lfac;
+
+.field public static final enum h:Lfac;
+
+.field public static final synthetic n:[Lfac;
 
 
 # instance fields
-.field public a:Ljava/lang/Boolean;
-
-.field public b:Z
-
-.field public final synthetic c:Lefb;
+.field private final constructor:I
 
 
 # direct methods
-.method public constructor <init>(Lefb;Landroid/view/View;)V
-    .locals 2
+.method static constructor <clinit>()V
+    .locals 22
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lfac;
+
+    .line 2
+    .line 3
+    const v1, -0x520bb11d
+
+    .line 4
+    .line 5
+    .line 6
+    const-string v2, "inputReportReasonChildAbuse"
+
+    .line 7
+    .line 8
+    const/4 v3, 0x0
+
+    .line 9
+    invoke-direct {v0, v2, v3, v1}, Lfac;-><init>(Ljava/lang/String;II)V
+
+    .line 10
+    .line 11
+    .line 12
+    sput-object v0, Lfac;->a:Lfac;
+
+    .line 13
+    .line 14
+    new-instance v1, Lfac;
+
+    .line 15
+    .line 16
+    const v2, -0x647606c6
+
+    .line 17
+    .line 18
+    .line 19
+    const-string v4, "inputReportReasonCopyright"
+
+    .line 20
+    .line 21
+    const/4 v5, 0x1
+
+    .line 22
+    invoke-direct {v1, v4, v5, v2}, Lfac;-><init>(Ljava/lang/String;II)V
+
+    .line 23
+    .line 24
+    .line 25
+    new-instance v2, Lfac;
+
+    .line 26
+    .line 27
+    const v4, -0xa222919
+
+    .line 28
+    .line 29
+    .line 30
+    const-string v6, "inputReportReasonFake"
+
+    .line 31
+    .line 32
+    const/4 v7, 0x2
+
+    .line 33
+    invoke-direct {v2, v6, v7, v4}, Lfac;-><init>(Ljava/lang/String;II)V
+
+    .line 34
+    .line 35
+    .line 36
+    new-instance v4, Lfac;
+
+    .line 37
+    .line 38
+    const v6, -0x242b0113
+
+    .line 39
+    .line 40
+    .line 41
+    const-string v8, "inputReportReasonGeoIrrelevant"
+
+    .line 42
+    .line 43
+    const/4 v9, 0x3
+
+    .line 44
+    invoke-direct {v4, v8, v9, v6}, Lfac;-><init>(Ljava/lang/String;II)V
+
+    .line 45
+    .line 46
+    .line 47
+    sput-object v4, Lfac;->b:Lfac;
+
+    .line 48
+    .line 49
+    new-instance v6, Lfac;
+
+    .line 50
+    .line 51
+    const v8, 0xa8eb2be
+
+    .line 52
+    .line 53
+    .line 54
+    const-string v10, "inputReportReasonIllegalDrugs"
+
+    .line 55
+    .line 56
+    const/4 v11, 0x4
+
+    .line 57
+    invoke-direct {v6, v10, v11, v8}, Lfac;-><init>(Ljava/lang/String;II)V
+
+    .line 58
+    .line 59
+    .line 60
+    sput-object v6, Lfac;->c:Lfac;
+
+    .line 61
+    .line 62
+    new-instance v8, Lfac;
+
+    .line 63
+    .line 64
+    const v10, -0x3e1b5d4f
+
+    .line 65
+    .line 66
+    .line 67
+    const-string v12, "inputReportReasonOther"
+
+    .line 68
+    .line 69
+    const/4 v13, 0x5
+
+    .line 70
+    invoke-direct {v8, v12, v13, v10}, Lfac;-><init>(Ljava/lang/String;II)V
+
+    .line 71
+    .line 72
+    .line 73
+    new-instance v10, Lfac;
+
+    .line 74
+    .line 75
+    const v12, -0x613879c3
+
+    .line 76
+    .line 77
+    .line 78
+    const-string v14, "inputReportReasonPersonalDetails"
+
+    .line 79
+    .line 80
+    const/4 v15, 0x6
+
+    .line 81
+    invoke-direct {v10, v14, v15, v12}, Lfac;-><init>(Ljava/lang/String;II)V
+
+    .line 82
+    .line 83
+    .line 84
+    sput-object v10, Lfac;->d:Lfac;
+
+    .line 85
+    .line 86
+    new-instance v12, Lfac;
+
+    .line 87
+    .line 88
+    const v14, 0x2e59d922
+
+    .line 89
+    .line 90
+    .line 91
+    move/from16 v16, v3
+
+    .line 92
+    .line 93
+    const-string v3, "inputReportReasonPornography"
+
+    .line 94
+    .line 95
+    move/from16 v17, v5
+
+    .line 96
+    .line 97
+    const/4 v5, 0x7
+
+    .line 98
+    invoke-direct {v12, v3, v5, v14}, Lfac;-><init>(Ljava/lang/String;II)V
+
+    .line 99
+    .line 100
+    .line 101
+    sput-object v12, Lfac;->e:Lfac;
+
+    .line 102
+    .line 103
+    new-instance v3, Lfac;
+
+    .line 104
+    .line 105
+    const v14, 0x58dbcab8
+
+    .line 106
+    .line 107
+    .line 108
+    move/from16 v18, v5
+
+    .line 109
+    .line 110
+    const-string v5, "inputReportReasonSpam"
+
+    .line 111
+    .line 112
+    move/from16 v19, v7
+
+    .line 113
+    .line 114
+    const/16 v7, 0x8
+
+    .line 115
+    .line 116
+    invoke-direct {v3, v5, v7, v14}, Lfac;-><init>(Ljava/lang/String;II)V
+
+    .line 117
+    .line 118
+    .line 119
+    sput-object v3, Lfac;->f:Lfac;
+
+    .line 120
+    .line 121
+    new-instance v5, Lfac;
+
+    .line 122
+    .line 123
+    const v14, 0x1e22c78d
+
+    .line 124
+    .line 125
+    .line 126
+    move/from16 v20, v7
+
+    .line 127
+    .line 128
+    const-string v7, "inputReportReasonViolence"
+
+    .line 129
+    .line 130
+    move/from16 v21, v9
+
+    .line 131
+    .line 132
+    const/16 v9, 0x9
+
+    .line 133
+    .line 134
+    invoke-direct {v5, v7, v9, v14}, Lfac;-><init>(Ljava/lang/String;II)V
+
+    .line 135
+    .line 136
+    .line 137
+    sput-object v5, Lfac;->h:Lfac;
+
+    .line 138
+    .line 139
+    const/16 v7, 0xa
+
+    .line 140
+    .line 141
+    new-array v7, v7, [Lfac;
+
+    .line 142
+    .line 143
+    aput-object v0, v7, v16
+
+    .line 144
+    .line 145
+    aput-object v1, v7, v17
+
+    .line 146
+    .line 147
+    aput-object v2, v7, v19
+
+    .line 148
+    .line 149
+    aput-object v4, v7, v21
+
+    .line 150
+    .line 151
+    aput-object v6, v7, v11
+
+    .line 152
+    .line 153
+    aput-object v8, v7, v13
+
+    .line 154
+    .line 155
+    aput-object v10, v7, v15
+
+    .line 156
+    .line 157
+    aput-object v12, v7, v18
+
+    .line 158
+    .line 159
+    aput-object v3, v7, v20
+
+    .line 160
+    .line 161
+    aput-object v5, v7, v9
+
+    .line 162
+    .line 163
+    sput-object v7, Lfac;->n:[Lfac;
+
+    .line 164
+    .line 165
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;II)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lfac;->c:Lefb;
+    iput p3, p0, Lfac;->constructor:I
 
     .line 5
     .line 6
-    new-instance p0, Ldma;
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lfac;
+    .locals 1
+
+    .line 1
+    const-class v0, Lfac;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
 
     .line 7
+    check-cast p0, Lfac;
+
     .line 8
-    sget-object v0, Ldma;->p:Lyn3;
-
     .line 9
-    .line 10
-    const/4 v1, 0x0
+    return-object p0
+.end method
 
-    .line 11
-    invoke-direct {p0, p2, v0, v1}, Ldma;-><init>(Ljava/lang/Object;Lhg4;F)V
+.method public static values()[Lfac;
+    .locals 1
 
-    .line 12
-    .line 13
-    .line 14
-    iput-object p0, p1, Lefb;->c:Ljava/lang/Object;
+    .line 1
+    sget-object v0, Lfac;->n:[Lfac;
 
-    .line 15
-    .line 16
-    iget-object p0, p0, Ldma;->m:Lema;
+    .line 2
+    .line 3
+    invoke-virtual {v0}, [Lfac;->clone()Ljava/lang/Object;
 
-    .line 17
-    .line 18
-    const/high16 p2, 0x3f800000    # 1.0f
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
 
-    .line 19
-    .line 20
-    invoke-virtual {p0, p2}, Lema;->a(F)V
+    .line 7
+    check-cast v0, [Lfac;
 
-    .line 21
-    .line 22
-    .line 23
-    iget-object p0, p1, Lefb;->c:Ljava/lang/Object;
-
-    .line 24
-    .line 25
-    check-cast p0, Ldma;
-
-    .line 26
-    .line 27
-    iget-object p0, p0, Ldma;->m:Lema;
-
-    .line 28
-    .line 29
-    const/high16 p1, 0x43af0000    # 350.0f
-
-    .line 30
-    .line 31
-    invoke-virtual {p0, p1}, Lema;->b(F)V
-
-    .line 32
-    .line 33
-    .line 34
-    return-void
+    .line 8
+    .line 9
+    return-object v0
 .end method
 
 
 # virtual methods
-.method public final onLayoutChange(Landroid/view/View;IIIIIIII)V
+.method public final synthetic is(Lorg/telegram/tgnet/TLObject;)Z
     .locals 0
 
     .line 1
-    sget-object p2, Lnl;->q:Landroid/graphics/Point;
+    invoke-static {p0, p1}, Llbb;->d(Lorg/telegram/tgnet/TLEnum;Lorg/telegram/tgnet/TLObject;)Z
 
     .line 2
     .line 3
-    iget p4, p2, Landroid/graphics/Point;->x:I
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lfac;->constructor:I
+
+    .line 2
+    .line 3
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
     .line 4
     .line 5
-    iget p2, p2, Landroid/graphics/Point;->y:I
-
     .line 6
-    .line 7
-    const/4 p5, 0x0
-
-    .line 8
-    const/4 p6, 0x1
-
-    .line 9
-    if-le p4, p2, :cond_0
-
-    .line 10
-    .line 11
-    move p2, p6
-
-    .line 12
-    goto :goto_0
-
-    .line 13
-    :cond_0
-    move p2, p5
-
-    .line 14
-    :goto_0
-    iget-object p4, p0, Lfac;->a:Ljava/lang/Boolean;
-
-    .line 15
-    .line 16
-    if-eqz p4, :cond_1
-
-    .line 17
-    .line 18
-    invoke-virtual {p4}, Ljava/lang/Boolean;->booleanValue()Z
-
-    .line 19
-    .line 20
-    .line 21
-    move-result p4
-
-    .line 22
-    if-eq p4, p2, :cond_2
-
-    .line 23
-    .line 24
-    :cond_1
-    invoke-static {p2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    .line 25
-    .line 26
-    .line 27
-    move-result-object p2
-
-    .line 28
-    iput-object p2, p0, Lfac;->a:Ljava/lang/Boolean;
-
-    .line 29
-    .line 30
-    iput-boolean p6, p0, Lfac;->b:Z
-
-    .line 31
-    .line 32
-    :cond_2
-    if-eqz p7, :cond_4
-
-    .line 33
-    .line 34
-    if-eq p7, p3, :cond_4
-
-    .line 35
-    .line 36
-    iget-boolean p2, p0, Lfac;->b:Z
-
-    .line 37
-    .line 38
-    if-nez p2, :cond_4
-
-    .line 39
-    .line 40
-    iget-object p0, p0, Lfac;->c:Lefb;
-
-    .line 41
-    .line 42
-    iget-object p2, p0, Lefb;->c:Ljava/lang/Object;
-
-    .line 43
-    .line 44
-    check-cast p2, Ldma;
-
-    .line 45
-    .line 46
-    invoke-virtual {p2}, Ldma;->d()V
-
-    .line 47
-    .line 48
-    .line 49
-    invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
-
-    .line 50
-    .line 51
-    .line 52
-    move-result p2
-
-    .line 53
-    const/4 p4, 0x0
-
-    .line 54
-    if-eqz p2, :cond_3
-
-    .line 55
-    .line 56
-    invoke-virtual {p1, p4}, Landroid/view/View;->setTranslationY(F)V
-
-    .line 57
-    .line 58
-    .line 59
-    return-void
-
-    .line 60
-    :cond_3
-    iget-object p2, p0, Lefb;->c:Ljava/lang/Object;
-
-    .line 61
-    .line 62
-    check-cast p2, Ldma;
-
-    .line 63
-    .line 64
-    iget-object p2, p2, Ldma;->m:Lema;
-
-    .line 65
-    .line 66
-    const-wide/16 p5, 0x0
-
-    .line 67
-    .line 68
-    iput-wide p5, p2, Lema;->i:D
-
-    .line 69
-    .line 70
-    sub-int/2addr p7, p3
-
-    .line 71
-    int-to-float p2, p7
-
-    .line 72
-    add-float/2addr p2, p4
-
-    .line 73
-    invoke-virtual {p1, p2}, Landroid/view/View;->setTranslationY(F)V
-
-    .line 74
-    .line 75
-    .line 76
-    iget-object p0, p0, Lefb;->c:Ljava/lang/Object;
-
-    .line 77
-    .line 78
-    check-cast p0, Ldma;
-
-    .line 79
-    .line 80
-    invoke-virtual {p0}, Ldma;->h()V
-
-    .line 81
-    .line 82
-    .line 83
-    return-void
-
-    .line 84
-    :cond_4
-    iput-boolean p5, p0, Lfac;->b:Z
-
-    .line 85
-    .line 86
     return-void
 .end method

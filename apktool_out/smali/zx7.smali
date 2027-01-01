@@ -1,21 +1,176 @@
 .class public final Lzx7;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+
+# static fields
+.field public static final d:[C
+
+.field public static final e:[C
+
+.field public static final f:Lwn5;
+
+.field public static final g:Ljava/util/concurrent/atomic/AtomicReference;
 
 
 # instance fields
-.field public final synthetic a:Lorg/telegram/tgnet/TLRPC$SecureValueType;
+.field public a:[B
 
-.field public final synthetic b:Z
+.field public b:I
 
-.field public final synthetic c:I
-
-.field public final synthetic d:Lsy7;
+.field public c:I
 
 
 # direct methods
-.method public constructor <init>(Lsy7;Lorg/telegram/tgnet/TLRPC$SecureValueType;ZI)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 6
+
+    .line 1
+    const/4 v0, 0x2
+
+    .line 2
+    new-array v1, v0, [C
+
+    .line 3
+    .line 4
+    fill-array-data v1, :array_0
+
+    .line 5
+    .line 6
+    .line 7
+    sput-object v1, Lzx7;->d:[C
+
+    .line 8
+    .line 9
+    const/4 v1, 0x1
+
+    .line 10
+    new-array v2, v1, [C
+
+    .line 11
+    .line 12
+    const/4 v3, 0x0
+
+    .line 13
+    const/16 v4, 0xa
+
+    .line 14
+    .line 15
+    aput-char v4, v2, v3
+
+    .line 16
+    .line 17
+    sput-object v2, Lzx7;->e:[C
+
+    .line 18
+    .line 19
+    const/4 v2, 0x5
+
+    .line 20
+    new-array v4, v2, [Ljava/lang/Object;
+
+    .line 21
+    .line 22
+    sget-object v5, Ljava/nio/charset/StandardCharsets;->US_ASCII:Ljava/nio/charset/Charset;
+
+    .line 23
+    .line 24
+    aput-object v5, v4, v3
+
+    .line 25
+    .line 26
+    sget-object v3, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+
+    .line 27
+    .line 28
+    aput-object v3, v4, v1
+
+    .line 29
+    .line 30
+    sget-object v1, Ljava/nio/charset/StandardCharsets;->UTF_16:Ljava/nio/charset/Charset;
+
+    .line 31
+    .line 32
+    aput-object v1, v4, v0
+
+    .line 33
+    .line 34
+    sget-object v0, Ljava/nio/charset/StandardCharsets;->UTF_16BE:Ljava/nio/charset/Charset;
+
+    .line 35
+    .line 36
+    const/4 v1, 0x3
+
+    .line 37
+    aput-object v0, v4, v1
+
+    .line 38
+    .line 39
+    sget-object v0, Ljava/nio/charset/StandardCharsets;->UTF_16LE:Ljava/nio/charset/Charset;
+
+    .line 40
+    .line 41
+    const/4 v1, 0x4
+
+    .line 42
+    aput-object v0, v4, v1
+
+    .line 43
+    .line 44
+    invoke-static {v2, v4}, Lwn5;->p(I[Ljava/lang/Object;)Lwn5;
+
+    .line 45
+    .line 46
+    .line 47
+    move-result-object v0
+
+    .line 48
+    sput-object v0, Lzx7;->f:Lwn5;
+
+    .line 49
+    .line 50
+    new-instance v0, Ljava/util/concurrent/atomic/AtomicReference;
+
+    .line 51
+    .line 52
+    invoke-direct {v0}, Ljava/util/concurrent/atomic/AtomicReference;-><init>()V
+
+    .line 53
+    .line 54
+    .line 55
+    sput-object v0, Lzx7;->g:Ljava/util/concurrent/atomic/AtomicReference;
+
+    .line 56
+    .line 57
+    return-void
+
+    .line 58
+    nop
+
+    .line 59
+    :array_0
+    .array-data 2
+        0xds
+        0xas
+    .end array-data
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    .line 11
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 12
+    sget-object v0, Ljwe;->b:[B
+
+    iput-object v0, p0, Lzx7;->a:[B
+
+    return-void
+.end method
+
+.method public constructor <init>(I)V
+    .locals 1
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -23,1040 +178,4683 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lzx7;->d:Lsy7;
+    new-array v0, p1, [B
 
     .line 5
     .line 6
-    iput-object p2, p0, Lzx7;->a:Lorg/telegram/tgnet/TLRPC$SecureValueType;
+    iput-object v0, p0, Lzx7;->a:[B
 
     .line 7
     .line 8
-    iput-boolean p3, p0, Lzx7;->b:Z
+    iput p1, p0, Lzx7;->c:I
 
     .line 9
     .line 10
-    iput p4, p0, Lzx7;->c:I
-
-    .line 11
-    .line 12
     return-void
 .end method
 
-.method public static a(Ldw9;)Lorg/telegram/tgnet/TLRPC$InputSecureFile;
-    .locals 4
+.method public constructor <init>(I[B)V
+    .locals 0
 
-    .line 1
-    iget-object v0, p0, Ldw9;->d:Lorg/telegram/tgnet/TLRPC$TL_inputFile;
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    new-instance v0, Lorg/telegram/tgnet/TLRPC$TL_inputSecureFileUploaded;
-
-    .line 6
-    .line 7
-    invoke-direct {v0}, Lorg/telegram/tgnet/TLRPC$TL_inputSecureFileUploaded;-><init>()V
-
-    .line 8
-    .line 9
-    .line 10
-    iget-object v1, p0, Ldw9;->d:Lorg/telegram/tgnet/TLRPC$TL_inputFile;
-
-    .line 11
-    .line 12
-    iget-wide v2, v1, Lorg/telegram/tgnet/TLRPC$InputFile;->id:J
-
-    .line 13
-    .line 14
-    iput-wide v2, v0, Lorg/telegram/tgnet/TLRPC$TL_inputSecureFileUploaded;->id:J
-
-    .line 15
     .line 16
-    iget v2, v1, Lorg/telegram/tgnet/TLRPC$InputFile;->parts:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 17
+    iput-object p2, p0, Lzx7;->a:[B
+
     .line 18
-    iput v2, v0, Lorg/telegram/tgnet/TLRPC$TL_inputSecureFileUploaded;->parts:I
+    iput p1, p0, Lzx7;->c:I
 
-    .line 19
-    .line 20
-    iget-object v1, v1, Lorg/telegram/tgnet/TLRPC$InputFile;->md5_checksum:Ljava/lang/String;
-
-    .line 21
-    .line 22
-    iput-object v1, v0, Lorg/telegram/tgnet/TLRPC$TL_inputSecureFileUploaded;->md5_checksum:Ljava/lang/String;
-
-    .line 23
-    .line 24
-    iget-object v1, p0, Ldw9;->f:[B
-
-    .line 25
-    .line 26
-    iput-object v1, v0, Lorg/telegram/tgnet/TLRPC$TL_inputSecureFileUploaded;->file_hash:[B
-
-    .line 27
-    .line 28
-    iget-object p0, p0, Ldw9;->e:[B
-
-    .line 29
-    .line 30
-    iput-object p0, v0, Lorg/telegram/tgnet/TLRPC$TL_inputSecureFileUploaded;->secret:[B
-
-    .line 31
-    .line 32
-    return-object v0
-
-    .line 33
-    :cond_0
-    new-instance v0, Lorg/telegram/tgnet/TLRPC$TL_inputSecureFile;
-
-    .line 34
-    .line 35
-    invoke-direct {v0}, Lorg/telegram/tgnet/TLRPC$TL_inputSecureFile;-><init>()V
-
-    .line 36
-    .line 37
-    .line 38
-    iget-object p0, p0, Ldw9;->b:Lorg/telegram/tgnet/TLRPC$TL_secureFile;
-
-    .line 39
-    .line 40
-    iget-wide v1, p0, Lorg/telegram/tgnet/TLRPC$TL_secureFile;->id:J
-
-    .line 41
-    .line 42
-    iput-wide v1, v0, Lorg/telegram/tgnet/TLRPC$TL_inputSecureFile;->id:J
-
-    .line 43
-    .line 44
-    iget-wide v1, p0, Lorg/telegram/tgnet/TLRPC$TL_secureFile;->access_hash:J
-
-    .line 45
-    .line 46
-    iput-wide v1, v0, Lorg/telegram/tgnet/TLRPC$TL_inputSecureFile;->access_hash:J
-
-    .line 47
-    .line 48
-    return-object v0
+    return-void
 .end method
 
-.method public static b(Ldw9;Lorg/telegram/tgnet/TLRPC$TL_secureFile;)V
-    .locals 6
+.method public constructor <init>([B)V
+    .locals 0
+
+    .line 13
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 14
+    iput-object p1, p0, Lzx7;->a:[B
+
+    .line 15
+    array-length p1, p1
+
+    iput p1, p0, Lzx7;->c:I
+
+    return-void
+.end method
+
+.method public static b(IIII)I
+    .locals 2
 
     .line 1
-    sget v0, Le7c;->t0:I
+    and-int/lit8 p0, p0, 0x7
 
     .line 2
     .line 3
-    invoke-static {v0}, Lb84;->H(I)Lb84;
+    shl-int/lit8 p0, p0, 0x2
 
     .line 4
     .line 5
-    .line 6
-    invoke-static {p0}, Lb84;->K(Lorg/telegram/tgnet/TLObject;)Ljava/io/File;
+    and-int/lit8 v0, p1, 0x30
 
+    .line 6
     .line 7
+    shr-int/lit8 v0, v0, 0x4
+
     .line 8
     .line 9
-    move-result-object v0
+    or-int/2addr p0, v0
 
     .line 10
-    new-instance v1, Ljava/lang/StringBuilder;
+    int-to-long v0, p0
 
     .line 11
-    .line 12
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-static {v0, v1}, Lnnh;->a(J)B
 
+    .line 12
     .line 13
     .line 14
+    move-result p0
+
     .line 15
-    iget-object v2, p0, Ldw9;->b:Lorg/telegram/tgnet/TLRPC$TL_secureFile;
+    int-to-byte p1, p1
 
     .line 16
+    and-int/lit8 p1, p1, 0xf
+
     .line 17
-    iget v2, v2, Lorg/telegram/tgnet/TLRPC$TL_secureFile;->dc_id:I
-
     .line 18
+    shl-int/lit8 p1, p1, 0x4
+
     .line 19
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
     .line 20
+    int-to-byte p2, p2
+
     .line 21
+    and-int/lit8 v0, p2, 0x3c
+
     .line 22
-    const-string v2, "_"
-
     .line 23
-    .line 24
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    shr-int/lit8 v0, v0, 0x2
 
+    .line 24
     .line 25
+    or-int/2addr p1, v0
+
     .line 26
+    int-to-long v0, p1
+
     .line 27
-    iget-object p0, p0, Ldw9;->b:Lorg/telegram/tgnet/TLRPC$TL_secureFile;
+    invoke-static {v0, v1}, Lnnh;->a(J)B
 
     .line 28
     .line 29
-    iget-wide v3, p0, Lorg/telegram/tgnet/TLRPC$TL_secureFile;->id:J
-
     .line 30
+    move-result p1
+
     .line 31
-    invoke-virtual {v1, v3, v4}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    and-int/lit8 p2, p2, 0x3
 
     .line 32
     .line 33
+    shl-int/lit8 p2, p2, 0x6
+
     .line 34
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
     .line 35
-    .line 36
-    .line 37
-    move-result-object p0
+    int-to-byte p3, p3
 
+    .line 36
+    and-int/lit8 p3, p3, 0x3f
+
+    .line 37
     .line 38
-    sget v1, Le7c;->t0:I
+    or-int/2addr p2, p3
 
     .line 39
+    int-to-long p2, p2
+
     .line 40
-    invoke-static {v1}, Lb84;->H(I)Lb84;
+    invoke-static {p2, p3}, Lnnh;->a(J)B
 
     .line 41
     .line 42
     .line 43
-    invoke-static {p1}, Lb84;->K(Lorg/telegram/tgnet/TLObject;)Ljava/io/File;
+    move-result p2
 
     .line 44
+    const/4 p3, 0x0
+
     .line 45
+    invoke-static {p3, p0, p1, p2}, Lcbh;->d(BBBB)I
+
     .line 46
-    move-result-object v1
-
     .line 47
-    new-instance v3, Ljava/lang/StringBuilder;
-
     .line 48
+    move-result p0
+
     .line 49
-    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+    return p0
+.end method
 
-    .line 50
-    .line 51
-    .line 52
-    iget v4, p1, Lorg/telegram/tgnet/TLRPC$TL_secureFile;->dc_id:I
+.method public static d(Ljava/nio/charset/Charset;)I
+    .locals 2
 
-    .line 53
-    .line 54
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    .line 1
+    sget-object v0, Lzx7;->f:Lwn5;
 
-    .line 55
-    .line 56
-    .line 57
-    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 2
+    .line 3
+    invoke-virtual {v0, p0}, Lfn5;->contains(Ljava/lang/Object;)Z
 
-    .line 58
-    .line 59
-    .line 60
-    iget-wide v4, p1, Lorg/telegram/tgnet/TLRPC$TL_secureFile;->id:J
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
 
-    .line 61
-    .line 62
-    invoke-virtual {v3, v4, v5}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    .line 7
+    const-string v1, "Unsupported charset: %s"
 
-    .line 63
-    .line 64
-    .line 65
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    .line 8
+    .line 9
+    invoke-static {v0, v1, p0}, Lfhh;->h(ZLjava/lang/String;Ljava/lang/Object;)V
 
-    .line 66
-    .line 67
-    .line 68
-    move-result-object p1
+    .line 10
+    .line 11
+    .line 12
+    sget-object v0, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
 
-    .line 69
-    invoke-virtual {v0, v1}, Ljava/io/File;->renameTo(Ljava/io/File;)Z
+    .line 13
+    .line 14
+    invoke-virtual {p0, v0}, Ljava/nio/charset/Charset;->equals(Ljava/lang/Object;)Z
 
-    .line 70
-    .line 71
-    .line 72
-    invoke-static {}, Luj5;->z()Luj5;
+    .line 15
+    .line 16
+    .line 17
+    move-result v0
 
-    .line 73
-    .line 74
-    .line 75
-    move-result-object v0
+    .line 18
+    if-nez v0, :cond_0
 
-    .line 76
-    const/4 v1, 0x0
+    .line 19
+    .line 20
+    sget-object v0, Ljava/nio/charset/StandardCharsets;->US_ASCII:Ljava/nio/charset/Charset;
 
-    .line 77
-    invoke-virtual {v0, p0, p1, v1}, Luj5;->P(Ljava/lang/String;Ljava/lang/String;Lvj5;)V
+    .line 21
+    .line 22
+    invoke-virtual {p0, v0}, Ljava/nio/charset/Charset;->equals(Ljava/lang/Object;)Z
 
-    .line 78
-    .line 79
-    .line 80
-    return-void
+    .line 23
+    .line 24
+    .line 25
+    move-result p0
+
+    .line 26
+    if-nez p0, :cond_0
+
+    .line 27
+    .line 28
+    const/4 p0, 0x2
+
+    .line 29
+    return p0
+
+    .line 30
+    :cond_0
+    const/4 p0, 0x1
+
+    .line 31
+    return p0
+.end method
+
+.method public static e(B)Z
+    .locals 1
+
+    .line 1
+    and-int/lit16 p0, p0, 0xc0
+
+    .line 2
+    .line 3
+    const/16 v0, 0x80
+
+    .line 4
+    .line 5
+    if-ne p0, v0, :cond_0
+
+    .line 6
+    .line 7
+    const/4 p0, 0x1
+
+    .line 8
+    return p0
+
+    .line 9
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 10
+    return p0
 .end method
 
 
 # virtual methods
-.method public final c(Lorg/telegram/tgnet/TLRPC$TL_secureRequiredType;Ljava/lang/String;Ljava/lang/String;Lorg/telegram/tgnet/TLRPC$TL_secureRequiredType;Ljava/lang/String;Ljava/util/ArrayList;Ldw9;Ljava/util/ArrayList;Ldw9;Ldw9;Ljava/lang/Runnable;Lmx4;)V
-    .locals 18
+.method public final A()I
+    .locals 3
 
     .line 1
-    move-object/from16 v1, p0
+    const/4 v0, 0x1
 
     .line 2
-    .line 3
-    move-object/from16 v6, p1
+    invoke-virtual {p0, v0}, Lzx7;->f(I)V
 
+    .line 3
     .line 4
     .line 5
-    move-object/from16 v3, p2
+    iget-object v0, p0, Lzx7;->a:[B
 
     .line 6
     .line 7
-    move-object/from16 v5, p4
+    iget v1, p0, Lzx7;->b:I
 
     .line 8
     .line 9
-    move-object/from16 v7, p6
+    add-int/lit8 v2, v1, 0x1
 
     .line 10
     .line 11
-    move-object/from16 v11, p8
+    iput v2, p0, Lzx7;->b:I
 
     .line 12
     .line 13
-    move-object/from16 v2, p12
+    aget-byte p0, v0, v1
 
     .line 14
     .line 15
-    invoke-static/range {p3 .. p3}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+    and-int/lit16 p0, p0, 0xff
+
+    .line 16
+    .line 17
+    return p0
+.end method
+
+.method public final B()I
+    .locals 6
+
+    .line 1
+    const/4 v0, 0x4
+
+    .line 2
+    invoke-virtual {p0, v0}, Lzx7;->f(I)V
+
+    .line 3
+    .line 4
+    .line 5
+    iget-object v1, p0, Lzx7;->a:[B
+
+    .line 6
+    .line 7
+    iget v2, p0, Lzx7;->b:I
+
+    .line 8
+    .line 9
+    add-int/lit8 v3, v2, 0x1
+
+    .line 10
+    .line 11
+    iput v3, p0, Lzx7;->b:I
+
+    .line 12
+    .line 13
+    aget-byte v4, v1, v2
+
+    .line 14
+    .line 15
+    and-int/lit16 v4, v4, 0xff
+
+    .line 16
+    .line 17
+    shl-int/lit8 v4, v4, 0x8
+
+    .line 18
+    .line 19
+    add-int/lit8 v5, v2, 0x2
+
+    .line 20
+    .line 21
+    iput v5, p0, Lzx7;->b:I
+
+    .line 22
+    .line 23
+    aget-byte v1, v1, v3
+
+    .line 24
+    .line 25
+    and-int/lit16 v1, v1, 0xff
+
+    .line 26
+    .line 27
+    or-int/2addr v4, v1
+
+    .line 28
+    add-int/2addr v2, v0
+
+    .line 29
+    iput v2, p0, Lzx7;->b:I
+
+    .line 30
+    .line 31
+    return v4
+.end method
+
+.method public final C()J
+    .locals 11
+
+    .line 1
+    const/4 v0, 0x4
+
+    .line 2
+    invoke-virtual {p0, v0}, Lzx7;->f(I)V
+
+    .line 3
+    .line 4
+    .line 5
+    iget-object v1, p0, Lzx7;->a:[B
+
+    .line 6
+    .line 7
+    iget v2, p0, Lzx7;->b:I
+
+    .line 8
+    .line 9
+    add-int/lit8 v3, v2, 0x1
+
+    .line 10
+    .line 11
+    iput v3, p0, Lzx7;->b:I
+
+    .line 12
+    .line 13
+    aget-byte v4, v1, v2
+
+    .line 14
+    .line 15
+    int-to-long v4, v4
+
+    .line 16
+    const-wide/16 v6, 0xff
+
+    .line 17
+    .line 18
+    and-long/2addr v4, v6
+
+    .line 19
+    const/16 v8, 0x18
+
+    .line 20
+    .line 21
+    shl-long/2addr v4, v8
+
+    .line 22
+    add-int/lit8 v8, v2, 0x2
+
+    .line 23
+    .line 24
+    iput v8, p0, Lzx7;->b:I
+
+    .line 25
+    .line 26
+    aget-byte v3, v1, v3
+
+    .line 27
+    .line 28
+    int-to-long v9, v3
+
+    .line 29
+    and-long/2addr v9, v6
+
+    .line 30
+    const/16 v3, 0x10
+
+    .line 31
+    .line 32
+    shl-long/2addr v9, v3
+
+    .line 33
+    or-long/2addr v4, v9
+
+    .line 34
+    add-int/lit8 v3, v2, 0x3
+
+    .line 35
+    .line 36
+    iput v3, p0, Lzx7;->b:I
+
+    .line 37
+    .line 38
+    aget-byte v8, v1, v8
+
+    .line 39
+    .line 40
+    int-to-long v8, v8
+
+    .line 41
+    and-long/2addr v8, v6
+
+    .line 42
+    const/16 v10, 0x8
+
+    .line 43
+    .line 44
+    shl-long/2addr v8, v10
+
+    .line 45
+    or-long/2addr v4, v8
+
+    .line 46
+    add-int/2addr v2, v0
+
+    .line 47
+    iput v2, p0, Lzx7;->b:I
+
+    .line 48
+    .line 49
+    aget-byte p0, v1, v3
+
+    .line 50
+    .line 51
+    int-to-long v0, p0
+
+    .line 52
+    and-long/2addr v0, v6
+
+    .line 53
+    or-long/2addr v4, v0
+
+    .line 54
+    return-wide v4
+.end method
+
+.method public final D()I
+    .locals 6
+
+    .line 1
+    const/4 v0, 0x3
+
+    .line 2
+    invoke-virtual {p0, v0}, Lzx7;->f(I)V
+
+    .line 3
+    .line 4
+    .line 5
+    iget-object v1, p0, Lzx7;->a:[B
+
+    .line 6
+    .line 7
+    iget v2, p0, Lzx7;->b:I
+
+    .line 8
+    .line 9
+    add-int/lit8 v3, v2, 0x1
+
+    .line 10
+    .line 11
+    iput v3, p0, Lzx7;->b:I
+
+    .line 12
+    .line 13
+    aget-byte v4, v1, v2
+
+    .line 14
+    .line 15
+    and-int/lit16 v4, v4, 0xff
+
+    .line 16
+    .line 17
+    shl-int/lit8 v4, v4, 0x10
+
+    .line 18
+    .line 19
+    add-int/lit8 v5, v2, 0x2
+
+    .line 20
+    .line 21
+    iput v5, p0, Lzx7;->b:I
+
+    .line 22
+    .line 23
+    aget-byte v3, v1, v3
+
+    .line 24
+    .line 25
+    and-int/lit16 v3, v3, 0xff
+
+    .line 26
+    .line 27
+    shl-int/lit8 v3, v3, 0x8
+
+    .line 28
+    .line 29
+    or-int/2addr v4, v3
+
+    .line 30
+    add-int/2addr v2, v0
+
+    .line 31
+    iput v2, p0, Lzx7;->b:I
+
+    .line 32
+    .line 33
+    aget-byte p0, v1, v5
+
+    .line 34
+    .line 35
+    and-int/lit16 p0, p0, 0xff
+
+    .line 36
+    .line 37
+    or-int/2addr v4, p0
+
+    .line 38
+    return v4
+.end method
+
+.method public final E()I
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lzx7;->m()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    if-ltz p0, :cond_0
+
+    .line 6
+    .line 7
+    return p0
+
+    .line 8
+    :cond_0
+    const-string v0, "Top bit not zero: "
+
+    .line 9
+    .line 10
+    invoke-static {p0, v0}, Lkx8;->m(ILjava/lang/String;)Ljava/lang/String;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p0
+
+    .line 14
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
+
+    .line 15
+    .line 16
+    .line 17
+    const/4 p0, 0x0
+
+    .line 18
+    return p0
+.end method
+
+.method public final F()I
+    .locals 10
+
+    .line 1
+    const-wide/16 v0, 0x0
+
+    .line 2
+    .line 3
+    const/4 v2, 0x0
+
+    .line 4
+    move-wide v3, v0
+
+    .line 5
+    :goto_0
+    const/16 v5, 0x9
+
+    .line 6
+    .line 7
+    if-ge v2, v5, :cond_1
+
+    .line 8
+    .line 9
+    iget v5, p0, Lzx7;->b:I
+
+    .line 10
+    .line 11
+    iget v6, p0, Lzx7;->c:I
+
+    .line 12
+    .line 13
+    if-eq v5, v6, :cond_0
+
+    .line 14
+    .line 15
+    invoke-virtual {p0}, Lzx7;->A()I
 
     .line 16
     .line 17
     .line 18
-    move-result v0
+    move-result v5
 
     .line 19
-    iget-object v4, v1, Lzx7;->d:Lsy7;
+    int-to-long v5, v5
 
     .line 20
-    .line 21
-    const/4 v8, 0x0
+    const-wide/16 v7, 0x7f
 
+    .line 21
     .line 22
-    if-nez v0, :cond_0
+    and-long/2addr v7, v5
 
     .line 23
-    .line 24
-    new-instance v0, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;
+    mul-int/lit8 v9, v2, 0x7
 
+    .line 24
     .line 25
+    shl-long/2addr v7, v9
+
     .line 26
-    invoke-direct {v0}, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;-><init>()V
+    or-long/2addr v3, v7
 
     .line 27
+    const-wide/16 v7, 0x80
+
     .line 28
     .line 29
-    iget-object v9, v6, Lorg/telegram/tgnet/TLRPC$TL_secureRequiredType;->type:Lorg/telegram/tgnet/TLRPC$SecureValueType;
+    and-long/2addr v5, v7
 
     .line 30
+    cmp-long v5, v5, v0
+
     .line 31
-    iput-object v9, v0, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;->type:Lorg/telegram/tgnet/TLRPC$SecureValueType;
-
     .line 32
+    if-eqz v5, :cond_1
+
     .line 33
-    iget v9, v0, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;->flags:I
-
     .line 34
-    .line 35
-    or-int/lit8 v9, v9, 0x1
+    add-int/lit8 v2, v2, 0x1
 
+    .line 35
     .line 36
+    goto :goto_0
+
     .line 37
-    iput v9, v0, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;->flags:I
+    :cond_0
+    const-string p0, "Attempting to read a byte over the limit."
 
     .line 38
     .line 39
-    invoke-static/range {p3 .. p3}, Lnl;->i1(Ljava/lang/String;)[B
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
 
     .line 40
     .line 41
     .line 42
-    move-result-object v9
+    const/4 p0, 0x0
 
     .line 43
-    invoke-virtual {v4, v9}, Lsy7;->d1([B)Lkj2;
+    return p0
 
     .line 44
+    :cond_1
+    invoke-static {v3, v4}, Lcbh;->b(J)I
+
     .line 45
     .line 46
-    move-result-object v9
-
     .line 47
-    new-instance v10, Lorg/telegram/tgnet/TLRPC$TL_secureData;
+    move-result p0
+
+    .line 48
+    return p0
+.end method
+
+.method public final G()J
+    .locals 4
+
+    .line 1
+    invoke-virtual {p0}, Lzx7;->u()J
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-wide v0
+
+    .line 5
+    const-wide/16 v2, 0x0
+
+    .line 6
+    .line 7
+    cmp-long p0, v0, v2
+
+    .line 8
+    .line 9
+    if-ltz p0, :cond_0
+
+    .line 10
+    .line 11
+    return-wide v0
+
+    .line 12
+    :cond_0
+    const-string p0, "Top bit not zero: "
+
+    .line 13
+    .line 14
+    invoke-static {v0, v1, p0}, Lfk6;->n(JLjava/lang/String;)Ljava/lang/String;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object p0
+
+    .line 18
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
+
+    .line 19
+    .line 20
+    .line 21
+    const-wide/16 v0, 0x0
+
+    .line 22
+    .line 23
+    return-wide v0
+.end method
+
+.method public final H()I
+    .locals 5
+
+    .line 1
+    const/4 v0, 0x2
+
+    .line 2
+    invoke-virtual {p0, v0}, Lzx7;->f(I)V
+
+    .line 3
+    .line 4
+    .line 5
+    iget-object v1, p0, Lzx7;->a:[B
+
+    .line 6
+    .line 7
+    iget v2, p0, Lzx7;->b:I
+
+    .line 8
+    .line 9
+    add-int/lit8 v3, v2, 0x1
+
+    .line 10
+    .line 11
+    iput v3, p0, Lzx7;->b:I
+
+    .line 12
+    .line 13
+    aget-byte v4, v1, v2
+
+    .line 14
+    .line 15
+    and-int/lit16 v4, v4, 0xff
+
+    .line 16
+    .line 17
+    shl-int/lit8 v4, v4, 0x8
+
+    .line 18
+    .line 19
+    add-int/2addr v2, v0
+
+    .line 20
+    iput v2, p0, Lzx7;->b:I
+
+    .line 21
+    .line 22
+    aget-byte p0, v1, v3
+
+    .line 23
+    .line 24
+    and-int/lit16 p0, p0, 0xff
+
+    .line 25
+    .line 26
+    or-int/2addr v4, p0
+
+    .line 27
+    return v4
+.end method
+
+.method public final I()J
+    .locals 11
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    invoke-virtual {p0, v0}, Lzx7;->f(I)V
+
+    .line 3
+    .line 4
+    .line 5
+    iget-object v1, p0, Lzx7;->a:[B
+
+    .line 6
+    .line 7
+    iget v2, p0, Lzx7;->b:I
+
+    .line 8
+    .line 9
+    aget-byte v1, v1, v2
+
+    .line 10
+    .line 11
+    int-to-long v1, v1
+
+    .line 12
+    const/4 v3, 0x7
+
+    .line 13
+    move v4, v3
+
+    .line 14
+    :goto_0
+    const/4 v5, 0x6
+
+    .line 15
+    if-ltz v4, :cond_2
+
+    .line 16
+    .line 17
+    shl-int v6, v0, v4
+
+    .line 18
+    .line 19
+    int-to-long v7, v6
+
+    .line 20
+    and-long/2addr v7, v1
+
+    .line 21
+    const-wide/16 v9, 0x0
+
+    .line 22
+    .line 23
+    cmp-long v7, v7, v9
+
+    .line 24
+    .line 25
+    if-nez v7, :cond_1
+
+    .line 26
+    .line 27
+    if-ge v4, v5, :cond_0
+
+    .line 28
+    .line 29
+    sub-int/2addr v6, v0
+
+    .line 30
+    int-to-long v6, v6
+
+    .line 31
+    and-long/2addr v1, v6
+
+    .line 32
+    sub-int/2addr v3, v4
+
+    .line 33
+    goto :goto_1
+
+    .line 34
+    :cond_0
+    if-ne v4, v3, :cond_2
+
+    .line 35
+    .line 36
+    move v3, v0
+
+    .line 37
+    goto :goto_1
+
+    .line 38
+    :cond_1
+    add-int/lit8 v4, v4, -0x1
+
+    .line 39
+    .line 40
+    goto :goto_0
+
+    .line 41
+    :cond_2
+    const/4 v3, 0x0
+
+    .line 42
+    :goto_1
+    if-eqz v3, :cond_5
+
+    .line 43
+    .line 44
+    invoke-virtual {p0, v3}, Lzx7;->f(I)V
+
+    .line 45
+    .line 46
+    .line 47
+    :goto_2
+    if-ge v0, v3, :cond_4
 
     .line 48
     .line 49
-    invoke-direct {v10}, Lorg/telegram/tgnet/TLRPC$TL_secureData;-><init>()V
+    iget-object v4, p0, Lzx7;->a:[B
 
     .line 50
     .line 51
-    .line 52
-    iput-object v10, v0, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;->data:Lorg/telegram/tgnet/TLRPC$TL_secureData;
+    iget v6, p0, Lzx7;->b:I
 
+    .line 52
     .line 53
+    add-int/2addr v6, v0
+
     .line 54
-    iget-object v12, v9, Lkj2;->c:Ljava/lang/Object;
+    aget-byte v4, v4, v6
 
     .line 55
     .line 56
-    check-cast v12, [B
+    and-int/lit16 v6, v4, 0xc0
 
     .line 57
     .line 58
-    iput-object v12, v10, Lorg/telegram/tgnet/TLRPC$TL_secureData;->data:[B
+    const/16 v7, 0x80
 
     .line 59
     .line 60
-    iget-object v12, v9, Lkj2;->d:Ljava/lang/Object;
+    if-ne v6, v7, :cond_3
 
     .line 61
     .line 62
-    check-cast v12, [B
+    shl-long/2addr v1, v5
 
     .line 63
-    .line 64
-    iput-object v12, v10, Lorg/telegram/tgnet/TLRPC$TL_secureData;->data_hash:[B
+    and-int/lit8 v4, v4, 0x3f
 
+    .line 64
     .line 65
+    int-to-long v6, v4
+
     .line 66
-    iget-object v9, v9, Lkj2;->a:Ljava/lang/Object;
+    or-long/2addr v1, v6
 
     .line 67
-    .line 68
-    check-cast v9, [B
+    add-int/lit8 v0, v0, 0x1
 
+    .line 68
     .line 69
+    goto :goto_2
+
     .line 70
-    iput-object v9, v10, Lorg/telegram/tgnet/TLRPC$TL_secureData;->secret:[B
+    :cond_3
+    new-instance p0, Ljava/lang/NumberFormatException;
 
     .line 71
     .line 72
-    goto :goto_1
+    const-string v0, "Invalid UTF-8 sequence continuation byte: "
 
     .line 73
-    :cond_0
-    invoke-static {v3}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
     .line 74
+    invoke-static {v1, v2, v0}, Lfk6;->n(JLjava/lang/String;)Ljava/lang/String;
+
     .line 75
     .line 76
-    move-result v0
-
     .line 77
-    if-nez v0, :cond_2
+    move-result-object v0
 
     .line 78
-    .line 79
-    iget-object v0, v1, Lzx7;->a:Lorg/telegram/tgnet/TLRPC$SecureValueType;
+    invoke-direct {p0, v0}, Ljava/lang/NumberFormatException;-><init>(Ljava/lang/String;)V
 
+    .line 79
     .line 80
     .line 81
-    instance-of v9, v0, Lorg/telegram/tgnet/TLRPC$TL_secureValueTypeEmail;
+    throw p0
 
     .line 82
-    .line 83
-    if-eqz v9, :cond_1
+    :cond_4
+    iget v0, p0, Lzx7;->b:I
 
+    .line 83
     .line 84
+    add-int/2addr v0, v3
+
     .line 85
-    new-instance v0, Lorg/telegram/tgnet/TLRPC$TL_securePlainEmail;
+    iput v0, p0, Lzx7;->b:I
 
     .line 86
     .line 87
-    invoke-direct {v0}, Lorg/telegram/tgnet/TLRPC$TL_securePlainEmail;-><init>()V
+    return-wide v1
 
     .line 88
+    :cond_5
+    new-instance p0, Ljava/lang/NumberFormatException;
+
     .line 89
     .line 90
-    iput-object v3, v0, Lorg/telegram/tgnet/TLRPC$TL_securePlainEmail;->email:Ljava/lang/String;
+    const-string v0, "Invalid UTF-8 sequence first byte: "
 
     .line 91
     .line 92
-    goto :goto_0
+    invoke-static {v1, v2, v0}, Lfk6;->n(JLjava/lang/String;)Ljava/lang/String;
 
     .line 93
-    :cond_1
-    instance-of v0, v0, Lorg/telegram/tgnet/TLRPC$TL_secureValueTypePhone;
-
     .line 94
     .line 95
-    if-eqz v0, :cond_3
+    move-result-object v0
 
     .line 96
-    .line 97
-    new-instance v0, Lorg/telegram/tgnet/TLRPC$TL_securePlainPhone;
+    invoke-direct {p0, v0}, Ljava/lang/NumberFormatException;-><init>(Ljava/lang/String;)V
 
+    .line 97
     .line 98
     .line 99
-    invoke-direct {v0}, Lorg/telegram/tgnet/TLRPC$TL_securePlainPhone;-><init>()V
+    throw p0
+.end method
 
+.method public final J()Ljava/nio/charset/Charset;
+    .locals 7
+
+    .line 1
+    invoke-virtual {p0}, Lzx7;->a()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    const/4 v1, 0x3
+
+    .line 6
+    if-lt v0, v1, :cond_0
+
+    .line 7
+    .line 8
+    iget-object v0, p0, Lzx7;->a:[B
+
+    .line 9
+    .line 10
+    iget v2, p0, Lzx7;->b:I
+
+    .line 11
+    .line 12
+    aget-byte v3, v0, v2
+
+    .line 13
+    .line 14
+    const/16 v4, -0x11
+
+    .line 15
+    .line 16
+    if-ne v3, v4, :cond_0
+
+    .line 17
+    .line 18
+    add-int/lit8 v3, v2, 0x1
+
+    .line 19
+    .line 20
+    aget-byte v3, v0, v3
+
+    .line 21
+    .line 22
+    const/16 v4, -0x45
+
+    .line 23
+    .line 24
+    if-ne v3, v4, :cond_0
+
+    .line 25
+    .line 26
+    add-int/lit8 v3, v2, 0x2
+
+    .line 27
+    .line 28
+    aget-byte v0, v0, v3
+
+    .line 29
+    .line 30
+    const/16 v3, -0x41
+
+    .line 31
+    .line 32
+    if-ne v0, v3, :cond_0
+
+    .line 33
+    .line 34
+    add-int/2addr v2, v1
+
+    .line 35
+    iput v2, p0, Lzx7;->b:I
+
+    .line 36
+    .line 37
+    sget-object p0, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+
+    .line 38
+    .line 39
+    return-object p0
+
+    .line 40
+    :cond_0
+    invoke-virtual {p0}, Lzx7;->a()I
+
+    .line 41
+    .line 42
+    .line 43
+    move-result v0
+
+    .line 44
+    const/4 v1, 0x2
+
+    .line 45
+    if-lt v0, v1, :cond_2
+
+    .line 46
+    .line 47
+    iget-object v0, p0, Lzx7;->a:[B
+
+    .line 48
+    .line 49
+    iget v2, p0, Lzx7;->b:I
+
+    .line 50
+    .line 51
+    aget-byte v3, v0, v2
+
+    .line 52
+    .line 53
+    const/4 v4, -0x1
+
+    .line 54
+    const/4 v5, -0x2
+
+    .line 55
+    if-ne v3, v5, :cond_1
+
+    .line 56
+    .line 57
+    add-int/lit8 v6, v2, 0x1
+
+    .line 58
+    .line 59
+    aget-byte v6, v0, v6
+
+    .line 60
+    .line 61
+    if-ne v6, v4, :cond_1
+
+    .line 62
+    .line 63
+    add-int/2addr v2, v1
+
+    .line 64
+    iput v2, p0, Lzx7;->b:I
+
+    .line 65
+    .line 66
+    sget-object p0, Ljava/nio/charset/StandardCharsets;->UTF_16BE:Ljava/nio/charset/Charset;
+
+    .line 67
+    .line 68
+    return-object p0
+
+    .line 69
+    :cond_1
+    if-ne v3, v4, :cond_2
+
+    .line 70
+    .line 71
+    add-int/lit8 v3, v2, 0x1
+
+    .line 72
+    .line 73
+    aget-byte v0, v0, v3
+
+    .line 74
+    .line 75
+    if-ne v0, v5, :cond_2
+
+    .line 76
+    .line 77
+    add-int/2addr v2, v1
+
+    .line 78
+    iput v2, p0, Lzx7;->b:I
+
+    .line 79
+    .line 80
+    sget-object p0, Ljava/nio/charset/StandardCharsets;->UTF_16LE:Ljava/nio/charset/Charset;
+
+    .line 81
+    .line 82
+    return-object p0
+
+    .line 83
+    :cond_2
+    const/4 p0, 0x0
+
+    .line 84
+    return-object p0
+.end method
+
+.method public final K(I)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lzx7;->a:[B
+
+    .line 2
+    .line 3
+    array-length v1, v0
+
+    .line 4
+    if-ge v1, p1, :cond_0
+
+    .line 5
+    .line 6
+    new-array v0, p1, [B
+
+    .line 7
+    .line 8
+    :cond_0
+    invoke-virtual {p0, p1, v0}, Lzx7;->L(I[B)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
+.end method
+
+.method public final L(I[B)V
+    .locals 0
+
+    .line 1
+    iput-object p2, p0, Lzx7;->a:[B
+
+    .line 2
+    .line 3
+    iput p1, p0, Lzx7;->c:I
+
+    .line 4
+    .line 5
+    const/4 p1, 0x0
+
+    .line 6
+    iput p1, p0, Lzx7;->b:I
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public final M(I)V
+    .locals 1
+
+    .line 1
+    if-ltz p1, :cond_0
+
+    .line 2
+    .line 3
+    iget-object v0, p0, Lzx7;->a:[B
+
+    .line 4
+    .line 5
+    array-length v0, v0
+
+    .line 6
+    if-gt p1, v0, :cond_0
+
+    .line 7
+    .line 8
+    const/4 v0, 0x1
+
+    .line 9
+    goto :goto_0
+
+    .line 10
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 11
+    :goto_0
+    invoke-static {v0}, Lfhh;->f(Z)V
+
+    .line 12
+    .line 13
+    .line 14
+    iput p1, p0, Lzx7;->c:I
+
+    .line 15
+    .line 16
+    return-void
+.end method
+
+.method public final N(I)V
+    .locals 1
+
+    .line 1
+    if-ltz p1, :cond_0
+
+    .line 2
+    .line 3
+    iget v0, p0, Lzx7;->c:I
+
+    .line 4
+    .line 5
+    if-gt p1, v0, :cond_0
+
+    .line 6
+    .line 7
+    const/4 v0, 0x1
+
+    .line 8
+    goto :goto_0
+
+    .line 9
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 10
+    :goto_0
+    invoke-static {v0}, Lfhh;->f(Z)V
+
+    .line 11
+    .line 12
+    .line 13
+    iput p1, p0, Lzx7;->b:I
+
+    .line 14
+    .line 15
+    return-void
+.end method
+
+.method public final O(I)V
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lzx7;->b:I
+
+    .line 2
+    .line 3
+    add-int/2addr v0, p1
+
+    .line 4
+    invoke-virtual {p0, v0}, Lzx7;->N(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method public final a()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lzx7;->c:I
+
+    .line 2
+    .line 3
+    iget p0, p0, Lzx7;->b:I
+
+    .line 4
+    .line 5
+    sub-int/2addr v0, p0
+
+    .line 6
+    const/4 p0, 0x0
+
+    .line 7
+    invoke-static {v0, p0}, Ljava/lang/Math;->max(II)I
+
+    .line 8
+    .line 9
+    .line 10
+    move-result p0
+
+    .line 11
+    return p0
+.end method
+
+.method public final c(I)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lzx7;->a:[B
+
+    .line 2
+    .line 3
+    array-length v1, v0
+
+    .line 4
+    if-le p1, v1, :cond_0
+
+    .line 5
+    .line 6
+    invoke-static {v0, p1}, Ljava/util/Arrays;->copyOf([BI)[B
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object p1
+
+    .line 10
+    iput-object p1, p0, Lzx7;->a:[B
+
+    .line 11
+    .line 12
+    :cond_0
+    return-void
+.end method
+
+.method public final f(I)V
+    .locals 2
+
+    .line 1
+    sget-object v0, Lzx7;->g:Ljava/util/concurrent/atomic/AtomicReference;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, Ljava/lang/Boolean;
+
+    .line 8
+    .line 9
+    if-eqz v0, :cond_0
+
+    .line 10
+    .line 11
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v0
+
+    .line 15
+    goto :goto_0
+
+    .line 16
+    :cond_0
+    sget-boolean v0, Lyx7;->a:Z
+
+    .line 17
+    .line 18
+    :goto_0
+    if-eqz v0, :cond_1
+
+    .line 19
+    .line 20
+    invoke-virtual {p0}, Lzx7;->a()I
+
+    .line 21
+    .line 22
+    .line 23
+    move-result v0
+
+    .line 24
+    if-ge v0, p1, :cond_1
+
+    .line 25
+    .line 26
+    const-string v0, "bytesNeeded= "
+
+    .line 27
+    .line 28
+    const-string v1, ", bytesLeft="
+
+    .line 29
+    .line 30
+    invoke-static {p1, v0, v1}, Llbb;->l(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object p1
+
+    .line 34
+    invoke-virtual {p0}, Lzx7;->a()I
+
+    .line 35
+    .line 36
+    .line 37
+    move-result p0
+
+    .line 38
+    invoke-static {p0, p1}, Lkp5;->h(ILjava/lang/StringBuilder;)V
+
+    .line 39
+    .line 40
+    .line 41
+    :cond_1
+    return-void
+.end method
+
+.method public final g(ILjava/nio/ByteOrder;)C
+    .locals 2
+
+    .line 1
+    const/4 v0, 0x2
+
+    .line 2
+    invoke-virtual {p0, v0}, Lzx7;->f(I)V
+
+    .line 3
+    .line 4
+    .line 5
+    sget-object v0, Ljava/nio/ByteOrder;->BIG_ENDIAN:Ljava/nio/ByteOrder;
+
+    .line 6
+    .line 7
+    iget-object v1, p0, Lzx7;->a:[B
+
+    .line 8
+    .line 9
+    iget p0, p0, Lzx7;->b:I
+
+    .line 10
+    .line 11
+    add-int/2addr p0, p1
+
+    .line 12
+    if-ne p2, v0, :cond_0
+
+    .line 13
+    .line 14
+    aget-byte p1, v1, p0
+
+    .line 15
+    .line 16
+    add-int/lit8 p0, p0, 0x1
+
+    .line 17
+    .line 18
+    aget-byte p0, v1, p0
+
+    .line 19
+    .line 20
+    :goto_0
+    shl-int/lit8 p1, p1, 0x8
+
+    .line 21
+    .line 22
+    and-int/lit16 p0, p0, 0xff
+
+    .line 23
+    .line 24
+    or-int/2addr p1, p0
+
+    .line 25
+    int-to-char p0, p1
+
+    .line 26
+    return p0
+
+    .line 27
+    :cond_0
+    add-int/lit8 p1, p0, 0x1
+
+    .line 28
+    .line 29
+    aget-byte p1, v1, p1
+
+    .line 30
+    .line 31
+    aget-byte p0, v1, p0
+
+    .line 32
+    .line 33
+    goto :goto_0
+.end method
+
+.method public final h(Ljava/nio/charset/Charset;)I
+    .locals 7
+
+    .line 1
+    sget-object v0, Lzx7;->f:Lwn5;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1}, Lfn5;->contains(Ljava/lang/Object;)Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    const-string v1, "Unsupported charset: %s"
+
+    .line 8
+    .line 9
+    invoke-static {v0, v1, p1}, Lfhh;->h(ZLjava/lang/String;Ljava/lang/Object;)V
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-virtual {p0}, Lzx7;->a()I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
+
+    .line 16
+    invoke-static {p1}, Lzx7;->d(Ljava/nio/charset/Charset;)I
+
+    .line 17
+    .line 18
+    .line 19
+    move-result v1
+
+    .line 20
+    const/4 v2, 0x0
+
+    .line 21
+    if-lt v0, v1, :cond_d
+
+    .line 22
+    .line 23
+    sget-object v0, Ljava/nio/charset/StandardCharsets;->US_ASCII:Ljava/nio/charset/Charset;
+
+    .line 24
+    .line 25
+    invoke-virtual {p1, v0}, Ljava/nio/charset/Charset;->equals(Ljava/lang/Object;)Z
+
+    .line 26
+    .line 27
+    .line 28
+    move-result v0
+
+    .line 29
+    const/4 v1, 0x1
+
+    .line 30
+    if-eqz v0, :cond_0
+
+    .line 31
+    .line 32
+    iget-object p1, p0, Lzx7;->a:[B
+
+    .line 33
+    .line 34
+    iget p0, p0, Lzx7;->b:I
+
+    .line 35
+    .line 36
+    aget-byte p0, p1, p0
+
+    .line 37
+    .line 38
+    and-int/lit16 p1, p0, 0x80
+
+    .line 39
+    .line 40
+    if-nez p1, :cond_5
+
+    .line 41
+    .line 42
+    and-int/lit16 p0, p0, 0xff
+
+    .line 43
+    .line 44
+    goto/16 :goto_3
+
+    .line 45
+    .line 46
+    :cond_0
+    sget-object v0, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+
+    .line 47
+    .line 48
+    invoke-virtual {p1, v0}, Ljava/nio/charset/Charset;->equals(Ljava/lang/Object;)Z
+
+    .line 49
+    .line 50
+    .line 51
+    move-result v0
+
+    .line 52
+    const/4 v3, 0x4
+
+    .line 53
+    const/4 v4, 0x2
+
+    .line 54
+    if-eqz v0, :cond_a
+
+    .line 55
+    .line 56
+    iget-object p1, p0, Lzx7;->a:[B
+
+    .line 57
+    .line 58
+    iget v0, p0, Lzx7;->b:I
+
+    .line 59
+    .line 60
+    aget-byte p1, p1, v0
+
+    .line 61
+    .line 62
+    and-int/lit16 v0, p1, 0x80
+
+    .line 63
+    .line 64
+    const/4 v5, 0x3
+
+    .line 65
+    if-nez v0, :cond_1
+
+    .line 66
+    .line 67
+    move p1, v1
+
+    .line 68
+    goto/16 :goto_0
+
+    .line 69
+    .line 70
+    :cond_1
+    const/16 v0, 0xe0
+
+    .line 71
+    .line 72
+    and-int/2addr p1, v0
+
+    .line 73
+    const/16 v6, 0xc0
+
+    .line 74
+    .line 75
+    if-ne p1, v6, :cond_2
+
+    .line 76
+    .line 77
+    invoke-virtual {p0}, Lzx7;->a()I
+
+    .line 78
+    .line 79
+    .line 80
+    move-result p1
+
+    .line 81
+    if-lt p1, v4, :cond_2
+
+    .line 82
+    .line 83
+    iget-object p1, p0, Lzx7;->a:[B
+
+    .line 84
+    .line 85
+    iget v6, p0, Lzx7;->b:I
+
+    .line 86
+    .line 87
+    add-int/2addr v6, v1
+
+    .line 88
+    aget-byte p1, p1, v6
+
+    .line 89
+    .line 90
+    invoke-static {p1}, Lzx7;->e(B)Z
+
+    .line 91
+    .line 92
+    .line 93
+    move-result p1
+
+    .line 94
+    if-eqz p1, :cond_2
+
+    .line 95
+    .line 96
+    move p1, v4
+
+    .line 97
+    goto :goto_0
+
+    .line 98
+    :cond_2
+    iget-object p1, p0, Lzx7;->a:[B
+
+    .line 99
     .line 100
+    iget v6, p0, Lzx7;->b:I
+
     .line 101
     .line 102
-    iput-object v3, v0, Lorg/telegram/tgnet/TLRPC$TL_securePlainPhone;->phone:Ljava/lang/String;
+    aget-byte p1, p1, v6
 
     .line 103
     .line 104
-    :goto_0
-    new-instance v9, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;
+    const/16 v6, 0xf0
 
     .line 105
     .line 106
-    invoke-direct {v9}, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;-><init>()V
+    and-int/2addr p1, v6
 
     .line 107
+    if-ne p1, v0, :cond_3
+
     .line 108
     .line 109
-    iget-object v10, v6, Lorg/telegram/tgnet/TLRPC$TL_secureRequiredType;->type:Lorg/telegram/tgnet/TLRPC$SecureValueType;
+    invoke-virtual {p0}, Lzx7;->a()I
 
     .line 110
     .line 111
-    iput-object v10, v9, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;->type:Lorg/telegram/tgnet/TLRPC$SecureValueType;
-
     .line 112
+    move-result p1
+
     .line 113
-    iget v10, v9, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;->flags:I
+    if-lt p1, v5, :cond_3
 
     .line 114
     .line 115
-    or-int/lit8 v10, v10, 0x20
+    iget-object p1, p0, Lzx7;->a:[B
 
     .line 116
     .line 117
-    iput v10, v9, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;->flags:I
+    iget v0, p0, Lzx7;->b:I
 
     .line 118
     .line 119
-    iput-object v0, v9, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;->plain_data:Lorg/telegram/tgnet/TLRPC$SecurePlainData;
+    add-int/2addr v0, v1
 
     .line 120
-    .line 121
-    move-object v0, v9
+    aget-byte p1, p1, v0
 
+    .line 121
     .line 122
-    goto :goto_1
+    invoke-static {p1}, Lzx7;->e(B)Z
 
     .line 123
-    :cond_2
-    move-object v0, v8
-
     .line 124
-    :goto_1
-    iget-boolean v9, v1, Lzx7;->b:Z
-
     .line 125
+    move-result p1
+
     .line 126
-    if-nez v9, :cond_4
+    if-eqz p1, :cond_3
 
     .line 127
     .line 128
-    if-nez v0, :cond_4
+    iget-object p1, p0, Lzx7;->a:[B
 
     .line 129
     .line 130
-    if-eqz v2, :cond_3
+    iget v0, p0, Lzx7;->b:I
 
     .line 131
     .line 132
-    invoke-virtual {v2, v8, v8}, Lmx4;->P0(Ljava/lang/String;Ljava/lang/String;)V
+    add-int/2addr v0, v4
+
+    .line 133
+    aget-byte p1, p1, v0
+
+    .line 134
+    .line 135
+    invoke-static {p1}, Lzx7;->e(B)Z
+
+    .line 136
+    .line 137
+    .line 138
+    move-result p1
+
+    .line 139
+    if-eqz p1, :cond_3
+
+    .line 140
+    .line 141
+    move p1, v5
+
+    .line 142
+    goto :goto_0
+
+    .line 143
+    :cond_3
+    iget-object p1, p0, Lzx7;->a:[B
+
+    .line 144
+    .line 145
+    iget v0, p0, Lzx7;->b:I
+
+    .line 146
+    .line 147
+    aget-byte p1, p1, v0
+
+    .line 148
+    .line 149
+    and-int/lit16 p1, p1, 0xf8
+
+    .line 150
+    .line 151
+    if-ne p1, v6, :cond_4
+
+    .line 152
+    .line 153
+    invoke-virtual {p0}, Lzx7;->a()I
+
+    .line 154
+    .line 155
+    .line 156
+    move-result p1
+
+    .line 157
+    if-lt p1, v3, :cond_4
+
+    .line 158
+    .line 159
+    iget-object p1, p0, Lzx7;->a:[B
+
+    .line 160
+    .line 161
+    iget v0, p0, Lzx7;->b:I
+
+    .line 162
+    .line 163
+    add-int/2addr v0, v1
+
+    .line 164
+    aget-byte p1, p1, v0
+
+    .line 165
+    .line 166
+    invoke-static {p1}, Lzx7;->e(B)Z
+
+    .line 167
+    .line 168
+    .line 169
+    move-result p1
+
+    .line 170
+    if-eqz p1, :cond_4
+
+    .line 171
+    .line 172
+    iget-object p1, p0, Lzx7;->a:[B
+
+    .line 173
+    .line 174
+    iget v0, p0, Lzx7;->b:I
+
+    .line 175
+    .line 176
+    add-int/2addr v0, v4
+
+    .line 177
+    aget-byte p1, p1, v0
+
+    .line 178
+    .line 179
+    invoke-static {p1}, Lzx7;->e(B)Z
+
+    .line 180
+    .line 181
+    .line 182
+    move-result p1
+
+    .line 183
+    if-eqz p1, :cond_4
+
+    .line 184
+    .line 185
+    iget-object p1, p0, Lzx7;->a:[B
+
+    .line 186
+    .line 187
+    iget v0, p0, Lzx7;->b:I
+
+    .line 188
+    .line 189
+    add-int/2addr v0, v5
+
+    .line 190
+    aget-byte p1, p1, v0
+
+    .line 191
+    .line 192
+    invoke-static {p1}, Lzx7;->e(B)Z
+
+    .line 193
+    .line 194
+    .line 195
+    move-result p1
+
+    .line 196
+    if-eqz p1, :cond_4
+
+    .line 197
+    .line 198
+    move p1, v3
+
+    .line 199
+    goto :goto_0
+
+    .line 200
+    :cond_4
+    move p1, v2
+
+    .line 201
+    :goto_0
+    if-eq p1, v1, :cond_9
+
+    .line 202
+    .line 203
+    if-eq p1, v4, :cond_8
+
+    .line 204
+    .line 205
+    if-eq p1, v5, :cond_7
+
+    .line 206
+    .line 207
+    if-eq p1, v3, :cond_6
+
+    .line 208
+    .line 209
+    :cond_5
+    return v2
+
+    .line 210
+    :cond_6
+    iget-object v0, p0, Lzx7;->a:[B
+
+    .line 211
+    .line 212
+    iget p0, p0, Lzx7;->b:I
+
+    .line 213
+    .line 214
+    aget-byte v1, v0, p0
+
+    .line 215
+    .line 216
+    add-int/lit8 v2, p0, 0x1
+
+    .line 217
+    .line 218
+    aget-byte v2, v0, v2
+
+    .line 219
+    .line 220
+    add-int/lit8 v3, p0, 0x2
+
+    .line 221
+    .line 222
+    aget-byte v3, v0, v3
+
+    .line 223
+    .line 224
+    add-int/2addr p0, v5
+
+    .line 225
+    aget-byte p0, v0, p0
+
+    .line 226
+    .line 227
+    invoke-static {v1, v2, v3, p0}, Lzx7;->b(IIII)I
+
+    .line 228
+    .line 229
+    .line 230
+    move-result p0
+
+    .line 231
+    :goto_1
+    move v1, p1
+
+    .line 232
+    goto :goto_3
+
+    .line 233
+    :cond_7
+    iget-object v0, p0, Lzx7;->a:[B
+
+    .line 234
+    .line 235
+    iget p0, p0, Lzx7;->b:I
+
+    .line 236
+    .line 237
+    aget-byte v1, v0, p0
+
+    .line 238
+    .line 239
+    and-int/lit8 v1, v1, 0xf
+
+    .line 240
+    .line 241
+    add-int/lit8 v3, p0, 0x1
+
+    .line 242
+    .line 243
+    aget-byte v3, v0, v3
+
+    .line 244
+    .line 245
+    add-int/2addr p0, v4
+
+    .line 246
+    aget-byte p0, v0, p0
+
+    .line 247
+    .line 248
+    invoke-static {v2, v1, v3, p0}, Lzx7;->b(IIII)I
+
+    .line 249
+    .line 250
+    .line 251
+    move-result p0
+
+    .line 252
+    goto :goto_1
+
+    .line 253
+    :cond_8
+    iget-object v0, p0, Lzx7;->a:[B
+
+    .line 254
+    .line 255
+    iget p0, p0, Lzx7;->b:I
+
+    .line 256
+    .line 257
+    aget-byte v3, v0, p0
+
+    .line 258
+    .line 259
+    add-int/2addr p0, v1
+
+    .line 260
+    aget-byte p0, v0, p0
+
+    .line 261
+    .line 262
+    invoke-static {v2, v2, v3, p0}, Lzx7;->b(IIII)I
+
+    .line 263
+    .line 264
+    .line 265
+    move-result p0
+
+    .line 266
+    goto :goto_1
+
+    .line 267
+    :cond_9
+    iget-object v0, p0, Lzx7;->a:[B
+
+    .line 268
+    .line 269
+    iget p0, p0, Lzx7;->b:I
+
+    .line 270
+    .line 271
+    aget-byte p0, v0, p0
+
+    .line 272
+    .line 273
+    and-int/lit16 p0, p0, 0xff
+
+    .line 274
+    .line 275
+    goto :goto_1
+
+    .line 276
+    :cond_a
+    sget-object v0, Ljava/nio/charset/StandardCharsets;->UTF_16LE:Ljava/nio/charset/Charset;
+
+    .line 277
+    .line 278
+    invoke-virtual {p1, v0}, Ljava/nio/charset/Charset;->equals(Ljava/lang/Object;)Z
+
+    .line 279
+    .line 280
+    .line 281
+    move-result p1
+
+    .line 282
+    if-eqz p1, :cond_b
+
+    .line 283
+    .line 284
+    sget-object p1, Ljava/nio/ByteOrder;->LITTLE_ENDIAN:Ljava/nio/ByteOrder;
+
+    .line 285
+    .line 286
+    goto :goto_2
+
+    .line 287
+    :cond_b
+    sget-object p1, Ljava/nio/ByteOrder;->BIG_ENDIAN:Ljava/nio/ByteOrder;
+
+    .line 288
+    .line 289
+    :goto_2
+    invoke-virtual {p0, v2, p1}, Lzx7;->g(ILjava/nio/ByteOrder;)C
+
+    .line 290
+    .line 291
+    .line 292
+    move-result v0
+
+    .line 293
+    invoke-static {v0}, Ljava/lang/Character;->isHighSurrogate(C)Z
+
+    .line 294
+    .line 295
+    .line 296
+    move-result v1
+
+    .line 297
+    if-eqz v1, :cond_c
+
+    .line 298
+    .line 299
+    invoke-virtual {p0}, Lzx7;->a()I
+
+    .line 300
+    .line 301
+    .line 302
+    move-result v1
+
+    .line 303
+    if-lt v1, v3, :cond_c
+
+    .line 304
+    .line 305
+    invoke-virtual {p0, v4, p1}, Lzx7;->g(ILjava/nio/ByteOrder;)C
+
+    .line 306
+    .line 307
+    .line 308
+    move-result p0
+
+    .line 309
+    invoke-static {v0, p0}, Ljava/lang/Character;->toCodePoint(CC)I
+
+    .line 310
+    .line 311
+    .line 312
+    move-result p0
+
+    .line 313
+    move v1, v3
+
+    .line 314
+    goto :goto_3
+
+    .line 315
+    :cond_c
+    move p0, v0
+
+    .line 316
+    move v1, v4
+
+    .line 317
+    :goto_3
+    shl-int/lit8 p0, p0, 0x8
+
+    .line 318
+    .line 319
+    or-int/2addr p0, v1
+
+    .line 320
+    return p0
+
+    .line 321
+    :cond_d
+    iget p1, p0, Lzx7;->b:I
+
+    .line 322
+    .line 323
+    const-string v0, ", limit="
+
+    .line 324
+    .line 325
+    iget p0, p0, Lzx7;->c:I
+
+    .line 326
+    .line 327
+    const-string v1, "position="
+
+    .line 328
+    .line 329
+    invoke-static {v1, p1, v0, p0}, Lui4;->o(Ljava/lang/String;ILjava/lang/Object;I)V
+
+    .line 330
+    .line 331
+    .line 332
+    return v2
+.end method
+
+.method public final i()I
+    .locals 3
+
+    .line 1
+    invoke-virtual {p0}, Lzx7;->a()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    const/4 v1, 0x4
+
+    .line 6
+    if-lt v0, v1, :cond_0
+
+    .line 7
+    .line 8
+    invoke-virtual {p0}, Lzx7;->m()I
+
+    .line 9
+    .line 10
+    .line 11
+    move-result v0
+
+    .line 12
+    iget v2, p0, Lzx7;->b:I
+
+    .line 13
+    .line 14
+    sub-int/2addr v2, v1
+
+    .line 15
+    iput v2, p0, Lzx7;->b:I
+
+    .line 16
+    .line 17
+    return v0
+
+    .line 18
+    :cond_0
+    iget v0, p0, Lzx7;->b:I
+
+    .line 19
+    .line 20
+    const-string v1, ", limit="
+
+    .line 21
+    .line 22
+    iget p0, p0, Lzx7;->c:I
+
+    .line 23
+    .line 24
+    const-string v2, "position="
+
+    .line 25
+    .line 26
+    invoke-static {v2, v0, v1, p0}, Lui4;->o(Ljava/lang/String;ILjava/lang/Object;I)V
+
+    .line 27
+    .line 28
+    .line 29
+    const/4 p0, 0x0
+
+    .line 30
+    return p0
+.end method
+
+.method public final j()I
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    invoke-virtual {p0, v0}, Lzx7;->f(I)V
+
+    .line 3
+    .line 4
+    .line 5
+    iget-object v0, p0, Lzx7;->a:[B
+
+    .line 6
+    .line 7
+    iget p0, p0, Lzx7;->b:I
+
+    .line 8
+    .line 9
+    aget-byte p0, v0, p0
+
+    .line 10
+    .line 11
+    and-int/lit16 p0, p0, 0xff
+
+    .line 12
+    .line 13
+    return p0
+.end method
+
+.method public final k(II[B)V
+    .locals 2
+
+    .line 1
+    invoke-virtual {p0, p2}, Lzx7;->f(I)V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lzx7;->a:[B
+
+    .line 5
+    .line 6
+    iget v1, p0, Lzx7;->b:I
+
+    .line 7
+    .line 8
+    invoke-static {v0, v1, p3, p1, p2}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    .line 9
+    .line 10
+    .line 11
+    iget p1, p0, Lzx7;->b:I
+
+    .line 12
+    .line 13
+    add-int/2addr p1, p2
+
+    .line 14
+    iput p1, p0, Lzx7;->b:I
+
+    .line 15
+    .line 16
+    return-void
+.end method
+
+.method public final l(Ljava/nio/charset/Charset;[C)C
+    .locals 7
+
+    .line 1
+    invoke-virtual {p0}, Lzx7;->a()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    invoke-static {p1}, Lzx7;->d(Ljava/nio/charset/Charset;)I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v1
+
+    .line 9
+    const/4 v2, 0x0
+
+    .line 10
+    if-lt v0, v1, :cond_3
+
+    .line 11
+    .line 12
+    invoke-virtual {p0, p1}, Lzx7;->h(Ljava/nio/charset/Charset;)I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result p1
+
+    .line 16
+    if-eqz p1, :cond_3
+
+    .line 17
+    .line 18
+    ushr-int/lit8 v0, p1, 0x8
+
+    .line 19
+    .line 20
+    int-to-long v0, v0
+
+    .line 21
+    const/16 v3, 0x20
+
+    .line 22
+    .line 23
+    shr-long v3, v0, v3
+
+    .line 24
+    .line 25
+    const-wide/16 v5, 0x0
+
+    .line 26
+    .line 27
+    cmp-long v3, v3, v5
+
+    .line 28
+    .line 29
+    const/4 v4, 0x1
+
+    .line 30
+    if-nez v3, :cond_0
+
+    .line 31
+    .line 32
+    move v3, v4
+
+    .line 33
+    goto :goto_0
+
+    .line 34
+    :cond_0
+    move v3, v2
+
+    .line 35
+    :goto_0
+    const-string v5, "out of range: %s"
+
+    .line 36
+    .line 37
+    invoke-static {v0, v1, v5, v3}, Lfhh;->d(JLjava/lang/String;Z)V
+
+    .line 38
+    .line 39
+    .line 40
+    long-to-int v0, v0
+
+    .line 41
+    invoke-static {v0}, Ljava/lang/Character;->isSupplementaryCodePoint(I)Z
+
+    .line 42
+    .line 43
+    .line 44
+    move-result v1
+
+    .line 45
+    if-nez v1, :cond_3
+
+    .line 46
+    .line 47
+    int-to-long v0, v0
+
+    .line 48
+    long-to-int v3, v0
+
+    .line 49
+    int-to-char v3, v3
+
+    .line 50
+    int-to-long v5, v3
+
+    .line 51
+    cmp-long v5, v5, v0
+
+    .line 52
+    .line 53
+    if-eqz v5, :cond_1
+
+    .line 54
+    .line 55
+    move v4, v2
+
+    .line 56
+    :cond_1
+    const-string v5, "Out of range: %s"
+
+    .line 57
+    .line 58
+    invoke-static {v0, v1, v5, v4}, Lfhh;->d(JLjava/lang/String;Z)V
+
+    .line 59
+    .line 60
+    .line 61
+    array-length v0, p2
+
+    .line 62
+    move v1, v2
+
+    .line 63
+    :goto_1
+    if-ge v1, v0, :cond_3
+
+    .line 64
+    .line 65
+    aget-char v4, p2, v1
+
+    .line 66
+    .line 67
+    if-ne v4, v3, :cond_2
+
+    .line 68
+    .line 69
+    iget p2, p0, Lzx7;->b:I
+
+    .line 70
+    .line 71
+    and-int/lit16 p1, p1, 0xff
+
+    .line 72
+    .line 73
+    int-to-long v0, p1
+
+    .line 74
+    invoke-static {v0, v1}, Lcbh;->b(J)I
+
+    .line 75
+    .line 76
+    .line 77
+    move-result p1
+
+    .line 78
+    add-int/2addr p1, p2
+
+    .line 79
+    iput p1, p0, Lzx7;->b:I
+
+    .line 80
+    .line 81
+    return v3
+
+    .line 82
+    :cond_2
+    add-int/lit8 v1, v1, 0x1
+
+    .line 83
+    .line 84
+    goto :goto_1
+
+    .line 85
+    :cond_3
+    return v2
+.end method
+
+.method public final m()I
+    .locals 6
+
+    .line 1
+    const/4 v0, 0x4
+
+    .line 2
+    invoke-virtual {p0, v0}, Lzx7;->f(I)V
+
+    .line 3
+    .line 4
+    .line 5
+    iget-object v1, p0, Lzx7;->a:[B
+
+    .line 6
+    .line 7
+    iget v2, p0, Lzx7;->b:I
+
+    .line 8
+    .line 9
+    add-int/lit8 v3, v2, 0x1
+
+    .line 10
+    .line 11
+    iput v3, p0, Lzx7;->b:I
+
+    .line 12
+    .line 13
+    aget-byte v4, v1, v2
+
+    .line 14
+    .line 15
+    and-int/lit16 v4, v4, 0xff
+
+    .line 16
+    .line 17
+    shl-int/lit8 v4, v4, 0x18
+
+    .line 18
+    .line 19
+    add-int/lit8 v5, v2, 0x2
+
+    .line 20
+    .line 21
+    iput v5, p0, Lzx7;->b:I
+
+    .line 22
+    .line 23
+    aget-byte v3, v1, v3
+
+    .line 24
+    .line 25
+    and-int/lit16 v3, v3, 0xff
+
+    .line 26
+    .line 27
+    shl-int/lit8 v3, v3, 0x10
+
+    .line 28
+    .line 29
+    or-int/2addr v4, v3
+
+    .line 30
+    add-int/lit8 v3, v2, 0x3
+
+    .line 31
+    .line 32
+    iput v3, p0, Lzx7;->b:I
+
+    .line 33
+    .line 34
+    aget-byte v5, v1, v5
+
+    .line 35
+    .line 36
+    and-int/lit16 v5, v5, 0xff
+
+    .line 37
+    .line 38
+    shl-int/lit8 v5, v5, 0x8
+
+    .line 39
+    .line 40
+    or-int/2addr v4, v5
+
+    .line 41
+    add-int/2addr v2, v0
+
+    .line 42
+    iput v2, p0, Lzx7;->b:I
+
+    .line 43
+    .line 44
+    aget-byte p0, v1, v3
+
+    .line 45
+    .line 46
+    and-int/lit16 p0, p0, 0xff
+
+    .line 47
+    .line 48
+    or-int/2addr v4, p0
+
+    .line 49
+    return v4
+.end method
+
+.method public final n(Ljava/nio/charset/Charset;)Ljava/lang/String;
+    .locals 4
+
+    .line 1
+    sget-object v0, Lzx7;->f:Lwn5;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1}, Lfn5;->contains(Ljava/lang/Object;)Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    const-string v1, "Unsupported charset: %s"
+
+    .line 8
+    .line 9
+    invoke-static {v0, v1, p1}, Lfhh;->h(ZLjava/lang/String;Ljava/lang/Object;)V
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-virtual {p0}, Lzx7;->a()I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
+
+    .line 16
+    const/4 v1, 0x0
+
+    .line 17
+    if-nez v0, :cond_0
+
+    .line 18
+    .line 19
+    return-object v1
+
+    .line 20
+    :cond_0
+    sget-object v0, Ljava/nio/charset/StandardCharsets;->US_ASCII:Ljava/nio/charset/Charset;
+
+    .line 21
+    .line 22
+    invoke-virtual {p1, v0}, Ljava/nio/charset/Charset;->equals(Ljava/lang/Object;)Z
+
+    .line 23
+    .line 24
+    .line 25
+    move-result v2
+
+    .line 26
+    if-nez v2, :cond_1
+
+    .line 27
+    .line 28
+    invoke-virtual {p0}, Lzx7;->J()Ljava/nio/charset/Charset;
+
+    .line 29
+    .line 30
+    .line 31
+    :cond_1
+    sget-object v2, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+
+    .line 32
+    .line 33
+    invoke-virtual {p1, v2}, Ljava/nio/charset/Charset;->equals(Ljava/lang/Object;)Z
+
+    .line 34
+    .line 35
+    .line 36
+    move-result v2
+
+    .line 37
+    if-nez v2, :cond_3
+
+    .line 38
+    .line 39
+    invoke-virtual {p1, v0}, Ljava/nio/charset/Charset;->equals(Ljava/lang/Object;)Z
+
+    .line 40
+    .line 41
+    .line 42
+    move-result v0
+
+    .line 43
+    if-nez v0, :cond_3
+
+    .line 44
+    .line 45
+    sget-object v0, Ljava/nio/charset/StandardCharsets;->UTF_16:Ljava/nio/charset/Charset;
+
+    .line 46
+    .line 47
+    invoke-virtual {p1, v0}, Ljava/nio/charset/Charset;->equals(Ljava/lang/Object;)Z
+
+    .line 48
+    .line 49
+    .line 50
+    move-result v0
+
+    .line 51
+    if-nez v0, :cond_2
+
+    .line 52
+    .line 53
+    sget-object v0, Ljava/nio/charset/StandardCharsets;->UTF_16LE:Ljava/nio/charset/Charset;
+
+    .line 54
+    .line 55
+    invoke-virtual {p1, v0}, Ljava/nio/charset/Charset;->equals(Ljava/lang/Object;)Z
+
+    .line 56
+    .line 57
+    .line 58
+    move-result v0
+
+    .line 59
+    if-nez v0, :cond_2
+
+    .line 60
+    .line 61
+    sget-object v0, Ljava/nio/charset/StandardCharsets;->UTF_16BE:Ljava/nio/charset/Charset;
+
+    .line 62
+    .line 63
+    invoke-virtual {p1, v0}, Ljava/nio/charset/Charset;->equals(Ljava/lang/Object;)Z
+
+    .line 64
+    .line 65
+    .line 66
+    move-result v0
+
+    .line 67
+    if-nez v0, :cond_2
+
+    .line 68
+    .line 69
+    const-string p0, "Unsupported charset: "
+
+    .line 70
+    .line 71
+    invoke-static {p1, p0}, Lkp5;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 72
+    .line 73
+    .line 74
+    return-object v1
+
+    .line 75
+    :cond_2
+    const/4 v0, 0x2
+
+    .line 76
+    goto :goto_0
+
+    .line 77
+    :cond_3
+    const/4 v0, 0x1
+
+    .line 78
+    :goto_0
+    iget v1, p0, Lzx7;->b:I
+
+    .line 79
+    .line 80
+    :goto_1
+    iget v2, p0, Lzx7;->c:I
+
+    .line 81
+    .line 82
+    add-int/lit8 v3, v0, -0x1
+
+    .line 83
+    .line 84
+    sub-int v3, v2, v3
+
+    .line 85
+    .line 86
+    if-ge v1, v3, :cond_9
+
+    .line 87
+    .line 88
+    sget-object v2, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+
+    .line 89
+    .line 90
+    invoke-virtual {p1, v2}, Ljava/nio/charset/Charset;->equals(Ljava/lang/Object;)Z
+
+    .line 91
+    .line 92
+    .line 93
+    move-result v2
+
+    .line 94
+    if-nez v2, :cond_4
+
+    .line 95
+    .line 96
+    sget-object v2, Ljava/nio/charset/StandardCharsets;->US_ASCII:Ljava/nio/charset/Charset;
+
+    .line 97
+    .line 98
+    invoke-virtual {p1, v2}, Ljava/nio/charset/Charset;->equals(Ljava/lang/Object;)Z
+
+    .line 99
+    .line 100
+    .line 101
+    move-result v2
+
+    .line 102
+    if-eqz v2, :cond_5
+
+    .line 103
+    .line 104
+    :cond_4
+    iget-object v2, p0, Lzx7;->a:[B
+
+    .line 105
+    .line 106
+    aget-byte v2, v2, v1
+
+    .line 107
+    .line 108
+    invoke-static {v2}, Ljwe;->R(I)Z
+
+    .line 109
+    .line 110
+    .line 111
+    move-result v2
+
+    .line 112
+    if-nez v2, :cond_a
+
+    .line 113
+    .line 114
+    :cond_5
+    sget-object v2, Ljava/nio/charset/StandardCharsets;->UTF_16:Ljava/nio/charset/Charset;
+
+    .line 115
+    .line 116
+    invoke-virtual {p1, v2}, Ljava/nio/charset/Charset;->equals(Ljava/lang/Object;)Z
+
+    .line 117
+    .line 118
+    .line 119
+    move-result v2
+
+    .line 120
+    if-nez v2, :cond_6
+
+    .line 121
+    .line 122
+    sget-object v2, Ljava/nio/charset/StandardCharsets;->UTF_16BE:Ljava/nio/charset/Charset;
+
+    .line 123
+    .line 124
+    invoke-virtual {p1, v2}, Ljava/nio/charset/Charset;->equals(Ljava/lang/Object;)Z
+
+    .line 125
+    .line 126
+    .line 127
+    move-result v2
+
+    .line 128
+    if-eqz v2, :cond_7
+
+    .line 129
+    .line 130
+    :cond_6
+    iget-object v2, p0, Lzx7;->a:[B
+
+    .line 131
+    .line 132
+    aget-byte v3, v2, v1
 
     .line 133
     .line 134
-    .line 135
-    :cond_3
-    return-void
+    if-nez v3, :cond_7
 
+    .line 135
     .line 136
-    :cond_4
-    if-eqz v5, :cond_b
+    add-int/lit8 v3, v1, 0x1
 
     .line 137
     .line 138
-    new-instance v10, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;
+    aget-byte v2, v2, v3
 
     .line 139
     .line 140
-    invoke-direct {v10}, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;-><init>()V
+    invoke-static {v2}, Ljwe;->R(I)Z
 
     .line 141
     .line 142
     .line 143
-    iget-object v12, v5, Lorg/telegram/tgnet/TLRPC$TL_secureRequiredType;->type:Lorg/telegram/tgnet/TLRPC$SecureValueType;
+    move-result v2
 
     .line 144
+    if-nez v2, :cond_a
+
     .line 145
-    iput-object v12, v10, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;->type:Lorg/telegram/tgnet/TLRPC$SecureValueType;
-
     .line 146
-    .line 147
-    invoke-static/range {p5 .. p5}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+    :cond_7
+    sget-object v2, Ljava/nio/charset/StandardCharsets;->UTF_16LE:Ljava/nio/charset/Charset;
 
+    .line 147
     .line 148
+    invoke-virtual {p1, v2}, Ljava/nio/charset/Charset;->equals(Ljava/lang/Object;)Z
+
     .line 149
     .line 150
-    move-result v12
-
     .line 151
-    if-nez v12, :cond_5
+    move-result v2
 
     .line 152
+    if-eqz v2, :cond_8
+
     .line 153
-    iget v12, v10, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;->flags:I
-
     .line 154
+    iget-object v2, p0, Lzx7;->a:[B
+
     .line 155
-    or-int/lit8 v12, v12, 0x1
-
     .line 156
+    add-int/lit8 v3, v1, 0x1
+
     .line 157
-    iput v12, v10, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;->flags:I
-
     .line 158
-    .line 159
-    invoke-static/range {p5 .. p5}, Lnl;->i1(Ljava/lang/String;)[B
+    aget-byte v3, v2, v3
 
+    .line 159
     .line 160
+    if-nez v3, :cond_8
+
     .line 161
     .line 162
-    move-result-object v12
+    aget-byte v2, v2, v1
 
     .line 163
-    invoke-virtual {v4, v12}, Lsy7;->d1([B)Lkj2;
-
     .line 164
+    invoke-static {v2}, Ljwe;->R(I)Z
+
     .line 165
     .line 166
-    move-result-object v12
-
     .line 167
-    new-instance v13, Lorg/telegram/tgnet/TLRPC$TL_secureData;
+    move-result v2
 
     .line 168
-    .line 169
-    invoke-direct {v13}, Lorg/telegram/tgnet/TLRPC$TL_secureData;-><init>()V
+    if-nez v2, :cond_a
 
+    .line 169
     .line 170
+    :cond_8
+    add-int/2addr v1, v0
+
     .line 171
+    goto :goto_1
+
     .line 172
-    iput-object v13, v10, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;->data:Lorg/telegram/tgnet/TLRPC$TL_secureData;
+    :cond_9
+    move v1, v2
 
     .line 173
-    .line 174
-    iget-object v14, v12, Lkj2;->c:Ljava/lang/Object;
+    :cond_a
+    iget v0, p0, Lzx7;->b:I
 
+    .line 174
     .line 175
+    sub-int/2addr v1, v0
+
     .line 176
-    check-cast v14, [B
+    invoke-virtual {p0, v1, p1}, Lzx7;->y(ILjava/nio/charset/Charset;)Ljava/lang/String;
 
     .line 177
     .line 178
-    iput-object v14, v13, Lorg/telegram/tgnet/TLRPC$TL_secureData;->data:[B
-
     .line 179
+    move-result-object v0
+
     .line 180
-    iget-object v14, v12, Lkj2;->d:Ljava/lang/Object;
+    iget v1, p0, Lzx7;->b:I
 
     .line 181
     .line 182
-    check-cast v14, [B
+    iget v2, p0, Lzx7;->c:I
 
     .line 183
     .line 184
-    iput-object v14, v13, Lorg/telegram/tgnet/TLRPC$TL_secureData;->data_hash:[B
+    if-eq v1, v2, :cond_b
 
     .line 185
     .line 186
-    iget-object v12, v12, Lkj2;->a:Ljava/lang/Object;
+    sget-object v1, Lzx7;->d:[C
 
     .line 187
     .line 188
-    check-cast v12, [B
+    invoke-virtual {p0, p1, v1}, Lzx7;->l(Ljava/nio/charset/Charset;[C)C
 
     .line 189
     .line 190
-    iput-object v12, v13, Lorg/telegram/tgnet/TLRPC$TL_secureData;->secret:[B
-
     .line 191
+    move-result v1
+
     .line 192
-    :cond_5
-    if-eqz p9, :cond_6
+    const/16 v2, 0xd
 
     .line 193
     .line 194
-    invoke-static/range {p9 .. p9}, Lzx7;->a(Ldw9;)Lorg/telegram/tgnet/TLRPC$InputSecureFile;
+    if-ne v1, v2, :cond_b
 
     .line 195
     .line 196
-    .line 197
-    move-result-object v12
+    sget-object v1, Lzx7;->e:[C
 
+    .line 197
     .line 198
-    iput-object v12, v10, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;->front_side:Lorg/telegram/tgnet/TLRPC$InputSecureFile;
+    invoke-virtual {p0, p1, v1}, Lzx7;->l(Ljava/nio/charset/Charset;[C)C
 
     .line 199
     .line 200
-    iget v12, v10, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;->flags:I
-
     .line 201
-    .line 202
-    or-int/lit8 v12, v12, 0x2
-
-    .line 203
-    .line 204
-    iput v12, v10, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;->flags:I
-
-    .line 205
-    .line 206
-    :cond_6
-    if-eqz p10, :cond_7
-
-    .line 207
-    .line 208
-    invoke-static/range {p10 .. p10}, Lzx7;->a(Ldw9;)Lorg/telegram/tgnet/TLRPC$InputSecureFile;
-
-    .line 209
-    .line 210
-    .line 211
-    move-result-object v12
-
-    .line 212
-    iput-object v12, v10, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;->reverse_side:Lorg/telegram/tgnet/TLRPC$InputSecureFile;
-
-    .line 213
-    .line 214
-    iget v12, v10, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;->flags:I
-
-    .line 215
-    .line 216
-    or-int/lit8 v12, v12, 0x4
-
-    .line 217
-    .line 218
-    iput v12, v10, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;->flags:I
-
-    .line 219
-    .line 220
-    :cond_7
-    if-eqz p7, :cond_8
-
-    .line 221
-    .line 222
-    invoke-static/range {p7 .. p7}, Lzx7;->a(Ldw9;)Lorg/telegram/tgnet/TLRPC$InputSecureFile;
-
-    .line 223
-    .line 224
-    .line 225
-    move-result-object v12
-
-    .line 226
-    iput-object v12, v10, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;->selfie:Lorg/telegram/tgnet/TLRPC$InputSecureFile;
-
-    .line 227
-    .line 228
-    iget v12, v10, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;->flags:I
-
-    .line 229
-    .line 230
-    or-int/lit8 v12, v12, 0x8
-
-    .line 231
-    .line 232
-    iput v12, v10, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;->flags:I
-
-    .line 233
-    .line 234
-    :cond_8
-    const/4 v12, 0x0
-
-    .line 235
-    if-eqz v11, :cond_9
-
-    .line 236
-    .line 237
-    invoke-virtual {v11}, Ljava/util/ArrayList;->isEmpty()Z
-
-    .line 238
-    .line 239
-    .line 240
-    move-result v13
-
-    .line 241
-    if-nez v13, :cond_9
-
-    .line 242
-    .line 243
-    iget v13, v10, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;->flags:I
-
-    .line 244
-    .line 245
-    or-int/lit8 v13, v13, 0x40
-
-    .line 246
-    .line 247
-    iput v13, v10, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;->flags:I
-
-    .line 248
-    .line 249
-    invoke-virtual {v11}, Ljava/util/ArrayList;->size()I
-
-    .line 250
-    .line 251
-    .line 252
-    move-result v13
-
-    .line 253
-    move v14, v12
-
-    .line 254
-    :goto_2
-    if-ge v14, v13, :cond_9
-
-    .line 255
-    .line 256
-    iget-object v15, v10, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;->translation:Ljava/util/ArrayList;
-
-    .line 257
-    .line 258
-    invoke-virtual {v11, v14}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 259
-    .line 260
-    .line 261
-    move-result-object v16
-
-    .line 262
-    check-cast v16, Ldw9;
-
-    .line 263
-    .line 264
-    invoke-static/range {v16 .. v16}, Lzx7;->a(Ldw9;)Lorg/telegram/tgnet/TLRPC$InputSecureFile;
-
-    .line 265
-    .line 266
-    .line 267
-    move-result-object v8
-
-    .line 268
-    invoke-virtual {v15, v8}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 269
-    .line 270
-    .line 271
-    add-int/lit8 v14, v14, 0x1
-
-    .line 272
-    .line 273
-    goto :goto_2
-
-    .line 274
-    :cond_9
-    if-eqz v7, :cond_a
-
-    .line 275
-    .line 276
-    invoke-virtual {v7}, Ljava/util/ArrayList;->isEmpty()Z
-
-    .line 277
-    .line 278
-    .line 279
-    move-result v8
-
-    .line 280
-    if-nez v8, :cond_a
-
-    .line 281
-    .line 282
-    iget v8, v10, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;->flags:I
-
-    .line 283
-    .line 284
-    or-int/lit8 v8, v8, 0x10
-
-    .line 285
-    .line 286
-    iput v8, v10, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;->flags:I
-
-    .line 287
-    .line 288
-    invoke-virtual {v7}, Ljava/util/ArrayList;->size()I
-
-    .line 289
-    .line 290
-    .line 291
-    move-result v8
-
-    .line 292
-    :goto_3
-    if-ge v12, v8, :cond_a
-
-    .line 293
-    .line 294
-    iget-object v13, v10, Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;->files:Ljava/util/ArrayList;
-
-    .line 295
-    .line 296
-    invoke-virtual {v7, v12}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 297
-    .line 298
-    .line 299
-    move-result-object v14
-
-    .line 300
-    check-cast v14, Ldw9;
-
-    .line 301
-    .line 302
-    invoke-static {v14}, Lzx7;->a(Ldw9;)Lorg/telegram/tgnet/TLRPC$InputSecureFile;
-
-    .line 303
-    .line 304
-    .line 305
-    move-result-object v14
-
-    .line 306
-    invoke-virtual {v13, v14}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 307
-    .line 308
-    .line 309
-    add-int/lit8 v12, v12, 0x1
-
-    .line 310
-    .line 311
-    goto :goto_3
-
-    .line 312
-    :cond_a
-    if-eqz v9, :cond_c
-
-    .line 313
-    .line 314
-    move-object v0, v10
-
-    .line 315
     :cond_b
-    const/16 v16, 0x0
+    return-object v0
+.end method
 
-    .line 316
-    .line 317
-    goto :goto_4
+.method public final o()I
+    .locals 6
 
-    .line 318
-    :cond_c
-    move-object/from16 v16, v10
+    .line 1
+    const/4 v0, 0x4
 
-    .line 319
-    .line 320
-    :goto_4
-    new-instance v8, Lorg/telegram/tgnet/tl/TL_account$saveSecureValue;
+    .line 2
+    invoke-virtual {p0, v0}, Lzx7;->f(I)V
 
-    .line 321
-    .line 322
-    invoke-direct {v8}, Lorg/telegram/tgnet/tl/TL_account$saveSecureValue;-><init>()V
+    .line 3
+    .line 4
+    .line 5
+    iget-object v1, p0, Lzx7;->a:[B
 
-    .line 323
-    .line 324
-    .line 325
-    iput-object v0, v8, Lorg/telegram/tgnet/tl/TL_account$saveSecureValue;->value:Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;
+    .line 6
+    .line 7
+    iget v2, p0, Lzx7;->b:I
 
-    .line 326
-    .line 327
-    iget-wide v9, v4, Lsy7;->c1:J
+    .line 8
+    .line 9
+    add-int/lit8 v3, v2, 0x1
 
-    .line 328
-    .line 329
-    iput-wide v9, v8, Lorg/telegram/tgnet/tl/TL_account$saveSecureValue;->secure_secret_id:J
+    .line 10
+    .line 11
+    iput v3, p0, Lzx7;->b:I
 
-    .line 330
-    .line 331
-    invoke-static {v4}, Lsy7;->g0(Lsy7;)I
+    .line 12
+    .line 13
+    aget-byte v4, v1, v2
 
-    .line 332
-    .line 333
-    .line 334
+    .line 14
+    .line 15
+    and-int/lit16 v4, v4, 0xff
+
+    .line 16
+    .line 17
+    add-int/lit8 v5, v2, 0x2
+
+    .line 18
+    .line 19
+    iput v5, p0, Lzx7;->b:I
+
+    .line 20
+    .line 21
+    aget-byte v3, v1, v3
+
+    .line 22
+    .line 23
+    and-int/lit16 v3, v3, 0xff
+
+    .line 24
+    .line 25
+    shl-int/lit8 v3, v3, 0x8
+
+    .line 26
+    .line 27
+    or-int/2addr v4, v3
+
+    .line 28
+    add-int/lit8 v3, v2, 0x3
+
+    .line 29
+    .line 30
+    iput v3, p0, Lzx7;->b:I
+
+    .line 31
+    .line 32
+    aget-byte v5, v1, v5
+
+    .line 33
+    .line 34
+    and-int/lit16 v5, v5, 0xff
+
+    .line 35
+    .line 36
+    shl-int/lit8 v5, v5, 0x10
+
+    .line 37
+    .line 38
+    or-int/2addr v4, v5
+
+    .line 39
+    add-int/2addr v2, v0
+
+    .line 40
+    iput v2, p0, Lzx7;->b:I
+
+    .line 41
+    .line 42
+    aget-byte p0, v1, v3
+
+    .line 43
+    .line 44
+    and-int/lit16 p0, p0, 0xff
+
+    .line 45
+    .line 46
+    shl-int/lit8 p0, p0, 0x18
+
+    .line 47
+    .line 48
+    or-int/2addr v4, p0
+
+    .line 49
+    return v4
+.end method
+
+.method public final p()J
+    .locals 11
+
+    .line 1
+    const/16 v0, 0x8
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, v0}, Lzx7;->f(I)V
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v1, p0, Lzx7;->a:[B
+
+    .line 7
+    .line 8
+    iget v2, p0, Lzx7;->b:I
+
+    .line 9
+    .line 10
+    add-int/lit8 v3, v2, 0x1
+
+    .line 11
+    .line 12
+    iput v3, p0, Lzx7;->b:I
+
+    .line 13
+    .line 14
+    aget-byte v4, v1, v2
+
+    .line 15
+    .line 16
+    int-to-long v4, v4
+
+    .line 17
+    const-wide/16 v6, 0xff
+
+    .line 18
+    .line 19
+    and-long/2addr v4, v6
+
+    .line 20
+    add-int/lit8 v8, v2, 0x2
+
+    .line 21
+    .line 22
+    iput v8, p0, Lzx7;->b:I
+
+    .line 23
+    .line 24
+    aget-byte v3, v1, v3
+
+    .line 25
+    .line 26
+    int-to-long v9, v3
+
+    .line 27
+    and-long/2addr v9, v6
+
+    .line 28
+    shl-long/2addr v9, v0
+
+    .line 29
+    or-long/2addr v4, v9
+
+    .line 30
+    add-int/lit8 v3, v2, 0x3
+
+    .line 31
+    .line 32
+    iput v3, p0, Lzx7;->b:I
+
+    .line 33
+    .line 34
+    aget-byte v8, v1, v8
+
+    .line 35
+    .line 36
+    int-to-long v8, v8
+
+    .line 37
+    and-long/2addr v8, v6
+
+    .line 38
+    const/16 v10, 0x10
+
+    .line 39
+    .line 40
+    shl-long/2addr v8, v10
+
+    .line 41
+    or-long/2addr v4, v8
+
+    .line 42
+    add-int/lit8 v8, v2, 0x4
+
+    .line 43
+    .line 44
+    iput v8, p0, Lzx7;->b:I
+
+    .line 45
+    .line 46
+    aget-byte v3, v1, v3
+
+    .line 47
+    .line 48
+    int-to-long v9, v3
+
+    .line 49
+    and-long/2addr v9, v6
+
+    .line 50
+    const/16 v3, 0x18
+
+    .line 51
+    .line 52
+    shl-long/2addr v9, v3
+
+    .line 53
+    or-long/2addr v4, v9
+
+    .line 54
+    add-int/lit8 v3, v2, 0x5
+
+    .line 55
+    .line 56
+    iput v3, p0, Lzx7;->b:I
+
+    .line 57
+    .line 58
+    aget-byte v8, v1, v8
+
+    .line 59
+    .line 60
+    int-to-long v8, v8
+
+    .line 61
+    and-long/2addr v8, v6
+
+    .line 62
+    const/16 v10, 0x20
+
+    .line 63
+    .line 64
+    shl-long/2addr v8, v10
+
+    .line 65
+    or-long/2addr v4, v8
+
+    .line 66
+    add-int/lit8 v8, v2, 0x6
+
+    .line 67
+    .line 68
+    iput v8, p0, Lzx7;->b:I
+
+    .line 69
+    .line 70
+    aget-byte v3, v1, v3
+
+    .line 71
+    .line 72
+    int-to-long v9, v3
+
+    .line 73
+    and-long/2addr v9, v6
+
+    .line 74
+    const/16 v3, 0x28
+
+    .line 75
+    .line 76
+    shl-long/2addr v9, v3
+
+    .line 77
+    or-long/2addr v4, v9
+
+    .line 78
+    add-int/lit8 v3, v2, 0x7
+
+    .line 79
+    .line 80
+    iput v3, p0, Lzx7;->b:I
+
+    .line 81
+    .line 82
+    aget-byte v8, v1, v8
+
+    .line 83
+    .line 84
+    int-to-long v8, v8
+
+    .line 85
+    and-long/2addr v8, v6
+
+    .line 86
+    const/16 v10, 0x30
+
+    .line 87
+    .line 88
+    shl-long/2addr v8, v10
+
+    .line 89
+    or-long/2addr v4, v8
+
+    .line 90
+    add-int/2addr v2, v0
+
+    .line 91
+    iput v2, p0, Lzx7;->b:I
+
+    .line 92
+    .line 93
+    aget-byte p0, v1, v3
+
+    .line 94
+    .line 95
+    int-to-long v0, p0
+
+    .line 96
+    and-long/2addr v0, v6
+
+    .line 97
+    const/16 p0, 0x38
+
+    .line 98
+    .line 99
+    shl-long/2addr v0, p0
+
+    .line 100
+    or-long/2addr v4, v0
+
+    .line 101
+    return-wide v4
+.end method
+
+.method public final q()S
+    .locals 5
+
+    .line 1
+    const/4 v0, 0x2
+
+    .line 2
+    invoke-virtual {p0, v0}, Lzx7;->f(I)V
+
+    .line 3
+    .line 4
+    .line 5
+    iget-object v1, p0, Lzx7;->a:[B
+
+    .line 6
+    .line 7
+    iget v2, p0, Lzx7;->b:I
+
+    .line 8
+    .line 9
+    add-int/lit8 v3, v2, 0x1
+
+    .line 10
+    .line 11
+    iput v3, p0, Lzx7;->b:I
+
+    .line 12
+    .line 13
+    aget-byte v4, v1, v2
+
+    .line 14
+    .line 15
+    and-int/lit16 v4, v4, 0xff
+
+    .line 16
+    .line 17
+    add-int/2addr v2, v0
+
+    .line 18
+    iput v2, p0, Lzx7;->b:I
+
+    .line 19
+    .line 20
+    aget-byte p0, v1, v3
+
+    .line 21
+    .line 22
+    and-int/lit16 p0, p0, 0xff
+
+    .line 23
+    .line 24
+    shl-int/lit8 p0, p0, 0x8
+
+    .line 25
+    .line 26
+    or-int/2addr v4, p0
+
+    .line 27
+    int-to-short p0, v4
+
+    .line 28
+    return p0
+.end method
+
+.method public final r()J
+    .locals 11
+
+    .line 1
+    const/4 v0, 0x4
+
+    .line 2
+    invoke-virtual {p0, v0}, Lzx7;->f(I)V
+
+    .line 3
+    .line 4
+    .line 5
+    iget-object v1, p0, Lzx7;->a:[B
+
+    .line 6
+    .line 7
+    iget v2, p0, Lzx7;->b:I
+
+    .line 8
+    .line 9
+    add-int/lit8 v3, v2, 0x1
+
+    .line 10
+    .line 11
+    iput v3, p0, Lzx7;->b:I
+
+    .line 12
+    .line 13
+    aget-byte v4, v1, v2
+
+    .line 14
+    .line 15
+    int-to-long v4, v4
+
+    .line 16
+    const-wide/16 v6, 0xff
+
+    .line 17
+    .line 18
+    and-long/2addr v4, v6
+
+    .line 19
+    add-int/lit8 v8, v2, 0x2
+
+    .line 20
+    .line 21
+    iput v8, p0, Lzx7;->b:I
+
+    .line 22
+    .line 23
+    aget-byte v3, v1, v3
+
+    .line 24
+    .line 25
+    int-to-long v9, v3
+
+    .line 26
+    and-long/2addr v9, v6
+
+    .line 27
+    const/16 v3, 0x8
+
+    .line 28
+    .line 29
+    shl-long/2addr v9, v3
+
+    .line 30
+    or-long/2addr v4, v9
+
+    .line 31
+    add-int/lit8 v3, v2, 0x3
+
+    .line 32
+    .line 33
+    iput v3, p0, Lzx7;->b:I
+
+    .line 34
+    .line 35
+    aget-byte v8, v1, v8
+
+    .line 36
+    .line 37
+    int-to-long v8, v8
+
+    .line 38
+    and-long/2addr v8, v6
+
+    .line 39
+    const/16 v10, 0x10
+
+    .line 40
+    .line 41
+    shl-long/2addr v8, v10
+
+    .line 42
+    or-long/2addr v4, v8
+
+    .line 43
+    add-int/2addr v2, v0
+
+    .line 44
+    iput v2, p0, Lzx7;->b:I
+
+    .line 45
+    .line 46
+    aget-byte p0, v1, v3
+
+    .line 47
+    .line 48
+    int-to-long v0, p0
+
+    .line 49
+    and-long/2addr v0, v6
+
+    .line 50
+    const/16 p0, 0x18
+
+    .line 51
+    .line 52
+    shl-long/2addr v0, p0
+
+    .line 53
+    or-long/2addr v4, v0
+
+    .line 54
+    return-wide v4
+.end method
+
+.method public final s()I
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lzx7;->o()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    if-ltz p0, :cond_0
+
+    .line 6
+    .line 7
+    return p0
+
+    .line 8
+    :cond_0
+    const-string v0, "Top bit not zero: "
+
+    .line 9
+    .line 10
+    invoke-static {p0, v0}, Lkx8;->m(ILjava/lang/String;)Ljava/lang/String;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p0
+
+    .line 14
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
+
+    .line 15
+    .line 16
+    .line 17
+    const/4 p0, 0x0
+
+    .line 18
+    return p0
+.end method
+
+.method public final t()I
+    .locals 5
+
+    .line 1
+    const/4 v0, 0x2
+
+    .line 2
+    invoke-virtual {p0, v0}, Lzx7;->f(I)V
+
+    .line 3
+    .line 4
+    .line 5
+    iget-object v1, p0, Lzx7;->a:[B
+
+    .line 6
+    .line 7
+    iget v2, p0, Lzx7;->b:I
+
+    .line 8
+    .line 9
+    add-int/lit8 v3, v2, 0x1
+
+    .line 10
+    .line 11
+    iput v3, p0, Lzx7;->b:I
+
+    .line 12
+    .line 13
+    aget-byte v4, v1, v2
+
+    .line 14
+    .line 15
+    and-int/lit16 v4, v4, 0xff
+
+    .line 16
+    .line 17
+    add-int/2addr v2, v0
+
+    .line 18
+    iput v2, p0, Lzx7;->b:I
+
+    .line 19
+    .line 20
+    aget-byte p0, v1, v3
+
+    .line 21
+    .line 22
+    and-int/lit16 p0, p0, 0xff
+
+    .line 23
+    .line 24
+    shl-int/lit8 p0, p0, 0x8
+
+    .line 25
+    .line 26
+    or-int/2addr v4, p0
+
+    .line 27
+    return v4
+.end method
+
+.method public final u()J
+    .locals 11
+
+    .line 1
+    const/16 v0, 0x8
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, v0}, Lzx7;->f(I)V
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v1, p0, Lzx7;->a:[B
+
+    .line 7
+    .line 8
+    iget v2, p0, Lzx7;->b:I
+
+    .line 9
+    .line 10
+    add-int/lit8 v3, v2, 0x1
+
+    .line 11
+    .line 12
+    iput v3, p0, Lzx7;->b:I
+
+    .line 13
+    .line 14
+    aget-byte v4, v1, v2
+
+    .line 15
+    .line 16
+    int-to-long v4, v4
+
+    .line 17
+    const-wide/16 v6, 0xff
+
+    .line 18
+    .line 19
+    and-long/2addr v4, v6
+
+    .line 20
+    const/16 v8, 0x38
+
+    .line 21
+    .line 22
+    shl-long/2addr v4, v8
+
+    .line 23
+    add-int/lit8 v8, v2, 0x2
+
+    .line 24
+    .line 25
+    iput v8, p0, Lzx7;->b:I
+
+    .line 26
+    .line 27
+    aget-byte v3, v1, v3
+
+    .line 28
+    .line 29
+    int-to-long v9, v3
+
+    .line 30
+    and-long/2addr v9, v6
+
+    .line 31
+    const/16 v3, 0x30
+
+    .line 32
+    .line 33
+    shl-long/2addr v9, v3
+
+    .line 34
+    or-long/2addr v4, v9
+
+    .line 35
+    add-int/lit8 v3, v2, 0x3
+
+    .line 36
+    .line 37
+    iput v3, p0, Lzx7;->b:I
+
+    .line 38
+    .line 39
+    aget-byte v8, v1, v8
+
+    .line 40
+    .line 41
+    int-to-long v8, v8
+
+    .line 42
+    and-long/2addr v8, v6
+
+    .line 43
+    const/16 v10, 0x28
+
+    .line 44
+    .line 45
+    shl-long/2addr v8, v10
+
+    .line 46
+    or-long/2addr v4, v8
+
+    .line 47
+    add-int/lit8 v8, v2, 0x4
+
+    .line 48
+    .line 49
+    iput v8, p0, Lzx7;->b:I
+
+    .line 50
+    .line 51
+    aget-byte v3, v1, v3
+
+    .line 52
+    .line 53
+    int-to-long v9, v3
+
+    .line 54
+    and-long/2addr v9, v6
+
+    .line 55
+    const/16 v3, 0x20
+
+    .line 56
+    .line 57
+    shl-long/2addr v9, v3
+
+    .line 58
+    or-long/2addr v4, v9
+
+    .line 59
+    add-int/lit8 v3, v2, 0x5
+
+    .line 60
+    .line 61
+    iput v3, p0, Lzx7;->b:I
+
+    .line 62
+    .line 63
+    aget-byte v8, v1, v8
+
+    .line 64
+    .line 65
+    int-to-long v8, v8
+
+    .line 66
+    and-long/2addr v8, v6
+
+    .line 67
+    const/16 v10, 0x18
+
+    .line 68
+    .line 69
+    shl-long/2addr v8, v10
+
+    .line 70
+    or-long/2addr v4, v8
+
+    .line 71
+    add-int/lit8 v8, v2, 0x6
+
+    .line 72
+    .line 73
+    iput v8, p0, Lzx7;->b:I
+
+    .line 74
+    .line 75
+    aget-byte v3, v1, v3
+
+    .line 76
+    .line 77
+    int-to-long v9, v3
+
+    .line 78
+    and-long/2addr v9, v6
+
+    .line 79
+    const/16 v3, 0x10
+
+    .line 80
+    .line 81
+    shl-long/2addr v9, v3
+
+    .line 82
+    or-long/2addr v4, v9
+
+    .line 83
+    add-int/lit8 v3, v2, 0x7
+
+    .line 84
+    .line 85
+    iput v3, p0, Lzx7;->b:I
+
+    .line 86
+    .line 87
+    aget-byte v8, v1, v8
+
+    .line 88
+    .line 89
+    int-to-long v8, v8
+
+    .line 90
+    and-long/2addr v8, v6
+
+    .line 91
+    shl-long/2addr v8, v0
+
+    .line 92
+    or-long/2addr v4, v8
+
+    .line 93
+    add-int/2addr v2, v0
+
+    .line 94
+    iput v2, p0, Lzx7;->b:I
+
+    .line 95
+    .line 96
+    aget-byte p0, v1, v3
+
+    .line 97
+    .line 98
+    int-to-long v0, p0
+
+    .line 99
+    and-long/2addr v0, v6
+
+    .line 100
+    or-long/2addr v4, v0
+
+    .line 101
+    return-wide v4
+.end method
+
+.method public final v()Ljava/lang/String;
+    .locals 6
+
+    .line 1
+    invoke-virtual {p0}, Lzx7;->a()I
+
+    .line 2
+    .line 3
+    .line 4
     move-result v0
 
-    .line 335
-    invoke-static {v0}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
+    .line 5
+    if-nez v0, :cond_0
 
-    .line 336
-    .line 337
-    .line 338
+    .line 6
+    .line 7
+    const/4 p0, 0x0
+
+    .line 8
+    return-object p0
+
+    .line 9
+    :cond_0
+    iget v0, p0, Lzx7;->b:I
+
+    .line 10
+    .line 11
+    :goto_0
+    iget v1, p0, Lzx7;->c:I
+
+    .line 12
+    .line 13
+    if-ge v0, v1, :cond_1
+
+    .line 14
+    .line 15
+    iget-object v1, p0, Lzx7;->a:[B
+
+    .line 16
+    .line 17
+    aget-byte v1, v1, v0
+
+    .line 18
+    .line 19
+    if-eqz v1, :cond_1
+
+    .line 20
+    .line 21
+    add-int/lit8 v0, v0, 0x1
+
+    .line 22
+    .line 23
+    goto :goto_0
+
+    .line 24
+    :cond_1
+    iget-object v1, p0, Lzx7;->a:[B
+
+    .line 25
+    .line 26
+    iget v2, p0, Lzx7;->b:I
+
+    .line 27
+    .line 28
+    sub-int v3, v0, v2
+
+    .line 29
+    .line 30
+    sget-object v4, Ljwe;->a:Ljava/lang/String;
+
+    .line 31
+    .line 32
+    new-instance v4, Ljava/lang/String;
+
+    .line 33
+    .line 34
+    sget-object v5, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+
+    .line 35
+    .line 36
+    invoke-direct {v4, v1, v2, v3, v5}, Ljava/lang/String;-><init>([BIILjava/nio/charset/Charset;)V
+
+    .line 37
+    .line 38
+    .line 39
+    iput v0, p0, Lzx7;->b:I
+
+    .line 40
+    .line 41
+    iget v1, p0, Lzx7;->c:I
+
+    .line 42
+    .line 43
+    if-ge v0, v1, :cond_2
+
+    .line 44
+    .line 45
+    add-int/lit8 v0, v0, 0x1
+
+    .line 46
+    .line 47
+    iput v0, p0, Lzx7;->b:I
+
+    .line 48
+    .line 49
+    :cond_2
+    return-object v4
+.end method
+
+.method public final w(I)Ljava/lang/String;
+    .locals 5
+
+    .line 1
+    sget-object v0, Lzx7;->g:Ljava/util/concurrent/atomic/AtomicReference;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
     move-result-object v0
 
-    .line 339
-    move-object v4, v0
+    .line 7
+    check-cast v0, Ljava/lang/Boolean;
 
-    .line 340
-    new-instance v0, Lyx7;
+    .line 8
+    .line 9
+    if-eqz v0, :cond_0
 
-    .line 341
-    .line 342
-    move-object/from16 v15, p0
+    .line 10
+    .line 11
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
 
-    .line 343
-    .line 344
-    move-object/from16 v12, p3
+    .line 12
+    .line 13
+    .line 14
+    move-result v0
 
-    .line 345
-    .line 346
-    move-object/from16 v13, p5
+    .line 15
+    goto :goto_0
 
-    .line 347
-    .line 348
-    move-object/from16 v9, p9
+    .line 16
+    :cond_0
+    sget-boolean v0, Lyx7;->a:Z
 
-    .line 349
-    .line 350
-    move-object/from16 v10, p10
+    .line 17
+    .line 18
+    :goto_0
+    if-eqz v0, :cond_1
 
-    .line 351
-    .line 352
-    move-object/from16 v14, p11
+    .line 19
+    .line 20
+    invoke-virtual {p0}, Lzx7;->a()I
 
-    .line 353
-    .line 354
-    move-object/from16 v17, v4
+    .line 21
+    .line 22
+    .line 23
+    move-result v0
 
-    .line 355
-    .line 356
-    move-object v4, v8
+    .line 24
+    if-ge v0, p1, :cond_1
 
-    .line 357
-    move-object/from16 v8, p7
+    .line 25
+    .line 26
+    const-string v0, "bytesNeeded= "
 
-    .line 358
-    .line 359
-    invoke-direct/range {v0 .. v16}, Lyx7;-><init>(Lzx7;Lmx4;Ljava/lang/String;Lorg/telegram/tgnet/tl/TL_account$saveSecureValue;Lorg/telegram/tgnet/TLRPC$TL_secureRequiredType;Lorg/telegram/tgnet/TLRPC$TL_secureRequiredType;Ljava/util/ArrayList;Ldw9;Ldw9;Ldw9;Ljava/util/ArrayList;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Runnable;Lzx7;Lorg/telegram/tgnet/TLRPC$TL_inputSecureValue;)V
+    .line 27
+    .line 28
+    const-string v1, ", bytesLeft="
 
-    .line 360
-    .line 361
-    .line 362
-    move-object v1, v0
+    .line 29
+    .line 30
+    invoke-static {p1, v0, v1}, Llbb;->l(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 363
-    move-object/from16 v0, v17
+    .line 31
+    .line 32
+    .line 33
+    move-result-object p1
 
-    .line 364
-    .line 365
-    invoke-virtual {v0, v4, v1}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/RequestDelegate;)I
+    .line 34
+    invoke-virtual {p0}, Lzx7;->a()I
 
-    .line 366
-    .line 367
-    .line 368
-    return-void
+    .line 35
+    .line 36
+    .line 37
+    move-result p0
+
+    .line 38
+    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 39
+    .line 40
+    .line 41
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object p0
+
+    .line 45
+    new-instance p1, Ljava/lang/StringIndexOutOfBoundsException;
+
+    .line 46
+    .line 47
+    invoke-direct {p1, p0}, Ljava/lang/StringIndexOutOfBoundsException;-><init>(Ljava/lang/String;)V
+
+    .line 48
+    .line 49
+    .line 50
+    throw p1
+
+    .line 51
+    :cond_1
+    if-nez p1, :cond_2
+
+    .line 52
+    .line 53
+    const-string p0, ""
+
+    .line 54
+    .line 55
+    return-object p0
+
+    .line 56
+    :cond_2
+    iget v0, p0, Lzx7;->b:I
+
+    .line 57
+    .line 58
+    add-int v1, v0, p1
+
+    .line 59
+    .line 60
+    add-int/lit8 v1, v1, -0x1
+
+    .line 61
+    .line 62
+    iget v2, p0, Lzx7;->c:I
+
+    .line 63
+    .line 64
+    if-ge v1, v2, :cond_3
+
+    .line 65
+    .line 66
+    iget-object v2, p0, Lzx7;->a:[B
+
+    .line 67
+    .line 68
+    aget-byte v1, v2, v1
+
+    .line 69
+    .line 70
+    if-nez v1, :cond_3
+
+    .line 71
+    .line 72
+    add-int/lit8 v1, p1, -0x1
+
+    .line 73
+    .line 74
+    goto :goto_1
+
+    .line 75
+    :cond_3
+    move v1, p1
+
+    .line 76
+    :goto_1
+    iget-object v2, p0, Lzx7;->a:[B
+
+    .line 77
+    .line 78
+    sget-object v3, Ljwe;->a:Ljava/lang/String;
+
+    .line 79
+    .line 80
+    new-instance v3, Ljava/lang/String;
+
+    .line 81
+    .line 82
+    sget-object v4, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+
+    .line 83
+    .line 84
+    invoke-direct {v3, v2, v0, v1, v4}, Ljava/lang/String;-><init>([BIILjava/nio/charset/Charset;)V
+
+    .line 85
+    .line 86
+    .line 87
+    iget v0, p0, Lzx7;->b:I
+
+    .line 88
+    .line 89
+    add-int/2addr v0, p1
+
+    .line 90
+    iput v0, p0, Lzx7;->b:I
+
+    .line 91
+    .line 92
+    return-object v3
+.end method
+
+.method public final x()S
+    .locals 5
+
+    .line 1
+    const/4 v0, 0x2
+
+    .line 2
+    invoke-virtual {p0, v0}, Lzx7;->f(I)V
+
+    .line 3
+    .line 4
+    .line 5
+    iget-object v1, p0, Lzx7;->a:[B
+
+    .line 6
+    .line 7
+    iget v2, p0, Lzx7;->b:I
+
+    .line 8
+    .line 9
+    add-int/lit8 v3, v2, 0x1
+
+    .line 10
+    .line 11
+    iput v3, p0, Lzx7;->b:I
+
+    .line 12
+    .line 13
+    aget-byte v4, v1, v2
+
+    .line 14
+    .line 15
+    and-int/lit16 v4, v4, 0xff
+
+    .line 16
+    .line 17
+    shl-int/lit8 v4, v4, 0x8
+
+    .line 18
+    .line 19
+    add-int/2addr v2, v0
+
+    .line 20
+    iput v2, p0, Lzx7;->b:I
+
+    .line 21
+    .line 22
+    aget-byte p0, v1, v3
+
+    .line 23
+    .line 24
+    and-int/lit16 p0, p0, 0xff
+
+    .line 25
+    .line 26
+    or-int/2addr v4, p0
+
+    .line 27
+    int-to-short p0, v4
+
+    .line 28
+    return p0
+.end method
+
+.method public final y(ILjava/nio/charset/Charset;)Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    sget-object v0, Lzx7;->g:Ljava/util/concurrent/atomic/AtomicReference;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, Ljava/lang/Boolean;
+
+    .line 8
+    .line 9
+    if-eqz v0, :cond_0
+
+    .line 10
+    .line 11
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v0
+
+    .line 15
+    goto :goto_0
+
+    .line 16
+    :cond_0
+    sget-boolean v0, Lyx7;->a:Z
+
+    .line 17
+    .line 18
+    :goto_0
+    if-eqz v0, :cond_1
+
+    .line 19
+    .line 20
+    invoke-virtual {p0}, Lzx7;->a()I
+
+    .line 21
+    .line 22
+    .line 23
+    move-result v0
+
+    .line 24
+    if-ge v0, p1, :cond_1
+
+    .line 25
+    .line 26
+    const-string p2, "bytesNeeded= "
+
+    .line 27
+    .line 28
+    const-string v0, ", bytesLeft="
+
+    .line 29
+    .line 30
+    invoke-static {p1, p2, v0}, Llbb;->l(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object p1
+
+    .line 34
+    invoke-virtual {p0}, Lzx7;->a()I
+
+    .line 35
+    .line 36
+    .line 37
+    move-result p0
+
+    .line 38
+    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 39
+    .line 40
+    .line 41
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object p0
+
+    .line 45
+    new-instance p1, Ljava/lang/StringIndexOutOfBoundsException;
+
+    .line 46
+    .line 47
+    invoke-direct {p1, p0}, Ljava/lang/StringIndexOutOfBoundsException;-><init>(Ljava/lang/String;)V
+
+    .line 48
+    .line 49
+    .line 50
+    throw p1
+
+    .line 51
+    :cond_1
+    new-instance v0, Ljava/lang/String;
+
+    .line 52
+    .line 53
+    iget-object v1, p0, Lzx7;->a:[B
+
+    .line 54
+    .line 55
+    iget v2, p0, Lzx7;->b:I
+
+    .line 56
+    .line 57
+    invoke-direct {v0, v1, v2, p1, p2}, Ljava/lang/String;-><init>([BIILjava/nio/charset/Charset;)V
+
+    .line 58
+    .line 59
+    .line 60
+    iget p2, p0, Lzx7;->b:I
+
+    .line 61
+    .line 62
+    add-int/2addr p2, p1
+
+    .line 63
+    iput p2, p0, Lzx7;->b:I
+
+    .line 64
+    .line 65
+    return-object v0
+.end method
+
+.method public final z()I
+    .locals 3
+
+    .line 1
+    invoke-virtual {p0}, Lzx7;->A()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    invoke-virtual {p0}, Lzx7;->A()I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v1
+
+    .line 9
+    invoke-virtual {p0}, Lzx7;->A()I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v2
+
+    .line 13
+    invoke-virtual {p0}, Lzx7;->A()I
+
+    .line 14
+    .line 15
+    .line 16
+    move-result p0
+
+    .line 17
+    shl-int/lit8 v0, v0, 0x15
+
+    .line 18
+    .line 19
+    shl-int/lit8 v1, v1, 0xe
+
+    .line 20
+    .line 21
+    or-int/2addr v0, v1
+
+    .line 22
+    shl-int/lit8 v2, v2, 0x7
+
+    .line 23
+    .line 24
+    or-int/2addr v0, v2
+
+    .line 25
+    or-int/2addr v0, p0
+
+    .line 26
+    return v0
 .end method

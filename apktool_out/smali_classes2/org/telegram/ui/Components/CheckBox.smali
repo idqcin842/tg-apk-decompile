@@ -1,26 +1,26 @@
 .class public Lorg/telegram/ui/Components/CheckBox;
 .super Landroid/view/View;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
-.field public static I:Landroid/graphics/Paint;
-
-.field public static J:Landroid/graphics/Paint;
-
-.field public static K:Landroid/graphics/Paint;
-
 .field public static L:Landroid/graphics/Paint;
+
+.field public static M:Landroid/graphics/Paint;
+
+.field public static N:Landroid/graphics/Paint;
+
+.field public static O:Landroid/graphics/Paint;
 
 
 # instance fields
-.field public E:I
+.field public H:I
 
-.field public F:I
+.field public I:I
 
-.field public G:I
+.field public J:I
 
-.field public H:Ljava/lang/String;
+.field public K:Ljava/lang/String;
 
 .field public final a:Landroid/graphics/drawable/Drawable;
 
@@ -70,11 +70,11 @@
 
     .line 8
     .line 9
-    iput v1, p0, Lorg/telegram/ui/Components/CheckBox;->E:I
+    iput v1, p0, Lorg/telegram/ui/Components/CheckBox;->H:I
 
     .line 10
     .line 11
-    sget-object v1, Lorg/telegram/ui/Components/CheckBox;->I:Landroid/graphics/Paint;
+    sget-object v1, Lorg/telegram/ui/Components/CheckBox;->L:Landroid/graphics/Paint;
 
     .line 12
     .line 13
@@ -91,7 +91,7 @@
     .line 18
     .line 19
     .line 20
-    sput-object v1, Lorg/telegram/ui/Components/CheckBox;->I:Landroid/graphics/Paint;
+    sput-object v1, Lorg/telegram/ui/Components/CheckBox;->L:Landroid/graphics/Paint;
 
     .line 21
     .line 22
@@ -104,7 +104,7 @@
     .line 25
     .line 26
     .line 27
-    sput-object v1, Lorg/telegram/ui/Components/CheckBox;->J:Landroid/graphics/Paint;
+    sput-object v1, Lorg/telegram/ui/Components/CheckBox;->M:Landroid/graphics/Paint;
 
     .line 28
     .line 29
@@ -116,7 +116,7 @@
     .line 31
     .line 32
     .line 33
-    sget-object v1, Lorg/telegram/ui/Components/CheckBox;->J:Landroid/graphics/Paint;
+    sget-object v1, Lorg/telegram/ui/Components/CheckBox;->M:Landroid/graphics/Paint;
 
     .line 34
     .line 35
@@ -147,7 +147,7 @@
     .line 48
     .line 49
     .line 50
-    sput-object v1, Lorg/telegram/ui/Components/CheckBox;->K:Landroid/graphics/Paint;
+    sput-object v1, Lorg/telegram/ui/Components/CheckBox;->N:Landroid/graphics/Paint;
 
     .line 51
     .line 52
@@ -156,7 +156,7 @@
     .line 53
     .line 54
     .line 55
-    sget-object v1, Lorg/telegram/ui/Components/CheckBox;->K:Landroid/graphics/Paint;
+    sget-object v1, Lorg/telegram/ui/Components/CheckBox;->N:Landroid/graphics/Paint;
 
     .line 56
     .line 57
@@ -169,7 +169,7 @@
     .line 60
     .line 61
     .line 62
-    sget-object v1, Lorg/telegram/ui/Components/CheckBox;->K:Landroid/graphics/Paint;
+    sget-object v1, Lorg/telegram/ui/Components/CheckBox;->N:Landroid/graphics/Paint;
 
     .line 63
     .line 64
@@ -196,7 +196,7 @@
     .line 75
     .line 76
     .line 77
-    sput-object v1, Lorg/telegram/ui/Components/CheckBox;->L:Landroid/graphics/Paint;
+    sput-object v1, Lorg/telegram/ui/Components/CheckBox;->O:Landroid/graphics/Paint;
 
     .line 78
     .line 79
@@ -208,7 +208,7 @@
     .line 81
     .line 82
     .line 83
-    sget-object v1, Lorg/telegram/ui/Components/CheckBox;->L:Landroid/graphics/Paint;
+    sget-object v1, Lorg/telegram/ui/Components/CheckBox;->O:Landroid/graphics/Paint;
 
     .line 84
     .line 85
@@ -218,7 +218,7 @@
     .line 87
     .line 88
     :cond_0
-    sget-object v1, Lorg/telegram/ui/Components/CheckBox;->K:Landroid/graphics/Paint;
+    sget-object v1, Lorg/telegram/ui/Components/CheckBox;->N:Landroid/graphics/Paint;
 
     .line 89
     .line 90
@@ -226,7 +226,7 @@
 
     .line 91
     .line 92
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 93
     .line 94
@@ -242,7 +242,7 @@
     .line 98
     .line 99
     .line 100
-    sget-object v1, Lorg/telegram/ui/Components/CheckBox;->L:Landroid/graphics/Paint;
+    sget-object v1, Lorg/telegram/ui/Components/CheckBox;->O:Landroid/graphics/Paint;
 
     .line 101
     .line 102
@@ -250,7 +250,7 @@
 
     .line 103
     .line 104
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 105
     .line 106
@@ -283,7 +283,7 @@
 
     .line 120
     .line 121
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 122
     .line 123
@@ -299,7 +299,7 @@
     .line 127
     .line 128
     .line 129
-    invoke-static {}, Lnl;->o()Landroid/graphics/Typeface;
+    invoke-static {}, Lgm;->o()Landroid/graphics/Typeface;
 
     .line 130
     .line 131
@@ -414,111 +414,107 @@
     const/4 p1, 0x1
 
     .line 23
-    new-array p1, p1, [F
+    new-array p2, p1, [F
 
     .line 24
     .line 25
-    const/4 p2, 0x0
+    const/4 v0, 0x0
 
     .line 26
-    aput v1, p1, p2
+    aput v1, p2, v0
 
     .line 27
     .line 28
-    const-string p2, "progress"
+    const-string v0, "progress"
 
     .line 29
     .line 30
-    invoke-static {p0, p2, p1}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Ljava/lang/String;[F)Landroid/animation/ObjectAnimator;
+    invoke-static {p0, v0, p2}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Ljava/lang/String;[F)Landroid/animation/ObjectAnimator;
 
     .line 31
     .line 32
     .line 33
-    move-result-object p1
+    move-result-object p2
 
     .line 34
-    iput-object p1, p0, Lorg/telegram/ui/Components/CheckBox;->s:Landroid/animation/ObjectAnimator;
+    iput-object p2, p0, Lorg/telegram/ui/Components/CheckBox;->s:Landroid/animation/ObjectAnimator;
 
     .line 35
     .line 36
-    new-instance p2, Ly41;
+    new-instance v0, Lvc2;
 
     .line 37
     .line 38
-    const/16 v0, 0x1d
+    invoke-direct {v0, p0, p1}, Lvc2;-><init>(Ljava/lang/Object;B)V
 
     .line 39
     .line 40
-    invoke-direct {p2, p0, v0}, Ly41;-><init>(Ljava/lang/Object;B)V
-
     .line 41
+    invoke-virtual {p2, v0}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+
     .line 42
     .line 43
-    invoke-virtual {p1, p2}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
-
     .line 44
+    iget-object p1, p0, Lorg/telegram/ui/Components/CheckBox;->s:Landroid/animation/ObjectAnimator;
+
     .line 45
     .line 46
-    iget-object p1, p0, Lorg/telegram/ui/Components/CheckBox;->s:Landroid/animation/ObjectAnimator;
+    const-wide/16 v0, 0x12c
 
     .line 47
     .line 48
-    const-wide/16 v0, 0x12c
+    invoke-virtual {p1, v0, v1}, Landroid/animation/ObjectAnimator;->setDuration(J)Landroid/animation/ObjectAnimator;
 
     .line 49
     .line 50
-    invoke-virtual {p1, v0, v1}, Landroid/animation/ObjectAnimator;->setDuration(J)Landroid/animation/ObjectAnimator;
-
     .line 51
+    iget-object p0, p0, Lorg/telegram/ui/Components/CheckBox;->s:Landroid/animation/ObjectAnimator;
+
     .line 52
     .line 53
-    iget-object p0, p0, Lorg/telegram/ui/Components/CheckBox;->s:Landroid/animation/ObjectAnimator;
+    invoke-virtual {p0}, Landroid/animation/ObjectAnimator;->start()V
 
     .line 54
     .line 55
-    invoke-virtual {p0}, Landroid/animation/ObjectAnimator;->start()V
-
     .line 56
-    .line 57
-    .line 58
     return-void
 
-    .line 59
+    .line 57
     :cond_2
     iget-object p2, p0, Lorg/telegram/ui/Components/CheckBox;->s:Landroid/animation/ObjectAnimator;
 
+    .line 58
+    .line 59
+    if-eqz p2, :cond_3
+
     .line 60
     .line 61
-    if-eqz p2, :cond_3
+    invoke-virtual {p2}, Landroid/animation/Animator;->cancel()V
 
     .line 62
     .line 63
-    invoke-virtual {p2}, Landroid/animation/Animator;->cancel()V
-
     .line 64
-    .line 65
-    .line 66
     const/4 p2, 0x0
 
-    .line 67
+    .line 65
     iput-object p2, p0, Lorg/telegram/ui/Components/CheckBox;->s:Landroid/animation/ObjectAnimator;
 
-    .line 68
-    .line 69
+    .line 66
+    .line 67
     :cond_3
     if-eqz p1, :cond_4
 
-    .line 70
-    .line 71
+    .line 68
+    .line 69
     move v1, v2
 
-    .line 72
+    .line 70
     :cond_4
     invoke-virtual {p0, v1}, Lorg/telegram/ui/Components/CheckBox;->setProgress(F)V
 
+    .line 71
+    .line 72
     .line 73
-    .line 74
-    .line 75
     return-void
 .end method
 
@@ -526,7 +522,7 @@
     .locals 1
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/Components/CheckBox;->G:I
+    iput p1, p0, Lorg/telegram/ui/Components/CheckBox;->J:I
 
     .line 2
     .line 3
@@ -674,11 +670,11 @@
     .line 25
     .line 26
     :cond_0
-    sget-object v0, Lorg/telegram/ui/Components/CheckBox;->K:Landroid/graphics/Paint;
+    sget-object v0, Lorg/telegram/ui/Components/CheckBox;->N:Landroid/graphics/Paint;
 
     .line 27
     .line 28
-    iget v2, p0, Lorg/telegram/ui/Components/CheckBox;->E:I
+    iget v2, p0, Lorg/telegram/ui/Components/CheckBox;->H:I
 
     .line 29
     .line 30
@@ -689,7 +685,7 @@
     int-to-float v2, v2
 
     .line 33
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 34
     .line 35
@@ -817,7 +813,7 @@
 
     .line 91
     .line 92
-    invoke-static {v9}, Lnl;->M(F)I
+    invoke-static {v9}, Lgm;->M(F)I
 
     .line 93
     .line 94
@@ -855,7 +851,7 @@
 
     .line 107
     .line 108
-    invoke-static {v9}, Lnl;->M(F)I
+    invoke-static {v9}, Lgm;->M(F)I
 
     .line 109
     .line 110
@@ -866,7 +862,7 @@
     int-to-float v8, v8
 
     .line 113
-    invoke-static {v9}, Lnl;->M(F)I
+    invoke-static {v9}, Lgm;->M(F)I
 
     .line 114
     .line 115
@@ -902,7 +898,7 @@
 
     .line 126
     .line 127
-    sget-object v3, Lorg/telegram/ui/Components/CheckBox;->I:Landroid/graphics/Paint;
+    sget-object v3, Lorg/telegram/ui/Components/CheckBox;->L:Landroid/graphics/Paint;
 
     .line 128
     .line 129
@@ -945,7 +941,7 @@
     int-to-float v4, v4
 
     .line 148
-    invoke-static {v6}, Lnl;->M(F)I
+    invoke-static {v6}, Lgm;->M(F)I
 
     .line 149
     .line 150
@@ -960,7 +956,7 @@
 
     .line 154
     .line 155
-    sget-object v10, Lorg/telegram/ui/Components/CheckBox;->I:Landroid/graphics/Paint;
+    sget-object v10, Lorg/telegram/ui/Components/CheckBox;->L:Landroid/graphics/Paint;
 
     .line 156
     .line 157
@@ -999,7 +995,7 @@
     int-to-float v4, v4
 
     .line 174
-    invoke-static {v6}, Lnl;->M(F)I
+    invoke-static {v6}, Lgm;->M(F)I
 
     .line 175
     .line 176
@@ -1014,7 +1010,7 @@
 
     .line 180
     .line 181
-    sget-object v10, Lorg/telegram/ui/Components/CheckBox;->L:Landroid/graphics/Paint;
+    sget-object v10, Lorg/telegram/ui/Components/CheckBox;->O:Landroid/graphics/Paint;
 
     .line 182
     .line 183
@@ -1024,11 +1020,11 @@
     .line 185
     .line 186
     :cond_6
-    sget-object v3, Lorg/telegram/ui/Components/CheckBox;->I:Landroid/graphics/Paint;
+    sget-object v3, Lorg/telegram/ui/Components/CheckBox;->L:Landroid/graphics/Paint;
 
     .line 187
     .line 188
-    iget v4, p0, Lorg/telegram/ui/Components/CheckBox;->G:I
+    iget v4, p0, Lorg/telegram/ui/Components/CheckBox;->J:I
 
     .line 189
     .line 190
@@ -1045,7 +1041,7 @@
 
     .line 196
     .line 197
-    invoke-static {v9}, Lnl;->M(F)I
+    invoke-static {v9}, Lgm;->M(F)I
 
     .line 198
     .line 199
@@ -1094,7 +1090,7 @@
     int-to-float v8, v8
 
     .line 219
-    sget-object v9, Lorg/telegram/ui/Components/CheckBox;->I:Landroid/graphics/Paint;
+    sget-object v9, Lorg/telegram/ui/Components/CheckBox;->L:Landroid/graphics/Paint;
 
     .line 220
     .line 221
@@ -1144,7 +1140,7 @@
     mul-float/2addr v5, v0
 
     .line 243
-    sget-object v0, Lorg/telegram/ui/Components/CheckBox;->J:Landroid/graphics/Paint;
+    sget-object v0, Lorg/telegram/ui/Components/CheckBox;->M:Landroid/graphics/Paint;
 
     .line 244
     .line 245
@@ -1174,7 +1170,7 @@
     .line 257
     .line 258
     .line 259
-    iget-object v0, p0, Lorg/telegram/ui/Components/CheckBox;->H:Ljava/lang/String;
+    iget-object v0, p0, Lorg/telegram/ui/Components/CheckBox;->K:Ljava/lang/String;
 
     .line 260
     .line 261
@@ -1212,7 +1208,7 @@
 
     .line 276
     .line 277
-    iget-object v5, p0, Lorg/telegram/ui/Components/CheckBox;->H:Ljava/lang/String;
+    iget-object v5, p0, Lorg/telegram/ui/Components/CheckBox;->K:Ljava/lang/String;
 
     .line 278
     .line 279
@@ -1234,7 +1230,7 @@
     int-to-float v0, v8
 
     .line 287
-    iget v8, p0, Lorg/telegram/ui/Components/CheckBox;->E:I
+    iget v8, p0, Lorg/telegram/ui/Components/CheckBox;->H:I
 
     .line 288
     .line 289
@@ -1259,7 +1255,7 @@
     .line 297
     .line 298
     :goto_4
-    invoke-static {v8}, Lnl;->M(F)I
+    invoke-static {v8}, Lgm;->M(F)I
 
     .line 299
     .line 300
@@ -1329,7 +1325,7 @@
 
     .line 330
     .line 331
-    iget v9, p0, Lorg/telegram/ui/Components/CheckBox;->F:I
+    iget v9, p0, Lorg/telegram/ui/Components/CheckBox;->I:I
 
     .line 332
     .line 333
@@ -1381,7 +1377,7 @@
 
     .line 355
     .line 356
-    invoke-static {v4}, Lnl;->M(F)I
+    invoke-static {v4}, Lgm;->M(F)I
 
     .line 357
     .line 358
@@ -1411,7 +1407,7 @@
 
     .line 369
     .line 370
-    invoke-static {v5}, Lnl;->M(F)I
+    invoke-static {v5}, Lgm;->M(F)I
 
     .line 371
     .line 372
@@ -1437,7 +1433,7 @@
 
     .line 381
     .line 382
-    invoke-static {v8}, Lnl;->M(F)I
+    invoke-static {v8}, Lgm;->M(F)I
 
     .line 383
     .line 384
@@ -1461,7 +1457,7 @@
     mul-float/2addr v6, v5
 
     .line 392
-    sget-object v5, Lorg/telegram/ui/Components/CheckBox;->K:Landroid/graphics/Paint;
+    sget-object v5, Lorg/telegram/ui/Components/CheckBox;->N:Landroid/graphics/Paint;
 
     .line 393
     .line 394
@@ -1537,7 +1533,7 @@
     .locals 0
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/Components/CheckBox;->G:I
+    iput p1, p0, Lorg/telegram/ui/Components/CheckBox;->J:I
 
     .line 2
     .line 3
@@ -1596,7 +1592,7 @@
     .locals 0
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/Components/CheckBox;->F:I
+    iput p1, p0, Lorg/telegram/ui/Components/CheckBox;->I:I
 
     .line 2
     .line 3
@@ -1645,7 +1641,7 @@
     move-result-object p1
 
     .line 9
-    iput-object p1, p0, Lorg/telegram/ui/Components/CheckBox;->H:Ljava/lang/String;
+    iput-object p1, p0, Lorg/telegram/ui/Components/CheckBox;->K:Ljava/lang/String;
 
     .line 10
     .line 11
@@ -1664,7 +1660,7 @@
     const/4 p1, 0x0
 
     .line 17
-    iput-object p1, p0, Lorg/telegram/ui/Components/CheckBox;->H:Ljava/lang/String;
+    iput-object p1, p0, Lorg/telegram/ui/Components/CheckBox;->K:Ljava/lang/String;
 
     .line 18
     .line 19
@@ -1714,7 +1710,7 @@
     .locals 1
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/Components/CheckBox;->E:I
+    iput p1, p0, Lorg/telegram/ui/Components/CheckBox;->H:I
 
     .line 2
     .line 3
@@ -1730,7 +1726,7 @@
 
     .line 8
     .line 9
-    invoke-static {p1}, Lnl;->M(F)I
+    invoke-static {p1}, Lgm;->M(F)I
 
     .line 10
     .line 11
@@ -1758,7 +1754,7 @@
     .locals 0
 
     .line 1
-    sget-object p0, Lorg/telegram/ui/Components/CheckBox;->L:Landroid/graphics/Paint;
+    sget-object p0, Lorg/telegram/ui/Components/CheckBox;->O:Landroid/graphics/Paint;
 
     .line 2
     .line 3
@@ -1795,14 +1791,14 @@
     .line 9
     .line 10
     :try_start_0
-    iget p1, p0, Lorg/telegram/ui/Components/CheckBox;->E:I
+    iget p1, p0, Lorg/telegram/ui/Components/CheckBox;->H:I
 
     .line 11
     .line 12
     int-to-float p1, p1
 
     .line 13
-    invoke-static {p1}, Lnl;->M(F)I
+    invoke-static {p1}, Lgm;->M(F)I
 
     .line 14
     .line 15
@@ -1810,14 +1806,14 @@
     move-result p1
 
     .line 17
-    iget v0, p0, Lorg/telegram/ui/Components/CheckBox;->E:I
+    iget v0, p0, Lorg/telegram/ui/Components/CheckBox;->H:I
 
     .line 18
     .line 19
     int-to-float v0, v0
 
     .line 20
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 21
     .line 22
@@ -1858,14 +1854,14 @@
 
     .line 40
     .line 41
-    iget p1, p0, Lorg/telegram/ui/Components/CheckBox;->E:I
+    iget p1, p0, Lorg/telegram/ui/Components/CheckBox;->H:I
 
     .line 42
     .line 43
     int-to-float p1, p1
 
     .line 44
-    invoke-static {p1}, Lnl;->M(F)I
+    invoke-static {p1}, Lgm;->M(F)I
 
     .line 45
     .line 46
@@ -1873,14 +1869,14 @@
     move-result p1
 
     .line 48
-    iget v0, p0, Lorg/telegram/ui/Components/CheckBox;->E:I
+    iget v0, p0, Lorg/telegram/ui/Components/CheckBox;->H:I
 
     .line 49
     .line 50
     int-to-float v0, v0
 
     .line 51
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 52
     .line 53

@@ -1,110 +1,31 @@
 package p000;
 
-import java.net.URI;
-import java.security.SecureRandom;
-import java.util.regex.Matcher;
-import java.util.regex.Pattern;
-import javax.net.SocketFactory;
-import javax.net.ssl.SSLSocketFactory;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.p005tl.TL_chatlists;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class qvc {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class qvc extends TLObject {
+    public qmb filter;
+    public TL_chatlists.TL_exportedChatlistInvite invite;
 
-    /* renamed from: a */
-    public final cc5 f61257a = new cc5();
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "chatlists.exportedChatlistInvite";
+    }
 
-    /* renamed from: b */
-    public short f61258b;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.filter = qmb.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.invite = TL_chatlists.TL_exportedChatlistInvite.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
 
-    /* renamed from: a */
-    public final nvc m22953a(String str) {
-        String str2;
-        boolean z;
-        String str3;
-        Matcher matcher;
-        Matcher matcher2;
-        short s = this.f61258b;
-        if (str == null) {
-            ix5.m12226k("The given URI is null.");
-            return null;
-        }
-        if (s < 0) {
-            ix5.m12226k("The given timeout value is negative.");
-            return null;
-        }
-        URI create = URI.create(str);
-        if (create == null) {
-            ix5.m12226k("The given URI is null.");
-            return null;
-        }
-        if (s < 0) {
-            ix5.m12226k("The given timeout value is negative.");
-            return null;
-        }
-        String scheme = create.getScheme();
-        String userInfo = create.getUserInfo();
-        SecureRandom secureRandom = oc7.f48640a;
-        String host = create.getHost();
-        if (host == null) {
-            String rawAuthority = create.getRawAuthority();
-            host = (rawAuthority == null || (matcher2 = Pattern.compile("^(.*@)?([^:]+)(:\\d+)?$").matcher(rawAuthority)) == null || !matcher2.matches()) ? null : matcher2.group(2);
-            if (host == null) {
-                String uri = create.toString();
-                if (uri == null || (matcher = Pattern.compile("^\\w+://([^@/]*@)?([^:/]+)(:\\d+)?(/.*)?$").matcher(uri)) == null || !matcher.matches()) {
-                    str2 = null;
-                    int port = create.getPort();
-                    String rawPath = create.getRawPath();
-                    String rawQuery = create.getRawQuery();
-                    if (scheme != null || scheme.length() == 0) {
-                        ix5.m12226k("The scheme part is empty.");
-                        return null;
-                    }
-                    if ("wss".equalsIgnoreCase(scheme) || "https".equalsIgnoreCase(scheme)) {
-                        z = true;
-                    } else {
-                        if (!"ws".equalsIgnoreCase(scheme) && !"http".equalsIgnoreCase(scheme)) {
-                            ix5.m12226k("Bad scheme: ".concat(scheme));
-                            return null;
-                        }
-                        z = false;
-                    }
-                    if (str2 == null || str2.length() == 0) {
-                        ix5.m12226k("The host part is empty.");
-                        return null;
-                    }
-                    if (rawPath == null || rawPath.length() == 0) {
-                        str3 = "/";
-                    } else {
-                        if (!rawPath.startsWith("/")) {
-                            rawPath = "/".concat(rawPath);
-                        }
-                        str3 = rawPath;
-                    }
-                    int i = port >= 0 ? port : z ? 443 : 80;
-                    this.f61257a.getClass();
-                    fka fkaVar = new fka(z ? SSLSocketFactory.getDefault() : SocketFactory.getDefault(), new C1420pa(str2, i), s, null, null);
-                    fkaVar.f18929d = 1;
-                    fkaVar.f18930e = (short) 250;
-                    fkaVar.f18931f = true;
-                    if (port >= 0) {
-                        str2 = str2 + ":" + port;
-                    }
-                    if (rawQuery != null) {
-                        str3 = xf4.m30593x(str3, "?", rawQuery);
-                    }
-                    return new nvc(z, userInfo, str2, str3, fkaVar);
-                }
-                host = matcher.group(2);
-            }
-        }
-        str2 = host;
-        int port2 = create.getPort();
-        String rawPath2 = create.getRawPath();
-        String rawQuery2 = create.getRawQuery();
-        if (scheme != null) {
-        }
-        ix5.m12226k("The scheme part is empty.");
-        return null;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(283567014);
+        this.filter.serializeToStream(outputSerializedData);
+        this.invite.serializeToStream(outputSerializedData);
     }
 }

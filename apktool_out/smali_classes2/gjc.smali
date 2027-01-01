@@ -1,195 +1,190 @@
-.class public final synthetic Lgjc;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+.class public final Lgjc;
+.super Lrhc;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public filter:Lqmb;
 
-.field public final synthetic b:Ljjc;
+.field private flags:I
 
-
-# direct methods
-.method public synthetic constructor <init>(Ljjc;B)V
-    .locals 0
-
-    .line 1
-    iput-byte p2, p0, Lgjc;->a:B
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lgjc;->b:Ljjc;
-
-    .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
+.field public id:I
 
 
 # virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 1
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    iget-byte v0, p0, Lgjc;->a:B
+    const-string p0, "updateDialogFilter"
 
     .line 2
     .line 3
-    iget-object p0, p0, Lgjc;->b:Ljjc;
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 2
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 2
+    .line 3
     .line 4
+    move-result v0
+
     .line 5
-    packed-switch v0, :pswitch_data_0
+    iput v0, p0, Lgjc;->flags:I
 
     .line 6
     .line 7
-    .line 8
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
+    .line 8
     .line 9
     .line 10
+    move-result v0
+
     .line 11
-    move-result-object p1
+    iput v0, p0, Lgjc;->id:I
 
     .line 12
-    check-cast p1, Ljava/lang/Integer;
-
     .line 13
+    iget v0, p0, Lgjc;->flags:I
+
     .line 14
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
-
     .line 15
+    const/4 v1, 0x1
+
     .line 16
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
     .line 17
-    move-result p1
-
     .line 18
-    iput p1, p0, Ljjc;->r:I
-
     .line 19
+    move-result v0
+
     .line 20
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+    if-eqz v0, :cond_0
 
     .line 21
     .line 22
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
     .line 23
-    return-void
-
     .line 24
-    :pswitch_0
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
-
     .line 25
+    move-result v0
+
     .line 26
+    invoke-static {p1, v0, p2}, Lqmb;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lqmb;
+
     .line 27
+    .line 28
+    .line 29
     move-result-object p1
 
-    .line 28
-    check-cast p1, Ljava/lang/Integer;
-
-    .line 29
     .line 30
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+    iput-object p1, p0, Lgjc;->filter:Lqmb;
 
     .line 31
     .line 32
+    :cond_0
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 3
+
+    .line 1
+    const v0, 0x26ffde7d
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget v0, p0, Lgjc;->flags:I
+
+    .line 8
+    .line 9
+    iget-object v1, p0, Lgjc;->filter:Lqmb;
+
+    .line 10
+    .line 11
+    const/4 v2, 0x1
+
+    .line 12
+    if-eqz v1, :cond_0
+
+    .line 13
+    .line 14
+    move v1, v2
+
+    .line 15
+    goto :goto_0
+
+    .line 16
+    :cond_0
+    const/4 v1, 0x0
+
+    .line 17
+    :goto_0
+    invoke-static {v0, v2, v1}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v0
+
+    .line 21
+    iput v0, p0, Lgjc;->flags:I
+
+    .line 22
+    .line 23
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 24
+    .line 25
+    .line 26
+    iget v0, p0, Lgjc;->id:I
+
+    .line 27
+    .line 28
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 29
+    .line 30
+    .line 31
+    iget v0, p0, Lgjc;->flags:I
+
+    .line 32
     .line 33
-    move-result p1
+    invoke-static {v0, v2}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 34
-    iput p1, p0, Ljjc;->s:I
-
     .line 35
     .line 36
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+    move-result v0
 
     .line 37
+    if-eqz v0, :cond_1
+
     .line 38
     .line 39
-    return-void
+    iget-object p0, p0, Lgjc;->filter:Lqmb;
 
     .line 40
-    :pswitch_1
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
-
     .line 41
+    invoke-virtual {p0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
     .line 42
     .line 43
-    move-result-object p1
-
     .line 44
-    check-cast p1, Ljava/lang/Integer;
-
-    .line 45
-    .line 46
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
-
-    .line 47
-    .line 48
-    .line 49
-    move-result p1
-
-    .line 50
-    iput p1, p0, Ljjc;->x:I
-
-    .line 51
-    .line 52
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
-    .line 53
-    .line 54
-    .line 55
+    :cond_1
     return-void
-
-    .line 56
-    :pswitch_2
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
-
-    .line 57
-    .line 58
-    .line 59
-    move-result-object p1
-
-    .line 60
-    check-cast p1, Ljava/lang/Float;
-
-    .line 61
-    .line 62
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
-
-    .line 63
-    .line 64
-    .line 65
-    move-result p1
-
-    .line 66
-    iput p1, p0, Ljjc;->H:F
-
-    .line 67
-    .line 68
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
-    .line 69
-    .line 70
-    .line 71
-    return-void
-
-    .line 72
-    nop
-
-    .line 73
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

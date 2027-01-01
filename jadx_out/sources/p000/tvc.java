@@ -1,61 +1,50 @@
 package p000;
 
 import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class tvc extends Thread {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class tvc extends TLObject {
+    public ArrayList<kjb> chats;
+    private int flags;
+    public String next_offset;
+    public ArrayList<emb> requests;
+    public int total_count;
+    public ArrayList<ioc> users;
 
-    /* renamed from: a */
-    public final nvc f71644a;
-
-    public tvc(String str, nvc nvcVar, int i) {
-        super(str);
-        this.f71644a = nvcVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "communities.peerLinkRequests";
     }
 
-    /* renamed from: a */
-    public abstract void mo3135a();
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.total_count = inputSerializedData.readInt32(z);
+        this.requests = Vector.deserialize(inputSerializedData, new ltc((byte) 12), z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.next_offset = inputSerializedData.readString(z);
+        }
+        this.chats = Vector.deserialize(inputSerializedData, new wod((byte) 24), z);
+        this.users = Vector.deserialize(inputSerializedData, new wod((byte) 17), z);
+    }
 
-    @Override // java.lang.Thread, java.lang.Runnable
-    public final void run() {
-        wd4 wd4Var = this.f71644a.f47078d;
-        int i = 0;
-        if (wd4Var != null) {
-            ArrayList arrayList = (ArrayList) wd4Var.m29477s();
-            int size = arrayList.size();
-            int i2 = 0;
-            while (i2 < size) {
-                Object obj = arrayList.get(i2);
-                i2++;
-                e05 e05Var = (e05) obj;
-                try {
-                    try {
-                        e05Var.getClass();
-                    } catch (Throwable unused) {
-                        e05Var.getClass();
-                    }
-                } catch (Throwable unused2) {
-                }
-            }
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(574926765);
+        int flag = TLObject.setFlag(this.flags, 1, this.next_offset != null);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeInt32(this.total_count);
+        Vector.serialize(outputSerializedData, this.requests);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeString(this.next_offset);
         }
-        mo3135a();
-        if (wd4Var != null) {
-            ArrayList arrayList2 = (ArrayList) wd4Var.m29477s();
-            int size2 = arrayList2.size();
-            while (i < size2) {
-                Object obj2 = arrayList2.get(i);
-                i++;
-                e05 e05Var2 = (e05) obj2;
-                try {
-                    try {
-                        e05Var2.getClass();
-                    } catch (Throwable unused3) {
-                        e05Var2.getClass();
-                    }
-                } catch (Throwable unused4) {
-                }
-            }
-        }
+        Vector.serialize(outputSerializedData, this.chats);
+        Vector.serialize(outputSerializedData, this.users);
     }
 }

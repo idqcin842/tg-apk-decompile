@@ -1,72 +1,42 @@
 package p000;
 
-import android.util.Log;
-import android.util.LongSparseArray;
-import java.lang.reflect.Field;
+import android.net.Uri;
+import android.text.TextPaint;
+import android.text.style.URLSpan;
+import android.view.View;
+import org.telegram.p006ui.LaunchActivity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class zre {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class zre extends URLSpan {
 
     /* renamed from: a */
-    public static Field f91277a;
+    public final o6e f94176a;
 
     /* renamed from: b */
-    public static boolean f91278b;
+    public boolean f94177b;
 
-    /* renamed from: c */
-    public static Class f91279c;
+    public zre(String str, o6e o6eVar) {
+        super(str != null ? str.replace((char) 8238, ' ') : str);
+        this.f94176a = o6eVar;
+    }
 
-    /* renamed from: d */
-    public static boolean f91280d;
-
-    /* renamed from: e */
-    public static Field f91281e;
-
-    /* renamed from: f */
-    public static boolean f91282f;
-
-    /* renamed from: g */
-    public static Field f91283g;
-
-    /* renamed from: h */
-    public static boolean f91284h;
-
-    /* renamed from: a */
-    public static void m32614a(Object obj) {
-        LongSparseArray longSparseArray;
-        if (!f91280d) {
-            try {
-                f91279c = Class.forName("android.content.res.ThemedResourceCache");
-            } catch (ClassNotFoundException e) {
-                Log.e("ResourcesFlusher", "Could not find ThemedResourceCache class", e);
-            }
-            f91280d = true;
+    @Override // android.text.style.URLSpan, android.text.style.ClickableSpan
+    public final void onClick(View view) {
+        if (this.f94177b && (view.getContext() instanceof LaunchActivity)) {
+            ((LaunchActivity) view.getContext()).f54532a1 = true;
         }
-        Class cls = f91279c;
-        if (cls != null) {
-            if (!f91282f) {
-                try {
-                    Field declaredField = cls.getDeclaredField("mUnthemedEntries");
-                    f91281e = declaredField;
-                    declaredField.setAccessible(true);
-                } catch (NoSuchFieldException e2) {
-                    Log.e("ResourcesFlusher", "Could not retrieve ThemedResourceCache#mUnthemedEntries field", e2);
-                }
-                f91282f = true;
-            }
-            Field field = f91281e;
-            if (field != null) {
-                try {
-                    longSparseArray = (LongSparseArray) field.get(obj);
-                } catch (IllegalAccessException e3) {
-                    Log.e("ResourcesFlusher", "Could not retrieve value from ThemedResourceCache#mUnthemedEntries", e3);
-                    longSparseArray = null;
-                }
-                if (longSparseArray != null) {
-                    ab9.m712a(longSparseArray);
-                }
-            }
+        by0.m2901r(view.getContext(), Uri.parse(getURL()), true, true);
+    }
+
+    @Override // android.text.style.ClickableSpan, android.text.style.CharacterStyle
+    public final void updateDrawState(TextPaint textPaint) {
+        int color = textPaint.getColor();
+        super.updateDrawState(textPaint);
+        o6e o6eVar = this.f94176a;
+        if (o6eVar != null) {
+            o6eVar.m18343a(textPaint);
+            textPaint.setUnderlineText(textPaint.linkColor == color);
         }
     }
 }

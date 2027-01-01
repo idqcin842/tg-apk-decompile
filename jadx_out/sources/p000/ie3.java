@@ -1,79 +1,65 @@
 package p000;
 
-import android.app.Activity;
-import org.telegram.p006ui.Components.UndoView;
-import org.telegram.tgnet.TLRPC;
+import java.util.Collections;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class ie3 extends UndoView {
+public final /* synthetic */ class ie3 implements Runnable {
 
-    /* renamed from: k0 */
-    public final /* synthetic */ gf3 f29780k0;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ie3(gf3 gf3Var, Activity activity) {
-        super(activity);
-        this.f29780k0 = gf3Var;
-    }
-
-    @Override // org.telegram.p006ui.Components.UndoView
     /* renamed from: a */
-    public final boolean mo11651a() {
-        int i = 0;
-        while (true) {
-            ff3[] ff3VarArr = this.f29780k0.f22526f0;
-            if (i >= ff3VarArr.length) {
-                return true;
-            }
-            if (ff3VarArr[i].f18295y.mo7407k()) {
-                return false;
-            }
-            i++;
-        }
+    public final /* synthetic */ byte f30147a;
+
+    /* renamed from: b */
+    public final /* synthetic */ pg3 f30148b;
+
+    /* renamed from: c */
+    public final /* synthetic */ long f30149c;
+
+    /* renamed from: d */
+    public final /* synthetic */ boolean f30150d;
+
+    public /* synthetic */ ie3(pg3 pg3Var, long j, boolean z, byte b) {
+        this.f30147a = b;
+        this.f30148b = pg3Var;
+        this.f30149c = j;
+        this.f30150d = z;
     }
 
-    @Override // org.telegram.p006ui.Components.UndoView
-    /* renamed from: g */
-    public final void mo11652g(int i, long j) {
-        if (i == 1 || i == 27) {
-            gf3 gf3Var = this.f29780k0;
-            gf3Var.m9185V4(true, true);
-            if (gf3Var.f22462T1 != null) {
-                int i2 = 0;
-                while (true) {
-                    if (i2 >= gf3Var.f22462T1.size()) {
-                        i2 = -1;
-                        break;
-                    } else if (((TLRPC.Dialog) gf3Var.f22462T1.get(i2)).f50266id == j) {
-                        break;
-                    } else {
-                        i2++;
-                    }
-                }
-                if (i2 >= 0) {
-                    TLRPC.Dialog dialog = (TLRPC.Dialog) gf3Var.f22462T1.remove(i2);
-                    gf3Var.f22526f0[0].f18286d.mo2207f();
-                    AbstractC1097nl.m16739e3(new ib7(this, i2, dialog, (byte) 18));
+    @Override // java.lang.Runnable
+    public final void run() {
+        String str;
+        kjb kjbVar;
+        byte b = this.f30147a;
+        boolean z = this.f30150d;
+        long j = this.f30149c;
+        pg3 pg3Var = this.f30148b;
+        switch (b) {
+            case 0:
+                pg3 pg3Var2 = this.f30148b;
+                u2b m25664S1 = pg3Var2.getMessagesController().m25664S1();
+                long j2 = this.f30149c;
+                boolean z2 = this.f30150d;
+                m25664S1.m28532l0(j2, z2, false);
+                ye2 ye2Var = new ye2((byte) 10, false);
+                ye2Var.f89407b = new ie3(pg3Var2, j2, z2, (byte) 1);
+                ye2Var.f89408c = new ie3(pg3Var2, j2, z2, (byte) 2);
+                if (j2 >= 0) {
+                    ioc m25713b2 = pg3Var2.getMessagesController().m25713b2(Long.valueOf(j2));
+                    str = ws2.m31303m(15, m25713b2.first_name, null);
+                    kjbVar = m25713b2;
                 } else {
-                    gf3Var.m9185V4(false, true);
+                    kjb m25636O0 = pg3Var2.getMessagesController().m25636O0(Long.valueOf(-j2));
+                    str = m25636O0.title;
+                    kjbVar = m25636O0;
                 }
-            }
-            gf3Var.m9139H2();
-        }
-    }
-
-    @Override // android.view.View
-    public final void setTranslationY(float f) {
-        super.setTranslationY(f);
-        gf3 gf3Var = this.f29780k0;
-        UndoView[] undoViewArr = gf3Var.f22633z0;
-        if (this == undoViewArr[0]) {
-            UndoView undoView = undoViewArr[1];
-            if (undoView == null || undoView.getVisibility() != 0) {
-                gf3Var.f22617w1 = Math.max(0.0f, (AbstractC1097nl.m16645M(8.0f) + getMeasuredHeight()) - f);
-                gf3Var.m9262v5();
-            }
+                pg3Var2.f59104W = q01.m24276Y().m24304V(Collections.singletonList(kjbVar), pg3Var2.m22878N3() ? AbstractC0361gm.m8854X2(x96.m31752a0("StoriesMovedToDialogs", null, 2131744144, str)) : AbstractC0361gm.m8854X2(x96.m31752a0("StoriesMovedToContacts", null, 2131744145, ws2.m31303m(15, str, null))), null, ye2Var).mo11281j();
+                break;
+            case 1:
+                pg3Var.getMessagesController().m25664S1().m28532l0(j, !z, false);
+                break;
+            default:
+                pg3Var.getMessagesController().m25664S1().m28532l0(j, z, true);
+                break;
         }
     }
 }

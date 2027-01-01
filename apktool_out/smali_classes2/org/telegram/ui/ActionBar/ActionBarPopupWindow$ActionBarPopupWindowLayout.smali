@@ -1,40 +1,40 @@
 .class public Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;
 .super Landroid/widget/FrameLayout;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final E:Ljava/util/HashMap;
+.field public final H:Ljava/util/HashMap;
 
-.field public F:I
+.field public I:I
 
-.field public G:I
+.field public J:I
 
-.field public final H:Landroid/graphics/Rect;
+.field public final K:Landroid/graphics/Rect;
 
-.field public I:Ll8;
+.field public L:Lj8;
 
-.field public J:F
+.field public M:F
 
-.field public final K:Lyg8;
+.field public final N:Lri8;
 
-.field public final L:Landroid/widget/ScrollView;
+.field public final O:Landroid/widget/ScrollView;
 
-.field public final M:Lukb;
+.field public final P:Ll8e;
 
-.field public N:I
+.field public Q:I
 
-.field public O:Landroid/graphics/drawable/Drawable;
+.field public R:Landroid/graphics/drawable/Drawable;
 
-.field public P:Z
+.field public S:Z
 
-.field public Q:Landroid/view/View;
+.field public T:Landroid/view/View;
 
-.field public R:Lm8;
+.field public U:Lk8;
 
-.field public S:Landroid/graphics/Rect;
+.field public V:Landroid/graphics/Rect;
 
-.field T:Landroid/graphics/Path;
+.field W:Landroid/graphics/Path;
 
 .field public a:Z
 
@@ -44,7 +44,7 @@
 
 .field public d:Z
 
-.field public e:Lk8;
+.field public e:Li8;
 
 .field public f:F
 
@@ -64,7 +64,7 @@
 
 
 # direct methods
-.method public constructor <init>(IILckb;Landroid/content/Context;)V
+.method public constructor <init>(IILs7e;Landroid/content/Context;)V
     .locals 6
 
     .line 1
@@ -120,7 +120,7 @@
     .line 25
     .line 26
     .line 27
-    iput-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->E:Ljava/util/HashMap;
+    iput-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->H:Ljava/util/HashMap;
 
     .line 28
     .line 29
@@ -129,11 +129,11 @@
     .line 30
     .line 31
     .line 32
-    iput v3, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->F:I
+    iput v3, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->I:I
 
     .line 33
     .line 34
-    iput v3, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->G:I
+    iput v3, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->J:I
 
     .line 35
     .line 36
@@ -146,42 +146,42 @@
     .line 39
     .line 40
     .line 41
-    iput-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->H:Landroid/graphics/Rect;
+    iput-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->K:Landroid/graphics/Rect;
 
     .line 42
     .line 43
-    iput v0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->J:F
+    iput v0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->M:F
 
     .line 44
     .line 45
     const/4 v0, -0x1
 
     .line 46
-    iput v0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->N:I
+    iput v0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->Q:I
 
     .line 47
     .line 48
-    invoke-static {p3}, Lgkb;->b1(Lckb;)Lckb;
+    if-eqz p1, :cond_0
 
     .line 49
     .line 50
-    .line 51
-    move-result-object p3
-
-    .line 52
-    if-eqz p1, :cond_0
-
-    .line 53
-    .line 54
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+
+    .line 51
+    .line 52
+    .line 53
+    move-result-object v0
+
+    .line 54
+    invoke-virtual {v0, p1}, Landroid/content/res/Resources;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
     .line 55
     .line 56
     .line 57
-    move-result-object v0
+    move-result-object p1
 
     .line 58
-    invoke-virtual {v0, p1}, Landroid/content/res/Resources;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {p1}, Landroid/graphics/drawable/Drawable;->mutate()Landroid/graphics/drawable/Drawable;
 
     .line 59
     .line 60
@@ -189,380 +189,372 @@
     move-result-object p1
 
     .line 62
-    invoke-virtual {p1}, Landroid/graphics/drawable/Drawable;->mutate()Landroid/graphics/drawable/Drawable;
+    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->R:Landroid/graphics/drawable/Drawable;
 
     .line 63
     .line 64
-    .line 65
-    move-result-object p1
+    const/high16 p1, 0x41000000    # 8.0f
 
+    .line 65
     .line 66
-    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->O:Landroid/graphics/drawable/Drawable;
+    invoke-static {p1}, Lgm;->M(F)I
 
     .line 67
     .line 68
-    const/high16 p1, 0x41000000    # 8.0f
-
     .line 69
+    move-result v0
+
     .line 70
-    invoke-static {p1}, Lnl;->M(F)I
+    invoke-static {p1}, Lgm;->M(F)I
 
     .line 71
     .line 72
     .line 73
-    move-result v0
+    move-result v4
 
     .line 74
-    invoke-static {p1}, Lnl;->M(F)I
+    invoke-static {p1}, Lgm;->M(F)I
 
     .line 75
     .line 76
     .line 77
-    move-result v4
+    move-result v5
 
     .line 78
-    invoke-static {p1}, Lnl;->M(F)I
+    invoke-static {p1}, Lgm;->M(F)I
 
     .line 79
     .line 80
     .line 81
-    move-result v5
+    move-result p1
 
     .line 82
-    invoke-static {p1}, Lnl;->M(F)I
+    invoke-virtual {p0, v0, v4, v5, p1}, Landroid/view/View;->setPadding(IIII)V
 
     .line 83
     .line 84
     .line 85
-    move-result p1
+    :cond_0
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->R:Landroid/graphics/drawable/Drawable;
 
     .line 86
-    invoke-virtual {p0, v0, v4, v5, p1}, Landroid/view/View;->setPadding(IIII)V
-
     .line 87
+    if-eqz p1, :cond_1
+
     .line 88
     .line 89
-    :cond_0
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->O:Landroid/graphics/drawable/Drawable;
+    invoke-virtual {p1, v3}, Landroid/graphics/drawable/Drawable;->getPadding(Landroid/graphics/Rect;)Z
 
     .line 90
     .line 91
-    if-eqz p1, :cond_1
-
     .line 92
-    .line 93
-    invoke-virtual {p1, v3}, Landroid/graphics/drawable/Drawable;->getPadding(Landroid/graphics/Rect;)Z
+    sget p1, Lw7e;->A8:I
 
+    .line 93
     .line 94
+    invoke-static {p1, p3, p0}, Lz8e;->h(ILs7e;Landroid/view/View;)V
+
     .line 95
     .line 96
-    sget p1, Lgkb;->G8:I
-
     .line 97
-    .line 98
-    invoke-static {p1, p3, p0}, Lelb;->h(ILckb;Landroid/view/View;)V
-
-    .line 99
-    .line 100
-    .line 101
     :cond_1
     invoke-virtual {p0, v1}, Landroid/view/View;->setWillNotDraw(Z)V
 
+    .line 98
+    .line 99
+    .line 100
+    and-int/lit8 p1, p2, 0x2
+
+    .line 101
     .line 102
+    if-lez p1, :cond_2
+
     .line 103
     .line 104
-    and-int/lit8 p1, p2, 0x2
+    iput-boolean v2, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->w:Z
 
     .line 105
     .line 106
-    if-lez p1, :cond_2
-
-    .line 107
-    .line 108
-    iput-boolean v2, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->w:Z
-
-    .line 109
-    .line 110
     :cond_2
     and-int/lit8 p1, p2, 0x1
 
-    .line 111
-    .line 112
+    .line 107
+    .line 108
     const/high16 v0, -0x40000000    # -2.0f
 
-    .line 113
-    .line 114
+    .line 109
+    .line 110
     const/4 v3, -0x2
 
-    .line 115
+    .line 111
     if-lez p1, :cond_3
+
+    .line 112
+    .line 113
+    new-instance p1, Lri8;
+
+    .line 114
+    .line 115
+    invoke-direct {p1, p4, p3}, Lri8;-><init>(Landroid/content/Context;Ls7e;)V
 
     .line 116
     .line 117
-    new-instance p1, Lyg8;
-
     .line 118
-    .line 119
-    invoke-direct {p1, p4, p3}, Lyg8;-><init>(Landroid/content/Context;Lckb;)V
+    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->N:Lri8;
 
+    .line 119
     .line 120
+    invoke-static {v0, v3}, Lzch;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
+
     .line 121
     .line 122
-    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->K:Lyg8;
-
     .line 123
+    move-result-object p3
+
     .line 124
-    invoke-static {v0, v3}, Lame;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-virtual {p0, p1, p3}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 125
     .line 126
     .line 127
-    move-result-object p3
-
-    .line 128
-    invoke-virtual {p0, p1, p3}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
-
-    .line 129
-    .line 130
-    .line 131
     :cond_3
     and-int/lit8 p2, p2, 0x4
 
+    .line 128
+    .line 129
+    const/16 p1, 0x30
+
+    .line 130
+    .line 131
+    const/16 p3, 0x50
+
     .line 132
     .line 133
-    const/16 p1, 0x30
+    if-nez p2, :cond_6
 
     .line 134
     .line 135
-    const/16 p3, 0x50
-
-    .line 136
-    .line 137
-    if-nez p2, :cond_6
-
-    .line 138
-    .line 139
     :try_start_0
     new-instance p2, Landroid/widget/ScrollView;
 
-    .line 140
-    .line 141
+    .line 136
+    .line 137
     invoke-direct {p2, p4}, Landroid/widget/ScrollView;-><init>(Landroid/content/Context;)V
 
+    .line 138
+    .line 139
+    .line 140
+    iput-object p2, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->O:Landroid/widget/ScrollView;
+
+    .line 141
     .line 142
+    invoke-virtual {p2}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+
     .line 143
     .line 144
-    iput-object p2, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->L:Landroid/widget/ScrollView;
-
     .line 145
+    move-result-object v4
+
     .line 146
-    invoke-virtual {p2}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+    new-instance v5, Lf8;
 
     .line 147
     .line 148
+    invoke-direct {v5, p0}, Lf8;-><init>(Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;)V
+
     .line 149
-    move-result-object v4
-
     .line 150
-    new-instance v5, Lh8;
-
     .line 151
-    .line 152
-    invoke-direct {v5, p0}, Lh8;-><init>(Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;)V
-
-    .line 153
-    .line 154
-    .line 155
     invoke-virtual {v4, v5}, Landroid/view/ViewTreeObserver;->addOnScrollChangedListener(Landroid/view/ViewTreeObserver$OnScrollChangedListener;)V
 
-    .line 156
-    .line 157
-    .line 158
+    .line 152
+    .line 153
+    .line 154
     invoke-virtual {p2, v1}, Landroid/view/View;->setVerticalScrollBarEnabled(Z)V
 
+    .line 155
+    .line 156
+    .line 157
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->N:Lri8;
+
+    .line 158
     .line 159
+    if-eqz v1, :cond_5
+
     .line 160
     .line 161
-    iget-object v1, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->K:Lyg8;
+    iget-boolean v4, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->w:Z
 
     .line 162
     .line 163
-    if-eqz v1, :cond_5
+    if-eqz v4, :cond_4
 
     .line 164
     .line 165
-    iget-boolean v4, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->w:Z
-
-    .line 166
-    .line 167
-    if-eqz v4, :cond_4
-
-    .line 168
-    .line 169
     move v4, p3
 
-    .line 170
+    .line 166
     goto :goto_0
 
-    .line 171
+    .line 167
     :cond_4
     move v4, p1
 
-    .line 172
+    .line 168
     :goto_0
-    invoke-static {v3, v3, v4}, Lame;->e(III)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static {v3, v3, v4}, Lzch;->e(III)Landroid/widget/FrameLayout$LayoutParams;
+
+    .line 169
+    .line 170
+    .line 171
+    move-result-object v4
+
+    .line 172
+    invoke-virtual {v1, p2, v4}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 173
     .line 174
     .line 175
-    move-result-object v4
+    goto :goto_1
 
     .line 176
-    invoke-virtual {v1, p2, v4}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+    :cond_5
+    invoke-static {v0, v3}, Lzch;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 177
     .line 178
     .line 179
-    goto :goto_1
-
-    .line 180
-    :cond_5
-    invoke-static {v0, v3}, Lame;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
-
-    .line 181
-    .line 182
-    .line 183
     move-result-object v1
 
-    .line 184
+    .line 180
     invoke-virtual {p0, p2, v1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 185
-    .line 186
-    .line 187
+    .line 181
+    .line 182
+    .line 183
     goto :goto_1
 
-    .line 188
+    .line 184
     :catchall_0
     move-exception p2
 
-    .line 189
-    invoke-static {p2}, Lf84;->g(Ljava/lang/Throwable;)V
+    .line 185
+    invoke-static {p2}, Lu94;->g(Ljava/lang/Throwable;)V
 
-    .line 190
-    .line 191
-    .line 192
+    .line 186
+    .line 187
+    .line 188
     :cond_6
     :goto_1
-    new-instance p2, Lukb;
+    new-instance p2, Ll8e;
 
+    .line 189
+    .line 190
+    invoke-direct {p2, v2, p4, p0}, Ll8e;-><init>(BLandroid/content/Context;Ljava/lang/Object;)V
+
+    .line 191
+    .line 192
     .line 193
+    iput-object p2, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->P:Ll8e;
+
     .line 194
-    invoke-direct {p2, v2, p4, p0}, Lukb;-><init>(BLandroid/content/Context;Ljava/lang/Object;)V
-
     .line 195
-    .line 196
-    .line 197
-    iput-object p2, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->M:Lukb;
-
-    .line 198
-    .line 199
     invoke-virtual {p2, v2}, Landroid/widget/LinearLayout;->setOrientation(I)V
 
+    .line 196
+    .line 197
+    .line 198
+    iget-object p4, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->O:Landroid/widget/ScrollView;
+
+    .line 199
     .line 200
+    if-eqz p4, :cond_7
+
     .line 201
     .line 202
-    iget-object p4, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->L:Landroid/widget/ScrollView;
+    new-instance p0, Landroid/widget/FrameLayout$LayoutParams;
 
     .line 203
     .line 204
-    if-eqz p4, :cond_7
+    invoke-direct {p0, v3, v3}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
 
     .line 205
     .line 206
-    new-instance p0, Landroid/widget/FrameLayout$LayoutParams;
-
     .line 207
-    .line 208
-    invoke-direct {p0, v3, v3}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
+    invoke-virtual {p4, p2, p0}, Landroid/widget/ScrollView;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
+    .line 208
     .line 209
     .line 210
+    goto :goto_2
+
     .line 211
-    invoke-virtual {p4, p2, p0}, Landroid/widget/ScrollView;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+    :cond_7
+    iget-object p4, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->N:Lri8;
 
     .line 212
     .line 213
-    .line 214
-    goto :goto_2
+    if-eqz p4, :cond_9
 
+    .line 214
     .line 215
-    :cond_7
-    iget-object p4, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->K:Lyg8;
+    iget-boolean p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->w:Z
 
     .line 216
     .line 217
-    if-eqz p4, :cond_9
+    if-eqz p0, :cond_8
 
     .line 218
     .line 219
-    iget-boolean p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->w:Z
-
-    .line 220
-    .line 221
-    if-eqz p0, :cond_8
-
-    .line 222
-    .line 223
     move p1, p3
 
-    .line 224
+    .line 220
     :cond_8
-    invoke-static {v3, v3, p1}, Lame;->e(III)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static {v3, v3, p1}, Lzch;->e(III)Landroid/widget/FrameLayout$LayoutParams;
+
+    .line 221
+    .line 222
+    .line 223
+    move-result-object p0
+
+    .line 224
+    invoke-virtual {p4, p2, p0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 225
     .line 226
     .line 227
-    move-result-object p0
+    goto :goto_2
 
     .line 228
-    invoke-virtual {p4, p2, p0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+    :cond_9
+    invoke-static {v0, v3}, Lzch;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 229
     .line 230
     .line 231
-    goto :goto_2
+    move-result-object p1
 
     .line 232
-    :cond_9
-    invoke-static {v0, v3}, Lame;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-virtual {p0, p2, p1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 233
     .line 234
     .line 235
-    move-result-object p1
-
-    .line 236
-    invoke-virtual {p0, p2, p1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
-
-    .line 237
-    .line 238
-    .line 239
     :goto_2
     return-void
 .end method
 
-.method public constructor <init>(Landroid/content/Context;Lckb;)V
+.method public constructor <init>(Landroid/content/Context;Ls7e;)V
     .locals 2
 
-    const v0, 0x7f080753
+    const v0, 0x7f08075a
 
     const/4 v1, 0x0
 
-    .line 240
-    invoke-direct {p0, v0, v1, p2, p1}, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;-><init>(IILckb;Landroid/content/Context;)V
+    .line 236
+    invoke-direct {p0, v0, v1, p2, p1}, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;-><init>(IILs7e;Landroid/content/Context;)V
 
     return-void
 .end method
@@ -573,7 +565,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->M:Lukb;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->P:Ll8e;
 
     .line 2
     .line 3
@@ -589,7 +581,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->M:Lukb;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->P:Ll8e;
 
     .line 2
     .line 3
@@ -629,7 +621,7 @@
     const/4 v1, -0x2
 
     .line 11
-    invoke-static {v1, v1, v0}, Lame;->e(III)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static {v1, v1, v0}, Lzch;->e(III)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 12
     .line 13
@@ -637,7 +629,7 @@
     move-result-object v0
 
     .line 15
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->K:Lyg8;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->N:Lri8;
 
     .line 16
     .line 17
@@ -669,7 +661,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 4
     .line 5
@@ -689,7 +681,7 @@
     move-result v0
 
     .line 13
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->M:Lukb;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->P:Ll8e;
 
     .line 14
     .line 15
@@ -710,7 +702,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->M:Lukb;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->P:Ll8e;
 
     .line 2
     .line 3
@@ -734,7 +726,7 @@
 
     .line 4
     .line 5
-    iget-object v8, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->K:Lyg8;
+    iget-object v8, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->N:Lri8;
 
     .line 6
     .line 7
@@ -777,7 +769,7 @@
     .line 24
     .line 25
     .line 26
-    iget-object v1, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->Q:Landroid/view/View;
+    iget-object v1, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->T:Landroid/view/View;
 
     .line 27
     .line 28
@@ -812,11 +804,11 @@
     .line 41
     .line 42
     .line 43
-    iget-object v1, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->Q:Landroid/view/View;
+    iget-object v1, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->T:Landroid/view/View;
 
     .line 44
     .line 45
-    iget v2, v8, Lyg8;->b:F
+    iget v2, v8, Lri8;->b:F
 
     .line 46
     .line 47
@@ -829,7 +821,7 @@
     .line 50
     .line 51
     .line 52
-    iget-object v1, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->Q:Landroid/view/View;
+    iget-object v1, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->T:Landroid/view/View;
 
     .line 53
     .line 54
@@ -841,7 +833,7 @@
     move-result v1
 
     .line 58
-    invoke-static {v9}, Lnl;->M(F)I
+    invoke-static {v9}, Lgm;->M(F)I
 
     .line 59
     .line 60
@@ -858,14 +850,14 @@
     neg-float v1, v1
 
     .line 65
-    iget v2, v8, Lyg8;->b:F
+    iget v2, v8, Lri8;->b:F
 
     .line 66
     .line 67
     mul-float/2addr v1, v2
 
     .line 68
-    iget-object v2, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->Q:Landroid/view/View;
+    iget-object v2, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->T:Landroid/view/View;
 
     .line 69
     .line 70
@@ -916,7 +908,7 @@
     .line 92
     .line 93
     :cond_1
-    iget-object v1, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->O:Landroid/graphics/drawable/Drawable;
+    iget-object v1, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->R:Landroid/graphics/drawable/Drawable;
 
     .line 94
     .line 95
@@ -924,11 +916,11 @@
 
     .line 96
     .line 97
-    iget v1, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->F:I
+    iget v1, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->I:I
 
     .line 98
     .line 99
-    iget-object v11, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->L:Landroid/widget/ScrollView;
+    iget-object v11, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->O:Landroid/widget/ScrollView;
 
     .line 100
     .line 101
@@ -956,7 +948,7 @@
 
     .line 110
     .line 111
-    iget v1, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->G:I
+    iget v1, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->J:I
 
     .line 112
     .line 113
@@ -988,7 +980,7 @@
 
     .line 124
     :goto_2
-    iget-object v15, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->M:Lukb;
+    iget-object v15, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->P:Ll8e;
 
     .line 125
     .line 126
@@ -1015,7 +1007,7 @@
     move-result-object v2
 
     .line 137
-    instance-of v2, v2, Lj8;
+    instance-of v2, v2, Lh8;
 
     .line 138
     .line 139
@@ -1079,7 +1071,7 @@
 
     .line 164
     .line 165
-    invoke-static {v9}, Lnl;->M(F)I
+    invoke-static {v9}, Lgm;->M(F)I
 
     .line 166
     .line 167
@@ -1107,7 +1099,7 @@
 
     .line 177
     .line 178
-    iget-object v5, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->H:Landroid/graphics/Rect;
+    iget-object v5, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->K:Landroid/graphics/Rect;
 
     .line 179
     .line 180
@@ -1273,7 +1265,7 @@
     move-object v10, v5
 
     .line 255
-    iget v2, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->F:I
+    iget v2, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->I:I
 
     .line 256
     .line 257
@@ -1320,7 +1312,7 @@
     .line 277
     .line 278
     :goto_5
-    iget-object v2, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->O:Landroid/graphics/drawable/Drawable;
+    iget-object v2, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->R:Landroid/graphics/drawable/Drawable;
 
     .line 279
     .line 280
@@ -1362,7 +1354,7 @@
     move-result v2
 
     .line 298
-    sget-object v3, Lnl;->Q:Landroid/graphics/Rect;
+    sget-object v3, Lgm;->Q:Landroid/graphics/Rect;
 
     .line 299
     .line 300
@@ -1417,7 +1409,7 @@
     .line 321
     .line 322
     :cond_a
-    invoke-static/range {v20 .. v20}, Lnl;->M(F)I
+    invoke-static/range {v20 .. v20}, Lgm;->M(F)I
 
     .line 323
     .line 324
@@ -1461,7 +1453,7 @@
 
     .line 341
     .line 342
-    iget-boolean v3, v8, Lyg8;->R:Z
+    iget-boolean v3, v8, Lri8;->U:Z
 
     .line 343
     .line 344
@@ -1469,7 +1461,7 @@
 
     .line 345
     .line 346
-    sget-object v3, Lnl;->Q:Landroid/graphics/Rect;
+    sget-object v3, Lgm;->Q:Landroid/graphics/Rect;
 
     .line 347
     .line 348
@@ -1528,7 +1520,7 @@
 
     .line 371
     :goto_7
-    iget v6, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->F:I
+    iget v6, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->I:I
 
     .line 372
     .line 373
@@ -1536,7 +1528,7 @@
 
     .line 374
     .line 375
-    invoke-static/range {v21 .. v21}, Lnl;->M(F)I
+    invoke-static/range {v21 .. v21}, Lgm;->M(F)I
 
     .line 376
     .line 377
@@ -1563,7 +1555,7 @@
     move-result v6
 
     .line 386
-    iget v7, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->F:I
+    iget v7, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->I:I
 
     .line 387
     .line 388
@@ -1571,7 +1563,7 @@
 
     .line 389
     .line 390
-    invoke-static/range {v20 .. v20}, Lnl;->M(F)I
+    invoke-static/range {v20 .. v20}, Lgm;->M(F)I
 
     .line 391
     .line 392
@@ -1600,7 +1592,7 @@
 
     .line 403
     :cond_e
-    sget-object v3, Lnl;->Q:Landroid/graphics/Rect;
+    sget-object v3, Lgm;->Q:Landroid/graphics/Rect;
 
     .line 404
     .line 405
@@ -1627,7 +1619,7 @@
 
     .line 414
     :goto_9
-    iget v5, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->F:I
+    iget v5, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->I:I
 
     .line 415
     .line 416
@@ -1635,7 +1627,7 @@
 
     .line 417
     .line 418
-    invoke-static/range {v21 .. v21}, Lnl;->M(F)I
+    invoke-static/range {v21 .. v21}, Lgm;->M(F)I
 
     .line 419
     .line 420
@@ -1675,7 +1667,7 @@
     float-to-int v5, v5
 
     .line 434
-    iget v6, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->F:I
+    iget v6, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->I:I
 
     .line 435
     .line 436
@@ -1683,7 +1675,7 @@
 
     .line 437
     .line 438
-    invoke-static/range {v20 .. v20}, Lnl;->M(F)I
+    invoke-static/range {v20 .. v20}, Lgm;->M(F)I
 
     .line 439
     .line 440
@@ -1719,7 +1711,7 @@
 
     .line 453
     .line 454
-    iget v2, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->F:I
+    iget v2, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->I:I
 
     .line 455
     .line 456
@@ -1741,7 +1733,7 @@
 
     .line 464
     .line 465
-    iget-boolean v3, v8, Lyg8;->R:Z
+    iget-boolean v3, v8, Lri8;->U:Z
 
     .line 466
     .line 467
@@ -1749,7 +1741,7 @@
 
     .line 468
     .line 469
-    sget-object v3, Lnl;->Q:Landroid/graphics/Rect;
+    sget-object v3, Lgm;->Q:Landroid/graphics/Rect;
 
     .line 470
     .line 471
@@ -1802,7 +1794,7 @@
 
     .line 493
     :cond_14
-    sget-object v3, Lnl;->Q:Landroid/graphics/Rect;
+    sget-object v3, Lgm;->Q:Landroid/graphics/Rect;
 
     .line 494
     .line 495
@@ -1847,7 +1839,7 @@
 
     .line 511
     .line 512
-    iget-boolean v2, v8, Lyg8;->R:Z
+    iget-boolean v2, v8, Lri8;->U:Z
 
     .line 513
     .line 514
@@ -1855,7 +1847,7 @@
 
     .line 515
     .line 516
-    sget-object v3, Lnl;->Q:Landroid/graphics/Rect;
+    sget-object v3, Lgm;->Q:Landroid/graphics/Rect;
 
     .line 517
     .line 518
@@ -1891,7 +1883,7 @@
     sub-int/2addr v2, v4
 
     .line 532
-    iget v4, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->F:I
+    iget v4, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->I:I
 
     .line 533
     .line 534
@@ -1906,7 +1898,7 @@
 
     .line 538
     :cond_16
-    invoke-static/range {v20 .. v20}, Lnl;->M(F)I
+    invoke-static/range {v20 .. v20}, Lgm;->M(F)I
 
     .line 539
     .line 540
@@ -1956,11 +1948,11 @@
 
     .line 560
     :cond_17
-    sget-object v3, Lnl;->Q:Landroid/graphics/Rect;
+    sget-object v3, Lgm;->Q:Landroid/graphics/Rect;
 
     .line 561
     .line 562
-    iget v2, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->F:I
+    iget v2, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->I:I
 
     .line 563
     .line 564
@@ -1975,7 +1967,7 @@
 
     .line 568
     :cond_18
-    invoke-static/range {v20 .. v20}, Lnl;->M(F)I
+    invoke-static/range {v20 .. v20}, Lgm;->M(F)I
 
     .line 569
     .line 570
@@ -2038,7 +2030,7 @@
     .line 594
     .line 595
     :goto_e
-    iget v2, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->J:F
+    iget v2, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->M:F
 
     .line 596
     .line 597
@@ -2050,7 +2042,7 @@
 
     .line 600
     .line 601
-    iget-object v2, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->S:Landroid/graphics/Rect;
+    iget-object v2, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->V:Landroid/graphics/Rect;
 
     .line 602
     .line 603
@@ -2067,7 +2059,7 @@
     .line 608
     .line 609
     .line 610
-    iput-object v2, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->S:Landroid/graphics/Rect;
+    iput-object v2, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->V:Landroid/graphics/Rect;
 
     .line 611
     .line 612
@@ -2085,21 +2077,21 @@
     .line 617
     .line 618
     .line 619
-    iget-object v2, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->S:Landroid/graphics/Rect;
+    iget-object v2, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->V:Landroid/graphics/Rect;
 
     .line 620
     .line 621
-    iget v4, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->J:F
+    iget v4, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->M:F
 
     .line 622
     .line 623
-    invoke-static {v2, v3, v4, v3}, Lnl;->Z1(Landroid/graphics/Rect;Landroid/graphics/Rect;FLandroid/graphics/Rect;)V
+    invoke-static {v2, v3, v4, v3}, Lgm;->b2(Landroid/graphics/Rect;Landroid/graphics/Rect;FLandroid/graphics/Rect;)V
 
     .line 624
     .line 625
     .line 626
     :cond_1a
-    iget-object v2, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->O:Landroid/graphics/drawable/Drawable;
+    iget-object v2, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->R:Landroid/graphics/drawable/Drawable;
 
     .line 627
     .line 628
@@ -2108,7 +2100,7 @@
     .line 629
     .line 630
     .line 631
-    iget-object v2, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->O:Landroid/graphics/drawable/Drawable;
+    iget-object v2, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->R:Landroid/graphics/drawable/Drawable;
 
     .line 632
     .line 633
@@ -2200,11 +2192,11 @@
     .line 674
     .line 675
     .line 676
-    sget-object v2, Lnl;->P:Landroid/graphics/RectF;
+    sget-object v2, Lgm;->P:Landroid/graphics/RectF;
 
     .line 677
     .line 678
-    iget-object v3, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->O:Landroid/graphics/drawable/Drawable;
+    iget-object v3, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->R:Landroid/graphics/drawable/Drawable;
 
     .line 679
     .line 680
@@ -2225,7 +2217,7 @@
 
     .line 688
     .line 689
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 690
     .line 691
@@ -2236,7 +2228,7 @@
     int-to-float v4, v4
 
     .line 694
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 695
     .line 696
@@ -2252,7 +2244,7 @@
     .line 700
     .line 701
     .line 702
-    iget-object v3, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->T:Landroid/graphics/Path;
+    iget-object v3, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->W:Landroid/graphics/Path;
 
     .line 703
     .line 704
@@ -2269,7 +2261,7 @@
     .line 709
     .line 710
     .line 711
-    iput-object v3, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->T:Landroid/graphics/Path;
+    iput-object v3, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->W:Landroid/graphics/Path;
 
     .line 712
     .line 713
@@ -2283,7 +2275,7 @@
     .line 716
     .line 717
     :goto_f
-    iget-object v3, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->T:Landroid/graphics/Path;
+    iget-object v3, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->W:Landroid/graphics/Path;
 
     .line 718
     .line 719
@@ -2291,7 +2283,7 @@
 
     .line 720
     .line 721
-    invoke-static {v4}, Lnl;->M(F)I
+    invoke-static {v4}, Lgm;->M(F)I
 
     .line 722
     .line 723
@@ -2302,7 +2294,7 @@
     int-to-float v5, v5
 
     .line 726
-    invoke-static {v4}, Lnl;->M(F)I
+    invoke-static {v4}, Lgm;->M(F)I
 
     .line 727
     .line 728
@@ -2322,7 +2314,7 @@
     .line 734
     .line 735
     .line 736
-    iget-object v2, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->T:Landroid/graphics/Path;
+    iget-object v2, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->W:Landroid/graphics/Path;
 
     .line 737
     .line 738
@@ -2355,7 +2347,7 @@
     move-result-object v2
 
     .line 752
-    instance-of v2, v2, Lj8;
+    instance-of v2, v2, Lh8;
 
     .line 753
     .line 754
@@ -2396,7 +2388,7 @@
     move-result-object v2
 
     .line 773
-    check-cast v2, Lj8;
+    check-cast v2, Lh8;
 
     .line 774
     .line 775
@@ -2572,7 +2564,7 @@
 
     .line 850
     .line 851
-    iget v2, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->J:F
+    iget v2, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->M:F
 
     .line 852
     .line 853
@@ -2584,7 +2576,7 @@
 
     .line 856
     .line 857
-    sget-object v8, Lnl;->Q:Landroid/graphics/Rect;
+    sget-object v8, Lgm;->Q:Landroid/graphics/Rect;
 
     .line 858
     .line 859
@@ -2655,7 +2647,7 @@
     .line 886
     .line 887
     .line 888
-    iget v2, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->J:F
+    iget v2, v0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->M:F
 
     .line 889
     .line 890
@@ -2714,7 +2706,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->e:Lk8;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->e:Li8;
 
     .line 2
     .line 3
@@ -2722,7 +2714,7 @@
 
     .line 4
     .line 5
-    invoke-interface {v0, p1}, Lk8;->g(Landroid/view/KeyEvent;)V
+    invoke-interface {v0, p1}, Li8;->q(Landroid/view/KeyEvent;)V
 
     .line 6
     .line 7
@@ -2842,7 +2834,7 @@
     .line 45
     .line 46
     :goto_1
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 47
     .line 48
@@ -2903,11 +2895,11 @@
     .line 75
     .line 76
     .line 77
-    new-instance v1, Li8;
+    new-instance v1, Lg8;
 
     .line 78
     .line 79
-    invoke-direct {v1, p0, v0, p1, v4}, Li8;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v1, p0, v0, p1, v4}, Lg8;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 80
     .line 81
@@ -2917,7 +2909,7 @@
     .line 83
     .line 84
     .line 85
-    sget-object p1, Lm8;->n:Landroid/view/animation/DecelerateInterpolator;
+    sget-object p1, Lk8;->n:Landroid/view/animation/DecelerateInterpolator;
 
     .line 86
     .line 87
@@ -2966,7 +2958,7 @@
     .locals 10
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->M:Lukb;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->P:Ll8e;
 
     .line 2
     .line 3
@@ -3079,7 +3071,7 @@
     move-result-object v7
 
     .line 51
-    instance-of v8, v6, La8;
+    instance-of v8, v6, Ly7;
 
     .line 52
     .line 53
@@ -3093,7 +3085,7 @@
     move-object v8, v6
 
     .line 57
-    check-cast v8, La8;
+    check-cast v8, Ly7;
 
     .line 58
     .line 59
@@ -3131,7 +3123,7 @@
 
     .line 71
     :goto_3
-    invoke-virtual {v8, v5, v6}, La8;->o(ZZ)V
+    invoke-virtual {v8, v5, v6}, Ly7;->o(ZZ)V
 
     .line 72
     .line 73
@@ -3201,7 +3193,7 @@
     .locals 0
 
     .line 1
-    iget p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->N:I
+    iget p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->Q:I
 
     .line 2
     .line 3
@@ -3212,7 +3204,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->O:Landroid/graphics/drawable/Drawable;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->R:Landroid/graphics/drawable/Drawable;
 
     .line 2
     .line 3
@@ -3223,7 +3215,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->M:Lukb;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->P:Ll8e;
 
     .line 2
     .line 3
@@ -3242,18 +3234,18 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->H:Landroid/graphics/Rect;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->K:Landroid/graphics/Rect;
 
     .line 2
     .line 3
     return-object p0
 .end method
 
-.method public getSwipeBack()Lyg8;
+.method public getSwipeBack()Lri8;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->K:Lyg8;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->N:Lri8;
 
     .line 2
     .line 3
@@ -3264,7 +3256,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->M:Lukb;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->P:Ll8e;
 
     .line 2
     .line 3
@@ -3316,7 +3308,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->K:Lyg8;
+    iget-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->N:Lri8;
 
     .line 5
     .line 6
@@ -3332,7 +3324,7 @@
 
     .line 11
     .line 12
-    invoke-virtual {p1, p0}, Lyg8;->c(Z)V
+    invoke-virtual {p1, p0}, Lri8;->c(Z)V
 
     .line 13
     .line 14
@@ -3402,7 +3394,7 @@
     .line 10
     .line 11
     .line 12
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->I:Ll8;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->L:Lj8;
 
     .line 13
     .line 14
@@ -3410,7 +3402,7 @@
 
     .line 15
     .line 16
-    invoke-interface {p0}, Ll8;->d()V
+    invoke-interface {p0}, Lj8;->b()V
 
     .line 17
     .line 18
@@ -3467,7 +3459,7 @@
 
     .line 22
     .line 23
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 24
     .line 25
@@ -3482,11 +3474,11 @@
 
     .line 29
     .line 30
-    iget-object v2, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->E:Ljava/util/HashMap;
+    iget-object v2, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->H:Ljava/util/HashMap;
 
     .line 31
     .line 32
-    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->M:Lukb;
+    iget-object v3, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->P:Ll8e;
 
     .line 33
     .line 34
@@ -3527,7 +3519,7 @@
 
     .line 51
     .line 52
-    instance-of v5, v4, Lj8;
+    instance-of v5, v4, Lh8;
 
     .line 53
     .line 54
@@ -3563,7 +3555,7 @@
 
     .line 69
     .line 70
-    invoke-static {v6}, Lnl;->M(F)I
+    invoke-static {v6}, Lgm;->M(F)I
 
     .line 71
     .line 72
@@ -3578,7 +3570,7 @@
 
     .line 76
     .line 77
-    invoke-static {v5, v6, v0}, Lbi8;->D(FII)I
+    invoke-static {v5, v6, v0}, Ltj8;->B(FII)I
 
     .line 78
     .line 79
@@ -3704,7 +3696,7 @@
 
     .line 134
     .line 135
-    invoke-static {v5}, Lnl;->M(F)I
+    invoke-static {v5}, Lgm;->M(F)I
 
     .line 136
     .line 137
@@ -3765,7 +3757,7 @@
     .line 160
     .line 161
     .line 162
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->I:Ll8;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->L:Lj8;
 
     .line 163
     .line 164
@@ -3773,7 +3765,7 @@
 
     .line 165
     .line 166
-    invoke-interface {p0}, Ll8;->d()V
+    invoke-interface {p0}, Lj8;->b()V
 
     .line 167
     .line 168
@@ -3786,7 +3778,7 @@
     .locals 2
 
     .line 1
-    iget v0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->N:I
+    iget v0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->Q:I
 
     .line 2
     .line 3
@@ -3794,7 +3786,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->O:Landroid/graphics/drawable/Drawable;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->R:Landroid/graphics/drawable/Drawable;
 
     .line 6
     .line 7
@@ -3806,7 +3798,7 @@
 
     .line 10
     .line 11
-    iput p1, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->N:I
+    iput p1, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->Q:I
 
     .line 12
     .line 13
@@ -3835,15 +3827,15 @@
     const/4 v0, -0x1
 
     .line 2
-    iput v0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->N:I
+    iput v0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->Q:I
 
     .line 3
     .line 4
-    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->O:Landroid/graphics/drawable/Drawable;
+    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->R:Landroid/graphics/drawable/Drawable;
 
     .line 5
     .line 6
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->H:Landroid/graphics/Rect;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->K:Landroid/graphics/Rect;
 
     .line 7
     .line 8
@@ -3868,11 +3860,11 @@
     return-void
 .end method
 
-.method public setDispatchKeyEventListener(Lk8;)V
+.method public setDispatchKeyEventListener(Li8;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->e:Lk8;
+    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->e:Li8;
 
     .line 2
     .line 3
@@ -3883,7 +3875,7 @@
     .locals 9
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->M:Lukb;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->P:Ll8e;
 
     .line 2
     .line 3
@@ -3920,7 +3912,7 @@
     move-result-object v6
 
     .line 17
-    instance-of v7, v6, La8;
+    instance-of v7, v6, Ly7;
 
     .line 18
     .line 19
@@ -3931,11 +3923,11 @@
     move-object v7, v6
 
     .line 22
-    check-cast v7, La8;
+    check-cast v7, Ly7;
 
     .line 23
     .line 24
-    invoke-virtual {v7, v3, v3}, La8;->e(II)V
+    invoke-virtual {v7, v3, v3}, Ly7;->e(II)V
 
     .line 25
     .line 26
@@ -3985,7 +3977,7 @@
 
     .line 45
     .line 46
-    instance-of v1, v2, La8;
+    instance-of v1, v2, Ly7;
 
     .line 47
     .line 48
@@ -4004,7 +3996,7 @@
 
     .line 53
     :goto_1
-    instance-of v5, v4, La8;
+    instance-of v5, v4, Ly7;
 
     .line 54
     .line 55
@@ -4044,11 +4036,11 @@
     .line 69
     .line 70
     :cond_6
-    check-cast v2, La8;
+    check-cast v2, Ly7;
 
     .line 71
     .line 72
-    invoke-virtual {v2, v1, v5}, La8;->e(II)V
+    invoke-virtual {v2, v1, v5}, Ly7;->e(II)V
 
     .line 73
     .line 74
@@ -4061,11 +4053,11 @@
 
     .line 77
     .line 78
-    check-cast v2, La8;
+    check-cast v2, Ly7;
 
     .line 79
     .line 80
-    invoke-virtual {v2, v1, v3}, La8;->e(II)V
+    invoke-virtual {v2, v1, v3}, Ly7;->e(II)V
 
     .line 81
     .line 82
@@ -4075,11 +4067,11 @@
 
     .line 84
     .line 85
-    check-cast v4, La8;
+    check-cast v4, Ly7;
 
     .line 86
     .line 87
-    invoke-virtual {v4, v3, v5}, La8;->e(II)V
+    invoke-virtual {v4, v3, v5}, Ly7;->e(II)V
 
     .line 88
     .line 89
@@ -4118,7 +4110,7 @@
     .line 102
     .line 103
     .line 104
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->K:Lyg8;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->N:Lri8;
 
     .line 105
     .line 106
@@ -4191,29 +4183,29 @@
     .locals 0
 
     .line 1
-    iput-boolean p1, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->P:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->S:Z
 
     .line 2
     .line 3
     return-void
 .end method
 
-.method public setOnSizeChangedListener(Ll8;)V
+.method public setOnSizeChangedListener(Lj8;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->I:Ll8;
+    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->L:Lj8;
 
     .line 2
     .line 3
     return-void
 .end method
 
-.method public setParentWindow(Lm8;)V
+.method public setParentWindow(Lk8;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->R:Lm8;
+    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->U:Lk8;
 
     .line 2
     .line 3
@@ -4224,7 +4216,7 @@
     .locals 0
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->J:F
+    iput p1, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->M:F
 
     .line 2
     .line 3
@@ -4251,7 +4243,7 @@
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->getSwipeBack()Lyg8;
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->getSwipeBack()Lri8;
 
     .line 2
     .line 3
@@ -4259,7 +4251,7 @@
     move-result-object p0
 
     .line 5
-    invoke-virtual {p0, p1}, Lyg8;->setForegroundColor(I)V
+    invoke-virtual {p0, p1}, Lri8;->setForegroundColor(I)V
 
     .line 6
     .line 7
@@ -4271,7 +4263,7 @@
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->Q:Landroid/view/View;
+    iput-object p1, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->T:Landroid/view/View;
 
     .line 2
     .line 3
@@ -4282,7 +4274,7 @@
     .locals 7
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->M:Lukb;
+    iget-object p0, p0, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->P:Ll8e;
 
     .line 2
     .line 3
@@ -4343,7 +4335,7 @@
 
     .line 26
     :cond_1
-    invoke-static {p1, v5, v4}, Lgkb;->Y(III)Ltc0;
+    invoke-static {p1, v5, v4}, Lw7e;->W(III)Luk9;
 
     .line 27
     .line 28

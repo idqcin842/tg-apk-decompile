@@ -1,335 +1,305 @@
 .class public final synthetic Lba5;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lda5;
+.field public final synthetic b:Lca5;
 
-.field public final synthetic c:Ljava/lang/String;
-
-.field public final synthetic d:I
+.field public final synthetic c:Landroid/content/Context;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lda5;Ljava/lang/String;IB)V
+.method public synthetic constructor <init>(Lca5;Landroid/content/Context;B)V
     .locals 0
 
     .line 1
-    iput-byte p4, p0, Lba5;->a:B
+    iput-byte p3, p0, Lba5;->a:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Lba5;->b:Lda5;
+    iput-object p1, p0, Lba5;->b:Lca5;
 
     .line 4
     .line 5
-    iput-object p2, p0, Lba5;->c:Ljava/lang/String;
+    iput-object p2, p0, Lba5;->c:Landroid/content/Context;
 
     .line 6
     .line 7
-    iput p3, p0, Lba5;->d:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 8
     .line 9
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 10
-    .line 11
-    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 15
+.method public final onClick(Landroid/view/View;)V
+    .locals 3
 
     .line 1
-    iget-byte v0, p0, Lba5;->a:B
+    iget-byte p1, p0, Lba5;->a:B
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    const/4 v0, 0x0
 
     .line 4
-    packed-switch v0, :pswitch_data_0
+    iget-object v1, p0, Lba5;->c:Landroid/content/Context;
 
     .line 5
     .line 6
+    iget-object p0, p0, Lba5;->b:Lca5;
+
     .line 7
-    iget-object v3, p0, Lba5;->b:Lda5;
-
     .line 8
-    .line 9
-    iget-object v4, p0, Lba5;->c:Ljava/lang/String;
+    packed-switch p1, :pswitch_data_0
 
+    .line 9
     .line 10
     .line 11
-    iget v5, p0, Lba5;->d:I
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     .line 12
     .line 13
-    iput-object v1, v3, Lda5;->e:Lba5;
-
     .line 14
+    move-result-object p0
+
     .line 15
-    iget-object p0, v3, Lda5;->x:Lea5;
+    new-instance p1, Lnd1;
 
     .line 16
     .line 17
-    iget-object p0, p0, Lea5;->L1:Lorg/telegram/tgnet/TLRPC$Chat;
+    const/4 v2, 0x3
 
     .line 18
-    .line 19
-    invoke-static {p0}, Lha2;->T(Lorg/telegram/tgnet/TLRPC$Chat;)Z
+    invoke-direct {p1, v1, v2}, Lnd1;-><init>(Landroid/content/Context;B)V
 
+    .line 19
     .line 20
     .line 21
+    invoke-static {v1}, Landroid/provider/Settings;->canDrawOverlays(Landroid/content/Context;)Z
+
     .line 22
-    move-result p0
-
     .line 23
-    if-nez p0, :cond_0
-
     .line 24
+    move-result v1
+
     .line 25
-    iget-object p0, v3, Lda5;->x:Lea5;
+    invoke-static {p0, p1, v1, v0}, Lv85;->h1(Landroid/content/Context;Ljava/lang/Runnable;ZZ)V
 
     .line 26
     .line 27
-    iget-object p0, p0, Lea5;->M1:Lorg/telegram/tgnet/TLRPC$ChatFull;
-
     .line 28
+    return-void
+
     .line 29
-    if-eqz p0, :cond_0
+    :pswitch_0
+    invoke-static {}, Lorg/telegram/messenger/voip/VoIPService;->getSharedInstance()Lorg/telegram/messenger/voip/VoIPService;
 
     .line 30
     .line 31
-    new-instance v1, Ljava/util/ArrayList;
-
     .line 32
+    move-result-object p1
+
     .line 33
-    iget-object p0, v3, Lda5;->x:Lea5;
+    if-eqz p1, :cond_1
 
     .line 34
     .line 35
-    iget-object p0, p0, Lea5;->M1:Lorg/telegram/tgnet/TLRPC$ChatFull;
+    invoke-static {}, Lorg/telegram/messenger/voip/VoIPService;->getSharedInstance()Lorg/telegram/messenger/voip/VoIPService;
 
     .line 36
     .line 37
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$ChatFull;->participants:Lorg/telegram/tgnet/TLRPC$ChatParticipants;
-
     .line 38
+    move-result-object p1
+
     .line 39
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$ChatParticipants;->participants:Ljava/util/ArrayList;
+    invoke-virtual {p1}, Lorg/telegram/messenger/voip/VoIPService;->mutedByAdmin()Z
 
     .line 40
     .line 41
-    invoke-direct {v1, p0}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
-
     .line 42
+    move-result p1
+
     .line 43
+    const/4 v2, 0x1
+
     .line 44
-    :cond_0
-    move-object v6, v1
+    if-eqz p1, :cond_0
 
     .line 45
-    if-eqz v6, :cond_1
-
     .line 46
+    iget-object p0, p0, Lca5;->d:Lx7f;
+
     .line 47
-    sget-object p0, Lorg/telegram/messenger/Utilities;->g:Lhk3;
-
     .line 48
+    iget-object p0, p0, Lx7f;->h:[Landroid/widget/TextView;
+
     .line 49
-    new-instance v2, Ldl6;
-
     .line 50
+    aget-object p1, p0, v0
+
     .line 51
-    const/16 v7, 0x1c
-
     .line 52
-    .line 53
-    invoke-direct/range {v2 .. v7}, Ldl6;-><init>(Ljava/lang/Object;Ljava/lang/Object;ILjava/lang/Object;B)V
+    invoke-static {p1}, Lgm;->E3(Landroid/view/View;)V
 
+    .line 53
     .line 54
     .line 55
-    .line 56
-    invoke-virtual {p0, v2}, Lhk3;->b(Ljava/lang/Runnable;)V
+    aget-object p0, p0, v2
 
+    .line 56
     .line 57
+    invoke-static {p0}, Lgm;->E3(Landroid/view/View;)V
+
     .line 58
     .line 59
-    :goto_0
-    move v14, v5
-
     .line 60
-    move-object v5, v4
+    :try_start_0
+    const-string p0, "vibrator"
 
     .line 61
-    goto :goto_1
-
     .line 62
-    :cond_1
-    const/4 p0, 0x0
+    invoke-virtual {v1, p0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
 
     .line 63
-    iput-boolean p0, v3, Lda5;->h:Z
-
     .line 64
     .line 65
-    goto :goto_0
+    move-result-object p0
 
     .line 66
-    :goto_1
-    iget-object v4, v3, Lda5;->d:Lgt9;
+    check-cast p0, Landroid/os/Vibrator;
 
     .line 67
     .line 68
-    iget-object p0, v3, Lda5;->x:Lea5;
+    if-eqz p0, :cond_1
 
     .line 69
     .line 70
-    iget-object p0, p0, Lea5;->L1:Lorg/telegram/tgnet/TLRPC$Chat;
+    const-wide/16 v0, 0xc8
 
     .line 71
     .line 72
-    const/4 v0, 0x3
+    invoke-virtual {p0, v0, v1}, Landroid/os/Vibrator;->vibrate(J)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 73
-    invoke-static {v0, p0}, Lha2;->w(ILorg/telegram/tgnet/TLRPC$Chat;)Z
-
     .line 74
     .line 75
+    goto :goto_0
+
     .line 76
-    move-result v6
+    :catch_0
+    move-exception p0
 
     .line 77
-    iget-object p0, v3, Lda5;->x:Lea5;
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 78
     .line 79
-    iget-object p0, p0, Lea5;->L1:Lorg/telegram/tgnet/TLRPC$Chat;
-
     .line 80
+    goto :goto_0
+
     .line 81
-    invoke-static {p0}, Lha2;->T(Lorg/telegram/tgnet/TLRPC$Chat;)Z
+    :cond_0
+    invoke-static {}, Lorg/telegram/messenger/voip/VoIPService;->getSharedInstance()Lorg/telegram/messenger/voip/VoIPService;
 
     .line 82
     .line 83
     .line 84
-    move-result p0
+    move-result-object p0
 
     .line 85
-    if-eqz p0, :cond_2
+    invoke-static {}, Lorg/telegram/messenger/voip/VoIPService;->getSharedInstance()Lorg/telegram/messenger/voip/VoIPService;
 
     .line 86
     .line 87
-    iget-object p0, v3, Lda5;->x:Lea5;
-
     .line 88
+    move-result-object p1
+
     .line 89
-    iget-object p0, p0, Lea5;->L1:Lorg/telegram/tgnet/TLRPC$Chat;
+    invoke-virtual {p1}, Lorg/telegram/messenger/voip/VoIPService;->isMicMute()Z
 
     .line 90
     .line 91
-    iget-wide v0, p0, Lorg/telegram/tgnet/TLRPC$Chat;->id:J
-
     .line 92
+    move-result p1
+
     .line 93
-    :goto_2
-    move-wide v10, v0
+    xor-int/2addr p1, v2
 
     .line 94
-    goto :goto_3
+    invoke-virtual {p0, p1, v0, v2}, Lorg/telegram/messenger/voip/VoIPService;->setMicMute(ZZZ)V
 
     .line 95
-    :cond_2
-    const-wide/16 v0, 0x0
-
     .line 96
     .line 97
-    goto :goto_2
+    :cond_1
+    :goto_0
+    return-void
 
     .line 98
-    :goto_3
-    const/4 v12, 0x0
+    :pswitch_1
+    invoke-static {}, Lorg/telegram/messenger/voip/VoIPService;->getSharedInstance()Lorg/telegram/messenger/voip/VoIPService;
 
     .line 99
-    const/4 v13, 0x2
-
     .line 100
-    const/4 v7, 0x0
-
     .line 101
-    const/4 v8, 0x1
+    move-result-object p1
 
     .line 102
-    const/4 v9, 0x0
+    if-eqz p1, :cond_2
 
     .line 103
-    invoke-virtual/range {v4 .. v14}, Lgt9;->g(Ljava/lang/String;ZZZZJZII)V
-
     .line 104
+    invoke-static {}, Lorg/telegram/messenger/voip/VoIPService;->getSharedInstance()Lorg/telegram/messenger/voip/VoIPService;
+
     .line 105
     .line 106
-    return-void
-
     .line 107
-    :pswitch_0
-    iget-object v0, p0, Lba5;->b:Lda5;
+    move-result-object p1
 
     .line 108
-    .line 109
-    iget-object v2, p0, Lba5;->c:Ljava/lang/String;
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
+    .line 109
     .line 110
     .line 111
-    iget p0, p0, Lba5;->d:I
+    move-result-object p0
 
     .line 112
-    .line 113
-    iget-object v3, v0, Lda5;->e:Lba5;
+    invoke-static {v1}, Landroid/provider/Settings;->canDrawOverlays(Landroid/content/Context;)Z
 
+    .line 113
     .line 114
     .line 115
-    if-eqz v3, :cond_3
+    move-result v0
 
     .line 116
-    .line 117
-    iput-object v1, v0, Lda5;->e:Lba5;
+    invoke-virtual {p1, p0, v0}, Lorg/telegram/messenger/voip/VoIPService;->toggleSpeakerphoneOrShowRouteSheet(Landroid/content/Context;Z)V
 
+    .line 117
     .line 118
     .line 119
-    new-instance v1, Lba5;
-
-    .line 120
-    .line 121
-    const/4 v3, 0x1
-
-    .line 122
-    invoke-direct {v1, v0, v2, p0, v3}, Lba5;-><init>(Lda5;Ljava/lang/String;IB)V
-
-    .line 123
-    .line 124
-    .line 125
-    invoke-static {v1}, Lnl;->e3(Ljava/lang/Runnable;)V
-
-    .line 126
-    .line 127
-    .line 128
-    :cond_3
+    :cond_2
     return-void
 
-    .line 129
+    .line 120
+    nop
+
+    .line 121
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

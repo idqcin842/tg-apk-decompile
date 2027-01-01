@@ -1,34 +1,24 @@
 package p000;
 
-import android.graphics.Paint;
-import android.graphics.RectF;
-import java.util.ArrayList;
+import android.media.Spatializer;
+import android.media.Spatializer$OnSpatializerStateChangedListener;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class jla {
-
-    /* renamed from: g */
-    public int f34520g;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class jla implements Spatializer$OnSpatializerStateChangedListener {
 
     /* renamed from: a */
-    public final RectF f34514a = new RectF();
+    public final /* synthetic */ Runnable f34587a;
 
-    /* renamed from: b */
-    public final RectF f34515b = new RectF();
+    public jla(Runnable runnable) {
+        this.f34587a = runnable;
+    }
 
-    /* renamed from: c */
-    public final Paint f34516c = new Paint();
+    public final void onSpatializerAvailableChanged(Spatializer spatializer, boolean z) {
+        this.f34587a.run();
+    }
 
-    /* renamed from: e */
-    public final ArrayList f34518e = new ArrayList();
-
-    /* renamed from: f */
-    public float f34519f = 1.0f;
-
-    /* renamed from: h */
-    public final float f34521h = 1000.0f / AbstractC1097nl.f46120r;
-
-    /* renamed from: d */
-    public final float[] f34517d = new float[800];
+    public final void onSpatializerEnabledChanged(Spatializer spatializer, boolean z) {
+        this.f34587a.run();
+    }
 }

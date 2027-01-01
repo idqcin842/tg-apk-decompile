@@ -1,15 +1,15 @@
 .class public final synthetic Lgx1;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lv8c;
+.implements Ltwe;
 
 
 # instance fields
 .field public final synthetic a:Lhx1;
 
-.field public final synthetic b:Lkk6;
+.field public final synthetic b:Lgm6;
 
 .field public final synthetic c:Z
 
@@ -19,7 +19,7 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(Lhx1;Lkk6;ZIZ)V
+.method public synthetic constructor <init>(Lhx1;Lgm6;ZIZ)V
     .locals 0
 
     .line 1
@@ -32,7 +32,7 @@
 
     .line 5
     .line 6
-    iput-object p2, p0, Lgx1;->b:Lkk6;
+    iput-object p2, p0, Lgx1;->b:Lgm6;
 
     .line 7
     .line 8
@@ -61,7 +61,7 @@
 
     .line 2
     .line 3
-    sget-object v0, Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;->M1:Ljava/util/ArrayList;
+    sget-object v0, Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;->W1:Ljava/util/ArrayList;
 
     .line 4
     .line 5
@@ -70,7 +70,7 @@
     .line 6
     .line 7
     .line 8
-    sget-object v1, Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;->L1:Ljava/util/HashMap;
+    sget-object v1, Lorg/telegram/ui/Components/ChatAttachAlertPhotoLayout;->V1:Ljava/util/HashMap;
 
     .line 9
     .line 10
@@ -95,7 +95,7 @@
     .line 19
     .line 20
     .line 21
-    iget-object v0, p0, Lgx1;->b:Lkk6;
+    iget-object v0, p0, Lgx1;->b:Lgm6;
 
     .line 22
     .line 23
@@ -108,11 +108,11 @@
 
     .line 27
     .line 28
-    iget-object v0, v0, Lhx1;->b:Lqy1;
+    iget-object v0, v0, Lhx1;->b:Lny1;
 
     .line 29
     .line 30
-    iget-object v1, v0, Lqy1;->d3:Lky1;
+    iget-object v1, v0, Lny1;->g3:Lhy1;
 
     .line 31
     .line 32
@@ -152,7 +152,7 @@
 
     .line 47
     .line 48
-    invoke-interface/range {v1 .. v12}, Lky1;->m0(IZZIIJZZJ)V
+    invoke-interface/range {v1 .. v12}, Lhy1;->R(IZZIIJZZJ)V
 
     .line 49
     .line 50

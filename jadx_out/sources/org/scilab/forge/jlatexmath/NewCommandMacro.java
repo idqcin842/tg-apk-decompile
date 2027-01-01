@@ -2,10 +2,10 @@ package org.scilab.forge.jlatexmath;
 
 import java.util.HashMap;
 import java.util.regex.Matcher;
-import p000.uj0;
-import p000.xf4;
+import p000.fk6;
+import p000.tk0;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class NewCommandMacro {
     protected static HashMap<String, String> macrocode = new HashMap<>();
@@ -13,7 +13,7 @@ public class NewCommandMacro {
 
     public static void addNewCommand(String str, String str2, int i, String str3) {
         if (macrocode.get(str) != null) {
-            uj0.m26745i(xf4.m30593x("Command ", str, " already exists ! Use renewcommand instead ..."));
+            tk0.m27940k(fk6.m7175o("Command ", str, " already exists ! Use renewcommand instead ..."));
             return;
         }
         macrocode.put(str, str2);
@@ -23,7 +23,7 @@ public class NewCommandMacro {
 
     public static void addReNewCommand(String str, String str2, int i) {
         if (macrocode.get(str) == null) {
-            uj0.m26745i(xf4.m30593x("Command ", str, " is not defined ! Use newcommand instead ..."));
+            tk0.m27940k(fk6.m7175o("Command ", str, " is not defined ! Use newcommand instead ..."));
         } else {
             macrocode.put(str, str2);
             MacroInfo.Commands.put(str, new MacroInfo("org.scilab.forge.jlatexmath.NewCommandMacro", "executeMacro", i));

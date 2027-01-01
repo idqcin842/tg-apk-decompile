@@ -1,35 +1,55 @@
-.class public interface abstract Llw0;
+.class public final Llw0;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# virtual methods
-.method public abstract a(F)V
-.end method
+# instance fields
+.field public final a:I
 
-.method public abstract b(Lsw0;)V
-.end method
+.field public final b:I
 
-.method public abstract c(Ljava/lang/String;)V
-.end method
+.field public final c:S
 
-.method public abstract d(J)V
-.end method
+.field public final d:Z
 
-.method public abstract e(Lcw0;)V
-.end method
+.field public final e:I
 
-.method public abstract f()V
-.end method
+.field public final f:I
 
-.method public abstract g(JIJ)V
-.end method
 
-.method public abstract h()J
-.end method
+# direct methods
+.method public constructor <init>(IJIIZII)V
+    .locals 0
 
-.method public abstract i(Lpw0;Low0;)Lgh;
-.end method
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-.method public abstract j(Ljava/lang/Runnable;J)Lkw0;
+    .line 2
+    .line 3
+    .line 4
+    iput p1, p0, Llw0;->a:I
+
+    .line 5
+    .line 6
+    iput p4, p0, Llw0;->b:I
+
+    .line 7
+    .line 8
+    iput-short p5, p0, Llw0;->c:S
+
+    .line 9
+    .line 10
+    iput-boolean p6, p0, Llw0;->d:Z
+
+    .line 11
+    .line 12
+    iput p7, p0, Llw0;->e:I
+
+    .line 13
+    .line 14
+    iput p8, p0, Llw0;->f:I
+
+    .line 15
+    .line 16
+    return-void
 .end method

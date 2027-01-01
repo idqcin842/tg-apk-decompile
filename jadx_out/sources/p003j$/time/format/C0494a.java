@@ -33,54 +33,54 @@ import p003j$.util.function.BiFunction$CC;
 import p003j$.util.function.Function$CC;
 import p003j$.util.stream.Collectors;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.time.format.a */
 /* loaded from: classes4.dex */
 public final /* synthetic */ class C0494a implements IntFunction, Supplier, BiConsumer, BinaryOperator, Function, DoubleFunction, ToDoubleFunction {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f31909a;
+    public final /* synthetic */ byte f31931a;
 
     public /* synthetic */ C0494a(byte b) {
-        this.f31909a = b;
+        this.f31931a = b;
     }
 
     /* renamed from: a */
-    public final Object m12490a(InterfaceC0543l interfaceC0543l) {
-        byte b = this.f31909a;
-        C0494a c0494a = AbstractC0547p.f32006a;
+    public final Object m12438a(InterfaceC0543l interfaceC0543l) {
+        byte b = this.f31931a;
+        C0494a c0494a = AbstractC0547p.f32028a;
         switch (b) {
             case 0:
-                ZoneId zoneId = (ZoneId) interfaceC0543l.mo12297r(c0494a);
+                ZoneId zoneId = (ZoneId) interfaceC0543l.mo12245r(c0494a);
                 if (zoneId == null || (zoneId instanceof ZoneOffset)) {
                     return null;
                 }
                 return zoneId;
             case 1:
-                return (ZoneId) interfaceC0543l.mo12297r(c0494a);
+                return (ZoneId) interfaceC0543l.mo12245r(c0494a);
             case 2:
-                return (AbstractC0457a) interfaceC0543l.mo12297r(AbstractC0547p.f32007b);
+                return (AbstractC0457a) interfaceC0543l.mo12245r(AbstractC0547p.f32029b);
             case 3:
-                return (InterfaceC0548q) interfaceC0543l.mo12297r(AbstractC0547p.f32008c);
+                return (InterfaceC0548q) interfaceC0543l.mo12245r(AbstractC0547p.f32030c);
             case 4:
                 EnumC0532a enumC0532a = EnumC0532a.OFFSET_SECONDS;
-                if (interfaceC0543l.mo12293e(enumC0532a)) {
-                    return ZoneOffset.m12372H(interfaceC0543l.mo12294j(enumC0532a));
+                if (interfaceC0543l.mo12241e(enumC0532a)) {
+                    return ZoneOffset.m12320H(interfaceC0543l.mo12242j(enumC0532a));
                 }
                 return null;
             case 5:
-                ZoneId zoneId2 = (ZoneId) interfaceC0543l.mo12297r(c0494a);
-                return zoneId2 == null ? (ZoneId) interfaceC0543l.mo12297r(AbstractC0547p.f32009d) : zoneId2;
+                ZoneId zoneId2 = (ZoneId) interfaceC0543l.mo12245r(c0494a);
+                return zoneId2 == null ? (ZoneId) interfaceC0543l.mo12245r(AbstractC0547p.f32031d) : zoneId2;
             case 6:
                 EnumC0532a enumC0532a2 = EnumC0532a.EPOCH_DAY;
-                if (interfaceC0543l.mo12293e(enumC0532a2)) {
-                    return LocalDate.m12312K(interfaceC0543l.mo12298y(enumC0532a2));
+                if (interfaceC0543l.mo12241e(enumC0532a2)) {
+                    return LocalDate.m12260K(interfaceC0543l.mo12246y(enumC0532a2));
                 }
                 return null;
             default:
                 EnumC0532a enumC0532a3 = EnumC0532a.NANO_OF_DAY;
-                if (interfaceC0543l.mo12293e(enumC0532a3)) {
-                    return C0521j.m12526x(interfaceC0543l.mo12298y(enumC0532a3));
+                if (interfaceC0543l.mo12241e(enumC0532a3)) {
+                    return C0521j.m12474x(interfaceC0543l.mo12246y(enumC0532a3));
                 }
                 return null;
         }
@@ -88,7 +88,7 @@ public final /* synthetic */ class C0494a implements IntFunction, Supplier, BiCo
 
     @Override // java.util.function.BiConsumer
     public final void accept(Object obj, Object obj2) {
-        switch (this.f31909a) {
+        switch (this.f31931a) {
             case 10:
                 ((Collection) obj).add(obj2);
                 break;
@@ -99,7 +99,7 @@ public final /* synthetic */ class C0494a implements IntFunction, Supplier, BiCo
                 ((Set) obj).add(obj2);
                 break;
             case 20:
-                ((C0651s1) obj).m12647a((CharSequence) obj2);
+                ((C0651s1) obj).m12595a((CharSequence) obj2);
                 break;
             case 25:
                 ((LinkedHashSet) obj).add(obj2);
@@ -108,13 +108,13 @@ public final /* synthetic */ class C0494a implements IntFunction, Supplier, BiCo
                 ((LinkedHashSet) obj).addAll((LinkedHashSet) obj2);
                 break;
             default:
-                ((C0920w) obj).m12861a((C0920w) obj2);
+                ((C0920w) obj).m12809a((C0920w) obj2);
                 break;
         }
     }
 
     public final /* synthetic */ BiConsumer andThen(BiConsumer biConsumer) {
-        switch (this.f31909a) {
+        switch (this.f31931a) {
             case 10:
                 break;
             case 13:
@@ -133,15 +133,15 @@ public final /* synthetic */ class C0494a implements IntFunction, Supplier, BiCo
 
     @Override // java.util.function.BiFunction
     public final Object apply(Object obj, Object obj2) {
-        switch (this.f31909a) {
+        switch (this.f31931a) {
             case 11:
                 Collection collection = (Collection) obj;
-                Set set = Collectors.f32256a;
+                Set set = Collectors.f32278a;
                 collection.addAll((Collection) obj2);
                 return collection;
             case 18:
                 List list = (List) obj;
-                Set set2 = Collectors.f32256a;
+                Set set2 = Collectors.f32278a;
                 list.addAll((List) obj2);
                 return list;
             case 21:
@@ -149,15 +149,15 @@ public final /* synthetic */ class C0494a implements IntFunction, Supplier, BiCo
                 C0651s1 c0651s12 = (C0651s1) obj2;
                 c0651s1.getClass();
                 Objects.requireNonNull(c0651s12);
-                if (c0651s12.f32253d != null) {
-                    c0651s12.m12648b();
-                    c0651s1.m12647a(c0651s12.f32253d[0]);
+                if (c0651s12.f32275d != null) {
+                    c0651s12.m12596b();
+                    c0651s1.m12595a(c0651s12.f32275d[0]);
                 }
                 return c0651s1;
             default:
                 Set set3 = (Set) obj;
                 Set set4 = (Set) obj2;
-                Set set5 = Collectors.f32256a;
+                Set set5 = Collectors.f32278a;
                 if (set3.size() < set4.size()) {
                     set4.addAll(set3);
                     return set4;
@@ -173,14 +173,14 @@ public final /* synthetic */ class C0494a implements IntFunction, Supplier, BiCo
     }
 
     public final /* synthetic */ Function compose(Function function) {
-        switch (this.f31909a) {
+        switch (this.f31931a) {
         }
         return Function$CC.$default$compose(this, function);
     }
 
     @Override // java.util.function.Supplier
     public final Object get() {
-        switch (this.f31909a) {
+        switch (this.f31931a) {
             case 9:
                 return new C0920w();
             case 10:
@@ -201,7 +201,7 @@ public final /* synthetic */ class C0494a implements IntFunction, Supplier, BiCo
     }
 
     public final String toString() {
-        switch (this.f31909a) {
+        switch (this.f31931a) {
             case 1:
                 return "ZoneId";
             case 2:
@@ -222,7 +222,7 @@ public final /* synthetic */ class C0494a implements IntFunction, Supplier, BiCo
     }
 
     public final /* synthetic */ BiFunction andThen(Function function) {
-        switch (this.f31909a) {
+        switch (this.f31931a) {
             case 11:
                 break;
             case 18:
@@ -234,17 +234,17 @@ public final /* synthetic */ class C0494a implements IntFunction, Supplier, BiCo
     }
 
     /* renamed from: andThen, reason: collision with other method in class */
-    public final /* synthetic */ Function m32732andThen(Function function) {
-        switch (this.f31909a) {
+    public final /* synthetic */ Function m34431andThen(Function function) {
+        switch (this.f31931a) {
         }
         return Function$CC.$default$andThen(this, function);
     }
 
     @Override // java.util.function.Function
     public final Object apply(Object obj) {
-        switch (this.f31909a) {
+        switch (this.f31931a) {
             case 19:
-                Set set = Collectors.f32256a;
+                Set set = Collectors.f32278a;
                 return obj;
             default:
                 return ((C0651s1) obj).toString();

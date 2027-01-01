@@ -1,90 +1,74 @@
 package p000;
 
-import android.graphics.Rect;
-import android.view.MotionEvent;
-import android.view.View;
+import android.view.ViewTreeObserver;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class lm1 implements View.OnTouchListener {
+public final class lm1 implements ViewTreeObserver.OnPreDrawListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f39757a;
+    public final /* synthetic */ byte f40982a = 0;
 
     /* renamed from: b */
-    public final int[] f39758b;
+    public boolean f40983b;
 
     /* renamed from: c */
-    public final /* synthetic */ Rect f39759c;
+    public final /* synthetic */ Object f40984c;
 
     /* renamed from: d */
-    public final /* synthetic */ Object f39760d;
+    public final /* synthetic */ Object f40985d;
 
-    public lm1(w55 w55Var, Rect rect) {
-        this.f39757a = (byte) 1;
-        this.f39760d = w55Var;
-        this.f39759c = rect;
-        this.f39758b = new int[2];
+    public lm1(v85 v85Var, ha2 ha2Var, boolean z) {
+        this.f40985d = v85Var;
+        this.f40984c = ha2Var;
+        this.f40983b = z;
     }
 
-    @Override // android.view.View.OnTouchListener
-    public final boolean onTouch(View view, MotionEvent motionEvent) {
-        a55 a55Var;
-        byte b = this.f39757a;
-        Object obj = this.f39760d;
-        int[] iArr = this.f39758b;
-        Rect rect = this.f39759c;
+    @Override // android.view.ViewTreeObserver.OnPreDrawListener
+    public final boolean onPreDraw() {
+        byte b = this.f40982a;
+        Object obj = this.f40984c;
+        Object obj2 = this.f40985d;
         switch (b) {
             case 0:
-                vr1 vr1Var = (vr1) obj;
-                if (motionEvent.getActionMasked() != 0) {
-                    if (motionEvent.getActionMasked() == 4) {
-                        vr1Var.m28136M5(true);
-                        break;
-                    }
-                } else {
-                    C1047m8 c1047m8 = vr1Var.f77227i9;
-                    if (c1047m8 != null && c1047m8.isShowing()) {
-                        View contentView = vr1Var.f77227i9.getContentView();
-                        contentView.getLocationInWindow(iArr);
-                        int i = iArr[0];
-                        rect.set(i, iArr[1], contentView.getMeasuredWidth() + i, contentView.getMeasuredHeight() + iArr[1]);
-                        if (!rect.contains((int) motionEvent.getX(), (int) motionEvent.getY())) {
-                            vr1Var.m28136M5(true);
-                            break;
-                        }
-                    }
+                pr1 pr1Var = (pr1) obj2;
+                ViewTreeObserver viewTreeObserver = (ViewTreeObserver) obj;
+                if (viewTreeObserver.isAlive()) {
+                    viewTreeObserver.removeOnPreDrawListener(this);
                 }
-                break;
+                pn1 pn1Var = pr1Var.f60757t1;
+                if (pn1Var != null) {
+                    pn1Var.getViewTreeObserver().removeOnPreDrawListener(this);
+                }
+                if (this.f40983b) {
+                    return true;
+                }
+                this.f40983b = true;
+                return pr1Var.m23771Y6();
             default:
-                w55 w55Var = (w55) obj;
-                if (motionEvent.getActionMasked() != 0) {
-                    if (motionEvent.getActionMasked() == 4 && (a55Var = w55Var.f79495Q4) != null && a55Var.isShowing()) {
-                        w55Var.f79495Q4.dismiss();
-                        break;
+                v85 v85Var = (v85) obj2;
+                C1072mx c1072mx = v85Var.f77976I1;
+                c1072mx.getViewTreeObserver().removeOnPreDrawListener(this);
+                v85Var.f78078h4 = null;
+                ha2 ha2Var = (ha2) obj;
+                v85Var.f78018S3.m18426h(ha2Var);
+                if (v85Var.f78089k2) {
+                    v85Var.f78089k2 = false;
+                    v85Var.m29954z0(true);
+                    if (this.f40983b && ha2Var != null) {
+                        c1072mx.m1279B0(0);
                     }
+                    v85Var.f78089k2 = true;
                 } else {
-                    a55 a55Var2 = w55Var.f79495Q4;
-                    if (a55Var2 != null && a55Var2.isShowing()) {
-                        View contentView2 = w55Var.f79495Q4.getContentView();
-                        contentView2.getLocationInWindow(iArr);
-                        int i2 = iArr[0];
-                        rect.set(i2, iArr[1], contentView2.getMeasuredWidth() + i2, contentView2.getMeasuredHeight() + iArr[1]);
-                        if (!rect.contains((int) motionEvent.getX(), (int) motionEvent.getY())) {
-                            w55Var.f79495Q4.dismiss();
-                            break;
-                        }
-                    }
+                    v85Var.m29954z0(true);
                 }
-                break;
+                v85Var.f6392b.requestLayout();
+                return false;
         }
-        return false;
     }
 
-    public lm1(vr1 vr1Var, Rect rect) {
-        this.f39757a = (byte) 0;
-        this.f39760d = vr1Var;
-        this.f39759c = rect;
-        this.f39758b = new int[2];
+    public lm1(pr1 pr1Var, ViewTreeObserver viewTreeObserver) {
+        this.f40985d = pr1Var;
+        this.f40984c = viewTreeObserver;
     }
 }

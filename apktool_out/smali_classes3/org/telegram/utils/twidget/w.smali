@@ -1,13 +1,13 @@
 .class public final Lorg/telegram/utils/twidget/w;
 .super Landroid/os/Binder;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lzh5;
+.implements Lhk5;
 
 
 # instance fields
-.field public final a:Lmxc;
+.field public final a:Lrmf;
 
 .field public final b:Lorg/telegram/utils/twidget/WidgetSandboxBackend;
 
@@ -25,7 +25,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lorg/telegram/utils/twidget/x;Lmxc;Lorg/telegram/utils/twidget/WidgetSandboxBackend;)V
+.method public constructor <init>(Lorg/telegram/utils/twidget/x;Lrmf;Lorg/telegram/utils/twidget/WidgetSandboxBackend;)V
     .locals 2
 
     .line 1
@@ -99,7 +99,7 @@
 
     .line 38
     .line 39
-    iput-object p2, p0, Lorg/telegram/utils/twidget/w;->a:Lmxc;
+    iput-object p2, p0, Lorg/telegram/utils/twidget/w;->a:Lrmf;
 
     .line 40
     .line 41
@@ -128,7 +128,7 @@
     .line 5
     .line 6
     .line 7
-    invoke-virtual {p0, v0}, Lorg/telegram/utils/twidget/w;->a(Llxc;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Lorg/telegram/utils/twidget/w;->a(Lqmf;)Ljava/lang/Object;
 
     .line 8
     .line 9
@@ -149,7 +149,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0, v0}, Lorg/telegram/utils/twidget/w;->a(Llxc;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Lorg/telegram/utils/twidget/w;->a(Lqmf;)Ljava/lang/Object;
 
     .line 7
     .line 8
@@ -161,24 +161,23 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lhz9;
+    new-instance v0, Lzef;
 
     .line 2
     .line 3
-    const/16 v1, 0x1b
+    const/4 v1, 0x4
 
     .line 4
-    .line 5
-    invoke-direct {v0, p0, p1, v1}, Lhz9;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, p1, v1}, Lzef;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
+    .line 5
     .line 6
     .line 7
-    .line 8
-    invoke-virtual {p0, v0}, Lorg/telegram/utils/twidget/w;->a(Llxc;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Lorg/telegram/utils/twidget/w;->a(Lqmf;)Ljava/lang/Object;
 
+    .line 8
     .line 9
     .line 10
-    .line 11
     return-void
 .end method
 
@@ -218,7 +217,7 @@
     .line 5
     .line 6
     .line 7
-    invoke-virtual {p0, v0}, Lorg/telegram/utils/twidget/w;->a(Llxc;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Lorg/telegram/utils/twidget/w;->a(Lqmf;)Ljava/lang/Object;
 
     .line 8
     .line 9
@@ -226,15 +225,15 @@
     return-void
 .end method
 
-.method public final a(Llxc;)Ljava/lang/Object;
+.method public final a(Lqmf;)Ljava/lang/Object;
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/utils/twidget/w;->a:Lmxc;
+    iget-object v0, p0, Lorg/telegram/utils/twidget/w;->a:Lrmf;
 
     .line 2
     .line 3
-    iget v0, v0, Lmxc;->w:I
+    iget v0, v0, Lrmf;->w:I
 
     .line 4
     .line 5
@@ -242,7 +241,7 @@
 
     .line 6
     .line 7
-    iget-object v0, p0, Lorg/telegram/utils/twidget/w;->a:Lmxc;
+    iget-object v0, p0, Lorg/telegram/utils/twidget/w;->a:Lrmf;
 
     .line 8
     .line 9
@@ -254,7 +253,7 @@
     move-result v1
 
     .line 13
-    iput v1, v0, Lmxc;->w:I
+    iput v1, v0, Lrmf;->w:I
 
     .line 14
     .line 15
@@ -303,7 +302,7 @@
     .line 34
     .line 35
     :try_start_1
-    invoke-interface {p1}, Llxc;->run()Ljava/lang/Object;
+    invoke-interface {p1}, Lqmf;->run()Ljava/lang/Object;
 
     .line 36
     .line 37
@@ -473,7 +472,7 @@
 
     .line 113
     :cond_2
-    invoke-static {v1}, Lwdb;->b(Ljava/lang/String;)V
+    invoke-static {v1}, Lt1e;->h(Ljava/lang/String;)V
 
     .line 114
     .line 115
@@ -587,7 +586,7 @@
     .line 10
     .line 11
     .line 12
-    invoke-virtual {v1, v0}, Lorg/telegram/utils/twidget/w;->a(Llxc;)Ljava/lang/Object;
+    invoke-virtual {v1, v0}, Lorg/telegram/utils/twidget/w;->a(Lqmf;)Ljava/lang/Object;
 
     .line 13
     .line 14
@@ -626,7 +625,7 @@
     .line 10
     .line 11
     .line 12
-    invoke-virtual {v1, v0}, Lorg/telegram/utils/twidget/w;->a(Llxc;)Ljava/lang/Object;
+    invoke-virtual {v1, v0}, Lorg/telegram/utils/twidget/w;->a(Lqmf;)Ljava/lang/Object;
 
     .line 13
     .line 14
@@ -657,7 +656,7 @@
     .line 5
     .line 6
     .line 7
-    invoke-virtual {p0, v0}, Lorg/telegram/utils/twidget/w;->a(Llxc;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Lorg/telegram/utils/twidget/w;->a(Lqmf;)Ljava/lang/Object;
 
     .line 8
     .line 9
@@ -1364,7 +1363,7 @@
     .line 20
     .line 21
     .line 22
-    invoke-virtual {p0, v0}, Lorg/telegram/utils/twidget/w;->a(Llxc;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Lorg/telegram/utils/twidget/w;->a(Lqmf;)Ljava/lang/Object;
 
     .line 23
     .line 24
@@ -1406,7 +1405,7 @@
     .line 11
     .line 12
     .line 13
-    invoke-virtual {v1, v0}, Lorg/telegram/utils/twidget/w;->a(Llxc;)Ljava/lang/Object;
+    invoke-virtual {v1, v0}, Lorg/telegram/utils/twidget/w;->a(Lqmf;)Ljava/lang/Object;
 
     .line 14
     .line 15
@@ -1437,7 +1436,7 @@
     .line 5
     .line 6
     .line 7
-    invoke-virtual {p0, v0}, Lorg/telegram/utils/twidget/w;->a(Llxc;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Lorg/telegram/utils/twidget/w;->a(Lqmf;)Ljava/lang/Object;
 
     .line 8
     .line 9
@@ -1461,7 +1460,7 @@
     .line 5
     .line 6
     .line 7
-    invoke-virtual {p0, v0}, Lorg/telegram/utils/twidget/w;->a(Llxc;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Lorg/telegram/utils/twidget/w;->a(Lqmf;)Ljava/lang/Object;
 
     .line 8
     .line 9
@@ -1515,7 +1514,7 @@
     .line 10
     .line 11
     .line 12
-    invoke-virtual {v1, v0}, Lorg/telegram/utils/twidget/w;->a(Llxc;)Ljava/lang/Object;
+    invoke-virtual {v1, v0}, Lorg/telegram/utils/twidget/w;->a(Lqmf;)Ljava/lang/Object;
 
     .line 13
     .line 14

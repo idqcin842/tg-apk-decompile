@@ -1,6 +1,6 @@
 .class Landroidx/car/app/CarContext$1;
 .super Landroidx/car/app/IOnRequestPermissionsListener$Stub;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
@@ -8,17 +8,17 @@
 
 .field final synthetic val$executor:Ljava/util/concurrent/Executor;
 
-.field final synthetic val$lifecycle:Lfz5;
+.field final synthetic val$lifecycle:Lp16;
 
-.field final synthetic val$listener:Ltp7;
+.field final synthetic val$listener:Lvr7;
 
 
 # direct methods
-.method public constructor <init>(Landroidx/car/app/g;Lfz5;Ljava/util/concurrent/Executor;Ltp7;)V
+.method public constructor <init>(Landroidx/car/app/g;Lp16;Ljava/util/concurrent/Executor;Lvr7;)V
     .locals 0
 
     .line 1
-    iput-object p2, p0, Landroidx/car/app/CarContext$1;->val$lifecycle:Lfz5;
+    iput-object p2, p0, Landroidx/car/app/CarContext$1;->val$lifecycle:Lp16;
 
     .line 2
     .line 3
@@ -41,7 +41,7 @@
     const/4 v0, 0x0
 
     .line 2
-    invoke-static {v0, p0, p1}, Landroidx/car/app/CarContext$1;->lambda$onRequestPermissionsResult$0(Ltp7;Ljava/util/List;Ljava/util/List;)V
+    invoke-static {v0, p0, p1}, Landroidx/car/app/CarContext$1;->lambda$onRequestPermissionsResult$0(Lvr7;Ljava/util/List;Ljava/util/List;)V
 
     .line 3
     .line 4
@@ -49,11 +49,11 @@
     return-void
 .end method
 
-.method private static synthetic lambda$onRequestPermissionsResult$0(Ltp7;Ljava/util/List;Ljava/util/List;)V
+.method private static synthetic lambda$onRequestPermissionsResult$0(Lvr7;Ljava/util/List;Ljava/util/List;)V
     .locals 0
 
     .line 1
-    invoke-interface {p0}, Ltp7;->a()V
+    invoke-interface {p0}, Lvr7;->a()V
 
     .line 2
     .line 3
@@ -67,19 +67,19 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Landroidx/car/app/CarContext$1;->val$lifecycle:Lfz5;
+    iget-object v0, p0, Landroidx/car/app/CarContext$1;->val$lifecycle:Lp16;
 
     .line 2
     .line 3
-    check-cast v0, Lpz5;
+    check-cast v0, Lz16;
 
     .line 4
     .line 5
-    iget-object v0, v0, Lpz5;->b:Lez5;
+    iget-object v0, v0, Lz16;->b:Lo16;
 
     .line 6
     .line 7
-    sget-object v1, Lez5;->c:Lez5;
+    sget-object v1, Lo16;->c:Lo16;
 
     .line 8
     .line 9

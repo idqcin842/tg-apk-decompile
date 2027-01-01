@@ -1,36 +1,56 @@
 package p000;
 
-import android.view.View;
-import org.telegram.messenger.voip.VoIPService;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class pn9 {
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class pn9 implements InterfaceC1423pd, zo7 {
+    /* renamed from: e */
+    public int f59826e;
 
     /* renamed from: a */
-    public final /* synthetic */ co9 f57544a;
+    public final float[] f59822a = new float[4];
 
-    public /* synthetic */ pn9(co9 co9Var) {
-        this.f57544a = co9Var;
-    }
+    /* renamed from: b */
+    public final on9[] f59823b = {new on9(), new on9()};
 
-    @Override // p000.zo7
-    /* renamed from: H0 */
-    public final kzc mo1165H0(View view, kzc kzcVar) {
-        xm5 mo3394g = kzcVar.f38138a.mo3394g(647);
-        co9 co9Var = this.f57544a;
-        co9Var.f9308R = mo3394g;
-        co9Var.f9327f.requestLayout();
-        return kzc.f38137b;
-    }
+    /* renamed from: c */
+    public final int[] f59824c = new int[3];
 
-    @Override // p000.InterfaceC1423pd
-    /* renamed from: p */
-    public final void mo879p(DialogC1536sd dialogC1536sd, int i) {
-        if (VoIPService.getSharedInstance() != null) {
-            VoIPService.getSharedInstance().hangUp(1);
+    /* renamed from: d */
+    public final float[] f59825d = new float[3];
+
+    /* renamed from: f */
+    public final float[] f59827f = new float[4];
+
+    /* renamed from: g */
+    public final float[] f59828g = new float[4];
+
+    /* renamed from: h */
+    public final float[] f59829h = new float[1];
+
+    /* renamed from: i */
+    public final float[] f59830i = new float[2];
+
+    /* renamed from: j */
+    public final float[] f59831j = new float[3];
+
+    /* renamed from: k */
+    public final float[] f59832k = new float[3];
+
+    /* renamed from: l */
+    public final float[] f59833l = new float[3];
+
+    /* renamed from: a */
+    public final void m23138a(float f, int i) {
+        int i2;
+        if (f > 0.0f) {
+            on9 on9Var = this.f59823b[i];
+            if (on9Var.f51349g <= 0.0f || on9Var.f51345c <= on9Var.f51343a || on9Var.f51346d <= on9Var.f51344b || (i2 = this.f59826e) >= 3) {
+                return;
+            }
+            this.f59824c[i2] = i;
+            this.f59825d[i2] = Math.min(1.0f, f);
+            this.f59826e++;
         }
-        this.f57544a.dismiss();
-        zk7.m32463e().m32473k(zk7.f90815v2, new Object[0]);
     }
 }

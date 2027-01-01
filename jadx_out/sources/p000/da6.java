@@ -1,53 +1,37 @@
 package p000;
 
-import android.content.LocusId;
-import android.os.Build;
-import android.text.TextUtils;
+import android.util.SparseArray;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.HashMap;
+import java.util.Map;
+import p003j$.util.Comparator$CC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class da6 {
 
     /* renamed from: a */
-    public final String f12129a;
+    public SparseArray f11571a;
 
-    /* renamed from: b */
-    public final LocusId f12130b;
-
-    public da6(String str) {
-        if (TextUtils.isEmpty(str)) {
-            ix5.m12226k("id cannot be empty");
-            throw null;
+    /* renamed from: a */
+    public final void m4693a(HashMap hashMap) {
+        if (this.f11571a != null) {
+            for (Map.Entry entry : hashMap.entrySet()) {
+                this.f11571a.put(((String) entry.getKey()).hashCode(), (String) entry.getValue());
+            }
+            return;
         }
-        this.f12129a = str;
-        if (Build.VERSION.SDK_INT >= 29) {
-            this.f12130b = AbstractC0105bs.m3207c(str);
-        } else {
-            this.f12130b = null;
+        this.f11571a = new SparseArray(hashMap.size());
+        ArrayList arrayList = new ArrayList(hashMap.entrySet());
+        Collections.sort(arrayList, Comparator$CC.comparingInt(new C1062mn((byte) 6)));
+        int size = arrayList.size();
+        int i = 0;
+        while (i < size) {
+            Object obj = arrayList.get(i);
+            i++;
+            Map.Entry entry2 = (Map.Entry) obj;
+            this.f11571a.append(((String) entry2.getKey()).hashCode(), (String) entry2.getValue());
         }
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (obj == null || da6.class != obj.getClass()) {
-            return false;
-        }
-        String str = ((da6) obj).f12129a;
-        String str2 = this.f12129a;
-        return str2 == null ? str == null : str2.equals(str);
-    }
-
-    public final int hashCode() {
-        String str = this.f12129a;
-        return 31 + (str == null ? 0 : str.hashCode());
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("LocusIdCompat[");
-        sb.append(this.f12129a.length() + "_chars");
-        sb.append("]");
-        return sb.toString();
     }
 }

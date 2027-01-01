@@ -1,9 +1,9 @@
 package androidx.car.app.model;
 
-import p000.rb0;
+import p000.nc0;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class Badge {
     private final CarColor mBackgroundColor;
@@ -47,7 +47,7 @@ public class Badge {
         return "[hasDot: " + this.mHasDot + ", backgroundColor: " + this.mBackgroundColor + ", icon: " + this.mIcon + "]";
     }
 
-    public Badge(rb0 rb0Var) {
+    public Badge(nc0 nc0Var) {
         throw null;
     }
 }

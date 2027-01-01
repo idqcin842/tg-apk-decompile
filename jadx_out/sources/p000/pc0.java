@@ -1,707 +1,602 @@
 package p000;
 
-import java.lang.reflect.Array;
-import java.nio.charset.Charset;
-import java.util.Arrays;
-import org.telegram.tgnet.ConnectionsManager;
+import android.content.Context;
+import android.graphics.SurfaceTexture;
+import android.opengl.GLES20;
+import android.os.Build;
+import android.os.SystemClock;
+import android.util.Log;
+import com.google.android.gms.common.api.Status;
+import java.io.Serializable;
+import java.nio.Buffer;
+import java.nio.ByteBuffer;
+import java.nio.ByteOrder;
+import java.nio.FloatBuffer;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.HashMap;
+import java.util.Iterator;
+import java.util.List;
+import java.util.Random;
+import java.util.TimeZone;
+import org.telegram.messenger.MediaController;
+import org.telegram.p006ui.PhotoViewer;
+import p003j$.util.concurrent.ConcurrentHashMap;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class pc0 {
+public final class pc0 implements q0f {
 
     /* renamed from: a */
-    public int f56745a;
+    public int f58681a;
 
     /* renamed from: b */
-    public int f56746b;
+    public boolean f58682b;
 
     /* renamed from: c */
-    public int f56747c;
+    public final Object f58683c;
 
     /* renamed from: d */
-    public Object f56748d;
+    public final Serializable f58684d;
 
-    public pc0(fi2 fi2Var) {
-        this.f56747c = 0;
-        Charset charset = xn5.f84384a;
-        this.f56748d = fi2Var;
-        fi2Var.f18697b = this;
-    }
+    /* renamed from: e */
+    public final Object f58685e;
 
-    /* renamed from: F */
-    public static void m21642F(int i) {
-        if ((i & 3) != 0) {
-            throw new jo5("Failed to parse the message.");
+    /* renamed from: f */
+    public Object f58686f;
+
+    /* JADX WARN: Type inference failed for: r0v6, types: [java.io.Serializable, px4[]] */
+    public pc0(String str, String str2) {
+        int glCreateProgram = GLES20.glCreateProgram();
+        this.f58681a = glCreateProgram;
+        m0g.m16048d();
+        m22604a(glCreateProgram, 35633, str);
+        m22604a(glCreateProgram, 35632, str2);
+        GLES20.glLinkProgram(glCreateProgram);
+        int[] iArr = {0};
+        GLES20.glGetProgramiv(glCreateProgram, 35714, iArr, 0);
+        m0g.m16049e("Unable to link shader program: \n" + GLES20.glGetProgramInfoLog(glCreateProgram), iArr[0] == 1);
+        GLES20.glUseProgram(glCreateProgram);
+        this.f58685e = new HashMap();
+        int[] iArr2 = new int[1];
+        GLES20.glGetProgramiv(glCreateProgram, 35721, iArr2, 0);
+        this.f58683c = new ox4[iArr2[0]];
+        for (int i = 0; i < iArr2[0]; i++) {
+            int i2 = this.f58681a;
+            int[] iArr3 = new int[1];
+            GLES20.glGetProgramiv(i2, 35722, iArr3, 0);
+            int i3 = iArr3[0];
+            byte[] bArr = new byte[i3];
+            GLES20.glGetActiveAttrib(i2, i, i3, new int[1], 0, new int[1], 0, new int[1], 0, bArr, 0);
+            int i4 = 0;
+            while (true) {
+                if (i4 >= i3) {
+                    break;
+                }
+                if (bArr[i4] == 0) {
+                    i3 = i4;
+                    break;
+                }
+                i4++;
+            }
+            String str3 = new String(bArr, 0, i3);
+            ox4 ox4Var = new ox4(str3, GLES20.glGetAttribLocation(i2, str3));
+            ((ox4[]) this.f58683c)[i] = ox4Var;
+            ((HashMap) this.f58685e).put(str3, ox4Var);
         }
-    }
-
-    /* renamed from: G */
-    public static void m21643G(int i) {
-        if ((i & 7) != 0) {
-            throw new jo5("Failed to parse the message.");
+        this.f58686f = new HashMap();
+        int[] iArr4 = new int[1];
+        GLES20.glGetProgramiv(this.f58681a, 35718, iArr4, 0);
+        this.f58684d = new px4[iArr4[0]];
+        for (int i5 = 0; i5 < iArr4[0]; i5++) {
+            int i6 = this.f58681a;
+            int[] iArr5 = new int[1];
+            GLES20.glGetProgramiv(i6, 35719, iArr5, 0);
+            int[] iArr6 = new int[1];
+            int i7 = iArr5[0];
+            byte[] bArr2 = new byte[i7];
+            GLES20.glGetActiveUniform(i6, i5, i7, new int[1], 0, new int[1], 0, iArr6, 0, bArr2, 0);
+            int i8 = 0;
+            while (true) {
+                if (i8 >= i7) {
+                    break;
+                }
+                if (bArr2[i8] == 0) {
+                    i7 = i8;
+                    break;
+                }
+                i8++;
+            }
+            String str4 = new String(bArr2, 0, i7);
+            px4 px4Var = new px4(str4, GLES20.glGetUniformLocation(i6, str4), iArr6[0]);
+            ((px4[]) this.f58684d)[i5] = px4Var;
+            ((HashMap) this.f58686f).put(str4, px4Var);
         }
+        m0g.m16048d();
     }
 
-    /* renamed from: A */
-    public final void m21644A(int i) {
-        if (((fi2) this.f56748d).mo5687b() != i) {
-            throw jo5.m13456e();
-        }
+    /* renamed from: a */
+    public static void m22604a(int i, int i2, String str) {
+        int glCreateShader = GLES20.glCreateShader(i2);
+        GLES20.glShaderSource(glCreateShader, str);
+        GLES20.glCompileShader(glCreateShader);
+        int[] iArr = {0};
+        GLES20.glGetShaderiv(glCreateShader, 35713, iArr, 0);
+        m0g.m16049e(GLES20.glGetShaderInfoLog(glCreateShader) + ", source: \n" + str, iArr[0] == 1);
+        GLES20.glAttachShader(i, glCreateShader);
+        GLES20.glDeleteShader(glCreateShader);
+        m0g.m16048d();
     }
 
-    /* renamed from: B */
-    public final void m21645B(int i) {
-        if ((this.f56745a & 7) != i) {
-            throw jo5.m13453b();
-        }
-    }
-
-    /* renamed from: C */
-    public final synchronized void m21646C(int i) {
-        boolean z = i < this.f56745a;
-        this.f56745a = i;
-        if (z) {
-            m21648E();
-        }
-    }
-
-    /* renamed from: D */
-    public final boolean m21647D() {
+    /* JADX WARN: Multi-variable type inference failed */
+    /* renamed from: b */
+    public final void m22605b() {
         int i;
-        fi2 fi2Var = (fi2) this.f56748d;
-        if (fi2Var.mo5688c() || (i = this.f56745a) == this.f56746b) {
-            return false;
+        for (ox4 ox4Var : (ox4[]) this.f58683c) {
+            FloatBuffer floatBuffer = ox4Var.f57389b;
+            fhh.m7052l(floatBuffer, "call setBuffer before bind");
+            GLES20.glBindBuffer(34962, 0);
+            GLES20.glVertexAttribPointer(ox4Var.f57388a, (int) ox4Var.f57390c, 5126, false, 0, (Buffer) floatBuffer);
+            GLES20.glEnableVertexAttribArray(ox4Var.f57388a);
+            m0g.m16048d();
         }
-        return fi2Var.mo5709x(i);
+        for (px4 px4Var : (px4[]) this.f58684d) {
+            boolean z = this.f58682b;
+            int[] iArr = px4Var.f61263d;
+            float[] fArr = px4Var.f61262c;
+            int i2 = px4Var.f61260a;
+            int i3 = px4Var.f61261b;
+            if (i3 == 5124) {
+                GLES20.glUniform1iv(i2, 1, iArr, 0);
+                m0g.m16048d();
+            } else if (i3 != 5126) {
+                if (i3 != 35815 && i3 != 36198) {
+                    switch (i3) {
+                        case 35664:
+                            GLES20.glUniform2fv(i2, 1, fArr, 0);
+                            m0g.m16048d();
+                            continue;
+                        case 35665:
+                            GLES20.glUniform3fv(i2, 1, fArr, 0);
+                            m0g.m16048d();
+                            continue;
+                        case 35666:
+                            GLES20.glUniform4fv(i2, 1, fArr, 0);
+                            m0g.m16048d();
+                            continue;
+                        case 35667:
+                            GLES20.glUniform2iv(i2, 1, iArr, 0);
+                            m0g.m16048d();
+                            continue;
+                        case 35668:
+                            GLES20.glUniform3iv(i2, 1, iArr, 0);
+                            m0g.m16048d();
+                            continue;
+                        case 35669:
+                            GLES20.glUniform4iv(i2, 1, iArr, 0);
+                            m0g.m16048d();
+                            continue;
+                        default:
+                            switch (i3) {
+                                case 35675:
+                                    GLES20.glUniformMatrix3fv(i2, 1, false, fArr, 0);
+                                    m0g.m16048d();
+                                    continue;
+                                case 35676:
+                                    GLES20.glUniformMatrix4fv(i2, 1, false, fArr, 0);
+                                    m0g.m16048d();
+                                    continue;
+                                default:
+                                    switch (i3) {
+                                        case 35678:
+                                        case 35679:
+                                            break;
+                                        default:
+                                            t1e.m27432h(kx8.m14955m(i3, "Unexpected uniform type: "));
+                                            return;
+                                    }
+                            }
+                    }
+                }
+                if (px4Var.f61264e == 0) {
+                    t1e.m27432h("No call to setSamplerTexId() before bind.");
+                    return;
+                }
+                GLES20.glActiveTexture((px4Var.f61265f ? 1 : 0) + 33984);
+                m0g.m16048d();
+                switch (i3) {
+                    case 35678:
+                        i = 3553;
+                        break;
+                    case 35679:
+                        i = 32879;
+                        break;
+                    case 35815:
+                    case 36198:
+                        r7 = z ? 9728 : 9729;
+                        i = 36197;
+                        break;
+                    default:
+                        t1e.m27432h(kx8.m14955m(i3, "Unexpected sampler type: "));
+                        return;
+                }
+                m0g.m16046b(i, px4Var.f61264e, r7);
+                if (i3 == 35678) {
+                    if (px4Var.f61266g == 9987) {
+                        GLES20.glGenerateMipmap(3553);
+                        m0g.m16048d();
+                    }
+                    GLES20.glTexParameteri(3553, 10241, px4Var.f61266g);
+                    m0g.m16048d();
+                }
+                GLES20.glUniform1i(i2, px4Var.f61265f ? 1 : 0);
+                m0g.m16048d();
+            } else {
+                GLES20.glUniform1fv(i2, 1, fArr, 0);
+                m0g.m16048d();
+            }
+        }
     }
 
-    /* renamed from: E */
-    public final synchronized void m21648E() {
-        int max = Math.max(0, m8c.m15423g(this.f56745a, 65536) - this.f56746b);
-        int i = this.f56747c;
-        if (max >= i) {
+    /* renamed from: c */
+    public final void m22606c() {
+        if (Build.VERSION.SDK_INT == 28) {
             return;
         }
-        Arrays.fill((C1727xj[]) this.f56748d, max, i, (Object) null);
-        this.f56747c = max;
+        GLES20.glDeleteProgram(this.f58681a);
+        m0g.m16048d();
     }
 
-    /* renamed from: a */
-    public final synchronized C1727xj m21649a() {
-        C1727xj c1727xj;
-        int i = this.f56746b + 1;
-        this.f56746b = i;
-        int i2 = this.f56747c;
-        if (i2 > 0) {
-            C1727xj[] c1727xjArr = (C1727xj[]) this.f56748d;
-            int i3 = i2 - 1;
-            this.f56747c = i3;
-            c1727xj = c1727xjArr[i3];
-            c1727xj.getClass();
-            ((C1727xj[]) this.f56748d)[this.f56747c] = null;
-        } else {
-            C1727xj c1727xj2 = new C1727xj(0, new byte[65536]);
-            C1727xj[] c1727xjArr2 = (C1727xj[]) this.f56748d;
-            if (i > c1727xjArr2.length) {
-                this.f56748d = (C1727xj[]) Arrays.copyOf(c1727xjArr2, c1727xjArr2.length << 1);
-            }
-            c1727xj = c1727xj2;
-        }
-        return c1727xj;
-    }
-
-    /* renamed from: b */
-    public final C1089nd m21650b() {
-        return ((C1089nd[]) this.f56748d)[this.f56745a];
-    }
-
-    /* renamed from: c */
-    public final int m21651c() {
-        int i = this.f56747c;
-        if (i != 0) {
-            this.f56745a = i;
-            this.f56747c = 0;
-        } else {
-            i = ((fi2) this.f56748d).mo5706u();
-            this.f56745a = i;
-        }
-        return (i == 0 || i == this.f56746b) ? ConnectionsManager.DEFAULT_DATACENTER_ID : i >>> 3;
-    }
-
+    /* JADX WARN: Removed duplicated region for block: B:22:0x0165  */
     /* renamed from: d */
-    public final byte[][] m21652d(int i, int i2) {
-        int i3 = this.f56746b * i2;
-        byte[][] bArr = (byte[][]) Array.newInstance((Class<?>) Byte.TYPE, i3, this.f56747c * i);
-        for (int i4 = 0; i4 < i3; i4++) {
-            int i5 = (i3 - i4) - 1;
-            byte[] bArr2 = (byte[]) ((C1089nd[]) this.f56748d)[i4 / i2].f45224c;
-            int length = bArr2.length * i;
-            byte[] bArr3 = new byte[length];
-            for (int i6 = 0; i6 < length; i6++) {
-                bArr3[i6] = bArr2[i6 / i];
-            }
-            bArr[i5] = bArr3;
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final void m22607d() {
+        List m31492e;
+        String str;
+        String str2;
+        int i;
+        long parseLong;
+        long parseLong2;
+        boolean mo10710g;
+        w0h w0hVar;
+        lg2 lg2Var = (lg2) this.f58686f;
+        if (this.f58682b) {
+            t1e.m27432h("do not reuse LogEventBuilder");
+            return;
         }
-        return bArr;
+        boolean z = true;
+        z = true;
+        z = true;
+        z = true;
+        this.f58682b = true;
+        n0i n0iVar = new n0i(lg2Var.f40520b, lg2Var.f40521c, this.f58681a, (String) this.f58683c, (ywg) this.f58684d);
+        j2h j2hVar = (j2h) this.f58685e;
+        hjg hjgVar = new hjg(n0iVar, j2hVar);
+        Context context = lg2Var.f40527i.f84141a;
+        byte b = 0;
+        int i2 = j2hVar != null ? j2hVar.f32926c : 0;
+        boolean booleanValue = ((Boolean) wwh.f84140i.m29455a()).booleanValue();
+        osf osfVar = null;
+        String str3 = n0iVar.f45494h;
+        int i3 = n0iVar.f45490c;
+        if (booleanValue) {
+            if (str3 == null || str3.isEmpty()) {
+                str3 = i3 >= 0 ? String.valueOf(i3) : null;
+            }
+            if (str3 != null) {
+                if (context == null) {
+                    m31492e = Collections.EMPTY_LIST;
+                } else {
+                    ConcurrentHashMap concurrentHashMap = wwh.f84136e;
+                    uwf uwfVar = (uwf) concurrentHashMap.get(str3);
+                    if (uwfVar == null) {
+                        zl8 zl8Var = wwh.f84134c;
+                        x0h m31490f = x0h.m31490f();
+                        zl8Var.getClass();
+                        oyf oyfVar = new oyf(zl8Var, str3, m31490f);
+                        uwfVar = (uwf) concurrentHashMap.putIfAbsent(str3, oyfVar);
+                        if (uwfVar == null) {
+                            uwfVar = oyfVar;
+                        }
+                    }
+                    m31492e = ((x0h) uwfVar.m29455a()).m31492e();
+                }
+                Iterator it = m31492e.iterator();
+                while (true) {
+                    if (!it.hasNext()) {
+                        break;
+                    }
+                    w0h w0hVar2 = (w0h) it.next();
+                    if (!w0hVar2.m30679f() || w0hVar2.m30678e() == 0 || w0hVar2.m30678e() == i2) {
+                        if (!wwh.m31431b(wwh.m31430a(wwh.m31433d(context), w0hVar2.m30680g()), w0hVar2.m30681h(), w0hVar2.m30682i())) {
+                            z = false;
+                            break;
+                        }
+                    }
+                }
+            }
+        } else {
+            if (str3 == null || str3.isEmpty()) {
+                str3 = i3 >= 0 ? String.valueOf(i3) : null;
+            }
+            if (str3 != null) {
+                if (context == null || !wwh.m31432c(context)) {
+                    str = null;
+                } else {
+                    HashMap hashMap = wwh.f84137f;
+                    uwf uwfVar2 = (uwf) hashMap.get(str3);
+                    if (uwfVar2 == null) {
+                        zl8 zl8Var2 = wwh.f84135d;
+                        zl8Var2.getClass();
+                        dyf dyfVar = new dyf(zl8Var2, str3, osfVar, z ? (byte) 1 : (byte) 0);
+                        hashMap.put(str3, dyfVar);
+                        uwfVar2 = dyfVar;
+                    }
+                    str = (String) uwfVar2.m29455a();
+                }
+                if (str != null) {
+                    int indexOf = str.indexOf(44);
+                    if (indexOf >= 0) {
+                        str2 = str.substring(0, indexOf);
+                        i = indexOf + 1;
+                    } else {
+                        str2 = "";
+                        i = 0;
+                    }
+                    int indexOf2 = str.indexOf(47, i);
+                    if (indexOf2 <= 0) {
+                        Log.e("LogSamplerImpl", str.length() != 0 ? "Failed to parse the rule: ".concat(str) : new String("Failed to parse the rule: "));
+                    } else {
+                        try {
+                            parseLong = Long.parseLong(str.substring(i, indexOf2));
+                            parseLong2 = Long.parseLong(str.substring(indexOf2 + 1));
+                        } catch (NumberFormatException e) {
+                            Log.e("LogSamplerImpl", str.length() != 0 ? "parseLong() failed while parsing: ".concat(str) : new String("parseLong() failed while parsing: "), e);
+                        }
+                        if (parseLong < 0 || parseLong2 < 0) {
+                            StringBuilder sb = new StringBuilder(72);
+                            sb.append("negative values not supported: ");
+                            sb.append(parseLong);
+                            sb.append("/");
+                            sb.append(parseLong2);
+                            Log.e("LogSamplerImpl", sb.toString());
+                        } else {
+                            v0h m30677j = w0h.m30677j();
+                            m30677j.m32765b();
+                            ((w0h) m30677j.f89005b).m30683k(str2);
+                            m30677j.m32765b();
+                            ((w0h) m30677j.f89005b).m30684l(parseLong);
+                            m30677j.m32765b();
+                            ((w0h) m30677j.f89005b).m30685m(parseLong2);
+                            a9g m32766c = m30677j.m32766c();
+                            byte byteValue = ((Byte) m32766c.mo392a(1)).byteValue();
+                            if (byteValue == 1) {
+                                mo10710g = true;
+                            } else if (byteValue == 0) {
+                                mo10710g = false;
+                            } else {
+                                ojg ojgVar = ojg.f51047c;
+                                ojgVar.getClass();
+                                mo10710g = ojgVar.m18670a(m32766c.getClass()).mo10710g(m32766c);
+                                m32766c.mo392a(2);
+                            }
+                            if (!mo10710g) {
+                                throw new ln2();
+                            }
+                            w0hVar = (w0h) m32766c;
+                            if (w0hVar != null) {
+                                z = wwh.m31431b(wwh.m31430a(wwh.m31433d(context), w0hVar.m30680g()), w0hVar.m30681h(), w0hVar.m30682i());
+                            }
+                        }
+                    }
+                }
+                w0hVar = null;
+                if (w0hVar != null) {
+                }
+            }
+        }
+        if (!z) {
+            new yya(osfVar, b).mo3916a(Status.f9212e);
+            return;
+        }
+        k84 k84Var = lg2Var.f40525g;
+        k84Var.getClass();
+        k84Var.m1812d(2, new s1h(hjgVar, k84Var.f3727i));
     }
 
     /* renamed from: e */
-    public final void m21653e(Object obj, sr9 sr9Var, y24 y24Var) {
-        int i = this.f56746b;
-        this.f56746b = ((this.f56745a >>> 3) << 3) | 4;
-        try {
-            sr9Var.mo2163i(obj, this, y24Var);
-            if (this.f56745a == this.f56746b) {
-            } else {
-                throw new jo5("Failed to parse the message.");
-            }
-        } finally {
-            this.f56746b = i;
+    public final Object m22608e() {
+        ArrayList arrayList = (ArrayList) this.f58684d;
+        if (((ArrayList) this.f58683c).isEmpty()) {
+            return null;
         }
+        Object obj = this.f58686f;
+        if (this.f58681a >= arrayList.size()) {
+            if (this.f58682b) {
+                Collections.shuffle(arrayList, (Random) this.f58685e);
+                this.f58681a = 0;
+            } else {
+                this.f58681a = 0;
+            }
+        }
+        int i = this.f58681a;
+        this.f58681a = i + 1;
+        this.f58686f = arrayList.get(i);
+        return obj;
     }
 
     /* renamed from: f */
-    public final void m21654f(Object obj, sr9 sr9Var, y24 y24Var) {
-        fi2 fi2Var = (fi2) this.f56748d;
-        int mo5707v = fi2Var.mo5707v();
-        if (fi2Var.f18696a >= 100) {
-            throw new jo5("Protocol message had too many levels of nesting.  May be malicious.  Use setRecursionLimit() to increase the recursion depth limit.");
-        }
-        int mo5690e = fi2Var.mo5690e(mo5707v);
-        fi2Var.f18696a++;
-        sr9Var.mo2163i(obj, this, y24Var);
-        fi2Var.mo5686a(0);
-        fi2Var.f18696a--;
-        fi2Var.mo5689d(mo5690e);
+    public final void m22609f(String str, float[] fArr) {
+        ox4 ox4Var = (ox4) ((HashMap) this.f58685e).get(str);
+        ox4Var.getClass();
+        ox4Var.f57389b = (FloatBuffer) ByteBuffer.allocateDirect(fArr.length << 2).order(ByteOrder.nativeOrder()).asFloatBuffer().put(fArr).flip();
+        ox4Var.f57390c = (byte) 4;
     }
 
     /* renamed from: g */
-    public final void m21655g(wn5 wn5Var) {
-        int mo5706u;
-        fi2 fi2Var = (fi2) this.f56748d;
-        int i = this.f56745a & 7;
-        if (i == 0) {
-            do {
-                wn5Var.add(Boolean.valueOf(fi2Var.mo5691f()));
-                if (fi2Var.mo5688c()) {
-                    return;
-                } else {
-                    mo5706u = fi2Var.mo5706u();
-                }
-            } while (mo5706u == this.f56745a);
-            this.f56747c = mo5706u;
-            return;
-        }
-        if (i != 2) {
-            throw jo5.m13453b();
-        }
-        int mo5687b = fi2Var.mo5687b() + fi2Var.mo5707v();
-        do {
-            wn5Var.add(Boolean.valueOf(fi2Var.mo5691f()));
-        } while (fi2Var.mo5687b() < mo5687b);
-        m21644A(mo5687b);
+    public final void m22610g(String str, float f) {
+        px4 px4Var = (px4) ((HashMap) this.f58686f).get(str);
+        px4Var.getClass();
+        px4Var.f61262c[0] = f;
     }
 
     /* renamed from: h */
-    public final l21 m21656h() {
-        m21645B(2);
-        return ((fi2) this.f56748d).mo5692g();
+    public final void m22611h(String str, float[] fArr) {
+        px4 px4Var = (px4) ((HashMap) this.f58686f).get(str);
+        px4Var.getClass();
+        System.arraycopy(fArr, 0, px4Var.f61262c, 0, fArr.length);
     }
 
     /* renamed from: i */
-    public final void m21657i(wn5 wn5Var) {
-        int mo5706u;
-        fi2 fi2Var = (fi2) this.f56748d;
-        if ((this.f56745a & 7) != 2) {
-            throw jo5.m13453b();
-        }
-        do {
-            wn5Var.add(m21656h());
-            if (fi2Var.mo5688c()) {
-                return;
-            } else {
-                mo5706u = fi2Var.mo5706u();
-            }
-        } while (mo5706u == this.f56745a);
-        this.f56747c = mo5706u;
+    public final void m22612i(int i, String str) {
+        px4 px4Var = (px4) ((HashMap) this.f58686f).get(str);
+        px4Var.getClass();
+        px4Var.f61263d[0] = i;
     }
 
+    /* JADX WARN: Multi-variable type inference failed */
     /* renamed from: j */
-    public final void m21658j(wn5 wn5Var) {
-        int mo5706u;
-        fi2 fi2Var = (fi2) this.f56748d;
-        int i = this.f56745a & 7;
-        if (i == 1) {
-            do {
-                wn5Var.add(Double.valueOf(fi2Var.mo5693h()));
-                if (fi2Var.mo5688c()) {
-                    return;
-                } else {
-                    mo5706u = fi2Var.mo5706u();
+    public final void m22613j(int i, int i2, String str) {
+        px4 px4Var = (px4) ((HashMap) this.f58686f).get(str);
+        px4Var.getClass();
+        px4Var.f61264e = i;
+        px4Var.f61265f = i2;
+    }
+
+    @Override // p000.q0f
+    public final void onError(s0f s0fVar, Exception exc) {
+        u94.m28732g(exc);
+    }
+
+    @Override // p000.q0f
+    public final void onRenderedFirstFrame() {
+        MediaController mediaController = (MediaController) this.f58686f;
+        ConcurrentHashMap concurrentHashMap = MediaController.f51845N1;
+        mediaController.m18979E();
+        C1110ny c1110ny = mediaController.f51886P0;
+        if (c1110ny != null && !c1110ny.f48540d) {
+            mediaController.f51888Q0 = true;
+            c1110ny.setDrawingReady(true);
+            mediaController.f51890R0.setTag(1);
+        }
+        if (mediaController.f51867I0 == null || !AbstractC1027lp.m15804w()) {
+            return;
+        }
+        mediaController.f51867I0.m26517s0(true);
+    }
+
+    @Override // p000.q0f
+    public final void onStateChanged(boolean z, int i) {
+        int i2 = this.f58681a;
+        MediaController mediaController = (MediaController) this.f58686f;
+        if (i2 != mediaController.f51947q0) {
+            return;
+        }
+        mediaController.m18981F0((h27) this.f58683c, (int[]) this.f58684d, this.f58682b, z, i);
+    }
+
+    @Override // p000.q0f
+    public final boolean onSurfaceDestroyed(SurfaceTexture surfaceTexture) {
+        if (((MediaController) this.f58686f).f51867I0 == null || !PhotoViewer.m20655D0() || PhotoViewer.m20669s0().f54885V2 == null) {
+            return false;
+        }
+        PhotoViewer.m20669s0().f54895W2 = surfaceTexture;
+        return true;
+    }
+
+    @Override // p000.q0f
+    public final void onVideoSizeChanged(int i, int i2, int i3, float f) {
+        MediaController mediaController = (MediaController) this.f58686f;
+        float f2 = (((sl9) this.f58685e) != null || i2 == 0) ? 1.0f : (i * f) / i2;
+        mediaController.f51892S0 = f2;
+        C1110ny c1110ny = mediaController.f51886P0;
+        if (c1110ny != null) {
+            c1110ny.m18079a(f2, 0);
+        }
+    }
+
+    @Override // p000.q0f
+    public final void onSeekFinished(C1612uk c1612uk) {
+    }
+
+    @Override // p000.q0f
+    public final void onSeekStarted(C1612uk c1612uk) {
+    }
+
+    @Override // p000.q0f
+    public final void onSurfaceTextureUpdated(SurfaceTexture surfaceTexture) {
+    }
+
+    @Override // p000.q0f
+    public final void onRenderedFirstFrame(C1612uk c1612uk) {
+    }
+
+    public pc0(ArrayList arrayList) {
+        this.f58682b = true;
+        ArrayList arrayList2 = new ArrayList(arrayList == null ? new ArrayList() : arrayList);
+        this.f58683c = arrayList2;
+        ArrayList arrayList3 = new ArrayList(arrayList2);
+        this.f58684d = arrayList3;
+        this.f58681a = 0;
+        Random random = new Random();
+        this.f58685e = random;
+        Collections.shuffle(arrayList3, random);
+        this.f58681a = 0;
+        m22608e();
+    }
+
+    public pc0(Context context, int i, int i2) {
+        this(jwe.m13820U(context, i), jwe.m13820U(context, i2));
+    }
+
+    public pc0(lg2 lg2Var, byte[] bArr) {
+        this.f58686f = lg2Var;
+        this.f58681a = lg2Var.f40523e;
+        this.f58683c = lg2Var.f40522d;
+        this.f58684d = lg2Var.f40524f;
+        j2h j2hVar = new j2h();
+        j2hVar.f32924a = 0L;
+        j2hVar.f32925b = 0L;
+        j2hVar.f32926c = 0;
+        if (o2h.f49171a == null) {
+            synchronized (dvg.f13491a) {
+                if (o2h.f49171a == null) {
+                    o2h.f49171a = new o2h[0];
                 }
-            } while (mo5706u == this.f56745a);
-            this.f56747c = mo5706u;
-            return;
-        }
-        if (i != 2) {
-            throw jo5.m13453b();
-        }
-        int mo5707v = fi2Var.mo5707v();
-        m21643G(mo5707v);
-        int mo5687b = fi2Var.mo5687b() + mo5707v;
-        do {
-            wn5Var.add(Double.valueOf(fi2Var.mo5693h()));
-        } while (fi2Var.mo5687b() < mo5687b);
-    }
-
-    /* renamed from: k */
-    public final void m21659k(wn5 wn5Var) {
-        int mo5706u;
-        fi2 fi2Var = (fi2) this.f56748d;
-        int i = this.f56745a & 7;
-        if (i == 0) {
-            do {
-                wn5Var.add(Integer.valueOf(fi2Var.mo5694i()));
-                if (fi2Var.mo5688c()) {
-                    return;
-                } else {
-                    mo5706u = fi2Var.mo5706u();
-                }
-            } while (mo5706u == this.f56745a);
-            this.f56747c = mo5706u;
-            return;
-        }
-        if (i != 2) {
-            throw jo5.m13453b();
-        }
-        int mo5687b = fi2Var.mo5687b() + fi2Var.mo5707v();
-        do {
-            wn5Var.add(Integer.valueOf(fi2Var.mo5694i()));
-        } while (fi2Var.mo5687b() < mo5687b);
-        m21644A(mo5687b);
-    }
-
-    /* renamed from: l */
-    public final Object m21660l(yzc yzcVar, Class cls, y24 y24Var) {
-        fi2 fi2Var = (fi2) this.f56748d;
-        switch (yzcVar.ordinal()) {
-            case 0:
-                m21645B(1);
-                return Double.valueOf(fi2Var.mo5693h());
-            case 1:
-                m21645B(5);
-                return Float.valueOf(fi2Var.mo5697l());
-            case 2:
-                m21645B(0);
-                return Long.valueOf(fi2Var.mo5699n());
-            case 3:
-                m21645B(0);
-                return Long.valueOf(fi2Var.mo5708w());
-            case 4:
-                m21645B(0);
-                return Integer.valueOf(fi2Var.mo5698m());
-            case 5:
-                m21645B(1);
-                return Long.valueOf(fi2Var.mo5696k());
-            case 6:
-                m21645B(5);
-                return Integer.valueOf(fi2Var.mo5695j());
-            case 7:
-                m21645B(0);
-                return Boolean.valueOf(fi2Var.mo5691f());
-            case 8:
-                m21645B(2);
-                return fi2Var.mo5705t();
-            case 9:
-            default:
-                ix5.m12226k("unsupported field type.");
-                return null;
-            case 10:
-                m21645B(2);
-                sr9 m4618a = cu8.f10145c.m4618a(cls);
-                lq4 mo2155a = m4618a.mo2155a();
-                m21654f(mo2155a, m4618a, y24Var);
-                m4618a.mo2157c(mo2155a);
-                return mo2155a;
-            case 11:
-                return m21656h();
-            case 12:
-                m21645B(0);
-                return Integer.valueOf(fi2Var.mo5707v());
-            case 13:
-                m21645B(0);
-                return Integer.valueOf(fi2Var.mo5694i());
-            case 14:
-                m21645B(5);
-                return Integer.valueOf(fi2Var.mo5700o());
-            case 15:
-                m21645B(1);
-                return Long.valueOf(fi2Var.mo5701p());
-            case 16:
-                m21645B(0);
-                return Integer.valueOf(fi2Var.mo5702q());
-            case 17:
-                m21645B(0);
-                return Long.valueOf(fi2Var.mo5703r());
-        }
-    }
-
-    /* renamed from: m */
-    public final void m21661m(wn5 wn5Var) {
-        int mo5706u;
-        fi2 fi2Var = (fi2) this.f56748d;
-        int i = this.f56745a & 7;
-        if (i == 2) {
-            int mo5707v = fi2Var.mo5707v();
-            m21642F(mo5707v);
-            int mo5687b = fi2Var.mo5687b() + mo5707v;
-            do {
-                wn5Var.add(Integer.valueOf(fi2Var.mo5695j()));
-            } while (fi2Var.mo5687b() < mo5687b);
-            return;
-        }
-        if (i != 5) {
-            throw jo5.m13453b();
-        }
-        do {
-            wn5Var.add(Integer.valueOf(fi2Var.mo5695j()));
-            if (fi2Var.mo5688c()) {
-                return;
-            } else {
-                mo5706u = fi2Var.mo5706u();
-            }
-        } while (mo5706u == this.f56745a);
-        this.f56747c = mo5706u;
-    }
-
-    /* renamed from: n */
-    public final void m21662n(wn5 wn5Var) {
-        int mo5706u;
-        fi2 fi2Var = (fi2) this.f56748d;
-        int i = this.f56745a & 7;
-        if (i == 1) {
-            do {
-                wn5Var.add(Long.valueOf(fi2Var.mo5696k()));
-                if (fi2Var.mo5688c()) {
-                    return;
-                } else {
-                    mo5706u = fi2Var.mo5706u();
-                }
-            } while (mo5706u == this.f56745a);
-            this.f56747c = mo5706u;
-            return;
-        }
-        if (i != 2) {
-            throw jo5.m13453b();
-        }
-        int mo5707v = fi2Var.mo5707v();
-        m21643G(mo5707v);
-        int mo5687b = fi2Var.mo5687b() + mo5707v;
-        do {
-            wn5Var.add(Long.valueOf(fi2Var.mo5696k()));
-        } while (fi2Var.mo5687b() < mo5687b);
-    }
-
-    /* renamed from: o */
-    public final void m21663o(wn5 wn5Var) {
-        int mo5706u;
-        fi2 fi2Var = (fi2) this.f56748d;
-        int i = this.f56745a & 7;
-        if (i == 2) {
-            int mo5707v = fi2Var.mo5707v();
-            m21642F(mo5707v);
-            int mo5687b = fi2Var.mo5687b() + mo5707v;
-            do {
-                wn5Var.add(Float.valueOf(fi2Var.mo5697l()));
-            } while (fi2Var.mo5687b() < mo5687b);
-            return;
-        }
-        if (i != 5) {
-            throw jo5.m13453b();
-        }
-        do {
-            wn5Var.add(Float.valueOf(fi2Var.mo5697l()));
-            if (fi2Var.mo5688c()) {
-                return;
-            } else {
-                mo5706u = fi2Var.mo5706u();
-            }
-        } while (mo5706u == this.f56745a);
-        this.f56747c = mo5706u;
-    }
-
-    /* renamed from: p */
-    public final void m21664p(wn5 wn5Var) {
-        int mo5706u;
-        fi2 fi2Var = (fi2) this.f56748d;
-        int i = this.f56745a & 7;
-        if (i == 0) {
-            do {
-                wn5Var.add(Integer.valueOf(fi2Var.mo5698m()));
-                if (fi2Var.mo5688c()) {
-                    return;
-                } else {
-                    mo5706u = fi2Var.mo5706u();
-                }
-            } while (mo5706u == this.f56745a);
-            this.f56747c = mo5706u;
-            return;
-        }
-        if (i != 2) {
-            throw jo5.m13453b();
-        }
-        int mo5687b = fi2Var.mo5687b() + fi2Var.mo5707v();
-        do {
-            wn5Var.add(Integer.valueOf(fi2Var.mo5698m()));
-        } while (fi2Var.mo5687b() < mo5687b);
-        m21644A(mo5687b);
-    }
-
-    /* renamed from: q */
-    public final void m21665q(wn5 wn5Var) {
-        int mo5706u;
-        fi2 fi2Var = (fi2) this.f56748d;
-        int i = this.f56745a & 7;
-        if (i == 0) {
-            do {
-                wn5Var.add(Long.valueOf(fi2Var.mo5699n()));
-                if (fi2Var.mo5688c()) {
-                    return;
-                } else {
-                    mo5706u = fi2Var.mo5706u();
-                }
-            } while (mo5706u == this.f56745a);
-            this.f56747c = mo5706u;
-            return;
-        }
-        if (i != 2) {
-            throw jo5.m13453b();
-        }
-        int mo5687b = fi2Var.mo5687b() + fi2Var.mo5707v();
-        do {
-            wn5Var.add(Long.valueOf(fi2Var.mo5699n()));
-        } while (fi2Var.mo5687b() < mo5687b);
-        m21644A(mo5687b);
-    }
-
-    /* renamed from: r */
-    public final void m21666r(wn5 wn5Var) {
-        int mo5706u;
-        fi2 fi2Var = (fi2) this.f56748d;
-        int i = this.f56745a & 7;
-        if (i == 2) {
-            int mo5707v = fi2Var.mo5707v();
-            m21642F(mo5707v);
-            int mo5687b = fi2Var.mo5687b() + mo5707v;
-            do {
-                wn5Var.add(Integer.valueOf(fi2Var.mo5700o()));
-            } while (fi2Var.mo5687b() < mo5687b);
-            return;
-        }
-        if (i != 5) {
-            throw jo5.m13453b();
-        }
-        do {
-            wn5Var.add(Integer.valueOf(fi2Var.mo5700o()));
-            if (fi2Var.mo5688c()) {
-                return;
-            } else {
-                mo5706u = fi2Var.mo5706u();
-            }
-        } while (mo5706u == this.f56745a);
-        this.f56747c = mo5706u;
-    }
-
-    /* renamed from: s */
-    public final void m21667s(wn5 wn5Var) {
-        int mo5706u;
-        fi2 fi2Var = (fi2) this.f56748d;
-        int i = this.f56745a & 7;
-        if (i == 1) {
-            do {
-                wn5Var.add(Long.valueOf(fi2Var.mo5701p()));
-                if (fi2Var.mo5688c()) {
-                    return;
-                } else {
-                    mo5706u = fi2Var.mo5706u();
-                }
-            } while (mo5706u == this.f56745a);
-            this.f56747c = mo5706u;
-            return;
-        }
-        if (i != 2) {
-            throw jo5.m13453b();
-        }
-        int mo5707v = fi2Var.mo5707v();
-        m21643G(mo5707v);
-        int mo5687b = fi2Var.mo5687b() + mo5707v;
-        do {
-            wn5Var.add(Long.valueOf(fi2Var.mo5701p()));
-        } while (fi2Var.mo5687b() < mo5687b);
-    }
-
-    /* renamed from: t */
-    public final void m21668t(wn5 wn5Var) {
-        int mo5706u;
-        fi2 fi2Var = (fi2) this.f56748d;
-        int i = this.f56745a & 7;
-        if (i == 0) {
-            do {
-                wn5Var.add(Integer.valueOf(fi2Var.mo5702q()));
-                if (fi2Var.mo5688c()) {
-                    return;
-                } else {
-                    mo5706u = fi2Var.mo5706u();
-                }
-            } while (mo5706u == this.f56745a);
-            this.f56747c = mo5706u;
-            return;
-        }
-        if (i != 2) {
-            throw jo5.m13453b();
-        }
-        int mo5687b = fi2Var.mo5687b() + fi2Var.mo5707v();
-        do {
-            wn5Var.add(Integer.valueOf(fi2Var.mo5702q()));
-        } while (fi2Var.mo5687b() < mo5687b);
-        m21644A(mo5687b);
-    }
-
-    /* renamed from: u */
-    public final void m21669u(wn5 wn5Var) {
-        int mo5706u;
-        fi2 fi2Var = (fi2) this.f56748d;
-        int i = this.f56745a & 7;
-        if (i == 0) {
-            do {
-                wn5Var.add(Long.valueOf(fi2Var.mo5703r()));
-                if (fi2Var.mo5688c()) {
-                    return;
-                } else {
-                    mo5706u = fi2Var.mo5706u();
-                }
-            } while (mo5706u == this.f56745a);
-            this.f56747c = mo5706u;
-            return;
-        }
-        if (i != 2) {
-            throw jo5.m13453b();
-        }
-        int mo5687b = fi2Var.mo5687b() + fi2Var.mo5707v();
-        do {
-            wn5Var.add(Long.valueOf(fi2Var.mo5703r()));
-        } while (fi2Var.mo5687b() < mo5687b);
-        m21644A(mo5687b);
-    }
-
-    /* renamed from: v */
-    public final void m21670v(wn5 wn5Var, boolean z) {
-        String mo5704s;
-        int mo5706u;
-        fi2 fi2Var = (fi2) this.f56748d;
-        if ((this.f56745a & 7) != 2) {
-            throw jo5.m13453b();
-        }
-        do {
-            if (z) {
-                m21645B(2);
-                mo5704s = fi2Var.mo5705t();
-            } else {
-                m21645B(2);
-                mo5704s = fi2Var.mo5704s();
-            }
-            wn5Var.add(mo5704s);
-            if (fi2Var.mo5688c()) {
-                return;
-            } else {
-                mo5706u = fi2Var.mo5706u();
-            }
-        } while (mo5706u == this.f56745a);
-        this.f56747c = mo5706u;
-    }
-
-    /* renamed from: w */
-    public final void m21671w(wn5 wn5Var) {
-        int mo5706u;
-        fi2 fi2Var = (fi2) this.f56748d;
-        int i = this.f56745a & 7;
-        if (i == 0) {
-            do {
-                wn5Var.add(Integer.valueOf(fi2Var.mo5707v()));
-                if (fi2Var.mo5688c()) {
-                    return;
-                } else {
-                    mo5706u = fi2Var.mo5706u();
-                }
-            } while (mo5706u == this.f56745a);
-            this.f56747c = mo5706u;
-            return;
-        }
-        if (i != 2) {
-            throw jo5.m13453b();
-        }
-        int mo5687b = fi2Var.mo5687b() + fi2Var.mo5707v();
-        do {
-            wn5Var.add(Integer.valueOf(fi2Var.mo5707v()));
-        } while (fi2Var.mo5687b() < mo5687b);
-        m21644A(mo5687b);
-    }
-
-    /* renamed from: x */
-    public final void m21672x(wn5 wn5Var) {
-        int mo5706u;
-        fi2 fi2Var = (fi2) this.f56748d;
-        int i = this.f56745a & 7;
-        if (i == 0) {
-            do {
-                wn5Var.add(Long.valueOf(fi2Var.mo5708w()));
-                if (fi2Var.mo5688c()) {
-                    return;
-                } else {
-                    mo5706u = fi2Var.mo5706u();
-                }
-            } while (mo5706u == this.f56745a);
-            this.f56747c = mo5706u;
-            return;
-        }
-        if (i != 2) {
-            throw jo5.m13453b();
-        }
-        int mo5687b = fi2Var.mo5687b() + fi2Var.mo5707v();
-        do {
-            wn5Var.add(Long.valueOf(fi2Var.mo5708w()));
-        } while (fi2Var.mo5687b() < mo5687b);
-        m21644A(mo5687b);
-    }
-
-    /* renamed from: y */
-    public final synchronized void m21673y(C1727xj c1727xj) {
-        C1727xj[] c1727xjArr = (C1727xj[]) this.f56748d;
-        int i = this.f56747c;
-        this.f56747c = i + 1;
-        c1727xjArr[i] = c1727xj;
-        this.f56746b--;
-    }
-
-    /* renamed from: z */
-    public final synchronized void m21674z(sv0 sv0Var) {
-        while (sv0Var != null) {
-            C1727xj[] c1727xjArr = (C1727xj[]) this.f56748d;
-            int i = this.f56747c;
-            this.f56747c = i + 1;
-            C1727xj c1727xj = (C1727xj) sv0Var.f67735c;
-            c1727xj.getClass();
-            c1727xjArr[i] = c1727xj;
-            this.f56746b--;
-            sv0Var = (sv0) sv0Var.f67736d;
-            if (sv0Var == null || ((C1727xj) sv0Var.f67735c) == null) {
-                sv0Var = null;
             }
         }
+        j2hVar.f32927d = o2h.f49171a;
+        byte[] bArr2 = u7g.f74738b;
+        j2hVar.f32928e = bArr2;
+        j2hVar.f32929f = bArr2;
+        j2hVar.f32930h = "";
+        j2hVar.f32931n = "";
+        j2hVar.f32932r = "";
+        j2hVar.f32933s = 180000L;
+        j2hVar.f32934w = bArr2;
+        j2hVar.f32935x = "";
+        j2hVar.f32936y = u7g.f74737a;
+        j2hVar.f32923H = false;
+        this.f58685e = j2hVar;
+        this.f58682b = false;
+        j2hVar.f32923H = xvf.m32515a(lg2Var.f40519a);
+        lg2Var.f40526h.getClass();
+        j2hVar.f32924a = System.currentTimeMillis();
+        lg2Var.f40526h.getClass();
+        j2hVar.f32925b = SystemClock.elapsedRealtime();
+        j2hVar.f32933s = TimeZone.getDefault().getOffset(j2hVar.f32924a) / 1000;
+        j2hVar.f32929f = bArr;
     }
 
-    public pc0() {
-        this.f56747c = 0;
-        this.f56748d = new C1727xj[100];
+    /* JADX WARN: Multi-variable type inference failed */
+    public pc0(MediaController mediaController, int i, h27 h27Var, int[] iArr, boolean z, sl9 sl9Var) {
+        this.f58686f = mediaController;
+        this.f58681a = i;
+        this.f58683c = h27Var;
+        this.f58684d = iArr;
+        this.f58682b = z;
+        this.f58685e = sl9Var;
     }
 }

@@ -1,21 +1,20 @@
 .class public final Lrf7;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ls71;
-.implements Lukc;
+.implements Lod7;
 
 
 # instance fields
-.field public final a:Lu71;
+.field public final a:F
 
-.field public final synthetic b:Lsf7;
+.field public final b:F
 
 
 # direct methods
-.method public constructor <init>(Lsf7;Lu71;)V
-    .locals 0
+.method public constructor <init>(FF)V
+    .locals 2
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -23,131 +22,304 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lrf7;->b:Lsf7;
+    const/high16 v0, -0x3d4c0000    # -90.0f
 
     .line 5
     .line 6
-    iput-object p2, p0, Lrf7;->a:Lu71;
+    cmpl-float v0, p1, v0
 
     .line 7
     .line 8
+    if-ltz v0, :cond_0
+
+    .line 9
+    .line 10
+    const/high16 v0, 0x42b40000    # 90.0f
+
+    .line 11
+    .line 12
+    cmpg-float v0, p1, v0
+
+    .line 13
+    .line 14
+    if-gtz v0, :cond_0
+
+    .line 15
+    .line 16
+    const/high16 v0, -0x3ccc0000    # -180.0f
+
+    .line 17
+    .line 18
+    cmpl-float v0, p2, v0
+
+    .line 19
+    .line 20
+    if-ltz v0, :cond_0
+
+    .line 21
+    .line 22
+    const/high16 v0, 0x43340000    # 180.0f
+
+    .line 23
+    .line 24
+    cmpg-float v0, p2, v0
+
+    .line 25
+    .line 26
+    if-gtz v0, :cond_0
+
+    .line 27
+    .line 28
+    const/4 v0, 0x1
+
+    .line 29
+    goto :goto_0
+
+    .line 30
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 31
+    :goto_0
+    const-string v1, "Invalid latitude or longitude"
+
+    .line 32
+    .line 33
+    invoke-static {v1, v0}, Lfhh;->e(Ljava/lang/Object;Z)V
+
+    .line 34
+    .line 35
+    .line 36
+    iput p1, p0, Lrf7;->a:F
+
+    .line 37
+    .line 38
+    iput p2, p0, Lrf7;->b:F
+
+    .line 39
+    .line 40
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Lww9;I)V
+.method public final a()Lnl4;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lrf7;->a:Lu71;
+    const/4 p0, 0x0
 
     .line 2
-    .line 3
-    invoke-virtual {p0, p1, p2}, Lu71;->a(Lww9;I)V
+    return-object p0
+.end method
 
-    .line 4
-    .line 5
-    .line 6
+.method public final b(Ler6;)V
+    .locals 0
+
+    .line 1
     return-void
 .end method
 
-.method public final b(Ljava/lang/Object;Lvn4;)Lzs5;
+.method public final c()[B
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return-object p0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    if-ne p0, p1, :cond_0
+
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
+    :cond_0
+    const/4 v1, 0x0
+
+    .line 6
+    if-eqz p1, :cond_1
+
+    .line 7
+    .line 8
+    const-class v2, Lrf7;
+
+    .line 9
+    .line 10
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object v3
+
+    .line 14
+    if-ne v2, v3, :cond_1
+
+    .line 15
+    .line 16
+    check-cast p1, Lrf7;
+
+    .line 17
+    .line 18
+    iget v2, p0, Lrf7;->a:F
+
+    .line 19
+    .line 20
+    iget v3, p1, Lrf7;->a:F
+
+    .line 21
+    .line 22
+    cmpl-float v2, v2, v3
+
+    .line 23
+    .line 24
+    if-nez v2, :cond_1
+
+    .line 25
+    .line 26
+    iget p0, p0, Lrf7;->b:F
+
+    .line 27
+    .line 28
+    iget p1, p1, Lrf7;->b:F
+
+    .line 29
+    .line 30
+    cmpl-float p0, p0, p1
+
+    .line 31
+    .line 32
+    if-nez p0, :cond_1
+
+    .line 33
+    .line 34
+    return v0
+
+    .line 35
+    :cond_1
+    return v1
+.end method
+
+.method public final hashCode()I
     .locals 1
 
     .line 1
-    check-cast p1, Lk5c;
+    iget v0, p0, Lrf7;->a:F
 
     .line 2
     .line 3
-    new-instance p2, Lt71;
+    invoke-static {v0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
     .line 4
     .line 5
-    iget-object v0, p0, Lrf7;->b:Lsf7;
-
     .line 6
+    move-result-object v0
+
     .line 7
-    invoke-direct {p2, v0, p0}, Lt71;-><init>(Lsf7;Lrf7;)V
+    invoke-virtual {v0}, Ljava/lang/Float;->hashCode()I
 
     .line 8
     .line 9
     .line 10
-    iget-object p0, p0, Lrf7;->a:Lu71;
+    move-result v0
 
     .line 11
-    .line 12
-    invoke-virtual {p0, p1, p2}, Lu71;->E(Ljava/lang/Object;Lvn4;)Lzs5;
+    add-int/lit16 v0, v0, 0x20f
 
+    .line 12
     .line 13
+    mul-int/lit8 v0, v0, 0x1f
+
     .line 14
     .line 15
-    move-result-object p0
+    iget p0, p0, Lrf7;->b:F
 
     .line 16
-    if-eqz p0, :cond_0
-
     .line 17
-    .line 18
-    sget-object p1, Lsf7;->h:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
+    .line 18
     .line 19
     .line 20
-    const/4 p2, 0x0
+    move-result-object p0
 
     .line 21
-    invoke-virtual {p1, v0, p2}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->set(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-virtual {p0}, Ljava/lang/Float;->hashCode()I
 
     .line 22
     .line 23
     .line 24
-    :cond_0
-    return-object p0
+    move-result p0
+
+    .line 25
+    add-int/2addr p0, v0
+
+    .line 26
+    return p0
 .end method
 
-.method public final e(Ljava/lang/Object;)V
-    .locals 0
+.method public final toString()Ljava/lang/String;
+    .locals 2
 
     .line 1
-    iget-object p0, p0, Lrf7;->a:Lu71;
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1}, Lu71;->e(Ljava/lang/Object;)V
+    const-string v1, "xyz: latitude="
 
     .line 4
     .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
     .line 6
-    return-void
-.end method
+    .line 7
+    .line 8
+    iget v1, p0, Lrf7;->a:F
 
-.method public final getContext()Lwu2;
-    .locals 0
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
 
-    .line 1
-    iget-object p0, p0, Lrf7;->a:Lu71;
+    .line 11
+    .line 12
+    .line 13
+    const-string v1, ", longitude="
 
-    .line 2
-    .line 3
-    iget-object p0, p0, Lu71;->e:Lwu2;
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 4
-    .line 5
+    .line 16
+    .line 17
+    .line 18
+    iget p0, p0, Lrf7;->b:F
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    .line 21
+    .line 22
+    .line 23
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object p0
+
+    .line 27
     return-object p0
-.end method
-
-.method public final resumeWith(Ljava/lang/Object;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lrf7;->a:Lu71;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1}, Lu71;->resumeWith(Ljava/lang/Object;)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
 .end method

@@ -1,9 +1,9 @@
 package com.google.android.recaptcha.internal;
 
-import p000.bme;
-import p000.p0d;
+import p000.adh;
+import p000.omf;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class zziy {
     public static final Class zza(Object obj) {
@@ -16,24 +16,24 @@ public final class zziy {
             if (cls != null) {
                 return cls;
             }
-            p0d.m21366d(4, 6, null);
+            omf.m18722e(4, 6, null);
             return null;
         }
         if (!(obj instanceof String)) {
-            p0d.m21366d(4, 5, null);
+            omf.m18722e(4, 5, null);
             return null;
         }
         try {
             String str = (String) obj;
             Class<?> cls2 = Class.forName(str);
             int i = zzby.zza;
-            if (((zziq) bme.m3023a(zzix.zza).m3964a()).zzb(str)) {
+            if (((zziq) adh.m619a(zzix.zza).m24675a()).zzb(str)) {
                 return cls2;
             }
-            p0d.m21366d(6, 47, null);
+            omf.m18722e(6, 47, null);
             return null;
         } catch (Exception e) {
-            p0d.m21366d(6, 8, e);
+            omf.m18722e(6, 8, e);
             return null;
         }
     }

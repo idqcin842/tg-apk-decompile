@@ -1,19 +1,19 @@
 .class public final synthetic Loi1;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+.implements Llwe;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lvr1;
+.field public final synthetic b:Lpr1;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lvr1;B)V
+.method public synthetic constructor <init>(Lpr1;B)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Loi1;->b:Lvr1;
+    iput-object p1, p0, Loi1;->b:Lpr1;
 
     .line 4
     .line 5
@@ -35,15 +35,15 @@
 
 
 # virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 1
+.method public final run()Ljava/lang/Object;
+    .locals 6
 
     .line 1
     iget-byte v0, p0, Loi1;->a:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Loi1;->b:Lvr1;
+    iget-object p0, p0, Loi1;->b:Lpr1;
 
     .line 4
     .line 5
@@ -52,193 +52,221 @@
     .line 6
     .line 7
     .line 8
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    const/high16 v0, 0x10000
 
     .line 9
     .line 10
+    invoke-static {v0}, Lrdh;->e(I)Z
+
     .line 11
-    move-result-object p1
-
     .line 12
-    check-cast p1, Ljava/lang/Float;
-
     .line 13
+    move-result v0
+
     .line 14
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    if-eqz v0, :cond_3
 
     .line 15
     .line 16
+    invoke-static {}, Lf7e;->c()Z
+
     .line 17
-    move-result p1
-
     .line 18
-    iput p1, p0, Lvr1;->c9:F
-
     .line 19
+    move-result v0
+
     .line 20
-    iget-object p1, p0, Lvr1;->m1:Ljq1;
+    if-eqz v0, :cond_3
 
     .line 21
     .line 22
-    if-eqz p1, :cond_0
+    iget-object v0, p0, Lpr1;->C0:Lf7e;
 
     .line 23
     .line 24
-    invoke-virtual {p1}, Landroid/view/View;->invalidate()V
+    if-eqz v0, :cond_0
 
     .line 25
     .line 26
+    iget-boolean v0, v0, Lf7e;->e:Z
+
     .line 27
-    iget-object p0, p0, Lvr1;->A0:Lrn1;
-
     .line 28
-    .line 29
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+    if-eqz v0, :cond_2
 
+    .line 29
     .line 30
+    :cond_0
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getParentActivity()Landroid/app/Activity;
+
     .line 31
     .line 32
-    :cond_0
-    return-void
-
     .line 33
-    :pswitch_0
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    move-result-object v0
 
     .line 34
+    if-eqz v0, :cond_3
+
     .line 35
     .line 36
-    move-result-object p1
+    invoke-static {}, Lf7e;->c()Z
 
     .line 37
-    check-cast p1, Ljava/lang/Float;
-
     .line 38
     .line 39
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    move-result v0
 
     .line 40
+    if-eqz v0, :cond_3
+
     .line 41
     .line 42
-    move-result p1
+    iget-object v0, p0, Lpr1;->E0:Lun1;
 
     .line 43
-    iput p1, p0, Lvr1;->x3:F
-
     .line 44
-    .line 45
-    invoke-virtual {p0}, Lvr1;->Vc()V
+    if-eqz v0, :cond_3
 
+    .line 45
     .line 46
+    iget-object v0, p0, Lpr1;->q1:Lhq1;
+
     .line 47
     .line 48
-    return-void
+    if-eqz v0, :cond_3
 
     .line 49
-    :pswitch_1
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
-
     .line 50
+    iget-object v0, p0, Lpr1;->C0:Lf7e;
+
     .line 51
     .line 52
-    move-result-object p1
+    if-eqz v0, :cond_1
 
     .line 53
-    check-cast p1, Ljava/lang/Float;
-
     .line 54
-    .line 55
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    invoke-static {v0}, Lgm;->F2(Landroid/view/View;)V
 
+    .line 55
     .line 56
     .line 57
+    :cond_1
+    const/4 v0, 0x1
+
     .line 58
-    move-result p1
+    new-array v1, v0, [Lf7e;
 
     .line 59
-    iput p1, p0, Lvr1;->db:F
-
     .line 60
-    .line 61
-    invoke-virtual {p0}, Lvr1;->N7()V
+    new-instance v2, Lf7e;
 
+    .line 61
     .line 62
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getParentActivity()Landroid/app/Activity;
+
     .line 63
     .line 64
-    return-void
-
     .line 65
-    :pswitch_2
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    move-result-object v3
 
     .line 66
+    new-instance v4, Lkf1;
+
     .line 67
     .line 68
-    move-result-object p1
+    const/4 v5, 0x5
 
     .line 69
-    check-cast p1, Ljava/lang/Float;
+    invoke-direct {v4, p0, v1, v5}, Lkf1;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 70
     .line 71
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
-
     .line 72
+    invoke-direct {v2, v3, v4}, Lf7e;-><init>(Landroid/content/Context;Ljava/lang/Runnable;)V
+
     .line 73
     .line 74
-    move-result p1
-
     .line 75
-    iput p1, p0, Lvr1;->db:F
+    iput-object v2, p0, Lpr1;->C0:Lf7e;
 
     .line 76
     .line 77
-    invoke-virtual {p0}, Lvr1;->N7()V
+    const/4 v3, 0x0
 
     .line 78
+    aput-object v2, v1, v3
+
     .line 79
     .line 80
-    return-void
+    iget-object v1, p0, Lpr1;->q1:Lhq1;
 
     .line 81
-    :pswitch_3
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
-
     .line 82
+    iget-object v3, p0, Lpr1;->E0:Lun1;
+
     .line 83
     .line 84
-    move-result-object p1
+    invoke-virtual {v1, v3}, Landroid/view/ViewGroup;->indexOfChild(Landroid/view/View;)I
 
     .line 85
-    check-cast p1, Ljava/lang/Float;
-
     .line 86
     .line 87
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    move-result v3
 
     .line 88
+    add-int/2addr v3, v0
+
     .line 89
+    const/4 v0, -0x1
+
     .line 90
-    move-result p1
+    const/high16 v4, -0x40800000    # -1.0f
 
     .line 91
-    iput p1, p0, Lvr1;->x3:F
-
     .line 92
-    .line 93
-    invoke-virtual {p0}, Lvr1;->Vc()V
+    invoke-static {v4, v0}, Lzch;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
 
+    .line 93
     .line 94
     .line 95
+    move-result-object v0
+
     .line 96
-    return-void
+    invoke-virtual {v1, v2, v3, v0}, Lhq1;->addView(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)V
 
     .line 97
+    .line 98
+    .line 99
+    :cond_2
+    iget-object p0, p0, Lpr1;->C0:Lf7e;
+
+    .line 100
+    .line 101
+    goto :goto_0
+
+    .line 102
+    :cond_3
+    const/4 p0, 0x0
+
+    .line 103
+    :goto_0
+    return-object p0
+
+    .line 104
+    :pswitch_0
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getSimpleMenuOverlay()Lpia;
+
+    .line 105
+    .line 106
+    .line 107
+    move-result-object p0
+
+    .line 108
+    return-object p0
+
+    .line 109
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

@@ -1,6 +1,6 @@
 .class Lorg/telegram/messenger/voip/VoIPService$3;
 .super Landroid/content/BroadcastReceiver;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -407,7 +407,7 @@
 
     .line 177
     .line 178
-    sget-boolean p1, Lcy0;->a:Z
+    sget-boolean p1, Luy0;->a:Z
 
     .line 179
     .line 180
@@ -453,7 +453,7 @@
     move-result-object p1
 
     .line 202
-    invoke-static {p1}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->d(Ljava/lang/String;)V
 
     .line 203
     .line 204
@@ -524,7 +524,7 @@
     move-result p1
 
     .line 236
-    sget-boolean p2, Lcy0;->a:Z
+    sget-boolean p2, Luy0;->a:Z
 
     .line 237
     .line 238
@@ -558,7 +558,7 @@
     move-result-object p2
 
     .line 254
-    invoke-static {p2}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {p2}, Lu94;->d(Ljava/lang/String;)V
 
     .line 255
     .line 256
@@ -648,7 +648,7 @@
 
     .line 297
     .line 298
-    invoke-static {p2}, Lpqe;->d(Ljava/lang/String;)Z
+    invoke-static {p2}, Lugh;->d(Ljava/lang/String;)Z
 
     .line 299
     .line 300
@@ -975,7 +975,7 @@
 
     .line 455
     .line 456
-    invoke-static {p1}, Lorg/telegram/messenger/voip/VoIPService;->R1(Lorg/telegram/messenger/voip/VoIPService;)Lorg/telegram/tgnet/TLRPC$User;
+    invoke-static {p1}, Lorg/telegram/messenger/voip/VoIPService;->R1(Lorg/telegram/messenger/voip/VoIPService;)Lioc;
 
     .line 457
     .line 458
@@ -1048,7 +1048,7 @@
 
     .line 491
     .line 492
-    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->R1(Lorg/telegram/messenger/voip/VoIPService;)Lorg/telegram/tgnet/TLRPC$User;
+    invoke-static {p0}, Lorg/telegram/messenger/voip/VoIPService;->R1(Lorg/telegram/messenger/voip/VoIPService;)Lioc;
 
     .line 493
     .line 494
@@ -1056,7 +1056,7 @@
     move-result-object p1
 
     .line 496
-    iget-wide p1, p1, Lorg/telegram/tgnet/TLRPC$User;->id:J
+    iget-wide p1, p1, Lioc;->id:J
 
     .line 497
     .line 498

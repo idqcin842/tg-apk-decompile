@@ -1,50 +1,52 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.view.accessibility.AccessibilityNodeInfo;
-import org.telegram.p006ui.Components.ScrollSlidingTextTabStrip;
+import android.app.Application;
+import java.lang.reflect.Constructor;
+import java.lang.reflect.InvocationTargetException;
+import java.util.Arrays;
+import java.util.List;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class os9 extends C1061mm {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public abstract class os9 {
 
-    /* renamed from: d */
-    public final C1545sm f55207d;
+    /* renamed from: a */
+    public static final List f57038a = fj2.m7103b(Application.class, fs9.class);
 
-    /* renamed from: e */
-    public final /* synthetic */ int f55208e;
+    /* renamed from: b */
+    public static final List f57039b = fj2.m7102a(fs9.class);
 
-    /* renamed from: f */
-    public final /* synthetic */ ScrollSlidingTextTabStrip f55209f;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public os9(ScrollSlidingTextTabStrip scrollSlidingTextTabStrip, Context context, int i) {
-        super(context);
-        this.f55209f = scrollSlidingTextTabStrip;
-        this.f55208e = i;
-        this.f55207d = new C1545sm(360L, this, d03.f10810h);
+    /* renamed from: a */
+    public static final Constructor m22151a(Class cls, List list) {
+        list.getClass();
+        Constructor<?>[] constructors = cls.getConstructors();
+        constructors.getClass();
+        for (Constructor<?> constructor : constructors) {
+            Class<?>[] parameterTypes = constructor.getParameterTypes();
+            parameterTypes.getClass();
+            List m34309h = AbstractC1807zt.m34309h(parameterTypes);
+            if (list.equals(m34309h)) {
+                return constructor;
+            }
+            if (list.size() == m34309h.size() && m34309h.containsAll(list)) {
+                throw new UnsupportedOperationException("Class " + cls.getSimpleName() + " must have parameters in the proper order: " + list);
+            }
+        }
+        return null;
     }
 
-    @Override // p000.C1061mm, android.widget.TextView, android.view.View
-    public final void onDraw(Canvas canvas) {
-        Canvas canvas2;
-        float m24799d = this.f55207d.m24799d(this.f55209f.f52038o0);
-        if (m24799d > 0.0f) {
-            canvas2 = canvas;
-            canvas2.saveLayerAlpha(0.0f, 0.0f, getWidth(), getHeight(), (int) (AbstractC1097nl.m16687U1(1.0f, 0.5f, m24799d) * 255.0f));
-        } else {
-            canvas2 = canvas;
+    /* renamed from: b */
+    public static final z2f m22152b(Class cls, Constructor constructor, Object... objArr) {
+        try {
+            return (z2f) constructor.newInstance(Arrays.copyOf(objArr, objArr.length));
+        } catch (IllegalAccessException e) {
+            xp9.m32147j("Failed to access ", cls, e);
+            return null;
+        } catch (InstantiationException e2) {
+            throw new RuntimeException("A " + cls + " cannot be instantiated.", e2);
+        } catch (InvocationTargetException e3) {
+            wye.m31466f("An exception happened in constructor of " + cls, e3.getCause());
+            return null;
         }
-        super.onDraw(canvas2);
-        if (m24799d > 0.0f) {
-            canvas2.restore();
-        }
-    }
-
-    @Override // android.view.View
-    public final void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo accessibilityNodeInfo) {
-        super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
-        accessibilityNodeInfo.setSelected(this.f55209f.f52039r == this.f55208e);
     }
 }

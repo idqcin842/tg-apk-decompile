@@ -1,121 +1,185 @@
 package p000;
 
-import android.app.Activity;
+import android.app.Dialog;
 import android.content.Context;
+import android.content.ContextWrapper;
 import android.os.Build;
+import android.os.Bundle;
+import android.view.View;
+import android.view.ViewGroup;
+import android.view.Window;
+import android.view.WindowManager;
+import android.widget.FrameLayout;
+import java.util.ArrayList;
 import org.telegram.messenger.web.R;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.ActionBar.ActionBarLayout;
+import org.telegram.p006ui.LaunchActivity;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class fu7 extends hs3 {
+public final class fu7 extends Dialog implements nj5 {
 
-    /* renamed from: A1 */
-    public final /* synthetic */ qu7 f19710A1;
+    /* renamed from: a */
+    public final ActionBarLayout f19319a;
 
-    /* renamed from: z1 */
-    public final /* synthetic */ int f19711z1;
+    /* renamed from: b */
+    public final FrameLayout f19320b;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public fu7(qu7 qu7Var, Context context, hh5 hh5Var, int i) {
-        super(hh5Var, context, false, false);
-        this.f19710A1 = qu7Var;
-        this.f19711z1 = i;
+    /* renamed from: c */
+    public final bz7 f19321c;
+
+    public fu7(Context context) {
+        super(context, R.style.TransparentDialog);
+        ActionBarLayout actionBarLayout = new ActionBarLayout(context, false);
+        this.f19319a = actionBarLayout;
+        actionBarLayout.setFragmentStack(new ArrayList());
+        oj5 oj5Var = new oj5(new fs0(this, (byte) 7));
+        oj5Var.f51015c = true;
+        actionBarLayout.m19674Q(oj5Var);
+        actionBarLayout.setDelegate(this);
+        FrameLayout frameLayout = new FrameLayout(context);
+        this.f19320b = frameLayout;
+        frameLayout.setLayoutParams(new ViewGroup.LayoutParams(-1, -1));
+        frameLayout.addView(actionBarLayout.getView(), new FrameLayout.LayoutParams(-1, -1, 17));
+        if (AbstractC0361gm.m8833T1() && !AbstractC0361gm.f23026E && !AbstractC0361gm.m8828S1()) {
+            frameLayout.setBackgroundColor(-1728053248);
+            frameLayout.setOnClickListener(new oe6(this, (byte) 9));
+            actionBarLayout.setRemoveActionBarExtraHeight(true);
+            zl8.m34130c(actionBarLayout.getView());
+        }
+        bz7 bz7Var = new bz7(context);
+        this.f19321c = bz7Var;
+        frameLayout.addView(bz7Var, zch.m33987c(-1.0f, -1));
+        setContentView(frameLayout);
     }
 
-    @Override // p000.hs3
-    /* renamed from: A0 */
-    public final boolean mo7989A0(Runnable runnable) {
-        g8b g8bVar = ((k7b) this.f19710A1).f36123e2;
-        Activity activity = g8bVar.f20918b;
-        if (activity == null) {
-            return true;
+    /* renamed from: c */
+    public final void m7454c(AbstractC1224e abstractC1224e) {
+        this.f19319a.m19676S(abstractC1224e, (!AbstractC0361gm.m8833T1() || AbstractC0361gm.f23026E || AbstractC0361gm.m8828S1()) ? false : true);
+    }
+
+    @Override // p000.nj5
+    /* renamed from: e */
+    public final void mo7455e(int[] iArr) {
+        if (!AbstractC0361gm.m8833T1() || AbstractC0361gm.f23026E || AbstractC0361gm.m8828S1()) {
+            return;
         }
-        if (Build.VERSION.SDK_INT >= 33) {
-            if (activity.checkSelfPermission("android.permission.READ_MEDIA_AUDIO") == 0) {
-                return true;
-            }
-            activity.requestPermissions(new String[]{"android.permission.READ_MEDIA_AUDIO"}, zk7.f90835y1);
-            g8bVar.f21004z2 = (tg3) runnable;
-            return false;
-        }
-        if (activity.checkSelfPermission("android.permission.READ_EXTERNAL_STORAGE") == 0) {
-            return true;
-        }
-        activity.requestPermissions(new String[]{"android.permission.READ_EXTERNAL_STORAGE"}, zk7.f90835y1);
-        g8bVar.f21004z2 = (tg3) runnable;
+        iArr[0] = View.MeasureSpec.makeMeasureSpec(Math.min(AbstractC0361gm.m8796M(530.0f), View.MeasureSpec.getSize(iArr[0])), TLObject.FLAG_30);
+        iArr[1] = View.MeasureSpec.makeMeasureSpec(Math.min(AbstractC0361gm.m8796M(528.0f), View.MeasureSpec.getSize(iArr[1])), TLObject.FLAG_30);
+    }
+
+    @Override // p000.nj5
+    /* renamed from: h */
+    public final boolean mo7456h(AbstractC1224e abstractC1224e, ActionBarLayout actionBarLayout) {
+        return true;
+    }
+
+    @Override // p000.nj5
+    /* renamed from: j */
+    public final boolean mo7457j() {
         return false;
     }
 
-    @Override // p000.lu0
-    /* renamed from: g0 */
-    public final void mo7990g0() {
-        this.f19710A1.m22911L0(this.f19711z1);
-    }
-
-    @Override // p000.hs3
-    /* renamed from: y0 */
-    public final boolean mo7991y0(Integer num) {
-        lu7 lu7Var = this.f19710A1.f61201r0;
-        if (num.intValue() == 3) {
-            int i = 0;
-            for (int i2 = 0; i2 < lu7Var.getChildCount(); i2++) {
-                if (lu7Var.getChildAt(i2) instanceof x09) {
-                    i++;
-                }
-            }
-            int m16924f = d97.m5125s1(this.f40343a).f11979n4.f60544I1.m16924f();
-            cu0 cu0Var = this.f40349c;
-            if (i >= m16924f && !e7c.m6212h(this.f40343a).m6227p()) {
-                String m24183G = s76.m24183G(d97.m5125s1(this.f40343a).f11979n4.f60549J1.m16924f(), "StoryPremiumWidgets2", new Object[0]);
-                try {
-                    cu0Var.performHapticFeedback(3);
-                } catch (Exception unused) {
-                }
-                new a01(cu0Var, this.f40306H0).m23I(R.raw.star_premium_2, s76.m24195M0(2131748946, null), AbstractC1097nl.m16663P2(m24183G, gkb.f23606Xc, 0, new mc3(this, (byte) 28), this.f40306H0)).m25314k(true);
-                return false;
-            }
-            if (i >= d97.m5125s1(this.f40343a).f11979n4.f60549J1.m16924f()) {
-                try {
-                    cu0Var.performHapticFeedback(3);
-                } catch (Exception unused2) {
-                }
-                new a01(cu0Var, this.f40306H0).m23I(R.raw.chats_infotip, s76.m24195M0(2131748722, "LimitReached"), s76.m24183G(d97.m5125s1(this.f40343a).f11979n4.f60549J1.m16924f(), "StoryReactionsWidgetLimit2", new Object[0])).m25314k(true);
-                return false;
-            }
+    @Override // p000.nj5
+    /* renamed from: k */
+    public final boolean mo7458k(ActionBarLayout actionBarLayout) {
+        if (actionBarLayout.getFragmentStack().size() <= 1) {
+            dismiss();
         }
         return true;
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:5:0x0040 A[RETURN] */
-    /* JADX WARN: Removed duplicated region for block: B:7:0x0041 A[RETURN] */
-    @Override // p000.hs3
-    /* renamed from: z0 */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final boolean mo7992z0(Integer num) {
-        e91 e91Var;
-        qu7 qu7Var = this.f19710A1;
-        lu7 lu7Var = qu7Var.f61201r0;
-        boolean z = false;
-        if (qu7Var.f61214x1) {
-            return num.intValue() == 2;
-        }
-        if (num.intValue() == 5) {
-            int i = 0;
-            while (true) {
-                if (i >= lu7Var.getChildCount()) {
-                    break;
-                }
-                if (lu7Var.getChildAt(i) instanceof stc) {
-                    z = true;
-                    break;
-                }
-                i++;
+    @Override // p000.nj5
+    /* renamed from: l */
+    public final boolean mo7459l(ActionBarLayout actionBarLayout, oj5 oj5Var) {
+        AbstractC1224e abstractC1224e = oj5Var.f51013a;
+        return true;
+    }
+
+    @Override // android.app.Dialog
+    public final void onBackPressed() {
+        if (this.f19321c.getVisibility() == 0) {
+            if (getOwnerActivity() != null) {
+                getOwnerActivity().finish();
             }
-            return !z;
+        } else {
+            ActionBarLayout actionBarLayout = this.f19319a;
+            actionBarLayout.m19663E();
+            if (actionBarLayout.getFragmentStack().size() <= 1) {
+                dismiss();
+            }
         }
-        if (num.intValue() != 6 || ((e91Var = qu7Var.f61133K1) != null && e91Var.m6273c())) {
+    }
+
+    @Override // android.app.Dialog
+    public final void onCreate(Bundle bundle) {
+        super.onCreate(bundle);
+        Window window = getWindow();
+        int i = Build.VERSION.SDK_INT;
+        if (i >= 30) {
+            window.addFlags(-2147483392);
+        } else {
+            window.addFlags(-2147417856);
         }
+        window.setWindowAnimations(R.style.DialogNoAnimation);
+        WindowManager.LayoutParams attributes = window.getAttributes();
+        attributes.width = -1;
+        attributes.gravity = 51;
+        attributes.dimAmount = 0.0f;
+        attributes.flags &= -3;
+        attributes.softInputMode = 16;
+        attributes.height = -1;
+        if (i >= 28) {
+            attributes.layoutInDisplayCutoutMode = 1;
+        }
+        window.setAttributes(attributes);
+        window.setStatusBarColor(0);
+        boolean m8833T1 = AbstractC0361gm.m8833T1();
+        FrameLayout frameLayout = this.f19320b;
+        if (!m8833T1 || AbstractC0361gm.f23026E || AbstractC0361gm.m8828S1()) {
+            frameLayout.setSystemUiVisibility(1792);
+        } else {
+            frameLayout.setSystemUiVisibility(1280);
+            frameLayout.setOnApplyWindowInsetsListener(new ViewOnApplyWindowInsetsListenerC0070au((byte) 2));
+        }
+        if (i >= 26) {
+            AbstractC0361gm.m8939n3(this, jk2.m13436h(w7e.m30898v0(null, w7e.f81467X5, true)) >= 0.9d);
+        }
+    }
+
+    @Override // android.app.Dialog
+    public final void onStart() {
+        super.onStart();
+        Context context = getContext();
+        if ((context instanceof ContextWrapper) && !(context instanceof LaunchActivity)) {
+            context = ((ContextWrapper) context).getBaseContext();
+        }
+        if (context instanceof LaunchActivity) {
+            ((LaunchActivity) context).f54498D0.add(this.f19321c);
+        }
+    }
+
+    @Override // android.app.Dialog
+    public final void onStop() {
+        super.onStop();
+        Context context = getContext();
+        if ((context instanceof ContextWrapper) && !(context instanceof LaunchActivity)) {
+            context = ((ContextWrapper) context).getBaseContext();
+        }
+        if (context instanceof LaunchActivity) {
+            ((LaunchActivity) context).f54498D0.remove(this.f19321c);
+        }
+    }
+
+    @Override // p000.nj5
+    /* renamed from: a */
+    public final void mo7452a(float f) {
+    }
+
+    @Override // p000.nj5
+    /* renamed from: b */
+    public final void mo7453b(ActionBarLayout actionBarLayout, boolean z) {
     }
 }

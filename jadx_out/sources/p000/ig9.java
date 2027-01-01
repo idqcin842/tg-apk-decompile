@@ -1,222 +1,108 @@
 package p000;
 
-import android.animation.ValueAnimator;
-import android.view.VelocityTracker;
-import android.view.View;
-import java.util.ArrayList;
-import java.util.List;
-import org.telegram.messenger.web.R;
+import android.text.Editable;
+import android.text.SpannableStringBuilder;
 import org.telegram.tgnet.p005tl.TL_iv;
+import org.telegram.tgnet.p005tl.TL_keyboard;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final /* synthetic */ class ig9 implements View.OnClickListener {
+public final class ig9 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f30023a;
+    public final ae9 f30436a;
 
     /* renamed from: b */
-    public final /* synthetic */ lg9 f30024b;
+    public final int f30437b;
 
-    public /* synthetic */ ig9(lg9 lg9Var, byte b) {
-        this.f30023a = b;
-        this.f30024b = lg9Var;
+    /* renamed from: c */
+    public final int f30438c;
+
+    /* renamed from: d */
+    public final xg9 f30439d;
+
+    /* renamed from: e */
+    public final TL_iv.RichText f30440e;
+
+    /* renamed from: f */
+    public final /* synthetic */ jg9 f30441f;
+
+    public ig9(jg9 jg9Var, ae9 ae9Var, int i, int i2, xg9 xg9Var) {
+        TL_iv.textButton textbutton;
+        this.f30441f = jg9Var;
+        this.f30436a = ae9Var;
+        this.f30437b = i;
+        this.f30438c = i2;
+        this.f30439d = xg9Var;
+        if (xg9Var == null || (textbutton = xg9Var.f85997a) == null) {
+            this.f30440e = gk9.m8671f(new SpannableStringBuilder(ae9Var.getText().subSequence(i, i2)));
+        } else {
+            this.f30440e = textbutton.text;
+        }
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    @Override // android.view.View.OnClickListener
-    public final void onClick(View view) {
+    /* renamed from: a */
+    public final void m11847a(TL_keyboard.InlineButtonType inlineButtonType) {
+        ae9 ae9Var;
+        Editable text;
         int i;
-        int i2;
-        sh0 sh0Var;
-        sh0 sh0Var2;
-        TL_iv.pageBlockSlideshow pageblockslideshow;
-        byte b = this.f30023a;
-        final byte b2 = 1;
-        final lg9 lg9Var = this.f30024b;
-        final byte b3 = 0;
-        switch (b) {
-            case 0:
-                ArrayList arrayList = lg9Var.f39280F;
-                int indexOf = arrayList.indexOf(view);
-                if (lg9Var.f39289O != null && lg9Var.f5318a != null) {
-                    List m14861o = lg9Var.m14861o();
-                    if (indexOf >= 0 && indexOf < m14861o.size() && indexOf < arrayList.size()) {
-                        final qw6 qw6Var = (qw6) m14861o.get(indexOf);
-                        rq5 mo15605N1 = lg9Var.f39289O.f26960a.f48839q3.mo15605N1((View) arrayList.get(indexOf));
-                        if (qw6Var.f61299n) {
-                            i = R.drawable.msg_spoiler_off;
-                            i2 = 2131751388;
-                        } else {
-                            i = R.drawable.msg_spoiler;
-                            i2 = 2131751112;
-                        }
-                        mo15605N1.m23792b(i, s76.m24195M0(i2, null), new Runnable() { // from class: jg9
-                            @Override // java.lang.Runnable
-                            public final void run() {
-                                sh0 sh0Var3;
-                                sh0 sh0Var4;
-                                byte b4 = b3;
-                                qw6 qw6Var2 = qw6Var;
-                                lg9 lg9Var2 = lg9Var;
-                                switch (b4) {
-                                    case 0:
-                                        hf9 hf9Var = lg9Var2.f39289O;
-                                        if (hf9Var != null && (sh0Var3 = lg9Var2.f5318a) != null) {
-                                            of9 of9Var = hf9Var.f26960a;
-                                            ce9 ce9Var = of9Var.f48813S3;
-                                            if (ce9Var != null) {
-                                                ce9Var.m4005d();
-                                            }
-                                            qw6Var2.f61299n = !qw6Var2.f61299n;
-                                            TL_iv.PageBlock m17474Q3 = of9.m17474Q3(sh0Var3, qw6Var2);
-                                            if (m17474Q3 instanceof TL_iv.pageBlockPhoto) {
-                                                ((TL_iv.pageBlockPhoto) m17474Q3).spoiler = qw6Var2.f61299n;
-                                            } else if (m17474Q3 instanceof TL_iv.pageBlockVideo) {
-                                                ((TL_iv.pageBlockVideo) m17474Q3).spoiler = qw6Var2.f61299n;
-                                            }
-                                            of9Var.m17634v4(sh0Var3);
-                                            ce9 ce9Var2 = of9Var.f48813S3;
-                                            if (ce9Var2 != null) {
-                                                ce9Var2.m4008h();
-                                            }
-                                            of9Var.f48839q3.onContentChanged();
-                                            break;
-                                        }
-                                        break;
-                                    default:
-                                        hf9 hf9Var2 = lg9Var2.f39289O;
-                                        if (hf9Var2 != null && (sh0Var4 = lg9Var2.f5318a) != null) {
-                                            hf9Var2.f26960a.m17629u2(sh0Var4, qw6Var2);
-                                            break;
-                                        }
-                                        break;
-                                }
-                            }
-                        }, false);
-                        mo15605N1.m23792b(R.drawable.msg_delete, s76.m24195M0(2131751556, null), new Runnable() { // from class: jg9
-                            @Override // java.lang.Runnable
-                            public final void run() {
-                                sh0 sh0Var3;
-                                sh0 sh0Var4;
-                                byte b4 = b2;
-                                qw6 qw6Var2 = qw6Var;
-                                lg9 lg9Var2 = lg9Var;
-                                switch (b4) {
-                                    case 0:
-                                        hf9 hf9Var = lg9Var2.f39289O;
-                                        if (hf9Var != null && (sh0Var3 = lg9Var2.f5318a) != null) {
-                                            of9 of9Var = hf9Var.f26960a;
-                                            ce9 ce9Var = of9Var.f48813S3;
-                                            if (ce9Var != null) {
-                                                ce9Var.m4005d();
-                                            }
-                                            qw6Var2.f61299n = !qw6Var2.f61299n;
-                                            TL_iv.PageBlock m17474Q3 = of9.m17474Q3(sh0Var3, qw6Var2);
-                                            if (m17474Q3 instanceof TL_iv.pageBlockPhoto) {
-                                                ((TL_iv.pageBlockPhoto) m17474Q3).spoiler = qw6Var2.f61299n;
-                                            } else if (m17474Q3 instanceof TL_iv.pageBlockVideo) {
-                                                ((TL_iv.pageBlockVideo) m17474Q3).spoiler = qw6Var2.f61299n;
-                                            }
-                                            of9Var.m17634v4(sh0Var3);
-                                            ce9 ce9Var2 = of9Var.f48813S3;
-                                            if (ce9Var2 != null) {
-                                                ce9Var2.m4008h();
-                                            }
-                                            of9Var.f48839q3.onContentChanged();
-                                            break;
-                                        }
-                                        break;
-                                    default:
-                                        hf9 hf9Var2 = lg9Var2.f39289O;
-                                        if (hf9Var2 != null && (sh0Var4 = lg9Var2.f5318a) != null) {
-                                            hf9Var2.f26960a.m17629u2(sh0Var4, qw6Var2);
-                                            break;
-                                        }
-                                        break;
-                                }
-                            }
-                        }, true);
-                        mo15605N1.m23797d0(0.0f, -AbstractC1097nl.m16645M(38.0f));
-                        if (lg9Var.f39283I) {
-                            mo15605N1.f64263u = false;
-                            mo15605N1.f64265v = true;
-                            mo15605N1.f64259s = (short) 0;
-                        }
-                        mo15605N1.m23795c0();
-                        break;
-                    }
-                }
-                break;
-            case 1:
-                hf9 hf9Var = lg9Var.f39289O;
-                if (hf9Var != null && (sh0Var = lg9Var.f5318a) != null) {
-                    of9 of9Var = hf9Var.f26960a;
-                    of9Var.f48831k4 = sh0Var;
-                    of9Var.f48839q3.mo15608T(0);
-                    break;
-                }
-                break;
-            default:
-                hf9 hf9Var2 = lg9Var.f39289O;
-                if (hf9Var2 != null && (sh0Var2 = lg9Var.f5318a) != null) {
-                    of9 of9Var2 = hf9Var2.f26960a;
-                    if (of9.m17465E3(sh0Var2.f66687b)) {
-                        ce9 ce9Var = of9Var2.f48813S3;
-                        if (ce9Var != null) {
-                            ce9Var.m4005d();
-                        }
-                        ArrayList<TL_iv.PageBlock> m17488j3 = of9.m17488j3(sh0Var2.f66687b);
-                        TL_iv.PageBlock pageBlock = sh0Var2.f66687b;
-                        TL_iv.PageCaption pageCaption = pageBlock.caption;
-                        if (pageBlock instanceof TL_iv.pageBlockSlideshow) {
-                            TL_iv.pageBlockCollage pageblockcollage = new TL_iv.pageBlockCollage();
-                            if (m17488j3 == null) {
-                                m17488j3 = new ArrayList<>();
-                            }
-                            pageblockcollage.items = m17488j3;
-                            pageblockcollage.caption = pageCaption;
-                            pageblockslideshow = pageblockcollage;
-                        } else {
-                            TL_iv.pageBlockSlideshow pageblockslideshow2 = new TL_iv.pageBlockSlideshow();
-                            if (m17488j3 == null) {
-                                m17488j3 = new ArrayList<>();
-                            }
-                            pageblockslideshow2.items = m17488j3;
-                            pageblockslideshow2.caption = pageCaption;
-                            pageblockslideshow = pageblockslideshow2;
-                        }
-                        sh0Var2.f66687b = pageblockslideshow;
-                        ce9 ce9Var2 = of9Var2.f48813S3;
-                        if (ce9Var2 != null) {
-                            ce9Var2.m4008h();
-                        }
-                        View m26376J1 = of9Var2.m26376J1(sh0Var2);
-                        if (m26376J1 instanceof lg9) {
-                            lg9 lg9Var2 = (lg9) m26376J1;
-                            ValueAnimator valueAnimator = lg9Var2.f39307j0;
-                            if (valueAnimator != null) {
-                                valueAnimator.cancel();
-                                lg9Var2.f39307j0 = null;
-                            }
-                            if (lg9Var2.getParent() != null) {
-                                lg9Var2.getParent().requestDisallowInterceptTouchEvent(false);
-                            }
-                            VelocityTracker velocityTracker = lg9Var2.f39306i0;
-                            if (velocityTracker != null) {
-                                velocityTracker.recycle();
-                                lg9Var2.f39306i0 = null;
-                            }
-                            lg9Var2.f39298a0 = 0;
-                            lg9Var2.f39299b0 = 0.0f;
-                            lg9Var2.m14863q(true);
-                            lg9Var2.requestLayout();
-                            lg9Var2.invalidate();
-                            break;
-                        }
-                    }
-                }
-                break;
+        TL_iv.textButton textbutton;
+        if (!xg9.m31975c(inlineButtonType) || (text = (ae9Var = this.f30436a).getText()) == null || (i = this.f30437b) < 0) {
+            return;
+        }
+        int length = text.length();
+        int i2 = this.f30438c;
+        if (i2 > length || i >= i2) {
+            return;
+        }
+        jg9 jg9Var = this.f30441f;
+        xe9 xe9Var = jg9Var.f34117U3;
+        if (xe9Var != null) {
+            xe9Var.m31912d();
+        }
+        xf9 xf9Var = jg9Var.f34155y3;
+        if (xf9Var != null) {
+            xf9Var.mo14148e(false);
+        }
+        ae9Var.setLocked(false);
+        for (xg9 xg9Var : (xg9[]) text.getSpans(i, i2, xg9.class)) {
+            text.removeSpan(xg9Var);
+        }
+        gk9.m8679n(text, i, i2);
+        gk9.m8678m(text, i, i2);
+        xg9 xg9Var2 = this.f30439d;
+        if (xg9Var2 == null || (textbutton = xg9Var2.f85997a) == null) {
+            textbutton = new TL_iv.textButton();
+        }
+        textbutton.text = this.f30440e;
+        textbutton.type = inlineButtonType;
+        if (textbutton.style == null) {
+            textbutton.style = new pac();
+        }
+        xg9 xg9Var3 = new xg9(textbutton);
+        xg9Var3.m31976a(jg9Var.f34139q3, jg9Var.f34141r3, ae9Var);
+        text.setSpan(xg9Var3, i, i2, 33);
+        xg9Var3.m31978d(text);
+        ae9Var.setSelection(Math.min(i2, ae9Var.length()));
+        jg9Var.f34116T3 = true;
+        try {
+            sq3 sq3Var = ae9Var.f76228X1;
+            if (sq3Var != null) {
+                sq3Var.mo22377o();
+            }
+            ae9Var.f1452z2 = true;
+            ae9Var.invalidate();
+            ae9Var.requestLayout();
+            ae9Var.m33160f();
+            jg9Var.f34116T3 = false;
+            xe9 xe9Var2 = jg9Var.f34117U3;
+            if (xe9Var2 != null) {
+                xe9Var2.m31915h();
+            }
+            jg9Var.f34143s3.onContentChanged();
+        } catch (Throwable th) {
+            jg9Var.f34116T3 = false;
+            throw th;
         }
     }
 }

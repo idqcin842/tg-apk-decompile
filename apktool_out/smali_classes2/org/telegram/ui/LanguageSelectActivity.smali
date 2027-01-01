@@ -1,21 +1,21 @@
 .class public Lorg/telegram/ui/LanguageSelectActivity;
 .super Lorg/telegram/ui/ActionBar/e;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lvk7;
+.implements Ltm7;
 
 
 # instance fields
-.field public a:Lrv5;
+.field public a:Ley5;
 
 .field private autoTranslationPosition:I
 
-.field public b:Lh49;
+.field public b:Lo59;
 
-.field public c:Lrv5;
+.field public c:Ley5;
 
-.field public d:Lky3;
+.field public d:Loz3;
 
 .field private doNotTranslatePosition:I
 
@@ -63,7 +63,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic Z(Lorg/telegram/ui/LanguageSelectActivity;)I
+.method public static bridge synthetic g0(Lorg/telegram/ui/LanguageSelectActivity;)I
     .locals 0
 
     .line 1
@@ -74,7 +74,7 @@
     return p0
 .end method
 
-.method public static bridge synthetic a0(Lorg/telegram/ui/LanguageSelectActivity;)I
+.method public static bridge synthetic h0(Lorg/telegram/ui/LanguageSelectActivity;)I
     .locals 0
 
     .line 1
@@ -85,7 +85,7 @@
     return p0
 .end method
 
-.method public static bridge synthetic b0(Lorg/telegram/ui/LanguageSelectActivity;I)V
+.method public static bridge synthetic i0(Lorg/telegram/ui/LanguageSelectActivity;I)V
     .locals 0
 
     .line 1
@@ -96,7 +96,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic c0(Lorg/telegram/ui/LanguageSelectActivity;I)V
+.method public static bridge synthetic j0(Lorg/telegram/ui/LanguageSelectActivity;I)V
     .locals 0
 
     .line 1
@@ -107,7 +107,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic d0(Lorg/telegram/ui/LanguageSelectActivity;I)V
+.method public static bridge synthetic k0(Lorg/telegram/ui/LanguageSelectActivity;I)V
     .locals 0
 
     .line 1
@@ -129,7 +129,7 @@
     .line 2
     .line 3
     .line 4
-    sget p0, Lgkb;->A6:I
+    sget p0, Lw7e;->u6:I
 
     .line 5
     .line 6
@@ -146,7 +146,7 @@
     .line 11
     .line 12
     .line 13
-    sget p0, Lgkb;->G6:I
+    sget p0, Lw7e;->A6:I
 
     .line 14
     .line 15
@@ -163,7 +163,7 @@
     .line 20
     .line 21
     .line 22
-    sget p0, Lgkb;->b7:I
+    sget p0, Lw7e;->V6:I
 
     .line 23
     .line 24
@@ -180,7 +180,7 @@
     .line 29
     .line 30
     .line 31
-    sget p0, Lgkb;->d7:I
+    sget p0, Lw7e;->X6:I
 
     .line 32
     .line 33
@@ -197,7 +197,7 @@
     .line 38
     .line 39
     .line 40
-    sget p0, Lgkb;->i6:I
+    sget p0, Lw7e;->c6:I
 
     .line 41
     .line 42
@@ -214,7 +214,7 @@
     .line 47
     .line 48
     .line 49
-    sget p0, Lgkb;->t8:I
+    sget p0, Lw7e;->n8:I
 
     .line 50
     .line 51
@@ -231,7 +231,7 @@
     .line 56
     .line 57
     .line 58
-    sget p0, Lgkb;->A8:I
+    sget p0, Lw7e;->u8:I
 
     .line 59
     .line 60
@@ -248,7 +248,7 @@
     .line 65
     .line 66
     .line 67
-    sget p0, Lgkb;->v8:I
+    sget p0, Lw7e;->p8:I
 
     .line 68
     .line 69
@@ -265,7 +265,7 @@
     .line 74
     .line 75
     .line 76
-    sget p0, Lgkb;->s8:I
+    sget p0, Lw7e;->m8:I
 
     .line 77
     .line 78
@@ -282,7 +282,7 @@
     .line 83
     .line 84
     .line 85
-    sget p0, Lgkb;->d6:I
+    sget p0, Lw7e;->X5:I
 
     .line 86
     .line 87
@@ -314,25 +314,25 @@
     .line 3
     .line 4
     .line 5
-    iget-object v1, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
 
     .line 6
     .line 7
-    const v2, 0x7f08020e
+    const v2, 0x7f080211
 
     .line 8
     .line 9
     .line 10
-    invoke-virtual {v1, v2}, Ltha;->setBackButtonImage(I)V
+    invoke-virtual {v1, v2}, Lgia;->setBackButtonImage(I)V
 
     .line 11
     .line 12
     .line 13
-    iget-object v1, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
 
     .line 14
     .line 15
-    const v2, 0x7f0fe7c1
+    const v2, 0x7f0fe758
 
     .line 16
     .line 17
@@ -340,7 +340,7 @@
     const/4 v3, 0x0
 
     .line 19
-    invoke-static {v2, v3}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v3}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 20
     .line 21
@@ -348,12 +348,12 @@
     move-result-object v2
 
     .line 23
-    invoke-virtual {v1, v2}, Ltha;->setTitle(Ljava/lang/CharSequence;)V
+    invoke-virtual {v1, v2}, Lgia;->setTitle(Ljava/lang/CharSequence;)V
 
     .line 24
     .line 25
     .line 26
-    iget-object v1, p0, Lorg/telegram/ui/ActionBar/e;->parentLayout:Ljh5;
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/e;->parentLayout:Lrj5;
 
     .line 27
     .line 28
@@ -365,7 +365,7 @@
 
     .line 31
     .line 32
-    iget-boolean v1, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->U0:Z
+    iget-boolean v1, v1, Lorg/telegram/ui/ActionBar/ActionBarLayout;->X0:Z
 
     .line 33
     .line 34
@@ -373,44 +373,44 @@
 
     .line 35
     .line 36
-    iget-object v1, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
 
     .line 37
     .line 38
-    const v2, 0x7f08020f
+    const v2, 0x7f080212
 
     .line 39
     .line 40
     .line 41
-    invoke-virtual {v1, v2}, Ltha;->setBackButtonImage(I)V
+    invoke-virtual {v1, v2}, Lgia;->setBackButtonImage(I)V
 
     .line 42
     .line 43
     .line 44
     :cond_0
-    iget-object v1, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
 
     .line 45
     .line 46
-    new-instance v2, Llo5;
+    new-instance v2, Lgr5;
 
     .line 47
     .line 48
-    invoke-direct {v2, p0, v0}, Llo5;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v2, p0, v0}, Lgr5;-><init>(Ljava/lang/Object;B)V
 
     .line 49
     .line 50
     .line 51
-    invoke-virtual {v1, v2}, Ltha;->setActionBarMenuOnItemClick(Lb6;)V
+    invoke-virtual {v1, v2}, Lgia;->setActionBarMenuOnItemClick(La6;)V
 
     .line 52
     .line 53
     .line 54
-    iget-object v1, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
 
     .line 55
     .line 56
-    invoke-virtual {v1}, Ltha;->D()Lzha;
+    invoke-virtual {v1}, Lgia;->F()Lmia;
 
     .line 57
     .line 58
@@ -418,7 +418,7 @@
     move-result-object v1
 
     .line 60
-    const v2, 0x7f080703
+    const v2, 0x7f08070a
 
     .line 61
     .line 62
@@ -426,7 +426,7 @@
     const/4 v4, 0x0
 
     .line 64
-    invoke-virtual {v1, v4, v2}, Lzha;->a(II)Laia;
+    invoke-virtual {v1, v4, v2}, Lmia;->a(II)Lnia;
 
     .line 65
     .line 66
@@ -434,12 +434,12 @@
     move-result-object v1
 
     .line 68
-    invoke-virtual {v1}, Laia;->N()Lr7;
+    invoke-virtual {v1}, Lnia;->N()Lp7;
 
     .line 69
     .line 70
     .line 71
-    new-instance v2, Lq20;
+    new-instance v2, Lp30;
 
     .line 72
     .line 73
@@ -447,21 +447,21 @@
 
     .line 74
     .line 75
-    invoke-direct {v2, p0, v5}, Lq20;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v2, p0, v5}, Lp30;-><init>(Ljava/lang/Object;B)V
 
     .line 76
     .line 77
     .line 78
-    iput-object v2, v1, Laia;->E0:Ln7;
+    iput-object v2, v1, Lnia;->H0:Ll7;
 
     .line 79
     .line 80
-    const v2, 0x7f0fdae5
+    const v2, 0x7f0fda76
 
     .line 81
     .line 82
     .line 83
-    invoke-static {v2, v3}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v3}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 84
     .line 85
@@ -469,34 +469,34 @@
     move-result-object v2
 
     .line 87
-    invoke-virtual {v1, v2}, Laia;->setSearchFieldHint(Ljava/lang/CharSequence;)V
+    invoke-virtual {v1, v2}, Lnia;->setSearchFieldHint(Ljava/lang/CharSequence;)V
 
     .line 88
     .line 89
     .line 90
-    new-instance v1, Lrv5;
+    new-instance v1, Ley5;
 
     .line 91
     .line 92
-    invoke-direct {v1, p0, p1, v4, v4}, Lrv5;-><init>(Lorg/telegram/ui/ActionBar/e;Landroid/content/Context;ZB)V
+    invoke-direct {v1, p0, p1, v4, v4}, Ley5;-><init>(Lorg/telegram/ui/ActionBar/e;Landroid/content/Context;ZB)V
 
     .line 93
     .line 94
     .line 95
-    iput-object v1, p0, Lorg/telegram/ui/LanguageSelectActivity;->a:Lrv5;
+    iput-object v1, p0, Lorg/telegram/ui/LanguageSelectActivity;->a:Ley5;
 
     .line 96
     .line 97
-    new-instance v1, Lrv5;
+    new-instance v1, Ley5;
 
     .line 98
     .line 99
-    invoke-direct {v1, p0, p1, v0, v4}, Lrv5;-><init>(Lorg/telegram/ui/ActionBar/e;Landroid/content/Context;ZB)V
+    invoke-direct {v1, p0, p1, v0, v4}, Ley5;-><init>(Lorg/telegram/ui/ActionBar/e;Landroid/content/Context;ZB)V
 
     .line 100
     .line 101
     .line 102
-    iput-object v1, p0, Lorg/telegram/ui/LanguageSelectActivity;->c:Lrv5;
+    iput-object v1, p0, Lorg/telegram/ui/LanguageSelectActivity;->c:Ley5;
 
     .line 103
     .line 104
@@ -513,25 +513,25 @@
 
     .line 110
     .line 111
-    new-instance v2, Lky3;
+    new-instance v2, Loz3;
 
     .line 112
     .line 113
-    invoke-direct {v2, p1, v3}, Lky3;-><init>(Landroid/content/Context;Lckb;)V
+    invoke-direct {v2, p1, v3}, Loz3;-><init>(Landroid/content/Context;Ls7e;)V
 
     .line 114
     .line 115
     .line 116
-    iput-object v2, p0, Lorg/telegram/ui/LanguageSelectActivity;->d:Lky3;
+    iput-object v2, p0, Lorg/telegram/ui/LanguageSelectActivity;->d:Loz3;
 
     .line 117
     .line 118
-    const v5, 0x7f0fe406
+    const v5, 0x7f0fe398
 
     .line 119
     .line 120
     .line 121
-    invoke-static {v5, v3}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v5, v3}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 122
     .line 123
@@ -539,114 +539,114 @@
     move-result-object v5
 
     .line 125
-    invoke-virtual {v2, v5}, Lky3;->setText(Ljava/lang/String;)V
+    invoke-virtual {v2, v5}, Loz3;->setText(Ljava/lang/String;)V
 
     .line 126
     .line 127
     .line 128
-    iget-object v2, p0, Lorg/telegram/ui/LanguageSelectActivity;->d:Lky3;
+    iget-object v2, p0, Lorg/telegram/ui/LanguageSelectActivity;->d:Loz3;
 
     .line 129
     .line 130
-    invoke-virtual {v2}, Lky3;->c()V
+    invoke-virtual {v2}, Loz3;->c()V
 
     .line 131
     .line 132
     .line 133
-    iget-object v2, p0, Lorg/telegram/ui/LanguageSelectActivity;->d:Lky3;
+    iget-object v2, p0, Lorg/telegram/ui/LanguageSelectActivity;->d:Loz3;
 
     .line 134
     .line 135
-    invoke-virtual {v2, v0}, Lky3;->setShowAtCenter(Z)V
+    invoke-virtual {v2, v0}, Loz3;->setShowAtCenter(Z)V
 
     .line 136
     .line 137
     .line 138
-    new-instance v2, Lh49;
+    new-instance v2, Lo59;
 
     .line 139
     .line 140
-    invoke-direct {v2, p1, v3}, Lh49;-><init>(Landroid/content/Context;Lckb;)V
+    invoke-direct {v2, p1, v3}, Lo59;-><init>(Landroid/content/Context;Ls7e;)V
 
     .line 141
     .line 142
     .line 143
-    iput-object v2, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lh49;
+    iput-object v2, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lo59;
 
     .line 144
     .line 145
-    invoke-virtual {v2}, Lh49;->y1()V
+    invoke-virtual {v2}, Lo59;->z1()V
 
     .line 146
     .line 147
     .line 148
-    iget-object p1, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lh49;
+    iget-object p1, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lo59;
 
     .line 149
     .line 150
-    iget-object v2, p0, Lorg/telegram/ui/LanguageSelectActivity;->d:Lky3;
+    iget-object v2, p0, Lorg/telegram/ui/LanguageSelectActivity;->d:Loz3;
 
     .line 151
     .line 152
-    invoke-virtual {p1, v2}, Lh49;->setEmptyView(Landroid/view/View;)V
+    invoke-virtual {p1, v2}, Lo59;->setEmptyView(Landroid/view/View;)V
 
     .line 153
     .line 154
     .line 155
-    iget-object p1, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lh49;
+    iget-object p1, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lo59;
 
     .line 156
     .line 157
-    new-instance v2, Lc16;
+    new-instance v2, Ll36;
 
     .line 158
     .line 159
-    invoke-direct {v2, v0, v4}, Lc16;-><init>(IZ)V
+    invoke-direct {v2, v0, v4}, Ll36;-><init>(IZ)V
 
     .line 160
     .line 161
     .line 162
-    invoke-virtual {p1, v2}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Lu49;)V
+    invoke-virtual {p1, v2}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Lz59;)V
 
     .line 163
     .line 164
     .line 165
-    iget-object p1, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lh49;
+    iget-object p1, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lo59;
 
     .line 166
     .line 167
-    invoke-virtual {p1, v0}, Lh49;->setSectionsDrawBackground(Z)V
+    invoke-virtual {p1, v0}, Lo59;->setSectionsDrawBackground(Z)V
 
     .line 168
     .line 169
     .line 170
-    iget-object p1, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lh49;
+    iget-object p1, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lo59;
 
     .line 171
     .line 172
-    invoke-virtual {p1, v4}, Lh49;->setVerticalScrollBarEnabled(Z)V
+    invoke-virtual {p1, v4}, Lo59;->setVerticalScrollBarEnabled(Z)V
 
     .line 173
     .line 174
     .line 175
-    iget-object p1, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lh49;
+    iget-object p1, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lo59;
 
     .line 176
     .line 177
-    iget-object v0, p0, Lorg/telegram/ui/LanguageSelectActivity;->a:Lrv5;
+    iget-object v0, p0, Lorg/telegram/ui/LanguageSelectActivity;->a:Ley5;
 
     .line 178
     .line 179
-    invoke-virtual {p1, v0}, Lh49;->setAdapter(Lm49;)V
+    invoke-virtual {p1, v0}, Lo59;->setAdapter(Ls59;)V
 
     .line 180
     .line 181
     .line 182
-    new-instance p1, Lqv5;
+    new-instance p1, Ldy5;
 
     .line 183
     .line 184
-    invoke-direct {p1, p0}, Lqv5;-><init>(Lorg/telegram/ui/LanguageSelectActivity;)V
+    invoke-direct {p1, p0}, Ldy5;-><init>(Lorg/telegram/ui/LanguageSelectActivity;)V
 
     .line 185
     .line 186
@@ -655,34 +655,34 @@
 
     .line 188
     .line 189
-    invoke-virtual {p1, v2, v3}, Lr49;->n(J)V
+    invoke-virtual {p1, v2, v3}, Lx59;->n(J)V
 
     .line 190
     .line 191
     .line 192
-    iput-boolean v4, p1, Lp73;->C:Z
+    iput-boolean v4, p1, Lg83;->C:Z
 
     .line 193
     .line 194
-    sget-object v0, Ld03;->h:Ld03;
+    sget-object v0, Lb03;->h:Lb03;
 
     .line 195
     .line 196
-    invoke-virtual {p1, v0}, Lr49;->o(Landroid/view/animation/Interpolator;)V
+    invoke-virtual {p1, v0}, Lx59;->o(Landroid/view/animation/Interpolator;)V
 
     .line 197
     .line 198
     .line 199
-    iget-object v0, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lh49;
+    iget-object v0, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lo59;
 
     .line 200
     .line 201
-    invoke-virtual {v0, p1}, Lh49;->setItemAnimator(Lr49;)V
+    invoke-virtual {v0, p1}, Lo59;->setItemAnimator(Lx59;)V
 
     .line 202
     .line 203
     .line 204
-    iget-object p1, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lh49;
+    iget-object p1, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lo59;
 
     .line 205
     .line 206
@@ -693,7 +693,7 @@
     const/4 v2, -0x1
 
     .line 209
-    invoke-static {v0, v2}, Lame;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static {v0, v2}, Lzch;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 210
     .line 211
@@ -706,11 +706,11 @@
     .line 214
     .line 215
     .line 216
-    iget-object p1, p0, Lorg/telegram/ui/LanguageSelectActivity;->d:Lky3;
+    iget-object p1, p0, Lorg/telegram/ui/LanguageSelectActivity;->d:Loz3;
 
     .line 217
     .line 218
-    invoke-static {v0, v2}, Lame;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static {v0, v2}, Lzch;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 219
     .line 220
@@ -723,68 +723,68 @@
     .line 223
     .line 224
     .line 225
-    iget-object p1, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lh49;
+    iget-object p1, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lo59;
 
     .line 226
     .line 227
-    new-instance v0, Lbd4;
+    new-instance v0, Lbe4;
 
     .line 228
     .line 229
-    const/16 v1, 0x8
+    const/16 v1, 0xa
 
     .line 230
     .line 231
-    invoke-direct {v0, p0, v1}, Lbd4;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, v1}, Lbe4;-><init>(Ljava/lang/Object;B)V
 
     .line 232
     .line 233
     .line 234
-    invoke-virtual {p1, v0}, Lh49;->setOnItemClickListener(Lv39;)V
+    invoke-virtual {p1, v0}, Lo59;->setOnItemClickListener(Lc59;)V
 
     .line 235
     .line 236
     .line 237
-    iget-object p1, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lh49;
+    iget-object p1, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lo59;
 
     .line 238
     .line 239
-    new-instance v0, Lyw4;
+    new-instance v0, Lfx4;
 
     .line 240
     .line 241
-    const/16 v1, 0x13
+    const/16 v1, 0x17
 
     .line 242
     .line 243
-    invoke-direct {v0, p0, v1}, Lyw4;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, v1}, Lfx4;-><init>(Ljava/lang/Object;B)V
 
     .line 244
     .line 245
     .line 246
-    invoke-virtual {p1, v0}, Lh49;->setOnItemLongClickListener(Lx39;)V
+    invoke-virtual {p1, v0}, Lo59;->setOnItemLongClickListener(Le59;)V
 
     .line 247
     .line 248
     .line 249
-    iget-object p1, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lh49;
+    iget-object p1, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lo59;
 
     .line 250
     .line 251
-    new-instance v0, Lyl2;
+    new-instance v0, Lul2;
 
     .line 252
     .line 253
-    const/16 v1, 0x17
+    const/16 v1, 0x1a
 
     .line 254
     .line 255
-    invoke-direct {v0, p0, v1}, Lyl2;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, v1}, Lul2;-><init>(Ljava/lang/Object;B)V
 
     .line 256
     .line 257
     .line 258
-    invoke-virtual {p1, v0}, Lh49;->setOnScrollListener(Lz49;)V
+    invoke-virtual {p1, v0}, Lo59;->setOnScrollListener(Le69;)V
 
     .line 259
     .line 260
@@ -800,7 +800,7 @@
     .locals 0
 
     .line 1
-    sget p2, Lzk7;->D4:I
+    sget p2, Lxm7;->H4:I
 
     .line 2
     .line 3
@@ -808,7 +808,7 @@
 
     .line 4
     .line 5
-    iget-object p1, p0, Lorg/telegram/ui/LanguageSelectActivity;->a:Lrv5;
+    iget-object p1, p0, Lorg/telegram/ui/LanguageSelectActivity;->a:Ley5;
 
     .line 6
     .line 7
@@ -816,24 +816,24 @@
 
     .line 8
     .line 9
-    invoke-virtual {p0}, Lorg/telegram/ui/LanguageSelectActivity;->e0()V
+    invoke-virtual {p0}, Lorg/telegram/ui/LanguageSelectActivity;->m0()V
 
     .line 10
     .line 11
     .line 12
-    new-instance p1, Lnv5;
+    new-instance p1, Lay5;
 
     .line 13
     .line 14
     const/4 p2, 0x1
 
     .line 15
-    invoke-direct {p1, p0, p2}, Lnv5;-><init>(Lorg/telegram/ui/LanguageSelectActivity;B)V
+    invoke-direct {p1, p0, p2}, Lay5;-><init>(Lorg/telegram/ui/LanguageSelectActivity;B)V
 
     .line 16
     .line 17
     .line 18
-    invoke-static {p1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p1}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 19
     .line 20
@@ -842,11 +842,143 @@
     return-void
 .end method
 
-.method public final e0()V
+.method public final getListViewForSimpleGlass()Lo59;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lo59;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final getThemeDescriptions()Ljava/util/ArrayList;
+    .locals 10
+
+    .line 1
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance v1, Lb9e;
+
+    .line 7
+    .line 8
+    iget-object v2, p0, Lorg/telegram/ui/LanguageSelectActivity;->d:Loz3;
+
+    .line 9
+    .line 10
+    const/4 v7, 0x0
+
+    .line 11
+    sget v8, Lw7e;->W6:I
+
+    .line 12
+    .line 13
+    const/4 v3, 0x4
+
+    .line 14
+    const/4 v4, 0x0
+
+    .line 15
+    const/4 v5, 0x0
+
+    .line 16
+    const/4 v6, 0x0
+
+    .line 17
+    invoke-direct/range {v1 .. v8}, Lb9e;-><init>(Landroid/view/View;I[Ljava/lang/Class;Landroid/graphics/Paint;[Landroid/graphics/drawable/Drawable;La9e;I)V
+
+    .line 18
+    .line 19
+    .line 20
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 21
+    .line 22
+    .line 23
+    new-instance v2, Lb9e;
+
+    .line 24
+    .line 25
+    iget-object v3, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lo59;
+
+    .line 26
+    .line 27
+    const/4 p0, 0x1
+
+    .line 28
+    new-array v5, p0, [Ljava/lang/Class;
+
+    .line 29
+    .line 30
+    const-class p0, Ltx5;
+
+    .line 31
+    .line 32
+    const/4 v1, 0x0
+
+    .line 33
+    aput-object p0, v5, v1
+
+    .line 34
+    .line 35
+    const-string p0, "checkImage"
+
+    .line 36
+    .line 37
+    filled-new-array {p0}, [Ljava/lang/String;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object v6
+
+    .line 41
+    const/4 v8, 0x0
+
+    .line 42
+    sget v9, Lw7e;->vi:I
+
+    .line 43
+    .line 44
+    const/4 v4, 0x0
+
+    .line 45
+    invoke-direct/range {v2 .. v9}, Lb9e;-><init>(Landroid/view/View;I[Ljava/lang/Class;[Ljava/lang/String;[Landroid/graphics/drawable/Drawable;La9e;I)V
+
+    .line 46
+    .line 47
+    .line 48
+    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 49
+    .line 50
+    .line 51
+    return-object v0
+.end method
+
+.method public final isSupportEdgeToEdge()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x1
+
+    .line 2
+    return p0
+.end method
+
+.method public final m0()V
     .locals 7
 
     .line 1
-    invoke-static {}, Ls76;->D0()Ls76;
+    invoke-static {}, Lx96;->D0()Lx96;
 
     .line 2
     .line 3
@@ -854,18 +986,18 @@
     move-result-object v0
 
     .line 5
-    iget-object v0, v0, Ls76;->B:Lq76;
+    iget-object v0, v0, Lx96;->B:Lv96;
 
     .line 6
     .line 7
-    new-instance v1, Lov5;
+    new-instance v1, Lby5;
 
     .line 8
     .line 9
     const/4 v2, 0x0
 
     .line 10
-    invoke-direct {v1, v0, v2}, Lov5;-><init>(Lq76;B)V
+    invoke-direct {v1, v0, v2}, Lby5;-><init>(Lv96;B)V
 
     .line 11
     .line 12
@@ -887,7 +1019,7 @@
 
     .line 21
     .line 22
-    invoke-static {}, Ls76;->D0()Ls76;
+    invoke-static {}, Lx96;->D0()Lx96;
 
     .line 23
     .line 24
@@ -895,7 +1027,7 @@
     move-result-object v3
 
     .line 26
-    iget-object v3, v3, Ls76;->K:Ljava/util/ArrayList;
+    iget-object v3, v3, Lx96;->K:Ljava/util/ArrayList;
 
     .line 27
     .line 28
@@ -908,7 +1040,7 @@
 
     .line 32
     .line 33
-    invoke-static {}, Ls76;->D0()Ls76;
+    invoke-static {}, Lx96;->D0()Lx96;
 
     .line 34
     .line 35
@@ -916,7 +1048,7 @@
     move-result-object v0
 
     .line 37
-    iget-object v0, v0, Ls76;->J:Ljava/util/ArrayList;
+    iget-object v0, v0, Lx96;->J:Ljava/util/ArrayList;
 
     .line 38
     .line 39
@@ -941,11 +1073,11 @@
     move-result-object v4
 
     .line 49
-    check-cast v4, Lq76;
+    check-cast v4, Lv96;
 
     .line 50
     .line 51
-    iget v5, v4, Lq76;->k:I
+    iget v5, v4, Lv96;->k:I
 
     .line 52
     .line 53
@@ -1010,11 +1142,11 @@
     return-void
 .end method
 
-.method public final f0()Z
+.method public final n0()Z
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getMessagesController()Ld97;
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getMessagesController()Lra7;
 
     .line 2
     .line 3
@@ -1022,11 +1154,11 @@
     move-result-object p0
 
     .line 5
-    iget-object p0, p0, Ld97;->l4:Ld1c;
+    iget-object p0, p0, Lra7;->o4:Lape;
 
     .line 6
     .line 7
-    invoke-virtual {p0}, Ld1c;->u()Z
+    invoke-virtual {p0}, Lape;->v()Z
 
     .line 8
     .line 9
@@ -1037,11 +1169,11 @@
     return p0
 .end method
 
-.method public final g0()Z
+.method public final o0()Z
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getMessagesController()Ld97;
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getMessagesController()Lra7;
 
     .line 2
     .line 3
@@ -1049,11 +1181,11 @@
     move-result-object p0
 
     .line 5
-    iget-object p0, p0, Ld97;->l4:Ld1c;
+    iget-object p0, p0, Lra7;->o4:Lape;
 
     .line 6
     .line 7
-    invoke-virtual {p0}, Ld1c;->s()Z
+    invoke-virtual {p0}, Lape;->t()Z
 
     .line 8
     .line 9
@@ -1064,145 +1196,286 @@
     return p0
 .end method
 
-.method public final getListViewForSimpleGlass()Lh49;
-    .locals 0
+.method public final onBecomeFullyVisible()V
+    .locals 7
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lh49;
+    invoke-super {p0}, Lorg/telegram/ui/ActionBar/e;->onBecomeFullyVisible()V
 
     .line 2
     .line 3
-    return-object p0
-.end method
-
-.method public final getThemeDescriptions()Ljava/util/ArrayList;
-    .locals 10
-
-    .line 1
-    new-instance v0, Ljava/util/ArrayList;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
-
     .line 4
+    invoke-static {}, Lx96;->D0()Lx96;
+
     .line 5
     .line 6
-    new-instance v1, Lglb;
-
     .line 7
+    move-result-object v0
+
     .line 8
-    iget-object v2, p0, Lorg/telegram/ui/LanguageSelectActivity;->d:Lky3;
+    iget v1, p0, Lorg/telegram/ui/ActionBar/e;->currentAccount:I
 
     .line 9
     .line 10
-    const/4 v7, 0x0
+    new-instance v2, Lay5;
 
     .line 11
-    sget v8, Lgkb;->c7:I
-
     .line 12
+    const/4 v3, 0x0
+
     .line 13
-    const/4 v3, 0x4
+    invoke-direct {v2, p0, v3}, Lay5;-><init>(Lorg/telegram/ui/LanguageSelectActivity;B)V
 
     .line 14
-    const/4 v4, 0x0
-
     .line 15
-    const/4 v5, 0x0
-
     .line 16
-    const/4 v6, 0x0
+    invoke-static {}, Lx96;->j0()Ljava/lang/String;
 
     .line 17
-    invoke-direct/range {v1 .. v8}, Lglb;-><init>(Landroid/view/View;I[Ljava/lang/Class;Landroid/graphics/Paint;[Landroid/graphics/drawable/Drawable;Lflb;I)V
-
     .line 18
     .line 19
+    move-result-object p0
+
     .line 20
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-static {v1}, Lra7;->w1(I)Lra7;
 
     .line 21
     .line 22
     .line 23
-    new-instance v2, Lglb;
+    move-result-object v4
 
     .line 24
+    iget-object v4, v4, Lra7;->r4:Lks;
+
     .line 25
-    iget-object v3, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lh49;
-
     .line 26
-    .line 27
-    const/4 p0, 0x1
+    iget-object v4, v4, Lks;->K1:Ltp2;
 
+    .line 27
     .line 28
-    new-array v5, p0, [Ljava/lang/Class;
+    invoke-virtual {v4}, Ltp2;->f()I
 
     .line 29
     .line 30
-    const-class p0, Lgv5;
-
     .line 31
+    move-result v4
+
     .line 32
-    const/4 v1, 0x0
+    if-lez v4, :cond_0
 
     .line 33
-    aput-object p0, v5, v1
-
     .line 34
-    .line 35
-    const-string p0, "checkImage"
+    invoke-static {}, Lra7;->g1()Landroid/content/SharedPreferences;
 
+    .line 35
     .line 36
     .line 37
-    filled-new-array {p0}, [Ljava/lang/String;
+    move-result-object v4
 
     .line 38
+    new-instance v5, Ljava/lang/StringBuilder;
+
     .line 39
     .line 40
-    move-result-object v6
+    const-string v6, "langpack_patched"
 
     .line 41
-    const/4 v8, 0x0
-
     .line 42
-    sget v9, Lgkb;->Bi:I
+    invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 43
     .line 44
-    const/4 v4, 0x0
-
     .line 45
-    invoke-direct/range {v2 .. v9}, Lglb;-><init>(Landroid/view/View;I[Ljava/lang/Class;[Ljava/lang/String;[Landroid/graphics/drawable/Drawable;Lflb;I)V
+    invoke-virtual {v5, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 46
     .line 47
     .line 48
-    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 49
     .line 50
     .line 51
-    return-object v0
+    move-result-object v5
+
+    .line 52
+    invoke-interface {v4, v5, v3}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+
+    .line 53
+    .line 54
+    .line 55
+    move-result v4
+
+    .line 56
+    if-nez v4, :cond_0
+
+    .line 57
+    .line 58
+    iget-boolean v4, v0, Lx96;->Q:Z
+
+    .line 59
+    .line 60
+    if-nez v4, :cond_0
+
+    .line 61
+    .line 62
+    const/4 v4, 0x1
+
+    .line 63
+    iput-boolean v4, v0, Lx96;->Q:Z
+
+    .line 64
+    .line 65
+    new-instance v5, Lo96;
+
+    .line 66
+    .line 67
+    invoke-direct {v5, v0, p0, v2, v3}, Lo96;-><init>(Lx96;Ljava/lang/String;Lay5;B)V
+
+    .line 68
+    .line 69
+    .line 70
+    const/4 p0, 0x0
+
+    .line 71
+    invoke-virtual {v0, v1, p0, v4, v5}, Lx96;->Z0(ILjava/lang/String;ZLo96;)V
+
+    .line 72
+    .line 73
+    .line 74
+    :cond_0
+    return-void
 .end method
 
-.method public final h0()V
+.method public final onFragmentCreate()Z
+    .locals 3
+
+    .line 1
+    invoke-virtual {p0}, Lorg/telegram/ui/LanguageSelectActivity;->m0()V
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-static {}, Lx96;->D0()Lx96;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object v0
+
+    .line 8
+    iget v1, p0, Lorg/telegram/ui/ActionBar/e;->currentAccount:I
+
+    .line 9
+    .line 10
+    const/4 v2, 0x0
+
+    .line 11
+    invoke-virtual {v0, v1, v2}, Lx96;->V0(IZ)V
+
+    .line 12
+    .line 13
+    .line 14
+    invoke-static {}, Lxm7;->e()Lxm7;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object v0
+
+    .line 18
+    sget v1, Lxm7;->H4:I
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, p0, v1}, Lxm7;->b(Ltm7;I)V
+
+    .line 21
+    .line 22
+    .line 23
+    invoke-super {p0}, Lorg/telegram/ui/ActionBar/e;->onFragmentCreate()Z
+
+    .line 24
+    .line 25
+    .line 26
+    move-result p0
+
+    .line 27
+    return p0
+.end method
+
+.method public final onFragmentDestroy()V
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
+    invoke-super {p0}, Lorg/telegram/ui/ActionBar/e;->onFragmentDestroy()V
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-static {}, Lxm7;->e()Lxm7;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object v0
+
+    .line 8
+    sget v1, Lxm7;->H4:I
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, p0, v1}, Lxm7;->n(Ltm7;I)V
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+.end method
+
+.method public final onResume()V
+    .locals 0
+
+    .line 1
+    invoke-super {p0}, Lorg/telegram/ui/ActionBar/e;->onResume()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lorg/telegram/ui/LanguageSelectActivity;->a:Ley5;
+
+    .line 5
+    .line 6
+    if-eqz p0, :cond_0
+
+    .line 7
+    .line 8
+    invoke-virtual {p0}, Ls59;->f()V
+
+    .line 9
+    .line 10
+    .line 11
+    :cond_0
+    return-void
+.end method
+
+.method public final p0()V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
 
     .line 2
     .line 3
     const/4 v1, 0x1
 
     .line 4
-    invoke-virtual {v0, v1}, Ltha;->w(Z)V
+    invoke-virtual {v0, v1}, Lgia;->y(Z)V
 
     .line 5
     .line 6
     .line 7
-    invoke-virtual {p0}, Lorg/telegram/ui/LanguageSelectActivity;->n0()V
+    invoke-virtual {p0}, Lorg/telegram/ui/LanguageSelectActivity;->v0()V
 
     .line 8
     .line 9
@@ -1210,12 +1483,12 @@
     return-void
 .end method
 
-.method public final i0(ILandroid/view/View;)V
+.method public final q0(ILandroid/view/View;)V
     .locals 12
 
     .line 1
     :try_start_0
-    instance-of v0, p2, Lehb;
+    instance-of v0, p2, Lt4e;
 
     .line 2
     .line 3
@@ -1232,7 +1505,7 @@
 
     .line 7
     .line 8
-    invoke-virtual {p0}, Lorg/telegram/ui/LanguageSelectActivity;->g0()Z
+    invoke-virtual {p0}, Lorg/telegram/ui/LanguageSelectActivity;->o0()Z
 
     .line 9
     .line 10
@@ -1244,7 +1517,7 @@
 
     .line 13
     .line 14
-    invoke-virtual {p0}, Lorg/telegram/ui/LanguageSelectActivity;->f0()Z
+    invoke-virtual {p0}, Lorg/telegram/ui/LanguageSelectActivity;->n0()Z
 
     .line 15
     .line 16
@@ -1273,7 +1546,7 @@
 
     .line 24
     .line 25
-    sget v5, Lzk7;->E1:I
+    sget v5, Lxm7;->E1:I
 
     .line 26
     .line 27
@@ -1282,7 +1555,7 @@
     .line 28
     .line 29
     :try_start_1
-    invoke-virtual {p0}, Lorg/telegram/ui/LanguageSelectActivity;->g0()Z
+    invoke-virtual {p0}, Lorg/telegram/ui/LanguageSelectActivity;->o0()Z
 
     .line 30
     .line 31
@@ -1293,7 +1566,7 @@
     xor-int/2addr p1, v3
 
     .line 34
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getMessagesController()Ld97;
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getMessagesController()Lra7;
 
     .line 35
     .line 36
@@ -1301,15 +1574,15 @@
     move-result-object v4
 
     .line 38
-    iget-object v4, v4, Ld97;->l4:Ld1c;
+    iget-object v4, v4, Lra7;->o4:Lape;
 
     .line 39
     .line 40
-    iget-object v6, v4, Ld1c;->n:Ld97;
+    iget-object v6, v4, Lape;->n:Lra7;
 
     .line 41
     .line 42
-    iget-object v6, v6, Ld97;->a4:Landroid/content/SharedPreferences;
+    iget-object v6, v6, Lra7;->d4:Landroid/content/SharedPreferences;
 
     .line 43
     .line 44
@@ -1333,7 +1606,7 @@
     move-result-object v8
 
     .line 54
-    iput-object v8, v4, Ld1c;->s:Ljava/lang/Boolean;
+    iput-object v8, v4, Lape;->s:Ljava/lang/Boolean;
 
     .line 55
     .line 56
@@ -1350,11 +1623,11 @@
     .line 61
     .line 62
     .line 63
-    check-cast p2, Lehb;
+    check-cast p2, Lt4e;
 
     .line 64
     .line 65
-    invoke-virtual {p2, p1}, Lehb;->setChecked(Z)V
+    invoke-virtual {p2, p1}, Lt4e;->setChecked(Z)V
 
     .line 66
     .line 67
@@ -1363,7 +1636,7 @@
 
     .line 69
     .line 70
-    invoke-static {p1}, Lzk7;->f(I)Lzk7;
+    invoke-static {p1}, Lxm7;->f(I)Lxm7;
 
     .line 71
     .line 72
@@ -1375,7 +1648,7 @@
 
     .line 75
     .line 76
-    invoke-virtual {p1, v5, p2}, Lzk7;->k(I[Ljava/lang/Object;)V
+    invoke-virtual {p1, v5, p2}, Lxm7;->k(I[Ljava/lang/Object;)V
 
     .line 77
     .line 78
@@ -1392,7 +1665,7 @@
 
     .line 83
     .line 84
-    invoke-virtual {p0}, Lorg/telegram/ui/LanguageSelectActivity;->f0()Z
+    invoke-virtual {p0}, Lorg/telegram/ui/LanguageSelectActivity;->n0()Z
 
     .line 85
     .line 86
@@ -1408,7 +1681,7 @@
 
     .line 91
     .line 92
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getUserConfig()Le7c;
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getUserConfig()Lsue;
 
     .line 93
     .line 94
@@ -1416,7 +1689,7 @@
     move-result-object p1
 
     .line 96
-    invoke-virtual {p1}, Le7c;->p()Z
+    invoke-virtual {p1}, Lsue;->p()Z
 
     .line 97
     .line 98
@@ -1428,7 +1701,7 @@
 
     .line 101
     .line 102
-    new-instance p1, Lqi8;
+    new-instance p1, Ljk8;
 
     .line 103
     .line 104
@@ -1436,7 +1709,7 @@
 
     .line 105
     .line 106
-    invoke-direct {p1, p0, p2, v2}, Lqi8;-><init>(Lorg/telegram/ui/ActionBar/e;IZ)V
+    invoke-direct {p1, p0, p2, v2}, Ljk8;-><init>(Lorg/telegram/ui/ActionBar/e;IZ)V
 
     .line 107
     .line 108
@@ -1450,7 +1723,7 @@
 
     .line 113
     :cond_2
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getMessagesController()Ld97;
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getMessagesController()Lra7;
 
     .line 114
     .line 115
@@ -1458,15 +1731,15 @@
     move-result-object p1
 
     .line 117
-    iget-object p1, p1, Ld97;->l4:Ld1c;
+    iget-object p1, p1, Lra7;->o4:Lape;
 
     .line 118
     .line 119
-    iget-object v6, p1, Ld1c;->n:Ld97;
+    iget-object v6, p1, Lape;->n:Lra7;
 
     .line 120
     .line 121
-    iget-object v6, v6, Ld97;->a4:Landroid/content/SharedPreferences;
+    iget-object v6, v6, Lra7;->d4:Landroid/content/SharedPreferences;
 
     .line 122
     .line 123
@@ -1490,7 +1763,7 @@
     move-result-object v8
 
     .line 133
-    iput-object v8, p1, Ld1c;->r:Ljava/lang/Boolean;
+    iput-object v8, p1, Lape;->r:Ljava/lang/Boolean;
 
     .line 134
     .line 135
@@ -1511,7 +1784,7 @@
 
     .line 143
     .line 144
-    invoke-static {p1}, Lzk7;->f(I)Lzk7;
+    invoke-static {p1}, Lxm7;->f(I)Lxm7;
 
     .line 145
     .line 146
@@ -1523,23 +1796,23 @@
 
     .line 149
     .line 150
-    invoke-virtual {p1, v5, v6}, Lzk7;->k(I[Ljava/lang/Object;)V
+    invoke-virtual {p1, v5, v6}, Lxm7;->k(I[Ljava/lang/Object;)V
 
     .line 151
     .line 152
     .line 153
-    check-cast p2, Lehb;
+    check-cast p2, Lt4e;
 
     .line 154
     .line 155
-    invoke-virtual {p2, v4}, Lehb;->setChecked(Z)V
+    invoke-virtual {p2, v4}, Lt4e;->setChecked(Z)V
 
     .line 156
     .line 157
     .line 158
     :cond_3
     :goto_1
-    invoke-virtual {p0}, Lorg/telegram/ui/LanguageSelectActivity;->g0()Z
+    invoke-virtual {p0}, Lorg/telegram/ui/LanguageSelectActivity;->o0()Z
 
     .line 159
     .line 160
@@ -1551,7 +1824,7 @@
 
     .line 163
     .line 164
-    invoke-virtual {p0}, Lorg/telegram/ui/LanguageSelectActivity;->f0()Z
+    invoke-virtual {p0}, Lorg/telegram/ui/LanguageSelectActivity;->n0()Z
 
     .line 165
     .line 166
@@ -1592,7 +1865,7 @@
     .line 181
     :cond_5
     :goto_3
-    iget-object v0, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lh49;
+    iget-object v0, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lo59;
 
     .line 182
     .line 183
@@ -1608,7 +1881,7 @@
 
     .line 188
     .line 189
-    iget-object v0, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lh49;
+    iget-object v0, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lo59;
 
     .line 190
     .line 191
@@ -1620,7 +1893,7 @@
     move-result-object v0
 
     .line 195
-    iget-object v4, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lh49;
+    iget-object v4, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lo59;
 
     .line 196
     .line 197
@@ -1629,7 +1902,7 @@
     .line 198
     .line 199
     .line 200
-    invoke-static {v0}, Landroidx/recyclerview/widget/RecyclerView;->S(Landroid/view/View;)I
+    invoke-static {v0}, Landroidx/recyclerview/widget/RecyclerView;->U(Landroid/view/View;)I
 
     .line 201
     .line 202
@@ -1641,7 +1914,7 @@
 
     .line 205
     .line 206
-    instance-of v4, v0, Lehb;
+    instance-of v4, v0, Lt4e;
 
     .line 207
     .line 208
@@ -1649,7 +1922,7 @@
 
     .line 209
     .line 210
-    check-cast v0, Lehb;
+    check-cast v0, Lt4e;
 
     .line 211
     .line 212
@@ -1669,13 +1942,13 @@
 
     .line 217
     .line 218
-    invoke-virtual {v1, p1}, Lehb;->setDivider(Z)V
+    invoke-virtual {v1, p1}, Lt4e;->setDivider(Z)V
 
     .line 219
     .line 220
     .line 221
     :cond_8
-    iget-object p0, p0, Lorg/telegram/ui/LanguageSelectActivity;->a:Lrv5;
+    iget-object p0, p0, Lorg/telegram/ui/LanguageSelectActivity;->a:Ley5;
 
     .line 222
     .line 223
@@ -1686,7 +1959,7 @@
 
     .line 225
     .line 226
-    invoke-virtual {p0, p2}, Lm49;->i(I)V
+    invoke-virtual {p0, p2}, Ls59;->i(I)V
 
     .line 227
     .line 228
@@ -1695,7 +1968,7 @@
 
     .line 230
     :cond_9
-    invoke-virtual {p0, p2}, Lm49;->s(I)V
+    invoke-virtual {p0, p2}, Ls59;->s(I)V
 
     .line 231
     .line 232
@@ -1704,7 +1977,7 @@
 
     .line 234
     :cond_a
-    instance-of v0, p2, Lyib;
+    instance-of v0, p2, Ln6e;
 
     .line 235
     .line 236
@@ -1712,11 +1985,11 @@
 
     .line 237
     .line 238
-    new-instance p1, Lfb9;
+    new-instance p1, Lec9;
 
     .line 239
     .line 240
-    invoke-direct {p1}, Lfb9;-><init>()V
+    invoke-direct {p1}, Lec9;-><init>()V
 
     .line 241
     .line 242
@@ -1742,7 +2015,7 @@
 
     .line 252
     .line 253
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/e;->parentLayout:Ljh5;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/e;->parentLayout:Lrj5;
 
     .line 254
     .line 255
@@ -1750,7 +2023,7 @@
 
     .line 256
     .line 257
-    instance-of p2, p2, Ldib;
+    instance-of p2, p2, Ls5e;
 
     .line 258
     .line 259
@@ -1758,11 +2031,11 @@
 
     .line 260
     .line 261
-    iget-object p2, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lh49;
+    iget-object p2, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lo59;
 
     .line 262
     .line 263
-    invoke-virtual {p2}, Landroidx/recyclerview/widget/RecyclerView;->getAdapter()Lm49;
+    invoke-virtual {p2}, Landroidx/recyclerview/widget/RecyclerView;->getAdapter()Ls59;
 
     .line 264
     .line 265
@@ -1770,7 +2043,7 @@
     move-result-object p2
 
     .line 267
-    iget-object v0, p0, Lorg/telegram/ui/LanguageSelectActivity;->c:Lrv5;
+    iget-object v0, p0, Lorg/telegram/ui/LanguageSelectActivity;->c:Ley5;
 
     .line 268
     .line 269
@@ -1817,7 +2090,7 @@
     move-result-object p1
 
     .line 287
-    check-cast p1, Lq76;
+    check-cast p1, Lv96;
 
     .line 288
     .line 289
@@ -1873,7 +2146,7 @@
     move-result-object p1
 
     .line 314
-    check-cast p1, Lq76;
+    check-cast p1, Lv96;
 
     .line 315
     .line 316
@@ -1928,7 +2201,7 @@
     move-result-object p1
 
     .line 339
-    check-cast p1, Lq76;
+    check-cast p1, Lv96;
 
     .line 340
     .line 341
@@ -1940,7 +2213,7 @@
 
     .line 343
     .line 344
-    invoke-static {}, Ls76;->D0()Ls76;
+    invoke-static {}, Lx96;->D0()Lx96;
 
     .line 345
     .line 346
@@ -1948,7 +2221,7 @@
     move-result-object p1
 
     .line 348
-    iget-object p1, p1, Ls76;->B:Lq76;
+    iget-object p1, p1, Lx96;->B:Lv96;
 
     .line 349
     .line 350
@@ -1967,7 +2240,7 @@
 
     .line 355
     :goto_6
-    new-instance v0, Lsd;
+    new-instance v0, Lve;
 
     .line 356
     .line 357
@@ -1982,7 +2255,7 @@
     const/4 v6, 0x3
 
     .line 362
-    invoke-direct {v0, v6, v1, v4}, Lsd;-><init>(ILckb;Landroid/content/Context;)V
+    invoke-direct {v0, v6, v1, v4}, Lve;-><init>(ILs7e;Landroid/content/Context;)V
 
     .line 363
     .line 364
@@ -1995,13 +2268,13 @@
 
     .line 368
     .line 369
-    invoke-virtual {v0, v6, v7}, Lsd;->t(J)V
+    invoke-virtual {v0, v6, v7}, Lve;->r(J)V
 
     .line 370
     .line 371
     .line 372
     :cond_12
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getMessagesController()Ld97;
+    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getMessagesController()Lra7;
 
     .line 373
     .line 374
@@ -2009,11 +2282,11 @@
     move-result-object v4
 
     .line 376
-    iget-object v4, v4, Ld97;->l4:Ld1c;
+    iget-object v4, v4, Lra7;->o4:Lape;
 
     .line 377
     .line 378
-    iget-object v6, v4, Ld1c;->c:Ljava/util/HashMap;
+    iget-object v6, v4, Lape;->c:Ljava/util/HashMap;
 
     .line 379
     .line 380
@@ -2022,7 +2295,7 @@
     .line 381
     .line 382
     .line 383
-    iget-object v4, v4, Ld1c;->e:Ljava/util/HashMap;
+    iget-object v4, v4, Lape;->e:Ljava/util/HashMap;
 
     .line 384
     .line 385
@@ -2031,7 +2304,7 @@
     .line 386
     .line 387
     .line 388
-    invoke-static {}, Ls76;->D0()Ls76;
+    invoke-static {}, Lx96;->D0()Lx96;
 
     .line 389
     .line 390
@@ -2043,15 +2316,15 @@
 
     .line 393
     .line 394
-    new-instance v11, Li67;
+    new-instance v11, Lp77;
 
     .line 395
     .line 396
-    const/16 v6, 0x19
+    const/16 v6, 0x1a
 
     .line 397
     .line 398
-    invoke-direct {v11, p0, v0, p2, v6}, Li67;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZB)V
+    invoke-direct {v11, p0, v0, p2, v6}, Lp77;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZB)V
 
     .line 399
     .line 400
@@ -2068,7 +2341,7 @@
     const/4 v9, 0x1
 
     .line 405
-    invoke-virtual/range {v4 .. v11}, Ls76;->c(Lq76;ZZZZILi67;)I
+    invoke-virtual/range {v4 .. v11}, Lx96;->c(Lv96;ZZZZILp77;)I
 
     .line 406
     .line 407
@@ -2080,30 +2353,30 @@
 
     .line 410
     .line 411
-    new-instance v4, Lhx0;
+    new-instance v4, Lyx0;
 
     .line 412
     .line 413
-    invoke-direct {v4, p2, v3}, Lhx0;-><init>(IB)V
+    invoke-direct {v4, p2, v3}, Lyx0;-><init>(IB)V
 
     .line 414
     .line 415
     .line 416
-    invoke-virtual {v0, v4}, Lsd;->setOnCancelListener(Landroid/content/DialogInterface$OnCancelListener;)V
+    invoke-virtual {v0, v4}, Lve;->setOnCancelListener(Landroid/content/DialogInterface$OnCancelListener;)V
 
     .line 417
     .line 418
     .line 419
     :cond_13
-    iget-object p2, v5, Lq76;->f:Ljava/lang/String;
+    iget-object p2, v5, Lv96;->f:Ljava/lang/String;
 
     .line 420
     .line 421
-    iget-object p1, p1, Lq76;->f:Ljava/lang/String;
+    iget-object p1, p1, Lv96;->f:Ljava/lang/String;
 
     .line 422
     .line 423
-    invoke-static {}, Lfb9;->c0()Ljava/util/HashSet;
+    invoke-static {}, Lec9;->j0()Ljava/util/HashSet;
 
     .line 424
     .line 425
@@ -2144,11 +2417,11 @@
 
     .line 443
     .line 444
-    new-instance v0, Lpv5;
+    new-instance v0, Lcy5;
 
     .line 445
     .line 446
-    invoke-direct {v0, p1, v2}, Lpv5;-><init>(Ljava/lang/String;B)V
+    invoke-direct {v0, p1, v2}, Lcy5;-><init>(Ljava/lang/String;B)V
 
     .line 447
     .line 448
@@ -2189,7 +2462,7 @@
 
     .line 466
     .line 467
-    invoke-static {v3, p1}, Lfb9;->f0(Ljava/util/HashSet;Ljava/lang/Boolean;)V
+    invoke-static {v3, p1}, Lec9;->n0(Ljava/util/HashSet;Ljava/lang/Boolean;)V
 
     .line 468
     .line 469
@@ -2198,7 +2471,7 @@
 
     .line 471
     .line 472
-    invoke-static {p1}, Ld97;->s1(I)Ld97;
+    invoke-static {p1}, Lra7;->w1(I)Lra7;
 
     .line 473
     .line 474
@@ -2206,11 +2479,11 @@
     move-result-object p1
 
     .line 476
-    iget-object p1, p1, Ld97;->l4:Ld1c;
+    iget-object p1, p1, Lra7;->o4:Lape;
 
     .line 477
     .line 478
-    invoke-virtual {p1}, Ld1c;->g()V
+    invoke-virtual {p1}, Lape;->g()V
 
     .line 479
     .line 480
@@ -2219,7 +2492,7 @@
 
     .line 482
     .line 483
-    invoke-static {p0}, Ld97;->s1(I)Ld97;
+    invoke-static {p0}, Lra7;->w1(I)Lra7;
 
     .line 484
     .line 485
@@ -2227,16 +2500,16 @@
     move-result-object p0
 
     .line 487
-    iget-object p0, p0, Ld97;->l4:Ld1c;
+    iget-object p0, p0, Lra7;->o4:Lape;
 
     .line 488
     .line 489
-    invoke-virtual {p0}, Ld1c;->i()V
+    invoke-virtual {p0}, Lape;->i()V
 
     .line 490
     .line 491
     .line 492
-    sput-object v1, Ld1c;->Q:Ljava/util/LinkedHashSet;
+    sput-object v1, Lape;->U:Ljava/util/LinkedHashSet;
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
 
@@ -2253,7 +2526,7 @@
     move-object p0, v0
 
     .line 497
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 498
     .line 499
@@ -2261,21 +2534,11 @@
     return-void
 .end method
 
-.method public final isSupportEdgeToEdge()Z
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x1
-
-    .line 2
-    return p0
-.end method
-
-.method public final j0(Lq76;)V
+.method public final r0(Lv96;)V
     .locals 5
 
     .line 1
-    invoke-static {}, Ls76;->D0()Ls76;
+    invoke-static {}, Lx96;->D0()Lx96;
 
     .line 2
     .line 3
@@ -2287,7 +2550,7 @@
 
     .line 6
     .line 7
-    iget-object v2, p1, Lq76;->d:Ljava/lang/String;
+    iget-object v2, p1, Lv96;->d:Ljava/lang/String;
 
     .line 8
     .line 9
@@ -2295,7 +2558,7 @@
 
     .line 10
     .line 11
-    invoke-virtual {p1}, Lq76;->i()Z
+    invoke-virtual {p1}, Lv96;->i()Z
 
     .line 12
     .line 13
@@ -2307,7 +2570,7 @@
 
     .line 16
     .line 17
-    iget v2, p1, Lq76;->k:I
+    iget v2, p1, Lv96;->k:I
 
     .line 18
     .line 19
@@ -2321,7 +2584,7 @@
     .line 23
     .line 24
     :cond_0
-    iget-object v2, v0, Ls76;->B:Lq76;
+    iget-object v2, v0, Lx96;->B:Lv96;
 
     .line 25
     .line 26
@@ -2329,7 +2592,7 @@
 
     .line 27
     .line 28
-    iget-object v2, v0, Ls76;->z:Ljava/util/Locale;
+    iget-object v2, v0, Lx96;->z:Ljava/util/Locale;
 
     .line 29
     .line 30
@@ -2345,7 +2608,7 @@
 
     .line 35
     .line 36
-    iget-object v2, v0, Ls76;->z:Ljava/util/Locale;
+    iget-object v2, v0, Lx96;->z:Ljava/util/Locale;
 
     .line 37
     .line 38
@@ -2357,7 +2620,7 @@
     move-result-object v2
 
     .line 42
-    invoke-virtual {v0, v2}, Ls76;->F0(Ljava/lang/String;)Lq76;
+    invoke-virtual {v0, v2}, Lx96;->F0(Ljava/lang/String;)Lv96;
 
     .line 43
     .line 44
@@ -2377,11 +2640,11 @@
 
     .line 49
     .line 50
-    iget-object v2, v0, Ls76;->z:Ljava/util/Locale;
+    iget-object v2, v0, Lx96;->z:Ljava/util/Locale;
 
     .line 51
     .line 52
-    invoke-static {v2}, Ls76;->H0(Ljava/util/Locale;)Ljava/lang/String;
+    invoke-static {v2}, Lx96;->H0(Ljava/util/Locale;)Ljava/lang/String;
 
     .line 53
     .line 54
@@ -2389,7 +2652,7 @@
     move-result-object v2
 
     .line 56
-    invoke-virtual {v0, v2}, Ls76;->F0(Ljava/lang/String;)Lq76;
+    invoke-virtual {v0, v2}, Lx96;->F0(Ljava/lang/String;)Lv96;
 
     .line 57
     .line 58
@@ -2406,7 +2669,7 @@
 
     .line 63
     .line 64
-    invoke-virtual {v0, v2}, Ls76;->F0(Ljava/lang/String;)Lq76;
+    invoke-virtual {v0, v2}, Lx96;->F0(Ljava/lang/String;)Lv96;
 
     .line 65
     .line 66
@@ -2421,13 +2684,13 @@
     const/4 v4, 0x0
 
     .line 70
-    invoke-virtual {v0, v2, v3, v4, v1}, Ls76;->d(Lq76;ZZI)V
+    invoke-virtual {v0, v2, v3, v4, v1}, Lx96;->d(Lv96;ZZI)V
 
     .line 71
     .line 72
     .line 73
     :cond_4
-    iget-object v1, v0, Ls76;->K:Ljava/util/ArrayList;
+    iget-object v1, v0, Lx96;->K:Ljava/util/ArrayList;
 
     .line 74
     .line 75
@@ -2436,7 +2699,7 @@
     .line 76
     .line 77
     .line 78
-    iget-object v1, v0, Ls76;->L:Ljava/util/ArrayList;
+    iget-object v1, v0, Lx96;->L:Ljava/util/ArrayList;
 
     .line 79
     .line 80
@@ -2445,11 +2708,11 @@
     .line 81
     .line 82
     .line 83
-    iget-object v1, v0, Ls76;->M:Ljava/util/HashMap;
+    iget-object v1, v0, Lx96;->M:Ljava/util/HashMap;
 
     .line 84
     .line 85
-    invoke-virtual {p1}, Lq76;->b()Ljava/lang/String;
+    invoke-virtual {p1}, Lv96;->b()Ljava/lang/String;
 
     .line 86
     .line 87
@@ -2462,7 +2725,7 @@
     .line 90
     .line 91
     .line 92
-    iget-object v1, v0, Ls76;->O:Ljava/util/ArrayList;
+    iget-object v1, v0, Lx96;->O:Ljava/util/ArrayList;
 
     .line 93
     .line 94
@@ -2471,7 +2734,7 @@
     .line 95
     .line 96
     .line 97
-    iget-object v1, v0, Ls76;->J:Ljava/util/ArrayList;
+    iget-object v1, v0, Lx96;->J:Ljava/util/ArrayList;
 
     .line 98
     .line 99
@@ -2480,11 +2743,11 @@
     .line 100
     .line 101
     .line 102
-    iget-object v1, v0, Ls76;->N:Ljava/util/HashMap;
+    iget-object v1, v0, Lx96;->N:Ljava/util/HashMap;
 
     .line 103
     .line 104
-    invoke-virtual {p1}, Lq76;->b()Ljava/lang/String;
+    invoke-virtual {p1}, Lv96;->b()Ljava/lang/String;
 
     .line 105
     .line 106
@@ -2501,7 +2764,7 @@
 
     .line 112
     .line 113
-    iget-object v2, p1, Lq76;->d:Ljava/lang/String;
+    iget-object v2, p1, Lv96;->d:Ljava/lang/String;
 
     .line 114
     .line 115
@@ -2515,12 +2778,12 @@
     .line 119
     .line 120
     .line 121
-    invoke-virtual {v0}, Ls76;->a1()V
+    invoke-virtual {v0}, Lx96;->a1()V
 
     .line 122
     .line 123
     .line 124
-    invoke-virtual {p0}, Lorg/telegram/ui/LanguageSelectActivity;->e0()V
+    invoke-virtual {p0}, Lorg/telegram/ui/LanguageSelectActivity;->m0()V
 
     .line 125
     .line 126
@@ -2539,7 +2802,7 @@
     .line 133
     .line 134
     :cond_5
-    iget-object p1, p0, Lorg/telegram/ui/LanguageSelectActivity;->a:Lrv5;
+    iget-object p1, p0, Lorg/telegram/ui/LanguageSelectActivity;->a:Ley5;
 
     .line 135
     .line 136
@@ -2547,13 +2810,13 @@
 
     .line 137
     .line 138
-    invoke-virtual {p1}, Lm49;->f()V
+    invoke-virtual {p1}, Ls59;->f()V
 
     .line 139
     .line 140
     .line 141
     :cond_6
-    iget-object p0, p0, Lorg/telegram/ui/LanguageSelectActivity;->c:Lrv5;
+    iget-object p0, p0, Lorg/telegram/ui/LanguageSelectActivity;->c:Ley5;
 
     .line 142
     .line 143
@@ -2561,7 +2824,7 @@
 
     .line 144
     .line 145
-    invoke-virtual {p0}, Lm49;->f()V
+    invoke-virtual {p0}, Ls59;->f()V
 
     .line 146
     .line 147
@@ -2570,7 +2833,7 @@
     return-void
 .end method
 
-.method public final k0(ILandroid/view/View;)Z
+.method public final s0(ILandroid/view/View;)Z
     .locals 7
 
     .line 1
@@ -2593,7 +2856,7 @@
 
     .line 8
     .line 9
-    iget-object v1, p0, Lorg/telegram/ui/ActionBar/e;->parentLayout:Ljh5;
+    iget-object v1, p0, Lorg/telegram/ui/ActionBar/e;->parentLayout:Lrj5;
 
     .line 10
     .line 11
@@ -2601,7 +2864,7 @@
 
     .line 12
     .line 13
-    instance-of p2, p2, Ldib;
+    instance-of p2, p2, Ls5e;
 
     .line 14
     .line 15
@@ -2609,11 +2872,11 @@
 
     .line 16
     .line 17
-    iget-object p2, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lh49;
+    iget-object p2, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lo59;
 
     .line 18
     .line 19
-    invoke-virtual {p2}, Landroidx/recyclerview/widget/RecyclerView;->getAdapter()Lm49;
+    invoke-virtual {p2}, Landroidx/recyclerview/widget/RecyclerView;->getAdapter()Ls59;
 
     .line 20
     .line 21
@@ -2621,7 +2884,7 @@
     move-result-object p2
 
     .line 23
-    iget-object v1, p0, Lorg/telegram/ui/LanguageSelectActivity;->c:Lrv5;
+    iget-object v1, p0, Lorg/telegram/ui/LanguageSelectActivity;->c:Ley5;
 
     .line 24
     .line 25
@@ -2668,7 +2931,7 @@
     move-result-object p1
 
     .line 43
-    check-cast p1, Lq76;
+    check-cast p1, Lv96;
 
     .line 44
     .line 45
@@ -2724,7 +2987,7 @@
     move-result-object p1
 
     .line 70
-    check-cast p1, Lq76;
+    check-cast p1, Lv96;
 
     .line 71
     .line 72
@@ -2779,7 +3042,7 @@
     move-result-object p1
 
     .line 95
-    check-cast p1, Lq76;
+    check-cast p1, Lv96;
 
     .line 96
     .line 97
@@ -2788,7 +3051,7 @@
 
     .line 98
     .line 99
-    iget-object p2, p1, Lq76;->d:Ljava/lang/String;
+    iget-object p2, p1, Lv96;->d:Ljava/lang/String;
 
     .line 100
     .line 101
@@ -2796,7 +3059,7 @@
 
     .line 102
     .line 103
-    invoke-virtual {p1}, Lq76;->i()Z
+    invoke-virtual {p1}, Lv96;->i()Z
 
     .line 104
     .line 105
@@ -2808,7 +3071,7 @@
 
     .line 108
     .line 109
-    iget p2, p1, Lq76;->k:I
+    iget p2, p1, Lv96;->k:I
 
     .line 110
     .line 111
@@ -2839,11 +3102,11 @@
     .line 123
     .line 124
     .line 125
-    iget-object v1, p2, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;->a:Lsd;
+    iget-object v1, p2, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;->a:Lve;
 
     .line 126
     .line 127
-    const v3, 0x7f0ff241
+    const v3, 0x7f0ff21e
 
     .line 128
     .line 129
@@ -2851,7 +3114,7 @@
     const/4 v4, 0x0
 
     .line 131
-    invoke-static {v3, v4}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v3, v4}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 132
     .line 133
@@ -2859,7 +3122,7 @@
     move-result-object v3
 
     .line 135
-    iput-object v3, v1, Lsd;->S:Ljava/lang/CharSequence;
+    iput-object v3, v1, Lve;->V:Ljava/lang/CharSequence;
 
     .line 136
     .line 137
@@ -2867,7 +3130,7 @@
 
     .line 138
     .line 139
-    iget-object v5, p1, Lq76;->a:Ljava/lang/String;
+    iget-object v5, p1, Lv96;->a:Ljava/lang/String;
 
     .line 140
     .line 141
@@ -2879,12 +3142,12 @@
 
     .line 144
     .line 145
-    const v2, 0x7f0ff242
+    const v2, 0x7f0ff21f
 
     .line 146
     .line 147
     .line 148
-    invoke-static {v3, v4, v2, v6}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v4, v2, v6}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 149
     .line 150
@@ -2892,7 +3155,7 @@
     move-result-object v2
 
     .line 152
-    invoke-static {v2}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v2}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     .line 153
     .line 154
@@ -2900,16 +3163,16 @@
     move-result-object v2
 
     .line 156
-    iput-object v2, v1, Lsd;->U:Ljava/lang/CharSequence;
+    iput-object v2, v1, Lve;->X:Ljava/lang/CharSequence;
 
     .line 157
     .line 158
-    const v2, 0x7f0ff284
+    const v2, 0x7f0ff261
 
     .line 159
     .line 160
     .line 161
-    invoke-static {v2, v4}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v4}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 162
     .line 163
@@ -2917,30 +3180,30 @@
     move-result-object v2
 
     .line 165
-    new-instance v3, Ly54;
+    new-instance v3, Lvu3;
 
     .line 166
     .line 167
-    const/16 v5, 0x9
+    const/16 v5, 0xd
 
     .line 168
     .line 169
-    invoke-direct {v3, p0, p1, v5}, Ly54;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v3, p0, p1, v5}, Lvu3;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 170
     .line 171
     .line 172
-    invoke-virtual {p2, v2, v3}, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;->j(Ljava/lang/CharSequence;Lpd;)V
+    invoke-virtual {p2, v2, v3}, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;->j(Ljava/lang/CharSequence;Lne;)V
 
     .line 173
     .line 174
     .line 175
-    const p1, 0x7f0ff673
+    const p1, 0x7f0ff654
 
     .line 176
     .line 177
     .line 178
-    invoke-static {p1, v4}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v4}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 179
     .line 180
@@ -2948,7 +3211,7 @@
     move-result-object p1
 
     .line 182
-    invoke-virtual {p2, p1, v4}, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;->g(Ljava/lang/String;Lpd;)V
+    invoke-virtual {p2, p1, v4}, Lorg/telegram/ui/ActionBar/AlertDialog$Builder;->g(Ljava/lang/String;Lne;)V
 
     .line 183
     .line 184
@@ -2961,7 +3224,7 @@
     const/4 p0, -0x1
 
     .line 189
-    invoke-virtual {v1, p0}, Lsd;->f(I)Landroid/view/View;
+    invoke-virtual {v1, p0}, Lve;->d(I)Landroid/view/View;
 
     .line 190
     .line 191
@@ -2977,11 +3240,11 @@
 
     .line 196
     .line 197
-    sget p1, Lgkb;->q7:I
+    sget p1, Lw7e;->k7:I
 
     .line 198
     .line 199
-    invoke-static {p0, p1, v4}, Lelb;->W(Landroid/widget/TextView;ILckb;)V
+    invoke-static {p0, p1, v4}, Lz8e;->W(Landroid/widget/TextView;ILs7e;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -3000,7 +3263,7 @@
     move-exception p0
 
     .line 205
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 206
     .line 207
@@ -3008,7 +3271,7 @@
     return v0
 .end method
 
-.method public final synthetic l0()V
+.method public final synthetic t0()V
     .locals 1
 
     .line 1
@@ -3020,7 +3283,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0}, Lorg/telegram/ui/LanguageSelectActivity;->n0()V
+    invoke-virtual {p0}, Lorg/telegram/ui/LanguageSelectActivity;->v0()V
 
     .line 6
     .line 7
@@ -3029,7 +3292,7 @@
     return-void
 .end method
 
-.method public final m0(Ljava/lang/String;)V
+.method public final u0(Ljava/lang/String;)V
     .locals 3
 
     .line 1
@@ -3044,7 +3307,7 @@
 
     .line 5
     .line 6
-    iget-object p1, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lh49;
+    iget-object p1, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lo59;
 
     .line 7
     .line 8
@@ -3052,7 +3315,7 @@
 
     .line 9
     .line 10
-    iget-object p1, p0, Lorg/telegram/ui/LanguageSelectActivity;->d:Lky3;
+    iget-object p1, p0, Lorg/telegram/ui/LanguageSelectActivity;->d:Loz3;
 
     .line 11
     .line 12
@@ -3065,15 +3328,15 @@
     .line 15
     .line 16
     .line 17
-    iget-object p1, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lh49;
+    iget-object p1, p0, Lorg/telegram/ui/LanguageSelectActivity;->b:Lo59;
 
     .line 18
     .line 19
-    iget-object p0, p0, Lorg/telegram/ui/LanguageSelectActivity;->a:Lrv5;
+    iget-object p0, p0, Lorg/telegram/ui/LanguageSelectActivity;->a:Ley5;
 
     .line 20
     .line 21
-    invoke-virtual {p1, p0}, Lh49;->setAdapter(Lm49;)V
+    invoke-virtual {p1, p0}, Lo59;->setAdapter(Ls59;)V
 
     .line 22
     .line 23
@@ -3083,24 +3346,24 @@
 
     .line 25
     :cond_1
-    sget-object v0, Lorg/telegram/messenger/Utilities;->g:Lhk3;
+    sget-object v0, Lorg/telegram/messenger/Utilities;->g:Lwl3;
 
     .line 26
     .line 27
-    new-instance v1, Lgd5;
+    new-instance v1, Lg55;
 
     .line 28
     .line 29
-    const/16 v2, 0x11
+    const/16 v2, 0x1c
 
     .line 30
     .line 31
-    invoke-direct {v1, p0, p1, v2}, Lgd5;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v1, p0, p1, v2}, Lg55;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 32
     .line 33
     .line 34
-    invoke-virtual {v0, v1}, Lhk3;->b(Ljava/lang/Runnable;)V
+    invoke-virtual {v0, v1}, Lwl3;->b(Ljava/lang/Runnable;)V
 
     .line 35
     .line 36
@@ -3108,11 +3371,21 @@
     return-void
 .end method
 
-.method public final n0()V
+.method public final useSimpleActionBar()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x1
+
+    .line 2
+    return p0
+.end method
+
+.method public final v0()V
     .locals 8
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
 
     .line 2
     .line 3
@@ -3120,7 +3393,7 @@
 
     .line 4
     .line 5
-    const v0, 0x7f0fe7c1
+    const v0, 0x7f0fe758
 
     .line 6
     .line 7
@@ -3128,7 +3401,7 @@
     const/4 v1, 0x0
 
     .line 9
-    invoke-static {v0, v1}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 10
     .line 11
@@ -3136,11 +3409,11 @@
     move-result-object v3
 
     .line 13
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
 
     .line 14
     .line 15
-    invoke-virtual {v0}, Ltha;->getTitle()Ljava/lang/String;
+    invoke-virtual {v0}, Lgia;->getTitle()Ljava/lang/String;
 
     .line 16
     .line 17
@@ -3160,15 +3433,15 @@
 
     .line 24
     .line 25
-    iget-object v0, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Ltha;
+    iget-object v0, p0, Lorg/telegram/ui/ActionBar/e;->simpleActionBar:Lgia;
 
     .line 26
     .line 27
-    sget-object v7, Ld03;->h:Ld03;
+    sget-object v7, Lb03;->h:Lb03;
 
     .line 28
     .line 29
-    invoke-virtual {v0}, Ltha;->M()Z
+    invoke-virtual {v0}, Lgia;->O()Z
 
     .line 30
     .line 31
@@ -3180,7 +3453,7 @@
 
     .line 34
     .line 35
-    invoke-virtual {v0, v3}, Ltha;->setTitle(Ljava/lang/CharSequence;)V
+    invoke-virtual {v0, v3}, Lgia;->setTitle(Ljava/lang/CharSequence;)V
 
     .line 36
     .line 37
@@ -3189,7 +3462,7 @@
 
     .line 39
     :cond_0
-    iget-object v2, v0, Ltha;->c:Lsha;
+    iget-object v2, v0, Lgia;->c:Lfia;
 
     .line 40
     .line 41
@@ -3200,14 +3473,14 @@
 
     .line 43
     .line 44
-    invoke-virtual/range {v2 .. v7}, Lsha;->e(Ljava/lang/CharSequence;ZJLd03;)V
+    invoke-virtual/range {v2 .. v7}, Lfia;->f(Ljava/lang/CharSequence;ZJLb03;)V
 
     .line 45
     .line 46
     .line 47
     :cond_1
     :goto_0
-    iget-object p0, p0, Lorg/telegram/ui/LanguageSelectActivity;->a:Lrv5;
+    iget-object p0, p0, Lorg/telegram/ui/LanguageSelectActivity;->a:Ley5;
 
     .line 48
     .line 49
@@ -3218,7 +3491,7 @@
     const/4 v0, 0x0
 
     .line 52
-    invoke-virtual {p0}, Lrv5;->b()I
+    invoke-virtual {p0}, Ley5;->b()I
 
     .line 53
     .line 54
@@ -3226,284 +3499,11 @@
     move-result v1
 
     .line 56
-    invoke-virtual {p0, v0, v1}, Lm49;->m(II)V
+    invoke-virtual {p0, v0, v1}, Ls59;->m(II)V
 
     .line 57
     .line 58
     .line 59
     :cond_2
     return-void
-.end method
-
-.method public final onBecomeFullyVisible()V
-    .locals 7
-
-    .line 1
-    invoke-super {p0}, Lorg/telegram/ui/ActionBar/e;->onBecomeFullyVisible()V
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-static {}, Ls76;->D0()Ls76;
-
-    .line 5
-    .line 6
-    .line 7
-    move-result-object v0
-
-    .line 8
-    iget v1, p0, Lorg/telegram/ui/ActionBar/e;->currentAccount:I
-
-    .line 9
-    .line 10
-    new-instance v2, Lnv5;
-
-    .line 11
-    .line 12
-    const/4 v3, 0x0
-
-    .line 13
-    invoke-direct {v2, p0, v3}, Lnv5;-><init>(Lorg/telegram/ui/LanguageSelectActivity;B)V
-
-    .line 14
-    .line 15
-    .line 16
-    invoke-static {}, Ls76;->j0()Ljava/lang/String;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object p0
-
-    .line 20
-    invoke-static {v1}, Ld97;->s1(I)Ld97;
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object v4
-
-    .line 24
-    iget-object v4, v4, Ld97;->n4:Lqr;
-
-    .line 25
-    .line 26
-    iget-object v4, v4, Lqr;->E1:Lnp2;
-
-    .line 27
-    .line 28
-    invoke-virtual {v4}, Lnp2;->f()I
-
-    .line 29
-    .line 30
-    .line 31
-    move-result v4
-
-    .line 32
-    if-lez v4, :cond_0
-
-    .line 33
-    .line 34
-    invoke-static {}, Ld97;->e1()Landroid/content/SharedPreferences;
-
-    .line 35
-    .line 36
-    .line 37
-    move-result-object v4
-
-    .line 38
-    new-instance v5, Ljava/lang/StringBuilder;
-
-    .line 39
-    .line 40
-    const-string v6, "langpack_patched"
-
-    .line 41
-    .line 42
-    invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 43
-    .line 44
-    .line 45
-    invoke-virtual {v5, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 46
-    .line 47
-    .line 48
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 49
-    .line 50
-    .line 51
-    move-result-object v5
-
-    .line 52
-    invoke-interface {v4, v5, v3}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
-
-    .line 53
-    .line 54
-    .line 55
-    move-result v4
-
-    .line 56
-    if-nez v4, :cond_0
-
-    .line 57
-    .line 58
-    iget-boolean v4, v0, Ls76;->Q:Z
-
-    .line 59
-    .line 60
-    if-nez v4, :cond_0
-
-    .line 61
-    .line 62
-    const/4 v4, 0x1
-
-    .line 63
-    iput-boolean v4, v0, Ls76;->Q:Z
-
-    .line 64
-    .line 65
-    new-instance v5, Lj76;
-
-    .line 66
-    .line 67
-    invoke-direct {v5, v0, p0, v2, v3}, Lj76;-><init>(Ls76;Ljava/lang/String;Lnv5;B)V
-
-    .line 68
-    .line 69
-    .line 70
-    const/4 p0, 0x0
-
-    .line 71
-    invoke-virtual {v0, v1, p0, v4, v5}, Ls76;->Z0(ILjava/lang/String;ZLj76;)V
-
-    .line 72
-    .line 73
-    .line 74
-    :cond_0
-    return-void
-.end method
-
-.method public final onFragmentCreate()Z
-    .locals 3
-
-    .line 1
-    invoke-virtual {p0}, Lorg/telegram/ui/LanguageSelectActivity;->e0()V
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-static {}, Ls76;->D0()Ls76;
-
-    .line 5
-    .line 6
-    .line 7
-    move-result-object v0
-
-    .line 8
-    iget v1, p0, Lorg/telegram/ui/ActionBar/e;->currentAccount:I
-
-    .line 9
-    .line 10
-    const/4 v2, 0x0
-
-    .line 11
-    invoke-virtual {v0, v1, v2}, Ls76;->V0(IZ)V
-
-    .line 12
-    .line 13
-    .line 14
-    invoke-static {}, Lzk7;->e()Lzk7;
-
-    .line 15
-    .line 16
-    .line 17
-    move-result-object v0
-
-    .line 18
-    sget v1, Lzk7;->D4:I
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, p0, v1}, Lzk7;->b(Lvk7;I)V
-
-    .line 21
-    .line 22
-    .line 23
-    invoke-super {p0}, Lorg/telegram/ui/ActionBar/e;->onFragmentCreate()Z
-
-    .line 24
-    .line 25
-    .line 26
-    move-result p0
-
-    .line 27
-    return p0
-.end method
-
-.method public final onFragmentDestroy()V
-    .locals 2
-
-    .line 1
-    invoke-super {p0}, Lorg/telegram/ui/ActionBar/e;->onFragmentDestroy()V
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-static {}, Lzk7;->e()Lzk7;
-
-    .line 5
-    .line 6
-    .line 7
-    move-result-object v0
-
-    .line 8
-    sget v1, Lzk7;->D4:I
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, p0, v1}, Lzk7;->n(Lvk7;I)V
-
-    .line 11
-    .line 12
-    .line 13
-    return-void
-.end method
-
-.method public final onResume()V
-    .locals 0
-
-    .line 1
-    invoke-super {p0}, Lorg/telegram/ui/ActionBar/e;->onResume()V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p0, p0, Lorg/telegram/ui/LanguageSelectActivity;->a:Lrv5;
-
-    .line 5
-    .line 6
-    if-eqz p0, :cond_0
-
-    .line 7
-    .line 8
-    invoke-virtual {p0}, Lm49;->f()V
-
-    .line 9
-    .line 10
-    .line 11
-    :cond_0
-    return-void
-.end method
-
-.method public final useSimpleActionBar()Z
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x1
-
-    .line 2
-    return p0
 .end method

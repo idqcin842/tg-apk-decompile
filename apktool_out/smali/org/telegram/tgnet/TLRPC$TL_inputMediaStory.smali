@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_inputMediaStory;
 .super Lorg/telegram/tgnet/TLRPC$InputMedia;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -21,7 +21,7 @@
 # instance fields
 .field public id:I
 
-.field public peer:Lorg/telegram/tgnet/TLRPC$InputPeer;
+.field public peer:Lgub;
 
 
 # direct methods
@@ -51,7 +51,7 @@
     move-result v0
 
     .line 5
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$InputPeer;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$InputPeer;
+    invoke-static {p1, v0, p2}, Lgub;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lgub;
 
     .line 6
     .line 7
@@ -59,7 +59,7 @@
     move-result-object v0
 
     .line 9
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaStory;->peer:Lorg/telegram/tgnet/TLRPC$InputPeer;
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaStory;->peer:Lgub;
 
     .line 10
     .line 11
@@ -92,7 +92,7 @@
     .line 5
     .line 6
     .line 7
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaStory;->peer:Lorg/telegram/tgnet/TLRPC$InputPeer;
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_inputMediaStory;->peer:Lgub;
 
     .line 8
     .line 9

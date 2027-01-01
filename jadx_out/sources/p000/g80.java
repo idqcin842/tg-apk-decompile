@@ -1,59 +1,43 @@
 package p000;
 
-import android.util.Base64;
-import java.util.Arrays;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class g80 {
 
     /* renamed from: a */
-    public final String f20752a;
+    public short f20592a;
 
     /* renamed from: b */
-    public final byte[] f20753b;
+    public short f20593b;
 
     /* renamed from: c */
-    public final ik8 f20754c;
+    public float f20594c;
 
-    public g80(String str, byte[] bArr, ik8 ik8Var) {
-        this.f20752a = str;
-        this.f20753b = bArr;
-        this.f20754c = ik8Var;
-    }
+    /* renamed from: d */
+    public long f20595d;
+
+    /* renamed from: e */
+    public long f20596e;
+
+    /* renamed from: f */
+    public long f20597f;
+
+    /* renamed from: g */
+    public float f20598g;
+
+    /* renamed from: h */
+    public int f20599h;
 
     /* renamed from: a */
-    public static ot6 m8439a() {
-        ot6 ot6Var = new ot6((byte) 6);
-        ot6Var.f55250d = ik8.f30263a;
-        return ot6Var;
-    }
-
-    public final boolean equals(Object obj) {
-        if (obj == this) {
-            return true;
+    public final float m7791a(long j) {
+        if (j < this.f20595d) {
+            return 0.0f;
         }
-        if (obj instanceof g80) {
-            g80 g80Var = (g80) obj;
-            if (this.f20752a.equals(g80Var.f20752a) && Arrays.equals(this.f20753b, g80Var.f20753b) && this.f20754c.equals(g80Var.f20754c)) {
-                return true;
-            }
+        long j2 = this.f20597f;
+        if (j2 < 0 || j < j2) {
+            return h66.m10101b((j - r0) / this.f20592a, 0.0f, 1.0f) * 0.5f;
         }
-        return false;
-    }
-
-    public final int hashCode() {
-        return ((((this.f20752a.hashCode() ^ 1000003) * 1000003) ^ Arrays.hashCode(this.f20753b)) * 1000003) ^ this.f20754c.hashCode();
-    }
-
-    public final String toString() {
-        byte[] bArr = this.f20753b;
-        String encodeToString = bArr == null ? "" : Base64.encodeToString(bArr, 2);
-        StringBuilder sb = new StringBuilder("TransportContext(");
-        sb.append(this.f20752a);
-        sb.append(", ");
-        sb.append(this.f20754c);
-        sb.append(", ");
-        return AbstractC1442pw.m22210m(sb, encodeToString, ")");
+        float f = this.f20598g;
+        return (h66.m10101b((j - j2) / this.f20599h, 0.0f, 1.0f) * f) + (1.0f - f);
     }
 }

@@ -1,140 +1,177 @@
-.class public final synthetic Ljw5;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lr87;
+.class public final enum Ljw5;
+.super Ljava/lang/Enum;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# instance fields
-.field public final synthetic a:Lorg/telegram/ui/LaunchActivity;
+# static fields
+.field public static final enum a:Ljw5;
 
-.field public final synthetic b:Ljava/lang/String;
+.field public static final enum b:Ljw5;
 
-.field public final synthetic c:Ljava/lang/String;
+.field public static final enum c:Ljw5;
 
-.field public final synthetic d:I
+.field public static final enum d:Ljw5;
 
-.field public final synthetic e:Lorg/telegram/tgnet/TLRPC$Chat;
-
-.field public final synthetic f:Lgf3;
-
-.field public final synthetic h:Lorg/telegram/tgnet/TLRPC$User;
-
-.field public final synthetic n:J
+.field public static final synthetic e:[Ljw5;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lorg/telegram/ui/LaunchActivity;Ljava/lang/String;Ljava/lang/String;ILorg/telegram/tgnet/TLRPC$Chat;Lgf3;Lorg/telegram/tgnet/TLRPC$User;J)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 9
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Ljw5;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Ljw5;->a:Lorg/telegram/ui/LaunchActivity;
-
-    .line 5
-    .line 6
-    iput-object p2, p0, Ljw5;->b:Ljava/lang/String;
-
-    .line 7
-    .line 8
-    iput-object p3, p0, Ljw5;->c:Ljava/lang/String;
-
-    .line 9
-    .line 10
-    iput p4, p0, Ljw5;->d:I
-
-    .line 11
-    .line 12
-    iput-object p5, p0, Ljw5;->e:Lorg/telegram/tgnet/TLRPC$Chat;
-
-    .line 13
-    .line 14
-    iput-object p6, p0, Ljw5;->f:Lgf3;
-
-    .line 15
-    .line 16
-    iput-object p7, p0, Ljw5;->h:Lorg/telegram/tgnet/TLRPC$User;
-
-    .line 17
-    .line 18
-    iput-wide p8, p0, Ljw5;->n:J
-
-    .line 19
-    .line 20
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a(ZLorg/telegram/tgnet/TLRPC$TL_chatAdminRights;Ljava/lang/String;)V
-    .locals 14
-
-    .line 1
-    sget-object v0, Lorg/telegram/ui/LaunchActivity;->A1:Ljava/lang/String;
-
-    .line 2
-    .line 3
-    new-instance v1, Lzw5;
+    const-string v1, "STATE_FULLY_HIDDEN"
 
     .line 4
     .line 5
-    iget-object v2, p0, Ljw5;->a:Lorg/telegram/ui/LaunchActivity;
+    const/4 v2, 0x0
 
     .line 6
-    .line 7
-    iget-object v3, p0, Ljw5;->b:Ljava/lang/String;
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 7
     .line 8
     .line 9
-    iget-object v6, p0, Ljw5;->c:Ljava/lang/String;
+    sput-object v0, Ljw5;->a:Ljw5;
 
     .line 10
     .line 11
-    iget v7, p0, Ljw5;->d:I
+    new-instance v1, Ljw5;
 
     .line 12
     .line 13
-    iget-object v8, p0, Ljw5;->e:Lorg/telegram/tgnet/TLRPC$Chat;
+    const-string v3, "STATE_ANIMATING_TO_FULLY_HIDDEN"
 
     .line 14
     .line 15
-    iget-object v9, p0, Ljw5;->f:Lgf3;
+    const/4 v4, 0x1
 
     .line 16
-    .line 17
-    iget-object v10, p0, Ljw5;->h:Lorg/telegram/tgnet/TLRPC$User;
+    invoke-direct {v1, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 17
     .line 18
     .line 19
-    iget-wide v11, p0, Ljw5;->n:J
+    sput-object v1, Ljw5;->b:Ljw5;
 
     .line 20
     .line 21
-    move v5, p1
+    new-instance v3, Ljw5;
 
     .line 22
-    move-object/from16 v4, p2
-
     .line 23
-    .line 24
-    move-object/from16 v13, p3
+    const-string v5, "STATE_ANIMATING_TO_FULLY_VISIBLE"
 
+    .line 24
     .line 25
+    const/4 v6, 0x2
+
     .line 26
-    invoke-direct/range {v1 .. v13}, Lzw5;-><init>(Lorg/telegram/ui/LaunchActivity;Ljava/lang/String;Lorg/telegram/tgnet/TLRPC$TL_chatAdminRights;ZLjava/lang/String;ILorg/telegram/tgnet/TLRPC$Chat;Lgf3;Lorg/telegram/tgnet/TLRPC$User;JLjava/lang/String;)V
+    invoke-direct {v3, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 27
     .line 28
     .line 29
-    invoke-static {v1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    sput-object v3, Ljw5;->c:Ljw5;
 
     .line 30
     .line 31
+    new-instance v5, Ljw5;
+
     .line 32
+    .line 33
+    const-string v7, "STATE_FULLY_VISIBLE"
+
+    .line 34
+    .line 35
+    const/4 v8, 0x3
+
+    .line 36
+    invoke-direct {v5, v7, v8}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 37
+    .line 38
+    .line 39
+    sput-object v5, Ljw5;->d:Ljw5;
+
+    .line 40
+    .line 41
+    const/4 v7, 0x4
+
+    .line 42
+    new-array v7, v7, [Ljw5;
+
+    .line 43
+    .line 44
+    aput-object v0, v7, v2
+
+    .line 45
+    .line 46
+    aput-object v1, v7, v4
+
+    .line 47
+    .line 48
+    aput-object v3, v7, v6
+
+    .line 49
+    .line 50
+    aput-object v5, v7, v8
+
+    .line 51
+    .line 52
+    sput-object v7, Ljw5;->e:[Ljw5;
+
+    .line 53
+    .line 54
     return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Ljw5;
+    .locals 1
+
+    .line 1
+    const-class v0, Ljw5;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Ljw5;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[Ljw5;
+    .locals 1
+
+    .line 1
+    sget-object v0, Ljw5;->e:[Ljw5;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, [Ljw5;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Ljw5;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

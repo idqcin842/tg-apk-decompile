@@ -1,21 +1,49 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class kqc {
+import android.graphics.Bitmap;
+import android.graphics.drawable.Drawable;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-    /* renamed from: a */
-    public final String f37543a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public abstract class kqc extends TLObject {
+    public long access_hash;
+    public boolean creator;
+    public boolean dark;
+    public TLRPC.Document document;
+    public int flags;
 
-    /* renamed from: b */
-    public final boolean f37544b;
+    /* renamed from: id */
+    public long f38429id;
+    public boolean isDefault;
+    public boolean pattern;
+    public lqc settings;
+    public String slug;
+    public Bitmap stripedThumb;
+    public Drawable thumbDrawable;
+    public String uploadingImage;
 
-    /* renamed from: c */
-    public final lqc f37545c;
-
-    public kqc(mqc mqcVar, String str, boolean z, lqc lqcVar) {
-        this.f37543a = str;
-        this.f37544b = z;
-        this.f37545c = new lqc(mqcVar, lqcVar, lqcVar.f40040a, true);
+    public static kqc TLdeserialize(InputSerializedData inputSerializedData, int i, boolean z) {
+        TLObject tL_wallPaperNoFile_layer128;
+        switch (i) {
+            case TLRPC.TL_wallPaperNoFile_layer128.constructor /* -1963717851 */:
+                tL_wallPaperNoFile_layer128 = new TLRPC.TL_wallPaperNoFile_layer128();
+                break;
+            case oqc.constructor /* -1539849235 */:
+                tL_wallPaperNoFile_layer128 = new oqc();
+                break;
+            case pqc.constructor /* -528465642 */:
+                tL_wallPaperNoFile_layer128 = new pqc();
+                break;
+            case TLRPC.TL_wallPaper_layer94.constructor /* -263220756 */:
+                tL_wallPaperNoFile_layer128 = new TLRPC.TL_wallPaper_layer94();
+                break;
+            default:
+                tL_wallPaperNoFile_layer128 = null;
+                break;
+        }
+        return (kqc) TLObject.TLdeserialize("WallPaper", tL_wallPaperNoFile_layer128, inputSerializedData, i, z);
     }
 }

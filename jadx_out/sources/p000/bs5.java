@@ -1,28 +1,40 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class bs5 extends fo4 implements vn4 {
+import android.content.Context;
 
-    /* renamed from: a */
-    public static final bs5 f6639a = new bs5(3, es5.class, "onAwaitInternalRegFunc", "onAwaitInternalRegFunc(Lkotlinx/coroutines/selects/SelectInstance;Ljava/lang/Object;)V", 0);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class bs5 extends f5e {
 
-    @Override // p000.vn4
-    /* renamed from: a */
-    public final Object mo3232a(Object obj, Object obj2, Object obj3) {
-        Object m6918v;
-        es5 es5Var = (es5) obj;
-        if (obj2 != null) {
-            throw new ClassCastException();
+    /* renamed from: H */
+    public final /* synthetic */ cs5 f6062H;
+
+    /* renamed from: x */
+    public final co3 f6063x;
+
+    /* renamed from: y */
+    public boolean f6064y;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public bs5(cs5 cs5Var, Context context) {
+        super(context);
+        this.f6062H = cs5Var;
+        this.f6063x = new co3(this, (byte) 21);
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public final void onAttachedToWindow() {
+        super.onAttachedToWindow();
+        co3 co3Var = this.f6063x;
+        AbstractC0361gm.m8955r(co3Var);
+        if (this.f6064y) {
+            AbstractC0361gm.m8914i3(co3Var, 500L);
         }
-        int i = es5.f16234c;
-        do {
-            m6918v = es5Var.m6918v();
-            if (!(m6918v instanceof tl5)) {
-                throw null;
-            }
-        } while (es5Var.m6902K(m6918v) < 0);
-        mle.m15767b(es5Var, true, new yr5(es5Var));
-        throw null;
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public final void onDetachedFromWindow() {
+        super.onDetachedFromWindow();
+        AbstractC0361gm.m8955r(this.f6063x);
     }
 }

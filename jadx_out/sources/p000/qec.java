@@ -1,45 +1,31 @@
 package p000;
 
-import android.view.View;
-import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public abstract class qec {
-    /* renamed from: b */
-    public void mo3182b(View view, int i, int i2) {
-        s17 s17Var = (s17) view;
-        s17Var.m24065i();
-        s17Var.m24068l(false);
+public class qec extends ydc {
+    public TLRPC.Document document;
+
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "starGiftAttributePattern";
     }
 
-    /* renamed from: c */
-    public boolean mo3183c(int i) {
-        return false;
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.name = inputSerializedData.readString(z);
+        this.document = TLRPC.Document.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.rarity = eec.m5991a(inputSerializedData, inputSerializedData.readInt32(z), z);
     }
 
-    /* renamed from: d */
-    public abstract View mo3184d(int i);
-
-    /* renamed from: e */
-    public abstract int mo3185e();
-
-    /* renamed from: g */
-    public CharSequence mo3187g(int i) {
-        return "";
-    }
-
-    /* renamed from: h */
-    public int mo3188h(int i) {
-        return 0;
-    }
-
-    /* renamed from: a */
-    public void mo3181a(ArrayList arrayList) {
-    }
-
-    /* renamed from: f */
-    public int mo3186f(int i) {
-        return i;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1315997162);
+        outputSerializedData.writeString(this.name);
+        this.document.serializeToStream(outputSerializedData);
+        this.rarity.serializeToStream(outputSerializedData);
     }
 }

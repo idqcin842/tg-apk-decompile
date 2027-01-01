@@ -2,30 +2,30 @@ package com.google.android.recaptcha.internal;
 
 import android.app.Application;
 import org.telegram.tgnet.TLObject;
-import p000.AbstractC0105bs;
-import p000.bme;
-import p000.bse;
-import p000.cdb;
-import p000.co5;
+import p000.AbstractC1016le;
+import p000.adh;
 import p000.fv2;
 import p000.ju2;
-import p000.ny5;
-import p000.qf7;
-import p000.sf7;
-import p000.wdb;
+import p000.lh7;
+import p000.nh7;
+import p000.qdb;
+import p000.qih;
+import p000.t1e;
+import p000.x06;
+import p000.xq5;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class zzeh {
     private final Application zza;
-    private final qf7 zzb = new sf7();
+    private final lh7 zzb = new nh7();
     private zzeq zzc;
-    private final ny5 zzd;
+    private final x06 zzd;
 
     public zzeh(Application application) {
         this.zza = application;
         int i = zzby.zza;
-        this.zzd = bme.m3023a(zzef.zza);
+        this.zzd = adh.m619a(zzef.zza);
         zzdp.zza(application);
     }
 
@@ -44,13 +44,13 @@ public final class zzeh {
         if (j < 5000) {
             throw new zzcg(zzce.zzj, zzcd.zzI, null, null, 12, null);
         }
-        if (AbstractC0105bs.m3206b(zzehVar.zza, "android.permission.INTERNET") != 0) {
+        if (AbstractC1016le.m15469b(zzehVar.zza, "android.permission.INTERNET") != 0) {
             throw new zzcg(zzce.zzc, zzcd.zzao, null, null, 12, null);
         }
     }
 
     public final zzcr zza() {
-        return (zzcr) ((cdb) this.zzd).m3964a();
+        return (zzcr) ((qdb) this.zzd).m24675a();
     }
 
     /* JADX WARN: Removed duplicated region for block: B:28:0x0079  */
@@ -82,55 +82,55 @@ public final class zzeh {
                     zzea zzeaVar2 = zzeaVar;
                     obj = zzeaVar2.zze;
                     i = zzeaVar2.zzg;
-                    fv2Var = fv2.f19799a;
+                    fv2Var = fv2.f19384a;
                     if (i != 0) {
-                        bse.m3238b(obj);
-                        qf7 qf7Var = this.zzb;
+                        qih.m24862b(obj);
+                        lh7 lh7Var = this.zzb;
                         str2 = str;
                         zzeaVar2.zza = str2;
                         zzeaVar2.zzb = null;
                         zzdqVar2 = zzdqVar;
                         zzeaVar2.zzh = zzdqVar2;
-                        zzeaVar2.zzc = qf7Var;
+                        zzeaVar2.zzc = lh7Var;
                         j2 = j;
                         zzeaVar2.zzd = j2;
                         zzeaVar2.zzg = 1;
-                        sf7 sf7Var = (sf7) qf7Var;
-                        if (sf7Var.m24682c(zzeaVar2) != fv2Var) {
-                            obj2 = sf7Var;
+                        nh7 nh7Var = (nh7) lh7Var;
+                        if (nh7Var.m17629c(zzeaVar2) != fv2Var) {
+                            obj2 = nh7Var;
                         }
                         return fv2Var;
                     }
                     if (i != 1) {
                         if (i != 2) {
-                            wdb.m29485b("call to 'resume' before 'invoke' with coroutine");
+                            t1e.m27432h("call to 'resume' before 'invoke' with coroutine");
                             return null;
                         }
-                        obj3 = (qf7) zzeaVar2.zza;
+                        obj3 = (lh7) zzeaVar2.zza;
                         try {
-                            bse.m3238b(obj);
+                            qih.m24862b(obj);
                             zzeq zzeqVar = (zzeq) obj;
-                            ((sf7) obj3).m24684e(null);
+                            ((nh7) obj3).m17631e(null);
                             return zzeqVar;
                         } catch (Throwable th) {
                             th = th;
-                            ((sf7) obj3).m24684e(null);
+                            ((nh7) obj3).m17631e(null);
                             throw th;
                         }
                     }
                     long j3 = zzeaVar2.zzd;
-                    Object obj4 = (qf7) zzeaVar2.zzc;
+                    Object obj4 = (lh7) zzeaVar2.zzc;
                     zzdq zzdqVar3 = zzeaVar2.zzh;
                     String str3 = (String) zzeaVar2.zza;
-                    bse.m3238b(obj);
+                    qih.m24862b(obj);
                     obj2 = obj4;
                     zzdqVar2 = zzdqVar3;
                     str2 = str3;
                     j2 = j3;
-                    if (!co5.m4355a(zzdqVar2, zzdq.zza)) {
+                    if (!xq5.m32173a(zzdqVar2, zzdq.zza)) {
                         i3 = 3;
                     } else {
-                        if (!co5.m4355a(zzdqVar2, zzdq.zzb)) {
+                        if (!xq5.m32173a(zzdqVar2, zzdq.zzb)) {
                             i2 = 2;
                             zzed zzedVar = new zzed(this, str2, null, zzdqVar2, j2, null);
                             zzeaVar2.zza = obj2;
@@ -142,7 +142,7 @@ public final class zzeh {
                             if (obj != fv2Var) {
                                 obj3 = obj2;
                                 zzeq zzeqVar2 = (zzeq) obj;
-                                ((sf7) obj3).m24684e(null);
+                                ((nh7) obj3).m17631e(null);
                                 return zzeqVar2;
                             }
                             return fv2Var;
@@ -162,7 +162,7 @@ public final class zzeh {
                     return fv2Var;
                 }
             }
-            if (!co5.m4355a(zzdqVar2, zzdq.zza)) {
+            if (!xq5.m32173a(zzdqVar2, zzdq.zza)) {
             }
             i2 = i3;
             zzed zzedVar22 = new zzed(this, str2, null, zzdqVar2, j2, null);
@@ -178,14 +178,14 @@ public final class zzeh {
         } catch (Throwable th2) {
             th = th2;
             obj3 = obj2;
-            ((sf7) obj3).m24684e(null);
+            ((nh7) obj3).m17631e(null);
             throw th;
         }
         zzeaVar = new zzea(this, ju2Var);
         zzea zzeaVar22 = zzeaVar;
         obj = zzeaVar22.zze;
         i = zzeaVar22.zzg;
-        fv2Var = fv2.f19799a;
+        fv2Var = fv2.f19384a;
         if (i != 0) {
         }
     }

@@ -1,26 +1,31 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class ksd {
-    /* renamed from: a */
-    public static uu2 m14386a(uu2 uu2Var, vu2 vu2Var) {
-        vu2Var.getClass();
-        if (co5.m4355a(uu2Var.getKey(), vu2Var)) {
-            return uu2Var;
-        }
-        return null;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLEnumObject;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ksd extends TLMethod {
+    public long import_id;
+    public gub peer;
+
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return TLEnumObject.TLdeserialize(inputSerializedData, i, z, new q4d((byte) 25));
     }
 
-    /* renamed from: b */
-    public static wu2 m14387b(uu2 uu2Var, vu2 vu2Var) {
-        vu2Var.getClass();
-        return co5.m4355a(uu2Var.getKey(), vu2Var) ? dy3.f13886a : uu2Var;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.startHistoryImport";
     }
 
-    /* renamed from: c */
-    public static wu2 m14388c(uu2 uu2Var, wu2 wu2Var) {
-        wu2Var.getClass();
-        return wu2Var == dy3.f13886a ? uu2Var : (wu2) wu2Var.fold(uu2Var, new hk2((byte) 1));
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1271008444);
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt64(this.import_id);
     }
 }

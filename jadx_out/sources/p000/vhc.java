@@ -1,54 +1,34 @@
 package p000;
 
 import java.util.ArrayList;
-import org.telegram.messenger.voip.VoIPService;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class vhc implements Runnable {
+public final class vhc extends rhc {
+    public long bot_id;
+    public ArrayList<cfb> commands;
+    public u6c peer;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f76033a;
-
-    /* renamed from: b */
-    public final /* synthetic */ VoIPService f76034b;
-
-    /* renamed from: c */
-    public final /* synthetic */ ArrayList f76035c;
-
-    /* renamed from: d */
-    public final /* synthetic */ ArrayList f76036d;
-
-    /* renamed from: e */
-    public final /* synthetic */ ArrayList f76037e;
-
-    /* renamed from: f */
-    public final /* synthetic */ String f76038f;
-
-    public /* synthetic */ vhc(VoIPService voIPService, ArrayList arrayList, ArrayList arrayList2, ArrayList arrayList3, String str, byte b) {
-        this.f76033a = b;
-        this.f76034b = voIPService;
-        this.f76035c = arrayList;
-        this.f76036d = arrayList2;
-        this.f76037e = arrayList3;
-        this.f76038f = str;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateBotCommands";
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f76033a;
-        String str = this.f76038f;
-        ArrayList arrayList = this.f76037e;
-        ArrayList arrayList2 = this.f76036d;
-        ArrayList arrayList3 = this.f76035c;
-        VoIPService voIPService = this.f76034b;
-        switch (b) {
-            case 0:
-                voIPService.lambda$startConferenceGroupCall$50(arrayList3, arrayList2, arrayList, str);
-                break;
-            default:
-                voIPService.lambda$startConferenceGroupCall$42(arrayList3, arrayList2, arrayList, str);
-                break;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.peer = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.bot_id = inputSerializedData.readInt64(z);
+        this.commands = Vector.deserialize(inputSerializedData, new r1e((byte) 12), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1299263278);
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt64(this.bot_id);
+        Vector.serialize(outputSerializedData, this.commands);
     }
 }

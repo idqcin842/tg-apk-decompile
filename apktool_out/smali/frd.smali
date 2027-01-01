@@ -1,573 +1,505 @@
 .class public final Lfrd;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-
-# static fields
-.field public static final b:Lfrd;
-
-.field public static final c:Lfrd;
-
-.field public static final d:Lfrd;
-
-.field public static final e:Lfrd;
-
-.field public static final f:Lfrd;
-
-.field public static final g:Lfrd;
-
-.field public static final h:Lfrd;
-
-.field public static final i:Lfrd;
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public effect:J
 
+.field public entities:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Lorg/telegram/tgnet/TLRPC$MessageEntity;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-# direct methods
-.method static synthetic constructor <clinit>()V
-    .locals 2
+.field public flags:I
 
-    .line 1
-    new-instance v0, Lfrd;
+.field public invert_media:Z
 
-    .line 2
-    .line 3
-    const/4 v1, 0x0
+.field public media:Lorg/telegram/tgnet/TLRPC$InputMedia;
 
-    .line 4
-    invoke-direct {v0, v1}, Lfrd;-><init>(B)V
+.field public message:Ljava/lang/String;
 
-    .line 5
-    .line 6
-    .line 7
-    sput-object v0, Lfrd;->b:Lfrd;
+.field public no_webpage:Z
 
-    .line 8
-    .line 9
-    new-instance v0, Lfrd;
+.field public peer:Lgub;
 
-    .line 10
-    .line 11
-    const/4 v1, 0x1
+.field public reply_to:Lkvb;
 
-    .line 12
-    invoke-direct {v0, v1}, Lfrd;-><init>(B)V
+.field public rich_message:Luvb;
 
-    .line 13
-    .line 14
-    .line 15
-    sput-object v0, Lfrd;->c:Lfrd;
-
-    .line 16
-    .line 17
-    new-instance v0, Lfrd;
-
-    .line 18
-    .line 19
-    const/4 v1, 0x2
-
-    .line 20
-    invoke-direct {v0, v1}, Lfrd;-><init>(B)V
-
-    .line 21
-    .line 22
-    .line 23
-    sput-object v0, Lfrd;->d:Lfrd;
-
-    .line 24
-    .line 25
-    new-instance v0, Lfrd;
-
-    .line 26
-    .line 27
-    const/4 v1, 0x3
-
-    .line 28
-    invoke-direct {v0, v1}, Lfrd;-><init>(B)V
-
-    .line 29
-    .line 30
-    .line 31
-    sput-object v0, Lfrd;->e:Lfrd;
-
-    .line 32
-    .line 33
-    new-instance v0, Lfrd;
-
-    .line 34
-    .line 35
-    const/4 v1, 0x4
-
-    .line 36
-    invoke-direct {v0, v1}, Lfrd;-><init>(B)V
-
-    .line 37
-    .line 38
-    .line 39
-    sput-object v0, Lfrd;->f:Lfrd;
-
-    .line 40
-    .line 41
-    new-instance v0, Lfrd;
-
-    .line 42
-    .line 43
-    const/4 v1, 0x5
-
-    .line 44
-    invoke-direct {v0, v1}, Lfrd;-><init>(B)V
-
-    .line 45
-    .line 46
-    .line 47
-    sput-object v0, Lfrd;->g:Lfrd;
-
-    .line 48
-    .line 49
-    new-instance v0, Lfrd;
-
-    .line 50
-    .line 51
-    const/4 v1, 0x6
-
-    .line 52
-    invoke-direct {v0, v1}, Lfrd;-><init>(B)V
-
-    .line 53
-    .line 54
-    .line 55
-    sput-object v0, Lfrd;->h:Lfrd;
-
-    .line 56
-    .line 57
-    new-instance v0, Lfrd;
-
-    .line 58
-    .line 59
-    const/4 v1, 0x7
-
-    .line 60
-    invoke-direct {v0, v1}, Lfrd;-><init>(B)V
-
-    .line 61
-    .line 62
-    .line 63
-    sput-object v0, Lfrd;->i:Lfrd;
-
-    .line 64
-    .line 65
-    return-void
-.end method
-
-.method public synthetic constructor <init>(B)V
-    .locals 0
-
-    .line 1
-    iput-byte p1, p0, Lfrd;->a:B
-
-    .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
+.field public suggested_post:Lzgc;
 
 
 # virtual methods
-.method public final a(I)Z
-    .locals 4
+.method public final deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+    .locals 1
 
     .line 1
-    iget-byte p0, p0, Lfrd;->a:B
+    new-instance p0, Lq4d;
 
     .line 2
     .line 3
-    const/4 v0, 0x3
+    const/16 v0, 0x19
 
     .line 4
-    const/4 v1, 0x2
-
     .line 5
-    const/4 v2, 0x0
+    invoke-direct {p0, v0}, Lq4d;-><init>(B)V
 
     .line 6
-    const/4 v3, 0x1
-
     .line 7
-    packed-switch p0, :pswitch_data_0
+    .line 8
+    invoke-static {p1, p2, p3, p0}, Lorg/telegram/tgnet/TLEnumObject;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZLorg/telegram/tgnet/Vector$TLDeserializer;)Lorg/telegram/tgnet/TLEnumObject;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p0
+
+    .line 12
+    return-object p0
+.end method
+
+.method public final getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "messages.saveDraft"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 8
+
+    .line 1
+    const v0, -0x52f05ea4
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget v0, p0, Lfrd;->flags:I
 
     .line 8
     .line 9
+    const/4 v1, 0x2
+
     .line 10
-    if-eqz p1, :cond_0
+    iget-boolean v2, p0, Lfrd;->no_webpage:Z
 
     .line 11
     .line 12
-    if-ne p1, v3, :cond_1
+    invoke-static {v0, v1, v2}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
 
     .line 13
     .line 14
-    :cond_0
-    move v2, v3
-
     .line 15
-    :cond_1
-    return v2
+    move-result v0
 
     .line 16
-    :pswitch_0
-    packed-switch p1, :pswitch_data_1
+    iput v0, p0, Lfrd;->flags:I
 
     .line 17
     .line 18
-    .line 19
-    goto :goto_0
+    const/16 v1, 0x40
 
+    .line 19
     .line 20
-    :pswitch_1
-    move v2, v3
+    iget-boolean v2, p0, Lfrd;->invert_media:Z
 
     .line 21
-    :goto_0
-    return v2
-
     .line 22
-    :pswitch_2
-    packed-switch p1, :pswitch_data_2
+    invoke-static {v0, v1, v2}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
 
     .line 23
     .line 24
     .line 25
-    :pswitch_3
-    goto :goto_1
+    move-result v0
 
     .line 26
-    :pswitch_4
-    move v2, v3
+    iput v0, p0, Lfrd;->flags:I
 
     .line 27
-    :goto_1
-    return v2
-
     .line 28
-    :pswitch_5
-    if-eqz p1, :cond_2
+    iget-object v1, p0, Lfrd;->reply_to:Lkvb;
 
     .line 29
     .line 30
-    if-eq p1, v3, :cond_2
+    const/4 v2, 0x0
 
     .line 31
+    const/4 v3, 0x1
+
     .line 32
-    if-eq p1, v1, :cond_2
+    if-eqz v1, :cond_0
 
     .line 33
     .line 34
-    if-ne p1, v0, :cond_3
+    move v1, v3
 
     .line 35
+    goto :goto_0
+
     .line 36
-    :cond_2
-    move v2, v3
+    :cond_0
+    move v1, v2
 
     .line 37
-    :cond_3
-    return v2
+    :goto_0
+    const/16 v4, 0x10
 
     .line 38
-    :pswitch_6
-    if-eqz p1, :cond_7
-
     .line 39
-    .line 40
-    if-eq p1, v3, :cond_6
+    invoke-static {v0, v4, v1}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
 
+    .line 40
     .line 41
     .line 42
-    if-eq p1, v1, :cond_5
+    move-result v0
 
     .line 43
+    iput v0, p0, Lfrd;->flags:I
+
     .line 44
-    if-eq p1, v0, :cond_4
-
     .line 45
-    .line 46
-    const/4 p0, 0x0
+    iget-object v1, p0, Lfrd;->entities:Ljava/util/ArrayList;
 
+    .line 46
     .line 47
-    goto :goto_2
+    if-eqz v1, :cond_1
 
     .line 48
-    :cond_4
-    sget-object p0, Lrke;->e:Lrke;
-
     .line 49
+    invoke-virtual {v1}, Ljava/util/ArrayList;->isEmpty()Z
+
     .line 50
-    goto :goto_2
-
     .line 51
-    :cond_5
-    sget-object p0, Lrke;->d:Lrke;
-
     .line 52
+    move-result v1
+
     .line 53
-    goto :goto_2
+    if-nez v1, :cond_1
 
     .line 54
-    :cond_6
-    sget-object p0, Lrke;->c:Lrke;
-
     .line 55
+    move v1, v3
+
     .line 56
-    goto :goto_2
+    goto :goto_1
 
     .line 57
-    :cond_7
-    sget-object p0, Lrke;->b:Lrke;
+    :cond_1
+    move v1, v2
 
     .line 58
+    :goto_1
+    const/16 v5, 0x8
+
     .line 59
-    :goto_2
-    if-eqz p0, :cond_8
-
     .line 60
+    invoke-static {v0, v5, v1}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+
     .line 61
-    move v2, v3
-
     .line 62
-    :cond_8
-    return v2
-
     .line 63
-    :pswitch_7
-    invoke-static {p1}, Leqb;->d(I)I
+    move-result v0
 
     .line 64
+    iput v0, p0, Lfrd;->flags:I
+
     .line 65
     .line 66
-    move-result p0
+    iget-object v1, p0, Lfrd;->media:Lorg/telegram/tgnet/TLRPC$InputMedia;
 
     .line 67
-    if-eqz p0, :cond_9
-
     .line 68
-    .line 69
-    move v2, v3
+    if-eqz v1, :cond_2
 
+    .line 69
     .line 70
-    :cond_9
-    return v2
+    move v1, v3
 
     .line 71
-    :pswitch_8
-    packed-switch p1, :pswitch_data_3
+    goto :goto_2
 
     .line 72
-    .line 73
-    .line 74
-    packed-switch p1, :pswitch_data_4
+    :cond_2
+    move v1, v2
 
+    .line 73
+    :goto_2
+    const/16 v6, 0x20
+
+    .line 74
     .line 75
+    invoke-static {v0, v6, v1}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+
     .line 76
     .line 77
-    goto :goto_3
-
     .line 78
-    :pswitch_9
-    move v2, v3
+    move-result v0
 
     .line 79
-    :goto_3
-    return v2
+    iput v0, p0, Lfrd;->flags:I
 
     .line 80
-    :pswitch_a
-    packed-switch p1, :pswitch_data_5
-
     .line 81
+    iget-object v1, p0, Lfrd;->suggested_post:Lzgc;
+
     .line 82
     .line 83
-    goto :goto_4
+    if-eqz v1, :cond_3
 
     .line 84
-    :pswitch_b
-    move v2, v3
-
     .line 85
-    :goto_4
-    return v2
+    move v1, v3
 
     .line 86
-    nop
+    goto :goto_3
 
     .line 87
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_a
-        :pswitch_8
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_2
-        :pswitch_0
-    .end packed-switch
+    :cond_3
+    move v1, v2
 
     .line 88
+    :goto_3
+    const/16 v7, 0x100
+
     .line 89
     .line 90
+    invoke-static {v0, v7, v1}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+
     .line 91
     .line 92
     .line 93
+    move-result v0
+
     .line 94
+    iput v0, p0, Lfrd;->flags:I
+
     .line 95
     .line 96
+    iget-object v1, p0, Lfrd;->rich_message:Luvb;
+
     .line 97
     .line 98
+    if-eqz v1, :cond_4
+
     .line 99
     .line 100
+    move v2, v3
+
     .line 101
+    :cond_4
+    const/16 v1, 0x200
+
     .line 102
     .line 103
+    invoke-static {v0, v1, v2}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+
     .line 104
     .line 105
-    :pswitch_data_1
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_1
-        :pswitch_1
-        :pswitch_1
-        :pswitch_1
-        :pswitch_1
-        :pswitch_1
-        :pswitch_1
-    .end packed-switch
-
     .line 106
+    move-result v0
+
     .line 107
+    iput v0, p0, Lfrd;->flags:I
+
     .line 108
     .line 109
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
     .line 110
     .line 111
     .line 112
+    iget v0, p0, Lfrd;->flags:I
+
     .line 113
     .line 114
+    invoke-static {v0, v4}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
     .line 115
     .line 116
     .line 117
+    move-result v0
+
     .line 118
+    if-eqz v0, :cond_5
+
     .line 119
     .line 120
+    iget-object v0, p0, Lfrd;->reply_to:Lkvb;
+
     .line 121
     .line 122
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
     .line 123
     .line 124
     .line 125
-    :pswitch_data_2
-    .packed-switch 0x0
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
-        :pswitch_3
-        :pswitch_3
-        :pswitch_3
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
-    .end packed-switch
+    :cond_5
+    iget-object v0, p0, Lfrd;->peer:Lgub;
 
     .line 126
     .line 127
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
     .line 128
     .line 129
     .line 130
+    iget-object v0, p0, Lfrd;->message:Ljava/lang/String;
+
     .line 131
     .line 132
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
+
     .line 133
     .line 134
     .line 135
+    iget v0, p0, Lfrd;->flags:I
+
     .line 136
     .line 137
+    invoke-static {v0, v5}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
     .line 138
     .line 139
     .line 140
+    move-result v0
+
     .line 141
+    if-eqz v0, :cond_6
+
     .line 142
     .line 143
+    iget-object v0, p0, Lfrd;->entities:Ljava/util/ArrayList;
+
     .line 144
     .line 145
+    invoke-static {p1, v0}, Lorg/telegram/tgnet/Vector;->serialize(Lorg/telegram/tgnet/OutputSerializedData;Ljava/util/ArrayList;)V
+
     .line 146
     .line 147
     .line 148
+    :cond_6
+    iget v0, p0, Lfrd;->flags:I
+
     .line 149
     .line 150
+    invoke-static {v0, v6}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
     .line 151
     .line 152
     .line 153
-    :pswitch_data_3
-    .packed-switch 0x0
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-    .end packed-switch
+    move-result v0
 
-    :pswitch_data_4
-    .packed-switch 0x16
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-        :pswitch_9
-    .end packed-switch
+    .line 154
+    if-eqz v0, :cond_7
 
-    :pswitch_data_5
-    .packed-switch 0x0
-        :pswitch_b
-        :pswitch_b
-        :pswitch_b
-        :pswitch_b
-        :pswitch_b
-        :pswitch_b
-        :pswitch_b
-        :pswitch_b
-    .end packed-switch
+    .line 155
+    .line 156
+    iget-object v0, p0, Lfrd;->media:Lorg/telegram/tgnet/TLRPC$InputMedia;
+
+    .line 157
+    .line 158
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 159
+    .line 160
+    .line 161
+    :cond_7
+    iget v0, p0, Lfrd;->flags:I
+
+    .line 162
+    .line 163
+    const/16 v2, 0x80
+
+    .line 164
+    .line 165
+    invoke-static {v0, v2}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 166
+    .line 167
+    .line 168
+    move-result v0
+
+    .line 169
+    if-eqz v0, :cond_8
+
+    .line 170
+    .line 171
+    iget-wide v2, p0, Lfrd;->effect:J
+
+    .line 172
+    .line 173
+    invoke-interface {p1, v2, v3}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
+
+    .line 174
+    .line 175
+    .line 176
+    :cond_8
+    iget v0, p0, Lfrd;->flags:I
+
+    .line 177
+    .line 178
+    invoke-static {v0, v7}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 179
+    .line 180
+    .line 181
+    move-result v0
+
+    .line 182
+    if-eqz v0, :cond_9
+
+    .line 183
+    .line 184
+    iget-object v0, p0, Lfrd;->suggested_post:Lzgc;
+
+    .line 185
+    .line 186
+    invoke-virtual {v0, p1}, Lzgc;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 187
+    .line 188
+    .line 189
+    :cond_9
+    iget v0, p0, Lfrd;->flags:I
+
+    .line 190
+    .line 191
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 192
+    .line 193
+    .line 194
+    move-result v0
+
+    .line 195
+    if-eqz v0, :cond_a
+
+    .line 196
+    .line 197
+    iget-object p0, p0, Lfrd;->rich_message:Luvb;
+
+    .line 198
+    .line 199
+    invoke-virtual {p0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 200
+    .line 201
+    .line 202
+    :cond_a
+    return-void
 .end method

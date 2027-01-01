@@ -1,51 +1,63 @@
 package p000;
 
-import android.content.Intent;
-import android.net.Uri;
-import org.telegram.tgnet.TLRPC;
+import android.graphics.SurfaceTexture;
+import android.view.Surface;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class m86 extends AbstractC0083b6 {
+public final /* synthetic */ class m86 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ y86 f41553a;
+    public final /* synthetic */ byte f42791a;
 
-    public m86(y86 y86Var) {
-        this.f41553a = y86Var;
+    /* renamed from: b */
+    public final /* synthetic */ Surface f42792b;
+
+    /* renamed from: c */
+    public final /* synthetic */ SurfaceTexture f42793c;
+
+    public /* synthetic */ m86(Surface surface, SurfaceTexture surfaceTexture, byte b) {
+        this.f42791a = b;
+        this.f42792b = surface;
+        this.f42793c = surfaceTexture;
     }
 
-    @Override // p000.AbstractC0083b6
-    /* renamed from: b */
-    public final void mo2275b(int i) {
-        y86 y86Var = this.f41553a;
-        if (i == -1) {
-            y86Var.finishFragment();
-            return;
-        }
-        if (i != 1) {
-            if (i == 5) {
-                y86Var.m31340C0(false);
-                return;
-            }
-            if (i == 6) {
-                y86Var.m31339B0(null);
-                return;
-            }
-            if ((i == 2 || i == 3 || i == 4) && y86Var.f86319F != null) {
-                y86Var.m31341D0();
-                y86Var.f86319F.m1983j(i != 3 ? i == 4 ? 2 : 0 : 1);
-                return;
-            }
-            return;
-        }
-        try {
-            TLRPC.GeoPoint geoPoint = y86Var.f86328J0.f78764k.media.geo;
-            double d = geoPoint.lat;
-            double d2 = geoPoint._long;
-            y86Var.getParentActivity().startActivity(new Intent("android.intent.action.VIEW", Uri.parse("geo:" + d + "," + d2 + "?q=" + d + "," + d2)));
-        } catch (Exception e) {
-            f84.m7252g(e);
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f42791a;
+        SurfaceTexture surfaceTexture = this.f42793c;
+        Surface surface = this.f42792b;
+        switch (b) {
+            case 0:
+                if (surface != null) {
+                    surface.release();
+                }
+                surfaceTexture.release();
+                break;
+            case 1:
+                if (surface != null) {
+                    surface.release();
+                }
+                if (surfaceTexture != null) {
+                    surfaceTexture.release();
+                    break;
+                }
+                break;
+            case 2:
+                if (surface != null) {
+                    surface.release();
+                }
+                surfaceTexture.release();
+                break;
+            case 3:
+                AbstractC0361gm.m8909h3(new m86(surface, surfaceTexture, (byte) 4));
+                break;
+            default:
+                if (surface != null) {
+                    surface.release();
+                }
+                surfaceTexture.release();
+                break;
         }
     }
 }

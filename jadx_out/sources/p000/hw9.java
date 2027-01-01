@@ -1,99 +1,49 @@
 package p000;
 
-import android.os.Bundle;
-import android.text.TextUtils;
-import android.view.View;
-import android.view.accessibility.AccessibilityNodeInfo;
-import java.util.HashMap;
-import java.util.WeakHashMap;
+import java.util.ArrayList;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public abstract class hw9 extends View.AccessibilityDelegate {
-
-    /* renamed from: c */
-    public static final String f28298c = "android.widget.SeekBar";
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class hw9 implements Runnable {
 
     /* renamed from: a */
-    public final HashMap f28299a = new HashMap(4);
+    public final /* synthetic */ byte f28434a;
 
     /* renamed from: b */
-    public final ViewOnAttachStateChangeListenerC0315fd f28300b = new ViewOnAttachStateChangeListenerC0315fd(this, 18);
-
-    /* renamed from: a */
-    public boolean mo11145a() {
-        return true;
-    }
-
-    /* renamed from: b */
-    public boolean mo11146b() {
-        return true;
-    }
+    public final /* synthetic */ jw9 f28435b;
 
     /* renamed from: c */
-    public abstract void mo11147c(boolean z);
+    public final /* synthetic */ ArrayList f28436c;
 
-    /* renamed from: d */
-    public CharSequence mo11148d() {
-        return null;
+    public /* synthetic */ hw9(jw9 jw9Var, ArrayList arrayList, byte b) {
+        this.f28434a = b;
+        this.f28435b = jw9Var;
+        this.f28436c = arrayList;
     }
 
-    /* renamed from: e */
-    public void mo11149e(View view, AccessibilityNodeInfo accessibilityNodeInfo) {
-        accessibilityNodeInfo.setClassName(f28298c);
-        CharSequence mo11148d = mo11148d();
-        if (!TextUtils.isEmpty(mo11148d)) {
-            accessibilityNodeInfo.setText(mo11148d);
-        }
-        if (mo11145a()) {
-            accessibilityNodeInfo.addAction(AccessibilityNodeInfo.AccessibilityAction.ACTION_SCROLL_BACKWARD);
-        }
-        if (mo11146b()) {
-            accessibilityNodeInfo.addAction(AccessibilityNodeInfo.AccessibilityAction.ACTION_SCROLL_FORWARD);
-        }
-    }
-
-    /* renamed from: f */
-    public final void m11150f(AccessibilityNodeInfo accessibilityNodeInfo) {
-        mo11149e(null, accessibilityNodeInfo);
-    }
-
-    /* renamed from: g */
-    public boolean mo11151g(View view, int i, Bundle bundle) {
-        if (i != 4096 && i != 8192) {
-            return false;
-        }
-        byte b = 1;
-        mo11147c(i == 8192);
-        if (view != null) {
-            WeakHashMap weakHashMap = mdc.f42107a;
-            if (view.isAttachedToWindow()) {
-                HashMap hashMap = this.f28299a;
-                Runnable runnable = (Runnable) hashMap.get(view);
-                if (runnable == null) {
-                    runnable = new rv9(this, view, b);
-                    hashMap.put(view, runnable);
-                    view.addOnAttachStateChangeListener(this.f28300b);
-                } else {
-                    view.removeCallbacks(runnable);
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f28434a;
+        ArrayList arrayList = this.f28436c;
+        jw9 jw9Var = this.f28435b;
+        switch (b) {
+            case 0:
+                for (int i = 0; i < arrayList.size(); i++) {
+                    h27 h27Var = new h27(jw9Var.currentAccount, (TLRPC.Message) arrayList.get(i), false, true);
+                    h27Var.f25200C0 = true;
+                    jw9Var.getSendMessagesHelper().m10163j0(0L, h27Var, true);
                 }
-                view.postDelayed(runnable, 400L);
-            }
+                break;
+            default:
+                jw9Var.getClass();
+                for (int i2 = 0; i2 < arrayList.size(); i2++) {
+                    h27 h27Var2 = (h27) jw9Var.getMessagesController().f65454Y.m13134f(((Long) arrayList.get(i2)).longValue());
+                    if (h27Var2 != null) {
+                        h27Var2.f25291Z = true;
+                    }
+                }
+                break;
         }
-        return true;
-    }
-
-    @Override // android.view.View.AccessibilityDelegate
-    public final void onInitializeAccessibilityNodeInfo(View view, AccessibilityNodeInfo accessibilityNodeInfo) {
-        super.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo);
-        mo11149e(view, accessibilityNodeInfo);
-    }
-
-    @Override // android.view.View.AccessibilityDelegate
-    public final boolean performAccessibilityAction(View view, int i, Bundle bundle) {
-        if (super.performAccessibilityAction(view, i, bundle)) {
-            return true;
-        }
-        return mo11151g(view, i, bundle);
     }
 }

@@ -1,61 +1,78 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class off extends o7f {
+import android.text.TextUtils;
+import org.telegram.tgnet.p005tl.TL_wallet;
 
-    /* renamed from: r */
-    public static final off f48880r = new off(0, new Object[0]);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class off implements mwe {
 
-    /* renamed from: h */
-    public final transient Object[] f48881h;
+    /* renamed from: a */
+    public final /* synthetic */ byte f50741a;
 
-    /* renamed from: n */
-    public final transient int f48882n;
+    /* renamed from: b */
+    public final /* synthetic */ yff f50742b;
 
-    public off(int i, Object[] objArr) {
-        super((byte) 2);
-        this.f48881h = objArr;
-        this.f48882n = i;
+    public /* synthetic */ off(yff yffVar, byte b) {
+        this.f50741a = b;
+        this.f50742b = yffVar;
     }
 
-    @Override // java.util.List
-    public final Object get(int i) {
-        b1f.m2117a(i, this.f48882n);
-        Object obj = this.f48881h[i];
-        obj.getClass();
-        return obj;
-    }
-
-    @Override // p000.o7f, p000.fad
-    /* renamed from: h */
-    public final int mo863h(Object[] objArr) {
-        Object[] objArr2 = this.f48881h;
-        int i = this.f48882n;
-        System.arraycopy(objArr2, 0, objArr, 0, i);
-        return i;
-    }
-
-    @Override // p000.fad
-    /* renamed from: i */
-    public final int mo3763i() {
-        return this.f48882n;
-    }
-
-    @Override // p000.fad
-    /* renamed from: j */
-    public final int mo3764j() {
-        return 0;
-    }
-
-    @Override // p000.fad
-    /* renamed from: k */
-    public final Object[] mo3765k() {
-        return this.f48881h;
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
-    public final int size() {
-        return this.f48882n;
+    @Override // p000.mwe
+    /* renamed from: a */
+    public final void mo80a(Object obj, Object obj2) {
+        byte b = this.f50741a;
+        yff yffVar = this.f50742b;
+        switch (b) {
+            case 0:
+                yffVar.m32923y0((vqc) obj);
+                break;
+            case 1:
+                TL_wallet.walletTransaction wallettransaction = (TL_wallet.walletTransaction) obj;
+                if (wallettransaction != null) {
+                    yffVar.f89612i0 = wallettransaction.fee;
+                    yffVar.m32909L0();
+                    break;
+                }
+                break;
+            case 2:
+                vqc vqcVar = (vqc) obj;
+                yffVar.f89622r = false;
+                if (!TextUtils.equals((String) obj2, "WALLET_USER_UNAVAILABLE")) {
+                    yffVar.f89605e = vqcVar;
+                    if (vqcVar != null) {
+                        yffVar.f89610h = vqcVar.address;
+                    }
+                    C1565ta c1565ta = yffVar.f19252a;
+                    if (c1565ta != null) {
+                        c1565ta.f31238j3.mo5498O(true);
+                    }
+                    yffVar.m32908K0();
+                    yffVar.m32900A0();
+                    hff hffVar = yffVar.f89629w;
+                    if (hffVar != null) {
+                        hffVar.m10612a(yffVar.f89607f, yffVar.f89610h);
+                        break;
+                    }
+                } else {
+                    yffVar.finishFragment();
+                    break;
+                }
+                break;
+            case 3:
+                yffVar.f89614k0 = (String) obj;
+                yffVar.f89615l0 = ((Boolean) obj2).booleanValue();
+                yffVar.f89594T.setText(yffVar.f89614k0);
+                yffVar.f89594T.setVisibility(TextUtils.isEmpty(yffVar.f89614k0) ? 8 : 0);
+                yffVar.m32910M0();
+                break;
+            default:
+                yffVar.f89614k0 = (String) obj;
+                yffVar.f89615l0 = ((Boolean) obj2).booleanValue();
+                yffVar.f89594T.setText(yffVar.f89614k0);
+                yffVar.f89594T.setVisibility(TextUtils.isEmpty(yffVar.f89614k0) ? 8 : 0);
+                yffVar.m32910M0();
+                break;
+        }
     }
 }

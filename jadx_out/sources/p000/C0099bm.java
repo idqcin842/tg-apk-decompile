@@ -1,75 +1,34 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.ColorFilter;
-import android.graphics.drawable.Drawable;
+import android.text.TextPaint;
+import android.text.style.CharacterStyle;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: bm */
 /* loaded from: classes2.dex */
-public class C0099bm extends Drawable {
+public final class C0099bm extends CharacterStyle {
 
     /* renamed from: a */
-    public final Drawable f6103a;
+    public final /* synthetic */ boolean f5601a;
 
     /* renamed from: b */
-    public final int f6104b;
+    public final /* synthetic */ int f5602b;
 
     /* renamed from: c */
-    public final int f6105c;
+    public final /* synthetic */ s7e f5603c;
 
-    /* renamed from: d */
-    public int f6106d = zk7.f90703d4;
-
-    public C0099bm(int i, int i2, Drawable drawable) {
-        this.f6103a = drawable;
-        this.f6104b = i;
-        this.f6105c = i2;
+    public C0099bm(boolean z, int i, s7e s7eVar) {
+        this.f5601a = z;
+        this.f5602b = i;
+        this.f5603c = s7eVar;
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public void draw(Canvas canvas) {
-        Drawable drawable = this.f6103a;
-        if (drawable != null) {
-            drawable.setBounds(getBounds());
-            drawable.setAlpha(this.f6106d);
-            drawable.draw(canvas);
+    @Override // android.text.style.CharacterStyle
+    public final void updateDrawState(TextPaint textPaint) {
+        textPaint.setUnderlineText(false);
+        if (this.f5601a) {
+            textPaint.setTypeface(AbstractC0361gm.m8940o());
         }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getIntrinsicHeight() {
-        return this.f6105c;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getIntrinsicWidth() {
-        return this.f6104b;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getOpacity() {
-        Drawable drawable = this.f6103a;
-        if (drawable != null) {
-            return drawable.getOpacity();
-        }
-        return -2;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setAlpha(int i) {
-        this.f6106d = i;
-        Drawable drawable = this.f6103a;
-        if (drawable != null) {
-            drawable.setAlpha(i);
-        }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setColorFilter(ColorFilter colorFilter) {
-        Drawable drawable = this.f6103a;
-        if (drawable != null) {
-            drawable.setColorFilter(colorFilter);
-        }
+        textPaint.setColor(w7e.m30895u0(this.f5602b, this.f5603c));
     }
 }

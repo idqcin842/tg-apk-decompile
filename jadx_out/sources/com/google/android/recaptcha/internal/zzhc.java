@@ -8,26 +8,26 @@ import java.net.URL;
 import java.net.URLConnection;
 import java.util.List;
 import javax.net.ssl.HttpsURLConnection;
-import p000.bme;
-import p000.cdb;
-import p000.dj2;
-import p000.ny5;
-import p000.zk7;
+import p000.adh;
+import p000.fj2;
+import p000.qdb;
+import p000.x06;
+import p000.xm7;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class zzhc implements zzha {
-    private final ny5 zza;
+    private final x06 zza;
 
     public zzhc() {
         int i = zzby.zza;
-        this.zza = bme.m3023a(zzhb.zza);
+        this.zza = adh.m619a(zzhb.zza);
     }
 
     private static final void zzb(byte[] bArr) {
         for (zzwn zzwnVar : zzwq.zzk(bArr).zzl()) {
             String str = "INIT_TOTAL";
-            List m5721b = dj2.m5721b("INIT_TOTAL", "EXECUTE_TOTAL");
+            List m7103b = fj2.m7103b("INIT_TOTAL", "EXECUTE_TOTAL");
             switch (zzwnVar.zzaa()) {
                 case 2:
                     str = "UNKNOWN";
@@ -112,7 +112,7 @@ public final class zzhc implements zzha {
                 case 29:
                     str = "POST_EXECUTE";
                     break;
-                case zk7.f90616R /* 30 */:
+                case xm7.f86596R /* 30 */:
                     str = "SIGNAL_MANAGER_INITIALIZATION";
                     break;
                 case 31:
@@ -179,7 +179,7 @@ public final class zzhc implements zzha {
                     str = "UNRECOGNIZED";
                     break;
             }
-            if (m5721b.contains(str) && zzwnVar.zzY()) {
+            if (m7103b.contains(str) && zzwnVar.zzY()) {
                 zzwnVar.zzN();
                 zzwnVar.zzO();
                 zzwnVar.zzaa();
@@ -201,7 +201,7 @@ public final class zzhc implements zzha {
         try {
             TrafficStats.setThreadStatsTag((int) Thread.currentThread().getId());
             zzb(bArr);
-            String zzc = ((zzcy) ((cdb) this.zza).m3964a()).zzc();
+            String zzc = ((zzcy) ((qdb) this.zza).m24675a()).zzc();
             if (URLUtil.isHttpUrl(zzc)) {
                 URLConnection openConnection = new URL(zzc).openConnection();
                 openConnection.getClass();

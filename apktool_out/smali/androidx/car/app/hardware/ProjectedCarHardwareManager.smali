@@ -1,12 +1,12 @@
 .class public Landroidx/car/app/hardware/ProjectedCarHardwareManager;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field private final mVehicleInfo:Ltt8;
+.field private final mVehicleInfo:Ljv8;
 
-.field private final mVehicleSensors:Lut8;
+.field private final mVehicleSensors:Lkv8;
 
 
 # direct methods
@@ -27,7 +27,7 @@
 
 
 # virtual methods
-.method public getCarClimate()Lo91;
+.method public getCarClimate()Lba1;
     .locals 0
 
     .line 1
@@ -43,22 +43,22 @@
     throw p0
 .end method
 
-.method public getCarInfo()Lt91;
+.method public getCarInfo()Lga1;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Landroidx/car/app/hardware/ProjectedCarHardwareManager;->mVehicleInfo:Ltt8;
+    iget-object p0, p0, Landroidx/car/app/hardware/ProjectedCarHardwareManager;->mVehicleInfo:Ljv8;
 
     .line 2
     .line 3
     return-object p0
 .end method
 
-.method public getCarSensors()Lv91;
+.method public getCarSensors()Lia1;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Landroidx/car/app/hardware/ProjectedCarHardwareManager;->mVehicleSensors:Lut8;
+    iget-object p0, p0, Landroidx/car/app/hardware/ProjectedCarHardwareManager;->mVehicleSensors:Lkv8;
 
     .line 2
     .line 3

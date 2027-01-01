@@ -1,46 +1,31 @@
 package p000;
 
-import android.content.pm.PackageInfo;
-import android.os.Build;
-import java.lang.reflect.InvocationTargetException;
-import java.util.regex.Matcher;
-import java.util.regex.Pattern;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class wvc extends AbstractC1434po {
-
-    /* renamed from: d */
-    public final Pattern f81745d;
-
-    public wvc() {
-        super("ALGORITHMIC_DARKENING", "ALGORITHMIC_DARKENING");
-        this.f81745d = Pattern.compile("\\A\\d+");
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class wvc extends uvc {
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "contacts.blockedSlice";
     }
 
-    @Override // p000.AbstractC1434po
-    /* renamed from: b */
-    public final boolean mo21941b() {
-        int i;
-        PackageInfo packageInfo;
-        boolean mo21941b = super.mo21941b();
-        if (!mo21941b || (i = Build.VERSION.SDK_INT) >= 29) {
-            return mo21941b;
-        }
-        boolean z = vvc.f78112a;
-        if (i >= 26) {
-            packageInfo = zm5.m32509c();
-        } else {
-            try {
-                packageInfo = vvc.m28629b();
-            } catch (ClassNotFoundException | IllegalAccessException | NoSuchMethodException | InvocationTargetException unused) {
-                packageInfo = null;
-            }
-        }
-        if (packageInfo == null) {
-            return false;
-        }
-        Matcher matcher = this.f81745d.matcher(packageInfo.versionName);
-        return matcher.find() && Integer.parseInt(packageInfo.versionName.substring(matcher.start(), matcher.end())) >= 105;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.count = inputSerializedData.readInt32(z);
+        this.blocked = Vector.deserialize(inputSerializedData, new ltc((byte) 13), z);
+        this.chats = Vector.deserialize(inputSerializedData, new wod((byte) 24), z);
+        this.users = Vector.deserialize(inputSerializedData, new wod((byte) 17), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-513392236);
+        outputSerializedData.writeInt32(this.count);
+        Vector.serialize(outputSerializedData, this.blocked);
+        Vector.serialize(outputSerializedData, this.chats);
+        Vector.serialize(outputSerializedData, this.users);
     }
 }

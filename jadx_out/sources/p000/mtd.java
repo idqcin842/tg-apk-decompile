@@ -1,15 +1,28 @@
 package p000;
 
-import java.util.logging.Logger;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class mtd {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class mtd extends TLMethod {
+    public int offer_msg_id;
 
-    /* renamed from: a */
-    public static final /* synthetic */ int f43354a = 0;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return k4d.m14104a(inputSerializedData, i, z);
+    }
 
-    static {
-        Logger.getLogger(mtd.class.getName());
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "payments.cancelStarGiftOnchainOffer";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(470989500);
+        outputSerializedData.writeInt32(this.offer_msg_id);
     }
 }

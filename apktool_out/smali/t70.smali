@@ -1,226 +1,197 @@
-.class public final Lt70;
+.class public final synthetic Lt70;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final a:Ljava/lang/String;
+.field public final synthetic a:B
 
-.field public final b:Ljava/lang/String;
+.field public final synthetic b:Lh5;
+
+.field public final synthetic c:J
+
+.field public final synthetic d:I
+
+.field public final synthetic e:I
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;)V
+.method public synthetic constructor <init>(Lh5;JIIB)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p6, p0, Lt70;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lt70;->b:Lh5;
+
     .line 4
-    iput-object p1, p0, Lt70;->a:Ljava/lang/String;
-
     .line 5
+    iput-wide p2, p0, Lt70;->c:J
+
     .line 6
-    if-eqz p2, :cond_0
-
     .line 7
+    iput p4, p0, Lt70;->d:I
+
     .line 8
-    iput-object p2, p0, Lt70;->b:Ljava/lang/String;
-
     .line 9
-    .line 10
-    return-void
+    iput p5, p0, Lt70;->e:I
 
+    .line 10
     .line 11
-    :cond_0
-    const-string p0, "Null version"
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 12
     .line 13
-    invoke-static {p0}, Lrwc;->c(Ljava/lang/String;)V
-
     .line 14
-    .line 15
-    .line 16
-    const/4 p0, 0x0
-
-    .line 17
-    throw p0
+    return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 2
+.method public final run()V
+    .locals 9
 
     .line 1
-    if-eq p1, p0, :cond_0
+    iget-byte v0, p0, Lt70;->a:B
 
     .line 2
     .line 3
-    instance-of v0, p1, Lt70;
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    if-eqz v0, :cond_1
-
     .line 6
+    sget v0, Lorg/telegram/messenger/AutoMessageHeardReceiver;->a:I
+
     .line 7
-    check-cast p1, Lt70;
-
     .line 8
+    iget-object v2, p0, Lt70;->b:Lh5;
+
     .line 9
-    iget-object v0, p0, Lt70;->a:Ljava/lang/String;
-
     .line 10
+    iget v0, v2, Lh5;->a:I
+
     .line 11
-    iget-object v1, p1, Lt70;->a:Ljava/lang/String;
-
     .line 12
-    .line 13
-    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-static {v0}, Lhd7;->b0(I)Lhd7;
 
+    .line 13
     .line 14
     .line 15
+    move-result-object v0
+
     .line 16
-    move-result v0
+    iget-wide v5, p0, Lt70;->c:J
 
     .line 17
-    if-eqz v0, :cond_1
-
     .line 18
+    neg-long v3, v5
+
     .line 19
-    iget-object p0, p0, Lt70;->b:Ljava/lang/String;
+    invoke-virtual {v0, v3, v4}, Lhd7;->R(J)Lkjb;
 
     .line 20
     .line 21
-    iget-object p1, p1, Lt70;->b:Ljava/lang/String;
-
     .line 22
+    move-result-object v3
+
     .line 23
-    invoke-virtual {p0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    new-instance v1, Lu70;
 
     .line 24
     .line 25
+    const/4 v8, 0x1
+
     .line 26
-    move-result p0
+    iget v4, p0, Lt70;->d:I
 
     .line 27
-    if-eqz p0, :cond_1
-
     .line 28
-    .line 29
-    :cond_0
-    const/4 p0, 0x1
+    iget v7, p0, Lt70;->e:I
 
+    .line 29
     .line 30
-    return p0
+    invoke-direct/range {v1 .. v8}, Lu70;-><init>(Lh5;Lorg/telegram/tgnet/TLObject;IJIB)V
 
     .line 31
-    :cond_1
-    const/4 p0, 0x0
-
     .line 32
-    return p0
-.end method
+    .line 33
+    invoke-static {v1}, Lgm;->h3(Ljava/lang/Runnable;)V
 
-.method public final hashCode()I
-    .locals 2
+    .line 34
+    .line 35
+    .line 36
+    return-void
 
-    .line 1
-    iget-object v0, p0, Lt70;->a:Ljava/lang/String;
+    .line 37
+    :pswitch_0
+    sget v0, Lorg/telegram/messenger/AutoMessageHeardReceiver;->a:I
 
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
+    .line 38
+    .line 39
+    iget-object v2, p0, Lt70;->b:Lh5;
 
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
+    .line 40
+    .line 41
+    iget v0, v2, Lh5;->a:I
 
-    .line 7
-    const v1, 0xf4243
+    .line 42
+    .line 43
+    invoke-static {v0}, Lhd7;->b0(I)Lhd7;
 
-    .line 8
-    .line 9
-    .line 10
-    xor-int/2addr v0, v1
+    .line 44
+    .line 45
+    .line 46
+    move-result-object v0
 
-    .line 11
-    mul-int/2addr v0, v1
+    .line 47
+    iget-wide v5, p0, Lt70;->c:J
 
-    .line 12
-    iget-object p0, p0, Lt70;->b:Ljava/lang/String;
+    .line 48
+    .line 49
+    invoke-virtual {v0, v5, v6}, Lhd7;->k0(J)Lioc;
 
-    .line 13
-    .line 14
-    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
+    .line 50
+    .line 51
+    .line 52
+    move-result-object v3
 
-    .line 15
-    .line 16
-    .line 17
-    move-result p0
+    .line 53
+    new-instance v1, Lu70;
 
-    .line 18
-    xor-int/2addr v0, p0
+    .line 54
+    .line 55
+    const/4 v8, 0x0
 
-    .line 19
-    return v0
-.end method
+    .line 56
+    iget v4, p0, Lt70;->d:I
 
-.method public final toString()Ljava/lang/String;
-    .locals 2
+    .line 57
+    .line 58
+    iget v7, p0, Lt70;->e:I
 
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    .line 59
+    .line 60
+    invoke-direct/range {v1 .. v8}, Lu70;-><init>(Lh5;Lorg/telegram/tgnet/TLObject;IJIB)V
 
-    .line 2
-    .line 3
-    const-string v1, "LibraryVersion{libraryName="
+    .line 61
+    .line 62
+    .line 63
+    invoke-static {v1}, Lgm;->h3(Ljava/lang/Runnable;)V
 
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    .line 64
+    .line 65
+    .line 66
+    return-void
 
-    .line 6
-    .line 7
-    .line 8
-    iget-object v1, p0, Lt70;->a:Ljava/lang/String;
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string v1, ", version="
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    iget-object p0, p0, Lt70;->b:Ljava/lang/String;
-
-    .line 19
-    .line 20
-    const-string v1, "}"
-
-    .line 21
-    .line 22
-    invoke-static {v0, p0, v1}, Lpw;->m(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    .line 23
-    .line 24
-    .line 25
-    move-result-object p0
-
-    .line 26
-    return-object p0
+    .line 67
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

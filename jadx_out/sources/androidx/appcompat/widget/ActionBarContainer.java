@@ -11,58 +11,58 @@ import android.widget.FrameLayout;
 import java.util.WeakHashMap;
 import org.telegram.messenger.web.R;
 import org.telegram.tgnet.TLObject;
-import p000.cz8;
-import p000.mdc;
-import p000.ss9;
-import p000.wc5;
+import p000.gf5;
+import p000.p09;
+import p000.u2f;
+import p000.ut9;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class ActionBarContainer extends FrameLayout {
 
     /* renamed from: a */
-    public boolean f2549a;
+    public boolean f2225a;
 
     /* renamed from: b */
-    public View f2550b;
+    public View f2226b;
 
     /* renamed from: c */
-    public View f2551c;
+    public View f2227c;
 
     /* renamed from: d */
-    public Drawable f2552d;
+    public Drawable f2228d;
 
     /* renamed from: e */
-    public Drawable f2553e;
+    public Drawable f2229e;
 
     /* renamed from: f */
-    public Drawable f2554f;
+    public Drawable f2230f;
 
     /* renamed from: h */
-    public final boolean f2555h;
+    public final boolean f2231h;
 
     /* renamed from: n */
-    public boolean f2556n;
+    public boolean f2232n;
 
     /* renamed from: r */
-    public final int f2557r;
+    public final int f2233r;
 
     public ActionBarContainer(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
-        wc5 wc5Var = new wc5(this);
-        WeakHashMap weakHashMap = mdc.f42107a;
-        setBackground(wc5Var);
-        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, cz8.f10578a);
+        gf5 gf5Var = new gf5(this);
+        WeakHashMap weakHashMap = u2f.f74178a;
+        setBackground(gf5Var);
+        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, p09.f57647a);
         boolean z = false;
-        this.f2552d = obtainStyledAttributes.getDrawable(0);
-        this.f2553e = obtainStyledAttributes.getDrawable(2);
-        this.f2557r = obtainStyledAttributes.getDimensionPixelSize(13, -1);
+        this.f2228d = obtainStyledAttributes.getDrawable(0);
+        this.f2229e = obtainStyledAttributes.getDrawable(2);
+        this.f2233r = obtainStyledAttributes.getDimensionPixelSize(13, -1);
         if (getId() == R.id.split_action_bar) {
-            this.f2555h = true;
-            this.f2554f = obtainStyledAttributes.getDrawable(1);
+            this.f2231h = true;
+            this.f2230f = obtainStyledAttributes.getDrawable(1);
         }
         obtainStyledAttributes.recycle();
-        if (!this.f2555h ? !(this.f2552d != null || this.f2553e != null) : this.f2554f == null) {
+        if (!this.f2231h ? !(this.f2228d != null || this.f2229e != null) : this.f2230f == null) {
             z = true;
         }
         setWillNotDraw(z);
@@ -71,19 +71,19 @@ public class ActionBarContainer extends FrameLayout {
     @Override // android.view.ViewGroup, android.view.View
     public final void drawableStateChanged() {
         super.drawableStateChanged();
-        Drawable drawable = this.f2552d;
+        Drawable drawable = this.f2228d;
         if (drawable != null && drawable.isStateful()) {
-            this.f2552d.setState(getDrawableState());
+            this.f2228d.setState(getDrawableState());
         }
-        Drawable drawable2 = this.f2553e;
+        Drawable drawable2 = this.f2229e;
         if (drawable2 != null && drawable2.isStateful()) {
-            this.f2553e.setState(getDrawableState());
+            this.f2229e.setState(getDrawableState());
         }
-        Drawable drawable3 = this.f2554f;
+        Drawable drawable3 = this.f2230f;
         if (drawable3 == null || !drawable3.isStateful()) {
             return;
         }
-        this.f2554f.setState(getDrawableState());
+        this.f2230f.setState(getDrawableState());
     }
 
     public View getTabContainer() {
@@ -93,15 +93,15 @@ public class ActionBarContainer extends FrameLayout {
     @Override // android.view.ViewGroup, android.view.View
     public final void jumpDrawablesToCurrentState() {
         super.jumpDrawablesToCurrentState();
-        Drawable drawable = this.f2552d;
+        Drawable drawable = this.f2228d;
         if (drawable != null) {
             drawable.jumpToCurrentState();
         }
-        Drawable drawable2 = this.f2553e;
+        Drawable drawable2 = this.f2229e;
         if (drawable2 != null) {
             drawable2.jumpToCurrentState();
         }
-        Drawable drawable3 = this.f2554f;
+        Drawable drawable3 = this.f2230f;
         if (drawable3 != null) {
             drawable3.jumpToCurrentState();
         }
@@ -110,8 +110,8 @@ public class ActionBarContainer extends FrameLayout {
     @Override // android.view.View
     public final void onFinishInflate() {
         super.onFinishInflate();
-        this.f2550b = findViewById(R.id.action_bar);
-        this.f2551c = findViewById(R.id.action_context_bar);
+        this.f2226b = findViewById(R.id.action_bar);
+        this.f2227c = findViewById(R.id.action_context_bar);
     }
 
     @Override // android.view.View
@@ -122,34 +122,34 @@ public class ActionBarContainer extends FrameLayout {
 
     @Override // android.view.ViewGroup
     public final boolean onInterceptTouchEvent(MotionEvent motionEvent) {
-        return this.f2549a || super.onInterceptTouchEvent(motionEvent);
+        return this.f2225a || super.onInterceptTouchEvent(motionEvent);
     }
 
     @Override // android.widget.FrameLayout, android.view.ViewGroup, android.view.View
     public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
         super.onLayout(z, i, i2, i3, i4);
         boolean z2 = true;
-        if (this.f2555h) {
-            Drawable drawable = this.f2554f;
+        if (this.f2231h) {
+            Drawable drawable = this.f2230f;
             if (drawable != null) {
                 drawable.setBounds(0, 0, getMeasuredWidth(), getMeasuredHeight());
             } else {
                 z2 = false;
             }
         } else {
-            if (this.f2552d == null) {
+            if (this.f2228d == null) {
                 z2 = false;
-            } else if (this.f2550b.getVisibility() == 0) {
-                this.f2552d.setBounds(this.f2550b.getLeft(), this.f2550b.getTop(), this.f2550b.getRight(), this.f2550b.getBottom());
+            } else if (this.f2226b.getVisibility() == 0) {
+                this.f2228d.setBounds(this.f2226b.getLeft(), this.f2226b.getTop(), this.f2226b.getRight(), this.f2226b.getBottom());
             } else {
-                View view = this.f2551c;
+                View view = this.f2227c;
                 if (view == null || view.getVisibility() != 0) {
-                    this.f2552d.setBounds(0, 0, 0, 0);
+                    this.f2228d.setBounds(0, 0, 0, 0);
                 } else {
-                    this.f2552d.setBounds(this.f2551c.getLeft(), this.f2551c.getTop(), this.f2551c.getRight(), this.f2551c.getBottom());
+                    this.f2228d.setBounds(this.f2227c.getLeft(), this.f2227c.getTop(), this.f2227c.getRight(), this.f2227c.getBottom());
                 }
             }
-            this.f2556n = false;
+            this.f2232n = false;
         }
         if (z2) {
             invalidate();
@@ -159,11 +159,11 @@ public class ActionBarContainer extends FrameLayout {
     @Override // android.widget.FrameLayout, android.view.View
     public final void onMeasure(int i, int i2) {
         int i3;
-        if (this.f2550b == null && View.MeasureSpec.getMode(i2) == Integer.MIN_VALUE && (i3 = this.f2557r) >= 0) {
+        if (this.f2226b == null && View.MeasureSpec.getMode(i2) == Integer.MIN_VALUE && (i3 = this.f2233r) >= 0) {
             i2 = View.MeasureSpec.makeMeasureSpec(Math.min(i3, View.MeasureSpec.getSize(i2)), TLObject.FLAG_31);
         }
         super.onMeasure(i, i2);
-        if (this.f2550b == null) {
+        if (this.f2226b == null) {
             return;
         }
         View.MeasureSpec.getMode(i2);
@@ -176,21 +176,21 @@ public class ActionBarContainer extends FrameLayout {
     }
 
     public void setPrimaryBackground(Drawable drawable) {
-        Drawable drawable2 = this.f2552d;
+        Drawable drawable2 = this.f2228d;
         if (drawable2 != null) {
             drawable2.setCallback(null);
-            unscheduleDrawable(this.f2552d);
+            unscheduleDrawable(this.f2228d);
         }
-        this.f2552d = drawable;
+        this.f2228d = drawable;
         if (drawable != null) {
             drawable.setCallback(this);
-            View view = this.f2550b;
+            View view = this.f2226b;
             if (view != null) {
-                this.f2552d.setBounds(view.getLeft(), this.f2550b.getTop(), this.f2550b.getRight(), this.f2550b.getBottom());
+                this.f2228d.setBounds(view.getLeft(), this.f2226b.getTop(), this.f2226b.getRight(), this.f2226b.getBottom());
             }
         }
         boolean z = false;
-        if (!this.f2555h ? !(this.f2552d != null || this.f2553e != null) : this.f2554f == null) {
+        if (!this.f2231h ? !(this.f2228d != null || this.f2229e != null) : this.f2230f == null) {
             z = true;
         }
         setWillNotDraw(z);
@@ -200,21 +200,21 @@ public class ActionBarContainer extends FrameLayout {
 
     public void setSplitBackground(Drawable drawable) {
         Drawable drawable2;
-        Drawable drawable3 = this.f2554f;
+        Drawable drawable3 = this.f2230f;
         if (drawable3 != null) {
             drawable3.setCallback(null);
-            unscheduleDrawable(this.f2554f);
+            unscheduleDrawable(this.f2230f);
         }
-        this.f2554f = drawable;
-        boolean z = this.f2555h;
+        this.f2230f = drawable;
+        boolean z = this.f2231h;
         boolean z2 = false;
         if (drawable != null) {
             drawable.setCallback(this);
-            if (z && (drawable2 = this.f2554f) != null) {
+            if (z && (drawable2 = this.f2230f) != null) {
                 drawable2.setBounds(0, 0, getMeasuredWidth(), getMeasuredHeight());
             }
         }
-        if (!z ? !(this.f2552d != null || this.f2553e != null) : this.f2554f == null) {
+        if (!z ? !(this.f2228d != null || this.f2229e != null) : this.f2230f == null) {
             z2 = true;
         }
         setWillNotDraw(z2);
@@ -223,20 +223,20 @@ public class ActionBarContainer extends FrameLayout {
     }
 
     public void setStackedBackground(Drawable drawable) {
-        Drawable drawable2 = this.f2553e;
+        Drawable drawable2 = this.f2229e;
         if (drawable2 != null) {
             drawable2.setCallback(null);
-            unscheduleDrawable(this.f2553e);
+            unscheduleDrawable(this.f2229e);
         }
-        this.f2553e = drawable;
+        this.f2229e = drawable;
         if (drawable != null) {
             drawable.setCallback(this);
-            if (this.f2556n && this.f2553e != null) {
+            if (this.f2232n && this.f2229e != null) {
                 throw null;
             }
         }
         boolean z = false;
-        if (!this.f2555h ? !(this.f2552d != null || this.f2553e != null) : this.f2554f == null) {
+        if (!this.f2231h ? !(this.f2228d != null || this.f2229e != null) : this.f2230f == null) {
             z = true;
         }
         setWillNotDraw(z);
@@ -245,7 +245,7 @@ public class ActionBarContainer extends FrameLayout {
     }
 
     public void setTransitioning(boolean z) {
-        this.f2549a = z;
+        this.f2225a = z;
         setDescendantFocusability(z ? 393216 : 262144);
     }
 
@@ -253,15 +253,15 @@ public class ActionBarContainer extends FrameLayout {
     public void setVisibility(int i) {
         super.setVisibility(i);
         boolean z = i == 0;
-        Drawable drawable = this.f2552d;
+        Drawable drawable = this.f2228d;
         if (drawable != null) {
             drawable.setVisible(z, false);
         }
-        Drawable drawable2 = this.f2553e;
+        Drawable drawable2 = this.f2229e;
         if (drawable2 != null) {
             drawable2.setVisible(z, false);
         }
-        Drawable drawable3 = this.f2554f;
+        Drawable drawable3 = this.f2230f;
         if (drawable3 != null) {
             drawable3.setVisible(z, false);
         }
@@ -277,15 +277,15 @@ public class ActionBarContainer extends FrameLayout {
 
     @Override // android.view.View
     public final boolean verifyDrawable(Drawable drawable) {
-        Drawable drawable2 = this.f2552d;
-        boolean z = this.f2555h;
+        Drawable drawable2 = this.f2228d;
+        boolean z = this.f2231h;
         if (drawable == drawable2 && !z) {
             return true;
         }
-        if (drawable == this.f2553e && this.f2556n) {
+        if (drawable == this.f2229e && this.f2232n) {
             return true;
         }
-        return (drawable == this.f2554f && z) || super.verifyDrawable(drawable);
+        return (drawable == this.f2230f && z) || super.verifyDrawable(drawable);
     }
 
     @Override // android.view.ViewGroup, android.view.ViewParent
@@ -293,7 +293,7 @@ public class ActionBarContainer extends FrameLayout {
         return null;
     }
 
-    public void setTabContainer(ss9 ss9Var) {
+    public void setTabContainer(ut9 ut9Var) {
     }
 
     public ActionBarContainer(Context context) {

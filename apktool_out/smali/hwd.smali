@@ -1,132 +1,168 @@
 .class public final Lhwd;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Llo7;
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# static fields
-.field public static final a:Lhwd;
+# instance fields
+.field public block:[B
+
+.field private flags:I
+
+.field public muted:Z
+
+.field public params:Lmmb;
+
+.field public public_key:[B
+
+.field public random_id:I
+
+.field public video_stopped:Z
 
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 3
+# virtual methods
+.method public final deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+    .locals 0
 
     .line 1
-    new-instance v0, Lhwd;
+    invoke-static {p1, p2, p3}, Lwnc;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lwnc;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public final getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "phone.createConferenceCall"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 3
+
+    .line 1
+    const v0, 0x7d0444bb
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
     .line 5
     .line 6
-    sput-object v0, Lhwd;->a:Lhwd;
-
     .line 7
-    .line 8
-    new-instance v0, Lygd;
+    iget v0, p0, Lhwd;->flags:I
 
+    .line 8
     .line 9
-    .line 10
     const/4 v1, 0x1
 
-    .line 11
-    invoke-direct {v0, v1}, Lygd;-><init>(I)V
+    .line 10
+    iget-boolean v2, p0, Lhwd;->muted:Z
 
+    .line 11
     .line 12
+    invoke-static {v0, v1, v2}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+
     .line 13
     .line 14
-    const-class v1, Lcjd;
-
     .line 15
+    move-result v0
+
     .line 16
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
+    iput v0, p0, Lhwd;->flags:I
 
     .line 17
     .line 18
+    const/4 v1, 0x4
+
     .line 19
-    move-result-object v0
+    iget-boolean v2, p0, Lhwd;->video_stopped:Z
 
     .line 20
-    const/4 v2, 0x2
-
     .line 21
-    invoke-static {v0, v2}, Leqb;->t(Ljava/util/HashMap;I)Lygd;
+    invoke-static {v0, v1, v2}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
 
     .line 22
     .line 23
     .line 24
-    move-result-object v0
+    move-result v0
 
     .line 25
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
+    iput v0, p0, Lhwd;->flags:I
 
     .line 26
     .line 27
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
     .line 28
-    move-result-object v0
-
     .line 29
-    const/4 v2, 0x3
-
     .line 30
-    invoke-static {v0, v2}, Leqb;->t(Ljava/util/HashMap;I)Lygd;
+    iget v0, p0, Lhwd;->random_id:I
 
     .line 31
     .line 32
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
     .line 33
-    move-result-object v0
-
     .line 34
-    invoke-static {v1, v0}, Leqb;->p(Ljava/lang/Class;Lygd;)Ljava/util/HashMap;
-
     .line 35
+    iget v0, p0, Lhwd;->flags:I
+
     .line 36
     .line 37
-    move-result-object v0
+    const/16 v1, 0x8
 
     .line 38
-    invoke-static {v0}, Leqb;->x(Ljava/util/HashMap;)V
-
     .line 39
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
     .line 40
     .line 41
-    return-void
-.end method
+    .line 42
+    move-result v0
 
+    .line 43
+    if-eqz v0, :cond_0
 
-# virtual methods
-.method public final synthetic a(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 0
+    .line 44
+    .line 45
+    iget-object v0, p0, Lhwd;->public_key:[B
 
-    .line 1
-    if-nez p1, :cond_0
+    .line 46
+    .line 47
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeBytes([B)V
 
-    .line 2
-    .line 3
-    check-cast p2, Lmo7;
+    .line 48
+    .line 49
+    .line 50
+    iget-object v0, p0, Lhwd;->block:[B
 
-    .line 4
-    .line 5
-    const/4 p0, 0x0
+    .line 51
+    .line 52
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeByteArray([B)V
 
-    .line 6
-    throw p0
+    .line 53
+    .line 54
+    .line 55
+    iget-object p0, p0, Lhwd;->params:Lmmb;
 
-    .line 7
+    .line 56
+    .line 57
+    invoke-virtual {p0, p1}, Lmmb;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 58
+    .line 59
+    .line 60
     :cond_0
-    new-instance p0, Ljava/lang/ClassCastException;
-
-    .line 8
-    .line 9
-    invoke-direct {p0}, Ljava/lang/ClassCastException;-><init>()V
-
-    .line 10
-    .line 11
-    .line 12
-    throw p0
+    return-void
 .end method

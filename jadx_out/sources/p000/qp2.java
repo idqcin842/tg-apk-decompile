@@ -1,38 +1,18 @@
 package p000;
 
-import java.util.function.LongSupplier;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class qp2 extends gp2 {
+public final class qp2 extends lp2 {
 
     /* renamed from: d */
-    public long f60367d;
-
-    /* renamed from: e */
-    public long f60368e;
-
-    /* renamed from: f */
-    public long f60369f;
+    public float f63588d;
 
     /* renamed from: u */
-    public final rp2 m22809u(up2 up2Var) {
-        long j = this.f60367d;
-        m9748r(j >= this.f60368e && j <= this.f60369f, Long.valueOf(j));
-        final long j2 = this.f60367d;
-        rp2 rp2Var = new rp2(m9749s(), new LongSupplier() { // from class: pp2
-            @Override // java.util.function.LongSupplier
-            public final long getAsLong() {
-                return j2;
-            }
-        }, this.f60368e, this.f60369f, this.f24612a);
-        m9747q(up2Var, rp2Var);
+    public final rp2 m24988u(iv6 iv6Var) {
+        float f = this.f63588d;
+        m15827r(f >= -3.4028235E38f && f <= Float.MAX_VALUE, Float.valueOf(f));
+        rp2 rp2Var = new rp2(m15828s(), this.f41215a, this.f63588d);
+        m15826q(iv6Var, rp2Var);
         return rp2Var;
-    }
-
-    /* renamed from: v */
-    public final void m22810v() {
-        this.f60368e = 0L;
-        this.f60369f = Long.MAX_VALUE;
     }
 }

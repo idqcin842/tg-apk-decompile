@@ -1,39 +1,26 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public enum vrb extends vsb {
-    public vrb() {
-        super("CommentEndDash", 47);
+public final class vrb extends urb {
+    public gub peer;
+
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputDialogPeer";
     }
 
-    @Override // p000.vsb
-    /* renamed from: c */
-    public final void mo1735c(fqb fqbVar, fh1 fh1Var) {
-        upb upbVar = fqbVar.f19385n;
-        char m7539d = fh1Var.m7539d();
-        urb urbVar = vsb.f77736k0;
-        if (m7539d == 0) {
-            fqbVar.m7779m(this);
-            StringBuilder sb = upbVar.f73973e;
-            sb.append('-');
-            sb.append((char) 65533);
-            fqbVar.f19374c = urbVar;
-            return;
-        }
-        if (m7539d == '-') {
-            fqbVar.f19374c = vsb.f77738m0;
-            return;
-        }
-        if (m7539d == 65535) {
-            fqbVar.m7778l(this);
-            fqbVar.m7775i();
-            fqbVar.f19374c = vsb.f77719a;
-        } else {
-            StringBuilder sb2 = upbVar.f73973e;
-            sb2.append('-');
-            sb2.append(m7539d);
-            fqbVar.f19374c = urbVar;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.peer = gub.m9282a(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-55902537);
+        this.peer.serializeToStream(outputSerializedData);
     }
 }

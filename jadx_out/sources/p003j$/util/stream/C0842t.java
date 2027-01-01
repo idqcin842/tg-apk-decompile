@@ -5,23 +5,23 @@ import java.util.function.DoubleToIntFunction;
 import java.util.function.DoubleToLongFunction;
 import java.util.function.DoubleUnaryOperator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.stream.t */
 /* loaded from: classes4.dex */
 public final class C0842t extends AbstractC0718g5 {
 
     /* renamed from: b */
-    public final /* synthetic */ byte f32555b;
+    public final /* synthetic */ byte f32577b;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public /* synthetic */ C0842t(AbstractC0652a abstractC0652a, InterfaceC0788n5 interfaceC0788n5, byte b) {
         super(interfaceC0788n5);
-        this.f32555b = b;
+        this.f32577b = b;
     }
 
     @Override // p003j$.util.stream.InterfaceC0758k5, java.util.function.DoubleConsumer
     public final void accept(double d) {
-        switch (this.f32555b) {
+        switch (this.f32577b) {
             case 0:
                 DoubleUnaryOperator doubleUnaryOperator = null;
                 doubleUnaryOperator.applyAsDouble(d);
@@ -47,28 +47,28 @@ public final class C0842t extends AbstractC0718g5 {
 
     @Override // p003j$.util.stream.AbstractC0718g5, p003j$.util.stream.InterfaceC0788n5
     /* renamed from: n */
-    public final void mo12701n(long j) {
-        switch (this.f32555b) {
+    public final void mo12649n(long j) {
+        switch (this.f32577b) {
             case 3:
-                this.f32380a.mo12701n(-1L);
+                this.f32402a.mo12649n(-1L);
                 break;
             case 4:
-                this.f32380a.mo12701n(-1L);
+                this.f32402a.mo12649n(-1L);
                 break;
             default:
-                super.mo12701n(j);
+                super.mo12649n(j);
                 break;
         }
     }
 
     @Override // p003j$.util.stream.AbstractC0718g5, p003j$.util.stream.InterfaceC0788n5
     /* renamed from: q */
-    public final boolean mo12702q() {
-        switch (this.f32555b) {
+    public final boolean mo12650q() {
+        switch (this.f32577b) {
             case 4:
-                return this.f32380a.mo12702q();
+                return this.f32402a.mo12650q();
             default:
-                return super.mo12702q();
+                return super.mo12650q();
         }
     }
 }

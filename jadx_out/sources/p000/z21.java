@@ -1,30 +1,56 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class z21 extends AbstractC0423ia {
+import java.io.InputStream;
+import java.util.ArrayDeque;
+import java.util.Arrays;
 
-    /* renamed from: c */
-    public final r21 f88781c;
-
-    public z21(int i, r21 r21Var) {
-        super(i, false);
-        this.f88781c = r21Var;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public abstract class z21 {
+    /* renamed from: a */
+    public static byte[] m33420a(ArrayDeque arrayDeque, int i) {
+        if (arrayDeque.isEmpty()) {
+            return new byte[0];
+        }
+        byte[] bArr = (byte[]) arrayDeque.remove();
+        if (bArr.length == i) {
+            return bArr;
+        }
+        int length = i - bArr.length;
+        byte[] copyOf = Arrays.copyOf(bArr, i);
+        while (length > 0) {
+            byte[] bArr2 = (byte[]) arrayDeque.remove();
+            int min = Math.min(length, bArr2.length);
+            System.arraycopy(bArr2, 0, copyOf, i - length, min);
+            length -= min;
+        }
+        return copyOf;
     }
 
-    public final boolean equals(Object obj) {
-        r21 r21Var;
-        if (this == obj) {
-            return true;
+    /* renamed from: b */
+    public static byte[] m33421b(InputStream inputStream) {
+        inputStream.getClass();
+        ArrayDeque arrayDeque = new ArrayDeque(20);
+        int i = 128;
+        int i2 = 0;
+        while (i2 < 2147483639) {
+            int min = Math.min(i, 2147483639 - i2);
+            byte[] bArr = new byte[min];
+            arrayDeque.add(bArr);
+            int i3 = 0;
+            while (i3 < min) {
+                int read = inputStream.read(bArr, i3, min - i3);
+                if (read == -1) {
+                    return m33420a(arrayDeque, i2);
+                }
+                i3 += read;
+                i2 += read;
+            }
+            i = cbh.m3342e(i * (i < 4096 ? 4 : 2));
         }
-        if (obj == null || z21.class != obj.getClass()) {
-            return false;
+        if (inputStream.read() == -1) {
+            return m33420a(arrayDeque, 2147483639);
         }
-        z21 z21Var = (z21) obj;
-        if (this.f29495a != z21Var.f29495a) {
-            return false;
-        }
-        r21 r21Var2 = this.f88781c;
-        return r21Var2 == null || (r21Var = z21Var.f88781c) == null || r21Var2.f61970a == r21Var.f61970a;
+        throw new OutOfMemoryError("input is too large to fit in a byte array");
     }
 }

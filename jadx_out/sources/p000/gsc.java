@@ -1,29 +1,29 @@
 package p000;
 
-import android.graphics.Bitmap;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class gsc {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class gsc extends TLObject {
+    public ArrayList<m6c> passkeys;
 
-    /* renamed from: a */
-    public final g9c f24845a;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "account.passkeys";
+    }
 
-    /* renamed from: b */
-    public int f24846b;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.passkeys = Vector.deserialize(inputSerializedData, new n3c((byte) 27), z);
+    }
 
-    /* renamed from: c */
-    public Bitmap f24847c;
-
-    public gsc(byte b) {
-        switch (b) {
-            case 1:
-                this.f24845a = new g9c();
-                break;
-            default:
-                this.f24845a = new g9c();
-                this.f24846b = -1;
-                break;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-119494116);
+        Vector.serialize(outputSerializedData, this.passkeys);
     }
 }

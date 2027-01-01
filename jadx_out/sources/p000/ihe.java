@@ -1,78 +1,346 @@
 package p000;
 
-import android.graphics.Matrix;
+import android.app.Activity;
+import android.content.Context;
+import android.content.ContextWrapper;
+import android.content.res.Resources;
+import android.graphics.Rect;
+import android.os.Build;
+import android.util.DisplayMetrics;
+import android.util.Log;
+import android.view.MotionEvent;
+import android.view.View;
+import android.view.ViewConfiguration;
+import android.view.ViewGroup;
+import android.view.WindowManager;
+import android.view.accessibility.AccessibilityManager;
+import android.widget.TextView;
+import java.lang.reflect.Method;
+import java.util.WeakHashMap;
+import org.telegram.messenger.web.R;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public abstract class ihe {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ihe implements View.OnLongClickListener, View.OnHoverListener, View.OnAttachStateChangeListener {
+
+    /* renamed from: w */
+    public static ihe f30518w;
+
+    /* renamed from: x */
+    public static ihe f30519x;
+
     /* renamed from: a */
-    public static float[] m11739a(Matrix matrix) {
-        float[] fArr = new float[9];
-        matrix.getValues(fArr);
-        return new float[]{fArr[0], fArr[1], 0.0f, 0.0f, fArr[3], fArr[4], 0.0f, 0.0f, 0.0f, 0.0f, 1.0f, 0.0f, fArr[2], fArr[5], 0.0f, 1.0f};
+    public final View f30520a;
+
+    /* renamed from: b */
+    public final CharSequence f30521b;
+
+    /* renamed from: c */
+    public final int f30522c;
+
+    /* renamed from: d */
+    public final hhe f30523d;
+
+    /* renamed from: e */
+    public final hhe f30524e;
+
+    /* renamed from: f */
+    public int f30525f;
+
+    /* renamed from: h */
+    public int f30526h;
+
+    /* renamed from: n */
+    public jhe f30527n;
+
+    /* renamed from: r */
+    public boolean f30528r;
+
+    /* renamed from: s */
+    public boolean f30529s;
+
+    /* JADX WARN: Type inference failed for: r0v0, types: [hhe] */
+    /* JADX WARN: Type inference failed for: r0v1, types: [hhe] */
+    public ihe(View view, CharSequence charSequence) {
+        final byte b = 0;
+        this.f30523d = new Runnable(this) { // from class: hhe
+
+            /* renamed from: b */
+            public final /* synthetic */ ihe f27087b;
+
+            {
+                this.f27087b = this;
+            }
+
+            @Override // java.lang.Runnable
+            public final void run() {
+                byte b2 = b;
+                ihe iheVar = this.f27087b;
+                switch (b2) {
+                    case 0:
+                        iheVar.m11868c(false);
+                        break;
+                    default:
+                        iheVar.m11867a();
+                        break;
+                }
+            }
+        };
+        final byte b2 = 1;
+        this.f30524e = new Runnable(this) { // from class: hhe
+
+            /* renamed from: b */
+            public final /* synthetic */ ihe f27087b;
+
+            {
+                this.f27087b = this;
+            }
+
+            @Override // java.lang.Runnable
+            public final void run() {
+                byte b22 = b2;
+                ihe iheVar = this.f27087b;
+                switch (b22) {
+                    case 0:
+                        iheVar.m11868c(false);
+                        break;
+                    default:
+                        iheVar.m11867a();
+                        break;
+                }
+            }
+        };
+        this.f30520a = view;
+        this.f30521b = charSequence;
+        ViewConfiguration viewConfiguration = ViewConfiguration.get(view.getContext());
+        Method method = v2f.f77404a;
+        this.f30522c = Build.VERSION.SDK_INT >= 28 ? AbstractC1027lp.m15798q(viewConfiguration) : viewConfiguration.getScaledTouchSlop() / 2;
+        this.f30529s = true;
+        view.setOnLongClickListener(this);
+        view.setOnHoverListener(this);
     }
 
     /* renamed from: b */
-    public static float[] m11740b(float f, float f2) {
-        float f3 = f - 0.0f;
-        float f4 = f2 - 0.0f;
-        return new float[]{2.0f / f3, 0.0f, 0.0f, 0.0f, 0.0f, 2.0f / f4, 0.0f, 0.0f, 0.0f, 0.0f, -1.0f, 0.0f, (-(f + 0.0f)) / f3, (-(f2 + 0.0f)) / f4, -0.0f, 1.0f};
+    public static void m11866b(ihe iheVar) {
+        ihe iheVar2 = f30518w;
+        if (iheVar2 != null) {
+            iheVar2.f30520a.removeCallbacks(iheVar2.f30523d);
+        }
+        f30518w = iheVar;
+        if (iheVar != null) {
+            iheVar.f30520a.postDelayed(iheVar.f30523d, ViewConfiguration.getLongPressTimeout());
+        }
+    }
+
+    /* renamed from: a */
+    public final void m11867a() {
+        ihe iheVar = f30519x;
+        View view = this.f30520a;
+        if (iheVar == this) {
+            f30519x = null;
+            jhe jheVar = this.f30527n;
+            if (jheVar != null) {
+                View view2 = (View) jheVar.f34221c;
+                if (view2.getParent() != null) {
+                    ((WindowManager) ((Context) jheVar.f34220b).getSystemService("window")).removeView(view2);
+                }
+                this.f30527n = null;
+                this.f30529s = true;
+                view.removeOnAttachStateChangeListener(this);
+            } else {
+                Log.e("TooltipCompatHandler", "sActiveHandler.mPopup == null");
+            }
+        }
+        if (f30518w == this) {
+            m11866b(null);
+        }
+        view.removeCallbacks(this.f30524e);
     }
 
     /* renamed from: c */
-    public static float[] m11741c(float[] fArr, float[] fArr2) {
-        float f = fArr[0];
-        float f2 = fArr2[0];
-        float f3 = fArr[4];
-        float f4 = fArr2[1];
-        float f5 = fArr[8];
-        float f6 = fArr2[2];
-        float f7 = fArr[12];
-        float f8 = fArr2[3];
-        float f9 = f7 * f8;
-        float f10 = f9 + (f5 * f6) + (f3 * f4) + (f * f2);
-        float f11 = fArr[1];
-        float f12 = fArr[5];
-        float f13 = fArr[9];
-        float f14 = fArr[13];
-        float f15 = f14 * f8;
-        float f16 = f15 + (f13 * f6) + (f12 * f4) + (f11 * f2);
-        float f17 = fArr[2];
-        float f18 = fArr[6];
-        float f19 = fArr[10];
-        float f20 = fArr[14];
-        float f21 = f20 * f8;
-        float f22 = f21 + (f19 * f6) + (f18 * f4) + (f17 * f2);
-        float f23 = fArr[3];
-        float f24 = fArr[7];
-        float f25 = fArr[11];
-        float f26 = fArr[15];
-        float f27 = f8 * f26;
-        float f28 = f27 + (f6 * f25) + (f4 * f24) + (f2 * f23);
-        float f29 = fArr2[4];
-        float f30 = fArr2[5];
-        float f31 = fArr2[6];
-        float f32 = fArr2[7];
-        float f33 = (f7 * f32) + (f5 * f31) + (f3 * f30) + (f * f29);
-        float f34 = (f14 * f32) + (f13 * f31) + (f12 * f30) + (f11 * f29);
-        float f35 = (f20 * f32) + (f19 * f31) + (f18 * f30) + (f17 * f29);
-        float f36 = f32 * f26;
-        float f37 = f36 + (f31 * f25) + (f30 * f24) + (f29 * f23);
-        float f38 = fArr2[8];
-        float f39 = fArr2[9];
-        float f40 = fArr2[10];
-        float f41 = fArr2[11];
-        float f42 = (f7 * f41) + (f5 * f40) + (f3 * f39) + (f * f38);
-        float f43 = (f14 * f41) + (f13 * f40) + (f12 * f39) + (f11 * f38);
-        float f44 = (f20 * f41) + (f19 * f40) + (f18 * f39) + (f17 * f38);
-        float f45 = f41 * f26;
-        float f46 = f45 + (f40 * f25) + (f39 * f24) + (f38 * f23);
-        float f47 = fArr2[12];
-        float f48 = fArr2[13];
-        float f49 = (f3 * f48) + (f * f47);
-        float f50 = fArr2[14];
-        float f51 = (f5 * f50) + f49;
-        float f52 = fArr2[15];
-        return new float[]{f10, f16, f22, f28, f33, f34, f35, f37, f42, f43, f44, f46, (f7 * f52) + f51, (f14 * f52) + (f13 * f50) + (f12 * f48) + (f11 * f47), (f20 * f52) + (f19 * f50) + (f18 * f48) + (f17 * f47), (f26 * f52) + (f25 * f50) + (f24 * f48) + (f23 * f47)};
+    public final void m11868c(boolean z) {
+        int height;
+        int i;
+        int i2;
+        boolean z2;
+        int i3;
+        int i4;
+        long longPressTimeout;
+        long j;
+        long j2;
+        WeakHashMap weakHashMap = u2f.f74178a;
+        View view = this.f30520a;
+        if (view.isAttachedToWindow()) {
+            m11866b(null);
+            ihe iheVar = f30519x;
+            if (iheVar != null) {
+                iheVar.m11867a();
+            }
+            f30519x = this;
+            this.f30528r = z;
+            jhe jheVar = new jhe(view.getContext());
+            View view2 = (View) jheVar.f34221c;
+            Context context = (Context) jheVar.f34220b;
+            this.f30527n = jheVar;
+            int i5 = this.f30525f;
+            int i6 = this.f30526h;
+            boolean z3 = this.f30528r;
+            WindowManager.LayoutParams layoutParams = (WindowManager.LayoutParams) jheVar.f34223e;
+            if (view2.getParent() != null && view2.getParent() != null) {
+                ((WindowManager) context.getSystemService("window")).removeView(view2);
+            }
+            ((TextView) jheVar.f34222d).setText(this.f30521b);
+            int[] iArr = (int[]) jheVar.f34226h;
+            int[] iArr2 = (int[]) jheVar.f34225g;
+            Rect rect = (Rect) jheVar.f34224f;
+            layoutParams.token = view.getApplicationWindowToken();
+            int dimensionPixelOffset = context.getResources().getDimensionPixelOffset(R.dimen.tooltip_precise_anchor_threshold);
+            if (view.getWidth() < dimensionPixelOffset) {
+                i5 = view.getWidth() / 2;
+            }
+            if (view.getHeight() >= dimensionPixelOffset) {
+                int dimensionPixelOffset2 = context.getResources().getDimensionPixelOffset(R.dimen.tooltip_precise_anchor_extra_offset);
+                height = i6 + dimensionPixelOffset2;
+                i = i6 - dimensionPixelOffset2;
+            } else {
+                height = view.getHeight();
+                i = 0;
+            }
+            layoutParams.gravity = 49;
+            int dimensionPixelOffset3 = context.getResources().getDimensionPixelOffset(z3 ? R.dimen.tooltip_y_offset_touch : R.dimen.tooltip_y_offset_non_touch);
+            View rootView = view.getRootView();
+            ViewGroup.LayoutParams layoutParams2 = rootView.getLayoutParams();
+            int i7 = i5;
+            if (!(layoutParams2 instanceof WindowManager.LayoutParams) || ((WindowManager.LayoutParams) layoutParams2).type != 2) {
+                Context context2 = view.getContext();
+                while (true) {
+                    if (!(context2 instanceof ContextWrapper)) {
+                        break;
+                    }
+                    if (context2 instanceof Activity) {
+                        rootView = ((Activity) context2).getWindow().getDecorView();
+                        break;
+                    }
+                    context2 = ((ContextWrapper) context2).getBaseContext();
+                }
+            }
+            if (rootView == null) {
+                Log.e("TooltipPopup", "Cannot find app view");
+                i4 = 1;
+            } else {
+                rootView.getWindowVisibleDisplayFrame(rect);
+                if (rect.left >= 0 || rect.top >= 0) {
+                    i2 = i;
+                    z2 = z3;
+                    i3 = 0;
+                    i4 = 1;
+                } else {
+                    Resources resources = context.getResources();
+                    i4 = 1;
+                    i2 = i;
+                    z2 = z3;
+                    int identifier = resources.getIdentifier("status_bar_height", "dimen", "android");
+                    int dimensionPixelSize = identifier != 0 ? resources.getDimensionPixelSize(identifier) : 0;
+                    DisplayMetrics displayMetrics = resources.getDisplayMetrics();
+                    i3 = 0;
+                    rect.set(0, dimensionPixelSize, displayMetrics.widthPixels, displayMetrics.heightPixels);
+                }
+                rootView.getLocationOnScreen(iArr);
+                view.getLocationOnScreen(iArr2);
+                int i8 = iArr2[i3] - iArr[i3];
+                iArr2[i3] = i8;
+                iArr2[i4] = iArr2[i4] - iArr[i4];
+                layoutParams.x = (i8 + i7) - (rootView.getWidth() / 2);
+                view2.measure(i3, i3);
+                int measuredHeight = view2.getMeasuredHeight();
+                int i9 = iArr2[i4];
+                int i10 = ((i9 + i2) - dimensionPixelOffset3) - measuredHeight;
+                int i11 = i9 + height + dimensionPixelOffset3;
+                if (z2) {
+                    if (i10 >= 0) {
+                        layoutParams.y = i10;
+                    } else {
+                        layoutParams.y = i11;
+                    }
+                } else if (measuredHeight + i11 <= rect.height()) {
+                    layoutParams.y = i11;
+                } else {
+                    layoutParams.y = i10;
+                }
+            }
+            ((WindowManager) context.getSystemService("window")).addView(view2, layoutParams);
+            view.addOnAttachStateChangeListener(this);
+            if (this.f30528r) {
+                j2 = 2500;
+            } else {
+                if ((view.getWindowSystemUiVisibility() & 1) == i4) {
+                    longPressTimeout = ViewConfiguration.getLongPressTimeout();
+                    j = 3000;
+                } else {
+                    longPressTimeout = ViewConfiguration.getLongPressTimeout();
+                    j = 15000;
+                }
+                j2 = j - longPressTimeout;
+            }
+            hhe hheVar = this.f30524e;
+            view.removeCallbacks(hheVar);
+            view.postDelayed(hheVar, j2);
+        }
+    }
+
+    /* JADX WARN: Code restructure failed: missing block: B:26:0x0061, code lost:
+    
+        if (java.lang.Math.abs(r5 - r3.f30526h) <= r2) goto L27;
+     */
+    @Override // android.view.View.OnHoverListener
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final boolean onHover(View view, MotionEvent motionEvent) {
+        if (this.f30527n == null || !this.f30528r) {
+            View view2 = this.f30520a;
+            AccessibilityManager accessibilityManager = (AccessibilityManager) view2.getContext().getSystemService("accessibility");
+            if (!accessibilityManager.isEnabled() || !accessibilityManager.isTouchExplorationEnabled()) {
+                int action = motionEvent.getAction();
+                if (action != 7) {
+                    if (action == 10) {
+                        this.f30529s = true;
+                        m11867a();
+                        return false;
+                    }
+                } else if (view2.isEnabled() && this.f30527n == null) {
+                    int x = (int) motionEvent.getX();
+                    int y = (int) motionEvent.getY();
+                    if (!this.f30529s) {
+                        int abs = Math.abs(x - this.f30525f);
+                        int i = this.f30522c;
+                        if (abs <= i) {
+                        }
+                    }
+                    this.f30525f = x;
+                    this.f30526h = y;
+                    this.f30529s = false;
+                    m11866b(this);
+                }
+            }
+        }
+        return false;
+    }
+
+    @Override // android.view.View.OnLongClickListener
+    public final boolean onLongClick(View view) {
+        this.f30525f = view.getWidth() / 2;
+        this.f30526h = view.getHeight() / 2;
+        m11868c(true);
+        return true;
+    }
+
+    @Override // android.view.View.OnAttachStateChangeListener
+    public final void onViewDetachedFromWindow(View view) {
+        m11867a();
+    }
+
+    @Override // android.view.View.OnAttachStateChangeListener
+    public final void onViewAttachedToWindow(View view) {
     }
 }

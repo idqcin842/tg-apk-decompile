@@ -1,46 +1,55 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final /* synthetic */ class ky2 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f37998a;
+    public final /* synthetic */ byte f39132a;
 
     /* renamed from: b */
-    public final /* synthetic */ ny2 f37999b;
+    public final /* synthetic */ ly2 f39133b;
 
     /* renamed from: c */
-    public final /* synthetic */ Throwable f38000c;
+    public final /* synthetic */ ow2 f39134c;
 
-    public /* synthetic */ ky2(ny2 ny2Var, Throwable th, byte b) {
-        this.f37998a = b;
-        this.f37999b = ny2Var;
-        this.f38000c = th;
+    public /* synthetic */ ky2(ly2 ly2Var, ow2 ow2Var, byte b) {
+        this.f39132a = b;
+        this.f39133b = ly2Var;
+        this.f39134c = ow2Var;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        byte b = this.f37998a;
-        Throwable th = this.f38000c;
-        ny2 ny2Var = this.f37999b;
+        byte b = this.f39132a;
+        ow2 ow2Var = this.f39134c;
+        ly2 ly2Var = this.f39133b;
         switch (b) {
             case 0:
-                zx2 zx2Var = ny2Var.f47247f;
-                if (zx2Var != null) {
-                    zx2Var.mo1126n(new lx2(new C0303f1((byte) 26), th.getMessage()));
+                xx2 xx2Var = ly2Var.f41942f;
+                if (xx2Var != null) {
+                    xx2Var.mo1694w(ow2Var);
                     return;
                 } else {
-                    co5.m4357c("callback");
+                    xq5.m32175c("callback");
+                    throw null;
+                }
+            case 1:
+                xx2 xx2Var2 = ly2Var.f41942f;
+                if (xx2Var2 != null) {
+                    xx2Var2.mo1694w(ow2Var);
+                    return;
+                } else {
+                    xq5.m32175c("callback");
                     throw null;
                 }
             default:
-                zx2 zx2Var2 = ny2Var.f47247f;
-                if (zx2Var2 != null) {
-                    zx2Var2.mo1126n(new nw2(th.getMessage(), (byte) 2));
+                xx2 xx2Var3 = ly2Var.f41942f;
+                if (xx2Var3 != null) {
+                    xx2Var3.mo1694w(ow2Var);
                     return;
                 } else {
-                    co5.m4357c("callback");
+                    xq5.m32175c("callback");
                     throw null;
                 }
         }

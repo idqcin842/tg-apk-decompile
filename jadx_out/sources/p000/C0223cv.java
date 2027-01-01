@@ -1,36 +1,55 @@
 package p000;
 
-import android.app.Activity;
-import android.graphics.Canvas;
-import android.graphics.RectF;
-import android.view.View;
-import org.telegram.p006ui.C1298o;
+import org.telegram.p006ui.C1290l;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: cv */
 /* loaded from: classes2.dex */
-public final class C0223cv extends View {
+public final class C0223cv extends ilh {
 
     /* renamed from: a */
-    public final RectF f10169a;
+    public final /* synthetic */ byte f9977a;
 
-    public C0223cv(Activity activity) {
-        super(activity);
-        this.f10169a = new RectF();
-        setImportantForAccessibility(2);
+    /* renamed from: b */
+    public final /* synthetic */ C1290l f9978b;
+
+    public /* synthetic */ C0223cv(C1290l c1290l, byte b) {
+        this.f9977a = b;
+        this.f9978b = c1290l;
     }
 
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        int measuredWidth = getMeasuredWidth() / 3;
-        float m16645M = AbstractC1097nl.m16645M(10.0f);
-        RectF rectF = this.f10169a;
-        rectF.set(measuredWidth, AbstractC1097nl.m16645M(8.0f), measuredWidth << 1, m16645M);
-        canvas.drawRoundRect(rectF, AbstractC1097nl.m16645M(1.0f), AbstractC1097nl.m16645M(1.0f), C1298o.f54609t1);
+    @Override // p000.ilh
+    /* renamed from: a */
+    public final void mo4172a(boolean z) {
+        byte b = this.f9977a;
+        C1290l c1290l = this.f9978b;
+        switch (b) {
+            case 0:
+                if (z) {
+                    c1290l.f56542l0.m6096h(false);
+                    break;
+                }
+                break;
+            default:
+                bv0 bv0Var = c1290l.f69433M;
+                if (bv0Var != null) {
+                    bv0Var.f6349F0 = z;
+                    break;
+                }
+                break;
+        }
     }
 
-    @Override // android.view.View
-    public final void onMeasure(int i, int i2) {
-        setMeasuredDimension(View.MeasureSpec.getSize(i), AbstractC1097nl.m16645M(18.0f));
+    @Override // p000.ilh
+    /* renamed from: b */
+    public final void mo4173b() {
+        switch (this.f9977a) {
+            case 0:
+                if (AbstractC0361gm.m8775H3()) {
+                    new q01(this.f9978b.f56541k0, null).m24316i(x96.m31732M0(2131743576, null)).mo11281j();
+                    break;
+                }
+                break;
+        }
     }
 }

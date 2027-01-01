@@ -1,47 +1,69 @@
 package p000;
 
-import android.app.PendingIntent;
-import android.content.Context;
-import android.content.Intent;
-import android.os.Looper;
-import android.os.Message;
-import android.util.Log;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class a4d extends f69 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class a4d extends TLObject {
+    public boolean chat_notifications_enabled;
+    public ArrayList<kjb> chats;
+    public int count;
+    public int flags;
+    public ArrayList<vac> gifts;
+    public String next_offset;
+    public ArrayList<ioc> users;
 
     /* renamed from: a */
-    public final Context f358a;
-
-    /* renamed from: b */
-    public final /* synthetic */ jw4 f359b;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public a4d(jw4 jw4Var, Context context) {
-        super(Looper.myLooper() == null ? Looper.getMainLooper() : Looper.myLooper(), (byte) 1);
-        this.f359b = jw4Var;
-        this.f358a = context.getApplicationContext();
+    public static a4d m192a(InputSerializedData inputSerializedData, int i, boolean z) {
+        a4d a4dVar;
+        if (-1779201615 != i) {
+            a4dVar = null;
+        } else {
+            a4dVar = new a4d();
+            a4dVar.gifts = new ArrayList<>();
+            a4dVar.chats = new ArrayList<>();
+            a4dVar.users = new ArrayList<>();
+        }
+        return (a4d) TLObject.TLdeserialize("payments.savedStarGifts", a4dVar, inputSerializedData, i, z);
     }
 
-    @Override // android.os.Handler
-    public final void handleMessage(Message message) {
-        int i = message.what;
-        if (i != 1) {
-            StringBuilder sb = new StringBuilder(String.valueOf(i).length() + 39);
-            sb.append("Don't know how to handle this message: ");
-            sb.append(i);
-            Log.w("GoogleApiAvailability", sb.toString());
-            return;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "payments.savedStarGifts";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.count = inputSerializedData.readInt32(z);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.chat_notifications_enabled = inputSerializedData.readBool(z);
         }
-        int i2 = kw4.f37894a;
-        jw4 jw4Var = this.f359b;
-        Context context = this.f358a;
-        int m14464c = jw4Var.m14464c(context, i2);
-        int i3 = fx4.f19937e;
-        if (m14464c == 1 || m14464c == 2 || m14464c == 3 || m14464c == 9) {
-            Intent mo13589a = jw4Var.mo13589a(m14464c, context, "n");
-            jw4Var.m13593g(context, m14464c, mo13589a == null ? null : PendingIntent.getActivity(context, 0, mo13589a, 201326592));
+        this.gifts = Vector.deserialize(inputSerializedData, new vyc((byte) 25), z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.next_offset = inputSerializedData.readString(z);
         }
+        this.chats = Vector.deserialize(inputSerializedData, new wod((byte) 24), z);
+        this.users = Vector.deserialize(inputSerializedData, new wod((byte) 17), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1779201615);
+        outputSerializedData.writeInt32(this.flags);
+        outputSerializedData.writeInt32(this.count);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeBool(this.chat_notifications_enabled);
+        }
+        Vector.serialize(outputSerializedData, this.gifts);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeString(this.next_offset);
+        }
+        Vector.serialize(outputSerializedData, this.chats);
+        Vector.serialize(outputSerializedData, this.users);
     }
 }

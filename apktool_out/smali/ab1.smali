@@ -1,127 +1,64 @@
 .class public final Lab1;
-.super Lxab;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/lang/Comparable;
-
-
-# instance fields
-.field public s:J
+.super Ld89;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # virtual methods
-.method public final compareTo(Ljava/lang/Object;)I
-    .locals 5
+.method public final b(Lcom/google/android/gms/cast/MediaError;)V
+    .locals 1
 
     .line 1
-    check-cast p1, Lab1;
+    new-instance p0, Ljava/lang/StringBuilder;
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lux0;->isEndOfStream()Z
+    const-string v0, "Chromecast Media Error: "
+
+    .line 4
+    .line 5
+    invoke-direct {p0, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 9
+    .line 10
+    .line 11
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p0
+
+    .line 15
+    invoke-static {p0}, Lu94;->d(Ljava/lang/String;)V
+
+    .line 16
+    .line 17
+    .line 18
+    return-void
+.end method
+
+.method public final g()V
+    .locals 0
+
+    .line 1
+    const-string p0, "onStatusUpdated"
+
+    .line 2
+    .line 3
+    invoke-static {p0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    move-result v0
+    invoke-static {}, Llp;->E()V
 
     .line 7
-    invoke-virtual {p1}, Lux0;->isEndOfStream()Z
-
     .line 8
     .line 9
-    .line 10
-    move-result v1
-
-    .line 11
-    if-eq v0, v1, :cond_0
-
-    .line 12
-    .line 13
-    invoke-virtual {p0}, Lux0;->isEndOfStream()Z
-
-    .line 14
-    .line 15
-    .line 16
-    move-result p0
-
-    .line 17
-    if-eqz p0, :cond_2
-
-    .line 18
-    .line 19
-    goto :goto_0
-
-    .line 20
-    :cond_0
-    iget-wide v0, p0, Li53;->e:J
-
-    .line 21
-    .line 22
-    iget-wide v2, p1, Li53;->e:J
-
-    .line 23
-    .line 24
-    sub-long/2addr v0, v2
-
-    .line 25
-    const-wide/16 v2, 0x0
-
-    .line 26
-    .line 27
-    cmp-long v4, v0, v2
-
-    .line 28
-    .line 29
-    if-nez v4, :cond_1
-
-    .line 30
-    .line 31
-    iget-wide v0, p0, Lab1;->s:J
-
-    .line 32
-    .line 33
-    iget-wide p0, p1, Lab1;->s:J
-
-    .line 34
-    .line 35
-    sub-long/2addr v0, p0
-
-    .line 36
-    cmp-long p0, v0, v2
-
-    .line 37
-    .line 38
-    if-nez p0, :cond_1
-
-    .line 39
-    .line 40
-    const/4 p0, 0x0
-
-    .line 41
-    return p0
-
-    .line 42
-    :cond_1
-    cmp-long p0, v0, v2
-
-    .line 43
-    .line 44
-    if-lez p0, :cond_2
-
-    .line 45
-    .line 46
-    :goto_0
-    const/4 p0, 0x1
-
-    .line 47
-    return p0
-
-    .line 48
-    :cond_2
-    const/4 p0, -0x1
-
-    .line 49
-    return p0
+    return-void
 .end method

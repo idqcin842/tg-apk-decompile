@@ -1,216 +1,73 @@
-.class public final enum Lwrb;
-.super Lvsb;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Lwrb;
+.super Lurb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# direct methods
-.method public constructor <init>()V
-    .locals 2
-
-    .line 1
-    const-string v0, "CommentEnd"
-
-    .line 2
-    .line 3
-    const/16 v1, 0x30
-
-    .line 4
-    .line 5
-    invoke-direct {p0, v0, v1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
+# instance fields
+.field public community:Lyqb;
 
 
 # virtual methods
-.method public final c(Lfqb;Lfh1;)V
-    .locals 5
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    iget-object v0, p1, Lfqb;->n:Lupb;
+    const-string p0, "inputDialogPeerCommunity"
 
     .line 2
     .line 3
-    invoke-virtual {p2}, Lfh1;->d()C
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 1
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 2
+    .line 3
     .line 4
+    move-result v0
+
     .line 5
+    invoke-static {p1, v0, p2}, Lyqb;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lyqb;
+
     .line 6
-    move-result p2
-
     .line 7
-    sget-object v1, Lvsb;->k0:Lurb;
-
     .line 8
+    move-result-object p1
+
     .line 9
-    const-string v2, "--"
+    iput-object p1, p0, Lwrb;->community:Lyqb;
 
     .line 10
     .line 11
-    if-eqz p2, :cond_4
+    return-void
+.end method
 
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, 0x69ef72c4
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object p0, p0, Lwrb;->community:Lyqb;
+
+    .line 8
+    .line 9
+    invoke-virtual {p0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 10
+    .line 11
     .line 12
-    .line 13
-    const/16 v3, 0x21
-
-    .line 14
-    .line 15
-    if-eq p2, v3, :cond_3
-
-    .line 16
-    .line 17
-    const/16 v3, 0x2d
-
-    .line 18
-    .line 19
-    if-eq p2, v3, :cond_2
-
-    .line 20
-    .line 21
-    const/16 v3, 0x3e
-
-    .line 22
-    .line 23
-    sget-object v4, Lvsb;->a:Lqqb;
-
-    .line 24
-    .line 25
-    if-eq p2, v3, :cond_1
-
-    .line 26
-    .line 27
-    const v3, 0xffff
-
-    .line 28
-    .line 29
-    .line 30
-    if-eq p2, v3, :cond_0
-
-    .line 31
-    .line 32
-    invoke-virtual {p1, p0}, Lfqb;->m(Lvsb;)V
-
-    .line 33
-    .line 34
-    .line 35
-    iget-object p0, v0, Lupb;->e:Ljava/lang/StringBuilder;
-
-    .line 36
-    .line 37
-    invoke-virtual {p0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 38
-    .line 39
-    .line 40
-    invoke-virtual {p0, p2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 41
-    .line 42
-    .line 43
-    iput-object v1, p1, Lfqb;->c:Lvsb;
-
-    .line 44
-    .line 45
-    return-void
-
-    .line 46
-    :cond_0
-    invoke-virtual {p1, p0}, Lfqb;->l(Lvsb;)V
-
-    .line 47
-    .line 48
-    .line 49
-    invoke-virtual {p1}, Lfqb;->i()V
-
-    .line 50
-    .line 51
-    .line 52
-    iput-object v4, p1, Lfqb;->c:Lvsb;
-
-    .line 53
-    .line 54
-    return-void
-
-    .line 55
-    :cond_1
-    invoke-virtual {p1}, Lfqb;->i()V
-
-    .line 56
-    .line 57
-    .line 58
-    iput-object v4, p1, Lfqb;->c:Lvsb;
-
-    .line 59
-    .line 60
-    return-void
-
-    .line 61
-    :cond_2
-    invoke-virtual {p1, p0}, Lfqb;->m(Lvsb;)V
-
-    .line 62
-    .line 63
-    .line 64
-    iget-object p0, v0, Lupb;->e:Ljava/lang/StringBuilder;
-
-    .line 65
-    .line 66
-    invoke-virtual {p0, v3}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 67
-    .line 68
-    .line 69
-    return-void
-
-    .line 70
-    :cond_3
-    invoke-virtual {p1, p0}, Lfqb;->m(Lvsb;)V
-
-    .line 71
-    .line 72
-    .line 73
-    sget-object p0, Lvsb;->n0:Lyrb;
-
-    .line 74
-    .line 75
-    iput-object p0, p1, Lfqb;->c:Lvsb;
-
-    .line 76
-    .line 77
-    return-void
-
-    .line 78
-    :cond_4
-    invoke-virtual {p1, p0}, Lfqb;->m(Lvsb;)V
-
-    .line 79
-    .line 80
-    .line 81
-    iget-object p0, v0, Lupb;->e:Ljava/lang/StringBuilder;
-
-    .line 82
-    .line 83
-    invoke-virtual {p0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 84
-    .line 85
-    .line 86
-    const p2, 0xfffd
-
-    .line 87
-    .line 88
-    .line 89
-    invoke-virtual {p0, p2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 90
-    .line 91
-    .line 92
-    iput-object v1, p1, Lfqb;->c:Lvsb;
-
-    .line 93
-    .line 94
     return-void
 .end method

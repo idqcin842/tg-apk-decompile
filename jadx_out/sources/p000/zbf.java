@@ -1,19 +1,39 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class zbf {
+import android.content.Context;
+import android.view.View;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: c */
-    public static final zbf f89820c = new zbf();
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class zbf extends ycf {
 
-    /* renamed from: a */
-    public volatile Thread f89821a;
+    /* renamed from: q0 */
+    public final /* synthetic */ mcf f93028q0;
 
-    /* renamed from: b */
-    public volatile zbf f89822b;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public zbf(mcf mcfVar, Context context) {
+        super(context);
+        this.f93028q0 = mcfVar;
+    }
 
-    public zbf() {
-        bcf.f5370f.mo14593d(this, Thread.currentThread());
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        super.onMeasure(i, 0);
+        mcf mcfVar = this.f93028q0;
+        if (mcfVar.f43515r <= 0 || getMeasuredHeight() <= mcfVar.f43515r) {
+            return;
+        }
+        int paddingRight = getPaddingRight() + getPaddingLeft();
+        int paddingBottom = getPaddingBottom() + getPaddingTop();
+        super.onMeasure(View.MeasureSpec.makeMeasureSpec(paddingRight + ((int) ((getMeasuredWidth() - paddingRight) * (Math.max(0, mcfVar.f43515r - paddingBottom) / Math.max(1, getMeasuredHeight() - paddingBottom)))), TLObject.FLAG_30), 0);
+    }
+
+    @Override // p000.ycf
+    public final void setStickerStyle(float[] fArr) {
+        super.setStickerStyle(fArr);
+        mcf mcfVar = this.f93028q0;
+        mcfVar.m16414n1(mcfVar.f43452I0);
+        mcfVar.m16415o1(fArr);
     }
 }

@@ -1,24 +1,53 @@
 package p000;
 
-import android.content.Context;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class oec extends yec {
+public class oec extends ydc {
+    public int date;
+    public int flags;
+    public TLRPC.TL_textWithEntities message;
+    public u6c recipient_id;
+    public u6c sender_id;
 
-    /* renamed from: u0 */
-    public final /* synthetic */ zec f48754u0;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public oec(zec zecVar, Context context, boolean z, int i, ckb ckbVar) {
-        super(i, ckbVar, context, z);
-        this.f48754u0 = zecVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "starGiftAttributeOriginalDetails";
     }
 
-    @Override // p000.yec
-    /* renamed from: f */
-    public final void mo17449f(float f, int i, int i2) {
-        super.mo17449f(f, i, i2);
-        this.f48754u0.mo24845z(f <= 0.5f ? i : i2, i < i2);
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        if (TLObject.hasFlag(readInt32, 1)) {
+            this.sender_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        this.recipient_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.date = inputSerializedData.readInt32(z);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.message = TLRPC.TL_textWithEntities.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-524291476);
+        int flag = TLObject.setFlag(this.flags, 1, this.sender_id != null);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.message != null);
+        this.flags = flag2;
+        outputSerializedData.writeInt32(flag2);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.sender_id.serializeToStream(outputSerializedData);
+        }
+        this.recipient_id.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.date);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.message.serializeToStream(outputSerializedData);
+        }
     }
 }

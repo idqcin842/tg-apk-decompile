@@ -1,176 +1,176 @@
 .class public Lorg/telegram/ui/Components/FragmentContextView;
 .super Landroid/widget/FrameLayout;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lvk7;
+.implements Ltm7;
 .implements Lorg/telegram/messenger/voip/VoIPService$StateListener;
 .implements Lorg/telegram/messenger/voip/GroupCallMessagesController$CallMessageListener;
-.implements Lzjb;
+.implements Lp7e;
 
 
 # static fields
-.field public static final W0:[F
+.field public static final Z0:[F
 
 
 # instance fields
 .field public A0:Z
 
-.field public B0:Lxc5;
+.field public B0:Z
 
-.field public C0:Landroid/view/ViewGroup;
+.field public C0:Z
 
-.field public D0:J
+.field public D0:Z
 
-.field public E:Lhz8;
+.field public E0:Lhf5;
 
-.field public E0:Ltc0;
+.field public F0:Landroid/view/ViewGroup;
 
-.field public F:Landroid/widget/ImageView;
+.field public G0:J
 
-.field public F0:Landroid/graphics/PorterDuffColorFilter;
+.field public H:Lu09;
 
-.field public G:Lr7;
+.field public H0:Luk9;
 
-.field public G0:Landroid/graphics/PorterDuffColorFilter;
+.field public I:Landroid/widget/ImageView;
 
-.field public H:Lhla;
+.field public I0:Landroid/graphics/PorterDuffColorFilter;
 
-.field public H0:I
+.field public J:Lp7;
 
-.field public I:Lv7;
+.field public J0:Landroid/graphics/PorterDuffColorFilter;
 
-.field public I0:I
+.field public K:Lwla;
 
-.field public final J:[Lp7;
+.field public K0:I
 
-.field public J0:I
+.field public L:Lt7;
 
-.field public K:Landroid/widget/FrameLayout;
+.field public L0:I
 
-.field public final K0:[Lwk7;
+.field public final M:[Ln7;
 
-.field public L:Landroid/widget/ImageView;
+.field public M0:I
 
-.field public L0:Livc;
+.field public N:Landroid/widget/FrameLayout;
 
-.field public M:Ldu0;
+.field public final N0:[Lum7;
 
-.field public M0:F
+.field public O:Landroid/widget/ImageView;
 
-.field public N:I
+.field public O0:Llkf;
 
-.field public N0:F
+.field public P:Ltu0;
 
-.field public O:Lfb1;
-
-.field public O0:Z
-
-.field public P:Z
-
-.field public P0:Z
+.field public P0:F
 
 .field public Q:I
 
-.field public final Q0:Landroid/graphics/Paint;
+.field public Q0:F
 
-.field public R:Lw07;
+.field public R:Lqb1;
 
 .field public R0:Z
 
-.field public S:F
+.field public S:Z
 
-.field public S0:I
+.field public S0:Z
 
-.field public T:Z
+.field public T:I
 
-.field public T0:F
+.field public final T0:Landroid/graphics/Paint;
 
-.field public U:I
+.field public U:Lh27;
 
-.field public final U0:Ly79;
+.field public U0:Z
 
-.field public V:Ljava/lang/String;
+.field public V:F
 
 .field public V0:I
 
 .field public W:Z
 
-.field public final a:Lb81;
+.field public W0:F
 
-.field public a0:Z
+.field public final X0:Le99;
+
+.field public Y0:I
+
+.field public final a:Lo81;
+
+.field public a0:I
 
 .field public b:Landroid/widget/ImageView;
 
-.field public b0:Lw90;
+.field public b0:Ljava/lang/String;
 
-.field public c:Lid8;
+.field public c:Lze8;
 
-.field public c0:Landroid/graphics/Paint;
+.field public c0:Z
 
-.field public d:Lcl4;
+.field public d:Lum4;
 
-.field public d0:Landroid/graphics/LinearGradient;
+.field public d0:Z
 
-.field public e:Lcl4;
+.field public e:Lum4;
 
-.field public e0:Landroid/graphics/Matrix;
+.field public e0:Lsa0;
 
 .field public f:Landroid/animation/AnimatorSet;
 
-.field public f0:I
+.field public f0:Landroid/graphics/Paint;
 
-.field public g0:Landroid/text/TextPaint;
+.field public g0:Landroid/graphics/LinearGradient;
 
 .field public final h:Lorg/telegram/ui/ActionBar/e;
 
-.field public h0:Z
+.field public h0:Landroid/graphics/Matrix;
 
-.field public i0:Z
+.field public i0:I
 
-.field public final j0:Lsn;
+.field public j0:Landroid/text/TextPaint;
 
-.field public k0:Lt11;
+.field public k0:Z
 
 .field public l0:Z
 
-.field public final m0:Lal4;
+.field public final m0:Lno;
 
-.field public final n:Lew1;
+.field public final n:Lgw1;
 
-.field public final n0:I
+.field public n0:Li21;
 
-.field public final o0:Z
+.field public o0:Z
 
-.field public p0:Lgl4;
+.field public final p0:Ltm4;
 
-.field public final q0:Lckb;
+.field public final q0:I
 
-.field public r:Lbl4;
+.field public r:Lfx9;
 
-.field public r0:Z
+.field public final r0:Z
 
-.field public s:Lz5;
+.field public s:Ly5;
 
-.field public s0:I
+.field public s0:Lym4;
 
-.field public final t0:Lmp3;
+.field public final t0:Ls7e;
 
-.field public final u0:Lao;
+.field public u0:Z
 
-.field public final v0:Lao;
+.field public v0:I
 
 .field public w:Landroid/view/View;
 
-.field public w0:Z
+.field public final w0:Ltm4;
 
-.field public x:Lkz8;
+.field public x:Lx09;
 
-.field public x0:Z
+.field public final x0:Lvo;
 
-.field public y:Lel4;
+.field public y:Lwm4;
 
-.field public y0:Z
+.field public final y0:Lvo;
 
 .field public z0:Z
 
@@ -192,7 +192,7 @@
     .line 5
     .line 6
     .line 7
-    sput-object v0, Lorg/telegram/ui/Components/FragmentContextView;->W0:[F
+    sput-object v0, Lorg/telegram/ui/Components/FragmentContextView;->Z0:[F
 
     .line 8
     .line 9
@@ -213,7 +213,289 @@
     .end array-data
 .end method
 
-.method public constructor <init>(Landroid/content/Context;Lgf3;Z)V
+.method public constructor <init>(Landroid/content/Context;Lorg/telegram/ui/ActionBar/e;Landroid/widget/FrameLayout;ZLs7e;)V
+    .locals 6
+
+    .line 1
+    invoke-direct {p0, p1}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
+
+    .line 2
+    .line 3
+    .line 4
+    new-instance p1, Lo81;
+
+    .line 5
+    .line 6
+    invoke-direct {p1}, Lo81;-><init>()V
+
+    .line 7
+    .line 8
+    .line 9
+    iput-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->a:Lo81;
+
+    .line 10
+    .line 11
+    const/4 p1, 0x6
+
+    .line 12
+    new-array p1, p1, [Ln7;
+
+    .line 13
+    .line 14
+    iput-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->M:[Ln7;
+
+    .line 15
+    .line 16
+    const/4 p1, -0x1
+
+    .line 17
+    iput p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->T:I
+
+    .line 18
+    .line 19
+    iput p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
+
+    .line 20
+    .line 21
+    const/4 v0, 0x1
+
+    .line 22
+    iput-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->d0:Z
+
+    .line 23
+    .line 24
+    new-instance v1, Lno;
+
+    .line 25
+    .line 26
+    const/4 v2, 0x0
+
+    .line 27
+    invoke-direct {v1, v2, v0, v0}, Lno;-><init>(ZZZ)V
+
+    .line 28
+    .line 29
+    .line 30
+    iput-object v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->m0:Lno;
+
+    .line 31
+    .line 32
+    new-instance v1, Ltm4;
+
+    .line 33
+    .line 34
+    invoke-direct {v1, p0, v2}, Ltm4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
+
+    .line 35
+    .line 36
+    .line 37
+    iput-object v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->p0:Ltm4;
+
+    .line 38
+    .line 39
+    sget v1, Lsue;->w0:I
+
+    .line 40
+    .line 41
+    iput v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->q0:I
+
+    .line 42
+    .line 43
+    iput p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->v0:I
+
+    .line 44
+    .line 45
+    new-instance p1, Ltm4;
+
+    .line 46
+    .line 47
+    invoke-direct {p1, p0, v0}, Ltm4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
+
+    .line 48
+    .line 49
+    .line 50
+    iput-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->w0:Ltm4;
+
+    .line 51
+    .line 52
+    new-instance p1, Lvo;
+
+    .line 53
+    .line 54
+    const/4 v1, 0x0
+
+    .line 55
+    invoke-direct {p1, v1}, Lvo;-><init>([I)V
+
+    .line 56
+    .line 57
+    .line 58
+    iput-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->x0:Lvo;
+
+    .line 59
+    .line 60
+    new-instance p1, Lvo;
+
+    .line 61
+    .line 62
+    sget v1, Lxm7;->B:I
+
+    .line 63
+    .line 64
+    filled-new-array {v1}, [I
+
+    .line 65
+    .line 66
+    .line 67
+    move-result-object v1
+
+    .line 68
+    invoke-direct {p1, v1}, Lvo;-><init>([I)V
+
+    .line 69
+    .line 70
+    .line 71
+    iput-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->y0:Lvo;
+
+    .line 72
+    .line 73
+    const/4 p1, 0x4
+
+    .line 74
+    new-array p1, p1, [Lum7;
+
+    .line 75
+    .line 76
+    iput-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->N0:[Lum7;
+
+    .line 77
+    .line 78
+    new-instance p1, Landroid/graphics/Paint;
+
+    .line 79
+    .line 80
+    invoke-direct {p1, v0}, Landroid/graphics/Paint;-><init>(I)V
+
+    .line 81
+    .line 82
+    .line 83
+    iput-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->T0:Landroid/graphics/Paint;
+
+    .line 84
+    .line 85
+    iput v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->V0:I
+
+    .line 86
+    .line 87
+    new-instance p1, Le99;
+
+    .line 88
+    .line 89
+    new-instance v1, Lom4;
+
+    .line 90
+    .line 91
+    invoke-direct {v1, p0}, Lom4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;)V
+
+    .line 92
+    .line 93
+    .line 94
+    sget-object v3, Lb03;->h:Lb03;
+
+    .line 95
+    .line 96
+    const-wide/16 v4, 0x1c2
+
+    .line 97
+    .line 98
+    invoke-direct {p1, v1, v3, v4, v5}, Le99;-><init>(Ld99;Landroid/view/animation/Interpolator;J)V
+
+    .line 99
+    .line 100
+    .line 101
+    iput-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->X0:Le99;
+
+    .line 102
+    .line 103
+    iput v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->Y0:I
+
+    .line 104
+    .line 105
+    iput-object p5, p0, Lorg/telegram/ui/Components/FragmentContextView;->t0:Ls7e;
+
+    .line 106
+    .line 107
+    iput-object p2, p0, Lorg/telegram/ui/Components/FragmentContextView;->h:Lorg/telegram/ui/ActionBar/e;
+
+    .line 108
+    .line 109
+    instance-of p1, p2, Lgw1;
+
+    .line 110
+    .line 111
+    if-eqz p1, :cond_0
+
+    .line 112
+    .line 113
+    move-object p1, p2
+
+    .line 114
+    check-cast p1, Lgw1;
+
+    .line 115
+    .line 116
+    iput-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->n:Lgw1;
+
+    .line 117
+    .line 118
+    :cond_0
+    iput-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
+
+    .line 119
+    .line 120
+    iput-boolean p4, p0, Lorg/telegram/ui/Components/FragmentContextView;->r0:Z
+
+    .line 121
+    .line 122
+    if-nez p3, :cond_1
+
+    .line 123
+    .line 124
+    invoke-virtual {p2}, Lorg/telegram/ui/ActionBar/e;->getFragmentView()Landroid/view/View;
+
+    .line 125
+    .line 126
+    .line 127
+    move-result-object p1
+
+    .line 128
+    check-cast p1, Landroid/view/ViewGroup;
+
+    .line 129
+    .line 130
+    invoke-virtual {p1, v2}, Landroid/view/ViewGroup;->setClipToPadding(Z)V
+
+    .line 131
+    .line 132
+    .line 133
+    :cond_1
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 134
+    .line 135
+    .line 136
+    move-result-object p1
+
+    .line 137
+    invoke-virtual {p0, p1}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
+
+    .line 138
+    .line 139
+    .line 140
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Lpg3;Z)V
     .locals 6
 
     const/4 v3, 0x0
@@ -228,295 +510,9 @@
 
     move v4, p3
 
-    .line 143
-    invoke-direct/range {v0 .. v5}, Lorg/telegram/ui/Components/FragmentContextView;-><init>(Landroid/content/Context;Lorg/telegram/ui/ActionBar/e;Landroid/widget/FrameLayout;ZLckb;)V
-
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/content/Context;Lorg/telegram/ui/ActionBar/e;Landroid/widget/FrameLayout;ZLckb;)V
-    .locals 6
-
-    .line 1
-    invoke-direct {p0, p1}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
-
-    .line 2
-    .line 3
-    .line 4
-    new-instance p1, Lb81;
-
-    .line 5
-    .line 6
-    invoke-direct {p1}, Lb81;-><init>()V
-
-    .line 7
-    .line 8
-    .line 9
-    iput-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->a:Lb81;
-
-    .line 10
-    .line 11
-    const/4 p1, 0x6
-
-    .line 12
-    new-array p1, p1, [Lp7;
-
-    .line 13
-    .line 14
-    iput-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->J:[Lp7;
-
-    .line 15
-    .line 16
-    const/4 p1, -0x1
-
-    .line 17
-    iput p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->Q:I
-
-    .line 18
-    .line 19
-    iput p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
-
-    .line 20
-    .line 21
-    const/4 v0, 0x1
-
-    .line 22
-    iput-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->a0:Z
-
-    .line 23
-    .line 24
-    new-instance v1, Lsn;
-
-    .line 25
-    .line 26
-    const/4 v2, 0x0
-
-    .line 27
-    invoke-direct {v1, v2, v0, v0}, Lsn;-><init>(ZZZ)V
-
-    .line 28
-    .line 29
-    .line 30
-    iput-object v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->j0:Lsn;
-
-    .line 31
-    .line 32
-    new-instance v1, Lal4;
-
-    .line 33
-    .line 34
-    invoke-direct {v1, p0}, Lal4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;)V
-
-    .line 35
-    .line 36
-    .line 37
-    iput-object v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->m0:Lal4;
-
-    .line 38
-    .line 39
-    sget v1, Le7c;->t0:I
-
-    .line 40
-    .line 41
-    iput v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->n0:I
-
-    .line 42
-    .line 43
-    iput p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->s0:I
-
-    .line 44
-    .line 45
-    new-instance p1, Lmp3;
-
-    .line 46
-    .line 47
-    const/16 v1, 0x9
-
-    .line 48
-    .line 49
-    invoke-direct {p1, p0, v1}, Lmp3;-><init>(Ljava/lang/Object;B)V
-
-    .line 50
-    .line 51
-    .line 52
-    iput-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->t0:Lmp3;
-
-    .line 53
-    .line 54
-    new-instance p1, Lao;
-
-    .line 55
-    .line 56
-    const/4 v1, 0x0
-
-    .line 57
-    invoke-direct {p1, v1}, Lao;-><init>([I)V
-
-    .line 58
-    .line 59
-    .line 60
-    iput-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->u0:Lao;
-
-    .line 61
-    .line 62
-    new-instance p1, Lao;
-
-    .line 63
-    .line 64
-    sget v1, Lzk7;->B:I
-
-    .line 65
-    .line 66
-    filled-new-array {v1}, [I
-
-    .line 67
-    .line 68
-    .line 69
-    move-result-object v1
-
-    .line 70
-    invoke-direct {p1, v1}, Lao;-><init>([I)V
-
-    .line 71
-    .line 72
-    .line 73
-    iput-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->v0:Lao;
-
-    .line 74
-    .line 75
-    const/4 p1, 0x4
-
-    .line 76
-    new-array p1, p1, [Lwk7;
-
-    .line 77
-    .line 78
-    iput-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->K0:[Lwk7;
-
-    .line 79
-    .line 80
-    new-instance p1, Landroid/graphics/Paint;
-
-    .line 81
-    .line 82
-    invoke-direct {p1, v0}, Landroid/graphics/Paint;-><init>(I)V
-
-    .line 83
-    .line 84
-    .line 85
-    iput-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->Q0:Landroid/graphics/Paint;
-
-    .line 86
-    .line 87
-    iput v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->S0:I
-
-    .line 88
-    .line 89
-    new-instance p1, Ly79;
-
-    .line 90
-    .line 91
-    new-instance v1, Lvk4;
-
-    .line 92
-    .line 93
-    invoke-direct {v1, p0}, Lvk4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;)V
-
-    .line 94
-    .line 95
-    .line 96
-    sget-object v3, Ld03;->h:Ld03;
-
-    .line 97
-    .line 98
-    const-wide/16 v4, 0x1c2
-
-    .line 99
-    .line 100
-    invoke-direct {p1, v1, v3, v4, v5}, Ly79;-><init>(Lx79;Landroid/view/animation/Interpolator;J)V
-
-    .line 101
-    .line 102
-    .line 103
-    iput-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->U0:Ly79;
-
-    .line 104
-    .line 105
-    iput v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->V0:I
-
-    .line 106
-    .line 107
-    iput-object p5, p0, Lorg/telegram/ui/Components/FragmentContextView;->q0:Lckb;
-
-    .line 108
-    .line 109
-    iput-object p2, p0, Lorg/telegram/ui/Components/FragmentContextView;->h:Lorg/telegram/ui/ActionBar/e;
-
-    .line 110
-    .line 111
-    instance-of p1, p2, Lew1;
-
-    .line 112
-    .line 113
-    if-eqz p1, :cond_0
-
-    .line 114
-    .line 115
-    move-object p1, p2
-
-    .line 116
-    check-cast p1, Lew1;
-
-    .line 117
-    .line 118
-    iput-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->n:Lew1;
-
-    .line 119
-    .line 120
-    :cond_0
-    iput-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
-
-    .line 121
-    .line 122
-    iput-boolean p4, p0, Lorg/telegram/ui/Components/FragmentContextView;->o0:Z
-
-    .line 123
-    .line 124
-    if-nez p3, :cond_1
-
-    .line 125
-    .line 126
-    invoke-virtual {p2}, Lorg/telegram/ui/ActionBar/e;->getFragmentView()Landroid/view/View;
-
-    .line 127
-    .line 128
-    .line 129
-    move-result-object p1
-
-    .line 130
-    check-cast p1, Landroid/view/ViewGroup;
-
-    .line 131
-    .line 132
-    invoke-virtual {p1, v2}, Landroid/view/ViewGroup;->setClipToPadding(Z)V
-
-    .line 133
-    .line 134
-    .line 135
-    :cond_1
-    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 136
-    .line 137
-    .line 138
-    move-result-object p1
-
-    .line 139
-    invoke-virtual {p0, p1}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
-
-    .line 140
     .line 141
-    .line 142
+    invoke-direct/range {v0 .. v5}, Lorg/telegram/ui/Components/FragmentContextView;-><init>(Landroid/content/Context;Lorg/telegram/ui/ActionBar/e;Landroid/widget/FrameLayout;ZLs7e;)V
+
     return-void
 .end method
 
@@ -524,14 +520,14 @@
     .locals 2
 
     .line 1
-    iget v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 2
     .line 3
     const/4 v1, 0x4
 
     .line 4
-    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->q0:Lckb;
+    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->t0:Ls7e;
 
     .line 5
     .line 6
@@ -539,11 +535,11 @@
 
     .line 7
     .line 8
-    sget v0, Lgkb;->t7:I
+    sget v0, Lw7e;->n7:I
 
     .line 9
     .line 10
-    invoke-static {v0, p0}, Lgkb;->w0(ILckb;)I
+    invoke-static {v0, p0}, Lw7e;->u0(ILs7e;)I
 
     .line 11
     .line 12
@@ -569,11 +565,11 @@
 
     .line 20
     .line 21
-    sget v0, Lgkb;->u7:I
+    sget v0, Lw7e;->o7:I
 
     .line 22
     .line 23
-    invoke-static {v0, p0}, Lgkb;->w0(ILckb;)I
+    invoke-static {v0, p0}, Lw7e;->u0(ILs7e;)I
 
     .line 24
     .line 25
@@ -585,11 +581,11 @@
 
     .line 28
     :cond_1
-    sget v0, Lgkb;->A7:I
+    sget v0, Lw7e;->u7:I
 
     .line 29
     .line 30
-    invoke-static {v0, p0}, Lgkb;->w0(ILckb;)I
+    invoke-static {v0, p0}, Lw7e;->u0(ILs7e;)I
 
     .line 31
     .line 32
@@ -645,7 +641,7 @@
     .locals 1
 
     .line 1
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 2
     .line 3
@@ -653,7 +649,7 @@
     move-result-object v0
 
     .line 5
-    iget-object v0, v0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v0, v0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 6
     .line 7
@@ -661,11 +657,11 @@
 
     .line 8
     .line 9
-    iget-object v0, v0, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v0, v0, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 10
     .line 11
-    invoke-static {v0}, Lw07;->R4(Lorg/telegram/tgnet/TLRPC$Message;)Z
+    invoke-static {v0}, Lh27;->e5(Lorg/telegram/tgnet/TLRPC$Message;)Z
 
     .line 12
     .line 13
@@ -708,7 +704,7 @@
     move-result-object v1
 
     .line 7
-    iget-boolean v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iget-boolean v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 8
     .line 9
@@ -716,7 +712,7 @@
 
     .line 10
     .line 11
-    iget v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 12
     .line 13
@@ -816,7 +812,7 @@
     .line 56
     .line 57
     :goto_0
-    invoke-static {}, Lf75;->d()Z
+    invoke-static {}, Laa5;->d()Z
 
     .line 58
     .line 59
@@ -824,7 +820,7 @@
     move-result v5
 
     .line 61
-    iget-object v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->n:Lew1;
+    iget-object v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->n:Lgw1;
 
     .line 62
     .line 63
@@ -846,7 +842,7 @@
 
     .line 69
     :cond_3
-    sget-boolean v5, Lw55;->p5:Z
+    sget-boolean v5, Lv85;->s5:Z
 
     .line 70
     .line 71
@@ -854,7 +850,7 @@
 
     .line 72
     .line 73
-    iget-boolean v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->a0:Z
+    iget-boolean v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->d0:Z
 
     .line 74
     .line 75
@@ -893,7 +889,7 @@
 
     .line 89
     .line 90
-    iget-object v8, v1, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lfa2;
+    iget-object v8, v1, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lga2;
 
     .line 91
     .line 92
@@ -901,11 +897,11 @@
 
     .line 93
     .line 94
-    iget-object v8, v8, Lfa2;->b:Lorg/telegram/tgnet/TLRPC$GroupCall;
+    iget-object v8, v8, Lga2;->b:Lrpb;
 
     .line 95
     .line 96
-    instance-of v8, v8, Lorg/telegram/tgnet/TLRPC$TL_groupCallDiscarded;
+    instance-of v8, v8, Lbqb;
 
     .line 97
     .line 98
@@ -929,7 +925,7 @@
 
     .line 106
     .line 107
-    sget-boolean v8, Lw55;->p5:Z
+    sget-boolean v8, Lv85;->s5:Z
 
     .line 108
     .line 109
@@ -937,7 +933,7 @@
 
     .line 110
     .line 111
-    iget-boolean v8, v0, Lorg/telegram/ui/Components/FragmentContextView;->a0:Z
+    iget-boolean v8, v0, Lorg/telegram/ui/Components/FragmentContextView;->d0:Z
 
     .line 112
     .line 113
@@ -953,7 +949,7 @@
 
     .line 118
     .line 119
-    invoke-interface {v6}, Lew1;->getGroupCall()Lfa2;
+    invoke-interface {v6}, Lgw1;->getGroupCall()Lga2;
 
     .line 120
     .line 121
@@ -965,7 +961,7 @@
 
     .line 124
     .line 125
-    invoke-virtual {v8}, Lfa2;->A()Z
+    invoke-virtual {v8}, Lga2;->A()Z
 
     .line 126
     .line 127
@@ -988,7 +984,7 @@
 
     .line 134
     :goto_3
-    iget-object v9, v0, Lorg/telegram/ui/Components/FragmentContextView;->u0:Lao;
+    iget-object v9, v0, Lorg/telegram/ui/Components/FragmentContextView;->x0:Lvo;
 
     .line 135
     .line 136
@@ -1016,7 +1012,7 @@
 
     .line 145
     .line 146
-    iget-boolean v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iget-boolean v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 147
     .line 148
@@ -1028,7 +1024,7 @@
 
     .line 151
     .line 152
-    iget v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 153
     .line 154
@@ -1037,7 +1033,7 @@
     .line 155
     .line 156
     :cond_7
-    iget v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 157
     .line 158
@@ -1054,7 +1050,7 @@
     .line 163
     .line 164
     :cond_8
-    iput-boolean v7, v0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iput-boolean v7, v0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 165
     .line 166
@@ -1110,7 +1106,7 @@
     .line 190
     .line 191
     :cond_b
-    invoke-virtual {v9}, Lao;->d()V
+    invoke-virtual {v9}, Lvo;->d()V
 
     .line 192
     .line 193
@@ -1177,7 +1173,7 @@
 
     .line 225
     .line 226
-    sget-object v4, Ld03;->f:Ld03;
+    sget-object v4, Lb03;->f:Lb03;
 
     .line 227
     .line 228
@@ -1190,11 +1186,11 @@
 
     .line 232
     .line 233
-    new-instance v4, Lzk4;
+    new-instance v4, Lsm4;
 
     .line 234
     .line 235
-    invoke-direct {v4, v0, v14}, Lzk4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
+    invoke-direct {v4, v0, v14}, Lsm4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
 
     .line 236
     .line 237
@@ -1221,7 +1217,7 @@
 
     .line 248
     .line 249
-    iget v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 250
     .line 251
@@ -1242,7 +1238,7 @@
     .line 258
     .line 259
     :cond_d
-    iput-boolean v7, v0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iput-boolean v7, v0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 260
     .line 261
@@ -1261,7 +1257,7 @@
 
     .line 267
     .line 268
-    invoke-interface {v6}, Lew1;->K()Z
+    invoke-interface {v6}, Lgw1;->Q()Z
 
     .line 269
     .line 270
@@ -1273,7 +1269,7 @@
 
     .line 273
     .line 274
-    invoke-static {}, Lf75;->d()Z
+    invoke-static {}, Laa5;->d()Z
 
     .line 275
     .line 276
@@ -1285,7 +1281,7 @@
 
     .line 279
     .line 280
-    invoke-static {v2}, La01;->b0(Lorg/telegram/ui/ActionBar/e;)La01;
+    invoke-static {v2}, Lq01;->b0(Lorg/telegram/ui/ActionBar/e;)Lq01;
 
     .line 281
     .line 282
@@ -1293,7 +1289,7 @@
     move-result-object v0
 
     .line 284
-    const v1, 0x7f0fe823
+    const v1, 0x7f0fe7ba
 
     .line 285
     .line 286
@@ -1302,12 +1298,12 @@
 
     .line 288
     .line 289
-    const v3, 0x7f0e0090
+    const v3, 0x7f0e00a1
 
     .line 290
     .line 291
     .line 292
-    invoke-static {v13, v1, v0, v3, v2}, Lop2;->u(Ljava/lang/String;ILa01;II)V
+    invoke-static {v13, v1, v0, v3, v2}, Lpp2;->u(Ljava/lang/String;ILq01;II)V
 
     .line 293
     .line 294
@@ -1332,7 +1328,7 @@
 
     .line 303
     :cond_10
-    iget-object v2, v1, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lfa2;
+    iget-object v2, v1, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lga2;
 
     .line 304
     .line 305
@@ -1351,7 +1347,7 @@
 
     .line 310
     :goto_5
-    iget v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 311
     .line 312
@@ -1371,7 +1367,7 @@
 
     .line 319
     .line 320
-    iput-boolean v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->w0:Z
+    iput-boolean v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->z0:Z
 
     .line 321
     .line 322
@@ -1383,7 +1379,7 @@
 
     .line 324
     .line 325
-    iget-boolean v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iget-boolean v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 326
     .line 327
@@ -1413,7 +1409,7 @@
     .line 339
     .line 340
     :cond_13
-    invoke-virtual {v9}, Lao;->d()V
+    invoke-virtual {v9}, Lvo;->d()V
 
     .line 341
     .line 342
@@ -1480,7 +1476,7 @@
 
     .line 374
     .line 375
-    sget-object v2, Ld03;->f:Ld03;
+    sget-object v2, Lb03;->f:Lb03;
 
     .line 376
     .line 377
@@ -1493,7 +1489,7 @@
 
     .line 381
     .line 382
-    new-instance v2, Lzk4;
+    new-instance v2, Lsm4;
 
     .line 383
     .line 384
@@ -1501,7 +1497,7 @@
 
     .line 385
     .line 386
-    invoke-direct {v2, v0, v3}, Lzk4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
+    invoke-direct {v2, v0, v3}, Lsm4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
 
     .line 387
     .line 388
@@ -1532,7 +1528,7 @@
 
     .line 401
     .line 402
-    iget-boolean v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iget-boolean v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 403
     .line 404
@@ -1556,7 +1552,7 @@
     .line 410
     .line 411
     .line 412
-    invoke-interface {v6}, Lew1;->getGroupCall()Lfa2;
+    invoke-interface {v6}, Lgw1;->getGroupCall()Lga2;
 
     .line 413
     .line 414
@@ -1564,7 +1560,7 @@
     move-result-object v2
 
     .line 416
-    invoke-interface {v6}, Lew1;->e()Lorg/telegram/tgnet/TLRPC$Chat;
+    invoke-interface {v6}, Lgw1;->e()Lkjb;
 
     .line 417
     .line 418
@@ -1572,7 +1568,7 @@
     move-result-object v5
 
     .line 420
-    invoke-virtual {v2}, Lfa2;->k()Z
+    invoke-virtual {v2}, Lga2;->k()Z
 
     .line 421
     .line 422
@@ -1584,7 +1580,7 @@
 
     .line 425
     .line 426
-    iget-object v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->c0:Landroid/graphics/Paint;
+    iget-object v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->f0:Landroid/graphics/Paint;
 
     .line 427
     .line 428
@@ -1601,7 +1597,7 @@
     .line 433
     .line 434
     .line 435
-    iput-object v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->g0:Landroid/text/TextPaint;
+    iput-object v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->j0:Landroid/text/TextPaint;
 
     .line 436
     .line 437
@@ -1610,7 +1606,7 @@
     .line 438
     .line 439
     .line 440
-    iget-object v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->g0:Landroid/text/TextPaint;
+    iget-object v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->j0:Landroid/text/TextPaint;
 
     .line 441
     .line 442
@@ -1618,7 +1614,7 @@
 
     .line 443
     .line 444
-    invoke-static {v8}, Lnl;->M(F)I
+    invoke-static {v8}, Lgm;->M(F)I
 
     .line 445
     .line 446
@@ -1634,11 +1630,11 @@
     .line 450
     .line 451
     .line 452
-    iget-object v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->g0:Landroid/text/TextPaint;
+    iget-object v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->j0:Landroid/text/TextPaint;
 
     .line 453
     .line 454
-    invoke-static {}, Lnl;->o()Landroid/graphics/Typeface;
+    invoke-static {}, Lgm;->o()Landroid/graphics/Typeface;
 
     .line 455
     .line 456
@@ -1660,7 +1656,7 @@
     .line 464
     .line 465
     .line 466
-    iput-object v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->c0:Landroid/graphics/Paint;
+    iput-object v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->f0:Landroid/graphics/Paint;
 
     .line 467
     .line 468
@@ -1678,26 +1674,26 @@
     .line 474
     .line 475
     .line 476
-    iput-object v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->e0:Landroid/graphics/Matrix;
+    iput-object v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->h0:Landroid/graphics/Matrix;
 
     .line 477
     .line 478
     :cond_16
-    iput-boolean v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->h0:Z
+    iput-boolean v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->k0:Z
 
     .line 479
     .line 480
-    const v6, 0x7f0fd0f7
+    const v6, 0x7f0fd062
 
     .line 481
     .line 482
     .line 483
-    invoke-static {v6, v13}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v6, v13}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 484
     .line 485
     .line 486
-    iget-object v6, v2, Lfa2;->b:Lorg/telegram/tgnet/TLRPC$GroupCall;
+    iget-object v6, v2, Lga2;->b:Lrpb;
 
     .line 487
     .line 488
@@ -1705,7 +1701,7 @@
 
     .line 489
     .line 490
-    iget-boolean v6, v6, Lorg/telegram/tgnet/TLRPC$GroupCall;->schedule_start_subscribed:Z
+    iget-boolean v6, v6, Lrpb;->schedule_start_subscribed:Z
 
     .line 491
     .line 492
@@ -1724,24 +1720,24 @@
 
     .line 497
     :goto_7
-    iput-boolean v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->i0:Z
+    iput-boolean v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->l0:Z
 
     .line 498
     .line 499
-    iget-object v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->M:Ldu0;
+    iget-object v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->P:Ltu0;
 
     .line 500
     .line 501
-    invoke-virtual {v6, v14}, Ldu0;->setVisibility(I)V
+    invoke-virtual {v6, v14}, Ltu0;->setVisibility(I)V
 
     .line 502
     .line 503
     .line 504
-    iget-object v6, v2, Lfa2;->b:Lorg/telegram/tgnet/TLRPC$GroupCall;
+    iget-object v6, v2, Lga2;->b:Lrpb;
 
     .line 505
     .line 506
-    iget-object v6, v6, Lorg/telegram/tgnet/TLRPC$GroupCall;->title:Ljava/lang/String;
+    iget-object v6, v6, Lrpb;->title:Ljava/lang/String;
 
     .line 507
     .line 508
@@ -1757,19 +1753,19 @@
 
     .line 513
     .line 514
-    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 515
     .line 516
-    iget-object v6, v2, Lfa2;->b:Lorg/telegram/tgnet/TLRPC$GroupCall;
+    iget-object v6, v2, Lga2;->b:Lrpb;
 
     .line 517
     .line 518
-    iget-object v6, v6, Lorg/telegram/tgnet/TLRPC$GroupCall;->title:Ljava/lang/String;
+    iget-object v6, v6, Lrpb;->title:Ljava/lang/String;
 
     .line 519
     .line 520
-    invoke-virtual {v5, v6, v7}, Lb30;->b(Ljava/lang/CharSequence;Z)V
+    invoke-virtual {v5, v6, v7}, La40;->b(Ljava/lang/CharSequence;Z)V
 
     .line 521
     .line 522
@@ -1778,7 +1774,7 @@
 
     .line 524
     :cond_18
-    invoke-static {v5}, Lha2;->W(Lorg/telegram/tgnet/TLRPC$Chat;)Z
+    invoke-static {v5}, Lia2;->W(Lkjb;)Z
 
     .line 525
     .line 526
@@ -1786,7 +1782,7 @@
     move-result v5
 
     .line 528
-    iget-object v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 529
     .line 530
@@ -1794,12 +1790,12 @@
 
     .line 531
     .line 532
-    const v5, 0x7f0fd10c
+    const v5, 0x7f0fd077
 
     .line 533
     .line 534
     .line 535
-    invoke-static {v5, v13}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v5, v13}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 536
     .line 537
@@ -1807,7 +1803,7 @@
     move-result-object v5
 
     .line 539
-    invoke-virtual {v6, v5, v7}, Lb30;->b(Ljava/lang/CharSequence;Z)V
+    invoke-virtual {v6, v5, v7}, La40;->b(Ljava/lang/CharSequence;Z)V
 
     .line 540
     .line 541
@@ -1816,12 +1812,12 @@
 
     .line 543
     :cond_19
-    const v5, 0x7f0fd093
+    const v5, 0x7f0fcffe
 
     .line 544
     .line 545
     .line 546
-    invoke-static {v5, v13}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v5, v13}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 547
     .line 548
@@ -1829,28 +1825,28 @@
     move-result-object v5
 
     .line 550
-    invoke-virtual {v6, v5, v7}, Lb30;->b(Ljava/lang/CharSequence;Z)V
+    invoke-virtual {v6, v5, v7}, La40;->b(Ljava/lang/CharSequence;Z)V
 
     .line 551
     .line 552
     .line 553
     :goto_8
-    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lcl4;
+    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lum4;
 
     .line 554
     .line 555
-    iget-object v2, v2, Lfa2;->b:Lorg/telegram/tgnet/TLRPC$GroupCall;
+    iget-object v2, v2, Lga2;->b:Lrpb;
 
     .line 556
     .line 557
-    iget v2, v2, Lorg/telegram/tgnet/TLRPC$GroupCall;->schedule_date:I
+    iget v2, v2, Lrpb;->schedule_date:I
 
     .line 558
     .line 559
     int-to-long v8, v2
 
     .line 560
-    invoke-static {v11, v8, v9, v4}, Ls76;->W(IJZ)Ljava/lang/String;
+    invoke-static {v11, v8, v9, v4}, Lx96;->W(IJZ)Ljava/lang/String;
 
     .line 561
     .line 562
@@ -1858,12 +1854,12 @@
     move-result-object v2
 
     .line 564
-    invoke-virtual {v5, v2, v7}, Lb30;->b(Ljava/lang/CharSequence;Z)V
+    invoke-virtual {v5, v2, v7}, La40;->b(Ljava/lang/CharSequence;Z)V
 
     .line 565
     .line 566
     .line 567
-    iget-boolean v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->l0:Z
+    iget-boolean v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->o0:Z
 
     .line 568
     .line 569
@@ -1871,15 +1867,15 @@
 
     .line 570
     .line 571
-    iput-boolean v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->l0:Z
+    iput-boolean v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->o0:Z
 
     .line 572
     .line 573
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->m0:Lal4;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->p0:Ltm4;
 
     .line 574
     .line 575
-    invoke-virtual {v2}, Lal4;->run()V
+    invoke-virtual {v2}, Ltm4;->run()V
 
     .line 576
     .line 577
@@ -1889,29 +1885,29 @@
     .line 579
     .line 580
     :cond_1a
-    iput-boolean v7, v0, Lorg/telegram/ui/Components/FragmentContextView;->h0:Z
+    iput-boolean v7, v0, Lorg/telegram/ui/Components/FragmentContextView;->k0:Z
 
     .line 581
     .line 582
-    iget-object v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->M:Ldu0;
+    iget-object v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->P:Ltu0;
 
     .line 583
     .line 584
-    invoke-virtual {v6, v7}, Ldu0;->setVisibility(I)V
+    invoke-virtual {v6, v7}, Ltu0;->setVisibility(I)V
 
     .line 585
     .line 586
     .line 587
-    iget-object v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->M:Ldu0;
+    iget-object v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->P:Ltu0;
 
     .line 588
     .line 589
-    const v8, 0x7f0fd0f9
+    const v8, 0x7f0fd064
 
     .line 590
     .line 591
     .line 592
-    invoke-static {v8, v13}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v8, v13}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 593
     .line 594
@@ -1924,11 +1920,11 @@
     .line 597
     .line 598
     .line 599
-    iget-object v6, v2, Lfa2;->b:Lorg/telegram/tgnet/TLRPC$GroupCall;
+    iget-object v6, v2, Lga2;->b:Lrpb;
 
     .line 600
     .line 601
-    iget-object v6, v6, Lorg/telegram/tgnet/TLRPC$GroupCall;->title:Ljava/lang/String;
+    iget-object v6, v6, Lrpb;->title:Ljava/lang/String;
 
     .line 602
     .line 603
@@ -1944,19 +1940,19 @@
 
     .line 608
     .line 609
-    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 610
     .line 611
-    iget-object v6, v2, Lfa2;->b:Lorg/telegram/tgnet/TLRPC$GroupCall;
+    iget-object v6, v2, Lga2;->b:Lrpb;
 
     .line 612
     .line 613
-    iget-object v6, v6, Lorg/telegram/tgnet/TLRPC$GroupCall;->title:Ljava/lang/String;
+    iget-object v6, v6, Lrpb;->title:Ljava/lang/String;
 
     .line 614
     .line 615
-    invoke-virtual {v5, v6, v7}, Lb30;->b(Ljava/lang/CharSequence;Z)V
+    invoke-virtual {v5, v6, v7}, La40;->b(Ljava/lang/CharSequence;Z)V
 
     .line 616
     .line 617
@@ -1965,15 +1961,15 @@
 
     .line 619
     :cond_1b
-    iget-object v6, v2, Lfa2;->b:Lorg/telegram/tgnet/TLRPC$GroupCall;
+    iget-object v6, v2, Lga2;->b:Lrpb;
 
     .line 620
     .line 621
-    iget-boolean v6, v6, Lorg/telegram/tgnet/TLRPC$GroupCall;->rtmp_stream:Z
+    iget-boolean v6, v6, Lrpb;->rtmp_stream:Z
 
     .line 622
     .line 623
-    const v8, 0x7f0fd0fe
+    const v8, 0x7f0fd069
 
     .line 624
     .line 625
@@ -1982,11 +1978,11 @@
 
     .line 627
     .line 628
-    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 629
     .line 630
-    invoke-static {v8, v13}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v8, v13}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 631
     .line 632
@@ -1994,7 +1990,7 @@
     move-result-object v6
 
     .line 634
-    invoke-virtual {v5, v6, v7}, Lb30;->b(Ljava/lang/CharSequence;Z)V
+    invoke-virtual {v5, v6, v7}, La40;->b(Ljava/lang/CharSequence;Z)V
 
     .line 635
     .line 636
@@ -2003,7 +1999,7 @@
 
     .line 638
     :cond_1c
-    invoke-static {v5}, Lha2;->W(Lorg/telegram/tgnet/TLRPC$Chat;)Z
+    invoke-static {v5}, Lia2;->W(Lkjb;)Z
 
     .line 639
     .line 640
@@ -2011,7 +2007,7 @@
     move-result v5
 
     .line 642
-    iget-object v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 643
     .line 644
@@ -2019,7 +2015,7 @@
 
     .line 645
     .line 646
-    invoke-static {v8, v13}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v8, v13}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 647
     .line 648
@@ -2027,7 +2023,7 @@
     move-result-object v5
 
     .line 650
-    invoke-virtual {v6, v5, v7}, Lb30;->b(Ljava/lang/CharSequence;Z)V
+    invoke-virtual {v6, v5, v7}, La40;->b(Ljava/lang/CharSequence;Z)V
 
     .line 651
     .line 652
@@ -2036,12 +2032,12 @@
 
     .line 654
     :cond_1d
-    const v5, 0x7f0fd071
+    const v5, 0x7f0fcfdc
 
     .line 655
     .line 656
     .line 657
-    invoke-static {v5, v13}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v5, v13}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 658
     .line 659
@@ -2049,25 +2045,25 @@
     move-result-object v5
 
     .line 661
-    invoke-virtual {v6, v5, v7}, Lb30;->b(Ljava/lang/CharSequence;Z)V
+    invoke-virtual {v6, v5, v7}, La40;->b(Ljava/lang/CharSequence;Z)V
 
     .line 662
     .line 663
     .line 664
     :goto_9
-    iget-object v2, v2, Lfa2;->b:Lorg/telegram/tgnet/TLRPC$GroupCall;
+    iget-object v2, v2, Lga2;->b:Lrpb;
 
     .line 665
     .line 666
-    iget v5, v2, Lorg/telegram/tgnet/TLRPC$GroupCall;->participants_count:I
+    iget v5, v2, Lrpb;->participants_count:I
 
     .line 667
     .line 668
-    iget-object v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lcl4;
+    iget-object v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lum4;
 
     .line 669
     .line 670
-    iget-boolean v2, v2, Lorg/telegram/tgnet/TLRPC$GroupCall;->rtmp_stream:Z
+    iget-boolean v2, v2, Lrpb;->rtmp_stream:Z
 
     .line 671
     .line 672
@@ -2079,7 +2075,7 @@
 
     .line 675
     .line 676
-    const v2, 0x7f0fd156
+    const v2, 0x7f0fd0c2
 
     .line 677
     .line 678
@@ -2088,13 +2084,13 @@
 
     .line 680
     :cond_1e
-    const v2, 0x7f0fe606
+    const v2, 0x7f0fe59d
 
     .line 681
     .line 682
     .line 683
     :goto_a
-    invoke-static {v2, v13}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v13}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 684
     .line 685
@@ -2102,7 +2098,7 @@
     move-result-object v2
 
     .line 687
-    invoke-virtual {v6, v2, v7}, Lb30;->b(Ljava/lang/CharSequence;Z)V
+    invoke-virtual {v6, v2, v7}, La40;->b(Ljava/lang/CharSequence;Z)V
 
     .line 688
     .line 689
@@ -2132,7 +2128,7 @@
 
     .line 699
     .line 700
-    invoke-static {v5, v2, v8}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v5, v2, v8}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 701
     .line 702
@@ -2140,32 +2136,32 @@
     move-result-object v2
 
     .line 704
-    invoke-virtual {v6, v2, v7}, Lb30;->b(Ljava/lang/CharSequence;Z)V
+    invoke-virtual {v6, v2, v7}, La40;->b(Ljava/lang/CharSequence;Z)V
 
     .line 705
     .line 706
     .line 707
     :goto_c
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lbl4;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lfx9;
 
     .line 708
     .line 709
-    invoke-virtual {v2}, Lbl4;->invalidate()V
+    invoke-virtual {v2}, Lfx9;->invalidate()V
 
     .line 710
     .line 711
     .line 712
     :cond_21
     :goto_d
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->b0:Lw90;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->e0:Lsa0;
 
     .line 713
     .line 714
-    iget-object v2, v2, Lw90;->a:Lv90;
+    iget-object v2, v2, Lsa0;->a:Lra0;
 
     .line 715
     .line 716
-    iget-boolean v2, v2, Lv90;->d:Z
+    iget-boolean v2, v2, Lra0;->d:Z
 
     .line 717
     .line 718
@@ -2201,7 +2197,7 @@
 
     .line 730
     .line 731
-    iget-object v1, v1, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lfa2;
+    iget-object v1, v1, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lga2;
 
     .line 732
     .line 733
@@ -2267,7 +2263,7 @@
     .line 758
     .line 759
     :goto_11
-    iget-boolean v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iget-boolean v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 760
     .line 761
@@ -2310,11 +2306,11 @@
 
     .line 780
     .line 781
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->v0:Lao;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->y0:Lvo;
 
     .line 782
     .line 783
-    invoke-virtual {v1}, Lao;->d()V
+    invoke-virtual {v1}, Lvo;->d()V
 
     .line 784
     .line 785
@@ -2334,7 +2330,7 @@
     int-to-float v2, v2
 
     .line 793
-    invoke-static {v2}, Lnl;->N(F)I
+    invoke-static {v2}, Lgm;->N(F)I
 
     .line 794
     .line 795
@@ -2391,7 +2387,7 @@
 
     .line 821
     .line 822
-    sget-object v2, Ld03;->f:Ld03;
+    sget-object v2, Lb03;->f:Lb03;
 
     .line 823
     .line 824
@@ -2404,7 +2400,7 @@
 
     .line 828
     .line 829
-    new-instance v2, Lzk4;
+    new-instance v2, Lsm4;
 
     .line 830
     .line 831
@@ -2412,7 +2408,7 @@
 
     .line 832
     .line 833
-    invoke-direct {v2, v0, v3}, Lzk4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
+    invoke-direct {v2, v0, v3}, Lsm4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
 
     .line 834
     .line 835
@@ -2446,7 +2442,7 @@
     int-to-float v1, v1
 
     .line 850
-    invoke-static {v1}, Lnl;->N(F)I
+    invoke-static {v1}, Lgm;->N(F)I
 
     .line 851
     .line 852
@@ -2468,7 +2464,7 @@
     .line 860
     .line 861
     :goto_12
-    iput-boolean v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iput-boolean v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 862
     .line 863
@@ -2489,14 +2485,14 @@
 .end method
 
 .method public final b()V
-    .locals 24
+    .locals 25
 
     .line 1
     move-object/from16 v0, p0
 
     .line 2
     .line 3
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lbl4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lfx9;
 
     .line 4
     .line 5
@@ -2516,33 +2512,33 @@
     move-result-object v1
 
     .line 12
-    new-instance v2, Lbl4;
+    new-instance v2, Lfx9;
 
     .line 13
     .line 14
-    invoke-direct {v2, v0, v1}, Lbl4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;Landroid/content/Context;)V
+    invoke-direct {v2, v0, v1}, Lfx9;-><init>(Lorg/telegram/ui/Components/FragmentContextView;Landroid/content/Context;)V
 
     .line 15
     .line 16
     .line 17
-    iput-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lbl4;
+    iput-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lfx9;
 
     .line 18
     .line 19
-    new-instance v3, Lt11;
+    new-instance v3, Li21;
 
     .line 20
     .line 21
-    invoke-direct {v3, v2}, Lt11;-><init>(Landroid/view/View;)V
+    invoke-direct {v3, v2}, Li21;-><init>(Landroid/view/View;)V
 
     .line 22
     .line 23
     .line 24
-    iput-object v3, v0, Lorg/telegram/ui/Components/FragmentContextView;->k0:Lt11;
+    iput-object v3, v0, Lorg/telegram/ui/Components/FragmentContextView;->n0:Li21;
 
     .line 25
     .line 26
-    sget-object v3, Lnl;->q:Landroid/graphics/Point;
+    sget-object v3, Lgm;->q:Landroid/graphics/Point;
 
     .line 27
     .line 28
@@ -2550,11 +2546,11 @@
 
     .line 29
     .line 30
-    iget-object v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->j0:Lsn;
+    iget-object v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->m0:Lno;
 
     .line 31
     .line 32
-    iput v3, v4, Lsn;->N:I
+    iput v3, v4, Lno;->N:I
 
     .line 33
     .line 34
@@ -2563,7 +2559,7 @@
     .line 35
     .line 36
     .line 37
-    iput v3, v4, Lsn;->B:F
+    iput v3, v4, Lno;->B:F
 
     .line 38
     .line 39
@@ -2575,7 +2571,7 @@
     const/4 v2, -0x1
 
     .line 43
-    invoke-virtual {v4, v2}, Lsn;->u(I)V
+    invoke-virtual {v4, v2}, Lno;->u(I)V
 
     .line 44
     .line 45
@@ -2584,7 +2580,7 @@
 
     .line 47
     .line 48
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 49
     .line 50
@@ -2595,12 +2591,12 @@
     int-to-float v5, v5
 
     .line 53
-    invoke-virtual {v4, v5}, Lsn;->w(F)V
+    invoke-virtual {v4, v5}, Lno;->w(F)V
 
     .line 54
     .line 55
     .line 56
-    invoke-static {}, Lnl;->o()Landroid/graphics/Typeface;
+    invoke-static {}, Lgm;->o()Landroid/graphics/Typeface;
 
     .line 57
     .line 58
@@ -2608,12 +2604,12 @@
     move-result-object v5
 
     .line 60
-    invoke-virtual {v4, v5}, Lsn;->x(Landroid/graphics/Typeface;)V
+    invoke-virtual {v4, v5}, Lno;->x(Landroid/graphics/Typeface;)V
 
     .line 61
     .line 62
     .line 63
-    iget-object v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lbl4;
+    iget-object v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lfx9;
 
     .line 64
     .line 65
@@ -2640,7 +2636,7 @@
     const/4 v9, 0x0
 
     .line 74
-    invoke-static/range {v5 .. v11}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static/range {v5 .. v11}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 75
     .line 76
@@ -2666,7 +2662,7 @@
 
     .line 87
     .line 88
-    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lbl4;
+    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lfx9;
 
     .line 89
     .line 90
@@ -2674,7 +2670,7 @@
 
     .line 91
     .line 92
-    invoke-static {v6, v2}, Lame;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static {v6, v2}, Lzch;->c(FI)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 93
     .line 94
@@ -2713,7 +2709,7 @@
 
     .line 112
     .line 113
-    sget v5, Lgkb;->w7:I
+    sget v5, Lw7e;->q7:I
 
     .line 114
     .line 115
@@ -2721,11 +2717,11 @@
 
     .line 116
     .line 117
-    iget-object v7, v0, Lorg/telegram/ui/Components/FragmentContextView;->q0:Lckb;
+    iget-object v7, v0, Lorg/telegram/ui/Components/FragmentContextView;->t0:Ls7e;
 
     .line 118
     .line 119
-    invoke-static {v2, v5, v7, v6}, Lelb;->r(Landroid/widget/ImageView;ILckb;Landroid/graphics/PorterDuff$Mode;)V
+    invoke-static {v2, v5, v7, v6}, Lz8e;->r(Landroid/widget/ImageView;ILs7e;Landroid/graphics/PorterDuff$Mode;)V
 
     .line 120
     .line 121
@@ -2734,7 +2730,7 @@
 
     .line 123
     .line 124
-    new-instance v8, Lid8;
+    new-instance v8, Lze8;
 
     .line 125
     .line 126
@@ -2742,12 +2738,12 @@
 
     .line 127
     .line 128
-    invoke-direct {v8, v9}, Lid8;-><init>(I)V
+    invoke-direct {v8, v9}, Lze8;-><init>(I)V
 
     .line 129
     .line 130
     .line 131
-    iput-object v8, v0, Lorg/telegram/ui/Components/FragmentContextView;->c:Lid8;
+    iput-object v8, v0, Lorg/telegram/ui/Components/FragmentContextView;->c:Lze8;
 
     .line 132
     .line 133
@@ -2760,7 +2756,7 @@
 
     .line 137
     .line 138
-    invoke-static {v5, v7}, Lgkb;->w0(ILckb;)I
+    invoke-static {v5, v7}, Lw7e;->u0(ILs7e;)I
 
     .line 139
     .line 140
@@ -2768,26 +2764,26 @@
     move-result v8
 
     .line 142
-    const v9, 0x19ffffff
+    const v10, 0x19ffffff
 
     .line 143
     .line 144
     .line 145
-    and-int/2addr v8, v9
+    and-int/2addr v8, v10
 
     .line 146
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 147
     .line 148
     .line 149
-    move-result v10
+    move-result v11
 
     .line 150
-    const/4 v11, 0x1
+    const/4 v12, 0x1
 
     .line 151
-    invoke-static {v8, v11, v10}, Lgkb;->f0(III)Ltc0;
+    invoke-static {v8, v12, v11}, Lw7e;->d0(III)Luk9;
 
     .line 152
     .line 153
@@ -2808,19 +2804,19 @@
 
     .line 161
     .line 162
-    const/16 v10, 0x33
+    const/16 v11, 0x33
 
     .line 163
     .line 164
-    invoke-static {v8, v8, v10}, Lame;->e(III)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static {v8, v8, v11}, Lzch;->e(III)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 165
     .line 166
     .line 167
-    move-result-object v12
+    move-result-object v13
 
     .line 168
-    invoke-virtual {v0, v2, v12}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+    invoke-virtual {v0, v2, v13}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 169
     .line 170
@@ -2829,24 +2825,24 @@
 
     .line 172
     .line 173
-    new-instance v12, Lwk4;
+    new-instance v13, Lpm4;
 
     .line 174
     .line 175
-    const/4 v13, 0x2
+    const/4 v14, 0x2
 
     .line 176
-    invoke-direct {v12, v0, v13}, Lwk4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
+    invoke-direct {v13, v0, v14}, Lpm4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
 
     .line 177
     .line 178
     .line 179
-    invoke-virtual {v2, v12}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v2, v13}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 180
     .line 181
     .line 182
-    new-instance v2, Lkz8;
+    new-instance v2, Lx09;
 
     .line 183
     .line 184
@@ -2855,7 +2851,7 @@
     .line 185
     .line 186
     .line 187
-    iput-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lkz8;
+    iput-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lx09;
 
     .line 188
     .line 189
@@ -2864,69 +2860,69 @@
     .line 190
     .line 191
     .line 192
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lkz8;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lx09;
 
     .line 193
     .line 194
-    invoke-virtual {v2, v11}, Lkz8;->setAutoRepeat(Z)V
+    invoke-virtual {v2, v12}, Lx09;->setAutoRepeat(Z)V
 
     .line 195
     .line 196
     .line 197
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lkz8;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lx09;
 
     .line 198
     .line 199
-    const v12, 0x7f0e0081
+    const v13, 0x7f0e0090
 
     .line 200
     .line 201
     .line 202
-    const/16 v13, 0x1e
+    const/16 v14, 0x1e
 
     .line 203
     .line 204
-    const/4 v14, 0x0
+    const/4 v15, 0x0
 
     .line 205
-    invoke-virtual {v2, v12, v13, v13, v14}, Lkz8;->f(III[I)V
+    invoke-virtual {v2, v13, v14, v14, v15}, Lx09;->f(III[I)V
 
     .line 206
     .line 207
     .line 208
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lkz8;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lx09;
 
     .line 209
     .line 210
-    const/high16 v12, 0x41b00000    # 22.0f
+    const/high16 v13, 0x41b00000    # 22.0f
 
     .line 211
     .line 212
-    invoke-static {v12}, Lnl;->M(F)I
+    invoke-static {v13}, Lgm;->M(F)I
 
     .line 213
     .line 214
     .line 215
-    move-result v12
+    move-result v13
 
     .line 216
-    invoke-static {v5, v7}, Lgkb;->w0(ILckb;)I
+    invoke-static {v5, v7}, Lw7e;->u0(ILs7e;)I
 
     .line 217
     .line 218
     .line 219
-    move-result v13
+    move-result v14
 
     .line 220
-    invoke-static {v12, v13}, Lgkb;->K(II)Landroid/graphics/drawable/ShapeDrawable;
+    invoke-static {v13, v14}, Lw7e;->I(II)Landroid/graphics/drawable/ShapeDrawable;
 
     .line 221
     .line 222
     .line 223
-    move-result-object v12
+    move-result-object v13
 
     .line 224
-    invoke-static {v5}, Lelb;->L(I)Lalb;
+    invoke-static {v5}, Lz8e;->L(I)Lv8e;
 
     .line 225
     .line 226
@@ -2934,44 +2930,44 @@
     move-result-object v5
 
     .line 228
-    invoke-static {v2, v12, v5, v7}, Lelb;->A(Landroid/view/View;Landroid/graphics/drawable/Drawable;Lalb;Lckb;)V
+    invoke-static {v2, v13, v5, v7}, Lz8e;->A(Landroid/view/View;Landroid/graphics/drawable/Drawable;Lv8e;Ls7e;)V
 
     .line 229
     .line 230
     .line 231
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lkz8;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lx09;
 
     .line 232
     .line 233
-    const/16 v20, 0x0
+    const/16 v21, 0x0
 
     .line 234
     .line 235
-    const/16 v21, 0x0
+    const/16 v22, 0x0
 
     .line 236
     .line 237
-    const/16 v15, 0x16
+    const/16 v16, 0x16
 
     .line 238
     .line 239
-    const/high16 v16, 0x41b00000    # 22.0f
+    const/high16 v17, 0x41b00000    # 22.0f
 
     .line 240
     .line 241
-    const/16 v17, 0x33
+    const/16 v18, 0x33
 
     .line 242
     .line 243
-    const/high16 v18, 0x40e00000    # 7.0f
+    const/high16 v19, 0x40e00000    # 7.0f
 
     .line 244
     .line 245
-    const/high16 v19, 0x40e00000    # 7.0f
+    const/high16 v20, 0x40e00000    # 7.0f
 
     .line 246
     .line 247
-    invoke-static/range {v15 .. v21}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static/range {v16 .. v22}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 248
     .line 249
@@ -2984,1122 +2980,1105 @@
     .line 252
     .line 253
     .line 254
-    new-instance v2, Lcl4;
+    new-instance v2, Lum4;
 
     .line 255
     .line 256
     const/4 v5, 0x0
 
     .line 257
-    invoke-direct {v2, v0, v1, v1, v5}, Lcl4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;Landroid/content/Context;Landroid/content/Context;B)V
+    invoke-direct {v2, v0, v1, v1, v5}, Lum4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;Landroid/content/Context;Landroid/content/Context;B)V
 
     .line 258
     .line 259
     .line 260
-    iput-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iput-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 261
     .line 262
-    const/high16 v20, 0x42100000    # 36.0f
+    const/high16 v21, 0x42100000    # 36.0f
 
     .line 263
     .line 264
-    const/4 v15, -0x1
+    const/16 v16, -0x1
 
     .line 265
-    const/high16 v16, 0x42100000    # 36.0f
-
     .line 266
+    const/high16 v17, 0x42100000    # 36.0f
+
     .line 267
-    const/high16 v18, 0x420c0000    # 35.0f
-
     .line 268
+    const/high16 v19, 0x420c0000    # 35.0f
+
     .line 269
-    const/16 v19, 0x0
-
     .line 270
-    .line 271
-    invoke-static/range {v15 .. v21}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    const/16 v20, 0x0
 
+    .line 271
     .line 272
+    invoke-static/range {v16 .. v22}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+
     .line 273
     .line 274
-    move-result-object v12
-
     .line 275
-    invoke-virtual {v0, v2, v12}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+    move-result-object v13
 
     .line 276
+    invoke-virtual {v0, v2, v13}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
     .line 277
     .line 278
-    new-instance v2, Lcl4;
-
     .line 279
-    .line 280
-    invoke-direct {v2, v0, v1, v1, v11}, Lcl4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;Landroid/content/Context;Landroid/content/Context;B)V
+    new-instance v2, Lum4;
 
+    .line 280
     .line 281
+    invoke-direct {v2, v0, v1, v1, v12}, Lum4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;Landroid/content/Context;Landroid/content/Context;B)V
+
     .line 282
     .line 283
-    iput-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lcl4;
-
     .line 284
+    iput-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lum4;
+
     .line 285
-    const/high16 v19, 0x41200000    # 10.0f
-
     .line 286
-    .line 287
-    invoke-static/range {v15 .. v21}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    const/high16 v20, 0x41200000    # 10.0f
 
+    .line 287
     .line 288
+    invoke-static/range {v16 .. v22}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+
     .line 289
     .line 290
-    move-result-object v12
-
     .line 291
-    invoke-virtual {v0, v2, v12}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+    move-result-object v13
 
     .line 292
+    invoke-virtual {v0, v2, v13}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
     .line 293
     .line 294
-    new-instance v2, Lfb1;
-
     .line 295
-    .line 296
-    invoke-direct {v2}, Lfb1;-><init>()V
+    new-instance v2, Lqb1;
 
+    .line 296
     .line 297
+    invoke-direct {v2}, Lqb1;-><init>()V
+
     .line 298
     .line 299
-    iput-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->O:Lfb1;
-
     .line 300
+    iput-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->R:Lqb1;
+
     .line 301
-    const/high16 v12, 0x3f800000    # 1.0f
-
     .line 302
+    const/high16 v13, 0x3f800000    # 1.0f
+
     .line 303
-    iput v12, v2, Lfb1;->g:F
-
     .line 304
+    iput v13, v2, Lqb1;->g:F
+
     .line 305
-    iput-boolean v5, v2, Lfb1;->j:Z
-
     .line 306
+    iput-boolean v5, v2, Lqb1;->j:Z
+
     .line 307
-    new-instance v2, Ldu0;
-
     .line 308
-    .line 309
-    const/4 v12, 0x3
+    new-instance v2, Ltu0;
 
+    .line 309
     .line 310
-    invoke-direct {v2, v12, v1, v0}, Ldu0;-><init>(BLandroid/content/Context;Ljava/lang/Object;)V
+    const/4 v13, 0x3
 
     .line 311
+    invoke-direct {v2, v13, v1, v0}, Ltu0;-><init>(BLandroid/content/Context;Ljava/lang/Object;)V
+
     .line 312
     .line 313
-    iput-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->M:Ldu0;
-
     .line 314
-    .line 315
-    const v13, 0x7f0fd0f9
+    iput-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->P:Ltu0;
 
+    .line 315
     .line 316
+    const v14, 0x7f0fd064
+
     .line 317
     .line 318
-    invoke-static {v13, v14}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
-
     .line 319
+    invoke-static {v14, v15}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
+
     .line 320
     .line 321
-    move-result-object v13
-
     .line 322
-    invoke-virtual {v2, v13}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    move-result-object v14
 
     .line 323
+    invoke-virtual {v2, v14}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
     .line 324
     .line 325
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->M:Ldu0;
-
     .line 326
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->P:Ltu0;
+
     .line 327
-    sget v13, Lgkb;->Hi:I
-
     .line 328
-    .line 329
-    invoke-static {v2, v13, v7}, Lelb;->W(Landroid/widget/TextView;ILckb;)V
+    sget v14, Lw7e;->Bi:I
 
+    .line 329
     .line 330
+    invoke-static {v2, v14, v7}, Lz8e;->W(Landroid/widget/TextView;ILs7e;)V
+
     .line 331
     .line 332
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->M:Ldu0;
-
     .line 333
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->P:Ltu0;
+
     .line 334
-    const/high16 v13, 0x41800000    # 16.0f
-
     .line 335
-    .line 336
-    invoke-static {v13}, Lnl;->M(F)I
+    const/high16 v14, 0x41800000    # 16.0f
 
+    .line 336
     .line 337
+    invoke-static {v14}, Lgm;->M(F)I
+
     .line 338
     .line 339
-    move-result v15
-
     .line 340
-    move/from16 v22, v9
+    move-result v16
 
     .line 341
+    move/from16 v23, v10
+
     .line 342
-    sget v9, Lgkb;->Di:I
-
     .line 343
-    .line 344
-    invoke-static {v9, v7}, Lgkb;->w0(ILckb;)I
+    sget v10, Lw7e;->xi:I
 
+    .line 344
     .line 345
+    invoke-static {v10, v7}, Lw7e;->u0(ILs7e;)I
+
     .line 346
     .line 347
-    move-result v19
-
     .line 348
-    move/from16 v23, v13
-
-    .line 349
-    .line 350
-    sget v13, Lgkb;->Fi:I
-
-    .line 351
-    .line 352
-    invoke-static {v13, v7}, Lgkb;->w0(ILckb;)I
-
-    .line 353
-    .line 354
-    .line 355
     move-result v20
 
+    .line 349
+    move/from16 v24, v14
+
+    .line 350
+    .line 351
+    sget v14, Lw7e;->zi:I
+
+    .line 352
+    .line 353
+    invoke-static {v14, v7}, Lw7e;->u0(ILs7e;)I
+
+    .line 354
+    .line 355
     .line 356
-    move/from16 v16, v15
+    move-result v21
 
     .line 357
+    move/from16 v17, v16
+
     .line 358
-    move/from16 v17, v15
-
     .line 359
+    move/from16 v18, v16
+
     .line 360
-    move/from16 v18, v15
-
     .line 361
+    move/from16 v19, v16
+
     .line 362
-    move/from16 v21, v20
-
     .line 363
-    .line 364
-    invoke-static/range {v15 .. v21}, Lgkb;->i0(IIIIIII)Ltc0;
+    move/from16 v22, v21
 
+    .line 364
     .line 365
+    invoke-static/range {v16 .. v22}, Lw7e;->h0(IIIIIII)Luk9;
+
     .line 366
     .line 367
-    move-result-object v15
-
     .line 368
-    invoke-static {v9}, Lelb;->L(I)Lalb;
+    move-result-object v9
 
     .line 369
+    invoke-static {v10}, Lz8e;->L(I)Lv8e;
+
     .line 370
     .line 371
-    move-result-object v9
-
     .line 372
-    invoke-static {v13}, Lelb;->L(I)Lalb;
+    move-result-object v10
 
     .line 373
+    invoke-static {v14}, Lz8e;->L(I)Lv8e;
+
     .line 374
     .line 375
-    move-result-object v13
-
     .line 376
-    invoke-static {v2, v15, v9, v13, v7}, Lelb;->Q(Landroid/view/View;Landroid/graphics/drawable/Drawable;Lalb;Lalb;Lckb;)V
+    move-result-object v14
 
     .line 377
+    invoke-static {v2, v9, v10, v14, v7}, Lz8e;->Q(Landroid/view/View;Landroid/graphics/drawable/Drawable;Lv8e;Lv8e;Ls7e;)V
+
     .line 378
     .line 379
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->M:Ldu0;
-
     .line 380
-    .line 381
-    invoke-virtual {v2, v11, v3}, Landroid/widget/TextView;->setTextSize(IF)V
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->P:Ltu0;
 
+    .line 381
     .line 382
+    invoke-virtual {v2, v12, v3}, Landroid/widget/TextView;->setTextSize(IF)V
+
     .line 383
     .line 384
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->M:Ldu0;
-
     .line 385
-    .line 386
-    invoke-static {}, Lnl;->o()Landroid/graphics/Typeface;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->P:Ltu0;
 
+    .line 386
     .line 387
+    invoke-static {}, Lgm;->o()Landroid/graphics/Typeface;
+
     .line 388
     .line 389
+    .line 390
     move-result-object v9
 
-    .line 390
+    .line 391
     invoke-virtual {v2, v9}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
 
-    .line 391
     .line 392
     .line 393
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->M:Ldu0;
-
     .line 394
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->P:Ltu0;
+
     .line 395
+    .line 396
     const/16 v9, 0x11
 
-    .line 396
     .line 397
+    .line 398
     invoke-virtual {v2, v9}, Landroid/widget/TextView;->setGravity(I)V
 
-    .line 398
     .line 399
     .line 400
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->M:Ldu0;
-
     .line 401
-    .line 402
-    invoke-static {v3}, Lnl;->M(F)I
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->P:Ltu0;
 
+    .line 402
     .line 403
+    invoke-static {v3}, Lgm;->M(F)I
+
     .line 404
     .line 405
-    move-result v13
-
     .line 406
-    invoke-static {v3}, Lnl;->M(F)I
+    move-result v10
 
     .line 407
+    invoke-static {v3}, Lgm;->M(F)I
+
     .line 408
     .line 409
-    move-result v15
-
     .line 410
-    invoke-virtual {v2, v13, v5, v15, v5}, Landroid/widget/TextView;->setPadding(IIII)V
+    move-result v14
 
     .line 411
+    invoke-virtual {v2, v10, v5, v14, v5}, Landroid/widget/TextView;->setPadding(IIII)V
+
     .line 412
     .line 413
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->M:Ldu0;
-
     .line 414
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->P:Ltu0;
+
     .line 415
-    const/high16 v20, 0x41600000    # 14.0f
-
     .line 416
+    const/high16 v21, 0x41600000    # 14.0f
+
     .line 417
-    const/16 v21, 0x0
-
     .line 418
-    .line 419
-    const/4 v15, -0x2
+    const/16 v22, 0x0
 
+    .line 419
     .line 420
-    const/high16 v16, 0x41e00000    # 28.0f
+    const/16 v16, -0x2
 
     .line 421
     .line 422
-    const/16 v17, 0x35
+    const/high16 v17, 0x41e00000    # 28.0f
 
     .line 423
     .line 424
-    const/16 v18, 0x0
+    const/16 v18, 0x35
 
     .line 425
     .line 426
-    const/high16 v19, 0x41200000    # 10.0f
+    const/16 v19, 0x0
 
     .line 427
     .line 428
-    invoke-static/range {v15 .. v21}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    const/high16 v20, 0x41200000    # 10.0f
 
     .line 429
     .line 430
+    invoke-static/range {v16 .. v22}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+
     .line 431
-    move-result-object v13
-
     .line 432
-    invoke-virtual {v0, v2, v13}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
-
     .line 433
-    .line 434
-    .line 435
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->M:Ldu0;
+    move-result-object v10
 
+    .line 434
+    invoke-virtual {v0, v2, v10}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 435
     .line 436
     .line 437
-    new-instance v13, Lwk4;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->P:Ltu0;
 
     .line 438
     .line 439
-    invoke-direct {v13, v0, v12}, Lwk4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
+    new-instance v10, Lpm4;
 
     .line 440
     .line 441
-    .line 442
-    invoke-virtual {v2, v13}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-direct {v10, v0, v13}, Lpm4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
 
+    .line 442
     .line 443
     .line 444
-    .line 445
-    iget-boolean v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->O0:Z
+    invoke-virtual {v2, v10}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
+    .line 445
     .line 446
     .line 447
-    if-eqz v2, :cond_1
+    iget-boolean v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->R0:Z
 
     .line 448
     .line 449
-    invoke-virtual {v0}, Lorg/telegram/ui/Components/FragmentContextView;->n()V
+    if-eqz v2, :cond_1
 
     .line 450
     .line 451
+    invoke-virtual {v0}, Lorg/telegram/ui/Components/FragmentContextView;->n()V
+
     .line 452
+    .line 453
+    .line 454
     :cond_1
     new-instance v2, Landroid/widget/FrameLayout;
 
-    .line 453
-    .line 454
-    invoke-direct {v2, v1}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
-
     .line 455
     .line 456
-    .line 457
-    iput-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->K:Landroid/widget/FrameLayout;
+    invoke-direct {v2, v1}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
 
+    .line 457
     .line 458
     .line 459
-    new-instance v2, Landroid/widget/ImageView;
+    iput-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->N:Landroid/widget/FrameLayout;
 
     .line 460
     .line 461
-    invoke-direct {v2, v1}, Landroid/widget/ImageView;-><init>(Landroid/content/Context;)V
+    new-instance v2, Landroid/widget/ImageView;
 
     .line 462
     .line 463
-    .line 464
-    iput-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->L:Landroid/widget/ImageView;
+    invoke-direct {v2, v1}, Landroid/widget/ImageView;-><init>(Landroid/content/Context;)V
 
+    .line 464
     .line 465
     .line 466
-    const v12, 0x7f08060d
+    iput-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->O:Landroid/widget/ImageView;
 
     .line 467
     .line 468
-    .line 469
-    invoke-virtual {v2, v12}, Landroid/widget/ImageView;->setImageResource(I)V
+    const v10, 0x7f080614
 
+    .line 469
     .line 470
     .line 471
-    .line 472
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->L:Landroid/widget/ImageView;
+    invoke-virtual {v2, v10}, Landroid/widget/ImageView;->setImageResource(I)V
 
+    .line 472
     .line 473
     .line 474
-    sget v12, Lgkb;->x7:I
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->O:Landroid/widget/ImageView;
 
     .line 475
     .line 476
-    invoke-static {v2, v12, v7, v6}, Lelb;->r(Landroid/widget/ImageView;ILckb;Landroid/graphics/PorterDuff$Mode;)V
+    sget v10, Lw7e;->r7:I
 
     .line 477
     .line 478
-    .line 479
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->K:Landroid/widget/FrameLayout;
+    invoke-static {v2, v10, v7, v6}, Lz8e;->r(Landroid/widget/ImageView;ILs7e;Landroid/graphics/PorterDuff$Mode;)V
 
+    .line 479
     .line 480
     .line 481
-    iget-object v13, v0, Lorg/telegram/ui/Components/FragmentContextView;->L:Landroid/widget/ImageView;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->N:Landroid/widget/FrameLayout;
 
     .line 482
     .line 483
-    const/16 v15, 0x14
+    iget-object v13, v0, Lorg/telegram/ui/Components/FragmentContextView;->O:Landroid/widget/ImageView;
 
     .line 484
     .line 485
-    invoke-static {v15, v15, v9}, Lame;->e(III)Landroid/widget/FrameLayout$LayoutParams;
+    const/16 v14, 0x14
 
     .line 486
     .line 487
+    invoke-static {v14, v14, v9}, Lzch;->e(III)Landroid/widget/FrameLayout$LayoutParams;
+
     .line 488
+    .line 489
+    .line 490
     move-result-object v9
 
-    .line 489
+    .line 491
     invoke-virtual {v2, v13, v9}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 490
-    .line 491
     .line 492
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->K:Landroid/widget/FrameLayout;
-
     .line 493
     .line 494
-    invoke-static {v12, v7}, Lgkb;->w0(ILckb;)I
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->N:Landroid/widget/FrameLayout;
 
     .line 495
     .line 496
+    invoke-static {v10, v7}, Lw7e;->u0(ILs7e;)I
+
     .line 497
+    .line 498
+    .line 499
     move-result v9
 
-    .line 498
-    and-int v9, v9, v22
-
-    .line 499
     .line 500
-    invoke-static {v3}, Lnl;->M(F)I
+    and-int v9, v9, v23
 
     .line 501
     .line 502
+    invoke-static {v3}, Lgm;->M(F)I
+
     .line 503
+    .line 504
+    .line 505
     move-result v13
 
-    .line 504
-    invoke-static {v9, v11, v13}, Lgkb;->f0(III)Ltc0;
-
-    .line 505
     .line 506
+    invoke-static {v9, v12, v13}, Lw7e;->d0(III)Luk9;
+
     .line 507
+    .line 508
+    .line 509
     move-result-object v9
 
-    .line 508
+    .line 510
     invoke-virtual {v2, v9}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
-    .line 509
-    .line 510
     .line 511
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->K:Landroid/widget/FrameLayout;
-
     .line 512
     .line 513
-    const v9, 0x7f0fd293
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->N:Landroid/widget/FrameLayout;
 
     .line 514
     .line 515
-    .line 516
-    invoke-static {v9, v14}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    const v9, 0x7f0fd1ff
 
+    .line 516
     .line 517
     .line 518
+    invoke-static {v9, v15}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
+
     .line 519
+    .line 520
+    .line 521
     move-result-object v9
 
-    .line 520
+    .line 522
     invoke-virtual {v2, v9}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    .line 521
-    .line 522
     .line 523
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->K:Landroid/widget/FrameLayout;
-
     .line 524
     .line 525
-    new-instance v9, Lx10;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->N:Landroid/widget/FrameLayout;
 
     .line 526
     .line 527
-    const/4 v13, 0x7
+    new-instance v9, Lw20;
 
     .line 528
-    invoke-direct {v9, v13}, Lx10;-><init>(B)V
-
     .line 529
-    .line 530
-    .line 531
-    invoke-virtual {v2, v9}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    const/4 v13, 0x7
 
+    .line 530
+    invoke-direct {v9, v13}, Lw20;-><init>(B)V
+
+    .line 531
     .line 532
     .line 533
-    .line 534
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->K:Landroid/widget/FrameLayout;
+    invoke-virtual {v2, v9}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
+    .line 534
     .line 535
     .line 536
-    const/16 v9, 0x8
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->N:Landroid/widget/FrameLayout;
 
     .line 537
     .line 538
-    invoke-virtual {v2, v9}, Landroid/view/View;->setVisibility(I)V
+    const/16 v9, 0x8
 
     .line 539
     .line 540
-    .line 541
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->K:Landroid/widget/FrameLayout;
+    invoke-virtual {v2, v9}, Landroid/view/View;->setVisibility(I)V
 
+    .line 541
     .line 542
     .line 543
-    const/high16 v18, 0x42100000    # 36.0f
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->N:Landroid/widget/FrameLayout;
 
     .line 544
     .line 545
-    const/16 v19, 0x0
+    const/high16 v18, 0x42100000    # 36.0f
 
     .line 546
     .line 547
-    const/16 v13, 0x24
+    const/16 v19, 0x0
 
     .line 548
     .line 549
-    const/high16 v14, 0x42100000    # 36.0f
+    const/16 v13, 0x24
 
     .line 550
     .line 551
-    const/16 v15, 0x35
+    const/high16 v14, 0x42100000    # 36.0f
 
     .line 552
     .line 553
-    const/16 v16, 0x0
+    const/16 v15, 0x35
 
     .line 554
     .line 555
-    const/16 v17, 0x0
+    const/16 v16, 0x0
 
     .line 556
     .line 557
-    invoke-static/range {v13 .. v19}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    const/16 v17, 0x0
 
     .line 558
     .line 559
+    invoke-static/range {v13 .. v19}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+
     .line 560
+    .line 561
+    .line 562
     move-result-object v13
 
-    .line 561
+    .line 563
     invoke-virtual {v0, v2, v13}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 562
-    .line 563
     .line 564
-    iget-boolean v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->o0:Z
-
     .line 565
     .line 566
-    if-nez v2, :cond_2
+    iget-boolean v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->r0:Z
 
     .line 567
     .line 568
-    invoke-virtual {v0}, Lorg/telegram/ui/Components/FragmentContextView;->h()V
+    if-nez v2, :cond_2
 
     .line 569
     .line 570
-    .line 571
-    :cond_2
-    new-instance v2, Lw90;
+    invoke-virtual {v0}, Lorg/telegram/ui/Components/FragmentContextView;->h()V
 
+    .line 571
     .line 572
     .line 573
-    invoke-direct {v2, v1, v5}, Lw90;-><init>(Landroid/content/Context;Z)V
+    :cond_2
+    new-instance v2, Lsa0;
 
     .line 574
     .line 575
-    .line 576
-    iput-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->b0:Lw90;
+    invoke-direct {v2, v1, v5}, Lsa0;-><init>(Landroid/content/Context;Z)V
 
+    .line 576
     .line 577
     .line 578
-    const/high16 v13, 0x41a80000    # 21.0f
+    iput-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->e0:Lsa0;
 
     .line 579
     .line 580
-    invoke-static {v13}, Lnl;->M(F)I
+    const/high16 v13, 0x41a80000    # 21.0f
 
     .line 581
     .line 582
+    invoke-static {v13}, Lgm;->M(F)I
+
     .line 583
+    .line 584
+    .line 585
     move-result v13
 
-    .line 584
-    invoke-virtual {v2, v13}, Lw90;->setAvatarsTextSize(I)V
-
-    .line 585
     .line 586
-    .line 587
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->b0:Lw90;
+    invoke-virtual {v2, v13}, Lsa0;->setAvatarsTextSize(I)V
 
+    .line 587
     .line 588
     .line 589
-    new-instance v13, Lyk4;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->e0:Lsa0;
 
     .line 590
     .line 591
-    invoke-direct {v13, v0, v11}, Lyk4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
+    new-instance v13, Lrm4;
 
     .line 592
     .line 593
-    .line 594
-    invoke-virtual {v2, v13}, Lw90;->setDelegate(Ljava/lang/Runnable;)V
+    invoke-direct {v13, v0, v12}, Lrm4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
 
+    .line 594
     .line 595
     .line 596
-    .line 597
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->b0:Lw90;
+    invoke-virtual {v2, v13}, Lsa0;->setDelegate(Ljava/lang/Runnable;)V
 
+    .line 597
     .line 598
     .line 599
-    invoke-virtual {v2, v9}, Landroid/view/View;->setVisibility(I)V
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->e0:Lsa0;
 
     .line 600
     .line 601
-    .line 602
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->b0:Lw90;
+    invoke-virtual {v2, v9}, Landroid/view/View;->setVisibility(I)V
 
+    .line 602
     .line 603
     .line 604
-    const/16 v13, 0x6c
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->e0:Lsa0;
 
     .line 605
     .line 606
-    invoke-static {v13, v8, v10}, Lame;->e(III)Landroid/widget/FrameLayout$LayoutParams;
+    const/16 v13, 0x6c
 
     .line 607
     .line 608
+    invoke-static {v13, v8, v11}, Lzch;->e(III)Landroid/widget/FrameLayout$LayoutParams;
+
     .line 609
+    .line 610
+    .line 611
     move-result-object v8
 
-    .line 610
+    .line 612
     invoke-virtual {v0, v2, v8}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 611
-    .line 612
     .line 613
-    new-instance v13, Lhz8;
-
     .line 614
     .line 615
-    invoke-static/range {v23 .. v23}, Lnl;->M(F)I
+    new-instance v13, Lu09;
 
     .line 616
     .line 617
+    invoke-static/range {v24 .. v24}, Lgm;->M(F)I
+
     .line 618
+    .line 619
+    .line 620
     move-result v15
 
-    .line 619
-    const/high16 v2, 0x41a00000    # 20.0f
-
-    .line 620
     .line 621
-    invoke-static {v2}, Lnl;->M(F)I
+    const/high16 v2, 0x41a00000    # 20.0f
 
     .line 622
     .line 623
+    invoke-static {v2}, Lgm;->M(F)I
+
     .line 624
+    .line 625
+    .line 626
     move-result v16
 
-    .line 625
-    const/16 v17, 0x1
-
-    .line 626
     .line 627
-    const/16 v18, 0x0
+    const/16 v17, 0x1
 
     .line 628
     .line 629
-    const v14, 0x7f0e018a
+    const/16 v18, 0x0
 
     .line 630
     .line 631
-    .line 632
-    invoke-direct/range {v13 .. v18}, Lhz8;-><init>(IIIZ[I)V
+    const v14, 0x7f0e019b
 
+    .line 632
     .line 633
     .line 634
-    .line 635
-    iput-object v13, v0, Lorg/telegram/ui/Components/FragmentContextView;->E:Lhz8;
+    invoke-direct/range {v13 .. v18}, Lu09;-><init>(IIIZ[I)V
 
+    .line 635
     .line 636
     .line 637
-    new-instance v2, Lel4;
+    iput-object v13, v0, Lorg/telegram/ui/Components/FragmentContextView;->H:Lu09;
 
     .line 638
     .line 639
-    invoke-direct {v2, v0, v1}, Lel4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;Landroid/content/Context;)V
+    new-instance v2, Lwm4;
 
     .line 640
     .line 641
-    .line 642
-    iput-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lel4;
+    invoke-direct {v2, v0, v1}, Lwm4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;Landroid/content/Context;)V
 
+    .line 642
     .line 643
     .line 644
-    sget v8, Lgkb;->A7:I
+    iput-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lwm4;
 
     .line 645
     .line 646
-    sget-object v10, Landroid/graphics/PorterDuff$Mode;->SRC_IN:Landroid/graphics/PorterDuff$Mode;
+    sget v8, Lw7e;->u7:I
 
     .line 647
     .line 648
-    invoke-static {v2, v8, v7, v10}, Lelb;->r(Landroid/widget/ImageView;ILckb;Landroid/graphics/PorterDuff$Mode;)V
+    sget-object v11, Landroid/graphics/PorterDuff$Mode;->SRC_IN:Landroid/graphics/PorterDuff$Mode;
 
     .line 649
     .line 650
-    .line 651
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lel4;
+    invoke-static {v2, v8, v7, v11}, Lz8e;->r(Landroid/widget/ImageView;ILs7e;Landroid/graphics/PorterDuff$Mode;)V
 
+    .line 651
     .line 652
     .line 653
-    invoke-static {v12, v7}, Lgkb;->w0(ILckb;)I
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lwm4;
 
     .line 654
     .line 655
+    invoke-static {v10, v7}, Lw7e;->u0(ILs7e;)I
+
     .line 656
+    .line 657
+    .line 658
     move-result v8
 
-    .line 657
-    and-int v8, v8, v22
-
-    .line 658
     .line 659
-    invoke-static {v3}, Lnl;->M(F)I
+    and-int v8, v8, v23
 
     .line 660
     .line 661
+    invoke-static {v3}, Lgm;->M(F)I
+
     .line 662
-    move-result v10
-
     .line 663
-    invoke-static {v8, v11, v10}, Lgkb;->f0(III)Ltc0;
-
     .line 664
+    move-result v11
+
     .line 665
+    invoke-static {v8, v12, v11}, Lw7e;->d0(III)Luk9;
+
     .line 666
+    .line 667
+    .line 668
     move-result-object v8
 
-    .line 667
+    .line 669
     invoke-virtual {v2, v8}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
-    .line 668
-    .line 669
     .line 670
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lel4;
-
     .line 671
     .line 672
-    iget-object v8, v0, Lorg/telegram/ui/Components/FragmentContextView;->E:Lhz8;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lwm4;
 
     .line 673
     .line 674
-    invoke-virtual {v2, v8}, Lkz8;->setAnimation(Lhz8;)V
+    iget-object v8, v0, Lorg/telegram/ui/Components/FragmentContextView;->H:Lu09;
 
     .line 675
     .line 676
-    .line 677
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lel4;
+    invoke-virtual {v2, v8}, Lx09;->setAnimation(Lu09;)V
 
+    .line 677
     .line 678
     .line 679
-    invoke-virtual {v2, v4}, Landroid/widget/ImageView;->setScaleType(Landroid/widget/ImageView$ScaleType;)V
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lwm4;
 
     .line 680
     .line 681
-    .line 682
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lel4;
+    invoke-virtual {v2, v4}, Landroid/widget/ImageView;->setScaleType(Landroid/widget/ImageView$ScaleType;)V
 
+    .line 682
     .line 683
     .line 684
-    invoke-virtual {v2, v9}, Landroid/view/View;->setVisibility(I)V
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lwm4;
 
     .line 685
     .line 686
-    .line 687
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lel4;
+    invoke-virtual {v2, v9}, Landroid/view/View;->setVisibility(I)V
 
+    .line 687
     .line 688
     .line 689
-    const/high16 v18, 0x40000000    # 2.0f
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lwm4;
 
     .line 690
     .line 691
-    const/16 v19, 0x0
+    const/high16 v18, 0x40000000    # 2.0f
 
     .line 692
     .line 693
-    const/16 v13, 0x24
+    const/16 v19, 0x0
 
     .line 694
     .line 695
-    const/high16 v14, 0x42100000    # 36.0f
+    const/16 v13, 0x24
 
     .line 696
     .line 697
-    const/16 v15, 0x35
+    const/high16 v14, 0x42100000    # 36.0f
 
     .line 698
     .line 699
-    const/16 v16, 0x0
+    const/16 v15, 0x35
 
     .line 700
     .line 701
-    const/16 v17, 0x0
+    const/16 v16, 0x0
 
     .line 702
     .line 703
-    invoke-static/range {v13 .. v19}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    const/16 v17, 0x0
 
     .line 704
     .line 705
+    invoke-static/range {v13 .. v19}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+
     .line 706
+    .line 707
+    .line 708
     move-result-object v8
 
-    .line 707
+    .line 709
     invoke-virtual {v0, v2, v8}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 708
-    .line 709
     .line 710
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lel4;
-
     .line 711
     .line 712
-    new-instance v8, Lwk4;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lwm4;
 
     .line 713
     .line 714
-    const/4 v9, 0x4
+    new-instance v8, Lpm4;
 
     .line 715
-    invoke-direct {v8, v0, v9}, Lwk4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
-
     .line 716
-    .line 717
-    .line 718
-    invoke-virtual {v2, v8}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    const/4 v9, 0x4
 
+    .line 717
+    invoke-direct {v8, v0, v9}, Lpm4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
+
+    .line 718
     .line 719
     .line 720
-    .line 721
-    new-instance v2, Landroid/widget/ImageView;
+    invoke-virtual {v2, v8}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
+    .line 721
     .line 722
     .line 723
-    invoke-direct {v2, v1}, Landroid/widget/ImageView;-><init>(Landroid/content/Context;)V
+    new-instance v2, Landroid/widget/ImageView;
 
     .line 724
     .line 725
-    .line 726
-    iput-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->F:Landroid/widget/ImageView;
+    invoke-direct {v2, v1}, Landroid/widget/ImageView;-><init>(Landroid/content/Context;)V
 
+    .line 726
     .line 727
     .line 728
-    const v1, 0x7f0804fb
+    iput-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->I:Landroid/widget/ImageView;
 
     .line 729
     .line 730
-    .line 731
-    invoke-virtual {v2, v1}, Landroid/widget/ImageView;->setImageResource(I)V
+    const v1, 0x7f080502
 
+    .line 731
     .line 732
     .line 733
-    .line 734
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->F:Landroid/widget/ImageView;
+    invoke-virtual {v2, v1}, Landroid/widget/ImageView;->setImageResource(I)V
 
+    .line 734
     .line 735
     .line 736
-    invoke-static {v1, v12, v7, v6}, Lelb;->r(Landroid/widget/ImageView;ILckb;Landroid/graphics/PorterDuff$Mode;)V
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->I:Landroid/widget/ImageView;
 
     .line 737
     .line 738
-    .line 739
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->F:Landroid/widget/ImageView;
+    invoke-static {v1, v10, v7, v6}, Lz8e;->r(Landroid/widget/ImageView;ILs7e;Landroid/graphics/PorterDuff$Mode;)V
 
+    .line 739
     .line 740
     .line 741
-    invoke-static {v12, v7}, Lgkb;->w0(ILckb;)I
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->I:Landroid/widget/ImageView;
 
     .line 742
     .line 743
+    invoke-static {v10, v7}, Lw7e;->u0(ILs7e;)I
+
     .line 744
+    .line 745
+    .line 746
     move-result v2
 
-    .line 745
-    and-int v2, v2, v22
-
-    .line 746
     .line 747
-    invoke-static {v3}, Lnl;->M(F)I
+    and-int v2, v2, v23
 
     .line 748
     .line 749
+    invoke-static {v3}, Lgm;->M(F)I
+
     .line 750
+    .line 751
+    .line 752
     move-result v3
 
-    .line 751
-    invoke-static {v2, v11, v3}, Lgkb;->f0(III)Ltc0;
-
-    .line 752
     .line 753
+    invoke-static {v2, v12, v3}, Lw7e;->d0(III)Luk9;
+
     .line 754
+    .line 755
+    .line 756
     move-result-object v2
 
-    .line 755
+    .line 757
     invoke-virtual {v1, v2}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
-    .line 756
-    .line 757
     .line 758
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->F:Landroid/widget/ImageView;
-
     .line 759
     .line 760
-    invoke-virtual {v1, v4}, Landroid/widget/ImageView;->setScaleType(Landroid/widget/ImageView$ScaleType;)V
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->I:Landroid/widget/ImageView;
 
     .line 761
     .line 762
-    .line 763
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->F:Landroid/widget/ImageView;
+    invoke-virtual {v1, v4}, Landroid/widget/ImageView;->setScaleType(Landroid/widget/ImageView$ScaleType;)V
 
+    .line 763
     .line 764
     .line 765
-    const/high16 v17, 0x40800000    # 4.0f
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->I:Landroid/widget/ImageView;
 
     .line 766
     .line 767
-    const/16 v18, 0x0
+    const/high16 v18, 0x40800000    # 4.0f
 
     .line 768
     .line 769
-    const/16 v12, 0x24
+    invoke-static/range {v13 .. v19}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 770
     .line 771
-    const/high16 v13, 0x42100000    # 36.0f
-
     .line 772
+    move-result-object v2
+
     .line 773
-    const/16 v14, 0x35
+    invoke-virtual {v0, v1, v2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 774
     .line 775
-    const/4 v15, 0x0
-
     .line 776
-    invoke-static/range {v12 .. v18}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->I:Landroid/widget/ImageView;
 
     .line 777
     .line 778
-    .line 779
-    move-result-object v2
+    new-instance v2, Lpm4;
 
+    .line 779
     .line 780
-    invoke-virtual {v0, v1, v2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+    invoke-direct {v2, v0, v5}, Lpm4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
 
     .line 781
     .line 782
     .line 783
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->F:Landroid/widget/ImageView;
+    invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 784
     .line 785
-    new-instance v2, Lwk4;
-
     .line 786
+    new-instance v1, Ly5;
+
     .line 787
-    invoke-direct {v2, v0, v5}, Lwk4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
-
     .line 788
-    .line 789
-    .line 790
-    invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
-
-    .line 791
-    .line 792
-    .line 793
-    new-instance v1, Lz5;
-
-    .line 794
-    .line 795
     invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    .line 796
-    .line 797
-    .line 798
+    .line 789
+    .line 790
+    .line 791
     move-result-object v2
 
+    .line 792
+    const/16 v3, 0x10
+
+    .line 793
+    .line 794
+    invoke-direct {v1, v2, v3}, Ly5;-><init>(Landroid/content/Context;B)V
+
+    .line 795
+    .line 796
+    .line 797
+    iput-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->s:Ly5;
+
+    .line 798
     .line 799
-    const/16 v3, 0xe
+    const/high16 v9, 0x42c00000    # 96.0f
 
     .line 800
     .line 801
-    invoke-direct {v1, v2, v3}, Lz5;-><init>(Landroid/content/Context;B)V
-
-    .line 802
-    .line 803
-    .line 804
-    iput-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->s:Lz5;
-
-    .line 805
-    .line 806
-    const/high16 v9, 0x42c00000    # 96.0f
-
-    .line 807
-    .line 808
     const/4 v10, 0x0
 
-    .line 809
+    .line 802
     const/4 v4, -0x1
 
-    .line 810
+    .line 803
     const/high16 v5, -0x40000000    # -2.0f
 
-    .line 811
-    .line 812
+    .line 804
+    .line 805
     const/16 v6, 0x30
 
-    .line 813
-    .line 814
+    .line 806
+    .line 807
     const/high16 v7, 0x42c00000    # 96.0f
 
-    .line 815
-    .line 816
+    .line 808
+    .line 809
     const/high16 v8, 0x40400000    # 3.0f
 
+    .line 810
+    .line 811
+    invoke-static/range {v4 .. v10}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+
+    .line 812
+    .line 813
+    .line 814
+    move-result-object v2
+
+    .line 815
+    invoke-virtual {v0, v1, v2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 816
     .line 817
     .line 818
-    invoke-static/range {v4 .. v10}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    new-instance v1, Lpm4;
 
     .line 819
     .line 820
+    invoke-direct {v1, v0, v12}, Lpm4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
+
     .line 821
-    move-result-object v2
-
     .line 822
-    invoke-virtual {v0, v1, v2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
-
     .line 823
-    .line 824
-    .line 825
-    new-instance v1, Lwk4;
-
-    .line 826
-    .line 827
-    invoke-direct {v1, v0, v11}, Lwk4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
-
-    .line 828
-    .line 829
-    .line 830
     invoke-virtual {v0, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    .line 831
-    .line 832
-    .line 833
-    iget v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->T0:F
+    .line 824
+    .line 825
+    .line 826
+    iget v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->W0:F
 
-    .line 834
-    .line 835
+    .line 827
+    .line 828
     invoke-virtual {v0, v1}, Lorg/telegram/ui/Components/FragmentContextView;->setLeftMargin(F)V
 
-    .line 836
-    .line 837
-    .line 838
+    .line 829
+    .line 830
+    .line 831
     return-void
 .end method
 
@@ -4107,7 +4086,7 @@
     .locals 11
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->n:Lew1;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->n:Lgw1;
 
     .line 2
     .line 3
@@ -4115,7 +4094,7 @@
 
     .line 4
     .line 5
-    iget-boolean v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iget-boolean v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 6
     .line 7
@@ -4129,7 +4108,7 @@
 
     .line 10
     .line 11
-    iget v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 12
     .line 13
@@ -4151,7 +4130,7 @@
 
     .line 21
     .line 22
-    invoke-virtual {v1}, Lorg/telegram/ui/ActionBar/e;->getSendMessagesHelper()Lh5a;
+    invoke-virtual {v1}, Lorg/telegram/ui/ActionBar/e;->getSendMessagesHelper()Lh6a;
 
     .line 23
     .line 24
@@ -4159,7 +4138,7 @@
     move-result-object v4
 
     .line 26
-    invoke-interface {v0}, Lew1;->a()J
+    invoke-interface {v0}, Lgw1;->a()J
 
     .line 27
     .line 28
@@ -4167,7 +4146,7 @@
     move-result-wide v5
 
     .line 30
-    invoke-virtual {v4, v5, v6}, Lh5a;->A(J)Ly4a;
+    invoke-virtual {v4, v5, v6}, Lh6a;->A(J)Lx5a;
 
     .line 31
     .line 32
@@ -4255,7 +4234,7 @@
 
     .line 71
     .line 72
-    invoke-interface {v0}, Lew1;->o()Z
+    invoke-interface {v0}, Lgw1;->q()Z
 
     .line 73
     .line 74
@@ -4267,7 +4246,7 @@
 
     .line 77
     .line 78
-    instance-of v0, v1, Lql5;
+    instance-of v0, v1, Lzn5;
 
     .line 79
     .line 80
@@ -4275,11 +4254,11 @@
 
     .line 81
     .line 82
-    check-cast v1, Lql5;
+    check-cast v1, Lzn5;
 
     .line 83
     .line 84
-    iget-boolean v0, v1, Llu0;->I:Z
+    iget-boolean v0, v1, Lbv0;->L:Z
 
     .line 85
     .line 86
@@ -4300,7 +4279,7 @@
 
     .line 92
     .line 93
-    iget-object v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->u0:Lao;
+    iget-object v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->x0:Lvo;
 
     .line 94
     .line 95
@@ -4317,7 +4296,7 @@
 
     .line 99
     .line 100
-    iget-boolean v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iget-boolean v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 101
     .line 102
@@ -4336,7 +4315,7 @@
 
     .line 108
     .line 109
-    iget v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 110
     .line 111
@@ -4345,7 +4324,7 @@
     .line 112
     .line 113
     :cond_5
-    iget v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 114
     .line 115
@@ -4354,7 +4333,7 @@
     .line 116
     .line 117
     :cond_6
-    iput-boolean v8, p0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iput-boolean v8, p0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 118
     .line 119
@@ -4407,7 +4386,7 @@
     .line 142
     .line 143
     :cond_9
-    invoke-virtual {v1}, Lao;->d()V
+    invoke-virtual {v1}, Lvo;->d()V
 
     .line 144
     .line 145
@@ -4471,7 +4450,7 @@
 
     .line 176
     .line 177
-    sget-object v0, Ld03;->f:Ld03;
+    sget-object v0, Lb03;->f:Lb03;
 
     .line 178
     .line 179
@@ -4484,11 +4463,11 @@
 
     .line 183
     .line 184
-    new-instance v0, Lzk4;
+    new-instance v0, Lsm4;
 
     .line 185
     .line 186
-    invoke-direct {v0, p0, v2}, Lzk4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
+    invoke-direct {v0, p0, v2}, Lsm4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
 
     .line 187
     .line 188
@@ -4511,7 +4490,7 @@
 
     .line 198
     :cond_a
-    iget p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 199
     .line 200
@@ -4524,7 +4503,7 @@
     .line 203
     .line 204
     :cond_b
-    iput-boolean v8, p0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iput-boolean v8, p0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 205
     .line 206
@@ -4537,7 +4516,7 @@
 
     .line 210
     :cond_c
-    iget v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 211
     .line 212
@@ -4557,7 +4536,7 @@
 
     .line 219
     .line 220
-    iput-boolean v3, p0, Lorg/telegram/ui/Components/FragmentContextView;->z0:Z
+    iput-boolean v3, p0, Lorg/telegram/ui/Components/FragmentContextView;->C0:Z
 
     .line 221
     .line 222
@@ -4574,7 +4553,7 @@
 
     .line 227
     .line 228
-    iget v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->S:F
+    iget v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->V:F
 
     .line 229
     .line 230
@@ -4597,7 +4576,7 @@
     int-to-float v2, v2
 
     .line 239
-    invoke-static {v2}, Lnl;->N(F)I
+    invoke-static {v2}, Lgm;->N(F)I
 
     .line 240
     .line 241
@@ -4613,7 +4592,7 @@
     .line 245
     .line 246
     .line 247
-    iget-object v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->p0:Lgl4;
+    iget-object v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->s0:Lym4;
 
     .line 248
     .line 249
@@ -4621,30 +4600,30 @@
 
     .line 250
     .line 251
-    check-cast v2, Lpba;
+    check-cast v2, Lpca;
 
     .line 252
     .line 253
-    invoke-virtual {v2, v3}, Lpba;->b(Z)V
+    invoke-virtual {v2, v3}, Lpca;->b(Z)V
 
     .line 254
     .line 255
     .line 256
-    iget-object v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->p0:Lgl4;
+    iget-object v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->s0:Lym4;
 
     .line 257
     .line 258
-    check-cast v2, Lpba;
+    check-cast v2, Lpca;
 
     .line 259
     .line 260
-    invoke-virtual {v2, v8}, Lpba;->b(Z)V
+    invoke-virtual {v2, v8}, Lpca;->b(Z)V
 
     .line 261
     .line 262
     .line 263
     :cond_e
-    iget-boolean v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iget-boolean v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 264
     .line 265
@@ -4674,7 +4653,7 @@
     .line 277
     .line 278
     :cond_f
-    invoke-virtual {v1}, Lao;->d()V
+    invoke-virtual {v1}, Lvo;->d()V
 
     .line 279
     .line 280
@@ -4692,7 +4671,7 @@
 
     .line 287
     .line 288
-    iget-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->p0:Lgl4;
+    iget-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->s0:Lym4;
 
     .line 289
     .line 290
@@ -4700,11 +4679,11 @@
 
     .line 291
     .line 292
-    check-cast p1, Lpba;
+    check-cast p1, Lpca;
 
     .line 293
     .line 294
-    invoke-virtual {p1, v3}, Lpba;->b(Z)V
+    invoke-virtual {p1, v3}, Lpca;->b(Z)V
 
     .line 295
     .line 296
@@ -4725,7 +4704,7 @@
     int-to-float v1, v1
 
     .line 304
-    invoke-static {v1}, Lnl;->N(F)I
+    invoke-static {v1}, Lgm;->N(F)I
 
     .line 305
     .line 306
@@ -4782,14 +4761,14 @@
 
     .line 332
     .line 333
-    new-instance v0, Lzk4;
+    new-instance v0, Lsm4;
 
     .line 334
     .line 335
     const/4 v1, 0x4
 
     .line 336
-    invoke-direct {v0, p0, v1}, Lzk4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
+    invoke-direct {v0, p0, v1}, Lsm4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
 
     .line 337
     .line 338
@@ -4809,7 +4788,7 @@
     .line 346
     .line 347
     :cond_11
-    iput-boolean v3, p0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iput-boolean v3, p0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 348
     .line 349
@@ -4819,11 +4798,11 @@
     .line 351
     .line 352
     :cond_12
-    iget p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->Q:I
+    iget p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->T:I
 
     .line 353
     .line 354
-    iget v0, v4, Ly4a;->l:I
+    iget v0, v4, Lx5a;->l:I
 
     .line 355
     .line 356
@@ -4831,11 +4810,11 @@
 
     .line 357
     .line 358
-    iput v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->Q:I
+    iput v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->T:I
 
     .line 359
     .line 360
-    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 361
     .line 362
@@ -4859,12 +4838,12 @@
 
     .line 371
     .line 372
-    const v1, 0x7f0fe869
+    const v1, 0x7f0fe800
 
     .line 373
     .line 374
     .line 375
-    invoke-static {p1, v6, v1, v0}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {p1, v6, v1, v0}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 376
     .line 377
@@ -4872,7 +4851,7 @@
     move-result-object p1
 
     .line 379
-    invoke-static {p1}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {p1}, Lgm;->X2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     .line 380
     .line 381
@@ -4880,7 +4859,7 @@
     move-result-object p1
 
     .line 383
-    invoke-virtual {p0, p1, v8}, Lb30;->b(Ljava/lang/CharSequence;Z)V
+    invoke-virtual {p0, p1, v8}, La40;->b(Ljava/lang/CharSequence;Z)V
 
     .line 384
     .line 385
@@ -4957,7 +4936,7 @@
 
     .line 31
     :cond_1
-    instance-of v1, v0, Lgf3;
+    instance-of v1, v0, Lpg3;
 
     .line 32
     .line 33
@@ -4968,7 +4947,7 @@
 
     .line 35
     .line 36
-    invoke-static {}, Lm96;->g()I
+    invoke-static {}, Lrb6;->g()I
 
     .line 37
     .line 38
@@ -5002,7 +4981,7 @@
     move-result v0
 
     .line 50
-    invoke-static {v0}, Lm96;->f(I)Lm96;
+    invoke-static {v0}, Lrb6;->f(I)Lrb6;
 
     .line 51
     .line 52
@@ -5010,11 +4989,11 @@
     move-result-object v0
 
     .line 54
-    iget-object v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->n:Lew1;
+    iget-object v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->n:Lgw1;
 
     .line 55
     .line 56
-    invoke-interface {v4}, Lew1;->a()J
+    invoke-interface {v4}, Lgw1;->a()J
 
     .line 57
     .line 58
@@ -5022,7 +5001,7 @@
     move-result-wide v4
 
     .line 60
-    invoke-virtual {v0, v4, v5}, Lm96;->i(J)Z
+    invoke-virtual {v0, v4, v5}, Lrb6;->i(J)Z
 
     .line 61
     .line 62
@@ -5039,7 +5018,7 @@
 
     .line 67
     .line 68
-    iget-object v7, p0, Lorg/telegram/ui/Components/FragmentContextView;->t0:Lmp3;
+    iget-object v7, p0, Lorg/telegram/ui/Components/FragmentContextView;->w0:Ltm4;
 
     .line 69
     .line 70
@@ -5056,16 +5035,16 @@
     const/4 v0, -0x1
 
     .line 75
-    iput v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->s0:I
+    iput v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->v0:I
 
     .line 76
     .line 77
-    invoke-static {v7}, Lnl;->r(Ljava/lang/Runnable;)V
+    invoke-static {v7}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 78
     .line 79
     .line 80
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 81
     .line 82
@@ -5081,7 +5060,7 @@
 
     .line 87
     :cond_4
-    iput-boolean v3, p0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iput-boolean v3, p0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 88
     .line 89
@@ -5193,7 +5172,7 @@
 
     .line 143
     .line 144
-    new-instance v0, Lzk4;
+    new-instance v0, Lsm4;
 
     .line 145
     .line 146
@@ -5201,7 +5180,7 @@
 
     .line 147
     .line 148
-    invoke-direct {v0, p0, v1}, Lzk4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
+    invoke-direct {v0, p0, v1}, Lsm4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
 
     .line 149
     .line 150
@@ -5241,7 +5220,7 @@
 
     .line 168
     .line 169
-    new-instance v11, Lwaa;
+    new-instance v11, Lxba;
 
     .line 170
     .line 171
@@ -5253,7 +5232,7 @@
     move-result-object v12
 
     .line 175
-    invoke-direct {v11, v12, v2}, Lwaa;-><init>(Landroid/content/Context;I)V
+    invoke-direct {v11, v12, v2}, Lxba;-><init>(Landroid/content/Context;I)V
 
     .line 176
     .line 177
@@ -5267,7 +5246,7 @@
 
     .line 182
     .line 183
-    iget v10, p0, Lorg/telegram/ui/Components/FragmentContextView;->S:F
+    iget v10, p0, Lorg/telegram/ui/Components/FragmentContextView;->V:F
 
     .line 184
     .line 185
@@ -5290,7 +5269,7 @@
     int-to-float v8, v8
 
     .line 194
-    invoke-static {v8}, Lnl;->N(F)I
+    invoke-static {v8}, Lgm;->N(F)I
 
     .line 195
     .line 196
@@ -5307,7 +5286,7 @@
     .line 201
     .line 202
     :cond_9
-    iget-boolean v8, p0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iget-boolean v8, p0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 203
     .line 204
@@ -5361,7 +5340,7 @@
     int-to-float v8, v8
 
     .line 229
-    invoke-static {v8}, Lnl;->N(F)I
+    invoke-static {v8}, Lgm;->N(F)I
 
     .line 230
     .line 231
@@ -5414,11 +5393,11 @@
 
     .line 255
     .line 256
-    new-instance v4, Lzk4;
+    new-instance v4, Lsm4;
 
     .line 257
     .line 258
-    invoke-direct {v4, p0, v3}, Lzk4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
+    invoke-direct {v4, p0, v3}, Lsm4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
 
     .line 259
     .line 260
@@ -5438,7 +5417,7 @@
     .line 268
     .line 269
     :cond_b
-    iput-boolean v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iput-boolean v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 270
     .line 271
@@ -5452,12 +5431,12 @@
 
     .line 275
     .line 276
-    const p1, 0x7f0fe6e8
+    const p1, 0x7f0fe67f
 
     .line 277
     .line 278
     .line 279
-    invoke-static {p1, v9}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v9}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 280
     .line 281
@@ -5485,7 +5464,7 @@
 
     .line 291
     .line 292
-    invoke-static {v4}, Lm96;->f(I)Lm96;
+    invoke-static {v4}, Lrb6;->f(I)Lrb6;
 
     .line 293
     .line 294
@@ -5493,7 +5472,7 @@
     move-result-object v5
 
     .line 296
-    iget-object v5, v5, Lm96;->J:Ljava/util/ArrayList;
+    iget-object v5, v5, Lrb6;->M:Ljava/util/ArrayList;
 
     .line 297
     .line 298
@@ -5530,19 +5509,19 @@
     move-result-object v1
 
     .line 314
-    check-cast v1, Ll96;
+    check-cast v1, Lqb6;
 
     .line 315
     .line 316
-    iget-object v4, v1, Ll96;->h:Lw07;
+    iget-object v4, v1, Lqb6;->h:Lh27;
 
     .line 317
     .line 318
-    iget-object v4, v4, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v4, v4, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 319
     .line 320
-    invoke-static {v4}, Lw07;->B0(Lorg/telegram/tgnet/TLRPC$Message;)J
+    invoke-static {v4}, Lh27;->E0(Lorg/telegram/tgnet/TLRPC$Message;)J
 
     .line 321
     .line 322
@@ -5550,7 +5529,7 @@
     move-result-wide v4
 
     .line 324
-    invoke-static {v4, v5}, Lib3;->D(J)Z
+    invoke-static {v4, v5}, Luc3;->D(J)Z
 
     .line 325
     .line 326
@@ -5558,7 +5537,7 @@
     move-result v6
 
     .line 328
-    iget-object v1, v1, Ll96;->h:Lw07;
+    iget-object v1, v1, Lqb6;->h:Lh27;
 
     .line 329
     .line 330
@@ -5566,11 +5545,11 @@
 
     .line 331
     .line 332
-    iget v1, v1, Lw07;->K1:I
+    iget v1, v1, Lh27;->K1:I
 
     .line 333
     .line 334
-    invoke-static {v1}, Ld97;->s1(I)Ld97;
+    invoke-static {v1}, Lra7;->w1(I)Lra7;
 
     .line 335
     .line 336
@@ -5586,7 +5565,7 @@
     move-result-object v4
 
     .line 342
-    invoke-virtual {v1, v4}, Ld97;->X1(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$User;
+    invoke-virtual {v1, v4}, Lra7;->b2(Ljava/lang/Long;)Lioc;
 
     .line 343
     .line 344
@@ -5594,7 +5573,7 @@
     move-result-object v1
 
     .line 346
-    invoke-static {v1, v2}, Lr7c;->k(Lorg/telegram/tgnet/TLRPC$User;Z)Ljava/lang/String;
+    invoke-static {v1, v2}, Leve;->k(Lioc;Z)Ljava/lang/String;
 
     .line 347
     .line 348
@@ -5602,12 +5581,12 @@
     move-result-object v1
 
     .line 350
-    const v4, 0x7f0ffbde
+    const v4, 0x7f0ffbbe
 
     .line 351
     .line 352
     .line 353
-    invoke-static {v4, v9}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v9}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 354
     .line 355
@@ -5619,11 +5598,11 @@
 
     .line 358
     :cond_e
-    iget v1, v1, Lw07;->K1:I
+    iget v1, v1, Lh27;->K1:I
 
     .line 359
     .line 360
-    invoke-static {v1}, Ld97;->s1(I)Ld97;
+    invoke-static {v1}, Lra7;->w1(I)Lra7;
 
     .line 361
     .line 362
@@ -5642,7 +5621,7 @@
     move-result-object v4
 
     .line 369
-    invoke-virtual {v1, v4}, Ld97;->M0(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$Chat;
+    invoke-virtual {v1, v4}, Lra7;->O0(Ljava/lang/Long;)Lkjb;
 
     .line 370
     .line 371
@@ -5654,7 +5633,7 @@
 
     .line 374
     .line 375
-    iget-object v1, v1, Lorg/telegram/tgnet/TLRPC$Chat;->title:Ljava/lang/String;
+    iget-object v1, v1, Lkjb;->title:Ljava/lang/String;
 
     .line 376
     .line 377
@@ -5667,12 +5646,12 @@
     .line 379
     .line 380
     :goto_2
-    const v4, 0x7f0ffbdd
+    const v4, 0x7f0ffbbd
 
     .line 381
     .line 382
     .line 383
-    invoke-static {v4, v9}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v9}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 384
     .line 385
@@ -5700,7 +5679,7 @@
 
     .line 395
     .line 396
-    invoke-static {v1, v5, v4}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v1, v5, v4}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 397
     .line 398
@@ -5708,12 +5687,12 @@
     move-result-object v1
 
     .line 400
-    const v4, 0x7f0ffbdc
+    const v4, 0x7f0ffbbc
 
     .line 401
     .line 402
     .line 403
-    invoke-static {v4, v9}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v9}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 404
     .line 405
@@ -5767,7 +5746,7 @@
 
     .line 428
     .line 429
-    iget-object v5, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v5, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 430
     .line 431
@@ -5775,7 +5754,7 @@
 
     .line 432
     .line 433
-    invoke-virtual {v5}, Lb30;->getTextView()Landroid/widget/TextView;
+    invoke-virtual {v5}, La40;->getTextView()Landroid/widget/TextView;
 
     .line 434
     .line 435
@@ -5787,7 +5766,7 @@
 
     .line 438
     :cond_11
-    invoke-virtual {v5}, Lb30;->getNextTextView()Landroid/widget/TextView;
+    invoke-virtual {v5}, La40;->getNextTextView()Landroid/widget/TextView;
 
     .line 439
     .line 440
@@ -5818,11 +5797,11 @@
 
     .line 452
     :cond_13
-    new-instance v0, Ld4c;
+    new-instance v0, Lqre;
 
     .line 453
     .line 454
-    invoke-static {}, Lnl;->o()Landroid/graphics/Typeface;
+    invoke-static {}, Lgm;->o()Landroid/graphics/Typeface;
 
     .line 455
     .line 456
@@ -5830,15 +5809,15 @@
     move-result-object v1
 
     .line 458
-    sget v5, Lgkb;->t7:I
+    sget v5, Lw7e;->n7:I
 
     .line 459
     .line 460
-    iget-object v6, p0, Lorg/telegram/ui/Components/FragmentContextView;->q0:Lckb;
+    iget-object v6, p0, Lorg/telegram/ui/Components/FragmentContextView;->t0:Ls7e;
 
     .line 461
     .line 462
-    invoke-static {v5, v6}, Lgkb;->w0(ILckb;)I
+    invoke-static {v5, v6}, Lw7e;->u0(ILs7e;)I
 
     .line 463
     .line 464
@@ -5846,7 +5825,7 @@
     move-result v5
 
     .line 466
-    invoke-direct {v0, v1, v5}, Ld4c;-><init>(Landroid/graphics/Typeface;I)V
+    invoke-direct {v0, v1, v5}, Lqre;-><init>(Landroid/graphics/Typeface;I)V
 
     .line 467
     .line 468
@@ -5871,11 +5850,11 @@
     .line 477
     .line 478
     .line 479
-    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 480
     .line 481
-    invoke-virtual {p0, v4, v3}, Lb30;->b(Ljava/lang/CharSequence;Z)V
+    invoke-virtual {p0, v4, v3}, La40;->b(Ljava/lang/CharSequence;Z)V
 
     .line 482
     .line 483
@@ -5884,7 +5863,7 @@
 
     .line 485
     :cond_14
-    invoke-virtual {v7}, Lmp3;->run()V
+    invoke-virtual {v7}, Ltm4;->run()V
 
     .line 486
     .line 487
@@ -5909,7 +5888,7 @@
 
     .line 4
     .line 5
-    sget v2, Lzk7;->I4:I
+    sget v2, Lxm7;->M4:I
 
     .line 6
     .line 7
@@ -5929,7 +5908,7 @@
 
     .line 14
     :cond_0
-    sget v2, Lzk7;->G2:I
+    sget v2, Lxm7;->G2:I
 
     .line 15
     .line 16
@@ -5946,11 +5925,11 @@
 
     .line 22
     :cond_1
-    sget v2, Lzk7;->K4:I
+    sget v2, Lxm7;->O4:I
 
     .line 23
     .line 24
-    iget-object v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->n:Lew1;
+    iget-object v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->n:Lgw1;
 
     .line 25
     .line 26
@@ -5978,7 +5957,7 @@
     move-result-wide v1
 
     .line 38
-    invoke-interface {v4}, Lew1;->a()J
+    invoke-interface {v4}, Lgw1;->a()J
 
     .line 39
     .line 40
@@ -6003,7 +5982,7 @@
 
     .line 50
     :cond_2
-    sget v2, Lzk7;->i2:I
+    sget v2, Lxm7;->i2:I
 
     .line 51
     .line 52
@@ -6020,7 +5999,7 @@
 
     .line 56
     .line 57
-    sget v2, Lzk7;->h2:I
+    sget v2, Lxm7;->h2:I
 
     .line 58
     .line 59
@@ -6028,7 +6007,7 @@
 
     .line 60
     .line 61
-    sget v2, Lzk7;->g2:I
+    sget v2, Lxm7;->g2:I
 
     .line 62
     .line 63
@@ -6036,7 +6015,7 @@
 
     .line 64
     .line 65
-    sget v2, Lzk7;->D2:I
+    sget v2, Lxm7;->D2:I
 
     .line 66
     .line 67
@@ -6044,7 +6023,7 @@
 
     .line 68
     .line 69
-    sget v2, Lzk7;->v2:I
+    sget v2, Lxm7;->v2:I
 
     .line 70
     .line 71
@@ -6052,7 +6031,7 @@
 
     .line 72
     .line 73
-    sget v8, Lzk7;->w2:I
+    sget v8, Lxm7;->w2:I
 
     .line 74
     .line 75
@@ -6060,7 +6039,7 @@
 
     .line 76
     .line 77
-    sget v8, Lzk7;->F2:I
+    sget v8, Lxm7;->F2:I
 
     .line 78
     .line 79
@@ -6068,7 +6047,7 @@
 
     .line 80
     .line 81
-    sget v2, Lzk7;->C2:I
+    sget v2, Lxm7;->C2:I
 
     .line 82
     .line 83
@@ -6081,7 +6060,7 @@
     .line 86
     .line 87
     .line 88
-    iget-boolean v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iget-boolean v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 89
     .line 90
@@ -6089,7 +6068,7 @@
 
     .line 91
     .line 92
-    iget v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 93
     .line 94
@@ -6097,7 +6076,7 @@
 
     .line 95
     .line 96
-    invoke-interface {v4}, Lew1;->getGroupCall()Lfa2;
+    invoke-interface {v4}, Lgw1;->getGroupCall()Lga2;
 
     .line 97
     .line 98
@@ -6109,7 +6088,7 @@
 
     .line 101
     .line 102
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lcl4;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lum4;
 
     .line 103
     .line 104
@@ -6117,7 +6096,7 @@
 
     .line 105
     .line 106
-    invoke-virtual {v1}, Lfa2;->k()Z
+    invoke-virtual {v1}, Lga2;->k()Z
 
     .line 107
     .line 108
@@ -6129,22 +6108,22 @@
 
     .line 111
     .line 112
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lcl4;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lum4;
 
     .line 113
     .line 114
-    iget-object v1, v1, Lfa2;->b:Lorg/telegram/tgnet/TLRPC$GroupCall;
+    iget-object v1, v1, Lga2;->b:Lrpb;
 
     .line 115
     .line 116
-    iget v1, v1, Lorg/telegram/tgnet/TLRPC$GroupCall;->schedule_date:I
+    iget v1, v1, Lrpb;->schedule_date:I
 
     .line 117
     .line 118
     int-to-long v4, v1
 
     .line 119
-    invoke-static {v6, v4, v5, v7}, Ls76;->W(IJZ)Ljava/lang/String;
+    invoke-static {v6, v4, v5, v7}, Lx96;->W(IJZ)Ljava/lang/String;
 
     .line 120
     .line 121
@@ -6152,7 +6131,7 @@
     move-result-object v1
 
     .line 123
-    invoke-virtual {v2, v1, v3}, Lb30;->b(Ljava/lang/CharSequence;Z)V
+    invoke-virtual {v2, v1, v3}, La40;->b(Ljava/lang/CharSequence;Z)V
 
     .line 124
     .line 125
@@ -6161,19 +6140,19 @@
 
     .line 127
     :cond_3
-    iget-object v1, v1, Lfa2;->b:Lorg/telegram/tgnet/TLRPC$GroupCall;
+    iget-object v1, v1, Lga2;->b:Lrpb;
 
     .line 128
     .line 129
-    iget v2, v1, Lorg/telegram/tgnet/TLRPC$GroupCall;->participants_count:I
+    iget v2, v1, Lrpb;->participants_count:I
 
     .line 130
     .line 131
-    iget-object v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lcl4;
+    iget-object v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lum4;
 
     .line 132
     .line 133
-    iget-boolean v1, v1, Lorg/telegram/tgnet/TLRPC$GroupCall;->rtmp_stream:Z
+    iget-boolean v1, v1, Lrpb;->rtmp_stream:Z
 
     .line 134
     .line 135
@@ -6185,7 +6164,7 @@
 
     .line 138
     .line 139
-    const v1, 0x7f0fd156
+    const v1, 0x7f0fd0c2
 
     .line 140
     .line 141
@@ -6194,7 +6173,7 @@
 
     .line 143
     :cond_4
-    const v1, 0x7f0fe606
+    const v1, 0x7f0fe59d
 
     .line 144
     .line 145
@@ -6203,7 +6182,7 @@
     const/4 v2, 0x0
 
     .line 147
-    invoke-static {v1, v2}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 148
     .line 149
@@ -6211,7 +6190,7 @@
     move-result-object v1
 
     .line 151
-    invoke-virtual {v4, v1, v3}, Lb30;->b(Ljava/lang/CharSequence;Z)V
+    invoke-virtual {v4, v1, v3}, La40;->b(Ljava/lang/CharSequence;Z)V
 
     .line 152
     .line 153
@@ -6241,7 +6220,7 @@
 
     .line 163
     .line 164
-    invoke-static {v2, v1, v5}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v2, v1, v5}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 165
     .line 166
@@ -6249,7 +6228,7 @@
     move-result-object v1
 
     .line 168
-    invoke-virtual {v4, v1, v3}, Lb30;->b(Ljava/lang/CharSequence;Z)V
+    invoke-virtual {v4, v1, v3}, La40;->b(Ljava/lang/CharSequence;Z)V
 
     .line 169
     .line 170
@@ -6265,7 +6244,7 @@
 
     .line 175
     :cond_8
-    sget v2, Lzk7;->w1:I
+    sget v2, Lxm7;->w1:I
 
     .line 176
     .line 177
@@ -6273,7 +6252,7 @@
 
     .line 178
     .line 179
-    iget v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 180
     .line 181
@@ -6305,7 +6284,7 @@
 
     .line 194
     :cond_b
-    sget v2, Lzk7;->O4:I
+    sget v2, Lxm7;->S4:I
 
     .line 195
     .line 196
@@ -6322,11 +6301,11 @@
 
     .line 202
     :cond_c
-    sget v2, Lzk7;->S4:I
+    sget v2, Lxm7;->W4:I
 
     .line 203
     .line 204
-    iget-object v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->a:Lb81;
+    iget-object v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->a:Lo81;
 
     .line 205
     .line 206
@@ -6408,7 +6387,7 @@
     div-float/2addr v1, v2
 
     .line 244
-    iput v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->N0:F
+    iput v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->Q0:F
 
     .line 245
     .line 246
@@ -6416,7 +6395,7 @@
 
     .line 247
     :cond_d
-    iput v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->N0:F
+    iput v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->Q0:F
 
     .line 248
     .line 249
@@ -6433,7 +6412,7 @@
 
     .line 254
     .line 255
-    invoke-static {}, Lgkb;->F0()Lorg/telegram/ui/Components/q;
+    invoke-static {}, Lw7e;->E0()Lorg/telegram/ui/Components/r;
 
     .line 256
     .line 257
@@ -6441,11 +6420,11 @@
     move-result-object v1
 
     .line 259
-    iget v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->M0:F
+    iget v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->P0:F
 
     .line 260
     .line 261
-    iget v3, v0, Lorg/telegram/ui/Components/FragmentContextView;->N0:F
+    iget v3, v0, Lorg/telegram/ui/Components/FragmentContextView;->Q0:F
 
     .line 262
     .line 263
@@ -6457,16 +6436,16 @@
     move-result v2
 
     .line 267
-    invoke-virtual {v1, v2}, Lorg/telegram/ui/Components/q;->a(F)V
+    invoke-virtual {v1, v2}, Lorg/telegram/ui/Components/r;->a(F)V
 
     .line 268
     .line 269
     .line 270
-    iget v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->M0:F
+    iget v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->P0:F
 
     .line 271
     .line 272
-    iget v0, v0, Lorg/telegram/ui/Components/FragmentContextView;->N0:F
+    iget v0, v0, Lorg/telegram/ui/Components/FragmentContextView;->Q0:F
 
     .line 273
     .line 274
@@ -6478,7 +6457,7 @@
     move-result v0
 
     .line 278
-    invoke-virtual {v4, v0}, Lb81;->f(F)V
+    invoke-virtual {v4, v0}, Lo81;->f(F)V
 
     .line 279
     .line 280
@@ -6487,7 +6466,7 @@
 
     .line 282
     :cond_e
-    sget v2, Lzk7;->T4:I
+    sget v2, Lxm7;->X4:I
 
     .line 283
     .line 284
@@ -6550,7 +6529,7 @@
     move-result v1
 
     .line 313
-    iput v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->M0:F
+    iput v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->P0:F
 
     .line 314
     .line 315
@@ -6587,7 +6566,7 @@
     .line 330
     .line 331
     :cond_f
-    iput v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->N0:F
+    iput v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->Q0:F
 
     .line 332
     .line 333
@@ -6604,7 +6583,7 @@
 
     .line 338
     .line 339
-    invoke-static {}, Lgkb;->F0()Lorg/telegram/ui/Components/q;
+    invoke-static {}, Lw7e;->E0()Lorg/telegram/ui/Components/r;
 
     .line 340
     .line 341
@@ -6612,11 +6591,11 @@
     move-result-object v1
 
     .line 343
-    iget v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->M0:F
+    iget v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->P0:F
 
     .line 344
     .line 345
-    iget v3, v0, Lorg/telegram/ui/Components/FragmentContextView;->N0:F
+    iget v3, v0, Lorg/telegram/ui/Components/FragmentContextView;->Q0:F
 
     .line 346
     .line 347
@@ -6628,16 +6607,16 @@
     move-result v2
 
     .line 351
-    invoke-virtual {v1, v2}, Lorg/telegram/ui/Components/q;->a(F)V
+    invoke-virtual {v1, v2}, Lorg/telegram/ui/Components/r;->a(F)V
 
     .line 352
     .line 353
     .line 354
-    iget v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->M0:F
+    iget v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->P0:F
 
     .line 355
     .line 356
-    iget v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->N0:F
+    iget v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->Q0:F
 
     .line 357
     .line 358
@@ -6649,13 +6628,13 @@
     move-result v1
 
     .line 362
-    invoke-virtual {v4, v1}, Lb81;->f(F)V
+    invoke-virtual {v4, v1}, Lo81;->f(F)V
 
     .line 363
     .line 364
     .line 365
     :cond_11
-    iget-object v0, v0, Lorg/telegram/ui/Components/FragmentContextView;->b0:Lw90;
+    iget-object v0, v0, Lorg/telegram/ui/Components/FragmentContextView;->e0:Lsa0;
 
     .line 366
     .line 367
@@ -6668,7 +6647,7 @@
 
     .line 371
     :cond_12
-    sget v2, Lzk7;->f2:I
+    sget v2, Lxm7;->f2:I
 
     .line 372
     .line 373
@@ -6676,7 +6655,7 @@
 
     .line 374
     .line 375
-    iget v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 376
     .line 377
@@ -6698,7 +6677,7 @@
     .line 384
     .line 385
     .line 386
-    iget v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 387
     .line 388
@@ -6718,7 +6697,7 @@
 
     .line 395
     .line 396
-    iget-object v5, v4, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lfa2;
+    iget-object v5, v4, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lga2;
 
     .line 397
     .line 398
@@ -6769,7 +6748,7 @@
 
     .line 419
     .line 420
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lel4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lwm4;
 
     .line 421
     .line 422
@@ -6777,11 +6756,11 @@
 
     .line 423
     .line 424
-    iget-object v1, v4, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lfa2;
+    iget-object v1, v4, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lga2;
 
     .line 425
     .line 426
-    iget-object v1, v1, Lfa2;->d:Lzd6;
+    iget-object v1, v1, Lga2;->d:Ljg6;
 
     .line 427
     .line 428
@@ -6793,7 +6772,7 @@
     move-result-wide v5
 
     .line 432
-    invoke-virtual {v1, v5, v6}, Lzd6;->f(J)Ljava/lang/Object;
+    invoke-virtual {v1, v5, v6}, Ljg6;->f(J)Ljava/lang/Object;
 
     .line 433
     .line 434
@@ -6801,7 +6780,7 @@
     move-result-object v1
 
     .line 436
-    check-cast v1, Lorg/telegram/tgnet/TLRPC$GroupCallParticipant;
+    check-cast v1, Lupb;
 
     .line 437
     .line 438
@@ -6809,7 +6788,7 @@
 
     .line 439
     .line 440
-    iget-boolean v2, v1, Lorg/telegram/tgnet/TLRPC$GroupCallParticipant;->can_self_unmute:Z
+    iget-boolean v2, v1, Lupb;->can_self_unmute:Z
 
     .line 441
     .line 442
@@ -6817,7 +6796,7 @@
 
     .line 443
     .line 444
-    iget-boolean v1, v1, Lorg/telegram/tgnet/TLRPC$GroupCallParticipant;->muted:Z
+    iget-boolean v1, v1, Lupb;->muted:Z
 
     .line 445
     .line 446
@@ -6825,7 +6804,7 @@
 
     .line 447
     .line 448
-    invoke-virtual {v4}, Lorg/telegram/messenger/voip/VoIPService;->getChat()Lorg/telegram/tgnet/TLRPC$Chat;
+    invoke-virtual {v4}, Lorg/telegram/messenger/voip/VoIPService;->getChat()Lkjb;
 
     .line 449
     .line 450
@@ -6837,7 +6816,7 @@
 
     .line 453
     .line 454
-    invoke-static {v2, v1}, Lha2;->w(ILorg/telegram/tgnet/TLRPC$Chat;)Z
+    invoke-static {v2, v1}, Lia2;->w(ILkjb;)Z
 
     .line 455
     .line 456
@@ -6885,7 +6864,7 @@
     move-result-object v1
 
     .line 476
-    iget-object v0, v0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lel4;
+    iget-object v0, v0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lwm4;
 
     .line 477
     .line 478
@@ -6899,7 +6878,7 @@
 
     .line 482
     :cond_16
-    iget v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 483
     .line 484
@@ -6938,7 +6917,7 @@
 
     .line 2
     .line 3
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lbl4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lfx9;
 
     .line 4
     .line 5
@@ -6946,7 +6925,7 @@
 
     .line 6
     .line 7
-    iget-boolean v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->R0:Z
+    iget-boolean v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->U0:Z
 
     .line 8
     .line 9
@@ -6971,7 +6950,7 @@
 
     .line 18
     :cond_1
-    iget v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 19
     .line 20
@@ -7002,7 +6981,7 @@
     .line 31
     .line 32
     :cond_2
-    invoke-static {}, Lgkb;->F0()Lorg/telegram/ui/Components/q;
+    invoke-static {}, Lw7e;->E0()Lorg/telegram/ui/Components/r;
 
     .line 33
     .line 34
@@ -7010,24 +6989,24 @@
     move-result-object v1
 
     .line 36
-    iget-boolean v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->P0:Z
+    iget-boolean v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->S0:Z
 
     .line 37
     .line 38
-    invoke-virtual {v1, v6}, Lorg/telegram/ui/Components/q;->c(Z)V
+    invoke-virtual {v1, v6}, Lorg/telegram/ui/Components/r;->c(Z)V
 
     .line 39
     .line 40
     .line 41
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->a:Lb81;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->a:Lo81;
 
     .line 42
     .line 43
-    iget-boolean v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->P0:Z
+    iget-boolean v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->S0:Z
 
     .line 44
     .line 45
-    invoke-virtual {v1, v6}, Lb81;->h(Z)V
+    invoke-virtual {v1, v6}, Lo81;->h(Z)V
 
     .line 46
     .line 47
@@ -7037,11 +7016,11 @@
     .line 49
     .line 50
     .line 51
-    sget-object v1, Lnl;->a:Landroid/graphics/Typeface;
+    sget-object v1, Lgm;->a:Landroid/graphics/Typeface;
 
     .line 52
     .line 53
-    invoke-static {}, Lgkb;->F0()Lorg/telegram/ui/Components/q;
+    invoke-static {}, Lw7e;->E0()Lorg/telegram/ui/Components/r;
 
     .line 54
     .line 55
@@ -7071,7 +7050,7 @@
     int-to-float v11, v6
 
     .line 67
-    iget-object v14, v1, Lorg/telegram/ui/Components/q;->m:Landroid/graphics/Paint;
+    iget-object v14, v1, Lorg/telegram/ui/Components/r;->m:Landroid/graphics/Paint;
 
     .line 68
     .line 69
@@ -7082,7 +7061,7 @@
 
     .line 71
     :goto_0
-    iget-object v8, v1, Lorg/telegram/ui/Components/q;->a:[Lhl4;
+    iget-object v8, v1, Lorg/telegram/ui/Components/r;->a:[Lzm4;
 
     .line 72
     .line 73
@@ -7100,7 +7079,7 @@
 
     .line 78
     .line 79
-    iget v9, v8, Lhl4;->i:I
+    iget v9, v8, Lzm4;->i:I
 
     .line 80
     .line 81
@@ -7108,15 +7087,15 @@
 
     .line 82
     .line 83
-    iget v9, v8, Lhl4;->j:I
+    iget v9, v8, Lzm4;->j:I
 
     .line 84
     .line 85
-    iget v13, v8, Lhl4;->m:I
+    iget v13, v8, Lzm4;->m:I
 
     .line 86
     .line 87
-    invoke-static {v12, v13, v6}, Lgkb;->x0([ZIZ)I
+    invoke-static {v12, v13, v6}, Lw7e;->v0([ZIZ)I
 
     .line 88
     .line 89
@@ -7128,15 +7107,15 @@
 
     .line 92
     .line 93
-    iget v9, v8, Lhl4;->k:I
+    iget v9, v8, Lzm4;->k:I
 
     .line 94
     .line 95
-    iget v13, v8, Lhl4;->n:I
+    iget v13, v8, Lzm4;->n:I
 
     .line 96
     .line 97
-    invoke-static {v12, v13, v6}, Lgkb;->x0([ZIZ)I
+    invoke-static {v12, v13, v6}, Lw7e;->v0([ZIZ)I
 
     .line 98
     .line 99
@@ -7149,7 +7128,7 @@
     .line 102
     .line 103
     :cond_3
-    invoke-virtual {v8}, Lhl4;->a()V
+    invoke-virtual {v8}, Lzm4;->a()V
 
     .line 104
     .line 105
@@ -7162,15 +7141,15 @@
 
     .line 108
     .line 109
-    iget v9, v8, Lhl4;->j:I
+    iget v9, v8, Lzm4;->j:I
 
     .line 110
     .line 111
-    iget v13, v8, Lhl4;->o:I
+    iget v13, v8, Lzm4;->o:I
 
     .line 112
     .line 113
-    invoke-static {v12, v13, v6}, Lgkb;->x0([ZIZ)I
+    invoke-static {v12, v13, v6}, Lw7e;->v0([ZIZ)I
 
     .line 114
     .line 115
@@ -7182,15 +7161,15 @@
 
     .line 118
     .line 119
-    iget v9, v8, Lhl4;->k:I
+    iget v9, v8, Lzm4;->k:I
 
     .line 120
     .line 121
-    iget v13, v8, Lhl4;->p:I
+    iget v13, v8, Lzm4;->p:I
 
     .line 122
     .line 123
-    invoke-static {v12, v13, v6}, Lgkb;->x0([ZIZ)I
+    invoke-static {v12, v13, v6}, Lw7e;->v0([ZIZ)I
 
     .line 124
     .line 125
@@ -7203,7 +7182,7 @@
     .line 128
     .line 129
     :cond_5
-    invoke-virtual {v8}, Lhl4;->a()V
+    invoke-virtual {v8}, Lzm4;->a()V
 
     .line 130
     .line 131
@@ -7216,15 +7195,15 @@
 
     .line 134
     .line 135
-    iget v9, v8, Lhl4;->j:I
+    iget v9, v8, Lzm4;->j:I
 
     .line 136
     .line 137
-    iget v13, v8, Lhl4;->q:I
+    iget v13, v8, Lzm4;->q:I
 
     .line 138
     .line 139
-    invoke-static {v12, v13, v6}, Lgkb;->x0([ZIZ)I
+    invoke-static {v12, v13, v6}, Lw7e;->v0([ZIZ)I
 
     .line 140
     .line 141
@@ -7236,15 +7215,15 @@
 
     .line 144
     .line 145
-    iget v9, v8, Lhl4;->k:I
+    iget v9, v8, Lzm4;->k:I
 
     .line 146
     .line 147
-    iget v13, v8, Lhl4;->r:I
+    iget v13, v8, Lzm4;->r:I
 
     .line 148
     .line 149
-    invoke-static {v12, v13, v6}, Lgkb;->x0([ZIZ)I
+    invoke-static {v12, v13, v6}, Lw7e;->v0([ZIZ)I
 
     .line 150
     .line 151
@@ -7257,7 +7236,7 @@
     .line 154
     .line 155
     :cond_7
-    invoke-virtual {v8}, Lhl4;->a()V
+    invoke-virtual {v8}, Lzm4;->a()V
 
     .line 156
     .line 157
@@ -7272,7 +7251,7 @@
 
     .line 161
     :cond_9
-    iget-object v7, v1, Lorg/telegram/ui/Components/q;->l:Ljava/util/ArrayList;
+    iget-object v7, v1, Lorg/telegram/ui/Components/r;->l:Ljava/util/ArrayList;
 
     .line 162
     .line 163
@@ -7310,7 +7289,7 @@
 
     .line 176
     .line 177
-    iget-object v8, v1, Lorg/telegram/ui/Components/q;->b:Lhl4;
+    iget-object v8, v1, Lorg/telegram/ui/Components/r;->b:Lzm4;
 
     .line 178
     .line 179
@@ -7318,7 +7297,7 @@
 
     .line 180
     .line 181
-    iget-object v13, v1, Lorg/telegram/ui/Components/q;->c:Lhl4;
+    iget-object v13, v1, Lorg/telegram/ui/Components/r;->c:Lzm4;
 
     .line 182
     .line 183
@@ -7326,11 +7305,11 @@
 
     .line 184
     .line 185
-    iget v13, v13, Lhl4;->i:I
+    iget v13, v13, Lzm4;->i:I
 
     .line 186
     .line 187
-    iget v8, v8, Lhl4;->i:I
+    iget v8, v8, Lzm4;->i:I
 
     .line 188
     .line 189
@@ -7382,7 +7361,7 @@
 
     .line 208
     .line 209
-    iget-wide v8, v1, Lorg/telegram/ui/Components/q;->j:J
+    iget-wide v8, v1, Lorg/telegram/ui/Components/r;->j:J
 
     .line 210
     .line 211
@@ -7390,7 +7369,7 @@
 
     .line 212
     .line 213
-    iput-wide v6, v1, Lorg/telegram/ui/Components/q;->j:J
+    iput-wide v6, v1, Lorg/telegram/ui/Components/r;->j:J
 
     .line 214
     .line 215
@@ -7463,11 +7442,11 @@
 
     .line 242
     .line 243
-    iget v13, v1, Lorg/telegram/ui/Components/q;->g:F
+    iget v13, v1, Lorg/telegram/ui/Components/r;->g:F
 
     .line 244
     .line 245
-    iget v2, v1, Lorg/telegram/ui/Components/q;->e:F
+    iget v2, v1, Lorg/telegram/ui/Components/r;->e:F
 
     .line 246
     .line 247
@@ -7479,7 +7458,7 @@
 
     .line 250
     .line 251
-    iget v4, v1, Lorg/telegram/ui/Components/q;->h:F
+    iget v4, v1, Lorg/telegram/ui/Components/r;->h:F
 
     .line 252
     .line 253
@@ -7492,7 +7471,7 @@
     add-float/2addr v3, v2
 
     .line 256
-    iput v3, v1, Lorg/telegram/ui/Components/q;->e:F
+    iput v3, v1, Lorg/telegram/ui/Components/r;->e:F
 
     .line 257
     .line 258
@@ -7512,7 +7491,7 @@
 
     .line 265
     .line 266
-    iput v13, v1, Lorg/telegram/ui/Components/q;->e:F
+    iput v13, v1, Lorg/telegram/ui/Components/r;->e:F
 
     .line 267
     .line 268
@@ -7528,7 +7507,7 @@
 
     .line 272
     .line 273
-    iput v13, v1, Lorg/telegram/ui/Components/q;->e:F
+    iput v13, v1, Lorg/telegram/ui/Components/r;->e:F
 
     .line 274
     .line 275
@@ -7540,11 +7519,11 @@
     .line 277
     .line 278
     :cond_13
-    iget v2, v1, Lorg/telegram/ui/Components/q;->g:F
+    iget v2, v1, Lorg/telegram/ui/Components/r;->g:F
 
     .line 279
     .line 280
-    iget v3, v1, Lorg/telegram/ui/Components/q;->f:F
+    iget v3, v1, Lorg/telegram/ui/Components/r;->f:F
 
     .line 281
     .line 282
@@ -7556,7 +7535,7 @@
 
     .line 285
     .line 286
-    iget v4, v1, Lorg/telegram/ui/Components/q;->i:F
+    iget v4, v1, Lorg/telegram/ui/Components/r;->i:F
 
     .line 287
     .line 288
@@ -7569,7 +7548,7 @@
     add-float/2addr v13, v3
 
     .line 291
-    iput v13, v1, Lorg/telegram/ui/Components/q;->f:F
+    iput v13, v1, Lorg/telegram/ui/Components/r;->f:F
 
     .line 292
     .line 293
@@ -7589,7 +7568,7 @@
 
     .line 300
     .line 301
-    iput v2, v1, Lorg/telegram/ui/Components/q;->f:F
+    iput v2, v1, Lorg/telegram/ui/Components/r;->f:F
 
     .line 302
     .line 303
@@ -7605,7 +7584,7 @@
 
     .line 307
     .line 308
-    iput v2, v1, Lorg/telegram/ui/Components/q;->f:F
+    iput v2, v1, Lorg/telegram/ui/Components/r;->f:F
 
     .line 309
     .line 310
@@ -7617,7 +7596,7 @@
     .line 312
     .line 313
     :cond_16
-    iget-object v2, v1, Lorg/telegram/ui/Components/q;->c:Lhl4;
+    iget-object v2, v1, Lorg/telegram/ui/Components/r;->c:Lzm4;
 
     .line 314
     .line 315
@@ -7625,7 +7604,7 @@
 
     .line 316
     .line 317
-    iget v2, v1, Lorg/telegram/ui/Components/q;->k:F
+    iget v2, v1, Lorg/telegram/ui/Components/r;->k:F
 
     .line 318
     .line 319
@@ -7642,7 +7621,7 @@
     add-float/2addr v3, v2
 
     .line 324
-    iput v3, v1, Lorg/telegram/ui/Components/q;->k:F
+    iput v3, v1, Lorg/telegram/ui/Components/r;->k:F
 
     .line 325
     .line 326
@@ -7654,11 +7633,11 @@
 
     .line 329
     .line 330
-    iput v5, v1, Lorg/telegram/ui/Components/q;->k:F
+    iput v5, v1, Lorg/telegram/ui/Components/r;->k:F
 
     .line 331
     .line 332
-    iput-object v12, v1, Lorg/telegram/ui/Components/q;->c:Lhl4;
+    iput-object v12, v1, Lorg/telegram/ui/Components/r;->c:Lzm4;
 
     .line 333
     .line 334
@@ -7684,7 +7663,7 @@
 
     .line 342
     .line 343
-    iget-object v3, v1, Lorg/telegram/ui/Components/q;->c:Lhl4;
+    iget-object v3, v1, Lorg/telegram/ui/Components/r;->c:Lzm4;
 
     .line 344
     .line 345
@@ -7720,7 +7699,7 @@
     .line 359
     .line 360
     :cond_19
-    iget v13, v1, Lorg/telegram/ui/Components/q;->k:F
+    iget v13, v1, Lorg/telegram/ui/Components/r;->k:F
 
     .line 361
     .line 362
@@ -7728,7 +7707,7 @@
 
     .line 363
     .line 364
-    invoke-virtual {v3, v14}, Lhl4;->b(Landroid/graphics/Paint;)V
+    invoke-virtual {v3, v14}, Lzm4;->b(Landroid/graphics/Paint;)V
 
     .line 365
     .line 366
@@ -7758,7 +7737,7 @@
     .line 378
     .line 379
     :cond_1a
-    iget-object v13, v1, Lorg/telegram/ui/Components/q;->b:Lhl4;
+    iget-object v13, v1, Lorg/telegram/ui/Components/r;->b:Lzm4;
 
     .line 380
     .line 381
@@ -7770,7 +7749,7 @@
 
     .line 384
     .line 385
-    iget-object v5, v1, Lorg/telegram/ui/Components/q;->c:Lhl4;
+    iget-object v5, v1, Lorg/telegram/ui/Components/r;->c:Lzm4;
 
     .line 386
     .line 387
@@ -7778,7 +7757,7 @@
 
     .line 388
     .line 389
-    iget v5, v1, Lorg/telegram/ui/Components/q;->k:F
+    iget v5, v1, Lorg/telegram/ui/Components/r;->k:F
 
     .line 390
     .line 391
@@ -7817,7 +7796,7 @@
 
     .line 405
     .line 406
-    iget v9, v1, Lorg/telegram/ui/Components/q;->e:F
+    iget v9, v1, Lorg/telegram/ui/Components/r;->e:F
 
     .line 407
     .line 408
@@ -7825,7 +7804,7 @@
 
     .line 409
     .line 410
-    iget-object v5, v13, Lhl4;->h:Landroid/graphics/Matrix;
+    iget-object v5, v13, Lzm4;->h:Landroid/graphics/Matrix;
 
     .line 411
     .line 412
@@ -7833,7 +7812,7 @@
 
     .line 413
     .line 414
-    iget v6, v13, Lhl4;->i:I
+    iget v6, v13, Lzm4;->i:I
 
     .line 415
     .line 416
@@ -7854,7 +7833,7 @@
     .line 423
     .line 424
     :cond_1c
-    iget v3, v13, Lhl4;->e:F
+    iget v3, v13, Lzm4;->e:F
 
     .line 425
     .line 426
@@ -7870,7 +7849,7 @@
 
     .line 431
     .line 432
-    iget v3, v13, Lhl4;->f:F
+    iget v3, v13, Lzm4;->f:F
 
     .line 433
     .line 434
@@ -7926,7 +7905,7 @@
     int-to-float v9, v9
 
     .line 459
-    iput v9, v13, Lhl4;->e:F
+    iput v9, v13, Lzm4;->e:F
 
     .line 460
     .line 461
@@ -7934,11 +7913,11 @@
 
     .line 462
     .line 463
-    iput v9, v13, Lhl4;->f:F
+    iput v9, v13, Lzm4;->f:F
 
     .line 464
     .line 465
-    iget v9, v13, Lhl4;->a:F
+    iget v9, v13, Lzm4;->a:F
 
     .line 466
     .line 467
@@ -8006,7 +7985,7 @@
 
     .line 498
     .line 499
-    invoke-static {v15, v9, v10, v0}, Lxf4;->A(FFFF)F
+    invoke-static {v15, v9, v10, v0}, Lfk6;->d(FFFF)F
 
     .line 500
     .line 501
@@ -8014,7 +7993,7 @@
     move-result v15
 
     .line 503
-    iput v15, v13, Lhl4;->a:F
+    iput v15, v13, Lzm4;->a:F
 
     .line 504
     .line 505
@@ -8038,7 +8017,7 @@
     .line 513
     .line 514
     .line 515
-    invoke-static {v0, v9, v10, v15}, Lxf4;->A(FFFF)F
+    invoke-static {v0, v9, v10, v15}, Lfk6;->d(FFFF)F
 
     .line 516
     .line 517
@@ -8046,7 +8025,7 @@
     move-result v0
 
     .line 519
-    iput v0, v13, Lhl4;->b:F
+    iput v0, v13, Lzm4;->b:F
 
     .line 520
     .line 521
@@ -8091,7 +8070,7 @@
     .line 539
     .line 540
     .line 541
-    invoke-static {v9, v15, v10, v0}, Lxf4;->A(FFFF)F
+    invoke-static {v9, v15, v10, v0}, Lfk6;->d(FFFF)F
 
     .line 542
     .line 543
@@ -8099,7 +8078,7 @@
     move-result v9
 
     .line 545
-    iput v9, v13, Lhl4;->a:F
+    iput v9, v13, Lzm4;->a:F
 
     .line 546
     .line 547
@@ -8128,7 +8107,7 @@
     .line 558
     .line 559
     .line 560
-    invoke-static {v9, v15, v10, v0}, Lxf4;->A(FFFF)F
+    invoke-static {v9, v15, v10, v0}, Lfk6;->d(FFFF)F
 
     .line 561
     .line 562
@@ -8136,7 +8115,7 @@
     move-result v9
 
     .line 564
-    iput v9, v13, Lhl4;->b:F
+    iput v9, v13, Lzm4;->b:F
 
     .line 565
     .line 566
@@ -8165,7 +8144,7 @@
     .line 576
     .line 577
     .line 578
-    invoke-static {v9, v10, v0, v15}, Lpw;->B(FFFF)F
+    invoke-static {v9, v10, v0, v15}, Lhx;->B(FFFF)F
 
     .line 579
     .line 580
@@ -8173,7 +8152,7 @@
     move-result v9
 
     .line 582
-    iput v9, v13, Lhl4;->a:F
+    iput v9, v13, Lzm4;->a:F
 
     .line 583
     .line 584
@@ -8199,7 +8178,7 @@
     div-float/2addr v0, v10
 
     .line 594
-    iput v0, v13, Lhl4;->b:F
+    iput v0, v13, Lzm4;->b:F
 
     .line 595
     .line 596
@@ -8220,19 +8199,19 @@
     .line 602
     .line 603
     :goto_a
-    iget v0, v13, Lhl4;->a:F
+    iget v0, v13, Lzm4;->a:F
 
     .line 604
     .line 605
-    iput v0, v13, Lhl4;->c:F
+    iput v0, v13, Lzm4;->c:F
 
     .line 606
     .line 607
-    iget v0, v13, Lhl4;->b:F
+    iget v0, v13, Lzm4;->b:F
 
     .line 608
     .line 609
-    iput v0, v13, Lhl4;->d:F
+    iput v0, v13, Lzm4;->d:F
 
     .line 610
     .line 611
@@ -8268,7 +8247,7 @@
     .line 625
     .line 626
     .line 627
-    invoke-static {v9, v15, v10, v0}, Lxf4;->A(FFFF)F
+    invoke-static {v9, v15, v10, v0}, Lfk6;->d(FFFF)F
 
     .line 628
     .line 629
@@ -8276,7 +8255,7 @@
     move-result v0
 
     .line 631
-    iput v0, v13, Lhl4;->a:F
+    iput v0, v13, Lzm4;->a:F
 
     .line 632
     .line 633
@@ -8300,7 +8279,7 @@
     .line 641
     .line 642
     .line 643
-    invoke-static {v0, v15, v10, v3}, Lxf4;->A(FFFF)F
+    invoke-static {v0, v15, v10, v3}, Lfk6;->d(FFFF)F
 
     .line 644
     .line 645
@@ -8308,7 +8287,7 @@
     move-result v0
 
     .line 647
-    iput v0, v13, Lhl4;->b:F
+    iput v0, v13, Lzm4;->b:F
 
     .line 648
     .line 649
@@ -8345,7 +8324,7 @@
     .line 663
     .line 664
     .line 665
-    invoke-static {v15, v9, v10, v0}, Lxf4;->A(FFFF)F
+    invoke-static {v15, v9, v10, v0}, Lfk6;->d(FFFF)F
 
     .line 666
     .line 667
@@ -8353,7 +8332,7 @@
     move-result v0
 
     .line 669
-    iput v0, v13, Lhl4;->a:F
+    iput v0, v13, Lzm4;->a:F
 
     .line 670
     .line 671
@@ -8382,7 +8361,7 @@
     .line 682
     .line 683
     .line 684
-    invoke-static {v0, v15, v10, v3}, Lxf4;->A(FFFF)F
+    invoke-static {v0, v15, v10, v3}, Lfk6;->d(FFFF)F
 
     .line 685
     .line 686
@@ -8390,7 +8369,7 @@
     move-result v0
 
     .line 688
-    iput v0, v13, Lhl4;->b:F
+    iput v0, v13, Lzm4;->b:F
 
     .line 689
     .line 690
@@ -8422,7 +8401,7 @@
     .line 701
     .line 702
     .line 703
-    invoke-static {v15, v10, v9, v0}, Lpw;->B(FFFF)F
+    invoke-static {v15, v10, v9, v0}, Lhx;->B(FFFF)F
 
     .line 704
     .line 705
@@ -8430,7 +8409,7 @@
     move-result v9
 
     .line 707
-    iput v9, v13, Lhl4;->a:F
+    iput v9, v13, Lzm4;->a:F
 
     .line 708
     .line 709
@@ -8456,12 +8435,12 @@
     div-float/2addr v0, v10
 
     .line 719
-    iput v0, v13, Lhl4;->b:F
+    iput v0, v13, Lzm4;->b:F
 
     .line 720
     .line 721
     :goto_b
-    iget v0, v13, Lhl4;->f:F
+    iget v0, v13, Lzm4;->f:F
 
     .line 722
     .line 723
@@ -8490,11 +8469,11 @@
     add-float/2addr v3, v0
 
     .line 734
-    iput v3, v13, Lhl4;->f:F
+    iput v3, v13, Lzm4;->f:F
 
     .line 735
     .line 736
-    iget v0, v13, Lhl4;->e:F
+    iget v0, v13, Lzm4;->e:F
 
     .line 737
     .line 738
@@ -8506,7 +8485,7 @@
 
     .line 741
     .line 742
-    iput v0, v13, Lhl4;->f:F
+    iput v0, v13, Lzm4;->f:F
 
     .line 743
     .line 744
@@ -8514,14 +8493,14 @@
 
     .line 745
     :cond_23
-    sget-object v9, Ld03;->g:Ld03;
+    sget-object v9, Lb03;->g:Lb03;
 
     .line 746
     .line 747
     div-float/2addr v3, v0
 
     .line 748
-    invoke-virtual {v9, v3}, Ld03;->getInterpolation(F)F
+    invoke-virtual {v9, v3}, Lb03;->getInterpolation(F)F
 
     .line 749
     .line 750
@@ -8532,11 +8511,11 @@
     int-to-float v3, v12
 
     .line 753
-    iget v9, v13, Lhl4;->c:F
+    iget v9, v13, Lzm4;->c:F
 
     .line 754
     .line 755
-    iget v10, v13, Lhl4;->a:F
+    iget v10, v13, Lzm4;->a:F
 
     .line 756
     .line 757
@@ -8562,11 +8541,11 @@
     int-to-float v4, v4
 
     .line 765
-    iget v12, v13, Lhl4;->d:F
+    iget v12, v13, Lzm4;->d:F
 
     .line 766
     .line 767
-    iget v15, v13, Lhl4;->b:F
+    iget v15, v13, Lzm4;->b:F
 
     .line 768
     .line 769
@@ -8640,7 +8619,7 @@
     .line 797
     .line 798
     .line 799
-    iget-object v3, v13, Lhl4;->g:Landroid/graphics/RadialGradient;
+    iget-object v3, v13, Lzm4;->g:Landroid/graphics/RadialGradient;
 
     .line 800
     .line 801
@@ -8674,11 +8653,11 @@
     .line 814
     .line 815
     :goto_d
-    iget-object v3, v1, Lorg/telegram/ui/Components/q;->b:Lhl4;
+    iget-object v3, v1, Lorg/telegram/ui/Components/r;->b:Lzm4;
 
     .line 816
     .line 817
-    invoke-virtual {v3, v14}, Lhl4;->b(Landroid/graphics/Paint;)V
+    invoke-virtual {v3, v14}, Lzm4;->b(Landroid/graphics/Paint;)V
 
     .line 818
     .line 819
@@ -8752,7 +8731,7 @@
 
     .line 850
     .line 851
-    iget-object v4, v1, Lorg/telegram/ui/Components/q;->n:Landroid/graphics/Path;
+    iget-object v4, v1, Lorg/telegram/ui/Components/r;->n:Landroid/graphics/Path;
 
     .line 852
     .line 853
@@ -8761,7 +8740,7 @@
     .line 854
     .line 855
     .line 856
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 857
     .line 858
@@ -8784,7 +8763,7 @@
 
     .line 866
     .line 867
-    invoke-static {v11, v9, v4, v9}, Lgc1;->y(FFFF)F
+    invoke-static {v11, v9, v4, v9}, Ltc1;->x(FFFF)F
 
     .line 868
     .line 869
@@ -8808,7 +8787,7 @@
     .line 877
     .line 878
     .line 879
-    invoke-static {v4, v8, v15, v13}, Lxf4;->y(FFFF)F
+    invoke-static {v4, v8, v15, v13}, Lhb4;->h(FFFF)F
 
     .line 880
     .line 881
@@ -8816,7 +8795,7 @@
     move-result v12
 
     .line 883
-    iget-object v13, v1, Lorg/telegram/ui/Components/q;->n:Landroid/graphics/Path;
+    iget-object v13, v1, Lorg/telegram/ui/Components/r;->n:Landroid/graphics/Path;
 
     .line 884
     .line 885
@@ -8834,7 +8813,7 @@
     .line 891
     .line 892
     .line 893
-    iget-object v5, v1, Lorg/telegram/ui/Components/q;->n:Landroid/graphics/Path;
+    iget-object v5, v1, Lorg/telegram/ui/Components/r;->n:Landroid/graphics/Path;
 
     .line 894
     .line 895
@@ -8847,7 +8826,7 @@
     .line 898
     .line 899
     .line 900
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 901
     .line 902
@@ -8858,7 +8837,7 @@
     int-to-float v12, v5
 
     .line 905
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 906
     .line 907
@@ -8920,7 +8899,7 @@
 
     .line 933
     .line 934
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 935
     .line 936
@@ -8931,7 +8910,7 @@
     int-to-float v12, v6
 
     .line 939
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 940
     .line 941
@@ -9003,7 +8982,7 @@
 
     .line 973
     .line 974
-    iget v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 975
     .line 976
@@ -9011,7 +8990,7 @@
 
     .line 977
     .line 978
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 979
     .line 980
@@ -9019,7 +8998,7 @@
     move-result-object v1
 
     .line 982
-    iget-object v1, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v1, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 983
     .line 984
@@ -9027,7 +9006,7 @@
 
     .line 985
     .line 986
-    invoke-static/range {v17 .. v17}, Lnl;->O(F)F
+    invoke-static/range {v17 .. v17}, Lgm;->O(F)F
 
     .line 987
     .line 988
@@ -9049,7 +9028,7 @@
     int-to-float v3, v3
 
     .line 996
-    invoke-static/range {v17 .. v17}, Lnl;->O(F)F
+    invoke-static/range {v17 .. v17}, Lgm;->O(F)F
 
     .line 997
     .line 998
@@ -9060,11 +9039,11 @@
     add-float/2addr v4, v3
 
     .line 1001
-    iget v1, v1, Lw07;->b0:F
+    iget v1, v1, Lh27;->b0:F
 
     .line 1002
     .line 1003
-    invoke-static {v2, v4, v1}, Lnl;->U1(FFF)F
+    invoke-static {v2, v4, v1}, Lgm;->W1(FFF)F
 
     .line 1004
     .line 1005
@@ -9087,7 +9066,7 @@
 
     .line 1013
     .line 1014
-    invoke-static/range {v18 .. v18}, Lnl;->O(F)F
+    invoke-static/range {v18 .. v18}, Lgm;->O(F)F
 
     .line 1015
     .line 1016
@@ -9099,15 +9078,15 @@
 
     .line 1019
     .line 1020
-    sget v3, Lgkb;->Wl:I
+    sget v3, Lw7e;->Ql:I
 
     .line 1021
     .line 1022
-    iget-object v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->q0:Lckb;
+    iget-object v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->t0:Ls7e;
 
     .line 1023
     .line 1024
-    invoke-static {v3, v4}, Lgkb;->w0(ILckb;)I
+    invoke-static {v3, v4}, Lw7e;->u0(ILs7e;)I
 
     .line 1025
     .line 1026
@@ -9115,7 +9094,7 @@
     move-result v3
 
     .line 1028
-    iget-object v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->Q0:Landroid/graphics/Paint;
+    iget-object v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->T0:Landroid/graphics/Paint;
 
     .line 1029
     .line 1030
@@ -9124,7 +9103,7 @@
     .line 1031
     .line 1032
     .line 1033
-    invoke-static/range {v17 .. v17}, Lnl;->O(F)F
+    invoke-static/range {v17 .. v17}, Lgm;->O(F)F
 
     .line 1034
     .line 1035
@@ -9132,7 +9111,7 @@
     move-result v32
 
     .line 1037
-    invoke-static/range {v17 .. v17}, Lnl;->O(F)F
+    invoke-static/range {v17 .. v17}, Lgm;->O(F)F
 
     .line 1038
     .line 1039
@@ -9165,7 +9144,7 @@
     const/4 v4, 0x1
 
     .line 1053
-    iput-boolean v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->P0:Z
+    iput-boolean v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->S0:Z
 
     .line 1054
     .line 1055
@@ -9240,11 +9219,11 @@
 
     .line 31
     :cond_1
-    sget-object v0, Lb66;->N:Lb66;
+    sget-object v0, Lh86;->Q:Lh86;
 
     .line 32
     .line 33
-    iget-object v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->u0:Lao;
+    iget-object v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->x0:Lvo;
 
     .line 34
     .line 35
@@ -9277,7 +9256,7 @@
     .line 46
     .line 47
     .line 48
-    iget v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 49
     .line 50
@@ -9297,7 +9276,7 @@
 
     .line 57
     .line 58
-    iput-boolean v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->x0:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->A0:Z
 
     .line 59
     .line 60
@@ -9309,7 +9288,7 @@
 
     .line 62
     .line 63
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 64
     .line 65
@@ -9339,7 +9318,7 @@
     .line 77
     .line 78
     :cond_3
-    invoke-virtual {v2}, Lao;->d()V
+    invoke-virtual {v2}, Lvo;->d()V
 
     .line 79
     .line 80
@@ -9399,7 +9378,7 @@
 
     .line 109
     .line 110
-    sget-object v0, Ld03;->f:Ld03;
+    sget-object v0, Lb03;->f:Lb03;
 
     .line 111
     .line 112
@@ -9412,11 +9391,11 @@
 
     .line 116
     .line 117
-    new-instance v0, Lzk4;
+    new-instance v0, Lsm4;
 
     .line 118
     .line 119
-    invoke-direct {v0, p0, v9}, Lzk4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
+    invoke-direct {v0, p0, v9}, Lsm4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
 
     .line 120
     .line 121
@@ -9444,7 +9423,7 @@
     .line 132
     .line 133
     .line 134
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 135
     .line 136
@@ -9487,11 +9466,11 @@
 
     .line 155
     .line 156
-    iget-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->v0:Lao;
+    iget-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->y0:Lvo;
 
     .line 157
     .line 158
-    invoke-virtual {p1}, Lao;->d()V
+    invoke-virtual {p1}, Lvo;->d()V
 
     .line 159
     .line 160
@@ -9511,7 +9490,7 @@
     int-to-float v0, v0
 
     .line 168
-    invoke-static {v0}, Lnl;->N(F)I
+    invoke-static {v0}, Lgm;->N(F)I
 
     .line 169
     .line 170
@@ -9564,7 +9543,7 @@
 
     .line 194
     .line 195
-    sget-object v0, Ld03;->f:Ld03;
+    sget-object v0, Lb03;->f:Lb03;
 
     .line 196
     .line 197
@@ -9577,14 +9556,14 @@
 
     .line 201
     .line 202
-    new-instance v0, Lzk4;
+    new-instance v0, Lsm4;
 
     .line 203
     .line 204
     const/4 v2, 0x7
 
     .line 205
-    invoke-direct {v0, p0, v2}, Lzk4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
+    invoke-direct {v0, p0, v2}, Lsm4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
 
     .line 206
     .line 207
@@ -9618,7 +9597,7 @@
     int-to-float p1, p1
 
     .line 222
-    invoke-static {p1}, Lnl;->N(F)I
+    invoke-static {p1}, Lgm;->N(F)I
 
     .line 223
     .line 224
@@ -9640,7 +9619,7 @@
     .line 232
     .line 233
     :goto_0
-    iput-boolean v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 234
     .line 235
@@ -9665,7 +9644,7 @@
     int-to-float p1, p1
 
     .line 245
-    invoke-static {p1}, Lnl;->N(F)I
+    invoke-static {p1}, Lgm;->N(F)I
 
     .line 246
     .line 247
@@ -9690,7 +9669,7 @@
 
     .line 257
     :cond_8
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 258
     .line 259
@@ -9709,7 +9688,7 @@
 
     .line 265
     .line 266
-    iget v12, p0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v12, p0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 267
     .line 268
@@ -9718,7 +9697,7 @@
     .line 269
     .line 270
     :cond_9
-    iget v12, p0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v12, p0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 271
     .line 272
@@ -9727,7 +9706,7 @@
     .line 273
     .line 274
     :cond_a
-    iput-boolean v8, p0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iput-boolean v8, p0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 275
     .line 276
@@ -9780,7 +9759,7 @@
     .line 299
     .line 300
     :cond_d
-    invoke-virtual {v2}, Lao;->d()V
+    invoke-virtual {v2}, Lvo;->d()V
 
     .line 301
     .line 302
@@ -9840,7 +9819,7 @@
 
     .line 331
     .line 332
-    sget-object v0, Ld03;->f:Ld03;
+    sget-object v0, Lb03;->f:Lb03;
 
     .line 333
     .line 334
@@ -9853,14 +9832,14 @@
 
     .line 338
     .line 339
-    new-instance v0, Lzk4;
+    new-instance v0, Lsm4;
 
     .line 340
     .line 341
     const/4 v2, 0x5
 
     .line 342
-    invoke-direct {v0, p0, v2}, Lzk4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
+    invoke-direct {v0, p0, v2}, Lsm4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
 
     .line 343
     .line 344
@@ -9887,7 +9866,7 @@
 
     .line 355
     .line 356
-    iget p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 357
     .line 358
@@ -9895,7 +9874,7 @@
 
     .line 359
     .line 360
-    iput-boolean v8, p0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iput-boolean v8, p0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 361
     .line 362
@@ -9906,7 +9885,7 @@
     .line 365
     :cond_f
     :goto_1
-    sget-object p1, Lb66;->N:Lb66;
+    sget-object p1, Lh86;->Q:Lh86;
 
     .line 366
     .line 367
@@ -9914,7 +9893,7 @@
 
     .line 368
     .line 369
-    iget v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 370
     .line 371
@@ -9922,11 +9901,11 @@
 
     .line 372
     .line 373
-    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 374
     .line 375
-    iget-object p1, p1, Lb66;->s:Lorg/telegram/tgnet/TLRPC$GroupCall;
+    iget-object p1, p1, Lh86;->s:Lrpb;
 
     .line 376
     .line 377
@@ -9934,7 +9913,7 @@
 
     .line 378
     .line 379
-    iget v8, p1, Lorg/telegram/tgnet/TLRPC$GroupCall;->participants_count:I
+    iget v8, p1, Lrpb;->participants_count:I
 
     .line 380
     .line 381
@@ -9955,7 +9934,7 @@
 
     .line 388
     .line 389
-    invoke-static {v0, v1, p1}, Ls76;->H(CLjava/lang/String;I)Ljava/lang/String;
+    invoke-static {v0, v1, p1}, Lx96;->H(CLjava/lang/String;I)Ljava/lang/String;
 
     .line 390
     .line 391
@@ -9963,7 +9942,7 @@
     move-result-object p1
 
     .line 393
-    invoke-virtual {p0, p1}, Lb30;->setText(Ljava/lang/CharSequence;)V
+    invoke-virtual {p0, p1}, La40;->setText(Ljava/lang/CharSequence;)V
 
     .line 394
     .line 395
@@ -9980,7 +9959,7 @@
 
     .line 2
     .line 3
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->n:Lew1;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->n:Lgw1;
 
     .line 4
     .line 5
@@ -9988,7 +9967,7 @@
 
     .line 6
     .line 7
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 8
     .line 9
@@ -10001,7 +9980,7 @@
     .line 12
     .line 13
     .line 14
-    invoke-interface {v1}, Lew1;->a()J
+    invoke-interface {v1}, Lgw1;->a()J
 
     .line 15
     .line 16
@@ -10021,7 +10000,7 @@
     move-result v3
 
     .line 24
-    invoke-static {v3}, Lm96;->f(I)Lm96;
+    invoke-static {v3}, Lrb6;->f(I)Lrb6;
 
     .line 25
     .line 26
@@ -10029,11 +10008,11 @@
     move-result-object v4
 
     .line 28
-    iget-object v4, v4, Lm96;->c:Lzd6;
+    iget-object v4, v4, Lrb6;->c:Ljg6;
 
     .line 29
     .line 30
-    invoke-virtual {v4, v1, v2}, Lzd6;->f(J)Ljava/lang/Object;
+    invoke-virtual {v4, v1, v2}, Ljg6;->f(J)Ljava/lang/Object;
 
     .line 31
     .line 32
@@ -10045,11 +10024,11 @@
 
     .line 35
     .line 36
-    iget-boolean v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->r0:Z
+    iget-boolean v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->u0:Z
 
     .line 37
     .line 38
-    const/4 v6, 0x2
+    const/4 v6, 0x3
 
     .line 39
     const/4 v7, 0x1
@@ -10059,7 +10038,7 @@
 
     .line 41
     .line 42
-    invoke-static {v3}, Lm96;->f(I)Lm96;
+    invoke-static {v3}, Lrb6;->f(I)Lrb6;
 
     .line 43
     .line 44
@@ -10067,11 +10046,11 @@
     move-result-object v5
 
     .line 46
-    iget-object v8, v5, Lm96;->H:Lzd6;
+    iget-object v8, v5, Lrb6;->K:Ljg6;
 
     .line 47
     .line 48
-    invoke-virtual {v8, v1, v2}, Lzd6;->h(J)I
+    invoke-virtual {v8, v1, v2}, Ljg6;->h(J)I
 
     .line 49
     .line 50
@@ -10087,21 +10066,21 @@
 
     .line 55
     .line 56
-    invoke-virtual {v8, v1, v2, v9}, Lzd6;->k(JLjava/lang/Object;)V
+    invoke-virtual {v8, v1, v2, v9}, Ljg6;->k(JLjava/lang/Object;)V
 
     .line 57
     .line 58
     .line 59
-    new-instance v8, Lorg/telegram/tgnet/TLRPC$TL_messages_getRecentLocations;
+    new-instance v8, Lkod;
 
     .line 60
     .line 61
-    invoke-direct {v8}, Lorg/telegram/tgnet/TLRPC$TL_messages_getRecentLocations;-><init>()V
+    invoke-direct {v8}, Lorg/telegram/tgnet/TLMethod;-><init>()V
 
     .line 62
     .line 63
     .line 64
-    invoke-virtual {v5}, Ldd0;->getMessagesController()Ld97;
+    invoke-virtual {v5}, Lyd0;->getMessagesController()Lra7;
 
     .line 65
     .line 66
@@ -10109,7 +10088,7 @@
     move-result-object v9
 
     .line 68
-    invoke-virtual {v9, v1, v2}, Ld97;->j1(J)Lorg/telegram/tgnet/TLRPC$InputPeer;
+    invoke-virtual {v9, v1, v2}, Lra7;->n1(J)Lgub;
 
     .line 69
     .line 70
@@ -10117,7 +10096,7 @@
     move-result-object v9
 
     .line 72
-    iput-object v9, v8, Lorg/telegram/tgnet/TLRPC$TL_messages_getRecentLocations;->peer:Lorg/telegram/tgnet/TLRPC$InputPeer;
+    iput-object v9, v8, Lkod;->peer:Lgub;
 
     .line 73
     .line 74
@@ -10125,11 +10104,11 @@
 
     .line 75
     .line 76
-    iput v9, v8, Lorg/telegram/tgnet/TLRPC$TL_messages_getRecentLocations;->limit:I
+    iput v9, v8, Lkod;->limit:I
 
     .line 77
     .line 78
-    invoke-virtual {v5}, Ldd0;->getConnectionsManager()Lorg/telegram/tgnet/ConnectionsManager;
+    invoke-virtual {v5}, Lyd0;->getConnectionsManager()Lorg/telegram/tgnet/ConnectionsManager;
 
     .line 79
     .line 80
@@ -10137,22 +10116,22 @@
     move-result-object v9
 
     .line 82
-    new-instance v10, Ljs2;
+    new-instance v10, Lks2;
 
     .line 83
     .line 84
-    invoke-direct {v10, v5, v1, v2, v6}, Ljs2;-><init>(Ljava/lang/Object;JB)V
+    invoke-direct {v10, v5, v1, v2, v6}, Lks2;-><init>(Ljava/lang/Object;JB)V
 
     .line 85
     .line 86
     .line 87
-    invoke-virtual {v9, v8, v10}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/RequestDelegate;)I
+    invoke-virtual {v9, v8, v10}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLMethod;Lorg/telegram/tgnet/RequestDelegate;)I
 
     .line 88
     .line 89
     .line 90
     :cond_0
-    iput-boolean v7, v0, Lorg/telegram/ui/Components/FragmentContextView;->r0:Z
+    iput-boolean v7, v0, Lorg/telegram/ui/Components/FragmentContextView;->u0:Z
 
     .line 91
     .line 92
@@ -10164,7 +10143,7 @@
 
     .line 94
     .line 95
-    invoke-static {v3}, Le7c;->h(I)Le7c;
+    invoke-static {v3}, Lsue;->h(I)Lsue;
 
     .line 96
     .line 97
@@ -10172,7 +10151,7 @@
     move-result-object v9
 
     .line 99
-    invoke-virtual {v9}, Le7c;->e()J
+    invoke-virtual {v9}, Lsue;->e()J
 
     .line 100
     .line 101
@@ -10230,34 +10209,34 @@
 
     .line 125
     .line 126
-    iget-object v8, v15, Lorg/telegram/tgnet/TLRPC$Message;->media:Lorg/telegram/tgnet/TLRPC$MessageMedia;
+    iget-object v6, v15, Lorg/telegram/tgnet/TLRPC$Message;->media:Lorg/telegram/tgnet/TLRPC$MessageMedia;
 
     .line 127
     .line 128
-    if-eqz v8, :cond_3
+    if-eqz v6, :cond_3
 
     .line 129
     .line 130
-    iget v6, v15, Lorg/telegram/tgnet/TLRPC$Message;->date:I
+    iget v8, v15, Lorg/telegram/tgnet/TLRPC$Message;->date:I
 
     .line 131
     .line 132
-    iget v8, v8, Lorg/telegram/tgnet/TLRPC$MessageMedia;->period:I
+    iget v6, v6, Lorg/telegram/tgnet/TLRPC$MessageMedia;->period:I
 
     .line 133
     .line 134
-    add-int/2addr v6, v8
+    add-int/2addr v8, v6
 
     .line 135
-    if-le v6, v11, :cond_3
+    if-le v8, v11, :cond_3
 
     .line 136
     .line 137
-    iget-object v6, v15, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object v6, v15, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lu6c;
 
     .line 138
     .line 139
-    invoke-static {v6}, Lw07;->C1(Lorg/telegram/tgnet/TLRPC$Peer;)J
+    invoke-static {v6}, Lh27;->G1(Lu6c;)J
 
     .line 140
     .line 141
@@ -10277,7 +10256,7 @@
 
     .line 148
     .line 149
-    invoke-static {v3}, Ld97;->s1(I)Ld97;
+    invoke-static {v3}, Lra7;->w1(I)Lra7;
 
     .line 150
     .line 151
@@ -10293,7 +10272,7 @@
     move-result-object v8
 
     .line 157
-    invoke-virtual {v6, v8}, Ld97;->X1(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$User;
+    invoke-virtual {v6, v8}, Lra7;->b2(Ljava/lang/Long;)Lioc;
 
     .line 158
     .line 159
@@ -10335,7 +10314,7 @@
     .line 173
     .line 174
     :goto_1
-    iget v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->s0:I
+    iget v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->v0:I
 
     .line 175
     .line 176
@@ -10343,16 +10322,16 @@
 
     .line 177
     .line 178
-    iput v13, v0, Lorg/telegram/ui/Components/FragmentContextView;->s0:I
+    iput v13, v0, Lorg/telegram/ui/Components/FragmentContextView;->v0:I
 
     .line 179
     .line 180
-    const v4, 0x7f0fe6e8
+    const v4, 0x7f0fe67f
 
     .line 181
     .line 182
     .line 183
-    invoke-static {v4, v5}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v5}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 184
     .line 185
@@ -10360,45 +10339,45 @@
     move-result-object v4
 
     .line 187
-    if-nez v13, :cond_6
+    const/4 v6, 0x2
 
     .line 188
+    if-nez v13, :cond_6
+
     .line 189
+    .line 190
     move-object v1, v4
 
-    .line 190
+    .line 191
     goto/16 :goto_2
 
-    .line 191
     .line 192
+    .line 193
     :cond_6
     sub-int/2addr v13, v7
 
-    .line 193
-    invoke-static {v3}, Lm96;->f(I)Lm96;
-
     .line 194
+    invoke-static {v3}, Lrb6;->f(I)Lrb6;
+
     .line 195
     .line 196
+    .line 197
     move-result-object v3
 
-    .line 197
-    invoke-virtual {v3, v1, v2}, Lm96;->i(J)Z
-
     .line 198
+    invoke-virtual {v3, v1, v2}, Lrb6;->i(J)Z
+
     .line 199
     .line 200
+    .line 201
     move-result v1
 
-    .line 201
-    const/4 v2, 0x3
-
     .line 202
-    const-string v3, "AndOther"
+    const-string v2, "AndOther"
 
     .line 203
     .line 204
-    const-string v6, "%1$s - %2$s %3$s"
+    const-string v3, "%1$s - %2$s %3$s"
 
     .line 205
     .line 206
@@ -10410,7 +10389,7 @@
 
     .line 209
     .line 210
-    const v1, 0x7f0ff4ce
+    const v1, 0x7f0ff4ab    # 1.9135E38f
 
     .line 211
     .line 212
@@ -10427,7 +10406,7 @@
 
     .line 218
     .line 219
-    invoke-static {v14, v7}, Lr7c;->k(Lorg/telegram/tgnet/TLRPC$User;Z)Ljava/lang/String;
+    invoke-static {v14, v7}, Leve;->k(Lioc;Z)Ljava/lang/String;
 
     .line 220
     .line 221
@@ -10447,12 +10426,12 @@
 
     .line 228
     .line 229
-    const v3, 0x7f0fd911
+    const v3, 0x7f0fd89c
 
     .line 230
     .line 231
     .line 232
-    invoke-static {v1, v5, v3, v2}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v1, v5, v3, v2}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 233
     .line 234
@@ -10460,387 +10439,375 @@
     move-result-object v1
 
     .line 236
-    const/4 v2, 0x2
+    new-array v2, v6, [Ljava/lang/Object;
 
     .line 237
-    new-array v3, v2, [Ljava/lang/Object;
-
     .line 238
+    aput-object v4, v2, v16
+
     .line 239
-    aput-object v4, v3, v16
-
     .line 240
+    aput-object v1, v2, v7
+
     .line 241
-    aput-object v1, v3, v7
-
     .line 242
-    .line 243
-    invoke-static {v8, v3}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v8, v2}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
+    .line 243
     .line 244
     .line 245
-    .line 246
     move-result-object v1
 
-    .line 247
+    .line 246
     goto :goto_2
 
-    .line 248
+    .line 247
     :cond_7
-    invoke-static {v1, v5}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v5}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
+    .line 248
     .line 249
     .line 250
-    .line 251
     move-result-object v1
 
-    .line 252
+    .line 251
     move/from16 v9, v16
 
+    .line 252
     .line 253
-    .line 254
     new-array v5, v9, [Ljava/lang/Object;
 
+    .line 254
     .line 255
-    .line 256
-    invoke-static {v13, v3, v5}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v13, v2, v5}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
+    .line 256
     .line 257
     .line 258
+    move-result-object v2
+
     .line 259
-    move-result-object v3
+    const/4 v5, 0x3
 
     .line 260
-    new-array v2, v2, [Ljava/lang/Object;
+    new-array v5, v5, [Ljava/lang/Object;
 
     .line 261
     .line 262
-    aput-object v4, v2, v9
+    aput-object v4, v5, v9
 
     .line 263
     .line 264
-    aput-object v1, v2, v7
+    aput-object v1, v5, v7
 
     .line 265
     .line 266
-    const/4 v10, 0x2
+    aput-object v2, v5, v6
 
     .line 267
-    aput-object v3, v2, v10
-
     .line 268
-    .line 269
-    invoke-static {v6, v2}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v5}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
+    .line 269
     .line 270
     .line 271
-    .line 272
     move-result-object v1
 
-    .line 273
+    .line 272
     goto :goto_2
 
-    .line 274
+    .line 273
     :cond_8
     move/from16 v9, v16
 
+    .line 274
     .line 275
+    invoke-static {v1, v5}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
+
     .line 276
-    const/4 v10, 0x2
-
     .line 277
-    invoke-static {v1, v5}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
-
     .line 278
-    .line 279
-    .line 280
     move-result-object v1
 
+    .line 279
+    new-array v2, v6, [Ljava/lang/Object;
+
+    .line 280
     .line 281
-    new-array v2, v10, [Ljava/lang/Object;
+    aput-object v4, v2, v9
 
     .line 282
     .line 283
-    aput-object v4, v2, v9
+    aput-object v1, v2, v7
 
     .line 284
     .line 285
-    aput-object v1, v2, v7
+    invoke-static {v8, v2}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 286
     .line 287
-    invoke-static {v8, v2}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
     .line 288
-    .line 289
-    .line 290
     move-result-object v1
 
-    .line 291
+    .line 289
     goto :goto_2
 
-    .line 292
+    .line 290
     :cond_9
     move/from16 v9, v16
 
+    .line 291
+    .line 292
+    if-eqz v13, :cond_a
+
     .line 293
     .line 294
-    if-eqz v13, :cond_a
+    invoke-static {v14, v7}, Leve;->k(Lioc;Z)Ljava/lang/String;
 
     .line 295
     .line 296
-    invoke-static {v14, v7}, Lr7c;->k(Lorg/telegram/tgnet/TLRPC$User;Z)Ljava/lang/String;
-
     .line 297
-    .line 298
-    .line 299
     move-result-object v1
 
-    .line 300
+    .line 298
     new-array v5, v9, [Ljava/lang/Object;
+
+    .line 299
+    .line 300
+    invoke-static {v13, v2, v5}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 301
     .line 302
-    invoke-static {v13, v3, v5}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
     .line 303
+    move-result-object v2
+
     .line 304
+    const/4 v5, 0x3
+
     .line 305
-    move-result-object v3
+    new-array v5, v5, [Ljava/lang/Object;
 
     .line 306
-    new-array v2, v2, [Ljava/lang/Object;
-
     .line 307
+    aput-object v4, v5, v9
+
     .line 308
-    aput-object v4, v2, v9
-
     .line 309
+    aput-object v1, v5, v7
+
     .line 310
-    aput-object v1, v2, v7
-
     .line 311
-    .line 312
-    const/4 v10, 0x2
+    aput-object v2, v5, v6
 
+    .line 312
     .line 313
-    aput-object v3, v2, v10
+    invoke-static {v3, v5}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 314
     .line 315
-    invoke-static {v6, v2}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
     .line 316
-    .line 317
-    .line 318
     move-result-object v1
 
-    .line 319
+    .line 317
     goto :goto_2
 
-    .line 320
+    .line 318
     :cond_a
-    const/4 v10, 0x2
+    invoke-static {v14, v7}, Leve;->k(Lioc;Z)Ljava/lang/String;
 
+    .line 319
+    .line 320
     .line 321
-    invoke-static {v14, v7}, Lr7c;->k(Lorg/telegram/tgnet/TLRPC$User;Z)Ljava/lang/String;
+    move-result-object v1
 
     .line 322
+    new-array v2, v6, [Ljava/lang/Object;
+
     .line 323
     .line 324
-    move-result-object v1
-
-    .line 325
-    new-array v2, v10, [Ljava/lang/Object;
-
-    .line 326
-    .line 327
     aput-object v4, v2, v9
 
-    .line 328
-    .line 329
+    .line 325
+    .line 326
     aput-object v1, v2, v7
 
-    .line 330
-    .line 331
+    .line 327
+    .line 328
     invoke-static {v8, v2}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
-    .line 332
-    .line 333
-    .line 334
+    .line 329
+    .line 330
+    .line 331
     move-result-object v1
 
-    .line 335
+    .line 332
     :goto_2
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->V:Ljava/lang/String;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->b0:Ljava/lang/String;
 
-    .line 336
-    .line 337
+    .line 333
+    .line 334
     invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    .line 338
-    .line 339
-    .line 340
+    .line 335
+    .line 336
+    .line 337
     move-result v2
 
-    .line 341
+    .line 338
     if-nez v2, :cond_f
 
-    .line 342
-    .line 343
-    iput-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->V:Ljava/lang/String;
+    .line 339
+    .line 340
+    iput-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->b0:Ljava/lang/String;
 
-    .line 344
-    .line 345
+    .line 341
+    .line 342
     invoke-virtual {v1, v4}, Ljava/lang/String;->indexOf(Ljava/lang/String;)I
 
-    .line 346
-    .line 347
-    .line 348
+    .line 343
+    .line 344
+    .line 345
     move-result v2
 
-    .line 349
+    .line 346
     new-instance v3, Landroid/text/SpannableStringBuilder;
 
-    .line 350
-    .line 351
+    .line 347
+    .line 348
     invoke-direct {v3, v1}, Landroid/text/SpannableStringBuilder;-><init>(Ljava/lang/CharSequence;)V
 
-    .line 352
-    .line 353
-    .line 354
+    .line 349
+    .line 350
+    .line 351
     const/4 v9, 0x0
 
-    .line 355
-    const/4 v10, 0x2
-
-    .line 356
+    .line 352
     :goto_3
-    if-ge v9, v10, :cond_d
+    if-ge v9, v6, :cond_d
+
+    .line 353
+    .line 354
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
+
+    .line 355
+    .line 356
+    if-nez v9, :cond_b
 
     .line 357
     .line 358
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    invoke-virtual {v1}, La40;->getTextView()Landroid/widget/TextView;
 
     .line 359
     .line 360
-    if-nez v9, :cond_b
-
     .line 361
-    .line 362
-    invoke-virtual {v1}, Lb30;->getTextView()Landroid/widget/TextView;
-
-    .line 363
-    .line 364
-    .line 365
     move-result-object v1
 
-    .line 366
+    .line 362
     goto :goto_4
 
-    .line 367
+    .line 363
     :cond_b
-    invoke-virtual {v1}, Lb30;->getNextTextView()Landroid/widget/TextView;
+    invoke-virtual {v1}, La40;->getNextTextView()Landroid/widget/TextView;
 
-    .line 368
-    .line 369
-    .line 370
+    .line 364
+    .line 365
+    .line 366
     move-result-object v1
 
-    .line 371
+    .line 367
     :goto_4
     if-eqz v1, :cond_c
 
-    .line 372
-    .line 373
+    .line 368
+    .line 369
     sget-object v5, Landroid/text/TextUtils$TruncateAt;->END:Landroid/text/TextUtils$TruncateAt;
 
-    .line 374
-    .line 375
+    .line 370
+    .line 371
     invoke-virtual {v1, v5}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
 
-    .line 376
-    .line 377
-    .line 378
+    .line 372
+    .line 373
+    .line 374
     :cond_c
     add-int/lit8 v9, v9, 0x1
 
-    .line 379
-    .line 380
+    .line 375
+    .line 376
     goto :goto_3
 
-    .line 381
+    .line 377
     :cond_d
     if-ltz v2, :cond_e
 
+    .line 378
+    .line 379
+    new-instance v1, Lqre;
+
+    .line 380
+    .line 381
+    invoke-static {}, Lgm;->o()Landroid/graphics/Typeface;
+
     .line 382
     .line 383
-    new-instance v1, Ld4c;
-
     .line 384
+    move-result-object v5
+
     .line 385
-    invoke-static {}, Lnl;->o()Landroid/graphics/Typeface;
+    sget v6, Lw7e;->n7:I
 
     .line 386
     .line 387
-    .line 388
-    move-result-object v5
+    iget-object v7, v0, Lorg/telegram/ui/Components/FragmentContextView;->t0:Ls7e;
 
+    .line 388
     .line 389
-    sget v6, Lgkb;->t7:I
+    invoke-static {v6, v7}, Lw7e;->u0(ILs7e;)I
 
     .line 390
     .line 391
-    iget-object v7, v0, Lorg/telegram/ui/Components/FragmentContextView;->q0:Lckb;
-
     .line 392
+    move-result v6
+
     .line 393
-    invoke-static {v6, v7}, Lgkb;->w0(ILckb;)I
+    invoke-direct {v1, v5, v6}, Lqre;-><init>(Landroid/graphics/Typeface;I)V
 
     .line 394
     .line 395
     .line 396
-    move-result v6
-
-    .line 397
-    invoke-direct {v1, v5, v6}, Ld4c;-><init>(Landroid/graphics/Typeface;I)V
-
-    .line 398
-    .line 399
-    .line 400
     invoke-virtual {v4}, Ljava/lang/String;->length()I
 
-    .line 401
-    .line 402
-    .line 403
+    .line 397
+    .line 398
+    .line 399
     move-result v4
 
-    .line 404
+    .line 400
     add-int/2addr v4, v2
 
-    .line 405
+    .line 401
     const/16 v5, 0x12
 
-    .line 406
-    .line 407
+    .line 402
+    .line 403
     invoke-virtual {v3, v1, v2, v4, v5}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
 
-    .line 408
-    .line 409
-    .line 410
+    .line 404
+    .line 405
+    .line 406
     :cond_e
-    iget-object v0, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v0, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
-    .line 411
-    .line 412
+    .line 407
+    .line 408
     const/4 v9, 0x0
 
-    .line 413
-    invoke-virtual {v0, v3, v9}, Lb30;->b(Ljava/lang/CharSequence;Z)V
+    .line 409
+    invoke-virtual {v0, v3, v9}, La40;->b(Ljava/lang/CharSequence;Z)V
 
-    .line 414
-    .line 415
-    .line 416
+    .line 410
+    .line 411
+    .line 412
     :cond_f
     return-void
 .end method
@@ -10853,7 +10820,7 @@
 
     .line 2
     .line 3
-    iget-boolean v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iget-boolean v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 4
     .line 5
@@ -10864,7 +10831,7 @@
 
     .line 7
     .line 8
-    iget v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 9
     .line 10
@@ -10907,7 +10874,7 @@
     .line 26
     .line 27
     :cond_1
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 28
     .line 29
@@ -10915,7 +10882,7 @@
     move-result-object v1
 
     .line 31
-    iget-object v1, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v1, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 32
     .line 33
@@ -10988,7 +10955,7 @@
     .line 64
     .line 65
     :goto_0
-    iget-boolean v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iget-boolean v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 66
     .line 67
@@ -11000,7 +10967,7 @@
 
     .line 70
     .line 71
-    iget-object v8, v0, Lorg/telegram/ui/Components/FragmentContextView;->u0:Lao;
+    iget-object v8, v0, Lorg/telegram/ui/Components/FragmentContextView;->x0:Lvo;
 
     .line 72
     .line 73
@@ -11017,7 +10984,7 @@
 
     .line 77
     .line 78
-    invoke-virtual {v1}, Lw07;->f1()I
+    invoke-virtual {v1}, Lh27;->j1()I
 
     .line 79
     .line 80
@@ -11029,11 +10996,11 @@
 
     .line 83
     .line 84
-    iget-object v12, v1, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v12, v1, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 85
     .line 86
-    invoke-static {v12}, Lw07;->L4(Lorg/telegram/tgnet/TLRPC$Message;)Z
+    invoke-static {v12}, Lh27;->Y4(Lorg/telegram/tgnet/TLRPC$Message;)Z
 
     .line 87
     .line 88
@@ -11050,7 +11017,7 @@
     .line 93
     .line 94
     .line 95
-    iget v12, v0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v12, v0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 96
     .line 97
@@ -11070,7 +11037,7 @@
 
     .line 104
     .line 105
-    iput-boolean v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->y0:Z
+    iput-boolean v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->B0:Z
 
     .line 106
     .line 107
@@ -11087,7 +11054,7 @@
 
     .line 112
     .line 113
-    iget v13, v0, Lorg/telegram/ui/Components/FragmentContextView;->S:F
+    iget v13, v0, Lorg/telegram/ui/Components/FragmentContextView;->V:F
 
     .line 114
     .line 115
@@ -11110,7 +11077,7 @@
     int-to-float v13, v13
 
     .line 124
-    invoke-static {v13}, Lnl;->N(F)I
+    invoke-static {v13}, Lgm;->N(F)I
 
     .line 125
     .line 126
@@ -11126,7 +11093,7 @@
     .line 130
     .line 131
     .line 132
-    iget-object v13, v0, Lorg/telegram/ui/Components/FragmentContextView;->p0:Lgl4;
+    iget-object v13, v0, Lorg/telegram/ui/Components/FragmentContextView;->s0:Lym4;
 
     .line 133
     .line 134
@@ -11134,30 +11101,30 @@
 
     .line 135
     .line 136
-    check-cast v13, Lpba;
+    check-cast v13, Lpca;
 
     .line 137
     .line 138
-    invoke-virtual {v13, v2}, Lpba;->b(Z)V
+    invoke-virtual {v13, v2}, Lpca;->b(Z)V
 
     .line 139
     .line 140
     .line 141
-    iget-object v13, v0, Lorg/telegram/ui/Components/FragmentContextView;->p0:Lgl4;
+    iget-object v13, v0, Lorg/telegram/ui/Components/FragmentContextView;->s0:Lym4;
 
     .line 142
     .line 143
-    check-cast v13, Lpba;
+    check-cast v13, Lpca;
 
     .line 144
     .line 145
-    invoke-virtual {v13, v11}, Lpba;->b(Z)V
+    invoke-virtual {v13, v11}, Lpca;->b(Z)V
 
     .line 146
     .line 147
     .line 148
     :cond_5
-    iget-boolean v13, v0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iget-boolean v13, v0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 149
     .line 150
@@ -11190,7 +11157,7 @@
     .line 163
     .line 164
     :cond_6
-    invoke-virtual {v8}, Lao;->d()V
+    invoke-virtual {v8}, Lvo;->d()V
 
     .line 165
     .line 166
@@ -11208,7 +11175,7 @@
 
     .line 173
     .line 174
-    iget-object v8, v0, Lorg/telegram/ui/Components/FragmentContextView;->p0:Lgl4;
+    iget-object v8, v0, Lorg/telegram/ui/Components/FragmentContextView;->s0:Lym4;
 
     .line 175
     .line 176
@@ -11216,11 +11183,11 @@
 
     .line 177
     .line 178
-    check-cast v8, Lpba;
+    check-cast v8, Lpca;
 
     .line 179
     .line 180
-    invoke-virtual {v8, v2}, Lpba;->b(Z)V
+    invoke-virtual {v8, v2}, Lpca;->b(Z)V
 
     .line 181
     .line 182
@@ -11241,7 +11208,7 @@
     int-to-float v13, v13
 
     .line 190
-    invoke-static {v13}, Lnl;->N(F)I
+    invoke-static {v13}, Lgm;->N(F)I
 
     .line 191
     .line 192
@@ -11294,11 +11261,11 @@
 
     .line 216
     .line 217
-    new-instance v6, Lzk4;
+    new-instance v6, Lsm4;
 
     .line 218
     .line 219
-    invoke-direct {v6, v0, v14}, Lzk4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
+    invoke-direct {v6, v0, v14}, Lsm4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
 
     .line 220
     .line 221
@@ -11318,7 +11285,7 @@
     .line 229
     .line 230
     :cond_8
-    iput-boolean v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iput-boolean v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 231
     .line 232
@@ -11328,7 +11295,7 @@
     .line 234
     .line 235
     :cond_9
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 236
     .line 237
@@ -11344,7 +11311,7 @@
     move-result v5
 
     .line 243
-    iget-object v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->c:Lid8;
+    iget-object v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->c:Lze8;
 
     .line 244
     .line 245
@@ -11356,7 +11323,7 @@
 
     .line 248
     .line 249
-    invoke-virtual {v6, v11, v5}, Lid8;->a(ZZ)V
+    invoke-virtual {v6, v11, v5}, Lze8;->a(ZZ)V
 
     .line 250
     .line 251
@@ -11370,7 +11337,7 @@
     .line 255
     .line 256
     .line 257
-    invoke-static {v6, v10}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v6, v10}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 258
     .line 259
@@ -11391,7 +11358,7 @@
 
     .line 266
     .line 267
-    invoke-virtual {v6, v2, v5}, Lid8;->a(ZZ)V
+    invoke-virtual {v6, v2, v5}, Lze8;->a(ZZ)V
 
     .line 268
     .line 269
@@ -11405,7 +11372,7 @@
     .line 273
     .line 274
     .line 275
-    invoke-static {v6, v10}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v6, v10}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 276
     .line 277
@@ -11419,7 +11386,7 @@
     .line 281
     .line 282
     :goto_1
-    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->R:Lw07;
+    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->U:Lh27;
 
     .line 283
     .line 284
@@ -11436,15 +11403,15 @@
 
     .line 289
     :cond_c
-    iput-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->R:Lw07;
+    iput-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->U:Lh27;
 
     .line 290
     .line 291
-    iget-object v5, v1, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v5, v1, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 292
     .line 293
-    invoke-static {v5}, Lw07;->R4(Lorg/telegram/tgnet/TLRPC$Message;)Z
+    invoke-static {v5}, Lh27;->e5(Lorg/telegram/tgnet/TLRPC$Message;)Z
 
     .line 294
     .line 295
@@ -11464,11 +11431,11 @@
 
     .line 302
     .line 303
-    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->R:Lw07;
+    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->U:Lh27;
 
     .line 304
     .line 305
-    invoke-virtual {v5}, Lw07;->h4()Z
+    invoke-virtual {v5}, Lh27;->t4()Z
 
     .line 306
     .line 307
@@ -11480,11 +11447,11 @@
 
     .line 310
     .line 311
-    iput-boolean v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
+    iput-boolean v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->c0:Z
 
     .line 312
     .line 313
-    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 314
     .line 315
@@ -11492,7 +11459,7 @@
 
     .line 316
     .line 317
-    invoke-virtual {v1}, Lw07;->M0()D
+    invoke-virtual {v1}, Lh27;->P0()D
 
     .line 318
     .line 319
@@ -11511,7 +11478,7 @@
 
     .line 327
     .line 328
-    iget-object v8, v0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v8, v0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 329
     .line 330
@@ -11524,7 +11491,7 @@
     .line 333
     .line 334
     .line 335
-    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 336
     .line 337
@@ -11533,11 +11500,11 @@
     .line 338
     .line 339
     .line 340
-    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 341
     .line 342
-    invoke-static {v6}, Lnl;->M(F)I
+    invoke-static {v6}, Lgm;->M(F)I
 
     .line 343
     .line 344
@@ -11545,7 +11512,7 @@
     move-result v6
 
     .line 346
-    iget v7, v0, Lorg/telegram/ui/Components/FragmentContextView;->N:I
+    iget v7, v0, Lorg/telegram/ui/Components/FragmentContextView;->Q:I
 
     .line 347
     .line 348
@@ -11571,7 +11538,7 @@
     .line 357
     .line 358
     .line 359
-    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 360
     .line 361
@@ -11580,11 +11547,11 @@
     .line 362
     .line 363
     .line 364
-    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 365
     .line 366
-    iget v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->N:I
+    iget v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->Q:I
 
     .line 367
     .line 368
@@ -11597,11 +11564,11 @@
 
     .line 372
     :cond_e
-    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 373
     .line 374
-    iget v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->N:I
+    iget v6, v0, Lorg/telegram/ui/Components/FragmentContextView;->Q:I
 
     .line 375
     .line 376
@@ -11615,7 +11582,7 @@
 
     .line 380
     .line 381
-    invoke-virtual {v1, v2}, Lw07;->x1(Z)Ljava/lang/String;
+    invoke-virtual {v1, v2}, Lh27;->B1(Z)Ljava/lang/String;
 
     .line 382
     .line 383
@@ -11623,7 +11590,7 @@
     move-result-object v6
 
     .line 385
-    invoke-virtual {v1, v2}, Lw07;->z1(Z)Ljava/lang/String;
+    invoke-virtual {v1, v2}, Lh27;->D1(Z)Ljava/lang/String;
 
     .line 386
     .line 387
@@ -11635,7 +11602,7 @@
 
     .line 390
     .line 391
-    invoke-static {v6, v8, v7}, Lxf4;->p(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v6, v8, v7}, Lhb4;->r(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 392
     .line 393
@@ -11656,7 +11623,7 @@
 
     .line 400
     .line 401
-    iget-object v7, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v7, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 402
     .line 403
@@ -11664,7 +11631,7 @@
 
     .line 404
     .line 405
-    invoke-virtual {v7}, Lb30;->getTextView()Landroid/widget/TextView;
+    invoke-virtual {v7}, La40;->getTextView()Landroid/widget/TextView;
 
     .line 406
     .line 407
@@ -11676,7 +11643,7 @@
 
     .line 410
     :cond_f
-    invoke-virtual {v7}, Lb30;->getNextTextView()Landroid/widget/TextView;
+    invoke-virtual {v7}, La40;->getNextTextView()Landroid/widget/TextView;
 
     .line 411
     .line 412
@@ -11707,11 +11674,11 @@
 
     .line 424
     :cond_11
-    iput-boolean v11, v0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
+    iput-boolean v11, v0, Lorg/telegram/ui/Components/FragmentContextView;->c0:Z
 
     .line 425
     .line 426
-    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 427
     .line 428
@@ -11724,7 +11691,7 @@
     .line 431
     .line 432
     .line 433
-    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 434
     .line 435
@@ -11734,11 +11701,11 @@
     .line 437
     .line 438
     :cond_12
-    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v5, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 439
     .line 440
-    invoke-static {v6}, Lnl;->M(F)I
+    invoke-static {v6}, Lgm;->M(F)I
 
     .line 441
     .line 442
@@ -11746,7 +11713,7 @@
     move-result v6
 
     .line 444
-    iget v7, v0, Lorg/telegram/ui/Components/FragmentContextView;->N:I
+    iget v7, v0, Lorg/telegram/ui/Components/FragmentContextView;->Q:I
 
     .line 445
     .line 446
@@ -11762,7 +11729,7 @@
 
     .line 451
     .line 452
-    invoke-virtual {v1, v2}, Lw07;->x1(Z)Ljava/lang/String;
+    invoke-virtual {v1, v2}, Lh27;->B1(Z)Ljava/lang/String;
 
     .line 453
     .line 454
@@ -11770,7 +11737,7 @@
     move-result-object v6
 
     .line 456
-    invoke-virtual {v1, v2}, Lw07;->z1(Z)Ljava/lang/String;
+    invoke-virtual {v1, v2}, Lh27;->D1(Z)Ljava/lang/String;
 
     .line 457
     .line 458
@@ -11782,7 +11749,7 @@
 
     .line 461
     .line 462
-    invoke-static {v6, v8, v7}, Lxf4;->p(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v6, v8, v7}, Lhb4;->r(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 463
     .line 464
@@ -11803,7 +11770,7 @@
 
     .line 471
     .line 472
-    iget-object v7, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v7, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 473
     .line 474
@@ -11811,7 +11778,7 @@
 
     .line 475
     .line 476
-    invoke-virtual {v7}, Lb30;->getTextView()Landroid/widget/TextView;
+    invoke-virtual {v7}, La40;->getTextView()Landroid/widget/TextView;
 
     .line 477
     .line 478
@@ -11823,7 +11790,7 @@
 
     .line 481
     :cond_13
-    invoke-virtual {v7}, Lb30;->getNextTextView()Landroid/widget/TextView;
+    invoke-virtual {v7}, La40;->getNextTextView()Landroid/widget/TextView;
 
     .line 482
     .line 483
@@ -11860,11 +11827,11 @@
     .line 497
     .line 498
     :cond_16
-    new-instance v6, Ld4c;
+    new-instance v6, Lqre;
 
     .line 499
     .line 500
-    invoke-static {}, Lnl;->o()Landroid/graphics/Typeface;
+    invoke-static {}, Lgm;->o()Landroid/graphics/Typeface;
 
     .line 501
     .line 502
@@ -11872,15 +11839,15 @@
     move-result-object v7
 
     .line 504
-    sget v8, Lgkb;->t7:I
+    sget v8, Lw7e;->n7:I
 
     .line 505
     .line 506
-    iget-object v9, v0, Lorg/telegram/ui/Components/FragmentContextView;->q0:Lckb;
+    iget-object v9, v0, Lorg/telegram/ui/Components/FragmentContextView;->t0:Ls7e;
 
     .line 507
     .line 508
-    invoke-static {v8, v9}, Lgkb;->w0(ILckb;)I
+    invoke-static {v8, v9}, Lw7e;->u0(ILs7e;)I
 
     .line 509
     .line 510
@@ -11888,12 +11855,12 @@
     move-result v8
 
     .line 512
-    invoke-direct {v6, v7, v8}, Ld4c;-><init>(Landroid/graphics/Typeface;I)V
+    invoke-direct {v6, v7, v8}, Lqre;-><init>(Landroid/graphics/Typeface;I)V
 
     .line 513
     .line 514
     .line 515
-    invoke-virtual {v1, v2}, Lw07;->x1(Z)Ljava/lang/String;
+    invoke-virtual {v1, v2}, Lh27;->B1(Z)Ljava/lang/String;
 
     .line 516
     .line 517
@@ -11918,7 +11885,7 @@
     .line 526
     .line 527
     .line 528
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 529
     .line 530
@@ -11930,7 +11897,7 @@
 
     .line 533
     .line 534
-    iget-boolean v0, v0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
+    iget-boolean v0, v0, Lorg/telegram/ui/Components/FragmentContextView;->c0:Z
 
     .line 535
     .line 536
@@ -11943,7 +11910,7 @@
 
     .line 539
     :cond_18
-    invoke-virtual {v1, v5, v2}, Lb30;->b(Ljava/lang/CharSequence;Z)V
+    invoke-virtual {v1, v5, v2}, La40;->b(Ljava/lang/CharSequence;Z)V
 
     .line 540
     .line 541
@@ -11952,11 +11919,11 @@
 
     .line 543
     :cond_19
-    iput-object v10, v0, Lorg/telegram/ui/Components/FragmentContextView;->R:Lw07;
+    iput-object v10, v0, Lorg/telegram/ui/Components/FragmentContextView;->U:Lh27;
 
     .line 544
     .line 545
-    iget-boolean v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->a0:Z
+    iget-boolean v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->d0:Z
 
     .line 546
     .line 547
@@ -12020,7 +11987,7 @@
 
     .line 576
     .line 577
-    invoke-static {}, Lf75;->d()Z
+    invoke-static {}, Laa5;->d()Z
 
     .line 578
     .line 579
@@ -12059,7 +12026,7 @@
 
     .line 593
     .line 594
-    iget-object v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->n:Lew1;
+    iget-object v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->n:Lgw1;
 
     .line 595
     .line 596
@@ -12067,7 +12034,7 @@
 
     .line 597
     .line 598
-    invoke-static {}, Lf75;->d()Z
+    invoke-static {}, Laa5;->d()Z
 
     .line 599
     .line 600
@@ -12079,7 +12046,7 @@
 
     .line 603
     .line 604
-    invoke-interface {v4}, Lew1;->getGroupCall()Lfa2;
+    invoke-interface {v4}, Lgw1;->getGroupCall()Lga2;
 
     .line 605
     .line 606
@@ -12091,7 +12058,7 @@
 
     .line 609
     .line 610
-    invoke-virtual {v1}, Lfa2;->A()Z
+    invoke-virtual {v1}, Lga2;->A()Z
 
     .line 611
     .line 612
@@ -12128,7 +12095,7 @@
 
     .line 625
     :cond_1d
-    iget-boolean v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iget-boolean v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 626
     .line 627
@@ -12140,7 +12107,7 @@
 
     .line 630
     .line 631
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 632
     .line 633
@@ -12148,7 +12115,7 @@
 
     .line 634
     .line 635
-    invoke-virtual {v1}, Lr7;->y()Z
+    invoke-virtual {v1}, Lp7;->y()Z
 
     .line 636
     .line 637
@@ -12160,17 +12127,17 @@
 
     .line 640
     .line 641
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 642
     .line 643
-    invoke-virtual {v1, v10, v10}, Lr7;->U(Landroid/view/View;Lr7;)V
+    invoke-virtual {v1, v10, v10}, Lp7;->U(Landroid/view/View;Lp7;)V
 
     .line 644
     .line 645
     .line 646
     :cond_1e
-    iput-boolean v11, v0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iput-boolean v11, v0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 647
     .line 648
@@ -12223,7 +12190,7 @@
     .line 671
     .line 672
     :cond_21
-    invoke-virtual {v8}, Lao;->d()V
+    invoke-virtual {v8}, Lvo;->d()V
 
     .line 673
     .line 674
@@ -12279,7 +12246,7 @@
     .line 700
     .line 701
     .line 702
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->p0:Lgl4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->s0:Lym4;
 
     .line 703
     .line 704
@@ -12287,11 +12254,11 @@
 
     .line 705
     .line 706
-    check-cast v1, Lpba;
+    check-cast v1, Lpca;
 
     .line 707
     .line 708
-    invoke-virtual {v1, v2}, Lpba;->b(Z)V
+    invoke-virtual {v1, v2}, Lpca;->b(Z)V
 
     .line 709
     .line 710
@@ -12301,11 +12268,11 @@
 
     .line 712
     .line 713
-    new-instance v3, Lzk4;
+    new-instance v3, Lsm4;
 
     .line 714
     .line 715
-    invoke-direct {v3, v0, v2}, Lzk4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
+    invoke-direct {v3, v0, v2}, Lsm4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
 
     .line 716
     .line 717
@@ -12336,11 +12303,11 @@
     return-void
 .end method
 
-.method public getCapsuleBlobDrawable()Lb81;
+.method public getCapsuleBlobDrawable()Lo81;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->a:Lb81;
+    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->a:Lo81;
 
     .line 2
     .line 3
@@ -12351,7 +12318,7 @@
     .locals 0
 
     .line 1
-    iget p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 2
     .line 3
@@ -12362,7 +12329,7 @@
     .locals 1
 
     .line 1
-    iget p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 2
     .line 3
@@ -12392,7 +12359,7 @@
     .locals 0
 
     .line 1
-    iget p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->S:F
+    iget p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->V:F
 
     .line 2
     .line 3
@@ -12403,7 +12370,7 @@
     .locals 15
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 2
     .line 3
@@ -12415,7 +12382,7 @@
 
     .line 6
     :cond_0
-    new-instance v1, Lr7;
+    new-instance v1, Lp7;
 
     .line 7
     .line 8
@@ -12427,15 +12394,15 @@
     move-result-object v2
 
     .line 12
-    sget v0, Lgkb;->j5:I
+    sget v0, Lw7e;->d5:I
 
     .line 13
     .line 14
-    iget-object v8, p0, Lorg/telegram/ui/Components/FragmentContextView;->q0:Lckb;
+    iget-object v8, p0, Lorg/telegram/ui/Components/FragmentContextView;->t0:Ls7e;
 
     .line 15
     .line 16
-    invoke-static {v0, v8}, Lgkb;->w0(ILckb;)I
+    invoke-static {v0, v8}, Lw7e;->u0(ILs7e;)I
 
     .line 17
     .line 18
@@ -12443,7 +12410,7 @@
     move-result v5
 
     .line 20
-    iget-object v7, p0, Lorg/telegram/ui/Components/FragmentContextView;->q0:Lckb;
+    iget-object v7, p0, Lorg/telegram/ui/Components/FragmentContextView;->t0:Ls7e;
 
     .line 21
     .line 22
@@ -12456,16 +12423,16 @@
     const/4 v4, 0x0
 
     .line 25
-    invoke-direct/range {v1 .. v7}, Lr7;-><init>(Landroid/content/Context;Lq6;IIZLckb;)V
+    invoke-direct/range {v1 .. v7}, Lp7;-><init>(Landroid/content/Context;Lp6;IIZLs7e;)V
 
     .line 26
     .line 27
     .line 28
-    iput-object v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iput-object v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 29
     .line 30
-    invoke-virtual {v1}, Lr7;->getIconView()Lkz8;
+    invoke-virtual {v1}, Lp7;->getIconView()Lx09;
 
     .line 31
     .line 32
@@ -12477,11 +12444,11 @@
 
     .line 35
     .line 36
-    iget-object v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 37
     .line 38
-    invoke-virtual {v1}, Lr7;->getIconView()Lkz8;
+    invoke-virtual {v1}, Lp7;->getIconView()Lx09;
 
     .line 39
     .line 40
@@ -12493,13 +12460,13 @@
 
     .line 43
     .line 44
-    invoke-static {v1, v0, v8, v2}, Lelb;->r(Landroid/widget/ImageView;ILckb;Landroid/graphics/PorterDuff$Mode;)V
+    invoke-static {v1, v0, v8, v2}, Lz8e;->r(Landroid/widget/ImageView;ILs7e;Landroid/graphics/PorterDuff$Mode;)V
 
     .line 45
     .line 46
     .line 47
     :cond_1
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 48
     .line 49
@@ -12507,7 +12474,7 @@
 
     .line 50
     .line 51
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 52
     .line 53
@@ -12515,24 +12482,24 @@
     move-result v1
 
     .line 55
-    invoke-virtual {v0, v1}, Lr7;->setAdditionalYOffset(I)V
+    invoke-virtual {v0, v1}, Lp7;->setAdditionalYOffset(I)V
 
     .line 56
     .line 57
     .line 58
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 59
     .line 60
     const/4 v1, 0x0
 
     .line 61
-    invoke-virtual {v0, v1}, Lr7;->setLongClickEnabled(Z)V
+    invoke-virtual {v0, v1}, Lp7;->setLongClickEnabled(Z)V
 
     .line 62
     .line 63
     .line 64
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 65
     .line 66
@@ -12545,7 +12512,7 @@
     .line 69
     .line 70
     .line 71
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 72
     .line 73
@@ -12557,16 +12524,16 @@
     .line 75
     .line 76
     .line 77
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 78
     .line 79
-    invoke-virtual {v0, v1}, Lr7;->setShowSubmenuByMove(Z)V
+    invoke-virtual {v0, v1}, Lp7;->setShowSubmenuByMove(Z)V
 
     .line 80
     .line 81
     .line 82
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 83
     .line 84
@@ -12575,7 +12542,7 @@
     .line 85
     .line 86
     .line 87
-    invoke-static {v3, v2}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v3, v2}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 88
     .line 89
@@ -12588,42 +12555,42 @@
     .line 92
     .line 93
     .line 94
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 95
     .line 96
-    new-instance v3, Lvk4;
+    new-instance v3, Lom4;
 
     .line 97
     .line 98
-    invoke-direct {v3, p0}, Lvk4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;)V
+    invoke-direct {v3, p0}, Lom4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;)V
 
     .line 99
     .line 100
     .line 101
-    invoke-virtual {v0, v3}, Lr7;->setDelegate(Lm7;)V
+    invoke-virtual {v0, v3}, Lp7;->setDelegate(Lk7;)V
 
     .line 102
     .line 103
     .line 104
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 105
     .line 106
-    new-instance v3, Lhla;
+    new-instance v3, Lwla;
 
     .line 107
     .line 108
-    invoke-direct {v3}, Lhla;-><init>()V
+    invoke-direct {v3}, Lwla;-><init>()V
 
     .line 109
     .line 110
     .line 111
-    iput-object v3, p0, Lorg/telegram/ui/Components/FragmentContextView;->H:Lhla;
+    iput-object v3, p0, Lorg/telegram/ui/Components/FragmentContextView;->K:Lwla;
 
     .line 112
     .line 113
-    invoke-virtual {v0, v3}, Lr7;->setIcon(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {v0, v3}, Lp7;->setIcon(Landroid/graphics/drawable/Drawable;)V
 
     .line 114
     .line 115
@@ -12640,7 +12607,7 @@
     .line 120
     .line 121
     .line 122
-    new-instance v4, Lv7;
+    new-instance v4, Lt7;
 
     .line 123
     .line 124
@@ -12652,12 +12619,12 @@
     move-result-object v5
 
     .line 128
-    invoke-direct {v4, v5, v8}, Lv7;-><init>(Landroid/content/Context;Lckb;)V
+    invoke-direct {v4, v5, v8}, Lt7;-><init>(Landroid/content/Context;Ls7e;)V
 
     .line 129
     .line 130
     .line 131
-    iput-object v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->I:Lv7;
+    iput-object v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->L:Lt7;
 
     .line 132
     .line 133
@@ -12665,28 +12632,28 @@
 
     .line 134
     .line 135
-    invoke-virtual {v4, v5}, Lw7;->setRoundRadiusDp(F)V
+    invoke-virtual {v4, v5}, Lu7;->setRoundRadiusDp(F)V
 
     .line 136
     .line 137
     .line 138
-    iget-object v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->I:Lv7;
+    iget-object v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->L:Lt7;
 
     .line 139
     .line 140
     const/4 v5, 0x1
 
     .line 141
-    invoke-virtual {v4, v5}, Lw7;->setDrawShadow(Z)V
+    invoke-virtual {v4, v5}, Lu7;->setDrawShadow(Z)V
 
     .line 142
     .line 143
     .line 144
-    iget-object v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->I:Lv7;
+    iget-object v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->L:Lt7;
 
     .line 145
     .line 146
-    new-instance v6, Lv52;
+    new-instance v6, Lx52;
 
     .line 147
     .line 148
@@ -12694,26 +12661,26 @@
 
     .line 149
     .line 150
-    invoke-direct {v6, p0, v7}, Lv52;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v6, p0, v7}, Lx52;-><init>(Ljava/lang/Object;B)V
 
     .line 151
     .line 152
     .line 153
-    invoke-virtual {v4, v6}, Lw7;->setOnValueChange(Lo8c;)V
+    invoke-virtual {v4, v6}, Lu7;->setOnValueChange(Lmwe;)V
 
     .line 154
     .line 155
     .line 156
-    iget-object v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 157
     .line 158
-    const v6, 0x7f0fd81e
+    const v6, 0x7f0fd78c
 
     .line 159
     .line 160
     .line 161
-    invoke-static {v6, v2}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v6, v2}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 162
     .line 163
@@ -12721,12 +12688,12 @@
     move-result-object v6
 
     .line 165
-    const v7, 0x7f080682
+    const v7, 0x7f080689
 
     .line 166
     .line 167
     .line 168
-    invoke-virtual {v4, v1, v7, v6}, Lr7;->A(IILjava/lang/String;)Lp7;
+    invoke-virtual {v4, v1, v7, v6}, Lp7;->A(IILjava/lang/String;)Ln7;
 
     .line 169
     .line 170
@@ -12734,7 +12701,7 @@
     move-result-object v4
 
     .line 172
-    iget-object v6, p0, Lorg/telegram/ui/Components/FragmentContextView;->J:[Lp7;
+    iget-object v6, p0, Lorg/telegram/ui/Components/FragmentContextView;->M:[Ln7;
 
     .line 173
     .line 174
@@ -12742,16 +12709,16 @@
 
     .line 175
     .line 176
-    iget-object v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 177
     .line 178
-    const v7, 0x7f0fd81f
+    const v7, 0x7f0fd78d
 
     .line 179
     .line 180
     .line 181
-    invoke-static {v7, v2}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v7, v2}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 182
     .line 183
@@ -12759,12 +12726,12 @@
     move-result-object v7
 
     .line 185
-    const v8, 0x7f080681
+    const v8, 0x7f080688
 
     .line 186
     .line 187
     .line 188
-    invoke-virtual {v4, v5, v8, v7}, Lr7;->A(IILjava/lang/String;)Lp7;
+    invoke-virtual {v4, v5, v8, v7}, Lp7;->A(IILjava/lang/String;)Ln7;
 
     .line 189
     .line 190
@@ -12776,16 +12743,16 @@
 
     .line 193
     .line 194
-    iget-object v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 195
     .line 196
-    const v7, 0x7f0fd820
+    const v7, 0x7f0fd78e
 
     .line 197
     .line 198
     .line 199
-    invoke-static {v7, v2}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v7, v2}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 200
     .line 201
@@ -12796,12 +12763,12 @@
     const/4 v8, 0x2
 
     .line 204
-    const v9, 0x7f080680
+    const v9, 0x7f080687
 
     .line 205
     .line 206
     .line 207
-    invoke-virtual {v4, v8, v9, v7}, Lr7;->A(IILjava/lang/String;)Lp7;
+    invoke-virtual {v4, v8, v9, v7}, Lp7;->A(IILjava/lang/String;)Ln7;
 
     .line 208
     .line 209
@@ -12813,16 +12780,16 @@
 
     .line 212
     .line 213
-    iget-object v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 214
     .line 215
-    const v7, 0x7f0fd822
+    const v7, 0x7f0fd790
 
     .line 216
     .line 217
     .line 218
-    invoke-static {v7, v2}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v7, v2}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 219
     .line 220
@@ -12830,12 +12797,12 @@
     move-result-object v7
 
     .line 222
-    const v8, 0x7f08067f
+    const v8, 0x7f080686
 
     .line 223
     .line 224
     .line 225
-    invoke-virtual {v4, v0, v8, v7}, Lr7;->A(IILjava/lang/String;)Lp7;
+    invoke-virtual {v4, v0, v8, v7}, Lp7;->A(IILjava/lang/String;)Ln7;
 
     .line 226
     .line 227
@@ -12847,16 +12814,16 @@
 
     .line 230
     .line 231
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 232
     .line 233
-    const v4, 0x7f0fd81c
+    const v4, 0x7f0fd78a
 
     .line 234
     .line 235
     .line 236
-    invoke-static {v4, v2}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v2}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 237
     .line 238
@@ -12867,12 +12834,12 @@
     const/4 v7, 0x4
 
     .line 241
-    const v8, 0x7f080684
+    const v8, 0x7f08068b
 
     .line 242
     .line 243
     .line 244
-    invoke-virtual {v0, v7, v8, v4}, Lr7;->A(IILjava/lang/String;)Lp7;
+    invoke-virtual {v0, v7, v8, v4}, Lp7;->A(IILjava/lang/String;)Ln7;
 
     .line 245
     .line 246
@@ -12884,16 +12851,16 @@
 
     .line 249
     .line 250
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 251
     .line 252
-    const v4, 0x7f0fd81d
+    const v4, 0x7f0fd78b
 
     .line 253
     .line 254
     .line 255
-    invoke-static {v4, v2}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v2}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 256
     .line 257
@@ -12904,12 +12871,12 @@
     const/4 v4, 0x5
 
     .line 260
-    const v8, 0x7f080683
+    const v8, 0x7f08068a
 
     .line 261
     .line 262
     .line 263
-    invoke-virtual {v0, v4, v8, v2}, Lr7;->A(IILjava/lang/String;)Lp7;
+    invoke-virtual {v0, v4, v8, v2}, Lp7;->A(IILjava/lang/String;)Ln7;
 
     .line 264
     .line 265
@@ -12921,7 +12888,7 @@
 
     .line 268
     .line 269
-    sget v0, Lnl;->p:F
+    sget v0, Lgm;->p:F
 
     .line 270
     .line 271
@@ -12937,7 +12904,7 @@
 
     .line 276
     .line 277
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 278
     .line 279
@@ -12947,7 +12914,7 @@
     .line 281
     .line 282
     :cond_2
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 283
     .line 284
@@ -12955,7 +12922,7 @@
 
     .line 285
     .line 286
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 287
     .line 288
@@ -12963,12 +12930,12 @@
     move-result v2
 
     .line 290
-    invoke-virtual {v0, v2}, Lr7;->setAdditionalXOffset(I)V
+    invoke-virtual {v0, v2}, Lp7;->setAdditionalXOffset(I)V
 
     .line 291
     .line 292
     .line 293
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 294
     .line 295
@@ -12997,7 +12964,7 @@
     const/4 v12, 0x0
 
     .line 306
-    invoke-static/range {v8 .. v14}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static/range {v8 .. v14}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 307
     .line 308
@@ -13010,11 +12977,11 @@
     .line 311
     .line 312
     .line 313
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 314
     .line 315
-    new-instance v2, Lw93;
+    new-instance v2, Ljb3;
 
     .line 316
     .line 317
@@ -13022,25 +12989,25 @@
 
     .line 318
     .line 319
-    invoke-direct {v2, p0, v3, v4}, Lw93;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v2, p0, v3, v4}, Ljb3;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 320
     .line 321
     .line 322
-    invoke-virtual {v0, v2}, Lr7;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v0, v2}, Lp7;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 323
     .line 324
     .line 325
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 326
     .line 327
-    new-instance v2, Lmt;
+    new-instance v2, Lfu;
 
     .line 328
     .line 329
-    invoke-direct {v2, p0, v7}, Lmt;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v2, p0, v7}, Lfu;-><init>(Ljava/lang/Object;B)V
 
     .line 330
     .line 331
@@ -13075,7 +13042,7 @@
     .line 2
     .line 3
     .line 4
-    iget v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 5
     .line 6
@@ -13127,7 +13094,7 @@
     return-void
 .end method
 
-.method public final k(Ll96;)V
+.method public final k(Lqb6;)V
     .locals 5
 
     .line 1
@@ -13167,49 +13134,49 @@
 
     .line 18
     .line 19
-    iget-object v0, p1, Ll96;->h:Lw07;
+    iget-object v0, p1, Lqb6;->h:Lh27;
 
     .line 20
     .line 21
-    iget v0, v0, Lw07;->K1:I
+    iget v0, v0, Lh27;->K1:I
 
     .line 22
     .line 23
-    invoke-virtual {p0, v0}, Lorg/telegram/ui/LaunchActivity;->N0(I)V
+    invoke-virtual {p0, v0}, Lorg/telegram/ui/LaunchActivity;->P0(I)V
 
     .line 24
     .line 25
     .line 26
-    new-instance v0, Ly86;
+    new-instance v0, Ldb6;
 
     .line 27
     .line 28
     const/4 v1, 0x2
 
     .line 29
-    invoke-direct {v0, v1}, Ly86;-><init>(I)V
+    invoke-direct {v0, v1}, Ldb6;-><init>(I)V
 
     .line 30
     .line 31
     .line 32
-    iget-object v1, p1, Ll96;->h:Lw07;
+    iget-object v1, p1, Lqb6;->h:Lh27;
 
     .line 33
     .line 34
-    invoke-virtual {v0, v1}, Ly86;->G0(Lw07;)V
+    invoke-virtual {v0, v1}, Ldb6;->O0(Lh27;)V
 
     .line 35
     .line 36
     .line 37
-    iget-object v1, p1, Ll96;->h:Lw07;
+    iget-object v1, p1, Lqb6;->h:Lh27;
 
     .line 38
     .line 39
-    iget-object v1, v1, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v1, v1, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 40
     .line 41
-    invoke-static {v1}, Lw07;->B0(Lorg/telegram/tgnet/TLRPC$Message;)J
+    invoke-static {v1}, Lh27;->E0(Lorg/telegram/tgnet/TLRPC$Message;)J
 
     .line 42
     .line 43
@@ -13229,11 +13196,11 @@
     .line 49
     .line 50
     .line 51
-    iput-object v3, v0, Ly86;->M0:Lu86;
+    iput-object v3, v0, Ldb6;->P0:Lza6;
 
     .line 52
     .line 53
-    invoke-virtual {p0, v0}, Lorg/telegram/ui/LaunchActivity;->s0(Lorg/telegram/ui/ActionBar/e;)V
+    invoke-virtual {p0, v0}, Lorg/telegram/ui/LaunchActivity;->t0(Lorg/telegram/ui/ActionBar/e;)V
 
     .line 54
     .line 55
@@ -13283,12 +13250,12 @@
 
     .line 19
     .line 20
-    const v3, 0x7f0e010e
+    const v3, 0x7f0e011c
 
     .line 21
     .line 22
     .line 23
-    const v4, 0x7f0e0110
+    const v4, 0x7f0e011e
 
     .line 24
     .line 25
@@ -13317,12 +13284,12 @@
 
     .line 36
     :cond_1
-    const p3, 0x7f0ffb9e
+    const p3, 0x7f0ffb7f
 
     .line 37
     .line 38
     .line 39
-    invoke-static {p3, v6}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, v6}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 40
     .line 41
@@ -13350,7 +13317,7 @@
 
     .line 52
     .line 53
-    const v3, 0x7f0e010d
+    const v3, 0x7f0e011b
 
     .line 54
     .line 55
@@ -13377,7 +13344,7 @@
     const/4 v2, 0x1
 
     .line 64
-    const v7, 0x7f0ffba0
+    const v7, 0x7f0ffb81
 
     .line 65
     .line 66
@@ -13418,7 +13385,7 @@
 
     .line 84
     .line 85
-    invoke-static {p2}, Lhla;->a(F)Ljava/lang/String;
+    invoke-static {p2}, Lwla;->a(F)Ljava/lang/String;
 
     .line 86
     .line 87
@@ -13434,7 +13401,7 @@
 
     .line 92
     .line 93
-    invoke-static {v8, v6, v7, p2}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v8, v6, v7, p2}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 94
     .line 95
@@ -13442,7 +13409,7 @@
     move-result-object p3
 
     .line 97
-    const v3, 0x7f0e010c
+    const v3, 0x7f0e011a
 
     .line 98
     .line 99
@@ -13479,12 +13446,12 @@
 
     .line 114
     .line 115
-    const p1, 0x7f0ffb9f
+    const p1, 0x7f0ffb80
 
     .line 116
     .line 117
     .line 118
-    invoke-static {p1, v6}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v6}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 119
     .line 120
@@ -13492,7 +13459,7 @@
     move-result-object p3
 
     .line 122
-    const v3, 0x7f0e010b
+    const v3, 0x7f0e0119
 
     .line 123
     .line 124
@@ -13501,7 +13468,7 @@
 
     .line 126
     :cond_5
-    invoke-static {p2}, Lhla;->a(F)Ljava/lang/String;
+    invoke-static {p2}, Lwla;->a(F)Ljava/lang/String;
 
     .line 127
     .line 128
@@ -13517,7 +13484,7 @@
 
     .line 133
     .line 134
-    invoke-static {v8, v6, v7, p3}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v8, v6, v7, p3}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 135
     .line 136
@@ -13543,7 +13510,7 @@
 
     .line 144
     .line 145
-    invoke-static {p0}, La01;->b0(Lorg/telegram/ui/ActionBar/e;)La01;
+    invoke-static {p0}, Lq01;->b0(Lorg/telegram/ui/ActionBar/e;)Lq01;
 
     .line 146
     .line 147
@@ -13555,7 +13522,7 @@
 
     .line 150
     .line 151
-    invoke-virtual {p0, v3, p1, p3}, La01;->Q(IILjava/lang/CharSequence;)Lsz0;
+    invoke-virtual {p0, v3, p1, p3}, Lq01;->Q(IILjava/lang/CharSequence;)Lj01;
 
     .line 152
     .line 153
@@ -13563,7 +13530,7 @@
     move-result-object p0
 
     .line 155
-    invoke-virtual {p0}, Lsz0;->j()Lsz0;
+    invoke-virtual {p0}, Lj01;->j()Lj01;
 
     .line 156
     .line 157
@@ -13575,7 +13542,7 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->L0:Livc;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->O0:Llkf;
 
     .line 2
     .line 3
@@ -13586,12 +13553,12 @@
 
     .line 5
     .line 6
-    invoke-virtual {v0}, Livc;->a()V
+    invoke-virtual {v0}, Llkf;->a()V
 
     .line 7
     .line 8
     .line 9
-    iput-object v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->L0:Livc;
+    iput-object v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->O0:Llkf;
 
     .line 10
     .line 11
@@ -13607,7 +13574,7 @@
 
     .line 14
     .line 15
-    iget-object v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->K0:[Lwk7;
+    iget-object v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->N0:[Lum7;
 
     .line 16
     .line 17
@@ -13619,7 +13586,7 @@
 
     .line 20
     .line 21
-    invoke-interface {v3}, Lwk7;->a()V
+    invoke-interface {v3}, Lum7;->a()V
 
     .line 22
     .line 23
@@ -13644,7 +13611,7 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->O:Lfb1;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->R:Lqb1;
 
     .line 2
     .line 3
@@ -13652,7 +13619,7 @@
 
     .line 4
     .line 5
-    iget v0, v0, Lfb1;->g:F
+    iget v0, v0, Lqb1;->g:F
 
     .line 6
     .line 7
@@ -13671,15 +13638,15 @@
     const/4 v0, 0x0
 
     .line 14
-    iput-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->O0:Z
+    iput-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->R0:Z
 
     .line 15
     .line 16
-    new-instance v1, Lyk4;
+    new-instance v1, Lrm4;
 
     .line 17
     .line 18
-    invoke-direct {v1, p0, v0}, Lyk4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
+    invoke-direct {v1, p0, v0}, Lrm4;-><init>(Lorg/telegram/ui/Components/FragmentContextView;B)V
 
     .line 19
     .line 20
@@ -13688,7 +13655,7 @@
 
     .line 22
     .line 23
-    invoke-static {v1, v2, v3}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    invoke-static {v1, v2, v3}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 24
     .line 25
@@ -13700,7 +13667,7 @@
     const/4 v0, 0x1
 
     .line 28
-    iput-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->O0:Z
+    iput-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->R0:Z
 
     .line 29
     .line 30
@@ -13723,15 +13690,15 @@
 
     .line 6
     .line 7
-    iget-object v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->b0:Lw90;
+    iget-object v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->e0:Lsa0;
 
     .line 8
     .line 9
-    iget-object v1, v1, Lw90;->a:Lv90;
+    iget-object v1, v1, Lsa0;->a:Lra0;
 
     .line 10
     .line 11
-    iget-object v1, v1, Lv90;->f:Landroid/animation/ValueAnimator;
+    iget-object v1, v1, Lra0;->f:Landroid/animation/ValueAnimator;
 
     .line 12
     .line 13
@@ -13744,28 +13711,28 @@
     .line 16
     .line 17
     .line 18
-    iget-object v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->b0:Lw90;
+    iget-object v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->e0:Lsa0;
 
     .line 19
     .line 20
-    iget-object v1, v1, Lw90;->a:Lv90;
+    iget-object v1, v1, Lsa0;->a:Lra0;
 
     .line 21
     .line 22
-    iput-object v0, v1, Lv90;->f:Landroid/animation/ValueAnimator;
+    iput-object v0, v1, Lra0;->f:Landroid/animation/ValueAnimator;
 
     .line 23
     .line 24
     :cond_0
-    iget-object v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->b0:Lw90;
+    iget-object v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->e0:Lsa0;
 
     .line 25
     .line 26
-    iget-object v1, v1, Lw90;->a:Lv90;
+    iget-object v1, v1, Lsa0;->a:Lra0;
 
     .line 27
     .line 28
-    iget-object v2, v1, Lv90;->f:Landroid/animation/ValueAnimator;
+    iget-object v2, v1, Lra0;->f:Landroid/animation/ValueAnimator;
 
     .line 29
     .line 30
@@ -13776,15 +13743,15 @@
 
     .line 32
     .line 33
-    iget v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 34
     .line 35
-    iget v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->n0:I
+    iget v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->q0:I
 
     .line 36
     .line 37
-    iget-object v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->n:Lew1;
+    iget-object v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->n:Lgw1;
 
     .line 38
     .line 39
@@ -13799,7 +13766,7 @@
 
     .line 43
     .line 44
-    invoke-interface {v4}, Lew1;->getGroupCall()Lfa2;
+    invoke-interface {v4}, Lgw1;->getGroupCall()Lga2;
 
     .line 45
     .line 46
@@ -13857,7 +13824,7 @@
     move-result-object v1
 
     .line 69
-    iget-object v1, v1, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lfa2;
+    iget-object v1, v1, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lga2;
 
     .line 70
     .line 71
@@ -13880,7 +13847,7 @@
     move-result-object v2
 
     .line 79
-    invoke-virtual {v2}, Lorg/telegram/messenger/voip/VoIPService;->getUser()Lorg/telegram/tgnet/TLRPC$User;
+    invoke-virtual {v2}, Lorg/telegram/messenger/voip/VoIPService;->getUser()Lioc;
 
     .line 80
     .line 81
@@ -13929,7 +13896,7 @@
 
     .line 98
     .line 99
-    iget-object v2, v1, Lfa2;->e:Ljava/util/ArrayList;
+    iget-object v2, v1, Lga2;->e:Ljava/util/ArrayList;
 
     .line 100
     .line 101
@@ -13949,7 +13916,7 @@
 
     .line 107
     .line 108
-    iget-object v10, p0, Lorg/telegram/ui/Components/FragmentContextView;->b0:Lw90;
+    iget-object v10, p0, Lorg/telegram/ui/Components/FragmentContextView;->e0:Lsa0;
 
     .line 109
     .line 110
@@ -13969,7 +13936,7 @@
 
     .line 117
     .line 118
-    invoke-virtual {v10, v9, v4, v11}, Lw90;->b(IILorg/telegram/tgnet/TLObject;)V
+    invoke-virtual {v10, v9, v4, v11}, Lsa0;->b(IILorg/telegram/tgnet/TLObject;)V
 
     .line 119
     .line 120
@@ -13978,7 +13945,7 @@
 
     .line 122
     :cond_5
-    invoke-virtual {v10, v9, v4, v0}, Lw90;->b(IILorg/telegram/tgnet/TLObject;)V
+    invoke-virtual {v10, v9, v4, v0}, Lsa0;->b(IILorg/telegram/tgnet/TLObject;)V
 
     .line 123
     .line 124
@@ -13996,11 +13963,11 @@
 
     .line 129
     .line 130
-    iget-object v8, p0, Lorg/telegram/ui/Components/FragmentContextView;->b0:Lw90;
+    iget-object v8, p0, Lorg/telegram/ui/Components/FragmentContextView;->e0:Lsa0;
 
     .line 131
     .line 132
-    invoke-virtual {v8, v7, v4, v2}, Lw90;->b(IILorg/telegram/tgnet/TLObject;)V
+    invoke-virtual {v8, v7, v4, v2}, Lsa0;->b(IILorg/telegram/tgnet/TLObject;)V
 
     .line 133
     .line 134
@@ -14013,11 +13980,11 @@
 
     .line 137
     .line 138
-    iget-object v8, p0, Lorg/telegram/ui/Components/FragmentContextView;->b0:Lw90;
+    iget-object v8, p0, Lorg/telegram/ui/Components/FragmentContextView;->e0:Lsa0;
 
     .line 139
     .line 140
-    invoke-virtual {v8, v2, v4, v0}, Lw90;->b(IILorg/telegram/tgnet/TLObject;)V
+    invoke-virtual {v8, v2, v4, v0}, Lsa0;->b(IILorg/telegram/tgnet/TLObject;)V
 
     .line 141
     .line 142
@@ -14038,11 +14005,11 @@
 
     .line 148
     .line 149
-    iget-object v8, p0, Lorg/telegram/ui/Components/FragmentContextView;->b0:Lw90;
+    iget-object v8, p0, Lorg/telegram/ui/Components/FragmentContextView;->e0:Lsa0;
 
     .line 150
     .line 151
-    invoke-virtual {v8, v2, v4, v0}, Lw90;->b(IILorg/telegram/tgnet/TLObject;)V
+    invoke-virtual {v8, v2, v4, v0}, Lsa0;->b(IILorg/telegram/tgnet/TLObject;)V
 
     .line 152
     .line 153
@@ -14055,16 +14022,16 @@
 
     .line 157
     :cond_8
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->b0:Lw90;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->e0:Lsa0;
 
     .line 158
     .line 159
-    invoke-virtual {v0, p1}, Lw90;->a(Z)V
+    invoke-virtual {v0, p1}, Lsa0;->a(Z)V
 
     .line 160
     .line 161
     .line 162
-    iget v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 163
     .line 164
@@ -14076,11 +14043,11 @@
 
     .line 167
     .line 168
-    iget-object v0, v1, Lfa2;->b:Lorg/telegram/tgnet/TLRPC$GroupCall;
+    iget-object v0, v1, Lga2;->b:Lrpb;
 
     .line 169
     .line 170
-    iget-boolean v0, v0, Lorg/telegram/tgnet/TLRPC$GroupCall;->rtmp_stream:Z
+    iget-boolean v0, v0, Lrpb;->rtmp_stream:Z
 
     .line 171
     .line 172
@@ -14088,7 +14055,7 @@
 
     .line 173
     .line 174
-    iget-object v0, v1, Lfa2;->e:Ljava/util/ArrayList;
+    iget-object v0, v1, Lga2;->e:Ljava/util/ArrayList;
 
     .line 175
     .line 176
@@ -14129,7 +14096,7 @@
 
     .line 192
     .line 193
-    invoke-static {v7, v3, v0, v2}, Lgc1;->j(IIII)I
+    invoke-static {v7, v3, v0, v2}, Ltc1;->h(IIII)I
 
     .line 194
     .line 195
@@ -14141,7 +14108,7 @@
     add-int/2addr v0, v6
 
     .line 198
-    iget-object v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 199
     .line 200
@@ -14171,7 +14138,7 @@
     int-to-float v2, v0
 
     .line 212
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 213
     .line 214
@@ -14183,7 +14150,7 @@
 
     .line 217
     .line 218
-    iget-object v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 219
     .line 220
@@ -14201,7 +14168,7 @@
     add-float/2addr v4, p1
 
     .line 226
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 227
     .line 228
@@ -14215,7 +14182,7 @@
     sub-float/2addr v4, p1
 
     .line 232
-    iget-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 233
     .line 234
@@ -14224,7 +14191,7 @@
     .line 235
     .line 236
     .line 237
-    iget-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lcl4;
+    iget-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lum4;
 
     .line 238
     .line 239
@@ -14233,7 +14200,7 @@
     .line 240
     .line 241
     .line 242
-    iget-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 243
     .line 244
@@ -14265,7 +14232,7 @@
     move-result-object p1
 
     .line 258
-    sget-object v2, Ld03;->f:Ld03;
+    sget-object v2, Lb03;->f:Lb03;
 
     .line 259
     .line 260
@@ -14274,7 +14241,7 @@
     .line 261
     .line 262
     .line 263
-    iget-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lcl4;
+    iget-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lum4;
 
     .line 264
     .line 265
@@ -14324,7 +14291,7 @@
     .line 286
     .line 287
     .line 288
-    iget-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lcl4;
+    iget-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lum4;
 
     .line 289
     .line 290
@@ -14341,7 +14308,7 @@
     .line 295
     .line 296
     .line 297
-    iget-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 298
     .line 299
@@ -14350,7 +14317,7 @@
     .line 300
     .line 301
     .line 302
-    iget-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lcl4;
+    iget-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lum4;
 
     .line 303
     .line 304
@@ -14361,14 +14328,14 @@
     .line 307
     :cond_c
     :goto_8
-    iget-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 308
     .line 309
     int-to-float v5, v0
 
     .line 310
-    invoke-virtual {v1}, Lfa2;->k()Z
+    invoke-virtual {v1}, Lga2;->k()Z
 
     .line 311
     .line 312
@@ -14420,7 +14387,7 @@
 
     .line 331
     .line 332
-    invoke-static/range {v2 .. v8}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static/range {v2 .. v8}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 333
     .line 334
@@ -14433,11 +14400,11 @@
     .line 337
     .line 338
     .line 339
-    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lcl4;
+    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lum4;
 
     .line 340
     .line 341
-    invoke-virtual {v1}, Lfa2;->k()Z
+    invoke-virtual {v1}, Lga2;->k()Z
 
     .line 342
     .line 343
@@ -14474,7 +14441,7 @@
 
     .line 356
     .line 357
-    invoke-static/range {v2 .. v8}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static/range {v2 .. v8}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 358
     .line 359
@@ -14492,7 +14459,7 @@
 
     .line 365
     :cond_10
-    iput-boolean v3, v1, Lv90;->g:Z
+    iput-boolean v3, v1, Lra0;->g:Z
 
     .line 366
     .line 367
@@ -14513,7 +14480,7 @@
     .line 5
     .line 6
     .line 7
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->o0:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->r0:Z
 
     .line 8
     .line 9
@@ -14534,7 +14501,7 @@
 
     .line 15
     .line 16
-    invoke-static {}, Lzk7;->e()Lzk7;
+    invoke-static {}, Lxm7;->e()Lxm7;
 
     .line 17
     .line 18
@@ -14542,34 +14509,34 @@
     move-result-object v0
 
     .line 20
-    new-instance v5, Livc;
+    new-instance v5, Llkf;
 
     .line 21
     .line 22
-    invoke-direct {v5, v0, p0}, Livc;-><init>(Lzk7;Lvk7;)V
+    invoke-direct {v5, v0, p0}, Llkf;-><init>(Lxm7;Ltm7;)V
 
     .line 23
     .line 24
     .line 25
-    sget v0, Lzk7;->I4:I
+    sget v0, Lxm7;->M4:I
 
     .line 26
     .line 27
-    invoke-virtual {v5, v0}, Livc;->b(I)Livc;
+    invoke-virtual {v5, v0}, Llkf;->c(I)Llkf;
 
     .line 28
     .line 29
     .line 30
-    sget v0, Lzk7;->K4:I
+    sget v0, Lxm7;->O4:I
 
     .line 31
     .line 32
-    invoke-virtual {v5, v0}, Livc;->b(I)Livc;
+    invoke-virtual {v5, v0}, Llkf;->c(I)Llkf;
 
     .line 33
     .line 34
     .line 35
-    iput-object v5, p0, Lorg/telegram/ui/Components/FragmentContextView;->L0:Livc;
+    iput-object v5, p0, Lorg/telegram/ui/Components/FragmentContextView;->O0:Llkf;
 
     .line 36
     .line 37
@@ -14591,7 +14558,7 @@
 
     .line 44
     .line 45
-    invoke-static {v0}, Lzk7;->f(I)Lzk7;
+    invoke-static {v0}, Lxm7;->f(I)Lxm7;
 
     .line 46
     .line 47
@@ -14599,88 +14566,88 @@
     move-result-object v5
 
     .line 49
-    new-instance v6, Livc;
+    new-instance v6, Llkf;
 
     .line 50
     .line 51
-    invoke-direct {v6, v5, p0}, Livc;-><init>(Lzk7;Lvk7;)V
+    invoke-direct {v6, v5, p0}, Llkf;-><init>(Lxm7;Ltm7;)V
 
     .line 52
     .line 53
     .line 54
-    sget v5, Lzk7;->g2:I
+    sget v5, Lxm7;->g2:I
 
     .line 55
     .line 56
-    invoke-virtual {v6, v5}, Livc;->b(I)Livc;
+    invoke-virtual {v6, v5}, Llkf;->c(I)Llkf;
 
     .line 57
     .line 58
     .line 59
-    sget v5, Lzk7;->h2:I
+    sget v5, Lxm7;->h2:I
 
     .line 60
     .line 61
-    invoke-virtual {v6, v5}, Livc;->b(I)Livc;
+    invoke-virtual {v6, v5}, Llkf;->c(I)Llkf;
 
     .line 62
     .line 63
     .line 64
-    sget v5, Lzk7;->i2:I
+    sget v5, Lxm7;->i2:I
 
     .line 65
     .line 66
-    invoke-virtual {v6, v5}, Livc;->b(I)Livc;
+    invoke-virtual {v6, v5}, Llkf;->c(I)Llkf;
 
     .line 67
     .line 68
     .line 69
-    sget v5, Lzk7;->w2:I
+    sget v5, Lxm7;->w2:I
 
     .line 70
     .line 71
-    invoke-virtual {v6, v5}, Livc;->b(I)Livc;
+    invoke-virtual {v6, v5}, Llkf;->c(I)Llkf;
 
     .line 72
     .line 73
     .line 74
-    sget v5, Lzk7;->C2:I
+    sget v5, Lxm7;->C2:I
 
     .line 75
     .line 76
-    invoke-virtual {v6, v5}, Livc;->b(I)Livc;
+    invoke-virtual {v6, v5}, Llkf;->c(I)Llkf;
 
     .line 77
     .line 78
     .line 79
-    sget v5, Lzk7;->w1:I
+    sget v5, Lxm7;->w1:I
 
     .line 80
     .line 81
-    invoke-virtual {v6, v5}, Livc;->b(I)Livc;
+    invoke-virtual {v6, v5}, Llkf;->c(I)Llkf;
 
     .line 82
     .line 83
     .line 84
-    sget v5, Lzk7;->G2:I
+    sget v5, Lxm7;->G2:I
 
     .line 85
     .line 86
-    invoke-virtual {v6, v5}, Livc;->b(I)Livc;
+    invoke-virtual {v6, v5}, Llkf;->c(I)Llkf;
 
     .line 87
     .line 88
     .line 89
-    sget v5, Lzk7;->f2:I
+    sget v5, Lxm7;->f2:I
 
     .line 90
     .line 91
-    invoke-virtual {v6, v5}, Livc;->b(I)Livc;
+    invoke-virtual {v6, v5}, Llkf;->c(I)Llkf;
 
     .line 92
     .line 93
     .line 94
-    iget-object v5, p0, Lorg/telegram/ui/Components/FragmentContextView;->K0:[Lwk7;
+    iget-object v5, p0, Lorg/telegram/ui/Components/FragmentContextView;->N0:[Lum7;
 
     .line 95
     .line 96
@@ -14713,7 +14680,7 @@
 
     .line 110
     :cond_1
-    invoke-static {}, Lzk7;->e()Lzk7;
+    invoke-static {}, Lxm7;->e()Lxm7;
 
     .line 111
     .line 112
@@ -14721,74 +14688,74 @@
     move-result-object v0
 
     .line 114
-    new-instance v5, Livc;
+    new-instance v5, Llkf;
 
     .line 115
     .line 116
-    invoke-direct {v5, v0, p0}, Livc;-><init>(Lzk7;Lvk7;)V
+    invoke-direct {v5, v0, p0}, Llkf;-><init>(Lxm7;Ltm7;)V
 
     .line 117
     .line 118
     .line 119
-    sget v0, Lzk7;->O4:I
+    sget v0, Lxm7;->S4:I
 
     .line 120
     .line 121
-    invoke-virtual {v5, v0}, Livc;->b(I)Livc;
+    invoke-virtual {v5, v0}, Llkf;->c(I)Llkf;
 
     .line 122
     .line 123
     .line 124
-    sget v0, Lzk7;->v2:I
+    sget v0, Lxm7;->v2:I
 
     .line 125
     .line 126
-    invoke-virtual {v5, v0}, Livc;->b(I)Livc;
+    invoke-virtual {v5, v0}, Llkf;->c(I)Llkf;
 
     .line 127
     .line 128
     .line 129
-    sget v0, Lzk7;->D2:I
+    sget v0, Lxm7;->D2:I
 
     .line 130
     .line 131
-    invoke-virtual {v5, v0}, Livc;->b(I)Livc;
+    invoke-virtual {v5, v0}, Llkf;->c(I)Llkf;
 
     .line 132
     .line 133
     .line 134
-    sget v0, Lzk7;->T4:I
+    sget v0, Lxm7;->X4:I
 
     .line 135
     .line 136
-    invoke-virtual {v5, v0}, Livc;->b(I)Livc;
+    invoke-virtual {v5, v0}, Llkf;->c(I)Llkf;
 
     .line 137
     .line 138
     .line 139
-    sget v0, Lzk7;->S4:I
+    sget v0, Lxm7;->W4:I
 
     .line 140
     .line 141
-    invoke-virtual {v5, v0}, Livc;->b(I)Livc;
+    invoke-virtual {v5, v0}, Llkf;->c(I)Llkf;
 
     .line 142
     .line 143
     .line 144
-    sget v0, Lzk7;->F2:I
+    sget v0, Lxm7;->F2:I
 
     .line 145
     .line 146
-    invoke-virtual {v5, v0}, Livc;->b(I)Livc;
+    invoke-virtual {v5, v0}, Llkf;->c(I)Llkf;
 
     .line 147
     .line 148
     .line 149
-    iput-object v5, p0, Lorg/telegram/ui/Components/FragmentContextView;->L0:Livc;
+    iput-object v5, p0, Lorg/telegram/ui/Components/FragmentContextView;->O0:Llkf;
 
     .line 150
     .line 151
-    sget-object v0, Lb66;->N:Lb66;
+    sget-object v0, Lh86;->Q:Lh86;
 
     .line 152
     .line 153
@@ -14858,7 +14825,7 @@
 
     .line 185
     .line 186
-    invoke-static {}, Lf75;->d()Z
+    invoke-static {}, Laa5;->d()Z
 
     .line 187
     .line 188
@@ -14879,7 +14846,7 @@
 
     .line 196
     :cond_3
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->n:Lew1;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->n:Lgw1;
 
     .line 197
     .line 198
@@ -14891,7 +14858,7 @@
 
     .line 201
     .line 202
-    invoke-virtual {v5}, Lorg/telegram/ui/ActionBar/e;->getSendMessagesHelper()Lh5a;
+    invoke-virtual {v5}, Lorg/telegram/ui/ActionBar/e;->getSendMessagesHelper()Lh6a;
 
     .line 203
     .line 204
@@ -14899,7 +14866,7 @@
     move-result-object v5
 
     .line 206
-    invoke-interface {v0}, Lew1;->a()J
+    invoke-interface {v0}, Lgw1;->a()J
 
     .line 207
     .line 208
@@ -14907,7 +14874,7 @@
     move-result-wide v6
 
     .line 210
-    invoke-virtual {v5, v6, v7}, Lh5a;->A(J)Ly4a;
+    invoke-virtual {v5, v6, v7}, Lh6a;->A(J)Lx5a;
 
     .line 211
     .line 212
@@ -14944,7 +14911,7 @@
 
     .line 227
     .line 228
-    invoke-interface {v0}, Lew1;->getGroupCall()Lfa2;
+    invoke-interface {v0}, Lgw1;->getGroupCall()Lga2;
 
     .line 229
     .line 230
@@ -14956,7 +14923,7 @@
 
     .line 233
     .line 234
-    invoke-interface {v0}, Lew1;->getGroupCall()Lfa2;
+    invoke-interface {v0}, Lgw1;->getGroupCall()Lga2;
 
     .line 235
     .line 236
@@ -14964,7 +14931,7 @@
     move-result-object v0
 
     .line 238
-    invoke-virtual {v0}, Lfa2;->A()Z
+    invoke-virtual {v0}, Lga2;->A()Z
 
     .line 239
     .line 240
@@ -14976,7 +14943,7 @@
 
     .line 243
     .line 244
-    invoke-static {}, Lf75;->d()Z
+    invoke-static {}, Laa5;->d()Z
 
     .line 245
     .line 246
@@ -15025,7 +14992,7 @@
     .line 268
     .line 269
     :goto_1
-    iget v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 270
     .line 271
@@ -15044,7 +15011,7 @@
 
     .line 277
     .line 278
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->l0:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->o0:Z
 
     .line 279
     .line 280
@@ -15052,15 +15019,15 @@
 
     .line 281
     .line 282
-    iput-boolean v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->l0:Z
+    iput-boolean v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->o0:Z
 
     .line 283
     .line 284
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->m0:Lal4;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->p0:Ltm4;
 
     .line 285
     .line 286
-    invoke-virtual {v0}, Lal4;->run()V
+    invoke-virtual {v0}, Ltm4;->run()V
 
     .line 287
     .line 288
@@ -15069,7 +15036,7 @@
 
     .line 290
     :cond_6
-    invoke-static {}, Lgkb;->F0()Lorg/telegram/ui/Components/q;
+    invoke-static {}, Lw7e;->E0()Lorg/telegram/ui/Components/r;
 
     .line 291
     .line 292
@@ -15077,7 +15044,7 @@
     move-result-object v0
 
     .line 294
-    iget-object v0, v0, Lorg/telegram/ui/Components/q;->l:Ljava/util/ArrayList;
+    iget-object v0, v0, Lorg/telegram/ui/Components/r;->l:Ljava/util/ArrayList;
 
     .line 295
     .line 296
@@ -15099,11 +15066,11 @@
     .line 304
     .line 305
     :cond_7
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->a:Lb81;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->a:Lo81;
 
     .line 306
     .line 307
-    iget-boolean v2, v0, Lb81;->u:Z
+    iget-boolean v2, v0, Lo81;->u:Z
 
     .line 308
     .line 309
@@ -15111,7 +15078,7 @@
 
     .line 310
     .line 311
-    iput-boolean v4, v0, Lb81;->u:Z
+    iput-boolean v4, v0, Lo81;->u:Z
 
     .line 312
     .line 313
@@ -15123,11 +15090,11 @@
     move-result-wide v5
 
     .line 317
-    iput-wide v5, v0, Lb81;->t:J
+    iput-wide v5, v0, Lo81;->t:J
 
     .line 318
     .line 319
-    invoke-static {}, Lte2;->c()Lte2;
+    invoke-static {}, Lwe2;->d()Lwe2;
 
     .line 320
     .line 321
@@ -15135,7 +15102,7 @@
     move-result-object v2
 
     .line 323
-    iget-object v0, v0, Lb81;->F:Lcs0;
+    iget-object v0, v0, Lo81;->F:Lmp0;
 
     .line 324
     .line 325
@@ -15143,7 +15110,7 @@
 
     .line 326
     .line 327
-    invoke-virtual {v2, v5, v0}, Lte2;->a(ILjava/lang/Runnable;)V
+    invoke-virtual {v2, v5, v0}, Lwe2;->a(ILjava/lang/Runnable;)V
 
     .line 328
     .line 329
@@ -15218,7 +15185,7 @@
 
     .line 362
     :goto_2
-    iget-boolean v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->P:Z
+    iget-boolean v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->S:Z
 
     .line 363
     .line 364
@@ -15226,7 +15193,7 @@
 
     .line 365
     .line 366
-    iget-object v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lel4;
+    iget-object v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lwm4;
 
     .line 367
     .line 368
@@ -15234,11 +15201,11 @@
 
     .line 369
     .line 370
-    iput-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->P:Z
+    iput-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->S:Z
 
     .line 371
     .line 372
-    iget-object v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->E:Lhz8;
+    iget-object v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->H:Lu09;
 
     .line 373
     .line 374
@@ -15251,28 +15218,28 @@
     .line 377
     .line 378
     :cond_b
-    invoke-virtual {v2, v1}, Lhz8;->L(I)Z
+    invoke-virtual {v2, v1}, Lu09;->L(I)Z
 
     .line 379
     .line 380
     .line 381
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->E:Lhz8;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->H:Lu09;
 
     .line 382
     .line 383
-    iget v1, v0, Lhz8;->f:I
+    iget v1, v0, Lu09;->f:I
 
     .line 384
     .line 385
     sub-int/2addr v1, v4
 
     .line 386
-    invoke-virtual {v0, v1, v3, v4}, Lhz8;->J(IZZ)V
+    invoke-virtual {v0, v1, v3, v4}, Lu09;->J(IZZ)V
 
     .line 387
     .line 388
     .line 389
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lel4;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lwm4;
 
     .line 390
     .line 391
@@ -15283,7 +15250,7 @@
     .line 394
     :cond_c
     :goto_3
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 395
     .line 396
@@ -15294,7 +15261,7 @@
 
     .line 398
     .line 399
-    iget v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->S:F
+    iget v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->V:F
 
     .line 400
     .line 401
@@ -15317,7 +15284,7 @@
     int-to-float v0, v0
 
     .line 410
-    invoke-static {v0}, Lnl;->N(F)I
+    invoke-static {v0}, Lgm;->N(F)I
 
     .line 411
     .line 412
@@ -15334,11 +15301,11 @@
     .line 417
     .line 418
     :cond_d
-    iput v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->M0:F
+    iput v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->P0:F
 
     .line 419
     .line 420
-    iput v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->N0:F
+    iput v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->Q0:F
 
     .line 421
     .line 422
@@ -15398,11 +15365,11 @@
 
     .line 22
     :goto_0
-    iget-boolean v3, p0, Lorg/telegram/ui/Components/FragmentContextView;->P:Z
+    iget-boolean v3, p0, Lorg/telegram/ui/Components/FragmentContextView;->S:Z
 
     .line 23
     .line 24
-    iget-object v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->a:Lb81;
+    iget-object v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->a:Lo81;
 
     .line 25
     .line 26
@@ -15410,11 +15377,11 @@
 
     .line 27
     .line 28
-    iput-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->P:Z
+    iput-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->S:Z
 
     .line 29
     .line 30
-    iget-object v3, p0, Lorg/telegram/ui/Components/FragmentContextView;->E:Lhz8;
+    iget-object v3, p0, Lorg/telegram/ui/Components/FragmentContextView;->H:Lu09;
 
     .line 31
     .line 32
@@ -15435,28 +15402,28 @@
     .line 38
     .line 39
     :goto_1
-    invoke-virtual {v3, v0}, Lhz8;->L(I)Z
+    invoke-virtual {v3, v0}, Lu09;->L(I)Z
 
     .line 40
     .line 41
     .line 42
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->E:Lhz8;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->H:Lu09;
 
     .line 43
     .line 44
-    iget v3, v0, Lhz8;->f:I
+    iget v3, v0, Lu09;->f:I
 
     .line 45
     .line 46
     sub-int/2addr v3, v2
 
     .line 47
-    invoke-virtual {v0, v3, v1, v2}, Lhz8;->J(IZZ)V
+    invoke-virtual {v0, v3, v1, v2}, Lu09;->J(IZZ)V
 
     .line 48
     .line 49
     .line 50
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lel4;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lwm4;
 
     .line 51
     .line 52
@@ -15465,7 +15432,7 @@
     .line 53
     .line 54
     .line 55
-    invoke-static {}, Lgkb;->F0()Lorg/telegram/ui/Components/q;
+    invoke-static {}, Lw7e;->E0()Lorg/telegram/ui/Components/r;
 
     .line 56
     .line 57
@@ -15473,26 +15440,26 @@
     move-result-object v0
 
     .line 59
-    iget-boolean v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iget-boolean v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 60
     .line 61
-    invoke-virtual {v0, v1}, Lorg/telegram/ui/Components/q;->c(Z)V
+    invoke-virtual {v0, v1}, Lorg/telegram/ui/Components/r;->c(Z)V
 
     .line 62
     .line 63
     .line 64
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 65
     .line 66
-    invoke-virtual {v4, v0}, Lb81;->h(Z)V
+    invoke-virtual {v4, v0}, Lo81;->h(Z)V
 
     .line 67
     .line 68
     .line 69
     :cond_2
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->P:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->S:Z
 
     .line 70
     .line 71
@@ -15503,11 +15470,11 @@
     const/4 v0, 0x0
 
     .line 74
-    iput v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->N0:F
+    iput v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->Q0:F
 
     .line 75
     .line 76
-    invoke-static {}, Lgkb;->F0()Lorg/telegram/ui/Components/q;
+    invoke-static {}, Lw7e;->E0()Lorg/telegram/ui/Components/r;
 
     .line 77
     .line 78
@@ -15515,12 +15482,12 @@
     move-result-object p0
 
     .line 80
-    invoke-virtual {p0, v0}, Lorg/telegram/ui/Components/q;->a(F)V
+    invoke-virtual {p0, v0}, Lorg/telegram/ui/Components/r;->a(F)V
 
     .line 81
     .line 82
     .line 83
-    invoke-virtual {v4, v0}, Lb81;->f(F)V
+    invoke-virtual {v4, v0}, Lo81;->f(F)V
 
     .line 84
     .line 85
@@ -15573,7 +15540,7 @@
     .line 13
     .line 14
     :cond_0
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->l0:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->o0:Z
 
     .line 15
     .line 16
@@ -15584,29 +15551,29 @@
 
     .line 18
     .line 19
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->m0:Lal4;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->p0:Ltm4;
 
     .line 20
     .line 21
-    invoke-static {v0}, Lnl;->r(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 22
     .line 23
     .line 24
-    iput-boolean v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->l0:Z
+    iput-boolean v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->o0:Z
 
     .line 25
     .line 26
     :cond_1
-    iput-boolean v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->T:Z
+    iput-boolean v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
 
     .line 27
     .line 28
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->u0:Lao;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->x0:Lvo;
 
     .line 29
     .line 30
-    invoke-virtual {v0}, Lao;->e()V
+    invoke-virtual {v0}, Lvo;->e()V
 
     .line 31
     .line 32
@@ -15614,7 +15581,7 @@
     const/4 v0, 0x0
 
     .line 34
-    iput v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->S:F
+    iput v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->V:F
 
     .line 35
     .line 36
@@ -15623,7 +15590,7 @@
     .line 37
     .line 38
     .line 39
-    iget-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->o0:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->r0:Z
 
     .line 40
     .line 41
@@ -15667,7 +15634,7 @@
 
     .line 59
     :cond_2
-    iget v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 60
     .line 61
@@ -15686,7 +15653,7 @@
     .line 66
     .line 67
     :cond_3
-    invoke-static {}, Lgkb;->F0()Lorg/telegram/ui/Components/q;
+    invoke-static {}, Lw7e;->E0()Lorg/telegram/ui/Components/r;
 
     .line 68
     .line 69
@@ -15694,7 +15661,7 @@
     move-result-object v0
 
     .line 71
-    iget-object v3, v0, Lorg/telegram/ui/Components/q;->l:Ljava/util/ArrayList;
+    iget-object v3, v0, Lorg/telegram/ui/Components/r;->l:Ljava/util/ArrayList;
 
     .line 72
     .line 73
@@ -15715,28 +15682,28 @@
 
     .line 81
     .line 82
-    iget-object v3, v0, Lorg/telegram/ui/Components/q;->b:Lhl4;
+    iget-object v3, v0, Lorg/telegram/ui/Components/r;->b:Lzm4;
 
     .line 83
     .line 84
-    iput-object v3, v0, Lorg/telegram/ui/Components/q;->d:Lhl4;
+    iput-object v3, v0, Lorg/telegram/ui/Components/r;->d:Lzm4;
 
     .line 85
     .line 86
-    iput-object v1, v0, Lorg/telegram/ui/Components/q;->b:Lhl4;
+    iput-object v1, v0, Lorg/telegram/ui/Components/r;->b:Lzm4;
 
     .line 87
     .line 88
-    iput-object v1, v0, Lorg/telegram/ui/Components/q;->c:Lhl4;
+    iput-object v1, v0, Lorg/telegram/ui/Components/r;->c:Lzm4;
 
     .line 89
     .line 90
     :cond_4
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->a:Lb81;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->a:Lo81;
 
     .line 91
     .line 92
-    iget-boolean v1, v0, Lb81;->u:Z
+    iget-boolean v1, v0, Lo81;->u:Z
 
     .line 93
     .line 94
@@ -15744,11 +15711,11 @@
 
     .line 95
     .line 96
-    iput-boolean v2, v0, Lb81;->u:Z
+    iput-boolean v2, v0, Lo81;->u:Z
 
     .line 97
     .line 98
-    invoke-static {}, Lte2;->c()Lte2;
+    invoke-static {}, Lwe2;->d()Lwe2;
 
     .line 99
     .line 100
@@ -15756,11 +15723,11 @@
     move-result-object v1
 
     .line 102
-    iget-object v0, v0, Lb81;->F:Lcs0;
+    iget-object v0, v0, Lo81;->F:Lmp0;
 
     .line 103
     .line 104
-    invoke-virtual {v1, v0}, Lte2;->f(Ljava/lang/Runnable;)V
+    invoke-virtual {v1, v0}, Lwe2;->g(Ljava/lang/Runnable;)V
 
     .line 105
     .line 106
@@ -15792,7 +15759,7 @@
     .line 119
     .line 120
     :cond_6
-    iput-boolean v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->P0:Z
+    iput-boolean v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->S0:Z
 
     .line 121
     .line 122
@@ -15814,7 +15781,7 @@
     int-to-float p2, p2
 
     .line 6
-    invoke-static {p2}, Lnl;->N(F)I
+    invoke-static {p2}, Lgm;->N(F)I
 
     .line 7
     .line 8
@@ -15841,7 +15808,7 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->s:Lz5;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->s:Ly5;
 
     .line 2
     .line 3
@@ -15849,7 +15816,7 @@
 
     .line 4
     .line 5
-    iget v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 6
     .line 7
@@ -15904,14 +15871,14 @@
 
     .line 30
     .line 31
-    iget p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->V0:I
+    iget p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->Y0:I
 
     .line 32
     .line 33
     add-int/2addr p1, v1
 
     .line 34
-    iput p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->V0:I
+    iput p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->Y0:I
 
     .line 35
     .line 36
@@ -15927,24 +15894,24 @@
 
     .line 41
     .line 42
-    new-instance p1, Lfl4;
+    new-instance p1, Lxm4;
 
     .line 43
     .line 44
-    iget-object p2, p0, Lorg/telegram/ui/Components/FragmentContextView;->s:Lz5;
+    iget-object p2, p0, Lorg/telegram/ui/Components/FragmentContextView;->s:Ly5;
 
     .line 45
     .line 46
-    invoke-direct {p1, p2, p3}, Lfl4;-><init>(Lz5;Lorg/telegram/messenger/voip/GroupCallMessage;)V
+    invoke-direct {p1, p2, p3}, Lxm4;-><init>(Ly5;Lorg/telegram/messenger/voip/GroupCallMessage;)V
 
     .line 47
     .line 48
     .line 49
-    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->U0:Ly79;
+    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->X0:Le99;
 
     .line 50
     .line 51
-    invoke-virtual {p0, p1, v1}, Ly79;->h(Ljava/lang/Object;Z)V
+    invoke-virtual {p0, p1, v1}, Le99;->c(Ljava/lang/Object;Z)V
 
     .line 52
     .line 53
@@ -15957,7 +15924,7 @@
     .locals 2
 
     .line 1
-    iget v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->V0:I
+    iget v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->Y0:I
 
     .line 2
     .line 3
@@ -15971,7 +15938,7 @@
     sub-int/2addr v0, v1
 
     .line 7
-    iput v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->V0:I
+    iput v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->Y0:I
 
     .line 8
     .line 9
@@ -15979,14 +15946,14 @@
 
     .line 10
     .line 11
-    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->U0:Ly79;
+    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->X0:Le99;
 
     .line 12
     .line 13
     const/4 v0, 0x0
 
     .line 14
-    invoke-virtual {p0, v0, v1}, Ly79;->h(Ljava/lang/Object;Z)V
+    invoke-virtual {p0, v0, v1}, Le99;->c(Ljava/lang/Object;Z)V
 
     .line 15
     .line 16
@@ -16049,7 +16016,7 @@
 
     .line 9
     .line 10
-    iget v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 11
     .line 12
@@ -16120,16 +16087,16 @@
     .line 40
     .line 41
     :cond_1
-    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 42
     .line 43
-    const v0, 0x7f0fd0c7
+    const v0, 0x7f0fd032
 
     .line 44
     .line 45
     .line 46
-    invoke-static {v0, v5}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v5}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 47
     .line 48
@@ -16137,7 +16104,7 @@
     move-result-object v0
 
     .line 50
-    invoke-virtual {p0, v0, v6}, Lb30;->b(Ljava/lang/CharSequence;Z)V
+    invoke-virtual {p0, v0, v6}, La40;->b(Ljava/lang/CharSequence;Z)V
 
     .line 51
     .line 52
@@ -16158,7 +16125,7 @@
 
     .line 59
     .line 60
-    iget-object v1, v0, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lfa2;
+    iget-object v1, v0, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lga2;
 
     .line 61
     .line 62
@@ -16166,7 +16133,7 @@
 
     .line 63
     .line 64
-    iget-object v1, v1, Lfa2;->e:Ljava/util/ArrayList;
+    iget-object v1, v1, Lga2;->e:Ljava/util/ArrayList;
 
     .line 65
     .line 66
@@ -16182,16 +16149,16 @@
 
     .line 71
     .line 72
-    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 73
     .line 74
-    const v0, 0x7f0ff365
+    const v0, 0x7f0ff342
 
     .line 75
     .line 76
     .line 77
-    invoke-static {v0, v5}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v5}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 78
     .line 79
@@ -16199,7 +16166,7 @@
     move-result-object v0
 
     .line 81
-    invoke-virtual {p0, v0, v6}, Lb30;->b(Ljava/lang/CharSequence;Z)V
+    invoke-virtual {p0, v0, v6}, La40;->b(Ljava/lang/CharSequence;Z)V
 
     .line 82
     .line 83
@@ -16221,11 +16188,11 @@
 
     .line 91
     :goto_0
-    iget-object v4, v0, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lfa2;
+    iget-object v4, v0, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lga2;
 
     .line 92
     .line 93
-    iget-object v4, v4, Lfa2;->e:Ljava/util/ArrayList;
+    iget-object v4, v4, Lga2;->e:Ljava/util/ArrayList;
 
     .line 94
     .line 95
@@ -16263,11 +16230,11 @@
     .line 111
     .line 112
     :cond_4
-    iget-object v4, v0, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lfa2;
+    iget-object v4, v0, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lga2;
 
     .line 113
     .line 114
-    iget-object v4, v4, Lfa2;->e:Ljava/util/ArrayList;
+    iget-object v4, v4, Lga2;->e:Ljava/util/ArrayList;
 
     .line 115
     .line 116
@@ -16279,15 +16246,15 @@
     move-result-object v4
 
     .line 120
-    check-cast v4, Lorg/telegram/tgnet/TLRPC$GroupCallParticipant;
+    check-cast v4, Lupb;
 
     .line 121
     .line 122
-    iget-object v4, v4, Lorg/telegram/tgnet/TLRPC$GroupCallParticipant;->peer:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object v4, v4, Lupb;->peer:Lu6c;
 
     .line 123
     .line 124
-    invoke-static {v4}, Lib3;->n(Lorg/telegram/tgnet/TLRPC$Peer;)J
+    invoke-static {v4}, Luc3;->n(Lu6c;)J
 
     .line 125
     .line 126
@@ -16303,7 +16270,7 @@
     move-result v7
 
     .line 132
-    invoke-static {v7, v4, v5}, Lib3;->r(IJ)Ljava/lang/String;
+    invoke-static {v7, v4, v5}, Luc3;->r(IJ)Ljava/lang/String;
 
     .line 133
     .line 134
@@ -16324,11 +16291,11 @@
 
     .line 142
     :cond_5
-    iget-object v3, v0, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lfa2;
+    iget-object v3, v0, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lga2;
 
     .line 143
     .line 144
-    iget-object v3, v3, Lfa2;->e:Ljava/util/ArrayList;
+    iget-object v3, v3, Lga2;->e:Ljava/util/ArrayList;
 
     .line 145
     .line 146
@@ -16353,11 +16320,11 @@
     .line 155
     .line 156
     .line 157
-    iget-object v0, v0, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lfa2;
+    iget-object v0, v0, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lga2;
 
     .line 158
     .line 159
-    iget-object v0, v0, Lfa2;->e:Ljava/util/ArrayList;
+    iget-object v0, v0, Lga2;->e:Ljava/util/ArrayList;
 
     .line 160
     .line 161
@@ -16380,7 +16347,7 @@
 
     .line 169
     .line 170
-    invoke-static {v0, v3, v2}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v3, v2}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 171
     .line 172
@@ -16394,7 +16361,7 @@
     .line 176
     .line 177
     :cond_6
-    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 178
     .line 179
@@ -16406,7 +16373,7 @@
     move-result-object v0
 
     .line 183
-    invoke-virtual {p0, v0, v6}, Lb30;->b(Ljava/lang/CharSequence;Z)V
+    invoke-virtual {p0, v0, v6}, La40;->b(Ljava/lang/CharSequence;Z)V
 
     .line 184
     .line 185
@@ -16415,7 +16382,7 @@
 
     .line 187
     :cond_7
-    invoke-virtual {v0}, Lorg/telegram/messenger/voip/VoIPService;->getChat()Lorg/telegram/tgnet/TLRPC$Chat;
+    invoke-virtual {v0}, Lorg/telegram/messenger/voip/VoIPService;->getChat()Lkjb;
 
     .line 188
     .line 189
@@ -16423,7 +16390,7 @@
     move-result-object v1
 
     .line 191
-    iget-object v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->n:Lew1;
+    iget-object v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->n:Lgw1;
 
     .line 192
     .line 193
@@ -16431,15 +16398,15 @@
 
     .line 194
     .line 195
-    iget-object v1, v0, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lfa2;
+    iget-object v1, v0, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lga2;
 
     .line 196
     .line 197
-    iget-object v1, v1, Lfa2;->b:Lorg/telegram/tgnet/TLRPC$GroupCall;
+    iget-object v1, v1, Lga2;->b:Lrpb;
 
     .line 198
     .line 199
-    iget-object v1, v1, Lorg/telegram/tgnet/TLRPC$GroupCall;->title:Ljava/lang/String;
+    iget-object v1, v1, Lrpb;->title:Ljava/lang/String;
 
     .line 200
     .line 201
@@ -16455,23 +16422,23 @@
 
     .line 206
     .line 207
-    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 208
     .line 209
-    iget-object v0, v0, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lfa2;
+    iget-object v0, v0, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lga2;
 
     .line 210
     .line 211
-    iget-object v0, v0, Lfa2;->b:Lorg/telegram/tgnet/TLRPC$GroupCall;
+    iget-object v0, v0, Lga2;->b:Lrpb;
 
     .line 212
     .line 213
-    iget-object v0, v0, Lorg/telegram/tgnet/TLRPC$GroupCall;->title:Ljava/lang/String;
+    iget-object v0, v0, Lrpb;->title:Ljava/lang/String;
 
     .line 214
     .line 215
-    invoke-virtual {p0, v0, v6}, Lb30;->b(Ljava/lang/CharSequence;Z)V
+    invoke-virtual {p0, v0, v6}, La40;->b(Ljava/lang/CharSequence;Z)V
 
     .line 216
     .line 217
@@ -16484,7 +16451,7 @@
 
     .line 220
     .line 221
-    invoke-interface {v2}, Lew1;->e()Lorg/telegram/tgnet/TLRPC$Chat;
+    invoke-interface {v2}, Lgw1;->e()Lkjb;
 
     .line 222
     .line 223
@@ -16496,7 +16463,7 @@
 
     .line 226
     .line 227
-    invoke-interface {v2}, Lew1;->e()Lorg/telegram/tgnet/TLRPC$Chat;
+    invoke-interface {v2}, Lgw1;->e()Lkjb;
 
     .line 228
     .line 229
@@ -16504,11 +16471,11 @@
     move-result-object v1
 
     .line 231
-    iget-wide v3, v1, Lorg/telegram/tgnet/TLRPC$Chat;->id:J
+    iget-wide v3, v1, Lkjb;->id:J
 
     .line 232
     .line 233
-    invoke-virtual {v0}, Lorg/telegram/messenger/voip/VoIPService;->getChat()Lorg/telegram/tgnet/TLRPC$Chat;
+    invoke-virtual {v0}, Lorg/telegram/messenger/voip/VoIPService;->getChat()Lkjb;
 
     .line 234
     .line 235
@@ -16516,7 +16483,7 @@
     move-result-object v1
 
     .line 237
-    iget-wide v7, v1, Lorg/telegram/tgnet/TLRPC$Chat;->id:J
+    iget-wide v7, v1, Lkjb;->id:J
 
     .line 238
     .line 239
@@ -16528,7 +16495,7 @@
 
     .line 242
     .line 243
-    invoke-interface {v2}, Lew1;->e()Lorg/telegram/tgnet/TLRPC$Chat;
+    invoke-interface {v2}, Lgw1;->e()Lkjb;
 
     .line 244
     .line 245
@@ -16544,7 +16511,7 @@
     move-result v1
 
     .line 251
-    const v2, 0x7f0fd0ff
+    const v2, 0x7f0fd06a
 
     .line 252
     .line 253
@@ -16553,11 +16520,11 @@
 
     .line 255
     .line 256
-    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 257
     .line 258
-    invoke-static {v2, v5}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v5}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 259
     .line 260
@@ -16565,7 +16532,7 @@
     move-result-object v0
 
     .line 262
-    invoke-virtual {p0, v0, v6}, Lb30;->b(Ljava/lang/CharSequence;Z)V
+    invoke-virtual {p0, v0, v6}, La40;->b(Ljava/lang/CharSequence;Z)V
 
     .line 263
     .line 264
@@ -16574,7 +16541,7 @@
 
     .line 266
     :cond_9
-    invoke-static {v0}, Lha2;->W(Lorg/telegram/tgnet/TLRPC$Chat;)Z
+    invoke-static {v0}, Lia2;->W(Lkjb;)Z
 
     .line 267
     .line 268
@@ -16582,7 +16549,7 @@
     move-result v0
 
     .line 270
-    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 271
     .line 272
@@ -16590,7 +16557,7 @@
 
     .line 273
     .line 274
-    invoke-static {v2, v5}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v5}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 275
     .line 276
@@ -16598,7 +16565,7 @@
     move-result-object v0
 
     .line 278
-    invoke-virtual {p0, v0, v6}, Lb30;->b(Ljava/lang/CharSequence;Z)V
+    invoke-virtual {p0, v0, v6}, La40;->b(Ljava/lang/CharSequence;Z)V
 
     .line 279
     .line 280
@@ -16607,12 +16574,12 @@
 
     .line 282
     :cond_a
-    const v0, 0x7f0fd072
+    const v0, 0x7f0fcfdd
 
     .line 283
     .line 284
     .line 285
-    invoke-static {v0, v5}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v5}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 286
     .line 287
@@ -16620,7 +16587,7 @@
     move-result-object v0
 
     .line 289
-    invoke-virtual {p0, v0, v6}, Lb30;->b(Ljava/lang/CharSequence;Z)V
+    invoke-virtual {p0, v0, v6}, La40;->b(Ljava/lang/CharSequence;Z)V
 
     .line 290
     .line 291
@@ -16629,11 +16596,11 @@
 
     .line 293
     :cond_b
-    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 294
     .line 295
-    invoke-virtual {v0}, Lorg/telegram/messenger/voip/VoIPService;->getChat()Lorg/telegram/tgnet/TLRPC$Chat;
+    invoke-virtual {v0}, Lorg/telegram/messenger/voip/VoIPService;->getChat()Lkjb;
 
     .line 296
     .line 297
@@ -16641,11 +16608,11 @@
     move-result-object v0
 
     .line 299
-    iget-object v0, v0, Lorg/telegram/tgnet/TLRPC$Chat;->title:Ljava/lang/String;
+    iget-object v0, v0, Lkjb;->title:Ljava/lang/String;
 
     .line 300
     .line 301
-    invoke-virtual {p0, v0, v6}, Lb30;->b(Ljava/lang/CharSequence;Z)V
+    invoke-virtual {p0, v0, v6}, La40;->b(Ljava/lang/CharSequence;Z)V
 
     .line 302
     .line 303
@@ -16654,7 +16621,7 @@
 
     .line 305
     :cond_c
-    invoke-virtual {v0}, Lorg/telegram/messenger/voip/VoIPService;->getUser()Lorg/telegram/tgnet/TLRPC$User;
+    invoke-virtual {v0}, Lorg/telegram/messenger/voip/VoIPService;->getUser()Lioc;
 
     .line 306
     .line 307
@@ -16666,7 +16633,7 @@
 
     .line 310
     .line 311
-    invoke-virtual {v0}, Lorg/telegram/messenger/voip/VoIPService;->getUser()Lorg/telegram/tgnet/TLRPC$User;
+    invoke-virtual {v0}, Lorg/telegram/messenger/voip/VoIPService;->getUser()Lioc;
 
     .line 312
     .line 313
@@ -16678,7 +16645,7 @@
 
     .line 316
     .line 317
-    invoke-interface {v2}, Lew1;->i()Lorg/telegram/tgnet/TLRPC$User;
+    invoke-interface {v2}, Lgw1;->i()Lioc;
 
     .line 318
     .line 319
@@ -16690,7 +16657,7 @@
 
     .line 322
     .line 323
-    invoke-interface {v2}, Lew1;->i()Lorg/telegram/tgnet/TLRPC$User;
+    invoke-interface {v2}, Lgw1;->i()Lioc;
 
     .line 324
     .line 325
@@ -16698,11 +16665,11 @@
     move-result-object v1
 
     .line 327
-    iget-wide v1, v1, Lorg/telegram/tgnet/TLRPC$User;->id:J
+    iget-wide v1, v1, Lioc;->id:J
 
     .line 328
     .line 329
-    iget-wide v3, v0, Lorg/telegram/tgnet/TLRPC$User;->id:J
+    iget-wide v3, v0, Lioc;->id:J
 
     .line 330
     .line 331
@@ -16714,16 +16681,16 @@
 
     .line 334
     .line 335
-    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 336
     .line 337
-    const v0, 0x7f0fdbb6
+    const v0, 0x7f0fdb47
 
     .line 338
     .line 339
     .line 340
-    invoke-static {v0, v5}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v5}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 341
     .line 342
@@ -16731,7 +16698,7 @@
     move-result-object v0
 
     .line 344
-    invoke-virtual {p0, v0}, Lb30;->setText(Ljava/lang/CharSequence;)V
+    invoke-virtual {p0, v0}, La40;->setText(Ljava/lang/CharSequence;)V
 
     .line 345
     .line 346
@@ -16740,19 +16707,19 @@
 
     .line 348
     :cond_d
-    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 349
     .line 350
-    iget-object v1, v0, Lorg/telegram/tgnet/TLRPC$User;->first_name:Ljava/lang/String;
+    iget-object v1, v0, Lioc;->first_name:Ljava/lang/String;
 
     .line 351
     .line 352
-    iget-object v0, v0, Lorg/telegram/tgnet/TLRPC$User;->last_name:Ljava/lang/String;
+    iget-object v0, v0, Lioc;->last_name:Ljava/lang/String;
 
     .line 353
     .line 354
-    invoke-static {v6, v1, v0}, Lvs2;->m(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v6, v1, v0}, Lws2;->m(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 355
     .line 356
@@ -16760,7 +16727,7 @@
     move-result-object v0
 
     .line 358
-    invoke-virtual {p0, v0}, Lb30;->setText(Ljava/lang/CharSequence;)V
+    invoke-virtual {p0, v0}, La40;->setText(Ljava/lang/CharSequence;)V
 
     .line 359
     .line 360
@@ -16773,7 +16740,7 @@
     .locals 7
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->H:Lhla;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->K:Lwla;
 
     .line 2
     .line 3
@@ -16785,7 +16752,7 @@
 
     .line 6
     :cond_0
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 7
     .line 8
@@ -16793,11 +16760,11 @@
     move-result-object v0
 
     .line 10
-    iget-boolean v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
+    iget-boolean v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->c0:Z
 
     .line 11
     .line 12
-    invoke-virtual {v0, v1}, Lorg/telegram/messenger/MediaController;->A(Z)F
+    invoke-virtual {v0, v1}, Lorg/telegram/messenger/MediaController;->y(Z)F
 
     .line 13
     .line 14
@@ -16805,11 +16772,11 @@
     move-result v0
 
     .line 16
-    iget-object v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->H:Lhla;
+    iget-object v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->K:Lwla;
 
     .line 17
     .line 18
-    invoke-virtual {v1, p1, v0}, Lhla;->b(ZF)V
+    invoke-virtual {v1, p1, v0}, Lwla;->b(ZF)V
 
     .line 19
     .line 20
@@ -16819,19 +16786,19 @@
     .line 22
     .line 23
     .line 24
-    iget-boolean v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->A0:Z
+    iget-boolean v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->D0:Z
 
     .line 25
     .line 26
     const/4 v2, 0x0
 
     .line 27
-    iput-boolean v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->A0:Z
+    iput-boolean v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->D0:Z
 
     .line 28
     .line 29
     :goto_0
-    iget-object v3, p0, Lorg/telegram/ui/Components/FragmentContextView;->J:[Lp7;
+    iget-object v3, p0, Lorg/telegram/ui/Components/FragmentContextView;->M:[Ln7;
 
     .line 30
     .line 31
@@ -16842,7 +16809,7 @@
 
     .line 33
     .line 34
-    iget-object v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->q0:Lckb;
+    iget-object v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->t0:Ls7e;
 
     .line 35
     .line 36
@@ -16850,7 +16817,7 @@
 
     .line 37
     .line 38
-    sget-object v5, Lorg/telegram/ui/Components/FragmentContextView;->W0:[F
+    sget-object v5, Lorg/telegram/ui/Components/FragmentContextView;->Z0:[F
 
     .line 39
     .line 40
@@ -16887,11 +16854,11 @@
 
     .line 56
     .line 57
-    sget v5, Lgkb;->Fi:I
+    sget v5, Lw7e;->zi:I
 
     .line 58
     .line 59
-    invoke-static {v5, v4}, Lgkb;->w0(ILckb;)I
+    invoke-static {v5, v4}, Lw7e;->u0(ILs7e;)I
 
     .line 60
     .line 61
@@ -16899,7 +16866,7 @@
     move-result v6
 
     .line 63
-    invoke-static {v5, v4}, Lgkb;->w0(ILckb;)I
+    invoke-static {v5, v4}, Lw7e;->u0(ILs7e;)I
 
     .line 64
     .line 65
@@ -16907,7 +16874,7 @@
     move-result v4
 
     .line 67
-    invoke-virtual {v3, v6, v4}, Lp7;->a(II)V
+    invoke-virtual {v3, v6, v4}, Ln7;->a(II)V
 
     .line 68
     .line 69
@@ -16920,11 +16887,11 @@
 
     .line 72
     .line 73
-    sget v5, Lgkb;->E8:I
+    sget v5, Lw7e;->y8:I
 
     .line 74
     .line 75
-    invoke-static {v5, v4}, Lgkb;->w0(ILckb;)I
+    invoke-static {v5, v4}, Lw7e;->u0(ILs7e;)I
 
     .line 76
     .line 77
@@ -16932,7 +16899,7 @@
     move-result v6
 
     .line 79
-    invoke-static {v5, v4}, Lgkb;->w0(ILckb;)I
+    invoke-static {v5, v4}, Lw7e;->u0(ILs7e;)I
 
     .line 80
     .line 81
@@ -16940,7 +16907,7 @@
     move-result v4
 
     .line 83
-    invoke-virtual {v3, v6, v4}, Lp7;->a(II)V
+    invoke-virtual {v3, v6, v4}, Ln7;->a(II)V
 
     .line 84
     .line 85
@@ -16954,11 +16921,11 @@
 
     .line 89
     :cond_2
-    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->I:Lv7;
+    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->L:Lt7;
 
     .line 90
     .line 91
-    invoke-virtual {p0, p1, v0}, Lv7;->e(ZF)V
+    invoke-virtual {p0, p1, v0}, Lt7;->e(ZF)V
 
     .line 92
     .line 93
@@ -16978,7 +16945,7 @@
 
     .line 4
     .line 5
-    iget v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 6
     .line 7
@@ -16991,11 +16958,11 @@
     .line 10
     .line 11
     .line 12
-    iget v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 13
     .line 14
-    iget-object v3, v0, Lorg/telegram/ui/Components/FragmentContextView;->a:Lb81;
+    iget-object v3, v0, Lorg/telegram/ui/Components/FragmentContextView;->a:Lo81;
 
     .line 15
     .line 16
@@ -17020,7 +16987,7 @@
     .line 23
     .line 24
     :cond_0
-    invoke-static {}, Lgkb;->F0()Lorg/telegram/ui/Components/q;
+    invoke-static {}, Lw7e;->E0()Lorg/telegram/ui/Components/r;
 
     .line 25
     .line 26
@@ -17028,7 +16995,7 @@
     move-result-object v2
 
     .line 28
-    iget-object v8, v2, Lorg/telegram/ui/Components/q;->l:Ljava/util/ArrayList;
+    iget-object v8, v2, Lorg/telegram/ui/Components/r;->l:Ljava/util/ArrayList;
 
     .line 29
     .line 30
@@ -17049,24 +17016,24 @@
 
     .line 38
     .line 39
-    iget-object v8, v2, Lorg/telegram/ui/Components/q;->b:Lhl4;
+    iget-object v8, v2, Lorg/telegram/ui/Components/r;->b:Lzm4;
 
     .line 40
     .line 41
-    iput-object v8, v2, Lorg/telegram/ui/Components/q;->d:Lhl4;
+    iput-object v8, v2, Lorg/telegram/ui/Components/r;->d:Lzm4;
 
     .line 42
     .line 43
-    iput-object v5, v2, Lorg/telegram/ui/Components/q;->b:Lhl4;
+    iput-object v5, v2, Lorg/telegram/ui/Components/r;->b:Lzm4;
 
     .line 44
     .line 45
-    iput-object v5, v2, Lorg/telegram/ui/Components/q;->c:Lhl4;
+    iput-object v5, v2, Lorg/telegram/ui/Components/r;->c:Lzm4;
 
     .line 46
     .line 47
     :cond_1
-    iget-boolean v2, v3, Lb81;->u:Z
+    iget-boolean v2, v3, Lo81;->u:Z
 
     .line 48
     .line 49
@@ -17074,11 +17041,11 @@
 
     .line 50
     .line 51
-    iput-boolean v7, v3, Lb81;->u:Z
+    iput-boolean v7, v3, Lo81;->u:Z
 
     .line 52
     .line 53
-    invoke-static {}, Lte2;->c()Lte2;
+    invoke-static {}, Lwe2;->d()Lwe2;
 
     .line 54
     .line 55
@@ -17086,11 +17053,11 @@
     move-result-object v2
 
     .line 57
-    iget-object v8, v3, Lb81;->F:Lcs0;
+    iget-object v8, v3, Lo81;->F:Lmp0;
 
     .line 58
     .line 59
-    invoke-virtual {v2, v8}, Lte2;->f(Ljava/lang/Runnable;)V
+    invoke-virtual {v2, v8}, Lwe2;->g(Ljava/lang/Runnable;)V
 
     .line 60
     .line 61
@@ -17122,7 +17089,7 @@
     .line 74
     .line 75
     :cond_3
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->U0:Ly79;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->X0:Le99;
 
     .line 76
     .line 77
@@ -17130,17 +17097,17 @@
 
     .line 78
     .line 79
-    invoke-virtual {v2, v5, v6}, Ly79;->h(Ljava/lang/Object;Z)V
+    invoke-virtual {v2, v5, v6}, Le99;->c(Ljava/lang/Object;Z)V
 
     .line 80
     .line 81
     .line 82
     :cond_4
-    iput v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iput v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 83
     .line 84
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lbl4;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lfx9;
 
     .line 85
     .line 86
@@ -17171,12 +17138,12 @@
 
     .line 96
     .line 97
-    iput-boolean v7, v0, Lorg/telegram/ui/Components/FragmentContextView;->h0:Z
+    iput-boolean v7, v0, Lorg/telegram/ui/Components/FragmentContextView;->k0:Z
 
     .line 98
     .line 99
     :cond_6
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->b0:Lw90;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->e0:Lsa0;
 
     .line 100
     .line 101
@@ -17188,16 +17155,16 @@
 
     .line 104
     .line 105
-    iget v10, v0, Lorg/telegram/ui/Components/FragmentContextView;->U:I
+    iget v10, v0, Lorg/telegram/ui/Components/FragmentContextView;->a0:I
 
     .line 106
     .line 107
-    invoke-virtual {v2, v10}, Lw90;->setStyle(I)V
+    invoke-virtual {v2, v10}, Lsa0;->setStyle(I)V
 
     .line 108
     .line 109
     .line 110
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->b0:Lw90;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->e0:Lsa0;
 
     .line 111
     .line 112
@@ -17213,7 +17180,7 @@
     move-result v11
 
     .line 118
-    invoke-static {v10, v11, v9}, Lame;->e(III)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static {v10, v11, v9}, Lzch;->e(III)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 119
     .line 120
@@ -17227,7 +17194,7 @@
     .line 124
     .line 125
     :cond_7
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lbl4;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lfx9;
 
     .line 126
     .line 127
@@ -17263,7 +17230,7 @@
     const/4 v15, 0x0
 
     .line 141
-    invoke-static/range {v11 .. v17}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static/range {v11 .. v17}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 142
     .line 143
@@ -17276,7 +17243,7 @@
     .line 146
     .line 147
     .line 148
-    iget v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->S:F
+    iget v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->V:F
 
     .line 149
     .line 150
@@ -17302,7 +17269,7 @@
     int-to-float v11, v11
 
     .line 160
-    invoke-static {v11}, Lnl;->N(F)I
+    invoke-static {v11}, Lgm;->N(F)I
 
     .line 161
     .line 162
@@ -17332,7 +17299,7 @@
     int-to-float v2, v2
 
     .line 174
-    invoke-static {v2}, Lnl;->N(F)I
+    invoke-static {v2}, Lgm;->N(F)I
 
     .line 175
     .line 176
@@ -17363,7 +17330,7 @@
     const/4 v13, 0x2
 
     .line 188
-    iget-object v14, v0, Lorg/telegram/ui/Components/FragmentContextView;->q0:Lckb;
+    iget-object v14, v0, Lorg/telegram/ui/Components/FragmentContextView;->t0:Ls7e;
 
     .line 189
     .line 190
@@ -17379,7 +17346,7 @@
 
     .line 195
     .line 196
-    invoke-static {v7}, Lgkb;->M0(Z)Ltc0;
+    invoke-static {v7}, Lw7e;->L0(Z)Luk9;
 
     .line 197
     .line 198
@@ -17392,7 +17359,7 @@
     .line 201
     .line 202
     .line 203
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lbl4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lfx9;
 
     .line 204
     .line 205
@@ -17404,11 +17371,11 @@
 
     .line 208
     .line 209
-    sget v4, Lgkb;->cl:I
+    sget v4, Lw7e;->Wk:I
 
     .line 210
     .line 211
-    invoke-static {v4, v14}, Lgkb;->w0(ILckb;)I
+    invoke-static {v4, v14}, Lw7e;->u0(ILs7e;)I
 
     .line 212
     .line 213
@@ -17416,11 +17383,11 @@
     move-result v4
 
     .line 215
-    sget v8, Lgkb;->dl:I
+    sget v8, Lw7e;->Xk:I
 
     .line 216
     .line 217
-    invoke-static {v8, v14}, Lgkb;->w0(ILckb;)I
+    invoke-static {v8, v14}, Lw7e;->u0(ILs7e;)I
 
     .line 218
     .line 219
@@ -17446,7 +17413,7 @@
     .line 229
     .line 230
     .line 231
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lbl4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lfx9;
 
     .line 232
     .line 233
@@ -17455,7 +17422,7 @@
     .line 234
     .line 235
     .line 236
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lcl4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lum4;
 
     .line 237
     .line 238
@@ -17464,16 +17431,16 @@
     .line 239
     .line 240
     .line 241
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->M:Ldu0;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->P:Ltu0;
 
     .line 242
     .line 243
-    invoke-virtual {v1, v15}, Ldu0;->setVisibility(I)V
+    invoke-virtual {v1, v15}, Ltu0;->setVisibility(I)V
 
     .line 244
     .line 245
     .line 246
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->F:Landroid/widget/ImageView;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->I:Landroid/widget/ImageView;
 
     .line 247
     .line 248
@@ -17491,7 +17458,7 @@
     .line 254
     .line 255
     .line 256
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lel4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lwm4;
 
     .line 257
     .line 258
@@ -17500,7 +17467,7 @@
     .line 259
     .line 260
     .line 261
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lkz8;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lx09;
 
     .line 262
     .line 263
@@ -17509,16 +17476,16 @@
     .line 264
     .line 265
     .line 266
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lkz8;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lx09;
 
     .line 267
     .line 268
-    invoke-virtual {v1}, Lkz8;->i()V
+    invoke-virtual {v1}, Lx09;->i()V
 
     .line 269
     .line 270
     .line 271
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->b0:Lw90;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->e0:Lsa0;
 
     .line 272
     .line 273
@@ -17527,11 +17494,11 @@
     .line 274
     .line 275
     .line 276
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 277
     .line 278
-    sget v2, Lgkb;->A7:I
+    sget v2, Lw7e;->u7:I
 
     .line 279
     .line 280
@@ -17549,7 +17516,7 @@
     .line 286
     .line 287
     :goto_1
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 288
     .line 289
@@ -17561,7 +17528,7 @@
 
     .line 292
     .line 293
-    invoke-virtual {v1}, Lb30;->getTextView()Landroid/widget/TextView;
+    invoke-virtual {v1}, La40;->getTextView()Landroid/widget/TextView;
 
     .line 294
     .line 295
@@ -17573,7 +17540,7 @@
 
     .line 298
     :cond_9
-    invoke-virtual {v1}, Lb30;->getNextTextView()Landroid/widget/TextView;
+    invoke-virtual {v1}, La40;->getNextTextView()Landroid/widget/TextView;
 
     .line 299
     .line 300
@@ -17591,16 +17558,16 @@
     .line 305
     .line 306
     .line 307
-    sget v2, Lgkb;->A7:I
+    sget v2, Lw7e;->u7:I
 
     .line 308
     .line 309
-    invoke-static {v1, v2, v14}, Lelb;->W(Landroid/widget/TextView;ILckb;)V
+    invoke-static {v1, v2, v14}, Lz8e;->W(Landroid/widget/TextView;ILs7e;)V
 
     .line 310
     .line 311
     .line 312
-    invoke-static {}, Lnl;->o()Landroid/graphics/Typeface;
+    invoke-static {}, Lgm;->o()Landroid/graphics/Typeface;
 
     .line 313
     .line 314
@@ -17654,7 +17621,7 @@
 
     .line 337
     .line 338
-    invoke-static/range {v15 .. v21}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static/range {v15 .. v21}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 339
     .line 340
@@ -17687,7 +17654,7 @@
 
     .line 353
     .line 354
-    invoke-static {v7}, Lgkb;->M0(Z)Ltc0;
+    invoke-static {v7}, Lw7e;->L0(Z)Luk9;
 
     .line 355
     .line 356
@@ -17700,7 +17667,7 @@
     .line 359
     .line 360
     .line 361
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lbl4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lfx9;
 
     .line 362
     .line 363
@@ -17709,11 +17676,11 @@
     .line 364
     .line 365
     .line 366
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lbl4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lfx9;
 
     .line 367
     .line 368
-    sget v2, Lgkb;->v7:I
+    sget v2, Lw7e;->p7:I
 
     .line 369
     .line 370
@@ -17734,7 +17701,7 @@
 
     .line 378
     :goto_3
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 379
     .line 380
@@ -17746,7 +17713,7 @@
 
     .line 383
     .line 384
-    invoke-virtual {v2}, Lb30;->getTextView()Landroid/widget/TextView;
+    invoke-virtual {v2}, La40;->getTextView()Landroid/widget/TextView;
 
     .line 385
     .line 386
@@ -17758,7 +17725,7 @@
 
     .line 389
     :cond_d
-    invoke-virtual {v2}, Lb30;->getNextTextView()Landroid/widget/TextView;
+    invoke-virtual {v2}, La40;->getNextTextView()Landroid/widget/TextView;
 
     .line 390
     .line 391
@@ -17776,11 +17743,11 @@
     .line 396
     .line 397
     .line 398
-    sget v3, Lgkb;->u7:I
+    sget v3, Lw7e;->o7:I
 
     .line 399
     .line 400
-    invoke-static {v2, v3, v14}, Lelb;->W(Landroid/widget/TextView;ILckb;)V
+    invoke-static {v2, v3, v14}, Lz8e;->W(Landroid/widget/TextView;ILs7e;)V
 
     .line 401
     .line 402
@@ -17808,7 +17775,7 @@
 
     .line 414
     :cond_f
-    sget v1, Lgkb;->u7:I
+    sget v1, Lw7e;->o7:I
 
     .line 415
     .line 416
@@ -17825,7 +17792,7 @@
     .line 421
     .line 422
     .line 423
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lcl4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lum4;
 
     .line 424
     .line 425
@@ -17834,16 +17801,16 @@
     .line 426
     .line 427
     .line 428
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->M:Ldu0;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->P:Ltu0;
 
     .line 429
     .line 430
-    invoke-virtual {v1, v15}, Ldu0;->setVisibility(I)V
+    invoke-virtual {v1, v15}, Ltu0;->setVisibility(I)V
 
     .line 431
     .line 432
     .line 433
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->F:Landroid/widget/ImageView;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->I:Landroid/widget/ImageView;
 
     .line 434
     .line 435
@@ -17861,7 +17828,7 @@
     .line 441
     .line 442
     .line 443
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lel4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lwm4;
 
     .line 444
     .line 445
@@ -17870,7 +17837,7 @@
     .line 446
     .line 447
     .line 448
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->b0:Lw90;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->e0:Lsa0;
 
     .line 449
     .line 450
@@ -17879,7 +17846,7 @@
     .line 451
     .line 452
     .line 453
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lkz8;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lx09;
 
     .line 454
     .line 455
@@ -17888,20 +17855,20 @@
     .line 456
     .line 457
     .line 458
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lkz8;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lx09;
 
     .line 459
     .line 460
-    invoke-virtual {v1}, Lkz8;->d()V
+    invoke-virtual {v1}, Lx09;->d()V
 
     .line 461
     .line 462
     .line 463
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->F:Landroid/widget/ImageView;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->I:Landroid/widget/ImageView;
 
     .line 464
     .line 465
-    invoke-static {v10, v5}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v10, v5}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 466
     .line 467
@@ -17914,7 +17881,7 @@
     .line 470
     .line 471
     .line 472
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 473
     .line 474
@@ -17927,7 +17894,7 @@
     .line 477
     .line 478
     .line 479
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 480
     .line 481
@@ -17937,7 +17904,7 @@
     .line 483
     .line 484
     :cond_10
-    iget-object v0, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v0, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 485
     .line 486
@@ -17966,7 +17933,7 @@
     const/4 v5, 0x0
 
     .line 497
-    invoke-static/range {v1 .. v7}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static/range {v1 .. v7}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 498
     .line 499
@@ -17999,7 +17966,7 @@
 
     .line 512
     .line 513
-    invoke-static {v7}, Lgkb;->M0(Z)Ltc0;
+    invoke-static {v7}, Lw7e;->L0(Z)Luk9;
 
     .line 514
     .line 515
@@ -18012,7 +17979,7 @@
     .line 518
     .line 519
     .line 520
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lbl4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lfx9;
 
     .line 521
     .line 522
@@ -18021,11 +17988,11 @@
     .line 523
     .line 524
     .line 525
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lbl4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lfx9;
 
     .line 526
     .line 527
-    sget v2, Lgkb;->v7:I
+    sget v2, Lw7e;->p7:I
 
     .line 528
     .line 529
@@ -18042,7 +18009,7 @@
     .line 534
     .line 535
     .line 536
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lel4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lwm4;
 
     .line 537
     .line 538
@@ -18051,7 +18018,7 @@
     .line 539
     .line 540
     .line 541
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lcl4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lum4;
 
     .line 542
     .line 543
@@ -18064,7 +18031,7 @@
 
     .line 547
     :goto_5
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 548
     .line 549
@@ -18076,7 +18043,7 @@
 
     .line 552
     .line 553
-    invoke-virtual {v2}, Lb30;->getTextView()Landroid/widget/TextView;
+    invoke-virtual {v2}, La40;->getTextView()Landroid/widget/TextView;
 
     .line 554
     .line 555
@@ -18088,7 +18055,7 @@
 
     .line 558
     :cond_12
-    invoke-virtual {v2}, Lb30;->getNextTextView()Landroid/widget/TextView;
+    invoke-virtual {v2}, La40;->getNextTextView()Landroid/widget/TextView;
 
     .line 559
     .line 560
@@ -18106,16 +18073,16 @@
     .line 565
     .line 566
     .line 567
-    sget v3, Lgkb;->t7:I
+    sget v3, Lw7e;->n7:I
 
     .line 568
     .line 569
-    invoke-static {v2, v3, v14}, Lelb;->W(Landroid/widget/TextView;ILckb;)V
+    invoke-static {v2, v3, v14}, Lz8e;->W(Landroid/widget/TextView;ILs7e;)V
 
     .line 570
     .line 571
     .line 572
-    invoke-static {}, Lnl;->o()Landroid/graphics/Typeface;
+    invoke-static {}, Lgm;->o()Landroid/graphics/Typeface;
 
     .line 573
     .line 574
@@ -18142,7 +18109,7 @@
 
     .line 585
     :cond_14
-    sget v1, Lgkb;->t7:I
+    sget v1, Lw7e;->n7:I
 
     .line 586
     .line 587
@@ -18159,11 +18126,11 @@
     .line 592
     .line 593
     .line 594
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 595
     .line 596
-    iget v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->N:I
+    iget v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->Q:I
 
     .line 597
     .line 598
@@ -18172,7 +18139,7 @@
     .line 599
     .line 600
     .line 601
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lkz8;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lx09;
 
     .line 602
     .line 603
@@ -18181,16 +18148,16 @@
     .line 604
     .line 605
     .line 606
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lkz8;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lx09;
 
     .line 607
     .line 608
-    invoke-virtual {v1}, Lkz8;->i()V
+    invoke-virtual {v1}, Lx09;->i()V
 
     .line 609
     .line 610
     .line 611
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->n:Lew1;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->n:Lgw1;
 
     .line 612
     .line 613
@@ -18198,7 +18165,7 @@
 
     .line 614
     .line 615
-    invoke-interface {v1}, Lew1;->getGroupCall()Lfa2;
+    invoke-interface {v1}, Lgw1;->getGroupCall()Lga2;
 
     .line 616
     .line 617
@@ -18210,7 +18177,7 @@
 
     .line 620
     .line 621
-    invoke-interface {v1}, Lew1;->getGroupCall()Lfa2;
+    invoke-interface {v1}, Lgw1;->getGroupCall()Lga2;
 
     .line 622
     .line 623
@@ -18218,7 +18185,7 @@
     move-result-object v2
 
     .line 625
-    iget-object v2, v2, Lfa2;->b:Lorg/telegram/tgnet/TLRPC$GroupCall;
+    iget-object v2, v2, Lga2;->b:Lrpb;
 
     .line 626
     .line 627
@@ -18226,7 +18193,7 @@
 
     .line 628
     .line 629
-    invoke-interface {v1}, Lew1;->getGroupCall()Lfa2;
+    invoke-interface {v1}, Lgw1;->getGroupCall()Lga2;
 
     .line 630
     .line 631
@@ -18234,11 +18201,11 @@
     move-result-object v1
 
     .line 633
-    iget-object v1, v1, Lfa2;->b:Lorg/telegram/tgnet/TLRPC$GroupCall;
+    iget-object v1, v1, Lga2;->b:Lrpb;
 
     .line 634
     .line 635
-    iget-boolean v1, v1, Lorg/telegram/tgnet/TLRPC$GroupCall;->rtmp_stream:Z
+    iget-boolean v1, v1, Lrpb;->rtmp_stream:Z
 
     .line 636
     .line 637
@@ -18251,7 +18218,7 @@
 
     .line 640
     :cond_16
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->b0:Lw90;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->e0:Lsa0;
 
     .line 641
     .line 642
@@ -18275,7 +18242,7 @@
     .line 648
     .line 649
     .line 650
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->b0:Lw90;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->e0:Lsa0;
 
     .line 651
     .line 652
@@ -18300,7 +18267,7 @@
 
     .line 662
     :cond_18
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 663
     .line 664
@@ -18308,7 +18275,7 @@
 
     .line 665
     .line 666
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 667
     .line 668
@@ -18327,11 +18294,11 @@
     .line 673
     .line 674
     .line 675
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lcl4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lum4;
 
     .line 676
     .line 677
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 678
     .line 679
@@ -18351,7 +18318,7 @@
     .line 685
     .line 686
     :goto_8
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->F:Landroid/widget/ImageView;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->I:Landroid/widget/ImageView;
 
     .line 687
     .line 688
@@ -18369,7 +18336,7 @@
     .line 694
     .line 695
     .line 696
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 697
     .line 698
@@ -18382,7 +18349,7 @@
     .line 701
     .line 702
     .line 703
-    iget-object v0, v0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v0, v0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 704
     .line 705
@@ -18426,7 +18393,7 @@
     move-result v2
 
     .line 725
-    iget-object v8, v0, Lorg/telegram/ui/Components/FragmentContextView;->b0:Lw90;
+    iget-object v8, v0, Lorg/telegram/ui/Components/FragmentContextView;->e0:Lsa0;
 
     .line 726
     .line 727
@@ -18480,7 +18447,7 @@
     .line 749
     .line 750
     :cond_1c
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->b0:Lw90;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->e0:Lsa0;
 
     .line 751
     .line 752
@@ -18505,7 +18472,7 @@
 
     .line 762
     :cond_1d
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 763
     .line 764
@@ -18517,7 +18484,7 @@
     .line 766
     .line 767
     .line 768
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lcl4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lum4;
 
     .line 769
     .line 770
@@ -18527,7 +18494,7 @@
     .line 772
     .line 773
     :goto_a
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lel4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lwm4;
 
     .line 774
     .line 775
@@ -18594,11 +18561,11 @@
 
     .line 802
     :goto_c
-    iput-boolean v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->P:Z
+    iput-boolean v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->S:Z
 
     .line 803
     .line 804
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->E:Lhz8;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->H:Lu09;
 
     .line 805
     .line 806
@@ -18619,28 +18586,28 @@
     .line 812
     .line 813
     :goto_d
-    invoke-virtual {v2, v1}, Lhz8;->L(I)Z
+    invoke-virtual {v2, v1}, Lu09;->L(I)Z
 
     .line 814
     .line 815
     .line 816
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->E:Lhz8;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->H:Lu09;
 
     .line 817
     .line 818
-    iget v2, v1, Lhz8;->f:I
+    iget v2, v1, Lu09;->f:I
 
     .line 819
     .line 820
     sub-int/2addr v2, v6
 
     .line 821
-    invoke-virtual {v1, v2, v7, v6}, Lhz8;->J(IZZ)V
+    invoke-virtual {v1, v2, v7, v6}, Lu09;->J(IZZ)V
 
     .line 822
     .line 823
     .line 824
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lel4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lwm4;
 
     .line 825
     .line 826
@@ -18649,7 +18616,7 @@
     .line 827
     .line 828
     .line 829
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lbl4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lfx9;
 
     .line 830
     .line 831
@@ -18658,7 +18625,7 @@
     .line 832
     .line 833
     .line 834
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lbl4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lfx9;
 
     .line 835
     .line 836
@@ -18667,7 +18634,7 @@
     .line 837
     .line 838
     .line 839
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lkz8;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lx09;
 
     .line 840
     .line 841
@@ -18676,16 +18643,16 @@
     .line 842
     .line 843
     .line 844
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lkz8;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lx09;
 
     .line 845
     .line 846
-    invoke-virtual {v1}, Lkz8;->i()V
+    invoke-virtual {v1}, Lx09;->i()V
 
     .line 847
     .line 848
     .line 849
-    invoke-static {}, Lgkb;->F0()Lorg/telegram/ui/Components/q;
+    invoke-static {}, Lw7e;->E0()Lorg/telegram/ui/Components/r;
 
     .line 850
     .line 851
@@ -18693,7 +18660,7 @@
     move-result-object v1
 
     .line 853
-    iget-object v1, v1, Lorg/telegram/ui/Components/q;->l:Ljava/util/ArrayList;
+    iget-object v1, v1, Lorg/telegram/ui/Components/r;->l:Ljava/util/ArrayList;
 
     .line 854
     .line 855
@@ -18715,7 +18682,7 @@
     .line 863
     .line 864
     :cond_21
-    iget-boolean v1, v3, Lb81;->u:Z
+    iget-boolean v1, v3, Lo81;->u:Z
 
     .line 865
     .line 866
@@ -18723,7 +18690,7 @@
 
     .line 867
     .line 868
-    iput-boolean v6, v3, Lb81;->u:Z
+    iput-boolean v6, v3, Lo81;->u:Z
 
     .line 869
     .line 870
@@ -18735,11 +18702,11 @@
     move-result-wide v1
 
     .line 874
-    iput-wide v1, v3, Lb81;->t:J
+    iput-wide v1, v3, Lo81;->t:J
 
     .line 875
     .line 876
-    invoke-static {}, Lte2;->c()Lte2;
+    invoke-static {}, Lwe2;->d()Lwe2;
 
     .line 877
     .line 878
@@ -18747,7 +18714,7 @@
     move-result-object v1
 
     .line 880
-    iget-object v2, v3, Lb81;->F:Lcs0;
+    iget-object v2, v3, Lo81;->F:Lmp0;
 
     .line 881
     .line 882
@@ -18755,7 +18722,7 @@
 
     .line 883
     .line 884
-    invoke-virtual {v1, v3, v2}, Lte2;->a(ILjava/lang/Runnable;)V
+    invoke-virtual {v1, v3, v2}, Lwe2;->a(ILjava/lang/Runnable;)V
 
     .line 885
     .line 886
@@ -18770,7 +18737,7 @@
 
     .line 891
     :goto_e
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 892
     .line 893
@@ -18782,7 +18749,7 @@
 
     .line 896
     .line 897
-    invoke-virtual {v2}, Lb30;->getTextView()Landroid/widget/TextView;
+    invoke-virtual {v2}, La40;->getTextView()Landroid/widget/TextView;
 
     .line 898
     .line 899
@@ -18794,7 +18761,7 @@
 
     .line 902
     :cond_23
-    invoke-virtual {v2}, Lb30;->getNextTextView()Landroid/widget/TextView;
+    invoke-virtual {v2}, La40;->getNextTextView()Landroid/widget/TextView;
 
     .line 903
     .line 904
@@ -18812,16 +18779,16 @@
     .line 909
     .line 910
     .line 911
-    sget v3, Lgkb;->A7:I
+    sget v3, Lw7e;->u7:I
 
     .line 912
     .line 913
-    invoke-static {v2, v3, v14}, Lelb;->W(Landroid/widget/TextView;ILckb;)V
+    invoke-static {v2, v3, v14}, Lz8e;->W(Landroid/widget/TextView;ILs7e;)V
 
     .line 914
     .line 915
     .line 916
-    invoke-static {}, Lnl;->o()Landroid/graphics/Typeface;
+    invoke-static {}, Lgm;->o()Landroid/graphics/Typeface;
 
     .line 917
     .line 918
@@ -18852,7 +18819,7 @@
 
     .line 931
     :cond_25
-    sget v1, Lgkb;->A7:I
+    sget v1, Lw7e;->u7:I
 
     .line 932
     .line 933
@@ -18869,7 +18836,7 @@
     .line 938
     .line 939
     .line 940
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->F:Landroid/widget/ImageView;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->I:Landroid/widget/ImageView;
 
     .line 941
     .line 942
@@ -18887,7 +18854,7 @@
     .line 948
     .line 949
     .line 950
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lcl4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lum4;
 
     .line 951
     .line 952
@@ -18896,16 +18863,16 @@
     .line 953
     .line 954
     .line 955
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->M:Ldu0;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->P:Ltu0;
 
     .line 956
     .line 957
-    invoke-virtual {v1, v15}, Ldu0;->setVisibility(I)V
+    invoke-virtual {v1, v15}, Ltu0;->setVisibility(I)V
 
     .line 958
     .line 959
     .line 960
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 961
     .line 962
@@ -18932,7 +18899,7 @@
     const/4 v12, 0x0
 
     .line 971
-    invoke-static/range {v8 .. v14}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static/range {v8 .. v14}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 972
     .line 973
@@ -18945,7 +18912,7 @@
     .line 976
     .line 977
     .line 978
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 979
     .line 980
@@ -18953,7 +18920,7 @@
 
     .line 981
     .line 982
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 983
     .line 984
@@ -18961,7 +18928,7 @@
     move-result v3
 
     .line 986
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 987
     .line 988
@@ -18969,7 +18936,7 @@
     move-result v2
 
     .line 990
-    iget v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->N:I
+    iget v4, v0, Lorg/telegram/ui/Components/FragmentContextView;->Q:I
 
     .line 991
     .line 992
@@ -18981,7 +18948,7 @@
     .line 994
     .line 995
     .line 996
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 997
     .line 998
@@ -18994,7 +18961,7 @@
     .line 1001
     .line 1002
     .line 1003
-    iget-object v0, v0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v0, v0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 1004
     .line 1005
@@ -19012,7 +18979,7 @@
 
     .line 1010
     .line 1011
-    invoke-static {v7}, Lgkb;->M0(Z)Ltc0;
+    invoke-static {v7}, Lw7e;->L0(Z)Luk9;
 
     .line 1012
     .line 1013
@@ -19025,7 +18992,7 @@
     .line 1016
     .line 1017
     .line 1018
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lbl4;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lfx9;
 
     .line 1019
     .line 1020
@@ -19034,11 +19001,11 @@
     .line 1021
     .line 1022
     .line 1023
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lbl4;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lfx9;
 
     .line 1024
     .line 1025
-    sget v3, Lgkb;->v7:I
+    sget v3, Lw7e;->p7:I
 
     .line 1026
     .line 1027
@@ -19055,7 +19022,7 @@
     .line 1032
     .line 1033
     .line 1034
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lcl4;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lum4;
 
     .line 1035
     .line 1036
@@ -19064,16 +19031,16 @@
     .line 1037
     .line 1038
     .line 1039
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->M:Ldu0;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->P:Ltu0;
 
     .line 1040
     .line 1041
-    invoke-virtual {v2, v15}, Ldu0;->setVisibility(I)V
+    invoke-virtual {v2, v15}, Ltu0;->setVisibility(I)V
 
     .line 1042
     .line 1043
     .line 1044
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->F:Landroid/widget/ImageView;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->I:Landroid/widget/ImageView;
 
     .line 1045
     .line 1046
@@ -19091,7 +19058,7 @@
     .line 1052
     .line 1053
     .line 1054
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lel4;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->y:Lwm4;
 
     .line 1055
     .line 1056
@@ -19100,7 +19067,7 @@
     .line 1057
     .line 1058
     .line 1059
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lkz8;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lx09;
 
     .line 1060
     .line 1061
@@ -19109,16 +19076,16 @@
     .line 1062
     .line 1063
     .line 1064
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lkz8;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lx09;
 
     .line 1065
     .line 1066
-    invoke-virtual {v2}, Lkz8;->i()V
+    invoke-virtual {v2}, Lx09;->i()V
 
     .line 1067
     .line 1068
     .line 1069
-    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->b0:Lw90;
+    iget-object v2, v0, Lorg/telegram/ui/Components/FragmentContextView;->e0:Lsa0;
 
     .line 1070
     .line 1071
@@ -19131,7 +19098,7 @@
 
     .line 1075
     :goto_10
-    iget-object v3, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v3, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 1076
     .line 1077
@@ -19143,7 +19110,7 @@
 
     .line 1080
     .line 1081
-    invoke-virtual {v3}, Lb30;->getTextView()Landroid/widget/TextView;
+    invoke-virtual {v3}, La40;->getTextView()Landroid/widget/TextView;
 
     .line 1082
     .line 1083
@@ -19155,7 +19122,7 @@
 
     .line 1086
     :cond_28
-    invoke-virtual {v3}, Lb30;->getNextTextView()Landroid/widget/TextView;
+    invoke-virtual {v3}, La40;->getNextTextView()Landroid/widget/TextView;
 
     .line 1087
     .line 1088
@@ -19173,11 +19140,11 @@
     .line 1093
     .line 1094
     .line 1095
-    sget v4, Lgkb;->u7:I
+    sget v4, Lw7e;->o7:I
 
     .line 1096
     .line 1097
-    invoke-static {v3, v4, v14}, Lelb;->W(Landroid/widget/TextView;ILckb;)V
+    invoke-static {v3, v4, v14}, Lz8e;->W(Landroid/widget/TextView;ILs7e;)V
 
     .line 1098
     .line 1099
@@ -19205,7 +19172,7 @@
 
     .line 1111
     :cond_2a
-    sget v2, Lgkb;->u7:I
+    sget v2, Lw7e;->o7:I
 
     .line 1112
     .line 1113
@@ -19261,7 +19228,7 @@
 
     .line 1138
     .line 1139
-    invoke-static/range {v16 .. v22}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static/range {v16 .. v22}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 1140
     .line 1141
@@ -19274,7 +19241,7 @@
     .line 1144
     .line 1145
     .line 1146
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 1147
     .line 1148
@@ -19303,7 +19270,7 @@
     const/4 v6, 0x0
 
     .line 1159
-    invoke-static/range {v2 .. v8}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static/range {v2 .. v8}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 1160
     .line 1161
@@ -19316,7 +19283,7 @@
     .line 1164
     .line 1165
     .line 1166
-    iget-object v0, v0, Lorg/telegram/ui/Components/FragmentContextView;->F:Landroid/widget/ImageView;
+    iget-object v0, v0, Lorg/telegram/ui/Components/FragmentContextView;->I:Landroid/widget/ImageView;
 
     .line 1167
     .line 1168
@@ -19361,7 +19328,7 @@
 
     .line 1187
     .line 1188
-    invoke-static/range {v16 .. v22}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static/range {v16 .. v22}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 1189
     .line 1190
@@ -19374,7 +19341,7 @@
     .line 1193
     .line 1194
     .line 1195
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 1196
     .line 1197
@@ -19404,7 +19371,7 @@
     const/4 v15, 0x0
 
     .line 1209
-    invoke-static/range {v11 .. v17}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static/range {v11 .. v17}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 1210
     .line 1211
@@ -19422,7 +19389,7 @@
     .line 1217
     .line 1218
     .line 1219
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 1220
     .line 1221
@@ -19435,7 +19402,7 @@
     .line 1224
     .line 1225
     .line 1226
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 1227
     .line 1228
@@ -19453,11 +19420,11 @@
     .line 1234
     .line 1235
     :cond_2c
-    iget-object v0, v0, Lorg/telegram/ui/Components/FragmentContextView;->F:Landroid/widget/ImageView;
+    iget-object v0, v0, Lorg/telegram/ui/Components/FragmentContextView;->I:Landroid/widget/ImageView;
 
     .line 1236
     .line 1237
-    invoke-static {v10, v5}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v10, v5}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 1238
     .line 1239
@@ -19499,7 +19466,7 @@
     const/4 v10, 0x0
 
     .line 1256
-    invoke-static/range {v6 .. v12}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static/range {v6 .. v12}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 1257
     .line 1258
@@ -19512,7 +19479,7 @@
     .line 1261
     .line 1262
     .line 1263
-    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v1, v0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 1264
     .line 1265
@@ -19527,7 +19494,7 @@
 
     .line 1269
     .line 1270
-    invoke-static/range {v6 .. v12}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static/range {v6 .. v12}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 1271
     .line 1272
@@ -19540,7 +19507,7 @@
     .line 1275
     .line 1276
     .line 1277
-    iget-object v0, v0, Lorg/telegram/ui/Components/FragmentContextView;->F:Landroid/widget/ImageView;
+    iget-object v0, v0, Lorg/telegram/ui/Components/FragmentContextView;->I:Landroid/widget/ImageView;
 
     .line 1278
     .line 1279
@@ -19549,7 +19516,7 @@
     .line 1280
     .line 1281
     .line 1282
-    invoke-static {v1, v5}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v5}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 1283
     .line 1284
@@ -19565,11 +19532,11 @@
     return-void
 .end method
 
-.method public setDelegate(Lgl4;)V
+.method public setDelegate(Lym4;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->p0:Lgl4;
+    iput-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->s0:Lym4;
 
     .line 2
     .line 3
@@ -19580,7 +19547,7 @@
     .locals 0
 
     .line 1
-    iput-boolean p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->R0:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->U0:Z
 
     .line 2
     .line 3
@@ -19591,7 +19558,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lbl4;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->r:Lfx9;
 
     .line 2
     .line 3
@@ -19599,7 +19566,7 @@
 
     .line 4
     .line 5
-    iput p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->T0:F
+    iput p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->W0:F
 
     .line 6
     .line 7
@@ -19621,7 +19588,7 @@
     .line 14
     .line 15
     :cond_1
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lkz8;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->x:Lx09;
 
     .line 16
     .line 17
@@ -19635,7 +19602,7 @@
     .line 21
     .line 22
     :cond_2
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 23
     .line 24
@@ -19649,7 +19616,7 @@
     .line 28
     .line 29
     :cond_3
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lcl4;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lum4;
 
     .line 30
     .line 31
@@ -19663,7 +19630,7 @@
     .line 35
     .line 36
     :cond_4
-    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->b0:Lw90;
+    iget-object p0, p0, Lorg/telegram/ui/Components/FragmentContextView;->e0:Lsa0;
 
     .line 37
     .line 38
@@ -19684,7 +19651,7 @@
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->C0:Landroid/view/ViewGroup;
+    iput-object p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->F0:Landroid/view/ViewGroup;
 
     .line 2
     .line 3
@@ -19695,7 +19662,7 @@
     .locals 0
 
     .line 1
-    iput-boolean p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->a0:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->d0:Z
 
     .line 2
     .line 3
@@ -19706,7 +19673,7 @@
     .locals 0
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->S:F
+    iput p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->V:F
 
     .line 2
     .line 3
@@ -19722,7 +19689,7 @@
     .line 2
     .line 3
     .line 4
-    iget v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->S:F
+    iget v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->V:F
 
     .line 5
     .line 6
@@ -19742,7 +19709,7 @@
     const/4 p1, 0x0
 
     .line 14
-    iput-boolean p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->P0:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/Components/FragmentContextView;->S0:Z
 
     .line 15
     .line 16
@@ -19754,11 +19721,11 @@
     .locals 10
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->a:Lb81;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->a:Lo81;
 
     .line 2
     .line 3
-    iget v1, v0, Lb81;->A:I
+    iget v1, v0, Lo81;->A:I
 
     .line 4
     .line 5
@@ -19770,11 +19737,11 @@
 
     .line 8
     .line 9
-    iput v2, v0, Lb81;->E:F
+    iput v2, v0, Lo81;->E:F
 
     .line 10
     .line 11
-    invoke-static {v1}, Lb81;->e(I)I
+    invoke-static {v1}, Lo81;->e(I)I
 
     .line 12
     .line 13
@@ -19782,13 +19749,13 @@
     move-result v1
 
     .line 15
-    invoke-virtual {v0, v1}, Lb81;->a(I)V
+    invoke-virtual {v0, v1}, Lo81;->a(I)V
 
     .line 16
     .line 17
     .line 18
     :cond_0
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 19
     .line 20
@@ -19796,11 +19763,11 @@
     move-result-object v0
 
     .line 22
-    iget-boolean v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->W:Z
+    iget-boolean v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->c0:Z
 
     .line 23
     .line 24
-    invoke-virtual {v0, v1}, Lorg/telegram/messenger/MediaController;->A(Z)F
+    invoke-virtual {v0, v1}, Lorg/telegram/messenger/MediaController;->y(Z)F
 
     .line 25
     .line 26
@@ -19820,7 +19787,7 @@
 
     .line 33
     .line 34
-    sget v0, Lgkb;->Fi:I
+    sget v0, Lw7e;->zi:I
 
     .line 35
     .line 36
@@ -19828,16 +19795,16 @@
 
     .line 37
     :cond_1
-    sget v0, Lgkb;->x7:I
+    sget v0, Lw7e;->r7:I
 
     .line 38
     .line 39
     :goto_0
-    iget-object v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->q0:Lckb;
+    iget-object v1, p0, Lorg/telegram/ui/Components/FragmentContextView;->t0:Ls7e;
 
     .line 40
     .line 41
-    invoke-static {v0, v1}, Lgkb;->w0(ILckb;)I
+    invoke-static {v0, v1}, Lw7e;->u0(ILs7e;)I
 
     .line 42
     .line 43
@@ -19845,7 +19812,7 @@
     move-result v0
 
     .line 45
-    iget-object v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->H:Lhla;
+    iget-object v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->K:Lwla;
 
     .line 46
     .line 47
@@ -19853,16 +19820,16 @@
 
     .line 48
     .line 49
-    iget-object v3, v2, Lhla;->a:Lsn;
+    iget-object v3, v2, Lwla;->a:Lno;
 
     .line 50
     .line 51
-    invoke-virtual {v3, v0}, Lsn;->u(I)V
+    invoke-virtual {v3, v0}, Lno;->u(I)V
 
     .line 52
     .line 53
     .line 54
-    iget-object v2, v2, Lhla;->b:Landroid/graphics/Paint;
+    iget-object v2, v2, Lwla;->b:Landroid/graphics/Paint;
 
     .line 55
     .line 56
@@ -19876,7 +19843,7 @@
     .line 60
     .line 61
     :cond_2
-    iget-object v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 62
     .line 63
@@ -19904,7 +19871,7 @@
 
     .line 74
     .line 75
-    iget-object v5, p0, Lorg/telegram/ui/Components/FragmentContextView;->E0:Ltc0;
+    iget-object v5, p0, Lorg/telegram/ui/Components/FragmentContextView;->H0:Luk9;
 
     .line 76
     .line 77
@@ -19912,7 +19879,7 @@
 
     .line 78
     .line 79
-    iget v5, p0, Lorg/telegram/ui/Components/FragmentContextView;->J0:I
+    iget v5, p0, Lorg/telegram/ui/Components/FragmentContextView;->M0:I
 
     .line 80
     .line 81
@@ -19920,14 +19887,14 @@
 
     .line 82
     .line 83
-    iput v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->J0:I
+    iput v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->M0:I
 
     .line 84
     .line 85
     and-int/2addr v0, v3
 
     .line 86
-    invoke-static {v2, v0, v4}, Lgkb;->H1(Landroid/graphics/drawable/Drawable;IZ)Z
+    invoke-static {v2, v0, v4}, Lw7e;->G1(Landroid/graphics/drawable/Drawable;IZ)Z
 
     .line 87
     .line 88
@@ -19936,7 +19903,7 @@
 
     .line 90
     :cond_3
-    iget-object v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->G:Lr7;
+    iget-object v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->J:Lp7;
 
     .line 91
     .line 92
@@ -19947,7 +19914,7 @@
 
     .line 94
     .line 95
-    invoke-static {v5}, Lnl;->M(F)I
+    invoke-static {v5}, Lgm;->M(F)I
 
     .line 96
     .line 97
@@ -19955,7 +19922,7 @@
     move-result v5
 
     .line 99
-    invoke-static {v3, v4, v5}, Lgkb;->f0(III)Ltc0;
+    invoke-static {v3, v4, v5}, Lw7e;->d0(III)Luk9;
 
     .line 100
     .line 101
@@ -19963,7 +19930,7 @@
     move-result-object v3
 
     .line 103
-    iput-object v3, p0, Lorg/telegram/ui/Components/FragmentContextView;->E0:Ltc0;
+    iput-object v3, p0, Lorg/telegram/ui/Components/FragmentContextView;->H0:Luk9;
 
     .line 104
     .line 105
@@ -19972,7 +19939,7 @@
     .line 106
     .line 107
     .line 108
-    iput v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->J0:I
+    iput v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->M0:I
 
     .line 109
     .line 110
@@ -19986,11 +19953,11 @@
 
     .line 113
     .line 114
-    sget v0, Lgkb;->w7:I
+    sget v0, Lw7e;->q7:I
 
     .line 115
     .line 116
-    invoke-static {v0, v1}, Lgkb;->w0(ILckb;)I
+    invoke-static {v0, v1}, Lw7e;->u0(ILs7e;)I
 
     .line 117
     .line 118
@@ -19998,7 +19965,7 @@
     move-result v0
 
     .line 120
-    iget-object v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->F0:Landroid/graphics/PorterDuffColorFilter;
+    iget-object v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->I0:Landroid/graphics/PorterDuffColorFilter;
 
     .line 121
     .line 122
@@ -20006,7 +19973,7 @@
 
     .line 123
     .line 124
-    iget v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->H0:I
+    iget v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->K0:I
 
     .line 125
     .line 126
@@ -20023,7 +19990,7 @@
 
     .line 131
     .line 132
-    iput v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->H0:I
+    iput v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->K0:I
 
     .line 133
     .line 134
@@ -20036,7 +20003,7 @@
     .line 137
     .line 138
     .line 139
-    iput-object v3, p0, Lorg/telegram/ui/Components/FragmentContextView;->F0:Landroid/graphics/PorterDuffColorFilter;
+    iput-object v3, p0, Lorg/telegram/ui/Components/FragmentContextView;->I0:Landroid/graphics/PorterDuffColorFilter;
 
     .line 140
     .line 141
@@ -20046,7 +20013,7 @@
     .line 143
     .line 144
     :cond_6
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->F:Landroid/widget/ImageView;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->I:Landroid/widget/ImageView;
 
     .line 145
     .line 146
@@ -20054,11 +20021,11 @@
 
     .line 147
     .line 148
-    sget v0, Lgkb;->x7:I
+    sget v0, Lw7e;->r7:I
 
     .line 149
     .line 150
-    invoke-static {v0, v1}, Lgkb;->w0(ILckb;)I
+    invoke-static {v0, v1}, Lw7e;->u0(ILs7e;)I
 
     .line 151
     .line 152
@@ -20066,7 +20033,7 @@
     move-result v0
 
     .line 154
-    iget-object v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->G0:Landroid/graphics/PorterDuffColorFilter;
+    iget-object v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->J0:Landroid/graphics/PorterDuffColorFilter;
 
     .line 155
     .line 156
@@ -20074,7 +20041,7 @@
 
     .line 157
     .line 158
-    iget v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->I0:I
+    iget v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->L0:I
 
     .line 159
     .line 160
@@ -20083,7 +20050,7 @@
     .line 161
     .line 162
     :cond_7
-    iget-object v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->F:Landroid/widget/ImageView;
+    iget-object v2, p0, Lorg/telegram/ui/Components/FragmentContextView;->I:Landroid/widget/ImageView;
 
     .line 163
     .line 164
@@ -20091,7 +20058,7 @@
 
     .line 165
     .line 166
-    iput v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->I0:I
+    iput v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->L0:I
 
     .line 167
     .line 168
@@ -20104,7 +20071,7 @@
     .line 171
     .line 172
     .line 173
-    iput-object v3, p0, Lorg/telegram/ui/Components/FragmentContextView;->G0:Landroid/graphics/PorterDuffColorFilter;
+    iput-object v3, p0, Lorg/telegram/ui/Components/FragmentContextView;->J0:Landroid/graphics/PorterDuffColorFilter;
 
     .line 174
     .line 175
@@ -20114,7 +20081,7 @@
     .line 177
     .line 178
     :cond_8
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lcl4;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lum4;
 
     .line 179
     .line 180
@@ -20136,7 +20103,7 @@
 
     .line 186
     .line 187
-    iget-object v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lcl4;
+    iget-object v4, p0, Lorg/telegram/ui/Components/FragmentContextView;->e:Lum4;
 
     .line 188
     .line 189
@@ -20144,7 +20111,7 @@
 
     .line 190
     .line 191
-    invoke-virtual {v4}, Lb30;->getTextView()Landroid/widget/TextView;
+    invoke-virtual {v4}, La40;->getTextView()Landroid/widget/TextView;
 
     .line 192
     .line 193
@@ -20156,7 +20123,7 @@
 
     .line 196
     :cond_9
-    invoke-virtual {v4}, Lb30;->getNextTextView()Landroid/widget/TextView;
+    invoke-virtual {v4}, La40;->getNextTextView()Landroid/widget/TextView;
 
     .line 197
     .line 198
@@ -20169,11 +20136,11 @@
 
     .line 201
     .line 202
-    sget v5, Lgkb;->x7:I
+    sget v5, Lw7e;->r7:I
 
     .line 203
     .line 204
-    invoke-static {v5, v1}, Lgkb;->w0(ILckb;)I
+    invoke-static {v5, v1}, Lw7e;->u0(ILs7e;)I
 
     .line 205
     .line 206
@@ -20195,7 +20162,7 @@
 
     .line 214
     :cond_b
-    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v0, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 215
     .line 216
@@ -20239,7 +20206,7 @@
 
     .line 234
     .line 235
-    iget-object v5, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lcl4;
+    iget-object v5, p0, Lorg/telegram/ui/Components/FragmentContextView;->d:Lum4;
 
     .line 236
     .line 237
@@ -20247,7 +20214,7 @@
 
     .line 238
     .line 239
-    invoke-virtual {v5}, Lb30;->getTextView()Landroid/widget/TextView;
+    invoke-virtual {v5}, La40;->getTextView()Landroid/widget/TextView;
 
     .line 240
     .line 241
@@ -20259,7 +20226,7 @@
 
     .line 244
     :cond_c
-    invoke-virtual {v5}, Lb30;->getNextTextView()Landroid/widget/TextView;
+    invoke-virtual {v5}, La40;->getNextTextView()Landroid/widget/TextView;
 
     .line 245
     .line 246
@@ -20272,7 +20239,7 @@
 
     .line 249
     .line 250
-    invoke-static {v0, v1}, Lgkb;->w0(ILckb;)I
+    invoke-static {v0, v1}, Lw7e;->u0(ILs7e;)I
 
     .line 251
     .line 252
@@ -20316,7 +20283,7 @@
     move-result v5
 
     .line 272
-    const-class v7, Ld4c;
+    const-class v7, Lqre;
 
     .line 273
     .line 274
@@ -20328,7 +20295,7 @@
     move-result-object v5
 
     .line 278
-    check-cast v5, [Ld4c;
+    check-cast v5, [Lqre;
 
     .line 279
     .line 280
@@ -20351,11 +20318,11 @@
 
     .line 287
     .line 288
-    sget v9, Lgkb;->t7:I
+    sget v9, Lw7e;->n7:I
 
     .line 289
     .line 290
-    invoke-static {v9, v1}, Lgkb;->w0(ILckb;)I
+    invoke-static {v9, v1}, Lw7e;->u0(ILs7e;)I
 
     .line 291
     .line 292
@@ -20363,7 +20330,7 @@
     move-result v9
 
     .line 294
-    iput v9, v8, Ld4c;->b:I
+    iput v9, v8, Lqre;->b:I
 
     .line 295
     .line 296

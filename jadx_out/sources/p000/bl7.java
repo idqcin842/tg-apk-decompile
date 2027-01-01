@@ -1,65 +1,71 @@
 package p000;
 
-import android.app.PendingIntent;
-import android.os.Bundle;
-import androidx.core.graphics.drawable.IconCompat;
+import android.net.Uri;
+import android.text.TextUtils;
+import android.widget.FrameLayout;
+import org.telegram.p006ui.C1290l;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class bl7 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class bl7 implements Runnable {
 
     /* renamed from: a */
-    public final Bundle f6062a;
+    public final /* synthetic */ byte f5582a;
 
     /* renamed from: b */
-    public IconCompat f6063b;
+    public final /* synthetic */ gl7 f5583b;
 
     /* renamed from: c */
-    public final x69[] f6064c;
+    public final /* synthetic */ String f5584c;
 
-    /* renamed from: d */
-    public final boolean f6065d;
-
-    /* renamed from: e */
-    public final boolean f6066e;
-
-    /* renamed from: f */
-    public final byte f6067f;
-
-    /* renamed from: g */
-    public final int f6068g;
-
-    /* renamed from: h */
-    public final CharSequence f6069h;
-
-    /* renamed from: i */
-    public final PendingIntent f6070i;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public bl7(IconCompat iconCompat, CharSequence charSequence, PendingIntent pendingIntent, Bundle bundle, x69[] x69VarArr, boolean z, int i, boolean z2) {
-        this.f6066e = true;
-        this.f6063b = iconCompat;
-        if (iconCompat != null && iconCompat.m1434i() == 2) {
-            this.f6068g = iconCompat.m1432g();
-        }
-        this.f6069h = ml7.m15732c(charSequence);
-        this.f6070i = pendingIntent;
-        this.f6062a = bundle;
-        this.f6064c = x69VarArr;
-        this.f6065d = z;
-        this.f6067f = i;
-        this.f6066e = z2;
+    public /* synthetic */ bl7(gl7 gl7Var, String str, byte b) {
+        this.f5582a = b;
+        this.f5583b = gl7Var;
+        this.f5584c = str;
     }
 
-    /* renamed from: a */
-    public final IconCompat m2964a() {
-        int i;
-        IconCompat iconCompat = this.f6063b;
-        if (iconCompat != null || (i = this.f6068g) == 0) {
-            return iconCompat;
+    @Override // java.lang.Runnable
+    public final void run() {
+        switch (this.f5582a) {
+            case 0:
+                this.f5583b.f23004a.presentFragment(new yff(this.f5584c));
+                break;
+            case 1:
+                gl7 gl7Var = this.f5583b;
+                String str = this.f5584c;
+                sk7 sk7Var = gl7Var.f23004a;
+                C1290l.m21595c(str, sk7Var.getCurrentAccount(), (FrameLayout) sk7Var.getFragmentView(), null, gl7Var.f23005b);
+                break;
+            case 2:
+                by0.m2904u(this.f5583b.f23004a.getParentActivity(), "tel:".concat(this.f5584c));
+                break;
+            case 3:
+                gl7 gl7Var2 = this.f5583b;
+                AbstractC0361gm.m8900g(this.f5584c);
+                q01.m24279b0(gl7Var2.f23004a).m24316i(x96.m31732M0(2131746860, null)).mo11281j();
+                break;
+            case 4:
+                by0.m2904u(this.f5583b.f23004a.getParentActivity(), "tel:".concat(this.f5584c));
+                break;
+            case 5:
+                gl7 gl7Var3 = this.f5583b;
+                AbstractC0361gm.m8900g(this.f5584c);
+                q01.m24279b0(gl7Var3.f23004a).m24316i(x96.m31732M0(2131746860, null)).mo11281j();
+                break;
+            case 6:
+                gl7 gl7Var4 = this.f5583b;
+                String str2 = this.f5584c;
+                String str3 = (String) gl7Var4.m8719a().f65581r4.f38620X1.f90544g;
+                if (TextUtils.isEmpty(str3)) {
+                    str3 = "https://tonviewer.com/";
+                } else if (!str3.endsWith("/")) {
+                    str3 = str3.concat("/");
+                }
+                by0.m2906w(gl7Var4.f23004a.getParentActivity(), str3 + Uri.encode(str2), false);
+                break;
+            default:
+                by0.m2904u(this.f5583b.f23004a.getParentActivity(), "https://fragment.com/username/".concat(this.f5584c));
+                break;
         }
-        IconCompat m1430e = IconCompat.m1430e(null, "", i);
-        this.f6063b = m1430e;
-        return m1430e;
     }
 }

@@ -1,505 +1,358 @@
-.class public Lro6;
+.class public final synthetic Lro6;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
-
-# static fields
-.field public static final i:Lro6;
-
-.field public static final j:Ljava/lang/String;
-
-.field public static final k:Ljava/lang/String;
-
-.field public static final l:Ljava/lang/String;
-
-.field public static final m:Ljava/lang/String;
-
-.field public static final n:Ljava/lang/String;
-
-.field public static final o:Ljava/lang/String;
-
-.field public static final p:Ljava/lang/String;
-
-.field public static final q:Ljava/lang/String;
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final a:J
+.field public final synthetic a:B
 
-.field public final b:J
+.field public final synthetic b:Ldq6;
 
-.field public final c:J
-
-.field public final d:J
-
-.field public final e:Z
-
-.field public final f:Z
-
-.field public final g:Z
-
-.field public final h:Z
+.field public final synthetic c:Ljava/util/ArrayList;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public synthetic constructor <init>(Ldq6;Ljava/util/ArrayList;B)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lqo6;
+    iput-byte p3, p0, Lro6;->a:B
 
     .line 2
     .line 3
-    invoke-direct {v0}, Lqo6;-><init>()V
+    iput-object p1, p0, Lro6;->b:Ldq6;
 
     .line 4
     .line 5
+    iput-object p2, p0, Lro6;->c:Ljava/util/ArrayList;
+
     .line 6
-    new-instance v1, Lro6;
-
     .line 7
-    .line 8
-    invoke-direct {v1, v0}, Lro6;-><init>(Lqo6;)V
-
-    .line 9
-    .line 10
-    .line 11
-    sput-object v1, Lro6;->i:Lro6;
-
-    .line 12
-    .line 13
-    const-string v0, "0"
-
-    .line 14
-    .line 15
-    sput-object v0, Lro6;->j:Ljava/lang/String;
-
-    .line 16
-    .line 17
-    const-string v0, "1"
-
-    .line 18
-    .line 19
-    sput-object v0, Lro6;->k:Ljava/lang/String;
-
-    .line 20
-    .line 21
-    const-string v0, "2"
-
-    .line 22
-    .line 23
-    sput-object v0, Lro6;->l:Ljava/lang/String;
-
-    .line 24
-    .line 25
-    const-string v0, "3"
-
-    .line 26
-    .line 27
-    sput-object v0, Lro6;->m:Ljava/lang/String;
-
-    .line 28
-    .line 29
-    const-string v0, "4"
-
-    .line 30
-    .line 31
-    sput-object v0, Lro6;->n:Ljava/lang/String;
-
-    .line 32
-    .line 33
-    const-string v0, "5"
-
-    .line 34
-    .line 35
-    sput-object v0, Lro6;->o:Ljava/lang/String;
-
-    .line 36
-    .line 37
-    const-string v0, "6"
-
-    .line 38
-    .line 39
-    sput-object v0, Lro6;->p:Ljava/lang/String;
-
-    .line 40
-    .line 41
-    const-string v0, "7"
-
-    .line 42
-    .line 43
-    sput-object v0, Lro6;->q:Ljava/lang/String;
-
-    .line 44
-    .line 45
-    return-void
-.end method
-
-.method public constructor <init>(Lqo6;)V
-    .locals 2
-
-    .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 2
-    .line 3
-    .line 4
-    iget-wide v0, p1, Lqo6;->a:J
-
-    .line 5
-    .line 6
-    invoke-static {v0, v1}, Lm8c;->i0(J)J
-
-    .line 7
     .line 8
     .line 9
-    move-result-wide v0
-
     .line 10
-    iput-wide v0, p0, Lro6;->a:J
-
-    .line 11
-    .line 12
-    iget-wide v0, p1, Lqo6;->b:J
-
-    .line 13
-    .line 14
-    invoke-static {v0, v1}, Lm8c;->i0(J)J
-
-    .line 15
-    .line 16
-    .line 17
-    move-result-wide v0
-
-    .line 18
-    iput-wide v0, p0, Lro6;->c:J
-
-    .line 19
-    .line 20
-    iget-wide v0, p1, Lqo6;->a:J
-
-    .line 21
-    .line 22
-    iput-wide v0, p0, Lro6;->b:J
-
-    .line 23
-    .line 24
-    iget-wide v0, p1, Lqo6;->b:J
-
-    .line 25
-    .line 26
-    iput-wide v0, p0, Lro6;->d:J
-
-    .line 27
-    .line 28
-    iget-boolean v0, p1, Lqo6;->c:Z
-
-    .line 29
-    .line 30
-    iput-boolean v0, p0, Lro6;->e:Z
-
-    .line 31
-    .line 32
-    iget-boolean v0, p1, Lqo6;->d:Z
-
-    .line 33
-    .line 34
-    iput-boolean v0, p0, Lro6;->f:Z
-
-    .line 35
-    .line 36
-    iget-boolean v0, p1, Lqo6;->e:Z
-
-    .line 37
-    .line 38
-    iput-boolean v0, p0, Lro6;->g:Z
-
-    .line 39
-    .line 40
-    iget-boolean p1, p1, Lqo6;->f:Z
-
-    .line 41
-    .line 42
-    iput-boolean p1, p0, Lro6;->h:Z
-
-    .line 43
-    .line 44
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Lqo6;
-    .locals 3
+.method public final run()V
+    .locals 9
 
     .line 1
-    new-instance v0, Lqo6;
+    iget-byte v0, p0, Lro6;->a:B
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    iget-object v1, p0, Lro6;->c:Ljava/util/ArrayList;
 
     .line 4
     .line 5
-    .line 6
-    iget-wide v1, p0, Lro6;->b:J
-
-    .line 7
-    .line 8
-    iput-wide v1, v0, Lqo6;->a:J
-
-    .line 9
-    .line 10
-    iget-wide v1, p0, Lro6;->d:J
-
-    .line 11
-    .line 12
-    iput-wide v1, v0, Lqo6;->b:J
-
-    .line 13
-    .line 14
-    iget-boolean v1, p0, Lro6;->e:Z
-
-    .line 15
-    .line 16
-    iput-boolean v1, v0, Lqo6;->c:Z
-
-    .line 17
-    .line 18
-    iget-boolean v1, p0, Lro6;->f:Z
-
-    .line 19
-    .line 20
-    iput-boolean v1, v0, Lqo6;->d:Z
-
-    .line 21
-    .line 22
-    iget-boolean v1, p0, Lro6;->g:Z
-
-    .line 23
-    .line 24
-    iput-boolean v1, v0, Lqo6;->e:Z
-
-    .line 25
-    .line 26
-    iget-boolean p0, p0, Lro6;->h:Z
-
-    .line 27
-    .line 28
-    iput-boolean p0, v0, Lqo6;->f:Z
-
-    .line 29
-    .line 30
-    return-object v0
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 7
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    if-ne p0, p1, :cond_0
-
-    .line 3
-    .line 4
-    return v0
-
-    .line 5
-    :cond_0
-    instance-of v1, p1, Lro6;
+    iget-object p0, p0, Lro6;->b:Ldq6;
 
     .line 6
     .line 7
     const/4 v2, 0x0
 
     .line 8
-    if-nez v1, :cond_1
+    packed-switch v0, :pswitch_data_0
 
     .line 9
     .line 10
-    return v2
-
     .line 11
-    :cond_1
-    check-cast p1, Lro6;
+    :try_start_0
+    new-instance v6, Ljava/util/ArrayList;
 
     .line 12
     .line 13
-    iget-wide v3, p0, Lro6;->b:J
+    invoke-direct {v6}, Ljava/util/ArrayList;-><init>()V
 
     .line 14
     .line 15
-    iget-wide v5, p1, Lro6;->b:J
-
     .line 16
+    new-instance v7, Ljava/util/ArrayList;
+
     .line 17
-    cmp-long v1, v3, v5
-
     .line 18
-    .line 19
-    if-nez v1, :cond_2
+    invoke-direct {v7}, Ljava/util/ArrayList;-><init>()V
 
+    .line 19
     .line 20
     .line 21
-    iget-wide v3, p0, Lro6;->d:J
+    new-instance v4, Ljg6;
 
     .line 22
     .line 23
-    iget-wide v5, p1, Lro6;->d:J
+    invoke-direct {v4}, Ljg6;-><init>()V
 
     .line 24
     .line 25
-    cmp-long v1, v3, v5
-
     .line 26
+    new-instance v5, Ljg6;
+
     .line 27
-    if-nez v1, :cond_2
-
     .line 28
-    .line 29
-    iget-boolean v1, p0, Lro6;->e:Z
+    invoke-direct {v5}, Ljg6;-><init>()V
 
+    .line 29
     .line 30
     .line 31
-    iget-boolean v3, p1, Lro6;->e:Z
+    :goto_0
+    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
 
     .line 32
     .line 33
-    if-ne v1, v3, :cond_2
-
     .line 34
+    move-result v0
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_1
+
     .line 35
-    iget-boolean v1, p0, Lro6;->f:Z
+    if-ge v2, v0, :cond_0
 
     .line 36
     .line 37
-    iget-boolean v3, p1, Lro6;->f:Z
+    :try_start_1
+    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     .line 38
     .line 39
-    if-ne v1, v3, :cond_2
-
     .line 40
+    move-result-object v0
+
     .line 41
-    iget-boolean v1, p0, Lro6;->g:Z
+    check-cast v0, Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 42
     .line 43
-    iget-boolean v3, p1, Lro6;->g:Z
+    invoke-static {v0, v4, v5}, Lhd7;->c(Lorg/telegram/tgnet/TLRPC$Message;Ljg6;Ljg6;)V
+    :try_end_1
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
 
     .line 44
     .line 45
-    if-ne v1, v3, :cond_2
-
     .line 46
+    goto :goto_1
+
     .line 47
-    iget-boolean p0, p0, Lro6;->h:Z
+    :catch_0
+    move-exception v0
 
     .line 48
-    .line 49
-    iget-boolean p1, p1, Lro6;->h:Z
+    :try_start_2
+    invoke-virtual {p0}, Lyd0;->getMessagesStorage()Lhd7;
 
+    .line 49
     .line 50
     .line 51
-    if-ne p0, p1, :cond_2
+    move-result-object v3
 
     .line 52
+    invoke-virtual {v3, v0}, Lhd7;->p(Ljava/lang/Throwable;)V
+
     .line 53
-    return v0
-
     .line 54
-    :cond_2
-    return v2
-.end method
+    .line 55
+    :goto_1
+    add-int/lit8 v2, v2, 0x1
 
-.method public final hashCode()I
-    .locals 5
+    .line 56
+    .line 57
+    goto :goto_0
 
-    .line 1
-    iget-wide v0, p0, Lro6;->b:J
+    .line 58
+    :cond_0
+    invoke-virtual {p0}, Lyd0;->getMessagesStorage()Lhd7;
 
-    .line 2
-    .line 3
-    const/16 v2, 0x20
+    .line 59
+    .line 60
+    .line 61
+    move-result-object v3
 
-    .line 4
-    .line 5
-    ushr-long v3, v0, v2
+    .line 62
+    const/4 v8, 0x0
 
-    .line 6
-    .line 7
-    xor-long/2addr v0, v3
+    .line 63
+    invoke-virtual/range {v3 .. v8}, Lhd7;->O0(Ljg6;Ljg6;Ljava/util/ArrayList;Ljava/util/ArrayList;I)V
+    :try_end_2
+    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_1
 
-    .line 8
-    long-to-int v0, v0
+    .line 64
+    .line 65
+    .line 66
+    goto :goto_2
 
-    .line 9
-    mul-int/lit8 v0, v0, 0x1f
+    .line 67
+    :catch_1
+    move-exception v0
 
-    .line 10
-    .line 11
-    iget-wide v3, p0, Lro6;->d:J
+    .line 68
+    move-object p0, v0
 
-    .line 12
-    .line 13
-    ushr-long v1, v3, v2
+    .line 69
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
-    .line 14
-    .line 15
-    xor-long/2addr v3, v1
+    .line 70
+    .line 71
+    .line 72
+    :goto_2
+    return-void
 
-    .line 16
-    long-to-int v1, v3
+    .line 73
+    :pswitch_0
+    invoke-virtual {p0}, Lyd0;->getNotificationCenter()Lxm7;
 
-    .line 17
-    add-int/2addr v0, v1
+    .line 74
+    .line 75
+    .line 76
+    move-result-object p0
 
-    .line 18
-    mul-int/lit8 v0, v0, 0x1f
+    .line 77
+    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
-    .line 19
-    .line 20
-    iget-boolean v1, p0, Lro6;->e:Z
+    .line 78
+    .line 79
+    .line 80
+    move-result-object v0
 
-    .line 21
-    .line 22
-    add-int/2addr v0, v1
+    .line 81
+    check-cast v0, Lh27;
 
-    .line 23
-    mul-int/lit8 v0, v0, 0x1f
+    .line 82
+    .line 83
+    iget-object v0, v0, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
-    .line 24
-    .line 25
-    iget-boolean v1, p0, Lro6;->f:Z
+    .line 84
+    .line 85
+    invoke-static {v0}, Lh27;->E0(Lorg/telegram/tgnet/TLRPC$Message;)J
 
-    .line 26
-    .line 27
-    add-int/2addr v0, v1
+    .line 86
+    .line 87
+    .line 88
+    move-result-wide v3
 
-    .line 28
-    mul-int/lit8 v0, v0, 0x1f
+    .line 89
+    invoke-static {v3, v4}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
-    .line 29
-    .line 30
-    iget-boolean v1, p0, Lro6;->g:Z
+    .line 90
+    .line 91
+    .line 92
+    move-result-object v0
 
-    .line 31
-    .line 32
-    add-int/2addr v0, v1
+    .line 93
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    .line 33
-    mul-int/lit8 v0, v0, 0x1f
+    .line 94
+    .line 95
+    .line 96
+    move-result-object v3
 
-    .line 34
-    .line 35
-    iget-boolean p0, p0, Lro6;->h:Z
+    .line 97
+    const/4 v4, -0x1
 
-    .line 36
-    .line 37
-    add-int/2addr v0, p0
+    .line 98
+    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    .line 38
-    return v0
+    .line 99
+    .line 100
+    .line 101
+    move-result-object v4
+
+    .line 102
+    const/16 v5, 0x8
+
+    .line 103
+    .line 104
+    new-array v5, v5, [Ljava/lang/Object;
+
+    .line 105
+    .line 106
+    aput-object v0, v5, v2
+
+    .line 107
+    .line 108
+    const/4 v0, 0x1
+
+    .line 109
+    const/4 v2, 0x0
+
+    .line 110
+    aput-object v2, v5, v0
+
+    .line 111
+    .line 112
+    sget-object v0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    .line 113
+    .line 114
+    const/4 v6, 0x2
+
+    .line 115
+    aput-object v0, v5, v6
+
+    .line 116
+    .line 117
+    const/4 v0, 0x3
+
+    .line 118
+    aput-object v1, v5, v0
+
+    .line 119
+    .line 120
+    const/4 v0, 0x4
+
+    .line 121
+    aput-object v2, v5, v0
+
+    .line 122
+    .line 123
+    const/4 v0, 0x5
+
+    .line 124
+    aput-object v3, v5, v0
+
+    .line 125
+    .line 126
+    const/4 v0, 0x6
+
+    .line 127
+    aput-object v4, v5, v0
+
+    .line 128
+    .line 129
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    .line 130
+    .line 131
+    const/4 v1, 0x7
+
+    .line 132
+    aput-object v0, v5, v1
+
+    .line 133
+    .line 134
+    const/16 v0, 0x3b
+
+    .line 135
+    .line 136
+    invoke-virtual {p0, v0, v5}, Lxm7;->k(I[Ljava/lang/Object;)V
+
+    .line 137
+    .line 138
+    .line 139
+    return-void
+
+    .line 140
+    nop
+
+    .line 141
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

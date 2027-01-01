@@ -1,53 +1,52 @@
 package p000;
 
-import org.telegram.messenger.voip.ConferenceCall;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import java.io.Serializable;
+import java.util.Arrays;
+import java.util.Comparator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class ap2 implements Runnable {
+public final class ap2 extends xt7 implements Serializable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f3122a;
+    public final Comparator[] f2899a;
 
-    /* renamed from: b */
-    public final /* synthetic */ ConferenceCall f3123b;
-
-    /* renamed from: c */
-    public final /* synthetic */ long f3124c;
-
-    /* renamed from: d */
-    public final /* synthetic */ TLObject f3125d;
-
-    /* renamed from: e */
-    public final /* synthetic */ TLRPC.TL_error f3126e;
-
-    public /* synthetic */ ap2(ConferenceCall conferenceCall, long j, TLObject tLObject, TLRPC.TL_error tL_error, byte b) {
-        this.f3122a = b;
-        this.f3123b = conferenceCall;
-        this.f3124c = j;
-        this.f3125d = tLObject;
-        this.f3126e = tL_error;
+    public ap2(t21 t21Var, t21 t21Var2) {
+        this.f2899a = new Comparator[]{t21Var, t21Var2};
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f3122a;
-        TLRPC.TL_error tL_error = this.f3126e;
-        TLObject tLObject = this.f3125d;
-        long j = this.f3124c;
-        ConferenceCall conferenceCall = this.f3123b;
-        switch (b) {
-            case 0:
-                conferenceCall.lambda$pull_outbound$5(j, tLObject, tL_error);
-                break;
-            case 1:
-                conferenceCall.lambda$kick$12(j, tLObject, tL_error);
-                break;
-            default:
-                conferenceCall.lambda$updateParticipants$10(j, tLObject, tL_error);
-                break;
+    @Override // java.util.Comparator
+    public final int compare(Object obj, Object obj2) {
+        int i = 0;
+        while (true) {
+            Comparator[] comparatorArr = this.f2899a;
+            if (i >= comparatorArr.length) {
+                return 0;
+            }
+            int compare = comparatorArr[i].compare(obj, obj2);
+            if (compare != 0) {
+                return compare;
+            }
+            i++;
         }
+    }
+
+    @Override // java.util.Comparator
+    public final boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (obj instanceof ap2) {
+            return Arrays.equals(this.f2899a, ((ap2) obj).f2899a);
+        }
+        return false;
+    }
+
+    public final int hashCode() {
+        return Arrays.hashCode(this.f2899a);
+    }
+
+    public final String toString() {
+        return AbstractC0409hx.m11231l(new StringBuilder("Ordering.compound("), Arrays.toString(this.f2899a), ")");
     }
 }

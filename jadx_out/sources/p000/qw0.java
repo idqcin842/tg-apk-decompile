@@ -1,29 +1,57 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class qw0 {
+import android.content.Context;
+import android.view.MotionEvent;
 
-    /* renamed from: a */
-    public long f61269a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class qw0 extends mx9 {
 
-    /* renamed from: b */
-    public long f61270b;
+    /* renamed from: q0 */
+    public final /* synthetic */ byte f64048q0;
 
-    /* renamed from: c */
-    public int f61271c;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public qw0(Context context, u9e u9eVar) {
+        super(u9eVar, context, false);
+        this.f64048q0 = (byte) 3;
+    }
 
-    /* renamed from: d */
-    public int f61272d;
+    @Override // p000.mx9, android.view.View
+    public final boolean onTouchEvent(MotionEvent motionEvent) {
+        switch (this.f64048q0) {
+            case 0:
+                if (motionEvent.getAction() == 0) {
+                    getParent().requestDisallowInterceptTouchEvent(true);
+                }
+                break;
+            case 1:
+                if (motionEvent.getAction() == 0) {
+                    getParent().requestDisallowInterceptTouchEvent(true);
+                }
+                break;
+            case 2:
+                if (motionEvent.getAction() == 0) {
+                    getParent().requestDisallowInterceptTouchEvent(true);
+                }
+                break;
+            default:
+                if (motionEvent.getAction() == 0) {
+                    getParent().requestDisallowInterceptTouchEvent(true);
+                }
+                break;
+        }
+        return mo17192d(motionEvent);
+    }
 
-    /* renamed from: e */
-    public Object f61273e;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ qw0(Context context, boolean z, s7e s7eVar, byte b) {
+        super(s7eVar, context, z);
+        this.f64048q0 = b;
+    }
 
-    public qw0(sw0 sw0Var, long j, int i) {
-        this.f61269a = sw0Var.f67809a;
-        this.f61270b = j;
-        this.f61271c = i;
-        this.f61272d = sw0Var.f67813e;
-        this.f61273e = sw0Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ qw0(Context context) {
+        super(context);
+        this.f64048q0 = (byte) 1;
     }
 }

@@ -1,68 +1,45 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_communities;
+import android.content.DialogInterface;
+import org.telegram.tgnet.ConnectionsManager;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class km2 implements o8c {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class km2 implements DialogInterface.OnCancelListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f37156a;
+    public final /* synthetic */ byte f37944a;
 
     /* renamed from: b */
-    public final /* synthetic */ nm2 f37157b;
+    public final /* synthetic */ int f37945b;
 
-    public /* synthetic */ km2(nm2 nm2Var, byte b) {
-        this.f37156a = b;
-        this.f37157b = nm2Var;
+    /* renamed from: c */
+    public final /* synthetic */ int f37946c;
+
+    /* renamed from: d */
+    public final /* synthetic */ Object f37947d;
+
+    public /* synthetic */ km2(int i, int i2, Object obj, byte b) {
+        this.f37944a = b;
+        this.f37945b = i;
+        this.f37946c = i2;
+        this.f37947d = obj;
     }
 
-    @Override // p000.o8c
-    /* renamed from: a */
-    public final void mo1633a(Object obj, Object obj2) {
-        byte b = this.f37156a;
-        nm2 nm2Var = this.f37157b;
+    @Override // android.content.DialogInterface.OnCancelListener
+    public final void onCancel(DialogInterface dialogInterface) {
+        byte b = this.f37944a;
+        Object obj = this.f37947d;
+        int i = this.f37946c;
+        int i2 = this.f37945b;
         switch (b) {
             case 0:
-                TLRPC.TL_error tL_error = (TLRPC.TL_error) obj2;
-                nm2Var.f46231q.dismiss();
-                nm2Var.f46231q = null;
-                nm2Var.f46232r = 0;
-                if (tL_error == null) {
-                    mm2 mm2Var = nm2Var.f46222h;
-                    if (mm2Var != null) {
-                        mm2Var.close();
-                        break;
-                    }
-                } else {
-                    nm2Var.f46217c.m44g0(tL_error, false);
-                    break;
-                }
-                break;
-            case 1:
-                TL_communities.PeerLinkRequests peerLinkRequests = (TL_communities.PeerLinkRequests) obj;
-                nm2Var.f46227m = false;
-                if (peerLinkRequests != null) {
-                    nm2Var.f46224j.addAll(peerLinkRequests.requests);
-                    String str = peerLinkRequests.next_offset;
-                    nm2Var.f46225k = str;
-                    nm2Var.f46226l = peerLinkRequests.total_count;
-                    nm2Var.f46228n = str == null;
-                    nm2Var.m16861a();
-                    mm2 mm2Var2 = nm2Var.f46222h;
-                    if (mm2Var2 != null) {
-                        mm2Var2.mo15769f();
-                        break;
-                    }
-                }
+                ConnectionsManager.getInstance(i2).cancelRequest(i, true);
+                ((DialogC1643ve[]) obj)[0] = null;
                 break;
             default:
-                TLRPC.TL_error tL_error2 = (TLRPC.TL_error) obj2;
-                if (tL_error2 != null) {
-                    nm2Var.f46217c.m44g0(tL_error2, false);
-                    break;
-                }
+                ConnectionsManager.getInstance(i2).cancelRequest(i, true);
+                ((mwe) obj).mo80a(null, "CANCELLED");
                 break;
         }
     }

@@ -1,17 +1,35 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class o1b {
+import android.text.Editable;
+import android.text.TextWatcher;
+import org.telegram.p006ui.Components.NumberTextView;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class o1b implements TextWatcher {
 
     /* renamed from: a */
-    public final long f47538a;
+    public final /* synthetic */ NumberTextView f49053a;
 
     /* renamed from: b */
-    public final long f47539b;
+    public final /* synthetic */ n1b f49054b;
 
-    public o1b(long j, long j2) {
-        this.f47538a = j;
-        this.f47539b = j2;
+    public o1b(NumberTextView numberTextView, n1b n1bVar) {
+        this.f49053a = numberTextView;
+        this.f49054b = n1bVar;
+    }
+
+    @Override // android.text.TextWatcher
+    public final void afterTextChanged(Editable editable) {
+        this.f49053a.m20141a(50 - Character.codePointCount(editable, 0, editable.length()), true);
+        this.f49054b.setErrorText(null);
+    }
+
+    @Override // android.text.TextWatcher
+    public final void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+    }
+
+    @Override // android.text.TextWatcher
+    public final void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
     }
 }

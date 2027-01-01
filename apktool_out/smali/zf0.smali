@@ -1,108 +1,116 @@
 .class public final Lzf0;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final a:Ljava/lang/Object;
 
-.field public final synthetic b:Lig0;
+.field public volatile b:Ljava/lang/Object;
+
+.field public volatile c:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lig0;B)V
+.method public synthetic constructor <init>(Ljava/lang/Object;)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lzf0;->a:B
+    iput-object p1, p0, Lzf0;->a:Ljava/lang/Object;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lzf0;->b:Lig0;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 6
-    .line 7
-    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 1
+.method public final a()Z
+    .locals 3
 
     .line 1
-    iget-byte v0, p0, Lzf0;->a:B
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lzf0;->b:Lig0;
-
-    .line 4
-    .line 5
-    packed-switch v0, :pswitch_data_0
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object p0, p0, Lig0;->m0:Ltg0;
-
-    .line 9
-    .line 10
     const/4 v0, 0x0
 
-    .line 11
-    iput-boolean v0, p0, Ltg0;->u:Z
+    .line 2
+    :try_start_0
+    iget-object p0, p0, Lzf0;->a:Ljava/lang/Object;
 
+    .line 3
+    .line 4
+    check-cast p0, Landroid/content/Context;
+
+    .line 5
+    .line 6
+    invoke-virtual {p0}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v1
+
+    .line 10
+    invoke-virtual {p0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
+    .line 11
     .line 12
     .line 13
-    return-void
+    move-result-object p0
 
     .line 14
-    :pswitch_0
-    iget-object p0, p0, Lig0;->m0:Ltg0;
+    const/16 v2, 0x80
 
     .line 15
     .line 16
-    iget-object v0, p0, Ltg0;->c:Lfod;
+    invoke-virtual {v1, p0, v2}, Landroid/content/pm/PackageManager;->getApplicationInfo(Ljava/lang/String;I)Landroid/content/pm/ApplicationInfo;
 
     .line 17
     .line 18
-    if-nez v0, :cond_0
-
     .line 19
+    move-result-object p0
+
     .line 20
-    new-instance v0, Lqg0;
+    iget-object p0, p0, Landroid/content/pm/ApplicationInfo;->metaData:Landroid/os/Bundle;
 
     .line 21
     .line 22
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    const-string v1, "com.google.android.play.billingclient.enableBillingOverridesTesting"
 
     .line 23
     .line 24
-    .line 25
-    iput-object v0, p0, Ltg0;->c:Lfod;
+    invoke-virtual {p0, v1, v0}, Landroid/os/BaseBundle;->getBoolean(Ljava/lang/String;Z)Z
 
+    .line 25
     .line 26
     .line 27
-    :cond_0
-    invoke-virtual {v0}, Lfod;->b()V
+    move-result p0
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 28
+    return p0
+
     .line 29
+    :catch_0
+    move-exception p0
+
     .line 30
-    return-void
+    const-string v1, "BillingClient"
 
     .line 31
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 32
+    const-string v2, "Unable to retrieve metadata value for enableBillingOverridesTesting."
+
+    .line 33
+    .line 34
+    invoke-static {v1, v2, p0}, Lc7g;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 35
+    .line 36
+    .line 37
+    return v0
 .end method

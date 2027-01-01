@@ -1,34 +1,30 @@
-.class public final synthetic Lm14;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Le46;
-.implements Lyq2;
+.class public final Lm14;
+.super Lo14;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final c:Lh81;
 
-.field public final synthetic b:F
+.field public final synthetic d:Lq14;
 
 
 # direct methods
-.method public synthetic constructor <init>(FB)V
+.method public constructor <init>(Lq14;JLh81;)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lm14;->a:B
+    iput-object p1, p0, Lm14;->d:Lq14;
 
     .line 2
     .line 3
-    iput p1, p0, Lm14;->b:F
+    invoke-direct {p0, p2, p3}, Lo14;-><init>(J)V
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 6
+    iput-object p4, p0, Lm14;->c:Lh81;
+
     .line 7
     .line 8
     return-void
@@ -36,69 +32,63 @@
 
 
 # virtual methods
-.method public final accept(Ljava/lang/Object;)V
+.method public final run()V
     .locals 1
 
     .line 1
-    iget-byte v0, p0, Lm14;->a:B
+    iget-object v0, p0, Lm14;->c:Lh81;
 
     .line 2
     .line 3
-    iget p0, p0, Lm14;->b:F
+    iget-object p0, p0, Lm14;->d:Lq14;
 
     .line 4
     .line 5
-    check-cast p1, Lke8;
+    invoke-virtual {v0, p0}, Lh81;->C(Lzu2;)V
 
     .line 6
     .line 7
-    packed-switch v0, :pswitch_data_0
+    .line 8
+    return-void
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    invoke-super {p0}, Lo14;->toString()Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v1
+
+    .line 7
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 8
     .line 9
     .line 10
-    invoke-virtual {p1, p0}, Lke8;->R(F)V
+    iget-object p0, p0, Lm14;->c:Lh81;
 
     .line 11
     .line 12
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
     .line 13
-    return-void
-
     .line 14
-    :pswitch_0
-    invoke-virtual {p1, p0}, Lke8;->b(F)V
-
     .line 15
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
     .line 16
     .line 17
-    return-void
-
     .line 18
-    nop
+    move-result-object p0
 
     .line 19
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final invoke(Ljava/lang/Object;)V
-    .locals 0
-
-    .line 1
-    iget p0, p0, Lm14;->b:F
-
-    .line 2
-    .line 3
-    check-cast p1, Lxd8;
-
-    .line 4
-    .line 5
-    invoke-interface {p1, p0}, Lxd8;->q(F)V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
+    return-object p0
 .end method

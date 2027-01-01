@@ -1,32 +1,29 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ryd implements lo7 {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLEnumObject;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: a */
-    public static final ryd f64924a = new ryd();
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ryd extends TLMethod {
+    public String short_name;
 
-    /* renamed from: b */
-    public static final w64 f64925b = new w64("inferenceCommonLogEvent", AbstractC1442pw.m22213p(eqb.m6865o(r9d.class, new m8d(1))));
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return TLEnumObject.TLdeserialize(inputSerializedData, i, z, new q4d((byte) 25));
+    }
 
-    /* renamed from: c */
-    public static final w64 f64926c = new w64("options", AbstractC1442pw.m22213p(eqb.m6865o(r9d.class, new m8d(2))));
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "stickers.checkShortName";
+    }
 
-    /* renamed from: d */
-    public static final w64 f64927d = new w64("identifyLanguageResult", AbstractC1442pw.m22213p(eqb.m6865o(r9d.class, new m8d(3))));
-
-    /* renamed from: e */
-    public static final w64 f64928e = new w64("identifyPossibleLanguagesResult", AbstractC1442pw.m22213p(eqb.m6865o(r9d.class, new m8d(4))));
-
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final void mo111a(Object obj, Object obj2) {
-        uoe uoeVar = (uoe) obj;
-        mo7 mo7Var = (mo7) obj2;
-        mo7Var.mo6960a(f64925b, uoeVar.f73892a);
-        mo7Var.mo6960a(f64926c, uoeVar.f73893b);
-        mo7Var.mo6960a(f64927d, uoeVar.f73894c);
-        mo7Var.mo6960a(f64928e, null);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(676017721);
+        outputSerializedData.writeString(this.short_name);
     }
 }

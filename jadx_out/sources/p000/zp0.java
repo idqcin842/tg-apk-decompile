@@ -1,108 +1,38 @@
 package p000;
 
-import java.util.HashMap;
-import org.telegram.tgnet.RequestDelegate;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import android.os.Bundle;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class zp0 implements RequestDelegate {
+public final class zp0 extends pg3 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f91088a;
+    /* renamed from: M4 */
+    public final /* synthetic */ C1404p f93998M4;
 
-    /* renamed from: b */
-    public final /* synthetic */ iq0 f91089b;
+    /* renamed from: N4 */
+    public final /* synthetic */ bq0 f93999N4;
 
-    /* renamed from: c */
-    public final /* synthetic */ long f91090c;
-
-    public /* synthetic */ zp0(iq0 iq0Var, long j, byte b) {
-        this.f91088a = b;
-        this.f91089b = iq0Var;
-        this.f91090c = j;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public zp0(bq0 bq0Var, Bundle bundle, C1404p c1404p) {
+        super(bundle);
+        this.f93999N4 = bq0Var;
+        this.f93998M4 = c1404p;
     }
 
-    @Override // org.telegram.tgnet.RequestDelegate
-    public final void run(final TLObject tLObject, TLRPC.TL_error tL_error) {
-        switch (this.f91088a) {
-            case 0:
-                final byte b = 1;
-                final iq0 iq0Var = this.f91089b;
-                final long j = this.f91090c;
-                AbstractC1097nl.m16739e3(new Runnable() { // from class: bq0
-                    @Override // java.lang.Runnable
-                    public final void run() {
-                        byte b2 = b;
-                        long j2 = j;
-                        TLObject tLObject2 = tLObject;
-                        iq0 iq0Var2 = iq0Var;
-                        switch (b2) {
-                            case 0:
-                                boolean z = tLObject2 instanceof TLRPC.TL_payments_starsRevenueStats;
-                                HashMap hashMap = iq0Var2.f30978e;
-                                if (z) {
-                                    hashMap.put(Long.valueOf(j2), (TLRPC.TL_payments_starsRevenueStats) tLObject2);
-                                } else {
-                                    hashMap.put(Long.valueOf(j2), null);
-                                }
-                                iq0Var2.f30977d.put(Long.valueOf(j2), Long.valueOf(System.currentTimeMillis()));
-                                zk7.m32464f(iq0Var2.f30974a).m32473k(zk7.f90536F3, Long.valueOf(j2));
-                                break;
-                            default:
-                                boolean z2 = tLObject2 instanceof TLRPC.TL_payments_starsRevenueStats;
-                                HashMap hashMap2 = iq0Var2.f30976c;
-                                if (z2) {
-                                    hashMap2.put(Long.valueOf(j2), (TLRPC.TL_payments_starsRevenueStats) tLObject2);
-                                } else {
-                                    hashMap2.put(Long.valueOf(j2), null);
-                                }
-                                iq0Var2.f30975b.put(Long.valueOf(j2), Long.valueOf(System.currentTimeMillis()));
-                                zk7.m32464f(iq0Var2.f30974a).m32473k(zk7.f90536F3, Long.valueOf(j2));
-                                break;
-                        }
-                    }
-                });
-                break;
-            default:
-                final byte b2 = 0;
-                final iq0 iq0Var2 = this.f91089b;
-                final long j2 = this.f91090c;
-                AbstractC1097nl.m16739e3(new Runnable() { // from class: bq0
-                    @Override // java.lang.Runnable
-                    public final void run() {
-                        byte b22 = b2;
-                        long j22 = j2;
-                        TLObject tLObject2 = tLObject;
-                        iq0 iq0Var22 = iq0Var2;
-                        switch (b22) {
-                            case 0:
-                                boolean z = tLObject2 instanceof TLRPC.TL_payments_starsRevenueStats;
-                                HashMap hashMap = iq0Var22.f30978e;
-                                if (z) {
-                                    hashMap.put(Long.valueOf(j22), (TLRPC.TL_payments_starsRevenueStats) tLObject2);
-                                } else {
-                                    hashMap.put(Long.valueOf(j22), null);
-                                }
-                                iq0Var22.f30977d.put(Long.valueOf(j22), Long.valueOf(System.currentTimeMillis()));
-                                zk7.m32464f(iq0Var22.f30974a).m32473k(zk7.f90536F3, Long.valueOf(j22));
-                                break;
-                            default:
-                                boolean z2 = tLObject2 instanceof TLRPC.TL_payments_starsRevenueStats;
-                                HashMap hashMap2 = iq0Var22.f30976c;
-                                if (z2) {
-                                    hashMap2.put(Long.valueOf(j22), (TLRPC.TL_payments_starsRevenueStats) tLObject2);
-                                } else {
-                                    hashMap2.put(Long.valueOf(j22), null);
-                                }
-                                iq0Var22.f30975b.put(Long.valueOf(j22), Long.valueOf(System.currentTimeMillis()));
-                                zk7.m32464f(iq0Var22.f30974a).m32473k(zk7.f90536F3, Long.valueOf(j22));
-                                break;
-                        }
-                    }
-                });
-                break;
+    @Override // p000.pg3
+    /* renamed from: l3 */
+    public final boolean mo22953l3() {
+        return true;
+    }
+
+    @Override // p000.pg3, org.telegram.p006ui.ActionBar.AbstractC1224e
+    public final void onFragmentDestroy() {
+        super.onFragmentDestroy();
+        bq0 bq0Var = this.f93999N4;
+        if (bq0Var.f5947W1) {
+            return;
         }
+        bq0Var.f5947W1 = true;
+        this.f93998M4.mo80a("USER_DECLINED", null);
     }
 }

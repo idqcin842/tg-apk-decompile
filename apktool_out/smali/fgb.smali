@@ -1,87 +1,84 @@
 .class public abstract Lfgb;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lorg/telegram/tgnet/TLObject;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:[La44;
+.field public bot_id:J
 
-.field public final b:Z
+.field public description:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
 
-.field public final c:C
+.field public icon:J
 
 
 # direct methods
-.method public constructor <init>([La44;ZI)V
-    .locals 1
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lfgb;->a:[La44;
-
-    .line 5
-    .line 6
-    const/4 v0, 0x0
-
-    .line 7
-    if-eqz p1, :cond_0
-
-    .line 8
-    .line 9
-    if-eqz p2, :cond_0
-
-    .line 10
-    .line 11
-    const/4 v0, 0x1
-
-    .line 12
-    :cond_0
-    iput-boolean v0, p0, Lfgb;->b:Z
-
-    .line 13
-    .line 14
-    iput-char p3, p0, Lfgb;->c:C
-
-    .line 15
-    .line 16
-    return-void
-.end method
-
-.method public static b()Legb;
+.method public static TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lfgb;
     .locals 2
 
     .line 1
-    new-instance v0, Legb;
+    const v0, -0x8d1f127
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    if-eq p1, v0, :cond_1
+
     .line 5
     .line 6
-    const/4 v1, 0x1
+    const v0, -0x6c32ba4
 
     .line 7
-    iput-boolean v1, v0, Legb;->b:Z
-
     .line 8
     .line 9
-    const/4 v1, 0x0
+    if-eq p1, v0, :cond_0
 
     .line 10
-    iput-char v1, v0, Legb;->d:C
-
     .line 11
+    const/4 v0, 0x0
+
     .line 12
-    return-object v0
-.end method
+    goto :goto_0
 
+    .line 13
+    :cond_0
+    new-instance v0, Lorg/telegram/tgnet/tl/TL_bots$botVerification_layer229;
 
-# virtual methods
-.method public abstract c(Lfw4;Lcom/google/android/gms/tasks/TaskCompletionSource;)V
+    .line 14
+    .line 15
+    invoke-direct {v0}, Lorg/telegram/tgnet/tl/TL_bots$botVerification_layer229;-><init>()V
+
+    .line 16
+    .line 17
+    .line 18
+    goto :goto_0
+
+    .line 19
+    :cond_1
+    new-instance v0, Lggb;
+
+    .line 20
+    .line 21
+    invoke-direct {v0}, Lorg/telegram/tgnet/TLObject;-><init>()V
+
+    .line 22
+    .line 23
+    .line 24
+    :goto_0
+    const-string v1, "BotVerification"
+
+    .line 25
+    .line 26
+    invoke-static {v1, v0, p0, p1, p2}, Lorg/telegram/tgnet/TLObject;->TLdeserialize(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object p0
+
+    .line 30
+    check-cast p0, Lfgb;
+
+    .line 31
+    .line 32
+    return-object p0
 .end method

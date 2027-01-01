@@ -1,49 +1,29 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
+import java.util.regex.Pattern;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public interface ch5 {
-    /* renamed from: a */
-    boolean mo998a();
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ch5 extends to5 {
 
+    /* renamed from: e */
+    public static final Pattern f8481e = Pattern.compile("^(?:<[A-Za-z][A-Za-z0-9-]*(?:\\s+[a-zA-Z_:][a-zA-Z0-9:._-]*(?:\\s*=\\s*(?:[^\"'=<>`\\x00-\\x20]+|'[^']*'|\"[^\"]*\"))?)*\\s*/?>|</[A-Za-z][A-Za-z0-9-]*\\s*[>]|<!---->|<!--(?:-?[^>-])(?:-?[^-])*-->|[<][?].*?[?][>]|<![A-Z]+\\s+[^>]*>|<!\\[CDATA\\[[\\s\\S]*?\\]\\]>)", 2);
+
+    @Override // p000.to5
     /* renamed from: b */
-    void mo1000b(boolean z, boolean z2);
+    public final ih6 mo783b() {
+        String m28037a = m28037a(f8481e);
+        if (m28037a == null) {
+            return null;
+        }
+        ih2 ih2Var = new ih2((byte) 1);
+        ih2Var.f30483h = m28037a;
+        return ih2Var;
+    }
 
-    /* renamed from: d */
-    void mo1003d(TLRPC.ReactionCount reactionCount, boolean z, float f, float f2);
-
-    float getAlpha();
-
-    float getCheckBoxTranslation();
-
-    float getDeltaBottom();
-
-    int getHeight();
-
-    int getMeasuredHeight();
-
-    w07 getMessageObject();
-
-    float getPivotX();
-
-    float getScaleX();
-
-    float getScaleY();
-
-    float getSlidingOffsetX();
-
-    float getX();
-
-    float getY();
-
-    /* renamed from: i */
-    boolean mo1008i();
-
-    /* renamed from: k */
-    boolean mo1011k();
-
-    /* renamed from: l */
-    boolean mo1013l();
+    @Override // p000.to5
+    /* renamed from: c */
+    public final char mo784c() {
+        return '<';
+    }
 }

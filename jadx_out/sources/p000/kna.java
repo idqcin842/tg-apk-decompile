@@ -1,87 +1,100 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffColorFilter;
-import android.view.View;
-import android.widget.TextView;
-import org.telegram.tgnet.p005tl.TL_stars;
+import java.util.Iterator;
+import java.util.LinkedList;
+import java.util.ListIterator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class kna extends f4c {
-    static {
-        f4c.m7194h(new kna());
-    }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class kna implements pb3 {
 
-    /* renamed from: i */
-    public static g4c m14251i(int i, jna jnaVar) {
-        g4c m8327L = g4c.m8327L(kna.class);
-        m8327L.f20511v = 1;
-        m8327L.f20482A = i;
-        m8327L.f20489H = jnaVar;
-        return m8327L;
-    }
+    /* renamed from: a */
+    public final char f38276a;
 
-    @Override // p000.f4c
     /* renamed from: b */
-    public final void mo477b(View view, g4c g4cVar, boolean z, p5c p5cVar, u5c u5cVar) {
-        String str;
-        lna lnaVar = (lna) view;
-        jna jnaVar = (jna) g4cVar.f20489H;
-        int i = g4cVar.f20482A;
-        Integer[] numArr = new Integer[1];
-        lnaVar.f39858s = i == 0;
-        qb0 qb0Var = lnaVar.f39852d;
-        TextView textView = lnaVar.f39853e;
-        qt4 qt4Var = lnaVar.f39851c;
-        lnaVar.f39859w = jnaVar;
-        if (i == 0) {
-            qt4Var.m22880e(null);
-            qt4Var.m22881f(null);
-            TL_stars.starGiftAttributeModel stargiftattributemodel = jnaVar.f34636c;
-            textView.setText(stargiftattributemodel.name);
-            lnaVar.m15035b(80, g4cVar.f20489H, stargiftattributemodel.document, true);
-            qb0Var.setColorFilter(null);
-            qt4Var.f60991B = gkb.f23147Di;
-            str = fra.m7806u1(stargiftattributemodel.rarity, numArr);
-        } else if (i == 1) {
-            TL_stars.starGiftAttributeBackdrop stargiftattributebackdrop = jnaVar.f34634a;
-            TL_stars.starGiftAttributePattern stargiftattributepattern = jnaVar.f34635b;
-            qt4Var.m22880e(stargiftattributebackdrop);
-            qt4Var.m22881f(stargiftattributepattern);
-            qt4Var.f60991B = gkb.f23741d6;
-            textView.setText(stargiftattributebackdrop.name);
-            lnaVar.m15035b(48, g4cVar.f20489H, stargiftattributepattern.document, false);
-            qb0Var.setColorFilter(new PorterDuffColorFilter(fk2.m7638o(stargiftattributebackdrop.pattern_color, 64), PorterDuff.Mode.SRC_IN));
-            str = fra.m7806u1(stargiftattributebackdrop.rarity, numArr);
-        } else if (i == 2) {
-            TL_stars.starGiftAttributeBackdrop stargiftattributebackdrop2 = jnaVar.f34634a;
-            TL_stars.starGiftAttributePattern stargiftattributepattern2 = jnaVar.f34635b;
-            qt4Var.m22880e(stargiftattributebackdrop2);
-            qt4Var.m22881f(stargiftattributepattern2);
-            qt4Var.f60991B = gkb.f23741d6;
-            textView.setText(stargiftattributepattern2.name);
-            lnaVar.m15035b(64, g4cVar.f20489H, stargiftattributepattern2.document, false);
-            qb0Var.setColorFilter(new PorterDuffColorFilter(-1, PorterDuff.Mode.SRC_IN));
-            str = fra.m7806u1(stargiftattributepattern2.rarity, numArr);
-        } else {
-            str = "";
-        }
-        if (i == 0) {
-            elb.m6694W(textView, gkb.f23883j5, lnaVar.f39849a);
-        } else {
-            elb.m6716q(textView);
-            textView.setTextColor(-1);
-        }
-        lnaVar.f39854f.setText(str);
-        lnaVar.f39855h = numArr[0];
-        lnaVar.m15034a();
+    public int f38277b = 0;
+
+    /* renamed from: c */
+    public final LinkedList f38278c = new LinkedList();
+
+    public kna(char c) {
+        this.f38276a = c;
     }
 
-    @Override // p000.f4c
+    @Override // p000.pb3
+    /* renamed from: a */
+    public final void mo14705a(n4e n4eVar, n4e n4eVar2, int i) {
+        pb3 pb3Var;
+        LinkedList linkedList = this.f38278c;
+        Iterator it = linkedList.iterator();
+        while (true) {
+            if (!it.hasNext()) {
+                pb3Var = (pb3) linkedList.getFirst();
+                break;
+            } else {
+                pb3Var = (pb3) it.next();
+                if (pb3Var.mo14707c() <= i) {
+                    break;
+                }
+            }
+        }
+        pb3Var.mo14705a(n4eVar, n4eVar2, i);
+    }
+
+    @Override // p000.pb3
+    /* renamed from: b */
+    public final char mo14706b() {
+        return this.f38276a;
+    }
+
+    @Override // p000.pb3
+    /* renamed from: c */
+    public final int mo14707c() {
+        return this.f38277b;
+    }
+
+    @Override // p000.pb3
     /* renamed from: d */
-    public final View mo479d(Context context, h49 h49Var, int i, ckb ckbVar) {
-        return new lna(context, ckbVar);
+    public final int mo14708d(ob3 ob3Var, ob3 ob3Var2) {
+        pb3 pb3Var;
+        int i = ob3Var.f50226g;
+        LinkedList linkedList = this.f38278c;
+        Iterator it = linkedList.iterator();
+        while (true) {
+            if (!it.hasNext()) {
+                pb3Var = (pb3) linkedList.getFirst();
+                break;
+            }
+            pb3Var = (pb3) it.next();
+            if (pb3Var.mo14707c() <= i) {
+                break;
+            }
+        }
+        return pb3Var.mo14708d(ob3Var, ob3Var2);
+    }
+
+    @Override // p000.pb3
+    /* renamed from: e */
+    public final char mo14709e() {
+        return this.f38276a;
+    }
+
+    /* renamed from: f */
+    public final void m14710f(pb3 pb3Var) {
+        int mo14707c = pb3Var.mo14707c();
+        LinkedList linkedList = this.f38278c;
+        ListIterator listIterator = linkedList.listIterator();
+        while (listIterator.hasNext()) {
+            int mo14707c2 = ((pb3) listIterator.next()).mo14707c();
+            if (mo14707c > mo14707c2) {
+                listIterator.previous();
+                listIterator.add(pb3Var);
+                return;
+            } else if (mo14707c == mo14707c2) {
+                throw new IllegalArgumentException("Cannot add two delimiter processors for char '" + this.f38276a + "' and minimum length " + mo14707c);
+            }
+        }
+        linkedList.add(pb3Var);
+        this.f38277b = mo14707c;
     }
 }

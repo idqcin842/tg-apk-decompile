@@ -1,25 +1,280 @@
-.class public final synthetic Lbo2;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public Lbo2;
+.super Landroid/app/Dialog;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Liu8;
+.implements Lx16;
+.implements Lms9;
 
 
 # instance fields
-.field public final synthetic a:B
+.field public a:Lz16;
+
+.field public final b:Lyy;
+
+.field public final c:Ljr7;
 
 
 # direct methods
-.method public synthetic constructor <init>(B)V
-    .locals 0
+.method public constructor <init>(Landroid/content/Context;I)V
+    .locals 1
 
     .line 1
-    iput-byte p1, p0, Lbo2;->a:B
+    invoke-direct {p0, p1, p2}, Landroid/app/Dialog;-><init>(Landroid/content/Context;I)V
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 4
+    new-instance p1, Lyy;
+
+    .line 5
+    .line 6
+    invoke-direct {p1, p0}, Lyy;-><init>(Lms9;)V
+
+    .line 7
+    .line 8
+    .line 9
+    iput-object p1, p0, Lbo2;->b:Lyy;
+
+    .line 10
+    .line 11
+    new-instance p1, Ljr7;
+
+    .line 12
+    .line 13
+    new-instance p2, Lx92;
+
+    .line 14
+    .line 15
+    const/16 v0, 0xd
+
+    .line 16
+    .line 17
+    invoke-direct {p2, p0, v0}, Lx92;-><init>(Ljava/lang/Object;B)V
+
+    .line 18
+    .line 19
+    .line 20
+    invoke-direct {p1, p2}, Ljr7;-><init>(Ljava/lang/Runnable;)V
+
+    .line 21
+    .line 22
+    .line 23
+    iput-object p1, p0, Lbo2;->c:Ljr7;
+
+    .line 24
+    .line 25
+    return-void
+.end method
+
+.method public static final b(Lbo2;)V
+    .locals 0
+
+    .line 1
+    invoke-super {p0}, Landroid/app/Dialog;->onBackPressed()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()V
+    .locals 2
+
+    .line 1
+    invoke-virtual {p0}, Landroid/app/Dialog;->getWindow()Landroid/view/Window;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-virtual {v0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v0
+
+    .line 12
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 13
+    .line 14
+    .line 15
+    const v1, 0x7f0901db
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-virtual {v0, v1, p0}, Landroid/view/View;->setTag(ILjava/lang/Object;)V
+
+    .line 19
+    .line 20
+    .line 21
+    invoke-virtual {p0}, Landroid/app/Dialog;->getWindow()Landroid/view/Window;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v0
+
+    .line 25
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 26
+    .line 27
+    .line 28
+    invoke-virtual {v0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object v0
+
+    .line 32
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 33
+    .line 34
+    .line 35
+    const v1, 0x7f0901dc
+
+    .line 36
+    .line 37
+    .line 38
+    invoke-virtual {v0, v1, p0}, Landroid/view/View;->setTag(ILjava/lang/Object;)V
+
+    .line 39
+    .line 40
+    .line 41
+    invoke-virtual {p0}, Landroid/app/Dialog;->getWindow()Landroid/view/Window;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object v0
+
+    .line 45
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 46
+    .line 47
+    .line 48
+    invoke-virtual {v0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
+
+    .line 49
+    .line 50
+    .line 51
+    move-result-object v0
+
+    .line 52
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 53
+    .line 54
+    .line 55
+    const v1, 0x7f0901dd
+
+    .line 56
+    .line 57
+    .line 58
+    invoke-virtual {v0, v1, p0}, Landroid/view/View;->setTag(ILjava/lang/Object;)V
+
+    .line 59
+    .line 60
+    .line 61
+    return-void
+.end method
+
+.method public addContentView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p0}, Lbo2;->a()V
+
+    .line 5
+    .line 6
+    .line 7
+    invoke-super {p0, p1, p2}, Landroid/app/Dialog;->addContentView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method
+
+.method public final g()Ltp;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lbo2;->b:Lyy;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lyy;->d:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    check-cast p0, Ltp;
+
+    .line 6
+    .line 7
+    return-object p0
+.end method
+
+.method public final m()Lz16;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lbo2;->a:Lz16;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    new-instance v0, Lz16;
+
+    .line 6
+    .line 7
+    invoke-direct {v0, p0}, Lz16;-><init>(Lx16;)V
+
+    .line 8
+    .line 9
+    .line 10
+    iput-object v0, p0, Lbo2;->a:Lz16;
+
+    .line 11
+    .line 12
+    :cond_0
+    return-object v0
+.end method
+
+.method public final onBackPressed()V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lbo2;->c:Ljr7;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljr7;->a()V
 
     .line 4
     .line 5
@@ -27,259 +282,272 @@
     return-void
 .end method
 
-
-# virtual methods
-.method public final get()Ljava/lang/Object;
-    .locals 4
+.method public onCreate(Landroid/os/Bundle;)V
+    .locals 2
 
     .line 1
-    iget-byte p0, p0, Lbo2;->a:B
+    invoke-super {p0, p1}, Landroid/app/Dialog;->onCreate(Landroid/os/Bundle;)V
 
     .line 2
     .line 3
-    const/4 v0, 0x0
-
     .line 4
-    const/4 v1, 0x0
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 5
-    packed-switch p0, :pswitch_data_0
-
     .line 6
+    const/16 v1, 0x21
+
     .line 7
     .line 8
-    :pswitch_0
-    return-object v1
+    if-lt v0, v1, :cond_0
 
     .line 9
-    :pswitch_1
-    sget-object p0, Lcom/google/firebase/concurrent/ExecutorsRegistrar;->a:Loy5;
-
     .line 10
-    .line 11
-    new-instance p0, Lj13;
+    invoke-virtual {p0}, Landroid/app/Dialog;->getOnBackInvokedDispatcher()Landroid/window/OnBackInvokedDispatcher;
 
+    .line 11
     .line 12
     .line 13
-    const-string v2, "Firebase Scheduler"
+    move-result-object v0
 
     .line 14
-    .line 15
-    invoke-direct {p0, v2, v0, v1}, Lj13;-><init>(Ljava/lang/String;ILandroid/os/StrictMode$ThreadPolicy;)V
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 15
     .line 16
     .line 17
-    .line 18
-    invoke-static {p0}, Ljava/util/concurrent/Executors;->newSingleThreadScheduledExecutor(Ljava/util/concurrent/ThreadFactory;)Ljava/util/concurrent/ScheduledExecutorService;
+    iget-object v1, p0, Lbo2;->c:Ljr7;
 
+    .line 18
     .line 19
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 20
     .line 21
-    move-result-object p0
-
     .line 22
-    return-object p0
+    iput-object v0, v1, Ljr7;->e:Landroid/window/OnBackInvokedDispatcher;
 
     .line 23
-    :pswitch_2
-    sget-object p0, Lcom/google/firebase/concurrent/ExecutorsRegistrar;->a:Loy5;
-
     .line 24
+    iget-boolean v0, v1, Ljr7;->g:Z
+
     .line 25
-    new-instance p0, Lj13;
-
     .line 26
-    .line 27
-    const-string v0, "Firebase Blocking"
+    invoke-virtual {v1, v0}, Ljr7;->b(Z)V
 
+    .line 27
     .line 28
     .line 29
-    const/16 v2, 0xb
+    :cond_0
+    iget-object v0, p0, Lbo2;->b:Lyy;
 
     .line 30
     .line 31
-    invoke-direct {p0, v0, v2, v1}, Lj13;-><init>(Ljava/lang/String;ILandroid/os/StrictMode$ThreadPolicy;)V
+    invoke-virtual {v0, p1}, Lyy;->g(Landroid/os/Bundle;)V
 
     .line 32
     .line 33
     .line 34
-    invoke-static {p0}, Ljava/util/concurrent/Executors;->newCachedThreadPool(Ljava/util/concurrent/ThreadFactory;)Ljava/util/concurrent/ExecutorService;
+    iget-object p1, p0, Lbo2;->a:Lz16;
 
     .line 35
     .line 36
-    .line 37
-    move-result-object p0
+    if-nez p1, :cond_1
 
+    .line 37
     .line 38
-    new-instance v0, Lo93;
+    new-instance p1, Lz16;
 
     .line 39
     .line 40
-    sget-object v1, Lcom/google/firebase/concurrent/ExecutorsRegistrar;->d:Loy5;
+    invoke-direct {p1, p0}, Lz16;-><init>(Lx16;)V
 
     .line 41
     .line 42
-    invoke-virtual {v1}, Loy5;->get()Ljava/lang/Object;
-
     .line 43
+    iput-object p1, p0, Lbo2;->a:Lz16;
+
     .line 44
     .line 45
-    move-result-object v1
+    :cond_1
+    sget-object p0, Ln16;->ON_CREATE:Ln16;
 
     .line 46
-    check-cast v1, Ljava/util/concurrent/ScheduledExecutorService;
-
     .line 47
-    .line 48
-    invoke-direct {v0, p0, v1}, Lo93;-><init>(Ljava/util/concurrent/ExecutorService;Ljava/util/concurrent/ScheduledExecutorService;)V
+    invoke-virtual {p1, p0}, Lz16;->e(Ln16;)V
 
+    .line 48
     .line 49
     .line 50
-    .line 51
+    return-void
+.end method
+
+.method public final onSaveInstanceState()Landroid/os/Bundle;
+    .locals 1
+
+    .line 1
+    invoke-super {p0}, Landroid/app/Dialog;->onSaveInstanceState()Landroid/os/Bundle;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object p0, p0, Lbo2;->b:Lyy;
+
+    .line 9
+    .line 10
+    invoke-virtual {p0, v0}, Lyy;->h(Landroid/os/Bundle;)V
+
+    .line 11
+    .line 12
+    .line 13
     return-object v0
+.end method
 
-    .line 52
-    :pswitch_3
-    sget-object p0, Lcom/google/firebase/concurrent/ExecutorsRegistrar;->a:Loy5;
+.method public final onStart()V
+    .locals 1
 
-    .line 53
-    .line 54
-    invoke-static {}, Ljava/lang/Runtime;->getRuntime()Ljava/lang/Runtime;
+    .line 1
+    invoke-super {p0}, Landroid/app/Dialog;->onStart()V
 
-    .line 55
-    .line 56
-    .line 57
-    move-result-object p0
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lbo2;->a:Lz16;
 
-    .line 58
-    invoke-virtual {p0}, Ljava/lang/Runtime;->availableProcessors()I
+    .line 5
+    .line 6
+    if-nez v0, :cond_0
 
-    .line 59
-    .line 60
-    .line 61
-    move-result p0
+    .line 7
+    .line 8
+    new-instance v0, Lz16;
 
-    .line 62
-    const/4 v1, 0x2
+    .line 9
+    .line 10
+    invoke-direct {v0, p0}, Lz16;-><init>(Lx16;)V
 
-    .line 63
-    invoke-static {v1, p0}, Ljava/lang/Math;->max(II)I
+    .line 11
+    .line 12
+    .line 13
+    iput-object v0, p0, Lbo2;->a:Lz16;
 
-    .line 64
-    .line 65
-    .line 66
-    move-result p0
+    .line 14
+    .line 15
+    :cond_0
+    sget-object p0, Ln16;->ON_RESUME:Ln16;
 
-    .line 67
-    new-instance v1, Landroid/os/StrictMode$ThreadPolicy$Builder;
+    .line 16
+    .line 17
+    invoke-virtual {v0, p0}, Lz16;->e(Ln16;)V
 
-    .line 68
-    .line 69
-    invoke-direct {v1}, Landroid/os/StrictMode$ThreadPolicy$Builder;-><init>()V
+    .line 18
+    .line 19
+    .line 20
+    return-void
+.end method
 
-    .line 70
-    .line 71
-    .line 72
-    invoke-virtual {v1}, Landroid/os/StrictMode$ThreadPolicy$Builder;->detectAll()Landroid/os/StrictMode$ThreadPolicy$Builder;
+.method public onStop()V
+    .locals 2
 
-    .line 73
-    .line 74
-    .line 75
-    move-result-object v1
+    .line 1
+    iget-object v0, p0, Lbo2;->a:Lz16;
 
-    .line 76
-    invoke-virtual {v1}, Landroid/os/StrictMode$ThreadPolicy$Builder;->penaltyLog()Landroid/os/StrictMode$ThreadPolicy$Builder;
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
 
-    .line 77
-    .line 78
-    .line 79
-    move-result-object v1
+    .line 4
+    .line 5
+    new-instance v0, Lz16;
 
-    .line 80
-    invoke-virtual {v1}, Landroid/os/StrictMode$ThreadPolicy$Builder;->build()Landroid/os/StrictMode$ThreadPolicy;
+    .line 6
+    .line 7
+    invoke-direct {v0, p0}, Lz16;-><init>(Lx16;)V
 
-    .line 81
-    .line 82
-    .line 83
-    move-result-object v1
+    .line 8
+    .line 9
+    .line 10
+    iput-object v0, p0, Lbo2;->a:Lz16;
 
-    .line 84
-    new-instance v2, Lj13;
+    .line 11
+    .line 12
+    :cond_0
+    sget-object v1, Ln16;->ON_DESTROY:Ln16;
 
-    .line 85
-    .line 86
-    const-string v3, "Firebase Lite"
+    .line 13
+    .line 14
+    invoke-virtual {v0, v1}, Lz16;->e(Ln16;)V
 
-    .line 87
-    .line 88
-    invoke-direct {v2, v3, v0, v1}, Lj13;-><init>(Ljava/lang/String;ILandroid/os/StrictMode$ThreadPolicy;)V
+    .line 15
+    .line 16
+    .line 17
+    const/4 v0, 0x0
 
-    .line 89
-    .line 90
-    .line 91
-    invoke-static {p0, v2}, Ljava/util/concurrent/Executors;->newFixedThreadPool(ILjava/util/concurrent/ThreadFactory;)Ljava/util/concurrent/ExecutorService;
+    .line 18
+    iput-object v0, p0, Lbo2;->a:Lz16;
 
-    .line 92
-    .line 93
-    .line 94
-    move-result-object p0
+    .line 19
+    .line 20
+    invoke-super {p0}, Landroid/app/Dialog;->onStop()V
 
-    .line 95
-    new-instance v0, Lo93;
+    .line 21
+    .line 22
+    .line 23
+    return-void
+.end method
 
-    .line 96
-    .line 97
-    sget-object v1, Lcom/google/firebase/concurrent/ExecutorsRegistrar;->d:Loy5;
+.method public setContentView(I)V
+    .locals 0
 
-    .line 98
-    .line 99
-    invoke-virtual {v1}, Loy5;->get()Ljava/lang/Object;
+    .line 11
+    invoke-virtual {p0}, Lbo2;->a()V
 
-    .line 100
-    .line 101
-    .line 102
-    move-result-object v1
+    .line 12
+    invoke-super {p0, p1}, Landroid/app/Dialog;->setContentView(I)V
 
-    .line 103
-    check-cast v1, Ljava/util/concurrent/ScheduledExecutorService;
+    return-void
+.end method
 
-    .line 104
-    .line 105
-    invoke-direct {v0, p0, v1}, Lo93;-><init>(Ljava/util/concurrent/ExecutorService;Ljava/util/concurrent/ScheduledExecutorService;)V
+.method public setContentView(Landroid/view/View;)V
+    .locals 0
 
-    .line 106
-    .line 107
-    .line 108
-    return-object v0
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 109
-    :pswitch_4
-    invoke-static {}, Lcom/google/firebase/concurrent/ExecutorsRegistrar;->a()Lo93;
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p0}, Lbo2;->a()V
 
-    .line 110
-    .line 111
-    .line 112
-    move-result-object p0
+    .line 5
+    .line 6
+    .line 7
+    invoke-super {p0, p1}, Landroid/app/Dialog;->setContentView(Landroid/view/View;)V
 
-    .line 113
-    return-object p0
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method
 
-    .line 114
-    :pswitch_5
-    sget-object p0, Ljava/util/Collections;->EMPTY_SET:Ljava/util/Set;
+.method public setContentView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+    .locals 0
 
-    .line 115
-    .line 116
-    return-object p0
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 117
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 13
+    invoke-virtual {p0}, Lbo2;->a()V
+
+    .line 14
+    invoke-super {p0, p1, p2}, Landroid/app/Dialog;->setContentView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    return-void
 .end method

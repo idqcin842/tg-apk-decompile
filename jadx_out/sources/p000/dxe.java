@@ -1,22 +1,57 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.graphics.RectF;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class dxe implements lo7 {
+public final class dxe {
+
+    /* renamed from: e */
+    public final RectF f13650e = new RectF();
 
     /* renamed from: a */
-    public static final dxe f13880a = new dxe();
+    public final cxe f13646a = new cxe(0.0f);
 
-    static {
-        eqb.m6874x(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, new ygd(1)), 2)));
+    /* renamed from: b */
+    public final cxe f13647b = new cxe(0.0f);
+
+    /* renamed from: c */
+    public final cxe f13648c = new cxe(0.0f);
+
+    /* renamed from: d */
+    public final cxe f13649d = new cxe(0.0f);
+
+    /* renamed from: a */
+    public final boolean m5552a(float f) {
+        return this.f13649d.m4218a(f) || (this.f13648c.m4218a(f) || (this.f13647b.m4218a(f) || this.f13646a.m4218a(f)));
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
-        }
-        throw null;
+    /* renamed from: b */
+    public final boolean m5553b(float f, float f2, float f3, float f4) {
+        return this.f13646a.m4219b(f) || this.f13647b.m4219b(f2) || this.f13648c.m4219b(f3) || this.f13649d.m4219b(f4);
+    }
+
+    /* renamed from: c */
+    public final void m5554c(boolean z) {
+        this.f13646a.m4220c(z);
+        this.f13647b.m4220c(z);
+        this.f13648c.m4220c(z);
+        this.f13649d.m4220c(z);
+    }
+
+    /* renamed from: d */
+    public final void m5555d(float f, float f2, float f3, float f4) {
+        this.f13646a.m4221d(f);
+        this.f13647b.m4221d(f2);
+        this.f13648c.m4221d(f3);
+        this.f13649d.m4221d(f4);
+    }
+
+    /* renamed from: e */
+    public final void m5556e(float f, float f2, float f3, float f4) {
+        this.f13646a.f10146c = f;
+        this.f13647b.f10146c = f2;
+        this.f13648c.f10146c = f3;
+        this.f13649d.f10146c = f4;
     }
 }

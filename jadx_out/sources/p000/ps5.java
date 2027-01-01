@@ -1,44 +1,43 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
+import android.os.Parcel;
+import android.os.Parcelable;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class ps5 implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ps5 extends AbstractC0005a4 {
+    public static final Parcelable.Creator<ps5> CREATOR = new mph((byte) 16);
 
     /* renamed from: a */
-    public final /* synthetic */ byte f57892a;
+    public ArrayList f60954a;
 
     /* renamed from: b */
-    public final /* synthetic */ us5 f57893b;
+    public String f60955b;
 
     /* renamed from: c */
-    public final /* synthetic */ TLRPC.TL_chatInviteJoinResultWebView f57894c;
+    public String f60956c;
 
     /* renamed from: d */
-    public final /* synthetic */ long f57895d;
+    public ArrayList f60957d;
 
-    public /* synthetic */ ps5(us5 us5Var, TLRPC.TL_chatInviteJoinResultWebView tL_chatInviteJoinResultWebView, long j, byte b) {
-        this.f57892a = b;
-        this.f57893b = us5Var;
-        this.f57894c = tL_chatInviteJoinResultWebView;
-        this.f57895d = j;
-    }
+    /* renamed from: e */
+    public boolean f60958e;
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f57892a;
-        TLRPC.TL_chatInviteJoinResultWebView tL_chatInviteJoinResultWebView = this.f57894c;
-        us5 us5Var = this.f57893b;
-        switch (b) {
-            case 0:
-                d97.m5125s1(us5Var.f40343a).m5352k4(tL_chatInviteJoinResultWebView.users, false);
-                zm0.m32499b(us5Var.f40343a).m32501c(this.f57895d, tL_chatInviteJoinResultWebView.bot_id, tL_chatInviteJoinResultWebView.query_id, false);
-                break;
-            default:
-                d97.m5125s1(us5Var.f40343a).m5352k4(tL_chatInviteJoinResultWebView.users, false);
-                zm0.m32499b(us5Var.f40343a).m32501c(this.f57895d, tL_chatInviteJoinResultWebView.bot_id, tL_chatInviteJoinResultWebView.query_id, false);
-                break;
-        }
+    /* renamed from: f */
+    public String f60959f;
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14520h(parcel, 2, this.f60954a);
+        kjh.m14524l(parcel, 4, this.f60955b);
+        kjh.m14524l(parcel, 5, this.f60956c);
+        kjh.m14520h(parcel, 6, this.f60957d);
+        boolean z = this.f60958e;
+        kjh.m14529q(parcel, 7, 4);
+        parcel.writeInt(z ? 1 : 0);
+        kjh.m14524l(parcel, 8, this.f60959f);
+        kjh.m14531s(parcel, m14530r);
     }
 }

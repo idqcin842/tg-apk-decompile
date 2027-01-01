@@ -1,31 +1,20 @@
 package p000;
 
-import android.os.Handler;
-import android.os.Looper;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public class f69 extends Handler {
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public f69(Looper looper, byte b) {
-        super(looper);
-        switch (b) {
-            case 3:
-                super(looper);
-                Looper.getMainLooper();
-                break;
-            case 4:
-                super(looper);
-                Looper.getMainLooper();
-                break;
-            default:
-                Looper.getMainLooper();
-                break;
-        }
-    }
+public final class f69 {
 
-    public f69(Looper looper, Handler.Callback callback) {
-        super(looper, callback);
-        Looper.getMainLooper();
-    }
+    /* renamed from: a */
+    public final ArrayList f17428a = new ArrayList();
+
+    /* renamed from: b */
+    public byte f17429b = 20;
+
+    /* renamed from: c */
+    public long f17430c = 0;
+
+    /* renamed from: d */
+    public long f17431d = 0;
 }

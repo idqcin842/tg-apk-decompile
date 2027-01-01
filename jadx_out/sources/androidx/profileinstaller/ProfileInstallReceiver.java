@@ -9,13 +9,13 @@ import android.os.Bundle;
 import android.os.Process;
 import android.util.Log;
 import java.io.File;
-import p000.ExecutorC1125oc;
-import p000.bj4;
-import p000.ddd;
-import p000.eod;
-import p000.xe0;
+import p000.ExecutorC0388hc;
+import p000.oeg;
+import p000.q2g;
+import p000.tf0;
+import p000.tg7;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class ProfileInstallReceiver extends BroadcastReceiver {
     @Override // android.content.BroadcastReceiver
@@ -24,7 +24,7 @@ public class ProfileInstallReceiver extends BroadcastReceiver {
         if (intent != null) {
             String action = intent.getAction();
             if ("androidx.profileinstaller.action.INSTALL_PROFILE".equals(action)) {
-                ddd.m5542b(context, new ExecutorC1125oc((byte) 1), new bj4(this, (byte) 26), true);
+                q2g.m24369b(context, new ExecutorC0388hc((byte) 1), new tg7(this), true);
                 return;
             }
             if ("androidx.profileinstaller.action.SKIP_FILE".equals(action)) {
@@ -40,26 +40,26 @@ public class ProfileInstallReceiver extends BroadcastReceiver {
                         }
                         return;
                     }
-                    bj4 bj4Var = new bj4(this, (byte) 26);
+                    tg7 tg7Var = new tg7(this);
                     try {
-                        ddd.m5541a(context.getPackageManager().getPackageInfo(context.getApplicationContext().getPackageName(), 0), context.getFilesDir());
-                        bj4Var.mo2875i(10, null);
+                        q2g.m24368a(context.getPackageManager().getPackageInfo(context.getApplicationContext().getPackageName(), 0), context.getFilesDir());
+                        tg7Var.mo2279d(10, null);
                         return;
                     } catch (PackageManager.NameNotFoundException e) {
-                        bj4Var.mo2875i(7, e);
+                        tg7Var.mo2279d(7, e);
                         return;
                     }
                 }
                 return;
             }
             if ("androidx.profileinstaller.action.SAVE_PROFILE".equals(action)) {
-                bj4 bj4Var2 = new bj4(this, (byte) 26);
+                tg7 tg7Var2 = new tg7(this);
                 if (Build.VERSION.SDK_INT < 24) {
-                    bj4Var2.mo2875i(13, null);
+                    tg7Var2.mo2279d(13, null);
                     return;
                 } else {
                     Process.sendSignal(Process.myPid(), 10);
-                    bj4Var2.mo2875i(12, null);
+                    tg7Var2.mo2279d(12, null);
                     return;
                 }
             }
@@ -67,15 +67,15 @@ public class ProfileInstallReceiver extends BroadcastReceiver {
                 return;
             }
             String string2 = extras.getString("EXTRA_BENCHMARK_OPERATION");
-            bj4 bj4Var3 = new bj4(this, (byte) 26);
+            tg7 tg7Var3 = new tg7(this);
             if (!"DROP_SHADER_CACHE".equals(string2)) {
-                bj4Var3.mo2875i(16, null);
+                tg7Var3.mo2279d(16, null);
                 return;
             }
-            if (eod.m6794a(Build.VERSION.SDK_INT >= 24 ? xe0.m30487h(context) : context.getCodeCacheDir())) {
-                bj4Var3.mo2875i(14, null);
+            if (oeg.m18592a(Build.VERSION.SDK_INT >= 24 ? tf0.m27792h(context) : context.getCodeCacheDir())) {
+                tg7Var3.mo2279d(14, null);
             } else {
-                bj4Var3.mo2875i(15, null);
+                tg7Var3.mo2279d(15, null);
             }
         }
     }

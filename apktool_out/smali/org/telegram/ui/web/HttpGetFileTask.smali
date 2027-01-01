@@ -1,6 +1,6 @@
 .class public Lorg/telegram/ui/web/HttpGetFileTask;
 .super Landroid/os/AsyncTask;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -16,10 +16,10 @@
 
 
 # instance fields
-.field private doneCallback:Lv8c;
+.field private doneCallback:Ltwe;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lv8c;"
+            "Ltwe;"
         }
     .end annotation
 .end field
@@ -32,23 +32,23 @@
 
 .field private overrideExt:Ljava/lang/String;
 
-.field private progressCallback:Lv8c;
+.field private progressCallback:Ltwe;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lv8c;"
+            "Ltwe;"
         }
     .end annotation
 .end field
 
 
 # direct methods
-.method public constructor <init>(Lv8c;Lv8c;)V
+.method public constructor <init>(Ltwe;Ltwe;)V
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lv8c;",
-            "Lv8c;",
+            "Ltwe;",
+            "Ltwe;",
             ")V"
         }
     .end annotation
@@ -67,11 +67,11 @@
 
     .line 7
     .line 8
-    iput-object p1, p0, Lorg/telegram/ui/web/HttpGetFileTask;->doneCallback:Lv8c;
+    iput-object p1, p0, Lorg/telegram/ui/web/HttpGetFileTask;->doneCallback:Ltwe;
 
     .line 9
     .line 10
-    iput-object p2, p0, Lorg/telegram/ui/web/HttpGetFileTask;->progressCallback:Lv8c;
+    iput-object p2, p0, Lorg/telegram/ui/web/HttpGetFileTask;->progressCallback:Ltwe;
 
     .line 11
     .line 12
@@ -106,7 +106,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/web/HttpGetFileTask;->progressCallback:Lv8c;
+    iget-object p0, p0, Lorg/telegram/ui/web/HttpGetFileTask;->progressCallback:Ltwe;
 
     .line 2
     .line 3
@@ -118,7 +118,7 @@
     move-result-object p1
 
     .line 7
-    invoke-interface {p0, p1}, Lv8c;->a(Ljava/lang/Object;)V
+    invoke-interface {p0, p1}, Ltwe;->a(Ljava/lang/Object;)V
 
     .line 8
     .line 9
@@ -130,7 +130,7 @@
     .locals 1
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/ui/web/HttpGetFileTask;->progressCallback:Lv8c;
+    iget-object p0, p0, Lorg/telegram/ui/web/HttpGetFileTask;->progressCallback:Ltwe;
 
     .line 2
     .line 3
@@ -146,7 +146,7 @@
     move-result-object v0
 
     .line 9
-    invoke-interface {p0, v0}, Lv8c;->a(Ljava/lang/Object;)V
+    invoke-interface {p0, v0}, Ltwe;->a(Ljava/lang/Object;)V
 
     .line 10
     .line 11
@@ -369,7 +369,7 @@
 
     .line 100
     .line 101
-    invoke-static {v10}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v10}, Lu94;->b(Ljava/lang/String;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_4
 
@@ -549,11 +549,11 @@
 
     .line 178
     :cond_7
-    sget v11, Le7c;->t0:I
+    sget v11, Lsue;->w0:I
 
     .line 179
     .line 180
-    invoke-static {v11, v14}, Lo4b;->w(ILjava/lang/String;)Ljava/io/File;
+    invoke-static {v11, v14}, Ld5b;->w(ILjava/lang/String;)Ljava/io/File;
 
     .line 181
     .line 182
@@ -690,7 +690,7 @@
 
     .line 237
     :try_start_a
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
     :try_end_a
     .catchall {:try_start_a .. :try_end_a} :catchall_0
 
@@ -754,7 +754,7 @@
     move-result v4
 
     .line 261
-    iget-object v5, v1, Lorg/telegram/ui/web/HttpGetFileTask;->progressCallback:Lv8c;
+    iget-object v5, v1, Lorg/telegram/ui/web/HttpGetFileTask;->progressCallback:Ltwe;
 
     .line 262
     .line 263
@@ -762,19 +762,19 @@
 
     .line 264
     .line 265
-    new-instance v5, Lvt;
+    new-instance v5, Lnu;
 
     .line 266
     .line 267
     const/4 v14, 0x2
 
     .line 268
-    invoke-direct {v5, v1, v4, v14}, Lvt;-><init>(Ljava/lang/Object;FB)V
+    invoke-direct {v5, v1, v4, v14}, Lnu;-><init>(Ljava/lang/Object;FB)V
 
     .line 269
     .line 270
     .line 271
-    invoke-static {v5}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v5}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 272
     .line 273
@@ -788,7 +788,7 @@
 
     .line 277
     :cond_c
-    iget-object v0, v1, Lorg/telegram/ui/web/HttpGetFileTask;->progressCallback:Lv8c;
+    iget-object v0, v1, Lorg/telegram/ui/web/HttpGetFileTask;->progressCallback:Ltwe;
 
     .line 278
     .line 279
@@ -796,20 +796,20 @@
 
     .line 280
     .line 281
-    new-instance v0, Lr65;
+    new-instance v0, La25;
 
     .line 282
     .line 283
-    const/16 v4, 0xa
+    const/16 v4, 0x15
 
     .line 284
     .line 285
-    invoke-direct {v0, v1, v4}, Lr65;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v0, v1, v4}, La25;-><init>(Ljava/lang/Object;B)V
 
     .line 286
     .line 287
     .line 288
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
     :try_end_e
     .catchall {:try_start_e .. :try_end_e} :catchall_0
 
@@ -1049,7 +1049,7 @@
 
     .line 371
     .line 372
-    invoke-static {v0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 373
     .line 374
@@ -1071,7 +1071,7 @@
 
     .line 382
     .line 383
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 384
     .line 385
@@ -1117,7 +1117,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/web/HttpGetFileTask;->doneCallback:Lv8c;
+    iget-object v0, p0, Lorg/telegram/ui/web/HttpGetFileTask;->doneCallback:Ltwe;
 
     .line 2
     .line 3
@@ -1133,7 +1133,7 @@
 
     .line 8
     .line 9
-    invoke-interface {v0, p1}, Lv8c;->a(Ljava/lang/Object;)V
+    invoke-interface {v0, p1}, Ltwe;->a(Ljava/lang/Object;)V
 
     .line 10
     .line 11
@@ -1145,7 +1145,7 @@
     const/4 p0, 0x0
 
     .line 14
-    invoke-interface {v0, p0}, Lv8c;->a(Ljava/lang/Object;)V
+    invoke-interface {v0, p0}, Ltwe;->a(Ljava/lang/Object;)V
 
     .line 15
     .line 16

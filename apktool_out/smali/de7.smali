@@ -1,292 +1,195 @@
-.class public final Lde7;
+.class public abstract Lde7;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lzb7;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# instance fields
-.field public final a:J
-
-.field public final b:J
-
-.field public final c:J
+# static fields
+.field public static final a:Ljava/security/SecureRandom;
 
 
 # direct methods
-.method public constructor <init>(JJJ)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Ljava/security/SecureRandom;
 
     .line 2
     .line 3
-    .line 4
-    iput-wide p1, p0, Lde7;->a:J
+    invoke-direct {v0}, Ljava/security/SecureRandom;-><init>()V
 
+    .line 4
     .line 5
     .line 6
-    iput-wide p3, p0, Lde7;->b:J
+    sput-object v0, Lde7;->a:Ljava/security/SecureRandom;
 
     .line 7
     .line 8
-    iput-wide p5, p0, Lde7;->c:J
-
-    .line 9
-    .line 10
     return-void
 .end method
 
-
-# virtual methods
-.method public final a()Luj4;
-    .locals 0
+.method public static a(Ljava/lang/String;)[B
+    .locals 2
 
     .line 1
-    const/4 p0, 0x0
+    const/4 v0, 0x0
 
     .line 2
-    return-object p0
-.end method
-
-.method public final b(Lip6;)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public final c()[B
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return-object p0
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 7
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    if-ne p0, p1, :cond_0
+    if-nez p0, :cond_0
 
     .line 3
     .line 4
-    return v0
+    return-object v0
 
     .line 5
     :cond_0
-    instance-of v1, p1, Lde7;
+    :try_start_0
+    const-string v1, "UTF-8"
 
     .line 6
     .line 7
-    const/4 v2, 0x0
+    invoke-virtual {p0, v1}, Ljava/lang/String;->getBytes(Ljava/lang/String;)[B
 
     .line 8
-    if-nez v1, :cond_1
-
     .line 9
     .line 10
-    return v2
+    move-result-object p0
+    :try_end_0
+    .catch Ljava/io/UnsupportedEncodingException; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 11
-    :cond_1
-    check-cast p1, Lde7;
+    return-object p0
 
     .line 12
-    .line 13
-    iget-wide v3, p0, Lde7;->a:J
-
-    .line 14
-    .line 15
-    iget-wide v5, p1, Lde7;->a:J
-
-    .line 16
-    .line 17
-    cmp-long v1, v3, v5
-
-    .line 18
-    .line 19
-    if-nez v1, :cond_2
-
-    .line 20
-    .line 21
-    iget-wide v3, p0, Lde7;->b:J
-
-    .line 22
-    .line 23
-    iget-wide v5, p1, Lde7;->b:J
-
-    .line 24
-    .line 25
-    cmp-long v1, v3, v5
-
-    .line 26
-    .line 27
-    if-nez v1, :cond_2
-
-    .line 28
-    .line 29
-    iget-wide v3, p0, Lde7;->c:J
-
-    .line 30
-    .line 31
-    iget-wide p0, p1, Lde7;->c:J
-
-    .line 32
-    .line 33
-    cmp-long p0, v3, p0
-
-    .line 34
-    .line 35
-    if-nez p0, :cond_2
-
-    .line 36
-    .line 37
-    return v0
-
-    .line 38
-    :cond_2
-    return v2
+    :catch_0
+    return-object v0
 .end method
 
-.method public final hashCode()I
-    .locals 4
+.method public static b(Ljava/io/InputStream;)Ljava/lang/String;
+    .locals 5
 
     .line 1
-    iget-wide v0, p0, Lde7;->a:J
+    new-instance v0, Ljava/io/ByteArrayOutputStream;
 
     .line 2
     .line 3
-    invoke-static {v0, v1}, Lqne;->b(J)I
+    invoke-direct {v0}, Ljava/io/ByteArrayOutputStream;-><init>()V
 
     .line 4
     .line 5
     .line 6
-    move-result v0
+    :goto_0
+    invoke-virtual {p0}, Ljava/io/InputStream;->read()I
 
     .line 7
-    add-int/lit16 v0, v0, 0x20f
-
     .line 8
     .line 9
-    mul-int/lit8 v0, v0, 0x1f
-
-    .line 10
-    .line 11
-    iget-wide v1, p0, Lde7;->b:J
-
-    .line 12
-    .line 13
-    invoke-static {v1, v2}, Lqne;->b(J)I
-
-    .line 14
-    .line 15
-    .line 16
     move-result v1
 
-    .line 17
-    add-int/2addr v1, v0
-
-    .line 18
-    mul-int/lit8 v1, v1, 0x1f
-
-    .line 19
-    .line 20
-    iget-wide v2, p0, Lde7;->c:J
-
-    .line 21
-    .line 22
-    invoke-static {v2, v3}, Lqne;->b(J)I
-
-    .line 23
-    .line 24
-    .line 25
-    move-result p0
-
-    .line 26
-    add-int/2addr p0, v1
-
-    .line 27
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 3
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "Mp4Timestamp: creation time="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-wide v1, p0, Lde7;->a:J
-
-    .line 9
     .line 10
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    const/4 v2, -0x1
 
     .line 11
+    if-ne v1, v2, :cond_0
+
     .line 12
     .line 13
-    const-string v1, ", modification time="
+    invoke-virtual {v0}, Ljava/io/ByteArrayOutputStream;->size()I
 
     .line 14
     .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 16
-    .line 17
-    .line 18
-    iget-wide v1, p0, Lde7;->b:J
+    move-result p0
 
+    .line 17
+    if-nez p0, :cond_3
+
+    .line 18
     .line 19
+    const/4 p0, 0x0
+
     .line 20
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    return-object p0
 
     .line 21
+    :cond_0
+    const/16 v3, 0xa
+
     .line 22
     .line 23
-    const-string v1, ", timescale="
+    if-eq v1, v3, :cond_3
 
     .line 24
     .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const/16 v4, 0xd
 
     .line 26
     .line 27
+    if-eq v1, v4, :cond_1
+
     .line 28
-    iget-wide v1, p0, Lde7;->c:J
-
     .line 29
-    .line 30
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v1}, Ljava/io/ByteArrayOutputStream;->write(I)V
 
+    .line 30
     .line 31
     .line 32
+    goto :goto_0
+
     .line 33
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    :cond_1
+    invoke-virtual {p0}, Ljava/io/InputStream;->read()I
 
     .line 34
     .line 35
     .line 36
-    move-result-object p0
+    move-result v4
 
     .line 37
+    if-ne v4, v2, :cond_2
+
+    .line 38
+    .line 39
+    invoke-virtual {v0, v1}, Ljava/io/ByteArrayOutputStream;->write(I)V
+
+    .line 40
+    .line 41
+    .line 42
+    goto :goto_1
+
+    .line 43
+    :cond_2
+    if-ne v4, v3, :cond_4
+
+    .line 44
+    .line 45
+    :cond_3
+    :goto_1
+    const-string p0, "UTF-8"
+
+    .line 46
+    .line 47
+    invoke-virtual {v0, p0}, Ljava/io/ByteArrayOutputStream;->toString(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 48
+    .line 49
+    .line 50
+    move-result-object p0
+
+    .line 51
     return-object p0
+
+    .line 52
+    :cond_4
+    invoke-virtual {v0, v1}, Ljava/io/ByteArrayOutputStream;->write(I)V
+
+    .line 53
+    .line 54
+    .line 55
+    invoke-virtual {v0, v4}, Ljava/io/ByteArrayOutputStream;->write(I)V
+
+    .line 56
+    .line 57
+    .line 58
+    goto :goto_0
 .end method

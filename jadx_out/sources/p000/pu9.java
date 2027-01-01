@@ -1,29 +1,32 @@
 package p000;
 
-import android.app.Activity;
-import java.util.ArrayList;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class pu9 extends yf3 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class pu9 implements View.OnClickListener {
 
-    /* renamed from: l0 */
-    public final /* synthetic */ ne3 f58043l0;
+    /* renamed from: a */
+    public final /* synthetic */ C1491rc f61071a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public pu9(ne3 ne3Var, h49 h49Var, Activity activity, int i, int i2) {
-        super(h49Var, activity, i, i2, false, null);
-        this.f58043l0 = ne3Var;
+    public pu9(C1491rc c1491rc) {
+        this.f61071a = c1491rc;
     }
 
-    @Override // p000.p5c
-    /* renamed from: O */
-    public final void mo21494O(boolean z) {
-        ArrayList arrayList;
-        super.mo21494O(z);
-        ou9 ou9Var = this.f58043l0.f6929o0;
-        ou9Var.mo12285e(this.f87020c0 || this.f87021d0 || (arrayList = this.f87014W) == null || !arrayList.isEmpty(), z);
-        ou9Var.f31771d.setText(s76.m24195M0(2131747846, null));
-        ou9Var.f31772e.setVisibility(8);
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        qu9 qu9Var = (qu9) this.f61071a.f65760d;
+        for (int i = 0; i < qu9Var.f63962e.size(); i++) {
+            h27 h27Var = (h27) qu9Var.f63962e.get(i);
+            boolean z = qu9Var.f63949L;
+            int i2 = sue.f70479w0;
+            if (z) {
+                q94.m24547I(C0381h5.m10088a(i2).f25818a).m24590g(h27Var.m9806I0());
+            } else {
+                q94.m24547I(C0381h5.m10088a(i2).f25818a).m24579a0(h27Var.m9806I0(), h27Var, 0, 0);
+                mn3.m16923q(qu9Var.f63961d).m16947y();
+            }
+        }
+        qu9Var.m25147d(true);
     }
 }

@@ -1,34 +1,75 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class gv6 implements ov6 {
+import android.media.session.MediaSession;
+import android.os.Parcel;
+import android.os.Parcelable;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f25063a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class gv6 implements Parcelable {
+    public static final Parcelable.Creator<gv6> CREATOR = new dv6(2);
 
     /* renamed from: b */
-    public final /* synthetic */ ov6 f25064b;
+    public final MediaSession.Token f24044b;
 
-    public /* synthetic */ gv6(ov6 ov6Var, byte b) {
-        this.f25063a = b;
-        this.f25064b = ov6Var;
+    /* renamed from: c */
+    public ij5 f24045c;
+
+    /* renamed from: a */
+    public final Object f24043a = new Object();
+
+    /* renamed from: d */
+    public cye f24046d = null;
+
+    public gv6(MediaSession.Token token, wu6 wu6Var) {
+        this.f24044b = token;
+        this.f24045c = wu6Var;
     }
 
-    @Override // p000.ov6
-    /* renamed from: q */
-    public final Object mo3287q(xt6 xt6Var, ts6 ts6Var, int i) {
-        byte b = this.f25063a;
-        ov6 ov6Var = this.f25064b;
-        switch (b) {
-            case 0:
-                if (xt6Var != null) {
-                    throw new ClassCastException();
-                }
-                rv6.m23878e(null, ts6Var, i, ov6Var, new C0356gh((Object) ts6Var, i, (byte) 14));
-                throw null;
-            default:
-                return rv6.m23878e(xt6Var, ts6Var, i, ov6Var, new C1054mf(xt6Var, ts6Var, i, (byte) 9));
+    /* renamed from: a */
+    public final ij5 m9288a() {
+        ij5 ij5Var;
+        synchronized (this.f24043a) {
+            ij5Var = this.f24045c;
         }
+        return ij5Var;
+    }
+
+    /* renamed from: b */
+    public final void m9289b(ij5 ij5Var) {
+        synchronized (this.f24043a) {
+            this.f24045c = ij5Var;
+        }
+    }
+
+    /* renamed from: c */
+    public final void m9290c(cye cyeVar) {
+        synchronized (this.f24043a) {
+            this.f24046d = cyeVar;
+        }
+    }
+
+    @Override // android.os.Parcelable
+    public final int describeContents() {
+        return 0;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj instanceof gv6) {
+            return this.f24044b.equals(((gv6) obj).f24044b);
+        }
+        return false;
+    }
+
+    public final int hashCode() {
+        return this.f24044b.hashCode();
+    }
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        parcel.writeParcelable(this.f24044b, i);
     }
 }

@@ -1,78 +1,164 @@
 package p000;
 
-import java.util.Arrays;
+import android.net.Uri;
+import android.os.Bundle;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class cf2 implements ow9 {
+public final class cf2 {
 
     /* renamed from: a */
-    public final int f8233a;
+    public final String f8253a;
 
     /* renamed from: b */
-    public final int[] f8234b;
+    public final fr6 f8254b;
 
     /* renamed from: c */
-    public final long[] f8235c;
+    public final Uri f8255c;
 
     /* renamed from: d */
-    public final long[] f8236d;
+    public final String f8256d;
 
     /* renamed from: e */
-    public final long[] f8237e;
+    public final int f8257e;
 
     /* renamed from: f */
-    public final long f8238f;
+    public final int f8258f;
 
-    public cf2(int[] iArr, long[] jArr, long[] jArr2, long[] jArr3) {
-        this.f8234b = iArr;
-        this.f8235c = jArr;
-        this.f8236d = jArr2;
-        this.f8237e = jArr3;
-        int length = iArr.length;
-        this.f8233a = length;
-        if (length <= 0) {
-            this.f8238f = 0L;
-        } else {
-            int i = length - 1;
-            this.f8238f = jArr2[i] + jArr3[i];
+    /* JADX WARN: Removed duplicated region for block: B:24:0x0056  */
+    /* JADX WARN: Removed duplicated region for block: B:27:0x006d  */
+    /* JADX WARN: Removed duplicated region for block: B:30:0x0076  */
+    /* JADX WARN: Removed duplicated region for block: B:33:0x007d  */
+    /* JADX WARN: Removed duplicated region for block: B:37:0x0099  */
+    /* JADX WARN: Removed duplicated region for block: B:41:0x00bf  */
+    /* JADX WARN: Removed duplicated region for block: B:44:0x00d2  */
+    /* JADX WARN: Removed duplicated region for block: B:45:0x00c7  */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public cf2(bf2 bf2Var) {
+        String str;
+        int i;
+        fr6 fr6Var;
+        Bundle bundle;
+        StringBuilder sb;
+        StringBuilder sb2;
+        String str2;
+        String str3;
+        int i2;
+        str = (String) bf2Var.f5136c;
+        this.f8253a = str;
+        str.getClass();
+        i = 3;
+        switch (str) {
+            case "image/jpeg":
+            case "image/png":
+                i = 4;
+                fr6Var = (fr6) bf2Var.f5141h;
+                fr6Var = fr6Var == null ? new fr6(i) : fr6Var;
+                bundle = fr6Var.f19097b;
+                sb = new StringBuilder();
+                sb2 = new StringBuilder();
+                str2 = (String) bf2Var.f5138e;
+                if (str2 != null) {
+                    sb.append(str2);
+                }
+                str3 = (String) bf2Var.f5139f;
+                if (str3 != null) {
+                    sb2.append(str3);
+                }
+                i2 = bf2Var.f5134a;
+                if (i2 != 0 && bf2Var.f5135b != 0) {
+                    fr6.m7382d(2, "com.google.android.gms.cast.metadata.WIDTH");
+                    bundle.putInt("com.google.android.gms.cast.metadata.WIDTH", i2);
+                    int i3 = bf2Var.f5135b;
+                    fr6.m7382d(2, "com.google.android.gms.cast.metadata.HEIGHT");
+                    bundle.putInt("com.google.android.gms.cast.metadata.HEIGHT", i3);
+                    if (sb2.length() > 0) {
+                        sb2.append(' ');
+                    }
+                    sb2.append("(");
+                    sb2.append(bf2Var.f5134a);
+                    sb2.append("x");
+                    sb2.append(bf2Var.f5135b);
+                    sb2.append(")");
+                }
+                if (sb.length() > 0) {
+                    fr6Var.m7384b("com.google.android.gms.cast.metadata.TITLE", sb.toString());
+                } else {
+                    fr6Var.m7384b("com.google.android.gms.cast.metadata.TITLE", "No Title");
+                }
+                if (sb2.length() > 0) {
+                    fr6Var.m7384b("com.google.android.gms.cast.metadata.SUBTITLE", sb2.toString());
+                    break;
+                }
+                break;
+            case "application/x-mpegURL":
+            case "video/mp4":
+                i = 1;
+                fr6Var = (fr6) bf2Var.f5141h;
+                if (fr6Var == null) {
+                }
+                bundle = fr6Var.f19097b;
+                sb = new StringBuilder();
+                sb2 = new StringBuilder();
+                str2 = (String) bf2Var.f5138e;
+                if (str2 != null) {
+                }
+                str3 = (String) bf2Var.f5139f;
+                if (str3 != null) {
+                }
+                i2 = bf2Var.f5134a;
+                if (i2 != 0) {
+                    fr6.m7382d(2, "com.google.android.gms.cast.metadata.WIDTH");
+                    bundle.putInt("com.google.android.gms.cast.metadata.WIDTH", i2);
+                    int i32 = bf2Var.f5135b;
+                    fr6.m7382d(2, "com.google.android.gms.cast.metadata.HEIGHT");
+                    bundle.putInt("com.google.android.gms.cast.metadata.HEIGHT", i32);
+                    if (sb2.length() > 0) {
+                    }
+                    sb2.append("(");
+                    sb2.append(bf2Var.f5134a);
+                    sb2.append("x");
+                    sb2.append(bf2Var.f5135b);
+                    sb2.append(")");
+                    break;
+                }
+                if (sb.length() > 0) {
+                }
+                if (sb2.length() > 0) {
+                }
+                break;
+            default:
+                if (!str.startsWith("audio/")) {
+                    fr6Var = null;
+                    break;
+                }
+                fr6Var = (fr6) bf2Var.f5141h;
+                if (fr6Var == null) {
+                }
+                bundle = fr6Var.f19097b;
+                sb = new StringBuilder();
+                sb2 = new StringBuilder();
+                str2 = (String) bf2Var.f5138e;
+                if (str2 != null) {
+                }
+                str3 = (String) bf2Var.f5139f;
+                if (str3 != null) {
+                }
+                i2 = bf2Var.f5134a;
+                if (i2 != 0) {
+                }
+                if (sb.length() > 0) {
+                }
+                if (sb2.length() > 0) {
+                }
+                break;
         }
-    }
-
-    @Override // p000.ow9
-    /* renamed from: d */
-    public final boolean mo472d() {
-        return true;
-    }
-
-    @Override // p000.ow9
-    /* renamed from: e */
-    public final boolean mo473e() {
-        return false;
-    }
-
-    @Override // p000.ow9
-    /* renamed from: f */
-    public final nw9 mo474f(long j) {
-        long[] jArr = this.f8237e;
-        int m15421f = m8c.m15421f(jArr, j, true);
-        long j2 = jArr[m15421f];
-        long[] jArr2 = this.f8235c;
-        qw9 qw9Var = new qw9(j2, jArr2[m15421f]);
-        if (j2 >= j || m15421f == this.f8233a - 1) {
-            return new nw9(qw9Var, qw9Var);
-        }
-        int i = m15421f + 1;
-        return new nw9(qw9Var, new qw9(jArr[i], jArr2[i]));
-    }
-
-    @Override // p000.ow9
-    /* renamed from: h */
-    public final long mo475h() {
-        return this.f8238f;
-    }
-
-    public final String toString() {
-        return "ChunkIndex(length=" + this.f8233a + ", sizes=" + Arrays.toString(this.f8234b) + ", offsets=" + Arrays.toString(this.f8235c) + ", timeUs=" + Arrays.toString(this.f8237e) + ", durationsUs=" + Arrays.toString(this.f8236d) + ")";
+        this.f8254b = fr6Var;
+        this.f8255c = (Uri) bf2Var.f5140g;
+        this.f8256d = (String) bf2Var.f5137d;
+        this.f8257e = bf2Var.f5134a;
+        this.f8258f = bf2Var.f5135b;
     }
 }

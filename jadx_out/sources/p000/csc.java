@@ -1,35 +1,27 @@
 package p000;
 
-import java.util.ArrayList;
-import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class csc {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class csc extends bsc {
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "account.emojiStatuses";
+    }
 
-    /* renamed from: a */
-    public final sv7 f10021a;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.hash = inputSerializedData.readInt64(z);
+        this.statuses = Vector.deserialize(inputSerializedData, new n3c((byte) 26), z);
+    }
 
-    /* renamed from: b */
-    public final String f10022b;
-
-    /* renamed from: c */
-    public String f10023c;
-
-    /* renamed from: d */
-    public final ArrayList f10024d = new ArrayList();
-
-    /* renamed from: e */
-    public TLRPC.Document f10025e;
-
-    /* renamed from: f */
-    public Object f10026f;
-
-    /* renamed from: g */
-    public boolean f10027g;
-
-    public csc(sv7 sv7Var, String str) {
-        this.f10021a = sv7Var;
-        this.f10022b = str;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1866176559);
+        outputSerializedData.writeInt64(this.hash);
+        Vector.serialize(outputSerializedData, this.statuses);
     }
 }

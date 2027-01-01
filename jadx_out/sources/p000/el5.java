@@ -1,35 +1,37 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.os.Parcel;
+import android.os.Parcelable;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class el5 {
+public final class el5 extends AbstractC0005a4 {
+    public static final Parcelable.Creator<el5> CREATOR = new kog((byte) 21);
 
     /* renamed from: a */
-    public final Object f15767a;
+    public final int f15738a;
 
     /* renamed from: b */
-    public final Object f15768b;
+    public final int f15739b;
 
     /* renamed from: c */
-    public final Object f15769c;
+    public final int f15740c;
 
-    public el5(Object obj, Object obj2, Object obj3) {
-        this.f15767a = obj;
-        this.f15768b = obj2;
-        this.f15769c = obj3;
+    public el5(int i, int i2, int i3) {
+        this.f15738a = i;
+        this.f15739b = i2;
+        this.f15740c = i3;
     }
 
-    /* renamed from: a */
-    public final IllegalArgumentException m6664a() {
-        StringBuilder sb = new StringBuilder("Multiple entries with same key: ");
-        Object obj = this.f15767a;
-        sb.append(obj);
-        sb.append("=");
-        sb.append(this.f15768b);
-        sb.append(" and ");
-        sb.append(obj);
-        sb.append("=");
-        sb.append(this.f15769c);
-        return new IllegalArgumentException(sb.toString());
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14529q(parcel, 2, 4);
+        parcel.writeInt(this.f15738a);
+        kjh.m14529q(parcel, 3, 4);
+        parcel.writeInt(this.f15739b);
+        kjh.m14529q(parcel, 4, 4);
+        parcel.writeInt(this.f15740c);
+        kjh.m14531s(parcel, m14530r);
     }
 }

@@ -1,0 +1,135 @@
+.class public final synthetic Lmz8;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Lrwe;
+.implements Lswe;
+
+
+# instance fields
+.field public final synthetic a:Lrz8;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lrz8;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lmz8;->a:Lrz8;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final f(Ltre;Landroid/view/View;Ljava/lang/Integer;Ljava/lang/Float;Ljava/lang/Float;)Ljava/lang/Boolean;
+    .locals 0
+
+    .line 1
+    iget p3, p1, Lha;->a:I
+
+    .line 2
+    .line 3
+    const/16 p4, 0x10
+
+    .line 4
+    .line 5
+    const/4 p5, 0x0
+
+    .line 6
+    if-ne p3, p4, :cond_1
+
+    .line 7
+    .line 8
+    iget-object p3, p1, Ltre;->H:Ljava/lang/Object;
+
+    .line 9
+    .line 10
+    instance-of p4, p3, Luz8;
+
+    .line 11
+    .line 12
+    if-eqz p4, :cond_0
+
+    .line 13
+    .line 14
+    check-cast p3, Luz8;
+
+    .line 15
+    .line 16
+    iget-boolean p3, p3, Luz8;->g:Z
+
+    .line 17
+    .line 18
+    if-nez p3, :cond_1
+
+    .line 19
+    .line 20
+    :cond_0
+    iget-object p0, p0, Lmz8;->a:Lrz8;
+
+    .line 21
+    .line 22
+    invoke-virtual {p0, p1, p2}, Lrz8;->q0(Ltre;Landroid/view/View;)V
+
+    .line 23
+    .line 24
+    .line 25
+    const/4 p5, 0x1
+
+    .line 26
+    :cond_1
+    invoke-static {p5}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object p0
+
+    .line 30
+    return-object p0
+.end method
+
+.method public final k(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Number;Ljava/io/Serializable;Ljava/io/Serializable;)V
+    .locals 0
+
+    .line 1
+    check-cast p1, Ltre;
+
+    .line 2
+    .line 3
+    check-cast p2, Landroid/view/View;
+
+    .line 4
+    .line 5
+    check-cast p3, Ljava/lang/Integer;
+
+    .line 6
+    .line 7
+    check-cast p4, Ljava/lang/Float;
+
+    .line 8
+    .line 9
+    check-cast p5, Ljava/lang/Float;
+
+    .line 10
+    .line 11
+    iget-object p0, p0, Lmz8;->a:Lrz8;
+
+    .line 12
+    .line 13
+    invoke-virtual {p0, p1, p2}, Lrz8;->o0(Ltre;Landroid/view/View;)V
+
+    .line 14
+    .line 15
+    .line 16
+    return-void
+.end method

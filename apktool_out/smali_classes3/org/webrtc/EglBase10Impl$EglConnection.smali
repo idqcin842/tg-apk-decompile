@@ -1,6 +1,6 @@
 .class public Lorg/webrtc/EglBase10Impl$EglConnection;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Lorg/webrtc/EglBase10$EglConnection;
@@ -70,11 +70,11 @@
     .line 79
     new-instance v0, Lorg/webrtc/RefCountDelegate;
 
-    new-instance v1, Lwh3;
+    new-instance v1, Lmk3;
 
-    const/4 v2, 0x4
+    const/4 v2, 0x2
 
-    invoke-direct {v1, v2}, Lwh3;-><init>(B)V
+    invoke-direct {v1, v2}, Lmk3;-><init>(B)V
 
     invoke-direct {v0, v1}, Lorg/webrtc/RefCountDelegate;-><init>(Ljava/lang/Runnable;)V
 
@@ -208,15 +208,15 @@
 
     .line 58
     .line 59
-    new-instance p2, Lmc3;
+    new-instance p2, Lm93;
 
     .line 60
     .line 61
-    const/16 v0, 0x15
+    const/16 v0, 0x19
 
     .line 62
     .line 63
-    invoke-direct {p2, p0, v0}, Lmc3;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {p2, p0, v0}, Lm93;-><init>(Ljava/lang/Object;B)V
 
     .line 64
     .line 65

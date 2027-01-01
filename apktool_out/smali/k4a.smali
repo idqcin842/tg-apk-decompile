@@ -1,189 +1,135 @@
 .class public final synthetic Lk4a;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lo8c;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Lh5a;
+.field public final synthetic a:B
 
-.field public final synthetic b:Lorg/telegram/tgnet/TLObject;
+.field public final synthetic b:Lh6a;
 
-.field public final synthetic c:Lw07;
+.field public final synthetic c:Lorg/telegram/tgnet/TLRPC$Message;
 
-.field public final synthetic d:Ljava/lang/String;
-
-.field public final synthetic e:Lt4a;
-
-.field public final synthetic f:Z
-
-.field public final synthetic g:Lt4a;
-
-.field public final synthetic h:Ljava/lang/Object;
-
-.field public final synthetic i:Ljava/util/HashMap;
-
-.field public final synthetic j:Z
+.field public final synthetic d:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(Lh5a;Lorg/telegram/tgnet/TLObject;Lw07;Ljava/lang/String;Lt4a;ZLt4a;Ljava/lang/Object;Ljava/util/HashMap;Z)V
+.method public synthetic constructor <init>(Lh6a;Lorg/telegram/tgnet/TLRPC$Message;ZB)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p4, p0, Lk4a;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lk4a;->b:Lh6a;
+
     .line 4
-    iput-object p1, p0, Lk4a;->a:Lh5a;
-
     .line 5
+    iput-object p2, p0, Lk4a;->c:Lorg/telegram/tgnet/TLRPC$Message;
+
     .line 6
-    iput-object p2, p0, Lk4a;->b:Lorg/telegram/tgnet/TLObject;
-
     .line 7
+    iput-boolean p3, p0, Lk4a;->d:Z
+
     .line 8
-    iput-object p3, p0, Lk4a;->c:Lw07;
-
     .line 9
-    .line 10
-    iput-object p4, p0, Lk4a;->d:Ljava/lang/String;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 10
     .line 11
     .line 12
-    iput-object p5, p0, Lk4a;->e:Lt4a;
-
-    .line 13
-    .line 14
-    iput-boolean p6, p0, Lk4a;->f:Z
-
-    .line 15
-    .line 16
-    iput-object p7, p0, Lk4a;->g:Lt4a;
-
-    .line 17
-    .line 18
-    iput-object p8, p0, Lk4a;->h:Ljava/lang/Object;
-
-    .line 19
-    .line 20
-    iput-object p9, p0, Lk4a;->i:Ljava/util/HashMap;
-
-    .line 21
-    .line 22
-    iput-boolean p10, p0, Lk4a;->j:Z
-
-    .line 23
-    .line 24
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 10
+.method public final run()V
+    .locals 3
 
     .line 1
-    check-cast p1, Lorg/telegram/tgnet/TLRPC$EmojiGameInfo;
+    iget-byte v0, p0, Lk4a;->a:B
 
     .line 2
     .line 3
-    check-cast p2, Lorg/telegram/tgnet/TLRPC$TL_error;
+    iget-boolean v1, p0, Lk4a;->d:Z
 
     .line 4
     .line 5
-    instance-of p2, p1, Lorg/telegram/tgnet/TLRPC$TL_emojiGameDiceInfo;
+    iget-object v2, p0, Lk4a;->c:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 6
     .line 7
-    if-eqz p2, :cond_1
+    iget-object p0, p0, Lk4a;->b:Lh6a;
 
     .line 8
     .line 9
-    check-cast p1, Lorg/telegram/tgnet/TLRPC$TL_emojiGameDiceInfo;
+    packed-switch v0, :pswitch_data_0
 
     .line 10
     .line 11
-    iget-object p1, p1, Lorg/telegram/tgnet/TLRPC$TL_emojiGameDiceInfo;->game_hash:Ljava/lang/String;
-
     .line 12
-    .line 13
-    iget-object p2, p0, Lk4a;->b:Lorg/telegram/tgnet/TLObject;
+    invoke-virtual {p0, v2, v1}, Lh6a;->f0(Lorg/telegram/tgnet/TLRPC$Message;Z)V
 
+    .line 13
     .line 14
     .line 15
-    move-object v1, p2
+    return-void
 
     .line 16
-    check-cast v1, Lorg/telegram/tgnet/TLRPC$TL_messages_sendMedia;
+    :pswitch_0
+    iget v0, v2, Lorg/telegram/tgnet/TLRPC$Message;->id:I
 
     .line 17
     .line 18
-    iget-object p2, v1, Lorg/telegram/tgnet/TLRPC$TL_messages_sendMedia;->media:Lorg/telegram/tgnet/TLRPC$InputMedia;
+    invoke-virtual {p0, v0}, Lh6a;->c0(I)V
 
     .line 19
     .line 20
-    instance-of v0, p2, Lorg/telegram/tgnet/TLRPC$TL_inputMediaStakeDice;
-
     .line 21
+    iget v0, v2, Lorg/telegram/tgnet/TLRPC$Message;->id:I
+
     .line 22
-    if-eqz v0, :cond_0
-
     .line 23
-    .line 24
-    check-cast p2, Lorg/telegram/tgnet/TLRPC$TL_inputMediaStakeDice;
+    invoke-virtual {p0, v0, v1}, Lh6a;->h0(IZ)Lorg/telegram/tgnet/TLRPC$Message;
 
+    .line 24
     .line 25
     .line 26
-    iput-object p1, p2, Lorg/telegram/tgnet/TLRPC$TL_inputMediaStakeDice;->game_hash:Ljava/lang/String;
+    return-void
 
     .line 27
+    :pswitch_1
+    iget v0, v2, Lorg/telegram/tgnet/TLRPC$Message;->id:I
+
     .line 28
-    :cond_0
-    iget-object v0, p0, Lk4a;->a:Lh5a;
-
     .line 29
-    .line 30
-    iget-object v2, p0, Lk4a;->c:Lw07;
+    invoke-virtual {p0, v0}, Lh6a;->c0(I)V
 
+    .line 30
     .line 31
     .line 32
-    iget-object v3, p0, Lk4a;->d:Ljava/lang/String;
+    iget v0, v2, Lorg/telegram/tgnet/TLRPC$Message;->id:I
 
     .line 33
     .line 34
-    iget-object v4, p0, Lk4a;->e:Lt4a;
+    invoke-virtual {p0, v0, v1}, Lh6a;->h0(IZ)Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 35
     .line 36
-    iget-boolean v5, p0, Lk4a;->f:Z
-
     .line 37
+    return-void
+
     .line 38
-    iget-object v6, p0, Lk4a;->g:Lt4a;
+    nop
 
     .line 39
-    .line 40
-    iget-object v7, p0, Lk4a;->h:Ljava/lang/Object;
-
-    .line 41
-    .line 42
-    iget-object v8, p0, Lk4a;->i:Ljava/util/HashMap;
-
-    .line 43
-    .line 44
-    iget-boolean v9, p0, Lk4a;->j:Z
-
-    .line 45
-    .line 46
-    invoke-virtual/range {v0 .. v9}, Lh5a;->N(Lorg/telegram/tgnet/TLObject;Lw07;Ljava/lang/String;Lt4a;ZLt4a;Ljava/lang/Object;Ljava/util/HashMap;Z)V
-
-    .line 47
-    .line 48
-    .line 49
-    :cond_1
-    return-void
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

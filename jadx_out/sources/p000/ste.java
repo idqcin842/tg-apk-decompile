@@ -1,22 +1,115 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.os.Build;
+import android.text.Spannable;
+import android.text.SpannableString;
+import java.util.stream.IntStream;
+import p003j$.util.stream.IntStream;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class ste implements lo7 {
+public final class ste implements Spannable {
 
     /* renamed from: a */
-    public static final ste f67625a = new ste();
+    public boolean f70447a = false;
 
-    static {
-        eqb.m6874x(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, new ygd(1)), 2)), 3)), 4)), 5)));
+    /* renamed from: b */
+    public Spannable f70448b;
+
+    public ste(CharSequence charSequence) {
+        this.f70448b = new SpannableString(charSequence);
     }
 
-    @Override // p000.uy3
     /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    public final void m27332a() {
+        Spannable spannable = this.f70448b;
+        if (!this.f70447a) {
+            byte b = 27;
+            if ((Build.VERSION.SDK_INT < 28 ? new xuh(b) : new rte(b)).mo26330t3(spannable)) {
+                this.f70448b = new SpannableString(spannable);
+            }
         }
-        throw null;
+        this.f70447a = true;
+    }
+
+    @Override // java.lang.CharSequence
+    public final char charAt(int i) {
+        return this.f70448b.charAt(i);
+    }
+
+    @Override // java.lang.CharSequence
+    public final /* synthetic */ IntStream chars() {
+        return IntStream.Wrapper.convert(chars());
+    }
+
+    @Override // java.lang.CharSequence
+    public final /* synthetic */ java.util.stream.IntStream codePoints() {
+        return IntStream.Wrapper.convert(codePoints());
+    }
+
+    @Override // android.text.Spanned
+    public final int getSpanEnd(Object obj) {
+        return this.f70448b.getSpanEnd(obj);
+    }
+
+    @Override // android.text.Spanned
+    public final int getSpanFlags(Object obj) {
+        return this.f70448b.getSpanFlags(obj);
+    }
+
+    @Override // android.text.Spanned
+    public final int getSpanStart(Object obj) {
+        return this.f70448b.getSpanStart(obj);
+    }
+
+    @Override // android.text.Spanned
+    public final Object[] getSpans(int i, int i2, Class cls) {
+        return this.f70448b.getSpans(i, i2, cls);
+    }
+
+    @Override // java.lang.CharSequence
+    public final int length() {
+        return this.f70448b.length();
+    }
+
+    @Override // android.text.Spanned
+    public final int nextSpanTransition(int i, int i2, Class cls) {
+        return this.f70448b.nextSpanTransition(i, i2, cls);
+    }
+
+    @Override // android.text.Spannable
+    public final void removeSpan(Object obj) {
+        m27332a();
+        this.f70448b.removeSpan(obj);
+    }
+
+    @Override // android.text.Spannable
+    public final void setSpan(Object obj, int i, int i2, int i3) {
+        m27332a();
+        this.f70448b.setSpan(obj, i, i2, i3);
+    }
+
+    @Override // java.lang.CharSequence
+    public final CharSequence subSequence(int i, int i2) {
+        return this.f70448b.subSequence(i, i2);
+    }
+
+    @Override // java.lang.CharSequence
+    public final String toString() {
+        return this.f70448b.toString();
+    }
+
+    @Override // java.lang.CharSequence
+    public final p003j$.util.stream.IntStream chars() {
+        return tf0.m27786b(this.f70448b);
+    }
+
+    @Override // java.lang.CharSequence
+    public final p003j$.util.stream.IntStream codePoints() {
+        return tf0.m27787c(this.f70448b);
+    }
+
+    public ste(Spannable spannable) {
+        this.f70448b = spannable;
     }
 }

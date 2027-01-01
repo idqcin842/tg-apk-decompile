@@ -1,77 +1,128 @@
 package p000;
 
-import android.animation.ValueAnimator;
 import android.app.Activity;
-import android.widget.FrameLayout;
+import android.content.Context;
+import android.graphics.Point;
+import android.view.KeyEvent;
+import android.view.ViewGroup;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class oi2 extends FrameLayout {
-
-    /* renamed from: a */
-    public final C1666vw f49080a;
-
-    /* renamed from: b */
-    public ki2 f49081b;
+public final class oi2 extends s59 {
 
     /* renamed from: c */
-    public v8c f49082c;
+    public final /* synthetic */ byte f50922c;
 
     /* renamed from: d */
-    public float f49083d;
+    public final /* synthetic */ Context f50923d;
 
     /* renamed from: e */
-    public boolean f49084e;
+    public final /* synthetic */ Object f50924e;
 
     /* renamed from: f */
-    public ValueAnimator f49085f;
+    public final /* synthetic */ KeyEvent.Callback f50925f;
 
-    public oi2(Activity activity, dg4 dg4Var) {
-        super(activity);
-        C1666vw c1666vw = new C1666vw(this, activity);
-        this.f49080a = c1666vw;
-        c1666vw.setAdapter(new mi2(this, activity, dg4Var, (byte) 0));
-        c1666vw.setLayoutManager(new c16(0, false));
-        c1666vw.setClipToPadding(false);
-        c1666vw.setVisibility(8);
-        c1666vw.setWillNotDraw(false);
-        c1666vw.setOnItemClickListener(new C1596u(this, (byte) 14));
-        addView(c1666vw, ame.m1236c(56.0f, -1));
+    public /* synthetic */ oi2(KeyEvent.Callback callback, Context context, Object obj, byte b) {
+        this.f50922c = b;
+        this.f50925f = callback;
+        this.f50923d = context;
+        this.f50924e = obj;
     }
 
-    /* renamed from: a */
-    public final void m17706a(boolean z, boolean z2) {
-        ValueAnimator valueAnimator = this.f49085f;
-        if (valueAnimator != null) {
-            valueAnimator.cancel();
+    @Override // p000.s59
+    /* renamed from: b */
+    public final int mo91b() {
+        switch (this.f50922c) {
+            case 0:
+                return mi2.m16660a().size();
+            default:
+                return ((f47) this.f50925f).f17210Q.size();
         }
-        if (this.f49084e == z) {
-            return;
-        }
-        this.f49084e = z;
-        C1666vw c1666vw = this.f49080a;
-        if (!z2) {
-            this.f49083d = z ? 1.0f : 0.0f;
-            c1666vw.invalidate();
-            c1666vw.setVisibility(z ? 0 : 8);
-            return;
-        }
-        c1666vw.setVisibility(0);
-        ValueAnimator ofFloat = ValueAnimator.ofFloat(this.f49083d, z ? 1.0f : 0.0f);
-        this.f49085f = ofFloat;
-        ofFloat.addUpdateListener(new ap1(this, (byte) 16));
-        this.f49085f.addListener(new C1752y7((byte) 21, (Object) this, z));
-        this.f49085f.setInterpolator(d03.f10810h);
-        this.f49085f.setDuration(340L);
-        this.f49085f.start();
     }
 
-    public void setOnLayoutClick(v8c v8cVar) {
-        this.f49082c = v8cVar;
+    @Override // p000.s59
+    /* renamed from: t */
+    public final void mo93t(o69 o69Var, int i) {
+        byte b = this.f50922c;
+        KeyEvent.Callback callback = this.f50925f;
+        int i2 = 0;
+        switch (b) {
+            case 0:
+                pi2 pi2Var = (pi2) o69Var.f49577a;
+                mi2 mi2Var = (mi2) mi2.m16660a().get(i);
+                boolean z = i == pi2Var.f59362s;
+                pi2Var.setDrawable(new ni2(mi2Var, false));
+                pi2Var.m11762b(mi2Var.equals(((qi2) callback).f63081b), z);
+                pi2Var.f59362s = i;
+                break;
+            default:
+                f47 f47Var = (f47) callback;
+                ArrayList arrayList = f47Var.f17210Q;
+                h27 h27Var = (h27) arrayList.get((mo91b() - 1) - i);
+                g92 g92Var = (g92) o69Var.f49577a;
+                c27 m6720j = f47Var.m6720j(h27Var);
+                g92Var.setInvalidatesParent(m6720j != null);
+                g92Var.mo7893M3(h27Var, m6720j, false, false, false);
+                if (!f47Var.f17212S.m13137i() && arrayList.size() >= 10) {
+                    i2 = arrayList.size() % 10;
+                }
+                if (i == i2 && !h27Var.mo9782C5()) {
+                    f47Var.f17213T = g92Var;
+                    Point point = AbstractC0361gm.f23080q;
+                    g92Var.m7906P3(point.x, point.y);
+                    f47Var.f17214U = h27Var.m9922j1();
+                    break;
+                }
+                break;
+        }
     }
 
-    public void setSelected(ki2 ki2Var) {
-        this.f49081b = ki2Var;
-        AbstractC1097nl.m16704X3(this.f49080a);
+    @Override // p000.s59
+    /* renamed from: x */
+    public final o69 mo94x(ViewGroup viewGroup, int i) {
+        byte b = this.f50922c;
+        Context context = this.f50923d;
+        switch (b) {
+            case 0:
+                pi2 pi2Var = new pi2((Activity) context);
+                pi2Var.setLayoutParams(new a69(AbstractC0361gm.m8796M(46.0f), AbstractC0361gm.m8796M(56.0f)));
+                pi2Var.setBackground(w7e.m30844d0(553648127, 1, -1));
+                return new y49(pi2Var);
+            default:
+                f47 f47Var = (f47) this.f50925f;
+                e47 e47Var = new e47(f47Var, context, f47Var.f17224c, (s7e) this.f50924e);
+                e47Var.setDelegate(new bh2());
+                return new y49(e47Var);
+        }
+    }
+
+    @Override // p000.s59
+    /* renamed from: y */
+    public final void mo95y(o69 o69Var) {
+        switch (this.f50922c) {
+            case 0:
+                pi2 pi2Var = (pi2) o69Var.f49577a;
+                ((wh4) this.f50924e).m31063a(pi2Var);
+                int i = pi2Var.f59362s;
+                if (i >= 0 && i < mi2.m16660a().size()) {
+                    mi2 mi2Var = (mi2) mi2.m16660a().get(pi2Var.f59362s);
+                    pi2Var.setDrawable(new ni2(mi2Var, false));
+                    pi2Var.m11762b(mi2Var.equals(((qi2) this.f50925f).f63081b), false);
+                    break;
+                }
+                break;
+        }
+    }
+
+    @Override // p000.s59
+    /* renamed from: z */
+    public final void mo4706z(o69 o69Var) {
+        switch (this.f50922c) {
+            case 0:
+                wh4 wh4Var = (wh4) this.f50924e;
+                wh4Var.f82895d.remove((pi2) o69Var.f49577a);
+                break;
+        }
     }
 }

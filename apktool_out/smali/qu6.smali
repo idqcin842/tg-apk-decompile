@@ -1,187 +1,191 @@
 .class public final Lqu6;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+
+# static fields
+.field public static final c:Ljava/lang/Object;
+
+.field public static final d:Ljava/util/HashMap;
 
 
 # instance fields
-.field public a:Luu6;
+.field public final a:Lpv6;
+
+.field public b:Lmu6;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;II)V
-    .locals 2
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    const/4 v0, 0x0
-
-    .line 5
-    if-eqz p1, :cond_2
-
-    .line 6
-    .line 7
-    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    .line 8
-    .line 9
-    .line 10
-    move-result v1
-
-    .line 11
-    if-nez v1, :cond_1
-
-    .line 12
-    .line 13
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    .line 14
-    .line 15
-    const/16 v1, 0x1c
-
-    .line 16
-    .line 17
-    if-lt v0, v1, :cond_0
-
-    .line 18
-    .line 19
-    new-instance v0, Ltu6;
-
-    .line 20
-    .line 21
-    invoke-direct {v0, p1, p2, p3}, Luu6;-><init>(Ljava/lang/String;II)V
-
-    .line 22
-    .line 23
-    .line 24
-    invoke-static {p2, p3, p1}, Lxz4;->b(IILjava/lang/String;)V
-
-    .line 25
-    .line 26
-    .line 27
-    iput-object v0, p0, Lqu6;->a:Luu6;
-
-    .line 28
-    .line 29
-    return-void
-
-    .line 30
-    :cond_0
-    new-instance v0, Luu6;
-
-    .line 31
-    .line 32
-    invoke-direct {v0, p1, p2, p3}, Luu6;-><init>(Ljava/lang/String;II)V
-
-    .line 33
-    .line 34
-    .line 35
-    iput-object v0, p0, Lqu6;->a:Luu6;
-
-    .line 36
-    .line 37
-    return-void
-
-    .line 38
-    :cond_1
-    const-string p0, "packageName should be nonempty"
-
-    .line 39
-    .line 40
-    invoke-static {p0}, Lix5;->k(Ljava/lang/String;)V
-
-    .line 41
-    .line 42
-    .line 43
-    throw v0
-
-    .line 44
-    :cond_2
-    const-string p0, "package shouldn\'t be null"
-
-    .line 45
-    .line 46
-    invoke-static {p0}, Lrwc;->c(Ljava/lang/String;)V
-
-    .line 47
-    .line 48
-    .line 49
-    throw v0
-.end method
-
-
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
+.method static constructor <clinit>()V
     .locals 1
 
     .line 1
-    if-ne p0, p1, :cond_0
+    new-instance v0, Ljava/lang/Object;
 
     .line 2
     .line 3
-    const/4 p0, 0x1
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 4
-    return p0
-
     .line 5
-    :cond_0
-    instance-of v0, p1, Lqu6;
-
     .line 6
+    sput-object v0, Lqu6;->c:Ljava/lang/Object;
+
     .line 7
-    if-nez v0, :cond_1
-
     .line 8
-    .line 9
-    const/4 p0, 0x0
+    new-instance v0, Ljava/util/HashMap;
 
+    .line 9
     .line 10
-    return p0
+    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
 
     .line 11
-    :cond_1
-    iget-object p0, p0, Lqu6;->a:Luu6;
-
     .line 12
     .line 13
-    check-cast p1, Lqu6;
+    sput-object v0, Lqu6;->d:Ljava/util/HashMap;
 
     .line 14
     .line 15
-    iget-object p1, p1, Lqu6;->a:Luu6;
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Ljava/lang/String;Lrf8;Ls79;Ls79;Ls79;Lk3i;Landroid/os/Bundle;Landroid/os/Bundle;Lzh0;)V
+    .locals 12
+
+    .line 1
+    const-string v0, "Session ID must be unique. ID="
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sget-object v2, Lqu6;->c:Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    monitor-enter v2
+
+    .line 9
+    :try_start_0
+    sget-object v4, Lqu6;->d:Ljava/util/HashMap;
+
+    .line 10
+    .line 11
+    invoke-virtual {v4, p2}, Ljava/util/HashMap;->containsKey(Ljava/lang/Object;)Z
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v5
+
+    .line 15
+    if-nez v5, :cond_0
 
     .line 16
     .line 17
-    invoke-virtual {p0, p1}, Luu6;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v4, p2, p0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 18
     .line 19
     .line 20
-    move-result p0
+    monitor-exit v2
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 21
-    return p0
-.end method
+    new-instance v0, Lpv6;
 
-.method public final hashCode()I
-    .locals 0
+    .line 22
+    .line 23
+    move-object v1, p0
 
-    .line 1
-    iget-object p0, p0, Lqu6;->a:Luu6;
+    .line 24
+    move-object v2, p1
 
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Luu6;->hashCode()I
+    .line 25
+    move-object v3, p2
 
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
+    .line 26
+    move-object v4, p3
 
-    .line 7
-    return p0
+    .line 27
+    move-object/from16 v5, p4
+
+    .line 28
+    .line 29
+    move-object/from16 v6, p5
+
+    .line 30
+    .line 31
+    move-object/from16 v7, p6
+
+    .line 32
+    .line 33
+    move-object/from16 v8, p7
+
+    .line 34
+    .line 35
+    move-object/from16 v9, p8
+
+    .line 36
+    .line 37
+    move-object/from16 v10, p9
+
+    .line 38
+    .line 39
+    move-object/from16 v11, p10
+
+    .line 40
+    .line 41
+    invoke-direct/range {v0 .. v11}, Lpv6;-><init>(Lqu6;Landroid/content/Context;Ljava/lang/String;Lrf8;Ls79;Ls79;Ls79;Lk3i;Landroid/os/Bundle;Landroid/os/Bundle;Lzh0;)V
+
+    .line 42
+    .line 43
+    .line 44
+    iput-object v0, p0, Lqu6;->a:Lpv6;
+
+    .line 45
+    .line 46
+    return-void
+
+    .line 47
+    :cond_0
+    :try_start_1
+    new-instance v1, Ljava/lang/IllegalStateException;
+
+    .line 48
+    .line 49
+    invoke-virtual {v0, p2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object v0
+
+    .line 53
+    invoke-direct {v1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 54
+    .line 55
+    .line 56
+    throw v1
+
+    .line 57
+    :goto_0
+    monitor-exit v2
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 58
+    throw v0
+
+    .line 59
+    :catchall_0
+    move-exception v0
+
+    .line 60
+    goto :goto_0
 .end method

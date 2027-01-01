@@ -1,101 +1,131 @@
 package p000;
 
-import java.util.LinkedHashMap;
-import java.util.concurrent.atomic.AtomicBoolean;
+import android.app.Dialog;
+import android.os.Bundle;
+import android.view.View;
+import android.widget.LinearLayout;
+import java.util.ArrayList;
+import org.telegram.p006ui.ProfileActivity;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class qh8 extends hcb implements tn4 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class qh8 implements View.OnClickListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f59769a;
+    public final /* synthetic */ byte f63043a;
 
     /* renamed from: b */
-    public boolean f59770b;
+    public final /* synthetic */ n37 f63044b;
 
     /* renamed from: c */
-    public /* synthetic */ Object f59771c;
+    public final /* synthetic */ pr1 f63045c;
 
     /* renamed from: d */
-    public final /* synthetic */ tn4 f59772d;
+    public final /* synthetic */ o59 f63046d;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ qh8(tn4 tn4Var, ju2 ju2Var, byte b) {
-        super(2, ju2Var);
-        this.f59769a = b;
-        this.f59772d = tn4Var;
+    /* renamed from: e */
+    public final /* synthetic */ LinearLayout f63047e;
+
+    /* renamed from: f */
+    public final /* synthetic */ ht5 f63048f;
+
+    /* renamed from: h */
+    public final /* synthetic */ ht5 f63049h;
+
+    /* renamed from: n */
+    public final /* synthetic */ Dialog f63050n;
+
+    public /* synthetic */ qh8(Dialog dialog, n37 n37Var, pr1 pr1Var, o59 o59Var, LinearLayout linearLayout, ht5 ht5Var, ht5 ht5Var2, byte b) {
+        this.f63043a = b;
+        this.f63050n = dialog;
+        this.f63044b = n37Var;
+        this.f63045c = pr1Var;
+        this.f63046d = o59Var;
+        this.f63047e = linearLayout;
+        this.f63048f = ht5Var;
+        this.f63049h = ht5Var2;
     }
 
-    @Override // p000.cd0
-    public final ju2 create(Object obj, ju2 ju2Var) {
-        byte b = this.f59769a;
-        tn4 tn4Var = this.f59772d;
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        byte b = this.f63043a;
+        ht5 ht5Var = this.f63049h;
+        ht5 ht5Var2 = this.f63048f;
+        LinearLayout linearLayout = this.f63047e;
+        n37 n37Var = this.f63044b;
+        pr1 pr1Var = this.f63045c;
+        Dialog dialog = this.f63050n;
+        o59 o59Var = this.f63046d;
         switch (b) {
             case 0:
-                qh8 qh8Var = new qh8(tn4Var, ju2Var, (byte) 0);
-                qh8Var.f59771c = obj;
-                return qh8Var;
-            default:
-                qh8 qh8Var2 = new qh8(tn4Var, ju2Var, (byte) 1);
-                qh8Var2.f59771c = obj;
-                return qh8Var2;
-        }
-    }
-
-    @Override // p000.tn4
-    public final Object invoke(Object obj, Object obj2) {
-        byte b = this.f59769a;
-        k5c k5cVar = k5c.f35904a;
-        mf7 mf7Var = (mf7) obj;
-        ju2 ju2Var = (ju2) obj2;
-        switch (b) {
-        }
-        return ((qh8) create(mf7Var, ju2Var)).invokeSuspend(k5cVar);
-    }
-
-    @Override // p000.cd0
-    public final Object invokeSuspend(Object obj) {
-        byte b = this.f59769a;
-        tn4 tn4Var = this.f59772d;
-        fv2 fv2Var = fv2.f19799a;
-        switch (b) {
-            case 0:
-                boolean z = this.f59770b;
-                if (!z) {
-                    bse.m3238b(obj);
-                    mf7 mf7Var = (mf7) this.f59771c;
-                    this.f59770b = true;
-                    obj = tn4Var.invoke(mf7Var, this);
-                    if (obj == fv2Var) {
-                        return fv2Var;
+                vh8 vh8Var = (vh8) dialog;
+                ArrayList arrayList = n37Var.f45648b;
+                ArrayList arrayList2 = n37Var.f45649c;
+                if (!arrayList2.isEmpty()) {
+                    if (arrayList2.size() == 1 && (arrayList.size() <= 0 || ((Integer) arrayList.get(0)).intValue() <= 0)) {
+                        TLObject tLObject = (TLObject) arrayList2.get(0);
+                        if (tLObject != null) {
+                            Bundle bundle = new Bundle();
+                            if (tLObject instanceof ioc) {
+                                bundle.putLong("user_id", ((ioc) tLObject).f30950id);
+                            } else if (tLObject instanceof kjb) {
+                                bundle.putLong("chat_id", ((kjb) tLObject).f37727id);
+                            }
+                            pr1Var.presentFragment(new ProfileActivity(bundle, null));
+                            vh8Var.m30122b(false);
+                            break;
+                        }
+                    } else {
+                        if (gca.f21822Y0 > 0 && pr1Var.f60713q1.getKeyboardHeight() < AbstractC0361gm.m8796M(20.0f)) {
+                            j01 m24325t = new q01(dz0.m5584a(vh8Var.getContext()), vh8Var.f79022b).m24325t(AbstractC0361gm.m8854X2(x96.m31732M0(2131748127, null)), null);
+                            pr1Var.f60184G1 = m24325t;
+                            m24325t.f32721j = 4000;
+                            m24325t.mo11281j();
+                            gca.m8215R(gca.f21822Y0 - 1);
+                        }
+                        o59Var.requestLayout();
+                        linearLayout.requestLayout();
+                        o59Var.getAdapter().mo801f();
+                        ht5Var2.m11009N(ht5Var);
+                        break;
                     }
-                } else {
-                    if (!z) {
-                        wdb.m29485b("call to 'resume' before 'invoke' with coroutine");
-                        return null;
-                    }
-                    bse.m3238b(obj);
                 }
-                mf7 mf7Var2 = (mf7) obj;
-                mf7Var2.getClass();
-                ((AtomicBoolean) mf7Var2.f42211b.f62989b).set(true);
-                return mf7Var2;
+                break;
             default:
-                boolean z2 = this.f59770b;
-                if (!z2) {
-                    bse.m3238b(obj);
-                    mf7 mf7Var3 = new mf7(new LinkedHashMap(((mf7) this.f59771c).m15599a()), false);
-                    this.f59771c = mf7Var3;
-                    this.f59770b = true;
-                    return tn4Var.invoke(mf7Var3, this) == fv2Var ? fv2Var : mf7Var3;
+                fde fdeVar = (fde) dialog;
+                ArrayList arrayList3 = n37Var.f45648b;
+                ArrayList arrayList4 = n37Var.f45649c;
+                if (!arrayList4.isEmpty()) {
+                    if (arrayList4.size() == 1 && (arrayList3.size() <= 0 || ((Integer) arrayList3.get(0)).intValue() <= 0)) {
+                        TLObject tLObject2 = (TLObject) arrayList4.get(0);
+                        if (tLObject2 != null) {
+                            Bundle bundle2 = new Bundle();
+                            if (tLObject2 instanceof ioc) {
+                                bundle2.putLong("user_id", ((ioc) tLObject2).f30950id);
+                            } else if (tLObject2 instanceof kjb) {
+                                bundle2.putLong("chat_id", ((kjb) tLObject2).f37727id);
+                            }
+                            pr1Var.presentFragment(new ProfileActivity(bundle2, null));
+                            fdeVar.m6950b(false);
+                            break;
+                        }
+                    } else {
+                        if (gca.f21822Y0 > 0 && pr1Var.f60713q1.getKeyboardHeight() < AbstractC0361gm.m8796M(20.0f)) {
+                            j01 m24325t2 = new q01(dz0.m5584a(fdeVar.getContext()), fdeVar.f18131a).m24325t(AbstractC0361gm.m8854X2(x96.m31732M0(2131748127, null)), null);
+                            pr1Var.f60184G1 = m24325t2;
+                            m24325t2.f32721j = 4000;
+                            m24325t2.mo11281j();
+                            gca.m8215R(gca.f21822Y0 - 1);
+                        }
+                        o59Var.requestLayout();
+                        linearLayout.requestLayout();
+                        o59Var.getAdapter().mo801f();
+                        ht5Var2.m11009N(ht5Var);
+                        break;
+                    }
                 }
-                if (!z2) {
-                    wdb.m29485b("call to 'resume' before 'invoke' with coroutine");
-                    return null;
-                }
-                mf7 mf7Var4 = (mf7) this.f59771c;
-                bse.m3238b(obj);
-                return mf7Var4;
+                break;
         }
     }
 }

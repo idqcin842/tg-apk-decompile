@@ -1,36 +1,39 @@
 package p000;
 
-import java.lang.ref.Reference;
-import java.lang.ref.ReferenceQueue;
-import java.util.List;
-import p003j$.util.concurrent.ConcurrentHashMap;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
+import org.telegram.tgnet.p005tl.TL_wallet;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class e1e extends e1f {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class e1e extends TLMethod {
+    public String bg_nft_address;
+    private int flags;
+    public ArrayList<dyb> stickers;
 
-    /* renamed from: a */
-    public final w3d f14229a = new w3d();
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return TL_wallet.card.TLdeserialize(inputSerializedData, i, z);
+    }
 
-    @Override // p000.e1f
-    /* renamed from: a */
-    public final void mo6087a(Exception exc) {
-        exc.printStackTrace();
-        w3d w3dVar = this.f14229a;
-        ConcurrentHashMap concurrentHashMap = (ConcurrentHashMap) w3dVar.f79339b;
-        ReferenceQueue referenceQueue = (ReferenceQueue) w3dVar.f79340c;
-        for (Reference poll = referenceQueue.poll(); poll != null; poll = referenceQueue.poll()) {
-            concurrentHashMap.remove(poll);
-        }
-        List<Throwable> list = (List) concurrentHashMap.get(new t0e(exc));
-        if (list == null) {
-            return;
-        }
-        synchronized (list) {
-            for (Throwable th : list) {
-                System.err.print("Suppressed: ");
-                th.printStackTrace();
-            }
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "wallet.setCardStickers";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(109382060);
+        int flag = TLObject.setFlag(this.flags, 1, this.bg_nft_address != null);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        Vector.serialize(outputSerializedData, this.stickers);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeString(this.bg_nft_address);
         }
     }
 }

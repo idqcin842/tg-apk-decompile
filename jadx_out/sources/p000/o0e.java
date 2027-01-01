@@ -1,36 +1,48 @@
 package p000;
 
-import java.io.PrintStream;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class o0e {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class o0e extends TLMethod {
+    public long hash;
 
-    /* renamed from: a */
-    public static final e1f f47472a;
+    /* renamed from: id */
+    public sxb f49006id;
+    public int limit;
+    public int offset;
 
-    static {
-        e1f i0eVar;
-        Integer num = null;
-        try {
-            try {
-                num = (Integer) Class.forName("android.os.Build$VERSION").getField("SDK_INT").get(null);
-            } catch (Exception e) {
-                System.err.println("Failed to retrieve value from android.os.Build$VERSION.SDK_INT due to the following exception.");
-                e.printStackTrace(System.err);
-            }
-            i0eVar = (num == null || num.intValue() < 19) ? !Boolean.getBoolean("com.google.devtools.build.android.desugar.runtime.twr_disable_mimic") ? new e1e() : new i0e((byte) 0) : new i0e((byte) 1);
-        } catch (Throwable th) {
-            PrintStream printStream = System.err;
-            String name = i0e.class.getName();
-            StringBuilder sb = new StringBuilder(name.length() + zk7.f90604P1);
-            sb.append("An error has occurred when initializing the try-with-resources desuguring strategy. The default strategy ");
-            sb.append(name);
-            sb.append("will be used. The error is: ");
-            printStream.println(sb.toString());
-            th.printStackTrace(System.err);
-            i0eVar = new i0e((byte) 0);
+    /* JADX WARN: Multi-variable type inference failed */
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        o7d o7dVar;
+        if (i == -477656412) {
+            o7dVar = new o7d();
+        } else if (i != 883094167) {
+            o7dVar = null;
+        } else {
+            n7d n7dVar = new n7d();
+            n7dVar.documents = new ArrayList<>();
+            o7dVar = n7dVar;
         }
-        f47472a = i0eVar;
+        return (m7d) TLObject.TLdeserialize("users.SavedMusic", o7dVar, inputSerializedData, i, z);
+    }
+
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "users.getSavedMusic";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(2022539235);
+        this.f49006id.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.offset);
+        outputSerializedData.writeInt32(this.limit);
+        outputSerializedData.writeInt64(this.hash);
     }
 }

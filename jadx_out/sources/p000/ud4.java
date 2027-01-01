@@ -1,18 +1,32 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ud4 extends lb9 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public interface ud4 {
+    /* renamed from: a */
+    void mo5108a(float f);
 
     /* renamed from: c */
-    public final float f72791c;
+    boolean mo5111c();
 
-    /* renamed from: d */
-    public final int f72792d;
+    /* renamed from: f */
+    void mo5115f();
 
-    public ud4(float f, float f2, float f3, int i) {
-        super(f, f2);
-        this.f72791c = f3;
-        this.f72792d = i;
-    }
+    /* renamed from: g */
+    boolean mo5117g(xd4 xd4Var);
+
+    /* renamed from: i */
+    boolean mo5119i();
+
+    /* renamed from: j */
+    void mo5121j(int i);
+
+    /* renamed from: o */
+    void mo5127o(int i, int i2);
+
+    /* renamed from: v */
+    int mo5131v(int i);
+
+    /* renamed from: y */
+    void mo5132y(vd4 vd4Var, boolean z);
 }

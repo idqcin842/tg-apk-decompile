@@ -1,112 +1,48 @@
 .class public final Ldg2;
-.super La4;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Ldg2;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-
-# instance fields
-.field public final a:Z
+.super Ljava/lang/Exception;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>(Ljava/lang/String;)V
+    .locals 1
 
-    .line 1
-    new-instance v0, Ld01;
+    .line 13
+    const-string v0, "android.credentials.ClearCredentialStateException.TYPE_UNKNOWN"
 
-    .line 2
-    .line 3
-    const/16 v1, 0x8
+    invoke-direct {p0, v0, p1}, Ldg2;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ld01;-><init>(B)V
-
-    .line 6
-    .line 7
-    .line 8
-    sput-object v0, Ldg2;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 9
-    .line 10
     return-void
 .end method
 
-.method public constructor <init>(Z)V
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    if-eqz p2, :cond_0
 
     .line 2
     .line 3
-    .line 4
-    iput-boolean p1, p0, Ldg2;->a:Z
+    invoke-virtual {p2}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
+    .line 4
     .line 5
     .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public final writeToParcel(Landroid/os/Parcel;I)V
-    .locals 2
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
-    const/16 p2, 0x4f45
-
-    .line 5
-    .line 6
-    invoke-static {p1, p2}, Lwse;->r(Landroid/os/Parcel;I)I
+    move-result-object p1
 
     .line 7
+    goto :goto_0
+
     .line 8
+    :cond_0
+    const/4 p1, 0x0
+
     .line 9
-    move-result p2
+    :goto_0
+    invoke-direct {p0, p1}, Ljava/lang/Exception;-><init>(Ljava/lang/String;)V
 
     .line 10
-    const/4 v0, 0x4
-
     .line 11
-    const/4 v1, 0x1
-
     .line 12
-    invoke-static {p1, v1, v0}, Lwse;->q(Landroid/os/Parcel;II)V
-
-    .line 13
-    .line 14
-    .line 15
-    iget-boolean p0, p0, Ldg2;->a:Z
-
-    .line 16
-    .line 17
-    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
-
-    .line 18
-    .line 19
-    .line 20
-    invoke-static {p1, p2}, Lwse;->s(Landroid/os/Parcel;I)V
-
-    .line 21
-    .line 22
-    .line 23
     return-void
 .end method

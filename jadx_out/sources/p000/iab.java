@@ -1,54 +1,65 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.os.AsyncTask;
+import java.util.Locale;
+import org.telegram.p006ui.C1291m;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class iab extends IllegalStateException {
+public final class iab extends AsyncTask {
 
     /* renamed from: a */
-    public final byte f29561a;
+    public final /* synthetic */ String f29769a;
 
     /* renamed from: b */
-    public final int f29562b;
+    public final /* synthetic */ la1 f29770b;
 
-    /* JADX WARN: Illegal instructions before constructor call */
-    /* JADX WARN: Multi-variable type inference failed */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public iab(int i, int i2) {
-        super(r0);
-        String m30583n;
-        if (i == 0) {
-            m30583n = xf4.m30583n(i2, "Player stuck buffering and not loading for ", " ms");
-        } else if (i == 1) {
-            m30583n = xf4.m30583n(i2, "Player stuck buffering with no progress for ", " ms");
-        } else if (i == 2) {
-            m30583n = xf4.m30583n(i2, "Player stuck playing with no progress for ", " ms");
-        } else if (i == 3) {
-            m30583n = xf4.m30583n(i2, "Player stuck playing without ending for ", " ms");
-        } else {
-            if (i != 4) {
-                wdb.m29484a();
-                throw null;
+    /* renamed from: c */
+    public final /* synthetic */ c28 f29771c;
+
+    /* renamed from: d */
+    public final /* synthetic */ si8 f29772d;
+
+    public iab(si8 si8Var, String str, la1 la1Var, c28 c28Var) {
+        this.f29772d = si8Var;
+        this.f29769a = str;
+        this.f29770b = la1Var;
+        this.f29771c = c28Var;
+    }
+
+    @Override // android.os.AsyncTask
+    public final Object doInBackground(Object[] objArr) {
+        si8 si8Var = this.f29772d;
+        try {
+            zl8 m15332c = lab.m15332c(nkh.m17728a(this.f29770b), new ju7(this.f29769a, (byte) 1));
+            Object obj = si8Var.f69535b;
+            return new jab(m15332c, null);
+        } catch (mab e) {
+            Object obj2 = si8Var.f69535b;
+            return new jab(null, e);
+        }
+    }
+
+    @Override // android.os.AsyncTask
+    public final void onPostExecute(Object obj) {
+        jab jabVar = (jab) obj;
+        Object obj2 = this.f29772d.f69535b;
+        zl8 zl8Var = jabVar.f33732a;
+        c28 c28Var = this.f29771c;
+        if (zl8Var != null) {
+            C1291m c1291m = c28Var.f7362a;
+            if (c1291m.f56593U0) {
+                return;
             }
-            m30583n = xf4.m30583n(i2, "Player stuck suppressed for ", " ms");
+            c1291m.f56559A0 = String.format(Locale.US, "{\"type\":\"%1$s\", \"id\":\"%2$s\"}", (String) zl8Var.f93639c, (String) zl8Var.f93638b);
+            AbstractC0361gm.m8909h3(new qq7(c28Var, (byte) 16));
+            return;
         }
-        this.f29561a = i;
-        this.f29562b = i2;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+        mab mabVar = jabVar.f33733b;
+        if (mabVar != null) {
+            c28Var.m3116a(mabVar);
+        } else {
+            c28Var.m3116a(new RuntimeException("Somehow got neither a token response or an error response"));
         }
-        if (obj == null || iab.class != obj.getClass()) {
-            return false;
-        }
-        iab iabVar = (iab) obj;
-        return this.f29561a == iabVar.f29561a && this.f29562b == iabVar.f29562b;
-    }
-
-    public final int hashCode() {
-        return ((527 + this.f29561a) * 31) + this.f29562b;
     }
 }

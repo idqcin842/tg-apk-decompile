@@ -1,73 +1,36 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class hk4 extends dob {
+public final class hk4 extends AbstractC1520s2 {
+
+    /* renamed from: d */
+    public final /* synthetic */ byte f27340d = 0;
 
     /* renamed from: e */
-    public final dob f27259e;
+    public final Iterable f27341e;
 
-    public hk4(dob dobVar) {
-        this.f27259e = dobVar;
+    public hk4(kn5 kn5Var, int i) {
+        super(kn5Var.size(), i);
+        this.f27341e = kn5Var;
     }
 
-    @Override // p000.dob
+    @Override // p000.AbstractC1520s2
     /* renamed from: a */
-    public final int mo3114a(boolean z) {
-        return this.f27259e.mo3114a(z);
+    public final Object mo10787a(int i) {
+        byte b = this.f27340d;
+        Iterable iterable = this.f27341e;
+        switch (b) {
+            case 0:
+                return ((ik4) iterable).f30673a[i].iterator();
+            default:
+                return ((kn5) iterable).get(i);
+        }
     }
 
-    @Override // p000.dob
-    /* renamed from: b */
-    public int mo3115b(Object obj) {
-        return this.f27259e.mo3115b(obj);
-    }
-
-    @Override // p000.dob
-    /* renamed from: c */
-    public final int mo3116c(boolean z) {
-        return this.f27259e.mo3116c(z);
-    }
-
-    @Override // p000.dob
-    /* renamed from: e */
-    public int mo3117e(int i, int i2, boolean z) {
-        return this.f27259e.mo3117e(i, i2, z);
-    }
-
-    @Override // p000.dob
-    /* renamed from: f */
-    public aob mo3118f(int i, aob aobVar, boolean z) {
-        return this.f27259e.mo3118f(i, aobVar, z);
-    }
-
-    @Override // p000.dob
-    /* renamed from: h */
-    public final int mo3119h() {
-        return this.f27259e.mo3119h();
-    }
-
-    @Override // p000.dob
-    /* renamed from: k */
-    public int mo3120k(int i, int i2, boolean z) {
-        return this.f27259e.mo3120k(i, i2, z);
-    }
-
-    @Override // p000.dob
-    /* renamed from: l */
-    public Object mo3121l(int i) {
-        return this.f27259e.mo3121l(i);
-    }
-
-    @Override // p000.dob
-    /* renamed from: m */
-    public cob mo3122m(int i, cob cobVar, long j) {
-        return this.f27259e.mo3122m(i, cobVar, j);
-    }
-
-    @Override // p000.dob
-    /* renamed from: o */
-    public final int mo3123o() {
-        return this.f27259e.mo3123o();
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public hk4(ik4 ik4Var, int i) {
+        super(i, 0);
+        this.f27341e = ik4Var;
     }
 }

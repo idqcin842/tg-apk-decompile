@@ -1,119 +1,140 @@
-.class public final synthetic Lvhc;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.class public final Lvhc;
+.super Lrhc;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public bot_id:J
 
-.field public final synthetic b:Lorg/telegram/messenger/voip/VoIPService;
+.field public commands:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Lcfb;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-.field public final synthetic c:Ljava/util/ArrayList;
-
-.field public final synthetic d:Ljava/util/ArrayList;
-
-.field public final synthetic e:Ljava/util/ArrayList;
-
-.field public final synthetic f:Ljava/lang/String;
-
-
-# direct methods
-.method public synthetic constructor <init>(Lorg/telegram/messenger/voip/VoIPService;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/lang/String;B)V
-    .locals 0
-
-    .line 1
-    iput-byte p6, p0, Lvhc;->a:B
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lvhc;->b:Lorg/telegram/messenger/voip/VoIPService;
-
-    .line 4
-    .line 5
-    iput-object p2, p0, Lvhc;->c:Ljava/util/ArrayList;
-
-    .line 6
-    .line 7
-    iput-object p3, p0, Lvhc;->d:Ljava/util/ArrayList;
-
-    .line 8
-    .line 9
-    iput-object p4, p0, Lvhc;->e:Ljava/util/ArrayList;
-
-    .line 10
-    .line 11
-    iput-object p5, p0, Lvhc;->f:Ljava/lang/String;
-
-    .line 12
-    .line 13
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 14
-    .line 15
-    .line 16
-    return-void
-.end method
+.field public peer:Lu6c;
 
 
 # virtual methods
-.method public final run()V
-    .locals 5
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    iget-byte v0, p0, Lvhc;->a:B
+    const-string p0, "updateBotCommands"
 
     .line 2
     .line 3
-    iget-object v1, p0, Lvhc;->f:Ljava/lang/String;
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 2
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 2
+    .line 3
     .line 4
+    move-result v0
+
     .line 5
-    iget-object v2, p0, Lvhc;->e:Ljava/util/ArrayList;
+    invoke-static {p1, v0, p2}, Lu6c;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lu6c;
 
     .line 6
     .line 7
-    iget-object v3, p0, Lvhc;->d:Ljava/util/ArrayList;
-
     .line 8
+    move-result-object v0
+
     .line 9
-    iget-object v4, p0, Lvhc;->c:Ljava/util/ArrayList;
+    iput-object v0, p0, Lvhc;->peer:Lu6c;
 
     .line 10
     .line 11
-    iget-object p0, p0, Lvhc;->b:Lorg/telegram/messenger/voip/VoIPService;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
 
     .line 12
     .line 13
-    packed-switch v0, :pswitch_data_0
-
     .line 14
-    .line 15
-    .line 16
-    invoke-static {p0, v4, v3, v2, v1}, Lorg/telegram/messenger/voip/VoIPService;->D0(Lorg/telegram/messenger/voip/VoIPService;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/lang/String;)V
+    move-result-wide v0
 
+    .line 15
+    iput-wide v0, p0, Lvhc;->bot_id:J
+
+    .line 16
     .line 17
+    new-instance v0, Lr1e;
+
     .line 18
     .line 19
-    return-void
+    const/16 v1, 0xc
 
     .line 20
-    :pswitch_0
-    invoke-static {p0, v4, v3, v2, v1}, Lorg/telegram/messenger/voip/VoIPService;->x1(Lorg/telegram/messenger/voip/VoIPService;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/lang/String;)V
-
     .line 21
+    invoke-direct {v0, v1}, Lr1e;-><init>(B)V
+
     .line 22
     .line 23
-    return-void
-
     .line 24
-    nop
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
 
     .line 25
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 26
+    .line 27
+    move-result-object p1
+
+    .line 28
+    iput-object p1, p0, Lvhc;->commands:Ljava/util/ArrayList;
+
+    .line 29
+    .line 30
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 2
+
+    .line 1
+    const v0, 0x4d712f2e    # 2.5290006E8f
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object v0, p0, Lvhc;->peer:Lu6c;
+
+    .line 8
+    .line 9
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 10
+    .line 11
+    .line 12
+    iget-wide v0, p0, Lvhc;->bot_id:J
+
+    .line 13
+    .line 14
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
+
+    .line 15
+    .line 16
+    .line 17
+    iget-object p0, p0, Lvhc;->commands:Ljava/util/ArrayList;
+
+    .line 18
+    .line 19
+    invoke-static {p1, p0}, Lorg/telegram/tgnet/Vector;->serialize(Lorg/telegram/tgnet/OutputSerializedData;Ljava/util/ArrayList;)V
+
+    .line 20
+    .line 21
+    .line 22
+    return-void
 .end method

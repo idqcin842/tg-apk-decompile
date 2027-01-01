@@ -1,45 +1,38 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class dhd extends q8d {
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: e */
-    public final transient Object[] f12670e;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class dhd extends TLMethod {
+    public mrb chatlist;
 
-    public dhd(Object[] objArr) {
-        super((byte) 2);
-        this.f12670e = objArr;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        pvc pvcVar;
+        if (-1816295539 != i) {
+            pvcVar = null;
+        } else {
+            pvcVar = new pvc();
+            pvcVar.missing_peers = new ArrayList<>();
+            pvcVar.chats = new ArrayList<>();
+            pvcVar.users = new ArrayList<>();
+        }
+        return (pvc) TLObject.TLdeserialize("chatlists.chatlistUpdates", pvcVar, inputSerializedData, i, z);
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:7:0x001b A[RETURN] */
-    /* JADX WARN: Removed duplicated region for block: B:9:0x001c A[RETURN] */
-    @Override // p000.q8d, java.util.Map
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final Object get(Object obj) {
-        Object obj2;
-        if (obj != null) {
-            Object[] objArr = this.f12670e;
-            Object obj3 = objArr[0];
-            obj3.getClass();
-            if (obj3.equals(obj)) {
-                obj2 = objArr[1];
-                obj2.getClass();
-                if (obj2 != null) {
-                    return null;
-                }
-                return obj2;
-            }
-        }
-        obj2 = null;
-        if (obj2 != null) {
-        }
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "chatlists.getChatlistUpdates";
     }
 
-    @Override // java.util.Map
-    public final int size() {
-        return 1;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1992190687);
+        this.chatlist.serializeToStream(outputSerializedData);
     }
 }

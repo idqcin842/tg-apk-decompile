@@ -1,44 +1,57 @@
 package p000;
 
-import android.content.Context;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class ye3 implements Runnable {
-
-    /* renamed from: a */
-    public final /* synthetic */ byte f86909a;
+public final class ye3 extends AbstractC1727xo {
 
     /* renamed from: b */
-    public final /* synthetic */ ze3 f86910b;
+    public final /* synthetic */ byte f89409b;
 
-    public /* synthetic */ ye3(ze3 ze3Var, byte b) {
-        this.f86909a = b;
-        this.f86910b = ze3Var;
-    }
+    /* renamed from: c */
+    public final /* synthetic */ pg3 f89410c;
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        int i;
-        byte b = this.f86909a;
-        ze3 ze3Var = this.f86910b;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public ye3(pg3 pg3Var, byte b) {
+        super("animationValue", (byte) 0);
+        this.f89409b = b;
         switch (b) {
-            case 0:
-                gf3 gf3Var = ze3Var.f89982e0;
-                Context context = ze3Var.getContext();
-                i = ((AbstractC1227e) gf3Var).currentAccount;
-                gf3Var.showDialog(new q06(3, i, null, context, gf3Var));
+            case 1:
+                this.f89410c = pg3Var;
+                super("viewPagerTranslation", (byte) 0);
                 break;
             default:
-                gf3 gf3Var2 = ze3Var.f89982e0;
-                ae3 ae3Var = gf3Var2.f22431N0;
-                if (ae3Var != null) {
-                    ae3Var.dismiss();
-                    gf3Var2.f22431N0 = null;
-                    break;
-                }
+                this.f89410c = pg3Var;
                 break;
+        }
+    }
+
+    @Override // p000.AbstractC1727xo
+    /* renamed from: c */
+    public final void mo2604c(Object obj, float f) {
+        switch (this.f89409b) {
+            case 0:
+                ((pg3) obj).m22937f5(f);
+                break;
+            default:
+                pg3 pg3Var = this.f89410c;
+                pg3Var.f59055M0 = f;
+                ((View) obj).setTranslationY(pg3Var.f59060N0 + f);
+                pg3Var.m22944i3();
+                break;
+        }
+    }
+
+    @Override // android.util.Property
+    public final Object get(Object obj) {
+        byte b = this.f89409b;
+        pg3 pg3Var = this.f89410c;
+        switch (b) {
+            case 0:
+                return Float.valueOf(pg3Var.f59079R);
+            default:
+                return Float.valueOf(pg3Var.f59055M0);
         }
     }
 }

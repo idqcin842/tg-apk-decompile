@@ -1,348 +1,322 @@
 package p000;
 
-import android.animation.AnimatorSet;
 import android.animation.ValueAnimator;
 import android.content.Context;
-import android.graphics.drawable.BitmapDrawable;
-import android.os.Build;
-import android.text.TextUtils;
-import android.view.KeyEvent;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Rect;
+import android.graphics.RectF;
+import android.view.MotionEvent;
 import android.view.View;
-import android.view.animation.OvershootInterpolator;
-import android.widget.FrameLayout;
-import org.telegram.messenger.web.R;
-import org.telegram.p006ui.ActionBar.ActionBarPopupWindow$ActionBarPopupWindowLayout;
-import org.telegram.p006ui.Components.RadialProgress2;
-import org.telegram.tgnet.TLObject;
+import android.view.ViewGroup;
+import org.telegram.messenger.Utilities;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.ActionBar.C1220a;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public abstract class q90 extends FrameLayout implements vk7 {
+public final class q90 extends vja {
 
-    /* renamed from: G */
-    public static final /* synthetic */ int f59210G = 0;
+    /* renamed from: a0 */
+    public final pr6 f62292a0;
 
-    /* renamed from: E */
-    public n90 f59211E;
+    /* renamed from: b0 */
+    public final /* synthetic */ aa0 f62293b0;
 
-    /* renamed from: F */
-    public boolean f59212F;
+    /* renamed from: c0 */
+    public boolean f62294c0;
 
-    /* renamed from: a */
-    public final OvershootInterpolator f59213a;
+    /* renamed from: d0 */
+    public boolean f62295d0;
 
-    /* renamed from: b */
-    public final C0389hd f59214b;
+    /* renamed from: e0 */
+    public float f62296e0;
 
-    /* renamed from: c */
-    public final i90 f59215c;
+    /* renamed from: f0 */
+    public float f62297f0;
 
-    /* renamed from: d */
-    public final ActionBarPopupWindow$ActionBarPopupWindowLayout f59216d;
+    /* renamed from: g0 */
+    public final /* synthetic */ aa0 f62298g0;
 
-    /* renamed from: e */
-    public final j90 f59217e;
-
-    /* renamed from: f */
-    public final ckb f59218f;
-
-    /* renamed from: h */
-    public final pv4 f59219h;
-
-    /* renamed from: n */
-    public AnimatorSet f59220n;
-
-    /* renamed from: r */
-    public boolean f59221r;
-
-    /* renamed from: s */
-    public r90[] f59222s;
-
-    /* renamed from: w */
-    public final View f59223w;
-
-    /* renamed from: x */
-    public boolean f59224x;
-
-    /* renamed from: y */
-    public String f59225y;
-
-    public q90(Context context, ckb ckbVar, j90 j90Var) {
-        super(context);
-        this.f59213a = new OvershootInterpolator(1.02f);
-        pv4 pv4Var = new pv4();
-        this.f59219h = pv4Var;
-        pi0 pi0Var = new pi0(pv4Var, pv4Var, pv4Var);
-        this.f59217e = j90Var;
-        this.f59218f = ckbVar;
-        pi0Var.f57213h = new cfc(this);
-        pi0Var.f57214i = this;
-        View view = new View(context);
-        this.f59223w = view;
-        view.setOnClickListener(new ViewOnClickListenerC0377h1(this, (byte) 15));
-        addView(view, ame.m1236c(-1.0f, -1));
-        C0389hd c0389hd = new C0389hd((byte) 2, context, this);
-        this.f59214b = c0389hd;
-        addView(c0389hd, ame.m1236c(-1.0f, -1));
-        i90 i90Var = new i90(context, ckbVar);
-        this.f59215c = i90Var;
-        float m16645M = AbstractC1097nl.m16645M(12.0f);
-        C0431ij c0431ij = cec.f8211a;
-        i90Var.setOutlineProvider(new aec(0, m16645M));
-        i90Var.setElevation(AbstractC1097nl.m16645M(4.0f));
-        i90Var.setClipToOutline(true);
-        c0389hd.addView(i90Var, ame.m1238e(0, 0, 1));
-        if (Build.VERSION.SDK_INT >= 28) {
-            i90Var.setOutlineSpotShadowColor(TLObject.FLAG_31);
-            i90Var.setOutlineAmbientShadowColor(TLObject.FLAG_31);
-        }
-        ActionBarPopupWindow$ActionBarPopupWindowLayout actionBarPopupWindow$ActionBarPopupWindowLayout = new ActionBarPopupWindow$ActionBarPopupWindowLayout(R.drawable.popup_fixed_alert, 0, ckbVar, context);
-        this.f59216d = actionBarPopupWindow$ActionBarPopupWindowLayout;
-        ni0 mo21854c = pi0Var.mo21854c(actionBarPopupWindow$ActionBarPopupWindowLayout, null, false);
-        mo21854c.m16502q(pod.m21973k(ckbVar));
-        mo21854c.m16503r(AbstractC1097nl.m16645M(8.0f));
-        mo21854c.f45775T.f42397e = true;
-        mo21854c.m16504s(AbstractC1097nl.m16645M(12.0f));
-        actionBarPopupWindow$ActionBarPopupWindowLayout.setBackground(mo21854c);
-        c0389hd.addView(actionBarPopupWindow$ActionBarPopupWindowLayout, ame.m1241h(-2.0f, -2.0f, 8388611));
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public q90(aa0 aa0Var, Context context) {
+        super(context, null);
+        this.f62298g0 = aa0Var;
+        this.f62293b0 = aa0Var;
+        this.f62292a0 = new pr6();
     }
 
-    /* renamed from: a */
-    public final void m22554a(l90 l90Var) {
-        this.f59222s = l90Var.f38770i;
-        byte b = 0;
-        boolean z = l90Var.f38764c != null;
-        i90 i90Var = this.f59215c;
-        i90Var.f29408c = z;
-        i90Var.invalidate();
-        this.f59225y = l90Var.f38767f;
-        n90 n90Var = this.f59211E;
-        if (n90Var != null) {
-            if (n90Var.f44720g) {
-                n90Var.f44720g = false;
-                n90Var.f44715b.m32476n(n90Var.f44714a, n90Var.f44718e);
+    @Override // android.view.ViewGroup, android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        gia giaVar;
+        gia giaVar2;
+        ky4 ky4Var;
+        gia giaVar3;
+        int save = canvas.save();
+        super.dispatchDraw(canvas);
+        aa0 aa0Var = this.f62298g0;
+        if (!aa0Var.f951W) {
+            float f = aa0Var.f945Q;
+            Paint paint = aa0Var.f946R;
+            if (f > 0.0f) {
+                paint.setColor(aa0Var.getThemedColor(w7e.f81399U6));
+                paint.setAlpha((int) (aa0Var.f945Q * 255.0f));
+                float measuredWidth = getMeasuredWidth();
+                giaVar3 = ((AbstractC1224e) aa0Var).simpleActionBar;
+                canvas.drawRect(0.0f, 0.0f, measuredWidth, giaVar3.getMeasuredHeight(), paint);
             }
-            this.f59211E = null;
-        }
-        n90 n90Var2 = l90Var.f38771j;
-        if (n90Var2 != null) {
-            this.f59211E = n90Var2;
-            p90 p90Var = new p90(this, l90Var, b);
-            if (!n90Var2.f44720g) {
-                n90Var2.f44720g = true;
-                n90Var2.f44719f = p90Var;
-                n90Var2.f44715b.m32466a(n90Var2.f44714a, n90Var2.f44718e);
-                n90Var2.mo16178a();
+            if (!aa0Var.f968h) {
+                canvas.save();
+                float x = aa0Var.f955a.getX() + aa0Var.f971r.getX();
+                float y = aa0Var.f955a.getY() + aa0Var.f971r.getY();
+                int i = aa0Var.f961d - aa0Var.f959c;
+                float m8848W1 = AbstractC0361gm.m8848W1(y, AbstractC0361gm.f23072m + ((C1220a.getCurrentActionBarHeight() - aa0Var.f959c) >> 1), aa0Var.f945Q);
+                canvas.translate(x, m8848W1);
+                aa0Var.f955a.draw(canvas);
+                r90 r90Var = aa0Var.f955a;
+                aa0 aa0Var2 = r90Var.f92822S;
+                r90Var.f92813J = x;
+                r90Var.f92814K = m8848W1;
+                float f2 = r90Var.f92832s.f41046c;
+                if (r90Var.f92815L != x || r90Var.f92816M != m8848W1 || r90Var.f92817N != r90Var.f92811H || r90Var.f92818O != r90Var.f92835y || r90Var.f92819P != f2 || r90Var.f92820Q != r90Var.f92828f || r90Var.f92821R != r90Var.f92829h) {
+                    r90Var.f92815L = x;
+                    r90Var.f92816M = m8848W1;
+                    r90Var.f92817N = r90Var.f92811H;
+                    r90Var.f92818O = r90Var.f92835y;
+                    r90Var.f92819P = f2;
+                    r90Var.f92820Q = r90Var.f92828f;
+                    r90Var.f92821R = r90Var.f92829h;
+                    ky4Var = ((AbstractC1224e) aa0Var2).glassEngine;
+                    ky4Var.m14981g();
+                }
+                aa0Var2.m408C0();
+                RectF rectF = AbstractC0361gm.f23037P;
+                float f3 = i / 2.0f;
+                rectF.set(x, m8848W1 - (aa0Var.f937I * f3), aa0Var.f955a.getMeasuredWidth() + x, (f3 * aa0Var.f937I) + aa0Var.f955a.getMeasuredHeight() + m8848W1);
+                r90 r90Var2 = aa0Var.f955a;
+                float f4 = x + r90Var2.f92811H;
+                float f5 = m8848W1 + r90Var2.f92812I;
+                l81 l81Var = aa0Var.f942N;
+                float f6 = r90Var2.f92835y;
+                l81Var.getClass();
+                rectF.set((int) (f4 - f6), (int) (f5 - f6), (int) (f4 + f6), (int) (f5 + f6));
+                l81Var.f39913i = false;
+                l81Var.f39907c = 0;
+                l81Var.m15290a(rectF);
+                canvas.restore();
             }
-        }
-        int i = e7c.f14729t0;
-        vj5 vj5Var = l90Var.f38764c;
-        String str = l90Var.f38766e;
-        vj5 vj5Var2 = l90Var.f38762a;
-        vj5 vj5Var3 = l90Var.f38763b;
-        String str2 = l90Var.f38765d;
-        BitmapDrawable bitmapDrawable = l90Var.f38768g;
-        Object obj = l90Var.f38769h;
-        qb0 qb0Var = (qb0) i90Var.f29409d;
-        qb0Var.getImageReceiver().f49916d = i;
-        qb0Var.getImageReceiver().m17963Y(vj5Var, str, vj5Var2, null, vj5Var3, str2, bitmapDrawable, 0L, null, obj, 1);
-        qb0Var.m22578f();
-        ActionBarPopupWindow$ActionBarPopupWindowLayout actionBarPopupWindow$ActionBarPopupWindowLayout = this.f59216d;
-        actionBarPopupWindow$ActionBarPopupWindowLayout.m18788d();
-        int i2 = 0;
-        while (true) {
-            r90[] r90VarArr = this.f59222s;
-            if (i2 >= r90VarArr.length) {
-                m22555b(true);
-                return;
-            }
-            r90 r90Var = r90VarArr[i2];
-            ActionBarPopupWindow$ActionBarPopupWindowLayout actionBarPopupWindow$ActionBarPopupWindowLayout2 = actionBarPopupWindow$ActionBarPopupWindowLayout;
-            C0009a8 m23333c = C1491r7.m23333c(i2 == 0, i2 == this.f59222s.length - 1, actionBarPopupWindow$ActionBarPopupWindowLayout2, r90Var.f62589c, s76.m24195M0(r90Var.f62588b, r90Var.f62587a), false, this.f59218f);
-            m23333c.setTag(Integer.valueOf(i2));
-            m23333c.setOnClickListener(new ViewOnClickListenerC1559t(this, r90Var, (byte) 23));
-            i2++;
-            actionBarPopupWindow$ActionBarPopupWindowLayout = actionBarPopupWindow$ActionBarPopupWindowLayout2;
-        }
-    }
-
-    /* renamed from: b */
-    public final void m22555b(final boolean z) {
-        if (this.f59221r == z) {
-            return;
-        }
-        this.f59221r = z;
-        ValueAnimator ofFloat = ValueAnimator.ofFloat(0.0f, 1.0f);
-        ofFloat.setInterpolator(z ? this.f59213a : d03.f10810h);
-        final byte b = 0;
-        ofFloat.addUpdateListener(new ValueAnimator.AnimatorUpdateListener(this) { // from class: o90
-
-            /* renamed from: b */
-            public final /* synthetic */ q90 f48247b;
-
-            {
-                this.f48247b = this;
-            }
-
-            @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-            public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-                byte b2 = b;
-                boolean z2 = z;
-                q90 q90Var = this.f48247b;
-                switch (b2) {
-                    case 0:
-                        ActionBarPopupWindow$ActionBarPopupWindowLayout actionBarPopupWindow$ActionBarPopupWindowLayout = q90Var.f59216d;
-                        C0389hd c0389hd = q90Var.f59214b;
-                        float floatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                        if (!z2) {
-                            floatValue = 1.0f - floatValue;
-                        }
-                        float m7753a = foe.m7753a(floatValue, 0.0f, 1.0f);
-                        float f = (0.3f * floatValue) + 0.7f;
-                        c0389hd.setScaleX(f);
-                        c0389hd.setScaleY(f);
-                        c0389hd.setAlpha(m7753a);
-                        float f2 = 1.0f - floatValue;
-                        q90Var.f59215c.setTranslationY(AbstractC1097nl.m16645M(40.0f) * f2);
-                        actionBarPopupWindow$ActionBarPopupWindowLayout.setTranslationY((-AbstractC1097nl.m16645M(70.0f)) * f2);
-                        float f3 = (floatValue * 0.05f) + 0.95f;
-                        actionBarPopupWindow$ActionBarPopupWindowLayout.setScaleX(f3);
-                        actionBarPopupWindow$ActionBarPopupWindowLayout.setScaleY(f3);
-                        break;
-                    default:
-                        float floatValue2 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                        if (!z2) {
-                            floatValue2 = 1.0f - floatValue2;
-                        }
-                        q90Var.f59223w.setAlpha(floatValue2);
-                        q90Var.invalidate();
-                        break;
+            canvas.restoreToCount(save);
+            float alpha = 1.0f - (aa0Var.f963e.getVisibility() == 0 ? aa0Var.f963e.getAlpha() : 0.0f);
+            if (alpha > 0.0f && !aa0Var.f968h) {
+                if (alpha < 1.0f) {
+                    float measuredWidth2 = getMeasuredWidth();
+                    giaVar2 = ((AbstractC1224e) aa0Var).simpleActionBar;
+                    canvas.saveLayerAlpha(0.0f, 0.0f, measuredWidth2, giaVar2.getBottom(), (int) (alpha * 255.0f));
+                }
+                giaVar = ((AbstractC1224e) aa0Var).simpleActionBar;
+                super.drawChild(canvas, giaVar, getDrawingTime());
+                if (alpha < 1.0f) {
+                    canvas.restore();
                 }
             }
-        });
-        ValueAnimator ofFloat2 = ValueAnimator.ofFloat(0.0f, 1.0f);
-        final byte b2 = 1;
-        ofFloat2.addUpdateListener(new ValueAnimator.AnimatorUpdateListener(this) { // from class: o90
-
-            /* renamed from: b */
-            public final /* synthetic */ q90 f48247b;
-
-            {
-                this.f48247b = this;
-            }
-
-            @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-            public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-                byte b22 = b2;
-                boolean z2 = z;
-                q90 q90Var = this.f48247b;
-                switch (b22) {
-                    case 0:
-                        ActionBarPopupWindow$ActionBarPopupWindowLayout actionBarPopupWindow$ActionBarPopupWindowLayout = q90Var.f59216d;
-                        C0389hd c0389hd = q90Var.f59214b;
-                        float floatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                        if (!z2) {
-                            floatValue = 1.0f - floatValue;
-                        }
-                        float m7753a = foe.m7753a(floatValue, 0.0f, 1.0f);
-                        float f = (0.3f * floatValue) + 0.7f;
-                        c0389hd.setScaleX(f);
-                        c0389hd.setScaleY(f);
-                        c0389hd.setAlpha(m7753a);
-                        float f2 = 1.0f - floatValue;
-                        q90Var.f59215c.setTranslationY(AbstractC1097nl.m16645M(40.0f) * f2);
-                        actionBarPopupWindow$ActionBarPopupWindowLayout.setTranslationY((-AbstractC1097nl.m16645M(70.0f)) * f2);
-                        float f3 = (floatValue * 0.05f) + 0.95f;
-                        actionBarPopupWindow$ActionBarPopupWindowLayout.setScaleX(f3);
-                        actionBarPopupWindow$ActionBarPopupWindowLayout.setScaleY(f3);
-                        break;
-                    default:
-                        float floatValue2 = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                        if (!z2) {
-                            floatValue2 = 1.0f - floatValue2;
-                        }
-                        q90Var.f59223w.setAlpha(floatValue2);
-                        q90Var.invalidate();
-                        break;
-                }
-            }
-        });
-        AnimatorSet animatorSet = this.f59220n;
-        if (animatorSet != null) {
-            animatorSet.cancel();
         }
-        AnimatorSet animatorSet2 = new AnimatorSet();
-        this.f59220n = animatorSet2;
-        animatorSet2.setDuration(z ? 190L : 150L);
-        this.f59220n.playTogether(ofFloat, ofFloat2);
-        this.f59220n.addListener(new C1752y7((byte) 4, (Object) this, z));
-        this.f59220n.start();
+        if (aa0Var.f965f) {
+            invalidate();
+        }
     }
 
-    @Override // p000.vk7
-    public final void didReceivedNotification(int i, int i2, Object... objArr) {
-        i90 i90Var = this.f59215c;
-        boolean z = i90Var.f29408c;
-        RadialProgress2 radialProgress2 = (RadialProgress2) i90Var.f29410e;
-        if (!z || TextUtils.isEmpty(this.f59225y)) {
+    @Override // android.view.ViewGroup
+    public final boolean drawChild(Canvas canvas, View view, long j) {
+        gia giaVar;
+        aa0 aa0Var = this.f62298g0;
+        giaVar = ((AbstractC1224e) aa0Var).simpleActionBar;
+        if (view != giaVar || aa0Var.f951W) {
+            return super.drawChild(canvas, view, j);
+        }
+        return false;
+    }
+
+    @Override // android.view.ViewGroup
+    public final int getNestedScrollAxes() {
+        return this.f62292a0.m24014b();
+    }
+
+    @Override // android.view.ViewGroup
+    public final boolean onInterceptTouchEvent(MotionEvent motionEvent) {
+        if (this.f62298g0.f945Q == 0.0f) {
+            return false;
+        }
+        return onTouchEvent(motionEvent);
+    }
+
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        int i3;
+        gia giaVar;
+        mo10915J();
+        boolean z = View.MeasureSpec.getSize(i) > View.MeasureSpec.getSize(i2) + this.f79170f;
+        aa0 aa0Var = this.f62298g0;
+        float f = 0.0f;
+        if (z != aa0Var.f951W) {
+            aa0Var.f951W = z;
+            AbstractC0361gm.m8764F2(aa0Var.f955a);
+            AbstractC0361gm.m8864Z2(aa0Var.getParentActivity(), aa0Var.getClassGuid());
+            if (aa0Var.f951W) {
+                aa0Var.m414x0(false, 0.0f);
+                aa0Var.f955a.setExpanded(false);
+                addView(aa0Var.f955a, 0, zch.m33987c(-1.0f, -1));
+            } else {
+                aa0Var.f971r.addView(aa0Var.f955a, 0, zch.m33987c(-2.0f, -1));
+            }
+            AbstractC0361gm.m8870a3(aa0Var.getParentActivity(), aa0Var.getClassGuid());
+        }
+        if (aa0Var.f951W) {
+            int size = (int) (View.MeasureSpec.getSize(i) * 0.55f);
+            ((ViewGroup.MarginLayoutParams) aa0Var.f971r.getLayoutParams()).bottomMargin = 0;
+            ((ViewGroup.MarginLayoutParams) aa0Var.f971r.getLayoutParams()).leftMargin = (int) (View.MeasureSpec.getSize(i) * 0.45f);
+            ((ViewGroup.MarginLayoutParams) aa0Var.f955a.getLayoutParams()).rightMargin = size;
+            ((ViewGroup.MarginLayoutParams) aa0Var.f975y.getLayoutParams()).rightMargin = AbstractC0361gm.m8796M(16.0f) + size;
+            ((ViewGroup.MarginLayoutParams) aa0Var.f953Y.getLayoutParams()).topMargin = 0;
+            ((ViewGroup.MarginLayoutParams) aa0Var.f952X.getLayoutParams()).topMargin = AbstractC0361gm.m8796M(10.0f);
+        } else {
+            ((ViewGroup.MarginLayoutParams) aa0Var.f971r.getLayoutParams()).bottomMargin = AbstractC0361gm.m8796M(64.0f);
+            ((ViewGroup.MarginLayoutParams) aa0Var.f971r.getLayoutParams()).leftMargin = 0;
+            ((ViewGroup.MarginLayoutParams) aa0Var.f955a.getLayoutParams()).rightMargin = 0;
+            ((ViewGroup.MarginLayoutParams) aa0Var.f975y.getLayoutParams()).rightMargin = AbstractC0361gm.m8796M(16.0f);
+            ((ViewGroup.MarginLayoutParams) aa0Var.f953Y.getLayoutParams()).topMargin = AbstractC0361gm.m8796M(10.0f);
+            ((ViewGroup.MarginLayoutParams) aa0Var.f952X.getLayoutParams()).topMargin = AbstractC0361gm.m8796M(18.0f);
+        }
+        boolean z2 = aa0Var.f943O;
+        boolean z3 = this.f79170f >= AbstractC0361gm.m8796M(20.0f);
+        aa0Var.f943O = z3;
+        if (z2 != z3) {
+            super.onMeasure(i, i2);
+            if (aa0Var.f943O) {
+                int i4 = -aa0Var.f957b.getTop();
+                giaVar = ((AbstractC1224e) aa0Var).simpleActionBar;
+                i3 = AbstractC0361gm.m8796M(8.0f) + giaVar.getMeasuredHeight() + i4;
+            } else {
+                i3 = 0;
+            }
+            l8e l8eVar = aa0Var.f971r;
+            l8eVar.setTranslationY((l8eVar.getTranslationY() + ((ViewGroup.MarginLayoutParams) aa0Var.f971r.getLayoutParams()).topMargin) - i3);
+            ((ViewGroup.MarginLayoutParams) aa0Var.f971r.getLayoutParams()).topMargin = i3;
+            boolean z4 = aa0Var.f943O;
+            if (!aa0Var.f951W) {
+                aa0Var.f944P = ValueAnimator.ofFloat(aa0Var.f945Q, z4 ? 1.0f : 0.0f);
+                float f2 = ((aa0Var.f961d - aa0Var.f959c) - AbstractC0361gm.f23072m) * aa0Var.f937I;
+                if (z4) {
+                    aa0Var.f955a.setExpanded(false);
+                    f2 = aa0Var.f971r.getTranslationY();
+                } else {
+                    f = aa0Var.f971r.getTranslationY();
+                }
+                if (!aa0Var.f938J || z4) {
+                    aa0Var.f938J = false;
+                } else {
+                    aa0Var.f955a.setExpanded(true);
+                }
+                aa0Var.f944P.addUpdateListener(new u90(aa0Var, f2, f, z4));
+                aa0Var.f944P.addListener(new o90(aa0Var, (byte) 1));
+                aa0Var.f944P.setDuration(250L);
+                aa0Var.f944P.setInterpolator(AbstractC0276eb.f14812w);
+                aa0Var.f944P.start();
+            }
+        }
+        super.onMeasure(i, i2);
+        aa0Var.f959c = aa0Var.f955a.getMeasuredHeight();
+        aa0Var.f961d = aa0Var.f955a.getMeasuredWidth();
+    }
+
+    @Override // android.view.ViewGroup, android.view.ViewParent
+    public final boolean onNestedFling(View view, float f, float f2, boolean z) {
+        return false;
+    }
+
+    @Override // android.view.ViewGroup, android.view.ViewParent
+    public final boolean onNestedPreFling(View view, float f, float f2) {
+        return false;
+    }
+
+    @Override // android.view.ViewGroup, android.view.ViewParent
+    public final void onNestedPreScroll(View view, int i, int i2, int[] iArr) {
+        aa0 aa0Var = this.f62293b0;
+        if (aa0Var.f945Q > 0.0f || aa0Var.f951W || i2 <= 0 || aa0Var.f937I <= 0.0f) {
             return;
         }
-        if (i == zk7.f90674Z1) {
-            if (TextUtils.equals((String) objArr[0], this.f59225y)) {
-                radialProgress2.m19207o(true, 1.0f);
-            }
-        } else if (i == zk7.f90667Y1 && TextUtils.equals((String) objArr[0], this.f59225y)) {
-            radialProgress2.m19207o(true, Math.min(1.0f, ((Long) objArr[1]).longValue() / ((Long) objArr[2]).longValue()));
-        }
+        aa0Var.m409s0();
+        aa0Var.m414x0(true, Utilities.m19083i(aa0Var.f937I - (i2 / aa0Var.f961d), 1.0f, 0.0f));
+        iArr[1] = i2;
     }
 
-    @Override // android.view.ViewGroup, android.view.View
-    public final boolean dispatchKeyEvent(KeyEvent keyEvent) {
-        KeyEvent.DispatcherState keyDispatcherState;
-        if (keyEvent.getKeyCode() != 4 && keyEvent.getKeyCode() != 111) {
-            return super.dispatchKeyEvent(keyEvent);
+    @Override // android.view.ViewGroup, android.view.ViewParent
+    public final void onNestedScroll(View view, int i, int i2, int i3, int i4) {
+        aa0 aa0Var = this.f62293b0;
+        if (aa0Var.f945Q > 0.0f || aa0Var.f951W || i4 == 0) {
+            return;
         }
-        if (getKeyDispatcherState() == null) {
-            return super.dispatchKeyEvent(keyEvent);
-        }
-        if (keyEvent.getAction() == 0 && keyEvent.getRepeatCount() == 0) {
-            KeyEvent.DispatcherState keyDispatcherState2 = getKeyDispatcherState();
-            if (keyDispatcherState2 != null) {
-                keyDispatcherState2.startTracking(keyEvent, this);
-            }
-            return true;
-        }
-        if (keyEvent.getAction() != 1 || (keyDispatcherState = getKeyDispatcherState()) == null || !keyDispatcherState.isTracking(keyEvent) || keyEvent.isCanceled()) {
-            return super.dispatchKeyEvent(keyEvent);
-        }
-        m22555b(false);
-        return true;
+        aa0Var.m409s0();
+        aa0Var.m414x0(true, Utilities.m19083i(aa0Var.f937I - (i4 / aa0Var.f961d), 1.0f, 0.0f));
     }
 
-    @Override // android.view.ViewGroup, android.view.View
-    public final void onAttachedToWindow() {
-        super.onAttachedToWindow();
-        zk7.m32464f(e7c.f14729t0).m32467b(this, zk7.f90674Z1);
-        zk7.m32464f(e7c.f14729t0).m32467b(this, zk7.f90667Y1);
+    @Override // android.view.ViewGroup, android.view.ViewParent
+    public final void onNestedScrollAccepted(View view, View view2, int i) {
+        this.f62292a0.f60875a = i;
+        this.f62293b0.m409s0();
     }
 
-    @Override // android.view.ViewGroup, android.view.View
-    public final void onDetachedFromWindow() {
-        super.onDetachedFromWindow();
-        zk7.m32464f(e7c.f14729t0).m32476n(this, zk7.f90674Z1);
-        zk7.m32464f(e7c.f14729t0).m32476n(this, zk7.f90667Y1);
+    @Override // android.view.ViewGroup, android.view.ViewParent
+    public final boolean onStartNestedScroll(View view, View view2, int i) {
+        aa0 aa0Var = this.f62293b0;
+        return aa0Var.f945Q <= 0.0f && !aa0Var.f951W;
+    }
+
+    @Override // android.view.ViewGroup, android.view.ViewParent
+    public final void onStopNestedScroll(View view) {
+        this.f62292a0.f60875a = 0;
+        aa0 aa0Var = this.f62293b0;
+        aa0Var.m412v0(aa0Var.f937I > 0.5f, false, false);
     }
 
     @Override // android.view.View
-    public final void onSizeChanged(int i, int i2, int i3, int i4) {
-        if (i != 0 && i2 != 0 && this.f59221r) {
-            this.f59223w.setBackground(null);
-            AbstractC1097nl.m16739e3(new q00(this, (byte) 6));
+    public final boolean onTouchEvent(MotionEvent motionEvent) {
+        boolean z;
+        aa0 aa0Var = this.f62298g0;
+        if (!aa0Var.f942N.m15291b(motionEvent)) {
+            if (!aa0Var.f951W) {
+                if (motionEvent.getAction() == 0) {
+                    t90 t90Var = aa0Var.f957b;
+                    Rect rect = AbstractC0361gm.f23038Q;
+                    t90Var.getHitRect(rect);
+                    rect.offset(0, (int) aa0Var.f971r.getY());
+                    if (aa0Var.f945Q == 0.0f && !rect.contains((int) motionEvent.getX(), (int) motionEvent.getY())) {
+                        this.f62294c0 = true;
+                        motionEvent.getX();
+                        this.f62297f0 = motionEvent.getY();
+                    }
+                } else if (motionEvent.getAction() == 2 && ((z = this.f62294c0) || this.f62295d0)) {
+                    float f = this.f62297f0;
+                    if (!z) {
+                        aa0Var.m414x0(true, Utilities.m19083i(((-(f - motionEvent.getY())) / aa0Var.f961d) + this.f62296e0, 1.0f, 0.0f));
+                    } else if (Math.abs(f - motionEvent.getY()) > AbstractC0361gm.f23056e) {
+                        this.f62294c0 = false;
+                        this.f62295d0 = true;
+                        this.f62296e0 = aa0Var.f937I;
+                        motionEvent.getX();
+                        this.f62297f0 = motionEvent.getY();
+                    }
+                } else if (motionEvent.getAction() == 1 || motionEvent.getAction() == 3) {
+                    if (this.f62295d0) {
+                        aa0Var.m412v0(aa0Var.f937I > 0.5f, false, false);
+                    }
+                    this.f62294c0 = false;
+                    this.f62295d0 = false;
+                }
+            }
+            if (!this.f62295d0 && !super.onTouchEvent(motionEvent) && !this.f62294c0) {
+                return false;
+            }
         }
-        ai0.m975d(this.f59219h, this);
-        ActionBarPopupWindow$ActionBarPopupWindowLayout actionBarPopupWindow$ActionBarPopupWindowLayout = this.f59216d;
-        if (actionBarPopupWindow$ActionBarPopupWindowLayout != null) {
-            actionBarPopupWindow$ActionBarPopupWindowLayout.invalidate();
-        }
+        return true;
     }
 }

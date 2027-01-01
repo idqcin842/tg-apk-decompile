@@ -1,65 +1,89 @@
 package p000;
 
-import android.util.SparseIntArray;
+import org.json.JSONObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class nr0 extends hh5 {
+public final /* synthetic */ class nr0 implements mwe {
 
-    /* renamed from: d */
-    public final /* synthetic */ byte f46755d;
+    /* renamed from: a */
+    public final /* synthetic */ byte f47874a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ nr0(ckb ckbVar, byte b) {
-        super(ckbVar);
-        this.f46755d = b;
+    /* renamed from: b */
+    public final /* synthetic */ et0 f47875b;
+
+    /* renamed from: c */
+    public final /* synthetic */ ct0 f47876c;
+
+    public /* synthetic */ nr0(et0 et0Var, ct0 ct0Var, byte b) {
+        this.f47874a = b;
+        this.f47875b = et0Var;
+        this.f47876c = ct0Var;
     }
 
-    @Override // p000.hh5
+    @Override // p000.mwe
     /* renamed from: a */
-    public final void mo10547a() {
-        switch (this.f46755d) {
+    public final void mo80a(Object obj, Object obj2) {
+        is0 is0Var;
+        byte b = this.f47874a;
+        ct0 ct0Var = this.f47876c;
+        et0 et0Var = this.f47875b;
+        switch (b) {
             case 0:
-                SparseIntArray sparseIntArray = (SparseIntArray) this.f27039b;
-                sparseIntArray.append(gkb.f23836h5, -14803426);
-                sparseIntArray.append(gkb.f23670a7, -16777216);
+                String str = (String) obj2;
+                et0Var.m6459u(ct0Var, "emoji_status_access_requested", et0.m6421x(str, "status"));
+                if (((Boolean) obj).booleanValue() && "allowed".equalsIgnoreCase(str) && (is0Var = et0Var.f16286c) != null) {
+                    is0Var.mo9264d();
+                    break;
+                }
                 break;
             case 1:
-                SparseIntArray sparseIntArray2 = (SparseIntArray) this.f27039b;
-                sparseIntArray2.append(gkb.f23836h5, -14803426);
-                sparseIntArray2.append(gkb.f23670a7, -16777216);
+                Boolean bool = (Boolean) obj;
+                Boolean bool2 = (Boolean) obj2;
+                if (et0Var.f16286c != null && bool.booleanValue()) {
+                    et0Var.f16286c.mo9259U(bool2.booleanValue());
+                }
+                et0Var.f16304o0.m17847i(new or0(et0Var, ct0Var, (byte) 1));
                 break;
             case 2:
-                ((SparseIntArray) this.f27039b).put(gkb.f24277zf, fk2.m7638o(-1, 30));
+                if (((Boolean) obj).booleanValue()) {
+                    om0 om0Var = et0Var.f16303n0;
+                    om0Var.f51249e = true;
+                    om0Var.m18708i();
+                }
+                et0Var.m6458s(ct0Var);
                 break;
             case 3:
-                SparseIntArray sparseIntArray3 = (SparseIntArray) this.f27039b;
-                sparseIntArray3.append(gkb.f23836h5, -14737633);
-                sparseIntArray3.append(gkb.f23670a7, -13421773);
-                break;
-            case 4:
-                ((SparseIntArray) this.f27039b).put(gkb.f24277zf, -1071635414);
-                break;
-            case 5:
-                SparseIntArray sparseIntArray4 = (SparseIntArray) this.f27039b;
-                sparseIntArray4.put(gkb.f24277zf, fk2.m7629f(0.2f, -16777216, -1));
-                sparseIntArray4.put(gkb.f23401Oe, fk2.m7629f(0.5f, -16777216, -1));
-                break;
-            case 6:
-                ((SparseIntArray) this.f27039b).put(gkb.f24277zf, fk2.m7638o(-1, 30));
-                break;
-            case 7:
-                ((SparseIntArray) this.f27039b).put(gkb.f24277zf, fk2.m7638o(-1, 30));
-                break;
-            case 8:
-                SparseIntArray sparseIntArray5 = (SparseIntArray) this.f27039b;
-                sparseIntArray5.append(gkb.f23836h5, -14737633);
-                sparseIntArray5.append(gkb.f23670a7, -13421773);
-                break;
+                Boolean bool3 = (Boolean) obj;
+                String str2 = (String) obj2;
+                if (bool3.booleanValue()) {
+                    et0Var.f16303n0.f51249e = true;
+                }
+                try {
+                    JSONObject jSONObject = new JSONObject();
+                    jSONObject.put("status", bool3.booleanValue() ? "authorized" : "failed");
+                    jSONObject.put("token", str2);
+                    et0Var.m6459u(ct0Var, "biometry_auth_requested", jSONObject);
+                    break;
+                } catch (Exception e) {
+                    u94.m28732g(e);
+                    return;
+                }
             default:
-                SparseIntArray sparseIntArray6 = (SparseIntArray) this.f27039b;
-                sparseIntArray6.append(gkb.f23836h5, -14803426);
-                sparseIntArray6.append(gkb.f23670a7, -16777216);
+                String str3 = (String) obj;
+                TLRPC.Document document = (TLRPC.Document) obj2;
+                if (str3 != null) {
+                    et0Var.m6459u(ct0Var, "emoji_status_failed", et0.m6421x(str3, "error"));
+                    break;
+                } else {
+                    et0Var.m6459u(ct0Var, "emoji_status_set", null);
+                    is0 is0Var2 = et0Var.f16286c;
+                    if (is0Var2 != null) {
+                        is0Var2.mo9268n(document);
+                        break;
+                    }
+                }
                 break;
         }
     }

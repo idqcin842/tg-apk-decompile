@@ -1,36 +1,37 @@
 package p000;
 
-import android.animation.ValueAnimator;
+import android.app.Activity;
+import org.telegram.p006ui.Components.NumberTextView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class or1 implements ValueAnimator.AnimatorUpdateListener {
+public final class or1 extends dja {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f49737a;
+    /* renamed from: R0 */
+    public boolean f51579R0;
 
-    /* renamed from: b */
-    public final /* synthetic */ nd7 f49738b;
+    /* renamed from: S0 */
+    public final /* synthetic */ pr1 f51580S0;
 
-    public /* synthetic */ or1(nd7 nd7Var, byte b) {
-        this.f49737a = b;
-        this.f49738b = nd7Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public or1(pr1 pr1Var, Activity activity) {
+        super(activity);
+        this.f51580S0 = pr1Var;
+        this.f51579R0 = true;
     }
 
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-        byte b = this.f49737a;
-        nd7 nd7Var = this.f49738b;
-        switch (b) {
-            case 0:
-                nd7Var.m16293t(((Float) valueAnimator.getAnimatedValue()).floatValue());
-                break;
-            case 1:
-                nd7Var.m16293t(((Float) valueAnimator.getAnimatedValue()).floatValue());
-                break;
-            default:
-                nd7Var.m16293t(((Float) valueAnimator.getAnimatedValue()).floatValue());
-                break;
+    @Override // p000.dja
+    /* renamed from: d */
+    public final void mo4979d(int i) {
+        super.mo4979d(i);
+        if (this.f51579R0 && getVisibility() == 0) {
+            int m8796M = AbstractC0361gm.m8796M(4.0f) + getTextWidth();
+            pr1 pr1Var = this.f51580S0;
+            pr1Var.f60469Z2 = m8796M;
+            NumberTextView numberTextView = pr1Var.f60455Y2;
+            if (numberTextView != null) {
+                numberTextView.setTranslationX(m8796M);
+            }
         }
     }
 }

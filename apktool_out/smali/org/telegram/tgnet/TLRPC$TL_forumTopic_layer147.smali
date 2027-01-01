@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_forumTopic_layer147;
 .super Lorg/telegram/tgnet/TLRPC$TL_forumTopic;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -263,7 +263,7 @@
     move-result v0
 
     .line 112
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$Peer;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$Peer;
+    invoke-static {p1, v0, p2}, Lu6c;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lu6c;
 
     .line 113
     .line 114
@@ -271,7 +271,7 @@
     move-result-object v0
 
     .line 116
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_forumTopic;->from_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_forumTopic;->from_id:Lu6c;
 
     .line 117
     .line 118
@@ -283,7 +283,7 @@
     move-result v0
 
     .line 122
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$PeerNotifySettings;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$PeerNotifySettings;
+    invoke-static {p1, v0, p2}, Lz6c;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lz6c;
 
     .line 123
     .line 124
@@ -291,7 +291,7 @@
     move-result-object p1
 
     .line 126
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$TL_forumTopic;->notify_settings:Lorg/telegram/tgnet/TLRPC$PeerNotifySettings;
+    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$TL_forumTopic;->notify_settings:Lz6c;
 
     .line 127
     .line 128
@@ -498,7 +498,7 @@
     .line 102
     .line 103
     .line 104
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_forumTopic;->from_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_forumTopic;->from_id:Lu6c;
 
     .line 105
     .line 106
@@ -507,7 +507,7 @@
     .line 107
     .line 108
     .line 109
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_forumTopic;->notify_settings:Lorg/telegram/tgnet/TLRPC$PeerNotifySettings;
+    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_forumTopic;->notify_settings:Lz6c;
 
     .line 110
     .line 111

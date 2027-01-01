@@ -2,16 +2,16 @@ package org.webrtc;
 
 import java.util.IdentityHashMap;
 import java.util.Iterator;
-import p000.ix5;
-import p000.o3c;
-import p000.xcc;
+import p000.f2f;
+import p000.g8e;
+import p000.kp5;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 public class VideoTrack extends MediaStreamTrack {
     private final IdentityHashMap<VideoSink, Long> sinks;
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     interface Natives {
         void addSink(long j, long j2);
 
@@ -65,15 +65,15 @@ public class VideoTrack extends MediaStreamTrack {
 
     public void addSink(VideoSink videoSink) {
         if (videoSink != null) {
-            this.lifecycleLock.run(new xcc(this, videoSink, (byte) 1));
+            this.lifecycleLock.run(new f2f(this, videoSink, (byte) 1));
         } else {
-            ix5.m12226k("The VideoSink is not allowed to be null");
+            kp5.m14729j("The VideoSink is not allowed to be null");
         }
     }
 
     @Override // org.webrtc.MediaStreamTrack
     public void dispose() {
-        this.lifecycleLock.dispose(new o3c(this, (byte) 8));
+        this.lifecycleLock.dispose(new g8e((Object) this, (byte) 21));
     }
 
     public long getNativeVideoTrack() {
@@ -81,6 +81,6 @@ public class VideoTrack extends MediaStreamTrack {
     }
 
     public void removeSink(VideoSink videoSink) {
-        this.lifecycleLock.runIfAlive(new xcc(this, videoSink, (byte) 0));
+        this.lifecycleLock.runIfAlive(new f2f(this, videoSink, (byte) 0));
     }
 }

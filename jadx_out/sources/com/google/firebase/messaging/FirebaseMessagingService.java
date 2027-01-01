@@ -17,67 +17,67 @@ import java.util.concurrent.Executors;
 import java.util.concurrent.LinkedBlockingQueue;
 import java.util.concurrent.ThreadPoolExecutor;
 import java.util.concurrent.TimeUnit;
-import p000.ExecutorC1125oc;
-import p000.a0d;
-import p000.a79;
-import p000.ded;
-import p000.g6a;
-import p000.gw2;
-import p000.l62;
-import p000.lbf;
-import p000.lgf;
-import p000.lp6;
-import p000.ot6;
-import p000.re6;
-import p000.tm9;
-import p000.u40;
-import p000.voe;
-import p000.xn7;
+import p000.ExecutorC0388hc;
+import p000.bh6;
+import p000.co9;
+import p000.dpf;
+import p000.f89;
+import p000.hr6;
+import p000.iq2;
+import p000.m0i;
+import p000.m5i;
+import p000.m7a;
+import p000.reh;
+import p000.u50;
+import p000.v3g;
+import p000.vu3;
+import p000.wp7;
+import p000.y83;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class FirebaseMessagingService extends Service {
 
     /* renamed from: h */
-    public static final ArrayDeque f9842h = new ArrayDeque(10);
+    public static final ArrayDeque f9526h = new ArrayDeque(10);
 
     /* renamed from: a */
-    public final ExecutorService f9843a;
+    public final ExecutorService f9527a;
 
     /* renamed from: b */
-    public a0d f9844b;
+    public dpf f9528b;
 
     /* renamed from: c */
-    public final Object f9845c;
+    public final Object f9529c;
 
     /* renamed from: d */
-    public int f9846d;
+    public int f9530d;
 
     /* renamed from: e */
-    public int f9847e;
+    public int f9531e;
 
     /* renamed from: f */
-    public tm9 f9848f;
+    public co9 f9532f;
 
     public FirebaseMessagingService() {
-        xn7 xn7Var = new xn7("Firebase-Messaging-Intent-Handle");
-        ThreadPoolExecutor threadPoolExecutor = new ThreadPoolExecutor(1, 1, 60L, TimeUnit.SECONDS, new LinkedBlockingQueue(), xn7Var);
+        wp7 wp7Var = new wp7("Firebase-Messaging-Intent-Handle");
+        ThreadPoolExecutor threadPoolExecutor = new ThreadPoolExecutor(1, 1, 60L, TimeUnit.SECONDS, new LinkedBlockingQueue(), wp7Var);
         threadPoolExecutor.allowCoreThreadTimeOut(true);
-        this.f9843a = Executors.unconfigurableExecutorService(threadPoolExecutor);
-        this.f9845c = new Object();
-        this.f9847e = 0;
+        this.f9527a = Executors.unconfigurableExecutorService(threadPoolExecutor);
+        this.f9529c = new Object();
+        this.f9531e = 0;
     }
 
     /* renamed from: a */
-    public final void m4507a(Intent intent) {
+    public final void m4013a(Intent intent) {
         if (intent != null) {
-            ded.m5572b(intent);
+            v3g.m29762b(intent);
         }
-        synchronized (this.f9845c) {
-            int i = this.f9847e - 1;
-            this.f9847e = i;
+        synchronized (this.f9529c) {
+            int i = this.f9531e - 1;
+            this.f9531e = i;
             if (i == 0) {
-                stopSelfResult(this.f9846d);
+                stopSelfResult(this.f9530d);
             }
         }
     }
@@ -89,14 +89,14 @@ public class FirebaseMessagingService extends Service {
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
-    public final void m4508b(Intent intent) {
+    public final void m4014b(Intent intent) {
         String stringExtra;
-        tm9 tm9Var;
+        co9 co9Var;
         int i;
         String action = intent.getAction();
         if (!"com.google.android.c2dm.intent.RECEIVE".equals(action) && !"com.google.firebase.messaging.RECEIVE_DIRECT_BOOT".equals(action)) {
             if ("com.google.firebase.messaging.NEW_TOKEN".equals(action)) {
-                mo4510d(intent.getStringExtra("token"));
+                mo4016d(intent.getStringExtra("token"));
                 return;
             }
             if ("com.google.firebase.messaging.FCM_REGISTERED".equals(action)) {
@@ -113,17 +113,17 @@ public class FirebaseMessagingService extends Service {
         }
         String stringExtra2 = intent.getStringExtra("google.message_id");
         if (!TextUtils.isEmpty(stringExtra2)) {
-            ArrayDeque arrayDeque = f9842h;
+            ArrayDeque arrayDeque = f9526h;
             if (arrayDeque.contains(stringExtra2)) {
                 if (Log.isLoggable("FirebaseMessaging", 3)) {
                     Log.d("FirebaseMessaging", "Received duplicate message: " + stringExtra2);
                 }
-                tm9Var = this.f9848f;
-                if (tm9Var == null) {
-                    tm9Var = new tm9(getApplicationContext());
-                    this.f9848f = tm9Var;
+                co9Var = this.f9532f;
+                if (co9Var == null) {
+                    co9Var = new co9(getApplicationContext());
+                    this.f9532f = co9Var;
                 }
-                if (tm9Var.f70870c.m4103b() >= 233700000) {
+                if (co9Var.f9079c.m4625b() >= 233700000) {
                     Tasks.forException(new IOException("SERVICE_NOT_AVAILABLE"));
                     return;
                 }
@@ -137,12 +137,12 @@ public class FirebaseMessagingService extends Service {
                 if (valueOf != null) {
                     bundle.putInt("google.product_id", valueOf.intValue());
                 }
-                lgf m14870g = lgf.m14870g(tm9Var.f70869b);
-                synchronized (m14870g) {
-                    i = m14870g.f39339a;
-                    m14870g.f39339a = i + 1;
+                m5i m16160g = m5i.m16160g(co9Var.f9078b);
+                synchronized (m16160g) {
+                    i = m16160g.f42625a;
+                    m16160g.f42625a = i + 1;
                 }
-                m14870g.m14875h(new lbf(i, 3, bundle, (byte) 0));
+                m16160g.m16165h(new m0i(i, 3, bundle, (byte) 0));
                 return;
             }
             if (arrayDeque.size() >= 10) {
@@ -158,33 +158,33 @@ public class FirebaseMessagingService extends Service {
             case "deleted_messages":
                 break;
             case "gcm":
-                voe.m27687b(intent);
+                reh.m26055b(intent);
                 Bundle extras = intent.getExtras();
                 if (extras == null) {
                     extras = new Bundle();
                 }
                 extras.remove("androidx.content.wakelockid");
-                if (lp6.m15052f(extras)) {
-                    lp6 lp6Var = new lp6(extras);
-                    ExecutorService newSingleThreadExecutor = Executors.newSingleThreadExecutor(new xn7("Firebase-Messaging-Network-Io"));
+                if (hr6.m10945f(extras)) {
+                    hr6 hr6Var = new hr6(extras);
+                    ExecutorService newSingleThreadExecutor = Executors.newSingleThreadExecutor(new wp7("Firebase-Messaging-Network-Io"));
                     try {
-                        if (!new ot6(this, lp6Var, newSingleThreadExecutor).m21187X()) {
-                            if (voe.m27689d(intent)) {
-                                voe.m27688c("_nf", intent.getExtras());
+                        if (!new iq2(this, hr6Var, newSingleThreadExecutor).m12009B()) {
+                            if (reh.m26057d(intent)) {
+                                reh.m26056c("_nf", intent.getExtras());
                             }
                         }
                     } finally {
                         newSingleThreadExecutor.shutdown();
                     }
                 }
-                mo4509c(new a79(extras));
+                mo4015c(new f89(extras));
                 break;
             case "send_error":
                 if (intent.getStringExtra("google.message_id") == null) {
                     intent.getStringExtra("message_id");
                 }
                 String stringExtra4 = intent.getStringExtra("error");
-                new u40(stringExtra4);
+                new u50(stringExtra4);
                 if (stringExtra4 != null) {
                     stringExtra4.toLowerCase(Locale.US).getClass();
                     break;
@@ -197,60 +197,60 @@ public class FirebaseMessagingService extends Service {
                 Log.w("FirebaseMessaging", "Received message with unknown type: ".concat(stringExtra));
                 break;
         }
-        tm9Var = this.f9848f;
-        if (tm9Var == null) {
+        co9Var = this.f9532f;
+        if (co9Var == null) {
         }
-        if (tm9Var.f70870c.m4103b() >= 233700000) {
+        if (co9Var.f9079c.m4625b() >= 233700000) {
         }
     }
 
     @Override // android.app.Service
     public final synchronized IBinder onBind(Intent intent) {
-        a0d a0dVar;
+        dpf dpfVar;
         if (Log.isLoggable("EnhancedIntentService", 3)) {
             Log.d("EnhancedIntentService", "Service received bind request");
         }
-        a0dVar = this.f9844b;
-        if (a0dVar == null) {
-            a0dVar = new a0d(new re6(this, (byte) 28));
-            this.f9844b = a0dVar;
+        dpfVar = this.f9528b;
+        if (dpfVar == null) {
+            dpfVar = new dpf(new bh6(this));
+            this.f9528b = dpfVar;
         }
-        return a0dVar;
+        return dpfVar;
     }
 
     @Override // android.app.Service
     public final void onDestroy() {
-        this.f9843a.shutdown();
+        this.f9527a.shutdown();
         super.onDestroy();
     }
 
     @Override // android.app.Service
     public final int onStartCommand(Intent intent, int i, int i2) {
-        synchronized (this.f9845c) {
-            this.f9846d = i2;
-            this.f9847e++;
+        synchronized (this.f9529c) {
+            this.f9530d = i2;
+            this.f9531e++;
         }
-        Intent intent2 = (Intent) ((ArrayDeque) g6a.m8377w().f20663e).poll();
+        Intent intent2 = (Intent) ((ArrayDeque) m7a.m16194x().f42765e).poll();
         if (intent2 == null) {
-            m4507a(intent);
+            m4013a(intent);
             return 2;
         }
         TaskCompletionSource taskCompletionSource = new TaskCompletionSource();
-        this.f9843a.execute(new gw2((Object) this, (Object) intent2, (Object) taskCompletionSource, (byte) 20));
+        this.f9527a.execute(new y83(this, intent2, taskCompletionSource, (byte) 19));
         Task task = taskCompletionSource.getTask();
         if (task.isComplete()) {
-            m4507a(intent);
+            m4013a(intent);
             return 2;
         }
-        task.addOnCompleteListener(new ExecutorC1125oc((byte) 1), new l62((Object) this, (Object) intent, (byte) 29));
+        task.addOnCompleteListener(new ExecutorC0388hc((byte) 1), new vu3(this, intent, (byte) 1));
         return 3;
     }
 
     /* renamed from: c */
-    public void mo4509c(a79 a79Var) {
+    public void mo4015c(f89 f89Var) {
     }
 
     /* renamed from: d */
-    public void mo4510d(String str) {
+    public void mo4016d(String str) {
     }
 }

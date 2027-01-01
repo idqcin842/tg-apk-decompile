@@ -1,52 +1,37 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class in1 implements lb7 {
+public final class in1 extends C0973k8 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f30484a;
+    /* renamed from: p */
+    public final /* synthetic */ pr1 f30864p;
 
-    /* renamed from: b */
-    public final /* synthetic */ boolean f30485b;
-
-    /* renamed from: c */
-    public final /* synthetic */ Object f30486c;
-
-    public /* synthetic */ in1(byte b, Object obj, boolean z) {
-        this.f30484a = b;
-        this.f30486c = obj;
-        this.f30485b = z;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public in1(pr1 pr1Var, gn1 gn1Var) {
+        super(gn1Var, -2, -2);
+        this.f30864p = pr1Var;
     }
 
-    @Override // p000.lb7
-    /* renamed from: a */
-    public final void mo745a(int i) {
-        byte b = this.f30484a;
-        Object obj = this.f30486c;
-        switch (b) {
-            case 0:
-                vr1 vr1Var = ((kn1) obj).f37212b;
-                if (i > 0 && vr1Var.getParentActivity() != null) {
-                    a01.m10b0(vr1Var).m49m(this.f30485b ? zz0.f91794H : zz0.f91796J, i, 0, 0, vr1Var.f76779Da).mo22340j();
-                    break;
-                }
-                break;
-            default:
-                jn1 jn1Var = (jn1) obj;
-                vr1 vr1Var2 = jn1Var.f34613b.f37212b;
-                if (i < 50) {
-                    vr1Var2.m28095Ha(vr1Var2.f77365s4, true);
-                    break;
-                } else {
-                    TLRPC.Chat chat = vr1Var2.f77159e;
-                    TLRPC.User user = vr1Var2.f77174f;
-                    boolean z = this.f30485b;
-                    AbstractC1579tj.m25896r(vr1Var2, true, chat, user, false, false, false, z, new za1(jn1Var, z));
-                    break;
-                }
+    @Override // p000.C0973k8, android.widget.PopupWindow
+    public final void dismiss() {
+        mo14191d(true);
+        pr1 pr1Var = this.f30864p;
+        if (pr1Var.f60707p9 == this) {
+            pr1Var.f60707p9 = null;
+            pr1Var.f60779u9 = null;
+            pr1Var.f60765t9 = null;
+            pr1Var.f60183G0.f80754R = true;
+            if (pr1Var.f60721q9) {
+                pr1Var.m23584F6(false, true, 0.0f);
+            } else {
+                pr1Var.f60721q9 = true;
+            }
+            jo1 jo1Var = pr1Var.f60541e0;
+            if (jo1Var == null || jo1Var.getEditField() == null) {
+                return;
+            }
+            pr1Var.f60541e0.getEditField().setAllowDrawCursor(true);
         }
     }
 }

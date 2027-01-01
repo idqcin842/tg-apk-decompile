@@ -1,170 +1,83 @@
 package p000;
 
-import android.view.View;
-import android.view.accessibility.AccessibilityEvent;
-import android.view.accessibility.AccessibilityNodeInfo;
+import android.os.Bundle;
+import java.util.ArrayList;
+import java.util.HashSet;
+import org.telegram.messenger.Utilities;
+import org.telegram.p006ui.LaunchActivity;
+import org.telegram.tgnet.ConnectionsManager;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class p46 extends hw9 {
-
-    /* renamed from: d */
-    public final /* synthetic */ byte f56094d;
-
-    /* renamed from: e */
-    public final /* synthetic */ View f56095e;
-
-    public /* synthetic */ p46(View view, byte b) {
-        this.f56094d = b;
-        this.f56095e = view;
+public final class p46 extends sb5 {
+    public p46(r46 r46Var, Bundle bundle) {
+        super(bundle);
     }
 
-    @Override // p000.hw9
-    /* renamed from: a */
-    public final boolean mo11145a() {
-        return m21477i() > 0;
-    }
-
-    @Override // p000.hw9
-    /* renamed from: b */
-    public final boolean mo11146b() {
-        return m21477i() < m21476h();
-    }
-
-    @Override // p000.hw9
-    /* renamed from: c */
-    public final void mo11147c(boolean z) {
-        int i;
-        int max;
-        switch (this.f56094d) {
-            case 0:
-                i = 5;
-                break;
-            default:
-                i = 1;
-                break;
-        }
-        if (z) {
-            i *= -1;
-        }
-        int min = Math.min(m21476h(), Math.max(0, m21477i() + i));
-        switch (this.f56094d) {
-            case 0:
-                jw9 jw9Var = ((r46) this.f56095e).f62168h;
-                float f = min / 100.0f;
-                jw9Var.f35316y.mo1122j(true, f);
-                jw9Var.setProgress(f);
-                break;
-            case 1:
-                if (((ab8) this.f56095e).f1317s.f53118f8 > 0 && (max = Math.max(0, Math.min(((ab8) this.f56095e).f1317s.f53118f8 - 1, min))) != ((ab8) this.f56095e).f1317s.f53108e8) {
-                    ab8 ab8Var = (ab8) this.f56095e;
-                    ab8Var.f1316r = ab8Var.f1317s.f53108e8;
-                    ((ab8) this.f56095e).f1317s.f53108e8 = max;
-                    ((ab8) this.f56095e).f1317s.m19699N();
-                    ((ab8) this.f56095e).invalidate();
-                    int i2 = ((ab8) this.f56095e).f1317s.f53108e8;
-                    ab8 ab8Var2 = (ab8) this.f56095e;
-                    if (i2 != ab8Var2.f1316r) {
-                        ab8Var2.f1317s.m19822x1(1);
-                        break;
-                    }
+    /* renamed from: H0 */
+    public final void m22370H0(TLObject tLObject, HashSet hashSet, TLRPC.TL_error tL_error) {
+        int i = 0;
+        if (!(tLObject instanceof wnc)) {
+            if (!(tLObject instanceof h5d)) {
+                if (tL_error != null) {
+                    r46.m25328d().m24313g0(tL_error, false);
+                    return;
                 }
-                break;
-            default:
-                ((ija) this.f56095e).setOption(min);
-                break;
+                return;
+            }
+            h5d h5dVar = (h5d) tLObject;
+            ra7.m25539w1(this.currentAccount).m25805q4(h5dVar.users, false);
+            ra7.m25539w1(this.currentAccount).m25764j4(h5dVar.chats, false);
+            if (LaunchActivity.f54488L1 != null) {
+                zsb zsbVar = new zsb();
+                rpb rpbVar = h5dVar.call;
+                zsbVar.f90765id = rpbVar.f67000id;
+                zsbVar.access_hash = rpbVar.access_hash;
+                j6f.m12994f(LaunchActivity.f54488L1, this.currentAccount, zsbVar, false, rpbVar, hashSet);
+                return;
+            }
+            return;
         }
+        wnc wncVar = (wnc) tLObject;
+        ra7.m25539w1(this.currentAccount).m25805q4(wncVar.users, false);
+        ra7.m25539w1(this.currentAccount).m25764j4(wncVar.chats, false);
+        ArrayList m25507A0 = ra7.m25507A0(wncVar, zjc.class);
+        int size = m25507A0.size();
+        rpb rpbVar2 = null;
+        while (i < size) {
+            Object obj = m25507A0.get(i);
+            i++;
+            rpbVar2 = ((zjc) obj).call;
+        }
+        if (LaunchActivity.f54488L1 == null || rpbVar2 == null) {
+            return;
+        }
+        zsb zsbVar2 = new zsb();
+        zsbVar2.f90765id = rpbVar2.f67000id;
+        zsbVar2.access_hash = rpbVar2.access_hash;
+        j6f.m12994f(LaunchActivity.f54488L1, this.currentAccount, zsbVar2, false, rpbVar2, hashSet);
     }
 
-    @Override // p000.hw9
-    /* renamed from: d */
-    public final CharSequence mo11148d() {
-        switch (this.f56094d) {
-            case 1:
-                StringBuilder sb = new StringBuilder(s76.m24195M0(2131754730, "AccDescrVideoQuality"));
-                if (((ab8) this.f56095e).f1317s.f53118f8 > 0) {
-                    sb.append(", ");
-                    sb.append(((ab8) this.f56095e).f1317s.f53108e8 + 1);
-                    sb.append(" / ");
-                    sb.append(((ab8) this.f56095e).f1317s.f53118f8);
-                }
-                sb.append(", ");
-                sb.append(((ab8) this.f56095e).f1314h);
-                sb.append(" – ");
-                sb.append(((ab8) this.f56095e).f1315n);
-                return sb.toString();
-            case 2:
-                ija ijaVar = (ija) this.f56095e;
-                int i = ijaVar.f30208J;
-                String[] strArr = ijaVar.f30205G;
-                if (i < strArr.length) {
-                    return strArr[i];
-                }
-                return null;
-            default:
-                return super.mo11148d();
+    @Override // p000.sb5
+    /* renamed from: z0 */
+    public final void mo22371z0(HashSet hashSet) {
+        if (hashSet.size() == 1) {
+            ioc m25713b2 = getMessagesController().m25713b2((Long) hashSet.iterator().next());
+            joc m25719c2 = getMessagesController().m25719c2(m25713b2.f30950id);
+            if (m25719c2 == null) {
+                m0e m0eVar = new m0e();
+                m0eVar.f42167id = getMessagesController().m25815s1(m25713b2.f30950id);
+                getConnectionsManager().sendRequest(m0eVar, new nt3(this, m25713b2, (byte) 18));
+                return;
+            }
+            j6f.m13000l(m25713b2, false, m25719c2.video_calls_available, getParentActivity(), m25719c2, getAccountInstance());
+        } else {
+            hwd hwdVar = new hwd();
+            hwdVar.random_id = Utilities.f52008b.nextInt();
+            ConnectionsManager.getInstance(this.currentAccount).sendRequest(hwdVar, new nt3(this, hashSet, (byte) 19));
         }
-    }
-
-    @Override // p000.hw9
-    /* renamed from: e */
-    public final void mo11149e(View view, AccessibilityNodeInfo accessibilityNodeInfo) {
-        switch (this.f56094d) {
-            case 0:
-                super.mo11149e(view, accessibilityNodeInfo);
-                accessibilityNodeInfo.setEnabled(true);
-                break;
-            default:
-                super.mo11149e(view, accessibilityNodeInfo);
-                break;
-        }
-    }
-
-    /* renamed from: h */
-    public final int m21476h() {
-        switch (this.f56094d) {
-            case 0:
-                return 100;
-            case 1:
-                return Math.max(0, ((ab8) this.f56095e).f1317s.f53118f8 - 1);
-            default:
-                return ((ija) this.f56095e).f30205G.length - 1;
-        }
-    }
-
-    /* renamed from: i */
-    public final int m21477i() {
-        switch (this.f56094d) {
-            case 0:
-                return l46.m14610c();
-            case 1:
-                return ((ab8) this.f56095e).f1317s.f53108e8;
-            default:
-                return ((ija) this.f56095e).f30208J;
-        }
-    }
-
-    @Override // android.view.View.AccessibilityDelegate
-    public final void onPopulateAccessibilityEvent(View view, AccessibilityEvent accessibilityEvent) {
-        switch (this.f56094d) {
-            case 0:
-                super.onPopulateAccessibilityEvent(view, accessibilityEvent);
-                StringBuilder sb = new StringBuilder(s76.m24195M0(2131748612, null));
-                sb.append(", ");
-                int m14610c = l46.m14610c();
-                if (m14610c <= 0) {
-                    sb.append(s76.m24195M0(2131748620, null));
-                } else if (m14610c >= 100) {
-                    sb.append(s76.m24195M0(2131748619, null));
-                } else {
-                    sb.append(s76.m24215a0(null, null, 2131754844, Integer.valueOf(Math.round(m14610c))));
-                }
-                accessibilityEvent.setContentDescription(sb);
-                ((r46) this.f56095e).setContentDescription(sb);
-                break;
-            default:
-                super.onPopulateAccessibilityEvent(view, accessibilityEvent);
-                break;
-        }
+        finishFragment();
     }
 }

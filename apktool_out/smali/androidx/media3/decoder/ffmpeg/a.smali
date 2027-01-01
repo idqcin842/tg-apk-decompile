@@ -1,9 +1,9 @@
 .class public final synthetic Landroidx/media3/decoder/ffmpeg/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lj53;
+.implements Lo53;
 
 
 # instance fields
@@ -29,7 +29,7 @@
 
 
 # virtual methods
-.method public final b(Lk53;)V
+.method public final a(Lp53;)V
     .locals 0
 
     .line 1
@@ -41,7 +41,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0, p1}, Liia;->o(Lk53;)V
+    invoke-virtual {p0, p1}, Lxia;->o(Lp53;)V
 
     .line 6
     .line 7

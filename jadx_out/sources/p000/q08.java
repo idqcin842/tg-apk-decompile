@@ -1,20 +1,27 @@
 package p000;
 
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_account;
+import java.util.TimerTask;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public interface q08 {
+public final class q08 extends TimerTask {
+
     /* renamed from: a */
-    void mo74a(TL_account.Password password);
+    public final /* synthetic */ r08 f61585a;
 
-    /* renamed from: b */
-    void mo75b();
+    public q08(r08 r08Var) {
+        this.f61585a = r08Var;
+    }
 
-    /* renamed from: c */
-    boolean mo76c(String str, String str2, boolean z, TLRPC.TL_inputPaymentCredentialsGooglePay tL_inputPaymentCredentialsGooglePay, TLRPC.TL_paymentSavedCredentialsCard tL_paymentSavedCredentialsCard);
-
-    /* renamed from: d */
-    void mo77d(TLRPC.TL_payments_validateRequestedInfo tL_payments_validateRequestedInfo);
+    @Override // java.util.TimerTask, java.lang.Runnable
+    public final void run() {
+        r08 r08Var = this.f61585a;
+        if (r08Var.f64433w == null) {
+            return;
+        }
+        double currentTimeMillis = System.currentTimeMillis();
+        r08Var.f64409H = (int) (r08Var.f64409H - (currentTimeMillis - r08Var.f64411J));
+        r08Var.f64411J = currentTimeMillis;
+        AbstractC0361gm.m8909h3(new qq7(this, (byte) 14));
+    }
 }

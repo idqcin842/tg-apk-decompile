@@ -1,144 +1,226 @@
 .class public final Lil5;
-.super Lz5c;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+
+# static fields
+.field public static final b:Lil5;
 
 
 # instance fields
-.field public b:I
-
-.field public c:Ljava/lang/Object;
-
-.field public final synthetic d:Lz5c;
+.field public final a:F
 
 
 # direct methods
-.method public constructor <init>(Lz5c;)V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    const/4 v0, 0x0
+    new-instance v0, Lci4;
 
     .line 2
-    invoke-direct {p0, v0}, Lz5c;-><init>(B)V
-
     .line 3
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
     .line 4
     .line 5
-    iput-object p1, p0, Lil5;->d:Lz5c;
-
     .line 6
+    const/high16 v1, 0x3f000000    # 0.5f
+
     .line 7
+    .line 8
+    iput v1, v0, Lci4;->a:F
+
+    .line 9
+    .line 10
+    new-instance v1, Lil5;
+
+    .line 11
+    .line 12
+    invoke-direct {v1, v0}, Lil5;-><init>(Lci4;)V
+
+    .line 13
+    .line 14
+    .line 15
+    sput-object v1, Lil5;->b:Lil5;
+
+    .line 16
+    .line 17
+    return-void
+.end method
+
+.method public constructor <init>(Lci4;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget p1, p1, Lci4;->a:F
+
+    .line 5
+    .line 6
+    iput p1, p0, Lil5;->a:F
+
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final hasNext()Z
-    .locals 1
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 3
 
     .line 1
-    iget v0, p0, Lil5;->b:I
+    const/4 v0, 0x1
 
     .line 2
+    if-ne p1, p0, :cond_0
+
     .line 3
-    if-gtz v0, :cond_0
-
     .line 4
+    return v0
+
     .line 5
-    iget-object p0, p0, Lil5;->d:Lz5c;
-
-    .line 6
-    .line 7
-    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 8
-    .line 9
-    .line 10
-    move-result p0
-
-    .line 11
-    if-nez p0, :cond_0
-
-    .line 12
-    .line 13
-    const/4 p0, 0x0
-
-    .line 14
-    return p0
-
-    .line 15
     :cond_0
-    const/4 p0, 0x1
-
-    .line 16
-    return p0
-.end method
-
-.method public final next()Ljava/lang/Object;
-    .locals 2
-
-    .line 1
-    iget v0, p0, Lil5;->b:I
-
-    .line 2
-    .line 3
-    if-gtz v0, :cond_0
-
-    .line 4
-    .line 5
-    iget-object v0, p0, Lil5;->d:Lz5c;
+    instance-of v1, p1, Lil5;
 
     .line 6
     .line 7
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    const/4 v2, 0x0
 
     .line 8
+    if-nez v1, :cond_1
+
     .line 9
     .line 10
-    move-result-object v0
+    return v2
 
     .line 11
-    check-cast v0, Lho7;
+    :cond_1
+    check-cast p1, Lil5;
 
     .line 12
     .line 13
-    iget-object v1, v0, Lho7;->a:Ljava/lang/Object;
+    const-class v1, Lil5;
 
     .line 14
     .line 15
-    iput-object v1, p0, Lil5;->c:Ljava/lang/Object;
+    invoke-virtual {v1, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     .line 16
     .line 17
-    invoke-virtual {v0}, Lho7;->a()I
-
     .line 18
-    .line 19
-    .line 20
-    move-result v0
+    move-result v1
 
+    .line 19
+    if-eqz v1, :cond_2
+
+    .line 20
     .line 21
-    iput v0, p0, Lil5;->b:I
+    iget p0, p0, Lil5;->a:F
 
     .line 22
     .line 23
-    :cond_0
-    add-int/lit8 v0, v0, -0x1
+    iget p1, p1, Lil5;->a:F
 
     .line 24
     .line 25
-    iput v0, p0, Lil5;->b:I
+    invoke-static {p0, p1}, Ljava/lang/Float;->compare(FF)I
 
     .line 26
     .line 27
-    iget-object p0, p0, Lil5;->c:Ljava/lang/Object;
-
     .line 28
+    move-result p0
+
     .line 29
-    invoke-static {p0}, Lj$/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+    if-nez p0, :cond_2
 
     .line 30
     .line 31
+    const/4 p0, 0x0
+
     .line 32
-    return-object p0
+    invoke-static {p0, p0}, Lfgh;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 33
+    .line 34
+    .line 35
+    move-result p0
+
+    .line 36
+    if-eqz p0, :cond_2
+
+    .line 37
+    .line 38
+    return v0
+
+    .line 39
+    :cond_2
+    return v2
+.end method
+
+.method public final hashCode()I
+    .locals 3
+
+    .line 1
+    iget p0, p0, Lil5;->a:F
+
+    .line 2
+    .line 3
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    const/4 v0, 0x3
+
+    .line 8
+    new-array v0, v0, [Ljava/lang/Object;
+
+    .line 9
+    .line 10
+    const-class v1, Lil5;
+
+    .line 11
+    .line 12
+    const/4 v2, 0x0
+
+    .line 13
+    aput-object v1, v0, v2
+
+    .line 14
+    .line 15
+    const/4 v1, 0x1
+
+    .line 16
+    aput-object p0, v0, v1
+
+    .line 17
+    .line 18
+    const/4 p0, 0x0
+
+    .line 19
+    const/4 v1, 0x2
+
+    .line 20
+    aput-object p0, v0, v1
+
+    .line 21
+    .line 22
+    invoke-static {v0}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
+
+    .line 23
+    .line 24
+    .line 25
+    move-result p0
+
+    .line 26
+    return p0
 .end method

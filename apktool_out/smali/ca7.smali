@@ -1,31 +1,16 @@
-.class public final synthetic Lca7;
+.class public final Lca7;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Lsb7;
+.field public final a:I
 
-.field public final synthetic b:J
-
-.field public final synthetic c:Z
-
-.field public final synthetic d:I
-
-.field public final synthetic e:I
-
-.field public final synthetic f:Z
-
-.field public final synthetic h:Lorg/telegram/tgnet/TLRPC$InputPeer;
-
-.field public final synthetic n:J
+.field public final b:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lsb7;JZIIZLorg/telegram/tgnet/TLRPC$InputPeer;J)V
+.method public constructor <init>(II)V
     .locals 0
 
     .line 1
@@ -34,91 +19,72 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lca7;->a:Lsb7;
+    iput p1, p0, Lca7;->a:I
 
     .line 5
     .line 6
-    iput-wide p2, p0, Lca7;->b:J
+    iput p2, p0, Lca7;->b:I
 
     .line 7
     .line 8
-    iput-boolean p4, p0, Lca7;->c:Z
-
-    .line 9
-    .line 10
-    iput p5, p0, Lca7;->d:I
-
-    .line 11
-    .line 12
-    iput p6, p0, Lca7;->e:I
-
-    .line 13
-    .line 14
-    iput-boolean p7, p0, Lca7;->f:Z
-
-    .line 15
-    .line 16
-    iput-object p8, p0, Lca7;->h:Lorg/telegram/tgnet/TLRPC$InputPeer;
-
-    .line 17
-    .line 18
-    iput-wide p9, p0, Lca7;->n:J
-
-    .line 19
-    .line 20
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 10
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 3
 
     .line 1
-    iget-wide v8, p0, Lca7;->n:J
+    instance-of v0, p1, Lca7;
 
     .line 2
     .line 3
-    iget-object v0, p0, Lca7;->a:Lsb7;
+    const/4 v1, 0x0
 
     .line 4
+    if-nez v0, :cond_0
+
     .line 5
-    invoke-virtual {v0}, Ldd0;->getMessagesController()Ld97;
-
     .line 6
-    .line 7
-    .line 8
-    move-result-object v0
+    return v1
 
+    .line 7
+    :cond_0
+    check-cast p1, Lca7;
+
+    .line 8
     .line 9
-    iget-wide v1, p0, Lca7;->b:J
+    iget v0, p0, Lca7;->a:I
 
     .line 10
     .line 11
-    iget-boolean v3, p0, Lca7;->c:Z
+    iget v2, p1, Lca7;->a:I
 
     .line 12
     .line 13
-    iget v4, p0, Lca7;->d:I
+    if-ne v0, v2, :cond_1
 
     .line 14
     .line 15
-    iget v5, p0, Lca7;->e:I
+    iget p0, p0, Lca7;->b:I
 
     .line 16
     .line 17
-    iget-boolean v6, p0, Lca7;->f:Z
+    iget p1, p1, Lca7;->b:I
 
     .line 18
     .line 19
-    iget-object v7, p0, Lca7;->h:Lorg/telegram/tgnet/TLRPC$InputPeer;
+    if-ne p0, p1, :cond_1
 
     .line 20
     .line 21
-    invoke-virtual/range {v0 .. v9}, Ld97;->W(JIIIZLorg/telegram/tgnet/TLRPC$InputPeer;J)V
+    const/4 p0, 0x1
 
     .line 22
+    return p0
+
     .line 23
-    .line 24
-    return-void
+    :cond_1
+    return v1
 .end method

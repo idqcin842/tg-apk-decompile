@@ -1,34 +1,22 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class k54 implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class k54 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f35854a;
+    public final int f36175a;
 
     /* renamed from: b */
-    public final /* synthetic */ p54 f35855b;
+    public final long f36176b;
 
-    public /* synthetic */ k54(p54 p54Var, byte b) {
-        this.f35854a = b;
-        this.f35855b = p54Var;
+    public k54(long j, int i, long j2) {
+        this.f36175a = i;
+        this.f36176b = j2;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f35854a;
-        byte b2 = 0;
-        p54 p54Var = this.f35855b;
-        switch (b) {
-            case 0:
-                p54Var.f56141U = false;
-                p54Var.f56140T = true;
-                p54Var.m21482g();
-                break;
-            default:
-                p54Var.post(new k54(p54Var, b2));
-                break;
-        }
+    public final int hashCode() {
+        long j = this.f36176b;
+        return (int) (j ^ (j >>> 32));
     }
 }

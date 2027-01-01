@@ -1,246 +1,70 @@
 package p000;
 
-import android.view.ViewGroup;
-import org.telegram.tgnet.TLRPC;
+import androidx.recyclerview.widget.RecyclerView;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class mr3 implements zt2 {
-    @Override // p000.zt2
-    /* renamed from: A */
-    public final boolean mo3055A() {
-        return false;
-    }
+public final class mr3 extends kt5 {
 
-    @Override // p000.zt2
-    /* renamed from: C */
-    public final boolean mo3057C() {
-        return false;
-    }
-
-    @Override // p000.zt2
-    /* renamed from: D */
-    public final boolean mo3058D(TLRPC.Document document) {
-        return false;
-    }
-
-    @Override // p000.zt2
-    /* renamed from: G */
-    public final String mo3060G(boolean z) {
-        return null;
-    }
-
-    @Override // p000.zt2
-    /* renamed from: I */
-    public final boolean mo3062I() {
-        return false;
-    }
-
-    @Override // p000.zt2
-    /* renamed from: J */
-    public final rq5 mo3063J(ViewGroup viewGroup) {
-        return null;
-    }
-
-    @Override // p000.zt2
-    /* renamed from: N */
-    public final boolean mo3066N() {
-        return false;
-    }
-
-    @Override // p000.zt2
-    /* renamed from: S */
-    public final boolean mo3070S(TLRPC.Document document) {
-        return false;
-    }
-
-    @Override // p000.zt2
-    /* renamed from: U */
-    public final Boolean mo3072U(TLRPC.Document document) {
-        return null;
-    }
-
-    @Override // p000.zt2
-    /* renamed from: V */
-    public final boolean mo3073V() {
-        return true;
-    }
-
-    @Override // p000.zt2
-    /* renamed from: a */
-    public final long mo3074a() {
-        return 0L;
-    }
-
-    @Override // p000.zt2
-    /* renamed from: b */
-    public final boolean mo3075b() {
-        return false;
-    }
-
-    @Override // p000.zt2
-    /* renamed from: c */
-    public final boolean mo3076c() {
-        return false;
-    }
-
-    @Override // p000.zt2
-    /* renamed from: d */
-    public final TLRPC.TL_messageMediaPoll mo3077d() {
-        return null;
-    }
-
-    @Override // p000.zt2
     /* renamed from: e */
-    public final boolean mo3078e(TLRPC.Document document) {
-        return false;
-    }
+    public boolean f44758e;
 
-    @Override // p000.zt2
     /* renamed from: f */
-    public final boolean mo3079f() {
-        return false;
+    public final /* synthetic */ or3 f44759f;
+
+    public mr3(or3 or3Var) {
+        this.f44759f = or3Var;
     }
 
-    @Override // p000.zt2
-    /* renamed from: g */
-    public final TLRPC.PollAnswer mo3080g() {
-        return null;
+    @Override // p000.kt5
+    /* renamed from: a */
+    public final void mo14832a(RecyclerView recyclerView, o69 o69Var) {
+        super.mo14832a(recyclerView, o69Var);
+        o69Var.f49577a.setPressed(false);
     }
 
-    @Override // p000.zt2
-    /* renamed from: h */
-    public final boolean mo3081h() {
-        return true;
-    }
-
-    @Override // p000.zt2
-    /* renamed from: j */
-    public final boolean mo3083j() {
-        return true;
-    }
-
-    @Override // p000.zt2
-    /* renamed from: k */
-    public final boolean mo3084k(int i) {
-        return false;
-    }
-
-    @Override // p000.zt2
+    @Override // p000.kt5
     /* renamed from: o */
-    public final boolean mo3088o() {
-        return false;
-    }
-
-    @Override // p000.zt2
-    /* renamed from: v */
-    public final boolean mo3094v() {
+    public final boolean mo5654o(RecyclerView recyclerView, o69 o69Var, o69 o69Var2) {
+        if (o69Var.f49582f != o69Var2.f49582f) {
+            return false;
+        }
+        int m18322b = o69Var.m18322b();
+        int m18322b2 = o69Var2.m18322b();
+        or3 or3Var = this.f44759f;
+        j42 j42Var = or3Var.f51584a;
+        or3 or3Var2 = (or3) j42Var.f33081h;
+        int i = or3Var2.f51591n;
+        ArrayList arrayList = or3Var2.f51588e;
+        int i2 = m18322b - i;
+        int i3 = m18322b2 - i;
+        int i4 = or3Var2.f51592r - i;
+        if (i2 >= 0 && i3 >= 0 && i2 < i4 && i3 < i4) {
+            Long l = (Long) arrayList.get(i2);
+            arrayList.set(i2, (Long) arrayList.get(i3));
+            arrayList.set(i3, l);
+            j42Var.mo4055j(m18322b, m18322b2);
+            ((zb5) o69Var.f49577a).setDrawDivider(m18322b2 != or3Var.f51592r - 1);
+            ((zb5) o69Var2.f49577a).setDrawDivider(m18322b != or3Var.f51592r - 1);
+            this.f44758e = true;
+        }
         return true;
     }
 
-    @Override // p000.zt2
-    /* renamed from: z */
-    public final w07 mo3097z() {
-        return null;
-    }
-
-    @Override // p000.zt2
-    /* renamed from: B */
-    public final void mo3056B(TLRPC.Document document) {
-    }
-
-    @Override // p000.zt2
-    /* renamed from: E */
-    public final void mo3059E(TLRPC.Document document) {
-    }
-
-    @Override // p000.zt2
-    /* renamed from: H */
-    public final void mo3061H(TLRPC.Document document) {
-    }
-
-    @Override // p000.zt2
-    /* renamed from: L */
-    public final void mo3064L(a5a a5aVar) {
-    }
-
-    @Override // p000.zt2
-    /* renamed from: O */
-    public final void mo3067O() {
-    }
-
-    @Override // p000.zt2
-    /* renamed from: P */
-    public final void mo3068P() {
-    }
-
-    @Override // p000.zt2
-    /* renamed from: T */
-    public final void mo3071T(String str) {
-    }
-
-    @Override // p000.zt2
-    /* renamed from: m */
-    public final void mo3086m(String str) {
-    }
-
-    @Override // p000.zt2
-    /* renamed from: n */
-    public final void mo3087n(TLRPC.Document document) {
-    }
-
-    @Override // p000.zt2
-    /* renamed from: p */
-    public final void mo3089p(TLRPC.Document document) {
-    }
-
-    @Override // p000.zt2
+    @Override // p000.kt5
     /* renamed from: q */
-    public final void mo3090q() {
-    }
-
-    @Override // p000.zt2
-    /* renamed from: s */
-    public final void mo3091s() {
-    }
-
-    @Override // p000.zt2
-    /* renamed from: t */
-    public final void mo3092t(TLRPC.Document document) {
-    }
-
-    @Override // p000.zt2
-    /* renamed from: y */
-    public final void mo3096y(String str) {
-    }
-
-    @Override // p000.zt2
-    /* renamed from: M */
-    public final void mo3065M(Object obj, Object obj2) {
-    }
-
-    @Override // p000.zt2
-    /* renamed from: Q */
-    public final void mo3069Q(TLRPC.InputStickerSet inputStickerSet, boolean z) {
-    }
-
-    @Override // p000.zt2
-    /* renamed from: u */
-    public final void mo3093u(TLRPC.StickerSet stickerSet, String str) {
-    }
-
-    @Override // p000.zt2
-    /* renamed from: i */
-    public final void mo3082i(CharSequence charSequence, String str, zw1 zw1Var) {
-    }
-
-    @Override // p000.zt2
-    /* renamed from: x */
-    public final void mo3095x(Object obj, Object obj2, boolean z, int i, int i2) {
-    }
-
-    @Override // p000.zt2
-    /* renamed from: l */
-    public final void mo3085l(TLRPC.Document document, String str, Object obj, boolean z, int i, int i2) {
+    public final void mo5656q(o69 o69Var, int i) {
+        or3 or3Var = this.f44759f;
+        if (i != 0) {
+            or3Var.f51585b.m18269P0(false);
+            o69Var.f49577a.setPressed(true);
+        } else if (this.f44758e) {
+            nr3 nr3Var = or3Var.f51589f;
+            if (nr3Var != null) {
+                nr3Var.m17913a();
+            }
+            this.f44758e = false;
+        }
     }
 }

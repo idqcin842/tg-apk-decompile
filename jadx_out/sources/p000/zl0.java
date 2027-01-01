@@ -1,19 +1,24 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.content.Context;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class zl0 extends iy6 {
+public final class zl0 extends uh6 {
 
-    /* renamed from: p */
-    public final /* synthetic */ cm0 f90883p;
+    /* renamed from: n */
+    public final /* synthetic */ byte f93599n;
 
-    public zl0(cm0 cm0Var) {
-        this.f90883p = cm0Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ zl0(Context context, s7e s7eVar, byte b) {
+        super(context, s7eVar);
+        this.f93599n = b;
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void invalidateSelf() {
-        super.invalidateSelf();
-        this.f90883p.invalidate();
+    @Override // p000.uh6
+    public final int getFullHeight() {
+        switch (this.f93599n) {
+        }
+        return AbstractC0361gm.m8796M(50.0f);
     }
 }

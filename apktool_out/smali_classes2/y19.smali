@@ -1,196 +1,113 @@
-.class public final Ly19;
+.class public final synthetic Ly19;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljava/util/Comparator;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public a:J
+.field public final synthetic a:B
+
+.field public final synthetic b:Lh29;
+
+.field public final synthetic c:Lorg/telegram/tgnet/TLObject;
 
 
-# virtual methods
-.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
-    .locals 4
+# direct methods
+.method public synthetic constructor <init>(Lh29;Lorg/telegram/tgnet/TLObject;B)V
+    .locals 0
 
     .line 1
-    check-cast p1, Lz19;
+    iput-byte p3, p0, Ly19;->a:B
 
     .line 2
     .line 3
-    check-cast p2, Lz19;
+    iput-object p1, p0, Ly19;->b:Lh29;
 
     .line 4
     .line 5
-    iget-wide v0, p0, Ly19;->a:J
+    iput-object p2, p0, Ly19;->c:Lorg/telegram/tgnet/TLObject;
 
     .line 6
     .line 7
-    const-wide/16 v2, 0x0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 8
     .line 9
-    cmp-long p0, v0, v2
-
     .line 10
-    .line 11
-    if-ltz p0, :cond_3
+    return-void
+.end method
 
+
+# virtual methods
+.method public final run()V
+    .locals 4
+
+    .line 1
+    iget-byte v0, p0, Ly19;->a:B
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Ly19;->c:Lorg/telegram/tgnet/TLObject;
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Ly19;->b:Lh29;
+
+    .line 6
+    .line 7
+    packed-switch v0, :pswitch_data_0
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-virtual {p0, v1}, Lh29;->b(Lorg/telegram/tgnet/TLObject;)V
+
+    .line 11
     .line 12
     .line 13
-    iget-boolean p0, p1, Lz19;->l:Z
+    return-void
 
     .line 14
+    :pswitch_0
+    iget v0, p0, Lh29;->b:I
+
     .line 15
-    iget-boolean v0, p2, Lz19;->l:Z
-
     .line 16
-    .line 17
-    if-eq p0, v0, :cond_0
+    invoke-static {v0}, Lxm7;->f(I)Lxm7;
 
+    .line 17
     .line 18
     .line 19
-    if-eqz p0, :cond_4
+    move-result-object v0
 
     .line 20
-    .line 21
-    goto :goto_1
+    new-instance v2, Ly19;
 
+    .line 21
     .line 22
-    :cond_0
-    iget-boolean p0, p1, Lz19;->P:Z
+    const/4 v3, 0x1
 
     .line 23
-    .line 24
-    iget-boolean v0, p2, Lz19;->P:Z
+    invoke-direct {v2, p0, v1, v3}, Ly19;-><init>(Lh29;Lorg/telegram/tgnet/TLObject;B)V
 
+    .line 24
     .line 25
     .line 26
-    if-eq p0, v0, :cond_1
+    invoke-virtual {v0, v2}, Lxm7;->d(Ljava/lang/Runnable;)V
 
     .line 27
     .line 28
-    if-eqz p0, :cond_4
-
     .line 29
+    return-void
+
     .line 30
-    goto :goto_1
+    nop
 
     .line 31
-    :cond_1
-    if-eqz p0, :cond_2
-
-    .line 32
-    .line 33
-    iget p0, p1, Lz19;->j:I
-
-    .line 34
-    .line 35
-    iget v0, p2, Lz19;->j:I
-
-    .line 36
-    .line 37
-    if-eq p0, v0, :cond_2
-
-    .line 38
-    .line 39
-    sub-int/2addr p0, v0
-
-    .line 40
-    return p0
-
-    .line 41
-    :cond_2
-    iget-object p0, p1, Lz19;->a:Lorg/telegram/tgnet/TLRPC$ReactionCount;
-
-    .line 42
-    .line 43
-    iget p0, p0, Lorg/telegram/tgnet/TLRPC$ReactionCount;->lastDrawnPosition:I
-
-    .line 44
-    .line 45
-    iget-object p1, p2, Lz19;->a:Lorg/telegram/tgnet/TLRPC$ReactionCount;
-
-    .line 46
-    .line 47
-    iget p1, p1, Lorg/telegram/tgnet/TLRPC$ReactionCount;->lastDrawnPosition:I
-
-    .line 48
-    .line 49
-    :goto_0
-    sub-int/2addr p0, p1
-
-    .line 50
-    return p0
-
-    .line 51
-    :cond_3
-    iget-boolean p0, p1, Lz19;->l:Z
-
-    .line 52
-    .line 53
-    iget-boolean v0, p2, Lz19;->l:Z
-
-    .line 54
-    .line 55
-    if-eq p0, v0, :cond_5
-
-    .line 56
-    .line 57
-    if-eqz p0, :cond_4
-
-    .line 58
-    .line 59
-    :goto_1
-    const/4 p0, -0x1
-
-    .line 60
-    return p0
-
-    .line 61
-    :cond_4
-    const/4 p0, 0x1
-
-    .line 62
-    return p0
-
-    .line 63
-    :cond_5
-    iget p0, p1, Lz19;->i:I
-
-    .line 64
-    .line 65
-    iget v0, p2, Lz19;->i:I
-
-    .line 66
-    .line 67
-    if-eq p0, v0, :cond_6
-
-    .line 68
-    .line 69
-    sub-int/2addr v0, p0
-
-    .line 70
-    return v0
-
-    .line 71
-    :cond_6
-    iget-object p0, p1, Lz19;->a:Lorg/telegram/tgnet/TLRPC$ReactionCount;
-
-    .line 72
-    .line 73
-    iget p0, p0, Lorg/telegram/tgnet/TLRPC$ReactionCount;->lastDrawnPosition:I
-
-    .line 74
-    .line 75
-    iget-object p1, p2, Lz19;->a:Lorg/telegram/tgnet/TLRPC$ReactionCount;
-
-    .line 76
-    .line 77
-    iget p1, p1, Lorg/telegram/tgnet/TLRPC$ReactionCount;->lastDrawnPosition:I
-
-    .line 78
-    .line 79
-    goto :goto_0
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

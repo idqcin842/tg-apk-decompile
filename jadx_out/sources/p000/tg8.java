@@ -1,278 +1,221 @@
 package p000;
 
-import android.view.View;
-import java.util.ArrayList;
-import org.telegram.p006ui.PopupNotificationActivity;
+import android.net.Uri;
+import android.util.Base64;
+import android.util.SparseArray;
 import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_stories;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class tg8 implements sv1 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class tg8 {
 
     /* renamed from: a */
-    public final /* synthetic */ PopupNotificationActivity f70248a;
+    public final SparseArray f72211a = new SparseArray();
 
-    public tg8(PopupNotificationActivity popupNotificationActivity) {
-        this.f70248a = popupNotificationActivity;
+    /* renamed from: a */
+    public static int m27825a(TLRPC.TL_inputMediaPoll tL_inputMediaPoll, TLRPC.InputMedia inputMedia) {
+        if (tL_inputMediaPoll.attached_media == inputMedia) {
+            return -2;
+        }
+        if (tL_inputMediaPoll.solution_media == inputMedia) {
+            return -3;
+        }
+        int size = tL_inputMediaPoll.poll.answers.size();
+        for (int i = 0; i < size; i++) {
+            if (tL_inputMediaPoll.poll.answers.get(i).input_media == inputMedia) {
+                return i;
+            }
+        }
+        return -1;
     }
 
-    @Override // p000.sv1
-    /* renamed from: H0 */
-    public final boolean mo7892H0() {
-        return false;
+    /* renamed from: c */
+    public static String m27826c(int i, TLRPC.Message message) {
+        SparseArray<String> sparseArray;
+        if (message == null || (sparseArray = message.pollMediaAttachPaths) == null) {
+            return null;
+        }
+        return sparseArray.get(i);
     }
 
-    @Override // p000.sv1
-    /* renamed from: I */
-    public final kr1 mo7893I() {
+    /* renamed from: d */
+    public static TLRPC.InputMedia m27827d(TLRPC.TL_inputMediaPoll tL_inputMediaPoll) {
+        TLRPC.InputMedia inputMedia = tL_inputMediaPoll.attached_media;
+        if (inputMedia != null) {
+            return inputMedia;
+        }
+        TLRPC.InputMedia inputMedia2 = tL_inputMediaPoll.solution_media;
+        if (inputMedia2 != null) {
+            return inputMedia2;
+        }
+        int size = tL_inputMediaPoll.poll.answers.size();
+        for (int i = 0; i < size; i++) {
+            TLRPC.InputMedia inputMedia3 = tL_inputMediaPoll.poll.answers.get(i).input_media;
+            if (inputMedia3 != null) {
+                return inputMedia3;
+            }
+        }
         return null;
     }
 
-    @Override // p000.sv1
-    /* renamed from: L */
-    public final boolean mo7896L() {
-        return true;
+    /* renamed from: e */
+    public static TLRPC.InputMedia m27828e(TLRPC.TL_inputMediaPoll tL_inputMediaPoll, int i) {
+        TLRPC.PollAnswer pollAnswer;
+        if (i == -2) {
+            return tL_inputMediaPoll.attached_media;
+        }
+        if (i == -3) {
+            return tL_inputMediaPoll.solution_media;
+        }
+        if (i < 0 || i >= tL_inputMediaPoll.poll.answers.size() || (pollAnswer = tL_inputMediaPoll.poll.answers.get(i)) == null) {
+            return null;
+        }
+        return pollAnswer.input_media;
     }
 
-    @Override // p000.sv1
-    /* renamed from: L0 */
-    public final void mo7897L0() {
-        PopupNotificationActivity popupNotificationActivity = this.f70248a;
-        w07 w07Var = popupNotificationActivity.f53335R;
-        if (w07Var != null) {
-            d97.m5125s1(w07Var.f78652K1).m5244R4(0, popupNotificationActivity.f53329L, w07.m28783B0(popupNotificationActivity.f53335R.f78764k), 0L, null);
+    /* renamed from: f */
+    public static TLRPC.MessageMedia m27829f(TLRPC.TL_messageMediaPoll tL_messageMediaPoll, int i) {
+        TLRPC.PollAnswer pollAnswer;
+        if (i == -2) {
+            return tL_messageMediaPoll.attached_media;
+        }
+        if (i == -3) {
+            return tL_messageMediaPoll.results.solution_media;
+        }
+        if (i < 0 || i >= tL_messageMediaPoll.poll.answers.size() || (pollAnswer = tL_messageMediaPoll.poll.answers.get(i)) == null) {
+            return null;
+        }
+        return pollAnswer.media;
+    }
+
+    /* renamed from: g */
+    public static byte[] m27830g(Uri uri) {
+        try {
+            String queryParameter = uri.getQueryParameter("option");
+            if (queryParameter != null) {
+                return Base64.decode(queryParameter, 9);
+            }
+            return null;
+        } catch (Throwable unused) {
+            return null;
         }
     }
 
-    @Override // p000.sv1
-    /* renamed from: c0 */
-    public final int mo7910c0() {
-        return 0;
-    }
-
-    @Override // p000.sv1
-    /* renamed from: d */
-    public final boolean mo7911d() {
-        return false;
-    }
-
-    @Override // p000.sv1
-    /* renamed from: g0 */
-    public final TL_stories.StoryItem mo7913g0() {
-        return null;
-    }
-
-    @Override // p000.sv1
-    /* renamed from: h */
-    public final int mo7914h() {
-        return 0;
-    }
-
-    @Override // p000.sv1
-    /* renamed from: j */
-    public final TLRPC.Peer mo7916j() {
-        return null;
-    }
-
-    @Override // p000.sv1
-    /* renamed from: m0 */
-    public final boolean mo7919m0(long j) {
-        return false;
-    }
-
-    @Override // p000.sv1
-    /* renamed from: p0 */
-    public final boolean mo7922p0() {
-        return false;
-    }
-
-    @Override // p000.sv1
-    /* renamed from: u */
-    public final void mo7926u(CharSequence charSequence, boolean z, int i, int i2, long j) {
-        PopupNotificationActivity popupNotificationActivity = this.f70248a;
-        ArrayList arrayList = popupNotificationActivity.f53347b0;
-        if (popupNotificationActivity.f53335R == null) {
+    /* renamed from: i */
+    public static void m27831i(TLRPC.TL_inputMediaPoll tL_inputMediaPoll, int i) {
+        TLRPC.PollAnswer pollAnswer;
+        if (i == -2) {
+            tL_inputMediaPoll.attached_media = null;
             return;
         }
-        int i3 = popupNotificationActivity.f53337T;
-        if (i3 >= 0 && i3 < arrayList.size()) {
-            arrayList.remove(popupNotificationActivity.f53337T);
+        if (i == -3) {
+            tL_inputMediaPoll.solution_media = null;
+        } else {
+            if (i < 0 || i >= tL_inputMediaPoll.poll.answers.size() || (pollAnswer = tL_inputMediaPoll.poll.answers.get(i)) == null) {
+                return;
+            }
+            pollAnswer.input_media = null;
         }
-        d97.m5125s1(popupNotificationActivity.f53335R.f78652K1).m5395r3(w07.m28783B0(popupNotificationActivity.f53335R.f78764k), popupNotificationActivity.f53335R.m29052f1(), Math.max(0, popupNotificationActivity.f53335R.m29052f1()), popupNotificationActivity.f53335R.f78764k.date, true, 0L, 0, true, 0);
-        popupNotificationActivity.f53335R = null;
-        popupNotificationActivity.m19839f();
     }
 
-    @Override // p000.sv1
-    /* renamed from: v */
-    public final TLRPC.TL_channels_sendAsPeers mo7928v() {
-        return null;
+    /* renamed from: j */
+    public static void m27832j(TLRPC.Message message, String str, int i) {
+        if (message == null) {
+            return;
+        }
+        SparseArray<String> sparseArray = message.pollMediaAttachPaths;
+        if (sparseArray == null) {
+            sparseArray = new SparseArray<>();
+            message.pollMediaAttachPaths = sparseArray;
+        }
+        sparseArray.put(i, str);
     }
 
-    @Override // p000.sv1
-    /* renamed from: x0 */
-    public final boolean mo7930x0() {
-        return false;
-    }
-
-    @Override // p000.sv1
-    /* renamed from: C */
-    public final void mo7886C(boolean z) {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: C0 */
-    public final void mo7887C0() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: D */
-    public final void mo7888D() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: D0 */
-    public final void mo7889D0() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: G0 */
-    public final void mo7891G0(CharSequence charSequence) {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: J0 */
-    public final void mo7894J0() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: K */
-    public final void mo7895K() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: N */
-    public final void mo7898N() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: P0 */
-    public final void mo7899P0() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: Q */
-    public final void mo7900Q() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: Q0 */
-    public final void mo7901Q0(int i) {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: V0 */
-    public final void mo7902V0() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: W */
-    public final void mo7903W() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: Y0 */
-    public final void mo7904Y0(boolean z) {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: Z0 */
-    public final void mo7905Z0() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: a */
-    public final void mo7906a() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: a0 */
-    public final void mo7907a0(int i) {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: c */
-    public final void mo7909c() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: f1 */
-    public final void mo7912f1() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: i1 */
-    public final void mo7915i1() {
-    }
-
-    @Override // p000.sv1
     /* renamed from: k */
-    public final void mo7917k() {
+    public static void m27833k(TLRPC.TL_inputMediaPoll tL_inputMediaPoll, int i, TLRPC.InputMedia inputMedia) {
+        if (i == -2) {
+            tL_inputMediaPoll.attached_media = inputMedia;
+            return;
+        }
+        if (i == -3) {
+            tL_inputMediaPoll.solution_media = inputMedia;
+            return;
+        }
+        if (i < 0 || i >= tL_inputMediaPoll.poll.answers.size()) {
+            return;
+        }
+        TLRPC.PollAnswer pollAnswer = tL_inputMediaPoll.poll.answers.get(i);
+        if (pollAnswer instanceof TLRPC.TL_inputPollAnswer) {
+            pollAnswer.input_media = inputMedia;
+            return;
+        }
+        TLRPC.TL_inputPollAnswer tL_inputPollAnswer = new TLRPC.TL_inputPollAnswer();
+        tL_inputPollAnswer.input_media = inputMedia;
+        tL_inputPollAnswer.text = pollAnswer.text;
+        tL_inputPollAnswer.media = pollAnswer.media;
+        tL_inputPollAnswer.option = pollAnswer.option;
+        tL_inputMediaPoll.poll.answers.set(i, tL_inputPollAnswer);
     }
 
-    @Override // p000.sv1
     /* renamed from: l */
-    public final void mo7918l(float f) {
+    public static void m27834l(TLRPC.TL_messageMediaPoll tL_messageMediaPoll, int i, TLRPC.MessageMedia messageMedia) {
+        if (i == -2) {
+            tL_messageMediaPoll.attached_media = messageMedia;
+            return;
+        }
+        if (i == -3) {
+            tL_messageMediaPoll.results.solution_media = messageMedia;
+            return;
+        }
+        if (i < 0 || i >= tL_messageMediaPoll.poll.answers.size()) {
+            return;
+        }
+        TLRPC.PollAnswer pollAnswer = tL_messageMediaPoll.poll.answers.get(i);
+        if (pollAnswer instanceof TLRPC.TL_inputPollAnswer) {
+            TLRPC.TL_pollAnswer tL_pollAnswer = new TLRPC.TL_pollAnswer();
+            tL_pollAnswer.text = pollAnswer.text;
+            tL_pollAnswer.option = new byte[]{(byte) (i + 48)};
+            tL_pollAnswer.media = messageMedia;
+            tL_messageMediaPoll.poll.answers.set(i, tL_pollAnswer);
+            return;
+        }
+        pollAnswer.media = messageMedia;
+        TLRPC.TL_inputPollAnswer tL_inputPollAnswer = new TLRPC.TL_inputPollAnswer();
+        tL_inputPollAnswer.text = pollAnswer.text;
+        tL_inputPollAnswer.media = pollAnswer.media;
+        tL_inputPollAnswer.option = pollAnswer.option;
     }
 
-    @Override // p000.sv1
-    /* renamed from: n */
-    public final void mo7920n(boolean z) {
+    /* renamed from: b */
+    public final kg8 m27835b(int i) {
+        return (kg8) this.f72211a.get(i);
     }
 
-    @Override // p000.sv1
-    /* renamed from: q */
-    public final void mo7923q() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: s */
-    public final void mo7924s() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: u0 */
-    public final void mo7927u0() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: z */
-    public final void mo7931z() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: z0 */
-    public final void mo7932z0() {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: x */
-    public final void mo7929x(float f, int i) {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: E0 */
-    public final void mo7890E0(View view, CharSequence charSequence, boolean z) {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: t0 */
-    public final void mo7925t0(CharSequence charSequence, boolean z, boolean z2) {
-    }
-
-    @Override // p000.sv1
-    /* renamed from: o */
-    public final void mo7921o(int i, boolean z, int i2, int i3, long j, long j2) {
+    /* renamed from: h */
+    public final void m27836h(int i) {
+        SparseArray sparseArray = this.f72211a;
+        int size = sparseArray.size();
+        for (int i2 = 0; i2 < size; i2++) {
+            if (sparseArray.keyAt(i2) > i) {
+                if (i >= 0) {
+                    SparseArray clone = sparseArray.clone();
+                    sparseArray.clear();
+                    int size2 = clone.size();
+                    for (int i3 = 0; i3 < size2; i3++) {
+                        int keyAt = clone.keyAt(i3);
+                        kg8 kg8Var = (kg8) clone.valueAt(i3);
+                        if (keyAt < i) {
+                            sparseArray.put(keyAt, kg8Var);
+                        }
+                        if (keyAt > i) {
+                            sparseArray.put(keyAt - 1, kg8Var);
+                        }
+                    }
+                    return;
+                }
+                return;
+            }
+        }
+        sparseArray.remove(i);
     }
 }

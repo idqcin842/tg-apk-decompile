@@ -1,58 +1,36 @@
 package p000;
 
-import android.content.res.Resources;
-import android.content.res.TypedArray;
-import android.content.res.XmlResourceParser;
-import android.util.AttributeSet;
-import android.util.Log;
-import android.util.TypedValue;
-import org.xmlpull.v1.XmlPullParser;
+import android.content.Context;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class sve {
-    /* renamed from: a */
-    public static C1659vp m24972a(TypedArray typedArray, XmlPullParser xmlPullParser, Resources.Theme theme, String str, int i) {
-        C1659vp c1659vp;
-        String attributeValue = xmlPullParser.getAttributeValue("http://schemas.android.com/apk/res/android", str);
-        byte b = 3;
-        Object obj = null;
-        int i2 = 0;
-        if (attributeValue != null) {
-            TypedValue typedValue = new TypedValue();
-            typedArray.getValue(i, typedValue);
-            int i3 = typedValue.type;
-            if (i3 >= 28 && i3 <= 31) {
-                return new C1659vp(obj, obj, typedValue.data, b);
-            }
-            try {
-                c1659vp = C1659vp.m27690e(typedArray.getResources(), typedArray.getResourceId(i, 0), theme);
-            } catch (Exception e) {
-                Log.e("ComplexColorCompat", "Failed to inflate ComplexColor.", e);
-                c1659vp = null;
-            }
-            if (c1659vp != null) {
-                return c1659vp;
-            }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class sve extends pue {
+
+    /* renamed from: f0 */
+    public final s7e f70565f0;
+
+    /* renamed from: g0 */
+    public nk2 f70566g0;
+
+    /* renamed from: h0 */
+    public boolean f70567h0;
+
+    public sve(Context context, s7e s7eVar) {
+        super(6, 0, s7eVar, context, false, false);
+        this.f70565f0 = s7eVar;
+        this.f61095c.setTextSize(14);
+        this.f61093b.setTranslationY(-AbstractC0361gm.m8806O(0.33f));
+        this.f61095c.setTranslationY(-AbstractC0361gm.m8806O(0.67f));
+    }
+
+    @Override // p000.pue
+    /* renamed from: i */
+    public final void mo24068i(int i) {
+        nk2 nk2Var;
+        super.mo24068i(i);
+        if (!this.f70567h0 || (nk2Var = this.f70566g0) == null) {
+            return;
         }
-        return new C1659vp(obj, obj, i2, b);
-    }
-
-    /* renamed from: b */
-    public static String m24973b(TypedArray typedArray, XmlResourceParser xmlResourceParser, String str, int i) {
-        if (xmlResourceParser.getAttributeValue("http://schemas.android.com/apk/res/android", str) != null) {
-            return typedArray.getString(i);
-        }
-        return null;
-    }
-
-    /* renamed from: c */
-    public static boolean m24974c(XmlPullParser xmlPullParser, String str) {
-        return xmlPullParser.getAttributeValue("http://schemas.android.com/apk/res/android", str) != null;
-    }
-
-    /* renamed from: d */
-    public static TypedArray m24975d(Resources resources, Resources.Theme theme, AttributeSet attributeSet, int[] iArr) {
-        return theme == null ? resources.obtainAttributes(attributeSet, iArr) : theme.obtainStyledAttributes(attributeSet, iArr, 0, 0);
+        this.f61091a.setImageDrawable(nk2Var);
     }
 }

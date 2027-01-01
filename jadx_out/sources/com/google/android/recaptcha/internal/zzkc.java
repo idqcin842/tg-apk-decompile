@@ -2,10 +2,10 @@ package com.google.android.recaptcha.internal;
 
 import java.lang.reflect.Method;
 import java.util.Arrays;
-import p000.AbstractC0331ft;
-import p000.p0d;
+import p000.AbstractC1807zt;
+import p000.omf;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class zzkc implements zzjt {
     public static final zzkc zza = new zzkc();
@@ -17,7 +17,7 @@ public final class zzkc implements zzjt {
     public final void zza(int i, zziz zzizVar, zzzt... zzztVarArr) {
         int length = zzztVarArr.length;
         if (length == 0) {
-            p0d.m21366d(4, 3, null);
+            omf.m18722e(4, 3, null);
             return;
         }
         Object zza2 = zzizVar.zzc().zza(zzztVarArr[0]);
@@ -26,14 +26,14 @@ public final class zzkc implements zzjt {
         }
         Method method = (Method) zza2;
         if (method == null) {
-            p0d.m21366d(4, 5, null);
+            omf.m18722e(4, 5, null);
             return;
         }
-        Object[] zzg = zzizVar.zzc().zzg(AbstractC0331ft.m7965h(zzztVarArr).subList(1, length));
+        Object[] zzg = zzizVar.zzc().zzg(AbstractC1807zt.m34309h(zzztVarArr).subList(1, length));
         try {
             zzizVar.zzc().zze(i, method.invoke(null, Arrays.copyOf(zzg, zzg.length)));
         } catch (Exception e) {
-            p0d.m21366d(6, 15, e);
+            omf.m18722e(6, 15, e);
         }
     }
 }

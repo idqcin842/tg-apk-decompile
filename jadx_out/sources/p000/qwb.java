@@ -1,54 +1,27 @@
 package p000;
 
-import android.content.SharedPreferences;
-import android.text.TextUtils;
-import java.lang.ref.WeakReference;
-import java.util.concurrent.ScheduledThreadPoolExecutor;
-import java.util.regex.Pattern;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class qwb {
+public class qwb extends owb {
+    public static final int constructor = -427863538;
+    public String emoticon;
 
-    /* renamed from: d */
-    public static WeakReference f61326d;
-
-    /* renamed from: a */
-    public final SharedPreferences f61327a;
-
-    /* renamed from: b */
-    public ce4 f61328b;
-
-    /* renamed from: c */
-    public final ScheduledThreadPoolExecutor f61329c;
-
-    public qwb(SharedPreferences sharedPreferences, ScheduledThreadPoolExecutor scheduledThreadPoolExecutor) {
-        this.f61329c = scheduledThreadPoolExecutor;
-        this.f61327a = sharedPreferences;
+    @Override // org.telegram.tgnet.TLObject
+    public String getName() {
+        return "inputStickerSetDice";
     }
 
-    /* renamed from: a */
-    public final synchronized cub m22966a() {
-        cub cubVar;
-        String m3975B = this.f61328b.m3975B();
-        Pattern pattern = cub.f10162d;
-        cubVar = null;
-        if (!TextUtils.isEmpty(m3975B)) {
-            String[] split = m3975B.split("!", -1);
-            if (split.length == 2) {
-                cubVar = new cub(split[0], split[1]);
-            }
-        }
-        return cubVar;
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.emoticon = inputSerializedData.readString(z);
     }
 
-    /* renamed from: b */
-    public final synchronized void m22967b() {
-        this.f61328b = ce4.m3974r(this.f61327a, this.f61329c);
-    }
-
-    /* renamed from: c */
-    public final synchronized void m22968c(cub cubVar) {
-        this.f61328b.m3977D(cubVar.f10165c);
+    @Override // org.telegram.tgnet.TLObject
+    public void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(constructor);
+        outputSerializedData.writeString(this.emoticon);
     }
 }

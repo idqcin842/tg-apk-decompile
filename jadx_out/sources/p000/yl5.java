@@ -1,78 +1,46 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import p003j$.util.concurrent.ConcurrentHashMap;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class yl5 implements tw9 {
+public final /* synthetic */ class yl5 implements Runnable {
 
     /* renamed from: a */
-    public final long f87639a;
+    public final /* synthetic */ byte f90195a;
 
     /* renamed from: b */
-    public final long f87640b;
+    public final /* synthetic */ zl5 f90196b;
 
     /* renamed from: c */
-    public final int f87641c;
+    public final /* synthetic */ long f90197c;
 
     /* renamed from: d */
-    public final xl5 f87642d;
+    public final /* synthetic */ long f90198d;
 
-    public yl5(long j, long j2, long j3) {
-        this.f87642d = new xl5(j, new long[]{j2}, new long[]{0});
-        this.f87639a = j2;
-        this.f87640b = j3;
-        this.f87641c = cpe.m4525a(j3 - j2, j);
+    public /* synthetic */ yl5(zl5 zl5Var, long j, long j2, byte b) {
+        this.f90195a = b;
+        this.f90196b = zl5Var;
+        this.f90197c = j;
+        this.f90198d = j2;
     }
 
-    @Override // p000.tw9
-    /* renamed from: a */
-    public final long mo11566a() {
-        return this.f87640b;
-    }
-
-    @Override // p000.tw9
-    /* renamed from: b */
-    public final long mo11567b(long j) {
-        xl5 xl5Var = this.f87642d;
-        C1089nd c1089nd = xl5Var.f84182b;
-        if (c1089nd.f45223b == 0) {
-            return -9223372036854775807L;
+    @Override // java.lang.Runnable
+    public final void run() {
+        switch (this.f90195a) {
+            case 0:
+                zl5 zl5Var = this.f90196b;
+                ConcurrentHashMap concurrentHashMap = zl5Var.f93614h.f15858u;
+                String str = zl5Var.f93607a.f69820e;
+                long j = this.f90197c;
+                long j2 = this.f90198d;
+                concurrentHashMap.put(str, new long[]{j, j2});
+                AbstractC0361gm.m8909h3(new yl5(zl5Var, j, j2, (byte) 1));
+                break;
+            default:
+                sl5 sl5Var = this.f90196b.f93607a;
+                xm7.m32092f(sl5Var.f69830o).m32101k(xm7.f86647Y1, sl5Var.f69820e, Long.valueOf(this.f90197c), Long.valueOf(this.f90198d));
+                break;
         }
-        return c1089nd.m16263i0(m8c.m15415c(xl5Var.f84181a, j));
-    }
-
-    @Override // p000.tw9
-    /* renamed from: c */
-    public final long mo11568c() {
-        return this.f87639a;
-    }
-
-    @Override // p000.ow9
-    /* renamed from: d */
-    public final boolean mo472d() {
-        return this.f87642d.mo472d();
-    }
-
-    @Override // p000.ow9
-    /* renamed from: e */
-    public final boolean mo473e() {
-        return false;
-    }
-
-    @Override // p000.ow9
-    /* renamed from: f */
-    public final nw9 mo474f(long j) {
-        return this.f87642d.mo474f(j);
-    }
-
-    @Override // p000.tw9
-    /* renamed from: g */
-    public final int mo11569g() {
-        return this.f87641c;
-    }
-
-    @Override // p000.ow9
-    /* renamed from: h */
-    public final long mo475h() {
-        return this.f87642d.f84183c;
     }
 }

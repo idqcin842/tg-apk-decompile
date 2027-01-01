@@ -1,66 +1,62 @@
 package p000;
 
-import android.os.IBinder;
-import android.os.Parcel;
-import android.support.v4.media.session.PlaybackStateCompat;
+import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStreamReader;
+import java.nio.charset.Charset;
+import java.util.HashMap;
+import java.util.Map;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class zg5 implements bh5 {
+public abstract class zg5 {
 
     /* renamed from: a */
-    public IBinder f90156a;
+    public static final Map f93362a;
 
-    @Override // p000.bh5
-    /* renamed from: C */
-    public final void mo1302C(xg5 xg5Var) {
-        Parcel obtain = Parcel.obtain();
-        Parcel obtain2 = Parcel.obtain();
+    /* renamed from: b */
+    public static final Pattern f93363b;
+
+    static {
+        HashMap hashMap = new HashMap();
         try {
-            obtain.writeInterfaceToken("android.support.v4.media.session.IMediaSession");
-            obtain.writeStrongInterface(xg5Var);
-            this.f90156a.transact(4, obtain, obtain2, 0);
-            obtain2.readException();
-        } finally {
-            obtain2.recycle();
-            obtain.recycle();
+            BufferedReader bufferedReader = new BufferedReader(new InputStreamReader(zg5.class.getResourceAsStream("/org/commonmark/internal/util/entities.properties"), Charset.forName("UTF-8")));
+            while (true) {
+                try {
+                    String readLine = bufferedReader.readLine();
+                    if (readLine == null) {
+                        bufferedReader.close();
+                        hashMap.put("NewLine", "\n");
+                        f93362a = hashMap;
+                        f93363b = Pattern.compile("^&#[Xx]?");
+                        return;
+                    }
+                    if (readLine.length() != 0) {
+                        int indexOf = readLine.indexOf("=");
+                        hashMap.put(readLine.substring(0, indexOf), readLine.substring(indexOf + 1));
+                    }
+                } finally {
+                }
+            }
+        } catch (IOException e) {
+            ru3.m26346h("Failed reading data for HTML named character references", e);
         }
     }
 
-    @Override // p000.bh5
-    /* renamed from: F */
-    public final void mo1303F(xg5 xg5Var) {
-        Parcel obtain = Parcel.obtain();
-        Parcel obtain2 = Parcel.obtain();
-        try {
-            obtain.writeInterfaceToken("android.support.v4.media.session.IMediaSession");
-            obtain.writeStrongInterface(xg5Var);
-            this.f90156a.transact(3, obtain, obtain2, 0);
-            obtain2.readException();
-        } finally {
-            obtain2.recycle();
-            obtain.recycle();
+    /* renamed from: a */
+    public static String m34071a(String str) {
+        Matcher matcher = f93363b.matcher(str);
+        if (!matcher.find()) {
+            String str2 = (String) f93362a.get(pp2.m23208n(1, 1, str));
+            return str2 != null ? str2 : str;
         }
-    }
-
-    @Override // android.os.IInterface
-    public final IBinder asBinder() {
-        return this.f90156a;
-    }
-
-    @Override // p000.bh5
-    /* renamed from: h */
-    public final PlaybackStateCompat mo1304h() {
-        Parcel obtain = Parcel.obtain();
-        Parcel obtain2 = Parcel.obtain();
         try {
-            obtain.writeInterfaceToken("android.support.v4.media.session.IMediaSession");
-            this.f90156a.transact(28, obtain, obtain2, 0);
-            obtain2.readException();
-            return (PlaybackStateCompat) qje.m22743a(obtain2, PlaybackStateCompat.CREATOR);
-        } finally {
-            obtain2.recycle();
-            obtain.recycle();
+            int parseInt = Integer.parseInt(str.substring(matcher.end(), str.length() - 1), matcher.end() == 2 ? 10 : 16);
+            return parseInt == 0 ? "�" : new String(Character.toChars(parseInt));
+        } catch (IllegalArgumentException unused) {
+            return "�";
         }
     }
 }

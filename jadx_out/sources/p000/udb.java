@@ -1,92 +1,88 @@
 package p000;
 
-import org.telegram.tgnet.InputSerializedData;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.Vector;
-import org.telegram.tgnet.p005tl.TL_account;
-import org.telegram.tgnet.p005tl.TL_aicompose;
-import org.telegram.tgnet.p005tl.TL_bots;
-import org.telegram.tgnet.p005tl.TL_chatlists;
-import org.telegram.tgnet.p005tl.TL_communities;
-import org.telegram.tgnet.p005tl.TL_feed;
-import org.telegram.tgnet.p005tl.TL_iv;
-import org.telegram.tgnet.p005tl.TL_keyboard;
+import android.os.Handler;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class udb implements Vector.TLDeserializer {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class udb {
+
+    /* renamed from: b */
+    public static final ArrayList f75278b = new ArrayList(50);
 
     /* renamed from: a */
-    public final /* synthetic */ byte f72814a;
+    public final Handler f75279a;
 
-    public /* synthetic */ udb(byte b) {
-        this.f72814a = b;
+    public udb(Handler handler) {
+        this.f75279a = handler;
     }
 
-    @Override // org.telegram.tgnet.Vector.TLDeserializer
-    public final TLObject deserialize(InputSerializedData inputSerializedData, int i, boolean z) {
-        switch (this.f72814a) {
-            case 0:
-                return TL_account.WebDomainException.TLdeserialize(inputSerializedData, i, z);
-            case 1:
-                return TLRPC.ChatTheme.TLdeserialize(inputSerializedData, i, z);
-            case 2:
-                return TLRPC.TL_secureValue.TLdeserialize(inputSerializedData, i, z);
-            case 3:
-                return TLRPC.SecureValueError.TLdeserialize(inputSerializedData, i, z);
-            case 4:
-                return TLRPC.TL_authorization.TLdeserialize(inputSerializedData, i, z);
-            case 5:
-                return TL_account.TL_businessChatLink.TLdeserialize(inputSerializedData, i, z);
-            case 6:
-                return TL_account.TL_connectedBot.TLdeserialize(inputSerializedData, i, z);
-            case 7:
-                return TL_account.TL_contactBirthday.TLdeserialize(inputSerializedData, i, z);
-            case 8:
-                return TL_account.RequirementToContact.TLdeserialize(inputSerializedData, i, z);
-            case 9:
-                return TL_account.inputSimBindDiagnosticSubscription.TLdeserialize(inputSerializedData, i, z);
-            case 10:
-                return TLRPC.PrivacyRule.TLdeserialize(inputSerializedData, i, z);
-            case 11:
-                return TLRPC.TL_webAuthorization.TLdeserialize(inputSerializedData, i, z);
-            case 12:
-                return TL_aicompose.AiComposeTone.TLdeserialize(inputSerializedData, i, z);
-            case 13:
-                return TLRPC.BotCommand.TLdeserialize(inputSerializedData, i, z);
-            case 14:
-                return TL_bots.botPreviewMedia.TLdeserialize(inputSerializedData, i, z);
-            case 15:
-                return TL_chatlists.TL_exportedChatlistInvite.TLdeserialize(inputSerializedData, i, z);
-            case 16:
-                return TL_communities.CommunityPeerRequest.TLdeserialize(inputSerializedData, i, z);
-            case 17:
-                return TL_feed.FeedItem.TLdeserialize(inputSerializedData, i, z);
-            case 18:
-                return TL_feed.HiddenChannel.TLdeserialize(inputSerializedData, i, z);
-            case 19:
-                return TL_feed.InterestCategory.TLdeserialize(inputSerializedData, i, z);
-            case 20:
-                return TL_iv.PageBlock.TLdeserialize(inputSerializedData, i, z);
-            case 21:
-                return TLRPC.InputPhoto.TLdeserialize(inputSerializedData, i, z);
-            case 22:
-                return TL_keyboard.PageButton.TLdeserialize(inputSerializedData, i, z);
-            case 23:
-                return TL_iv.PageListItem.TLdeserialize(inputSerializedData, i, z);
-            case 24:
-                return TL_iv.PageListOrderedItem.TLdeserialize(inputSerializedData, i, z);
-            case 25:
-                return TL_iv.pageRelatedArticle.TLdeserialize(inputSerializedData, i, z);
-            case 26:
-                return TL_iv.pageTableRow.TLdeserialize(inputSerializedData, i, z);
-            case 27:
-                return TL_iv.pageTableCell.TLdeserialize(inputSerializedData, i, z);
-            case 28:
-                return TL_keyboard.KeyboardButton.TLdeserialize(inputSerializedData, i, z);
-            default:
-                return TL_keyboard.KeyboardInlineButton.TLdeserialize(inputSerializedData, i, z);
+    /* renamed from: e */
+    public static tdb m28879e() {
+        tdb tdbVar;
+        ArrayList arrayList = f75278b;
+        synchronized (arrayList) {
+            tdbVar = arrayList.isEmpty() ? new tdb() : (tdb) arrayList.remove(arrayList.size() - 1);
         }
+        return tdbVar;
+    }
+
+    /* renamed from: a */
+    public final tdb m28880a(int i) {
+        tdb m28879e = m28879e();
+        m28879e.f71961a = this.f75279a.obtainMessage(i);
+        return m28879e;
+    }
+
+    /* renamed from: b */
+    public final tdb m28881b(int i, int i2, int i3) {
+        tdb m28879e = m28879e();
+        m28879e.f71961a = this.f75279a.obtainMessage(i, i2, i3);
+        return m28879e;
+    }
+
+    /* renamed from: c */
+    public final tdb m28882c(int i, Object obj) {
+        tdb m28879e = m28879e();
+        m28879e.f71961a = this.f75279a.obtainMessage(i, obj);
+        return m28879e;
+    }
+
+    /* renamed from: d */
+    public final tdb m28883d(Object obj, int i, int i2, int i3) {
+        tdb m28879e = m28879e();
+        m28879e.f71961a = this.f75279a.obtainMessage(i, i2, i3, obj);
+        return m28879e;
+    }
+
+    /* renamed from: f */
+    public final void m28884f(Runnable runnable) {
+        this.f75279a.post(runnable);
+    }
+
+    /* renamed from: g */
+    public final void m28885g(Runnable runnable, long j) {
+        this.f75279a.postDelayed(runnable, j);
+    }
+
+    /* renamed from: h */
+    public final void m28886h() {
+        this.f75279a.removeCallbacksAndMessages(null);
+    }
+
+    /* renamed from: i */
+    public final void m28887i(int i) {
+        fhh.m7046f(i != 0);
+        this.f75279a.removeMessages(i);
+    }
+
+    /* renamed from: j */
+    public final void m28888j(int i) {
+        this.f75279a.sendEmptyMessage(i);
+    }
+
+    /* renamed from: k */
+    public final void m28889k(int i, int i2) {
+        this.f75279a.sendEmptyMessageDelayed(i, i2);
     }
 }

@@ -1,219 +1,173 @@
-.class public final Lv6f;
-.super Lzef;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lv6f;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
-
-# static fields
-.field private static final zzb:Lv6f;
+# interfaces
+.implements Lorg/telegram/tgnet/RequestDelegate;
 
 
 # instance fields
-.field private zzd:I
+.field public final synthetic a:B
 
-.field private zze:I
+.field public final synthetic b:Lorg/telegram/messenger/voip/VoIPService;
 
-.field private zzf:I
+.field public final synthetic c:J
 
-.field private zzg:I
+.field public final synthetic d:Ljava/util/HashSet;
 
-.field private zzh:I
+.field public final synthetic e:Ljava/util/concurrent/atomic/AtomicInteger;
+
+.field public final synthetic f:I
+
+.field public final synthetic g:Ljava/lang/String;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public synthetic constructor <init>(Lorg/telegram/messenger/voip/VoIPService;JLjava/util/HashSet;Ljava/util/concurrent/atomic/AtomicInteger;ILjava/lang/String;B)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lv6f;
+    iput-byte p8, p0, Lv6f;->a:B
 
     .line 2
     .line 3
-    invoke-direct {v0}, Lzef;-><init>()V
+    iput-object p1, p0, Lv6f;->b:Lorg/telegram/messenger/voip/VoIPService;
 
     .line 4
     .line 5
+    iput-wide p2, p0, Lv6f;->c:J
+
     .line 6
-    sput-object v0, Lv6f;->zzb:Lv6f;
-
     .line 7
+    iput-object p4, p0, Lv6f;->d:Ljava/util/HashSet;
+
     .line 8
-    const-class v1, Lv6f;
-
     .line 9
-    .line 10
-    invoke-static {v1, v0}, Lzef;->e(Ljava/lang/Class;Lzef;)V
+    iput-object p5, p0, Lv6f;->e:Ljava/util/concurrent/atomic/AtomicInteger;
 
+    .line 10
     .line 11
+    iput p6, p0, Lv6f;->f:I
+
     .line 12
     .line 13
+    iput-object p7, p0, Lv6f;->g:Ljava/lang/String;
+
+    .line 14
+    .line 15
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 16
+    .line 17
+    .line 18
     return-void
 .end method
 
 
 # virtual methods
-.method public final h(ILzef;)Ljava/lang/Object;
-    .locals 4
+.method public final run(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
+    .locals 18
 
     .line 1
-    add-int/lit8 p1, p1, -0x1
+    move-object/from16 v0, p0
 
     .line 2
     .line 3
-    const/4 p0, 0x1
+    iget-byte v1, v0, Lv6f;->a:B
 
     .line 4
-    if-eqz p1, :cond_4
-
     .line 5
+    packed-switch v1, :pswitch_data_0
+
     .line 6
-    const/4 p2, 0x5
-
     .line 7
-    const/4 v0, 0x4
-
     .line 8
-    const/4 v1, 0x3
+    iget v7, v0, Lv6f;->f:I
 
     .line 9
-    const/4 v2, 0x2
-
     .line 10
-    if-eq p1, v2, :cond_3
+    iget-object v8, v0, Lv6f;->g:Ljava/lang/String;
 
     .line 11
     .line 12
-    if-eq p1, v1, :cond_2
+    iget-object v2, v0, Lv6f;->b:Lorg/telegram/messenger/voip/VoIPService;
 
     .line 13
     .line 14
-    if-eq p1, v0, :cond_1
+    iget-wide v3, v0, Lv6f;->c:J
 
     .line 15
     .line 16
-    if-eq p1, p2, :cond_0
+    iget-object v5, v0, Lv6f;->d:Ljava/util/HashSet;
 
     .line 17
     .line 18
-    const/4 p0, 0x0
+    iget-object v6, v0, Lv6f;->e:Ljava/util/concurrent/atomic/AtomicInteger;
 
     .line 19
-    return-object p0
-
     .line 20
-    :cond_0
-    sget-object p0, Lv6f;->zzb:Lv6f;
+    move-object/from16 v9, p1
 
     .line 21
     .line 22
-    return-object p0
+    move-object/from16 v10, p2
 
     .line 23
-    :cond_1
-    new-instance p0, Li9e;
-
     .line 24
-    .line 25
-    sget-object p1, Lv6f;->zzb:Lv6f;
+    invoke-static/range {v2 .. v10}, Lorg/telegram/messenger/voip/VoIPService;->p1(Lorg/telegram/messenger/voip/VoIPService;JLjava/util/HashSet;Ljava/util/concurrent/atomic/AtomicInteger;ILjava/lang/String;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
 
+    .line 25
     .line 26
     .line 27
-    invoke-direct {p0, p1}, Lyef;-><init>(Lzef;)V
+    return-void
 
     .line 28
+    :pswitch_0
+    iget v14, v0, Lv6f;->f:I
+
     .line 29
     .line 30
-    return-object p0
+    iget-object v15, v0, Lv6f;->g:Ljava/lang/String;
 
     .line 31
-    :cond_2
-    new-instance p0, Lv6f;
-
     .line 32
-    .line 33
-    invoke-direct {p0}, Lzef;-><init>()V
+    iget-object v9, v0, Lv6f;->b:Lorg/telegram/messenger/voip/VoIPService;
 
+    .line 33
     .line 34
+    iget-wide v10, v0, Lv6f;->c:J
+
     .line 35
     .line 36
-    return-object p0
+    iget-object v12, v0, Lv6f;->d:Ljava/util/HashSet;
 
     .line 37
-    :cond_3
-    new-array p1, p2, [Ljava/lang/Object;
-
     .line 38
+    iget-object v13, v0, Lv6f;->e:Ljava/util/concurrent/atomic/AtomicInteger;
+
     .line 39
-    const-string p2, "zzd"
-
     .line 40
-    .line 41
-    const/4 v3, 0x0
+    move-object/from16 v16, p1
 
+    .line 41
     .line 42
-    aput-object p2, p1, v3
+    move-object/from16 v17, p2
 
     .line 43
     .line 44
-    const-string p2, "zze"
+    invoke-static/range {v9 .. v17}, Lorg/telegram/messenger/voip/VoIPService;->i0(Lorg/telegram/messenger/voip/VoIPService;JLjava/util/HashSet;Ljava/util/concurrent/atomic/AtomicInteger;ILjava/lang/String;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
 
     .line 45
     .line 46
-    aput-object p2, p1, p0
-
     .line 47
+    return-void
+
     .line 48
-    const-string p0, "zzf"
+    nop
 
     .line 49
-    .line 50
-    aput-object p0, p1, v2
-
-    .line 51
-    .line 52
-    const-string p0, "zzg"
-
-    .line 53
-    .line 54
-    aput-object p0, p1, v1
-
-    .line 55
-    .line 56
-    const-string p0, "zzh"
-
-    .line 57
-    .line 58
-    aput-object p0, p1, v0
-
-    .line 59
-    .line 60
-    sget-object p0, Lv6f;->zzb:Lv6f;
-
-    .line 61
-    .line 62
-    new-instance p2, Lvgf;
-
-    .line 63
-    .line 64
-    const-string v0, "\u0001\u0004\u0000\u0001\u0001\u0004\u0004\u0000\u0000\u0000\u0001\u1004\u0000\u0002\u1004\u0001\u0003\u1004\u0002\u0004\u1004\u0003"
-
-    .line 65
-    .line 66
-    invoke-direct {p2, p0, v0, p1}, Lvgf;-><init>(Lodf;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    .line 67
-    .line 68
-    .line 69
-    return-object p2
-
-    .line 70
-    :cond_4
-    invoke-static {p0}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
-
-    .line 71
-    .line 72
-    .line 73
-    move-result-object p0
-
-    .line 74
-    return-object p0
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

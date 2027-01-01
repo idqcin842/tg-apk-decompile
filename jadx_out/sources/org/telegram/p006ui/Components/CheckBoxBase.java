@@ -14,669 +14,699 @@ import android.graphics.RectF;
 import android.graphics.Shader;
 import android.text.TextPaint;
 import android.view.View;
-import p000.AbstractC1097nl;
-import p000.ae2;
-import p000.ckb;
-import p000.d03;
-import p000.ez1;
-import p000.fk2;
-import p000.gkb;
-import p000.oq4;
-import p000.s76;
-import p000.vz6;
-import p000.zd2;
-import p000.zk7;
+import p000.AbstractC0361gm;
+import p000.b03;
+import p000.de2;
+import p000.i17;
+import p000.jk2;
+import p000.ps4;
+import p000.s7e;
+import p000.tv1;
+import p000.vc2;
+import p000.w7e;
+import p000.x96;
+import p000.xm7;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 public class CheckBoxBase {
 
-    /* renamed from: I */
-    public static Paint f51539I;
+    /* renamed from: K */
+    public static Paint f53282K;
 
-    /* renamed from: J */
-    public static Paint f51540J;
+    /* renamed from: L */
+    public static Paint f53283L;
 
     /* renamed from: A */
-    public int f51541A;
+    public int f53284A;
 
     /* renamed from: B */
-    public float f51542B;
+    public int f53285B;
 
     /* renamed from: C */
-    public String f51543C;
+    public int f53286C;
 
     /* renamed from: D */
-    public ae2 f51544D;
+    public float f53287D;
 
     /* renamed from: E */
-    public vz6 f51545E;
+    public String f53288E;
 
     /* renamed from: F */
-    public ckb f51546F;
+    public de2 f53289F;
 
     /* renamed from: G */
-    public oq4 f51547G;
+    public i17 f53290G;
 
     /* renamed from: H */
-    public long f51548H;
+    public s7e f53291H;
+
+    /* renamed from: I */
+    public ps4 f53292I;
+
+    /* renamed from: J */
+    public long f53293J;
 
     /* renamed from: a */
-    public View f51549a;
+    public View f53294a;
 
     /* renamed from: d */
-    public final Paint f51552d;
+    public final Paint f53297d;
 
     /* renamed from: f */
-    public final Paint f51554f;
+    public final Paint f53299f;
 
     /* renamed from: g */
-    public TextPaint f51555g;
+    public TextPaint f53300g;
 
     /* renamed from: i */
-    public boolean f51557i;
+    public boolean f53302i;
 
     /* renamed from: l */
-    public boolean f51560l;
+    public boolean f53305l;
 
     /* renamed from: n */
-    public boolean f51562n;
+    public boolean f53307n;
 
     /* renamed from: o */
-    public float f51563o;
+    public float f53308o;
 
     /* renamed from: p */
-    public ObjectAnimator f51564p;
+    public ObjectAnimator f53309p;
 
     /* renamed from: q */
-    public boolean f51565q;
+    public boolean f53310q;
 
     /* renamed from: s */
-    public int f51567s;
+    public int f53312s;
 
     /* renamed from: t */
-    public int f51568t;
+    public int f53313t;
 
     /* renamed from: u */
-    public int f51569u;
+    public int f53314u;
 
     /* renamed from: v */
-    public float f51570v;
+    public float f53315v;
 
     /* renamed from: w */
-    public float f51571w;
+    public float f53316w;
 
     /* renamed from: x */
-    public int f51572x;
+    public int f53317x;
 
     /* renamed from: y */
-    public boolean f51573y;
+    public boolean f53318y;
 
     /* renamed from: z */
-    public boolean f51574z;
+    public boolean f53319z;
 
     /* renamed from: b */
-    public final Rect f51550b = new Rect();
+    public final Rect f53295b = new Rect();
 
     /* renamed from: c */
-    public final RectF f51551c = new RectF();
+    public final RectF f53296c = new RectF();
 
     /* renamed from: e */
-    public float f51553e = 1.0f;
+    public float f53298e = 1.0f;
 
     /* renamed from: h */
-    public float f51556h = 1.0f;
+    public float f53301h = 1.0f;
 
     /* renamed from: j */
-    private Path f51558j = new Path();
+    private Path f53303j = new Path();
 
     /* renamed from: k */
-    public boolean f51559k = true;
+    public boolean f53304k = true;
 
     /* renamed from: m */
-    public float f51561m = 1.0f;
+    public float f53306m = 1.0f;
 
     /* renamed from: r */
-    public int f51566r = gkb.f23909k7;
+    public int f53311r = w7e.f81634e7;
 
-    public CheckBoxBase(int i, ckb ckbVar, View view) {
-        int i2 = gkb.f23724cd;
-        this.f51567s = i2;
-        this.f51568t = i2;
-        this.f51569u = gkb.f23836h5;
-        this.f51570v = 0.0f;
-        this.f51571w = 1.0f;
-        this.f51574z = true;
-        this.f51547G = new ez1((byte) 10);
-        this.f51548H = 200L;
-        this.f51546F = ckbVar;
-        this.f51549a = view;
-        this.f51542B = i;
-        if (f51539I == null) {
-            f51539I = new Paint(1);
+    public CheckBoxBase(int i, s7e s7eVar, View view) {
+        int i2 = w7e.f81451Wc;
+        this.f53312s = i2;
+        this.f53313t = i2;
+        this.f53314u = w7e.f81560b5;
+        this.f53315v = 0.0f;
+        this.f53316w = 1.0f;
+        this.f53319z = true;
+        this.f53284A = -1;
+        this.f53292I = new tv1((byte) 13);
+        this.f53293J = 200L;
+        this.f53291H = s7eVar;
+        this.f53294a = view;
+        this.f53287D = i;
+        if (f53282K == null) {
+            f53282K = new Paint(1);
         }
         Paint paint = new Paint(1);
-        this.f51552d = paint;
+        this.f53297d = paint;
         paint.setStrokeCap(Paint.Cap.ROUND);
         Paint.Style style = Paint.Style.STROKE;
         paint.setStyle(style);
         paint.setStrokeJoin(Paint.Join.ROUND);
-        paint.setStrokeWidth(AbstractC1097nl.m16645M(1.9f));
+        paint.setStrokeWidth(AbstractC0361gm.m8796M(1.9f));
         Paint paint2 = new Paint(1);
-        this.f51554f = paint2;
+        this.f53299f = paint2;
         paint2.setStyle(style);
-        paint2.setStrokeWidth(AbstractC1097nl.m16645M(1.2f));
+        paint2.setStrokeWidth(AbstractC0361gm.m8796M(1.2f));
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:12:0x0044  */
-    /* JADX WARN: Removed duplicated region for block: B:197:0x062f  */
-    /* JADX WARN: Removed duplicated region for block: B:200:? A[RETURN, SYNTHETIC] */
-    /* JADX WARN: Removed duplicated region for block: B:232:0x014a  */
-    /* JADX WARN: Removed duplicated region for block: B:244:0x0095  */
-    /* JADX WARN: Removed duplicated region for block: B:246:0x0047  */
-    /* JADX WARN: Removed duplicated region for block: B:247:0x003c  */
-    /* JADX WARN: Removed duplicated region for block: B:24:0x0071  */
-    /* JADX WARN: Removed duplicated region for block: B:27:0x00b4  */
-    /* JADX WARN: Removed duplicated region for block: B:42:0x01a7  */
-    /* JADX WARN: Removed duplicated region for block: B:57:0x0246 A[ADDED_TO_REGION] */
-    /* JADX WARN: Removed duplicated region for block: B:81:0x0332  */
-    /* JADX WARN: Removed duplicated region for block: B:9:0x003a  */
+    /* JADX WARN: Removed duplicated region for block: B:12:0x004e  */
+    /* JADX WARN: Removed duplicated region for block: B:15:0x0058  */
+    /* JADX WARN: Removed duplicated region for block: B:208:0x06a3  */
+    /* JADX WARN: Removed duplicated region for block: B:211:? A[RETURN, SYNTHETIC] */
+    /* JADX WARN: Removed duplicated region for block: B:230:0x0262  */
+    /* JADX WARN: Removed duplicated region for block: B:245:0x0197  */
+    /* JADX WARN: Removed duplicated region for block: B:257:0x00c2  */
+    /* JADX WARN: Removed duplicated region for block: B:259:0x005b  */
+    /* JADX WARN: Removed duplicated region for block: B:260:0x0050  */
+    /* JADX WARN: Removed duplicated region for block: B:27:0x0083  */
+    /* JADX WARN: Removed duplicated region for block: B:30:0x00e2  */
+    /* JADX WARN: Removed duplicated region for block: B:61:0x0238  */
+    /* JADX WARN: Removed duplicated region for block: B:64:0x028b A[ADDED_TO_REGION] */
+    /* JADX WARN: Removed duplicated region for block: B:86:0x0381  */
     /* renamed from: a */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
-    public final void m19119a(Canvas canvas) {
+    public final void m20083a(Canvas canvas) {
         float f;
         float f2;
         float f3;
         boolean z;
+        float f4;
         Rect rect;
         int i;
-        int i2;
-        float f4;
         float f5;
-        Canvas canvas2;
-        int i3;
-        int i4;
-        int i5;
-        Paint paint;
-        int i6;
         float f6;
+        Canvas canvas2;
+        int i2;
+        int i3;
+        Paint paint;
+        int i4;
+        float f7;
+        int i5;
+        int i6;
         int i7;
         int i8;
-        boolean z2;
+        Paint paint2;
         int i9;
-        float f7;
-        float f8;
         int i10;
-        vz6 vz6Var;
         int i11;
+        float f8;
+        float f9;
         int i12;
         int i13;
-        RectF rectF;
         int i14;
         int i15;
-        float m16645M = AbstractC1097nl.m16645M(this.f51542B / 2.0f);
-        int i16 = this.f51541A;
-        if (i16 == 12 || i16 == 13) {
-            m16645M = AbstractC1097nl.m16645M(10.0f);
-        } else if (i16 != 0 && i16 != 11) {
-            f = m16645M;
-            f2 = m16645M - AbstractC1097nl.m16645M(0.2f);
-            float f9 = !this.f51562n ? 1.0f : this.f51563o;
-            f3 = f9 < 0.5f ? 1.0f : f9 / 0.5f;
-            Rect rect2 = this.f51550b;
+        int i16;
+        RectF rectF;
+        int i17;
+        int i18;
+        int i19 = this.f53284A;
+        this.f53285B = i19 >= 0 ? w7e.m30895u0(i19, this.f53291H) | 16777216 : 0;
+        float m8796M = AbstractC0361gm.m8796M(this.f53287D / 2.0f);
+        int i20 = this.f53286C;
+        if (i20 == 12 || i20 == 13) {
+            m8796M = AbstractC0361gm.m8796M(10.0f);
+        } else if (i20 != 0 && i20 != 11) {
+            f = m8796M;
+            f2 = m8796M - AbstractC0361gm.m8796M(0.2f);
+            float f10 = !this.f53307n ? 1.0f : this.f53308o;
+            f3 = f10 < 0.5f ? 1.0f : f10 / 0.5f;
+            Rect rect2 = this.f53295b;
             int centerX = rect2.centerX();
             int centerY = rect2.centerY();
-            z = !this.f51557i && f3 > 0.0f && f9 >= 0.5f && !this.f51562n && this.f51543C == null;
+            z = !this.f53302i && f3 > 0.0f && f10 >= 0.5f && !this.f53307n && this.f53288E == null;
             if (z) {
+                f4 = f10;
                 rect = rect2;
-                i = centerX;
-                i2 = centerY;
-                f4 = 0.0f;
-                f5 = f9;
+                i = centerY;
+                f5 = 0.0f;
+                f6 = 2.0f;
                 canvas2 = canvas;
+                i2 = centerX;
             } else {
-                float f10 = centerX;
-                float f11 = centerY;
-                f4 = 0.0f;
+                float f11 = centerX;
+                float f12 = centerY;
+                f4 = f10;
                 rect = rect2;
-                i = centerX;
-                i2 = centerY;
-                f5 = f9;
+                f6 = 2.0f;
+                i = centerY;
+                f5 = 0.0f;
                 canvas2 = canvas;
-                canvas2.saveLayerAlpha(f10 - f, f11 - f, f10 + f, f11 + f, zk7.f90703d4, 31);
+                i2 = centerX;
+                canvas2.saveLayerAlpha((f11 - f) - AbstractC0361gm.m8796M(1.0f), (f12 - f) - AbstractC0361gm.m8796M(1.0f), f11 + f + AbstractC0361gm.m8796M(1.0f), f12 + f + AbstractC0361gm.m8796M(1.0f), xm7.f86684d4, 31);
             }
-            i3 = this.f51567s;
-            boolean z3 = this.f51574z;
-            Paint paint2 = this.f51554f;
-            if (i3 >= 0) {
-                if (z3) {
-                    f51539I.setColor(Color.argb((int) (this.f51561m * 25.0f), 0, 0, 0));
-                    if (this.f51541A == 8) {
-                        paint2.setColor(gkb.m9653w0(this.f51568t, this.f51546F));
+            i3 = this.f53312s;
+            boolean z2 = this.f53319z;
+            Paint paint3 = this.f53299f;
+            if (i3 < 0) {
+                if (z2) {
+                    int i21 = this.f53286C;
+                    if (i21 == 12 || i21 == 13) {
+                        f53282K.setColor(w7e.m30895u0(i3, this.f53291H));
+                        f53282K.setAlpha((int) (this.f53306m * 255.0f));
+                        paint3.setColor(w7e.m30895u0(this.f53311r, this.f53291H));
+                    } else if (i21 == 6 || i21 == 7) {
+                        f53282K.setColor(w7e.m30895u0(this.f53313t, this.f53291H));
+                        paint3.setColor(w7e.m30895u0(this.f53311r, this.f53291H));
+                    } else if (i21 == 10 || i21 == 14) {
+                        paint3.setColor(w7e.m30895u0(this.f53313t, this.f53291H));
                     } else {
-                        i4 = -1;
-                        paint2.setColor(AbstractC1097nl.m16676S0(f5, this.f51561m, -1, gkb.m9653w0(this.f51566r, this.f51546F)));
-                    }
-                } else {
-                    i4 = -1;
-                    if (this.f51572x != 0) {
-                        paint2.setColor(0);
-                    } else {
-                        int i17 = this.f51568t;
-                        if (i17 < 0) {
-                            i17 = this.f51566r;
-                        }
-                        paint2.setColor(AbstractC1097nl.m16676S0(f5, this.f51561m, 16777215, gkb.m9653w0(i17, this.f51546F)));
-                    }
-                }
-                if (this.f51574z || (i15 = this.f51541A) < 0 || i15 == 12 || i15 == 13) {
-                    i5 = i4;
-                    paint = paint2;
-                    i6 = i2;
-                    f6 = 1.0f;
-                    i7 = 7;
-                } else if (i15 == 8 || i15 == 10 || i15 == 14) {
-                    i6 = i2;
-                    if (this.f51570v > f4) {
-                        float m16645M2 = f - AbstractC1097nl.m16645M(1.5f);
-                        float m16687U1 = AbstractC1097nl.m16687U1(m16645M2, this.f51570v, this.f51571w);
-                        float f12 = i;
-                        float f13 = i6;
-                        f6 = 1.0f;
-                        i7 = 7;
-                        i5 = -1;
-                        canvas2.drawRoundRect(f12 - m16645M2, f13 - m16645M2, f12 + m16645M2, f13 + m16645M2, m16687U1, m16687U1, paint2);
-                        paint = paint2;
-                    } else {
-                        paint = paint2;
-                        f6 = 1.0f;
-                        i7 = 7;
-                        i5 = -1;
-                        canvas2.drawCircle(i, i6, f - AbstractC1097nl.m16645M(1.5f), paint);
-                    }
-                } else {
-                    if (i15 == 6 || i15 == 7) {
-                        i6 = i2;
-                        float f14 = i;
-                        float f15 = i6;
-                        canvas2.drawCircle(f14, f15, f - AbstractC1097nl.m16645M(1.0f), f51539I);
-                        canvas2.drawCircle(f14, f15, f - AbstractC1097nl.m16645M(1.5f), paint2);
-                        paint = paint2;
-                        f6 = 1.0f;
-                        i7 = 7;
-                    } else {
-                        i6 = i2;
-                        canvas2.drawCircle(i, i6, f, f51539I);
-                        i7 = 7;
-                        paint = paint2;
-                        f6 = 1.0f;
-                    }
-                    i5 = -1;
-                }
-                f51539I.setColor(gkb.m9653w0(this.f51566r, this.f51546F));
-                i8 = this.f51541A;
-                if (i8 != i5 && i8 != i7 && i8 != 8 && i8 != 9 && i8 != 10 && i8 != 14) {
-                    if (i8 == 12 && i8 != 13) {
-                        if (i8 == 0 || i8 == 11) {
-                            canvas2.drawCircle(i, i6, f, paint);
+                        int i22 = this.f53285B;
+                        Paint paint4 = f53282K;
+                        if (i22 != 0) {
+                            paint4.setColor(0);
+                            paint3.setColor(w7e.m30884q1(1.0f - (f10 >= 0.5f ? 1.0f : f4 / 0.5f), this.f53285B));
                         } else {
-                            float f16 = i;
-                            float f17 = f16 - f2;
-                            float f18 = i6;
-                            float f19 = f18 - f2;
-                            float f20 = f16 + f2;
-                            float f21 = f18 + f2;
-                            RectF rectF2 = this.f51551c;
-                            rectF2.set(f17, f19, f20, f21);
-                            int i18 = this.f51541A;
-                            if (i18 == 6) {
-                                i11 = (int) ((-360.0f) * f5);
-                                i12 = 0;
-                            } else if (i18 == 1) {
-                                i11 = (int) ((-270.0f) * f5);
-                                i12 = -90;
-                            } else {
-                                i11 = (int) (270.0f * f5);
-                                if (s76.f65639a0) {
-                                    i11 = -i11;
-                                }
-                                i12 = 90;
-                            }
-                            if (i18 == 6) {
-                                int m9653w0 = gkb.m9653w0(this.f51569u, this.f51546F);
-                                int alpha = Color.alpha(m9653w0);
-                                paint.setColor(m9653w0);
-                                paint.setAlpha((int) (alpha * f5));
-                                i13 = i11;
-                                rectF = rectF2;
-                                i14 = i12;
-                                canvas2.drawArc(rectF, i12, i11, false, paint);
-                                int m9653w02 = gkb.m9653w0(gkb.f23603X9, this.f51546F);
-                                int alpha2 = Color.alpha(m9653w02);
-                                paint.setColor(m9653w02);
-                                paint.setAlpha((int) (alpha2 * f5));
-                            } else {
-                                i13 = i11;
-                                rectF = rectF2;
-                                i14 = i12;
-                            }
-                            canvas2 = canvas;
-                            canvas2.drawArc(rectF, i14, i13, false, paint);
+                            int indexOfKey = w7e.f81625dm.indexOfKey(w7e.f81451Wc);
+                            paint4.setColor(((indexOfKey >= 0 ? w7e.f81625dm.valueAt(indexOfKey) : w7e.f81438W) & 16777215) | 671088640);
+                            paint3.setColor(w7e.m30895u0(this.f53311r, this.f53291H));
                         }
-                        if (f3 > f4) {
-                            float f22 = f5 < 0.5f ? 0.0f : (f5 - 0.5f) / 0.5f;
-                            int i19 = this.f51541A;
-                            if (i19 == 9) {
-                                f51539I.setColor(gkb.m9653w0(this.f51568t, this.f51546F));
-                            } else if (i19 == 11 || i19 == 6 || i19 == i7 || i19 == 10 || ((!this.f51574z && this.f51567s >= 0) || i19 == 14)) {
-                                f51539I.setColor(gkb.m9653w0(this.f51567s, this.f51546F));
+                    }
+                } else {
+                    int i23 = this.f53313t;
+                    if (i23 < 0) {
+                        i23 = this.f53311r;
+                    }
+                    paint3.setColor(AbstractC0361gm.m8837U0(f4, this.f53306m, 16777215, w7e.m30895u0(i23, this.f53291H)));
+                }
+            } else if (z2) {
+                f53282K.setColor(Color.argb((int) (this.f53306m * 25.0f), 0, 0, 0));
+                if (this.f53286C == 8) {
+                    paint3.setColor(w7e.m30895u0(this.f53313t, this.f53291H));
+                } else {
+                    paint3.setColor(AbstractC0361gm.m8837U0(f4, this.f53306m, -1, w7e.m30895u0(this.f53311r, this.f53291H)));
+                }
+            } else if (this.f53317x != 0) {
+                paint3.setColor(0);
+            } else {
+                int i24 = this.f53313t;
+                if (i24 < 0) {
+                    i24 = this.f53311r;
+                }
+                paint3.setColor(AbstractC0361gm.m8837U0(f4, this.f53306m, 16777215, w7e.m30895u0(i24, this.f53291H)));
+            }
+            if (this.f53319z && (i18 = this.f53286C) >= 0 && i18 != 12 && i18 != 13) {
+                if (i18 != 8 || i18 == 10 || i18 == 14) {
+                    if (this.f53315v <= f5) {
+                        float m8796M2 = f - AbstractC0361gm.m8796M(1.5f);
+                        float m8848W1 = AbstractC0361gm.m8848W1(m8796M2, this.f53315v, this.f53316w);
+                        float f13 = i2;
+                        float f14 = i;
+                        i4 = 0;
+                        f7 = 1.0f;
+                        i5 = 8;
+                        i6 = -1;
+                        i7 = 7;
+                        canvas2.drawRoundRect(f13 - m8796M2, f14 - m8796M2, f13 + m8796M2, f14 + m8796M2, m8848W1, m8848W1, paint3);
+                        paint = paint3;
+                    } else {
+                        paint = paint3;
+                        i4 = 0;
+                        f7 = 1.0f;
+                        i5 = 8;
+                        i6 = -1;
+                        i7 = 7;
+                        canvas2.drawCircle(i2, i, f - AbstractC0361gm.m8796M(1.5f), paint);
+                    }
+                    f53282K.setColor(w7e.m30895u0(this.f53311r, this.f53291H));
+                    i8 = this.f53286C;
+                    if (i8 != i6 || i8 == i7 || i8 == i5 || i8 == 9 || i8 == 10 || i8 == 14) {
+                        paint2 = paint;
+                        i9 = 6;
+                    } else {
+                        if (i8 != 12 && i8 != 13) {
+                            if (i8 == 0 || i8 == 11) {
+                                paint2 = paint;
+                                i9 = 6;
+                                canvas2.drawCircle(i2, i, f, paint2);
                             } else {
-                                int i20 = this.f51572x;
-                                Paint paint3 = f51539I;
-                                if (i20 != 0) {
-                                    paint3.setColor(i20);
+                                float f15 = i2;
+                                float f16 = i;
+                                RectF rectF2 = this.f53296c;
+                                rectF2.set(f15 - f2, f16 - f2, f15 + f2, f16 + f2);
+                                int i25 = this.f53286C;
+                                if (i25 == 6) {
+                                    i14 = (int) ((-360.0f) * f4);
+                                    i15 = i4;
+                                } else if (i25 == 1) {
+                                    i14 = (int) ((-270.0f) * f4);
+                                    i15 = -90;
                                 } else {
-                                    paint3.setColor(gkb.m9653w0(this.f51559k ? gkb.f23862i7 : gkb.f23885j7, this.f51546F));
-                                }
-                            }
-                            if (this.f51562n) {
-                                f51539I.setColor(paint.getColor());
-                            } else if (this.f51556h < f6) {
-                                f51539I.setColor(fk2.m7629f(this.f51556h, paint.getColor(), f51539I.getColor()));
-                            }
-                            boolean z4 = this.f51573y;
-                            Paint paint4 = this.f51552d;
-                            if (z4 || (i10 = this.f51566r) < 0) {
-                                paint4.setColor(gkb.m9653w0(gkb.f23909k7, this.f51546F));
-                            } else {
-                                paint4.setColor(gkb.m9653w0(i10, this.f51546F));
-                            }
-                            if (this.f51556h < f6 && gkb.f23248I.m7660o()) {
-                                paint4.setColor(fk2.m7629f(this.f51556h, f51539I.getColor(), paint4.getColor()));
-                            }
-                            if (this.f51541A != -1) {
-                                float m16645M3 = AbstractC1097nl.m16645M(this.f51542B) / 2.0f;
-                                int save = canvas2.save();
-                                canvas2.translate(i - m16645M3, i6 - m16645M3);
-                                boolean z5 = f3 < f6;
-                                if (z5) {
-                                    canvas2.saveLayerAlpha(0.0f, 0.0f, AbstractC1097nl.m16645M(this.f51542B), AbstractC1097nl.m16645M(this.f51542B), zk7.f90703d4, 31);
-                                }
-                                Paint paint5 = (Paint) this.f51547G.mo4730j(null);
-                                int i21 = this.f51541A;
-                                if (i21 == 12 || i21 == 13) {
-                                    canvas2 = canvas;
-                                    int alpha3 = paint5.getAlpha();
-                                    paint5.setAlpha((int) (f3 * 255.0f));
-                                    canvas2.drawCircle(m16645M3, m16645M3, f * f3, paint5);
-                                    if (paint5 != f51539I) {
-                                        paint5.setAlpha(alpha3);
+                                    i14 = (int) (270.0f * f4);
+                                    if (x96.f85302a0) {
+                                        i14 = -i14;
                                     }
-                                } else if (this.f51570v > 0.0f) {
-                                    float m16645M4 = f - AbstractC1097nl.m16645M(0.5f);
-                                    float m16687U12 = AbstractC1097nl.m16687U1(m16645M4, this.f51570v, this.f51571w);
-                                    float f23 = m16645M3 - m16645M4;
-                                    float f24 = m16645M3 + m16645M4;
-                                    canvas.drawRoundRect(f23, f23, f24, f24, m16687U12, m16687U12, paint5);
-                                    float f25 = (f6 - f3) * m16645M4;
-                                    float m16687U13 = AbstractC1097nl.m16687U1(f25, this.f51570v, this.f51571w);
-                                    if (!z5 || f25 <= 0.0f) {
+                                    i15 = 90;
+                                }
+                                if (i25 == 6) {
+                                    int m30895u0 = w7e.m30895u0(this.f53314u, this.f53291H);
+                                    int alpha = Color.alpha(m30895u0);
+                                    paint.setColor(m30895u0);
+                                    paint.setAlpha((int) (alpha * f4));
+                                    int i26 = i14;
+                                    float f17 = i26;
+                                    i16 = i26;
+                                    rectF = rectF2;
+                                    i17 = i15;
+                                    i9 = 6;
+                                    canvas2.drawArc(rectF, i15, f17, false, paint);
+                                    int m30895u02 = w7e.m30895u0(w7e.f81333R9, this.f53291H);
+                                    int alpha2 = Color.alpha(m30895u02);
+                                    paint.setColor(m30895u02);
+                                    paint.setAlpha((int) (alpha2 * f4));
+                                } else {
+                                    i9 = 6;
+                                    i16 = i14;
+                                    rectF = rectF2;
+                                    i17 = i15;
+                                }
+                                canvas2 = canvas;
+                                canvas2.drawArc(rectF, i17, i16, false, paint);
+                                paint2 = paint;
+                            }
+                            if (f3 > f5) {
+                                float f18 = f4 < 0.5f ? 0.0f : (f4 - 0.5f) / 0.5f;
+                                int i27 = this.f53286C;
+                                if (i27 == 9) {
+                                    f53282K.setColor(w7e.m30895u0(this.f53313t, this.f53291H));
+                                } else if (i27 == 11 || i27 == i9 || i27 == 7 || i27 == 10 || ((!this.f53319z && this.f53312s >= 0) || i27 == 14)) {
+                                    f53282K.setColor(w7e.m30895u0(this.f53312s, this.f53291H));
+                                } else {
+                                    int i28 = this.f53317x;
+                                    Paint paint5 = f53282K;
+                                    if (i28 != 0) {
+                                        paint5.setColor(i28);
+                                    } else {
+                                        paint5.setColor(w7e.m30895u0(this.f53304k ? w7e.f81586c7 : w7e.f81610d7, this.f53291H));
+                                    }
+                                }
+                                if (this.f53307n) {
+                                    f53282K.setColor(paint2.getColor());
+                                } else if (this.f53301h < f7) {
+                                    f53282K.setColor(jk2.m13434f(this.f53301h, paint2.getColor(), f53282K.getColor()));
+                                }
+                                boolean z3 = this.f53318y;
+                                Paint paint6 = this.f53297d;
+                                if (z3 || (i13 = this.f53311r) < 0) {
+                                    paint6.setColor(w7e.m30895u0(w7e.f81634e7, this.f53291H));
+                                } else {
+                                    paint6.setColor(w7e.m30895u0(i13, this.f53291H));
+                                }
+                                if (this.f53301h < f7 && w7e.f81116I.m29867o()) {
+                                    paint6.setColor(jk2.m13434f(this.f53301h, f53282K.getColor(), paint6.getColor()));
+                                }
+                                if (this.f53286C != -1) {
+                                    float m8796M3 = AbstractC0361gm.m8796M(this.f53287D) / f6;
+                                    int save = canvas2.save();
+                                    canvas2.translate(i2 - m8796M3, i - m8796M3);
+                                    int i29 = f3 < f7 ? 1 : i4;
+                                    if (i29 != 0) {
+                                        i12 = save;
+                                        canvas2.saveLayerAlpha(-AbstractC0361gm.m8796M(f7), -AbstractC0361gm.m8796M(f7), AbstractC0361gm.m8796M(this.f53287D + f7), AbstractC0361gm.m8796M(this.f53287D + f7), xm7.f86684d4, 31);
+                                    } else {
+                                        i12 = save;
+                                    }
+                                    Paint paint7 = (Paint) this.f53292I.mo160e(null);
+                                    int i30 = this.f53286C;
+                                    if (i30 == 12 || i30 == 13) {
                                         canvas2 = canvas;
+                                        int alpha3 = paint7.getAlpha();
+                                        paint7.setAlpha((int) (f3 * 255.0f));
+                                        canvas2.drawCircle(m8796M3, m8796M3, f * f3, paint7);
+                                        if (paint7 != f53282K) {
+                                            paint7.setAlpha(alpha3);
+                                        }
+                                    } else if (this.f53315v > 0.0f) {
+                                        float m8796M4 = f - AbstractC0361gm.m8796M(0.5f);
+                                        float m8848W12 = AbstractC0361gm.m8848W1(m8796M4, this.f53315v, this.f53316w);
+                                        float f19 = m8796M3 - m8796M4;
+                                        float f20 = m8796M3 + m8796M4;
+                                        canvas.drawRoundRect(f19, f19, f20, f20, m8848W12, m8848W12, paint7);
+                                        float f21 = (f7 - f3) * m8796M4;
+                                        float m8848W13 = AbstractC0361gm.m8848W1(f21, this.f53315v, this.f53316w);
+                                        if (i29 == 0 || f21 <= 0.0f) {
+                                            canvas2 = canvas;
+                                        } else {
+                                            float f22 = m8796M3 - f21;
+                                            float f23 = m8796M3 + f21;
+                                            canvas2 = canvas;
+                                            canvas2.drawRoundRect(f22, f22, f23, f23, m8848W13, m8848W13, w7e.f82128ym);
+                                        }
                                     } else {
-                                        float f26 = m16645M3 - f25;
-                                        float f27 = m16645M3 + f25;
                                         canvas2 = canvas;
-                                        canvas2.drawRoundRect(f26, f26, f27, f27, m16687U13, m16687U13, gkb.f23175Em);
+                                        float strokeWidth = f + (this.f53285B != 0 ? paint2.getStrokeWidth() / f6 : -AbstractC0361gm.m8796M(0.5f));
+                                        canvas2.drawCircle(m8796M3, m8796M3, strokeWidth, paint7);
+                                        float f24 = (f7 - f3) * strokeWidth;
+                                        if (i29 != 0 && f24 > 0.0f) {
+                                            canvas2.drawCircle(m8796M3, m8796M3, f24, w7e.f82128ym);
+                                        }
                                     }
-                                } else {
-                                    canvas2 = canvas;
-                                    float m16645M5 = f - AbstractC1097nl.m16645M(0.5f);
-                                    canvas2.drawCircle(m16645M3, m16645M3, m16645M5, paint5);
-                                    float f28 = (f6 - f3) * m16645M5;
-                                    if (z5 && f28 > 0.0f) {
-                                        canvas2.drawCircle(m16645M3, m16645M3, f28, gkb.f23175Em);
-                                    }
+                                    canvas2.restoreToCount(i12);
                                 }
-                                canvas2.restoreToCount(save);
-                            }
-                            if (this.f51562n) {
-                                if (f51540J == null) {
-                                    Paint paint6 = new Paint(1);
-                                    f51540J = paint6;
-                                    paint6.setStyle(Paint.Style.STROKE);
-                                    f51540J.setStrokeCap(Paint.Cap.ROUND);
-                                    f51540J.setStrokeJoin(Paint.Join.ROUND);
-                                    f51540J.setPathEffect(new DashPathEffect(new float[]{AbstractC1097nl.m16645M(0.66f), AbstractC1097nl.m16645M(4.0f)}, 0.0f));
-                                }
-                                f51540J.setStrokeWidth(AbstractC1097nl.m16645M(1.66f));
-                                f51540J.setColor(gkb.m9653w0(gkb.f23347M6, this.f51546F));
-                                canvas2.drawCircle(i, i6, AbstractC1097nl.m16645M(9.0f), f51540J);
-                            } else if (f22 != 0.0f) {
-                                if (this.f51543C != null) {
-                                    if (this.f51555g == null) {
-                                        i9 = 1;
-                                        TextPaint textPaint = new TextPaint(1);
-                                        this.f51555g = textPaint;
-                                        textPaint.setTypeface(AbstractC1097nl.m16785o());
-                                    } else {
-                                        i9 = 1;
+                                if (this.f53307n) {
+                                    if (f53283L == null) {
+                                        Paint paint8 = new Paint(1);
+                                        f53283L = paint8;
+                                        paint8.setStyle(Paint.Style.STROKE);
+                                        f53283L.setStrokeCap(Paint.Cap.ROUND);
+                                        f53283L.setStrokeJoin(Paint.Join.ROUND);
+                                        Paint paint9 = f53283L;
+                                        float m8796M5 = AbstractC0361gm.m8796M(0.66f);
+                                        float m8796M6 = AbstractC0361gm.m8796M(4.0f);
+                                        float[] fArr = new float[2];
+                                        fArr[i4] = m8796M5;
+                                        fArr[1] = m8796M6;
+                                        paint9.setPathEffect(new DashPathEffect(fArr, 0.0f));
                                     }
-                                    int length = this.f51543C.length();
-                                    if (length == 0 || length == i9 || length == 2) {
-                                        f7 = 14.0f;
-                                        f8 = 18.0f;
-                                    } else if (length != 3) {
-                                        f7 = 8.0f;
-                                        f8 = 15.75f;
-                                    } else {
-                                        f8 = 16.5f;
-                                        f7 = 10.0f;
-                                    }
-                                    this.f51555g.setTextSize(AbstractC1097nl.m16645M(f7));
-                                    this.f51555g.setColor(gkb.m9653w0(this.f51566r, this.f51546F));
-                                    canvas2.save();
-                                    float f29 = i;
-                                    canvas2.scale(f22, f6, f29, i6);
-                                    String str = this.f51543C;
-                                    canvas2.drawText(str, f29 - (this.f51555g.measureText(str) / 2.0f), AbstractC1097nl.m16645M(f8), this.f51555g);
-                                    canvas2.restore();
-                                } else {
-                                    float f30 = f6;
-                                    this.f51558j.reset();
-                                    int i22 = this.f51541A;
-                                    float f31 = i22 == -1 ? 1.4f : i22 == 5 ? 0.8f : f30;
-                                    float m16645M6 = AbstractC1097nl.m16645M(9.0f * f31) * f22;
-                                    float m16645M7 = AbstractC1097nl.m16645M(f31 * 4.0f) * f22;
-                                    int m16645M8 = i - AbstractC1097nl.m16645M(1.5f);
-                                    int m16645M9 = AbstractC1097nl.m16645M(4.0f) + i6;
-                                    float sqrt = (float) Math.sqrt((m16645M7 * m16645M7) / 2.0f);
-                                    float f32 = m16645M8;
-                                    float f33 = m16645M9;
-                                    this.f51558j.moveTo(f32 - sqrt, f33 - sqrt);
-                                    this.f51558j.lineTo(f32, f33);
-                                    float sqrt2 = (float) Math.sqrt((m16645M6 * m16645M6) / 2.0f);
-                                    this.f51558j.lineTo(f32 + sqrt2, f33 - sqrt2);
-                                    if (z || this.f51553e != f30) {
+                                    f53283L.setStrokeWidth(AbstractC0361gm.m8796M(1.66f));
+                                    f53283L.setColor(w7e.m30895u0(w7e.f81077G6, this.f53291H));
+                                    canvas2.drawCircle(i2, i, AbstractC0361gm.m8796M(9.0f), f53283L);
+                                } else if (f18 != 0.0f) {
+                                    if (this.f53288E != null) {
+                                        if (this.f53300g == null) {
+                                            i11 = 1;
+                                            TextPaint textPaint = new TextPaint(1);
+                                            this.f53300g = textPaint;
+                                            textPaint.setTypeface(AbstractC0361gm.m8940o());
+                                        } else {
+                                            i11 = 1;
+                                        }
+                                        int length = this.f53288E.length();
+                                        if (length == 0 || length == i11 || length == 2) {
+                                            f8 = 14.0f;
+                                            f9 = 18.0f;
+                                        } else if (length != 3) {
+                                            f8 = 8.0f;
+                                            f9 = 15.75f;
+                                        } else {
+                                            f9 = 16.5f;
+                                            f8 = 10.0f;
+                                        }
+                                        this.f53300g.setTextSize(AbstractC0361gm.m8796M(f8));
+                                        this.f53300g.setColor(w7e.m30895u0(this.f53311r, this.f53291H));
                                         canvas2.save();
-                                        float f34 = this.f51553e;
-                                        canvas2.scale(f34, f34, i, i6);
-                                        z2 = true;
-                                    } else {
-                                        z2 = false;
-                                    }
-                                    canvas2.drawPath(this.f51558j, paint4);
-                                    if (z2) {
+                                        float f25 = i2;
+                                        canvas2.scale(f18, f7, f25, i);
+                                        String str = this.f53288E;
+                                        canvas2.drawText(str, f25 - (this.f53300g.measureText(str) / f6), AbstractC0361gm.m8796M(f9), this.f53300g);
                                         canvas2.restore();
+                                    } else {
+                                        float f26 = f7;
+                                        this.f53303j.reset();
+                                        int i31 = this.f53286C;
+                                        float f27 = i31 == -1 ? 1.4f : i31 == 5 ? 0.8f : f26;
+                                        float m8796M7 = AbstractC0361gm.m8796M(9.0f * f27) * f18;
+                                        float m8796M8 = AbstractC0361gm.m8796M(f27 * 4.0f) * f18;
+                                        int m8796M9 = i2 - AbstractC0361gm.m8796M(1.5f);
+                                        int m8796M10 = AbstractC0361gm.m8796M(4.0f) + i;
+                                        float sqrt = (float) Math.sqrt((m8796M8 * m8796M8) / f6);
+                                        float f28 = m8796M9;
+                                        float f29 = m8796M10;
+                                        this.f53303j.moveTo(f28 - sqrt, f29 - sqrt);
+                                        this.f53303j.lineTo(f28, f29);
+                                        float sqrt2 = (float) Math.sqrt((m8796M7 * m8796M7) / f6);
+                                        this.f53303j.lineTo(f28 + sqrt2, f29 - sqrt2);
+                                        if (z || this.f53298e != f26) {
+                                            canvas2.save();
+                                            float f30 = this.f53298e;
+                                            canvas2.scale(f30, f30, i2, i);
+                                            i10 = 1;
+                                        } else {
+                                            i10 = i4;
+                                        }
+                                        canvas2.drawPath(this.f53303j, paint6);
+                                        if (i10 != 0) {
+                                            canvas2.restore();
+                                        }
                                     }
                                 }
                             }
-                        }
-                        if (z) {
+                            if (z) {
+                                canvas2.restore();
+                                return;
+                            }
                             return;
                         }
-                        canvas2.restore();
-                        return;
+                        paint2 = paint;
+                        i9 = 6;
+                        paint2.setStyle(Paint.Style.FILL);
+                        i17 i17Var = this.f53290G;
+                        if (i17Var == null || !i17Var.m11348l()) {
+                            paint2.setShader(null);
+                        } else {
+                            i17 i17Var2 = this.f53290G;
+                            Shader shader = i17Var2.f28892a;
+                            Matrix matrix = i17Var2.f28902k;
+                            matrix.reset();
+                            this.f53290G.m11337a();
+                            matrix.postTranslate(f5, (-this.f53290G.f28909r) + rect.top);
+                            shader.setLocalMatrix(matrix);
+                            paint2.setShader(shader);
+                        }
+                        canvas2.drawCircle(i2, i, (f - AbstractC0361gm.m8796M(f7)) * this.f53306m, paint2);
+                        paint2.setStyle(Paint.Style.STROKE);
                     }
-                    paint.setStyle(Paint.Style.FILL);
-                    vz6Var = this.f51545E;
-                    if (vz6Var == null && vz6Var.m28761l()) {
-                        vz6 vz6Var2 = this.f51545E;
-                        Shader shader = vz6Var2.f78488a;
-                        Matrix matrix = vz6Var2.f78498k;
-                        matrix.reset();
-                        this.f51545E.m28752a();
-                        matrix.postTranslate(f4, (-this.f51545E.f78505r) + rect.top);
-                        shader.setLocalMatrix(matrix);
-                        paint.setShader(shader);
-                    } else {
-                        paint.setShader(null);
+                    f5 = 0.0f;
+                    if (f3 > f5) {
                     }
-                    canvas2.drawCircle(i, i6, (f - AbstractC1097nl.m16645M(f6)) * this.f51561m, paint);
-                    paint.setStyle(Paint.Style.STROKE);
-                }
-                f4 = 0.0f;
-                if (f3 > f4) {
-                }
-                if (z) {
-                }
-            } else if (z3) {
-                int i23 = this.f51541A;
-                if (i23 == 12 || i23 == 13) {
-                    f51539I.setColor(gkb.m9653w0(i3, this.f51546F));
-                    f51539I.setAlpha((int) (this.f51561m * 255.0f));
-                    paint2.setColor(gkb.m9653w0(this.f51566r, this.f51546F));
-                } else if (i23 == 6 || i23 == 7) {
-                    f51539I.setColor(gkb.m9653w0(this.f51568t, this.f51546F));
-                    paint2.setColor(gkb.m9653w0(this.f51566r, this.f51546F));
-                } else if (i23 == 10 || i23 == 14) {
-                    paint2.setColor(gkb.m9653w0(this.f51568t, this.f51546F));
+                    if (z) {
+                    }
+                } else if (i18 == 6 || i18 == 7) {
+                    float f31 = i2;
+                    float f32 = i;
+                    canvas2.drawCircle(f31, f32, f - AbstractC0361gm.m8796M(1.0f), f53282K);
+                    canvas2.drawCircle(f31, f32, f - AbstractC0361gm.m8796M(1.5f), paint3);
                 } else {
-                    Paint paint7 = f51539I;
-                    int indexOfKey = gkb.f23900jm.indexOfKey(gkb.f23724cd);
-                    paint7.setColor(((indexOfKey >= 0 ? gkb.f23900jm.valueAt(indexOfKey) : gkb.f23570W) & 16777215) | 671088640);
-                    paint2.setColor(gkb.m9653w0(this.f51566r, this.f51546F));
+                    canvas2.drawCircle(i2, i, f, f53282K);
                 }
-            } else {
-                int i24 = this.f51568t;
-                if (i24 < 0) {
-                    i24 = this.f51566r;
-                }
-                paint2.setColor(AbstractC1097nl.m16676S0(f5, this.f51561m, 16777215, gkb.m9653w0(i24, this.f51546F)));
             }
-            i4 = -1;
-            if (this.f51574z) {
-            }
-            i5 = i4;
-            paint = paint2;
-            i6 = i2;
-            f6 = 1.0f;
+            paint = paint3;
+            i4 = 0;
+            f7 = 1.0f;
+            i5 = 8;
+            i6 = -1;
             i7 = 7;
-            f51539I.setColor(gkb.m9653w0(this.f51566r, this.f51546F));
-            i8 = this.f51541A;
-            if (i8 != i5) {
-                if (i8 == 12) {
-                }
-                paint.setStyle(Paint.Style.FILL);
-                vz6Var = this.f51545E;
-                if (vz6Var == null) {
-                }
-                paint.setShader(null);
-                canvas2.drawCircle(i, i6, (f - AbstractC1097nl.m16645M(f6)) * this.f51561m, paint);
-                paint.setStyle(Paint.Style.STROKE);
+            f53282K.setColor(w7e.m30895u0(this.f53311r, this.f53291H));
+            i8 = this.f53286C;
+            if (i8 != i6) {
             }
-            f4 = 0.0f;
-            if (f3 > f4) {
+            paint2 = paint;
+            i9 = 6;
+            f5 = 0.0f;
+            if (f3 > f5) {
             }
             if (z) {
             }
         }
-        f = m16645M;
+        f = m8796M;
         f2 = f;
-        if (!this.f51562n) {
+        if (!this.f53307n) {
         }
-        if (f9 < 0.5f) {
+        if (f10 < 0.5f) {
         }
-        Rect rect22 = this.f51550b;
+        Rect rect22 = this.f53295b;
         int centerX2 = rect22.centerX();
         int centerY2 = rect22.centerY();
-        if (this.f51557i) {
+        if (this.f53302i) {
         }
         if (z) {
         }
-        i3 = this.f51567s;
-        boolean z32 = this.f51574z;
-        Paint paint22 = this.f51554f;
-        if (i3 >= 0) {
+        i3 = this.f53312s;
+        boolean z22 = this.f53319z;
+        Paint paint32 = this.f53299f;
+        if (i3 < 0) {
         }
-        i4 = -1;
-        if (this.f51574z) {
+        if (this.f53319z) {
+            if (i18 != 8) {
+            }
+            if (this.f53315v <= f5) {
+            }
+            f53282K.setColor(w7e.m30895u0(this.f53311r, this.f53291H));
+            i8 = this.f53286C;
+            if (i8 != i6) {
+            }
+            paint2 = paint;
+            i9 = 6;
+            f5 = 0.0f;
+            if (f3 > f5) {
+            }
+            if (z) {
+            }
         }
-        i5 = i4;
-        paint = paint22;
-        i6 = i2;
-        f6 = 1.0f;
+        paint = paint32;
+        i4 = 0;
+        f7 = 1.0f;
+        i5 = 8;
+        i6 = -1;
         i7 = 7;
-        f51539I.setColor(gkb.m9653w0(this.f51566r, this.f51546F));
-        i8 = this.f51541A;
-        if (i8 != i5) {
+        f53282K.setColor(w7e.m30895u0(this.f53311r, this.f53291H));
+        i8 = this.f53286C;
+        if (i8 != i6) {
         }
-        f4 = 0.0f;
-        if (f3 > f4) {
+        paint2 = paint;
+        i9 = 6;
+        f5 = 0.0f;
+        if (f3 > f5) {
         }
         if (z) {
         }
     }
 
     /* renamed from: b */
-    public final void m19120b() {
-        View view = this.f51549a;
+    public final void m20084b() {
+        View view = this.f53294a;
         if (view == null) {
             return;
         }
         if (view.getParent() != null) {
-            ((View) this.f51549a.getParent()).invalidate();
+            ((View) this.f53294a.getParent()).invalidate();
         }
-        this.f51549a.invalidate();
+        this.f53294a.invalidate();
     }
 
     /* renamed from: c */
-    public final void m19121c(float f) {
-        if (this.f51561m == f) {
+    public final void m20085c(float f) {
+        if (this.f53306m == f) {
             return;
         }
-        this.f51561m = f;
-        m19120b();
+        this.f53306m = f;
+        m20084b();
     }
 
     /* renamed from: d */
-    public final void m19122d(int i) {
-        if (this.f51541A == i) {
+    public final void m20086d(int i) {
+        if (this.f53286C == i) {
             return;
         }
-        this.f51541A = i;
-        Paint paint = this.f51554f;
+        this.f53286C = i;
+        Paint paint = this.f53299f;
         if (i == 12 || i == 13) {
-            paint.setStrokeWidth(AbstractC1097nl.m16645M(1.0f));
+            paint.setStrokeWidth(AbstractC0361gm.m8796M(1.0f));
         } else if (i == 4 || i == 5) {
-            paint.setStrokeWidth(AbstractC1097nl.m16645M(1.9f));
+            paint.setStrokeWidth(AbstractC0361gm.m8796M(1.9f));
             if (i == 5) {
-                this.f51552d.setStrokeWidth(AbstractC1097nl.m16645M(1.5f));
+                this.f53297d.setStrokeWidth(AbstractC0361gm.m8796M(1.5f));
             }
         } else if (i == 3) {
-            paint.setStrokeWidth(AbstractC1097nl.m16645M(3.0f));
+            paint.setStrokeWidth(AbstractC0361gm.m8796M(3.0f));
         } else if (i != 0) {
-            paint.setStrokeWidth(AbstractC1097nl.m16645M(1.5f));
+            paint.setStrokeWidth(AbstractC0361gm.m8796M(1.5f));
         }
-        m19120b();
+        m20084b();
     }
 
     /* renamed from: e */
-    public final void m19123e(int i, int i2, int i3, int i4) {
+    public final void m20087e(int i, int i2, int i3, int i4) {
         int i5 = i3 + i;
         int i6 = i4 + i2;
-        Rect rect = this.f51550b;
+        Rect rect = this.f53295b;
         if (rect.left == i && rect.top == i2 && rect.right == i5 && rect.bottom == i6) {
             return;
         }
@@ -684,104 +714,104 @@ public class CheckBoxBase {
         rect.top = i2;
         rect.right = i5;
         rect.bottom = i6;
-        m19120b();
+        m20084b();
     }
 
     /* renamed from: f */
-    public final void m19124f(int i, boolean z, boolean z2) {
+    public final void m20088f(int i, boolean z, boolean z2) {
         if (i >= 0) {
             String valueOf = String.valueOf(i + 1);
-            String str = this.f51543C;
+            String str = this.f53288E;
             if (str == null || !str.equals(valueOf)) {
-                this.f51543C = valueOf;
-                m19120b();
+                this.f53288E = valueOf;
+                m20084b();
             }
         }
-        if (z == this.f51565q) {
+        if (z == this.f53310q) {
             return;
         }
-        this.f51565q = z;
-        if (!this.f51560l || !z2) {
-            ObjectAnimator objectAnimator = this.f51564p;
+        this.f53310q = z;
+        if (!this.f53305l || !z2) {
+            ObjectAnimator objectAnimator = this.f53309p;
             if (objectAnimator != null) {
                 objectAnimator.cancel();
-                this.f51564p = null;
+                this.f53309p = null;
             }
             setProgress(z ? 1.0f : 0.0f);
             return;
         }
         ObjectAnimator ofFloat = ObjectAnimator.ofFloat(this, "progress", z ? 1.0f : 0.0f);
-        this.f51564p = ofFloat;
-        ofFloat.addListener(new zd2(this, (byte) 0));
-        this.f51564p.setInterpolator(d03.f10809g);
-        this.f51564p.setDuration(this.f51548H);
-        this.f51564p.start();
+        this.f53309p = ofFloat;
+        ofFloat.addListener(new vc2((Object) this, (byte) 2));
+        this.f53309p.setInterpolator(b03.f3707g);
+        this.f53309p.setDuration(this.f53293J);
+        this.f53309p.start();
     }
 
     /* renamed from: g */
-    public final void m19125g(boolean z, boolean z2) {
-        m19124f(-1, z, z2);
+    public final void m20089g(boolean z, boolean z2) {
+        m20088f(-1, z, z2);
     }
 
     public float getProgress() {
-        return this.f51563o;
+        return this.f53308o;
     }
 
     /* renamed from: h */
-    public final void m19126h(int i, int i2, int i3) {
-        if (this.f51567s == i && this.f51568t == i2 && this.f51566r == i3) {
+    public final void m20090h(int i, int i2, int i3) {
+        if (this.f53312s == i && this.f53313t == i2 && this.f53311r == i3) {
             return;
         }
-        this.f51567s = i;
-        this.f51568t = i2;
-        this.f51566r = i3;
-        m19120b();
+        this.f53312s = i;
+        this.f53313t = i2;
+        this.f53311r = i3;
+        m20084b();
     }
 
     /* renamed from: i */
-    public final void m19127i(float f) {
-        if (this.f51570v == f) {
+    public final void m20091i(float f) {
+        if (this.f53315v == f) {
             return;
         }
-        this.f51570v = f;
-        m19120b();
+        this.f53315v = f;
+        m20084b();
     }
 
     /* renamed from: j */
-    public final void m19128j(boolean z) {
-        if (this.f51557i == z) {
+    public final void m20092j(boolean z) {
+        if (this.f53302i == z) {
             return;
         }
-        this.f51557i = z;
-        this.f51552d.setXfermode(z ? new PorterDuffXfermode(PorterDuff.Mode.CLEAR) : null);
-        m19120b();
+        this.f53302i = z;
+        this.f53297d.setXfermode(z ? new PorterDuffXfermode(PorterDuff.Mode.CLEAR) : null);
+        m20084b();
     }
 
     /* renamed from: k */
-    public final void m19129k(boolean z) {
-        if (this.f51574z == z) {
+    public final void m20093k(boolean z) {
+        if (this.f53319z == z) {
             return;
         }
-        this.f51574z = z;
-        m19120b();
+        this.f53319z = z;
+        m20084b();
     }
 
     /* renamed from: l */
-    public final void m19130l(float f) {
-        if (this.f51542B == f) {
+    public final void m20094l(float f) {
+        if (this.f53287D == f) {
             return;
         }
-        this.f51542B = f;
-        m19120b();
+        this.f53287D = f;
+        m20084b();
     }
 
     public void setProgress(float f) {
-        if (this.f51563o != f) {
-            this.f51563o = f;
-            m19120b();
-            ae2 ae2Var = this.f51544D;
-            if (ae2Var != null) {
-                ae2Var.mo813b();
+        if (this.f53308o != f) {
+            this.f53308o = f;
+            m20084b();
+            de2 de2Var = this.f53289F;
+            if (de2Var != null) {
+                de2Var.mo4818a();
             }
         }
     }

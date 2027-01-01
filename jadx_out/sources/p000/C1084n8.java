@@ -1,91 +1,46 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.view.View;
-import android.widget.FrameLayout;
+import android.content.Intent;
+import android.net.Uri;
+import org.telegram.messenger.AbstractApplicationC1159a;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: n8 */
 /* loaded from: classes2.dex */
-public final class C1084n8 extends FrameLayout {
+public final /* synthetic */ class C1084n8 implements InterfaceC1090ne {
 
     /* renamed from: a */
-    public final a21 f44649a;
+    public final /* synthetic */ byte f46091a;
 
     /* renamed from: b */
-    public final View f44650b;
+    public final /* synthetic */ C1563t8 f46092b;
 
-    /* renamed from: c */
-    public final ckb f44651c;
-
-    /* renamed from: d */
-    public final Paint f44652d;
-
-    /* renamed from: e */
-    public boolean f44653e;
-
-    public C1084n8(Context context, ckb ckbVar) {
-        super(context);
-        this.f44652d = new Paint(1);
-        this.f44651c = ckbVar;
-        View view = new View(context);
-        this.f44650b = view;
-        addView(view, ame.m1248o(-1, -1));
-        a21 a21Var = new a21(ckbVar, context, true);
-        this.f44649a = a21Var;
-        addView(a21Var, ame.m1237d(-1, 48.0f, 17, 14.0f, 0.0f, 14.0f, 0.0f));
+    public /* synthetic */ C1084n8(C1563t8 c1563t8, byte b) {
+        this.f46091a = b;
+        this.f46092b = c1563t8;
     }
 
-    /* renamed from: a */
-    public final void m16165a(int i, boolean z) {
-        this.f44653e = true;
-        a21 a21Var = this.f44649a;
-        a21Var.m132k();
-        a21Var.setShowZero(true);
-        a21Var.setEnabled(true);
-        a21Var.m124c(i, z);
-        a21Var.m130i(s76.m24195M0(2131753179, null), z, true);
-        elb.m6707h(gkb.f23836h5, this.f44651c, this.f44650b);
-    }
-
-    /* renamed from: b */
-    public final void m16166b(boolean z) {
-        this.f44649a.setLoading(z);
-    }
-
-    @Override // android.view.ViewGroup, android.view.View
-    public final void dispatchDraw(Canvas canvas) {
-        super.dispatchDraw(canvas);
-        if (this.f44653e) {
-            int m9653w0 = gkb.m9653w0(gkb.f23670a7, this.f44651c);
-            Paint paint = this.f44652d;
-            paint.setColor(m9653w0);
-            paint.setAlpha(zk7.f90703d4);
-            canvas.drawRect(0.0f, 0.0f, getWidth(), 1.0f, paint);
+    @Override // p000.InterfaceC1090ne
+    /* renamed from: u */
+    public final void mo188u(DialogC1643ve dialogC1643ve, int i) {
+        byte b = this.f46091a;
+        C1563t8 c1563t8 = this.f46092b;
+        switch (b) {
+            case 0:
+                try {
+                    Intent intent = new Intent("android.settings.APPLICATION_DETAILS_SETTINGS");
+                    intent.setData(Uri.parse("package:" + AbstractApplicationC1159a.f52044b.getPackageName()));
+                    c1563t8.getParentActivity().startActivity(intent);
+                    break;
+                } catch (Exception e) {
+                    u94.m28732g(e);
+                    return;
+                }
+            default:
+                cg6 cg6Var = new cg6();
+                cg6Var.f8387J = (byte) 2;
+                c1563t8.presentFragment(cg6Var, true);
+                break;
         }
-    }
-
-    public void setCloseStyle(boolean z) {
-        this.f44653e = false;
-        a21 a21Var = this.f44649a;
-        a21Var.setShowZero(false);
-        a21Var.setEnabled(true);
-        a21Var.m130i(s76.m24215a0("Close", null, 2131751999, new Object[0]), false, true);
-        this.f44653e = z;
-    }
-
-    public void setOkStyle(boolean z) {
-        this.f44653e = false;
-        a21 a21Var = this.f44649a;
-        a21Var.setShowZero(false);
-        a21Var.setEnabled(true);
-        a21Var.m130i(z ? s76.m24215a0("BoostingUseLink", null, 2131753160, new Object[0]) : s76.m24215a0("OK", null, 2131747506, new Object[0]), false, true);
-    }
-
-    @Override // android.view.View
-    public void setOnClickListener(View.OnClickListener onClickListener) {
-        this.f44649a.setOnClickListener(onClickListener);
     }
 }

@@ -1,185 +1,96 @@
 package p000;
 
-import java.util.Arrays;
+import org.telegram.tgnet.ConnectionsManager;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class lj2 {
 
+    /* renamed from: a */
+    public final int f40665a;
+
+    /* renamed from: b */
+    public int f40666b;
+
+    /* renamed from: c */
+    public int f40667c;
+
+    /* renamed from: d */
+    public int f40668d;
+
+    /* renamed from: e */
+    public int f40669e;
+
+    /* renamed from: f */
+    public int f40670f;
+
+    /* renamed from: g */
+    public int f40671g;
+
     /* renamed from: h */
-    public static final lj2 f39537h = new lj2(1, 2, 3, null, -1, -1);
+    public int f40672h;
 
     /* renamed from: i */
-    public static final String f39538i;
+    public int f40673i;
 
     /* renamed from: j */
-    public static final String f39539j;
+    public final /* synthetic */ mj2 f40674j;
 
-    /* renamed from: k */
-    public static final String f39540k;
-
-    /* renamed from: l */
-    public static final String f39541l;
-
-    /* renamed from: m */
-    public static final String f39542m;
-
-    /* renamed from: n */
-    public static final String f39543n;
-
-    /* renamed from: a */
-    public final int f39544a;
-
-    /* renamed from: b */
-    public final int f39545b;
-
-    /* renamed from: c */
-    public final int f39546c;
-
-    /* renamed from: d */
-    public final byte[] f39547d;
-
-    /* renamed from: e */
-    public final int f39548e;
-
-    /* renamed from: f */
-    public final int f39549f;
-
-    /* renamed from: g */
-    public int f39550g;
-
-    static {
-        String str = m8c.f41573a;
-        f39538i = "0";
-        f39539j = "1";
-        f39540k = "2";
-        f39541l = "3";
-        f39542m = "4";
-        f39543n = "5";
-    }
-
-    public lj2(int i, int i2, int i3, byte[] bArr, int i4, int i5) {
-        this.f39544a = i;
-        this.f39545b = i2;
-        this.f39546c = i3;
-        this.f39547d = bArr;
-        this.f39548e = i4;
-        this.f39549f = i5;
+    public lj2(mj2 mj2Var, int i, int i2) {
+        this.f40674j = mj2Var;
+        this.f40665a = i;
+        this.f40666b = i2;
+        m15577a();
     }
 
     /* renamed from: a */
-    public static String m14954a(int i) {
-        return i != -1 ? i != 1 ? i != 2 ? ug9.m26550j(i, "Undefined color range ") : "Limited range" : "Full range" : "Unset color range";
-    }
-
-    /* renamed from: b */
-    public static String m14955b(int i) {
-        return i != -1 ? i != 6 ? i != 1 ? i != 2 ? ug9.m26550j(i, "Undefined color space ") : "BT601" : "BT709" : "BT2020" : "Unset color space";
-    }
-
-    /* renamed from: c */
-    public static String m14956c(int i) {
-        return i != -1 ? i != 10 ? i != 1 ? i != 2 ? i != 3 ? i != 6 ? i != 7 ? ug9.m26550j(i, "Undefined color transfer ") : "HLG" : "ST2084 PQ" : "SDR SMPTE 170M" : "sRGB" : "Linear" : "Gamma 2.2" : "Unset color transfer";
-    }
-
-    /* renamed from: e */
-    public static boolean m14957e(lj2 lj2Var) {
-        if (lj2Var == null) {
-            return true;
-        }
-        int i = lj2Var.f39544a;
-        if (i != -1 && i != 1 && i != 2) {
-            return false;
-        }
-        int i2 = lj2Var.f39545b;
-        if (i2 != -1 && i2 != 2) {
-            return false;
-        }
-        int i3 = lj2Var.f39546c;
-        if ((i3 != -1 && i3 != 3) || lj2Var.f39547d != null) {
-            return false;
-        }
-        int i4 = lj2Var.f39549f;
-        if (i4 != -1 && i4 != 8) {
-            return false;
-        }
-        int i5 = lj2Var.f39548e;
-        return i5 == -1 || i5 == 8;
-    }
-
-    /* renamed from: f */
-    public static int m14958f(int i) {
-        if (i == 1) {
-            return 1;
-        }
-        if (i != 9) {
-            return (i == 4 || i == 5 || i == 6 || i == 7) ? 2 : -1;
-        }
-        return 6;
-    }
-
-    /* renamed from: g */
-    public static int m14959g(int i) {
-        if (i == 1) {
-            return 3;
-        }
-        if (i == 4) {
-            return 10;
-        }
-        if (i == 13) {
-            return 2;
-        }
-        if (i == 16) {
-            return 6;
-        }
-        if (i != 18) {
-            return (i == 6 || i == 7) ? 3 : -1;
-        }
-        return 7;
-    }
-
-    /* renamed from: d */
-    public final boolean m14960d() {
-        return (this.f39544a == -1 || this.f39545b == -1 || this.f39546c == -1) ? false : true;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (obj != null && lj2.class == obj.getClass()) {
-            lj2 lj2Var = (lj2) obj;
-            if (this.f39544a == lj2Var.f39544a && this.f39545b == lj2Var.f39545b && this.f39546c == lj2Var.f39546c && Arrays.equals(this.f39547d, lj2Var.f39547d) && this.f39548e == lj2Var.f39548e && this.f39549f == lj2Var.f39549f) {
-                return true;
+    public final void m15577a() {
+        mj2 mj2Var = this.f40674j;
+        int[] iArr = (int[]) mj2Var.f44086a;
+        int[] iArr2 = (int[]) mj2Var.f44087b;
+        int i = ConnectionsManager.DEFAULT_DATACENTER_ID;
+        int i2 = Integer.MIN_VALUE;
+        int i3 = Integer.MIN_VALUE;
+        int i4 = 0;
+        int i5 = Integer.MAX_VALUE;
+        int i6 = Integer.MAX_VALUE;
+        int i7 = Integer.MIN_VALUE;
+        for (int i8 = this.f40665a; i8 <= this.f40666b; i8++) {
+            int i9 = iArr[i8];
+            i4 += iArr2[i9];
+            int i10 = (i9 >> 10) & 31;
+            int i11 = (i9 >> 5) & 31;
+            int i12 = i9 & 31;
+            if (i10 > i7) {
+                i7 = i10;
+            }
+            if (i10 < i) {
+                i = i10;
+            }
+            if (i11 > i2) {
+                i2 = i11;
+            }
+            if (i11 < i5) {
+                i5 = i11;
+            }
+            if (i12 > i3) {
+                i3 = i12;
+            }
+            if (i12 < i6) {
+                i6 = i12;
             }
         }
-        return false;
+        this.f40668d = i;
+        this.f40669e = i7;
+        this.f40670f = i5;
+        this.f40671g = i2;
+        this.f40672h = i6;
+        this.f40673i = i3;
+        this.f40667c = i4;
     }
 
-    public final int hashCode() {
-        int i = this.f39550g;
-        if (i != 0) {
-            return i;
-        }
-        int hashCode = ((((Arrays.hashCode(this.f39547d) + ((((((527 + this.f39544a) * 31) + this.f39545b) * 31) + this.f39546c) * 31)) * 31) + this.f39548e) * 31) + this.f39549f;
-        this.f39550g = hashCode;
-        return hashCode;
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("ColorInfo(");
-        sb.append(m14955b(this.f39544a));
-        sb.append(", ");
-        sb.append(m14954a(this.f39545b));
-        sb.append(", ");
-        sb.append(m14956c(this.f39546c));
-        sb.append(", ");
-        sb.append(this.f39547d != null);
-        sb.append(", ");
-        int i = this.f39548e;
-        sb.append(i != -1 ? gc1.m8875p(i, "bit Luma") : "NA");
-        sb.append(", ");
-        int i2 = this.f39549f;
-        return AbstractC1442pw.m22210m(sb, i2 != -1 ? gc1.m8875p(i2, "bit Chroma") : "NA", ")");
+    /* renamed from: b */
+    public final int m15578b() {
+        return ((this.f40673i - this.f40672h) + 1) * ((this.f40671g - this.f40670f) + 1) * ((this.f40669e - this.f40668d) + 1);
     }
 }

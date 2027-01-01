@@ -1,174 +1,230 @@
 .class public final Lc75;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.super La40;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Ld75;
+.field public final synthetic H:B
+
+.field public final synthetic I:Landroid/content/Context;
+
+.field public final synthetic J:Landroid/view/KeyEvent$Callback;
 
 
 # direct methods
-.method public constructor <init>(Ld75;)V
+.method public synthetic constructor <init>(Landroid/view/KeyEvent$Callback;Landroid/content/Context;Landroid/content/Context;B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p4, p0, Lc75;->H:B
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lc75;->a:Ld75;
+    iput-object p1, p0, Lc75;->J:Landroid/view/KeyEvent$Callback;
 
+    .line 4
     .line 5
+    iput-object p3, p0, Lc75;->I:Landroid/content/Context;
+
     .line 6
+    .line 7
+    invoke-direct {p0, p2}, La40;-><init>(Landroid/content/Context;)V
+
+    .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 4
+.method public final a()Landroid/widget/TextView;
+    .locals 5
 
     .line 1
-    invoke-static {}, Lorg/telegram/messenger/voip/VoIPService;->getSharedInstance()Lorg/telegram/messenger/voip/VoIPService;
+    iget-byte v0, p0, Lc75;->H:B
 
     .line 2
     .line 3
+    const/4 v1, 0x1
+
     .line 4
-    move-result-object v0
+    iget-object v2, p0, Lc75;->I:Landroid/content/Context;
 
     .line 5
-    if-eqz v0, :cond_1
-
     .line 6
-    .line 7
-    invoke-virtual {v0}, Lorg/telegram/messenger/voip/VoIPService;->isMicMute()Z
+    packed-switch v0, :pswitch_data_0
 
+    .line 7
     .line 8
     .line 9
-    .line 10
-    move-result v1
+    new-instance v0, Lnj6;
 
+    .line 10
     .line 11
-    if-eqz v1, :cond_1
+    invoke-direct {v0, v2}, Lnj6;-><init>(Landroid/content/Context;)V
 
     .line 12
     .line 13
-    iget-object v1, v0, Lorg/telegram/messenger/voip/VoIPService;->groupCall:Lfa2;
-
     .line 14
+    sget v2, Lw7e;->Bj:I
+
     .line 15
-    iget-object v1, v1, Lfa2;->d:Lzd6;
-
     .line 16
-    .line 17
-    invoke-virtual {v0}, Lorg/telegram/messenger/voip/VoIPService;->getSelfId()J
+    iget-object p0, p0, Lc75;->J:Landroid/view/KeyEvent$Callback;
 
+    .line 17
     .line 18
+    check-cast p0, Lmx9;
+
     .line 19
     .line 20
-    move-result-wide v2
+    iget-object p0, p0, Lmx9;->R:Ls7e;
 
     .line 21
-    invoke-virtual {v1, v2, v3}, Lzd6;->f(J)Ljava/lang/Object;
-
     .line 22
+    invoke-static {v0, v2, p0}, Lz8e;->W(Landroid/widget/TextView;ILs7e;)V
+
     .line 23
     .line 24
-    move-result-object v1
-
     .line 25
-    check-cast v1, Lorg/telegram/tgnet/TLRPC$GroupCallParticipant;
+    const/high16 p0, 0x41400000    # 12.0f
 
     .line 26
     .line 27
-    if-eqz v1, :cond_0
+    invoke-virtual {v0, v1, p0}, Landroid/widget/TextView;->setTextSize(IF)V
 
     .line 28
     .line 29
-    iget-boolean v2, v1, Lorg/telegram/tgnet/TLRPC$GroupCallParticipant;->can_self_unmute:Z
-
     .line 30
+    sget-object p0, Landroid/text/TextUtils$TruncateAt;->END:Landroid/text/TextUtils$TruncateAt;
+
     .line 31
-    if-nez v2, :cond_0
-
     .line 32
-    .line 33
-    iget-boolean v1, v1, Lorg/telegram/tgnet/TLRPC$GroupCallParticipant;->muted:Z
+    invoke-virtual {v0, p0}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
 
+    .line 33
     .line 34
     .line 35
-    if-eqz v1, :cond_0
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setSingleLine(Z)V
 
     .line 36
     .line 37
-    invoke-virtual {v0}, Lorg/telegram/messenger/voip/VoIPService;->getChat()Lorg/telegram/tgnet/TLRPC$Chat;
-
     .line 38
+    const/4 p0, 0x0
+
     .line 39
+    invoke-static {p0}, Lgm;->M(F)I
+
     .line 40
-    move-result-object v0
-
     .line 41
-    const/16 v1, 0xe
-
     .line 42
+    move-result v1
+
     .line 43
-    invoke-static {v1, v0}, Lha2;->w(ILorg/telegram/tgnet/TLRPC$Chat;)Z
+    invoke-static {p0}, Lgm;->M(F)I
 
     .line 44
     .line 45
     .line 46
-    move-result v0
+    move-result v2
 
     .line 47
-    if-eqz v0, :cond_1
+    invoke-static {p0}, Lgm;->M(F)I
 
     .line 48
     .line 49
-    :cond_0
-    iget-object p0, p0, Lc75;->a:Ld75;
-
     .line 50
+    move-result p0
+
     .line 51
-    iget-object v0, p0, Ld75;->f:Lwh3;
+    const/4 v3, 0x0
 
     .line 52
-    .line 53
-    const-wide/16 v1, 0x5a
+    invoke-virtual {v0, v1, v3, v2, p0}, Landroid/widget/TextView;->setPadding(IIII)V
 
+    .line 53
     .line 54
     .line 55
-    invoke-static {v0, v1, v2}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    return-object v0
 
     .line 56
+    :pswitch_0
+    new-instance v0, Landroid/widget/TextView;
+
     .line 57
     .line 58
-    const/4 v0, 0x3
+    check-cast v2, Lorg/telegram/ui/LaunchActivity;
 
     .line 59
-    const/4 v1, 0x2
-
     .line 60
-    :try_start_0
-    invoke-virtual {p0, v0, v1}, Landroid/view/View;->performHapticFeedback(II)Z
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    invoke-direct {v0, v2}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
     .line 61
     .line 62
     .line 63
-    :catch_0
-    const/4 v0, 0x1
+    sget v2, Lw7e;->Qg:I
 
     .line 64
-    iput-boolean v0, p0, Ld75;->c:Z
-
     .line 65
+    const/4 v3, 0x0
+
     .line 66
-    :cond_1
-    return-void
+    const/high16 v4, 0x41a00000    # 20.0f
+
+    .line 67
+    .line 68
+    invoke-static {v0, v2, v3, v1, v4}, Lhb4;->x(Landroid/widget/TextView;ILs7e;IF)V
+
+    .line 69
+    .line 70
+    .line 71
+    const/16 v2, 0x33
+
+    .line 72
+    .line 73
+    invoke-virtual {v0, v2}, Landroid/widget/TextView;->setGravity(I)V
+
+    .line 74
+    .line 75
+    .line 76
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setSingleLine(Z)V
+
+    .line 77
+    .line 78
+    .line 79
+    sget-object v1, Landroid/text/TextUtils$TruncateAt;->END:Landroid/text/TextUtils$TruncateAt;
+
+    .line 80
+    .line 81
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
+
+    .line 82
+    .line 83
+    .line 84
+    new-instance v1, Ljb3;
+
+    .line 85
+    .line 86
+    const/16 v2, 0x1b
+
+    .line 87
+    .line 88
+    invoke-direct {v1, p0, v0, v2}, Ljb3;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+
+    .line 89
+    .line 90
+    .line 91
+    invoke-virtual {v0, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    .line 92
+    .line 93
+    .line 94
+    return-object v0
+
+    .line 95
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

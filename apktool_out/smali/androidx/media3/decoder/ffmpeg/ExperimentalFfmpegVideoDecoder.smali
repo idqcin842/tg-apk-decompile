@@ -1,6 +1,6 @@
 .class final Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoDecoder;
-.super Liia;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lxia;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -12,7 +12,7 @@
 
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Liia;"
+        "Lxia;"
     }
 .end annotation
 
@@ -28,11 +28,11 @@
 
 
 # direct methods
-.method public constructor <init>(IIIILuj4;)V
+.method public constructor <init>(IIIILnl4;)V
     .locals 8
 
     .line 1
-    new-array p1, p1, [Li53;
+    new-array p1, p1, [Ln53;
 
     .line 2
     .line 3
@@ -40,7 +40,7 @@
 
     .line 4
     .line 5
-    invoke-direct {p0, p1, p2}, Liia;-><init>([Li53;[Lk53;)V
+    invoke-direct {p0, p1, p2}, Lxia;-><init>([Ln53;[Lp53;)V
 
     .line 6
     .line 7
@@ -62,7 +62,7 @@
 
     .line 16
     .line 17
-    iget-object p1, p5, Luj4;->t:Ljava/lang/String;
+    iget-object p1, p5, Lnl4;->t:Ljava/lang/String;
 
     .line 18
     .line 19
@@ -83,7 +83,7 @@
 
     .line 27
     .line 28
-    iget-object p1, p5, Luj4;->w:Ljava/util/List;
+    iget-object p1, p5, Lnl4;->w:Ljava/util/List;
 
     .line 29
     .line 30
@@ -204,7 +204,7 @@
 
     .line 80
     :goto_3
-    iget v5, p5, Luj4;->G:I
+    iget v5, p5, Lnl4;->G:I
 
     .line 81
     .line 82
@@ -212,11 +212,11 @@
 
     .line 83
     .line 84
-    iget v6, p5, Luj4;->A:I
+    iget v6, p5, Lnl4;->A:I
 
     .line 85
     .line 86
-    iget v7, p5, Luj4;->B:I
+    iget v7, p5, Lnl4;->B:I
 
     .line 87
     .line 88
@@ -250,7 +250,7 @@
 
     .line 101
     .line 102
-    invoke-virtual {v1, p3}, Liia;->q(I)V
+    invoke-virtual {v1, p3}, Lxia;->q(I)V
 
     .line 103
     .line 104
@@ -295,11 +295,11 @@
 
 
 # virtual methods
-.method public final f()Li53;
+.method public final f()Ln53;
     .locals 2
 
     .line 1
-    new-instance p0, Li53;
+    new-instance p0, Ln53;
 
     .line 2
     .line 3
@@ -314,7 +314,7 @@
     move-result v1
 
     .line 8
-    invoke-direct {p0, v0, v1}, Li53;-><init>(II)V
+    invoke-direct {p0, v0, v1}, Ln53;-><init>(II)V
 
     .line 9
     .line 10
@@ -322,7 +322,7 @@
     return-object p0
 .end method
 
-.method public final g()Lk53;
+.method public final g()Lp53;
     .locals 2
 
     .line 1
@@ -339,7 +339,7 @@
     .line 6
     .line 7
     .line 8
-    invoke-direct {v0, v1}, Landroidx/media3/decoder/VideoDecoderOutputBuffer;-><init>(Lj53;)V
+    invoke-direct {v0, v1}, Landroidx/media3/decoder/VideoDecoderOutputBuffer;-><init>(Lo53;)V
 
     .line 9
     .line 10
@@ -406,7 +406,7 @@
     return-object p0
 .end method
 
-.method public final h(Ljava/lang/Throwable;)Lg53;
+.method public final h(Ljava/lang/Throwable;)Ll53;
     .locals 1
 
     .line 1
@@ -426,7 +426,7 @@
     return-object p0
 .end method
 
-.method public final i(Li53;Lk53;Z)Lg53;
+.method public final i(Ln53;Lp53;Z)Ll53;
     .locals 18
 
     .line 1
@@ -505,19 +505,19 @@
     .line 37
     .line 38
     :cond_1
-    iget-object v9, v7, Li53;->c:Ljava/nio/ByteBuffer;
+    iget-object v9, v7, Ln53;->c:Ljava/nio/ByteBuffer;
 
     .line 39
     .line 40
-    sget-object v1, Lm8c;->a:Ljava/lang/String;
+    sget-object v1, Ljwe;->a:Ljava/lang/String;
 
     .line 41
     .line 42
-    iget-wide v1, v7, Li53;->e:J
+    iget-wide v1, v7, Ln53;->e:J
 
     .line 43
     .line 44
-    invoke-virtual {v0, v1, v2}, Liia;->l(J)Z
+    invoke-virtual {v0, v1, v2}, Lxia;->l(J)Z
 
     .line 45
     .line 46
@@ -659,7 +659,7 @@
     move-result v4
 
     .line 112
-    iget-wide v5, v7, Li53;->e:J
+    iget-wide v5, v7, Ln53;->e:J
 
     .line 113
     .line 114
@@ -691,7 +691,7 @@
 
     .line 125
     .line 126
-    iget-wide v4, v7, Li53;->e:J
+    iget-wide v4, v7, Ln53;->e:J
 
     .line 127
     .line 128
@@ -747,7 +747,7 @@
 
     .line 155
     .line 156
-    iget-wide v1, v7, Li53;->e:J
+    iget-wide v1, v7, Ln53;->e:J
 
     .line 157
     .line 158
@@ -804,7 +804,7 @@
 
     .line 182
     .line 183
-    iput-boolean v9, v4, Lk53;->shouldBeSkipped:Z
+    iput-boolean v9, v4, Lp53;->shouldBeSkipped:Z
 
     .line 184
     .line 185
@@ -816,11 +816,11 @@
 
     .line 187
     .line 188
-    iget-object v0, v7, Li53;->a:Luj4;
+    iget-object v0, v7, Ln53;->a:Lnl4;
 
     .line 189
     .line 190
-    iput-object v0, v4, Landroidx/media3/decoder/VideoDecoderOutputBuffer;->format:Luj4;
+    iput-object v0, v4, Landroidx/media3/decoder/VideoDecoderOutputBuffer;->format:Lnl4;
 
     .line 191
     .line 192
@@ -838,7 +838,7 @@
 
     .line 196
     .line 197
-    iput-boolean v9, v4, Lk53;->shouldBeSkipped:Z
+    iput-boolean v9, v4, Lp53;->shouldBeSkipped:Z
 
     .line 198
     .line 199
@@ -867,7 +867,7 @@
 
     .line 209
     .line 210
-    iget-wide v1, v7, Li53;->e:J
+    iget-wide v1, v7, Ln53;->e:J
 
     .line 211
     .line 212
@@ -918,7 +918,7 @@
 
     .line 234
     .line 235
-    iput-boolean v9, v4, Lk53;->shouldBeSkipped:Z
+    iput-boolean v9, v4, Lp53;->shouldBeSkipped:Z
 
     .line 236
     .line 237
@@ -927,11 +927,11 @@
 
     .line 238
     .line 239
-    iget-object v0, v7, Li53;->a:Luj4;
+    iget-object v0, v7, Ln53;->a:Lnl4;
 
     .line 240
     .line 241
-    iput-object v0, v4, Landroidx/media3/decoder/VideoDecoderOutputBuffer;->format:Luj4;
+    iput-object v0, v4, Landroidx/media3/decoder/VideoDecoderOutputBuffer;->format:Lnl4;
 
     .line 242
     .line 243
@@ -1009,7 +1009,7 @@
 
     .line 29
     .line 30
-    invoke-static {p0, p2}, Lug9;->j(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p2}, Lkx8;->m(ILjava/lang/String;)Ljava/lang/String;
 
     .line 31
     .line 32
@@ -1046,7 +1046,7 @@
     .locals 2
 
     .line 1
-    invoke-super {p0}, Liia;->release()V
+    invoke-super {p0}, Lxia;->release()V
 
     .line 2
     .line 3

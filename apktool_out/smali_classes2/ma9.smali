@@ -1,272 +1,183 @@
-.class public final Lma9;
+.class public final synthetic Lma9;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lvk7;
+.implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
-.field public final a:I
+.field public final synthetic a:B
 
-.field public final b:Lgta;
-
-.field public final c:Lfa9;
-
-.field public d:Lka9;
-
-.field public e:Z
+.field public final synthetic b:Lmb9;
 
 
 # direct methods
-.method public constructor <init>(IJ)V
-    .locals 4
+.method public synthetic constructor <init>(Lmb9;B)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p2, p0, Lma9;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lma9;->b:Lmb9;
+
     .line 4
-    iput p1, p0, Lma9;->a:I
-
     .line 5
-    .line 6
-    new-instance v0, Lgta;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    const-wide/16 v1, 0x0
-
-    .line 9
-    .line 10
-    const/4 v3, 0x0
-
-    .line 11
-    invoke-direct {v0, p1, v1, v2, v3}, Lgta;-><init>(IJZ)V
-
-    .line 12
-    .line 13
-    .line 14
-    iput-object v0, p0, Lma9;->b:Lgta;
-
-    .line 15
-    .line 16
-    iput-wide p2, v0, Lgta;->p:J
-
-    .line 17
-    .line 18
-    new-instance v0, Lfa9;
-
-    .line 19
-    .line 20
-    new-instance v1, Lcf7;
-
-    .line 21
-    .line 22
-    const/16 v2, 0x1a
-
-    .line 23
-    .line 24
-    invoke-direct {v1, p0, v2}, Lcf7;-><init>(Ljava/lang/Object;B)V
-
-    .line 25
-    .line 26
-    .line 27
-    invoke-direct {v0, p1, p2, p3, v1}, Lfa9;-><init>(IJLv8c;)V
-
-    .line 28
-    .line 29
-    .line 30
-    const/4 p1, 0x1
-
-    .line 31
-    iput-boolean p1, v0, Lfa9;->y:Z
-
-    .line 32
-    .line 33
-    iput-object v0, p0, Lma9;->c:Lfa9;
-
-    .line 34
-    .line 35
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()V
+.method public final onClick(Landroid/view/View;)V
     .locals 2
 
     .line 1
-    iget-boolean v0, p0, Lma9;->e:Z
+    iget-byte p1, p0, Lma9;->a:B
 
     .line 2
     .line 3
-    if-eqz v0, :cond_0
+    const/4 v0, 0x1
 
     .line 4
-    .line 5
-    return-void
+    iget-object p0, p0, Lma9;->b:Lmb9;
 
+    .line 5
     .line 6
-    :cond_0
-    iget v0, p0, Lma9;->a:I
+    packed-switch p1, :pswitch_data_0
 
     .line 7
     .line 8
-    invoke-static {v0}, Lzk7;->f(I)Lzk7;
-
     .line 9
+    iget-object p1, p0, Lmb9;->d:Lcb9;
+
     .line 10
     .line 11
-    move-result-object v0
+    invoke-virtual {p1}, Lcb9;->o()Z
 
     .line 12
-    sget v1, Lzk7;->J3:I
-
     .line 13
     .line 14
-    invoke-virtual {v0, p0, v1}, Lzk7;->b(Lvk7;I)V
+    move-result v1
 
     .line 15
+    if-eqz v1, :cond_0
+
     .line 16
     .line 17
-    iget-object v0, p0, Lma9;->b:Lgta;
+    invoke-virtual {p1, v0, v0, v0}, Lcb9;->u(ZZZ)V
 
     .line 18
     .line 19
-    invoke-virtual {v0}, Lgta;->a()V
-
     .line 20
+    goto :goto_0
+
     .line 21
+    :cond_0
+    const/4 v1, 0x0
+
     .line 22
-    iget-object v0, p0, Lma9;->c:Lfa9;
+    invoke-virtual {p1, v0, v1, v1}, Lcb9;->u(ZZZ)V
 
     .line 23
     .line 24
-    const/4 v1, 0x0
-
     .line 25
-    invoke-virtual {v0, v1}, Lfa9;->o(Z)V
+    :goto_0
+    invoke-virtual {p0}, Lmb9;->H0()V
 
     .line 26
     .line 27
     .line 28
-    const/4 v0, 0x1
+    return-void
 
     .line 29
-    iput-boolean v0, p0, Lma9;->e:Z
+    :pswitch_0
+    iget-object p1, p0, Lmb9;->d:Lcb9;
 
     .line 30
     .line 31
+    invoke-virtual {p0}, Lmb9;->o0()Z
+
+    .line 32
+    .line 33
+    .line 34
+    move-result v1
+
+    .line 35
+    if-nez v1, :cond_1
+
+    .line 36
+    .line 37
+    iget-object v1, p1, Lcb9;->c:Ljava/lang/String;
+
+    .line 38
+    .line 39
+    invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    .line 40
+    .line 41
+    .line 42
+    move-result v1
+
+    .line 43
+    if-eqz v1, :cond_1
+
+    .line 44
+    .line 45
+    invoke-virtual {p1}, Lcb9;->g()Z
+
+    .line 46
+    .line 47
+    .line 48
+    move-result v1
+
+    .line 49
+    iput-boolean v1, p1, Lcb9;->t:Z
+
+    .line 50
+    .line 51
+    invoke-virtual {p1}, Lcb9;->h()Z
+
+    .line 52
+    .line 53
+    .line 54
+    move-result v1
+
+    .line 55
+    iput-boolean v1, p1, Lcb9;->u:Z
+
+    .line 56
+    .line 57
+    iput-boolean v0, p1, Lcb9;->v:Z
+
+    .line 58
+    .line 59
+    goto :goto_1
+
+    .line 60
+    :cond_1
+    invoke-virtual {p1}, Lcb9;->j()V
+
+    .line 61
+    .line 62
+    .line 63
+    :goto_1
+    invoke-virtual {p0}, Lmb9;->i0()V
+
+    .line 64
+    .line 65
+    .line 66
     return-void
-.end method
 
-.method public final b()V
-    .locals 2
-
-    .line 1
-    iget-boolean v0, p0, Lma9;->e:Z
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    return-void
-
-    .line 6
-    :cond_0
-    iget v0, p0, Lma9;->a:I
-
-    .line 7
-    .line 8
-    invoke-static {v0}, Lzk7;->f(I)Lzk7;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object v0
-
-    .line 12
-    sget v1, Lzk7;->J3:I
-
-    .line 13
-    .line 14
-    invoke-virtual {v0, p0, v1}, Lzk7;->n(Lvk7;I)V
-
-    .line 15
-    .line 16
-    .line 17
-    iget-object v0, p0, Lma9;->b:Lgta;
-
-    .line 18
-    .line 19
-    invoke-virtual {v0}, Lgta;->f()V
-
-    .line 20
-    .line 21
-    .line 22
-    iget-object v0, p0, Lma9;->c:Lfa9;
-
-    .line 23
-    .line 24
-    invoke-virtual {v0}, Lfa9;->i()V
-
-    .line 25
-    .line 26
-    .line 27
-    const/4 v0, 0x0
-
-    .line 28
-    iput-boolean v0, p0, Lma9;->e:Z
-
-    .line 29
-    .line 30
-    return-void
-.end method
-
-.method public final varargs didReceivedNotification(II[Ljava/lang/Object;)V
-    .locals 0
-
-    .line 1
-    sget p2, Lzk7;->J3:I
-
-    .line 2
-    .line 3
-    if-ne p1, p2, :cond_0
-
-    .line 4
-    .line 5
-    const/4 p1, 0x1
-
-    .line 6
-    aget-object p1, p3, p1
-
-    .line 7
-    .line 8
-    iget-object p2, p0, Lma9;->b:Lgta;
-
-    .line 9
-    .line 10
-    if-ne p1, p2, :cond_0
-
-    .line 11
-    .line 12
-    iget-object p0, p0, Lma9;->d:Lka9;
-
-    .line 13
-    .line 14
-    if-eqz p0, :cond_0
-
-    .line 15
-    .line 16
-    invoke-virtual {p0}, Lka9;->run()V
-
-    .line 17
-    .line 18
-    .line 19
-    :cond_0
-    return-void
+    .line 67
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

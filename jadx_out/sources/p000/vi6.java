@@ -1,21 +1,31 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class vi6 {
+import java.util.Map;
 
-    /* renamed from: a */
-    public final /* synthetic */ hi6 f76059a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class vi6 extends AbstractC1005l3 {
 
     /* renamed from: b */
-    public final /* synthetic */ int f76060b;
+    public final /* synthetic */ Map.Entry f79088b;
 
     /* renamed from: c */
-    public final /* synthetic */ yi6 f76061c;
+    public final /* synthetic */ yi6 f79089c;
 
-    public vi6(yi6 yi6Var, hi6 hi6Var, int i, long j) {
-        this.f76061c = yi6Var;
-        this.f76059a = hi6Var;
-        this.f76060b = i;
+    public vi6(Map.Entry entry, yi6 yi6Var) {
+        super((byte) 0, false);
+        this.f79088b = entry;
+        this.f79089c = yi6Var;
+    }
+
+    @Override // java.util.Map.Entry
+    public final Object getKey() {
+        return this.f79088b.getKey();
+    }
+
+    @Override // java.util.Map.Entry
+    public final Object getValue() {
+        Map.Entry entry = this.f79088b;
+        return this.f79089c.mo18365c(entry.getKey(), entry.getValue());
     }
 }

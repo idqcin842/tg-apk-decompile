@@ -1,6 +1,6 @@
 .class public Lorg/webrtc/MediaSource;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -32,14 +32,14 @@
 
     .line 5
     .line 6
-    new-instance v1, Lsv6;
+    new-instance v1, Lkx6;
 
     .line 7
     .line 8
     const/4 v2, 0x0
 
     .line 9
-    invoke-direct {v1, v2, p1, p2}, Lsv6;-><init>(BJ)V
+    invoke-direct {v1, v2, p1, p2}, Lkx6;-><init>(BJ)V
 
     .line 10
     .line 11
@@ -173,23 +173,24 @@
 
     .line 2
     .line 3
-    new-instance v1, Lpt6;
+    new-instance v1, Lrh6;
 
     .line 4
     .line 5
-    const/4 v2, 0x6
+    const/16 v2, 0xa
 
     .line 6
-    invoke-direct {v1, p0, v2}, Lpt6;-><init>(Ljava/lang/Object;B)V
-
     .line 7
+    invoke-direct {v1, p0, v2}, Lrh6;-><init>(Ljava/lang/Object;B)V
+
     .line 8
     .line 9
+    .line 10
     invoke-virtual {v0, v1}, Lorg/webrtc/NativeLifecycleLock;->dispose(Lorg/webrtc/NativeLifecycleLock$NativeDisposer;)V
 
-    .line 10
     .line 11
     .line 12
+    .line 13
     return-void
 .end method
 
@@ -280,30 +281,29 @@
 
     .line 2
     .line 3
-    new-instance v0, Lwu6;
+    new-instance v0, Lax6;
 
     .line 4
     .line 5
-    const/16 v1, 0x1c
+    const/4 v1, 0x3
 
     .line 6
-    .line 7
-    invoke-direct {v0, v1}, Lwu6;-><init>(B)V
+    invoke-direct {v0, v1}, Lax6;-><init>(B)V
 
+    .line 7
     .line 8
     .line 9
-    .line 10
     invoke-virtual {p0, v0}, Lorg/webrtc/NativeLifecycleLock;->call(Lorg/webrtc/NativeLifecycleLock$NativePointerCallable;)Ljava/lang/Object;
 
+    .line 10
     .line 11
     .line 12
-    .line 13
     move-result-object p0
 
-    .line 14
+    .line 13
     check-cast p0, Lorg/webrtc/MediaSource$State;
 
+    .line 14
     .line 15
-    .line 16
     return-object p0
 .end method

@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/video/WebmEncoder$FrameDrawer;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -31,7 +31,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/ArrayList<",
-            "Lqac;",
+            "Lpye;",
             ">;"
         }
     .end annotation
@@ -234,11 +234,11 @@
     move-result-object v1
 
     .line 91
-    check-cast v1, Lqac;
+    check-cast v1, Lpye;
 
     .line 92
     .line 93
-    iget-byte v4, v1, Lqac;->a:B
+    iget-byte v4, v1, Lpye;->a:B
 
     .line 94
     .line 95
@@ -261,7 +261,7 @@
 
     .line 103
     .line 104
-    invoke-direct {p0, v1}, Lorg/telegram/messenger/video/WebmEncoder$FrameDrawer;->initTextEntity(Lqac;)V
+    invoke-direct {p0, v1}, Lorg/telegram/messenger/video/WebmEncoder$FrameDrawer;->initTextEntity(Lpye;)V
 
     .line 105
     .line 106
@@ -270,7 +270,7 @@
 
     .line 108
     :cond_0
-    invoke-direct {p0, v1}, Lorg/telegram/messenger/video/WebmEncoder$FrameDrawer;->initStickerEntity(Lqac;)V
+    invoke-direct {p0, v1}, Lorg/telegram/messenger/video/WebmEncoder$FrameDrawer;->initStickerEntity(Lpye;)V
 
     .line 109
     .line 110
@@ -321,7 +321,7 @@
     return p0
 .end method
 
-.method private applyRoundRadius(Lqac;Landroid/graphics/Bitmap;I)V
+.method private applyRoundRadius(Lpye;Landroid/graphics/Bitmap;I)V
     .locals 7
 
     .line 1
@@ -333,7 +333,7 @@
 
     .line 4
     .line 5
-    iget v0, p1, Lqac;->s:F
+    iget v0, p1, Lpye;->s:F
 
     .line 6
     .line 7
@@ -353,7 +353,7 @@
     .line 13
     .line 14
     :cond_0
-    iget-object v0, p1, Lqac;->M:Landroid/graphics/Canvas;
+    iget-object v0, p1, Lpye;->M:Landroid/graphics/Canvas;
 
     .line 15
     .line 16
@@ -370,12 +370,12 @@
     .line 21
     .line 22
     .line 23
-    iput-object v0, p1, Lqac;->M:Landroid/graphics/Canvas;
+    iput-object v0, p1, Lpye;->M:Landroid/graphics/Canvas;
 
     .line 24
     .line 25
     :cond_1
-    iget v0, p1, Lqac;->s:F
+    iget v0, p1, Lpye;->s:F
 
     .line 26
     .line 27
@@ -492,7 +492,7 @@
     int-to-float v0, v0
 
     .line 84
-    iget v3, p1, Lqac;->s:F
+    iget v3, p1, Lpye;->s:F
 
     .line 85
     .line 86
@@ -561,7 +561,7 @@
     .line 117
     .line 118
     .line 119
-    iget-object v0, p1, Lqac;->M:Landroid/graphics/Canvas;
+    iget-object v0, p1, Lpye;->M:Landroid/graphics/Canvas;
 
     .line 120
     .line 121
@@ -632,7 +632,7 @@
     .line 154
     .line 155
     .line 156
-    iget-object v1, p1, Lqac;->M:Landroid/graphics/Canvas;
+    iget-object v1, p1, Lpye;->M:Landroid/graphics/Canvas;
 
     .line 157
     .line 158
@@ -688,11 +688,11 @@
     return p0
 .end method
 
-.method public static bridge synthetic c(Lorg/telegram/messenger/video/WebmEncoder$FrameDrawer;Lqac;)V
+.method public static bridge synthetic c(Lorg/telegram/messenger/video/WebmEncoder$FrameDrawer;Lpye;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1}, Lorg/telegram/messenger/video/WebmEncoder$FrameDrawer;->initStickerEntity(Lqac;)V
+    invoke-direct {p0, p1}, Lorg/telegram/messenger/video/WebmEncoder$FrameDrawer;->initStickerEntity(Lpye;)V
 
     .line 2
     .line 3
@@ -700,11 +700,11 @@
     return-void
 .end method
 
-.method private drawEntity(Landroid/graphics/Canvas;Lqac;IJ)V
+.method private drawEntity(Landroid/graphics/Canvas;Lpye;IJ)V
     .locals 8
 
     .line 1
-    iget-object v0, p2, Lqac;->D:Lorg/telegram/ui/Components/RLottieNative;
+    iget-object v0, p2, Lpye;->D:Lorg/telegram/ui/Components/RLottieNative;
 
     .line 2
     .line 3
@@ -718,7 +718,7 @@
 
     .line 6
     .line 7
-    iget-object p4, p2, Lqac;->G:Landroid/graphics/Bitmap;
+    iget-object p4, p2, Lpye;->G:Landroid/graphics/Bitmap;
 
     .line 8
     .line 9
@@ -726,7 +726,7 @@
 
     .line 10
     .line 11
-    iget p5, p2, Lqac;->Y:I
+    iget p5, p2, Lpye;->Y:I
 
     .line 12
     .line 13
@@ -734,7 +734,7 @@
 
     .line 14
     .line 15
-    iget p5, p2, Lqac;->Z:I
+    iget p5, p2, Lpye;->Z:I
 
     .line 16
     .line 17
@@ -742,7 +742,7 @@
 
     .line 18
     .line 19
-    iget p5, p2, Lqac;->E:F
+    iget p5, p2, Lpye;->E:F
 
     .line 20
     .line 21
@@ -754,11 +754,11 @@
     .line 23
     .line 24
     .line 25
-    iget-object p4, p2, Lqac;->G:Landroid/graphics/Bitmap;
+    iget-object p4, p2, Lpye;->G:Landroid/graphics/Bitmap;
 
     .line 26
     .line 27
-    iget-byte p5, p2, Lqac;->b:B
+    iget-byte p5, p2, Lpye;->b:B
 
     .line 28
     .line 29
@@ -774,16 +774,16 @@
 
     .line 34
     :cond_0
-    invoke-direct {p0, p2, p4, p3}, Lorg/telegram/messenger/video/WebmEncoder$FrameDrawer;->applyRoundRadius(Lqac;Landroid/graphics/Bitmap;I)V
+    invoke-direct {p0, p2, p4, p3}, Lorg/telegram/messenger/video/WebmEncoder$FrameDrawer;->applyRoundRadius(Lpye;Landroid/graphics/Bitmap;I)V
 
     .line 35
     .line 36
     .line 37
-    iget-object p3, p2, Lqac;->G:Landroid/graphics/Bitmap;
+    iget-object p3, p2, Lpye;->G:Landroid/graphics/Bitmap;
 
     .line 38
     .line 39
-    iget-object p4, p2, Lqac;->H:Landroid/graphics/Matrix;
+    iget-object p4, p2, Lpye;->H:Landroid/graphics/Matrix;
 
     .line 40
     .line 41
@@ -796,22 +796,22 @@
     .line 44
     .line 45
     .line 46
-    iget p0, p2, Lqac;->E:F
+    iget p0, p2, Lpye;->E:F
 
     .line 47
     .line 48
-    iget p1, p2, Lqac;->F:F
+    iget p1, p2, Lpye;->F:F
 
     .line 49
     .line 50
     add-float/2addr p0, p1
 
     .line 51
-    iput p0, p2, Lqac;->E:F
+    iput p0, p2, Lpye;->E:F
 
     .line 52
     .line 53
-    iget-object p1, p2, Lqac;->D:Lorg/telegram/ui/Components/RLottieNative;
+    iget-object p1, p2, Lpye;->D:Lorg/telegram/ui/Components/RLottieNative;
 
     .line 54
     .line 55
@@ -837,7 +837,7 @@
     const/4 p0, 0x0
 
     .line 65
-    iput p0, p2, Lqac;->E:F
+    iput p0, p2, Lpye;->E:F
 
     .line 66
     .line 67
@@ -845,7 +845,7 @@
 
     .line 68
     :cond_1
-    iget-object p3, p2, Lqac;->K:Lrm;
+    iget-object p3, p2, Lpye;->K:Lkn;
 
     .line 69
     .line 70
@@ -853,21 +853,21 @@
 
     .line 71
     .line 72
-    iget p3, p2, Lqac;->E:F
+    iget p3, p2, Lpye;->E:F
 
     .line 73
     .line 74
     float-to-int p4, p3
 
     .line 75
-    iget p5, p2, Lqac;->F:F
+    iget p5, p2, Lpye;->F:F
 
     .line 76
     .line 77
     add-float/2addr p3, p5
 
     .line 78
-    iput p3, p2, Lqac;->E:F
+    iput p3, p2, Lpye;->E:F
 
     .line 79
     .line 80
@@ -875,7 +875,7 @@
 
     .line 81
     :goto_0
-    iget-object p5, p2, Lqac;->K:Lrm;
+    iget-object p5, p2, Lpye;->K:Lkn;
 
     .line 82
     .line 83
@@ -883,7 +883,7 @@
 
     .line 84
     .line 85
-    invoke-virtual {p5, v2}, Lrm;->r(Z)Landroid/graphics/Bitmap;
+    invoke-virtual {p5, v2}, Lkn;->r(Z)Landroid/graphics/Bitmap;
 
     .line 86
     .line 87
@@ -896,7 +896,7 @@
 
     .line 91
     :cond_2
-    iget-object p3, p5, Lrm;->w:Lom;
+    iget-object p3, p5, Lkn;->w:Lhn;
 
     .line 92
     .line 93
@@ -904,7 +904,7 @@
 
     .line 94
     .line 95
-    iget-object p3, p3, Lom;->b:Landroid/graphics/Bitmap;
+    iget-object p3, p3, Lhn;->b:Landroid/graphics/Bitmap;
 
     .line 96
     .line 97
@@ -920,7 +920,7 @@
 
     .line 100
     .line 101
-    iget-object p2, p2, Lqac;->H:Landroid/graphics/Matrix;
+    iget-object p2, p2, Lpye;->H:Landroid/graphics/Matrix;
 
     .line 102
     .line 103
@@ -937,11 +937,11 @@
 
     .line 109
     :cond_4
-    iget-object p3, p2, Lqac;->G:Landroid/graphics/Bitmap;
+    iget-object p3, p2, Lpye;->G:Landroid/graphics/Bitmap;
 
     .line 110
     .line 111
-    iget-object v0, p2, Lqac;->H:Landroid/graphics/Matrix;
+    iget-object v0, p2, Lpye;->H:Landroid/graphics/Matrix;
 
     .line 112
     .line 113
@@ -954,7 +954,7 @@
     .line 116
     .line 117
     .line 118
-    iget-object p3, p2, Lqac;->k:Ljava/util/ArrayList;
+    iget-object p3, p2, Lpye;->k:Ljava/util/ArrayList;
 
     .line 119
     .line 120
@@ -975,7 +975,7 @@
     .line 127
     .line 128
     :goto_2
-    iget-object p3, p2, Lqac;->k:Ljava/util/ArrayList;
+    iget-object p3, p2, Lpye;->k:Ljava/util/ArrayList;
 
     .line 129
     .line 130
@@ -991,7 +991,7 @@
 
     .line 135
     .line 136
-    iget-object p3, p2, Lqac;->k:Ljava/util/ArrayList;
+    iget-object p3, p2, Lpye;->k:Ljava/util/ArrayList;
 
     .line 137
     .line 138
@@ -1003,7 +1003,7 @@
     move-result-object p3
 
     .line 142
-    check-cast p3, Lpac;
+    check-cast p3, Loye;
 
     .line 143
     .line 144
@@ -1011,7 +1011,7 @@
 
     .line 145
     .line 146
-    iget-object v4, p3, Lpac;->b:Lqac;
+    iget-object v4, p3, Loye;->b:Lpye;
 
     .line 147
     .line 148
@@ -1033,7 +1033,7 @@
 
     .line 154
     :cond_6
-    iget v5, p2, Lqac;->l:I
+    iget v5, p2, Lpye;->l:I
 
     .line 155
     .line 156
@@ -1046,7 +1046,7 @@
     move-wide v6, p4
 
     .line 159
-    invoke-direct/range {v2 .. v7}, Lorg/telegram/messenger/video/WebmEncoder$FrameDrawer;->drawEntity(Landroid/graphics/Canvas;Lqac;IJ)V
+    invoke-direct/range {v2 .. v7}, Lorg/telegram/messenger/video/WebmEncoder$FrameDrawer;->drawEntity(Landroid/graphics/Canvas;Lpye;IJ)V
 
     .line 160
     .line 161
@@ -1072,7 +1072,7 @@
     return-void
 .end method
 
-.method private initStickerEntity(Lqac;)V
+.method private initStickerEntity(Lpye;)V
     .locals 25
 
     .line 1
@@ -1084,7 +1084,7 @@
 
     .line 4
     .line 5
-    iget v2, v1, Lqac;->f:F
+    iget v2, v1, Lpye;->f:F
 
     .line 6
     .line 7
@@ -1101,11 +1101,11 @@
     float-to-int v2, v2
 
     .line 12
-    iput v2, v1, Lqac;->Y:I
+    iput v2, v1, Lpye;->Y:I
 
     .line 13
     .line 14
-    iget v3, v1, Lqac;->g:F
+    iget v3, v1, Lpye;->g:F
 
     .line 15
     .line 16
@@ -1122,7 +1122,7 @@
     float-to-int v3, v3
 
     .line 21
-    iput v3, v1, Lqac;->Z:I
+    iput v3, v1, Lpye;->Z:I
 
     .line 22
     .line 23
@@ -1153,11 +1153,11 @@
     float-to-int v3, v3
 
     .line 34
-    iput v3, v1, Lqac;->Z:I
+    iput v3, v1, Lpye;->Z:I
 
     .line 35
     .line 36
-    iput v5, v1, Lqac;->Y:I
+    iput v5, v1, Lpye;->Y:I
 
     .line 37
     .line 38
@@ -1184,11 +1184,11 @@
     float-to-int v2, v2
 
     .line 46
-    iput v2, v1, Lqac;->Y:I
+    iput v2, v1, Lpye;->Y:I
 
     .line 47
     .line 48
-    iput v5, v1, Lqac;->Z:I
+    iput v5, v1, Lpye;->Z:I
 
     .line 49
     .line 50
@@ -1200,7 +1200,7 @@
 
     .line 52
     :goto_0
-    iget-byte v3, v1, Lqac;->b:B
+    iget-byte v3, v1, Lpye;->b:B
 
     .line 53
     .line 54
@@ -1235,11 +1235,11 @@
     move-result-object v2
 
     .line 69
-    iput-object v2, v1, Lqac;->G:Landroid/graphics/Bitmap;
+    iput-object v2, v1, Lpye;->G:Landroid/graphics/Bitmap;
 
     .line 70
     .line 71
-    iget-object v7, v1, Lqac;->j:Ljava/lang/String;
+    iget-object v7, v1, Lpye;->j:Ljava/lang/String;
 
     .line 72
     .line 73
@@ -1266,7 +1266,7 @@
     move-result-object v2
 
     .line 82
-    iput-object v2, v1, Lqac;->D:Lorg/telegram/ui/Components/RLottieNative;
+    iput-object v2, v1, Lpye;->D:Lorg/telegram/ui/Components/RLottieNative;
 
     .line 83
     .line 84
@@ -1303,7 +1303,7 @@
 
     .line 97
     :goto_1
-    iput v2, v1, Lqac;->F:F
+    iput v2, v1, Lpye;->F:F
 
     .line 98
     .line 99
@@ -1331,11 +1331,11 @@
 
     .line 108
     .line 109
-    iput-boolean v2, v1, Lqac;->L:Z
+    iput-boolean v2, v1, Lpye;->L:Z
 
     .line 110
     .line 111
-    new-instance v7, Lrm;
+    new-instance v7, Lkn;
 
     .line 112
     .line 113
@@ -1343,7 +1343,7 @@
 
     .line 114
     .line 115
-    iget-object v2, v1, Lqac;->j:Ljava/lang/String;
+    iget-object v2, v1, Lpye;->j:Ljava/lang/String;
 
     .line 116
     .line 117
@@ -1352,7 +1352,7 @@
     .line 118
     .line 119
     .line 120
-    sget v18, Le7c;->t0:I
+    sget v18, Lsue;->w0:I
 
     .line 121
     .line 122
@@ -1403,16 +1403,16 @@
 
     .line 142
     .line 143
-    invoke-direct/range {v7 .. v24}, Lrm;-><init>(Ljava/io/File;ZJILorg/telegram/tgnet/TLRPC$Document;Lvj5;Ljava/lang/Object;JIZIILhh0;IZ)V
+    invoke-direct/range {v7 .. v24}, Lkn;-><init>(Ljava/io/File;ZJILorg/telegram/tgnet/TLRPC$Document;Lfm5;Ljava/lang/Object;JIZIILhi0;IZ)V
 
     .line 144
     .line 145
     .line 146
-    iput-object v7, v1, Lqac;->K:Lrm;
+    iput-object v7, v1, Lpye;->K:Lkn;
 
     .line 147
     .line 148
-    iget-object v2, v7, Lrm;->d:[I
+    iget-object v2, v7, Lkn;->d:[I
 
     .line 149
     .line 150
@@ -1436,15 +1436,15 @@
     div-float/2addr v2, v3
 
     .line 158
-    iput v2, v1, Lqac;->F:F
+    iput v2, v1, Lpye;->F:F
 
     .line 159
     .line 160
-    iput v4, v1, Lqac;->E:F
+    iput v4, v1, Lpye;->E:F
 
     .line 161
     .line 162
-    invoke-virtual {v7, v6}, Lrm;->r(Z)Landroid/graphics/Bitmap;
+    invoke-virtual {v7, v6}, Lkn;->r(Z)Landroid/graphics/Bitmap;
 
     .line 163
     .line 164
@@ -1454,11 +1454,11 @@
     .line 166
     .line 167
     :cond_5
-    iget-object v3, v1, Lqac;->j:Ljava/lang/String;
+    iget-object v3, v1, Lpye;->j:Ljava/lang/String;
 
     .line 168
     .line 169
-    iget-object v5, v1, Lqac;->t:Ljava/lang/String;
+    iget-object v5, v1, Lpye;->t:Ljava/lang/String;
 
     .line 170
     .line 171
@@ -1474,7 +1474,7 @@
 
     .line 176
     .line 177
-    iget-byte v5, v1, Lqac;->b:B
+    iget-byte v5, v1, Lpye;->b:B
 
     .line 178
     .line 179
@@ -1486,7 +1486,7 @@
 
     .line 182
     .line 183
-    iget-object v3, v1, Lqac;->t:Ljava/lang/String;
+    iget-object v3, v1, Lpye;->t:Ljava/lang/String;
 
     .line 184
     .line 185
@@ -1500,7 +1500,7 @@
     .line 188
     .line 189
     .line 190
-    iget-byte v7, v1, Lqac;->a:B
+    iget-byte v7, v1, Lpye;->a:B
 
     .line 191
     .line 192
@@ -1524,11 +1524,11 @@
     move-result-object v3
 
     .line 201
-    iput-object v3, v1, Lqac;->G:Landroid/graphics/Bitmap;
+    iput-object v3, v1, Lpye;->G:Landroid/graphics/Bitmap;
 
     .line 202
     .line 203
-    iget-byte v5, v1, Lqac;->a:B
+    iget-byte v5, v1, Lpye;->a:B
 
     .line 204
     .line 205
@@ -1548,7 +1548,7 @@
 
     .line 212
     .line 213
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 214
     .line 215
@@ -1559,11 +1559,11 @@
     int-to-float v3, v3
 
     .line 218
-    iget v4, v1, Lqac;->q:I
+    iget v4, v1, Lpye;->q:I
 
     .line 219
     .line 220
-    iget v5, v1, Lqac;->r:I
+    iget v5, v1, Lpye;->r:I
 
     .line 221
     .line 222
@@ -1581,15 +1581,15 @@
     div-float/2addr v3, v4
 
     .line 228
-    iput v3, v1, Lqac;->s:F
+    iput v3, v1, Lpye;->s:F
 
     .line 229
     .line 230
-    iget-object v3, v1, Lqac;->j:Ljava/lang/String;
+    iget-object v3, v1, Lpye;->j:Ljava/lang/String;
 
     .line 231
     .line 232
-    invoke-static {v3}, Lnl;->O0(Ljava/lang/String;)Landroid/util/Pair;
+    invoke-static {v3}, Lgm;->P0(Ljava/lang/String;)Landroid/util/Pair;
 
     .line 233
     .line 234
@@ -1597,7 +1597,7 @@
     move-result-object v3
 
     .line 236
-    iget v4, v1, Lqac;->e:F
+    iget v4, v1, Lpye;->e:F
 
     .line 237
     .line 238
@@ -1637,7 +1637,7 @@
     double-to-float v4, v4
 
     .line 254
-    iput v4, v1, Lqac;->e:F
+    iput v4, v1, Lpye;->e:F
 
     .line 255
     .line 256
@@ -1668,11 +1668,11 @@
 
     .line 268
     .line 269
-    iget v3, v1, Lqac;->c:F
+    iget v3, v1, Lpye;->c:F
 
     .line 270
     .line 271
-    iget v4, v1, Lqac;->f:F
+    iget v4, v1, Lpye;->f:F
 
     .line 272
     .line 273
@@ -1683,11 +1683,11 @@
     add-float/2addr v5, v3
 
     .line 276
-    iget v3, v1, Lqac;->d:F
+    iget v3, v1, Lpye;->d:F
 
     .line 277
     .line 278
-    iget v6, v1, Lqac;->g:F
+    iget v6, v1, Lpye;->g:F
 
     .line 279
     .line 280
@@ -1724,11 +1724,11 @@
     div-float/2addr v6, v3
 
     .line 293
-    iput v6, v1, Lqac;->f:F
+    iput v6, v1, Lpye;->f:F
 
     .line 294
     .line 295
-    iput v4, v1, Lqac;->g:F
+    iput v4, v1, Lpye;->g:F
 
     .line 296
     .line 297
@@ -1738,7 +1738,7 @@
     sub-float/2addr v5, v6
 
     .line 299
-    iput v5, v1, Lqac;->c:F
+    iput v5, v1, Lpye;->c:F
 
     .line 300
     .line 301
@@ -1748,16 +1748,16 @@
     sub-float/2addr v8, v4
 
     .line 303
-    iput v8, v1, Lqac;->d:F
+    iput v8, v1, Lpye;->d:F
 
     .line 304
     .line 305
     :cond_8
-    iget-object v3, v1, Lqac;->G:Landroid/graphics/Bitmap;
+    iget-object v3, v1, Lpye;->G:Landroid/graphics/Bitmap;
 
     .line 306
     .line 307
-    invoke-direct {v0, v1, v3, v2}, Lorg/telegram/messenger/video/WebmEncoder$FrameDrawer;->applyRoundRadius(Lqac;Landroid/graphics/Bitmap;I)V
+    invoke-direct {v0, v1, v3, v2}, Lorg/telegram/messenger/video/WebmEncoder$FrameDrawer;->applyRoundRadius(Lpye;Landroid/graphics/Bitmap;I)V
 
     .line 308
     .line 309
@@ -1781,7 +1781,7 @@
     int-to-float v2, v2
 
     .line 318
-    iget-object v3, v1, Lqac;->G:Landroid/graphics/Bitmap;
+    iget-object v3, v1, Lpye;->G:Landroid/graphics/Bitmap;
 
     .line 319
     .line 320
@@ -1807,7 +1807,7 @@
 
     .line 329
     .line 330
-    iget v3, v1, Lqac;->g:F
+    iget v3, v1, Lpye;->g:F
 
     .line 331
     .line 332
@@ -1815,11 +1815,11 @@
 
     .line 333
     .line 334
-    iget v4, v1, Lqac;->d:F
+    iget v4, v1, Lpye;->d:F
 
     .line 335
     .line 336
-    invoke-static {v3, v2, v7, v4}, Lgc1;->y(FFFF)F
+    invoke-static {v3, v2, v7, v4}, Ltc1;->x(FFFF)F
 
     .line 337
     .line 338
@@ -1827,11 +1827,11 @@
     move-result v3
 
     .line 340
-    iput v3, v1, Lqac;->d:F
+    iput v3, v1, Lpye;->d:F
 
     .line 341
     .line 342
-    iput v2, v1, Lqac;->g:F
+    iput v2, v1, Lpye;->g:F
 
     .line 343
     .line 344
@@ -1847,18 +1847,18 @@
 
     .line 348
     .line 349
-    iget v3, v1, Lqac;->f:F
+    iget v3, v1, Lpye;->f:F
 
     .line 350
     .line 351
     mul-float/2addr v2, v3
 
     .line 352
-    iget v4, v1, Lqac;->c:F
+    iget v4, v1, Lpye;->c:F
 
     .line 353
     .line 354
-    invoke-static {v3, v2, v7, v4}, Lgc1;->y(FFFF)F
+    invoke-static {v3, v2, v7, v4}, Ltc1;->x(FFFF)F
 
     .line 355
     .line 356
@@ -1866,17 +1866,17 @@
     move-result v3
 
     .line 358
-    iput v3, v1, Lqac;->c:F
+    iput v3, v1, Lpye;->c:F
 
     .line 359
     .line 360
-    iput v2, v1, Lqac;->f:F
+    iput v2, v1, Lpye;->f:F
 
     .line 361
     .line 362
     :cond_b
     :goto_2
-    invoke-direct/range {p0 .. p1}, Lorg/telegram/messenger/video/WebmEncoder$FrameDrawer;->setupMatrix(Lqac;)V
+    invoke-direct/range {p0 .. p1}, Lorg/telegram/messenger/video/WebmEncoder$FrameDrawer;->setupMatrix(Lpye;)V
 
     .line 363
     .line 364
@@ -1884,7 +1884,7 @@
     return-void
 .end method
 
-.method private initTextEntity(Lqac;)V
+.method private initTextEntity(Lpye;)V
     .locals 15
 
     .line 1
@@ -1892,7 +1892,7 @@
 
     .line 2
     .line 3
-    new-instance v7, Lup3;
+    new-instance v7, Lhr3;
 
     .line 4
     .line 5
@@ -1900,7 +1900,7 @@
 
     .line 6
     .line 7
-    invoke-direct {v7, v0}, Lup3;-><init>(Landroid/content/Context;)V
+    invoke-direct {v7, v0}, Lhr3;-><init>(Landroid/content/Context;)V
 
     .line 8
     .line 9
@@ -1924,7 +1924,7 @@
     const/4 v10, 0x0
 
     .line 19
-    iput-boolean v10, v7, Lkp3;->H:Z
+    iput-boolean v10, v7, Lyq3;->K:Z
 
     .line 20
     .line 21
@@ -1937,7 +1937,7 @@
 
     .line 25
     .line 26
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 27
     .line 28
@@ -1945,7 +1945,7 @@
     move-result v1
 
     .line 30
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 31
     .line 32
@@ -1953,7 +1953,7 @@
     move-result v2
 
     .line 34
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 35
     .line 36
@@ -1961,7 +1961,7 @@
     move-result v3
 
     .line 38
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 39
     .line 40
@@ -1974,7 +1974,7 @@
     .line 43
     .line 44
     .line 45
-    iget-object v0, v6, Lqac;->n:Lit7;
+    iget-object v0, v6, Lpye;->n:Lqv7;
 
     .line 46
     .line 47
@@ -1982,7 +1982,7 @@
 
     .line 48
     .line 49
-    invoke-virtual {v0}, Lit7;->b()Landroid/graphics/Typeface;
+    invoke-virtual {v0}, Lqv7;->b()Landroid/graphics/Typeface;
 
     .line 50
     .line 51
@@ -2000,7 +2000,7 @@
     .line 57
     .line 58
     :cond_0
-    iget v0, v6, Lqac;->m:I
+    iget v0, v6, Lpye;->m:I
 
     .line 59
     .line 60
@@ -2016,7 +2016,7 @@
 
     .line 65
     .line 66
-    iget-object v0, v6, Lqac;->j:Ljava/lang/String;
+    iget-object v0, v6, Lpye;->j:Ljava/lang/String;
 
     .line 67
     .line 68
@@ -2025,7 +2025,7 @@
     .line 69
     .line 70
     .line 71
-    iget-object v12, v6, Lqac;->k:Ljava/util/ArrayList;
+    iget-object v12, v6, Lpye;->k:Ljava/util/ArrayList;
 
     .line 72
     .line 73
@@ -2060,11 +2060,11 @@
     move-object v8, v1
 
     .line 87
-    check-cast v8, Lpac;
+    check-cast v8, Loye;
 
     .line 88
     .line 89
-    iget-object v0, v8, Lpac;->a:Ljava/lang/String;
+    iget-object v0, v8, Loye;->a:Ljava/lang/String;
 
     .line 90
     .line 91
@@ -2080,32 +2080,32 @@
 
     .line 95
     :cond_1
-    new-instance v0, Lqac;
+    new-instance v0, Lpye;
 
     .line 96
     .line 97
-    invoke-direct {v0}, Lqac;-><init>()V
+    invoke-direct {v0}, Lpye;-><init>()V
 
     .line 98
     .line 99
     .line 100
-    iput-object v0, v8, Lpac;->b:Lqac;
+    iput-object v0, v8, Loye;->b:Lpye;
 
     .line 101
     .line 102
-    iget-object v1, v8, Lpac;->a:Ljava/lang/String;
+    iget-object v1, v8, Loye;->a:Ljava/lang/String;
 
     .line 103
     .line 104
-    iput-object v1, v0, Lqac;->j:Ljava/lang/String;
+    iput-object v1, v0, Lpye;->j:Ljava/lang/String;
 
     .line 105
     .line 106
-    iget-byte v1, v8, Lpac;->c:B
+    iget-byte v1, v8, Loye;->c:B
 
     .line 107
     .line 108
-    iput-byte v1, v0, Lqac;->b:B
+    iput-byte v1, v0, Lpye;->b:B
 
     .line 109
     .line 110
@@ -2140,7 +2140,7 @@
     move-object v1, p0
 
     .line 125
-    invoke-direct/range {v0 .. v8}, Lorg/telegram/messenger/video/WebmEncoder$FrameDrawer$1;-><init>(Lorg/telegram/messenger/video/WebmEncoder$FrameDrawer;JFLandroid/graphics/Paint$FontMetricsInt;Lqac;Lup3;Lpac;)V
+    invoke-direct/range {v0 .. v8}, Lorg/telegram/messenger/video/WebmEncoder$FrameDrawer$1;-><init>(Lorg/telegram/messenger/video/WebmEncoder$FrameDrawer;JFLandroid/graphics/Paint$FontMetricsInt;Lpye;Lhr3;Loye;)V
 
     .line 126
     .line 127
@@ -2188,7 +2188,7 @@
     const/4 v2, 0x0
 
     .line 148
-    invoke-static {v11, v0, v10, v2, v10}, Lxq3;->m(Ljava/lang/CharSequence;Landroid/graphics/Paint$FontMetricsInt;Z[II)Ljava/lang/CharSequence;
+    invoke-static {v11, v0, v10, v2, v10}, Lts3;->m(Ljava/lang/CharSequence;Landroid/graphics/Paint$FontMetricsInt;Z[II)Ljava/lang/CharSequence;
 
     .line 149
     .line 150
@@ -2219,7 +2219,7 @@
     move-result v3
 
     .line 163
-    const-class v4, Luq3;
+    const-class v4, Lqs3;
 
     .line 164
     .line 165
@@ -2231,7 +2231,7 @@
     move-result-object v2
 
     .line 169
-    check-cast v2, [Luq3;
+    check-cast v2, [Lqs3;
 
     .line 170
     .line 171
@@ -2259,7 +2259,7 @@
     .line 180
     .line 181
     .line 182
-    iput v5, v4, Luq3;->b:F
+    iput v5, v4, Lqs3;->b:F
 
     .line 183
     .line 184
@@ -2276,16 +2276,16 @@
     .line 188
     .line 189
     .line 190
-    iget v0, v6, Lqac;->l:I
+    iget v0, v6, Lpye;->l:I
 
     .line 191
     .line 192
-    invoke-virtual {v7, v0}, Lkp3;->setTextColor(I)V
+    invoke-virtual {v7, v0}, Lyq3;->setTextColor(I)V
 
     .line 193
     .line 194
     .line 195
-    iget v0, v6, Lqac;->p:I
+    iget v0, v6, Lpye;->p:I
 
     .line 196
     .line 197
@@ -2321,12 +2321,12 @@
     .line 209
     .line 210
     :goto_3
-    invoke-virtual {v7, v0}, Lup3;->setGravity(I)V
+    invoke-virtual {v7, v0}, Lhr3;->setGravity(I)V
 
     .line 211
     .line 212
     .line 213
-    iget v0, v6, Lqac;->p:I
+    iget v0, v6, Lpye;->p:I
 
     .line 214
     .line 215
@@ -2337,7 +2337,7 @@
 
     .line 217
     .line 218
-    sget-boolean v4, Ls76;->a0:Z
+    sget-boolean v4, Lx96;->a0:Z
 
     .line 219
     .line 220
@@ -2418,12 +2418,12 @@
     .line 253
     .line 254
     .line 255
-    invoke-virtual {p0, v7}, Lorg/telegram/messenger/video/WebmEncoder$FrameDrawer;->setBreakStrategy(Lup3;)V
+    invoke-virtual {p0, v7}, Lorg/telegram/messenger/video/WebmEncoder$FrameDrawer;->setBreakStrategy(Lhr3;)V
 
     .line 256
     .line 257
     .line 258
-    iget-byte v0, v6, Lqac;->b:B
+    iget-byte v0, v6, Lpye;->b:B
 
     .line 259
     .line 260
@@ -2438,20 +2438,20 @@
 
     .line 264
     .line 265
-    iget v0, v6, Lqac;->l:I
+    iget v0, v6, Lpye;->l:I
 
     .line 266
     .line 267
-    invoke-virtual {v7, v0}, Lup3;->setFrameColor(I)V
+    invoke-virtual {v7, v0}, Lhr3;->setFrameColor(I)V
 
     .line 268
     .line 269
     .line 270
-    iget v0, v6, Lqac;->l:I
+    iget v0, v6, Lpye;->l:I
 
     .line 271
     .line 272
-    invoke-static {v0}, Lnl;->B(I)F
+    invoke-static {v0}, Lgm;->B(I)F
 
     .line 273
     .line 274
@@ -2476,7 +2476,7 @@
 
     .line 284
     :cond_a
-    invoke-virtual {v7, v4}, Lkp3;->setTextColor(I)V
+    invoke-virtual {v7, v4}, Lyq3;->setTextColor(I)V
 
     .line 285
     .line 286
@@ -2493,11 +2493,11 @@
 
     .line 291
     .line 292
-    iget v0, v6, Lqac;->l:I
+    iget v0, v6, Lpye;->l:I
 
     .line 293
     .line 294
-    invoke-static {v0}, Lnl;->B(I)F
+    invoke-static {v0}, Lgm;->B(I)F
 
     .line 295
     .line 296
@@ -2527,16 +2527,16 @@
     .line 307
     .line 308
     :goto_6
-    invoke-virtual {v7, v0}, Lup3;->setFrameColor(I)V
+    invoke-virtual {v7, v0}, Lhr3;->setFrameColor(I)V
 
     .line 309
     .line 310
     .line 311
-    iget v0, v6, Lqac;->l:I
+    iget v0, v6, Lpye;->l:I
 
     .line 312
     .line 313
-    invoke-virtual {v7, v0}, Lkp3;->setTextColor(I)V
+    invoke-virtual {v7, v0}, Lyq3;->setTextColor(I)V
 
     .line 314
     .line 315
@@ -2549,11 +2549,11 @@
 
     .line 318
     .line 319
-    iget v0, v6, Lqac;->l:I
+    iget v0, v6, Lpye;->l:I
 
     .line 320
     .line 321
-    invoke-static {v0}, Lnl;->B(I)F
+    invoke-static {v0}, Lgm;->B(I)F
 
     .line 322
     .line 323
@@ -2573,16 +2573,16 @@
 
     .line 330
     :cond_e
-    invoke-virtual {v7, v4}, Lup3;->setFrameColor(I)V
+    invoke-virtual {v7, v4}, Lhr3;->setFrameColor(I)V
 
     .line 331
     .line 332
     .line 333
-    iget v0, v6, Lqac;->l:I
+    iget v0, v6, Lpye;->l:I
 
     .line 334
     .line 335
-    invoke-virtual {v7, v0}, Lkp3;->setTextColor(I)V
+    invoke-virtual {v7, v0}, Lyq3;->setTextColor(I)V
 
     .line 336
     .line 337
@@ -2595,23 +2595,23 @@
 
     .line 340
     .line 341
-    invoke-virtual {v7, v10}, Lup3;->setFrameColor(I)V
+    invoke-virtual {v7, v10}, Lhr3;->setFrameColor(I)V
 
     .line 342
     .line 343
     .line 344
-    iget v0, v6, Lqac;->l:I
+    iget v0, v6, Lpye;->l:I
 
     .line 345
     .line 346
-    invoke-virtual {v7, v0}, Lkp3;->setTextColor(I)V
+    invoke-virtual {v7, v0}, Lyq3;->setTextColor(I)V
 
     .line 347
     .line 348
     .line 349
     :cond_10
     :goto_7
-    iget v0, v6, Lqac;->q:I
+    iget v0, v6, Lpye;->q:I
 
     .line 350
     .line 351
@@ -2627,7 +2627,7 @@
     move-result v0
 
     .line 357
-    iget v3, v6, Lqac;->r:I
+    iget v3, v6, Lpye;->r:I
 
     .line 358
     .line 359
@@ -2644,11 +2644,11 @@
     .line 364
     .line 365
     .line 366
-    iget v0, v6, Lqac;->q:I
+    iget v0, v6, Lpye;->q:I
 
     .line 367
     .line 368
-    iget v2, v6, Lqac;->r:I
+    iget v2, v6, Lpye;->r:I
 
     .line 369
     .line 370
@@ -2657,11 +2657,11 @@
     .line 371
     .line 372
     .line 373
-    iget v0, v6, Lqac;->q:I
+    iget v0, v6, Lpye;->q:I
 
     .line 374
     .line 375
-    iget v2, v6, Lqac;->r:I
+    iget v2, v6, Lpye;->r:I
 
     .line 376
     .line 377
@@ -2677,7 +2677,7 @@
     move-result-object v0
 
     .line 383
-    iput-object v0, v6, Lqac;->G:Landroid/graphics/Bitmap;
+    iput-object v0, v6, Lpye;->G:Landroid/graphics/Bitmap;
 
     .line 384
     .line 385
@@ -2685,7 +2685,7 @@
 
     .line 386
     .line 387
-    iget-object v2, v6, Lqac;->G:Landroid/graphics/Bitmap;
+    iget-object v2, v6, Lpye;->G:Landroid/graphics/Bitmap;
 
     .line 388
     .line 389
@@ -2699,7 +2699,7 @@
     .line 393
     .line 394
     .line 395
-    invoke-direct/range {p0 .. p1}, Lorg/telegram/messenger/video/WebmEncoder$FrameDrawer;->setupMatrix(Lqac;)V
+    invoke-direct/range {p0 .. p1}, Lorg/telegram/messenger/video/WebmEncoder$FrameDrawer;->setupMatrix(Lpye;)V
 
     .line 396
     .line 397
@@ -2707,7 +2707,7 @@
     return-void
 .end method
 
-.method private setupMatrix(Lqac;)V
+.method private setupMatrix(Lpye;)V
     .locals 5
 
     .line 1
@@ -2720,11 +2720,11 @@
     .line 4
     .line 5
     .line 6
-    iput-object v0, p1, Lqac;->H:Landroid/graphics/Matrix;
+    iput-object v0, p1, Lpye;->H:Landroid/graphics/Matrix;
 
     .line 7
     .line 8
-    iget-object v1, p1, Lqac;->G:Landroid/graphics/Bitmap;
+    iget-object v1, p1, Lpye;->G:Landroid/graphics/Bitmap;
 
     .line 9
     .line 10
@@ -2732,7 +2732,7 @@
 
     .line 11
     .line 12
-    iget-object v2, p1, Lqac;->K:Lrm;
+    iget-object v2, p1, Lpye;->K:Lkn;
 
     .line 13
     .line 14
@@ -2740,7 +2740,7 @@
 
     .line 15
     .line 16
-    iget-object v1, v2, Lrm;->w:Lom;
+    iget-object v1, v2, Lkn;->w:Lhn;
 
     .line 17
     .line 18
@@ -2748,7 +2748,7 @@
 
     .line 19
     .line 20
-    iget-object v1, v1, Lom;->b:Landroid/graphics/Bitmap;
+    iget-object v1, v1, Lhn;->b:Landroid/graphics/Bitmap;
 
     .line 21
     .line 22
@@ -2805,7 +2805,7 @@
     .line 44
     .line 45
     :cond_2
-    iget-byte v0, p1, Lqac;->a:B
+    iget-byte v0, p1, Lpye;->a:B
 
     .line 46
     .line 47
@@ -2816,7 +2816,7 @@
 
     .line 49
     .line 50
-    iget-byte v0, p1, Lqac;->b:B
+    iget-byte v0, p1, Lpye;->b:B
 
     .line 51
     .line 52
@@ -2828,7 +2828,7 @@
 
     .line 55
     .line 56
-    iget-object v0, p1, Lqac;->H:Landroid/graphics/Matrix;
+    iget-object v0, p1, Lpye;->H:Landroid/graphics/Matrix;
 
     .line 57
     .line 58
@@ -2846,11 +2846,11 @@
     .line 64
     .line 65
     :cond_3
-    iget-object v0, p1, Lqac;->H:Landroid/graphics/Matrix;
+    iget-object v0, p1, Lpye;->H:Landroid/graphics/Matrix;
 
     .line 66
     .line 67
-    iget v1, p1, Lqac;->f:F
+    iget v1, p1, Lpye;->f:F
 
     .line 68
     .line 69
@@ -2864,7 +2864,7 @@
     mul-float/2addr v1, v2
 
     .line 73
-    iget v2, p1, Lqac;->g:F
+    iget v2, p1, Lpye;->g:F
 
     .line 74
     .line 75
@@ -2883,11 +2883,11 @@
     .line 80
     .line 81
     .line 82
-    iget-object v0, p1, Lqac;->H:Landroid/graphics/Matrix;
+    iget-object v0, p1, Lpye;->H:Landroid/graphics/Matrix;
 
     .line 83
     .line 84
-    iget v1, p1, Lqac;->c:F
+    iget v1, p1, Lpye;->c:F
 
     .line 85
     .line 86
@@ -2901,7 +2901,7 @@
     mul-float/2addr v1, v2
 
     .line 90
-    iget v2, p1, Lqac;->d:F
+    iget v2, p1, Lpye;->d:F
 
     .line 91
     .line 92
@@ -2920,11 +2920,11 @@
     .line 97
     .line 98
     .line 99
-    iget-object v0, p1, Lqac;->H:Landroid/graphics/Matrix;
+    iget-object v0, p1, Lpye;->H:Landroid/graphics/Matrix;
 
     .line 100
     .line 101
-    iget v1, p1, Lqac;->e:F
+    iget v1, p1, Lpye;->e:F
 
     .line 102
     .line 103
@@ -2957,11 +2957,11 @@
     double-to-float v1, v1
 
     .line 118
-    iget v2, p1, Lqac;->c:F
+    iget v2, p1, Lpye;->c:F
 
     .line 119
     .line 120
-    iget v3, p1, Lqac;->f:F
+    iget v3, p1, Lpye;->f:F
 
     .line 121
     .line 122
@@ -2985,11 +2985,11 @@
     mul-float/2addr v3, v2
 
     .line 130
-    iget v2, p1, Lqac;->d:F
+    iget v2, p1, Lpye;->d:F
 
     .line 131
     .line 132
-    iget p1, p1, Lqac;->g:F
+    iget p1, p1, Lpye;->g:F
 
     .line 133
     .line 134
@@ -3123,11 +3123,11 @@
     move-object v8, v1
 
     .line 49
-    check-cast v8, Lqac;
+    check-cast v8, Lpye;
 
     .line 50
     .line 51
-    iget v9, v8, Lqac;->l:I
+    iget v9, v8, Lpye;->l:I
 
     .line 52
     .line 53
@@ -3137,7 +3137,7 @@
     move-object v7, p1
 
     .line 55
-    invoke-direct/range {v6 .. v11}, Lorg/telegram/messenger/video/WebmEncoder$FrameDrawer;->drawEntity(Landroid/graphics/Canvas;Lqac;IJ)V
+    invoke-direct/range {v6 .. v11}, Lorg/telegram/messenger/video/WebmEncoder$FrameDrawer;->drawEntity(Landroid/graphics/Canvas;Lpye;IJ)V
 
     .line 56
     .line 57
@@ -3161,7 +3161,7 @@
     return-void
 .end method
 
-.method public setBreakStrategy(Lup3;)V
+.method public setBreakStrategy(Lhr3;)V
     .locals 0
 
     .line 1

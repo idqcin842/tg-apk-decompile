@@ -1,143 +1,102 @@
-.class public final synthetic Lkk0;
+.class public final Lkk0;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/util/Comparator;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public volatile a:Z
 
-.field public final synthetic b:Ljava/util/Comparator;
-
-
-# direct methods
-.method public synthetic constructor <init>(Ljava/util/Comparator;B)V
-    .locals 0
-
-    .line 1
-    iput-byte p2, p0, Lkk0;->a:B
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lkk0;->b:Ljava/util/Comparator;
-
-    .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
+.field public volatile b:Z
 
 
 # virtual methods
-.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
-    .locals 1
+.method public final a()Z
+    .locals 3
 
     .line 1
-    iget-byte v0, p0, Lkk0;->a:B
+    iget-boolean v0, p0, Lkk0;->a:Z
 
     .line 2
     .line 3
-    iget-object p0, p0, Lkk0;->b:Ljava/util/Comparator;
+    if-nez v0, :cond_1
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
+    monitor-enter p0
 
     .line 6
+    :try_start_0
+    iget-boolean v0, p0, Lkk0;->a:Z
+
     .line 7
     .line 8
-    check-cast p1, Lqv2;
+    if-nez v0, :cond_0
 
     .line 9
     .line 10
-    check-cast p2, Lqv2;
+    sget-object v0, Lh9a;->a:Landroid/content/SharedPreferences;
 
     .line 11
     .line 12
-    iget-object p1, p1, Lqv2;->a:Ljava/lang/String;
+    const-string v1, "round_video_composition"
 
     .line 13
     .line 14
-    iget-object p2, p2, Lqv2;->a:Ljava/lang/String;
+    invoke-interface {v0, v1}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
 
     .line 15
     .line 16
-    invoke-interface {p0, p1, p2}, Ljava/util/Comparator;->compare(Ljava/lang/Object;Ljava/lang/Object;)I
-
     .line 17
+    const-string v1, "round_video_composition"
+
     .line 18
     .line 19
-    move-result p0
+    const/4 v2, 0x1
 
     .line 20
-    return p0
+    invoke-interface {v0, v1, v2}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
 
     .line 21
-    :pswitch_0
-    check-cast p1, Lorg/telegram/tgnet/TLRPC$TL_help_country;
-
     .line 22
     .line 23
-    check-cast p2, Lorg/telegram/tgnet/TLRPC$TL_help_country;
+    move-result v0
 
     .line 24
+    iput-boolean v0, p0, Lkk0;->b:Z
+
     .line 25
-    iget-object p1, p1, Lorg/telegram/tgnet/TLRPC$TL_help_country;->default_name:Ljava/lang/String;
-
     .line 26
-    .line 27
-    iget-object p2, p2, Lorg/telegram/tgnet/TLRPC$TL_help_country;->default_name:Ljava/lang/String;
+    iput-boolean v2, p0, Lkk0;->a:Z
 
+    .line 27
     .line 28
+    :cond_0
+    monitor-exit p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
     .line 29
-    invoke-interface {p0, p1, p2}, Ljava/util/Comparator;->compare(Ljava/lang/Object;Ljava/lang/Object;)I
+    :cond_1
+    iget-boolean p0, p0, Lkk0;->b:Z
 
     .line 30
     .line 31
+    return p0
+
     .line 32
-    move-result p0
+    :goto_0
+    :try_start_1
+    monitor-exit p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     .line 33
-    return p0
+    throw v0
 
     .line 34
-    :pswitch_1
-    check-cast p1, Lorg/telegram/tgnet/TLRPC$TL_help_country;
+    :catchall_0
+    move-exception v0
 
     .line 35
-    .line 36
-    check-cast p2, Lorg/telegram/tgnet/TLRPC$TL_help_country;
-
-    .line 37
-    .line 38
-    iget-object p1, p1, Lorg/telegram/tgnet/TLRPC$TL_help_country;->default_name:Ljava/lang/String;
-
-    .line 39
-    .line 40
-    iget-object p2, p2, Lorg/telegram/tgnet/TLRPC$TL_help_country;->default_name:Ljava/lang/String;
-
-    .line 41
-    .line 42
-    invoke-interface {p0, p1, p2}, Ljava/util/Comparator;->compare(Ljava/lang/Object;Ljava/lang/Object;)I
-
-    .line 43
-    .line 44
-    .line 45
-    move-result p0
-
-    .line 46
-    return p0
-
-    .line 47
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    goto :goto_0
 .end method

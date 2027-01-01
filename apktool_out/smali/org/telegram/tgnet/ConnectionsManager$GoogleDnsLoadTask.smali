@@ -1,6 +1,6 @@
 .class Lorg/telegram/tgnet/ConnectionsManager$GoogleDnsLoadTask;
 .super Landroid/os/AsyncTask;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -152,7 +152,7 @@
     move-result-object v0
 
     .line 15
-    invoke-static {v0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 16
     .line 17
@@ -160,7 +160,7 @@
     const/4 v0, 0x0
 
     .line 19
-    invoke-static {v0}, Lorg/telegram/tgnet/ConnectionsManager;->G(Landroid/os/AsyncTask;)V
+    invoke-static {v0}, Lorg/telegram/tgnet/ConnectionsManager;->B(Landroid/os/AsyncTask;)V
 
     .line 20
     .line 21
@@ -177,7 +177,7 @@
 
     .line 27
     .line 28
-    invoke-static {v0}, Li5;->a(I)Li5;
+    invoke-static {v0}, Lh5;->a(I)Lh5;
 
     .line 29
     .line 30
@@ -185,11 +185,11 @@
     move-result-object p1
 
     .line 32
-    iget p1, p1, Li5;->a:I
+    iget p1, p1, Lh5;->a:I
 
     .line 33
     .line 34
-    invoke-static {p1}, Le7c;->h(I)Le7c;
+    invoke-static {p1}, Lsue;->h(I)Lsue;
 
     .line 35
     .line 36
@@ -197,7 +197,7 @@
     move-result-object p1
 
     .line 38
-    invoke-virtual {p1}, Le7c;->d()Ljava/lang/String;
+    invoke-virtual {p1}, Lsue;->d()Ljava/lang/String;
 
     .line 39
     .line 40
@@ -218,7 +218,7 @@
 
     .line 48
     :cond_0
-    sget-boolean p1, Lcy0;->a:Z
+    sget-boolean p1, Luy0;->a:Z
 
     .line 49
     .line 50
@@ -230,7 +230,7 @@
 
     .line 53
     .line 54
-    invoke-static {p1}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->b(Ljava/lang/String;)V
 
     .line 55
     .line 56
@@ -239,7 +239,7 @@
 
     .line 58
     .line 59
-    invoke-static {p1}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->b(Ljava/lang/String;)V
 
     .line 60
     .line 61
@@ -299,12 +299,12 @@
 
     .line 87
     .line 88
-    invoke-static {p0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 89
     .line 90
     .line 91
-    invoke-static {p1}, Lorg/telegram/tgnet/ConnectionsManager;->G(Landroid/os/AsyncTask;)V
+    invoke-static {p1}, Lorg/telegram/tgnet/ConnectionsManager;->B(Landroid/os/AsyncTask;)V
 
     .line 92
     .line 93
@@ -317,7 +317,7 @@
 .method public bridge synthetic doInBackground([Ljava/lang/Object;)Ljava/lang/Object;
     .locals 0
 
-    .line 333
+    .line 332
     check-cast p1, [Ljava/lang/Void;
 
     invoke-virtual {p0, p1}, Lorg/telegram/tgnet/ConnectionsManager$GoogleDnsLoadTask;->doInBackground([Ljava/lang/Void;)Lorg/telegram/tgnet/NativeByteBuffer;
@@ -363,7 +363,7 @@
 
     .line 14
     .line 15
-    invoke-static {v0}, Li5;->a(I)Li5;
+    invoke-static {v0}, Lh5;->a(I)Lh5;
 
     .line 16
     .line 17
@@ -371,11 +371,11 @@
     move-result-object v0
 
     .line 19
-    iget v0, v0, Li5;->a:I
+    iget v0, v0, Lh5;->a:I
 
     .line 20
     .line 21
-    invoke-static {v0}, Ld97;->s1(I)Ld97;
+    invoke-static {v0}, Lra7;->w1(I)Lra7;
 
     .line 22
     .line 23
@@ -383,7 +383,7 @@
     move-result-object v0
 
     .line 25
-    iget-object v0, v0, Ld97;->t3:Ljava/lang/String;
+    iget-object v0, v0, Lra7;->w3:Ljava/lang/String;
 
     .line 26
     .line 27
@@ -651,262 +651,261 @@
 
     .line 158
     :cond_2
-    new-instance p0, Lorg/json/JSONObject;
+    new-instance p0, Ljava/lang/String;
 
     .line 159
     .line 160
-    new-instance v2, Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/io/ByteArrayOutputStream;->toByteArray()[B
 
     .line 161
     .line 162
-    invoke-virtual {v0}, Ljava/io/ByteArrayOutputStream;->toByteArray()[B
-
     .line 163
+    move-result-object v2
+
     .line 164
+    invoke-direct {p0, v2}, Ljava/lang/String;-><init>([B)V
+
     .line 165
-    move-result-object v4
-
     .line 166
-    invoke-direct {v2, v4}, Ljava/lang/String;-><init>([B)V
-
     .line 167
+    invoke-static {p0}, Lijh;->c(Ljava/lang/String;)Lorg/json/JSONObject;
+
     .line 168
     .line 169
-    invoke-direct {p0, v2}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
-
     .line 170
-    .line 171
-    .line 172
-    const-string v2, "Answer"
-
-    .line 173
-    .line 174
-    invoke-virtual {p0, v2}, Lorg/json/JSONObject;->getJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
-
-    .line 175
-    .line 176
-    .line 177
     move-result-object p0
 
-    .line 178
+    .line 171
+    const-string v2, "Answer"
+
+    .line 172
+    .line 173
+    invoke-virtual {p0, v2}, Lorg/json/JSONObject;->getJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
+
+    .line 174
+    .line 175
+    .line 176
+    move-result-object p0
+
+    .line 177
     invoke-virtual {p0}, Lorg/json/JSONArray;->length()I
 
+    .line 178
     .line 179
     .line 180
-    .line 181
     move-result v2
 
-    .line 182
+    .line 181
     new-instance v4, Ljava/util/ArrayList;
 
+    .line 182
     .line 183
-    .line 184
     invoke-direct {v4, v2}, Ljava/util/ArrayList;-><init>(I)V
 
+    .line 184
     .line 185
     .line 186
-    .line 187
     move v5, v3
 
-    .line 188
+    .line 187
     :goto_3
     if-ge v5, v2, :cond_4
 
+    .line 188
     .line 189
-    .line 190
     invoke-virtual {p0, v5}, Lorg/json/JSONArray;->getJSONObject(I)Lorg/json/JSONObject;
 
+    .line 190
     .line 191
     .line 192
-    .line 193
     move-result-object v6
 
-    .line 194
+    .line 193
     const-string v7, "type"
 
+    .line 194
     .line 195
-    .line 196
     invoke-virtual {v6, v7}, Lorg/json/JSONObject;->getInt(Ljava/lang/String;)I
 
+    .line 196
     .line 197
     .line 198
-    .line 199
     move-result v7
 
-    .line 200
+    .line 199
     const/16 v8, 0x10
 
+    .line 200
     .line 201
-    .line 202
     if-ne v7, v8, :cond_3
 
+    .line 202
     .line 203
-    .line 204
     const-string v7, "data"
 
+    .line 204
     .line 205
-    .line 206
     invoke-virtual {v6, v7}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
 
+    .line 206
     .line 207
     .line 208
-    .line 209
     move-result-object v6
 
-    .line 210
+    .line 209
     invoke-virtual {v4, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
+    .line 210
     .line 211
     .line 212
-    .line 213
     :cond_3
     add-int/lit8 v5, v5, 0x1
 
+    .line 213
     .line 214
-    .line 215
     goto :goto_3
 
-    .line 216
+    .line 215
     :cond_4
     new-instance p0, Lorg/telegram/tgnet/a;
 
+    .line 216
     .line 217
-    .line 218
     invoke-direct {p0, v3}, Lorg/telegram/tgnet/a;-><init>(B)V
 
+    .line 218
     .line 219
     .line 220
-    .line 221
     invoke-static {v4, p0}, Ljava/util/Collections;->sort(Ljava/util/List;Ljava/util/Comparator;)V
 
+    .line 221
     .line 222
     .line 223
-    .line 224
     new-instance p0, Ljava/lang/StringBuilder;
 
+    .line 224
     .line 225
-    .line 226
     invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
 
+    .line 226
     .line 227
     .line 228
-    .line 229
     move v2, v3
 
-    .line 230
+    .line 229
     :goto_4
     invoke-virtual {v4}, Ljava/util/ArrayList;->size()I
 
+    .line 230
     .line 231
     .line 232
-    .line 233
     move-result v5
 
-    .line 234
+    .line 233
     if-ge v2, v5, :cond_5
 
+    .line 234
     .line 235
-    .line 236
     invoke-virtual {v4, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
+    .line 236
     .line 237
     .line 238
-    .line 239
     move-result-object v5
 
-    .line 240
+    .line 239
     check-cast v5, Ljava/lang/String;
 
+    .line 240
     .line 241
-    .line 242
     const-string v6, "\""
 
+    .line 242
     .line 243
-    .line 244
     const-string v7, ""
 
+    .line 244
     .line 245
-    .line 246
     invoke-virtual {v5, v6, v7}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
 
+    .line 246
     .line 247
     .line 248
-    .line 249
     move-result-object v5
 
-    .line 250
+    .line 249
     invoke-virtual {p0, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 250
     .line 251
     .line 252
-    .line 253
     add-int/lit8 v2, v2, 0x1
 
+    .line 253
     .line 254
-    .line 255
     goto :goto_4
 
-    .line 256
+    .line 255
     :cond_5
     invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
+    .line 256
     .line 257
     .line 258
-    .line 259
     move-result-object p0
 
-    .line 260
+    .line 259
     invoke-static {p0, v3}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
 
+    .line 260
     .line 261
     .line 262
-    .line 263
     move-result-object p0
 
-    .line 264
+    .line 263
     new-instance v2, Lorg/telegram/tgnet/NativeByteBuffer;
 
+    .line 264
     .line 265
-    .line 266
     array-length v3, p0
 
-    .line 267
+    .line 266
     invoke-direct {v2, v3}, Lorg/telegram/tgnet/NativeByteBuffer;-><init>(I)V
 
+    .line 267
     .line 268
     .line 269
-    .line 270
     invoke-virtual {v2, p0}, Lorg/telegram/tgnet/NativeByteBuffer;->writeBytes([B)V
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
+    .line 270
     .line 271
     .line 272
-    .line 273
     if-eqz v1, :cond_6
 
+    .line 273
     .line 274
-    .line 275
     :try_start_3
     invoke-virtual {v1}, Ljava/io/InputStream;->close()V
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
+    .line 275
     .line 276
     .line 277
-    .line 278
     goto :goto_5
 
-    .line 279
+    .line 278
     :catchall_0
     move-exception p0
 
-    .line 280
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    .line 279
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
+    .line 280
     .line 281
     .line 282
-    .line 283
     :cond_6
     :goto_5
     :try_start_4
@@ -914,141 +913,141 @@
     :try_end_4
     .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_0
 
+    .line 283
     .line 284
     .line 285
-    .line 286
     :catch_0
     return-object v2
 
-    .line 287
+    .line 286
     :catchall_1
     move-exception p0
 
-    .line 288
+    .line 287
     goto :goto_7
 
-    .line 289
+    .line 288
     :catchall_2
     move-exception p0
 
-    .line 290
+    .line 289
     move-object v0, p1
 
-    .line 291
+    .line 290
     goto :goto_7
 
-    .line 292
+    .line 291
     :goto_6
     move-object v0, p1
 
-    .line 293
+    .line 292
     move-object v1, v0
 
-    .line 294
+    .line 293
     goto :goto_7
 
-    .line 295
+    .line 294
     :catchall_3
     move-exception p0
 
-    .line 296
+    .line 295
     goto :goto_6
 
-    .line 297
+    .line 296
     :goto_7
     :try_start_5
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_5
 
+    .line 297
     .line 298
     .line 299
-    .line 300
     if-eqz v1, :cond_7
 
+    .line 300
     .line 301
-    .line 302
     :try_start_6
     invoke-virtual {v1}, Ljava/io/InputStream;->close()V
     :try_end_6
     .catchall {:try_start_6 .. :try_end_6} :catchall_4
 
+    .line 302
     .line 303
     .line 304
-    .line 305
     goto :goto_8
 
-    .line 306
+    .line 305
     :catchall_4
     move-exception p0
 
-    .line 307
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    .line 306
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
+    .line 307
     .line 308
     .line 309
-    .line 310
     :cond_7
     :goto_8
     if-eqz v0, :cond_8
 
+    .line 310
     .line 311
-    .line 312
     :try_start_7
     invoke-virtual {v0}, Ljava/io/ByteArrayOutputStream;->close()V
     :try_end_7
     .catch Ljava/lang/Exception; {:try_start_7 .. :try_end_7} :catch_1
 
+    .line 312
     .line 313
     .line 314
-    .line 315
     :catch_1
     :cond_8
     return-object p1
 
-    .line 316
+    .line 315
     :catchall_5
     move-exception p0
 
-    .line 317
+    .line 316
     if-eqz v1, :cond_9
 
+    .line 317
     .line 318
-    .line 319
     :try_start_8
     invoke-virtual {v1}, Ljava/io/InputStream;->close()V
     :try_end_8
     .catchall {:try_start_8 .. :try_end_8} :catchall_6
 
+    .line 319
     .line 320
     .line 321
-    .line 322
     goto :goto_9
 
-    .line 323
+    .line 322
     :catchall_6
     move-exception p1
 
-    .line 324
-    invoke-static {p1}, Lf84;->g(Ljava/lang/Throwable;)V
+    .line 323
+    invoke-static {p1}, Lu94;->g(Ljava/lang/Throwable;)V
 
+    .line 324
     .line 325
     .line 326
-    .line 327
     :cond_9
     :goto_9
     if-eqz v0, :cond_a
 
+    .line 327
     .line 328
-    .line 329
     :try_start_9
     invoke-virtual {v0}, Ljava/io/ByteArrayOutputStream;->close()V
     :try_end_9
     .catch Ljava/lang/Exception; {:try_start_9 .. :try_end_9} :catch_2
 
+    .line 329
     .line 330
     .line 331
-    .line 332
     :catch_2
     :cond_a
     throw p0
@@ -1069,7 +1068,7 @@
     .locals 3
 
     .line 1
-    sget-object v0, Lorg/telegram/messenger/Utilities;->d:Lhk3;
+    sget-object v0, Lorg/telegram/messenger/Utilities;->d:Lwl3;
 
     .line 2
     .line 3
@@ -1085,7 +1084,7 @@
     .line 7
     .line 8
     .line 9
-    invoke-virtual {v0, v1}, Lhk3;->b(Ljava/lang/Runnable;)V
+    invoke-virtual {v0, v1}, Lwl3;->b(Ljava/lang/Runnable;)V
 
     .line 10
     .line 11

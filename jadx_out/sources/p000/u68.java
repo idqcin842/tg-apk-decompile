@@ -1,268 +1,624 @@
 package p000;
 
-import android.view.View;
+import android.net.Uri;
+import java.io.ByteArrayOutputStream;
+import java.io.InputStream;
+import java.io.Serializable;
+import java.nio.ByteBuffer;
+import java.nio.ByteOrder;
 import java.util.ArrayList;
 import java.util.HashMap;
-import org.telegram.messenger.ImageReceiver;
-import org.telegram.tgnet.TLRPC;
+import java.util.List;
+import java.util.Locale;
+import org.telegram.messenger.AbstractApplicationC1159a;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class u68 extends sa8 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class u68 {
+
+    /* renamed from: j */
+    public static volatile u68 f74507j;
 
     /* renamed from: a */
-    public final /* synthetic */ a78 f72367a;
+    public final boolean f74508a;
 
-    public u68(a78 a78Var) {
-        this.f72367a = a78Var;
-    }
+    /* renamed from: b */
+    public final HashMap f74509b;
 
-    @Override // p000.sa8, p000.ya8
-    /* renamed from: D */
-    public final int mo7152D(int i, sac sacVar) {
-        int m436b0;
-        boolean z;
-        a78 a78Var = this.f72367a;
-        ArrayList arrayList = a78Var.f608f;
-        ArrayList arrayList2 = a78Var.f602c;
-        ak6 ak6Var = a78Var.f582K;
-        if (ak6Var != null) {
-            if (i >= 0 && i < ak6Var.f2231e.size()) {
-                kk6 kk6Var = (kk6) ak6Var.f2231e.get(i);
-                m436b0 = a78Var.m436b0(-1, kk6Var);
-                if (m436b0 == -1) {
-                    kk6Var.f13007s = sacVar;
-                    m436b0 = arrayList2.indexOf(Integer.valueOf(kk6Var.f37058C));
-                    z = true;
-                } else {
-                    kk6Var.f13007s = null;
-                    z = false;
+    /* renamed from: c */
+    public final HashMap f74510c;
+
+    /* renamed from: d */
+    public final HashMap f74511d;
+
+    /* renamed from: e */
+    public final Object f74512e;
+
+    /* renamed from: f */
+    public Object f74513f;
+
+    /* renamed from: g */
+    public Serializable f74514g;
+
+    /* renamed from: h */
+    public Serializable f74515h;
+
+    /* renamed from: i */
+    public Serializable f74516i;
+
+    public u68() {
+        InputStream inputStream;
+        ByteArrayOutputStream byteArrayOutputStream;
+        this.f74508a = false;
+        ByteArrayOutputStream byteArrayOutputStream2 = null;
+        try {
+            inputStream = AbstractApplicationC1159a.f52044b.getAssets().open("PhoneFormats.dat");
+            try {
+                try {
+                    byteArrayOutputStream = new ByteArrayOutputStream();
+                } catch (Exception e) {
+                    e = e;
+                }
+            } catch (Throwable th) {
+                th = th;
+            }
+            try {
+                byte[] bArr = new byte[1024];
+                while (true) {
+                    int read = inputStream.read(bArr, 0, 1024);
+                    if (read == -1) {
+                        break;
+                    } else {
+                        byteArrayOutputStream.write(bArr, 0, read);
+                    }
+                }
+                byte[] byteArray = byteArrayOutputStream.toByteArray();
+                this.f74512e = byteArray;
+                ByteBuffer wrap = ByteBuffer.wrap(byteArray);
+                this.f74513f = wrap;
+                wrap.order(ByteOrder.LITTLE_ENDIAN);
+                try {
+                    byteArrayOutputStream.close();
+                } catch (Exception e2) {
+                    u94.m28732g(e2);
+                }
+                try {
+                    inputStream.close();
+                } catch (Exception e3) {
+                    u94.m28732g(e3);
+                }
+                this.f74514g = Locale.getDefault().getCountry().toLowerCase();
+                this.f74509b = new HashMap(xm7.f86684d4);
+                this.f74510c = new HashMap(xm7.f86684d4);
+                this.f74511d = new HashMap(10);
+                this.f74516i = new HashMap(xm7.f86684d4);
+                int m28651l = m28651l(0);
+                int i = 4;
+                int i2 = (m28651l * 12) + 4;
+                for (int i3 = 0; i3 < m28651l; i3++) {
+                    String m28652m = m28652m(i);
+                    String m28652m2 = m28652m(i + 4);
+                    int m28651l2 = m28651l(i + 8) + i2;
+                    i += 12;
+                    if (m28652m2.equals((String) this.f74514g)) {
+                        this.f74515h = m28652m;
+                    }
+                    ((HashMap) this.f74516i).put(m28652m2, m28652m);
+                    this.f74509b.put(m28652m, Integer.valueOf(m28651l2));
+                    ArrayList arrayList = (ArrayList) this.f74510c.get(m28652m);
+                    if (arrayList == null) {
+                        arrayList = new ArrayList();
+                        this.f74510c.put(m28652m, arrayList);
+                    }
+                    arrayList.add(m28652m2);
+                }
+                String str = (String) this.f74515h;
+                if (str != null) {
+                    m28643a(str);
+                }
+                this.f74508a = true;
+            } catch (Exception e4) {
+                e = e4;
+                byteArrayOutputStream2 = byteArrayOutputStream;
+                e.printStackTrace();
+                if (byteArrayOutputStream2 != null) {
+                    try {
+                        byteArrayOutputStream2.close();
+                    } catch (Exception e5) {
+                        u94.m28732g(e5);
+                    }
+                }
+                if (inputStream != null) {
+                    try {
+                        inputStream.close();
+                    } catch (Exception e6) {
+                        u94.m28732g(e6);
+                    }
+                }
+            } catch (Throwable th2) {
+                th = th2;
+                byteArrayOutputStream2 = byteArrayOutputStream;
+                if (byteArrayOutputStream2 != null) {
+                    try {
+                        byteArrayOutputStream2.close();
+                    } catch (Exception e7) {
+                        u94.m28732g(e7);
+                    }
+                }
+                if (inputStream == null) {
+                    throw th;
+                }
+                try {
+                    inputStream.close();
+                    throw th;
+                } catch (Exception e8) {
+                    u94.m28732g(e8);
+                    throw th;
                 }
             }
-            return -1;
-        }
-        if (i >= 0 && i < arrayList.size()) {
-            ok6 ok6Var = (ok6) arrayList.get(i);
-            m436b0 = a78Var.m436b0(-1, ok6Var);
-            if (m436b0 == -1) {
-                ok6Var.f13007s = sacVar;
-                m436b0 = arrayList2.indexOf(ok6Var.f49309B);
-                z = true;
-            } else {
-                ok6Var.f13007s = null;
-                z = false;
-            }
-        }
-        return -1;
-        int childCount = a78Var.f583L.getChildCount();
-        int i2 = 0;
-        while (true) {
-            if (i2 >= childCount) {
-                break;
-            }
-            View childAt = a78Var.f583L.getChildAt(i2);
-            if (((Integer) childAt.getTag()).intValue() == i) {
-                ((u58) childAt).m26358c(a78Var.f606e ? m436b0 : -1, z, false);
-            } else {
-                i2++;
-            }
-        }
-        a78Var.m448n0(z ? 1 : 2);
-        a78Var.f627t0.mo4714h();
-        return m436b0;
-    }
-
-    @Override // p000.sa8, p000.ya8
-    /* renamed from: F */
-    public final void mo5768F() {
-        a78 a78Var = this.f72367a;
-        int childCount = a78Var.f583L.getChildCount();
-        for (int i = 0; i < childCount; i++) {
-            View childAt = a78Var.f583L.getChildAt(i);
-            if (childAt instanceof u58) {
-                ((u58) childAt).m26363h(true);
-            }
+        } catch (Exception e9) {
+            e = e9;
+            inputStream = null;
+        } catch (Throwable th3) {
+            th = th3;
+            inputStream = null;
         }
     }
 
-    @Override // p000.sa8, p000.ya8
-    /* renamed from: G */
-    public final int mo7153G() {
-        return this.f72367a.f600b.size();
-    }
-
-    @Override // p000.sa8, p000.ya8
-    /* renamed from: L */
-    public final void mo8787L(int i, sac sacVar, boolean z, int i2, int i3, boolean z2) {
-        a78 a78Var = this.f72367a;
-        ArrayList arrayList = a78Var.f608f;
-        ak6 ak6Var = a78Var.f582K;
-        if (a78Var.f600b.isEmpty()) {
-            if (ak6Var != null) {
-                if (i < 0 || i >= ak6Var.f2231e.size()) {
-                    return;
-                }
-                kk6 kk6Var = (kk6) ak6Var.f2231e.get(i);
-                kk6Var.f13007s = sacVar;
-                a78Var.m436b0(-1, kk6Var);
-            } else {
-                if (i < 0 || i >= arrayList.size()) {
-                    return;
-                }
-                ok6 ok6Var = (ok6) arrayList.get(i);
-                ok6Var.f13007s = sacVar;
-                a78Var.m436b0(-1, ok6Var);
+    /* renamed from: g */
+    public static u68 m28640g() {
+        u68 u68Var;
+        u68 u68Var2 = f74507j;
+        if (u68Var2 != null) {
+            return u68Var2;
+        }
+        synchronized (u68.class) {
+            u68Var = f74507j;
+            if (u68Var == null) {
+                u68Var = new u68();
+                f74507j = u68Var;
             }
         }
-        a78Var.m444j0(i2, z);
+        return u68Var;
     }
 
-    @Override // p000.sa8, p000.ya8
-    /* renamed from: M */
-    public final za8 mo5769M(w07 w07Var, TLRPC.FileLocation fileLocation, int i, boolean z, boolean z2) {
-        a78 a78Var = this.f72367a;
-        u58 m438d0 = a78Var.m438d0(i);
-        if (m438d0 == null) {
+    /* renamed from: i */
+    public static String m28641i(String str, boolean z) {
+        if (str == null) {
             return null;
         }
-        qb0 imageView = m438d0.getImageView();
-        int[] iArr = new int[2];
-        imageView.getLocationInWindow(iArr);
-        za8 za8Var = new za8();
-        za8Var.f89717b = iArr[0];
-        za8Var.f89718c = iArr[1];
-        za8Var.f89719d = a78Var.f583L;
-        ImageReceiver imageReceiver = imageView.getImageReceiver();
-        za8Var.f89716a = imageReceiver;
-        za8Var.f89720e = imageReceiver.m17994p();
-        za8Var.f89726k = m438d0.getScale();
-        m438d0.m26363h(false);
-        return za8Var;
+        StringBuilder sb = new StringBuilder(str);
+        String str2 = z ? "0123456789+" : "0123456789";
+        for (int length = sb.length() - 1; length >= 0; length--) {
+            if (!str2.contains(sb.substring(length, length + 1))) {
+                sb.deleteCharAt(length);
+            }
+        }
+        return sb.toString();
     }
 
-    @Override // p000.sa8, p000.ya8
-    /* renamed from: R */
-    public final int mo7154R(Object obj) {
-        a78 a78Var = this.f72367a;
-        ArrayList arrayList = a78Var.f602c;
-        HashMap hashMap = a78Var.f600b;
-        Object valueOf = obj instanceof kk6 ? Integer.valueOf(((kk6) obj).f37058C) : obj instanceof ok6 ? ((ok6) obj).f49309B : null;
-        if (valueOf == null || !hashMap.containsKey(valueOf)) {
-            return -1;
+    /* renamed from: j */
+    public static void m28642j(String str, String str2, HashMap hashMap) {
+        if (!hashMap.containsKey(str) || str2.equals(hashMap.get(str))) {
+            hashMap.put(str, str2);
+            return;
         }
-        hashMap.remove(valueOf);
-        int indexOf = arrayList.indexOf(valueOf);
-        if (indexOf >= 0) {
-            arrayList.remove(indexOf);
-        }
-        if (a78Var.f606e) {
-            a78Var.m447m0();
-        }
-        return indexOf;
+        throw dy7.m5570b("The group ID " + str + " is associated with more than one pathway from variants", null);
     }
 
-    @Override // p000.sa8, p000.ya8
-    /* renamed from: X */
-    public final void mo7156X(int i) {
-        a78 a78Var = this.f72367a;
-        ak6 ak6Var = a78Var.f582K;
-        u58 m438d0 = a78Var.m438d0(i);
-        if (m438d0 != null) {
-            if (ak6Var == null) {
-                m438d0.m26361f((ok6) a78Var.f608f.get(i));
-                return;
+    /* renamed from: a */
+    public final i71 m28643a(String str) {
+        Integer num;
+        u68 u68Var = this;
+        HashMap hashMap = u68Var.f74511d;
+        i71 i71Var = (i71) hashMap.get(str);
+        if (i71Var != null || (num = (Integer) u68Var.f74509b.get(str)) == null) {
+            return i71Var;
+        }
+        byte[] bArr = (byte[]) u68Var.f74512e;
+        int intValue = num.intValue();
+        i71 i71Var2 = new i71();
+        i71Var2.f29424a = new ArrayList();
+        i71Var2.f29425b = "";
+        i71Var2.f29426c = new ArrayList();
+        i71Var2.f29427d = new ArrayList();
+        i71Var2.f29428e = new ArrayList();
+        i71Var2.f29425b = str;
+        i71Var2.f29424a = (ArrayList) u68Var.f74510c.get(str);
+        hashMap.put(str, i71Var2);
+        short m28650k = u68Var.m28650k(intValue);
+        short m28650k2 = u68Var.m28650k(intValue + 4);
+        short m28650k3 = u68Var.m28650k(intValue + 8);
+        int i = intValue + 12;
+        ArrayList arrayList = new ArrayList(5);
+        while (true) {
+            String m28652m = u68Var.m28652m(i);
+            if (m28652m.length() == 0) {
+                break;
             }
-            qb0 imageView = m438d0.getImageView();
-            imageView.m22588r();
-            kk6 kk6Var = (kk6) ak6Var.f2231e.get(i);
-            String str = kk6Var.f12991c;
-            int i2 = kk6Var.f37058C;
-            if (str != null) {
-                imageView.m22586p(str, null, gkb.f23460R4);
-                return;
+            arrayList.add(m28652m);
+            i += m28652m.length() + 1;
+        }
+        i71Var2.f29426c = arrayList;
+        int i2 = i + 1;
+        ArrayList arrayList2 = new ArrayList(5);
+        while (true) {
+            String m28652m2 = u68Var.m28652m(i2);
+            if (m28652m2.length() == 0) {
+                break;
             }
-            if (kk6Var.f37064I == null) {
-                imageView.setImageDrawable(gkb.f23460R4);
-                return;
+            arrayList2.add(m28652m2);
+            i2 += m28652m2.length() + 1;
+        }
+        i71Var2.f29427d = arrayList2;
+        ArrayList arrayList3 = new ArrayList(m28650k3);
+        int i3 = intValue + m28650k;
+        int i4 = i3;
+        int i5 = 0;
+        while (i5 < m28650k3) {
+            zp9 zp9Var = new zp9();
+            zp9Var.f94040b = new ArrayList();
+            zp9Var.f94039a = u68Var.m28650k(i4);
+            short m28650k4 = u68Var.m28650k(i4 + 2);
+            i4 += 4;
+            ArrayList arrayList4 = new ArrayList(m28650k4);
+            int i6 = 0;
+            while (i6 < m28650k4) {
+                v68 v68Var = new v68();
+                v68Var.f77728a = u68Var.m28651l(i4);
+                v68Var.f77729b = u68Var.m28651l(i4 + 4);
+                byte b = bArr[i4 + 8];
+                v68Var.f77730c = bArr[i4 + 9];
+                byte b2 = bArr[i4 + 10];
+                byte b3 = bArr[i4 + 11];
+                v68Var.f77731d = bArr[i4 + 12];
+                byte b4 = bArr[i4 + 13];
+                short m28650k5 = u68Var.m28650k(i4 + 14);
+                i4 += 16;
+                String m28652m3 = u68Var.m28652m(i3 + m28650k2 + m28650k5);
+                v68Var.f77732e = m28652m3;
+                int indexOf = m28652m3.indexOf("[[");
+                if (indexOf != -1) {
+                    v68Var.f77732e = v68Var.f77732e.substring(0, indexOf).concat(v68Var.f77732e.substring(v68Var.f77732e.indexOf("]]") + 2));
+                }
+                arrayList4.add(v68Var);
+                i6++;
+                u68Var = this;
             }
-            imageView.m22589s(kk6Var.f37065J, kk6Var.f37066K, true);
-            if (!kk6Var.f12990b || kk6Var.mo5757d()) {
-                StringBuilder m26552l = ug9.m26552l(i2, "thumb://", ":");
-                m26552l.append(kk6Var.f37064I);
-                imageView.m22586p(m26552l.toString(), null, gkb.f23460R4);
+            zp9Var.f94040b = arrayList4;
+            arrayList3.add(zp9Var);
+            i5++;
+            u68Var = this;
+        }
+        i71Var2.f29428e = arrayList3;
+        return i71Var2;
+    }
+
+    /* renamed from: b */
+    public final kn5 m28644b(List list, HashMap hashMap) {
+        boolean z;
+        u68 u68Var;
+        ArrayList arrayList = new ArrayList();
+        HashMap hashMap2 = new HashMap();
+        HashMap hashMap3 = new HashMap();
+        int i = 0;
+        while (true) {
+            int size = list.size();
+            z = this.f74508a;
+            String str = null;
+            if (i >= size) {
+                break;
+            }
+            dg5 dg5Var = (dg5) list.get(i);
+            Uri uri = dg5Var.f12048a;
+            lg5 lg5Var = new lg5(dg5Var.f12049b, dg5Var.f12052e, dg5Var.f12051d);
+            if (z && (str = (String) hashMap.get(dg5Var.f12050c)) == null) {
+                u68Var = this;
             } else {
-                StringBuilder m26552l2 = ug9.m26552l(i2, "vthumb://", ":");
-                m26552l2.append(kk6Var.f37064I);
-                imageView.m22586p(m26552l2.toString(), null, gkb.f23460R4);
+                Uri uri2 = dg5Var.f12048a;
+                u68Var = this;
+                u68Var.m28649h(uri2, str, i, arrayList, lg5Var, hashMap2, hashMap3);
+            }
+            i++;
+            this = u68Var;
+        }
+        u68 u68Var2 = this;
+        if (z) {
+            mg5 mg5Var = (mg5) ((kn5) u68Var2.f74513f).get(0);
+            mg5Var.getClass();
+            wn5 m16626a = mg5Var.m16626a();
+            for (int i2 = 0; i2 < arrayList.size(); i2++) {
+                if (!((mg5) arrayList.get(i2)).m16626a().equals(m16626a)) {
+                    throw dy7.m5570b("The set of available pathway IDs of a rendition redundant group is inconsistent with variant redundant groups", null);
+                }
             }
         }
+        return kn5.m14649q(arrayList);
     }
 
-    @Override // p000.sa8, p000.ya8
-    /* renamed from: b0 */
-    public final void mo13564b0(int i) {
-        a78 a78Var = this.f72367a;
-        int childCount = a78Var.f583L.getChildCount();
-        for (int i2 = 0; i2 < childCount; i2++) {
-            View childAt = a78Var.f583L.getChildAt(i2);
-            if (childAt.getTag() != null) {
-                u58 u58Var = (u58) childAt;
-                int intValue = ((Integer) childAt.getTag()).intValue();
-                ak6 ak6Var = a78Var.f582K;
-                if (ak6Var == null ? !(intValue < 0 || intValue >= a78Var.f608f.size()) : !(intValue < 0 || intValue >= ak6Var.f2231e.size())) {
-                    if (intValue == i) {
-                        u58Var.m26363h(true);
-                        return;
+    /* renamed from: c */
+    public final kn5 m28645c(int i) {
+        fg5 fg5Var = (fg5) this.f74512e;
+        m28646d();
+        if (i == 1) {
+            kn5 kn5Var = (kn5) this.f74514g;
+            if (kn5Var != null) {
+                return kn5Var;
+            }
+            kn5 m28644b = m28644b(fg5Var.f18282f, this.f74509b);
+            this.f74514g = m28644b;
+            return m28644b;
+        }
+        if (i == 2) {
+            kn5 kn5Var2 = (kn5) this.f74515h;
+            if (kn5Var2 != null) {
+                return kn5Var2;
+            }
+            kn5 m28644b2 = m28644b(fg5Var.f18283g, this.f74510c);
+            this.f74515h = m28644b2;
+            return m28644b2;
+        }
+        if (i != 3) {
+            kp5.m14729j("Invalid type for creating rendition redundant group list");
+            return null;
+        }
+        kn5 kn5Var3 = (kn5) this.f74516i;
+        if (kn5Var3 != null) {
+            return kn5Var3;
+        }
+        kn5 m28644b3 = m28644b(fg5Var.f18284h, this.f74511d);
+        this.f74516i = m28644b3;
+        return m28644b3;
+    }
+
+    /* renamed from: d */
+    public final void m28646d() {
+        boolean z;
+        fg5 fg5Var = (fg5) this.f74512e;
+        if (((kn5) this.f74513f) == null) {
+            ArrayList arrayList = new ArrayList();
+            HashMap hashMap = new HashMap();
+            HashMap hashMap2 = new HashMap();
+            int i = 0;
+            while (true) {
+                int size = fg5Var.f18281e.size();
+                z = this.f74508a;
+                if (i >= size) {
+                    break;
+                }
+                eg5 eg5Var = (eg5) fg5Var.f18281e.get(i);
+                u68 u68Var = this;
+                String m28649h = u68Var.m28649h(eg5Var.f15396a, eg5Var.f15402g, i, arrayList, new lg5(eg5Var.f15397b, eg5Var.f15403h, null), hashMap, hashMap2);
+                if (z) {
+                    String str = eg5Var.f15398c;
+                    if (str != null) {
+                        m28642j(str, m28649h, u68Var.f74509b);
+                    }
+                    String str2 = eg5Var.f15399d;
+                    if (str2 != null) {
+                        m28642j(str2, m28649h, u68Var.f74510c);
+                    }
+                    String str3 = eg5Var.f15400e;
+                    if (str3 != null) {
+                        m28642j(str3, m28649h, u68Var.f74511d);
+                    }
+                }
+                i++;
+                this = u68Var;
+            }
+            u68 u68Var2 = this;
+            kn5 m14649q = kn5.m14649q(arrayList);
+            u68Var2.f74513f = m14649q;
+            if (z) {
+                mg5 mg5Var = (mg5) m14649q.get(0);
+                mg5Var.getClass();
+                wn5 m16626a = mg5Var.m16626a();
+                for (int i2 = 1; i2 < ((kn5) u68Var2.f74513f).size(); i2++) {
+                    if (!((mg5) ((kn5) u68Var2.f74513f).get(i2)).m16626a().equals(m16626a)) {
+                        throw dy7.m5570b("The set of available pathway IDs is inconsistent among variant redundant groups", null);
                     }
                 }
             }
         }
     }
 
-    @Override // p000.sa8, p000.ya8
-    /* renamed from: d */
-    public final ArrayList mo7157d() {
-        return this.f72367a.f602c;
-    }
-
-    @Override // p000.sa8, p000.ya8
-    /* renamed from: k */
-    public final yj5 mo8792k(int i) {
-        u58 m438d0 = this.f72367a.m438d0(i);
-        if (m438d0 != null) {
-            return m438d0.getImageView().getImageReceiver().m17994p();
+    /* renamed from: e */
+    public final i71 m28647e(String str) {
+        i71 i71Var = null;
+        int i = 0;
+        while (i < 3 && i < str.length()) {
+            i++;
+            i71Var = m28643a(str.substring(0, i));
+            if (i71Var != null) {
+                break;
+            }
         }
-        return null;
+        return i71Var;
     }
 
-    @Override // p000.sa8, p000.ya8
-    /* renamed from: t */
-    public final boolean mo7158t() {
-        a78 a78Var = this.f72367a;
-        a78Var.f627t0.mo4712G(0, true, true);
-        a78Var.finishFragment();
-        return true;
+    /* renamed from: f */
+    public final String m28648f(String str) {
+        String str2;
+        if (this.f74508a) {
+            try {
+                StringBuilder sb = new StringBuilder(str);
+                for (int length = sb.length() - 1; length >= 0; length--) {
+                    if (!"0123456789+*#".contains(sb.substring(length, length + 1))) {
+                        sb.deleteCharAt(length);
+                    }
+                }
+                String sb2 = sb.toString();
+                if (sb2.startsWith("+")) {
+                    String substring = sb2.substring(1);
+                    i71 m28647e = m28647e(substring);
+                    if (m28647e != null) {
+                        return "+" + m28647e.m11510a(substring);
+                    }
+                } else {
+                    i71 m28643a = m28643a((String) this.f74515h);
+                    if (m28643a != null) {
+                        ArrayList arrayList = m28643a.f29427d;
+                        int size = arrayList.size();
+                        int i = 0;
+                        while (true) {
+                            if (i >= size) {
+                                str2 = null;
+                                break;
+                            }
+                            Object obj = arrayList.get(i);
+                            i++;
+                            str2 = (String) obj;
+                            if (sb2.startsWith(str2)) {
+                                break;
+                            }
+                        }
+                        if (str2 == null) {
+                            return m28643a.m11510a(sb2);
+                        }
+                        String substring2 = sb2.substring(str2.length());
+                        i71 m28647e2 = m28647e(substring2);
+                        if (m28647e2 != null) {
+                            substring2 = m28647e2.m11510a(substring2);
+                        }
+                        if (substring2.length() == 0) {
+                            return str2;
+                        }
+                        return str2 + " " + substring2;
+                    }
+                }
+            } catch (Exception e) {
+                u94.m28732g(e);
+                return str;
+            }
+        }
+        return str;
     }
 
-    @Override // p000.sa8, p000.ya8
-    /* renamed from: u */
-    public final HashMap mo7159u() {
-        return this.f72367a.f600b;
+    /* renamed from: h */
+    public final String m28649h(Uri uri, String str, int i, ArrayList arrayList, lg5 lg5Var, HashMap hashMap, HashMap hashMap2) {
+        int i2;
+        String str2;
+        Integer num = (Integer) hashMap.get(lg5Var);
+        int i3 = 1;
+        if (num == null) {
+            if (str == null) {
+                hashMap2.put(lg5Var, 1);
+                str = ".";
+            } else {
+                hashMap2.put(lg5Var, 0);
+            }
+            mg5 mg5Var = new mg5(lg5Var, str, uri, i);
+            hashMap.put(lg5Var, Integer.valueOf(arrayList.size()));
+            arrayList.add(mg5Var);
+            return str;
+        }
+        if (str == null) {
+            Integer num2 = (Integer) hashMap2.get(lg5Var);
+            num2.getClass();
+            int intValue = num2.intValue();
+            if (this.f74508a && intValue >= 1) {
+                throw dy7.m5570b("At most one playlist URL within an HlsRedundantGroup can have an undefined pathway when Content Steering is enabled", null);
+            }
+            int i4 = intValue + 1;
+            if (i4 <= 1) {
+                fhh.m7043c(i4, "invalid count: %s", i4 >= 0);
+                str2 = i4 == 0 ? "" : ".";
+            } else {
+                long j = i4;
+                int i5 = (int) j;
+                if (i5 != j) {
+                    throw new ArrayIndexOutOfBoundsException(fk6.m7174n(j, "Required array size too large: "));
+                }
+                char[] cArr = new char[i5];
+                ".".getChars(0, 1, cArr, 0);
+                while (true) {
+                    i2 = i5 - i3;
+                    if (i3 >= i2) {
+                        break;
+                    }
+                    System.arraycopy(cArr, 0, cArr, i3, i3);
+                    i3 <<= 1;
+                }
+                System.arraycopy(cArr, 0, cArr, i3, i2);
+                str2 = new String(cArr);
+            }
+            hashMap2.put(lg5Var, Integer.valueOf(i4));
+            str = str2;
+        }
+        mg5 mg5Var2 = (mg5) arrayList.get(num.intValue());
+        Uri uri2 = (Uri) mg5Var2.f43808b.get(str);
+        if (uri2 == null || uri.equals(uri2)) {
+            mg5Var2.f43808b.put(str, uri);
+            if (i != -1) {
+                mg5Var2.f43809c.add(Integer.valueOf(i));
+            }
+            return str;
+        }
+        throw dy7.m5570b("Different playlist URLs are found for pathway ID " + str + " within the HlsRedundantGroup", null);
     }
 
-    @Override // p000.sa8, p000.ya8
-    /* renamed from: w */
-    public final boolean mo7160w(int i) {
-        a78 a78Var = this.f72367a;
-        ArrayList arrayList = a78Var.f608f;
-        HashMap hashMap = a78Var.f600b;
-        ak6 ak6Var = a78Var.f582K;
-        return ak6Var != null ? i >= 0 && i < ak6Var.f2231e.size() && hashMap.containsKey(Integer.valueOf(((kk6) ak6Var.f2231e.get(i)).f37058C)) : i >= 0 && i < arrayList.size() && hashMap.containsKey(((ok6) arrayList.get(i)).f49309B);
+    /* renamed from: k */
+    public final short m28650k(int i) {
+        if (i + 2 > ((byte[]) this.f74512e).length) {
+            return (short) 0;
+        }
+        ((ByteBuffer) this.f74513f).position(i);
+        return ((ByteBuffer) this.f74513f).getShort();
     }
 
-    @Override // p000.sa8, p000.ya8
-    /* renamed from: y */
-    public final boolean mo11785y() {
-        return this.f72367a.f577F;
+    /* renamed from: l */
+    public final int m28651l(int i) {
+        if (i + 4 > ((byte[]) this.f74512e).length) {
+            return 0;
+        }
+        ((ByteBuffer) this.f74513f).position(i);
+        return ((ByteBuffer) this.f74513f).getInt();
+    }
+
+    /* JADX WARN: Code restructure failed: missing block: B:10:0x000f, code lost:
+    
+        if (r5 != r1) goto L10;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:11:0x0011, code lost:
+    
+        return "";
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:14:0x0017, code lost:
+    
+        return new java.lang.String(r2, r5, r1);
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:9:0x000e, code lost:
+    
+        r1 = r1 - r5;
+     */
+    /* renamed from: m */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final String m28652m(int i) {
+        int i2 = i;
+        while (true) {
+            try {
+                byte[] bArr = (byte[]) this.f74512e;
+                if (i2 >= bArr.length) {
+                    return "";
+                }
+                if (bArr[i2] == 0) {
+                    break;
+                }
+                i2++;
+            } catch (Exception e) {
+                e.printStackTrace();
+                return "";
+            }
+        }
+    }
+
+    public u68(fg5 fg5Var) {
+        this.f74512e = fg5Var;
+        this.f74508a = fg5Var.f18290n != null;
+        this.f74509b = new HashMap();
+        this.f74510c = new HashMap();
+        this.f74511d = new HashMap();
     }
 }

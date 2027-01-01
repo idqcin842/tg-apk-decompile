@@ -1,0 +1,141 @@
+.class public final synthetic Lep0;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic a:B
+
+.field public final synthetic b:Lip0;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lip0;B)V
+    .locals 0
+
+    .line 1
+    iput-byte p2, p0, Lep0;->a:B
+
+    .line 2
+    .line 3
+    iput-object p1, p0, Lep0;->b:Lip0;
+
+    .line 4
+    .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 17
+
+    .line 1
+    move-object/from16 v0, p0
+
+    .line 2
+    .line 3
+    iget-byte v1, v0, Lep0;->a:B
+
+    .line 4
+    .line 5
+    iget-object v0, v0, Lep0;->b:Lip0;
+
+    .line 6
+    .line 7
+    packed-switch v1, :pswitch_data_0
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-virtual {v0}, Lorg/telegram/ui/ActionBar/e;->getSendMessagesHelper()Lh6a;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object v1
+
+    .line 14
+    iget-wide v3, v0, Lip0;->a:J
+
+    .line 15
+    .line 16
+    const/4 v15, 0x0
+
+    .line 17
+    const/16 v16, 0x0
+
+    .line 18
+    .line 19
+    const-string v2, "/start"
+
+    .line 20
+    .line 21
+    const/4 v5, 0x0
+
+    .line 22
+    const/4 v6, 0x0
+
+    .line 23
+    const/4 v7, 0x0
+
+    .line 24
+    const/4 v8, 0x0
+
+    .line 25
+    const/4 v9, 0x0
+
+    .line 26
+    const/4 v10, 0x0
+
+    .line 27
+    const/4 v11, 0x0
+
+    .line 28
+    const/4 v12, 0x1
+
+    .line 29
+    const/4 v13, 0x0
+
+    .line 30
+    const/4 v14, 0x0
+
+    .line 31
+    invoke-static/range {v2 .. v16}, Lf6a;->c(Ljava/lang/String;JLh27;Lh27;Lbrc;ZLjava/util/ArrayList;Lorg/telegram/tgnet/TLRPC$ReplyMarkup;Ljava/util/HashMap;ZIILd27;Z)Lf6a;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object v0
+
+    .line 35
+    invoke-virtual {v1, v0}, Lh6a;->q0(Lf6a;)V
+
+    .line 36
+    .line 37
+    .line 38
+    return-void
+
+    .line 39
+    :pswitch_0
+    invoke-virtual {v0}, Lip0;->t0()V
+
+    .line 40
+    .line 41
+    .line 42
+    return-void
+
+    .line 43
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method

@@ -1,21 +1,14 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class mne {
+import android.view.View;
+import org.telegram.p006ui.ActionBar.ActionBarPopupWindow$ActionBarPopupWindowLayout;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f42924a;
-
-    /* renamed from: b */
-    public final /* synthetic */ Object f42925b;
-
-    public /* synthetic */ mne(Object obj, byte b) {
-        this.f42924a = b;
-        this.f42925b = obj;
-    }
-
-    /* renamed from: a */
-    private final void m15794a(int i) {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class mne extends ActionBarPopupWindow$ActionBarPopupWindowLayout {
+    @Override // org.telegram.p006ui.ActionBar.ActionBarPopupWindow$ActionBarPopupWindowLayout, android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(Math.min((int) (AbstractC0361gm.f23080q.y * 0.33f), View.MeasureSpec.getSize(i2)), TLObject.FLAG_30));
     }
 }

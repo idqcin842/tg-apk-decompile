@@ -1,205 +1,266 @@
-.class public final synthetic Ldca;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lflb;
+.class public final Ldca;
+.super Lsre;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# instance fields
-.field public final synthetic a:Lnfa;
-
-.field public final synthetic b:I
+# static fields
+.field public static final synthetic b:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lnfa;I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Ldca;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Ldca;->a:Lnfa;
+    invoke-direct {v0}, Lsre;-><init>()V
 
+    .line 4
     .line 5
     .line 6
-    iput p2, p0, Ldca;->b:I
+    invoke-static {v0}, Lsre;->h(Lsre;)V
 
     .line 7
     .line 8
+    .line 9
     return-void
+.end method
+
+.method public static i(Lyl6;Luwe;)Ltre;
+    .locals 1
+
+    .line 1
+    const-class v0, Ldca;
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Ltre;->M(Ljava/lang/Class;)Ltre;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    iput-object p0, v0, Ltre;->H:Ljava/lang/Object;
+
+    .line 8
+    .line 9
+    iput-object p1, v0, Ltre;->I:Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    return-object v0
 .end method
 
 
 # virtual methods
-.method public final a(F)V
+.method public final b(Landroid/view/View;Ltre;ZLdte;Lite;)V
     .locals 0
 
     .line 1
-    return-void
-.end method
-
-.method public final b()V
-    .locals 7
-
-    .line 1
-    iget-object v0, p0, Ldca;->a:Lnfa;
+    check-cast p1, Leca;
 
     .line 2
     .line 3
-    iget-object v0, v0, Lnfa;->n0:[Liea;
+    iget-object p0, p2, Ltre;->H:Ljava/lang/Object;
 
     .line 4
     .line 5
-    iget p0, p0, Ldca;->b:I
+    instance-of p4, p0, Lh27;
 
     .line 6
     .line 7
-    aget-object v1, v0, p0
+    if-eqz p4, :cond_0
 
     .line 8
     .line 9
-    iget-object v1, v1, Liea;->h:Lrca;
+    check-cast p0, Lh27;
 
     .line 10
     .line 11
-    if-eqz v1, :cond_3
+    invoke-virtual {p1, p0, p3}, Leca;->f(Lh27;Z)V
 
     .line 12
     .line 13
-    invoke-virtual {v1}, Landroid/view/ViewGroup;->getChildCount()I
-
     .line 14
-    .line 15
-    .line 16
-    move-result v1
+    goto :goto_0
 
+    .line 15
+    :cond_0
+    instance-of p4, p0, Lyl6;
+
+    .line 16
     .line 17
-    const/4 v2, 0x0
+    if-eqz p4, :cond_1
 
     .line 18
-    move v3, v2
-
     .line 19
-    :goto_0
-    if-ge v3, v1, :cond_3
+    check-cast p0, Lyl6;
 
     .line 20
     .line 21
-    aget-object v4, v0, p0
+    invoke-virtual {p1, p0}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
 
     .line 22
     .line 23
-    iget-object v4, v4, Liea;->h:Lrca;
-
     .line 24
-    .line 25
-    invoke-virtual {v4, v3}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    iget-object p0, p0, Lyl6;->e:Lh27;
 
+    .line 25
     .line 26
+    invoke-virtual {p1, p0, p3}, Leca;->f(Lh27;Z)V
+
     .line 27
     .line 28
-    move-result-object v4
-
     .line 29
-    instance-of v5, v4, Lsfa;
+    :cond_1
+    :goto_0
+    iget-object p0, p2, Ltre;->I:Ljava/lang/Object;
 
     .line 30
     .line 31
-    if-eqz v5, :cond_0
+    instance-of p3, p0, Luwe;
 
     .line 32
     .line 33
-    check-cast v4, Lsfa;
+    if-eqz p3, :cond_2
 
     .line 34
     .line 35
-    move v5, v2
+    check-cast p0, Luwe;
 
     .line 36
-    :goto_1
-    const/4 v6, 0x6
-
     .line 37
-    if-ge v5, v6, :cond_2
+    invoke-virtual {p1, p0}, Leca;->setNeedPlayMessageListener(Luwe;)V
 
     .line 38
     .line 39
-    iget-object v6, v4, Lsfa;->a:[Lpfa;
-
     .line 40
-    .line 41
-    aget-object v6, v6, v5
+    :cond_2
+    iget-boolean p0, p2, Ltre;->e:Z
 
+    .line 41
     .line 42
+    const/4 p2, 0x0
+
     .line 43
-    iget-object v6, v6, Lpfa;->e:Lyd2;
+    invoke-virtual {p1, p0, p2}, Leca;->e(ZZ)V
 
     .line 44
     .line 45
-    invoke-virtual {v6}, Landroid/view/View;->invalidate()V
-
     .line 46
-    .line 47
-    .line 48
-    add-int/lit8 v5, v5, 0x1
-
-    .line 49
-    .line 50
-    goto :goto_1
-
-    .line 51
-    :cond_0
-    instance-of v5, v4, Lqs8;
-
-    .line 52
-    .line 53
-    if-eqz v5, :cond_1
-
-    .line 54
-    .line 55
-    check-cast v4, Lqs8;
-
-    .line 56
-    .line 57
-    invoke-virtual {v4, v2}, Lqs8;->y(I)V
-
-    .line 58
-    .line 59
-    .line 60
-    goto :goto_2
-
-    .line 61
-    :cond_1
-    instance-of v5, v4, Lb7c;
-
-    .line 62
-    .line 63
-    if-eqz v5, :cond_2
-
-    .line 64
-    .line 65
-    check-cast v4, Lb7c;
-
-    .line 66
-    .line 67
-    invoke-virtual {v4, v2}, Lb7c;->i(I)V
-
-    .line 68
-    .line 69
-    .line 70
-    :cond_2
-    :goto_2
-    add-int/lit8 v3, v3, 0x1
-
-    .line 71
-    .line 72
-    goto :goto_0
-
-    .line 73
-    :cond_3
     return-void
+.end method
+
+.method public final c(Ltre;Ltre;)Z
+    .locals 1
+
+    .line 1
+    iget p0, p1, Ltre;->d:I
+
+    .line 2
+    .line 3
+    iget v0, p2, Ltre;->d:I
+
+    .line 4
+    .line 5
+    if-ne p0, v0, :cond_0
+
+    .line 6
+    .line 7
+    iget-object p0, p1, Ltre;->H:Ljava/lang/Object;
+
+    .line 8
+    .line 9
+    iget-object p1, p2, Ltre;->H:Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    if-ne p0, p1, :cond_0
+
+    .line 12
+    .line 13
+    const/4 p0, 0x1
+
+    .line 14
+    return p0
+
+    .line 15
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 16
+    return p0
+.end method
+
+.method public final d(Landroid/content/Context;Lo59;ILs7e;)Landroid/view/View;
+    .locals 0
+
+    .line 1
+    new-instance p0, Leca;
+
+    .line 2
+    .line 3
+    const/4 p2, 0x0
+
+    .line 4
+    invoke-direct {p0, p2, p4, p1}, Leca;-><init>(ILs7e;Landroid/content/Context;)V
+
+    .line 5
+    .line 6
+    .line 7
+    const/4 p1, 0x1
+
+    .line 8
+    invoke-virtual {p0, p1}, Leca;->setCheckForButtonPress(Z)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public final e(Ltre;Ltre;)Z
+    .locals 1
+
+    .line 1
+    iget p0, p1, Ltre;->d:I
+
+    .line 2
+    .line 3
+    iget v0, p2, Ltre;->d:I
+
+    .line 4
+    .line 5
+    if-ne p0, v0, :cond_0
+
+    .line 6
+    .line 7
+    iget-object p0, p1, Ltre;->H:Ljava/lang/Object;
+
+    .line 8
+    .line 9
+    iget-object p1, p2, Ltre;->H:Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    if-ne p0, p1, :cond_0
+
+    .line 12
+    .line 13
+    const/4 p0, 0x1
+
+    .line 14
+    return p0
+
+    .line 15
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 16
+    return p0
 .end method

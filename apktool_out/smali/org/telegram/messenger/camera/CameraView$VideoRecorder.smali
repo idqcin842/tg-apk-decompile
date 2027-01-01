@@ -1,6 +1,6 @@
 .class Lorg/telegram/messenger/camera/CameraView$VideoRecorder;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -90,7 +90,7 @@
 
 .field private fileToWrite:Ljava/io/File;
 
-.field fileWriteQueue:Lik3;
+.field fileWriteQueue:Lxl3;
 
 .field private firstEncode:Z
 
@@ -515,7 +515,7 @@
 
     .line 28
     .line 29
-    sget-boolean v0, Lcy0;->a:Z
+    sget-boolean v0, Luy0;->a:Z
 
     .line 30
     .line 31
@@ -527,7 +527,7 @@
 
     .line 34
     .line 35
-    invoke-static {v0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 36
     .line 37
@@ -612,7 +612,7 @@
 
     .line 74
     .line 75
-    sget-boolean v0, Lcy0;->a:Z
+    sget-boolean v0, Luy0;->a:Z
 
     .line 76
     .line 77
@@ -637,7 +637,7 @@
 
     .line 87
     .line 88
-    invoke-static {v7, v8, v0}, Lbi8;->o(JLjava/lang/StringBuilder;)V
+    invoke-static {v7, v8, v0}, Ltj8;->p(JLjava/lang/StringBuilder;)V
 
     .line 89
     .line 90
@@ -678,7 +678,7 @@
 
     .line 107
     .line 108
-    sget-boolean v4, Lcy0;->a:Z
+    sget-boolean v4, Luy0;->a:Z
 
     .line 109
     .line 110
@@ -690,7 +690,7 @@
 
     .line 113
     .line 114
-    invoke-static {v0, v4, v9}, Lug9;->l(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v4, v9}, Llbb;->l(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 115
     .line 116
@@ -706,7 +706,7 @@
 
     .line 121
     .line 122
-    invoke-static {v8, v9, v4}, Lbi8;->o(JLjava/lang/StringBuilder;)V
+    invoke-static {v8, v9, v4}, Ltj8;->p(JLjava/lang/StringBuilder;)V
 
     .line 123
     .line 124
@@ -715,7 +715,7 @@
 
     .line 126
     :cond_2
-    sget-boolean v4, Lcy0;->a:Z
+    sget-boolean v4, Luy0;->a:Z
 
     .line 127
     .line 128
@@ -727,7 +727,7 @@
 
     .line 131
     .line 132
-    invoke-static {v0, v4, v9}, Lug9;->l(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v4, v9}, Llbb;->l(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 133
     .line 134
@@ -743,7 +743,7 @@
 
     .line 139
     .line 140
-    invoke-static {v8, v9, v4}, Lbi8;->o(JLjava/lang/StringBuilder;)V
+    invoke-static {v8, v9, v4}, Ltj8;->p(JLjava/lang/StringBuilder;)V
 
     .line 141
     .line 142
@@ -757,7 +757,7 @@
 
     .line 146
     :cond_4
-    sget-boolean v0, Lcy0;->a:Z
+    sget-boolean v0, Luy0;->a:Z
 
     .line 147
     .line 148
@@ -782,7 +782,7 @@
 
     .line 158
     .line 159
-    invoke-static {v4, v0}, Lpw;->s(ILjava/lang/StringBuilder;)V
+    invoke-static {v4, v0}, Lhx;->s(ILjava/lang/StringBuilder;)V
 
     .line 160
     .line 161
@@ -921,7 +921,7 @@
     move-exception v0
 
     .line 223
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 224
     .line 225
@@ -1037,7 +1037,7 @@
 
     .line 277
     .line 278
-    sget-boolean v0, Lcy0;->a:Z
+    sget-boolean v0, Luy0;->a:Z
 
     .line 279
     .line 280
@@ -1102,7 +1102,7 @@
     move-result-object v0
 
     .line 313
-    invoke-static {v0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 314
     .line 315
@@ -1367,7 +1367,7 @@
     move-exception v0
 
     .line 430
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 431
     .line 432
@@ -1421,7 +1421,7 @@
     move-exception v0
 
     .line 17
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 18
     .line 19
@@ -1466,7 +1466,7 @@
     move-exception v0
 
     .line 37
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 38
     .line 39
@@ -1509,7 +1509,7 @@
     move-exception v0
 
     .line 56
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 57
     .line 58
@@ -1525,7 +1525,7 @@
     .line 62
     .line 63
     .line 64
-    iget-object p1, p0, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->fileWriteQueue:Lik3;
+    iget-object p1, p0, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->fileWriteQueue:Lxl3;
 
     .line 65
     .line 66
@@ -1538,7 +1538,7 @@
     .line 69
     .line 70
     .line 71
-    invoke-virtual {p1, v2}, Lik3;->postRunnable(Ljava/lang/Runnable;)Z
+    invoke-virtual {p1, v2}, Lxl3;->postRunnable(Ljava/lang/Runnable;)Z
 
     .line 72
     .line 73
@@ -1596,7 +1596,7 @@
 
     .line 97
     .line 98
-    invoke-static {p1}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->d(Ljava/lang/String;)V
 
     .line 99
     .line 100
@@ -1610,7 +1610,7 @@
 
     .line 104
     .line 105
-    invoke-static {p1, v0}, Lnl;->E(Ljava/io/File;Ljava/io/File;)Z
+    invoke-static {p1, v0}, Lgm;->E(Ljava/io/File;Ljava/io/File;)Z
 
     .line 106
     .line 107
@@ -1633,7 +1633,7 @@
     move-exception p1
 
     .line 115
-    invoke-static {p1}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p1}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 116
     .line 117
@@ -1642,7 +1642,7 @@
 
     .line 119
     .line 120
-    invoke-static {p1}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->d(Ljava/lang/String;)V
 
     .line 121
     .line 122
@@ -1779,7 +1779,7 @@
     .line 189
     .line 190
     .line 191
-    invoke-static {p1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p1}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 192
     .line 193
@@ -1821,7 +1821,7 @@
     move-exception v0
 
     .line 13
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 14
     .line 15
@@ -2009,7 +2009,7 @@
 
     .line 101
     .line 102
-    sget-boolean v0, Lcy0;->a:Z
+    sget-boolean v0, Luy0;->a:Z
 
     .line 103
     .line 104
@@ -2034,7 +2034,7 @@
 
     .line 114
     .line 115
-    invoke-static {v6, v7, v0}, Lbi8;->o(JLjava/lang/StringBuilder;)V
+    invoke-static {v6, v7, v0}, Ltj8;->p(JLjava/lang/StringBuilder;)V
 
     .line 116
     .line 117
@@ -2755,7 +2755,7 @@
 
     .line 468
     .line 469
-    invoke-static {v12}, Lnl;->M(F)I
+    invoke-static {v12}, Lgm;->M(F)I
 
     .line 470
     .line 471
@@ -2914,7 +2914,7 @@
     .line 546
     .line 547
     :cond_11
-    invoke-static {v12}, Lnl;->M(F)I
+    invoke-static {v12}, Lgm;->M(F)I
 
     .line 548
     .line 549
@@ -3102,7 +3102,7 @@
 
     .line 639
     .line 640
-    invoke-static {v14}, Lnl;->M(F)I
+    invoke-static {v14}, Lgm;->M(F)I
 
     .line 641
     .line 642
@@ -3110,7 +3110,7 @@
     move-result v14
 
     .line 644
-    invoke-static {v12}, Lnl;->M(F)I
+    invoke-static {v12}, Lgm;->M(F)I
 
     .line 645
     .line 646
@@ -3118,7 +3118,7 @@
     move-result v12
 
     .line 648
-    invoke-static {v6, v14, v12}, Lnl;->X1(FII)I
+    invoke-static {v6, v14, v12}, Lgm;->Z1(FII)I
 
     .line 649
     .line 650
@@ -3447,7 +3447,7 @@
     move-exception p0
 
     .line 11
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 12
     .line 13
@@ -3485,7 +3485,7 @@
     move-exception p0
 
     .line 11
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 12
     .line 13
@@ -3798,7 +3798,7 @@
     .line 66
     .line 67
     .line 68
-    sget-boolean v7, Lcy0;->a:Z
+    sget-boolean v7, Luy0;->a:Z
 
     .line 69
     .line 70
@@ -3889,7 +3889,7 @@
     move-result-object v7
 
     .line 117
-    invoke-static {v7}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v7}, Lu94;->b(Ljava/lang/String;)V
 
     .line 118
     .line 119
@@ -4080,7 +4080,7 @@
     .line 212
     .line 213
     :try_start_2
-    invoke-static {}, Lgba;->l()Ljava/lang/String;
+    invoke-static {}, Lgca;->l()Ljava/lang/String;
 
     .line 214
     .line 215
@@ -4174,7 +4174,7 @@
 
     .line 257
     .line 258
-    invoke-static {v0}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->d(Ljava/lang/String;)V
 
     .line 259
     .line 260
@@ -4206,12 +4206,12 @@
 
     .line 271
     .line 272
-    invoke-static {v9}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {v9}, Lu94;->d(Ljava/lang/String;)V
 
     .line 273
     .line 274
     .line 275
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 276
     .line 277
@@ -4382,11 +4382,11 @@
 
     .line 362
     .line 363
-    sget-object v2, Luj5;->I:Ljava/lang/ThreadLocal;
+    sget-object v2, Lem5;->I:Ljava/lang/ThreadLocal;
 
     .line 364
     .line 365
-    sget-object v2, Lgba;->d0:Ljava/lang/String;
+    sget-object v2, Lgca;->c0:Ljava/lang/String;
 
     .line 366
     .line 367
@@ -4410,7 +4410,7 @@
     move-result-object v0
 
     .line 377
-    sget-object v2, Lgba;->d0:Ljava/lang/String;
+    sget-object v2, Lgca;->c0:Ljava/lang/String;
 
     .line 378
     .line 379
@@ -4513,7 +4513,7 @@
 
     .line 422
     :try_start_5
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 423
     .line 424
@@ -4792,7 +4792,7 @@
 
     .line 561
     .line 562
-    invoke-static {v0}, Lim4;->l(Ljava/lang/String;)V
+    invoke-static {v0}, Lui4;->n(Ljava/lang/String;)V
 
     .line 563
     .line 564
@@ -4883,7 +4883,7 @@
 
     .line 606
     .line 607
-    sget-boolean v0, Lcy0;->a:Z
+    sget-boolean v0, Luy0;->a:Z
 
     .line 608
     .line 609
@@ -4933,7 +4933,7 @@
     move-result-object v0
 
     .line 633
-    invoke-static {v0}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->d(Ljava/lang/String;)V
 
     .line 634
     .line 635
@@ -4943,7 +4943,7 @@
 
     .line 637
     .line 638
-    invoke-static {v0}, Lim4;->l(Ljava/lang/String;)V
+    invoke-static {v0}, Lui4;->n(Ljava/lang/String;)V
 
     .line 639
     .line 640
@@ -5092,534 +5092,535 @@
     move-result-object v0
 
     .line 708
-    invoke-static {}, Ljava/nio/ByteOrder;->nativeOrder()Ljava/nio/ByteOrder;
+    invoke-static {v0}, Lhx;->n(Ljava/nio/ByteBuffer;)Ljava/nio/FloatBuffer;
 
     .line 709
     .line 710
     .line 711
-    move-result-object v2
+    move-result-object v0
 
     .line 712
-    invoke-virtual {v0, v2}, Ljava/nio/ByteBuffer;->order(Ljava/nio/ByteOrder;)Ljava/nio/ByteBuffer;
+    iput-object v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->textureBuffer:Ljava/nio/FloatBuffer;
 
     .line 713
     .line 714
-    .line 715
-    move-result-object v0
-
-    .line 716
-    invoke-virtual {v0}, Ljava/nio/ByteBuffer;->asFloatBuffer()Ljava/nio/FloatBuffer;
-
-    .line 717
-    .line 718
-    .line 719
-    move-result-object v0
-
-    .line 720
-    iput-object v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->textureBuffer:Ljava/nio/FloatBuffer;
-
-    .line 721
-    .line 722
     invoke-virtual {v0, v7}, Ljava/nio/FloatBuffer;->put([F)Ljava/nio/FloatBuffer;
 
-    .line 723
-    .line 724
-    .line 725
+    .line 715
+    .line 716
+    .line 717
     move-result-object v0
 
-    .line 726
+    .line 718
     invoke-virtual {v0, v3}, Ljava/nio/FloatBuffer;->position(I)Ljava/nio/Buffer;
+
+    .line 719
+    .line 720
+    .line 721
+    iget-object v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->this$0:Lorg/telegram/messenger/camera/CameraView;
+
+    .line 722
+    .line 723
+    const v2, 0x7f0e001e
+
+    .line 724
+    .line 725
+    .line 726
+    invoke-static {v4, v2}, Lgm;->z2(Ljava/io/File;I)Ljava/lang/String;
 
     .line 727
     .line 728
     .line 729
-    iget-object v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->this$0:Lorg/telegram/messenger/camera/CameraView;
-
-    .line 730
-    .line 731
-    const v2, 0x7f0e001e
-
-    .line 732
-    .line 733
-    .line 734
-    invoke-static {v4, v2}, Lnl;->x2(Ljava/io/File;I)Ljava/lang/String;
-
-    .line 735
-    .line 736
-    .line 737
     move-result-object v2
 
-    .line 738
+    .line 730
     const v5, 0x8b31
 
-    .line 739
-    .line 740
-    .line 741
+    .line 731
+    .line 732
+    .line 733
     invoke-static {v0, v5, v2}, Lorg/telegram/messenger/camera/CameraView;->d0(Lorg/telegram/messenger/camera/CameraView;ILjava/lang/String;)I
 
-    .line 742
-    .line 743
-    .line 744
+    .line 734
+    .line 735
+    .line 736
     move-result v0
 
-    .line 745
+    .line 737
     iget-object v2, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->this$0:Lorg/telegram/messenger/camera/CameraView;
 
-    .line 746
-    .line 747
+    .line 738
+    .line 739
     const v5, 0x7f0e001c
 
-    .line 748
-    .line 749
-    .line 750
-    invoke-static {v4, v5}, Lnl;->x2(Ljava/io/File;I)Ljava/lang/String;
+    .line 740
+    .line 741
+    .line 742
+    invoke-static {v4, v5}, Lgm;->z2(Ljava/io/File;I)Ljava/lang/String;
 
-    .line 751
-    .line 752
-    .line 753
+    .line 743
+    .line 744
+    .line 745
     move-result-object v4
 
-    .line 754
+    .line 746
     const v5, 0x8b30
 
+    .line 747
+    .line 748
+    .line 749
+    invoke-static {v2, v5, v4}, Lorg/telegram/messenger/camera/CameraView;->d0(Lorg/telegram/messenger/camera/CameraView;ILjava/lang/String;)I
+
+    .line 750
+    .line 751
+    .line 752
+    move-result v2
+
+    .line 753
+    if-eqz v0, :cond_11
+
+    .line 754
     .line 755
+    if-eqz v2, :cond_11
+
     .line 756
     .line 757
-    invoke-static {v2, v5, v4}, Lorg/telegram/messenger/camera/CameraView;->d0(Lorg/telegram/messenger/camera/CameraView;ILjava/lang/String;)I
+    invoke-static {}, Landroid/opengl/GLES20;->glCreateProgram()I
 
     .line 758
     .line 759
     .line 760
-    move-result v2
+    move-result v4
 
     .line 761
-    if-eqz v0, :cond_11
+    iput v4, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
 
     .line 762
     .line 763
-    if-eqz v2, :cond_11
+    invoke-static {v4, v0}, Landroid/opengl/GLES20;->glAttachShader(II)V
 
     .line 764
     .line 765
-    invoke-static {}, Landroid/opengl/GLES20;->glCreateProgram()I
-
     .line 766
+    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
+
     .line 767
     .line 768
-    move-result v4
+    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glAttachShader(II)V
 
     .line 769
-    iput v4, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
-
     .line 770
     .line 771
-    invoke-static {v4, v0}, Landroid/opengl/GLES20;->glAttachShader(II)V
+    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
 
     .line 772
     .line 773
-    .line 774
-    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
+    invoke-static {v0}, Landroid/opengl/GLES20;->glLinkProgram(I)V
 
+    .line 774
     .line 775
     .line 776
-    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glAttachShader(II)V
+    new-array v0, v6, [I
 
     .line 777
     .line 778
+    iget v2, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
+
     .line 779
-    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
-
     .line 780
-    .line 781
-    invoke-static {v0}, Landroid/opengl/GLES20;->glLinkProgram(I)V
+    const v4, 0x8b82
 
+    .line 781
     .line 782
     .line 783
-    .line 784
-    new-array v0, v6, [I
+    invoke-static {v2, v4, v0, v3}, Landroid/opengl/GLES20;->glGetProgramiv(II[II)V
 
+    .line 784
     .line 785
     .line 786
-    iget v2, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
+    aget v0, v0, v3
 
     .line 787
     .line 788
-    const v4, 0x8b82
+    iget v2, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
 
     .line 789
     .line 790
-    .line 791
-    invoke-static {v2, v4, v0, v3}, Landroid/opengl/GLES20;->glGetProgramiv(II[II)V
-
-    .line 792
-    .line 793
-    .line 794
-    aget v0, v0, v3
-
-    .line 795
-    .line 796
-    iget v2, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
-
-    .line 797
-    .line 798
     if-nez v0, :cond_10
 
-    .line 799
-    .line 800
+    .line 791
+    .line 792
     invoke-static {v2}, Landroid/opengl/GLES20;->glDeleteProgram(I)V
 
-    .line 801
-    .line 802
-    .line 803
+    .line 793
+    .line 794
+    .line 795
     iput v3, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
 
-    .line 804
-    .line 805
+    .line 796
+    .line 797
     goto/16 :goto_7
 
-    .line 806
-    .line 807
+    .line 798
+    .line 799
     :cond_10
     const-string v0, "aPosition"
 
+    .line 800
+    .line 801
+    invoke-static {v2, v0}, Landroid/opengl/GLES20;->glGetAttribLocation(ILjava/lang/String;)I
+
+    .line 802
+    .line 803
+    .line 804
+    move-result v0
+
+    .line 805
+    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->positionHandle:I
+
+    .line 806
+    .line 807
+    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
+
     .line 808
     .line 809
-    invoke-static {v2, v0}, Landroid/opengl/GLES20;->glGetAttribLocation(ILjava/lang/String;)I
+    const-string v2, "aTextureCoord"
 
     .line 810
     .line 811
+    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glGetAttribLocation(ILjava/lang/String;)I
+
     .line 812
+    .line 813
+    .line 814
     move-result v0
 
-    .line 813
-    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->positionHandle:I
-
-    .line 814
     .line 815
-    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
+    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->textureHandle:I
 
     .line 816
     .line 817
-    const-string v2, "aTextureCoord"
+    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
 
     .line 818
     .line 819
-    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glGetAttribLocation(ILjava/lang/String;)I
+    const-string v2, "uMVPMatrix"
 
     .line 820
     .line 821
+    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
+
     .line 822
+    .line 823
+    .line 824
     move-result v0
 
-    .line 823
-    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->textureHandle:I
-
-    .line 824
     .line 825
-    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
+    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->vertexMatrixHandle:I
 
     .line 826
     .line 827
-    const-string v2, "uMVPMatrix"
+    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
 
     .line 828
     .line 829
-    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
+    const-string v2, "uSTMatrix"
 
     .line 830
     .line 831
+    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
+
     .line 832
+    .line 833
+    .line 834
     move-result v0
 
-    .line 833
-    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->vertexMatrixHandle:I
-
-    .line 834
     .line 835
-    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
+    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->textureMatrixHandle:I
 
     .line 836
     .line 837
-    const-string v2, "uSTMatrix"
+    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
 
     .line 838
     .line 839
-    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
+    const-string v2, "cameraMatrix"
 
     .line 840
     .line 841
+    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
+
     .line 842
+    .line 843
+    .line 844
     move-result v0
 
-    .line 843
-    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->textureMatrixHandle:I
-
-    .line 844
     .line 845
-    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
+    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->cameraMatrixHandle:I
 
     .line 846
     .line 847
-    const-string v2, "cameraMatrix"
+    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
 
     .line 848
     .line 849
-    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
+    const-string v2, "oppositeCameraMatrix"
 
     .line 850
     .line 851
+    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
+
     .line 852
+    .line 853
+    .line 854
     move-result v0
 
-    .line 853
-    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->cameraMatrixHandle:I
-
-    .line 854
     .line 855
-    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
+    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->oppositeCameraMatrixHandle:I
 
     .line 856
     .line 857
-    const-string v2, "oppositeCameraMatrix"
+    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
 
     .line 858
     .line 859
-    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
+    const-string v2, "roundRadius"
 
     .line 860
     .line 861
+    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
+
     .line 862
+    .line 863
+    .line 864
     move-result v0
 
-    .line 863
-    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->oppositeCameraMatrixHandle:I
-
-    .line 864
     .line 865
-    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
+    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->roundRadiusHandle:I
 
     .line 866
     .line 867
-    const-string v2, "roundRadius"
+    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
 
     .line 868
     .line 869
-    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
+    const-string v2, "pixelWH"
 
     .line 870
     .line 871
+    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
+
     .line 872
+    .line 873
+    .line 874
     move-result v0
 
-    .line 873
-    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->roundRadiusHandle:I
-
-    .line 874
     .line 875
-    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
+    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->pixelHandle:I
 
     .line 876
     .line 877
-    const-string v2, "pixelWH"
+    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
 
     .line 878
     .line 879
-    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
+    const-string v2, "dual"
 
     .line 880
     .line 881
+    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
+
     .line 882
+    .line 883
+    .line 884
     move-result v0
 
-    .line 883
-    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->pixelHandle:I
-
-    .line 884
     .line 885
-    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
+    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->dualHandle:I
 
     .line 886
     .line 887
-    const-string v2, "dual"
+    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
 
     .line 888
     .line 889
-    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
+    const-string v2, "scale"
 
     .line 890
     .line 891
+    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
+
     .line 892
+    .line 893
+    .line 894
     move-result v0
 
-    .line 893
-    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->dualHandle:I
-
-    .line 894
     .line 895
-    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
+    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->scaleHandle:I
 
     .line 896
     .line 897
-    const-string v2, "scale"
+    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
 
     .line 898
     .line 899
-    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
+    const-string v2, "blur"
 
     .line 900
     .line 901
+    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
+
     .line 902
+    .line 903
+    .line 904
     move-result v0
 
-    .line 903
-    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->scaleHandle:I
-
-    .line 904
     .line 905
-    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
+    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->blurHandle:I
 
     .line 906
     .line 907
-    const-string v2, "blur"
+    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
 
     .line 908
     .line 909
-    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
+    const-string v2, "alpha"
 
     .line 910
     .line 911
+    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
+
     .line 912
+    .line 913
+    .line 914
     move-result v0
 
-    .line 913
-    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->blurHandle:I
-
-    .line 914
     .line 915
-    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
+    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->alphaHandle:I
 
     .line 916
     .line 917
-    const-string v2, "alpha"
+    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
 
     .line 918
     .line 919
-    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
+    const-string v2, "crossfade"
 
     .line 920
     .line 921
+    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
+
     .line 922
+    .line 923
+    .line 924
     move-result v0
 
-    .line 923
-    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->alphaHandle:I
-
-    .line 924
     .line 925
-    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
+    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->crossfadeHandle:I
 
     .line 926
     .line 927
-    const-string v2, "crossfade"
+    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
 
     .line 928
     .line 929
-    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
+    const-string v2, "shapeFrom"
 
     .line 930
     .line 931
+    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
+
     .line 932
+    .line 933
+    .line 934
     move-result v0
 
-    .line 933
-    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->crossfadeHandle:I
-
-    .line 934
     .line 935
-    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
+    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->shapeFromHandle:I
 
     .line 936
     .line 937
-    const-string v2, "shapeFrom"
+    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
 
     .line 938
     .line 939
-    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
+    const-string v2, "shapeTo"
 
     .line 940
     .line 941
+    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
+
     .line 942
+    .line 943
+    .line 944
     move-result v0
 
-    .line 943
-    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->shapeFromHandle:I
-
-    .line 944
     .line 945
-    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
+    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->shapeToHandle:I
 
     .line 946
     .line 947
-    const-string v2, "shapeTo"
+    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
 
     .line 948
     .line 949
-    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
+    const-string v2, "shapeT"
 
     .line 950
     .line 951
+    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
+
     .line 952
+    .line 953
+    .line 954
     move-result v0
 
-    .line 953
-    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->shapeToHandle:I
-
-    .line 954
     .line 955
-    iget v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->drawProgram:I
+    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->shapeHandle:I
 
     .line 956
     .line 957
-    const-string v2, "shapeT"
-
-    .line 958
-    .line 959
-    invoke-static {v0, v2}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
-
-    .line 960
-    .line 961
-    .line 962
-    move-result v0
-
-    .line 963
-    iput v0, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->shapeHandle:I
-
-    .line 964
-    .line 965
     :cond_11
     :goto_7
     return-void
 
-    .line 966
+    .line 958
     :cond_12
     const-string v0, "surface was null"
 
-    .line 967
-    .line 968
-    invoke-static {v0}, Lim4;->l(Ljava/lang/String;)V
+    .line 959
+    .line 960
+    invoke-static {v0}, Lui4;->n(Ljava/lang/String;)V
 
-    .line 969
-    .line 970
-    .line 971
+    .line 961
+    .line 962
+    .line 963
     return-void
 
-    .line 972
+    .line 964
     :cond_13
     const-string v0, "surface already created"
 
+    .line 965
+    .line 966
+    invoke-static {v0}, Lt1e;->h(Ljava/lang/String;)V
+
+    .line 967
+    .line 968
+    .line 969
+    return-void
+
+    .line 970
+    :cond_14
+    iput-object v4, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->eglDisplay:Landroid/opengl/EGLDisplay;
+
+    .line 971
+    .line 972
+    const-string v0, "unable to initialize EGL14"
+
     .line 973
     .line 974
-    invoke-static {v0}, Lwdb;->b(Ljava/lang/String;)V
+    invoke-static {v0}, Lui4;->n(Ljava/lang/String;)V
 
     .line 975
     .line 976
@@ -5627,61 +5628,44 @@
     return-void
 
     .line 978
-    :cond_14
-    iput-object v4, v1, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->eglDisplay:Landroid/opengl/EGLDisplay;
-
-    .line 979
-    .line 980
-    const-string v0, "unable to initialize EGL14"
-
-    .line 981
-    .line 982
-    invoke-static {v0}, Lim4;->l(Ljava/lang/String;)V
-
-    .line 983
-    .line 984
-    .line 985
-    return-void
-
-    .line 986
     :cond_15
     const-string v0, "unable to get EGL14 display"
 
-    .line 987
-    .line 988
-    invoke-static {v0}, Lim4;->l(Ljava/lang/String;)V
+    .line 979
+    .line 980
+    invoke-static {v0}, Lui4;->n(Ljava/lang/String;)V
 
-    .line 989
-    .line 990
-    .line 991
+    .line 981
+    .line 982
+    .line 983
     return-void
 
-    .line 992
+    .line 984
     :cond_16
     const-string v0, "EGL already set up"
 
-    .line 993
-    .line 994
-    invoke-static {v0}, Lim4;->l(Ljava/lang/String;)V
+    .line 985
+    .line 986
+    invoke-static {v0}, Lui4;->n(Ljava/lang/String;)V
 
-    .line 995
-    .line 996
-    .line 997
+    .line 987
+    .line 988
+    .line 989
     return-void
 
-    .line 998
+    .line 990
     :catch_0
     move-exception v0
 
-    .line 999
-    invoke-static {v0}, Lxub;->m(Ljava/lang/Throwable;)V
+    .line 991
+    invoke-static {v0}, Lt1e;->i(Ljava/lang/Throwable;)V
 
-    .line 1000
-    .line 1001
-    .line 1002
+    .line 992
+    .line 993
+    .line 994
     return-void
 
-    .line 1003
+    .line 995
     :array_0
     .array-data 4
         0x3024
@@ -6078,7 +6062,7 @@
 
     .line 177
     .line 178
-    invoke-static {v12}, Lnl;->z(Ljava/nio/ByteBuffer;)Ljava/nio/ByteBuffer;
+    invoke-static {v12}, Lgm;->z(Ljava/nio/ByteBuffer;)Ljava/nio/ByteBuffer;
 
     .line 179
     .line 180
@@ -6086,7 +6070,7 @@
     move-result-object v11
 
     .line 182
-    iget-object v12, v0, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->fileWriteQueue:Lik3;
+    iget-object v12, v0, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->fileWriteQueue:Lxl3;
 
     .line 183
     .line 184
@@ -6099,7 +6083,7 @@
     .line 187
     .line 188
     .line 189
-    invoke-virtual {v12, v13}, Lik3;->postRunnable(Ljava/lang/Runnable;)Z
+    invoke-virtual {v12, v13}, Lxl3;->postRunnable(Ljava/lang/Runnable;)Z
 
     .line 190
     .line 191
@@ -6411,7 +6395,7 @@
 
     .line 339
     .line 340
-    invoke-static {v0}, Lim4;->l(Ljava/lang/String;)V
+    invoke-static {v0}, Lui4;->n(Ljava/lang/String;)V
 
     .line 341
     .line 342
@@ -6641,7 +6625,7 @@
 
     .line 450
     .line 451
-    invoke-static {v8}, Lnl;->z(Ljava/nio/ByteBuffer;)Ljava/nio/ByteBuffer;
+    invoke-static {v8}, Lgm;->z(Ljava/nio/ByteBuffer;)Ljava/nio/ByteBuffer;
 
     .line 452
     .line 453
@@ -6649,7 +6633,7 @@
     move-result-object v8
 
     .line 455
-    iget-object v11, v0, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->fileWriteQueue:Lik3;
+    iget-object v11, v0, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->fileWriteQueue:Lxl3;
 
     .line 456
     .line 457
@@ -6665,7 +6649,7 @@
     .line 461
     .line 462
     .line 463
-    invoke-virtual {v11, v12}, Lik3;->postRunnable(Ljava/lang/Runnable;)Z
+    invoke-virtual {v11, v12}, Lxl3;->postRunnable(Ljava/lang/Runnable;)Z
 
     .line 464
     .line 465
@@ -6702,7 +6686,7 @@
 
     .line 480
     :cond_13
-    invoke-static {v1, v3, v2}, Lxf4;->n(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v3, v2}, Lhb4;->p(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 481
     .line 482
@@ -6710,7 +6694,7 @@
     move-result-object v0
 
     .line 484
-    invoke-static {v0}, Lim4;->l(Ljava/lang/String;)V
+    invoke-static {v0}, Lui4;->n(Ljava/lang/String;)V
 
     .line 485
     .line 486
@@ -6719,7 +6703,7 @@
 
     .line 488
     :cond_14
-    invoke-static {v1, v3, v2}, Lxf4;->n(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v3, v2}, Lhb4;->p(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 489
     .line 490
@@ -6727,7 +6711,7 @@
     move-result-object v0
 
     .line 492
-    invoke-static {v0}, Lim4;->l(Ljava/lang/String;)V
+    invoke-static {v0}, Lui4;->n(Ljava/lang/String;)V
 
     .line 493
     .line 494
@@ -6739,7 +6723,7 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->fileWriteQueue:Lik3;
+    iget-object v0, p0, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->fileWriteQueue:Lxl3;
 
     .line 2
     .line 3
@@ -6750,12 +6734,12 @@
 
     .line 5
     .line 6
-    invoke-virtual {v0}, Lik3;->recycle()V
+    invoke-virtual {v0}, Lxl3;->recycle()V
 
     .line 7
     .line 8
     .line 9
-    iput-object v1, p0, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->fileWriteQueue:Lik3;
+    iput-object v1, p0, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->fileWriteQueue:Lxl3;
 
     .line 10
     .line 11
@@ -6926,7 +6910,7 @@
 
     .line 28
     .line 29
-    sget-boolean p1, Lcy0;->a:Z
+    sget-boolean p1, Luy0;->a:Z
 
     .line 30
     .line 31
@@ -6938,7 +6922,7 @@
 
     .line 34
     .line 35
-    invoke-static {p1}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p1}, Lu94;->b(Ljava/lang/String;)V
 
     .line 36
     .line 37
@@ -7449,7 +7433,7 @@
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
     .line 144
-    new-instance p1, Lik3;
+    new-instance p1, Lxl3;
 
     .line 145
     .line 146
@@ -7457,12 +7441,12 @@
 
     .line 147
     .line 148
-    invoke-direct {p1, v0, p2}, Lik3;-><init>(Ljava/lang/String;Z)V
+    invoke-direct {p1, v0, p2}, Lxl3;-><init>(Ljava/lang/String;Z)V
 
     .line 149
     .line 150
     .line 151
-    iput-object p1, p0, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->fileWriteQueue:Lik3;
+    iput-object p1, p0, Lorg/telegram/messenger/camera/CameraView$VideoRecorder;->fileWriteQueue:Lxl3;
 
     .line 152
     .line 153

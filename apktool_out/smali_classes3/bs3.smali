@@ -1,29 +1,22 @@
-.class public abstract Lbs3;
+.class public final synthetic Lbs3;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Lorg/webrtc/EglThread$RenderUpdate;
 
 
 # instance fields
-.field public a:B
+.field public final synthetic a:Lorg/webrtc/EglRenderer;
 
-.field public b:F
+.field public final synthetic b:Lorg/webrtc/VideoFrame;
 
-.field public c:F
-
-.field public d:F
-
-.field public e:I
-
-.field public final f:Landroid/graphics/RectF;
-
-.field public final g:Lt11;
-
-.field public final h:Lsm;
+.field public final synthetic c:J
 
 
 # direct methods
-.method public constructor <init>(Lfs3;)V
-    .locals 4
+.method public synthetic constructor <init>(Lorg/webrtc/EglRenderer;Lorg/webrtc/VideoFrame;J)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -31,78 +24,43 @@
     .line 2
     .line 3
     .line 4
-    const/4 v0, 0x0
+    iput-object p1, p0, Lbs3;->a:Lorg/webrtc/EglRenderer;
 
     .line 5
-    iput v0, p0, Lbs3;->d:F
-
     .line 6
-    .line 7
-    const/4 v0, 0x0
+    iput-object p2, p0, Lbs3;->b:Lorg/webrtc/VideoFrame;
 
+    .line 7
     .line 8
-    iput v0, p0, Lbs3;->e:I
+    iput-wide p3, p0, Lbs3;->c:J
 
     .line 9
     .line 10
-    new-instance v0, Landroid/graphics/RectF;
-
-    .line 11
-    .line 12
-    invoke-direct {v0}, Landroid/graphics/RectF;-><init>()V
-
-    .line 13
-    .line 14
-    .line 15
-    iput-object v0, p0, Lbs3;->f:Landroid/graphics/RectF;
-
-    .line 16
-    .line 17
-    new-instance v0, Lt11;
-
-    .line 18
-    .line 19
-    invoke-direct {v0, p1}, Lt11;-><init>(Landroid/view/View;)V
-
-    .line 20
-    .line 21
-    .line 22
-    iput-object v0, p0, Lbs3;->g:Lt11;
-
-    .line 23
-    .line 24
-    new-instance v0, Lsm;
-
-    .line 25
-    .line 26
-    const-wide/16 v1, 0x15e
-
-    .line 27
-    .line 28
-    sget-object v3, Ld03;->h:Ld03;
-
-    .line 29
-    .line 30
-    invoke-direct {v0, v1, v2, p1, v3}, Lsm;-><init>(JLandroid/view/View;Landroid/view/animation/Interpolator;)V
-
-    .line 31
-    .line 32
-    .line 33
-    iput-object v0, p0, Lbs3;->h:Lsm;
-
-    .line 34
-    .line 35
     return-void
 .end method
 
 
 # virtual methods
-.method public abstract a(Landroid/graphics/Canvas;FF)V
-.end method
-
-.method public b(Z)V
-    .locals 0
+.method public final update(Z)V
+    .locals 3
 
     .line 1
+    iget-object v0, p0, Lbs3;->b:Lorg/webrtc/VideoFrame;
+
+    .line 2
+    .line 3
+    iget-wide v1, p0, Lbs3;->c:J
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Lbs3;->a:Lorg/webrtc/EglRenderer;
+
+    .line 6
+    .line 7
+    invoke-static {p0, v0, v1, v2, p1}, Lorg/webrtc/EglRenderer;->g(Lorg/webrtc/EglRenderer;Lorg/webrtc/VideoFrame;JZ)V
+
+    .line 8
+    .line 9
+    .line 10
     return-void
 .end method

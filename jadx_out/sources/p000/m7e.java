@@ -1,97 +1,134 @@
 package p000;
 
-import android.graphics.Bitmap;
-import java.io.IOException;
-import java.util.ArrayDeque;
+import android.graphics.Canvas;
+import android.graphics.ColorFilter;
+import android.graphics.Paint;
+import android.graphics.Rect;
+import android.graphics.RectF;
+import android.graphics.drawable.Drawable;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class m7e implements y8e, m6d {
-
-    /* renamed from: a */
-    public Object f41487a;
-
-    public /* synthetic */ m7e(Object obj) {
-        this.f41487a = obj;
-    }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class m7e extends Drawable {
 
     /* renamed from: a */
-    public final void m15352a() {
-        ArrayDeque arrayDeque = (ArrayDeque) this.f41487a;
-        if (arrayDeque.isEmpty()) {
-            return;
-        }
-        throw new IOException("data item not completed, stackSize: " + arrayDeque.size() + " scope: " + m15354d());
-    }
+    public final /* synthetic */ byte f42768a = 1;
 
-    @Override // p000.m6d
     /* renamed from: b */
-    public final void mo15329b(Bitmap bitmap) {
-        ((ngf) this.f41487a).m16475e(3, bitmap);
-    }
+    public final /* synthetic */ int f42769b;
 
     /* renamed from: c */
-    public final void m15353c(long j) {
-        long m15354d = m15354d();
-        if (m15354d != j) {
-            if (m15354d != -1) {
-                if (m15354d != -2) {
-                    return;
-                } else {
-                    m15354d = -2;
-                }
-            }
-            StringBuilder m2824m = bi8.m2824m(j, "expected non-string scope or scope ", " but found ");
-            m2824m.append(m15354d);
-            throw new IOException(m2824m.toString());
-        }
-    }
+    public final /* synthetic */ int f42770c;
 
     /* renamed from: d */
-    public final long m15354d() {
-        ArrayDeque arrayDeque = (ArrayDeque) this.f41487a;
-        if (arrayDeque.isEmpty()) {
-            return 0L;
+    public Object f42771d;
+
+    public m7e(int i, int i2, int i3) {
+        this.f42769b = i;
+        this.f42770c = i3;
+        Paint paint = new Paint(1);
+        this.f42771d = paint;
+        paint.setStyle(Paint.Style.STROKE);
+        paint.setStrokeWidth(i);
+        paint.setColor(i2);
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void draw(Canvas canvas) {
+        int i;
+        byte b = this.f42768a;
+        int i2 = this.f42770c;
+        switch (b) {
+            case 0:
+                Rect bounds = getBounds();
+                canvas.drawCircle(bounds.centerX(), bounds.centerY(), i2 / 2.0f, (Paint) this.f42771d);
+                break;
+            default:
+                Rect bounds2 = getBounds();
+                int i3 = this.f42769b;
+                if (i3 != 7) {
+                    if (i3 == 1 || i3 == 6) {
+                        if (i2 <= 0) {
+                            i2 = AbstractC0361gm.m8796M(20.0f);
+                        }
+                        i = i2;
+                    } else {
+                        i = i3 == 3 ? Math.max(bounds2.width(), bounds2.height()) / 2 : (int) Math.ceil(Math.sqrt(((bounds2.top - bounds2.centerY()) * (bounds2.top - bounds2.centerY())) + ((bounds2.left - bounds2.centerX()) * (bounds2.left - bounds2.centerX()))));
+                    }
+                    canvas.drawCircle(bounds2.centerX(), bounds2.centerY(), i, w7e.f82129z);
+                    break;
+                } else {
+                    RectF rectF = (RectF) this.f42771d;
+                    if (rectF == null) {
+                        rectF = new RectF();
+                        this.f42771d = rectF;
+                    }
+                    rectF.set(bounds2);
+                    float m8796M = i2 <= 0 ? AbstractC0361gm.m8796M(6.0f) : i2;
+                    canvas.drawRoundRect((RectF) this.f42771d, m8796M, m8796M, w7e.f82129z);
+                    break;
+                }
         }
-        return ((Long) arrayDeque.peek()).longValue();
     }
 
-    /* renamed from: e */
-    public final void m15355e(int i, Object obj, wgf wgfVar) {
-        mef mefVar = (mef) this.f41487a;
-        mefVar.m15584i(i, 3);
-        wgfVar.mo17678e((odf) obj, mefVar.f42168a);
-        mefVar.m15584i(i, 4);
-    }
-
-    /* renamed from: f */
-    public final void m15356f(int i, Object obj, wgf wgfVar) {
-        odf odfVar = (odf) obj;
-        mef mefVar = (mef) this.f41487a;
-        mefVar.m15585j((i << 3) | 2);
-        mefVar.m15585j(odfVar.mo17443a(wgfVar));
-        wgfVar.mo17678e(odfVar, mefVar.f42168a);
-    }
-
-    @Override // p000.y8e
-    public final ibe zzb(Class cls) {
-        for (int i = 0; i < 2; i++) {
-            y8e y8eVar = ((y8e[]) this.f41487a)[i];
-            if (y8eVar.zzc(cls)) {
-                return y8eVar.zzb(cls);
-            }
+    @Override // android.graphics.drawable.Drawable
+    public final int getIntrinsicHeight() {
+        switch (this.f42768a) {
+            case 0:
+                return this.f42770c + this.f42769b;
+            default:
+                return super.getIntrinsicHeight();
         }
-        xub.m31021i("No factory is available for message type: ".concat(cls.getName()));
-        return null;
     }
 
-    @Override // p000.y8e
-    public final boolean zzc(Class cls) {
-        for (int i = 0; i < 2; i++) {
-            if (((y8e[]) this.f41487a)[i].zzc(cls)) {
-                return true;
-            }
+    @Override // android.graphics.drawable.Drawable
+    public final int getIntrinsicWidth() {
+        switch (this.f42768a) {
+            case 0:
+                return this.f42770c + this.f42769b;
+            default:
+                return super.getIntrinsicWidth();
         }
-        return false;
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final int getOpacity() {
+        switch (this.f42768a) {
+            case 0:
+                return -2;
+            default:
+                return 0;
+        }
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void setAlpha(int i) {
+        switch (this.f42768a) {
+            case 0:
+                ((Paint) this.f42771d).setAlpha(i);
+                break;
+        }
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public final void setColorFilter(ColorFilter colorFilter) {
+        switch (this.f42768a) {
+            case 0:
+                ((Paint) this.f42771d).setColorFilter(colorFilter);
+                break;
+        }
+    }
+
+    /* renamed from: a */
+    private final void m16215a(int i) {
+    }
+
+    /* renamed from: b */
+    private final void m16216b(ColorFilter colorFilter) {
+    }
+
+    public m7e(int i, int i2) {
+        this.f42769b = i;
+        this.f42770c = i2;
     }
 }

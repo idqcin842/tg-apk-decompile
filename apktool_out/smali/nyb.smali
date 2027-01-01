@@ -1,0 +1,316 @@
+.class public final Lnyb;
+.super Lmyb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+
+# virtual methods
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 2
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    and-int/lit16 v0, v0, -0x801
+
+    .line 6
+    .line 7
+    iput v0, p0, Llyb;->flags:I
+
+    .line 8
+    .line 9
+    const/4 v1, 0x1
+
+    .line 10
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v0
+
+    .line 14
+    iput-boolean v0, p0, Llyb;->test:Z
+
+    .line 15
+    .line 16
+    iget v0, p0, Llyb;->flags:I
+
+    .line 17
+    .line 18
+    const/4 v1, 0x2
+
+    .line 19
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 20
+    .line 21
+    .line 22
+    move-result v0
+
+    .line 23
+    iput-boolean v0, p0, Llyb;->name_requested:Z
+
+    .line 24
+    .line 25
+    iget v0, p0, Llyb;->flags:I
+
+    .line 26
+    .line 27
+    const/4 v1, 0x4
+
+    .line 28
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 29
+    .line 30
+    .line 31
+    move-result v0
+
+    .line 32
+    iput-boolean v0, p0, Llyb;->phone_requested:Z
+
+    .line 33
+    .line 34
+    iget v0, p0, Llyb;->flags:I
+
+    .line 35
+    .line 36
+    const/16 v1, 0x8
+
+    .line 37
+    .line 38
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 39
+    .line 40
+    .line 41
+    move-result v0
+
+    .line 42
+    iput-boolean v0, p0, Llyb;->email_requested:Z
+
+    .line 43
+    .line 44
+    iget v0, p0, Llyb;->flags:I
+
+    .line 45
+    .line 46
+    const/16 v1, 0x10
+
+    .line 47
+    .line 48
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 49
+    .line 50
+    .line 51
+    move-result v0
+
+    .line 52
+    iput-boolean v0, p0, Llyb;->shipping_address_requested:Z
+
+    .line 53
+    .line 54
+    iget v0, p0, Llyb;->flags:I
+
+    .line 55
+    .line 56
+    const/16 v1, 0x20
+
+    .line 57
+    .line 58
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 59
+    .line 60
+    .line 61
+    move-result v0
+
+    .line 62
+    iput-boolean v0, p0, Llyb;->flexible:Z
+
+    .line 63
+    .line 64
+    iget v0, p0, Llyb;->flags:I
+
+    .line 65
+    .line 66
+    const/16 v1, 0x40
+
+    .line 67
+    .line 68
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 69
+    .line 70
+    .line 71
+    move-result v0
+
+    .line 72
+    iput-boolean v0, p0, Llyb;->phone_to_provider:Z
+
+    .line 73
+    .line 74
+    iget v0, p0, Llyb;->flags:I
+
+    .line 75
+    .line 76
+    const/16 v1, 0x80
+
+    .line 77
+    .line 78
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 79
+    .line 80
+    .line 81
+    move-result v0
+
+    .line 82
+    iput-boolean v0, p0, Llyb;->email_to_provider:Z
+
+    .line 83
+    .line 84
+    iget v0, p0, Llyb;->flags:I
+
+    .line 85
+    .line 86
+    const/16 v1, 0x200
+
+    .line 87
+    .line 88
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 89
+    .line 90
+    .line 91
+    move-result v0
+
+    .line 92
+    iput-boolean v0, p0, Llyb;->recurring:Z
+
+    .line 93
+    .line 94
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
+
+    .line 95
+    .line 96
+    .line 97
+    move-result-object v0
+
+    .line 98
+    iput-object v0, p0, Llyb;->currency:Ljava/lang/String;
+
+    .line 99
+    .line 100
+    new-instance v0, Lwod;
+
+    .line 101
+    .line 102
+    const/16 v1, 0x1b
+
+    .line 103
+    .line 104
+    invoke-direct {v0, v1}, Lwod;-><init>(B)V
+
+    .line 105
+    .line 106
+    .line 107
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
+
+    .line 108
+    .line 109
+    .line 110
+    move-result-object v0
+
+    .line 111
+    iput-object v0, p0, Llyb;->prices:Ljava/util/ArrayList;
+
+    .line 112
+    .line 113
+    iget v0, p0, Llyb;->flags:I
+
+    .line 114
+    .line 115
+    const/16 v1, 0x100
+
+    .line 116
+    .line 117
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 118
+    .line 119
+    .line 120
+    move-result v0
+
+    .line 121
+    if-eqz v0, :cond_0
+
+    .line 122
+    .line 123
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
+
+    .line 124
+    .line 125
+    .line 126
+    move-result-wide v0
+
+    .line 127
+    iput-wide v0, p0, Llyb;->max_tip_amount:J
+
+    .line 128
+    .line 129
+    invoke-static {p1, p2}, Lorg/telegram/tgnet/Vector;->deserializeLong(Lorg/telegram/tgnet/InputSerializedData;Z)Ljava/util/ArrayList;
+
+    .line 130
+    .line 131
+    .line 132
+    move-result-object v0
+
+    .line 133
+    iput-object v0, p0, Llyb;->suggested_tip_amounts:Ljava/util/ArrayList;
+
+    .line 134
+    .line 135
+    :cond_0
+    iget v0, p0, Llyb;->flags:I
+
+    .line 136
+    .line 137
+    const/16 v1, 0x400
+
+    .line 138
+    .line 139
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 140
+    .line 141
+    .line 142
+    move-result v0
+
+    .line 143
+    if-eqz v0, :cond_1
+
+    .line 144
+    .line 145
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
+
+    .line 146
+    .line 147
+    .line 148
+    move-result-object p1
+
+    .line 149
+    iput-object p1, p0, Llyb;->terms_url:Ljava/lang/String;
+
+    .line 150
+    .line 151
+    :cond_1
+    return-void
+.end method

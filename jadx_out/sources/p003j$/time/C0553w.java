@@ -8,28 +8,28 @@ import p003j$.time.zone.C0562h;
 import p003j$.time.zone.ZoneRules;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.time.w */
 /* loaded from: classes4.dex */
 public final class C0553w extends ZoneId {
 
     /* renamed from: d */
-    public static final /* synthetic */ int f32021d = 0;
+    public static final /* synthetic */ int f32043d = 0;
     private static final long serialVersionUID = 8386373296231747096L;
 
     /* renamed from: b */
-    public final String f32022b;
+    public final String f32044b;
 
     /* renamed from: c */
-    public final transient ZoneRules f32023c;
+    public final transient ZoneRules f32045c;
 
     public C0553w(String str, ZoneRules zoneRules) {
-        this.f32022b = str;
-        this.f32023c = zoneRules;
+        this.f32044b = str;
+        this.f32045c = zoneRules;
     }
 
     /* renamed from: C */
-    public static C0553w m12572C(String str, boolean z) {
+    public static C0553w m12520C(String str, boolean z) {
         ZoneRules zoneRules;
         Objects.requireNonNull(str, "zoneId");
         int length = str.length();
@@ -43,7 +43,7 @@ public final class C0553w extends ZoneId {
             }
         }
         try {
-            zoneRules = C0562h.m12588a(str);
+            zoneRules = C0562h.m12536a(str);
         } catch (C0560f e) {
             if (z) {
                 throw e;
@@ -63,19 +63,19 @@ public final class C0553w extends ZoneId {
 
     @Override // p003j$.time.ZoneId
     public final String getId() {
-        return this.f32022b;
+        return this.f32044b;
     }
 
     @Override // p003j$.time.ZoneId
     public final ZoneRules getRules() {
-        ZoneRules zoneRules = this.f32023c;
-        return zoneRules != null ? zoneRules : C0562h.m12588a(this.f32022b);
+        ZoneRules zoneRules = this.f32045c;
+        return zoneRules != null ? zoneRules : C0562h.m12536a(this.f32044b);
     }
 
     @Override // p003j$.time.ZoneId
     /* renamed from: x */
-    public final void mo12368x(DataOutput dataOutput) {
+    public final void mo12316x(DataOutput dataOutput) {
         dataOutput.writeByte(7);
-        dataOutput.writeUTF(this.f32022b);
+        dataOutput.writeUTF(this.f32044b);
     }
 }

@@ -1,35 +1,10 @@
 package p000;
 
-import android.graphics.Paint;
-import android.graphics.RectF;
-import java.util.ArrayList;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class lw9 {
-
+public final /* synthetic */ class lw9 implements owe {
+    @Override // p000.owe
     /* renamed from: a */
-    public final rq9 f40582a;
-
-    /* renamed from: b */
-    public final ArrayList f40583b = new ArrayList(50);
-
-    /* renamed from: c */
-    public final ArrayList f40584c = new ArrayList(50);
-
-    /* renamed from: d */
-    public final Paint f40585d;
-
-    /* renamed from: e */
-    public RectF f40586e;
-
-    /* renamed from: f */
-    public long f40587f;
-
-    public lw9(rq9 rq9Var) {
-        Paint paint = new Paint(1);
-        this.f40585d = paint;
-        this.f40582a = rq9Var;
-        paint.setStrokeWidth(AbstractC1097nl.m16645M(1.33f));
+    public final void mo4335a(Object obj, Object obj2, Object obj3) {
     }
 }

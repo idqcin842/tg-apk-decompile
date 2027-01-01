@@ -1,65 +1,54 @@
 package p000;
 
-import android.os.AsyncTask;
-import java.util.Locale;
-import org.telegram.p006ui.C1299p;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class w9b extends AsyncTask {
-
+public final class w9b implements pb3 {
+    @Override // p000.pb3
     /* renamed from: a */
-    public final /* synthetic */ String f79933a;
+    public final void mo14705a(n4e n4eVar, n4e n4eVar2, int i) {
+        v9b v9bVar = new v9b();
+        ih6 ih6Var = (ih6) n4eVar.f30491f;
+        while (ih6Var != null && ih6Var != n4eVar2) {
+            ih6 ih6Var2 = (ih6) ih6Var.f30491f;
+            v9bVar.m11855b(ih6Var);
+            ih6Var = ih6Var2;
+        }
+        v9bVar.m11860g();
+        ih6 ih6Var3 = (ih6) n4eVar.f30491f;
+        v9bVar.f30491f = ih6Var3;
+        if (ih6Var3 != null) {
+            ih6Var3.f30490e = v9bVar;
+        }
+        v9bVar.f30490e = n4eVar;
+        n4eVar.f30491f = v9bVar;
+        ih6 ih6Var4 = (ih6) n4eVar.f30487b;
+        v9bVar.f30487b = ih6Var4;
+        if (((ih6) v9bVar.f30491f) == null) {
+            ih6Var4.f30489d = v9bVar;
+        }
+    }
 
+    @Override // p000.pb3
     /* renamed from: b */
-    public final /* synthetic */ y91 f79934b;
+    public final char mo14706b() {
+        return '~';
+    }
 
+    @Override // p000.pb3
     /* renamed from: c */
-    public final /* synthetic */ wg4 f79935c;
+    public final int mo14707c() {
+        return 2;
+    }
 
+    @Override // p000.pb3
     /* renamed from: d */
-    public final /* synthetic */ am8 f79936d;
-
-    public w9b(am8 am8Var, String str, y91 y91Var, wg4 wg4Var) {
-        this.f79936d = am8Var;
-        this.f79933a = str;
-        this.f79934b = y91Var;
-        this.f79935c = wg4Var;
+    public final int mo14708d(ob3 ob3Var, ob3 ob3Var2) {
+        return (ob3Var.f50226g < 2 || ob3Var2.f50226g < 2) ? 0 : 2;
     }
 
-    @Override // android.os.AsyncTask
-    public final Object doInBackground(Object[] objArr) {
-        am8 am8Var = this.f79936d;
-        try {
-            efb m32230c = z9b.m32230c(jue.m13550a(this.f79934b), new bl3(this.f79933a));
-            Object obj = am8Var.f2379b;
-            return new x9b(m32230c, null);
-        } catch (aab e) {
-            Object obj2 = am8Var.f2379b;
-            return new x9b(null, e);
-        }
-    }
-
-    @Override // android.os.AsyncTask
-    public final void onPostExecute(Object obj) {
-        x9b x9bVar = (x9b) obj;
-        Object obj2 = this.f79936d.f2379b;
-        efb efbVar = x9bVar.f82953a;
-        wg4 wg4Var = this.f79935c;
-        if (efbVar != null) {
-            C1299p c1299p = (C1299p) wg4Var.f80484b;
-            if (c1299p.f54720R0) {
-                return;
-            }
-            c1299p.f54779x0 = String.format(Locale.US, "{\"type\":\"%1$s\", \"id\":\"%2$s\"}", (String) efbVar.f15401c, (String) efbVar.f15400b);
-            AbstractC1097nl.m16739e3(new my7(wg4Var, (byte) 2));
-            return;
-        }
-        aab aabVar = x9bVar.f82954b;
-        if (aabVar != null) {
-            wg4Var.m29523q0(aabVar);
-        } else {
-            wg4Var.m29523q0(new RuntimeException("Somehow got neither a token response or an error response"));
-        }
+    @Override // p000.pb3
+    /* renamed from: e */
+    public final char mo14709e() {
+        return '~';
     }
 }

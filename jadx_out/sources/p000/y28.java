@@ -1,38 +1,48 @@
 package p000;
 
 import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.Rect;
-import android.graphics.RectF;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
+import android.graphics.PorterDuff;
+import android.graphics.PorterDuffColorFilter;
+import android.widget.ImageView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class y28 extends cy6 {
+public final class y28 extends a38 {
 
-    /* renamed from: W */
-    public final /* synthetic */ d48 f85664W;
+    /* renamed from: K */
+    public int f88241K;
+
+    /* renamed from: L */
+    public final /* synthetic */ x38 f88242L;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public y28(d48 d48Var, Context context, long j, AbstractC1227e abstractC1227e, q13 q13Var) {
-        super(context, j, 0L, abstractC1227e, q13Var);
-        this.f85664W = d48Var;
+    public y28(x38 x38Var, Context context, s7e s7eVar) {
+        super(context, s7eVar);
+        this.f88242L = x38Var;
+        this.f88241K = 0;
     }
 
-    @Override // p000.cy6
-    /* renamed from: f */
-    public final void mo4721f(Canvas canvas, Rect rect, float f) {
-        d48 d48Var = this.f85664W;
-        C1435pp c1435pp = d48Var.f11319p1;
-        c1435pp.m22002l(getX(), -getY(), getX() + getMeasuredWidth(), (-getY()) + getMeasuredHeight());
-        RectF rectF = AbstractC1097nl.f46076P;
-        rectF.set(rect);
-        rectF.offset(0.0f, 0.0f);
-        canvas.drawRoundRect(rectF, f, f, (Paint) c1435pp.f57651a);
-        canvas.drawRoundRect(rectF, f, f, d48Var.f11216N1);
-        if (rectF.top < getMeasuredHeight() - 1) {
-            canvas.drawRect(0.0f, getMeasuredHeight(), getMeasuredWidth(), getMeasuredHeight() - 1, d48Var.f11262b0.mo2988e("paintDivider"));
+    @Override // p000.a38
+    /* renamed from: a */
+    public final void mo165a() {
+        x38 x38Var = this.f88242L;
+        if (x38Var.getParentActivity() != null) {
+            AbstractC0361gm.m8949p3(x38Var.getParentActivity(), x38Var.isLightStatusBar());
         }
+        int actionBarButtonColor = getActionBarButtonColor();
+        if (this.f88241K != actionBarButtonColor) {
+            ImageView imageView = x38Var.f84648N;
+            if (imageView != null) {
+                this.f88241K = actionBarButtonColor;
+                imageView.setColorFilter(new PorterDuffColorFilter(actionBarButtonColor, PorterDuff.Mode.SRC_IN));
+            }
+            ImageView imageView2 = x38Var.f84649O;
+            if (imageView2 != null) {
+                this.f88241K = actionBarButtonColor;
+                imageView2.setColorFilter(new PorterDuffColorFilter(actionBarButtonColor, PorterDuff.Mode.SRC_IN));
+            }
+        }
+        x38Var.m31568S0();
+        x38Var.m31562L0();
     }
 }

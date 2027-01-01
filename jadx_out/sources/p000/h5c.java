@@ -1,43 +1,31 @@
 package p000;
 
-import android.text.Selection;
-import android.text.Spannable;
-import android.text.method.LinkMovementMethod;
-import android.text.style.CharacterStyle;
-import android.view.MotionEvent;
-import android.widget.TextView;
-import org.telegram.p006ui.Components.UndoView;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class h5c extends LinkMovementMethod {
-
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public abstract class h5c extends TLObject {
     /* renamed from: a */
-    public final /* synthetic */ UndoView f26089a;
-
-    public h5c(UndoView undoView) {
-        this.f26089a = undoView;
-    }
-
-    @Override // android.text.method.LinkMovementMethod, android.text.method.ScrollingMovementMethod, android.text.method.BaseMovementMethod, android.text.method.MovementMethod
-    public final boolean onTouchEvent(TextView textView, Spannable spannable, MotionEvent motionEvent) {
-        CharacterStyle[] characterStyleArr;
-        try {
-            if (motionEvent.getAction() == 0 && ((characterStyleArr = (CharacterStyle[]) spannable.getSpans(textView.getSelectionStart(), textView.getSelectionEnd(), CharacterStyle.class)) == null || characterStyleArr.length == 0)) {
-                return false;
-            }
-            if (motionEvent.getAction() != 1) {
-                return super.onTouchEvent(textView, spannable, motionEvent);
-            }
-            CharacterStyle[] characterStyleArr2 = (CharacterStyle[]) spannable.getSpans(textView.getSelectionStart(), textView.getSelectionEnd(), CharacterStyle.class);
-            if (characterStyleArr2 != null && characterStyleArr2.length > 0) {
-                this.f26089a.mo9729b(characterStyleArr2[0]);
-            }
-            Selection.removeSelection(spannable);
-            return true;
-        } catch (Exception e) {
-            f84.m7252g(e);
-            return false;
+    public static h5c m10098a(InputSerializedData inputSerializedData, int i, boolean z) {
+        TLObject j5cVar;
+        switch (i) {
+            case -2096391452:
+                j5cVar = new j5c();
+                break;
+            case -1746354498:
+                j5cVar = new i5c();
+                break;
+            case -9666487:
+                j5cVar = new l5c();
+                break;
+            case 1863070943:
+                j5cVar = new k5c();
+                break;
+            default:
+                j5cVar = null;
+                break;
         }
+        return (h5c) TLObject.TLdeserialize("NotificationSound", j5cVar, inputSerializedData, i, z);
     }
 }

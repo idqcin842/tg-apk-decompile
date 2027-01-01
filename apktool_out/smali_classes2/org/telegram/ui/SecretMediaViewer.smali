@@ -1,9 +1,9 @@
 .class public Lorg/telegram/ui/SecretMediaViewer;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lvk7;
+.implements Ltm7;
 .implements Landroid/view/GestureDetector$OnGestureListener;
 .implements Landroid/view/GestureDetector$OnDoubleTapListener;
 
@@ -17,7 +17,7 @@
 
 
 # static fields
-.field public static volatile w1:Lorg/telegram/ui/SecretMediaViewer;
+.field public static volatile z1:Lorg/telegram/ui/SecretMediaViewer;
 
 
 # instance fields
@@ -29,215 +29,215 @@
 
 .field public D0:F
 
-.field public E:Lu98;
-
 .field public E0:F
-
-.field public F:Z
 
 .field public F0:F
 
-.field public G:Lw20;
+.field public G0:F
 
-.field public G0:[I
+.field public H:Lmb8;
 
-.field public H:Landroid/animation/AnimatorSet;
-
-.field public H0:Z
+.field public H0:F
 
 .field public I:Z
 
-.field public I0:J
+.field public I0:F
 
-.field public J:Z
+.field public J:Lv30;
 
-.field public J0:Landroid/animation/AnimatorSet;
+.field public J0:[I
 
-.field public K:Z
+.field public K:Landroid/animation/AnimatorSet;
 
-.field public K0:Landroid/view/GestureDetector;
+.field public K0:Z
 
 .field public L:Z
 
-.field public final L0:Landroid/view/animation/DecelerateInterpolator;
+.field public L0:J
 
-.field public M:Lop1;
+.field public M:Z
 
-.field public M0:F
+.field public M0:Landroid/animation/AnimatorSet;
 
-.field public N:I
+.field public N:Z
 
-.field public N0:F
+.field public N0:Landroid/view/GestureDetector;
 
-.field public O:I
+.field public O:Z
 
-.field public O0:F
+.field public final O0:Landroid/view/animation/DecelerateInterpolator;
 
-.field public P:Lxbc;
+.field public P:Lmp1;
 
 .field public P0:F
 
-.field public Q:Lbo8;
+.field public Q:I
 
 .field public Q0:F
 
-.field public R:Loia;
+.field public R:I
 
 .field public R0:F
 
-.field public S:Landroid/view/View;
+.field public S:Lb1f;
 
 .field public S0:F
 
-.field public T:Ltv9;
+.field public T:Lal8;
 
 .field public T0:F
 
-.field public U:Landroid/widget/ImageView;
+.field public U:Ldja;
 
 .field public U0:F
 
-.field public V:Lid8;
+.field public V:Landroid/view/View;
 
 .field public V0:F
 
-.field public W:Landroid/widget/FrameLayout;
+.field public W:Lsw9;
 
 .field public W0:F
 
-.field public X:Lc98;
+.field public X:Landroid/widget/ImageView;
 
 .field public X0:F
 
-.field public Y:Lqa8;
+.field public Y:Lze8;
 
-.field public Y0:Z
+.field public Y0:F
 
-.field public Z:Lca8;
+.field public Z:Landroid/widget/FrameLayout;
 
-.field public Z0:Z
+.field public Z0:F
 
 .field public a:I
 
-.field public a0:I
+.field public a0:Lua8;
 
-.field public a1:Z
+.field public a1:F
 
 .field private animationValue:F
 
 .field public b:Landroid/app/Activity;
 
-.field public b0:Z
+.field public b0:Lic8;
 
 .field public b1:Z
 
 .field public c:Landroid/view/WindowManager$LayoutParams;
 
-.field public c0:Z
+.field public c0:Lub8;
 
 .field public c1:Z
 
-.field public d:Ljy5;
+.field public d:Lxp5;
 
-.field public d0:F
+.field public d0:I
 
 .field public d1:Z
 
-.field public e:Lfu;
+.field public e:Lqw9;
 
-.field public e0:J
+.field public e0:Z
 
 .field public e1:Z
 
 .field public f:Landroid/view/View;
 
-.field public f0:Landroid/view/WindowInsets;
+.field public f0:Z
 
-.field public f1:Lrs9;
+.field public f1:Z
 
-.field public g0:Lw07;
+.field public g0:F
 
 .field public g1:Z
 
 .field public final h:Lorg/telegram/messenger/ImageReceiver;
 
-.field public h0:Lyj5;
+.field public h0:J
 
-.field public final h1:Llv9;
+.field public h1:Z
 
-.field public i0:Z
+.field public i0:Landroid/view/WindowInsets;
 
-.field public final i1:[I
+.field public i1:Ltt9;
 
-.field public j0:Z
+.field public j0:Lh27;
 
-.field public final j1:[I
+.field public j1:Z
 
-.field public final k0:Lorg/telegram/ui/SecretMediaViewer$PhotoBackgroundDrawable;
+.field public k0:Lhm5;
 
-.field public k1:Lky5;
+.field public final k1:Lkw9;
 
-.field public l0:B
+.field public l0:Z
 
-.field public l1:Z
+.field public final l1:[I
 
-.field public m0:J
+.field public m0:Z
 
-.field public m1:I
+.field public final m1:[I
 
-.field public n:Lsv9;
+.field public n:Lrw9;
 
-.field public n0:Ljava/lang/Runnable;
+.field public final n0:Lorg/telegram/ui/SecretMediaViewer$PhotoBackgroundDrawable;
 
-.field public n1:Z
+.field public n1:Lu06;
 
-.field public o0:Z
+.field public o0:B
 
-.field public o1:Ljava/lang/Runnable;
+.field public o1:Z
 
-.field public p0:F
+.field public p0:J
 
-.field public p1:Z
+.field public p1:I
 
-.field public q0:F
+.field public q0:Ljava/lang/Runnable;
 
-.field public final q1:Llv9;
+.field public q1:Z
 
-.field public r:Lxc5;
+.field public r:Lhf5;
 
-.field public r0:F
+.field public r0:Z
 
-.field public r1:[F
+.field public r1:Ljava/lang/Runnable;
 
 .field public s:Z
 
 .field public s0:F
 
-.field private s1:Landroid/graphics/Path;
+.field public s1:Z
 
 .field public t0:F
 
-.field public final t1:Lbn;
+.field public final t1:Lkw9;
 
 .field public u0:F
 
-.field public final u1:Lbn;
+.field public u1:[F
 
 .field public v0:F
 
-.field public v1:Z
+.field private v1:Landroid/graphics/Path;
 
 .field public w:J
 
 .field public w0:F
 
-.field public x:Lwx;
+.field public final w1:Lun;
+
+.field public x:Lny;
 
 .field public x0:F
+
+.field public final x1:Lun;
 
 .field public y:Landroid/view/TextureView;
 
 .field public y0:F
+
+.field public y1:Z
 
 .field public z0:F
 
@@ -271,7 +271,7 @@
     const/4 v0, 0x1
 
     .line 13
-    iput-boolean v0, p0, Lorg/telegram/ui/SecretMediaViewer;->j0:Z
+    iput-boolean v0, p0, Lorg/telegram/ui/SecretMediaViewer;->m0:Z
 
     .line 14
     .line 15
@@ -284,7 +284,7 @@
     .line 18
     .line 19
     .line 20
-    iput-object v1, p0, Lorg/telegram/ui/SecretMediaViewer;->k0:Lorg/telegram/ui/SecretMediaViewer$PhotoBackgroundDrawable;
+    iput-object v1, p0, Lorg/telegram/ui/SecretMediaViewer;->n0:Lorg/telegram/ui/SecretMediaViewer$PhotoBackgroundDrawable;
 
     .line 21
     .line 22
@@ -296,7 +296,7 @@
 
     .line 25
     .line 26
-    iput v1, p0, Lorg/telegram/ui/SecretMediaViewer;->x0:F
+    iput v1, p0, Lorg/telegram/ui/SecretMediaViewer;->A0:F
 
     .line 27
     .line 28
@@ -313,31 +313,31 @@
     .line 33
     .line 34
     .line 35
-    iput-object v2, p0, Lorg/telegram/ui/SecretMediaViewer;->L0:Landroid/view/animation/DecelerateInterpolator;
+    iput-object v2, p0, Lorg/telegram/ui/SecretMediaViewer;->O0:Landroid/view/animation/DecelerateInterpolator;
 
     .line 36
     .line 37
-    iput v1, p0, Lorg/telegram/ui/SecretMediaViewer;->N0:F
+    iput v1, p0, Lorg/telegram/ui/SecretMediaViewer;->Q0:F
 
     .line 38
     .line 39
-    iput-boolean v0, p0, Lorg/telegram/ui/SecretMediaViewer;->c1:Z
+    iput-boolean v0, p0, Lorg/telegram/ui/SecretMediaViewer;->f1:Z
 
     .line 40
     .line 41
-    new-instance v0, Llv9;
+    new-instance v0, Lkw9;
 
     .line 42
     .line 43
     const/4 v1, 0x2
 
     .line 44
-    invoke-direct {v0, p0, v1}, Llv9;-><init>(Lorg/telegram/ui/SecretMediaViewer;B)V
+    invoke-direct {v0, p0, v1}, Lkw9;-><init>(Lorg/telegram/ui/SecretMediaViewer;B)V
 
     .line 45
     .line 46
     .line 47
-    iput-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->h1:Llv9;
+    iput-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->k1:Lkw9;
 
     .line 48
     .line 49
@@ -348,7 +348,7 @@
 
     .line 51
     .line 52
-    iput-object v1, p0, Lorg/telegram/ui/SecretMediaViewer;->i1:[I
+    iput-object v1, p0, Lorg/telegram/ui/SecretMediaViewer;->l1:[I
 
     .line 53
     .line 54
@@ -356,23 +356,23 @@
 
     .line 55
     .line 56
-    iput-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->j1:[I
+    iput-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->m1:[I
 
     .line 57
     .line 58
-    new-instance v0, Llv9;
+    new-instance v0, Lkw9;
 
     .line 59
     .line 60
     const/4 v1, 0x3
 
     .line 61
-    invoke-direct {v0, p0, v1}, Llv9;-><init>(Lorg/telegram/ui/SecretMediaViewer;B)V
+    invoke-direct {v0, p0, v1}, Lkw9;-><init>(Lorg/telegram/ui/SecretMediaViewer;B)V
 
     .line 62
     .line 63
     .line 64
-    iput-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->q1:Llv9;
+    iput-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->t1:Lkw9;
 
     .line 65
     .line 66
@@ -385,11 +385,11 @@
     .line 69
     .line 70
     .line 71
-    iput-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->s1:Landroid/graphics/Path;
+    iput-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->v1:Landroid/graphics/Path;
 
     .line 72
     .line 73
-    new-instance v0, Lbn;
+    new-instance v0, Lun;
 
     .line 74
     .line 75
@@ -401,16 +401,16 @@
 
     .line 78
     .line 79
-    invoke-direct {v0, v1, v2}, Lbn;-><init>(Ljava/lang/String;B)V
+    invoke-direct {v0, v1, v2}, Lun;-><init>(Ljava/lang/String;B)V
 
     .line 80
     .line 81
     .line 82
-    iput-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->t1:Lbn;
+    iput-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->w1:Lun;
 
     .line 83
     .line 84
-    new-instance v0, Lbn;
+    new-instance v0, Lun;
 
     .line 85
     .line 86
@@ -422,12 +422,12 @@
 
     .line 89
     .line 90
-    invoke-direct {v0, v1, v2}, Lbn;-><init>(Ljava/lang/String;B)V
+    invoke-direct {v0, v1, v2}, Lun;-><init>(Ljava/lang/String;B)V
 
     .line 91
     .line 92
     .line 93
-    iput-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->u1:Lbn;
+    iput-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->x1:Lun;
 
     .line 94
     .line 95
@@ -438,7 +438,7 @@
     .locals 2
 
     .line 1
-    sget-object v0, Lorg/telegram/ui/SecretMediaViewer;->w1:Lorg/telegram/ui/SecretMediaViewer;
+    sget-object v0, Lorg/telegram/ui/SecretMediaViewer;->z1:Lorg/telegram/ui/SecretMediaViewer;
 
     .line 2
     .line 3
@@ -454,7 +454,7 @@
 
     .line 8
     :try_start_0
-    sget-object v0, Lorg/telegram/ui/SecretMediaViewer;->w1:Lorg/telegram/ui/SecretMediaViewer;
+    sget-object v0, Lorg/telegram/ui/SecretMediaViewer;->z1:Lorg/telegram/ui/SecretMediaViewer;
 
     .line 9
     .line 10
@@ -471,7 +471,7 @@
     .line 15
     .line 16
     .line 17
-    sput-object v0, Lorg/telegram/ui/SecretMediaViewer;->w1:Lorg/telegram/ui/SecretMediaViewer;
+    sput-object v0, Lorg/telegram/ui/SecretMediaViewer;->z1:Lorg/telegram/ui/SecretMediaViewer;
 
     .line 18
     .line 19
@@ -506,7 +506,7 @@
     .locals 1
 
     .line 1
-    sget-object v0, Lorg/telegram/ui/SecretMediaViewer;->w1:Lorg/telegram/ui/SecretMediaViewer;
+    sget-object v0, Lorg/telegram/ui/SecretMediaViewer;->z1:Lorg/telegram/ui/SecretMediaViewer;
 
     .line 2
     .line 3
@@ -533,7 +533,7 @@
     .locals 1
 
     .line 1
-    iget v0, p0, Lorg/telegram/ui/SecretMediaViewer;->x0:F
+    iget v0, p0, Lorg/telegram/ui/SecretMediaViewer;->A0:F
 
     .line 2
     .line 3
@@ -545,7 +545,7 @@
 
     .line 6
     .line 7
-    iget v0, p0, Lorg/telegram/ui/SecretMediaViewer;->v0:F
+    iget v0, p0, Lorg/telegram/ui/SecretMediaViewer;->y0:F
 
     .line 8
     .line 9
@@ -557,7 +557,7 @@
 
     .line 12
     .line 13
-    iget v0, p0, Lorg/telegram/ui/SecretMediaViewer;->w0:F
+    iget v0, p0, Lorg/telegram/ui/SecretMediaViewer;->z0:F
 
     .line 14
     .line 15
@@ -573,19 +573,19 @@
 
     .line 20
     :cond_0
-    iput-boolean p4, p0, Lorg/telegram/ui/SecretMediaViewer;->d1:Z
+    iput-boolean p4, p0, Lorg/telegram/ui/SecretMediaViewer;->g1:Z
 
     .line 21
     .line 22
-    iput p1, p0, Lorg/telegram/ui/SecretMediaViewer;->A0:F
+    iput p1, p0, Lorg/telegram/ui/SecretMediaViewer;->D0:F
 
     .line 23
     .line 24
-    iput p2, p0, Lorg/telegram/ui/SecretMediaViewer;->y0:F
+    iput p2, p0, Lorg/telegram/ui/SecretMediaViewer;->B0:F
 
     .line 25
     .line 26
-    iput p3, p0, Lorg/telegram/ui/SecretMediaViewer;->z0:F
+    iput p3, p0, Lorg/telegram/ui/SecretMediaViewer;->C0:F
 
     .line 27
     .line 28
@@ -597,7 +597,7 @@
     move-result-wide p1
 
     .line 32
-    iput-wide p1, p0, Lorg/telegram/ui/SecretMediaViewer;->I0:J
+    iput-wide p1, p0, Lorg/telegram/ui/SecretMediaViewer;->L0:J
 
     .line 33
     .line 34
@@ -610,7 +610,7 @@
     .line 37
     .line 38
     .line 39
-    iput-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->J0:Landroid/animation/AnimatorSet;
+    iput-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->M0:Landroid/animation/AnimatorSet;
 
     .line 40
     .line 41
@@ -657,11 +657,11 @@
     .line 60
     .line 61
     .line 62
-    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->J0:Landroid/animation/AnimatorSet;
+    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->M0:Landroid/animation/AnimatorSet;
 
     .line 63
     .line 64
-    iget-object p2, p0, Lorg/telegram/ui/SecretMediaViewer;->L0:Landroid/view/animation/DecelerateInterpolator;
+    iget-object p2, p0, Lorg/telegram/ui/SecretMediaViewer;->O0:Landroid/view/animation/DecelerateInterpolator;
 
     .line 65
     .line 66
@@ -670,7 +670,7 @@
     .line 67
     .line 68
     .line 69
-    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->J0:Landroid/animation/AnimatorSet;
+    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->M0:Landroid/animation/AnimatorSet;
 
     .line 70
     .line 71
@@ -683,18 +683,18 @@
     .line 74
     .line 75
     .line 76
-    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->J0:Landroid/animation/AnimatorSet;
+    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->M0:Landroid/animation/AnimatorSet;
 
     .line 77
     .line 78
-    new-instance p2, Lqv9;
+    new-instance p2, Lpw9;
 
     .line 79
     .line 80
     const/4 p3, 0x3
 
     .line 81
-    invoke-direct {p2, p0, p3}, Lqv9;-><init>(Lorg/telegram/ui/SecretMediaViewer;B)V
+    invoke-direct {p2, p0, p3}, Lpw9;-><init>(Lorg/telegram/ui/SecretMediaViewer;B)V
 
     .line 82
     .line 83
@@ -704,7 +704,7 @@
     .line 85
     .line 86
     .line 87
-    iget-object p0, p0, Lorg/telegram/ui/SecretMediaViewer;->J0:Landroid/animation/AnimatorSet;
+    iget-object p0, p0, Lorg/telegram/ui/SecretMediaViewer;->M0:Landroid/animation/AnimatorSet;
 
     .line 88
     .line 89
@@ -727,15 +727,15 @@
     .locals 5
 
     .line 1
-    iget v0, p0, Lorg/telegram/ui/SecretMediaViewer;->v0:F
+    iget v0, p0, Lorg/telegram/ui/SecretMediaViewer;->y0:F
 
     .line 2
     .line 3
-    iget v1, p0, Lorg/telegram/ui/SecretMediaViewer;->w0:F
+    iget v1, p0, Lorg/telegram/ui/SecretMediaViewer;->z0:F
 
     .line 4
     .line 5
-    iget v2, p0, Lorg/telegram/ui/SecretMediaViewer;->x0:F
+    iget v2, p0, Lorg/telegram/ui/SecretMediaViewer;->A0:F
 
     .line 6
     .line 7
@@ -744,11 +744,11 @@
     .line 8
     .line 9
     .line 10
-    iget v2, p0, Lorg/telegram/ui/SecretMediaViewer;->v0:F
+    iget v2, p0, Lorg/telegram/ui/SecretMediaViewer;->y0:F
 
     .line 11
     .line 12
-    iget v3, p0, Lorg/telegram/ui/SecretMediaViewer;->U0:F
+    iget v3, p0, Lorg/telegram/ui/SecretMediaViewer;->X0:F
 
     .line 13
     .line 14
@@ -760,7 +760,7 @@
 
     .line 17
     .line 18
-    iget v3, p0, Lorg/telegram/ui/SecretMediaViewer;->V0:F
+    iget v3, p0, Lorg/telegram/ui/SecretMediaViewer;->Y0:F
 
     .line 19
     .line 20
@@ -777,11 +777,11 @@
 
     .line 25
     :cond_1
-    iget v2, p0, Lorg/telegram/ui/SecretMediaViewer;->w0:F
+    iget v2, p0, Lorg/telegram/ui/SecretMediaViewer;->z0:F
 
     .line 26
     .line 27
-    iget v3, p0, Lorg/telegram/ui/SecretMediaViewer;->W0:F
+    iget v3, p0, Lorg/telegram/ui/SecretMediaViewer;->Z0:F
 
     .line 28
     .line 29
@@ -793,7 +793,7 @@
 
     .line 32
     .line 33
-    iget v3, p0, Lorg/telegram/ui/SecretMediaViewer;->X0:F
+    iget v3, p0, Lorg/telegram/ui/SecretMediaViewer;->a1:F
 
     .line 34
     .line 35
@@ -810,7 +810,7 @@
 
     .line 40
     :cond_3
-    iget v2, p0, Lorg/telegram/ui/SecretMediaViewer;->x0:F
+    iget v2, p0, Lorg/telegram/ui/SecretMediaViewer;->A0:F
 
     .line 41
     .line 42
@@ -841,7 +841,7 @@
 
     .line 7
     .line 8
-    iget-boolean v1, v0, Lorg/telegram/ui/SecretMediaViewer;->i0:Z
+    iget-boolean v1, v0, Lorg/telegram/ui/SecretMediaViewer;->l0:Z
 
     .line 9
     .line 10
@@ -849,7 +849,7 @@
 
     .line 11
     .line 12
-    iget-byte v1, v0, Lorg/telegram/ui/SecretMediaViewer;->l0:B
+    iget-byte v1, v0, Lorg/telegram/ui/SecretMediaViewer;->o0:B
 
     .line 13
     .line 14
@@ -860,7 +860,7 @@
 
     .line 16
     .line 17
-    iget-wide v4, v0, Lorg/telegram/ui/SecretMediaViewer;->m0:J
+    iget-wide v4, v0, Lorg/telegram/ui/SecretMediaViewer;->p0:J
 
     .line 18
     .line 19
@@ -895,7 +895,7 @@
 
     .line 33
     .line 34
-    iget-object v1, v0, Lorg/telegram/ui/SecretMediaViewer;->n0:Ljava/lang/Runnable;
+    iget-object v1, v0, Lorg/telegram/ui/SecretMediaViewer;->q0:Ljava/lang/Runnable;
 
     .line 35
     .line 36
@@ -908,17 +908,17 @@
     .line 39
     .line 40
     .line 41
-    iput-object v3, v0, Lorg/telegram/ui/SecretMediaViewer;->n0:Ljava/lang/Runnable;
+    iput-object v3, v0, Lorg/telegram/ui/SecretMediaViewer;->q0:Ljava/lang/Runnable;
 
     .line 42
     .line 43
     :cond_0
-    iput-byte v2, v0, Lorg/telegram/ui/SecretMediaViewer;->l0:B
+    iput-byte v2, v0, Lorg/telegram/ui/SecretMediaViewer;->o0:B
 
     .line 44
     .line 45
     :cond_1
-    iget-byte v1, v0, Lorg/telegram/ui/SecretMediaViewer;->l0:B
+    iget-byte v1, v0, Lorg/telegram/ui/SecretMediaViewer;->o0:B
 
     .line 46
     .line 47
@@ -926,7 +926,7 @@
 
     .line 48
     .line 49
-    iget-boolean v1, v0, Lorg/telegram/ui/SecretMediaViewer;->p1:Z
+    iget-boolean v1, v0, Lorg/telegram/ui/SecretMediaViewer;->s1:Z
 
     .line 50
     .line 51
@@ -950,11 +950,11 @@
 
     .line 59
     .line 60
-    iget-boolean v5, v0, Lorg/telegram/ui/SecretMediaViewer;->n1:Z
+    iget-boolean v5, v0, Lorg/telegram/ui/SecretMediaViewer;->q1:Z
 
     .line 61
     .line 62
-    invoke-static {v1, v5}, Lnl;->j3(Landroid/app/Activity;Z)V
+    invoke-static {v1, v5}, Lgm;->m3(Landroid/app/Activity;Z)V
 
     .line 63
     .line 64
@@ -963,7 +963,7 @@
 
     .line 66
     .line 67
-    iget v5, v0, Lorg/telegram/ui/SecretMediaViewer;->m1:I
+    iget v5, v0, Lorg/telegram/ui/SecretMediaViewer;->p1:I
 
     .line 68
     .line 69
@@ -979,7 +979,7 @@
     move-result-object v1
 
     .line 75
-    invoke-static {v1, v5, v4, v3}, Lnl;->r3(Landroid/view/Window;IZLrw1;)V
+    invoke-static {v1, v5, v4, v3}, Lgm;->u3(Landroid/view/Window;IZLtw1;)V
 
     .line 76
     .line 77
@@ -993,7 +993,7 @@
 
     .line 81
     .line 82
-    iget v6, v0, Lorg/telegram/ui/SecretMediaViewer;->m1:I
+    iget v6, v0, Lorg/telegram/ui/SecretMediaViewer;->p1:I
 
     .line 83
     .line 84
@@ -1026,14 +1026,14 @@
     move-result-object v1
 
     .line 98
-    invoke-static {v1, v6, v4, v3}, Lnl;->r3(Landroid/view/Window;IZLrw1;)V
+    invoke-static {v1, v6, v4, v3}, Lgm;->u3(Landroid/view/Window;IZLtw1;)V
 
     .line 99
     .line 100
     .line 101
     :cond_5
     :goto_0
-    iget-object v1, v0, Lorg/telegram/ui/SecretMediaViewer;->k1:Lky5;
+    iget-object v1, v0, Lorg/telegram/ui/SecretMediaViewer;->n1:Lu06;
 
     .line 102
     .line 103
@@ -1041,12 +1041,12 @@
 
     .line 104
     .line 105
-    invoke-virtual {v1}, Lky5;->a()V
+    invoke-virtual {v1}, Lu06;->a()V
 
     .line 106
     .line 107
     .line 108
-    iput-object v3, v0, Lorg/telegram/ui/SecretMediaViewer;->k1:Lky5;
+    iput-object v3, v0, Lorg/telegram/ui/SecretMediaViewer;->n1:Lu06;
 
     .line 109
     .line 110
@@ -1055,7 +1055,7 @@
 
     .line 111
     .line 112
-    invoke-static {v1}, Lzk7;->f(I)Lzk7;
+    invoke-static {v1}, Lxm7;->f(I)Lxm7;
 
     .line 113
     .line 114
@@ -1063,11 +1063,11 @@
     move-result-object v1
 
     .line 116
-    sget v5, Lzk7;->u:I
+    sget v5, Lxm7;->u:I
 
     .line 117
     .line 118
-    invoke-virtual {v1, v0, v5}, Lzk7;->n(Lvk7;I)V
+    invoke-virtual {v1, v0, v5}, Lxm7;->n(Ltm7;I)V
 
     .line 119
     .line 120
@@ -1076,7 +1076,7 @@
 
     .line 122
     .line 123
-    invoke-static {v1}, Lzk7;->f(I)Lzk7;
+    invoke-static {v1}, Lxm7;->f(I)Lxm7;
 
     .line 124
     .line 125
@@ -1084,11 +1084,11 @@
     move-result-object v1
 
     .line 127
-    sget v5, Lzk7;->m0:I
+    sget v5, Lxm7;->m0:I
 
     .line 128
     .line 129
-    invoke-virtual {v1, v0, v5}, Lzk7;->n(Lvk7;I)V
+    invoke-virtual {v1, v0, v5}, Lxm7;->n(Ltm7;I)V
 
     .line 130
     .line 131
@@ -1097,7 +1097,7 @@
 
     .line 133
     .line 134
-    invoke-static {v1}, Lzk7;->f(I)Lzk7;
+    invoke-static {v1}, Lxm7;->f(I)Lxm7;
 
     .line 135
     .line 136
@@ -1105,16 +1105,16 @@
     move-result-object v1
 
     .line 138
-    sget v5, Lzk7;->j0:I
+    sget v5, Lxm7;->j0:I
 
     .line 139
     .line 140
-    invoke-virtual {v1, v0, v5}, Lzk7;->n(Lvk7;I)V
+    invoke-virtual {v1, v0, v5}, Lxm7;->n(Ltm7;I)V
 
     .line 141
     .line 142
     .line 143
-    iput-boolean v2, v0, Lorg/telegram/ui/SecretMediaViewer;->j0:Z
+    iput-boolean v2, v0, Lorg/telegram/ui/SecretMediaViewer;->m0:Z
 
     .line 144
     .line 145
@@ -1123,7 +1123,7 @@
     .line 146
     .line 147
     .line 148
-    iget-object v6, v0, Lorg/telegram/ui/SecretMediaViewer;->M:Lop1;
+    iget-object v6, v0, Lorg/telegram/ui/SecretMediaViewer;->P:Lmp1;
 
     .line 149
     .line 150
@@ -1131,11 +1131,11 @@
 
     .line 151
     .line 152
-    iget-object v7, v0, Lorg/telegram/ui/SecretMediaViewer;->g0:Lw07;
+    iget-object v7, v0, Lorg/telegram/ui/SecretMediaViewer;->j0:Lh27;
 
     .line 153
     .line 154
-    iget-object v1, v7, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v1, v7, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 155
     .line 156
@@ -1179,7 +1179,7 @@
     const/4 v9, 0x0
 
     .line 174
-    invoke-virtual/range {v6 .. v11}, Lop1;->M(Lw07;Lorg/telegram/tgnet/TLRPC$FileLocation;IZZ)Lza8;
+    invoke-virtual/range {v6 .. v11}, Lmp1;->M(Lh27;Lorg/telegram/tgnet/TLRPC$FileLocation;IZZ)Lqc8;
 
     .line 175
     .line 176
@@ -1195,7 +1195,7 @@
 
     .line 180
     :goto_1
-    iget-object v5, v0, Lorg/telegram/ui/SecretMediaViewer;->E:Lu98;
+    iget-object v5, v0, Lorg/telegram/ui/SecretMediaViewer;->H:Lmb8;
 
     .line 181
     .line 182
@@ -1203,7 +1203,7 @@
 
     .line 183
     .line 184
-    invoke-virtual {v5}, Lu98;->f0()V
+    invoke-virtual {v5}, Lmb8;->f0()V
 
     .line 185
     .line 186
@@ -1212,7 +1212,7 @@
     const/4 v10, 0x3
 
     .line 188
-    iget-object v11, v0, Lorg/telegram/ui/SecretMediaViewer;->k0:Lorg/telegram/ui/SecretMediaViewer$PhotoBackgroundDrawable;
+    iget-object v11, v0, Lorg/telegram/ui/SecretMediaViewer;->n0:Lorg/telegram/ui/SecretMediaViewer$PhotoBackgroundDrawable;
 
     .line 189
     .line 190
@@ -1226,11 +1226,11 @@
 
     .line 193
     .line 194
-    iput-byte v10, v0, Lorg/telegram/ui/SecretMediaViewer;->l0:B
+    iput-byte v10, v0, Lorg/telegram/ui/SecretMediaViewer;->o0:B
 
     .line 195
     .line 196
-    iget-object v14, v0, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    iget-object v14, v0, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
 
     .line 197
     .line 198
@@ -1248,7 +1248,7 @@
     .line 204
     .line 205
     .line 206
-    iput-object v14, v0, Lorg/telegram/ui/SecretMediaViewer;->J0:Landroid/animation/AnimatorSet;
+    iput-object v14, v0, Lorg/telegram/ui/SecretMediaViewer;->M0:Landroid/animation/AnimatorSet;
 
     .line 207
     .line 208
@@ -1256,11 +1256,11 @@
 
     .line 209
     .line 210
-    iget-object v14, v1, Lza8;->a:Lorg/telegram/messenger/ImageReceiver;
+    iget-object v14, v1, Lqc8;->a:Lorg/telegram/messenger/ImageReceiver;
 
     .line 211
     .line 212
-    iget-object v15, v14, Lorg/telegram/messenger/ImageReceiver;->b0:Landroid/graphics/drawable/Drawable;
+    iget-object v15, v14, Lorg/telegram/messenger/ImageReceiver;->e0:Landroid/graphics/drawable/Drawable;
 
     .line 213
     .line 214
@@ -1292,7 +1292,7 @@
 
     .line 227
     :cond_9
-    iget-object v6, v14, Lorg/telegram/messenger/ImageReceiver;->n0:Landroid/graphics/drawable/Drawable;
+    iget-object v6, v14, Lorg/telegram/messenger/ImageReceiver;->q0:Landroid/graphics/drawable/Drawable;
 
     .line 228
     .line 229
@@ -1332,7 +1332,7 @@
 
     .line 244
     .line 245
-    iget-object v6, v0, Lorg/telegram/ui/SecretMediaViewer;->o1:Ljava/lang/Runnable;
+    iget-object v6, v0, Lorg/telegram/ui/SecretMediaViewer;->r1:Ljava/lang/Runnable;
 
     .line 246
     .line 247
@@ -1340,20 +1340,20 @@
 
     .line 248
     .line 249
-    iget-object v6, v1, Lza8;->a:Lorg/telegram/messenger/ImageReceiver;
+    iget-object v6, v1, Lqc8;->a:Lorg/telegram/messenger/ImageReceiver;
 
     .line 250
     .line 251
-    invoke-virtual {v6, v2, v4}, Lorg/telegram/messenger/ImageReceiver;->v0(ZZ)V
+    invoke-virtual {v6, v2, v4}, Lorg/telegram/messenger/ImageReceiver;->t0(ZZ)V
 
     .line 252
     .line 253
     .line 254
-    iget-object v6, v1, Lza8;->a:Lorg/telegram/messenger/ImageReceiver;
+    iget-object v6, v1, Lqc8;->a:Lorg/telegram/messenger/ImageReceiver;
 
     .line 255
     .line 256
-    iget-object v6, v6, Lorg/telegram/messenger/ImageReceiver;->Q0:Landroid/graphics/RectF;
+    iget-object v6, v6, Lorg/telegram/messenger/ImageReceiver;->T0:Landroid/graphics/RectF;
 
     .line 257
     .line 258
@@ -1383,7 +1383,7 @@
     sub-float/2addr v15, v7
 
     .line 270
-    sget-object v7, Lnl;->q:Landroid/graphics/Point;
+    sget-object v7, Lgm;->q:Landroid/graphics/Point;
 
     .line 271
     .line 272
@@ -1399,7 +1399,7 @@
 
     .line 277
     .line 278
-    sget v19, Lnl;->m:I
+    sget v19, Lgm;->m:I
 
     .line 279
     .line 280
@@ -1437,11 +1437,11 @@
     move-result v9
 
     .line 296
-    iput v9, v0, Lorg/telegram/ui/SecretMediaViewer;->A0:F
+    iput v9, v0, Lorg/telegram/ui/SecretMediaViewer;->D0:F
 
     .line 297
     .line 298
-    iget v9, v1, Lza8;->b:I
+    iget v9, v1, Lqc8;->b:I
 
     .line 299
     .line 300
@@ -1475,11 +1475,11 @@
     sub-float/2addr v14, v8
 
     .line 312
-    iput v14, v0, Lorg/telegram/ui/SecretMediaViewer;->y0:F
+    iput v14, v0, Lorg/telegram/ui/SecretMediaViewer;->B0:F
 
     .line 313
     .line 314
-    iget v8, v1, Lza8;->c:I
+    iget v8, v1, Lqc8;->c:I
 
     .line 315
     .line 316
@@ -1509,15 +1509,15 @@
     sub-float/2addr v9, v7
 
     .line 326
-    iput v9, v0, Lorg/telegram/ui/SecretMediaViewer;->z0:F
+    iput v9, v0, Lorg/telegram/ui/SecretMediaViewer;->C0:F
 
     .line 327
     .line 328
-    iget-object v7, v1, Lza8;->a:Lorg/telegram/messenger/ImageReceiver;
+    iget-object v7, v1, Lqc8;->a:Lorg/telegram/messenger/ImageReceiver;
 
     .line 329
     .line 330
-    iget v7, v7, Lorg/telegram/messenger/ImageReceiver;->L0:F
+    iget v7, v7, Lorg/telegram/messenger/ImageReceiver;->O0:F
 
     .line 331
     .line 332
@@ -1532,7 +1532,7 @@
     move-result v7
 
     .line 337
-    iput v7, v0, Lorg/telegram/ui/SecretMediaViewer;->F0:F
+    iput v7, v0, Lorg/telegram/ui/SecretMediaViewer;->I0:F
 
     .line 338
     .line 339
@@ -1540,11 +1540,11 @@
 
     .line 340
     .line 341
-    iget-object v8, v1, Lza8;->a:Lorg/telegram/messenger/ImageReceiver;
+    iget-object v8, v1, Lqc8;->a:Lorg/telegram/messenger/ImageReceiver;
 
     .line 342
     .line 343
-    iget v8, v8, Lorg/telegram/messenger/ImageReceiver;->M0:F
+    iget v8, v8, Lorg/telegram/messenger/ImageReceiver;->P0:F
 
     .line 344
     .line 345
@@ -1566,7 +1566,7 @@
 
     .line 352
     .line 353
-    iget-object v9, v1, Lza8;->d:Landroid/view/View;
+    iget-object v9, v1, Lqc8;->d:Landroid/view/View;
 
     .line 354
     .line 355
@@ -1582,7 +1582,7 @@
     int-to-float v9, v9
 
     .line 361
-    iget v10, v1, Lza8;->c:I
+    iget v10, v1, Lqc8;->c:I
 
     .line 362
     .line 363
@@ -1599,7 +1599,7 @@
     sub-float/2addr v9, v10
 
     .line 368
-    iget v10, v1, Lza8;->j:I
+    iget v10, v1, Lqc8;->j:I
 
     .line 369
     .line 370
@@ -1609,7 +1609,7 @@
     add-float/2addr v9, v10
 
     .line 372
-    iput v9, v0, Lorg/telegram/ui/SecretMediaViewer;->B0:F
+    iput v9, v0, Lorg/telegram/ui/SecretMediaViewer;->E0:F
 
     .line 373
     .line 374
@@ -1632,11 +1632,11 @@
     move-result v9
 
     .line 383
-    iput v9, v0, Lorg/telegram/ui/SecretMediaViewer;->B0:F
+    iput v9, v0, Lorg/telegram/ui/SecretMediaViewer;->E0:F
 
     .line 384
     .line 385
-    iget v9, v1, Lza8;->c:I
+    iget v9, v1, Lqc8;->c:I
 
     .line 386
     .line 387
@@ -1663,7 +1663,7 @@
 
     .line 395
     .line 396
-    iget-object v8, v1, Lza8;->d:Landroid/view/View;
+    iget-object v8, v1, Lqc8;->d:Landroid/view/View;
 
     .line 397
     .line 398
@@ -1684,7 +1684,7 @@
     sub-float/2addr v9, v6
 
     .line 405
-    iget v6, v1, Lza8;->i:I
+    iget v6, v1, Lqc8;->i:I
 
     .line 406
     .line 407
@@ -1694,7 +1694,7 @@
     add-float/2addr v9, v6
 
     .line 409
-    iput v9, v0, Lorg/telegram/ui/SecretMediaViewer;->C0:F
+    iput v9, v0, Lorg/telegram/ui/SecretMediaViewer;->F0:F
 
     .line 410
     .line 411
@@ -1714,11 +1714,11 @@
     move-result v6
 
     .line 419
-    iput v6, v0, Lorg/telegram/ui/SecretMediaViewer;->C0:F
+    iput v6, v0, Lorg/telegram/ui/SecretMediaViewer;->F0:F
 
     .line 420
     .line 421
-    iput v13, v0, Lorg/telegram/ui/SecretMediaViewer;->D0:F
+    iput v13, v0, Lorg/telegram/ui/SecretMediaViewer;->G0:F
 
     .line 422
     .line 423
@@ -1738,11 +1738,11 @@
     move-result v6
 
     .line 431
-    iput v6, v0, Lorg/telegram/ui/SecretMediaViewer;->D0:F
+    iput v6, v0, Lorg/telegram/ui/SecretMediaViewer;->G0:F
 
     .line 432
     .line 433
-    iput v13, v0, Lorg/telegram/ui/SecretMediaViewer;->E0:F
+    iput v13, v0, Lorg/telegram/ui/SecretMediaViewer;->H0:F
 
     .line 434
     .line 435
@@ -1762,7 +1762,7 @@
     move-result v6
 
     .line 443
-    iput v6, v0, Lorg/telegram/ui/SecretMediaViewer;->E0:F
+    iput v6, v0, Lorg/telegram/ui/SecretMediaViewer;->H0:F
 
     .line 444
     .line 445
@@ -1774,11 +1774,11 @@
     move-result-wide v6
 
     .line 449
-    iput-wide v6, v0, Lorg/telegram/ui/SecretMediaViewer;->I0:J
+    iput-wide v6, v0, Lorg/telegram/ui/SecretMediaViewer;->L0:J
 
     .line 450
     .line 451
-    iput-boolean v4, v0, Lorg/telegram/ui/SecretMediaViewer;->d1:Z
+    iput-boolean v4, v0, Lorg/telegram/ui/SecretMediaViewer;->g1:Z
 
     .line 452
     .line 453
@@ -1819,7 +1819,7 @@
 
     .line 468
     :goto_4
-    sget-object v6, Lnl;->q:Landroid/graphics/Point;
+    sget-object v6, Lgm;->q:Landroid/graphics/Point;
 
     .line 469
     .line 470
@@ -1827,14 +1827,14 @@
 
     .line 471
     .line 472
-    sget v7, Lnl;->m:I
+    sget v7, Lgm;->m:I
 
     .line 473
     .line 474
     add-int/2addr v6, v7
 
     .line 475
-    iget v7, v0, Lorg/telegram/ui/SecretMediaViewer;->w0:F
+    iget v7, v0, Lorg/telegram/ui/SecretMediaViewer;->z0:F
 
     .line 476
     .line 477
@@ -1861,12 +1861,12 @@
 
     .line 485
     :goto_6
-    iput v6, v0, Lorg/telegram/ui/SecretMediaViewer;->z0:F
+    iput v6, v0, Lorg/telegram/ui/SecretMediaViewer;->C0:F
 
     .line 486
     .line 487
     :goto_7
-    iput-boolean v2, v0, Lorg/telegram/ui/SecretMediaViewer;->H0:Z
+    iput-boolean v2, v0, Lorg/telegram/ui/SecretMediaViewer;->K0:Z
 
     .line 488
     .line 489
@@ -1875,7 +1875,7 @@
     .line 490
     .line 491
     .line 492
-    iget-boolean v6, v0, Lorg/telegram/ui/SecretMediaViewer;->K:Z
+    iget-boolean v6, v0, Lorg/telegram/ui/SecretMediaViewer;->N:Z
 
     .line 493
     .line 494
@@ -1883,7 +1883,7 @@
 
     .line 495
     .line 496
-    iget-object v8, v0, Lorg/telegram/ui/SecretMediaViewer;->u1:Lbn;
+    iget-object v8, v0, Lorg/telegram/ui/SecretMediaViewer;->x1:Lun;
 
     .line 497
     .line 498
@@ -1891,19 +1891,19 @@
 
     .line 499
     .line 500
-    iput-boolean v2, v0, Lorg/telegram/ui/SecretMediaViewer;->c0:Z
+    iput-boolean v2, v0, Lorg/telegram/ui/SecretMediaViewer;->f0:Z
 
     .line 501
     .line 502
-    iput-boolean v2, v0, Lorg/telegram/ui/SecretMediaViewer;->b0:Z
+    iput-boolean v2, v0, Lorg/telegram/ui/SecretMediaViewer;->e0:Z
 
     .line 503
     .line 504
-    iget-object v6, v0, Lorg/telegram/ui/SecretMediaViewer;->J0:Landroid/animation/AnimatorSet;
+    iget-object v6, v0, Lorg/telegram/ui/SecretMediaViewer;->M0:Landroid/animation/AnimatorSet;
 
     .line 505
     .line 506
-    sget-object v9, Leo;->d:Lbo;
+    sget-object v9, Lyo;->d:Lwo;
 
     .line 507
     .line 508
@@ -1940,7 +1940,7 @@
     move-result-object v8
 
     .line 525
-    iget-object v10, v0, Lorg/telegram/ui/SecretMediaViewer;->G:Lw20;
+    iget-object v10, v0, Lorg/telegram/ui/SecretMediaViewer;->J:Lv30;
 
     .line 526
     .line 527
@@ -1964,7 +1964,7 @@
     move-result-object v10
 
     .line 537
-    iget-object v14, v0, Lorg/telegram/ui/SecretMediaViewer;->Z:Lca8;
+    iget-object v14, v0, Lorg/telegram/ui/SecretMediaViewer;->c0:Lub8;
 
     .line 538
     .line 539
@@ -2008,7 +2008,7 @@
     move-result-object v13
 
     .line 559
-    iget-object v15, v0, Lorg/telegram/ui/SecretMediaViewer;->T:Ltv9;
+    iget-object v15, v0, Lorg/telegram/ui/SecretMediaViewer;->W:Lsw9;
 
     .line 560
     .line 561
@@ -2016,7 +2016,7 @@
 
     .line 562
     .line 563
-    iget-object v5, v15, Ltv9;->n:Lbn;
+    iget-object v5, v15, Lsw9;->n:Lun;
 
     .line 564
     .line 565
@@ -2036,7 +2036,7 @@
     move-result-object v3
 
     .line 573
-    iget-object v5, v0, Lorg/telegram/ui/SecretMediaViewer;->T:Ltv9;
+    iget-object v5, v0, Lorg/telegram/ui/SecretMediaViewer;->W:Lsw9;
 
     .line 574
     .line 575
@@ -2056,7 +2056,7 @@
     move-result-object v5
 
     .line 583
-    iget-object v15, v0, Lorg/telegram/ui/SecretMediaViewer;->r:Lxc5;
+    iget-object v15, v0, Lorg/telegram/ui/SecretMediaViewer;->r:Lhf5;
 
     .line 584
     .line 585
@@ -2088,7 +2088,7 @@
 
     .line 598
     .line 599
-    iget-object v15, v0, Lorg/telegram/ui/SecretMediaViewer;->t1:Lbn;
+    iget-object v15, v0, Lorg/telegram/ui/SecretMediaViewer;->w1:Lun;
 
     .line 600
     .line 601
@@ -2170,15 +2170,15 @@
 
     .line 639
     .line 640
-    iput-boolean v4, v2, Lorg/telegram/messenger/ImageReceiver;->m1:Z
+    iput-boolean v4, v2, Lorg/telegram/messenger/ImageReceiver;->o1:Z
 
     .line 641
     .line 642
-    iget-object v3, v0, Lorg/telegram/ui/SecretMediaViewer;->J0:Landroid/animation/AnimatorSet;
+    iget-object v3, v0, Lorg/telegram/ui/SecretMediaViewer;->M0:Landroid/animation/AnimatorSet;
 
     .line 643
     .line 644
-    sget-object v5, Leo;->d:Lbo;
+    sget-object v5, Lyo;->d:Lwo;
 
     .line 645
     .line 646
@@ -2215,7 +2215,7 @@
     move-result-object v6
 
     .line 663
-    iget-object v8, v0, Lorg/telegram/ui/SecretMediaViewer;->G:Lw20;
+    iget-object v8, v0, Lorg/telegram/ui/SecretMediaViewer;->J:Lv30;
 
     .line 664
     .line 665
@@ -2239,7 +2239,7 @@
     move-result-object v8
 
     .line 675
-    iget-object v10, v0, Lorg/telegram/ui/SecretMediaViewer;->Z:Lca8;
+    iget-object v10, v0, Lorg/telegram/ui/SecretMediaViewer;->c0:Lub8;
 
     .line 676
     .line 677
@@ -2279,11 +2279,11 @@
     move-result-object v11
 
     .line 695
-    iget-object v13, v0, Lorg/telegram/ui/SecretMediaViewer;->T:Ltv9;
+    iget-object v13, v0, Lorg/telegram/ui/SecretMediaViewer;->W:Lsw9;
 
     .line 696
     .line 697
-    iget-object v14, v13, Ltv9;->n:Lbn;
+    iget-object v14, v13, Lsw9;->n:Lun;
 
     .line 698
     .line 699
@@ -2303,7 +2303,7 @@
     move-result-object v13
 
     .line 707
-    iget-object v14, v0, Lorg/telegram/ui/SecretMediaViewer;->T:Ltv9;
+    iget-object v14, v0, Lorg/telegram/ui/SecretMediaViewer;->W:Lsw9;
 
     .line 708
     .line 709
@@ -2323,7 +2323,7 @@
     move-result-object v14
 
     .line 717
-    iget-object v15, v0, Lorg/telegram/ui/SecretMediaViewer;->r:Lxc5;
+    iget-object v15, v0, Lorg/telegram/ui/SecretMediaViewer;->r:Lhf5;
 
     .line 718
     .line 719
@@ -2347,7 +2347,7 @@
     move-result-object v9
 
     .line 729
-    sget-object v12, Leo;->c:Lbn;
+    sget-object v12, Lyo;->c:Lun;
 
     .line 730
     .line 731
@@ -2413,7 +2413,7 @@
     .line 761
     .line 762
     :goto_8
-    new-instance v2, Llv9;
+    new-instance v2, Lkw9;
 
     .line 763
     .line 764
@@ -2421,16 +2421,16 @@
 
     .line 765
     .line 766
-    invoke-direct {v2, v0, v1, v3}, Llv9;-><init>(Lorg/telegram/ui/SecretMediaViewer;Lza8;B)V
+    invoke-direct {v2, v0, v1, v3}, Lkw9;-><init>(Lorg/telegram/ui/SecretMediaViewer;Lqc8;B)V
 
     .line 767
     .line 768
     .line 769
-    iput-object v2, v0, Lorg/telegram/ui/SecretMediaViewer;->n0:Ljava/lang/Runnable;
+    iput-object v2, v0, Lorg/telegram/ui/SecretMediaViewer;->q0:Ljava/lang/Runnable;
 
     .line 770
     .line 771
-    iget-object v2, v0, Lorg/telegram/ui/SecretMediaViewer;->J0:Landroid/animation/AnimatorSet;
+    iget-object v2, v0, Lorg/telegram/ui/SecretMediaViewer;->M0:Landroid/animation/AnimatorSet;
 
     .line 772
     .line 773
@@ -2448,7 +2448,7 @@
     .line 779
     .line 780
     .line 781
-    iget-object v2, v0, Lorg/telegram/ui/SecretMediaViewer;->J0:Landroid/animation/AnimatorSet;
+    iget-object v2, v0, Lorg/telegram/ui/SecretMediaViewer;->M0:Landroid/animation/AnimatorSet;
 
     .line 782
     .line 783
@@ -2461,19 +2461,19 @@
     .line 786
     .line 787
     .line 788
-    iget-object v2, v0, Lorg/telegram/ui/SecretMediaViewer;->J0:Landroid/animation/AnimatorSet;
+    iget-object v2, v0, Lorg/telegram/ui/SecretMediaViewer;->M0:Landroid/animation/AnimatorSet;
 
     .line 789
     .line 790
-    new-instance v3, Ln98;
+    new-instance v3, Lf08;
 
     .line 791
     .line 792
-    const/16 v5, 0xe
+    const/16 v5, 0x10
 
     .line 793
     .line 794
-    invoke-direct {v3, v0, v1, v5}, Ln98;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v3, v0, v1, v5}, Lf08;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 795
     .line 796
@@ -2491,11 +2491,11 @@
     move-result-wide v1
 
     .line 804
-    iput-wide v1, v0, Lorg/telegram/ui/SecretMediaViewer;->m0:J
+    iput-wide v1, v0, Lorg/telegram/ui/SecretMediaViewer;->p0:J
 
     .line 805
     .line 806
-    iget-object v1, v0, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    iget-object v1, v0, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
 
     .line 807
     .line 808
@@ -2511,7 +2511,7 @@
     .line 812
     .line 813
     .line 814
-    iget-object v1, v0, Lorg/telegram/ui/SecretMediaViewer;->J0:Landroid/animation/AnimatorSet;
+    iget-object v1, v0, Lorg/telegram/ui/SecretMediaViewer;->M0:Landroid/animation/AnimatorSet;
 
     .line 815
     .line 816
@@ -2573,7 +2573,7 @@
     .line 843
     .line 844
     .line 845
-    iget-object v5, v0, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    iget-object v5, v0, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
 
     .line 846
     .line 847
@@ -2602,7 +2602,7 @@
     move-result-object v5
 
     .line 860
-    iget-object v6, v0, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    iget-object v6, v0, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
 
     .line 861
     .line 862
@@ -2626,7 +2626,7 @@
     move-result-object v6
 
     .line 872
-    sget-object v7, Leo;->d:Lbo;
+    sget-object v7, Lyo;->d:Lwo;
 
     .line 873
     .line 874
@@ -2646,7 +2646,7 @@
     move-result-object v7
 
     .line 882
-    iget-object v8, v0, Lorg/telegram/ui/SecretMediaViewer;->G:Lw20;
+    iget-object v8, v0, Lorg/telegram/ui/SecretMediaViewer;->J:Lv30;
 
     .line 883
     .line 884
@@ -2670,7 +2670,7 @@
     move-result-object v8
 
     .line 894
-    iget-object v10, v0, Lorg/telegram/ui/SecretMediaViewer;->Z:Lca8;
+    iget-object v10, v0, Lorg/telegram/ui/SecretMediaViewer;->c0:Lub8;
 
     .line 895
     .line 896
@@ -2710,11 +2710,11 @@
     move-result-object v11
 
     .line 914
-    iget-object v12, v0, Lorg/telegram/ui/SecretMediaViewer;->T:Ltv9;
+    iget-object v12, v0, Lorg/telegram/ui/SecretMediaViewer;->W:Lsw9;
 
     .line 915
     .line 916
-    iget-object v13, v12, Ltv9;->n:Lbn;
+    iget-object v13, v12, Lsw9;->n:Lun;
 
     .line 917
     .line 918
@@ -2734,7 +2734,7 @@
     move-result-object v12
 
     .line 926
-    iget-object v13, v0, Lorg/telegram/ui/SecretMediaViewer;->T:Ltv9;
+    iget-object v13, v0, Lorg/telegram/ui/SecretMediaViewer;->W:Lsw9;
 
     .line 927
     .line 928
@@ -2802,20 +2802,20 @@
     .line 958
     .line 959
     .line 960
-    iput-byte v3, v0, Lorg/telegram/ui/SecretMediaViewer;->l0:B
+    iput-byte v3, v0, Lorg/telegram/ui/SecretMediaViewer;->o0:B
 
     .line 961
     .line 962
-    new-instance v5, Llv9;
+    new-instance v5, Lkw9;
 
     .line 963
     .line 964
-    invoke-direct {v5, v0, v1, v4}, Llv9;-><init>(Lorg/telegram/ui/SecretMediaViewer;Lza8;B)V
+    invoke-direct {v5, v0, v1, v4}, Lkw9;-><init>(Lorg/telegram/ui/SecretMediaViewer;Lqc8;B)V
 
     .line 965
     .line 966
     .line 967
-    iput-object v5, v0, Lorg/telegram/ui/SecretMediaViewer;->n0:Ljava/lang/Runnable;
+    iput-object v5, v0, Lorg/telegram/ui/SecretMediaViewer;->q0:Ljava/lang/Runnable;
 
     .line 968
     .line 969
@@ -2828,11 +2828,11 @@
     .line 972
     .line 973
     .line 974
-    new-instance v1, Lqv9;
+    new-instance v1, Lpw9;
 
     .line 975
     .line 976
-    invoke-direct {v1, v0, v3}, Lqv9;-><init>(Lorg/telegram/ui/SecretMediaViewer;B)V
+    invoke-direct {v1, v0, v3}, Lpw9;-><init>(Lorg/telegram/ui/SecretMediaViewer;B)V
 
     .line 977
     .line 978
@@ -2850,11 +2850,11 @@
     move-result-wide v5
 
     .line 986
-    iput-wide v5, v0, Lorg/telegram/ui/SecretMediaViewer;->m0:J
+    iput-wide v5, v0, Lorg/telegram/ui/SecretMediaViewer;->p0:J
 
     .line 987
     .line 988
-    iget-object v1, v0, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    iget-object v1, v0, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
 
     .line 989
     .line 990
@@ -2872,7 +2872,7 @@
     .line 996
     .line 997
     :goto_9
-    iget-object v1, v0, Lorg/telegram/ui/SecretMediaViewer;->o1:Ljava/lang/Runnable;
+    iget-object v1, v0, Lorg/telegram/ui/SecretMediaViewer;->r1:Ljava/lang/Runnable;
 
     .line 998
     .line 999
@@ -2885,7 +2885,7 @@
     .line 1002
     .line 1003
     .line 1004
-    iput-object v5, v0, Lorg/telegram/ui/SecretMediaViewer;->o1:Ljava/lang/Runnable;
+    iput-object v5, v0, Lorg/telegram/ui/SecretMediaViewer;->r1:Ljava/lang/Runnable;
 
     .line 1005
     .line 1006
@@ -2899,21 +2899,12 @@
     .line 1008
     return v3
 
-    .line 1009
     :array_0
     .array-data 4
         0x0
         0x3f800000    # 1.0f
     .end array-data
 
-    .line 1010
-    .line 1011
-    .line 1012
-    .line 1013
-    .line 1014
-    .line 1015
-    .line 1016
-    .line 1017
     :array_1
     .array-data 4
         0x0
@@ -2925,7 +2916,7 @@
     .locals 7
 
     .line 1
-    sget p2, Lzk7;->u:I
+    sget p2, Lxm7;->u:I
 
     .line 2
     .line 3
@@ -2962,7 +2953,7 @@
 
     .line 17
     .line 18
-    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->g0:Lw07;
+    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->j0:Lh27;
 
     .line 19
     .line 20
@@ -3006,11 +2997,11 @@
 
     .line 39
     .line 40
-    iget-object p2, p0, Lorg/telegram/ui/SecretMediaViewer;->g0:Lw07;
+    iget-object p2, p0, Lorg/telegram/ui/SecretMediaViewer;->j0:Lh27;
 
     .line 41
     .line 42
-    invoke-virtual {p2}, Lw07;->f1()I
+    invoke-virtual {p2}, Lh27;->j1()I
 
     .line 43
     .line 44
@@ -3038,7 +3029,7 @@
 
     .line 55
     .line 56
-    iget-boolean p1, p0, Lorg/telegram/ui/SecretMediaViewer;->K:Z
+    iget-boolean p1, p0, Lorg/telegram/ui/SecretMediaViewer;->N:Z
 
     .line 57
     .line 58
@@ -3046,7 +3037,7 @@
 
     .line 59
     .line 60
-    iget-boolean p1, p0, Lorg/telegram/ui/SecretMediaViewer;->I:Z
+    iget-boolean p1, p0, Lorg/telegram/ui/SecretMediaViewer;->L:Z
 
     .line 61
     .line 62
@@ -3054,7 +3045,7 @@
 
     .line 63
     .line 64
-    iput-boolean v1, p0, Lorg/telegram/ui/SecretMediaViewer;->J:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/SecretMediaViewer;->M:Z
 
     .line 65
     .line 66
@@ -3074,7 +3065,7 @@
 
     .line 72
     .line 73
-    iput-boolean v1, p0, Lorg/telegram/ui/SecretMediaViewer;->g1:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/SecretMediaViewer;->j1:Z
 
     .line 74
     .line 75
@@ -3082,7 +3073,7 @@
 
     .line 76
     :cond_1
-    sget p2, Lzk7;->j0:I
+    sget p2, Lxm7;->j0:I
 
     .line 77
     .line 78
@@ -3090,7 +3081,7 @@
 
     .line 79
     .line 80
-    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->g0:Lw07;
+    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->j0:Lh27;
 
     .line 81
     .line 82
@@ -3098,7 +3089,7 @@
 
     .line 83
     .line 84
-    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->n:Lsv9;
+    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->n:Lrw9;
 
     .line 85
     .line 86
@@ -3217,11 +3208,11 @@
     int-to-long v3, v3
 
     .line 141
-    iget-object v5, p0, Lorg/telegram/ui/SecretMediaViewer;->g0:Lw07;
+    iget-object v5, p0, Lorg/telegram/ui/SecretMediaViewer;->j0:Lh27;
 
     .line 142
     .line 143
-    invoke-virtual {v5}, Lw07;->f1()I
+    invoke-virtual {v5}, Lh27;->j1()I
 
     .line 144
     .line 145
@@ -3240,11 +3231,11 @@
 
     .line 151
     .line 152
-    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->g0:Lw07;
+    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->j0:Lh27;
 
     .line 153
     .line 154
-    iget-object p1, p1, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object p1, p1, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 155
     .line 156
@@ -3252,7 +3243,7 @@
 
     .line 157
     .line 158
-    iget-object p0, p0, Lorg/telegram/ui/SecretMediaViewer;->n:Lsv9;
+    iget-object p0, p0, Lorg/telegram/ui/SecretMediaViewer;->n:Lrw9;
 
     .line 159
     .line 160
@@ -3281,7 +3272,7 @@
 
     .line 170
     :cond_4
-    sget p2, Lzk7;->m0:I
+    sget p2, Lxm7;->m0:I
 
     .line 171
     .line 172
@@ -3297,11 +3288,11 @@
 
     .line 177
     .line 178
-    iget-object p2, p0, Lorg/telegram/ui/SecretMediaViewer;->g0:Lw07;
+    iget-object p2, p0, Lorg/telegram/ui/SecretMediaViewer;->j0:Lh27;
 
     .line 179
     .line 180
-    invoke-virtual {p2}, Lw07;->f1()I
+    invoke-virtual {p2}, Lh27;->j1()I
 
     .line 181
     .line 182
@@ -3317,7 +3308,7 @@
 
     .line 187
     .line 188
-    iget-boolean p1, p0, Lorg/telegram/ui/SecretMediaViewer;->K:Z
+    iget-boolean p1, p0, Lorg/telegram/ui/SecretMediaViewer;->N:Z
 
     .line 189
     .line 190
@@ -3325,7 +3316,7 @@
 
     .line 191
     .line 192
-    iget-boolean p1, p0, Lorg/telegram/ui/SecretMediaViewer;->I:Z
+    iget-boolean p1, p0, Lorg/telegram/ui/SecretMediaViewer;->L:Z
 
     .line 193
     .line 194
@@ -3333,7 +3324,7 @@
 
     .line 195
     .line 196
-    iput-boolean v1, p0, Lorg/telegram/ui/SecretMediaViewer;->J:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/SecretMediaViewer;->M:Z
 
     .line 197
     .line 198
@@ -3353,7 +3344,7 @@
 
     .line 204
     .line 205
-    iput-boolean v1, p0, Lorg/telegram/ui/SecretMediaViewer;->g1:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/SecretMediaViewer;->j1:Z
 
     .line 206
     .line 207
@@ -3365,11 +3356,11 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->f0:Landroid/view/WindowInsets;
+    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->i0:Landroid/view/WindowInsets;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->f0:Landroid/view/WindowInsets;
+    iput-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->i0:Landroid/view/WindowInsets;
 
     .line 4
     .line 5
@@ -3406,7 +3397,7 @@
     .line 20
     .line 21
     :cond_0
-    iget-object p0, p0, Lorg/telegram/ui/SecretMediaViewer;->d:Ljy5;
+    iget-object p0, p0, Lorg/telegram/ui/SecretMediaViewer;->d:Lxp5;
 
     .line 22
     .line 23
@@ -3459,7 +3450,7 @@
 
     .line 4
     .line 5
-    iget-boolean v2, v0, Lorg/telegram/ui/SecretMediaViewer;->i0:Z
+    iget-boolean v2, v0, Lorg/telegram/ui/SecretMediaViewer;->l0:Z
 
     .line 6
     .line 7
@@ -3471,7 +3462,7 @@
 
     .line 10
     :cond_0
-    iget-object v2, v0, Lorg/telegram/ui/SecretMediaViewer;->J0:Landroid/animation/AnimatorSet;
+    iget-object v2, v0, Lorg/telegram/ui/SecretMediaViewer;->M0:Landroid/animation/AnimatorSet;
 
     .line 11
     .line 12
@@ -3482,11 +3473,11 @@
 
     .line 14
     .line 15
-    iget-object v2, v0, Lorg/telegram/ui/SecretMediaViewer;->f1:Lrs9;
+    iget-object v2, v0, Lorg/telegram/ui/SecretMediaViewer;->i1:Ltt9;
 
     .line 16
     .line 17
-    iget-boolean v7, v2, Lrs9;->q:Z
+    iget-boolean v7, v2, Ltt9;->q:Z
 
     .line 18
     .line 19
@@ -3494,17 +3485,17 @@
 
     .line 20
     .line 21
-    invoke-virtual {v2}, Lrs9;->a()V
+    invoke-virtual {v2}, Ltt9;->a()V
 
     .line 22
     .line 23
     .line 24
     :cond_1
-    iget v2, v0, Lorg/telegram/ui/SecretMediaViewer;->x0:F
+    iget v2, v0, Lorg/telegram/ui/SecretMediaViewer;->A0:F
 
     .line 25
     .line 26
-    iget v7, v0, Lorg/telegram/ui/SecretMediaViewer;->A0:F
+    iget v7, v0, Lorg/telegram/ui/SecretMediaViewer;->D0:F
 
     .line 27
     .line 28
@@ -3522,15 +3513,15 @@
     add-float/2addr v8, v2
 
     .line 34
-    iget v10, v0, Lorg/telegram/ui/SecretMediaViewer;->w0:F
+    iget v10, v0, Lorg/telegram/ui/SecretMediaViewer;->z0:F
 
     .line 35
     .line 36
-    iget v11, v0, Lorg/telegram/ui/SecretMediaViewer;->z0:F
+    iget v11, v0, Lorg/telegram/ui/SecretMediaViewer;->C0:F
 
     .line 37
     .line 38
-    invoke-static {v11, v10, v9, v10}, Lxf4;->z(FFFF)F
+    invoke-static {v11, v10, v9, v10}, Lhb4;->A(FFFF)F
 
     .line 39
     .line 40
@@ -3538,15 +3529,15 @@
     move-result v10
 
     .line 42
-    iget v11, v0, Lorg/telegram/ui/SecretMediaViewer;->v0:F
+    iget v11, v0, Lorg/telegram/ui/SecretMediaViewer;->y0:F
 
     .line 43
     .line 44
-    iget v12, v0, Lorg/telegram/ui/SecretMediaViewer;->y0:F
+    iget v12, v0, Lorg/telegram/ui/SecretMediaViewer;->B0:F
 
     .line 45
     .line 46
-    invoke-static {v12, v11, v9, v11}, Lxf4;->z(FFFF)F
+    invoke-static {v12, v11, v9, v11}, Lhb4;->A(FFFF)F
 
     .line 47
     .line 48
@@ -3554,15 +3545,15 @@
     move-result v12
 
     .line 50
-    iget v13, v0, Lorg/telegram/ui/SecretMediaViewer;->q0:F
+    iget v13, v0, Lorg/telegram/ui/SecretMediaViewer;->t0:F
 
     .line 51
     .line 52
-    iget v14, v0, Lorg/telegram/ui/SecretMediaViewer;->B0:F
+    iget v14, v0, Lorg/telegram/ui/SecretMediaViewer;->E0:F
 
     .line 53
     .line 54
-    invoke-static {v14, v13, v9, v13}, Lxf4;->z(FFFF)F
+    invoke-static {v14, v13, v9, v13}, Lhb4;->A(FFFF)F
 
     .line 55
     .line 56
@@ -3570,15 +3561,15 @@
     move-result v13
 
     .line 58
-    iget v14, v0, Lorg/telegram/ui/SecretMediaViewer;->r0:F
+    iget v14, v0, Lorg/telegram/ui/SecretMediaViewer;->u0:F
 
     .line 59
     .line 60
-    iget v15, v0, Lorg/telegram/ui/SecretMediaViewer;->C0:F
+    iget v15, v0, Lorg/telegram/ui/SecretMediaViewer;->F0:F
 
     .line 61
     .line 62
-    invoke-static {v15, v14, v9, v14}, Lxf4;->z(FFFF)F
+    invoke-static {v15, v14, v9, v14}, Lhb4;->A(FFFF)F
 
     .line 63
     .line 64
@@ -3586,7 +3577,7 @@
     move-result v14
 
     .line 66
-    iget v15, v0, Lorg/telegram/ui/SecretMediaViewer;->s0:F
+    iget v15, v0, Lorg/telegram/ui/SecretMediaViewer;->v0:F
 
     .line 67
     .line 68
@@ -3594,11 +3585,11 @@
 
     .line 69
     .line 70
-    iget v3, v0, Lorg/telegram/ui/SecretMediaViewer;->D0:F
+    iget v3, v0, Lorg/telegram/ui/SecretMediaViewer;->G0:F
 
     .line 71
     .line 72
-    invoke-static {v3, v15, v9, v15}, Lxf4;->z(FFFF)F
+    invoke-static {v3, v15, v9, v15}, Lhb4;->A(FFFF)F
 
     .line 73
     .line 74
@@ -3606,7 +3597,7 @@
     move-result v3
 
     .line 76
-    iget v15, v0, Lorg/telegram/ui/SecretMediaViewer;->t0:F
+    iget v15, v0, Lorg/telegram/ui/SecretMediaViewer;->w0:F
 
     .line 77
     .line 78
@@ -3614,11 +3605,11 @@
 
     .line 79
     .line 80
-    iget v6, v0, Lorg/telegram/ui/SecretMediaViewer;->E0:F
+    iget v6, v0, Lorg/telegram/ui/SecretMediaViewer;->H0:F
 
     .line 81
     .line 82
-    invoke-static {v6, v15, v9, v15}, Lxf4;->z(FFFF)F
+    invoke-static {v6, v15, v9, v15}, Lhb4;->A(FFFF)F
 
     .line 83
     .line 84
@@ -3626,7 +3617,7 @@
     move-result v6
 
     .line 86
-    iget v15, v0, Lorg/telegram/ui/SecretMediaViewer;->u0:F
+    iget v15, v0, Lorg/telegram/ui/SecretMediaViewer;->x0:F
 
     .line 87
     .line 88
@@ -3634,11 +3625,11 @@
 
     .line 89
     .line 90
-    iget v5, v0, Lorg/telegram/ui/SecretMediaViewer;->F0:F
+    iget v5, v0, Lorg/telegram/ui/SecretMediaViewer;->I0:F
 
     .line 91
     .line 92
-    invoke-static {v5, v15, v9, v15}, Lxf4;->z(FFFF)F
+    invoke-static {v5, v15, v9, v15}, Lhb4;->A(FFFF)F
 
     .line 93
     .line 94
@@ -3682,7 +3673,7 @@
     .line 111
     .line 112
     :goto_0
-    iget-object v7, v0, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    iget-object v7, v0, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
 
     .line 113
     .line 114
@@ -3708,7 +3699,7 @@
 
     .line 124
     .line 125
-    iget-wide v2, v0, Lorg/telegram/ui/SecretMediaViewer;->I0:J
+    iget-wide v2, v0, Lorg/telegram/ui/SecretMediaViewer;->L0:J
 
     .line 126
     .line 127
@@ -3724,71 +3715,71 @@
 
     .line 132
     .line 133
-    iget v2, v0, Lorg/telegram/ui/SecretMediaViewer;->y0:F
+    iget v2, v0, Lorg/telegram/ui/SecretMediaViewer;->B0:F
 
     .line 134
     .line 135
-    iput v2, v0, Lorg/telegram/ui/SecretMediaViewer;->v0:F
+    iput v2, v0, Lorg/telegram/ui/SecretMediaViewer;->y0:F
 
     .line 136
     .line 137
-    iget v2, v0, Lorg/telegram/ui/SecretMediaViewer;->z0:F
+    iget v2, v0, Lorg/telegram/ui/SecretMediaViewer;->C0:F
 
     .line 138
     .line 139
-    iput v2, v0, Lorg/telegram/ui/SecretMediaViewer;->w0:F
+    iput v2, v0, Lorg/telegram/ui/SecretMediaViewer;->z0:F
 
     .line 140
     .line 141
-    iget v2, v0, Lorg/telegram/ui/SecretMediaViewer;->C0:F
+    iget v2, v0, Lorg/telegram/ui/SecretMediaViewer;->F0:F
 
     .line 142
     .line 143
-    iput v2, v0, Lorg/telegram/ui/SecretMediaViewer;->r0:F
+    iput v2, v0, Lorg/telegram/ui/SecretMediaViewer;->u0:F
 
     .line 144
     .line 145
-    iget v2, v0, Lorg/telegram/ui/SecretMediaViewer;->B0:F
+    iget v2, v0, Lorg/telegram/ui/SecretMediaViewer;->E0:F
 
     .line 146
     .line 147
-    iput v2, v0, Lorg/telegram/ui/SecretMediaViewer;->q0:F
+    iput v2, v0, Lorg/telegram/ui/SecretMediaViewer;->t0:F
 
     .line 148
     .line 149
-    iget v2, v0, Lorg/telegram/ui/SecretMediaViewer;->D0:F
+    iget v2, v0, Lorg/telegram/ui/SecretMediaViewer;->G0:F
 
     .line 150
     .line 151
-    iput v2, v0, Lorg/telegram/ui/SecretMediaViewer;->s0:F
+    iput v2, v0, Lorg/telegram/ui/SecretMediaViewer;->v0:F
 
     .line 152
     .line 153
-    iget v2, v0, Lorg/telegram/ui/SecretMediaViewer;->E0:F
+    iget v2, v0, Lorg/telegram/ui/SecretMediaViewer;->H0:F
 
     .line 154
     .line 155
-    iput v2, v0, Lorg/telegram/ui/SecretMediaViewer;->t0:F
+    iput v2, v0, Lorg/telegram/ui/SecretMediaViewer;->w0:F
 
     .line 156
     .line 157
-    iget v2, v0, Lorg/telegram/ui/SecretMediaViewer;->F0:F
+    iget v2, v0, Lorg/telegram/ui/SecretMediaViewer;->I0:F
 
     .line 158
     .line 159
-    iput v2, v0, Lorg/telegram/ui/SecretMediaViewer;->u0:F
+    iput v2, v0, Lorg/telegram/ui/SecretMediaViewer;->x0:F
 
     .line 160
     .line 161
-    iget v2, v0, Lorg/telegram/ui/SecretMediaViewer;->A0:F
+    iget v2, v0, Lorg/telegram/ui/SecretMediaViewer;->D0:F
 
     .line 162
     .line 163
-    iput v2, v0, Lorg/telegram/ui/SecretMediaViewer;->x0:F
+    iput v2, v0, Lorg/telegram/ui/SecretMediaViewer;->A0:F
 
     .line 164
     .line 165
-    iput-wide v5, v0, Lorg/telegram/ui/SecretMediaViewer;->I0:J
+    iput-wide v5, v0, Lorg/telegram/ui/SecretMediaViewer;->L0:J
 
     .line 166
     .line 167
@@ -3797,16 +3788,16 @@
     .line 168
     .line 169
     .line 170
-    iput-boolean v4, v0, Lorg/telegram/ui/SecretMediaViewer;->d1:Z
+    iput-boolean v4, v0, Lorg/telegram/ui/SecretMediaViewer;->g1:Z
 
     .line 171
     .line 172
     :cond_4
-    iget-object v2, v0, Lorg/telegram/ui/SecretMediaViewer;->f1:Lrs9;
+    iget-object v2, v0, Lorg/telegram/ui/SecretMediaViewer;->i1:Ltt9;
 
     .line 173
     .line 174
-    iget-boolean v3, v2, Lrs9;->q:Z
+    iget-boolean v3, v2, Ltt9;->q:Z
 
     .line 175
     .line 176
@@ -3814,7 +3805,7 @@
 
     .line 177
     .line 178
-    invoke-virtual {v2}, Lrs9;->b()Z
+    invoke-virtual {v2}, Ltt9;->b()Z
 
     .line 179
     .line 180
@@ -3826,18 +3817,18 @@
 
     .line 183
     .line 184
-    iget-object v2, v0, Lorg/telegram/ui/SecretMediaViewer;->f1:Lrs9;
+    iget-object v2, v0, Lorg/telegram/ui/SecretMediaViewer;->i1:Ltt9;
 
     .line 185
     .line 186
-    iget v3, v2, Lrs9;->b:I
+    iget v3, v2, Ltt9;->b:I
 
     .line 187
     .line 188
     int-to-float v3, v3
 
     .line 189
-    iget v5, v0, Lorg/telegram/ui/SecretMediaViewer;->V0:F
+    iget v5, v0, Lorg/telegram/ui/SecretMediaViewer;->Y0:F
 
     .line 190
     .line 191
@@ -3849,7 +3840,7 @@
 
     .line 194
     .line 195
-    iget v5, v0, Lorg/telegram/ui/SecretMediaViewer;->U0:F
+    iget v5, v0, Lorg/telegram/ui/SecretMediaViewer;->X0:F
 
     .line 196
     .line 197
@@ -3861,26 +3852,26 @@
 
     .line 200
     .line 201
-    iget v3, v2, Lrs9;->j:I
+    iget v3, v2, Ltt9;->j:I
 
     .line 202
     .line 203
     int-to-float v3, v3
 
     .line 204
-    iput v3, v0, Lorg/telegram/ui/SecretMediaViewer;->v0:F
+    iput v3, v0, Lorg/telegram/ui/SecretMediaViewer;->y0:F
 
     .line 205
     .line 206
     :cond_5
-    iget v3, v2, Lrs9;->c:I
+    iget v3, v2, Ltt9;->c:I
 
     .line 207
     .line 208
     int-to-float v3, v3
 
     .line 209
-    iget v5, v0, Lorg/telegram/ui/SecretMediaViewer;->X0:F
+    iget v5, v0, Lorg/telegram/ui/SecretMediaViewer;->a1:F
 
     .line 210
     .line 211
@@ -3892,7 +3883,7 @@
 
     .line 214
     .line 215
-    iget v5, v0, Lorg/telegram/ui/SecretMediaViewer;->W0:F
+    iget v5, v0, Lorg/telegram/ui/SecretMediaViewer;->Z0:F
 
     .line 216
     .line 217
@@ -3904,19 +3895,19 @@
 
     .line 220
     .line 221
-    iget v2, v2, Lrs9;->k:I
+    iget v2, v2, Ltt9;->k:I
 
     .line 222
     .line 223
     int-to-float v2, v2
 
     .line 224
-    iput v2, v0, Lorg/telegram/ui/SecretMediaViewer;->w0:F
+    iput v2, v0, Lorg/telegram/ui/SecretMediaViewer;->z0:F
 
     .line 225
     .line 226
     :cond_6
-    iget-object v2, v0, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    iget-object v2, v0, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
 
     .line 227
     .line 228
@@ -3926,39 +3917,39 @@
     .line 230
     .line 231
     :cond_7
-    iget v8, v0, Lorg/telegram/ui/SecretMediaViewer;->x0:F
+    iget v8, v0, Lorg/telegram/ui/SecretMediaViewer;->A0:F
 
     .line 232
     .line 233
-    iget v10, v0, Lorg/telegram/ui/SecretMediaViewer;->w0:F
+    iget v10, v0, Lorg/telegram/ui/SecretMediaViewer;->z0:F
 
     .line 234
     .line 235
-    iget v12, v0, Lorg/telegram/ui/SecretMediaViewer;->v0:F
+    iget v12, v0, Lorg/telegram/ui/SecretMediaViewer;->y0:F
 
     .line 236
     .line 237
-    iget v13, v0, Lorg/telegram/ui/SecretMediaViewer;->q0:F
+    iget v13, v0, Lorg/telegram/ui/SecretMediaViewer;->t0:F
 
     .line 238
     .line 239
-    iget v14, v0, Lorg/telegram/ui/SecretMediaViewer;->r0:F
+    iget v14, v0, Lorg/telegram/ui/SecretMediaViewer;->u0:F
 
     .line 240
     .line 241
-    iget v3, v0, Lorg/telegram/ui/SecretMediaViewer;->s0:F
+    iget v3, v0, Lorg/telegram/ui/SecretMediaViewer;->v0:F
 
     .line 242
     .line 243
-    iget v6, v0, Lorg/telegram/ui/SecretMediaViewer;->t0:F
+    iget v6, v0, Lorg/telegram/ui/SecretMediaViewer;->w0:F
 
     .line 244
     .line 245
-    iget v5, v0, Lorg/telegram/ui/SecretMediaViewer;->u0:F
+    iget v5, v0, Lorg/telegram/ui/SecretMediaViewer;->x0:F
 
     .line 246
     .line 247
-    iget-boolean v2, v0, Lorg/telegram/ui/SecretMediaViewer;->Z0:Z
+    iget-boolean v2, v0, Lorg/telegram/ui/SecretMediaViewer;->c1:Z
 
     .line 248
     .line 249
@@ -3978,7 +3969,7 @@
     .line 254
     .line 255
     :goto_1
-    iget-object v7, v0, Lorg/telegram/ui/SecretMediaViewer;->G0:[I
+    iget-object v7, v0, Lorg/telegram/ui/SecretMediaViewer;->J0:[I
 
     .line 256
     .line 257
@@ -3986,7 +3977,7 @@
 
     .line 258
     .line 259
-    iget-object v7, v0, Lorg/telegram/ui/SecretMediaViewer;->r1:[F
+    iget-object v7, v0, Lorg/telegram/ui/SecretMediaViewer;->u1:[F
 
     .line 260
     .line 261
@@ -4002,12 +3993,12 @@
 
     .line 266
     .line 267
-    iput-object v7, v0, Lorg/telegram/ui/SecretMediaViewer;->r1:[F
+    iput-object v7, v0, Lorg/telegram/ui/SecretMediaViewer;->u1:[F
 
     .line 268
     .line 269
     :cond_9
-    iget-boolean v7, v0, Lorg/telegram/ui/SecretMediaViewer;->H0:Z
+    iget-boolean v7, v0, Lorg/telegram/ui/SecretMediaViewer;->K0:Z
 
     .line 270
     .line 271
@@ -4036,7 +4027,7 @@
 
     .line 281
     .line 282
-    iget-object v4, v0, Lorg/telegram/ui/SecretMediaViewer;->r1:[F
+    iget-object v4, v0, Lorg/telegram/ui/SecretMediaViewer;->u1:[F
 
     .line 283
     .line 284
@@ -4044,7 +4035,7 @@
 
     .line 285
     .line 286
-    iget-object v11, v0, Lorg/telegram/ui/SecretMediaViewer;->G0:[I
+    iget-object v11, v0, Lorg/telegram/ui/SecretMediaViewer;->J0:[I
 
     .line 287
     .line 288
@@ -4071,7 +4062,7 @@
 
     .line 298
     .line 299
-    invoke-static {v11, v9, v15}, Lnl;->U1(FFF)F
+    invoke-static {v11, v9, v15}, Lgm;->W1(FFF)F
 
     .line 300
     .line 301
@@ -4087,7 +4078,7 @@
 
     .line 306
     .line 307
-    iget-object v4, v0, Lorg/telegram/ui/SecretMediaViewer;->r1:[F
+    iget-object v4, v0, Lorg/telegram/ui/SecretMediaViewer;->u1:[F
 
     .line 308
     .line 309
@@ -4129,7 +4120,7 @@
     .line 325
     .line 326
     :cond_d
-    iget-byte v4, v0, Lorg/telegram/ui/SecretMediaViewer;->l0:B
+    iget-byte v4, v0, Lorg/telegram/ui/SecretMediaViewer;->o0:B
 
     .line 327
     .line 328
@@ -4140,7 +4131,7 @@
 
     .line 330
     .line 331
-    iget v4, v0, Lorg/telegram/ui/SecretMediaViewer;->x0:F
+    iget v4, v0, Lorg/telegram/ui/SecretMediaViewer;->A0:F
 
     .line 332
     .line 333
@@ -4148,7 +4139,7 @@
 
     .line 334
     .line 335
-    iget-object v7, v0, Lorg/telegram/ui/SecretMediaViewer;->k0:Lorg/telegram/ui/SecretMediaViewer$PhotoBackgroundDrawable;
+    iget-object v7, v0, Lorg/telegram/ui/SecretMediaViewer;->n0:Lorg/telegram/ui/SecretMediaViewer$PhotoBackgroundDrawable;
 
     .line 336
     .line 337
@@ -4164,7 +4155,7 @@
 
     .line 342
     .line 343
-    iget-boolean v4, v0, Lorg/telegram/ui/SecretMediaViewer;->d1:Z
+    iget-boolean v4, v0, Lorg/telegram/ui/SecretMediaViewer;->g1:Z
 
     .line 344
     .line 345
@@ -4172,7 +4163,7 @@
 
     .line 346
     .line 347
-    iget-object v4, v0, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    iget-object v4, v0, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
 
     .line 348
     .line 349
@@ -4258,7 +4249,7 @@
     .line 386
     .line 387
     :goto_3
-    iget-boolean v2, v0, Lorg/telegram/ui/SecretMediaViewer;->d1:Z
+    iget-boolean v2, v0, Lorg/telegram/ui/SecretMediaViewer;->g1:Z
 
     .line 388
     .line 389
@@ -4266,7 +4257,7 @@
 
     .line 390
     .line 391
-    iget v2, v0, Lorg/telegram/ui/SecretMediaViewer;->V0:F
+    iget v2, v0, Lorg/telegram/ui/SecretMediaViewer;->Y0:F
 
     .line 392
     .line 393
@@ -4320,7 +4311,7 @@
 
     .line 416
     .line 417
-    iget v12, v0, Lorg/telegram/ui/SecretMediaViewer;->V0:F
+    iget v12, v0, Lorg/telegram/ui/SecretMediaViewer;->Y0:F
 
     .line 418
     .line 419
@@ -4336,7 +4327,7 @@
 
     .line 423
     :goto_4
-    iget-object v2, v0, Lorg/telegram/ui/SecretMediaViewer;->x:Lwx;
+    iget-object v2, v0, Lorg/telegram/ui/SecretMediaViewer;->x:Lny;
 
     .line 424
     .line 425
@@ -4377,7 +4368,7 @@
     sub-float/2addr v8, v9
 
     .line 442
-    iget-object v2, v0, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    iget-object v2, v0, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
 
     .line 443
     .line 444
@@ -4399,7 +4390,7 @@
     add-float/2addr v2, v12
 
     .line 452
-    iget-object v7, v0, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    iget-object v7, v0, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
 
     .line 453
     .line 454
@@ -4435,7 +4426,7 @@
 
     .line 469
     .line 470
-    invoke-virtual {v2}, Lorg/telegram/messenger/ImageReceiver;->q()I
+    invoke-virtual {v2}, Lorg/telegram/messenger/ImageReceiver;->p()I
 
     .line 471
     .line 472
@@ -4443,7 +4434,7 @@
     move-result v7
 
     .line 474
-    invoke-virtual {v2}, Lorg/telegram/messenger/ImageReceiver;->o()I
+    invoke-virtual {v2}, Lorg/telegram/messenger/ImageReceiver;->n()I
 
     .line 475
     .line 476
@@ -4451,7 +4442,7 @@
     move-result v9
 
     .line 478
-    iget v10, v0, Lorg/telegram/ui/SecretMediaViewer;->N:I
+    iget v10, v0, Lorg/telegram/ui/SecretMediaViewer;->Q:I
 
     .line 479
     .line 480
@@ -4459,7 +4450,7 @@
 
     .line 481
     .line 482
-    iget v11, v0, Lorg/telegram/ui/SecretMediaViewer;->O:I
+    iget v11, v0, Lorg/telegram/ui/SecretMediaViewer;->R:I
 
     .line 483
     .line 484
@@ -4478,7 +4469,7 @@
 
     .line 489
     .line 490
-    iget-boolean v10, v0, Lorg/telegram/ui/SecretMediaViewer;->b0:Z
+    iget-boolean v10, v0, Lorg/telegram/ui/SecretMediaViewer;->e0:Z
 
     .line 491
     .line 492
@@ -4577,7 +4568,7 @@
 
     .line 536
     :cond_12
-    iget-object v10, v0, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    iget-object v10, v0, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
 
     .line 537
     .line 538
@@ -4598,7 +4589,7 @@
     div-float/2addr v10, v9
 
     .line 545
-    iget-object v11, v0, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    iget-object v11, v0, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
 
     .line 546
     .line 547
@@ -4705,7 +4696,7 @@
 
     .line 589
     .line 590
-    iget-object v13, v0, Lorg/telegram/ui/SecretMediaViewer;->s1:Landroid/graphics/Path;
+    iget-object v13, v0, Lorg/telegram/ui/SecretMediaViewer;->v1:Landroid/graphics/Path;
 
     .line 591
     .line 592
@@ -4714,7 +4705,7 @@
     .line 593
     .line 594
     .line 595
-    sget-object v13, Lnl;->P:Landroid/graphics/RectF;
+    sget-object v13, Lgm;->P:Landroid/graphics/RectF;
 
     .line 596
     .line 597
@@ -4735,11 +4726,11 @@
     .line 602
     .line 603
     .line 604
-    iget-object v3, v0, Lorg/telegram/ui/SecretMediaViewer;->s1:Landroid/graphics/Path;
+    iget-object v3, v0, Lorg/telegram/ui/SecretMediaViewer;->v1:Landroid/graphics/Path;
 
     .line 605
     .line 606
-    iget-object v5, v0, Lorg/telegram/ui/SecretMediaViewer;->r1:[F
+    iget-object v5, v0, Lorg/telegram/ui/SecretMediaViewer;->u1:[F
 
     .line 607
     .line 608
@@ -4752,7 +4743,7 @@
     .line 611
     .line 612
     .line 613
-    iget-object v3, v0, Lorg/telegram/ui/SecretMediaViewer;->s1:Landroid/graphics/Path;
+    iget-object v3, v0, Lorg/telegram/ui/SecretMediaViewer;->v1:Landroid/graphics/Path;
 
     .line 614
     .line 615
@@ -4766,7 +4757,7 @@
 
     .line 619
     .line 620
-    iget-boolean v3, v0, Lorg/telegram/ui/SecretMediaViewer;->b0:Z
+    iget-boolean v3, v0, Lorg/telegram/ui/SecretMediaViewer;->e0:Z
 
     .line 621
     .line 622
@@ -4774,7 +4765,7 @@
 
     .line 623
     .line 624
-    iget-boolean v3, v0, Lorg/telegram/ui/SecretMediaViewer;->c0:Z
+    iget-boolean v3, v0, Lorg/telegram/ui/SecretMediaViewer;->f0:Z
 
     .line 625
     .line 626
@@ -4782,7 +4773,7 @@
 
     .line 627
     .line 628
-    iget v3, v0, Lorg/telegram/ui/SecretMediaViewer;->d0:F
+    iget v3, v0, Lorg/telegram/ui/SecretMediaViewer;->g0:F
 
     .line 629
     .line 630
@@ -4810,197 +4801,194 @@
     int-to-float v5, v9
 
     .line 641
-    invoke-virtual {v2, v10, v12, v3, v5}, Lorg/telegram/messenger/ImageReceiver;->i0(FFFF)V
+    invoke-virtual {v2, v10, v12, v3, v5}, Lorg/telegram/messenger/ImageReceiver;->g0(FFFF)V
 
     .line 642
     .line 643
     .line 644
-    const/4 v3, 0x0
+    invoke-virtual {v2, v1}, Lorg/telegram/messenger/ImageReceiver;->g(Landroid/graphics/Canvas;)Z
 
     .line 645
-    invoke-virtual {v2, v1, v3}, Lorg/telegram/messenger/ImageReceiver;->h(Landroid/graphics/Canvas;Lxj5;)Z
-
     .line 646
     .line 647
-    .line 648
     :cond_15
     if-eqz v20, :cond_17
 
+    .line 648
     .line 649
-    .line 650
-    iget-boolean v2, v0, Lorg/telegram/ui/SecretMediaViewer;->c0:Z
+    iget-boolean v2, v0, Lorg/telegram/ui/SecretMediaViewer;->f0:Z
 
+    .line 650
     .line 651
-    .line 652
     if-nez v2, :cond_16
 
+    .line 652
     .line 653
-    .line 654
-    iget-boolean v2, v0, Lorg/telegram/ui/SecretMediaViewer;->b0:Z
+    iget-boolean v2, v0, Lorg/telegram/ui/SecretMediaViewer;->e0:Z
 
+    .line 654
     .line 655
-    .line 656
     if-eqz v2, :cond_16
 
+    .line 656
     .line 657
-    .line 658
     const/4 v2, 0x1
 
-    .line 659
-    iput-boolean v2, v0, Lorg/telegram/ui/SecretMediaViewer;->c0:Z
+    .line 658
+    iput-boolean v2, v0, Lorg/telegram/ui/SecretMediaViewer;->f0:Z
 
+    .line 659
     .line 660
-    .line 661
     const/4 v9, 0x0
 
-    .line 662
-    iput v9, v0, Lorg/telegram/ui/SecretMediaViewer;->d0:F
+    .line 661
+    iput v9, v0, Lorg/telegram/ui/SecretMediaViewer;->g0:F
 
+    .line 662
     .line 663
-    .line 664
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
+    .line 664
     .line 665
     .line 666
-    .line 667
     move-result-wide v2
 
-    .line 668
-    iput-wide v2, v0, Lorg/telegram/ui/SecretMediaViewer;->e0:J
+    .line 667
+    iput-wide v2, v0, Lorg/telegram/ui/SecretMediaViewer;->h0:J
 
+    .line 668
     .line 669
-    .line 670
     :cond_16
     invoke-virtual {v1, v10, v12}, Landroid/graphics/Canvas;->translate(FF)V
 
+    .line 670
     .line 671
     .line 672
-    .line 673
     iget-object v2, v0, Lorg/telegram/ui/SecretMediaViewer;->y:Landroid/view/TextureView;
 
+    .line 673
     .line 674
-    .line 675
-    iget v3, v0, Lorg/telegram/ui/SecretMediaViewer;->d0:F
+    iget v3, v0, Lorg/telegram/ui/SecretMediaViewer;->g0:F
 
+    .line 675
     .line 676
-    .line 677
     mul-float/2addr v4, v3
 
-    .line 678
+    .line 677
     invoke-virtual {v2, v4}, Landroid/view/View;->setAlpha(F)V
 
+    .line 678
     .line 679
     .line 680
-    .line 681
-    iget-object v2, v0, Lorg/telegram/ui/SecretMediaViewer;->x:Lwx;
+    iget-object v2, v0, Lorg/telegram/ui/SecretMediaViewer;->x:Lny;
 
+    .line 681
     .line 682
-    .line 683
     invoke-virtual {v2, v1}, Landroid/view/View;->draw(Landroid/graphics/Canvas;)V
 
+    .line 683
     .line 684
     .line 685
-    .line 686
-    iget-boolean v2, v0, Lorg/telegram/ui/SecretMediaViewer;->c0:Z
+    iget-boolean v2, v0, Lorg/telegram/ui/SecretMediaViewer;->f0:Z
 
+    .line 686
     .line 687
-    .line 688
     if-eqz v2, :cond_17
 
+    .line 688
     .line 689
-    .line 690
-    iget v2, v0, Lorg/telegram/ui/SecretMediaViewer;->d0:F
+    iget v2, v0, Lorg/telegram/ui/SecretMediaViewer;->g0:F
 
+    .line 690
     .line 691
-    .line 692
     const/high16 v17, 0x3f800000    # 1.0f
 
+    .line 692
     .line 693
-    .line 694
     cmpg-float v2, v2, v17
 
+    .line 694
     .line 695
-    .line 696
     if-gez v2, :cond_17
 
+    .line 696
     .line 697
-    .line 698
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
+    .line 698
     .line 699
     .line 700
-    .line 701
     move-result-wide v2
 
-    .line 702
-    iget-wide v4, v0, Lorg/telegram/ui/SecretMediaViewer;->e0:J
+    .line 701
+    iget-wide v4, v0, Lorg/telegram/ui/SecretMediaViewer;->h0:J
 
+    .line 702
     .line 703
-    .line 704
     sub-long v4, v2, v4
 
+    .line 704
     .line 705
+    iput-wide v2, v0, Lorg/telegram/ui/SecretMediaViewer;->h0:J
+
     .line 706
-    iput-wide v2, v0, Lorg/telegram/ui/SecretMediaViewer;->e0:J
-
     .line 707
-    .line 708
-    iget v2, v0, Lorg/telegram/ui/SecretMediaViewer;->d0:F
+    iget v2, v0, Lorg/telegram/ui/SecretMediaViewer;->g0:F
 
+    .line 708
     .line 709
-    .line 710
     long-to-float v3, v4
 
-    .line 711
+    .line 710
     const/high16 v4, 0x43480000    # 200.0f
 
+    .line 711
     .line 712
-    .line 713
     div-float/2addr v3, v4
 
-    .line 714
+    .line 713
     add-float/2addr v3, v2
 
+    .line 714
+    iput v3, v0, Lorg/telegram/ui/SecretMediaViewer;->g0:F
+
     .line 715
-    iput v3, v0, Lorg/telegram/ui/SecretMediaViewer;->d0:F
-
     .line 716
-    .line 717
-    iget-object v2, v0, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    iget-object v2, v0, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
 
+    .line 717
     .line 718
-    .line 719
     invoke-virtual {v2}, Landroid/view/View;->invalidate()V
 
+    .line 719
     .line 720
     .line 721
-    .line 722
-    iget v2, v0, Lorg/telegram/ui/SecretMediaViewer;->d0:F
+    iget v2, v0, Lorg/telegram/ui/SecretMediaViewer;->g0:F
 
+    .line 722
     .line 723
-    .line 724
     const/high16 v3, 0x3f800000    # 1.0f
 
+    .line 724
     .line 725
-    .line 726
     cmpl-float v2, v2, v3
 
+    .line 726
     .line 727
-    .line 728
     if-lez v2, :cond_17
 
+    .line 728
     .line 729
-    .line 730
-    iput v3, v0, Lorg/telegram/ui/SecretMediaViewer;->d0:F
+    iput v3, v0, Lorg/telegram/ui/SecretMediaViewer;->g0:F
 
+    .line 730
     .line 731
-    .line 732
     :cond_17
     invoke-virtual {v1}, Landroid/graphics/Canvas;->restore()V
 
+    .line 732
     .line 733
     .line 734
-    .line 735
     return-void
 .end method
 
@@ -5019,14 +5007,14 @@
     .locals 0
 
     .line 1
-    iget p0, p0, Lorg/telegram/ui/SecretMediaViewer;->d0:F
+    iget p0, p0, Lorg/telegram/ui/SecretMediaViewer;->g0:F
 
     .line 2
     .line 3
     return p0
 .end method
 
-.method public final h(Lw07;Lop1;Lcj1;Lfc2;)V
+.method public final h(Lh27;Lmp1;Ljj1;Lgc2;)V
     .locals 27
 
     .line 1
@@ -5042,11 +5030,11 @@
 
     .line 6
     .line 7
-    if-eqz v0, :cond_1e
+    if-eqz v0, :cond_1d
 
     .line 8
     .line 9
-    invoke-virtual/range {p1 .. p1}, Lw07;->n5()Z
+    invoke-virtual/range {p1 .. p1}, Lh27;->B5()Z
 
     .line 10
     .line 11
@@ -5054,11 +5042,11 @@
     move-result v0
 
     .line 13
-    if-eqz v0, :cond_1e
+    if-eqz v0, :cond_1d
 
     .line 14
     .line 15
-    if-eqz p2, :cond_1e
+    if-eqz p2, :cond_1d
 
     .line 16
     .line 17
@@ -5082,7 +5070,7 @@
 
     .line 24
     .line 25
-    invoke-virtual/range {v2 .. v7}, Lop1;->M(Lw07;Lorg/telegram/tgnet/TLRPC$FileLocation;IZZ)Lza8;
+    invoke-virtual/range {v2 .. v7}, Lmp1;->M(Lh27;Lorg/telegram/tgnet/TLRPC$FileLocation;IZZ)Lqc8;
 
     .line 26
     .line 27
@@ -5093,11 +5081,11 @@
     move-object v9, v3
 
     .line 30
-    if-eqz v12, :cond_1e
+    if-eqz v12, :cond_1d
 
     .line 31
     .line 32
-    iget-object v0, v9, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v0, v9, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 33
     .line 34
@@ -5131,7 +5119,7 @@
 
     .line 46
     :goto_0
-    iput-boolean v0, v1, Lorg/telegram/ui/SecretMediaViewer;->p1:Z
+    iput-boolean v0, v1, Lorg/telegram/ui/SecretMediaViewer;->s1:Z
 
     .line 47
     .line 48
@@ -5139,11 +5127,11 @@
 
     .line 49
     .line 50
-    iput-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->o1:Ljava/lang/Runnable;
+    iput-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->r1:Ljava/lang/Runnable;
 
     .line 51
     .line 52
-    iput-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->M:Lop1;
+    iput-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->P:Lmp1;
 
     .line 53
     .line 54
@@ -5152,19 +5140,19 @@
     .line 55
     .line 56
     .line 57
-    iput-boolean v13, v1, Lorg/telegram/ui/SecretMediaViewer;->j0:Z
+    iput-boolean v13, v1, Lorg/telegram/ui/SecretMediaViewer;->m0:Z
 
     .line 58
     .line 59
-    iput-boolean v13, v1, Lorg/telegram/ui/SecretMediaViewer;->i0:Z
+    iput-boolean v13, v1, Lorg/telegram/ui/SecretMediaViewer;->l0:Z
 
     .line 60
     .line 61
-    iput-boolean v14, v1, Lorg/telegram/ui/SecretMediaViewer;->o0:Z
+    iput-boolean v14, v1, Lorg/telegram/ui/SecretMediaViewer;->r0:Z
 
     .line 62
     .line 63
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->x:Lwx;
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->x:Lny;
 
     .line 64
     .line 65
@@ -5189,7 +5177,7 @@
     const/4 v2, 0x0
 
     .line 75
-    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->M0:F
+    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->P0:F
 
     .line 76
     .line 77
@@ -5197,55 +5185,55 @@
 
     .line 78
     .line 79
-    iput v3, v1, Lorg/telegram/ui/SecretMediaViewer;->N0:F
+    iput v3, v1, Lorg/telegram/ui/SecretMediaViewer;->Q0:F
 
     .line 80
     .line 81
-    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->O0:F
+    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->R0:F
 
     .line 82
     .line 83
-    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->P0:F
+    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->S0:F
 
     .line 84
     .line 85
-    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->Q0:F
+    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->T0:F
 
     .line 86
     .line 87
-    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->R0:F
+    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->U0:F
 
     .line 88
     .line 89
-    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->S0:F
+    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->V0:F
 
     .line 90
     .line 91
-    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->T0:F
+    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->W0:F
 
     .line 92
     .line 93
-    iput-boolean v14, v1, Lorg/telegram/ui/SecretMediaViewer;->Y0:Z
+    iput-boolean v14, v1, Lorg/telegram/ui/SecretMediaViewer;->b1:Z
 
     .line 94
     .line 95
-    iput-boolean v14, v1, Lorg/telegram/ui/SecretMediaViewer;->Z0:Z
+    iput-boolean v14, v1, Lorg/telegram/ui/SecretMediaViewer;->c1:Z
 
     .line 96
     .line 97
-    iput-boolean v14, v1, Lorg/telegram/ui/SecretMediaViewer;->a1:Z
+    iput-boolean v14, v1, Lorg/telegram/ui/SecretMediaViewer;->d1:Z
 
     .line 98
     .line 99
-    iput-boolean v14, v1, Lorg/telegram/ui/SecretMediaViewer;->b1:Z
+    iput-boolean v14, v1, Lorg/telegram/ui/SecretMediaViewer;->e1:Z
 
     .line 100
     .line 101
-    iput-boolean v13, v1, Lorg/telegram/ui/SecretMediaViewer;->c1:Z
+    iput-boolean v13, v1, Lorg/telegram/ui/SecretMediaViewer;->f1:Z
 
     .line 102
     .line 103
-    iget v0, v1, Lorg/telegram/ui/SecretMediaViewer;->x0:F
+    iget v0, v1, Lorg/telegram/ui/SecretMediaViewer;->A0:F
 
     .line 104
     .line 105
@@ -5254,7 +5242,7 @@
     .line 106
     .line 107
     .line 108
-    iget-object v4, v1, Lorg/telegram/ui/SecretMediaViewer;->k0:Lorg/telegram/ui/SecretMediaViewer$PhotoBackgroundDrawable;
+    iget-object v4, v1, Lorg/telegram/ui/SecretMediaViewer;->n0:Lorg/telegram/ui/SecretMediaViewer$PhotoBackgroundDrawable;
 
     .line 109
     .line 110
@@ -5263,7 +5251,7 @@
     .line 111
     .line 112
     .line 113
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
 
     .line 114
     .line 115
@@ -5272,7 +5260,7 @@
     .line 116
     .line 117
     .line 118
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
 
     .line 119
     .line 120
@@ -5281,7 +5269,7 @@
     .line 121
     .line 122
     .line 123
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->n:Lsv9;
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->n:Lrw9;
 
     .line 124
     .line 125
@@ -5290,19 +5278,19 @@
     .line 126
     .line 127
     .line 128
-    iput-boolean v14, v1, Lorg/telegram/ui/SecretMediaViewer;->K:Z
+    iput-boolean v14, v1, Lorg/telegram/ui/SecretMediaViewer;->N:Z
 
     .line 129
     .line 130
-    iput-boolean v14, v1, Lorg/telegram/ui/SecretMediaViewer;->I:Z
+    iput-boolean v14, v1, Lorg/telegram/ui/SecretMediaViewer;->L:Z
 
     .line 131
     .line 132
-    iput-boolean v14, v1, Lorg/telegram/ui/SecretMediaViewer;->J:Z
+    iput-boolean v14, v1, Lorg/telegram/ui/SecretMediaViewer;->M:Z
 
     .line 133
     .line 134
-    iput-boolean v13, v1, Lorg/telegram/ui/SecretMediaViewer;->L:Z
+    iput-boolean v13, v1, Lorg/telegram/ui/SecretMediaViewer;->O:Z
 
     .line 135
     .line 136
@@ -5310,23 +5298,23 @@
 
     .line 137
     .line 138
-    iput-boolean v14, v0, Lorg/telegram/messenger/ImageReceiver;->m1:Z
+    iput-boolean v14, v0, Lorg/telegram/messenger/ImageReceiver;->o1:Z
 
     .line 139
     .line 140
-    iput v14, v1, Lorg/telegram/ui/SecretMediaViewer;->N:I
+    iput v14, v1, Lorg/telegram/ui/SecretMediaViewer;->Q:I
 
     .line 141
     .line 142
-    iput v14, v1, Lorg/telegram/ui/SecretMediaViewer;->O:I
+    iput v14, v1, Lorg/telegram/ui/SecretMediaViewer;->R:I
 
     .line 143
     .line 144
-    iget-object v5, v12, Lza8;->a:Lorg/telegram/messenger/ImageReceiver;
+    iget-object v5, v12, Lqc8;->a:Lorg/telegram/messenger/ImageReceiver;
 
     .line 145
     .line 146
-    iget-object v5, v5, Lorg/telegram/messenger/ImageReceiver;->Q0:Landroid/graphics/RectF;
+    iget-object v5, v5, Lorg/telegram/messenger/ImageReceiver;->T0:Landroid/graphics/RectF;
 
     .line 147
     .line 148
@@ -5343,11 +5331,11 @@
 
     .line 154
     .line 155
-    iget-object v7, v12, Lza8;->a:Lorg/telegram/messenger/ImageReceiver;
+    iget-object v7, v12, Lqc8;->a:Lorg/telegram/messenger/ImageReceiver;
 
     .line 156
     .line 157
-    iget v7, v7, Lorg/telegram/messenger/ImageReceiver;->L0:F
+    iget v7, v7, Lorg/telegram/messenger/ImageReceiver;->O0:F
 
     .line 158
     .line 159
@@ -5367,11 +5355,11 @@
 
     .line 166
     .line 167
-    iget-object v7, v12, Lza8;->a:Lorg/telegram/messenger/ImageReceiver;
+    iget-object v7, v12, Lqc8;->a:Lorg/telegram/messenger/ImageReceiver;
 
     .line 168
     .line 169
-    iget v7, v7, Lorg/telegram/messenger/ImageReceiver;->M0:F
+    iget v7, v7, Lorg/telegram/messenger/ImageReceiver;->P0:F
 
     .line 170
     .line 171
@@ -5391,11 +5379,11 @@
 
     .line 178
     .line 179
-    iget-object v7, v12, Lza8;->a:Lorg/telegram/messenger/ImageReceiver;
+    iget-object v7, v12, Lqc8;->a:Lorg/telegram/messenger/ImageReceiver;
 
     .line 180
     .line 181
-    invoke-virtual {v7}, Lorg/telegram/messenger/ImageReceiver;->w()F
+    invoke-virtual {v7}, Lorg/telegram/messenger/ImageReceiver;->v()F
 
     .line 182
     .line 183
@@ -5419,11 +5407,11 @@
 
     .line 192
     .line 193
-    iget-object v7, v12, Lza8;->a:Lorg/telegram/messenger/ImageReceiver;
+    iget-object v7, v12, Lqc8;->a:Lorg/telegram/messenger/ImageReceiver;
 
     .line 194
     .line 195
-    invoke-virtual {v7}, Lorg/telegram/messenger/ImageReceiver;->x()F
+    invoke-virtual {v7}, Lorg/telegram/messenger/ImageReceiver;->w()F
 
     .line 196
     .line 197
@@ -5459,7 +5447,7 @@
     move-result v7
 
     .line 213
-    sget-object v8, Lnl;->q:Landroid/graphics/Point;
+    sget-object v8, Lgm;->q:Landroid/graphics/Point;
 
     .line 214
     .line 215
@@ -5471,7 +5459,7 @@
 
     .line 218
     .line 219
-    sget v16, Lnl;->m:I
+    sget v16, Lgm;->m:I
 
     .line 220
     .line 221
@@ -5505,11 +5493,11 @@
     move-result v14
 
     .line 235
-    iput v14, v1, Lorg/telegram/ui/SecretMediaViewer;->x0:F
+    iput v14, v1, Lorg/telegram/ui/SecretMediaViewer;->A0:F
 
     .line 236
     .line 237
-    iget-object v14, v12, Lza8;->h:[I
+    iget-object v14, v12, Lqc8;->h:[I
 
     .line 238
     .line 239
@@ -5527,7 +5515,7 @@
 
     .line 244
     .line 245
-    iput-object v14, v1, Lorg/telegram/ui/SecretMediaViewer;->G0:[I
+    iput-object v14, v1, Lorg/telegram/ui/SecretMediaViewer;->J0:[I
 
     .line 246
     .line 247
@@ -5539,7 +5527,7 @@
 
     .line 250
     :goto_1
-    iget-object v13, v12, Lza8;->h:[I
+    iget-object v13, v12, Lqc8;->h:[I
 
     .line 251
     .line 252
@@ -5550,7 +5538,7 @@
 
     .line 254
     .line 255
-    iget-object v3, v1, Lorg/telegram/ui/SecretMediaViewer;->G0:[I
+    iget-object v3, v1, Lorg/telegram/ui/SecretMediaViewer;->J0:[I
 
     .line 256
     .line 257
@@ -5574,12 +5562,12 @@
 
     .line 265
     .line 266
-    iput-object v15, v1, Lorg/telegram/ui/SecretMediaViewer;->G0:[I
+    iput-object v15, v1, Lorg/telegram/ui/SecretMediaViewer;->J0:[I
 
     .line 267
     .line 268
     :cond_3
-    iget v3, v12, Lza8;->b:I
+    iget v3, v12, Lqc8;->b:I
 
     .line 269
     .line 270
@@ -5615,11 +5603,11 @@
     sub-float/2addr v5, v10
 
     .line 282
-    iput v5, v1, Lorg/telegram/ui/SecretMediaViewer;->v0:F
+    iput v5, v1, Lorg/telegram/ui/SecretMediaViewer;->y0:F
 
     .line 283
     .line 284
-    iget v5, v12, Lza8;->c:I
+    iget v5, v12, Lqc8;->c:I
 
     .line 285
     .line 286
@@ -5649,15 +5637,15 @@
     sub-float/2addr v10, v5
 
     .line 296
-    iput v10, v1, Lorg/telegram/ui/SecretMediaViewer;->w0:F
+    iput v10, v1, Lorg/telegram/ui/SecretMediaViewer;->z0:F
 
     .line 297
     .line 298
-    iget-object v5, v12, Lza8;->a:Lorg/telegram/messenger/ImageReceiver;
+    iget-object v5, v12, Lqc8;->a:Lorg/telegram/messenger/ImageReceiver;
 
     .line 299
     .line 300
-    iget v5, v5, Lorg/telegram/messenger/ImageReceiver;->L0:F
+    iget v5, v5, Lorg/telegram/messenger/ImageReceiver;->O0:F
 
     .line 301
     .line 302
@@ -5672,7 +5660,7 @@
     move-result v5
 
     .line 307
-    iput v5, v1, Lorg/telegram/ui/SecretMediaViewer;->u0:F
+    iput v5, v1, Lorg/telegram/ui/SecretMediaViewer;->x0:F
 
     .line 308
     .line 309
@@ -5680,11 +5668,11 @@
 
     .line 310
     .line 311
-    iget-object v8, v12, Lza8;->a:Lorg/telegram/messenger/ImageReceiver;
+    iget-object v8, v12, Lqc8;->a:Lorg/telegram/messenger/ImageReceiver;
 
     .line 312
     .line 313
-    iget v8, v8, Lorg/telegram/messenger/ImageReceiver;->M0:F
+    iget v8, v8, Lorg/telegram/messenger/ImageReceiver;->P0:F
 
     .line 314
     .line 315
@@ -5706,7 +5694,7 @@
 
     .line 322
     .line 323
-    iget-object v10, v12, Lza8;->d:Landroid/view/View;
+    iget-object v10, v12, Lqc8;->d:Landroid/view/View;
 
     .line 324
     .line 325
@@ -5722,7 +5710,7 @@
     int-to-float v10, v10
 
     .line 331
-    iget v13, v12, Lza8;->c:I
+    iget v13, v12, Lqc8;->c:I
 
     .line 332
     .line 333
@@ -5739,7 +5727,7 @@
     sub-float/2addr v10, v13
 
     .line 338
-    iget v13, v12, Lza8;->j:I
+    iget v13, v12, Lqc8;->j:I
 
     .line 339
     .line 340
@@ -5749,7 +5737,7 @@
     add-float/2addr v10, v13
 
     .line 342
-    iput v10, v1, Lorg/telegram/ui/SecretMediaViewer;->q0:F
+    iput v10, v1, Lorg/telegram/ui/SecretMediaViewer;->t0:F
 
     .line 343
     .line 344
@@ -5772,11 +5760,11 @@
     move-result v10
 
     .line 353
-    iput v10, v1, Lorg/telegram/ui/SecretMediaViewer;->q0:F
+    iput v10, v1, Lorg/telegram/ui/SecretMediaViewer;->t0:F
 
     .line 354
     .line 355
-    iget v10, v12, Lza8;->c:I
+    iget v10, v12, Lqc8;->c:I
 
     .line 356
     .line 357
@@ -5803,7 +5791,7 @@
 
     .line 365
     .line 366
-    iget-object v7, v12, Lza8;->d:Landroid/view/View;
+    iget-object v7, v12, Lqc8;->d:Landroid/view/View;
 
     .line 367
     .line 368
@@ -5824,7 +5812,7 @@
     sub-float/2addr v10, v6
 
     .line 375
-    iget v6, v12, Lza8;->i:I
+    iget v6, v12, Lqc8;->i:I
 
     .line 376
     .line 377
@@ -5834,7 +5822,7 @@
     add-float/2addr v10, v6
 
     .line 379
-    iput v10, v1, Lorg/telegram/ui/SecretMediaViewer;->r0:F
+    iput v10, v1, Lorg/telegram/ui/SecretMediaViewer;->u0:F
 
     .line 380
     .line 381
@@ -5854,11 +5842,11 @@
     move-result v6
 
     .line 389
-    iput v6, v1, Lorg/telegram/ui/SecretMediaViewer;->r0:F
+    iput v6, v1, Lorg/telegram/ui/SecretMediaViewer;->u0:F
 
     .line 390
     .line 391
-    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->s0:F
+    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->v0:F
 
     .line 392
     .line 393
@@ -5878,11 +5866,11 @@
     move-result v6
 
     .line 401
-    iput v6, v1, Lorg/telegram/ui/SecretMediaViewer;->s0:F
+    iput v6, v1, Lorg/telegram/ui/SecretMediaViewer;->v0:F
 
     .line 402
     .line 403
-    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->t0:F
+    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->w0:F
 
     .line 404
     .line 405
@@ -5902,7 +5890,7 @@
     move-result v5
 
     .line 413
-    iput v5, v1, Lorg/telegram/ui/SecretMediaViewer;->t0:F
+    iput v5, v1, Lorg/telegram/ui/SecretMediaViewer;->w0:F
 
     .line 414
     .line 415
@@ -5914,35 +5902,35 @@
     move-result-wide v5
 
     .line 419
-    iput-wide v5, v1, Lorg/telegram/ui/SecretMediaViewer;->I0:J
+    iput-wide v5, v1, Lorg/telegram/ui/SecretMediaViewer;->L0:J
 
     .line 420
     .line 421
-    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->y0:F
+    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->B0:F
 
     .line 422
     .line 423
-    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->z0:F
+    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->C0:F
 
     .line 424
     .line 425
-    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->C0:F
+    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->F0:F
 
     .line 426
     .line 427
-    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->E0:F
+    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->H0:F
 
     .line 428
     .line 429
-    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->F0:F
+    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->I0:F
 
     .line 430
     .line 431
-    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->B0:F
+    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->E0:F
 
     .line 432
     .line 433
-    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->D0:F
+    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->G0:F
 
     .line 434
     .line 435
@@ -5950,7 +5938,7 @@
 
     .line 436
     .line 437
-    iput v5, v1, Lorg/telegram/ui/SecretMediaViewer;->A0:F
+    iput v5, v1, Lorg/telegram/ui/SecretMediaViewer;->D0:F
 
     .line 438
     .line 439
@@ -5958,15 +5946,15 @@
 
     .line 440
     .line 441
-    iput-boolean v6, v1, Lorg/telegram/ui/SecretMediaViewer;->H0:Z
+    iput-boolean v6, v1, Lorg/telegram/ui/SecretMediaViewer;->K0:Z
 
     .line 442
     .line 443
-    iput-boolean v6, v1, Lorg/telegram/ui/SecretMediaViewer;->d1:Z
+    iput-boolean v6, v1, Lorg/telegram/ui/SecretMediaViewer;->g1:Z
 
     .line 444
     .line 445
-    iget-object v6, v1, Lorg/telegram/ui/SecretMediaViewer;->k1:Lky5;
+    iget-object v6, v1, Lorg/telegram/ui/SecretMediaViewer;->n1:Lu06;
 
     .line 446
     .line 447
@@ -5974,17 +5962,17 @@
 
     .line 448
     .line 449
-    invoke-virtual {v6}, Lky5;->a()V
+    invoke-virtual {v6}, Lu06;->a()V
 
     .line 450
     .line 451
     .line 452
-    iput-object v15, v1, Lorg/telegram/ui/SecretMediaViewer;->k1:Lky5;
+    iput-object v15, v1, Lorg/telegram/ui/SecretMediaViewer;->n1:Lu06;
 
     .line 453
     .line 454
     :cond_4
-    invoke-static {}, Lorg/telegram/ui/LaunchActivity;->b0()Lky5;
+    invoke-static {}, Lorg/telegram/ui/LaunchActivity;->c0()Lu06;
 
     .line 455
     .line 456
@@ -5992,7 +5980,7 @@
     move-result-object v6
 
     .line 458
-    iput-object v6, v1, Lorg/telegram/ui/SecretMediaViewer;->k1:Lky5;
+    iput-object v6, v1, Lorg/telegram/ui/SecretMediaViewer;->n1:Lu06;
 
     .line 459
     .line 460
@@ -6000,7 +5988,7 @@
 
     .line 461
     .line 462
-    invoke-static {v6}, Lzk7;->f(I)Lzk7;
+    invoke-static {v6}, Lxm7;->f(I)Lxm7;
 
     .line 463
     .line 464
@@ -6008,11 +5996,11 @@
     move-result-object v6
 
     .line 466
-    sget v7, Lzk7;->u:I
+    sget v7, Lxm7;->u:I
 
     .line 467
     .line 468
-    invoke-virtual {v6, v1, v7}, Lzk7;->a(Lvk7;I)V
+    invoke-virtual {v6, v1, v7}, Lxm7;->a(Ltm7;I)V
 
     .line 469
     .line 470
@@ -6021,7 +6009,7 @@
 
     .line 472
     .line 473
-    invoke-static {v6}, Lzk7;->f(I)Lzk7;
+    invoke-static {v6}, Lxm7;->f(I)Lxm7;
 
     .line 474
     .line 475
@@ -6029,11 +6017,11 @@
     move-result-object v6
 
     .line 477
-    sget v7, Lzk7;->m0:I
+    sget v7, Lxm7;->m0:I
 
     .line 478
     .line 479
-    invoke-virtual {v6, v1, v7}, Lzk7;->a(Lvk7;I)V
+    invoke-virtual {v6, v1, v7}, Lxm7;->a(Ltm7;I)V
 
     .line 480
     .line 481
@@ -6042,7 +6030,7 @@
 
     .line 483
     .line 484
-    invoke-static {v6}, Lzk7;->f(I)Lzk7;
+    invoke-static {v6}, Lxm7;->f(I)Lxm7;
 
     .line 485
     .line 486
@@ -6050,24 +6038,24 @@
     move-result-object v6
 
     .line 488
-    sget v7, Lzk7;->j0:I
+    sget v7, Lxm7;->j0:I
 
     .line 489
     .line 490
-    invoke-virtual {v6, v1, v7}, Lzk7;->a(Lvk7;I)V
+    invoke-virtual {v6, v1, v7}, Lxm7;->a(Ltm7;I)V
 
     .line 491
     .line 492
     .line 493
-    iget-object v6, v9, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v6, v9, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 494
     .line 495
-    iget-object v6, v6, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object v6, v6, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lu6c;
 
     .line 496
     .line 497
-    invoke-static {v6}, Lw07;->C1(Lorg/telegram/tgnet/TLRPC$Peer;)J
+    invoke-static {v6}, Lh27;->G1(Lu6c;)J
 
     .line 498
     .line 499
@@ -6079,11 +6067,11 @@
 
     .line 502
     .line 503
-    iput-object v9, v1, Lorg/telegram/ui/SecretMediaViewer;->g0:Lw07;
+    iput-object v9, v1, Lorg/telegram/ui/SecretMediaViewer;->j0:Lh27;
 
     .line 504
     .line 505
-    invoke-virtual {v9}, Lw07;->F0()Lorg/telegram/tgnet/TLRPC$Document;
+    invoke-virtual {v9}, Lh27;->I0()Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 506
     .line 507
@@ -6091,7 +6079,7 @@
     move-result-object v6
 
     .line 509
-    iget-object v7, v1, Lorg/telegram/ui/SecretMediaViewer;->h0:Lyj5;
+    iget-object v7, v1, Lorg/telegram/ui/SecretMediaViewer;->k0:Lhm5;
 
     .line 510
     .line 511
@@ -6099,21 +6087,21 @@
 
     .line 512
     .line 513
-    invoke-virtual {v7}, Lyj5;->a()V
+    invoke-virtual {v7}, Lhm5;->a()V
 
     .line 514
     .line 515
     .line 516
-    iput-object v15, v1, Lorg/telegram/ui/SecretMediaViewer;->h0:Lyj5;
+    iput-object v15, v1, Lorg/telegram/ui/SecretMediaViewer;->k0:Lhm5;
 
     .line 517
     .line 518
     :cond_5
-    iget-object v7, v12, Lza8;->a:Lorg/telegram/messenger/ImageReceiver;
+    iget-object v7, v12, Lqc8;->a:Lorg/telegram/messenger/ImageReceiver;
 
     .line 519
     .line 520
-    iget-object v8, v7, Lorg/telegram/messenger/ImageReceiver;->b0:Landroid/graphics/drawable/Drawable;
+    iget-object v8, v7, Lorg/telegram/messenger/ImageReceiver;->e0:Landroid/graphics/drawable/Drawable;
 
     .line 521
     .line 522
@@ -6137,7 +6125,7 @@
     move-result-object v8
 
     .line 532
-    iget-object v7, v7, Lorg/telegram/messenger/ImageReceiver;->Z:Ljava/lang/String;
+    iget-object v7, v7, Lorg/telegram/messenger/ImageReceiver;->c0:Ljava/lang/String;
 
     .line 533
     .line 534
@@ -6145,7 +6133,7 @@
 
     .line 535
     :cond_6
-    iget-object v7, v7, Lorg/telegram/messenger/ImageReceiver;->n0:Landroid/graphics/drawable/Drawable;
+    iget-object v7, v7, Lorg/telegram/messenger/ImageReceiver;->q0:Landroid/graphics/drawable/Drawable;
 
     .line 536
     .line 537
@@ -6187,14 +6175,14 @@
 
     .line 552
     .line 553
-    new-instance v10, Lyj5;
+    new-instance v10, Lhm5;
 
     .line 554
     .line 555
     const/4 v13, 0x0
 
     .line 556
-    invoke-direct {v10, v8, v7, v13}, Lyj5;-><init>(Landroid/graphics/Bitmap;Ljava/lang/String;I)V
+    invoke-direct {v10, v8, v7, v13}, Lhm5;-><init>(Landroid/graphics/Bitmap;Ljava/lang/String;I)V
 
     .line 557
     .line 558
@@ -6207,11 +6195,11 @@
 
     .line 561
     :goto_3
-    iput-object v10, v1, Lorg/telegram/ui/SecretMediaViewer;->h0:Lyj5;
+    iput-object v10, v1, Lorg/telegram/ui/SecretMediaViewer;->k0:Lhm5;
 
     .line 562
     .line 563
-    iget-object v7, v1, Lorg/telegram/ui/SecretMediaViewer;->T:Ltv9;
+    iget-object v7, v1, Lorg/telegram/ui/SecretMediaViewer;->W:Lsw9;
 
     .line 564
     .line 565
@@ -6280,7 +6268,7 @@
 
     .line 596
     .line 597
-    iput v7, v1, Lorg/telegram/ui/SecretMediaViewer;->N:I
+    iput v7, v1, Lorg/telegram/ui/SecretMediaViewer;->Q:I
 
     .line 598
     .line 599
@@ -6288,7 +6276,7 @@
 
     .line 600
     .line 601
-    iput v7, v1, Lorg/telegram/ui/SecretMediaViewer;->O:I
+    iput v7, v1, Lorg/telegram/ui/SecretMediaViewer;->R:I
 
     .line 602
     .line 603
@@ -6308,7 +6296,7 @@
 
     .line 608
     :goto_5
-    invoke-static {v6, v13}, Lw07;->t3(Lorg/telegram/tgnet/TLRPC$Document;Z)Z
+    invoke-static {v6, v13}, Lh27;->F3(Lorg/telegram/tgnet/TLRPC$Document;Z)Z
 
     .line 609
     .line 610
@@ -6320,16 +6308,16 @@
 
     .line 613
     .line 614
-    iget-object v7, v1, Lorg/telegram/ui/SecretMediaViewer;->G:Lw20;
+    iget-object v7, v1, Lorg/telegram/ui/SecretMediaViewer;->J:Lv30;
 
     .line 615
     .line 616
-    const v8, 0x7f0ff1c7
+    const v8, 0x7f0ff1a4
 
     .line 617
     .line 618
     .line 619
-    invoke-static {v8, v15}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v8, v15}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 620
     .line 621
@@ -6342,7 +6330,7 @@
     .line 624
     .line 625
     .line 626
-    iget-object v7, v9, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v7, v9, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 627
     .line 628
@@ -6354,7 +6342,7 @@
 
     .line 631
     .line 632
-    iget-boolean v8, v9, Lw07;->y0:Z
+    iget-boolean v8, v9, Lh27;->y0:Z
 
     .line 633
     .line 634
@@ -6362,7 +6350,7 @@
 
     .line 635
     .line 636
-    invoke-static {v7}, Lvj5;->g(Ljava/lang/String;)Lvj5;
+    invoke-static {v7}, Lfm5;->g(Ljava/lang/String;)Lfm5;
 
     .line 637
     .line 638
@@ -6374,7 +6362,7 @@
 
     .line 641
     :cond_b
-    invoke-static {v6}, Lvj5;->b(Lorg/telegram/tgnet/TLRPC$Document;)Lvj5;
+    invoke-static {v6}, Lfm5;->b(Lorg/telegram/tgnet/TLRPC$Document;)Lfm5;
 
     .line 642
     .line 643
@@ -6383,7 +6371,7 @@
 
     .line 645
     :goto_6
-    iget-object v7, v1, Lorg/telegram/ui/SecretMediaViewer;->h0:Lyj5;
+    iget-object v7, v1, Lorg/telegram/ui/SecretMediaViewer;->k0:Lhm5;
 
     .line 646
     .line 647
@@ -6395,11 +6383,11 @@
 
     .line 650
     .line 651
-    iget-object v8, v1, Lorg/telegram/ui/SecretMediaViewer;->h0:Lyj5;
+    iget-object v8, v1, Lorg/telegram/ui/SecretMediaViewer;->k0:Lhm5;
 
     .line 652
     .line 653
-    iget-object v8, v8, Lyj5;->c:Landroid/graphics/Bitmap;
+    iget-object v8, v8, Lhm5;->c:Landroid/graphics/Bitmap;
 
     .line 654
     .line 655
@@ -6457,7 +6445,7 @@
     move-object v2, v0
 
     .line 675
-    invoke-virtual/range {v2 .. v10}, Lorg/telegram/messenger/ImageReceiver;->c0(Lvj5;Ljava/lang/String;Landroid/graphics/drawable/Drawable;JLjava/lang/String;Ljava/lang/Object;I)V
+    invoke-virtual/range {v2 .. v10}, Lorg/telegram/messenger/ImageReceiver;->a0(Lfm5;Ljava/lang/String;Landroid/graphics/drawable/Drawable;JLjava/lang/String;Ljava/lang/Object;I)V
 
     .line 676
     .line 677
@@ -6483,20 +6471,20 @@
     const/4 v3, 0x1
 
     .line 686
-    iput v3, v1, Lorg/telegram/ui/SecretMediaViewer;->a0:I
+    iput v3, v1, Lorg/telegram/ui/SecretMediaViewer;->d0:I
 
     .line 687
     .line 688
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->G:Lw20;
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->J:Lv30;
 
     .line 689
     .line 690
-    const v3, 0x7f0ff1c5
+    const v3, 0x7f0ff1a2
 
     .line 691
     .line 692
     .line 693
-    invoke-static {v3, v15}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v3, v15}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 694
     .line 695
@@ -6513,7 +6501,7 @@
 
     .line 701
     .line 702
-    iget-object v3, v9, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v3, v9, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 703
     .line 704
@@ -6551,7 +6539,7 @@
 
     .line 720
     :cond_e
-    invoke-virtual {v9}, Lw07;->E3()Z
+    invoke-virtual {v9}, Lh27;->Q3()Z
 
     .line 721
     .line 722
@@ -6567,7 +6555,7 @@
 
     .line 727
     .line 728
-    invoke-static {v3}, Lb84;->H(I)Lb84;
+    invoke-static {v3}, Lq94;->I(I)Lq94;
 
     .line 729
     .line 730
@@ -6575,7 +6563,7 @@
     const/4 v4, 0x1
 
     .line 732
-    invoke-static {v6, v15, v4, v4}, Lb84;->L(Lorg/telegram/tgnet/TLObject;Ljava/lang/String;ZZ)Ljava/io/File;
+    invoke-static {v6, v15, v4, v4}, Lq94;->M(Lorg/telegram/tgnet/TLObject;Ljava/lang/String;ZZ)Ljava/io/File;
 
     .line 733
     .line 734
@@ -6590,19 +6578,19 @@
     const/4 v4, 0x1
 
     .line 738
-    invoke-static {v3}, Lb84;->H(I)Lb84;
+    invoke-static {v3}, Lq94;->I(I)Lq94;
 
     .line 739
     .line 740
     .line 741
-    iget-object v0, v9, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v0, v9, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 742
     .line 743
     const/4 v3, 0x0
 
     .line 744
-    invoke-static {v0, v3, v4}, Lb84;->O(Lorg/telegram/tgnet/TLRPC$Message;ZZ)Ljava/io/File;
+    invoke-static {v0, v3, v4}, Lq94;->P(Lorg/telegram/tgnet/TLRPC$Message;ZZ)Ljava/io/File;
 
     .line 745
     .line 746
@@ -6684,11 +6672,11 @@
 
     .line 785
     :goto_a
-    iput-boolean v3, v1, Lorg/telegram/ui/SecretMediaViewer;->K:Z
+    iput-boolean v3, v1, Lorg/telegram/ui/SecretMediaViewer;->N:Z
 
     .line 786
     .line 787
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->T:Ltv9;
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->W:Lsw9;
 
     .line 788
     .line 789
@@ -6700,7 +6688,7 @@
     .line 791
     .line 792
     .line 793
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->h0:Lyj5;
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->k0:Lhm5;
 
     .line 794
     .line 795
@@ -6712,11 +6700,11 @@
 
     .line 798
     .line 799
-    iget-object v3, v1, Lorg/telegram/ui/SecretMediaViewer;->h0:Lyj5;
+    iget-object v3, v1, Lorg/telegram/ui/SecretMediaViewer;->k0:Lhm5;
 
     .line 800
     .line 801
-    iget-object v3, v3, Lyj5;->c:Landroid/graphics/Bitmap;
+    iget-object v3, v3, Lhm5;->c:Landroid/graphics/Bitmap;
 
     .line 802
     .line 803
@@ -6752,7 +6740,7 @@
 
     .line 814
     .line 815
-    invoke-virtual/range {v2 .. v10}, Lorg/telegram/messenger/ImageReceiver;->c0(Lvj5;Ljava/lang/String;Landroid/graphics/drawable/Drawable;JLjava/lang/String;Ljava/lang/Object;I)V
+    invoke-virtual/range {v2 .. v10}, Lorg/telegram/messenger/ImageReceiver;->a0(Lfm5;Ljava/lang/String;Landroid/graphics/drawable/Drawable;JLjava/lang/String;Ljava/lang/Object;I)V
 
     .line 816
     .line 817
@@ -6774,16 +6762,16 @@
 
     .line 823
     .line 824
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->G:Lw20;
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->J:Lv30;
 
     .line 825
     .line 826
-    const v3, 0x7f0ff1c6
+    const v3, 0x7f0ff1a3
 
     .line 827
     .line 828
     .line 829
-    invoke-static {v3, v15}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v3, v15}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 830
     .line 831
@@ -6796,14 +6784,14 @@
     .line 834
     .line 835
     .line 836
-    iget-object v0, v9, Lw07;->p0:Ljava/util/ArrayList;
+    iget-object v0, v9, Lh27;->p0:Ljava/util/ArrayList;
 
     .line 837
     .line 838
     const/4 v3, 0x0
 
     .line 839
-    invoke-static {v3}, Lnl;->Z0(Z)I
+    invoke-static {v3}, Lgm;->b1(Z)I
 
     .line 840
     .line 841
@@ -6811,7 +6799,7 @@
     move-result v4
 
     .line 843
-    invoke-static {v0, v4, v3, v15, v3}, Lb84;->x(Ljava/util/ArrayList;IZLorg/telegram/tgnet/TLRPC$PhotoSize;Z)Lorg/telegram/tgnet/TLRPC$PhotoSize;
+    invoke-static {v0, v4, v3, v15, v3}, Lq94;->y(Ljava/util/ArrayList;IZLorg/telegram/tgnet/TLRPC$PhotoSize;Z)Lorg/telegram/tgnet/TLRPC$PhotoSize;
 
     .line 844
     .line 845
@@ -6819,11 +6807,11 @@
     move-result-object v0
 
     .line 847
-    iget-object v3, v9, Lw07;->n0:Lorg/telegram/tgnet/TLObject;
+    iget-object v3, v9, Lh27;->n0:Lorg/telegram/tgnet/TLObject;
 
     .line 848
     .line 849
-    invoke-static {v0, v3}, Lvj5;->f(Lorg/telegram/tgnet/TLRPC$PhotoSize;Lorg/telegram/tgnet/TLObject;)Lvj5;
+    invoke-static {v0, v3}, Lfm5;->f(Lorg/telegram/tgnet/TLRPC$PhotoSize;Lorg/telegram/tgnet/TLObject;)Lfm5;
 
     .line 850
     .line 851
@@ -6831,7 +6819,7 @@
     move-result-object v3
 
     .line 853
-    iget-object v4, v1, Lorg/telegram/ui/SecretMediaViewer;->h0:Lyj5;
+    iget-object v4, v1, Lorg/telegram/ui/SecretMediaViewer;->k0:Lhm5;
 
     .line 854
     .line 855
@@ -6843,11 +6831,11 @@
 
     .line 858
     .line 859
-    iget-object v5, v1, Lorg/telegram/ui/SecretMediaViewer;->h0:Lyj5;
+    iget-object v5, v1, Lorg/telegram/ui/SecretMediaViewer;->k0:Lhm5;
 
     .line 860
     .line 861
-    iget-object v5, v5, Lyj5;->c:Landroid/graphics/Bitmap;
+    iget-object v5, v5, Lhm5;->c:Landroid/graphics/Bitmap;
 
     .line 862
     .line 863
@@ -6880,7 +6868,7 @@
 
     .line 873
     .line 874
-    invoke-virtual/range {v2 .. v10}, Lorg/telegram/messenger/ImageReceiver;->c0(Lvj5;Ljava/lang/String;Landroid/graphics/drawable/Drawable;JLjava/lang/String;Ljava/lang/Object;I)V
+    invoke-virtual/range {v2 .. v10}, Lorg/telegram/messenger/ImageReceiver;->a0(Lfm5;Ljava/lang/String;Landroid/graphics/drawable/Drawable;JLjava/lang/String;Ljava/lang/Object;I)V
 
     .line 875
     .line 876
@@ -6893,7 +6881,7 @@
 
     .line 880
     .line 881
-    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->N:I
+    iput v2, v1, Lorg/telegram/ui/SecretMediaViewer;->Q:I
 
     .line 882
     .line 883
@@ -6901,7 +6889,7 @@
 
     .line 884
     .line 885
-    iput v0, v1, Lorg/telegram/ui/SecretMediaViewer;->O:I
+    iput v0, v1, Lorg/telegram/ui/SecretMediaViewer;->R:I
 
     .line 886
     .line 887
@@ -6914,19 +6902,19 @@
     const/4 v3, 0x0
 
     .line 890
-    invoke-virtual {v1, v9, v0, v3}, Lorg/telegram/ui/SecretMediaViewer;->k(Lw07;Ljava/lang/CharSequence;Z)V
+    invoke-virtual {v1, v9, v0, v3}, Lorg/telegram/ui/SecretMediaViewer;->k(Lh27;Ljava/lang/CharSequence;Z)V
 
     .line 891
     .line 892
     .line 893
-    iget-object v0, v9, Lw07;->z:Ljava/lang/CharSequence;
+    iget-object v0, v9, Lh27;->z:Ljava/lang/CharSequence;
 
     .line 894
     .line 895
     const/4 v4, 0x1
 
     .line 896
-    invoke-virtual {v1, v9, v0, v4}, Lorg/telegram/ui/SecretMediaViewer;->k(Lw07;Ljava/lang/CharSequence;Z)V
+    invoke-virtual {v1, v9, v0, v4}, Lorg/telegram/ui/SecretMediaViewer;->k(Lh27;Ljava/lang/CharSequence;Z)V
 
     .line 897
     .line 898
@@ -6941,20 +6929,20 @@
     .line 903
     .line 904
     .line 905
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->V:Lid8;
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->Y:Lze8;
 
     .line 906
     .line 907
-    invoke-virtual {v0, v4, v4}, Lid8;->a(ZZ)V
+    invoke-virtual {v0, v4, v4}, Lze8;->a(ZZ)V
 
     .line 908
     .line 909
     .line 910
-    iget-boolean v0, v1, Lorg/telegram/ui/SecretMediaViewer;->p1:Z
+    iget-boolean v0, v1, Lorg/telegram/ui/SecretMediaViewer;->s1:Z
 
     .line 911
     .line 912
-    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->n:Lsv9;
+    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->n:Lrw9;
 
     .line 913
     .line 914
@@ -6962,11 +6950,11 @@
 
     .line 915
     .line 916
-    iput-boolean v4, v2, Lsv9;->e:Z
+    iput-boolean v4, v2, Lrw9;->e:Z
 
     .line 917
     .line 918
-    iget-object v0, v2, Lsv9;->r:Landroid/text/TextPaint;
+    iget-object v0, v2, Lrw9;->r:Landroid/text/TextPaint;
 
     .line 919
     .line 920
@@ -6974,7 +6962,7 @@
 
     .line 921
     .line 922
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 923
     .line 924
@@ -6994,7 +6982,7 @@
 
     .line 931
     .line 932
-    invoke-static {v3}, Lnl;->p1(Ljava/lang/String;)Landroid/graphics/Typeface;
+    invoke-static {v3}, Lgm;->r1(Ljava/lang/String;)Landroid/graphics/Typeface;
 
     .line 933
     .line 934
@@ -7056,7 +7044,7 @@
 
     .line 963
     .line 964
-    iput-object v0, v2, Lsv9;->s:Landroid/text/StaticLayout;
+    iput-object v0, v2, Lrw9;->s:Landroid/text/StaticLayout;
 
     .line 965
     .line 966
@@ -7072,7 +7060,7 @@
 
     .line 971
     .line 972
-    iget-object v0, v2, Lsv9;->s:Landroid/text/StaticLayout;
+    iget-object v0, v2, Lrw9;->s:Landroid/text/StaticLayout;
 
     .line 973
     .line 974
@@ -7095,11 +7083,11 @@
 
     .line 981
     :goto_e
-    iput v0, v2, Lsv9;->w:F
+    iput v0, v2, Lrw9;->w:F
 
     .line 982
     .line 983
-    iget-object v0, v2, Lsv9;->s:Landroid/text/StaticLayout;
+    iget-object v0, v2, Lrw9;->s:Landroid/text/StaticLayout;
 
     .line 984
     .line 985
@@ -7114,7 +7102,7 @@
     int-to-float v0, v0
 
     .line 990
-    iput v0, v2, Lsv9;->x:F
+    iput v0, v2, Lrw9;->x:F
 
     .line 991
     .line 992
@@ -7123,19 +7111,19 @@
     .line 993
     .line 994
     .line 995
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->n:Lsv9;
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->n:Lrw9;
 
     .line 996
     .line 997
-    new-instance v2, Lbk8;
+    new-instance v2, Lsh8;
 
     .line 998
     .line 999
-    const/16 v3, 0x16
+    const/16 v3, 0x1b
 
     .line 1000
     .line 1001
-    invoke-direct {v2, v1, v3}, Lbk8;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v2, v1, v3}, Lsh8;-><init>(Ljava/lang/Object;B)V
 
     .line 1002
     .line 1003
@@ -7156,7 +7144,7 @@
     .line 1011
     :goto_f
     :try_start_0
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->d:Ljy5;
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->d:Lxp5;
 
     .line 1012
     .line 1013
@@ -7188,7 +7176,7 @@
 
     .line 1026
     .line 1027
-    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->d:Ljy5;
+    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->d:Lxp5;
 
     .line 1028
     .line 1029
@@ -7206,7 +7194,7 @@
     move-exception v0
 
     .line 1034
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 1035
     .line 1036
@@ -7229,7 +7217,7 @@
 
     .line 1044
     .line 1045
-    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->d:Ljy5;
+    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->d:Lxp5;
 
     .line 1046
     .line 1047
@@ -7242,7 +7230,7 @@
     .line 1050
     .line 1051
     .line 1052
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->n:Lsv9;
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->n:Lrw9;
 
     .line 1053
     .line 1054
@@ -7270,128 +7258,125 @@
     move-result-object v0
 
     .line 1066
-    sget v2, Landroid/os/Build$VERSION;->SDK_INT:I
+    invoke-static {v0}, Lgm;->Q0(Landroid/view/Window;)Z
 
     .line 1067
     .line 1068
-    const/16 v3, 0x1a
-
     .line 1069
+    move-result v2
+
     .line 1070
-    if-lt v2, v3, :cond_18
+    iput-boolean v2, v1, Lorg/telegram/ui/SecretMediaViewer;->q1:Z
 
     .line 1071
     .line 1072
-    invoke-virtual {v0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
+    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->b:Landroid/app/Activity;
 
     .line 1073
     .line 1074
+    const/4 v3, 0x0
+
     .line 1075
-    move-result-object v4
+    invoke-static {v2, v3}, Lgm;->m3(Landroid/app/Activity;Z)V
 
     .line 1076
-    invoke-virtual {v4}, Landroid/view/View;->getSystemUiVisibility()I
-
     .line 1077
     .line 1078
-    .line 1079
-    move-result v4
+    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->d:Lxp5;
 
+    .line 1079
     .line 1080
-    const/16 v5, 0x10
+    invoke-static {v2, v3}, Lgm;->o3(Landroid/view/View;Z)V
 
     .line 1081
     .line 1082
-    invoke-static {v4, v5}, Llod;->a(II)Z
-
     .line 1083
+    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->b:Landroid/app/Activity;
+
     .line 1084
     .line 1085
-    move-result v4
+    instance-of v3, v2, Lorg/telegram/ui/LaunchActivity;
 
     .line 1086
-    goto :goto_11
-
     .line 1087
-    :cond_18
-    const/4 v4, 0x0
+    const/high16 v4, -0x1000000
 
     .line 1088
-    :goto_11
-    iput-boolean v4, v1, Lorg/telegram/ui/SecretMediaViewer;->n1:Z
-
     .line 1089
+    if-eqz v3, :cond_19
+
     .line 1090
-    iget-object v4, v1, Lorg/telegram/ui/SecretMediaViewer;->b:Landroid/app/Activity;
-
     .line 1091
-    .line 1092
-    const/4 v5, 0x0
+    check-cast v2, Lorg/telegram/ui/LaunchActivity;
 
+    .line 1092
     .line 1093
-    invoke-static {v4, v5}, Lnl;->j3(Landroid/app/Activity;Z)V
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 1094
     .line 1095
+    const/16 v3, 0x1a
+
     .line 1096
-    iget-object v4, v1, Lorg/telegram/ui/SecretMediaViewer;->d:Ljy5;
-
     .line 1097
-    .line 1098
-    invoke-static {v4, v5}, Lnl;->l3(Landroid/view/View;Z)V
+    if-lt v0, v3, :cond_18
 
+    .line 1098
     .line 1099
+    invoke-virtual {v2}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
+
     .line 1100
     .line 1101
-    iget-object v4, v1, Lorg/telegram/ui/SecretMediaViewer;->b:Landroid/app/Activity;
-
     .line 1102
+    move-result-object v0
+
     .line 1103
-    instance-of v5, v4, Lorg/telegram/ui/LaunchActivity;
+    invoke-virtual {v0}, Landroid/view/Window;->getNavigationBarColor()I
 
     .line 1104
     .line 1105
-    const/high16 v6, -0x1000000
-
     .line 1106
+    move-result v0
+
     .line 1107
-    if-eqz v5, :cond_1a
+    goto :goto_11
 
     .line 1108
+    :cond_18
+    const/4 v0, 0x0
+
     .line 1109
-    check-cast v4, Lorg/telegram/ui/LaunchActivity;
+    :goto_11
+    iput v0, v1, Lorg/telegram/ui/SecretMediaViewer;->p1:I
 
     .line 1110
     .line 1111
-    if-lt v2, v3, :cond_19
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->b:Landroid/app/Activity;
 
     .line 1112
     .line 1113
-    invoke-virtual {v4}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
+    check-cast v0, Lorg/telegram/ui/LaunchActivity;
 
     .line 1114
     .line 1115
+    invoke-virtual {v0, v4}, Lorg/telegram/ui/LaunchActivity;->z(I)V
+
     .line 1116
-    move-result-object v0
-
     .line 1117
-    invoke-virtual {v0}, Landroid/view/Window;->getNavigationBarColor()I
-
     .line 1118
-    .line 1119
-    .line 1120
-    move-result v0
-
-    .line 1121
     goto :goto_12
 
-    .line 1122
+    .line 1119
     :cond_19
-    const/4 v0, 0x0
+    invoke-virtual {v0}, Landroid/view/Window;->getNavigationBarColor()I
+
+    .line 1120
+    .line 1121
+    .line 1122
+    move-result v0
 
     .line 1123
-    :goto_12
-    iput v0, v1, Lorg/telegram/ui/SecretMediaViewer;->m1:I
+    iput v0, v1, Lorg/telegram/ui/SecretMediaViewer;->p1:I
 
     .line 1124
     .line 1125
@@ -7399,496 +7384,467 @@
 
     .line 1126
     .line 1127
-    check-cast v0, Lorg/telegram/ui/LaunchActivity;
+    if-eqz v0, :cond_1a
 
     .line 1128
     .line 1129
-    invoke-virtual {v0, v6}, Lorg/telegram/ui/LaunchActivity;->z(I)V
+    invoke-virtual {v0}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
 
     .line 1130
     .line 1131
     .line 1132
-    goto :goto_13
+    move-result-object v0
 
     .line 1133
-    :cond_1a
-    invoke-virtual {v0}, Landroid/view/Window;->getNavigationBarColor()I
+    const/4 v3, 0x1
 
     .line 1134
+    invoke-static {v0, v4, v3, v15}, Lgm;->u3(Landroid/view/Window;IZLtw1;)V
+
     .line 1135
     .line 1136
-    move-result v0
-
     .line 1137
-    iput v0, v1, Lorg/telegram/ui/SecretMediaViewer;->m1:I
+    :cond_1a
+    :goto_12
+    new-instance v0, Landroid/animation/AnimatorSet;
 
     .line 1138
     .line 1139
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->b:Landroid/app/Activity;
+    invoke-direct {v0}, Landroid/animation/AnimatorSet;-><init>()V
 
     .line 1140
     .line 1141
-    if-eqz v0, :cond_1b
-
     .line 1142
-    .line 1143
-    invoke-virtual {v0}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
+    iput-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->M0:Landroid/animation/AnimatorSet;
 
+    .line 1143
     .line 1144
+    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->J:Lv30;
+
     .line 1145
     .line 1146
-    move-result-object v0
+    sget-object v3, Landroid/view/View;->ALPHA:Landroid/util/Property;
 
     .line 1147
-    const/4 v3, 0x1
-
     .line 1148
-    invoke-static {v0, v6, v3, v15}, Lnl;->r3(Landroid/view/Window;IZLrw1;)V
+    new-array v4, v13, [F
 
     .line 1149
     .line 1150
-    .line 1151
-    :cond_1b
-    :goto_13
-    new-instance v0, Landroid/animation/AnimatorSet;
+    fill-array-data v4, :array_0
 
+    .line 1151
     .line 1152
     .line 1153
-    invoke-direct {v0}, Landroid/animation/AnimatorSet;-><init>()V
+    invoke-static {v2, v3, v4}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
 
     .line 1154
     .line 1155
     .line 1156
-    iput-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->J0:Landroid/animation/AnimatorSet;
+    move-result-object v2
 
     .line 1157
+    iget-object v4, v1, Lorg/telegram/ui/SecretMediaViewer;->c0:Lub8;
+
     .line 1158
-    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->G:Lw20;
-
     .line 1159
+    new-array v5, v13, [F
+
     .line 1160
-    sget-object v3, Landroid/view/View;->ALPHA:Landroid/util/Property;
-
     .line 1161
-    .line 1162
-    new-array v4, v13, [F
+    fill-array-data v5, :array_1
 
+    .line 1162
     .line 1163
     .line 1164
-    fill-array-data v4, :array_0
+    invoke-static {v4, v3, v5}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
 
     .line 1165
     .line 1166
     .line 1167
-    invoke-static {v2, v3, v4}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+    move-result-object v4
 
     .line 1168
+    iget-object v5, v1, Lorg/telegram/ui/SecretMediaViewer;->r:Lhf5;
+
     .line 1169
     .line 1170
-    move-result-object v2
+    new-array v6, v13, [F
 
     .line 1171
-    iget-object v4, v1, Lorg/telegram/ui/SecretMediaViewer;->Z:Lca8;
-
     .line 1172
-    .line 1173
-    new-array v5, v13, [F
+    fill-array-data v6, :array_2
 
+    .line 1173
     .line 1174
     .line 1175
-    fill-array-data v5, :array_1
+    invoke-static {v5, v3, v6}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
 
     .line 1176
     .line 1177
     .line 1178
-    invoke-static {v4, v3, v5}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+    move-result-object v5
 
     .line 1179
+    sget-object v6, Lyo;->d:Lwo;
+
     .line 1180
     .line 1181
-    move-result-object v4
+    const/16 v7, 0xff
 
     .line 1182
-    iget-object v5, v1, Lorg/telegram/ui/SecretMediaViewer;->r:Lxc5;
-
     .line 1183
+    const/4 v8, 0x0
+
     .line 1184
-    new-array v6, v13, [F
+    filled-new-array {v8, v7}, [I
 
     .line 1185
     .line 1186
-    fill-array-data v6, :array_2
-
     .line 1187
-    .line 1188
-    .line 1189
-    invoke-static {v5, v3, v6}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
-
-    .line 1190
-    .line 1191
-    .line 1192
-    move-result-object v5
-
-    .line 1193
-    sget-object v6, Leo;->d:Lbo;
-
-    .line 1194
-    .line 1195
-    const/16 v7, 0xff
-
-    .line 1196
-    .line 1197
-    const/4 v8, 0x0
-
-    .line 1198
-    filled-new-array {v8, v7}, [I
-
-    .line 1199
-    .line 1200
-    .line 1201
     move-result-object v7
 
-    .line 1202
+    .line 1188
     invoke-static {v14, v6, v7}, Landroid/animation/ObjectAnimator;->ofInt(Ljava/lang/Object;Landroid/util/Property;[I)Landroid/animation/ObjectAnimator;
 
-    .line 1203
-    .line 1204
-    .line 1205
+    .line 1189
+    .line 1190
+    .line 1191
     move-result-object v6
 
-    .line 1206
+    .line 1192
     new-array v7, v13, [F
 
-    .line 1207
-    .line 1208
+    .line 1193
+    .line 1194
     fill-array-data v7, :array_3
 
-    .line 1209
-    .line 1210
-    .line 1211
-    iget-object v10, v1, Lorg/telegram/ui/SecretMediaViewer;->u1:Lbn;
+    .line 1195
+    .line 1196
+    .line 1197
+    iget-object v10, v1, Lorg/telegram/ui/SecretMediaViewer;->x1:Lun;
 
-    .line 1212
-    .line 1213
+    .line 1198
+    .line 1199
     invoke-static {v1, v10, v7}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
 
-    .line 1214
-    .line 1215
-    .line 1216
+    .line 1200
+    .line 1201
+    .line 1202
     move-result-object v7
 
-    .line 1217
-    iget-object v10, v1, Lorg/telegram/ui/SecretMediaViewer;->T:Ltv9;
+    .line 1203
+    iget-object v10, v1, Lorg/telegram/ui/SecretMediaViewer;->W:Lsw9;
 
-    .line 1218
-    .line 1219
-    iget-object v11, v10, Ltv9;->n:Lbn;
+    .line 1204
+    .line 1205
+    iget-object v11, v10, Lsw9;->n:Lun;
 
-    .line 1220
-    .line 1221
+    .line 1206
+    .line 1207
     move/from16 v16, v8
 
-    .line 1222
-    .line 1223
+    .line 1208
+    .line 1209
     move/from16 v17, v13
 
-    .line 1224
-    .line 1225
+    .line 1210
+    .line 1211
     const/4 v8, 0x1
 
-    .line 1226
+    .line 1212
     new-array v13, v8, [F
+
+    .line 1213
+    .line 1214
+    aput v18, v13, v16
+
+    .line 1215
+    .line 1216
+    invoke-static {v10, v11, v13}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+
+    .line 1217
+    .line 1218
+    .line 1219
+    move-result-object v10
+
+    .line 1220
+    iget-object v11, v1, Lorg/telegram/ui/SecretMediaViewer;->W:Lsw9;
+
+    .line 1221
+    .line 1222
+    iget-boolean v13, v1, Lorg/telegram/ui/SecretMediaViewer;->N:Z
+
+    .line 1223
+    .line 1224
+    if-nez v13, :cond_1b
+
+    .line 1225
+    .line 1226
+    const/16 v18, 0x0
 
     .line 1227
     .line 1228
-    aput v18, v13, v16
+    :cond_1b
+    new-array v13, v8, [F
 
     .line 1229
     .line 1230
-    invoke-static {v10, v11, v13}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+    aput v18, v13, v16
 
     .line 1231
     .line 1232
+    invoke-static {v11, v3, v13}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+
     .line 1233
-    move-result-object v10
-
     .line 1234
-    iget-object v11, v1, Lorg/telegram/ui/SecretMediaViewer;->T:Ltv9;
-
     .line 1235
+    move-result-object v3
+
     .line 1236
-    iget-boolean v13, v1, Lorg/telegram/ui/SecretMediaViewer;->K:Z
+    const/4 v11, 0x7
 
     .line 1237
+    new-array v11, v11, [Landroid/animation/Animator;
+
     .line 1238
-    if-nez v13, :cond_1c
-
     .line 1239
+    aput-object v2, v11, v16
+
     .line 1240
-    const/16 v18, 0x0
-
     .line 1241
+    aput-object v4, v11, v8
+
     .line 1242
-    :cond_1c
-    new-array v13, v8, [F
-
     .line 1243
-    .line 1244
-    aput v18, v13, v16
+    aput-object v5, v11, v17
 
+    .line 1244
     .line 1245
+    const/4 v2, 0x3
+
     .line 1246
-    invoke-static {v11, v3, v13}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+    aput-object v6, v11, v2
 
     .line 1247
     .line 1248
-    .line 1249
-    move-result-object v3
+    aput-object v7, v11, p2
 
+    .line 1249
     .line 1250
-    const/4 v11, 0x7
+    const/4 v4, 0x5
 
     .line 1251
-    new-array v11, v11, [Landroid/animation/Animator;
+    aput-object v10, v11, v4
 
     .line 1252
     .line 1253
-    aput-object v2, v11, v16
+    const/4 v4, 0x6
 
     .line 1254
+    aput-object v3, v11, v4
+
     .line 1255
-    aput-object v4, v11, v8
-
     .line 1256
-    .line 1257
-    aput-object v5, v11, v17
+    invoke-virtual {v0, v11}, Landroid/animation/AnimatorSet;->playTogether([Landroid/animation/Animator;)V
 
+    .line 1257
     .line 1258
     .line 1259
-    const/4 v2, 0x3
+    iput-byte v2, v1, Lorg/telegram/ui/SecretMediaViewer;->o0:B
 
     .line 1260
-    aput-object v6, v11, v2
-
     .line 1261
+    new-instance v0, Li89;
+
     .line 1262
-    aput-object v7, v11, p2
-
     .line 1263
-    .line 1264
-    const/4 v4, 0x5
+    const/16 v2, 0x15
 
+    .line 1264
     .line 1265
-    aput-object v10, v11, v4
+    move-object/from16 v3, p3
 
     .line 1266
     .line 1267
-    const/4 v4, 0x6
+    invoke-direct {v0, v1, v3, v9, v2}, Li89;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 1268
-    aput-object v3, v11, v4
-
     .line 1269
     .line 1270
-    invoke-virtual {v0, v11}, Landroid/animation/AnimatorSet;->playTogether([Landroid/animation/Animator;)V
+    iput-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->q0:Ljava/lang/Runnable;
 
     .line 1271
     .line 1272
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->M0:Landroid/animation/AnimatorSet;
+
     .line 1273
-    iput-byte v2, v1, Lorg/telegram/ui/SecretMediaViewer;->l0:B
-
     .line 1274
+    const-wide/16 v2, 0xfa
+
     .line 1275
-    new-instance v0, Lrl9;
-
     .line 1276
-    .line 1277
-    const/16 v2, 0xb
+    invoke-virtual {v0, v2, v3}, Landroid/animation/AnimatorSet;->setDuration(J)Landroid/animation/AnimatorSet;
 
+    .line 1277
     .line 1278
     .line 1279
-    move-object/from16 v3, p3
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->M0:Landroid/animation/AnimatorSet;
 
     .line 1280
     .line 1281
-    invoke-direct {v0, v1, v3, v9, v2}, Lrl9;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    new-instance v2, Lpw9;
 
     .line 1282
     .line 1283
+    const/4 v3, 0x0
+
     .line 1284
-    iput-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->n0:Ljava/lang/Runnable;
+    invoke-direct {v2, v1, v3}, Lpw9;-><init>(Lorg/telegram/ui/SecretMediaViewer;B)V
 
     .line 1285
     .line 1286
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->J0:Landroid/animation/AnimatorSet;
-
     .line 1287
-    .line 1288
-    const-wide/16 v2, 0xfa
+    invoke-virtual {v0, v2}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
+    .line 1288
     .line 1289
     .line 1290
-    invoke-virtual {v0, v2, v3}, Landroid/animation/AnimatorSet;->setDuration(J)Landroid/animation/AnimatorSet;
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     .line 1291
     .line 1292
     .line 1293
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->J0:Landroid/animation/AnimatorSet;
+    move-result-wide v2
 
     .line 1294
+    iput-wide v2, v1, Lorg/telegram/ui/SecretMediaViewer;->p0:J
+
     .line 1295
-    new-instance v2, Lqv9;
-
     .line 1296
+    invoke-static {}, Lgca;->o()I
+
     .line 1297
-    const/4 v3, 0x0
-
     .line 1298
-    invoke-direct {v2, v1, v3}, Lqv9;-><init>(Lorg/telegram/ui/SecretMediaViewer;B)V
-
     .line 1299
-    .line 1300
-    .line 1301
-    invoke-virtual {v0, v2}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+    move-result v0
 
+    .line 1300
+    if-nez v0, :cond_1c
+
+    .line 1301
     .line 1302
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
+
     .line 1303
     .line 1304
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    move/from16 v13, v17
 
     .line 1305
     .line 1306
+    invoke-virtual {v0, v13, v15}, Landroid/view/View;->setLayerType(ILandroid/graphics/Paint;)V
+
     .line 1307
-    move-result-wide v2
-
     .line 1308
-    iput-wide v2, v1, Lorg/telegram/ui/SecretMediaViewer;->m0:J
-
     .line 1309
-    .line 1310
-    invoke-static {}, Lgba;->o()I
+    :cond_1c
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->M0:Landroid/animation/AnimatorSet;
 
+    .line 1310
     .line 1311
+    new-instance v2, Landroid/view/animation/DecelerateInterpolator;
+
     .line 1312
     .line 1313
-    move-result v0
+    invoke-direct {v2}, Landroid/view/animation/DecelerateInterpolator;-><init>()V
 
     .line 1314
-    if-nez v0, :cond_1d
-
     .line 1315
     .line 1316
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    invoke-virtual {v0, v2}, Landroid/animation/AnimatorSet;->setInterpolator(Landroid/animation/TimeInterpolator;)V
 
     .line 1317
     .line 1318
-    move/from16 v13, v17
-
     .line 1319
+    const/4 v3, 0x0
+
     .line 1320
-    invoke-virtual {v0, v13, v15}, Landroid/view/View;->setLayerType(ILandroid/graphics/Paint;)V
+    iput v3, v14, Lorg/telegram/ui/SecretMediaViewer$PhotoBackgroundDrawable;->b:I
 
     .line 1321
     .line 1322
+    new-instance v0, Lqk9;
+
     .line 1323
-    :cond_1d
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->J0:Landroid/animation/AnimatorSet;
-
     .line 1324
+    const/16 v2, 0x14
+
     .line 1325
-    new-instance v2, Landroid/view/animation/DecelerateInterpolator;
-
     .line 1326
-    .line 1327
-    invoke-direct {v2}, Landroid/view/animation/DecelerateInterpolator;-><init>()V
+    invoke-direct {v0, v1, v12, v2}, Lqk9;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
+    .line 1327
     .line 1328
     .line 1329
-    .line 1330
-    invoke-virtual {v0, v2}, Landroid/animation/AnimatorSet;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+    iput-object v0, v14, Lorg/telegram/ui/SecretMediaViewer$PhotoBackgroundDrawable;->a:Lqk9;
 
+    .line 1330
     .line 1331
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->M0:Landroid/animation/AnimatorSet;
+
     .line 1332
     .line 1333
-    const/4 v3, 0x0
-
-    .line 1334
-    iput v3, v14, Lorg/telegram/ui/SecretMediaViewer$PhotoBackgroundDrawable;->b:I
-
-    .line 1335
-    .line 1336
-    new-instance v0, Lvb9;
-
-    .line 1337
-    .line 1338
-    const/16 v2, 0x1d
-
-    .line 1339
-    .line 1340
-    invoke-direct {v0, v1, v12, v2}, Lvb9;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
-
-    .line 1341
-    .line 1342
-    .line 1343
-    iput-object v0, v14, Lorg/telegram/ui/SecretMediaViewer$PhotoBackgroundDrawable;->a:Lvb9;
-
-    .line 1344
-    .line 1345
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->J0:Landroid/animation/AnimatorSet;
-
-    .line 1346
-    .line 1347
     invoke-virtual {v0}, Landroid/animation/AnimatorSet;->start()V
 
-    .line 1348
-    .line 1349
-    .line 1350
-    :cond_1e
+    .line 1334
+    .line 1335
+    .line 1336
+    :cond_1d
     return-void
 
-    .line 1351
+    .line 1337
     :array_0
     .array-data 4
         0x0
         0x3f800000    # 1.0f
     .end array-data
 
-    .line 1352
-    .line 1353
-    .line 1354
-    .line 1355
-    .line 1356
-    .line 1357
-    .line 1358
-    .line 1359
+    .line 1338
+    .line 1339
+    .line 1340
+    .line 1341
+    .line 1342
+    .line 1343
+    .line 1344
+    .line 1345
     :array_1
     .array-data 4
         0x0
         0x3f800000    # 1.0f
     .end array-data
 
-    .line 1360
-    .line 1361
-    .line 1362
-    .line 1363
-    .line 1364
-    .line 1365
-    .line 1366
-    .line 1367
+    .line 1346
+    .line 1347
+    .line 1348
+    .line 1349
+    .line 1350
+    .line 1351
+    .line 1352
+    .line 1353
     :array_2
     .array-data 4
         0x0
         0x3f800000    # 1.0f
     .end array-data
 
-    .line 1368
-    .line 1369
-    .line 1370
-    .line 1371
-    .line 1372
-    .line 1373
-    .line 1374
-    .line 1375
+    .line 1354
+    .line 1355
+    .line 1356
+    .line 1357
+    .line 1358
+    .line 1359
+    .line 1360
+    .line 1361
     :array_3
     .array-data 4
         0x0
@@ -7928,7 +7884,7 @@
 
     .line 13
     .line 14
-    new-instance v0, Lwx;
+    new-instance v0, Lny;
 
     .line 15
     .line 16
@@ -7936,12 +7892,12 @@
 
     .line 17
     .line 18
-    invoke-direct {v0, v2}, Lwx;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, v2}, Lny;-><init>(Landroid/content/Context;)V
 
     .line 19
     .line 20
     .line 21
-    iput-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->x:Lwx;
+    iput-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->x:Lny;
 
     .line 22
     .line 23
@@ -7950,11 +7906,11 @@
     .line 24
     .line 25
     .line 26
-    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
 
     .line 27
     .line 28
-    iget-object v2, p0, Lorg/telegram/ui/SecretMediaViewer;->x:Lwx;
+    iget-object v2, p0, Lorg/telegram/ui/SecretMediaViewer;->x:Lny;
 
     .line 29
     .line 30
@@ -7965,7 +7921,7 @@
 
     .line 32
     .line 33
-    invoke-static {v3, v3, v4}, Lame;->e(III)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static {v3, v3, v4}, Lzch;->e(III)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 34
     .line 35
@@ -8000,7 +7956,7 @@
     .line 50
     .line 51
     .line 52
-    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->x:Lwx;
+    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->x:Lny;
 
     .line 53
     .line 54
@@ -8008,7 +7964,7 @@
 
     .line 55
     .line 56
-    invoke-static {v3, v3, v4}, Lame;->e(III)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static {v3, v3, v4}, Lzch;->e(III)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 57
     .line 58
@@ -8022,11 +7978,11 @@
     .line 62
     .line 63
     :cond_1
-    iput-boolean v1, p0, Lorg/telegram/ui/SecretMediaViewer;->b0:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/SecretMediaViewer;->e0:Z
 
     .line 64
     .line 65
-    iput-boolean v1, p0, Lorg/telegram/ui/SecretMediaViewer;->c0:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/SecretMediaViewer;->f0:Z
 
     .line 66
     .line 67
@@ -8043,7 +7999,7 @@
     .line 72
     .line 73
     .line 74
-    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->E:Lu98;
+    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->H:Lmb8;
 
     .line 75
     .line 76
@@ -8054,16 +8010,16 @@
 
     .line 78
     .line 79
-    new-instance v0, Lu98;
+    new-instance v0, Lmb8;
 
     .line 80
     .line 81
-    invoke-direct {v0, p0, v2}, Lu98;-><init>(Lvk7;B)V
+    invoke-direct {v0, p0, v2}, Lmb8;-><init>(Ltm7;B)V
 
     .line 82
     .line 83
     .line 84
-    iput-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->E:Lu98;
+    iput-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->H:Lmb8;
 
     .line 85
     .line 86
@@ -8071,29 +8027,29 @@
 
     .line 87
     .line 88
-    invoke-virtual {v0, v3}, Lobc;->z0(Landroid/view/TextureView;)V
+    invoke-virtual {v0, v3}, Ls0f;->z0(Landroid/view/TextureView;)V
 
     .line 89
     .line 90
     .line 91
-    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->E:Lu98;
+    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->H:Lmb8;
 
     .line 92
     .line 93
-    new-instance v3, Lmx4;
+    new-instance v3, Lue4;
 
     .line 94
     .line 95
-    const/16 v4, 0x12
+    const/16 v4, 0x1a
 
     .line 96
     .line 97
-    invoke-direct {v3, p0, p1, v1, v4}, Lmx4;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZB)V
+    invoke-direct {v3, p0, p1, v1, v4}, Lue4;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZB)V
 
     .line 98
     .line 99
     .line 100
-    iput-object v3, v0, Lobc;->K:Lmbc;
+    iput-object v3, v0, Ls0f;->N:Lq0f;
 
     .line 101
     .line 102
@@ -8110,25 +8066,25 @@
 
     .line 107
     .line 108
-    invoke-virtual {v0, p1, v1}, Lobc;->i0(Landroid/net/Uri;Ljava/lang/String;)V
+    invoke-virtual {v0, p1, v1}, Ls0f;->i0(Landroid/net/Uri;Ljava/lang/String;)V
 
     .line 109
     .line 110
     .line 111
-    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->E:Lu98;
+    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->H:Lmb8;
 
     .line 112
     .line 113
-    invoke-virtual {p1, v2}, Lu98;->t0(Z)V
+    invoke-virtual {p1, v2}, Lmb8;->t0(Z)V
 
     .line 114
     .line 115
     .line 116
-    iget-object p0, p0, Lorg/telegram/ui/SecretMediaViewer;->V:Lid8;
+    iget-object p0, p0, Lorg/telegram/ui/SecretMediaViewer;->Y:Lze8;
 
     .line 117
     .line 118
-    invoke-virtual {p0, v2, v2}, Lid8;->a(ZZ)V
+    invoke-virtual {p0, v2, v2}, Lze8;->a(ZZ)V
 
     .line 119
     .line 120
@@ -8140,7 +8096,7 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->E:Lu98;
+    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->H:Lmb8;
 
     .line 2
     .line 3
@@ -8154,16 +8110,16 @@
 
     .line 6
     .line 7
-    iput v1, p0, Lorg/telegram/ui/SecretMediaViewer;->a0:I
+    iput v1, p0, Lorg/telegram/ui/SecretMediaViewer;->d0:I
 
     .line 8
     .line 9
-    invoke-virtual {v0}, Lobc;->l0()V
+    invoke-virtual {v0}, Ls0f;->l0()V
 
     .line 10
     .line 11
     .line 12
-    iput-object v2, p0, Lorg/telegram/ui/SecretMediaViewer;->E:Lu98;
+    iput-object v2, p0, Lorg/telegram/ui/SecretMediaViewer;->H:Lmb8;
 
     .line 13
     .line 14
@@ -8203,14 +8159,14 @@
     move-exception v0
 
     .line 29
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 30
     .line 31
     .line 32
     :cond_1
     :goto_0
-    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->x:Lwx;
+    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->x:Lny;
 
     .line 33
     .line 34
@@ -8218,7 +8174,7 @@
 
     .line 35
     .line 36
-    iget-object v3, p0, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    iget-object v3, p0, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
 
     .line 37
     .line 38
@@ -8227,7 +8183,7 @@
     .line 39
     .line 40
     .line 41
-    iput-object v2, p0, Lorg/telegram/ui/SecretMediaViewer;->x:Lwx;
+    iput-object v2, p0, Lorg/telegram/ui/SecretMediaViewer;->x:Lny;
 
     .line 42
     .line 43
@@ -8245,14 +8201,14 @@
     .line 48
     .line 49
     :cond_3
-    iput-boolean v1, p0, Lorg/telegram/ui/SecretMediaViewer;->F:Z
+    iput-boolean v1, p0, Lorg/telegram/ui/SecretMediaViewer;->I:Z
 
     .line 50
     .line 51
     return-void
 .end method
 
-.method public final k(Lw07;Ljava/lang/CharSequence;Z)V
+.method public final k(Lh27;Ljava/lang/CharSequence;Z)V
     .locals 19
 
     .line 1
@@ -8275,7 +8231,7 @@
 
     .line 9
     .line 10
-    invoke-static {v2, v0}, Lnm;->cloneSpans(Ljava/lang/CharSequence;I)Ljava/lang/CharSequence;
+    invoke-static {v2, v0}, Lgn;->cloneSpans(Ljava/lang/CharSequence;I)Ljava/lang/CharSequence;
 
     .line 11
     .line 12
@@ -8283,7 +8239,7 @@
     move-result-object v8
 
     .line 14
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->Z:Lca8;
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->c0:Lub8;
 
     .line 15
     .line 16
@@ -8304,7 +8260,7 @@
 
     .line 22
     .line 23
-    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
 
     .line 24
     .line 25
@@ -8321,24 +8277,24 @@
     .line 30
     .line 31
     .line 32
-    iput-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->W:Landroid/widget/FrameLayout;
+    iput-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->Z:Landroid/widget/FrameLayout;
 
     .line 33
     .line 34
-    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->Y:Lqa8;
+    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->b0:Lic8;
 
     .line 35
     .line 36
-    invoke-virtual {v2, v0}, Lqa8;->setContainer(Landroid/widget/FrameLayout;)V
+    invoke-virtual {v2, v0}, Lic8;->setContainer(Landroid/widget/FrameLayout;)V
 
     .line 37
     .line 38
     .line 39
-    new-instance v0, Lca8;
+    new-instance v0, Lub8;
 
     .line 40
     .line 41
-    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
 
     .line 42
     .line 43
@@ -8350,36 +8306,36 @@
     move-result-object v2
 
     .line 47
-    iget-object v3, v1, Lorg/telegram/ui/SecretMediaViewer;->Y:Lqa8;
+    iget-object v3, v1, Lorg/telegram/ui/SecretMediaViewer;->b0:Lic8;
 
     .line 48
     .line 49
-    iget-object v4, v1, Lorg/telegram/ui/SecretMediaViewer;->W:Landroid/widget/FrameLayout;
+    iget-object v4, v1, Lorg/telegram/ui/SecretMediaViewer;->Z:Landroid/widget/FrameLayout;
 
     .line 50
     .line 51
     const/4 v5, 0x1
 
     .line 52
-    invoke-direct/range {v0 .. v5}, Lca8;-><init>(Lvk7;Landroid/content/Context;Lqa8;Landroid/widget/FrameLayout;B)V
+    invoke-direct/range {v0 .. v5}, Lub8;-><init>(Ltm7;Landroid/content/Context;Lic8;Landroid/widget/FrameLayout;B)V
 
     .line 53
     .line 54
     .line 55
-    iput-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->Z:Lca8;
+    iput-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->c0:Lub8;
 
     .line 56
     .line 57
-    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->Y:Lqa8;
+    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->b0:Lic8;
 
     .line 58
     .line 59
-    invoke-virtual {v2, v0}, Lqa8;->setScrollView(Landroidx/core/widget/NestedScrollView;)V
+    invoke-virtual {v2, v0}, Lic8;->setScrollView(Landroidx/core/widget/NestedScrollView;)V
 
     .line 60
     .line 61
     .line 62
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->W:Landroid/widget/FrameLayout;
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->Z:Landroid/widget/FrameLayout;
 
     .line 63
     .line 64
@@ -8388,11 +8344,11 @@
     .line 65
     .line 66
     .line 67
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->Z:Lca8;
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->c0:Lub8;
 
     .line 68
     .line 69
-    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->W:Landroid/widget/FrameLayout;
+    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->Z:Landroid/widget/FrameLayout;
 
     .line 70
     .line 71
@@ -8410,11 +8366,11 @@
     .line 77
     .line 78
     .line 79
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
 
     .line 80
     .line 81
-    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->Z:Lca8;
+    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->c0:Lub8;
 
     .line 82
     .line 83
@@ -8444,7 +8400,7 @@
 
     .line 94
     .line 95
-    invoke-static/range {v12 .. v18}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static/range {v12 .. v18}, Lzch;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 96
     .line 97
@@ -8457,11 +8413,11 @@
     .line 100
     .line 101
     .line 102
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->X:Lc98;
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->a0:Lua8;
 
     .line 103
     .line 104
-    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
 
     .line 105
     .line 106
@@ -8473,7 +8429,7 @@
     move-result-object v2
 
     .line 110
-    invoke-virtual {v0, v2}, Lvib;->m(Landroid/content/Context;)Luib;
+    invoke-virtual {v0, v2}, Lk6e;->m(Landroid/content/Context;)Lj6e;
 
     .line 111
     .line 112
@@ -8487,7 +8443,7 @@
     .line 116
     .line 117
     :cond_0
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->Y:Lqa8;
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->b0:Lic8;
 
     .line 118
     .line 119
@@ -8499,7 +8455,7 @@
     move-result-object v0
 
     .line 123
-    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->W:Landroid/widget/FrameLayout;
+    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->Z:Landroid/widget/FrameLayout;
 
     .line 124
     .line 125
@@ -8510,7 +8466,7 @@
 
     .line 127
     .line 128
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->Y:Lqa8;
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->b0:Lic8;
 
     .line 129
     .line 130
@@ -8519,11 +8475,11 @@
     .line 131
     .line 132
     .line 133
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->W:Landroid/widget/FrameLayout;
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->Z:Landroid/widget/FrameLayout;
 
     .line 134
     .line 135
-    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->Y:Lqa8;
+    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->b0:Lic8;
 
     .line 136
     .line 137
@@ -8541,11 +8497,11 @@
     move-result v0
 
     .line 144
-    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->Y:Lqa8;
+    iget-object v2, v1, Lorg/telegram/ui/SecretMediaViewer;->b0:Lic8;
 
     .line 145
     .line 146
-    invoke-virtual {v2}, Lejb;->getCurrentView()Landroid/widget/TextView;
+    invoke-virtual {v2}, Lt6e;->getCurrentView()Landroid/widget/TextView;
 
     .line 147
     .line 148
@@ -8569,7 +8525,7 @@
     move-result v2
 
     .line 158
-    iget-object v4, v1, Lorg/telegram/ui/SecretMediaViewer;->Y:Lqa8;
+    iget-object v4, v1, Lorg/telegram/ui/SecretMediaViewer;->b0:Lic8;
 
     .line 159
     .line 160
@@ -8577,7 +8533,7 @@
 
     .line 161
     .line 162
-    invoke-virtual {v4}, Lejb;->getNextView()Landroid/widget/TextView;
+    invoke-virtual {v4}, Lt6e;->getNextView()Landroid/widget/TextView;
 
     .line 163
     .line 164
@@ -8589,7 +8545,7 @@
 
     .line 167
     :cond_2
-    invoke-virtual {v4}, Lejb;->getCurrentView()Landroid/widget/TextView;
+    invoke-virtual {v4}, Lt6e;->getCurrentView()Landroid/widget/TextView;
 
     .line 168
     .line 169
@@ -8610,11 +8566,11 @@
 
     .line 176
     .line 177
-    iget-object v10, v1, Lorg/telegram/ui/SecretMediaViewer;->Y:Lqa8;
+    iget-object v10, v1, Lorg/telegram/ui/SecretMediaViewer;->b0:Lic8;
 
     .line 178
     .line 179
-    invoke-virtual {v10}, Lejb;->getCurrentView()Landroid/widget/TextView;
+    invoke-virtual {v10}, Lt6e;->getCurrentView()Landroid/widget/TextView;
 
     .line 180
     .line 181
@@ -8627,11 +8583,11 @@
     .line 184
     .line 185
     .line 186
-    iget-object v10, v1, Lorg/telegram/ui/SecretMediaViewer;->Y:Lqa8;
+    iget-object v10, v1, Lorg/telegram/ui/SecretMediaViewer;->b0:Lic8;
 
     .line 187
     .line 188
-    invoke-virtual {v10}, Lejb;->getNextView()Landroid/widget/TextView;
+    invoke-virtual {v10}, Lt6e;->getNextView()Landroid/widget/TextView;
 
     .line 189
     .line 190
@@ -8657,11 +8613,11 @@
 
     .line 200
     .line 201
-    iget-object v5, v1, Lorg/telegram/ui/SecretMediaViewer;->Y:Lqa8;
+    iget-object v5, v1, Lorg/telegram/ui/SecretMediaViewer;->b0:Lic8;
 
     .line 202
     .line 203
-    invoke-virtual {v5}, Lejb;->getCurrentView()Landroid/widget/TextView;
+    invoke-virtual {v5}, Lt6e;->getCurrentView()Landroid/widget/TextView;
 
     .line 204
     .line 205
@@ -8674,11 +8630,11 @@
     .line 208
     .line 209
     .line 210
-    iget-object v5, v1, Lorg/telegram/ui/SecretMediaViewer;->Y:Lqa8;
+    iget-object v5, v1, Lorg/telegram/ui/SecretMediaViewer;->b0:Lic8;
 
     .line 211
     .line 212
-    invoke-virtual {v5}, Lejb;->getNextView()Landroid/widget/TextView;
+    invoke-virtual {v5}, Lt6e;->getNextView()Landroid/widget/TextView;
 
     .line 213
     .line 214
@@ -8691,11 +8647,11 @@
     .line 217
     .line 218
     .line 219
-    iget-object v5, v1, Lorg/telegram/ui/SecretMediaViewer;->Y:Lqa8;
+    iget-object v5, v1, Lorg/telegram/ui/SecretMediaViewer;->b0:Lic8;
 
     .line 220
     .line 221
-    invoke-virtual {v5}, Lejb;->getCurrentView()Landroid/widget/TextView;
+    invoke-virtual {v5}, Lt6e;->getCurrentView()Landroid/widget/TextView;
 
     .line 222
     .line 223
@@ -8708,11 +8664,11 @@
     .line 226
     .line 227
     .line 228
-    iget-object v5, v1, Lorg/telegram/ui/SecretMediaViewer;->Y:Lqa8;
+    iget-object v5, v1, Lorg/telegram/ui/SecretMediaViewer;->b0:Lic8;
 
     .line 229
     .line 230
-    invoke-virtual {v5}, Lejb;->getNextView()Landroid/widget/TextView;
+    invoke-virtual {v5}, Lt6e;->getNextView()Landroid/widget/TextView;
 
     .line 231
     .line 232
@@ -8731,11 +8687,11 @@
     .line 238
     .line 239
     .line 240
-    iget-object v5, v1, Lorg/telegram/ui/SecretMediaViewer;->Z:Lca8;
+    iget-object v5, v1, Lorg/telegram/ui/SecretMediaViewer;->c0:Lub8;
 
     .line 241
     .line 242
-    iput-boolean v9, v5, Lna8;->l0:Z
+    iput-boolean v9, v5, Lfc8;->o0:Z
 
     .line 243
     .line 244
@@ -8757,11 +8713,11 @@
     .line 252
     .line 253
     .line 254
-    new-instance v10, Lov9;
+    new-instance v10, Lnw9;
 
     .line 255
     .line 256
-    invoke-direct {v10, v1, v2, v0, v3}, Lov9;-><init>(Lorg/telegram/ui/SecretMediaViewer;ZZB)V
+    invoke-direct {v10, v1, v2, v0, v3}, Lnw9;-><init>(Lorg/telegram/ui/SecretMediaViewer;ZZB)V
 
     .line 257
     .line 258
@@ -8774,11 +8730,11 @@
     move-result-object v5
 
     .line 263
-    new-instance v10, Lov9;
+    new-instance v10, Lnw9;
 
     .line 264
     .line 265
-    invoke-direct {v10, v1, v2, v0, v9}, Lov9;-><init>(Lorg/telegram/ui/SecretMediaViewer;ZZB)V
+    invoke-direct {v10, v1, v2, v0, v9}, Lnw9;-><init>(Lorg/telegram/ui/SecretMediaViewer;ZZB)V
 
     .line 266
     .line 267
@@ -8807,22 +8763,22 @@
 
     .line 279
     .line 280
-    iget-object v10, v1, Lorg/telegram/ui/SecretMediaViewer;->Z:Lca8;
+    iget-object v10, v1, Lorg/telegram/ui/SecretMediaViewer;->c0:Lub8;
 
     .line 281
     .line 282
-    iput-boolean v3, v10, Lna8;->l0:Z
+    iput-boolean v3, v10, Lfc8;->o0:Z
 
     .line 283
     .line 284
-    new-instance v10, Lfa8;
+    new-instance v10, Lxb8;
 
     .line 285
     .line 286
     const/4 v13, 0x2
 
     .line 287
-    invoke-direct {v10, v1, v13}, Lfa8;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v10, v1, v13}, Lxb8;-><init>(Ljava/lang/Object;B)V
 
     .line 288
     .line 289
@@ -8840,7 +8796,7 @@
 
     .line 295
     .line 296
-    iget-object v10, v1, Lorg/telegram/ui/SecretMediaViewer;->Y:Lqa8;
+    iget-object v10, v1, Lorg/telegram/ui/SecretMediaViewer;->b0:Lic8;
 
     .line 297
     .line 298
@@ -8851,7 +8807,7 @@
     .line 301
     :cond_6
     :goto_1
-    iget-object v10, v1, Lorg/telegram/ui/SecretMediaViewer;->Z:Lca8;
+    iget-object v10, v1, Lorg/telegram/ui/SecretMediaViewer;->c0:Lub8;
 
     .line 302
     .line 303
@@ -8867,11 +8823,11 @@
 
     .line 308
     :cond_7
-    iget-object v5, v1, Lorg/telegram/ui/SecretMediaViewer;->Y:Lqa8;
+    iget-object v5, v1, Lorg/telegram/ui/SecretMediaViewer;->b0:Lic8;
 
     .line 309
     .line 310
-    invoke-virtual {v5}, Lejb;->getCurrentView()Landroid/widget/TextView;
+    invoke-virtual {v5}, Lt6e;->getCurrentView()Landroid/widget/TextView;
 
     .line 311
     .line 312
@@ -8884,7 +8840,7 @@
     .line 315
     .line 316
     .line 317
-    iget-object v5, v1, Lorg/telegram/ui/SecretMediaViewer;->Z:Lca8;
+    iget-object v5, v1, Lorg/telegram/ui/SecretMediaViewer;->c0:Lub8;
 
     .line 318
     .line 319
@@ -8909,12 +8865,12 @@
 
     .line 327
     .line 328
-    invoke-static {}, Lgkb;->O()V
+    invoke-static {}, Lw7e;->M()V
 
     .line 329
     .line 330
     .line 331
-    iget-object v0, v6, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v0, v6, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 332
     .line 333
@@ -8934,7 +8890,7 @@
 
     .line 340
     .line 341
-    invoke-static {}, Ltzb;->C0()Ljava/lang/String;
+    invoke-static {}, Lpne;->D0()Ljava/lang/String;
 
     .line 342
     .line 343
@@ -8955,7 +8911,7 @@
     .line 350
     .line 351
     :cond_9
-    iget-object v0, v6, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v0, v6, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 352
     .line 353
@@ -8984,16 +8940,16 @@
     .line 364
     .line 365
     .line 366
-    invoke-virtual {v6, v14, v3, v9}, Lw07;->c(Ljava/lang/CharSequence;ZZ)Z
+    invoke-virtual {v6, v14, v3, v9}, Lh27;->c(Ljava/lang/CharSequence;ZZ)Z
 
     .line 367
     .line 368
     .line 369
-    iget-object v0, v6, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v0, v6, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 370
     .line 371
-    invoke-static {v0}, Lw07;->L4(Lorg/telegram/tgnet/TLRPC$Message;)Z
+    invoke-static {v0}, Lh27;->Y4(Lorg/telegram/tgnet/TLRPC$Message;)Z
 
     .line 372
     .line 373
@@ -9005,7 +8961,7 @@
 
     .line 376
     .line 377
-    invoke-virtual {v6}, Lw07;->P3()Z
+    invoke-virtual {v6}, Lh27;->b4()Z
 
     .line 378
     .line 379
@@ -9013,7 +8969,7 @@
     move-result v13
 
     .line 381
-    invoke-virtual {v6}, Lw07;->M0()D
+    invoke-virtual {v6}, Lh27;->P0()D
 
     .line 382
     .line 383
@@ -9039,7 +8995,7 @@
 
     .line 392
     .line 393
-    invoke-static/range {v13 .. v18}, Lw07;->h(ZLjava/lang/CharSequence;ZIIZ)V
+    invoke-static/range {v13 .. v18}, Lh27;->h(ZLjava/lang/CharSequence;ZIIZ)V
 
     .line 394
     .line 395
@@ -9061,7 +9017,7 @@
     move-result-object v0
 
     .line 404
-    invoke-static {v14, v0, v9, v12, v9}, Lxq3;->m(Ljava/lang/CharSequence;Landroid/graphics/Paint$FontMetricsInt;Z[II)Ljava/lang/CharSequence;
+    invoke-static {v14, v0, v9, v12, v9}, Lts3;->m(Ljava/lang/CharSequence;Landroid/graphics/Paint$FontMetricsInt;Z[II)Ljava/lang/CharSequence;
 
     .line 405
     .line 406
@@ -9098,7 +9054,7 @@
     move-result-object v2
 
     .line 422
-    invoke-static {v0, v2, v9, v12, v9}, Lxq3;->m(Ljava/lang/CharSequence;Landroid/graphics/Paint$FontMetricsInt;Z[II)Ljava/lang/CharSequence;
+    invoke-static {v0, v2, v9, v12, v9}, Lts3;->m(Ljava/lang/CharSequence;Landroid/graphics/Paint$FontMetricsInt;Z[II)Ljava/lang/CharSequence;
 
     .line 423
     .line 424
@@ -9108,7 +9064,7 @@
     .line 426
     :cond_c
     :goto_3
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->Y:Lqa8;
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->b0:Lic8;
 
     .line 427
     .line 428
@@ -9118,16 +9074,16 @@
     .line 430
     .line 431
     :try_start_0
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->Y:Lqa8;
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->b0:Lic8;
 
     .line 432
     .line 433
-    invoke-virtual {v0, v8, v7, v9}, Lejb;->a(Ljava/lang/CharSequence;ZZ)V
+    invoke-virtual {v0, v8, v7, v9}, Lt6e;->a(Ljava/lang/CharSequence;ZZ)V
 
     .line 434
     .line 435
     .line 436
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->Z:Lca8;
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->c0:Lub8;
 
     .line 437
     .line 438
@@ -9151,7 +9107,7 @@
     move-result v3
 
     .line 448
-    invoke-virtual {v0, v2, v3}, Lna8;->H(II)V
+    invoke-virtual {v0, v2, v3}, Lfc8;->H(II)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -9165,7 +9121,7 @@
     move-exception v0
 
     .line 453
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 454
     .line 455
@@ -9182,11 +9138,11 @@
     .line 460
     .line 461
     .line 462
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->Y:Lqa8;
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->b0:Lic8;
 
     .line 463
     .line 464
-    iget-boolean v2, v1, Lorg/telegram/ui/SecretMediaViewer;->j0:Z
+    iget-boolean v2, v1, Lorg/telegram/ui/SecretMediaViewer;->m0:Z
 
     .line 465
     .line 466
@@ -9198,7 +9154,7 @@
 
     .line 469
     :cond_e
-    invoke-virtual {v0, v10}, Lqa8;->setVisibility(I)V
+    invoke-virtual {v0, v10}, Lic8;->setVisibility(I)V
 
     .line 470
     .line 471
@@ -9207,20 +9163,20 @@
 
     .line 473
     :cond_f
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->Y:Lqa8;
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->b0:Lic8;
 
     .line 474
     .line 475
-    invoke-virtual {v0, v12, v7, v9}, Lejb;->a(Ljava/lang/CharSequence;ZZ)V
+    invoke-virtual {v0, v12, v7, v9}, Lt6e;->a(Ljava/lang/CharSequence;ZZ)V
 
     .line 476
     .line 477
     .line 478
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->Y:Lqa8;
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->b0:Lic8;
 
     .line 479
     .line 480
-    invoke-virtual {v0}, Lejb;->getCurrentView()Landroid/widget/TextView;
+    invoke-virtual {v0}, Lt6e;->getCurrentView()Landroid/widget/TextView;
 
     .line 481
     .line 482
@@ -9233,7 +9189,7 @@
     .line 485
     .line 486
     .line 487
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->Y:Lqa8;
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->b0:Lic8;
 
     .line 488
     .line 489
@@ -9249,12 +9205,12 @@
 
     .line 494
     :cond_10
-    invoke-virtual {v0, v10, v3}, Lqa8;->b(IZ)V
+    invoke-virtual {v0, v10, v3}, Lic8;->b(IZ)V
 
     .line 495
     .line 496
     .line 497
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->Y:Lqa8;
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->b0:Lic8;
 
     .line 498
     .line 499
@@ -9264,11 +9220,11 @@
     .line 501
     .line 502
     :goto_5
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->Y:Lqa8;
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->b0:Lic8;
 
     .line 503
     .line 504
-    invoke-virtual {v0}, Lejb;->getCurrentView()Landroid/widget/TextView;
+    invoke-virtual {v0}, Lt6e;->getCurrentView()Landroid/widget/TextView;
 
     .line 505
     .line 506
@@ -9276,7 +9232,7 @@
     move-result-object v0
 
     .line 508
-    instance-of v0, v0, Lpa8;
+    instance-of v0, v0, Lhc8;
 
     .line 509
     .line 510
@@ -9284,11 +9240,11 @@
 
     .line 511
     .line 512
-    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->Y:Lqa8;
+    iget-object v0, v1, Lorg/telegram/ui/SecretMediaViewer;->b0:Lic8;
 
     .line 513
     .line 514
-    invoke-virtual {v0}, Lejb;->getCurrentView()Landroid/widget/TextView;
+    invoke-virtual {v0}, Lt6e;->getCurrentView()Landroid/widget/TextView;
 
     .line 515
     .line 516
@@ -9296,11 +9252,11 @@
     move-result-object v0
 
     .line 518
-    check-cast v0, Lpa8;
+    check-cast v0, Lhc8;
 
     .line 519
     .line 520
-    invoke-virtual {v0, v9}, Lpa8;->setLoading(Z)V
+    invoke-virtual {v0, v9}, Lhc8;->setLoading(Z)V
 
     .line 521
     .line 522
@@ -9313,7 +9269,7 @@
     .locals 4
 
     .line 1
-    iget-boolean v0, p0, Lorg/telegram/ui/SecretMediaViewer;->K:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/SecretMediaViewer;->N:Z
 
     .line 2
     .line 3
@@ -9336,7 +9292,7 @@
 
     .line 10
     :goto_0
-    iget-boolean v0, p0, Lorg/telegram/ui/SecretMediaViewer;->l1:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/SecretMediaViewer;->o1:Z
 
     .line 11
     .line 12
@@ -9352,11 +9308,11 @@
 
     .line 17
     :cond_1
-    iput-boolean p1, p0, Lorg/telegram/ui/SecretMediaViewer;->l1:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/SecretMediaViewer;->o1:Z
 
     .line 18
     .line 19
-    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->U:Landroid/widget/ImageView;
+    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->X:Landroid/widget/ImageView;
 
     .line 20
     .line 21
@@ -9373,7 +9329,7 @@
     .line 26
     .line 27
     .line 28
-    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->U:Landroid/widget/ImageView;
+    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->X:Landroid/widget/ImageView;
 
     .line 29
     .line 30
@@ -9468,7 +9424,7 @@
     move-result-object p0
 
     .line 71
-    sget-object p1, Ld03;->h:Ld03;
+    sget-object p1, Lb03;->h:Lb03;
 
     .line 72
     .line 73
@@ -9509,7 +9465,7 @@
     .line 87
     .line 88
     .line 89
-    iget-object p2, p0, Lorg/telegram/ui/SecretMediaViewer;->U:Landroid/widget/ImageView;
+    iget-object p2, p0, Lorg/telegram/ui/SecretMediaViewer;->X:Landroid/widget/ImageView;
 
     .line 90
     .line 91
@@ -9526,7 +9482,7 @@
     .line 95
     .line 96
     .line 97
-    iget-object p0, p0, Lorg/telegram/ui/SecretMediaViewer;->U:Landroid/widget/ImageView;
+    iget-object p0, p0, Lorg/telegram/ui/SecretMediaViewer;->X:Landroid/widget/ImageView;
 
     .line 98
     .line 99
@@ -9547,22 +9503,22 @@
 .end method
 
 .method public final m()V
-    .locals 6
+    .locals 5
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->r:Lxc5;
+    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->r:Lhf5;
 
     .line 2
     .line 3
     const/4 v1, 0x1
 
     .line 4
-    invoke-virtual {v0, v1}, Lxc5;->q(Z)V
+    invoke-virtual {v0, v1}, Lhf5;->r(Z)V
 
     .line 5
     .line 6
     .line 7
-    iget-boolean v0, p0, Lorg/telegram/ui/SecretMediaViewer;->K:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/SecretMediaViewer;->N:Z
 
     .line 8
     .line 9
@@ -9570,7 +9526,7 @@
 
     .line 10
     .line 11
-    const v0, 0x7f0fd183
+    const v0, 0x7f0fd0ef
 
     .line 12
     .line 13
@@ -9579,7 +9535,7 @@
 
     .line 15
     :cond_0
-    const v0, 0x7f0fe079
+    const v0, 0x7f0fe00b
 
     .line 16
     .line 17
@@ -9588,7 +9544,7 @@
     const/4 v2, 0x0
 
     .line 19
-    invoke-static {v0, v2}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v2}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 20
     .line 21
@@ -9596,11 +9552,11 @@
     move-result-object v0
 
     .line 23
-    iget-object v2, p0, Lorg/telegram/ui/SecretMediaViewer;->r:Lxc5;
+    iget-object v2, p0, Lorg/telegram/ui/SecretMediaViewer;->r:Lhf5;
 
     .line 24
     .line 25
-    invoke-virtual {v2}, Lxc5;->getTextPaint()Landroid/text/TextPaint;
+    invoke-virtual {v2}, Lhf5;->getTextPaint()Landroid/text/TextPaint;
 
     .line 26
     .line 27
@@ -9608,7 +9564,7 @@
     move-result-object v3
 
     .line 29
-    invoke-static {v0, v3}, Lxc5;->a(Ljava/lang/CharSequence;Landroid/text/TextPaint;)I
+    invoke-static {v0, v3}, Lhf5;->a(Ljava/lang/CharSequence;Landroid/text/TextPaint;)I
 
     .line 30
     .line 31
@@ -9616,20 +9572,20 @@
     move-result v3
 
     .line 33
-    iput v3, v2, Lxc5;->h:I
+    iput v3, v2, Lhf5;->h:I
 
     .line 34
     .line 35
-    iget-object v2, p0, Lorg/telegram/ui/SecretMediaViewer;->r:Lxc5;
+    iget-object v2, p0, Lorg/telegram/ui/SecretMediaViewer;->r:Lhf5;
 
     .line 36
     .line 37
-    invoke-virtual {v2, v0}, Lxc5;->u(Ljava/lang/CharSequence;)V
+    invoke-virtual {v2, v0}, Lhf5;->v(Ljava/lang/CharSequence;)V
 
     .line 38
     .line 39
     .line 40
-    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->r:Lxc5;
+    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->r:Lhf5;
 
     .line 41
     .line 42
@@ -9645,12 +9601,12 @@
 
     .line 47
     .line 48
-    invoke-virtual {v0, v2, v4, v3, v4}, Lxc5;->n(FFFF)V
+    invoke-virtual {v0, v2, v4, v3, v4}, Lhf5;->o(FFFF)V
 
     .line 49
     .line 50
     .line 51
-    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->r:Lxc5;
+    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->r:Lhf5;
 
     .line 52
     .line 53
@@ -9663,7 +9619,7 @@
 
     .line 57
     .line 58
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 59
     .line 60
@@ -9671,11 +9627,11 @@
     move-result v2
 
     .line 62
-    iput v2, v0, Lxc5;->f0:I
+    iput v2, v0, Lhf5;->i0:I
 
     .line 63
     .line 64
-    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->r:Lxc5;
+    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->r:Lhf5;
 
     .line 65
     .line 66
@@ -9687,118 +9643,79 @@
     const/4 v2, 0x0
 
     .line 70
-    iput v2, v0, Lxc5;->e0:F
+    iput v2, v0, Lhf5;->h0:F
 
     .line 71
     .line 72
-    new-instance v2, Lhz8;
+    invoke-virtual {v0}, Lhf5;->m()V
 
     .line 73
     .line 74
-    const/high16 v3, 0x42080000    # 34.0f
-
     .line 75
-    .line 76
-    invoke-static {v3}, Lnl;->M(F)I
+    iget-object p0, p0, Lorg/telegram/ui/SecretMediaViewer;->r:Lhf5;
 
+    .line 76
     .line 77
+    invoke-virtual {p0}, Lhf5;->y()V
+
     .line 78
     .line 79
-    move-result v4
-
     .line 80
-    invoke-static {v3}, Lnl;->M(F)I
+    invoke-static {}, Lra7;->g1()Landroid/content/SharedPreferences;
 
     .line 81
     .line 82
     .line 83
-    move-result v3
+    move-result-object p0
 
     .line 84
-    const v5, 0x7f0e0055
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
     .line 85
     .line 86
     .line 87
-    invoke-direct {v2, v5, v4, v3}, Lhz8;-><init>(III)V
+    move-result-object p0
 
     .line 88
+    invoke-static {}, Lra7;->g1()Landroid/content/SharedPreferences;
+
     .line 89
     .line 90
-    invoke-virtual {v2}, Lhz8;->start()V
-
     .line 91
+    move-result-object v0
+
     .line 92
+    const/4 v2, 0x0
+
     .line 93
-    invoke-virtual {v0, v2}, Lxc5;->m(Landroid/graphics/drawable/Drawable;)V
+    const-string v3, "viewoncehint"
 
     .line 94
     .line 95
-    .line 96
-    iget-object p0, p0, Lorg/telegram/ui/SecretMediaViewer;->r:Lxc5;
-
-    .line 97
-    .line 98
-    invoke-virtual {p0}, Lxc5;->w()V
-
-    .line 99
-    .line 100
-    .line 101
-    invoke-static {}, Ld97;->e1()Landroid/content/SharedPreferences;
-
-    .line 102
-    .line 103
-    .line 104
-    move-result-object p0
-
-    .line 105
-    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
-
-    .line 106
-    .line 107
-    .line 108
-    move-result-object p0
-
-    .line 109
-    invoke-static {}, Ld97;->e1()Landroid/content/SharedPreferences;
-
-    .line 110
-    .line 111
-    .line 112
-    move-result-object v0
-
-    .line 113
-    const/4 v2, 0x0
-
-    .line 114
-    const-string v3, "viewoncehint"
-
-    .line 115
-    .line 116
     invoke-interface {v0, v3, v2}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
 
-    .line 117
-    .line 118
-    .line 119
+    .line 96
+    .line 97
+    .line 98
     move-result v0
 
-    .line 120
+    .line 99
     add-int/2addr v0, v1
 
-    .line 121
+    .line 100
     invoke-interface {p0, v3, v0}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
 
-    .line 122
-    .line 123
-    .line 124
+    .line 101
+    .line 102
+    .line 103
     move-result-object p0
 
-    .line 125
+    .line 104
     invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->commit()Z
 
-    .line 126
-    .line 127
-    .line 128
+    .line 105
+    .line 106
+    .line 107
     return-void
 .end method
 
@@ -9806,11 +9723,11 @@
     .locals 9
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->q1:Llv9;
+    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->t1:Lkw9;
 
     .line 2
     .line 3
-    invoke-static {v0}, Lnl;->r(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 4
     .line 5
@@ -9819,7 +9736,7 @@
 
     .line 7
     .line 8
-    iget-boolean v1, p0, Lorg/telegram/ui/SecretMediaViewer;->K:Z
+    iget-boolean v1, p0, Lorg/telegram/ui/SecretMediaViewer;->N:Z
 
     .line 9
     .line 10
@@ -9831,7 +9748,7 @@
 
     .line 13
     .line 14
-    invoke-static {v0, v1, v2}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    invoke-static {v0, v1, v2}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 15
     .line 16
@@ -9844,7 +9761,7 @@
 
     .line 19
     .line 20
-    iget-object v1, p0, Lorg/telegram/ui/SecretMediaViewer;->G:Lw20;
+    iget-object v1, p0, Lorg/telegram/ui/SecretMediaViewer;->J:Lv30;
 
     .line 21
     .line 22
@@ -9854,7 +9771,7 @@
     .line 24
     .line 25
     :cond_1
-    iget-object v1, p0, Lorg/telegram/ui/SecretMediaViewer;->G:Lw20;
+    iget-object v1, p0, Lorg/telegram/ui/SecretMediaViewer;->J:Lv30;
 
     .line 26
     .line 27
@@ -9863,7 +9780,7 @@
     .line 28
     .line 29
     .line 30
-    iput-boolean p1, p0, Lorg/telegram/ui/SecretMediaViewer;->j0:Z
+    iput-boolean p1, p0, Lorg/telegram/ui/SecretMediaViewer;->m0:Z
 
     .line 31
     .line 32
@@ -9892,7 +9809,7 @@
     .line 43
     .line 44
     .line 45
-    iget-object v3, p0, Lorg/telegram/ui/SecretMediaViewer;->G:Lw20;
+    iget-object v3, p0, Lorg/telegram/ui/SecretMediaViewer;->J:Lv30;
 
     .line 46
     .line 47
@@ -9939,11 +9856,11 @@
     .line 64
     .line 65
     .line 66
-    iget-object v3, p0, Lorg/telegram/ui/SecretMediaViewer;->T:Ltv9;
+    iget-object v3, p0, Lorg/telegram/ui/SecretMediaViewer;->W:Lsw9;
 
     .line 67
     .line 68
-    iget-object v5, v3, Ltv9;->n:Lbn;
+    iget-object v5, v3, Lsw9;->n:Lun;
 
     .line 69
     .line 70
@@ -9983,7 +9900,7 @@
     .line 84
     .line 85
     .line 86
-    iget-object v3, p0, Lorg/telegram/ui/SecretMediaViewer;->Z:Lca8;
+    iget-object v3, p0, Lorg/telegram/ui/SecretMediaViewer;->c0:Lub8;
 
     .line 87
     .line 88
@@ -10023,7 +9940,7 @@
     .line 102
     .line 103
     .line 104
-    iget-object v3, p0, Lorg/telegram/ui/SecretMediaViewer;->S:Landroid/view/View;
+    iget-object v3, p0, Lorg/telegram/ui/SecretMediaViewer;->V:Landroid/view/View;
 
     .line 105
     .line 106
@@ -10105,7 +10022,7 @@
     .line 141
     .line 142
     .line 143
-    iput-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->H:Landroid/animation/AnimatorSet;
+    iput-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->K:Landroid/animation/AnimatorSet;
 
     .line 144
     .line 145
@@ -10118,15 +10035,15 @@
 
     .line 149
     .line 150
-    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->H:Landroid/animation/AnimatorSet;
+    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->K:Landroid/animation/AnimatorSet;
 
     .line 151
     .line 152
-    new-instance p2, Lqv9;
+    new-instance p2, Lpw9;
 
     .line 153
     .line 154
-    invoke-direct {p2, p0, v6}, Lqv9;-><init>(Lorg/telegram/ui/SecretMediaViewer;B)V
+    invoke-direct {p2, p0, v6}, Lpw9;-><init>(Lorg/telegram/ui/SecretMediaViewer;B)V
 
     .line 155
     .line 156
@@ -10137,7 +10054,7 @@
     .line 159
     .line 160
     :cond_7
-    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->H:Landroid/animation/AnimatorSet;
+    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->K:Landroid/animation/AnimatorSet;
 
     .line 161
     .line 162
@@ -10150,7 +10067,7 @@
     .line 165
     .line 166
     .line 167
-    iget-object p0, p0, Lorg/telegram/ui/SecretMediaViewer;->H:Landroid/animation/AnimatorSet;
+    iget-object p0, p0, Lorg/telegram/ui/SecretMediaViewer;->K:Landroid/animation/AnimatorSet;
 
     .line 168
     .line 169
@@ -10163,7 +10080,7 @@
 
     .line 173
     :cond_8
-    iget-object p2, p0, Lorg/telegram/ui/SecretMediaViewer;->G:Lw20;
+    iget-object p2, p0, Lorg/telegram/ui/SecretMediaViewer;->J:Lv30;
 
     .line 174
     .line 175
@@ -10182,12 +10099,12 @@
 
     .line 180
     :goto_4
-    invoke-virtual {p2, v3}, Lw20;->setAlpha(F)V
+    invoke-virtual {p2, v3}, Lv30;->setAlpha(F)V
 
     .line 181
     .line 182
     .line 183
-    iget-object p2, p0, Lorg/telegram/ui/SecretMediaViewer;->Z:Lca8;
+    iget-object p2, p0, Lorg/telegram/ui/SecretMediaViewer;->c0:Lub8;
 
     .line 184
     .line 185
@@ -10211,7 +10128,7 @@
     .line 191
     .line 192
     .line 193
-    iget-object p2, p0, Lorg/telegram/ui/SecretMediaViewer;->S:Landroid/view/View;
+    iget-object p2, p0, Lorg/telegram/ui/SecretMediaViewer;->V:Landroid/view/View;
 
     .line 194
     .line 195
@@ -10256,7 +10173,7 @@
 
     .line 212
     .line 213
-    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->G:Lw20;
+    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->J:Lv30;
 
     .line 214
     .line 215
@@ -10269,7 +10186,7 @@
     .line 218
     .line 219
     .line 220
-    iget-object p0, p0, Lorg/telegram/ui/SecretMediaViewer;->Z:Lca8;
+    iget-object p0, p0, Lorg/telegram/ui/SecretMediaViewer;->c0:Lub8;
 
     .line 221
     .line 222
@@ -10290,14 +10207,14 @@
 
     .line 2
     .line 3
-    iget v1, v0, Lorg/telegram/messenger/ImageReceiver;->N0:F
+    iget v1, v0, Lorg/telegram/messenger/ImageReceiver;->Q0:F
 
     .line 4
     .line 5
     mul-float/2addr v1, p1
 
     .line 6
-    iget-object v2, p0, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    iget-object v2, p0, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
 
     .line 7
     .line 8
@@ -10322,14 +10239,14 @@
 
     .line 16
     .line 17
-    iget v0, v0, Lorg/telegram/messenger/ImageReceiver;->O0:F
+    iget v0, v0, Lorg/telegram/messenger/ImageReceiver;->R0:F
 
     .line 18
     .line 19
     mul-float/2addr v0, p1
 
     .line 20
-    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
 
     .line 21
     .line 22
@@ -10367,14 +10284,14 @@
     int-to-float v2, v2
 
     .line 36
-    iput v2, p0, Lorg/telegram/ui/SecretMediaViewer;->U0:F
+    iput v2, p0, Lorg/telegram/ui/SecretMediaViewer;->X0:F
 
     .line 37
     .line 38
     int-to-float v1, v1
 
     .line 39
-    iput v1, p0, Lorg/telegram/ui/SecretMediaViewer;->V0:F
+    iput v1, p0, Lorg/telegram/ui/SecretMediaViewer;->Y0:F
 
     .line 40
     .line 41
@@ -10382,11 +10299,11 @@
 
     .line 42
     :cond_0
-    iput v0, p0, Lorg/telegram/ui/SecretMediaViewer;->V0:F
+    iput v0, p0, Lorg/telegram/ui/SecretMediaViewer;->Y0:F
 
     .line 43
     .line 44
-    iput v0, p0, Lorg/telegram/ui/SecretMediaViewer;->U0:F
+    iput v0, p0, Lorg/telegram/ui/SecretMediaViewer;->X0:F
 
     .line 45
     .line 46
@@ -10401,14 +10318,14 @@
     int-to-float v0, v0
 
     .line 50
-    iput v0, p0, Lorg/telegram/ui/SecretMediaViewer;->W0:F
+    iput v0, p0, Lorg/telegram/ui/SecretMediaViewer;->Z0:F
 
     .line 51
     .line 52
     int-to-float p1, p1
 
     .line 53
-    iput p1, p0, Lorg/telegram/ui/SecretMediaViewer;->X0:F
+    iput p1, p0, Lorg/telegram/ui/SecretMediaViewer;->a1:F
 
     .line 54
     .line 55
@@ -10416,11 +10333,11 @@
 
     .line 56
     :cond_1
-    iput v0, p0, Lorg/telegram/ui/SecretMediaViewer;->X0:F
+    iput v0, p0, Lorg/telegram/ui/SecretMediaViewer;->a1:F
 
     .line 57
     .line 58
-    iput v0, p0, Lorg/telegram/ui/SecretMediaViewer;->W0:F
+    iput v0, p0, Lorg/telegram/ui/SecretMediaViewer;->Z0:F
 
     .line 59
     .line 60
@@ -10431,7 +10348,7 @@
     .locals 7
 
     .line 1
-    iget v0, p0, Lorg/telegram/ui/SecretMediaViewer;->x0:F
+    iget v0, p0, Lorg/telegram/ui/SecretMediaViewer;->A0:F
 
     .line 2
     .line 3
@@ -10450,7 +10367,7 @@
 
     .line 9
     .line 10
-    iget v3, p0, Lorg/telegram/ui/SecretMediaViewer;->w0:F
+    iget v3, p0, Lorg/telegram/ui/SecretMediaViewer;->z0:F
 
     .line 11
     .line 12
@@ -10462,7 +10379,7 @@
 
     .line 15
     .line 16
-    iget v3, p0, Lorg/telegram/ui/SecretMediaViewer;->v0:F
+    iget v3, p0, Lorg/telegram/ui/SecretMediaViewer;->y0:F
 
     .line 17
     .line 18
@@ -10475,7 +10392,7 @@
     .line 21
     .line 22
     :cond_0
-    iget-wide v3, p0, Lorg/telegram/ui/SecretMediaViewer;->I0:J
+    iget-wide v3, p0, Lorg/telegram/ui/SecretMediaViewer;->L0:J
 
     .line 23
     .line 24
@@ -10491,7 +10408,7 @@
 
     .line 29
     .line 30
-    iget-byte v3, p0, Lorg/telegram/ui/SecretMediaViewer;->l0:B
+    iget-byte v3, p0, Lorg/telegram/ui/SecretMediaViewer;->o0:B
 
     .line 31
     .line 32
@@ -10514,7 +10431,7 @@
     move-result v0
 
     .line 41
-    iget-object v1, p0, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    iget-object v1, p0, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
 
     .line 42
     .line 43
@@ -10544,7 +10461,7 @@
     move-result v1
 
     .line 55
-    iget-object v2, p0, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    iget-object v2, p0, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
 
     .line 56
     .line 57
@@ -10566,14 +10483,14 @@
     sub-float/2addr v1, v2
 
     .line 65
-    iget v2, p0, Lorg/telegram/ui/SecretMediaViewer;->v0:F
+    iget v2, p0, Lorg/telegram/ui/SecretMediaViewer;->y0:F
 
     .line 66
     .line 67
     sub-float/2addr v1, v2
 
     .line 68
-    iget v2, p0, Lorg/telegram/ui/SecretMediaViewer;->x0:F
+    iget v2, p0, Lorg/telegram/ui/SecretMediaViewer;->A0:F
 
     .line 69
     .line 70
@@ -10581,7 +10498,7 @@
 
     .line 71
     .line 72
-    invoke-static {v4, v2, v1, v0}, Lug9;->w(FFFF)F
+    invoke-static {v4, v2, v1, v0}, Llbb;->x(FFFF)F
 
     .line 73
     .line 74
@@ -10597,7 +10514,7 @@
     move-result v1
 
     .line 80
-    iget-object v2, p0, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    iget-object v2, p0, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
 
     .line 81
     .line 82
@@ -10627,7 +10544,7 @@
     move-result p1
 
     .line 94
-    iget-object v2, p0, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    iget-object v2, p0, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
 
     .line 95
     .line 96
@@ -10649,18 +10566,18 @@
     sub-float/2addr p1, v2
 
     .line 104
-    iget v2, p0, Lorg/telegram/ui/SecretMediaViewer;->w0:F
+    iget v2, p0, Lorg/telegram/ui/SecretMediaViewer;->z0:F
 
     .line 105
     .line 106
     sub-float/2addr p1, v2
 
     .line 107
-    iget v2, p0, Lorg/telegram/ui/SecretMediaViewer;->x0:F
+    iget v2, p0, Lorg/telegram/ui/SecretMediaViewer;->A0:F
 
     .line 108
     .line 109
-    invoke-static {v4, v2, p1, v1}, Lug9;->w(FFFF)F
+    invoke-static {v4, v2, p1, v1}, Llbb;->x(FFFF)F
 
     .line 110
     .line 111
@@ -10673,7 +10590,7 @@
     .line 114
     .line 115
     .line 116
-    iget v1, p0, Lorg/telegram/ui/SecretMediaViewer;->U0:F
+    iget v1, p0, Lorg/telegram/ui/SecretMediaViewer;->X0:F
 
     .line 117
     .line 118
@@ -10685,7 +10602,7 @@
 
     .line 121
     .line 122
-    iget v1, p0, Lorg/telegram/ui/SecretMediaViewer;->V0:F
+    iget v1, p0, Lorg/telegram/ui/SecretMediaViewer;->Y0:F
 
     .line 123
     .line 124
@@ -10702,7 +10619,7 @@
 
     .line 129
     :cond_2
-    iget v1, p0, Lorg/telegram/ui/SecretMediaViewer;->W0:F
+    iget v1, p0, Lorg/telegram/ui/SecretMediaViewer;->Z0:F
 
     .line 130
     .line 131
@@ -10714,7 +10631,7 @@
 
     .line 134
     .line 135
-    iget v1, p0, Lorg/telegram/ui/SecretMediaViewer;->X0:F
+    iget v1, p0, Lorg/telegram/ui/SecretMediaViewer;->a1:F
 
     .line 136
     .line 137
@@ -10746,7 +10663,7 @@
     .line 148
     .line 149
     :goto_0
-    iput-boolean v3, p0, Lorg/telegram/ui/SecretMediaViewer;->a1:Z
+    iput-boolean v3, p0, Lorg/telegram/ui/SecretMediaViewer;->d1:Z
 
     .line 150
     .line 151
@@ -10784,7 +10701,7 @@
     .locals 9
 
     .line 1
-    iget p1, p0, Lorg/telegram/ui/SecretMediaViewer;->x0:F
+    iget p1, p0, Lorg/telegram/ui/SecretMediaViewer;->A0:F
 
     .line 2
     .line 3
@@ -10800,20 +10717,20 @@
 
     .line 8
     .line 9
-    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->f1:Lrs9;
+    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->i1:Ltt9;
 
     .line 10
     .line 11
-    invoke-virtual {p1}, Lrs9;->a()V
+    invoke-virtual {p1}, Ltt9;->a()V
 
     .line 12
     .line 13
     .line 14
-    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->f1:Lrs9;
+    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->i1:Ltt9;
 
     .line 15
     .line 16
-    iget p1, p0, Lorg/telegram/ui/SecretMediaViewer;->v0:F
+    iget p1, p0, Lorg/telegram/ui/SecretMediaViewer;->y0:F
 
     .line 17
     .line 18
@@ -10825,7 +10742,7 @@
     move-result v1
 
     .line 22
-    iget p1, p0, Lorg/telegram/ui/SecretMediaViewer;->w0:F
+    iget p1, p0, Lorg/telegram/ui/SecretMediaViewer;->z0:F
 
     .line 23
     .line 24
@@ -10853,40 +10770,40 @@
     move-result v4
 
     .line 36
-    iget p1, p0, Lorg/telegram/ui/SecretMediaViewer;->U0:F
+    iget p1, p0, Lorg/telegram/ui/SecretMediaViewer;->X0:F
 
     .line 37
     .line 38
     float-to-int v5, p1
 
     .line 39
-    iget p1, p0, Lorg/telegram/ui/SecretMediaViewer;->V0:F
+    iget p1, p0, Lorg/telegram/ui/SecretMediaViewer;->Y0:F
 
     .line 40
     .line 41
     float-to-int v6, p1
 
     .line 42
-    iget p1, p0, Lorg/telegram/ui/SecretMediaViewer;->W0:F
+    iget p1, p0, Lorg/telegram/ui/SecretMediaViewer;->Z0:F
 
     .line 43
     .line 44
     float-to-int v7, p1
 
     .line 45
-    iget p1, p0, Lorg/telegram/ui/SecretMediaViewer;->X0:F
+    iget p1, p0, Lorg/telegram/ui/SecretMediaViewer;->a1:F
 
     .line 46
     .line 47
     float-to-int v8, p1
 
     .line 48
-    invoke-virtual/range {v0 .. v8}, Lrs9;->c(IIIIIIII)V
+    invoke-virtual/range {v0 .. v8}, Ltt9;->c(IIIIIIII)V
 
     .line 49
     .line 50
     .line 51
-    iget-object p0, p0, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    iget-object p0, p0, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
 
     .line 52
     .line 53
@@ -10930,7 +10847,7 @@
     .locals 4
 
     .line 1
-    iget-boolean v0, p0, Lorg/telegram/ui/SecretMediaViewer;->e1:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/SecretMediaViewer;->h1:Z
 
     .line 2
     .line 3
@@ -10945,7 +10862,7 @@
 
     .line 7
     :cond_0
-    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->E:Lu98;
+    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->H:Lmb8;
 
     .line 8
     .line 9
@@ -10956,7 +10873,7 @@
 
     .line 11
     .line 12
-    iget-boolean v0, p0, Lorg/telegram/ui/SecretMediaViewer;->j0:Z
+    iget-boolean v0, p0, Lorg/telegram/ui/SecretMediaViewer;->m0:Z
 
     .line 13
     .line 14
@@ -10972,7 +10889,7 @@
     move-result v0
 
     .line 20
-    iget-object v2, p0, Lorg/telegram/ui/SecretMediaViewer;->U:Landroid/widget/ImageView;
+    iget-object v2, p0, Lorg/telegram/ui/SecretMediaViewer;->X:Landroid/widget/ImageView;
 
     .line 21
     .line 22
@@ -11000,7 +10917,7 @@
     move-result v0
 
     .line 34
-    iget-object v2, p0, Lorg/telegram/ui/SecretMediaViewer;->U:Landroid/widget/ImageView;
+    iget-object v2, p0, Lorg/telegram/ui/SecretMediaViewer;->X:Landroid/widget/ImageView;
 
     .line 35
     .line 36
@@ -11028,7 +10945,7 @@
     move-result v0
 
     .line 48
-    iget-object v2, p0, Lorg/telegram/ui/SecretMediaViewer;->U:Landroid/widget/ImageView;
+    iget-object v2, p0, Lorg/telegram/ui/SecretMediaViewer;->X:Landroid/widget/ImageView;
 
     .line 49
     .line 50
@@ -11040,7 +10957,7 @@
     move-result v2
 
     .line 54
-    iget-object v3, p0, Lorg/telegram/ui/SecretMediaViewer;->U:Landroid/widget/ImageView;
+    iget-object v3, p0, Lorg/telegram/ui/SecretMediaViewer;->X:Landroid/widget/ImageView;
 
     .line 55
     .line 56
@@ -11074,7 +10991,7 @@
     move-result p1
 
     .line 70
-    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->U:Landroid/widget/ImageView;
+    iget-object v0, p0, Lorg/telegram/ui/SecretMediaViewer;->X:Landroid/widget/ImageView;
 
     .line 71
     .line 72
@@ -11086,7 +11003,7 @@
     move-result v0
 
     .line 76
-    iget-object v2, p0, Lorg/telegram/ui/SecretMediaViewer;->U:Landroid/widget/ImageView;
+    iget-object v2, p0, Lorg/telegram/ui/SecretMediaViewer;->X:Landroid/widget/ImageView;
 
     .line 77
     .line 78
@@ -11112,15 +11029,15 @@
 
     .line 87
     .line 88
-    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->E:Lu98;
+    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->H:Lmb8;
 
     .line 89
     .line 90
-    iget-object v0, p1, Lobc;->d:Lw14;
+    iget-object v0, p1, Ls0f;->d:Lj34;
 
     .line 91
     .line 92
-    invoke-virtual {v0}, Lw14;->s()Z
+    invoke-virtual {v0}, Lj34;->s()Z
 
     .line 93
     .line 94
@@ -11131,20 +11048,20 @@
     xor-int/2addr v0, v1
 
     .line 97
-    invoke-virtual {p1, v0}, Lu98;->t0(Z)V
+    invoke-virtual {p1, v0}, Lmb8;->t0(Z)V
 
     .line 98
     .line 99
     .line 100
-    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->E:Lu98;
+    iget-object p1, p0, Lorg/telegram/ui/SecretMediaViewer;->H:Lmb8;
 
     .line 101
     .line 102
-    iget-object p1, p1, Lobc;->d:Lw14;
+    iget-object p1, p1, Ls0f;->d:Lj34;
 
     .line 103
     .line 104
-    invoke-virtual {p1}, Lw14;->s()Z
+    invoke-virtual {p1}, Lj34;->s()Z
 
     .line 105
     .line 106
@@ -11174,7 +11091,7 @@
 
     .line 118
     :cond_2
-    iget-boolean p1, p0, Lorg/telegram/ui/SecretMediaViewer;->j0:Z
+    iget-boolean p1, p0, Lorg/telegram/ui/SecretMediaViewer;->m0:Z
 
     .line 119
     .line 120
@@ -11207,7 +11124,7 @@
 
     .line 2
     .line 3
-    iget-object p0, p0, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    iget-object p0, p0, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
 
     .line 4
     .line 5
@@ -11223,11 +11140,11 @@
     .locals 0
 
     .line 1
-    iput p1, p0, Lorg/telegram/ui/SecretMediaViewer;->d0:F
+    iput p1, p0, Lorg/telegram/ui/SecretMediaViewer;->g0:F
 
     .line 2
     .line 3
-    iget-object p0, p0, Lorg/telegram/ui/SecretMediaViewer;->e:Lfu;
+    iget-object p0, p0, Lorg/telegram/ui/SecretMediaViewer;->e:Lqw9;
 
     .line 4
     .line 5

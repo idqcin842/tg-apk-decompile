@@ -1,200 +1,209 @@
 package p000;
 
-import android.graphics.SurfaceTexture;
-import java.util.ArrayList;
-import org.telegram.messenger.MediaController;
-import org.telegram.p006ui.PhotoViewer;
-import p003j$.util.concurrent.ConcurrentHashMap;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class pj6 implements mbc {
+public final class pj6 implements sr6, rr6 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f57313a;
+    public final mx6 f59487a;
 
     /* renamed from: b */
-    public final /* synthetic */ int f57314b;
+    public final long f59488b;
 
     /* renamed from: c */
-    public final /* synthetic */ w07 f57315c;
+    public final iq2 f59489c;
 
     /* renamed from: d */
-    public final /* synthetic */ MediaController f57316d;
-
-    public /* synthetic */ pj6(MediaController mediaController, int i, w07 w07Var, byte b) {
-        this.f57313a = b;
-        this.f57316d = mediaController;
-        this.f57314b = i;
-        this.f57315c = w07Var;
-    }
-
-    @Override // p000.mbc
-    public final void onError(obc obcVar, Exception exc) {
-        switch (this.f57313a) {
-            case 0:
-                break;
-            default:
-                f84.m7252g(exc);
-                break;
-        }
-    }
-
-    @Override // p000.mbc
-    public final void onRenderedFirstFrame() {
-        switch (this.f57313a) {
-            case 0:
-                break;
-            default:
-                ConcurrentHashMap concurrentHashMap = MediaController.f49981W1;
-                MediaController mediaController = this.f57316d;
-                mediaController.m18048E();
-                C1704wx c1704wx = mediaController.f50018M0;
-                if (c1704wx != null && !c1704wx.f81940d) {
-                    mediaController.f50021N0 = true;
-                    c1704wx.setDrawingReady(true);
-                    mediaController.f50024O0.setTag(1);
-                    break;
-                }
-                break;
-        }
-    }
-
-    @Override // p000.mbc
-    public final void onSeekFinished(C0133ck c0133ck) {
-        byte b = this.f57313a;
-    }
-
-    @Override // p000.mbc
-    public final void onSeekStarted(C0133ck c0133ck) {
-        byte b = this.f57313a;
-    }
-
-    @Override // p000.mbc
-    public final void onStateChanged(boolean z, int i) {
-        byte b = this.f57313a;
-        int i2 = this.f57314b;
-        switch (b) {
-            case 0:
-                MediaController mediaController = this.f57316d;
-                ArrayList arrayList = mediaController.f50036S0;
-                if (i2 == mediaController.f50089n0) {
-                    w07 w07Var = this.f57315c;
-                    if (i == 4 || ((i == 1 || i == 2) && z && w07Var.f78720b0 >= 0.999f)) {
-                        w07Var.f78720b0 = 1.0f;
-                        zk7.m32464f(w07Var.f78652K1).m32473k(zk7.f90713f2, Integer.valueOf(w07Var.m29052f1()), 0);
-                        if (!mediaController.m18080d0()) {
-                            if (arrayList.isEmpty() || (arrayList.size() <= 1 && w07.m28824R4(w07Var.f78764k))) {
-                                mediaController.m18092m(true, mediaController.m18046D(), w07.m28824R4(w07Var.f78764k), false);
-                            } else {
-                                mediaController.m18071X(true);
-                            }
-                        }
-                    } else {
-                        if (mediaController.f50080j0 != null && mediaController.f50105u0 != 0.0f && (i == 3 || i == 1)) {
-                            mediaController.f50080j0.m17412p0((int) (r8.m17396U() * mediaController.f50105u0), false);
-                            mediaController.f50105u0 = 0.0f;
-                        }
-                    }
-                    if (mediaController.f50080j0 != null && AbstractC1508ro.m23737w()) {
-                        mediaController.f50080j0.m17415s0(true);
-                        break;
-                    }
-                }
-                break;
-            default:
-                MediaController mediaController2 = this.f57316d;
-                if (i2 == mediaController2.f50089n0) {
-                    mediaController2.m18061L0(this.f57315c, null, true, z, i);
-                    break;
-                }
-                break;
-        }
-    }
-
-    @Override // p000.mbc
-    public final boolean onSurfaceDestroyed(SurfaceTexture surfaceTexture) {
-        switch (this.f57313a) {
-            case 0:
-                return false;
-            default:
-                if (this.f57316d.f49997F0 == null || !PhotoViewer.m19633C0() || PhotoViewer.m19647r0().f52978S2 == null) {
-                    return false;
-                }
-                PhotoViewer.m19647r0().f52988T2 = surfaceTexture;
-                return true;
-        }
-    }
-
-    @Override // p000.mbc
-    public final void onSurfaceTextureUpdated(SurfaceTexture surfaceTexture) {
-        byte b = this.f57313a;
-    }
-
-    @Override // p000.mbc
-    public final void onVideoSizeChanged(int i, int i2, int i3, float f) {
-        switch (this.f57313a) {
-            case 0:
-                break;
-            default:
-                float f2 = i2 == 0 ? 1.0f : (i * f) / i2;
-                MediaController mediaController = this.f57316d;
-                mediaController.f50027P0 = f2;
-                C1704wx c1704wx = mediaController.f50018M0;
-                if (c1704wx != null) {
-                    c1704wx.m29936a(f2, 0);
-                    break;
-                }
-                break;
-        }
-    }
-
-    /* renamed from: b */
-    private final void m21871b() {
-    }
-
-    /* renamed from: c */
-    private final void m21872c(C0133ck c0133ck) {
-    }
-
-    /* renamed from: d */
-    private final void m21873d(C0133ck c0133ck) {
-    }
+    public af0 f59490d;
 
     /* renamed from: e */
-    private final void m21874e(C0133ck c0133ck) {
-    }
+    public sr6 f59491e;
 
     /* renamed from: f */
-    private final void m21875f(C0133ck c0133ck) {
-    }
-
-    /* renamed from: g */
-    private final void m21876g(C0133ck c0133ck) {
-    }
+    public rr6 f59492f;
 
     /* renamed from: h */
-    private final void m21877h(C0133ck c0133ck) {
-    }
+    public long f59493h = -9223372036854775807L;
 
-    /* renamed from: i */
-    private final void m21878i(SurfaceTexture surfaceTexture) {
-    }
+    /* renamed from: n */
+    public boolean f59494n;
 
-    /* renamed from: j */
-    private final void m21879j(SurfaceTexture surfaceTexture) {
-    }
-
-    @Override // p000.mbc
-    public final void onRenderedFirstFrame(C0133ck c0133ck) {
-        byte b = this.f57313a;
+    public pj6(mx6 mx6Var, iq2 iq2Var, long j) {
+        this.f59487a = mx6Var;
+        this.f59489c = iq2Var;
+        this.f59488b = j;
     }
 
     /* renamed from: a */
-    private final void m21870a(obc obcVar, Exception exc) {
+    public final void m23037a(mx6 mx6Var) {
+        long j = this.f59493h;
+        if (j == -9223372036854775807L) {
+            j = this.f59488b;
+        }
+        af0 af0Var = this.f59490d;
+        af0Var.getClass();
+        sr6 mo654c = af0Var.mo654c(mx6Var, this.f59489c, j);
+        this.f59491e = mo654c;
+        if (this.f59494n) {
+            mo654c.mo9301g();
+        }
+        if (this.f59492f != null) {
+            this.f59491e.mo9311r(this, j);
+        }
     }
 
-    /* renamed from: k */
-    private final void m21880k(int i, int i2, float f, int i3) {
+    @Override // p000.rr6
+    /* renamed from: b */
+    public final void mo15382b(sr6 sr6Var) {
+        rr6 rr6Var = this.f59492f;
+        String str = jwe.f35409a;
+        rr6Var.mo15382b(this);
+    }
+
+    @Override // p000.sr6
+    /* renamed from: c */
+    public final long mo9297c(long j) {
+        sr6 sr6Var = this.f59491e;
+        if (sr6Var != null) {
+            return sr6Var.mo9297c(j);
+        }
+        return Long.MIN_VALUE;
+    }
+
+    @Override // p000.a7a
+    /* renamed from: d */
+    public final boolean mo318d() {
+        sr6 sr6Var = this.f59491e;
+        return sr6Var != null && sr6Var.mo318d();
+    }
+
+    @Override // p000.sr6
+    /* renamed from: f */
+    public final long mo9300f(w34[] w34VarArr, boolean[] zArr, rr9[] rr9VarArr, boolean[] zArr2, long j) {
+        long j2 = this.f59493h;
+        if (j2 != -9223372036854775807L && j == this.f59488b) {
+            j = j2;
+        }
+        this.f59493h = -9223372036854775807L;
+        sr6 sr6Var = this.f59491e;
+        String str = jwe.f35409a;
+        return sr6Var.mo9300f(w34VarArr, zArr, rr9VarArr, zArr2, j);
+    }
+
+    @Override // p000.sr6
+    /* renamed from: g */
+    public final void mo9301g() {
+        this.f59494n = true;
+        sr6 sr6Var = this.f59491e;
+        if (sr6Var != null) {
+            sr6Var.mo9301g();
+        }
+    }
+
+    @Override // p000.a7a
+    /* renamed from: i */
+    public final long mo319i() {
+        sr6 sr6Var = this.f59491e;
+        String str = jwe.f35409a;
+        return sr6Var.mo319i();
+    }
+
+    @Override // p000.sr6
+    /* renamed from: j */
+    public final long mo9303j(long j, sx9 sx9Var) {
+        sr6 sr6Var = this.f59491e;
+        String str = jwe.f35409a;
+        return sr6Var.mo9303j(j, sx9Var);
+    }
+
+    @Override // p000.sr6
+    /* renamed from: l */
+    public final void mo9305l() {
+        sr6 sr6Var = this.f59491e;
+        if (sr6Var != null) {
+            sr6Var.mo9305l();
+            return;
+        }
+        af0 af0Var = this.f59490d;
+        if (af0Var != null) {
+            af0Var.mo662k();
+        }
+    }
+
+    @Override // p000.sr6
+    /* renamed from: m */
+    public final long mo9306m(long j) {
+        sr6 sr6Var = this.f59491e;
+        String str = jwe.f35409a;
+        return sr6Var.mo9306m(j);
+    }
+
+    @Override // p000.sr6
+    /* renamed from: n */
+    public final void mo9307n(long j) {
+        sr6 sr6Var = this.f59491e;
+        String str = jwe.f35409a;
+        sr6Var.mo9307n(j);
+    }
+
+    @Override // p000.z6a
+    /* renamed from: p */
+    public final void mo15383p(a7a a7aVar) {
+        rr6 rr6Var = this.f59492f;
+        String str = jwe.f35409a;
+        rr6Var.mo15383p(this);
+    }
+
+    @Override // p000.sr6
+    /* renamed from: q */
+    public final long mo9310q() {
+        sr6 sr6Var = this.f59491e;
+        String str = jwe.f35409a;
+        return sr6Var.mo9310q();
+    }
+
+    @Override // p000.sr6
+    /* renamed from: r */
+    public final void mo9311r(rr6 rr6Var, long j) {
+        this.f59492f = rr6Var;
+        sr6 sr6Var = this.f59491e;
+        if (sr6Var != null) {
+            long j2 = this.f59493h;
+            if (j2 == -9223372036854775807L) {
+                j2 = this.f59488b;
+            }
+            sr6Var.mo9311r(this, j2);
+        }
+    }
+
+    @Override // p000.sr6
+    /* renamed from: s */
+    public final ple mo9312s() {
+        sr6 sr6Var = this.f59491e;
+        String str = jwe.f35409a;
+        return sr6Var.mo9312s();
+    }
+
+    @Override // p000.a7a
+    /* renamed from: t */
+    public final boolean mo320t(h96 h96Var) {
+        sr6 sr6Var = this.f59491e;
+        return sr6Var != null && sr6Var.mo320t(h96Var);
+    }
+
+    @Override // p000.a7a
+    /* renamed from: u */
+    public final long mo321u() {
+        sr6 sr6Var = this.f59491e;
+        String str = jwe.f35409a;
+        return sr6Var.mo321u();
+    }
+
+    @Override // p000.a7a
+    /* renamed from: v */
+    public final void mo322v(long j) {
+        sr6 sr6Var = this.f59491e;
+        String str = jwe.f35409a;
+        sr6Var.mo322v(j);
     }
 }

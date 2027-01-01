@@ -1,38 +1,28 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class s9d extends rm2 {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: f */
-    public final /* synthetic */ byte f65849f;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class s9d extends TLMethod {
+    public xub key;
 
-    /* renamed from: h */
-    public final /* synthetic */ tm2 f65850h;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ s9d(tm2 tm2Var, byte b) {
-        super(tm2Var, (char) 0);
-        this.f65849f = b;
-        this.f65850h = tm2Var;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (msc) TLObject.TLdeserialize("account.privacyRules", 1352683077 != i ? null : new msc(), inputSerializedData, i, z);
     }
 
-    @Override // p000.rm2
-    /* renamed from: b */
-    public final Object mo10296b(int i) {
-        byte b = this.f65849f;
-        tm2 tm2Var = this.f65850h;
-        switch (b) {
-            case 0:
-                Object[] objArr = tm2Var.f70838d;
-                objArr.getClass();
-                return objArr[i];
-            case 1:
-                return new oad(tm2Var, i);
-            default:
-                Object[] objArr2 = tm2Var.f70839e;
-                objArr2.getClass();
-                return objArr2[i];
-        }
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "account.getPrivacy";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-623130288);
+        this.key.serializeToStream(outputSerializedData);
     }
 }

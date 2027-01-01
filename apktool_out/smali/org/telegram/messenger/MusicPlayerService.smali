@@ -1,15 +1,15 @@
 .class public Lorg/telegram/messenger/MusicPlayerService;
 .super Landroid/app/Service;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lvk7;
+.implements Ltm7;
 
 
 # static fields
 .field public static final s:Z
 
-.field public static w:Lot6;
+.field public static w:Liv6;
 
 
 # instance fields
@@ -29,7 +29,7 @@
 
 .field public n:Ljava/lang/String;
 
-.field public final r:Lcs;
+.field public final r:Lvs;
 
 
 # direct methods
@@ -53,7 +53,7 @@
 
     .line 8
     .line 9
-    invoke-static {v0}, Lnl;->l1(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0}, Lgm;->n1(Ljava/lang/String;)Ljava/lang/String;
 
     .line 10
     .line 11
@@ -100,19 +100,19 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lcs;
+    new-instance v0, Lvs;
 
     .line 5
     .line 6
     const/4 v1, 0x2
 
     .line 7
-    invoke-direct {v0, v1}, Lcs;-><init>(B)V
+    invoke-direct {v0, v1}, Lvs;-><init>(B)V
 
     .line 8
     .line 9
     .line 10
-    iput-object v0, p0, Lorg/telegram/messenger/MusicPlayerService;->r:Lcs;
+    iput-object v0, p0, Lorg/telegram/messenger/MusicPlayerService;->r:Lvs;
 
     .line 11
     .line 12
@@ -135,7 +135,7 @@
 
     .line 6
     .line 7
-    invoke-static {}, Lxxe;->b()Z
+    invoke-static {}, Lpoh;->b()Z
 
     .line 8
     .line 9
@@ -159,7 +159,7 @@
     return p0
 .end method
 
-.method public static d(Lw07;Z)F
+.method public static d(Lh27;Z)F
     .locals 0
 
     .line 1
@@ -171,11 +171,11 @@
 
     .line 4
     .line 5
-    iget-object p1, p0, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object p1, p0, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 6
     .line 7
-    invoke-static {p1}, Lw07;->R4(Lorg/telegram/tgnet/TLRPC$Message;)Z
+    invoke-static {p1}, Lh27;->e5(Lorg/telegram/tgnet/TLRPC$Message;)Z
 
     .line 8
     .line 9
@@ -187,7 +187,7 @@
 
     .line 12
     .line 13
-    invoke-virtual {p0}, Lw07;->h4()Z
+    invoke-virtual {p0}, Lh27;->t4()Z
 
     .line 14
     .line 15
@@ -200,7 +200,7 @@
     .line 18
     .line 19
     :cond_0
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 20
     .line 21
@@ -208,7 +208,7 @@
     move-result-object p0
 
     .line 23
-    iget p0, p0, Lorg/telegram/messenger/MediaController;->q0:F
+    iget p0, p0, Lorg/telegram/messenger/MediaController;->t0:F
 
     .line 24
     .line 25
@@ -234,7 +234,7 @@
     .locals 3
 
     .line 1
-    sget-object v0, Lorg/telegram/messenger/MusicPlayerService;->w:Lot6;
+    sget-object v0, Lorg/telegram/messenger/MusicPlayerService;->w:Liv6;
 
     .line 2
     .line 3
@@ -242,7 +242,7 @@
 
     .line 4
     .line 5
-    sget v0, Lgba;->N0:I
+    sget v0, Lgca;->O0:I
 
     .line 6
     .line 7
@@ -272,11 +272,11 @@
     .line 16
     :cond_1
     :goto_0
-    sget-object v0, Lorg/telegram/messenger/MusicPlayerService;->w:Lot6;
+    sget-object v0, Lorg/telegram/messenger/MusicPlayerService;->w:Liv6;
 
     .line 17
     .line 18
-    invoke-virtual {v0, v1}, Lot6;->v0(I)V
+    invoke-virtual {v0, v1}, Liv6;->o0(I)V
 
     .line 19
     .line 20
@@ -287,8 +287,8 @@
 
 
 # virtual methods
-.method public final a(Lw07;Z)V
-    .locals 37
+.method public final a(Lh27;Z)V
+    .locals 36
 
     .line 1
     move-object/from16 v1, p0
@@ -302,7 +302,7 @@
     const/4 v2, 0x1
 
     .line 6
-    invoke-virtual {v0, v2}, Lw07;->z1(Z)Ljava/lang/String;
+    invoke-virtual {v0, v2}, Lh27;->D1(Z)Ljava/lang/String;
 
     .line 7
     .line 8
@@ -310,7 +310,7 @@
     move-result-object v3
 
     .line 10
-    invoke-virtual {v0, v2}, Lw07;->x1(Z)Ljava/lang/String;
+    invoke-virtual {v0, v2}, Lh27;->B1(Z)Ljava/lang/String;
 
     .line 11
     .line 12
@@ -318,7 +318,7 @@
     move-result-object v4
 
     .line 14
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 15
     .line 16
@@ -326,7 +326,7 @@
     move-result-object v5
 
     .line 18
-    iget-object v5, v5, Lorg/telegram/messenger/MediaController;->E0:Lf10;
+    iget-object v5, v5, Lorg/telegram/messenger/MediaController;->H0:Le20;
 
     .line 19
     .line 20
@@ -347,7 +347,7 @@
     .line 27
     .line 28
     .line 29
-    invoke-virtual {v0}, Lw07;->J3()Z
+    invoke-virtual {v0}, Lh27;->V3()Z
 
     .line 30
     .line 31
@@ -385,11 +385,11 @@
 
     .line 48
     :cond_0
-    iget-object v7, v0, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v7, v0, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 49
     .line 50
-    invoke-static {v7}, Lw07;->R4(Lorg/telegram/tgnet/TLRPC$Message;)Z
+    invoke-static {v7}, Lh27;->e5(Lorg/telegram/tgnet/TLRPC$Message;)Z
 
     .line 51
     .line 52
@@ -401,7 +401,7 @@
 
     .line 55
     .line 56
-    invoke-virtual {v0}, Lw07;->h4()Z
+    invoke-virtual {v0}, Lh27;->t4()Z
 
     .line 57
     .line 58
@@ -423,15 +423,15 @@
     .line 65
     .line 66
     .line 67
-    iget-object v7, v0, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v7, v0, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 68
     .line 69
-    iget-object v7, v7, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object v7, v7, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lu6c;
 
     .line 70
     .line 71
-    instance-of v10, v7, Lorg/telegram/tgnet/TLRPC$TL_peerUser;
+    instance-of v10, v7, Ll7c;
 
     .line 72
     .line 73
@@ -439,7 +439,7 @@
 
     .line 74
     .line 75
-    iget-wide v11, v7, Lorg/telegram/tgnet/TLRPC$Peer;->user_id:J
+    iget-wide v11, v7, Lu6c;->user_id:J
 
     .line 76
     .line 77
@@ -447,7 +447,7 @@
 
     .line 78
     :cond_2
-    instance-of v11, v7, Lorg/telegram/tgnet/TLRPC$TL_peerChat;
+    instance-of v11, v7, Lj7c;
 
     .line 79
     .line 80
@@ -455,7 +455,7 @@
 
     .line 81
     .line 82
-    iget-wide v11, v7, Lorg/telegram/tgnet/TLRPC$Peer;->chat_id:J
+    iget-wide v11, v7, Lu6c;->chat_id:J
 
     .line 83
     .line 84
@@ -463,7 +463,7 @@
 
     .line 85
     :cond_3
-    instance-of v11, v7, Lorg/telegram/tgnet/TLRPC$TL_peerChannel;
+    instance-of v11, v7, Lh7c;
 
     .line 86
     .line 87
@@ -471,7 +471,7 @@
 
     .line 88
     .line 89
-    iget-wide v11, v7, Lorg/telegram/tgnet/TLRPC$Peer;->channel_id:J
+    iget-wide v11, v7, Lu6c;->channel_id:J
 
     .line 90
     .line 91
@@ -503,7 +503,7 @@
 
     .line 102
     .line 103
-    invoke-static {v11, v12, v10, v7}, Lbi8;->m(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v11, v12, v10, v7}, Ltj8;->n(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 104
     .line 105
@@ -511,7 +511,7 @@
     move-result-object v7
 
     .line 107
-    invoke-virtual {v0}, Lw07;->f1()I
+    invoke-virtual {v0}, Lh27;->j1()I
 
     .line 108
     .line 109
@@ -553,7 +553,7 @@
 
     .line 127
     .line 128
-    invoke-static {v11, v12, v10, v7}, Lbi8;->m(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v11, v12, v10, v7}, Ltj8;->n(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 129
     .line 130
@@ -561,7 +561,7 @@
     move-result-object v7
 
     .line 132
-    invoke-virtual {v0}, Lw07;->f1()I
+    invoke-virtual {v0}, Lh27;->j1()I
 
     .line 133
     .line 134
@@ -624,7 +624,7 @@
     move-result-object v6
 
     .line 163
-    invoke-virtual {v0}, Lw07;->M0()D
+    invoke-virtual {v0}, Lh27;->P0()D
 
     .line 164
     .line 165
@@ -645,7 +645,7 @@
     double-to-long v12, v12
 
     .line 174
-    invoke-virtual {v0}, Lw07;->J3()Z
+    invoke-virtual {v0}, Lh27;->V3()Z
 
     .line 175
     .line 176
@@ -660,7 +660,7 @@
 
     .line 180
     .line 181
-    invoke-virtual {v0, v2}, Lw07;->u0(Z)Ljava/lang/String;
+    invoke-virtual {v0, v2}, Lh27;->v0(Z)Ljava/lang/String;
 
     .line 182
     .line 183
@@ -668,7 +668,7 @@
     move-result-object v7
 
     .line 185
-    invoke-virtual {v0, v11}, Lw07;->u0(Z)Ljava/lang/String;
+    invoke-virtual {v0, v11}, Lh27;->v0(Z)Ljava/lang/String;
 
     .line 186
     .line 187
@@ -680,11 +680,11 @@
 
     .line 190
     .line 191
-    iget-object v15, v5, Lf10;->p:Landroid/graphics/Bitmap;
+    iget-object v15, v5, Le20;->p:Landroid/graphics/Bitmap;
 
     .line 192
     .line 193
-    iget-object v8, v5, Lf10;->o:Landroid/graphics/Bitmap;
+    iget-object v8, v5, Le20;->o:Landroid/graphics/Bitmap;
 
     .line 194
     .line 195
@@ -707,7 +707,7 @@
 
     .line 201
     .line 202
-    invoke-virtual {v9, v10}, Lorg/telegram/messenger/ImageReceiver;->g0(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {v9, v10}, Lorg/telegram/messenger/ImageReceiver;->e0(Landroid/graphics/drawable/Drawable;)V
 
     .line 203
     .line 204
@@ -772,16 +772,16 @@
     .line 232
     .line 233
     :cond_9
-    sget v7, Le7c;->t0:I
+    sget v7, Lsue;->w0:I
 
     .line 234
     .line 235
-    invoke-static {v7}, Lb84;->H(I)Lb84;
+    invoke-static {v7}, Lq94;->I(I)Lq94;
 
     .line 236
     .line 237
     .line 238
-    invoke-virtual {v0}, Lw07;->F0()Lorg/telegram/tgnet/TLRPC$Document;
+    invoke-virtual {v0}, Lh27;->I0()Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 239
     .line 240
@@ -789,7 +789,7 @@
     move-result-object v7
 
     .line 242
-    invoke-static {v7}, Lb84;->K(Lorg/telegram/tgnet/TLObject;)Ljava/io/File;
+    invoke-static {v7}, Lq94;->L(Lorg/telegram/tgnet/TLObject;)Ljava/io/File;
 
     .line 243
     .line 244
@@ -814,11 +814,11 @@
     .line 253
     .line 254
     :cond_a
-    iget-object v7, v0, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v7, v0, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 255
     .line 256
-    invoke-static {v7}, Lw07;->R4(Lorg/telegram/tgnet/TLRPC$Message;)Z
+    invoke-static {v7}, Lh27;->e5(Lorg/telegram/tgnet/TLRPC$Message;)Z
 
     .line 257
     .line 258
@@ -830,7 +830,7 @@
 
     .line 261
     .line 262
-    invoke-virtual {v0}, Lw07;->h4()Z
+    invoke-virtual {v0}, Lh27;->t4()Z
 
     .line 263
     .line 264
@@ -854,7 +854,7 @@
     .line 271
     .line 272
     :cond_b
-    invoke-virtual {v0}, Lw07;->S1()J
+    invoke-virtual {v0}, Lh27;->Z1()J
 
     .line 273
     .line 274
@@ -862,7 +862,7 @@
     move-result-wide v7
 
     .line 276
-    invoke-virtual {v0}, Lw07;->q3()Z
+    invoke-virtual {v0}, Lh27;->C3()Z
 
     .line 277
     .line 278
@@ -870,7 +870,7 @@
     move-result v4
 
     .line 280
-    sget v9, Le7c;->t0:I
+    sget v9, Lsue;->w0:I
 
     .line 281
     .line 282
@@ -878,7 +878,7 @@
 
     .line 283
     .line 284
-    invoke-static {v9}, Ld97;->s1(I)Ld97;
+    invoke-static {v9}, Lra7;->w1(I)Lra7;
 
     .line 285
     .line 286
@@ -894,7 +894,7 @@
     move-result-object v7
 
     .line 292
-    invoke-virtual {v4, v7}, Ld97;->X1(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$User;
+    invoke-virtual {v4, v7}, Lra7;->b2(Ljava/lang/Long;)Lioc;
 
     .line 293
     .line 294
@@ -906,7 +906,7 @@
 
     .line 297
     .line 298
-    invoke-static {v4}, Lr7c;->r(Lorg/telegram/tgnet/TLRPC$User;)Ljava/lang/String;
+    invoke-static {v4}, Leve;->r(Lioc;)Ljava/lang/String;
 
     .line 299
     .line 300
@@ -952,7 +952,7 @@
 
     .line 317
     :cond_d
-    invoke-static {v9}, Ld97;->s1(I)Ld97;
+    invoke-static {v9}, Lra7;->w1(I)Lra7;
 
     .line 318
     .line 319
@@ -971,7 +971,7 @@
     move-result-object v7
 
     .line 326
-    invoke-virtual {v4, v7}, Ld97;->M0(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$Chat;
+    invoke-virtual {v4, v7}, Lra7;->O0(Ljava/lang/Long;)Lkjb;
 
     .line 327
     .line 328
@@ -983,7 +983,7 @@
 
     .line 331
     .line 332
-    iget-object v3, v4, Lorg/telegram/tgnet/TLRPC$Chat;->title:Ljava/lang/String;
+    iget-object v3, v4, Lkjb;->title:Ljava/lang/String;
 
     .line 333
     .line 334
@@ -1030,11 +1030,11 @@
 
     .line 352
     :cond_f
-    iget-object v4, v0, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v4, v0, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 353
     .line 354
-    invoke-static {v4}, Lw07;->R4(Lorg/telegram/tgnet/TLRPC$Message;)Z
+    invoke-static {v4}, Lh27;->e5(Lorg/telegram/tgnet/TLRPC$Message;)Z
 
     .line 355
     .line 356
@@ -1046,12 +1046,12 @@
 
     .line 359
     .line 360
-    const v4, 0x7f0ffbef
+    const v4, 0x7f0ffbcf
 
     .line 361
     .line 362
     .line 363
-    invoke-static {v4, v10}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v10}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 364
     .line 365
@@ -1063,12 +1063,12 @@
 
     .line 368
     :cond_10
-    const v4, 0x7f0ffbc6
+    const v4, 0x7f0ffba6
 
     .line 369
     .line 370
     .line 371
-    invoke-static {v4, v10}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v10}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 372
     .line 373
@@ -1077,7 +1077,7 @@
 
     .line 375
     :goto_6
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 376
     .line 377
@@ -1578,19 +1578,19 @@
     .line 628
     .line 629
     .line 630
-    sget-object v12, Lorg/telegram/messenger/MusicPlayerService;->w:Lot6;
+    sget-object v12, Lorg/telegram/messenger/MusicPlayerService;->w:Liv6;
 
     .line 631
     .line 632
-    iget-object v12, v12, Lot6;->b:Ljava/lang/Object;
+    iget-object v12, v12, Liv6;->b:Ljava/lang/Object;
 
     .line 633
     .line 634
-    check-cast v12, Lbt6;
+    check-cast v12, Lvu6;
 
     .line 635
     .line 636
-    iget-object v12, v12, Lbt6;->c:Landroid/support/v4/media/session/MediaSessionCompat$Token;
+    iget-object v12, v12, Lvu6;->c:Landroid/support/v4/media/session/MediaSessionCompat$Token;
 
     .line 637
     .line 638
@@ -1610,7 +1610,7 @@
     move-result-object v11
 
     .line 646
-    invoke-virtual {v0}, Lw07;->J3()Z
+    invoke-virtual {v0}, Lh27;->V3()Z
 
     .line 647
     .line 648
@@ -1632,11 +1632,11 @@
 
     .line 655
     .line 656
-    move-object/from16 v28, v10
+    move-object/from16 v27, v10
 
     .line 657
     .line 658
-    move-object/from16 v27, v14
+    move-object/from16 p2, v14
 
     .line 659
     .line 660
@@ -1670,42 +1670,42 @@
 
     .line 672
     .line 673
-    move-object/from16 v28, v10
+    move-object/from16 v27, v10
 
     .line 674
     .line 675
-    move-object/from16 v27, v14
+    move-object/from16 p2, v14
 
     .line 676
     .line 677
     const/4 v14, 0x0
 
     .line 678
-    iget-object v8, v0, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iget-object v10, v0, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 679
     .line 680
-    invoke-static {v8}, Lw07;->R4(Lorg/telegram/tgnet/TLRPC$Message;)Z
+    invoke-static {v10}, Lh27;->e5(Lorg/telegram/tgnet/TLRPC$Message;)Z
 
     .line 681
     .line 682
     .line 683
-    move-result v8
+    move-result v10
 
     .line 684
-    if-nez v8, :cond_13
+    if-nez v10, :cond_13
 
     .line 685
     .line 686
-    invoke-virtual {v0}, Lw07;->h4()Z
+    invoke-virtual {v0}, Lh27;->t4()Z
 
     .line 687
     .line 688
     .line 689
-    move-result v8
+    move-result v10
 
     .line 690
-    if-eqz v8, :cond_14
+    if-eqz v10, :cond_14
 
     .line 691
     .line 692
@@ -1715,79 +1715,79 @@
     .line 693
     .line 694
     .line 695
-    move-result-object v8
+    move-result-object v10
 
     .line 696
-    invoke-virtual {v11, v8}, Landroid/app/Notification$MediaStyle;->setShowActionsInCompactView([I)Landroid/app/Notification$MediaStyle;
+    invoke-virtual {v11, v10}, Landroid/app/Notification$MediaStyle;->setShowActionsInCompactView([I)Landroid/app/Notification$MediaStyle;
 
     .line 697
     .line 698
     .line 699
     :cond_14
     :goto_8
-    new-instance v8, Landroid/app/Notification$Builder;
+    new-instance v10, Landroid/app/Notification$Builder;
 
     .line 700
     .line 701
-    invoke-direct {v8, v1}, Landroid/app/Notification$Builder;-><init>(Landroid/content/Context;)V
+    invoke-direct {v10, v1}, Landroid/app/Notification$Builder;-><init>(Landroid/content/Context;)V
 
     .line 702
     .line 703
     .line 704
-    const v10, 0x7f080744
+    const v12, 0x7f08074b
 
     .line 705
     .line 706
     .line 707
-    invoke-virtual {v8, v10}, Landroid/app/Notification$Builder;->setSmallIcon(I)Landroid/app/Notification$Builder;
+    invoke-virtual {v10, v12}, Landroid/app/Notification$Builder;->setSmallIcon(I)Landroid/app/Notification$Builder;
 
     .line 708
     .line 709
     .line 710
-    move-result-object v10
+    move-result-object v12
 
     .line 711
-    invoke-virtual {v10, v9}, Landroid/app/Notification$Builder;->setOngoing(Z)Landroid/app/Notification$Builder;
+    invoke-virtual {v12, v9}, Landroid/app/Notification$Builder;->setOngoing(Z)Landroid/app/Notification$Builder;
 
     .line 712
     .line 713
     .line 714
-    move-result-object v10
+    move-result-object v12
 
     .line 715
-    invoke-virtual {v10, v3}, Landroid/app/Notification$Builder;->setContentTitle(Ljava/lang/CharSequence;)Landroid/app/Notification$Builder;
+    invoke-virtual {v12, v3}, Landroid/app/Notification$Builder;->setContentTitle(Ljava/lang/CharSequence;)Landroid/app/Notification$Builder;
 
     .line 716
     .line 717
     .line 718
-    move-result-object v10
+    move-result-object v12
 
     .line 719
-    invoke-virtual {v10, v4}, Landroid/app/Notification$Builder;->setContentText(Ljava/lang/CharSequence;)Landroid/app/Notification$Builder;
+    invoke-virtual {v12, v4}, Landroid/app/Notification$Builder;->setContentText(Ljava/lang/CharSequence;)Landroid/app/Notification$Builder;
 
     .line 720
     .line 721
     .line 722
-    move-result-object v10
+    move-result-object v12
 
     .line 723
     if-eqz v5, :cond_15
 
     .line 724
     .line 725
-    invoke-virtual {v0}, Lw07;->J3()Z
+    invoke-virtual {v0}, Lh27;->V3()Z
 
     .line 726
     .line 727
     .line 728
-    move-result v12
+    move-result v14
 
     .line 729
-    if-eqz v12, :cond_15
+    if-eqz v14, :cond_15
 
     .line 730
     .line 731
-    iget-object v12, v5, Lf10;->f:Ljava/lang/String;
+    iget-object v14, v5, Le20;->f:Ljava/lang/String;
 
     .line 732
     .line 733
@@ -1795,19 +1795,19 @@
 
     .line 734
     :cond_15
-    const/4 v12, 0x0
+    const/4 v14, 0x0
 
     .line 735
     :goto_9
-    invoke-virtual {v10, v12}, Landroid/app/Notification$Builder;->setSubText(Ljava/lang/CharSequence;)Landroid/app/Notification$Builder;
+    invoke-virtual {v12, v14}, Landroid/app/Notification$Builder;->setSubText(Ljava/lang/CharSequence;)Landroid/app/Notification$Builder;
 
     .line 736
     .line 737
     .line 738
-    move-result-object v10
+    move-result-object v12
 
     .line 739
-    invoke-virtual {v10, v6}, Landroid/app/Notification$Builder;->setContentIntent(Landroid/app/PendingIntent;)Landroid/app/Notification$Builder;
+    invoke-virtual {v12, v6}, Landroid/app/Notification$Builder;->setContentIntent(Landroid/app/PendingIntent;)Landroid/app/Notification$Builder;
 
     .line 740
     .line 741
@@ -1871,16 +1871,16 @@
 
     .line 770
     .line 771
-    invoke-static {}, Lxm7;->c()V
+    invoke-static {}, Lwo7;->c()V
 
     .line 772
     .line 773
     .line 774
-    sget-object v7, Lxm7;->k0:Ljava/lang/String;
+    sget-object v7, Lwo7;->n0:Ljava/lang/String;
 
     .line 775
     .line 776
-    invoke-virtual {v8, v7}, Landroid/app/Notification$Builder;->setChannelId(Ljava/lang/String;)Landroid/app/Notification$Builder;
+    invoke-virtual {v10, v7}, Landroid/app/Notification$Builder;->setChannelId(Ljava/lang/String;)Landroid/app/Notification$Builder;
 
     .line 777
     .line 778
@@ -1890,7 +1890,7 @@
 
     .line 780
     .line 781
-    invoke-virtual {v8, v15}, Landroid/app/Notification$Builder;->setLargeIcon(Landroid/graphics/Bitmap;)Landroid/app/Notification$Builder;
+    invoke-virtual {v10, v15}, Landroid/app/Notification$Builder;->setLargeIcon(Landroid/graphics/Bitmap;)Landroid/app/Notification$Builder;
 
     .line 782
     .line 783
@@ -1903,21 +1903,21 @@
 
     .line 786
     .line 787
-    invoke-virtual {v8, v7}, Landroid/app/Notification$Builder;->setLargeIcon(Landroid/graphics/Bitmap;)Landroid/app/Notification$Builder;
+    invoke-virtual {v10, v7}, Landroid/app/Notification$Builder;->setLargeIcon(Landroid/graphics/Bitmap;)Landroid/app/Notification$Builder;
 
     .line 788
     .line 789
     .line 790
     :goto_a
-    const v7, 0x7f0fe459
+    const v7, 0x7f0fe3eb
 
     .line 791
     .line 792
     .line 793
-    const/4 v10, 0x0
+    const/4 v11, 0x0
 
     .line 794
-    invoke-static {v7, v10}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v7, v11}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 795
     .line 796
@@ -1925,208 +1925,208 @@
     move-result-object v7
 
     .line 798
-    const v11, 0x7f0fff2b
+    const v12, 0x7f0fff2b
 
     .line 799
     .line 800
     .line 801
-    invoke-static {v11, v10}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v12, v11}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 802
     .line 803
     .line 804
-    move-result-object v11
+    move-result-object v12
 
     .line 805
-    new-instance v10, Landroid/support/v4/media/session/f;
+    new-instance v11, Landroid/support/v4/media/session/f;
 
     .line 806
     .line 807
-    invoke-direct {v10}, Landroid/support/v4/media/session/f;-><init>()V
+    invoke-direct {v11}, Landroid/support/v4/media/session/f;-><init>()V
 
     .line 808
     .line 809
     .line 810
-    iput-object v10, v1, Lorg/telegram/messenger/MusicPlayerService;->c:Landroid/support/v4/media/session/f;
+    iput-object v11, v1, Lorg/telegram/messenger/MusicPlayerService;->c:Landroid/support/v4/media/session/f;
 
     .line 811
     .line 812
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 813
     .line 814
     .line 815
-    move-result-object v10
+    move-result-object v11
 
     .line 816
-    iget-boolean v10, v10, Lorg/telegram/messenger/MediaController;->B0:Z
+    iget-boolean v11, v11, Lorg/telegram/messenger/MediaController;->E0:Z
 
     .line 817
     .line 818
-    const v14, 0x7f080218
+    const/4 v14, 0x6
 
     .line 819
+    const v15, 0x7f080218
+
     .line 820
     .line 821
-    const/high16 v15, 0x3f800000    # 1.0f
-
     .line 822
+    const/high16 v13, 0x3f800000    # 1.0f
+
     .line 823
-    if-eqz v10, :cond_1b
-
     .line 824
+    move/from16 v28, v9
+
     .line 825
-    iget-object v9, v1, Lorg/telegram/messenger/MusicPlayerService;->c:Landroid/support/v4/media/session/f;
-
     .line 826
-    .line 827
-    const/4 v10, 0x6
+    if-eqz v11, :cond_1b
 
+    .line 827
     .line 828
-    const-wide/16 v12, 0x0
+    iget-object v11, v1, Lorg/telegram/messenger/MusicPlayerService;->c:Landroid/support/v4/media/session/f;
 
     .line 829
     .line 830
-    const-wide/16 v29, 0x3e8
+    const-wide/16 v8, 0x0
 
     .line 831
     .line 832
-    invoke-virtual {v9, v10, v12, v13, v15}, Landroid/support/v4/media/session/f;->c(IJF)V
+    const-wide/16 v29, 0x3e8
 
     .line 833
     .line 834
-    .line 835
-    iput-wide v12, v9, Landroid/support/v4/media/session/f;->e:J
+    invoke-virtual {v11, v13, v14, v8, v9}, Landroid/support/v4/media/session/f;->c(FIJ)V
 
+    .line 835
     .line 836
     .line 837
-    invoke-virtual {v0}, Lw07;->J3()Z
+    iput-wide v8, v11, Landroid/support/v4/media/session/f;->e:J
 
     .line 838
     .line 839
+    invoke-virtual {v0}, Lh27;->V3()Z
+
     .line 840
-    move-result v9
-
     .line 841
-    if-eqz v9, :cond_18
-
     .line 842
+    move-result v8
+
     .line 843
-    new-instance v9, Landroid/app/Notification$Action$Builder;
+    if-eqz v8, :cond_18
 
     .line 844
     .line 845
-    invoke-direct {v9, v14, v11, v2}, Landroid/app/Notification$Action$Builder;-><init>(ILjava/lang/CharSequence;Landroid/app/PendingIntent;)V
+    new-instance v8, Landroid/app/Notification$Action$Builder;
 
     .line 846
     .line 847
-    .line 848
-    invoke-virtual {v9}, Landroid/app/Notification$Action$Builder;->build()Landroid/app/Notification$Action;
+    const v9, 0x7f08021b
 
+    .line 848
     .line 849
     .line 850
+    invoke-direct {v8, v9, v12, v2}, Landroid/app/Notification$Action$Builder;-><init>(ILjava/lang/CharSequence;Landroid/app/PendingIntent;)V
+
     .line 851
-    move-result-object v2
-
     .line 852
-    invoke-virtual {v8, v2}, Landroid/app/Notification$Builder;->addAction(Landroid/app/Notification$Action;)Landroid/app/Notification$Builder;
-
     .line 853
+    invoke-virtual {v8}, Landroid/app/Notification$Action$Builder;->build()Landroid/app/Notification$Action;
+
     .line 854
     .line 855
-    :cond_18
-    new-instance v2, Landroid/app/Notification$Action$Builder;
-
     .line 856
+    move-result-object v2
+
     .line 857
-    const v9, 0x7f0fe6ab    # 1.912773E38f
+    invoke-virtual {v10, v2}, Landroid/app/Notification$Builder;->addAction(Landroid/app/Notification$Action;)Landroid/app/Notification$Builder;
 
     .line 858
     .line 859
     .line 860
-    const/4 v10, 0x0
-
-    .line 861
-    invoke-static {v9, v10}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
-
-    .line 862
-    .line 863
-    .line 864
-    move-result-object v9
-
-    .line 865
-    const v11, 0x7f08039e
-
-    .line 866
-    .line 867
-    .line 868
-    invoke-direct {v2, v11, v9, v10}, Landroid/app/Notification$Action$Builder;-><init>(ILjava/lang/CharSequence;Landroid/app/PendingIntent;)V
-
-    .line 869
-    .line 870
-    .line 871
-    invoke-virtual {v2}, Landroid/app/Notification$Action$Builder;->build()Landroid/app/Notification$Action;
-
-    .line 872
-    .line 873
-    .line 874
-    move-result-object v2
-
-    .line 875
-    invoke-virtual {v8, v2}, Landroid/app/Notification$Builder;->addAction(Landroid/app/Notification$Action;)Landroid/app/Notification$Builder;
-
-    .line 876
-    .line 877
-    .line 878
-    invoke-virtual {v0}, Lw07;->J3()Z
-
-    .line 879
-    .line 880
-    .line 881
-    move-result v2
-
-    .line 882
-    if-eqz v2, :cond_19
-
-    .line 883
-    .line 884
+    :cond_18
     new-instance v2, Landroid/app/Notification$Action$Builder;
 
+    .line 861
+    .line 862
+    const v8, 0x7f0fe642
+
+    .line 863
+    .line 864
+    .line 865
+    const/4 v11, 0x0
+
+    .line 866
+    invoke-static {v8, v11}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
+
+    .line 867
+    .line 868
+    .line 869
+    move-result-object v8
+
+    .line 870
+    const v9, 0x7f0803a1
+
+    .line 871
+    .line 872
+    .line 873
+    invoke-direct {v2, v9, v8, v11}, Landroid/app/Notification$Action$Builder;-><init>(ILjava/lang/CharSequence;Landroid/app/PendingIntent;)V
+
+    .line 874
+    .line 875
+    .line 876
+    invoke-virtual {v2}, Landroid/app/Notification$Action$Builder;->build()Landroid/app/Notification$Action;
+
+    .line 877
+    .line 878
+    .line 879
+    move-result-object v2
+
+    .line 880
+    invoke-virtual {v10, v2}, Landroid/app/Notification$Builder;->addAction(Landroid/app/Notification$Action;)Landroid/app/Notification$Builder;
+
+    .line 881
+    .line 882
+    .line 883
+    invoke-virtual {v0}, Lh27;->V3()Z
+
+    .line 884
     .line 885
     .line 886
-    move-object/from16 v10, v28
+    move-result v2
 
     .line 887
-    .line 888
-    const v9, 0x7f080215
+    if-eqz v2, :cond_19
 
+    .line 888
     .line 889
+    new-instance v2, Landroid/app/Notification$Action$Builder;
+
     .line 890
     .line 891
-    invoke-direct {v2, v9, v7, v10}, Landroid/app/Notification$Action$Builder;-><init>(ILjava/lang/CharSequence;Landroid/app/PendingIntent;)V
+    move-object/from16 v8, v27
 
     .line 892
     .line 893
-    .line 894
-    invoke-virtual {v2}, Landroid/app/Notification$Action$Builder;->build()Landroid/app/Notification$Action;
+    invoke-direct {v2, v15, v7, v8}, Landroid/app/Notification$Action$Builder;-><init>(ILjava/lang/CharSequence;Landroid/app/PendingIntent;)V
 
+    .line 894
     .line 895
     .line 896
+    invoke-virtual {v2}, Landroid/app/Notification$Action$Builder;->build()Landroid/app/Notification$Action;
+
     .line 897
+    .line 898
+    .line 899
     move-result-object v2
 
-    .line 898
-    invoke-virtual {v8, v2}, Landroid/app/Notification$Builder;->addAction(Landroid/app/Notification$Action;)Landroid/app/Notification$Builder;
-
-    .line 899
     .line 900
-    .line 901
-    :cond_19
-    move-object/from16 v35, v3
+    invoke-virtual {v10, v2}, Landroid/app/Notification$Builder;->addAction(Landroid/app/Notification$Action;)Landroid/app/Notification$Builder;
 
+    .line 901
     .line 902
     .line 903
-    move-object/from16 v36, v4
+    :cond_19
+    move-object/from16 v35, v3
 
     .line 904
     .line 905
@@ -2139,7 +2139,7 @@
     .line 908
     .line 909
     :cond_1a
-    const/4 v10, 0x0
+    const/4 v11, 0x0
 
     .line 910
     goto/16 :goto_18
@@ -2147,7 +2147,7 @@
     .line 911
     .line 912
     :cond_1b
-    move-object/from16 v10, v28
+    move-object/from16 v8, v27
 
     .line 913
     .line 914
@@ -2155,117 +2155,117 @@
 
     .line 915
     .line 916
-    invoke-virtual {v0}, Lw07;->J3()Z
+    invoke-virtual {v0}, Lh27;->V3()Z
 
     .line 917
     .line 918
     .line 919
-    move-result v12
+    move-result v9
 
     .line 920
-    if-eqz v12, :cond_1c
+    if-eqz v9, :cond_1c
 
     .line 921
     .line 922
-    const-wide/32 v12, 0x240336
+    const-wide/32 v16, 0x240336
 
     .line 923
     .line 924
     .line 925
-    goto :goto_b
+    :goto_b
+    move-wide/from16 v13, v16
 
     .line 926
-    :cond_1c
-    const-wide/32 v12, 0x240306
-
     .line 927
-    .line 928
-    .line 929
-    :goto_b
-    invoke-virtual {v0}, Lw07;->J3()Z
+    goto :goto_c
 
+    .line 928
+    :cond_1c
+    const-wide/32 v16, 0x240306
+
+    .line 929
     .line 930
     .line 931
+    goto :goto_b
+
     .line 932
-    move-result v16
+    :goto_c
+    invoke-virtual {v0}, Lh27;->V3()Z
 
     .line 933
-    const-string v17, "You must specify a name to build a CustomAction"
-
     .line 934
     .line 935
-    const v15, 0x7f0fd8e3
+    move-result v16
 
     .line 936
+    const-string v17, "You must specify a name to build a CustomAction"
+
     .line 937
     .line 938
-    const v31, 0x7f08074c
+    const v9, 0x7f0fd86e
 
     .line 939
     .line 940
     .line 941
-    const v32, 0x7f08074b
+    const v31, 0x7f080753
 
     .line 942
     .line 943
     .line 944
-    if-eqz v16, :cond_1f
+    const v32, 0x7f080752
 
     .line 945
     .line 946
-    sget-boolean v16, Lgba;->I0:Z
-
     .line 947
+    if-eqz v16, :cond_1f
+
     .line 948
+    .line 949
+    sget-boolean v16, Lgca;->J0:Z
+
+    .line 950
+    .line 951
     if-eqz v16, :cond_1d
 
-    .line 949
-    .line 950
-    move/from16 v14, v32
-
-    .line 951
     .line 952
-    :goto_c
-    move/from16 v33, v6
-
     .line 953
+    move/from16 v11, v32
+
     .line 954
+    .line 955
     goto :goto_d
 
-    .line 955
-    :cond_1d
-    move/from16 v14, v31
-
     .line 956
-    .line 957
-    goto :goto_c
+    :cond_1d
+    move/from16 v11, v31
 
+    .line 957
     .line 958
     :goto_d
-    iget-object v6, v1, Lorg/telegram/messenger/MusicPlayerService;->c:Landroid/support/v4/media/session/f;
+    iget-object v15, v1, Lorg/telegram/messenger/MusicPlayerService;->c:Landroid/support/v4/media/session/f;
 
     .line 959
     .line 960
-    move-object/from16 v35, v3
+    move-object/from16 v34, v5
 
     .line 961
     .line 962
-    move-object/from16 v34, v5
+    move/from16 v33, v6
 
     .line 963
     .line 964
-    const/4 v5, 0x0
+    const/4 v6, 0x0
 
     .line 965
-    invoke-static {v15, v5}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v9, v6}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 966
     .line 967
     .line 968
-    move-result-object v3
+    move-result-object v5
 
     .line 969
-    invoke-static {v3}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+    invoke-static {v5}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     .line 970
     .line 971
@@ -2277,24 +2277,24 @@
 
     .line 974
     .line 975
-    new-instance v15, Landroid/support/v4/media/session/PlaybackStateCompat$CustomAction;
+    new-instance v9, Landroid/support/v4/media/session/PlaybackStateCompat$CustomAction;
 
     .line 976
     .line 977
-    move-object/from16 v36, v4
+    move-object/from16 v35, v3
 
     .line 978
     .line 979
-    move-object/from16 v4, v27
+    move-object/from16 v3, p2
 
     .line 980
     .line 981
-    invoke-direct {v15, v4, v3, v14, v5}, Landroid/support/v4/media/session/PlaybackStateCompat$CustomAction;-><init>(Ljava/lang/String;Ljava/lang/CharSequence;ILandroid/os/Bundle;)V
+    invoke-direct {v9, v3, v5, v11, v6}, Landroid/support/v4/media/session/PlaybackStateCompat$CustomAction;-><init>(Ljava/lang/String;Ljava/lang/CharSequence;ILandroid/os/Bundle;)V
 
     .line 982
     .line 983
     .line 984
-    invoke-virtual {v6, v15}, Landroid/support/v4/media/session/f;->a(Landroid/support/v4/media/session/PlaybackStateCompat$CustomAction;)V
+    invoke-virtual {v15, v9}, Landroid/support/v4/media/session/f;->a(Landroid/support/v4/media/session/PlaybackStateCompat$CustomAction;)V
 
     .line 985
     .line 986
@@ -2303,7 +2303,7 @@
 
     .line 988
     :cond_1e
-    invoke-static/range {v17 .. v17}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static/range {v17 .. v17}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 989
     .line 990
@@ -2316,1207 +2316,1211 @@
 
     .line 993
     .line 994
-    move-object/from16 v36, v4
+    move-object/from16 v34, v5
 
     .line 995
     .line 996
-    move-object/from16 v34, v5
+    move/from16 v33, v6
 
     .line 997
     .line 998
-    move/from16 v33, v6
-
-    .line 999
-    .line 1000
     :goto_e
     iget-object v3, v1, Lorg/telegram/messenger/MusicPlayerService;->c:Landroid/support/v4/media/session/f;
 
-    .line 1001
-    .line 1002
+    .line 999
+    .line 1000
     if-nez v19, :cond_20
 
-    .line 1003
-    .line 1004
-    const/4 v4, 0x3
+    .line 1001
+    .line 1002
+    const/4 v5, 0x3
 
-    .line 1005
+    .line 1003
     goto :goto_f
 
-    .line 1006
+    .line 1004
     :cond_20
-    const/4 v4, 0x2
+    const/4 v5, 0x2
 
-    .line 1007
+    .line 1005
     :goto_f
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
+    .line 1006
+    .line 1007
     .line 1008
-    .line 1009
-    .line 1010
-    move-result-object v5
+    move-result-object v6
 
+    .line 1009
+    iget-object v6, v6, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 1010
     .line 1011
-    iget-object v5, v5, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget v6, v6, Lh27;->i0:I
 
     .line 1012
     .line 1013
-    iget v5, v5, Lw07;->i0:I
+    move-object/from16 p2, v7
 
     .line 1014
     .line 1015
-    int-to-long v5, v5
+    int-to-long v6, v6
 
     .line 1016
-    mul-long v5, v5, v29
+    mul-long v6, v6, v29
 
     .line 1017
     .line 1018
-    invoke-static {v0, v9}, Lorg/telegram/messenger/MusicPlayerService;->d(Lw07;Z)F
+    move/from16 v9, v28
 
     .line 1019
     .line 1020
+    invoke-static {v0, v9}, Lorg/telegram/messenger/MusicPlayerService;->d(Lh27;Z)F
+
     .line 1021
+    .line 1022
+    .line 1023
     move-result v9
 
-    .line 1022
-    invoke-virtual {v3, v4, v5, v6, v9}, Landroid/support/v4/media/session/f;->c(IJF)V
-
-    .line 1023
     .line 1024
-    .line 1025
-    iput-wide v12, v3, Landroid/support/v4/media/session/f;->e:J
+    invoke-virtual {v3, v9, v5, v6, v7}, Landroid/support/v4/media/session/f;->c(FIJ)V
 
+    .line 1025
     .line 1026
     .line 1027
-    invoke-virtual {v0}, Lw07;->J3()Z
+    iput-wide v13, v3, Landroid/support/v4/media/session/f;->e:J
 
     .line 1028
     .line 1029
+    invoke-virtual {v0}, Lh27;->V3()Z
+
     .line 1030
+    .line 1031
+    .line 1032
     move-result v3
 
-    .line 1031
-    const v4, 0x7f0fdc9a
-
-    .line 1032
     .line 1033
-    .line 1034
-    const v6, 0x7f08074a
+    const v5, 0x7f0fdc2b
 
+    .line 1034
     .line 1035
     .line 1036
-    .line 1037
-    const v9, 0x7f080746
+    const v7, 0x7f080751
 
+    .line 1037
     .line 1038
     .line 1039
-    .line 1040
-    if-eqz v3, :cond_24
+    const v9, 0x7f08074d
 
+    .line 1040
     .line 1041
     .line 1042
-    sget v3, Lgba;->N0:I
+    if-eqz v3, :cond_24
 
     .line 1043
     .line 1044
-    const/4 v12, 0x1
+    sget v3, Lgca;->O0:I
 
     .line 1045
-    if-eq v3, v12, :cond_22
-
     .line 1046
+    const/4 v11, 0x1
+
     .line 1047
-    const/4 v12, 0x2
+    if-eq v3, v11, :cond_22
 
     .line 1048
-    if-eq v3, v12, :cond_21
-
     .line 1049
+    const/4 v11, 0x2
+
     .line 1050
-    move v3, v9
+    if-eq v3, v11, :cond_21
 
     .line 1051
-    goto :goto_10
-
     .line 1052
-    :cond_21
-    move v3, v6
+    move v3, v9
 
     .line 1053
     goto :goto_10
 
     .line 1054
-    :cond_22
-    const v3, 0x7f080749
+    :cond_21
+    move v3, v7
 
     .line 1055
-    .line 1056
-    .line 1057
-    :goto_10
-    iget-object v12, v1, Lorg/telegram/messenger/MusicPlayerService;->c:Landroid/support/v4/media/session/f;
+    goto :goto_10
 
+    .line 1056
+    :cond_22
+    const v3, 0x7f080750
+
+    .line 1057
     .line 1058
     .line 1059
-    const/4 v13, 0x0
+    :goto_10
+    iget-object v11, v1, Lorg/telegram/messenger/MusicPlayerService;->c:Landroid/support/v4/media/session/f;
 
     .line 1060
-    invoke-static {v4, v13}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
-
     .line 1061
+    const/4 v13, 0x0
+
     .line 1062
+    invoke-static {v5, v13}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
+
     .line 1063
+    .line 1064
+    .line 1065
     move-result-object v14
 
-    .line 1064
+    .line 1066
     invoke-static {v14}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
-    .line 1065
-    .line 1066
     .line 1067
+    .line 1068
+    .line 1069
     move-result v15
 
-    .line 1068
-    if-nez v15, :cond_23
-
-    .line 1069
     .line 1070
-    new-instance v15, Landroid/support/v4/media/session/PlaybackStateCompat$CustomAction;
+    if-nez v15, :cond_23
 
     .line 1071
     .line 1072
-    move-object/from16 v5, v24
+    new-instance v15, Landroid/support/v4/media/session/PlaybackStateCompat$CustomAction;
 
     .line 1073
     .line 1074
-    invoke-direct {v15, v5, v14, v3, v13}, Landroid/support/v4/media/session/PlaybackStateCompat$CustomAction;-><init>(Ljava/lang/String;Ljava/lang/CharSequence;ILandroid/os/Bundle;)V
+    move-object/from16 v6, v24
 
     .line 1075
     .line 1076
-    .line 1077
-    invoke-virtual {v12, v15}, Landroid/support/v4/media/session/f;->a(Landroid/support/v4/media/session/PlaybackStateCompat$CustomAction;)V
+    invoke-direct {v15, v6, v14, v3, v13}, Landroid/support/v4/media/session/PlaybackStateCompat$CustomAction;-><init>(Ljava/lang/String;Ljava/lang/CharSequence;ILandroid/os/Bundle;)V
 
+    .line 1077
     .line 1078
     .line 1079
+    invoke-virtual {v11, v15}, Landroid/support/v4/media/session/f;->a(Landroid/support/v4/media/session/PlaybackStateCompat$CustomAction;)V
+
     .line 1080
+    .line 1081
+    .line 1082
     goto :goto_11
 
-    .line 1081
-    :cond_23
-    invoke-static/range {v17 .. v17}, Lix5;->k(Ljava/lang/String;)V
-
-    .line 1082
     .line 1083
+    :cond_23
+    invoke-static/range {v17 .. v17}, Lkp5;->j(Ljava/lang/String;)V
+
     .line 1084
+    .line 1085
+    .line 1086
     return-void
 
-    .line 1085
+    .line 1087
     :cond_24
     const/4 v13, 0x0
 
-    .line 1086
+    .line 1088
     :goto_11
     if-nez v19, :cond_25
 
-    .line 1087
-    .line 1088
-    const v3, 0x7f0fffae
-
     .line 1089
     .line 1090
-    .line 1091
-    :goto_12
-    invoke-static {v3, v13}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    const v3, 0x7f0fffae
 
+    .line 1091
     .line 1092
     .line 1093
+    :goto_12
+    invoke-static {v3, v13}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
+
     .line 1094
+    .line 1095
+    .line 1096
     move-result-object v3
 
-    .line 1095
+    .line 1097
     goto :goto_13
 
-    .line 1096
+    .line 1098
     :cond_25
     const v3, 0x7f0fffad
 
-    .line 1097
-    .line 1098
     .line 1099
+    .line 1100
+    .line 1101
     goto :goto_12
 
-    .line 1100
-    :goto_13
-    invoke-virtual {v0}, Lw07;->J3()Z
-
-    .line 1101
     .line 1102
+    :goto_13
+    invoke-virtual {v0}, Lh27;->V3()Z
+
     .line 1103
-    move-result v5
-
     .line 1104
-    if-eqz v5, :cond_27
-
     .line 1105
+    move-result v6
+
     .line 1106
-    sget-boolean v5, Lgba;->I0:Z
+    if-eqz v6, :cond_27
 
     .line 1107
     .line 1108
-    if-eqz v5, :cond_26
+    sget-boolean v6, Lgca;->J0:Z
 
     .line 1109
     .line 1110
-    move/from16 v5, v32
+    if-eqz v6, :cond_26
 
     .line 1111
     .line 1112
-    goto :goto_14
+    move/from16 v6, v32
 
     .line 1113
-    :cond_26
-    move/from16 v5, v31
-
     .line 1114
+    goto :goto_14
+
     .line 1115
-    :goto_14
-    new-instance v12, Landroid/app/Notification$Action$Builder;
+    :cond_26
+    move/from16 v6, v31
 
     .line 1116
     .line 1117
-    const v14, 0x7f0fd8e3
+    :goto_14
+    new-instance v11, Landroid/app/Notification$Action$Builder;
 
     .line 1118
     .line 1119
-    .line 1120
-    invoke-static {v14, v13}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    const v14, 0x7f0fd86e
 
+    .line 1120
     .line 1121
     .line 1122
+    invoke-static {v14, v13}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
+
     .line 1123
+    .line 1124
+    .line 1125
     move-result-object v14
 
-    .line 1124
-    move-object/from16 v13, v26
-
-    .line 1125
     .line 1126
-    invoke-direct {v12, v5, v14, v13}, Landroid/app/Notification$Action$Builder;-><init>(ILjava/lang/CharSequence;Landroid/app/PendingIntent;)V
+    move-object/from16 v13, v26
 
     .line 1127
     .line 1128
-    .line 1129
-    invoke-virtual {v12}, Landroid/app/Notification$Action$Builder;->build()Landroid/app/Notification$Action;
+    invoke-direct {v11, v6, v14, v13}, Landroid/app/Notification$Action$Builder;-><init>(ILjava/lang/CharSequence;Landroid/app/PendingIntent;)V
 
+    .line 1129
     .line 1130
     .line 1131
+    invoke-virtual {v11}, Landroid/app/Notification$Action$Builder;->build()Landroid/app/Notification$Action;
+
     .line 1132
-    move-result-object v5
-
     .line 1133
-    invoke-virtual {v8, v5}, Landroid/app/Notification$Builder;->addAction(Landroid/app/Notification$Action;)Landroid/app/Notification$Builder;
-
     .line 1134
-    .line 1135
-    .line 1136
-    new-instance v5, Landroid/app/Notification$Action$Builder;
+    move-result-object v6
 
+    .line 1135
+    invoke-virtual {v10, v6}, Landroid/app/Notification$Builder;->addAction(Landroid/app/Notification$Action;)Landroid/app/Notification$Builder;
+
+    .line 1136
     .line 1137
     .line 1138
-    const v12, 0x7f080218
+    new-instance v6, Landroid/app/Notification$Action$Builder;
 
     .line 1139
     .line 1140
-    .line 1141
-    invoke-direct {v5, v12, v11, v2}, Landroid/app/Notification$Action$Builder;-><init>(ILjava/lang/CharSequence;Landroid/app/PendingIntent;)V
+    const v11, 0x7f08021b
 
+    .line 1141
     .line 1142
     .line 1143
-    .line 1144
-    invoke-virtual {v5}, Landroid/app/Notification$Action$Builder;->build()Landroid/app/Notification$Action;
+    invoke-direct {v6, v11, v12, v2}, Landroid/app/Notification$Action$Builder;-><init>(ILjava/lang/CharSequence;Landroid/app/PendingIntent;)V
 
+    .line 1144
     .line 1145
     .line 1146
+    invoke-virtual {v6}, Landroid/app/Notification$Action$Builder;->build()Landroid/app/Notification$Action;
+
     .line 1147
+    .line 1148
+    .line 1149
     move-result-object v2
 
-    .line 1148
-    invoke-virtual {v8, v2}, Landroid/app/Notification$Builder;->addAction(Landroid/app/Notification$Action;)Landroid/app/Notification$Builder;
-
-    .line 1149
     .line 1150
+    invoke-virtual {v10, v2}, Landroid/app/Notification$Builder;->addAction(Landroid/app/Notification$Action;)Landroid/app/Notification$Builder;
+
     .line 1151
+    .line 1152
+    .line 1153
     :cond_27
     new-instance v2, Landroid/app/Notification$Action$Builder;
 
-    .line 1152
-    .line 1153
-    if-nez v19, :cond_28
-
     .line 1154
     .line 1155
-    const v5, 0x7f080216
+    if-nez v19, :cond_28
 
     .line 1156
     .line 1157
+    const v6, 0x7f080219
+
     .line 1158
+    .line 1159
+    .line 1160
     :goto_15
     move-object/from16 v11, v23
 
-    .line 1159
-    .line 1160
+    .line 1161
+    .line 1162
     goto :goto_16
 
-    .line 1161
-    :cond_28
-    const v5, 0x7f080217
-
-    .line 1162
     .line 1163
+    :cond_28
+    const v6, 0x7f08021a
+
     .line 1164
+    .line 1165
+    .line 1166
     goto :goto_15
 
-    .line 1165
-    :goto_16
-    invoke-direct {v2, v5, v3, v11}, Landroid/app/Notification$Action$Builder;-><init>(ILjava/lang/CharSequence;Landroid/app/PendingIntent;)V
-
-    .line 1166
     .line 1167
-    .line 1168
-    invoke-virtual {v2}, Landroid/app/Notification$Action$Builder;->build()Landroid/app/Notification$Action;
+    :goto_16
+    invoke-direct {v2, v6, v3, v11}, Landroid/app/Notification$Action$Builder;-><init>(ILjava/lang/CharSequence;Landroid/app/PendingIntent;)V
 
+    .line 1168
     .line 1169
     .line 1170
+    invoke-virtual {v2}, Landroid/app/Notification$Action$Builder;->build()Landroid/app/Notification$Action;
+
     .line 1171
+    .line 1172
+    .line 1173
     move-result-object v2
 
-    .line 1172
-    invoke-virtual {v8, v2}, Landroid/app/Notification$Builder;->addAction(Landroid/app/Notification$Action;)Landroid/app/Notification$Builder;
-
-    .line 1173
     .line 1174
-    .line 1175
-    invoke-virtual {v0}, Lw07;->J3()Z
+    invoke-virtual {v10, v2}, Landroid/app/Notification$Builder;->addAction(Landroid/app/Notification$Action;)Landroid/app/Notification$Builder;
 
+    .line 1175
     .line 1176
     .line 1177
+    invoke-virtual {v0}, Lh27;->V3()Z
+
     .line 1178
+    .line 1179
+    .line 1180
     move-result v2
 
-    .line 1179
-    if-eqz v2, :cond_1a
-
-    .line 1180
     .line 1181
-    new-instance v2, Landroid/app/Notification$Action$Builder;
+    if-eqz v2, :cond_1a
 
     .line 1182
     .line 1183
-    const v3, 0x7f080215
+    new-instance v2, Landroid/app/Notification$Action$Builder;
 
     .line 1184
     .line 1185
-    .line 1186
-    invoke-direct {v2, v3, v7, v10}, Landroid/app/Notification$Action$Builder;-><init>(ILjava/lang/CharSequence;Landroid/app/PendingIntent;)V
+    move-object/from16 v3, p2
 
+    .line 1186
     .line 1187
+    const v6, 0x7f080218
+
     .line 1188
     .line 1189
-    invoke-virtual {v2}, Landroid/app/Notification$Action$Builder;->build()Landroid/app/Notification$Action;
-
     .line 1190
+    invoke-direct {v2, v6, v3, v8}, Landroid/app/Notification$Action$Builder;-><init>(ILjava/lang/CharSequence;Landroid/app/PendingIntent;)V
+
     .line 1191
     .line 1192
-    move-result-object v2
-
     .line 1193
-    invoke-virtual {v8, v2}, Landroid/app/Notification$Builder;->addAction(Landroid/app/Notification$Action;)Landroid/app/Notification$Builder;
+    invoke-virtual {v2}, Landroid/app/Notification$Action$Builder;->build()Landroid/app/Notification$Action;
 
     .line 1194
     .line 1195
     .line 1196
-    sget v2, Lgba;->N0:I
+    move-result-object v2
 
     .line 1197
+    invoke-virtual {v10, v2}, Landroid/app/Notification$Builder;->addAction(Landroid/app/Notification$Action;)Landroid/app/Notification$Builder;
+
     .line 1198
-    const/4 v10, 0x1
-
     .line 1199
-    if-eq v2, v10, :cond_2a
-
     .line 1200
-    .line 1201
-    const/4 v12, 0x2
+    sget v2, Lgca;->O0:I
 
+    .line 1201
     .line 1202
-    if-eq v2, v12, :cond_29
+    const/4 v11, 0x1
 
     .line 1203
-    .line 1204
-    move v5, v9
+    if-eq v2, v11, :cond_2a
 
+    .line 1204
     .line 1205
-    goto :goto_17
+    const/4 v11, 0x2
 
     .line 1206
-    :cond_29
-    move v5, v6
+    if-eq v2, v11, :cond_29
 
     .line 1207
-    goto :goto_17
-
     .line 1208
-    :cond_2a
-    const v5, 0x7f080749
+    move v6, v9
 
     .line 1209
+    goto :goto_17
+
     .line 1210
+    :cond_29
+    move v6, v7
+
     .line 1211
+    goto :goto_17
+
+    .line 1212
+    :cond_2a
+    const v6, 0x7f080750
+
+    .line 1213
+    .line 1214
+    .line 1215
     :goto_17
     new-instance v2, Landroid/app/Notification$Action$Builder;
 
-    .line 1212
-    .line 1213
-    const/4 v10, 0x0
-
-    .line 1214
-    invoke-static {v4, v10}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
-
-    .line 1215
     .line 1216
     .line 1217
-    move-result-object v3
+    const/4 v11, 0x0
 
     .line 1218
-    move-object/from16 v4, v25
+    invoke-static {v5, v11}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 1219
     .line 1220
-    invoke-direct {v2, v5, v3, v4}, Landroid/app/Notification$Action$Builder;-><init>(ILjava/lang/CharSequence;Landroid/app/PendingIntent;)V
-
     .line 1221
-    .line 1222
-    .line 1223
-    invoke-virtual {v2}, Landroid/app/Notification$Action$Builder;->build()Landroid/app/Notification$Action;
+    move-result-object v3
 
+    .line 1222
+    move-object/from16 v5, v25
+
+    .line 1223
     .line 1224
+    invoke-direct {v2, v6, v3, v5}, Landroid/app/Notification$Action$Builder;-><init>(ILjava/lang/CharSequence;Landroid/app/PendingIntent;)V
+
     .line 1225
     .line 1226
-    move-result-object v2
-
     .line 1227
-    invoke-virtual {v8, v2}, Landroid/app/Notification$Builder;->addAction(Landroid/app/Notification$Action;)Landroid/app/Notification$Builder;
+    invoke-virtual {v2}, Landroid/app/Notification$Action$Builder;->build()Landroid/app/Notification$Action;
 
     .line 1228
     .line 1229
     .line 1230
-    :goto_18
-    sget-object v2, Lorg/telegram/messenger/MusicPlayerService;->w:Lot6;
+    move-result-object v2
 
     .line 1231
-    .line 1232
-    iget-object v3, v1, Lorg/telegram/messenger/MusicPlayerService;->c:Landroid/support/v4/media/session/f;
+    invoke-virtual {v10, v2}, Landroid/app/Notification$Builder;->addAction(Landroid/app/Notification$Action;)Landroid/app/Notification$Builder;
 
+    .line 1232
     .line 1233
     .line 1234
-    invoke-virtual {v3}, Landroid/support/v4/media/session/f;->b()Landroid/support/v4/media/session/PlaybackStateCompat;
+    :goto_18
+    sget-object v2, Lorg/telegram/messenger/MusicPlayerService;->w:Liv6;
 
     .line 1235
     .line 1236
-    .line 1237
-    move-result-object v3
+    iget-object v3, v1, Lorg/telegram/messenger/MusicPlayerService;->c:Landroid/support/v4/media/session/f;
 
+    .line 1237
     .line 1238
-    invoke-virtual {v2, v3}, Lot6;->t0(Landroid/support/v4/media/session/PlaybackStateCompat;)V
+    invoke-virtual {v3}, Landroid/support/v4/media/session/f;->b()Landroid/support/v4/media/session/PlaybackStateCompat;
 
     .line 1239
     .line 1240
     .line 1241
-    invoke-static {}, Lorg/telegram/messenger/MusicPlayerService;->g()V
+    move-result-object v3
 
     .line 1242
+    invoke-virtual {v2, v3}, Liv6;->m0(Landroid/support/v4/media/session/PlaybackStateCompat;)V
+
     .line 1243
     .line 1244
-    sget-object v2, Lorg/telegram/messenger/MusicPlayerService;->w:Lot6;
-
     .line 1245
-    .line 1246
-    if-eqz v2, :cond_2b
+    invoke-static {}, Lorg/telegram/messenger/MusicPlayerService;->g()V
 
+    .line 1246
     .line 1247
     .line 1248
-    sget-boolean v3, Lgba;->I0:Z
+    sget-object v2, Lorg/telegram/messenger/MusicPlayerService;->w:Liv6;
 
     .line 1249
     .line 1250
-    invoke-virtual {v2, v3}, Lot6;->w0(I)V
+    if-eqz v2, :cond_2b
 
     .line 1251
     .line 1252
+    sget-boolean v3, Lgca;->J0:Z
+
     .line 1253
-    :cond_2b
-    new-instance v2, Llp6;
-
     .line 1254
-    .line 1255
-    invoke-direct {v2}, Llp6;-><init>()V
+    invoke-virtual {v2, v3}, Liv6;->p0(I)V
 
+    .line 1255
     .line 1256
     .line 1257
+    :cond_2b
+    new-instance v2, Lhr6;
+
     .line 1258
-    const-string v3, "android.media.metadata.ALBUM_ARTIST"
-
     .line 1259
-    .line 1260
-    move-object/from16 v4, v36
+    invoke-direct {v2}, Lhr6;-><init>()V
 
+    .line 1260
     .line 1261
     .line 1262
-    invoke-virtual {v2, v3, v4}, Llp6;->j(Ljava/lang/String;Ljava/lang/String;)V
+    const-string v3, "android.media.metadata.ALBUM_ARTIST"
 
     .line 1263
     .line 1264
-    .line 1265
-    const-string v3, "android.media.metadata.ARTIST"
+    invoke-virtual {v2, v3, v4}, Lhr6;->j(Ljava/lang/String;Ljava/lang/String;)V
 
+    .line 1265
     .line 1266
     .line 1267
-    invoke-virtual {v2, v3, v4}, Llp6;->j(Ljava/lang/String;Ljava/lang/String;)V
+    const-string v3, "android.media.metadata.ARTIST"
 
     .line 1268
     .line 1269
-    .line 1270
-    move-wide/from16 v5, v21
+    invoke-virtual {v2, v3, v4}, Lhr6;->j(Ljava/lang/String;Ljava/lang/String;)V
 
+    .line 1270
     .line 1271
     .line 1272
-    invoke-virtual {v2, v5, v6}, Llp6;->i(J)V
+    move-wide/from16 v5, v21
 
     .line 1273
     .line 1274
-    .line 1275
-    const-string v3, "android.media.metadata.TITLE"
+    invoke-virtual {v2, v5, v6}, Lhr6;->i(J)V
 
+    .line 1275
     .line 1276
     .line 1277
-    move-object/from16 v5, v35
+    const-string v3, "android.media.metadata.TITLE"
 
     .line 1278
     .line 1279
-    invoke-virtual {v2, v3, v5}, Llp6;->j(Ljava/lang/String;Ljava/lang/String;)V
+    move-object/from16 v5, v35
 
     .line 1280
     .line 1281
-    .line 1282
-    if-eqz v34, :cond_2c
+    invoke-virtual {v2, v3, v5}, Lhr6;->j(Ljava/lang/String;Ljava/lang/String;)V
 
+    .line 1282
     .line 1283
     .line 1284
-    invoke-virtual {v0}, Lw07;->J3()Z
+    if-eqz v34, :cond_2c
 
     .line 1285
     .line 1286
+    invoke-virtual {v0}, Lh27;->V3()Z
+
     .line 1287
+    .line 1288
+    .line 1289
     move-result v0
 
-    .line 1288
-    if-eqz v0, :cond_2c
-
-    .line 1289
     .line 1290
-    move-object/from16 v0, v34
+    if-eqz v0, :cond_2c
 
     .line 1291
     .line 1292
-    iget-object v10, v0, Lf10;->f:Ljava/lang/String;
+    move-object/from16 v0, v34
 
     .line 1293
     .line 1294
-    goto :goto_19
+    iget-object v3, v0, Le20;->f:Ljava/lang/String;
 
     .line 1295
+    .line 1296
+    goto :goto_19
+
+    .line 1297
     :cond_2c
     move-object/from16 v0, v34
 
-    .line 1296
-    .line 1297
-    :goto_19
-    const-string v3, "android.media.metadata.ALBUM"
-
     .line 1298
     .line 1299
-    invoke-virtual {v2, v3, v10}, Llp6;->j(Ljava/lang/String;Ljava/lang/String;)V
+    move-object v3, v11
 
     .line 1300
+    :goto_19
+    const-string v6, "android.media.metadata.ALBUM"
+
     .line 1301
     .line 1302
-    if-eqz v20, :cond_2d
+    invoke-virtual {v2, v6, v3}, Lhr6;->j(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 1303
     .line 1304
-    invoke-virtual/range {v20 .. v20}, Landroid/graphics/Bitmap;->isRecycled()Z
-
     .line 1305
+    if-eqz v20, :cond_2d
+
     .line 1306
     .line 1307
-    move-result v3
+    invoke-virtual/range {v20 .. v20}, Landroid/graphics/Bitmap;->isRecycled()Z
 
     .line 1308
-    if-nez v3, :cond_2d
-
     .line 1309
     .line 1310
-    const-string v3, "android.media.metadata.ALBUM_ART"
+    move-result v3
 
     .line 1311
+    if-nez v3, :cond_2d
+
     .line 1312
-    move-object/from16 v10, v20
-
     .line 1313
-    .line 1314
-    invoke-virtual {v2, v3, v10}, Llp6;->h(Ljava/lang/String;Landroid/graphics/Bitmap;)V
+    const-string v3, "android.media.metadata.ALBUM_ART"
 
+    .line 1314
     .line 1315
+    move-object/from16 v8, v20
+
     .line 1316
     .line 1317
-    goto :goto_1a
+    invoke-virtual {v2, v3, v8}, Lhr6;->h(Ljava/lang/String;Landroid/graphics/Bitmap;)V
 
     .line 1318
-    :cond_2d
-    move-object/from16 v10, v20
-
     .line 1319
     .line 1320
-    :goto_1a
-    sget-object v3, Lorg/telegram/messenger/MusicPlayerService;->w:Lot6;
+    goto :goto_1a
 
     .line 1321
+    :cond_2d
+    move-object/from16 v8, v20
+
     .line 1322
+    .line 1323
+    :goto_1a
+    sget-object v3, Lorg/telegram/messenger/MusicPlayerService;->w:Liv6;
+
+    .line 1324
+    .line 1325
     new-instance v6, Landroid/support/v4/media/MediaMetadataCompat;
 
-    .line 1323
-    .line 1324
-    iget-object v2, v2, Llp6;->a:Landroid/os/Bundle;
-
-    .line 1325
     .line 1326
-    invoke-direct {v6, v2}, Landroid/support/v4/media/MediaMetadataCompat;-><init>(Landroid/os/Bundle;)V
-
     .line 1327
+    iget-object v2, v2, Lhr6;->a:Landroid/os/Bundle;
+
     .line 1328
     .line 1329
-    invoke-virtual {v3, v6}, Lot6;->s0(Landroid/support/v4/media/MediaMetadataCompat;)V
+    invoke-direct {v6, v2}, Landroid/support/v4/media/MediaMetadataCompat;-><init>(Landroid/os/Bundle;)V
 
     .line 1330
     .line 1331
     .line 1332
-    const/4 v12, 0x1
+    invoke-virtual {v3, v6}, Liv6;->k0(Landroid/support/v4/media/MediaMetadataCompat;)V
 
     .line 1333
-    invoke-virtual {v8, v12}, Landroid/app/Notification$Builder;->setVisibility(I)Landroid/app/Notification$Builder;
-
     .line 1334
     .line 1335
+    const/4 v11, 0x1
+
     .line 1336
-    invoke-virtual {v8}, Landroid/app/Notification$Builder;->build()Landroid/app/Notification;
+    invoke-virtual {v10, v11}, Landroid/app/Notification$Builder;->setVisibility(I)Landroid/app/Notification$Builder;
 
     .line 1337
     .line 1338
     .line 1339
-    move-result-object v2
+    invoke-virtual {v10}, Landroid/app/Notification$Builder;->build()Landroid/app/Notification;
 
     .line 1340
-    const/16 v3, 0x1f
-
     .line 1341
     .line 1342
-    const-string v6, "notification"
+    move-result-object v2
 
     .line 1343
-    .line 1344
-    const/4 v7, 0x5
+    const/16 v3, 0x1f
 
+    .line 1344
     .line 1345
-    move/from16 v8, v33
+    const-string v6, "notification"
 
     .line 1346
     .line 1347
-    if-lt v8, v3, :cond_2f
+    const/4 v7, 0x5
 
     .line 1348
+    move/from16 v9, v33
+
     .line 1349
+    .line 1350
+    if-lt v9, v3, :cond_2f
+
+    .line 1351
+    .line 1352
     iget-boolean v3, v1, Lorg/telegram/messenger/MusicPlayerService;->h:Z
 
-    .line 1350
-    .line 1351
+    .line 1353
+    .line 1354
     if-nez v3, :cond_2e
 
-    .line 1352
-    .line 1353
-    iput-boolean v12, v1, Lorg/telegram/messenger/MusicPlayerService;->h:Z
-
-    .line 1354
     .line 1355
-    invoke-virtual {v1, v7, v2}, Landroid/app/Service;->startForeground(ILandroid/app/Notification;)V
-
     .line 1356
+    iput-boolean v11, v1, Lorg/telegram/messenger/MusicPlayerService;->h:Z
+
     .line 1357
     .line 1358
-    goto :goto_1b
+    invoke-virtual {v1, v7, v2}, Landroid/app/Service;->startForeground(ILandroid/app/Notification;)V
 
     .line 1359
+    .line 1360
+    .line 1361
+    goto :goto_1b
+
+    .line 1362
     :cond_2e
     invoke-virtual {v1, v6}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
 
-    .line 1360
-    .line 1361
-    .line 1362
-    move-result-object v3
-
     .line 1363
-    check-cast v3, Landroid/app/NotificationManager;
-
     .line 1364
     .line 1365
-    invoke-virtual {v3, v7, v2}, Landroid/app/NotificationManager;->notify(ILandroid/app/Notification;)V
+    move-result-object v3
 
     .line 1366
+    check-cast v3, Landroid/app/NotificationManager;
+
     .line 1367
     .line 1368
-    goto :goto_1b
+    invoke-virtual {v3, v7, v2}, Landroid/app/NotificationManager;->notify(ILandroid/app/Notification;)V
 
     .line 1369
+    .line 1370
+    .line 1371
+    goto :goto_1b
+
+    .line 1372
     :cond_2f
     if-nez v19, :cond_30
 
-    .line 1370
-    .line 1371
-    invoke-virtual {v1, v7, v2}, Landroid/app/Service;->startForeground(ILandroid/app/Notification;)V
-
-    .line 1372
     .line 1373
     .line 1374
-    goto :goto_1b
+    invoke-virtual {v1, v7, v2}, Landroid/app/Service;->startForeground(ILandroid/app/Notification;)V
 
     .line 1375
+    .line 1376
+    .line 1377
+    goto :goto_1b
+
+    .line 1378
     :cond_30
     const/4 v14, 0x0
 
-    .line 1376
-    invoke-virtual {v1, v14}, Landroid/app/Service;->stopForeground(Z)V
-
-    .line 1377
-    .line 1378
     .line 1379
-    invoke-virtual {v1, v6}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+    invoke-virtual {v1, v14}, Landroid/app/Service;->stopForeground(Z)V
 
     .line 1380
     .line 1381
     .line 1382
-    move-result-object v3
+    invoke-virtual {v1, v6}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
 
     .line 1383
-    check-cast v3, Landroid/app/NotificationManager;
-
     .line 1384
     .line 1385
-    invoke-virtual {v3, v7, v2}, Landroid/app/NotificationManager;->notify(ILandroid/app/Notification;)V
+    move-result-object v3
 
     .line 1386
+    check-cast v3, Landroid/app/NotificationManager;
+
     .line 1387
     .line 1388
-    :goto_1b
-    iget-object v2, v1, Lorg/telegram/messenger/MusicPlayerService;->a:Landroid/media/RemoteControlClient;
+    invoke-virtual {v3, v7, v2}, Landroid/app/NotificationManager;->notify(ILandroid/app/Notification;)V
 
     .line 1389
     .line 1390
-    if-eqz v2, :cond_37
-
     .line 1391
-    .line 1392
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
-
-    .line 1393
-    .line 1394
-    .line 1395
-    move-result-object v2
-
-    .line 1396
-    iget-object v2, v2, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 1397
-    .line 1398
-    invoke-virtual {v2}, Lw07;->f1()I
-
-    .line 1399
-    .line 1400
-    .line 1401
-    move-result v2
-
-    .line 1402
-    iget v3, v1, Lorg/telegram/messenger/MusicPlayerService;->e:I
-
-    .line 1403
-    .line 1404
-    const/16 v6, 0x9
-
-    .line 1405
-    .line 1406
-    if-eq v3, v2, :cond_33
-
-    .line 1407
-    .line 1408
-    iput v2, v1, Lorg/telegram/messenger/MusicPlayerService;->e:I
-
-    .line 1409
-    .line 1410
+    :goto_1b
     iget-object v2, v1, Lorg/telegram/messenger/MusicPlayerService;->a:Landroid/media/RemoteControlClient;
 
-    .line 1411
-    .line 1412
-    const/4 v12, 0x1
+    .line 1392
+    .line 1393
+    if-eqz v2, :cond_37
 
+    .line 1394
+    .line 1395
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
+
+    .line 1396
+    .line 1397
+    .line 1398
+    move-result-object v2
+
+    .line 1399
+    iget-object v2, v2, Lorg/telegram/messenger/MediaController;->y0:Lh27;
+
+    .line 1400
+    .line 1401
+    invoke-virtual {v2}, Lh27;->j1()I
+
+    .line 1402
+    .line 1403
+    .line 1404
+    move-result v2
+
+    .line 1405
+    iget v3, v1, Lorg/telegram/messenger/MusicPlayerService;->e:I
+
+    .line 1406
+    .line 1407
+    const/16 v6, 0x9
+
+    .line 1408
+    .line 1409
+    if-eq v3, v2, :cond_33
+
+    .line 1410
+    .line 1411
+    iput v2, v1, Lorg/telegram/messenger/MusicPlayerService;->e:I
+
+    .line 1412
     .line 1413
-    invoke-virtual {v2, v12}, Landroid/media/RemoteControlClient;->editMetadata(Z)Landroid/media/RemoteControlClient$MetadataEditor;
+    iget-object v2, v1, Lorg/telegram/messenger/MusicPlayerService;->a:Landroid/media/RemoteControlClient;
 
     .line 1414
     .line 1415
+    const/4 v11, 0x1
+
     .line 1416
-    move-result-object v2
+    invoke-virtual {v2, v11}, Landroid/media/RemoteControlClient;->editMetadata(Z)Landroid/media/RemoteControlClient$MetadataEditor;
 
     .line 1417
+    .line 1418
+    .line 1419
+    move-result-object v2
+
+    .line 1420
     const/4 v3, 0x2
 
-    .line 1418
+    .line 1421
     invoke-virtual {v2, v3, v4}, Landroid/media/RemoteControlClient$MetadataEditor;->putString(ILjava/lang/String;)Landroid/media/RemoteControlClient$MetadataEditor;
 
-    .line 1419
-    .line 1420
-    .line 1421
-    const/4 v4, 0x7
-
     .line 1422
-    invoke-virtual {v2, v4, v5}, Landroid/media/RemoteControlClient$MetadataEditor;->putString(ILjava/lang/String;)Landroid/media/RemoteControlClient$MetadataEditor;
-
     .line 1423
     .line 1424
+    const/4 v4, 0x7
+
     .line 1425
-    if-eqz v0, :cond_31
+    invoke-virtual {v2, v4, v5}, Landroid/media/RemoteControlClient$MetadataEditor;->putString(ILjava/lang/String;)Landroid/media/RemoteControlClient$MetadataEditor;
 
     .line 1426
     .line 1427
-    iget-object v4, v0, Lf10;->f:Ljava/lang/String;
-
     .line 1428
-    .line 1429
-    invoke-static {v4}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+    if-eqz v0, :cond_31
 
+    .line 1429
     .line 1430
+    iget-object v4, v0, Le20;->f:Ljava/lang/String;
+
     .line 1431
     .line 1432
-    move-result v4
+    invoke-static {v4}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     .line 1433
-    if-nez v4, :cond_31
-
     .line 1434
     .line 1435
-    iget-object v0, v0, Lf10;->f:Ljava/lang/String;
+    move-result v4
 
     .line 1436
-    .line 1437
-    invoke-virtual {v2, v12, v0}, Landroid/media/RemoteControlClient$MetadataEditor;->putString(ILjava/lang/String;)Landroid/media/RemoteControlClient$MetadataEditor;
+    if-nez v4, :cond_31
 
+    .line 1437
     .line 1438
+    iget-object v0, v0, Le20;->f:Ljava/lang/String;
+
     .line 1439
     .line 1440
-    :cond_31
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-virtual {v2, v11, v0}, Landroid/media/RemoteControlClient$MetadataEditor;->putString(ILjava/lang/String;)Landroid/media/RemoteControlClient$MetadataEditor;
 
     .line 1441
     .line 1442
     .line 1443
-    move-result-object v0
+    :cond_31
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 1444
-    iget-object v0, v0, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
     .line 1445
     .line 1446
-    iget v0, v0, Lw07;->j0:I
+    move-result-object v0
 
     .line 1447
-    .line 1448
-    int-to-long v4, v0
+    iget-object v0, v0, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
+    .line 1448
     .line 1449
-    mul-long v4, v4, v29
+    iget v0, v0, Lh27;->j0:I
 
     .line 1450
     .line 1451
-    invoke-virtual {v2, v6, v4, v5}, Landroid/media/RemoteControlClient$MetadataEditor;->putLong(IJ)Landroid/media/RemoteControlClient$MetadataEditor;
+    int-to-long v4, v0
 
     .line 1452
+    mul-long v4, v4, v29
+
     .line 1453
     .line 1454
-    if-eqz v10, :cond_32
+    invoke-virtual {v2, v6, v4, v5}, Landroid/media/RemoteControlClient$MetadataEditor;->putLong(IJ)Landroid/media/RemoteControlClient$MetadataEditor;
 
     .line 1455
     .line 1456
+    .line 1457
+    if-eqz v8, :cond_32
+
+    .line 1458
+    .line 1459
     const/16 v0, 0x64
 
-    .line 1457
-    .line 1458
+    .line 1460
+    .line 1461
     :try_start_0
-    invoke-virtual {v2, v0, v10}, Landroid/media/RemoteControlClient$MetadataEditor;->putBitmap(ILandroid/graphics/Bitmap;)Landroid/media/RemoteControlClient$MetadataEditor;
+    invoke-virtual {v2, v0, v8}, Landroid/media/RemoteControlClient$MetadataEditor;->putBitmap(ILandroid/graphics/Bitmap;)Landroid/media/RemoteControlClient$MetadataEditor;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1459
-    .line 1460
-    .line 1461
+    .line 1462
+    .line 1463
+    .line 1464
     goto :goto_1c
 
-    .line 1462
+    .line 1465
     :catchall_0
     move-exception v0
 
-    .line 1463
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
-
-    .line 1464
-    .line 1465
     .line 1466
-    :cond_32
-    :goto_1c
-    invoke-virtual {v2}, Landroid/media/RemoteControlClient$MetadataEditor;->apply()V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 1467
     .line 1468
     .line 1469
-    new-instance v0, Lc17;
+    :cond_32
+    :goto_1c
+    invoke-virtual {v2}, Landroid/media/RemoteControlClient$MetadataEditor;->apply()V
 
     .line 1470
     .line 1471
-    const/4 v8, 0x3
-
     .line 1472
-    invoke-direct {v0, v1, v8}, Lc17;-><init>(Ljava/lang/Object;B)V
+    new-instance v0, Lmm6;
 
     .line 1473
     .line 1474
+    const/4 v9, 0x6
+
     .line 1475
-    move-wide/from16 v4, v29
+    invoke-direct {v0, v1, v9}, Lmm6;-><init>(Ljava/lang/Object;B)V
 
     .line 1476
     .line 1477
-    invoke-static {v0, v4, v5}, Lnl;->f3(Ljava/lang/Runnable;J)V
-
     .line 1478
+    move-wide/from16 v4, v29
+
     .line 1479
     .line 1480
-    goto :goto_1d
+    invoke-static {v0, v4, v5}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 1481
+    .line 1482
+    .line 1483
+    goto :goto_1d
+
+    .line 1484
     :cond_33
     const/4 v3, 0x2
 
-    .line 1482
-    const/4 v8, 0x3
-
-    .line 1483
-    :goto_1d
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
-
-    .line 1484
     .line 1485
+    :goto_1d
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
+
     .line 1486
+    .line 1487
+    .line 1488
     move-result-object v0
 
-    .line 1487
-    iget-boolean v0, v0, Lorg/telegram/messenger/MediaController;->B0:Z
-
-    .line 1488
     .line 1489
-    iget-object v2, v1, Lorg/telegram/messenger/MusicPlayerService;->a:Landroid/media/RemoteControlClient;
+    iget-boolean v0, v0, Lorg/telegram/messenger/MediaController;->E0:Z
 
     .line 1490
     .line 1491
-    if-eqz v0, :cond_34
+    iget-object v2, v1, Lorg/telegram/messenger/MusicPlayerService;->a:Landroid/media/RemoteControlClient;
 
     .line 1492
     .line 1493
-    const/16 v0, 0x8
+    if-eqz v0, :cond_34
 
     .line 1494
     .line 1495
-    invoke-virtual {v2, v0}, Landroid/media/RemoteControlClient;->setPlaybackState(I)V
+    const/16 v0, 0x8
 
     .line 1496
     .line 1497
+    invoke-virtual {v2, v0}, Landroid/media/RemoteControlClient;->setPlaybackState(I)V
+
     .line 1498
+    .line 1499
+    .line 1500
     goto :goto_20
 
-    .line 1499
+    .line 1501
     :cond_34
     const/4 v14, 0x0
 
-    .line 1500
+    .line 1502
     invoke-virtual {v2, v14}, Landroid/media/RemoteControlClient;->editMetadata(Z)Landroid/media/RemoteControlClient$MetadataEditor;
 
-    .line 1501
-    .line 1502
     .line 1503
+    .line 1504
+    .line 1505
     move-result-object v0
 
-    .line 1504
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
-
-    .line 1505
     .line 1506
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
+
     .line 1507
+    .line 1508
+    .line 1509
     move-result-object v2
 
-    .line 1508
-    iget-object v2, v2, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 1509
     .line 1510
-    iget v2, v2, Lw07;->j0:I
+    iget-object v2, v2, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 1511
     .line 1512
-    int-to-long v4, v2
+    iget v2, v2, Lh27;->j0:I
 
     .line 1513
-    const-wide/16 v29, 0x3e8
-
     .line 1514
+    int-to-long v4, v2
+
     .line 1515
-    mul-long v4, v4, v29
+    const-wide/16 v29, 0x3e8
 
     .line 1516
     .line 1517
-    invoke-virtual {v0, v6, v4, v5}, Landroid/media/RemoteControlClient$MetadataEditor;->putLong(IJ)Landroid/media/RemoteControlClient$MetadataEditor;
+    mul-long v4, v4, v29
 
     .line 1518
     .line 1519
-    .line 1520
-    invoke-virtual {v0}, Landroid/media/RemoteControlClient$MetadataEditor;->apply()V
+    invoke-virtual {v0, v6, v4, v5}, Landroid/media/RemoteControlClient$MetadataEditor;->putLong(IJ)Landroid/media/RemoteControlClient$MetadataEditor;
 
+    .line 1520
     .line 1521
     .line 1522
-    .line 1523
-    iget-object v0, v1, Lorg/telegram/messenger/MusicPlayerService;->a:Landroid/media/RemoteControlClient;
+    invoke-virtual {v0}, Landroid/media/RemoteControlClient$MetadataEditor;->apply()V
 
+    .line 1523
     .line 1524
     .line 1525
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    iget-object v0, v1, Lorg/telegram/messenger/MusicPlayerService;->a:Landroid/media/RemoteControlClient;
 
     .line 1526
     .line 1527
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
+
     .line 1528
+    .line 1529
+    .line 1530
     move-result-object v1
 
-    .line 1529
+    .line 1531
     invoke-virtual {v1}, Lorg/telegram/messenger/MediaController;->G()Z
 
-    .line 1530
-    .line 1531
     .line 1532
+    .line 1533
+    .line 1534
     move-result v1
 
-    .line 1533
+    .line 1535
     if-eqz v1, :cond_35
 
-    .line 1534
-    .line 1535
+    .line 1536
+    .line 1537
     move v13, v3
 
-    .line 1536
+    .line 1538
     goto :goto_1e
 
-    .line 1537
-    :cond_35
-    move v13, v8
-
-    .line 1538
-    :goto_1e
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
-
     .line 1539
+    :cond_35
+    const/4 v13, 0x3
+
     .line 1540
+    :goto_1e
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
+
     .line 1541
+    .line 1542
+    .line 1543
     move-result-object v1
 
-    .line 1542
-    iget-object v1, v1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
-
-    .line 1543
     .line 1544
-    iget v1, v1, Lw07;->i0:I
+    iget-object v1, v1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 1545
     .line 1546
-    int-to-long v1, v1
+    iget v1, v1, Lh27;->i0:I
 
     .line 1547
-    const-wide/16 v29, 0x3e8
-
     .line 1548
+    int-to-long v1, v1
+
     .line 1549
-    mul-long v1, v1, v29
+    const-wide/16 v29, 0x3e8
 
     .line 1550
     .line 1551
-    const-wide/16 v3, 0x64
+    mul-long v1, v1, v29
 
     .line 1552
     .line 1553
-    invoke-static {v1, v2, v3, v4}, Ljava/lang/Math;->max(JJ)J
+    const-wide/16 v3, 0x64
 
     .line 1554
     .line 1555
+    invoke-static {v1, v2, v3, v4}, Ljava/lang/Math;->max(JJ)J
+
     .line 1556
+    .line 1557
+    .line 1558
     move-result-wide v1
 
-    .line 1557
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
-
-    .line 1558
     .line 1559
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
+
     .line 1560
+    .line 1561
+    .line 1562
     move-result-object v3
 
-    .line 1561
+    .line 1563
     invoke-virtual {v3}, Lorg/telegram/messenger/MediaController;->G()Z
 
-    .line 1562
-    .line 1563
     .line 1564
+    .line 1565
+    .line 1566
     move-result v3
 
-    .line 1565
+    .line 1567
     if-eqz v3, :cond_36
 
-    .line 1566
-    .line 1567
-    const/4 v15, 0x0
-
     .line 1568
-    goto :goto_1f
-
     .line 1569
-    :cond_36
-    const/high16 v15, 0x3f800000    # 1.0f
+    const/4 v3, 0x0
 
     .line 1570
+    goto :goto_1f
+
     .line 1571
-    :goto_1f
-    invoke-virtual {v0, v13, v1, v2, v15}, Landroid/media/RemoteControlClient;->setPlaybackState(IJF)V
+    :cond_36
+    const/high16 v3, 0x3f800000    # 1.0f
 
     .line 1572
     .line 1573
+    :goto_1f
+    invoke-virtual {v0, v13, v1, v2, v3}, Landroid/media/RemoteControlClient;->setPlaybackState(IJF)V
+
     .line 1574
+    .line 1575
+    .line 1576
     :cond_37
     :goto_20
     return-void
@@ -3560,7 +3564,7 @@
 
     .line 13
     :try_start_0
-    instance-of v0, p1, Lorg/telegram/tgnet/TLRPC$User;
+    instance-of v0, p1, Lioc;
 
     .line 14
     .line 15
@@ -3571,11 +3575,11 @@
     move-object v0, p1
 
     .line 18
-    check-cast v0, Lorg/telegram/tgnet/TLRPC$User;
+    check-cast v0, Lioc;
 
     .line 19
     .line 20
-    iget-object v5, v0, Lorg/telegram/tgnet/TLRPC$User;->photo:Lorg/telegram/tgnet/TLRPC$UserProfilePhoto;
+    iget-object v5, v0, Lioc;->photo:Lorg/telegram/tgnet/TLRPC$UserProfilePhoto;
 
     .line 21
     .line 22
@@ -3600,16 +3604,16 @@
 
     .line 30
     .line 31
-    sget v6, Le7c;->t0:I
+    sget v6, Lsue;->w0:I
 
     .line 32
     .line 33
-    invoke-static {v6}, Lb84;->H(I)Lb84;
+    invoke-static {v6}, Lq94;->I(I)Lq94;
 
     .line 34
     .line 35
     .line 36
-    invoke-static {v5, v4, v2, v2}, Lb84;->L(Lorg/telegram/tgnet/TLObject;Ljava/lang/String;ZZ)Ljava/io/File;
+    invoke-static {v5, v4, v2, v2}, Lq94;->M(Lorg/telegram/tgnet/TLObject;Ljava/lang/String;ZZ)Ljava/io/File;
 
     .line 37
     .line 38
@@ -3640,7 +3644,7 @@
     int-to-float v0, v1
 
     .line 51
-    invoke-static {p3, v4, v0, v0, v3}, Luj5;->H(Ljava/lang/String;Landroid/net/Uri;FFZ)Landroid/graphics/Bitmap;
+    invoke-static {p3, v4, v0, v0, v3}, Lem5;->H(Ljava/lang/String;Landroid/net/Uri;FFZ)Landroid/graphics/Bitmap;
 
     .line 52
     .line 53
@@ -3660,7 +3664,7 @@
 
     .line 59
     .line 60
-    invoke-static {v4, v5}, Lb84;->s(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;)Ljava/lang/String;
+    invoke-static {v4, v5}, Lq94;->t(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;)Ljava/lang/String;
 
     .line 61
     .line 62
@@ -3672,11 +3676,11 @@
 
     .line 65
     .line 66
-    sget p3, Le7c;->t0:I
+    sget p3, Lsue;->w0:I
 
     .line 67
     .line 68
-    invoke-static {p3, v3, v0}, Lvj5;->l(IILorg/telegram/tgnet/TLRPC$User;)Lvj5;
+    invoke-static {p3, v3, v0}, Lfm5;->l(IILioc;)Lfm5;
 
     .line 69
     .line 70
@@ -3704,7 +3708,7 @@
     const/4 v9, 0x0
 
     .line 80
-    invoke-virtual/range {v5 .. v11}, Lorg/telegram/messenger/ImageReceiver;->d0(Lvj5;Ljava/lang/String;Landroid/graphics/drawable/Drawable;Ljava/lang/String;Ljava/lang/Object;I)V
+    invoke-virtual/range {v5 .. v11}, Lorg/telegram/messenger/ImageReceiver;->b0(Lfm5;Ljava/lang/String;Landroid/graphics/drawable/Drawable;Ljava/lang/String;Ljava/lang/Object;I)V
 
     .line 81
     .line 82
@@ -3724,11 +3728,11 @@
     move-object v0, p1
 
     .line 88
-    check-cast v0, Lorg/telegram/tgnet/TLRPC$Chat;
+    check-cast v0, Lkjb;
 
     .line 89
     .line 90
-    iget-object v5, v0, Lorg/telegram/tgnet/TLRPC$Chat;->photo:Lorg/telegram/tgnet/TLRPC$ChatPhoto;
+    iget-object v5, v0, Lkjb;->photo:Lorg/telegram/tgnet/TLRPC$ChatPhoto;
 
     .line 91
     .line 92
@@ -3753,16 +3757,16 @@
 
     .line 100
     .line 101
-    sget v6, Le7c;->t0:I
+    sget v6, Lsue;->w0:I
 
     .line 102
     .line 103
-    invoke-static {v6}, Lb84;->H(I)Lb84;
+    invoke-static {v6}, Lq94;->I(I)Lq94;
 
     .line 104
     .line 105
     .line 106
-    invoke-static {v5, v4, v2, v2}, Lb84;->L(Lorg/telegram/tgnet/TLObject;Ljava/lang/String;ZZ)Ljava/io/File;
+    invoke-static {v5, v4, v2, v2}, Lq94;->M(Lorg/telegram/tgnet/TLObject;Ljava/lang/String;ZZ)Ljava/io/File;
 
     .line 107
     .line 108
@@ -3793,7 +3797,7 @@
     int-to-float v0, v1
 
     .line 121
-    invoke-static {p3, v4, v0, v0, v3}, Luj5;->H(Ljava/lang/String;Landroid/net/Uri;FFZ)Landroid/graphics/Bitmap;
+    invoke-static {p3, v4, v0, v0, v3}, Lem5;->H(Ljava/lang/String;Landroid/net/Uri;FFZ)Landroid/graphics/Bitmap;
 
     .line 122
     .line 123
@@ -3813,7 +3817,7 @@
 
     .line 129
     .line 130
-    invoke-static {v4, v5}, Lb84;->s(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;)Ljava/lang/String;
+    invoke-static {v4, v5}, Lq94;->t(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;)Ljava/lang/String;
 
     .line 131
     .line 132
@@ -3825,7 +3829,7 @@
 
     .line 135
     .line 136
-    invoke-static {v3, v0}, Lvj5;->a(ILorg/telegram/tgnet/TLRPC$Chat;)Lvj5;
+    invoke-static {v3, v0}, Lfm5;->a(ILkjb;)Lfm5;
 
     .line 137
     .line 138
@@ -3853,7 +3857,7 @@
     const/4 v9, 0x0
 
     .line 148
-    invoke-virtual/range {v5 .. v11}, Lorg/telegram/messenger/ImageReceiver;->d0(Lvj5;Ljava/lang/String;Landroid/graphics/drawable/Drawable;Ljava/lang/String;Ljava/lang/Object;I)V
+    invoke-virtual/range {v5 .. v11}, Lorg/telegram/messenger/ImageReceiver;->b0(Lfm5;Ljava/lang/String;Landroid/graphics/drawable/Drawable;Ljava/lang/String;Ljava/lang/Object;I)V
 
     .line 149
     .line 150
@@ -3878,7 +3882,7 @@
     move-object p3, v0
 
     .line 157
-    invoke-static {p3}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {p3}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 158
     .line 159
@@ -3889,12 +3893,12 @@
 
     .line 161
     .line 162
-    invoke-static {p0}, Lgkb;->S(Landroid/content/Context;)V
+    invoke-static {p0}, Lw7e;->Q(Landroid/content/Context;)V
 
     .line 163
     .line 164
     .line 165
-    instance-of p0, p1, Lorg/telegram/tgnet/TLRPC$User;
+    instance-of p0, p1, Lioc;
 
     .line 166
     .line 167
@@ -3902,15 +3906,15 @@
 
     .line 168
     .line 169
-    new-instance p0, Le90;
+    new-instance p0, Lca0;
 
     .line 170
     .line 171
-    check-cast p1, Lorg/telegram/tgnet/TLRPC$User;
+    check-cast p1, Lioc;
 
     .line 172
     .line 173
-    invoke-direct {p0, v3, p1}, Le90;-><init>(ILorg/telegram/tgnet/TLRPC$User;)V
+    invoke-direct {p0, v3, p1}, Lca0;-><init>(ILioc;)V
 
     .line 174
     .line 175
@@ -3919,28 +3923,28 @@
 
     .line 177
     :cond_9
-    new-instance p0, Le90;
+    new-instance p0, Lca0;
 
     .line 178
     .line 179
-    check-cast p1, Lorg/telegram/tgnet/TLRPC$Chat;
+    check-cast p1, Lkjb;
 
     .line 180
     .line 181
-    invoke-direct {p0, p1}, Le90;-><init>(Lorg/telegram/tgnet/TLRPC$Chat;)V
+    invoke-direct {p0, p1}, Lca0;-><init>(Lkjb;)V
 
     .line 182
     .line 183
     .line 184
     :goto_5
-    iput v2, p0, Le90;->r:I
+    iput v2, p0, Lca0;->r:I
 
     .line 185
     .line 186
     int-to-float p1, v1
 
     .line 187
-    invoke-static {p1}, Lnl;->M(F)I
+    invoke-static {p1}, Lgm;->M(F)I
 
     .line 188
     .line 189
@@ -3948,7 +3952,7 @@
     move-result p2
 
     .line 191
-    invoke-static {p1}, Lnl;->M(F)I
+    invoke-static {p1}, Lgm;->M(F)I
 
     .line 192
     .line 193
@@ -3998,7 +4002,7 @@
     .line 215
     .line 216
     .line 217
-    invoke-virtual {p0, p1}, Le90;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {p0, p1}, Lca0;->draw(Landroid/graphics/Canvas;)V
 
     .line 218
     .line 219
@@ -4011,7 +4015,7 @@
     .locals 2
 
     .line 1
-    sget p2, Lzk7;->h2:I
+    sget p2, Lxm7;->h2:I
 
     .line 2
     .line 3
@@ -4022,7 +4026,7 @@
 
     .line 5
     .line 6
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 7
     .line 8
@@ -4030,7 +4034,7 @@
     move-result-object p1
 
     .line 10
-    iget-object p1, p1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p1, p1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 11
     .line 12
@@ -4038,7 +4042,7 @@
 
     .line 13
     .line 14
-    invoke-virtual {p0, p1, v0}, Lorg/telegram/messenger/MusicPlayerService;->a(Lw07;Z)V
+    invoke-virtual {p0, p1, v0}, Lorg/telegram/messenger/MusicPlayerService;->a(Lh27;Z)V
 
     .line 15
     .line 16
@@ -4056,7 +4060,7 @@
 
     .line 22
     :cond_1
-    sget p2, Lzk7;->j2:I
+    sget p2, Lxm7;->j2:I
 
     .line 23
     .line 24
@@ -4064,7 +4068,7 @@
 
     .line 25
     .line 26
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 27
     .line 28
@@ -4072,7 +4076,7 @@
     move-result-object p1
 
     .line 30
-    iget-object p1, p1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p1, p1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 31
     .line 32
@@ -4080,7 +4084,7 @@
 
     .line 33
     .line 34
-    iget p1, p1, Lw07;->j0:I
+    iget p1, p1, Lh27;->j0:I
 
     .line 35
     .line 36
@@ -4140,7 +4144,7 @@
 
     .line 61
     .line 62
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 63
     .line 64
@@ -4171,7 +4175,7 @@
 
     .line 75
     :goto_0
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 76
     .line 77
@@ -4212,7 +4216,7 @@
 
     .line 93
     :cond_4
-    sget p2, Lzk7;->S1:I
+    sget p2, Lxm7;->S1:I
 
     .line 94
     .line 95
@@ -4228,7 +4232,7 @@
 
     .line 100
     .line 101
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 102
     .line 103
@@ -4236,7 +4240,7 @@
     move-result-object p2
 
     .line 105
-    iget-object p2, p2, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p2, p2, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 106
     .line 107
@@ -4264,7 +4268,7 @@
 
     .line 118
     .line 119
-    invoke-virtual {p0, p2, v0}, Lorg/telegram/messenger/MusicPlayerService;->a(Lw07;Z)V
+    invoke-virtual {p0, p2, v0}, Lorg/telegram/messenger/MusicPlayerService;->a(Lh27;Z)V
 
     .line 120
     .line 121
@@ -4273,7 +4277,7 @@
 
     .line 123
     :cond_5
-    sget p2, Lzk7;->Z1:I
+    sget p2, Lxm7;->Z1:I
 
     .line 124
     .line 125
@@ -4289,7 +4293,7 @@
 
     .line 130
     .line 131
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 132
     .line 133
@@ -4297,7 +4301,7 @@
     move-result-object p2
 
     .line 135
-    iget-object p2, p2, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p2, p2, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 136
     .line 137
@@ -4325,7 +4329,7 @@
 
     .line 148
     .line 149
-    invoke-virtual {p0, p2, v0}, Lorg/telegram/messenger/MusicPlayerService;->a(Lw07;Z)V
+    invoke-virtual {p0, p2, v0}, Lorg/telegram/messenger/MusicPlayerService;->a(Lh27;Z)V
 
     .line 150
     .line 151
@@ -4338,7 +4342,7 @@
     .locals 10
 
     .line 1
-    invoke-static {p1}, Luj5;->w(Ljava/lang/String;)Ljava/io/File;
+    invoke-static {p1}, Lem5;->w(Ljava/lang/String;)Ljava/io/File;
 
     .line 2
     .line 3
@@ -4396,7 +4400,7 @@
     const/4 p3, 0x0
 
     .line 26
-    invoke-static {p0, v2, p2, p1, p3}, Luj5;->H(Ljava/lang/String;Landroid/net/Uri;FFZ)Landroid/graphics/Bitmap;
+    invoke-static {p0, v2, p2, p1, p3}, Lem5;->H(Ljava/lang/String;Landroid/net/Uri;FFZ)Landroid/graphics/Bitmap;
 
     .line 27
     .line 28
@@ -4449,7 +4453,7 @@
     move-object v4, p1
 
     .line 50
-    invoke-virtual/range {v3 .. v9}, Lorg/telegram/messenger/ImageReceiver;->e0(Ljava/lang/String;Ljava/lang/String;Landroid/graphics/drawable/Drawable;Ljava/lang/String;J)V
+    invoke-virtual/range {v3 .. v9}, Lorg/telegram/messenger/ImageReceiver;->c0(Ljava/lang/String;Ljava/lang/String;Landroid/graphics/drawable/Drawable;Ljava/lang/String;J)V
 
     .line 51
     .line 52
@@ -4483,7 +4487,7 @@
 
     .line 7
     .line 8
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 9
     .line 10
@@ -4503,7 +4507,7 @@
 
     .line 17
     .line 18
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 19
     .line 20
@@ -4511,7 +4515,7 @@
     move-result-object v2
 
     .line 22
-    iget-boolean v2, v2, Lorg/telegram/messenger/MediaController;->B0:Z
+    iget-boolean v2, v2, Lorg/telegram/messenger/MediaController;->E0:Z
 
     .line 23
     .line 24
@@ -4534,7 +4538,7 @@
 
     .line 32
     .line 33
-    invoke-virtual {p1, p2, v1, v2, v0}, Landroid/support/v4/media/session/f;->c(IJF)V
+    invoke-virtual {p1, v0, p2, v1, v2}, Landroid/support/v4/media/session/f;->c(FIJ)V
 
     .line 34
     .line 35
@@ -4548,7 +4552,7 @@
     .line 39
     .line 40
     :cond_0
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 41
     .line 42
@@ -4556,7 +4560,7 @@
     move-result-object v2
 
     .line 44
-    iget-object v2, v2, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object v2, v2, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 45
     .line 46
@@ -4571,7 +4575,7 @@
 
     .line 50
     .line 51
-    invoke-virtual {v2}, Lw07;->J3()Z
+    invoke-virtual {v2}, Lh27;->V3()Z
 
     .line 52
     .line 53
@@ -4583,7 +4587,7 @@
 
     .line 56
     .line 57
-    sget-boolean v5, Lgba;->I0:Z
+    sget-boolean v5, Lgca;->J0:Z
 
     .line 58
     .line 59
@@ -4591,7 +4595,7 @@
 
     .line 60
     .line 61
-    const v5, 0x7f08074b
+    const v5, 0x7f080752
 
     .line 62
     .line 63
@@ -4600,7 +4604,7 @@
 
     .line 65
     :cond_1
-    const v5, 0x7f08074c
+    const v5, 0x7f080753
 
     .line 66
     .line 67
@@ -4610,12 +4614,12 @@
 
     .line 69
     .line 70
-    const v7, 0x7f0fd8e3
+    const v7, 0x7f0fd86e
 
     .line 71
     .line 72
     .line 73
-    invoke-static {v7, v4}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v7, v4}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 74
     .line 75
@@ -4662,7 +4666,7 @@
 
     .line 97
     :cond_2
-    invoke-static {v3}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {v3}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 98
     .line 99
@@ -4699,7 +4703,7 @@
 
     .line 112
     :goto_2
-    invoke-static {v2, v1}, Lorg/telegram/messenger/MusicPlayerService;->d(Lw07;Z)F
+    invoke-static {v2, v1}, Lorg/telegram/messenger/MusicPlayerService;->d(Lh27;Z)F
 
     .line 113
     .line 114
@@ -4707,7 +4711,7 @@
     move-result v1
 
     .line 116
-    invoke-virtual {v7, v0, p1, p2, v1}, Landroid/support/v4/media/session/f;->c(IJF)V
+    invoke-virtual {v7, v1, v0, p1, p2}, Landroid/support/v4/media/session/f;->c(FIJ)V
 
     .line 117
     .line 118
@@ -4720,7 +4724,7 @@
 
     .line 122
     .line 123
-    invoke-virtual {v2}, Lw07;->J3()Z
+    invoke-virtual {v2}, Lh27;->V3()Z
 
     .line 124
     .line 125
@@ -4732,7 +4736,7 @@
 
     .line 128
     .line 129
-    sget p1, Lgba;->N0:I
+    sget p1, Lgca;->O0:I
 
     .line 130
     .line 131
@@ -4747,7 +4751,7 @@
 
     .line 135
     .line 136
-    const p1, 0x7f080746
+    const p1, 0x7f08074d
 
     .line 137
     .line 138
@@ -4756,7 +4760,7 @@
 
     .line 140
     :cond_5
-    const p1, 0x7f08074a
+    const p1, 0x7f080751
 
     .line 141
     .line 142
@@ -4765,7 +4769,7 @@
 
     .line 144
     :cond_6
-    const p1, 0x7f080749
+    const p1, 0x7f080750
 
     .line 145
     .line 146
@@ -4775,12 +4779,12 @@
 
     .line 148
     .line 149
-    const v0, 0x7f0fdc9a
+    const v0, 0x7f0fdc2b
 
     .line 150
     .line 151
     .line 152
-    invoke-static {v0, v4}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v4}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 153
     .line 154
@@ -4822,7 +4826,7 @@
 
     .line 173
     :cond_7
-    invoke-static {v3}, Lix5;->k(Ljava/lang/String;)V
+    invoke-static {v3}, Lkp5;->j(Ljava/lang/String;)V
 
     .line 174
     .line 175
@@ -4832,7 +4836,7 @@
     .line 177
     :cond_8
     :goto_4
-    sget-object p1, Lorg/telegram/messenger/MusicPlayerService;->w:Lot6;
+    sget-object p1, Lorg/telegram/messenger/MusicPlayerService;->w:Liv6;
 
     .line 178
     .line 179
@@ -4848,7 +4852,7 @@
     move-result-object p0
 
     .line 185
-    invoke-virtual {p1, p0}, Lot6;->t0(Landroid/support/v4/media/session/PlaybackStateCompat;)V
+    invoke-virtual {p1, p0}, Liv6;->m0(Landroid/support/v4/media/session/PlaybackStateCompat;)V
 
     .line 186
     .line 187
@@ -4904,7 +4908,7 @@
 
     .line 15
     .line 16
-    invoke-static {v1}, Lzk7;->f(I)Lzk7;
+    invoke-static {v1}, Lxm7;->f(I)Lxm7;
 
     .line 17
     .line 18
@@ -4912,16 +4916,16 @@
     move-result-object v2
 
     .line 20
-    sget v3, Lzk7;->j2:I
+    sget v3, Lxm7;->j2:I
 
     .line 21
     .line 22
-    invoke-virtual {v2, p0, v3}, Lzk7;->a(Lvk7;I)V
+    invoke-virtual {v2, p0, v3}, Lxm7;->a(Ltm7;I)V
 
     .line 23
     .line 24
     .line 25
-    invoke-static {v1}, Lzk7;->f(I)Lzk7;
+    invoke-static {v1}, Lxm7;->f(I)Lxm7;
 
     .line 26
     .line 27
@@ -4929,16 +4933,16 @@
     move-result-object v2
 
     .line 29
-    sget v3, Lzk7;->h2:I
+    sget v3, Lxm7;->h2:I
 
     .line 30
     .line 31
-    invoke-virtual {v2, p0, v3}, Lzk7;->a(Lvk7;I)V
+    invoke-virtual {v2, p0, v3}, Lxm7;->a(Ltm7;I)V
 
     .line 32
     .line 33
     .line 34
-    invoke-static {v1}, Lzk7;->f(I)Lzk7;
+    invoke-static {v1}, Lxm7;->f(I)Lxm7;
 
     .line 35
     .line 36
@@ -4946,16 +4950,16 @@
     move-result-object v2
 
     .line 38
-    sget v3, Lzk7;->S1:I
+    sget v3, Lxm7;->S1:I
 
     .line 39
     .line 40
-    invoke-virtual {v2, p0, v3}, Lzk7;->a(Lvk7;I)V
+    invoke-virtual {v2, p0, v3}, Lxm7;->a(Ltm7;I)V
 
     .line 41
     .line 42
     .line 43
-    invoke-static {v1}, Lzk7;->f(I)Lzk7;
+    invoke-static {v1}, Lxm7;->f(I)Lxm7;
 
     .line 44
     .line 45
@@ -4963,11 +4967,11 @@
     move-result-object v2
 
     .line 47
-    sget v3, Lzk7;->Z1:I
+    sget v3, Lxm7;->Z1:I
 
     .line 48
     .line 49
-    invoke-virtual {v2, p0, v3}, Lzk7;->a(Lvk7;I)V
+    invoke-virtual {v2, p0, v3}, Lxm7;->a(Ltm7;I)V
 
     .line 50
     .line 51
@@ -4996,24 +5000,24 @@
 
     .line 62
     .line 63
-    new-instance v3, Lpt6;
+    new-instance v3, Lrh6;
 
     .line 64
     .line 65
-    const/16 v4, 0xe
+    const/16 v4, 0x12
 
     .line 66
     .line 67
-    invoke-direct {v3, p0, v4}, Lpt6;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v3, p0, v4}, Lrh6;-><init>(Ljava/lang/Object;B)V
 
     .line 68
     .line 69
     .line 70
-    iput-object v3, v1, Lorg/telegram/messenger/ImageReceiver;->h1:Lak5;
+    iput-object v3, v1, Lorg/telegram/messenger/ImageReceiver;->k1:Lkm5;
 
     .line 71
     .line 72
-    sget-object v1, Lorg/telegram/messenger/MusicPlayerService;->w:Lot6;
+    sget-object v1, Lorg/telegram/messenger/MusicPlayerService;->w:Liv6;
 
     .line 73
     .line 74
@@ -5021,7 +5025,7 @@
 
     .line 75
     .line 76
-    new-instance v1, Lot6;
+    new-instance v1, Liv6;
 
     .line 77
     .line 78
@@ -5037,12 +5041,12 @@
 
     .line 83
     .line 84
-    invoke-direct {v1, v3, v4, v2, v2}, Lot6;-><init>(Landroid/content/Context;Ljava/lang/String;Landroid/content/ComponentName;Landroid/app/PendingIntent;)V
+    invoke-direct {v1, v3, v4, v2, v2}, Liv6;-><init>(Landroid/content/Context;Ljava/lang/String;Landroid/content/ComponentName;Landroid/app/PendingIntent;)V
 
     .line 85
     .line 86
     .line 87
-    sput-object v1, Lorg/telegram/messenger/MusicPlayerService;->w:Lot6;
+    sput-object v1, Lorg/telegram/messenger/MusicPlayerService;->w:Liv6;
 
     .line 88
     .line 89
@@ -5064,7 +5068,7 @@
 
     .line 97
     .line 98
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 99
     .line 100
@@ -5072,7 +5076,7 @@
     move-result v3
 
     .line 102
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 103
     .line 104
@@ -5104,7 +5108,7 @@
     move-result-object v1
 
     .line 118
-    const v3, 0x7f0806dd
+    const v3, 0x7f0806e4
 
     .line 119
     .line 120
@@ -5164,32 +5168,32 @@
     .line 148
     .line 149
     .line 150
-    sget-object v1, Lorg/telegram/messenger/MusicPlayerService;->w:Lot6;
+    sget-object v1, Lorg/telegram/messenger/MusicPlayerService;->w:Liv6;
 
     .line 151
     .line 152
-    new-instance v3, Lif7;
+    new-instance v3, Ldh7;
 
     .line 153
     .line 154
-    invoke-direct {v3, p0, v0}, Lif7;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v3, p0, v0}, Ldh7;-><init>(Ljava/lang/Object;B)V
 
     .line 155
     .line 156
     .line 157
-    invoke-virtual {v1, v3, v2}, Lot6;->q0(Lat6;Landroid/os/Handler;)V
+    invoke-virtual {v1, v3, v2}, Liv6;->i0(Luu6;Landroid/os/Handler;)V
 
     .line 158
     .line 159
     .line 160
-    sget-object v0, Lorg/telegram/messenger/MusicPlayerService;->w:Lot6;
+    sget-object v0, Lorg/telegram/messenger/MusicPlayerService;->w:Liv6;
 
     .line 161
     .line 162
     const/4 v1, 0x1
 
     .line 163
-    invoke-virtual {v0, v1}, Lot6;->o0(Z)V
+    invoke-virtual {v0, v1}, Liv6;->g0(Z)V
 
     .line 164
     .line 165
@@ -5199,7 +5203,7 @@
     .line 167
     .line 168
     .line 169
-    sget-object v0, Lorg/telegram/messenger/MusicPlayerService;->w:Lot6;
+    sget-object v0, Lorg/telegram/messenger/MusicPlayerService;->w:Liv6;
 
     .line 170
     .line 171
@@ -5207,11 +5211,11 @@
 
     .line 172
     .line 173
-    sget-boolean v1, Lgba;->I0:Z
+    sget-boolean v1, Lgca;->J0:Z
 
     .line 174
     .line 175
-    invoke-virtual {v0, v1}, Lot6;->w0(I)V
+    invoke-virtual {v0, v1}, Liv6;->p0(I)V
 
     .line 176
     .line 177
@@ -5230,7 +5234,7 @@
     .line 183
     .line 184
     .line 185
-    iget-object v1, p0, Lorg/telegram/messenger/MusicPlayerService;->r:Lcs;
+    iget-object v1, p0, Lorg/telegram/messenger/MusicPlayerService;->r:Lvs;
 
     .line 186
     .line 187
@@ -5255,7 +5259,7 @@
 
     .line 2
     .line 3
-    iget-object v1, v0, Lorg/telegram/messenger/MusicPlayerService;->r:Lcs;
+    iget-object v1, v0, Lorg/telegram/messenger/MusicPlayerService;->r:Lvs;
 
     .line 4
     .line 5
@@ -5317,7 +5321,7 @@
     .line 35
     .line 36
     :cond_0
-    sget-object v1, Lorg/telegram/messenger/MusicPlayerService;->w:Lot6;
+    sget-object v1, Lorg/telegram/messenger/MusicPlayerService;->w:Liv6;
 
     .line 37
     .line 38
@@ -5331,12 +5335,12 @@
     const/4 v4, 0x0
 
     .line 42
-    invoke-virtual {v1, v4, v4}, Lot6;->q0(Lat6;Landroid/os/Handler;)V
+    invoke-virtual {v1, v4, v4}, Liv6;->i0(Luu6;Landroid/os/Handler;)V
 
     .line 43
     .line 44
     .line 45
-    sget-object v1, Lorg/telegram/messenger/MusicPlayerService;->w:Lot6;
+    sget-object v1, Lorg/telegram/messenger/MusicPlayerService;->w:Liv6;
 
     .line 46
     .line 47
@@ -5413,28 +5417,28 @@
     .line 80
     .line 81
     .line 82
-    invoke-virtual {v1, v2}, Lot6;->t0(Landroid/support/v4/media/session/PlaybackStateCompat;)V
+    invoke-virtual {v1, v2}, Liv6;->m0(Landroid/support/v4/media/session/PlaybackStateCompat;)V
 
     .line 83
     .line 84
     .line 85
-    sget-object v1, Lorg/telegram/messenger/MusicPlayerService;->w:Lot6;
+    sget-object v1, Lorg/telegram/messenger/MusicPlayerService;->w:Liv6;
 
     .line 86
     .line 87
-    invoke-virtual {v1, v0}, Lot6;->s0(Landroid/support/v4/media/MediaMetadataCompat;)V
+    invoke-virtual {v1, v0}, Liv6;->k0(Landroid/support/v4/media/MediaMetadataCompat;)V
 
     .line 88
     .line 89
     .line 90
-    sget-object v0, Lorg/telegram/messenger/MusicPlayerService;->w:Lot6;
+    sget-object v0, Lorg/telegram/messenger/MusicPlayerService;->w:Liv6;
 
     .line 91
     .line 92
     const/4 v5, 0x0
 
     .line 93
-    invoke-virtual {v0, v5}, Lot6;->o0(Z)V
+    invoke-virtual {v0, v5}, Liv6;->g0(Z)V
 
     .line 94
     .line 95
@@ -5458,7 +5462,7 @@
 
     .line 101
     .line 102
-    invoke-static {v2}, Lzk7;->f(I)Lzk7;
+    invoke-static {v2}, Lxm7;->f(I)Lxm7;
 
     .line 103
     .line 104
@@ -5466,7 +5470,7 @@
     move-result-object v0
 
     .line 106
-    sget v1, Lzk7;->j2:I
+    sget v1, Lxm7;->j2:I
 
     .line 107
     .line 108
@@ -5474,12 +5478,12 @@
 
     .line 109
     .line 110
-    invoke-virtual {v0, v3, v1}, Lzk7;->n(Lvk7;I)V
+    invoke-virtual {v0, v3, v1}, Lxm7;->n(Ltm7;I)V
 
     .line 111
     .line 112
     .line 113
-    invoke-static {v2}, Lzk7;->f(I)Lzk7;
+    invoke-static {v2}, Lxm7;->f(I)Lxm7;
 
     .line 114
     .line 115
@@ -5487,16 +5491,16 @@
     move-result-object v0
 
     .line 117
-    sget v1, Lzk7;->h2:I
+    sget v1, Lxm7;->h2:I
 
     .line 118
     .line 119
-    invoke-virtual {v0, v3, v1}, Lzk7;->n(Lvk7;I)V
+    invoke-virtual {v0, v3, v1}, Lxm7;->n(Ltm7;I)V
 
     .line 120
     .line 121
     .line 122
-    invoke-static {v2}, Lzk7;->f(I)Lzk7;
+    invoke-static {v2}, Lxm7;->f(I)Lxm7;
 
     .line 123
     .line 124
@@ -5504,16 +5508,16 @@
     move-result-object v0
 
     .line 126
-    sget v1, Lzk7;->S1:I
+    sget v1, Lxm7;->S1:I
 
     .line 127
     .line 128
-    invoke-virtual {v0, v3, v1}, Lzk7;->n(Lvk7;I)V
+    invoke-virtual {v0, v3, v1}, Lxm7;->n(Ltm7;I)V
 
     .line 129
     .line 130
     .line 131
-    invoke-static {v2}, Lzk7;->f(I)Lzk7;
+    invoke-static {v2}, Lxm7;->f(I)Lxm7;
 
     .line 132
     .line 133
@@ -5521,11 +5525,11 @@
     move-result-object v0
 
     .line 135
-    sget v1, Lzk7;->Z1:I
+    sget v1, Lxm7;->Z1:I
 
     .line 136
     .line 137
-    invoke-virtual {v0, v3, v1}, Lzk7;->n(Lvk7;I)V
+    invoke-virtual {v0, v3, v1}, Lxm7;->n(Ltm7;I)V
 
     .line 138
     .line 139
@@ -5615,7 +5619,7 @@
 
     .line 35
     .line 36
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 37
     .line 38
@@ -5623,7 +5627,7 @@
     move-result-object p0
 
     .line 40
-    invoke-virtual {p0, p3, p3, p2, p2}, Lorg/telegram/messenger/MediaController;->m(ZZZZ)V
+    invoke-virtual {p0, p3, p3, p2, p2}, Lorg/telegram/messenger/MediaController;->l(ZZZZ)V
 
     .line 41
     .line 42
@@ -5635,7 +5639,7 @@
 
     .line 45
     :cond_0
-    invoke-static {}, Lorg/telegram/messenger/MediaController;->z()Lorg/telegram/messenger/MediaController;
+    invoke-static {}, Lorg/telegram/messenger/MediaController;->x()Lorg/telegram/messenger/MediaController;
 
     .line 46
     .line 47
@@ -5643,7 +5647,7 @@
     move-result-object p1
 
     .line 49
-    iget-object p1, p1, Lorg/telegram/messenger/MediaController;->v0:Lw07;
+    iget-object p1, p1, Lorg/telegram/messenger/MediaController;->y0:Lh27;
 
     .line 50
     .line 51
@@ -5651,191 +5655,195 @@
 
     .line 52
     .line 53
-    new-instance p1, Laf7;
+    new-instance p1, Lqy6;
 
     .line 54
     .line 55
-    invoke-direct {p1, p0, p3}, Laf7;-><init>(Ljava/lang/Object;B)V
+    const/16 p2, 0xe
 
     .line 56
     .line 57
-    .line 58
-    invoke-static {p1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-direct {p1, p0, p2}, Lqy6;-><init>(Ljava/lang/Object;B)V
 
+    .line 58
     .line 59
     .line 60
+    invoke-static {p1}, Lgm;->h3(Ljava/lang/Runnable;)V
+
     .line 61
+    .line 62
+    .line 63
     return p3
 
-    .line 62
+    .line 64
     :cond_1
     sget-boolean v0, Lorg/telegram/messenger/MusicPlayerService;->s:Z
 
-    .line 63
-    .line 64
-    if-eqz v0, :cond_3
-
     .line 65
     .line 66
-    new-instance v0, Landroid/content/ComponentName;
+    if-eqz v0, :cond_3
 
     .line 67
     .line 68
-    invoke-virtual {p0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+    new-instance v0, Landroid/content/ComponentName;
 
     .line 69
     .line 70
+    invoke-virtual {p0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+
     .line 71
+    .line 72
+    .line 73
     move-result-object v1
 
-    .line 72
-    const-class v2, Lorg/telegram/messenger/MusicPlayerReceiver;
-
-    .line 73
     .line 74
-    invoke-virtual {v2}, Ljava/lang/Class;->getName()Ljava/lang/String;
+    const-class v2, Lorg/telegram/messenger/MusicPlayerReceiver;
 
     .line 75
     .line 76
+    invoke-virtual {v2}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
     .line 77
+    .line 78
+    .line 79
     move-result-object v2
 
-    .line 78
+    .line 80
     invoke-direct {v0, v1, v2}, Landroid/content/ComponentName;-><init>(Landroid/content/Context;Ljava/lang/String;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_1
 
-    .line 79
-    .line 80
     .line 81
+    .line 82
+    .line 83
     :try_start_1
     iget-object v1, p0, Lorg/telegram/messenger/MusicPlayerService;->a:Landroid/media/RemoteControlClient;
 
-    .line 82
-    .line 83
-    if-nez v1, :cond_2
-
     .line 84
     .line 85
-    iget-object v1, p0, Lorg/telegram/messenger/MusicPlayerService;->b:Landroid/media/AudioManager;
+    if-nez v1, :cond_2
 
     .line 86
     .line 87
-    invoke-virtual {v1, v0}, Landroid/media/AudioManager;->registerMediaButtonEventReceiver(Landroid/content/ComponentName;)V
+    iget-object v1, p0, Lorg/telegram/messenger/MusicPlayerService;->b:Landroid/media/AudioManager;
 
     .line 88
     .line 89
-    .line 90
-    new-instance v1, Landroid/content/Intent;
+    invoke-virtual {v1, v0}, Landroid/media/AudioManager;->registerMediaButtonEventReceiver(Landroid/content/ComponentName;)V
 
+    .line 90
     .line 91
     .line 92
-    const-string v2, "android.intent.action.MEDIA_BUTTON"
+    new-instance v1, Landroid/content/Intent;
 
     .line 93
     .line 94
-    invoke-direct {v1, v2}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+    const-string v2, "android.intent.action.MEDIA_BUTTON"
 
     .line 95
     .line 96
-    .line 97
-    invoke-virtual {v1, v0}, Landroid/content/Intent;->setComponent(Landroid/content/ComponentName;)Landroid/content/Intent;
+    invoke-direct {v1, v2}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
 
+    .line 97
     .line 98
     .line 99
-    .line 100
-    const/high16 v0, 0x2000000
+    invoke-virtual {v1, v0}, Landroid/content/Intent;->setComponent(Landroid/content/ComponentName;)Landroid/content/Intent;
 
+    .line 100
     .line 101
     .line 102
-    invoke-static {v0}, Lorg/telegram/messenger/MusicPlayerService;->b(I)I
+    const/high16 v0, 0x2000000
 
     .line 103
     .line 104
+    invoke-static {v0}, Lorg/telegram/messenger/MusicPlayerService;->b(I)I
+
     .line 105
+    .line 106
+    .line 107
     move-result v0
 
-    .line 106
+    .line 108
     invoke-static {p0, p2, v1, v0}, Landroid/app/PendingIntent;->getBroadcast(Landroid/content/Context;ILandroid/content/Intent;I)Landroid/app/PendingIntent;
 
-    .line 107
-    .line 108
     .line 109
+    .line 110
+    .line 111
     move-result-object v0
 
-    .line 110
-    new-instance v1, Landroid/media/RemoteControlClient;
-
-    .line 111
     .line 112
-    invoke-direct {v1, v0}, Landroid/media/RemoteControlClient;-><init>(Landroid/app/PendingIntent;)V
+    new-instance v1, Landroid/media/RemoteControlClient;
 
     .line 113
     .line 114
-    .line 115
-    iput-object v1, p0, Lorg/telegram/messenger/MusicPlayerService;->a:Landroid/media/RemoteControlClient;
+    invoke-direct {v1, v0}, Landroid/media/RemoteControlClient;-><init>(Landroid/app/PendingIntent;)V
 
+    .line 115
     .line 116
     .line 117
-    iget-object v0, p0, Lorg/telegram/messenger/MusicPlayerService;->b:Landroid/media/AudioManager;
+    iput-object v1, p0, Lorg/telegram/messenger/MusicPlayerService;->a:Landroid/media/RemoteControlClient;
 
     .line 118
     .line 119
-    invoke-virtual {v0, v1}, Landroid/media/AudioManager;->registerRemoteControlClient(Landroid/media/RemoteControlClient;)V
+    iget-object v0, p0, Lorg/telegram/messenger/MusicPlayerService;->b:Landroid/media/AudioManager;
 
     .line 120
     .line 121
+    invoke-virtual {v0, v1}, Landroid/media/AudioManager;->registerRemoteControlClient(Landroid/media/RemoteControlClient;)V
+
     .line 122
+    .line 123
+    .line 124
     :cond_2
     iget-object v0, p0, Lorg/telegram/messenger/MusicPlayerService;->a:Landroid/media/RemoteControlClient;
 
-    .line 123
-    .line 124
-    const/16 v1, 0xbd
-
     .line 125
     .line 126
+    const/16 v1, 0xbd
+
+    .line 127
+    .line 128
     invoke-virtual {v0, v1}, Landroid/media/RemoteControlClient;->setTransportControlFlags(I)V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
 
-    .line 127
-    .line 128
     .line 129
+    .line 130
+    .line 131
     goto :goto_0
 
-    .line 130
+    .line 132
     :catch_0
     move-exception v0
 
-    .line 131
-    :try_start_2
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
-
-    .line 132
     .line 133
+    :try_start_2
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
+
     .line 134
+    .line 135
+    .line 136
     :cond_3
     :goto_0
-    invoke-virtual {p0, p1, p2}, Lorg/telegram/messenger/MusicPlayerService;->a(Lw07;Z)V
+    invoke-virtual {p0, p1, p2}, Lorg/telegram/messenger/MusicPlayerService;->a(Lh27;Z)V
     :try_end_2
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_1
 
-    .line 135
-    .line 136
     .line 137
+    .line 138
+    .line 139
     goto :goto_1
 
-    .line 138
+    .line 140
     :catch_1
     move-exception p0
 
-    .line 139
+    .line 141
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    .line 140
-    .line 141
     .line 142
+    .line 143
+    .line 144
     :goto_1
     return p3
 .end method

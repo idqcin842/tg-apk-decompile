@@ -1,67 +1,54 @@
 package p000;
 
-import android.location.Address;
-import android.location.Geocoder;
-import java.util.List;
-import org.telegram.tgnet.TLRPC;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class b86 extends c86 implements u16 {
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class b86 implements Runnable {
+    /* renamed from: e */
+    public final x16 f4407e;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f4894a = 0;
+    /* renamed from: f */
+    public final /* synthetic */ gh7 f4408f;
 
-    /* renamed from: b */
-    public final /* synthetic */ x86 f4895b;
-
-    /* renamed from: c */
-    public final /* synthetic */ y86 f4896c;
-
-    /* renamed from: d */
-    public final /* synthetic */ DialogC1536sd f4897d;
-
-    public /* synthetic */ b86(x86 x86Var, DialogC1536sd dialogC1536sd, y86 y86Var) {
-        this.f4895b = x86Var;
-        this.f4897d = dialogC1536sd;
-        this.f4896c = y86Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public b86(gh7 gh7Var, x16 x16Var, mq7 mq7Var) {
+        super(gh7Var, mq7Var);
+        this.f4408f = gh7Var;
+        this.f4407e = x16Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f4894a;
-        DialogC1536sd dialogC1536sd = this.f4897d;
-        y86 y86Var = this.f4896c;
-        x86 x86Var = this.f4895b;
-        switch (b) {
-            case 0:
-                dialogC1536sd.dismiss();
-                x86Var.presentFragment(y86Var);
-                break;
-            default:
-                try {
-                    List<Address> fromLocationName = new Geocoder(x86Var.getParentActivity(), s76.m24179D0().f65696y).getFromLocationName(x86Var.f82903y, 1);
-                    if (!fromLocationName.isEmpty()) {
-                        Address address = fromLocationName.get(0);
-                        TLRPC.TL_channelLocation tL_channelLocation = new TLRPC.TL_channelLocation();
-                        tL_channelLocation.address = x86Var.f82903y;
-                        TLRPC.TL_geoPoint tL_geoPoint = new TLRPC.TL_geoPoint();
-                        tL_channelLocation.geo_point = tL_geoPoint;
-                        tL_geoPoint.lat = address.getLatitude();
-                        tL_channelLocation.geo_point._long = address.getLongitude();
-                        y86Var.f86326I0 = tL_channelLocation;
-                    }
-                } catch (Exception e) {
-                    f84.m7252g(e);
-                }
-                AbstractC1097nl.m16739e3(new b86(x86Var, dialogC1536sd, y86Var));
-                break;
+    @Override // p000.u16
+    /* renamed from: b */
+    public final void mo2003b(x16 x16Var, n16 n16Var) {
+        x16 x16Var2 = this.f4407e;
+        o16 o16Var = x16Var2.mo2566m().f91844b;
+        if (o16Var == o16.f49028a) {
+            this.f4408f.mo3256h(this.f7775a);
+            return;
+        }
+        o16 o16Var2 = null;
+        while (o16Var2 != o16Var) {
+            m3232a(mo2006e());
+            o16Var2 = o16Var;
+            o16Var = x16Var2.mo2566m().f91844b;
         }
     }
 
-    public /* synthetic */ b86(x86 x86Var, y86 y86Var, DialogC1536sd dialogC1536sd) {
-        this.f4895b = x86Var;
-        this.f4896c = y86Var;
-        this.f4897d = dialogC1536sd;
+    @Override // p000.c86
+    /* renamed from: c */
+    public final void mo2004c() {
+        this.f4407e.mo2566m().mo22283b(this);
+    }
+
+    @Override // p000.c86
+    /* renamed from: d */
+    public final boolean mo2005d(x16 x16Var) {
+        return this.f4407e == x16Var;
+    }
+
+    @Override // p000.c86
+    /* renamed from: e */
+    public final boolean mo2006e() {
+        return this.f4407e.mo2566m().f91844b.compareTo(o16.f49031d) >= 0;
     }
 }

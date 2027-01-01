@@ -1,27 +1,28 @@
 package p000;
 
-import android.content.Context;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ou5 extends h81 {
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class ou5 extends hs3 {
+    /* renamed from: r */
+    public final xu5 f57201r;
 
-    /* renamed from: z1 */
-    public final /* synthetic */ av5 f55330z1;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ou5(av5 av5Var, Context context, bu5 bu5Var) {
-        super(bu5Var, context, false, false);
-        this.f55330z1 = av5Var;
+    public ou5(ju2 ju2Var, xu5 xu5Var) {
+        super(1, ju2Var);
+        this.f57201r = xu5Var;
     }
 
-    @Override // p000.hs3
-    /* renamed from: z0 */
-    public final boolean mo7992z0(Integer num) {
-        if (num.intValue() != 6) {
-            return num.intValue() == 2;
-        }
-        e91 e91Var = this.f55330z1.f3717z1;
-        return e91Var != null && e91Var.m6273c();
+    @Override // p000.h81
+    /* renamed from: p */
+    public final Throwable mo10210p(xu5 xu5Var) {
+        Throwable m25139c;
+        Object m32357v = this.f57201r.m32357v();
+        return (!(m32357v instanceof qu5) || (m25139c = ((qu5) m32357v).m25139c()) == null) ? m32357v instanceof kn2 ? ((kn2) m32357v).f38167a : xu5Var.getCancellationException() : m25139c;
+    }
+
+    @Override // p000.h81
+    /* renamed from: y */
+    public final String mo10218y() {
+        return "AwaitContinuation";
     }
 }

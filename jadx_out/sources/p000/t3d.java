@@ -1,21 +1,50 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class t3d {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-    /* renamed from: a */
-    public final m4d f69301a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class t3d extends q3d {
+    private int flags;
 
-    /* renamed from: b */
-    public final int f69302b;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "payments.paymentFormStars";
+    }
 
-    /* renamed from: c */
-    public final iw4 f69303c;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.form_id = inputSerializedData.readInt64(z);
+        this.bot_id = inputSerializedData.readInt64(z);
+        this.title = inputSerializedData.readString(z);
+        this.description = inputSerializedData.readString(z);
+        if (TLObject.hasFlag(this.flags, 32)) {
+            this.photo = xqc.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        this.invoice = lyb.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.users = Vector.deserialize(inputSerializedData, new wod((byte) 17), z);
+    }
 
-    public t3d(m4d m4dVar, int i, iw4 iw4Var) {
-        this.f69301a = m4dVar;
-        this.f69302b = i;
-        this.f69303c = iw4Var;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(2079764828);
+        int flag = TLObject.setFlag(this.flags, 4, this.can_save_credentials);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 8, this.password_missing);
+        this.flags = flag2;
+        outputSerializedData.writeInt32(flag2);
+        outputSerializedData.writeInt64(this.form_id);
+        outputSerializedData.writeInt64(this.bot_id);
+        outputSerializedData.writeString(this.title);
+        outputSerializedData.writeString(this.description);
+        if (TLObject.hasFlag(this.flags, 32)) {
+            this.photo.serializeToStream(outputSerializedData);
+        }
+        this.invoice.serializeToStream(outputSerializedData);
+        Vector.serialize(outputSerializedData, this.users);
     }
 }

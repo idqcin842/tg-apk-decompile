@@ -1,6 +1,6 @@
 .class Lorg/telegram/messenger/video/OldVideoPlayerRewinder$1;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -48,7 +48,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->h(Lorg/telegram/messenger/video/OldVideoPlayerRewinder;)Lobc;
+    invoke-static {v0}, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->h(Lorg/telegram/messenger/video/OldVideoPlayerRewinder;)Ls0f;
 
     .line 4
     .line 5
@@ -64,7 +64,7 @@
 
     .line 10
     .line 11
-    invoke-static {v0}, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->i(Lorg/telegram/messenger/video/OldVideoPlayerRewinder;)Lkb8;
+    invoke-static {v0}, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->i(Lorg/telegram/messenger/video/OldVideoPlayerRewinder;)Lbd8;
 
     .line 12
     .line 13
@@ -585,7 +585,7 @@
 
     .line 263
     .line 264
-    invoke-static {p0, v0, v1}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    invoke-static {p0, v0, v1}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 265
     .line 266

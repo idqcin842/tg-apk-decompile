@@ -1,39 +1,83 @@
 package p000;
 
-import org.telegram.messenger.voip.VoIPService;
-import org.telegram.p006ui.LaunchActivity;
-import org.telegram.tgnet.TLRPC;
+import org.json.JSONObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class w45 implements vk7 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class w45 {
 
     /* renamed from: a */
-    public final /* synthetic */ long f79351a;
+    public final lhc f80660a;
 
     /* renamed from: b */
-    public final /* synthetic */ LaunchActivity f79352b;
+    public final int f80661b;
 
     /* renamed from: c */
-    public final /* synthetic */ C0418i5 f79353c;
+    public final int f80662c;
 
-    public w45(long j, LaunchActivity launchActivity, C0418i5 c0418i5) {
-        this.f79351a = j;
-        this.f79352b = launchActivity;
-        this.f79353c = c0418i5;
-    }
+    /* renamed from: d */
+    public final String f80663d;
 
-    @Override // p000.vk7
-    public final void didReceivedNotification(int i, int i2, Object... objArr) {
-        fa2 fa2Var;
-        TLRPC.GroupCall groupCall;
-        if (VoIPService.getSharedInstance() != null) {
-            zk7.m32463e().m32476n(this, zk7.f90815v2);
-            VoIPService sharedInstance = VoIPService.getSharedInstance();
-            if (sharedInstance == null || (fa2Var = sharedInstance.groupCall) == null || (groupCall = fa2Var.f17838b) == null || groupCall.f50275id != this.f79351a || this.f79352b.isFinishing()) {
-                return;
-            }
-            w55.m29269N0(this.f79352b, this.f79353c, null, null, false, null);
+    /* renamed from: e */
+    public final String f80664e;
+
+    /* renamed from: f */
+    public final y45 f80665f;
+
+    /* renamed from: g */
+    public final byte[] f80666g;
+
+    /* renamed from: h */
+    public final String f80667h;
+
+    /* renamed from: i */
+    public final String f80668i;
+
+    /* renamed from: j */
+    public final String f80669j;
+
+    /* renamed from: k */
+    public final String f80670k;
+
+    /* renamed from: l */
+    public final int f80671l;
+
+    /* renamed from: m */
+    public boolean f80672m;
+
+    /* renamed from: n */
+    public boolean f80673n;
+
+    /* renamed from: o */
+    public boolean f80674o;
+
+    /* renamed from: p */
+    public boolean f80675p;
+
+    /* renamed from: q */
+    public boolean f80676q;
+
+    /* renamed from: r */
+    public Runnable f80677r;
+
+    public w45(d8d d8dVar, khc khcVar, JSONObject jSONObject, String str, byte[] bArr) {
+        this.f80660a = d8dVar.session;
+        this.f80661b = khcVar.msg_id;
+        this.f80662c = khcVar.expires;
+        khcVar.body.clone();
+        this.f80668i = khcVar.trace_id;
+        this.f80663d = jSONObject.getString("id");
+        this.f80664e = jSONObject.optString("method");
+        int optInt = jSONObject.optInt("errorCode", -1);
+        this.f80671l = optInt;
+        String str2 = null;
+        this.f80669j = jSONObject.optString("errorMessage", null);
+        this.f80665f = (optInt >= 0 || !jSONObject.has("transaction")) ? null : new y45(jSONObject.getJSONObject("transaction"));
+        if (optInt < 0 && jSONObject.has("data")) {
+            str2 = jSONObject.getJSONObject("data").toString();
         }
+        this.f80670k = str2;
+        this.f80667h = str;
+        this.f80666g = (byte[]) bArr.clone();
     }
 }

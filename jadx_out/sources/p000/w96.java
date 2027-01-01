@@ -1,112 +1,151 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.Path;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffXfermode;
-import android.graphics.RectF;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class w96 {
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class w96 extends nz3 {
-
-    /* renamed from: n */
-    public final Paint f79924n;
-
-    /* renamed from: r */
-    private Path f79925r;
-
-    public w96(x96 x96Var, Context context) {
-        super(x96Var, context);
-        Paint paint = new Paint(1);
-        this.f79924n = paint;
-        this.f79925r = new Path();
-        paint.setXfermode(new PorterDuffXfermode(PorterDuff.Mode.CLEAR));
-    }
-
-    @Override // p000.nz3
     /* renamed from: a */
-    public final int mo7114a(float f, float f2) {
-        float m16645M = AbstractC1097nl.m16645M(1.0f);
-        float m16645M2 = AbstractC1097nl.m16645M(19.5f);
-        float f3 = m16645M + m16645M2;
-        float f4 = f3 * 2.0f;
-        float measuredWidth = getMeasuredWidth() - f4;
-        float m8884y = gc1.m8884y(getMeasuredHeight(), f4, 2.0f, f3);
-        if (f > f3 - m16645M2 && f2 > m8884y - m16645M2 && f < f3 + m16645M2 && f2 < m8884y + m16645M2) {
-            return 1;
-        }
-        float f5 = f3 + measuredWidth;
-        return (f <= f5 - m16645M2 || f2 <= m8884y - m16645M2 || f >= f5 + m16645M2 || f2 >= m8884y + m16645M2) ? 0 : 2;
-    }
+    public final /* synthetic */ byte f82259a;
 
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        Canvas canvas2;
-        super.onDraw(canvas);
-        int saveCount = canvas.getSaveCount();
-        float showAlpha = getShowAlpha();
-        if (showAlpha <= 0.0f) {
-            return;
+    /* renamed from: a */
+    public final int m30921a(int i) {
+        switch (this.f82259a) {
+            case 0:
+                int i2 = i % 100;
+                if (i == 0) {
+                    return 1;
+                }
+                if (i == 1) {
+                    return 2;
+                }
+                if (i == 2) {
+                    return 4;
+                }
+                if (i2 < 3 || i2 > 10) {
+                    return (i2 < 11 || i2 > 99) ? 0 : 16;
+                }
+                return 8;
+            case 1:
+                int i3 = i % 100;
+                int i4 = i % 10;
+                if (i4 == 1 && i3 != 11) {
+                    return 2;
+                }
+                if (i4 < 2 || i4 > 4 || (i3 >= 12 && i3 <= 14)) {
+                    return (i4 == 0 || (i4 >= 5 && i4 <= 9) || (i3 >= 11 && i3 <= 14)) ? 16 : 0;
+                }
+                return 8;
+            case 2:
+                if (i == 0) {
+                    return 1;
+                }
+                if (i == 1) {
+                    return 2;
+                }
+                if (i == 2) {
+                    return 4;
+                }
+                if (i == 3) {
+                    return 8;
+                }
+                return i == 6 ? 16 : 0;
+            case 3:
+                if (i != 1) {
+                    return (i < 2 || i > 4) ? 0 : 8;
+                }
+                return 2;
+            case 4:
+                return (i < 0 || i >= 2) ? 0 : 2;
+            case 5:
+                if (i != 0) {
+                    return i == 1 ? 2 : 0;
+                }
+                return 1;
+            case 6:
+                if (i != 0) {
+                    return (i % 10 != 1 || i % 100 == 11) ? 0 : 2;
+                }
+                return 1;
+            case 7:
+                int i5 = i % 100;
+                int i6 = i % 10;
+                if (i6 != 1 || (i5 >= 11 && i5 <= 19)) {
+                    return (i6 < 2 || i6 > 9 || (i5 >= 11 && i5 <= 19)) ? 0 : 8;
+                }
+                return 2;
+            case 8:
+                return (i % 10 != 1 || i == 11) ? 0 : 2;
+            case 9:
+                int i7 = i % 100;
+                if (i == 1) {
+                    return 2;
+                }
+                if (i == 0 || (i7 >= 2 && i7 <= 10)) {
+                    return 8;
+                }
+                return (i7 < 11 || i7 > 19) ? 0 : 16;
+            case 10:
+                return 0;
+            case 11:
+                return i == 1 ? 2 : 0;
+            case 12:
+                int i8 = i % 100;
+                int i9 = i % 10;
+                if (i == 1) {
+                    return 2;
+                }
+                if (i9 < 2 || i9 > 4 || (i8 >= 12 && i8 <= 14)) {
+                    return ((i9 < 0 || i9 > 1) && (i9 < 5 || i9 > 9) && (i8 < 12 || i8 > 14)) ? 0 : 16;
+                }
+                return 8;
+            case 13:
+                int i10 = i % 100;
+                if (i == 1) {
+                    return 2;
+                }
+                return (i == 0 || (i10 >= 1 && i10 <= 19)) ? 8 : 0;
+            case 14:
+                int i11 = i % 100;
+                int i12 = i % 10;
+                if (i12 != 1 || i11 == 11) {
+                    return (i12 < 2 || i12 > 4 || (i11 >= 12 && i11 <= 14)) ? 0 : 8;
+                }
+                return 2;
+            case 15:
+                int i13 = i % 100;
+                if (i13 == 1) {
+                    return 2;
+                }
+                if (i13 == 2) {
+                    return 4;
+                }
+                return (i13 < 3 || i13 > 4) ? 0 : 8;
+            case 16:
+                if (i < 0 || i > 1) {
+                    return (i < 2 || i > 10) ? 0 : 8;
+                }
+                return 2;
+            case 17:
+                if (i != 1) {
+                    return i == 2 ? 4 : 0;
+                }
+                return 2;
+            case 18:
+                if (i == 0) {
+                    return 1;
+                }
+                if (i == 1) {
+                    return 2;
+                }
+                if (i == 2) {
+                    return 4;
+                }
+                if (i == 3) {
+                    return 8;
+                }
+                return i == 6 ? 16 : 0;
+            default:
+                return (i == 0 || i == 1) ? 2 : 0;
         }
-        if (showAlpha < 1.0f) {
-            int i = (int) (showAlpha * 255.0f);
-            canvas2 = canvas;
-            canvas2.saveLayerAlpha(0.0f, 0.0f, getWidth(), getHeight(), i, 31);
-        } else {
-            canvas2 = canvas;
-        }
-        float m16645M = AbstractC1097nl.m16645M(2.0f);
-        float m16655O = AbstractC1097nl.m16655O(5.66f);
-        float m16645M2 = m16645M + m16655O + AbstractC1097nl.m16645M(15.0f);
-        float f = m16645M2 * 2.0f;
-        float measuredWidth = getMeasuredWidth() - f;
-        float measuredHeight = getMeasuredHeight() - f;
-        RectF rectF = AbstractC1097nl.f46076P;
-        float f2 = m16645M2 + measuredWidth;
-        float f3 = m16645M2 + measuredHeight;
-        rectF.set(m16645M2, m16645M2, f2, f3);
-        float m16645M3 = AbstractC1097nl.m16645M(12.0f);
-        float min = Math.min(m16645M3, measuredWidth / 2.0f);
-        float f4 = measuredHeight / 2.0f;
-        float min2 = Math.min(m16645M3, f4);
-        this.f79925r.rewind();
-        float f5 = min * 2.0f;
-        float f6 = m16645M2 + f5;
-        float f7 = 2.0f * min2;
-        float f8 = m16645M2 + f7;
-        rectF.set(m16645M2, m16645M2, f6, f8);
-        this.f79925r.arcTo(rectF, 180.0f, 90.0f);
-        float f9 = f2 - f5;
-        rectF.set(f9, m16645M2, f2, f8);
-        this.f79925r.arcTo(rectF, 270.0f, 90.0f);
-        Path path = this.f79925r;
-        Paint paint = this.f47361a;
-        canvas2.drawPath(path, paint);
-        this.f79925r.rewind();
-        float f10 = f3 - f7;
-        rectF.set(m16645M2, f10, f6, f3);
-        this.f79925r.arcTo(rectF, 180.0f, -90.0f);
-        rectF.set(f9, f10, f2, f3);
-        this.f79925r.arcTo(rectF, 90.0f, -90.0f);
-        canvas2.drawPath(this.f79925r, paint);
-        float f11 = m16645M2 + f4;
-        Paint paint2 = this.f47363c;
-        canvas2.drawCircle(m16645M2, f11, m16655O, paint2);
-        Paint paint3 = this.f47362b;
-        canvas2.drawCircle(m16645M2, f11, (m16655O - AbstractC1097nl.m16645M(1.0f)) + 1.0f, paint3);
-        canvas2.drawCircle(f2, f11, m16655O, paint2);
-        canvas2.drawCircle(f2, f11, (m16655O - AbstractC1097nl.m16645M(1.0f)) + 1.0f, paint3);
-        canvas2.saveLayerAlpha(0.0f, 0.0f, getWidth(), getHeight(), zk7.f90703d4, 31);
-        float f12 = m16645M2 + min2;
-        float f13 = f3 - min2;
-        canvas.drawLine(m16645M2, f12, m16645M2, f13, paint);
-        canvas.drawLine(f2, f12, f2, f13, paint);
-        Paint paint4 = this.f79924n;
-        canvas.drawCircle(f2, f11, (AbstractC1097nl.m16645M(1.0f) + m16655O) - 1.0f, paint4);
-        canvas.drawCircle(m16645M2, f11, (m16655O + AbstractC1097nl.m16645M(1.0f)) - 1.0f, paint4);
-        canvas.restoreToCount(saveCount);
     }
 }

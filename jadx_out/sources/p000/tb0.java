@@ -1,271 +1,367 @@
 package p000;
 
-import android.content.Context;
-import android.os.SystemClock;
 import android.util.Log;
-import com.google.android.gms.common.api.Status;
-import java.io.Serializable;
+import java.io.PrintWriter;
+import java.lang.reflect.Modifier;
 import java.util.ArrayList;
-import java.util.Collections;
-import java.util.HashMap;
-import java.util.Iterator;
-import java.util.List;
-import java.util.Random;
-import java.util.TimeZone;
-import p003j$.util.concurrent.ConcurrentHashMap;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class tb0 {
+public final class tb0 implements jn4 {
 
     /* renamed from: a */
-    public int f69819a;
+    public final ArrayList f71704a;
 
     /* renamed from: b */
-    public boolean f69820b;
+    public int f71705b;
 
     /* renamed from: c */
-    public final Serializable f69821c;
+    public int f71706c;
 
     /* renamed from: d */
-    public final Serializable f69822d;
+    public int f71707d;
 
     /* renamed from: e */
-    public final Object f69823e;
+    public int f71708e;
 
     /* renamed from: f */
-    public Object f69824f;
+    public int f71709f;
 
-    public tb0(kg2 kg2Var, byte[] bArr) {
-        this.f69824f = kg2Var;
-        this.f69819a = kg2Var.f36758e;
-        this.f69821c = kg2Var.f36757d;
-        this.f69822d = kg2Var.f36759f;
-        gde gdeVar = new gde();
-        gdeVar.f22174a = 0L;
-        gdeVar.f22175b = 0L;
-        gdeVar.f22176c = 0;
-        if (lde.f39138a == null) {
-            synchronized (u5e.f72334a) {
-                if (lde.f39138a == null) {
-                    lde.f39138a = new lde[0];
-                }
-            }
+    /* renamed from: g */
+    public boolean f71710g;
+
+    /* renamed from: h */
+    public String f71711h;
+
+    /* renamed from: i */
+    public int f71712i;
+
+    /* renamed from: j */
+    public CharSequence f71713j;
+
+    /* renamed from: k */
+    public int f71714k;
+
+    /* renamed from: l */
+    public CharSequence f71715l;
+
+    /* renamed from: m */
+    public ArrayList f71716m;
+
+    /* renamed from: n */
+    public ArrayList f71717n;
+
+    /* renamed from: o */
+    public boolean f71718o;
+
+    /* renamed from: p */
+    public ArrayList f71719p;
+
+    /* renamed from: q */
+    public final mn4 f71720q;
+
+    /* renamed from: r */
+    public boolean f71721r;
+
+    /* renamed from: s */
+    public int f71722s;
+
+    public tb0(mn4 mn4Var) {
+        mn4Var.m16960H();
+        lm4 lm4Var = mn4Var.f44579w;
+        if (lm4Var != null) {
+            lm4Var.f40992b.getClassLoader();
         }
-        gdeVar.f22177d = lde.f39138a;
-        byte[] bArr2 = ofd.f48879b;
-        gdeVar.f22178e = bArr2;
-        gdeVar.f22179f = bArr2;
-        gdeVar.f22180h = "";
-        gdeVar.f22181n = "";
-        gdeVar.f22182r = "";
-        gdeVar.f22183s = 180000L;
-        gdeVar.f22184w = bArr2;
-        gdeVar.f22185x = "";
-        gdeVar.f22186y = ofd.f48878a;
-        gdeVar.f22173E = false;
-        this.f69823e = gdeVar;
-        this.f69820b = false;
-        gdeVar.f22173E = u6d.m26389a(kg2Var.f36754a);
-        kg2Var.f36761h.getClass();
-        gdeVar.f22174a = System.currentTimeMillis();
-        kg2Var.f36761h.getClass();
-        gdeVar.f22175b = SystemClock.elapsedRealtime();
-        gdeVar.f22183s = TimeZone.getDefault().getOffset(gdeVar.f22174a) / 1000;
-        gdeVar.f22179f = bArr;
+        this.f71704a = new ArrayList();
+        this.f71718o = false;
+        this.f71722s = -1;
+        this.f71720q = mn4Var;
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:22:0x0165  */
+    @Override // p000.jn4
     /* renamed from: a */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final void m25636a() {
-        List m25649e;
-        String str;
-        String str2;
-        int i;
-        long parseLong;
-        long parseLong2;
-        boolean mo3322g;
-        sbe sbeVar;
-        kg2 kg2Var = (kg2) this.f69824f;
-        if (this.f69820b) {
-            wdb.m29485b("do not reuse LogEventBuilder");
-            return;
+    public final boolean mo13574a(ArrayList arrayList, ArrayList arrayList2) {
+        if (mn4.m16949K(2)) {
+            Log.v("FragmentManager", "Run: " + this);
         }
-        boolean z = true;
-        z = true;
-        z = true;
-        z = true;
-        this.f69820b = true;
-        mbf mbfVar = new mbf(kg2Var.f36755b, kg2Var.f36756c, this.f69819a, (String) this.f69821c, (u7e) this.f69822d);
-        gde gdeVar = (gde) this.f69823e;
-        std stdVar = new std(mbfVar, gdeVar);
-        Context context = kg2Var.f36762i.f79830a;
-        byte b = 0;
-        int i2 = gdeVar != null ? gdeVar.f22176c : 0;
-        boolean booleanValue = ((Boolean) w7f.f79829i.m23405a()).booleanValue();
-        l3d l3dVar = null;
-        String str3 = mbfVar.f41836h;
-        int i3 = mbfVar.f41832c;
-        if (booleanValue) {
-            if (str3 == null || str3.isEmpty()) {
-                str3 = i3 >= 0 ? String.valueOf(i3) : null;
-            }
-            if (str3 != null) {
-                if (context == null) {
-                    m25649e = Collections.EMPTY_LIST;
-                } else {
-                    ConcurrentHashMap concurrentHashMap = w7f.f79825e;
-                    r7d r7dVar = (r7d) concurrentHashMap.get(str3);
-                    if (r7dVar == null) {
-                        efb efbVar = w7f.f79823c;
-                        tbe m25647f = tbe.m25647f();
-                        efbVar.getClass();
-                        l9d l9dVar = new l9d(efbVar, str3, m25647f);
-                        r7dVar = (r7d) concurrentHashMap.putIfAbsent(str3, l9dVar);
-                        if (r7dVar == null) {
-                            r7dVar = l9dVar;
-                        }
-                    }
-                    m25649e = ((tbe) r7dVar.m23405a()).m25649e();
-                }
-                Iterator it = m25649e.iterator();
-                while (true) {
-                    if (!it.hasNext()) {
-                        break;
-                    }
-                    sbe sbeVar2 = (sbe) it.next();
-                    if (!sbeVar2.m24524f() || sbeVar2.m24523e() == 0 || sbeVar2.m24523e() == i2) {
-                        if (!w7f.m29366b(w7f.m29365a(w7f.m29368d(context), sbeVar2.m24525g()), sbeVar2.m24526h(), sbeVar2.m24527i())) {
-                            z = false;
-                            break;
-                        }
-                    }
-                }
-            }
-        } else {
-            if (str3 == null || str3.isEmpty()) {
-                str3 = i3 >= 0 ? String.valueOf(i3) : null;
-            }
-            if (str3 != null) {
-                if (context == null || !w7f.m29367c(context)) {
-                    str = null;
-                } else {
-                    HashMap hashMap = w7f.f79826f;
-                    r7d r7dVar2 = (r7d) hashMap.get(str3);
-                    if (r7dVar2 == null) {
-                        efb efbVar2 = w7f.f79824d;
-                        efbVar2.getClass();
-                        a9d a9dVar = new a9d(efbVar2, str3, l3dVar, z ? (byte) 1 : (byte) 0);
-                        hashMap.put(str3, a9dVar);
-                        r7dVar2 = a9dVar;
-                    }
-                    str = (String) r7dVar2.m23405a();
-                }
-                if (str != null) {
-                    int indexOf = str.indexOf(44);
-                    if (indexOf >= 0) {
-                        str2 = str.substring(0, indexOf);
-                        i = indexOf + 1;
-                    } else {
-                        str2 = "";
-                        i = 0;
-                    }
-                    int indexOf2 = str.indexOf(47, i);
-                    if (indexOf2 <= 0) {
-                        Log.e("LogSamplerImpl", str.length() != 0 ? "Failed to parse the rule: ".concat(str) : new String("Failed to parse the rule: "));
-                    } else {
-                        try {
-                            parseLong = Long.parseLong(str.substring(i, indexOf2));
-                            parseLong2 = Long.parseLong(str.substring(indexOf2 + 1));
-                        } catch (NumberFormatException e) {
-                            Log.e("LogSamplerImpl", str.length() != 0 ? "parseLong() failed while parsing: ".concat(str) : new String("parseLong() failed while parsing: "), e);
-                        }
-                        if (parseLong < 0 || parseLong2 < 0) {
-                            StringBuilder sb = new StringBuilder(72);
-                            sb.append("negative values not supported: ");
-                            sb.append(parseLong);
-                            sb.append("/");
-                            sb.append(parseLong2);
-                            Log.e("LogSamplerImpl", sb.toString());
-                        } else {
-                            rbe m24522j = sbe.m24522j();
-                            m24522j.m21887b();
-                            ((sbe) m24522j.f57344b).m24528k(str2);
-                            m24522j.m21887b();
-                            ((sbe) m24522j.f57344b).m24529l(parseLong);
-                            m24522j.m21887b();
-                            ((sbe) m24522j.f57344b).m24530m(parseLong2);
-                            rjd m21888c = m24522j.m21888c();
-                            byte byteValue = ((Byte) m21888c.mo23605a(1)).byteValue();
-                            if (byteValue == 1) {
-                                mo3322g = true;
-                            } else if (byteValue == 0) {
-                                mo3322g = false;
-                            } else {
-                                ztd ztdVar = ztd.f91429c;
-                                ztdVar.getClass();
-                                mo3322g = ztdVar.m32650a(m21888c.getClass()).mo3322g(m21888c);
-                                m21888c.mo23605a(2);
-                            }
-                            if (!mo3322g) {
-                                throw new hn2();
-                            }
-                            sbeVar = (sbe) m21888c;
-                            if (sbeVar != null) {
-                                z = w7f.m29366b(w7f.m29365a(w7f.m29368d(context), sbeVar.m24525g()), sbeVar.m24526h(), sbeVar.m24527i());
-                            }
-                        }
-                    }
-                }
-                sbeVar = null;
-                if (sbeVar != null) {
-                }
-            }
+        arrayList.add(this);
+        arrayList2.add(Boolean.FALSE);
+        if (!this.f71710g) {
+            return true;
         }
-        if (!z) {
-            new mya(l3dVar, b).mo4413a(Status.f9528e);
-            return;
-        }
-        u64 u64Var = kg2Var.f36760g;
-        u64Var.getClass();
-        u64Var.m12191d(2, new oce(stdVar, u64Var.f31403i));
+        this.f71720q.f44560d.add(this);
+        return true;
     }
 
     /* renamed from: b */
-    public final Object m25637b() {
-        ArrayList arrayList = (ArrayList) this.f69822d;
-        if (((ArrayList) this.f69821c).isEmpty()) {
-            return null;
-        }
-        Object obj = this.f69824f;
-        if (this.f69819a >= arrayList.size()) {
-            if (this.f69820b) {
-                Collections.shuffle(arrayList, (Random) this.f69823e);
-                this.f69819a = 0;
-            } else {
-                this.f69819a = 0;
-            }
-        }
-        int i = this.f69819a;
-        this.f69819a = i + 1;
-        this.f69824f = arrayList.get(i);
-        return obj;
+    public final void m27658b(co4 co4Var) {
+        this.f71704a.add(co4Var);
+        co4Var.f9053d = this.f71705b;
+        co4Var.f9054e = this.f71706c;
+        co4Var.f9055f = this.f71707d;
+        co4Var.f9056g = this.f71708e;
     }
 
-    public tb0(ArrayList arrayList) {
-        this.f69820b = true;
-        ArrayList arrayList2 = new ArrayList(arrayList == null ? new ArrayList() : arrayList);
-        this.f69821c = arrayList2;
-        ArrayList arrayList3 = new ArrayList(arrayList2);
-        this.f69822d = arrayList3;
-        this.f69819a = 0;
-        Random random = new Random();
-        this.f69823e = random;
-        Collections.shuffle(arrayList3, random);
-        this.f69819a = 0;
-        m25637b();
+    /* renamed from: c */
+    public final void m27659c(int i) {
+        if (this.f71710g) {
+            if (mn4.m16949K(2)) {
+                Log.v("FragmentManager", "Bump nesting in " + this + " by " + i);
+            }
+            ArrayList arrayList = this.f71704a;
+            int size = arrayList.size();
+            for (int i2 = 0; i2 < size; i2++) {
+                co4 co4Var = (co4) arrayList.get(i2);
+                jm4 jm4Var = co4Var.f9051b;
+                if (jm4Var != null) {
+                    jm4Var.f34670M += i;
+                    if (mn4.m16949K(2)) {
+                        Log.v("FragmentManager", "Bump nesting of " + co4Var.f9051b + " to " + co4Var.f9051b.f34670M);
+                    }
+                }
+            }
+        }
+    }
+
+    /* renamed from: d */
+    public final void m27660d() {
+        ArrayList arrayList = this.f71704a;
+        int size = arrayList.size() - 1;
+        while (size >= 0) {
+            co4 co4Var = (co4) arrayList.get(size);
+            if (co4Var.f9052c) {
+                if (co4Var.f9050a == 8) {
+                    co4Var.f9052c = false;
+                    arrayList.remove(size - 1);
+                    size--;
+                } else {
+                    int i = co4Var.f9051b.f34676S;
+                    co4Var.f9050a = 2;
+                    co4Var.f9052c = false;
+                    for (int i2 = size - 1; i2 >= 0; i2--) {
+                        co4 co4Var2 = (co4) arrayList.get(i2);
+                        if (co4Var2.f9052c && co4Var2.f9051b.f34676S == i) {
+                            arrayList.remove(i2);
+                            size--;
+                        }
+                    }
+                }
+            }
+            size--;
+        }
+    }
+
+    /* renamed from: e */
+    public final int m27661e(boolean z, boolean z2) {
+        if (this.f71721r) {
+            t1e.m27432h("commit already called");
+            return 0;
+        }
+        if (mn4.m16949K(2)) {
+            Log.v("FragmentManager", "Commit: " + this);
+            PrintWriter printWriter = new PrintWriter(new oc6());
+            m27663g("  ", printWriter, true);
+            printWriter.close();
+        }
+        this.f71721r = true;
+        boolean z3 = this.f71710g;
+        mn4 mn4Var = this.f71720q;
+        if (z3) {
+            this.f71722s = mn4Var.f44567k.getAndIncrement();
+        } else {
+            this.f71722s = -1;
+        }
+        if (z2) {
+            mn4Var.m17006y(this, z);
+        }
+        return this.f71722s;
+    }
+
+    /* renamed from: f */
+    public final void m27662f(int i, jm4 jm4Var, String str) {
+        String str2 = jm4Var.f34695f0;
+        if (str2 != null) {
+            bo4.m2575c(jm4Var, str2);
+        }
+        Class<?> cls = jm4Var.getClass();
+        int modifiers = cls.getModifiers();
+        if (cls.isAnonymousClass() || !Modifier.isPublic(modifiers) || (cls.isMemberClass() && !Modifier.isStatic(modifiers))) {
+            throw new IllegalStateException("Fragment " + cls.getCanonicalName() + " must be a public static class to be  properly recreated from instance state.");
+        }
+        if (str != null) {
+            String str3 = jm4Var.f34677T;
+            if (str3 != null && !str.equals(str3)) {
+                StringBuilder sb = new StringBuilder("Can't change tag of fragment ");
+                sb.append(jm4Var);
+                sb.append(": was ");
+                t1e.m27432h(fk6.m7176p(jm4Var.f34677T, " now ", str, sb));
+                return;
+            }
+            jm4Var.f34677T = str;
+        }
+        if (i != 0) {
+            if (i == -1) {
+                throw new IllegalArgumentException("Can't add fragment " + jm4Var + " with tag " + str + " to container view with no id");
+            }
+            int i2 = jm4Var.f34675R;
+            if (i2 != 0 && i2 != i) {
+                StringBuilder sb2 = new StringBuilder("Can't change container ID of fragment ");
+                sb2.append(jm4Var);
+                int i3 = jm4Var.f34675R;
+                sb2.append(": was ");
+                sb2.append(i3);
+                sb2.append(" now ");
+                sb2.append(i);
+                throw new IllegalStateException(sb2.toString());
+            }
+            jm4Var.f34675R = i;
+            jm4Var.f34676S = i;
+        }
+        m27658b(new co4(1, jm4Var));
+        jm4Var.f34671N = this.f71720q;
+    }
+
+    /* renamed from: g */
+    public final void m27663g(String str, PrintWriter printWriter, boolean z) {
+        String str2;
+        if (z) {
+            printWriter.print(str);
+            printWriter.print("mName=");
+            printWriter.print(this.f71711h);
+            printWriter.print(" mIndex=");
+            printWriter.print(this.f71722s);
+            printWriter.print(" mCommitted=");
+            printWriter.println(this.f71721r);
+            if (this.f71709f != 0) {
+                printWriter.print(str);
+                printWriter.print("mTransition=#");
+                printWriter.print(Integer.toHexString(this.f71709f));
+            }
+            if (this.f71705b != 0 || this.f71706c != 0) {
+                printWriter.print(str);
+                printWriter.print("mEnterAnim=#");
+                printWriter.print(Integer.toHexString(this.f71705b));
+                printWriter.print(" mExitAnim=#");
+                printWriter.println(Integer.toHexString(this.f71706c));
+            }
+            if (this.f71707d != 0 || this.f71708e != 0) {
+                printWriter.print(str);
+                printWriter.print("mPopEnterAnim=#");
+                printWriter.print(Integer.toHexString(this.f71707d));
+                printWriter.print(" mPopExitAnim=#");
+                printWriter.println(Integer.toHexString(this.f71708e));
+            }
+            if (this.f71712i != 0 || this.f71713j != null) {
+                printWriter.print(str);
+                printWriter.print("mBreadCrumbTitleRes=#");
+                printWriter.print(Integer.toHexString(this.f71712i));
+                printWriter.print(" mBreadCrumbTitleText=");
+                printWriter.println(this.f71713j);
+            }
+            if (this.f71714k != 0 || this.f71715l != null) {
+                printWriter.print(str);
+                printWriter.print("mBreadCrumbShortTitleRes=#");
+                printWriter.print(Integer.toHexString(this.f71714k));
+                printWriter.print(" mBreadCrumbShortTitleText=");
+                printWriter.println(this.f71715l);
+            }
+        }
+        ArrayList arrayList = this.f71704a;
+        if (arrayList.isEmpty()) {
+            return;
+        }
+        printWriter.print(str);
+        printWriter.println("Operations:");
+        int size = arrayList.size();
+        for (int i = 0; i < size; i++) {
+            co4 co4Var = (co4) arrayList.get(i);
+            switch (co4Var.f9050a) {
+                case 0:
+                    str2 = "NULL";
+                    break;
+                case 1:
+                    str2 = "ADD";
+                    break;
+                case 2:
+                    str2 = "REPLACE";
+                    break;
+                case 3:
+                    str2 = "REMOVE";
+                    break;
+                case 4:
+                    str2 = "HIDE";
+                    break;
+                case 5:
+                    str2 = "SHOW";
+                    break;
+                case 6:
+                    str2 = "DETACH";
+                    break;
+                case 7:
+                    str2 = "ATTACH";
+                    break;
+                case 8:
+                    str2 = "SET_PRIMARY_NAV";
+                    break;
+                case 9:
+                    str2 = "UNSET_PRIMARY_NAV";
+                    break;
+                case 10:
+                    str2 = "OP_SET_MAX_LIFECYCLE";
+                    break;
+                default:
+                    str2 = "cmd=" + co4Var.f9050a;
+                    break;
+            }
+            printWriter.print(str);
+            printWriter.print("  Op #");
+            printWriter.print(i);
+            printWriter.print(": ");
+            printWriter.print(str2);
+            printWriter.print(" ");
+            printWriter.println(co4Var.f9051b);
+            if (z) {
+                if (co4Var.f9053d != 0 || co4Var.f9054e != 0) {
+                    printWriter.print(str);
+                    printWriter.print("enterAnim=#");
+                    printWriter.print(Integer.toHexString(co4Var.f9053d));
+                    printWriter.print(" exitAnim=#");
+                    printWriter.println(Integer.toHexString(co4Var.f9054e));
+                }
+                if (co4Var.f9055f != 0 || co4Var.f9056g != 0) {
+                    printWriter.print(str);
+                    printWriter.print("popEnterAnim=#");
+                    printWriter.print(Integer.toHexString(co4Var.f9055f));
+                    printWriter.print(" popExitAnim=#");
+                    printWriter.println(Integer.toHexString(co4Var.f9056g));
+                }
+            }
+        }
+    }
+
+    /* renamed from: h */
+    public final void m27664h(jm4 jm4Var) {
+        mn4 mn4Var = jm4Var.f34671N;
+        if (mn4Var == null || mn4Var == this.f71720q) {
+            m27658b(new co4(3, jm4Var));
+            return;
+        }
+        throw new IllegalStateException("Cannot remove Fragment attached to a different FragmentManager. Fragment " + jm4Var.toString() + " is already attached to a FragmentManager.");
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder(128);
+        sb.append("BackStackEntry{");
+        sb.append(Integer.toHexString(System.identityHashCode(this)));
+        if (this.f71722s >= 0) {
+            sb.append(" #");
+            sb.append(this.f71722s);
+        }
+        if (this.f71711h != null) {
+            sb.append(" ");
+            sb.append(this.f71711h);
+        }
+        sb.append("}");
+        return sb.toString();
     }
 }

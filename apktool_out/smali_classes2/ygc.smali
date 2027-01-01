@@ -1,154 +1,204 @@
-.class public final synthetic Lygc;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.class public final Lygc;
+.super Lxgc;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Lorg/telegram/tgnet/TLRPC$User;
-
-.field public final synthetic b:Lorg/telegram/tgnet/TLRPC$Chat;
-
-.field public final synthetic c:Ljava/lang/String;
-
-.field public final synthetic d:Z
-
-.field public final synthetic e:Z
-
-.field public final synthetic f:Z
-
-.field public final synthetic h:Landroid/app/Activity;
-
-.field public final synthetic n:Lorg/telegram/ui/ActionBar/e;
-
-.field public final synthetic r:Li5;
+.field public final synthetic a:B
 
 
 # direct methods
-.method public synthetic constructor <init>(Lorg/telegram/tgnet/TLRPC$User;Lorg/telegram/tgnet/TLRPC$Chat;Ljava/lang/String;ZZZLandroid/app/Activity;Lorg/telegram/ui/ActionBar/e;Li5;)V
+.method public synthetic constructor <init>(B)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p1, p0, Lygc;->a:B
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lygc;->a:Lorg/telegram/tgnet/TLRPC$User;
+    invoke-direct {p0}, Lwgc;-><init>()V
 
+    .line 4
     .line 5
     .line 6
-    iput-object p2, p0, Lygc;->b:Lorg/telegram/tgnet/TLRPC$Chat;
-
-    .line 7
-    .line 8
-    iput-object p3, p0, Lygc;->c:Ljava/lang/String;
-
-    .line 9
-    .line 10
-    iput-boolean p4, p0, Lygc;->d:Z
-
-    .line 11
-    .line 12
-    iput-boolean p5, p0, Lygc;->e:Z
-
-    .line 13
-    .line 14
-    iput-boolean p6, p0, Lygc;->f:Z
-
-    .line 15
-    .line 16
-    iput-object p7, p0, Lygc;->h:Landroid/app/Activity;
-
-    .line 17
-    .line 18
-    iput-object p8, p0, Lygc;->n:Lorg/telegram/ui/ActionBar/e;
-
-    .line 19
-    .line 20
-    iput-object p9, p0, Lygc;->r:Li5;
-
-    .line 21
-    .line 22
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 17
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 3
 
     .line 1
-    move-object/from16 v0, p0
+    iget-byte v0, p0, Lygc;->a:B
 
     .line 2
     .line 3
-    const-wide/16 v1, 0x0
+    const/4 v1, 0x1
 
     .line 4
-    .line 5
-    sput-wide v1, Ldhc;->a:J
+    packed-switch v0, :pswitch_data_0
 
+    .line 5
     .line 6
     .line 7
-    const/4 v15, 0x1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 8
-    const/16 v16, 0x0
-
     .line 9
     .line 10
-    iget-object v3, v0, Lygc;->a:Lorg/telegram/tgnet/TLRPC$User;
+    move-result v0
 
     .line 11
+    and-int/lit8 v0, v0, -0xd
+
     .line 12
-    iget-object v4, v0, Lygc;->b:Lorg/telegram/tgnet/TLRPC$Chat;
-
     .line 13
+    or-int/lit8 v0, v0, 0x10
+
     .line 14
-    iget-object v5, v0, Lygc;->c:Ljava/lang/String;
-
     .line 15
-    .line 16
-    const/4 v6, 0x0
+    iput v0, p0, Lxgc;->flags:I
 
+    .line 16
     .line 17
-    const/4 v7, 0x0
+    const/4 v2, 0x2
 
     .line 18
-    iget-boolean v8, v0, Lygc;->d:Z
+    invoke-static {v0, v2}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 19
     .line 20
-    iget-boolean v9, v0, Lygc;->e:Z
-
     .line 21
+    move-result v0
+
     .line 22
-    iget-boolean v10, v0, Lygc;->f:Z
+    iput-boolean v0, p0, Lwgc;->has_viewers:Z
 
     .line 23
     .line 24
-    iget-object v11, v0, Lygc;->h:Landroid/app/Activity;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 25
     .line 26
-    iget-object v12, v0, Lygc;->n:Lorg/telegram/ui/ActionBar/e;
-
     .line 27
+    move-result v0
+
     .line 28
-    iget-object v13, v0, Lygc;->r:Li5;
+    iput v0, p0, Lwgc;->views_count:I
 
     .line 29
     .line 30
-    const/4 v14, 0x1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 31
-    invoke-static/range {v3 .. v16}, Ldhc;->b(Lorg/telegram/tgnet/TLRPC$User;Lorg/telegram/tgnet/TLRPC$Chat;Ljava/lang/String;Lorg/telegram/tgnet/TLRPC$InputPeer;ZZZZLandroid/app/Activity;Lorg/telegram/ui/ActionBar/e;Li5;ZZZ)V
-
     .line 32
     .line 33
+    move-result v0
+
     .line 34
+    iput v0, p0, Lwgc;->reactions_count:I
+
+    .line 35
+    .line 36
+    iget v0, p0, Lxgc;->flags:I
+
+    .line 37
+    .line 38
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 39
+    .line 40
+    .line 41
+    move-result v0
+
+    .line 42
+    if-eqz v0, :cond_0
+
+    .line 43
+    .line 44
+    invoke-static {p1, p2}, Lorg/telegram/tgnet/Vector;->deserializeLong(Lorg/telegram/tgnet/InputSerializedData;Z)Ljava/util/ArrayList;
+
+    .line 45
+    .line 46
+    .line 47
+    move-result-object p1
+
+    .line 48
+    iput-object p1, p0, Lwgc;->recent_viewers:Ljava/util/ArrayList;
+
+    .line 49
+    .line 50
+    :cond_0
     return-void
+
+    .line 51
+    :pswitch_0
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 52
+    .line 53
+    .line 54
+    move-result v0
+
+    .line 55
+    and-int/lit8 v0, v0, -0x1f
+
+    .line 56
+    .line 57
+    iput v0, p0, Lxgc;->flags:I
+
+    .line 58
+    .line 59
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 60
+    .line 61
+    .line 62
+    move-result v0
+
+    .line 63
+    iput v0, p0, Lwgc;->views_count:I
+
+    .line 64
+    .line 65
+    iget v0, p0, Lxgc;->flags:I
+
+    .line 66
+    .line 67
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 68
+    .line 69
+    .line 70
+    move-result v0
+
+    .line 71
+    if-eqz v0, :cond_1
+
+    .line 72
+    .line 73
+    invoke-static {p1, p2}, Lorg/telegram/tgnet/Vector;->deserializeLong(Lorg/telegram/tgnet/InputSerializedData;Z)Ljava/util/ArrayList;
+
+    .line 74
+    .line 75
+    .line 76
+    move-result-object p1
+
+    .line 77
+    iput-object p1, p0, Lwgc;->recent_viewers:Ljava/util/ArrayList;
+
+    .line 78
+    .line 79
+    :cond_1
+    return-void
+
+    .line 80
+    nop
+
+    .line 81
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

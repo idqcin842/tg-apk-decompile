@@ -1,52 +1,26 @@
 package p000;
 
-import android.widget.FrameLayout;
-import org.telegram.tgnet.TLRPC;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class f20 implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public abstract class f20 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f17148a;
+    public float f17003a = 1.0f;
+
+    /* renamed from: a */
+    public abstract short mo6648a();
 
     /* renamed from: b */
-    public final /* synthetic */ h30 f17149b;
+    public int mo6649b() {
+        return -1;
+    }
 
     /* renamed from: c */
-    public final /* synthetic */ TLRPC.TL_error f17150c;
+    public abstract boolean mo6650c();
 
-    public /* synthetic */ f20(h30 h30Var, TLRPC.TL_error tL_error, byte b) {
-        this.f17148a = b;
-        this.f17149b = h30Var;
-        this.f17150c = tL_error;
-    }
+    /* renamed from: d */
+    public abstract void mo6651d();
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        FrameLayout frameLayout;
-        ckb ckbVar;
-        byte b = this.f17148a;
-        TLRPC.TL_error tL_error = this.f17150c;
-        h30 h30Var = this.f17149b;
-        switch (b) {
-            case 0:
-                frameLayout = (FrameLayout) h30Var.f40346b;
-                ckbVar = h30Var.f40306H0;
-                break;
-            case 1:
-                frameLayout = (FrameLayout) h30Var.f40346b;
-                ckbVar = h30Var.f40306H0;
-                break;
-            case 2:
-                frameLayout = (FrameLayout) h30Var.f40346b;
-                ckbVar = h30Var.f40306H0;
-                break;
-            default:
-                frameLayout = (FrameLayout) h30Var.f40346b;
-                ckbVar = h30Var.f40306H0;
-                break;
-        }
-        bi8.m2830s(frameLayout, ckbVar, tL_error, false);
-    }
+    /* renamed from: e */
+    public abstract void mo6652e(int i, int i2);
 }

@@ -1,127 +1,144 @@
 .class public final Lh60;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Llo7;
+.super Landroid/media/AudioTrack$StreamEventCallback;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# static fields
-.field public static final a:Lh60;
-
-.field public static final b:Lw64;
-
-.field public static final c:Lw64;
+# instance fields
+.field public final synthetic a:Li60;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(Li60;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lh60;
+    iput-object p1, p0, Lh60;->a:Li60;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Landroid/media/AudioTrack$StreamEventCallback;-><init>()V
 
     .line 4
     .line 5
     .line 6
-    sput-object v0, Lh60;->a:Lh60;
-
-    .line 7
-    .line 8
-    const-string v0, "clientType"
-
-    .line 9
-    .line 10
-    invoke-static {v0}, Lw64;->c(Ljava/lang/String;)Lw64;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object v0
-
-    .line 14
-    sput-object v0, Lh60;->b:Lw64;
-
-    .line 15
-    .line 16
-    const-string v0, "androidClientInfo"
-
-    .line 17
-    .line 18
-    invoke-static {v0}, Lw64;->c(Ljava/lang/String;)Lw64;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object v0
-
-    .line 22
-    sput-object v0, Lh60;->c:Lw64;
-
-    .line 23
-    .line 24
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 1
+.method public final onDataRequest(Landroid/media/AudioTrack;I)V
+    .locals 0
 
     .line 1
-    check-cast p1, Lqg2;
+    iget-object p0, p0, Lh60;->a:Li60;
 
     .line 2
     .line 3
-    check-cast p2, Lmo7;
+    iget-object p0, p0, Li60;->c:Lj60;
 
     .line 4
     .line 5
-    move-object p0, p1
+    iget-object p0, p0, Lj60;->i:Lp66;
 
     .line 6
-    check-cast p0, Ll70;
-
     .line 7
+    new-instance p1, Le00;
+
     .line 8
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 9
-    .line 10
-    .line 11
-    sget-object p0, Lpg2;->a:Lpg2;
+    const/4 p2, 0x5
 
+    .line 10
+    invoke-direct {p1, p2}, Le00;-><init>(B)V
+
+    .line 11
     .line 12
     .line 13
-    sget-object v0, Lh60;->b:Lw64;
+    const/4 p2, -0x1
 
     .line 14
-    .line 15
-    invoke-interface {p2, v0, p0}, Lmo7;->a(Lw64;Ljava/lang/Object;)Lmo7;
+    invoke-virtual {p0, p2, p1}, Lp66;->e(ILm66;)V
 
+    .line 15
     .line 16
     .line 17
-    .line 18
-    check-cast p1, Ll70;
+    return-void
+.end method
 
-    .line 19
-    .line 20
-    iget-object p0, p1, Ll70;->a:Li70;
+.method public final onPresentationEnded(Landroid/media/AudioTrack;)V
+    .locals 1
 
-    .line 21
-    .line 22
-    sget-object p1, Lh60;->c:Lw64;
+    .line 1
+    iget-object p0, p0, Lh60;->a:Li60;
 
-    .line 23
-    .line 24
-    invoke-interface {p2, p1, p0}, Lmo7;->a(Lw64;Ljava/lang/Object;)Lmo7;
+    .line 2
+    .line 3
+    iget-object p0, p0, Li60;->c:Lj60;
 
-    .line 25
-    .line 26
-    .line 27
+    .line 4
+    .line 5
+    iget-object p0, p0, Lj60;->i:Lp66;
+
+    .line 6
+    .line 7
+    new-instance p1, Le00;
+
+    .line 8
+    .line 9
+    const/4 v0, 0x6
+
+    .line 10
+    invoke-direct {p1, v0}, Le00;-><init>(B)V
+
+    .line 11
+    .line 12
+    .line 13
+    const/4 v0, -0x1
+
+    .line 14
+    invoke-virtual {p0, v0, p1}, Lp66;->e(ILm66;)V
+
+    .line 15
+    .line 16
+    .line 17
+    return-void
+.end method
+
+.method public final onTearDown(Landroid/media/AudioTrack;)V
+    .locals 1
+
+    .line 1
+    iget-object p0, p0, Lh60;->a:Li60;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Li60;->c:Lj60;
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Lj60;->i:Lp66;
+
+    .line 6
+    .line 7
+    new-instance p1, Le00;
+
+    .line 8
+    .line 9
+    const/4 v0, 0x5
+
+    .line 10
+    invoke-direct {p1, v0}, Le00;-><init>(B)V
+
+    .line 11
+    .line 12
+    .line 13
+    const/4 v0, -0x1
+
+    .line 14
+    invoke-virtual {p0, v0, p1}, Lp66;->e(ILm66;)V
+
+    .line 15
+    .line 16
+    .line 17
     return-void
 .end method

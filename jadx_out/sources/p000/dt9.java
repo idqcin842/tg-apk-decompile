@@ -1,57 +1,89 @@
 package p000;
 
+import java.io.Serializable;
 import java.util.ArrayList;
-import java.util.Collections;
+import java.util.Date;
 import java.util.HashMap;
-import org.telegram.SQLite.SQLiteCursor;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class dt9 implements Runnable {
-
-    /* renamed from: a */
-    public final /* synthetic */ byte f13598a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class dt9 extends ux2 {
 
     /* renamed from: b */
-    public final /* synthetic */ gt9 f13599b;
+    public long f13318b;
 
-    public /* synthetic */ dt9(gt9 gt9Var, byte b) {
-        this.f13598a = b;
-        this.f13599b = gt9Var;
+    /* renamed from: c */
+    public long[] f13319c;
+
+    /* renamed from: d */
+    public long[] f13320d;
+
+    /* renamed from: h */
+    public static Serializable m5486h(int i, zx7 zx7Var) {
+        if (i == 0) {
+            return Double.valueOf(Double.longBitsToDouble(zx7Var.m34391u()));
+        }
+        if (i == 1) {
+            return Boolean.valueOf(zx7Var.m34359A() == 1);
+        }
+        if (i == 2) {
+            return m5488j(zx7Var);
+        }
+        if (i != 3) {
+            if (i == 8) {
+                return m5487i(zx7Var);
+            }
+            if (i != 10) {
+                if (i != 11) {
+                    return null;
+                }
+                Date date = new Date((long) Double.longBitsToDouble(zx7Var.m34391u()));
+                zx7Var.m34373O(2);
+                return date;
+            }
+            int m34363E = zx7Var.m34363E();
+            ArrayList arrayList = new ArrayList(m34363E);
+            for (int i2 = 0; i2 < m34363E; i2++) {
+                Serializable m5486h = m5486h(zx7Var.m34359A(), zx7Var);
+                if (m5486h != null) {
+                    arrayList.add(m5486h);
+                }
+            }
+            return arrayList;
+        }
+        HashMap hashMap = new HashMap();
+        while (true) {
+            String m5488j = m5488j(zx7Var);
+            int m34359A = zx7Var.m34359A();
+            if (m34359A == 9) {
+                return hashMap;
+            }
+            Serializable m5486h2 = m5486h(m34359A, zx7Var);
+            if (m5486h2 != null) {
+                hashMap.put(m5488j, m5486h2);
+            }
+        }
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f13598a;
-        gt9 gt9Var = this.f13599b;
-        switch (b) {
-            case 0:
-                try {
-                    SQLiteCursor queryFinalized = sb7.m24352a0(gt9Var.f24907m).f66100b.queryFinalized("SELECT id, date FROM hashtag_recent_v2 WHERE 1", new Object[0]);
-                    ArrayList arrayList = new ArrayList();
-                    HashMap hashMap = new HashMap();
-                    while (queryFinalized.next()) {
-                        et9 et9Var = new et9();
-                        et9Var.f16269a = queryFinalized.stringValue(0);
-                        et9Var.f16270b = queryFinalized.intValue(1);
-                        arrayList.add(et9Var);
-                        hashMap.put(et9Var.f16269a, et9Var);
-                    }
-                    queryFinalized.dispose();
-                    Collections.sort(arrayList, new iw7((byte) 19));
-                    AbstractC1097nl.m16739e3(new rl9(gt9Var, arrayList, hashMap, (byte) 7));
-                    break;
-                } catch (Exception e) {
-                    f84.m7252g(e);
-                    return;
-                }
-            default:
-                try {
-                    sb7.m24352a0(gt9Var.f24907m).f66100b.executeFast("DELETE FROM hashtag_recent_v2 WHERE 1").stepThis().dispose();
-                    break;
-                } catch (Exception e2) {
-                    f84.m7252g(e2);
-                }
+    /* renamed from: i */
+    public static HashMap m5487i(zx7 zx7Var) {
+        int m34363E = zx7Var.m34363E();
+        HashMap hashMap = new HashMap(m34363E);
+        for (int i = 0; i < m34363E; i++) {
+            String m5488j = m5488j(zx7Var);
+            Serializable m5486h = m5486h(zx7Var.m34359A(), zx7Var);
+            if (m5486h != null) {
+                hashMap.put(m5488j, m5486h);
+            }
         }
+        return hashMap;
+    }
+
+    /* renamed from: j */
+    public static String m5488j(zx7 zx7Var) {
+        int m34366H = zx7Var.m34366H();
+        int i = zx7Var.f94564b;
+        zx7Var.m34373O(m34366H);
+        return new String(zx7Var.f94563a, i, m34366H);
     }
 }

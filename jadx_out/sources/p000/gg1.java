@@ -1,46 +1,36 @@
 package p000;
 
-import org.telegram.tgnet.p005tl.TL_stars;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class gg1 {
+public final /* synthetic */ class gg1 implements Runnable {
+
+    /* renamed from: a */
+    public final /* synthetic */ byte f22358a;
 
     /* renamed from: b */
-    public String f22681b;
+    public final /* synthetic */ TLRPC.TL_error f22359b;
 
-    /* renamed from: c */
-    public String f22682c;
+    public /* synthetic */ gg1(TLRPC.TL_error tL_error, byte b) {
+        this.f22358a = b;
+        this.f22359b = tL_error;
+    }
 
-    /* renamed from: d */
-    public long f22683d;
-
-    /* renamed from: e */
-    public long f22684e;
-
-    /* renamed from: f */
-    public String f22685f;
-
-    /* renamed from: g */
-    public boolean f22686g;
-
-    /* renamed from: h */
-    public String f22687h;
-
-    /* renamed from: j */
-    public long f22689j;
-
-    /* renamed from: a */
-    public boolean f22680a = true;
-
-    /* renamed from: i */
-    public TL_stars.StarsAmount f22688i = TL_stars.StarsAmount.ofStars(0);
-
-    /* renamed from: a */
-    public static gg1 m9409a(String str, String str2) {
-        gg1 gg1Var = new gg1();
-        gg1Var.f22681b = str;
-        gg1Var.f22682c = str2;
-        return gg1Var;
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f22358a;
+        TLRPC.TL_error tL_error = this.f22359b;
+        switch (b) {
+            case 0:
+                q01.m24283e0(tL_error);
+                break;
+            default:
+                if (tL_error != null) {
+                    q01.m24283e0(tL_error);
+                    break;
+                }
+                break;
+        }
     }
 }

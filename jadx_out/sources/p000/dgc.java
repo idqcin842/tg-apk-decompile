@@ -1,98 +1,39 @@
 package p000;
 
-import android.view.View;
-import org.telegram.messenger.voip.VoIPService;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class dgc implements View.OnClickListener {
+public final class dgc extends TLObject {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f12598a;
+    public static final /* synthetic */ int f12072a = 0;
+    public int banned;
+    public int deleted;
+    public int kicked;
+    public long user_id;
 
-    /* renamed from: b */
-    public final /* synthetic */ sgc f12599b;
-
-    public /* synthetic */ dgc(sgc sgcVar, byte b) {
-        this.f12598a = b;
-        this.f12599b = sgcVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "statsGroupTopAdmin";
     }
 
-    @Override // android.view.View.OnClickListener
-    public final void onClick(View view) {
-        VoIPService sharedInstance;
-        byte b = this.f12598a;
-        int i = 1;
-        sgc sgcVar = this.f12599b;
-        switch (b) {
-            case 0:
-                if (VoIPService.getSharedInstance() != null) {
-                    AbstractC1097nl.m16800r(sgcVar.f66598S0);
-                    sgcVar.f66596R0 = false;
-                    VoIPService.getSharedInstance().hangUp();
-                    break;
-                }
-                break;
-            case 1:
-                if (sgcVar.f66646n0 && sgcVar.f66644m0 && System.currentTimeMillis() - sgcVar.f66582K0 > 500) {
-                    AbstractC1097nl.m16800r(sgcVar.f66598S0);
-                    sgcVar.f66596R0 = false;
-                    sgcVar.f66582K0 = System.currentTimeMillis();
-                    sgcVar.f66614a0.setRelativePosition(sgcVar.f66611Z);
-                    sgcVar.f66617b0 = true;
-                    sgcVar.f66576H0 = true;
-                    sgcVar.f66649q0 = sgcVar.f66648p0;
-                    sgcVar.m24732y();
-                    break;
-                }
-                break;
-            case 2:
-                if (sgcVar.f66576H0 && System.currentTimeMillis() - sgcVar.f66582K0 > 500) {
-                    AbstractC1097nl.m16800r(sgcVar.f66598S0);
-                    sgcVar.f66596R0 = false;
-                    sgcVar.f66582K0 = System.currentTimeMillis();
-                    sgcVar.f66611Z.setRelativePosition(sgcVar.f66614a0);
-                    sgcVar.f66617b0 = false;
-                    sgcVar.f66576H0 = false;
-                    sgcVar.f66649q0 = sgcVar.f66648p0;
-                    sgcVar.m24732y();
-                    break;
-                }
-                break;
-            case 3:
-                if (System.currentTimeMillis() - sgcVar.f66582K0 >= 500) {
-                    sgcVar.f66582K0 = System.currentTimeMillis();
-                    boolean z = sgcVar.f66567C0;
-                    if (!z && sgcVar.f66566B0) {
-                        sgcVar.m24712c(!z);
-                        break;
-                    }
-                }
-                break;
-            case 4:
-                if (System.currentTimeMillis() - sgcVar.f66582K0 >= 500) {
-                    sgcVar.f66582K0 = System.currentTimeMillis();
-                    if (sgcVar.f66566B0) {
-                        sgcVar.m24712c(!sgcVar.f66567C0);
-                        break;
-                    }
-                }
-                break;
-            case 5:
-                if (sgcVar.f66583L.getTag() != null && (sharedInstance = VoIPService.getSharedInstance()) != null) {
-                    sgcVar.m24726s();
-                    if (sharedInstance.isBluetoothOn()) {
-                        i = 2;
-                    } else if (sharedInstance.isSpeakerphoneOn()) {
-                        i = 0;
-                    }
-                    sharedInstance.toggleSpeakerphoneOrShowRouteSheet(sgcVar.f66616b, false, Integer.valueOf(i));
-                    break;
-                }
-                break;
-            default:
-                sgcVar.m24716g();
-                break;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.user_id = inputSerializedData.readInt64(z);
+        this.deleted = inputSerializedData.readInt32(z);
+        this.kicked = inputSerializedData.readInt32(z);
+        this.banned = inputSerializedData.readInt32(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-682079097);
+        outputSerializedData.writeInt64(this.user_id);
+        outputSerializedData.writeInt32(this.deleted);
+        outputSerializedData.writeInt32(this.kicked);
+        outputSerializedData.writeInt32(this.banned);
     }
 }

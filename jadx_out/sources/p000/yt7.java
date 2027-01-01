@@ -1,33 +1,49 @@
 package p000;
 
-import android.content.DialogInterface;
+import android.os.Build;
+import java.util.ArrayList;
+import org.telegram.p006ui.LaunchActivity;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class yt7 implements DialogInterface.OnDismissListener {
+public final class yt7 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f88258a;
+    public final LaunchActivity f90804a;
 
     /* renamed from: b */
-    public final /* synthetic */ qu7 f88259b;
+    public final ArrayList f90805b = new ArrayList();
 
-    public /* synthetic */ yt7(qu7 qu7Var, byte b) {
-        this.f88258a = b;
-        this.f88259b = qu7Var;
+    /* renamed from: c */
+    public int f90806c = TLObject.FLAG_31;
+
+    public yt7(LaunchActivity launchActivity) {
+        this.f90804a = launchActivity;
     }
 
-    @Override // android.content.DialogInterface.OnDismissListener
-    public final void onDismiss(DialogInterface dialogInterface) {
-        byte b = this.f88258a;
-        qu7 qu7Var = this.f88259b;
-        switch (b) {
-            case 0:
-                qu7Var.mo13793s0(false);
-                break;
-            default:
-                qu7Var.mo13793s0(false);
-                break;
+    /* renamed from: a */
+    public final void m33221a() {
+        boolean isEmpty = this.f90805b.isEmpty();
+        LaunchActivity launchActivity = this.f90804a;
+        try {
+            if (isEmpty || launchActivity.getResources().getConfiguration().smallestScreenWidthDp >= 600 || (Build.VERSION.SDK_INT >= 24 && launchActivity.isInMultiWindowMode())) {
+                int i = this.f90806c;
+                if (i != Integer.MIN_VALUE) {
+                    launchActivity.setRequestedOrientation(i);
+                    this.f90806c = TLObject.FLAG_31;
+                    return;
+                }
+                return;
+            }
+            if (this.f90806c == Integer.MIN_VALUE) {
+                this.f90806c = launchActivity.getRequestedOrientation();
+            }
+            if (launchActivity.getRequestedOrientation() != 1) {
+                launchActivity.setRequestedOrientation(1);
+            }
+        } catch (Exception e) {
+            u94.m28732g(e);
         }
     }
 }

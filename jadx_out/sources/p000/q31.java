@@ -1,51 +1,30 @@
 package p000;
 
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.RectF;
-import android.view.View;
-import java.util.HashSet;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class q31 extends View implements zjb {
-
-    /* renamed from: a */
-    public Paint f58830a;
-
-    /* renamed from: b */
-    public Paint f58831b;
+public final class q31 extends AbstractC0386ha {
 
     /* renamed from: c */
-    public float f58832c;
+    public final j31 f61756c;
 
-    /* renamed from: d */
-    public C1545sm f58833d;
-
-    @Override // android.view.View
-    public final void onDraw(Canvas canvas) {
-        super.onDraw(canvas);
-        RectF rectF = AbstractC1097nl.f46076P;
-        rectF.set(0.0f, 0.0f, getMeasuredWidth(), getMeasuredHeight());
-        canvas.drawRoundRect(rectF, AbstractC1097nl.m16645M(3.0f), AbstractC1097nl.m16645M(3.0f), this.f58831b);
-        rectF.set(0.0f, 0.0f, this.f58833d.m24800e(false, this.f58832c) * getMeasuredWidth(), getMeasuredHeight());
-        canvas.drawRoundRect(rectF, AbstractC1097nl.m16645M(3.0f), AbstractC1097nl.m16645M(3.0f), this.f58830a);
+    public q31(int i, j31 j31Var) {
+        super(i, false);
+        this.f61756c = j31Var;
     }
 
-    @Override // p000.zjb
-    public final void updateColors() {
-        try {
-            Paint paint = this.f58830a;
-            int i = gkb.f23370N6;
-            paint.setColor(gkb.m9656x0(null, i, false));
-            this.f58831b.setColor(gkb.m9639r1(0.2f, gkb.m9656x0(null, i, false)));
-            invalidate();
-        } catch (Exception e) {
-            f84.m7252g(e);
+    public final boolean equals(Object obj) {
+        j31 j31Var;
+        if (this == obj) {
+            return true;
         }
-    }
-
-    @Override // p000.zjb
-    public final void addColorKeys(HashSet hashSet) {
+        if (obj == null || q31.class != obj.getClass()) {
+            return false;
+        }
+        q31 q31Var = (q31) obj;
+        if (this.f26322a != q31Var.f26322a) {
+            return false;
+        }
+        j31 j31Var2 = this.f61756c;
+        return j31Var2 == null || (j31Var = q31Var.f61756c) == null || j31Var2.f32940a == j31Var.f32940a;
     }
 }

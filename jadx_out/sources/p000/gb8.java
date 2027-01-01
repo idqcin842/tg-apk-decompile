@@ -1,30 +1,41 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.animation.ValueAnimator;
+import android.graphics.Outline;
+import android.view.View;
+import android.view.ViewOutlineProvider;
+import org.telegram.p006ui.PhotoViewer;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class gb8 implements Runnable {
+public final class gb8 extends ViewOutlineProvider {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f21921a;
+    public final /* synthetic */ byte f21701a;
 
     /* renamed from: b */
-    public final /* synthetic */ kb8 f21922b;
+    public final /* synthetic */ float f21702b;
 
-    public /* synthetic */ gb8(kb8 kb8Var, byte b) {
-        this.f21921a = b;
-        this.f21922b = kb8Var;
+    /* renamed from: c */
+    public final /* synthetic */ Object f21703c;
+
+    public /* synthetic */ gb8(Object obj, float f, byte b) {
+        this.f21701a = b;
+        this.f21703c = obj;
+        this.f21702b = f;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f21921a;
-        kb8 kb8Var = this.f21922b;
+    @Override // android.view.ViewOutlineProvider
+    public final void getOutline(View view, Outline outline) {
+        byte b = this.f21701a;
+        float f = this.f21702b;
+        Object obj = this.f21703c;
         switch (b) {
             case 0:
-                kb8Var.m13861d();
+                outline.setRoundRect(0, 0, view.getMeasuredWidth(), view.getMeasuredHeight(), (1.0f / f) * AbstractC0361gm.m8796M(10.0f) * ((Float) ((ValueAnimator) obj).getAnimatedValue()).floatValue());
                 break;
             default:
-                kb8Var.m13863f();
+                outline.setRoundRect(0, 0, view.getMeasuredWidth(), view.getMeasuredHeight(), (1.0f / f) * AbstractC0361gm.m8796M(10.0f) * (1.0f - ((PhotoViewer) obj).f54933a0));
                 break;
         }
     }

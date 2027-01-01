@@ -1,22 +1,42 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class kwd implements lo7 {
+public final class kwd extends TLMethod {
+    public byte[] block;
+    public ysb call;
+    private int flags;
+    public ArrayList<Long> ids = new ArrayList<>();
+    public boolean kick;
+    public boolean only_left;
 
-    /* renamed from: a */
-    public static final kwd f37933a = new kwd();
-
-    static {
-        eqb.m6874x(eqb.m6864n(r8d.class, new q7d(1)));
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return wnc.m31181a(inputSerializedData, i, z);
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
-        }
-        throw null;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "phone.deleteConferenceCallParticipants";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1935276763);
+        int flag = TLObject.setFlag(this.flags, 1, this.only_left);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.kick);
+        this.flags = flag2;
+        outputSerializedData.writeInt32(flag2);
+        this.call.serializeToStream(outputSerializedData);
+        Vector.serializeLong(outputSerializedData, this.ids);
+        outputSerializedData.writeByteArray(this.block);
     }
 }

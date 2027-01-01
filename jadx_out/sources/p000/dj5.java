@@ -1,63 +1,58 @@
 package p000;
 
-import java.util.ArrayList;
+import android.os.IBinder;
+import android.os.Parcel;
+import android.support.v4.media.session.PlaybackStateCompat;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class dj5 implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class dj5 implements fj5 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f12884a = 0;
+    public IBinder f12231a;
 
-    /* renamed from: b */
-    public final /* synthetic */ String f12885b;
-
-    /* renamed from: c */
-    public final /* synthetic */ int f12886c;
-
-    /* renamed from: d */
-    public final /* synthetic */ boolean f12887d;
-
-    public /* synthetic */ dj5(int i, String str, boolean z) {
-        this.f12886c = i;
-        this.f12885b = str;
-        this.f12887d = z;
-    }
-
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f12884a;
-        boolean z = this.f12887d;
-        int i = this.f12886c;
-        String str = this.f12885b;
-        switch (b) {
-            case 0:
-                zk7.m32464f(i).m32473k(zk7.f90653W1, str, Boolean.valueOf(z));
-                break;
-            default:
-                gxc gxcVar = (gxc) jxc.f35393a.get(str);
-                if (gxcVar != null && gxcVar.f25295v != null) {
-                    if (!jxc.f35399g.contains(gxcVar)) {
-                        gxcVar.f25271M = i;
-                        gxcVar.f25272N = z;
-                        ArrayList arrayList = jxc.f35398f;
-                        arrayList.remove(gxcVar);
-                        arrayList.add(gxcVar);
-                        jxc.m13633o();
-                        break;
-                    } else {
-                        gxcVar.f25271M = i;
-                        gxcVar.f25295v.m22302m(i);
-                        break;
-                    }
-                }
-                break;
+    @Override // p000.fj5
+    /* renamed from: N */
+    public final void mo4972N(PlaybackStateCompat playbackStateCompat) {
+        Parcel obtain = Parcel.obtain();
+        try {
+            obtain.writeInterfaceToken("android.support.v4.media.session.IMediaControllerCallback");
+            obtain.writeInt(1);
+            playbackStateCompat.writeToParcel(obtain, 0);
+            this.f12231a.transact(3, obtain, null, 1);
+        } finally {
+            obtain.recycle();
         }
     }
 
-    public /* synthetic */ dj5(String str, int i, boolean z) {
-        this.f12885b = str;
-        this.f12886c = i;
-        this.f12887d = z;
+    @Override // android.os.IInterface
+    public final IBinder asBinder() {
+        return this.f12231a;
+    }
+
+    @Override // p000.fj5
+    /* renamed from: g */
+    public final void mo4973g(int i) {
+        Parcel obtain = Parcel.obtain();
+        try {
+            obtain.writeInterfaceToken("android.support.v4.media.session.IMediaControllerCallback");
+            obtain.writeInt(i);
+            this.f12231a.transact(9, obtain, null, 1);
+        } finally {
+            obtain.recycle();
+        }
+    }
+
+    @Override // p000.fj5
+    /* renamed from: i */
+    public final void mo4974i(int i) {
+        Parcel obtain = Parcel.obtain();
+        try {
+            obtain.writeInterfaceToken("android.support.v4.media.session.IMediaControllerCallback");
+            obtain.writeInt(i);
+            this.f12231a.transact(12, obtain, null, 1);
+        } finally {
+            obtain.recycle();
+        }
     }
 }

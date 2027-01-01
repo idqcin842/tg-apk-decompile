@@ -1,12 +1,12 @@
 package com.google.android.recaptcha.internal;
 
 import java.util.Arrays;
-import p000.bve;
-import p000.p0d;
-import p000.so9;
-import p000.xub;
+import p000.oag;
+import p000.omf;
+import p000.t1e;
+import p000.xp9;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class zzuw {
     private static final zzuw zza = new zzuw(0, new int[0], new Object[0], false);
@@ -135,7 +135,7 @@ public final class zzuw {
                     zzB = ((zzuw) this.zzd[i3]).zza();
                 } else {
                     if (i6 != 5) {
-                        so9.m24858m(new zzsw("Protocol message tag had invalid wire type."));
+                        xp9.m32148k(new zzsw("Protocol message tag had invalid wire type."));
                         return 0;
                     }
                     ((Integer) this.zzd[i3]).getClass();
@@ -166,7 +166,7 @@ public final class zzuw {
             int zzA2 = zzqv.zzA(i4) + zzqv.zzA(16);
             int zzA3 = zzqv.zzA(24);
             int zzd = zzqmVar.zzd();
-            i2 += zzA + zzA2 + bve.m3323a(zzd, zzd, zzA3);
+            i2 += zzA + zzA2 + oag.m18515n(zzd, zzd, zzA3);
         }
         this.zze = i2;
         return i2;
@@ -189,7 +189,7 @@ public final class zzuw {
         if (this.zzf) {
             return;
         }
-        p0d.m21363a();
+        omf.m18719b();
     }
 
     public final void zzh() {
@@ -239,7 +239,7 @@ public final class zzuw {
                     zzviVar.zzh(i4);
                 } else {
                     if (i3 != 5) {
-                        xub.m31024m(new zzsw("Protocol message tag had invalid wire type."));
+                        t1e.m27433i(new zzsw("Protocol message tag had invalid wire type."));
                         return;
                     }
                     zzviVar.zzk(i4, ((Integer) obj).intValue());

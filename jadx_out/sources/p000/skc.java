@@ -1,38 +1,39 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class skc {
+public final class skc extends rhc {
+    public boolean emojis;
+    private int flags;
+    public boolean masks;
+    public long stickerset;
 
-    /* renamed from: a */
-    public final short f66904a;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateMoveStickerSetToTop";
+    }
 
-    /* renamed from: b */
-    public final int f66905b;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.masks = TLObject.hasFlag(readInt32, 1);
+        this.emojis = TLObject.hasFlag(this.flags, 2);
+        this.stickerset = inputSerializedData.readInt64(z);
+    }
 
-    /* renamed from: c */
-    public final int f66906c;
-
-    /* renamed from: d */
-    public final int f66907d;
-
-    /* renamed from: e */
-    public final int f66908e;
-
-    /* renamed from: f */
-    public final int f66909f;
-
-    /* renamed from: g */
-    public final byte[] f66910g;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public skc(int i, int i2, int i3, int i4, int i5, int i6, byte[] bArr) {
-        this.f66904a = i;
-        this.f66905b = i2;
-        this.f66906c = i3;
-        this.f66907d = i4;
-        this.f66908e = i5;
-        this.f66909f = i6;
-        this.f66910g = bArr;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-2030252155);
+        int flag = TLObject.setFlag(this.flags, 1, this.masks);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.emojis);
+        this.flags = flag2;
+        outputSerializedData.writeInt32(flag2);
+        outputSerializedData.writeInt64(this.stickerset);
     }
 }

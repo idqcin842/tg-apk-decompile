@@ -1,21 +1,32 @@
 package p000;
 
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class ctd {
+public final class ctd extends TLMethod {
+    public gub peer;
+    public boolean pinned;
+    public int topic_id;
 
-    /* renamed from: a */
-    public static final vsd f10102a;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return wnc.m31181a(inputSerializedData, i, z);
+    }
 
-    /* renamed from: b */
-    public static final vsd f10103b;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.updatePinnedForumTopic";
+    }
 
-    static {
-        vsd vsdVar = null;
-        try {
-            vsdVar = (vsd) Class.forName("com.google.protobuf.NewInstanceSchemaFull").getDeclaredConstructor(null).newInstance(null);
-        } catch (Exception unused) {
-        }
-        f10102a = vsdVar;
-        f10103b = new vsd();
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(392032849);
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.topic_id);
+        outputSerializedData.writeBool(this.pinned);
     }
 }

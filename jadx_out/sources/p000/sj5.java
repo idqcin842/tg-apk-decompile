@@ -1,24 +1,16 @@
 package p000;
 
-import java.util.ArrayList;
-import org.telegram.tgnet.TLRPC;
+import android.os.IBinder;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class sj5 {
+public final class sj5 implements uj5 {
 
     /* renamed from: a */
-    public TLRPC.Document f66833a;
+    public IBinder f69601a;
 
-    /* renamed from: b */
-    public String f66834b;
-
-    /* renamed from: c */
-    public ArrayList f66835c;
-
-    /* renamed from: d */
-    public ArrayList f66836d;
-
-    /* renamed from: e */
-    public boolean f66837e;
+    @Override // android.os.IInterface
+    public final IBinder asBinder() {
+        return this.f69601a;
+    }
 }

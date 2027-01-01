@@ -1,23 +1,23 @@
 package com.google.android.play.core.integrity;
 
-import p000.f1d;
-import p000.j1d;
+import p000.iqf;
+import p000.mqf;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: com.google.android.play.core.integrity.ab */
 /* loaded from: classes.dex */
-public final class C0141ab implements f1d {
+public final class C0141ab implements iqf {
 
     /* renamed from: a */
-    private final j1d f9694a;
+    private final mqf f9378a;
 
-    public C0141ab(j1d j1dVar) {
-        this.f9694a = j1dVar;
+    public C0141ab(mqf mqfVar) {
+        this.f9378a = mqfVar;
     }
 
-    @Override // p000.j1d
+    @Override // p000.mqf
     /* renamed from: a */
-    public final /* bridge */ /* synthetic */ Object mo4082a() {
-        return new C0140aa((C0149aj) this.f9694a.mo4082a());
+    public final /* bridge */ /* synthetic */ Object mo3937a() {
+        return new C0140aa((C0149aj) this.f9378a.mo3937a());
     }
 }

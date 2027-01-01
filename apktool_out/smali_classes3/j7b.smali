@@ -1,19 +1,19 @@
-.class public final Lj7b;
+.class public final synthetic Lj7b;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+.implements Landroid/content/DialogInterface$OnDismissListener;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lg8b;
+.field public final synthetic b:Lr8b;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lg8b;B)V
+.method public synthetic constructor <init>(Lr8b;B)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lj7b;->b:Lg8b;
+    iput-object p1, p0, Lj7b;->b:Lr8b;
 
     .line 4
     .line 5
@@ -35,47 +35,72 @@
 
 
 # virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 0
+.method public final onDismiss(Landroid/content/DialogInterface;)V
+    .locals 2
 
     .line 1
     iget-byte p1, p0, Lj7b;->a:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Lj7b;->b:Lg8b;
+    const/4 v0, 0x0
 
     .line 4
+    iget-object p0, p0, Lj7b;->b:Lr8b;
+
     .line 5
+    .line 6
     packed-switch p1, :pswitch_data_0
 
-    .line 6
     .line 7
     .line 8
-    invoke-virtual {p0}, Lg8b;->n0()V
-
     .line 9
+    iget-object p0, p0, Lr8b;->b1:Lg8b;
+
     .line 10
     .line 11
-    return-void
+    if-eqz p0, :cond_0
 
     .line 12
-    :pswitch_0
-    iget-object p0, p0, Lg8b;->d1:Lw7b;
-
     .line 13
+    const/4 p1, 0x4
+
     .line 14
-    invoke-virtual {p0}, Lo81;->m()V
+    invoke-virtual {p0, p1, v0}, Lam8;->x(IZ)V
 
     .line 15
     .line 16
     .line 17
+    :cond_0
     return-void
 
     .line 18
-    nop
+    :pswitch_0
+    iget-object p1, p0, Lr8b;->b1:Lg8b;
 
     .line 19
+    .line 20
+    const/4 v1, 0x3
+
+    .line 21
+    invoke-virtual {p1, v1, v0}, Lam8;->x(IZ)V
+
+    .line 22
+    .line 23
+    .line 24
+    const/4 p1, 0x0
+
+    .line 25
+    iput-object p1, p0, Lr8b;->u0:Lv6b;
+
+    .line 26
+    .line 27
+    return-void
+
+    .line 28
+    nop
+
+    .line 29
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

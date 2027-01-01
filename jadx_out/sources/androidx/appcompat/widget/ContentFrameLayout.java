@@ -8,153 +8,153 @@ import android.util.TypedValue;
 import android.view.View;
 import android.widget.FrameLayout;
 import org.telegram.tgnet.TLObject;
-import p000.C0086b9;
-import p000.C1753y8;
-import p000.LayoutInflaterFactory2C1064mp;
-import p000.dfc;
-import p000.et2;
-import p000.gy6;
-import p000.ntb;
-import p000.x5d;
+import p000.C0010a9;
+import p000.C1711x8;
+import p000.LayoutInflaterFactory2C0365gq;
+import p000.avf;
+import p000.ehe;
+import p000.ft2;
+import p000.l4f;
+import p000.uz6;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class ContentFrameLayout extends FrameLayout {
 
     /* renamed from: a */
-    public TypedValue f2620a;
+    public TypedValue f2296a;
 
     /* renamed from: b */
-    public TypedValue f2621b;
+    public TypedValue f2297b;
 
     /* renamed from: c */
-    public TypedValue f2622c;
+    public TypedValue f2298c;
 
     /* renamed from: d */
-    public TypedValue f2623d;
+    public TypedValue f2299d;
 
     /* renamed from: e */
-    public TypedValue f2624e;
+    public TypedValue f2300e;
 
     /* renamed from: f */
-    public TypedValue f2625f;
+    public TypedValue f2301f;
 
     /* renamed from: h */
-    public final Rect f2626h;
+    public final Rect f2302h;
 
     /* renamed from: n */
-    public et2 f2627n;
+    public ft2 f2303n;
 
     public ContentFrameLayout(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, 0);
-        this.f2626h = new Rect();
+        this.f2302h = new Rect();
     }
 
     public TypedValue getFixedHeightMajor() {
-        TypedValue typedValue = this.f2624e;
+        TypedValue typedValue = this.f2300e;
         if (typedValue != null) {
             return typedValue;
         }
         TypedValue typedValue2 = new TypedValue();
-        this.f2624e = typedValue2;
+        this.f2300e = typedValue2;
         return typedValue2;
     }
 
     public TypedValue getFixedHeightMinor() {
-        TypedValue typedValue = this.f2625f;
+        TypedValue typedValue = this.f2301f;
         if (typedValue != null) {
             return typedValue;
         }
         TypedValue typedValue2 = new TypedValue();
-        this.f2625f = typedValue2;
+        this.f2301f = typedValue2;
         return typedValue2;
     }
 
     public TypedValue getFixedWidthMajor() {
-        TypedValue typedValue = this.f2622c;
+        TypedValue typedValue = this.f2298c;
         if (typedValue != null) {
             return typedValue;
         }
         TypedValue typedValue2 = new TypedValue();
-        this.f2622c = typedValue2;
+        this.f2298c = typedValue2;
         return typedValue2;
     }
 
     public TypedValue getFixedWidthMinor() {
-        TypedValue typedValue = this.f2623d;
+        TypedValue typedValue = this.f2299d;
         if (typedValue != null) {
             return typedValue;
         }
         TypedValue typedValue2 = new TypedValue();
-        this.f2623d = typedValue2;
+        this.f2299d = typedValue2;
         return typedValue2;
     }
 
     public TypedValue getMinWidthMajor() {
-        TypedValue typedValue = this.f2620a;
+        TypedValue typedValue = this.f2296a;
         if (typedValue != null) {
             return typedValue;
         }
         TypedValue typedValue2 = new TypedValue();
-        this.f2620a = typedValue2;
+        this.f2296a = typedValue2;
         return typedValue2;
     }
 
     public TypedValue getMinWidthMinor() {
-        TypedValue typedValue = this.f2621b;
+        TypedValue typedValue = this.f2297b;
         if (typedValue != null) {
             return typedValue;
         }
         TypedValue typedValue2 = new TypedValue();
-        this.f2621b = typedValue2;
+        this.f2297b = typedValue2;
         return typedValue2;
     }
 
     @Override // android.view.ViewGroup, android.view.View
     public final void onAttachedToWindow() {
         super.onAttachedToWindow();
-        et2 et2Var = this.f2627n;
-        if (et2Var != null) {
-            et2Var.getClass();
+        ft2 ft2Var = this.f2303n;
+        if (ft2Var != null) {
+            ft2Var.getClass();
         }
     }
 
     @Override // android.view.ViewGroup, android.view.View
     public final void onDetachedFromWindow() {
-        C0086b9 c0086b9;
+        C0010a9 c0010a9;
         super.onDetachedFromWindow();
-        et2 et2Var = this.f2627n;
-        if (et2Var != null) {
-            LayoutInflaterFactory2C1064mp layoutInflaterFactory2C1064mp = (LayoutInflaterFactory2C1064mp) ((x5d) et2Var).f82638b;
-            ActionBarOverlayLayout actionBarOverlayLayout = layoutInflaterFactory2C1064mp.f43020s;
+        ft2 ft2Var = this.f2303n;
+        if (ft2Var != null) {
+            LayoutInflaterFactory2C0365gq layoutInflaterFactory2C0365gq = (LayoutInflaterFactory2C0365gq) ((avf) ft2Var).f3377b;
+            ActionBarOverlayLayout actionBarOverlayLayout = layoutInflaterFactory2C0365gq.f23472s;
             if (actionBarOverlayLayout != null) {
-                actionBarOverlayLayout.m1326e();
-                ActionMenuView actionMenuView = ((ntb) actionBarOverlayLayout.f2597e).f46932a.f2692a;
-                if (actionMenuView != null && (c0086b9 = actionMenuView.f2610K) != null) {
-                    c0086b9.m2528d();
-                    C1753y8 c1753y8 = c0086b9.f4991K;
-                    if (c1753y8 != null && c1753y8.m26192b()) {
-                        c1753y8.f71775i.dismiss();
+                actionBarOverlayLayout.m1061e();
+                ActionMenuView actionMenuView = ((ehe) actionBarOverlayLayout.f2273e).f15449a.f2365a;
+                if (actionMenuView != null && (c0010a9 = actionMenuView.f2286N) != null) {
+                    c0010a9.m334f();
+                    C1711x8 c1711x8 = c0010a9.f749N;
+                    if (c1711x8 != null && c1711x8.m9547b()) {
+                        c1711x8.f25033i.dismiss();
                     }
                 }
             }
-            if (layoutInflaterFactory2C1064mp.f42976F != null) {
-                layoutInflaterFactory2C1064mp.f43004f.getDecorView().removeCallbacks(layoutInflaterFactory2C1064mp.f42977G);
-                if (layoutInflaterFactory2C1064mp.f42976F.isShowing()) {
+            if (layoutInflaterFactory2C0365gq.f23430I != null) {
+                layoutInflaterFactory2C0365gq.f23455f.getDecorView().removeCallbacks(layoutInflaterFactory2C0365gq.f23431J);
+                if (layoutInflaterFactory2C0365gq.f23430I.isShowing()) {
                     try {
-                        layoutInflaterFactory2C1064mp.f42976F.dismiss();
+                        layoutInflaterFactory2C0365gq.f23430I.dismiss();
                     } catch (IllegalArgumentException unused) {
                     }
                 }
-                layoutInflaterFactory2C1064mp.f42976F = null;
+                layoutInflaterFactory2C0365gq.f23430I = null;
             }
-            dfc dfcVar = layoutInflaterFactory2C1064mp.f42978H;
-            if (dfcVar != null) {
-                dfcVar.m5592b();
+            l4f l4fVar = layoutInflaterFactory2C0365gq.f23432K;
+            if (l4fVar != null) {
+                l4fVar.m15222b();
             }
-            gy6 gy6Var = layoutInflaterFactory2C1064mp.m15813o(0).f39939h;
-            if (gy6Var != null) {
-                gy6Var.m9928c(true);
+            uz6 uz6Var = layoutInflaterFactory2C0365gq.m9106p(0).f19013h;
+            if (uz6Var != null) {
+                uz6Var.m29501c(true);
             }
         }
     }
@@ -195,9 +195,9 @@ public class ContentFrameLayout extends FrameLayout {
         boolean z3 = displayMetrics.widthPixels < displayMetrics.heightPixels;
         int mode = View.MeasureSpec.getMode(i);
         int mode2 = View.MeasureSpec.getMode(i2);
-        Rect rect = this.f2626h;
+        Rect rect = this.f2302h;
         if (mode == Integer.MIN_VALUE) {
-            TypedValue typedValue2 = z3 ? this.f2623d : this.f2622c;
+            TypedValue typedValue2 = z3 ? this.f2299d : this.f2298c;
             if (typedValue2 != null && (i9 = typedValue2.type) != 0) {
                 if (i9 == 5) {
                     fraction3 = typedValue2.getDimension(displayMetrics);
@@ -210,7 +210,7 @@ public class ContentFrameLayout extends FrameLayout {
                         i3 = View.MeasureSpec.makeMeasureSpec(Math.min(i10 - (rect.left + rect.right), View.MeasureSpec.getSize(i)), TLObject.FLAG_30);
                         z = true;
                         if (mode2 == Integer.MIN_VALUE) {
-                            TypedValue typedValue3 = z3 ? this.f2624e : this.f2625f;
+                            TypedValue typedValue3 = z3 ? this.f2300e : this.f2301f;
                             if (typedValue3 != null && (i7 = typedValue3.type) != 0) {
                                 if (i7 == 5) {
                                     fraction2 = typedValue3.getDimension(displayMetrics);
@@ -225,7 +225,7 @@ public class ContentFrameLayout extends FrameLayout {
                                         measuredWidth = getMeasuredWidth();
                                         int makeMeasureSpec = View.MeasureSpec.makeMeasureSpec(measuredWidth, TLObject.FLAG_30);
                                         if (!z && mode == Integer.MIN_VALUE) {
-                                            typedValue = !z3 ? this.f2621b : this.f2620a;
+                                            typedValue = !z3 ? this.f2297b : this.f2296a;
                                             if (typedValue != null && (i5 = typedValue.type) != 0) {
                                                 if (i5 != 5) {
                                                     fraction = typedValue.getDimension(displayMetrics);
@@ -305,8 +305,8 @@ public class ContentFrameLayout extends FrameLayout {
         }
     }
 
-    public void setAttachListener(et2 et2Var) {
-        this.f2627n = et2Var;
+    public void setAttachListener(ft2 ft2Var) {
+        this.f2303n = ft2Var;
     }
 
     public ContentFrameLayout(Context context) {

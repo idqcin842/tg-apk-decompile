@@ -1,74 +1,140 @@
 package p000;
 
-import org.telegram.p006ui.SessionsActivity;
-import org.telegram.tgnet.TLObject;
-import org.telegram.tgnet.TLRPC;
+import android.content.Context;
+import android.os.Parcel;
+import android.os.RemoteException;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class n7a implements j71 {
-
-    /* renamed from: a */
-    public TLObject f44636a = null;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public abstract class n7a {
 
     /* renamed from: b */
-    public TLRPC.TL_error f44637b = null;
+    public static final qc6 f46080b = new qc6("Session", null);
 
-    /* renamed from: c */
-    public final /* synthetic */ SessionsActivity f44638c;
+    /* renamed from: a */
+    public final o0g f46081a;
 
-    public n7a(SessionsActivity sessionsActivity) {
-        this.f44638c = sessionsActivity;
+    public n7a(Context context, String str, String str2) {
+        o0g o0gVar;
+        try {
+            o0gVar = hxf.m11252b(context).m4240Z(str, str2, new iwf(this));
+        } catch (RemoteException | te7 e) {
+            hxf.f28487a.m24655a(e, "Unable to call %s on %s.", "newSessionImpl", cyf.class.getSimpleName());
+            o0gVar = null;
+        }
+        this.f46081a = o0gVar;
     }
 
-    @Override // p000.j71
-    /* renamed from: F */
-    public final String mo11800F() {
+    /* renamed from: a */
+    public final String m17448a() {
+        chh.m3694e("Must be called from the main thread.");
+        o0g o0gVar = this.f46081a;
+        if (o0gVar != null) {
+            try {
+                b0g b0gVar = (b0g) o0gVar;
+                Parcel m30274T = b0gVar.m30274T(b0gVar.m30272R(), 3);
+                String readString = m30274T.readString();
+                m30274T.recycle();
+                return readString;
+            } catch (RemoteException e) {
+                f46080b.m24655a(e, "Unable to call %s on %s.", "getSessionId", o0g.class.getSimpleName());
+            }
+        }
         return null;
     }
 
-    @Override // p000.j71
-    /* renamed from: r */
-    public final void mo11815r(String str) {
-        TLObject tLObject = this.f44636a;
-        byte b = 0;
-        if (!(tLObject instanceof TLRPC.TL_authorization)) {
-            if (this.f44637b != null) {
-                AbstractC1097nl.m16739e3(new m7a(this, b));
-                return;
+    /* renamed from: b */
+    public final boolean m17449b() {
+        chh.m3694e("Must be called from the main thread.");
+        o0g o0gVar = this.f46081a;
+        if (o0gVar != null) {
+            try {
+                b0g b0gVar = (b0g) o0gVar;
+                Parcel m30274T = b0gVar.m30274T(b0gVar.m30272R(), 5);
+                int i = o6g.f49621a;
+                boolean z = m30274T.readInt() != 0;
+                m30274T.recycle();
+                return z;
+            } catch (RemoteException e) {
+                f46080b.m24655a(e, "Unable to call %s on %s.", "isConnected", o0g.class.getSimpleName());
             }
+        }
+        return false;
+    }
+
+    /* renamed from: c */
+    public final boolean m17450c() {
+        chh.m3694e("Must be called from the main thread.");
+        o0g o0gVar = this.f46081a;
+        if (o0gVar != null) {
+            try {
+                b0g b0gVar = (b0g) o0gVar;
+                Parcel m30274T = b0gVar.m30274T(b0gVar.m30272R(), 6);
+                int i = o6g.f49621a;
+                boolean z = m30274T.readInt() != 0;
+                m30274T.recycle();
+                return z;
+            } catch (RemoteException e) {
+                f46080b.m24655a(e, "Unable to call %s on %s.", "isConnecting", o0g.class.getSimpleName());
+            }
+        }
+        return false;
+    }
+
+    /* renamed from: d */
+    public final void m17451d(int i) {
+        o0g o0gVar = this.f46081a;
+        if (o0gVar == null) {
             return;
         }
-        TLRPC.TL_authorization tL_authorization = (TLRPC.TL_authorization) tLObject;
-        boolean z = tL_authorization.password_pending;
-        SessionsActivity sessionsActivity = this.f44638c;
-        if (z) {
-            sessionsActivity.f54127e.add(0, tL_authorization);
-            sessionsActivity.f54119V = 4;
-            sessionsActivity.m20239p0(false);
-        } else {
-            sessionsActivity.f54126d.add(0, tL_authorization);
+        try {
+            b0g b0gVar = (b0g) o0gVar;
+            Parcel m30272R = b0gVar.m30272R();
+            m30272R.writeInt(i);
+            b0gVar.m30276V(m30272R, 13);
+        } catch (RemoteException e) {
+            f46080b.m24655a(e, "Unable to call %s on %s.", "notifySessionEnded", o0g.class.getSimpleName());
         }
-        sessionsActivity.m20241r0();
-        sessionsActivity.f54123a.mo2207f();
-        sessionsActivity.f54131r.m19242m(0L, this.f44636a, 11);
     }
 
-    @Override // p000.j71
-    /* renamed from: w */
-    public final boolean mo11816w(String str, c71 c71Var) {
-        this.f44636a = null;
-        this.f44637b = null;
-        AbstractC1097nl.m16744f3(new rl9(this, str, c71Var, (byte) 17), 750L);
-        return true;
+    /* renamed from: e */
+    public final int m17452e() {
+        chh.m3694e("Must be called from the main thread.");
+        o0g o0gVar = this.f46081a;
+        if (o0gVar != null) {
+            try {
+                b0g b0gVar = (b0g) o0gVar;
+                Parcel m30274T = b0gVar.m30274T(b0gVar.m30272R(), 17);
+                int readInt = m30274T.readInt();
+                m30274T.recycle();
+                if (readInt >= 211100000) {
+                    b0g b0gVar2 = (b0g) o0gVar;
+                    Parcel m30274T2 = b0gVar2.m30274T(b0gVar2.m30272R(), 18);
+                    int readInt2 = m30274T2.readInt();
+                    m30274T2.recycle();
+                    return readInt2;
+                }
+            } catch (RemoteException e) {
+                f46080b.m24655a(e, "Unable to call %s on %s.", "getSessionStartType", o0g.class.getSimpleName());
+            }
+        }
+        return 0;
     }
 
-    @Override // p000.j71
-    /* renamed from: R */
-    public final void mo11803R(he7 he7Var) {
-    }
-
-    @Override // p000.j71
-    public final void onDismiss() {
+    /* renamed from: f */
+    public final vj5 m17453f() {
+        o0g o0gVar = this.f46081a;
+        if (o0gVar != null) {
+            try {
+                b0g b0gVar = (b0g) o0gVar;
+                Parcel m30274T = b0gVar.m30274T(b0gVar.m30272R(), 1);
+                vj5 m15847T = lq7.m15847T(m30274T.readStrongBinder());
+                m30274T.recycle();
+                return m15847T;
+            } catch (RemoteException e) {
+                f46080b.m24655a(e, "Unable to call %s on %s.", "getWrappedObject", o0g.class.getSimpleName());
+            }
+        }
+        return null;
     }
 }

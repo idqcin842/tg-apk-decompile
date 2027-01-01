@@ -1,34 +1,16 @@
 package p000;
 
-import java.util.Map;
+import android.media.MediaCodecInfo;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class d73 implements jh8 {
+public final class d73 extends ye2 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f11552a;
+    /* renamed from: h */
+    public final tye f11278h;
 
-    @Override // p000.jh8
-    public final boolean apply(Object obj) {
-        switch (this.f11552a) {
-            case 0:
-                if (((Map.Entry) obj).getKey() != null) {
-                    break;
-                }
-                break;
-            case 1:
-                if (((String) obj) != null) {
-                    break;
-                }
-                break;
-            default:
-                yn5 yn5Var = (yn5) obj;
-                if (yn5Var.f87757b.equals("com.apple.iTunes") && yn5Var.f87758c.equals("iTunSMPB")) {
-                    break;
-                }
-                break;
-        }
-        return true;
+    public d73(MediaCodecInfo mediaCodecInfo, nl4 nl4Var, tye tyeVar) {
+        super(mediaCodecInfo, nl4Var, (byte) 22);
+        this.f11278h = tyeVar;
     }
 }

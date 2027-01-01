@@ -1,41 +1,55 @@
 package p000;
 
-import android.content.Context;
-import android.view.View;
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_wallet;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class krc extends f4c {
+public final class krc extends TLObject {
+    private int flags;
+    public boolean fullscreen;
+    public boolean fullsize;
+    public long query_id;
+    public boolean same_origin;
+    public String url;
 
-    /* renamed from: b */
-    public static final /* synthetic */ int f37628b = 0;
-
-    static {
-        f4c.m7194h(new krc());
+    /* renamed from: a */
+    public static krc m14786a(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (krc) TLObject.TLdeserialize("webViewResultUrl", 1294139288 != i ? null : new krc(), inputSerializedData, i, z);
     }
 
-    @Override // p000.f4c
-    /* renamed from: b */
-    public final void mo477b(View view, g4c g4cVar, boolean z, p5c p5cVar, u5c u5cVar) {
-        lrc lrcVar = (lrc) view;
-        TL_wallet.tonConnectSession tonconnectsession = (TL_wallet.tonConnectSession) g4cVar.f20489H;
-        lrcVar.getClass();
-        TL_wallet.tonConnectManifest tonconnectmanifest = tonconnectsession.manifest;
-        if (tonconnectmanifest != null) {
-            TLRPC.WebDocument webDocument = tonconnectmanifest.icon;
-            if (webDocument != null) {
-                lrcVar.f40150b.m22587q(vj5.m27621p(guc.m9864c(webDocument)), "28_28", null, tonconnectsession.manifest);
-            }
-            lrcVar.f40151c.setText(tonconnectsession.manifest.name);
-            lrcVar.f40152d.setText(AbstractC1097nl.m16636K0(tonconnectsession.manifest.url, false));
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "webViewResultUrl";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.fullsize = TLObject.hasFlag(readInt32, 2);
+        this.fullscreen = TLObject.hasFlag(this.flags, 4);
+        this.same_origin = TLObject.hasFlag(this.flags, 8);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.query_id = inputSerializedData.readInt64(z);
         }
+        this.url = inputSerializedData.readString(z);
     }
 
-    @Override // p000.f4c
-    /* renamed from: d */
-    public final View mo479d(Context context, h49 h49Var, int i, ckb ckbVar) {
-        return new lrc(context, ckbVar);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1294139288);
+        int flag = TLObject.setFlag(this.flags, 2, this.fullsize);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 4, this.fullscreen);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 8, this.same_origin);
+        this.flags = flag3;
+        outputSerializedData.writeInt32(flag3);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeInt64(this.query_id);
+        }
+        outputSerializedData.writeString(this.url);
     }
 }

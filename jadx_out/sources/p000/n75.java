@@ -1,25 +1,11 @@
 package p000;
 
-import org.webrtc.RendererCommon;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class n75 implements RendererCommon.RendererEvents {
-
-    /* renamed from: a */
-    public final /* synthetic */ o75 f44614a;
-
-    public n75(o75 o75Var) {
-        this.f44614a = o75Var;
-    }
-
-    @Override // org.webrtc.RendererCommon.RendererEvents
-    public final void onFirstFrameRendered() {
-        AbstractC1097nl.m16739e3(new r65(this.f44614a, (byte) 2));
-    }
-
-    @Override // org.webrtc.RendererCommon.RendererEvents
-    public final void onFrameResolutionChanged(int i, int i2, int i3) {
-        AbstractC1097nl.m16739e3(new r65(this.f44614a, (byte) 2));
+public final class n75 extends up7 {
+    @Override // p000.up7
+    /* renamed from: d */
+    public final CharSequence mo882d(int i) {
+        return x96.m31720G(i, "Hours", new Object[0]);
     }
 }

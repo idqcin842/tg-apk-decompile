@@ -1,6 +1,6 @@
 .class public Lcom/google/mlkit/vision/segmentation/subject/internal/SubjectSegmentationRegistrar;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Lcom/google/firebase/components/ComponentRegistrar;
@@ -25,11 +25,11 @@
     .locals 4
 
     .line 1
-    const-class p0, Lrtd;
+    const-class p0, Lgjg;
 
     .line 2
     .line 3
-    invoke-static {p0}, Lln2;->b(Ljava/lang/Class;)Lkn2;
+    invoke-static {p0}, Lpn2;->b(Ljava/lang/Class;)Lon2;
 
     .line 4
     .line 5
@@ -37,11 +37,11 @@
     move-result-object v0
 
     .line 7
-    const-class v1, Lpc7;
+    const-class v1, Lee7;
 
     .line 8
     .line 9
-    invoke-static {v1}, Lda3;->a(Ljava/lang/Class;)Lda3;
+    invoke-static {v1}, Lqb3;->a(Ljava/lang/Class;)Lqb3;
 
     .line 10
     .line 11
@@ -49,20 +49,20 @@
     move-result-object v1
 
     .line 13
-    invoke-virtual {v0, v1}, Lkn2;->a(Lda3;)V
+    invoke-virtual {v0, v1}, Lon2;->a(Lqb3;)V
 
     .line 14
     .line 15
     .line 16
-    sget-object v1, Lo6e;->d:Lo6e;
+    sget-object v1, Lsrh;->e:Lsrh;
 
     .line 17
     .line 18
-    iput-object v1, v0, Lkn2;->f:Lzn2;
+    iput-object v1, v0, Lon2;->f:Ldo2;
 
     .line 19
     .line 20
-    invoke-virtual {v0}, Lkn2;->b()Lln2;
+    invoke-virtual {v0}, Lon2;->b()Lpn2;
 
     .line 21
     .line 22
@@ -70,11 +70,11 @@
     move-result-object v0
 
     .line 24
-    const-class v1, Ldid;
+    const-class v1, Lm7g;
 
     .line 25
     .line 26
-    invoke-static {v1}, Lln2;->b(Ljava/lang/Class;)Lkn2;
+    invoke-static {v1}, Lpn2;->b(Ljava/lang/Class;)Lon2;
 
     .line 27
     .line 28
@@ -82,7 +82,7 @@
     move-result-object v1
 
     .line 30
-    invoke-static {p0}, Lda3;->a(Ljava/lang/Class;)Lda3;
+    invoke-static {p0}, Lqb3;->a(Ljava/lang/Class;)Lqb3;
 
     .line 31
     .line 32
@@ -90,16 +90,16 @@
     move-result-object p0
 
     .line 34
-    invoke-virtual {v1, p0}, Lkn2;->a(Lda3;)V
+    invoke-virtual {v1, p0}, Lon2;->a(Lqb3;)V
 
     .line 35
     .line 36
     .line 37
-    const-class p0, Lu04;
+    const-class p0, Lb24;
 
     .line 38
     .line 39
-    invoke-static {p0}, Lda3;->a(Ljava/lang/Class;)Lda3;
+    invoke-static {p0}, Lqb3;->a(Ljava/lang/Class;)Lqb3;
 
     .line 40
     .line 41
@@ -107,20 +107,20 @@
     move-result-object p0
 
     .line 43
-    invoke-virtual {v1, p0}, Lkn2;->a(Lda3;)V
+    invoke-virtual {v1, p0}, Lon2;->a(Lqb3;)V
 
     .line 44
     .line 45
     .line 46
-    sget-object p0, Lx5f;->e:Lx5f;
+    sget-object p0, Lh4i;->e:Lh4i;
 
     .line 47
     .line 48
-    iput-object p0, v1, Lkn2;->f:Lzn2;
+    iput-object p0, v1, Lon2;->f:Ldo2;
 
     .line 49
     .line 50
-    invoke-virtual {v1}, Lkn2;->b()Lln2;
+    invoke-virtual {v1}, Lon2;->b()Lpn2;
 
     .line 51
     .line 52
@@ -128,7 +128,7 @@
     move-result-object p0
 
     .line 54
-    sget-object v1, Lebd;->f:Lqad;
+    sget-object v1, Li0g;->f:Luzf;
 
     .line 55
     .line 56
@@ -153,12 +153,12 @@
 
     .line 64
     .line 65
-    invoke-static {v1, v2}, Ljze;->a(I[Ljava/lang/Object;)V
+    invoke-static {v1, v2}, Lfqh;->a(I[Ljava/lang/Object;)V
 
     .line 66
     .line 67
     .line 68
-    invoke-static {v1, v2}, Lebd;->m(I[Ljava/lang/Object;)Lred;
+    invoke-static {v1, v2}, Li0g;->m(I[Ljava/lang/Object;)La4g;
 
     .line 69
     .line 70

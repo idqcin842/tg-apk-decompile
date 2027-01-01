@@ -1,116 +1,54 @@
 package p000;
 
-import android.app.Activity;
-import android.app.Application;
-import android.content.ComponentCallbacks2;
-import android.content.res.Configuration;
-import android.os.Bundle;
-import java.util.ArrayList;
-import java.util.concurrent.atomic.AtomicBoolean;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class db0 implements Application.ActivityLifecycleCallbacks, ComponentCallbacks2 {
-
-    /* renamed from: e */
-    public static final db0 f12190e = new db0();
+public final class db0 implements ya0 {
 
     /* renamed from: a */
-    public final AtomicBoolean f12191a = new AtomicBoolean();
+    public final int f11592a;
 
     /* renamed from: b */
-    public final AtomicBoolean f12192b = new AtomicBoolean();
+    public final int f11593b;
 
     /* renamed from: c */
-    public final ArrayList f12193c = new ArrayList();
+    public final int f11594c;
 
     /* renamed from: d */
-    public boolean f12194d = false;
+    public final int f11595d;
 
-    /* renamed from: b */
-    public static void m5470b(Application application) {
-        db0 db0Var = f12190e;
-        synchronized (db0Var) {
-            if (!db0Var.f12194d) {
-                application.registerActivityLifecycleCallbacks(db0Var);
-                application.registerComponentCallbacks(db0Var);
-                db0Var.f12194d = true;
-            }
-        }
+    /* renamed from: e */
+    public final int f11596e;
+
+    /* renamed from: f */
+    public final int f11597f;
+
+    public db0(int i, int i2, int i3, int i4, int i5, int i6) {
+        this.f11592a = i;
+        this.f11593b = i2;
+        this.f11594c = i3;
+        this.f11595d = i4;
+        this.f11596e = i5;
+        this.f11597f = i6;
     }
 
     /* renamed from: a */
-    public final void m5471a(cb0 cb0Var) {
-        synchronized (f12190e) {
-            this.f12193c.add(cb0Var);
+    public final int m4700a() {
+        int i = this.f11592a;
+        if (i == 1935960438) {
+            return 2;
         }
-    }
-
-    /* renamed from: c */
-    public final void m5472c(boolean z) {
-        synchronized (f12190e) {
-            ArrayList arrayList = this.f12193c;
-            int size = arrayList.size();
-            int i = 0;
-            while (i < size) {
-                Object obj = arrayList.get(i);
-                i++;
-                ((cb0) obj).mo3746a(z);
-            }
+        if (i == 1935963489) {
+            return 1;
         }
-    }
-
-    @Override // android.app.Application.ActivityLifecycleCallbacks
-    public final void onActivityCreated(Activity activity, Bundle bundle) {
-        boolean compareAndSet = this.f12191a.compareAndSet(true, false);
-        this.f12192b.set(true);
-        if (compareAndSet) {
-            m5472c(false);
+        if (i == 1937012852) {
+            return 3;
         }
+        y0g.m32563g("AviStreamHeaderChunk", "Found unsupported streamType fourCC: " + Integer.toHexString(i));
+        return -1;
     }
 
-    @Override // android.app.Application.ActivityLifecycleCallbacks
-    public final void onActivityResumed(Activity activity) {
-        boolean compareAndSet = this.f12191a.compareAndSet(true, false);
-        this.f12192b.set(true);
-        if (compareAndSet) {
-            m5472c(false);
-        }
-    }
-
-    @Override // android.content.ComponentCallbacks2
-    public final void onTrimMemory(int i) {
-        if (i == 20 && this.f12191a.compareAndSet(false, true)) {
-            this.f12192b.set(true);
-            m5472c(true);
-        }
-    }
-
-    @Override // android.content.ComponentCallbacks
-    public final void onLowMemory() {
-    }
-
-    @Override // android.app.Application.ActivityLifecycleCallbacks
-    public final void onActivityDestroyed(Activity activity) {
-    }
-
-    @Override // android.app.Application.ActivityLifecycleCallbacks
-    public final void onActivityPaused(Activity activity) {
-    }
-
-    @Override // android.app.Application.ActivityLifecycleCallbacks
-    public final void onActivityStarted(Activity activity) {
-    }
-
-    @Override // android.app.Application.ActivityLifecycleCallbacks
-    public final void onActivityStopped(Activity activity) {
-    }
-
-    @Override // android.content.ComponentCallbacks
-    public final void onConfigurationChanged(Configuration configuration) {
-    }
-
-    @Override // android.app.Application.ActivityLifecycleCallbacks
-    public final void onActivitySaveInstanceState(Activity activity, Bundle bundle) {
+    @Override // p000.ya0
+    public final int getType() {
+        return 1752331379;
     }
 }

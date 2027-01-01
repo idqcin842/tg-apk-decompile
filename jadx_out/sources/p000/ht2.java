@@ -1,18 +1,40 @@
 package p000;
 
+import android.content.ClipData;
 import android.net.Uri;
 import android.os.Bundle;
+import android.view.ContentInfo;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public interface ht2 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ht2 implements it2 {
+
     /* renamed from: a */
-    void mo9814a(Uri uri);
+    public final ContentInfo.Builder f28005a;
 
-    lt2 build();
+    public ht2(ClipData clipData, int i) {
+        this.f28005a = gt2.m9212a(clipData, i);
+    }
 
+    @Override // p000.it2
+    public final mt2 build() {
+        return new mt2(new kt2(this.f28005a.build()));
+    }
+
+    @Override // p000.it2
+    /* renamed from: c */
+    public final void mo10986c(Uri uri) {
+        this.f28005a.setLinkUri(uri);
+    }
+
+    @Override // p000.it2
     /* renamed from: d */
-    void mo9815d(int i);
+    public final void mo10987d(int i) {
+        this.f28005a.setFlags(i);
+    }
 
-    void setExtras(Bundle bundle);
+    @Override // p000.it2
+    public final void setExtras(Bundle bundle) {
+        this.f28005a.setExtras(bundle);
+    }
 }

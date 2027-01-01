@@ -1,35 +1,25 @@
 package p000;
 
-import android.text.Editable;
-import android.text.TextWatcher;
-import org.telegram.p006ui.Components.NumberTextView;
+import android.content.Context;
+import android.view.View;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class g1b implements TextWatcher {
+public final class g1b extends qza {
 
-    /* renamed from: a */
-    public final /* synthetic */ NumberTextView f20173a;
+    /* renamed from: S */
+    public final /* synthetic */ h1b f19860S;
 
-    /* renamed from: b */
-    public final /* synthetic */ f1b f20174b;
-
-    public g1b(NumberTextView numberTextView, f1b f1bVar) {
-        this.f20173a = numberTextView;
-        this.f20174b = f1bVar;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public g1b(h1b h1bVar, Context context, s7e s7eVar) {
+        super(s7eVar, context, false);
+        this.f19860S = h1bVar;
     }
 
-    @Override // android.text.TextWatcher
-    public final void afterTextChanged(Editable editable) {
-        this.f20173a.m19176a(50 - Character.codePointCount(editable, 0, editable.length()), true);
-        this.f20174b.setErrorText(null);
-    }
-
-    @Override // android.text.TextWatcher
-    public final void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
-    }
-
-    @Override // android.text.TextWatcher
-    public final void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        l1b l1bVar = this.f19860S.f25139r;
+        super.onMeasure(View.MeasureSpec.makeMeasureSpec(l1bVar.f39374H1, TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(l1bVar.f39374H1, TLObject.FLAG_30));
     }
 }

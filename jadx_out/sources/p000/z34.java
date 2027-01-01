@@ -1,100 +1,42 @@
 package p000;
 
-import android.app.Activity;
-import android.app.Application;
-import android.content.Intent;
-import android.os.Build;
-import android.os.Bundle;
-import android.os.Handler;
-import android.os.Looper;
-import android.text.TextUtils;
-import android.util.Log;
-import java.util.ArrayDeque;
+import android.content.Context;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class z34 implements Application.ActivityLifecycleCallbacks {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class z34 extends dte {
 
-    /* renamed from: a */
-    public final ArrayDeque f88944a = new ArrayDeque(10);
+    /* renamed from: T */
+    public final /* synthetic */ byte f92188T;
 
-    /* renamed from: a */
-    public final void m32027a(Intent intent) {
-        ArrayDeque arrayDeque = this.f88944a;
-        Bundle bundle = null;
-        try {
-            Bundle extras = intent.getExtras();
-            if (extras != null) {
-                String string = extras.getString("google.message_id");
-                if (string == null) {
-                    string = extras.getString("message_id");
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ z34(o59 o59Var, Context context, int i, int i2, boolean z, mwe mweVar, s7e s7eVar, byte b) {
+        super(o59Var, context, i, i2, z, mweVar, s7eVar);
+        this.f92188T = b;
+    }
+
+    @Override // p000.dte, p000.n59
+    /* renamed from: D */
+    public final boolean mo88D(o69 o69Var) {
+        switch (this.f92188T) {
+            case 0:
+                return false;
+            default:
+                return super.mo88D(o69Var);
+        }
+    }
+
+    @Override // p000.dte
+    /* renamed from: I */
+    public final int mo5493I(int i) {
+        switch (this.f92188T) {
+            case 1:
+                if (i == w7e.f81584c5) {
+                    return -15921907;
                 }
-                if (!TextUtils.isEmpty(string)) {
-                    if (arrayDeque.contains(string)) {
-                        return;
-                    } else {
-                        arrayDeque.add(string);
-                    }
-                }
-                bundle = extras.getBundle("gcm.n.analytics_data");
-            }
-        } catch (RuntimeException e) {
-            Log.w("FirebaseMessaging", "Failed trying to get analytics data from Intent extras.", e);
+                return w7e.m30895u0(i, this.f13356x);
+            default:
+                return super.mo5493I(i);
         }
-        if (bundle == null ? false : "1".equals(bundle.getString("google.c.a.e"))) {
-            if (bundle != null) {
-                if ("1".equals(bundle.getString("google.c.a.tc"))) {
-                    if (ie4.m11653c().m11657b(InterfaceC0097bk.class) != null) {
-                        xub.m31019f();
-                        return;
-                    } else {
-                        if (Log.isLoggable("FirebaseMessaging", 3)) {
-                            Log.d("FirebaseMessaging", "Received event with track-conversion=true. Setting user property and reengagement event");
-                        }
-                        Log.w("FirebaseMessaging", "Unable to set user property for conversion tracking:  analytics library is missing");
-                    }
-                } else if (Log.isLoggable("FirebaseMessaging", 3)) {
-                    Log.d("FirebaseMessaging", "Received event with track-conversion=false. Do not set user property");
-                }
-            }
-            voe.m27688c("_no", bundle);
-        }
-    }
-
-    @Override // android.app.Application.ActivityLifecycleCallbacks
-    public final void onActivityCreated(Activity activity, Bundle bundle) {
-        Intent intent = activity.getIntent();
-        if (intent == null) {
-            return;
-        }
-        if (Build.VERSION.SDK_INT <= 25) {
-            new Handler(Looper.getMainLooper()).post(new ow3(this, intent, (byte) 11));
-        } else {
-            m32027a(intent);
-        }
-    }
-
-    @Override // android.app.Application.ActivityLifecycleCallbacks
-    public final void onActivityDestroyed(Activity activity) {
-    }
-
-    @Override // android.app.Application.ActivityLifecycleCallbacks
-    public final void onActivityPaused(Activity activity) {
-    }
-
-    @Override // android.app.Application.ActivityLifecycleCallbacks
-    public final void onActivityResumed(Activity activity) {
-    }
-
-    @Override // android.app.Application.ActivityLifecycleCallbacks
-    public final void onActivityStarted(Activity activity) {
-    }
-
-    @Override // android.app.Application.ActivityLifecycleCallbacks
-    public final void onActivityStopped(Activity activity) {
-    }
-
-    @Override // android.app.Application.ActivityLifecycleCallbacks
-    public final void onActivitySaveInstanceState(Activity activity, Bundle bundle) {
     }
 }

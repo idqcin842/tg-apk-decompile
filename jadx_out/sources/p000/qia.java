@@ -1,137 +1,99 @@
 package p000;
 
-import android.net.Uri;
+import java.util.concurrent.CancellationException;
+import sun.misc.Unsafe;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class qia extends dob {
+public final class qia extends rx5 implements hp4 {
 
-    /* renamed from: r */
-    public static final Object f59958r = new Object();
-
-    /* renamed from: e */
-    public final long f59959e;
-
-    /* renamed from: f */
-    public final long f59960f;
-
-    /* renamed from: g */
-    public final long f59961g = -9223372036854775807L;
-
-    /* renamed from: h */
-    public final long f59962h;
-
-    /* renamed from: i */
-    public final long f59963i;
-
-    /* renamed from: j */
-    public final long f59964j;
-
-    /* renamed from: k */
-    public final long f59965k;
-
-    /* renamed from: l */
-    public final boolean f59966l;
-
-    /* renamed from: m */
-    public final boolean f59967m;
-
-    /* renamed from: n */
-    public final boolean f59968n;
-
-    /* renamed from: o */
-    public final r2f f59969o;
-
-    /* renamed from: p */
-    public final cp6 f59970p;
-
-    /* renamed from: q */
-    public final wo6 f59971q;
-
-    static {
-        po6 po6Var = new po6();
-        po6Var.f57627a = "SinglePeriodTimeline";
-        po6Var.f57628b = Uri.EMPTY;
-        po6Var.m21962a();
-    }
-
-    public qia(long j, long j2, long j3, long j4, long j5, long j6, boolean z, boolean z2, boolean z3, r2f r2fVar, cp6 cp6Var, wo6 wo6Var) {
-        this.f59959e = j;
-        this.f59960f = j2;
-        this.f59962h = j3;
-        this.f59963i = j4;
-        this.f59964j = j5;
-        this.f59965k = j6;
-        this.f59966l = z;
-        this.f59967m = z2;
-        this.f59968n = z3;
-        this.f59969o = r2fVar;
-        cp6Var.getClass();
-        this.f59970p = cp6Var;
-        this.f59971q = wo6Var;
-    }
-
-    @Override // p000.dob
     /* renamed from: b */
-    public final int mo3115b(Object obj) {
-        return f59958r != obj ? -1 : 0;
+    public final /* synthetic */ br7 f63109b;
+
+    /* renamed from: c */
+    public final /* synthetic */ m7a f63110c;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public qia(br7 br7Var, m7a m7aVar) {
+        super(1);
+        this.f63109b = br7Var;
+        this.f63110c = m7aVar;
     }
 
-    @Override // p000.dob
-    /* renamed from: f */
-    public final aob mo3118f(int i, aob aobVar, boolean z) {
-        yqe.m31868j(i, 1);
-        Object obj = z ? f59958r : null;
-        long j = -this.f59964j;
-        C0239da c0239da = C0239da.f12090c;
-        aobVar.m1645h(null, obj, 0, this.f59962h, j, false);
-        return aobVar;
-    }
-
-    @Override // p000.dob
-    /* renamed from: h */
-    public final int mo3119h() {
-        return 1;
-    }
-
-    @Override // p000.dob
-    /* renamed from: l */
-    public final Object mo3121l(int i) {
-        yqe.m31868j(i, 1);
-        return f59958r;
-    }
-
-    /* JADX WARN: Code restructure failed: missing block: B:10:0x0027, code lost:
-    
-        if (r1 > r3) goto L12;
-     */
-    @Override // p000.dob
-    /* renamed from: m */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final cob mo3122m(int i, cob cobVar, long j) {
-        long j2;
-        yqe.m31868j(i, 1);
-        long j3 = this.f59965k;
-        boolean z = this.f59967m;
-        if (z && !this.f59968n && j != 0) {
-            long j4 = this.f59963i;
-            if (j4 != -9223372036854775807L) {
-                j3 += j;
+    @Override // p000.hp4
+    public final Object invoke(Object obj) {
+        yse yseVar;
+        Object zg1Var;
+        bh1 bh1Var;
+        yse yseVar2;
+        Throwable th = (Throwable) obj;
+        this.f63109b.invoke(th);
+        py0 py0Var = (py0) this.f63110c.f42764d;
+        py0Var.m24134c(th, false);
+        do {
+            py0Var.getClass();
+            Unsafe unsafe = AbstractC0962jy.f35513a;
+            long longVolatile = unsafe.getLongVolatile(py0Var, py0.f61350y);
+            long longVolatile2 = unsafe.getLongVolatile(py0Var, py0.f61338I);
+            yseVar = null;
+            if (py0Var.m24147r(longVolatile2, true)) {
+                zg1Var = new zg1(py0Var.m24141k());
+            } else {
+                long j = longVolatile2 & 1152921504606846975L;
+                ah1 ah1Var = qn3.f63484c;
+                if (longVolatile < j) {
+                    Object obj2 = ry0.f67459k;
+                    bh1 bh1Var2 = (bh1) unsafe.getObjectVolatile(py0Var, py0.f61349x);
+                    while (true) {
+                        if (py0Var.m24148s()) {
+                            zg1Var = new zg1(py0Var.m24141k());
+                            break;
+                        }
+                        long andIncrement = py0.f61340c.getAndIncrement(py0Var);
+                        long j2 = ry0.f67450b;
+                        long j3 = andIncrement / j2;
+                        int i = (int) (andIncrement % j2);
+                        if (bh1Var2.f3553d != j3) {
+                            bh1Var = py0Var.m24138h(j3, bh1Var2);
+                            if (bh1Var == null) {
+                                continue;
+                            }
+                        } else {
+                            bh1Var = bh1Var2;
+                        }
+                        Object m24129C = py0Var.m24129C(bh1Var, i, andIncrement, obj2);
+                        if (m24129C == ry0.f67461m) {
+                            daf dafVar = obj2 instanceof daf ? (daf) obj2 : null;
+                            if (dafVar != null) {
+                                dafVar.mo4697a(bh1Var, i);
+                            }
+                            py0Var.m24132F(andIncrement);
+                            bh1Var.m1766i();
+                        } else if (m24129C == ry0.f67463o) {
+                            if (andIncrement < py0Var.m24145o()) {
+                                bh1Var.m5168b();
+                            }
+                            bh1Var2 = bh1Var;
+                        } else if (m24129C != ry0.f67462n) {
+                            bh1Var.m5168b();
+                            zg1Var = m24129C;
+                        } else {
+                            t1e.m27432h("unexpected");
+                            zg1Var = null;
+                        }
+                    }
+                }
+                zg1Var = ah1Var;
             }
-            j2 = -9223372036854775807L;
-            cobVar.m4390b(cob.f9366p, this.f59970p, this.f59969o, this.f59959e, this.f59960f, this.f59961g, this.f59966l, z, this.f59971q, j2, this.f59963i, 0, 0, this.f59964j);
-            return cobVar;
-        }
-        j2 = j3;
-        cobVar.m4390b(cob.f9366p, this.f59970p, this.f59969o, this.f59959e, this.f59960f, this.f59961g, this.f59966l, z, this.f59971q, j2, this.f59963i, 0, 0, this.f59964j);
-        return cobVar;
-    }
-
-    @Override // p000.dob
-    /* renamed from: o */
-    public final int mo3123o() {
-        return 1;
+            if (zg1Var instanceof ah1) {
+                zg1Var = null;
+            }
+            yseVar2 = yse.f90766a;
+            if (zg1Var != null) {
+                ((z07) zg1Var).f91747b.m10871P(th == null ? new CancellationException("DataStore scope was cancelled before updateData could complete") : th);
+                yseVar = yseVar2;
+            }
+        } while (yseVar != null);
+        return yseVar2;
     }
 }

@@ -1,30 +1,31 @@
 package p000;
 
-import java.util.HashMap;
-import java.util.Iterator;
-import java.util.Set;
+import android.os.Build;
+import java.lang.reflect.Method;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class se7 {
 
     /* renamed from: a */
-    public final HashMap f66460a = new HashMap();
+    public Method f69215a;
 
-    public se7(Set set) {
-        HashMap hashMap = new HashMap();
-        Iterator it = set.iterator();
-        while (it.hasNext()) {
-            re7 re7Var = (re7) it.next();
-            re7Var.getClass();
-            if (this.f66460a.containsKey(xi5.class)) {
-                Integer num = (Integer) hashMap.get(xi5.class);
-                vqe.m27774h(num);
-                if (num.intValue() <= 0) {
-                }
-            }
-            this.f66460a.put(xi5.class, re7Var.f62990a);
-            hashMap.put(xi5.class, 0);
+    /* renamed from: b */
+    public Method f69216b;
+
+    /* renamed from: c */
+    public Method f69217c;
+
+    public se7(Method method, Method method2, Method method3) {
+        this.f69215a = method;
+        this.f69216b = method2;
+        this.f69217c = method3;
+    }
+
+    /* renamed from: a */
+    public static void m26890a() {
+        if (Build.VERSION.SDK_INT >= 29) {
+            throw new UnsupportedClassVersionError("This function can only be used for API Level < 29.");
         }
     }
 }

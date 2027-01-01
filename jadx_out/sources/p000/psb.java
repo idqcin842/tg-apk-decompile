@@ -1,26 +1,30 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public enum psb extends vsb {
-    public psb() {
-        super("BogusDoctype", 65);
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class psb extends gsb {
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputFile";
     }
 
-    @Override // p000.vsb
-    /* renamed from: c */
-    public final void mo1735c(fqb fqbVar, fh1 fh1Var) {
-        char m7539d = fh1Var.m7539d();
-        qqb qqbVar = vsb.f77719a;
-        if (m7539d == '>') {
-            fqbVar.m7776j();
-            fqbVar.f19374c = qqbVar;
-        } else {
-            if (m7539d != 65535) {
-                return;
-            }
-            fqbVar.m7776j();
-            fqbVar.f19374c = qqbVar;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.f23838id = inputSerializedData.readInt64(z);
+        this.parts = inputSerializedData.readInt32(z);
+        this.name = inputSerializedData.readString(z);
+        this.md5_checksum = inputSerializedData.readString(z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-181407105);
+        outputSerializedData.writeInt64(this.f23838id);
+        outputSerializedData.writeInt32(this.parts);
+        outputSerializedData.writeString(this.name);
+        outputSerializedData.writeString(this.md5_checksum);
     }
 }

@@ -1,6 +1,6 @@
 .class public Lorg/webrtc/TextureBufferImpl;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Lorg/webrtc/VideoFrame$TextureBuffer;
@@ -689,14 +689,14 @@
 
     .line 2
     .line 3
-    new-instance v1, Ltk;
+    new-instance v1, Lll;
 
     .line 4
     .line 5
     const/4 v2, 0x2
 
     .line 6
-    invoke-direct {v1, p0, v2}, Ltk;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v1, p0, v2}, Lll;-><init>(Ljava/lang/Object;B)V
 
     .line 7
     .line 8

@@ -1,112 +1,47 @@
 package p000;
 
-import android.graphics.Bitmap;
-import android.graphics.Paint;
-import android.graphics.PorterDuffColorFilter;
-import android.graphics.drawable.Drawable;
-import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_stars;
+import android.text.TextUtils;
+import java.util.ArrayList;
+import org.telegram.messenger.Utilities;
+import org.telegram.tgnet.SerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 public final class px8 {
 
-    /* renamed from: A */
-    public TLRPC.Document f58381A;
-
-    /* renamed from: B */
-    public TL_stars.TL_starGiftUnique f58382B;
-
-    /* renamed from: C */
-    public long f58383C;
-
-    /* renamed from: D */
-    public Bitmap f58384D;
-
-    /* renamed from: E */
-    public long f58385E;
-
-    /* renamed from: F */
-    public qw8 f58386F;
-
-    /* renamed from: G */
-    public boolean f58387G;
+    /* renamed from: f */
+    public static final px8[] f61276f = new px8[4];
 
     /* renamed from: a */
-    public byte f58388a;
+    public final int f61277a;
 
     /* renamed from: b */
-    public Drawable[] f58389b;
+    public kdc f61278b;
 
     /* renamed from: c */
-    public C0135cm f58390c;
+    public boolean f61279c;
 
     /* renamed from: d */
-    public C0135cm f58391d;
+    public boolean f61280d;
 
     /* renamed from: e */
-    public Bitmap f58392e;
+    public final ArrayList f61281e = new ArrayList();
 
-    /* renamed from: f */
-    public Bitmap f58393f;
-
-    /* renamed from: g */
-    public long f58394g;
-
-    /* renamed from: h */
-    public boolean f58395h;
-
-    /* renamed from: j */
-    public int f58397j;
-
-    /* renamed from: k */
-    public Bitmap f58398k;
-
-    /* renamed from: l */
-    public Bitmap f58399l;
-
-    /* renamed from: m */
-    public Bitmap f58400m;
-
-    /* renamed from: n */
-    public Bitmap f58401n;
-
-    /* renamed from: o */
-    public int f58402o;
-
-    /* renamed from: p */
-    public int f58403p;
-
-    /* renamed from: r */
-    public int f58405r;
-
-    /* renamed from: u */
-    public PorterDuffColorFilter f58408u;
-
-    /* renamed from: w */
-    public long[] f58410w;
-
-    /* renamed from: x */
-    public boolean[] f58411x;
-
-    /* renamed from: y */
-    public long[] f58412y;
-
-    /* renamed from: z */
-    public TLRPC.Document f58413z;
-
-    /* renamed from: i */
-    public final Paint f58396i = new Paint(2);
-
-    /* renamed from: q */
-    public int f58404q = -1;
-
-    /* renamed from: s */
-    public int f58406s = -1;
-
-    /* renamed from: t */
-    public int f58407t = -1;
-
-    /* renamed from: v */
-    public final Paint f58409v = new Paint(2);
+    public px8(int i) {
+        this.f61277a = i;
+        String string = ra7.m25539w1(i).f65492d4.getString("qrBackdrops", null);
+        if (TextUtils.isEmpty(string)) {
+            return;
+        }
+        try {
+            SerializedData serializedData = new SerializedData(Utilities.m19097w(string));
+            jdc m13075a = jdc.m13075a(serializedData, serializedData.readInt32(false), false);
+            if (m13075a instanceof kdc) {
+                this.f61278b = (kdc) m13075a;
+            }
+            serializedData.cleanup();
+        } catch (Exception e) {
+            u94.m28732g(e);
+        }
+    }
 }

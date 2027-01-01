@@ -1,30 +1,46 @@
 package p000;
 
-import com.google.android.gms.tasks.TaskCompletionSource;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class jld extends one {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class jld extends TLMethod {
+    private int flags;
+    public int max_date;
+    public int max_id;
+    public int min_date;
+    public gub parent_peer;
+    public gub peer;
 
-    /* renamed from: b */
-    public final /* synthetic */ TaskCompletionSource f34526b;
-
-    /* renamed from: c */
-    public final /* synthetic */ omd f34527c;
-
-    public jld(TaskCompletionSource taskCompletionSource, omd omdVar) {
-        this.f34526b = taskCompletionSource;
-        this.f34527c = omdVar;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return oyc.m22255a(inputSerializedData, i, z);
     }
 
-    @Override // p000.sse
-    /* renamed from: t */
-    public final void mo1178t(i6e i6eVar) {
-        vue.m28615a(i6eVar.f29244a, null, this.f34526b);
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.deleteSavedHistory";
     }
 
-    @Override // p000.sse
-    public final void zze() {
-        this.f34527c.m17847T();
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1304758367);
+        int flag = TLObject.setFlag(this.flags, 1, this.parent_peer != null);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.parent_peer.serializeToStream(outputSerializedData);
+        }
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.max_id);
+        if (TLObject.hasFlag(this.flags, 4)) {
+            outputSerializedData.writeInt32(this.min_date);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            outputSerializedData.writeInt32(this.max_date);
+        }
     }
 }

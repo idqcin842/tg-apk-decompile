@@ -16,240 +16,240 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.view.animation.AccelerateDecelerateInterpolator;
 import android.view.animation.Interpolator;
-import p000.AbstractC1097nl;
-import p000.bi8;
-import p000.fk2;
-import p000.gc1;
+import p000.AbstractC0361gm;
+import p000.hb4;
+import p000.jk2;
+import p000.qz2;
+import p000.rz2;
 import p000.sz2;
-import p000.tz2;
-import p000.uz2;
-import p000.xf4;
-import p000.zd2;
-import p000.zk7;
-import p000.zy2;
+import p000.tc1;
+import p000.tj8;
+import p000.vc2;
+import p000.xm7;
+import p000.xy2;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 public class CropAreaView extends ViewGroup {
 
-    /* renamed from: E */
-    public RectF f51620E;
-
-    /* renamed from: F */
-    public int f51621F;
-
-    /* renamed from: G */
-    public int f51622G;
-
     /* renamed from: H */
-    public float f51623H;
+    public RectF f53365H;
 
     /* renamed from: I */
-    public float f51624I;
+    public int f53366I;
 
     /* renamed from: J */
-    public boolean f51625J;
+    public int f53367J;
 
     /* renamed from: K */
-    public boolean f51626K;
+    public float f53368K;
 
     /* renamed from: L */
-    public float f51627L;
+    public float f53369L;
 
     /* renamed from: M */
-    public float f51628M;
+    public boolean f53370M;
 
     /* renamed from: N */
-    public float f51629N;
+    public boolean f53371N;
 
     /* renamed from: O */
-    public long f51630O;
+    public float f53372O;
 
     /* renamed from: P */
-    public Paint f51631P;
+    public float f53373P;
 
     /* renamed from: Q */
-    public Paint f51632Q;
+    public float f53374Q;
 
     /* renamed from: R */
-    public Paint f51633R;
+    public long f53375R;
 
     /* renamed from: S */
-    public Paint f51634S;
+    public Paint f53376S;
 
     /* renamed from: T */
-    public Paint f51635T;
+    public Paint f53377T;
 
     /* renamed from: U */
-    public Paint f51636U;
+    public Paint f53378U;
 
     /* renamed from: V */
-    public AccelerateDecelerateInterpolator f51637V;
+    public Paint f53379V;
 
     /* renamed from: W */
-    public float f51638W;
+    public Paint f53380W;
 
     /* renamed from: a */
-    public int f51639a;
+    public int f53381a;
 
     /* renamed from: a0 */
-    public float f51640a0;
+    public Paint f53382a0;
 
     /* renamed from: b */
-    public float f51641b;
+    public float f53383b;
 
     /* renamed from: b0 */
-    public boolean f51642b0;
+    public AccelerateDecelerateInterpolator f53384b0;
 
     /* renamed from: c */
-    public float f51643c;
+    public float f53385c;
 
     /* renamed from: c0 */
-    public float f51644c0;
+    public float f53386c0;
 
     /* renamed from: d */
-    public RectF f51645d;
+    public RectF f53387d;
 
     /* renamed from: d0 */
-    public ObjectAnimator f51646d0;
+    public float f53388d0;
 
     /* renamed from: e */
-    public RectF f51647e;
+    public RectF f53389e;
 
     /* renamed from: e0 */
-    public zy2 f51648e0;
+    public boolean f53390e0;
 
     /* renamed from: f */
-    public RectF f51649f;
+    public RectF f53391f;
 
     /* renamed from: f0 */
-    public boolean f51650f0;
+    public float f53392f0;
 
     /* renamed from: g0 */
-    public boolean f51651g0;
+    public ObjectAnimator f53393g0;
 
     /* renamed from: h */
-    public RectF f51652h;
+    public RectF f53394h;
 
     /* renamed from: h0 */
-    public Bitmap f51653h0;
+    public xy2 f53395h0;
 
     /* renamed from: i0 */
-    public Paint f51654i0;
+    public boolean f53396i0;
 
     /* renamed from: j0 */
-    public String f51655j0;
+    public boolean f53397j0;
 
     /* renamed from: k0 */
-    public StaticLayout f51656k0;
+    public Bitmap f53398k0;
 
     /* renamed from: l0 */
-    public AnimatorSet f51657l0;
+    public Paint f53399l0;
 
     /* renamed from: m0 */
-    public RectF f51658m0;
+    public String f53400m0;
 
     /* renamed from: n */
-    public RectF f51659n;
+    public RectF f53401n;
 
     /* renamed from: n0 */
-    public TextPaint f51660n0;
+    public StaticLayout f53402n0;
 
     /* renamed from: o0 */
-    public float f51661o0;
+    public AnimatorSet f53403o0;
 
     /* renamed from: p0 */
-    public float f51662p0;
+    public RectF f53404p0;
 
     /* renamed from: q0 */
-    public float f51663q0;
+    public TextPaint f53405q0;
 
     /* renamed from: r */
-    public RectF f51664r;
+    public RectF f53406r;
 
     /* renamed from: r0 */
-    public float f51665r0;
+    public float f53407r0;
 
     /* renamed from: s */
-    public RectF f51666s;
+    public RectF f53408s;
 
     /* renamed from: s0 */
-    public int f51667s0;
+    public float f53409s0;
 
     /* renamed from: t0 */
-    public int f51668t0;
+    public float f53410t0;
 
     /* renamed from: u0 */
-    public int f51669u0;
+    public float f53411u0;
+
+    /* renamed from: v0 */
+    public int f53412v0;
 
     /* renamed from: w */
-    public RectF f51670w;
+    public RectF f53413w;
+
+    /* renamed from: w0 */
+    public int f53414w0;
 
     /* renamed from: x */
-    public float f51671x;
+    public float f53415x;
+
+    /* renamed from: x0 */
+    public int f53416x0;
 
     /* renamed from: y */
-    public RectF f51672y;
+    public RectF f53417y;
 
     /* renamed from: b */
-    public static void m19134b(RectF rectF, float f) {
+    public static void m20098b(RectF rectF, float f) {
         float height = rectF.height();
         rectF.right = rectF.left + (f * height);
         rectF.bottom = rectF.top + height;
     }
 
     /* renamed from: c */
-    public static void m19135c(RectF rectF, float f) {
+    public static void m20099c(RectF rectF, float f) {
         float width = rectF.width();
         rectF.right = rectF.left + width;
         rectF.bottom = rectF.top + (width / f);
     }
 
     private float getGridProgress() {
-        return this.f51644c0;
+        return this.f53392f0;
     }
 
     private void setCropBottom(float f) {
-        this.f51672y.bottom = f;
+        this.f53417y.bottom = f;
         invalidate();
     }
 
     private void setCropLeft(float f) {
-        this.f51672y.left = f;
+        this.f53417y.left = f;
         invalidate();
     }
 
     private void setCropRight(float f) {
-        this.f51672y.right = f;
+        this.f53417y.right = f;
         invalidate();
     }
 
     private void setCropTop(float f) {
-        this.f51672y.top = f;
+        this.f53417y.top = f;
         invalidate();
     }
 
     private void setGridProgress(float f) {
-        this.f51644c0 = f;
+        this.f53392f0 = f;
         invalidate();
     }
 
     /* renamed from: a */
-    public final void m19136a(RectF rectF, float f) {
+    public final void m20100a(RectF rectF, float f) {
         float f2;
         float f3;
         float f4;
         float f5;
-        float f6 = this.f51638W;
-        float f7 = !this.f51642b0 ? AbstractC1097nl.f46111m : 0;
-        float measuredHeight = ((getMeasuredHeight() - this.f51623H) - this.f51624I) - f7;
+        float f6 = this.f53386c0;
+        float f7 = !this.f53390e0 ? AbstractC0361gm.f23072m : 0;
+        float measuredHeight = ((getMeasuredHeight() - this.f53368K) - this.f53369L) - f7;
         float measuredWidth = getMeasuredWidth() / measuredHeight;
         float f8 = f6 * 2.0f;
         float min = Math.min(getMeasuredWidth(), measuredHeight) - f8;
         float measuredWidth2 = getMeasuredWidth() - f8;
         float f9 = measuredHeight - f8;
         float measuredWidth3 = getMeasuredWidth() / 2.0f;
-        float f10 = (measuredHeight / 2.0f) + f7 + this.f51624I;
+        float f10 = (measuredHeight / 2.0f) + f7 + this.f53369L;
         if (Math.abs(1.0f - f) < 1.0E-4d) {
             float f11 = min / 2.0f;
             f5 = measuredWidth3 - f11;
@@ -282,120 +282,120 @@ public class CropAreaView extends ViewGroup {
     }
 
     /* renamed from: d */
-    public final void m19137d(RectF rectF) {
-        rectF.set(this.f51672y);
+    public final void m20101d(RectF rectF) {
+        rectF.set(this.f53417y);
     }
 
     /* renamed from: e */
-    public final void m19138e(int i, int i2, boolean z, boolean z2) {
-        this.f51651g0 = z2;
+    public final void m20102e(int i, int i2, boolean z, boolean z2) {
+        this.f53397j0 = z2;
         float f = z ? i2 / i : i / i2;
         if (!z2) {
             f = 1.0f;
-            this.f51671x = 1.0f;
+            this.f53415x = 1.0f;
         }
         setActualRect(f);
     }
 
     /* renamed from: f */
-    public final void m19139f(boolean z, boolean z2) {
-        this.f51626K = z;
+    public final void m20103f(boolean z, boolean z2) {
+        this.f53371N = z;
         if (!z) {
-            this.f51628M = 1.0f;
+            this.f53373P = 1.0f;
             return;
         }
-        this.f51628M = z2 ? 0.0f : 1.0f;
-        this.f51630O = SystemClock.elapsedRealtime();
+        this.f53373P = z2 ? 0.0f : 1.0f;
+        this.f53375R = SystemClock.elapsedRealtime();
         invalidate();
     }
 
     /* renamed from: g */
-    public final void m19140g(int i, boolean z) {
-        ObjectAnimator objectAnimator = this.f51646d0;
-        if (objectAnimator != null && (!z || this.f51669u0 != i)) {
+    public final void m20104g(int i, boolean z) {
+        ObjectAnimator objectAnimator = this.f53393g0;
+        if (objectAnimator != null && (!z || this.f53416x0 != i)) {
             objectAnimator.cancel();
-            this.f51646d0 = null;
+            this.f53393g0 = null;
         }
-        int i2 = this.f51669u0;
+        int i2 = this.f53416x0;
         if (i2 == i) {
             return;
         }
-        this.f51668t0 = i2;
-        this.f51669u0 = i;
+        this.f53414w0 = i2;
+        this.f53416x0 = i;
         float f = i == 1 ? 0.0f : 1.0f;
         if (!z) {
-            this.f51644c0 = f;
+            this.f53392f0 = f;
             invalidate();
             return;
         }
-        ObjectAnimator ofFloat = ObjectAnimator.ofFloat(this, "gridProgress", this.f51644c0, f);
-        this.f51646d0 = ofFloat;
+        ObjectAnimator ofFloat = ObjectAnimator.ofFloat(this, "gridProgress", this.f53392f0, f);
+        this.f53393g0 = ofFloat;
         ofFloat.setDuration(200L);
-        this.f51646d0.addListener(new zd2(this, (byte) 4));
+        this.f53393g0.addListener(new vc2((Object) this, (byte) 6));
         if (i == 1) {
-            this.f51646d0.setStartDelay(200L);
+            this.f53393g0.setStartDelay(200L);
         }
-        this.f51646d0.start();
+        this.f53393g0.start();
     }
 
     public float getAspectRatio() {
-        RectF rectF = this.f51672y;
+        RectF rectF = this.f53417y;
         return (rectF.right - rectF.left) / (rectF.bottom - rectF.top);
     }
 
     public float getCropBottom() {
-        return this.f51672y.bottom;
+        return this.f53417y.bottom;
     }
 
     public float getCropCenterX() {
-        RectF rectF = this.f51672y;
+        RectF rectF = this.f53417y;
         return (rectF.left + rectF.right) / 2.0f;
     }
 
     public float getCropCenterY() {
-        RectF rectF = this.f51672y;
+        RectF rectF = this.f53417y;
         return (rectF.top + rectF.bottom) / 2.0f;
     }
 
     public float getCropHeight() {
-        RectF rectF = this.f51672y;
+        RectF rectF = this.f53417y;
         return rectF.bottom - rectF.top;
     }
 
     public float getCropLeft() {
-        return this.f51672y.left;
+        return this.f53417y.left;
     }
 
     public float getCropRight() {
-        return this.f51672y.right;
+        return this.f53417y.right;
     }
 
     public float getCropTop() {
-        return this.f51672y.top;
+        return this.f53417y.top;
     }
 
     public float getCropWidth() {
-        RectF rectF = this.f51672y;
+        RectF rectF = this.f53417y;
         return rectF.right - rectF.left;
     }
 
     public Interpolator getInterpolator() {
-        return this.f51637V;
+        return this.f53384b0;
     }
 
     public float getLockAspectRatio() {
-        return this.f51671x;
+        return this.f53415x;
     }
 
     public RectF getTargetRectToFill() {
         float aspectRatio = getAspectRatio();
-        RectF rectF = this.f51658m0;
-        m19136a(rectF, aspectRatio);
+        RectF rectF = this.f53404p0;
+        m20100a(rectF, aspectRatio);
         return rectF;
     }
 
     /* renamed from: h */
-    public final void m19141h(boolean z) {
+    public final void m20105h(boolean z) {
         try {
             View decorView = ((Activity) getContext()).getWindow().getDecorView();
             int systemUiVisibility = decorView.getSystemUiVisibility();
@@ -405,53 +405,53 @@ public class CropAreaView extends ViewGroup {
     }
 
     /* renamed from: i */
-    public final void m19142i() {
-        if (this.f51655j0 == null) {
-            this.f51656k0 = null;
+    public final void m20106i() {
+        if (this.f53400m0 == null) {
+            this.f53402n0 = null;
             return;
         }
-        if (this.f51660n0 == null) {
+        if (this.f53405q0 == null) {
             TextPaint textPaint = new TextPaint();
-            this.f51660n0 = textPaint;
-            textPaint.setColor(fk2.m7638o(-1, zk7.f90520D1));
-            this.f51660n0.setTextSize(AbstractC1097nl.m16645M(13.0f));
-            this.f51660n0.setTextAlign(Paint.Align.CENTER);
+            this.f53405q0 = textPaint;
+            textPaint.setColor(jk2.m13444p(-1, xm7.f86500D1));
+            this.f53405q0.setTextSize(AbstractC0361gm.m8796M(13.0f));
+            this.f53405q0.setTextAlign(Paint.Align.CENTER);
         }
-        this.f51656k0 = new StaticLayout(this.f51655j0, this.f51660n0, getMeasuredWidth() - AbstractC1097nl.m16645M(120.0f), Layout.Alignment.ALIGN_NORMAL, 1.0f, 0.0f, false);
+        this.f53402n0 = new StaticLayout(this.f53400m0, this.f53405q0, getMeasuredWidth() - AbstractC0361gm.m8796M(120.0f), Layout.Alignment.ALIGN_NORMAL, 1.0f, 0.0f, false);
     }
 
     /* renamed from: j */
-    public final void m19143j() {
-        int m16645M = AbstractC1097nl.m16645M(16.0f);
-        RectF rectF = this.f51645d;
-        RectF rectF2 = this.f51672y;
+    public final void m20107j() {
+        int m8796M = AbstractC0361gm.m8796M(16.0f);
+        RectF rectF = this.f53387d;
+        RectF rectF2 = this.f53417y;
         float f = rectF2.left;
-        float f2 = m16645M;
+        float f2 = m8796M;
         float f3 = rectF2.top;
         rectF.set(f - f2, f3 - f2, f + f2, f3 + f2);
-        RectF rectF3 = this.f51647e;
+        RectF rectF3 = this.f53389e;
         float f4 = rectF2.right;
         float f5 = rectF2.top;
         rectF3.set(f4 - f2, f5 - f2, f4 + f2, f5 + f2);
-        RectF rectF4 = this.f51649f;
+        RectF rectF4 = this.f53391f;
         float f6 = rectF2.left;
         float f7 = rectF2.bottom;
         rectF4.set(f6 - f2, f7 - f2, f6 + f2, f7 + f2);
-        RectF rectF5 = this.f51652h;
+        RectF rectF5 = this.f53394h;
         float f8 = rectF2.right;
         float f9 = rectF2.bottom;
         rectF5.set(f8 - f2, f9 - f2, f8 + f2, f9 + f2);
-        RectF rectF6 = this.f51659n;
+        RectF rectF6 = this.f53401n;
         float f10 = rectF2.left + f2;
         float f11 = rectF2.top;
         rectF6.set(f10, f11 - f2, rectF2.right - f2, f11 + f2);
-        RectF rectF7 = this.f51664r;
+        RectF rectF7 = this.f53406r;
         float f12 = rectF2.left;
         rectF7.set(f12 - f2, rectF2.top + f2, f12 + f2, rectF2.bottom - f2);
-        RectF rectF8 = this.f51670w;
+        RectF rectF8 = this.f53413w;
         float f13 = rectF2.right;
         rectF8.set(f13 - f2, rectF2.top + f2, f13 + f2, rectF2.bottom - f2);
-        RectF rectF9 = this.f51666s;
+        RectF rectF9 = this.f53408s;
         float f14 = rectF2.left + f2;
         float f15 = rectF2.bottom;
         rectF9.set(f14, f15 - f2, rectF2.right - f2, f15 + f2);
@@ -476,48 +476,48 @@ public class CropAreaView extends ViewGroup {
         int i5;
         int i6;
         Paint paint6;
-        Paint paint7 = this.f51636U;
-        boolean z = this.f51642b0;
-        float f2 = this.f51638W;
-        Paint paint8 = this.f51632Q;
-        Paint paint9 = this.f51635T;
-        Paint paint10 = this.f51633R;
-        Paint paint11 = this.f51634S;
-        Paint paint12 = this.f51631P;
-        if (this.f51651g0) {
-            int m16645M = AbstractC1097nl.m16645M(2.0f / this.f51662p0);
-            int m16645M2 = AbstractC1097nl.m16645M(16.0f / this.f51662p0);
-            int m16645M3 = AbstractC1097nl.m16645M(3.0f / this.f51662p0);
-            RectF rectF = this.f51672y;
+        Paint paint7 = this.f53382a0;
+        boolean z = this.f53390e0;
+        float f2 = this.f53386c0;
+        Paint paint8 = this.f53377T;
+        Paint paint9 = this.f53380W;
+        Paint paint10 = this.f53378U;
+        Paint paint11 = this.f53379V;
+        Paint paint12 = this.f53376S;
+        if (this.f53397j0) {
+            int m8796M = AbstractC0361gm.m8796M(2.0f / this.f53409s0);
+            int m8796M2 = AbstractC0361gm.m8796M(16.0f / this.f53409s0);
+            int m8796M3 = AbstractC0361gm.m8796M(3.0f / this.f53409s0);
+            RectF rectF = this.f53417y;
             float f3 = rectF.left;
-            int i7 = ((int) f3) - m16645M;
+            int i7 = ((int) f3) - m8796M;
             float f4 = rectF.top;
-            int i8 = ((int) f4) - m16645M;
+            int i8 = ((int) f4) - m8796M;
             int i9 = 2;
-            int i10 = m16645M << 1;
+            int i10 = m8796M << 1;
             int i11 = ((int) (rectF.right - f3)) + i10;
             int i12 = i10 + ((int) (rectF.bottom - f4));
             canvas.save();
-            canvas.translate(this.f51663q0, this.f51665r0);
-            float f5 = this.f51662p0;
+            canvas.translate(this.f53410t0, this.f53411u0);
+            float f5 = this.f53409s0;
             float f6 = (i11 / 2) + i7;
             float f7 = (i12 / 2) + i8;
             canvas.scale(f5, f5, f6, f7);
-            canvas.rotate(this.f51661o0, f6, f7);
-            if (this.f51625J) {
+            canvas.rotate(this.f53407r0, f6, f7);
+            if (this.f53370M) {
                 int i13 = (-getWidth()) << 2;
                 int i14 = (-getHeight()) << 2;
                 int width = getWidth() << 2;
                 int height = getHeight() << 2;
-                float f8 = this.f51627L;
+                float f8 = this.f53372O;
                 if (f8 >= 0.0f) {
                     paint12.setAlpha((int) (f8 * 255.0f));
                 } else {
-                    paint12.setAlpha((int) (255.0f - (this.f51628M * 127.0f)));
+                    paint12.setAlpha((int) (255.0f - (this.f53373P * 127.0f)));
                 }
                 float f9 = i13;
                 float f10 = width;
-                i = m16645M;
+                i = m8796M;
                 i2 = i7;
                 canvas.drawRect(f9, i14, f10, 0.0f, paint12);
                 canvas.drawRect(f9, 0.0f, 0.0f, getHeight(), paint12);
@@ -530,32 +530,32 @@ public class CropAreaView extends ViewGroup {
                 canvas.drawRect((i2 + i11) - i, f11, getWidth(), f12, paint12);
                 canvas.drawRect(0.0f, f12, getWidth(), getHeight(), paint12);
             } else {
-                i = m16645M;
+                i = m8796M;
                 i2 = i7;
             }
-            if (!this.f51626K) {
+            if (!this.f53371N) {
                 return;
             }
-            int i15 = m16645M3 - i;
-            int i16 = m16645M3 << 1;
+            int i15 = m8796M3 - i;
+            int i16 = m8796M3 << 1;
             int i17 = i11 - i16;
             int i18 = i12 - i16;
-            int i19 = this.f51669u0;
-            if (i19 == 1 && this.f51644c0 > 0.0f) {
-                i19 = this.f51668t0;
+            int i19 = this.f53416x0;
+            if (i19 == 1 && this.f53392f0 > 0.0f) {
+                i19 = this.f53414w0;
             }
-            float f13 = this.f51629N;
-            float f14 = this.f51644c0 * 26.0f;
+            float f13 = this.f53374Q;
+            float f14 = this.f53392f0 * 26.0f;
             if (f13 >= 0.0f) {
                 paint8.setAlpha((int) (f14 * f13));
-                paint10.setAlpha((int) (this.f51644c0 * 178.0f * this.f51629N));
-                paint9.setAlpha((int) (this.f51629N * 178.0f));
-                paint11.setAlpha((int) (this.f51629N * 255.0f));
+                paint10.setAlpha((int) (this.f53392f0 * 178.0f * this.f53374Q));
+                paint9.setAlpha((int) (this.f53374Q * 178.0f));
+                paint11.setAlpha((int) (this.f53374Q * 255.0f));
             } else {
-                paint8.setAlpha((int) (f14 * this.f51628M));
-                paint10.setAlpha((int) (this.f51644c0 * 178.0f * this.f51628M));
-                paint9.setAlpha((int) (this.f51628M * 178.0f));
-                paint11.setAlpha((int) (this.f51628M * 255.0f));
+                paint8.setAlpha((int) (f14 * this.f53373P));
+                paint10.setAlpha((int) (this.f53392f0 * 178.0f * this.f53373P));
+                paint9.setAlpha((int) (this.f53373P * 178.0f));
+                paint11.setAlpha((int) (this.f53373P * 255.0f));
             }
             float f15 = i2 + i15;
             float f16 = i8 + i15;
@@ -587,10 +587,10 @@ public class CropAreaView extends ViewGroup {
                             i5 = i24;
                             i6 = i25;
                         } else {
-                            int i27 = i2 + m16645M3;
+                            int i27 = i2 + m8796M3;
                             int i28 = i17 / 3;
                             float f19 = (i28 * i23) + ((i28 / 3) * i26) + i27;
-                            int i29 = i8 + m16645M3;
+                            int i29 = i8 + m8796M3;
                             i4 = i26;
                             float f20 = i29;
                             float f21 = i29 + i18;
@@ -628,9 +628,9 @@ public class CropAreaView extends ViewGroup {
                     if (i21 != 3 || i23 <= 0) {
                         paint3 = paint15;
                     } else {
-                        int i31 = i2 + m16645M3;
+                        int i31 = i2 + m8796M3;
                         float f25 = ((i17 / 3) * i23) + i31;
-                        int i32 = i8 + m16645M3;
+                        int i32 = i8 + m8796M3;
                         float f26 = i32;
                         float f27 = i32 + i18;
                         canvas.drawLine(f25, f26, f25, f27, paint2);
@@ -652,21 +652,21 @@ public class CropAreaView extends ViewGroup {
             Paint paint16 = paint11;
             float f31 = i2;
             float f32 = i8;
-            float f33 = i2 + m16645M2;
-            float f34 = i8 + m16645M3;
+            float f33 = i2 + m8796M2;
+            float f34 = i8 + m8796M3;
             canvas.drawRect(f31, f32, f33, f34, paint16);
-            float f35 = i2 + m16645M3;
-            float f36 = i8 + m16645M2;
+            float f35 = i2 + m8796M3;
+            float f36 = i8 + m8796M2;
             canvas.drawRect(f31, f32, f35, f36, paint16);
-            float f37 = i20 - m16645M2;
+            float f37 = i20 - m8796M2;
             float f38 = i20;
             canvas.drawRect(f37, f32, f38, f34, paint16);
-            float f39 = i20 - m16645M3;
+            float f39 = i20 - m8796M3;
             canvas.drawRect(f39, f32, f38, f36, paint16);
-            float f40 = i22 - m16645M3;
+            float f40 = i22 - m8796M3;
             float f41 = i22;
             canvas.drawRect(f31, f40, f33, f41, paint16);
-            float f42 = i22 - m16645M2;
+            float f42 = i22 - m8796M2;
             canvas.drawRect(f31, f42, f35, f41, paint16);
             canvas.drawRect(f37, f40, f38, f41, paint16);
             canvas.drawRect(f39, f42, f38, f41, paint16);
@@ -675,32 +675,32 @@ public class CropAreaView extends ViewGroup {
             boolean z2 = true;
             float f43 = f2 * 2.0f;
             float measuredWidth = getMeasuredWidth() - f43;
-            float measuredHeight = (((getMeasuredHeight() - this.f51623H) - (!z ? AbstractC1097nl.f46111m : 0)) - this.f51624I) - f43;
-            this.f51639a = (int) Math.min(measuredWidth, measuredHeight);
-            Bitmap bitmap = this.f51653h0;
-            if (bitmap == null || bitmap.getWidth() != this.f51639a) {
-                Bitmap bitmap2 = this.f51653h0;
+            float measuredHeight = (((getMeasuredHeight() - this.f53368K) - (!z ? AbstractC0361gm.f23072m : 0)) - this.f53369L) - f43;
+            this.f53381a = (int) Math.min(measuredWidth, measuredHeight);
+            Bitmap bitmap = this.f53398k0;
+            if (bitmap == null || bitmap.getWidth() != this.f53381a) {
+                Bitmap bitmap2 = this.f53398k0;
                 if (bitmap2 != null) {
                     bitmap2.recycle();
-                    this.f51653h0 = null;
+                    this.f53398k0 = null;
                 } else {
                     z2 = false;
                 }
                 try {
-                    int i33 = this.f51639a;
-                    this.f51653h0 = Bitmap.createBitmap(i33, i33, Bitmap.Config.ARGB_8888);
-                    Canvas canvas2 = new Canvas(this.f51653h0);
-                    float f44 = this.f51639a;
+                    int i33 = this.f53381a;
+                    this.f53398k0 = Bitmap.createBitmap(i33, i33, Bitmap.Config.ARGB_8888);
+                    Canvas canvas2 = new Canvas(this.f53398k0);
+                    float f44 = this.f53381a;
                     f = 2.0f;
                     try {
                         canvas2.drawRect(0.0f, 0.0f, f44, f44, paint12);
                         try {
-                            int i34 = this.f51639a;
-                            canvas2.drawCircle(i34 / 2, i34 / 2, i34 / 2, this.f51654i0);
+                            int i34 = this.f53381a;
+                            canvas2.drawCircle(i34 / 2, i34 / 2, i34 / 2, this.f53399l0);
                             canvas2.setBitmap(null);
                             if (!z2) {
-                                this.f51628M = 0.0f;
-                                this.f51630O = SystemClock.elapsedRealtime();
+                                this.f53373P = 0.0f;
+                                this.f53375R = SystemClock.elapsedRealtime();
                             }
                         } catch (Throwable unused) {
                         }
@@ -709,43 +709,43 @@ public class CropAreaView extends ViewGroup {
                     }
                 } catch (Throwable unused3) {
                 }
-                if (this.f51653h0 != null) {
-                    paint7.setAlpha((int) (this.f51628M * 255.0f));
-                    paint12.setAlpha((int) (this.f51628M * 127.0f));
-                    float f45 = this.f51639a;
-                    this.f51641b = gc1.m8884y(measuredWidth, f45, f, f2);
-                    float m8884y = gc1.m8884y(measuredHeight, f45, f, f2) + (z ? 0 : AbstractC1097nl.f46111m);
-                    this.f51643c = m8884y;
-                    float f46 = m8884y + f45;
-                    canvas.drawRect(0.0f, 0.0f, getWidth(), (int) this.f51643c, paint12);
+                if (this.f53398k0 != null) {
+                    paint7.setAlpha((int) (this.f53373P * 255.0f));
+                    paint12.setAlpha((int) (this.f53373P * 127.0f));
+                    float f45 = this.f53381a;
+                    this.f53383b = tc1.m27715x(measuredWidth, f45, f, f2);
+                    float m27715x = tc1.m27715x(measuredHeight, f45, f, f2) + (z ? 0 : AbstractC0361gm.f23072m);
+                    this.f53385c = m27715x;
+                    float f46 = m27715x + f45;
+                    canvas.drawRect(0.0f, 0.0f, getWidth(), (int) this.f53385c, paint12);
                     float f47 = (int) f46;
-                    canvas.drawRect(0.0f, (int) this.f51643c, (int) this.f51641b, f47, paint12);
-                    canvas.drawRect((int) (r1 + f45), (int) this.f51643c, getWidth(), f47, paint12);
+                    canvas.drawRect(0.0f, (int) this.f53385c, (int) this.f53383b, f47, paint12);
+                    canvas.drawRect((int) (r1 + f45), (int) this.f53385c, getWidth(), f47, paint12);
                     canvas.drawRect(0.0f, f47, getWidth(), getHeight(), paint12);
-                    canvas.drawBitmap(this.f51653h0, (int) this.f51641b, (int) this.f51643c, paint7);
-                    if (getMeasuredHeight() > getMeasuredWidth() && this.f51656k0 != null) {
+                    canvas.drawBitmap(this.f53398k0, (int) this.f53383b, (int) this.f53385c, paint7);
+                    if (getMeasuredHeight() > getMeasuredWidth() && this.f53402n0 != null) {
                         canvas.save();
-                        canvas.translate(getMeasuredWidth() / f, f46 + AbstractC1097nl.m16645M(16.0f));
-                        this.f51656k0.draw(canvas);
+                        canvas.translate(getMeasuredWidth() / f, f46 + AbstractC0361gm.m8796M(16.0f));
+                        this.f53402n0.draw(canvas);
                         canvas.restore();
                     }
                 }
             }
             f = 2.0f;
-            if (this.f51653h0 != null) {
+            if (this.f53398k0 != null) {
             }
         }
-        if (this.f51628M < 1.0f) {
+        if (this.f53373P < 1.0f) {
             long elapsedRealtime = SystemClock.elapsedRealtime();
-            long j = elapsedRealtime - this.f51630O;
+            long j = elapsedRealtime - this.f53375R;
             if (j > 17) {
                 j = 17;
             }
-            this.f51630O = elapsedRealtime;
-            float f48 = (j / 180.0f) + this.f51628M;
-            this.f51628M = f48;
+            this.f53375R = elapsedRealtime;
+            float f48 = (j / 180.0f) + this.f53373P;
+            this.f53373P = f48;
             if (f48 > 1.0f) {
-                this.f51628M = 1.0f;
+                this.f53373P = 1.0f;
             }
             invalidate();
         }
@@ -753,7 +753,7 @@ public class CropAreaView extends ViewGroup {
 
     @Override // android.view.ViewGroup
     public final boolean onInterceptTouchEvent(MotionEvent motionEvent) {
-        if (this.f51650f0) {
+        if (this.f53396i0) {
             return false;
         }
         return super.onInterceptTouchEvent(motionEvent);
@@ -762,52 +762,52 @@ public class CropAreaView extends ViewGroup {
     @Override // android.view.View
     public final void onMeasure(int i, int i2) {
         super.onMeasure(i, i2);
-        m19142i();
+        m20106i();
     }
 
     @Override // android.view.View
     public final boolean onTouchEvent(MotionEvent motionEvent) {
-        float f = this.f51638W;
-        RectF rectF = this.f51620E;
+        float f = this.f53386c0;
+        RectF rectF = this.f53365H;
         int x = (int) (motionEvent.getX() - ((ViewGroup) getParent()).getX());
         int y = (int) (motionEvent.getY() - ((ViewGroup) getParent()).getY());
-        float f2 = !this.f51642b0 ? AbstractC1097nl.f46111m : 0;
+        float f2 = !this.f53390e0 ? AbstractC0361gm.f23072m : 0;
         int actionMasked = motionEvent.getActionMasked();
         if (actionMasked != 0) {
             if (actionMasked == 1 || actionMasked == 3) {
-                this.f51650f0 = false;
-                m19141h(false);
-                if (this.f51667s0 != 1) {
-                    this.f51667s0 = 1;
-                    zy2 zy2Var = this.f51648e0;
-                    if (zy2Var != null) {
-                        uz2 uz2Var = (uz2) zy2Var;
-                        CropAreaView cropAreaView = uz2Var.f74763a;
-                        cropAreaView.m19140g(1, true);
-                        uz2Var.m27201c(cropAreaView.getTargetRectToFill());
+                this.f53396i0 = false;
+                m20105h(false);
+                if (this.f53412v0 != 1) {
+                    this.f53412v0 = 1;
+                    xy2 xy2Var = this.f53395h0;
+                    if (xy2Var != null) {
+                        sz2 sz2Var = (sz2) xy2Var;
+                        CropAreaView cropAreaView = sz2Var.f70757a;
+                        cropAreaView.m20104g(1, true);
+                        sz2Var.m27384c(cropAreaView.getTargetRectToFill());
                     }
                 }
                 return false;
             }
-            if (actionMasked == 2 && this.f51667s0 != 1) {
-                rectF.set(this.f51672y);
-                float f3 = x - this.f51621F;
-                float f4 = y - this.f51622G;
-                this.f51621F = x;
-                this.f51622G = y;
+            if (actionMasked == 2 && this.f53412v0 != 1) {
+                rectF.set(this.f53417y);
+                float f3 = x - this.f53366I;
+                float f4 = y - this.f53367J;
+                this.f53366I = x;
+                this.f53367J = y;
                 boolean z = Math.abs(f3) > Math.abs(f4);
-                switch (bi8.m2810F(this.f51667s0)) {
+                switch (tj8.m27883F(this.f53412v0)) {
                     case 1:
                         rectF.left += f3;
                         rectF.top += f4;
-                        if (this.f51671x > 0.0f) {
+                        if (this.f53415x > 0.0f) {
                             float width = rectF.width();
                             float height = rectF.height();
-                            float f5 = this.f51671x;
+                            float f5 = this.f53415x;
                             if (z) {
-                                m19135c(rectF, f5);
+                                m20099c(rectF, f5);
                             } else {
-                                m19134b(rectF, f5);
+                                m20098b(rectF, f5);
                             }
                             rectF.left -= rectF.width() - width;
                             rectF.top -= rectF.width() - height;
@@ -817,13 +817,13 @@ public class CropAreaView extends ViewGroup {
                     case 2:
                         rectF.right += f3;
                         rectF.top += f4;
-                        if (this.f51671x > 0.0f) {
+                        if (this.f53415x > 0.0f) {
                             float height2 = rectF.height();
-                            float f6 = this.f51671x;
+                            float f6 = this.f53415x;
                             if (z) {
-                                m19135c(rectF, f6);
+                                m20099c(rectF, f6);
                             } else {
-                                m19134b(rectF, f6);
+                                m20098b(rectF, f6);
                             }
                             rectF.top -= rectF.width() - height2;
                             break;
@@ -832,13 +832,13 @@ public class CropAreaView extends ViewGroup {
                     case 3:
                         rectF.left += f3;
                         rectF.bottom += f4;
-                        if (this.f51671x > 0.0f) {
+                        if (this.f53415x > 0.0f) {
                             float width2 = rectF.width();
-                            float f7 = this.f51671x;
+                            float f7 = this.f53415x;
                             if (z) {
-                                m19135c(rectF, f7);
+                                m20099c(rectF, f7);
                             } else {
-                                m19134b(rectF, f7);
+                                m20098b(rectF, f7);
                             }
                             rectF.left -= rectF.width() - width2;
                             break;
@@ -847,165 +847,165 @@ public class CropAreaView extends ViewGroup {
                     case 4:
                         rectF.right += f3;
                         rectF.bottom += f4;
-                        float f8 = this.f51671x;
+                        float f8 = this.f53415x;
                         if (f8 > 0.0f) {
                             if (!z) {
-                                m19134b(rectF, f8);
+                                m20098b(rectF, f8);
                                 break;
                             } else {
-                                m19135c(rectF, f8);
+                                m20099c(rectF, f8);
                                 break;
                             }
                         }
                         break;
                     case 5:
                         rectF.top += f4;
-                        float f9 = this.f51671x;
+                        float f9 = this.f53415x;
                         if (f9 > 0.0f) {
-                            m19134b(rectF, f9);
+                            m20098b(rectF, f9);
                             break;
                         }
                         break;
                     case 6:
                         rectF.left += f3;
-                        float f10 = this.f51671x;
+                        float f10 = this.f53415x;
                         if (f10 > 0.0f) {
-                            m19135c(rectF, f10);
+                            m20099c(rectF, f10);
                             break;
                         }
                         break;
                     case 7:
                         rectF.bottom += f4;
-                        float f11 = this.f51671x;
+                        float f11 = this.f53415x;
                         if (f11 > 0.0f) {
-                            m19134b(rectF, f11);
+                            m20098b(rectF, f11);
                             break;
                         }
                         break;
                     case 8:
                         rectF.right += f3;
-                        float f12 = this.f51671x;
+                        float f12 = this.f53415x;
                         if (f12 > 0.0f) {
-                            m19135c(rectF, f12);
+                            m20099c(rectF, f12);
                             break;
                         }
                         break;
                 }
                 if (rectF.left < f) {
-                    float f13 = this.f51671x;
+                    float f13 = this.f53415x;
                     if (f13 > 0.0f) {
-                        rectF.bottom = gc1.m8884y(rectF.right, f, f13, rectF.top);
+                        rectF.bottom = tc1.m27715x(rectF.right, f, f13, rectF.top);
                     }
                     rectF.left = f;
                 } else if (rectF.right > getWidth() - f) {
                     rectF.right = getWidth() - f;
-                    if (this.f51671x > 0.0f) {
-                        rectF.bottom = (rectF.width() / this.f51671x) + rectF.top;
+                    if (this.f53415x > 0.0f) {
+                        rectF.bottom = (rectF.width() / this.f53415x) + rectF.top;
                     }
                 }
-                float f14 = f2 + this.f51624I + f;
-                float f15 = this.f51623H + f;
+                float f14 = f2 + this.f53369L + f;
+                float f15 = this.f53368K + f;
                 if (rectF.top < f14) {
-                    float f16 = this.f51671x;
+                    float f16 = this.f53415x;
                     if (f16 > 0.0f) {
-                        rectF.right = xf4.m30595z(rectF.bottom, f14, f16, rectF.left);
+                        rectF.right = hb4.m10316A(rectF.bottom, f14, f16, rectF.left);
                     }
                     rectF.top = f14;
                 } else if (rectF.bottom > getHeight() - f15) {
                     rectF.bottom = getHeight() - f15;
-                    if (this.f51671x > 0.0f) {
-                        rectF.right = (rectF.height() * this.f51671x) + rectF.left;
+                    if (this.f53415x > 0.0f) {
+                        rectF.right = (rectF.height() * this.f53415x) + rectF.left;
                     }
                 }
                 float width3 = rectF.width();
-                float f17 = this.f51640a0;
+                float f17 = this.f53388d0;
                 if (width3 < f17) {
                     rectF.right = rectF.left + f17;
                 }
                 float height3 = rectF.height();
-                float f18 = this.f51640a0;
+                float f18 = this.f53388d0;
                 if (height3 < f18) {
                     rectF.bottom = rectF.top + f18;
                 }
-                float f19 = this.f51671x;
+                float f19 = this.f53415x;
                 if (f19 > 0.0f) {
                     if (f19 < 1.0f) {
                         float width4 = rectF.width();
-                        float f20 = this.f51640a0;
+                        float f20 = this.f53388d0;
                         if (width4 <= f20) {
                             rectF.right = rectF.left + f20;
-                            rectF.bottom = (rectF.width() / this.f51671x) + rectF.top;
+                            rectF.bottom = (rectF.width() / this.f53415x) + rectF.top;
                         }
                     } else {
                         float height4 = rectF.height();
-                        float f21 = this.f51640a0;
+                        float f21 = this.f53388d0;
                         if (height4 <= f21) {
                             rectF.bottom = rectF.top + f21;
-                            rectF.right = (rectF.height() * this.f51671x) + rectF.left;
+                            rectF.right = (rectF.height() * this.f53415x) + rectF.left;
                         }
                     }
                 }
                 setActualRect(rectF);
-                zy2 zy2Var2 = this.f51648e0;
-                if (zy2Var2 != null) {
-                    uz2 uz2Var2 = (uz2) zy2Var2;
-                    CropAreaView cropAreaView2 = uz2Var2.f74763a;
-                    cropAreaView2.m19140g(3, false);
-                    RectF rectF2 = uz2Var2.f74768f;
+                xy2 xy2Var2 = this.f53395h0;
+                if (xy2Var2 != null) {
+                    sz2 sz2Var2 = (sz2) xy2Var2;
+                    CropAreaView cropAreaView2 = sz2Var2.f70757a;
+                    cropAreaView2.m20104g(3, false);
+                    RectF rectF2 = sz2Var2.f70762f;
                     float centerX = rectF2.centerX() - cropAreaView2.getCropCenterX();
                     float centerY = rectF2.centerY() - cropAreaView2.getCropCenterY();
-                    sz2 sz2Var = uz2Var2.f74759M;
-                    if (sz2Var != null) {
-                        sz2Var.m25323g(centerX, centerY);
+                    qz2 qz2Var = sz2Var2.f70753P;
+                    if (qz2Var != null) {
+                        qz2Var.m25180g(centerX, centerY);
                     }
-                    uz2Var2.m27212r(false);
-                    rectF2.set(cropAreaView2.f51672y);
-                    uz2Var2.m27202d(true, false, false, false);
+                    sz2Var2.m27395r(false);
+                    rectF2.set(cropAreaView2.f53417y);
+                    sz2Var2.m27385d(true, false, false, false);
                     return true;
                 }
             }
             return false;
         }
-        if (!this.f51651g0) {
-            this.f51667s0 = 1;
+        if (!this.f53397j0) {
+            this.f53412v0 = 1;
             return false;
         }
         float f22 = x;
         float f23 = y;
-        if (this.f51645d.contains(f22, f23)) {
-            this.f51667s0 = 2;
-        } else if (this.f51647e.contains(f22, f23)) {
-            this.f51667s0 = 3;
-        } else if (this.f51649f.contains(f22, f23)) {
-            this.f51667s0 = 4;
-        } else if (this.f51652h.contains(f22, f23)) {
-            this.f51667s0 = 5;
-        } else if (this.f51664r.contains(f22, f23)) {
-            this.f51667s0 = 7;
-        } else if (this.f51659n.contains(f22, f23)) {
-            this.f51667s0 = 6;
-        } else if (this.f51670w.contains(f22, f23)) {
-            this.f51667s0 = 9;
+        if (this.f53387d.contains(f22, f23)) {
+            this.f53412v0 = 2;
+        } else if (this.f53389e.contains(f22, f23)) {
+            this.f53412v0 = 3;
+        } else if (this.f53391f.contains(f22, f23)) {
+            this.f53412v0 = 4;
+        } else if (this.f53394h.contains(f22, f23)) {
+            this.f53412v0 = 5;
+        } else if (this.f53406r.contains(f22, f23)) {
+            this.f53412v0 = 7;
+        } else if (this.f53401n.contains(f22, f23)) {
+            this.f53412v0 = 6;
+        } else if (this.f53413w.contains(f22, f23)) {
+            this.f53412v0 = 9;
         } else {
-            if (!this.f51666s.contains(f22, f23)) {
-                this.f51667s0 = 1;
+            if (!this.f53408s.contains(f22, f23)) {
+                this.f53412v0 = 1;
                 return false;
             }
-            this.f51667s0 = 8;
+            this.f53412v0 = 8;
         }
-        this.f51621F = x;
-        this.f51622G = y;
-        m19140g(3, false);
-        this.f51650f0 = true;
-        m19141h(true);
-        zy2 zy2Var3 = this.f51648e0;
-        if (zy2Var3 != null) {
-            uz2 uz2Var3 = (uz2) zy2Var3;
-            uz2Var3.f74763a.m19137d(uz2Var3.f74768f);
-            uz2Var3.f74770n = 0.0f;
-            tz2 tz2Var = uz2Var3.f74760N;
-            if (tz2Var != null) {
-                tz2Var.mo1107N(false);
+        this.f53366I = x;
+        this.f53367J = y;
+        m20104g(3, false);
+        this.f53396i0 = true;
+        m20105h(true);
+        xy2 xy2Var3 = this.f53395h0;
+        if (xy2Var3 != null) {
+            sz2 sz2Var3 = (sz2) xy2Var3;
+            sz2Var3.f70757a.m20101d(sz2Var3.f70762f);
+            sz2Var3.f70764n = 0.0f;
+            rz2 rz2Var = sz2Var3.f70754Q;
+            if (rz2Var != null) {
+                rz2Var.mo1644C0(false);
                 return true;
             }
         }
@@ -1013,57 +1013,57 @@ public class CropAreaView extends ViewGroup {
     }
 
     public void setActualRect(float f) {
-        m19136a(this.f51672y, f);
-        m19143j();
+        m20100a(this.f53417y, f);
+        m20107j();
         invalidate();
     }
 
     public void setBottomPadding(float f) {
-        this.f51623H = f;
+        this.f53368K = f;
     }
 
     public void setDimAlpha(float f) {
-        this.f51627L = f;
+        this.f53372O = f;
     }
 
     public void setDimVisibility(boolean z) {
-        this.f51625J = z;
+        this.f53370M = z;
     }
 
     public void setFrameAlpha(float f) {
-        this.f51629N = f;
+        this.f53374Q = f;
     }
 
     public void setFreeform(boolean z) {
-        this.f51651g0 = z;
+        this.f53397j0 = z;
     }
 
     public void setIsVideo(boolean z) {
-        this.f51640a0 = AbstractC1097nl.m16645M(z ? 64.0f : 32.0f);
+        this.f53388d0 = AbstractC0361gm.m8796M(z ? 64.0f : 32.0f);
     }
 
-    public void setListener(zy2 zy2Var) {
-        this.f51648e0 = zy2Var;
+    public void setListener(xy2 xy2Var) {
+        this.f53395h0 = xy2Var;
     }
 
     public void setLockedAspectRatio(float f) {
-        this.f51671x = f;
+        this.f53415x = f;
     }
 
     public void setSubtitle(String str) {
-        this.f51655j0 = str;
+        this.f53400m0 = str;
         if (getMeasuredWidth() > 0) {
-            m19142i();
+            m20106i();
         }
     }
 
     public void setTopPadding(float f) {
-        this.f51624I = f;
+        this.f53369L = f;
     }
 
     public void setActualRect(RectF rectF) {
-        this.f51672y.set(rectF);
-        m19143j();
+        this.f53417y.set(rectF);
+        m20107j();
         invalidate();
     }
 

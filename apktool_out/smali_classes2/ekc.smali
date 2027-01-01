@@ -1,102 +1,140 @@
 .class public final Lekc;
-.super Landroid/animation/AnimatorListenerAdapter;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lrhc;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Lg92;
+.field public call:Lysb;
 
-.field public final synthetic b:Lxz6;
+.field public participants:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Lupb;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-.field public final synthetic c:Lfkc;
-
-
-# direct methods
-.method public constructor <init>(Lfkc;Lg92;Lxz6;)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Lekc;->c:Lfkc;
-
-    .line 2
-    .line 3
-    iput-object p2, p0, Lekc;->a:Lg92;
-
-    .line 4
-    .line 5
-    iput-object p3, p0, Lekc;->b:Lxz6;
-
-    .line 6
-    .line 7
-    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
-
-    .line 8
-    .line 9
-    .line 10
-    return-void
-.end method
+.field public version:I
 
 
 # virtual methods
-.method public final onAnimationEnd(Landroid/animation/Animator;)V
-    .locals 2
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    iget-object p1, p0, Lekc;->a:Lg92;
+    const-string p0, "updateGroupCallParticipants"
 
     .line 2
     .line 3
-    const/4 v0, 0x0
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 2
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 2
+    .line 3
     .line 4
-    invoke-virtual {p1, v0}, Lg92;->setEnterTransitionInProgress(Z)V
+    move-result v0
+
+    .line 5
+    invoke-static {p1, v0, p2}, Lysb;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lysb;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    iput-object v0, p0, Lekc;->call:Lysb;
+
+    .line 10
+    .line 11
+    new-instance v0, Ln3c;
+
+    .line 12
+    .line 13
+    const/16 v1, 0xd
+
+    .line 14
+    .line 15
+    invoke-direct {v0, v1}, Ln3c;-><init>(B)V
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object v0
+
+    .line 22
+    iput-object v0, p0, Lekc;->participants:Ljava/util/ArrayList;
+
+    .line 23
+    .line 24
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 25
+    .line 26
+    .line 27
+    move-result p1
+
+    .line 28
+    iput p1, p0, Lekc;->version:I
+
+    .line 29
+    .line 30
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
+
+    .line 1
+    const v0, -0xd1424b2
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
     .line 5
     .line 6
     .line 7
-    iget-object p1, p0, Lekc;->b:Lxz6;
+    iget-object v0, p0, Lekc;->call:Lysb;
 
     .line 8
     .line 9
-    iget-object v1, p1, Lxz6;->a:Ljava/util/ArrayList;
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
 
     .line 10
     .line 11
-    iget-object p0, p0, Lekc;->c:Lfkc;
-
     .line 12
-    .line 13
-    invoke-virtual {v1, p0}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
+    iget-object v0, p0, Lekc;->participants:Ljava/util/ArrayList;
 
+    .line 13
     .line 14
+    invoke-static {p1, v0}, Lorg/telegram/tgnet/Vector;->serialize(Lorg/telegram/tgnet/OutputSerializedData;Ljava/util/ArrayList;)V
+
     .line 15
     .line 16
-    invoke-virtual {p1}, Lxz6;->a()V
-
     .line 17
+    iget p0, p0, Lekc;->version:I
+
     .line 18
     .line 19
-    iget-object p1, p1, Lxz6;->c:Landroid/view/ViewGroup;
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
     .line 20
     .line 21
-    invoke-virtual {p1}, Landroid/view/View;->invalidate()V
-
     .line 22
-    .line 23
-    .line 24
-    iget-object p0, p0, Lfkc;->g:Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;
-
-    .line 25
-    .line 26
-    if-eqz p0, :cond_0
-
-    .line 27
-    .line 28
-    iput-boolean v0, p0, Lorg/telegram/ui/Components/ChatActivityEnterView$RecordCircle;->O:Z
-
-    .line 29
-    .line 30
-    :cond_0
     return-void
 .end method

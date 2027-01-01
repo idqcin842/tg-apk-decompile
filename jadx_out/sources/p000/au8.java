@@ -1,28 +1,23 @@
 package p000;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class au8 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class au8 implements InterfaceC1090ne {
 
     /* renamed from: a */
-    public static final au8 f3512a;
+    public final /* synthetic */ eu8 f3264a;
 
     /* renamed from: b */
-    public static final /* synthetic */ au8[] f3513b;
+    public final /* synthetic */ String f3265b;
 
-    static {
-        au8 au8Var = new au8("DEFAULT", 0);
-        f3512a = au8Var;
-        f3513b = new au8[]{au8Var, new au8("SIGNED", 1), new au8("FIXED", 2)};
+    public /* synthetic */ au8(eu8 eu8Var, String str) {
+        this.f3264a = eu8Var;
+        this.f3265b = str;
     }
 
-    public static au8 valueOf(String str) {
-        return (au8) Enum.valueOf(au8.class, str);
-    }
-
-    public static au8[] values() {
-        return (au8[]) f3513b.clone();
+    @Override // p000.InterfaceC1090ne
+    /* renamed from: u */
+    public final void mo188u(DialogC1643ve dialogC1643ve, int i) {
+        this.f3264a.m6487u0(this.f3265b);
     }
 }

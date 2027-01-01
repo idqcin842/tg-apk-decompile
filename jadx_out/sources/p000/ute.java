@@ -1,35 +1,24 @@
 package p000;
 
-import android.content.SharedPreferences;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class ute {
-
-    /* renamed from: a */
-    public static SharedPreferences f74277a;
-
-    /* renamed from: a */
-    public static void m27039a(int i) {
-        SharedPreferences sharedPreferences = f74277a;
-        if (sharedPreferences != null) {
-            SharedPreferences.Editor edit = sharedPreferences.edit();
-            for (String str : f74277a.getAll().keySet()) {
-                if (str.startsWith("confirm_shown_" + i + "_")) {
-                    edit.remove(str);
-                }
-            }
-            edit.apply();
-        }
-    }
-
-    /* renamed from: b */
-    public static boolean m27040b(int i, long j) {
-        return f74277a.getBoolean(String.format("confirm_shown_%d_%d", Integer.valueOf(i), Long.valueOf(j)), false);
-    }
+public final class ute extends dy7 {
 
     /* renamed from: c */
-    public static void m27041c(int i, long j) {
-        f74277a.edit().putBoolean(String.format("confirm_shown_%d_%d", Integer.valueOf(i), Long.valueOf(j)), true).apply();
+    public final kn5 f76536c;
+
+    public ute(String str, s79 s79Var) {
+        super(str, null, false, 1);
+        this.f76536c = kn5.m14649q(s79Var);
+    }
+
+    @Override // p000.dy7, java.lang.Throwable
+    public final String getMessage() {
+        String message = super.getMessage();
+        kn5 kn5Var = this.f76536c;
+        if (kn5Var.isEmpty()) {
+            return message;
+        }
+        return message + "\nsniff failures: " + kn5Var;
     }
 }

@@ -1,65 +1,65 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class g59 {
+import android.view.View;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class g59 implements Runnable {
 
     /* renamed from: a */
-    public int f20547a;
+    public final /* synthetic */ View f20368a;
 
     /* renamed from: b */
-    public int f20548b;
+    public final /* synthetic */ int f20369b;
 
     /* renamed from: c */
-    public int f20549c;
+    public final /* synthetic */ float f20370c;
 
     /* renamed from: d */
-    public byte f20550d;
+    public final /* synthetic */ float f20371d;
 
     /* renamed from: e */
-    public int f20551e;
+    public final /* synthetic */ h59 f20372e;
 
-    /* renamed from: f */
-    public boolean f20552f;
+    public g59(h59 h59Var, View view, int i, float f, float f2) {
+        this.f20372e = h59Var;
+        this.f20368a = view;
+        this.f20369b = i;
+        this.f20370c = f;
+        this.f20371d = f2;
+    }
 
-    /* renamed from: g */
-    public boolean f20553g;
-
-    /* renamed from: h */
-    public boolean f20554h;
-
-    /* renamed from: i */
-    public boolean f20555i;
-
-    /* renamed from: j */
-    public boolean f20556j;
-
-    /* renamed from: k */
-    public boolean f20557k;
-
-    /* renamed from: l */
-    public int f20558l;
-
-    /* renamed from: m */
-    public long f20559m;
-
-    /* renamed from: n */
-    public int f20560n;
-
-    /* renamed from: a */
-    public final void m8362a(int i) {
-        if ((this.f20550d & i) != 0) {
-            return;
+    @Override // java.lang.Runnable
+    public final void run() {
+        it5 it5Var = this.f20372e.f25880b;
+        o59 o59Var = (o59) it5Var.f31214b;
+        if (this == o59Var.f49430U1) {
+            o59Var.f49430U1 = null;
         }
-        throw new IllegalStateException("Layout state should be one of " + Integer.toBinaryString(i) + " but it is " + Integer.toBinaryString(this.f20550d));
-    }
-
-    /* renamed from: b */
-    public final int m8363b() {
-        return this.f20553g ? this.f20548b - this.f20549c : this.f20551e;
-    }
-
-    public final String toString() {
-        return "State{mTargetPosition=" + this.f20547a + ", mData=null, mItemCount=" + this.f20551e + ", mIsMeasuring=" + this.f20555i + ", mPreviousLayoutItemCount=" + this.f20548b + ", mDeletedInvisibleItemCountSincePreviousLayout=" + this.f20549c + ", mStructureChanged=" + this.f20552f + ", mInPreLayout=" + this.f20553g + ", mRunSimpleAnimations=" + this.f20556j + ", mRunPredictiveAnimations=" + this.f20557k + '}';
+        View view = this.f20368a;
+        if (view != null) {
+            o59Var.mo18295s1(view, 0.0f, 0.0f, false);
+            if (((o59) it5Var.f31214b).f49428T1) {
+                return;
+            }
+            try {
+                view.playSoundEffect(0);
+            } catch (Exception unused) {
+            }
+            view.sendAccessibilityEvent(1);
+            int i = this.f20369b;
+            if (i != -1) {
+                o59 o59Var2 = (o59) it5Var.f31214b;
+                c59 c59Var = o59Var2.f49437X0;
+                if (c59Var != null) {
+                    c59Var.mo461f(i, view);
+                    return;
+                }
+                d59 d59Var = o59Var2.f49440Y0;
+                if (d59Var != null) {
+                    d59Var.mo196c(this.f20370c - view.getX(), this.f20371d - view.getY(), i, view);
+                }
+            }
+        }
     }
 }

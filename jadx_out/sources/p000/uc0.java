@@ -1,221 +1,215 @@
 package p000;
 
-import android.content.Context;
 import android.graphics.Canvas;
 import android.graphics.Paint;
-import android.graphics.drawable.Drawable;
-import android.text.SpannableString;
-import android.text.SpannableStringBuilder;
-import android.text.TextUtils;
-import android.view.View;
-import android.widget.FrameLayout;
-import org.telegram.messenger.web.R;
-import org.telegram.p006ui.Components.RadioButton;
-import org.telegram.tgnet.TLObject;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public abstract class uc0 extends FrameLayout {
-
-    /* renamed from: a */
-    public final ckb f72685a;
-
-    /* renamed from: b */
-    public final e90 f72686b;
-
-    /* renamed from: c */
-    public final qb0 f72687c;
-
-    /* renamed from: d */
-    public final rc0 f72688d;
-
-    /* renamed from: e */
-    public final oia f72689e;
-
-    /* renamed from: f */
-    public final RadioButton f72690f;
-
-    /* renamed from: h */
-    public final Paint f72691h;
-
-    /* renamed from: n */
-    public boolean f72692n;
-
-    /* renamed from: r */
-    public final View f72693r;
-
-    public uc0(Context context, ckb ckbVar) {
-        super(context);
-        e90 e90Var = new e90((ckb) null);
-        this.f72686b = e90Var;
-        this.f72691h = new Paint(1);
-        this.f72685a = ckbVar;
-        View view = new View(context);
-        this.f72693r = view;
-        addView(view, ame.m1248o(-1, -1));
-        elb.m6707h(gkb.f23836h5, ckbVar, view);
-        e90Var.f14867r = AbstractC1097nl.m16645M(40.0f);
-        qb0 qb0Var = new qb0(context);
-        this.f72687c = qb0Var;
-        qb0Var.setRoundRadius(AbstractC1097nl.m16645M(20.0f));
-        addView(qb0Var);
-        rc0 rc0Var = new rc0(context, (byte) 0);
-        this.f72688d = rc0Var;
-        zk7.m32465i(rc0Var);
-        zk7.m32465i(qb0Var);
-        rc0Var.setTextSize(16);
-        int i = gkb.f23883j5;
-        elb.m6693V(rc0Var, i, ckbVar);
-        rc0Var.setGravity(s76.f65639a0 ? 5 : 3);
-        addView(rc0Var);
-        oia oiaVar = new oia(context);
-        this.f72689e = oiaVar;
-        oiaVar.setTextSize(14);
-        elb.m6693V(oiaVar, i, ckbVar);
-        oiaVar.setGravity(s76.f65639a0 ? 5 : 3);
-        addView(oiaVar);
-        RadioButton radioButton = new RadioButton(context);
-        this.f72690f = radioButton;
-        radioButton.setSize(AbstractC1097nl.m16645M(20.0f));
-        elb.m6685N(radioButton, gkb.f23885j7, gkb.f23158E5, ckbVar);
-        addView(radioButton);
-        mo13679d();
-        if (mo13677b()) {
-            return;
-        }
-        radioButton.setVisibility(8);
+public final class uc0 extends wd0 {
+    @Override // p000.wd0
+    public float getMinDistance() {
+        return 0.1f;
     }
 
-    /* renamed from: a */
-    public int mo13676a() {
-        return 0;
-    }
-
-    /* renamed from: b */
-    public boolean mo13677b() {
-        return false;
-    }
-
-    /* renamed from: c */
-    public void mo13678c(boolean z, boolean z2) {
-        RadioButton radioButton = this.f72690f;
-        if (radioButton.getVisibility() == 0) {
-            radioButton.m19211a(z, true);
-        }
-    }
-
-    /* renamed from: d */
-    public void mo13679d() {
+    /* JADX WARN: Removed duplicated region for block: B:16:0x0091  */
+    /* JADX WARN: Removed duplicated region for block: B:57:0x01ae A[SYNTHETIC] */
+    @Override // p000.wd0
+    /* renamed from: k */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final void mo4387k(Canvas canvas) {
         float f;
         float f2;
+        int i;
+        ArrayList arrayList;
         float f3;
+        int i2;
         float f4;
-        this.f72687c.setLayoutParams(ame.m1237d(40, 40.0f, (s76.f65639a0 ? 5 : 3) | 16, mo13677b() ? 53.0f : 16.0f, 0.0f, mo13677b() ? 53.0f : 16.0f, 0.0f));
-        boolean z = s76.f65639a0;
-        int i = (z ? 5 : 3) | 16;
-        if (z) {
-            f = 20.0f;
-        } else {
-            f = mo13677b() ? 105 : 70;
+        float f5;
+        float f6;
+        int i3;
+        Canvas canvas2 = canvas;
+        wh1 wh1Var = this.f82608l0;
+        if (wh1Var == null) {
+            return;
         }
-        if (s76.f65639a0) {
-            f2 = mo13677b() ? 105 : 70;
-        } else {
-            f2 = 20.0f;
+        float f7 = this.f82549J0;
+        ci1 ci1Var = this.f82606k0;
+        float f8 = ci1Var.f8539l;
+        float f9 = ci1Var.f8538k;
+        float f10 = f7 / (f8 - f9);
+        float f11 = (f9 * f10) - wd0.f82525o1;
+        int i4 = 1;
+        int i5 = this.f82548J - 1;
+        int i6 = 0;
+        int i7 = i5 < 0 ? 0 : i5;
+        int i8 = this.f82550K + 1;
+        if (i8 > ((vh1) wh1Var.f82877d.get(0)).f78979a.length - 1) {
+            i8 = ((vh1) this.f82608l0.f82877d.get(0)).f78979a.length - 1;
         }
-        this.f72688d.setLayoutParams(ame.m1237d(-1, -2.0f, i, f, 0.0f, f2, 0.0f));
-        boolean z2 = s76.f65639a0;
-        int i2 = (z2 ? 5 : 3) | 16;
-        if (z2) {
-            f3 = 20.0f;
+        int i9 = i8;
+        canvas2.save();
+        float f12 = 0.0f;
+        canvas2.clipRect(this.f82545H0, 0.0f, this.f82547I0, getMeasuredHeight() - this.f82620s);
+        canvas2.save();
+        byte b = this.f82539C0;
+        float f13 = 2.0f;
+        int i10 = 2;
+        float f14 = 1.0f;
+        if (b == 2) {
+            this.f82604j0 = true;
+            this.f82631z0 = 0.0f;
+            bne bneVar = this.f82540D0;
+            float f15 = bneVar.f5847f;
+            f2 = 1.0f - f15;
+            canvas2.scale((f15 * 2.0f) + 1.0f, 1.0f, bneVar.f5845d, bneVar.f5846e);
+        } else if (b == 1) {
+            bne bneVar2 = this.f82540D0;
+            f2 = bneVar2.f5847f;
+            canvas2.scale(f2, 1.0f, bneVar2.f5845d, bneVar2.f5846e);
         } else {
-            f3 = mo13677b() ? 105 : 70;
+            f = 1.0f;
+            i = 0;
+            while (true) {
+                arrayList = this.f82588d;
+                if (i < arrayList.size()) {
+                    canvas.restore();
+                    canvas.restore();
+                    return;
+                }
+                vc0 vc0Var = (vc0) arrayList.get(i);
+                boolean z = vc0Var.f7405n;
+                float[] fArr = vc0Var.f7402k;
+                float f16 = f14;
+                Paint paint = vc0Var.f78444r;
+                int i11 = i4;
+                Paint paint2 = vc0Var.f7394c;
+                if (z || vc0Var.f7406o != f12) {
+                    float[] fArr2 = this.f82608l0.f82875b;
+                    f3 = f13;
+                    float f17 = fArr2.length < i10 ? f16 : fArr2[i11] * f10;
+                    long[] jArr = vc0Var.f7392a.f78979a;
+                    float f18 = vc0Var.f7406o;
+                    i2 = i;
+                    int i12 = i6;
+                    float f19 = f12;
+                    float f20 = f19;
+                    int i13 = i12;
+                    int i14 = i7;
+                    while (i14 <= i9) {
+                        float f21 = f19;
+                        float f22 = ((this.f82608l0.f82875b[i14] * f10) + (f17 / f3)) - f11;
+                        float f23 = f10;
+                        float f24 = f11;
+                        float measuredHeight = (getMeasuredHeight() - this.f82620s) - (((jArr[i14] / this.f82625w) * f18) * ((getMeasuredHeight() - this.f82620s) - wd0.f82528r1));
+                        if (i14 == this.f82626w0 && this.f82630y0) {
+                            f20 = measuredHeight;
+                            i12 = i11;
+                            f19 = f22;
+                        } else {
+                            fArr[i13] = f22;
+                            fArr[i13 + 1] = measuredHeight;
+                            int i15 = i13 + 3;
+                            fArr[i13 + 2] = f22;
+                            i13 += 4;
+                            fArr[i15] = getMeasuredHeight() - this.f82620s;
+                            f19 = f21;
+                        }
+                        i14++;
+                        f10 = f23;
+                        f11 = f24;
+                    }
+                    float f25 = f19;
+                    f4 = f10;
+                    f5 = f11;
+                    Paint paint3 = (i12 != 0 || this.f82604j0) ? paint : paint2;
+                    paint3.setStrokeWidth(f17);
+                    if (i12 != 0) {
+                        paint.setColor(jk2.m13434f(f16 - this.f82631z0, vc0Var.f7404m, vc0Var.f78445s));
+                    }
+                    if (this.f82604j0) {
+                        f6 = 0.0f;
+                        paint.setColor(jk2.m13434f(0.0f, vc0Var.f7404m, vc0Var.f78445s));
+                    } else {
+                        f6 = 0.0f;
+                    }
+                    int i16 = (int) (255.0f * f);
+                    paint3.setAlpha(i16);
+                    i3 = 0;
+                    canvas2.drawLines(fArr, 0, i13, paint3);
+                    if (i12 != 0) {
+                        paint2.setStrokeWidth(f17);
+                        paint2.setAlpha(i16);
+                        canvas2.drawLine(f25, f20, f25, getMeasuredHeight() - this.f82620s, paint2);
+                        paint2.setAlpha(xm7.f86684d4);
+                    }
+                } else {
+                    i2 = i;
+                    f4 = f10;
+                    f5 = f11;
+                    i3 = i6;
+                    f6 = f12;
+                    f3 = f13;
+                }
+                i = i2 + 1;
+                canvas2 = canvas;
+                i6 = i3;
+                f12 = f6;
+                f14 = f16;
+                i4 = i11;
+                f13 = f3;
+                f10 = f4;
+                f11 = f5;
+                i10 = 2;
+            }
         }
-        if (s76.f65639a0) {
-            f4 = mo13677b() ? 105 : 70;
-        } else {
-            f4 = 20.0f;
+        f = f2;
+        i = 0;
+        while (true) {
+            arrayList = this.f82588d;
+            if (i < arrayList.size()) {
+            }
+            i = i2 + 1;
+            canvas2 = canvas;
+            i6 = i3;
+            f12 = f6;
+            f14 = f16;
+            i4 = i11;
+            f13 = f3;
+            f10 = f4;
+            f11 = f5;
+            i10 = 2;
         }
-        this.f72689e.setLayoutParams(ame.m1237d(-1, -2.0f, i2, f3, 0.0f, f4, 0.0f));
-        boolean z3 = s76.f65639a0;
-        this.f72690f.setLayoutParams(ame.m1237d(22, 22.0f, (z3 ? 5 : 3) | 16, z3 ? 15.0f : 20.0f, 0.0f, z3 ? 20.0f : 15.0f, 0.0f));
     }
 
-    @Override // android.view.ViewGroup, android.view.View
-    public final void dispatchDraw(Canvas canvas) {
-        super.dispatchDraw(canvas);
-        if (this.f72692n) {
-            int m9653w0 = gkb.m9653w0(gkb.f23742d7, this.f72685a);
-            Paint paint = this.f72691h;
-            paint.setColor(m9653w0);
-            int i = mo13677b() ? zk7.f90766o1 : 70;
-            if (this.f72687c.getVisibility() == 8) {
-                i -= 40;
-            }
-            int mo13676a = mo13676a() + i;
-            if (s76.f65639a0) {
-                canvas.drawRect(0.0f, getHeight() - 1, getWidth() - AbstractC1097nl.m16645M(mo13676a), getHeight(), paint);
+    @Override // p000.wd0, android.view.View
+    public final void onDraw(Canvas canvas) {
+        m30981F();
+        mo4387k(canvas);
+        mo6943i(canvas);
+        ArrayList arrayList = this.f82582b;
+        this.f82617q0 = arrayList.size();
+        int i = 0;
+        while (true) {
+            this.f82619r0 = i;
+            int i2 = this.f82619r0;
+            if (i2 >= this.f82617q0) {
+                mo6944j(canvas);
+                m30987m(canvas);
+                super.onDraw(canvas);
+                return;
             } else {
-                canvas.drawRect(AbstractC1097nl.m16645M(mo13676a), getHeight() - 1, getWidth(), getHeight(), paint);
+                mo6945l(canvas, (zh1) arrayList.get(i2));
+                mo6946p(canvas, (zh1) arrayList.get(this.f82619r0));
+                i = this.f82619r0 + 1;
             }
         }
     }
 
-    /* renamed from: e */
-    public final SpannableStringBuilder m26464e(CharSequence charSequence) {
-        SpannableString spannableString = new SpannableString(">");
-        Drawable drawable = getContext().getResources().getDrawable(R.drawable.attach_arrow_right);
-        gk2 gk2Var = new gk2(2, drawable);
-        drawable.setBounds(0, AbstractC1097nl.m16645M(1.0f), AbstractC1097nl.m16645M(11.0f), AbstractC1097nl.m16645M(12.0f));
-        spannableString.setSpan(gk2Var, 0, spannableString.length(), 33);
-        SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder();
-        spannableStringBuilder.append(charSequence).append((CharSequence) " ").append((CharSequence) spannableString);
-        return spannableStringBuilder;
-    }
-
-    public int getFullHeight() {
-        return 56;
-    }
-
-    @Override // android.widget.FrameLayout, android.view.View
-    public void onMeasure(int i, int i2) {
-        super.onMeasure(View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(i), TLObject.FLAG_30), View.MeasureSpec.makeMeasureSpec(AbstractC1097nl.m16645M(getFullHeight()), TLObject.FLAG_30));
-    }
-
-    public void setCellBackgroundVisible(boolean z) {
-        this.f72693r.setVisibility(z ? 0 : 8);
-    }
-
-    public void setDivider(boolean z) {
-        this.f72692n = z;
-        invalidate();
-    }
-
-    public void setSubtitle(CharSequence charSequence) {
-        boolean isEmpty = TextUtils.isEmpty(charSequence);
-        oia oiaVar = this.f72689e;
-        rc0 rc0Var = this.f72688d;
-        if (isEmpty) {
-            rc0Var.setTranslationY(0.0f);
-            oiaVar.setVisibility(8);
-        } else {
-            rc0Var.setTranslationY(AbstractC1097nl.m16645M(-9.0f));
-            oiaVar.setTranslationY(AbstractC1097nl.m16645M(12.0f));
-            oiaVar.mo17750l(charSequence, false);
-            oiaVar.setVisibility(0);
-        }
-        if (this.f72687c.getVisibility() == 8) {
-            if (s76.f65639a0) {
-                rc0Var.setTranslationX(AbstractC1097nl.m16645M(40.0f));
-                oiaVar.setTranslationX(AbstractC1097nl.m16645M(40.0f));
-            } else {
-                rc0Var.setTranslationX(AbstractC1097nl.m16645M(-40.0f));
-                oiaVar.setTranslationX(AbstractC1097nl.m16645M(-40.0f));
-            }
-        }
-    }
-
-    public void setSubtitleColorKey(int i) {
-        elb.m6693V(this.f72689e, i, this.f72685a);
+    @Override // p000.wd0
+    /* renamed from: o */
+    public final void mo5143o(Canvas canvas) {
     }
 }

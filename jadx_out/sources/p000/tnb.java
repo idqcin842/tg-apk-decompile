@@ -1,28 +1,29 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class tnb extends AbstractC0005a4 {
-    public static final Parcelable.Creator<tnb> CREATOR = new fie(23);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class tnb extends rnb {
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "emojiGroupGreeting";
+    }
 
-    /* renamed from: a */
-    public long f70914a;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.title = inputSerializedData.readString(z);
+        this.icon_emoji_id = inputSerializedData.readInt64(z);
+        this.emoticons = Vector.deserializeString(inputSerializedData, z);
+    }
 
-    /* renamed from: b */
-    public long f70915b;
-
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        long j = this.f70914a;
-        wse.m29787q(parcel, 2, 8);
-        parcel.writeLong(j);
-        long j2 = this.f70915b;
-        wse.m29787q(parcel, 3, 8);
-        parcel.writeLong(j2);
-        wse.m29789s(parcel, m29788r);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-2133693241);
+        outputSerializedData.writeString(this.title);
+        outputSerializedData.writeInt64(this.icon_emoji_id);
+        Vector.serializeString(outputSerializedData, this.emoticons);
     }
 }

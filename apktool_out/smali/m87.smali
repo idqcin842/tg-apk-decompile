@@ -1,28 +1,43 @@
-.class public final Lm87;
+.class public final synthetic Lm87;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final a:J
+.field public final synthetic H:Ljava/util/HashMap;
 
-.field public final b:Ljava/util/ArrayList;
+.field public final synthetic a:Lra7;
 
-.field public c:Z
+.field public final synthetic b:Ljava/util/HashMap;
 
-.field public d:Z
+.field public final synthetic c:Lyzc;
 
-.field public e:Z
+.field public final synthetic d:Lyzc;
 
-.field public f:I
+.field public final synthetic e:Ljava/util/ArrayList;
 
-.field public g:I
+.field public final synthetic f:Ljava/util/ArrayList;
 
-.field public final synthetic h:Ld97;
+.field public final synthetic h:Ljava/util/ArrayList;
+
+.field public final synthetic n:Landroid/util/SparseArray;
+
+.field public final synthetic r:Ljava/util/ArrayList;
+
+.field public final synthetic s:Ljava/util/HashMap;
+
+.field public final synthetic w:Ljava/util/HashSet;
+
+.field public final synthetic x:Ljava/lang/Runnable;
+
+.field public final synthetic y:Ljava/util/HashMap;
 
 
 # direct methods
-.method public constructor <init>(Ld97;J)V
+.method public synthetic constructor <init>(Lra7;Ljava/util/HashMap;Lyzc;Lyzc;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Landroid/util/SparseArray;Ljava/util/ArrayList;Ljava/util/HashMap;Ljava/util/HashSet;Ljava/lang/Runnable;Ljava/util/HashMap;Ljava/util/HashMap;)V
     .locals 0
 
     .line 1
@@ -31,1319 +46,1112 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lm87;->h:Ld97;
+    iput-object p1, p0, Lm87;->a:Lra7;
 
     .line 5
     .line 6
-    new-instance p1, Ljava/util/ArrayList;
+    iput-object p2, p0, Lm87;->b:Ljava/util/HashMap;
 
     .line 7
     .line 8
-    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+    iput-object p3, p0, Lm87;->c:Lyzc;
 
     .line 9
     .line 10
+    iput-object p4, p0, Lm87;->d:Lyzc;
+
     .line 11
-    iput-object p1, p0, Lm87;->b:Ljava/util/ArrayList;
-
     .line 12
-    .line 13
-    const/4 p1, 0x1
+    iput-object p5, p0, Lm87;->e:Ljava/util/ArrayList;
 
+    .line 13
     .line 14
-    iput-boolean p1, p0, Lm87;->c:Z
+    iput-object p6, p0, Lm87;->f:Ljava/util/ArrayList;
 
     .line 15
     .line 16
-    const/4 p1, 0x0
+    iput-object p7, p0, Lm87;->h:Ljava/util/ArrayList;
 
     .line 17
-    iput-boolean p1, p0, Lm87;->d:Z
-
     .line 18
-    .line 19
-    const/4 p1, -0x1
+    iput-object p8, p0, Lm87;->n:Landroid/util/SparseArray;
 
+    .line 19
     .line 20
-    iput p1, p0, Lm87;->f:I
+    iput-object p9, p0, Lm87;->r:Ljava/util/ArrayList;
 
     .line 21
     .line 22
-    iput p1, p0, Lm87;->g:I
+    iput-object p10, p0, Lm87;->s:Ljava/util/HashMap;
 
     .line 23
     .line 24
-    iput-wide p2, p0, Lm87;->a:J
+    iput-object p11, p0, Lm87;->w:Ljava/util/HashSet;
 
     .line 25
     .line 26
+    iput-object p12, p0, Lm87;->x:Ljava/lang/Runnable;
+
+    .line 27
+    .line 28
+    iput-object p13, p0, Lm87;->y:Ljava/util/HashMap;
+
+    .line 29
+    .line 30
+    iput-object p14, p0, Lm87;->H:Ljava/util/HashMap;
+
+    .line 31
+    .line 32
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(II)V
-    .locals 8
+.method public final run()V
+    .locals 24
 
     .line 1
-    iget-boolean v0, p0, Lm87;->e:Z
+    move-object/from16 v0, p0
 
     .line 2
     .line 3
-    if-nez v0, :cond_3
+    new-instance v3, Ljava/util/ArrayList;
 
     .line 4
     .line 5
-    if-lez p2, :cond_3
+    invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
 
     .line 6
     .line 7
-    if-ltz p1, :cond_3
-
     .line 8
+    iget-object v1, v0, Lm87;->b:Ljava/util/HashMap;
+
     .line 9
-    iget v0, p0, Lm87;->g:I
-
     .line 10
-    .line 11
-    if-ne p2, v0, :cond_0
-
-    .line 12
-    .line 13
-    iget v0, p0, Lm87;->f:I
-
-    .line 14
-    .line 15
-    if-eq p1, v0, :cond_3
-
-    .line 16
-    .line 17
-    :cond_0
-    const/4 v0, 0x1
-
-    .line 18
-    iput-boolean v0, p0, Lm87;->e:Z
-
-    .line 19
-    .line 20
-    iput p1, p0, Lm87;->f:I
-
-    .line 21
-    .line 22
-    iput p2, p0, Lm87;->g:I
-
-    .line 23
-    .line 24
-    iget-wide v1, p0, Lm87;->a:J
-
-    .line 25
-    .line 26
-    const-wide/16 v3, 0x0
-
-    .line 27
-    .line 28
-    cmp-long v5, v1, v3
-
-    .line 29
-    .line 30
-    const/4 v6, 0x0
-
-    .line 31
-    iget-object v7, p0, Lm87;->h:Ld97;
-
-    .line 32
-    .line 33
-    if-ltz v5, :cond_2
-
-    .line 34
-    .line 35
-    invoke-static {v1, v2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    .line 36
-    .line 37
-    .line 38
-    move-result-object v0
-
-    .line 39
-    invoke-virtual {v7, v0}, Ld97;->X1(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$User;
-
-    .line 40
-    .line 41
-    .line 42
-    move-result-object v0
-
-    .line 43
-    if-nez v0, :cond_1
-
-    .line 44
-    .line 45
-    iput-boolean v6, p0, Lm87;->e:Z
-
-    .line 46
-    .line 47
-    return-void
-
-    .line 48
-    :cond_1
-    new-instance v1, Lorg/telegram/tgnet/TLRPC$TL_photos_getUserPhotos;
-
-    .line 49
-    .line 50
-    invoke-direct {v1}, Lorg/telegram/tgnet/TLRPC$TL_photos_getUserPhotos;-><init>()V
-
-    .line 51
-    .line 52
-    .line 53
-    iput p1, v1, Lorg/telegram/tgnet/TLRPC$TL_photos_getUserPhotos;->offset:I
-
-    .line 54
-    .line 55
-    iput p2, v1, Lorg/telegram/tgnet/TLRPC$TL_photos_getUserPhotos;->limit:I
-
-    .line 56
-    .line 57
-    iput-wide v3, v1, Lorg/telegram/tgnet/TLRPC$TL_photos_getUserPhotos;->max_id:J
-
-    .line 58
-    .line 59
-    invoke-virtual {v7, v0}, Ld97;->q1(Lorg/telegram/tgnet/TLRPC$User;)Lorg/telegram/tgnet/TLRPC$InputUser;
-
-    .line 60
-    .line 61
-    .line 62
-    move-result-object v0
-
-    .line 63
-    iput-object v0, v1, Lorg/telegram/tgnet/TLRPC$TL_photos_getUserPhotos;->user_id:Lorg/telegram/tgnet/TLRPC$InputUser;
-
-    .line 64
-    .line 65
-    invoke-virtual {v7}, Ldd0;->getConnectionsManager()Lorg/telegram/tgnet/ConnectionsManager;
-
-    .line 66
-    .line 67
-    .line 68
-    move-result-object v0
-
-    .line 69
-    new-instance v2, Ll87;
-
-    .line 70
-    .line 71
-    invoke-direct {v2, p0, p1, p2, v6}, Ll87;-><init>(Lm87;IIB)V
-
-    .line 72
-    .line 73
-    .line 74
-    invoke-virtual {v0, v1, v2}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/RequestDelegate;)I
-
-    .line 75
-    .line 76
-    .line 77
-    return-void
-
-    .line 78
-    :cond_2
-    new-instance v3, Lorg/telegram/tgnet/TLRPC$TL_messages_search;
-
-    .line 79
-    .line 80
-    invoke-direct {v3}, Lorg/telegram/tgnet/TLRPC$TL_messages_search;-><init>()V
-
-    .line 81
-    .line 82
-    .line 83
-    new-instance v4, Lorg/telegram/tgnet/TLRPC$TL_inputMessagesFilterChatPhotos;
-
-    .line 84
-    .line 85
-    invoke-direct {v4}, Lorg/telegram/tgnet/TLRPC$TL_inputMessagesFilterChatPhotos;-><init>()V
-
-    .line 86
-    .line 87
-    .line 88
-    iput-object v4, v3, Lorg/telegram/tgnet/TLRPC$TL_messages_search;->filter:Lorg/telegram/tgnet/TLRPC$MessagesFilter;
-
-    .line 89
-    .line 90
-    iput p1, v3, Lorg/telegram/tgnet/TLRPC$TL_messages_search;->add_offset:I
-
-    .line 91
-    .line 92
-    iput p2, v3, Lorg/telegram/tgnet/TLRPC$TL_messages_search;->limit:I
-
-    .line 93
-    .line 94
-    iput v6, v3, Lorg/telegram/tgnet/TLRPC$TL_messages_search;->offset_id:I
-
-    .line 95
-    .line 96
-    const-string v4, ""
-
-    .line 97
-    .line 98
-    iput-object v4, v3, Lorg/telegram/tgnet/TLRPC$TL_messages_search;->q:Ljava/lang/String;
-
-    .line 99
-    .line 100
-    invoke-virtual {v7, v1, v2}, Ld97;->j1(J)Lorg/telegram/tgnet/TLRPC$InputPeer;
-
-    .line 101
-    .line 102
-    .line 103
-    move-result-object v1
-
-    .line 104
-    iput-object v1, v3, Lorg/telegram/tgnet/TLRPC$TL_messages_search;->peer:Lorg/telegram/tgnet/TLRPC$InputPeer;
-
-    .line 105
-    .line 106
-    invoke-virtual {v7}, Ldd0;->getConnectionsManager()Lorg/telegram/tgnet/ConnectionsManager;
-
-    .line 107
-    .line 108
-    .line 109
-    move-result-object v1
-
-    .line 110
-    new-instance v2, Ll87;
-
-    .line 111
-    .line 112
-    invoke-direct {v2, p0, p1, p2, v0}, Ll87;-><init>(Lm87;IIB)V
-
-    .line 113
-    .line 114
-    .line 115
-    invoke-virtual {v1, v3, v2}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/RequestDelegate;)I
-
-    .line 116
-    .line 117
-    .line 118
-    :cond_3
-    return-void
-.end method
-
-.method public final b(IZ)V
-    .locals 5
-
-    .line 1
-    iget-object v0, p0, Lm87;->b:Ljava/util/ArrayList;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/util/ArrayList;->isEmpty()Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v1
-
-    .line 7
-    const/16 v2, 0x50
-
-    .line 8
-    .line 9
-    const/4 v3, 0x0
-
-    .line 10
-    if-eqz v1, :cond_0
+    invoke-virtual {v1}, Ljava/util/HashMap;->entrySet()Ljava/util/Set;
 
     .line 11
     .line 12
-    invoke-virtual {p0, v3, v2}, Lm87;->a(II)V
-
     .line 13
+    move-result-object v1
+
     .line 14
+    invoke-interface {v1}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
     .line 15
-    return-void
-
     .line 16
-    :cond_0
-    if-gez p1, :cond_1
-
     .line 17
+    move-result-object v14
+
     .line 18
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
-    .line 19
-    .line 20
-    .line 21
-    move-result v1
-
-    .line 22
-    add-int/2addr p1, v1
-
-    .line 23
-    :cond_1
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
-    .line 24
-    .line 25
-    .line 26
-    move-result v1
-
-    .line 27
-    if-lt p1, v1, :cond_2
-
-    .line 28
-    .line 29
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
-    .line 30
-    .line 31
-    .line 32
-    move-result v1
-
-    .line 33
-    sub-int/2addr p1, v1
-
-    .line 34
-    :cond_2
-    if-ltz p1, :cond_a
-
-    .line 35
-    .line 36
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
-    .line 37
-    .line 38
-    .line 39
-    move-result v1
-
-    .line 40
-    if-ge p1, v1, :cond_a
-
-    .line 41
-    .line 42
-    move v1, v3
-
-    .line 43
     :goto_0
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+    const/4 v2, 0x0
 
+    .line 19
+    :goto_1
+    invoke-interface {v14}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 20
+    .line 21
+    .line 22
+    move-result v1
+
+    .line 23
+    move v4, v1
+
+    .line 24
+    iget-object v1, v0, Lm87;->a:Lra7;
+
+    .line 25
+    .line 26
+    move v5, v4
+
+    .line 27
+    iget-object v4, v0, Lm87;->c:Lyzc;
+
+    .line 28
+    .line 29
+    move v6, v5
+
+    .line 30
+    iget-object v5, v0, Lm87;->d:Lyzc;
+
+    .line 31
+    .line 32
+    move v7, v6
+
+    .line 33
+    iget-object v6, v0, Lm87;->e:Ljava/util/ArrayList;
+
+    .line 34
+    .line 35
+    move v8, v7
+
+    .line 36
+    iget-object v7, v0, Lm87;->f:Ljava/util/ArrayList;
+
+    .line 37
+    .line 38
+    move v9, v8
+
+    .line 39
+    iget-object v8, v0, Lm87;->h:Ljava/util/ArrayList;
+
+    .line 40
+    .line 41
+    move v10, v9
+
+    .line 42
+    iget-object v9, v0, Lm87;->n:Landroid/util/SparseArray;
+
+    .line 43
     .line 44
-    .line 45
-    .line 46
-    move-result v4
+    move v11, v10
 
+    .line 45
+    iget-object v10, v0, Lm87;->r:Ljava/util/ArrayList;
+
+    .line 46
     .line 47
-    if-ge v1, v4, :cond_a
+    move v12, v11
 
     .line 48
+    iget-object v11, v0, Lm87;->s:Ljava/util/HashMap;
+
     .line 49
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
     .line 50
-    .line 51
-    .line 52
-    move-result-object v4
+    move v13, v12
 
+    .line 51
+    iget-object v12, v0, Lm87;->w:Ljava/util/HashSet;
+
+    .line 52
     .line 53
-    if-nez v4, :cond_9
+    move/from16 v16, v13
 
     .line 54
     .line 55
-    if-eqz p2, :cond_6
+    iget-object v13, v0, Lm87;->x:Ljava/lang/Runnable;
 
     .line 56
     .line 57
-    :cond_3
-    :goto_1
-    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    if-eqz v16, :cond_2
 
     .line 58
     .line 59
+    invoke-interface {v14}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
     .line 60
-    move-result-object p2
-
     .line 61
-    if-eqz p2, :cond_4
-
     .line 62
+    move-result-object v16
+
     .line 63
-    add-int/lit8 p1, p1, 0x1
+    check-cast v16, Ljava/util/Map$Entry;
 
     .line 64
     .line 65
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+    if-nez v2, :cond_0
 
     .line 66
     .line 67
-    .line 68
-    move-result p2
+    new-instance v2, Lp0e;
 
+    .line 68
     .line 69
-    if-lt p1, p2, :cond_3
+    invoke-direct {v2}, Lp0e;-><init>()V
 
     .line 70
     .line 71
-    move p1, v3
-
     .line 72
-    goto :goto_1
+    invoke-virtual {v3, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 73
-    :cond_4
-    :goto_2
-    if-gt v3, v2, :cond_5
-
     .line 74
     .line 75
-    add-int p2, p1, v3
+    :cond_0
+    iget-object v15, v2, Lp0e;->id:Ljava/util/ArrayList;
 
     .line 76
     .line 77
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+    invoke-interface/range {v16 .. v16}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
     .line 78
     .line 79
     .line 80
-    move-result v1
+    move-result-object v16
 
     .line 81
-    if-ge p2, v1, :cond_5
+    move-object/from16 v17, v3
 
     .line 82
     .line 83
-    invoke-virtual {v0, p2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    move-object/from16 v3, v16
 
     .line 84
     .line 85
-    .line 86
-    move-result-object p2
+    check-cast v3, Lgub;
 
+    .line 86
     .line 87
-    if-nez p2, :cond_5
+    invoke-virtual {v1, v3}, Lra7;->t1(Lgub;)Lsxb;
 
     .line 88
     .line 89
-    add-int/lit8 v3, v3, 0x1
-
     .line 90
+    move-result-object v3
+
     .line 91
-    goto :goto_2
+    invoke-virtual {v15, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 92
-    :cond_5
-    if-lez v3, :cond_a
-
     .line 93
     .line 94
-    invoke-virtual {p0, p1, v3}, Lm87;->a(II)V
+    iget-object v3, v2, Lp0e;->id:Ljava/util/ArrayList;
 
     .line 95
     .line 96
+    invoke-virtual {v3}, Ljava/util/ArrayList;->size()I
+
     .line 97
-    return-void
-
     .line 98
-    :cond_6
-    :goto_3
-    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
     .line 99
-    .line 100
-    .line 101
-    move-result-object p2
-
-    .line 102
-    if-eqz p2, :cond_7
-
-    .line 103
-    .line 104
-    add-int/lit8 p1, p1, -0x1
-
-    .line 105
-    .line 106
-    if-gez p1, :cond_6
-
-    .line 107
-    .line 108
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
-    .line 109
-    .line 110
-    .line 111
-    move-result p1
-
-    .line 112
-    add-int/lit8 p1, p1, -0x1
-
-    .line 113
-    .line 114
-    goto :goto_3
-
-    .line 115
-    :cond_7
-    :goto_4
-    if-gt v3, v2, :cond_8
-
-    .line 116
-    .line 117
-    sub-int p2, p1, v3
-
-    .line 118
-    .line 119
-    if-ltz p2, :cond_8
-
-    .line 120
-    .line 121
-    invoke-virtual {v0, p2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 122
-    .line 123
-    .line 124
-    move-result-object p2
-
-    .line 125
-    if-nez p2, :cond_8
-
-    .line 126
-    .line 127
-    add-int/lit8 v3, v3, 0x1
-
-    .line 128
-    .line 129
-    goto :goto_4
-
-    .line 130
-    :cond_8
-    if-lez v3, :cond_a
-
-    .line 131
-    .line 132
-    sub-int/2addr p1, v3
-
-    .line 133
-    invoke-virtual {p0, p1, v3}, Lm87;->a(II)V
-
-    .line 134
-    .line 135
-    .line 136
-    return-void
-
-    .line 137
-    :cond_9
-    add-int/lit8 v1, v1, 0x1
-
-    .line 138
-    .line 139
-    goto :goto_0
-
-    .line 140
-    :cond_a
-    return-void
-.end method
-
-.method public final c(I)V
-    .locals 2
-
-    .line 1
-    if-ltz p1, :cond_0
-
-    .line 2
-    .line 3
-    iget-object v0, p0, Lm87;->b:Ljava/util/ArrayList;
-
-    .line 4
-    .line 5
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
-    .line 6
-    .line 7
-    .line 8
-    move-result v1
-
-    .line 9
-    if-ge p1, v1, :cond_0
-
-    .line 10
-    .line 11
-    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object p1
-
-    .line 15
-    check-cast p1, Lorg/telegram/tgnet/TLRPC$Photo;
-
-    .line 16
-    .line 17
-    const/4 v1, 0x0
-
-    .line 18
-    invoke-virtual {v0, v1, p1}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
-
-    .line 19
-    .line 20
-    .line 21
-    invoke-virtual {p0}, Lm87;->g()V
-
-    .line 22
-    .line 23
-    .line 24
-    iget-object p1, p0, Lm87;->h:Ld97;
-
-    .line 25
-    .line 26
-    invoke-virtual {p1}, Ldd0;->getNotificationCenter()Lzk7;
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-object p1
-
-    .line 30
-    const/4 v0, 0x1
-
-    .line 31
-    new-array v0, v0, [Ljava/lang/Object;
-
-    .line 32
-    .line 33
-    aput-object p0, v0, v1
-
-    .line 34
-    .line 35
-    sget p0, Lzk7;->g3:I
-
-    .line 36
-    .line 37
-    invoke-virtual {p1, p0, v0}, Lzk7;->k(I[Ljava/lang/Object;)V
-
-    .line 38
-    .line 39
-    .line 40
-    :cond_0
-    return-void
-.end method
-
-.method public final d(IILorg/telegram/tgnet/TLRPC$photos_Photos;)V
-    .locals 10
-
-    .line 1
-    iget-boolean v0, p0, Lm87;->d:Z
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    iput-boolean v1, p0, Lm87;->e:Z
-
-    .line 5
-    .line 6
-    const/4 v2, 0x1
-
-    .line 7
-    iput-boolean v2, p0, Lm87;->d:Z
-
-    .line 8
-    .line 9
-    iput-boolean v1, p0, Lm87;->c:Z
-
-    .line 10
-    .line 11
-    iget v3, p3, Lorg/telegram/tgnet/TLRPC$photos_Photos;->count:I
-
-    .line 12
-    .line 13
-    iget-object v4, p3, Lorg/telegram/tgnet/TLRPC$photos_Photos;->photos:Ljava/util/ArrayList;
-
-    .line 14
-    .line 15
-    invoke-virtual {v4}, Ljava/util/ArrayList;->size()I
-
-    .line 16
-    .line 17
-    .line 18
-    move-result v4
-
-    .line 19
-    invoke-static {v3, v4}, Ljava/lang/Math;->max(II)I
-
-    .line 20
-    .line 21
-    .line 22
     move-result v3
 
-    .line 23
-    iput v3, p3, Lorg/telegram/tgnet/TLRPC$photos_Photos;->count:I
-
-    .line 24
-    .line 25
-    iget-object v4, p0, Lm87;->b:Ljava/util/ArrayList;
-
-    .line 26
-    .line 27
-    invoke-virtual {v4}, Ljava/util/ArrayList;->size()I
-
-    .line 28
-    .line 29
-    .line 30
-    move-result v5
-
-    .line 31
-    if-ne v3, v5, :cond_0
-
-    .line 32
-    .line 33
-    add-int v3, p1, p2
-
-    .line 34
-    .line 35
-    invoke-virtual {v4}, Ljava/util/ArrayList;->size()I
-
-    .line 36
-    .line 37
-    .line 38
-    move-result v5
-
-    .line 39
-    if-gt v3, v5, :cond_0
-
-    .line 40
-    .line 41
-    move v3, v1
-
-    .line 42
-    goto :goto_0
-
-    .line 43
-    :cond_0
-    move v3, v2
-
-    .line 44
-    :goto_0
-    if-nez v3, :cond_2
-
-    .line 45
-    .line 46
-    move v5, v1
-
-    .line 47
-    :goto_1
-    iget-object v6, p3, Lorg/telegram/tgnet/TLRPC$photos_Photos;->photos:Ljava/util/ArrayList;
-
-    .line 48
-    .line 49
-    invoke-virtual {v6}, Ljava/util/ArrayList;->size()I
-
-    .line 50
-    .line 51
-    .line 52
-    move-result v6
-
-    .line 53
-    if-ge v5, v6, :cond_2
-
-    .line 54
-    .line 55
-    add-int v6, p1, v5
-
-    .line 56
-    .line 57
-    invoke-virtual {v4, v6}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 58
-    .line 59
-    .line 60
-    move-result-object v7
-
-    .line 61
-    if-eqz v7, :cond_1
-
-    .line 62
-    .line 63
-    invoke-virtual {v4, v6}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 64
-    .line 65
-    .line 66
-    move-result-object v6
-
-    .line 67
-    check-cast v6, Lorg/telegram/tgnet/TLRPC$Photo;
-
-    .line 68
-    .line 69
-    iget-wide v6, v6, Lorg/telegram/tgnet/TLRPC$Photo;->id:J
-
-    .line 70
-    .line 71
-    iget-object v8, p3, Lorg/telegram/tgnet/TLRPC$photos_Photos;->photos:Ljava/util/ArrayList;
-
-    .line 72
-    .line 73
-    invoke-virtual {v8, v5}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 74
-    .line 75
-    .line 76
-    move-result-object v8
-
-    .line 77
-    check-cast v8, Lorg/telegram/tgnet/TLRPC$Photo;
-
-    .line 78
-    .line 79
-    iget-wide v8, v8, Lorg/telegram/tgnet/TLRPC$Photo;->id:J
-
-    .line 80
-    .line 81
-    cmp-long v6, v6, v8
-
-    .line 82
-    .line 83
-    if-eqz v6, :cond_1
-
-    .line 84
-    .line 85
-    move v3, v2
-
-    .line 86
-    goto :goto_2
-
-    .line 87
-    :cond_1
-    add-int/lit8 v5, v5, 0x1
-
-    .line 88
-    .line 89
-    goto :goto_1
-
-    .line 90
-    :cond_2
-    :goto_2
-    if-eqz v3, :cond_4
-
-    .line 91
-    .line 92
-    invoke-virtual {v4}, Ljava/util/ArrayList;->clear()V
-
-    .line 93
-    .line 94
-    .line 95
-    move v3, v1
-
-    .line 96
-    :goto_3
-    iget v5, p3, Lorg/telegram/tgnet/TLRPC$photos_Photos;->count:I
-
-    .line 97
-    .line 98
-    if-ge v3, v5, :cond_5
-
-    .line 99
     .line 100
-    sub-int v5, v3, p1
+    const/16 v15, 0x64
 
     .line 101
     .line 102
-    if-ltz v5, :cond_3
+    if-ne v3, v15, :cond_1
 
     .line 103
     .line 104
-    iget-object v6, p3, Lorg/telegram/tgnet/TLRPC$photos_Photos;->photos:Ljava/util/ArrayList;
+    move-object/from16 v3, v17
 
     .line 105
     .line 106
-    invoke-virtual {v6}, Ljava/util/ArrayList;->size()I
+    invoke-virtual/range {v1 .. v13}, Lra7;->V4(Lorg/telegram/tgnet/TLMethod;Ljava/util/ArrayList;Lyzc;Lyzc;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Landroid/util/SparseArray;Ljava/util/ArrayList;Ljava/util/HashMap;Ljava/util/HashSet;Ljava/lang/Runnable;)V
 
     .line 107
     .line 108
     .line 109
-    move-result v6
+    goto :goto_0
 
     .line 110
-    if-ge v5, v6, :cond_3
+    :cond_1
+    move-object/from16 v3, v17
 
     .line 111
     .line 112
-    iget-object v6, p3, Lorg/telegram/tgnet/TLRPC$photos_Photos;->photos:Ljava/util/ArrayList;
+    goto :goto_1
 
     .line 113
-    .line 114
-    invoke-virtual {v6, v5}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    :cond_2
+    if-eqz v2, :cond_3
 
+    .line 114
     .line 115
+    invoke-virtual/range {v1 .. v13}, Lra7;->V4(Lorg/telegram/tgnet/TLMethod;Ljava/util/ArrayList;Lyzc;Lyzc;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Landroid/util/SparseArray;Ljava/util/ArrayList;Ljava/util/HashMap;Ljava/util/HashSet;Ljava/lang/Runnable;)V
+
     .line 116
     .line 117
-    move-result-object v5
-
     .line 118
-    check-cast v5, Lorg/telegram/tgnet/TLRPC$Photo;
+    :cond_3
+    iget-object v2, v0, Lm87;->y:Ljava/util/HashMap;
 
     .line 119
     .line 120
-    goto :goto_4
+    invoke-virtual {v2}, Ljava/util/HashMap;->entrySet()Ljava/util/Set;
 
     .line 121
-    :cond_3
-    const/4 v5, 0x0
-
     .line 122
-    :goto_4
-    invoke-virtual {v4, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
     .line 123
-    .line 124
-    .line 125
-    add-int/lit8 v3, v3, 0x1
+    move-result-object v2
 
+    .line 124
+    invoke-interface {v2}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    .line 125
     .line 126
     .line 127
-    goto :goto_3
+    move-result-object v14
 
     .line 128
-    :cond_4
-    move v3, v1
+    const/4 v15, 0x0
 
     .line 129
-    :goto_5
-    iget-object v5, p3, Lorg/telegram/tgnet/TLRPC$photos_Photos;->photos:Ljava/util/ArrayList;
+    :goto_2
+    const/16 v16, 0x0
 
     .line 130
     .line 131
-    invoke-virtual {v5}, Ljava/util/ArrayList;->size()I
+    :goto_3
+    invoke-interface {v14}, Ljava/util/Iterator;->hasNext()Z
 
     .line 132
     .line 133
     .line 134
-    move-result v5
+    move-result v2
 
     .line 135
-    if-ge v3, v5, :cond_5
+    if-eqz v2, :cond_b
 
     .line 136
     .line 137
-    add-int v5, p1, v3
+    invoke-interface {v14}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     .line 138
     .line 139
-    iget-object v6, p3, Lorg/telegram/tgnet/TLRPC$photos_Photos;->photos:Ljava/util/ArrayList;
-
     .line 140
+    move-result-object v2
+
     .line 141
-    invoke-virtual {v6, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    check-cast v2, Ljava/util/Map$Entry;
 
     .line 142
     .line 143
+    invoke-interface {v2}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
     .line 144
-    move-result-object v6
-
     .line 145
-    check-cast v6, Lorg/telegram/tgnet/TLRPC$Photo;
-
     .line 146
+    move-result-object v17
+
     .line 147
-    invoke-virtual {v4, v5, v6}, Ljava/util/ArrayList;->set(ILjava/lang/Object;)Ljava/lang/Object;
+    move-object/from16 v18, v1
 
     .line 148
     .line 149
+    move-object/from16 v1, v17
+
     .line 150
-    add-int/lit8 v3, v3, 0x1
-
     .line 151
-    .line 152
-    goto :goto_5
+    check-cast v1, Lgub;
 
+    .line 152
     .line 153
-    :cond_5
-    invoke-virtual {p0}, Lm87;->g()V
+    move-object/from16 v17, v4
 
     .line 154
     .line 155
+    move-object/from16 v19, v5
+
     .line 156
-    iget-object p3, p0, Lm87;->h:Ld97;
-
     .line 157
-    .line 158
-    invoke-virtual {p3}, Ldd0;->getNotificationCenter()Lzk7;
+    iget-wide v4, v1, Lgub;->chat_id:J
 
+    .line 158
     .line 159
+    const-wide/16 v20, 0x0
+
     .line 160
     .line 161
-    move-result-object p3
+    cmp-long v4, v4, v20
 
     .line 162
-    new-array v2, v2, [Ljava/lang/Object;
-
     .line 163
+    if-eqz v4, :cond_5
+
     .line 164
-    aput-object p0, v2, v1
-
     .line 165
+    if-nez v15, :cond_4
+
     .line 166
-    sget v1, Lzk7;->g3:I
-
     .line 167
-    .line 168
-    invoke-virtual {p3, v1, v2}, Lzk7;->k(I[Ljava/lang/Object;)V
+    new-instance v15, Lnmd;
 
+    .line 168
     .line 169
+    invoke-direct {v15}, Lnmd;-><init>()V
+
     .line 170
     .line 171
-    if-nez v0, :cond_6
-
     .line 172
-    .line 173
-    if-nez p1, :cond_6
+    invoke-virtual {v3, v15}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
+    .line 173
     .line 174
     .line 175
-    invoke-virtual {v4}, Ljava/util/ArrayList;->size()I
+    :cond_4
+    iget-object v1, v15, Lnmd;->id:Ljava/util/ArrayList;
 
     .line 176
     .line 177
+    invoke-interface {v2}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
     .line 178
-    move-result p1
-
     .line 179
-    if-ge p2, p1, :cond_6
-
     .line 180
+    move-result-object v2
+
     .line 181
-    invoke-virtual {v4}, Ljava/util/ArrayList;->size()I
+    check-cast v2, Ljava/lang/Long;
 
     .line 182
     .line 183
+    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 184
-    move-result p1
-
     .line 185
-    sub-int/2addr p1, p2
-
     .line 186
-    const/16 p2, 0x50
+    iget-object v1, v15, Lnmd;->id:Ljava/util/ArrayList;
 
     .line 187
     .line 188
-    if-le p1, p2, :cond_6
+    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
 
     .line 189
     .line 190
-    invoke-virtual {v4}, Ljava/util/ArrayList;->size()I
-
     .line 191
-    .line 192
-    .line 193
-    move-result p1
+    move-result v1
 
+    .line 192
+    const/16 v2, 0x64
+
+    .line 193
     .line 194
-    sub-int/2addr p1, p2
+    if-ne v1, v2, :cond_a
 
     .line 195
-    invoke-virtual {p0, p1, p2}, Lm87;->a(II)V
-
     .line 196
+    move-object v2, v15
+
     .line 197
+    move-object/from16 v4, v17
+
     .line 198
+    .line 199
+    move-object/from16 v1, v18
+
+    .line 200
+    .line 201
+    move-object/from16 v5, v19
+
+    .line 202
+    .line 203
+    invoke-virtual/range {v1 .. v13}, Lra7;->V4(Lorg/telegram/tgnet/TLMethod;Ljava/util/ArrayList;Lyzc;Lyzc;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Landroid/util/SparseArray;Ljava/util/ArrayList;Ljava/util/HashMap;Ljava/util/HashSet;Ljava/lang/Runnable;)V
+
+    .line 204
+    .line 205
+    .line 206
+    const/4 v15, 0x0
+
+    .line 207
+    goto :goto_3
+
+    .line 208
+    :cond_5
+    iget-wide v4, v1, Lgub;->channel_id:J
+
+    .line 209
+    .line 210
+    cmp-long v2, v4, v20
+
+    .line 211
+    .line 212
+    if-eqz v2, :cond_a
+
+    .line 213
+    .line 214
+    if-nez v16, :cond_6
+
+    .line 215
+    .line 216
+    new-instance v2, Lofd;
+
+    .line 217
+    .line 218
+    invoke-direct {v2}, Lofd;-><init>()V
+
+    .line 219
+    .line 220
+    .line 221
+    invoke-virtual {v3, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 222
+    .line 223
+    .line 224
+    goto :goto_4
+
+    .line 225
     :cond_6
-    return-void
-.end method
+    move-object/from16 v2, v16
 
-.method public final e(J)V
-    .locals 8
+    .line 226
+    .line 227
+    :goto_4
+    iget-object v4, v2, Lofd;->id:Ljava/util/ArrayList;
 
-    .line 1
-    const/4 v0, 0x0
+    .line 228
+    .line 229
+    move-object/from16 v22, v6
 
-    .line 2
-    move v1, v0
+    .line 230
+    .line 231
+    iget-wide v5, v1, Lgub;->access_hash:J
 
-    .line 3
-    move v2, v1
+    .line 232
+    .line 233
+    cmp-long v5, v5, v20
 
-    .line 4
-    :goto_0
-    iget-object v3, p0, Lm87;->b:Ljava/util/ArrayList;
+    .line 234
+    .line 235
+    if-nez v5, :cond_8
 
-    .line 5
-    .line 6
-    invoke-virtual {v3}, Ljava/util/ArrayList;->size()I
+    .line 236
+    .line 237
+    sget v5, Lsue;->w0:I
 
-    .line 7
-    .line 8
-    .line 9
-    move-result v4
+    .line 238
+    .line 239
+    invoke-static {v5}, Lra7;->w1(I)Lra7;
 
-    .line 10
-    const/4 v5, 0x1
+    .line 240
+    .line 241
+    .line 242
+    move-result-object v5
 
-    .line 11
-    if-ge v1, v4, :cond_1
+    .line 243
+    move-object/from16 v23, v7
 
-    .line 12
-    .line 13
-    invoke-virtual {v3, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    .line 244
+    .line 245
+    iget-wide v6, v1, Lgub;->channel_id:J
 
-    .line 14
-    .line 15
-    .line 16
-    move-result-object v4
+    .line 246
+    .line 247
+    invoke-static {v6, v7}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
-    .line 17
-    check-cast v4, Lorg/telegram/tgnet/TLRPC$Photo;
+    .line 248
+    .line 249
+    .line 250
+    move-result-object v6
 
-    .line 18
-    .line 19
-    if-eqz v4, :cond_0
+    .line 251
+    invoke-virtual {v5, v6}, Lra7;->O0(Ljava/lang/Long;)Lkjb;
 
-    .line 20
-    .line 21
-    iget-wide v6, v4, Lorg/telegram/tgnet/TLRPC$Photo;->id:J
+    .line 252
+    .line 253
+    .line 254
+    move-result-object v5
 
-    .line 22
-    .line 23
-    cmp-long v4, v6, p1
+    .line 255
+    if-eqz v5, :cond_7
 
-    .line 24
-    .line 25
-    if-nez v4, :cond_0
+    .line 256
+    .line 257
+    iget-wide v6, v5, Lkjb;->access_hash:J
 
-    .line 26
-    .line 27
-    invoke-virtual {v3, v1}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
+    .line 258
+    .line 259
+    cmp-long v6, v6, v20
 
-    .line 28
-    .line 29
-    .line 30
-    add-int/lit8 v1, v1, -0x1
+    .line 260
+    .line 261
+    if-nez v6, :cond_7
 
-    .line 31
-    .line 32
-    move v2, v5
+    .line 262
+    .line 263
+    iget v6, v5, Lkjb;->fromMessageId:I
 
-    .line 33
-    :cond_0
-    add-int/2addr v1, v5
+    .line 264
+    .line 265
+    if-eqz v6, :cond_7
 
-    .line 34
-    goto :goto_0
+    .line 266
+    .line 267
+    iget-wide v6, v5, Lkjb;->fromMessageDialogId:J
 
-    .line 35
-    :cond_1
-    if-eqz v2, :cond_2
+    .line 268
+    .line 269
+    cmp-long v6, v6, v20
 
-    .line 36
-    .line 37
-    invoke-virtual {p0}, Lm87;->g()V
+    .line 270
+    .line 271
+    if-eqz v6, :cond_7
 
-    .line 38
-    .line 39
-    .line 40
-    iget-object p1, p0, Lm87;->h:Ld97;
+    .line 272
+    .line 273
+    new-instance v6, Lbrb;
 
-    .line 41
-    .line 42
-    invoke-virtual {p1}, Ldd0;->getNotificationCenter()Lzk7;
+    .line 274
+    .line 275
+    invoke-direct {v6}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
-    .line 43
-    .line 44
-    .line 45
-    move-result-object p1
+    .line 276
+    .line 277
+    .line 278
+    move-object/from16 v20, v8
 
-    .line 46
-    new-array p2, v5, [Ljava/lang/Object;
+    .line 279
+    .line 280
+    iget-wide v7, v1, Lgub;->channel_id:J
 
-    .line 47
-    .line 48
-    aput-object p0, p2, v0
+    .line 281
+    .line 282
+    iput-wide v7, v6, Lyqb;->channel_id:J
 
-    .line 49
-    .line 50
-    sget p0, Lzk7;->g3:I
+    .line 283
+    .line 284
+    sget v1, Lsue;->w0:I
 
-    .line 51
-    .line 52
-    invoke-virtual {p1, p0, p2}, Lzk7;->k(I[Ljava/lang/Object;)V
+    .line 285
+    .line 286
+    invoke-static {v1}, Lra7;->w1(I)Lra7;
 
-    .line 53
-    .line 54
-    .line 55
-    :cond_2
-    return-void
-.end method
+    .line 287
+    .line 288
+    .line 289
+    move-result-object v1
 
-.method public final f()V
-    .locals 1
+    .line 290
+    iget-wide v7, v5, Lkjb;->fromMessageDialogId:J
 
-    .line 1
-    iget-object v0, p0, Lm87;->b:Ljava/util/ArrayList;
+    .line 291
+    .line 292
+    invoke-virtual {v1, v7, v8}, Lra7;->n1(J)Lgub;
 
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/util/ArrayList;->clear()V
+    .line 293
+    .line 294
+    .line 295
+    move-result-object v1
 
-    .line 4
-    .line 5
-    .line 6
-    const/4 v0, -0x1
+    .line 296
+    iput-object v1, v6, Lbrb;->peer:Lgub;
 
-    .line 7
-    iput v0, p0, Lm87;->f:I
+    .line 297
+    .line 298
+    iget v1, v5, Lkjb;->fromMessageId:I
 
-    .line 8
-    .line 9
-    iput v0, p0, Lm87;->g:I
+    .line 299
+    .line 300
+    iput v1, v6, Lbrb;->msg_id:I
 
-    .line 10
-    .line 11
-    const/4 v0, 0x1
+    .line 301
+    .line 302
+    goto :goto_7
 
-    .line 12
-    iput-boolean v0, p0, Lm87;->c:Z
+    .line 303
+    :cond_7
+    :goto_5
+    move-object/from16 v20, v8
 
-    .line 13
-    .line 14
-    invoke-virtual {p0}, Lm87;->g()V
+    .line 304
+    .line 305
+    goto :goto_6
 
-    .line 15
-    .line 16
-    .line 17
-    return-void
-.end method
+    .line 306
+    :cond_8
+    move-object/from16 v23, v7
 
-.method public final g()V
-    .locals 3
+    .line 307
+    .line 308
+    goto :goto_5
 
-    .line 1
-    iget-object v0, p0, Lm87;->h:Ld97;
+    .line 309
+    :goto_6
+    new-instance v6, Lzqb;
 
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ldd0;->getMessagesStorage()Lsb7;
+    .line 310
+    .line 311
+    invoke-direct {v6}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
-    .line 4
-    .line 5
-    .line 6
+    .line 312
+    .line 313
+    .line 314
+    iget-wide v7, v1, Lgub;->channel_id:J
+
+    .line 315
+    .line 316
+    iput-wide v7, v6, Lyqb;->channel_id:J
+
+    .line 317
+    .line 318
+    iget-wide v7, v1, Lgub;->access_hash:J
+
+    .line 319
+    .line 320
+    iput-wide v7, v6, Lyqb;->access_hash:J
+
+    .line 321
+    .line 322
+    :goto_7
+    invoke-virtual {v4, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 323
+    .line 324
+    .line 325
+    iget-object v1, v2, Lofd;->id:Ljava/util/ArrayList;
+
+    .line 326
+    .line 327
+    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
+
+    .line 328
+    .line 329
+    .line 330
+    move-result v1
+
+    .line 331
+    const/16 v4, 0x64
+
+    .line 332
+    .line 333
+    if-ne v1, v4, :cond_9
+
+    .line 334
+    .line 335
+    move-object/from16 v4, v17
+
+    .line 336
+    .line 337
+    move-object/from16 v1, v18
+
+    .line 338
+    .line 339
+    move-object/from16 v5, v19
+
+    .line 340
+    .line 341
+    move-object/from16 v8, v20
+
+    .line 342
+    .line 343
+    move-object/from16 v6, v22
+
+    .line 344
+    .line 345
+    move-object/from16 v7, v23
+
+    .line 346
+    .line 347
+    invoke-virtual/range {v1 .. v13}, Lra7;->V4(Lorg/telegram/tgnet/TLMethod;Ljava/util/ArrayList;Lyzc;Lyzc;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Landroid/util/SparseArray;Ljava/util/ArrayList;Ljava/util/HashMap;Ljava/util/HashSet;Ljava/lang/Runnable;)V
+
+    .line 348
+    .line 349
+    .line 350
+    goto/16 :goto_2
+
+    .line 351
+    .line 352
+    :cond_9
+    move-object/from16 v4, v17
+
+    .line 353
+    .line 354
+    move-object/from16 v1, v18
+
+    .line 355
+    .line 356
+    move-object/from16 v5, v19
+
+    .line 357
+    .line 358
+    move-object/from16 v8, v20
+
+    .line 359
+    .line 360
+    move-object/from16 v6, v22
+
+    .line 361
+    .line 362
+    move-object/from16 v7, v23
+
+    .line 363
+    .line 364
+    move-object/from16 v16, v2
+
+    .line 365
+    .line 366
+    goto/16 :goto_3
+
+    .line 367
+    .line 368
+    :cond_a
+    move-object/from16 v4, v17
+
+    .line 369
+    .line 370
+    move-object/from16 v1, v18
+
+    .line 371
+    .line 372
+    move-object/from16 v5, v19
+
+    .line 373
+    .line 374
+    goto/16 :goto_3
+
+    .line 375
+    .line 376
+    :cond_b
+    if-eqz v15, :cond_c
+
+    .line 377
+    .line 378
+    move-object v2, v15
+
+    .line 379
+    invoke-virtual/range {v1 .. v13}, Lra7;->V4(Lorg/telegram/tgnet/TLMethod;Ljava/util/ArrayList;Lyzc;Lyzc;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Landroid/util/SparseArray;Ljava/util/ArrayList;Ljava/util/HashMap;Ljava/util/HashSet;Ljava/lang/Runnable;)V
+
+    .line 380
+    .line 381
+    .line 382
+    :cond_c
+    if-eqz v16, :cond_d
+
+    .line 383
+    .line 384
+    move-object/from16 v2, v16
+
+    .line 385
+    .line 386
+    invoke-virtual/range {v1 .. v13}, Lra7;->V4(Lorg/telegram/tgnet/TLMethod;Ljava/util/ArrayList;Lyzc;Lyzc;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Landroid/util/SparseArray;Ljava/util/ArrayList;Ljava/util/HashMap;Ljava/util/HashSet;Ljava/lang/Runnable;)V
+
+    .line 387
+    .line 388
+    .line 389
+    :cond_d
+    iget-object v0, v0, Lm87;->H:Ljava/util/HashMap;
+
+    .line 390
+    .line 391
+    invoke-virtual {v0}, Ljava/util/HashMap;->entrySet()Ljava/util/Set;
+
+    .line 392
+    .line 393
+    .line 394
     move-result-object v0
 
-    .line 7
-    iget-object v0, v0, Lsb7;->a:Lhk3;
+    .line 395
+    invoke-interface {v0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
 
-    .line 8
-    .line 9
-    new-instance v1, Lk87;
+    .line 396
+    .line 397
+    .line 398
+    move-result-object v14
 
-    .line 10
-    .line 11
-    const/4 v2, 0x1
+    .line 399
+    move-object v0, v1
 
-    .line 12
-    invoke-direct {v1, p0, v2}, Lk87;-><init>(Lm87;B)V
+    .line 400
+    :goto_8
+    const/4 v1, 0x0
 
-    .line 13
-    .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Lhk3;->b(Ljava/lang/Runnable;)V
+    .line 401
+    :cond_e
+    invoke-interface {v14}, Ljava/util/Iterator;->hasNext()Z
 
-    .line 16
-    .line 17
-    .line 18
+    .line 402
+    .line 403
+    .line 404
+    move-result v2
+
+    .line 405
+    if-eqz v2, :cond_10
+
+    .line 406
+    .line 407
+    invoke-interface {v14}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 408
+    .line 409
+    .line 410
+    move-result-object v2
+
+    .line 411
+    check-cast v2, Ljava/util/Map$Entry;
+
+    .line 412
+    .line 413
+    if-nez v1, :cond_f
+
+    .line 414
+    .line 415
+    new-instance v1, Lcod;
+
+    .line 416
+    .line 417
+    invoke-direct {v1}, Lcod;-><init>()V
+
+    .line 418
+    .line 419
+    .line 420
+    invoke-virtual {v3, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 421
+    .line 422
+    .line 423
+    :cond_f
+    new-instance v15, Lvrb;
+
+    .line 424
+    .line 425
+    invoke-direct {v15}, Lorg/telegram/tgnet/TLObject;-><init>()V
+
+    .line 426
+    .line 427
+    .line 428
+    invoke-interface {v2}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    .line 429
+    .line 430
+    .line 431
+    move-result-object v2
+
+    .line 432
+    check-cast v2, Lgub;
+
+    .line 433
+    .line 434
+    iput-object v2, v15, Lvrb;->peer:Lgub;
+
+    .line 435
+    .line 436
+    iget-object v2, v1, Lcod;->peers:Ljava/util/ArrayList;
+
+    .line 437
+    .line 438
+    invoke-virtual {v2, v15}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 439
+    .line 440
+    .line 441
+    iget-object v2, v1, Lcod;->peers:Ljava/util/ArrayList;
+
+    .line 442
+    .line 443
+    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
+
+    .line 444
+    .line 445
+    .line 446
+    move-result v2
+
+    .line 447
+    const/16 v15, 0x64
+
+    .line 448
+    .line 449
+    if-ne v2, v15, :cond_e
+
+    .line 450
+    .line 451
+    move-object v2, v3
+
+    .line 452
+    move-object v3, v4
+
+    .line 453
+    move-object v4, v5
+
+    .line 454
+    move-object v5, v6
+
+    .line 455
+    move-object v6, v7
+
+    .line 456
+    move-object v7, v8
+
+    .line 457
+    move-object v8, v9
+
+    .line 458
+    move-object v9, v10
+
+    .line 459
+    move-object v10, v11
+
+    .line 460
+    move-object v11, v12
+
+    .line 461
+    move-object v12, v13
+
+    .line 462
+    invoke-virtual/range {v0 .. v12}, Lra7;->V4(Lorg/telegram/tgnet/TLMethod;Ljava/util/ArrayList;Lyzc;Lyzc;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Landroid/util/SparseArray;Ljava/util/ArrayList;Ljava/util/HashMap;Ljava/util/HashSet;Ljava/lang/Runnable;)V
+
+    .line 463
+    .line 464
+    .line 465
+    move-object v12, v11
+
+    .line 466
+    move-object v11, v10
+
+    .line 467
+    move-object v10, v9
+
+    .line 468
+    move-object v9, v8
+
+    .line 469
+    move-object v8, v7
+
+    .line 470
+    move-object v7, v6
+
+    .line 471
+    move-object v6, v5
+
+    .line 472
+    move-object v5, v4
+
+    .line 473
+    move-object v4, v3
+
+    .line 474
+    move-object v3, v2
+
+    .line 475
+    goto :goto_8
+
+    .line 476
+    :cond_10
+    if-eqz v1, :cond_11
+
+    .line 477
+    .line 478
+    move-object v2, v3
+
+    .line 479
+    move-object v3, v4
+
+    .line 480
+    move-object v4, v5
+
+    .line 481
+    move-object v5, v6
+
+    .line 482
+    move-object v6, v7
+
+    .line 483
+    move-object v7, v8
+
+    .line 484
+    move-object v8, v9
+
+    .line 485
+    move-object v9, v10
+
+    .line 486
+    move-object v10, v11
+
+    .line 487
+    move-object v11, v12
+
+    .line 488
+    move-object v12, v13
+
+    .line 489
+    invoke-virtual/range {v0 .. v12}, Lra7;->V4(Lorg/telegram/tgnet/TLMethod;Ljava/util/ArrayList;Lyzc;Lyzc;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Landroid/util/SparseArray;Ljava/util/ArrayList;Ljava/util/HashMap;Ljava/util/HashSet;Ljava/lang/Runnable;)V
+
+    .line 490
+    .line 491
+    .line 492
+    :cond_11
     return-void
 .end method

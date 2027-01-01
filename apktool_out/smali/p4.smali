@@ -1,6 +1,6 @@
 .class public Lp4;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -76,8 +76,8 @@
 
 
 # virtual methods
-.method public a(Landroid/view/View;)Lre6;
-    .locals 1
+.method public a(Landroid/view/View;)Lbh6;
+    .locals 0
 
     .line 1
     iget-object p0, p0, Lp4;->a:Landroid/view/View$AccessibilityDelegate;
@@ -96,25 +96,22 @@
 
     .line 8
     .line 9
-    new-instance p1, Lre6;
+    new-instance p1, Lbh6;
 
     .line 10
     .line 11
-    const/4 v0, 0x2
+    invoke-direct {p1, p0}, Lbh6;-><init>(Ljava/lang/Object;)V
 
     .line 12
-    invoke-direct {p1, p0, v0}, Lre6;-><init>(Ljava/lang/Object;B)V
-
     .line 13
     .line 14
-    .line 15
     return-object p1
 
-    .line 16
+    .line 15
     :cond_0
     const/4 p0, 0x0
 
-    .line 17
+    .line 16
     return-object p0
 .end method
 
@@ -237,7 +234,7 @@
 
     .line 37
     .line 38
-    iget-object v2, v3, Lq4;->d:Ly54;
+    iget-object v2, v3, Lq4;->d:Lvu3;
 
     .line 39
     .line 40
@@ -322,23 +319,23 @@
     .line 76
     .line 77
     :cond_2
-    iget-object v0, v2, Ly54;->b:Ljava/lang/Object;
+    iget-object v0, v2, Lvu3;->b:Ljava/lang/Object;
 
     .line 78
     .line 79
-    check-cast v0, Lji7;
+    check-cast v0, Lgk7;
 
     .line 80
     .line 81
-    iget-object v2, v2, Ly54;->c:Ljava/lang/Object;
+    iget-object v2, v2, Lvu3;->c:Ljava/lang/Object;
 
     .line 82
     .line 83
-    check-cast v2, Lqa7;
+    check-cast v2, Ldc7;
 
     .line 84
     .line 85
-    iget-boolean v3, v0, Lz54;->y:Z
+    iget-boolean v3, v0, Lq74;->y:Z
 
     .line 86
     .line 87
@@ -346,12 +343,12 @@
 
     .line 88
     .line 89
-    invoke-virtual {v0, v5}, Lz54;->setRefreshing(Z)V
+    invoke-virtual {v0, v5}, Lq74;->setRefreshing(Z)V
 
     .line 90
     .line 91
     .line 92
-    invoke-virtual {v2}, Lqa7;->run()V
+    invoke-virtual {v2}, Ldc7;->run()V
 
     .line 93
     .line 94

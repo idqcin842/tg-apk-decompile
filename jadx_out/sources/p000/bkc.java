@@ -1,18 +1,35 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class bkc {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: a */
-    public int f6043a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class bkc extends rhc {
+    private int flags;
+    public mmb params;
+    public boolean presentation;
 
-    /* renamed from: b */
-    public int f6044b;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateGroupCallConnection";
+    }
 
-    /* renamed from: c */
-    public long f6045c;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.presentation = TLObject.hasFlag(readInt32, 1);
+        this.params = mmb.m16922a(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
 
-    /* renamed from: d */
-    public float f6046d;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(192428418);
+        int flag = TLObject.setFlag(this.flags, 1, this.presentation);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        this.params.serializeToStream(outputSerializedData);
+    }
 }

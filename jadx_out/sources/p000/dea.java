@@ -1,107 +1,176 @@
 package p000;
 
-import android.content.Context;
+import android.animation.AnimatorSet;
+import android.animation.ObjectAnimator;
+import android.animation.ValueAnimator;
+import android.util.Property;
+import android.util.SparseBooleanArray;
 import android.view.View;
-import android.view.ViewGroup;
-import org.telegram.messenger.ImageReceiver;
-import org.telegram.tgnet.TLRPC;
+import android.view.ViewTreeObserver;
+import androidx.recyclerview.widget.RecyclerView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class dea extends g49 {
+public final class dea implements ViewTreeObserver.OnPreDrawListener {
 
-    /* renamed from: c */
-    public final Context f12438c;
+    /* renamed from: a */
+    public final /* synthetic */ rda f11955a;
 
-    /* renamed from: d */
-    public final /* synthetic */ nfa f12439d;
-
-    public dea(nfa nfaVar, Context context) {
-        this.f12439d = nfaVar;
-        this.f12438c = context;
-    }
-
-    @Override // p000.g49
-    /* renamed from: D */
-    public final boolean mo407D(j59 j59Var) {
-        cfa[] cfaVarArr = this.f12439d.f45573w1;
-        return cfaVarArr[5].f8270a.size() != 0 || cfaVarArr[5].f8276g;
-    }
-
-    @Override // p000.m49
     /* renamed from: b */
-    public final int mo408b() {
-        cfa[] cfaVarArr = this.f12439d.f45573w1;
-        if (cfaVarArr[5].f8270a.size() != 0 || cfaVarArr[5].f8276g) {
-            return cfaVarArr[5].f8270a.size();
-        }
-        return 1;
-    }
+    public final /* synthetic */ SparseBooleanArray f11956b;
 
-    @Override // p000.m49
     /* renamed from: c */
-    public final long mo3361c(int i) {
-        return i;
-    }
+    public final /* synthetic */ yh4 f11957c;
 
-    @Override // p000.m49
     /* renamed from: d */
-    public final int mo409d(int i) {
-        cfa[] cfaVarArr = this.f12439d.f45573w1;
-        return (cfaVarArr[5].f8270a.size() != 0 || cfaVarArr[5].f8276g) ? 12 : 11;
+    public final /* synthetic */ int f11958d;
+
+    /* renamed from: e */
+    public final /* synthetic */ ufa f11959e;
+
+    public dea(ufa ufaVar, rda rdaVar, SparseBooleanArray sparseBooleanArray, yh4 yh4Var, int i) {
+        this.f11959e = ufaVar;
+        this.f11955a = rdaVar;
+        this.f11956b = sparseBooleanArray;
+        this.f11957c = yh4Var;
+        this.f11958d = i;
     }
 
-    @Override // p000.m49
-    /* renamed from: t */
-    public final void mo410t(j59 j59Var, int i) {
-        if (j59Var.f33193f == 12) {
-            nfa nfaVar = this.f12439d;
-            w07 w07Var = (w07) nfaVar.f45573w1[5].f8270a.get(i);
-            TLRPC.Document m28940F0 = w07Var.m28940F0();
-            if (m28940F0 != null) {
-                View view = j59Var.f33188a;
-                if (view instanceof fu2) {
-                    fu2 fu2Var = (fu2) view;
-                    fu2Var.m7977d(w07Var.f78764k.date, w07Var, m28940F0);
-                    if (nfaVar.f45437F1) {
-                        fu2Var.m7976c(nfaVar.f45505c1[(w07.m28783B0(w07Var.f78764k) > nfaVar.f45539m1 ? 1 : (w07.m28783B0(w07Var.f78764k) == nfaVar.f45539m1 ? 0 : -1)) == 0 ? (char) 0 : (char) 1].indexOfKey(w07Var.m29052f1()) >= 0, !nfaVar.f45513e1);
-                    } else {
-                        fu2Var.m7976c(false, !nfaVar.f45513e1);
+    @Override // android.view.ViewTreeObserver.OnPreDrawListener
+    public final boolean onPreDraw() {
+        ufa ufaVar = this.f11959e;
+        ufaVar.getViewTreeObserver().removeOnPreDrawListener(this);
+        final rda rdaVar = this.f11955a;
+        s59 adapter = rdaVar.getAdapter();
+        final byte b = 2;
+        final byte b2 = 1;
+        final byte b3 = 0;
+        if (adapter == ufaVar.f75516n || adapter == ufaVar.f75528s || adapter == ufaVar.f75540x || adapter == ufaVar.f75537w) {
+            SparseBooleanArray sparseBooleanArray = this.f11956b;
+            if (sparseBooleanArray != null) {
+                int childCount = rdaVar.getChildCount();
+                for (int i = 0; i < childCount; i++) {
+                    int m28950S = ufa.m28950S(rdaVar.getChildAt(i));
+                    if (m28950S != 0 && sparseBooleanArray.get(m28950S, false)) {
+                        ufaVar.f75418F1.put(m28950S, Float.valueOf(0.0f));
+                        ValueAnimator ofFloat = ValueAnimator.ofFloat(0.0f, 1.0f);
+                        ofFloat.addUpdateListener(new rz3((Object) this, m28950S, (Object) rdaVar, (byte) 4));
+                        ofFloat.addListener(new C0952jo(this, m28950S, (byte) 11));
+                        ofFloat.setStartDelay((int) ((Math.min(rdaVar.getMeasuredHeight(), Math.max(0, r10.getTop())) / rdaVar.getMeasuredHeight()) * 100.0f));
+                        ofFloat.setDuration(250L);
+                        ofFloat.addUpdateListener(new ValueAnimator.AnimatorUpdateListener() { // from class: cea
+                            @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+                            public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+                                byte b4 = b3;
+                                rda rdaVar2 = rdaVar;
+                                switch (b4) {
+                                    case 0:
+                                        if (rdaVar2.m18285h1()) {
+                                            rdaVar2.invalidate();
+                                            break;
+                                        }
+                                        break;
+                                    case 1:
+                                        if (rdaVar2.m18285h1()) {
+                                            rdaVar2.invalidate();
+                                            break;
+                                        }
+                                        break;
+                                    default:
+                                        if (rdaVar2.m18285h1()) {
+                                            rdaVar2.invalidate();
+                                            break;
+                                        }
+                                        break;
+                                }
+                            }
+                        });
+                        ofFloat.start();
                     }
+                    rdaVar.invalidate();
+                }
+            }
+            return true;
+        }
+        int childCount2 = rdaVar.getChildCount();
+        AnimatorSet animatorSet = new AnimatorSet();
+        for (int i2 = 0; i2 < childCount2; i2++) {
+            View childAt = rdaVar.getChildAt(i2);
+            yh4 yh4Var = this.f11957c;
+            if (childAt != yh4Var && RecyclerView.m1267U(childAt) >= this.f11958d - 1) {
+                childAt.setAlpha(0.0f);
+                int min = (int) ((Math.min(rdaVar.getMeasuredHeight(), Math.max(0, childAt.getTop())) / rdaVar.getMeasuredHeight()) * 100.0f);
+                ObjectAnimator ofFloat2 = ObjectAnimator.ofFloat(childAt, (Property<View, Float>) View.ALPHA, 0.0f, 1.0f);
+                ofFloat2.setStartDelay(min);
+                ofFloat2.setDuration(200L);
+                ofFloat2.addUpdateListener(new ValueAnimator.AnimatorUpdateListener() { // from class: cea
+                    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+                    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+                        byte b4 = b2;
+                        rda rdaVar2 = rdaVar;
+                        switch (b4) {
+                            case 0:
+                                if (rdaVar2.m18285h1()) {
+                                    rdaVar2.invalidate();
+                                    break;
+                                }
+                                break;
+                            case 1:
+                                if (rdaVar2.m18285h1()) {
+                                    rdaVar2.invalidate();
+                                    break;
+                                }
+                                break;
+                            default:
+                                if (rdaVar2.m18285h1()) {
+                                    rdaVar2.invalidate();
+                                    break;
+                                }
+                                break;
+                        }
+                    }
+                });
+                animatorSet.playTogether(ofFloat2);
+            }
+            if (yh4Var != null && yh4Var.getParent() == null) {
+                rdaVar.addView(yh4Var);
+                z59 layoutManager = rdaVar.getLayoutManager();
+                if (layoutManager != null) {
+                    layoutManager.m33781L(yh4Var);
+                    ObjectAnimator ofFloat3 = ObjectAnimator.ofFloat(yh4Var, (Property<yh4, Float>) View.ALPHA, yh4Var.getAlpha(), 0.0f);
+                    ofFloat3.addListener(new in8(this, layoutManager));
+                    ofFloat3.addUpdateListener(new ValueAnimator.AnimatorUpdateListener() { // from class: cea
+                        @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+                        public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+                            byte b4 = b;
+                            rda rdaVar2 = rdaVar;
+                            switch (b4) {
+                                case 0:
+                                    if (rdaVar2.m18285h1()) {
+                                        rdaVar2.invalidate();
+                                        break;
+                                    }
+                                    break;
+                                case 1:
+                                    if (rdaVar2.m18285h1()) {
+                                        rdaVar2.invalidate();
+                                        break;
+                                    }
+                                    break;
+                                default:
+                                    if (rdaVar2.m18285h1()) {
+                                        rdaVar2.invalidate();
+                                        break;
+                                    }
+                                    break;
+                            }
+                        }
+                    });
+                    ofFloat3.start();
                 }
             }
         }
-    }
-
-    @Override // p000.m49
-    /* renamed from: x */
-    public final j59 mo411x(ViewGroup viewGroup, int i) {
-        nfa nfaVar = this.f12439d;
-        ckb ckbVar = nfaVar.f45446I1;
-        Context context = this.f12438c;
-        if (i == 11) {
-            C1057mi m16329H = nfa.m16329H(5, nfaVar.f45539m1, ckbVar, context);
-            m16329H.setLayoutParams(new v49(-1, -1));
-            return new r39(m16329H);
-        }
-        fu2 fu2Var = new fu2(ckbVar, context, true);
-        fu2Var.setCanPreviewGif(true);
-        return new r39(fu2Var);
-    }
-
-    @Override // p000.m49
-    /* renamed from: y */
-    public final void mo2208y(j59 j59Var) {
-        View view = j59Var.f33188a;
-        if (view instanceof fu2) {
-            ImageReceiver photoImage = ((fu2) view).getPhotoImage();
-            if (this.f12439d.f45542n0[0].f29828F == 5) {
-                photoImage.f49957u0 = true;
-                photoImage.m18009w0(false);
-            } else {
-                photoImage.f49957u0 = false;
-                photoImage.m18011x0();
-            }
-        }
+        animatorSet.start();
+        return true;
     }
 }

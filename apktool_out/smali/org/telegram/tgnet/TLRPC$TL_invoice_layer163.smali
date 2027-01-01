@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_invoice_layer163;
-.super Lorg/telegram/tgnet/TLRPC$TL_invoice;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lmyb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -23,7 +23,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_invoice;-><init>()V
+    invoke-direct {p0}, Llyb;-><init>()V
 
     .line 2
     .line 3
@@ -45,7 +45,7 @@
     move-result v0
 
     .line 5
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->flags:I
+    iput v0, p0, Llyb;->flags:I
 
     .line 6
     .line 7
@@ -60,11 +60,11 @@
     move-result v0
 
     .line 12
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->test:Z
+    iput-boolean v0, p0, Llyb;->test:Z
 
     .line 13
     .line 14
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->flags:I
+    iget v0, p0, Llyb;->flags:I
 
     .line 15
     .line 16
@@ -79,11 +79,11 @@
     move-result v0
 
     .line 21
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->name_requested:Z
+    iput-boolean v0, p0, Llyb;->name_requested:Z
 
     .line 22
     .line 23
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->flags:I
+    iget v0, p0, Llyb;->flags:I
 
     .line 24
     .line 25
@@ -98,11 +98,11 @@
     move-result v0
 
     .line 30
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->phone_requested:Z
+    iput-boolean v0, p0, Llyb;->phone_requested:Z
 
     .line 31
     .line 32
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->flags:I
+    iget v0, p0, Llyb;->flags:I
 
     .line 33
     .line 34
@@ -118,11 +118,11 @@
     move-result v0
 
     .line 40
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->email_requested:Z
+    iput-boolean v0, p0, Llyb;->email_requested:Z
 
     .line 41
     .line 42
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->flags:I
+    iget v0, p0, Llyb;->flags:I
 
     .line 43
     .line 44
@@ -138,11 +138,11 @@
     move-result v0
 
     .line 50
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->shipping_address_requested:Z
+    iput-boolean v0, p0, Llyb;->shipping_address_requested:Z
 
     .line 51
     .line 52
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->flags:I
+    iget v0, p0, Llyb;->flags:I
 
     .line 53
     .line 54
@@ -158,11 +158,11 @@
     move-result v0
 
     .line 60
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->flexible:Z
+    iput-boolean v0, p0, Llyb;->flexible:Z
 
     .line 61
     .line 62
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->flags:I
+    iget v0, p0, Llyb;->flags:I
 
     .line 63
     .line 64
@@ -178,11 +178,11 @@
     move-result v0
 
     .line 70
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->phone_to_provider:Z
+    iput-boolean v0, p0, Llyb;->phone_to_provider:Z
 
     .line 71
     .line 72
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->flags:I
+    iget v0, p0, Llyb;->flags:I
 
     .line 73
     .line 74
@@ -198,11 +198,11 @@
     move-result v0
 
     .line 80
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->email_to_provider:Z
+    iput-boolean v0, p0, Llyb;->email_to_provider:Z
 
     .line 81
     .line 82
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->flags:I
+    iget v0, p0, Llyb;->flags:I
 
     .line 83
     .line 84
@@ -218,7 +218,7 @@
     move-result v0
 
     .line 90
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->recurring:Z
+    iput-boolean v0, p0, Llyb;->recurring:Z
 
     .line 91
     .line 92
@@ -230,19 +230,19 @@
     move-result-object v0
 
     .line 96
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->currency:Ljava/lang/String;
+    iput-object v0, p0, Llyb;->currency:Ljava/lang/String;
 
     .line 97
     .line 98
-    new-instance v0, Lodb;
+    new-instance v0, Lwod;
 
     .line 99
     .line 100
-    const/16 v1, 0x11
+    const/16 v1, 0x1b
 
     .line 101
     .line 102
-    invoke-direct {v0, v1}, Lodb;-><init>(B)V
+    invoke-direct {v0, v1}, Lwod;-><init>(B)V
 
     .line 103
     .line 104
@@ -255,11 +255,11 @@
     move-result-object v0
 
     .line 109
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->prices:Ljava/util/ArrayList;
+    iput-object v0, p0, Llyb;->prices:Ljava/util/ArrayList;
 
     .line 110
     .line 111
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->flags:I
+    iget v0, p0, Llyb;->flags:I
 
     .line 112
     .line 113
@@ -287,12 +287,12 @@
     move-result-wide v2
 
     .line 125
-    iput-wide v2, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->max_tip_amount:J
+    iput-wide v2, p0, Llyb;->max_tip_amount:J
 
     .line 126
     .line 127
     :cond_0
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->flags:I
+    iget v0, p0, Llyb;->flags:I
 
     .line 128
     .line 129
@@ -316,12 +316,12 @@
     move-result-object v0
 
     .line 139
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->suggested_tip_amounts:Ljava/util/ArrayList;
+    iput-object v0, p0, Llyb;->suggested_tip_amounts:Ljava/util/ArrayList;
 
     .line 140
     .line 141
     :cond_1
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->flags:I
+    iget v0, p0, Llyb;->flags:I
 
     .line 142
     .line 143
@@ -349,7 +349,7 @@
     move-result-object p1
 
     .line 155
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->terms_url:Ljava/lang/String;
+    iput-object p1, p0, Llyb;->terms_url:Ljava/lang/String;
 
     .line 156
     .line 157
@@ -371,14 +371,14 @@
     .line 5
     .line 6
     .line 7
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->flags:I
+    iget v0, p0, Llyb;->flags:I
 
     .line 8
     .line 9
     const/4 v1, 0x1
 
     .line 10
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->test:Z
+    iget-boolean v2, p0, Llyb;->test:Z
 
     .line 11
     .line 12
@@ -390,14 +390,14 @@
     move-result v0
 
     .line 16
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->flags:I
+    iput v0, p0, Llyb;->flags:I
 
     .line 17
     .line 18
     const/4 v1, 0x2
 
     .line 19
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->name_requested:Z
+    iget-boolean v2, p0, Llyb;->name_requested:Z
 
     .line 20
     .line 21
@@ -409,14 +409,14 @@
     move-result v0
 
     .line 25
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->flags:I
+    iput v0, p0, Llyb;->flags:I
 
     .line 26
     .line 27
     const/4 v1, 0x4
 
     .line 28
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->phone_requested:Z
+    iget-boolean v2, p0, Llyb;->phone_requested:Z
 
     .line 29
     .line 30
@@ -428,7 +428,7 @@
     move-result v0
 
     .line 34
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->flags:I
+    iput v0, p0, Llyb;->flags:I
 
     .line 35
     .line 36
@@ -436,7 +436,7 @@
 
     .line 37
     .line 38
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->email_requested:Z
+    iget-boolean v2, p0, Llyb;->email_requested:Z
 
     .line 39
     .line 40
@@ -448,7 +448,7 @@
     move-result v0
 
     .line 44
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->flags:I
+    iput v0, p0, Llyb;->flags:I
 
     .line 45
     .line 46
@@ -456,7 +456,7 @@
 
     .line 47
     .line 48
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->shipping_address_requested:Z
+    iget-boolean v2, p0, Llyb;->shipping_address_requested:Z
 
     .line 49
     .line 50
@@ -468,7 +468,7 @@
     move-result v0
 
     .line 54
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->flags:I
+    iput v0, p0, Llyb;->flags:I
 
     .line 55
     .line 56
@@ -476,7 +476,7 @@
 
     .line 57
     .line 58
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->flexible:Z
+    iget-boolean v2, p0, Llyb;->flexible:Z
 
     .line 59
     .line 60
@@ -488,7 +488,7 @@
     move-result v0
 
     .line 64
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->flags:I
+    iput v0, p0, Llyb;->flags:I
 
     .line 65
     .line 66
@@ -496,7 +496,7 @@
 
     .line 67
     .line 68
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->phone_to_provider:Z
+    iget-boolean v2, p0, Llyb;->phone_to_provider:Z
 
     .line 69
     .line 70
@@ -508,7 +508,7 @@
     move-result v0
 
     .line 74
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->flags:I
+    iput v0, p0, Llyb;->flags:I
 
     .line 75
     .line 76
@@ -516,7 +516,7 @@
 
     .line 77
     .line 78
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->email_to_provider:Z
+    iget-boolean v2, p0, Llyb;->email_to_provider:Z
 
     .line 79
     .line 80
@@ -528,11 +528,11 @@
     move-result v0
 
     .line 84
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->flags:I
+    iput v0, p0, Llyb;->flags:I
 
     .line 85
     .line 86
-    iget-boolean v1, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->recurring:Z
+    iget-boolean v1, p0, Llyb;->recurring:Z
 
     .line 87
     .line 88
@@ -548,7 +548,7 @@
     move-result v0
 
     .line 94
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->flags:I
+    iput v0, p0, Llyb;->flags:I
 
     .line 95
     .line 96
@@ -557,7 +557,7 @@
     .line 97
     .line 98
     .line 99
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->currency:Ljava/lang/String;
+    iget-object v0, p0, Llyb;->currency:Ljava/lang/String;
 
     .line 100
     .line 101
@@ -566,7 +566,7 @@
     .line 102
     .line 103
     .line 104
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->prices:Ljava/util/ArrayList;
+    iget-object v0, p0, Llyb;->prices:Ljava/util/ArrayList;
 
     .line 105
     .line 106
@@ -575,7 +575,7 @@
     .line 107
     .line 108
     .line 109
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->flags:I
+    iget v0, p0, Llyb;->flags:I
 
     .line 110
     .line 111
@@ -595,7 +595,7 @@
 
     .line 118
     .line 119
-    iget-wide v3, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->max_tip_amount:J
+    iget-wide v3, p0, Llyb;->max_tip_amount:J
 
     .line 120
     .line 121
@@ -605,7 +605,7 @@
     .line 123
     .line 124
     :cond_0
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->flags:I
+    iget v0, p0, Llyb;->flags:I
 
     .line 125
     .line 126
@@ -621,7 +621,7 @@
 
     .line 131
     .line 132
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->suggested_tip_amounts:Ljava/util/ArrayList;
+    iget-object v0, p0, Llyb;->suggested_tip_amounts:Ljava/util/ArrayList;
 
     .line 133
     .line 134
@@ -631,7 +631,7 @@
     .line 136
     .line 137
     :cond_1
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->flags:I
+    iget v0, p0, Llyb;->flags:I
 
     .line 138
     .line 139
@@ -647,7 +647,7 @@
 
     .line 144
     .line 145
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_invoice;->terms_url:Ljava/lang/String;
+    iget-object p0, p0, Llyb;->terms_url:Ljava/lang/String;
 
     .line 146
     .line 147

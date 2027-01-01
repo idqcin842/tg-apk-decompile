@@ -1,6 +1,6 @@
 .class public Lorg/webrtc/PeerConnection;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -859,14 +859,14 @@
 
     .line 2
     .line 3
-    new-instance v1, La28;
+    new-instance v1, Lz38;
 
     .line 4
     .line 5
     const/4 v2, 0x1
 
     .line 6
-    invoke-direct {v1, p0, p1, v2}, La28;-><init>(Lorg/webrtc/PeerConnection;Lorg/webrtc/MediaStream;B)V
+    invoke-direct {v1, p0, p1, v2}, Lz38;-><init>(Lorg/webrtc/PeerConnection;Lorg/webrtc/MediaStream;B)V
 
     .line 7
     .line 8
@@ -931,7 +931,7 @@
 
     .line 18
     .line 19
-    invoke-static {p0}, Lwdb;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
 
     .line 20
     .line 21
@@ -950,15 +950,15 @@
 
     .line 2
     .line 3
-    new-instance v0, Lrt6;
+    new-instance v0, Ltf6;
 
     .line 4
     .line 5
-    const/16 v1, 0x12
+    const/16 v1, 0x17
 
     .line 6
     .line 7
-    invoke-direct {v0, p0, p2, v1}, Lrt6;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, p2, v1}, Ltf6;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 8
     .line 9
@@ -1019,7 +1019,7 @@
 
     .line 18
     .line 19
-    invoke-static {p0}, Lwdb;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
 
     .line 20
     .line 21
@@ -1038,15 +1038,15 @@
 
     .line 2
     .line 3
-    new-instance v0, Lrt6;
+    new-instance v0, Ltf6;
 
     .line 4
     .line 5
-    const/16 v1, 0x15
+    const/16 v1, 0x1a
 
     .line 6
     .line 7
-    invoke-direct {v0, p0, p2, v1}, Lrt6;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, p2, v1}, Ltf6;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 8
     .line 9
@@ -1107,7 +1107,7 @@
 
     .line 18
     .line 19
-    invoke-static {p0}, Lwdb;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
 
     .line 20
     .line 21
@@ -1289,7 +1289,7 @@
 
     .line 2
     .line 3
-    new-instance v0, Lz18;
+    new-instance v0, Ly38;
 
     .line 4
     .line 5
@@ -1297,7 +1297,7 @@
 
     .line 6
     .line 7
-    invoke-direct {v0, p0, v1}, Lz18;-><init>(Lorg/webrtc/PeerConnection;B)V
+    invoke-direct {v0, p0, v1}, Ly38;-><init>(Lorg/webrtc/PeerConnection;B)V
 
     .line 8
     .line 9
@@ -1667,15 +1667,15 @@
 
     .line 19
     .line 20
-    new-instance v0, Lrt6;
+    new-instance v0, Ltf6;
 
     .line 21
     .line 22
-    const/16 v1, 0x10
+    const/16 v1, 0x15
 
     .line 23
     .line 24
-    invoke-direct {v0, p0, p2, v1}, Lrt6;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, p2, v1}, Ltf6;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 25
     .line 26
@@ -1747,14 +1747,14 @@
 
     .line 2
     .line 3
-    new-instance v0, Lc28;
+    new-instance v0, Lb48;
 
     .line 4
     .line 5
     const/4 v1, 0x1
 
     .line 6
-    invoke-direct {v0, p0, p2, v1}, Lc28;-><init>(Lorg/webrtc/PeerConnection;Lorg/webrtc/RTCStatsCollectorCallback;B)V
+    invoke-direct {v0, p0, p2, v1}, Lb48;-><init>(Lorg/webrtc/PeerConnection;Lorg/webrtc/RTCStatsCollectorCallback;B)V
 
     .line 7
     .line 8
@@ -1795,14 +1795,14 @@
 
     .line 2
     .line 3
-    new-instance v0, Lc28;
+    new-instance v0, Lb48;
 
     .line 4
     .line 5
     const/4 v1, 0x0
 
     .line 6
-    invoke-direct {v0, p0, p2, v1}, Lc28;-><init>(Lorg/webrtc/PeerConnection;Lorg/webrtc/RTCStatsCollectorCallback;B)V
+    invoke-direct {v0, p0, p2, v1}, Lb48;-><init>(Lorg/webrtc/PeerConnection;Lorg/webrtc/RTCStatsCollectorCallback;B)V
 
     .line 7
     .line 8
@@ -2001,7 +2001,7 @@
 
     .line 2
     .line 3
-    new-instance v1, Lz18;
+    new-instance v1, Ly38;
 
     .line 4
     .line 5
@@ -2009,7 +2009,7 @@
 
     .line 6
     .line 7
-    invoke-direct {v1, p0, v2}, Lz18;-><init>(Lorg/webrtc/PeerConnection;B)V
+    invoke-direct {v1, p0, v2}, Ly38;-><init>(Lorg/webrtc/PeerConnection;B)V
 
     .line 8
     .line 9
@@ -2070,14 +2070,14 @@
 
     .line 2
     .line 3
-    new-instance v0, Lz18;
+    new-instance v0, Ly38;
 
     .line 4
     .line 5
     const/4 v1, 0x2
 
     .line 6
-    invoke-direct {v0, p0, v1}, Lz18;-><init>(Lorg/webrtc/PeerConnection;B)V
+    invoke-direct {v0, p0, v1}, Ly38;-><init>(Lorg/webrtc/PeerConnection;B)V
 
     .line 7
     .line 8
@@ -2568,11 +2568,11 @@
     .locals 2
 
     .line 21
-    new-instance v0, Lqr2;
+    new-instance v0, Ltr2;
 
     const/16 v1, 0x1a
 
-    invoke-direct {v0, p0, p1, p2, v1}, Lqr2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, p1, p2, v1}, Ltr2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     invoke-direct {p0, v0}, Lorg/webrtc/PeerConnection;->runWithNative(Lorg/webrtc/NativeLifecycleLock$NativeRunnable;)V
 
@@ -2583,15 +2583,15 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lrt6;
+    new-instance v0, Ltf6;
 
     .line 2
     .line 3
-    const/16 v1, 0x14
+    const/16 v1, 0x19
 
     .line 4
     .line 5
-    invoke-direct {v0, p0, p1, v1}, Lrt6;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, p1, v1}, Ltf6;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 6
     .line 7
@@ -2627,14 +2627,14 @@
     .locals 2
 
     .line 1
-    new-instance v0, La28;
+    new-instance v0, Lz38;
 
     .line 2
     .line 3
     const/4 v1, 0x2
 
     .line 4
-    invoke-direct {v0, p0, p1, v1}, La28;-><init>(Lorg/webrtc/PeerConnection;Lorg/webrtc/MediaStream;B)V
+    invoke-direct {v0, p0, p1, v1}, Lz38;-><init>(Lorg/webrtc/PeerConnection;Lorg/webrtc/MediaStream;B)V
 
     .line 5
     .line 6
@@ -2705,7 +2705,7 @@
 
     .line 6
     .line 7
-    new-instance v1, Lqr2;
+    new-instance v1, Ltr2;
 
     .line 8
     .line 9
@@ -2713,7 +2713,7 @@
 
     .line 10
     .line 11
-    invoke-direct {v1, p0, p1, p2, v2}, Lqr2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v1, p0, p1, p2, v2}, Ltr2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 12
     .line 13
@@ -2738,7 +2738,7 @@
 
     .line 22
     .line 23
-    invoke-static {p0}, Lrwc;->c(Ljava/lang/String;)V
+    invoke-static {p0}, Lomf;->j(Ljava/lang/String;)V
 
     .line 24
     .line 25
@@ -2780,11 +2780,11 @@
     :cond_0
     iget-object v0, p0, Lorg/webrtc/PeerConnection;->lifecycleLock:Lorg/webrtc/NativeLifecycleLock;
 
-    new-instance v1, Lqr2;
+    new-instance v1, Ltr2;
 
     const/16 v2, 0x1c
 
-    invoke-direct {v1, p0, p1, p2, v2}, Lqr2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v1, p0, p1, p2, v2}, Ltr2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     invoke-virtual {v0, v1}, Lorg/webrtc/NativeLifecycleLock;->call(Lorg/webrtc/NativeLifecycleLock$NativeCallable;)Ljava/lang/Object;
 
@@ -2798,7 +2798,7 @@
     :cond_1
     const-string p0, "No MediaType specified for addTransceiver."
 
-    invoke-static {p0}, Lrwc;->c(Ljava/lang/String;)V
+    invoke-static {p0}, Lomf;->j(Ljava/lang/String;)V
 
     const/4 p0, 0x0
 
@@ -2846,7 +2846,7 @@
 
     .line 11
     .line 12
-    new-instance v1, Lqr2;
+    new-instance v1, Ltr2;
 
     .line 13
     .line 14
@@ -2854,7 +2854,7 @@
 
     .line 15
     .line 16
-    invoke-direct {v1, p0, p1, p2, v2}, Lqr2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v1, p0, p1, p2, v2}, Ltr2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 17
     .line 18
@@ -2879,7 +2879,7 @@
 
     .line 27
     .line 28
-    invoke-static {p0}, Lrwc;->c(Ljava/lang/String;)V
+    invoke-static {p0}, Lomf;->j(Ljava/lang/String;)V
 
     .line 29
     .line 30
@@ -2894,14 +2894,14 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lz18;
+    new-instance v0, Ly38;
 
     .line 2
     .line 3
     const/4 v1, 0x6
 
     .line 4
-    invoke-direct {v0, p0, v1}, Lz18;-><init>(Lorg/webrtc/PeerConnection;B)V
+    invoke-direct {v0, p0, v1}, Ly38;-><init>(Lorg/webrtc/PeerConnection;B)V
 
     .line 5
     .line 6
@@ -2918,14 +2918,14 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lz18;
+    new-instance v0, Ly38;
 
     .line 2
     .line 3
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, p0, v1}, Lz18;-><init>(Lorg/webrtc/PeerConnection;B)V
+    invoke-direct {v0, p0, v1}, Ly38;-><init>(Lorg/webrtc/PeerConnection;B)V
 
     .line 5
     .line 6
@@ -2953,14 +2953,14 @@
     .locals 2
 
     .line 1
-    new-instance v0, Ld28;
+    new-instance v0, Lc48;
 
     .line 2
     .line 3
     const/4 v1, 0x1
 
     .line 4
-    invoke-direct {v0, p0, p1, p2, v1}, Ld28;-><init>(Lorg/webrtc/PeerConnection;Lorg/webrtc/SdpObserver;Lorg/webrtc/MediaConstraints;B)V
+    invoke-direct {v0, p0, p1, p2, v1}, Lc48;-><init>(Lorg/webrtc/PeerConnection;Lorg/webrtc/SdpObserver;Lorg/webrtc/MediaConstraints;B)V
 
     .line 5
     .line 6
@@ -2977,7 +2977,7 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lqr2;
+    new-instance v0, Ltr2;
 
     .line 2
     .line 3
@@ -2985,7 +2985,7 @@
 
     .line 4
     .line 5
-    invoke-direct {v0, p0, p1, p2, v1}, Lqr2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, p1, p2, v1}, Ltr2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 6
     .line 7
@@ -3012,14 +3012,14 @@
     .locals 2
 
     .line 1
-    new-instance v0, Ld28;
+    new-instance v0, Lc48;
 
     .line 2
     .line 3
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, p0, p1, p2, v1}, Ld28;-><init>(Lorg/webrtc/PeerConnection;Lorg/webrtc/SdpObserver;Lorg/webrtc/MediaConstraints;B)V
+    invoke-direct {v0, p0, p1, p2, v1}, Lc48;-><init>(Lorg/webrtc/PeerConnection;Lorg/webrtc/SdpObserver;Lorg/webrtc/MediaConstraints;B)V
 
     .line 5
     .line 6
@@ -3036,7 +3036,7 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lqr2;
+    new-instance v0, Ltr2;
 
     .line 2
     .line 3
@@ -3044,7 +3044,7 @@
 
     .line 4
     .line 5
-    invoke-direct {v0, p0, p1, p2, v1}, Lqr2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, p1, p2, v1}, Ltr2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 6
     .line 7
@@ -3133,14 +3133,14 @@
 
     .line 30
     .line 31
-    new-instance v2, La28;
+    new-instance v2, Lz38;
 
     .line 32
     .line 33
     const/4 v3, 0x3
 
     .line 34
-    invoke-direct {v2, p0, v1, v3}, La28;-><init>(Lorg/webrtc/PeerConnection;Lorg/webrtc/MediaStream;B)V
+    invoke-direct {v2, p0, v1, v3}, Lz38;-><init>(Lorg/webrtc/PeerConnection;Lorg/webrtc/MediaStream;B)V
 
     .line 35
     .line 36
@@ -3337,15 +3337,15 @@
 
     .line 131
     .line 132
-    new-instance v0, Lct7;
+    new-instance v0, Ldu7;
 
     .line 133
     .line 134
-    const/16 v1, 0xa
+    const/16 v1, 0x10
 
     .line 135
     .line 136
-    invoke-direct {v0, v1}, Lct7;-><init>(B)V
+    invoke-direct {v0, v1}, Ldu7;-><init>(B)V
 
     .line 137
     .line 138
@@ -3362,7 +3362,7 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lz18;
+    new-instance v0, Ly38;
 
     .line 2
     .line 3
@@ -3370,7 +3370,7 @@
 
     .line 4
     .line 5
-    invoke-direct {v0, p0, v1}, Lz18;-><init>(Lorg/webrtc/PeerConnection;B)V
+    invoke-direct {v0, p0, v1}, Ly38;-><init>(Lorg/webrtc/PeerConnection;B)V
 
     .line 6
     .line 7
@@ -3397,7 +3397,7 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lz18;
+    new-instance v0, Ly38;
 
     .line 2
     .line 3
@@ -3405,7 +3405,7 @@
 
     .line 4
     .line 5
-    invoke-direct {v0, p0, v1}, Lz18;-><init>(Lorg/webrtc/PeerConnection;B)V
+    invoke-direct {v0, p0, v1}, Ly38;-><init>(Lorg/webrtc/PeerConnection;B)V
 
     .line 6
     .line 7
@@ -3451,14 +3451,14 @@
     .locals 3
 
     .line 1
-    new-instance v0, Lz18;
+    new-instance v0, Ly38;
 
     .line 2
     .line 3
     const/4 v1, 0x5
 
     .line 4
-    invoke-direct {v0, p0, v1}, Lz18;-><init>(Lorg/webrtc/PeerConnection;B)V
+    invoke-direct {v0, p0, v1}, Ly38;-><init>(Lorg/webrtc/PeerConnection;B)V
 
     .line 5
     .line 6
@@ -3510,7 +3510,7 @@
     .end annotation
 
     .line 1
-    new-instance v0, Lz18;
+    new-instance v0, Ly38;
 
     .line 2
     .line 3
@@ -3518,7 +3518,7 @@
 
     .line 4
     .line 5
-    invoke-direct {v0, p0, v1}, Lz18;-><init>(Lorg/webrtc/PeerConnection;B)V
+    invoke-direct {v0, p0, v1}, Ly38;-><init>(Lorg/webrtc/PeerConnection;B)V
 
     .line 6
     .line 7
@@ -3546,14 +3546,14 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lz18;
+    new-instance v0, Ly38;
 
     .line 2
     .line 3
     const/4 v1, 0x4
 
     .line 4
-    invoke-direct {v0, p0, v1}, Lz18;-><init>(Lorg/webrtc/PeerConnection;B)V
+    invoke-direct {v0, p0, v1}, Ly38;-><init>(Lorg/webrtc/PeerConnection;B)V
 
     .line 5
     .line 6
@@ -3588,7 +3588,7 @@
     .end annotation
 
     .line 1
-    new-instance v0, Lz18;
+    new-instance v0, Ly38;
 
     .line 2
     .line 3
@@ -3596,7 +3596,7 @@
 
     .line 4
     .line 5
-    invoke-direct {v0, p0, v1}, Lz18;-><init>(Lorg/webrtc/PeerConnection;B)V
+    invoke-direct {v0, p0, v1}, Ly38;-><init>(Lorg/webrtc/PeerConnection;B)V
 
     .line 6
     .line 7
@@ -3624,11 +3624,11 @@
     .locals 2
 
     .line 21
-    new-instance v0, Lc28;
+    new-instance v0, Lb48;
 
     const/4 v1, 0x2
 
-    invoke-direct {v0, p0, p1, v1}, Lc28;-><init>(Lorg/webrtc/PeerConnection;Lorg/webrtc/RTCStatsCollectorCallback;B)V
+    invoke-direct {v0, p0, p1, v1}, Lb48;-><init>(Lorg/webrtc/PeerConnection;Lorg/webrtc/RTCStatsCollectorCallback;B)V
 
     invoke-direct {p0, v0}, Lorg/webrtc/PeerConnection;->runWithNative(Lorg/webrtc/NativeLifecycleLock$NativeRunnable;)V
 
@@ -3639,11 +3639,11 @@
     .locals 2
 
     .line 23
-    new-instance v0, Lqr2;
+    new-instance v0, Ltr2;
 
     const/16 v1, 0x16
 
-    invoke-direct {v0, p0, p1, p2, v1}, Lqr2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, p1, p2, v1}, Ltr2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     invoke-direct {p0, v0}, Lorg/webrtc/PeerConnection;->runWithNative(Lorg/webrtc/NativeLifecycleLock$NativeRunnable;)V
 
@@ -3654,11 +3654,11 @@
     .locals 2
 
     .line 22
-    new-instance v0, Lqr2;
+    new-instance v0, Ltr2;
 
     const/16 v1, 0x17
 
-    invoke-direct {v0, p0, p1, p2, v1}, Lqr2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, p1, p2, v1}, Ltr2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     invoke-direct {p0, v0}, Lorg/webrtc/PeerConnection;->runWithNative(Lorg/webrtc/NativeLifecycleLock$NativeRunnable;)V
 
@@ -3671,7 +3671,7 @@
     .end annotation
 
     .line 1
-    new-instance v0, Lqr2;
+    new-instance v0, Ltr2;
 
     .line 2
     .line 3
@@ -3679,7 +3679,7 @@
 
     .line 4
     .line 5
-    invoke-direct {v0, p0, p2, p1, v1}, Lqr2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, p2, p1, v1}, Ltr2;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 6
     .line 7
@@ -3723,7 +3723,7 @@
     .end annotation
 
     .line 1
-    new-instance v0, Lz18;
+    new-instance v0, Ly38;
 
     .line 2
     .line 3
@@ -3731,7 +3731,7 @@
 
     .line 4
     .line 5
-    invoke-direct {v0, p0, v1}, Lz18;-><init>(Lorg/webrtc/PeerConnection;B)V
+    invoke-direct {v0, p0, v1}, Ly38;-><init>(Lorg/webrtc/PeerConnection;B)V
 
     .line 6
     .line 7
@@ -3759,14 +3759,14 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lz18;
+    new-instance v0, Ly38;
 
     .line 2
     .line 3
     const/4 v1, 0x3
 
     .line 4
-    invoke-direct {v0, p0, v1}, Lz18;-><init>(Lorg/webrtc/PeerConnection;B)V
+    invoke-direct {v0, p0, v1}, Ly38;-><init>(Lorg/webrtc/PeerConnection;B)V
 
     .line 5
     .line 6
@@ -3794,7 +3794,7 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lz18;
+    new-instance v0, Ly38;
 
     .line 2
     .line 3
@@ -3802,7 +3802,7 @@
 
     .line 4
     .line 5
-    invoke-direct {v0, p0, v1}, Lz18;-><init>(Lorg/webrtc/PeerConnection;B)V
+    invoke-direct {v0, p0, v1}, Ly38;-><init>(Lorg/webrtc/PeerConnection;B)V
 
     .line 6
     .line 7
@@ -3830,15 +3830,15 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lrt6;
+    new-instance v0, Ltf6;
 
     .line 2
     .line 3
-    const/16 v1, 0x13
+    const/16 v1, 0x18
 
     .line 4
     .line 5
-    invoke-direct {v0, p0, p1, v1}, Lrt6;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, p1, v1}, Ltf6;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 6
     .line 7
@@ -3874,14 +3874,14 @@
     .locals 2
 
     .line 1
-    new-instance v0, La28;
+    new-instance v0, Lz38;
 
     .line 2
     .line 3
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, p0, p1, v1}, La28;-><init>(Lorg/webrtc/PeerConnection;Lorg/webrtc/MediaStream;B)V
+    invoke-direct {v0, p0, p1, v1}, Lz38;-><init>(Lorg/webrtc/PeerConnection;Lorg/webrtc/MediaStream;B)V
 
     .line 5
     .line 6
@@ -3902,15 +3902,15 @@
 
     .line 2
     .line 3
-    new-instance v0, Lrt6;
+    new-instance v0, Ltf6;
 
     .line 4
     .line 5
-    const/16 v1, 0xf
+    const/16 v1, 0x14
 
     .line 6
     .line 7
-    invoke-direct {v0, p0, p1, v1}, Lrt6;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, p1, v1}, Ltf6;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 8
     .line 9
@@ -3947,7 +3947,7 @@
 
     .line 24
     .line 25
-    invoke-static {p0}, Lrwc;->c(Ljava/lang/String;)V
+    invoke-static {p0}, Lomf;->j(Ljava/lang/String;)V
 
     .line 26
     .line 27
@@ -3962,14 +3962,14 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lz18;
+    new-instance v0, Ly38;
 
     .line 2
     .line 3
     const/4 v1, 0x7
 
     .line 4
-    invoke-direct {v0, p0, v1}, Lz18;-><init>(Lorg/webrtc/PeerConnection;B)V
+    invoke-direct {v0, p0, v1}, Ly38;-><init>(Lorg/webrtc/PeerConnection;B)V
 
     .line 5
     .line 6
@@ -3986,14 +3986,14 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lb28;
+    new-instance v0, La48;
 
     .line 2
     .line 3
     const/4 v1, 0x1
 
     .line 4
-    invoke-direct {v0, p0, p1, v1}, Lb28;-><init>(Lorg/webrtc/PeerConnection;ZB)V
+    invoke-direct {v0, p0, p1, v1}, La48;-><init>(Lorg/webrtc/PeerConnection;ZB)V
 
     .line 5
     .line 6
@@ -4010,14 +4010,14 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lb28;
+    new-instance v0, La48;
 
     .line 2
     .line 3
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, p0, p1, v1}, Lb28;-><init>(Lorg/webrtc/PeerConnection;ZB)V
+    invoke-direct {v0, p0, p1, v1}, La48;-><init>(Lorg/webrtc/PeerConnection;ZB)V
 
     .line 5
     .line 6
@@ -4034,7 +4034,7 @@
     .locals 6
 
     .line 1
-    new-instance v0, Lbu;
+    new-instance v0, Ltu;
 
     .line 2
     .line 3
@@ -4054,7 +4054,7 @@
     move-object v4, p3
 
     .line 9
-    invoke-direct/range {v0 .. v5}, Lbu;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct/range {v0 .. v5}, Ltu;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 10
     .line 11
@@ -4090,15 +4090,15 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lrt6;
+    new-instance v0, Ltf6;
 
     .line 2
     .line 3
-    const/16 v1, 0x11
+    const/16 v1, 0x16
 
     .line 4
     .line 5
-    invoke-direct {v0, p0, p1, v1}, Lrt6;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, p1, v1}, Ltf6;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 6
     .line 7
@@ -4134,15 +4134,15 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lrt6;
+    new-instance v0, Ltf6;
 
     .line 2
     .line 3
-    const/16 v1, 0x16
+    const/16 v1, 0x1b
 
     .line 4
     .line 5
-    invoke-direct {v0, p0, p1, v1}, Lrt6;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, p1, v1}, Ltf6;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 6
     .line 7
@@ -4159,11 +4159,11 @@
     .locals 2
 
     .line 12
-    new-instance v0, Le28;
+    new-instance v0, Ld48;
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, p1, p2, v1}, Le28;-><init>(Lorg/webrtc/PeerConnection;Lorg/webrtc/SdpObserver;Lorg/webrtc/SessionDescription;B)V
+    invoke-direct {v0, p0, p1, p2, v1}, Ld48;-><init>(Lorg/webrtc/PeerConnection;Lorg/webrtc/SdpObserver;Lorg/webrtc/SessionDescription;B)V
 
     invoke-direct {p0, v0}, Lorg/webrtc/PeerConnection;->runWithNative(Lorg/webrtc/NativeLifecycleLock$NativeRunnable;)V
 
@@ -4174,14 +4174,14 @@
     .locals 2
 
     .line 1
-    new-instance v0, Le28;
+    new-instance v0, Ld48;
 
     .line 2
     .line 3
     const/4 v1, 0x1
 
     .line 4
-    invoke-direct {v0, p0, p1, p2, v1}, Le28;-><init>(Lorg/webrtc/PeerConnection;Lorg/webrtc/SdpObserver;Lorg/webrtc/SessionDescription;B)V
+    invoke-direct {v0, p0, p1, p2, v1}, Ld48;-><init>(Lorg/webrtc/PeerConnection;Lorg/webrtc/SdpObserver;Lorg/webrtc/SessionDescription;B)V
 
     .line 5
     .line 6
@@ -4198,7 +4198,7 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lz18;
+    new-instance v0, Ly38;
 
     .line 2
     .line 3
@@ -4206,7 +4206,7 @@
 
     .line 4
     .line 5
-    invoke-direct {v0, p0, v1}, Lz18;-><init>(Lorg/webrtc/PeerConnection;B)V
+    invoke-direct {v0, p0, v1}, Ly38;-><init>(Lorg/webrtc/PeerConnection;B)V
 
     .line 6
     .line 7
@@ -4234,11 +4234,11 @@
     .locals 1
 
     .line 1
-    new-instance v0, Ljn3;
+    new-instance v0, Lwo3;
 
     .line 2
     .line 3
-    invoke-direct {v0, p1, p2, p0}, Ljn3;-><init>(IILjava/lang/Object;)V
+    invoke-direct {v0, p1, p2, p0}, Lwo3;-><init>(IILjava/lang/Object;)V
 
     .line 4
     .line 5
@@ -4274,14 +4274,14 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lz18;
+    new-instance v0, Ly38;
 
     .line 2
     .line 3
     const/4 v1, 0x1
 
     .line 4
-    invoke-direct {v0, p0, v1}, Lz18;-><init>(Lorg/webrtc/PeerConnection;B)V
+    invoke-direct {v0, p0, v1}, Ly38;-><init>(Lorg/webrtc/PeerConnection;B)V
 
     .line 5
     .line 6

@@ -1,339 +1,228 @@
 .class public final Lkq;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
-# interfaces
-.implements Landroid/widget/ListAdapter;
-.implements Landroid/widget/SpinnerAdapter;
+
+# static fields
+.field public static final b:Landroid/graphics/PorterDuff$Mode;
+
+.field public static c:Lkq;
 
 
 # instance fields
-.field public a:Landroid/widget/SpinnerAdapter;
+.field public a:Lub9;
 
-.field public b:Landroid/widget/ListAdapter;
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    sget-object v0, Landroid/graphics/PorterDuff$Mode;->SRC_IN:Landroid/graphics/PorterDuff$Mode;
+
+    .line 2
+    .line 3
+    sput-object v0, Lkq;->b:Landroid/graphics/PorterDuff$Mode;
+
+    .line 4
+    .line 5
+    return-void
+.end method
+
+.method public static declared-synchronized a()Lkq;
+    .locals 2
+
+    .line 1
+    const-class v0, Lkq;
+
+    .line 2
+    .line 3
+    monitor-enter v0
+
+    .line 4
+    :try_start_0
+    sget-object v1, Lkq;->c:Lkq;
+
+    .line 5
+    .line 6
+    if-nez v1, :cond_0
+
+    .line 7
+    .line 8
+    invoke-static {}, Lkq;->c()V
+
+    .line 9
+    .line 10
+    .line 11
+    :cond_0
+    sget-object v1, Lkq;->c:Lkq;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 12
+    .line 13
+    monitor-exit v0
+
+    .line 14
+    return-object v1
+
+    .line 15
+    :goto_0
+    :try_start_1
+    monitor-exit v0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 16
+    throw v1
+
+    .line 17
+    :catchall_0
+    move-exception v1
+
+    .line 18
+    goto :goto_0
+.end method
+
+.method public static declared-synchronized c()V
+    .locals 4
+
+    .line 1
+    const-class v0, Lkq;
+
+    .line 2
+    .line 3
+    monitor-enter v0
+
+    .line 4
+    :try_start_0
+    sget-object v1, Lkq;->c:Lkq;
+
+    .line 5
+    .line 6
+    if-nez v1, :cond_0
+
+    .line 7
+    .line 8
+    new-instance v1, Lkq;
+
+    .line 9
+    .line 10
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    .line 11
+    .line 12
+    .line 13
+    sput-object v1, Lkq;->c:Lkq;
+
+    .line 14
+    .line 15
+    invoke-static {}, Lub9;->d()Lub9;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v2
+
+    .line 19
+    iput-object v2, v1, Lkq;->a:Lub9;
+
+    .line 20
+    .line 21
+    sget-object v1, Lkq;->c:Lkq;
+
+    .line 22
+    .line 23
+    iget-object v1, v1, Lkq;->a:Lub9;
+
+    .line 24
+    .line 25
+    new-instance v2, Ljq;
+
+    .line 26
+    .line 27
+    const/4 v3, 0x0
+
+    .line 28
+    invoke-direct {v2, v3}, Ljq;-><init>(B)V
+
+    .line 29
+    .line 30
+    .line 31
+    invoke-virtual {v1, v2}, Lub9;->l(Ljq;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 32
+    .line 33
+    .line 34
+    :cond_0
+    monitor-exit v0
+
+    .line 35
+    return-void
+
+    .line 36
+    :goto_0
+    :try_start_1
+    monitor-exit v0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 37
+    throw v1
+
+    .line 38
+    :catchall_0
+    move-exception v1
+
+    .line 39
+    goto :goto_0
+.end method
 
 
 # virtual methods
-.method public final areAllItemsEnabled()Z
-    .locals 0
+.method public final declared-synchronized b(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+    .locals 1
 
     .line 1
-    iget-object p0, p0, Lkq;->b:Landroid/widget/ListAdapter;
+    monitor-enter p0
 
     .line 2
+    :try_start_0
+    iget-object v0, p0, Lkq;->a:Lub9;
+
     .line 3
-    if-eqz p0, :cond_0
-
     .line 4
-    .line 5
-    invoke-interface {p0}, Landroid/widget/ListAdapter;->areAllItemsEnabled()Z
+    invoke-virtual {v0, p1, p2}, Lub9;->g(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
+    .line 5
     .line 6
     .line 7
-    .line 8
-    move-result p0
-
-    .line 9
-    return p0
-
-    .line 10
-    :cond_0
-    const/4 p0, 0x1
-
-    .line 11
-    return p0
-.end method
-
-.method public final getCount()I
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lkq;->a:Landroid/widget/SpinnerAdapter;
-
-    .line 2
-    .line 3
-    if-nez p0, :cond_0
-
-    .line 4
-    .line 5
-    const/4 p0, 0x0
-
-    .line 6
-    return p0
-
-    .line 7
-    :cond_0
-    invoke-interface {p0}, Landroid/widget/Adapter;->getCount()I
+    move-result-object p1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 8
-    .line 9
-    .line 10
-    move-result p0
-
-    .line 11
-    return p0
-.end method
-
-.method public final getDropDownView(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lkq;->a:Landroid/widget/SpinnerAdapter;
-
-    .line 2
-    .line 3
-    if-nez p0, :cond_0
-
-    .line 4
-    .line 5
-    const/4 p0, 0x0
-
-    .line 6
-    return-object p0
-
-    .line 7
-    :cond_0
-    invoke-interface {p0, p1, p2, p3}, Landroid/widget/SpinnerAdapter;->getDropDownView(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object p0
-
-    .line 11
-    return-object p0
-.end method
-
-.method public final getItem(I)Ljava/lang/Object;
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lkq;->a:Landroid/widget/SpinnerAdapter;
-
-    .line 2
-    .line 3
-    if-nez p0, :cond_0
-
-    .line 4
-    .line 5
-    const/4 p0, 0x0
-
-    .line 6
-    return-object p0
-
-    .line 7
-    :cond_0
-    invoke-interface {p0, p1}, Landroid/widget/Adapter;->getItem(I)Ljava/lang/Object;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object p0
-
-    .line 11
-    return-object p0
-.end method
-
-.method public final getItemId(I)J
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lkq;->a:Landroid/widget/SpinnerAdapter;
-
-    .line 2
-    .line 3
-    if-nez p0, :cond_0
-
-    .line 4
-    .line 5
-    const-wide/16 p0, -0x1
-
-    .line 6
-    .line 7
-    return-wide p0
-
-    .line 8
-    :cond_0
-    invoke-interface {p0, p1}, Landroid/widget/Adapter;->getItemId(I)J
+    monitor-exit p0
 
     .line 9
+    return-object p1
+
     .line 10
+    :goto_0
+    :try_start_1
+    monitor-exit p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
     .line 11
-    move-result-wide p0
+    throw p1
 
     .line 12
-    return-wide p0
-.end method
-
-.method public final getItemViewType(I)I
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x0
-
-    .line 2
-    return p0
-.end method
-
-.method public final getView(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1, p2, p3}, Lkq;->getDropDownView(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public final getViewTypeCount()I
-    .locals 0
-
-    .line 1
-    const/4 p0, 0x1
-
-    .line 2
-    return p0
-.end method
-
-.method public final hasStableIds()Z
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lkq;->a:Landroid/widget/SpinnerAdapter;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-interface {p0}, Landroid/widget/Adapter;->hasStableIds()Z
-
-    .line 6
-    .line 7
-    .line 8
-    move-result p0
-
-    .line 9
-    if-eqz p0, :cond_0
-
-    .line 10
-    .line 11
-    const/4 p0, 0x1
-
-    .line 12
-    return p0
+    :catchall_0
+    move-exception p1
 
     .line 13
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 14
-    return p0
-.end method
-
-.method public final isEmpty()Z
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Lkq;->getCount()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    if-nez p0, :cond_0
-
-    .line 6
-    .line 7
-    const/4 p0, 0x1
-
-    .line 8
-    return p0
-
-    .line 9
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 10
-    return p0
-.end method
-
-.method public final isEnabled(I)Z
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lkq;->b:Landroid/widget/ListAdapter;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-interface {p0, p1}, Landroid/widget/ListAdapter;->isEnabled(I)Z
-
-    .line 6
-    .line 7
-    .line 8
-    move-result p0
-
-    .line 9
-    return p0
-
-    .line 10
-    :cond_0
-    const/4 p0, 0x1
-
-    .line 11
-    return p0
-.end method
-
-.method public final registerDataSetObserver(Landroid/database/DataSetObserver;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lkq;->a:Landroid/widget/SpinnerAdapter;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-interface {p0, p1}, Landroid/widget/Adapter;->registerDataSetObserver(Landroid/database/DataSetObserver;)V
-
-    .line 6
-    .line 7
-    .line 8
-    :cond_0
-    return-void
-.end method
-
-.method public final unregisterDataSetObserver(Landroid/database/DataSetObserver;)V
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lkq;->a:Landroid/widget/SpinnerAdapter;
-
-    .line 2
-    .line 3
-    if-eqz p0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-interface {p0, p1}, Landroid/widget/Adapter;->unregisterDataSetObserver(Landroid/database/DataSetObserver;)V
-
-    .line 6
-    .line 7
-    .line 8
-    :cond_0
-    return-void
+    goto :goto_0
 .end method

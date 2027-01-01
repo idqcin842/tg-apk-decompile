@@ -13,53 +13,53 @@ import android.view.animation.DecelerateInterpolator;
 import android.widget.FrameLayout;
 import java.io.File;
 import org.telegram.messenger.camera.CameraController;
-import p000.AbstractC1097nl;
-import p000.cga;
-import p000.k22;
-import p000.n0d;
-import p000.s76;
-import p000.tga;
-import p000.uga;
+import p000.AbstractC0361gm;
+import p000.aha;
+import p000.f1a;
+import p000.g22;
+import p000.rpf;
+import p000.x96;
+import p000.zga;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 public class ShutterButton extends View {
 
     /* renamed from: a */
-    public Drawable f52044a;
+    public Drawable f53790a;
 
     /* renamed from: b */
-    public DecelerateInterpolator f52045b;
+    public DecelerateInterpolator f53791b;
 
     /* renamed from: c */
-    public Paint f52046c;
+    public Paint f53792c;
 
     /* renamed from: d */
-    public Paint f52047d;
+    public Paint f53793d;
 
     /* renamed from: e */
-    public tga f52048e;
+    public zga f53794e;
 
     /* renamed from: f */
-    public uga f52049f;
+    public aha f53795f;
 
     /* renamed from: h */
-    public boolean f52050h;
+    public boolean f53796h;
 
     /* renamed from: n */
-    public float f52051n;
+    public float f53797n;
 
     /* renamed from: r */
-    public long f52052r;
+    public long f53798r;
 
     /* renamed from: s */
-    public long f52053s;
+    public long f53799s;
 
     /* renamed from: w */
-    public boolean f52054w;
+    public boolean f53800w;
 
     /* renamed from: x */
-    public cga f52055x;
+    public f1a f53801x;
 
     private void setHighlighted(boolean z) {
         AnimatorSet animatorSet = new AnimatorSet();
@@ -72,43 +72,43 @@ public class ShutterButton extends View {
             animatorSet.setStartDelay(40L);
         }
         animatorSet.setDuration(120L);
-        animatorSet.setInterpolator(this.f52045b);
+        animatorSet.setInterpolator(this.f53791b);
         animatorSet.start();
     }
 
     /* renamed from: a */
-    public final void m19222a(uga ugaVar) {
-        if (this.f52049f != ugaVar) {
-            this.f52049f = ugaVar;
-            this.f52052r = System.currentTimeMillis();
-            this.f52053s = 0L;
-            if (this.f52049f != uga.f72977b) {
-                this.f52051n = 0.0f;
+    public final void m20188a(aha ahaVar) {
+        if (this.f53795f != ahaVar) {
+            this.f53795f = ahaVar;
+            this.f53798r = System.currentTimeMillis();
+            this.f53799s = 0L;
+            if (this.f53795f != aha.f1625b) {
+                this.f53797n = 0.0f;
             }
             invalidate();
         }
     }
 
-    public tga getDelegate() {
-        return this.f52048e;
+    public zga getDelegate() {
+        return this.f53794e;
     }
 
-    public uga getState() {
-        return this.f52049f;
+    public aha getState() {
+        return this.f53795f;
     }
 
     @Override // android.view.View
     public final void onDraw(Canvas canvas) {
-        Paint paint = this.f52047d;
-        Paint paint2 = this.f52046c;
+        Paint paint = this.f53793d;
+        Paint paint2 = this.f53792c;
         int measuredWidth = getMeasuredWidth() / 2;
         int measuredHeight = getMeasuredHeight() / 2;
-        Drawable drawable = this.f52044a;
-        drawable.setBounds(measuredWidth - AbstractC1097nl.m16645M(36.0f), measuredHeight - AbstractC1097nl.m16645M(36.0f), AbstractC1097nl.m16645M(36.0f) + measuredWidth, AbstractC1097nl.m16645M(36.0f) + measuredHeight);
+        Drawable drawable = this.f53790a;
+        drawable.setBounds(measuredWidth - AbstractC0361gm.m8796M(36.0f), measuredHeight - AbstractC0361gm.m8796M(36.0f), AbstractC0361gm.m8796M(36.0f) + measuredWidth, AbstractC0361gm.m8796M(36.0f) + measuredHeight);
         drawable.draw(canvas);
-        if (!this.f52050h && getScaleX() == 1.0f) {
-            if (this.f52051n != 0.0f) {
-                this.f52051n = 0.0f;
+        if (!this.f53796h && getScaleX() == 1.0f) {
+            if (this.f53797n != 0.0f) {
+                this.f53797n = 0.0f;
                 return;
             }
             return;
@@ -117,31 +117,31 @@ public class ShutterButton extends View {
         paint2.setAlpha((int) (255.0f * scaleX));
         float f = measuredWidth;
         float f2 = measuredHeight;
-        canvas.drawCircle(f, f2, AbstractC1097nl.m16645M(26.0f), paint2);
-        uga ugaVar = this.f52049f;
-        float f3 = this.f52051n;
-        if (ugaVar != uga.f72977b) {
+        canvas.drawCircle(f, f2, AbstractC0361gm.m8796M(26.0f), paint2);
+        aha ahaVar = this.f53795f;
+        float f3 = this.f53797n;
+        if (ahaVar != aha.f1625b) {
             if (f3 != 0.0f) {
-                canvas.drawCircle(f, f2, AbstractC1097nl.m16645M(26.5f) * scaleX, paint);
+                canvas.drawCircle(f, f2, AbstractC0361gm.m8796M(26.5f) * scaleX, paint);
                 return;
             }
             return;
         }
         if (f3 != 1.0f) {
-            long abs = Math.abs(System.currentTimeMillis() - this.f52052r);
+            long abs = Math.abs(System.currentTimeMillis() - this.f53798r);
             if (abs > 17) {
                 abs = 17;
             }
-            long j = this.f52053s + abs;
-            this.f52053s = j;
+            long j = this.f53799s + abs;
+            this.f53799s = j;
             if (j > 120) {
-                this.f52053s = 120L;
+                this.f53799s = 120L;
                 j = 120;
             }
-            this.f52051n = this.f52045b.getInterpolation(j / 120.0f);
+            this.f53797n = this.f53791b.getInterpolation(j / 120.0f);
             invalidate();
         }
-        canvas.drawCircle(f, f2, AbstractC1097nl.m16645M(26.5f) * scaleX * this.f52051n, paint);
+        canvas.drawCircle(f, f2, AbstractC0361gm.m8796M(26.5f) * scaleX * this.f53797n, paint);
     }
 
     @Override // android.view.View
@@ -150,13 +150,13 @@ public class ShutterButton extends View {
         accessibilityNodeInfo.setClassName("android.widget.Button");
         accessibilityNodeInfo.setClickable(true);
         accessibilityNodeInfo.setLongClickable(true);
-        accessibilityNodeInfo.addAction(new AccessibilityNodeInfo.AccessibilityAction(AccessibilityNodeInfo.AccessibilityAction.ACTION_CLICK.getId(), s76.m24195M0(2131754922, null)));
-        accessibilityNodeInfo.addAction(new AccessibilityNodeInfo.AccessibilityAction(AccessibilityNodeInfo.AccessibilityAction.ACTION_LONG_CLICK.getId(), s76.m24195M0(2131754924, null)));
+        accessibilityNodeInfo.addAction(new AccessibilityNodeInfo.AccessibilityAction(AccessibilityNodeInfo.AccessibilityAction.ACTION_CLICK.getId(), x96.m31732M0(2131754922, null)));
+        accessibilityNodeInfo.addAction(new AccessibilityNodeInfo.AccessibilityAction(AccessibilityNodeInfo.AccessibilityAction.ACTION_LONG_CLICK.getId(), x96.m31732M0(2131754924, null)));
     }
 
     @Override // android.view.View
     public final void onMeasure(int i, int i2) {
-        setMeasuredDimension(AbstractC1097nl.m16645M(84.0f), AbstractC1097nl.m16645M(84.0f));
+        setMeasuredDimension(AbstractC0361gm.m8796M(84.0f), AbstractC0361gm.m8796M(84.0f));
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:31:0x006a, code lost:
@@ -174,22 +174,22 @@ public class ShutterButton extends View {
     public final boolean onTouchEvent(MotionEvent motionEvent) {
         float f;
         float f2;
-        cga cgaVar = this.f52055x;
+        f1a f1aVar = this.f53801x;
         float x = motionEvent.getX();
         float y = motionEvent.getY();
         int action = motionEvent.getAction();
         if (action == 0) {
-            AbstractC1097nl.m16744f3(cgaVar, 800L);
-            this.f52050h = true;
-            this.f52054w = true;
+            AbstractC0361gm.m8914i3(f1aVar, 800L);
+            this.f53796h = true;
+            this.f53800w = true;
             setHighlighted(true);
             return true;
         }
         if (action == 1) {
             setHighlighted(false);
-            AbstractC1097nl.m16800r(cgaVar);
-            if (this.f52054w) {
-                ((k22) this.f52048e).m13705a();
+            AbstractC0361gm.m8955r(f1aVar);
+            if (this.f53800w) {
+                ((g22) this.f53794e).m7619a();
             }
         } else if (action == 2) {
             if (x >= 0.0f && x <= getMeasuredWidth()) {
@@ -198,10 +198,10 @@ public class ShutterButton extends View {
             if (y >= 0.0f && y <= getMeasuredHeight()) {
                 y = 0.0f;
             }
-            k22 k22Var = (k22) this.f52048e;
-            ChatAttachAlertPhotoLayout chatAttachAlertPhotoLayout = k22Var.f35643e;
-            n0d n0dVar = chatAttachAlertPhotoLayout.f51512x0;
-            FrameLayout frameLayout = k22Var.f35642d;
+            g22 g22Var = (g22) this.f53794e;
+            ChatAttachAlertPhotoLayout chatAttachAlertPhotoLayout = g22Var.f19881e;
+            rpf rpfVar = chatAttachAlertPhotoLayout.f53153A0;
+            FrameLayout frameLayout = g22Var.f19880d;
             if (frameLayout.getWidth() < frameLayout.getHeight()) {
                 f2 = x;
                 f = y;
@@ -209,52 +209,52 @@ public class ShutterButton extends View {
                 f = x;
                 f2 = y;
             }
-            if (k22Var.f35640b || Math.abs(f2) <= Math.abs(f)) {
+            if (g22Var.f19878b || Math.abs(f2) <= Math.abs(f)) {
                 if (f < 0.0f) {
-                    boolean z = ChatAttachAlertPhotoLayout.f51411J1;
-                    chatAttachAlertPhotoLayout.m19092M0(true);
-                    n0dVar.m16039b(true, (-f) / AbstractC1097nl.m16645M(200.0f));
-                    k22Var.f35640b = true;
+                    boolean z = ChatAttachAlertPhotoLayout.f53147T1;
+                    chatAttachAlertPhotoLayout.m20052S0(true);
+                    rpfVar.m26284b(true, (-f) / AbstractC0361gm.m8796M(200.0f));
+                    g22Var.f19878b = true;
                     return true;
                 }
-                if (k22Var.f35640b) {
-                    n0dVar.m16039b(true, 0.0f);
+                if (g22Var.f19878b) {
+                    rpfVar.m26284b(true, 0.0f);
                 }
                 if (x == 0.0f && y == 0.0f) {
-                    k22Var.f35640b = false;
+                    g22Var.f19878b = false;
                 }
-                if (!k22Var.f35640b) {
+                if (!g22Var.f19878b) {
                     if (x == 0.0f) {
                     }
-                    AbstractC1097nl.m16800r(cgaVar);
-                    if (this.f52049f == uga.f72977b) {
-                        this.f52054w = false;
+                    AbstractC0361gm.m8955r(f1aVar);
+                    if (this.f53795f == aha.f1625b) {
+                        this.f53800w = false;
                         setHighlighted(false);
-                        k22 k22Var2 = (k22) this.f52048e;
-                        ChatAttachAlertPhotoLayout chatAttachAlertPhotoLayout2 = k22Var2.f35643e;
-                        File file = k22Var2.f35639a;
+                        g22 g22Var2 = (g22) this.f53794e;
+                        ChatAttachAlertPhotoLayout chatAttachAlertPhotoLayout2 = g22Var2.f19881e;
+                        File file = g22Var2.f19877a;
                         if (file != null) {
                             file.delete();
-                            k22Var2.f35639a = null;
+                            g22Var2.f19877a = null;
                         }
-                        boolean z2 = ChatAttachAlertPhotoLayout.f51411J1;
-                        chatAttachAlertPhotoLayout2.m19085E0();
-                        CameraController.getInstance().stopVideoRecording(chatAttachAlertPhotoLayout2.f51474e0.getCameraSession(), true);
-                        m19222a(uga.f72976a);
+                        boolean z2 = ChatAttachAlertPhotoLayout.f53147T1;
+                        chatAttachAlertPhotoLayout2.m20045K0();
+                        CameraController.getInstance().stopVideoRecording(chatAttachAlertPhotoLayout2.f53223h0.getCameraSession(), true);
+                        m20188a(aha.f1624a);
                         return true;
                     }
                 }
             }
         } else if (action == 3) {
             setHighlighted(false);
-            this.f52050h = false;
+            this.f53796h = false;
             return true;
         }
         return true;
     }
 
-    public void setDelegate(tga tgaVar) {
-        this.f52048e = tgaVar;
+    public void setDelegate(zga zgaVar) {
+        this.f53794e = zgaVar;
     }
 
     @Override // android.view.View

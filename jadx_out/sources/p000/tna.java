@@ -1,78 +1,31 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class tna implements Runnable {
+import android.os.Build;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class tna implements gy4, hy4 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f70911a;
+    public final /* synthetic */ aoa f72809a;
 
-    /* renamed from: b */
-    public final /* synthetic */ fra f70912b;
-
-    /* renamed from: c */
-    public final /* synthetic */ long f70913c;
-
-    public /* synthetic */ tna(fra fraVar, long j, byte b) {
-        this.f70911a = b;
-        this.f70912b = fraVar;
-        this.f70913c = j;
+    @Override // p000.hy4
+    /* renamed from: g */
+    public final int mo6780g() {
+        return this.f72809a.m1384U0();
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f70911a;
-        byte b2 = 1;
-        long j = this.f70913c;
-        fra fraVar = this.f70912b;
-        switch (b) {
-            case 0:
-                fraVar.m7827T1(j);
-                break;
-            case 1:
-                fraVar.m7827T1(j);
-                break;
-            case 2:
-                qna qnaVar = fraVar.f19482o3;
-                fraVar.m7874u2(1, true, null);
-                if (j > 0) {
-                    AbstractC1097nl.m16800r(qnaVar);
-                    AbstractC1097nl.m16739e3(qnaVar);
-                    break;
-                }
-                break;
-            case 3:
-                fraVar.m7827T1(j);
-                break;
-            case 4:
-                fraVar.m7827T1(j);
-                break;
-            case 5:
-                iva ivaVar = new iva(fraVar.getContext(), fraVar.f40306H0, this.f70913c, 10, null, new woa(fraVar, new boolean[]{false}, b2), 0L);
-                ivaVar.setOnDismissListener(new yoa(fraVar, (byte) 0));
-                ivaVar.show();
-                break;
-            case 6:
-                fraVar.m7823P1(j);
-                break;
-            case 7:
-                fraVar.m7827T1(j);
-                break;
-            case 8:
-                fraVar.m7823P1(j);
-                break;
-            case 9:
-                fraVar.m7827T1(j);
-                break;
-            case 10:
-                fraVar.m7823P1(j);
-                break;
-            case 11:
-                fraVar.m7827T1(j);
-                break;
-            default:
-                fraVar.m7823P1(j);
-                break;
+    @Override // p000.gy4
+    /* renamed from: s */
+    public final void mo9335s(int i) {
+        aoa aoaVar = this.f72809a;
+        un3 un3Var = aoaVar.f2874l2;
+        if (Build.VERSION.SDK_INT < 31 || un3Var == null) {
+            return;
         }
+        if (dfg.m4862a(i, 4)) {
+            un3Var.m29252h(aoaVar.f6386Y0.m14980e());
+        }
+        un3Var.m29249e(aoaVar.f2879q2, aoaVar.f6392b.getWidth(), aoaVar.f6392b.getHeight());
     }
 }

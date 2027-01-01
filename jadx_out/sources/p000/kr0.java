@@ -1,119 +1,72 @@
 package p000;
 
-import android.content.DialogInterface;
-import java.util.Arrays;
-import org.telegram.tgnet.p005tl.TL_wallet;
+import android.app.Activity;
+import android.graphics.PorterDuff;
+import android.graphics.PorterDuffColorFilter;
+import android.graphics.drawable.ShapeDrawable;
+import android.widget.FrameLayout;
+import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
+import org.telegram.tgnet.p005tl.TL_bots;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class kr0 implements DialogInterface.OnDismissListener {
-
+public abstract class kr0 {
+    /* JADX WARN: Multi-variable type inference failed */
     /* renamed from: a */
-    public final /* synthetic */ byte f37561a;
-
-    /* renamed from: b */
-    public final /* synthetic */ boolean[] f37562b;
-
-    /* renamed from: c */
-    public final /* synthetic */ Object f37563c;
-
-    /* renamed from: d */
-    public final /* synthetic */ Object f37564d;
-
-    /* renamed from: e */
-    public final /* synthetic */ Object f37565e;
-
-    public /* synthetic */ kr0(ps0 ps0Var, boolean[] zArr, ms0 ms0Var, String str) {
-        this.f37561a = (byte) 0;
-        this.f37563c = ps0Var;
-        this.f37562b = zArr;
-        this.f37564d = ms0Var;
-        this.f37565e = str;
-    }
-
-    @Override // android.content.DialogInterface.OnDismissListener
-    public final void onDismiss(DialogInterface dialogInterface) {
-        byte b = this.f37561a;
-        Object obj = this.f37565e;
-        Object obj2 = this.f37564d;
-        boolean[] zArr = this.f37562b;
-        Object obj3 = this.f37563c;
-        switch (b) {
-            case 0:
-                ps0 ps0Var = (ps0) obj3;
-                ms0 ms0Var = (ms0) obj2;
-                String str = (String) obj;
-                if (!zArr[0]) {
-                    zArr[0] = true;
-                    ps0Var.m22097u(ms0Var, "requested_chat_failed", ps0.m22062x(str, "req_id"));
-                    break;
-                }
-                break;
-            case 1:
-                TL_wallet.inputTonConnectOauthSession[] inputtonconnectoauthsessionArr = (TL_wallet.inputTonConnectOauthSession[]) obj3;
-                lu0[] lu0VarArr = (lu0[]) obj2;
-                lu0[] lu0VarArr2 = (lu0[]) obj;
-                zArr[0] = true;
-                TL_wallet.inputTonConnectOauthSession inputtonconnectoauthsession = inputtonconnectoauthsessionArr[0];
-                if (inputtonconnectoauthsession != null) {
-                    Arrays.fill(inputtonconnectoauthsession.challenge_answer, (byte) 0);
-                    inputtonconnectoauthsessionArr[0] = null;
-                }
-                lu0 lu0Var = lu0VarArr[0];
-                if (lu0Var != null) {
-                    lu0Var.dismiss();
-                    lu0VarArr[0] = null;
-                }
-                go7.f24580a = null;
-                lu0 lu0Var2 = lu0VarArr2[0];
-                if (lu0Var2 != null) {
-                    lu0Var2.dismiss();
-                    lu0VarArr2[0] = null;
-                    break;
-                }
-                break;
-            case 2:
-                v8c v8cVar = (v8c) obj3;
-                boolean[] zArr2 = (boolean[]) obj2;
-                v8c v8cVar2 = (v8c) obj;
-                if (v8cVar != null && !zArr[0]) {
-                    v8cVar.mo82a(Boolean.FALSE);
-                    if (!zArr2[0] && v8cVar2 != null) {
-                        v8cVar2.mo82a("cancelled");
-                        zArr2[0] = true;
-                        break;
-                    }
-                }
-                break;
-            default:
-                v8c v8cVar3 = (v8c) obj3;
-                boolean[] zArr3 = (boolean[]) obj2;
-                o8c o8cVar = (o8c) obj;
-                if (v8cVar3 != null && !zArr[0]) {
-                    v8cVar3.mo82a(Boolean.FALSE);
-                    if (!zArr3[0]) {
-                        o8cVar.mo1633a("cancelled", 0L);
-                        zArr3[0] = true;
-                        break;
-                    }
-                }
-                break;
+    public static void m14775a(Activity activity, int i, long j, long j2, TL_bots.BotVerifierSettings botVerifierSettings, fr0 fr0Var) {
+        String str;
+        kjb kjbVar;
+        if (j2 >= 0) {
+            ioc m25713b2 = ra7.m25539w1(i).m25713b2(Long.valueOf(j2));
+            str = eve.m6521l(m25713b2);
+            kjbVar = m25713b2;
+        } else {
+            kjb m25636O0 = ra7.m25539w1(i).m25636O0(Long.valueOf(-j2));
+            if (m25636O0 == null) {
+                str = "";
+                kjbVar = m25636O0;
+            } else {
+                str = m25636O0.title;
+                kjbVar = m25636O0;
+            }
         }
-    }
-
-    public /* synthetic */ kr0(pta ptaVar, v8c v8cVar, boolean[] zArr, boolean[] zArr2, Object obj, byte b) {
-        this.f37561a = b;
-        this.f37563c = v8cVar;
-        this.f37562b = zArr;
-        this.f37564d = zArr2;
-        this.f37565e = obj;
-    }
-
-    public /* synthetic */ kr0(boolean[] zArr, TL_wallet.inputTonConnectOauthSession[] inputtonconnectoauthsessionArr, lu0[] lu0VarArr, lu0[] lu0VarArr2) {
-        this.f37561a = (byte) 1;
-        this.f37562b = zArr;
-        this.f37563c = inputtonconnectoauthsessionArr;
-        this.f37564d = lu0VarArr;
-        this.f37565e = lu0VarArr2;
+        FrameLayout frameLayout = new FrameLayout(activity);
+        FrameLayout frameLayout2 = new FrameLayout(activity);
+        int m8796M = AbstractC0361gm.m8796M(28.0f);
+        int m8796M2 = AbstractC0361gm.m8796M(28.0f);
+        int i2 = w7e.f81204Li;
+        ShapeDrawable m30835a0 = w7e.m30835a0(m8796M, m8796M2, w7e.m30898v0(null, i2, false));
+        v8e m33876L = z8e.m33876L(i2);
+        frameLayout2.setBackground(m30835a0);
+        z8e.m33902j(frameLayout2, m30835a0, m33876L, null, null);
+        mc0 mc0Var = new mc0(activity);
+        mc0Var.setRoundRadius(AbstractC0361gm.m8796M(28.0f));
+        ca0 ca0Var = new ca0((s7e) null);
+        ca0Var.m3279n(kjbVar);
+        mc0Var.m16312g(kjbVar, ca0Var);
+        frameLayout2.addView(mc0Var, zch.m33989e(28, 28, 51));
+        mc0 mc0Var2 = new mc0(activity);
+        mc0Var2.setEmojiColorFilter(new PorterDuffColorFilter(w7e.m30898v0(null, w7e.f81995t9, false), PorterDuff.Mode.SRC_IN));
+        mc0Var2.setAnimatedEmojiDrawable(C1651vm.m30186m(i, botVerifierSettings.icon, null, 3));
+        frameLayout2.addView(mc0Var2, zch.m33988d(20, 20.0f, 19, 34.0f, 0.0f, 0.0f, 0.0f));
+        dja djaVar = new dja(activity);
+        z8e.m33886V(djaVar, w7e.f81608d5, null);
+        djaVar.setTextSize(13);
+        djaVar.setEllipsizeByGradient(true);
+        djaVar.mo4987l(str, false);
+        djaVar.setWidthWrapContent(true);
+        frameLayout2.addView(djaVar, zch.m33988d(-2, -2.0f, 19, 57.0f, 0.0f, 10.0f, 0.0f));
+        frameLayout.addView(frameLayout2, zch.m33988d(-2, -2.0f, 17, 16.0f, 0.0f, 16.0f, 0.0f));
+        boolean[] zArr = new boolean[1];
+        AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(activity);
+        String m31732M0 = x96.m31732M0(2131752940, null);
+        DialogC1643ve dialogC1643ve = alertDialog$Builder.f52302a;
+        dialogC1643ve.f78612V = m31732M0;
+        dialogC1643ve.f78616X = x96.m31732M0(j2 >= 0 ? 2131752941 : 2131752942, null);
+        alertDialog$Builder.m19732n(frameLayout);
+        alertDialog$Builder.m19725g(x96.m31732M0(2131752532, null), null);
+        alertDialog$Builder.m19728j(x96.m31732M0(2131745885, null), new ir0(zArr, i, j, j2, fr0Var));
+        alertDialog$Builder.m19721c(-1);
+        alertDialog$Builder.m19733o();
     }
 }

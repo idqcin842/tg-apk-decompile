@@ -1,15 +1,15 @@
 package androidx.car.app.model;
 
-import p000.kp7;
-import p000.opb;
+import p000.gde;
+import p000.lr7;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class Toggle {
     private final boolean mIsChecked;
     private final boolean mIsEnabled;
-    private final kp7 mOnCheckedChangeDelegate;
+    private final lr7 mOnCheckedChangeDelegate;
 
     private Toggle() {
         this.mOnCheckedChangeDelegate = null;
@@ -28,10 +28,10 @@ public final class Toggle {
         return this.mIsChecked == toggle.mIsChecked && this.mIsEnabled == toggle.mIsEnabled;
     }
 
-    public kp7 getOnCheckedChangeDelegate() {
-        kp7 kp7Var = this.mOnCheckedChangeDelegate;
-        Objects.requireNonNull(kp7Var);
-        return kp7Var;
+    public lr7 getOnCheckedChangeDelegate() {
+        lr7 lr7Var = this.mOnCheckedChangeDelegate;
+        Objects.requireNonNull(lr7Var);
+        return lr7Var;
     }
 
     public int hashCode() {
@@ -50,7 +50,7 @@ public final class Toggle {
         return "[ isChecked: " + this.mIsChecked + ", isEnabled: " + this.mIsEnabled + "]";
     }
 
-    public Toggle(opb opbVar) {
+    public Toggle(gde gdeVar) {
         throw null;
     }
 }

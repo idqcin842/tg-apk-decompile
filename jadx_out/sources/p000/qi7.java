@@ -1,126 +1,86 @@
 package p000;
 
-import android.view.ViewGroup;
-import android.widget.FrameLayout;
-import android.widget.ImageView;
-import android.widget.LinearLayout;
-import android.widget.TextView;
-import java.util.ArrayList;
-import java.util.HashMap;
-import java.util.HashSet;
-import java.util.IdentityHashMap;
-import org.telegram.messenger.Utilities;
-import org.telegram.tgnet.p005tl.TL_feed;
+import android.graphics.Rect;
+import android.os.Bundle;
+import android.view.View;
+import android.view.accessibility.AccessibilityEvent;
+import android.view.accessibility.AccessibilityNodeInfo;
+import android.widget.ScrollView;
+import androidx.core.widget.NestedScrollView;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class qi7 {
-
-    /* renamed from: A */
-    public boolean f59892A;
-
-    /* renamed from: B */
-    public boolean f59893B;
-
-    /* renamed from: C */
-    public boolean f59894C;
-
-    /* renamed from: D */
-    public boolean f59895D;
-
-    /* renamed from: E */
-    public boolean f59896E;
-
-    /* renamed from: F */
-    public long f59897F;
-
-    /* renamed from: G */
-    public TL_feed.FeedPosition f59898G;
-
-    /* renamed from: H */
-    public TL_feed.FeedPosition f59899H;
-
-    /* renamed from: I */
-    public ci7 f59900I;
-
-    /* renamed from: g */
-    public pi7 f59908g;
-
-    /* renamed from: h */
-    public ds6 f59909h;
-
-    /* renamed from: i */
-    public ji7 f59910i;
-
-    /* renamed from: j */
-    public FrameLayout f59911j;
-
-    /* renamed from: k */
-    public si7 f59912k;
-
-    /* renamed from: l */
-    public LinearLayout f59913l;
-
-    /* renamed from: m */
-    public ImageView f59914m;
-
-    /* renamed from: n */
-    public TextView f59915n;
-
-    /* renamed from: o */
-    public Boolean f59916o;
-
-    /* renamed from: p */
-    public ViewGroup f59917p;
-
-    /* renamed from: q */
-    public fg4 f59918q;
-
-    /* renamed from: s */
-    public boolean f59920s;
-
-    /* renamed from: t */
-    public boolean f59921t;
-
-    /* renamed from: u */
-    public boolean f59922u;
-
-    /* renamed from: v */
-    public boolean f59923v;
-
-    /* renamed from: w */
-    public boolean f59924w;
-
-    /* renamed from: x */
-    public boolean f59925x;
-
-    /* renamed from: y */
-    public boolean f59926y;
-
-    /* renamed from: z */
-    public boolean f59927z;
-
-    /* renamed from: a */
-    public final ArrayList f59902a = new ArrayList();
-
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class qi7 extends C1409p4 {
+    @Override // p000.C1409p4
     /* renamed from: b */
-    public final HashSet f59903b = new HashSet();
+    public final void mo22340b(View view, AccessibilityEvent accessibilityEvent) {
+        super.mo22340b(view, accessibilityEvent);
+        NestedScrollView nestedScrollView = (NestedScrollView) view;
+        accessibilityEvent.setClassName(ScrollView.class.getName());
+        accessibilityEvent.setScrollable(nestedScrollView.getScrollRange() > 0);
+        accessibilityEvent.setScrollX(nestedScrollView.getScrollX());
+        accessibilityEvent.setScrollY(nestedScrollView.getScrollY());
+        accessibilityEvent.setMaxScrollX(nestedScrollView.getScrollX());
+        accessibilityEvent.setMaxScrollY(nestedScrollView.getScrollRange());
+    }
 
+    @Override // p000.C1409p4
     /* renamed from: c */
-    public final IdentityHashMap f59904c = new IdentityHashMap();
+    public final void mo4427c(View view, C1559t4 c1559t4) {
+        int scrollRange;
+        AccessibilityNodeInfo accessibilityNodeInfo = c1559t4.f71125a;
+        this.f57913a.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo);
+        NestedScrollView nestedScrollView = (NestedScrollView) view;
+        c1559t4.m27553i("android.widget.ScrollView");
+        if (!nestedScrollView.isEnabled() || (scrollRange = nestedScrollView.getScrollRange()) <= 0) {
+            return;
+        }
+        accessibilityNodeInfo.setScrollable(true);
+        if (nestedScrollView.getScrollY() > 0) {
+            c1559t4.m27547b(C1446q4.f61883g);
+            c1559t4.m27547b(C1446q4.f61884h);
+        }
+        if (nestedScrollView.getScrollY() < scrollRange) {
+            c1559t4.m27547b(C1446q4.f61882f);
+            c1559t4.m27547b(C1446q4.f61885i);
+        }
+    }
 
+    /* JADX WARN: Code restructure failed: missing block: B:19:0x003e, code lost:
+    
+        if (r5 != 16908346) goto L29;
+     */
+    @Override // p000.C1409p4
     /* renamed from: d */
-    public final HashMap f59905d = new HashMap();
-
-    /* renamed from: e */
-    public final HashMap f59906e = new HashMap();
-
-    /* renamed from: f */
-    public final HashSet f59907f = new HashSet();
-
-    /* renamed from: r */
-    public int f59919r = Utilities.f50152b.nextInt(3);
-
-    /* renamed from: J */
-    public final HashMap f59901J = new HashMap();
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final boolean mo22341d(View view, int i, Bundle bundle) {
+        if (super.mo22341d(view, i, bundle)) {
+            return true;
+        }
+        NestedScrollView nestedScrollView = (NestedScrollView) view;
+        if (nestedScrollView.isEnabled()) {
+            int height = nestedScrollView.getHeight();
+            Rect rect = new Rect();
+            if (nestedScrollView.getMatrix().isIdentity() && nestedScrollView.getGlobalVisibleRect(rect)) {
+                height = rect.height();
+            }
+            if (i != 4096) {
+                if (i == 8192 || i == 16908344) {
+                    int max = Math.max(nestedScrollView.getScrollY() - ((height - nestedScrollView.getPaddingBottom()) - nestedScrollView.getPaddingTop()), 0);
+                    if (max != nestedScrollView.getScrollY()) {
+                        nestedScrollView.m1193z(0 - nestedScrollView.getScrollX(), max - nestedScrollView.getScrollY(), true);
+                        return true;
+                    }
+                }
+            }
+            int min = Math.min(nestedScrollView.getScrollY() + ((height - nestedScrollView.getPaddingBottom()) - nestedScrollView.getPaddingTop()), nestedScrollView.getScrollRange());
+            if (min != nestedScrollView.getScrollY()) {
+                nestedScrollView.m1193z(0 - nestedScrollView.getScrollX(), min - nestedScrollView.getScrollY(), true);
+                return true;
+            }
+        }
+        return false;
+    }
 }

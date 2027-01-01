@@ -1,100 +1,52 @@
 package p000;
 
-import android.content.Context;
-import android.media.AudioFormat;
-import android.media.AudioManager;
-import android.os.Build;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class v53 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class v53 implements m66, e59, z49 {
 
     /* renamed from: a */
-    public final Context f75236a;
+    public final /* synthetic */ byte f77625a;
 
     /* renamed from: b */
-    public Boolean f75237b;
+    public final /* synthetic */ Object f77626b;
 
-    public v53(Context context) {
-        this.f75236a = context == null ? null : context.getApplicationContext();
+    /* JADX WARN: Multi-variable type inference failed */
+    public /* synthetic */ v53(C1612uk c1612uk, int i, qf8 qf8Var, qf8 qf8Var2) {
+        this.f77626b = c1612uk;
+        this.f77625a = i;
     }
 
-    /* renamed from: a */
-    public final k10 m27340a(p00 p00Var, uj4 uj4Var) {
-        Boolean bool;
-        boolean booleanValue;
-        uj4Var.getClass();
-        int i = uj4Var.f73428P;
-        p00Var.getClass();
-        int i2 = Build.VERSION.SDK_INT;
-        if (i2 < 29 || i == -1) {
-            return k10.f35583d;
+    @Override // p000.e59
+    /* renamed from: f */
+    public final boolean mo152f(int i, View view) {
+        y29 y29Var;
+        z29 z29Var = (z29) this.f77626b;
+        if (this.f77625a == 5 || (y29Var = z29Var.f92134k0) == null || !(view instanceof x29)) {
+            return false;
         }
-        Boolean bool2 = this.f75237b;
-        if (bool2 != null) {
-            booleanValue = bool2.booleanValue();
-        } else {
-            Context context = this.f75236a;
-            if (context != null) {
-                String parameters = i10.m11255e(context).getParameters("offloadVariableRateSupported");
-                bool = Boolean.valueOf(parameters != null && parameters.equals("offloadVariableRateSupported=1"));
-                this.f75237b = bool;
-            } else {
-                bool = Boolean.FALSE;
-                this.f75237b = bool;
-            }
-            booleanValue = bool.booleanValue();
-        }
-        String str = uj4Var.f73457t;
-        str.getClass();
-        int m13887c = kc7.m13887c(str, uj4Var.f73449l);
-        if (m13887c == 0 || i2 < m8c.m15438s(m13887c)) {
-            return k10.f35583d;
-        }
-        int i3 = uj4Var.f73427O;
-        if (i3 == -1) {
-            i3 = m8c.m15439t(uj4Var.f73426N);
-        }
-        if (i3 == 0) {
-            return k10.f35583d;
-        }
-        try {
-            AudioFormat build = new AudioFormat.Builder().setSampleRate(i).setChannelMask(i3).setEncoding(m13887c).build();
-            if (i2 >= 33) {
-                int directPlaybackSupport = AudioManager.getDirectPlaybackSupport(build, p00Var.m21355b());
-                if ((directPlaybackSupport & 1) == 0) {
-                    return k10.f35583d;
-                }
-                r4 = (directPlaybackSupport & 3) == 3;
-                j10 j10Var = new j10();
-                j10Var.f32761a = true;
-                j10Var.f32762b = r4;
-                j10Var.f32763c = booleanValue;
-                return j10Var.m12892a();
-            }
-            if (i2 < 31) {
-                if (!AudioManager.isOffloadedPlaybackSupported(build, p00Var.m21355b())) {
-                    return k10.f35583d;
-                }
-                j10 j10Var2 = new j10();
-                j10Var2.f32761a = true;
-                j10Var2.f32763c = booleanValue;
-                return j10Var2.m12892a();
-            }
-            int playbackOffloadSupport = AudioManager.getPlaybackOffloadSupport(build, p00Var.m21355b());
-            if (playbackOffloadSupport == 0) {
-                return k10.f35583d;
-            }
-            j10 j10Var3 = new j10();
-            if (i2 > 32 && playbackOffloadSupport == 2) {
-                r4 = true;
-            }
-            j10Var3.f32761a = true;
-            j10Var3.f32762b = r4;
-            j10Var3.f32763c = booleanValue;
-            return j10Var3.m12892a();
-        } catch (IllegalArgumentException unused) {
-            return k10.f35583d;
-        }
+        y29Var.mo2312N(z29Var, ((x29) view).f84541e, true, false);
+        return true;
+    }
+
+    @Override // p000.m66
+    public final void invoke(Object obj) {
+        C1612uk c1612uk = (C1612uk) this.f77626b;
+        InterfaceC1649vk interfaceC1649vk = (InterfaceC1649vk) obj;
+        interfaceC1649vk.getClass();
+        interfaceC1649vk.mo25041y(c1612uk, this.f77625a);
+    }
+
+    @Override // p000.z49
+    public final int run() {
+        tla tlaVar = (tla) this.f77626b;
+        return tlaVar.f19252a.m12068J1(this.f77625a);
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public /* synthetic */ v53(Object obj, int i) {
+        this.f77626b = obj;
+        this.f77625a = i;
     }
 }

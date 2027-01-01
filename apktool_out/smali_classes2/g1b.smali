@@ -1,104 +1,78 @@
 .class public final Lg1b;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/text/TextWatcher;
+.super Lqza;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Lorg/telegram/ui/Components/NumberTextView;
-
-.field public final synthetic b:Lf1b;
+.field public final synthetic S:Lh1b;
 
 
 # direct methods
-.method public constructor <init>(Lorg/telegram/ui/Components/NumberTextView;Lf1b;)V
+.method public constructor <init>(Lh1b;Landroid/content/Context;Ls7e;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lg1b;->S:Lh1b;
 
     .line 2
     .line 3
+    const/4 p1, 0x0
+
     .line 4
-    iput-object p1, p0, Lg1b;->a:Lorg/telegram/ui/Components/NumberTextView;
+    invoke-direct {p0, p3, p2, p1}, Lqza;-><init>(Ls7e;Landroid/content/Context;Z)V
 
     .line 5
     .line 6
-    iput-object p2, p0, Lg1b;->b:Lf1b;
-
     .line 7
-    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final afterTextChanged(Landroid/text/Editable;)V
-    .locals 2
+.method public final onMeasure(II)V
+    .locals 1
 
     .line 1
-    const/4 v0, 0x0
+    iget-object p1, p0, Lg1b;->S:Lh1b;
 
     .line 2
-    invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
-
     .line 3
+    iget-object p1, p1, Lh1b;->r:Ll1b;
+
     .line 4
     .line 5
-    move-result v1
+    iget p2, p1, Ll1b;->H1:I
 
     .line 6
-    invoke-static {p1, v0, v1}, Ljava/lang/Character;->codePointCount(Ljava/lang/CharSequence;II)I
-
     .line 7
+    const/high16 v0, 0x40000000    # 2.0f
+
     .line 8
     .line 9
-    move-result p1
+    invoke-static {p2, v0}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
     .line 10
-    rsub-int/lit8 p1, p1, 0x32
-
     .line 11
     .line 12
-    const/4 v0, 0x1
+    move-result p2
 
     .line 13
-    iget-object v1, p0, Lg1b;->a:Lorg/telegram/ui/Components/NumberTextView;
+    iget p1, p1, Ll1b;->H1:I
 
     .line 14
     .line 15
-    invoke-virtual {v1, p1, v0}, Lorg/telegram/ui/Components/NumberTextView;->a(IZ)V
+    invoke-static {p1, v0}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
     .line 16
     .line 17
     .line 18
-    iget-object p0, p0, Lg1b;->b:Lf1b;
+    move-result p1
 
     .line 19
+    invoke-super {p0, p2, p1}, Landroid/widget/FrameLayout;->onMeasure(II)V
+
     .line 20
-    const/4 p1, 0x0
-
     .line 21
-    invoke-virtual {p0, p1}, Lorg/telegram/ui/Components/EditTextBoldCursor;->setErrorText(Ljava/lang/CharSequence;)V
-
     .line 22
-    .line 23
-    .line 24
-    return-void
-.end method
-
-.method public final beforeTextChanged(Ljava/lang/CharSequence;III)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public final onTextChanged(Ljava/lang/CharSequence;III)V
-    .locals 0
-
-    .line 1
     return-void
 .end method

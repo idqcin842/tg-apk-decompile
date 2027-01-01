@@ -1,84 +1,65 @@
 package p000;
 
-import android.graphics.Bitmap;
-import android.graphics.BitmapShader;
-import android.graphics.Matrix;
-import android.graphics.Shader;
-import android.os.Build;
-import java.lang.ref.WeakReference;
+import android.view.View;
+import android.widget.Toast;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class w8a {
-
-    /* renamed from: e */
-    public static final Matrix f79877e = new Matrix();
-
-    /* renamed from: f */
-    public static final float[] f79878f = new float[4];
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class w8a implements View.OnClickListener {
 
     /* renamed from: a */
-    public final Shader.TileMode f79879a;
+    public final /* synthetic */ byte f82188a;
 
     /* renamed from: b */
-    public WeakReference f79880b;
+    public final /* synthetic */ g9a f82189b;
 
-    /* renamed from: c */
-    public boolean f79881c;
-
-    /* renamed from: d */
-    public BitmapShader f79882d;
-
-    public w8a(Shader.TileMode tileMode) {
-        this.f79879a = tileMode;
+    public /* synthetic */ w8a(g9a g9aVar, byte b) {
+        this.f82188a = b;
+        this.f82189b = g9aVar;
     }
 
-    /* renamed from: a */
-    public static boolean m29375a(float f) {
-        return Math.abs(f - 1.0f) <= 1.0E-4f;
-    }
-
-    /* renamed from: d */
-    public static void m29376d(Matrix matrix, float[] fArr) {
-        Matrix matrix2 = f79877e;
-        matrix.invert(matrix2);
-        float[] fArr2 = f79878f;
-        fArr2[0] = 0.0f;
-        fArr2[1] = 0.0f;
-        fArr2[2] = 1.0f;
-        fArr2[3] = 1.0f;
-        matrix2.mapPoints(fArr2);
-        fArr[0] = fArr2[2] - fArr2[0];
-        fArr[1] = fArr2[3] - fArr2[1];
-        fArr[2] = fArr2[0];
-        fArr[3] = fArr2[1];
-    }
-
-    /* renamed from: b */
-    public final void m29377b(boolean z) {
-        if (this.f79881c != z) {
-            this.f79881c = z;
-            BitmapShader bitmapShader = this.f79882d;
-            if (bitmapShader == null || Build.VERSION.SDK_INT < 33) {
-                return;
-            }
-            bitmapShader.setFilterMode(z ? 1 : 2);
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        byte b = this.f82188a;
+        g9a g9aVar = this.f82189b;
+        switch (b) {
+            case 0:
+                by0.m2904u(g9aVar.getParentActivity(), (String) g9aVar.getMessagesController().f65581r4.f38531F2.f90544g);
+                g9aVar.getMessagesController().m25558C4(0L, "PREMIUM_GRACE");
+                break;
+            case 1:
+                g9aVar.getClass();
+                g9aVar.presentFragment(new C1563t8(3));
+                break;
+            case 2:
+                g9aVar.getMessagesController().m25558C4(0L, "VALIDATE_PHONE_NUMBER");
+                break;
+            case 3:
+                g9aVar.getClass();
+                g9aVar.presentFragment(new gre(8, null));
+                break;
+            case 4:
+                g9aVar.getMessagesController().m25558C4(0L, "VALIDATE_PASSWORD");
+                break;
+            case 5:
+                g9aVar.m8090k0();
+                break;
+            default:
+                int i = g9aVar.f21528U + 1;
+                g9aVar.f21528U = i;
+                if (i >= 2) {
+                    g9aVar.presentFragment(new b53());
+                    break;
+                } else {
+                    boolean z = uy0.f76835a;
+                    try {
+                        Toast.makeText(g9aVar.getParentActivity(), x96.m31732M0(2131751548, null), 0).show();
+                        break;
+                    } catch (Exception e) {
+                        u94.m28732g(e);
+                        return;
+                    }
+                }
         }
-    }
-
-    /* renamed from: c */
-    public final boolean m29378c(Bitmap bitmap) {
-        WeakReference weakReference;
-        if (this.f79882d != null && (weakReference = this.f79880b) != null && weakReference.get() == bitmap) {
-            return false;
-        }
-        this.f79880b = new WeakReference(bitmap);
-        Shader.TileMode tileMode = this.f79879a;
-        BitmapShader bitmapShader = new BitmapShader(bitmap, tileMode, tileMode);
-        this.f79882d = bitmapShader;
-        if (Build.VERSION.SDK_INT >= 33) {
-            bitmapShader.setFilterMode(this.f79881c ? 1 : 2);
-        }
-        return true;
     }
 }

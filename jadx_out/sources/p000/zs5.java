@@ -1,68 +1,30 @@
 package p000;
 
-import java.io.IOException;
-import java.util.Iterator;
-import java.util.List;
-import p003j$.util.Objects;
+import android.content.Context;
+import android.view.View;
+import org.telegram.messenger.web.R;
+import org.telegram.p006ui.ActionBar.ActionBarPopupWindow$ActionBarPopupWindowLayout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class zs5 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class zs5 extends ActionBarPopupWindow$ActionBarPopupWindowLayout {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f91309a;
+    /* renamed from: a0 */
+    public final /* synthetic */ ht5 f94191a0;
 
-    /* renamed from: b */
-    public final String f91310b;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public zs5(ht5 ht5Var, Context context, s7e s7eVar, int i) {
+        super(R.drawable.popup_fixed_alert4, i, s7eVar, context);
+        this.f94191a0 = ht5Var;
+    }
 
-    public zs5(String str, byte b) {
-        this.f91309a = b;
-        switch (b) {
-            case 1:
-                this.f91310b = str;
-                break;
-            default:
-                str.getClass();
-                this.f91310b = str;
-                break;
+    @Override // org.telegram.p006ui.ActionBar.ActionBarPopupWindow$ActionBarPopupWindowLayout, android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        int i3;
+        ht5 ht5Var = this.f94191a0;
+        if (this == ht5Var.f28029H && (i3 = ht5Var.f28087p0) > 0) {
+            i2 = View.MeasureSpec.makeMeasureSpec(Math.min(i3, View.MeasureSpec.getSize(i2)), View.MeasureSpec.getMode(i2));
         }
-    }
-
-    /* renamed from: c */
-    public static CharSequence m32632c(Object obj) {
-        Objects.requireNonNull(obj);
-        return obj instanceof CharSequence ? (CharSequence) obj : obj.toString();
-    }
-
-    /* renamed from: a */
-    public final void m32633a(StringBuilder sb, Iterator it) {
-        try {
-            if (it.hasNext()) {
-                sb.append(m32632c(it.next()));
-                while (it.hasNext()) {
-                    sb.append((CharSequence) this.f91310b);
-                    sb.append(m32632c(it.next()));
-                }
-            }
-        } catch (IOException e) {
-            nw6.m17088f(e);
-        }
-    }
-
-    /* renamed from: b */
-    public final String m32634b(List list) {
-        Iterator it = list.iterator();
-        StringBuilder sb = new StringBuilder();
-        m32633a(sb, it);
-        return sb.toString();
-    }
-
-    public final String toString() {
-        switch (this.f91309a) {
-            case 1:
-                return "<" + this.f91310b + '>';
-            default:
-                return super.toString();
-        }
+        super.onMeasure(i, i2);
     }
 }

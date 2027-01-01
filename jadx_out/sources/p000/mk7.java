@@ -1,55 +1,25 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class mk7 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class mk7 extends l36 {
 
-    /* renamed from: a */
-    public static final int[] f42621a = new int[0];
+    /* renamed from: I */
+    public final /* synthetic */ int f44284I;
 
-    /* renamed from: b */
-    public static final long[] f42622b = new long[0];
+    /* renamed from: J */
+    public final /* synthetic */ nk7 f44285J;
 
-    /* renamed from: c */
-    public static final Object[] f42623c = new Object[0];
-
-    /* renamed from: a */
-    public static final int m15714a(int i, int i2, int[] iArr) {
-        iArr.getClass();
-        int i3 = i - 1;
-        int i4 = 0;
-        while (i4 <= i3) {
-            int i5 = (i4 + i3) >>> 1;
-            int i6 = iArr[i5];
-            if (i6 < i2) {
-                i4 = i5 + 1;
-            } else {
-                if (i6 <= i2) {
-                    return i5;
-                }
-                i3 = i5 - 1;
-            }
-        }
-        return ~i4;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public mk7(nk7 nk7Var, int i) {
+        super(1, false);
+        this.f44285J = nk7Var;
+        this.f44284I = i;
     }
 
-    /* renamed from: b */
-    public static final int m15715b(long[] jArr, int i, long j) {
-        jArr.getClass();
-        int i2 = i - 1;
-        int i3 = 0;
-        while (i3 <= i2) {
-            int i4 = (i3 + i2) >>> 1;
-            long j2 = jArr[i4];
-            if (j2 < j) {
-                i3 = i4 + 1;
-            } else {
-                if (j2 <= j) {
-                    return i4;
-                }
-                i2 = i4 - 1;
-            }
-        }
-        return ~i3;
+    @Override // p000.l36, p000.z59
+    /* renamed from: e */
+    public final boolean mo9211e() {
+        return !this.f44285J.f47290F3.m27140b1(this.f44284I) && super.mo9211e();
     }
 }

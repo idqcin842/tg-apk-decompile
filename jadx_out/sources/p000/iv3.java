@@ -1,25 +1,39 @@
 package p000;
 
-import android.content.Context;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class iv3 extends lx3 {
+public final /* synthetic */ class iv3 implements Runnable {
 
-    /* renamed from: I */
-    public final /* synthetic */ xx3 f31318I;
+    /* renamed from: a */
+    public final /* synthetic */ byte f31319a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public iv3(xx3 xx3Var, Context context) {
-        super(xx3Var, context, 0);
-        this.f31318I = xx3Var;
+    /* renamed from: b */
+    public final /* synthetic */ jv3 f31320b;
+
+    public /* synthetic */ iv3(jv3 jv3Var, byte b) {
+        this.f31319a = b;
+        this.f31320b = jv3Var;
     }
 
-    @Override // android.view.View
-    public final void setTranslationY(float f) {
-        if (f != getTranslationY()) {
-            super.setTranslationY(f);
-            this.f31318I.f85240y0.invalidate();
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f31319a;
+        jv3 jv3Var = this.f31320b;
+        switch (b) {
+            case 0:
+                jv3Var.f35338f.dismiss();
+                break;
+            default:
+                lv3 lv3Var = jv3Var.f35338f;
+                lv3Var.dismiss();
+                AbstractC1224e abstractC1224e = lv3Var.f41783l1;
+                if (abstractC1224e != null && abstractC1224e.getParentActivity() != null) {
+                    tj8.m27908x(null, 2131754428, q01.m24279b0(abstractC1224e), null);
+                    break;
+                }
+                break;
         }
     }
 }

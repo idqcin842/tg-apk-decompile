@@ -2,16 +2,16 @@ package androidx.car.app.model;
 
 import java.util.ArrayList;
 import java.util.List;
-import p000.AbstractC1535sc;
-import p000.InterfaceC1609uc;
+import p000.AbstractC1455qd;
+import p000.InterfaceC1531sd;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class Alert {
     private static final int MAX_ACTION_COUNT = 2;
     private final List<Action> mActions;
-    private final InterfaceC1609uc mCallbackDelegate;
+    private final InterfaceC1531sd mCallbackDelegate;
     private final long mDuration;
     private final CarIcon mIcon;
     private final int mId;
@@ -39,7 +39,7 @@ public final class Alert {
         return this.mActions;
     }
 
-    public InterfaceC1609uc getCallbackDelegate() {
+    public InterfaceC1531sd getCallbackDelegate() {
         return this.mCallbackDelegate;
     }
 
@@ -71,7 +71,7 @@ public final class Alert {
         return "[id: " + this.mId + ", title: " + this.mTitle + ", icon: " + this.mIcon + "]";
     }
 
-    public Alert(AbstractC1535sc abstractC1535sc) {
+    public Alert(AbstractC1455qd abstractC1455qd) {
         throw null;
     }
 }

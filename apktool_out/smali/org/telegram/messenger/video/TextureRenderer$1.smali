@@ -1,11 +1,11 @@
 .class Lorg/telegram/messenger/video/TextureRenderer$1;
-.super Lnm;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lgn;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lorg/telegram/messenger/video/TextureRenderer;->initTextEntity(Lqac;)V
+    value = Lorg/telegram/messenger/video/TextureRenderer;->initTextEntity(Lpye;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -17,15 +17,15 @@
 # instance fields
 .field final synthetic this$0:Lorg/telegram/messenger/video/TextureRenderer;
 
-.field final synthetic val$e:Lpac;
+.field final synthetic val$e:Loye;
 
-.field final synthetic val$editText:Lup3;
+.field final synthetic val$editText:Lhr3;
 
-.field final synthetic val$entity:Lqac;
+.field final synthetic val$entity:Lpye;
 
 
 # direct methods
-.method public constructor <init>(Lorg/telegram/messenger/video/TextureRenderer;JFLandroid/graphics/Paint$FontMetricsInt;Lqac;Lup3;Lpac;)V
+.method public constructor <init>(Lorg/telegram/messenger/video/TextureRenderer;JFLandroid/graphics/Paint$FontMetricsInt;Lpye;Lhr3;Loye;)V
     .locals 0
 
     .line 1
@@ -33,19 +33,19 @@
 
     .line 2
     .line 3
-    iput-object p6, p0, Lorg/telegram/messenger/video/TextureRenderer$1;->val$entity:Lqac;
+    iput-object p6, p0, Lorg/telegram/messenger/video/TextureRenderer$1;->val$entity:Lpye;
 
     .line 4
     .line 5
-    iput-object p7, p0, Lorg/telegram/messenger/video/TextureRenderer$1;->val$editText:Lup3;
+    iput-object p7, p0, Lorg/telegram/messenger/video/TextureRenderer$1;->val$editText:Lhr3;
 
     .line 6
     .line 7
-    iput-object p8, p0, Lorg/telegram/messenger/video/TextureRenderer$1;->val$e:Lpac;
+    iput-object p8, p0, Lorg/telegram/messenger/video/TextureRenderer$1;->val$e:Loye;
 
     .line 8
     .line 9
-    invoke-direct {p0, p2, p3, p4, p5}, Lnm;-><init>(JFLandroid/graphics/Paint$FontMetricsInt;)V
+    invoke-direct {p0, p2, p3, p4, p5}, Lgn;-><init>(JFLandroid/graphics/Paint$FontMetricsInt;)V
 
     .line 10
     .line 11
@@ -59,20 +59,20 @@
     .locals 6
 
     .line 1
-    invoke-super/range {p0 .. p9}, Lnm;->draw(Landroid/graphics/Canvas;Ljava/lang/CharSequence;IIFIIILandroid/graphics/Paint;)V
+    invoke-super/range {p0 .. p9}, Lgn;->draw(Landroid/graphics/Canvas;Ljava/lang/CharSequence;IIFIIILandroid/graphics/Paint;)V
 
     .line 2
     .line 3
     .line 4
-    iget-object p1, p0, Lorg/telegram/messenger/video/TextureRenderer$1;->val$entity:Lqac;
+    iget-object p1, p0, Lorg/telegram/messenger/video/TextureRenderer$1;->val$entity:Lpye;
 
     .line 5
     .line 6
-    iget p1, p1, Lqac;->c:F
+    iget p1, p1, Lpye;->c:F
 
     .line 7
     .line 8
-    iget-object p2, p0, Lorg/telegram/messenger/video/TextureRenderer$1;->val$editText:Lup3;
+    iget-object p2, p0, Lorg/telegram/messenger/video/TextureRenderer$1;->val$editText:Lhr3;
 
     .line 9
     .line 10
@@ -90,7 +90,7 @@
     add-float/2addr p2, p5
 
     .line 16
-    iget p3, p0, Lnm;->measuredSize:I
+    iget p3, p0, Lgn;->measuredSize:I
 
     .line 17
     .line 18
@@ -107,11 +107,11 @@
     add-float/2addr p3, p2
 
     .line 23
-    iget-object p2, p0, Lorg/telegram/messenger/video/TextureRenderer$1;->val$entity:Lqac;
+    iget-object p2, p0, Lorg/telegram/messenger/video/TextureRenderer$1;->val$entity:Lpye;
 
     .line 24
     .line 25
-    iget p5, p2, Lqac;->q:I
+    iget p5, p2, Lpye;->q:I
 
     .line 26
     .line 27
@@ -121,7 +121,7 @@
     div-float/2addr p3, p5
 
     .line 29
-    iget p5, p2, Lqac;->f:F
+    iget p5, p2, Lpye;->f:F
 
     .line 30
     .line 31
@@ -131,11 +131,11 @@
     add-float/2addr p3, p1
 
     .line 33
-    iget p1, p2, Lqac;->d:F
+    iget p1, p2, Lpye;->d:F
 
     .line 34
     .line 35
-    iget-object p2, p0, Lorg/telegram/messenger/video/TextureRenderer$1;->val$editText:Lup3;
+    iget-object p2, p0, Lorg/telegram/messenger/video/TextureRenderer$1;->val$editText:Lhr3;
 
     .line 36
     .line 37
@@ -165,11 +165,11 @@
     add-float/2addr p5, p2
 
     .line 47
-    iget-object p2, p0, Lorg/telegram/messenger/video/TextureRenderer$1;->val$entity:Lqac;
+    iget-object p2, p0, Lorg/telegram/messenger/video/TextureRenderer$1;->val$entity:Lpye;
 
     .line 48
     .line 49
-    iget p6, p2, Lqac;->r:I
+    iget p6, p2, Lpye;->r:I
 
     .line 50
     .line 51
@@ -179,7 +179,7 @@
     div-float/2addr p5, p6
 
     .line 53
-    iget p6, p2, Lqac;->g:F
+    iget p6, p2, Lpye;->g:F
 
     .line 54
     .line 55
@@ -189,7 +189,7 @@
     add-float/2addr p5, p1
 
     .line 57
-    iget p1, p2, Lqac;->e:F
+    iget p1, p2, Lpye;->e:F
 
     .line 58
     .line 59
@@ -204,11 +204,11 @@
 
     .line 63
     .line 64
-    iget p1, p2, Lqac;->c:F
+    iget p1, p2, Lpye;->c:F
 
     .line 65
     .line 66
-    iget p7, p2, Lqac;->f:F
+    iget p7, p2, Lpye;->f:F
 
     .line 67
     .line 68
@@ -218,7 +218,7 @@
     add-float/2addr p7, p1
 
     .line 70
-    iget p1, p2, Lqac;->d:F
+    iget p1, p2, Lpye;->d:F
 
     .line 71
     .line 72
@@ -273,11 +273,11 @@
     float-to-double p2, p3
 
     .line 93
-    iget-object p8, p0, Lorg/telegram/messenger/video/TextureRenderer$1;->val$entity:Lqac;
+    iget-object p8, p0, Lorg/telegram/messenger/video/TextureRenderer$1;->val$entity:Lpye;
 
     .line 94
     .line 95
-    iget p8, p8, Lqac;->e:F
+    iget p8, p8, Lpye;->e:F
 
     .line 96
     .line 97
@@ -301,11 +301,11 @@
     float-to-double v2, p5
 
     .line 105
-    iget-object p5, p0, Lorg/telegram/messenger/video/TextureRenderer$1;->val$entity:Lqac;
+    iget-object p5, p0, Lorg/telegram/messenger/video/TextureRenderer$1;->val$entity:Lpye;
 
     .line 106
     .line 107
-    iget p5, p5, Lqac;->e:F
+    iget p5, p5, Lpye;->e:F
 
     .line 108
     .line 109
@@ -335,11 +335,11 @@
     add-float/2addr p5, p7
 
     .line 119
-    iget-object p7, p0, Lorg/telegram/messenger/video/TextureRenderer$1;->val$entity:Lqac;
+    iget-object p7, p0, Lorg/telegram/messenger/video/TextureRenderer$1;->val$entity:Lpye;
 
     .line 120
     .line 121
-    iget p7, p7, Lqac;->e:F
+    iget p7, p7, Lpye;->e:F
 
     .line 122
     .line 123
@@ -361,11 +361,11 @@
 
     .line 130
     .line 131
-    iget-object p2, p0, Lorg/telegram/messenger/video/TextureRenderer$1;->val$entity:Lqac;
+    iget-object p2, p0, Lorg/telegram/messenger/video/TextureRenderer$1;->val$entity:Lpye;
 
     .line 132
     .line 133
-    iget p2, p2, Lqac;->e:F
+    iget p2, p2, Lpye;->e:F
 
     .line 134
     .line 135
@@ -375,7 +375,7 @@
     float-to-double v0, p2
 
     .line 137
-    invoke-static/range {v0 .. v5}, Lbi8;->c(DDD)D
+    invoke-static/range {v0 .. v5}, Ltj8;->c(DDD)D
 
     .line 138
     .line 139
@@ -400,26 +400,26 @@
 
     .line 147
     :cond_0
-    iget-object p1, p0, Lorg/telegram/messenger/video/TextureRenderer$1;->val$e:Lpac;
+    iget-object p1, p0, Lorg/telegram/messenger/video/TextureRenderer$1;->val$e:Loye;
 
     .line 148
     .line 149
-    iget-object p1, p1, Lpac;->b:Lqac;
+    iget-object p1, p1, Loye;->b:Lpye;
 
     .line 150
     .line 151
-    iget p2, p0, Lnm;->measuredSize:I
+    iget p2, p0, Lgn;->measuredSize:I
 
     .line 152
     .line 153
     int-to-float p2, p2
 
     .line 154
-    iget-object p6, p0, Lorg/telegram/messenger/video/TextureRenderer$1;->val$entity:Lqac;
+    iget-object p6, p0, Lorg/telegram/messenger/video/TextureRenderer$1;->val$entity:Lpye;
 
     .line 155
     .line 156
-    iget p7, p6, Lqac;->q:I
+    iget p7, p6, Lpye;->q:I
 
     .line 157
     .line 158
@@ -430,18 +430,18 @@
 
     .line 160
     .line 161
-    iget p8, p6, Lqac;->f:F
+    iget p8, p6, Lpye;->f:F
 
     .line 162
     .line 163
     mul-float/2addr p7, p8
 
     .line 164
-    iput p7, p1, Lqac;->f:F
+    iput p7, p1, Lpye;->f:F
 
     .line 165
     .line 166
-    iget p8, p6, Lqac;->r:I
+    iget p8, p6, Lpye;->r:I
 
     .line 167
     .line 168
@@ -451,14 +451,14 @@
     div-float/2addr p2, p8
 
     .line 170
-    iget p8, p6, Lqac;->g:F
+    iget p8, p6, Lpye;->g:F
 
     .line 171
     .line 172
     mul-float/2addr p2, p8
 
     .line 173
-    iput p2, p1, Lqac;->g:F
+    iput p2, p1, Lpye;->g:F
 
     .line 174
     .line 175
@@ -468,7 +468,7 @@
     sub-float/2addr p3, p7
 
     .line 177
-    iput p3, p1, Lqac;->c:F
+    iput p3, p1, Lpye;->c:F
 
     .line 178
     .line 179
@@ -478,19 +478,19 @@
     sub-float/2addr p5, p2
 
     .line 181
-    iput p5, p1, Lqac;->d:F
+    iput p5, p1, Lpye;->d:F
 
     .line 182
     .line 183
-    iget p2, p6, Lqac;->e:F
+    iget p2, p6, Lpye;->e:F
 
     .line 184
     .line 185
-    iput p2, p1, Lqac;->e:F
+    iput p2, p1, Lpye;->e:F
 
     .line 186
     .line 187
-    iget-object p2, p1, Lqac;->G:Landroid/graphics/Bitmap;
+    iget-object p2, p1, Lpye;->G:Landroid/graphics/Bitmap;
 
     .line 188
     .line 189
@@ -502,7 +502,7 @@
 
     .line 192
     .line 193
-    invoke-static {p0, p1}, Lorg/telegram/messenger/video/TextureRenderer;->c(Lorg/telegram/messenger/video/TextureRenderer;Lqac;)V
+    invoke-static {p0, p1}, Lorg/telegram/messenger/video/TextureRenderer;->c(Lorg/telegram/messenger/video/TextureRenderer;Lpye;)V
 
     .line 194
     .line 195

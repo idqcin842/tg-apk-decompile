@@ -1,51 +1,32 @@
 package p000;
 
-import android.text.Editable;
-import android.text.TextWatcher;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class hmc implements TextWatcher {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class hmc extends rhc {
+    public long channel_id;
+    public int read_max_id;
+    public u6c saved_peer_id;
 
-    /* renamed from: a */
-    public final /* synthetic */ String[] f27599a;
-
-    /* renamed from: b */
-    public final /* synthetic */ pbc f27600b;
-
-    /* renamed from: c */
-    public final /* synthetic */ Runnable[] f27601c;
-
-    /* renamed from: d */
-    public final /* synthetic */ gh0 f27602d;
-
-    public hmc(String[] strArr, pbc pbcVar, Runnable[] runnableArr, gh0 gh0Var) {
-        this.f27599a = strArr;
-        this.f27600b = pbcVar;
-        this.f27601c = runnableArr;
-        this.f27602d = gh0Var;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateReadMonoForumOutbox";
     }
 
-    @Override // android.text.TextWatcher
-    public final void afterTextChanged(Editable editable) {
-        this.f27599a[0] = editable.toString();
-        this.f27600b.run();
-        Runnable[] runnableArr = this.f27601c;
-        Runnable runnable = runnableArr[0];
-        if (runnable != null) {
-            runnable.run();
-            runnableArr[0] = null;
-        }
-        gh0 gh0Var = this.f27602d;
-        AbstractC1097nl.m16800r(gh0Var);
-        AbstractC1097nl.m16744f3(gh0Var, 1000L);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.channel_id = inputSerializedData.readInt64(z);
+        this.saved_peer_id = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.read_max_id = inputSerializedData.readInt32(z);
     }
 
-    @Override // android.text.TextWatcher
-    public final void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
-    }
-
-    @Override // android.text.TextWatcher
-    public final void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1532521610);
+        outputSerializedData.writeInt64(this.channel_id);
+        this.saved_peer_id.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.read_max_id);
     }
 }

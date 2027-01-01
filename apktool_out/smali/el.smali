@@ -1,152 +1,120 @@
 .class public final Lel;
-.super Landroid/text/style/ClickableSpan;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lpc6;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final synthetic a:B
 
-.field public final synthetic b:I
-
-.field public final synthetic c:Lckb;
-
-.field public final synthetic d:Ljava/lang/Runnable;
+.field public b:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(IILckb;Ljava/lang/Runnable;)V
+.method public synthetic constructor <init>(B)V
     .locals 0
 
     .line 1
-    iput p1, p0, Lel;->a:I
+    iput-byte p1, p0, Lel;->a:B
 
     .line 2
     .line 3
-    iput p2, p0, Lel;->b:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    iput-object p3, p0, Lel;->c:Lckb;
-
     .line 6
-    .line 7
-    iput-object p4, p0, Lel;->d:Ljava/lang/Runnable;
-
-    .line 8
-    .line 9
-    invoke-direct {p0}, Landroid/text/style/ClickableSpan;-><init>()V
-
-    .line 10
-    .line 11
-    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 0
+.method public final b(Ljava/lang/String;)V
+    .locals 1
 
     .line 1
-    iget-object p0, p0, Lel;->d:Ljava/lang/Runnable;
+    iget-byte v0, p0, Lel;->a:B
 
     .line 2
     .line 3
-    if-eqz p0, :cond_0
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    invoke-interface {p0}, Ljava/lang/Runnable;->run()V
-
     .line 6
+    iget-object p0, p0, Lel;->b:Ljava/lang/Object;
+
     .line 7
     .line 8
-    :cond_0
-    return-void
-.end method
+    check-cast p0, Ljava/util/logging/Logger;
 
-.method public final updateDrawState(Landroid/text/TextPaint;)V
-    .locals 2
-
-    .line 1
-    invoke-super {p0, p1}, Landroid/text/style/ClickableSpan;->updateDrawState(Landroid/text/TextPaint;)V
-
-    .line 2
-    .line 3
-    .line 4
-    const/4 v0, 0x4
-
-    .line 5
-    iget v1, p0, Lel;->a:I
-
-    .line 6
-    .line 7
-    if-ne v1, v0, :cond_0
-
-    .line 8
     .line 9
-    const/4 v0, 0x1
-
     .line 10
-    goto :goto_0
+    sget-object v0, Ljava/util/logging/Level;->FINE:Ljava/util/logging/Level;
 
     .line 11
-    :cond_0
-    const/4 v0, 0x0
-
     .line 12
-    :goto_0
-    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setUnderlineText(Z)V
+    invoke-virtual {p0, v0, p1}, Ljava/util/logging/Logger;->log(Ljava/util/logging/Level;Ljava/lang/String;)V
 
     .line 13
     .line 14
     .line 15
-    iget v0, p0, Lel;->b:I
+    return-void
 
     .line 16
+    :pswitch_0
+    new-instance v0, Ljava/lang/StringBuilder;
+
     .line 17
-    if-ltz v0, :cond_1
-
     .line 18
+    iget-object p0, p0, Lel;->b:Ljava/lang/Object;
+
     .line 19
-    iget-object p0, p0, Lel;->c:Lckb;
-
     .line 20
-    .line 21
-    invoke-static {v0, p0}, Lgkb;->w0(ILckb;)I
+    check-cast p0, Ljava/lang/String;
 
+    .line 21
     .line 22
+    invoke-direct {v0, p0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
     .line 23
     .line 24
-    move-result p0
-
     .line 25
-    invoke-virtual {p1, p0}, Landroid/graphics/Paint;->setColor(I)V
+    const-string p0, ":"
 
     .line 26
     .line 27
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 28
-    :cond_1
-    const/4 p0, 0x2
-
     .line 29
-    if-ne v1, p0, :cond_2
-
     .line 30
-    .line 31
-    invoke-static {}, Lnl;->o()Landroid/graphics/Typeface;
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 31
     .line 32
     .line 33
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
     .line 34
+    .line 35
+    .line 36
     move-result-object p0
 
-    .line 35
-    invoke-virtual {p1, p0}, Landroid/graphics/Paint;->setTypeface(Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
-
-    .line 36
     .line 37
+    const-string p1, "isoparser"
+
     .line 38
-    :cond_2
+    .line 39
+    invoke-static {p1, p0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 40
+    .line 41
+    .line 42
     return-void
+
+    .line 43
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

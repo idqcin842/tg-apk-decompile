@@ -1,79 +1,24 @@
 package p000;
 
-import android.graphics.drawable.Drawable;
+import android.media.MediaCodec;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class wz2 implements Drawable.Callback {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class wz2 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f82055a;
+    public final MediaCodec.CryptoInfo f84282a;
 
     /* renamed from: b */
-    public final /* synthetic */ xz2 f82056b;
+    public final MediaCodec.CryptoInfo.Pattern f84283b = AbstractC1742y2.m32578b();
 
-    public /* synthetic */ wz2(xz2 xz2Var, byte b) {
-        this.f82055a = b;
-        this.f82056b = xz2Var;
+    public wz2(MediaCodec.CryptoInfo cryptoInfo) {
+        this.f84282a = cryptoInfo;
     }
 
-    @Override // android.graphics.drawable.Drawable.Callback
-    public final void invalidateDrawable(Drawable drawable) {
-        byte b = this.f82055a;
-        xz2 xz2Var = this.f82056b;
-        switch (b) {
-            case 0:
-                if (xz2Var.f85446c < 1.0f) {
-                    xz2Var.invalidateSelf();
-                    break;
-                }
-                break;
-            default:
-                if (xz2Var.f85446c > 0.0f) {
-                    xz2Var.invalidateSelf();
-                    break;
-                }
-                break;
-        }
-    }
-
-    @Override // android.graphics.drawable.Drawable.Callback
-    public final void scheduleDrawable(Drawable drawable, Runnable runnable, long j) {
-        byte b = this.f82055a;
-        xz2 xz2Var = this.f82056b;
-        switch (b) {
-            case 0:
-                if (xz2Var.f85446c < 1.0f) {
-                    xz2Var.scheduleSelf(runnable, j);
-                    break;
-                }
-                break;
-            default:
-                if (xz2Var.f85446c > 0.0f) {
-                    xz2Var.scheduleSelf(runnable, j);
-                    break;
-                }
-                break;
-        }
-    }
-
-    @Override // android.graphics.drawable.Drawable.Callback
-    public final void unscheduleDrawable(Drawable drawable, Runnable runnable) {
-        byte b = this.f82055a;
-        xz2 xz2Var = this.f82056b;
-        switch (b) {
-            case 0:
-                if (xz2Var.f85446c < 1.0f) {
-                    xz2Var.unscheduleSelf(runnable);
-                    break;
-                }
-                break;
-            default:
-                if (xz2Var.f85446c > 0.0f) {
-                    xz2Var.unscheduleSelf(runnable);
-                    break;
-                }
-                break;
-        }
+    /* renamed from: a */
+    public final void m31469a(int i, int i2) {
+        this.f84283b.set(i, i2);
+        this.f84282a.setPattern(this.f84283b);
     }
 }

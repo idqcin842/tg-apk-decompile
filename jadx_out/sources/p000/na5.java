@@ -1,59 +1,54 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class na5 {
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class na5 extends AnimatorListenerAdapter {
 
     /* renamed from: a */
-    public final zxb f45021a;
+    public final /* synthetic */ byte f46503a;
 
     /* renamed from: b */
-    public boolean f45022b;
+    public final /* synthetic */ oa5 f46504b;
 
-    /* renamed from: c */
-    public boolean f45023c;
-
-    /* renamed from: d */
-    public boolean f45024d;
-
-    /* renamed from: e */
-    public int f45025e;
-
-    /* renamed from: f */
-    public int f45026f;
-
-    /* renamed from: g */
-    public long f45027g;
-
-    /* renamed from: h */
-    public long f45028h;
-
-    public na5(zxb zxbVar) {
-        this.f45021a = zxbVar;
+    public /* synthetic */ na5(oa5 oa5Var, byte b) {
+        this.f46503a = b;
+        this.f46504b = oa5Var;
     }
 
-    /* renamed from: a */
-    public final void m16194a(int i, int i2, byte[] bArr) {
-        if (this.f45023c) {
-            int i3 = this.f45026f;
-            int i4 = (i + 1) - i3;
-            if (i4 >= i2) {
-                this.f45026f = (i2 - i) + i3;
-            } else {
-                this.f45024d = ((bArr[i4] & 192) >> 6) == 0;
-                this.f45023c = false;
-            }
-        }
-    }
-
-    /* renamed from: b */
-    public final void m16195b(int i, long j, boolean z) {
-        yqe.m31874p(this.f45028h != -9223372036854775807L);
-        if (this.f45025e == 182 && z && this.f45022b) {
-            this.f45021a.mo2680a(this.f45028h, this.f45024d ? 1 : 0, (int) (j - this.f45027g), i, null);
-        }
-        if (this.f45025e != 179) {
-            this.f45027g = j;
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        byte b = this.f46503a;
+        oa5 oa5Var = this.f46504b;
+        switch (b) {
+            case 0:
+                oa5Var.f49983R0 = null;
+                oa5Var.f49962H.f74841I = false;
+                u95 u95Var = oa5Var.f49964I;
+                if (u95Var != null) {
+                    if (u95Var.getParent() != null) {
+                        oa5Var.removeView(oa5Var.f49964I);
+                        oa5Var.f49964I.m28741e();
+                    }
+                    oa5Var.f49964I = null;
+                    break;
+                }
+                break;
+            case 1:
+                super.onAnimationEnd(animator);
+                oa5Var.f49975N0 = null;
+                oa5Var.f49973M0 = 0.0f;
+                oa5Var.invalidate();
+                break;
+            default:
+                oa5Var.f49960F0 = null;
+                oa5Var.f49957C0 = 1.0f;
+                oa5Var.f50022v0 = 0.0f;
+                oa5Var.f50024w0 = 0.0f;
+                oa5Var.invalidate();
+                break;
         }
     }
 }

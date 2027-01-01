@@ -1,30 +1,56 @@
 .class public final Leya;
-.super Lqb0;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic H:Lckb;
+.field public a:Z
 
-.field public final synthetic I:Lgya;
+.field public b:Ljava/lang/String;
+
+.field public c:J
+
+.field public d:Lwh1;
+
+.field public e:Lwh1;
+
+.field public f:Ljava/lang/String;
+
+.field public g:Ljava/lang/String;
+
+.field public h:Z
+
+.field public final i:B
+
+.field public final j:Ljava/lang/String;
+
+.field public k:Z
+
+.field public l:Z
+
+.field public m:Z
+
+.field public n:Z
+
+.field public o:Z
 
 
 # direct methods
-.method public constructor <init>(Lgya;Landroid/content/Context;Lckb;)V
+.method public constructor <init>(Ljava/lang/String;I)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Leya;->I:Lgya;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p3, p0, Leya;->H:Lckb;
-
     .line 4
-    .line 5
-    invoke-direct {p0, p2}, Lqb0;-><init>(Landroid/content/Context;)V
+    iput-object p1, p0, Leya;->j:Ljava/lang/String;
 
+    .line 5
     .line 6
+    iput-byte p2, p0, Leya;->i:B
+
     .line 7
     .line 8
     return-void
@@ -32,145 +58,102 @@
 
 
 # virtual methods
-.method public final onDraw(Landroid/graphics/Canvas;)V
-    .locals 6
+.method public final a(IIILlwe;)V
+    .locals 10
 
     .line 1
-    iget-object v0, p0, Leya;->I:Lgya;
+    iget-boolean v0, p0, Leya;->k:Z
 
     .line 2
     .line 3
-    iget-object v1, v0, Lgya;->r:Ld3b;
+    if-nez v0, :cond_0
 
     .line 4
     .line 5
-    iget-object v0, v0, Lgya;->w:Laya;
+    const/4 v0, 0x1
 
     .line 6
+    iput-boolean v0, p0, Leya;->k:Z
+
     .line 7
-    if-eqz v0, :cond_0
-
     .line 8
+    new-instance v2, Loyd;
+
     .line 9
-    iget-object v0, v0, Laya;->a:Lorg/telegram/tgnet/tl/TL_stats$PostInteractionCounters;
-
     .line 10
-    .line 11
-    instance-of v0, v0, Lorg/telegram/tgnet/tl/TL_stats$TL_postInteractionCountersStory;
+    invoke-direct {v2}, Lorg/telegram/tgnet/TLMethod;-><init>()V
 
+    .line 11
     .line 12
     .line 13
-    if-eqz v0, :cond_0
+    iget-object v0, p0, Leya;->f:Ljava/lang/String;
 
     .line 14
     .line 15
-    const/high16 v0, 0x3f800000    # 1.0f
+    iput-object v0, v2, Loyd;->token:Ljava/lang/String;
 
     .line 16
     .line 17
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {p1}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
 
     .line 18
     .line 19
     .line 20
-    move-result v0
+    move-result-object v1
 
     .line 21
-    iget-object v2, v1, Ld3b;->F:Landroid/graphics/RectF;
+    new-instance v3, Lnaa;
 
     .line 22
     .line 23
-    int-to-float v3, v0
+    const/16 v0, 0x9
 
     .line 24
-    invoke-virtual {p0}, Landroid/view/View;->getMeasuredWidth()I
-
     .line 25
+    invoke-direct {v3, p0, p4, v0}, Lnaa;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+
     .line 26
     .line 27
-    move-result v4
-
     .line 28
-    sub-int/2addr v4, v0
+    const/4 v8, 0x1
 
     .line 29
-    int-to-float v4, v4
+    const/4 v9, 0x1
 
     .line 30
-    invoke-virtual {p0}, Landroid/view/View;->getMeasuredHeight()I
+    const/4 v4, 0x0
 
     .line 31
+    const/4 v5, 0x0
+
     .line 32
+    const/4 v6, 0x0
+
     .line 33
-    move-result v5
+    move v7, p3
 
     .line 34
-    sub-int/2addr v5, v0
+    invoke-virtual/range {v1 .. v9}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLMethod;Lorg/telegram/tgnet/RequestDelegate;Lorg/telegram/tgnet/QuickAckDelegate;Lorg/telegram/tgnet/WriteToSocketDelegate;IIIZ)I
 
     .line 35
-    int-to-float v0, v5
-
     .line 36
-    invoke-virtual {v2, v3, v3, v4, v0}, Landroid/graphics/RectF;->set(FFFF)V
-
     .line 37
+    move-result p0
+
     .line 38
+    invoke-static {p1}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
+
     .line 39
-    const/4 v0, 0x0
-
     .line 40
-    iput-boolean v0, v1, Ld3b;->a:Z
-
     .line 41
+    move-result-object p1
+
     .line 42
-    iput-boolean v0, v1, Ld3b;->b:Z
+    invoke-virtual {p1, p0, p2}, Lorg/telegram/tgnet/ConnectionsManager;->bindRequestToGuid(II)V
 
     .line 43
     .line 44
-    const/4 v2, 0x1
-
     .line 45
-    iput-boolean v2, v1, Ld3b;->v:Z
-
-    .line 46
-    .line 47
-    iput-boolean v0, v1, Ld3b;->o:Z
-
-    .line 48
-    .line 49
-    iput v2, v1, Ld3b;->z:I
-
-    .line 50
-    .line 51
-    iget-object v0, p0, Leya;->H:Lckb;
-
-    .line 52
-    .line 53
-    iput-object v0, v1, Ld3b;->J:Lckb;
-
-    .line 54
-    .line 55
-    const-wide/16 v2, 0x0
-
-    .line 56
-    .line 57
-    iget-object p0, p0, Lqb0;->a:Lorg/telegram/messenger/ImageReceiver;
-
-    .line 58
-    .line 59
-    invoke-static {v2, v3, p1, p0, v1}, Lg3b;->h(JLandroid/graphics/Canvas;Lorg/telegram/messenger/ImageReceiver;Ld3b;)V
-
-    .line 60
-    .line 61
-    .line 62
-    return-void
-
-    .line 63
     :cond_0
-    invoke-super {p0, p1}, Lqb0;->onDraw(Landroid/graphics/Canvas;)V
-
-    .line 64
-    .line 65
-    .line 66
     return-void
 .end method

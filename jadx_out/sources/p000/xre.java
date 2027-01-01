@@ -1,29 +1,61 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class xre {
+import android.net.Uri;
+import android.text.TextPaint;
+import android.text.style.URLSpan;
+import android.view.View;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public class xre extends URLSpan {
 
     /* renamed from: a */
-    public final Long f84725a;
+    public final boolean f87319a;
 
     /* renamed from: b */
-    public final jte f84726b;
+    public final o6e f87320b;
 
     /* renamed from: c */
-    public final Boolean f84727c;
+    public TLObject f87321c;
 
     /* renamed from: d */
-    public final Boolean f84728d;
+    public String f87322d;
 
-    /* renamed from: e */
-    public final Boolean f84729e;
+    public xre(String str, o6e o6eVar) {
+        super(str != null ? str.replace((char) 8238, ' ') : str);
+        this.f87319a = false;
+        this.f87320b = o6eVar;
+    }
 
-    public /* synthetic */ xre(kj2 kj2Var) {
-        this.f84725a = (Long) kj2Var.f36950a;
-        this.f84726b = (jte) kj2Var.f36951b;
-        this.f84727c = (Boolean) kj2Var.f36952c;
-        this.f84728d = (Boolean) kj2Var.f36953d;
-        this.f84729e = (Boolean) kj2Var.f36954e;
+    @Override // android.text.style.URLSpan, android.text.style.ClickableSpan
+    public void onClick(View view) {
+        String url = getURL();
+        if (!url.startsWith("@")) {
+            by0.m2904u(view.getContext(), url);
+        } else {
+            by0.m2901r(view.getContext(), Uri.parse("https://t.me/".concat(url.substring(1))), true, true);
+        }
+    }
+
+    @Override // android.text.style.ClickableSpan, android.text.style.CharacterStyle
+    public void updateDrawState(TextPaint textPaint) {
+        int i = textPaint.linkColor;
+        int color = textPaint.getColor();
+        super.updateDrawState(textPaint);
+        o6e o6eVar = this.f87320b;
+        if (o6eVar != null) {
+            o6eVar.m18343a(textPaint);
+        }
+        textPaint.setUnderlineText(i == color && !this.f87319a);
+    }
+
+    public xre(String str, int i) {
+        this(str, (o6e) null);
+        this.f87319a = true;
+    }
+
+    public xre(String str) {
+        this(str, (o6e) null);
     }
 }

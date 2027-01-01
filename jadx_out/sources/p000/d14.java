@@ -1,23 +1,6 @@
 package p000;
 
-import android.system.Os;
-import java.io.FileDescriptor;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class d14 {
-    /* renamed from: a */
-    public static void m4828a(FileDescriptor fileDescriptor) {
-        Os.close(fileDescriptor);
-    }
-
-    /* renamed from: b */
-    public static FileDescriptor m4829b(FileDescriptor fileDescriptor) {
-        return Os.dup(fileDescriptor);
-    }
-
-    /* renamed from: c */
-    public static long m4830c(FileDescriptor fileDescriptor, long j, int i) {
-        return Os.lseek(fileDescriptor, j, i);
-    }
+public final class d14 extends Exception {
 }

@@ -1,33 +1,22 @@
-.class public final synthetic Lfca;
+.class public final Lfca;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lpd;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Lrfa;
+.field public a:Ljw8;
 
-.field public final synthetic b:F
+.field public b:J
 
-.field public final synthetic c:F
+.field public c:Z
 
-.field public final synthetic d:[Z
+.field public d:Z
 
-.field public final synthetic e:Z
-
-.field public final synthetic f:Lorg/telegram/tgnet/tl/TL_account$contentSettings;
-
-.field public final synthetic h:Landroid/content/Context;
-
-.field public final synthetic n:I
-
-.field public final synthetic r:Ld97;
+.field public e:J
 
 
 # direct methods
-.method public synthetic constructor <init>(Lrfa;FF[ZZLorg/telegram/tgnet/tl/TL_account$contentSettings;Landroid/content/Context;ILd97;)V
+.method public constructor <init>(Ljw8;)V
     .locals 0
 
     .line 1
@@ -36,197 +25,259 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lfca;->a:Lrfa;
+    iput-object p1, p0, Lfca;->a:Ljw8;
 
     .line 5
     .line 6
-    iput p2, p0, Lfca;->b:F
-
-    .line 7
-    .line 8
-    iput p3, p0, Lfca;->c:F
-
-    .line 9
-    .line 10
-    iput-object p4, p0, Lfca;->d:[Z
-
-    .line 11
-    .line 12
-    iput-boolean p5, p0, Lfca;->e:Z
-
-    .line 13
-    .line 14
-    iput-object p6, p0, Lfca;->f:Lorg/telegram/tgnet/tl/TL_account$contentSettings;
-
-    .line 15
-    .line 16
-    iput-object p7, p0, Lfca;->h:Landroid/content/Context;
-
-    .line 17
-    .line 18
-    iput p8, p0, Lfca;->n:I
-
-    .line 19
-    .line 20
-    iput-object p9, p0, Lfca;->r:Ld97;
-
-    .line 21
-    .line 22
     return-void
 .end method
 
-
-# virtual methods
-.method public final p(Lsd;I)V
-    .locals 3
+.method public static a(ILorg/telegram/tgnet/SerializedData;)Lfca;
+    .locals 12
 
     .line 1
-    new-instance p1, Lmq5;
+    invoke-static {}, Ljw8;->a()Lz46;
 
     .line 2
     .line 3
-    const/4 p2, 0x1
-
     .line 4
-    iget-object v0, p0, Lfca;->a:Lrfa;
+    move-result-object v0
 
     .line 5
+    const/4 v1, 0x0
+
     .line 6
-    iget v1, p0, Lfca;->b:F
+    invoke-interface {p1, v1}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
 
     .line 7
     .line 8
-    iget v2, p0, Lfca;->c:F
-
     .line 9
+    move-result-object v2
+
     .line 10
-    invoke-direct {p1, v0, v1, v2, p2}, Lmq5;-><init>(Landroid/view/View;FFB)V
+    const-string v3, ""
 
     .line 11
     .line 12
-    .line 13
-    const/4 p2, 0x0
+    if-nez v2, :cond_0
 
+    .line 13
     .line 14
-    iget-object v0, p0, Lfca;->d:[Z
+    move-object v2, v3
 
     .line 15
+    :cond_0
+    iput-object v2, v0, Lz46;->c:Ljava/lang/Object;
+
     .line 16
-    aget-boolean p2, v0, p2
-
     .line 17
-    .line 18
-    if-eqz p2, :cond_3
+    invoke-interface {p1, v1}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
+    .line 18
     .line 19
     .line 20
-    iget-boolean p2, p0, Lfca;->e:Z
+    move-result v2
 
     .line 21
+    iput v2, v0, Lz46;->b:I
+
     .line 22
-    if-nez p2, :cond_1
-
     .line 23
-    .line 24
-    iget-object p2, p0, Lfca;->f:Lorg/telegram/tgnet/tl/TL_account$contentSettings;
+    invoke-interface {p1, v1}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
 
+    .line 24
     .line 25
     .line 26
-    if-eqz p2, :cond_0
+    move-result-object v2
 
     .line 27
-    .line 28
-    iget-boolean p2, p2, Lorg/telegram/tgnet/tl/TL_account$contentSettings;->sensitive_can_change:Z
+    if-nez v2, :cond_1
 
+    .line 28
     .line 29
+    move-object v2, v3
+
     .line 30
-    if-nez p2, :cond_1
+    :cond_1
+    iput-object v2, v0, Lz46;->d:Ljava/lang/Object;
 
     .line 31
     .line 32
-    :cond_0
-    sget-object p0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+    invoke-interface {p1, v1}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
 
     .line 33
     .line 34
-    invoke-virtual {p1, p0}, Lmq5;->a(Ljava/lang/Object;)V
-
     .line 35
-    .line 36
-    .line 37
-    return-void
+    move-result-object v2
 
+    .line 36
+    if-nez v2, :cond_2
+
+    .line 37
     .line 38
-    :cond_1
-    invoke-static {}, Lorg/telegram/ui/LaunchActivity;->R()Lorg/telegram/ui/ActionBar/e;
+    move-object v2, v3
 
     .line 39
+    :cond_2
+    iput-object v2, v0, Lz46;->e:Ljava/io/Serializable;
+
     .line 40
     .line 41
-    move-result-object p2
+    invoke-interface {p1, v1}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
 
     .line 42
-    new-instance v0, Llp9;
-
     .line 43
     .line 44
-    const/4 v1, 0x7
+    move-result-object v2
 
     .line 45
-    iget-object v2, p0, Lfca;->r:Ld97;
+    if-eqz v2, :cond_3
 
     .line 46
     .line 47
-    invoke-direct {v0, v2, p1, v1}, Llp9;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    move-object v3, v2
 
     .line 48
+    :cond_3
+    iput-object v3, v0, Lz46;->f:Ljava/io/Serializable;
+
     .line 49
     .line 50
-    if-nez p2, :cond_2
+    const/4 v3, 0x2
 
     .line 51
-    .line 52
-    const/4 p1, 0x0
+    const-wide/16 v4, 0x0
 
+    .line 52
     .line 53
-    goto :goto_0
+    if-lt p0, v3, :cond_4
 
     .line 54
-    :cond_2
-    invoke-virtual {p2}, Lorg/telegram/ui/ActionBar/e;->getResourceProvider()Lckb;
-
     .line 55
+    invoke-interface {p1, v1}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
+
     .line 56
     .line 57
-    move-result-object p1
-
     .line 58
-    :goto_0
-    iget p2, p0, Lfca;->n:I
+    move-result-wide v6
 
     .line 59
-    .line 60
-    iget-object p0, p0, Lfca;->h:Landroid/content/Context;
+    invoke-interface {p1, v1}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
 
+    .line 60
     .line 61
     .line 62
-    invoke-static {p2, p1, v0, p0}, Lorg/telegram/ui/ThemeActivity;->H0(ILckb;Lv8c;Landroid/content/Context;)V
+    move-result-wide v8
 
     .line 63
+    goto :goto_0
+
     .line 64
+    :cond_4
+    move-wide v6, v4
+
     .line 65
-    return-void
+    move-wide v8, v6
 
     .line 66
-    :cond_3
-    sget-object p0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+    :goto_0
+    const/4 v10, 0x3
 
     .line 67
+    const/4 v11, 0x1
+
     .line 68
-    invoke-virtual {p1, p0}, Lmq5;->a(Ljava/lang/Object;)V
+    if-lt p0, v10, :cond_5
 
     .line 69
     .line 70
+    invoke-interface {p1, v1}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
     .line 71
-    return-void
+    .line 72
+    .line 73
+    move-result p0
+
+    .line 74
+    invoke-static {p0}, Ljw8;->f(I)I
+
+    .line 75
+    .line 76
+    .line 77
+    move-result p0
+
+    .line 78
+    invoke-virtual {v0, p0}, Lz46;->o(I)V
+
+    .line 79
+    .line 80
+    .line 81
+    goto :goto_1
+
+    .line 82
+    :cond_5
+    invoke-static {v2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    .line 83
+    .line 84
+    .line 85
+    move-result p0
+
+    .line 86
+    if-eqz p0, :cond_6
+
+    .line 87
+    .line 88
+    move v3, v11
+
+    .line 89
+    :cond_6
+    invoke-virtual {v0, v3}, Lz46;->o(I)V
+
+    .line 90
+    .line 91
+    .line 92
+    :goto_1
+    new-instance p0, Lfca;
+
+    .line 93
+    .line 94
+    invoke-virtual {v0}, Lz46;->c()Ljw8;
+
+    .line 95
+    .line 96
+    .line 97
+    move-result-object p1
+
+    .line 98
+    invoke-direct {p0, p1}, Lfca;-><init>(Ljw8;)V
+
+    .line 99
+    .line 100
+    .line 101
+    iput-wide v8, p0, Lfca;->e:J
+
+    .line 102
+    .line 103
+    iput-wide v6, p0, Lfca;->b:J
+
+    .line 104
+    .line 105
+    cmp-long p1, v6, v4
+
+    .line 106
+    .line 107
+    if-lez p1, :cond_7
+
+    .line 108
+    .line 109
+    move v1, v11
+
+    .line 110
+    :cond_7
+    iput-boolean v1, p0, Lfca;->d:Z
+
+    .line 111
+    .line 112
+    return-object p0
 .end method

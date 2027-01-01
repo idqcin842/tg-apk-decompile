@@ -1,135 +1,132 @@
 .class public final Lhod;
-.super Lend;
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+
+# instance fields
+.field public bot:Lsxb;
+
+.field public id:Ljava/lang/String;
 
 
 # virtual methods
-.method public final a(JLjava/lang/Object;)V
-    .locals 0
+.method public final deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
+    .locals 1
 
     .line 1
-    invoke-static {p1, p2, p3}, Ld0e;->l(JLjava/lang/Object;)Ljava/lang/Object;
+    const p0, -0xa88f73
 
     .line 2
     .line 3
     .line 4
-    move-result-object p0
+    if-eq p0, p2, :cond_0
 
     .line 5
-    check-cast p0, Lzkd;
-
     .line 6
+    const/4 p0, 0x0
+
     .line 7
-    check-cast p0, Lhbd;
+    goto :goto_0
 
     .line 8
-    .line 9
-    const/4 p1, 0x0
+    :cond_0
+    new-instance p0, Lp1d;
 
-    .line 10
-    iput-boolean p1, p0, Lhbd;->a:Z
-
-    .line 11
-    .line 12
-    return-void
-.end method
-
-.method public final b(Lrjd;Lrjd;J)V
-    .locals 3
-
-    .line 1
-    invoke-static {p3, p4, p1}, Ld0e;->l(JLjava/lang/Object;)Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    check-cast p0, Lzkd;
-
-    .line 6
-    .line 7
-    invoke-static {p3, p4, p2}, Ld0e;->l(JLjava/lang/Object;)Ljava/lang/Object;
-
-    .line 8
     .line 9
     .line 10
-    move-result-object p2
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 11
-    check-cast p2, Lzkd;
-
     .line 12
     .line 13
-    invoke-interface {p0}, Ljava/util/List;->size()I
+    new-instance v0, Ljava/util/ArrayList;
 
     .line 14
     .line 15
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
     .line 16
-    move-result v0
-
     .line 17
-    invoke-interface {p2}, Ljava/util/List;->size()I
-
     .line 18
+    iput-object v0, p0, Lp1d;->peer_types:Ljava/util/ArrayList;
+
     .line 19
     .line 20
-    move-result v1
+    new-instance v0, Ljava/util/ArrayList;
 
     .line 21
-    if-lez v0, :cond_1
-
     .line 22
-    .line 23
-    if-lez v1, :cond_1
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
+    .line 23
     .line 24
     .line 25
-    move-object v2, p0
+    iput-object v0, p0, Lp1d;->users:Ljava/util/ArrayList;
 
     .line 26
-    check-cast v2, Lhbd;
-
     .line 27
+    :goto_0
+    const-string v0, "messages.preparedInlineMessage"
+
     .line 28
-    iget-boolean v2, v2, Lhbd;->a:Z
-
     .line 29
-    .line 30
-    if-nez v2, :cond_0
+    invoke-static {v0, p0, p1, p2, p3}, Lorg/telegram/tgnet/TLObject;->TLdeserialize(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
 
+    .line 30
     .line 31
     .line 32
-    add-int/2addr v1, v0
+    move-result-object p0
 
     .line 33
-    invoke-interface {p0, v1}, Lzkd;->f(I)Lzkd;
+    check-cast p0, Lp1d;
 
     .line 34
     .line 35
-    .line 36
-    move-result-object p0
+    return-object p0
+.end method
 
-    .line 37
-    :cond_0
-    invoke-interface {p0, p2}, Ljava/util/List;->addAll(Ljava/util/Collection;)Z
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
-    .line 38
-    .line 39
-    .line 40
-    :cond_1
-    if-lez v0, :cond_2
+    .line 1
+    const-string p0, "messages.getPreparedInlineMessage"
 
-    .line 41
-    .line 42
-    move-object p2, p0
+    .line 2
+    .line 3
+    return-object p0
+.end method
 
-    .line 43
-    :cond_2
-    invoke-static {p3, p4, p1, p2}, Ld0e;->d(JLjava/lang/Object;Ljava/lang/Object;)V
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 1
 
-    .line 44
-    .line 45
-    .line 46
+    .line 1
+    const v0, -0x7a814248
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object v0, p0, Lhod;->bot:Lsxb;
+
+    .line 8
+    .line 9
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 10
+    .line 11
+    .line 12
+    iget-object p0, p0, Lhod;->id:Ljava/lang/String;
+
+    .line 13
+    .line 14
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
+
+    .line 15
+    .line 16
+    .line 17
     return-void
 .end method

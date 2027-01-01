@@ -1,96 +1,256 @@
-.class public final Lst0;
-.super Lorg/telegram/ui/ActionBar/a;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final synthetic Lst0;
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Lorg/telegram/tgnet/RequestDelegate;
 
 
-# virtual methods
-.method public final onMeasure(II)V
-    .locals 1
+# instance fields
+.field public final synthetic a:B
+
+.field public final synthetic b:I
+
+
+# direct methods
+.method public synthetic constructor <init>(IB)V
+    .locals 0
 
     .line 1
-    invoke-static {}, Lnl;->R1()Z
+    iput-byte p2, p0, Lst0;->a:B
 
     .line 2
     .line 3
-    .line 4
-    move-result v0
+    iput p1, p0, Lst0;->b:I
 
+    .line 4
     .line 5
-    if-eqz v0, :cond_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
     .line 7
-    sget-boolean v0, Lnl;->E:Z
+    .line 8
+    return-void
+.end method
 
+
+# virtual methods
+.method public final run(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
+    .locals 2
+
+    .line 1
+    iget-byte v0, p0, Lst0;->a:B
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    iget p0, p0, Lst0;->b:I
+
+    .line 5
+    .line 6
+    packed-switch v0, :pswitch_data_0
+
+    .line 7
     .line 8
     .line 9
-    if-nez v0, :cond_0
+    invoke-static {p0, p1, p2}, Lorg/telegram/messenger/voip/VoIPPreNotificationService;->a(ILorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
 
     .line 10
     .line 11
-    invoke-static {}, Lnl;->Q1()Z
-
     .line 12
-    .line 13
-    .line 14
-    move-result v0
+    return-void
 
+    .line 13
+    :pswitch_0
+    instance-of p2, p1, Lboc;
+
+    .line 14
     .line 15
-    if-nez v0, :cond_0
+    if-eqz p2, :cond_0
 
     .line 16
     .line 17
-    sget-object p1, Lnl;->q:Landroid/graphics/Point;
+    check-cast p1, Lboc;
 
     .line 18
     .line 19
-    iget v0, p1, Landroid/graphics/Point;->x:I
+    invoke-static {p0}, Lra7;->w1(I)Lra7;
 
     .line 20
     .line 21
-    iget p1, p1, Landroid/graphics/Point;->y:I
-
     .line 22
+    move-result-object p0
+
     .line 23
-    invoke-static {v0, p1}, Ljava/lang/Math;->min(II)I
+    invoke-virtual {p0, p1, v1}, Lra7;->f4(Lwnc;Z)V
 
     .line 24
     .line 25
     .line 26
-    move-result p1
+    :cond_0
+    return-void
 
     .line 27
-    int-to-float p1, p1
+    :pswitch_1
+    invoke-static {p0, p1, p2}, Lorg/telegram/messenger/voip/VoIPGroupNotification;->a(ILorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
 
     .line 28
-    const v0, 0x3f4ccccd    # 0.8f
-
     .line 29
     .line 30
+    return-void
+
     .line 31
-    mul-float/2addr p1, v0
+    :pswitch_2
+    new-instance p2, Ltz5;
 
     .line 32
-    float-to-int p1, p1
-
     .line 33
-    const/high16 v0, 0x40000000    # 2.0f
+    invoke-direct {p2, p0, p1}, Ltz5;-><init>(ILorg/telegram/tgnet/TLObject;)V
 
     .line 34
     .line 35
-    invoke-static {p1, v0}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
-
     .line 36
+    invoke-static {p2}, Lgm;->h3(Ljava/lang/Runnable;)V
+
     .line 37
     .line 38
-    move-result p1
-
     .line 39
-    :cond_0
-    invoke-super {p0, p1, p2}, Lorg/telegram/ui/ActionBar/a;->onMeasure(II)V
+    return-void
 
     .line 40
+    :pswitch_3
+    invoke-static {p0, p1, p2}, Lorg/telegram/messenger/voip/OpusDred;->j(ILorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
+
     .line 41
     .line 42
+    .line 43
     return-void
+
+    .line 44
+    :pswitch_4
+    instance-of p2, p1, Ldpb;
+
+    .line 45
+    .line 46
+    if-eqz p2, :cond_1
+
+    .line 47
+    .line 48
+    check-cast p1, Ldpb;
+
+    .line 49
+    .line 50
+    invoke-static {p0, p1}, Ljl7;->a(ILdpb;)V
+
+    .line 51
+    .line 52
+    .line 53
+    :cond_1
+    return-void
+
+    .line 54
+    :pswitch_5
+    instance-of p2, p1, Ldpb;
+
+    .line 55
+    .line 56
+    if-eqz p2, :cond_2
+
+    .line 57
+    .line 58
+    check-cast p1, Ldpb;
+
+    .line 59
+    .line 60
+    invoke-static {p0, p1}, Ljl7;->a(ILdpb;)V
+
+    .line 61
+    .line 62
+    .line 63
+    :cond_2
+    return-void
+
+    .line 64
+    :pswitch_6
+    sget-object p2, Lorg/telegram/ui/LaunchActivity;->G1:Ljava/lang/String;
+
+    .line 65
+    .line 66
+    new-instance p2, Ltz5;
+
+    .line 67
+    .line 68
+    invoke-direct {p2, p1, p0, v1}, Ltz5;-><init>(Lorg/telegram/tgnet/TLObject;IB)V
+
+    .line 69
+    .line 70
+    .line 71
+    invoke-static {p2}, Lgm;->h3(Ljava/lang/Runnable;)V
+
+    .line 72
+    .line 73
+    .line 74
+    return-void
+
+    .line 75
+    :pswitch_7
+    sget-object p2, Lorg/telegram/ui/LaunchActivity;->G1:Ljava/lang/String;
+
+    .line 76
+    .line 77
+    new-instance p2, Ltz5;
+
+    .line 78
+    .line 79
+    const/4 v0, 0x1
+
+    .line 80
+    invoke-direct {p2, p1, p0, v0}, Ltz5;-><init>(Lorg/telegram/tgnet/TLObject;IB)V
+
+    .line 81
+    .line 82
+    .line 83
+    invoke-static {p2}, Lgm;->h3(Ljava/lang/Runnable;)V
+
+    .line 84
+    .line 85
+    .line 86
+    return-void
+
+    .line 87
+    :pswitch_8
+    new-instance p1, Ltt0;
+
+    .line 88
+    .line 89
+    invoke-direct {p1, p0, v1}, Ltt0;-><init>(IB)V
+
+    .line 90
+    .line 91
+    .line 92
+    invoke-static {p1}, Lgm;->h3(Ljava/lang/Runnable;)V
+
+    .line 93
+    .line 94
+    .line 95
+    return-void
+
+    .line 96
+    nop
+
+    .line 97
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

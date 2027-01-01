@@ -1,349 +1,240 @@
-.class public final synthetic Lyn2;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public abstract Lyn2;
+.super Landroid/app/Activity;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Liu8;
+.implements Lx16;
+.implements Lgw5;
 
 
 # instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Ljava/lang/Object;
+.field public final a:Lz16;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;B)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 1
 
     .line 1
-    iput-byte p2, p0, Lyn2;->a:B
+    invoke-direct {p0}, Landroid/app/Activity;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lyn2;->b:Ljava/lang/Object;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lz16;
 
+    .line 5
     .line 6
+    invoke-direct {v0, p0}, Lz16;-><init>(Lx16;)V
+
     .line 7
     .line 8
+    .line 9
+    iput-object v0, p0, Lyn2;->a:Lz16;
+
+    .line 10
+    .line 11
     return-void
 .end method
 
 
 # virtual methods
-.method public final get()Ljava/lang/Object;
-    .locals 7
+.method public dispatchKeyEvent(Landroid/view/KeyEvent;)Z
+    .locals 2
 
     .line 1
-    iget-byte v0, p0, Lyn2;->a:B
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
     .line 3
-    iget-object p0, p0, Lyn2;->b:Ljava/lang/Object;
-
     .line 4
-    .line 5
-    packed-switch v0, :pswitch_data_0
+    invoke-virtual {p0}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
 
+    .line 5
     .line 6
     .line 7
+    move-result-object v0
+
     .line 8
-    check-cast p0, Lie4;
+    invoke-virtual {v0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
 
     .line 9
     .line 10
-    new-instance v0, Lpi5;
-
     .line 11
+    move-result-object v0
+
     .line 12
-    invoke-direct {v0, p0}, Lpi5;-><init>(Lie4;)V
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 13
     .line 14
     .line 15
-    return-object v0
+    invoke-static {v0, p1}, Lu2f;->d(Landroid/view/View;Landroid/view/KeyEvent;)Z
 
     .line 16
-    :pswitch_0
-    check-cast p0, Lcom/google/firebase/components/ComponentRegistrar;
-
     .line 17
     .line 18
-    return-object p0
+    move-result v1
 
     .line 19
-    :pswitch_1
-    check-cast p0, Ljava/lang/String;
+    if-eqz v1, :cond_0
 
     .line 20
     .line 21
-    const-string v0, "."
+    const/4 p0, 0x1
 
     .line 22
+    return p0
+
     .line 23
-    const-string v1, "Could not instantiate "
+    :cond_0
+    invoke-static {p0, v0, p0, p1}, Lwbh;->a(Lgw5;Landroid/view/View;Landroid/view/Window$Callback;Landroid/view/KeyEvent;)Z
 
     .line 24
     .line 25
-    const-string v2, " is not an instance of com.google.firebase.components.ComponentRegistrar"
-
     .line 26
+    move-result p0
+
     .line 27
-    const-string v3, "Class "
+    return p0
+.end method
 
-    .line 28
-    .line 29
-    const/4 v4, 0x0
+.method public final dispatchKeyShortcutEvent(Landroid/view/KeyEvent;)Z
+    .locals 1
 
-    .line 30
-    :try_start_0
-    invoke-static {p0}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 31
-    .line 32
-    .line 33
-    move-result-object v5
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p0}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
 
-    .line 34
-    const-class v6, Lcom/google/firebase/components/ComponentRegistrar;
+    .line 5
+    .line 6
+    .line 7
+    move-result-object v0
 
-    .line 35
-    .line 36
-    invoke-virtual {v6, v5}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
+    .line 8
+    invoke-virtual {v0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
 
-    .line 37
-    .line 38
-    .line 39
-    move-result v6
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v0
 
-    .line 40
-    if-eqz v6, :cond_0
+    .line 12
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 41
-    .line 42
-    invoke-virtual {v5, v4}, Ljava/lang/Class;->getDeclaredConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+    .line 13
+    .line 14
+    .line 15
+    invoke-static {v0, p1}, Lu2f;->d(Landroid/view/View;Landroid/view/KeyEvent;)Z
 
-    .line 43
-    .line 44
-    .line 45
-    move-result-object v2
+    .line 16
+    .line 17
+    .line 18
+    move-result v0
 
-    .line 46
-    invoke-virtual {v2, v4}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+    .line 19
+    if-eqz v0, :cond_0
 
-    .line 47
-    .line 48
-    .line 49
-    move-result-object v2
+    .line 20
+    .line 21
+    const/4 p0, 0x1
 
-    .line 50
-    check-cast v2, Lcom/google/firebase/components/ComponentRegistrar;
+    .line 22
+    return p0
 
-    .line 51
-    .line 52
-    move-object v4, v2
-
-    .line 53
-    goto :goto_0
-
-    .line 54
+    .line 23
     :cond_0
-    new-instance v5, Lko5;
+    invoke-super {p0, p1}, Landroid/app/Activity;->dispatchKeyShortcutEvent(Landroid/view/KeyEvent;)Z
 
-    .line 55
-    .line 56
-    new-instance v6, Ljava/lang/StringBuilder;
+    .line 24
+    .line 25
+    .line 26
+    move-result p0
 
-    .line 57
-    .line 58
-    invoke-direct {v6, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    .line 27
+    return p0
+.end method
 
-    .line 59
-    .line 60
-    .line 61
-    invoke-virtual {v6, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+.method public final i(Landroid/view/KeyEvent;)Z
+    .locals 0
 
-    .line 62
-    .line 63
-    .line 64
-    invoke-virtual {v6, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 65
-    .line 66
-    .line 67
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    .line 2
+    .line 3
+    .line 4
+    invoke-super {p0, p1}, Landroid/app/Activity;->dispatchKeyEvent(Landroid/view/KeyEvent;)Z
 
-    .line 68
-    .line 69
-    .line 70
-    move-result-object v2
+    .line 5
+    .line 6
+    .line 7
+    move-result p0
 
-    .line 71
-    invoke-direct {v5, v2}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+    .line 8
+    return p0
+.end method
 
-    .line 72
-    .line 73
-    .line 74
-    throw v5
-    :try_end_0
-    .catch Ljava/lang/ClassNotFoundException; {:try_start_0 .. :try_end_0} :catch_4
-    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_3
-    .catch Ljava/lang/InstantiationException; {:try_start_0 .. :try_end_0} :catch_2
-    .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_0 .. :try_end_0} :catch_0
+.method public onCreate(Landroid/os/Bundle;)V
+    .locals 0
 
-    .line 75
-    :catch_0
-    move-exception v0
+    .line 1
+    invoke-super {p0, p1}, Landroid/app/Activity;->onCreate(Landroid/os/Bundle;)V
 
-    .line 76
-    new-instance v2, Lko5;
+    .line 2
+    .line 3
+    .line 4
+    sget p1, Ly99;->b:I
 
-    .line 77
-    .line 78
-    invoke-static {v1, p0}, Lpw;->k(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .line 5
+    .line 6
+    invoke-static {p0}, Lw99;->b(Landroid/app/Activity;)V
 
-    .line 79
-    .line 80
-    .line 81
-    move-result-object p0
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
 
-    .line 82
-    invoke-direct {v2, p0, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+.method public onSaveInstanceState(Landroid/os/Bundle;)V
+    .locals 2
 
-    .line 83
-    .line 84
-    .line 85
-    throw v2
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 86
-    :catch_1
-    move-exception v0
+    .line 2
+    .line 3
+    .line 4
+    const-string v0, "setCurrentState"
 
-    .line 87
-    new-instance v2, Lko5;
+    .line 5
+    .line 6
+    iget-object v1, p0, Lyn2;->a:Lz16;
 
-    .line 88
-    .line 89
-    invoke-static {v1, p0}, Lpw;->k(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .line 7
+    .line 8
+    invoke-virtual {v1, v0}, Lz16;->d(Ljava/lang/String;)V
 
-    .line 90
-    .line 91
-    .line 92
-    move-result-object p0
+    .line 9
+    .line 10
+    .line 11
+    sget-object v0, Lo16;->c:Lo16;
 
-    .line 93
-    invoke-direct {v2, p0, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+    .line 12
+    .line 13
+    invoke-virtual {v1, v0}, Lz16;->f(Lo16;)V
 
-    .line 94
-    .line 95
-    .line 96
-    throw v2
+    .line 14
+    .line 15
+    .line 16
+    invoke-super {p0, p1}, Landroid/app/Activity;->onSaveInstanceState(Landroid/os/Bundle;)V
 
-    .line 97
-    :catch_2
-    move-exception v2
-
-    .line 98
-    new-instance v3, Lko5;
-
-    .line 99
-    .line 100
-    invoke-static {v1, p0, v0}, Lxf4;->x(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    .line 101
-    .line 102
-    .line 103
-    move-result-object p0
-
-    .line 104
-    invoke-direct {v3, p0, v2}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    .line 105
-    .line 106
-    .line 107
-    throw v3
-
-    .line 108
-    :catch_3
-    move-exception v2
-
-    .line 109
-    new-instance v3, Lko5;
-
-    .line 110
-    .line 111
-    invoke-static {v1, p0, v0}, Lxf4;->x(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    .line 112
-    .line 113
-    .line 114
-    move-result-object p0
-
-    .line 115
-    invoke-direct {v3, p0, v2}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    .line 116
-    .line 117
-    .line 118
-    throw v3
-
-    .line 119
-    :catch_4
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 120
-    .line 121
-    invoke-direct {v0, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 122
-    .line 123
-    .line 124
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 125
-    .line 126
-    .line 127
-    const-string p0, " is not an found."
-
-    .line 128
-    .line 129
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 130
-    .line 131
-    .line 132
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 133
-    .line 134
-    .line 135
-    move-result-object p0
-
-    .line 136
-    const-string v0, "ComponentDiscovery"
-
-    .line 137
-    .line 138
-    invoke-static {v0, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 139
-    .line 140
-    .line 141
-    :goto_0
-    return-object v4
-
-    .line 142
-    nop
-
-    .line 143
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 17
+    .line 18
+    .line 19
+    return-void
 .end method

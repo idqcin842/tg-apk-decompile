@@ -2,20 +2,54 @@ package p000;
 
 import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class up1 extends sa8 {
+public final /* synthetic */ class up1 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ vr1 f73900a;
+    public final /* synthetic */ byte f76131a;
 
-    public up1(vr1 vr1Var) {
-        this.f73900a = vr1Var;
+    /* renamed from: b */
+    public final /* synthetic */ h27 f76132b;
+
+    public /* synthetic */ up1(h6a h6aVar, h27 h27Var) {
+        this.f76131a = (byte) 2;
+        this.f76132b = h27Var;
     }
 
-    @Override // p000.sa8, p000.ya8
-    /* renamed from: M */
-    public final za8 mo5769M(w07 w07Var, TLRPC.FileLocation fileLocation, int i, boolean z, boolean z2) {
-        return this.f73900a.m28274c7(w07Var, fileLocation, i, z, false);
+    @Override // java.lang.Runnable
+    public final void run() {
+        TLRPC.Message message;
+        byte b = this.f76131a;
+        h27 h27Var = this.f76132b;
+        switch (b) {
+            case 0:
+                h27Var.f25375q = false;
+                break;
+            case 1:
+                pme.m23099f(h27Var);
+                break;
+            case 2:
+                if (h27Var != null && (message = h27Var.f25345k) != null) {
+                    message.reqId = 0;
+                    break;
+                }
+                break;
+            case 3:
+                n60 n60Var = (n60) w7e.f81489Y4.remove(h27Var);
+                if (n60Var != null) {
+                    n60Var.f45916i = null;
+                    break;
+                }
+                break;
+            default:
+                xm7.m32092f(h27Var.f25233K1).m32101k(xm7.f86486B1, h27Var);
+                break;
+        }
+    }
+
+    public /* synthetic */ up1(h27 h27Var, byte b) {
+        this.f76131a = b;
+        this.f76132b = h27Var;
     }
 }

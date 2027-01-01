@@ -1,6 +1,6 @@
 .class public final synthetic Lorg/telegram/ui/Cells/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -43,11 +43,11 @@
 
     .line 2
     .line 3
-    iget-object v1, v0, Lorg/telegram/ui/Cells/ThemesHorizontalListCell$InnerThemeView;->b0:Lorg/telegram/ui/Cells/f;
+    iget-object v1, v0, Lorg/telegram/ui/Cells/ThemesHorizontalListCell$InnerThemeView;->e0:Lorg/telegram/ui/Cells/f;
 
     .line 4
     .line 5
-    iget-object v1, v1, Lorg/telegram/ui/Cells/f;->i3:Ljava/util/HashMap;
+    iget-object v1, v1, Lorg/telegram/ui/Cells/f;->k3:Ljava/util/HashMap;
 
     .line 6
     .line 7
@@ -55,7 +55,7 @@
 
     .line 8
     .line 9
-    instance-of v2, p0, Lorg/telegram/tgnet/TLRPC$TL_wallPaper;
+    instance-of v2, p0, Loqc;
 
     .line 10
     .line 11
@@ -66,18 +66,18 @@
 
     .line 13
     .line 14
-    check-cast p0, Lorg/telegram/tgnet/TLRPC$WallPaper;
+    check-cast p0, Lkqc;
 
     .line 15
     .line 16
-    iget-object v2, p0, Lorg/telegram/tgnet/TLRPC$WallPaper;->document:Lorg/telegram/tgnet/TLRPC$Document;
+    iget-object v2, p0, Lkqc;->document:Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 17
     .line 18
     const/4 v4, 0x0
 
     .line 19
-    invoke-static {v4, v2}, Lb84;->s(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;)Ljava/lang/String;
+    invoke-static {v4, v2}, Lq94;->t(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;)Ljava/lang/String;
 
     .line 20
     .line 21
@@ -97,7 +97,7 @@
 
     .line 28
     .line 29
-    iget-object v4, v0, Lorg/telegram/ui/Cells/ThemesHorizontalListCell$InnerThemeView;->b:Lfkb;
+    iget-object v4, v0, Lorg/telegram/ui/Cells/ThemesHorizontalListCell$InnerThemeView;->b:Lv7e;
 
     .line 30
     .line 31
@@ -106,15 +106,15 @@
     .line 32
     .line 33
     .line 34
-    iget-object v0, v0, Lorg/telegram/ui/Cells/ThemesHorizontalListCell$InnerThemeView;->b:Lfkb;
+    iget-object v0, v0, Lorg/telegram/ui/Cells/ThemesHorizontalListCell$InnerThemeView;->b:Lv7e;
 
     .line 35
     .line 36
-    iget v0, v0, Lfkb;->F:I
+    iget v0, v0, Lv7e;->I:I
 
     .line 37
     .line 38
-    invoke-static {v0}, Lb84;->H(I)Lb84;
+    invoke-static {v0}, Lq94;->I(I)Lq94;
 
     .line 39
     .line 40
@@ -122,11 +122,11 @@
     move-result-object v0
 
     .line 42
-    iget-object v1, p0, Lorg/telegram/tgnet/TLRPC$WallPaper;->document:Lorg/telegram/tgnet/TLRPC$Document;
+    iget-object v1, p0, Lkqc;->document:Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 43
     .line 44
-    invoke-virtual {v0, v1, p0, v3, v3}, Lb84;->Z(Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/Object;II)V
+    invoke-virtual {v0, v1, p0, v3, v3}, Lq94;->a0(Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/Object;II)V
 
     .line 45
     .line 46
@@ -136,11 +136,11 @@
 
     .line 48
     :cond_1
-    iget-object p0, v0, Lorg/telegram/ui/Cells/ThemesHorizontalListCell$InnerThemeView;->b:Lfkb;
+    iget-object p0, v0, Lorg/telegram/ui/Cells/ThemesHorizontalListCell$InnerThemeView;->b:Lv7e;
 
     .line 49
     .line 50
-    iput-boolean v3, p0, Lfkb;->f:Z
+    iput-boolean v3, p0, Lv7e;->f:Z
 
     .line 51
     .line 52

@@ -1,79 +1,60 @@
 package p000;
 
-import android.os.Bundle;
-import org.telegram.messenger.MediaController;
-import org.telegram.p006ui.LaunchActivity;
-import org.telegram.tgnet.TLRPC;
+import android.media.AudioFocusRequest;
+import android.media.AudioManager;
+import android.os.Build;
+import android.os.Handler;
+import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class y10 implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class y10 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f85565a;
+    public final byte f88131a;
 
     /* renamed from: b */
-    public final /* synthetic */ h30 f85566b;
+    public final AudioManager.OnAudioFocusChangeListener f88132b;
 
     /* renamed from: c */
-    public final /* synthetic */ w07 f85567c;
+    public final Handler f88133c;
 
-    public /* synthetic */ y10(h30 h30Var, w07 w07Var, byte b) {
-        this.f85565a = b;
-        this.f85566b = h30Var;
-        this.f85567c = w07Var;
+    /* renamed from: d */
+    public final k10 f88134d;
+
+    /* renamed from: e */
+    public final boolean f88135e;
+
+    /* renamed from: f */
+    public final Object f88136f;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public y10(int i, AudioManager.OnAudioFocusChangeListener onAudioFocusChangeListener, Handler handler, k10 k10Var, boolean z, boolean z2) {
+        this.f88131a = i;
+        this.f88133c = handler;
+        this.f88134d = k10Var;
+        this.f88135e = z;
+        if (Build.VERSION.SDK_INT < 26) {
+            this.f88132b = new x10(onAudioFocusChangeListener, handler);
+            this.f88136f = null;
+        } else {
+            this.f88132b = onAudioFocusChangeListener;
+            this.f88136f = new AudioFocusRequest.Builder(i).setAudioAttributes(k10Var.m13955b()).setWillPauseWhenDucked(z).setOnAudioFocusChangeListener(onAudioFocusChangeListener, handler).setAcceptsDelayedFocusGain(z2).build();
+        }
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f85565a;
-        w07 w07Var = this.f85567c;
-        h30 h30Var = this.f85566b;
-        switch (b) {
-            case 0:
-                y87 y87Var = h30Var.f25687l2;
-                if (y87Var != null) {
-                    TLRPC.Document m31377a = y87Var.m31377a();
-                    y87Var.f86399c.remove(w07Var);
-                    if (y87Var.m31377a() != m31377a) {
-                        y87Var.m31381e();
-                    }
-                    if (!h30Var.f25687l2.f86399c.isEmpty()) {
-                        zk7.m32464f(h30Var.f40343a).m32473k(zk7.f90662X3, h30Var.f25687l2);
-                        break;
-                    } else {
-                        MediaController.m18040z().m18089k();
-                        h30Var.dismiss();
-                        break;
-                    }
-                }
-                break;
-            default:
-                LaunchActivity launchActivity = h30Var.f25707v2;
-                int i = e7c.f14729t0;
-                int i2 = h30Var.f40343a;
-                if (i != i2) {
-                    launchActivity.m19512N0(i2);
-                }
-                Bundle bundle = new Bundle();
-                long m28783B0 = w07.m28783B0(w07Var.f78764k);
-                if (ib3.m11586B(m28783B0)) {
-                    bundle.putInt("enc_id", (int) (m28783B0 & 4294967295L));
-                } else if (ib3.m11588D(m28783B0)) {
-                    bundle.putLong("user_id", m28783B0);
-                } else {
-                    TLRPC.Chat m5212M0 = d97.m5125s1(h30Var.f40343a).m5212M0(Long.valueOf(-m28783B0));
-                    if (m5212M0 != null && m5212M0.migrated_to != null) {
-                        bundle.putLong("migrated_to", m28783B0);
-                        m28783B0 = -m5212M0.migrated_to.channel_id;
-                    }
-                    bundle.putLong("chat_id", -m28783B0);
-                }
-                bundle.putInt("message_id", w07Var.m29052f1());
-                zk7.m32464f(h30Var.f40343a).m32473k(4, new Object[0]);
-                launchActivity.m19539t0(new vr1(bundle), false, false);
-                h30Var.dismiss();
-                break;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (!(obj instanceof y10)) {
+            return false;
+        }
+        y10 y10Var = (y10) obj;
+        return this.f88131a == y10Var.f88131a && this.f88135e == y10Var.f88135e && Objects.equals(this.f88132b, y10Var.f88132b) && this.f88133c.equals(y10Var.f88133c) && Objects.equals(this.f88134d, y10Var.f88134d);
+    }
+
+    public final int hashCode() {
+        return Objects.hash(Integer.valueOf(this.f88131a), this.f88132b, this.f88133c, this.f88134d, Boolean.valueOf(this.f88135e));
     }
 }

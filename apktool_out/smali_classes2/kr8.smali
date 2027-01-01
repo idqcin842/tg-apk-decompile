@@ -1,302 +1,755 @@
-.class public final synthetic Lkr8;
+.class public final Lkr8;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lv8c;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public final a:I
 
-.field public final synthetic b:Lpr8;
+.field public b:Z
 
-.field public final synthetic c:Lorg/telegram/tgnet/tl/TL_stars$SavedStarGift;
+.field public c:Lmr8;
+
+.field public final d:Ljava/util/ArrayList;
+
+.field public final e:Ljava/util/ArrayList;
+
+.field public final f:Ljava/util/ArrayList;
+
+.field public final g:[Z
+
+.field public final h:Ljava/util/ArrayList;
+
+.field public i:Z
+
+.field public final j:Ljava/util/ArrayList;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lpr8;Lorg/telegram/tgnet/tl/TL_stars$SavedStarGift;B)V
-    .locals 0
+.method public constructor <init>(II)V
+    .locals 7
 
     .line 1
-    iput-byte p3, p0, Lkr8;->a:B
+    const/4 v0, 0x0
 
     .line 2
-    .line 3
-    iput-object p1, p0, Lkr8;->b:Lpr8;
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
+    .line 3
     .line 4
     .line 5
-    iput-object p2, p0, Lkr8;->c:Lorg/telegram/tgnet/tl/TL_stars$SavedStarGift;
+    move-result-object v3
 
     .line 6
-    .line 7
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 8
-    .line 9
-    .line 10
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a(Ljava/lang/Object;)V
-    .locals 5
-
-    .line 1
-    iget-byte v0, p0, Lkr8;->a:B
-
-    .line 2
-    .line 3
-    iget-object v1, p0, Lkr8;->c:Lorg/telegram/tgnet/tl/TL_stars$SavedStarGift;
-
-    .line 4
-    .line 5
-    iget-object p0, p0, Lkr8;->b:Lpr8;
-
-    .line 6
     .line 7
-    const/4 v2, 0x1
-
     .line 8
-    packed-switch v0, :pswitch_data_0
-
     .line 9
+    new-instance v1, Ljava/util/ArrayList;
+
     .line 10
     .line 11
-    check-cast p1, Lorg/telegram/tgnet/tl/TL_stars$TL_starGiftCollection;
+    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
 
     .line 12
     .line 13
-    iget-object p0, p0, Lpr8;->a:Lkca;
-
     .line 14
+    iput-object v1, p0, Lkr8;->d:Ljava/util/ArrayList;
+
     .line 15
-    iget-object v0, p0, Ltr8;->e:Leta;
-
     .line 16
+    new-instance v1, Ljava/util/ArrayList;
+
     .line 17
-    iget v3, p1, Lorg/telegram/tgnet/tl/TL_stars$TL_starGiftCollection;->collection_id:I
-
     .line 18
-    .line 19
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
 
+    .line 19
     .line 20
     .line 21
+    iput-object v1, p0, Lkr8;->e:Ljava/util/ArrayList;
+
     .line 22
-    new-instance v4, Ljava/util/ArrayList;
-
     .line 23
-    .line 24
-    invoke-direct {v4}, Ljava/util/ArrayList;-><init>()V
+    new-instance v1, Ljava/util/ArrayList;
 
+    .line 24
     .line 25
+    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
+
     .line 26
     .line 27
-    invoke-virtual {v4, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
     .line 28
+    iput-object v1, p0, Lkr8;->f:Ljava/util/ArrayList;
+
     .line 29
     .line 30
-    invoke-virtual {v0, v3, v4}, Leta;->a(ILjava/util/ArrayList;)V
+    const/4 v1, 0x2
 
     .line 31
+    new-array v1, v1, [Z
+
     .line 32
     .line 33
-    invoke-virtual {p0, v2}, Ltr8;->f(Z)V
+    iput-object v1, p0, Lkr8;->g:[Z
 
     .line 34
     .line 35
+    new-instance v2, Ljava/util/ArrayList;
+
     .line 36
-    iget-object v0, p0, Ltr8;->n:Lyec;
-
     .line 37
-    .line 38
-    iget v3, p1, Lorg/telegram/tgnet/tl/TL_stars$TL_starGiftCollection;->collection_id:I
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
 
+    .line 38
     .line 39
     .line 40
-    iget-object v4, p0, Ltr8;->e:Leta;
+    iput-object v2, p0, Lkr8;->h:Ljava/util/ArrayList;
 
     .line 41
     .line 42
-    invoke-virtual {v4, v3}, Leta;->f(I)I
+    new-instance v2, Ljava/util/ArrayList;
 
     .line 43
     .line 44
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
+
     .line 45
-    move-result v4
-
     .line 46
-    add-int/2addr v4, v2
-
     .line 47
-    invoke-virtual {v0, v3, v4}, Lyec;->e(II)V
+    iput-object v2, p0, Lkr8;->j:Ljava/util/ArrayList;
 
     .line 48
     .line 49
+    iput p2, p0, Lkr8;->a:I
+
     .line 50
-    iget-object v0, p0, Ltr8;->a:Lorg/telegram/ui/ActionBar/e;
-
     .line 51
-    .line 52
-    instance-of v3, v0, Lorg/telegram/ui/ProfileActivity;
+    if-gtz p2, :cond_0
 
+    .line 52
     .line 53
+    const/4 p2, 0x1
+
     .line 54
-    if-eqz v3, :cond_0
+    aput-boolean p2, v1, v0
 
     .line 55
     .line 56
-    move-object v3, v0
+    goto :goto_1
 
     .line 57
-    check-cast v3, Lorg/telegram/ui/ProfileActivity;
+    :cond_0
+    new-instance v1, Ljava/util/ArrayList;
 
     .line 58
     .line 59
-    invoke-virtual {v3, v2}, Lorg/telegram/ui/ProfileActivity;->u3(Z)V
+    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
 
     .line 60
     .line 61
     .line 62
-    :cond_0
-    invoke-virtual {p0}, Ltr8;->r()V
+    new-instance v2, Ljava/util/HashSet;
 
     .line 63
     .line 64
-    .line 65
-    invoke-static {v0}, La01;->b0(Lorg/telegram/ui/ActionBar/e;)La01;
+    invoke-direct {v2}, Ljava/util/HashSet;-><init>()V
 
+    .line 65
     .line 66
     .line 67
+    invoke-static {p2}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
     .line 68
-    move-result-object p0
-
     .line 69
-    iget-object v0, v1, Lorg/telegram/tgnet/tl/TL_stars$SavedStarGift;->gift:Lorg/telegram/tgnet/tl/TL_stars$StarGift;
-
     .line 70
+    move-result-object p2
+
     .line 71
-    invoke-virtual {v0}, Lorg/telegram/tgnet/tl/TL_stars$StarGift;->getDocument()Lorg/telegram/tgnet/TLRPC$Document;
+    :goto_0
+    invoke-virtual {p2}, Ljava/lang/String;->length()I
 
     .line 72
     .line 73
     .line 74
-    move-result-object v0
+    move-result v4
 
     .line 75
-    iget-object v1, v1, Lorg/telegram/tgnet/tl/TL_stars$SavedStarGift;->gift:Lorg/telegram/tgnet/tl/TL_stars$StarGift;
+    if-ge v0, v4, :cond_2
 
     .line 76
     .line 77
-    invoke-static {v1}, Lfra;->o1(Lorg/telegram/tgnet/tl/TL_stars$StarGift;)Ljava/lang/String;
+    invoke-virtual {p2, v0}, Ljava/lang/String;->charAt(I)C
 
     .line 78
     .line 79
     .line 80
-    move-result-object v1
+    move-result v4
 
     .line 81
-    iget-object p1, p1, Lorg/telegram/tgnet/tl/TL_stars$TL_starGiftCollection;->title:Ljava/lang/String;
+    add-int/lit8 v4, v4, -0x30
 
     .line 82
     .line 83
-    const/4 v3, 0x2
+    if-ltz v4, :cond_1
 
     .line 84
-    new-array v3, v3, [Ljava/lang/Object;
-
     .line 85
-    .line 86
-    const/4 v4, 0x0
+    const/16 v5, 0x9
 
+    .line 86
     .line 87
-    aput-object v1, v3, v4
+    if-gt v4, v5, :cond_1
 
     .line 88
     .line 89
-    aput-object p1, v3, v2
+    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 90
     .line 91
-    const/4 p1, 0x0
-
     .line 92
-    const v1, 0x7f0fedcb
+    move-result-object v5
 
     .line 93
+    invoke-virtual {v1, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 94
     .line 95
-    invoke-static {p1, p1, v1, v3}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
-
     .line 96
+    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
     .line 97
     .line 98
-    move-result-object p1
-
     .line 99
-    invoke-static {p1}, Lnl;->U2(Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    move-result-object v4
 
     .line 100
+    invoke-virtual {v2, v4}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
     .line 101
     .line 102
-    move-result-object p1
-
     .line 103
-    invoke-virtual {p0, v0, p1}, La01;->R(Lorg/telegram/tgnet/TLRPC$Document;Landroid/text/SpannableStringBuilder;)Lsz0;
+    :cond_1
+    add-int/lit8 v0, v0, 0x1
 
     .line 104
     .line 105
+    goto :goto_0
+
     .line 106
-    move-result-object p0
+    :cond_2
+    new-instance p2, Lywb;
 
     .line 107
-    invoke-virtual {p0}, Lsz0;->j()Lsz0;
-
     .line 108
+    invoke-direct {p2}, Lorg/telegram/tgnet/TLObject;-><init>()V
+
     .line 109
     .line 110
-    return-void
-
     .line 111
-    :pswitch_0
-    check-cast p1, Ljava/lang/String;
+    sget-object v0, Lnr8;->s:[Ljava/lang/String;
 
     .line 112
     .line 113
-    iget-object v0, p0, Lpr8;->a:Lkca;
+    const-string v0, "FestiveFontEmoji"
 
     .line 114
     .line 115
-    iget-object v0, v0, Ltr8;->e:Leta;
+    iput-object v0, p2, Lowb;->short_name:Ljava/lang/String;
 
     .line 116
     .line 117
-    new-instance v3, Lkr8;
+    move-object v0, v1
 
     .line 118
-    .line 119
-    invoke-direct {v3, p0, v1, v2}, Lkr8;-><init>(Lpr8;Lorg/telegram/tgnet/tl/TL_stars$SavedStarGift;B)V
+    invoke-static {p1}, Ldq6;->e0(I)Ldq6;
 
+    .line 119
     .line 120
     .line 121
+    move-result-object v1
+
     .line 122
-    invoke-virtual {v0, v3, p1}, Leta;->b(Lv8c;Ljava/lang/String;)V
+    new-instance v6, Lm77;
 
     .line 123
     .line 124
+    const/4 v4, 0x6
+
     .line 125
-    return-void
+    invoke-direct {v6, p0, v2, v0, v4}, Lm77;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 126
-    nop
-
     .line 127
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 128
+    const/4 v5, 0x0
+
+    .line 129
+    const/4 v4, 0x0
+
+    .line 130
+    move-object v2, p2
+
+    .line 131
+    invoke-virtual/range {v1 .. v6}, Ldq6;->n0(Lowb;Ljava/lang/Integer;ZZLtwe;)Lorg/telegram/tgnet/TLRPC$TL_messages_stickerSet;
+
+    .line 132
+    .line 133
+    .line 134
+    :goto_1
+    sget-object p2, Lnr8;->s:[Ljava/lang/String;
+
+    .line 135
+    .line 136
+    sget-object v0, Lorg/telegram/messenger/Utilities;->b:Ljava/security/SecureRandom;
+
+    .line 137
+    .line 138
+    const/4 v1, 0x3
+
+    .line 139
+    invoke-virtual {v0, v1}, Ljava/util/Random;->nextInt(I)I
+
+    .line 140
+    .line 141
+    .line 142
+    move-result v0
+
+    .line 143
+    aget-object p2, p2, v0
+
+    .line 144
+    .line 145
+    new-instance v2, Lywb;
+
+    .line 146
+    .line 147
+    invoke-direct {v2}, Lorg/telegram/tgnet/TLObject;-><init>()V
+
+    .line 148
+    .line 149
+    .line 150
+    const-string v0, "EmojiAnimations"
+
+    .line 151
+    .line 152
+    iput-object v0, v2, Lowb;->short_name:Ljava/lang/String;
+
+    .line 153
+    .line 154
+    invoke-static {p1}, Ldq6;->e0(I)Ldq6;
+
+    .line 155
+    .line 156
+    .line 157
+    move-result-object v1
+
+    .line 158
+    new-instance v6, Lk25;
+
+    .line 159
+    .line 160
+    const/16 p1, 0x1a
+
+    .line 161
+    .line 162
+    invoke-direct {v6, p0, p2, p1}, Lk25;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+
+    .line 163
+    .line 164
+    .line 165
+    const/4 v5, 0x0
+
+    .line 166
+    const/4 v4, 0x0
+
+    .line 167
+    invoke-virtual/range {v1 .. v6}, Ldq6;->n0(Lowb;Ljava/lang/Integer;ZZLtwe;)Lorg/telegram/tgnet/TLRPC$TL_messages_stickerSet;
+
+    .line 168
+    .line 169
+    .line 170
+    return-void
+.end method
+
+.method public static c(ILjoc;Lkr8;)Lkr8;
+    .locals 3
+
+    .line 1
+    const/4 v0, 0x2
+
+    .line 2
+    invoke-static {v0}, Lrdh;->e(I)Z
+
+    .line 3
+    .line 4
+    .line 5
+    move-result v0
+
+    .line 6
+    const/4 v1, 0x0
+
+    .line 7
+    if-eqz v0, :cond_3
+
+    .line 8
+    .line 9
+    invoke-static {p1}, Lqh0;->e(Ljoc;)Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v0
+
+    .line 13
+    if-eqz v0, :cond_3
+
+    .line 14
+    .line 15
+    if-eqz p1, :cond_0
+
+    .line 16
+    .line 17
+    iget-object p1, p1, Ljoc;->birthday:Lxeb;
+
+    .line 18
+    .line 19
+    if-eqz p1, :cond_0
+
+    .line 20
+    .line 21
+    iget v0, p1, Lxeb;->flags:I
+
+    .line 22
+    .line 23
+    and-int/lit8 v0, v0, 0x1
+
+    .line 24
+    .line 25
+    if-eqz v0, :cond_0
+
+    .line 26
+    .line 27
+    iget v0, p1, Lxeb;->year:I
+
+    .line 28
+    .line 29
+    iget v2, p1, Lxeb;->month:I
+
+    .line 30
+    .line 31
+    iget p1, p1, Lxeb;->day:I
+
+    .line 32
+    .line 33
+    invoke-static {v0, v2, p1}, Lj$/time/LocalDate;->of(III)Lj$/time/LocalDate;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object p1
+
+    .line 37
+    invoke-static {}, Lj$/time/LocalDate;->now()Lj$/time/LocalDate;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object v0
+
+    .line 41
+    invoke-static {p1, v0}, Lj$/time/Period;->between(Lj$/time/LocalDate;Lj$/time/LocalDate;)Lj$/time/Period;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object p1
+
+    .line 45
+    invoke-virtual {p1}, Lj$/time/Period;->getYears()I
+
+    .line 46
+    .line 47
+    .line 48
+    move-result p1
+
+    .line 49
+    goto :goto_0
+
+    .line 50
+    :cond_0
+    move p1, v1
+
+    .line 51
+    :goto_0
+    if-eqz p2, :cond_2
+
+    .line 52
+    .line 53
+    iget v0, p2, Lkr8;->a:I
+
+    .line 54
+    .line 55
+    if-ne v0, p1, :cond_1
+
+    .line 56
+    .line 57
+    return-object p2
+
+    .line 58
+    :cond_1
+    invoke-virtual {p2, v1}, Lkr8;->b(Z)V
+
+    .line 59
+    .line 60
+    .line 61
+    :cond_2
+    new-instance p2, Lkr8;
+
+    .line 62
+    .line 63
+    invoke-direct {p2, p0, p1}, Lkr8;-><init>(II)V
+
+    .line 64
+    .line 65
+    .line 66
+    return-object p2
+
+    .line 67
+    :cond_3
+    if-eqz p2, :cond_4
+
+    .line 68
+    .line 69
+    invoke-virtual {p2, v1}, Lkr8;->b(Z)V
+
+    .line 70
+    .line 71
+    .line 72
+    :cond_4
+    const/4 p0, 0x0
+
+    .line 73
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public final a()V
+    .locals 3
+
+    .line 1
+    iget-boolean v0, p0, Lkr8;->b:Z
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_1
+
+    .line 4
+    .line 5
+    iget-object v0, p0, Lkr8;->f:Ljava/util/ArrayList;
+
+    .line 6
+    .line 7
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    .line 8
+    .line 9
+    .line 10
+    move-result v0
+
+    .line 11
+    iget-object v1, p0, Lkr8;->e:Ljava/util/ArrayList;
+
+    .line 12
+    .line 13
+    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v1
+
+    .line 17
+    if-lt v0, v1, :cond_1
+
+    .line 18
+    .line 19
+    iget-object v0, p0, Lkr8;->g:[Z
+
+    .line 20
+    .line 21
+    const/4 v1, 0x0
+
+    .line 22
+    aget-boolean v2, v0, v1
+
+    .line 23
+    .line 24
+    if-eqz v2, :cond_1
+
+    .line 25
+    .line 26
+    const/4 v2, 0x1
+
+    .line 27
+    aget-boolean v0, v0, v2
+
+    .line 28
+    .line 29
+    if-eqz v0, :cond_1
+
+    .line 30
+    .line 31
+    iput-boolean v2, p0, Lkr8;->b:Z
+
+    .line 32
+    .line 33
+    iget-object p0, p0, Lkr8;->h:Ljava/util/ArrayList;
+
+    .line 34
+    .line 35
+    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
+
+    .line 36
+    .line 37
+    .line 38
+    move-result v0
+
+    .line 39
+    :goto_0
+    if-ge v1, v0, :cond_0
+
+    .line 40
+    .line 41
+    invoke-virtual {p0, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object v2
+
+    .line 45
+    add-int/lit8 v1, v1, 0x1
+
+    .line 46
+    .line 47
+    check-cast v2, Ljava/lang/Runnable;
+
+    .line 48
+    .line 49
+    invoke-interface {v2}, Ljava/lang/Runnable;->run()V
+
+    .line 50
+    .line 51
+    .line 52
+    goto :goto_0
+
+    .line 53
+    :cond_0
+    invoke-virtual {p0}, Ljava/util/ArrayList;->clear()V
+
+    .line 54
+    .line 55
+    .line 56
+    :cond_1
+    return-void
+.end method
+
+.method public final b(Z)V
+    .locals 2
+
+    .line 1
+    if-nez p1, :cond_0
+
+    .line 2
+    .line 3
+    iget-object p1, p0, Lkr8;->j:Ljava/util/ArrayList;
+
+    .line 4
+    .line 5
+    invoke-virtual {p1}, Ljava/util/ArrayList;->isEmpty()Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result p1
+
+    .line 9
+    if-nez p1, :cond_0
+
+    .line 10
+    .line 11
+    const/4 p1, 0x1
+
+    .line 12
+    iput-boolean p1, p0, Lkr8;->i:Z
+
+    .line 13
+    .line 14
+    return-void
+
+    .line 15
+    :cond_0
+    iget-object p1, p0, Lkr8;->h:Ljava/util/ArrayList;
+
+    .line 16
+    .line 17
+    invoke-virtual {p1}, Ljava/util/ArrayList;->clear()V
+
+    .line 18
+    .line 19
+    .line 20
+    const/4 p1, 0x0
+
+    .line 21
+    :goto_0
+    iget-object v0, p0, Lkr8;->e:Ljava/util/ArrayList;
+
+    .line 22
+    .line 23
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    .line 24
+    .line 25
+    .line 26
+    move-result v1
+
+    .line 27
+    if-ge p1, v1, :cond_1
+
+    .line 28
+    .line 29
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object v0
+
+    .line 33
+    check-cast v0, Lmr8;
+
+    .line 34
+    .line 35
+    invoke-virtual {v0}, Lorg/telegram/messenger/ImageReceiver;->J()V
+
+    .line 36
+    .line 37
+    .line 38
+    add-int/lit8 p1, p1, 0x1
+
+    .line 39
+    .line 40
+    goto :goto_0
+
+    .line 41
+    :cond_1
+    invoke-virtual {v0}, Ljava/util/ArrayList;->clear()V
+
+    .line 42
+    .line 43
+    .line 44
+    return-void
 .end method

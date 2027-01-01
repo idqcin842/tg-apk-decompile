@@ -1,70 +1,77 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.util.ArrayList;
+import p003j$.util.Objects;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: ga */
-/* loaded from: classes.dex */
-public final class C0349ga implements y36 {
+/* loaded from: classes2.dex */
+public final class C0349ga extends b4h {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f21793a;
+    public final /* synthetic */ byte f21565a = 0;
 
     /* renamed from: b */
-    public final m49 f21794b;
+    public ArrayList f21566b;
 
-    public /* synthetic */ C0349ga(m49 m49Var, byte b) {
-        this.f21793a = b;
-        this.f21794b = m49Var;
-    }
-
-    @Override // p000.y36
-    /* renamed from: b */
-    public final void mo8782b(int i, int i2) {
-        switch (this.f21793a) {
-            case 0:
-                this.f21794b.mo6830j(i, i2);
-                break;
-            default:
-                this.f21794b.mo6830j(i, i2);
-                break;
-        }
-    }
-
-    @Override // p000.y36
     /* renamed from: c */
-    public final void mo8783c(int i, int i2) {
-        switch (this.f21793a) {
+    public ArrayList f21567c;
+
+    public C0349ga(ArrayList arrayList, ArrayList arrayList2) {
+        this.f21566b = arrayList;
+        this.f21567c = arrayList2;
+    }
+
+    @Override // p000.b4h
+    /* renamed from: a */
+    public final boolean mo1924a(int i, int i2) {
+        switch (this.f21565a) {
             case 0:
-                this.f21794b.mo6832p(i, i2);
-                break;
+                AbstractC0386ha abstractC0386ha = (AbstractC0386ha) this.f21566b.get(i);
+                AbstractC0386ha abstractC0386ha2 = (AbstractC0386ha) this.f21567c.get(i2);
+                if (abstractC0386ha.f26322a != abstractC0386ha2.f26322a) {
+                    return false;
+                }
+                return abstractC0386ha.mo6311a(abstractC0386ha2);
             default:
-                this.f21794b.mo6832p(i, i2);
-                break;
+                return true;
         }
     }
 
-    @Override // p000.y36
+    @Override // p000.b4h
+    /* renamed from: b */
+    public final boolean mo1925b(int i, int i2) {
+        switch (this.f21565a) {
+            case 0:
+                AbstractC0386ha abstractC0386ha = (AbstractC0386ha) this.f21566b.get(i);
+                AbstractC0386ha abstractC0386ha2 = (AbstractC0386ha) this.f21567c.get(i2);
+                if (abstractC0386ha.f26322a == abstractC0386ha2.f26322a) {
+                    return abstractC0386ha.equals(abstractC0386ha2);
+                }
+                return false;
+            default:
+                dke dkeVar = (dke) this.f21566b.get(i);
+                dke dkeVar2 = (dke) this.f21567c.get(i2);
+                return dkeVar.f12445a == dkeVar2.f12445a && Objects.equals(dkeVar.f12446b, dkeVar2.f12446b);
+        }
+    }
+
+    @Override // p000.b4h
+    /* renamed from: c */
+    public final int mo1926c() {
+        switch (this.f21565a) {
+        }
+        return this.f21567c.size();
+    }
+
+    @Override // p000.b4h
     /* renamed from: d */
-    public final void mo8784d(int i, int i2) {
-        switch (this.f21793a) {
-            case 0:
-                this.f21794b.mo6833q(i, i2);
-                break;
-            default:
-                this.f21794b.mo6833q(i, i2);
-                break;
+    public final int mo1927d() {
+        switch (this.f21565a) {
         }
+        return this.f21566b.size();
     }
 
-    @Override // p000.y36
-    /* renamed from: f */
-    public final void mo8785f(int i, int i2) {
-        switch (this.f21793a) {
-            case 0:
-                this.f21794b.mo15306n(i, i2, null);
-                break;
-            default:
-                this.f21794b.mo15306n(i, i2, null);
-                break;
-        }
+    public /* synthetic */ C0349ga() {
     }
 }

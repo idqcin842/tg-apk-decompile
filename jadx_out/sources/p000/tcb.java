@@ -1,36 +1,39 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Paint;
+import org.webrtc.SurfaceTextureHelper;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class tcb extends vn7 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class tcb implements Runnable {
 
-    /* renamed from: z0 */
-    public final /* synthetic */ ucb f69938z0;
+    /* renamed from: a */
+    public final /* synthetic */ byte f71921a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public tcb(ucb ucbVar, Context context) {
-        super(13, null, context);
-        this.f69938z0 = ucbVar;
+    /* renamed from: b */
+    public final /* synthetic */ SurfaceTextureHelper f71922b;
+
+    public /* synthetic */ tcb(SurfaceTextureHelper surfaceTextureHelper, byte b) {
+        this.f71921a = b;
+        this.f71922b = surfaceTextureHelper;
     }
 
-    @Override // p000.vn7, android.widget.LinearLayout, android.view.View
-    public final void onDraw(Canvas canvas) {
-        int m9656x0 = gkb.m9656x0(null, gkb.f23883j5, false);
-        ucb ucbVar = this.f69938z0;
-        Paint paint = ucbVar.f72736e;
-        if (m9656x0 != ucbVar.f72732a) {
-            ucbVar.f72732a = m9656x0;
-            setTextColor(m9656x0);
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f71921a;
+        SurfaceTextureHelper surfaceTextureHelper = this.f71922b;
+        switch (b) {
+            case 0:
+                surfaceTextureHelper.lambda$stopListening$1();
+                break;
+            case 1:
+                surfaceTextureHelper.lambda$dispose$6();
+                break;
+            case 2:
+                surfaceTextureHelper.lambda$returnTextureFrame$5();
+                break;
+            default:
+                surfaceTextureHelper.lambda$forceFrame$3();
+                break;
         }
-        super.onDraw(canvas);
-        float m16645M = AbstractC1097nl.m16645M(31.0f);
-        paint.setColor(gkb.m9656x0(null, gkb.f23838h7, false));
-        canvas.drawLine(AbstractC1097nl.m16645M(2.0f), m16645M, getMeasuredWidth() - AbstractC1097nl.m16645M(2.0f), m16645M, paint);
-        float measuredHeight = getMeasuredHeight() - AbstractC1097nl.m16645M(31.0f);
-        canvas.drawLine(AbstractC1097nl.m16645M(2.0f), measuredHeight, getMeasuredWidth() - AbstractC1097nl.m16645M(2.0f), measuredHeight, paint);
     }
 }

@@ -1,89 +1,113 @@
 package p000;
 
-import android.view.View;
-import android.widget.FrameLayout;
+import java.util.Arrays;
+import java.util.List;
 import org.telegram.messenger.web.R;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class jy0 implements View.OnLayoutChangeListener {
+public final class jy0 extends ky0 {
 
-    /* renamed from: a */
-    public final /* synthetic */ boolean f35416a;
+    /* renamed from: c */
+    public static final List f35514c = Arrays.asList(new jy0(2), new jy0(3), new jy0(4), new jy0(1), new jy0(0));
 
     /* renamed from: b */
-    public final /* synthetic */ sz0 f35417b;
+    public final /* synthetic */ byte f35515b;
 
-    public jy0(sz0 sz0Var, boolean z) {
-        this.f35417b = sz0Var;
-        this.f35416a = z;
+    public /* synthetic */ jy0(byte b) {
+        this.f35515b = b;
     }
 
-    @Override // android.view.View.OnLayoutChangeListener
-    public final void onLayoutChange(View view, int i, int i2, int i3, int i4, int i5, int i6, int i7, int i8) {
-        oy0 oy0Var;
-        sz0 sz0Var = this.f35417b;
-        wy0 wy0Var = sz0Var.f68756e;
-        wy0Var.removeOnLayoutChangeListener(this);
-        if (sz0Var.f68764m) {
-            wy0Var.onShow();
-            AbstractC1227e abstractC1227e = sz0Var.f68758g;
-            boolean z = this.f35416a;
-            if (z && (abstractC1227e instanceof lec)) {
-                abstractC1227e = ((lec) abstractC1227e).m14825c0();
-            }
-            FrameLayout frameLayout = sz0Var.f68759h;
-            if (abstractC1227e == null || (oy0Var = abstractC1227e.getBulletinDelegate()) == null) {
-                if (frameLayout != null) {
-                    Object tag = frameLayout.getTag(R.id.bulletin_delegate_tag);
-                    if (tag instanceof oy0) {
-                        oy0Var = (oy0) tag;
-                    }
-                }
-                oy0Var = null;
-            }
-            sz0Var.f68768q = oy0Var;
-            byte b = 1;
-            if (oy0Var == null && abstractC1227e != null) {
-                oy0Var = new ld0(abstractC1227e, b);
-                sz0Var.f68768q = oy0Var;
-            }
-            dma dmaVar = sz0Var.f68755d;
-            if (dmaVar == null || !dmaVar.f13206f) {
-                sz0Var.f68767p = oy0Var != null ? oy0Var.mo11278e(sz0Var.f68752a) : 0;
-            }
-            oy0 oy0Var2 = sz0Var.f68768q;
-            if (oy0Var2 != null) {
-                oy0Var2.mo11280g(sz0Var);
-            }
-            if (abstractC1227e != null) {
-                abstractC1227e.setupBulletinGlass(sz0Var);
-            }
-            if (d97.m5112e1().getBoolean("view_animations", true) && !sz0Var.f68771t) {
-                if (wy0Var != null && sz0Var.f68769r == null) {
-                    sz0Var.f68769r = wy0Var.createTransition();
-                }
-                wy0Var.transitionRunningEnter = true;
-                wy0Var.delegate = sz0Var.f68768q;
-                wy0Var.invalidate();
-                vy0 vy0Var = sz0Var.f68769r;
-                Objects.requireNonNull(wy0Var);
-                vy0Var.mo11812e(wy0Var, new gy0(wy0Var, (byte) 1), new cs0(this, (byte) 9), new d22((byte) 2, this, z));
-                return;
-            }
-            oy0 oy0Var3 = sz0Var.f68768q;
-            wy0Var.delegate = oy0Var3;
-            if (oy0Var3 != null && !z) {
-                oy0Var3.mo11275b(wy0Var.getHeight());
-            }
-            sz0Var.m25315l();
-            wy0Var.onEnterTransitionStart();
-            wy0Var.onEnterTransitionEnd();
-            if (sz0Var.f68773v) {
-                sz0Var.m25313i(true);
-            }
+    /* renamed from: o */
+    public static jy0 m13900o(int i) {
+        List list = f35514c;
+        if (i >= 0 && i <= list.size()) {
+            return (jy0) list.get(i);
+        }
+        ui4.m29128o("Shape type must be in range from 0 to ", list.size() - 1, ", but got ", i);
+        return null;
+    }
+
+    @Override // p000.ky0
+    /* renamed from: a */
+    public final float mo6578a() {
+        return 1.0f;
+    }
+
+    @Override // p000.ky0
+    /* renamed from: d */
+    public final int mo6579d() {
+        switch (this.f35515b) {
+            case 0:
+                return R.drawable.photo_arrowshape;
+            case 1:
+                return R.drawable.msg_msgbubble;
+            case 2:
+                return R.drawable.photo_circle;
+            case 3:
+                return R.drawable.photo_rectangle;
+            default:
+                return R.drawable.photo_star;
+        }
+    }
+
+    @Override // p000.ky0
+    /* renamed from: h */
+    public final String mo6581h(int i) {
+        if (i == 0 || i == 1) {
+            return "shape";
+        }
+        if (i != 2) {
+            return null;
+        }
+        return "brush";
+    }
+
+    /* renamed from: l */
+    public final int m13901l() {
+        switch (this.f35515b) {
+            case 0:
+                return R.drawable.photo_arrowshape;
+            case 1:
+                return R.drawable.msg_msgbubble2;
+            case 2:
+                return R.drawable.photo_circle_fill;
+            case 3:
+                return R.drawable.photo_rectangle_fill;
+            default:
+                return R.drawable.photo_star_fill;
+        }
+    }
+
+    /* renamed from: m */
+    public final String m13902m() {
+        switch (this.f35515b) {
+            case 0:
+                return x96.m31732M0(2131747241, null);
+            case 1:
+                return x96.m31732M0(2131747239, null);
+            case 2:
+                return x96.m31732M0(2131747238, null);
+            case 3:
+                return x96.m31732M0(2131747227, null);
+            default:
+                return x96.m31732M0(2131747226, null);
+        }
+    }
+
+    /* renamed from: n */
+    public final int m13903n() {
+        switch (this.f35515b) {
+            case 0:
+                return 4;
+            case 1:
+                return 3;
+            case 2:
+                return 0;
+            case 3:
+                return 1;
+            default:
+                return 2;
         }
     }
 }

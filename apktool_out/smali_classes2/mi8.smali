@@ -1,509 +1,610 @@
 .class public final Lmi8;
-.super Liec;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Lpv1;
 
 
 # instance fields
-.field public final synthetic A0:Lqi8;
-
-.field public x0:J
-
-.field public y0:Z
-
-.field public final z0:Lli8;
+.field public final synthetic a:Lorg/telegram/ui/PopupNotificationActivity;
 
 
 # direct methods
-.method public constructor <init>(Lqi8;Landroid/content/Context;)V
-    .locals 1
+.method public constructor <init>(Lorg/telegram/ui/PopupNotificationActivity;)V
+    .locals 0
 
     .line 1
-    iput-object p1, p0, Lmi8;->A0:Lqi8;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, Liec;-><init>(Landroid/content/Context;)V
-
     .line 4
+    iput-object p1, p0, Lmi8;->a:Lorg/telegram/ui/PopupNotificationActivity;
+
     .line 5
     .line 6
-    :try_start_0
-    const-class p1, Liec;
-
-    .line 7
-    .line 8
-    const-string p2, "r"
-
-    .line 9
-    .line 10
-    invoke-virtual {p1, p2}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object p1
-
-    .line 14
-    const/4 p2, 0x1
-
-    .line 15
-    invoke-virtual {p1, p2}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
-
-    .line 16
-    .line 17
-    .line 18
-    new-instance p2, Lli8;
-
-    .line 19
-    .line 20
-    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object v0
-
-    .line 24
-    invoke-direct {p2, p0, v0}, Lli8;-><init>(Lmi8;Landroid/content/Context;)V
-
-    .line 25
-    .line 26
-    .line 27
-    iput-object p2, p0, Lmi8;->z0:Lli8;
-
-    .line 28
-    .line 29
-    invoke-virtual {p1, p0, p2}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 30
-    .line 31
-    .line 32
-    return-void
-
-    .line 33
-    :catch_0
-    move-exception p0
-
-    .line 34
-    invoke-static {p0}, Lf84;->g(Ljava/lang/Throwable;)V
-
-    .line 35
-    .line 36
-    .line 37
     return-void
 .end method
 
 
 # virtual methods
-.method public final A(Landroid/view/MotionEvent;)Z
-    .locals 7
+.method public final A()V
+    .locals 0
 
     .line 1
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getAction()I
+    return-void
+.end method
+
+.method public final C(I)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final D()I
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final E()Lorg/telegram/tgnet/tl/TL_stories$StoryItem;
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return-object p0
+.end method
+
+.method public final F(J)Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final H()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final I(Ljava/lang/CharSequence;ZZ)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final J()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final K()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final L()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final M()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final N()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final O(Landroid/view/View;Ljava/lang/CharSequence;Z)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final P(Ljava/lang/CharSequence;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final Q()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final R()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final S()V
+    .locals 9
+
+    .line 1
+    iget-object p0, p0, Lmi8;->a:Lorg/telegram/ui/PopupNotificationActivity;
 
     .line 2
     .line 3
-    .line 4
-    move-result v0
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
+    .line 4
     .line 5
-    const/4 v1, 0x1
+    if-eqz v0, :cond_0
 
     .line 6
-    if-nez v0, :cond_0
-
     .line 7
-    .line 8
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    iget v0, v0, Lh27;->K1:I
 
+    .line 8
     .line 9
+    invoke-static {v0}, Lra7;->w1(I)Lra7;
+
     .line 10
     .line 11
-    move-result-wide v2
-
     .line 12
-    iput-wide v2, p0, Lmi8;->x0:J
+    move-result-object v1
 
     .line 13
-    .line 14
-    return v1
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
+    .line 14
     .line 15
-    :cond_0
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getAction()I
+    iget-object v0, v0, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 16
     .line 17
-    .line 18
-    move-result v0
+    invoke-static {v0}, Lh27;->E0(Lorg/telegram/tgnet/TLRPC$Message;)J
 
+    .line 18
     .line 19
+    .line 20
+    move-result-wide v4
+
+    .line 21
+    iget v3, p0, Lorg/telegram/ui/PopupNotificationActivity;->O:I
+
+    .line 22
+    .line 23
+    const/4 v8, 0x0
+
+    .line 24
     const/4 v2, 0x0
 
+    .line 25
+    const-wide/16 v6, 0x0
+
+    .line 26
+    .line 27
+    invoke-virtual/range {v1 .. v8}, Lra7;->X4(IIJJLjava/lang/String;)Z
+
+    .line 28
+    .line 29
+    .line 30
+    :cond_0
+    return-void
+.end method
+
+.method public final T()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final U(I)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final V()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final W(Z)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final X()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final Y()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final a()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final a0()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final b()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final d()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final f()I
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final h()Lu6c;
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return-object p0
+.end method
+
+.method public final i()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final j(F)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final k(Z)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final l(IZIIJJ)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final m()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final n()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final o(Ljava/lang/CharSequence;ZIIJ)V
+    .locals 12
+
+    .line 1
+    iget-object p0, p0, Lmi8;->a:Lorg/telegram/ui/PopupNotificationActivity;
+
+    .line 2
+    .line 3
+    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->e0:Ljava/util/ArrayList;
+
+    .line 4
+    .line 5
+    iget-object v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
+
+    .line 6
+    .line 7
+    if-nez v0, :cond_0
+
+    .line 8
+    .line 9
+    return-void
+
+    .line 10
+    :cond_0
+    iget v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->W:I
+
+    .line 11
+    .line 12
+    if-ltz v0, :cond_1
+
+    .line 13
+    .line 14
+    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
+
+    .line 15
+    .line 16
+    .line 17
+    move-result v1
+
+    .line 18
+    if-ge v0, v1, :cond_1
+
+    .line 19
     .line 20
-    if-ne v0, v1, :cond_3
+    iget v0, p0, Lorg/telegram/ui/PopupNotificationActivity;->W:I
 
     .line 21
     .line 22
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    invoke-virtual {p1, v0}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
 
     .line 23
     .line 24
     .line 25
-    move-result-wide v3
+    :cond_1
+    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 26
-    iget-wide v5, p0, Lmi8;->x0:J
-
     .line 27
-    .line 28
-    sub-long/2addr v3, v5
+    iget p1, p1, Lh27;->K1:I
 
+    .line 28
     .line 29
-    invoke-static {}, Landroid/view/ViewConfiguration;->getTapTimeout()I
+    invoke-static {p1}, Lra7;->w1(I)Lra7;
 
     .line 30
     .line 31
     .line 32
-    move-result v0
+    move-result-object v0
 
     .line 33
-    int-to-long v5, v0
+    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 34
-    cmp-long v0, v3, v5
-
     .line 35
+    iget-object p1, p1, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
+
     .line 36
-    if-gtz v0, :cond_4
-
     .line 37
-    .line 38
-    iget-object v0, p0, Lmi8;->z0:Lli8;
+    invoke-static {p1}, Lh27;->E0(Lorg/telegram/tgnet/TLRPC$Message;)J
 
+    .line 38
     .line 39
     .line 40
-    if-eqz v0, :cond_4
+    move-result-wide v1
 
     .line 41
-    .line 42
-    invoke-virtual {v0}, Landroid/widget/Scroller;->isFinished()Z
+    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
+    .line 42
     .line 43
+    invoke-virtual {p1}, Lh27;->j1()I
+
     .line 44
     .line 45
-    move-result v0
-
     .line 46
-    if-eqz v0, :cond_4
+    move-result v3
 
     .line 47
+    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
+
     .line 48
-    iput-boolean v1, p0, Lmi8;->y0:Z
-
     .line 49
-    .line 50
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getX()F
+    invoke-virtual {p1}, Lh27;->j1()I
 
+    .line 50
     .line 51
     .line 52
-    .line 53
     move-result p1
 
+    .line 53
+    const/4 v4, 0x0
+
     .line 54
-    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
+    invoke-static {v4, p1}, Ljava/lang/Math;->max(II)I
 
     .line 55
     .line 56
     .line 57
-    move-result v0
+    move-result v4
 
     .line 58
-    int-to-float v0, v0
+    iget-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 59
-    const v3, 0x3ee66666    # 0.45f
-
     .line 60
+    iget-object p1, p1, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
+
     .line 61
     .line 62
-    mul-float/2addr v0, v3
+    iget v5, p1, Lorg/telegram/tgnet/TLRPC$Message;->date:I
 
     .line 63
-    cmpl-float p1, p1, v0
-
     .line 64
+    const/4 v10, 0x1
+
     .line 65
-    iget-object v0, p0, Lmi8;->A0:Lqi8;
+    const/4 v11, 0x0
 
     .line 66
+    const/4 v6, 0x1
+
     .line 67
-    iget v3, v0, Lqi8;->w1:I
+    const-wide/16 v7, 0x0
 
     .line 68
     .line 69
-    if-lez p1, :cond_1
+    const/4 v9, 0x0
 
     .line 70
+    invoke-virtual/range {v0 .. v11}, Lra7;->w3(JIIIZJIZI)V
+
     .line 71
-    add-int/2addr v3, v1
-
     .line 72
-    iget-object p1, v0, Lqi8;->j1:Ljava/util/ArrayList;
-
     .line 73
+    const/4 p1, 0x0
+
     .line 74
-    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
+    iput-object p1, p0, Lorg/telegram/ui/PopupNotificationActivity;->U:Lh27;
 
     .line 75
     .line 76
+    invoke-virtual {p0}, Lorg/telegram/ui/PopupNotificationActivity;->f()V
+
     .line 77
-    move-result p1
-
     .line 78
-    if-ge v3, p1, :cond_2
-
     .line 79
-    .line 80
-    iget p1, v0, Lqi8;->w1:I
-
-    .line 81
-    .line 82
-    add-int/2addr p1, v1
-
-    .line 83
-    invoke-virtual {p0, p1, v1}, Liec;->x(IZ)V
-
-    .line 84
-    .line 85
-    .line 86
-    goto :goto_0
-
-    .line 87
-    :cond_1
-    sub-int/2addr v3, v1
-
-    .line 88
-    if-ltz v3, :cond_2
-
-    .line 89
-    .line 90
-    invoke-virtual {p0, v3, v1}, Liec;->x(IZ)V
-
-    .line 91
-    .line 92
-    .line 93
-    :cond_2
-    :goto_0
-    iput-boolean v2, p0, Lmi8;->y0:Z
-
-    .line 94
-    .line 95
-    return v2
-
-    .line 96
-    :cond_3
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getAction()I
-
-    .line 97
-    .line 98
-    .line 99
-    move-result p1
-
-    .line 100
-    const/4 v0, 0x3
-
-    .line 101
-    if-ne p1, v0, :cond_4
-
-    .line 102
-    .line 103
-    const-wide/16 v0, -0x1
-
-    .line 104
-    .line 105
-    iput-wide v0, p0, Lmi8;->x0:J
-
-    .line 106
-    .line 107
-    :cond_4
-    return v2
-.end method
-
-.method public final onInterceptTouchEvent(Landroid/view/MotionEvent;)Z
-    .locals 0
-
-    .line 1
-    :try_start_0
-    invoke-virtual {p0, p1}, Lmi8;->A(Landroid/view/MotionEvent;)Z
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-super {p0, p1}, Liec;->onInterceptTouchEvent(Landroid/view/MotionEvent;)Z
-
-    .line 5
-    .line 6
-    .line 7
-    move-result p0
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 8
-    return p0
-
-    .line 9
-    :catch_0
-    const/4 p0, 0x0
-
-    .line 10
-    return p0
-.end method
-
-.method public final onMeasure(II)V
-    .locals 1
-
-    .line 1
-    const/high16 p2, 0x42c80000    # 100.0f
-
-    .line 2
-    .line 3
-    invoke-static {p2}, Lnl;->M(F)I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p2
-
-    .line 7
-    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
-
-    .line 8
-    .line 9
-    .line 10
-    move-result v0
-
-    .line 11
-    if-lez v0, :cond_0
-
-    .line 12
-    .line 13
-    const/4 p2, 0x0
-
-    .line 14
-    invoke-virtual {p0, p2}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
-
-    .line 15
-    .line 16
-    .line 17
-    move-result-object v0
-
-    .line 18
-    invoke-virtual {v0, p1, p2}, Landroid/view/View;->measure(II)V
-
-    .line 19
-    .line 20
-    .line 21
-    invoke-virtual {p0, p2}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object p2
-
-    .line 25
-    invoke-virtual {p2}, Landroid/view/View;->getMeasuredHeight()I
-
-    .line 26
-    .line 27
-    .line 28
-    move-result p2
-
-    .line 29
-    :cond_0
-    iget-object v0, p0, Lmi8;->A0:Lqi8;
-
-    .line 30
-    .line 31
-    iget v0, v0, Lqi8;->B1:I
-
-    .line 32
-    .line 33
-    add-int/2addr p2, v0
-
-    .line 34
-    const/high16 v0, 0x40000000    # 2.0f
-
-    .line 35
-    .line 36
-    invoke-static {p2, v0}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
-
-    .line 37
-    .line 38
-    .line 39
-    move-result p2
-
-    .line 40
-    invoke-super {p0, p1, p2}, Liec;->onMeasure(II)V
-
-    .line 41
-    .line 42
-    .line 43
     return-void
 .end method
 
-.method public final onTouchEvent(Landroid/view/MotionEvent;)Z
-    .locals 1
+.method public final p()Lhvc;
+    .locals 0
 
     .line 1
-    iget-object v0, p0, Lmi8;->A0:Lqi8;
-
-    .line 2
-    .line 3
-    iget-boolean v0, v0, Lqi8;->r1:Z
-
-    .line 4
-    .line 5
-    if-nez v0, :cond_0
-
-    .line 6
-    .line 7
-    invoke-virtual {p0, p1}, Lmi8;->A(Landroid/view/MotionEvent;)Z
-
-    .line 8
-    .line 9
-    .line 10
-    move-result v0
-
-    .line 11
-    invoke-super {p0, p1}, Liec;->onTouchEvent(Landroid/view/MotionEvent;)Z
-
-    .line 12
-    .line 13
-    .line 14
-    move-result p0
-
-    .line 15
-    if-nez p0, :cond_1
-
-    .line 16
-    .line 17
-    if-nez v0, :cond_1
-
-    .line 18
-    .line 19
-    :cond_0
     const/4 p0, 0x0
 
-    .line 20
-    return p0
+    .line 2
+    return-object p0
+.end method
 
-    .line 21
-    :cond_1
+.method public final q(FI)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final r()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final s(Z)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final u()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final v()Lgr1;
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return-object p0
+.end method
+
+.method public final w()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final x()Z
+    .locals 0
+
+    .line 1
     const/4 p0, 0x1
 
-    .line 22
+    .line 2
     return p0
+.end method
+
+.method public final y()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final z()V
+    .locals 0
+
+    .line 1
+    return-void
 .end method

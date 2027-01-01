@@ -1,187 +1,83 @@
 package p000;
 
-import java.lang.reflect.InvocationTargetException;
-import java.lang.reflect.Method;
-import java.util.Map;
-import org.telegram.tgnet.ConnectionsManager;
-import org.telegram.tgnet.TLObject;
-import p003j$.util.concurrent.ConcurrentHashMap;
+import android.app.Activity;
+import android.net.Uri;
+import com.google.android.gms.tasks.OnSuccessListener;
+import org.telegram.p006ui.Wallet.C1268c;
+import org.telegram.utils.twidget.BinderC1333w;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class zef extends odf {
-    private static final Map zzb = new ConcurrentHashMap();
-    protected fhf zzc;
-    private int zzd;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class zef implements InterfaceC1090ne, OnSuccessListener, qmf {
 
-    public zef() {
-        this.zza = 0;
-        this.zzd = -1;
-        this.zzc = fhf.f18688e;
-    }
+    /* renamed from: a */
+    public final /* synthetic */ byte f93270a;
 
     /* renamed from: b */
-    public static hff m32314b(hff hffVar) {
-        int size = hffVar.size();
-        return hffVar.zzg(size == 0 ? 10 : size << 1);
-    }
+    public final /* synthetic */ Object f93271b;
 
     /* renamed from: c */
-    public static Object m32315c(Method method, zef zefVar, Object... objArr) {
-        try {
-            return method.invoke(zefVar, objArr);
-        } catch (IllegalAccessException e) {
-            xub.m31022k("Couldn't use Java reflection to implement protocol message reflection.", e);
-            return null;
-        } catch (InvocationTargetException e2) {
-            Throwable cause = e2.getCause();
-            if (cause instanceof RuntimeException) {
-                throw ((RuntimeException) cause);
+    public final /* synthetic */ Object f93272c;
+
+    public /* synthetic */ zef(Object obj, Object obj2, byte b) {
+        this.f93270a = b;
+        this.f93271b = obj;
+        this.f93272c = obj2;
+    }
+
+    @Override // com.google.android.gms.tasks.OnSuccessListener
+    public final void onSuccess(Object obj) {
+        mj2 mj2Var = (mj2) this.f93271b;
+        s21 s21Var = (s21) this.f93272c;
+        u94.m28727b("wear-auth: /token delivered to " + ((String) mj2Var.f44089d));
+        s21Var.setLoading(false);
+        mif.f44052d = null;
+        bv0 bv0Var = mif.f44051c;
+        if (bv0Var != null) {
+            bv0Var.dismiss();
+            mif.f44051c = null;
+        }
+    }
+
+    @Override // p000.qmf
+    public final Object run() {
+        BinderC1333w binderC1333w = (BinderC1333w) this.f93271b;
+        byte[] bArr = (byte[]) this.f93272c;
+        synchronized (binderC1333w) {
+            if (bArr != null) {
+                if (binderC1333w.f56848d.size() + bArr.length <= 16777216) {
+                    binderC1333w.f56848d.write(bArr, 0, bArr.length);
+                }
             }
-            if (cause instanceof Error) {
-                throw ((Error) cause);
-            }
-            xub.m31022k("Unexpected exception thrown by generated accessor method.", cause);
-            return null;
+            binderC1333w.f56848d.reset();
+            throw new IllegalStateException("Widget engine: argument too large");
         }
+        return null;
     }
 
-    /* renamed from: e */
-    public static void m32316e(Class cls, zef zefVar) {
-        zefVar.m32318d();
-        zzb.put(cls, zefVar);
-    }
-
-    /* renamed from: k */
-    public static zef m32317k(Class cls) {
-        Map map = zzb;
-        zef zefVar = (zef) map.get(cls);
-        if (zefVar == null) {
-            try {
-                Class.forName(cls.getName(), true, cls.getClassLoader());
-                zefVar = (zef) map.get(cls);
-            } catch (ClassNotFoundException e) {
-                t53.m25529h("Class initialization cannot fail.", e);
-                return null;
-            }
+    @Override // p000.InterfaceC1090ne
+    /* renamed from: u */
+    public final void mo188u(DialogC1643ve dialogC1643ve, int i) {
+        byte b = this.f93270a;
+        byte b2 = 1;
+        Object obj = this.f93272c;
+        Object obj2 = this.f93271b;
+        switch (b) {
+            case 0:
+                ((r9f) obj2).run();
+                ((bv0) obj).dismiss();
+                break;
+            case 1:
+                C1268c c1268c = (C1268c) obj;
+                ay0 m30060h = dialogC1643ve.m30060h(i, true, true);
+                m30060h.mo1745d();
+                aff affVar = new aff((dff) obj2, m30060h, b2);
+                C1268c.m21466V("disableBackupWithoutUpdatingPhrase");
+                c1268c.m21496H0(new n71((Object) c1268c, (Object) new k25(c1268c, affVar, (byte) 1), true, false, (byte) 3));
+                break;
+            default:
+                by0.m2901r((Activity) obj2, Uri.parse((String) obj), true, false);
+                break;
         }
-        if (zefVar != null) {
-            return zefVar;
-        }
-        try {
-            zef zefVar2 = (zef) ((zef) jhf.f34235a.allocateInstance(cls)).mo451h(6, null);
-            if (zefVar2 != null) {
-                map.put(cls, zefVar2);
-                return zefVar2;
-            }
-            wdb.m29484a();
-            return null;
-        } catch (InstantiationException e2) {
-            so9.m24858m(e2);
-            return null;
-        }
-    }
-
-    @Override // p000.odf
-    /* renamed from: a */
-    public final int mo17443a(wgf wgfVar) {
-        if (m32320g()) {
-            int mo17677d = wgfVar.mo17677d(this);
-            if (mo17677d >= 0) {
-                return mo17677d;
-            }
-            wdb.m29485b(ug9.m26550j(mo17677d, "serialized size must be non-negative, was "));
-            return 0;
-        }
-        int i = this.zzd & ConnectionsManager.DEFAULT_DATACENTER_ID;
-        if (i != Integer.MAX_VALUE) {
-            return i;
-        }
-        int mo17677d2 = wgfVar.mo17677d(this);
-        if (mo17677d2 >= 0) {
-            this.zzd = (this.zzd & TLObject.FLAG_31) | mo17677d2;
-            return mo17677d2;
-        }
-        wdb.m29485b(ug9.m26550j(mo17677d2, "serialized size must be non-negative, was "));
-        return 0;
-    }
-
-    /* renamed from: d */
-    public final void m32318d() {
-        this.zzd &= ConnectionsManager.DEFAULT_DATACENTER_ID;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (obj == null || getClass() != obj.getClass()) {
-            return false;
-        }
-        return tgf.f70268c.m25739a(getClass()).mo17675b(this, (zef) obj);
-    }
-
-    /* renamed from: f */
-    public final void m32319f() {
-        this.zzd = (this.zzd & TLObject.FLAG_31) | ConnectionsManager.DEFAULT_DATACENTER_ID;
-    }
-
-    /* renamed from: g */
-    public final boolean m32320g() {
-        return (this.zzd & TLObject.FLAG_31) != 0;
-    }
-
-    /* renamed from: h */
-    public abstract Object mo451h(int i, zef zefVar);
-
-    public final int hashCode() {
-        if (m32320g()) {
-            return tgf.f70268c.m25739a(getClass()).mo17679f(this);
-        }
-        int i = this.zza;
-        if (i != 0) {
-            return i;
-        }
-        int mo17679f = tgf.f70268c.m25739a(getClass()).mo17679f(this);
-        this.zza = mo17679f;
-        return mo17679f;
-    }
-
-    /* renamed from: i */
-    public final int m32321i() {
-        if (m32320g()) {
-            int mo17677d = tgf.f70268c.m25739a(getClass()).mo17677d(this);
-            if (mo17677d >= 0) {
-                return mo17677d;
-            }
-            wdb.m29485b(ug9.m26550j(mo17677d, "serialized size must be non-negative, was "));
-            return 0;
-        }
-        int i = this.zzd & ConnectionsManager.DEFAULT_DATACENTER_ID;
-        if (i != Integer.MAX_VALUE) {
-            return i;
-        }
-        int mo17677d2 = tgf.f70268c.m25739a(getClass()).mo17677d(this);
-        if (mo17677d2 >= 0) {
-            this.zzd = (this.zzd & TLObject.FLAG_31) | mo17677d2;
-            return mo17677d2;
-        }
-        wdb.m29485b(ug9.m26550j(mo17677d2, "serialized size must be non-negative, was "));
-        return 0;
-    }
-
-    /* renamed from: j */
-    public final yef m32322j() {
-        return (yef) mo451h(5, null);
-    }
-
-    public final String toString() {
-        String obj = super.toString();
-        char[] cArr = igf.f30028a;
-        StringBuilder sb = new StringBuilder();
-        sb.append("# ");
-        sb.append(obj);
-        igf.m11738c(this, sb, 0);
-        return sb.toString();
     }
 }

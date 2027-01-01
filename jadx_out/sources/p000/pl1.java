@@ -1,54 +1,45 @@
 package p000;
 
+import org.telegram.tgnet.RequestDelegate;
+import org.telegram.tgnet.TLObject;
 import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class pl1 implements Runnable {
+public final /* synthetic */ class pl1 implements RequestDelegate {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f57404a = 1;
+    public final /* synthetic */ byte f59575a;
 
     /* renamed from: b */
-    public final /* synthetic */ vr1 f57405b;
+    public final /* synthetic */ pr1 f59576b;
 
     /* renamed from: c */
-    public final /* synthetic */ TLRPC.TL_attachMenuBot f57406c;
+    public final /* synthetic */ geb f59577c;
 
     /* renamed from: d */
-    public final /* synthetic */ TLRPC.TL_error f57407d;
+    public final /* synthetic */ ioc f59578d;
 
-    /* renamed from: e */
-    public final /* synthetic */ TLRPC.User f57408e;
-
-    public /* synthetic */ pl1(vr1 vr1Var, TLRPC.TL_attachMenuBot tL_attachMenuBot, TLRPC.TL_error tL_error, TLRPC.User user) {
-        this.f57405b = vr1Var;
-        this.f57406c = tL_attachMenuBot;
-        this.f57407d = tL_error;
-        this.f57408e = user;
+    public /* synthetic */ pl1(pr1 pr1Var, geb gebVar, ioc iocVar, byte b) {
+        this.f59575a = b;
+        this.f59576b = pr1Var;
+        this.f59577c = gebVar;
+        this.f59578d = iocVar;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f57404a;
-        TLRPC.User user = this.f57408e;
-        TLRPC.TL_error tL_error = this.f57407d;
-        TLRPC.TL_attachMenuBot tL_attachMenuBot = this.f57406c;
-        vr1 vr1Var = this.f57405b;
+    @Override // org.telegram.tgnet.RequestDelegate
+    public final void run(TLObject tLObject, TLRPC.TL_error tL_error) {
+        byte b = this.f59575a;
+        ioc iocVar = this.f59578d;
+        geb gebVar = this.f59577c;
+        pr1 pr1Var = this.f59576b;
         switch (b) {
             case 0:
-                vr1Var.m28346k9(tL_attachMenuBot, tL_error, user);
+                AbstractC0361gm.m8909h3(new vl1(pr1Var, gebVar, tL_error, iocVar));
                 break;
             default:
-                vr1Var.m28328i9(tL_attachMenuBot, tL_error, user);
+                AbstractC0361gm.m8909h3(new vl1(pr1Var, tL_error, gebVar, iocVar));
                 break;
         }
-    }
-
-    public /* synthetic */ pl1(vr1 vr1Var, TLRPC.TL_error tL_error, TLRPC.TL_attachMenuBot tL_attachMenuBot, TLRPC.User user) {
-        this.f57405b = vr1Var;
-        this.f57407d = tL_error;
-        this.f57406c = tL_attachMenuBot;
-        this.f57408e = user;
     }
 }

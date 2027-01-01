@@ -1,25 +1,17 @@
-.class public final Lba6;
+.class public interface abstract Lba6;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# instance fields
-.field public final a:I
+# virtual methods
+.method public abstract a()Ljava/lang/String;
+.end method
 
+.method public abstract b()Ljava/lang/Object;
+.end method
 
-# direct methods
-.method public constructor <init>(I)V
-    .locals 0
+.method public abstract get(I)Ljava/util/Locale;
+.end method
 
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput p1, p0, Lba6;->a:I
-
-    .line 5
-    .line 6
-    return-void
+.method public abstract size()I
 .end method

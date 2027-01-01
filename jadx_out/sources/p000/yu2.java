@@ -1,18 +1,18 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class yu2 implements vu2 {
 
     /* renamed from: a */
-    public final fn4 f88289a;
+    public final hp4 f90868a;
 
     /* renamed from: b */
-    public final vu2 f88290b;
+    public final vu2 f90869b;
 
-    public yu2(vu2 vu2Var, fn4 fn4Var) {
+    public yu2(vu2 vu2Var, hp4 hp4Var) {
         vu2Var.getClass();
-        this.f88289a = fn4Var;
-        this.f88290b = vu2Var instanceof yu2 ? ((yu2) vu2Var).f88290b : vu2Var;
+        this.f90868a = hp4Var;
+        this.f90869b = vu2Var instanceof yu2 ? ((yu2) vu2Var).f90869b : vu2Var;
     }
 }

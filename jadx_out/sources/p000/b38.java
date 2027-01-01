@@ -1,59 +1,45 @@
 package p000;
 
-import android.content.Intent;
-import java.util.ArrayList;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.tgnet.p005tl.TL_stories;
+import android.content.Context;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class b38 implements m02 {
+public final class b38 extends sre {
 
-    /* renamed from: a */
-    public final /* synthetic */ d48 f4373a;
+    /* renamed from: b */
+    public static final /* synthetic */ int f4101b = 0;
 
-    public b38(d48 d48Var) {
-        this.f4373a = d48Var;
+    static {
+        sre.m27314h(new b38());
     }
 
-    @Override // p000.m02
-    /* renamed from: A */
-    public final void mo2213A() {
-        try {
-            Intent intent = new Intent("android.intent.action.GET_CONTENT");
-            intent.putExtra("android.intent.extra.ALLOW_MULTIPLE", true);
-            intent.setType("*/*");
-            AbstractC1227e abstractC1227e = this.f4373a.f11294j0.f89531f;
-            if (abstractC1227e.getParentActivity() == null) {
-                return;
-            }
-            abstractC1227e.getParentActivity().startActivityForResult(intent, 21);
-        } catch (Exception e) {
-            f84.m7252g(e);
+    @Override // p000.sre
+    /* renamed from: b */
+    public final void mo181b(View view, tre treVar, boolean z, dte dteVar, ite iteVar) {
+        c38 c38Var = (c38) view;
+        vac vacVar = (vac) treVar.f73107H;
+        yw4 yw4Var = c38Var.f7418h;
+        uw4 uw4Var = c38Var.f7416e;
+        c38Var.f7412a = vacVar.gift.f52160id;
+        c38Var.setPadding(0, 0, 0, 0);
+        c38Var.m3132c(vacVar.gift.getDocument(), vacVar.gift);
+        c38Var.f7413b = (kec) hua.m11072i(vacVar.gift.attributes, kec.class);
+        c38Var.f7414c = (qec) hua.m11072i(vacVar.gift.attributes, qec.class);
+        uw4Var.m29447d(c38Var.f7413b);
+        uw4Var.m29448e(c38Var.f7414c);
+        if (yw4Var != null) {
+            yw4Var.setBackdrop(c38Var.f7413b);
+            String concat = "#".concat(x96.m31717E(vacVar.gift.num, ','));
+            yw4Var.f91280b = concat;
+            yw4Var.f91279a.m1729h(9, concat, false);
         }
+        c38Var.m3131b(treVar.f73112e, false);
     }
 
-    @Override // p000.m02
-    /* renamed from: l */
-    public final void mo2215l(ArrayList arrayList, String str, ArrayList arrayList2, ArrayList arrayList3, boolean z, int i, long j, boolean z2, long j2) {
-        C0418i5 accountInstance;
-        d48 d48Var = this.f4373a;
-        TL_stories.StoryItem storyItem = d48Var.f11315o1.f7607a;
-        if (storyItem == null || (storyItem instanceof TL_stories.TL_storyItemSkipped)) {
-            return;
-        }
-        accountInstance = d48Var.getAccountInstance();
-        h5a.m10157U(i, d48Var.f11263b1, 0L, j2, 0L, accountInstance, null, null, null, null, null, null, null, null, str, null, arrayList, arrayList, null, null, null, null, storyItem, z, false);
-        d48Var.m4947U(j2 <= 0);
-    }
-
-    @Override // p000.m02
-    /* renamed from: T */
-    public final void mo2214T() {
-    }
-
-    @Override // p000.m02
-    /* renamed from: n */
-    public final void mo2216n(ArrayList arrayList, boolean z, int i, long j) {
+    @Override // p000.sre
+    /* renamed from: d */
+    public final View mo182d(Context context, o59 o59Var, int i, s7e s7eVar) {
+        return new c38(s7eVar, context, true);
     }
 }

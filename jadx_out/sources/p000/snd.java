@@ -1,44 +1,32 @@
 package p000;
 
-import android.os.IBinder;
-import android.os.Messenger;
-import android.os.Parcel;
-import android.os.Parcelable;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class snd implements Parcelable {
-    public static final Parcelable.Creator<snd> CREATOR = new pad(17);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class snd extends TLMethod {
 
-    /* renamed from: a */
-    public final Messenger f67191a;
+    /* renamed from: id */
+    public int f70064id;
+    public gub peer;
 
-    public snd(IBinder iBinder) {
-        this.f67191a = new Messenger(iBinder);
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (e1d) TLObject.TLdeserialize("messages.messageEditData", 649453030 != i ? null : new e1d(), inputSerializedData, i, z);
     }
 
-    @Override // android.os.Parcelable
-    public final int describeContents() {
-        return 0;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.getMessageEditData";
     }
 
-    public final boolean equals(Object obj) {
-        if (obj == null) {
-            return false;
-        }
-        try {
-            return this.f67191a.getBinder().equals(((snd) obj).f67191a.getBinder());
-        } catch (ClassCastException unused) {
-            return false;
-        }
-    }
-
-    public final int hashCode() {
-        return this.f67191a.getBinder().hashCode();
-    }
-
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        parcel.writeStrongBinder(this.f67191a.getBinder());
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-39416522);
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.f70064id);
     }
 }

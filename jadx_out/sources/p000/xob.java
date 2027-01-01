@@ -1,123 +1,51 @@
 package p000;
 
-import java.math.RoundingMode;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class xob {
-
-    /* renamed from: a */
-    public long f84501a;
-
-    /* renamed from: b */
-    public long f84502b;
-
-    /* renamed from: c */
-    public long f84503c;
-
-    /* renamed from: d */
-    public final ThreadLocal f84504d = new ThreadLocal();
-
-    public xob(long j) {
-        m30877g(j);
-    }
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class xob extends TLObject {
+    public String country;
+    private int flags;
+    public long hash;
+    public boolean need_check;
+    public TLRPC.TL_textWithEntities text;
 
     /* renamed from: a */
-    public final synchronized long m30871a(long j) {
-        if (j == -9223372036854775807L) {
-            return -9223372036854775807L;
-        }
-        if (!m30876f()) {
-            long j2 = this.f84501a;
-            if (j2 == 9223372036854775806L) {
-                Long l = (Long) this.f84504d.get();
-                l.getClass();
-                j2 = l.longValue();
-            }
-            this.f84502b = j2 - j;
-            notifyAll();
-        }
-        this.f84503c = j;
-        return j + this.f84502b;
+    public static xob m32133a(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (xob) TLObject.TLdeserialize("factCheck", -1197736753 != i ? null : new xob(), inputSerializedData, i, z);
     }
 
-    /* renamed from: b */
-    public final synchronized long m30872b(long j) {
-        if (j == -9223372036854775807L) {
-            return -9223372036854775807L;
-        }
-        long j2 = this.f84503c;
-        if (j2 != -9223372036854775807L) {
-            String str = m8c.f41573a;
-            long m15414b0 = m8c.m15414b0(j2, 90000L, 1000000L, RoundingMode.DOWN);
-            long j3 = (4294967296L + m15414b0) / 8589934592L;
-            long j4 = ((j3 - 1) * 8589934592L) + j;
-            long j5 = (j3 * 8589934592L) + j;
-            j = Math.abs(j4 - m15414b0) < Math.abs(j5 - m15414b0) ? j4 : j5;
-        }
-        long j6 = j;
-        String str2 = m8c.f41573a;
-        return m30871a(m8c.m15414b0(j6, 1000000L, 90000L, RoundingMode.DOWN));
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "factCheck";
     }
 
-    /* renamed from: c */
-    public final synchronized long m30873c(long j) {
-        if (j == -9223372036854775807L) {
-            return -9223372036854775807L;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.need_check = TLObject.hasFlag(readInt32, 1);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.country = inputSerializedData.readString(z);
+            this.text = TLRPC.TL_textWithEntities.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
         }
-        long j2 = this.f84503c;
-        if (j2 != -9223372036854775807L) {
-            String str = m8c.f41573a;
-            long m15414b0 = m8c.m15414b0(j2, 90000L, 1000000L, RoundingMode.DOWN);
-            long j3 = m15414b0 / 8589934592L;
-            Long.signum(j3);
-            long j4 = (j3 * 8589934592L) + j;
-            j = j4 >= m15414b0 ? j4 : ((j3 + 1) * 8589934592L) + j;
-        }
-        long j5 = j;
-        String str2 = m8c.f41573a;
-        return m30871a(m8c.m15414b0(j5, 1000000L, 90000L, RoundingMode.DOWN));
+        this.hash = inputSerializedData.readInt64(z);
     }
 
-    /* renamed from: d */
-    public final synchronized long m30874d() {
-        long j;
-        j = this.f84501a;
-        if (j == Long.MAX_VALUE || j == 9223372036854775806L) {
-            j = -9223372036854775807L;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1197736753);
+        int flag = TLObject.setFlag(this.flags, 1, this.need_check);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeString(this.country);
+            this.text.serializeToStream(outputSerializedData);
         }
-        return j;
-    }
-
-    /* renamed from: e */
-    public final synchronized long m30875e() {
-        return this.f84502b;
-    }
-
-    /* renamed from: f */
-    public final synchronized boolean m30876f() {
-        return this.f84502b != -9223372036854775807L;
-    }
-
-    /* renamed from: g */
-    public final synchronized void m30877g(long j) {
-        this.f84501a = j;
-        this.f84502b = j == Long.MAX_VALUE ? 0L : -9223372036854775807L;
-        this.f84503c = -9223372036854775807L;
-    }
-
-    /* renamed from: h */
-    public final synchronized void m30878h(long j, boolean z) {
-        yqe.m31874p(this.f84501a == 9223372036854775806L);
-        if (m30876f()) {
-            return;
-        }
-        if (z) {
-            this.f84504d.set(Long.valueOf(j));
-        } else {
-            while (!m30876f()) {
-                wait();
-            }
-        }
+        outputSerializedData.writeInt64(this.hash);
     }
 }

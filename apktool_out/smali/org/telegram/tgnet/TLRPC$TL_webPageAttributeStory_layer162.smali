@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_webPageAttributeStory_layer162;
 .super Lorg/telegram/tgnet/TLRPC$TL_webPageAttributeStory;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -57,20 +57,20 @@
     move-result-wide v0
 
     .line 11
-    new-instance v2, Lorg/telegram/tgnet/TLRPC$TL_peerUser;
+    new-instance v2, Ll7c;
 
     .line 12
     .line 13
-    invoke-direct {v2}, Lorg/telegram/tgnet/TLRPC$TL_peerUser;-><init>()V
+    invoke-direct {v2}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 14
     .line 15
     .line 16
-    iput-object v2, p0, Lorg/telegram/tgnet/TLRPC$TL_webPageAttributeStory;->peer:Lorg/telegram/tgnet/TLRPC$Peer;
+    iput-object v2, p0, Lorg/telegram/tgnet/TLRPC$TL_webPageAttributeStory;->peer:Lu6c;
 
     .line 17
     .line 18
-    iput-wide v0, v2, Lorg/telegram/tgnet/TLRPC$Peer;->user_id:J
+    iput-wide v0, v2, Lu6c;->user_id:J
 
     .line 19
     .line 20
@@ -187,11 +187,11 @@
     .line 25
     .line 26
     .line 27
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_webPageAttributeStory;->peer:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$TL_webPageAttributeStory;->peer:Lu6c;
 
     .line 28
     .line 29
-    iget-wide v0, v0, Lorg/telegram/tgnet/TLRPC$Peer;->user_id:J
+    iget-wide v0, v0, Lu6c;->user_id:J
 
     .line 30
     .line 31

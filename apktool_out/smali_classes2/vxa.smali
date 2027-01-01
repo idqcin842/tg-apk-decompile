@@ -1,122 +1,60 @@
 .class public final Lvxa;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lxa2;
-
-
-# instance fields
-.field public final synthetic a:Lorg/telegram/tgnet/TLRPC$TL_chatChannelParticipant;
-
-.field public final synthetic b:Z
-
-.field public final synthetic c:[Z
-
-
-# direct methods
-.method public constructor <init>(Lorg/telegram/tgnet/TLRPC$TL_chatChannelParticipant;Z[Z)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lvxa;->a:Lorg/telegram/tgnet/TLRPC$TL_chatChannelParticipant;
-
-    .line 5
-    .line 6
-    iput-boolean p2, p0, Lvxa;->b:Z
-
-    .line 7
-    .line 8
-    iput-object p3, p0, Lvxa;->c:[Z
-
-    .line 9
-    .line 10
-    return-void
-.end method
+.super Lsya;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # virtual methods
-.method public final a(Lorg/telegram/tgnet/TLRPC$User;)V
-    .locals 0
+.method public final onDraw(Landroid/graphics/Canvas;)V
+    .locals 3
 
     .line 1
-    return-void
-.end method
-
-.method public final b(ILorg/telegram/tgnet/TLRPC$TL_chatAdminRights;Lorg/telegram/tgnet/TLRPC$TL_chatBannedRights;Ljava/lang/String;)V
-    .locals 0
-
-    .line 1
-    iget-object p3, p0, Lvxa;->a:Lorg/telegram/tgnet/TLRPC$TL_chatChannelParticipant;
+    invoke-virtual {p0}, Landroid/view/View;->getTranslationY()F
 
     .line 2
     .line 3
-    if-nez p1, :cond_0
-
     .line 4
+    move-result v0
+
     .line 5
-    iget-object p0, p3, Lorg/telegram/tgnet/TLRPC$TL_chatChannelParticipant;->channelParticipant:Lorg/telegram/tgnet/TLRPC$ChannelParticipant;
+    const/4 v1, 0x0
 
     .line 6
-    .line 7
-    const/4 p1, 0x0
+    cmpl-float v0, v0, v1
 
+    .line 7
     .line 8
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$ChannelParticipant;->admin_rights:Lorg/telegram/tgnet/TLRPC$TL_chatAdminRights;
+    if-eqz v0, :cond_0
 
     .line 9
     .line 10
-    const-string p1, ""
+    sget v0, Lw7e;->X5:I
 
     .line 11
     .line 12
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$ChannelParticipant;->rank:Ljava/lang/String;
+    const/4 v1, 0x0
 
     .line 13
+    const/4 v2, 0x0
+
     .line 14
-    return-void
+    invoke-static {v1, v0, v2}, Lw7e;->v0([ZIZ)I
 
     .line 15
-    :cond_0
-    iget-object p1, p3, Lorg/telegram/tgnet/TLRPC$TL_chatChannelParticipant;->channelParticipant:Lorg/telegram/tgnet/TLRPC$ChannelParticipant;
-
     .line 16
     .line 17
-    iput-object p2, p1, Lorg/telegram/tgnet/TLRPC$ChannelParticipant;->admin_rights:Lorg/telegram/tgnet/TLRPC$TL_chatAdminRights;
+    move-result v0
 
     .line 18
-    .line 19
-    iput-object p4, p1, Lorg/telegram/tgnet/TLRPC$ChannelParticipant;->rank:Ljava/lang/String;
+    invoke-virtual {p1, v0}, Landroid/graphics/Canvas;->drawColor(I)V
 
+    .line 19
     .line 20
     .line 21
-    iget-boolean p1, p0, Lvxa;->b:Z
+    :cond_0
+    invoke-super {p0, p1}, Landroid/widget/FrameLayout;->onDraw(Landroid/graphics/Canvas;)V
 
     .line 22
     .line 23
-    if-eqz p1, :cond_1
-
     .line 24
-    .line 25
-    const/4 p1, 0x0
-
-    .line 26
-    const/4 p2, 0x1
-
-    .line 27
-    iget-object p0, p0, Lvxa;->c:[Z
-
-    .line 28
-    .line 29
-    aput-boolean p2, p0, p1
-
-    .line 30
-    .line 31
-    :cond_1
     return-void
 .end method

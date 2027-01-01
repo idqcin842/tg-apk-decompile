@@ -1,86 +1,37 @@
 package p000;
 
-import android.content.Context;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class vc6 extends xa6 {
+public final /* synthetic */ class vc6 implements InterfaceC1090ne {
 
-    /* renamed from: e */
-    public final /* synthetic */ byte f75712e;
-
-    /* renamed from: f */
-    public final /* synthetic */ lja f75713f;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public vc6(xc6 xc6Var, Context context, byte b) {
-        super(xc6Var.f83425v0, context);
-        this.f75712e = b;
-        switch (b) {
-            case 1:
-                this.f75713f = xc6Var;
-                super(xc6Var.f83425v0, context);
-                break;
-            default:
-                this.f75713f = xc6Var;
-                break;
-        }
-    }
-
-    @Override // p000.xa6
     /* renamed from: a */
-    public final boolean mo27429a() {
-        byte b = this.f75712e;
-        lja ljaVar = this.f75713f;
-        switch (b) {
-            case 0:
-                return ((xc6) ljaVar).f83412l0;
-            case 1:
-                return ((xc6) ljaVar).f83412l0;
-            default:
-                return ((xb6) ljaVar).f83084N;
-        }
-    }
+    public final /* synthetic */ byte f78461a;
 
-    @Override // p000.xa6
     /* renamed from: b */
-    public final boolean mo27430b() {
-        byte b = this.f75712e;
-        lja ljaVar = this.f75713f;
+    public final /* synthetic */ cg6 f78462b;
+
+    public /* synthetic */ vc6(cg6 cg6Var, byte b) {
+        this.f78461a = b;
+        this.f78462b = cg6Var;
+    }
+
+    @Override // p000.InterfaceC1090ne
+    /* renamed from: u */
+    public final void mo188u(DialogC1643ve dialogC1643ve, int i) {
+        byte b = this.f78461a;
+        cg6 cg6Var = this.f78462b;
         switch (b) {
             case 0:
-                if (getVisibility() == 0) {
-                    xc6 xc6Var = (xc6) ljaVar;
-                    if (xc6Var.f83397b0 <= 0 || xc6Var.f83391U == null) {
-                        break;
-                    }
-                }
-                break;
-            case 1:
-                xc6 xc6Var2 = (xc6) ljaVar;
-                if (isClickable() && getVisibility() == 0 && !xc6Var2.f83406g0) {
-                    vc6 vc6Var = xc6Var2.f83426w;
-                    if ((vc6Var == null || vc6Var.getVisibility() == 8) && !xc6Var2.f83412l0) {
-                        break;
-                    }
-                }
+                cg6Var.f8406b[cg6Var.f8404a].mo2214e();
+                cg6Var.m3564L1(true, true);
                 break;
             default:
-                if (getVisibility() == 0) {
-                    xb6 xb6Var = (xb6) ljaVar;
-                    if (xb6Var.f83087Q <= 0 || xb6Var.f83085O == null) {
-                        break;
-                    }
+                cg6Var.f8430r0 = true;
+                if (cg6Var.f8404a != 0) {
+                    cg6Var.m3573X1(0, true, null, true);
+                    break;
                 }
                 break;
         }
-        return true;
-    }
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public vc6(xb6 xb6Var, Context context) {
-        super(xb6Var.f83097b0, context);
-        this.f75712e = (byte) 2;
-        this.f75713f = xb6Var;
     }
 }

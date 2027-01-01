@@ -10,32 +10,32 @@ import java.util.Collections;
 import java.util.Iterator;
 import java.util.List;
 import p000.AbstractC0005a4;
-import p000.aqe;
-import p000.bgf;
-import p000.wse;
+import p000.c5i;
+import p000.fgh;
+import p000.kjh;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class LocationResult extends AbstractC0005a4 implements ReflectedParcelable {
 
     /* renamed from: a */
-    public final List f9605a;
+    public final List f9289a;
 
     /* renamed from: b */
-    public static final List f9604b = Collections.EMPTY_LIST;
-    public static final Parcelable.Creator<LocationResult> CREATOR = new bgf((byte) 12);
+    public static final List f9288b = Collections.EMPTY_LIST;
+    public static final Parcelable.Creator<LocationResult> CREATOR = new c5i((byte) 12);
 
     public LocationResult(List list) {
-        this.f9605a = list;
+        this.f9289a = list;
     }
 
     public final boolean equals(Object obj) {
         if (!(obj instanceof LocationResult)) {
             return false;
         }
-        List list = ((LocationResult) obj).f9605a;
+        List list = ((LocationResult) obj).f9289a;
         int i = Build.VERSION.SDK_INT;
-        List<Location> list2 = this.f9605a;
+        List<Location> list2 = this.f9289a;
         if (i >= 31) {
             return list2.equals(list);
         }
@@ -45,7 +45,7 @@ public final class LocationResult extends AbstractC0005a4 implements ReflectedPa
         Iterator it = list.iterator();
         for (Location location : list2) {
             Location location2 = (Location) it.next();
-            if (Double.compare(location.getLatitude(), location2.getLatitude()) != 0 || Double.compare(location.getLongitude(), location2.getLongitude()) != 0 || location.getTime() != location2.getTime() || location.getElapsedRealtimeNanos() != location2.getElapsedRealtimeNanos() || !aqe.m1694a(location.getProvider(), location2.getProvider())) {
+            if (Double.compare(location.getLatitude(), location2.getLatitude()) != 0 || Double.compare(location.getLongitude(), location2.getLongitude()) != 0 || location.getTime() != location2.getTime() || location.getElapsedRealtimeNanos() != location2.getElapsedRealtimeNanos() || !fgh.m7029a(location.getProvider(), location2.getProvider())) {
                 return false;
             }
         }
@@ -53,17 +53,17 @@ public final class LocationResult extends AbstractC0005a4 implements ReflectedPa
     }
 
     public final int hashCode() {
-        return Arrays.hashCode(new Object[]{this.f9605a});
+        return Arrays.hashCode(new Object[]{this.f9289a});
     }
 
     public final String toString() {
-        return "LocationResult".concat(String.valueOf(this.f9605a));
+        return "LocationResult".concat(String.valueOf(this.f9289a));
     }
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29786p(parcel, 1, this.f9605a);
-        wse.m29789s(parcel, m29788r);
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14528p(parcel, 1, this.f9289a);
+        kjh.m14531s(parcel, m14530r);
     }
 }

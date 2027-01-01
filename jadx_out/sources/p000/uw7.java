@@ -1,75 +1,155 @@
 package p000;
 
+import android.content.Context;
 import android.graphics.Canvas;
-import android.graphics.ColorFilter;
-import android.graphics.Rect;
-import android.graphics.RectF;
-import android.graphics.drawable.Drawable;
+import android.graphics.Paint;
+import android.view.MotionEvent;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class uw7 extends Drawable implements Drawable.Callback {
+public final class uw7 extends o04 {
 
-    /* renamed from: a */
-    public final ni0 f74540a;
+    /* renamed from: h */
+    public final Paint f76741h;
 
-    /* renamed from: b */
-    public final RectF f74541b = new RectF();
+    /* renamed from: n */
+    public long f76742n;
 
-    /* renamed from: c */
-    public int f74542c = zk7.f90703d4;
+    /* renamed from: r */
+    public float f76743r;
 
-    public uw7(ni0 ni0Var) {
-        this.f74540a = ni0Var;
-        ni0Var.setCallback(this);
+    /* renamed from: s */
+    public float f76744s;
+
+    /* renamed from: w */
+    public int f76745w;
+
+    /* renamed from: x */
+    public int f76746x;
+
+    /* renamed from: y */
+    public final /* synthetic */ v7b f76747y;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public uw7(v7b v7bVar, Context context, tg7 tg7Var) {
+        super(context, tg7Var);
+        this.f76747y = v7bVar;
+        Paint paint = new Paint();
+        this.f76741h = paint;
+        setWillNotDraw(false);
+        paint.setStrokeWidth(AbstractC0361gm.m8796M(2.0f));
+        paint.setStyle(Paint.Style.STROKE);
+        paint.setColor(-1);
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final void draw(Canvas canvas) {
-        this.f74540a.draw(canvas);
-        Rect bounds = getBounds();
-        RectF rectF = this.f74541b;
-        rectF.set(bounds);
-        float min = Math.min(rectF.width(), rectF.height()) / 2.0f;
-        float f = this.f74542c / 255.0f;
-        rw8.m23942c(canvas, rectF, min, f);
-        rw8.m23940a(min, f, 0, canvas, rectF);
+    @Override // android.view.ViewGroup, android.view.View
+    public final boolean dispatchTouchEvent(MotionEvent motionEvent) {
+        if (this.f76747y.f91329W1) {
+            return false;
+        }
+        return super.dispatchTouchEvent(motionEvent);
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public final int getOpacity() {
-        return -3;
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        int i;
+        int i2;
+        Canvas canvas2;
+        int measuredWidth;
+        float measuredWidth2;
+        int measuredHeight;
+        float measuredHeight2;
+        super.onDraw(canvas);
+        long min = Math.min(16L, System.currentTimeMillis() - this.f76742n);
+        this.f76742n = System.currentTimeMillis();
+        v7b v7bVar = this.f76747y;
+        v04 v04Var = v7bVar.f91367n0;
+        if (v04Var == null || v04Var.f77118r || !v04Var.f77113n) {
+            i = 0;
+            i2 = 0;
+        } else {
+            i = v04Var.getStickyX();
+            i2 = v7bVar.f91367n0.getStickyY();
+        }
+        if (i != 0) {
+            this.f76745w = i;
+        }
+        if (i2 != 0) {
+            this.f76746x = i2;
+        }
+        float f = this.f76743r;
+        if (i != 0) {
+            if (f != 1.0f) {
+                this.f76743r = fk6.m7158B(min, 150.0f, f, 1.0f);
+                invalidate();
+            }
+        } else if (f != 0.0f) {
+            this.f76743r = tc1.m27713v(min, 150.0f, f, 0.0f);
+            invalidate();
+        }
+        float f2 = this.f76744s;
+        if (i2 != 0) {
+            if (f2 != 1.0f) {
+                this.f76744s = fk6.m7158B(min, 150.0f, f2, 1.0f);
+                invalidate();
+            }
+        } else if (f2 != 0.0f) {
+            this.f76744s = tc1.m27713v(min, 150.0f, f2, 0.0f);
+            invalidate();
+        }
+        float f3 = this.f76744s;
+        Paint paint = this.f76741h;
+        if (f3 != 0.0f) {
+            paint.setAlpha((int) (f3 * 255.0f));
+            int i3 = this.f76746x;
+            if (i3 == 1) {
+                measuredHeight = AbstractC0361gm.m8796M(64.0f);
+            } else if (i3 == 2) {
+                measuredHeight2 = getMeasuredHeight() / 2.0f;
+                float f4 = measuredHeight2;
+                canvas2 = canvas;
+                canvas2.drawLine(0.0f, f4, getMeasuredWidth(), f4, paint);
+            } else {
+                measuredHeight = getMeasuredHeight() - AbstractC0361gm.m8796M(64.0f);
+            }
+            measuredHeight2 = measuredHeight;
+            float f42 = measuredHeight2;
+            canvas2 = canvas;
+            canvas2.drawLine(0.0f, f42, getMeasuredWidth(), f42, paint);
+        } else {
+            canvas2 = canvas;
+        }
+        float f5 = this.f76743r;
+        if (f5 != 0.0f) {
+            paint.setAlpha((int) (f5 * 255.0f));
+            int i4 = this.f76745w;
+            if (i4 == 1) {
+                measuredWidth = AbstractC0361gm.m8796M(8.0f);
+            } else {
+                if (i4 == 2) {
+                    measuredWidth2 = getMeasuredWidth() / 2.0f;
+                    float f6 = measuredWidth2;
+                    canvas2.drawLine(f6, 0.0f, f6, getMeasuredHeight(), paint);
+                }
+                measuredWidth = getMeasuredWidth() - AbstractC0361gm.m8796M(8.0f);
+            }
+            measuredWidth2 = measuredWidth;
+            float f62 = measuredWidth2;
+            canvas2.drawLine(f62, 0.0f, f62, getMeasuredHeight(), paint);
+        }
     }
 
-    @Override // android.graphics.drawable.Drawable.Callback
-    public final void invalidateDrawable(Drawable drawable) {
-        invalidateSelf();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void onBoundsChange(Rect rect) {
-        this.f74540a.setBounds(rect);
-    }
-
-    @Override // android.graphics.drawable.Drawable.Callback
-    public final void scheduleDrawable(Drawable drawable, Runnable runnable, long j) {
-        scheduleSelf(runnable, j);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setAlpha(int i) {
-        this.f74542c = i;
-        this.f74540a.setAlpha(i);
-        invalidateSelf();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setColorFilter(ColorFilter colorFilter) {
-        this.f74540a.getClass();
-    }
-
-    @Override // android.graphics.drawable.Drawable.Callback
-    public final void unscheduleDrawable(Drawable drawable, Runnable runnable) {
-        unscheduleSelf(runnable);
+    @Override // android.widget.FrameLayout, android.view.View
+    public final void onMeasure(int i, int i2) {
+        super.onMeasure(i, i2);
+        v7b v7bVar = this.f76747y;
+        uw7 uw7Var = v7bVar.f91383v0;
+        if (v7bVar.f91388x1 <= 0) {
+            v7bVar.f91388x1 = uw7Var.getMeasuredWidth();
+        }
+        if (v7bVar.f91390y1 <= 0) {
+            v7bVar.f91390y1 = uw7Var.getMeasuredHeight();
+        }
+        v7bVar.m33274B0();
     }
 }

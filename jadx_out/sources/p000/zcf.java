@@ -1,40 +1,30 @@
 package p000;
 
-import java.util.Iterator;
-import java.util.Set;
+import android.os.SystemClock;
+import java.util.WeakHashMap;
+import p003j$.util.Collection;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class zcf extends fad implements Set {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class zcf implements Runnable {
 
-    /* renamed from: f */
-    public transient o7f f89890f;
+    /* renamed from: a */
+    public final /* synthetic */ adf f93095a;
 
-    @Override // java.util.Collection, java.util.Set
-    public final boolean equals(Object obj) {
-        if (obj == this || obj == this) {
-            return true;
-        }
-        if (obj instanceof Set) {
-            Set set = (Set) obj;
-            try {
-                if (size() == set.size()) {
-                    return containsAll(set);
-                }
-            } catch (ClassCastException | NullPointerException unused) {
-            }
-        }
-        return false;
+    public zcf(adf adfVar) {
+        this.f93095a = adfVar;
     }
 
-    @Override // java.util.Collection, java.util.Set
-    public final int hashCode() {
-        Iterator it = iterator();
-        int i = 0;
-        while (it.hasNext()) {
-            Object next = it.next();
-            i += next != null ? next.hashCode() : 0;
+    @Override // java.lang.Runnable
+    public final void run() {
+        long uptimeMillis = SystemClock.uptimeMillis();
+        adf adfVar = this.f93095a;
+        WeakHashMap weakHashMap = adfVar.f1317e;
+        Collection.EL.removeIf(weakHashMap.entrySet(), new C1091nf((byte) 3, uptimeMillis));
+        if (weakHashMap.isEmpty()) {
+            adfVar.m618a();
+        } else {
+            adfVar.f1316d.postDelayed(this, 250L);
         }
-        return i;
     }
 }

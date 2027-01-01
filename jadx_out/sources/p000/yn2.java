@@ -1,53 +1,59 @@
 package p000;
 
-import android.util.Log;
-import com.google.firebase.components.ComponentRegistrar;
-import java.lang.reflect.InvocationTargetException;
+import android.app.Activity;
+import android.os.Bundle;
+import android.view.KeyEvent;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class yn2 implements iu8 {
+public abstract class yn2 extends Activity implements x16, gw5 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f87754a;
+    public final z16 f90373a = new z16(this);
 
-    /* renamed from: b */
-    public final /* synthetic */ Object f87755b;
-
-    public /* synthetic */ yn2(Object obj, byte b) {
-        this.f87754a = b;
-        this.f87755b = obj;
+    @Override // android.app.Activity, android.view.Window.Callback
+    public boolean dispatchKeyEvent(KeyEvent keyEvent) {
+        keyEvent.getClass();
+        View decorView = getWindow().getDecorView();
+        decorView.getClass();
+        if (u2f.m28575d(decorView, keyEvent)) {
+            return true;
+        }
+        return wbh.m30966a(this, decorView, this, keyEvent);
     }
 
-    @Override // p000.iu8
-    public final Object get() {
-        byte b = this.f87754a;
-        Object obj = this.f87755b;
-        switch (b) {
-            case 0:
-                String str = (String) obj;
-                try {
-                    Class<?> cls = Class.forName(str);
-                    if (ComponentRegistrar.class.isAssignableFrom(cls)) {
-                        return (ComponentRegistrar) cls.getDeclaredConstructor(null).newInstance(null);
-                    }
-                    throw new ko5("Class " + str + " is not an instance of com.google.firebase.components.ComponentRegistrar");
-                } catch (ClassNotFoundException unused) {
-                    Log.w("ComponentDiscovery", "Class " + str + " is not an found.");
-                    return null;
-                } catch (IllegalAccessException e) {
-                    throw new ko5(xf4.m30593x("Could not instantiate ", str, "."), e);
-                } catch (InstantiationException e2) {
-                    throw new ko5(xf4.m30593x("Could not instantiate ", str, "."), e2);
-                } catch (NoSuchMethodException e3) {
-                    throw new ko5(AbstractC1442pw.m22208k("Could not instantiate ", str), e3);
-                } catch (InvocationTargetException e4) {
-                    throw new ko5(AbstractC1442pw.m22208k("Could not instantiate ", str), e4);
-                }
-            case 1:
-                return (ComponentRegistrar) obj;
-            default:
-                return new pi5((ie4) obj);
+    @Override // android.app.Activity, android.view.Window.Callback
+    public final boolean dispatchKeyShortcutEvent(KeyEvent keyEvent) {
+        keyEvent.getClass();
+        View decorView = getWindow().getDecorView();
+        decorView.getClass();
+        if (u2f.m28575d(decorView, keyEvent)) {
+            return true;
         }
+        return super.dispatchKeyShortcutEvent(keyEvent);
+    }
+
+    @Override // p000.gw5
+    /* renamed from: i */
+    public final boolean mo9336i(KeyEvent keyEvent) {
+        keyEvent.getClass();
+        return super.dispatchKeyEvent(keyEvent);
+    }
+
+    @Override // android.app.Activity
+    public void onCreate(Bundle bundle) {
+        super.onCreate(bundle);
+        int i = y99.f89074b;
+        w99.m30923b(this);
+    }
+
+    @Override // android.app.Activity
+    public void onSaveInstanceState(Bundle bundle) {
+        bundle.getClass();
+        z16 z16Var = this.f90373a;
+        z16Var.m33387d("setCurrentState");
+        z16Var.m33389f(o16.f49030c);
+        super.onSaveInstanceState(bundle);
     }
 }

@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_document_layer142;
 .super Lorg/telegram/tgnet/TLRPC$TL_document;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -132,7 +132,7 @@
 
 # virtual methods
 .method public readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
-    .locals 4
+    .locals 3
 
     .line 1
     invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
@@ -237,18 +237,18 @@
     move-result v0
 
     .line 51
-    const/4 v2, 0x0
-
-    .line 52
     if-eqz v0, :cond_0
 
+    .line 52
     .line 53
-    .line 54
-    new-instance v0, Lqdb;
+    new-instance v0, Lq1e;
 
+    .line 54
     .line 55
+    const/4 v2, 0x0
+
     .line 56
-    invoke-direct {v0, p0, v2}, Lqdb;-><init>(Lorg/telegram/tgnet/TLRPC$TL_document_layer142;B)V
+    invoke-direct {v0, p0, v2}, Lq1e;-><init>(Lorg/telegram/tgnet/TLRPC$TL_document_layer142;B)V
 
     .line 57
     .line 58
@@ -270,10 +270,10 @@
 
     .line 66
     .line 67
-    const/4 v3, 0x2
+    const/4 v2, 0x2
 
     .line 68
-    invoke-static {v0, v3}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+    invoke-static {v0, v2}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 69
     .line 70
@@ -285,11 +285,11 @@
 
     .line 73
     .line 74
-    new-instance v0, Lqdb;
+    new-instance v0, Lq1e;
 
     .line 75
     .line 76
-    invoke-direct {v0, p0, v1}, Lqdb;-><init>(Lorg/telegram/tgnet/TLRPC$TL_document_layer142;B)V
+    invoke-direct {v0, p0, v1}, Lq1e;-><init>(Lorg/telegram/tgnet/TLRPC$TL_document_layer142;B)V
 
     .line 77
     .line 78
@@ -319,27 +319,31 @@
 
     .line 90
     .line 91
-    new-instance v0, Lodb;
+    new-instance v0, Lwod;
 
     .line 92
     .line 93
-    invoke-direct {v0, v2}, Lodb;-><init>(B)V
+    const/16 v1, 0x13
 
     .line 94
     .line 95
-    .line 96
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
+    invoke-direct {v0, v1}, Lwod;-><init>(B)V
 
+    .line 96
     .line 97
     .line 98
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
+
     .line 99
+    .line 100
+    .line 101
     move-result-object p1
 
-    .line 100
+    .line 102
     iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$Document;->attributes:Ljava/util/ArrayList;
 
-    .line 101
-    .line 102
+    .line 103
+    .line 104
     return-void
 .end method
 

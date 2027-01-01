@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/PushListenerController;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -117,11 +117,11 @@
     return-void
 .end method
 
-.method public static synthetic f(ILorg/telegram/tgnet/TLRPC$TL_updates;)V
+.method public static synthetic f(I)V
     .locals 0
 
     .line 1
-    invoke-static {p0, p1}, Lorg/telegram/messenger/PushListenerController;->lambda$processRemoteMessage$2(ILorg/telegram/tgnet/TLRPC$TL_updates;)V
+    invoke-static {p0}, Lorg/telegram/messenger/PushListenerController;->lambda$processRemoteMessage$4(I)V
 
     .line 2
     .line 3
@@ -129,11 +129,11 @@
     return-void
 .end method
 
-.method public static synthetic g(I)V
+.method public static synthetic g(JLjava/lang/String;Ljava/lang/String;)V
     .locals 0
 
     .line 1
-    invoke-static {p0}, Lorg/telegram/messenger/PushListenerController;->lambda$processRemoteMessage$4(I)V
+    invoke-static {p2, p3, p0, p1}, Lorg/telegram/messenger/PushListenerController;->lambda$processRemoteMessage$7(Ljava/lang/String;Ljava/lang/String;J)V
 
     .line 2
     .line 3
@@ -1976,7 +1976,7 @@
     .line 871
     :cond_0
     :goto_0
-    const p0, 0x7f0fe31c
+    const p0, 0x7f0fe2ae
 
     .line 872
     .line 873
@@ -1993,12 +1993,12 @@
 
     .line 879
     :pswitch_0
-    const p0, 0x7f0fddb7
+    const p0, 0x7f0fdd48
 
     .line 880
     .line 881
     .line 882
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 883
     .line 884
@@ -2010,12 +2010,12 @@
 
     .line 887
     :pswitch_1
-    const p0, 0x7f0fddb9
+    const p0, 0x7f0fdd4a
 
     .line 888
     .line 889
     .line 890
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 891
     .line 892
@@ -2027,12 +2027,12 @@
 
     .line 895
     :pswitch_2
-    const p0, 0x7f0fddbd
+    const p0, 0x7f0fdd4e
 
     .line 896
     .line 897
     .line 898
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 899
     .line 900
@@ -2044,12 +2044,12 @@
 
     .line 903
     :pswitch_3
-    const p0, 0x7f0fddbf
+    const p0, 0x7f0fdd50
 
     .line 904
     .line 905
     .line 906
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 907
     .line 908
@@ -2061,12 +2061,12 @@
 
     .line 911
     :pswitch_4
-    const p0, 0x7f0fddc7
+    const p0, 0x7f0fdd58
 
     .line 912
     .line 913
     .line 914
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 915
     .line 916
@@ -2078,12 +2078,12 @@
 
     .line 919
     :pswitch_5
-    const p0, 0x7f0fddad
+    const p0, 0x7f0fdd3e
 
     .line 920
     .line 921
     .line 922
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 923
     .line 924
@@ -2095,12 +2095,12 @@
 
     .line 927
     :pswitch_6
-    const p0, 0x7f0fddaf
+    const p0, 0x7f0fdd40
 
     .line 928
     .line 929
     .line 930
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 931
     .line 932
@@ -2112,12 +2112,12 @@
 
     .line 935
     :pswitch_7
-    const p0, 0x7f0fddb2
+    const p0, 0x7f0fdd43
 
     .line 936
     .line 937
     .line 938
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 939
     .line 940
@@ -2129,12 +2129,12 @@
 
     .line 943
     :pswitch_8
-    const p0, 0x7f0fdd92
+    const p0, 0x7f0fdd23
 
     .line 944
     .line 945
     .line 946
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 947
     .line 948
@@ -2146,12 +2146,12 @@
 
     .line 951
     :pswitch_9
-    const p0, 0x7f0fdd8c
+    const p0, 0x7f0fdd1d
 
     .line 952
     .line 953
     .line 954
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 955
     .line 956
@@ -2163,12 +2163,12 @@
 
     .line 959
     :pswitch_a
-    const p0, 0x7f0fdd97
+    const p0, 0x7f0fdd28
 
     .line 960
     .line 961
     .line 962
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 963
     .line 964
@@ -2180,12 +2180,12 @@
 
     .line 967
     :pswitch_b
-    const p0, 0x7f0fdd9f
+    const p0, 0x7f0fdd30
 
     .line 968
     .line 969
     .line 970
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 971
     .line 972
@@ -2197,12 +2197,12 @@
 
     .line 975
     :pswitch_c
-    const p0, 0x7f0fdda5
+    const p0, 0x7f0fdd36
 
     .line 976
     .line 977
     .line 978
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 979
     .line 980
@@ -2214,12 +2214,12 @@
 
     .line 983
     :pswitch_d
-    const p0, 0x7f0fddb4
+    const p0, 0x7f0fdd45
 
     .line 984
     .line 985
     .line 986
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 987
     .line 988
@@ -2231,12 +2231,12 @@
 
     .line 991
     :pswitch_e
-    const p0, 0x7f0fdda6
+    const p0, 0x7f0fdd37
 
     .line 992
     .line 993
     .line 994
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 995
     .line 996
@@ -2248,12 +2248,12 @@
 
     .line 999
     :pswitch_f
-    const p0, 0x7f0fdda2
+    const p0, 0x7f0fdd33
 
     .line 1000
     .line 1001
     .line 1002
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1003
     .line 1004
@@ -2265,12 +2265,12 @@
 
     .line 1007
     :pswitch_10
-    const p0, 0x7f0fdd93
+    const p0, 0x7f0fdd24
 
     .line 1008
     .line 1009
     .line 1010
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1011
     .line 1012
@@ -2282,12 +2282,12 @@
 
     .line 1015
     :pswitch_11
-    const p0, 0x7f0fdd8b
+    const p0, 0x7f0fdd1c
 
     .line 1016
     .line 1017
     .line 1018
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1019
     .line 1020
@@ -2299,12 +2299,12 @@
 
     .line 1023
     :pswitch_12
-    const p0, 0x7f0fddc4
+    const p0, 0x7f0fdd55
 
     .line 1024
     .line 1025
     .line 1026
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1027
     .line 1028
@@ -2316,12 +2316,12 @@
 
     .line 1031
     :pswitch_13
-    const p0, 0x7f0fdd9c
+    const p0, 0x7f0fdd2d
 
     .line 1032
     .line 1033
     .line 1034
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1035
     .line 1036
@@ -2333,7 +2333,7 @@
 
     .line 1039
     :pswitch_14
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1040
     .line 1041
@@ -2345,7 +2345,7 @@
 
     .line 1044
     :pswitch_15
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1045
     .line 1046
@@ -2357,12 +2357,12 @@
 
     .line 1049
     :pswitch_16
-    const p0, 0x7f0fdd94
+    const p0, 0x7f0fdd25
 
     .line 1050
     .line 1051
     .line 1052
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1053
     .line 1054
@@ -2374,12 +2374,12 @@
 
     .line 1057
     :pswitch_17
-    const p0, 0x7f0fdd8d
+    const p0, 0x7f0fdd1e
 
     .line 1058
     .line 1059
     .line 1060
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1061
     .line 1062
@@ -2391,12 +2391,12 @@
 
     .line 1065
     :pswitch_18
-    const p0, 0x7f0fe38c
+    const p0, 0x7f0fe31e
 
     .line 1066
     .line 1067
     .line 1068
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1069
     .line 1070
@@ -2408,12 +2408,12 @@
 
     .line 1073
     :pswitch_19
-    const p0, 0x7f0fddb5
+    const p0, 0x7f0fdd46
 
     .line 1074
     .line 1075
     .line 1076
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1077
     .line 1078
@@ -2425,12 +2425,12 @@
 
     .line 1081
     :pswitch_1a
-    const p0, 0x7f0fddba
+    const p0, 0x7f0fdd4b
 
     .line 1082
     .line 1083
     .line 1084
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1085
     .line 1086
@@ -2442,12 +2442,12 @@
 
     .line 1089
     :pswitch_1b
-    const p0, 0x7f0fddbc
+    const p0, 0x7f0fdd4d
 
     .line 1090
     .line 1091
     .line 1092
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1093
     .line 1094
@@ -2459,12 +2459,12 @@
 
     .line 1097
     :pswitch_1c
-    const p0, 0x7f0fddc0
+    const p0, 0x7f0fdd51
 
     .line 1098
     .line 1099
     .line 1100
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1101
     .line 1102
@@ -2476,12 +2476,12 @@
 
     .line 1105
     :pswitch_1d
-    const p0, 0x7f0fddca
+    const p0, 0x7f0fdd5b
 
     .line 1106
     .line 1107
     .line 1108
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1109
     .line 1110
@@ -2493,12 +2493,12 @@
 
     .line 1113
     :pswitch_1e
-    const p0, 0x7f0fdd98
+    const p0, 0x7f0fdd29
 
     .line 1114
     .line 1115
     .line 1116
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1117
     .line 1118
@@ -2510,12 +2510,12 @@
 
     .line 1121
     :pswitch_1f
-    const p0, 0x7f0fddac
+    const p0, 0x7f0fdd3d
 
     .line 1122
     .line 1123
     .line 1124
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1125
     .line 1126
@@ -2527,12 +2527,12 @@
 
     .line 1129
     :pswitch_20
-    const p0, 0x7f0fdd9a
+    const p0, 0x7f0fdd2b
 
     .line 1130
     .line 1131
     .line 1132
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1133
     .line 1134
@@ -2544,12 +2544,12 @@
 
     .line 1137
     :pswitch_21
-    const p0, 0x7f0fddab
+    const p0, 0x7f0fdd3c
 
     .line 1138
     .line 1139
     .line 1140
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1141
     .line 1142
@@ -2561,12 +2561,12 @@
 
     .line 1145
     :pswitch_22
-    const p0, 0x7f0fdd90
+    const p0, 0x7f0fdd21
 
     .line 1146
     .line 1147
     .line 1148
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1149
     .line 1150
@@ -2578,12 +2578,12 @@
 
     .line 1153
     :pswitch_23
-    const p0, 0x7f0fdd8e
+    const p0, 0x7f0fdd1f
 
     .line 1154
     .line 1155
     .line 1156
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1157
     .line 1158
@@ -2595,12 +2595,12 @@
 
     .line 1161
     :pswitch_24
-    const p0, 0x7f0fddc3
+    const p0, 0x7f0fdd54
 
     .line 1162
     .line 1163
     .line 1164
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1165
     .line 1166
@@ -2612,12 +2612,12 @@
 
     .line 1169
     :pswitch_25
-    const p0, 0x7f0fddc5
+    const p0, 0x7f0fdd56
 
     .line 1170
     .line 1171
     .line 1172
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1173
     .line 1174
@@ -2629,12 +2629,12 @@
 
     .line 1177
     :pswitch_26
-    const p0, 0x7f0fddc8
+    const p0, 0x7f0fdd59
 
     .line 1178
     .line 1179
     .line 1180
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1181
     .line 1182
@@ -2646,12 +2646,12 @@
 
     .line 1185
     :pswitch_27
-    const p0, 0x7f0fdd9d
+    const p0, 0x7f0fdd2e
 
     .line 1186
     .line 1187
     .line 1188
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1189
     .line 1190
@@ -2663,12 +2663,12 @@
 
     .line 1193
     :pswitch_28
-    const p0, 0x7f0fdda8
+    const p0, 0x7f0fdd39
 
     .line 1194
     .line 1195
     .line 1196
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1197
     .line 1198
@@ -2680,12 +2680,12 @@
 
     .line 1201
     :pswitch_29
-    const p0, 0x7f0fdd8f    # 1.9123E38f
+    const p0, 0x7f0fdd20
 
     .line 1202
     .line 1203
     .line 1204
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1205
     .line 1206
@@ -2697,12 +2697,12 @@
 
     .line 1209
     :pswitch_2a
-    const p0, 0x7f0fdd91
+    const p0, 0x7f0fdd22
 
     .line 1210
     .line 1211
     .line 1212
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1213
     .line 1214
@@ -2714,12 +2714,12 @@
 
     .line 1217
     :pswitch_2b
-    const p0, 0x7f0fdda1
+    const p0, 0x7f0fdd32
 
     .line 1218
     .line 1219
     .line 1220
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1221
     .line 1222
@@ -2731,12 +2731,12 @@
 
     .line 1225
     :pswitch_2c
-    const p0, 0x7f0fdda3
+    const p0, 0x7f0fdd34
 
     .line 1226
     .line 1227
     .line 1228
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1229
     .line 1230
@@ -2748,12 +2748,12 @@
 
     .line 1233
     :pswitch_2d
-    const p0, 0x7f0fddb1
+    const p0, 0x7f0fdd42
 
     .line 1234
     .line 1235
     .line 1236
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1237
     .line 1238
@@ -2765,12 +2765,12 @@
 
     .line 1241
     :pswitch_2e
-    const p0, 0x7f0fddaa
+    const p0, 0x7f0fdd3b
 
     .line 1242
     .line 1243
     .line 1244
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1245
     .line 1246
@@ -2782,12 +2782,12 @@
 
     .line 1249
     :pswitch_2f
-    const p0, 0x7f0fdd9e
+    const p0, 0x7f0fdd2f
 
     .line 1250
     .line 1251
     .line 1252
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1253
     .line 1254
@@ -2799,12 +2799,12 @@
 
     .line 1257
     :pswitch_30
-    const p0, 0x7f0fddbb
+    const p0, 0x7f0fdd4c
 
     .line 1258
     .line 1259
     .line 1260
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1261
     .line 1262
@@ -2816,12 +2816,12 @@
 
     .line 1265
     :pswitch_31
-    const p0, 0x7f0fdd9b
+    const p0, 0x7f0fdd2c
 
     .line 1266
     .line 1267
     .line 1268
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1269
     .line 1270
@@ -2833,12 +2833,12 @@
 
     .line 1273
     :pswitch_32
-    const p0, 0x7f0fddb3
+    const p0, 0x7f0fdd44
 
     .line 1274
     .line 1275
     .line 1276
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1277
     .line 1278
@@ -2850,12 +2850,12 @@
 
     .line 1281
     :pswitch_33
-    const p0, 0x7f0fddb8
+    const p0, 0x7f0fdd49
 
     .line 1282
     .line 1283
     .line 1284
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1285
     .line 1286
@@ -2867,12 +2867,12 @@
 
     .line 1289
     :pswitch_34
-    const p0, 0x7f0fddc2
+    const p0, 0x7f0fdd53
 
     .line 1290
     .line 1291
     .line 1292
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1293
     .line 1294
@@ -2884,12 +2884,12 @@
 
     .line 1297
     :pswitch_35
-    const p0, 0x7f0fdd89
+    const p0, 0x7f0fdd1a
 
     .line 1298
     .line 1299
     .line 1300
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1301
     .line 1302
@@ -2901,12 +2901,12 @@
 
     .line 1305
     :pswitch_36
-    const p0, 0x7f0fdda4
+    const p0, 0x7f0fdd35
 
     .line 1306
     .line 1307
     .line 1308
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1309
     .line 1310
@@ -2918,12 +2918,12 @@
 
     .line 1313
     :pswitch_37
-    const p0, 0x7f0fdda7
+    const p0, 0x7f0fdd38
 
     .line 1314
     .line 1315
     .line 1316
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1317
     .line 1318
@@ -2935,12 +2935,12 @@
 
     .line 1321
     :pswitch_38
-    const p0, 0x7f0fddc6
+    const p0, 0x7f0fdd57
 
     .line 1322
     .line 1323
     .line 1324
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1325
     .line 1326
@@ -2952,12 +2952,12 @@
 
     .line 1329
     :pswitch_39
-    const p0, 0x7f0fddc1
+    const p0, 0x7f0fdd52
 
     .line 1330
     .line 1331
     .line 1332
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1333
     .line 1334
@@ -2969,12 +2969,12 @@
 
     .line 1337
     :pswitch_3a
-    const p0, 0x7f0fdda9
+    const p0, 0x7f0fdd3a
 
     .line 1338
     .line 1339
     .line 1340
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1341
     .line 1342
@@ -2986,12 +2986,12 @@
 
     .line 1345
     :pswitch_3b
-    const p0, 0x7f0fdd99
+    const p0, 0x7f0fdd2a
 
     .line 1346
     .line 1347
     .line 1348
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1349
     .line 1350
@@ -3003,12 +3003,12 @@
 
     .line 1353
     :pswitch_3c
-    const p0, 0x7f0fdda0
+    const p0, 0x7f0fdd31
 
     .line 1354
     .line 1355
     .line 1356
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1357
     .line 1358
@@ -3020,12 +3020,12 @@
 
     .line 1361
     :pswitch_3d
-    const p0, 0x7f0fddb6
+    const p0, 0x7f0fdd47
 
     .line 1362
     .line 1363
     .line 1364
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1365
     .line 1366
@@ -3037,12 +3037,12 @@
 
     .line 1369
     :pswitch_3e
-    const p0, 0x7f0fdd96
+    const p0, 0x7f0fdd27
 
     .line 1370
     .line 1371
     .line 1372
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1373
     .line 1374
@@ -3054,12 +3054,12 @@
 
     .line 1377
     :pswitch_3f
-    const p0, 0x7f0fddb0
+    const p0, 0x7f0fdd41
 
     .line 1378
     .line 1379
     .line 1380
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1381
     .line 1382
@@ -3071,12 +3071,12 @@
 
     .line 1385
     :pswitch_40
-    const p0, 0x7f0fddae
+    const p0, 0x7f0fdd3f
 
     .line 1386
     .line 1387
     .line 1388
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1389
     .line 1390
@@ -3088,12 +3088,12 @@
 
     .line 1393
     :pswitch_41
-    const p0, 0x7f0fddbe
+    const p0, 0x7f0fdd4f
 
     .line 1394
     .line 1395
     .line 1396
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1397
     .line 1398
@@ -3105,12 +3105,12 @@
 
     .line 1401
     :pswitch_42
-    const p0, 0x7f0fdd8a    # 1.912299E38f
+    const p0, 0x7f0fdd1b
 
     .line 1402
     .line 1403
     .line 1404
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1405
     .line 1406
@@ -3122,12 +3122,12 @@
 
     .line 1409
     :pswitch_43
-    const p0, 0x7f0fddc9
+    const p0, 0x7f0fdd5a
 
     .line 1410
     .line 1411
     .line 1412
-    invoke-static {v0, v0, p0, p1}, Ls76;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v0, p0, p1}, Lx96;->a0(Ljava/lang/String;Ljava/lang/String;I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 1413
     .line 1414
@@ -3587,11 +3587,11 @@
     .end packed-switch
 .end method
 
-.method public static synthetic h(JLjava/lang/String;Ljava/lang/String;)V
+.method public static synthetic h(ILboc;)V
     .locals 0
 
     .line 1
-    invoke-static {p2, p3, p0, p1}, Lorg/telegram/messenger/PushListenerController;->lambda$processRemoteMessage$7(Ljava/lang/String;Ljava/lang/String;J)V
+    invoke-static {p0, p1}, Lorg/telegram/messenger/PushListenerController;->lambda$processRemoteMessage$2(ILboc;)V
 
     .line 2
     .line 3
@@ -3599,11 +3599,11 @@
     return-void
 .end method
 
-.method private static synthetic lambda$processRemoteMessage$2(ILorg/telegram/tgnet/TLRPC$TL_updates;)V
+.method private static synthetic lambda$processRemoteMessage$2(ILboc;)V
     .locals 1
 
     .line 1
-    invoke-static {p0}, Ld97;->s1(I)Ld97;
+    invoke-static {p0}, Lra7;->w1(I)Lra7;
 
     .line 2
     .line 3
@@ -3614,7 +3614,7 @@
     const/4 v0, 0x0
 
     .line 6
-    invoke-virtual {p0, p1, v0}, Ld97;->Z3(Lorg/telegram/tgnet/TLRPC$Updates;Z)V
+    invoke-virtual {p0, p1, v0}, Lra7;->f4(Lwnc;Z)V
 
     .line 7
     .line 8
@@ -3626,7 +3626,7 @@
     .locals 4
 
     .line 1
-    invoke-static {p0}, Le7c;->h(I)Le7c;
+    invoke-static {p0}, Lsue;->h(I)Lsue;
 
     .line 2
     .line 3
@@ -3634,7 +3634,7 @@
     move-result-object v0
 
     .line 5
-    invoke-virtual {v0}, Le7c;->e()J
+    invoke-virtual {v0}, Lsue;->e()J
 
     .line 6
     .line 7
@@ -3654,7 +3654,7 @@
 
     .line 14
     .line 15
-    invoke-static {p0}, Le7c;->h(I)Le7c;
+    invoke-static {p0}, Lsue;->h(I)Lsue;
 
     .line 16
     .line 17
@@ -3662,12 +3662,12 @@
     move-result-object v0
 
     .line 19
-    invoke-virtual {v0}, Le7c;->b()V
+    invoke-virtual {v0}, Lsue;->b()V
 
     .line 20
     .line 21
     .line 22
-    invoke-static {p0}, Ld97;->s1(I)Ld97;
+    invoke-static {p0}, Lra7;->w1(I)Lra7;
 
     .line 23
     .line 24
@@ -3678,7 +3678,7 @@
     const/4 v0, 0x0
 
     .line 27
-    invoke-virtual {p0, v0}, Ld97;->K3(I)V
+    invoke-virtual {p0, v0}, Lra7;->Q3(I)V
 
     .line 28
     .line 29
@@ -3691,7 +3691,7 @@
     .locals 4
 
     .line 1
-    invoke-static {p0}, Lm96;->f(I)Lm96;
+    invoke-static {p0}, Lrb6;->f(I)Lrb6;
 
     .line 2
     .line 3
@@ -3699,7 +3699,7 @@
     move-result-object p0
 
     .line 5
-    iget-object v0, p0, Lm96;->b:Ljava/util/ArrayList;
+    iget-object v0, p0, Lrb6;->b:Ljava/util/ArrayList;
 
     .line 6
     .line 7
@@ -3735,11 +3735,11 @@
     add-long/2addr v0, v2
 
     .line 22
-    iput-wide v0, p0, Lm96;->I:J
+    iput-wide v0, p0, Lrb6;->L:J
 
     .line 23
     .line 24
-    invoke-virtual {p0}, Lm96;->p()V
+    invoke-virtual {p0}, Lrb6;->p()V
 
     .line 25
     .line 26
@@ -3751,7 +3751,7 @@
     .locals 1
 
     .line 1
-    invoke-static {p0}, Ld97;->s1(I)Ld97;
+    invoke-static {p0}, Lra7;->w1(I)Lra7;
 
     .line 2
     .line 3
@@ -3762,7 +3762,7 @@
     const/4 v0, 0x1
 
     .line 6
-    invoke-virtual {p0, p3, p1, p2, v0}, Ld97;->z4(IJZ)V
+    invoke-virtual {p0, p3, p1, p2, v0}, Lra7;->F4(IJZ)V
 
     .line 7
     .line 8
@@ -3788,7 +3788,7 @@
 
     const-string v7, "REACT_"
 
-    sget-boolean v8, Lcy0;->a:Z
+    sget-boolean v8, Luy0;->a:Z
 
     if-eqz v8, :cond_0
 
@@ -3807,7 +3807,7 @@
 
     move-result-object v8
 
-    invoke-static {v8}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v8}, Lu94;->b(Ljava/lang/String;)V
 
     :cond_0
     const/16 v9, 0x8
@@ -3836,17 +3836,17 @@
     invoke-virtual {v12, v13}, Lorg/telegram/tgnet/NativeByteBuffer;->position(I)V
 
     .line 7
-    sget-object v14, Lgba;->l:[B
+    sget-object v14, Lgca;->l:[B
 
     if-nez v14, :cond_1
 
     .line 8
     new-array v14, v9, [B
 
-    sput-object v14, Lgba;->l:[B
+    sput-object v14, Lgca;->l:[B
 
     .line 9
-    sget-object v14, Lgba;->k:[B
+    sget-object v14, Lgca;->k:[B
 
     invoke-static {v14}, Lorg/telegram/messenger/Utilities;->n([B)[B
 
@@ -3857,7 +3857,7 @@
 
     sub-int/2addr v15, v9
 
-    sget-object v8, Lgba;->l:[B
+    sget-object v8, Lgca;->l:[B
 
     invoke-static {v14, v15, v8, v13, v9}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
@@ -3871,7 +3871,7 @@
     invoke-virtual {v12, v8, v14}, Lorg/telegram/tgnet/NativeByteBuffer;->readBytes([BZ)V
 
     .line 13
-    sget-object v15, Lgba;->l:[B
+    sget-object v15, Lgca;->l:[B
 
     invoke-static {v15, v8}, Ljava/util/Arrays;->equals([B[B)Z
 
@@ -3889,9 +3889,9 @@
     invoke-static {}, Lorg/telegram/messenger/PushListenerController;->onDecryptError()V
 
     .line 15
-    sget-boolean v1, Lcy0;->a:Z
+    sget-boolean v1, Luy0;->a:Z
 
-    if-eqz v1, :cond_93
+    if-eqz v1, :cond_96
 
     .line 16
     sget-object v1, Ljava/util/Locale;->US:Ljava/util/Locale;
@@ -3910,7 +3910,7 @@
 
     move-result-object v0
 
-    sget-object v2, Lgba;->l:[B
+    sget-object v2, Lgca;->l:[B
 
     invoke-static {v2}, Lorg/telegram/messenger/Utilities;->f([B)Ljava/lang/String;
 
@@ -3920,7 +3920,7 @@
 
     move-result-object v3
 
-    sget-object v4, Lgba;->k:[B
+    sget-object v4, Lgca;->k:[B
 
     invoke-static {v4}, Lorg/telegram/messenger/Utilities;->f([B)Ljava/lang/String;
 
@@ -3938,7 +3938,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->b(Ljava/lang/String;)V
 
     return-void
 
@@ -3952,22 +3952,22 @@
     invoke-virtual {v12, v8, v14}, Lorg/telegram/tgnet/NativeByteBuffer;->readBytes([BZ)V
 
     .line 19
-    sget-object v15, Lgba;->k:[B
+    sget-object v15, Lgca;->k:[B
 
-    invoke-static {v13, v14, v15, v8}, Lmx4;->g(IZ[B[B)Lmx4;
+    invoke-static {v13, v14, v15, v8}, Ls14;->v(IZ[B[B)Ls14;
 
     move-result-object v15
 
     .line 20
     iget-object v10, v12, Lorg/telegram/tgnet/NativeByteBuffer;->buffer:Ljava/nio/ByteBuffer;
 
-    iget-object v13, v15, Lmx4;->b:Ljava/lang/Object;
+    iget-object v13, v15, Ls14;->b:Ljava/lang/Object;
 
     move-object/from16 v18, v13
 
     check-cast v18, [B
 
-    iget-object v13, v15, Lmx4;->c:Ljava/lang/Object;
+    iget-object v13, v15, Ls14;->c:Ljava/lang/Object;
 
     move-object/from16 v19, v13
 
@@ -3990,7 +3990,7 @@
     invoke-static/range {v17 .. v23}, Lorg/telegram/messenger/Utilities;->c(Ljava/nio/ByteBuffer;[B[BZZII)V
 
     .line 21
-    sget-object v10, Lgba;->k:[B
+    sget-object v10, Lgca;->k:[B
 
     iget-object v11, v12, Lorg/telegram/tgnet/NativeByteBuffer;->buffer:Ljava/nio/ByteBuffer;
 
@@ -4000,7 +4000,7 @@
 
     const/16 v14, 0x60
 
-    invoke-static {v10, v14, v11, v13, v15}, Lorg/telegram/messenger/Utilities;->p([BILjava/nio/ByteBuffer;II)[B
+    invoke-static {v10, v14, v11, v13, v15}, Lorg/telegram/messenger/Utilities;->q([BILjava/nio/ByteBuffer;II)[B
 
     move-result-object v10
 
@@ -4015,9 +4015,9 @@
     invoke-static {}, Lorg/telegram/messenger/PushListenerController;->onDecryptError()V
 
     .line 24
-    sget-boolean v1, Lcy0;->a:Z
+    sget-boolean v1, Luy0;->a:Z
 
-    if-eqz v1, :cond_93
+    if-eqz v1, :cond_96
 
     .line 25
     new-instance v1, Ljava/lang/StringBuilder;
@@ -4034,7 +4034,7 @@
 
     move-result-object v0
 
-    sget-object v1, Lgba;->k:[B
+    sget-object v1, Lgca;->k:[B
 
     invoke-static {v1}, Lorg/telegram/messenger/Utilities;->f([B)Ljava/lang/String;
 
@@ -4050,7 +4050,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->b(Ljava/lang/String;)V
 
     return-void
 
@@ -4171,13 +4171,13 @@
     if-nez v3, :cond_8
 
     .line 41
-    sget v3, Le7c;->t0:I
+    sget v3, Lsue;->w0:I
 
-    invoke-static {v3}, Le7c;->h(I)Le7c;
+    invoke-static {v3}, Lsue;->h(I)Lsue;
 
     move-result-object v3
 
-    invoke-virtual {v3}, Le7c;->e()J
+    invoke-virtual {v3}, Lsue;->e()J
 
     move-result-wide v12
 
@@ -4222,7 +4222,7 @@
     .line 47
     check-cast v3, Ljava/lang/String;
 
-    invoke-static {v3}, Lorg/telegram/messenger/Utilities;->z(Ljava/lang/CharSequence;)Ljava/lang/Integer;
+    invoke-static {v3}, Lorg/telegram/messenger/Utilities;->A(Ljava/lang/CharSequence;)Ljava/lang/Integer;
 
     move-result-object v3
 
@@ -4237,19 +4237,19 @@
 
     .line 48
     :cond_b
-    sget v3, Le7c;->t0:I
+    sget v3, Lsue;->w0:I
 
-    invoke-static {v3}, Le7c;->h(I)Le7c;
+    invoke-static {v3}, Lsue;->h(I)Lsue;
 
     move-result-object v3
 
-    invoke-virtual {v3}, Le7c;->e()J
+    invoke-virtual {v3}, Lsue;->e()J
 
     move-result-wide v12
 
     .line 49
     :goto_4
-    sget v3, Le7c;->t0:I
+    sget v3, Lsue;->w0:I
 
     move/from16 v10, p1
 
@@ -4259,11 +4259,11 @@
     if-ge v10, v14, :cond_d
 
     .line 50
-    invoke-static {v10}, Le7c;->h(I)Le7c;
+    invoke-static {v10}, Lsue;->h(I)Lsue;
 
     move-result-object v15
 
-    invoke-virtual {v15}, Le7c;->e()J
+    invoke-virtual {v15}, Lsue;->e()J
 
     move-result-wide v18
 
@@ -4289,7 +4289,7 @@
     if-nez v3, :cond_f
 
     .line 51
-    sget-boolean v1, Lcy0;->a:Z
+    sget-boolean v1, Luy0;->a:Z
 
     if-eqz v1, :cond_e
 
@@ -4308,7 +4308,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 53
     :cond_e
@@ -4323,11 +4323,11 @@
     .line 54
     :cond_f
     :try_start_4
-    invoke-static {v10}, Le7c;->h(I)Le7c;
+    invoke-static {v10}, Lsue;->h(I)Lsue;
 
     move-result-object v3
 
-    invoke-virtual {v3}, Le7c;->o()Z
+    invoke-virtual {v3}, Lsue;->o()Z
 
     move-result v3
     :try_end_4
@@ -4337,7 +4337,7 @@
 
     .line 55
     :try_start_5
-    sget-boolean v1, Lcy0;->a:Z
+    sget-boolean v1, Luy0;->a:Z
 
     if-eqz v1, :cond_10
 
@@ -4356,7 +4356,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 57
     :cond_10
@@ -4371,7 +4371,7 @@
     .line 58
     :cond_11
     :try_start_6
-    sget-boolean v3, Lcy0;->a:Z
+    sget-boolean v3, Luy0;->a:Z
     :try_end_6
     .catchall {:try_start_6 .. :try_end_6} :catchall_6
 
@@ -4395,18 +4395,70 @@
 
     move-result-object v3
 
-    invoke-static {v3}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v3}, Lu94;->b(Ljava/lang/String;)V
     :try_end_7
     .catchall {:try_start_7 .. :try_end_7} :catchall_0
 
     .line 60
     :cond_12
     :try_start_8
-    invoke-virtual {v5}, Ljava/lang/String;->hashCode()I
+    const-string v3, "VERIFICATION"
+
+    invoke-virtual {v3, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
     :try_end_8
     .catchall {:try_start_8 .. :try_end_8} :catchall_6
+
+    if-eqz v3, :cond_13
+
+    :try_start_9
+    const-string v3, "sim_bind"
+
+    move/from16 v13, p1
+
+    invoke-virtual {v4, v3, v13}, Lorg/json/JSONObject;->optInt(Ljava/lang/String;I)I
+
+    move-result v3
+
+    const/4 v13, 0x1
+
+    if-ne v3, v13, :cond_13
+
+    .line 61
+    invoke-static {v10}, Lyha;->n(I)Lyha;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lyha;->x()V
+
+    .line 62
+    invoke-static {v10}, Lorg/telegram/tgnet/ConnectionsManager;->onInternalPushReceived(I)V
+
+    .line 63
+    invoke-static {v10}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lorg/telegram/tgnet/ConnectionsManager;->resumeNetworkMaybe()V
+
+    .line 64
+    sget-object v0, Lorg/telegram/messenger/PushListenerController;->countDownLatch:Ljava/util/concurrent/CountDownLatch;
+
+    invoke-virtual {v0}, Ljava/util/concurrent/CountDownLatch;->countDown()V
+    :try_end_9
+    .catchall {:try_start_9 .. :try_end_9} :catchall_0
+
+    return-void
+
+    .line 65
+    :cond_13
+    :try_start_a
+    invoke-virtual {v5}, Ljava/lang/String;->hashCode()I
+
+    move-result v3
+    :try_end_a
+    .catchall {:try_start_a .. :try_end_a} :catchall_6
 
     const-string v13, "MESSAGE_WALLET_TONCONNECT_REQUEST_DAPP"
 
@@ -4421,40 +4473,40 @@
     goto/16 :goto_c
 
     :sswitch_0
-    :try_start_9
+    :try_start_b
     const-string v3, "GEO_LIVE_PENDING"
 
     invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_17
+    if-eqz v3, :cond_18
 
-    .line 61
-    sget-object v0, Lorg/telegram/messenger/Utilities;->d:Lhk3;
+    .line 66
+    sget-object v0, Lorg/telegram/messenger/Utilities;->d:Lwl3;
 
-    new-instance v1, Let0;
+    new-instance v1, Ltt0;
 
     const/16 v2, 0xd
 
-    invoke-direct {v1, v10, v2}, Let0;-><init>(IB)V
+    invoke-direct {v1, v10, v2}, Ltt0;-><init>(IB)V
 
-    invoke-virtual {v0, v1}, Lhk3;->b(Ljava/lang/Runnable;)V
+    invoke-virtual {v0, v1}, Lwl3;->b(Ljava/lang/Runnable;)V
 
-    .line 62
+    .line 67
     sget-object v0, Lorg/telegram/messenger/PushListenerController;->countDownLatch:Ljava/util/concurrent/CountDownLatch;
 
     invoke-virtual {v0}, Ljava/util/concurrent/CountDownLatch;->countDown()V
 
     return-void
 
-    .line 63
+    .line 68
     :sswitch_1
     invoke-virtual {v5, v13}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_17
+    if-eqz v3, :cond_18
 
     goto/16 :goto_a
 
@@ -4465,87 +4517,88 @@
 
     move-result v3
 
-    if-eqz v3, :cond_17
+    if-eqz v3, :cond_18
 
-    .line 64
-    new-instance v0, Lorg/telegram/tgnet/tl/TL_update$TL_updateServiceNotification;
+    .line 69
+    new-instance v0, Ltmc;
 
-    invoke-direct {v0}, Lorg/telegram/tgnet/tl/TL_update$TL_updateServiceNotification;-><init>()V
+    invoke-direct {v0}, Ltmc;-><init>()V
 
-    move/from16 v3, p1
+    const/4 v13, 0x0
 
-    .line 65
-    iput-boolean v3, v0, Lorg/telegram/tgnet/tl/TL_update$TL_updateServiceNotification;->popup:Z
+    .line 70
+    iput-boolean v13, v0, Ltmc;->popup:Z
 
     const/4 v3, 0x2
 
-    .line 66
-    iput v3, v0, Lorg/telegram/tgnet/tl/TL_update$TL_updateServiceNotification;->flags:I
+    .line 71
+    iput v3, v0, Ltmc;->flags:I
 
-    .line 67
+    .line 72
     div-long v1, v1, v18
 
     long-to-int v1, v1
 
-    iput v1, v0, Lorg/telegram/tgnet/tl/TL_update$TL_updateServiceNotification;->inbox_date:I
+    iput v1, v0, Ltmc;->inbox_date:I
 
-    .line 68
+    .line 73
     const-string v1, "message"
 
     invoke-virtual {v9, v1}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    iput-object v1, v0, Lorg/telegram/tgnet/tl/TL_update$TL_updateServiceNotification;->message:Ljava/lang/String;
+    iput-object v1, v0, Ltmc;->message:Ljava/lang/String;
 
-    .line 69
+    .line 74
     const-string v1, "announcement"
 
-    iput-object v1, v0, Lorg/telegram/tgnet/tl/TL_update$TL_updateServiceNotification;->type:Ljava/lang/String;
+    iput-object v1, v0, Ltmc;->type:Ljava/lang/String;
 
-    .line 70
+    .line 75
     new-instance v1, Lorg/telegram/tgnet/TLRPC$TL_messageMediaEmpty;
 
     invoke-direct {v1}, Lorg/telegram/tgnet/TLRPC$TL_messageMediaEmpty;-><init>()V
 
-    iput-object v1, v0, Lorg/telegram/tgnet/tl/TL_update$TL_updateServiceNotification;->media:Lorg/telegram/tgnet/TLRPC$MessageMedia;
+    iput-object v1, v0, Ltmc;->media:Lorg/telegram/tgnet/TLRPC$MessageMedia;
 
-    .line 71
-    new-instance v1, Lorg/telegram/tgnet/TLRPC$TL_updates;
+    .line 76
+    new-instance v1, Lboc;
 
-    invoke-direct {v1}, Lorg/telegram/tgnet/TLRPC$TL_updates;-><init>()V
+    .line 77
+    invoke-direct {v1}, Lwnc;-><init>()V
 
-    .line 72
-    iget-object v2, v1, Lorg/telegram/tgnet/TLRPC$Updates;->updates:Ljava/util/ArrayList;
+    .line 78
+    iget-object v2, v1, Lwnc;->updates:Ljava/util/ArrayList;
 
     invoke-virtual {v2, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 73
-    sget-object v0, Lorg/telegram/messenger/Utilities;->d:Lhk3;
+    .line 79
+    sget-object v0, Lorg/telegram/messenger/Utilities;->d:Lwl3;
 
-    new-instance v2, Lqa7;
+    new-instance v2, Ldc7;
 
-    const/16 v3, 0xe
+    const/16 v3, 0xf
 
-    invoke-direct {v2, v10, v1, v3}, Lqa7;-><init>(ILjava/lang/Object;B)V
+    invoke-direct {v2, v10, v1, v3}, Ldc7;-><init>(ILjava/lang/Object;B)V
 
-    invoke-virtual {v0, v2}, Lhk3;->b(Ljava/lang/Runnable;)V
+    invoke-virtual {v0, v2}, Lwl3;->b(Ljava/lang/Runnable;)V
 
-    .line 74
+    .line 80
     invoke-static {v10}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
 
     move-result-object v0
 
     invoke-virtual {v0}, Lorg/telegram/tgnet/ConnectionsManager;->resumeNetworkMaybe()V
 
-    .line 75
+    .line 81
     sget-object v0, Lorg/telegram/messenger/PushListenerController;->countDownLatch:Ljava/util/concurrent/CountDownLatch;
 
     invoke-virtual {v0}, Ljava/util/concurrent/CountDownLatch;->countDown()V
 
     return-void
 
-    .line 76
+    .line 82
     :sswitch_3
     const-string v3, "OAUTH_REQUEST"
 
@@ -4553,21 +4606,21 @@
 
     move-result v3
 
-    if-eqz v3, :cond_17
+    if-eqz v3, :cond_18
 
-    .line 77
+    .line 83
     invoke-virtual {v9, v14}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
 
     move-result v0
 
-    if-eqz v0, :cond_93
+    if-eqz v0, :cond_96
 
-    .line 78
+    .line 84
     invoke-virtual {v9, v14}, Lorg/json/JSONObject;->getJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
 
     move-result-object v0
 
-    .line 79
+    .line 85
     invoke-virtual {v0}, Lorg/json/JSONArray;->length()I
 
     move-result v3
@@ -4577,9 +4630,9 @@
     const/4 v7, 0x0
 
     :goto_7
-    if-ge v7, v3, :cond_13
+    if-ge v7, v3, :cond_14
 
-    .line 80
+    .line 86
     invoke-virtual {v0, v7}, Lorg/json/JSONArray;->getString(I)Ljava/lang/String;
 
     move-result-object v9
@@ -4590,67 +4643,67 @@
 
     goto :goto_7
 
-    :cond_13
+    :cond_14
     const/4 v0, 0x2
 
-    if-lt v3, v0, :cond_93
+    if-lt v3, v0, :cond_96
 
-    .line 81
+    .line 87
     const-string v0, "url"
 
     invoke-virtual {v4, v0}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v30
 
-    .line 82
+    .line 88
     invoke-static/range {v30 .. v30}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     move-result v0
 
-    if-nez v0, :cond_93
+    if-nez v0, :cond_96
 
-    const/4 v3, 0x0
+    const/4 v13, 0x0
 
-    .line 83
-    aget-object v0, v6, v3
+    .line 89
+    aget-object v0, v6, v13
 
     const/16 v17, 0x1
 
-    aget-object v6, v6, v17
+    aget-object v3, v6, v17
 
-    const/4 v7, 0x2
+    const/4 v6, 0x2
 
-    new-array v7, v7, [Ljava/lang/Object;
+    new-array v6, v6, [Ljava/lang/Object;
 
-    aput-object v0, v7, v3
+    aput-object v0, v6, v13
 
-    aput-object v6, v7, v17
+    aput-object v3, v6, v17
 
-    const v0, 0x7f0ff894
+    const v0, 0x7f0ff875
 
-    invoke-static {v0, v7}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v6}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
-    .line 84
+    .line 90
     new-instance v3, Lorg/telegram/tgnet/TLRPC$TL_message;
 
     invoke-direct {v3}, Lorg/telegram/tgnet/TLRPC$TL_message;-><init>()V
 
     const v6, 0x7ffffff5
 
-    .line 85
+    .line 91
     iput v6, v3, Lorg/telegram/tgnet/TLRPC$Message;->id:I
 
     const-wide v6, 0x7ffffffffffffff5L
 
-    .line 86
+    .line 92
     iput-wide v6, v3, Lorg/telegram/tgnet/TLRPC$Message;->random_id:J
 
-    .line 87
+    .line 93
     iput-object v0, v3, Lorg/telegram/tgnet/TLRPC$Message;->message:Ljava/lang/String;
 
-    .line 88
+    .line 94
     div-long v1, v1, v18
 
     long-to-int v1, v1
@@ -4659,56 +4712,58 @@
 
     const-wide/32 v1, 0x77629
 
-    .line 89
+    .line 95
     iput-wide v1, v3, Lorg/telegram/tgnet/TLRPC$Message;->dialog_id:J
 
-    .line 90
-    new-instance v6, Lorg/telegram/tgnet/TLRPC$TL_peerUser;
+    .line 96
+    new-instance v6, Ll7c;
 
-    invoke-direct {v6}, Lorg/telegram/tgnet/TLRPC$TL_peerUser;-><init>()V
+    .line 97
+    invoke-direct {v6}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
-    iput-object v6, v3, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    .line 98
+    iput-object v6, v3, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lu6c;
 
-    .line 91
-    iput-wide v1, v6, Lorg/telegram/tgnet/TLRPC$Peer;->user_id:J
+    .line 99
+    iput-wide v1, v6, Lu6c;->user_id:J
 
-    .line 92
+    .line 100
     iget v1, v3, Lorg/telegram/tgnet/TLRPC$Message;->flags:I
 
     or-int/lit16 v1, v1, 0x100
 
     iput v1, v3, Lorg/telegram/tgnet/TLRPC$Message;->flags:I
 
-    .line 93
-    iput-object v6, v3, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    .line 101
+    iput-object v6, v3, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lu6c;
 
-    .line 94
+    .line 102
     invoke-virtual {v4, v15}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
 
     move-result v1
 
-    if-eqz v1, :cond_14
+    if-eqz v1, :cond_15
 
     invoke-virtual {v4, v15}, Lorg/json/JSONObject;->getInt(Ljava/lang/String;)I
 
     move-result v1
 
-    if-eqz v1, :cond_14
+    if-eqz v1, :cond_15
 
     const/4 v13, 0x1
 
     goto :goto_8
 
-    :cond_14
+    :cond_15
     const/4 v13, 0x0
 
     :goto_8
     iput-boolean v13, v3, Lorg/telegram/tgnet/TLRPC$Message;->silent:Z
 
-    .line 95
-    new-instance v26, Lw07;
-    :try_end_9
-    .catchall {:try_start_9 .. :try_end_9} :catchall_0
+    .line 103
+    new-instance v26, Lh27;
+    :try_end_b
+    .catchall {:try_start_b .. :try_end_b} :catchall_0
 
     const/16 v34, 0x0
 
@@ -4726,30 +4781,30 @@
 
     move/from16 v27, v10
 
-    :try_start_a
-    invoke-direct/range {v26 .. v35}, Lw07;-><init>(ILorg/telegram/tgnet/TLRPC$Message;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZZZZ)V
-    :try_end_a
-    .catchall {:try_start_a .. :try_end_a} :catchall_1
+    :try_start_c
+    invoke-direct/range {v26 .. v35}, Lh27;-><init>(ILorg/telegram/tgnet/TLRPC$Message;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZZZZ)V
+    :try_end_c
+    .catchall {:try_start_c .. :try_end_c} :catchall_1
 
     move-object/from16 v1, v26
 
     move-object/from16 v0, v28
 
-    const/4 v2, 0x1
+    const/4 v13, 0x1
 
-    .line 96
-    :try_start_b
-    iput-boolean v2, v1, Lw07;->O:Z
+    .line 104
+    :try_start_d
+    iput-boolean v13, v1, Lh27;->O:Z
 
-    .line 97
+    .line 105
     new-instance v2, Ljava/util/ArrayList;
 
     invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
 
-    .line 98
+    .line 106
     invoke-virtual {v2, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 99
+    .line 107
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -4766,18 +4821,18 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->b(Ljava/lang/String;)V
 
-    .line 100
-    invoke-static {v10}, Lxm7;->n(I)Lxm7;
+    .line 108
+    invoke-static {v10}, Lwo7;->n(I)Lwo7;
 
     move-result-object v0
 
     sget-object v1, Lorg/telegram/messenger/PushListenerController;->countDownLatch:Ljava/util/concurrent/CountDownLatch;
 
-    const/4 v3, 0x1
+    const/4 v13, 0x1
 
-    invoke-virtual {v0, v2, v3, v3, v1}, Lxm7;->K(Ljava/util/ArrayList;ZZLjava/util/concurrent/CountDownLatch;)V
+    invoke-virtual {v0, v2, v13, v13, v1}, Lwo7;->K(Ljava/util/ArrayList;ZZLjava/util/concurrent/CountDownLatch;)V
 
     return-void
 
@@ -4786,7 +4841,7 @@
 
     goto/16 :goto_61
 
-    .line 101
+    .line 109
     :sswitch_4
     const-string v3, "DC_UPDATE"
 
@@ -4794,130 +4849,64 @@
 
     move-result v3
 
-    if-eqz v3, :cond_17
+    if-eqz v3, :cond_18
 
-    .line 102
+    .line 110
     const-string v0, "dc"
 
     invoke-virtual {v4, v0}, Lorg/json/JSONObject;->getInt(Ljava/lang/String;)I
 
     move-result v0
 
-    .line 103
+    .line 111
     const-string v1, "addr"
 
     invoke-virtual {v4, v1}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    .line 104
+    .line 112
     const-string v2, ":"
 
     invoke-virtual {v1, v2}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
 
     move-result-object v1
 
-    .line 105
+    .line 113
     array-length v2, v1
 
     const/4 v3, 0x2
 
-    if-eq v2, v3, :cond_15
+    if-eq v2, v3, :cond_16
 
-    .line 106
+    .line 114
     sget-object v0, Lorg/telegram/messenger/PushListenerController;->countDownLatch:Ljava/util/concurrent/CountDownLatch;
 
     invoke-virtual {v0}, Ljava/util/concurrent/CountDownLatch;->countDown()V
 
     return-void
 
-    :cond_15
-    const/4 v3, 0x0
+    :cond_16
+    const/4 v13, 0x0
 
-    .line 107
-    aget-object v2, v1, v3
+    .line 115
+    aget-object v2, v1, v13
 
     const/16 v17, 0x1
 
-    .line 108
+    .line 116
     aget-object v1, v1, v17
 
     invoke-static {v1}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v1
 
-    .line 109
+    .line 117
     invoke-static {v10}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
 
     move-result-object v3
 
     invoke-virtual {v3, v0, v2, v1}, Lorg/telegram/tgnet/ConnectionsManager;->applyDatacenterAddress(ILjava/lang/String;I)V
-
-    .line 110
-    invoke-static {v10}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Lorg/telegram/tgnet/ConnectionsManager;->resumeNetworkMaybe()V
-
-    .line 111
-    sget-object v0, Lorg/telegram/messenger/PushListenerController;->countDownLatch:Ljava/util/concurrent/CountDownLatch;
-
-    invoke-virtual {v0}, Ljava/util/concurrent/CountDownLatch;->countDown()V
-
-    return-void
-
-    .line 112
-    :sswitch_5
-    const-string v3, "MESSAGE_WALLET_TONCONNECT_REQUEST"
-
-    invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v3
-
-    if-eqz v3, :cond_17
-
-    .line 113
-    :goto_a
-    invoke-virtual {v9, v14}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
-
-    move-result-object v0
-
-    .line 114
-    invoke-virtual {v13, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v3
-
-    if-eqz v3, :cond_16
-
-    if-eqz v0, :cond_16
-
-    const/4 v3, 0x0
-
-    const/4 v4, 0x1
-
-    .line 115
-    invoke-virtual {v0, v4, v3}, Lorg/json/JSONArray;->optString(ILjava/lang/String;)Ljava/lang/String;
-
-    move-result-object v0
-
-    goto :goto_b
-
-    :cond_16
-    const/4 v3, 0x0
-
-    move-object v0, v3
-
-    .line 116
-    :goto_b
-    invoke-static {v10}, Lxm7;->n(I)Lxm7;
-
-    move-result-object v3
-
-    invoke-virtual {v3, v1, v2, v0}, Lxm7;->a0(JLjava/lang/String;)V
-
-    .line 117
-    invoke-static {v10}, Lorg/telegram/tgnet/ConnectionsManager;->onInternalPushReceived(I)V
 
     .line 118
     invoke-static {v10}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
@@ -4930,35 +4919,69 @@
     sget-object v0, Lorg/telegram/messenger/PushListenerController;->countDownLatch:Ljava/util/concurrent/CountDownLatch;
 
     invoke-virtual {v0}, Ljava/util/concurrent/CountDownLatch;->countDown()V
-    :try_end_b
-    .catchall {:try_start_b .. :try_end_b} :catchall_0
 
     return-void
 
     .line 120
-    :sswitch_6
-    :try_start_c
-    const-string v13, "SESSION_REVOKE"
+    :sswitch_5
+    const-string v3, "MESSAGE_WALLET_TONCONNECT_REQUEST"
 
-    invoke-virtual {v5, v13}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v13
-    :try_end_c
-    .catchall {:try_start_c .. :try_end_c} :catchall_6
+    move-result v3
 
-    if-eqz v13, :cond_17
+    if-eqz v3, :cond_18
 
     .line 121
-    :try_start_d
-    new-instance v0, Let0;
+    :goto_a
+    invoke-virtual {v9, v14}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
 
-    const/16 v1, 0xc
-
-    invoke-direct {v0, v10, v1}, Let0;-><init>(IB)V
-
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    move-result-object v0
 
     .line 122
+    invoke-virtual {v13, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_17
+
+    if-eqz v0, :cond_17
+
+    const/4 v3, 0x0
+
+    const/4 v13, 0x1
+
+    .line 123
+    invoke-virtual {v0, v13, v3}, Lorg/json/JSONArray;->optString(ILjava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    goto :goto_b
+
+    :cond_17
+    const/4 v3, 0x0
+
+    move-object v0, v3
+
+    .line 124
+    :goto_b
+    invoke-static {v10}, Lwo7;->n(I)Lwo7;
+
+    move-result-object v3
+
+    invoke-virtual {v3, v1, v2, v0}, Lwo7;->a0(JLjava/lang/String;)V
+
+    .line 125
+    invoke-static {v10}, Lorg/telegram/tgnet/ConnectionsManager;->onInternalPushReceived(I)V
+
+    .line 126
+    invoke-static {v10}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lorg/telegram/tgnet/ConnectionsManager;->resumeNetworkMaybe()V
+
+    .line 127
     sget-object v0, Lorg/telegram/messenger/PushListenerController;->countDownLatch:Ljava/util/concurrent/CountDownLatch;
 
     invoke-virtual {v0}, Ljava/util/concurrent/CountDownLatch;->countDown()V
@@ -4967,24 +4990,100 @@
 
     return-void
 
-    .line 123
-    :cond_17
-    :goto_c
+    .line 128
+    :sswitch_6
     :try_start_e
-    const-string v13, "channel_id"
+    const-string v13, "SESSION_REVOKE"
 
-    invoke-virtual {v4, v13}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+    invoke-virtual {v5, v13}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v13
     :try_end_e
     .catchall {:try_start_e .. :try_end_e} :catchall_6
 
-    move-object/from16 v16, v4
-
     if-eqz v13, :cond_18
 
-    .line 124
+    .line 129
     :try_start_f
+    new-instance v0, Ltt0;
+
+    const/16 v1, 0xc
+
+    invoke-direct {v0, v10, v1}, Ltt0;-><init>(IB)V
+
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
+
+    .line 130
+    sget-object v0, Lorg/telegram/messenger/PushListenerController;->countDownLatch:Ljava/util/concurrent/CountDownLatch;
+
+    invoke-virtual {v0}, Ljava/util/concurrent/CountDownLatch;->countDown()V
+    :try_end_f
+    .catchall {:try_start_f .. :try_end_f} :catchall_0
+
+    return-void
+
+    .line 131
+    :cond_18
+    :goto_c
+    :try_start_10
+    invoke-static {v10}, Lyha;->o(I)Z
+
+    move-result v13
+    :try_end_10
+    .catchall {:try_start_10 .. :try_end_10} :catchall_6
+
+    if-eqz v13, :cond_1a
+
+    .line 132
+    :try_start_11
+    sget-boolean v1, Luy0;->a:Z
+
+    if-eqz v1, :cond_19
+
+    .line 133
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, " skipped: sim bind frozen"
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lu94;->b(Ljava/lang/String;)V
+
+    .line 134
+    :cond_19
+    sget-object v0, Lorg/telegram/messenger/PushListenerController;->countDownLatch:Ljava/util/concurrent/CountDownLatch;
+
+    invoke-virtual {v0}, Ljava/util/concurrent/CountDownLatch;->countDown()V
+    :try_end_11
+    .catchall {:try_start_11 .. :try_end_11} :catchall_0
+
+    return-void
+
+    .line 135
+    :cond_1a
+    :try_start_12
+    const-string v13, "channel_id"
+
+    invoke-virtual {v4, v13}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    move-result v13
+    :try_end_12
+    .catchall {:try_start_12 .. :try_end_12} :catchall_6
+
+    move-object/from16 v16, v4
+
+    if-eqz v13, :cond_1b
+
+    .line 136
+    :try_start_13
     const-string v13, "channel_id"
 
     move-object/from16 v3, v16
@@ -4994,8 +5093,8 @@
     invoke-virtual {v3, v13}, Lorg/json/JSONObject;->getLong(Ljava/lang/String;)J
 
     move-result-wide v1
-    :try_end_f
-    .catchall {:try_start_f .. :try_end_f} :catchall_0
+    :try_end_13
+    .catchall {:try_start_13 .. :try_end_13} :catchall_0
 
     move/from16 v27, v10
 
@@ -5010,7 +5109,7 @@
 
     goto/16 :goto_9
 
-    :cond_18
+    :cond_1b
     move/from16 v27, v10
 
     move-object v4, v11
@@ -5023,53 +5122,53 @@
 
     move-wide v10, v1
 
-    .line 125
+    .line 137
     :goto_d
-    :try_start_10
+    :try_start_14
     const-string v13, "from_id"
 
     invoke-virtual {v3, v13}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
 
     move-result v13
-    :try_end_10
-    .catchall {:try_start_10 .. :try_end_10} :catchall_5
+    :try_end_14
+    .catchall {:try_start_14 .. :try_end_14} :catchall_5
 
-    if-eqz v13, :cond_19
+    if-eqz v13, :cond_1c
 
-    .line 126
-    :try_start_11
+    .line 138
+    :try_start_15
     const-string v10, "from_id"
 
     invoke-virtual {v3, v10}, Lorg/json/JSONObject;->getLong(Ljava/lang/String;)J
 
     move-result-wide v10
-    :try_end_11
-    .catchall {:try_start_11 .. :try_end_11} :catchall_1
+    :try_end_15
+    .catchall {:try_start_15 .. :try_end_15} :catchall_1
 
     move-wide/from16 v28, v10
 
     goto :goto_e
 
-    :cond_19
+    :cond_1c
     move-wide/from16 v28, v10
 
     move-wide/from16 v10, v22
 
-    .line 127
+    .line 139
     :goto_e
-    :try_start_12
+    :try_start_16
     const-string v13, "chat_id"
 
     invoke-virtual {v3, v13}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
 
     move-result v13
-    :try_end_12
-    .catchall {:try_start_12 .. :try_end_12} :catchall_5
+    :try_end_16
+    .catchall {:try_start_16 .. :try_end_16} :catchall_5
 
-    if-eqz v13, :cond_1a
+    if-eqz v13, :cond_1d
 
-    .line 128
-    :try_start_13
+    .line 140
+    :try_start_17
     const-string v13, "chat_id"
 
     move-object/from16 v16, v12
@@ -5077,8 +5176,8 @@
     invoke-virtual {v3, v13}, Lorg/json/JSONObject;->getLong(Ljava/lang/String;)J
 
     move-result-wide v12
-    :try_end_13
-    .catchall {:try_start_13 .. :try_end_13} :catchall_1
+    :try_end_17
+    .catchall {:try_start_17 .. :try_end_17} :catchall_1
 
     move-object/from16 v36, v8
 
@@ -5097,7 +5196,7 @@
 
     goto/16 :goto_9
 
-    :cond_1a
+    :cond_1d
     move-object/from16 v36, v8
 
     move-object/from16 v26, v9
@@ -5106,37 +5205,37 @@
 
     move-wide/from16 v12, v22
 
-    .line 129
+    .line 141
     :goto_f
-    :try_start_14
+    :try_start_18
     const-string v8, "topic_id"
 
     invoke-virtual {v3, v8}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
 
     move-result v8
-    :try_end_14
-    .catchall {:try_start_14 .. :try_end_14} :catchall_4
+    :try_end_18
+    .catchall {:try_start_18 .. :try_end_18} :catchall_4
 
-    if-eqz v8, :cond_1b
+    if-eqz v8, :cond_1e
 
-    .line 130
-    :try_start_15
+    .line 142
+    :try_start_19
     const-string v8, "topic_id"
 
     invoke-virtual {v3, v8}, Lorg/json/JSONObject;->getInt(Ljava/lang/String;)I
 
     move-result v8
-    :try_end_15
-    .catchall {:try_start_15 .. :try_end_15} :catchall_2
+    :try_end_19
+    .catchall {:try_start_19 .. :try_end_19} :catchall_2
 
     goto :goto_10
 
-    :cond_1b
+    :cond_1e
     const/4 v8, 0x0
 
-    .line 131
+    .line 143
     :goto_10
-    :try_start_16
+    :try_start_1a
     new-instance v9, Ljava/lang/StringBuilder;
 
     invoke-direct {v9}, Ljava/lang/StringBuilder;-><init>()V
@@ -5165,21 +5264,21 @@
 
     move-result-object v4
 
-    invoke-static {v4}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v4}, Lu94;->b(Ljava/lang/String;)V
 
-    .line 132
+    .line 144
     const-string v4, "encryption_id"
 
     invoke-virtual {v3, v4}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
 
     move-result v4
-    :try_end_16
-    .catchall {:try_start_16 .. :try_end_16} :catchall_4
+    :try_end_1a
+    .catchall {:try_start_1a .. :try_end_1a} :catchall_4
 
-    if-eqz v4, :cond_1c
+    if-eqz v4, :cond_1f
 
-    .line 133
-    :try_start_17
+    .line 145
+    :try_start_1b
     const-string v4, "encryption_id"
 
     invoke-virtual {v3, v4}, Lorg/json/JSONObject;->getInt(Ljava/lang/String;)I
@@ -5192,34 +5291,34 @@
 
     int-to-long v14, v4
 
-    invoke-static {v14, v15}, Lib3;->E(J)J
+    invoke-static {v14, v15}, Luc3;->E(J)J
 
     move-result-wide v28
-    :try_end_17
-    .catchall {:try_start_17 .. :try_end_17} :catchall_2
+    :try_end_1b
+    .catchall {:try_start_1b .. :try_end_1b} :catchall_2
 
     goto :goto_11
 
-    :cond_1c
+    :cond_1f
     move-object v9, v14
 
     move-object/from16 v31, v15
 
-    .line 134
+    .line 146
     :goto_11
-    :try_start_18
+    :try_start_1c
     const-string v4, "schedule"
 
     invoke-virtual {v3, v4}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
 
     move-result v4
-    :try_end_18
-    .catchall {:try_start_18 .. :try_end_18} :catchall_4
+    :try_end_1c
+    .catchall {:try_start_1c .. :try_end_1c} :catchall_4
 
-    if-eqz v4, :cond_1d
+    if-eqz v4, :cond_20
 
-    .line 135
-    :try_start_19
+    .line 147
+    :try_start_1d
     const-string v4, "schedule"
 
     invoke-virtual {v3, v4}, Lorg/json/JSONObject;->getInt(Ljava/lang/String;)I
@@ -5228,52 +5327,52 @@
 
     const/4 v14, 0x1
 
-    if-ne v4, v14, :cond_1d
+    if-ne v4, v14, :cond_20
 
     const/4 v4, 0x1
 
     goto :goto_12
 
-    :cond_1d
+    :cond_20
     const/4 v4, 0x0
 
     :goto_12
     cmp-long v14, v28, v22
 
-    if-nez v14, :cond_1e
+    if-nez v14, :cond_21
 
-    .line 136
+    .line 148
     const-string v14, "ENCRYPTED_MESSAGE"
 
     invoke-virtual {v14, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v14
 
-    if-eqz v14, :cond_1e
+    if-eqz v14, :cond_21
 
-    .line 137
-    sget-wide v28, Lxm7;->o0:J
-    :try_end_19
-    .catchall {:try_start_19 .. :try_end_19} :catchall_2
+    .line 149
+    sget-wide v28, Lwo7;->r0:J
+    :try_end_1d
+    .catchall {:try_start_1d .. :try_end_1d} :catchall_2
 
-    :cond_1e
+    :cond_21
     move-wide/from16 v14, v28
 
     cmp-long v28, v14, v22
 
-    if-eqz v28, :cond_8f
+    if-eqz v28, :cond_92
 
     move-object/from16 v29, v9
 
-    .line 138
-    :try_start_1a
+    .line 150
+    :try_start_1e
     const-string v9, "CONF_CALL_REQUEST"
 
     invoke-virtual {v9, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v9
-    :try_end_1a
-    .catchall {:try_start_1a .. :try_end_1a} :catchall_4
+    :try_end_1e
+    .catchall {:try_start_1e .. :try_end_1e} :catchall_4
 
     move/from16 v32, v9
 
@@ -5283,18 +5382,18 @@
 
     const-string v4, "msg_id"
 
-    if-nez v32, :cond_8a
+    if-nez v32, :cond_8d
 
     move-object/from16 v32, v9
 
-    :try_start_1b
+    :try_start_1f
     const-string v9, "CONF_VIDEOCALL_REQUEST"
 
     invoke-virtual {v9, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v9
 
-    if-eqz v9, :cond_1f
+    if-eqz v9, :cond_22
 
     move-wide v6, v14
 
@@ -5311,41 +5410,41 @@
 
     goto/16 :goto_58
 
-    .line 139
-    :cond_1f
+    .line 151
+    :cond_22
     const-string v9, "READ_HISTORY"
 
     invoke-virtual {v9, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v9
-    :try_end_1b
-    .catchall {:try_start_1b .. :try_end_1b} :catchall_4
+    :try_end_1f
+    .catchall {:try_start_1f .. :try_end_1f} :catchall_4
 
     move-object/from16 v34, v4
 
     const-string v4, " for dialogId = "
 
-    if-eqz v9, :cond_23
+    if-eqz v9, :cond_26
 
-    .line 140
-    :try_start_1c
+    .line 152
+    :try_start_20
     const-string v6, "max_id"
 
     invoke-virtual {v3, v6}, Lorg/json/JSONObject;->getInt(Ljava/lang/String;)I
 
     move-result v3
 
-    .line 141
+    .line 153
     new-instance v6, Ljava/util/ArrayList;
 
     invoke-direct {v6}, Ljava/util/ArrayList;-><init>()V
 
-    .line 142
-    sget-boolean v7, Lcy0;->a:Z
+    .line 154
+    sget-boolean v7, Luy0;->a:Z
 
-    if-eqz v7, :cond_20
+    if-eqz v7, :cond_23
 
-    .line 143
+    .line 155
     new-instance v7, Ljava/lang/StringBuilder;
 
     invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
@@ -5366,77 +5465,83 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->b(Ljava/lang/String;)V
 
-    :cond_20
+    :cond_23
     cmp-long v0, v1, v22
 
-    if-eqz v0, :cond_21
+    if-eqz v0, :cond_24
 
-    .line 144
-    new-instance v0, Lorg/telegram/tgnet/tl/TL_update$TL_updateReadChannelInbox;
+    .line 156
+    new-instance v0, Lylc;
 
-    invoke-direct {v0}, Lorg/telegram/tgnet/tl/TL_update$TL_updateReadChannelInbox;-><init>()V
+    .line 157
+    invoke-direct {v0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
-    .line 145
-    iput-wide v1, v0, Lorg/telegram/tgnet/tl/TL_update$TL_updateReadChannelInbox;->channel_id:J
+    .line 158
+    iput-wide v1, v0, Lylc;->channel_id:J
 
-    .line 146
-    iput v3, v0, Lorg/telegram/tgnet/tl/TL_update$TL_updateReadChannelInbox;->max_id:I
+    .line 159
+    iput v3, v0, Lylc;->max_id:I
 
-    const/4 v3, 0x0
+    const/4 v13, 0x0
 
-    .line 147
-    iput v3, v0, Lorg/telegram/tgnet/tl/TL_update$TL_updateReadChannelInbox;->still_unread_count:I
+    .line 160
+    iput v13, v0, Lylc;->still_unread_count:I
 
-    .line 148
+    .line 161
     invoke-virtual {v6, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     goto :goto_15
 
-    .line 149
-    :cond_21
-    new-instance v0, Lorg/telegram/tgnet/tl/TL_update$TL_updateReadHistoryInbox;
+    .line 162
+    :cond_24
+    new-instance v0, Ldmc;
 
-    invoke-direct {v0}, Lorg/telegram/tgnet/tl/TL_update$TL_updateReadHistoryInbox;-><init>()V
+    .line 163
+    invoke-direct {v0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     cmp-long v1, v10, v22
 
-    if-eqz v1, :cond_22
+    if-eqz v1, :cond_25
 
-    .line 150
-    new-instance v1, Lorg/telegram/tgnet/TLRPC$TL_peerUser;
+    .line 164
+    new-instance v1, Ll7c;
 
-    invoke-direct {v1}, Lorg/telegram/tgnet/TLRPC$TL_peerUser;-><init>()V
+    .line 165
+    invoke-direct {v1}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
-    iput-object v1, v0, Lorg/telegram/tgnet/tl/TL_update$TL_updateReadHistoryInbox;->peer:Lorg/telegram/tgnet/TLRPC$Peer;
+    .line 166
+    iput-object v1, v0, Ldmc;->peer:Lu6c;
 
-    .line 151
-    iput-wide v10, v1, Lorg/telegram/tgnet/TLRPC$Peer;->user_id:J
+    .line 167
+    iput-wide v10, v1, Lu6c;->user_id:J
 
     goto :goto_14
 
-    .line 152
-    :cond_22
-    new-instance v1, Lorg/telegram/tgnet/TLRPC$TL_peerChat;
+    .line 168
+    :cond_25
+    new-instance v1, Lj7c;
 
-    invoke-direct {v1}, Lorg/telegram/tgnet/TLRPC$TL_peerChat;-><init>()V
+    .line 169
+    invoke-direct {v1}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
-    iput-object v1, v0, Lorg/telegram/tgnet/tl/TL_update$TL_updateReadHistoryInbox;->peer:Lorg/telegram/tgnet/TLRPC$Peer;
+    .line 170
+    iput-object v1, v0, Ldmc;->peer:Lu6c;
 
-    .line 153
-    iput-wide v12, v1, Lorg/telegram/tgnet/TLRPC$Peer;->chat_id:J
+    .line 171
+    iput-wide v12, v1, Lu6c;->chat_id:J
 
-    .line 154
+    .line 172
     :goto_14
-    iput v3, v0, Lorg/telegram/tgnet/tl/TL_update$TL_updateReadHistoryInbox;->max_id:I
+    iput v3, v0, Ldmc;->max_id:I
 
-    .line 155
+    .line 173
     invoke-virtual {v6, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 156
+    .line 174
     :goto_15
-    invoke-static/range {v27 .. v27}, Ld97;->s1(I)Ld97;
+    invoke-static/range {v27 .. v27}, Lra7;->w1(I)Lra7;
 
     move-result-object v16
 
@@ -5450,112 +5555,112 @@
 
     move-object/from16 v17, v6
 
-    invoke-virtual/range {v16 .. v21}, Ld97;->Y3(Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;ZI)Z
-    :try_end_1c
-    .catchall {:try_start_1c .. :try_end_1c} :catchall_2
+    invoke-virtual/range {v16 .. v21}, Lra7;->e4(Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;ZI)Z
+    :try_end_20
+    .catchall {:try_start_20 .. :try_end_20} :catchall_2
 
     goto/16 :goto_5b
 
-    .line 157
-    :cond_23
-    :try_start_1d
+    .line 175
+    :cond_26
+    :try_start_21
     const-string v9, "READ_STORIES"
 
     invoke-virtual {v9, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v9
-    :try_end_1d
-    .catchall {:try_start_1d .. :try_end_1d} :catchall_4
+    :try_end_21
+    .catchall {:try_start_21 .. :try_end_21} :catchall_4
 
-    if-eqz v9, :cond_24
+    if-eqz v9, :cond_27
 
-    .line 158
-    :try_start_1e
+    .line 176
+    :try_start_22
     const-string v0, "max_id"
 
     invoke-virtual {v3, v0}, Lorg/json/JSONObject;->getInt(Ljava/lang/String;)I
 
     move-result v10
 
-    .line 159
-    invoke-static/range {v27 .. v27}, Lxm7;->n(I)Lxm7;
+    .line 177
+    invoke-static/range {v27 .. v27}, Lwo7;->n(I)Lwo7;
 
     move-result-object v7
 
-    .line 160
-    sget-object v0, Lxm7;->l0:Lhk3;
+    .line 178
+    sget-object v0, Lwo7;->o0:Lwl3;
 
-    new-instance v6, Lom7;
+    new-instance v6, Lno7;
 
     const/4 v11, 0x1
 
     move-wide v8, v14
 
-    invoke-direct/range {v6 .. v11}, Lom7;-><init>(Lxm7;JIB)V
+    invoke-direct/range {v6 .. v11}, Lno7;-><init>(Lwo7;JIB)V
 
-    invoke-virtual {v0, v6}, Lhk3;->b(Ljava/lang/Runnable;)V
-    :try_end_1e
-    .catchall {:try_start_1e .. :try_end_1e} :catchall_2
+    invoke-virtual {v0, v6}, Lwl3;->b(Ljava/lang/Runnable;)V
+    :try_end_22
+    .catchall {:try_start_22 .. :try_end_22} :catchall_2
 
     goto/16 :goto_5b
 
-    .line 161
-    :cond_24
-    :try_start_1f
+    .line 179
+    :cond_27
+    :try_start_23
     const-string v9, "STORY_DELETED"
 
     invoke-virtual {v9, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v9
-    :try_end_1f
-    .catchall {:try_start_1f .. :try_end_1f} :catchall_4
+    :try_end_23
+    .catchall {:try_start_23 .. :try_end_23} :catchall_4
 
     move/from16 v35, v9
 
     const-string v9, "story_id"
 
-    if-eqz v35, :cond_25
+    if-eqz v35, :cond_28
 
-    .line 162
-    :try_start_20
+    .line 180
+    :try_start_24
     invoke-virtual {v3, v9}, Lorg/json/JSONObject;->getInt(Ljava/lang/String;)I
 
     move-result v10
 
-    .line 163
-    invoke-static/range {v27 .. v27}, Lxm7;->n(I)Lxm7;
+    .line 181
+    invoke-static/range {v27 .. v27}, Lwo7;->n(I)Lwo7;
 
     move-result-object v7
 
-    .line 164
-    sget-object v0, Lxm7;->l0:Lhk3;
+    .line 182
+    sget-object v0, Lwo7;->o0:Lwl3;
 
-    new-instance v6, Lom7;
+    new-instance v6, Lno7;
 
     const/4 v11, 0x0
 
     move-wide v8, v14
 
-    invoke-direct/range {v6 .. v11}, Lom7;-><init>(Lxm7;JIB)V
+    invoke-direct/range {v6 .. v11}, Lno7;-><init>(Lwo7;JIB)V
 
-    invoke-virtual {v0, v6}, Lhk3;->b(Ljava/lang/Runnable;)V
-    :try_end_20
-    .catchall {:try_start_20 .. :try_end_20} :catchall_2
+    invoke-virtual {v0, v6}, Lwl3;->b(Ljava/lang/Runnable;)V
+    :try_end_24
+    .catchall {:try_start_24 .. :try_end_24} :catchall_2
 
     goto/16 :goto_5b
 
-    :cond_25
+    :cond_28
     move-wide/from16 v37, v14
 
-    .line 165
-    :try_start_21
+    .line 183
+    :try_start_25
     const-string v14, "MESSAGE_DELETED"
 
     invoke-virtual {v14, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v14
-    :try_end_21
-    .catchall {:try_start_21 .. :try_end_21} :catchall_4
+    :try_end_25
+    .catchall {:try_start_25 .. :try_end_25} :catchall_4
 
     const-string v15, ","
 
@@ -5563,41 +5668,41 @@
 
     const-string v14, "messages"
 
-    if-eqz v35, :cond_27
+    if-eqz v35, :cond_2a
 
-    .line 166
-    :try_start_22
+    .line 184
+    :try_start_26
     invoke-virtual {v3, v14}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
-    .line 167
+    .line 185
     invoke-virtual {v3, v15}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
 
     move-result-object v3
 
-    .line 168
-    new-instance v6, Lzd6;
+    .line 186
+    new-instance v6, Ljg6;
 
-    invoke-direct {v6}, Lzd6;-><init>()V
+    invoke-direct {v6}, Ljg6;-><init>()V
 
-    .line 169
+    .line 187
     new-instance v7, Ljava/util/ArrayList;
 
     invoke-direct {v7}, Ljava/util/ArrayList;-><init>()V
 
     const/4 v8, 0x0
 
-    .line 170
+    .line 188
     :goto_16
     array-length v9, v3
 
-    if-ge v8, v9, :cond_26
+    if-ge v8, v9, :cond_29
 
-    .line 171
+    .line 189
     aget-object v9, v3, v8
 
-    invoke-static {v9}, Lorg/telegram/messenger/Utilities;->z(Ljava/lang/CharSequence;)Ljava/lang/Integer;
+    invoke-static {v9}, Lorg/telegram/messenger/Utilities;->A(Ljava/lang/CharSequence;)Ljava/lang/Integer;
 
     move-result-object v9
 
@@ -5607,23 +5712,23 @@
 
     goto :goto_16
 
-    :cond_26
+    :cond_29
     neg-long v8, v1
 
-    .line 172
-    invoke-virtual {v6, v8, v9, v7}, Lzd6;->k(JLjava/lang/Object;)V
+    .line 190
+    invoke-virtual {v6, v8, v9, v7}, Ljg6;->k(JLjava/lang/Object;)V
 
-    .line 173
-    invoke-static/range {v27 .. v27}, Lxm7;->n(I)Lxm7;
+    .line 191
+    invoke-static/range {v27 .. v27}, Lwo7;->n(I)Lwo7;
 
     move-result-object v3
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    invoke-virtual {v3, v6, v8}, Lxm7;->M(Lzd6;Z)V
+    invoke-virtual {v3, v6, v13}, Lwo7;->M(Ljg6;Z)V
 
-    .line 174
-    invoke-static/range {v27 .. v27}, Ld97;->s1(I)Ld97;
+    .line 192
+    invoke-static/range {v27 .. v27}, Lra7;->w1(I)Lra7;
 
     move-result-object v28
 
@@ -5633,18 +5738,18 @@
 
     move-wide/from16 v29, v37
 
-    invoke-virtual/range {v28 .. v33}, Ld97;->a0(JJLjava/util/ArrayList;)V
+    invoke-virtual/range {v28 .. v33}, Lra7;->a0(JJLjava/util/ArrayList;)V
 
     move-wide/from16 v1, v29
 
     move-object/from16 v3, v33
 
-    .line 175
-    sget-boolean v6, Lcy0;->a:Z
+    .line 193
+    sget-boolean v6, Luy0;->a:Z
 
-    if-eqz v6, :cond_8f
+    if-eqz v6, :cond_92
 
-    .line 176
+    .line 194
     new-instance v6, Ljava/lang/StringBuilder;
 
     invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
@@ -5675,65 +5780,65 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lf84;->b(Ljava/lang/String;)V
-    :try_end_22
-    .catchall {:try_start_22 .. :try_end_22} :catchall_2
+    invoke-static {v0}, Lu94;->b(Ljava/lang/String;)V
+    :try_end_26
+    .catchall {:try_start_26 .. :try_end_26} :catchall_2
 
     goto/16 :goto_5b
 
-    :cond_27
+    :cond_2a
     move-wide/from16 v39, v10
 
-    .line 177
-    :try_start_23
+    .line 195
+    :try_start_27
     const-string v10, "READ_REACTION"
 
     invoke-virtual {v10, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v10
-    :try_end_23
-    .catchall {:try_start_23 .. :try_end_23} :catchall_4
+    :try_end_27
+    .catchall {:try_start_27 .. :try_end_27} :catchall_4
 
-    if-eqz v10, :cond_29
+    if-eqz v10, :cond_2c
 
-    .line 178
-    :try_start_24
+    .line 196
+    :try_start_28
     invoke-virtual {v3, v14}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
-    .line 179
+    .line 197
     invoke-virtual {v3, v15}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
 
     move-result-object v3
 
-    .line 180
-    new-instance v6, Lzd6;
+    .line 198
+    new-instance v6, Ljg6;
 
-    invoke-direct {v6}, Lzd6;-><init>()V
+    invoke-direct {v6}, Ljg6;-><init>()V
 
-    .line 181
+    .line 199
     new-instance v13, Ljava/util/ArrayList;
 
     invoke-direct {v13}, Ljava/util/ArrayList;-><init>()V
 
-    .line 182
+    .line 200
     new-instance v11, Landroid/util/SparseBooleanArray;
 
     invoke-direct {v11}, Landroid/util/SparseBooleanArray;-><init>()V
 
     const/4 v7, 0x0
 
-    .line 183
+    .line 201
     :goto_17
     array-length v9, v3
 
-    if-ge v7, v9, :cond_28
+    if-ge v7, v9, :cond_2b
 
-    .line 184
+    .line 202
     aget-object v9, v3, v7
 
-    invoke-static {v9}, Lorg/telegram/messenger/Utilities;->z(Ljava/lang/CharSequence;)Ljava/lang/Integer;
+    invoke-static {v9}, Lorg/telegram/messenger/Utilities;->A(Ljava/lang/CharSequence;)Ljava/lang/Integer;
 
     move-result-object v9
 
@@ -5741,35 +5846,35 @@
 
     move-result v10
 
-    .line 185
+    .line 203
     invoke-virtual {v13, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     const/4 v9, 0x0
 
-    .line 186
+    .line 204
     invoke-virtual {v11, v10, v9}, Landroid/util/SparseBooleanArray;->put(IZ)V
 
     add-int/lit8 v7, v7, 0x1
 
     goto :goto_17
 
-    :cond_28
+    :cond_2b
     neg-long v1, v1
 
-    .line 187
-    invoke-virtual {v6, v1, v2, v13}, Lzd6;->k(JLjava/lang/Object;)V
+    .line 205
+    invoke-virtual {v6, v1, v2, v13}, Ljg6;->k(JLjava/lang/Object;)V
 
-    .line 188
-    invoke-static/range {v27 .. v27}, Lxm7;->n(I)Lxm7;
+    .line 206
+    invoke-static/range {v27 .. v27}, Lwo7;->n(I)Lwo7;
 
     move-result-object v1
 
-    const/4 v2, 0x1
+    const/4 v14, 0x1
 
-    invoke-virtual {v1, v6, v2}, Lxm7;->M(Lzd6;Z)V
+    invoke-virtual {v1, v6, v14}, Lwo7;->M(Ljg6;Z)V
 
-    .line 189
-    invoke-static/range {v27 .. v27}, Ld97;->s1(I)Ld97;
+    .line 207
+    invoke-static/range {v27 .. v27}, Lra7;->w1(I)Lra7;
 
     move-result-object v6
 
@@ -5779,17 +5884,17 @@
 
     move-wide/from16 v7, v37
 
-    .line 190
-    invoke-virtual/range {v6 .. v12}, Ld97;->N(JJLandroid/util/SparseBooleanArray;Z)V
+    .line 208
+    invoke-virtual/range {v6 .. v12}, Lra7;->N(JJLandroid/util/SparseBooleanArray;Z)V
 
     move-wide v10, v7
 
-    .line 191
-    sget-boolean v1, Lcy0;->a:Z
+    .line 209
+    sget-boolean v1, Luy0;->a:Z
 
-    if-eqz v1, :cond_8f
+    if-eqz v1, :cond_92
 
-    .line 192
+    .line 210
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -5820,95 +5925,95 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lf84;->b(Ljava/lang/String;)V
-    :try_end_24
-    .catchall {:try_start_24 .. :try_end_24} :catchall_2
+    invoke-static {v0}, Lu94;->b(Ljava/lang/String;)V
+    :try_end_28
+    .catchall {:try_start_28 .. :try_end_28} :catchall_2
 
     goto/16 :goto_5b
 
-    :cond_29
+    :cond_2c
     move-wide/from16 v10, v37
 
-    .line 193
-    :try_start_25
+    .line 211
+    :try_start_29
     invoke-static {v5}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     move-result v15
 
-    if-nez v15, :cond_8f
+    if-nez v15, :cond_92
 
     move-object/from16 v15, v34
 
-    .line 194
+    .line 212
     invoke-virtual {v3, v15}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
 
     move-result v34
-    :try_end_25
-    .catchall {:try_start_25 .. :try_end_25} :catchall_4
+    :try_end_29
+    .catchall {:try_start_29 .. :try_end_29} :catchall_4
 
-    if-eqz v34, :cond_2a
+    if-eqz v34, :cond_2d
 
-    .line 195
-    :try_start_26
+    .line 213
+    :try_start_2a
     invoke-virtual {v3, v15}, Lorg/json/JSONObject;->getInt(Ljava/lang/String;)I
 
     move-result v15
-    :try_end_26
-    .catchall {:try_start_26 .. :try_end_26} :catchall_2
+    :try_end_2a
+    .catchall {:try_start_2a .. :try_end_2a} :catchall_2
 
     goto :goto_18
 
-    .line 196
-    :cond_2a
-    :try_start_27
+    .line 214
+    :cond_2d
+    :try_start_2b
     invoke-virtual {v3, v9}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
 
     move-result v15
-    :try_end_27
-    .catchall {:try_start_27 .. :try_end_27} :catchall_4
+    :try_end_2b
+    .catchall {:try_start_2b .. :try_end_2b} :catchall_4
 
-    if-eqz v15, :cond_2b
+    if-eqz v15, :cond_2e
 
-    .line 197
-    :try_start_28
+    .line 215
+    :try_start_2c
     invoke-virtual {v3, v9}, Lorg/json/JSONObject;->getInt(Ljava/lang/String;)I
 
     move-result v15
-    :try_end_28
-    .catchall {:try_start_28 .. :try_end_28} :catchall_2
+    :try_end_2c
+    .catchall {:try_start_2c .. :try_end_2c} :catchall_2
 
     :goto_18
     move/from16 v37, v8
 
     goto :goto_19
 
-    :cond_2b
+    :cond_2e
     move/from16 v37, v8
 
     const/4 v15, 0x0
 
-    .line 198
+    .line 216
     :goto_19
-    :try_start_29
+    :try_start_2d
     const-string v8, "random_id"
 
     invoke-virtual {v3, v8}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
 
     move-result v8
-    :try_end_29
-    .catchall {:try_start_29 .. :try_end_29} :catchall_4
+    :try_end_2d
+    .catchall {:try_start_2d .. :try_end_2d} :catchall_4
 
-    if-eqz v8, :cond_2c
+    if-eqz v8, :cond_2f
 
-    .line 199
-    :try_start_2a
+    .line 217
+    :try_start_2e
     const-string v8, "random_id"
 
     invoke-virtual {v3, v8}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v8
 
-    invoke-static {v8}, Lorg/telegram/messenger/Utilities;->A(Ljava/lang/String;)Ljava/lang/Long;
+    invoke-static {v8}, Lorg/telegram/messenger/Utilities;->B(Ljava/lang/String;)Ljava/lang/Long;
 
     move-result-object v8
 
@@ -5924,20 +6029,20 @@
 
     goto :goto_1a
 
-    :cond_2c
+    :cond_2f
     move-wide/from16 v34, v12
 
     move-wide/from16 v12, v22
 
     :goto_1a
-    if-eqz v15, :cond_2e
+    if-eqz v15, :cond_31
 
-    .line 200
-    invoke-static/range {v27 .. v27}, Ld97;->s1(I)Ld97;
+    .line 218
+    invoke-static/range {v27 .. v27}, Lra7;->w1(I)Lra7;
 
     move-result-object v8
 
-    iget-object v8, v8, Ld97;->R:Lj$/util/concurrent/ConcurrentHashMap;
+    iget-object v8, v8, Lra7;->U:Lj$/util/concurrent/ConcurrentHashMap;
 
     move-wide/from16 v41, v1
 
@@ -5951,16 +6056,16 @@
 
     check-cast v1, Ljava/lang/Integer;
 
-    if-nez v1, :cond_2d
+    if-nez v1, :cond_30
 
-    .line 201
-    invoke-static/range {v27 .. v27}, Lsb7;->a0(I)Lsb7;
+    .line 219
+    invoke-static/range {v27 .. v27}, Lhd7;->b0(I)Lhd7;
 
     move-result-object v1
 
-    const/4 v8, 0x0
+    const/4 v2, 0x0
 
-    invoke-virtual {v1, v10, v11, v8}, Lsb7;->U(JZ)I
+    invoke-virtual {v1, v10, v11, v2}, Lhd7;->V(JZ)I
 
     move-result v1
 
@@ -5968,12 +6073,12 @@
 
     move-result-object v1
 
-    .line 202
-    invoke-static/range {v27 .. v27}, Ld97;->s1(I)Ld97;
+    .line 220
+    invoke-static/range {v27 .. v27}, Lra7;->w1(I)Lra7;
 
     move-result-object v2
 
-    iget-object v2, v2, Ld97;->R:Lj$/util/concurrent/ConcurrentHashMap;
+    iget-object v2, v2, Lra7;->U:Lj$/util/concurrent/ConcurrentHashMap;
 
     invoke-static {v10, v11}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
@@ -5981,77 +6086,77 @@
 
     invoke-virtual {v2, v8, v1}, Lj$/util/concurrent/ConcurrentHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 203
-    :cond_2d
+    .line 221
+    :cond_30
     invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
 
     move-result v1
 
-    if-le v15, v1, :cond_2f
+    if-le v15, v1, :cond_32
 
     goto :goto_1b
 
-    :cond_2e
+    :cond_31
     move-wide/from16 v41, v1
 
     cmp-long v1, v12, v22
 
-    if-eqz v1, :cond_2f
+    if-eqz v1, :cond_32
 
-    .line 204
-    invoke-static/range {v27 .. v27}, Lsb7;->a0(I)Lsb7;
+    .line 222
+    invoke-static/range {v27 .. v27}, Lhd7;->b0(I)Lhd7;
 
     move-result-object v1
 
-    invoke-virtual {v1, v12, v13}, Lsb7;->n(J)Z
+    invoke-virtual {v1, v12, v13}, Lhd7;->n(J)Z
 
     move-result v1
-    :try_end_2a
-    .catchall {:try_start_2a .. :try_end_2a} :catchall_2
+    :try_end_2e
+    .catchall {:try_start_2e .. :try_end_2e} :catchall_2
 
-    if-nez v1, :cond_2f
+    if-nez v1, :cond_32
 
     :goto_1b
     const/4 v1, 0x1
 
     goto :goto_1c
 
-    :cond_2f
+    :cond_32
     const/4 v1, 0x0
 
-    .line 205
+    .line 223
     :goto_1c
-    :try_start_2b
+    :try_start_2f
     invoke-virtual {v5, v7}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
     move-result v2
-    :try_end_2b
-    .catchall {:try_start_2b .. :try_end_2b} :catchall_4
+    :try_end_2f
+    .catchall {:try_start_2f .. :try_end_2f} :catchall_4
 
     const-string v8, "CHAT_REACT_"
 
-    if-nez v2, :cond_30
+    if-nez v2, :cond_33
 
-    :try_start_2c
+    :try_start_30
     invoke-virtual {v5, v8}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
     move-result v2
-    :try_end_2c
-    .catchall {:try_start_2c .. :try_end_2c} :catchall_2
+    :try_end_30
+    .catchall {:try_start_30 .. :try_end_30} :catchall_2
 
-    if-eqz v2, :cond_31
+    if-eqz v2, :cond_34
 
-    :cond_30
+    :cond_33
     const/4 v1, 0x1
 
-    .line 206
-    :cond_31
-    :try_start_2d
+    .line 224
+    :cond_34
+    :try_start_31
     invoke-virtual {v5, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v2
-    :try_end_2d
-    .catchall {:try_start_2d .. :try_end_2d} :catchall_4
+    :try_end_31
+    .catchall {:try_start_31 .. :try_end_31} :catchall_4
 
     move/from16 v38, v1
 
@@ -6061,68 +6166,68 @@
 
     const-string v2, "STORY_HIDDEN_AUTHOR"
 
-    if-nez v43, :cond_32
+    if-nez v43, :cond_35
 
-    :try_start_2e
+    :try_start_32
     invoke-virtual {v5, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v43
 
-    if-nez v43, :cond_32
+    if-nez v43, :cond_35
 
     invoke-virtual {v5, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v43
-    :try_end_2e
-    .catchall {:try_start_2e .. :try_end_2e} :catchall_2
+    :try_end_32
+    .catchall {:try_start_32 .. :try_end_32} :catchall_2
 
-    if-nez v43, :cond_32
+    if-nez v43, :cond_35
 
     const/4 v9, -0x1
 
     goto :goto_1e
 
-    .line 207
-    :cond_32
-    :try_start_2f
+    .line 225
+    :cond_35
+    :try_start_33
     invoke-virtual {v3, v9}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
 
     move-result v38
-    :try_end_2f
-    .catchall {:try_start_2f .. :try_end_2f} :catchall_4
+    :try_end_33
+    .catchall {:try_start_33 .. :try_end_33} :catchall_4
 
-    if-eqz v38, :cond_33
+    if-eqz v38, :cond_36
 
-    .line 208
-    :try_start_30
+    .line 226
+    :try_start_34
     invoke-virtual {v3, v9}, Lorg/json/JSONObject;->getInt(Ljava/lang/String;)I
 
     move-result v9
-    :try_end_30
-    .catchall {:try_start_30 .. :try_end_30} :catchall_2
+    :try_end_34
+    .catchall {:try_start_34 .. :try_end_34} :catchall_2
 
     goto :goto_1d
 
-    :cond_33
+    :cond_36
     const/4 v9, -0x1
 
     :goto_1d
-    if-ltz v9, :cond_34
+    if-ltz v9, :cond_37
 
     const/16 v38, 0x1
 
     goto :goto_1e
 
-    :cond_34
+    :cond_37
     const/16 v38, 0x0
 
     :goto_1e
-    if-eqz v38, :cond_89
+    if-eqz v38, :cond_8c
 
     move/from16 v38, v9
 
-    .line 209
-    :try_start_31
+    .line 227
+    :try_start_35
     const-string v9, "chat_from_id"
 
     move-wide/from16 v45, v10
@@ -6135,7 +6240,7 @@
 
     move-result-wide v9
 
-    .line 210
+    .line 228
     const-string v11, "chat_from_broadcast_id"
 
     move-wide/from16 v47, v9
@@ -6144,7 +6249,7 @@
 
     move-result-wide v9
 
-    .line 211
+    .line 229
     const-string v11, "chat_from_group_id"
 
     invoke-virtual {v3, v11, v12, v13}, Lorg/json/JSONObject;->optLong(Ljava/lang/String;J)J
@@ -6153,41 +6258,41 @@
 
     cmp-long v11, v47, v12
 
-    if-nez v11, :cond_35
+    if-nez v11, :cond_38
 
     cmp-long v51, v49, v12
 
-    if-nez v51, :cond_35
+    if-nez v51, :cond_38
 
     const/4 v12, 0x0
 
     goto :goto_1f
 
-    :cond_35
+    :cond_38
     const/4 v12, 0x1
 
-    .line 212
+    .line 230
     :goto_1f
     const-string v13, "mention"
 
     invoke-virtual {v3, v13}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
 
     move-result v13
-    :try_end_31
-    .catchall {:try_start_31 .. :try_end_31} :catchall_4
+    :try_end_35
+    .catchall {:try_start_35 .. :try_end_35} :catchall_4
 
-    if-eqz v13, :cond_36
+    if-eqz v13, :cond_39
 
-    :try_start_32
+    :try_start_36
     const-string v13, "mention"
 
     invoke-virtual {v3, v13}, Lorg/json/JSONObject;->getInt(Ljava/lang/String;)I
 
     move-result v13
-    :try_end_32
-    .catchall {:try_start_32 .. :try_end_32} :catchall_2
+    :try_end_36
+    .catchall {:try_start_36 .. :try_end_36} :catchall_2
 
-    if-eqz v13, :cond_36
+    if-eqz v13, :cond_39
 
     move-object/from16 v13, v31
 
@@ -6199,7 +6304,7 @@
 
     goto :goto_20
 
-    :cond_36
+    :cond_39
     move-object/from16 v13, v31
 
     move/from16 v31, v11
@@ -6208,25 +6313,25 @@
 
     const/4 v13, 0x0
 
-    .line 213
+    .line 231
     :goto_20
-    :try_start_33
+    :try_start_37
     invoke-virtual {v3, v11}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
 
     move-result v51
-    :try_end_33
-    .catchall {:try_start_33 .. :try_end_33} :catchall_4
+    :try_end_37
+    .catchall {:try_start_37 .. :try_end_37} :catchall_4
 
-    if-eqz v51, :cond_37
+    if-eqz v51, :cond_3a
 
-    :try_start_34
+    :try_start_38
     invoke-virtual {v3, v11}, Lorg/json/JSONObject;->getInt(Ljava/lang/String;)I
 
     move-result v11
-    :try_end_34
-    .catchall {:try_start_34 .. :try_end_34} :catchall_2
+    :try_end_38
+    .catchall {:try_start_38 .. :try_end_38} :catchall_2
 
-    if-eqz v11, :cond_37
+    if-eqz v11, :cond_3a
 
     move-object/from16 v11, v26
 
@@ -6243,7 +6348,7 @@
 
     goto :goto_22
 
-    :cond_37
+    :cond_3a
     move-object/from16 v11, v26
 
     move/from16 v26, v12
@@ -6254,24 +6359,24 @@
 
     goto :goto_21
 
-    .line 214
+    .line 232
     :goto_22
-    :try_start_35
+    :try_start_39
     invoke-virtual {v12, v13}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
 
     move-result v29
-    :try_end_35
-    .catchall {:try_start_35 .. :try_end_35} :catchall_4
+    :try_end_39
+    .catchall {:try_start_39 .. :try_end_39} :catchall_4
 
-    if-eqz v29, :cond_39
+    if-eqz v29, :cond_3c
 
-    .line 215
-    :try_start_36
+    .line 233
+    :try_start_3a
     invoke-virtual {v12, v13}, Lorg/json/JSONObject;->getJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
 
     move-result-object v12
 
-    .line 216
+    .line 234
     invoke-virtual {v12}, Lorg/json/JSONArray;->length()I
 
     move-result v13
@@ -6285,9 +6390,9 @@
     const/4 v15, 0x0
 
     :goto_23
-    if-ge v15, v13, :cond_38
+    if-ge v15, v13, :cond_3b
 
-    .line 217
+    .line 235
     invoke-virtual {v12, v15}, Lorg/json/JSONArray;->getString(I)Ljava/lang/String;
 
     move-result-object v53
@@ -6298,245 +6403,249 @@
 
     goto :goto_23
 
-    :cond_38
+    :cond_3b
     move-object/from16 v15, v52
 
     goto :goto_24
 
-    :cond_39
+    :cond_3c
     move/from16 v29, v15
 
     const/4 v15, 0x0
 
     :goto_24
-    if-eqz v15, :cond_3a
-
-    .line 218
-    array-length v12, v15
-
-    if-lez v12, :cond_3a
-
-    const/4 v12, 0x0
-
-    aget-object v13, v15, v12
-    :try_end_36
-    .catchall {:try_start_36 .. :try_end_36} :catchall_2
-
-    goto :goto_25
-
-    :cond_3a
-    const/4 v13, 0x0
-
-    .line 219
-    :goto_25
-    :try_start_37
-    const-string v12, "edit_date"
-
-    invoke-virtual {v3, v12}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
-
-    move-result v12
-
-    move/from16 v52, v12
-
-    .line 220
-    const-string v12, "CHAT_"
-
-    invoke-virtual {v5, v12}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
-
-    move-result v12
-    :try_end_37
-    .catchall {:try_start_37 .. :try_end_37} :catchall_4
-
-    if-eqz v12, :cond_3d
-
     if-eqz v15, :cond_3d
 
-    :try_start_38
+    .line 236
     array-length v12, v15
 
     if-lez v12, :cond_3d
 
-    .line 221
-    invoke-static/range {v45 .. v46}, Lr7c;->A(J)Z
+    const/4 v13, 0x0
 
-    move-result v12
+    aget-object v12, v15, v13
+    :try_end_3a
+    .catchall {:try_start_3a .. :try_end_3a} :catchall_2
 
-    if-eqz v12, :cond_3b
+    goto :goto_25
 
-    .line 222
-    new-instance v12, Ljava/lang/StringBuilder;
+    :cond_3d
+    const/4 v12, 0x0
 
-    invoke-direct {v12}, Ljava/lang/StringBuilder;-><init>()V
+    .line 237
+    :goto_25
+    :try_start_3b
+    const-string v13, "edit_date"
 
-    invoke-virtual {v12, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v13}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
 
-    const-string v13, " @ "
+    move-result v13
 
-    invoke-virtual {v12, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move/from16 v52, v13
+
+    .line 238
+    const-string v13, "CHAT_"
+
+    invoke-virtual {v5, v13}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v13
+    :try_end_3b
+    .catchall {:try_start_3b .. :try_end_3b} :catchall_4
+
+    if-eqz v13, :cond_40
+
+    if-eqz v15, :cond_40
+
+    :try_start_3c
+    array-length v13, v15
+
+    if-lez v13, :cond_40
+
+    .line 239
+    invoke-static/range {v45 .. v46}, Leve;->A(J)Z
+
+    move-result v13
+
+    if-eqz v13, :cond_3e
+
+    .line 240
+    new-instance v13, Ljava/lang/StringBuilder;
+
+    invoke-direct {v13}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v13, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v12, " @ "
+
+    invoke-virtual {v13, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     const/16 v17, 0x1
 
-    aget-object v13, v15, v17
+    aget-object v12, v15, v17
 
-    invoke-virtual {v12, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v13, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v12}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v13}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v13
+    move-result-object v12
 
     goto :goto_2a
 
-    :cond_3b
+    :cond_3e
     const-wide/16 v22, 0x0
 
-    cmp-long v12, v41, v22
+    cmp-long v13, v41, v22
 
-    if-eqz v12, :cond_3c
+    if-eqz v13, :cond_3f
 
-    const/4 v12, 0x1
+    const/4 v13, 0x1
 
     :goto_26
     const/16 v17, 0x1
 
     goto :goto_27
 
-    :cond_3c
-    const/4 v12, 0x0
+    :cond_3f
+    const/4 v13, 0x0
 
     goto :goto_26
 
-    .line 223
+    .line 241
     :goto_27
     aget-object v53, v15, v17
-    :try_end_38
-    .catchall {:try_start_38 .. :try_end_38} :catchall_2
+    :try_end_3c
+    .catchall {:try_start_3c .. :try_end_3c} :catchall_2
 
-    move-wide/from16 v84, v34
+    move-wide/from16 v54, v34
 
-    move-object/from16 v35, v13
+    move/from16 v34, v13
 
-    move-object/from16 v13, v53
-
-    move-wide/from16 v53, v84
-
-    move/from16 v34, v12
-
-    move/from16 v55, v33
-
-    const/4 v12, 0x0
+    move/from16 v35, v33
 
     const/16 v33, 0x0
 
+    move-object v13, v12
+
+    const/4 v12, 0x0
+
     goto :goto_2b
 
-    .line 224
-    :cond_3d
-    :try_start_39
-    const-string v12, "PINNED_"
+    .line 242
+    :cond_40
+    :try_start_3d
+    const-string v13, "PINNED_"
 
-    invoke-virtual {v5, v12}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+    invoke-virtual {v5, v13}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
-    move-result v12
+    move-result v13
 
-    if-eqz v12, :cond_3f
+    if-eqz v13, :cond_42
 
     const-wide/16 v22, 0x0
 
-    cmp-long v12, v41, v22
+    cmp-long v13, v41, v22
 
-    if-eqz v12, :cond_3e
+    if-eqz v13, :cond_41
 
-    const/4 v12, 0x1
+    const/4 v13, 0x1
 
     goto :goto_28
 
-    :cond_3e
-    const/4 v12, 0x0
+    :cond_41
+    const/4 v13, 0x0
 
     :goto_28
-    move/from16 v55, v33
+    move-object/from16 v53, v12
 
-    move-wide/from16 v53, v34
-
-    const/16 v33, 0x0
-
-    const/16 v35, 0x0
-
-    move/from16 v34, v12
+    move-wide/from16 v54, v34
 
     const/4 v12, 0x1
 
+    move/from16 v34, v13
+
+    move/from16 v35, v33
+
+    const/4 v13, 0x0
+
+    :goto_29
+    const/16 v33, 0x0
+
     goto :goto_2b
 
-    .line 225
-    :cond_3f
-    const-string v12, "CHANNEL_"
+    .line 243
+    :cond_42
+    const-string v13, "CHANNEL_"
 
-    invoke-virtual {v5, v12}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+    invoke-virtual {v5, v13}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
-    move-result v12
+    move-result v13
 
-    if-eqz v12, :cond_40
+    if-eqz v13, :cond_43
 
-    move/from16 v55, v33
+    move-object/from16 v53, v12
 
-    move-wide/from16 v53, v34
+    move-wide/from16 v54, v34
 
     const/4 v12, 0x0
+
+    const/4 v13, 0x0
+
+    const/16 v34, 0x0
+
+    move/from16 v35, v33
 
     const/16 v33, 0x1
 
-    :goto_29
-    const/16 v34, 0x0
-
-    const/16 v35, 0x0
-
     goto :goto_2b
 
-    :cond_40
+    :cond_43
     :goto_2a
-    move/from16 v55, v33
+    move-object/from16 v53, v12
 
-    move-wide/from16 v53, v34
+    move-wide/from16 v54, v34
 
     const/4 v12, 0x0
 
-    const/16 v33, 0x0
+    const/4 v13, 0x0
+
+    const/16 v34, 0x0
+
+    move/from16 v35, v33
 
     goto :goto_29
 
-    .line 226
+    .line 244
     :goto_2b
     invoke-virtual {v5, v7}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
     move-result v56
 
-    if-nez v56, :cond_77
+    if-nez v56, :cond_7a
 
     invoke-virtual {v5, v8}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
     move-result v56
 
-    if-nez v56, :cond_77
+    if-nez v56, :cond_7a
 
-    .line 227
+    .line 245
     invoke-virtual {v5}, Ljava/lang/String;->hashCode()I
 
     move-result v56
-    :try_end_39
-    .catchall {:try_start_39 .. :try_end_39} :catchall_4
+    :try_end_3d
+    .catchall {:try_start_3d .. :try_end_3d} :catchall_4
 
-    const v57, 0x7f0ffbec
+    const v57, 0x7f0ffbcc
 
     move/from16 v58, v12
 
     const-string v12, "Files"
 
-    const v59, 0x7f0ffbe5
+    const v59, 0x7f0ffbc5
 
-    const v60, 0x7f0fe02c
+    const v60, 0x7f0fdfbd
 
-    const v61, 0x7f0fd395
+    const v61, 0x7f0fd301
 
     move-object/from16 v62, v13
 
@@ -6546,43 +6655,43 @@
 
     const-string v8, "NotificationPaidMedia"
 
-    const v64, 0x7f0ffbe8
+    const v64, 0x7f0ffbc8
 
-    const v65, 0x7f0ffbda
+    const v65, 0x7f0ffbba
 
-    const v66, 0x7f0ffbe4
+    const v66, 0x7f0ffbc4
 
     move-object/from16 v67, v7
 
     const-string v7, "Videos"
 
-    const v68, 0x7f0ffbef
+    const v68, 0x7f0ffbcf
 
-    const v69, 0x7f0ffbcd
+    const v69, 0x7f0ffbad
 
-    const v70, 0x7f0ffbc6
+    const v70, 0x7f0ffba6
 
-    const v71, 0x7f0fd60b
+    const v71, 0x7f0fd579
 
-    const v72, 0x7f0ffbbe
+    const v72, 0x7f0ffb9e
 
-    const v73, 0x7f0fe101
+    const v73, 0x7f0fe093
 
     move/from16 v74, v11
 
     const-string v11, "MusicFiles"
 
-    const v75, 0x7f0fe5fb
+    const v75, 0x7f0fe592
 
     move-wide/from16 v76, v9
 
     const-string v9, "Photos"
 
-    const v78, 0x7f0ffbdf
+    const v78, 0x7f0ffbbf
 
     const-string v10, "NotificationPinnedPaidMedia"
 
-    const v79, 0x7f0ffa06
+    const v79, 0x7f0ff9e7
 
     move-object/from16 v80, v4
 
@@ -6596,28 +6705,28 @@
 
     const-string v3, "ChannelMessageFew"
 
-    const v83, 0x7f0ffbc1
+    const v83, 0x7f0ffba1
 
     sparse-switch v56, :sswitch_data_1
 
     goto/16 :goto_47
 
     :sswitch_7
-    :try_start_3a
+    :try_start_3e
     const-string v3, "CHAT_MESSAGE_GEOLIVE"
 
     invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 228
+    .line 246
     const-string v3, "NotificationMessageGroupLiveLocation"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -6627,24 +6736,24 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe354
+    const v4, 0x7f0fe2e6
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 229
-    invoke-static/range {v78 .. v78}, Ls76;->L0(I)Ljava/lang/String;
+    .line 247
+    invoke-static/range {v78 .. v78}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 230
+    .line 248
     :sswitch_8
     const-string v3, "MESSAGE_STARGIFT_PREPAID_UPGRADE"
 
@@ -6652,14 +6761,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const/4 v3, 0x0
+    const/4 v13, 0x0
 
-    .line 231
-    aget-object v35, v15, v3
+    .line 249
+    aget-object v3, v15, v13
 
-    .line 232
+    .line 250
     const-string v4, "NotificationMessageUniqueStarGiftPrepaidUpgrade"
 
     const/4 v14, 0x1
@@ -6670,26 +6779,26 @@
 
     move-result v6
 
-    aget-object v7, v15, v3
+    aget-object v7, v15, v13
 
     new-array v8, v14, [Ljava/lang/Object;
 
-    aput-object v7, v8, v3
+    aput-object v7, v8, v13
 
-    invoke-static {v6, v4, v8}, Ls76;->J(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v6, v4, v8}, Lx96;->J(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    const v3, 0x7f0febca
+    const v4, 0x7f0feb81
 
-    .line 233
-    invoke-static {v3}, Ls76;->L0(I)Ljava/lang/String;
+    .line 251
+    invoke-static {v4}, Lx96;->L0(I)Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v4
 
-    goto/16 :goto_3c
+    goto/16 :goto_39
 
-    .line 234
+    .line 252
     :sswitch_9
     const-string v4, "CHANNEL_MESSAGE_PHOTOS"
 
@@ -6697,18 +6806,18 @@
 
     move-result v4
 
-    if-eqz v4, :cond_71
+    if-eqz v4, :cond_74
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 235
-    aget-object v4, v15, v8
+    .line 253
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
     aget-object v6, v15, v17
 
-    invoke-static {v6}, Lorg/telegram/messenger/Utilities;->z(Ljava/lang/CharSequence;)Ljava/lang/Integer;
+    invoke-static {v6}, Lorg/telegram/messenger/Utilities;->A(Ljava/lang/CharSequence;)Ljava/lang/Integer;
 
     move-result-object v6
 
@@ -6716,9 +6825,9 @@
 
     move-result v6
 
-    new-array v7, v8, [Ljava/lang/Object;
+    new-array v7, v13, [Ljava/lang/Object;
 
-    invoke-static {v6, v9, v7}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v6, v9, v7}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v6
 
@@ -6726,21 +6835,21 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     const/16 v17, 0x1
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0ff590
+    const v4, 0x7f0ff56e
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3f
+    goto/16 :goto_45
 
-    .line 236
+    .line 254
     :sswitch_a
     const-string v3, "CHANNEL_MESSAGE_NOTEXT"
 
@@ -6748,35 +6857,35 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 237
+    .line 255
     const-string v3, "ChannelMessageNoText"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v8
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0ff58b
+    const v4, 0x7f0ff569
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 238
-    invoke-static/range {v75 .. v75}, Ls76;->L0(I)Ljava/lang/String;
+    .line 256
+    invoke-static/range {v75 .. v75}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 239
+    .line 257
     :sswitch_b
     const-string v4, "CHANNEL_MESSAGE_PLAYLIST"
 
@@ -6784,18 +6893,18 @@
 
     move-result v4
 
-    if-eqz v4, :cond_71
+    if-eqz v4, :cond_74
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 240
-    aget-object v4, v15, v8
+    .line 258
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
     aget-object v6, v15, v17
 
-    invoke-static {v6}, Lorg/telegram/messenger/Utilities;->z(Ljava/lang/CharSequence;)Ljava/lang/Integer;
+    invoke-static {v6}, Lorg/telegram/messenger/Utilities;->A(Ljava/lang/CharSequence;)Ljava/lang/Integer;
 
     move-result-object v6
 
@@ -6803,9 +6912,9 @@
 
     move-result v6
 
-    new-array v7, v8, [Ljava/lang/Object;
+    new-array v7, v13, [Ljava/lang/Object;
 
-    invoke-static {v6, v11, v7}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v6, v11, v7}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v6
 
@@ -6813,21 +6922,21 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     const/16 v17, 0x1
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0ff590
+    const v4, 0x7f0ff56e
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3f
+    goto/16 :goto_45
 
-    .line 241
+    .line 259
     :sswitch_c
     const-string v3, "PINNED_CONTACT"
 
@@ -6835,16 +6944,16 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    if-lez v28, :cond_41
+    if-lez v28, :cond_44
 
-    .line 242
+    .line 260
     const-string v3, "NotificationActionPinnedContactUser"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -6854,27 +6963,27 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe3cd
+    const v4, 0x7f0fe35f
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    :cond_41
-    if-eqz v26, :cond_42
+    :cond_44
+    if-eqz v26, :cond_45
 
-    .line 243
+    .line 261
     const-string v3, "NotificationActionPinnedContact2"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v25, 0x2
 
@@ -6884,31 +6993,31 @@
 
     aget-object v7, v15, v17
 
-    const/4 v9, 0x3
+    const/4 v8, 0x3
 
-    new-array v9, v9, [Ljava/lang/Object;
+    new-array v8, v8, [Ljava/lang/Object;
 
-    aput-object v4, v9, v8
+    aput-object v4, v8, v13
 
-    aput-object v6, v9, v17
+    aput-object v6, v8, v17
 
-    aput-object v7, v9, v25
+    aput-object v7, v8, v25
 
-    const v4, 0x7f0fe3cf
+    const v4, 0x7f0fe361
 
-    invoke-static {v4, v3, v9}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v8}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 244
-    :cond_42
+    .line 262
+    :cond_45
     const-string v3, "NotificationActionPinnedContactChannel2"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -6918,19 +7027,19 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe3ce
+    const v4, 0x7f0fe360
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 245
+    .line 263
     :sswitch_d
     const-string v3, "CHAT_PHOTO_EDITED"
 
@@ -6938,14 +7047,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 246
+    .line 264
     const-string v3, "NotificationEditedGroupPhoto"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -6955,36 +7064,36 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe386
+    const v4, 0x7f0fe318
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 247
+    .line 265
     :sswitch_e
     invoke-virtual {v5, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const v3, 0x7f0fd597
+    const v3, 0x7f0fd505
 
-    .line 248
-    invoke-static {v3}, Ls76;->L0(I)Ljava/lang/String;
+    .line 266
+    invoke-static {v3}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3a
+    goto/16 :goto_3b
 
-    .line 249
+    .line 267
     :sswitch_f
     const-string v3, "LOCKED_MESSAGE"
 
@@ -6992,9 +7101,9 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    goto/16 :goto_39
+    goto/16 :goto_3a
 
     :sswitch_10
     const-string v3, "CHAT_MESSAGE_PLAYLIST"
@@ -7003,12 +7112,12 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 250
-    aget-object v3, v15, v8
+    .line 268
+    aget-object v3, v15, v13
 
     const/16 v17, 0x1
 
@@ -7018,7 +7127,7 @@
 
     aget-object v7, v15, v25
 
-    invoke-static {v7}, Lorg/telegram/messenger/Utilities;->z(Ljava/lang/CharSequence;)Ljava/lang/Integer;
+    invoke-static {v7}, Lorg/telegram/messenger/Utilities;->A(Ljava/lang/CharSequence;)Ljava/lang/Integer;
 
     move-result-object v7
 
@@ -7026,35 +7135,35 @@
 
     move-result v7
 
-    new-array v9, v8, [Ljava/lang/Object;
+    new-array v8, v13, [Ljava/lang/Object;
 
-    invoke-static {v7, v11, v9}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v7, v11, v8}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v7
 
-    const/4 v9, 0x3
+    const/4 v8, 0x3
 
-    new-array v9, v9, [Ljava/lang/Object;
+    new-array v8, v8, [Ljava/lang/Object;
 
-    aput-object v3, v9, v8
+    aput-object v3, v8, v13
 
     const/16 v17, 0x1
 
-    aput-object v4, v9, v17
+    aput-object v4, v8, v17
 
     const/16 v25, 0x2
 
-    aput-object v7, v9, v25
+    aput-object v7, v8, v25
 
-    const v3, 0x7f0fe377
+    const v3, 0x7f0fe309
 
-    invoke-static {v3, v6, v9}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v6, v8}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3f
+    goto/16 :goto_45
 
-    .line 251
+    .line 269
     :sswitch_11
     const-string v3, "CHAT_REACT_PAID_MEDIA"
 
@@ -7062,38 +7171,38 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const/4 v14, 0x1
+    const/4 v13, 0x1
 
-    .line 252
-    aget-object v3, v15, v14
+    .line 270
+    aget-object v3, v15, v13
 
     invoke-static {v3}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v3
 
-    const/4 v8, 0x0
+    const/4 v9, 0x0
 
-    .line 253
-    aget-object v4, v15, v8
+    .line 271
+    aget-object v4, v15, v9
 
-    new-array v6, v14, [Ljava/lang/Object;
+    new-array v6, v13, [Ljava/lang/Object;
 
-    aput-object v4, v6, v8
+    aput-object v4, v6, v9
 
-    invoke-static {v3, v10, v6}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v10, v6}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v4
 
-    .line 254
-    aget-object v6, v15, v8
+    .line 272
+    aget-object v6, v15, v9
 
-    new-array v7, v14, [Ljava/lang/Object;
+    new-array v7, v13, [Ljava/lang/Object;
 
-    aput-object v6, v7, v8
+    aput-object v6, v7, v9
 
-    invoke-static {v3, v10, v7}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v10, v7}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
@@ -7102,7 +7211,9 @@
     :goto_2c
     move/from16 v15, v29
 
-    move-object/from16 v30, v62
+    move-object/from16 v30, v53
+
+    move-object/from16 v13, v62
 
     move-object/from16 v3, v81
 
@@ -7115,7 +7226,7 @@
 
     goto/16 :goto_50
 
-    .line 255
+    .line 273
     :sswitch_12
     const-string v3, "CHANNEL_MESSAGES"
 
@@ -7123,30 +7234,30 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 256
+    .line 274
     const-string v3, "ChannelMessageAlbum"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v8
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0ff594
+    const v4, 0x7f0ff572
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3f
+    goto/16 :goto_45
 
-    .line 257
+    .line 275
     :sswitch_13
     const-string v3, "MESSAGE_INVOICE"
 
@@ -7154,14 +7265,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 258
+    .line 276
     const-string v3, "NotificationMessageInvoice"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -7171,24 +7282,24 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe345
+    const v4, 0x7f0fe2d7
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 259
-    invoke-static/range {v73 .. v73}, Ls76;->L0(I)Ljava/lang/String;
+    .line 277
+    invoke-static/range {v73 .. v73}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 260
+    .line 278
     :sswitch_14
     const-string v3, "CHAT_MESSAGE_VIDEO"
 
@@ -7196,14 +7307,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 261
+    .line 279
     const-string v3, "NotificationMessageGroupVideo"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -7213,24 +7324,24 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe346
+    const v4, 0x7f0fe2d8
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 262
-    invoke-static/range {v72 .. v72}, Ls76;->L0(I)Ljava/lang/String;
+    .line 280
+    invoke-static/range {v72 .. v72}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 263
+    .line 281
     :sswitch_15
     const-string v3, "CHAT_MESSAGE_STORY"
 
@@ -7238,35 +7349,35 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 264
+    .line 282
     const-string v3, "NotificationChatStory"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v8
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0fe38b
+    const v4, 0x7f0fe31d
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 265
-    invoke-static/range {v71 .. v71}, Ls76;->L0(I)Ljava/lang/String;
+    .line 283
+    invoke-static/range {v71 .. v71}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 266
+    .line 284
     :sswitch_16
     const-string v3, "CHAT_MESSAGE_ROUND"
 
@@ -7274,14 +7385,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 267
+    .line 285
     const-string v3, "NotificationMessageGroupRound"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -7291,24 +7402,24 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe34d
+    const v4, 0x7f0fe2df
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 268
-    invoke-static/range {v70 .. v70}, Ls76;->L0(I)Ljava/lang/String;
+    .line 286
+    invoke-static/range {v70 .. v70}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 269
+    .line 287
     :sswitch_17
     const-string v3, "CHAT_MESSAGE_PHOTO"
 
@@ -7316,14 +7427,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 270
+    .line 288
     const-string v3, "NotificationMessageGroupPhoto"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -7333,24 +7444,24 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe350
+    const v4, 0x7f0fe2e2
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 271
-    invoke-static/range {v69 .. v69}, Ls76;->L0(I)Ljava/lang/String;
+    .line 289
+    invoke-static/range {v69 .. v69}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 272
+    .line 290
     :sswitch_18
     const-string v3, "CHAT_MESSAGE_AUDIO"
 
@@ -7358,14 +7469,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 273
+    .line 291
     const-string v3, "NotificationMessageGroupAudio"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -7375,24 +7486,24 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe35b
+    const v4, 0x7f0fe2ed
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 274
-    invoke-static/range {v68 .. v68}, Ls76;->L0(I)Ljava/lang/String;
+    .line 292
+    invoke-static/range {v68 .. v68}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 275
+    .line 293
     :sswitch_19
     const-string v3, "MESSAGE_PLAYLIST"
 
@@ -7400,18 +7511,18 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 276
-    aget-object v3, v15, v8
+    .line 294
+    aget-object v3, v15, v13
 
     const/16 v17, 0x1
 
     aget-object v6, v15, v17
 
-    invoke-static {v6}, Lorg/telegram/messenger/Utilities;->z(Ljava/lang/CharSequence;)Ljava/lang/Integer;
+    invoke-static {v6}, Lorg/telegram/messenger/Utilities;->A(Ljava/lang/CharSequence;)Ljava/lang/Integer;
 
     move-result-object v6
 
@@ -7419,9 +7530,9 @@
 
     move-result v6
 
-    new-array v7, v8, [Ljava/lang/Object;
+    new-array v7, v13, [Ljava/lang/Object;
 
-    invoke-static {v6, v11, v7}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v6, v11, v7}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v6
 
@@ -7429,21 +7540,21 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v3, v7, v8
+    aput-object v3, v7, v13
 
     const/16 v17, 0x1
 
     aput-object v6, v7, v17
 
-    const v3, 0x7f0fe362
+    const v3, 0x7f0fe2f4
 
-    invoke-static {v3, v4, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v4, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3f
+    goto/16 :goto_45
 
-    .line 277
+    .line 295
     :sswitch_1a
     const-string v3, "MESSAGE_VIDEOS"
 
@@ -7451,18 +7562,18 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 278
-    aget-object v3, v15, v8
+    .line 296
+    aget-object v3, v15, v13
 
     const/16 v17, 0x1
 
     aget-object v6, v15, v17
 
-    invoke-static {v6}, Lorg/telegram/messenger/Utilities;->z(Ljava/lang/CharSequence;)Ljava/lang/Integer;
+    invoke-static {v6}, Lorg/telegram/messenger/Utilities;->A(Ljava/lang/CharSequence;)Ljava/lang/Integer;
 
     move-result-object v6
 
@@ -7470,9 +7581,9 @@
 
     move-result v6
 
-    new-array v9, v8, [Ljava/lang/Object;
+    new-array v8, v13, [Ljava/lang/Object;
 
-    invoke-static {v6, v7, v9}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v6, v7, v8}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v6
 
@@ -7480,21 +7591,21 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v3, v7, v8
+    aput-object v3, v7, v13
 
     const/16 v17, 0x1
 
     aput-object v6, v7, v17
 
-    const v3, 0x7f0fe362
+    const v3, 0x7f0fe2f4
 
-    invoke-static {v3, v4, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v4, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3f
+    goto/16 :goto_45
 
-    .line 279
+    .line 297
     :sswitch_1b
     const-string v3, "PHONE_CALL_MISSED"
 
@@ -7502,9 +7613,9 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    goto/16 :goto_39
+    goto/16 :goto_3a
 
     :sswitch_1c
     const-string v3, "CHANNEL_MESSAGE_GIVEAWAY"
@@ -7513,14 +7624,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 280
+    .line 298
     const-string v3, "NotificationMessageChannelGiveaway"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -7530,30 +7641,30 @@
 
     aget-object v7, v15, v25
 
-    const/4 v9, 0x3
+    const/4 v8, 0x3
 
-    new-array v9, v9, [Ljava/lang/Object;
+    new-array v8, v8, [Ljava/lang/Object;
 
-    aput-object v4, v9, v8
+    aput-object v4, v8, v13
 
-    aput-object v6, v9, v17
+    aput-object v6, v8, v17
 
-    aput-object v7, v9, v25
+    aput-object v7, v8, v25
 
-    const v4, 0x7f0fe368
+    const v4, 0x7f0fe2fa
 
-    invoke-static {v4, v3, v9}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v8}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 281
-    invoke-static/range {v79 .. v79}, Ls76;->L0(I)Ljava/lang/String;
+    .line 299
+    invoke-static/range {v79 .. v79}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 282
+    .line 300
     :sswitch_1d
     const-string v3, "MESSAGE_STARGIFT_UPGRADE"
 
@@ -7561,36 +7672,36 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 283
-    aget-object v35, v15, v8
+    .line 301
+    aget-object v3, v15, v13
 
     const/4 v14, 0x1
 
-    .line 284
-    new-array v3, v14, [Ljava/lang/Object;
+    .line 302
+    new-array v4, v14, [Ljava/lang/Object;
 
-    aput-object v35, v3, v8
+    aput-object v3, v4, v13
 
-    const v4, 0x7f0fe326
+    const v6, 0x7f0fe2b8
 
-    invoke-static {v4, v3}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v6, v4}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    const v3, 0x7f0febc4
+    const v4, 0x7f0feb7b
 
-    .line 285
-    invoke-static {v3}, Ls76;->L0(I)Ljava/lang/String;
+    .line 303
+    invoke-static {v4}, Lx96;->L0(I)Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v4
 
-    goto/16 :goto_3c
+    goto/16 :goto_39
 
-    .line 286
+    .line 304
     :sswitch_1e
     const-string v3, "CHAT_MESSAGE_GIVEAWAY"
 
@@ -7598,14 +7709,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 287
+    .line 305
     const-string v3, "NotificationMessageChatGiveaway"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -7617,34 +7728,34 @@
 
     const/16 v24, 0x3
 
-    aget-object v9, v15, v24
+    aget-object v8, v15, v24
 
-    const/4 v10, 0x4
+    const/4 v9, 0x4
 
-    new-array v10, v10, [Ljava/lang/Object;
+    new-array v9, v9, [Ljava/lang/Object;
 
-    aput-object v4, v10, v8
+    aput-object v4, v9, v13
 
-    aput-object v6, v10, v17
+    aput-object v6, v9, v17
 
-    aput-object v7, v10, v25
+    aput-object v7, v9, v25
 
-    aput-object v9, v10, v24
+    aput-object v8, v9, v24
 
-    const v4, 0x7f0fe366
+    const v4, 0x7f0fe2f8
 
-    invoke-static {v4, v3, v10}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v9}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 288
-    invoke-static/range {v79 .. v79}, Ls76;->L0(I)Ljava/lang/String;
+    .line 306
+    invoke-static/range {v79 .. v79}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 289
+    .line 307
     :sswitch_1f
     const-string v3, "MESSAGE_PHOTOS"
 
@@ -7652,18 +7763,18 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 290
-    aget-object v3, v15, v8
+    .line 308
+    aget-object v3, v15, v13
 
     const/16 v17, 0x1
 
     aget-object v6, v15, v17
 
-    invoke-static {v6}, Lorg/telegram/messenger/Utilities;->z(Ljava/lang/CharSequence;)Ljava/lang/Integer;
+    invoke-static {v6}, Lorg/telegram/messenger/Utilities;->A(Ljava/lang/CharSequence;)Ljava/lang/Integer;
 
     move-result-object v6
 
@@ -7671,9 +7782,9 @@
 
     move-result v6
 
-    new-array v7, v8, [Ljava/lang/Object;
+    new-array v7, v13, [Ljava/lang/Object;
 
-    invoke-static {v6, v9, v7}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v6, v9, v7}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v6
 
@@ -7681,21 +7792,21 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v3, v7, v8
+    aput-object v3, v7, v13
 
     const/16 v17, 0x1
 
     aput-object v6, v7, v17
 
-    const v3, 0x7f0fe362
+    const v3, 0x7f0fe2f4
 
-    invoke-static {v3, v4, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v4, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3f
+    goto/16 :goto_45
 
-    .line 291
+    .line 309
     :sswitch_20
     const-string v3, "CHAT_MESSAGE_VIDEOS"
 
@@ -7703,12 +7814,12 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 292
-    aget-object v3, v15, v8
+    .line 310
+    aget-object v3, v15, v13
 
     const/16 v17, 0x1
 
@@ -7716,45 +7827,45 @@
 
     const/16 v25, 0x2
 
-    aget-object v9, v15, v25
+    aget-object v8, v15, v25
 
-    invoke-static {v9}, Lorg/telegram/messenger/Utilities;->z(Ljava/lang/CharSequence;)Ljava/lang/Integer;
+    invoke-static {v8}, Lorg/telegram/messenger/Utilities;->A(Ljava/lang/CharSequence;)Ljava/lang/Integer;
 
-    move-result-object v9
+    move-result-object v8
 
-    invoke-virtual {v9}, Ljava/lang/Integer;->intValue()I
+    invoke-virtual {v8}, Ljava/lang/Integer;->intValue()I
 
-    move-result v9
+    move-result v8
 
-    new-array v10, v8, [Ljava/lang/Object;
+    new-array v9, v13, [Ljava/lang/Object;
 
-    invoke-static {v9, v7, v10}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v8, v7, v9}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v7
 
-    const/4 v9, 0x3
+    const/4 v8, 0x3
 
-    new-array v9, v9, [Ljava/lang/Object;
+    new-array v8, v8, [Ljava/lang/Object;
 
-    aput-object v3, v9, v8
+    aput-object v3, v8, v13
 
     const/16 v17, 0x1
 
-    aput-object v4, v9, v17
+    aput-object v4, v8, v17
 
     const/16 v25, 0x2
 
-    aput-object v7, v9, v25
+    aput-object v7, v8, v25
 
-    const v3, 0x7f0fe377
+    const v3, 0x7f0fe309
 
-    invoke-static {v3, v6, v9}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v6, v8}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3f
+    goto/16 :goto_45
 
-    .line 293
+    .line 311
     :sswitch_21
     const-string v3, "MESSAGE_NOTEXT"
 
@@ -7762,35 +7873,35 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 294
+    .line 312
     const-string v3, "NotificationMessageNoText"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v8
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0fe341
+    const v4, 0x7f0fe2d3
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 295
-    invoke-static/range {v75 .. v75}, Ls76;->L0(I)Ljava/lang/String;
+    .line 313
+    invoke-static/range {v75 .. v75}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 296
+    .line 314
     :sswitch_22
     const-string v3, "MESSAGE_GIF"
 
@@ -7798,35 +7909,35 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 297
+    .line 315
     const-string v3, "NotificationMessageGif"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v8
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0fe35e
+    const v4, 0x7f0fe2f0
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 298
-    invoke-static/range {v66 .. v66}, Ls76;->L0(I)Ljava/lang/String;
+    .line 316
+    invoke-static/range {v66 .. v66}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 299
+    .line 317
     :sswitch_23
     const-string v3, "MESSAGE_GEO"
 
@@ -7834,35 +7945,35 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 300
+    .line 318
     const-string v3, "NotificationMessageMap"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v8
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0fe343
+    const v4, 0x7f0fe2d5
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 301
-    invoke-static/range {v65 .. v65}, Ls76;->L0(I)Ljava/lang/String;
+    .line 319
+    invoke-static/range {v65 .. v65}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 302
+    .line 320
     :sswitch_24
     const-string v3, "MESSAGE_DOC"
 
@@ -7870,35 +7981,35 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 303
+    .line 321
     const-string v3, "NotificationMessageDocument"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v8
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0fe363
+    const v4, 0x7f0fe2f5
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 304
-    invoke-static/range {v64 .. v64}, Ls76;->L0(I)Ljava/lang/String;
+    .line 322
+    invoke-static/range {v64 .. v64}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 305
+    .line 323
     :sswitch_25
     const-string v3, "CHAT_MESSAGE_GAME_SCORE"
 
@@ -7906,14 +8017,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 306
+    .line 324
     const-string v3, "NotificationMessageGroupGameScored"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -7925,29 +8036,29 @@
 
     const/16 v24, 0x3
 
-    aget-object v9, v15, v24
+    aget-object v8, v15, v24
 
-    const/4 v10, 0x4
+    const/4 v9, 0x4
 
-    new-array v10, v10, [Ljava/lang/Object;
+    new-array v9, v9, [Ljava/lang/Object;
 
-    aput-object v4, v10, v8
+    aput-object v4, v9, v13
 
-    aput-object v6, v10, v17
+    aput-object v6, v9, v17
 
-    aput-object v7, v10, v25
+    aput-object v7, v9, v25
 
-    aput-object v9, v10, v24
+    aput-object v8, v9, v24
 
-    const v4, 0x7f0fe357
+    const v4, 0x7f0fe2e9
 
-    invoke-static {v4, v3, v10}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v9}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 307
+    .line 325
     :sswitch_26
     const-string v3, "CHANNEL_MESSAGE_GEOLIVE"
 
@@ -7955,35 +8066,35 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 308
+    .line 326
     const-string v3, "ChannelMessageLiveLocation"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v8
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0ff58e
+    const v4, 0x7f0ff56c
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 309
-    invoke-static/range {v78 .. v78}, Ls76;->L0(I)Ljava/lang/String;
+    .line 327
+    invoke-static/range {v78 .. v78}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 310
+    .line 328
     :sswitch_27
     const-string v3, "CHAT_MESSAGE_PHOTOS"
 
@@ -7991,12 +8102,12 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 311
-    aget-object v3, v15, v8
+    .line 329
+    aget-object v3, v15, v13
 
     const/16 v17, 0x1
 
@@ -8006,7 +8117,7 @@
 
     aget-object v7, v15, v25
 
-    invoke-static {v7}, Lorg/telegram/messenger/Utilities;->z(Ljava/lang/CharSequence;)Ljava/lang/Integer;
+    invoke-static {v7}, Lorg/telegram/messenger/Utilities;->A(Ljava/lang/CharSequence;)Ljava/lang/Integer;
 
     move-result-object v7
 
@@ -8014,35 +8125,35 @@
 
     move-result v7
 
-    new-array v10, v8, [Ljava/lang/Object;
+    new-array v8, v13, [Ljava/lang/Object;
 
-    invoke-static {v7, v9, v10}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v7, v9, v8}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v7
 
-    const/4 v9, 0x3
+    const/4 v8, 0x3
 
-    new-array v9, v9, [Ljava/lang/Object;
+    new-array v8, v8, [Ljava/lang/Object;
 
-    aput-object v3, v9, v8
+    aput-object v3, v8, v13
 
     const/16 v17, 0x1
 
-    aput-object v4, v9, v17
+    aput-object v4, v8, v17
 
     const/16 v25, 0x2
 
-    aput-object v7, v9, v25
+    aput-object v7, v8, v25
 
-    const v3, 0x7f0fe377
+    const v3, 0x7f0fe309
 
-    invoke-static {v3, v6, v9}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v6, v8}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3f
+    goto/16 :goto_45
 
-    .line 312
+    .line 330
     :sswitch_28
     const-string v3, "MESSAGE_PAID_MEDIA"
 
@@ -8050,68 +8161,68 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
     const/4 v14, 0x1
 
-    .line 313
+    .line 331
     aget-object v3, v15, v14
 
     invoke-static {v3}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v3
 
-    .line 314
+    .line 332
     const-string v4, "NotificationMessagePaidMedia"
 
-    const/4 v12, 0x0
+    const/4 v13, 0x0
 
-    aget-object v6, v15, v12
+    aget-object v6, v15, v13
 
     new-array v7, v14, [Ljava/lang/Object;
 
-    aput-object v6, v7, v12
+    aput-object v6, v7, v13
 
-    invoke-static {v3, v4, v7}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v4, v7}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 315
-    new-array v4, v12, [Ljava/lang/Object;
+    .line 333
+    new-array v4, v13, [Ljava/lang/Object;
 
-    invoke-static {v3, v8, v4}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v8, v4}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 316
+    .line 334
     :sswitch_29
     const-string v3, "MESSAGE_GIVEAWAY_STARS"
 
     invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
-    :try_end_3a
-    .catchall {:try_start_3a .. :try_end_3a} :catchall_2
+    :try_end_3e
+    .catchall {:try_start_3e .. :try_end_3e} :catchall_2
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
     const/16 v17, 0x1
 
-    .line 317
-    :try_start_3b
+    .line 335
+    :try_start_3f
     aget-object v3, v15, v17
 
     invoke-static {v3}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v3
-    :try_end_3b
-    .catch Ljava/lang/Exception; {:try_start_3b .. :try_end_3b} :catch_0
-    .catchall {:try_start_3b .. :try_end_3b} :catchall_2
+    :try_end_3f
+    .catch Ljava/lang/Exception; {:try_start_3f .. :try_end_3f} :catch_0
+    .catchall {:try_start_3f .. :try_end_3f} :catchall_2
 
     :goto_2e
-    const/4 v8, 0x0
+    const/4 v9, 0x0
 
     goto :goto_2f
 
@@ -8120,14 +8231,14 @@
 
     goto :goto_2e
 
-    .line 318
+    .line 336
     :goto_2f
-    :try_start_3c
-    aget-object v4, v15, v8
+    :try_start_40
+    aget-object v4, v15, v9
 
-    new-array v6, v8, [Ljava/lang/Object;
+    new-array v6, v9, [Ljava/lang/Object;
 
-    invoke-static {v3, v13, v6}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v13, v6}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -8135,11 +8246,11 @@
 
     aget-object v6, v15, v25
 
-    const/4 v9, 0x3
+    const/4 v8, 0x3
 
-    new-array v7, v9, [Ljava/lang/Object;
+    new-array v7, v8, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v9
 
     const/16 v17, 0x1
 
@@ -8147,15 +8258,15 @@
 
     aput-object v6, v7, v25
 
-    const v3, 0x7f0fe331
+    const v3, 0x7f0fe2c3
 
-    invoke-static {v3, v7}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v7}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3f
+    goto/16 :goto_45
 
-    .line 319
+    .line 337
     :sswitch_2a
     const-string v3, "CHAT_MESSAGE_NOTEXT"
 
@@ -8163,14 +8274,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 320
+    .line 338
     const-string v3, "NotificationMessageGroupNoText"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -8180,24 +8291,24 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe351
+    const v4, 0x7f0fe2e3
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 321
-    invoke-static/range {v75 .. v75}, Ls76;->L0(I)Ljava/lang/String;
+    .line 339
+    invoke-static/range {v75 .. v75}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 322
+    .line 340
     :sswitch_2b
     const-string v3, "CHAT_TITLE_EDITED"
 
@@ -8205,14 +8316,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 323
+    .line 341
     const-string v3, "NotificationEditedGroupName"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -8222,19 +8333,19 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe387
+    const v4, 0x7f0fe319
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 324
+    .line 342
     :sswitch_2c
     const-string v3, "PINNED_NOTEXT"
 
@@ -8242,16 +8353,16 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    if-lez v28, :cond_43
+    if-lez v28, :cond_46
 
-    .line 325
+    .line 343
     const-string v3, "NotificationActionPinnedNoTextUser"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -8261,27 +8372,27 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe3b2
+    const v4, 0x7f0fe344
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    :cond_43
-    if-eqz v26, :cond_44
+    :cond_46
+    if-eqz v26, :cond_47
 
-    .line 326
+    .line 344
     const-string v3, "NotificationActionPinnedNoText"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -8291,41 +8402,41 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe3b4
+    const v4, 0x7f0fe346
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 327
-    :cond_44
+    .line 345
+    :cond_47
     const-string v3, "NotificationActionPinnedNoTextChannel"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v8
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0fe3b3
+    const v4, 0x7f0fe345
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 328
+    .line 346
     :sswitch_2d
     const-string v3, "MESSAGE_TODO"
 
@@ -8333,12 +8444,12 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 329
-    aget-object v3, v15, v8
+    .line 347
+    aget-object v3, v15, v13
 
     const/16 v17, 0x1
 
@@ -8348,24 +8459,24 @@
 
     new-array v6, v7, [Ljava/lang/Object;
 
-    aput-object v3, v6, v8
+    aput-object v3, v6, v13
 
     aput-object v4, v6, v17
 
-    const v3, 0x7f0fe32c
+    const v3, 0x7f0fe2be
 
-    invoke-static {v3, v6}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v6}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 330
-    invoke-static/range {v61 .. v61}, Ls76;->L0(I)Ljava/lang/String;
+    .line 348
+    invoke-static/range {v61 .. v61}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 331
+    .line 349
     :sswitch_2e
     const-string v3, "MESSAGE_TEXT"
 
@@ -8373,9 +8484,9 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    goto/16 :goto_3b
+    goto/16 :goto_3c
 
     :sswitch_2f
     const-string v3, "MESSAGE_QUIZ"
@@ -8384,12 +8495,12 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 332
-    aget-object v3, v15, v8
+    .line 350
+    aget-object v3, v15, v13
 
     const/16 v17, 0x1
 
@@ -8399,26 +8510,26 @@
 
     new-array v6, v7, [Ljava/lang/Object;
 
-    aput-object v3, v6, v8
+    aput-object v3, v6, v13
 
     aput-object v4, v6, v17
 
-    const v3, 0x7f0fe33b
+    const v3, 0x7f0fe2cd
 
-    invoke-static {v3, v6}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v6}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    const v3, 0x7f0fdd48
+    const v3, 0x7f0fdcd9
 
-    .line 333
-    invoke-static {v3}, Ls76;->L0(I)Ljava/lang/String;
+    .line 351
+    invoke-static {v3}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 334
+    .line 352
     :sswitch_30
     const-string v3, "MESSAGE_POLL"
 
@@ -8426,12 +8537,12 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 335
-    aget-object v3, v15, v8
+    .line 353
+    aget-object v3, v15, v13
 
     const/16 v17, 0x1
 
@@ -8441,24 +8552,24 @@
 
     new-array v6, v7, [Ljava/lang/Object;
 
-    aput-object v3, v6, v8
+    aput-object v3, v6, v13
 
     aput-object v4, v6, v17
 
-    const v3, 0x7f0fe33c
+    const v3, 0x7f0fe2ce
 
-    invoke-static {v3, v6}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v6}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 336
-    invoke-static/range {v60 .. v60}, Ls76;->L0(I)Ljava/lang/String;
+    .line 354
+    invoke-static/range {v60 .. v60}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 337
+    .line 355
     :sswitch_31
     const-string v3, "MESSAGE_GAME"
 
@@ -8466,14 +8577,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 338
+    .line 356
     const-string v3, "NotificationMessageGame"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -8483,24 +8594,24 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe360
+    const v4, 0x7f0fe2f2
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 339
-    invoke-static/range {v59 .. v59}, Ls76;->L0(I)Ljava/lang/String;
+    .line 357
+    invoke-static/range {v59 .. v59}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 340
+    .line 358
     :sswitch_32
     const-string v3, "MESSAGE_FWDS"
 
@@ -8508,20 +8619,20 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 341
+    .line 359
     const-string v3, "NotificationMessageForwardFew"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
     aget-object v6, v15, v17
 
-    invoke-static {v6}, Lorg/telegram/messenger/Utilities;->z(Ljava/lang/CharSequence;)Ljava/lang/Integer;
+    invoke-static {v6}, Lorg/telegram/messenger/Utilities;->A(Ljava/lang/CharSequence;)Ljava/lang/Integer;
 
     move-result-object v6
 
@@ -8529,9 +8640,9 @@
 
     move-result v6
 
-    new-array v7, v8, [Ljava/lang/Object;
+    new-array v7, v13, [Ljava/lang/Object;
 
-    invoke-static {v6, v14, v7}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v6, v14, v7}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v6
 
@@ -8539,21 +8650,21 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     const/16 v17, 0x1
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe361
+    const v4, 0x7f0fe2f3
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3f
+    goto/16 :goto_45
 
-    .line 342
+    .line 360
     :sswitch_33
     const-string v3, "MESSAGE_DOCS"
 
@@ -8561,18 +8672,18 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 343
-    aget-object v3, v15, v8
+    .line 361
+    aget-object v3, v15, v13
 
     const/16 v17, 0x1
 
     aget-object v6, v15, v17
 
-    invoke-static {v6}, Lorg/telegram/messenger/Utilities;->z(Ljava/lang/CharSequence;)Ljava/lang/Integer;
+    invoke-static {v6}, Lorg/telegram/messenger/Utilities;->A(Ljava/lang/CharSequence;)Ljava/lang/Integer;
 
     move-result-object v6
 
@@ -8580,9 +8691,9 @@
 
     move-result v6
 
-    new-array v7, v8, [Ljava/lang/Object;
+    new-array v7, v13, [Ljava/lang/Object;
 
-    invoke-static {v6, v12, v7}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v6, v12, v7}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v6
 
@@ -8590,21 +8701,21 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v3, v7, v8
+    aput-object v3, v7, v13
 
     const/16 v17, 0x1
 
     aput-object v6, v7, v17
 
-    const v3, 0x7f0fe362
+    const v3, 0x7f0fe2f4
 
-    invoke-static {v3, v4, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v4, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3f
+    goto/16 :goto_45
 
-    .line 344
+    .line 362
     :sswitch_34
     const-string v3, "MESSAGE_STORY_MENTION"
 
@@ -8612,18 +8723,18 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const v3, 0x7f0fd57c
+    const v3, 0x7f0fd4ea
 
-    .line 345
-    invoke-static {v3}, Ls76;->L0(I)Ljava/lang/String;
+    .line 363
+    invoke-static {v3}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 346
+    .line 364
     :sswitch_35
     const-string v3, "CHAT_MESSAGE_TODO"
 
@@ -8631,12 +8742,12 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 347
-    aget-object v3, v15, v8
+    .line 365
+    aget-object v3, v15, v13
 
     const/16 v17, 0x1
 
@@ -8646,30 +8757,30 @@
 
     aget-object v6, v15, v25
 
-    const/4 v9, 0x3
+    const/4 v8, 0x3
 
-    new-array v7, v9, [Ljava/lang/Object;
+    new-array v7, v8, [Ljava/lang/Object;
 
-    aput-object v3, v7, v8
+    aput-object v3, v7, v13
 
     aput-object v4, v7, v17
 
     aput-object v6, v7, v25
 
-    const v3, 0x7f0fe349
+    const v3, 0x7f0fe2db
 
-    invoke-static {v3, v7}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v7}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 348
-    invoke-static/range {v61 .. v61}, Ls76;->L0(I)Ljava/lang/String;
+    .line 366
+    invoke-static/range {v61 .. v61}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 349
+    .line 367
     :sswitch_36
     const-string v3, "CHAT_MESSAGE_TEXT"
 
@@ -8677,14 +8788,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 350
+    .line 368
     const-string v3, "NotificationMessageGroupText"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -8694,28 +8805,28 @@
 
     aget-object v7, v15, v25
 
-    const/4 v9, 0x3
+    const/4 v8, 0x3
 
-    new-array v9, v9, [Ljava/lang/Object;
+    new-array v8, v8, [Ljava/lang/Object;
 
-    aput-object v4, v9, v8
+    aput-object v4, v8, v13
 
-    aput-object v6, v9, v17
+    aput-object v6, v8, v17
 
-    aput-object v7, v9, v25
+    aput-object v7, v8, v25
 
-    const v4, 0x7f0fe34a
+    const v4, 0x7f0fe2dc
 
-    invoke-static {v4, v3, v9}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v8}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 351
+    .line 369
     aget-object v3, v15, v25
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 352
+    .line 370
     :sswitch_37
     const-string v3, "CHAT_MESSAGE_QUIZ"
 
@@ -8723,14 +8834,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 353
+    .line 371
     const-string v3, "NotificationMessageGroupQuiz2"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -8740,32 +8851,32 @@
 
     aget-object v7, v15, v25
 
-    const/4 v9, 0x3
+    const/4 v8, 0x3
 
-    new-array v9, v9, [Ljava/lang/Object;
+    new-array v8, v8, [Ljava/lang/Object;
 
-    aput-object v4, v9, v8
+    aput-object v4, v8, v13
 
-    aput-object v6, v9, v17
+    aput-object v6, v8, v17
 
-    aput-object v7, v9, v25
+    aput-object v7, v8, v25
 
-    const v4, 0x7f0fe34e
+    const v4, 0x7f0fe2e0
 
-    invoke-static {v4, v3, v9}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v8}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    const v3, 0x7f0fe017
+    const v3, 0x7f0fdfa8
 
-    .line 354
-    invoke-static {v3}, Ls76;->L0(I)Ljava/lang/String;
+    .line 372
+    invoke-static {v3}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 355
+    .line 373
     :sswitch_38
     const-string v3, "CHAT_MESSAGE_POLL"
 
@@ -8773,12 +8884,12 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 356
-    aget-object v3, v15, v8
+    .line 374
+    aget-object v3, v15, v13
 
     const/16 v17, 0x1
 
@@ -8788,30 +8899,30 @@
 
     aget-object v6, v15, v25
 
-    const/4 v9, 0x3
+    const/4 v8, 0x3
 
-    new-array v7, v9, [Ljava/lang/Object;
+    new-array v7, v8, [Ljava/lang/Object;
 
-    aput-object v3, v7, v8
+    aput-object v3, v7, v13
 
     aput-object v4, v7, v17
 
     aput-object v6, v7, v25
 
-    const v3, 0x7f0fe34f
+    const v3, 0x7f0fe2e1
 
-    invoke-static {v3, v7}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v7}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 357
-    invoke-static/range {v60 .. v60}, Ls76;->L0(I)Ljava/lang/String;
+    .line 375
+    invoke-static/range {v60 .. v60}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 358
+    .line 376
     :sswitch_39
     const-string v3, "CHAT_MESSAGE_GAME"
 
@@ -8819,14 +8930,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 359
+    .line 377
     const-string v3, "NotificationMessageGroupGame"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -8836,30 +8947,30 @@
 
     aget-object v7, v15, v25
 
-    const/4 v9, 0x3
+    const/4 v8, 0x3
 
-    new-array v9, v9, [Ljava/lang/Object;
+    new-array v8, v8, [Ljava/lang/Object;
 
-    aput-object v4, v9, v8
+    aput-object v4, v8, v13
 
-    aput-object v6, v9, v17
+    aput-object v6, v8, v17
 
-    aput-object v7, v9, v25
+    aput-object v7, v8, v25
 
-    const v4, 0x7f0fe358
+    const v4, 0x7f0fe2ea
 
-    invoke-static {v4, v3, v9}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v8}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 360
-    invoke-static/range {v59 .. v59}, Ls76;->L0(I)Ljava/lang/String;
+    .line 378
+    invoke-static/range {v59 .. v59}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 361
+    .line 379
     :sswitch_3a
     const-string v3, "CHAT_MESSAGE_FWDS"
 
@@ -8867,14 +8978,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 362
+    .line 380
     const-string v3, "NotificationGroupForwardedFew"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -8884,7 +8995,7 @@
 
     aget-object v7, v15, v25
 
-    invoke-static {v7}, Lorg/telegram/messenger/Utilities;->z(Ljava/lang/CharSequence;)Ljava/lang/Integer;
+    invoke-static {v7}, Lorg/telegram/messenger/Utilities;->A(Ljava/lang/CharSequence;)Ljava/lang/Integer;
 
     move-result-object v7
 
@@ -8892,35 +9003,35 @@
 
     move-result v7
 
-    new-array v9, v8, [Ljava/lang/Object;
+    new-array v8, v13, [Ljava/lang/Object;
 
-    invoke-static {v7, v14, v9}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v7, v14, v8}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v7
 
-    const/4 v9, 0x3
+    const/4 v8, 0x3
 
-    new-array v9, v9, [Ljava/lang/Object;
+    new-array v8, v8, [Ljava/lang/Object;
 
-    aput-object v4, v9, v8
+    aput-object v4, v8, v13
 
     const/16 v17, 0x1
 
-    aput-object v6, v9, v17
+    aput-object v6, v8, v17
 
     const/16 v25, 0x2
 
-    aput-object v7, v9, v25
+    aput-object v7, v8, v25
 
-    const v4, 0x7f0fe376
+    const v4, 0x7f0fe308
 
-    invoke-static {v4, v3, v9}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v8}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3f
+    goto/16 :goto_45
 
-    .line 363
+    .line 381
     :sswitch_3b
     const-string v3, "CHAT_MESSAGE_DOCS"
 
@@ -8928,12 +9039,12 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 364
-    aget-object v3, v15, v8
+    .line 382
+    aget-object v3, v15, v13
 
     const/16 v17, 0x1
 
@@ -8943,7 +9054,7 @@
 
     aget-object v7, v15, v25
 
-    invoke-static {v7}, Lorg/telegram/messenger/Utilities;->z(Ljava/lang/CharSequence;)Ljava/lang/Integer;
+    invoke-static {v7}, Lorg/telegram/messenger/Utilities;->A(Ljava/lang/CharSequence;)Ljava/lang/Integer;
 
     move-result-object v7
 
@@ -8951,35 +9062,35 @@
 
     move-result v7
 
-    new-array v9, v8, [Ljava/lang/Object;
+    new-array v8, v13, [Ljava/lang/Object;
 
-    invoke-static {v7, v12, v9}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v7, v12, v8}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v7
 
-    const/4 v9, 0x3
+    const/4 v8, 0x3
 
-    new-array v9, v9, [Ljava/lang/Object;
+    new-array v8, v8, [Ljava/lang/Object;
 
-    aput-object v3, v9, v8
+    aput-object v3, v8, v13
 
     const/16 v17, 0x1
 
-    aput-object v4, v9, v17
+    aput-object v4, v8, v17
 
     const/16 v25, 0x2
 
-    aput-object v7, v9, v25
+    aput-object v7, v8, v25
 
-    const v3, 0x7f0fe377
+    const v3, 0x7f0fe309
 
-    invoke-static {v3, v6, v9}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v6, v8}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3f
+    goto/16 :goto_45
 
-    .line 365
+    .line 383
     :sswitch_3c
     const-string v3, "CHANNEL_MESSAGE_GAME_SCORE"
 
@@ -8987,7 +9098,7 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
     move/from16 v8, v27
 
@@ -9000,42 +9111,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    if-lez v28, :cond_45
+    if-lez v28, :cond_48
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 366
-    aget-object v3, v15, v8
-
-    const/16 v17, 0x1
-
-    aget-object v4, v15, v17
-
-    const/4 v7, 0x2
-
-    new-array v6, v7, [Ljava/lang/Object;
-
-    aput-object v3, v6, v8
-
-    aput-object v4, v6, v17
-
-    const v3, 0x7f0fe3bf
-
-    invoke-static {v3, v6}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v3
-
-    goto/16 :goto_43
-
-    :cond_45
-    const/4 v8, 0x0
-
-    if-eqz v26, :cond_46
-
-    .line 367
-    aget-object v3, v15, v8
+    .line 384
+    aget-object v3, v15, v13
 
     const/16 v17, 0x1
 
@@ -9045,37 +9128,65 @@
 
     new-array v6, v7, [Ljava/lang/Object;
 
-    aput-object v3, v6, v8
+    aput-object v3, v6, v13
 
     aput-object v4, v6, v17
 
-    const v3, 0x7f0fe3c1
+    const v3, 0x7f0fe351
 
-    invoke-static {v3, v6}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v6}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 368
-    :cond_46
-    aget-object v3, v15, v8
+    :cond_48
+    const/4 v13, 0x0
+
+    if-eqz v26, :cond_49
+
+    .line 385
+    aget-object v3, v15, v13
+
+    const/16 v17, 0x1
+
+    aget-object v4, v15, v17
+
+    const/4 v7, 0x2
+
+    new-array v6, v7, [Ljava/lang/Object;
+
+    aput-object v3, v6, v13
+
+    aput-object v4, v6, v17
+
+    const v3, 0x7f0fe353
+
+    invoke-static {v3, v6}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v3
+
+    goto/16 :goto_40
+
+    .line 386
+    :cond_49
+    aget-object v3, v15, v13
 
     const/4 v14, 0x1
 
     new-array v4, v14, [Ljava/lang/Object;
 
-    aput-object v3, v4, v8
+    aput-object v3, v4, v13
 
-    const v3, 0x7f0fe3c0
+    const v3, 0x7f0fe352
 
-    invoke-static {v3, v4}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v4}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 369
+    .line 387
     :sswitch_3e
     const-string v3, "MESSAGE_STARGIFT"
 
@@ -9083,50 +9194,50 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 370
-    aget-object v35, v15, v8
+    .line 388
+    aget-object v3, v15, v13
 
-    .line 371
-    const-string v3, "NotificationMessageStarGift"
+    .line 389
+    const-string v4, "NotificationMessageStarGift"
 
     const/4 v14, 0x1
 
-    aget-object v4, v15, v14
+    aget-object v6, v15, v14
 
-    invoke-static {v4}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+    invoke-static {v6}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
-    move-result v4
+    move-result v6
 
-    aget-object v6, v15, v8
+    aget-object v7, v15, v13
 
-    new-array v7, v14, [Ljava/lang/Object;
+    new-array v8, v14, [Ljava/lang/Object;
 
-    aput-object v6, v7, v8
+    aput-object v7, v8, v13
 
-    invoke-static {v4, v3, v7}, Ls76;->J(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v6, v4, v8}, Lx96;->J(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 372
-    const-string v3, "Gift2Notification"
+    .line 390
+    const-string v4, "Gift2Notification"
 
-    aget-object v4, v15, v14
+    aget-object v6, v15, v14
 
-    invoke-static {v4}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+    invoke-static {v6}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
-    move-result v4
+    move-result v6
 
-    invoke-static {v4, v3}, Ls76;->I(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v6, v4}, Lx96;->I(ILjava/lang/String;)Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v4
 
-    goto/16 :goto_3c
+    goto/16 :goto_39
 
-    .line 373
+    .line 391
     :sswitch_3f
     const-string v3, "MESSAGE_GIVEAWAY"
 
@@ -9134,14 +9245,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 374
+    .line 392
     const-string v3, "NotificationMessageGiveaway"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -9151,51 +9262,51 @@
 
     aget-object v7, v15, v25
 
-    const/4 v9, 0x3
+    const/4 v8, 0x3
 
-    new-array v9, v9, [Ljava/lang/Object;
+    new-array v8, v8, [Ljava/lang/Object;
 
-    aput-object v4, v9, v8
+    aput-object v4, v8, v13
 
-    aput-object v6, v9, v17
+    aput-object v6, v8, v17
 
-    aput-object v7, v9, v25
+    aput-object v7, v8, v25
 
-    const v4, 0x7f0fe35c
+    const v4, 0x7f0fe2ee
 
-    invoke-static {v4, v3, v9}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v8}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3f
+    goto/16 :goto_45
 
-    .line 375
+    .line 393
     :sswitch_40
     const-string v3, "CHANNEL_MESSAGE_GIVEAWAY_STARS"
 
     invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
-    :try_end_3c
-    .catchall {:try_start_3c .. :try_end_3c} :catchall_2
+    :try_end_40
+    .catchall {:try_start_40 .. :try_end_40} :catchall_2
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
     const/16 v17, 0x1
 
-    .line 376
-    :try_start_3d
+    .line 394
+    :try_start_41
     aget-object v3, v15, v17
 
     invoke-static {v3}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v3
-    :try_end_3d
-    .catch Ljava/lang/Exception; {:try_start_3d .. :try_end_3d} :catch_1
-    .catchall {:try_start_3d .. :try_end_3d} :catchall_2
+    :try_end_41
+    .catch Ljava/lang/Exception; {:try_start_41 .. :try_end_41} :catch_1
+    .catchall {:try_start_41 .. :try_end_41} :catchall_2
 
     :goto_30
-    const/4 v8, 0x0
+    const/4 v9, 0x0
 
     goto :goto_31
 
@@ -9204,14 +9315,14 @@
 
     goto :goto_30
 
-    .line 377
+    .line 395
     :goto_31
-    :try_start_3e
-    aget-object v4, v15, v8
+    :try_start_42
+    aget-object v4, v15, v9
 
-    new-array v6, v8, [Ljava/lang/Object;
+    new-array v6, v9, [Ljava/lang/Object;
 
-    invoke-static {v3, v13, v6}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v13, v6}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -9219,11 +9330,11 @@
 
     aget-object v6, v15, v25
 
-    const/4 v9, 0x3
+    const/4 v8, 0x3
 
-    new-array v7, v9, [Ljava/lang/Object;
+    new-array v7, v8, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v9
 
     const/16 v17, 0x1
 
@@ -9231,20 +9342,20 @@
 
     aput-object v6, v7, v25
 
-    const v3, 0x7f0fe367
+    const v3, 0x7f0fe2f9
 
-    invoke-static {v3, v7}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v7}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 378
-    invoke-static/range {v79 .. v79}, Ls76;->L0(I)Ljava/lang/String;
+    .line 396
+    invoke-static/range {v79 .. v79}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 379
+    .line 397
     :sswitch_41
     const-string v3, "CHAT_MESSAGE_TODO_DONE"
 
@@ -9252,12 +9363,12 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 380
-    aget-object v3, v15, v8
+    .line 398
+    aget-object v3, v15, v13
 
     const/16 v17, 0x1
 
@@ -9267,25 +9378,25 @@
 
     aget-object v6, v15, v25
 
-    const/4 v9, 0x3
+    const/4 v8, 0x3
 
-    new-array v7, v9, [Ljava/lang/Object;
+    new-array v7, v8, [Ljava/lang/Object;
 
-    aput-object v3, v7, v8
+    aput-object v3, v7, v13
 
     aput-object v4, v7, v17
 
     aput-object v6, v7, v25
 
-    const v3, 0x7f0fe347
+    const v3, 0x7f0fe2d9
 
-    invoke-static {v3, v7}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v7}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 381
+    .line 399
     :sswitch_42
     const-string v3, "MESSAGE_CONTACT"
 
@@ -9293,12 +9404,12 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 382
-    aget-object v3, v15, v8
+    .line 400
+    aget-object v3, v15, v13
 
     const/16 v17, 0x1
 
@@ -9308,24 +9419,24 @@
 
     new-array v6, v7, [Ljava/lang/Object;
 
-    aput-object v3, v6, v8
+    aput-object v3, v6, v13
 
     aput-object v4, v6, v17
 
-    const v3, 0x7f0fe364
+    const v3, 0x7f0fe2f6
 
-    invoke-static {v3, v6}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v6}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 383
-    invoke-static/range {v57 .. v57}, Ls76;->L0(I)Ljava/lang/String;
+    .line 401
+    invoke-static/range {v57 .. v57}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 384
+    .line 402
     :sswitch_43
     const-string v3, "PINNED_VIDEO"
 
@@ -9333,16 +9444,16 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    if-lez v28, :cond_47
+    if-lez v28, :cond_4a
 
-    .line 385
+    .line 403
     const-string v3, "NotificationActionPinnedVideoUser"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -9352,27 +9463,27 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe397
+    const v4, 0x7f0fe329
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    :cond_47
-    if-eqz v26, :cond_48
+    :cond_4a
+    if-eqz v26, :cond_4b
 
-    .line 386
+    .line 404
     const-string v3, "NotificationActionPinnedVideo"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -9382,41 +9493,41 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe399
+    const v4, 0x7f0fe32b
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 387
-    :cond_48
+    .line 405
+    :cond_4b
     const-string v3, "NotificationActionPinnedVideoChannel"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v8
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0fe398
+    const v4, 0x7f0fe32a
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 388
+    .line 406
     :sswitch_44
     const-string v3, "PINNED_ROUND"
 
@@ -9424,16 +9535,16 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    if-lez v28, :cond_49
+    if-lez v28, :cond_4c
 
-    .line 389
+    .line 407
     const-string v3, "NotificationActionPinnedRoundUser"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -9443,27 +9554,27 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe3a6
+    const v4, 0x7f0fe338
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    :cond_49
-    if-eqz v26, :cond_4a
+    :cond_4c
+    if-eqz v26, :cond_4d
 
-    .line 390
+    .line 408
     const-string v3, "NotificationActionPinnedRound"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -9473,41 +9584,41 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe3a8
+    const v4, 0x7f0fe33a
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 391
-    :cond_4a
+    .line 409
+    :cond_4d
     const-string v3, "NotificationActionPinnedRoundChannel"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v8
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0fe3a7
+    const v4, 0x7f0fe339
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 392
+    .line 410
     :sswitch_45
     const-string v3, "PINNED_PHOTO"
 
@@ -9515,16 +9626,16 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    if-lez v28, :cond_4b
+    if-lez v28, :cond_4e
 
-    .line 393
+    .line 411
     const-string v3, "NotificationActionPinnedPhotoUser"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -9534,27 +9645,27 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe3af
+    const v4, 0x7f0fe341
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    :cond_4b
-    if-eqz v26, :cond_4c
+    :cond_4e
+    if-eqz v26, :cond_4f
 
-    .line 394
+    .line 412
     const-string v3, "NotificationActionPinnedPhoto"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -9564,41 +9675,41 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe3b1
+    const v4, 0x7f0fe343
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 395
-    :cond_4c
+    .line 413
+    :cond_4f
     const-string v3, "NotificationActionPinnedPhotoChannel"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v8
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0fe3b0
+    const v4, 0x7f0fe342
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 396
+    .line 414
     :sswitch_46
     const-string v3, "PINNED_AUDIO"
 
@@ -9606,16 +9717,16 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    if-lez v28, :cond_4d
+    if-lez v28, :cond_50
 
-    .line 397
+    .line 415
     const-string v3, "NotificationActionPinnedVoiceUser"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -9625,27 +9736,27 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe394
+    const v4, 0x7f0fe326
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    :cond_4d
-    if-eqz v26, :cond_4e
+    :cond_50
+    if-eqz v26, :cond_51
 
-    .line 398
+    .line 416
     const-string v3, "NotificationActionPinnedVoice"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -9655,41 +9766,41 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe396
+    const v4, 0x7f0fe328
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 399
-    :cond_4e
+    .line 417
+    :cond_51
     const-string v3, "NotificationActionPinnedVoiceChannel"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v8
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0fe395
+    const v4, 0x7f0fe327
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 400
+    .line 418
     :sswitch_47
     const-string v3, "MESSAGE_STARGIFT_UNPACK_UPGRADE"
 
@@ -9697,36 +9808,36 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 401
-    aget-object v35, v15, v8
+    .line 419
+    aget-object v3, v15, v13
 
     const/4 v14, 0x1
 
-    .line 402
-    new-array v3, v14, [Ljava/lang/Object;
+    .line 420
+    new-array v4, v14, [Ljava/lang/Object;
 
-    aput-object v35, v3, v8
+    aput-object v3, v4, v13
 
-    const v4, 0x7f0fe327
+    const v6, 0x7f0fe2b9
 
-    invoke-static {v4, v3}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v6, v4}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    const v3, 0x7f0febc5
+    const v4, 0x7f0feb7c
 
-    .line 403
-    invoke-static {v3}, Ls76;->L0(I)Ljava/lang/String;
+    .line 421
+    invoke-static {v4}, Lx96;->L0(I)Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v4
 
-    goto/16 :goto_3c
+    goto/16 :goto_39
 
-    .line 404
+    .line 422
     :sswitch_48
     const-string v3, "MESSAGE_GRAM_TRANSFER_COMMENT"
 
@@ -9734,7 +9845,7 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
     goto/16 :goto_34
 
@@ -9745,37 +9856,37 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 405
+    .line 423
     const-string v3, "NotificationMessageSDPhoto"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v8
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0fe338
+    const v4, 0x7f0fe2ca
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    const v3, 0x7f0ffbea
+    const v3, 0x7f0ffbca
 
-    .line 406
-    invoke-static {v3}, Ls76;->L0(I)Ljava/lang/String;
+    .line 424
+    invoke-static {v3}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 407
+    .line 425
     :sswitch_4a
     const-string v3, "CHAT_VOICECHAT_INVITE_YOU"
 
@@ -9783,14 +9894,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 408
+    .line 426
     const-string v3, "NotificationGroupInvitedYouToCall"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -9800,19 +9911,19 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe374
+    const v4, 0x7f0fe306
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 409
+    .line 427
     :sswitch_4b
     const-string v3, "MESSAGE_GIFTCODE"
 
@@ -9820,14 +9931,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 410
+    .line 428
     const-string v3, "NotificationMessageGiftCode"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const-string v6, "Months"
 
@@ -9835,7 +9946,7 @@
 
     aget-object v7, v15, v17
 
-    invoke-static {v7}, Lorg/telegram/messenger/Utilities;->z(Ljava/lang/CharSequence;)Ljava/lang/Integer;
+    invoke-static {v7}, Lorg/telegram/messenger/Utilities;->A(Ljava/lang/CharSequence;)Ljava/lang/Integer;
 
     move-result-object v7
 
@@ -9843,9 +9954,9 @@
 
     move-result v7
 
-    new-array v9, v8, [Ljava/lang/Object;
+    new-array v8, v13, [Ljava/lang/Object;
 
-    invoke-static {v7, v6, v9}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v7, v6, v8}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v6
 
@@ -9853,21 +9964,21 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     const/16 v17, 0x1
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe35d
+    const v4, 0x7f0fe2ef
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3f
+    goto/16 :goto_45
 
-    .line 411
+    .line 429
     :sswitch_4c
     const-string v3, "MESSAGE_GRAM_TRANSFER"
 
@@ -9875,7 +9986,7 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
     goto/16 :goto_34
 
@@ -9886,35 +9997,35 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 412
+    .line 430
     const-string v3, "ChannelMessageVideo"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v8
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0ff581
+    const v4, 0x7f0ff55f
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 413
-    invoke-static/range {v72 .. v72}, Ls76;->L0(I)Ljava/lang/String;
+    .line 431
+    invoke-static/range {v72 .. v72}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 414
+    .line 432
     :sswitch_4e
     const-string v3, "CHANNEL_MESSAGE_STORY"
 
@@ -9922,35 +10033,35 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 415
+    .line 433
     const-string v3, "NotificationChannelStory"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v8
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0fe390
+    const v4, 0x7f0fe322
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 416
-    invoke-static/range {v71 .. v71}, Ls76;->L0(I)Ljava/lang/String;
+    .line 434
+    invoke-static/range {v71 .. v71}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 417
+    .line 435
     :sswitch_4f
     const-string v3, "CHANNEL_MESSAGE_ROUND"
 
@@ -9958,35 +10069,35 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 418
+    .line 436
     const-string v3, "ChannelMessageRound"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v8
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0ff587
+    const v4, 0x7f0ff565
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 419
-    invoke-static/range {v70 .. v70}, Ls76;->L0(I)Ljava/lang/String;
+    .line 437
+    invoke-static/range {v70 .. v70}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 420
+    .line 438
     :sswitch_50
     const-string v3, "CHANNEL_MESSAGE_PHOTO"
 
@@ -9994,35 +10105,35 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 421
+    .line 439
     const-string v3, "ChannelMessagePhoto"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v8
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0ff58a
+    const v4, 0x7f0ff568
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 422
-    invoke-static/range {v69 .. v69}, Ls76;->L0(I)Ljava/lang/String;
+    .line 440
+    invoke-static/range {v69 .. v69}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 423
+    .line 441
     :sswitch_51
     const-string v3, "CHAT_VOICECHAT_END"
 
@@ -10030,14 +10141,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 424
+    .line 442
     const-string v3, "NotificationGroupEndedCall"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -10047,19 +10158,19 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe378
+    const v4, 0x7f0fe30a
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 425
+    .line 443
     :sswitch_52
     const-string v3, "CHANNEL_MESSAGE_AUDIO"
 
@@ -10067,35 +10178,35 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 426
+    .line 444
     const-string v3, "ChannelMessageAudio"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v8
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0ff593
+    const v4, 0x7f0ff571
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 427
-    invoke-static/range {v68 .. v68}, Ls76;->L0(I)Ljava/lang/String;
+    .line 445
+    invoke-static/range {v68 .. v68}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 428
+    .line 446
     :sswitch_53
     const-string v3, "CHAT_MESSAGE_STICKER"
 
@@ -10103,14 +10214,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 429
+    .line 447
     array-length v3, v15
 
     const/4 v7, 0x2
 
-    if-le v3, v7, :cond_4f
+    if-le v3, v7, :cond_52
 
     aget-object v3, v15, v7
 
@@ -10118,38 +10229,38 @@
 
     move-result v3
 
-    if-nez v3, :cond_4f
+    if-nez v3, :cond_52
 
-    .line 430
+    .line 448
     const-string v3, "NotificationMessageGroupStickerEmoji"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
     aget-object v6, v15, v17
 
-    aget-object v9, v15, v7
+    aget-object v8, v15, v7
 
-    const/4 v10, 0x3
+    const/4 v9, 0x3
 
-    new-array v10, v10, [Ljava/lang/Object;
+    new-array v9, v9, [Ljava/lang/Object;
 
-    aput-object v4, v10, v8
+    aput-object v4, v9, v13
 
-    aput-object v6, v10, v17
+    aput-object v6, v9, v17
 
-    aput-object v9, v10, v7
+    aput-object v8, v9, v7
 
-    const v4, 0x7f0fe34b
+    const v4, 0x7f0fe2dd
 
-    invoke-static {v4, v3, v10}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v9}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 431
+    .line 449
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
@@ -10162,7 +10273,7 @@
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static/range {v83 .. v83}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static/range {v83 .. v83}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v4
 
@@ -10172,37 +10283,37 @@
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    :cond_4f
+    :cond_52
     move-object/from16 v4, v16
 
-    .line 432
+    .line 450
     const-string v3, "NotificationMessageGroupSticker"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v6, v15, v8
+    aget-object v6, v15, v13
 
     const/16 v17, 0x1
 
     aget-object v7, v15, v17
 
-    const/4 v9, 0x2
+    const/4 v8, 0x2
 
-    new-array v9, v9, [Ljava/lang/Object;
+    new-array v8, v8, [Ljava/lang/Object;
 
-    aput-object v6, v9, v8
+    aput-object v6, v8, v13
 
-    aput-object v7, v9, v17
+    aput-object v7, v8, v17
 
-    const v6, 0x7f0fe34c
+    const v6, 0x7f0fe2de
 
-    invoke-static {v6, v3, v9}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v6, v3, v8}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 433
+    .line 451
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
@@ -10213,7 +10324,7 @@
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static/range {v83 .. v83}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static/range {v83 .. v83}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v4
 
@@ -10223,9 +10334,9 @@
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 434
+    .line 452
     :sswitch_54
     const-string v3, "MESSAGES"
 
@@ -10233,28 +10344,28 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 435
-    aget-object v3, v15, v8
+    .line 453
+    aget-object v3, v15, v13
 
     const/4 v14, 0x1
 
     new-array v4, v14, [Ljava/lang/Object;
 
-    aput-object v3, v4, v8
+    aput-object v3, v4, v13
 
-    const v3, 0x7f0fe36a
+    const v3, 0x7f0fe2fc
 
-    invoke-static {v3, v4}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v4}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3f
+    goto/16 :goto_45
 
-    .line 436
+    .line 454
     :sswitch_55
     const-string v3, "CHAT_MESSAGE_GIF"
 
@@ -10262,14 +10373,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 437
+    .line 455
     const-string v3, "NotificationMessageGroupGif"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -10279,24 +10390,24 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe356    # 1.9126E38f
+    const v4, 0x7f0fe2e8
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 438
-    invoke-static/range {v66 .. v66}, Ls76;->L0(I)Ljava/lang/String;
+    .line 456
+    invoke-static/range {v66 .. v66}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 439
+    .line 457
     :sswitch_56
     const-string v3, "CHAT_MESSAGE_GEO"
 
@@ -10304,14 +10415,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 440
+    .line 458
     const-string v3, "NotificationMessageGroupMap"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -10321,24 +10432,24 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe353
+    const v4, 0x7f0fe2e5
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 441
-    invoke-static/range {v65 .. v65}, Ls76;->L0(I)Ljava/lang/String;
+    .line 459
+    invoke-static/range {v65 .. v65}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 442
+    .line 460
     :sswitch_57
     const-string v3, "CHAT_MESSAGE_DOC"
 
@@ -10346,14 +10457,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 443
+    .line 461
     const-string v3, "NotificationMessageGroupDocument"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -10363,24 +10474,24 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe359
+    const v4, 0x7f0fe2eb
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 444
-    invoke-static/range {v64 .. v64}, Ls76;->L0(I)Ljava/lang/String;
+    .line 462
+    invoke-static/range {v64 .. v64}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 445
+    .line 463
     :sswitch_58
     const-string v3, "CHAT_VOICECHAT_INVITE"
 
@@ -10388,14 +10499,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 446
+    .line 464
     const-string v3, "NotificationGroupInvitedToCall"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -10405,25 +10516,25 @@
 
     aget-object v7, v15, v25
 
-    const/4 v9, 0x3
+    const/4 v8, 0x3
 
-    new-array v9, v9, [Ljava/lang/Object;
+    new-array v8, v8, [Ljava/lang/Object;
 
-    aput-object v4, v9, v8
+    aput-object v4, v8, v13
 
-    aput-object v6, v9, v17
+    aput-object v6, v8, v17
 
-    aput-object v7, v9, v25
+    aput-object v7, v8, v25
 
-    const v4, 0x7f0fe375
+    const v4, 0x7f0fe307
 
-    invoke-static {v4, v3, v9}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v8}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 447
+    .line 465
     :sswitch_59
     const-string v3, "CHAT_MESSAGE_PAID_MEDIA"
 
@@ -10431,23 +10542,23 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
     const/4 v7, 0x2
 
-    .line 448
+    .line 466
     aget-object v3, v15, v7
 
     invoke-static {v3}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v3
 
-    .line 449
+    .line 467
     const-string v4, "NotificationChatMessagePaidMedia"
 
-    const/4 v12, 0x0
+    const/4 v13, 0x0
 
-    aget-object v6, v15, v12
+    aget-object v6, v15, v13
 
     const/16 v17, 0x1
 
@@ -10455,24 +10566,24 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v6, v7, v12
+    aput-object v6, v7, v13
 
     aput-object v9, v7, v17
 
-    invoke-static {v3, v4, v7}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v4, v7}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 450
-    new-array v4, v12, [Ljava/lang/Object;
+    .line 468
+    new-array v4, v13, [Ljava/lang/Object;
 
-    invoke-static {v3, v8, v4}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v8, v4}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 451
+    .line 469
     :sswitch_5a
     const-string v3, "MESSAGE_GRAM_TRANSFER_UNKNOWN_COMMENT"
 
@@ -10480,7 +10591,7 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
     goto/16 :goto_34
 
@@ -10491,14 +10602,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 452
+    .line 470
     const-string v3, "NotificationGroupLeftMember"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -10508,19 +10619,19 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe371
+    const v4, 0x7f0fe303
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 453
+    .line 471
     :sswitch_5c
     const-string v3, "PINNED_GIVEAWAY"
 
@@ -10528,28 +10639,28 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 454
-    aget-object v3, v15, v8
+    .line 472
+    aget-object v3, v15, v13
 
     const/4 v14, 0x1
 
     new-array v4, v14, [Ljava/lang/Object;
 
-    aput-object v3, v4, v8
+    aput-object v3, v4, v13
 
-    const v3, 0x7f0fe320
+    const v3, 0x7f0fe2b2
 
-    invoke-static {v3, v4}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v4}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 455
+    .line 473
     :sswitch_5d
     const-string v3, "CHAT_ADD_YOU"
 
@@ -10557,7 +10668,7 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
     move/from16 v8, v27
 
@@ -10570,7 +10681,7 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
     goto/16 :goto_37
 
@@ -10581,42 +10692,42 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
     const/4 v14, 0x1
 
-    .line 456
+    .line 474
     aget-object v3, v15, v14
 
     invoke-static {v3}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v3
 
-    .line 457
+    .line 475
     const-string v4, "NotificationChannelMessagePaidMedia"
 
-    const/4 v12, 0x0
+    const/4 v13, 0x0
 
-    aget-object v6, v15, v12
+    aget-object v6, v15, v13
 
     new-array v7, v14, [Ljava/lang/Object;
 
-    aput-object v6, v7, v12
+    aput-object v6, v7, v13
 
-    invoke-static {v3, v4, v7}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v4, v7}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 458
-    new-array v4, v12, [Ljava/lang/Object;
+    .line 476
+    new-array v4, v13, [Ljava/lang/Object;
 
-    invoke-static {v3, v8, v4}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v8, v4}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 459
+    .line 477
     :sswitch_60
     const-string v3, "CHAT_DELETE_MEMBER"
 
@@ -10624,14 +10735,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 460
+    .line 478
     const-string v3, "NotificationGroupKickMember"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -10639,44 +10750,44 @@
 
     array-length v7, v15
 
-    const/4 v9, 0x2
+    const/4 v8, 0x2
 
-    if-gt v7, v9, :cond_50
+    if-gt v7, v8, :cond_53
 
     move-object/from16 v11, v30
 
     :goto_32
-    const/4 v10, 0x3
+    const/4 v9, 0x3
 
     goto :goto_33
 
-    :cond_50
-    aget-object v11, v15, v9
+    :cond_53
+    aget-object v11, v15, v8
 
     goto :goto_32
 
     :goto_33
-    new-array v7, v10, [Ljava/lang/Object;
+    new-array v7, v9, [Ljava/lang/Object;
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     const/16 v17, 0x1
 
     aput-object v6, v7, v17
 
-    aput-object v11, v7, v9
+    aput-object v11, v7, v8
 
-    const v4, 0x7f0fe373
+    const v4, 0x7f0fe305
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 461
+    .line 479
     :sswitch_61
     const-string v3, "MESSAGE_SUGGEST_BIRTHDAY"
 
@@ -10684,28 +10795,28 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 462
-    aget-object v3, v15, v8
+    .line 480
+    aget-object v3, v15, v13
 
     const/4 v14, 0x1
 
     new-array v4, v14, [Ljava/lang/Object;
 
-    aput-object v3, v4, v8
+    aput-object v3, v4, v13
 
-    const v3, 0x7f0fe32e
+    const v3, 0x7f0fe2c0
 
-    invoke-static {v3, v4}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v4}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 463
+    .line 481
     :sswitch_62
     const-string v3, "MESSAGE_SCREENSHOT"
 
@@ -10713,28 +10824,28 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
     const v3, 0x7f0ffe20
 
-    .line 464
-    invoke-static {v3}, Ls76;->L0(I)Ljava/lang/String;
+    .line 482
+    invoke-static {v3}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
     const-string v4, "un1"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v6, v15, v8
+    aget-object v6, v15, v13
 
     invoke-virtual {v3, v4, v6}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 465
+    .line 483
     :sswitch_63
     const-string v3, "AUTH_REGION"
 
@@ -10742,9 +10853,9 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    goto/16 :goto_39
+    goto/16 :goto_3a
 
     :sswitch_64
     const-string v3, "CONTACT_JOINED"
@@ -10753,9 +10864,9 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    goto/16 :goto_39
+    goto/16 :goto_3a
 
     :sswitch_65
     const-string v3, "CHAT_MESSAGE_INVOICE"
@@ -10764,14 +10875,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 466
+    .line 484
     const-string v3, "NotificationMessageGroupInvoice"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -10781,30 +10892,30 @@
 
     aget-object v7, v15, v25
 
-    const/4 v9, 0x3
+    const/4 v8, 0x3
 
-    new-array v9, v9, [Ljava/lang/Object;
+    new-array v8, v8, [Ljava/lang/Object;
 
-    aput-object v4, v9, v8
+    aput-object v4, v8, v13
 
-    aput-object v6, v9, v17
+    aput-object v6, v8, v17
 
-    aput-object v7, v9, v25
+    aput-object v7, v8, v25
 
-    const v4, 0x7f0fe355
+    const v4, 0x7f0fe2e7
 
-    invoke-static {v4, v3, v9}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v8}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 467
-    invoke-static/range {v73 .. v73}, Ls76;->L0(I)Ljava/lang/String;
+    .line 485
+    invoke-static/range {v73 .. v73}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 468
+    .line 486
     :sswitch_66
     const-string v3, "ENCRYPTION_REQUEST"
 
@@ -10812,9 +10923,9 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    goto/16 :goto_39
+    goto/16 :goto_3a
 
     :sswitch_67
     const-string v3, "MESSAGE_GEOLIVE"
@@ -10823,35 +10934,35 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 469
+    .line 487
     const-string v3, "NotificationMessageLiveLocation"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v8
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0fe344
+    const v4, 0x7f0fe2d6
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 470
-    invoke-static/range {v78 .. v78}, Ls76;->L0(I)Ljava/lang/String;
+    .line 488
+    invoke-static/range {v78 .. v78}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 471
+    .line 489
     :sswitch_68
     const-string v3, "MESSAGE_SAME_WALLPAPER"
 
@@ -10859,37 +10970,37 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 472
+    .line 490
     const-string v3, "ActionSetSameWallpaperForThisChat"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v8
+    aput-object v4, v6, v13
 
     const v4, 0x7f0ffe40
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    const v3, 0x7f0fceb0
+    const v3, 0x7f0fce16
 
-    .line 473
-    invoke-static {v3}, Ls76;->L0(I)Ljava/lang/String;
+    .line 491
+    invoke-static {v3}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 474
+    .line 492
     :sswitch_69
     const-string v3, "CHANNEL_MESSAGE_TODO_APPEND"
 
@@ -10897,12 +11008,12 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 475
-    aget-object v3, v15, v8
+    .line 493
+    aget-object v3, v15, v13
 
     const/4 v7, 0x2
 
@@ -10910,21 +11021,21 @@
 
     new-array v6, v7, [Ljava/lang/Object;
 
-    aput-object v3, v6, v8
+    aput-object v3, v6, v13
 
     const/16 v17, 0x1
 
     aput-object v4, v6, v17
 
-    const v3, 0x7f0ff583
+    const v3, 0x7f0ff561
 
-    invoke-static {v3, v6}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v6}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 476
+    .line 494
     :sswitch_6a
     const-string v3, "CHAT_DELETE_YOU"
 
@@ -10932,14 +11043,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 477
+    .line 495
     const-string v3, "NotificationGroupKickYou"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -10949,19 +11060,19 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe372
+    const v4, 0x7f0fe304
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 478
+    .line 496
     :sswitch_6b
     const-string v3, "AUTH_UNKNOWN"
 
@@ -10969,9 +11080,9 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    goto/16 :goto_39
+    goto/16 :goto_3a
 
     :sswitch_6c
     const-string v3, "MESSAGE_WALLPAPER"
@@ -10980,37 +11091,37 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 479
+    .line 497
     const-string v3, "ActionSetWallpaperForThisChat"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v8
+    aput-object v4, v6, v13
 
     const v4, 0x7f0ffe3d
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    const v3, 0x7f0fceb2
+    const v3, 0x7f0fce18
 
-    .line 480
-    invoke-static {v3}, Ls76;->L0(I)Ljava/lang/String;
+    .line 498
+    invoke-static {v3}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 481
+    .line 499
     :sswitch_6d
     const-string v3, "MESSAGE_GRAM_TRANSFER_UNKNOWN"
 
@@ -11018,9 +11129,9 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 482
+    .line 500
     :goto_34
     const-string v3, "MESSAGE_GRAM_TRANSFER_UNKNOWN"
 
@@ -11028,56 +11139,56 @@
 
     move-result v3
 
-    .line 483
+    .line 501
     const-string v4, "_COMMENT"
 
     invoke-virtual {v5, v4}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
 
     move-result v4
 
-    if-eqz v15, :cond_55
+    if-eqz v15, :cond_58
 
-    .line 484
+    .line 502
     array-length v6, v15
 
-    if-eqz v4, :cond_51
+    if-eqz v4, :cond_54
 
     const/4 v10, 0x3
 
     goto :goto_35
 
-    :cond_51
+    :cond_54
     const/4 v10, 0x2
 
     :goto_35
-    if-lt v6, v10, :cond_55
+    if-lt v6, v10, :cond_58
 
-    if-eqz v3, :cond_53
+    if-eqz v3, :cond_56
 
-    if-eqz v4, :cond_52
+    if-eqz v4, :cond_55
 
-    const v3, 0x7f0fe37e
-
-    goto :goto_36
-
-    :cond_52
-    const v3, 0x7f0fe37f
+    const v3, 0x7f0fe310
 
     goto :goto_36
 
-    :cond_53
-    if-eqz v4, :cond_54
-
-    const v3, 0x7f0fe381
+    :cond_55
+    const v3, 0x7f0fe311
 
     goto :goto_36
 
-    :cond_54
-    const v3, 0x7f0fe382
+    :cond_56
+    if-eqz v4, :cond_57
 
-    .line 485
+    const v3, 0x7f0fe313
+
+    goto :goto_36
+
+    :cond_57
+    const v3, 0x7f0fe314
+
+    .line 503
     :goto_36
-    invoke-static {v3, v15}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v15}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
@@ -11085,7 +11196,9 @@
 
     move/from16 v15, v29
 
-    move-object/from16 v30, v62
+    move-object/from16 v30, v53
+
+    move-object/from16 v13, v62
 
     move-object/from16 v3, v81
 
@@ -11097,7 +11210,7 @@
 
     goto/16 :goto_50
 
-    :cond_55
+    :cond_58
     :goto_37
     move/from16 v8, v27
 
@@ -11108,7 +11221,7 @@
 
     goto/16 :goto_4f
 
-    .line 486
+    .line 504
     :sswitch_6e
     const-string v3, "PINNED_GIF"
 
@@ -11116,42 +11229,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    if-lez v28, :cond_56
+    if-lez v28, :cond_59
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 487
-    aget-object v3, v15, v8
-
-    const/16 v17, 0x1
-
-    aget-object v4, v15, v17
-
-    const/4 v7, 0x2
-
-    new-array v6, v7, [Ljava/lang/Object;
-
-    aput-object v3, v6, v8
-
-    aput-object v4, v6, v17
-
-    const v3, 0x7f0fe3bb
-
-    invoke-static {v3, v6}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v3
-
-    goto/16 :goto_43
-
-    :cond_56
-    const/4 v8, 0x0
-
-    if-eqz v26, :cond_57
-
-    .line 488
-    aget-object v3, v15, v8
+    .line 505
+    aget-object v3, v15, v13
 
     const/16 v17, 0x1
 
@@ -11161,37 +11246,65 @@
 
     new-array v6, v7, [Ljava/lang/Object;
 
-    aput-object v3, v6, v8
+    aput-object v3, v6, v13
 
     aput-object v4, v6, v17
 
-    const v3, 0x7f0fe3bd
+    const v3, 0x7f0fe34d
 
-    invoke-static {v3, v6}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v6}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 489
-    :cond_57
-    aget-object v3, v15, v8
+    :cond_59
+    const/4 v13, 0x0
+
+    if-eqz v26, :cond_5a
+
+    .line 506
+    aget-object v3, v15, v13
+
+    const/16 v17, 0x1
+
+    aget-object v4, v15, v17
+
+    const/4 v7, 0x2
+
+    new-array v6, v7, [Ljava/lang/Object;
+
+    aput-object v3, v6, v13
+
+    aput-object v4, v6, v17
+
+    const v3, 0x7f0fe34f
+
+    invoke-static {v3, v6}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v3
+
+    goto/16 :goto_40
+
+    .line 507
+    :cond_5a
+    aget-object v3, v15, v13
 
     const/4 v14, 0x1
 
     new-array v4, v14, [Ljava/lang/Object;
 
-    aput-object v3, v4, v8
+    aput-object v3, v4, v13
 
-    const v3, 0x7f0fe3bc
+    const v3, 0x7f0fe34e
 
-    invoke-static {v3, v4}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v4}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 490
+    .line 508
     :sswitch_6f
     const-string v3, "PINNED_GEO"
 
@@ -11199,42 +11312,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    if-lez v28, :cond_58
+    if-lez v28, :cond_5b
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 491
-    aget-object v3, v15, v8
-
-    const/16 v17, 0x1
-
-    aget-object v4, v15, v17
-
-    const/4 v7, 0x2
-
-    new-array v6, v7, [Ljava/lang/Object;
-
-    aput-object v3, v6, v8
-
-    aput-object v4, v6, v17
-
-    const v3, 0x7f0fe3be
-
-    invoke-static {v3, v6}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v3
-
-    goto/16 :goto_43
-
-    :cond_58
-    const/4 v8, 0x0
-
-    if-eqz v26, :cond_59
-
-    .line 492
-    aget-object v3, v15, v8
+    .line 509
+    aget-object v3, v15, v13
 
     const/16 v17, 0x1
 
@@ -11244,37 +11329,65 @@
 
     new-array v6, v7, [Ljava/lang/Object;
 
-    aput-object v3, v6, v8
+    aput-object v3, v6, v13
 
     aput-object v4, v6, v17
 
-    const v3, 0x7f0fe3c3
+    const v3, 0x7f0fe350
 
-    invoke-static {v3, v6}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v6}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 493
-    :cond_59
-    aget-object v3, v15, v8
+    :cond_5b
+    const/4 v13, 0x0
+
+    if-eqz v26, :cond_5c
+
+    .line 510
+    aget-object v3, v15, v13
+
+    const/16 v17, 0x1
+
+    aget-object v4, v15, v17
+
+    const/4 v7, 0x2
+
+    new-array v6, v7, [Ljava/lang/Object;
+
+    aput-object v3, v6, v13
+
+    aput-object v4, v6, v17
+
+    const v3, 0x7f0fe355
+
+    invoke-static {v3, v6}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v3
+
+    goto/16 :goto_40
+
+    .line 511
+    :cond_5c
+    aget-object v3, v15, v13
 
     const/4 v14, 0x1
 
     new-array v4, v14, [Ljava/lang/Object;
 
-    aput-object v3, v4, v8
+    aput-object v3, v4, v13
 
-    const v3, 0x7f0fe3c2
+    const v3, 0x7f0fe354
 
-    invoke-static {v3, v4}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v4}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 494
+    .line 512
     :sswitch_70
     const-string v3, "PINNED_DOC"
 
@@ -11282,16 +11395,16 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    if-lez v28, :cond_5a
+    if-lez v28, :cond_5d
 
-    .line 495
+    .line 513
     const-string v3, "NotificationActionPinnedFileUser"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -11301,27 +11414,27 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe3ca
+    const v4, 0x7f0fe35c
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    :cond_5a
-    if-eqz v26, :cond_5b
+    :cond_5d
+    if-eqz v26, :cond_5e
 
-    .line 496
+    .line 514
     const-string v3, "NotificationActionPinnedFile"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -11331,41 +11444,41 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe3cc
+    const v4, 0x7f0fe35e
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 497
-    :cond_5b
+    .line 515
+    :cond_5e
     const-string v3, "NotificationActionPinnedFileChannel"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v8
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0fe3cb
+    const v4, 0x7f0fe35d
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 498
+    .line 516
     :sswitch_71
     const-string v3, "PINNED_GAME_SCORE"
 
@@ -11373,42 +11486,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    if-lez v28, :cond_5c
+    if-lez v28, :cond_5f
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 499
-    aget-object v3, v15, v8
-
-    const/16 v17, 0x1
-
-    aget-object v4, v15, v17
-
-    const/4 v7, 0x2
-
-    new-array v6, v7, [Ljava/lang/Object;
-
-    aput-object v3, v6, v8
-
-    aput-object v4, v6, v17
-
-    const v3, 0x7f0fe3c5
-
-    invoke-static {v3, v6}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v3
-
-    goto/16 :goto_43
-
-    :cond_5c
-    const/4 v8, 0x0
-
-    if-eqz v26, :cond_5d
-
-    .line 500
-    aget-object v3, v15, v8
+    .line 517
+    aget-object v3, v15, v13
 
     const/16 v17, 0x1
 
@@ -11418,54 +11503,82 @@
 
     new-array v6, v7, [Ljava/lang/Object;
 
-    aput-object v3, v6, v8
+    aput-object v3, v6, v13
 
     aput-object v4, v6, v17
 
-    const v3, 0x7f0fe3c7
+    const v3, 0x7f0fe357
 
-    invoke-static {v3, v6}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v6}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 501
-    :cond_5d
-    aget-object v3, v15, v8
+    :cond_5f
+    const/4 v13, 0x0
+
+    if-eqz v26, :cond_60
+
+    .line 518
+    aget-object v3, v15, v13
+
+    const/16 v17, 0x1
+
+    aget-object v4, v15, v17
+
+    const/4 v7, 0x2
+
+    new-array v6, v7, [Ljava/lang/Object;
+
+    aput-object v3, v6, v13
+
+    aput-object v4, v6, v17
+
+    const v3, 0x7f0fe359
+
+    invoke-static {v3, v6}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v3
+
+    goto/16 :goto_40
+
+    .line 519
+    :cond_60
+    aget-object v3, v15, v13
 
     const/4 v14, 0x1
 
     new-array v4, v14, [Ljava/lang/Object;
 
-    aput-object v3, v4, v8
+    aput-object v3, v4, v13
 
-    const v3, 0x7f0fe3c6
+    const v3, 0x7f0fe358
 
-    invoke-static {v3, v4}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v4}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
     :sswitch_72
     move-object/from16 v4, v16
 
-    .line 502
+    .line 520
     const-string v3, "CHANNEL_MESSAGE_STICKER"
 
     invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 503
+    .line 521
     array-length v3, v15
 
     const/4 v14, 0x1
 
-    if-le v3, v14, :cond_5e
+    if-le v3, v14, :cond_61
 
     aget-object v3, v15, v14
 
@@ -11473,32 +11586,32 @@
 
     move-result v3
 
-    if-nez v3, :cond_5e
+    if-nez v3, :cond_61
 
-    .line 504
+    .line 522
     const-string v3, "ChannelMessageStickerEmoji"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v6, v15, v8
+    aget-object v6, v15, v13
 
     aget-object v7, v15, v14
 
-    const/4 v9, 0x2
+    const/4 v8, 0x2
 
-    new-array v9, v9, [Ljava/lang/Object;
+    new-array v8, v8, [Ljava/lang/Object;
 
-    aput-object v6, v9, v8
+    aput-object v6, v8, v13
 
-    aput-object v7, v9, v14
+    aput-object v7, v8, v14
 
-    const v6, 0x7f0ff585
+    const v6, 0x7f0ff563
 
-    invoke-static {v6, v3, v9}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v6, v3, v8}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 505
+    .line 523
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
@@ -11509,7 +11622,7 @@
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static/range {v83 .. v83}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static/range {v83 .. v83}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v4
 
@@ -11519,36 +11632,36 @@
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 506
-    :cond_5e
+    .line 524
+    :cond_61
     const-string v3, "ChannelMessageSticker"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v8
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0ff586
+    const v4, 0x7f0ff564
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 507
-    invoke-static/range {v83 .. v83}, Ls76;->L0(I)Ljava/lang/String;
+    .line 525
+    invoke-static/range {v83 .. v83}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 508
+    .line 526
     :sswitch_73
     const-string v3, "MESSAGE_UNIQUE_STARGIFT"
 
@@ -11556,36 +11669,55 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 509
-    aget-object v35, v15, v8
+    .line 527
+    aget-object v3, v15, v13
 
     const/4 v14, 0x1
 
-    .line 510
-    new-array v3, v14, [Ljava/lang/Object;
+    .line 528
+    new-array v4, v14, [Ljava/lang/Object;
 
-    aput-object v35, v3, v8
+    aput-object v3, v4, v13
 
-    const v4, 0x7f0fe32b
+    const v6, 0x7f0fe2bd
 
-    invoke-static {v4, v3}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v6, v4}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    const v3, 0x7f0febcb
+    const v4, 0x7f0feb82
 
-    .line 511
-    invoke-static {v3}, Ls76;->L0(I)Ljava/lang/String;
+    .line 529
+    invoke-static {v4}, Lx96;->L0(I)Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v4
 
-    goto/16 :goto_3c
+    :goto_39
+    move-object v13, v3
 
-    .line 512
+    move/from16 v8, v27
+
+    move/from16 v15, v29
+
+    move-object/from16 v30, v53
+
+    move-object/from16 v3, v81
+
+    const/4 v9, 0x0
+
+    const/16 v32, 0x0
+
+    move-object/from16 v29, v10
+
+    move-object v10, v4
+
+    goto/16 :goto_50
+
+    .line 530
     :sswitch_74
     const-string v3, "PHONE_CALL_REQUEST"
 
@@ -11593,9 +11725,9 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    :goto_39
+    :goto_3a
     move/from16 v8, v27
 
     goto/16 :goto_48
@@ -11607,16 +11739,16 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    if-lez v28, :cond_60
+    if-lez v28, :cond_63
 
-    .line 513
+    .line 531
     array-length v3, v15
 
     const/4 v14, 0x1
 
-    if-le v3, v14, :cond_5f
+    if-le v3, v14, :cond_62
 
     aget-object v3, v15, v14
 
@@ -11624,14 +11756,14 @@
 
     move-result v3
 
-    if-nez v3, :cond_5f
+    if-nez v3, :cond_62
 
-    .line 514
+    .line 532
     const-string v3, "NotificationActionPinnedStickerEmojiUser"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     aget-object v6, v15, v14
 
@@ -11639,49 +11771,49 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v14
 
-    const v4, 0x7f0fe3a1
+    const v4, 0x7f0fe333
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 515
-    :cond_5f
+    .line 533
+    :cond_62
     const-string v3, "NotificationActionPinnedStickerUser"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v8
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0fe3a0    # 1.912615E38f
+    const v4, 0x7f0fe332
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    :cond_60
-    if-eqz v26, :cond_62
+    :cond_63
+    if-eqz v26, :cond_65
 
-    .line 516
+    .line 534
     array-length v3, v15
 
     const/4 v7, 0x2
 
-    if-le v3, v7, :cond_61
+    if-le v3, v7, :cond_64
 
     aget-object v3, v15, v7
 
@@ -11689,46 +11821,46 @@
 
     move-result v3
 
-    if-nez v3, :cond_61
+    if-nez v3, :cond_64
 
-    .line 517
+    .line 535
     const-string v3, "NotificationActionPinnedStickerEmoji"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     aget-object v6, v15, v7
 
     const/16 v17, 0x1
 
-    aget-object v9, v15, v17
+    aget-object v8, v15, v17
 
-    const/4 v10, 0x3
+    const/4 v9, 0x3
 
-    new-array v10, v10, [Ljava/lang/Object;
+    new-array v9, v9, [Ljava/lang/Object;
 
-    aput-object v4, v10, v8
+    aput-object v4, v9, v13
 
-    aput-object v6, v10, v17
+    aput-object v6, v9, v17
 
-    aput-object v9, v10, v7
+    aput-object v8, v9, v7
 
-    const v4, 0x7f0fe3a3
+    const v4, 0x7f0fe335
 
-    invoke-static {v4, v3, v10}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v9}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 518
-    :cond_61
+    .line 536
+    :cond_64
     const-string v3, "NotificationActionPinnedSticker"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -11738,25 +11870,25 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe3a5
+    const v4, 0x7f0fe337
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 519
-    :cond_62
+    .line 537
+    :cond_65
     array-length v3, v15
 
     const/4 v14, 0x1
 
-    if-le v3, v14, :cond_63
+    if-le v3, v14, :cond_66
 
     aget-object v3, v15, v14
 
@@ -11764,14 +11896,14 @@
 
     move-result v3
 
-    if-nez v3, :cond_63
+    if-nez v3, :cond_66
 
-    .line 520
+    .line 538
     const-string v3, "NotificationActionPinnedStickerEmojiChannel"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     aget-object v6, v15, v14
 
@@ -11779,69 +11911,71 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v14
 
-    const v4, 0x7f0fe3a2
+    const v4, 0x7f0fe334
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 521
-    :cond_63
+    .line 539
+    :cond_66
     const-string v3, "NotificationActionPinnedStickerChannel"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v8
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0fe3a4
+    const v4, 0x7f0fe336
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 522
+    .line 540
     :sswitch_76
     invoke-virtual {v5, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 523
+    .line 541
     const-string v3, "StoryNotificationHidden"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    new-array v4, v8, [Ljava/lang/Object;
+    new-array v4, v13, [Ljava/lang/Object;
 
     const/4 v14, 0x1
 
-    invoke-static {v14, v3, v4}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v14, v3, v4}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    :goto_3a
+    :goto_3b
     move-object/from16 v29, v3
 
     move/from16 v8, v27
 
     move/from16 v15, v38
 
-    move-object/from16 v30, v62
+    move-object/from16 v30, v53
+
+    move-object/from16 v13, v62
 
     move-object/from16 v3, v81
 
@@ -11853,7 +11987,7 @@
 
     goto/16 :goto_50
 
-    .line 524
+    .line 542
     :sswitch_77
     const-string v3, "CHANNEL_MESSAGE_TODO_DONE"
 
@@ -11861,12 +11995,12 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 525
-    aget-object v3, v15, v8
+    .line 543
+    aget-object v3, v15, v13
 
     const/4 v7, 0x2
 
@@ -11874,21 +12008,21 @@
 
     new-array v6, v7, [Ljava/lang/Object;
 
-    aput-object v3, v6, v8
+    aput-object v3, v6, v13
 
     const/16 v17, 0x1
 
     aput-object v4, v6, v17
 
-    const v3, 0x7f0ff582
+    const v3, 0x7f0ff560
 
-    invoke-static {v3, v6}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v6}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 526
+    .line 544
     :sswitch_78
     const-string v3, "PINNED_TODO"
 
@@ -11896,14 +12030,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    if-lez v28, :cond_64
+    if-lez v28, :cond_67
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 527
-    aget-object v3, v15, v8
+    .line 545
+    aget-object v3, v15, v13
 
     const/16 v17, 0x1
 
@@ -11913,25 +12047,25 @@
 
     new-array v6, v7, [Ljava/lang/Object;
 
-    aput-object v3, v6, v8
+    aput-object v3, v6, v13
 
     aput-object v4, v6, v17
 
-    const v3, 0x7f0fe39a
+    const v3, 0x7f0fe32c
 
-    invoke-static {v3, v6}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v6}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    :cond_64
-    const/4 v8, 0x0
+    :cond_67
+    const/4 v13, 0x0
 
-    if-eqz v26, :cond_65
+    if-eqz v26, :cond_68
 
-    .line 528
-    aget-object v3, v15, v8
+    .line 546
+    aget-object v3, v15, v13
 
     const/16 v25, 0x2
 
@@ -11941,27 +12075,27 @@
 
     aget-object v6, v15, v17
 
-    const/4 v9, 0x3
+    const/4 v8, 0x3
 
-    new-array v7, v9, [Ljava/lang/Object;
+    new-array v7, v8, [Ljava/lang/Object;
 
-    aput-object v3, v7, v8
+    aput-object v3, v7, v13
 
     aput-object v4, v7, v17
 
     aput-object v6, v7, v25
 
-    const v3, 0x7f0fe39c
+    const v3, 0x7f0fe32e
 
-    invoke-static {v3, v7}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v7}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 529
-    :cond_65
-    aget-object v3, v15, v8
+    .line 547
+    :cond_68
+    aget-object v3, v15, v13
 
     const/16 v17, 0x1
 
@@ -11971,19 +12105,19 @@
 
     new-array v6, v7, [Ljava/lang/Object;
 
-    aput-object v3, v6, v8
+    aput-object v3, v6, v13
 
     aput-object v4, v6, v17
 
-    const v3, 0x7f0fe39b
+    const v3, 0x7f0fe32d
 
-    invoke-static {v3, v6}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v6}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 530
+    .line 548
     :sswitch_79
     const-string v3, "PINNED_TEXT"
 
@@ -11991,16 +12125,16 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    if-lez v28, :cond_66
+    if-lez v28, :cond_69
 
-    .line 531
+    .line 549
     const-string v3, "NotificationActionPinnedTextUser"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -12010,27 +12144,27 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe39d
+    const v4, 0x7f0fe32f
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    :cond_66
-    if-eqz v26, :cond_67
+    :cond_69
+    if-eqz v26, :cond_6a
 
-    .line 532
+    .line 550
     const-string v3, "NotificationActionPinnedText"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -12040,31 +12174,31 @@
 
     aget-object v7, v15, v25
 
-    const/4 v9, 0x3
+    const/4 v8, 0x3
 
-    new-array v9, v9, [Ljava/lang/Object;
+    new-array v8, v8, [Ljava/lang/Object;
 
-    aput-object v4, v9, v8
+    aput-object v4, v8, v13
 
-    aput-object v6, v9, v17
+    aput-object v6, v8, v17
 
-    aput-object v7, v9, v25
+    aput-object v7, v8, v25
 
-    const v4, 0x7f0fe39f
+    const v4, 0x7f0fe331
 
-    invoke-static {v4, v3, v9}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v8}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 533
-    :cond_67
+    .line 551
+    :cond_6a
     const-string v3, "NotificationActionPinnedTextChannel"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -12074,19 +12208,19 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe39e
+    const v4, 0x7f0fe330
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 534
+    .line 552
     :sswitch_7a
     const-string v3, "PINNED_QUIZ"
 
@@ -12094,14 +12228,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    if-lez v28, :cond_68
+    if-lez v28, :cond_6b
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 535
-    aget-object v3, v15, v8
+    .line 553
+    aget-object v3, v15, v13
 
     const/16 v17, 0x1
 
@@ -12111,25 +12245,25 @@
 
     new-array v6, v7, [Ljava/lang/Object;
 
-    aput-object v3, v6, v8
+    aput-object v3, v6, v13
 
     aput-object v4, v6, v17
 
-    const v3, 0x7f0fe3a9
+    const v3, 0x7f0fe33b
 
-    invoke-static {v3, v6}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v6}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    :cond_68
-    const/4 v8, 0x0
+    :cond_6b
+    const/4 v13, 0x0
 
-    if-eqz v26, :cond_69
+    if-eqz v26, :cond_6c
 
-    .line 536
-    aget-object v3, v15, v8
+    .line 554
+    aget-object v3, v15, v13
 
     const/16 v25, 0x2
 
@@ -12139,27 +12273,27 @@
 
     aget-object v6, v15, v17
 
-    const/4 v9, 0x3
+    const/4 v8, 0x3
 
-    new-array v7, v9, [Ljava/lang/Object;
+    new-array v7, v8, [Ljava/lang/Object;
 
-    aput-object v3, v7, v8
+    aput-object v3, v7, v13
 
     aput-object v4, v7, v17
 
     aput-object v6, v7, v25
 
-    const v3, 0x7f0fe3ab
+    const v3, 0x7f0fe33d
 
-    invoke-static {v3, v7}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v7}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 537
-    :cond_69
-    aget-object v3, v15, v8
+    .line 555
+    :cond_6c
+    aget-object v3, v15, v13
 
     const/16 v17, 0x1
 
@@ -12169,19 +12303,19 @@
 
     new-array v6, v7, [Ljava/lang/Object;
 
-    aput-object v3, v6, v8
+    aput-object v3, v6, v13
 
     aput-object v4, v6, v17
 
-    const v3, 0x7f0fe3aa
+    const v3, 0x7f0fe33c
 
-    invoke-static {v3, v6}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v6}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 538
+    .line 556
     :sswitch_7b
     const-string v3, "PINNED_POLL"
 
@@ -12189,14 +12323,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    if-lez v28, :cond_6a
+    if-lez v28, :cond_6d
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 539
-    aget-object v3, v15, v8
+    .line 557
+    aget-object v3, v15, v13
 
     const/16 v17, 0x1
 
@@ -12206,25 +12340,25 @@
 
     new-array v6, v7, [Ljava/lang/Object;
 
-    aput-object v3, v6, v8
+    aput-object v3, v6, v13
 
     aput-object v4, v6, v17
 
-    const v3, 0x7f0fe3ac
+    const v3, 0x7f0fe33e
 
-    invoke-static {v3, v6}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v6}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    :cond_6a
-    const/4 v8, 0x0
+    :cond_6d
+    const/4 v13, 0x0
 
-    if-eqz v26, :cond_6b
+    if-eqz v26, :cond_6e
 
-    .line 540
-    aget-object v3, v15, v8
+    .line 558
+    aget-object v3, v15, v13
 
     const/16 v25, 0x2
 
@@ -12234,27 +12368,27 @@
 
     aget-object v6, v15, v17
 
-    const/4 v9, 0x3
+    const/4 v8, 0x3
 
-    new-array v7, v9, [Ljava/lang/Object;
+    new-array v7, v8, [Ljava/lang/Object;
 
-    aput-object v3, v7, v8
+    aput-object v3, v7, v13
 
     aput-object v4, v7, v17
 
     aput-object v6, v7, v25
 
-    const v3, 0x7f0fe3ae
+    const v3, 0x7f0fe340
 
-    invoke-static {v3, v7}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v7}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 541
-    :cond_6b
-    aget-object v3, v15, v8
+    .line 559
+    :cond_6e
+    aget-object v3, v15, v13
 
     const/16 v17, 0x1
 
@@ -12264,19 +12398,19 @@
 
     new-array v6, v7, [Ljava/lang/Object;
 
-    aput-object v3, v6, v8
+    aput-object v3, v6, v13
 
     aput-object v4, v6, v17
 
-    const v3, 0x7f0fe3ad
+    const v3, 0x7f0fe33f
 
-    invoke-static {v3, v6}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v6}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 542
+    .line 560
     :sswitch_7c
     const-string v3, "PINNED_GAME"
 
@@ -12284,42 +12418,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    if-lez v28, :cond_6c
+    if-lez v28, :cond_6f
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 543
-    aget-object v3, v15, v8
-
-    const/16 v17, 0x1
-
-    aget-object v4, v15, v17
-
-    const/4 v7, 0x2
-
-    new-array v6, v7, [Ljava/lang/Object;
-
-    aput-object v3, v6, v8
-
-    aput-object v4, v6, v17
-
-    const v3, 0x7f0fe3c4
-
-    invoke-static {v3, v6}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v3
-
-    goto/16 :goto_43
-
-    :cond_6c
-    const/4 v8, 0x0
-
-    if-eqz v26, :cond_6d
-
-    .line 544
-    aget-object v3, v15, v8
+    .line 561
+    aget-object v3, v15, v13
 
     const/16 v17, 0x1
 
@@ -12329,37 +12435,65 @@
 
     new-array v6, v7, [Ljava/lang/Object;
 
-    aput-object v3, v6, v8
+    aput-object v3, v6, v13
 
     aput-object v4, v6, v17
 
-    const v3, 0x7f0fe3c9
+    const v3, 0x7f0fe356    # 1.9126E38f
 
-    invoke-static {v3, v6}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v6}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 545
-    :cond_6d
-    aget-object v3, v15, v8
+    :cond_6f
+    const/4 v13, 0x0
+
+    if-eqz v26, :cond_70
+
+    .line 562
+    aget-object v3, v15, v13
+
+    const/16 v17, 0x1
+
+    aget-object v4, v15, v17
+
+    const/4 v7, 0x2
+
+    new-array v6, v7, [Ljava/lang/Object;
+
+    aput-object v3, v6, v13
+
+    aput-object v4, v6, v17
+
+    const v3, 0x7f0fe35b
+
+    invoke-static {v3, v6}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v3
+
+    goto/16 :goto_40
+
+    .line 563
+    :cond_70
+    aget-object v3, v15, v13
 
     const/4 v14, 0x1
 
     new-array v4, v14, [Ljava/lang/Object;
 
-    aput-object v3, v4, v8
+    aput-object v3, v4, v13
 
-    const v3, 0x7f0fe3c8
+    const v3, 0x7f0fe35a
 
-    invoke-static {v3, v4}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v4}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_43
+    goto/16 :goto_40
 
-    .line 546
+    .line 564
     :sswitch_7d
     const-string v3, "CHAT_MESSAGE_CONTACT"
 
@@ -12367,14 +12501,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 547
+    .line 565
     const-string v3, "NotificationMessageGroupContact2"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -12384,30 +12518,30 @@
 
     aget-object v7, v15, v25
 
-    const/4 v9, 0x3
+    const/4 v8, 0x3
 
-    new-array v9, v9, [Ljava/lang/Object;
+    new-array v8, v8, [Ljava/lang/Object;
 
-    aput-object v4, v9, v8
+    aput-object v4, v8, v13
 
-    aput-object v6, v9, v17
+    aput-object v6, v8, v17
 
-    aput-object v7, v9, v25
+    aput-object v7, v8, v25
 
-    const v4, 0x7f0fe35a
+    const v4, 0x7f0fe2ec
 
-    invoke-static {v4, v3, v9}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v8}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 548
-    invoke-static/range {v57 .. v57}, Ls76;->L0(I)Ljava/lang/String;
+    .line 566
+    invoke-static/range {v57 .. v57}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 549
+    .line 567
     :sswitch_7e
     const-string v3, "MESSAGE_VIDEO_SECRET"
 
@@ -12415,37 +12549,37 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 550
+    .line 568
     const-string v3, "NotificationMessageSDVideo"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v8
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0fe337
+    const v4, 0x7f0fe2c9
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    const v3, 0x7f0ffbe9
+    const v3, 0x7f0ffbc9
 
-    .line 551
-    invoke-static {v3}, Ls76;->L0(I)Ljava/lang/String;
+    .line 569
+    invoke-static {v3}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 552
+    .line 570
     :sswitch_7f
     const-string v3, "CHANNEL_MESSAGE_TODO"
 
@@ -12453,12 +12587,12 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 553
-    aget-object v3, v15, v8
+    .line 571
+    aget-object v3, v15, v13
 
     const/16 v17, 0x1
 
@@ -12468,24 +12602,24 @@
 
     new-array v6, v7, [Ljava/lang/Object;
 
-    aput-object v3, v6, v8
+    aput-object v3, v6, v13
 
     aput-object v4, v6, v17
 
-    const v3, 0x7f0ff584
+    const v3, 0x7f0ff562
 
-    invoke-static {v3, v6}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v6}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 554
-    invoke-static/range {v61 .. v61}, Ls76;->L0(I)Ljava/lang/String;
+    .line 572
+    invoke-static/range {v61 .. v61}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3c
+    goto/16 :goto_3d
 
-    .line 555
+    .line 573
     :sswitch_80
     const-string v3, "CHANNEL_MESSAGE_TEXT"
 
@@ -12493,15 +12627,15 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 556
-    :goto_3b
+    .line 574
+    :goto_3c
     const-string v3, "NotificationMessageText"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -12511,22 +12645,22 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe32d
+    const v4, 0x7f0fe2bf
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 557
+    .line 575
     aget-object v3, v15, v17
 
-    goto :goto_3c
+    goto :goto_3d
 
-    .line 558
+    .line 576
     :sswitch_81
     const-string v3, "CHANNEL_MESSAGE_QUIZ"
 
@@ -12534,14 +12668,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 559
+    .line 577
     const-string v3, "ChannelMessageQuiz2"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -12551,26 +12685,26 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0ff588
+    const v4, 0x7f0ff566
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    const v3, 0x7f0fdd48
+    const v3, 0x7f0fdcd9
 
-    .line 560
-    invoke-static {v3}, Ls76;->L0(I)Ljava/lang/String;
+    .line 578
+    invoke-static {v3}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto :goto_3c
+    goto :goto_3d
 
-    .line 561
+    .line 579
     :sswitch_82
     const-string v3, "CHANNEL_MESSAGE_POLL"
 
@@ -12578,12 +12712,12 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 562
-    aget-object v3, v15, v8
+    .line 580
+    aget-object v3, v15, v13
 
     const/16 v17, 0x1
 
@@ -12593,24 +12727,24 @@
 
     new-array v6, v7, [Ljava/lang/Object;
 
-    aput-object v3, v6, v8
+    aput-object v3, v6, v13
 
     aput-object v4, v6, v17
 
-    const v3, 0x7f0ff589
+    const v3, 0x7f0ff567
 
-    invoke-static {v3, v6}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v6}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 563
-    invoke-static/range {v60 .. v60}, Ls76;->L0(I)Ljava/lang/String;
+    .line 581
+    invoke-static/range {v60 .. v60}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto :goto_3c
+    goto :goto_3d
 
-    .line 564
+    .line 582
     :sswitch_83
     const-string v3, "CHANNEL_MESSAGE_GAME"
 
@@ -12618,39 +12752,41 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 565
+    .line 583
     const-string v3, "NotificationMessageGame"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v8
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0fe360
+    const v4, 0x7f0fe2f2
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 566
-    invoke-static/range {v59 .. v59}, Ls76;->L0(I)Ljava/lang/String;
+    .line 584
+    invoke-static/range {v59 .. v59}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    :goto_3c
+    :goto_3d
     move/from16 v8, v27
 
-    :goto_3d
+    :goto_3e
     move/from16 v15, v29
 
-    move-object/from16 v30, v62
+    move-object/from16 v30, v53
+
+    move-object/from16 v13, v62
 
     const/4 v9, 0x0
 
@@ -12660,12 +12796,12 @@
 
     move-object v10, v3
 
-    :goto_3e
+    :goto_3f
     move-object/from16 v3, v81
 
     goto/16 :goto_50
 
-    .line 567
+    .line 585
     :sswitch_84
     const-string v4, "CHANNEL_MESSAGE_FWDS"
 
@@ -12673,12 +12809,12 @@
 
     move-result v4
 
-    if-eqz v4, :cond_71
+    if-eqz v4, :cond_74
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 568
-    aget-object v4, v15, v8
+    .line 586
+    aget-object v4, v15, v13
 
     const-string v6, "ForwardedMessageCount"
 
@@ -12686,7 +12822,7 @@
 
     aget-object v7, v15, v17
 
-    invoke-static {v7}, Lorg/telegram/messenger/Utilities;->z(Ljava/lang/CharSequence;)Ljava/lang/Integer;
+    invoke-static {v7}, Lorg/telegram/messenger/Utilities;->A(Ljava/lang/CharSequence;)Ljava/lang/Integer;
 
     move-result-object v7
 
@@ -12694,9 +12830,9 @@
 
     move-result v7
 
-    new-array v9, v8, [Ljava/lang/Object;
+    new-array v8, v13, [Ljava/lang/Object;
 
-    invoke-static {v7, v6, v9}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v7, v6, v8}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v6
 
@@ -12708,21 +12844,21 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     const/16 v17, 0x1
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0ff590
+    const v4, 0x7f0ff56e
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto :goto_3f
+    goto/16 :goto_45
 
-    .line 569
+    .line 587
     :sswitch_85
     const-string v4, "CHANNEL_MESSAGE_DOCS"
 
@@ -12730,18 +12866,18 @@
 
     move-result v4
 
-    if-eqz v4, :cond_71
+    if-eqz v4, :cond_74
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 570
-    aget-object v4, v15, v8
+    .line 588
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
     aget-object v6, v15, v17
 
-    invoke-static {v6}, Lorg/telegram/messenger/Utilities;->z(Ljava/lang/CharSequence;)Ljava/lang/Integer;
+    invoke-static {v6}, Lorg/telegram/messenger/Utilities;->A(Ljava/lang/CharSequence;)Ljava/lang/Integer;
 
     move-result-object v6
 
@@ -12749,9 +12885,9 @@
 
     move-result v6
 
-    new-array v7, v8, [Ljava/lang/Object;
+    new-array v7, v13, [Ljava/lang/Object;
 
-    invoke-static {v6, v12, v7}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v6, v12, v7}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v6
 
@@ -12759,39 +12895,21 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     const/16 v17, 0x1
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0ff590
+    const v4, 0x7f0ff56e
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    :goto_3f
-    move/from16 v8, v27
+    goto/16 :goto_45
 
-    :goto_40
-    move/from16 v15, v29
-
-    move-object/from16 v30, v62
-
-    :goto_41
-    const/4 v9, 0x0
-
-    const/4 v10, 0x0
-
-    const/16 v32, 0x1
-
-    :goto_42
-    move-object/from16 v29, v3
-
-    goto :goto_3e
-
-    .line 571
+    .line 589
     :sswitch_86
     const-string v3, "PINNED_INVOICE"
 
@@ -12799,42 +12917,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    if-lez v28, :cond_6e
+    if-lez v28, :cond_71
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    .line 572
-    aget-object v3, v15, v8
-
-    const/16 v17, 0x1
-
-    aget-object v4, v15, v17
-
-    const/4 v7, 0x2
-
-    new-array v6, v7, [Ljava/lang/Object;
-
-    aput-object v3, v6, v8
-
-    aput-object v4, v6, v17
-
-    const v3, 0x7f0fe3b8
-
-    invoke-static {v3, v6}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v3
-
-    goto :goto_43
-
-    :cond_6e
-    const/4 v8, 0x0
-
-    if-eqz v26, :cond_6f
-
-    .line 573
-    aget-object v3, v15, v8
+    .line 590
+    aget-object v3, v15, v13
 
     const/16 v17, 0x1
 
@@ -12844,37 +12934,65 @@
 
     new-array v6, v7, [Ljava/lang/Object;
 
-    aput-object v3, v6, v8
+    aput-object v3, v6, v13
 
     aput-object v4, v6, v17
 
-    const v3, 0x7f0fe3ba
+    const v3, 0x7f0fe34a
 
-    invoke-static {v3, v6}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v6}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto :goto_43
+    goto :goto_40
 
-    .line 574
-    :cond_6f
-    aget-object v3, v15, v8
+    :cond_71
+    const/4 v13, 0x0
+
+    if-eqz v26, :cond_72
+
+    .line 591
+    aget-object v3, v15, v13
+
+    const/16 v17, 0x1
+
+    aget-object v4, v15, v17
+
+    const/4 v7, 0x2
+
+    new-array v6, v7, [Ljava/lang/Object;
+
+    aput-object v3, v6, v13
+
+    aput-object v4, v6, v17
+
+    const v3, 0x7f0fe34c
+
+    invoke-static {v3, v6}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v3
+
+    goto :goto_40
+
+    .line 592
+    :cond_72
+    aget-object v3, v15, v13
 
     const/4 v14, 0x1
 
     new-array v4, v14, [Ljava/lang/Object;
 
-    aput-object v3, v4, v8
+    aput-object v3, v4, v13
 
-    const v3, 0x7f0fe3b9
+    const v3, 0x7f0fe34b
 
-    invoke-static {v3, v4}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v4}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto :goto_43
+    goto :goto_40
 
-    .line 575
+    .line 593
     :sswitch_87
     const-string v3, "CHAT_RETURNED"
 
@@ -12882,14 +13000,14 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    .line 576
+    .line 594
     const-string v3, "NotificationGroupAddSelf"
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v8
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -12899,23 +13017,25 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v8
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe37c
+    const v4, 0x7f0fe30e
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    :goto_43
+    :goto_40
     move/from16 v8, v27
 
-    :goto_44
+    :goto_41
     move/from16 v15, v29
 
-    move-object/from16 v30, v62
+    move-object/from16 v30, v53
+
+    move-object/from16 v13, v62
 
     const/4 v9, 0x0
 
@@ -12923,17 +13043,20 @@
 
     const/16 v32, 0x0
 
-    goto :goto_42
+    :goto_42
+    move-object/from16 v29, v3
 
-    :goto_45
+    goto/16 :goto_3f
+
+    :goto_43
     move/from16 v10, v27
 
-    :goto_46
+    :goto_44
     move-object/from16 v8, v36
 
     goto/16 :goto_9
 
-    .line 577
+    .line 595
     :sswitch_88
     const-string v3, "ENCRYPTED_MESSAGE"
 
@@ -12941,115 +13064,125 @@
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
-    const v3, 0x7f0fce3e
+    const v3, 0x7f0fcda4
 
-    .line 578
-    invoke-static {v3}, Ls76;->L0(I)Ljava/lang/String;
+    .line 596
+    invoke-static {v3}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    const v4, 0x7f0fda56
+    const v4, 0x7f0fd9e7
 
-    .line 579
-    invoke-static {v4}, Ls76;->L0(I)Ljava/lang/String;
+    .line 597
+    invoke-static {v4}, Lx96;->L0(I)Ljava/lang/String;
 
-    move-result-object v13
-    :try_end_3e
-    .catchall {:try_start_3e .. :try_end_3e} :catchall_2
+    move-result-object v53
+    :try_end_42
+    .catchall {:try_start_42 .. :try_end_42} :catchall_2
 
-    move-object/from16 v30, v13
-
+    :goto_45
     move/from16 v8, v27
 
+    :goto_46
     move/from16 v15, v29
 
-    goto/16 :goto_41
+    move-object/from16 v30, v53
 
-    .line 580
+    move-object/from16 v13, v62
+
+    const/4 v9, 0x0
+
+    const/4 v10, 0x0
+
+    const/16 v32, 0x1
+
+    goto :goto_42
+
+    .line 598
     :sswitch_89
-    :try_start_3f
+    :try_start_43
     const-string v3, "CONF_CALL_MISSED"
 
     invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_71
+    if-eqz v3, :cond_74
 
     move-object/from16 v4, v32
 
     move-object/from16 v3, v82
 
-    .line 581
+    .line 599
     invoke-virtual {v3, v4}, Lorg/json/JSONObject;->getLong(Ljava/lang/String;)J
 
     move-result-wide v3
 
-    .line 582
+    .line 600
     sget-object v6, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
-    :try_end_3f
-    .catchall {:try_start_3f .. :try_end_3f} :catchall_4
+    :try_end_43
+    .catchall {:try_start_43 .. :try_end_43} :catchall_4
 
     move/from16 v8, v27
 
-    :try_start_40
+    :try_start_44
     invoke-static {v6, v8, v3, v4}, Lorg/telegram/messenger/voip/VoIPGroupNotification;->hideByCallId(Landroid/content/Context;IJ)V
 
     const/4 v14, 0x1
 
-    .line 583
+    .line 601
     aget-object v3, v15, v14
 
     invoke-static {v3}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v3
 
-    if-gtz v3, :cond_70
+    if-gtz v3, :cond_73
 
-    const/4 v12, 0x0
+    const/4 v13, 0x0
 
-    .line 584
-    aget-object v3, v15, v12
+    .line 602
+    aget-object v3, v15, v13
 
     new-array v4, v14, [Ljava/lang/Object;
 
-    aput-object v3, v4, v12
+    aput-object v3, v4, v13
 
-    const v3, 0x7f0fe3d3
+    const v3, 0x7f0fe365
 
-    invoke-static {v3, v4}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v4}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto :goto_44
+    goto :goto_41
 
-    .line 585
-    :cond_70
+    .line 603
+    :cond_73
     const-string v4, "NotificationActionMissedCallConferenceOther"
 
-    const/4 v12, 0x0
+    const/4 v13, 0x0
 
-    aget-object v6, v15, v12
+    aget-object v6, v15, v13
 
     const/4 v14, 0x1
 
     new-array v7, v14, [Ljava/lang/Object;
 
-    aput-object v6, v7, v12
+    aput-object v6, v7, v13
 
-    invoke-static {v3, v4, v7}, Ls76;->J(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v4, v7}, Lx96;->J(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto :goto_44
+    goto :goto_41
 
-    :cond_71
+    :cond_74
     :goto_47
     move/from16 v8, v27
 
-    :cond_72
+    :cond_75
     move-object/from16 v3, v81
 
     const/4 v9, 0x0
@@ -13059,14 +13192,14 @@
     :sswitch_8a
     move/from16 v8, v27
 
-    .line 586
+    .line 604
     const-string v3, "ENCRYPTION_ACCEPT"
 
     invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_72
+    if-eqz v3, :cond_75
 
     goto/16 :goto_48
 
@@ -13079,159 +13212,159 @@
 
     move-result v3
 
-    if-eqz v3, :cond_72
+    if-eqz v3, :cond_75
 
-    .line 587
+    .line 605
     const-string v3, "NotificationMessageVideo"
 
-    const/4 v12, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v12
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v12
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0fe325
+    const v4, 0x7f0fe2b7
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 588
-    invoke-static/range {v72 .. v72}, Ls76;->L0(I)Ljava/lang/String;
+    .line 606
+    invoke-static/range {v72 .. v72}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3d
+    goto/16 :goto_3e
 
     :sswitch_8c
     move/from16 v8, v27
 
-    .line 589
+    .line 607
     const-string v3, "MESSAGE_STORY"
 
     invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_72
+    if-eqz v3, :cond_75
 
-    .line 590
+    .line 608
     const-string v3, "NotificationStory"
 
-    const/4 v12, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v12
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v12
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0fe316
+    const v4, 0x7f0fe2a8
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 591
-    invoke-static/range {v71 .. v71}, Ls76;->L0(I)Ljava/lang/String;
+    .line 609
+    invoke-static/range {v71 .. v71}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3d
+    goto/16 :goto_3e
 
     :sswitch_8d
     move/from16 v8, v27
 
-    .line 592
+    .line 610
     const-string v3, "MESSAGE_ROUND"
 
     invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_72
+    if-eqz v3, :cond_75
 
-    .line 593
+    .line 611
     const-string v3, "NotificationMessageRound"
 
-    const/4 v12, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v12
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v12
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0fe339
+    const v4, 0x7f0fe2cb
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 594
-    invoke-static/range {v70 .. v70}, Ls76;->L0(I)Ljava/lang/String;
+    .line 612
+    invoke-static/range {v70 .. v70}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3d
+    goto/16 :goto_3e
 
     :sswitch_8e
     move/from16 v8, v27
 
-    .line 595
+    .line 613
     const-string v3, "MESSAGE_PHOTO"
 
     invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_72
+    if-eqz v3, :cond_75
 
-    .line 596
+    .line 614
     const-string v3, "NotificationMessagePhoto"
 
-    const/4 v12, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v12
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v12
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0fe33d
+    const v4, 0x7f0fe2cf
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 597
-    invoke-static/range {v69 .. v69}, Ls76;->L0(I)Ljava/lang/String;
+    .line 615
+    invoke-static/range {v69 .. v69}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3d
+    goto/16 :goto_3e
 
     :sswitch_8f
     move/from16 v8, v27
 
-    .line 598
+    .line 616
     const-string v3, "MESSAGE_MUTED"
 
     invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_72
+    if-eqz v3, :cond_75
 
     :goto_48
     goto/16 :goto_38
@@ -13245,50 +13378,50 @@
 
     move-result v3
 
-    if-eqz v3, :cond_72
+    if-eqz v3, :cond_75
 
-    const/4 v12, 0x0
+    const/4 v13, 0x0
 
-    .line 599
-    aget-object v3, v15, v12
+    .line 617
+    aget-object v3, v15, v13
 
     const/4 v14, 0x1
 
     new-array v4, v14, [Ljava/lang/Object;
 
-    aput-object v3, v4, v12
+    aput-object v3, v4, v13
 
-    const v3, 0x7f0fe369
+    const v3, 0x7f0fe2fb
 
-    invoke-static {v3, v4}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v4}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 600
-    invoke-static/range {v68 .. v68}, Ls76;->L0(I)Ljava/lang/String;
+    .line 618
+    invoke-static/range {v68 .. v68}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3d
+    goto/16 :goto_3e
 
     :sswitch_91
     move/from16 v8, v27
 
-    .line 601
+    .line 619
     const-string v3, "MESSAGE_RECURRING_PAY"
 
     invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_72
+    if-eqz v3, :cond_75
 
-    .line 602
+    .line 620
     const-string v3, "NotificationMessageRecurringPay"
 
-    const/4 v12, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v12
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -13298,41 +13431,41 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v12
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe33a
+    const v4, 0x7f0fe2cc    # 1.912572E38f
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 603
-    invoke-static/range {v73 .. v73}, Ls76;->L0(I)Ljava/lang/String;
+    .line 621
+    invoke-static/range {v73 .. v73}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3d
+    goto/16 :goto_3e
 
     :sswitch_92
     move/from16 v8, v27
 
-    .line 604
+    .line 622
     const-string v3, "CHAT_MESSAGES"
 
     invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_72
+    if-eqz v3, :cond_75
 
-    .line 605
+    .line 623
     const-string v3, "NotificationGroupAlbum"
 
-    const/4 v12, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v12
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -13342,60 +13475,60 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v12
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe37a
+    const v4, 0x7f0fe30c
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_40
+    goto/16 :goto_46
 
     :sswitch_93
     move/from16 v8, v27
 
-    .line 606
+    .line 624
     const-string v3, "PINNED_PAID_MEDIA"
 
     invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_72
+    if-eqz v3, :cond_75
 
     const/4 v14, 0x1
 
-    .line 607
+    .line 625
     aget-object v3, v15, v14
 
     invoke-static {v3}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v3
 
-    const/4 v12, 0x0
+    const/4 v13, 0x0
 
-    .line 608
-    aget-object v4, v15, v12
+    .line 626
+    aget-object v4, v15, v13
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v12
+    aput-object v4, v6, v13
 
-    invoke-static {v3, v10, v6}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v10, v6}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v4
 
-    .line 609
-    aget-object v6, v15, v12
+    .line 627
+    aget-object v6, v15, v13
 
     new-array v7, v14, [Ljava/lang/Object;
 
-    aput-object v6, v7, v12
+    aput-object v6, v7, v13
 
-    invoke-static {v3, v10, v7}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v10, v7}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
@@ -13404,21 +13537,21 @@
     :sswitch_94
     move/from16 v8, v27
 
-    .line 610
+    .line 628
     const-string v3, "CHAT_VOICECHAT_START"
 
     invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_72
+    if-eqz v3, :cond_75
 
-    .line 611
+    .line 629
     const-string v3, "NotificationGroupCreatedCall"
 
-    const/4 v12, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v12
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -13428,36 +13561,36 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v12
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe379
+    const v4, 0x7f0fe30b
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_44
+    goto/16 :goto_41
 
     :sswitch_95
     move/from16 v8, v27
 
-    .line 612
+    .line 630
     const-string v3, "CHAT_REQ_JOINED"
 
     invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_72
+    if-eqz v3, :cond_75
 
-    .line 613
+    .line 631
     const-string v3, "UserAcceptedToGroupPushWithGroup"
 
-    const/4 v12, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v12
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -13467,47 +13600,47 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v12
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fd243
+    const v4, 0x7f0fd1af
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_44
+    goto/16 :goto_41
 
     :sswitch_96
     move/from16 v8, v27
 
-    .line 614
+    .line 632
     const-string v3, "CHAT_MESSAGE_GIVEAWAY_STARS"
 
     invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
-    :try_end_40
-    .catchall {:try_start_40 .. :try_end_40} :catchall_3
+    :try_end_44
+    .catchall {:try_start_44 .. :try_end_44} :catchall_3
 
-    if-eqz v3, :cond_72
+    if-eqz v3, :cond_75
 
     const/16 v25, 0x2
 
-    .line 615
-    :try_start_41
+    .line 633
+    :try_start_45
     aget-object v3, v15, v25
 
     invoke-static {v3}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v3
-    :try_end_41
-    .catch Ljava/lang/Exception; {:try_start_41 .. :try_end_41} :catch_2
-    .catchall {:try_start_41 .. :try_end_41} :catchall_3
+    :try_end_45
+    .catch Ljava/lang/Exception; {:try_start_45 .. :try_end_45} :catch_2
+    .catchall {:try_start_45 .. :try_end_45} :catchall_3
 
     :goto_49
-    const/4 v12, 0x0
+    const/4 v9, 0x0
 
     goto :goto_4a
 
@@ -13516,18 +13649,18 @@
 
     goto :goto_49
 
-    .line 616
+    .line 634
     :goto_4a
-    :try_start_42
-    aget-object v4, v15, v12
+    :try_start_46
+    aget-object v4, v15, v9
 
     const/16 v17, 0x1
 
     aget-object v6, v15, v17
 
-    new-array v7, v12, [Ljava/lang/Object;
+    new-array v7, v9, [Ljava/lang/Object;
 
-    invoke-static {v3, v13, v7}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v13, v7}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -13537,49 +13670,49 @@
 
     const/4 v10, 0x4
 
-    new-array v9, v10, [Ljava/lang/Object;
+    new-array v10, v10, [Ljava/lang/Object;
 
-    aput-object v4, v9, v12
+    aput-object v4, v10, v9
 
     const/16 v17, 0x1
 
-    aput-object v6, v9, v17
+    aput-object v6, v10, v17
 
     const/16 v25, 0x2
 
-    aput-object v3, v9, v25
+    aput-object v3, v10, v25
 
-    aput-object v7, v9, v24
+    aput-object v7, v10, v24
 
-    const v3, 0x7f0fe365
+    const v3, 0x7f0fe2f7
 
-    invoke-static {v3, v9}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v10}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 617
-    invoke-static/range {v79 .. v79}, Ls76;->L0(I)Ljava/lang/String;
+    .line 635
+    invoke-static/range {v79 .. v79}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3d
+    goto/16 :goto_3e
 
     :sswitch_97
     move/from16 v8, v27
 
-    .line 618
+    .line 636
     const-string v3, "CHAT_MESSAGE_TODO_APPEND"
 
     invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_72
+    if-eqz v3, :cond_75
 
-    const/4 v12, 0x0
+    const/4 v13, 0x0
 
-    .line 619
-    aget-object v3, v15, v12
+    .line 637
+    aget-object v3, v15, v13
 
     const/16 v17, 0x1
 
@@ -13593,38 +13726,38 @@
 
     new-array v7, v9, [Ljava/lang/Object;
 
-    aput-object v3, v7, v12
+    aput-object v3, v7, v13
 
     aput-object v4, v7, v17
 
     aput-object v6, v7, v25
 
-    const v3, 0x7f0fe348
+    const v3, 0x7f0fe2da
 
-    invoke-static {v3, v7}, Ls76;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v3, v7}, Lx96;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_44
+    goto/16 :goto_41
 
     :sswitch_98
     move/from16 v8, v27
 
-    .line 620
+    .line 638
     const-string v3, "CHAT_JOINED"
 
     invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_72
+    if-eqz v3, :cond_75
 
-    .line 621
+    .line 639
     const-string v3, "NotificationGroupAddSelfMega"
 
-    const/4 v12, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v12
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -13634,36 +13767,36 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v12
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe37b
+    const v4, 0x7f0fe30d
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_44
+    goto/16 :goto_41
 
     :sswitch_99
     move/from16 v8, v27
 
-    .line 622
+    .line 640
     const-string v3, "CHAT_ADD_MEMBER"
 
     invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_72
+    if-eqz v3, :cond_75
 
-    .line 623
+    .line 641
     const-string v3, "NotificationGroupAddMember"
 
-    const/4 v12, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v12
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -13677,156 +13810,156 @@
 
     new-array v9, v9, [Ljava/lang/Object;
 
-    aput-object v4, v9, v12
+    aput-object v4, v9, v13
 
     aput-object v6, v9, v17
 
     aput-object v7, v9, v25
 
-    const v4, 0x7f0fe37d
+    const v4, 0x7f0fe30f
 
-    invoke-static {v4, v3, v9}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v9}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_44
+    goto/16 :goto_41
 
     :sswitch_9a
     move/from16 v8, v27
 
-    .line 624
+    .line 642
     const-string v3, "CHANNEL_MESSAGE_GIF"
 
     invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_72
+    if-eqz v3, :cond_75
 
-    .line 625
+    .line 643
     const-string v3, "ChannelMessageGIF"
 
-    const/4 v12, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v12
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v12
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0ff58f
+    const v4, 0x7f0ff56d
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 626
-    invoke-static/range {v66 .. v66}, Ls76;->L0(I)Ljava/lang/String;
+    .line 644
+    invoke-static/range {v66 .. v66}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3d
+    goto/16 :goto_3e
 
     :sswitch_9b
     move/from16 v8, v27
 
-    .line 627
+    .line 645
     const-string v3, "CHANNEL_MESSAGE_GEO"
 
     invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_72
+    if-eqz v3, :cond_75
 
-    .line 628
+    .line 646
     const-string v3, "ChannelMessageMap"
 
-    const/4 v12, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v12
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v12
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0ff58d
+    const v4, 0x7f0ff56b
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 629
-    invoke-static/range {v65 .. v65}, Ls76;->L0(I)Ljava/lang/String;
+    .line 647
+    invoke-static/range {v65 .. v65}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3d
+    goto/16 :goto_3e
 
     :sswitch_9c
     move/from16 v8, v27
 
-    .line 630
+    .line 648
     const-string v3, "CHANNEL_MESSAGE_DOC"
 
     invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_72
+    if-eqz v3, :cond_75
 
-    .line 631
+    .line 649
     const-string v3, "ChannelMessageDocument"
 
-    const/4 v12, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v12
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v12
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0ff591
+    const v4, 0x7f0ff56f
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 632
-    invoke-static/range {v64 .. v64}, Ls76;->L0(I)Ljava/lang/String;
+    .line 650
+    invoke-static/range {v64 .. v64}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3d
+    goto/16 :goto_3e
 
     :sswitch_9d
     move/from16 v8, v27
 
-    .line 633
+    .line 651
     const-string v4, "CHANNEL_MESSAGE_VIDEOS"
 
     invoke-virtual {v5, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v4
 
-    if-eqz v4, :cond_72
+    if-eqz v4, :cond_75
 
-    const/4 v12, 0x0
+    const/4 v13, 0x0
 
-    .line 634
-    aget-object v4, v15, v12
+    .line 652
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
     aget-object v6, v15, v17
 
-    invoke-static {v6}, Lorg/telegram/messenger/Utilities;->z(Ljava/lang/CharSequence;)Ljava/lang/Integer;
+    invoke-static {v6}, Lorg/telegram/messenger/Utilities;->A(Ljava/lang/CharSequence;)Ljava/lang/Integer;
 
     move-result-object v6
 
@@ -13834,9 +13967,9 @@
 
     move-result v6
 
-    new-array v9, v12, [Ljava/lang/Object;
+    new-array v9, v13, [Ljava/lang/Object;
 
-    invoke-static {v6, v7, v9}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v6, v7, v9}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v6
 
@@ -13844,40 +13977,40 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v12
+    aput-object v4, v7, v13
 
     const/16 v17, 0x1
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0ff590
+    const v4, 0x7f0ff56e
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_40
+    goto/16 :goto_46
 
     :sswitch_9e
     move-object/from16 v4, v16
 
     move/from16 v8, v27
 
-    .line 635
+    .line 653
     const-string v3, "MESSAGE_STICKER"
 
     invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_72
+    if-eqz v3, :cond_75
 
-    .line 636
+    .line 654
     array-length v3, v15
 
     const/4 v14, 0x1
 
-    if-le v3, v14, :cond_73
+    if-le v3, v14, :cond_76
 
     aget-object v3, v15, v14
 
@@ -13885,14 +14018,14 @@
 
     move-result v3
 
-    if-nez v3, :cond_73
+    if-nez v3, :cond_76
 
-    .line 637
+    .line 655
     const-string v3, "NotificationMessageStickerEmoji"
 
-    const/4 v12, 0x0
+    const/4 v13, 0x0
 
-    aget-object v6, v15, v12
+    aget-object v6, v15, v13
 
     aget-object v7, v15, v14
 
@@ -13900,17 +14033,17 @@
 
     new-array v9, v9, [Ljava/lang/Object;
 
-    aput-object v6, v9, v12
+    aput-object v6, v9, v13
 
     aput-object v7, v9, v14
 
-    const v6, 0x7f0fe32f
+    const v6, 0x7f0fe2c1
 
-    invoke-static {v6, v3, v9}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v6, v3, v9}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 638
+    .line 656
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
@@ -13921,7 +14054,7 @@
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static/range {v83 .. v83}, Ls76;->L0(I)Ljava/lang/String;
+    invoke-static/range {v83 .. v83}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v4
 
@@ -13931,54 +14064,54 @@
 
     move-result-object v3
 
-    goto/16 :goto_3d
+    goto/16 :goto_3e
 
-    .line 639
-    :cond_73
+    .line 657
+    :cond_76
     const-string v3, "NotificationMessageSticker"
 
-    const/4 v12, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v12
+    aget-object v4, v15, v13
 
     const/4 v14, 0x1
 
     new-array v6, v14, [Ljava/lang/Object;
 
-    aput-object v4, v6, v12
+    aput-object v4, v6, v13
 
-    const v4, 0x7f0fe330
+    const v4, 0x7f0fe2c2
 
-    invoke-static {v4, v3, v6}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v6}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 640
-    invoke-static/range {v83 .. v83}, Ls76;->L0(I)Ljava/lang/String;
+    .line 658
+    invoke-static/range {v83 .. v83}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3d
+    goto/16 :goto_3e
 
     :sswitch_9f
     move/from16 v8, v27
 
-    .line 641
+    .line 659
     const-string v3, "CHAT_CREATED"
 
     invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_72
+    if-eqz v3, :cond_75
 
-    .line 642
+    .line 660
     :goto_4b
     const-string v3, "NotificationInvitedToGroup"
 
-    const/4 v12, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v12
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -13988,36 +14121,36 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v12
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0fe36c
+    const v4, 0x7f0fe2fe
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_44
+    goto/16 :goto_41
 
     :sswitch_a0
     move/from16 v8, v27
 
-    .line 643
+    .line 661
     const-string v3, "CHANNEL_MESSAGE_CONTACT"
 
     invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_72
+    if-eqz v3, :cond_75
 
-    .line 644
+    .line 662
     const-string v3, "ChannelMessageContact2"
 
-    const/4 v12, 0x0
+    const/4 v13, 0x0
 
-    aget-object v4, v15, v12
+    aget-object v4, v15, v13
 
     const/16 v17, 0x1
 
@@ -14027,36 +14160,36 @@
 
     new-array v7, v7, [Ljava/lang/Object;
 
-    aput-object v4, v7, v12
+    aput-object v4, v7, v13
 
     aput-object v6, v7, v17
 
-    const v4, 0x7f0ff592
+    const v4, 0x7f0ff570
 
-    invoke-static {v4, v3, v7}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v7}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 645
-    invoke-static/range {v57 .. v57}, Ls76;->L0(I)Ljava/lang/String;
+    .line 663
+    invoke-static/range {v57 .. v57}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto/16 :goto_3d
+    goto/16 :goto_3e
 
     :sswitch_a1
     move/from16 v8, v27
 
-    .line 646
+    .line 664
     const-string v3, "MESSAGE_GAME_SCORE"
 
     invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_74
+    if-eqz v3, :cond_77
 
-    .line 647
+    .line 665
     :goto_4c
     const-string v3, "NotificationMessageGameScored"
 
@@ -14082,9 +14215,9 @@
 
     aput-object v7, v10, v25
 
-    const v4, 0x7f0fe35f
+    const v4, 0x7f0fe2f1
 
-    invoke-static {v4, v3, v10}, Ls76;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v10}, Lx96;->Y(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -14092,7 +14225,9 @@
 
     move/from16 v15, v29
 
-    move-object/from16 v30, v62
+    move-object/from16 v30, v53
+
+    move-object/from16 v13, v62
 
     const/4 v10, 0x0
 
@@ -14101,9 +14236,9 @@
     :goto_4d
     move v10, v8
 
-    goto/16 :goto_46
+    goto/16 :goto_44
 
-    :cond_74
+    :cond_77
     const/4 v9, 0x0
 
     move-object/from16 v3, v81
@@ -14117,17 +14252,17 @@
 
     const/4 v9, 0x0
 
-    .line 648
+    .line 666
     invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v4
 
-    if-eqz v4, :cond_75
+    if-eqz v4, :cond_78
 
-    const v4, 0x7f0fd57b
+    const v4, 0x7f0fd4e9
 
-    .line 649
-    invoke-static {v4}, Ls76;->L0(I)Ljava/lang/String;
+    .line 667
+    invoke-static {v4}, Lx96;->L0(I)Ljava/lang/String;
 
     move-result-object v4
 
@@ -14137,20 +14272,22 @@
 
     move/from16 v15, v38
 
-    move-object/from16 v30, v62
+    move-object/from16 v30, v53
+
+    move-object/from16 v13, v62
 
     const/4 v10, 0x0
 
     goto :goto_50
 
-    .line 650
-    :cond_75
+    .line 668
+    :cond_78
     :goto_4e
-    sget-boolean v4, Lcy0;->a:Z
+    sget-boolean v4, Luy0;->a:Z
 
-    if-eqz v4, :cond_76
+    if-eqz v4, :cond_79
 
-    .line 651
+    .line 669
     new-instance v4, Ljava/lang/StringBuilder;
 
     invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
@@ -14165,15 +14302,17 @@
 
     move-result-object v4
 
-    invoke-static {v4}, Lf84;->l(Ljava/lang/String;)V
+    invoke-static {v4}, Lu94;->l(Ljava/lang/String;)V
 
-    :cond_76
+    :cond_79
     :goto_4f
     move/from16 v32, v9
 
     move/from16 v15, v29
 
-    move-object/from16 v30, v62
+    move-object/from16 v30, v53
+
+    move-object/from16 v13, v62
 
     const/4 v10, 0x0
 
@@ -14181,7 +14320,7 @@
 
     goto :goto_50
 
-    :cond_77
+    :cond_7a
     move-object/from16 v80, v4
 
     move-object v3, v6
@@ -14202,7 +14341,7 @@
 
     const/4 v9, 0x0
 
-    .line 652
+    .line 670
     invoke-static {v5, v15}, Lorg/telegram/messenger/PushListenerController;->getReactedText(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v4
@@ -14211,19 +14350,21 @@
 
     move/from16 v15, v29
 
-    move-object/from16 v30, v62
+    move-object/from16 v30, v53
+
+    move-object/from16 v13, v62
 
     const/4 v10, 0x0
 
     goto/16 :goto_2d
 
-    .line 653
+    .line 671
     :goto_50
-    sget-boolean v4, Lcy0;->a:Z
+    sget-boolean v4, Luy0;->a:Z
 
-    if-eqz v4, :cond_78
+    if-eqz v4, :cond_7b
 
-    .line 654
+    .line 672
     new-instance v4, Ljava/lang/StringBuilder;
 
     invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
@@ -14254,24 +14395,24 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->b(Ljava/lang/String;)V
 
     goto :goto_51
 
-    :cond_78
+    :cond_7b
     move-wide/from16 v6, v45
 
     :goto_51
-    if-eqz v29, :cond_90
+    if-eqz v29, :cond_93
 
-    .line 655
+    .line 673
     const-string v0, "REACT_STORY"
 
     invoke-virtual {v5, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v0
 
-    if-nez v0, :cond_79
+    if-nez v0, :cond_7c
 
     const-string v0, "REACT_STORY_HIDDEN"
 
@@ -14279,64 +14420,66 @@
 
     move-result v0
 
-    if-nez v0, :cond_79
+    if-nez v0, :cond_7c
 
     move v0, v9
 
     goto :goto_52
 
-    :cond_79
+    :cond_7c
     const/4 v0, 0x1
 
-    .line 656
+    .line 674
     :goto_52
     new-instance v4, Lorg/telegram/tgnet/TLRPC$TL_message;
 
     invoke-direct {v4}, Lorg/telegram/tgnet/TLRPC$TL_message;-><init>()V
 
-    if-eqz v0, :cond_7a
+    if-eqz v0, :cond_7d
 
-    if-lez v15, :cond_7a
+    if-lez v15, :cond_7d
 
     neg-int v15, v15
 
-    .line 657
-    :cond_7a
+    .line 675
+    :cond_7d
     iput v15, v4, Lorg/telegram/tgnet/TLRPC$Message;->id:I
 
     move-wide/from16 v11, v43
 
-    .line 658
+    .line 676
     iput-wide v11, v4, Lorg/telegram/tgnet/TLRPC$Message;->random_id:J
 
-    if-nez v10, :cond_7b
+    if-nez v10, :cond_7e
 
     move-object/from16 v10, v29
 
-    .line 659
-    :cond_7b
+    .line 677
+    :cond_7e
     iput-object v10, v4, Lorg/telegram/tgnet/TLRPC$Message;->message:Ljava/lang/String;
 
-    .line 660
+    .line 678
     div-long v10, p2, v18
 
     long-to-int v10, v10
 
     iput v10, v4, Lorg/telegram/tgnet/TLRPC$Message;->date:I
 
-    if-eqz v58, :cond_7c
+    if-eqz v58, :cond_7f
 
-    .line 661
-    new-instance v10, Lorg/telegram/tgnet/TLRPC$TL_messageActionPinMessage;
+    .line 679
+    new-instance v10, Lg2c;
 
-    invoke-direct {v10}, Lorg/telegram/tgnet/TLRPC$TL_messageActionPinMessage;-><init>()V
+    .line 680
+    invoke-direct {v10}, Lzzb;-><init>()V
 
-    iput-object v10, v4, Lorg/telegram/tgnet/TLRPC$Message;->action:Lorg/telegram/tgnet/TLRPC$MessageAction;
+    .line 681
+    iput-object v10, v4, Lorg/telegram/tgnet/TLRPC$Message;->action:Lzzb;
 
-    :cond_7c
-    if-eqz v34, :cond_7d
+    :cond_7f
+    if-eqz v34, :cond_80
 
-    .line 662
+    .line 682
     iget v10, v4, Lorg/telegram/tgnet/TLRPC$Message;->flags:I
 
     const/high16 v11, -0x80000000
@@ -14345,194 +14488,206 @@
 
     iput v10, v4, Lorg/telegram/tgnet/TLRPC$Message;->flags:I
 
-    .line 663
-    :cond_7d
+    .line 683
+    :cond_80
     iput-wide v6, v4, Lorg/telegram/tgnet/TLRPC$Message;->dialog_id:J
 
     const-wide/16 v22, 0x0
 
     cmp-long v10, v41, v22
 
-    if-eqz v10, :cond_7e
+    if-eqz v10, :cond_81
 
-    .line 664
-    new-instance v10, Lorg/telegram/tgnet/TLRPC$TL_peerChannel;
+    .line 684
+    new-instance v10, Lh7c;
 
-    invoke-direct {v10}, Lorg/telegram/tgnet/TLRPC$TL_peerChannel;-><init>()V
+    .line 685
+    invoke-direct {v10}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
-    iput-object v10, v4, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    .line 686
+    iput-object v10, v4, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lu6c;
 
     move-wide/from16 v11, v41
 
-    .line 665
-    iput-wide v11, v10, Lorg/telegram/tgnet/TLRPC$Peer;->channel_id:J
+    .line 687
+    iput-wide v11, v10, Lu6c;->channel_id:J
 
     move/from16 v27, v8
 
-    move-wide/from16 v12, v53
+    move-wide/from16 v11, v54
 
     goto :goto_53
 
-    :cond_7e
+    :cond_81
     const-wide/16 v22, 0x0
 
-    cmp-long v10, v53, v22
+    cmp-long v10, v54, v22
 
-    if-eqz v10, :cond_7f
+    if-eqz v10, :cond_82
 
-    .line 666
-    new-instance v10, Lorg/telegram/tgnet/TLRPC$TL_peerChat;
+    .line 688
+    new-instance v10, Lj7c;
 
-    invoke-direct {v10}, Lorg/telegram/tgnet/TLRPC$TL_peerChat;-><init>()V
+    .line 689
+    invoke-direct {v10}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
-    iput-object v10, v4, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    .line 690
+    iput-object v10, v4, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lu6c;
 
-    move-wide/from16 v12, v53
+    move-wide/from16 v11, v54
 
-    .line 667
-    iput-wide v12, v10, Lorg/telegram/tgnet/TLRPC$Peer;->chat_id:J
+    .line 691
+    iput-wide v11, v10, Lu6c;->chat_id:J
 
     move/from16 v27, v8
 
     goto :goto_53
 
-    :cond_7f
-    move-wide/from16 v12, v53
+    :cond_82
+    move-wide/from16 v11, v54
 
-    .line 668
-    new-instance v10, Lorg/telegram/tgnet/TLRPC$TL_peerUser;
+    .line 692
+    new-instance v10, Ll7c;
 
-    invoke-direct {v10}, Lorg/telegram/tgnet/TLRPC$TL_peerUser;-><init>()V
+    .line 693
+    invoke-direct {v10}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
-    iput-object v10, v4, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lorg/telegram/tgnet/TLRPC$Peer;
-    :try_end_42
-    .catchall {:try_start_42 .. :try_end_42} :catchall_3
+    .line 694
+    iput-object v10, v4, Lorg/telegram/tgnet/TLRPC$Message;->peer_id:Lu6c;
+    :try_end_46
+    .catchall {:try_start_46 .. :try_end_46} :catchall_3
 
     move/from16 v27, v8
 
     move-wide/from16 v8, v39
 
-    .line 669
-    :try_start_43
-    iput-wide v8, v10, Lorg/telegram/tgnet/TLRPC$Peer;->user_id:J
+    .line 695
+    :try_start_47
+    iput-wide v8, v10, Lu6c;->user_id:J
 
-    .line 670
+    .line 696
     :goto_53
     iget v8, v4, Lorg/telegram/tgnet/TLRPC$Message;->flags:I
 
     or-int/lit16 v8, v8, 0x100
 
     iput v8, v4, Lorg/telegram/tgnet/TLRPC$Message;->flags:I
-    :try_end_43
-    .catchall {:try_start_43 .. :try_end_43} :catchall_4
+    :try_end_47
+    .catchall {:try_start_47 .. :try_end_47} :catchall_4
 
     const-wide/16 v22, 0x0
 
     cmp-long v8, v49, v22
 
-    if-eqz v8, :cond_80
+    if-eqz v8, :cond_83
 
-    .line 671
-    :try_start_44
-    new-instance v8, Lorg/telegram/tgnet/TLRPC$TL_peerChat;
+    .line 697
+    :try_start_48
+    new-instance v8, Lj7c;
 
-    invoke-direct {v8}, Lorg/telegram/tgnet/TLRPC$TL_peerChat;-><init>()V
+    .line 698
+    invoke-direct {v8}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
-    iput-object v8, v4, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    .line 699
+    iput-object v8, v4, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lu6c;
 
-    .line 672
-    iput-wide v12, v8, Lorg/telegram/tgnet/TLRPC$Peer;->chat_id:J
+    .line 700
+    iput-wide v11, v8, Lu6c;->chat_id:J
 
     goto :goto_54
 
-    :cond_80
+    :cond_83
     const-wide/16 v22, 0x0
 
     cmp-long v8, v76, v22
 
-    if-eqz v8, :cond_81
+    if-eqz v8, :cond_84
 
-    .line 673
-    new-instance v8, Lorg/telegram/tgnet/TLRPC$TL_peerChannel;
+    .line 701
+    new-instance v8, Lh7c;
 
-    invoke-direct {v8}, Lorg/telegram/tgnet/TLRPC$TL_peerChannel;-><init>()V
+    .line 702
+    invoke-direct {v8}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
-    iput-object v8, v4, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    .line 703
+    iput-object v8, v4, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lu6c;
 
     move-wide/from16 v9, v76
 
-    .line 674
-    iput-wide v9, v8, Lorg/telegram/tgnet/TLRPC$Peer;->channel_id:J
+    .line 704
+    iput-wide v9, v8, Lu6c;->channel_id:J
 
     goto :goto_54
 
-    :cond_81
-    if-eqz v31, :cond_82
+    :cond_84
+    if-eqz v31, :cond_85
 
-    .line 675
-    new-instance v8, Lorg/telegram/tgnet/TLRPC$TL_peerUser;
+    .line 705
+    new-instance v8, Ll7c;
 
-    invoke-direct {v8}, Lorg/telegram/tgnet/TLRPC$TL_peerUser;-><init>()V
+    .line 706
+    invoke-direct {v8}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
-    iput-object v8, v4, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    .line 707
+    iput-object v8, v4, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lu6c;
 
     move-wide/from16 v9, v47
 
-    .line 676
-    iput-wide v9, v8, Lorg/telegram/tgnet/TLRPC$Peer;->user_id:J
-    :try_end_44
-    .catchall {:try_start_44 .. :try_end_44} :catchall_2
+    .line 708
+    iput-wide v9, v8, Lu6c;->user_id:J
+    :try_end_48
+    .catchall {:try_start_48 .. :try_end_48} :catchall_2
 
     goto :goto_54
 
     :catchall_2
     move-exception v0
 
-    goto/16 :goto_45
+    goto/16 :goto_43
 
-    .line 677
-    :cond_82
-    :try_start_45
-    iput-object v10, v4, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lorg/telegram/tgnet/TLRPC$Peer;
+    .line 709
+    :cond_85
+    :try_start_49
+    iput-object v10, v4, Lorg/telegram/tgnet/TLRPC$Message;->from_id:Lu6c;
 
     :goto_54
-    if-nez v51, :cond_83
+    if-nez v51, :cond_86
 
-    if-nez v58, :cond_83
+    if-nez v58, :cond_86
 
     const/4 v8, 0x0
 
     goto :goto_55
 
-    :cond_83
+    :cond_86
     const/4 v8, 0x1
 
-    .line 678
+    .line 710
     :goto_55
     iput-boolean v8, v4, Lorg/telegram/tgnet/TLRPC$Message;->mentioned:Z
 
     move/from16 v8, v74
 
-    .line 679
+    .line 711
     iput-boolean v8, v4, Lorg/telegram/tgnet/TLRPC$Message;->silent:Z
 
-    move/from16 v8, v55
+    move/from16 v8, v35
 
-    .line 680
+    .line 712
     iput-boolean v8, v4, Lorg/telegram/tgnet/TLRPC$Message;->from_scheduled:Z
 
-    .line 681
-    new-instance v26, Lw07;
+    .line 713
+    new-instance v26, Lh27;
 
     move-object/from16 v28, v4
 
-    move-object/from16 v31, v35
+    move-object/from16 v31, v13
 
     move/from16 v35, v52
 
-    invoke-direct/range {v26 .. v35}, Lw07;-><init>(ILorg/telegram/tgnet/TLRPC$Message;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZZZZ)V
-    :try_end_45
-    .catchall {:try_start_45 .. :try_end_45} :catchall_4
+    invoke-direct/range {v26 .. v35}, Lh27;-><init>(ILorg/telegram/tgnet/TLRPC$Message;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZZZZ)V
+    :try_end_49
+    .catchall {:try_start_49 .. :try_end_49} :catchall_4
 
     move-object/from16 v9, v26
 
@@ -14540,18 +14695,20 @@
 
     move-object/from16 v4, v28
 
-    if-eqz v37, :cond_84
+    if-eqz v37, :cond_87
 
-    .line 682
-    :try_start_46
-    new-instance v10, Lorg/telegram/tgnet/TLRPC$TL_messageReplyHeader;
+    .line 714
+    :try_start_4a
+    iget-object v10, v9, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
-    invoke-direct {v10}, Lorg/telegram/tgnet/TLRPC$TL_messageReplyHeader;-><init>()V
+    new-instance v11, Lorg/telegram/tgnet/TLRPC$TL_messageReplyHeader;
 
-    iput-object v10, v4, Lorg/telegram/tgnet/TLRPC$Message;->reply_to:Lorg/telegram/tgnet/TLRPC$MessageReplyHeader;
+    invoke-direct {v11}, Lorg/telegram/tgnet/TLRPC$TL_messageReplyHeader;-><init>()V
 
-    .line 683
-    iget-object v10, v9, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
+    iput-object v11, v10, Lorg/telegram/tgnet/TLRPC$Message;->reply_to:Lorg/telegram/tgnet/TLRPC$MessageReplyHeader;
+
+    .line 715
+    iget-object v10, v9, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     iget-object v10, v10, Lorg/telegram/tgnet/TLRPC$Message;->reply_to:Lorg/telegram/tgnet/TLRPC$MessageReplyHeader;
 
@@ -14561,23 +14718,23 @@
 
     move/from16 v11, v37
 
-    .line 684
+    .line 716
     iput v11, v10, Lorg/telegram/tgnet/TLRPC$MessageReplyHeader;->reply_to_top_id:I
 
-    .line 685
-    :cond_84
-    iput-boolean v0, v9, Lw07;->J:Z
+    .line 717
+    :cond_87
+    iput-boolean v0, v9, Lh27;->J:Z
 
-    if-nez v0, :cond_86
+    if-nez v0, :cond_89
 
     move-object/from16 v0, v67
 
-    .line 686
+    .line 718
     invoke-virtual {v5, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
     move-result v0
 
-    if-nez v0, :cond_85
+    if-nez v0, :cond_88
 
     move-object/from16 v0, v63
 
@@ -14585,74 +14742,74 @@
 
     move-result v0
 
-    if-eqz v0, :cond_86
+    if-eqz v0, :cond_89
 
-    :cond_85
+    :cond_88
     const/4 v0, 0x1
 
     goto :goto_56
 
-    :cond_86
+    :cond_89
     const/4 v0, 0x0
 
     :goto_56
-    iput-boolean v0, v9, Lw07;->I:Z
+    iput-boolean v0, v9, Lh27;->I:Z
 
-    .line 687
+    .line 719
     invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v0
 
-    if-nez v0, :cond_87
+    if-nez v0, :cond_8a
 
     invoke-virtual {v5, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v0
 
-    if-nez v0, :cond_87
+    if-nez v0, :cond_8a
 
     const/4 v13, 0x0
 
     goto :goto_57
 
-    :cond_87
+    :cond_8a
     const/4 v13, 0x1
 
     :goto_57
-    iput-boolean v13, v9, Lw07;->K:Z
+    iput-boolean v13, v9, Lh27;->K:Z
 
-    .line 688
+    .line 720
     invoke-virtual {v5, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v0
 
-    iput-boolean v0, v9, Lw07;->N:Z
+    iput-boolean v0, v9, Lh27;->N:Z
 
-    .line 689
+    .line 721
     const-string v0, "MESSAGE_STORY_MENTION"
 
     invoke-virtual {v5, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v0
 
-    iput-boolean v0, v9, Lw07;->L:Z
+    iput-boolean v0, v9, Lh27;->L:Z
 
-    .line 690
+    .line 722
     invoke-virtual {v5, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v0
 
-    iput-boolean v0, v9, Lw07;->M:Z
+    iput-boolean v0, v9, Lh27;->M:Z
 
-    .line 691
+    .line 723
     new-instance v0, Ljava/util/ArrayList;
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    .line 692
+    .line 724
     invoke-virtual {v0, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 693
+    .line 725
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -14669,45 +14826,45 @@
 
     move-result-object v1
 
-    invoke-static {v1}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v1}, Lu94;->b(Ljava/lang/String;)V
 
-    .line 694
-    iget-boolean v1, v9, Lw07;->J:Z
+    .line 726
+    iget-boolean v1, v9, Lh27;->J:Z
 
-    if-nez v1, :cond_88
+    if-nez v1, :cond_8b
 
-    iget-boolean v1, v9, Lw07;->I:Z
+    iget-boolean v1, v9, Lh27;->I:Z
 
-    if-nez v1, :cond_88
+    if-nez v1, :cond_8b
 
-    iget-boolean v1, v9, Lw07;->L:Z
+    iget-boolean v1, v9, Lh27;->L:Z
 
-    if-nez v1, :cond_88
+    if-nez v1, :cond_8b
 
-    iget-boolean v1, v9, Lw07;->K:Z
+    iget-boolean v1, v9, Lh27;->K:Z
 
-    if-nez v1, :cond_88
+    if-nez v1, :cond_8b
 
-    iget-boolean v1, v9, Lw07;->M:Z
+    iget-boolean v1, v9, Lh27;->M:Z
 
-    if-nez v1, :cond_88
+    if-nez v1, :cond_8b
 
-    if-nez v51, :cond_88
+    if-nez v51, :cond_8b
 
-    if-nez v58, :cond_88
+    if-nez v58, :cond_8b
 
-    if-lez v15, :cond_88
+    if-lez v15, :cond_8b
 
-    .line 695
-    new-instance v1, Lvv8;
+    .line 727
+    new-instance v1, Lgx8;
 
-    invoke-direct {v1, v8, v6, v7, v15}, Lvv8;-><init>(IJI)V
+    invoke-direct {v1, v8, v6, v7, v15}, Lgx8;-><init>(IJI)V
 
-    invoke-static {v1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v1}, Lgm;->h3(Ljava/lang/Runnable;)V
 
-    .line 696
-    :cond_88
-    invoke-static {v8}, Lxm7;->n(I)Lxm7;
+    .line 728
+    :cond_8b
+    invoke-static {v8}, Lwo7;->n(I)Lwo7;
 
     move-result-object v1
 
@@ -14715,37 +14872,37 @@
 
     const/4 v14, 0x1
 
-    invoke-virtual {v1, v0, v14, v14, v2}, Lxm7;->K(Ljava/util/ArrayList;ZZLjava/util/concurrent/CountDownLatch;)V
+    invoke-virtual {v1, v0, v14, v14, v2}, Lwo7;->K(Ljava/util/ArrayList;ZZLjava/util/concurrent/CountDownLatch;)V
 
     goto/16 :goto_5d
 
-    :cond_89
+    :cond_8c
     move/from16 v8, v27
 
     move-object/from16 v4, v32
 
-    .line 697
+    .line 729
     const-string v0, "CONF_CALL_MISSED"
 
     invoke-virtual {v0, v5}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
     move-result v0
 
-    if-eqz v0, :cond_90
+    if-eqz v0, :cond_93
 
-    .line 698
+    .line 730
     invoke-virtual {v3, v4}, Lorg/json/JSONObject;->getLong(Ljava/lang/String;)J
 
     move-result-wide v0
 
-    .line 699
+    .line 731
     sget-object v2, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
 
     invoke-static {v2, v8, v0, v1}, Lorg/telegram/messenger/voip/VoIPGroupNotification;->hideByCallId(Landroid/content/Context;IJ)V
 
     goto/16 :goto_5c
 
-    :cond_8a
+    :cond_8d
     move-wide v6, v14
 
     move-object v15, v4
@@ -14754,30 +14911,30 @@
 
     goto/16 :goto_13
 
-    .line 700
+    .line 732
     :goto_58
     invoke-virtual {v3, v4}, Lorg/json/JSONObject;->getLong(Ljava/lang/String;)J
 
     move-result-wide v31
 
-    .line 701
+    .line 733
     invoke-virtual {v3, v15}, Lorg/json/JSONObject;->getInt(Ljava/lang/String;)I
 
     move-result v33
 
-    .line 702
+    .line 734
     invoke-virtual {v12, v13}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
 
     move-result v0
 
-    if-eqz v0, :cond_8b
+    if-eqz v0, :cond_8e
 
-    .line 703
+    .line 735
     invoke-virtual {v12, v13}, Lorg/json/JSONObject;->getJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
 
     move-result-object v0
 
-    .line 704
+    .line 736
     invoke-virtual {v0}, Lorg/json/JSONArray;->length()I
 
     move-result v1
@@ -14787,9 +14944,9 @@
     const/4 v13, 0x0
 
     :goto_59
-    if-ge v13, v1, :cond_8c
+    if-ge v13, v1, :cond_8f
 
-    .line 705
+    .line 737
     invoke-virtual {v0, v13}, Lorg/json/JSONArray;->getString(I)Ljava/lang/String;
 
     move-result-object v3
@@ -14800,47 +14957,47 @@
 
     goto :goto_59
 
-    :cond_8b
+    :cond_8e
     const/4 v2, 0x0
 
-    .line 706
-    :cond_8c
+    .line 738
+    :cond_8f
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v0
 
     sub-long v0, v0, p2
 
-    invoke-static {v8}, Ld97;->s1(I)Ld97;
+    invoke-static {v8}, Lra7;->w1(I)Lra7;
 
     move-result-object v3
 
-    iget v3, v3, Ld97;->c3:I
+    iget v3, v3, Lra7;->f3:I
 
     int-to-long v3, v3
 
     cmp-long v0, v0, v3
 
-    if-gez v0, :cond_8e
+    if-gez v0, :cond_91
 
-    .line 707
+    .line 739
     sget-object v26, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
 
-    if-eqz v2, :cond_8d
+    if-eqz v2, :cond_90
 
     array-length v0, v2
 
-    const/4 v9, 0x2
+    const/4 v3, 0x2
 
-    if-le v0, v9, :cond_8d
+    if-le v0, v3, :cond_90
 
-    aget-object v10, v2, v9
+    aget-object v10, v2, v3
 
     move-object/from16 v30, v10
 
     goto :goto_5a
 
-    :cond_8d
+    :cond_90
     const/16 v30, 0x0
 
     :goto_5a
@@ -14849,56 +15006,56 @@
     invoke-virtual {v0, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v34
-    :try_end_46
-    .catchall {:try_start_46 .. :try_end_46} :catchall_3
+    :try_end_4a
+    .catchall {:try_start_4a .. :try_end_4a} :catchall_3
 
     move-wide/from16 v28, v6
 
     move/from16 v27, v8
 
-    :try_start_47
+    :try_start_4b
     invoke-static/range {v26 .. v34}, Lorg/telegram/messenger/voip/VoIPGroupNotification;->request(Landroid/content/Context;IJLjava/lang/String;JIZ)V
-    :try_end_47
-    .catchall {:try_start_47 .. :try_end_47} :catchall_4
+    :try_end_4b
+    .catchall {:try_start_4b .. :try_end_4b} :catchall_4
 
     move/from16 v8, v27
 
     goto :goto_5c
 
-    :cond_8e
+    :cond_91
     move/from16 v0, v33
 
-    .line 708
-    :try_start_48
+    .line 740
+    :try_start_4c
     sget-object v1, Lorg/telegram/messenger/a;->b:Landroid/content/Context;
 
     invoke-static {v1, v8, v0}, Lorg/telegram/messenger/voip/VoIPGroupNotification;->hide(Landroid/content/Context;II)V
 
     goto :goto_5c
 
-    :cond_8f
+    :cond_92
     :goto_5b
     move/from16 v8, v27
 
-    .line 709
-    :cond_90
+    .line 741
+    :cond_93
     :goto_5c
     sget-object v0, Lorg/telegram/messenger/PushListenerController;->countDownLatch:Ljava/util/concurrent/CountDownLatch;
 
     invoke-virtual {v0}, Ljava/util/concurrent/CountDownLatch;->countDown()V
 
-    .line 710
+    .line 742
     :goto_5d
     invoke-static {v8}, Lorg/telegram/tgnet/ConnectionsManager;->onInternalPushReceived(I)V
 
-    .line 711
+    .line 743
     invoke-static {v8}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
 
     move-result-object v0
 
     invoke-virtual {v0}, Lorg/telegram/tgnet/ConnectionsManager;->resumeNetworkMaybe()V
-    :try_end_48
-    .catchall {:try_start_48 .. :try_end_48} :catchall_3
+    :try_end_4c
+    .catchall {:try_start_4c .. :try_end_4c} :catchall_3
 
     goto :goto_63
 
@@ -14927,7 +15084,7 @@
 
     move-object/from16 v36, v8
 
-    goto/16 :goto_46
+    goto/16 :goto_44
 
     :catchall_7
     move-exception v0
@@ -14963,36 +15120,36 @@
     goto :goto_60
 
     :goto_61
-    if-eq v10, v1, :cond_91
+    if-eq v10, v1, :cond_94
 
-    .line 712
+    .line 744
     invoke-static {v10}, Lorg/telegram/tgnet/ConnectionsManager;->onInternalPushReceived(I)V
 
-    .line 713
+    .line 745
     invoke-static {v10}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
 
     move-result-object v1
 
     invoke-virtual {v1}, Lorg/telegram/tgnet/ConnectionsManager;->resumeNetworkMaybe()V
 
-    .line 714
+    .line 746
     sget-object v1, Lorg/telegram/messenger/PushListenerController;->countDownLatch:Ljava/util/concurrent/CountDownLatch;
 
     invoke-virtual {v1}, Ljava/util/concurrent/CountDownLatch;->countDown()V
 
     goto :goto_62
 
-    .line 715
-    :cond_91
+    .line 747
+    :cond_94
     invoke-static {}, Lorg/telegram/messenger/PushListenerController;->onDecryptError()V
 
-    .line 716
+    .line 748
     :goto_62
-    sget-boolean v1, Lcy0;->a:Z
+    sget-boolean v1, Luy0;->a:Z
 
-    if-eqz v1, :cond_92
+    if-eqz v1, :cond_95
 
-    .line 717
+    .line 749
     new-instance v1, Ljava/lang/StringBuilder;
 
     const-string v2, "error in loc_key = "
@@ -15011,13 +15168,13 @@
 
     move-result-object v1
 
-    invoke-static {v1}, Lf84;->d(Ljava/lang/String;)V
+    invoke-static {v1}, Lu94;->d(Ljava/lang/String;)V
 
-    .line 718
-    :cond_92
-    invoke-static {v0}, Lf84;->f(Ljava/lang/Throwable;)V
+    .line 750
+    :cond_95
+    invoke-static {v0}, Lu94;->f(Ljava/lang/Throwable;)V
 
-    :cond_93
+    :cond_96
     :goto_63
     return-void
 
@@ -15197,7 +15354,7 @@
     .locals 7
 
     .line 1
-    sget-boolean v0, Lcy0;->a:Z
+    sget-boolean v0, Luy0;->a:Z
 
     .line 2
     .line 3
@@ -15236,7 +15393,7 @@
     move-result-object v0
 
     .line 22
-    invoke-static {v0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 23
     .line 24
@@ -15247,7 +15404,7 @@
     .line 26
     .line 27
     .line 28
-    sget-boolean v0, Lcy0;->a:Z
+    sget-boolean v0, Luy0;->a:Z
 
     .line 29
     .line 30
@@ -15286,17 +15443,17 @@
     move-result-object v0
 
     .line 49
-    invoke-static {v0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {v0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 50
     .line 51
     .line 52
     :cond_1
-    sget-object v0, Lorg/telegram/messenger/Utilities;->d:Lhk3;
+    sget-object v0, Lorg/telegram/messenger/Utilities;->d:Lwl3;
 
     .line 53
     .line 54
-    new-instance v1, Lwv8;
+    new-instance v1, Lhx8;
 
     .line 55
     .line 56
@@ -15312,12 +15469,12 @@
     move-wide v4, p2
 
     .line 60
-    invoke-direct/range {v1 .. v6}, Lwv8;-><init>(Ljava/lang/String;Ljava/lang/String;JB)V
+    invoke-direct/range {v1 .. v6}, Lhx8;-><init>(Ljava/lang/String;Ljava/lang/String;JB)V
 
     .line 61
     .line 62
     .line 63
-    invoke-virtual {v0, v1}, Lhk3;->b(Ljava/lang/Runnable;)V
+    invoke-virtual {v0, v1}, Lwl3;->b(Ljava/lang/Runnable;)V
 
     .line 64
     .line 65
@@ -15329,7 +15486,7 @@
     .locals 0
 
     .line 1
-    invoke-static {p0}, Ld97;->s1(I)Ld97;
+    invoke-static {p0}, Lra7;->w1(I)Lra7;
 
     .line 2
     .line 3
@@ -15337,7 +15494,7 @@
     move-result-object p0
 
     .line 5
-    invoke-virtual {p0, p1, p2}, Ld97;->l4(ILjava/lang/String;)V
+    invoke-virtual {p0, p1, p2}, Lra7;->r4(ILjava/lang/String;)V
 
     .line 6
     .line 7
@@ -15345,11 +15502,11 @@
     return-void
 .end method
 
-.method private static synthetic lambda$sendRegistrationToServer$1(Ljava/lang/String;I)V
+.method private static lambda$sendRegistrationToServer$1(Ljava/lang/String;I)V
     .locals 12
 
     .line 1
-    sget-object v0, Lgba;->g:Ljava/lang/String;
+    sget-object v0, Lgca;->g:Ljava/lang/String;
 
     .line 2
     .line 3
@@ -15362,7 +15519,7 @@
 
     .line 7
     .line 8
-    sget-wide v0, Lgba;->h:J
+    sget-wide v0, Lgca;->h:J
 
     .line 9
     .line 10
@@ -15384,7 +15541,7 @@
 
     .line 17
     .line 18
-    sget-wide v5, Lgba;->i:J
+    sget-wide v5, Lgca;->i:J
 
     .line 19
     .line 20
@@ -15396,7 +15553,7 @@
 
     .line 23
     .line 24
-    sget-boolean v0, Lgba;->j:Z
+    sget-boolean v0, Lgca;->j:Z
 
     .line 25
     .line 26
@@ -15404,7 +15561,7 @@
 
     .line 27
     .line 28
-    sget-object v0, Lgba;->f:Ljava/lang/String;
+    sget-object v0, Lgca;->f:Ljava/lang/String;
 
     .line 29
     .line 30
@@ -15421,7 +15578,7 @@
     .line 35
     .line 36
     :cond_0
-    sput-boolean v4, Lgba;->j:Z
+    sput-boolean v4, Lgca;->j:Z
 
     .line 37
     .line 38
@@ -15436,11 +15593,11 @@
 
     .line 41
     :goto_0
-    sput-object p0, Lgba;->f:Ljava/lang/String;
+    sput-object p0, Lgca;->f:Ljava/lang/String;
 
     .line 42
     .line 43
-    sput p1, Lgba;->e:I
+    sput p1, Lgca;->e:I
 
     .line 44
     .line 45
@@ -15455,7 +15612,7 @@
 
     .line 48
     .line 49
-    invoke-static {v5}, Le7c;->h(I)Le7c;
+    invoke-static {v5}, Lsue;->h(I)Lsue;
 
     .line 50
     .line 51
@@ -15463,16 +15620,16 @@
     move-result-object v6
 
     .line 53
-    iput-boolean v4, v6, Le7c;->d:Z
+    iput-boolean v4, v6, Lsue;->d:Z
 
     .line 54
     .line 55
-    invoke-virtual {v6, v4}, Le7c;->u(Z)V
+    invoke-virtual {v6, v4}, Lsue;->u(Z)V
 
     .line 56
     .line 57
     .line 58
-    invoke-virtual {v6}, Le7c;->e()J
+    invoke-virtual {v6}, Lsue;->e()J
 
     .line 59
     .line 60
@@ -15512,32 +15669,32 @@
     .line 75
     .line 76
     :goto_2
-    new-instance v6, Lorg/telegram/tgnet/TLRPC$TL_help_saveAppLog;
+    new-instance v6, Lzjd;
 
     .line 77
     .line 78
-    invoke-direct {v6}, Lorg/telegram/tgnet/TLRPC$TL_help_saveAppLog;-><init>()V
+    invoke-direct {v6}, Lzjd;-><init>()V
 
     .line 79
     .line 80
     .line 81
-    new-instance v7, Lorg/telegram/tgnet/TLRPC$TL_inputAppEvent;
+    new-instance v7, Lnqb;
 
     .line 82
     .line 83
-    invoke-direct {v7}, Lorg/telegram/tgnet/TLRPC$TL_inputAppEvent;-><init>()V
+    invoke-direct {v7}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 84
     .line 85
     .line 86
-    sget-wide v8, Lgba;->h:J
+    sget-wide v8, Lgca;->h:J
 
     .line 87
     .line 88
     long-to-double v8, v8
 
     .line 89
-    iput-wide v8, v7, Lorg/telegram/tgnet/TLRPC$TL_inputAppEvent;->time:D
+    iput-wide v8, v7, Lnqb;->time:D
 
     .line 90
     .line 91
@@ -15553,28 +15710,28 @@
     move-result-object v8
 
     .line 97
-    iput-object v8, v7, Lorg/telegram/tgnet/TLRPC$TL_inputAppEvent;->type:Ljava/lang/String;
+    iput-object v8, v7, Lnqb;->type:Ljava/lang/String;
 
     .line 98
     .line 99
-    iput-wide v2, v7, Lorg/telegram/tgnet/TLRPC$TL_inputAppEvent;->peer:J
+    iput-wide v2, v7, Lnqb;->peer:J
 
     .line 100
     .line 101
-    new-instance v8, Lorg/telegram/tgnet/TLRPC$TL_jsonNull;
+    new-instance v8, Lsyb;
 
     .line 102
     .line 103
-    invoke-direct {v8}, Lorg/telegram/tgnet/TLRPC$TL_jsonNull;-><init>()V
+    invoke-direct {v8}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 104
     .line 105
     .line 106
-    iput-object v8, v7, Lorg/telegram/tgnet/TLRPC$TL_inputAppEvent;->data:Lorg/telegram/tgnet/TLRPC$JSONValue;
+    iput-object v8, v7, Lnqb;->data:Lpyb;
 
     .line 107
     .line 108
-    iget-object v8, v6, Lorg/telegram/tgnet/TLRPC$TL_help_saveAppLog;->events:Ljava/util/ArrayList;
+    iget-object v8, v6, Lzjd;->events:Ljava/util/ArrayList;
 
     .line 109
     .line 110
@@ -15583,23 +15740,23 @@
     .line 111
     .line 112
     .line 113
-    new-instance v7, Lorg/telegram/tgnet/TLRPC$TL_inputAppEvent;
+    new-instance v7, Lnqb;
 
     .line 114
     .line 115
-    invoke-direct {v7}, Lorg/telegram/tgnet/TLRPC$TL_inputAppEvent;-><init>()V
+    invoke-direct {v7}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 116
     .line 117
     .line 118
-    sget-wide v8, Lgba;->i:J
+    sget-wide v8, Lgca;->i:J
 
     .line 119
     .line 120
     long-to-double v8, v8
 
     .line 121
-    iput-wide v8, v7, Lorg/telegram/tgnet/TLRPC$TL_inputAppEvent;->time:D
+    iput-wide v8, v7, Lnqb;->time:D
 
     .line 122
     .line 123
@@ -15615,39 +15772,39 @@
     move-result-object v0
 
     .line 129
-    iput-object v0, v7, Lorg/telegram/tgnet/TLRPC$TL_inputAppEvent;->type:Ljava/lang/String;
+    iput-object v0, v7, Lnqb;->type:Ljava/lang/String;
 
     .line 130
     .line 131
-    sget-wide v8, Lgba;->i:J
+    sget-wide v8, Lgca;->i:J
 
     .line 132
     .line 133
-    sget-wide v10, Lgba;->h:J
+    sget-wide v10, Lgca;->h:J
 
     .line 134
     .line 135
     sub-long/2addr v8, v10
 
     .line 136
-    iput-wide v8, v7, Lorg/telegram/tgnet/TLRPC$TL_inputAppEvent;->peer:J
+    iput-wide v8, v7, Lnqb;->peer:J
 
     .line 137
     .line 138
-    new-instance v0, Lorg/telegram/tgnet/TLRPC$TL_jsonNull;
+    new-instance v0, Lsyb;
 
     .line 139
     .line 140
-    invoke-direct {v0}, Lorg/telegram/tgnet/TLRPC$TL_jsonNull;-><init>()V
+    invoke-direct {v0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 141
     .line 142
     .line 143
-    iput-object v0, v7, Lorg/telegram/tgnet/TLRPC$TL_inputAppEvent;->data:Lorg/telegram/tgnet/TLRPC$JSONValue;
+    iput-object v0, v7, Lnqb;->data:Lpyb;
 
     .line 144
     .line 145
-    iget-object v0, v6, Lorg/telegram/tgnet/TLRPC$TL_help_saveAppLog;->events:Ljava/util/ArrayList;
+    iget-object v0, v6, Lzjd;->events:Ljava/util/ArrayList;
 
     .line 146
     .line 147
@@ -15656,11 +15813,11 @@
     .line 148
     .line 149
     .line 150
-    sput-boolean v1, Lgba;->j:Z
+    sput-boolean v1, Lgca;->j:Z
 
     .line 151
     .line 152
-    invoke-static {}, Lgba;->y()V
+    invoke-static {}, Lgca;->A()V
 
     .line 153
     .line 154
@@ -15676,7 +15833,7 @@
     const/4 v7, 0x0
 
     .line 160
-    invoke-virtual {v0, v6, v7}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/RequestDelegate;)I
+    invoke-virtual {v0, v6, v7}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLMethod;Lorg/telegram/tgnet/RequestDelegate;)I
 
     .line 161
     .line 162
@@ -15685,7 +15842,7 @@
 
     .line 164
     :cond_3
-    new-instance v6, Lot;
+    new-instance v6, Lhu;
 
     .line 165
     .line 166
@@ -15693,12 +15850,12 @@
 
     .line 167
     .line 168
-    invoke-direct {v6, v5, p1, p0, v7}, Lot;-><init>(IILjava/lang/Object;B)V
+    invoke-direct {v6, v5, p1, p0, v7}, Lhu;-><init>(IILjava/lang/Object;B)V
 
     .line 169
     .line 170
     .line 171
-    invoke-static {v6}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v6}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 172
     .line 173
@@ -15731,7 +15888,7 @@
 
     .line 4
     .line 5
-    invoke-static {v0}, Le7c;->h(I)Le7c;
+    invoke-static {v0}, Lsue;->h(I)Lsue;
 
     .line 6
     .line 7
@@ -15739,7 +15896,7 @@
     move-result-object v1
 
     .line 9
-    invoke-virtual {v1}, Le7c;->o()Z
+    invoke-virtual {v1}, Lsue;->o()Z
 
     .line 10
     .line 11
@@ -15821,7 +15978,7 @@
 
     .line 11
     :goto_1
-    sget-boolean p0, Lcy0;->a:Z
+    sget-boolean p0, Luy0;->a:Z
 
     .line 12
     .line 13
@@ -15841,7 +15998,7 @@
     move-result-object p0
 
     .line 21
-    invoke-static {p0}, Lf84;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lu94;->b(Ljava/lang/String;)V
 
     .line 22
     .line 23
@@ -15852,7 +16009,7 @@
     .line 25
     .line 26
     .line 27
-    new-instance v0, Lwv8;
+    new-instance v0, Lhx8;
 
     .line 28
     .line 29
@@ -15865,12 +16022,12 @@
     move-wide v3, p2
 
     .line 32
-    invoke-direct/range {v0 .. v5}, Lwv8;-><init>(Ljava/lang/String;Ljava/lang/String;JB)V
+    invoke-direct/range {v0 .. v5}, Lhx8;-><init>(Ljava/lang/String;Ljava/lang/String;JB)V
 
     .line 33
     .line 34
     .line 35
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 36
     .line 37
@@ -15888,7 +16045,7 @@
     .line 42
     .line 43
     :catchall_0
-    sget-boolean p0, Lcy0;->a:Z
+    sget-boolean p0, Luy0;->a:Z
 
     .line 44
     .line 45
@@ -15899,20 +16056,20 @@
     .locals 2
 
     .line 1
-    sget-object v0, Lorg/telegram/messenger/Utilities;->d:Lhk3;
+    sget-object v0, Lorg/telegram/messenger/Utilities;->d:Lwl3;
 
     .line 2
     .line 3
-    new-instance v1, Lbq7;
+    new-instance v1, Les7;
 
     .line 4
     .line 5
-    invoke-direct {v1, p1, p0}, Lbq7;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, p1, p0}, Les7;-><init>(Ljava/lang/String;I)V
 
     .line 6
     .line 7
     .line 8
-    invoke-virtual {v0, v1}, Lhk3;->b(Ljava/lang/Runnable;)V
+    invoke-virtual {v0, v1}, Lwl3;->b(Ljava/lang/Runnable;)V
 
     .line 9
     .line 10

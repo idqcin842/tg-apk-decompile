@@ -1,30 +1,37 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class vob {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: a */
-    public float f76554a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public class vob extends uob {
+    public static final int constructor = 1767755842;
 
-    /* renamed from: b */
-    public float f76555b;
+    @Override // org.telegram.tgnet.TLObject
+    public String getName() {
+        return "exportedNoPaidMessagesToken";
+    }
 
-    /* renamed from: c */
-    public float f76556c;
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.token = inputSerializedData.readString(z);
+        this.url = inputSerializedData.readString(z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.expires = inputSerializedData.readInt32(z);
+        }
+    }
 
-    /* renamed from: d */
-    public float f76557d;
-
-    /* renamed from: e */
-    public float f76558e;
-
-    /* renamed from: f */
-    public float f76559f;
-
-    /* renamed from: g */
-    public float f76560g;
-
-    /* renamed from: h */
-    public float f76561h;
+    @Override // org.telegram.tgnet.TLObject
+    public void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(constructor);
+        outputSerializedData.writeInt32(this.flags);
+        outputSerializedData.writeString(this.token);
+        outputSerializedData.writeString(this.url);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeInt32(this.expires);
+        }
+    }
 }

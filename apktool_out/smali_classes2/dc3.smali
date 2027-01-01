@@ -1,19 +1,19 @@
 .class public final synthetic Ldc3;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Llb7;
+.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lgf3;
+.field public final synthetic b:Lmc3;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lgf3;B)V
+.method public synthetic constructor <init>(Lmc3;B)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Ldc3;->b:Lgf3;
+    iput-object p1, p0, Ldc3;->b:Lmc3;
 
     .line 4
     .line 5
@@ -35,145 +35,127 @@
 
 
 # virtual methods
-.method public final a(I)V
-    .locals 4
+.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
+    .locals 1
 
     .line 1
     iget-byte v0, p0, Ldc3;->a:B
 
     .line 2
     .line 3
-    const-string v1, "askAboutContacts"
+    iget-object p0, p0, Ldc3;->b:Lmc3;
 
     .line 4
     .line 5
-    const/4 v2, 0x1
-
-    .line 6
-    const/4 v3, 0x0
-
-    .line 7
-    iget-object p0, p0, Ldc3;->b:Lgf3;
-
-    .line 8
-    .line 9
     packed-switch v0, :pswitch_data_0
 
+    .line 6
+    .line 7
+    .line 8
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+
+    .line 9
     .line 10
     .line 11
+    move-result-object p1
+
     .line 12
-    if-nez p1, :cond_0
+    check-cast p1, Ljava/lang/Float;
 
     .line 13
     .line 14
-    move v2, v3
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
 
     .line 15
-    :cond_0
-    iput-boolean v2, p0, Lgf3;->W1:Z
-
     .line 16
     .line 17
-    invoke-static {}, Ld97;->f1()Landroid/content/SharedPreferences;
+    move-result p1
 
     .line 18
+    iput p1, p0, Lmc3;->C4:F
+
     .line 19
     .line 20
-    move-result-object p1
+    invoke-virtual {p0}, Lmc3;->invalidate()V
 
     .line 21
-    invoke-interface {p1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
-
     .line 22
     .line 23
+    return-void
+
     .line 24
-    move-result-object p1
+    :pswitch_0
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
     .line 25
-    iget-boolean v0, p0, Lgf3;->W1:Z
-
     .line 26
     .line 27
-    invoke-interface {p1, v1, v0}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
-
-    .line 28
-    .line 29
-    .line 30
     move-result-object p1
 
-    .line 31
-    invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->commit()Z
+    .line 28
+    check-cast p1, Ljava/lang/Float;
 
+    .line 29
+    .line 30
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+
+    .line 31
     .line 32
     .line 33
+    move-result p1
+
     .line 34
-    invoke-virtual {p0, v3}, Lgf3;->B2(Z)V
+    iput p1, p0, Lmc3;->a4:F
 
     .line 35
     .line 36
+    invoke-virtual {p0}, Lmc3;->invalidate()V
+
     .line 37
+    .line 38
+    .line 39
     return-void
 
-    .line 38
-    :pswitch_0
-    if-nez p1, :cond_1
-
-    .line 39
     .line 40
-    move v2, v3
+    :pswitch_1
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
     .line 41
-    :cond_1
-    iput-boolean v2, p0, Lgf3;->W1:Z
-
     .line 42
     .line 43
-    invoke-static {}, Ld97;->f1()Landroid/content/SharedPreferences;
+    move-result-object p1
 
     .line 44
+    check-cast p1, Ljava/lang/Float;
+
     .line 45
     .line 46
-    move-result-object p1
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
 
     .line 47
-    invoke-interface {p1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
-
     .line 48
     .line 49
+    move-result p1
+
     .line 50
-    move-result-object p1
+    iput p1, p0, Lmc3;->Z3:F
 
     .line 51
-    iget-boolean v0, p0, Lgf3;->W1:Z
-
     .line 52
-    .line 53
-    invoke-interface {p1, v1, v0}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+    invoke-virtual {p0}, Lmc3;->invalidate()V
 
+    .line 53
     .line 54
     .line 55
-    .line 56
-    move-result-object p1
-
-    .line 57
-    invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->apply()V
-
-    .line 58
-    .line 59
-    .line 60
-    invoke-virtual {p0, v3}, Lgf3;->B2(Z)V
-
-    .line 61
-    .line 62
-    .line 63
     return-void
 
-    .line 64
+    .line 56
     nop
 
-    .line 65
+    .line 57
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

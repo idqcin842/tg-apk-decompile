@@ -1,31 +1,58 @@
 package p000;
 
-import java.util.ArrayList;
+import android.os.Bundle;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class sl4 implements rl4 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class sl4 implements Runnable {
 
     /* renamed from: a */
-    public final int f66949a;
+    public final /* synthetic */ byte f69813a;
 
     /* renamed from: b */
-    public final /* synthetic */ ul4 f66950b;
+    public final /* synthetic */ mje f69814b;
 
-    public sl4(ul4 ul4Var, int i) {
-        this.f66950b = ul4Var;
-        this.f66949a = i;
+    public /* synthetic */ sl4(mje mjeVar, byte b) {
+        this.f69813a = b;
+        this.f69814b = mjeVar;
     }
 
-    @Override // p000.rl4
-    /* renamed from: a */
-    public final boolean mo23642a(ArrayList arrayList, ArrayList arrayList2) {
-        ul4 ul4Var = this.f66950b;
-        qk4 qk4Var = ul4Var.f73656z;
-        int i = this.f66949a;
-        if (qk4Var == null || i >= 0 || !qk4Var.m22757l().m26866T(-1, 0)) {
-            return ul4Var.m26867U(arrayList, arrayList2, i, 1);
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f69813a;
+        mje mjeVar = this.f69814b;
+        switch (b) {
+            case 0:
+                if (mjeVar.getParentLayout() != null) {
+                    mjeVar.f44139L = true;
+                    Bundle bundle = new Bundle();
+                    bundle.putLong("chat_id", mjeVar.f44169a);
+                    pr1 pr1Var = new pr1(bundle);
+                    pr1Var.f60373Sa = true;
+                    mjeVar.presentFragment(pr1Var);
+                    break;
+                }
+                break;
+            case 1:
+                mjeVar.m16751G0();
+                mjeVar.m16755K0();
+                break;
+            case 2:
+                mjeVar.m16751G0();
+                break;
+            case 3:
+                mjeVar.m16768a1(true);
+                break;
+            case 4:
+                mjeVar.f44128E0 = null;
+                mjeVar.m16776h1(true, false);
+                break;
+            case 5:
+                mjeVar.finishPreviewFragment();
+                break;
+            default:
+                mjeVar.f44151R.postOnAnimation(new sl4(mjeVar, (byte) 2));
+                break;
         }
-        return false;
     }
 }

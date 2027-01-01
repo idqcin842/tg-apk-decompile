@@ -2,12 +2,12 @@ package org.webrtc;
 
 import org.webrtc.VideoProcessor;
 import org.webrtc.VideoSource;
-import p000.bx0;
-import p000.hv9;
-import p000.i18;
-import p000.pbc;
+import p000.bs9;
+import p000.eye;
+import p000.g38;
+import p000.rx0;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
 public class VideoSource extends MediaSource {
     private final CapturerObserver capturerObserver;
@@ -16,10 +16,10 @@ public class VideoSource extends MediaSource {
     private VideoProcessor videoProcessor;
     private final Object videoProcessorLock;
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     /* renamed from: org.webrtc.VideoSource$1 */
-    class C13871 implements CapturerObserver {
-        public C13871() {
+    class C13821 implements CapturerObserver {
+        public C13821() {
         }
 
         /* JADX INFO: Access modifiers changed from: private */
@@ -65,7 +65,7 @@ public class VideoSource extends MediaSource {
             VideoSource.this.runWithReference(new Runnable() { // from class: org.webrtc.j
                 @Override // java.lang.Runnable
                 public final void run() {
-                    VideoSource.C13871.this.lambda$onCapturerStarted$0(z);
+                    VideoSource.C13821.this.lambda$onCapturerStarted$0(z);
                 }
             });
         }
@@ -75,18 +75,18 @@ public class VideoSource extends MediaSource {
             VideoSource.this.runWithReference(new Runnable() { // from class: org.webrtc.k
                 @Override // java.lang.Runnable
                 public final void run() {
-                    VideoSource.C13871.this.lambda$onCapturerStopped$1();
+                    VideoSource.C13821.this.lambda$onCapturerStopped$1();
                 }
             });
         }
 
         @Override // org.webrtc.CapturerObserver
         public void onFrameCaptured(VideoFrame videoFrame) {
-            VideoSource.this.runWithReference(new RunnableC1395f(this, videoFrame, (byte) 1));
+            VideoSource.this.runWithReference(new RunnableC1390f(this, videoFrame, (byte) 1));
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public static class AspectRatio {
         public static final AspectRatio UNDEFINED = new AspectRatio(0, 0);
         public final int height;
@@ -101,7 +101,7 @@ public class VideoSource extends MediaSource {
     public VideoSource(long j) {
         super(j);
         this.videoProcessorLock = new Object();
-        this.capturerObserver = new C13871();
+        this.capturerObserver = new C13821();
         this.nativeAndroidVideoTrackSource = new NativeAndroidVideoTrackSource(j);
     }
 
@@ -122,7 +122,7 @@ public class VideoSource extends MediaSource {
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void lambda$setVideoProcessor$3(VideoFrame videoFrame) {
-        runWithReference(new pbc(this, videoFrame, (byte) 8));
+        runWithReference(new eye(this, videoFrame, (byte) 17));
     }
 
     public void adaptOutputFormat(int i, int i2, int i3, int i4, int i5) {
@@ -144,7 +144,7 @@ public class VideoSource extends MediaSource {
     }
 
     public void setIsScreencast(boolean z) {
-        runWithReference(new i18((byte) 24, (Object) this, z));
+        runWithReference(new g38((byte) 23, (Object) this, z));
     }
 
     public void setVideoProcessor(VideoProcessor videoProcessor) {
@@ -158,7 +158,7 @@ public class VideoSource extends MediaSource {
             }
             this.videoProcessor = videoProcessor;
             if (videoProcessor != null) {
-                videoProcessor.setSink(new bx0(this, (byte) 2));
+                videoProcessor.setSink(new rx0(this, (byte) 2));
                 if (this.isCapturerRunning) {
                     videoProcessor.onCapturerStarted(true);
                 }
@@ -173,6 +173,6 @@ public class VideoSource extends MediaSource {
     }
 
     public void adaptOutputFormat(AspectRatio aspectRatio, Integer num, AspectRatio aspectRatio2, Integer num2, Integer num3) {
-        runWithReference(new hv9((Object) this, (Object) aspectRatio, (Object) num, (Object) aspectRatio2, (Object) num2, (Object) num3, (byte) 13));
+        runWithReference(new bs9(this, aspectRatio, num, aspectRatio2, num2, num3, (byte) 15));
     }
 }

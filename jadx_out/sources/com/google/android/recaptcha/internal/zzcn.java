@@ -1,10 +1,10 @@
 package com.google.android.recaptcha.internal;
 
-import p000.eqb;
-import p000.v9b;
-import p000.ws6;
+import p000.fk6;
+import p000.hab;
+import p000.lbb;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class zzcn implements Comparable {
     private int zza;
@@ -12,7 +12,7 @@ public final class zzcn implements Comparable {
     private long zzc;
 
     public final String toString() {
-        return ws6.m29757o(v9b.m27387d(10, String.valueOf(this.zzb)), " us| #Usages: ", v9b.m27387d(5, String.valueOf(this.zza)), eqb.m6862l("avgExecutionTime: ", v9b.m27387d(10, String.valueOf(this.zzb / this.zza)), " us| maxExecutionTime: ", v9b.m27387d(10, String.valueOf(this.zzc)), " us| totalTime: "));
+        return fk6.m7176p(hab.m10299d(10, String.valueOf(this.zzb)), " us| #Usages: ", hab.m10299d(5, String.valueOf(this.zza)), lbb.m15368m("avgExecutionTime: ", hab.m10299d(10, String.valueOf(this.zzb / this.zza)), " us| maxExecutionTime: ", hab.m10299d(10, String.valueOf(this.zzc)), " us| totalTime: "));
     }
 
     @Override // java.lang.Comparable

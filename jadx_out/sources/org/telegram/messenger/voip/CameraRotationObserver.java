@@ -4,10 +4,10 @@ import android.view.WindowManager;
 import org.telegram.messenger.AbstractApplicationC1159a;
 import org.webrtc.CapturerObserver;
 import org.webrtc.VideoFrame;
-import p000.b66;
-import p000.zk7;
+import p000.h86;
+import p000.xm7;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 final class CameraRotationObserver implements CapturerObserver {
     private volatile boolean frontFacing;
@@ -20,17 +20,17 @@ final class CameraRotationObserver implements CapturerObserver {
     }
 
     private static int getDisplayRotation() {
-        int rotation = ((WindowManager) AbstractApplicationC1159a.f50188b.getSystemService("window")).getDefaultDisplay().getRotation();
+        int rotation = ((WindowManager) AbstractApplicationC1159a.f52044b.getSystemService("window")).getDefaultDisplay().getRotation();
         if (rotation == 1) {
             return 90;
         }
         if (rotation == 2) {
-            return zk7.f90556I2;
+            return xm7.f86536I2;
         }
         if (rotation != 3) {
             return 0;
         }
-        return zk7.f90796s4;
+        return xm7.f86780s4;
     }
 
     @Override // org.webrtc.CapturerObserver
@@ -69,7 +69,7 @@ final class CameraRotationObserver implements CapturerObserver {
             displayRotation = (360 - displayRotation) % 360;
         }
         synchronized (this) {
-            orientation = (b66.f4682N != null || (orientationHelper = this.orientationHelper) == null) ? 0 : orientationHelper.getOrientation();
+            orientation = (h86.f26159Q != null || (orientationHelper = this.orientationHelper) == null) ? 0 : orientationHelper.getOrientation();
         }
         OrientationHelper.cameraOrientation = orientation;
         if (z) {

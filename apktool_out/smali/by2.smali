@@ -1,75 +1,288 @@
-.class public abstract Lby2;
+.class public final Lby2;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-
-# instance fields
-.field public final a:Ljava/lang/String;
-
-.field public final b:Landroid/os/Bundle;
-
-.field public final c:Landroid/os/Bundle;
-
-.field public final d:Ljava/util/Set;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Landroid/os/Bundle;Landroid/os/Bundle;ZLjava/util/Set;)V
-    .locals 0
+.method public static a(Ljava/lang/String;Ljava/lang/String;)Low2;
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-string v0, "CREATE_CANCELED"
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lby2;->a:Ljava/lang/String;
+    invoke-static {p0, v0}, Lxq5;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
+    .line 4
     .line 5
     .line 6
-    iput-object p2, p0, Lby2;->b:Landroid/os/Bundle;
+    move-result v0
 
     .line 7
+    if-eqz v0, :cond_0
+
     .line 8
-    iput-object p3, p0, Lby2;->c:Landroid/os/Bundle;
-
     .line 9
+    new-instance p0, Lmw2;
+
     .line 10
-    iput-object p5, p0, Lby2;->d:Ljava/util/Set;
-
     .line 11
-    .line 12
-    const-string p0, "androidx.credentials.BUNDLE_KEY_IS_AUTO_SELECT_ALLOWED"
+    invoke-direct {p0, p1}, Lmw2;-><init>(Ljava/lang/CharSequence;)V
 
+    .line 12
     .line 13
     .line 14
-    invoke-virtual {p2, p0, p4}, Landroid/os/BaseBundle;->putBoolean(Ljava/lang/String;Z)V
+    return-object p0
 
     .line 15
+    :cond_0
+    const-string v0, "CREATE_INTERRUPTED"
+
     .line 16
     .line 17
-    invoke-virtual {p3, p0, p4}, Landroid/os/BaseBundle;->putBoolean(Ljava/lang/String;Z)V
+    invoke-static {p0, v0}, Lxq5;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 18
     .line 19
     .line 20
-    const-string p0, "androidx.credentials.BUNDLE_KEY_TYPE_PRIORITY_VALUE"
+    move-result p0
+
+    .line 21
+    if-eqz p0, :cond_1
+
+    .line 22
+    .line 23
+    new-instance p0, Lqw2;
+
+    .line 24
+    .line 25
+    invoke-direct {p0, p1}, Lqw2;-><init>(Ljava/lang/CharSequence;)V
+
+    .line 26
+    .line 27
+    .line 28
+    return-object p0
+
+    .line 29
+    :cond_1
+    new-instance p0, Lnw2;
+
+    .line 30
+    .line 31
+    const/4 v0, 0x2
+
+    .line 32
+    invoke-direct {p0, p1, v0}, Lnw2;-><init>(Ljava/lang/CharSequence;B)V
+
+    .line 33
+    .line 34
+    .line 35
+    return-object p0
+.end method
+
+.method public static b(Ljava/lang/String;Ljava/lang/String;)Lat4;
+    .locals 2
+
+    .line 1
+    if-eqz p0, :cond_2
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    const v1, -0x5d754ec3
+
+    .line 8
+    .line 9
+    .line 10
+    if-eq v0, v1, :cond_1
+
+    .line 11
+    .line 12
+    const v1, -0x936ed67
+
+    .line 13
+    .line 14
+    .line 15
+    if-eq v0, v1, :cond_0
+
+    .line 16
+    .line 17
+    const v1, 0x77034d87
+
+    .line 18
+    .line 19
+    .line 20
+    if-ne v0, v1, :cond_2
 
     .line 21
     .line 22
-    const/16 p1, 0x64
+    const-string v0, "GET_NO_CREDENTIALS"
 
     .line 23
     .line 24
-    invoke-virtual {p2, p0, p1}, Landroid/os/BaseBundle;->putInt(Ljava/lang/String;I)V
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     .line 25
     .line 26
     .line 27
-    invoke-virtual {p3, p0, p1}, Landroid/os/BaseBundle;->putInt(Ljava/lang/String;I)V
+    move-result p0
 
     .line 28
+    if-eqz p0, :cond_2
+
     .line 29
     .line 30
+    new-instance p0, Lam7;
+
+    .line 31
+    .line 32
+    invoke-direct {p0, p1}, Lam7;-><init>(Ljava/lang/CharSequence;)V
+
+    .line 33
+    .line 34
+    .line 35
+    return-object p0
+
+    .line 36
+    :cond_0
+    const-string v0, "GET_INTERRUPTED"
+
+    .line 37
+    .line 38
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 39
+    .line 40
+    .line 41
+    move-result p0
+
+    .line 42
+    if-eqz p0, :cond_2
+
+    .line 43
+    .line 44
+    new-instance p0, Lbt4;
+
+    .line 45
+    .line 46
+    invoke-direct {p0, p1}, Lbt4;-><init>(Ljava/lang/CharSequence;)V
+
+    .line 47
+    .line 48
+    .line 49
+    return-object p0
+
+    .line 50
+    :cond_1
+    const-string v0, "GET_CANCELED_TAG"
+
+    .line 51
+    .line 52
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 53
+    .line 54
+    .line 55
+    move-result p0
+
+    .line 56
+    if-eqz p0, :cond_2
+
+    .line 57
+    .line 58
+    new-instance p0, Lxs4;
+
+    .line 59
+    .line 60
+    invoke-direct {p0, p1}, Lxs4;-><init>(Ljava/lang/CharSequence;)V
+
+    .line 61
+    .line 62
+    .line 63
+    return-object p0
+
+    .line 64
+    :cond_2
+    new-instance p0, Lzs4;
+
+    .line 65
+    .line 66
+    const/4 v0, 0x2
+
+    .line 67
+    invoke-direct {p0, p1, v0}, Lzs4;-><init>(Ljava/lang/CharSequence;B)V
+
+    .line 68
+    .line 69
+    .line 70
+    return-object p0
+.end method
+
+.method public static c(Landroid/os/ResultReceiver;Ljava/lang/String;Ljava/lang/String;)V
+    .locals 3
+
+    .line 1
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    new-instance v0, Landroid/os/Bundle;
+
+    .line 5
+    .line 6
+    invoke-direct {v0}, Landroid/os/Bundle;-><init>()V
+
+    .line 7
+    .line 8
+    .line 9
+    const-string v1, "FAILURE_RESPONSE"
+
+    .line 10
+    .line 11
+    const/4 v2, 0x1
+
+    .line 12
+    invoke-virtual {v0, v1, v2}, Landroid/os/BaseBundle;->putBoolean(Ljava/lang/String;Z)V
+
+    .line 13
+    .line 14
+    .line 15
+    const-string v1, "EXCEPTION_TYPE"
+
+    .line 16
+    .line 17
+    invoke-virtual {v0, v1, p1}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 18
+    .line 19
+    .line 20
+    const-string p1, "EXCEPTION_MESSAGE"
+
+    .line 21
+    .line 22
+    invoke-virtual {v0, p1, p2}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 23
+    .line 24
+    .line 25
+    const p1, 0x7fffffff
+
+    .line 26
+    .line 27
+    .line 28
+    invoke-virtual {p0, p1, v0}, Landroid/os/ResultReceiver;->send(ILandroid/os/Bundle;)V
+
+    .line 29
+    .line 30
+    .line 31
     return-void
 .end method

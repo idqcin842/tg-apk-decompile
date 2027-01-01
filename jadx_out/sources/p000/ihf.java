@@ -1,131 +1,26 @@
 package p000;
 
-import sun.misc.Unsafe;
+import android.graphics.Bitmap;
+import android.graphics.drawable.BitmapDrawable;
+import java.util.List;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class ihf extends g6c {
+public final class ihf extends BitmapDrawable {
 
-    /* renamed from: b */
-    public final /* synthetic */ byte f30085b;
+    /* renamed from: a */
+    public final List f30530a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ ihf(Unsafe unsafe, byte b) {
-        super(unsafe);
-        this.f30085b = b;
+    public ihf(Bitmap bitmap, List list) {
+        super(bitmap);
+        this.f30530a = list;
     }
 
-    @Override // p000.g6c
-    /* renamed from: k */
-    public final double mo8414k(Object obj, long j) {
-        byte b = this.f30085b;
-        Unsafe unsafe = this.f20686a;
-        switch (b) {
+    /* renamed from: a */
+    public static BitmapDrawable m11869a(Bitmap bitmap, List list) {
+        if (bitmap == null) {
+            return null;
         }
-        return Double.longBitsToDouble(unsafe.getLong(obj, j));
-    }
-
-    @Override // p000.g6c
-    /* renamed from: p */
-    public final float mo8416p(Object obj, long j) {
-        byte b = this.f30085b;
-        Unsafe unsafe = this.f20686a;
-        switch (b) {
-        }
-        return Float.intBitsToFloat(unsafe.getInt(obj, j));
-    }
-
-    @Override // p000.g6c
-    /* renamed from: s */
-    public final void mo8419s(Object obj, long j, boolean z) {
-        switch (this.f30085b) {
-            case 0:
-                if (!jhf.f34241g) {
-                    jhf.m13301d(obj, j, z ? (byte) 1 : (byte) 0);
-                    break;
-                } else {
-                    jhf.m13300c(obj, j, z ? (byte) 1 : (byte) 0);
-                    break;
-                }
-            default:
-                if (!jhf.f34241g) {
-                    jhf.m13301d(obj, j, z ? (byte) 1 : (byte) 0);
-                    break;
-                } else {
-                    jhf.m13300c(obj, j, z ? (byte) 1 : (byte) 0);
-                    break;
-                }
-        }
-    }
-
-    @Override // p000.g6c
-    /* renamed from: u */
-    public final void mo8421u(Object obj, long j, byte b) {
-        switch (this.f30085b) {
-            case 0:
-                if (!jhf.f34241g) {
-                    jhf.m13301d(obj, j, b);
-                    break;
-                } else {
-                    jhf.m13300c(obj, j, b);
-                    break;
-                }
-            default:
-                if (!jhf.f34241g) {
-                    jhf.m13301d(obj, j, b);
-                    break;
-                } else {
-                    jhf.m13300c(obj, j, b);
-                    break;
-                }
-        }
-    }
-
-    @Override // p000.g6c
-    /* renamed from: v */
-    public final void mo8422v(Object obj, long j, double d) {
-        switch (this.f30085b) {
-            case 0:
-                this.f20686a.putLong(obj, j, Double.doubleToLongBits(d));
-                break;
-            default:
-                this.f20686a.putLong(obj, j, Double.doubleToLongBits(d));
-                break;
-        }
-    }
-
-    @Override // p000.g6c
-    /* renamed from: w */
-    public final void mo8423w(Object obj, long j, float f) {
-        byte b = this.f30085b;
-        Unsafe unsafe = this.f20686a;
-        switch (b) {
-            case 0:
-                unsafe.putInt(obj, j, Float.floatToIntBits(f));
-                break;
-            default:
-                unsafe.putInt(obj, j, Float.floatToIntBits(f));
-                break;
-        }
-    }
-
-    @Override // p000.g6c
-    /* renamed from: x */
-    public final boolean mo8424x(Object obj, long j) {
-        switch (this.f30085b) {
-            case 0:
-                if (!jhf.f34241g) {
-                    break;
-                } else {
-                    break;
-                }
-            default:
-                if (!jhf.f34241g) {
-                    break;
-                } else {
-                    break;
-                }
-        }
-        return jhf.m13308k(obj, j);
+        return (list == null || list.isEmpty()) ? new BitmapDrawable(bitmap) : new ihf(bitmap, list);
     }
 }

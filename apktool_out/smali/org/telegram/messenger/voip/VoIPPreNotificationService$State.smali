@@ -1,6 +1,6 @@
 .class public final Lorg/telegram/messenger/voip/VoIPPreNotificationService$State;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Lorg/telegram/messenger/voip/VoIPServiceState;
@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field private final call:Lorg/telegram/tgnet/tl/TL_phone$PhoneCall;
+.field private final call:Lo7c;
 
 .field private final currentAccount:I
 
@@ -28,7 +28,7 @@
 
 
 # direct methods
-.method public constructor <init>(IJLorg/telegram/tgnet/tl/TL_phone$PhoneCall;)V
+.method public constructor <init>(IJLo7c;)V
     .locals 0
 
     .line 1
@@ -45,7 +45,7 @@
 
     .line 7
     .line 8
-    iput-object p4, p0, Lorg/telegram/messenger/voip/VoIPPreNotificationService$State;->call:Lorg/telegram/tgnet/tl/TL_phone$PhoneCall;
+    iput-object p4, p0, Lorg/telegram/messenger/voip/VoIPPreNotificationService$State;->call:Lo7c;
 
     .line 9
     .line 10
@@ -108,7 +108,7 @@
 
     .line 7
     .line 8
-    sget-object v0, Lsgc;->m1:Lsgc;
+    sget-object v0, Ly5f;->p1:Ly5f;
 
     .line 9
     .line 10
@@ -124,7 +124,7 @@
     move-result p0
 
     .line 16
-    invoke-virtual {v0, p0}, Lsgc;->onStateChanged(I)V
+    invoke-virtual {v0, p0}, Ly5f;->onStateChanged(I)V
 
     .line 17
     .line 18
@@ -171,7 +171,7 @@
     return p0
 .end method
 
-.method public getGroupCall()Lorg/telegram/tgnet/TLRPC$GroupCall;
+.method public getGroupCall()Lrpb;
     .locals 0
 
     .line 1
@@ -187,7 +187,7 @@
         value = {
             "()",
             "Ljava/util/ArrayList<",
-            "Lorg/telegram/tgnet/TLRPC$GroupCallParticipant;",
+            "Lupb;",
             ">;"
         }
     .end annotation
@@ -199,18 +199,18 @@
     return-object p0
 .end method
 
-.method public getPrivateCall()Lorg/telegram/tgnet/tl/TL_phone$PhoneCall;
+.method public getPrivateCall()Lo7c;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/messenger/voip/VoIPPreNotificationService$State;->call:Lorg/telegram/tgnet/tl/TL_phone$PhoneCall;
+    iget-object p0, p0, Lorg/telegram/messenger/voip/VoIPPreNotificationService$State;->call:Lo7c;
 
     .line 2
     .line 3
     return-object p0
 .end method
 
-.method public getUser()Lorg/telegram/tgnet/TLRPC$User;
+.method public getUser()Lioc;
     .locals 3
 
     .line 1
@@ -218,7 +218,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Ld97;->s1(I)Ld97;
+    invoke-static {v0}, Lra7;->w1(I)Lra7;
 
     .line 4
     .line 5
@@ -238,7 +238,7 @@
     move-result-object p0
 
     .line 13
-    invoke-virtual {v0, p0}, Ld97;->X1(Ljava/lang/Long;)Lorg/telegram/tgnet/TLRPC$User;
+    invoke-virtual {v0, p0}, Lra7;->b2(Ljava/lang/Long;)Lioc;
 
     .line 14
     .line 15
@@ -253,7 +253,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/messenger/voip/VoIPPreNotificationService$State;->call:Lorg/telegram/tgnet/tl/TL_phone$PhoneCall;
+    iget-object p0, p0, Lorg/telegram/messenger/voip/VoIPPreNotificationService$State;->call:Lo7c;
 
     .line 2
     .line 3
@@ -261,7 +261,7 @@
 
     .line 4
     .line 5
-    iget-boolean p0, p0, Lorg/telegram/tgnet/tl/TL_phone$PhoneCall;->video:Z
+    iget-boolean p0, p0, Lo7c;->video:Z
 
     .line 6
     .line 7

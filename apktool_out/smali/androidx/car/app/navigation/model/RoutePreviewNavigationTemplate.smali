@@ -1,9 +1,9 @@
 .class public final Landroidx/car/app/navigation/model/RoutePreviewNavigationTemplate;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lsgb;
+.implements Lf4e;
 
 
 # instance fields
@@ -24,7 +24,7 @@
 
 .field private final mNavigateAction:Landroidx/car/app/model/Action;
 
-.field private final mPanModeDelegate:Ljv7;
+.field private final mPanModeDelegate:Lrx7;
 
 .field private final mTitle:Landroidx/car/app/model/CarText;
     .annotation runtime Ljava/lang/Deprecated;
@@ -80,14 +80,14 @@
 
     .line 21
     .line 22
-    iput-object v0, p0, Landroidx/car/app/navigation/model/RoutePreviewNavigationTemplate;->mPanModeDelegate:Ljv7;
+    iput-object v0, p0, Landroidx/car/app/navigation/model/RoutePreviewNavigationTemplate;->mPanModeDelegate:Lrx7;
 
     .line 23
     .line 24
     return-void
 .end method
 
-.method public constructor <init>(Lqm9;)V
+.method public constructor <init>(Lzn9;)V
     .locals 0
 
     .line 25
@@ -267,7 +267,7 @@
 
     .line 78
     .line 79
-    iget-object v1, p0, Landroidx/car/app/navigation/model/RoutePreviewNavigationTemplate;->mPanModeDelegate:Ljv7;
+    iget-object v1, p0, Landroidx/car/app/navigation/model/RoutePreviewNavigationTemplate;->mPanModeDelegate:Lrx7;
 
     .line 80
     .line 81
@@ -294,7 +294,7 @@
     move-result-object v1
 
     .line 90
-    iget-object v3, p1, Landroidx/car/app/navigation/model/RoutePreviewNavigationTemplate;->mPanModeDelegate:Ljv7;
+    iget-object v3, p1, Landroidx/car/app/navigation/model/RoutePreviewNavigationTemplate;->mPanModeDelegate:Lrx7;
 
     .line 91
     .line 92
@@ -428,11 +428,11 @@
     return-object p0
 .end method
 
-.method public getPanModeDelegate()Ljv7;
+.method public getPanModeDelegate()Lrx7;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Landroidx/car/app/navigation/model/RoutePreviewNavigationTemplate;->mPanModeDelegate:Ljv7;
+    iget-object p0, p0, Landroidx/car/app/navigation/model/RoutePreviewNavigationTemplate;->mPanModeDelegate:Lrx7;
 
     .line 2
     .line 3
@@ -492,7 +492,7 @@
 
     .line 18
     .line 19
-    iget-object v7, p0, Landroidx/car/app/navigation/model/RoutePreviewNavigationTemplate;->mPanModeDelegate:Ljv7;
+    iget-object v7, p0, Landroidx/car/app/navigation/model/RoutePreviewNavigationTemplate;->mPanModeDelegate:Lrx7;
 
     .line 20
     .line 21

@@ -1,13 +1,30 @@
 package p000;
 
-import android.content.res.Configuration;
-import android.os.Build;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class csd {
-    /* renamed from: a */
-    public static u76 m4579a(Configuration configuration) {
-        return Build.VERSION.SDK_INT >= 24 ? new u76(new x76(xe0.m30489j(configuration))) : u76.m26417a(configuration.locale);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class csd extends TLMethod {
+    public gub peer;
+    public irb theme;
+
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return wnc.m31181a(inputSerializedData, i, z);
+    }
+
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.setChatTheme";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(135398089);
+        this.peer.serializeToStream(outputSerializedData);
+        this.theme.serializeToStream(outputSerializedData);
     }
 }

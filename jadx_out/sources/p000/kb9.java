@@ -1,64 +1,88 @@
 package p000;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class kb9 {
+import java.util.ArrayList;
+import org.telegram.p006ui.Wallet.C1268c;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class kb9 implements tm7 {
 
     /* renamed from: a */
-    public static final kb9 f36455a;
+    public final int f36986a;
 
     /* renamed from: b */
-    public static final kb9 f36456b;
+    public final long f36987b;
 
     /* renamed from: c */
-    public static final kb9 f36457c;
+    public final yta f36988c;
 
     /* renamed from: d */
-    public static final kb9 f36458d;
+    public final cb9 f36989d;
 
     /* renamed from: e */
-    public static final kb9 f36459e;
+    public s25 f36990e;
 
     /* renamed from: f */
-    public static final kb9 f36460f;
+    public final gb9 f36991f = new gb9(this, (byte) 6);
 
     /* renamed from: h */
-    public static final /* synthetic */ kb9[] f36461h;
+    public hb9 f36992h;
 
-    /* JADX INFO: Fake field, exist only in values array */
-    kb9 EF0;
+    /* renamed from: n */
+    public boolean f36993n;
 
-    static {
-        kb9 kb9Var = new kb9("OTHER", 0);
-        kb9 kb9Var2 = new kb9("ORIENTATION", 1);
-        kb9 kb9Var3 = new kb9("BYTE_SEGMENTS", 2);
-        f36455a = kb9Var3;
-        kb9 kb9Var4 = new kb9("ERROR_CORRECTION_LEVEL", 3);
-        f36456b = kb9Var4;
-        kb9 kb9Var5 = new kb9("ERRORS_CORRECTED", 4);
-        f36457c = kb9Var5;
-        kb9 kb9Var6 = new kb9("ERASURES_CORRECTED", 5);
-        kb9 kb9Var7 = new kb9("ISSUE_NUMBER", 6);
-        kb9 kb9Var8 = new kb9("SUGGESTED_PRICE", 7);
-        kb9 kb9Var9 = new kb9("POSSIBLE_COUNTRY", 8);
-        kb9 kb9Var10 = new kb9("UPC_EAN_EXTENSION", 9);
-        kb9 kb9Var11 = new kb9("PDF417_EXTRA_METADATA", 10);
-        kb9 kb9Var12 = new kb9("STRUCTURED_APPEND_SEQUENCE", 11);
-        f36458d = kb9Var12;
-        kb9 kb9Var13 = new kb9("STRUCTURED_APPEND_PARITY", 12);
-        f36459e = kb9Var13;
-        kb9 kb9Var14 = new kb9("SYMBOLOGY_IDENTIFIER", 13);
-        f36460f = kb9Var14;
-        f36461h = new kb9[]{kb9Var, kb9Var2, kb9Var3, kb9Var4, kb9Var5, kb9Var6, kb9Var7, kb9Var8, kb9Var9, kb9Var10, kb9Var11, kb9Var12, kb9Var13, kb9Var14};
+    public kb9(int i, long j) {
+        this.f36986a = i;
+        this.f36987b = j;
+        yta ytaVar = new yta(i, 0L, false);
+        this.f36988c = ytaVar;
+        ytaVar.f90852p = j;
+        cb9 cb9Var = new cb9(i, j, new r37(this, (byte) 28));
+        cb9Var.f8049y = true;
+        this.f36989d = cb9Var;
     }
 
-    public static kb9 valueOf(String str) {
-        return (kb9) Enum.valueOf(kb9.class, str);
+    /* renamed from: a */
+    public final void m14332a() {
+        if (this.f36993n) {
+            return;
+        }
+        xm7.m32092f(this.f36986a).m32095b(this, xm7.f86565M3);
+        this.f36988c.mo3308a();
+        this.f36989d.m3324q(false);
+        if (ra7.m25539w1(this.f36986a).f65581r4.f38514C0.f38355f) {
+            s25 m21491D = C1268c.m21461F(this.f36986a).m21491D();
+            this.f36990e = m21491D;
+            gb9 gb9Var = this.f36991f;
+            ArrayList arrayList = m21491D.f68074d;
+            if (!arrayList.contains(gb9Var)) {
+                arrayList.add(gb9Var);
+            }
+            this.f36990e.m26620f();
+        }
+        this.f36993n = true;
     }
 
-    public static kb9[] values() {
-        return (kb9[]) f36461h.clone();
+    /* renamed from: b */
+    public final void m14333b() {
+        if (this.f36993n) {
+            xm7.m32092f(this.f36986a).m32104n(this, xm7.f86565M3);
+            this.f36988c.m33226f();
+            this.f36989d.m3316i();
+            s25 s25Var = this.f36990e;
+            if (s25Var != null) {
+                s25Var.f68074d.remove(this.f36991f);
+                this.f36990e = null;
+            }
+            this.f36993n = false;
+        }
+    }
+
+    @Override // p000.tm7
+    public final void didReceivedNotification(int i, int i2, Object... objArr) {
+        hb9 hb9Var;
+        if (i == xm7.f86565M3 && objArr[1] == this.f36988c && (hb9Var = this.f36992h) != null) {
+            hb9Var.run();
+        }
     }
 }

@@ -1,41 +1,44 @@
 package p000;
 
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.p006ui.TwoStepVerificationActivity;
+import android.opengl.GLES20;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final /* synthetic */ class ux4 implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ux4 {
+
+    /* renamed from: e */
+    public static final ux4 f76797e = new ux4(-1, -1, -1, -1);
 
     /* renamed from: a */
-    public final /* synthetic */ byte f74618a;
+    public final int f76798a;
 
     /* renamed from: b */
-    public final /* synthetic */ AbstractC1227e f74619b;
+    public final int f76799b;
 
     /* renamed from: c */
-    public final /* synthetic */ TwoStepVerificationActivity f74620c;
+    public final int f76800c;
 
-    public /* synthetic */ ux4(AbstractC1227e abstractC1227e, TwoStepVerificationActivity twoStepVerificationActivity, byte b) {
-        this.f74618a = b;
-        this.f74619b = abstractC1227e;
-        this.f74620c = twoStepVerificationActivity;
+    /* renamed from: d */
+    public final int f76801d;
+
+    public ux4(int i, int i2, int i3, int i4) {
+        this.f76798a = i;
+        this.f76799b = i2;
+        this.f76800c = i3;
+        this.f76801d = i4;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f74618a;
-        TwoStepVerificationActivity twoStepVerificationActivity = this.f74620c;
-        AbstractC1227e abstractC1227e = this.f74619b;
-        switch (b) {
-            case 0:
-                abstractC1227e.presentFragment(twoStepVerificationActivity);
-                break;
-            default:
-                nd0 nd0Var = new nd0();
-                nd0Var.f45225a = true;
-                abstractC1227e.showAsSheet(twoStepVerificationActivity, nd0Var);
-                break;
+    /* renamed from: a */
+    public final void m29468a() {
+        int i = this.f76798a;
+        if (i != -1) {
+            GLES20.glDeleteTextures(1, new int[]{i}, 0);
+            m0g.m16048d();
+        }
+        int i2 = this.f76799b;
+        if (i2 != -1) {
+            GLES20.glDeleteFramebuffers(1, new int[]{i2}, 0);
+            m0g.m16048d();
         }
     }
 }

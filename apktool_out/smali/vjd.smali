@@ -1,109 +1,48 @@
 .class public final Lvjd;
-.super Ltid;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lorg/telegram/tgnet/TLMethod;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# instance fields
-.field public final synthetic r:Lbkd;
-
-
-# direct methods
-.method public constructor <init>(Lbkd;)V
+# virtual methods
+.method public final deserializeResponseT(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lvjd;->r:Lbkd;
+    invoke-static {p1, p2, p3}, Lorg/telegram/tgnet/TLRPC$TL_help_premiumPromo;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_help_premiumPromo;
 
     .line 2
     .line 3
-    const/4 p1, 0x4
-
     .line 4
-    invoke-direct {p0, p1}, Ly0d;-><init>(B)V
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public final getName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "help.getPremiumPromo"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 0
+
+    .line 1
+    const p0, -0x47e46c2c
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
     .line 5
     .line 6
     .line 7
     return-void
-.end method
-
-
-# virtual methods
-.method public final bridge synthetic get(I)Ljava/lang/Object;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/util/AbstractMap$SimpleImmutableEntry;
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lvjd;->r:Lbkd;
-
-    .line 4
-    .line 5
-    iget-object p0, p0, Lbkd;->s:Lekd;
-
-    .line 6
-    .line 7
-    iget-object v1, p0, Lekd;->c:Limd;
-
-    .line 8
-    .line 9
-    iget-object v1, v1, Limd;->x:Ltid;
-
-    .line 10
-    .line 11
-    invoke-interface {v1, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object v1
-
-    .line 15
-    iget-object p0, p0, Lekd;->d:Ltid;
-
-    .line 16
-    .line 17
-    invoke-interface {p0, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    .line 18
-    .line 19
-    .line 20
-    move-result-object p0
-
-    .line 21
-    invoke-direct {v0, v1, p0}, Ljava/util/AbstractMap$SimpleImmutableEntry;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
-
-    .line 22
-    .line 23
-    .line 24
-    return-object v0
-.end method
-
-.method public final size()I
-    .locals 0
-
-    .line 1
-    iget-object p0, p0, Lvjd;->r:Lbkd;
-
-    .line 2
-    .line 3
-    iget-object p0, p0, Lbkd;->s:Lekd;
-
-    .line 4
-    .line 5
-    iget-object p0, p0, Lekd;->d:Ltid;
-
-    .line 6
-    .line 7
-    invoke-virtual {p0}, Ljava/util/AbstractCollection;->size()I
-
-    .line 8
-    .line 9
-    .line 10
-    move-result p0
-
-    .line 11
-    return p0
 .end method

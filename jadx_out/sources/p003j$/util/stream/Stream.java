@@ -25,7 +25,7 @@ import p003j$.util.Optional;
 import p003j$.util.Spliterator;
 import p003j$.util.stream.IntStream;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes4.dex */
 public interface Stream<T> extends BaseStream<T, Stream<T>> {
     boolean allMatch(Predicate predicate);
@@ -39,7 +39,7 @@ public interface Stream<T> extends BaseStream<T, Stream<T>> {
     long count();
 
     /* renamed from: d */
-    Stream mo12669d(C0552v c0552v);
+    Stream mo12617d(C0552v c0552v);
 
     Stream<T> distinct();
 
@@ -70,7 +70,7 @@ public interface Stream<T> extends BaseStream<T, Stream<T>> {
     Optional min(Comparator comparator);
 
     /* renamed from: n */
-    LongStream mo12670n(C0552v c0552v);
+    LongStream mo12618n(C0552v c0552v);
 
     boolean noneMatch(Predicate<? super T> predicate);
 
@@ -83,7 +83,7 @@ public interface Stream<T> extends BaseStream<T, Stream<T>> {
     Object reduce(Object obj, BinaryOperator binaryOperator);
 
     /* renamed from: s */
-    IntStream mo12671s(C0552v c0552v);
+    IntStream mo12619s(C0552v c0552v);
 
     Stream skip(long j);
 
@@ -100,16 +100,16 @@ public interface Stream<T> extends BaseStream<T, Stream<T>> {
     List toList();
 
     /* renamed from: u */
-    InterfaceC0703f0 mo12672u(C0552v c0552v);
+    InterfaceC0703f0 mo12620u(C0552v c0552v);
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public final /* synthetic */ class VivifiedWrapper implements Stream {
 
         /* renamed from: a */
-        public final /* synthetic */ java.util.stream.Stream f32261a;
+        public final /* synthetic */ java.util.stream.Stream f32283a;
 
         public /* synthetic */ VivifiedWrapper(java.util.stream.Stream stream) {
-            this.f32261a = stream;
+            this.f32283a = stream;
         }
 
         public static /* synthetic */ Stream convert(java.util.stream.Stream stream) {
@@ -121,237 +121,237 @@ public interface Stream<T> extends BaseStream<T, Stream<T>> {
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ boolean allMatch(Predicate predicate) {
-            return this.f32261a.allMatch(predicate);
+            return this.f32283a.allMatch(predicate);
         }
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ boolean anyMatch(Predicate predicate) {
-            return this.f32261a.anyMatch(predicate);
+            return this.f32283a.anyMatch(predicate);
         }
 
         @Override // p003j$.util.stream.BaseStream, java.lang.AutoCloseable
         public final /* synthetic */ void close() {
-            this.f32261a.close();
+            this.f32283a.close();
         }
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ Object collect(Collector collector) {
-            return this.f32261a.collect(collector == null ? null : collector instanceof C0722h ? ((C0722h) collector).f32385a : new C0732i(collector));
+            return this.f32283a.collect(collector == null ? null : collector instanceof C0722h ? ((C0722h) collector).f32407a : new C0732i(collector));
         }
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ long count() {
-            return this.f32261a.count();
+            return this.f32283a.count();
         }
 
         @Override // p003j$.util.stream.Stream
         /* renamed from: d */
-        public final /* synthetic */ Stream mo12669d(C0552v c0552v) {
-            return convert(this.f32261a.flatMap(AbstractC0876w3.m12815N(c0552v)));
+        public final /* synthetic */ Stream mo12617d(C0552v c0552v) {
+            return convert(this.f32283a.flatMap(AbstractC0876w3.m12763N(c0552v)));
         }
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ Stream distinct() {
-            return convert(this.f32261a.distinct());
+            return convert(this.f32283a.distinct());
         }
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ Stream dropWhile(Predicate predicate) {
-            return convert(this.f32261a.dropWhile(predicate));
+            return convert(this.f32283a.dropWhile(predicate));
         }
 
         public final /* synthetic */ boolean equals(Object obj) {
-            java.util.stream.Stream stream = this.f32261a;
+            java.util.stream.Stream stream = this.f32283a;
             if (obj instanceof VivifiedWrapper) {
-                obj = ((VivifiedWrapper) obj).f32261a;
+                obj = ((VivifiedWrapper) obj).f32283a;
             }
             return stream.equals(obj);
         }
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ Stream filter(Predicate predicate) {
-            return convert(this.f32261a.filter(predicate));
+            return convert(this.f32283a.filter(predicate));
         }
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ Optional findAny() {
-            return AbstractC0454a.m12394D(this.f32261a.findAny());
+            return AbstractC0454a.m12342D(this.f32283a.findAny());
         }
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ Optional findFirst() {
-            return AbstractC0454a.m12394D(this.f32261a.findFirst());
+            return AbstractC0454a.m12342D(this.f32283a.findFirst());
         }
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ void forEach(Consumer consumer) {
-            this.f32261a.forEach(consumer);
+            this.f32283a.forEach(consumer);
         }
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ void forEachOrdered(Consumer consumer) {
-            this.f32261a.forEachOrdered(consumer);
+            this.f32283a.forEachOrdered(consumer);
         }
 
         public final /* synthetic */ int hashCode() {
-            return this.f32261a.hashCode();
+            return this.f32283a.hashCode();
         }
 
         @Override // p003j$.util.stream.BaseStream
         public final /* synthetic */ boolean isParallel() {
-            return this.f32261a.isParallel();
+            return this.f32283a.isParallel();
         }
 
         @Override // p003j$.util.stream.BaseStream
         public final /* synthetic */ Iterator iterator() {
-            return this.f32261a.iterator();
+            return this.f32283a.iterator();
         }
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ Stream limit(long j) {
-            return convert(this.f32261a.limit(j));
+            return convert(this.f32283a.limit(j));
         }
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ Stream map(Function function) {
-            return convert(this.f32261a.map(function));
+            return convert(this.f32283a.map(function));
         }
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ InterfaceC0703f0 mapToDouble(ToDoubleFunction toDoubleFunction) {
-            return C0683d0.m12739g(this.f32261a.mapToDouble(toDoubleFunction));
+            return C0683d0.m12687g(this.f32283a.mapToDouble(toDoubleFunction));
         }
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ IntStream mapToInt(ToIntFunction toIntFunction) {
-            return IntStream.VivifiedWrapper.convert(this.f32261a.mapToInt(toIntFunction));
+            return IntStream.VivifiedWrapper.convert(this.f32283a.mapToInt(toIntFunction));
         }
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ LongStream mapToLong(ToLongFunction toLongFunction) {
-            return C0774m1.m12775g(this.f32261a.mapToLong(toLongFunction));
+            return C0774m1.m12723g(this.f32283a.mapToLong(toLongFunction));
         }
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ Optional max(Comparator comparator) {
-            return AbstractC0454a.m12394D(this.f32261a.max(comparator));
+            return AbstractC0454a.m12342D(this.f32283a.max(comparator));
         }
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ Optional min(Comparator comparator) {
-            return AbstractC0454a.m12394D(this.f32261a.min(comparator));
+            return AbstractC0454a.m12342D(this.f32283a.min(comparator));
         }
 
         @Override // p003j$.util.stream.Stream
         /* renamed from: n */
-        public final /* synthetic */ LongStream mo12670n(C0552v c0552v) {
-            return C0774m1.m12775g(this.f32261a.flatMapToLong(AbstractC0876w3.m12815N(c0552v)));
+        public final /* synthetic */ LongStream mo12618n(C0552v c0552v) {
+            return C0774m1.m12723g(this.f32283a.flatMapToLong(AbstractC0876w3.m12763N(c0552v)));
         }
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ boolean noneMatch(Predicate predicate) {
-            return this.f32261a.noneMatch(predicate);
+            return this.f32283a.noneMatch(predicate);
         }
 
         @Override // p003j$.util.stream.BaseStream
         public final /* synthetic */ BaseStream onClose(Runnable runnable) {
-            return C0692e.m12750g(this.f32261a.onClose(runnable));
+            return C0692e.m12698g(this.f32283a.onClose(runnable));
         }
 
         @Override // p003j$.util.stream.BaseStream
         public final /* synthetic */ BaseStream parallel() {
-            return C0692e.m12750g(this.f32261a.parallel());
+            return C0692e.m12698g(this.f32283a.parallel());
         }
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ Stream peek(Consumer consumer) {
-            return convert(this.f32261a.peek(consumer));
+            return convert(this.f32283a.peek(consumer));
         }
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ Optional reduce(BinaryOperator binaryOperator) {
-            return AbstractC0454a.m12394D(this.f32261a.reduce(binaryOperator));
+            return AbstractC0454a.m12342D(this.f32283a.reduce(binaryOperator));
         }
 
         @Override // p003j$.util.stream.Stream
         /* renamed from: s */
-        public final /* synthetic */ IntStream mo12671s(C0552v c0552v) {
-            return IntStream.VivifiedWrapper.convert(this.f32261a.flatMapToInt(AbstractC0876w3.m12815N(c0552v)));
+        public final /* synthetic */ IntStream mo12619s(C0552v c0552v) {
+            return IntStream.VivifiedWrapper.convert(this.f32283a.flatMapToInt(AbstractC0876w3.m12763N(c0552v)));
         }
 
         @Override // p003j$.util.stream.BaseStream
         public final /* synthetic */ BaseStream sequential() {
-            return C0692e.m12750g(this.f32261a.sequential());
+            return C0692e.m12698g(this.f32283a.sequential());
         }
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ Stream skip(long j) {
-            return convert(this.f32261a.skip(j));
+            return convert(this.f32283a.skip(j));
         }
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ Stream sorted() {
-            return convert(this.f32261a.sorted());
+            return convert(this.f32283a.sorted());
         }
 
         @Override // p003j$.util.stream.BaseStream
         public final /* synthetic */ Spliterator spliterator() {
-            return C0601e1.m12639a(this.f32261a.spliterator());
+            return C0601e1.m12587a(this.f32283a.spliterator());
         }
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ Stream takeWhile(Predicate predicate) {
-            return convert(this.f32261a.takeWhile(predicate));
+            return convert(this.f32283a.takeWhile(predicate));
         }
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ Object[] toArray() {
-            return this.f32261a.toArray();
+            return this.f32283a.toArray();
         }
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ List toList() {
-            return this.f32261a.toList();
+            return this.f32283a.toList();
         }
 
         @Override // p003j$.util.stream.Stream
         /* renamed from: u */
-        public final /* synthetic */ InterfaceC0703f0 mo12672u(C0552v c0552v) {
-            return C0683d0.m12739g(this.f32261a.flatMapToDouble(AbstractC0876w3.m12815N(c0552v)));
+        public final /* synthetic */ InterfaceC0703f0 mo12620u(C0552v c0552v) {
+            return C0683d0.m12687g(this.f32283a.flatMapToDouble(AbstractC0876w3.m12763N(c0552v)));
         }
 
         @Override // p003j$.util.stream.BaseStream
         public final /* synthetic */ BaseStream unordered() {
-            return C0692e.m12750g(this.f32261a.unordered());
+            return C0692e.m12698g(this.f32283a.unordered());
         }
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ Object[] toArray(IntFunction intFunction) {
-            return this.f32261a.toArray(intFunction);
+            return this.f32283a.toArray(intFunction);
         }
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ Object reduce(Object obj, BiFunction biFunction, BinaryOperator binaryOperator) {
-            return this.f32261a.reduce(obj, biFunction, binaryOperator);
+            return this.f32283a.reduce(obj, biFunction, binaryOperator);
         }
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ Stream sorted(Comparator comparator) {
-            return convert(this.f32261a.sorted(comparator));
+            return convert(this.f32283a.sorted(comparator));
         }
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ Object reduce(Object obj, BinaryOperator binaryOperator) {
-            return this.f32261a.reduce(obj, binaryOperator);
+            return this.f32283a.reduce(obj, binaryOperator);
         }
 
         @Override // p003j$.util.stream.Stream
         public final /* synthetic */ Object collect(Supplier supplier, BiConsumer biConsumer, BiConsumer biConsumer2) {
-            return this.f32261a.collect(supplier, biConsumer, biConsumer2);
+            return this.f32283a.collect(supplier, biConsumer, biConsumer2);
         }
     }
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public final /* synthetic */ class Wrapper implements java.util.stream.Stream {
         public /* synthetic */ Wrapper() {
         }
@@ -360,7 +360,7 @@ public interface Stream<T> extends BaseStream<T, Stream<T>> {
             if (stream == null) {
                 return null;
             }
-            return stream instanceof VivifiedWrapper ? ((VivifiedWrapper) stream).f32261a : new Wrapper();
+            return stream instanceof VivifiedWrapper ? ((VivifiedWrapper) stream).f32283a : new Wrapper();
         }
 
         @Override // java.util.stream.Stream
@@ -380,7 +380,7 @@ public interface Stream<T> extends BaseStream<T, Stream<T>> {
 
         @Override // java.util.stream.Stream
         public final /* synthetic */ Object collect(Collector collector) {
-            return Stream.this.collect(collector == null ? null : collector instanceof C0732i ? ((C0732i) collector).f32396a : new C0722h(collector));
+            return Stream.this.collect(collector == null ? null : collector instanceof C0732i ? ((C0732i) collector).f32418a : new C0722h(collector));
         }
 
         @Override // java.util.stream.Stream
@@ -413,32 +413,32 @@ public interface Stream<T> extends BaseStream<T, Stream<T>> {
 
         @Override // java.util.stream.Stream
         public final /* synthetic */ java.util.Optional findAny() {
-            return AbstractC0454a.m12398H(Stream.this.findAny());
+            return AbstractC0454a.m12346H(Stream.this.findAny());
         }
 
         @Override // java.util.stream.Stream
         public final /* synthetic */ java.util.Optional findFirst() {
-            return AbstractC0454a.m12398H(Stream.this.findFirst());
+            return AbstractC0454a.m12346H(Stream.this.findFirst());
         }
 
         @Override // java.util.stream.Stream
         public final /* synthetic */ java.util.stream.Stream flatMap(Function function) {
-            return convert(Stream.this.mo12669d(AbstractC0876w3.m12815N(function)));
+            return convert(Stream.this.mo12617d(AbstractC0876w3.m12763N(function)));
         }
 
         @Override // java.util.stream.Stream
         public final /* synthetic */ DoubleStream flatMapToDouble(Function function) {
-            return C0693e0.m12751g(Stream.this.mo12672u(AbstractC0876w3.m12815N(function)));
+            return C0693e0.m12699g(Stream.this.mo12620u(AbstractC0876w3.m12763N(function)));
         }
 
         @Override // java.util.stream.Stream
         public final /* synthetic */ java.util.stream.IntStream flatMapToInt(Function function) {
-            return IntStream.Wrapper.convert(Stream.this.mo12671s(AbstractC0876w3.m12815N(function)));
+            return IntStream.Wrapper.convert(Stream.this.mo12619s(AbstractC0876w3.m12763N(function)));
         }
 
         @Override // java.util.stream.Stream
         public final /* synthetic */ LongStream flatMapToLong(Function function) {
-            return C0784n1.m12776g(Stream.this.mo12670n(AbstractC0876w3.m12815N(function)));
+            return C0784n1.m12724g(Stream.this.mo12618n(AbstractC0876w3.m12763N(function)));
         }
 
         @Override // java.util.stream.Stream
@@ -477,7 +477,7 @@ public interface Stream<T> extends BaseStream<T, Stream<T>> {
 
         @Override // java.util.stream.Stream
         public final /* synthetic */ DoubleStream mapToDouble(ToDoubleFunction toDoubleFunction) {
-            return C0693e0.m12751g(Stream.this.mapToDouble(toDoubleFunction));
+            return C0693e0.m12699g(Stream.this.mapToDouble(toDoubleFunction));
         }
 
         @Override // java.util.stream.Stream
@@ -487,17 +487,17 @@ public interface Stream<T> extends BaseStream<T, Stream<T>> {
 
         @Override // java.util.stream.Stream
         public final /* synthetic */ LongStream mapToLong(ToLongFunction toLongFunction) {
-            return C0784n1.m12776g(Stream.this.mapToLong(toLongFunction));
+            return C0784n1.m12724g(Stream.this.mapToLong(toLongFunction));
         }
 
         @Override // java.util.stream.Stream
         public final /* synthetic */ java.util.Optional max(Comparator comparator) {
-            return AbstractC0454a.m12398H(Stream.this.max(comparator));
+            return AbstractC0454a.m12346H(Stream.this.max(comparator));
         }
 
         @Override // java.util.stream.Stream
         public final /* synthetic */ java.util.Optional min(Comparator comparator) {
-            return AbstractC0454a.m12398H(Stream.this.min(comparator));
+            return AbstractC0454a.m12346H(Stream.this.min(comparator));
         }
 
         @Override // java.util.stream.Stream
@@ -507,12 +507,12 @@ public interface Stream<T> extends BaseStream<T, Stream<T>> {
 
         @Override // java.util.stream.BaseStream
         public final /* synthetic */ BaseStream onClose(Runnable runnable) {
-            return C0702f.m12759g(Stream.this.onClose(runnable));
+            return C0702f.m12707g(Stream.this.onClose(runnable));
         }
 
         @Override // java.util.stream.BaseStream
         public final /* synthetic */ BaseStream parallel() {
-            return C0702f.m12759g(Stream.this.parallel());
+            return C0702f.m12707g(Stream.this.parallel());
         }
 
         @Override // java.util.stream.Stream
@@ -522,12 +522,12 @@ public interface Stream<T> extends BaseStream<T, Stream<T>> {
 
         @Override // java.util.stream.Stream
         public final /* synthetic */ java.util.Optional reduce(BinaryOperator binaryOperator) {
-            return AbstractC0454a.m12398H(Stream.this.reduce(binaryOperator));
+            return AbstractC0454a.m12346H(Stream.this.reduce(binaryOperator));
         }
 
         @Override // java.util.stream.BaseStream
         public final /* synthetic */ BaseStream sequential() {
-            return C0702f.m12759g(Stream.this.sequential());
+            return C0702f.m12707g(Stream.this.sequential());
         }
 
         @Override // java.util.stream.Stream
@@ -562,7 +562,7 @@ public interface Stream<T> extends BaseStream<T, Stream<T>> {
 
         @Override // java.util.stream.BaseStream
         public final /* synthetic */ BaseStream unordered() {
-            return C0702f.m12759g(Stream.this.unordered());
+            return C0702f.m12707g(Stream.this.unordered());
         }
 
         @Override // java.util.stream.Stream

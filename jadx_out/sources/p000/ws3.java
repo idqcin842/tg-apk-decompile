@@ -1,48 +1,73 @@
 package p000;
 
-import android.text.Editable;
-import android.text.method.KeyListener;
-import android.text.method.MetaKeyKeyListener;
-import android.view.KeyEvent;
-import android.view.View;
+import org.telegram.messenger.ImageReceiver;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ws3 implements KeyListener {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ws3 {
 
     /* renamed from: a */
-    public final KeyListener f81351a;
+    public float f83808a;
 
-    public ws3(KeyListener keyListener) {
-        this.f81351a = keyListener;
-    }
+    /* renamed from: b */
+    public float f83809b;
 
-    @Override // android.text.method.KeyListener
-    public final void clearMetaKeyState(View view, Editable editable, int i) {
-        this.f81351a.clearMetaKeyState(view, editable, i);
-    }
+    /* renamed from: c */
+    public boolean f83810c;
 
-    @Override // android.text.method.KeyListener
-    public final int getInputType() {
-        return this.f81351a.getInputType();
-    }
+    /* renamed from: d */
+    public float f83811d;
 
-    @Override // android.text.method.KeyListener
-    public final boolean onKeyDown(View view, Editable editable, int i, KeyEvent keyEvent) {
-        if (!(i != 67 ? i != 112 ? false : nt6.m17010k(editable, keyEvent, true) : nt6.m17010k(editable, keyEvent, false))) {
-            return this.f81351a.onKeyDown(view, editable, i, keyEvent);
-        }
-        MetaKeyKeyListener.adjustMetaAfterKeypress(editable);
-        return true;
-    }
+    /* renamed from: e */
+    public float f83812e;
 
-    @Override // android.text.method.KeyListener
-    public final boolean onKeyOther(View view, Editable editable, KeyEvent keyEvent) {
-        return this.f81351a.onKeyOther(view, editable, keyEvent);
-    }
+    /* renamed from: f */
+    public float f83813f;
 
-    @Override // android.text.method.KeyListener
-    public final boolean onKeyUp(View view, Editable editable, int i, KeyEvent keyEvent) {
-        return this.f81351a.onKeyUp(view, editable, i, keyEvent);
+    /* renamed from: g */
+    public float f83814g;
+
+    /* renamed from: h */
+    public boolean f83815h;
+
+    /* renamed from: i */
+    public boolean f83816i;
+
+    /* renamed from: j */
+    public C1725xm f83817j;
+
+    /* renamed from: k */
+    public long f83818k;
+
+    /* renamed from: l */
+    public boolean f83819l;
+
+    /* renamed from: m */
+    public boolean f83820m;
+
+    /* renamed from: n */
+    public boolean f83821n;
+
+    /* renamed from: o */
+    public float f83822o;
+
+    /* renamed from: p */
+    public int f83823p;
+
+    /* renamed from: q */
+    public TLRPC.Document f83824q;
+
+    /* renamed from: r */
+    public final ImageReceiver f83825r;
+
+    /* renamed from: s */
+    public String f83826s;
+
+    public ws3() {
+        ImageReceiver imageReceiver = new ImageReceiver(null);
+        this.f83825r = imageReceiver;
+        imageReceiver.f51718C1 = true;
+        imageReceiver.f51774b = true;
     }
 }

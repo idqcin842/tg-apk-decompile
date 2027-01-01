@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/voip/VoIPActionsReceiver;
 .super Landroid/content/BroadcastReceiver;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # direct methods
@@ -79,7 +79,7 @@
 
     .line 28
     .line 29
-    invoke-static {v0, v1}, Lxf4;->o(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, Lhb4;->q(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 30
     .line 31
@@ -167,7 +167,7 @@
 
     .line 70
     .line 71
-    invoke-static {v0, v1}, Lxf4;->o(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, Lhb4;->q(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 72
     .line 73
@@ -248,7 +248,7 @@
 
     .line 109
     .line 110
-    invoke-static {v0, v1}, Lxf4;->o(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, Lhb4;->q(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 111
     .line 112
@@ -326,7 +326,7 @@
 
     .line 147
     .line 148
-    invoke-static {v0, v1}, Lxf4;->o(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, Lhb4;->q(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 149
     .line 150

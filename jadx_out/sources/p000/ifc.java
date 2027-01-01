@@ -1,6 +1,49 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public interface ifc {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.p005tl.TL_stars;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ifc extends TLObject {
+    private int flags;
+    public int next_withdrawal_at;
+    public boolean withdrawal_enabled;
+    public TL_stars.StarsAmount current_balance = new TL_stars.TL_starsAmount();
+    public TL_stars.StarsAmount available_balance = new TL_stars.TL_starsAmount();
+    public TL_stars.StarsAmount overall_revenue = new TL_stars.TL_starsAmount();
+
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "starsRevenueStatus";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.withdrawal_enabled = TLObject.hasFlag(readInt32, 1);
+        this.current_balance = TL_stars.StarsAmount.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.available_balance = TL_stars.StarsAmount.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.overall_revenue = TL_stars.StarsAmount.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.next_withdrawal_at = inputSerializedData.readInt32(z);
+        }
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-21080943);
+        int flag = TLObject.setFlag(this.flags, 1, this.withdrawal_enabled);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        this.current_balance.serializeToStream(outputSerializedData);
+        this.available_balance.serializeToStream(outputSerializedData);
+        this.overall_revenue.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeInt32(this.next_withdrawal_at);
+        }
+    }
 }

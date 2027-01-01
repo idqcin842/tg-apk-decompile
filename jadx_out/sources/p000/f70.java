@@ -1,24 +1,18 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class f70 implements lo7 {
+public final class f70 implements jq7 {
 
     /* renamed from: a */
-    public static final f70 f17527a = new f70();
+    public static final f70 f17629a = new f70();
 
     /* renamed from: b */
-    public static final w64 f17528b = new w64("startMs", AbstractC1442pw.m22213p(AbstractC1442pw.m22212o(bu8.class, new C1036ly(1))));
+    public static final m84 f17630b = m84.m16225c("logRequest");
 
-    /* renamed from: c */
-    public static final w64 f17529c = new w64("endMs", AbstractC1442pw.m22213p(AbstractC1442pw.m22212o(bu8.class, new C1036ly(2))));
-
-    @Override // p000.uy3
+    @Override // p000.zz3
     /* renamed from: a */
-    public final void mo111a(Object obj, Object obj2) {
-        ynb ynbVar = (ynb) obj;
-        mo7 mo7Var = (mo7) obj2;
-        mo7Var.mo6964e(f17528b, ynbVar.f87783a);
-        mo7Var.mo6964e(f17529c, ynbVar.f87784b);
+    public final void mo141a(Object obj, Object obj2) {
+        ((kq7) obj2).mo1799a(f17630b, ((j80) ((jf0) obj)).f33477a);
     }
 }

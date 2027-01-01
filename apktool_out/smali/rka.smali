@@ -1,949 +1,167 @@
 .class public final Lrka;
-.super Landroid/text/SpannableStringBuilder;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lm36;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final a:Ljava/lang/Class;
-
-.field public final b:Ljava/util/ArrayList;
+.field public final synthetic q:Lhcf;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/Class;Ljava/lang/CharSequence;)V
+.method public constructor <init>(Lhcf;Landroid/content/Context;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p2}, Landroid/text/SpannableStringBuilder;-><init>(Ljava/lang/CharSequence;)V
+    iput-object p1, p0, Lrka;->q:Lhcf;
 
     .line 2
     .line 3
-    .line 4
-    new-instance p2, Ljava/util/ArrayList;
+    invoke-direct {p0, p2}, Lm36;-><init>(Landroid/content/Context;)V
 
+    .line 4
     .line 5
     .line 6
-    invoke-direct {p2}, Ljava/util/ArrayList;-><init>()V
-
-    .line 7
-    .line 8
-    .line 9
-    iput-object p2, p0, Lrka;->b:Ljava/util/ArrayList;
-
-    .line 10
-    .line 11
-    const-string p2, "watcherClass cannot be null"
-
-    .line 12
-    .line 13
-    invoke-static {p1, p2}, Ldre;->a(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 14
-    .line 15
-    .line 16
-    iput-object p1, p0, Lrka;->a:Ljava/lang/Class;
-
-    .line 17
-    .line 18
-    return-void
-.end method
-
-.method public constructor <init>(Ljava/lang/Class;Lrka;II)V
-    .locals 0
-
-    .line 19
-    invoke-direct {p0, p2, p3, p4}, Landroid/text/SpannableStringBuilder;-><init>(Ljava/lang/CharSequence;II)V
-
-    .line 20
-    new-instance p2, Ljava/util/ArrayList;
-
-    invoke-direct {p2}, Ljava/util/ArrayList;-><init>()V
-
-    iput-object p2, p0, Lrka;->b:Ljava/util/ArrayList;
-
-    .line 21
-    const-string p2, "watcherClass cannot be null"
-
-    invoke-static {p1, p2}, Ldre;->a(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 22
-    iput-object p1, p0, Lrka;->a:Ljava/lang/Class;
-
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()V
+.method public final g(Landroid/view/View;Lj69;)V
     .locals 3
 
     .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    :goto_0
-    iget-object v1, p0, Lrka;->b:Ljava/util/ArrayList;
-
-    .line 3
-    .line 4
-    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
-
-    .line 5
-    .line 6
-    .line 7
-    move-result v2
-
-    .line 8
-    if-ge v0, v2, :cond_0
-
-    .line 9
-    .line 10
-    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object v1
-
-    .line 14
-    check-cast v1, Lqka;
-
-    .line 15
-    .line 16
-    iget-object v1, v1, Lqka;->b:Ljava/util/concurrent/atomic/AtomicInteger;
-
-    .line 17
-    .line 18
-    invoke-virtual {v1}, Ljava/util/concurrent/atomic/AtomicInteger;->incrementAndGet()I
-
-    .line 19
-    .line 20
-    .line 21
-    add-int/lit8 v0, v0, 0x1
-
-    .line 22
-    .line 23
-    goto :goto_0
-
-    .line 24
-    :cond_0
-    return-void
-.end method
-
-.method public final append(C)Landroid/text/Editable;
-    .locals 0
-
-    .line 7
-    invoke-super {p0, p1}, Landroid/text/SpannableStringBuilder;->append(C)Landroid/text/SpannableStringBuilder;
-
-    return-object p0
-.end method
-
-.method public final append(Ljava/lang/CharSequence;)Landroid/text/Editable;
-    .locals 0
-
-    .line 1
-    invoke-super {p0, p1}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
+    iget-object v0, p0, Lrka;->q:Lhcf;
 
     .line 2
     .line 3
+    iget-object v0, v0, Lhcf;->a:Lta;
+
     .line 4
-    return-object p0
-.end method
-
-.method public final append(Ljava/lang/CharSequence;II)Landroid/text/Editable;
-    .locals 0
-
-    .line 10
-    invoke-super {p0, p1, p2, p3}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;II)Landroid/text/SpannableStringBuilder;
-
-    return-object p0
-.end method
-
-.method public final append(C)Landroid/text/SpannableStringBuilder;
-    .locals 0
-
-    .line 8
-    invoke-super {p0, p1}, Landroid/text/SpannableStringBuilder;->append(C)Landroid/text/SpannableStringBuilder;
-
-    return-object p0
-.end method
-
-.method public final append(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
-    .locals 0
-
     .line 5
-    invoke-super {p0, p1}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
-
-    return-object p0
-.end method
-
-.method public final append(Ljava/lang/CharSequence;II)Landroid/text/SpannableStringBuilder;
-    .locals 0
-
-    .line 11
-    invoke-super {p0, p1, p2, p3}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;II)Landroid/text/SpannableStringBuilder;
-
-    return-object p0
-.end method
-
-.method public final append(Ljava/lang/CharSequence;Ljava/lang/Object;I)Landroid/text/SpannableStringBuilder;
-    .locals 0
-
-    .line 13
-    invoke-super {p0, p1, p2, p3}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;Ljava/lang/Object;I)Landroid/text/SpannableStringBuilder;
-
-    return-object p0
-.end method
-
-.method public final append(C)Ljava/lang/Appendable;
-    .locals 0
-
-    .line 9
-    invoke-super {p0, p1}, Landroid/text/SpannableStringBuilder;->append(C)Landroid/text/SpannableStringBuilder;
-
-    return-object p0
-.end method
-
-.method public final append(Ljava/lang/CharSequence;)Ljava/lang/Appendable;
-    .locals 0
+    if-eqz v0, :cond_0
 
     .line 6
-    invoke-super {p0, p1}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
-
-    return-object p0
-.end method
-
-.method public final append(Ljava/lang/CharSequence;II)Ljava/lang/Appendable;
-    .locals 0
-
-    .line 12
-    invoke-super {p0, p1, p2, p3}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;II)Landroid/text/SpannableStringBuilder;
-
-    return-object p0
-.end method
-
-.method public final b()V
-    .locals 5
-
-    .line 1
-    invoke-virtual {p0}, Lrka;->e()V
-
-    .line 2
-    .line 3
-    .line 4
-    const/4 v0, 0x0
-
-    .line 5
-    move v1, v0
-
-    .line 6
-    :goto_0
-    iget-object v2, p0, Lrka;->b:Ljava/util/ArrayList;
-
     .line 7
-    .line 8
-    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView;->getLayoutManager()Lz59;
 
+    .line 8
     .line 9
     .line 10
+    move-result-object v0
+
     .line 11
-    move-result v3
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 12
-    if-ge v1, v3, :cond_0
-
     .line 13
     .line 14
-    invoke-virtual {v2, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-static {p1}, Lz59;->y(Landroid/view/View;)I
 
     .line 15
     .line 16
     .line 17
-    move-result-object v2
+    move-result p1
 
     .line 18
-    check-cast v2, Lqka;
+    invoke-virtual {v0}, Lz59;->E()I
 
     .line 19
     .line 20
-    invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
-
     .line 21
+    move-result v0
+
     .line 22
+    sub-int/2addr p1, v0
+
     .line 23
-    move-result v3
+    const/4 v0, 0x0
 
     .line 24
-    invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
+    filled-new-array {v0, p1}, [I
 
     .line 25
     .line 26
     .line 27
-    move-result v4
+    move-result-object p1
 
     .line 28
-    invoke-virtual {v2, p0, v0, v3, v4}, Lqka;->onTextChanged(Ljava/lang/CharSequence;III)V
+    aget v0, p1, v0
 
     .line 29
     .line 30
+    const/4 v1, 0x1
+
     .line 31
-    add-int/lit8 v1, v1, 0x1
+    aget p1, p1, v1
 
     .line 32
     .line 33
-    goto :goto_0
+    invoke-static {v0}, Ljava/lang/Math;->abs(I)I
 
     .line 34
-    :cond_0
-    return-void
-.end method
-
-.method public final c(Ljava/lang/Object;)Lqka;
-    .locals 3
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    :goto_0
-    iget-object v1, p0, Lrka;->b:Ljava/util/ArrayList;
-
-    .line 3
-    .line 4
-    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
-
-    .line 5
-    .line 6
-    .line 7
-    move-result v2
-
-    .line 8
-    if-ge v0, v2, :cond_1
-
-    .line 9
-    .line 10
-    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object v1
-
-    .line 14
-    check-cast v1, Lqka;
-
-    .line 15
-    .line 16
-    iget-object v2, v1, Lqka;->a:Ljava/lang/Object;
-
-    .line 17
-    .line 18
-    if-ne v2, p1, :cond_0
-
-    .line 19
-    .line 20
-    return-object v1
-
-    .line 21
-    :cond_0
-    add-int/lit8 v0, v0, 0x1
-
-    .line 22
-    .line 23
-    goto :goto_0
-
-    .line 24
-    :cond_1
-    const/4 p0, 0x0
-
-    .line 25
-    return-object p0
-.end method
-
-.method public final d(Ljava/lang/Object;)Z
-    .locals 0
-
-    .line 1
-    if-eqz p1, :cond_0
-
-    .line 2
-    .line 3
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p1
-
-    .line 7
-    iget-object p0, p0, Lrka;->a:Ljava/lang/Class;
-
-    .line 8
-    .line 9
-    if-ne p0, p1, :cond_0
-
-    .line 10
-    .line 11
-    const/4 p0, 0x1
-
-    .line 12
-    return p0
-
-    .line 13
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 14
-    return p0
-.end method
-
-.method public final delete(II)Landroid/text/Editable;
-    .locals 0
-
-    .line 1
-    invoke-super {p0, p1, p2}, Landroid/text/SpannableStringBuilder;->delete(II)Landroid/text/SpannableStringBuilder;
-
-    .line 2
-    .line 3
-    .line 4
-    return-object p0
-.end method
-
-.method public final delete(II)Landroid/text/SpannableStringBuilder;
-    .locals 0
-
-    .line 5
-    invoke-super {p0, p1, p2}, Landroid/text/SpannableStringBuilder;->delete(II)Landroid/text/SpannableStringBuilder;
-
-    return-object p0
-.end method
-
-.method public final e()V
-    .locals 3
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    :goto_0
-    iget-object v1, p0, Lrka;->b:Ljava/util/ArrayList;
-
-    .line 3
-    .line 4
-    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
-
-    .line 5
-    .line 6
-    .line 7
-    move-result v2
-
-    .line 8
-    if-ge v0, v2, :cond_0
-
-    .line 9
-    .line 10
-    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object v1
-
-    .line 14
-    check-cast v1, Lqka;
-
-    .line 15
-    .line 16
-    iget-object v1, v1, Lqka;->b:Ljava/util/concurrent/atomic/AtomicInteger;
-
-    .line 17
-    .line 18
-    invoke-virtual {v1}, Ljava/util/concurrent/atomic/AtomicInteger;->decrementAndGet()I
-
-    .line 19
-    .line 20
-    .line 21
-    add-int/lit8 v0, v0, 0x1
-
-    .line 22
-    .line 23
-    goto :goto_0
-
-    .line 24
-    :cond_0
-    return-void
-.end method
-
-.method public final getSpanEnd(Ljava/lang/Object;)I
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0, p1}, Lrka;->d(Ljava/lang/Object;)Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    if-eqz v0, :cond_0
-
-    .line 6
-    .line 7
-    invoke-virtual {p0, p1}, Lrka;->c(Ljava/lang/Object;)Lqka;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object v0
-
-    .line 11
-    if-eqz v0, :cond_0
-
-    .line 12
-    .line 13
-    move-object p1, v0
-
-    .line 14
-    :cond_0
-    invoke-super {p0, p1}, Landroid/text/SpannableStringBuilder;->getSpanEnd(Ljava/lang/Object;)I
-
-    .line 15
-    .line 16
-    .line 17
-    move-result p0
-
-    .line 18
-    return p0
-.end method
-
-.method public final getSpanFlags(Ljava/lang/Object;)I
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0, p1}, Lrka;->d(Ljava/lang/Object;)Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    if-eqz v0, :cond_0
-
-    .line 6
-    .line 7
-    invoke-virtual {p0, p1}, Lrka;->c(Ljava/lang/Object;)Lqka;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object v0
-
-    .line 11
-    if-eqz v0, :cond_0
-
-    .line 12
-    .line 13
-    move-object p1, v0
-
-    .line 14
-    :cond_0
-    invoke-super {p0, p1}, Landroid/text/SpannableStringBuilder;->getSpanFlags(Ljava/lang/Object;)I
-
-    .line 15
-    .line 16
-    .line 17
-    move-result p0
-
-    .line 18
-    return p0
-.end method
-
-.method public final getSpanStart(Ljava/lang/Object;)I
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0, p1}, Lrka;->d(Ljava/lang/Object;)Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    if-eqz v0, :cond_0
-
-    .line 6
-    .line 7
-    invoke-virtual {p0, p1}, Lrka;->c(Ljava/lang/Object;)Lqka;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object v0
-
-    .line 11
-    if-eqz v0, :cond_0
-
-    .line 12
-    .line 13
-    move-object p1, v0
-
-    .line 14
-    :cond_0
-    invoke-super {p0, p1}, Landroid/text/SpannableStringBuilder;->getSpanStart(Ljava/lang/Object;)I
-
-    .line 15
-    .line 16
-    .line 17
-    move-result p0
-
-    .line 18
-    return p0
-.end method
-
-.method public final getSpans(IILjava/lang/Class;)[Ljava/lang/Object;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lrka;->a:Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    if-ne v0, p3, :cond_1
-
-    .line 4
-    .line 5
-    const-class v0, Lqka;
-
-    .line 6
-    .line 7
-    invoke-super {p0, p1, p2, v0}, Landroid/text/SpannableStringBuilder;->getSpans(IILjava/lang/Class;)[Ljava/lang/Object;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object p0
-
-    .line 11
-    check-cast p0, [Lqka;
-
-    .line 12
-    .line 13
-    array-length p1, p0
-
-    .line 14
-    invoke-static {p3, p1}, Ljava/lang/reflect/Array;->newInstance(Ljava/lang/Class;I)Ljava/lang/Object;
-
-    .line 15
-    .line 16
-    .line 17
-    move-result-object p1
-
-    .line 18
-    check-cast p1, [Ljava/lang/Object;
-
-    .line 19
-    .line 20
-    const/4 p2, 0x0
-
-    .line 21
-    :goto_0
-    array-length p3, p0
-
-    .line 22
-    if-ge p2, p3, :cond_0
-
-    .line 23
-    .line 24
-    aget-object p3, p0, p2
-
-    .line 25
-    .line 26
-    iget-object p3, p3, Lqka;->a:Ljava/lang/Object;
-
-    .line 27
-    .line 28
-    aput-object p3, p1, p2
-
-    .line 29
-    .line 30
-    add-int/lit8 p2, p2, 0x1
-
-    .line 31
-    .line 32
-    goto :goto_0
-
-    .line 33
-    :cond_0
-    return-object p1
-
-    .line 34
-    :cond_1
-    invoke-super {p0, p1, p2, p3}, Landroid/text/SpannableStringBuilder;->getSpans(IILjava/lang/Class;)[Ljava/lang/Object;
-
     .line 35
     .line 36
+    move-result v1
+
     .line 37
-    move-result-object p0
+    invoke-static {p1}, Ljava/lang/Math;->abs(I)I
 
     .line 38
-    return-object p0
-.end method
+    .line 39
+    .line 40
+    move-result v2
 
-.method public final insert(ILjava/lang/CharSequence;)Landroid/text/Editable;
-    .locals 0
+    .line 41
+    invoke-static {v1, v2}, Ljava/lang/Math;->max(II)I
 
-    .line 1
-    invoke-super {p0, p1, p2}, Landroid/text/SpannableStringBuilder;->insert(ILjava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
+    .line 42
+    .line 43
+    .line 44
+    move-result v1
 
-    .line 2
-    .line 3
-    .line 4
-    return-object p0
-.end method
+    .line 45
+    invoke-virtual {p0, v1}, Lm36;->m(I)I
 
-.method public final insert(ILjava/lang/CharSequence;II)Landroid/text/Editable;
-    .locals 0
+    .line 46
+    .line 47
+    .line 48
+    move-result v1
 
-    .line 6
-    invoke-super {p0, p1, p2, p3, p4}, Landroid/text/SpannableStringBuilder;->insert(ILjava/lang/CharSequence;II)Landroid/text/SpannableStringBuilder;
+    .line 49
+    if-lez v1, :cond_0
 
-    return-object p0
-.end method
+    .line 50
+    .line 51
+    iget-object p0, p0, Lm36;->j:Landroid/view/animation/DecelerateInterpolator;
 
-.method public final insert(ILjava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
-    .locals 0
+    .line 52
+    .line 53
+    invoke-virtual {p2, v0, p1, v1, p0}, Lj69;->b(IIILandroid/view/animation/Interpolator;)V
 
-    .line 5
-    invoke-super {p0, p1, p2}, Landroid/text/SpannableStringBuilder;->insert(ILjava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
-
-    return-object p0
-.end method
-
-.method public final insert(ILjava/lang/CharSequence;II)Landroid/text/SpannableStringBuilder;
-    .locals 0
-
-    .line 7
-    invoke-super {p0, p1, p2, p3, p4}, Landroid/text/SpannableStringBuilder;->insert(ILjava/lang/CharSequence;II)Landroid/text/SpannableStringBuilder;
-
-    return-object p0
-.end method
-
-.method public final nextSpanTransition(IILjava/lang/Class;)I
-    .locals 1
-
-    .line 1
-    if-eqz p3, :cond_0
-
-    .line 2
-    .line 3
-    iget-object v0, p0, Lrka;->a:Ljava/lang/Class;
-
-    .line 4
-    .line 5
-    if-ne v0, p3, :cond_1
-
-    .line 6
-    .line 7
+    .line 54
+    .line 55
+    .line 56
     :cond_0
-    const-class p3, Lqka;
-
-    .line 8
-    .line 9
-    :cond_1
-    invoke-super {p0, p1, p2, p3}, Landroid/text/SpannableStringBuilder;->nextSpanTransition(IILjava/lang/Class;)I
-
-    .line 10
-    .line 11
-    .line 12
-    move-result p0
-
-    .line 13
-    return p0
-.end method
-
-.method public final removeSpan(Ljava/lang/Object;)V
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0, p1}, Lrka;->d(Ljava/lang/Object;)Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    if-eqz v0, :cond_0
-
-    .line 6
-    .line 7
-    invoke-virtual {p0, p1}, Lrka;->c(Ljava/lang/Object;)Lqka;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object v0
-
-    .line 11
-    if-eqz v0, :cond_1
-
-    .line 12
-    .line 13
-    move-object p1, v0
-
-    .line 14
-    goto :goto_0
-
-    .line 15
-    :cond_0
-    const/4 v0, 0x0
-
-    .line 16
-    :cond_1
-    :goto_0
-    invoke-super {p0, p1}, Landroid/text/SpannableStringBuilder;->removeSpan(Ljava/lang/Object;)V
-
-    .line 17
-    .line 18
-    .line 19
-    if-eqz v0, :cond_2
-
-    .line 20
-    .line 21
-    iget-object p0, p0, Lrka;->b:Ljava/util/ArrayList;
-
-    .line 22
-    .line 23
-    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
-
-    .line 24
-    .line 25
-    .line 26
-    :cond_2
     return-void
 .end method
 
-.method public final bridge synthetic replace(IILjava/lang/CharSequence;)Landroid/text/Editable;
-    .locals 0
-
-    .line 12
-    invoke-virtual {p0, p1, p2, p3}, Lrka;->replace(IILjava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
-
-    return-object p0
-.end method
-
-.method public final bridge synthetic replace(IILjava/lang/CharSequence;II)Landroid/text/Editable;
-    .locals 0
-
-    .line 11
-    invoke-virtual/range {p0 .. p5}, Lrka;->replace(IILjava/lang/CharSequence;II)Landroid/text/SpannableStringBuilder;
-
-    return-object p0
-.end method
-
-.method public final replace(IILjava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
+.method public final l(Landroid/util/DisplayMetrics;)F
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Lrka;->a()V
+    iget p0, p1, Landroid/util/DisplayMetrics;->densityDpi:I
 
     .line 2
     .line 3
+    int-to-float p0, p0
+
     .line 4
-    invoke-super {p0, p1, p2, p3}, Landroid/text/SpannableStringBuilder;->replace(IILjava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
+    const/high16 p1, 0x42c80000    # 100.0f
 
     .line 5
     .line 6
+    div-float/2addr p1, p0
+
     .line 7
-    invoke-virtual {p0}, Lrka;->e()V
-
-    .line 8
-    .line 9
-    .line 10
-    return-object p0
-.end method
-
-.method public final replace(IILjava/lang/CharSequence;II)Landroid/text/SpannableStringBuilder;
-    .locals 0
-
-    .line 13
-    invoke-virtual {p0}, Lrka;->a()V
-
-    .line 14
-    invoke-super/range {p0 .. p5}, Landroid/text/SpannableStringBuilder;->replace(IILjava/lang/CharSequence;II)Landroid/text/SpannableStringBuilder;
-
-    .line 15
-    invoke-virtual {p0}, Lrka;->e()V
-
-    return-object p0
-.end method
-
-.method public final setSpan(Ljava/lang/Object;III)V
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0, p1}, Lrka;->d(Ljava/lang/Object;)Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    if-eqz v0, :cond_0
-
-    .line 6
-    .line 7
-    new-instance v0, Lqka;
-
-    .line 8
-    .line 9
-    invoke-direct {v0, p1}, Lqka;-><init>(Ljava/lang/Object;)V
-
-    .line 10
-    .line 11
-    .line 12
-    iget-object p1, p0, Lrka;->b:Ljava/util/ArrayList;
-
-    .line 13
-    .line 14
-    invoke-virtual {p1, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 15
-    .line 16
-    .line 17
-    move-object p1, v0
-
-    .line 18
-    :cond_0
-    invoke-super {p0, p1, p2, p3, p4}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
-
-    .line 19
-    .line 20
-    .line 21
-    return-void
-.end method
-
-.method public final subSequence(II)Ljava/lang/CharSequence;
-    .locals 2
-
-    .line 1
-    new-instance v0, Lrka;
-
-    .line 2
-    .line 3
-    iget-object v1, p0, Lrka;->a:Ljava/lang/Class;
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1, p0, p1, p2}, Lrka;-><init>(Ljava/lang/Class;Lrka;II)V
-
-    .line 6
-    .line 7
-    .line 8
-    return-object v0
+    return p1
 .end method

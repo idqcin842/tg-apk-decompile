@@ -1,154 +1,223 @@
 .class public final Lpac;
-.super Lorg/telegram/tgnet/TLRPC$TL_messageEntityCustomEmoji;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lorg/telegram/tgnet/TLObject;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public a:Ljava/lang/String;
+.field public bg_danger:Z
 
-.field public b:Lqac;
+.field public bg_primary:Z
 
-.field public c:B
+.field public bg_success:Z
+
+.field public flags:I
+
+.field public link:Z
 
 
 # virtual methods
-.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
-    .locals 1
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    invoke-super {p0, p1, p2}, Lorg/telegram/tgnet/TLRPC$TL_messageEntityCustomEmoji;->readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    const-string p0, "richButtonStyle"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 0
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 2
     .line 3
     .line 4
-    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readByte(Z)B
+    move-result p1
 
     .line 5
+    iput p1, p0, Lpac;->flags:I
+
     .line 6
     .line 7
-    move-result v0
+    const/4 p2, 0x1
 
     .line 8
-    iput-byte v0, p0, Lpac;->c:B
+    invoke-static {p1, p2}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 9
     .line 10
-    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readBool(Z)Z
-
     .line 11
-    .line 12
-    .line 13
-    move-result v0
+    move-result p1
 
+    .line 12
+    iput-boolean p1, p0, Lpac;->bg_primary:Z
+
+    .line 13
     .line 14
-    if-eqz v0, :cond_0
+    iget p1, p0, Lpac;->flags:I
 
     .line 15
     .line 16
-    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
+    const/4 p2, 0x2
 
     .line 17
+    invoke-static {p1, p2}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
     .line 18
     .line 19
-    move-result-object p1
-
     .line 20
-    iput-object p1, p0, Lpac;->a:Ljava/lang/String;
-
-    .line 21
-    .line 22
-    :cond_0
-    iget-object p1, p0, Lpac;->a:Ljava/lang/String;
-
-    .line 23
-    .line 24
-    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    .line 25
-    .line 26
-    .line 27
     move-result p1
 
-    .line 28
-    if-eqz p1, :cond_1
+    .line 21
+    iput-boolean p1, p0, Lpac;->bg_danger:Z
 
+    .line 22
+    .line 23
+    iget p1, p0, Lpac;->flags:I
+
+    .line 24
+    .line 25
+    const/4 p2, 0x4
+
+    .line 26
+    invoke-static {p1, p2}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 27
+    .line 28
     .line 29
+    move-result p1
+
     .line 30
-    const/4 p1, 0x0
+    iput-boolean p1, p0, Lpac;->bg_success:Z
 
     .line 31
-    iput-object p1, p0, Lpac;->a:Ljava/lang/String;
-
     .line 32
+    iget p1, p0, Lpac;->flags:I
+
     .line 33
-    :cond_1
+    .line 34
+    const/16 p2, 0x8
+
+    .line 35
+    .line 36
+    invoke-static {p1, p2}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 37
+    .line 38
+    .line 39
+    move-result p1
+
+    .line 40
+    iput-boolean p1, p0, Lpac;->link:Z
+
+    .line 41
+    .line 42
     return-void
 .end method
 
 .method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
-    .locals 1
+    .locals 3
 
     .line 1
-    invoke-super {p0, p1}, Lorg/telegram/tgnet/TLRPC$TL_messageEntityCustomEmoji;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    const v0, 0x3c610bd
 
     .line 2
     .line 3
     .line 4
-    iget-byte v0, p0, Lpac;->c:B
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
 
     .line 5
     .line 6
-    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeByte(B)V
-
     .line 7
+    iget v0, p0, Lpac;->flags:I
+
     .line 8
     .line 9
-    iget-object v0, p0, Lpac;->a:Ljava/lang/String;
+    const/4 v1, 0x1
 
     .line 10
-    .line 11
-    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+    iget-boolean v2, p0, Lpac;->bg_primary:Z
 
+    .line 11
     .line 12
+    invoke-static {v0, v1, v2}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+
     .line 13
     .line 14
-    move-result v0
-
     .line 15
-    xor-int/lit8 v0, v0, 0x1
+    move-result v0
 
     .line 16
+    iput v0, p0, Lpac;->flags:I
+
     .line 17
-    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeBool(Z)V
-
     .line 18
+    const/4 v1, 0x2
+
     .line 19
+    iget-boolean v2, p0, Lpac;->bg_danger:Z
+
     .line 20
-    iget-object v0, p0, Lpac;->a:Ljava/lang/String;
-
     .line 21
-    .line 22
-    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+    invoke-static {v0, v1, v2}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
 
+    .line 22
     .line 23
     .line 24
-    .line 25
     move-result v0
 
-    .line 26
-    if-nez v0, :cond_0
+    .line 25
+    iput v0, p0, Lpac;->flags:I
 
+    .line 26
     .line 27
+    const/4 v1, 0x4
+
     .line 28
-    iget-object p0, p0, Lpac;->a:Ljava/lang/String;
+    iget-boolean v2, p0, Lpac;->bg_success:Z
 
     .line 29
     .line 30
-    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
+    invoke-static {v0, v1, v2}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
 
     .line 31
     .line 32
     .line 33
-    :cond_0
+    move-result v0
+
+    .line 34
+    iput v0, p0, Lpac;->flags:I
+
+    .line 35
+    .line 36
+    const/16 v1, 0x8
+
+    .line 37
+    .line 38
+    iget-boolean v2, p0, Lpac;->link:Z
+
+    .line 39
+    .line 40
+    invoke-static {v0, v1, v2}, Lorg/telegram/tgnet/TLObject;->setFlag(IIZ)I
+
+    .line 41
+    .line 42
+    .line 43
+    move-result v0
+
+    .line 44
+    iput v0, p0, Lpac;->flags:I
+
+    .line 45
+    .line 46
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 47
+    .line 48
+    .line 49
     return-void
 .end method

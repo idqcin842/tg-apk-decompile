@@ -1,22 +1,19 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class fce implements lo7 {
+import android.graphics.Bitmap;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class fce {
 
     /* renamed from: a */
-    public static final fce f18133a = new fce();
+    public final Bitmap f18063a;
 
-    static {
-        eqb.m6874x(eqb.m6867q(xkd.class, new yjd(1)));
-    }
+    /* renamed from: b */
+    public final C1025ln f18064b;
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
-        }
-        throw null;
+    public fce(gce gceVar, Bitmap bitmap) {
+        this.f18064b = new C1025ln(0.0f, gceVar.f21919q, 0L, 240L, b03.f3708h);
+        this.f18063a = bitmap;
     }
 }

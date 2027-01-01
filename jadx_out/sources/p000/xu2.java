@@ -8,19 +8,19 @@ import java.util.Set;
 import p003j$.util.DesugarCollections;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class xu2 implements fn4 {
+public final /* synthetic */ class xu2 implements hp4 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f84862a = 0;
+    public final /* synthetic */ byte f87489a = 0;
 
     public /* synthetic */ xu2() {
     }
 
-    @Override // p000.fn4
+    @Override // p000.hp4
     public final Object invoke(Object obj) {
-        switch (this.f84862a) {
+        switch (this.f87489a) {
             case 0:
                 uu2 uu2Var = (uu2) obj;
                 if (uu2Var instanceof zu2) {
@@ -28,43 +28,43 @@ public final /* synthetic */ class xu2 implements fn4 {
                 }
                 return null;
             default:
-                mf7 mf7Var = (mf7) obj;
-                Map m15599a = mf7Var.m15599a();
-                LinkedHashMap linkedHashMap = mf7Var.f42210a;
-                Iterator it = m15599a.entrySet().iterator();
+                hh7 hh7Var = (hh7) obj;
+                Map m10663a = hh7Var.m10663a();
+                LinkedHashMap linkedHashMap = hh7Var.f27014a;
+                Iterator it = m10663a.entrySet().iterator();
                 long j = 0;
                 while (true) {
                     if (it.hasNext()) {
                         Map.Entry entry = (Map.Entry) it.next();
                         if (entry.getValue() instanceof Set) {
-                            sh8 sh8Var = (sh8) entry.getKey();
+                            kj8 kj8Var = (kj8) entry.getKey();
                             Set set = (Set) entry.getValue();
-                            String m8892c = gc5.m8892c(System.currentTimeMillis());
-                            if (set.contains(m8892c)) {
-                                Object[] objArr = {m8892c};
+                            String m24697c = qe5.m24697c(System.currentTimeMillis());
+                            if (set.contains(m24697c)) {
+                                Object[] objArr = {m24697c};
                                 HashSet hashSet = new HashSet(1);
                                 Object obj2 = objArr[0];
                                 Objects.requireNonNull(obj2);
                                 if (hashSet.add(obj2)) {
-                                    mf7Var.m15601c(sh8Var, DesugarCollections.unmodifiableSet(hashSet));
+                                    hh7Var.m10665c(kj8Var, DesugarCollections.unmodifiableSet(hashSet));
                                     j++;
                                 } else {
-                                    ix5.m12229n(obj2, "duplicate element: ");
+                                    kp5.m14735p(obj2, "duplicate element: ");
                                 }
                             } else {
-                                sh8Var.getClass();
-                                mf7Var.m15600b();
-                                linkedHashMap.remove(sh8Var);
+                                kj8Var.getClass();
+                                hh7Var.m10664b();
+                                linkedHashMap.remove(kj8Var);
                             }
                         }
                     } else {
-                        sh8 sh8Var2 = gc5.f22071c;
+                        kj8 kj8Var2 = qe5.f62775c;
                         if (j == 0) {
-                            sh8Var2.getClass();
-                            mf7Var.m15600b();
-                            linkedHashMap.remove(sh8Var2);
+                            kj8Var2.getClass();
+                            hh7Var.m10664b();
+                            linkedHashMap.remove(kj8Var2);
                         } else {
-                            mf7Var.m15601c(sh8Var2, Long.valueOf(j));
+                            hh7Var.m10665c(kj8Var2, Long.valueOf(j));
                         }
                     }
                 }
@@ -72,6 +72,6 @@ public final /* synthetic */ class xu2 implements fn4 {
         }
     }
 
-    public /* synthetic */ xu2(gc5 gc5Var) {
+    public /* synthetic */ xu2(qe5 qe5Var) {
     }
 }

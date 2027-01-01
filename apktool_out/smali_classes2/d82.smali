@@ -1,241 +1,311 @@
-.class public final synthetic Ld82;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+.class public final Ld82;
+.super Landroid/animation/AnimatorListenerAdapter;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Lg92;
+.field public final synthetic a:B
 
-.field public final synthetic b:F
+.field public final synthetic b:Landroid/view/View;
 
-.field public final synthetic c:F
+.field public final synthetic c:Lo69;
 
-.field public final synthetic d:F
-
-.field public final synthetic e:F
-
-.field public final synthetic f:F
-
-.field public final synthetic g:F
-
-.field public final synthetic h:F
-
-.field public final synthetic i:F
+.field public final synthetic d:Li82;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lg92;FFFFFFFF)V
-    .locals 0
+.method public constructor <init>(Li82;Landroid/view/View;Lo69;)V
+    .locals 1
+
+    const/4 v0, 0x1
+
+    iput-byte v0, p0, Ld82;->a:B
+
+    .line 14
+    iput-object p1, p0, Ld82;->d:Li82;
+
+    iput-object p2, p0, Ld82;->b:Landroid/view/View;
+
+    iput-object p3, p0, Ld82;->c:Lo69;
+
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+
+    return-void
+.end method
+
+.method public constructor <init>(Li82;Lo69;Landroid/view/View;)V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v0, 0x0
 
     .line 2
+    iput-byte v0, p0, Ld82;->a:B
+
     .line 3
     .line 4
-    iput-object p1, p0, Ld82;->a:Lg92;
+    iput-object p1, p0, Ld82;->d:Li82;
 
     .line 5
     .line 6
-    iput p2, p0, Ld82;->b:F
+    iput-object p2, p0, Ld82;->c:Lo69;
 
     .line 7
     .line 8
-    iput p3, p0, Ld82;->c:F
+    iput-object p3, p0, Ld82;->b:Landroid/view/View;
 
     .line 9
     .line 10
-    iput p4, p0, Ld82;->d:F
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
 
     .line 11
     .line 12
-    iput p5, p0, Ld82;->e:F
-
     .line 13
-    .line 14
-    iput p6, p0, Ld82;->f:F
+    return-void
+.end method
 
-    .line 15
-    .line 16
-    iput p7, p0, Ld82;->g:F
+.method private final a(Landroid/animation/Animator;)V
+    .locals 0
 
-    .line 17
-    .line 18
-    iput p8, p0, Ld82;->h:F
-
-    .line 19
-    .line 20
-    iput p9, p0, Ld82;->i:F
-
-    .line 21
-    .line 22
+    .line 1
     return-void
 .end method
 
 
 # virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 7
+.method public final onAnimationCancel(Landroid/animation/Animator;)V
+    .locals 1
 
     .line 1
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    iget-byte v0, p0, Ld82;->a:B
 
     .line 2
     .line 3
-    .line 4
-    move-result-object p1
+    packed-switch v0, :pswitch_data_0
 
+    .line 4
     .line 5
-    check-cast p1, Ljava/lang/Float;
+    .line 6
+    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationCancel(Landroid/animation/Animator;)V
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+
+    .line 10
+    :pswitch_0
+    iget-object p0, p0, Ld82;->b:Landroid/view/View;
+
+    .line 11
+    .line 12
+    const/high16 p1, 0x3f800000    # 1.0f
+
+    .line 13
+    .line 14
+    invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
+
+    .line 15
+    .line 16
+    .line 17
+    return-void
+
+    .line 18
+    nop
+
+    .line 19
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final onAnimationEnd(Landroid/animation/Animator;)V
+    .locals 5
+
+    .line 1
+    iget-byte v0, p0, Ld82;->a:B
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Ld82;->c:Lo69;
+
+    .line 4
+    .line 5
+    iget-object v2, p0, Ld82;->d:Li82;
 
     .line 6
     .line 7
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    const/4 v3, 0x0
 
     .line 8
+    const/high16 v4, 0x3f800000    # 1.0f
+
     .line 9
     .line 10
-    move-result p1
+    iget-object p0, p0, Ld82;->b:Landroid/view/View;
 
     .line 11
-    iget-object v0, p0, Ld82;->a:Lg92;
-
     .line 12
-    .line 13
-    invoke-virtual {v0}, Lg92;->getTransitionParams()Ln92;
+    packed-switch v0, :pswitch_data_0
 
+    .line 13
     .line 14
     .line 15
+    invoke-virtual {p1}, Landroid/animation/Animator;->removeAllListeners()V
+
     .line 16
-    move-result-object v1
-
     .line 17
-    iput p1, v1, Ln92;->L1:F
-
     .line 18
-    .line 19
-    invoke-virtual {v0}, Lg92;->getTransitionParams()Ln92;
+    invoke-virtual {p0, v4}, Landroid/view/View;->setAlpha(F)V
 
+    .line 19
     .line 20
     .line 21
+    invoke-virtual {p0, v4}, Landroid/view/View;->setScaleX(F)V
+
     .line 22
-    move-result-object v1
-
     .line 23
-    iget v1, v1, Ln92;->L1:F
-
     .line 24
-    .line 25
-    const/high16 v2, 0x3f800000    # 1.0f
+    invoke-virtual {p0, v4}, Landroid/view/View;->setScaleY(F)V
 
+    .line 25
     .line 26
     .line 27
-    cmpl-float v1, v1, v2
+    invoke-virtual {p0, v3}, Landroid/view/View;->setTranslationX(F)V
 
     .line 28
     .line 29
-    if-lez v1, :cond_0
-
     .line 30
-    .line 31
-    invoke-virtual {v0}, Lg92;->getTransitionParams()Ln92;
+    invoke-virtual {p0, v3}, Landroid/view/View;->setTranslationY(F)V
 
+    .line 31
     .line 32
     .line 33
-    .line 34
-    move-result-object v1
+    iget-object p0, v2, Lg83;->A:Ljava/util/ArrayList;
 
+    .line 34
     .line 35
-    iput v2, v1, Ln92;->L1:F
+    invoke-virtual {p0, v1}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
 
     .line 36
     .line 37
-    :cond_0
-    invoke-virtual {v0}, Lg92;->getPhotoImage()Lorg/telegram/messenger/ImageReceiver;
-
     .line 38
-    .line 39
-    .line 40
-    move-result-object v1
+    move-result p0
 
+    .line 39
+    if-eqz p0, :cond_0
+
+    .line 40
     .line 41
-    sub-float/2addr v2, p1
+    invoke-virtual {v2, v1}, Lx59;->d(Lo69;)V
 
     .line 42
-    iget v3, p0, Ld82;->c:F
-
     .line 43
     .line 44
-    mul-float/2addr v3, v2
+    invoke-virtual {v2}, Lg83;->G()V
 
     .line 45
-    iget v4, p0, Ld82;->b:F
-
     .line 46
     .line 47
-    add-float/2addr v3, v4
+    :cond_0
+    return-void
 
     .line 48
-    iget v4, p0, Ld82;->e:F
+    :pswitch_0
+    invoke-virtual {p1}, Landroid/animation/Animator;->removeAllListeners()V
 
     .line 49
     .line 50
-    mul-float/2addr v4, v2
-
     .line 51
-    iget v5, p0, Ld82;->d:F
+    invoke-virtual {p0, v4}, Landroid/view/View;->setAlpha(F)V
 
     .line 52
     .line 53
-    add-float/2addr v4, v5
-
     .line 54
-    iget v5, p0, Ld82;->f:F
+    invoke-virtual {p0, v4}, Landroid/view/View;->setScaleX(F)V
 
     .line 55
     .line 56
-    mul-float/2addr v5, v2
-
     .line 57
-    iget v6, p0, Ld82;->g:F
+    invoke-virtual {p0, v4}, Landroid/view/View;->setScaleY(F)V
 
     .line 58
     .line 59
-    mul-float/2addr v6, p1
-
     .line 60
-    add-float/2addr v6, v5
+    invoke-virtual {p0, v3}, Landroid/view/View;->setTranslationY(F)V
 
     .line 61
-    iget v5, p0, Ld82;->h:F
-
     .line 62
     .line 63
-    mul-float/2addr v5, v2
+    invoke-virtual {p0, v3}, Landroid/view/View;->setTranslationY(F)V
 
     .line 64
-    iget p0, p0, Ld82;->i:F
-
     .line 65
     .line 66
-    mul-float/2addr p0, p1
+    iget-object p0, v2, Lg83;->y:Ljava/util/ArrayList;
 
     .line 67
-    add-float/2addr p0, v5
-
     .line 68
-    invoke-virtual {v1, v3, v4, v6, p0}, Lorg/telegram/messenger/ImageReceiver;->i0(FFFF)V
+    invoke-virtual {p0, v1}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
 
     .line 69
     .line 70
     .line 71
-    invoke-virtual {v0}, Lg92;->invalidate()V
+    move-result p0
 
     .line 72
+    if-eqz p0, :cond_1
+
     .line 73
     .line 74
+    invoke-virtual {v2, v1}, Lbja;->u(Lo69;)V
+
+    .line 75
+    .line 76
+    .line 77
+    invoke-virtual {v2}, Lg83;->G()V
+
+    .line 78
+    .line 79
+    .line 80
+    :cond_1
     return-void
+
+    .line 81
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final onAnimationStart(Landroid/animation/Animator;)V
+    .locals 1
+
+    .line 1
+    iget-byte v0, p0, Ld82;->a:B
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationStart(Landroid/animation/Animator;)V
+
+    .line 7
+    .line 8
+    .line 9
+    :pswitch_0
+    return-void
+
+    .line 10
+    nop
+
+    .line 11
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

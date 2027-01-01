@@ -1,67 +1,63 @@
 package p000;
 
-import android.view.View;
 import java.util.ArrayList;
-import org.telegram.messenger.support.LongSparseLongArray;
-import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class o7c {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public abstract class o7c extends TLObject {
+    public long access_hash;
+    public long admin_id;
+    public boolean conference_supported;
+    public ArrayList<d8c> connections = new ArrayList<>();
+    public mmb custom_parameters;
+    public int date;
+    public byte[] g_a_hash;
+    public byte[] g_a_or_b;
+    public byte[] g_b;
 
-    /* renamed from: f */
-    public static final o7c[] f48116f = new o7c[4];
+    /* renamed from: id */
+    public long f49692id;
+    public long key_fingerprint;
+    public boolean need_debug;
+    public boolean need_rating;
+    public boolean p2p_allowed;
+    public long participant_id;
+    public u7c protocol;
+    public p7c reason;
+    public int receive_date;
+    public boolean video;
 
     /* renamed from: a */
-    public final int f48117a;
-
-    /* renamed from: b */
-    public final LongSparseLongArray f48118b = new LongSparseLongArray();
-
-    /* renamed from: c */
-    public final ArrayList f48119c = new ArrayList();
-
-    /* renamed from: d */
-    public final ArrayList f48120d = new ArrayList();
-
-    /* renamed from: e */
-    public final n7c f48121e = new n7c(this);
-
-    public o7c(int i) {
-        this.f48117a = i;
-    }
-
-    /* renamed from: a */
-    public final void m17278a(h49 h49Var) {
-        TLRPC.UserStatus userStatus;
-        long currentTimeMillis = System.currentTimeMillis();
-        ArrayList arrayList = this.f48119c;
-        arrayList.clear();
-        for (int i = 0; i < h49Var.getChildCount(); i++) {
-            View childAt = h49Var.getChildAt(i);
-            long dialogId = childAt instanceof ab3 ? ((ab3) childAt).getDialogId() : childAt instanceof b7c ? ((b7c) childAt).getDialogId() : 0L;
-            LongSparseLongArray longSparseLongArray = this.f48118b;
-            int i2 = this.f48117a;
-            if (dialogId > 0) {
-                TLRPC.User m5272X1 = d97.m5125s1(i2).m5272X1(Long.valueOf(dialogId));
-                if (m5272X1 != null && !m5272X1.bot && !m5272X1.self && !m5272X1.contact && (userStatus = m5272X1.status) != null && !(userStatus instanceof TLRPC.TL_userStatusEmpty) && currentTimeMillis - longSparseLongArray.get(dialogId, 0L) > 3600000) {
-                    longSparseLongArray.put(dialogId, currentTimeMillis);
-                    arrayList.add(Long.valueOf(dialogId));
-                }
-            } else {
-                TLRPC.Chat m5212M0 = d97.m5125s1(i2).m5212M0(Long.valueOf(-dialogId));
-                if (ha2.m10347T(m5212M0) && !ha2.m10385p0(m5212M0) && currentTimeMillis - longSparseLongArray.get(dialogId, 0L) > 3600000) {
-                    longSparseLongArray.put(dialogId, currentTimeMillis);
-                    arrayList.add(Long.valueOf(dialogId));
-                }
-            }
+    public static o7c m18384a(InputSerializedData inputSerializedData, int i, boolean z) {
+        TLObject c8cVar;
+        switch (i) {
+            case -1770029977:
+                c8cVar = new c8c();
+                break;
+            case -987599081:
+                c8cVar = new b8c();
+                break;
+            case 347139340:
+                c8cVar = new a8c();
+                break;
+            case 810769141:
+                c8cVar = new w7c();
+                break;
+            case 912311057:
+                c8cVar = new x7c();
+                break;
+            case 1355435489:
+                c8cVar = new y7c();
+                break;
+            case 1399245077:
+                c8cVar = new z7c();
+                break;
+            default:
+                c8cVar = null;
+                break;
         }
-        if (arrayList.isEmpty()) {
-            return;
-        }
-        this.f48120d.addAll(arrayList);
-        n7c n7cVar = this.f48121e;
-        AbstractC1097nl.m16800r(n7cVar);
-        AbstractC1097nl.m16744f3(n7cVar, 300L);
+        return (o7c) TLObject.TLdeserialize("PhoneCall", c8cVar, inputSerializedData, i, z);
     }
 }

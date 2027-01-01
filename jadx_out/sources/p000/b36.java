@@ -1,69 +1,157 @@
 package p000;
 
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Paint;
 import android.graphics.RectF;
+import android.view.View;
+import android.view.animation.DecelerateInterpolator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class b36 implements Comparable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class b36 extends View {
+
+    /* renamed from: w */
+    public static DecelerateInterpolator f4089w;
+
+    /* renamed from: x */
+    public static Paint f4090x;
 
     /* renamed from: a */
-    public final Object f4365a;
+    public long f4091a;
 
     /* renamed from: b */
-    public int f4366b;
+    public float f4092b;
 
     /* renamed from: c */
-    public final e9c f4367c;
+    public float f4093c;
 
     /* renamed from: d */
-    public final e9c f4368d;
+    public long f4094d;
 
     /* renamed from: e */
-    public final f9c f4369e;
+    public float f4095e;
 
     /* renamed from: f */
-    public final e9c f4370f;
+    public float f4096f;
 
     /* renamed from: h */
-    public boolean f4371h = false;
+    public int f4097h;
 
-    public b36(int i, Object obj, boolean z) {
-        this.f4365a = obj;
-        this.f4366b = i;
-        this.f4368d = new e9c(z ? 1.0f : 0.0f);
-        this.f4367c = new e9c(i);
-        this.f4369e = new f9c();
-        this.f4370f = new e9c(0.0f);
-        m2210a(false);
-    }
+    /* renamed from: n */
+    public int f4098n;
 
-    /* renamed from: a */
-    public final void m2210a(boolean z) {
-        this.f4367c.m6339c(z);
-        this.f4368d.m6339c(z);
-        this.f4369e.m7286c(z);
-        this.f4370f.m6339c(z);
-        Object obj = this.f4365a;
-        if (obj instanceof f9c) {
-            ((f9c) obj).m7286c(z);
+    /* renamed from: r */
+    public final RectF f4099r;
+
+    /* renamed from: s */
+    public qb1 f4100s;
+
+    public b36(Context context) {
+        super(context);
+        this.f4096f = 1.0f;
+        this.f4099r = new RectF();
+        if (f4089w == null) {
+            f4089w = new DecelerateInterpolator();
+            Paint paint = new Paint(1);
+            f4090x = paint;
+            paint.setStrokeCap(Paint.Cap.ROUND);
+            f4090x.setStrokeWidth(AbstractC0361gm.m8796M(2.0f));
         }
     }
 
-    /* renamed from: b */
-    public final RectF m2211b() {
-        f9c f9cVar = this.f4369e;
-        RectF rectF = f9cVar.f17793e;
-        rectF.set(f9cVar.f17789a.f14978a, f9cVar.f17790b.f14978a, f9cVar.f17791c.f14978a, f9cVar.f17792d.f14978a);
-        return rectF;
+    /* renamed from: a */
+    public final void m1910a(boolean z, float f) {
+        if (z) {
+            this.f4093c = this.f4095e;
+        } else {
+            this.f4095e = f;
+            this.f4093c = f;
+        }
+        if (f != 1.0f) {
+            this.f4096f = 1.0f;
+        }
+        this.f4092b = f;
+        this.f4094d = 0L;
+        this.f4091a = System.currentTimeMillis();
+        invalidate();
     }
 
-    /* renamed from: c */
-    public final float m2212c() {
-        return foe.m7753a(this.f4368d.f14978a, 0.0f, 1.0f);
+    public float getCurrentProgress() {
+        return this.f4092b;
     }
 
-    @Override // java.lang.Comparable
-    public final int compareTo(Object obj) {
-        return Integer.compare(this.f4366b, ((b36) obj).f4366b);
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        int i = this.f4097h;
+        RectF rectF = this.f4099r;
+        if (i != 0 && this.f4095e != 1.0f) {
+            f4090x.setColor(i);
+            f4090x.setAlpha((int) (this.f4096f * 255.0f));
+            getWidth();
+            rectF.set(0.0f, 0.0f, getWidth(), getHeight());
+            canvas.drawRoundRect(rectF, getHeight() / 2.0f, getHeight() / 2.0f, f4090x);
+        }
+        f4090x.setColor(this.f4098n);
+        f4090x.setAlpha((int) (this.f4096f * 255.0f));
+        rectF.set(0.0f, 0.0f, getWidth() * this.f4095e, getHeight());
+        canvas.drawRoundRect(rectF, getHeight() / 2.0f, getHeight() / 2.0f, f4090x);
+        if (this.f4096f > 0.0f) {
+            qb1 qb1Var = this.f4100s;
+            if (qb1Var == null) {
+                qb1Var = new qb1(xm7.f86751o2, 0);
+                this.f4100s = qb1Var;
+                qb1Var.f62493k = false;
+                qb1Var.f62496n = 0.8f;
+                qb1Var.f62495m = 1.2f;
+            }
+            qb1Var.f62488f = getMeasuredWidth();
+            this.f4100s.m24643a(getHeight() / 2.0f, canvas, rectF, null);
+            invalidate();
+        }
+        long currentTimeMillis = System.currentTimeMillis();
+        long j = currentTimeMillis - this.f4091a;
+        this.f4091a = currentTimeMillis;
+        float f = this.f4095e;
+        if (f != 1.0f) {
+            float f2 = this.f4092b;
+            if (f != f2) {
+                float f3 = this.f4093c;
+                float f4 = f2 - f3;
+                if (f4 > 0.0f) {
+                    long j2 = this.f4094d + j;
+                    this.f4094d = j2;
+                    if (j2 >= 300) {
+                        this.f4095e = f2;
+                        this.f4093c = f2;
+                        this.f4094d = 0L;
+                    } else {
+                        this.f4095e = (f4089w.getInterpolation(j2 / 300.0f) * f4) + f3;
+                    }
+                }
+                invalidate();
+            }
+        }
+        float f5 = this.f4095e;
+        if (f5 < 1.0f || f5 != 1.0f) {
+            return;
+        }
+        float f6 = this.f4096f;
+        if (f6 != 0.0f) {
+            float f7 = f6 - (j / 200.0f);
+            this.f4096f = f7;
+            if (f7 <= 0.0f) {
+                this.f4096f = 0.0f;
+            }
+            invalidate();
+        }
+    }
+
+    public void setBackColor(int i) {
+        this.f4097h = i;
+    }
+
+    public void setProgressColor(int i) {
+        this.f4098n = i;
     }
 }

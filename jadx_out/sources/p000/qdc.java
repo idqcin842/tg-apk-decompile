@@ -1,24 +1,40 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class qdc {
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-    /* renamed from: d */
-    public static final C1089nd f59569d = new C1089nd(20, (byte) 13);
-
-    /* renamed from: a */
-    public int f59570a;
-
-    /* renamed from: b */
-    public sp6 f59571b;
-
-    /* renamed from: c */
-    public sp6 f59572c;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class qdc extends TLObject {
 
     /* renamed from: a */
-    public static qdc m22641a() {
-        qdc qdcVar = (qdc) f59569d.m16251W();
-        return qdcVar == null ? new qdc() : qdcVar;
+    public static final /* synthetic */ int f62700a = 0;
+
+    /* renamed from: id */
+    public String f62701id;
+    public ArrayList<dzb> prices = new ArrayList<>();
+    public String title;
+
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "shippingOption";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.f62701id = inputSerializedData.readString(z);
+        this.title = inputSerializedData.readString(z);
+        this.prices = Vector.deserialize(inputSerializedData, new wod((byte) 27), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1239335713);
+        outputSerializedData.writeString(this.f62701id);
+        outputSerializedData.writeString(this.title);
+        Vector.serialize(outputSerializedData, this.prices);
     }
 }

@@ -1,31 +1,43 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.ParcelFileDescriptor;
-import android.os.Parcelable;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.NativeByteBuffer;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class rrd extends AbstractC0005a4 {
-    public static final Parcelable.Creator<rrd> CREATOR = new ypd((byte) 5);
+public final class rrd extends TLMethod {
+    public NativeByteBuffer data;
+    public asb peer;
+    public long random_id;
 
-    /* renamed from: a */
-    public final int f64330a;
-
-    /* renamed from: b */
-    public final ParcelFileDescriptor f64331b;
-
-    public rrd(int i, ParcelFileDescriptor parcelFileDescriptor) {
-        this.f64330a = i;
-        this.f64331b = parcelFileDescriptor;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return m2d.m16081a(inputSerializedData, i, z);
     }
 
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29787q(parcel, 2, 4);
-        parcel.writeInt(this.f64330a);
-        wse.m29781k(parcel, 3, this.f64331b, i);
-        wse.m29789s(parcel, m29788r);
+    @Override // org.telegram.tgnet.TLObject
+    public final void freeResources() {
+        NativeByteBuffer nativeByteBuffer;
+        if (this.disableFree || (nativeByteBuffer = this.data) == null) {
+            return;
+        }
+        nativeByteBuffer.reuse();
+        this.data = null;
+    }
+
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.sendEncryptedService";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(852769188);
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt64(this.random_id);
+        outputSerializedData.writeByteBuffer(this.data);
     }
 }

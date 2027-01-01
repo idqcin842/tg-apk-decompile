@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_messageReactionsOld;
-.super Lorg/telegram/tgnet/TLRPC$TL_messageReactions;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lj4c;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -23,7 +23,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$TL_messageReactions;-><init>()V
+    invoke-direct {p0}, Li4c;-><init>()V
 
     .line 2
     .line 3
@@ -34,7 +34,7 @@
 
 # virtual methods
 .method public readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
-    .locals 2
+    .locals 3
 
     .line 1
     invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
@@ -45,7 +45,7 @@
     move-result v0
 
     .line 5
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$MessageReactions;->flags:I
+    iput v0, p0, Li4c;->flags:I
 
     .line 6
     .line 7
@@ -60,18 +60,18 @@
     move-result v0
 
     .line 12
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$MessageReactions;->min:Z
+    iput-boolean v0, p0, Li4c;->min:Z
 
     .line 13
     .line 14
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageReactions;->flags:I
+    iget v0, p0, Li4c;->flags:I
 
     .line 15
     .line 16
-    const/4 v1, 0x4
+    const/4 v2, 0x4
 
     .line 17
-    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+    invoke-static {v0, v2}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 18
     .line 19
@@ -79,79 +79,71 @@
     move-result v0
 
     .line 21
-    iput-boolean v0, p0, Lorg/telegram/tgnet/TLRPC$MessageReactions;->can_see_list:Z
+    iput-boolean v0, p0, Li4c;->can_see_list:Z
 
     .line 22
     .line 23
-    new-instance v0, Lodb;
+    new-instance v0, Lr1e;
 
     .line 24
     .line 25
-    const/16 v1, 0x1a
+    invoke-direct {v0, v1}, Lr1e;-><init>(B)V
 
     .line 26
     .line 27
-    invoke-direct {v0, v1}, Lodb;-><init>(B)V
-
     .line 28
-    .line 29
-    .line 30
     invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
 
+    .line 29
+    .line 30
     .line 31
-    .line 32
-    .line 33
     move-result-object v0
 
+    .line 32
+    iput-object v0, p0, Li4c;->results:Ljava/util/ArrayList;
+
+    .line 33
     .line 34
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$MessageReactions;->results:Ljava/util/ArrayList;
+    iget v0, p0, Li4c;->flags:I
 
     .line 35
     .line 36
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageReactions;->flags:I
-
-    .line 37
-    .line 38
     const/4 v1, 0x2
 
-    .line 39
+    .line 37
     invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
+    .line 38
+    .line 39
     .line 40
-    .line 41
-    .line 42
     move-result v0
 
-    .line 43
+    .line 41
     if-eqz v0, :cond_0
+
+    .line 42
+    .line 43
+    new-instance v0, Lr1e;
 
     .line 44
     .line 45
-    new-instance v0, Lodb;
+    invoke-direct {v0, v1}, Lr1e;-><init>(B)V
 
     .line 46
     .line 47
-    const/16 v1, 0x1b
-
     .line 48
-    .line 49
-    invoke-direct {v0, v1}, Lodb;-><init>(B)V
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
 
+    .line 49
     .line 50
     .line 51
+    move-result-object p1
+
     .line 52
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
+    iput-object p1, p0, Li4c;->recent_reactions:Ljava/util/ArrayList;
 
     .line 53
     .line 54
-    .line 55
-    move-result-object p1
-
-    .line 56
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$MessageReactions;->recent_reactions:Ljava/util/ArrayList;
-
-    .line 57
-    .line 58
     :cond_0
     return-void
 .end method
@@ -170,14 +162,14 @@
     .line 5
     .line 6
     .line 7
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageReactions;->flags:I
+    iget v0, p0, Li4c;->flags:I
 
     .line 8
     .line 9
     const/4 v1, 0x1
 
     .line 10
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$MessageReactions;->min:Z
+    iget-boolean v2, p0, Li4c;->min:Z
 
     .line 11
     .line 12
@@ -189,14 +181,14 @@
     move-result v0
 
     .line 16
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$MessageReactions;->flags:I
+    iput v0, p0, Li4c;->flags:I
 
     .line 17
     .line 18
     const/4 v1, 0x4
 
     .line 19
-    iget-boolean v2, p0, Lorg/telegram/tgnet/TLRPC$MessageReactions;->can_see_list:Z
+    iget-boolean v2, p0, Li4c;->can_see_list:Z
 
     .line 20
     .line 21
@@ -208,7 +200,7 @@
     move-result v0
 
     .line 25
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$MessageReactions;->flags:I
+    iput v0, p0, Li4c;->flags:I
 
     .line 26
     .line 27
@@ -217,7 +209,7 @@
     .line 28
     .line 29
     .line 30
-    iget-object v0, p0, Lorg/telegram/tgnet/TLRPC$MessageReactions;->results:Ljava/util/ArrayList;
+    iget-object v0, p0, Li4c;->results:Ljava/util/ArrayList;
 
     .line 31
     .line 32
@@ -226,7 +218,7 @@
     .line 33
     .line 34
     .line 35
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$MessageReactions;->flags:I
+    iget v0, p0, Li4c;->flags:I
 
     .line 36
     .line 37
@@ -245,7 +237,7 @@
 
     .line 43
     .line 44
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$MessageReactions;->recent_reactions:Ljava/util/ArrayList;
+    iget-object p0, p0, Li4c;->recent_reactions:Ljava/util/ArrayList;
 
     .line 45
     .line 46

@@ -1,19 +1,14 @@
-.class public final synthetic Lld6;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Lorg/telegram/tgnet/RequestDelegate;
+.class public final Lld6;
+.super Landroid/widget/ViewSwitcher;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lrd6;
-
 
 # direct methods
-.method public synthetic constructor <init>(Lrd6;B)V
+.method public synthetic constructor <init>(Landroid/content/Context;B)V
     .locals 0
 
     .line 1
@@ -21,81 +16,97 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lld6;->b:Lrd6;
+    invoke-direct {p0, p1}, Landroid/widget/ViewSwitcher;-><init>(Landroid/content/Context;)V
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 6
-    .line 7
-    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final run(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
-    .locals 2
+.method public final onMeasure(II)V
+    .locals 1
 
     .line 1
-    iget-byte v0, p0, Lld6;->a:B
+    iget-byte p2, p0, Lld6;->a:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Lld6;->b:Lrd6;
+    packed-switch p2, :pswitch_data_0
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
-
     .line 6
+    const/high16 p2, 0x42c80000    # 100.0f
+
     .line 7
     .line 8
-    new-instance v0, Lnd6;
+    invoke-static {p2}, Lgm;->M(F)I
 
     .line 9
     .line 10
-    const/4 v1, 0x1
-
     .line 11
-    invoke-direct {v0, p0, p2, p1, v1}, Lnd6;-><init>(Lrd6;Lorg/telegram/tgnet/TLRPC$TL_error;Lorg/telegram/tgnet/TLObject;B)V
+    move-result p2
 
     .line 12
+    const/high16 v0, -0x80000000
+
     .line 13
     .line 14
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p2, v0}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
     .line 15
     .line 16
     .line 17
-    return-void
+    move-result p2
 
     .line 18
-    :pswitch_0
-    new-instance v0, Lnd6;
+    invoke-super {p0, p1, p2}, Landroid/widget/ViewSwitcher;->onMeasure(II)V
 
     .line 19
     .line 20
-    const/4 v1, 0x0
-
     .line 21
-    invoke-direct {v0, p0, p2, p1, v1}, Lnd6;-><init>(Lrd6;Lorg/telegram/tgnet/TLRPC$TL_error;Lorg/telegram/tgnet/TLObject;B)V
+    return-void
 
     .line 22
+    :pswitch_0
+    const/high16 p2, 0x42c80000    # 100.0f
+
     .line 23
     .line 24
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {p2}, Lgm;->M(F)I
 
     .line 25
     .line 26
     .line 27
-    return-void
+    move-result p2
 
     .line 28
-    nop
+    const/high16 v0, -0x80000000
 
     .line 29
+    .line 30
+    invoke-static {p2, v0}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    .line 31
+    .line 32
+    .line 33
+    move-result p2
+
+    .line 34
+    invoke-super {p0, p1, p2}, Landroid/widget/ViewSwitcher;->onMeasure(II)V
+
+    .line 35
+    .line 36
+    .line 37
+    return-void
+
+    .line 38
+    nop
+
+    .line 39
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

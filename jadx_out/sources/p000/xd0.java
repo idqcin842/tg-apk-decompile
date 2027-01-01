@@ -1,63 +1,132 @@
 package p000;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.widget.FrameLayout;
+import java.io.Serializable;
+import java.lang.reflect.Field;
+import java.lang.reflect.Method;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public abstract class xd0 extends FrameLayout implements hs7 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public abstract class xd0 implements ju2, gv2, Serializable {
+    private final ju2 completion;
 
-    /* renamed from: a */
-    public final ckb f83466a;
-
-    /* renamed from: b */
-    public final h49 f83467b;
-
-    /* renamed from: c */
-    public final c16 f83468c;
-
-    public xd0(Context context, ckb ckbVar) {
-        super(context);
-        this.f83466a = ckbVar;
-        h49 h49Var = new h49(context, ckbVar);
-        this.f83467b = h49Var;
-        h49Var.setNestedScrollingEnabled(true);
-        h49Var.setAdapter(mo7683a());
-        c16 c16Var = new c16(1, false);
-        this.f83468c = c16Var;
-        h49Var.setLayoutManager(c16Var);
-        h49Var.setClipToPadding(false);
-        addView(h49Var, ame.m1236c(-1.0f, -1));
+    public xd0(ju2 ju2Var) {
+        this.completion = ju2Var;
     }
 
-    /* renamed from: a */
-    public m49 mo7683a() {
-        return new mu0(this, (byte) 2);
+    public ju2 create(ju2 ju2Var) {
+        ju2Var.getClass();
+        throw new UnsupportedOperationException("create(Continuation) has not been overridden");
     }
 
-    @Override // android.view.ViewGroup, android.view.View
-    public final void dispatchDraw(Canvas canvas) {
-        super.dispatchDraw(canvas);
-        Paint m9577V0 = gkb.m9577V0("paintDivider", this.f83466a);
-        if (m9577V0 == null) {
-            m9577V0 = gkb.f23878j0;
+    public gv2 getCallerFrame() {
+        ju2 ju2Var = this.completion;
+        if (ju2Var instanceof gv2) {
+            return (gv2) ju2Var;
         }
-        canvas.drawLine(0.0f, getMeasuredHeight() - 1, getMeasuredWidth(), getMeasuredHeight() - 1, m9577V0);
+        return null;
     }
 
-    @Override // p000.hs7
-    public void setOffset(float f) {
-        if (Math.abs(f / getMeasuredWidth()) == 1.0f) {
-            h49 h49Var = this.f83467b;
-            if (h49Var.m1556L(0) == null || h49Var.m1556L(0).f33188a.getTop() != h49Var.getPaddingTop()) {
-                h49Var.m1610z0(0);
+    public final ju2 getCompletion() {
+        return this.completion;
+    }
+
+    public StackTraceElement getStackTraceElement() {
+        int i;
+        String str;
+        Method method;
+        Object invoke;
+        Method method2;
+        Object invoke2;
+        x43 x43Var = (x43) getClass().getAnnotation(x43.class);
+        String str2 = null;
+        if (x43Var == null) {
+            return null;
+        }
+        int m31583v = x43Var.m31583v();
+        if (m31583v > 1) {
+            throw new IllegalStateException(("Debug metadata version mismatch. Expected: 1, got " + m31583v + ". Please update the Kotlin standard library.").toString());
+        }
+        try {
+            Field declaredField = getClass().getDeclaredField("label");
+            declaredField.setAccessible(true);
+            Object obj = declaredField.get(this);
+            Integer num = obj instanceof Integer ? (Integer) obj : null;
+            i = (num != null ? num.intValue() : 0) - 1;
+        } catch (Exception unused) {
+            i = -1;
+        }
+        int i2 = i >= 0 ? x43Var.m31581l()[i] : -1;
+        se7 se7Var = g1g.f19868b;
+        se7 se7Var2 = g1g.f19867a;
+        if (se7Var == null) {
+            try {
+                se7 se7Var3 = new se7(Class.class.getDeclaredMethod("getModule", null), getClass().getClassLoader().loadClass("java.lang.Module").getDeclaredMethod("getDescriptor", null), getClass().getClassLoader().loadClass("java.lang.module.ModuleDescriptor").getDeclaredMethod("name", null));
+                g1g.f19868b = se7Var3;
+                se7Var = se7Var3;
+            } catch (Exception unused2) {
+                g1g.f19868b = se7Var2;
+                se7Var = se7Var2;
             }
         }
+        if (se7Var != se7Var2 && (method = se7Var.f69215a) != null && (invoke = method.invoke(getClass(), null)) != null && (method2 = se7Var.f69216b) != null && (invoke2 = method2.invoke(invoke, null)) != null) {
+            Method method3 = se7Var.f69217c;
+            Object invoke3 = method3 != null ? method3.invoke(invoke2, null) : null;
+            if (invoke3 instanceof String) {
+                str2 = (String) invoke3;
+            }
+        }
+        if (str2 == null) {
+            str = x43Var.m31579c();
+        } else {
+            str = str2 + '/' + x43Var.m31579c();
+        }
+        return new StackTraceElement(str, x43Var.m31582m(), x43Var.m31580f(), i2);
     }
 
-    public void setTopOffset(int i) {
-        this.f83467b.setPadding(0, i, 0, 0);
+    public Object invokeSuspend(Object obj) {
+        qih.m24862b(obj);
+        return yse.f90766a;
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    @Override // p000.ju2
+    public final void resumeWith(Object obj) {
+        while (true) {
+            xd0 xd0Var = this;
+            ju2 ju2Var = xd0Var.completion;
+            ju2Var.getClass();
+            try {
+                obj = xd0Var.invokeSuspend(obj);
+                if (obj == fv2.f19384a) {
+                    return;
+                }
+            } catch (Throwable th) {
+                obj = new gc9(th);
+            }
+            xd0Var.releaseIntercepted();
+            if (!(ju2Var instanceof xd0)) {
+                ju2Var.resumeWith(obj);
+                return;
+            }
+            this = ju2Var;
+        }
+    }
+
+    public String toString() {
+        StringBuilder sb = new StringBuilder("Continuation at ");
+        Object stackTraceElement = getStackTraceElement();
+        if (stackTraceElement == null) {
+            stackTraceElement = getClass().getName();
+        }
+        sb.append(stackTraceElement);
+        return sb.toString();
+    }
+
+    public ju2 create(Object obj, ju2 ju2Var) {
+        ju2Var.getClass();
+        throw new UnsupportedOperationException("create(Any?;Continuation) has not been overridden");
+    }
+
+    public void releaseIntercepted() {
     }
 }

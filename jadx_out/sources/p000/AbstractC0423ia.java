@@ -1,23 +1,23 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import java.util.ArrayList;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: ia */
 /* loaded from: classes2.dex */
-public abstract class AbstractC0423ia {
+public abstract class AbstractC0423ia extends n59 {
 
-    /* renamed from: a */
-    public int f29495a;
+    /* renamed from: c */
+    public final C0349ga f29704c = new C0349ga();
 
-    /* renamed from: b */
-    public boolean f29496b;
-
-    public AbstractC0423ia(int i, boolean z) {
-        this.f29495a = i;
-        this.f29496b = z;
-    }
-
-    /* renamed from: a */
-    public boolean mo2070a(AbstractC0423ia abstractC0423ia) {
-        return false;
+    /* renamed from: E */
+    public final void m11599E(ArrayList arrayList, ArrayList arrayList2) {
+        if (arrayList2 == null) {
+            arrayList2 = new ArrayList();
+        }
+        C0349ga c0349ga = this.f29704c;
+        c0349ga.f21566b = arrayList;
+        c0349ga.f21567c = arrayList2;
+        fzf.m7536a(c0349ga, true).m18676c(this);
     }
 }

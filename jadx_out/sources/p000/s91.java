@@ -1,231 +1,146 @@
 package p000;
 
-import android.graphics.PointF;
-import androidx.car.app.model.CarIcon;
-import androidx.core.graphics.drawable.IconCompat;
-import java.lang.reflect.Array;
-import java.util.ArrayList;
+import android.content.Context;
+import android.graphics.PorterDuff;
+import android.graphics.PorterDuffColorFilter;
+import android.widget.FrameLayout;
+import java.util.concurrent.atomic.AtomicBoolean;
+import java.util.concurrent.atomic.AtomicReference;
+import org.telegram.messenger.Utilities;
+import org.telegram.messenger.web.R;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
 public final class s91 {
 
-    /* renamed from: b */
-    public static final s91 f65787b;
-
     /* renamed from: a */
-    public int[] f65788a;
+    public final String f68777a;
 
-    static {
-        s91 s91Var = new s91();
-        s91Var.f65788a = new int[]{1, 2};
-        f65787b = s91Var;
+    /* renamed from: b */
+    public final Object f68778b;
+
+    /* renamed from: c */
+    public final Object f68779c;
+
+    /* renamed from: d */
+    public final Object f68780d;
+
+    /* renamed from: e */
+    public Object f68781e;
+
+    /* renamed from: f */
+    public Object f68782f;
+
+    /* renamed from: g */
+    public Object f68783g;
+
+    /* renamed from: h */
+    public Object f68784h;
+
+    public s91(Context context, b7b b7bVar) {
+        this.f68778b = new AtomicReference();
+        this.f68779c = new AtomicBoolean(false);
+        this.f68784h = new lx8(this, (byte) 0);
+        this.f68780d = b7bVar;
+        this.f68777a = ra7.m25539w1(sue.f70479w0).f65421S2;
+        Utilities.f52011e.m31119b(new co8(this, context, (byte) 20));
     }
 
     /* renamed from: a */
-    public static float[] m24315a(ArrayList arrayList) {
-        float f;
-        int i;
-        int i2;
-        float f2;
-        double d;
-        double d2;
-        double[] dArr;
-        ArrayList arrayList2;
-        float f3;
-        int i3;
-        int size = arrayList.size();
-        int i4 = 0;
-        int i5 = 0;
-        while (true) {
-            f = 255.0f;
-            if (i5 >= size) {
-                break;
-            }
-            PointF pointF = (PointF) arrayList.get(i5);
-            pointF.x *= 255.0f;
-            pointF.y *= 255.0f;
-            i5++;
+    public final void m26797a(w7b w7bVar) {
+        this.f68782f = w7bVar;
+        if (((AtomicReference) this.f68778b).get() == null || ((AtomicBoolean) this.f68779c).get()) {
+            return;
         }
-        int size2 = arrayList.size();
-        int i6 = 1;
-        double d3 = 1.0d;
-        if (size2 <= 0 || size2 == 1) {
-            i = 0;
-            i2 = 1;
-            f2 = 255.0f;
-            d = 1.0d;
-            d2 = 6.0d;
-            dArr = null;
-        } else {
-            char c = 2;
-            double[][] dArr2 = (double[][]) Array.newInstance((Class<?>) Double.TYPE, size2, 3);
-            double[] dArr3 = new double[size2];
-            double[] dArr4 = dArr2[0];
-            dArr4[1] = 1.0d;
-            double d4 = 0.0d;
-            dArr4[0] = 0.0d;
-            dArr4[2] = 0.0d;
-            int i7 = 1;
-            while (true) {
-                i3 = size2 - 1;
-                if (i7 >= i3) {
-                    break;
-                }
-                PointF pointF2 = (PointF) arrayList.get(i7 - 1);
-                PointF pointF3 = (PointF) arrayList.get(i7);
-                int i8 = i7 + 1;
-                double d5 = d3;
-                PointF pointF4 = (PointF) arrayList.get(i8);
-                double[] dArr5 = dArr2[i7];
-                char c2 = c;
-                float f4 = pointF3.x;
-                double d6 = d4;
-                int i9 = i4;
-                int i10 = i6;
-                double d7 = f4 - pointF2.x;
-                dArr5[i9] = d7 / 6.0d;
-                float f5 = pointF4.x;
-                float f6 = f;
-                dArr5[i10] = (f5 - r14) / 3.0d;
-                double d8 = f5 - f4;
-                dArr5[c2] = d8 / 6.0d;
-                float f7 = pointF4.y;
-                float f8 = pointF3.y;
-                dArr3[i7] = ((f7 - f8) / d8) - ((f8 - pointF2.y) / d7);
-                i7 = i8;
-                c = c2;
-                d3 = d5;
-                d4 = d6;
-                i4 = i9;
-                i6 = i10;
-                f = f6;
-            }
-            i = i4;
-            i2 = i6;
-            f2 = f;
-            d = d3;
-            char c3 = c;
-            double d9 = d4;
-            d2 = 6.0d;
-            dArr3[i] = d9;
-            dArr3[i3] = d9;
-            double[] dArr6 = dArr2[i3];
-            dArr6[i2] = d;
-            dArr6[i] = d9;
-            dArr6[c3] = d9;
-            for (int i11 = i2; i11 < size2; i11++) {
-                double[] dArr7 = dArr2[i11];
-                double d10 = dArr7[i];
-                int i12 = i11 - 1;
-                double[] dArr8 = dArr2[i12];
-                double d11 = d10 / dArr8[i2];
-                dArr7[i2] = dArr7[i2] - (dArr8[c3] * d11);
-                dArr7[i] = d9;
-                dArr3[i11] = dArr3[i11] - (d11 * dArr3[i12]);
-            }
-            for (int i13 = size2 - 2; i13 >= 0; i13--) {
-                double[] dArr9 = dArr2[i13];
-                double d12 = dArr9[c3];
-                int i14 = i13 + 1;
-                double[] dArr10 = dArr2[i14];
-                double d13 = d12 / dArr10[i2];
-                dArr9[i2] = dArr9[i2] - (dArr10[i] * d13);
-                dArr9[c3] = d9;
-                dArr3[i13] = dArr3[i13] - (d13 * dArr3[i14]);
-            }
-            dArr = new double[size2];
-            for (int i15 = i; i15 < size2; i15++) {
-                dArr[i15] = dArr3[i15] / dArr2[i15][i2];
-            }
-        }
-        int length = dArr.length;
-        if (length < i2) {
-            arrayList2 = null;
-            f3 = 0.0f;
-        } else {
-            arrayList2 = new ArrayList(length + 1);
-            int i16 = i;
-            while (i16 < length - 1) {
-                PointF pointF5 = (PointF) arrayList.get(i16);
-                int i17 = i16 + 1;
-                PointF pointF6 = (PointF) arrayList.get(i17);
-                int i18 = (int) pointF5.x;
-                while (true) {
-                    float f9 = pointF6.x;
-                    if (i18 < ((int) f9)) {
-                        float f10 = i18;
-                        PointF pointF7 = pointF5;
-                        double d14 = f9 - pointF5.x;
-                        double d15 = (f10 - r12) / d14;
-                        double d16 = d - d15;
-                        int i19 = length;
-                        double[] dArr11 = dArr;
-                        float f11 = (float) (((((((d15 * d15) * d15) - d15) * dArr11[i17]) + ((((d16 * d16) * d16) - d16) * dArr11[i16])) * ((d14 * d14) / d2)) + (pointF6.y * d15) + (pointF7.y * d16));
-                        if (f11 > f2) {
-                            f11 = f2;
-                        } else if (f11 < 0.0f) {
-                            f11 = 0.0f;
-                        }
-                        arrayList2.add(new PointF(f10, f11));
-                        i18++;
-                        dArr = dArr11;
-                        pointF5 = pointF7;
-                        length = i19;
-                    }
-                }
-                i16 = i17;
-            }
-            f3 = 0.0f;
-            arrayList2.add((PointF) AbstractC1442pw.m22206i(1, arrayList));
-        }
-        int i20 = i;
-        float f12 = ((PointF) arrayList2.get(i20)).x;
-        if (f12 > f3) {
-            for (int i21 = (int) f12; i21 >= 0; i21--) {
-                arrayList2.add(i20, new PointF(i21, f3));
-            }
-        }
-        float f13 = ((PointF) AbstractC1442pw.m22206i(1, arrayList2)).x;
-        if (f13 < f2) {
-            for (int i22 = ((int) f13) + 1; i22 <= 255; i22++) {
-                arrayList2.add(new PointF(i22, f2));
-            }
-        }
-        float[] fArr = new float[arrayList2.size()];
-        int size3 = arrayList2.size();
-        while (i20 < size3) {
-            PointF pointF8 = (PointF) arrayList2.get(i20);
-            float sqrt = (float) Math.sqrt(Math.pow(pointF8.x - pointF8.y, 2.0d));
-            if (pointF8.x > pointF8.y) {
-                sqrt = -sqrt;
-            }
-            fArr[i20] = sqrt;
-            i20++;
-        }
-        return fArr;
+        Utilities.f52011e.m31118a((lx8) this.f68784h);
+        Utilities.f52011e.m31120c((lx8) this.f68784h, m26798b());
     }
 
     /* renamed from: b */
-    public final void m24316b(CarIcon carIcon) {
-        if (carIcon == null || carIcon.getType() != 1) {
-            return;
+    public final long m26798b() {
+        if (((mx8) this.f68781e) == null) {
+            return 750L;
         }
-        IconCompat icon = carIcon.getIcon();
-        if (icon == null) {
-            wdb.m29485b("Custom icon does not have a backing IconCompat");
-            return;
+        int m8231o = gca.m8231o();
+        if (m8231o != 1) {
+            return m8231o != 2 ? 800L : 80L;
         }
-        int m1434i = icon.m1434i();
-        for (int i : this.f65788a) {
-            if (m1434i == i) {
-                if (m1434i != 4 || "content".equalsIgnoreCase(icon.m1435j().getScheme())) {
-                    return;
-                }
-                ix5.m12229n(icon, "Unsupported URI scheme for: ");
+        return 400L;
+    }
+
+    /* renamed from: c */
+    public final void m26799c() {
+        this.f68783g = null;
+        j01 j01Var = (j01) this.f68784h;
+        if (j01Var != null) {
+            j01Var.m12822b();
+            this.f68784h = null;
+        }
+    }
+
+    /* renamed from: d */
+    public final void m26800d(boolean z) {
+        if (((AtomicBoolean) this.f68779c).getAndSet(z) != z) {
+            if (!z) {
+                Utilities.f52011e.m31118a((lx8) this.f68784h);
+                Utilities.f52011e.m31120c((lx8) this.f68784h, m26798b());
                 return;
             }
+            Utilities.f52011e.m31118a((lx8) this.f68784h);
+            if (((mx8) this.f68781e) != null) {
+                this.f68781e = null;
+                AbstractC0361gm.m8909h3(new lx8(this, (byte) 1));
+            }
         }
-        ix5.m12226k(ug9.m26550j(m1434i, "Custom icon type is not allowed: "));
+    }
+
+    /* renamed from: e */
+    public final void m26801e(long j, long j2, boolean z) {
+        s7e s7eVar = (s7e) this.f68781e;
+        Context context = (Context) this.f68778b;
+        if (!z) {
+            m26799c();
+            return;
+        }
+        boolean z2 = ((d01) this.f68783g) == null;
+        if (z2) {
+            d01 d01Var = new d01(context, s7eVar);
+            this.f68783g = d01Var;
+            d01Var.f10282a.setAutoRepeat(true);
+            ((d01) this.f68783g).f10282a.m31483f(R.raw.download_progress, 32, 32, null);
+            ((d01) this.f68783g).f10282a.setColorFilter(new PorterDuffColorFilter(-1, PorterDuff.Mode.SRC_IN));
+            ((d01) this.f68783g).f10283b.setText(x96.m31752a0(null, null, 2131744094, this.f68777a));
+            d01 d01Var2 = (d01) this.f68783g;
+            h01 h01Var = new h01(s7eVar, context, true);
+            h01Var.f24988b = new mp0(this, (byte) 23);
+            d01Var2.setButton(h01Var);
+            AbstractC1224e abstractC1224e = (AbstractC1224e) this.f68780d;
+            this.f68784h = abstractC1224e != null ? j01.m12820g(abstractC1224e, (d01) this.f68783g, -1) : j01.m12819f((FrameLayout) this.f68779c, (d01) this.f68783g, -1);
+        }
+        if (j2 > 0) {
+            ((d01) this.f68783g).f10284c.m18762c(x96.m31752a0(null, null, 2131744093, AbstractC0361gm.m8916j0(Math.min(j, j2), false, false), AbstractC0361gm.m8916j0(j2, false, false)), !z2, true);
+        }
+        if (z2) {
+            ((j01) this.f68784h).m12825k(true);
+        }
+    }
+
+    public s91(AbstractC1224e abstractC1224e, String str, uha uhaVar) {
+        this.f68778b = abstractC1224e.getContext();
+        this.f68779c = null;
+        this.f68780d = abstractC1224e;
+        this.f68781e = abstractC1224e.getResourceProvider();
+        this.f68777a = str;
+        this.f68782f = uhaVar;
+    }
+
+    public s91(Context context, FrameLayout frameLayout, s7e s7eVar, String str, Runnable runnable) {
+        this.f68778b = context;
+        this.f68779c = frameLayout;
+        this.f68780d = null;
+        this.f68781e = s7eVar;
+        this.f68777a = str;
+        this.f68782f = runnable;
     }
 }

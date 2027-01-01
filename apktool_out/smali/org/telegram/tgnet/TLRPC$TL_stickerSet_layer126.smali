@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_stickerSet_layer126;
 .super Lorg/telegram/tgnet/TLRPC$TL_stickerSet;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -34,7 +34,7 @@
 
 # virtual methods
 .method public readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
-    .locals 4
+    .locals 3
 
     .line 1
     invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
@@ -68,10 +68,10 @@
 
     .line 15
     .line 16
-    const/4 v2, 0x4
+    const/4 v1, 0x4
 
     .line 17
-    invoke-static {v0, v2}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 18
     .line 19
@@ -87,11 +87,11 @@
 
     .line 24
     .line 25
-    const/16 v2, 0x8
+    const/16 v1, 0x8
 
     .line 26
     .line 27
-    invoke-static {v0, v2}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 28
     .line 29
@@ -107,10 +107,10 @@
 
     .line 34
     .line 35
-    const/4 v2, 0x1
+    const/4 v1, 0x1
 
     .line 36
-    invoke-static {v0, v2}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 37
     .line 38
@@ -140,10 +140,10 @@
     .line 49
     .line 50
     .line 51
-    move-result-wide v2
+    move-result-wide v0
 
     .line 52
-    iput-wide v2, p0, Lorg/telegram/tgnet/TLRPC$StickerSet;->id:J
+    iput-wide v0, p0, Lorg/telegram/tgnet/TLRPC$StickerSet;->id:J
 
     .line 53
     .line 54
@@ -152,10 +152,10 @@
     .line 55
     .line 56
     .line 57
-    move-result-wide v2
+    move-result-wide v0
 
     .line 58
-    iput-wide v2, p0, Lorg/telegram/tgnet/TLRPC$StickerSet;->access_hash:J
+    iput-wide v0, p0, Lorg/telegram/tgnet/TLRPC$StickerSet;->access_hash:J
 
     .line 59
     .line 60
@@ -187,11 +187,11 @@
 
     .line 73
     .line 74
-    const/16 v2, 0x10
+    const/16 v1, 0x10
 
     .line 75
     .line 76
-    invoke-static {v0, v2}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 77
     .line 78
@@ -203,81 +203,85 @@
 
     .line 81
     .line 82
-    new-instance v0, Lodb;
+    new-instance v0, Lwod;
 
     .line 83
     .line 84
-    invoke-direct {v0, v1}, Lodb;-><init>(B)V
+    const/16 v2, 0x15
 
     .line 85
     .line 86
-    .line 87
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
+    invoke-direct {v0, v2}, Lwod;-><init>(B)V
 
+    .line 87
     .line 88
     .line 89
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
+
     .line 90
+    .line 91
+    .line 92
     move-result-object v0
 
-    .line 91
-    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$StickerSet;->thumbs:Ljava/util/ArrayList;
-
-    .line 92
     .line 93
-    :cond_1
-    iget v0, p0, Lorg/telegram/tgnet/TLRPC$StickerSet;->flags:I
+    iput-object v0, p0, Lorg/telegram/tgnet/TLRPC$StickerSet;->thumbs:Ljava/util/ArrayList;
 
     .line 94
     .line 95
-    invoke-static {v0, v2}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+    :cond_1
+    iget v0, p0, Lorg/telegram/tgnet/TLRPC$StickerSet;->flags:I
 
     .line 96
     .line 97
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
     .line 98
+    .line 99
+    .line 100
     move-result v0
 
-    .line 99
-    if-eqz v0, :cond_2
-
-    .line 100
     .line 101
-    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+    if-eqz v0, :cond_2
 
     .line 102
     .line 103
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
     .line 104
+    .line 105
+    .line 106
     move-result v0
 
-    .line 105
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$StickerSet;->thumb_dc_id:I
-
-    .line 106
     .line 107
-    :cond_2
-    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+    iput v0, p0, Lorg/telegram/tgnet/TLRPC$StickerSet;->thumb_dc_id:I
 
     .line 108
     .line 109
+    :cond_2
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
     .line 110
+    .line 111
+    .line 112
     move-result v0
 
-    .line 111
-    iput v0, p0, Lorg/telegram/tgnet/TLRPC$StickerSet;->count:I
-
-    .line 112
     .line 113
-    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+    iput v0, p0, Lorg/telegram/tgnet/TLRPC$StickerSet;->count:I
 
     .line 114
     .line 115
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
     .line 116
+    .line 117
+    .line 118
     move-result p1
 
-    .line 117
+    .line 119
     iput p1, p0, Lorg/telegram/tgnet/TLRPC$StickerSet;->hash:I
 
-    .line 118
-    .line 119
+    .line 120
+    .line 121
     return-void
 .end method
 

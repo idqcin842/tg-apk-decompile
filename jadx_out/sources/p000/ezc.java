@@ -1,71 +1,59 @@
 package p000;
 
-import android.view.WindowInsets;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
 public class ezc extends dzc {
+    public static final int constructor = -534646026;
 
-    /* renamed from: o */
-    public xm5 f16983o;
-
-    /* renamed from: p */
-    public xm5 f16984p;
-
-    /* renamed from: q */
-    public xm5 f16985q;
-
-    public ezc(kzc kzcVar, WindowInsets windowInsets) {
-        super(kzcVar, windowInsets);
-        this.f16983o = null;
-        this.f16984p = null;
-        this.f16985q = null;
+    @Override // org.telegram.tgnet.TLObject
+    public String getName() {
+        return "messages.botResults";
     }
 
-    @Override // p000.hzc
-    /* renamed from: h */
-    public xm5 mo7099h() {
-        xm5 xm5Var = this.f16984p;
-        if (xm5Var != null) {
-            return xm5Var;
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.gallery = TLObject.hasFlag(readInt32, 1);
+        this.query_id = inputSerializedData.readInt64(z);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.next_offset = inputSerializedData.readString(z);
         }
-        xm5 m30782c = xm5.m30782c(this.f7229c.getMandatorySystemGestureInsets());
-        this.f16984p = m30782c;
-        return m30782c;
-    }
-
-    @Override // p000.hzc
-    /* renamed from: j */
-    public xm5 mo7100j() {
-        xm5 xm5Var = this.f16983o;
-        if (xm5Var != null) {
-            return xm5Var;
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.switch_pm = eqb.m6338a(inputSerializedData, inputSerializedData.readInt32(z), z);
         }
-        xm5 m30782c = xm5.m30782c(this.f7229c.getSystemGestureInsets());
-        this.f16983o = m30782c;
-        return m30782c;
-    }
-
-    @Override // p000.hzc
-    /* renamed from: l */
-    public xm5 mo7101l() {
-        xm5 xm5Var = this.f16985q;
-        if (xm5Var != null) {
-            return xm5Var;
+        if (TLObject.hasFlag(this.flags, 8)) {
+            int readInt322 = inputSerializedData.readInt32(z);
+            this.switch_webview = (fqb) TLObject.TLdeserialize("inlineBotWebView", -1250781739 != readInt322 ? null : new fqb(), inputSerializedData, readInt322, z);
         }
-        xm5 m30782c = xm5.m30782c(this.f7229c.getTappableElementInsets());
-        this.f16985q = m30782c;
-        return m30782c;
+        this.results = Vector.deserialize(inputSerializedData, new r1e((byte) 3), z);
+        this.cache_time = inputSerializedData.readInt32(z);
+        this.users = Vector.deserialize(inputSerializedData, new wod((byte) 17), z);
     }
 
-    @Override // p000.bzc, p000.hzc
-    /* renamed from: m */
-    public kzc mo3396m(int i, int i2, int i3, int i4) {
-        return kzc.m14537h(null, this.f7229c.inset(i, i2, i3, i4));
-    }
-
-    @Override // p000.czc, p000.hzc
-    /* renamed from: s */
-    public void mo4784s(xm5 xm5Var) {
+    @Override // org.telegram.tgnet.TLObject
+    public void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(constructor);
+        int flag = TLObject.setFlag(this.flags, 1, this.gallery);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeInt64(this.query_id);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeString(this.next_offset);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.switch_pm.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.switch_webview.serializeToStream(outputSerializedData);
+        }
+        Vector.serialize(outputSerializedData, this.results);
+        outputSerializedData.writeInt32(this.cache_time);
+        Vector.serialize(outputSerializedData, this.users);
     }
 }

@@ -1,19 +1,19 @@
 .class public final synthetic Ljy7;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lpd;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Loy7;
+.field public final synthetic b:Lyh2;
 
 
 # direct methods
-.method public synthetic constructor <init>(Loy7;B)V
+.method public synthetic constructor <init>(Lyh2;B)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Ljy7;->b:Loy7;
+    iput-object p1, p0, Ljy7;->b:Lyh2;
 
     .line 4
     .line 5
@@ -35,67 +35,51 @@
 
 
 # virtual methods
-.method public final p(Lsd;I)V
+.method public final run()V
     .locals 1
 
     .line 1
-    iget-byte p1, p0, Ljy7;->a:B
+    iget-byte v0, p0, Ljy7;->a:B
 
     .line 2
     .line 3
-    const/4 p2, 0x1
+    iget-object p0, p0, Ljy7;->b:Lyh2;
 
     .line 4
-    iget-object p0, p0, Ljy7;->b:Loy7;
-
     .line 5
-    .line 6
-    packed-switch p1, :pswitch_data_0
+    packed-switch v0, :pswitch_data_0
 
+    .line 6
     .line 7
     .line 8
-    .line 9
-    invoke-virtual {p0, p2}, Loy7;->c(Z)Z
+    const/high16 v0, 0x3f800000    # 1.0f
 
+    .line 9
     .line 10
+    invoke-virtual {p0, v0}, Lyh2;->E(F)V
+
     .line 11
     .line 12
-    iget-object p0, p0, Loy7;->R:Lsy7;
-
     .line 13
+    return-void
+
     .line 14
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->finishFragment()V
+    :pswitch_0
+    const/high16 v0, 0x3f800000    # 1.0f
 
     .line 15
     .line 16
+    invoke-virtual {p0, v0}, Lyh2;->E(F)V
+
     .line 17
-    return-void
-
     .line 18
-    :pswitch_0
-    invoke-virtual {p0, p2}, Loy7;->c(Z)Z
-
     .line 19
-    .line 20
-    .line 21
-    iget-object p0, p0, Loy7;->R:Lsy7;
-
-    .line 22
-    .line 23
-    const/4 p1, 0x0
-
-    .line 24
-    const/4 v0, 0x0
-
-    .line 25
-    invoke-virtual {p0, v0, p1, p2}, Lsy7;->N1(Landroid/os/Bundle;IZ)V
-
-    .line 26
-    .line 27
-    .line 28
     return-void
 
-    .line 29
+    .line 20
+    nop
+
+    .line 21
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

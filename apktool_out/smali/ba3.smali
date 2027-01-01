@@ -1,29 +1,18 @@
-.class public final Lba3;
+.class public final synthetic Lba3;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Lbj8;
 
 
 # instance fields
-.field public final a:Lygb;
-
-.field public final b:C
-
-.field public final c:Z
-
-.field public final d:Z
-
-.field public e:Lba3;
-
-.field public f:Lba3;
-
-.field public g:I
-
-.field public h:I
+.field public final synthetic a:J
 
 
 # direct methods
-.method public constructor <init>(Lygb;CZZLba3;)V
-    .locals 1
+.method public synthetic constructor <init>(J)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -31,36 +20,52 @@
     .line 2
     .line 3
     .line 4
-    const/4 v0, 0x1
+    iput-wide p1, p0, Lba3;->a:J
 
     .line 5
-    iput v0, p0, Lba3;->g:I
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final apply(Ljava/lang/Object;)Z
+    .locals 2
+
+    .line 1
+    check-cast p1, Lca3;
+
+    .line 2
+    .line 3
+    iget-object p1, p1, Lca3;->b:Lpbe;
+
+    .line 4
+    .line 5
+    iget-wide v0, p1, Lpbe;->b:J
 
     .line 6
     .line 7
-    iput v0, p0, Lba3;->h:I
+    iget-wide p0, p0, Lba3;->a:J
 
     .line 8
     .line 9
-    iput-object p1, p0, Lba3;->a:Lygb;
+    cmp-long p0, v0, p0
 
     .line 10
     .line 11
-    iput-char p2, p0, Lba3;->b:C
+    if-gtz p0, :cond_0
 
     .line 12
     .line 13
-    iput-boolean p3, p0, Lba3;->c:Z
+    const/4 p0, 0x1
 
     .line 14
+    return p0
+
     .line 15
-    iput-boolean p4, p0, Lba3;->d:Z
+    :cond_0
+    const/4 p0, 0x0
 
     .line 16
-    .line 17
-    iput-object p5, p0, Lba3;->e:Lba3;
-
-    .line 18
-    .line 19
-    return-void
+    return p0
 .end method

@@ -19,52 +19,52 @@ import java.util.HashMap;
 import java.util.Map;
 import org.telegram.tgnet.TLObject;
 import org.xmlpull.v1.XmlPullParserException;
-import p000.AbstractC1442pw;
-import p000.ix5;
-import p000.m84;
-import p000.op2;
+import p000.AbstractC0409hx;
+import p000.ca4;
+import p000.kp5;
+import p000.pp2;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class FileProvider extends ContentProvider {
 
     /* renamed from: e */
-    public static final String[] f2781e = {"_display_name", "_size"};
+    public static final String[] f2457e = {"_display_name", "_size"};
 
     /* renamed from: f */
-    public static final File f2782f = new File("/");
+    public static final File f2458f = new File("/");
 
     /* renamed from: h */
-    public static final HashMap f2783h = new HashMap();
+    public static final HashMap f2459h = new HashMap();
 
     /* renamed from: a */
-    public final Object f2784a;
+    public final Object f2460a;
 
     /* renamed from: b */
-    public final int f2785b;
+    public final int f2461b;
 
     /* renamed from: c */
-    public String f2786c;
+    public String f2462c;
 
     /* renamed from: d */
-    public m84 f2787d;
+    public ca4 f2463d;
 
     public FileProvider(int i) {
-        this.f2784a = new Object();
-        this.f2785b = i;
+        this.f2460a = new Object();
+        this.f2461b = i;
     }
 
     /* renamed from: b */
-    public static m84 m1421b(int i, Context context, String str) {
-        m84 m84Var;
-        HashMap hashMap = f2783h;
+    public static ca4 m1156b(int i, Context context, String str) {
+        ca4 ca4Var;
+        HashMap hashMap = f2459h;
         synchronized (hashMap) {
-            m84Var = (m84) hashMap.get(str);
-            if (m84Var == null) {
+            ca4Var = (ca4) hashMap.get(str);
+            if (ca4Var == null) {
                 try {
                     try {
-                        m84Var = m1423d(i, context, str);
-                        hashMap.put(str, m84Var);
+                        ca4Var = m1158d(i, context, str);
+                        hashMap.put(str, ca4Var);
                     } catch (XmlPullParserException e) {
                         throw new IllegalArgumentException("Failed to parse android.support.FILE_PROVIDER_PATHS meta-data", e);
                     }
@@ -73,40 +73,40 @@ public class FileProvider extends ContentProvider {
                 }
             }
         }
-        return m84Var;
+        return ca4Var;
     }
 
     /* renamed from: c */
-    public static Uri m1422c(Context context, String str, File file) {
-        m84 m1421b = m1421b(0, context, str);
+    public static Uri m1157c(Context context, String str, File file) {
+        ca4 m1156b = m1156b(0, context, str);
         try {
             String canonicalPath = file.getCanonicalPath();
             Map.Entry entry = null;
-            for (Map.Entry entry2 : m1421b.f41513b.entrySet()) {
+            for (Map.Entry entry2 : m1156b.f7912b.entrySet()) {
                 String path = ((File) entry2.getValue()).getPath();
-                if (m1424e(canonicalPath).startsWith(m1424e(path).concat("/")) && (entry == null || path.length() > ((File) entry.getValue()).getPath().length())) {
+                if (m1159e(canonicalPath).startsWith(m1159e(path).concat("/")) && (entry == null || path.length() > ((File) entry.getValue()).getPath().length())) {
                     entry = entry2;
                 }
             }
             if (entry == null) {
-                ix5.m12226k(AbstractC1442pw.m22208k("Failed to find configured root that contains ", canonicalPath));
+                kp5.m14729j(AbstractC0409hx.m11229j("Failed to find configured root that contains ", canonicalPath));
                 return null;
             }
             String path2 = ((File) entry.getValue()).getPath();
-            return new Uri.Builder().scheme("content").authority(m1421b.f41512a).encodedPath(Uri.encode((String) entry.getKey()) + '/' + Uri.encode(path2.endsWith("/") ? canonicalPath.substring(path2.length()) : canonicalPath.substring(path2.length() + 1), "/")).build();
+            return new Uri.Builder().scheme("content").authority(m1156b.f7911a).encodedPath(Uri.encode((String) entry.getKey()) + '/' + Uri.encode(path2.endsWith("/") ? canonicalPath.substring(path2.length()) : canonicalPath.substring(path2.length() + 1), "/")).build();
         } catch (IOException unused) {
-            ix5.m12229n(file, "Failed to resolve canonical path for ");
+            kp5.m14735p(file, "Failed to resolve canonical path for ");
             return null;
         }
     }
 
     /* renamed from: d */
-    public static m84 m1423d(int i, Context context, String str) {
+    public static ca4 m1158d(int i, Context context, String str) {
         File file;
-        m84 m84Var = new m84(str);
+        ca4 ca4Var = new ca4(str);
         ProviderInfo resolveContentProvider = context.getPackageManager().resolveContentProvider(str, 128);
         if (resolveContentProvider == null) {
-            ix5.m12226k(AbstractC1442pw.m22208k("Couldn't find meta-data for provider with authority ", str));
+            kp5.m14729j(AbstractC0409hx.m11229j("Couldn't find meta-data for provider with authority ", str));
             return null;
         }
         if (resolveContentProvider.metaData == null && i != 0) {
@@ -116,20 +116,20 @@ public class FileProvider extends ContentProvider {
         }
         XmlResourceParser loadXmlMetaData = resolveContentProvider.loadXmlMetaData(context.getPackageManager(), "android.support.FILE_PROVIDER_PATHS");
         if (loadXmlMetaData == null) {
-            ix5.m12226k("Missing android.support.FILE_PROVIDER_PATHS meta-data");
+            kp5.m14729j("Missing android.support.FILE_PROVIDER_PATHS meta-data");
             return null;
         }
         while (true) {
             int next = loadXmlMetaData.next();
             if (next == 1) {
-                return m84Var;
+                return ca4Var;
             }
             if (next == 2) {
                 String name = loadXmlMetaData.getName();
                 String attributeValue = loadXmlMetaData.getAttributeValue(null, "name");
                 String attributeValue2 = loadXmlMetaData.getAttributeValue(null, "path");
                 if ("root-path".equals(name)) {
-                    file = f2782f;
+                    file = f2458f;
                 } else if ("files-path".equals(name)) {
                     file = context.getFilesDir();
                 } else if ("cache-path".equals(name)) {
@@ -165,11 +165,11 @@ public class FileProvider extends ContentProvider {
                         file = new File(file, str2);
                     }
                     if (TextUtils.isEmpty(attributeValue)) {
-                        ix5.m12226k("Name must not be empty");
+                        kp5.m14729j("Name must not be empty");
                         return null;
                     }
                     try {
-                        m84Var.f41513b.put(attributeValue, file.getCanonicalFile());
+                        ca4Var.f7912b.put(attributeValue, file.getCanonicalFile());
                     } catch (IOException e) {
                         throw new IllegalArgumentException("Failed to resolve canonical path for " + file, e);
                     }
@@ -179,24 +179,24 @@ public class FileProvider extends ContentProvider {
     }
 
     /* renamed from: e */
-    public static String m1424e(String str) {
-        return (str.length() <= 0 || str.charAt(str.length() - 1) != '/') ? str : op2.m17880m(1, 0, str);
+    public static String m1159e(String str) {
+        return (str.length() <= 0 || str.charAt(str.length() - 1) != '/') ? str : pp2.m23208n(1, 0, str);
     }
 
     /* renamed from: a */
-    public final m84 m1425a() {
-        m84 m84Var;
-        synchronized (this.f2784a) {
-            if (this.f2786c == null) {
+    public final ca4 m1160a() {
+        ca4 ca4Var;
+        synchronized (this.f2460a) {
+            if (this.f2462c == null) {
                 throw new NullPointerException("mAuthority is null. Did you override attachInfo and did not call super.attachInfo()?");
             }
-            m84Var = this.f2787d;
-            if (m84Var == null) {
-                m84Var = m1421b(this.f2785b, getContext(), this.f2786c);
-                this.f2787d = m84Var;
+            ca4Var = this.f2463d;
+            if (ca4Var == null) {
+                ca4Var = m1156b(this.f2461b, getContext(), this.f2462c);
+                this.f2463d = ca4Var;
             }
         }
-        return m84Var;
+        return ca4Var;
     }
 
     @Override // android.content.ContentProvider
@@ -213,10 +213,10 @@ public class FileProvider extends ContentProvider {
             throw new SecurityException("Provider must have a non-empty authority");
         }
         String str2 = providerInfo.authority.split(";")[0];
-        synchronized (this.f2784a) {
-            this.f2786c = str2;
+        synchronized (this.f2460a) {
+            this.f2462c = str2;
         }
-        HashMap hashMap = f2783h;
+        HashMap hashMap = f2459h;
         synchronized (hashMap) {
             hashMap.remove(str2);
         }
@@ -224,17 +224,17 @@ public class FileProvider extends ContentProvider {
 
     @Override // android.content.ContentProvider
     public final int delete(Uri uri, String str, String[] strArr) {
-        return m1425a().m15368a(uri).delete() ? 1 : 0;
+        return m1160a().m3285a(uri).delete() ? 1 : 0;
     }
 
     @Override // android.content.ContentProvider
     public final String getType(Uri uri) {
-        File m15368a = m1425a().m15368a(uri);
-        int lastIndexOf = m15368a.getName().lastIndexOf(46);
+        File m3285a = m1160a().m3285a(uri);
+        int lastIndexOf = m3285a.getName().lastIndexOf(46);
         if (lastIndexOf < 0) {
             return "application/octet-stream";
         }
-        String mimeTypeFromExtension = MimeTypeMap.getSingleton().getMimeTypeFromExtension(m15368a.getName().substring(lastIndexOf + 1));
+        String mimeTypeFromExtension = MimeTypeMap.getSingleton().getMimeTypeFromExtension(m3285a.getName().substring(lastIndexOf + 1));
         return mimeTypeFromExtension != null ? mimeTypeFromExtension : "application/octet-stream";
     }
 
@@ -256,7 +256,7 @@ public class FileProvider extends ContentProvider {
     @Override // android.content.ContentProvider
     public final ParcelFileDescriptor openFile(Uri uri, String str) {
         int i;
-        File m15368a = m1425a().m15368a(uri);
+        File m3285a = m1160a().m3285a(uri);
         if ("r".equals(str)) {
             i = TLObject.FLAG_28;
         } else if ("w".equals(str) || "wt".equals(str)) {
@@ -267,21 +267,21 @@ public class FileProvider extends ContentProvider {
             i = 939524096;
         } else {
             if (!"rwt".equals(str)) {
-                ix5.m12226k(AbstractC1442pw.m22208k("Invalid mode: ", str));
+                kp5.m14729j(AbstractC0409hx.m11229j("Invalid mode: ", str));
                 return null;
             }
             i = 1006632960;
         }
-        return ParcelFileDescriptor.open(m15368a, i);
+        return ParcelFileDescriptor.open(m3285a, i);
     }
 
     @Override // android.content.ContentProvider
     public final Cursor query(Uri uri, String[] strArr, String str, String[] strArr2, String str2) {
         int i;
-        File m15368a = m1425a().m15368a(uri);
+        File m3285a = m1160a().m3285a(uri);
         String queryParameter = uri.getQueryParameter("displayName");
         if (strArr == null) {
-            strArr = f2781e;
+            strArr = f2457e;
         }
         String[] strArr3 = new String[strArr.length];
         Object[] objArr = new Object[strArr.length];
@@ -290,11 +290,11 @@ public class FileProvider extends ContentProvider {
             if ("_display_name".equals(str3)) {
                 strArr3[i2] = "_display_name";
                 i = i2 + 1;
-                objArr[i2] = queryParameter == null ? m15368a.getName() : queryParameter;
+                objArr[i2] = queryParameter == null ? m3285a.getName() : queryParameter;
             } else if ("_size".equals(str3)) {
                 strArr3[i2] = "_size";
                 i = i2 + 1;
-                objArr[i2] = Long.valueOf(m15368a.length());
+                objArr[i2] = Long.valueOf(m3285a.length());
             }
             i2 = i;
         }

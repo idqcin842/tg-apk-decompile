@@ -4,78 +4,78 @@ import android.content.Context;
 import android.graphics.Canvas;
 import android.view.MotionEvent;
 import android.view.accessibility.AccessibilityNodeInfo;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class j52 extends qb0 {
-
-    /* renamed from: H */
-    public final i52 f33148H;
-
-    /* renamed from: I */
-    public final /* synthetic */ AbstractC1227e f33149I;
-
-    /* renamed from: J */
-    public final /* synthetic */ boolean f33150J;
+public final class j52 extends mc0 {
 
     /* renamed from: K */
-    public final /* synthetic */ ckb f33151K;
+    public final i52 f33240K;
 
     /* renamed from: L */
-    public final /* synthetic */ n52 f33152L;
+    public final /* synthetic */ AbstractC1224e f33241L;
+
+    /* renamed from: M */
+    public final /* synthetic */ boolean f33242M;
+
+    /* renamed from: N */
+    public final /* synthetic */ s7e f33243N;
+
+    /* renamed from: O */
+    public final /* synthetic */ m52 f33244O;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public j52(n52 n52Var, Context context, AbstractC1227e abstractC1227e, boolean z, ckb ckbVar) {
+    public j52(m52 m52Var, Context context, AbstractC1224e abstractC1224e, boolean z, s7e s7eVar) {
         super(context);
-        this.f33152L = n52Var;
-        this.f33149I = abstractC1227e;
-        this.f33150J = z;
-        this.f33151K = ckbVar;
-        this.f33148H = new i52(this);
+        this.f33244O = m52Var;
+        this.f33241L = abstractC1224e;
+        this.f33242M = z;
+        this.f33243N = s7eVar;
+        this.f33240K = new i52(this);
     }
 
-    @Override // p000.qb0, android.view.View
+    @Override // p000.mc0, android.view.View
     public final void onDraw(Canvas canvas) {
         long j;
-        n52 n52Var = this.f33152L;
-        if (!n52Var.f44405b || this.f59405e != null) {
+        m52 m52Var = this.f33244O;
+        if (!m52Var.f42518b || this.f43114e != null) {
             super.onDraw(canvas);
             return;
         }
-        i52 i52Var = this.f33148H;
-        i52Var.f11083F.set(0.0f, 0.0f, getMeasuredWidth(), getMeasuredHeight());
-        i52Var.f11096a = true;
-        i52Var.f11117v = true;
-        i52Var.f11087J = this.f33151K;
-        Integer num = n52Var.f44407c;
+        i52 i52Var = this.f33240K;
+        i52Var.f25542F.set(0.0f, 0.0f, getMeasuredWidth(), getMeasuredHeight());
+        i52Var.f25555a = true;
+        i52Var.f25576v = true;
+        i52Var.f25546J = this.f33243N;
+        Integer num = m52Var.f42520c;
         if (num != null) {
-            i52Var.f11121z = num.intValue();
+            i52Var.f25580z = num.intValue();
         }
-        vr1 vr1Var = n52Var.f44387H;
-        if (vr1Var != null) {
-            j = vr1Var.mo6991a();
+        pr1 pr1Var = m52Var.f42503K;
+        if (pr1Var != null) {
+            j = pr1Var.mo9326a();
         } else {
-            AbstractC1227e abstractC1227e = this.f33149I;
-            j = abstractC1227e instanceof wvb ? -((wvb) abstractC1227e).f81688a : 0L;
+            AbstractC1224e abstractC1224e = this.f33241L;
+            j = abstractC1224e instanceof mje ? -((mje) abstractC1224e).f44169a : 0L;
         }
-        g3b.m8271h(j, canvas, this.f59401a, i52Var);
+        k3b.m14031h(j, canvas, this.f43110a, i52Var);
     }
 
     @Override // android.view.View
     public final void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo accessibilityNodeInfo) {
         super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
-        if (!this.f33150J || !getImageReceiver().m17943E()) {
+        if (!this.f33242M || !getImageReceiver().m18877D()) {
             accessibilityNodeInfo.setVisibleToUser(false);
         } else {
-            accessibilityNodeInfo.setText(s76.m24195M0(2131754793, null));
-            accessibilityNodeInfo.addAction(new AccessibilityNodeInfo.AccessibilityAction(16, s76.m24195M0(2131747492, null)));
+            accessibilityNodeInfo.setText(x96.m31732M0(2131754793, null));
+            accessibilityNodeInfo.addAction(new AccessibilityNodeInfo.AccessibilityAction(16, x96.m31732M0(2131747382, null)));
         }
     }
 
     @Override // android.view.View
     public final boolean onTouchEvent(MotionEvent motionEvent) {
-        if (this.f33152L.f44405b && this.f33148H.m4902a(this, motionEvent)) {
+        if (this.f33244O.f42518b && this.f33240K.m10041a(this, motionEvent)) {
             return true;
         }
         return super.onTouchEvent(motionEvent);

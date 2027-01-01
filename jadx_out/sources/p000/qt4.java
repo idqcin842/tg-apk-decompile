@@ -1,520 +1,331 @@
 package p000;
 
-import android.graphics.Bitmap;
-import android.graphics.BlendMode;
-import android.graphics.BlendModeColorFilter;
-import android.graphics.Canvas;
-import android.graphics.Color;
-import android.graphics.ColorFilter;
-import android.graphics.LinearGradient;
-import android.graphics.Matrix;
-import android.graphics.Paint;
-import android.graphics.Path;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffColorFilter;
-import android.graphics.RadialGradient;
-import android.graphics.Rect;
-import android.graphics.RectF;
-import android.graphics.Shader;
-import android.graphics.drawable.Drawable;
-import android.graphics.drawable.NinePatchDrawable;
-import android.os.Build;
-import android.view.ViewGroup;
-import org.telegram.tgnet.TLRPC;
+import android.content.SharedPreferences;
+import android.util.LongSparseArray;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.Iterator;
+import org.telegram.tgnet.ConnectionsManager;
 import org.telegram.tgnet.p005tl.TL_stars;
+import p003j$.util.Comparator$CC;
+import p003j$.util.List;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class qt4 extends Drawable {
-
-    /* renamed from: H */
-    public static xt4 f60989H = new xt4();
-
-    /* renamed from: A */
-    public float f60990A;
-
-    /* renamed from: B */
-    public int f60991B;
-
-    /* renamed from: C */
-    public Integer f60992C;
-
-    /* renamed from: D */
-    public long f60993D;
-
-    /* renamed from: E */
-    public Bitmap f60994E;
-
-    /* renamed from: F */
-    public Paint f60995F;
-
-    /* renamed from: G */
-    public int f60996G;
-
-    /* renamed from: a */
-    public final ViewGroup f60997a;
-
-    /* renamed from: b */
-    public final ckb f60998b;
-
-    /* renamed from: c */
-    public final Paint f60999c;
-
-    /* renamed from: d */
-    public final Paint f61000d;
-
-    /* renamed from: e */
-    public final RectF f61001e;
-
-    /* renamed from: f */
-    private final Path f61002f;
-
-    /* renamed from: g */
-    public final boolean f61003g;
+public final class qt4 extends yd0 {
 
     /* renamed from: h */
-    public TL_stars.starGiftAttributeBackdrop f61004h;
+    public static volatile qt4[] f63874h = new qt4[4];
+
+    /* renamed from: a */
+    public final ue4 f63875a;
+
+    /* renamed from: b */
+    public final LongSparseArray f63876b;
+
+    /* renamed from: c */
+    public final ArrayList f63877c;
+
+    /* renamed from: d */
+    public boolean f63878d;
+
+    /* renamed from: e */
+    public final LongSparseArray f63879e;
+
+    /* renamed from: f */
+    public final a79 f63880f;
+
+    public qt4(int i) {
+        super(i);
+        this.f63875a = new ue4((byte) 22);
+        this.f63876b = new LongSparseArray();
+        this.f63877c = new ArrayList();
+        this.f63879e = new LongSparseArray();
+        this.f63880f = new a79(0, false);
+    }
+
+    /* renamed from: c */
+    public static qt4 m25059c(int i) {
+        qt4 qt4Var;
+        qt4 qt4Var2 = f63874h[i];
+        if (qt4Var2 != null) {
+            return qt4Var2;
+        }
+        synchronized (qt4.class) {
+            qt4Var = f63874h[i];
+            if (qt4Var == null) {
+                qt4[] qt4VarArr = f63874h;
+                qt4 qt4Var3 = new qt4(i);
+                qt4VarArr[i] = qt4Var3;
+                qt4Var = qt4Var3;
+            }
+        }
+        return qt4Var;
+    }
+
+    /* renamed from: a */
+    public final void m25060a(TL_stars.StarGift starGift, vec vecVar, zec zecVar) {
+        nt4 m25062d = m25062d(starGift.f52160id);
+        mt4 mt4Var = m25062d.f48068b;
+        if (mt4Var == null) {
+            mt4 mt4Var2 = new mt4(this.currentAccount, starGift, vecVar, zecVar);
+            m25062d.f48068b = mt4Var2;
+            mt4Var2.f44960h = m25062d.f48069c;
+        } else {
+            mt4Var.f44956d = starGift;
+            mt4Var.m17107a(vecVar);
+            mt4 mt4Var3 = m25062d.f48068b;
+            mt4Var3.f44957e = zecVar;
+            mt4Var3.m17114h();
+        }
+        m25073o();
+        m25065g(starGift.f52160id);
+    }
+
+    /* renamed from: b */
+    public final mt4 m25061b(long j) {
+        nt4 nt4Var = (nt4) this.f63876b.get(j);
+        if (nt4Var != null) {
+            return nt4Var.f48068b;
+        }
+        return null;
+    }
+
+    /* renamed from: d */
+    public final nt4 m25062d(long j) {
+        LongSparseArray longSparseArray = this.f63876b;
+        nt4 nt4Var = (nt4) longSparseArray.get(j);
+        if (nt4Var != null) {
+            return nt4Var;
+        }
+        nt4 nt4Var2 = new nt4(j);
+        longSparseArray.put(j, nt4Var2);
+        return nt4Var2;
+    }
+
+    /* renamed from: e */
+    public final void m25063e(long j, twe tweVar) {
+        mt4 mt4Var;
+        nt4 nt4Var = (nt4) this.f63876b.get(j);
+        if (nt4Var == null || (mt4Var = nt4Var.f48068b) == null) {
+            tweVar.mo153a(null);
+            return;
+        }
+        ArrayList arrayList = nt4Var.f48073g;
+        if (arrayList != null && mt4Var.f44957e.acquired_count == arrayList.size()) {
+            tweVar.mo153a(nt4Var.f48073g);
+            return;
+        }
+        sud sudVar = new sud();
+        sudVar.gift_id = j;
+        getConnectionsManager().sendRequestTyped(sudVar, new ExecutorC0388hc((byte) 0), new C1404p((Object) this, (Object) tweVar, (Object) nt4Var, (byte) 9));
+    }
+
+    /* renamed from: f */
+    public final void m25064f(long j, f4d f4dVar) {
+        m25060a(f4dVar.gift, f4dVar.state, f4dVar.user_state);
+        nt4 nt4Var = (nt4) this.f63876b.get(j);
+        if (nt4Var == null || !nt4Var.f48071e) {
+            return;
+        }
+        gc2 gc2Var = new gc2((Object) this, (Object) nt4Var, j, (byte) 24);
+        nt4Var.f48070d = gc2Var;
+        AbstractC0361gm.m8914i3(gc2Var, f4dVar.timeout * 1000);
+    }
+
+    /* renamed from: g */
+    public final void m25065g(long j) {
+        Iterator it;
+        mt4 m25061b = m25061b(j);
+        ue4 ue4Var = this.f63875a;
+        Long valueOf = Long.valueOf(j);
+        synchronized (((HashMap) ue4Var.f75320c)) {
+            a79 a79Var = (a79) ((HashMap) ue4Var.f75320c).get(valueOf);
+            it = a79Var != null ? a79Var.iterator() : null;
+        }
+        if (m25061b == null || it == null) {
+            return;
+        }
+        while (it.hasNext()) {
+            ((pt4) it.next()).mo1849q(m25061b);
+        }
+    }
+
+    /* renamed from: h */
+    public final void m25066h(wmc wmcVar) {
+        mt4 mt4Var;
+        nt4 nt4Var = (nt4) this.f63876b.get(wmcVar.gift_id);
+        if (nt4Var == null || (mt4Var = nt4Var.f48068b) == null || !mt4Var.m17107a(wmcVar.state)) {
+            return;
+        }
+        m25073o();
+        m25065g(nt4Var.f48067a);
+    }
 
     /* renamed from: i */
-    public int f61005i;
+    public final void m25067i(xmc xmcVar) {
+        mt4 mt4Var;
+        nt4 nt4Var = (nt4) this.f63876b.get(xmcVar.gift_id);
+        if (nt4Var == null || (mt4Var = nt4Var.f48068b) == null) {
+            return;
+        }
+        mt4Var.f44957e = xmcVar.user_state;
+        mt4Var.m17114h();
+        m25073o();
+        m25065g(nt4Var.f48067a);
+    }
 
     /* renamed from: j */
-    public RadialGradient f61006j;
+    public final void m25068j(long j, twe tweVar) {
+        vud vudVar = new vud();
+        vudVar.gift_id = j;
+        byte b = 0;
+        getConnectionsManager().sendRequestTyped(vudVar, new ExecutorC0388hc(b), new lt4(tweVar, b));
+    }
 
     /* renamed from: k */
-    public final Matrix f61007k;
+    public final void m25069k(long j, p00 p00Var, long j2, g00 g00Var) {
+        nt4 nt4Var = (nt4) this.f63876b.get(j);
+        if (nt4Var == null || nt4Var.f48072f) {
+            g00Var.mo80a(Boolean.FALSE, null);
+            return;
+        }
+        byte b = 0;
+        if (!hua.m11078v(this.currentAccount, false).f28257e) {
+            hua.m11078v(this.currentAccount, false).m11121o(new jt4(this, g00Var, j, p00Var, j2));
+            return;
+        }
+        mt4 mt4Var = nt4Var.f48068b;
+        boolean z = mt4Var != null && mt4Var.f44957e.bid_amount > 0;
+        nt4Var.f48072f = true;
+        kud kudVar = new kud();
+        ktb ktbVar = new ktb();
+        ktbVar.gift_id = j;
+        ktbVar.bid_amount = j2;
+        ktbVar.update_bid = z;
+        if (p00Var != null) {
+            long j3 = p00Var.f57611a;
+            if (j3 == 0) {
+                ktbVar.peer = new pub();
+            } else {
+                ktbVar.peer = getMessagesController().m25785n1(j3);
+            }
+            ktbVar.message = p00Var.f57613c;
+            ktbVar.hide_name = p00Var.f57612b;
+        } else if (!z) {
+            ktbVar.peer = new pub();
+            ktbVar.hide_name = false;
+        }
+        kudVar.invoice = ktbVar;
+        getConnectionsManager().sendRequestTyped(kudVar, new ExecutorC0388hc(b), new cs0((Object) this, (Object) g00Var, (Object) nt4Var, (Object) kudVar, (byte) 1));
+    }
 
     /* renamed from: l */
-    public final pt4 f61008l;
+    public final mt4 m25070l(long j, pt4 pt4Var) {
+        ue4 ue4Var = this.f63875a;
+        Long valueOf = Long.valueOf(j);
+        synchronized (((HashMap) ue4Var.f75320c)) {
+            a79 a79Var = (a79) ((HashMap) ue4Var.f75320c).get(valueOf);
+            if (a79Var == null) {
+                a79Var = (a79) ue4Var.f75319b;
+                if (a79Var != null) {
+                    ue4Var.f75319b = a79Var.f650h;
+                    a79Var.f650h = null;
+                } else {
+                    a79Var = new a79(0, false);
+                }
+                ((HashMap) ue4Var.f75320c).put(valueOf, a79Var);
+            }
+            a79Var.add(pt4Var);
+        }
+        m25071m(j);
+        return m25061b(j);
+    }
 
     /* renamed from: m */
-    public int[] f61009m;
+    public final void m25071m(long j) {
+        int i;
+        nt4 m25062d = m25062d(j);
+        m25062d.f48071e = true;
+        gc2 gc2Var = m25062d.f48070d;
+        if (gc2Var != null) {
+            AbstractC0361gm.m8955r(gc2Var);
+            m25062d.f48070d = null;
+        }
+        tud tudVar = new tud();
+        mwb mwbVar = new mwb();
+        mwbVar.gift_id = m25062d.f48067a;
+        tudVar.auction = mwbVar;
+        mt4 mt4Var = m25062d.f48068b;
+        byte b = 0;
+        if (mt4Var != null) {
+            if (mt4Var.m17112f()) {
+                i = ConnectionsManager.DEFAULT_DATACENTER_ID;
+            } else {
+                wec wecVar = mt4Var.f44958f;
+                if (wecVar != null) {
+                    i = wecVar.version;
+                }
+            }
+            tudVar.version = i;
+            getConnectionsManager().sendRequestTyped(tudVar, new ExecutorC0388hc(b), new g00((Object) this, j, (byte) 2));
+        }
+        i = 0;
+        tudVar.version = i;
+        getConnectionsManager().sendRequestTyped(tudVar, new ExecutorC0388hc(b), new g00((Object) this, j, (byte) 2));
+    }
 
     /* renamed from: n */
-    public LinearGradient f61010n;
+    public final void m25072n(long j, pt4 pt4Var) {
+        ue4 ue4Var = this.f63875a;
+        Long valueOf = Long.valueOf(j);
+        synchronized (((HashMap) ue4Var.f75320c)) {
+            a79 a79Var = (a79) ((HashMap) ue4Var.f75320c).get(valueOf);
+            if (a79Var != null) {
+                a79Var.remove(pt4Var);
+                if (a79Var.isEmpty()) {
+                    ((HashMap) ue4Var.f75320c).remove(valueOf);
+                    a79Var.f650h = (a79) ue4Var.f75319b;
+                    ue4Var.f75319b = a79Var;
+                }
+            }
+        }
+        nt4 nt4Var = (nt4) this.f63876b.get(j);
+        if (nt4Var != null) {
+            nt4Var.f48071e = this.f63875a.m28924a0(Long.valueOf(j));
+            gc2 gc2Var = nt4Var.f48070d;
+            if (gc2Var != null) {
+                AbstractC0361gm.m8955r(gc2Var);
+                nt4Var.f48070d = null;
+            }
+        }
+    }
 
     /* renamed from: o */
-    private final Path f61011o;
-
-    /* renamed from: p */
-    public final Matrix f61012p;
-
-    /* renamed from: q */
-    public boolean f61013q;
-
-    /* renamed from: r */
-    public final Paint f61014r;
-
-    /* renamed from: s */
-    public final C1545sm f61015s;
-
-    /* renamed from: t */
-    public float f61016t;
-
-    /* renamed from: u */
-    public boolean f61017u;
-
-    /* renamed from: v */
-    public int f61018v;
-
-    /* renamed from: w */
-    public boolean f61019w;
-
-    /* renamed from: x */
-    public boolean f61020x;
-
-    /* renamed from: y */
-    public int f61021y;
-
-    /* renamed from: z */
-    public int f61022z;
-
-    public qt4(ViewGroup viewGroup, ckb ckbVar, boolean z) {
-        Paint paint = new Paint(1);
-        this.f60999c = paint;
-        Paint paint2 = new Paint(1);
-        this.f61000d = paint2;
-        this.f61001e = new RectF();
-        this.f61002f = new Path();
-        this.f61007k = new Matrix();
-        this.f61011o = new Path();
-        this.f61012p = new Matrix();
-        Paint paint3 = new Paint(1);
-        this.f61014r = paint3;
-        this.f61015s = new C1545sm(new ch4(this, (byte) 16), 320L, d03.f10810h);
-        this.f61016t = AbstractC1097nl.m16645M(11.0f);
-        this.f61019w = true;
-        this.f61020x = false;
-        this.f60991B = gkb.f23741d6;
-        this.f60997a = viewGroup;
-        this.f60998b = ckbVar;
-        pt4 pt4Var = new pt4(this, viewGroup, AbstractC1097nl.m16645M(28.0f));
-        this.f61008l = pt4Var;
-        viewGroup.addOnAttachStateChangeListener(new ViewOnAttachStateChangeListenerC0315fd(this, (byte) 10));
-        if (viewGroup.isAttachedToWindow()) {
-            pt4Var.m1179a();
+    public final void m25073o() {
+        SharedPreferences sharedPreferences = getMessagesController().f65492d4;
+        if (sharedPreferences != null) {
+            sharedPreferences.edit().putLong("lastGiftAuctionTimeUpdate", System.currentTimeMillis()).apply();
         }
-        this.f61003g = z;
-        int m9644t0 = gkb.m9644t0(ckbVar);
-        this.f61021y = m9644t0;
-        paint.setColor(m9644t0);
-        m22876a(z);
-        Paint.Style style = Paint.Style.STROKE;
-        paint3.setStyle(style);
-        paint2.setStyle(style);
-    }
-
-    /* renamed from: a */
-    public final void m22876a(boolean z) {
-        int m9653w0 = z ? gkb.m9653w0(gkb.f23669a6, this.f60998b) : 0;
-        if (this.f61017u != z || (z && this.f61018v != m9653w0)) {
-            this.f61017u = z;
-            Paint paint = this.f60999c;
-            if (!z) {
-                paint.setShadowLayer(0.0f, 0.0f, 0.0f, 0);
-                return;
-            }
-            float m16645M = AbstractC1097nl.m16645M(1.66f);
-            float m16645M2 = AbstractC1097nl.m16645M(0.33f);
-            this.f61018v = m9653w0;
-            paint.setShadowLayer(m16645M, 0.0f, m16645M2, m9653w0);
-        }
-    }
-
-    /* JADX WARN: Code restructure failed: missing block: B:76:0x02db, code lost:
-    
-        if (r6 != null) goto L105;
-     */
-    /* JADX WARN: Removed duplicated region for block: B:78:0x02e3  */
-    /* renamed from: b */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-    */
-    public final void m22877b(Canvas canvas, float f) {
-        float f2;
-        float f3;
-        Bitmap bitmap;
-        Paint m23273a;
-        BlendMode blendMode;
-        Bitmap bitmap2;
-        NinePatchDrawable ninePatchDrawable;
-        int m22878c;
-        Canvas canvas2 = canvas;
-        Paint paint = this.f60999c;
-        if (paint.getColor() == this.f61021y && (m22878c = m22878c()) != this.f61021y) {
-            this.f61021y = m22878c;
-            paint.setColor(m22878c);
-        }
-        Rect bounds = getBounds();
-        float m24799d = this.f61015s.m24799d(this.f61013q);
-        RectF rectF = this.f61001e;
-        rectF.set(bounds);
-        if (this.f61019w) {
-            rectF.inset(AbstractC1097nl.m16645M(3.33f), AbstractC1097nl.m16645M(4.0f));
-        }
-        if (this.f61004h != null) {
-            int m16702X1 = AbstractC1097nl.m16702X1(0.35f, Math.min(bounds.width(), bounds.height()), Math.max(bounds.width(), bounds.height())) / 2;
-            if (this.f61006j == null || this.f61005i != m16702X1) {
-                this.f61005i = m16702X1;
-                float f4 = m16702X1;
-                TL_stars.starGiftAttributeBackdrop stargiftattributebackdrop = this.f61004h;
-                int i = stargiftattributebackdrop.center_color | (-16777216);
-                this.f61006j = new RadialGradient(0.0f, 0.0f, f4, new int[]{i, i, stargiftattributebackdrop.edge_color | (-16777216)}, new float[]{0.0f, 0.0f, 1.0f}, Shader.TileMode.CLAMP);
-            }
-            Matrix matrix = this.f61007k;
-            matrix.reset();
-            matrix.postTranslate(bounds.centerX(), Math.min(AbstractC1097nl.m16645M(50.0f), bounds.centerY()));
-            this.f61006j.setLocalMatrix(matrix);
-            paint.setShader(this.f61006j);
-        } else {
-            paint.setShader(null);
-        }
-        int i2 = gkb.f23669a6;
-        ckb ckbVar = this.f60998b;
-        int m9653w0 = gkb.m9653w0(i2, ckbVar);
-        int m22878c2 = m22878c();
-        boolean z = this.f61016t == ((float) AbstractC1097nl.m16645M(11.0f)) && m9653w0 == gkb.m9656x0(null, i2, false) && m22878c2 == gkb.m9656x0(null, gkb.f23741d6, false);
-        boolean z2 = this.f61003g;
-        m22876a(z2 && !z);
-        int color = paint.getColor();
-        boolean z3 = false;
-        if (this.f61004h != null) {
-            paint.setAlpha(zk7.f90703d4);
-        }
-        if (z) {
-            if (f60989H == null) {
-                f60989H = new xt4();
-            }
-            Rect rect = AbstractC1097nl.f46077Q;
-            rectF.round(rect);
-            if (this.f61004h != null) {
-                if (z2) {
-                    xt4 xt4Var = f60989H;
-                    NinePatchDrawable ninePatchDrawable2 = xt4Var.f84783b;
-                    if (ninePatchDrawable2 == null || xt4Var.f84789h != m9653w0) {
-                        xt4Var.f84789h = m9653w0;
-                        f2 = 3.33f;
-                        ninePatchDrawable2 = ope.m17898b(xt4Var.f84782a, 0, xt4Var.f84788g, AbstractC1097nl.m16645M(1.66f), m9653w0, 0.0f, AbstractC1097nl.m16645M(0.33f), 0);
-                        xt4Var.f84783b = ninePatchDrawable2;
-                    } else {
-                        f2 = 3.33f;
-                    }
-                    om3.m17845h(ninePatchDrawable2, rect);
-                    ninePatchDrawable2.draw(canvas2);
-                } else {
-                    f2 = 3.33f;
+        ArrayList arrayList = this.f63877c;
+        arrayList.clear();
+        LongSparseArray longSparseArray = this.f63876b;
+        int size = longSparseArray.size();
+        for (int i = 0; i < size; i++) {
+            nt4 nt4Var = (nt4) longSparseArray.valueAt(i);
+            mt4 mt4Var = nt4Var.f48068b;
+            if (mt4Var != null && !mt4Var.m17112f()) {
+                mt4 mt4Var2 = nt4Var.f48068b;
+                if (mt4Var2.f44957e.bid_amount > 0) {
+                    arrayList.add(mt4Var2);
                 }
-                float f5 = this.f61016t;
-                canvas2.drawRoundRect(rectF, f5, f5, paint);
-            } else {
-                f2 = 3.33f;
-                xt4 xt4Var2 = f60989H;
-                if (z2) {
-                    ninePatchDrawable = xt4Var2.f84787f;
-                    if (ninePatchDrawable == null || (xt4Var2.f84791j != m22878c2 && xt4Var2.f84792k != m9653w0)) {
-                        xt4Var2.f84791j = m22878c2;
-                        xt4Var2.f84792k = m9653w0;
-                        ninePatchDrawable = ope.m17898b(xt4Var2.f84786e, m22878c2, xt4Var2.f84788g, AbstractC1097nl.m16645M(1.66f), m9653w0, 0.0f, AbstractC1097nl.m16645M(0.33f), m22878c2);
-                        xt4Var2.f84787f = ninePatchDrawable;
-                    }
-                } else {
-                    NinePatchDrawable ninePatchDrawable3 = xt4Var2.f84785d;
-                    if (ninePatchDrawable3 == null || xt4Var2.f84790i != m22878c2) {
-                        xt4Var2.f84790i = m22878c2;
-                        ninePatchDrawable3 = ope.m17898b(xt4Var2.f84784c, m22878c2, xt4Var2.f84788g, 0.0f, 0, 0.0f, 0.0f, m22878c2);
-                        xt4Var2.f84785d = ninePatchDrawable3;
-                    }
-                    ninePatchDrawable = ninePatchDrawable3;
-                }
-                om3.m17845h(ninePatchDrawable, rect);
-                ninePatchDrawable.draw(canvas2);
-            }
-        } else {
-            f2 = 3.33f;
-            float f6 = this.f61016t;
-            canvas2.drawRoundRect(rectF, f6, f6, paint);
-        }
-        paint.setColor(color);
-        int[] iArr = this.f61009m;
-        pt4 pt4Var = this.f61008l;
-        boolean z4 = (iArr == null && (this.f61004h == null || pt4Var.m1182d())) ? false : true;
-        if (z4) {
-            canvas2.save();
-            this.f61002f.rewind();
-            Path path = this.f61002f;
-            float f7 = this.f61016t;
-            path.addRoundRect(rectF, f7, f7, Path.Direction.CW);
-            canvas2.clipPath(this.f61002f);
-        }
-        if (this.f61009m != null) {
-            if (this.f61010n == null) {
-                this.f61010n = new LinearGradient(0.0f, 0.0f, 100.0f, 0.0f, this.f61009m, new float[]{0.0f, 1.0f}, Shader.TileMode.CLAMP);
-            }
-            Matrix matrix2 = this.f61012p;
-            matrix2.reset();
-            matrix2.postTranslate(bounds.left, bounds.top);
-            matrix2.postRotate((float) ((Math.atan2(bounds.height(), bounds.width()) / 3.141592653589793d) * 180.0d));
-            float sqrt = ((float) Math.sqrt(Math.pow(bounds.height(), 2.0d) + Math.pow(bounds.width(), 2.0d))) / 100.0f;
-            matrix2.postScale(sqrt, sqrt);
-            this.f61010n.setLocalMatrix(matrix2);
-            LinearGradient linearGradient = this.f61010n;
-            Paint paint2 = this.f61000d;
-            paint2.setShader(linearGradient);
-            paint2.setStrokeWidth(AbstractC1097nl.m16645M(4.66f));
-            float f8 = this.f61016t;
-            canvas2.drawRoundRect(rectF, f8, f8, paint2);
-        }
-        if (this.f61004h != null && !pt4Var.m1182d()) {
-            int i3 = this.f61004h.pattern_color | (-16777216);
-            canvas2.save();
-            canvas2.translate(bounds.centerX(), bounds.centerY());
-            int i4 = Build.VERSION.SDK_INT;
-            if (i4 >= 29) {
-                Drawable drawable = pt4Var.f2330f[0];
-                if (drawable != null && pt4Var.f2328d.f66986c == 1.0f && (drawable instanceof C0135cm)) {
-                    C0135cm c0135cm = (C0135cm) drawable;
-                    C1581tl c1581tl = c0135cm.f9026k;
-                    long m4236h = c0135cm.m4236h();
-                    if (c1581tl != null) {
-                        f3 = 1.0f;
-                        if (m4236h == this.f60993D) {
-                            bitmap = c1581tl.m17990n();
-                        }
-                        bitmap = null;
-                        if (bitmap != null) {
-                            if (this.f60994E != bitmap || (m23273a = this.f60995F) == null) {
-                                this.f60994E = bitmap;
-                                m23273a = AbstractC1488r4.m23273a(bitmap);
-                                this.f60995F = m23273a;
-                                z3 = true;
-                            }
-                            if (this.f60996G != i3 || z3) {
-                                this.f60996G = i3;
-                                if (i4 >= 29) {
-                                    sh1.m24750l();
-                                    blendMode = BlendMode.SRC_IN;
-                                    m23273a.setColorFilter(new BlendModeColorFilter(i3, blendMode));
-                                } else {
-                                    m23273a.setColorFilter(new PorterDuffColorFilter(i3, PorterDuff.Mode.SRC_IN));
-                                }
-                            }
-                            if (f < f3) {
-                                bitmap2 = bitmap;
-                                ena.m6760b(canvas2, 2, this.f60995F, bitmap2, bounds.width(), bounds.height(), f3 - f);
-                            } else {
-                                bitmap2 = bitmap;
-                            }
-                            if (f > 0.0f) {
-                                canvas2.translate(0.0f, AbstractC1097nl.m16645M(-31.0f));
-                                ena.m6760b(canvas2, 0, this.f60995F, bitmap2, bounds.width(), bounds.height(), f);
-                            }
-                            canvas2 = canvas;
-                            canvas2.restore();
-                        }
-                    }
-                }
-                f3 = 1.0f;
-                bitmap = null;
-                if (bitmap != null) {
-                }
-            } else {
-                f3 = 1.0f;
-            }
-            pt4Var.m1189k(Integer.valueOf(i3));
-            if (f < f3) {
-                canvas2 = canvas;
-                ena.m6759a(canvas2, 2, pt4Var, bounds.width(), bounds.height(), f3 - f, 1.0f);
-            } else {
-                canvas2 = canvas;
-            }
-            if (f > 0.0f) {
-                canvas2.translate(0.0f, AbstractC1097nl.m16645M(-31.0f));
-                ena.m6759a(canvas2, 0, pt4Var, bounds.width(), bounds.height(), f, 1.0f);
-            }
-            canvas2.restore();
-        }
-        if (z4) {
-            canvas2.restore();
-        }
-        if (m24799d > 0.0f) {
-            boolean z5 = this.f61020x;
-            Paint paint3 = this.f61014r;
-            if (!z5) {
-                Integer num = this.f60992C;
-                paint3.setColor(num != null ? num.intValue() : gkb.m9653w0(this.f60991B, ckbVar));
-                paint3.setStrokeWidth(AbstractC1097nl.m16687U1(0.0f, AbstractC1097nl.m16655O(1.667f), m24799d));
-                RectF rectF2 = AbstractC1097nl.f46076P;
-                rectF2.set(rectF);
-                float m16687U1 = AbstractC1097nl.m16687U1(-AbstractC1097nl.m16655O(2.33f), AbstractC1097nl.m16655O(f2), m24799d);
-                rectF2.inset(m16687U1, m16687U1);
-                float m16687U12 = AbstractC1097nl.m16687U1(this.f61016t, AbstractC1097nl.m16655O(7.33f), m24799d);
-                canvas2.drawRoundRect(rectF2, m16687U12, m16687U12, paint3);
-                return;
-            }
-            if (z5) {
-                Integer num2 = this.f60992C;
-                paint3.setColor(num2 != null ? num2.intValue() : gkb.m9653w0(this.f60991B, ckbVar));
-                paint3.setStrokeWidth(AbstractC1097nl.m16687U1(0.0f, AbstractC1097nl.m16655O(3.0f), m24799d));
-                RectF rectF3 = AbstractC1097nl.f46076P;
-                rectF3.set(rectF);
-                float m16687U13 = AbstractC1097nl.m16687U1(0.0f, AbstractC1097nl.m16655O(3.0f) / 2.0f, m24799d);
-                rectF3.inset(m16687U13, m16687U13);
-                float m16687U14 = AbstractC1097nl.m16687U1(this.f61016t, AbstractC1097nl.m16655O(10.0f), m24799d);
-                canvas2.drawRoundRect(rectF3, m16687U14, m16687U14, paint3);
             }
         }
-    }
-
-    /* renamed from: c */
-    public final int m22878c() {
-        int m9644t0 = gkb.m9644t0(this.f60998b);
-        float f = this.f60990A;
-        if (f > 0.0f) {
-            if (this.f61022z == 0) {
-                return gkb.m9639r1(1.0f - f, m9644t0);
-            }
-            if (Color.alpha(m9644t0) != 255) {
-                return fk2.m7629f(this.f60990A, m9644t0, this.f61022z);
-            }
+        List.EL.sort(arrayList, Comparator$CC.comparingInt(new C1062mn((byte) 5)));
+        Iterator it = this.f63880f.iterator();
+        while (it.hasNext()) {
+            ((ot4) it.next()).mo11573c(arrayList);
         }
-        return m9644t0;
-    }
-
-    /* renamed from: d */
-    public final void m22879d() {
-        this.f60997a.invalidate();
-        if (getCallback() != null) {
-            getCallback().invalidateDrawable(this);
-        }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void draw(Canvas canvas) {
-        m22877b(canvas, 0.0f);
-    }
-
-    /* renamed from: e */
-    public final void m22880e(TL_stars.starGiftAttributeBackdrop stargiftattributebackdrop) {
-        if (this.f61004h != stargiftattributebackdrop) {
-            this.f61006j = null;
-        }
-        this.f61004h = stargiftattributebackdrop;
-        m22879d();
-    }
-
-    /* renamed from: f */
-    public final void m22881f(TL_stars.starGiftAttributePattern stargiftattributepattern) {
-        this.f60993D = 0L;
-        pt4 pt4Var = this.f61008l;
-        if (stargiftattributepattern == null) {
-            pt4Var.m1185g(null, false);
-            return;
-        }
-        pt4Var.m1187i(stargiftattributepattern.document, false);
-        TLRPC.Document document = stargiftattributepattern.document;
-        if (document != null) {
-            this.f60993D = document.f50268id;
-        }
-    }
-
-    /* renamed from: g */
-    public final void m22882g(boolean z, boolean z2) {
-        if (this.f61013q == z) {
-            return;
-        }
-        this.f61013q = z;
-        if (!z2) {
-            this.f61015s.m24796a(z);
-        }
-        m22879d();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final int getOpacity() {
-        return -2;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final boolean getPadding(Rect rect) {
-        rect.set(AbstractC1097nl.m16645M(3.33f), AbstractC1097nl.m16645M(4.0f), AbstractC1097nl.m16645M(3.33f), AbstractC1097nl.m16645M(4.0f));
-        return true;
-    }
-
-    /* renamed from: h */
-    public final void m22883h(int[] iArr) {
-        if (this.f61009m == iArr) {
-            return;
-        }
-        this.f61009m = iArr;
-        this.f61010n = null;
-        m22879d();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setAlpha(int i) {
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public final void setColorFilter(ColorFilter colorFilter) {
+        xm7.m32092f(this.currentAccount).m32101k(xm7.f86642X3, new Object[0]);
     }
 }

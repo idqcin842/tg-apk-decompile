@@ -1,43 +1,51 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class eoa implements Runnable {
+import android.view.View;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final /* synthetic */ class eoa implements View.OnClickListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f16071a;
+    public final /* synthetic */ byte f15976a;
 
     /* renamed from: b */
-    public final /* synthetic */ fra f16072b;
+    public final /* synthetic */ xra f15977b;
 
     /* renamed from: c */
-    public final /* synthetic */ is4 f16073c;
+    public final /* synthetic */ int f15978c;
 
-    public /* synthetic */ eoa(fra fraVar, is4 is4Var, byte b) {
-        this.f16071a = b;
-        this.f16072b = fraVar;
-        this.f16073c = is4Var;
+    public /* synthetic */ eoa(xra xraVar, int i, byte b) {
+        this.f15976a = b;
+        this.f15977b = xraVar;
+        this.f15978c = i;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f16071a;
-        is4 is4Var = this.f16073c;
-        fra fraVar = this.f16072b;
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        byte b = this.f15976a;
+        int i = this.f15978c;
+        xra xraVar = this.f15977b;
         switch (b) {
             case 0:
-                if (is4Var != null) {
-                    is4Var.dismiss();
-                    fraVar.f40316M0 = true;
-                }
-                fraVar.dismiss();
+                xraVar.f87253T2 = i;
+                eqa eqaVar = xraVar.f87252T1;
+                eqaVar.m10065C(eqaVar.getCurrentPosition() + (i > xraVar.m32277v1() ? 1 : -1));
+                break;
+            case 1:
+                xraVar.f87253T2 = i;
+                eqa eqaVar2 = xraVar.f87252T1;
+                eqaVar2.m10065C(eqaVar2.getCurrentPosition() + (i > xraVar.m32277v1() ? 1 : -1));
+                break;
+            case 2:
+                xraVar.f87253T2 = i;
+                eqa eqaVar3 = xraVar.f87252T1;
+                eqaVar3.m10065C(eqaVar3.getCurrentPosition() + (i > xraVar.m32277v1() ? 1 : -1));
                 break;
             default:
-                if (is4Var != null) {
-                    is4Var.dismiss();
-                    fraVar.f40316M0 = true;
-                }
-                fraVar.dismiss();
+                xraVar.f87253T2 = i;
+                eqa eqaVar4 = xraVar.f87252T1;
+                eqaVar4.m10065C(eqaVar4.getCurrentPosition() + (i > xraVar.m32277v1() ? 1 : -1));
                 break;
         }
     }

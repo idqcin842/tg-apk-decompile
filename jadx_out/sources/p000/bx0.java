@@ -1,47 +1,35 @@
 package p000;
 
-import java.util.Iterator;
-import org.webrtc.VideoFrame;
-import org.webrtc.VideoSink;
-import org.webrtc.VideoSource;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class bx0 implements VideoSink {
-
+public interface bx0 {
     /* renamed from: a */
-    public final /* synthetic */ byte f7084a;
+    void mo2845a(float f);
 
     /* renamed from: b */
-    public final /* synthetic */ Object f7085b;
+    void mo2846b(String str);
 
-    public /* synthetic */ bx0(Object obj, byte b) {
-        this.f7084a = b;
-        this.f7085b = obj;
-    }
+    /* renamed from: c */
+    void mo2847c(ix0 ix0Var);
 
-    @Override // org.webrtc.VideoSink
-    public final void onFrame(VideoFrame videoFrame) {
-        byte b = this.f7084a;
-        Object obj = this.f7085b;
-        switch (b) {
-            case 0:
-                cx0 cx0Var = (cx0) obj;
-                VideoSink incomingVideoSink = cx0Var.f10403v.f13829a.getIncomingVideoSink(cx0Var.f10382a);
-                if (incomingVideoSink != null) {
-                    incomingVideoSink.onFrame(videoFrame);
-                    break;
-                }
-                break;
-            case 1:
-                Iterator it = ((po9) obj).f57638a.iterator();
-                while (it.hasNext()) {
-                    ((VideoSink) it.next()).onFrame(videoFrame);
-                }
-                break;
-            default:
-                ((VideoSource) obj).lambda$setVideoProcessor$3(videoFrame);
-                break;
-        }
-    }
+    /* renamed from: d */
+    void mo2848d(long j);
+
+    /* renamed from: e */
+    void mo2849e(sw0 sw0Var);
+
+    /* renamed from: f */
+    void mo2850f();
+
+    /* renamed from: g */
+    void mo2851g(long j, int i, long j2);
+
+    /* renamed from: h */
+    long mo2852h();
+
+    /* renamed from: i */
+    C0983ki mo2853i(fx0 fx0Var, ex0 ex0Var);
+
+    /* renamed from: j */
+    ax0 mo2854j(Runnable runnable, long j);
 }

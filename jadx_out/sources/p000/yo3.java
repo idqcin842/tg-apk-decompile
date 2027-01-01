@@ -1,33 +1,29 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class yo3 extends C1546sn {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class yo3 {
 
-    /* renamed from: e0 */
-    public final /* synthetic */ byte f87819e0;
+    /* renamed from: a */
+    public final String f90471a;
 
-    /* renamed from: f0 */
-    public final /* synthetic */ gp3 f87820f0;
+    /* renamed from: b */
+    public final int f90472b;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ yo3(gp3 gp3Var, byte b) {
-        super(false, false, false);
-        this.f87819e0 = b;
-        this.f87820f0 = gp3Var;
-    }
+    /* renamed from: c */
+    public final int f90473c;
 
-    @Override // android.graphics.drawable.Drawable
-    public final void invalidateSelf() {
-        byte b = this.f87819e0;
-        gp3 gp3Var = this.f87820f0;
-        switch (b) {
-            case 0:
-                gp3Var.invalidate();
-                break;
-            default:
-                gp3Var.invalidate();
-                break;
-        }
+    /* renamed from: d */
+    public final int f90474d;
+
+    /* renamed from: e */
+    public final long f90475e;
+
+    public yo3(String str, int i, int i2, int i3, long j) {
+        this.f90471a = str;
+        this.f90473c = i;
+        this.f90472b = i2;
+        this.f90474d = i3;
+        this.f90475e = j;
     }
 }

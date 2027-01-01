@@ -1,6 +1,6 @@
 .class public final Lbu2;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
@@ -14,7 +14,7 @@
 
 .field public final B:Lorg/telegram/messenger/ImageReceiver;
 
-.field public C:Ldv7;
+.field public C:Llx7;
 
 .field private D:Landroid/graphics/Path;
 
@@ -38,9 +38,9 @@
 
 .field public final N:Landroid/graphics/Paint;
 
-.field public O:Lgi8;
+.field public O:Lzj8;
 
-.field public P:Laz0;
+.field public P:Lrz0;
 
 .field public Q:Landroid/widget/FrameLayout;
 
@@ -50,21 +50,21 @@
 
 .field public T:Lorg/telegram/tgnet/TLRPC$TL_messages_stickerSet;
 
-.field public final U:Lxt2;
+.field public final U:Lyt2;
 
 .field public V:I
 
 .field public W:Lorg/telegram/tgnet/TLRPC$Document;
 
-.field public X:La5a;
+.field public X:Lz5a;
 
 .field public Y:Ljava/lang/String;
 
-.field public Z:Lorg/telegram/tgnet/TLRPC$BotInlineResult;
+.field public Z:Lwfb;
 
 .field public a:I
 
-.field public a0:Lorg/telegram/tgnet/TLRPC$InputStickerSet;
+.field public a0:Lowb;
 
 .field public b:I
 
@@ -72,7 +72,7 @@
 
 .field public c:F
 
-.field public c0:Lckb;
+.field public c0:Ls7e;
 
 .field public d:F
 
@@ -90,9 +90,9 @@
 
 .field public i:Z
 
-.field public j:Ldl6;
+.field public j:Lbn6;
 
-.field public k:Lm8;
+.field public k:Lk8;
 
 .field public l:Lzt2;
 
@@ -104,13 +104,13 @@
 
 .field public p:Z
 
-.field public q:Lxm5;
+.field public q:Llp5;
 
 .field public r:I
 
-.field public final s:Lpv4;
+.field public final s:Lgz4;
 
-.field public final t:Lpi0;
+.field public final t:Lpj0;
 
 .field public final u:Landroid/graphics/drawable/ColorDrawable;
 
@@ -120,9 +120,9 @@
 
 .field public x:Landroid/view/WindowManager$LayoutParams;
 
-.field public y:Lhd;
+.field public y:Lee;
 
-.field public z:Lfu;
+.field public z:Lfx9;
 
 
 # direct methods
@@ -142,37 +142,37 @@
 
     .line 6
     .line 7
-    sget-object v0, Lxm5;->e:Lxm5;
+    sget-object v0, Llp5;->e:Llp5;
 
     .line 8
     .line 9
-    iput-object v0, p0, Lbu2;->q:Lxm5;
+    iput-object v0, p0, Lbu2;->q:Llp5;
 
     .line 10
     .line 11
-    new-instance v0, Lpv4;
+    new-instance v0, Lgz4;
 
     .line 12
     .line 13
-    invoke-direct {v0}, Lpv4;-><init>()V
+    invoke-direct {v0}, Lgz4;-><init>()V
 
     .line 14
     .line 15
     .line 16
-    iput-object v0, p0, Lbu2;->s:Lpv4;
+    iput-object v0, p0, Lbu2;->s:Lgz4;
 
     .line 17
     .line 18
-    new-instance v1, Lpi0;
+    new-instance v1, Lpj0;
 
     .line 19
     .line 20
-    invoke-direct {v1, v0, v0, v0}, Lpi0;-><init>(Lov4;Lov4;Lov4;)V
+    invoke-direct {v1, v0, v0, v0}, Lpj0;-><init>(Lcz4;Lcz4;Lcz4;)V
 
     .line 21
     .line 22
     .line 23
-    iput-object v1, p0, Lbu2;->t:Lpi0;
+    iput-object v1, p0, Lbu2;->t:Lpj0;
 
     .line 24
     .line 25
@@ -233,7 +233,7 @@
 
     .line 53
     .line 54
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 55
     .line 56
@@ -261,16 +261,16 @@
 
     .line 67
     .line 68
-    new-instance v0, Lxt2;
+    new-instance v0, Lyt2;
 
     .line 69
     .line 70
-    invoke-direct {v0, p0}, Lxt2;-><init>(Lbu2;)V
+    invoke-direct {v0, p0}, Lyt2;-><init>(Lbu2;)V
 
     .line 71
     .line 72
     .line 73
-    iput-object v0, p0, Lbu2;->U:Lxt2;
+    iput-object v0, p0, Lbu2;->U:Lyt2;
 
     .line 74
     .line 75
@@ -378,7 +378,7 @@
 
     .line 13
     .line 14
-    invoke-interface {v1}, Lzt2;->d()Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;
+    invoke-interface {v1}, Lzt2;->g()Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;
 
     .line 15
     .line 16
@@ -390,7 +390,7 @@
 
     .line 19
     .line 20
-    invoke-interface {v2}, Lzt2;->g()Lorg/telegram/tgnet/TLRPC$PollAnswer;
+    invoke-interface {v2}, Lzt2;->n()Lorg/telegram/tgnet/TLRPC$PollAnswer;
 
     .line 21
     .line 22
@@ -402,7 +402,7 @@
 
     .line 25
     .line 26
-    iget-object v4, v1, Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;->poll:Lorg/telegram/tgnet/TLRPC$Poll;
+    iget-object v4, v1, Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;->poll:Lg8c;
 
     .line 27
     .line 28
@@ -418,7 +418,7 @@
 
     .line 33
     .line 34
-    invoke-static {v1, v4}, Lw07;->F1(Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;[B)Lorg/telegram/tgnet/TLRPC$PollAnswerVoters;
+    invoke-static {v1, v4}, Lh27;->J1(Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;[B)Lh8c;
 
     .line 35
     .line 36
@@ -430,7 +430,7 @@
 
     .line 39
     .line 40
-    iget v5, v4, Lorg/telegram/tgnet/TLRPC$PollAnswerVoters;->voters:I
+    iget v5, v4, Lh8c;->voters:I
 
     .line 41
     .line 42
@@ -438,7 +438,7 @@
 
     .line 43
     .line 44
-    invoke-static {v1}, Lw07;->A(Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;)Z
+    invoke-static {v1}, Lh27;->A(Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;)Z
 
     .line 45
     .line 46
@@ -461,7 +461,7 @@
 
     .line 53
     :goto_0
-    invoke-static {v1}, Lw07;->W4(Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;)Z
+    invoke-static {v1}, Lh27;->j5(Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;)Z
 
     .line 54
     .line 55
@@ -473,11 +473,11 @@
 
     .line 58
     .line 59
-    iget-object v5, v1, Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;->poll:Lorg/telegram/tgnet/TLRPC$Poll;
+    iget-object v5, v1, Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;->poll:Lg8c;
 
     .line 60
     .line 61
-    iget-boolean v5, v5, Lorg/telegram/tgnet/TLRPC$Poll;->closed:Z
+    iget-boolean v5, v5, Lg8c;->closed:Z
 
     .line 62
     .line 63
@@ -489,7 +489,7 @@
 
     .line 66
     .line 67
-    invoke-interface {v5}, Lzt2;->c()Z
+    invoke-interface {v5}, Lzt2;->e()Z
 
     .line 68
     .line 69
@@ -516,7 +516,7 @@
 
     .line 77
     .line 78
-    invoke-static {v1}, Lw07;->D(Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;)Z
+    invoke-static {v1}, Lh27;->E(Lorg/telegram/tgnet/TLRPC$TL_messageMediaPoll;)Z
 
     .line 79
     .line 80
@@ -548,7 +548,7 @@
 
     .line 91
     .line 92
-    new-instance v7, Lw29;
+    new-instance v7, Le49;
 
     .line 93
     .line 94
@@ -564,29 +564,29 @@
 
     .line 99
     .line 100
-    iget-object v1, v0, Lbu2;->c0:Lckb;
+    iget-object v1, v0, Lbu2;->c0:Ls7e;
 
     .line 101
     .line 102
-    invoke-direct {v7, v15, v1, v14}, Lw29;-><init>(ILckb;Landroid/content/Context;)V
+    invoke-direct {v7, v15, v1, v14}, Le49;-><init>(ILs7e;Landroid/content/Context;)V
 
     .line 103
     .line 104
     .line 105
-    iget-object v1, v0, Lbu2;->c0:Lckb;
+    iget-object v1, v0, Lbu2;->c0:Ls7e;
 
     .line 106
     .line 107
-    new-instance v14, Lrq5;
+    new-instance v14, Lht5;
 
     .line 108
     .line 109
-    invoke-direct {v14, v3, v1}, Lrq5;-><init>(Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;Lckb;)V
+    invoke-direct {v14, v3, v1}, Lht5;-><init>(Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;Ls7e;)V
 
     .line 110
     .line 111
     .line 112
-    iget-object v1, v14, Lrq5;->I:Landroid/widget/LinearLayout;
+    iget-object v1, v14, Lht5;->I:Landroid/widget/LinearLayout;
 
     .line 113
     .line 114
@@ -598,15 +598,15 @@
     move-result v15
 
     .line 118
-    sget v10, Lgkb;->E8:I
+    sget v10, Lw7e;->y8:I
 
     .line 119
     .line 120
-    iget-object v6, v0, Lbu2;->c0:Lckb;
+    iget-object v6, v0, Lbu2;->c0:Ls7e;
 
     .line 121
     .line 122
-    invoke-static {v10, v6}, Lgkb;->w0(ILckb;)I
+    invoke-static {v10, v6}, Lw7e;->u0(ILs7e;)I
 
     .line 123
     .line 124
@@ -614,7 +614,7 @@
     move-result v6
 
     .line 126
-    invoke-static {v5, v6}, Lgkb;->r1(FI)I
+    invoke-static {v5, v6}, Lw7e;->q1(FI)I
 
     .line 127
     .line 128
@@ -622,16 +622,16 @@
     move-result v6
 
     .line 130
-    invoke-virtual {v14, v6}, Lrq5;->W(I)V
+    invoke-virtual {v14, v6}, Lht5;->W(I)V
 
     .line 131
     .line 132
     .line 133
-    iget-object v6, v0, Lbu2;->c0:Lckb;
+    iget-object v6, v0, Lbu2;->c0:Ls7e;
 
     .line 134
     .line 135
-    invoke-static {v6}, Lpod;->k(Lckb;)Lti0;
+    invoke-static {v6}, Lqfg;->k(Ls7e;)Lsj0;
 
     .line 136
     .line 137
@@ -643,7 +643,7 @@
 
     .line 140
     .line 141
-    iget-object v5, v0, Lbu2;->t:Lpi0;
+    iget-object v5, v0, Lbu2;->t:Lpj0;
 
     .line 142
     .line 143
@@ -654,7 +654,7 @@
     const/4 v7, 0x0
 
     .line 146
-    invoke-virtual {v5, v1, v7, v8}, Lpi0;->c(Landroid/view/View;Lfi0;Z)Lni0;
+    invoke-virtual {v5, v1, v7, v8}, Lpj0;->c(Landroid/view/View;Lfj0;Z)Lnj0;
 
     .line 147
     .line 148
@@ -662,7 +662,7 @@
     move-result-object v5
 
     .line 150
-    invoke-virtual {v5, v6}, Lni0;->q(Lfi0;)V
+    invoke-virtual {v5, v6}, Lnj0;->q(Lfj0;)V
 
     .line 151
     .line 152
@@ -684,12 +684,12 @@
 
     .line 160
     :goto_3
-    const v1, 0x7f0ffb0d
+    const v1, 0x7f0ffaee
 
     .line 161
     .line 162
     .line 163
-    invoke-static {v1, v7}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v7}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 164
     .line 165
@@ -697,29 +697,29 @@
     move-result-object v1
 
     .line 167
-    new-instance v5, Lpt2;
+    new-instance v5, Lqt2;
 
     .line 168
     .line 169
     const/4 v6, 0x0
 
     .line 170
-    invoke-direct {v5, v3, v6}, Lpt2;-><init>(Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;B)V
+    invoke-direct {v5, v3, v6}, Lqt2;-><init>(Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;B)V
 
     .line 171
     .line 172
     .line 173
-    const v7, 0x7f08020e
+    const v7, 0x7f080211
 
     .line 174
     .line 175
     .line 176
-    invoke-virtual {v14, v7, v1, v5, v6}, Lrq5;->b(ILjava/lang/CharSequence;Ljava/lang/Runnable;Z)V
+    invoke-virtual {v14, v7, v1, v5, v6}, Lht5;->b(ILjava/lang/CharSequence;Ljava/lang/Runnable;Z)V
 
     .line 177
     .line 178
     .line 179
-    invoke-virtual {v14}, Lrq5;->k()V
+    invoke-virtual {v14}, Lht5;->k()V
 
     .line 180
     .line 181
@@ -728,7 +728,7 @@
 
     .line 183
     .line 184
-    invoke-interface {v1}, Lzt2;->z()Lw07;
+    invoke-interface {v1}, Lzt2;->q0()Lh27;
 
     .line 185
     .line 186
@@ -744,115 +744,115 @@
 
     .line 191
     .line 192
-    if-eqz v6, :cond_5
+    const/16 v7, 0xc
 
     .line 193
     .line 194
-    if-eqz v1, :cond_5
+    if-eqz v6, :cond_5
 
     .line 195
     .line 196
-    check-cast v5, Lorg/telegram/ui/LaunchActivity;
+    if-eqz v1, :cond_5
 
     .line 197
     .line 198
-    invoke-virtual {v5}, Lorg/telegram/ui/LaunchActivity;->M()Ljh5;
+    check-cast v5, Lorg/telegram/ui/LaunchActivity;
 
     .line 199
     .line 200
+    invoke-virtual {v5}, Lorg/telegram/ui/LaunchActivity;->N()Lrj5;
+
     .line 201
+    .line 202
+    .line 203
     move-result-object v6
 
-    .line 202
-    if-eqz v6, :cond_4
-
-    .line 203
     .line 204
-    invoke-virtual {v5}, Lorg/telegram/ui/LaunchActivity;->M()Ljh5;
+    if-eqz v6, :cond_4
 
     .line 205
     .line 206
+    invoke-virtual {v5}, Lorg/telegram/ui/LaunchActivity;->N()Lrj5;
+
     .line 207
-    move-result-object v6
-
     .line 208
-    invoke-interface {v6}, Ljh5;->getLastFragment()Lorg/telegram/ui/ActionBar/e;
-
     .line 209
-    .line 210
-    .line 211
     move-result-object v6
 
-    .line 212
-    if-eqz v6, :cond_4
+    .line 210
+    invoke-interface {v6}, Lrj5;->getLastFragment()Lorg/telegram/ui/ActionBar/e;
 
+    .line 211
+    .line 212
     .line 213
+    move-result-object v6
+
     .line 214
-    invoke-virtual {v5}, Lorg/telegram/ui/LaunchActivity;->M()Ljh5;
+    if-eqz v6, :cond_4
 
     .line 215
     .line 216
+    invoke-virtual {v5}, Lorg/telegram/ui/LaunchActivity;->N()Lrj5;
+
     .line 217
-    move-result-object v5
-
     .line 218
-    invoke-interface {v5}, Ljh5;->getLastFragment()Lorg/telegram/ui/ActionBar/e;
-
     .line 219
-    .line 220
-    .line 221
     move-result-object v5
 
+    .line 220
+    invoke-interface {v5}, Lrj5;->getLastFragment()Lorg/telegram/ui/ActionBar/e;
+
+    .line 221
     .line 222
+    .line 223
+    move-result-object v5
+
+    .line 224
     goto :goto_4
 
-    .line 223
+    .line 225
     :cond_4
     const/4 v5, 0x0
 
-    .line 224
+    .line 226
     :goto_4
     if-eqz v5, :cond_5
 
-    .line 225
-    .line 226
-    iget-object v6, v1, Lw07;->k:Lorg/telegram/tgnet/TLRPC$Message;
-
     .line 227
     .line 228
-    invoke-static {v6}, Lw07;->B0(Lorg/telegram/tgnet/TLRPC$Message;)J
+    iget-object v6, v1, Lh27;->k:Lorg/telegram/tgnet/TLRPC$Message;
 
     .line 229
     .line 230
+    invoke-static {v6}, Lh27;->E0(Lorg/telegram/tgnet/TLRPC$Message;)J
+
     .line 231
+    .line 232
+    .line 233
     move-result-wide v18
 
-    .line 232
-    invoke-virtual {v1}, Lw07;->f1()I
-
-    .line 233
     .line 234
+    invoke-virtual {v1}, Lh27;->j1()I
+
     .line 235
+    .line 236
+    .line 237
     move-result v20
 
-    .line 236
-    iget-object v1, v2, Lorg/telegram/tgnet/TLRPC$PollAnswer;->option:[B
-
-    .line 237
     .line 238
-    iget v2, v4, Lorg/telegram/tgnet/TLRPC$PollAnswerVoters;->voters:I
+    iget-object v1, v2, Lorg/telegram/tgnet/TLRPC$PollAnswer;->option:[B
 
     .line 239
     .line 240
-    new-instance v6, Lzw1;
+    iget v2, v4, Lh8c;->voters:I
 
     .line 241
     .line 242
-    const/16 v7, 0xa
+    new-instance v6, Lft1;
 
     .line 243
     .line 244
-    invoke-direct {v6, v0, v5, v7}, Lzw1;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v6, v0, v5, v7}, Lft1;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 245
     .line 246
@@ -873,7 +873,7 @@
 
     .line 254
     .line 255
-    invoke-virtual/range {v16 .. v23}, Lw29;->a(Lorg/telegram/ui/ActionBar/e;JI[BILv8c;)Lu5c;
+    invoke-virtual/range {v16 .. v23}, Le49;->a(Lorg/telegram/ui/ActionBar/e;JI[BILtwe;)Lite;
 
     .line 256
     .line 257
@@ -885,7 +885,7 @@
 
     .line 260
     .line 261
-    invoke-virtual {v14, v1}, Lrq5;->q(Landroid/view/View;)V
+    invoke-virtual {v14, v1}, Lht5;->q(Landroid/view/View;)V
 
     .line 262
     .line 263
@@ -899,7 +899,7 @@
     .line 266
     .line 267
     :goto_5
-    iget v1, v4, Lorg/telegram/tgnet/TLRPC$PollAnswerVoters;->voters:I
+    iget v1, v4, Lh8c;->voters:I
 
     .line 268
     .line 269
@@ -910,11 +910,11 @@
 
     .line 271
     .line 272
-    const-string v7, "PollVotesCount"
+    const-string v14, "PollVotesCount"
 
     .line 273
     .line 274
-    invoke-static {v1, v7, v5}, Ls76;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v1, v14, v5}, Lx96;->G(ILjava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 275
     .line 276
@@ -922,20 +922,20 @@
     move-result-object v1
 
     .line 278
-    invoke-virtual {v2, v1}, Lw29;->setText(Ljava/lang/String;)V
+    invoke-virtual {v2, v1}, Le49;->setText(Ljava/lang/String;)V
 
     .line 279
     .line 280
     .line 281
-    iget-object v1, v4, Lorg/telegram/tgnet/TLRPC$PollAnswerVoters;->recent_voters:Ljava/util/ArrayList;
+    iget-object v1, v4, Lh8c;->recent_voters:Ljava/util/ArrayList;
 
     .line 282
     .line 283
-    iget-object v4, v2, Lw29;->a:Ly90;
+    iget-object v4, v2, Le49;->a:Lua0;
 
     .line 284
     .line 285
-    invoke-virtual {v4, v1, v6}, Ly90;->d(Ljava/util/List;Z)V
+    invoke-virtual {v4, v1, v6}, Lua0;->d(Ljava/util/List;Z)V
 
     .line 286
     .line 287
@@ -947,7 +947,7 @@
     const/4 v4, -0x1
 
     .line 291
-    invoke-static {v4, v1}, Lame;->o(II)Landroid/widget/LinearLayout$LayoutParams;
+    invoke-static {v4, v1}, Lzch;->o(II)Landroid/widget/LinearLayout$LayoutParams;
 
     .line 292
     .line 293
@@ -960,15 +960,15 @@
     .line 296
     .line 297
     .line 298
-    sget v1, Lgkb;->I5:I
+    sget v1, Lw7e;->C5:I
 
     .line 299
     .line 300
-    iget-object v4, v0, Lbu2;->c0:Lckb;
+    iget-object v4, v0, Lbu2;->c0:Ls7e;
 
     .line 301
     .line 302
-    invoke-static {v1, v4}, Lgkb;->w0(ILckb;)I
+    invoke-static {v1, v4}, Lw7e;->u0(ILs7e;)I
 
     .line 303
     .line 304
@@ -976,440 +976,436 @@
     move-result v4
 
     .line 306
-    const/16 v5, 0xc
+    invoke-static {v4, v7, v6}, Lw7e;->W(III)Luk9;
 
     .line 307
     .line 308
-    invoke-static {v4, v5, v6}, Lgkb;->Y(III)Ltc0;
-
     .line 309
-    .line 310
-    .line 311
     move-result-object v4
 
-    .line 312
-    invoke-static {v1}, Lelb;->L(I)Lalb;
+    .line 310
+    invoke-static {v1}, Lz8e;->L(I)Lv8e;
 
+    .line 311
+    .line 312
     .line 313
-    .line 314
-    .line 315
     move-result-object v1
 
+    .line 314
+    iget-object v5, v0, Lbu2;->c0:Ls7e;
+
+    .line 315
     .line 316
-    iget-object v5, v0, Lbu2;->c0:Lckb;
+    invoke-virtual {v2, v4}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
     .line 317
     .line 318
-    invoke-virtual {v2, v4}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
-
     .line 319
-    .line 320
-    .line 321
     const/4 v7, 0x0
 
-    .line 322
-    invoke-static {v2, v4, v7, v1, v5}, Lelb;->j(Landroid/view/View;Landroid/graphics/drawable/Drawable;Lalb;Lalb;Lckb;)V
+    .line 320
+    invoke-static {v2, v4, v7, v1, v5}, Lz8e;->j(Landroid/view/View;Landroid/graphics/drawable/Drawable;Lv8e;Lv8e;Ls7e;)V
 
+    .line 321
+    .line 322
     .line 323
+    new-instance v1, Lv0;
+
     .line 324
     .line 325
-    new-instance v1, Lw0;
-
-    .line 326
-    .line 327
     const/4 v4, 0x5
 
-    .line 328
-    invoke-direct {v1, v3, v15, v4}, Lw0;-><init>(Ljava/lang/Object;IB)V
+    .line 326
+    invoke-direct {v1, v3, v15, v4}, Lv0;-><init>(Ljava/lang/Object;IB)V
 
+    .line 327
+    .line 328
     .line 329
-    .line 330
-    .line 331
     invoke-virtual {v2, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
+    .line 330
+    .line 331
     .line 332
-    .line 333
-    .line 334
     invoke-virtual {v3, v2}, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->addView(Landroid/view/View;)V
 
+    .line 333
+    .line 334
     .line 335
+    new-instance v1, Lh8;
+
     .line 336
     .line 337
-    new-instance v1, Lj8;
+    invoke-virtual {v3}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     .line 338
     .line 339
-    invoke-virtual {v3}, Landroid/view/View;->getContext()Landroid/content/Context;
-
     .line 340
-    .line 341
-    .line 342
     move-result-object v2
 
+    .line 341
+    iget-object v4, v0, Lbu2;->c0:Ls7e;
+
+    .line 342
     .line 343
-    iget-object v4, v0, Lbu2;->c0:Lckb;
+    invoke-direct {v1, v2, v4}, Lh8;-><init>(Landroid/content/Context;Ls7e;)V
 
     .line 344
     .line 345
-    invoke-direct {v1, v2, v4}, Lj8;-><init>(Landroid/content/Context;Lckb;)V
-
     .line 346
-    .line 347
-    .line 348
     const v2, 0x7f0900b7
 
+    .line 347
+    .line 348
     .line 349
-    .line 350
-    .line 351
     invoke-virtual {v1, v2, v9}, Landroid/view/View;->setTag(ILjava/lang/Object;)V
 
+    .line 350
+    .line 351
     .line 352
-    .line 353
-    .line 354
     const v2, 0x3d75c28f    # 0.06f
 
+    .line 353
+    .line 354
     .line 355
+    invoke-static {v2, v10}, Lz8e;->J(FI)Lv8e;
+
     .line 356
     .line 357
-    invoke-static {v2, v10}, Lelb;->J(FI)Lalb;
-
     .line 358
-    .line 359
-    .line 360
     move-result-object v4
 
+    .line 359
+    iget-object v5, v0, Lbu2;->c0:Ls7e;
+
+    .line 360
     .line 361
-    iget-object v5, v0, Lbu2;->c0:Lckb;
+    invoke-static {v1, v4, v5}, Lz8e;->i(Landroid/view/View;Lv8e;Ls7e;)V
 
     .line 362
     .line 363
-    invoke-static {v1, v4, v5}, Lelb;->i(Landroid/view/View;Lalb;Lckb;)V
-
     .line 364
-    .line 365
-    .line 366
     const/16 v4, 0x8
 
-    .line 367
-    .line 368
+    .line 365
+    .line 366
     const/4 v5, -0x1
 
-    .line 369
-    invoke-static {v5, v4}, Lame;->o(II)Landroid/widget/LinearLayout$LayoutParams;
+    .line 367
+    invoke-static {v5, v4}, Lzch;->o(II)Landroid/widget/LinearLayout$LayoutParams;
 
+    .line 368
+    .line 369
     .line 370
-    .line 371
-    .line 372
     move-result-object v6
 
-    .line 373
+    .line 371
     invoke-virtual {v1, v6}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
+    .line 372
+    .line 373
     .line 374
-    .line 375
-    .line 376
     invoke-virtual {v3, v1}, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->addView(Landroid/view/View;)V
 
+    .line 375
+    .line 376
     .line 377
-    .line 378
-    .line 379
     goto :goto_6
 
-    .line 380
+    .line 378
     :cond_6
     move v2, v5
 
-    .line 381
+    .line 379
     const/4 v5, -0x1
 
-    .line 382
+    .line 380
     :goto_6
     if-eqz v12, :cond_7
 
+    .line 381
+    .line 382
+    const v1, 0x7f0fdfa0
+
     .line 383
     .line 384
-    const v1, 0x7f0fe00f
-
     .line 385
-    .line 386
-    .line 387
     const/4 v7, 0x0
 
-    .line 388
-    invoke-static {v1, v7}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    .line 386
+    invoke-static {v1, v7}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
+    .line 387
+    .line 388
     .line 389
-    .line 390
-    .line 391
     move-result-object v1
 
-    .line 392
+    .line 390
     move-object/from16 v26, v7
+
+    .line 391
+    .line 392
+    iget-object v7, v0, Lbu2;->c0:Ls7e;
 
     .line 393
     .line 394
-    iget-object v7, v0, Lbu2;->c0:Lckb;
+    move/from16 v24, v5
 
     .line 395
     .line 396
-    move/from16 v24, v5
-
-    .line 397
-    .line 398
     move-object v5, v1
 
-    .line 399
+    .line 397
     const/4 v1, 0x0
 
-    .line 400
+    .line 398
     move/from16 v27, v2
 
-    .line 401
-    .line 402
+    .line 399
+    .line 400
     const/4 v2, 0x0
 
-    .line 403
-    const v4, 0x7f080672
+    .line 401
+    const v4, 0x7f080679
 
+    .line 402
+    .line 403
     .line 404
-    .line 405
-    .line 406
     const/4 v6, 0x0
 
-    .line 407
+    .line 405
     move/from16 v10, v24
+
+    .line 406
+    .line 407
+    move-object/from16 v15, v26
 
     .line 408
     .line 409
-    move-object/from16 v15, v26
+    move/from16 v14, v27
 
     .line 410
     .line 411
-    move/from16 v14, v27
+    invoke-static/range {v1 .. v7}, Lp7;->c(ZZLandroid/view/ViewGroup;ILjava/lang/CharSequence;ZLs7e;)Ly7;
 
     .line 412
     .line 413
-    invoke-static/range {v1 .. v7}, Lr7;->c(ZZLandroid/view/ViewGroup;ILjava/lang/CharSequence;ZLckb;)La8;
-
     .line 414
-    .line 415
-    .line 416
     move-result-object v1
 
-    .line 417
-    new-instance v2, Lot2;
+    .line 415
+    new-instance v2, Lpt2;
 
-    .line 418
-    .line 419
+    .line 416
+    .line 417
     const/4 v3, 0x2
 
-    .line 420
-    invoke-direct {v2, v0, v3}, Lot2;-><init>(Lbu2;B)V
+    .line 418
+    invoke-direct {v2, v0, v3}, Lpt2;-><init>(Lbu2;B)V
 
+    .line 419
+    .line 420
     .line 421
-    .line 422
-    .line 423
     invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
+    .line 422
+    .line 423
     .line 424
-    .line 425
-    .line 426
     goto :goto_7
 
-    .line 427
+    .line 425
     :cond_7
     move v14, v2
 
-    .line 428
+    .line 426
     move v10, v5
 
-    .line 429
+    .line 427
     const/4 v15, 0x0
 
-    .line 430
+    .line 428
     :goto_7
     if-eqz v13, :cond_8
 
+    .line 429
+    .line 430
+    const v1, 0x7f0fd1e6
+
     .line 431
     .line 432
-    const v1, 0x7f0fd27a
-
     .line 433
+    invoke-static {v1, v15}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
+
     .line 434
     .line 435
-    invoke-static {v1, v15}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
-
     .line 436
-    .line 437
-    .line 438
     move-result-object v5
 
-    .line 439
-    iget-object v7, v0, Lbu2;->c0:Lckb;
+    .line 437
+    iget-object v7, v0, Lbu2;->c0:Ls7e;
 
-    .line 440
-    .line 441
+    .line 438
+    .line 439
     const/4 v1, 0x0
 
-    .line 442
+    .line 440
     const/4 v2, 0x0
 
-    .line 443
-    const v4, 0x7f0806ab
+    .line 441
+    const v4, 0x7f0806b2
 
+    .line 442
+    .line 443
     .line 444
-    .line 445
-    .line 446
     const/4 v6, 0x0
 
-    .line 447
+    .line 445
     move-object/from16 v3, p1
+
+    .line 446
+    .line 447
+    invoke-static/range {v1 .. v7}, Lp7;->c(ZZLandroid/view/ViewGroup;ILjava/lang/CharSequence;ZLs7e;)Ly7;
 
     .line 448
     .line 449
-    invoke-static/range {v1 .. v7}, Lr7;->c(ZZLandroid/view/ViewGroup;ILjava/lang/CharSequence;ZLckb;)La8;
-
     .line 450
-    .line 451
-    .line 452
     move-result-object v1
 
-    .line 453
-    new-instance v2, Lot2;
+    .line 451
+    new-instance v2, Lpt2;
 
-    .line 454
-    .line 455
+    .line 452
+    .line 453
     const/4 v4, 0x3
 
-    .line 456
-    invoke-direct {v2, v0, v4}, Lot2;-><init>(Lbu2;B)V
+    .line 454
+    invoke-direct {v2, v0, v4}, Lpt2;-><init>(Lbu2;B)V
 
+    .line 455
+    .line 456
     .line 457
-    .line 458
-    .line 459
     invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
+    .line 458
+    .line 459
     .line 460
-    .line 461
-    .line 462
     goto :goto_8
 
-    .line 463
+    .line 461
     :cond_8
     move-object/from16 v3, p1
 
-    .line 464
-    .line 465
+    .line 462
+    .line 463
     :goto_8
     if-nez v11, :cond_a
 
+    .line 464
+    .line 465
+    if-nez v12, :cond_9
+
     .line 466
     .line 467
-    if-nez v12, :cond_9
+    if-eqz v13, :cond_a
 
     .line 468
     .line 469
-    if-eqz v13, :cond_a
+    :cond_9
+    new-instance v1, Lh8;
 
     .line 470
     .line 471
-    :cond_9
-    new-instance v1, Lj8;
+    invoke-virtual {v3}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     .line 472
     .line 473
-    invoke-virtual {v3}, Landroid/view/View;->getContext()Landroid/content/Context;
-
     .line 474
-    .line 475
-    .line 476
     move-result-object v2
 
+    .line 475
+    iget-object v4, v0, Lbu2;->c0:Ls7e;
+
+    .line 476
     .line 477
-    iget-object v4, v0, Lbu2;->c0:Lckb;
+    invoke-direct {v1, v2, v4}, Lh8;-><init>(Landroid/content/Context;Ls7e;)V
 
     .line 478
     .line 479
-    invoke-direct {v1, v2, v4}, Lj8;-><init>(Landroid/content/Context;Lckb;)V
-
     .line 480
-    .line 481
-    .line 482
     const v2, 0x7f0900b7
 
+    .line 481
+    .line 482
     .line 483
-    .line 484
-    .line 485
     invoke-virtual {v1, v2, v9}, Landroid/view/View;->setTag(ILjava/lang/Object;)V
 
+    .line 484
+    .line 485
     .line 486
+    sget v2, Lw7e;->y8:I
+
     .line 487
     .line 488
-    sget v2, Lgkb;->E8:I
+    invoke-static {v14, v2}, Lz8e;->J(FI)Lv8e;
 
     .line 489
     .line 490
-    invoke-static {v14, v2}, Lelb;->J(FI)Lalb;
-
     .line 491
-    .line 492
-    .line 493
     move-result-object v2
 
+    .line 492
+    iget-object v0, v0, Lbu2;->c0:Ls7e;
+
+    .line 493
     .line 494
-    iget-object v0, v0, Lbu2;->c0:Lckb;
+    invoke-static {v1, v2, v0}, Lz8e;->i(Landroid/view/View;Lv8e;Ls7e;)V
 
     .line 495
     .line 496
-    invoke-static {v1, v2, v0}, Lelb;->i(Landroid/view/View;Lalb;Lckb;)V
-
     .line 497
+    const/16 v4, 0x8
+
     .line 498
     .line 499
-    const/16 v4, 0x8
+    invoke-static {v10, v4}, Lzch;->o(II)Landroid/widget/LinearLayout$LayoutParams;
 
     .line 500
     .line 501
-    invoke-static {v10, v4}, Lame;->o(II)Landroid/widget/LinearLayout$LayoutParams;
-
     .line 502
-    .line 503
-    .line 504
     move-result-object v0
 
-    .line 505
+    .line 503
     invoke-virtual {v1, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
+    .line 504
+    .line 505
     .line 506
-    .line 507
-    .line 508
     invoke-virtual {v3, v1}, Lorg/telegram/ui/ActionBar/ActionBarPopupWindow$ActionBarPopupWindowLayout;->addView(Landroid/view/View;)V
 
+    .line 507
+    .line 508
     .line 509
-    .line 510
-    .line 511
     :cond_a
     if-nez v11, :cond_b
 
+    .line 510
+    .line 511
+    if-nez v12, :cond_b
+
     .line 512
     .line 513
-    if-nez v12, :cond_b
+    if-eqz v13, :cond_c
 
     .line 514
     .line 515
-    if-eqz v13, :cond_c
-
-    .line 516
-    .line 517
     :cond_b
     return v8
 
-    .line 518
+    .line 516
     :cond_c
     const/16 v25, 0x0
 
-    .line 519
-    .line 520
+    .line 517
+    .line 518
     return v25
 .end method
 
@@ -1433,11 +1429,11 @@
 
     .line 8
     .line 9
-    iget-object v0, p0, Lbu2;->U:Lxt2;
+    iget-object v0, p0, Lbu2;->U:Lyt2;
 
     .line 10
     .line 11
-    invoke-static {v0}, Lnl;->r(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 12
     .line 13
@@ -1462,7 +1458,7 @@
 
     .line 23
     .line 24
-    iget-object v0, p0, Lbu2;->z:Lfu;
+    iget-object v0, p0, Lbu2;->z:Lfx9;
 
     .line 25
     .line 26
@@ -1478,7 +1474,7 @@
 
     .line 31
     .line 32
-    iput-object v0, p0, Lbu2;->a0:Lorg/telegram/tgnet/TLRPC$InputStickerSet;
+    iput-object v0, p0, Lbu2;->a0:Lowb;
 
     .line 33
     .line 34
@@ -1497,11 +1493,11 @@
 
     .line 40
     .line 41
-    new-instance v1, Lmt2;
+    new-instance v1, Lnt2;
 
     .line 42
     .line 43
-    invoke-direct {v1, p0, v0}, Lmt2;-><init>(Lbu2;B)V
+    invoke-direct {v1, p0, v0}, Lnt2;-><init>(Lbu2;B)V
 
     .line 44
     .line 45
@@ -1510,12 +1506,12 @@
 
     .line 47
     .line 48
-    invoke-static {v1, v2, v3}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    invoke-static {v1, v2, v3}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 49
     .line 50
     .line 51
-    iget-object v1, p0, Lbu2;->O:Lgi8;
+    iget-object v1, p0, Lbu2;->O:Lzj8;
 
     .line 52
     .line 53
@@ -1550,7 +1546,7 @@
 
     .line 67
     .line 68
-    invoke-static {v5}, Lnl;->M(F)I
+    invoke-static {v5}, Lgm;->M(F)I
 
     .line 69
     .line 70
@@ -1577,7 +1573,7 @@
     move-result-object v1
 
     .line 81
-    sget-object v5, Ld03;->f:Ld03;
+    sget-object v5, Lb03;->f:Lb03;
 
     .line 82
     .line 83
@@ -1648,7 +1644,7 @@
     move-result-object p0
 
     .line 117
-    sget-object v1, Ld03;->f:Ld03;
+    sget-object v1, Lb03;->f:Lb03;
 
     .line 118
     .line 119
@@ -1666,7 +1662,7 @@
     .line 125
     .line 126
     :cond_1
-    invoke-static {}, Lzk7;->e()Lzk7;
+    invoke-static {}, Lxm7;->e()Lxm7;
 
     .line 127
     .line 128
@@ -1697,11 +1693,11 @@
 
     .line 140
     .line 141
-    sget v0, Lzk7;->l1:I
+    sget v0, Lxm7;->l1:I
 
     .line 142
     .line 143
-    invoke-virtual {p0, v0, v2}, Lzk7;->k(I[Ljava/lang/Object;)V
+    invoke-virtual {p0, v0, v2}, Lxm7;->k(I[Ljava/lang/Object;)V
 
     .line 144
     .line 145
@@ -1714,7 +1710,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lbu2;->P:Laz0;
+    iget-object v0, p0, Lbu2;->P:Lrz0;
 
     .line 2
     .line 3
@@ -1722,7 +1718,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {v0}, Ln19;->getReactionsWindow()Lx03;
+    invoke-virtual {v0}, Lz29;->getReactionsWindow()Lv03;
 
     .line 6
     .line 7
@@ -1734,7 +1730,7 @@
 
     .line 10
     .line 11
-    iget-boolean v1, v0, Lx03;->r:Z
+    iget-boolean v1, v0, Lv03;->r:Z
 
     .line 12
     .line 13
@@ -1742,7 +1738,7 @@
 
     .line 14
     .line 15
-    invoke-virtual {v0}, Lx03;->d()V
+    invoke-virtual {v0}, Lv03;->d()V
 
     .line 16
     .line 17
@@ -1775,7 +1771,7 @@
     .locals 5
 
     .line 1
-    iget-object v0, p0, Lbu2;->k:Lm8;
+    iget-object v0, p0, Lbu2;->k:Lk8;
 
     .line 2
     .line 3
@@ -1786,12 +1782,12 @@
 
     .line 5
     .line 6
-    invoke-virtual {v0}, Lm8;->dismiss()V
+    invoke-virtual {v0}, Lk8;->dismiss()V
 
     .line 7
     .line 8
     .line 9
-    iput-object v1, p0, Lbu2;->k:Lm8;
+    iput-object v1, p0, Lbu2;->k:Lk8;
 
     .line 10
     .line 11
@@ -1851,7 +1847,7 @@
 
     .line 37
     .line 38
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 39
     .line 40
@@ -1870,7 +1866,7 @@
     move-result-object v0
 
     .line 47
-    sget-object v2, Ld03;->h:Ld03;
+    sget-object v2, Lb03;->h:Lb03;
 
     .line 48
     .line 49
@@ -1878,7 +1874,7 @@
 
     .line 50
     .line 51
-    invoke-static {v0, v2, v3, v4}, Lbi8;->r(Landroid/view/ViewPropertyAnimator;Ld03;J)V
+    invoke-static {v0, v2, v3, v4}, Ltj8;->s(Landroid/view/ViewPropertyAnimator;Lb03;J)V
 
     .line 52
     .line 53
@@ -1925,7 +1921,7 @@
     const/4 v2, 0x0
 
     .line 5
-    invoke-virtual {v0, v1, v2}, Lorg/telegram/messenger/ImageReceiver;->v0(ZZ)V
+    invoke-virtual {v0, v1, v2}, Lorg/telegram/messenger/ImageReceiver;->t0(ZZ)V
 
     .line 6
     .line 7
@@ -2005,29 +2001,29 @@
     .line 46
     .line 47
     .line 48
-    iget-object p1, p0, Lbu2;->s:Lpv4;
+    iget-object p1, p0, Lbu2;->s:Lgz4;
 
     .line 49
     .line 50
-    invoke-virtual {p1, p2}, Lpv4;->b(Landroid/graphics/Bitmap;)V
+    invoke-virtual {p1, p2}, Lgz4;->b(Landroid/graphics/Bitmap;)V
 
     .line 51
     .line 52
     .line 53
-    iget-object p2, p0, Lbu2;->y:Lhd;
+    iget-object p2, p0, Lbu2;->y:Lee;
 
     .line 54
     .line 55
-    invoke-static {p1, p2}, Lai0;->d(Lpv4;Landroid/view/View;)V
+    invoke-static {p1, p2}, Laj0;->d(Lgz4;Landroid/view/View;)V
 
     .line 56
     .line 57
     .line 58
-    iget-object p1, p0, Lbu2;->t:Lpi0;
+    iget-object p1, p0, Lbu2;->t:Lpj0;
 
     .line 59
     .line 60
-    invoke-virtual {p1}, Lpi0;->d()V
+    invoke-virtual {p1}, Lpj0;->d()V
 
     .line 61
     .line 62
@@ -2036,7 +2032,7 @@
 
     .line 64
     .line 65
-    iget-object p0, p0, Lbu2;->z:Lfu;
+    iget-object p0, p0, Lbu2;->z:Lfx9;
 
     .line 66
     .line 67
@@ -2054,7 +2050,7 @@
 .end method
 
 .method public final g(Landroid/graphics/Canvas;)V
-    .locals 18
+    .locals 17
 
     .line 1
     move-object/from16 v0, p0
@@ -2065,7 +2061,7 @@
 
     .line 4
     .line 5
-    iget-object v2, v0, Lbu2;->z:Lfu;
+    iget-object v2, v0, Lbu2;->z:Lfx9;
 
     .line 6
     .line 7
@@ -2119,12 +2115,12 @@
 
     .line 30
     .line 31
-    invoke-virtual {v5, v4, v4}, Lorg/telegram/messenger/ImageReceiver;->v0(ZZ)V
+    invoke-virtual {v5, v4, v4}, Lorg/telegram/messenger/ImageReceiver;->t0(ZZ)V
 
     .line 32
     .line 33
     .line 34
-    new-instance v2, Lv52;
+    new-instance v2, Lx52;
 
     .line 35
     .line 36
@@ -2132,12 +2128,12 @@
 
     .line 37
     .line 38
-    invoke-direct {v2, v0, v6}, Lv52;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v2, v0, v6}, Lx52;-><init>(Ljava/lang/Object;B)V
 
     .line 39
     .line 40
     .line 41
-    invoke-static {v2}, Las9;->d(Lo8c;)V
+    invoke-static {v2}, Lct9;->d(Lmwe;)V
 
     .line 42
     .line 43
@@ -2207,7 +2203,7 @@
     .line 74
     .line 75
     :cond_1
-    iget-object v2, v0, Lbu2;->z:Lfu;
+    iget-object v2, v0, Lbu2;->z:Lfx9;
 
     .line 76
     .line 77
@@ -2248,7 +2244,7 @@
     .line 93
     .line 94
     :cond_3
-    iget-object v2, v0, Lbu2;->z:Lfu;
+    iget-object v2, v0, Lbu2;->z:Lfx9;
 
     .line 95
     .line 96
@@ -2310,15 +2306,15 @@
 
     .line 123
     .line 124
-    sget v2, Lgkb;->a7:I
+    sget v2, Lw7e;->U6:I
 
     .line 125
     .line 126
-    iget-object v10, v0, Lbu2;->c0:Lckb;
+    iget-object v10, v0, Lbu2;->c0:Ls7e;
 
     .line 127
     .line 128
-    invoke-static {v2, v10}, Lgkb;->w0(ILckb;)I
+    invoke-static {v2, v10}, Lw7e;->u0(ILs7e;)I
 
     .line 129
     .line 130
@@ -2330,7 +2326,7 @@
 
     .line 133
     .line 134
-    invoke-static {v10, v2}, Lgkb;->r1(FI)I
+    invoke-static {v10, v2}, Lw7e;->q1(FI)I
 
     .line 135
     .line 136
@@ -2373,7 +2369,7 @@
     .line 153
     .line 154
     .line 155
-    iget-object v2, v0, Lbu2;->z:Lfu;
+    iget-object v2, v0, Lbu2;->z:Lfx9;
 
     .line 156
     .line 157
@@ -2385,7 +2381,7 @@
     move-result v2
 
     .line 161
-    iget-object v10, v0, Lbu2;->z:Lfu;
+    iget-object v10, v0, Lbu2;->z:Lfx9;
 
     .line 162
     .line 163
@@ -2412,15 +2408,15 @@
     .line 174
     .line 175
     .line 176
-    iget-object v2, v0, Lbu2;->q:Lxm5;
+    iget-object v2, v0, Lbu2;->q:Llp5;
 
     .line 177
     .line 178
-    iget v9, v2, Lxm5;->d:I
+    iget v9, v2, Llp5;->d:I
 
     .line 179
     .line 180
-    iget v2, v2, Lxm5;->b:I
+    iget v2, v2, Llp5;->b:I
 
     .line 181
     .line 182
@@ -2439,7 +2435,7 @@
 
     .line 188
     .line 189
-    iget-object v10, v0, Lbu2;->z:Lfu;
+    iget-object v10, v0, Lbu2;->z:Lfx9;
 
     .line 190
     .line 191
@@ -2451,7 +2447,7 @@
     move-result v10
 
     .line 195
-    iget-object v12, v0, Lbu2;->z:Lfu;
+    iget-object v12, v0, Lbu2;->z:Lfx9;
 
     .line 196
     .line 197
@@ -2474,7 +2470,7 @@
     move-result v10
 
     .line 206
-    invoke-static {v11}, Lnl;->M(F)I
+    invoke-static {v11}, Lgm;->M(F)I
 
     .line 207
     .line 208
@@ -2493,7 +2489,7 @@
 
     .line 213
     .line 214
-    iget-object v12, v0, Lbu2;->z:Lfu;
+    iget-object v12, v0, Lbu2;->z:Lfx9;
 
     .line 215
     .line 216
@@ -2509,7 +2505,7 @@
     move-result v10
 
     .line 222
-    iget-object v12, v0, Lbu2;->z:Lfu;
+    iget-object v12, v0, Lbu2;->z:Lfx9;
 
     .line 223
     .line 224
@@ -2535,7 +2531,7 @@
     int-to-float v10, v10
 
     .line 234
-    invoke-static {v11}, Lnl;->O(F)F
+    invoke-static {v11}, Lgm;->O(F)F
 
     .line 235
     .line 236
@@ -2562,7 +2558,7 @@
     move-result v10
 
     .line 245
-    iget-object v12, v0, Lbu2;->z:Lfu;
+    iget-object v12, v0, Lbu2;->z:Lfx9;
 
     .line 246
     .line 247
@@ -2615,7 +2611,7 @@
 
     .line 268
     .line 269
-    invoke-static {v11}, Lnl;->M(F)I
+    invoke-static {v11}, Lgm;->M(F)I
 
     .line 270
     .line 271
@@ -2634,7 +2630,7 @@
     add-int/2addr v12, v2
 
     .line 276
-    iget-object v2, v0, Lbu2;->z:Lfu;
+    iget-object v2, v0, Lbu2;->z:Lfx9;
 
     .line 277
     .line 278
@@ -2679,7 +2675,7 @@
 
     .line 296
     .line 297
-    invoke-static {v11}, Lnl;->M(F)I
+    invoke-static {v11}, Lgm;->M(F)I
 
     .line 298
     .line 299
@@ -2694,7 +2690,7 @@
 
     .line 303
     :cond_a
-    iget-object v9, v0, Lbu2;->z:Lfu;
+    iget-object v9, v0, Lbu2;->z:Lfx9;
 
     .line 304
     .line 305
@@ -2764,7 +2760,7 @@
 
     .line 334
     .line 335
-    invoke-static {v9}, Lnl;->M(F)I
+    invoke-static {v9}, Lgm;->M(F)I
 
     .line 336
     .line 337
@@ -2793,940 +2789,939 @@
 
     .line 348
     .line 349
-    const/4 v12, 0x0
+    const/high16 v12, 0x40000000    # 2.0f
 
     .line 350
-    const/high16 v13, 0x40000000    # 2.0f
-
     .line 351
-    .line 352
     if-eqz v9, :cond_c
 
+    .line 352
     .line 353
-    .line 354
     int-to-float v9, v2
 
-    .line 355
-    const v14, 0x3f2ab9f5    # 0.6669f
+    .line 354
+    const v13, 0x3f2ab9f5    # 0.6669f
 
+    .line 355
     .line 356
     .line 357
+    mul-float/2addr v13, v9
+
     .line 358
-    mul-float/2addr v14, v9
+    const/high16 v14, 0x3d600000    # 0.0546875f
 
     .line 359
-    const/high16 v15, 0x3d600000    # 0.0546875f
-
     .line 360
-    .line 361
-    mul-float/2addr v15, v9
+    mul-float/2addr v14, v9
 
-    .line 362
+    .line 361
     invoke-virtual {v5, v10}, Lorg/telegram/messenger/ImageReceiver;->setAlpha(F)V
 
+    .line 362
     .line 363
     .line 364
+    sub-float v10, v9, v13
+
     .line 365
-    sub-float v10, v9, v14
-
     .line 366
+    div-float v15, v9, v12
+
     .line 367
-    div-float v16, v9, v13
-
     .line 368
+    sub-float v16, v10, v15
+
     .line 369
-    sub-float v17, v10, v16
-
     .line 370
-    .line 371
-    sub-float v15, v17, v15
+    sub-float v14, v16, v14
 
+    .line 371
     .line 372
+    div-float/2addr v10, v12
+
     .line 373
-    div-float/2addr v10, v13
+    sub-float/2addr v10, v15
 
     .line 374
-    sub-float v10, v10, v16
+    invoke-virtual {v5, v14, v10, v13, v13}, Lorg/telegram/messenger/ImageReceiver;->g0(FFFF)V
 
     .line 375
     .line 376
-    invoke-virtual {v5, v15, v10, v14, v14}, Lorg/telegram/messenger/ImageReceiver;->i0(FFFF)V
-
     .line 377
+    invoke-virtual {v5, v1}, Lorg/telegram/messenger/ImageReceiver;->g(Landroid/graphics/Canvas;)Z
+
     .line 378
     .line 379
-    invoke-virtual {v5, v1, v12}, Lorg/telegram/messenger/ImageReceiver;->h(Landroid/graphics/Canvas;Lxj5;)Z
-
     .line 380
+    iget v10, v0, Lbu2;->F:F
+
     .line 381
     .line 382
-    iget v10, v0, Lbu2;->F:F
+    invoke-virtual {v11, v10}, Lorg/telegram/messenger/ImageReceiver;->setAlpha(F)V
 
     .line 383
     .line 384
-    invoke-virtual {v11, v10}, Lorg/telegram/messenger/ImageReceiver;->setAlpha(F)V
-
     .line 385
-    .line 386
-    .line 387
     neg-int v10, v2
 
-    .line 388
+    .line 386
     int-to-float v10, v10
 
+    .line 387
+    div-float/2addr v10, v12
+
+    .line 388
+    invoke-virtual {v11, v10, v10, v9, v9}, Lorg/telegram/messenger/ImageReceiver;->g0(FFFF)V
+
     .line 389
-    div-float/2addr v10, v13
-
     .line 390
-    invoke-virtual {v11, v10, v10, v9, v9}, Lorg/telegram/messenger/ImageReceiver;->i0(FFFF)V
-
     .line 391
+    invoke-virtual {v11, v1}, Lorg/telegram/messenger/ImageReceiver;->g(Landroid/graphics/Canvas;)Z
+
     .line 392
     .line 393
-    invoke-virtual {v11, v1, v12}, Lorg/telegram/messenger/ImageReceiver;->h(Landroid/graphics/Canvas;Lxj5;)Z
-
     .line 394
-    .line 395
-    .line 396
     goto :goto_4
 
-    .line 397
+    .line 395
     :cond_c
     invoke-virtual {v5, v10}, Lorg/telegram/messenger/ImageReceiver;->setAlpha(F)V
 
+    .line 396
+    .line 397
     .line 398
-    .line 399
-    .line 400
     neg-int v9, v2
 
-    .line 401
+    .line 399
     int-to-float v9, v9
 
-    .line 402
-    div-float/2addr v9, v13
+    .line 400
+    div-float/2addr v9, v12
 
-    .line 403
+    .line 401
     int-to-float v10, v2
 
-    .line 404
-    invoke-virtual {v5, v9, v9, v10, v10}, Lorg/telegram/messenger/ImageReceiver;->i0(FFFF)V
+    .line 402
+    invoke-virtual {v5, v9, v9, v10, v10}, Lorg/telegram/messenger/ImageReceiver;->g0(FFFF)V
 
+    .line 403
+    .line 404
     .line 405
+    invoke-virtual {v5, v1}, Lorg/telegram/messenger/ImageReceiver;->g(Landroid/graphics/Canvas;)Z
+
     .line 406
     .line 407
-    invoke-virtual {v5, v1, v12}, Lorg/telegram/messenger/ImageReceiver;->h(Landroid/graphics/Canvas;Lxj5;)Z
-
     .line 408
+    :goto_4
+    iget-object v9, v0, Lbu2;->C:Llx7;
+
     .line 409
     .line 410
-    :goto_4
-    iget-object v9, v0, Lbu2;->C:Ldv7;
+    if-eqz v9, :cond_e
 
     .line 411
     .line 412
-    if-eqz v9, :cond_e
+    invoke-virtual {v1}, Landroid/graphics/Canvas;->save()I
 
     .line 413
     .line 414
-    invoke-virtual {v1}, Landroid/graphics/Canvas;->save()I
-
     .line 415
-    .line 416
-    .line 417
     neg-int v9, v2
 
-    .line 418
+    .line 416
     int-to-float v9, v9
 
-    .line 419
-    div-float/2addr v9, v13
+    .line 417
+    div-float/2addr v9, v12
 
-    .line 420
+    .line 418
     invoke-virtual {v1, v9, v9}, Landroid/graphics/Canvas;->translate(FF)V
 
+    .line 419
+    .line 420
     .line 421
-    .line 422
-    .line 423
     int-to-float v2, v2
 
+    .line 422
+    iget-object v9, v0, Lbu2;->C:Llx7;
+
+    .line 423
     .line 424
-    iget-object v9, v0, Lbu2;->C:Ldv7;
+    invoke-virtual {v9}, Landroid/view/View;->getWidth()I
 
     .line 425
     .line 426
-    invoke-virtual {v9}, Landroid/view/View;->getWidth()I
-
     .line 427
-    .line 428
-    .line 429
     move-result v9
 
-    .line 430
+    .line 428
     int-to-float v9, v9
 
-    .line 431
+    .line 429
     div-float v9, v2, v9
+
+    .line 430
+    .line 431
+    iget-object v10, v0, Lbu2;->C:Llx7;
 
     .line 432
     .line 433
-    iget-object v10, v0, Lbu2;->C:Ldv7;
+    invoke-virtual {v10}, Landroid/view/View;->getHeight()I
 
     .line 434
     .line 435
-    invoke-virtual {v10}, Landroid/view/View;->getHeight()I
-
     .line 436
-    .line 437
-    .line 438
     move-result v10
 
-    .line 439
+    .line 437
     int-to-float v10, v10
 
-    .line 440
+    .line 438
     div-float v10, v2, v10
+
+    .line 439
+    .line 440
+    invoke-virtual {v1, v9, v10}, Landroid/graphics/Canvas;->scale(FF)V
 
     .line 441
     .line 442
-    invoke-virtual {v1, v9, v10}, Landroid/graphics/Canvas;->scale(FF)V
-
     .line 443
+    iget-object v9, v0, Lbu2;->C:Llx7;
+
     .line 444
     .line 445
-    iget-object v9, v0, Lbu2;->C:Ldv7;
+    iget v10, v0, Lbu2;->F:F
 
     .line 446
     .line 447
-    iget v10, v0, Lbu2;->F:F
+    invoke-virtual {v9, v10}, Llx7;->setAlpha(F)V
 
     .line 448
     .line 449
-    invoke-virtual {v9, v10}, Ldv7;->setAlpha(F)V
-
     .line 450
+    iget-object v9, v0, Lbu2;->D:Landroid/graphics/Path;
+
     .line 451
     .line 452
-    iget-object v9, v0, Lbu2;->D:Landroid/graphics/Path;
+    if-nez v9, :cond_d
 
     .line 453
     .line 454
-    if-nez v9, :cond_d
+    new-instance v9, Landroid/graphics/Path;
 
     .line 455
     .line 456
-    new-instance v9, Landroid/graphics/Path;
+    invoke-direct {v9}, Landroid/graphics/Path;-><init>()V
 
     .line 457
     .line 458
-    invoke-direct {v9}, Landroid/graphics/Path;-><init>()V
-
     .line 459
-    .line 460
-    .line 461
     iput-object v9, v0, Lbu2;->D:Landroid/graphics/Path;
 
-    .line 462
-    .line 463
+    .line 460
+    .line 461
     :cond_d
     invoke-virtual {v9}, Landroid/graphics/Path;->rewind()V
 
+    .line 462
+    .line 463
     .line 464
+    sget-object v9, Lgm;->P:Landroid/graphics/RectF;
+
     .line 465
     .line 466
-    sget-object v9, Lnl;->P:Landroid/graphics/RectF;
+    iget-object v10, v0, Lbu2;->C:Llx7;
 
     .line 467
     .line 468
-    iget-object v10, v0, Lbu2;->C:Ldv7;
+    invoke-virtual {v10}, Landroid/view/View;->getWidth()I
 
     .line 469
     .line 470
-    invoke-virtual {v10}, Landroid/view/View;->getWidth()I
-
     .line 471
-    .line 472
-    .line 473
     move-result v10
 
-    .line 474
+    .line 472
     int-to-float v10, v10
 
+    .line 473
+    iget-object v13, v0, Lbu2;->C:Llx7;
+
+    .line 474
     .line 475
-    iget-object v14, v0, Lbu2;->C:Ldv7;
+    invoke-virtual {v13}, Landroid/view/View;->getHeight()I
 
     .line 476
     .line 477
-    invoke-virtual {v14}, Landroid/view/View;->getHeight()I
-
     .line 478
+    move-result v13
+
     .line 479
+    int-to-float v13, v13
+
     .line 480
-    move-result v14
+    invoke-virtual {v9, v8, v8, v10, v13}, Landroid/graphics/RectF;->set(FFFF)V
 
     .line 481
-    int-to-float v14, v14
-
     .line 482
-    invoke-virtual {v9, v8, v8, v10, v14}, Landroid/graphics/RectF;->set(FFFF)V
-
     .line 483
+    iget-object v10, v0, Lbu2;->D:Landroid/graphics/Path;
+
     .line 484
     .line 485
-    iget-object v10, v0, Lbu2;->D:Landroid/graphics/Path;
+    const/high16 v13, 0x41000000    # 8.0f
 
     .line 486
     .line 487
-    const/high16 v14, 0x41000000    # 8.0f
+    div-float/2addr v2, v13
 
     .line 488
-    .line 489
-    div-float/2addr v2, v14
+    sget-object v13, Landroid/graphics/Path$Direction;->CW:Landroid/graphics/Path$Direction;
 
+    .line 489
     .line 490
-    sget-object v14, Landroid/graphics/Path$Direction;->CW:Landroid/graphics/Path$Direction;
+    invoke-virtual {v10, v9, v2, v2, v13}, Landroid/graphics/Path;->addRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Path$Direction;)V
 
     .line 491
     .line 492
-    invoke-virtual {v10, v9, v2, v2, v14}, Landroid/graphics/Path;->addRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Path$Direction;)V
-
     .line 493
+    iget-object v2, v0, Lbu2;->D:Landroid/graphics/Path;
+
     .line 494
     .line 495
-    iget-object v2, v0, Lbu2;->D:Landroid/graphics/Path;
+    invoke-virtual {v1, v2}, Landroid/graphics/Canvas;->clipPath(Landroid/graphics/Path;)Z
 
     .line 496
     .line 497
-    invoke-virtual {v1, v2}, Landroid/graphics/Canvas;->clipPath(Landroid/graphics/Path;)Z
-
     .line 498
+    iget-object v2, v0, Lbu2;->C:Llx7;
+
     .line 499
     .line 500
-    iget-object v2, v0, Lbu2;->C:Ldv7;
+    invoke-virtual {v2, v1}, Landroid/view/View;->draw(Landroid/graphics/Canvas;)V
 
     .line 501
     .line 502
-    invoke-virtual {v2, v1}, Landroid/view/View;->draw(Landroid/graphics/Canvas;)V
-
     .line 503
-    .line 504
-    .line 505
     invoke-virtual {v1}, Landroid/graphics/Canvas;->restore()V
 
+    .line 504
+    .line 505
     .line 506
-    .line 507
-    .line 508
     :cond_e
     iget v2, v0, Lbu2;->V:I
 
+    .line 507
+    .line 508
+    if-ne v2, v3, :cond_f
+
     .line 509
     .line 510
-    if-ne v2, v3, :cond_f
+    iget-boolean v2, v0, Lbu2;->m:Z
 
     .line 511
     .line 512
-    iget-boolean v2, v0, Lbu2;->m:Z
+    if-nez v2, :cond_f
 
     .line 513
     .line 514
-    if-nez v2, :cond_f
+    iget-object v2, v0, Lbu2;->J:Landroid/graphics/drawable/Drawable;
 
     .line 515
     .line 516
-    iget-object v2, v0, Lbu2;->J:Landroid/graphics/drawable/Drawable;
+    if-eqz v2, :cond_f
 
     .line 517
     .line 518
-    if-eqz v2, :cond_f
+    invoke-virtual {v2}, Landroid/graphics/drawable/Drawable;->getIntrinsicWidth()I
 
     .line 519
     .line 520
-    invoke-virtual {v2}, Landroid/graphics/drawable/Drawable;->getIntrinsicWidth()I
-
     .line 521
-    .line 522
-    .line 523
     move-result v2
 
-    .line 524
+    .line 522
     iget-object v9, v0, Lbu2;->J:Landroid/graphics/drawable/Drawable;
+
+    .line 523
+    .line 524
+    invoke-virtual {v9}, Landroid/graphics/drawable/Drawable;->getIntrinsicHeight()I
 
     .line 525
     .line 526
-    invoke-virtual {v9}, Landroid/graphics/drawable/Drawable;->getIntrinsicHeight()I
-
     .line 527
-    .line 528
-    .line 529
     move-result v9
 
+    .line 528
+    iget-object v10, v5, Lorg/telegram/messenger/ImageReceiver;->T0:Landroid/graphics/RectF;
+
+    .line 529
     .line 530
-    iget-object v10, v5, Lorg/telegram/messenger/ImageReceiver;->Q0:Landroid/graphics/RectF;
+    iget v10, v10, Landroid/graphics/RectF;->top:F
 
     .line 531
     .line 532
-    iget v10, v10, Landroid/graphics/RectF;->top:F
+    iget v13, v0, Lbu2;->d:F
 
     .line 533
     .line 534
-    iget v14, v0, Lbu2;->d:F
+    const/high16 v14, 0x42700000    # 60.0f
 
     .line 535
     .line 536
-    const/high16 v15, 0x42700000    # 60.0f
+    invoke-static {v14}, Lgm;->M(F)I
 
     .line 537
     .line 538
-    invoke-static {v15}, Lnl;->M(F)I
-
     .line 539
-    .line 540
-    .line 541
-    move-result v15
-
-    .line 542
-    int-to-float v15, v15
-
-    .line 543
-    div-float/2addr v14, v15
-
-    .line 544
-    const/high16 v15, 0x40c00000    # 6.0f
-
-    .line 545
-    .line 546
-    mul-float/2addr v14, v15
-
-    .line 547
-    const/high16 v15, 0x41880000    # 17.0f
-
-    .line 548
-    .line 549
-    add-float/2addr v14, v15
-
-    .line 550
-    invoke-static {v14}, Lnl;->M(F)I
-
-    .line 551
-    .line 552
-    .line 553
     move-result v14
 
-    .line 554
+    .line 540
     int-to-float v14, v14
 
-    .line 555
-    sub-float/2addr v10, v14
+    .line 541
+    div-float/2addr v13, v14
 
-    .line 556
+    .line 542
+    const/high16 v14, 0x40c00000    # 6.0f
+
+    .line 543
+    .line 544
+    mul-float/2addr v13, v14
+
+    .line 545
+    const/high16 v14, 0x41880000    # 17.0f
+
+    .line 546
+    .line 547
+    add-float/2addr v13, v14
+
+    .line 548
+    invoke-static {v13}, Lgm;->M(F)I
+
+    .line 549
+    .line 550
+    .line 551
+    move-result v13
+
+    .line 552
+    int-to-float v13, v13
+
+    .line 553
+    sub-float/2addr v10, v13
+
+    .line 554
     float-to-int v10, v10
 
+    .line 555
+    iget-object v13, v0, Lbu2;->J:Landroid/graphics/drawable/Drawable;
+
+    .line 556
     .line 557
-    iget-object v14, v0, Lbu2;->J:Landroid/graphics/drawable/Drawable;
+    iget v14, v0, Lbu2;->g:F
 
     .line 558
     .line 559
-    iget v15, v0, Lbu2;->g:F
+    sub-float v14, v7, v14
 
     .line 560
     .line 561
-    sub-float v15, v7, v15
+    mul-float/2addr v14, v6
 
     .line 562
+    float-to-int v14, v14
+
     .line 563
-    mul-float/2addr v15, v6
+    invoke-virtual {v13, v14}, Landroid/graphics/drawable/Drawable;->setAlpha(I)V
 
     .line 564
-    float-to-int v15, v15
-
     .line 565
-    invoke-virtual {v14, v15}, Landroid/graphics/drawable/Drawable;->setAlpha(I)V
-
     .line 566
+    iget-object v13, v0, Lbu2;->J:Landroid/graphics/drawable/Drawable;
+
     .line 567
     .line 568
-    iget-object v14, v0, Lbu2;->J:Landroid/graphics/drawable/Drawable;
+    neg-int v14, v2
 
     .line 569
+    div-int/lit8 v14, v14, 0x2
+
     .line 570
-    neg-int v15, v2
-
     .line 571
-    div-int/lit8 v15, v15, 0x2
-
-    .line 572
-    .line 573
     neg-int v9, v9
 
-    .line 574
+    .line 572
     add-int/2addr v9, v10
 
-    .line 575
+    .line 573
     div-int/lit8 v2, v2, 0x2
+
+    .line 574
+    .line 575
+    invoke-virtual {v13, v14, v9, v2, v10}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
 
     .line 576
     .line 577
-    invoke-virtual {v14, v15, v9, v2, v10}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
-
     .line 578
+    iget-object v2, v0, Lbu2;->J:Landroid/graphics/drawable/Drawable;
+
     .line 579
     .line 580
-    iget-object v2, v0, Lbu2;->J:Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v2, v1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
 
     .line 581
     .line 582
-    invoke-virtual {v2, v1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
-
     .line 583
-    .line 584
-    .line 585
     :cond_f
     iget-object v2, v0, Lbu2;->G:Landroid/text/StaticLayout;
 
+    .line 584
+    .line 585
+    if-eqz v2, :cond_11
+
     .line 586
     .line 587
-    if-eqz v2, :cond_11
+    iget-boolean v9, v0, Lbu2;->S:Z
 
     .line 588
     .line 589
-    iget-boolean v9, v0, Lbu2;->S:Z
+    const/high16 v10, 0x41f00000    # 30.0f
 
     .line 590
     .line 591
-    const/high16 v10, 0x41f00000    # 30.0f
+    if-eqz v9, :cond_10
 
     .line 592
     .line 593
-    if-eqz v9, :cond_10
+    invoke-virtual {v2}, Landroid/text/Layout;->getWidth()I
 
     .line 594
     .line 595
-    invoke-virtual {v2}, Landroid/text/Layout;->getWidth()I
-
     .line 596
-    .line 597
-    .line 598
     move-result v2
 
-    .line 599
+    .line 597
     neg-int v2, v2
 
-    .line 600
+    .line 598
     int-to-float v2, v2
 
+    .line 599
+    div-float/2addr v2, v12
+
+    .line 600
+    iget v9, v11, Lorg/telegram/messenger/ImageReceiver;->R0:F
+
     .line 601
-    div-float/2addr v2, v13
-
     .line 602
-    iget v9, v11, Lorg/telegram/messenger/ImageReceiver;->O0:F
-
-    .line 603
-    .line 604
     neg-float v9, v9
 
+    .line 603
+    div-float/2addr v9, v12
+
+    .line 604
+    invoke-static {v10}, Lgm;->M(F)I
+
     .line 605
-    div-float/2addr v9, v13
-
     .line 606
-    invoke-static {v10}, Lnl;->M(F)I
-
     .line 607
-    .line 608
-    .line 609
     move-result v10
 
-    .line 610
+    .line 608
     int-to-float v10, v10
 
-    .line 611
+    .line 609
     sub-float/2addr v9, v10
 
-    .line 612
+    .line 610
     invoke-virtual {v1, v2, v9}, Landroid/graphics/Canvas;->translate(FF)V
 
+    .line 611
+    .line 612
     .line 613
-    .line 614
-    .line 615
     goto :goto_5
 
-    .line 616
+    .line 614
     :cond_10
     invoke-virtual {v2}, Landroid/text/Layout;->getWidth()I
 
+    .line 615
+    .line 616
     .line 617
-    .line 618
-    .line 619
     move-result v2
 
-    .line 620
+    .line 618
     neg-int v2, v2
 
-    .line 621
+    .line 619
     int-to-float v2, v2
 
+    .line 620
+    div-float/2addr v2, v12
+
+    .line 621
+    iget v9, v5, Lorg/telegram/messenger/ImageReceiver;->R0:F
+
     .line 622
-    div-float/2addr v2, v13
-
     .line 623
-    iget v9, v5, Lorg/telegram/messenger/ImageReceiver;->O0:F
-
-    .line 624
-    .line 625
     neg-float v9, v9
 
+    .line 624
+    div-float/2addr v9, v12
+
+    .line 625
+    invoke-static {v10}, Lgm;->M(F)I
+
     .line 626
-    div-float/2addr v9, v13
-
     .line 627
-    invoke-static {v10}, Lnl;->M(F)I
-
     .line 628
-    .line 629
-    .line 630
     move-result v10
 
-    .line 631
+    .line 629
     int-to-float v10, v10
 
-    .line 632
+    .line 630
     sub-float/2addr v9, v10
 
-    .line 633
+    .line 631
     invoke-virtual {v1, v2, v9}, Landroid/graphics/Canvas;->translate(FF)V
 
+    .line 632
+    .line 633
     .line 634
-    .line 635
-    .line 636
     :goto_5
     sget-object v2, Lbu2;->f0:Landroid/text/TextPaint;
 
-    .line 637
-    .line 638
+    .line 635
+    .line 636
     iget v9, v0, Lbu2;->F:F
 
-    .line 639
-    .line 640
+    .line 637
+    .line 638
     mul-float/2addr v9, v6
 
-    .line 641
+    .line 639
     float-to-int v6, v9
 
-    .line 642
+    .line 640
     invoke-virtual {v2, v6}, Landroid/graphics/Paint;->setAlpha(I)V
 
+    .line 641
+    .line 642
     .line 643
+    iget-object v2, v0, Lbu2;->G:Landroid/text/StaticLayout;
+
     .line 644
     .line 645
-    iget-object v2, v0, Lbu2;->G:Landroid/text/StaticLayout;
+    invoke-virtual {v2, v1}, Landroid/text/Layout;->draw(Landroid/graphics/Canvas;)V
 
     .line 646
     .line 647
-    invoke-virtual {v2, v1}, Landroid/text/Layout;->draw(Landroid/graphics/Canvas;)V
-
     .line 648
-    .line 649
-    .line 650
     :cond_11
     invoke-virtual {v1}, Landroid/graphics/Canvas;->restore()V
 
+    .line 649
+    .line 650
     .line 651
+    iget-boolean v1, v0, Lbu2;->E:Z
+
     .line 652
     .line 653
-    iget-boolean v1, v0, Lbu2;->E:Z
+    iget v2, v0, Lbu2;->F:F
 
     .line 654
     .line 655
-    iget v2, v0, Lbu2;->F:F
+    const/high16 v6, 0x42f00000    # 120.0f
 
     .line 656
     .line 657
-    const/high16 v6, 0x42f00000    # 120.0f
+    if-eqz v1, :cond_12
 
     .line 658
     .line 659
-    if-eqz v1, :cond_12
+    cmpl-float v1, v2, v7
 
     .line 660
     .line 661
-    cmpl-float v1, v2, v7
+    if-eqz v1, :cond_15
 
     .line 662
     .line 663
-    if-eqz v1, :cond_15
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     .line 664
     .line 665
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
-
     .line 666
-    .line 667
-    .line 668
     move-result-wide v1
 
-    .line 669
+    .line 667
     iget-wide v3, v0, Lbu2;->H:J
+
+    .line 668
+    .line 669
+    sub-long v3, v1, v3
 
     .line 670
     .line 671
-    sub-long v3, v1, v3
+    iput-wide v1, v0, Lbu2;->H:J
 
     .line 672
     .line 673
-    iput-wide v1, v0, Lbu2;->H:J
+    iget v1, v0, Lbu2;->F:F
 
     .line 674
     .line 675
-    iget v1, v0, Lbu2;->F:F
-
-    .line 676
-    .line 677
     long-to-float v2, v3
 
-    .line 678
+    .line 676
     div-float/2addr v2, v6
 
-    .line 679
+    .line 677
     add-float/2addr v2, v1
 
-    .line 680
+    .line 678
     iput v2, v0, Lbu2;->F:F
+
+    .line 679
+    .line 680
+    iget-object v1, v0, Lbu2;->z:Lfx9;
 
     .line 681
     .line 682
-    iget-object v1, v0, Lbu2;->z:Lfu;
+    invoke-virtual {v1}, Landroid/view/View;->invalidate()V
 
     .line 683
     .line 684
-    invoke-virtual {v1}, Landroid/view/View;->invalidate()V
-
     .line 685
+    iget v1, v0, Lbu2;->F:F
+
     .line 686
     .line 687
-    iget v1, v0, Lbu2;->F:F
+    cmpl-float v1, v1, v7
 
     .line 688
     .line 689
-    cmpl-float v1, v1, v7
+    if-lez v1, :cond_15
 
     .line 690
     .line 691
-    if-lez v1, :cond_15
+    iput v7, v0, Lbu2;->F:F
 
     .line 692
     .line 693
-    iput v7, v0, Lbu2;->F:F
-
-    .line 694
-    .line 695
     return-void
 
-    .line 696
+    .line 694
     :cond_12
     cmpl-float v1, v2, v8
 
+    .line 695
+    .line 696
+    if-eqz v1, :cond_15
+
     .line 697
     .line 698
-    if-eqz v1, :cond_15
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     .line 699
     .line 700
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
-
     .line 701
-    .line 702
-    .line 703
     move-result-wide v1
 
-    .line 704
+    .line 702
     iget-wide v9, v0, Lbu2;->H:J
+
+    .line 703
+    .line 704
+    sub-long v9, v1, v9
 
     .line 705
     .line 706
-    sub-long v9, v1, v9
+    iput-wide v1, v0, Lbu2;->H:J
 
     .line 707
     .line 708
-    iput-wide v1, v0, Lbu2;->H:J
+    iget v1, v0, Lbu2;->F:F
 
     .line 709
     .line 710
-    iget v1, v0, Lbu2;->F:F
-
-    .line 711
-    .line 712
     long-to-float v2, v9
 
-    .line 713
+    .line 711
     div-float/2addr v2, v6
 
-    .line 714
+    .line 712
     sub-float/2addr v1, v2
 
-    .line 715
+    .line 713
     iput v1, v0, Lbu2;->F:F
+
+    .line 714
+    .line 715
+    iget-object v1, v0, Lbu2;->z:Lfx9;
 
     .line 716
     .line 717
-    iget-object v1, v0, Lbu2;->z:Lfu;
+    invoke-virtual {v1}, Landroid/view/View;->invalidate()V
 
     .line 718
     .line 719
-    invoke-virtual {v1}, Landroid/view/View;->invalidate()V
-
     .line 720
+    iget v1, v0, Lbu2;->F:F
+
     .line 721
     .line 722
-    iget v1, v0, Lbu2;->F:F
+    cmpg-float v2, v1, v8
 
     .line 723
     .line 724
-    cmpg-float v2, v1, v8
+    if-gez v2, :cond_13
 
     .line 725
     .line 726
-    if-gez v2, :cond_13
+    iput v8, v0, Lbu2;->F:F
 
     .line 727
     .line 728
-    iput v8, v0, Lbu2;->F:F
-
-    .line 729
-    .line 730
     move v1, v8
 
-    .line 731
+    .line 729
     :cond_13
     cmpl-float v1, v1, v8
 
-    .line 732
-    .line 733
+    .line 730
+    .line 731
     if-nez v1, :cond_15
 
-    .line 734
-    .line 735
-    invoke-virtual {v5, v12}, Lorg/telegram/messenger/ImageReceiver;->g0(Landroid/graphics/drawable/Drawable;)V
+    .line 732
+    .line 733
+    const/4 v1, 0x0
 
+    .line 734
+    invoke-virtual {v5, v1}, Lorg/telegram/messenger/ImageReceiver;->e0(Landroid/graphics/drawable/Drawable;)V
+
+    .line 735
     .line 736
     .line 737
+    iget-object v2, v0, Lbu2;->w:Landroid/app/Activity;
+
     .line 738
-    iget-object v1, v0, Lbu2;->w:Landroid/app/Activity;
-
     .line 739
-    .line 740
-    invoke-static {v1}, Lnl;->M3(Landroid/app/Activity;)V
+    invoke-static {v2}, Lgm;->P3(Landroid/app/Activity;)V
 
+    .line 740
     .line 741
     .line 742
+    new-instance v2, Lnt2;
+
     .line 743
-    new-instance v1, Lmt2;
-
     .line 744
-    .line 745
-    invoke-direct {v1, v0, v3}, Lmt2;-><init>(Lbu2;B)V
+    invoke-direct {v2, v0, v3}, Lnt2;-><init>(Lbu2;B)V
 
+    .line 745
     .line 746
     .line 747
-    .line 748
-    invoke-static {v1}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v2}, Lgm;->h3(Ljava/lang/Runnable;)V
 
+    .line 748
     .line 749
     .line 750
+    iget-object v2, v0, Lbu2;->v:Landroid/graphics/Bitmap;
+
     .line 751
-    iget-object v1, v0, Lbu2;->v:Landroid/graphics/Bitmap;
-
     .line 752
+    if-eqz v2, :cond_14
+
     .line 753
-    if-eqz v1, :cond_14
-
     .line 754
-    .line 755
-    invoke-virtual {v1}, Landroid/graphics/Bitmap;->recycle()V
+    invoke-virtual {v2}, Landroid/graphics/Bitmap;->recycle()V
 
+    .line 755
     .line 756
     .line 757
+    iput-object v1, v0, Lbu2;->v:Landroid/graphics/Bitmap;
+
     .line 758
-    iput-object v12, v0, Lbu2;->v:Landroid/graphics/Bitmap;
-
     .line 759
-    .line 760
     :cond_14
-    iget-object v1, v0, Lbu2;->O:Lgi8;
+    iget-object v1, v0, Lbu2;->O:Lzj8;
 
+    .line 760
     .line 761
-    .line 762
-    invoke-static {v1, v4, v7, v3, v4}, Lnl;->V3(Landroid/view/View;ZFZZ)V
+    invoke-static {v1, v4, v7, v3, v4}, Lgm;->Y3(Landroid/view/View;ZFZZ)V
 
+    .line 762
     .line 763
     .line 764
-    .line 765
     iput v8, v0, Lbu2;->M:F
 
+    .line 765
     .line 766
-    .line 767
     :try_start_0
-    iget-object v1, v0, Lbu2;->y:Lhd;
+    iget-object v1, v0, Lbu2;->y:Lee;
 
+    .line 767
     .line 768
-    .line 769
     invoke-virtual {v1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
+    .line 769
     .line 770
     .line 771
-    .line 772
     move-result-object v1
 
-    .line 773
+    .line 772
     if-eqz v1, :cond_15
 
+    .line 773
     .line 774
-    .line 775
     iget-object v1, v0, Lbu2;->w:Landroid/app/Activity;
 
+    .line 775
     .line 776
-    .line 777
     const-string v2, "window"
 
+    .line 777
     .line 778
-    .line 779
     invoke-virtual {v1, v2}, Landroid/app/Activity;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
 
+    .line 779
     .line 780
     .line 781
-    .line 782
     move-result-object v1
 
-    .line 783
+    .line 782
     check-cast v1, Landroid/view/WindowManager;
 
+    .line 783
     .line 784
-    .line 785
-    iget-object v0, v0, Lbu2;->y:Lhd;
+    iget-object v0, v0, Lbu2;->y:Lee;
 
+    .line 785
     .line 786
-    .line 787
     invoke-interface {v1, v0}, Landroid/view/ViewManager;->removeView(Landroid/view/View;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
+    .line 787
     .line 788
     .line 789
-    .line 790
     return-void
 
-    .line 791
+    .line 790
     :catch_0
     move-exception v0
 
-    .line 792
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    .line 791
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
+    .line 792
     .line 793
     .line 794
-    .line 795
     :cond_15
     return-void
 .end method
 
-.method public final h(Landroid/view/MotionEvent;Lh49;Lzt2;Lckb;)Z
+.method public final h(Landroid/view/MotionEvent;Lo59;Lzt2;Ls7e;)Z
     .locals 12
 
     .line 1
@@ -3741,7 +3736,7 @@
 
     .line 5
     .line 6
-    invoke-interface {p3}, Lzt2;->j()Z
+    invoke-interface {p3}, Lzt2;->r()Z
 
     .line 7
     .line 8
@@ -3757,7 +3752,7 @@
 
     .line 13
     .line 14
-    invoke-interface {v0}, Lzt2;->o()Z
+    invoke-interface {v0}, Lzt2;->I()Z
 
     .line 15
     .line 16
@@ -3781,7 +3776,7 @@
 
     .line 24
     .line 25
-    invoke-interface {v0}, Lzt2;->h()Z
+    invoke-interface {v0}, Lzt2;->p()Z
 
     .line 26
     .line 27
@@ -3904,7 +3899,7 @@
 
     .line 83
     .line 84
-    instance-of v4, v6, Lgza;
+    instance-of v4, v6, Lqza;
 
     .line 85
     .line 86
@@ -3925,15 +3920,15 @@
     move-object v4, v6
 
     .line 93
-    check-cast v4, Lgza;
+    check-cast v4, Lqza;
 
     .line 94
     .line 95
-    iget-object v4, v4, Lgza;->a:Lfza;
+    iget-object v4, v4, Lqza;->a:Lpza;
 
     .line 96
     .line 97
-    invoke-virtual {v4}, Lorg/telegram/messenger/ImageReceiver;->E()Z
+    invoke-virtual {v4}, Lorg/telegram/messenger/ImageReceiver;->D()Z
 
     .line 98
     .line 99
@@ -3945,7 +3940,7 @@
 
     .line 102
     .line 103
-    invoke-virtual {v8, v2}, Lorg/telegram/messenger/ImageReceiver;->q0(I)V
+    invoke-virtual {v8, v2}, Lorg/telegram/messenger/ImageReceiver;->o0(I)V
 
     .line 104
     .line 105
@@ -3959,7 +3954,7 @@
     .line 108
     .line 109
     :cond_2
-    instance-of v4, v6, Ldza;
+    instance-of v4, v6, Lnza;
 
     .line 110
     .line 111
@@ -3970,15 +3965,15 @@
     move-object v4, v6
 
     .line 114
-    check-cast v4, Ldza;
+    check-cast v4, Lnza;
 
     .line 115
     .line 116
-    iget-object v4, v4, Ldza;->a:Lqb0;
+    iget-object v4, v4, Lnza;->a:Lmc0;
 
     .line 117
     .line 118
-    invoke-virtual {v4}, Lqb0;->getImageReceiver()Lorg/telegram/messenger/ImageReceiver;
+    invoke-virtual {v4}, Lmc0;->getImageReceiver()Lorg/telegram/messenger/ImageReceiver;
 
     .line 119
     .line 120
@@ -3986,7 +3981,7 @@
     move-result-object v4
 
     .line 122
-    invoke-virtual {v4}, Lorg/telegram/messenger/ImageReceiver;->n()Landroid/graphics/Bitmap;
+    invoke-virtual {v4}, Lorg/telegram/messenger/ImageReceiver;->m()Landroid/graphics/Bitmap;
 
     .line 123
     .line 124
@@ -3998,7 +3993,7 @@
 
     .line 127
     .line 128
-    invoke-virtual {v8, v2}, Lorg/telegram/messenger/ImageReceiver;->q0(I)V
+    invoke-virtual {v8, v2}, Lorg/telegram/messenger/ImageReceiver;->o0(I)V
 
     .line 129
     .line 130
@@ -4029,7 +4024,7 @@
 
     .line 141
     .line 142
-    invoke-virtual {v10}, Lorg/telegram/messenger/ImageReceiver;->n()Landroid/graphics/Bitmap;
+    invoke-virtual {v10}, Lorg/telegram/messenger/ImageReceiver;->m()Landroid/graphics/Bitmap;
 
     .line 143
     .line 144
@@ -4041,7 +4036,7 @@
 
     .line 147
     .line 148
-    iget-byte v10, v4, Lfu2;->Q:B
+    iget-byte v10, v4, Lfu2;->T:B
 
     .line 149
     .line 150
@@ -4052,7 +4047,7 @@
 
     .line 152
     .line 153
-    invoke-virtual {v8, v2}, Lorg/telegram/messenger/ImageReceiver;->q0(I)V
+    invoke-virtual {v8, v2}, Lorg/telegram/messenger/ImageReceiver;->o0(I)V
 
     .line 154
     .line 155
@@ -4077,7 +4072,7 @@
 
     .line 164
     .line 165
-    invoke-static {v4}, Lnl;->M(F)I
+    invoke-static {v4}, Lgm;->M(F)I
 
     .line 166
     .line 167
@@ -4085,7 +4080,7 @@
     move-result v4
 
     .line 169
-    invoke-virtual {v8, v4}, Lorg/telegram/messenger/ImageReceiver;->q0(I)V
+    invoke-virtual {v8, v4}, Lorg/telegram/messenger/ImageReceiver;->o0(I)V
 
     .line 170
     .line 171
@@ -4097,7 +4092,7 @@
 
     .line 174
     :cond_5
-    instance-of v4, v6, Llt3;
+    instance-of v4, v6, Lev3;
 
     .line 175
     .line 176
@@ -4105,7 +4100,7 @@
 
     .line 177
     .line 178
-    invoke-virtual {v8, v2}, Lorg/telegram/messenger/ImageReceiver;->q0(I)V
+    invoke-virtual {v8, v2}, Lorg/telegram/messenger/ImageReceiver;->o0(I)V
 
     .line 179
     .line 180
@@ -4114,7 +4109,7 @@
 
     .line 182
     :cond_6
-    instance-of v4, v6, Lgx3;
+    instance-of v4, v6, Lly3;
 
     .line 183
     .line 184
@@ -4125,11 +4120,11 @@
     move-object v4, v6
 
     .line 187
-    check-cast v4, Lgx3;
+    check-cast v4, Lly3;
 
     .line 188
     .line 189
-    invoke-virtual {v4}, Lgx3;->getSpan()Lnm;
+    invoke-virtual {v4}, Lly3;->getSpan()Lgn;
 
     .line 190
     .line 191
@@ -4141,7 +4136,7 @@
 
     .line 194
     .line 195
-    invoke-virtual {v8, v2}, Lorg/telegram/messenger/ImageReceiver;->q0(I)V
+    invoke-virtual {v8, v2}, Lorg/telegram/messenger/ImageReceiver;->o0(I)V
 
     .line 196
     .line 197
@@ -4150,7 +4145,7 @@
 
     .line 199
     :cond_7
-    instance-of v4, v6, Libb;
+    instance-of v4, v6, Lubb;
 
     .line 200
     .line 201
@@ -4161,15 +4156,15 @@
     move-object v4, v6
 
     .line 204
-    check-cast v4, Libb;
+    check-cast v4, Lubb;
 
     .line 205
     .line 206
-    iget-object v4, v4, Libb;->b:Landroid/graphics/drawable/Drawable;
+    iget-object v4, v4, Lubb;->b:Landroid/graphics/drawable/Drawable;
 
     .line 207
     .line 208
-    instance-of v4, v4, Lcm;
+    instance-of v4, v4, Lvm;
 
     .line 209
     .line 210
@@ -4177,7 +4172,7 @@
 
     .line 211
     .line 212
-    invoke-virtual {v8, v2}, Lorg/telegram/messenger/ImageReceiver;->q0(I)V
+    invoke-virtual {v8, v2}, Lorg/telegram/messenger/ImageReceiver;->o0(I)V
 
     .line 213
     .line 214
@@ -4206,7 +4201,7 @@
 
     .line 224
     .line 225
-    new-instance v0, Ldl6;
+    new-instance v0, Lbn6;
 
     .line 226
     .line 227
@@ -4227,12 +4222,12 @@
     move v3, v9
 
     .line 234
-    invoke-direct/range {v0 .. v5}, Ldl6;-><init>(Ljava/lang/Object;Ljava/lang/Object;ILjava/lang/Object;B)V
+    invoke-direct/range {v0 .. v5}, Lbn6;-><init>(Ljava/lang/Object;Ljava/lang/Object;ILjava/lang/Object;B)V
 
     .line 235
     .line 236
     .line 237
-    iput-object v0, p0, Lbu2;->j:Ldl6;
+    iput-object v0, p0, Lbu2;->j:Lbn6;
 
     .line 238
     .line 239
@@ -4240,7 +4235,7 @@
 
     .line 240
     .line 241
-    invoke-static {v0, v1, v2}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    invoke-static {v0, v1, v2}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 242
     .line 243
@@ -4261,7 +4256,7 @@
     return v2
 .end method
 
-.method public final i(Landroid/view/MotionEvent;Lh49;Ljava/lang/Object;Lzt2;Lckb;)Z
+.method public final i(Landroid/view/MotionEvent;Lo59;Ljava/lang/Object;Lzt2;Ls7e;)Z
     .locals 16
 
     .line 1
@@ -4285,7 +4280,7 @@
 
     .line 10
     .line 11
-    invoke-interface {v2}, Lzt2;->j()Z
+    invoke-interface {v2}, Lzt2;->r()Z
 
     .line 12
     .line 13
@@ -4301,7 +4296,7 @@
 
     .line 18
     .line 19
-    invoke-interface {v2}, Lzt2;->o()Z
+    invoke-interface {v2}, Lzt2;->I()Z
 
     .line 20
     .line 21
@@ -4325,7 +4320,7 @@
 
     .line 29
     .line 30
-    invoke-interface {v2}, Lzt2;->h()Z
+    invoke-interface {v2}, Lzt2;->p()Z
 
     .line 31
     .line 32
@@ -4338,7 +4333,7 @@
     .line 35
     .line 36
     :cond_1
-    iget-object v2, v0, Lbu2;->j:Ldl6;
+    iget-object v2, v0, Lbu2;->j:Lbn6;
 
     .line 37
     .line 38
@@ -4363,64 +4358,64 @@
     move-result v2
 
     .line 48
-    const/4 v11, 0x1
+    const/4 v11, 0x2
 
     .line 49
-    const/4 v4, 0x0
+    const/4 v12, 0x1
 
     .line 50
-    if-eq v2, v11, :cond_26
+    const/4 v4, 0x0
 
     .line 51
+    if-eq v2, v12, :cond_26
+
     .line 52
+    .line 53
     invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getAction()I
 
-    .line 53
     .line 54
     .line 55
-    move-result v2
-
     .line 56
-    const/4 v5, 0x3
+    move-result v2
 
     .line 57
-    if-eq v2, v5, :cond_26
+    const/4 v5, 0x3
 
     .line 58
-    .line 59
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getAction()I
-
-    .line 60
-    .line 61
-    .line 62
-    move-result v2
-
-    .line 63
-    const/4 v5, 0x6
-
-    .line 64
     if-eq v2, v5, :cond_26
 
-    .line 65
-    .line 66
+    .line 59
+    .line 60
     invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getAction()I
 
-    .line 67
-    .line 68
-    .line 69
+    .line 61
+    .line 62
+    .line 63
     move-result v2
 
+    .line 64
+    const/4 v5, 0x6
+
+    .line 65
+    if-eq v2, v5, :cond_26
+
+    .line 66
+    .line 67
+    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getAction()I
+
+    .line 68
+    .line 69
     .line 70
-    if-eqz v2, :cond_2b
+    move-result v2
 
     .line 71
+    if-eqz v2, :cond_2b
+
     .line 72
+    .line 73
     iget-boolean v2, v0, Lbu2;->E:Z
 
-    .line 73
     .line 74
-    const/4 v12, 0x2
-
     .line 75
     if-eqz v2, :cond_24
 
@@ -4434,7 +4429,7 @@
     move-result v2
 
     .line 81
-    if-ne v2, v12, :cond_23
+    if-ne v2, v11, :cond_23
 
     .line 82
     .line 83
@@ -4442,7 +4437,7 @@
 
     .line 84
     .line 85
-    if-ne v2, v11, :cond_7
+    if-ne v2, v12, :cond_7
 
     .line 86
     .line 87
@@ -4518,7 +4513,7 @@
 
     .line 122
     .line 123
-    return v11
+    return v12
 
     .line 124
     :cond_3
@@ -4573,7 +4568,7 @@
 
     .line 147
     .line 148
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 149
     .line 150
@@ -4595,7 +4590,7 @@
 
     .line 157
     .line 158
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 159
     .line 160
@@ -4623,7 +4618,7 @@
 
     .line 169
     .line 170
-    invoke-static {v4}, Lnl;->M(F)I
+    invoke-static {v4}, Lgm;->M(F)I
 
     .line 171
     .line 172
@@ -4690,7 +4685,7 @@
 
     .line 199
     .line 200
-    iget-object v1, v0, Lbu2;->z:Lfu;
+    iget-object v1, v0, Lbu2;->z:Lfx9;
 
     .line 201
     .line 202
@@ -4707,7 +4702,7 @@
 
     .line 208
     .line 209
-    invoke-static {v2}, Lnl;->M(F)I
+    invoke-static {v2}, Lgm;->M(F)I
 
     .line 210
     .line 211
@@ -4729,21 +4724,21 @@
 
     .line 218
     .line 219
-    iget-object v0, v0, Lbu2;->U:Lxt2;
+    iget-object v0, v0, Lbu2;->U:Lyt2;
 
     .line 220
     .line 221
-    invoke-static {v0}, Lnl;->r(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 222
     .line 223
     .line 224
-    invoke-virtual {v0}, Lxt2;->run()V
+    invoke-virtual {v0}, Lyt2;->run()V
 
     .line 225
     .line 226
     .line 227
-    return v11
+    return v12
 
     .line 228
     :cond_7
@@ -4845,7 +4840,7 @@
 
     .line 274
     .line 275
-    instance-of v1, v9, Lgza;
+    instance-of v1, v9, Lqza;
 
     .line 276
     .line 277
@@ -4860,7 +4855,7 @@
 
     .line 281
     .line 282
-    invoke-virtual {v2, v3}, Lorg/telegram/messenger/ImageReceiver;->q0(I)V
+    invoke-virtual {v2, v3}, Lorg/telegram/messenger/ImageReceiver;->o0(I)V
 
     .line 283
     .line 284
@@ -4873,7 +4868,7 @@
 
     .line 287
     :cond_8
-    instance-of v1, v9, Ldza;
+    instance-of v1, v9, Lnza;
 
     .line 288
     .line 289
@@ -4881,7 +4876,7 @@
 
     .line 290
     .line 291
-    invoke-virtual {v2, v3}, Lorg/telegram/messenger/ImageReceiver;->q0(I)V
+    invoke-virtual {v2, v3}, Lorg/telegram/messenger/ImageReceiver;->o0(I)V
 
     .line 292
     .line 293
@@ -4905,7 +4900,7 @@
 
     .line 301
     .line 302
-    iget-byte v6, v1, Lfu2;->Q:B
+    iget-byte v6, v1, Lfu2;->T:B
 
     .line 303
     .line 304
@@ -4913,7 +4908,7 @@
 
     .line 305
     .line 306
-    invoke-virtual {v2, v3}, Lorg/telegram/messenger/ImageReceiver;->q0(I)V
+    invoke-virtual {v2, v3}, Lorg/telegram/messenger/ImageReceiver;->o0(I)V
 
     .line 307
     .line 308
@@ -4925,7 +4920,7 @@
 
     .line 311
     :cond_a
-    if-ne v6, v12, :cond_b
+    if-ne v6, v11, :cond_b
 
     .line 312
     .line 313
@@ -4941,7 +4936,7 @@
 
     .line 318
     .line 319
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-static {v1}, Lgm;->M(F)I
 
     .line 320
     .line 321
@@ -4949,12 +4944,12 @@
     move-result v1
 
     .line 323
-    invoke-virtual {v2, v1}, Lorg/telegram/messenger/ImageReceiver;->q0(I)V
+    invoke-virtual {v2, v1}, Lorg/telegram/messenger/ImageReceiver;->o0(I)V
 
     .line 324
     .line 325
     .line 326
-    move v1, v11
+    move v1, v12
 
     .line 327
     goto :goto_3
@@ -4972,7 +4967,7 @@
 
     .line 331
     :cond_c
-    instance-of v1, v9, Llt3;
+    instance-of v1, v9, Lev3;
 
     .line 332
     .line 333
@@ -4980,20 +4975,20 @@
 
     .line 334
     .line 335
-    invoke-virtual {v2, v3}, Lorg/telegram/messenger/ImageReceiver;->q0(I)V
+    invoke-virtual {v2, v3}, Lorg/telegram/messenger/ImageReceiver;->o0(I)V
 
     .line 336
     .line 337
     .line 338
     :goto_4
-    move v6, v12
+    move v6, v11
 
     .line 339
     goto :goto_5
 
     .line 340
     :cond_d
-    instance-of v1, v9, Lgx3;
+    instance-of v1, v9, Lly3;
 
     .line 341
     .line 342
@@ -5004,11 +4999,11 @@
     move-object v1, v9
 
     .line 345
-    check-cast v1, Lgx3;
+    check-cast v1, Lly3;
 
     .line 346
     .line 347
-    invoke-virtual {v1}, Lgx3;->getSpan()Lnm;
+    invoke-virtual {v1}, Lly3;->getSpan()Lgn;
 
     .line 348
     .line 349
@@ -5020,7 +5015,7 @@
 
     .line 352
     .line 353
-    invoke-virtual {v2, v3}, Lorg/telegram/messenger/ImageReceiver;->q0(I)V
+    invoke-virtual {v2, v3}, Lorg/telegram/messenger/ImageReceiver;->o0(I)V
 
     .line 354
     .line 355
@@ -5053,7 +5048,7 @@
 
     .line 367
     .line 368
-    invoke-interface {v1}, Lzt2;->s()V
+    invoke-interface {v1}, Lzt2;->U()V
 
     .line 369
     .line 370
@@ -5063,7 +5058,7 @@
 
     .line 372
     .line 373
-    instance-of v2, v1, Lgza;
+    instance-of v2, v1, Lqza;
 
     .line 374
     .line 375
@@ -5071,11 +5066,11 @@
 
     .line 376
     .line 377
-    check-cast v1, Lgza;
+    check-cast v1, Lqza;
 
     .line 378
     .line 379
-    invoke-virtual {v1, v3}, Lgza;->setScaled(Z)V
+    invoke-virtual {v1, v3}, Lqza;->setScaled(Z)V
 
     .line 380
     .line 381
@@ -5084,7 +5079,7 @@
 
     .line 383
     :cond_10
-    instance-of v2, v1, Ldza;
+    instance-of v2, v1, Lnza;
 
     .line 384
     .line 385
@@ -5092,11 +5087,11 @@
 
     .line 386
     .line 387
-    check-cast v1, Ldza;
+    check-cast v1, Lnza;
 
     .line 388
     .line 389
-    invoke-virtual {v1, v3}, Ldza;->setScaled(Z)V
+    invoke-virtual {v1, v3}, Lnza;->setScaled(Z)V
 
     .line 390
     .line 391
@@ -5145,11 +5140,11 @@
     .line 411
     .line 412
     .line 413
-    iget-object v1, v0, Lbu2;->O:Lgi8;
+    iget-object v1, v0, Lbu2;->O:Lzj8;
 
     .line 414
     .line 415
-    invoke-static {v1, v3}, Lnl;->T3(Landroid/view/View;Z)V
+    invoke-static {v1, v3}, Lgm;->W3(Landroid/view/View;Z)V
 
     .line 416
     .line 417
@@ -5158,7 +5153,7 @@
 
     .line 419
     .line 420
-    instance-of v2, v1, Lgza;
+    instance-of v2, v1, Lqza;
 
     .line 421
     .line 422
@@ -5169,11 +5164,11 @@
     move-object v14, v1
 
     .line 425
-    check-cast v14, Lgza;
+    check-cast v14, Lqza;
 
     .line 426
     .line 427
-    invoke-virtual {v14}, Lgza;->getSticker()Lorg/telegram/tgnet/TLRPC$Document;
+    invoke-virtual {v14}, Lqza;->getSticker()Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 428
     .line 429
@@ -5181,7 +5176,7 @@
     move-result-object v1
 
     .line 431
-    invoke-virtual {v14}, Lgza;->getStickerPath()La5a;
+    invoke-virtual {v14}, Lqza;->getStickerPath()Lz5a;
 
     .line 432
     .line 433
@@ -5189,7 +5184,7 @@
     move-result-object v2
 
     .line 435
-    invoke-virtual {v14}, Lgza;->getSticker()Lorg/telegram/tgnet/TLRPC$Document;
+    invoke-virtual {v14}, Lqza;->getSticker()Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 436
     .line 437
@@ -5209,7 +5204,7 @@
     move-result-object v7
 
     .line 445
-    invoke-static {v5, v4, v7}, Lw07;->V(Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/String;Ljava/lang/Integer;)Ljava/lang/String;
+    invoke-static {v5, v4, v7}, Lh27;->W(Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/String;Ljava/lang/Integer;)Ljava/lang/String;
 
     .line 446
     .line 447
@@ -5225,7 +5220,7 @@
 
     .line 452
     .line 453
-    invoke-interface {v7, v3}, Lzt2;->G(Z)Ljava/lang/String;
+    invoke-interface {v7, v3}, Lzt2;->G0(Z)Ljava/lang/String;
 
     .line 454
     .line 455
@@ -5234,11 +5229,11 @@
 
     .line 457
     :cond_13
-    iget-boolean v7, v14, Lgza;->E:Z
+    iget-boolean v7, v14, Lqza;->H:Z
 
     .line 458
     .line 459
-    invoke-virtual {v14}, Lgza;->getParentObject()Ljava/lang/Object;
+    invoke-virtual {v14}, Lqza;->getParentObject()Ljava/lang/Object;
 
     .line 460
     .line 461
@@ -5259,12 +5254,12 @@
 
     .line 467
     .line 468
-    invoke-virtual/range {v0 .. v10}, Lbu2;->j(Lorg/telegram/tgnet/TLRPC$Document;La5a;Ljava/lang/String;Ljava/lang/String;Lorg/telegram/tgnet/TLRPC$BotInlineResult;IZLjava/lang/Object;Lckb;I)V
+    invoke-virtual/range {v0 .. v10}, Lbu2;->j(Lorg/telegram/tgnet/TLRPC$Document;Lz5a;Ljava/lang/String;Ljava/lang/String;Lwfb;IZLjava/lang/Object;Ls7e;I)V
 
     .line 469
     .line 470
     .line 471
-    invoke-virtual {v14, v11}, Lgza;->setScaled(Z)V
+    invoke-virtual {v14, v12}, Lqza;->setScaled(Z)V
 
     .line 472
     .line 473
@@ -5274,7 +5269,7 @@
     .line 475
     .line 476
     :cond_14
-    instance-of v2, v1, Ldza;
+    instance-of v2, v1, Lnza;
 
     .line 477
     .line 478
@@ -5285,11 +5280,11 @@
     move-object v14, v1
 
     .line 481
-    check-cast v14, Ldza;
+    check-cast v14, Lnza;
 
     .line 482
     .line 483
-    invoke-virtual {v14}, Ldza;->getSticker()Lorg/telegram/tgnet/TLRPC$Document;
+    invoke-virtual {v14}, Lnza;->getSticker()Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 484
     .line 485
@@ -5297,7 +5292,7 @@
     move-result-object v1
 
     .line 487
-    invoke-virtual {v14}, Ldza;->getSticker()Lorg/telegram/tgnet/TLRPC$Document;
+    invoke-virtual {v14}, Lnza;->getSticker()Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 488
     .line 489
@@ -5317,7 +5312,7 @@
     move-result-object v5
 
     .line 497
-    invoke-static {v2, v4, v5}, Lw07;->V(Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/String;Ljava/lang/Integer;)Ljava/lang/String;
+    invoke-static {v2, v4, v5}, Lh27;->W(Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/String;Ljava/lang/Integer;)Ljava/lang/String;
 
     .line 498
     .line 499
@@ -5333,7 +5328,7 @@
 
     .line 504
     .line 505
-    invoke-interface {v5, v3}, Lzt2;->G(Z)Ljava/lang/String;
+    invoke-interface {v5, v3}, Lzt2;->G0(Z)Ljava/lang/String;
 
     .line 506
     .line 507
@@ -5342,7 +5337,7 @@
 
     .line 509
     :cond_15
-    invoke-virtual {v14}, Ldza;->getParentObject()Ljava/lang/Object;
+    invoke-virtual {v14}, Lnza;->getParentObject()Ljava/lang/Object;
 
     .line 510
     .line 511
@@ -5369,17 +5364,17 @@
 
     .line 519
     .line 520
-    invoke-virtual/range {v0 .. v10}, Lbu2;->j(Lorg/telegram/tgnet/TLRPC$Document;La5a;Ljava/lang/String;Ljava/lang/String;Lorg/telegram/tgnet/TLRPC$BotInlineResult;IZLjava/lang/Object;Lckb;I)V
+    invoke-virtual/range {v0 .. v10}, Lbu2;->j(Lorg/telegram/tgnet/TLRPC$Document;Lz5a;Ljava/lang/String;Ljava/lang/String;Lwfb;IZLjava/lang/Object;Ls7e;I)V
 
     .line 521
     .line 522
     .line 523
-    invoke-virtual {v14, v11}, Ldza;->setScaled(Z)V
+    invoke-virtual {v14, v12}, Lnza;->setScaled(Z)V
 
     .line 524
     .line 525
     .line 526
-    iget-boolean v1, v14, Ldza;->h:Z
+    iget-boolean v1, v14, Lnza;->h:Z
 
     .line 527
     .line 528
@@ -5423,7 +5418,7 @@
 
     .line 546
     .line 547
-    invoke-interface {v2, v11}, Lzt2;->G(Z)Ljava/lang/String;
+    invoke-interface {v2, v12}, Lzt2;->G0(Z)Ljava/lang/String;
 
     .line 548
     .line 549
@@ -5432,7 +5427,7 @@
 
     .line 551
     :cond_17
-    invoke-virtual {v14}, Lfu2;->getBotInlineResult()Lorg/telegram/tgnet/TLRPC$BotInlineResult;
+    invoke-virtual {v14}, Lfu2;->getBotInlineResult()Lwfb;
 
     .line 552
     .line 553
@@ -5440,7 +5435,7 @@
     move-result-object v5
 
     .line 555
-    invoke-virtual {v14}, Lfu2;->getBotInlineResult()Lorg/telegram/tgnet/TLRPC$BotInlineResult;
+    invoke-virtual {v14}, Lfu2;->getBotInlineResult()Lwfb;
 
     .line 556
     .line 557
@@ -5452,7 +5447,7 @@
 
     .line 560
     .line 561
-    invoke-virtual {v14}, Lfu2;->getInlineBot()Lorg/telegram/tgnet/TLRPC$User;
+    invoke-virtual {v14}, Lfu2;->getInlineBot()Lioc;
 
     .line 562
     .line 563
@@ -5496,12 +5491,12 @@
 
     .line 577
     .line 578
-    invoke-virtual/range {v0 .. v10}, Lbu2;->j(Lorg/telegram/tgnet/TLRPC$Document;La5a;Ljava/lang/String;Ljava/lang/String;Lorg/telegram/tgnet/TLRPC$BotInlineResult;IZLjava/lang/Object;Lckb;I)V
+    invoke-virtual/range {v0 .. v10}, Lbu2;->j(Lorg/telegram/tgnet/TLRPC$Document;Lz5a;Ljava/lang/String;Ljava/lang/String;Lwfb;IZLjava/lang/Object;Ls7e;I)V
 
     .line 579
     .line 580
     .line 581
-    if-ne v6, v11, :cond_19
+    if-ne v6, v12, :cond_19
 
     .line 582
     .line 583
@@ -5514,7 +5509,7 @@
     .line 586
     .line 587
     :cond_19
-    invoke-virtual {v14, v11}, Lfu2;->setScaled(Z)V
+    invoke-virtual {v14, v12}, Lfu2;->setScaled(Z)V
 
     .line 588
     .line 589
@@ -5524,7 +5519,7 @@
     .line 591
     .line 592
     :cond_1a
-    instance-of v2, v1, Llt3;
+    instance-of v2, v1, Lev3;
 
     .line 593
     .line 594
@@ -5532,11 +5527,11 @@
 
     .line 595
     .line 596
-    check-cast v1, Llt3;
+    check-cast v1, Lev3;
 
     .line 597
     .line 598
-    invoke-virtual {v1}, Llt3;->getDocument()Lorg/telegram/tgnet/TLRPC$Document;
+    invoke-virtual {v1}, Lev3;->getDocument()Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 599
     .line 600
@@ -5560,7 +5555,7 @@
     move-result-object v2
 
     .line 610
-    invoke-static {v1, v4, v2}, Lw07;->V(Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/String;Ljava/lang/Integer;)Ljava/lang/String;
+    invoke-static {v1, v4, v2}, Lh27;->W(Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/String;Ljava/lang/Integer;)Ljava/lang/String;
 
     .line 611
     .line 612
@@ -5590,7 +5585,7 @@
 
     .line 621
     .line 622
-    invoke-virtual/range {v0 .. v10}, Lbu2;->j(Lorg/telegram/tgnet/TLRPC$Document;La5a;Ljava/lang/String;Ljava/lang/String;Lorg/telegram/tgnet/TLRPC$BotInlineResult;IZLjava/lang/Object;Lckb;I)V
+    invoke-virtual/range {v0 .. v10}, Lbu2;->j(Lorg/telegram/tgnet/TLRPC$Document;Lz5a;Ljava/lang/String;Ljava/lang/String;Lwfb;IZLjava/lang/Object;Ls7e;I)V
 
     .line 623
     .line 624
@@ -5599,7 +5594,7 @@
 
     .line 626
     :cond_1b
-    instance-of v2, v1, Lgx3;
+    instance-of v2, v1, Lly3;
 
     .line 627
     .line 628
@@ -5607,11 +5602,11 @@
 
     .line 629
     .line 630
-    check-cast v1, Lgx3;
+    check-cast v1, Lly3;
 
     .line 631
     .line 632
-    invoke-virtual {v1}, Lgx3;->getSpan()Lnm;
+    invoke-virtual {v1}, Lly3;->getSpan()Lgn;
 
     .line 633
     .line 634
@@ -5623,7 +5618,7 @@
 
     .line 637
     .line 638
-    iget-object v2, v1, Lnm;->document:Lorg/telegram/tgnet/TLRPC$Document;
+    iget-object v2, v1, Lgn;->document:Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 639
     .line 640
@@ -5635,7 +5630,7 @@
 
     .line 643
     .line 644
-    invoke-virtual {v1}, Lnm;->getDocumentId()J
+    invoke-virtual {v1}, Lgn;->getDocumentId()J
 
     .line 645
     .line 646
@@ -5643,7 +5638,7 @@
     move-result-wide v7
 
     .line 648
-    invoke-static {v2, v7, v8}, Lcm;->e(IJ)Lorg/telegram/tgnet/TLRPC$Document;
+    invoke-static {v2, v7, v8}, Lvm;->e(IJ)Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 649
     .line 650
@@ -5679,7 +5674,7 @@
     move-result-object v2
 
     .line 663
-    invoke-static {v1, v4, v2}, Lw07;->V(Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/String;Ljava/lang/Integer;)Ljava/lang/String;
+    invoke-static {v1, v4, v2}, Lh27;->W(Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/String;Ljava/lang/Integer;)Ljava/lang/String;
 
     .line 664
     .line 665
@@ -5709,7 +5704,7 @@
 
     .line 674
     .line 675
-    invoke-virtual/range {v0 .. v10}, Lbu2;->j(Lorg/telegram/tgnet/TLRPC$Document;La5a;Ljava/lang/String;Ljava/lang/String;Lorg/telegram/tgnet/TLRPC$BotInlineResult;IZLjava/lang/Object;Lckb;I)V
+    invoke-virtual/range {v0 .. v10}, Lbu2;->j(Lorg/telegram/tgnet/TLRPC$Document;Lz5a;Ljava/lang/String;Ljava/lang/String;Lwfb;IZLjava/lang/Object;Ls7e;I)V
 
     .line 676
     .line 677
@@ -5718,7 +5713,7 @@
 
     .line 679
     :cond_1e
-    instance-of v2, v1, Libb;
+    instance-of v2, v1, Lubb;
 
     .line 680
     .line 681
@@ -5726,15 +5721,15 @@
 
     .line 682
     .line 683
-    check-cast v1, Libb;
+    check-cast v1, Lubb;
 
     .line 684
     .line 685
-    iget-object v1, v1, Libb;->b:Landroid/graphics/drawable/Drawable;
+    iget-object v1, v1, Lubb;->b:Landroid/graphics/drawable/Drawable;
 
     .line 686
     .line 687
-    instance-of v2, v1, Lcm;
+    instance-of v2, v1, Lvm;
 
     .line 688
     .line 689
@@ -5742,11 +5737,11 @@
 
     .line 690
     .line 691
-    check-cast v1, Lcm;
+    check-cast v1, Lvm;
 
     .line 692
     .line 693
-    iget-object v1, v1, Lcm;->e:Lorg/telegram/tgnet/TLRPC$Document;
+    iget-object v1, v1, Lvm;->e:Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 694
     .line 695
@@ -5774,7 +5769,7 @@
     move-result-object v2
 
     .line 705
-    invoke-static {v1, v4, v2}, Lw07;->V(Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/String;Ljava/lang/Integer;)Ljava/lang/String;
+    invoke-static {v1, v4, v2}, Lh27;->W(Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/String;Ljava/lang/Integer;)Ljava/lang/String;
 
     .line 706
     .line 707
@@ -5804,7 +5799,7 @@
 
     .line 716
     .line 717
-    invoke-virtual/range {v0 .. v10}, Lbu2;->j(Lorg/telegram/tgnet/TLRPC$Document;La5a;Ljava/lang/String;Ljava/lang/String;Lorg/telegram/tgnet/TLRPC$BotInlineResult;IZLjava/lang/Object;Lckb;I)V
+    invoke-virtual/range {v0 .. v10}, Lbu2;->j(Lorg/telegram/tgnet/TLRPC$Document;Lz5a;Ljava/lang/String;Ljava/lang/String;Lwfb;IZLjava/lang/Object;Ls7e;I)V
 
     .line 718
     .line 719
@@ -5823,7 +5818,7 @@
 
     .line 725
     .line 726
-    iget-object v1, v0, Lbu2;->z:Lfu;
+    iget-object v1, v0, Lbu2;->z:Lfx9;
 
     .line 727
     .line 728
@@ -5859,7 +5854,7 @@
 
     .line 743
     .line 744
-    new-array v2, v12, [J
+    new-array v2, v11, [J
 
     .line 745
     .line 746
@@ -5895,7 +5890,7 @@
     .line 761
     .line 762
     .line 763
-    return v11
+    return v12
 
     .line 764
     :cond_22
@@ -5908,11 +5903,11 @@
     .line 767
     .line 768
     :cond_23
-    return v11
+    return v12
 
     .line 769
     :cond_24
-    iget-object v1, v0, Lbu2;->j:Ldl6;
+    iget-object v1, v0, Lbu2;->j:Lbn6;
 
     .line 770
     .line 771
@@ -5928,7 +5923,7 @@
     move-result v1
 
     .line 777
-    if-ne v1, v12, :cond_25
+    if-ne v1, v11, :cond_25
 
     .line 778
     .line 779
@@ -5986,7 +5981,7 @@
 
     .line 802
     .line 803
-    invoke-static {v5}, Lnl;->M(F)I
+    invoke-static {v5}, Lgm;->M(F)I
 
     .line 804
     .line 805
@@ -6005,16 +6000,16 @@
 
     .line 811
     .line 812
-    iget-object v1, v0, Lbu2;->j:Ldl6;
+    iget-object v1, v0, Lbu2;->j:Lbn6;
 
     .line 813
     .line 814
-    invoke-static {v1}, Lnl;->r(Ljava/lang/Runnable;)V
+    invoke-static {v1}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 815
     .line 816
     .line 817
-    iput-object v4, v0, Lbu2;->j:Ldl6;
+    iput-object v4, v0, Lbu2;->j:Lbn6;
 
     .line 818
     .line 819
@@ -6022,16 +6017,16 @@
 
     .line 820
     :cond_25
-    iget-object v1, v0, Lbu2;->j:Ldl6;
+    iget-object v1, v0, Lbu2;->j:Lbn6;
 
     .line 821
     .line 822
-    invoke-static {v1}, Lnl;->r(Ljava/lang/Runnable;)V
+    invoke-static {v1}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 823
     .line 824
     .line 825
-    iput-object v4, v0, Lbu2;->j:Ldl6;
+    iput-object v4, v0, Lbu2;->j:Lbn6;
 
     .line 826
     .line 827
@@ -6039,7 +6034,7 @@
 
     .line 828
     :cond_26
-    new-instance v2, Lms2;
+    new-instance v2, Lns2;
 
     .line 829
     .line 830
@@ -6047,7 +6042,7 @@
 
     .line 831
     .line 832
-    invoke-direct {v2, v1, v5, v11}, Lms2;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v2, v1, v5, v11}, Lns2;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 833
     .line 834
@@ -6056,12 +6051,12 @@
 
     .line 836
     .line 837
-    invoke-static {v2, v5, v6}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    invoke-static {v2, v5, v6}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 838
     .line 839
     .line 840
-    iget-object v1, v0, Lbu2;->j:Ldl6;
+    iget-object v1, v0, Lbu2;->j:Lbn6;
 
     .line 841
     .line 842
@@ -6069,12 +6064,12 @@
 
     .line 843
     .line 844
-    invoke-static {v1}, Lnl;->r(Ljava/lang/Runnable;)V
+    invoke-static {v1}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 845
     .line 846
     .line 847
-    iput-object v4, v0, Lbu2;->j:Ldl6;
+    iput-object v4, v0, Lbu2;->j:Lbn6;
 
     .line 848
     .line 849
@@ -6103,7 +6098,7 @@
 
     .line 860
     .line 861
-    instance-of v2, v1, Lgza;
+    instance-of v2, v1, Lqza;
 
     .line 862
     .line 863
@@ -6111,11 +6106,11 @@
 
     .line 864
     .line 865
-    check-cast v1, Lgza;
+    check-cast v1, Lqza;
 
     .line 866
     .line 867
-    invoke-virtual {v1, v3}, Lgza;->setScaled(Z)V
+    invoke-virtual {v1, v3}, Lqza;->setScaled(Z)V
 
     .line 868
     .line 869
@@ -6124,7 +6119,7 @@
 
     .line 871
     :cond_28
-    instance-of v2, v1, Ldza;
+    instance-of v2, v1, Lnza;
 
     .line 872
     .line 873
@@ -6132,11 +6127,11 @@
 
     .line 874
     .line 875
-    check-cast v1, Ldza;
+    check-cast v1, Lnza;
 
     .line 876
     .line 877
-    invoke-virtual {v1, v3}, Ldza;->setScaled(Z)V
+    invoke-virtual {v1, v3}, Lnza;->setScaled(Z)V
 
     .line 878
     .line 879
@@ -6179,7 +6174,7 @@
     .end array-data
 .end method
 
-.method public final j(Lorg/telegram/tgnet/TLRPC$Document;La5a;Ljava/lang/String;Ljava/lang/String;Lorg/telegram/tgnet/TLRPC$BotInlineResult;IZLjava/lang/Object;Lckb;I)V
+.method public final j(Lorg/telegram/tgnet/TLRPC$Document;Lz5a;Ljava/lang/String;Ljava/lang/String;Lwfb;IZLjava/lang/Object;Ls7e;I)V
     .locals 37
 
     .line 1
@@ -6227,7 +6222,7 @@
 
     .line 22
     .line 23
-    iget-object v9, v1, Lbu2;->y:Lhd;
+    iget-object v9, v1, Lbu2;->y:Lee;
 
     .line 24
     .line 25
@@ -6235,7 +6230,7 @@
 
     .line 26
     .line 27
-    iput-object v6, v1, Lbu2;->c0:Lckb;
+    iput-object v6, v1, Lbu2;->c0:Ls7e;
 
     .line 28
     .line 29
@@ -6254,11 +6249,11 @@
 
     .line 35
     .line 36
-    sget v10, Lgkb;->d6:I
+    sget v10, Lw7e;->X5:I
 
     .line 37
     .line 38
-    invoke-static {v10, v6}, Lgkb;->w0(ILckb;)I
+    invoke-static {v10, v6}, Lw7e;->u0(ILs7e;)I
 
     .line 39
     .line 40
@@ -6266,7 +6261,7 @@
     move-result v10
 
     .line 42
-    invoke-static {v10}, Lnl;->B(I)F
+    invoke-static {v10}, Lgm;->B(I)F
 
     .line 43
     .line 44
@@ -6336,7 +6331,7 @@
 
     .line 73
     .line 74
-    iput-object v9, v14, Lorg/telegram/messenger/ImageReceiver;->p1:Landroid/graphics/ColorFilter;
+    iput-object v9, v14, Lorg/telegram/messenger/ImageReceiver;->r1:Landroid/graphics/ColorFilter;
 
     .line 75
     .line 76
@@ -6351,7 +6346,7 @@
 
     .line 80
     .line 81
-    iget-object v11, v1, Lbu2;->U:Lxt2;
+    iget-object v11, v1, Lbu2;->U:Lyt2;
 
     .line 82
     .line 83
@@ -6382,7 +6377,7 @@
 
     .line 95
     .line 96
-    invoke-static {v7, v10, v12, v9, v12}, Lb84;->x(Ljava/util/ArrayList;IZLorg/telegram/tgnet/TLRPC$PhotoSize;Z)Lorg/telegram/tgnet/TLRPC$PhotoSize;
+    invoke-static {v7, v10, v12, v9, v12}, Lq94;->y(Ljava/util/ArrayList;IZLorg/telegram/tgnet/TLRPC$PhotoSize;Z)Lorg/telegram/tgnet/TLRPC$PhotoSize;
 
     .line 97
     .line 98
@@ -6390,7 +6385,7 @@
     move-result-object v7
 
     .line 100
-    invoke-static {v0}, Lw07;->K0(Lorg/telegram/tgnet/TLRPC$Document;)Lorg/telegram/tgnet/TLRPC$VideoSize;
+    invoke-static {v0}, Lh27;->N0(Lorg/telegram/tgnet/TLRPC$Document;)Lorg/telegram/tgnet/TLRPC$VideoSize;
 
     .line 101
     .line 102
@@ -6401,7 +6396,7 @@
     move-object v10, v15
 
     .line 105
-    invoke-static {v0}, Lvj5;->b(Lorg/telegram/tgnet/TLRPC$Document;)Lvj5;
+    invoke-static {v0}, Lfm5;->b(Lorg/telegram/tgnet/TLRPC$Document;)Lfm5;
 
     .line 106
     .line 107
@@ -6412,7 +6407,7 @@
     const/4 v13, 0x2
 
     .line 110
-    iput-byte v13, v15, Lvj5;->p:B
+    iput-byte v13, v15, Lfm5;->p:B
 
     .line 111
     .line 112
@@ -6420,7 +6415,7 @@
 
     .line 113
     .line 114
-    invoke-static {v9, v0}, Lvj5;->d(Lorg/telegram/tgnet/TLRPC$VideoSize;Lorg/telegram/tgnet/TLRPC$Document;)Lvj5;
+    invoke-static {v9, v0}, Lfm5;->d(Lorg/telegram/tgnet/TLRPC$VideoSize;Lorg/telegram/tgnet/TLRPC$Document;)Lfm5;
 
     .line 115
     .line 116
@@ -6428,7 +6423,7 @@
     move-result-object v17
 
     .line 118
-    invoke-static {v7, v0}, Lvj5;->c(Lorg/telegram/tgnet/TLRPC$PhotoSize;Lorg/telegram/tgnet/TLRPC$Document;)Lvj5;
+    invoke-static {v7, v0}, Lfm5;->c(Lorg/telegram/tgnet/TLRPC$PhotoSize;Lorg/telegram/tgnet/TLRPC$Document;)Lfm5;
 
     .line 119
     .line 120
@@ -6493,7 +6488,7 @@
     move-object v12, v10
 
     .line 151
-    invoke-virtual/range {v14 .. v26}, Lorg/telegram/messenger/ImageReceiver;->Y(Lvj5;Ljava/lang/String;Lvj5;Ljava/lang/String;Lvj5;Ljava/lang/String;Landroid/graphics/drawable/Drawable;JLjava/lang/String;Ljava/lang/Object;I)V
+    invoke-virtual/range {v14 .. v26}, Lorg/telegram/messenger/ImageReceiver;->W(Lfm5;Ljava/lang/String;Lfm5;Ljava/lang/String;Lfm5;Ljava/lang/String;Landroid/graphics/drawable/Drawable;JLjava/lang/String;Ljava/lang/Object;I)V
 
     .line 152
     .line 153
@@ -6506,7 +6501,7 @@
     move-object v12, v10
 
     .line 157
-    invoke-static {v7, v0}, Lvj5;->c(Lorg/telegram/tgnet/TLRPC$PhotoSize;Lorg/telegram/tgnet/TLRPC$Document;)Lvj5;
+    invoke-static {v7, v0}, Lfm5;->c(Lorg/telegram/tgnet/TLRPC$PhotoSize;Lorg/telegram/tgnet/TLRPC$Document;)Lfm5;
 
     .line 158
     .line 159
@@ -6564,7 +6559,7 @@
 
     .line 186
     .line 187
-    invoke-virtual/range {v14 .. v24}, Lorg/telegram/messenger/ImageReceiver;->Z(Lvj5;Ljava/lang/String;Lvj5;Ljava/lang/String;Landroid/graphics/drawable/Drawable;JLjava/lang/String;Ljava/lang/Object;I)V
+    invoke-virtual/range {v14 .. v24}, Lorg/telegram/messenger/ImageReceiver;->X(Lfm5;Ljava/lang/String;Lfm5;Ljava/lang/String;Landroid/graphics/drawable/Drawable;JLjava/lang/String;Ljava/lang/Object;I)V
 
     .line 188
     .line 189
@@ -6581,7 +6576,7 @@
 
     .line 194
     .line 195
-    iget-object v7, v4, Lorg/telegram/tgnet/TLRPC$BotInlineResult;->content:Lorg/telegram/tgnet/TLRPC$WebDocument;
+    iget-object v7, v4, Lwfb;->content:Lxqc;
 
     .line 196
     .line 197
@@ -6589,11 +6584,11 @@
 
     .line 198
     .line 199
-    iget-object v7, v4, Lorg/telegram/tgnet/TLRPC$BotInlineResult;->thumb:Lorg/telegram/tgnet/TLRPC$WebDocument;
+    iget-object v7, v4, Lwfb;->thumb:Lxqc;
 
     .line 200
     .line 201
-    instance-of v9, v7, Lorg/telegram/tgnet/TLRPC$TL_webDocument;
+    instance-of v9, v7, Lyqc;
 
     .line 202
     .line 203
@@ -6605,7 +6600,7 @@
 
     .line 206
     .line 207
-    iget-object v7, v7, Lorg/telegram/tgnet/TLRPC$WebDocument;->mime_type:Ljava/lang/String;
+    iget-object v7, v7, Lxqc;->mime_type:Ljava/lang/String;
 
     .line 208
     .line 209
@@ -6621,11 +6616,11 @@
 
     .line 214
     .line 215
-    iget-object v7, v4, Lorg/telegram/tgnet/TLRPC$BotInlineResult;->content:Lorg/telegram/tgnet/TLRPC$WebDocument;
+    iget-object v7, v4, Lwfb;->content:Lxqc;
 
     .line 216
     .line 217
-    invoke-static {v7}, Lguc;->c(Lorg/telegram/tgnet/TLRPC$WebDocument;)Lguc;
+    invoke-static {v7}, Ljjf;->c(Lxqc;)Ljjf;
 
     .line 218
     .line 219
@@ -6633,7 +6628,7 @@
     move-result-object v7
 
     .line 221
-    invoke-static {v7}, Lvj5;->p(Lguc;)Lvj5;
+    invoke-static {v7}, Lfm5;->p(Ljjf;)Lfm5;
 
     .line 222
     .line 223
@@ -6641,11 +6636,11 @@
     move-result-object v15
 
     .line 225
-    iget-object v7, v4, Lorg/telegram/tgnet/TLRPC$BotInlineResult;->thumb:Lorg/telegram/tgnet/TLRPC$WebDocument;
+    iget-object v7, v4, Lwfb;->thumb:Lxqc;
 
     .line 226
     .line 227
-    invoke-static {v7}, Lguc;->c(Lorg/telegram/tgnet/TLRPC$WebDocument;)Lguc;
+    invoke-static {v7}, Ljjf;->c(Lxqc;)Ljjf;
 
     .line 228
     .line 229
@@ -6653,7 +6648,7 @@
     move-result-object v7
 
     .line 231
-    invoke-static {v7}, Lvj5;->p(Lguc;)Lvj5;
+    invoke-static {v7}, Lfm5;->p(Ljjf;)Lfm5;
 
     .line 232
     .line 233
@@ -6661,11 +6656,11 @@
     move-result-object v17
 
     .line 235
-    iget-object v7, v4, Lorg/telegram/tgnet/TLRPC$BotInlineResult;->thumb:Lorg/telegram/tgnet/TLRPC$WebDocument;
+    iget-object v7, v4, Lwfb;->thumb:Lxqc;
 
     .line 236
     .line 237
-    invoke-static {v7}, Lguc;->c(Lorg/telegram/tgnet/TLRPC$WebDocument;)Lguc;
+    invoke-static {v7}, Ljjf;->c(Lxqc;)Ljjf;
 
     .line 238
     .line 239
@@ -6673,7 +6668,7 @@
     move-result-object v7
 
     .line 241
-    invoke-static {v7}, Lvj5;->p(Lguc;)Lvj5;
+    invoke-static {v7}, Lfm5;->p(Ljjf;)Lfm5;
 
     .line 242
     .line 243
@@ -6681,11 +6676,11 @@
     move-result-object v19
 
     .line 245
-    iget-object v7, v4, Lorg/telegram/tgnet/TLRPC$BotInlineResult;->content:Lorg/telegram/tgnet/TLRPC$WebDocument;
+    iget-object v7, v4, Lwfb;->content:Lxqc;
 
     .line 246
     .line 247
-    iget v7, v7, Lorg/telegram/tgnet/TLRPC$WebDocument;->size:I
+    iget v7, v7, Lxqc;->size:I
 
     .line 248
     .line 249
@@ -6742,7 +6737,7 @@
 
     .line 275
     .line 276
-    invoke-virtual/range {v14 .. v26}, Lorg/telegram/messenger/ImageReceiver;->Y(Lvj5;Ljava/lang/String;Lvj5;Ljava/lang/String;Lvj5;Ljava/lang/String;Landroid/graphics/drawable/Drawable;JLjava/lang/String;Ljava/lang/Object;I)V
+    invoke-virtual/range {v14 .. v26}, Lorg/telegram/messenger/ImageReceiver;->W(Lfm5;Ljava/lang/String;Lfm5;Ljava/lang/String;Lfm5;Ljava/lang/String;Landroid/graphics/drawable/Drawable;JLjava/lang/String;Ljava/lang/Object;I)V
 
     .line 277
     .line 278
@@ -6751,11 +6746,11 @@
 
     .line 280
     :cond_4
-    iget-object v7, v4, Lorg/telegram/tgnet/TLRPC$BotInlineResult;->content:Lorg/telegram/tgnet/TLRPC$WebDocument;
+    iget-object v7, v4, Lwfb;->content:Lxqc;
 
     .line 281
     .line 282
-    invoke-static {v7}, Lguc;->c(Lorg/telegram/tgnet/TLRPC$WebDocument;)Lguc;
+    invoke-static {v7}, Ljjf;->c(Lxqc;)Ljjf;
 
     .line 283
     .line 284
@@ -6763,7 +6758,7 @@
     move-result-object v7
 
     .line 286
-    invoke-static {v7}, Lvj5;->p(Lguc;)Lvj5;
+    invoke-static {v7}, Lfm5;->p(Ljjf;)Lfm5;
 
     .line 287
     .line 288
@@ -6771,11 +6766,11 @@
     move-result-object v15
 
     .line 290
-    iget-object v7, v4, Lorg/telegram/tgnet/TLRPC$BotInlineResult;->thumb:Lorg/telegram/tgnet/TLRPC$WebDocument;
+    iget-object v7, v4, Lwfb;->thumb:Lxqc;
 
     .line 291
     .line 292
-    invoke-static {v7}, Lguc;->c(Lorg/telegram/tgnet/TLRPC$WebDocument;)Lguc;
+    invoke-static {v7}, Ljjf;->c(Lxqc;)Ljjf;
 
     .line 293
     .line 294
@@ -6783,7 +6778,7 @@
     move-result-object v7
 
     .line 296
-    invoke-static {v7}, Lvj5;->p(Lguc;)Lvj5;
+    invoke-static {v7}, Lfm5;->p(Ljjf;)Lfm5;
 
     .line 297
     .line 298
@@ -6791,11 +6786,11 @@
     move-result-object v17
 
     .line 300
-    iget-object v7, v4, Lorg/telegram/tgnet/TLRPC$BotInlineResult;->content:Lorg/telegram/tgnet/TLRPC$WebDocument;
+    iget-object v7, v4, Lwfb;->content:Lxqc;
 
     .line 301
     .line 302
-    iget v7, v7, Lorg/telegram/tgnet/TLRPC$WebDocument;->size:I
+    iget v7, v7, Lxqc;->size:I
 
     .line 303
     .line 304
@@ -6848,13 +6843,13 @@
 
     .line 328
     .line 329
-    invoke-virtual/range {v14 .. v24}, Lorg/telegram/messenger/ImageReceiver;->Z(Lvj5;Ljava/lang/String;Lvj5;Ljava/lang/String;Landroid/graphics/drawable/Drawable;JLjava/lang/String;Ljava/lang/Object;I)V
+    invoke-virtual/range {v14 .. v24}, Lorg/telegram/messenger/ImageReceiver;->X(Lfm5;Ljava/lang/String;Lfm5;Ljava/lang/String;Landroid/graphics/drawable/Drawable;JLjava/lang/String;Ljava/lang/Object;I)V
 
     .line 330
     .line 331
     .line 332
     :goto_2
-    invoke-static {v11}, Lnl;->r(Ljava/lang/Runnable;)V
+    invoke-static {v11}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 333
     .line 334
@@ -6863,7 +6858,7 @@
 
     .line 336
     .line 337
-    invoke-static {v11, v9, v10}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    invoke-static {v11, v9, v10}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 338
     .line 339
@@ -6923,7 +6918,7 @@
 
     .line 364
     .line 365
-    invoke-static {v15}, Lnl;->M(F)I
+    invoke-static {v15}, Lgm;->M(F)I
 
     .line 366
     .line 367
@@ -7020,7 +7015,7 @@
 
     .line 411
     .line 412
-    iget-object v9, v9, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->stickerset:Lorg/telegram/tgnet/TLRPC$InputStickerSet;
+    iget-object v9, v9, Lorg/telegram/tgnet/TLRPC$DocumentAttribute;->stickerset:Lowb;
 
     .line 413
     .line 414
@@ -7071,7 +7066,7 @@
     const/4 v14, 0x0
 
     .line 434
-    invoke-static {v3, v10, v14, v12, v14}, Lxq3;->m(Ljava/lang/CharSequence;Landroid/graphics/Paint$FontMetricsInt;Z[II)Ljava/lang/CharSequence;
+    invoke-static {v3, v10, v14, v12, v14}, Lts3;->m(Ljava/lang/CharSequence;Landroid/graphics/Paint$FontMetricsInt;Z[II)Ljava/lang/CharSequence;
 
     .line 435
     .line 436
@@ -7083,7 +7078,7 @@
 
     .line 439
     .line 440
-    invoke-static/range {v25 .. v25}, Lnl;->M(F)I
+    invoke-static/range {v25 .. v25}, Lgm;->M(F)I
 
     .line 441
     .line 442
@@ -7106,7 +7101,7 @@
     move-result-object v3
 
     .line 451
-    invoke-static {v3, v13, v15}, Lnl;->I2(Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v3, v13, v15}, Lgm;->L2(Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     .line 452
     .line 453
@@ -7122,7 +7117,7 @@
 
     .line 458
     .line 459
-    invoke-static/range {v25 .. v25}, Lnl;->M(F)I
+    invoke-static/range {v25 .. v25}, Lgm;->M(F)I
 
     .line 460
     .line 461
@@ -7190,7 +7185,7 @@
 
     .line 490
     :cond_d
-    invoke-static {v11}, Lnl;->r(Ljava/lang/Runnable;)V
+    invoke-static {v11}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 491
     .line 492
@@ -7214,7 +7209,7 @@
     .line 499
     .line 500
     :goto_6
-    invoke-static {v11, v14, v15}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    invoke-static {v11, v14, v15}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 501
     .line 502
@@ -7224,7 +7219,7 @@
 
     .line 504
     .line 505
-    invoke-static {v3}, Lho6;->d0(I)Lho6;
+    invoke-static {v3}, Ldq6;->e0(I)Ldq6;
 
     .line 506
     .line 507
@@ -7235,7 +7230,7 @@
     const/4 v15, 0x1
 
     .line 510
-    invoke-virtual {v3, v9, v15}, Lho6;->n0(Lorg/telegram/tgnet/TLRPC$InputStickerSet;Z)Lorg/telegram/tgnet/TLRPC$TL_messages_stickerSet;
+    invoke-virtual {v3, v9, v15}, Ldq6;->o0(Lowb;Z)Lorg/telegram/tgnet/TLRPC$TL_messages_stickerSet;
 
     .line 511
     .line 512
@@ -7267,7 +7262,7 @@
 
     .line 525
     :cond_f
-    iput-object v9, v1, Lbu2;->a0:Lorg/telegram/tgnet/TLRPC$InputStickerSet;
+    iput-object v9, v1, Lbu2;->a0:Lowb;
 
     .line 526
     .line 527
@@ -7285,7 +7280,7 @@
     const/4 v14, 0x0
 
     .line 533
-    invoke-static {v3, v7, v14, v12, v14}, Lb84;->x(Ljava/util/ArrayList;IZLorg/telegram/tgnet/TLRPC$PhotoSize;Z)Lorg/telegram/tgnet/TLRPC$PhotoSize;
+    invoke-static {v3, v7, v14, v12, v14}, Lq94;->y(Ljava/util/ArrayList;IZLorg/telegram/tgnet/TLRPC$PhotoSize;Z)Lorg/telegram/tgnet/TLRPC$PhotoSize;
 
     .line 534
     .line 535
@@ -7293,7 +7288,7 @@
     move-result-object v3
 
     .line 537
-    invoke-static {v0}, Lw07;->O4(Lorg/telegram/tgnet/TLRPC$Document;)Z
+    invoke-static {v0}, Lh27;->b5(Lorg/telegram/tgnet/TLRPC$Document;)Z
 
     .line 538
     .line 539
@@ -7305,7 +7300,7 @@
 
     .line 542
     .line 543
-    invoke-static {v0}, Lvj5;->b(Lorg/telegram/tgnet/TLRPC$Document;)Lvj5;
+    invoke-static {v0}, Lfm5;->b(Lorg/telegram/tgnet/TLRPC$Document;)Lfm5;
 
     .line 544
     .line 545
@@ -7313,7 +7308,7 @@
     move-result-object v15
 
     .line 547
-    invoke-static {v3, v0}, Lvj5;->c(Lorg/telegram/tgnet/TLRPC$PhotoSize;Lorg/telegram/tgnet/TLRPC$Document;)Lvj5;
+    invoke-static {v3, v0}, Lfm5;->c(Lorg/telegram/tgnet/TLRPC$PhotoSize;Lorg/telegram/tgnet/TLRPC$Document;)Lfm5;
 
     .line 548
     .line 549
@@ -7321,7 +7316,7 @@
     move-result-object v17
 
     .line 551
-    iget-object v3, v1, Lbu2;->a0:Lorg/telegram/tgnet/TLRPC$InputStickerSet;
+    iget-object v3, v1, Lbu2;->a0:Lowb;
 
     .line 552
     .line 553
@@ -7357,7 +7352,7 @@
 
     .line 568
     .line 569
-    invoke-virtual/range {v14 .. v24}, Lorg/telegram/messenger/ImageReceiver;->Z(Lvj5;Ljava/lang/String;Lvj5;Ljava/lang/String;Landroid/graphics/drawable/Drawable;JLjava/lang/String;Ljava/lang/Object;I)V
+    invoke-virtual/range {v14 .. v24}, Lorg/telegram/messenger/ImageReceiver;->X(Lfm5;Ljava/lang/String;Lfm5;Ljava/lang/String;Landroid/graphics/drawable/Drawable;JLjava/lang/String;Ljava/lang/Object;I)V
 
     .line 570
     .line 571
@@ -7375,7 +7370,7 @@
 
     .line 576
     .line 577
-    invoke-static {v0}, Lvj5;->b(Lorg/telegram/tgnet/TLRPC$Document;)Lvj5;
+    invoke-static {v0}, Lfm5;->b(Lorg/telegram/tgnet/TLRPC$Document;)Lfm5;
 
     .line 578
     .line 579
@@ -7383,7 +7378,7 @@
     move-result-object v15
 
     .line 581
-    invoke-static {v3, v0}, Lvj5;->c(Lorg/telegram/tgnet/TLRPC$PhotoSize;Lorg/telegram/tgnet/TLRPC$Document;)Lvj5;
+    invoke-static {v3, v0}, Lfm5;->c(Lorg/telegram/tgnet/TLRPC$PhotoSize;Lorg/telegram/tgnet/TLRPC$Document;)Lfm5;
 
     .line 582
     .line 583
@@ -7391,7 +7386,7 @@
     move-result-object v17
 
     .line 585
-    iget-object v3, v1, Lbu2;->a0:Lorg/telegram/tgnet/TLRPC$InputStickerSet;
+    iget-object v3, v1, Lbu2;->a0:Lowb;
 
     .line 586
     .line 587
@@ -7415,12 +7410,12 @@
 
     .line 596
     .line 597
-    invoke-virtual/range {v14 .. v21}, Lorg/telegram/messenger/ImageReceiver;->b0(Lvj5;Ljava/lang/String;Lvj5;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;I)V
+    invoke-virtual/range {v14 .. v21}, Lorg/telegram/messenger/ImageReceiver;->Z(Lfm5;Ljava/lang/String;Lfm5;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;I)V
 
     .line 598
     .line 599
     .line 600
-    invoke-static {v0}, Lw07;->X3(Lorg/telegram/tgnet/TLRPC$Document;)Z
+    invoke-static {v0}, Lh27;->j4(Lorg/telegram/tgnet/TLRPC$Document;)Z
 
     .line 601
     .line 602
@@ -7439,7 +7434,7 @@
 
     .line 608
     .line 609
-    invoke-static {v0}, Lw07;->G1(Lorg/telegram/tgnet/TLRPC$Document;)Lorg/telegram/tgnet/TLRPC$VideoSize;
+    invoke-static {v0}, Lh27;->K1(Lorg/telegram/tgnet/TLRPC$Document;)Lorg/telegram/tgnet/TLRPC$VideoSize;
 
     .line 610
     .line 611
@@ -7447,7 +7442,7 @@
     move-result-object v3
 
     .line 613
-    invoke-static {v3, v0}, Lvj5;->d(Lorg/telegram/tgnet/TLRPC$VideoSize;Lorg/telegram/tgnet/TLRPC$Document;)Lvj5;
+    invoke-static {v3, v0}, Lfm5;->d(Lorg/telegram/tgnet/TLRPC$VideoSize;Lorg/telegram/tgnet/TLRPC$Document;)Lfm5;
 
     .line 614
     .line 615
@@ -7455,7 +7450,7 @@
     move-result-object v16
 
     .line 617
-    iget-object v3, v1, Lbu2;->a0:Lorg/telegram/tgnet/TLRPC$InputStickerSet;
+    iget-object v3, v1, Lbu2;->a0:Lowb;
 
     .line 618
     .line 619
@@ -7487,7 +7482,7 @@
 
     .line 632
     .line 633
-    invoke-virtual/range {v15 .. v22}, Lorg/telegram/messenger/ImageReceiver;->b0(Lvj5;Ljava/lang/String;Lvj5;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;I)V
+    invoke-virtual/range {v15 .. v22}, Lorg/telegram/messenger/ImageReceiver;->Z(Lfm5;Ljava/lang/String;Lfm5;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;I)V
 
     .line 634
     .line 635
@@ -7496,7 +7491,7 @@
 
     .line 637
     :goto_8
-    invoke-static {v0}, Lw07;->C4(Lorg/telegram/tgnet/TLRPC$Document;)Z
+    invoke-static {v0}, Lh27;->O4(Lorg/telegram/tgnet/TLRPC$Document;)Z
 
     .line 638
     .line 639
@@ -7508,7 +7503,7 @@
 
     .line 642
     .line 643
-    invoke-static {v6}, Lgkb;->n0(Lckb;)Landroid/graphics/ColorFilter;
+    invoke-static {v6}, Lw7e;->m0(Ls7e;)Landroid/graphics/ColorFilter;
 
     .line 644
     .line 645
@@ -7516,7 +7511,7 @@
     move-result-object v3
 
     .line 647
-    iput-object v3, v14, Lorg/telegram/messenger/ImageReceiver;->p1:Landroid/graphics/ColorFilter;
+    iput-object v3, v14, Lorg/telegram/messenger/ImageReceiver;->r1:Landroid/graphics/ColorFilter;
 
     .line 648
     .line 649
@@ -7611,7 +7606,7 @@
     const/4 v11, 0x0
 
     .line 692
-    invoke-static {v3, v7, v11, v9, v11}, Lxq3;->m(Ljava/lang/CharSequence;Landroid/graphics/Paint$FontMetricsInt;Z[II)Ljava/lang/CharSequence;
+    invoke-static {v3, v7, v11, v9, v11}, Lts3;->m(Ljava/lang/CharSequence;Landroid/graphics/Paint$FontMetricsInt;Z[II)Ljava/lang/CharSequence;
 
     .line 693
     .line 694
@@ -7623,7 +7618,7 @@
 
     .line 697
     .line 698
-    invoke-static/range {v25 .. v25}, Lnl;->M(F)I
+    invoke-static/range {v25 .. v25}, Lgm;->M(F)I
 
     .line 699
     .line 700
@@ -7646,7 +7641,7 @@
     move-result-object v3
 
     .line 709
-    invoke-static {v3, v13, v10}, Lnl;->I2(Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v3, v13, v10}, Lgm;->L2(Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     .line 710
     .line 711
@@ -7662,7 +7657,7 @@
 
     .line 716
     .line 717
-    invoke-static/range {v25 .. v25}, Lnl;->M(F)I
+    invoke-static/range {v25 .. v25}, Lgm;->M(F)I
 
     .line 718
     .line 719
@@ -7715,11 +7710,11 @@
 
     .line 741
     .line 742
-    iget-object v15, v2, La5a;->a:Ljava/lang/String;
+    iget-object v15, v2, Lz5a;->a:Ljava/lang/String;
 
     .line 743
     .line 744
-    iget-boolean v9, v2, La5a;->e:Z
+    iget-boolean v9, v2, Lz5a;->e:Z
 
     .line 745
     .line 746
@@ -7756,12 +7751,12 @@
 
     .line 760
     .line 761
-    invoke-virtual/range {v14 .. v20}, Lorg/telegram/messenger/ImageReceiver;->e0(Ljava/lang/String;Ljava/lang/String;Landroid/graphics/drawable/Drawable;Ljava/lang/String;J)V
+    invoke-virtual/range {v14 .. v20}, Lorg/telegram/messenger/ImageReceiver;->c0(Ljava/lang/String;Ljava/lang/String;Landroid/graphics/drawable/Drawable;Ljava/lang/String;J)V
 
     .line 762
     .line 763
     .line 764
-    iget-object v9, v2, La5a;->g:Lsac;
+    iget-object v9, v2, Lz5a;->g:Lrye;
 
     .line 765
     .line 766
@@ -7769,7 +7764,7 @@
 
     .line 767
     .line 768
-    iget-object v9, v1, Lbu2;->C:Ldv7;
+    iget-object v9, v1, Lbu2;->C:Llx7;
 
     .line 769
     .line 770
@@ -7777,11 +7772,11 @@
 
     .line 771
     .line 772
-    new-instance v9, Ldv7;
+    new-instance v9, Llx7;
 
     .line 773
     .line 774
-    iget-object v15, v1, Lbu2;->z:Lfu;
+    iget-object v15, v1, Lbu2;->z:Lfx9;
 
     .line 775
     .line 776
@@ -7793,16 +7788,16 @@
     move-result-object v15
 
     .line 780
-    invoke-direct {v9, v15}, Ldv7;-><init>(Landroid/content/Context;)V
+    invoke-direct {v9, v15}, Llx7;-><init>(Landroid/content/Context;)V
 
     .line 781
     .line 782
     .line 783
-    iput-object v9, v1, Lbu2;->C:Ldv7;
+    iput-object v9, v1, Lbu2;->C:Llx7;
 
     .line 784
     .line 785
-    iget-object v15, v1, Lbu2;->z:Lfu;
+    iget-object v15, v1, Lbu2;->z:Lfx9;
 
     .line 786
     .line 787
@@ -7845,15 +7840,15 @@
     .line 805
     .line 806
     :goto_b
-    iget-object v9, v1, Lbu2;->C:Ldv7;
+    iget-object v9, v1, Lbu2;->C:Llx7;
 
     .line 807
     .line 808
-    iget-object v12, v2, La5a;->g:Lsac;
+    iget-object v12, v2, Lz5a;->g:Lrye;
 
     .line 809
     .line 810
-    iget-object v12, v12, Lsac;->G:Ljava/util/ArrayList;
+    iget-object v12, v12, Lrye;->H:Ljava/util/ArrayList;
 
     .line 811
     .line 812
@@ -7863,7 +7858,7 @@
     const/4 v15, 0x1
 
     .line 814
-    invoke-virtual {v9, v12, v15, v15, v14}, Ldv7;->b(Ljava/util/ArrayList;ZZZ)V
+    invoke-virtual {v9, v12, v15, v15, v14}, Llx7;->b(Ljava/util/ArrayList;ZZZ)V
 
     .line 815
     .line 816
@@ -7903,7 +7898,7 @@
     const/4 v12, 0x0
 
     .line 832
-    invoke-static {v3, v9, v14, v12, v14}, Lxq3;->m(Ljava/lang/CharSequence;Landroid/graphics/Paint$FontMetricsInt;Z[II)Ljava/lang/CharSequence;
+    invoke-static {v3, v9, v14, v12, v14}, Lts3;->m(Ljava/lang/CharSequence;Landroid/graphics/Paint$FontMetricsInt;Z[II)Ljava/lang/CharSequence;
 
     .line 833
     .line 834
@@ -7915,7 +7910,7 @@
 
     .line 837
     .line 838
-    invoke-static/range {v25 .. v25}, Lnl;->M(F)I
+    invoke-static/range {v25 .. v25}, Lgm;->M(F)I
 
     .line 839
     .line 840
@@ -7938,7 +7933,7 @@
     move-result-object v3
 
     .line 849
-    invoke-static {v3, v13, v10}, Lnl;->I2(Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
+    invoke-static {v3, v13, v10}, Lgm;->L2(Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/String;)Landroid/text/SpannableStringBuilder;
 
     .line 850
     .line 851
@@ -7954,7 +7949,7 @@
 
     .line 856
     .line 857
-    invoke-static/range {v25 .. v25}, Lnl;->M(F)I
+    invoke-static/range {v25 .. v25}, Lgm;->M(F)I
 
     .line 858
     .line 859
@@ -8001,7 +7996,7 @@
     .line 879
     .line 880
     .line 881
-    invoke-static {v11}, Lnl;->r(Ljava/lang/Runnable;)V
+    invoke-static {v11}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 882
     .line 883
@@ -8022,13 +8017,13 @@
     .line 889
     .line 890
     :goto_d
-    invoke-static {v11, v9, v10}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    invoke-static {v11, v9, v10}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 891
     .line 892
     .line 893
     :goto_e
-    invoke-virtual/range {v18 .. v18}, Lorg/telegram/messenger/ImageReceiver;->y()Lhz8;
+    invoke-virtual/range {v18 .. v18}, Lorg/telegram/messenger/ImageReceiver;->x()Lu09;
 
     .line 894
     .line 895
@@ -8040,7 +8035,7 @@
 
     .line 898
     .line 899
-    invoke-virtual/range {v18 .. v18}, Lorg/telegram/messenger/ImageReceiver;->y()Lhz8;
+    invoke-virtual/range {v18 .. v18}, Lorg/telegram/messenger/ImageReceiver;->x()Lu09;
 
     .line 900
     .line 901
@@ -8051,7 +8046,7 @@
     const/4 v14, 0x0
 
     .line 904
-    invoke-virtual {v3, v14}, Lhz8;->I(I)V
+    invoke-virtual {v3, v14}, Lu09;->I(I)V
 
     .line 905
     .line 906
@@ -8072,7 +8067,7 @@
 
     .line 912
     .line 913
-    invoke-virtual/range {v28 .. v28}, Lorg/telegram/messenger/ImageReceiver;->y()Lhz8;
+    invoke-virtual/range {v28 .. v28}, Lorg/telegram/messenger/ImageReceiver;->x()Lu09;
 
     .line 914
     .line 915
@@ -8084,7 +8079,7 @@
 
     .line 918
     .line 919
-    invoke-virtual/range {v28 .. v28}, Lorg/telegram/messenger/ImageReceiver;->y()Lhz8;
+    invoke-virtual/range {v28 .. v28}, Lorg/telegram/messenger/ImageReceiver;->x()Lu09;
 
     .line 920
     .line 921
@@ -8092,7 +8087,7 @@
     move-result-object v3
 
     .line 923
-    invoke-virtual {v3, v14}, Lhz8;->I(I)V
+    invoke-virtual {v3, v14}, Lu09;->I(I)V
 
     .line 924
     .line 925
@@ -8106,7 +8101,7 @@
 
     .line 929
     .line 930
-    iput-object v2, v1, Lbu2;->X:La5a;
+    iput-object v2, v1, Lbu2;->X:Lz5a;
 
     .line 931
     .line 932
@@ -8118,7 +8113,7 @@
 
     .line 935
     .line 936
-    iput-object v4, v1, Lbu2;->Z:Lorg/telegram/tgnet/TLRPC$BotInlineResult;
+    iput-object v4, v1, Lbu2;->Z:Lwfb;
 
     .line 937
     .line 938
@@ -8130,11 +8125,11 @@
 
     .line 941
     .line 942
-    iput-object v6, v1, Lbu2;->c0:Lckb;
+    iput-object v6, v1, Lbu2;->c0:Ls7e;
 
     .line 943
     .line 944
-    iget-object v0, v1, Lbu2;->z:Lfu;
+    iget-object v0, v1, Lbu2;->z:Lfx9;
 
     .line 945
     .line 946
@@ -8155,13 +8150,13 @@
 
     .line 954
     .line 955
-    invoke-static {v0}, Lnl;->g2(Landroid/app/Activity;)V
+    invoke-static {v0}, Lgm;->i2(Landroid/app/Activity;)V
 
     .line 956
     .line 957
     .line 958
     :try_start_0
-    iget-object v0, v1, Lbu2;->y:Lhd;
+    iget-object v0, v1, Lbu2;->y:Lee;
 
     .line 959
     .line 960
@@ -8193,7 +8188,7 @@
 
     .line 973
     .line 974
-    iget-object v2, v1, Lbu2;->y:Lhd;
+    iget-object v2, v1, Lbu2;->y:Lee;
 
     .line 975
     .line 976
@@ -8211,7 +8206,7 @@
     move-exception v0
 
     .line 981
-    invoke-static {v0}, Lf84;->g(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lu94;->g(Ljava/lang/Throwable;)V
 
     .line 982
     .line 983
@@ -8234,7 +8229,7 @@
 
     .line 991
     .line 992
-    iget-object v2, v1, Lbu2;->y:Lhd;
+    iget-object v2, v1, Lbu2;->y:Lee;
 
     .line 993
     .line 994
@@ -8294,7 +8289,7 @@
 
     .line 1021
     .line 1022
-    invoke-static {}, Lzk7;->e()Lzk7;
+    invoke-static {}, Lxm7;->e()Lxm7;
 
     .line 1023
     .line 1024
@@ -8329,11 +8324,11 @@
 
     .line 1038
     .line 1039
-    sget v1, Lzk7;->k1:I
+    sget v1, Lxm7;->k1:I
 
     .line 1040
     .line 1041
-    invoke-virtual {v0, v1, v2}, Lzk7;->k(I[Ljava/lang/Object;)V
+    invoke-virtual {v0, v1, v2}, Lxm7;->k(I[Ljava/lang/Object;)V
 
     .line 1042
     .line 1043
@@ -8346,7 +8341,7 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lbu2;->j:Ldl6;
+    iget-object v0, p0, Lbu2;->j:Lbn6;
 
     .line 2
     .line 3
@@ -8357,12 +8352,12 @@
 
     .line 5
     .line 6
-    invoke-static {v0}, Lnl;->r(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 7
     .line 8
     .line 9
-    iput-object v1, p0, Lbu2;->j:Ldl6;
+    iput-object v1, p0, Lbu2;->j:Lbn6;
 
     .line 10
     .line 11
@@ -8375,7 +8370,7 @@
 
     .line 14
     .line 15
-    instance-of v2, v0, Lgza;
+    instance-of v2, v0, Lqza;
 
     .line 16
     .line 17
@@ -8386,11 +8381,11 @@
 
     .line 19
     .line 20
-    check-cast v0, Lgza;
+    check-cast v0, Lqza;
 
     .line 21
     .line 22
-    invoke-virtual {v0, v3}, Lgza;->setScaled(Z)V
+    invoke-virtual {v0, v3}, Lqza;->setScaled(Z)V
 
     .line 23
     .line 24
@@ -8399,7 +8394,7 @@
 
     .line 26
     :cond_1
-    instance-of v2, v0, Ldza;
+    instance-of v2, v0, Lnza;
 
     .line 27
     .line 28
@@ -8407,11 +8402,11 @@
 
     .line 29
     .line 30
-    check-cast v0, Ldza;
+    check-cast v0, Lnza;
 
     .line 31
     .line 32
-    invoke-virtual {v0, v3}, Ldza;->setScaled(Z)V
+    invoke-virtual {v0, v3}, Lnza;->setScaled(Z)V
 
     .line 33
     .line 34
@@ -8459,7 +8454,7 @@
 
     .line 4
     .line 5
-    invoke-interface {p1}, Lzt2;->j()Z
+    invoke-interface {p1}, Lzt2;->r()Z
 
     .line 6
     .line 7
@@ -8475,7 +8470,7 @@
 
     .line 12
     .line 13
-    invoke-interface {p1}, Lzt2;->o()Z
+    invoke-interface {p1}, Lzt2;->I()Z
 
     .line 14
     .line 15
@@ -8495,7 +8490,7 @@
     .locals 7
 
     .line 1
-    sget v0, Le7c;->t0:I
+    sget v0, Lsue;->w0:I
 
     .line 2
     .line 3
@@ -8516,7 +8511,7 @@
     .line 10
     .line 11
     .line 12
-    invoke-virtual {v1, v0}, Lorg/telegram/messenger/ImageReceiver;->m0(I)V
+    invoke-virtual {v1, v0}, Lorg/telegram/messenger/ImageReceiver;->k0(I)V
 
     .line 13
     .line 14
@@ -8533,7 +8528,7 @@
 
     .line 20
     .line 21
-    invoke-virtual {v3, v0}, Lorg/telegram/messenger/ImageReceiver;->m0(I)V
+    invoke-virtual {v3, v0}, Lorg/telegram/messenger/ImageReceiver;->k0(I)V
 
     .line 22
     .line 23
@@ -8562,7 +8557,7 @@
     move-result-object v0
 
     .line 35
-    const v2, 0x7f08075c
+    const v2, 0x7f080763
 
     .line 36
     .line 37
@@ -8579,69 +8574,69 @@
 
     .line 43
     .line 44
-    new-instance v0, Lhd;
+    new-instance v0, Lee;
 
     .line 45
     .line 46
-    const/16 v2, 0x10
+    const/16 v2, 0x11
 
     .line 47
     .line 48
-    invoke-direct {v0, v2, p1, p0}, Lhd;-><init>(BLandroid/content/Context;Ljava/lang/Object;)V
+    invoke-direct {v0, v2, p1, p0}, Lee;-><init>(BLandroid/content/Context;Ljava/lang/Object;)V
 
     .line 49
     .line 50
     .line 51
-    iput-object v0, p0, Lbu2;->y:Lhd;
+    iput-object v0, p0, Lbu2;->y:Lee;
 
     .line 52
     .line 53
-    new-instance v0, Lcfc;
+    new-instance v0, Lk4f;
 
     .line 54
     .line 55
-    iget-object v2, p0, Lbu2;->y:Lhd;
+    iget-object v2, p0, Lbu2;->y:Lee;
 
     .line 56
     .line 57
-    invoke-direct {v0, v2}, Lcfc;-><init>(Landroid/view/View;)V
+    invoke-direct {v0, v2}, Lk4f;-><init>(Landroid/view/View;)V
 
     .line 58
     .line 59
     .line 60
-    iget-object v2, p0, Lbu2;->y:Lhd;
+    iget-object v2, p0, Lbu2;->y:Lee;
 
     .line 61
     .line 62
-    iget-object v4, p0, Lbu2;->t:Lpi0;
+    iget-object v4, p0, Lbu2;->t:Lpj0;
 
     .line 63
     .line 64
-    iput-object v0, v4, Lpi0;->h:Lcfc;
+    iput-object v0, v4, Lpj0;->h:Lk4f;
 
     .line 65
     .line 66
-    iput-object v2, v4, Lpi0;->i:Landroid/view/ViewGroup;
+    iput-object v2, v4, Lpj0;->i:Landroid/view/ViewGroup;
 
     .line 67
     .line 68
-    new-instance v0, Lv59;
+    new-instance v0, La79;
 
     .line 69
     .line 70
     const/4 v2, 0x0
 
     .line 71
-    invoke-direct {v0, v2, v2}, Lv59;-><init>(IZ)V
+    invoke-direct {v0, v2, v2}, La79;-><init>(IZ)V
 
     .line 72
     .line 73
     .line 74
-    iput-object v0, v4, Lpi0;->g:Lv59;
+    iput-object v0, v4, Lpj0;->g:La79;
 
     .line 75
     .line 76
-    iget-object v0, p0, Lbu2;->y:Lhd;
+    iget-object v0, p0, Lbu2;->y:Lee;
 
     .line 77
     .line 78
@@ -8653,7 +8648,7 @@
     .line 80
     .line 81
     .line 82
-    iget-object v0, p0, Lbu2;->y:Lhd;
+    iget-object v0, p0, Lbu2;->y:Lee;
 
     .line 83
     .line 84
@@ -8662,7 +8657,7 @@
     .line 85
     .line 86
     .line 87
-    iget-object v0, p0, Lbu2;->y:Lhd;
+    iget-object v0, p0, Lbu2;->y:Lee;
 
     .line 88
     .line 89
@@ -8675,38 +8670,38 @@
     .line 92
     .line 93
     .line 94
-    iget-object v0, p0, Lbu2;->y:Lhd;
+    iget-object v0, p0, Lbu2;->y:Lee;
 
     .line 95
     .line 96
-    new-instance v5, Lnt2;
+    new-instance v5, Lot2;
 
     .line 97
     .line 98
-    invoke-direct {v5, p0}, Lnt2;-><init>(Lbu2;)V
+    invoke-direct {v5, p0}, Lot2;-><init>(Lbu2;)V
 
     .line 99
     .line 100
     .line 101
-    sget-object v6, Lmdc;->a:Ljava/util/WeakHashMap;
+    sget-object v6, Lu2f;->a:Ljava/util/WeakHashMap;
 
     .line 102
     .line 103
-    invoke-static {v0, v5}, Ledc;->i(Landroid/view/View;Lzo7;)V
+    invoke-static {v0, v5}, Lm2f;->i(Landroid/view/View;Lar7;)V
 
     .line 104
     .line 105
     .line 106
-    new-instance v0, Lfu;
+    new-instance v0, Lfx9;
 
     .line 107
     .line 108
-    invoke-direct {v0, p0, p1}, Lfu;-><init>(Lbu2;Landroid/app/Activity;)V
+    invoke-direct {v0, p0, p1}, Lfx9;-><init>(Lbu2;Landroid/app/Activity;)V
 
     .line 109
     .line 110
     .line 111
-    iput-object v0, p0, Lbu2;->z:Lfu;
+    iput-object v0, p0, Lbu2;->z:Lfx9;
 
     .line 112
     .line 113
@@ -8715,11 +8710,11 @@
     .line 114
     .line 115
     .line 116
-    iget-object p1, p0, Lbu2;->y:Lhd;
+    iget-object p1, p0, Lbu2;->y:Lee;
 
     .line 117
     .line 118
-    iget-object v0, p0, Lbu2;->z:Lfu;
+    iget-object v0, p0, Lbu2;->z:Lfx9;
 
     .line 119
     .line 120
@@ -8730,7 +8725,7 @@
     const/4 v5, -0x1
 
     .line 123
-    invoke-static {v5, v5, v2}, Lame;->e(III)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static {v5, v5, v2}, Lzch;->e(III)Landroid/widget/FrameLayout$LayoutParams;
 
     .line 124
     .line 125
@@ -8743,18 +8738,18 @@
     .line 128
     .line 129
     .line 130
-    iget-object p1, p0, Lbu2;->z:Lfu;
+    iget-object p1, p0, Lbu2;->z:Lfx9;
 
     .line 131
     .line 132
-    new-instance v0, La7;
+    new-instance v0, Lz6;
 
     .line 133
     .line 134
     const/4 v2, 0x3
 
     .line 135
-    invoke-direct {v0, p0, v2}, La7;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, v2}, Lz6;-><init>(Ljava/lang/Object;B)V
 
     .line 136
     .line 137
@@ -8768,12 +8763,12 @@
 
     .line 142
     .line 143
-    invoke-static {p1}, Ld97;->s1(I)Ld97;
+    invoke-static {p1}, Lra7;->w1(I)Lra7;
 
     .line 144
     .line 145
     .line 146
-    invoke-static {}, Ld97;->d1()Landroid/content/SharedPreferences;
+    invoke-static {}, Lra7;->f1()Landroid/content/SharedPreferences;
 
     .line 147
     .line 148
@@ -8785,7 +8780,7 @@
 
     .line 151
     .line 152
-    invoke-static {v0}, Lnl;->M(F)I
+    invoke-static {v0}, Lgm;->M(F)I
 
     .line 153
     .line 154
@@ -8862,41 +8857,41 @@
 
     .line 190
     .line 191
-    invoke-static {p1}, Lnl;->m(Landroid/view/WindowManager$LayoutParams;)V
+    invoke-static {p1}, Lgm;->m(Landroid/view/WindowManager$LayoutParams;)V
 
     .line 192
     .line 193
     .line 194
-    iput-boolean v4, v1, Lorg/telegram/messenger/ImageReceiver;->S0:Z
+    iput-boolean v4, v1, Lorg/telegram/messenger/ImageReceiver;->V0:Z
 
     .line 195
     .line 196
-    iput-boolean v4, v1, Lorg/telegram/messenger/ImageReceiver;->K0:Z
+    iput-boolean v4, v1, Lorg/telegram/messenger/ImageReceiver;->N0:Z
 
     .line 197
     .line 198
-    iget-object p1, p0, Lbu2;->z:Lfu;
+    iget-object p1, p0, Lbu2;->z:Lfx9;
 
     .line 199
     .line 200
-    invoke-virtual {v1, p1}, Lorg/telegram/messenger/ImageReceiver;->p0(Landroid/view/View;)V
+    invoke-virtual {v1, p1}, Lorg/telegram/messenger/ImageReceiver;->n0(Landroid/view/View;)V
 
     .line 201
     .line 202
     .line 203
-    iput-boolean v4, v3, Lorg/telegram/messenger/ImageReceiver;->S0:Z
+    iput-boolean v4, v3, Lorg/telegram/messenger/ImageReceiver;->V0:Z
 
     .line 204
     .line 205
-    iput-boolean v4, v3, Lorg/telegram/messenger/ImageReceiver;->K0:Z
+    iput-boolean v4, v3, Lorg/telegram/messenger/ImageReceiver;->N0:Z
 
     .line 206
     .line 207
-    iget-object p0, p0, Lbu2;->z:Lfu;
+    iget-object p0, p0, Lbu2;->z:Lfx9;
 
     .line 208
     .line 209
-    invoke-virtual {v3, p0}, Lorg/telegram/messenger/ImageReceiver;->p0(Landroid/view/View;)V
+    invoke-virtual {v3, p0}, Lorg/telegram/messenger/ImageReceiver;->n0(Landroid/view/View;)V
 
     .line 210
     .line 211
@@ -8908,7 +8903,7 @@
     .locals 14
 
     .line 1
-    instance-of v0, p1, Lgza;
+    instance-of v0, p1, Lqza;
 
     .line 2
     .line 3
@@ -8927,7 +8922,7 @@
     move-result-object v0
 
     .line 10
-    invoke-static {v0}, Lnl;->X(Landroid/content/Context;)Landroid/app/Activity;
+    invoke-static {v0}, Lgm;->X(Landroid/content/Context;)Landroid/app/Activity;
 
     .line 11
     .line 12
@@ -8951,7 +8946,7 @@
     .line 19
     .line 20
     .line 21
-    check-cast p1, Lgza;
+    check-cast p1, Lqza;
 
     .line 22
     .line 23
@@ -8959,7 +8954,7 @@
 
     .line 24
     .line 25
-    instance-of v3, v0, Lgza;
+    instance-of v3, v0, Lqza;
 
     .line 26
     .line 27
@@ -8967,11 +8962,11 @@
 
     .line 28
     .line 29
-    check-cast v0, Lgza;
+    check-cast v0, Lqza;
 
     .line 30
     .line 31
-    invoke-virtual {v0, v1}, Lgza;->setScaled(Z)V
+    invoke-virtual {v0, v1}, Lqza;->setScaled(Z)V
 
     .line 32
     .line 33
@@ -8980,7 +8975,7 @@
 
     .line 35
     :cond_1
-    instance-of v3, v0, Ldza;
+    instance-of v3, v0, Lnza;
 
     .line 36
     .line 37
@@ -8988,11 +8983,11 @@
 
     .line 38
     .line 39
-    check-cast v0, Ldza;
+    check-cast v0, Lnza;
 
     .line 40
     .line 41
-    invoke-virtual {v0, v1}, Ldza;->setScaled(Z)V
+    invoke-virtual {v0, v1}, Lnza;->setScaled(Z)V
 
     .line 42
     .line 43
@@ -9024,7 +9019,7 @@
 
     .line 55
     .line 56
-    invoke-virtual {p1}, Lgza;->getSticker()Lorg/telegram/tgnet/TLRPC$Document;
+    invoke-virtual {p1}, Lqza;->getSticker()Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 57
     .line 58
@@ -9032,7 +9027,7 @@
     move-result-object v4
 
     .line 60
-    invoke-virtual {p1}, Lgza;->getStickerPath()La5a;
+    invoke-virtual {p1}, Lqza;->getStickerPath()Lz5a;
 
     .line 61
     .line 62
@@ -9040,7 +9035,7 @@
     move-result-object v5
 
     .line 64
-    invoke-virtual {p1}, Lgza;->getSticker()Lorg/telegram/tgnet/TLRPC$Document;
+    invoke-virtual {p1}, Lqza;->getSticker()Lorg/telegram/tgnet/TLRPC$Document;
 
     .line 65
     .line 66
@@ -9063,7 +9058,7 @@
     const/4 v6, 0x0
 
     .line 75
-    invoke-static {v0, v6, v3}, Lw07;->V(Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/String;Ljava/lang/Integer;)Ljava/lang/String;
+    invoke-static {v0, v6, v3}, Lh27;->W(Lorg/telegram/tgnet/TLRPC$Document;Ljava/lang/String;Ljava/lang/Integer;)Ljava/lang/String;
 
     .line 76
     .line 77
@@ -9079,7 +9074,7 @@
 
     .line 82
     .line 83
-    invoke-interface {v3, v1}, Lzt2;->G(Z)Ljava/lang/String;
+    invoke-interface {v3, v1}, Lzt2;->G0(Z)Ljava/lang/String;
 
     .line 84
     .line 85
@@ -9091,11 +9086,11 @@
     move-object v7, v6
 
     .line 88
-    iget-boolean v10, p1, Lgza;->E:Z
+    iget-boolean v10, p1, Lqza;->H:Z
 
     .line 89
     .line 90
-    invoke-virtual {p1}, Lgza;->getParentObject()Ljava/lang/Object;
+    invoke-virtual {p1}, Lqza;->getParentObject()Ljava/lang/Object;
 
     .line 91
     .line 92
@@ -9103,7 +9098,7 @@
     move-result-object v11
 
     .line 94
-    iget-object v12, p0, Lbu2;->c0:Lckb;
+    iget-object v12, p0, Lbu2;->c0:Ls7e;
 
     .line 95
     .line 96
@@ -9122,16 +9117,16 @@
     move-object v6, v0
 
     .line 101
-    invoke-virtual/range {v3 .. v13}, Lbu2;->j(Lorg/telegram/tgnet/TLRPC$Document;La5a;Ljava/lang/String;Ljava/lang/String;Lorg/telegram/tgnet/TLRPC$BotInlineResult;IZLjava/lang/Object;Lckb;I)V
+    invoke-virtual/range {v3 .. v13}, Lbu2;->j(Lorg/telegram/tgnet/TLRPC$Document;Lz5a;Ljava/lang/String;Ljava/lang/String;Lwfb;IZLjava/lang/Object;Ls7e;I)V
 
     .line 102
     .line 103
     .line 104
-    iget-object p0, v3, Lbu2;->U:Lxt2;
+    iget-object p0, v3, Lbu2;->U:Lyt2;
 
     .line 105
     .line 106
-    invoke-static {p0}, Lnl;->r(Ljava/lang/Runnable;)V
+    invoke-static {p0}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 107
     .line 108
@@ -9140,12 +9135,12 @@
 
     .line 110
     .line 111
-    invoke-static {p0, v0, v1}, Lnl;->f3(Ljava/lang/Runnable;J)V
+    invoke-static {p0, v0, v1}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 112
     .line 113
     .line 114
-    invoke-virtual {p1, v2}, Lgza;->setScaled(Z)V
+    invoke-virtual {p1, v2}, Lqza;->setScaled(Z)V
 
     .line 115
     .line 116

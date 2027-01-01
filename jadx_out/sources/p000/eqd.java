@@ -1,92 +1,34 @@
 package p000;
 
-import java.nio.charset.Charset;
-import java.util.ArrayList;
-import java.util.Arrays;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class eqd extends l2e {
-    private static final eqd zzb;
-    private l3e zzd = cbe.f8039e;
+public final class eqd extends TLMethod {
+    public int flags;
+    public gub peer;
+    public int top_msg_id;
 
-    static {
-        eqd eqdVar = new eqd();
-        zzb = eqdVar;
-        l2e.m14582k(eqd.class, eqdVar);
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return oyc.m22255a(inputSerializedData, i, z);
     }
 
-    /* renamed from: n */
-    public static xpd m6877n() {
-        return (xpd) zzb.m14585f();
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.readPollVotes";
     }
 
-    /* renamed from: o */
-    public static void m6878o(eqd eqdVar, ArrayList arrayList) {
-        l3e l3eVar = eqdVar.zzd;
-        if (!((isd) l3eVar).f31179a) {
-            l3eVar = l3eVar.zzd(l3eVar.size() << 1);
-            eqdVar.zzd = l3eVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(388019416);
+        outputSerializedData.writeInt32(this.flags);
+        this.peer.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeInt32(this.top_msg_id);
         }
-        Charset charset = s3e.f65352a;
-        int size = arrayList.size();
-        if (l3eVar instanceof ArrayList) {
-            ((ArrayList) l3eVar).ensureCapacity(l3eVar.size() + size);
-        } else if (l3eVar instanceof cbe) {
-            cbe cbeVar = (cbe) l3eVar;
-            int i = cbeVar.f8041c + size;
-            int length = cbeVar.f8040b.length;
-            if (i > length) {
-                if (length != 0) {
-                    while (length < i) {
-                        length = Math.max(((length * 3) / 2) + 1, 10);
-                    }
-                    cbeVar.f8040b = Arrays.copyOf(cbeVar.f8040b, length);
-                } else {
-                    cbeVar.f8040b = new Object[Math.max(i, 10)];
-                }
-            }
-        }
-        int size2 = l3eVar.size();
-        int size3 = arrayList.size();
-        for (int i2 = 0; i2 < size3; i2++) {
-            Object obj = arrayList.get(i2);
-            if (obj == null) {
-                String m30583n = xf4.m30583n(l3eVar.size() - size2, "Element at index ", " is null.");
-                int size4 = l3eVar.size();
-                while (true) {
-                    size4--;
-                    if (size4 < size2) {
-                        rwc.m23952c(m30583n);
-                        return;
-                    }
-                    l3eVar.remove(size4);
-                }
-            } else {
-                l3eVar.add(obj);
-            }
-        }
-    }
-
-    @Override // p000.l2e
-    /* renamed from: d */
-    public final Object mo3204d(int i) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
-        }
-        if (i2 == 2) {
-            return new ibe(zzb, "\u0004\u0001\u0000\u0000\u0001\u0001\u0001\u0000\u0001\u0000\u0001\u001b", new Object[]{"zzd", qpd.class});
-        }
-        if (i2 == 3) {
-            return new eqd();
-        }
-        if (i2 == 4) {
-            return new xpd(zzb);
-        }
-        if (i2 == 5) {
-            return zzb;
-        }
-        throw null;
     }
 }

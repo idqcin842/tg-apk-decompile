@@ -1,31 +1,37 @@
 package p000;
 
-import android.media.session.MediaSessionManager;
-import android.text.TextUtils;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public class et6 extends dt6 {
-    @Override // p000.dt6
-    /* renamed from: c */
-    public final pu6 mo5933c() {
-        MediaSessionManager.RemoteUserInfo currentControllerInfo = this.f13580a.getCurrentControllerInfo();
-        pu6 pu6Var = new pu6();
-        String packageName = currentControllerInfo.getPackageName();
-        if (packageName == null) {
-            rwc.m23952c("package shouldn't be null");
-            return null;
-        }
-        if (TextUtils.isEmpty(packageName)) {
-            ix5.m12226k("packageName should be nonempty");
-            return null;
-        }
-        pu6Var.f58029a = new ru6(currentControllerInfo.getPackageName(), currentControllerInfo.getPid(), currentControllerInfo.getUid());
-        return pu6Var;
+public final class et6 implements View.OnClickListener {
+
+    /* renamed from: a */
+    public final /* synthetic */ byte f16333a;
+
+    /* renamed from: b */
+    public final /* synthetic */ ot6 f16334b;
+
+    public /* synthetic */ et6(ot6 ot6Var, byte b) {
+        this.f16333a = b;
+        this.f16334b = ot6Var;
     }
 
-    @Override // p000.dt6
-    /* renamed from: d */
-    public final void mo5934d(pu6 pu6Var) {
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        byte b = this.f16333a;
+        ot6 ot6Var = this.f16334b;
+        switch (b) {
+            case 0:
+                ot6Var.dismiss();
+                break;
+            default:
+                if (ot6Var.f57136r.m1568g()) {
+                    ot6Var.f57125f.getClass();
+                    cu6.m4157j(2);
+                }
+                ot6Var.dismiss();
+                break;
+        }
     }
 }

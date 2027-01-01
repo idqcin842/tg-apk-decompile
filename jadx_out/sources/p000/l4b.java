@@ -1,53 +1,27 @@
 package p000;
 
-import android.graphics.Bitmap;
-import android.graphics.BitmapFactory;
-import java.io.File;
-import java.io.FileInputStream;
-import java.io.InputStream;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final /* synthetic */ class l4b implements m4b, esc {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class l4b {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f38423a;
+    public int f39657a;
 
     /* renamed from: b */
-    public final /* synthetic */ File f38424b;
+    public String f39658b;
 
-    public /* synthetic */ l4b(File file, byte b) {
-        this.f38423a = b;
-        this.f38424b = file;
-    }
+    /* renamed from: c */
+    public long f39659c = -1;
 
-    @Override // p000.esc
-    /* renamed from: a */
-    public final InputStream mo6929a() {
-        byte b = this.f38423a;
-        File file = this.f38424b;
-        switch (b) {
-            case 3:
-                if (file.exists()) {
-                    break;
-                }
-                break;
-            case 4:
-                if (file.exists()) {
-                    break;
-                }
-                break;
-        }
-        return new FileInputStream(file);
-    }
+    /* renamed from: d */
+    public long f39660d = -1;
 
-    @Override // p000.m4b
+    /* renamed from: e */
+    public long f39661e = -1;
+
+    /* renamed from: f */
+    public String f39662f;
+
     /* renamed from: g */
-    public final Bitmap mo2300g(BitmapFactory.Options options) {
-        byte b = this.f38423a;
-        File file = this.f38424b;
-        switch (b) {
-        }
-        return BitmapFactory.decodeFile(file.getPath(), options);
-    }
+    public int[] f39663g;
 }

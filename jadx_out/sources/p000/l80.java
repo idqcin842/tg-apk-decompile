@@ -1,46 +1,72 @@
 package p000;
 
-import org.telegram.p006ui.PremiumPreviewFragment;
+import android.content.Context;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class l80 implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class l80 extends rx2 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f38702a;
+    public final Context f39900a;
 
     /* renamed from: b */
-    public final /* synthetic */ b90 f38703b;
+    public final zg2 f39901b;
 
-    public /* synthetic */ l80(b90 b90Var, byte b) {
-        this.f38702a = b;
-        this.f38703b = b90Var;
+    /* renamed from: c */
+    public final zg2 f39902c;
+
+    /* renamed from: d */
+    public final String f39903d;
+
+    public l80(Context context, zg2 zg2Var, zg2 zg2Var2, String str) {
+        if (context == null) {
+            omf.m18727j("Null applicationContext");
+            throw null;
+        }
+        this.f39900a = context;
+        if (zg2Var == null) {
+            omf.m18727j("Null wallClock");
+            throw null;
+        }
+        this.f39901b = zg2Var;
+        if (zg2Var2 == null) {
+            omf.m18727j("Null monotonicClock");
+            throw null;
+        }
+        this.f39902c = zg2Var2;
+        if (str != null) {
+            this.f39903d = str;
+        } else {
+            omf.m18727j("Null backendName");
+            throw null;
+        }
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f38702a;
-        b90 b90Var = this.f38703b;
-        switch (b) {
-            case 0:
-                if (!b90Var.f5027V) {
-                    if (b90Var.f5020O <= 0.0f) {
-                        b90Var.m2543l0(!b90Var.f5032a.f782w, true, false);
-                        break;
-                    } else {
-                        if (b90Var.f5019N != null) {
-                            b90Var.f5011F = 1.0f;
-                            b90Var.f5012G = true;
-                        }
-                        AbstractC1097nl.m16822v1(b90Var.fragmentView);
-                        break;
-                    }
-                }
-                break;
-            default:
-                b90Var.getClass();
-                b90Var.presentFragment(new PremiumPreviewFragment(0, "avatar"));
-                break;
+    public final boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
         }
+        if (obj instanceof rx2) {
+            l80 l80Var = (l80) ((rx2) obj);
+            if (this.f39900a.equals(l80Var.f39900a) && this.f39901b.equals(l80Var.f39901b) && this.f39902c.equals(l80Var.f39902c) && this.f39903d.equals(l80Var.f39903d)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public final int hashCode() {
+        return ((((((this.f39900a.hashCode() ^ 1000003) * 1000003) ^ this.f39901b.hashCode()) * 1000003) ^ this.f39902c.hashCode()) * 1000003) ^ this.f39903d.hashCode();
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("CreationContext{applicationContext=");
+        sb.append(this.f39900a);
+        sb.append(", wallClock=");
+        sb.append(this.f39901b);
+        sb.append(", monotonicClock=");
+        sb.append(this.f39902c);
+        sb.append(", backendName=");
+        return AbstractC0409hx.m11231l(sb, this.f39903d, "}");
     }
 }

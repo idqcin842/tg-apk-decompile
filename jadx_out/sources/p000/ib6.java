@@ -1,115 +1,132 @@
 package p000;
 
-import android.app.Dialog;
 import android.text.TextUtils;
-import org.telegram.messenger.Utilities;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
-import org.telegram.p006ui.TwoStepVerificationActivity;
-import org.telegram.tgnet.ConnectionsManager;
-import org.telegram.tgnet.TLObject;
+import java.util.ArrayList;
+import org.telegram.SQLite.SQLiteCursor;
+import org.telegram.tgnet.NativeByteBuffer;
 import org.telegram.tgnet.TLRPC;
-import org.telegram.tgnet.p005tl.TL_account;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
 public final /* synthetic */ class ib6 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f29614a = 1;
+    public final /* synthetic */ byte f29803a;
 
     /* renamed from: b */
-    public final /* synthetic */ mb6 f29615b;
+    public final /* synthetic */ rb6 f29804b;
 
-    /* renamed from: c */
-    public final /* synthetic */ TLRPC.TL_error f29616c;
-
-    /* renamed from: d */
-    public final /* synthetic */ String f29617d;
-
-    /* renamed from: e */
-    public final /* synthetic */ String f29618e;
-
-    /* renamed from: f */
-    public final /* synthetic */ TLObject f29619f;
-
-    public /* synthetic */ ib6(mb6 mb6Var, TLRPC.TL_error tL_error, String str, String str2, TLObject tLObject) {
-        this.f29615b = mb6Var;
-        this.f29616c = tL_error;
-        this.f29617d = str;
-        this.f29618e = str2;
-        this.f29619f = tLObject;
+    public /* synthetic */ ib6(rb6 rb6Var, byte b) {
+        this.f29803a = b;
+        this.f29804b = rb6Var;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        int i;
-        byte b = this.f29614a;
-        TLObject tLObject = this.f29619f;
-        String str = this.f29618e;
-        String str2 = this.f29617d;
-        TLRPC.TL_error tL_error = this.f29616c;
-        mb6 mb6Var = this.f29615b;
+        byte b = this.f29803a;
+        byte b2 = 0;
+        rb6 rb6Var = this.f29804b;
+        byte b3 = 1;
         switch (b) {
             case 0:
-                if (tL_error == null) {
-                    TL_account.Password password = (TL_account.Password) tLObject;
-                    mb6Var.f41815s = password;
-                    TwoStepVerificationActivity.m20310f0(password);
-                    mb6Var.m15489n(str2, str);
-                    break;
-                }
-                break;
-            default:
-                sd6 sd6Var = mb6Var.f41805H;
-                byte b2 = 1;
-                if (tL_error != null && ("SRP_ID_INVALID".equals(tL_error.text) || "NEW_SALT_INVALID".equals(tL_error.text))) {
-                    TL_account.getPassword getpassword = new TL_account.getPassword();
-                    i = ((AbstractC1227e) sd6Var).currentAccount;
-                    ConnectionsManager.getInstance(i).sendRequest(getpassword, new lb6(mb6Var, str2, str, b2), 8);
-                    break;
-                } else {
-                    sd6Var.m24645v1(false, true);
-                    if (!(tLObject instanceof TLRPC.auth_Authorization)) {
-                        if (tL_error != null) {
-                            mb6Var.f41817x = false;
-                            if (!tL_error.text.startsWith("FLOOD_WAIT")) {
-                                sd6Var.m24646w1(s76.m24195M0(2131745743, null), tL_error.text);
-                                break;
-                            } else {
-                                int intValue = Utilities.m18171z(tL_error.text).intValue();
-                                sd6Var.m24646w1(s76.m24195M0(2131745743, null), s76.m24215a0("FloodWaitTime", null, 2131750639, intValue < 60 ? s76.m24183G(intValue, "Seconds", new Object[0]) : s76.m24183G(intValue / 60, "Minutes", new Object[0])));
-                                break;
+                rb6 rb6Var2 = this.f29804b;
+                ArrayList arrayList = new ArrayList();
+                ArrayList arrayList2 = new ArrayList();
+                ArrayList arrayList3 = new ArrayList();
+                try {
+                    ArrayList arrayList4 = new ArrayList();
+                    ArrayList arrayList5 = new ArrayList();
+                    SQLiteCursor queryFinalized = rb6Var2.getMessagesStorage().f26609b.queryFinalized("SELECT uid, mid, date, period, message, proximity FROM sharing_locations WHERE 1", new Object[0]);
+                    while (queryFinalized.next()) {
+                        qb6 qb6Var = new qb6();
+                        qb6Var.f62525a = queryFinalized.longValue(0);
+                        qb6Var.f62526b = queryFinalized.intValue(1);
+                        qb6Var.f62527c = queryFinalized.intValue(2);
+                        qb6Var.f62528d = queryFinalized.intValue(3);
+                        qb6Var.f62530f = queryFinalized.intValue(5);
+                        qb6Var.f62529e = rb6Var2.currentAccount;
+                        NativeByteBuffer byteBufferValue = queryFinalized.byteBufferValue(4);
+                        if (byteBufferValue != null) {
+                            h27 h27Var = new h27(rb6Var2.currentAccount, TLRPC.Message.TLdeserialize(byteBufferValue, byteBufferValue.readInt32(false), false), false, false);
+                            qb6Var.f62532h = h27Var;
+                            hd7.m10384d(h27Var.f25345k, arrayList4, arrayList5, null);
+                            byteBufferValue.reuse();
+                        }
+                        arrayList.add(qb6Var);
+                        boolean m28857y = uc3.m28857y(qb6Var.f62525a);
+                        long j = qb6Var.f62525a;
+                        if (m28857y) {
+                            if (!arrayList5.contains(Long.valueOf(-j))) {
+                                arrayList5.add(Long.valueOf(-qb6Var.f62525a));
                             }
-                        }
-                    } else {
-                        AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(sd6Var.getParentActivity());
-                        alertDialog$Builder.m18800j(s76.m24195M0(2131751729, null), new y54(mb6Var, tLObject, (byte) 22));
-                        boolean isEmpty = TextUtils.isEmpty(str2);
-                        DialogC1536sd dialogC1536sd = alertDialog$Builder.f50649a;
-                        if (isEmpty) {
-                            dialogC1536sd.f66224U = s76.m24195M0(2131742232, null);
-                        } else {
-                            dialogC1536sd.f66224U = s76.m24195M0(2131742237, null);
-                        }
-                        dialogC1536sd.f66220S = s76.m24195M0(2131743461, null);
-                        Dialog showDialog = sd6Var.showDialog(dialogC1536sd);
-                        if (showDialog != null) {
-                            showDialog.setCanceledOnTouchOutside(false);
-                            showDialog.setCancelable(false);
-                            break;
+                        } else if (uc3.m28828D(j) && !arrayList4.contains(Long.valueOf(qb6Var.f62525a))) {
+                            arrayList4.add(Long.valueOf(qb6Var.f62525a));
                         }
                     }
+                    queryFinalized.dispose();
+                    if (!arrayList5.isEmpty()) {
+                        rb6Var2.getMessagesStorage().m10441S(TextUtils.join(",", arrayList5), arrayList3);
+                    }
+                    rb6Var2.getMessagesStorage().m10513n0(arrayList4, arrayList2, false);
+                } catch (Exception e) {
+                    u94.m28732g(e);
+                }
+                if (!arrayList.isEmpty()) {
+                    AbstractC0361gm.m8909h3(new u65((Object) rb6Var2, (Object) arrayList2, (Object) arrayList3, (Object) arrayList, (byte) 12));
+                    break;
                 }
                 break;
+            case 1:
+                rb6Var.f65689M.clear();
+                rb6Var.f65690N.m13130b();
+                rb6.m25884s();
+                xm7.m32091e().m32101k(xm7.f86566M4, new Object[0]);
+                break;
+            case 2:
+                rb6Var.f65688L = 0L;
+                rb6Var.f65686J.clear();
+                rb6Var.f65695a.m13130b();
+                rb6Var.f65696b.clear();
+                rb6Var.f65704s = null;
+                rb6Var.m25895r(true);
+                break;
+            case 3:
+                rb6Var.f65691O = Boolean.FALSE;
+                try {
+                    ((dsf) ((ld4) rb6Var.f65693Q).f40328b).m5459e();
+                    rb6Var.m25894p();
+                    break;
+                } catch (Throwable unused) {
+                    return;
+                }
+            case 4:
+                rb6 m25881f = rb6.m25881f(rb6Var.getAccountInstance().f25818a);
+                rb6Var.getNotificationCenter().m32094a(m25881f, 1);
+                rb6Var.getNotificationCenter().m32094a(m25881f, 7);
+                rb6Var.getNotificationCenter().m32094a(m25881f, 52);
+                break;
+            case 5:
+                ArrayList arrayList6 = rb6Var.f65696b;
+                for (int i = 0; i < arrayList6.size(); i++) {
+                    qb6 qb6Var2 = (qb6) arrayList6.get(i);
+                    wld wldVar = new wld();
+                    wldVar.peer = rb6Var.getMessagesController().m25785n1(qb6Var2.f62525a);
+                    wldVar.f83187id = qb6Var2.f62526b;
+                    TLRPC.TL_inputMediaGeoLive tL_inputMediaGeoLive = new TLRPC.TL_inputMediaGeoLive();
+                    wldVar.media = tL_inputMediaGeoLive;
+                    tL_inputMediaGeoLive.stopped = true;
+                    tL_inputMediaGeoLive.geo_point = new xsb((byte) 1);
+                    rb6Var.getConnectionsManager().sendRequest(wldVar, new jb6(rb6Var, b2));
+                }
+                arrayList6.clear();
+                rb6Var.f65695a.m13130b();
+                rb6Var.m25890l(null, 2);
+                rb6Var.m25895r(true);
+                AbstractC0361gm.m8909h3(new ib6(rb6Var, b3));
+                break;
+            default:
+                rb6Var.m25885a(true);
+                break;
         }
-    }
-
-    public /* synthetic */ ib6(mb6 mb6Var, TLRPC.TL_error tL_error, TLObject tLObject, String str, String str2) {
-        this.f29615b = mb6Var;
-        this.f29616c = tL_error;
-        this.f29619f = tLObject;
-        this.f29617d = str;
-        this.f29618e = str2;
     }
 }

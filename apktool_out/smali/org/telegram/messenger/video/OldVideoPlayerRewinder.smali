@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/video/OldVideoPlayerRewinder;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
@@ -24,9 +24,9 @@
 
 .field private updateRewindRunnable:Ljava/lang/Runnable;
 
-.field private videoPlayer:Lobc;
+.field private videoPlayer:Ls0f;
 
-.field private webView:Lkb8;
+.field private webView:Lbd8;
 
 
 # direct methods
@@ -145,7 +145,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->webView:Lkb8;
+    iget-object v0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->webView:Lbd8;
 
     .line 2
     .line 3
@@ -153,7 +153,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {v0}, Lkb8;->getCurrentPosition()I
+    invoke-virtual {v0}, Lbd8;->getCurrentPosition()I
 
     .line 6
     .line 7
@@ -168,7 +168,7 @@
 
     .line 11
     :cond_0
-    iget-object p0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->videoPlayer:Lobc;
+    iget-object p0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->videoPlayer:Ls0f;
 
     .line 12
     .line 13
@@ -184,7 +184,7 @@
 
     .line 18
     :cond_1
-    invoke-virtual {p0}, Lobc;->S()J
+    invoke-virtual {p0}, Ls0f;->S()J
 
     .line 19
     .line 20
@@ -199,7 +199,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->webView:Lkb8;
+    iget-object v0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->webView:Lbd8;
 
     .line 2
     .line 3
@@ -207,7 +207,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {v0}, Lkb8;->getVideoDuration()I
+    invoke-virtual {v0}, Lbd8;->getVideoDuration()I
 
     .line 6
     .line 7
@@ -222,7 +222,7 @@
 
     .line 11
     :cond_0
-    iget-object p0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->videoPlayer:Lobc;
+    iget-object p0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->videoPlayer:Ls0f;
 
     .line 12
     .line 13
@@ -238,7 +238,7 @@
 
     .line 18
     :cond_1
-    invoke-virtual {p0}, Lobc;->U()J
+    invoke-virtual {p0}, Ls0f;->U()J
 
     .line 19
     .line 20
@@ -249,22 +249,22 @@
     return-wide v0
 .end method
 
-.method public static bridge synthetic h(Lorg/telegram/messenger/video/OldVideoPlayerRewinder;)Lobc;
+.method public static bridge synthetic h(Lorg/telegram/messenger/video/OldVideoPlayerRewinder;)Ls0f;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->videoPlayer:Lobc;
+    iget-object p0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->videoPlayer:Ls0f;
 
     .line 2
     .line 3
     return-object p0
 .end method
 
-.method public static bridge synthetic i(Lorg/telegram/messenger/video/OldVideoPlayerRewinder;)Lkb8;
+.method public static bridge synthetic i(Lorg/telegram/messenger/video/OldVideoPlayerRewinder;)Lbd8;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->webView:Lkb8;
+    iget-object p0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->webView:Lbd8;
 
     .line 2
     .line 3
@@ -272,10 +272,10 @@
 .end method
 
 .method private incrementRewindCount()V
-    .locals 4
+    .locals 5
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->videoPlayer:Lobc;
+    iget-object v0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->videoPlayer:Ls0f;
 
     .line 2
     .line 3
@@ -283,7 +283,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->webView:Lkb8;
+    iget-object v0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->webView:Lbd8;
 
     .line 6
     .line 7
@@ -448,10 +448,10 @@
     .line 78
     .line 79
     .line 80
-    move-result-wide v0
+    move-result-wide v3
 
     .line 81
-    iput-wide v0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->rewindBackSeekPlayerPosition:J
+    iput-wide v3, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->rewindBackSeekPlayerPosition:J
 
     .line 82
     .line 83
@@ -460,14 +460,14 @@
     .line 84
     .line 85
     .line 86
-    move-result-wide v0
+    move-result-wide v3
 
     .line 87
-    iput-wide v0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->rewindLastTime:J
+    iput-wide v3, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->rewindLastTime:J
 
     .line 88
     .line 89
-    iput-wide v0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->rewindLastUpdatePlayerTime:J
+    iput-wide v3, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->rewindLastUpdatePlayerTime:J
 
     .line 90
     .line 91
@@ -476,10 +476,10 @@
     .line 92
     .line 93
     .line 94
-    move-result-wide v0
+    move-result-wide v3
 
     .line 95
-    iput-wide v0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->startRewindFrom:J
+    iput-wide v3, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->startRewindFrom:J
 
     .line 96
     .line 97
@@ -497,7 +497,7 @@
 
     .line 103
     .line 104
-    invoke-static {v0}, Lnl;->r(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 105
     .line 106
@@ -506,7 +506,7 @@
 
     .line 108
     .line 109
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 110
     .line 111
@@ -523,38 +523,34 @@
 
     .line 117
     .line 118
-    invoke-static {v0}, Lnl;->r(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 119
     .line 120
     .line 121
     :cond_8
-    new-instance v0, Laf7;
+    new-instance v0, Lqq7;
 
     .line 122
     .line 123
-    const/16 v1, 0x11
+    invoke-direct {v0, p0, v1}, Lqq7;-><init>(Ljava/lang/Object;B)V
 
     .line 124
     .line 125
-    invoke-direct {v0, p0, v1}, Laf7;-><init>(Ljava/lang/Object;B)V
-
     .line 126
+    iput-object v0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->updateRewindRunnable:Ljava/lang/Runnable;
+
     .line 127
     .line 128
-    iput-object v0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->updateRewindRunnable:Ljava/lang/Runnable;
+    const-wide/16 v1, 0x7d0
 
     .line 129
     .line 130
-    const-wide/16 v1, 0x7d0
+    invoke-static {v0, v1, v2}, Lgm;->i3(Ljava/lang/Runnable;J)V
 
     .line 131
     .line 132
-    invoke-static {v0, v1, v2}, Lnl;->f3(Ljava/lang/Runnable;J)V
-
     .line 133
-    .line 134
-    .line 135
     :cond_9
     return-void
 .end method
@@ -563,7 +559,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->webView:Lkb8;
+    iget-object v0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->webView:Lbd8;
 
     .line 2
     .line 3
@@ -571,7 +567,7 @@
 
     .line 4
     .line 5
-    iget-boolean p0, v0, Lkb8;->H:Z
+    iget-boolean p0, v0, Lbd8;->K:Z
 
     .line 6
     .line 7
@@ -579,7 +575,7 @@
 
     .line 8
     :cond_0
-    iget-object p0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->videoPlayer:Lobc;
+    iget-object p0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->videoPlayer:Ls0f;
 
     .line 9
     .line 10
@@ -594,7 +590,7 @@
 
     .line 14
     :cond_1
-    invoke-virtual {p0}, Lobc;->c0()Z
+    invoke-virtual {p0}, Ls0f;->c0()Z
 
     .line 15
     .line 16
@@ -688,7 +684,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->webView:Lkb8;
+    iget-object v0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->webView:Lbd8;
 
     .line 2
     .line 3
@@ -696,7 +692,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {v0, p1, p2}, Lkb8;->i(J)V
+    invoke-virtual {v0, p1, p2}, Lbd8;->h(J)V
 
     .line 6
     .line 7
@@ -705,7 +701,7 @@
 
     .line 9
     :cond_0
-    iget-object p0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->videoPlayer:Lobc;
+    iget-object p0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->videoPlayer:Ls0f;
 
     .line 10
     .line 11
@@ -717,7 +713,7 @@
 
     .line 14
     :cond_1
-    invoke-virtual {p0, p1, p2}, Lobc;->o0(J)V
+    invoke-virtual {p0, p1, p2}, Ls0f;->o0(J)V
 
     .line 15
     .line 16
@@ -729,7 +725,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->webView:Lkb8;
+    iget-object v0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->webView:Lbd8;
 
     .line 2
     .line 3
@@ -737,7 +733,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {v0, p1}, Lkb8;->setPlaybackSpeed(F)V
+    invoke-virtual {v0, p1}, Lbd8;->setPlaybackSpeed(F)V
 
     .line 6
     .line 7
@@ -746,7 +742,7 @@
 
     .line 9
     :cond_0
-    iget-object p0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->videoPlayer:Lobc;
+    iget-object p0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->videoPlayer:Ls0f;
 
     .line 10
     .line 11
@@ -758,7 +754,7 @@
 
     .line 14
     :cond_1
-    invoke-virtual {p0, p1}, Lobc;->u0(F)V
+    invoke-virtual {p0, p1}, Ls0f;->u0(F)V
 
     .line 15
     .line 16
@@ -787,7 +783,7 @@
 
     .line 7
     .line 8
-    iget-object v0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->videoPlayer:Lobc;
+    iget-object v0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->videoPlayer:Ls0f;
 
     .line 9
     .line 10
@@ -795,7 +791,7 @@
 
     .line 11
     .line 12
-    iget-object v0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->webView:Lkb8;
+    iget-object v0, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->webView:Lbd8;
 
     .line 13
     .line 14
@@ -853,7 +849,7 @@
 
     .line 39
     .line 40
-    invoke-static {v0}, Lnl;->r(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 41
     .line 42
@@ -866,7 +862,7 @@
 
     .line 46
     .line 47
-    invoke-static {v0}, Lnl;->r(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lgm;->r(Ljava/lang/Runnable;)V
 
     .line 48
     .line 49
@@ -929,11 +925,11 @@
     return-void
 .end method
 
-.method public startRewind(Lkb8;ZF)V
+.method public startRewind(Lbd8;ZF)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->webView:Lkb8;
+    iput-object p1, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->webView:Lbd8;
 
     .line 2
     .line 3
@@ -958,11 +954,11 @@
     return-void
 .end method
 
-.method public startRewind(Lobc;ZF)V
+.method public startRewind(Ls0f;ZF)V
     .locals 0
 
     .line 14
-    iput-object p1, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->videoPlayer:Lobc;
+    iput-object p1, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->videoPlayer:Ls0f;
 
     .line 15
     iput p3, p0, Lorg/telegram/messenger/video/OldVideoPlayerRewinder;->playSpeed:F

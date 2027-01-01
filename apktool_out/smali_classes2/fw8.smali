@@ -1,67 +1,49 @@
 .class public final synthetic Lfw8;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Lorg/telegram/tgnet/RequestTimeDelegate;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lpw8;
+.field public final synthetic b:Lfca;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lpw8;)V
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    iput-byte v0, p0, Lfw8;->a:B
-
-    .line 3
-    .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 5
-    .line 6
-    .line 7
-    iput-object p1, p0, Lfw8;->b:Lpw8;
-
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Lpw8;Lorg/telegram/tgnet/TLRPC$Document;)V
+.method public synthetic constructor <init>(Lfca;B)V
     .locals 0
 
-    .line 10
-    const/4 p2, 0x1
-
+    .line 1
     iput-byte p2, p0, Lfw8;->a:B
 
+    .line 2
+    .line 3
+    iput-object p1, p0, Lfw8;->b:Lfca;
+
+    .line 4
+    .line 5
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lfw8;->b:Lpw8;
-
+    .line 6
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 1
+.method public final run(J)V
+    .locals 2
 
     .line 1
     iget-byte v0, p0, Lfw8;->a:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Lfw8;->b:Lpw8;
+    iget-object p0, p0, Lfw8;->b:Lfca;
 
     .line 4
     .line 5
@@ -70,26 +52,50 @@
     .line 6
     .line 7
     .line 8
-    invoke-virtual {p0}, Lpw8;->e()V
+    new-instance v0, Lgw8;
 
     .line 9
     .line 10
+    const/4 v1, 0x1
+
     .line 11
-    return-void
+    invoke-direct {v0, p0, p1, p2, v1}, Lgw8;-><init>(Lfca;JB)V
 
     .line 12
-    :pswitch_0
-    invoke-virtual {p0}, Lpw8;->e()V
-
     .line 13
     .line 14
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
+
     .line 15
+    .line 16
+    .line 17
     return-void
 
-    .line 16
+    .line 18
+    :pswitch_0
+    new-instance v0, Lgw8;
+
+    .line 19
+    .line 20
+    const/4 v1, 0x0
+
+    .line 21
+    invoke-direct {v0, p0, p1, p2, v1}, Lgw8;-><init>(Lfca;JB)V
+
+    .line 22
+    .line 23
+    .line 24
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
+
+    .line 25
+    .line 26
+    .line 27
+    return-void
+
+    .line 28
     nop
 
-    .line 17
+    .line 29
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

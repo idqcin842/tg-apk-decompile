@@ -1,6 +1,6 @@
 .class public Lorg/telegram/messenger/video/MP4Builder;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -189,50 +189,15 @@
     .line 35
     .line 36
     .line 37
-    iget-object v0, p0, Lorg/telegram/messenger/video/MP4Builder;->mdat:Lorg/telegram/messenger/video/MP4Builder$InterleaveChunkMdat;
+    iget-object p0, p0, Lorg/telegram/messenger/video/MP4Builder;->mdat:Lorg/telegram/messenger/video/MP4Builder$InterleaveChunkMdat;
 
     .line 38
     .line 39
-    invoke-virtual {v0, v1, v2}, Lorg/telegram/messenger/video/MP4Builder$InterleaveChunkMdat;->setContentSize(J)V
+    invoke-virtual {p0, v1, v2}, Lorg/telegram/messenger/video/MP4Builder$InterleaveChunkMdat;->setContentSize(J)V
 
     .line 40
     .line 41
     .line 42
-    iget-object v0, p0, Lorg/telegram/messenger/video/MP4Builder;->fos:Ljava/io/FileOutputStream;
-
-    .line 43
-    .line 44
-    invoke-virtual {v0}, Ljava/io/OutputStream;->flush()V
-
-    .line 45
-    .line 46
-    .line 47
-    iget-boolean v0, p0, Lorg/telegram/messenger/video/MP4Builder;->allowSyncFiles:Z
-
-    .line 48
-    .line 49
-    if-eqz v0, :cond_0
-
-    .line 50
-    .line 51
-    iget-object p0, p0, Lorg/telegram/messenger/video/MP4Builder;->fos:Ljava/io/FileOutputStream;
-
-    .line 52
-    .line 53
-    invoke-virtual {p0}, Ljava/io/FileOutputStream;->getFD()Ljava/io/FileDescriptor;
-
-    .line 54
-    .line 55
-    .line 56
-    move-result-object p0
-
-    .line 57
-    invoke-virtual {p0}, Ljava/io/FileDescriptor;->sync()V
-
-    .line 58
-    .line 59
-    .line 60
-    :cond_0
     return-void
 .end method
 
@@ -291,7 +256,7 @@
     return p0
 .end method
 
-.method public createCtts(Lorg/telegram/messenger/video/Track;Lnq9;)V
+.method public createCtts(Lorg/telegram/messenger/video/Track;Lsr9;)V
     .locals 5
 
     .line 1
@@ -345,7 +310,7 @@
 
     .line 22
     .line 23
-    iget v4, v0, Lqo2;->b:I
+    iget v4, v0, Lvo2;->b:I
 
     .line 24
     .line 25
@@ -353,14 +318,14 @@
 
     .line 26
     .line 27
-    iget v2, v0, Lqo2;->a:I
+    iget v2, v0, Lvo2;->a:I
 
     .line 28
     .line 29
     add-int/2addr v2, v3
 
     .line 30
-    iput v2, v0, Lqo2;->a:I
+    iput v2, v0, Lvo2;->a:I
 
     .line 31
     .line 32
@@ -368,11 +333,11 @@
 
     .line 33
     :cond_1
-    new-instance v0, Lqo2;
+    new-instance v0, Lvo2;
 
     .line 34
     .line 35
-    invoke-direct {v0, v3, v2}, Lqo2;-><init>(II)V
+    invoke-direct {v0, v3, v2}, Lvo2;-><init>(II)V
 
     .line 36
     .line 37
@@ -391,7 +356,7 @@
 
     .line 44
     :cond_2
-    new-instance p0, Lro2;
+    new-instance p0, Lwo2;
 
     .line 45
     .line 46
@@ -399,7 +364,7 @@
 
     .line 47
     .line 48
-    invoke-direct {p0, v0}, Lx1;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, v0}, Lw1;-><init>(Ljava/lang/String;)V
 
     .line 49
     .line 50
@@ -408,15 +373,15 @@
 
     .line 52
     .line 53
-    iput-object v0, p0, Lro2;->e:Ljava/util/List;
+    iput-object v0, p0, Lwo2;->e:Ljava/util/List;
 
     .line 54
     .line 55
-    sget-object v0, Lro2;->f:Lbj4;
+    sget-object v0, Lwo2;->f:Lld4;
 
     .line 56
     .line 57
-    invoke-static {v0, p0, p0, p1}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {v0, p0, p0, p1}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 58
     .line 59
@@ -424,16 +389,16 @@
     move-result-object v0
 
     .line 61
-    invoke-static {v0}, Lgc1;->s(Lg6a;)V
+    invoke-static {v0}, Ltc1;->q(Llkf;)V
 
     .line 62
     .line 63
     .line 64
-    iput-object p1, p0, Lro2;->e:Ljava/util/List;
+    iput-object p1, p0, Lwo2;->e:Ljava/util/List;
 
     .line 65
     .line 66
-    invoke-virtual {p2, p0}, Lle0;->a(Lpv0;)V
+    invoke-virtual {p2, p0}, Lhf0;->a(Lew0;)V
 
     .line 67
     .line 68
@@ -441,7 +406,7 @@
     return-void
 .end method
 
-.method public createFileTypeBox(Z)Lj94;
+.method public createFileTypeBox(Z)Lza4;
     .locals 2
 
     .line 1
@@ -503,7 +468,7 @@
     .line 29
     .line 30
     .line 31
-    new-instance p1, Lj94;
+    new-instance p1, Lza4;
 
     .line 32
     .line 33
@@ -511,7 +476,7 @@
 
     .line 34
     .line 35
-    invoke-direct {p1, v1}, Lx1;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, v1}, Lw1;-><init>(Ljava/lang/String;)V
 
     .line 36
     .line 37
@@ -520,7 +485,7 @@
 
     .line 39
     .line 40
-    iput-object v0, p1, Lj94;->a:Ljava/lang/String;
+    iput-object v0, p1, Lza4;->a:Ljava/lang/String;
 
     .line 41
     .line 42
@@ -528,11 +493,11 @@
 
     .line 43
     .line 44
-    iput-wide v0, p1, Lj94;->b:J
+    iput-wide v0, p1, Lza4;->b:J
 
     .line 45
     .line 46
-    iput-object p0, p1, Lj94;->c:Ljava/util/LinkedList;
+    iput-object p0, p1, Lza4;->c:Ljava/util/LinkedList;
 
     .line 47
     .line 48
@@ -580,7 +545,7 @@
 
     .line 19
     .line 20
-    invoke-virtual {p0, p3}, Lorg/telegram/messenger/video/MP4Builder;->createFileTypeBox(Z)Lj94;
+    invoke-virtual {p0, p3}, Lorg/telegram/messenger/video/MP4Builder;->createFileTypeBox(Z)Lza4;
 
     .line 21
     .line 22
@@ -592,7 +557,7 @@
 
     .line 25
     .line 26
-    invoke-virtual {p1, p3}, Lx1;->getBox(Ljava/nio/channels/WritableByteChannel;)V
+    invoke-virtual {p1, p3}, Lw1;->getBox(Ljava/nio/channels/WritableByteChannel;)V
 
     .line 27
     .line 28
@@ -601,7 +566,7 @@
 
     .line 30
     .line 31
-    invoke-virtual {p1}, Lx1;->getSize()J
+    invoke-virtual {p1}, Lw1;->getSize()J
 
     .line 32
     .line 33
@@ -665,11 +630,11 @@
     return-object p0
 .end method
 
-.method public createMovieBox(Lorg/telegram/messenger/video/Mp4Movie;)Lrd7;
+.method public createMovieBox(Lorg/telegram/messenger/video/Mp4Movie;)Lgf7;
     .locals 17
 
     .line 1
-    new-instance v0, Lrd7;
+    new-instance v0, Lgf7;
 
     .line 2
     .line 3
@@ -677,12 +642,12 @@
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Lz1;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Ly1;-><init>(Ljava/lang/String;)V
 
     .line 6
     .line 7
     .line 8
-    new-instance v1, Lsd7;
+    new-instance v1, Lhf7;
 
     .line 9
     .line 10
@@ -690,7 +655,7 @@
 
     .line 11
     .line 12
-    invoke-direct {v1, v2}, Lx1;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Lw1;-><init>(Ljava/lang/String;)V
 
     .line 13
     .line 14
@@ -699,7 +664,7 @@
 
     .line 16
     .line 17
-    iput-wide v2, v1, Lsd7;->r:D
+    iput-wide v2, v1, Lhf7;->r:D
 
     .line 18
     .line 19
@@ -707,15 +672,15 @@
 
     .line 20
     .line 21
-    iput v2, v1, Lsd7;->s:F
+    iput v2, v1, Lhf7;->s:F
 
     .line 22
     .line 23
-    sget-object v2, Lmh6;->j:Lmh6;
+    sget-object v2, Luj6;->j:Luj6;
 
     .line 24
     .line 25
-    iput-object v2, v1, Lsd7;->w:Lmh6;
+    iput-object v2, v1, Lhf7;->w:Luj6;
 
     .line 26
     .line 27
@@ -728,11 +693,11 @@
     .line 30
     .line 31
     .line 32
-    sget-object v4, Lsd7;->R:Lbj4;
+    sget-object v4, Lhf7;->U:Lld4;
 
     .line 33
     .line 34
-    invoke-static {v4, v1, v1, v3}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {v4, v1, v1, v3}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 35
     .line 36
@@ -740,16 +705,16 @@
     move-result-object v4
 
     .line 38
-    invoke-static {v4}, Lgc1;->s(Lg6a;)V
+    invoke-static {v4}, Ltc1;->q(Llkf;)V
 
     .line 39
     .line 40
     .line 41
-    iput-object v3, v1, Lsd7;->e:Ljava/util/Date;
+    iput-object v3, v1, Lhf7;->e:Ljava/util/Date;
 
     .line 42
     .line 43
-    invoke-static {v3}, Lsae;->a(Ljava/util/Date;)J
+    invoke-static {v3}, Lz2h;->a(Ljava/util/Date;)J
 
     .line 44
     .line 45
@@ -772,7 +737,7 @@
 
     .line 55
     .line 56
-    invoke-virtual {v1}, Lf2;->h()V
+    invoke-virtual {v1}, Le2;->h()V
 
     .line 57
     .line 58
@@ -787,11 +752,11 @@
     .line 62
     .line 63
     .line 64
-    sget-object v4, Lsd7;->S:Lbj4;
+    sget-object v4, Lhf7;->V:Lld4;
 
     .line 65
     .line 66
-    invoke-static {v4, v1, v1, v3}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {v4, v1, v1, v3}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 67
     .line 68
@@ -799,16 +764,16 @@
     move-result-object v4
 
     .line 70
-    invoke-static {v4}, Lgc1;->s(Lg6a;)V
+    invoke-static {v4}, Ltc1;->q(Llkf;)V
 
     .line 71
     .line 72
     .line 73
-    iput-object v3, v1, Lsd7;->f:Ljava/util/Date;
+    iput-object v3, v1, Lhf7;->f:Ljava/util/Date;
 
     .line 74
     .line 75
-    invoke-static {v3}, Lsae;->a(Ljava/util/Date;)J
+    invoke-static {v3}, Lz2h;->a(Ljava/util/Date;)J
 
     .line 76
     .line 77
@@ -824,17 +789,17 @@
 
     .line 82
     .line 83
-    invoke-virtual {v1}, Lf2;->h()V
+    invoke-virtual {v1}, Le2;->h()V
 
     .line 84
     .line 85
     .line 86
     :cond_1
-    sget-object v3, Lsd7;->V:Lbj4;
+    sget-object v3, Lhf7;->Y:Lld4;
 
     .line 87
     .line 88
-    invoke-static {v3, v1, v1, v2}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {v3, v1, v1, v2}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 89
     .line 90
@@ -842,12 +807,12 @@
     move-result-object v3
 
     .line 92
-    invoke-static {v3}, Lgc1;->s(Lg6a;)V
+    invoke-static {v3}, Ltc1;->q(Llkf;)V
 
     .line 93
     .line 94
     .line 95
-    iput-object v2, v1, Lsd7;->w:Lmh6;
+    iput-object v2, v1, Lhf7;->w:Luj6;
 
     .line 96
     .line 97
@@ -961,7 +926,7 @@
     move-wide v15, v5
 
     .line 146
-    sget-object v4, Lsd7;->U:Lbj4;
+    sget-object v4, Lhf7;->X:Lld4;
 
     .line 147
     .line 148
@@ -974,7 +939,7 @@
     .line 151
     .line 152
     .line 153
-    invoke-static {v4, v1, v1, v5}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {v4, v1, v1, v5}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 154
     .line 155
@@ -982,12 +947,12 @@
     move-result-object v4
 
     .line 157
-    invoke-static {v4}, Lgc1;->s(Lg6a;)V
+    invoke-static {v4}, Ltc1;->q(Llkf;)V
 
     .line 158
     .line 159
     .line 160
-    iput-wide v9, v1, Lsd7;->n:J
+    iput-wide v9, v1, Lhf7;->n:J
 
     .line 161
     .line 162
@@ -999,13 +964,13 @@
 
     .line 165
     .line 166
-    invoke-virtual {v1}, Lf2;->h()V
+    invoke-virtual {v1}, Le2;->h()V
 
     .line 167
     .line 168
     .line 169
     :cond_4
-    sget-object v4, Lsd7;->T:Lbj4;
+    sget-object v4, Lhf7;->W:Lld4;
 
     .line 170
     .line 171
@@ -1018,7 +983,7 @@
     .line 174
     .line 175
     .line 176
-    invoke-static {v4, v1, v1, v5}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {v4, v1, v1, v5}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 177
     .line 178
@@ -1026,12 +991,12 @@
     move-result-object v4
 
     .line 180
-    invoke-static {v4}, Lgc1;->s(Lg6a;)V
+    invoke-static {v4}, Ltc1;->q(Llkf;)V
 
     .line 181
     .line 182
     .line 183
-    iput-wide v2, v1, Lsd7;->h:J
+    iput-wide v2, v1, Lhf7;->h:J
 
     .line 184
     .line 185
@@ -1058,7 +1023,7 @@
     int-to-long v2, v2
 
     .line 196
-    sget-object v4, Lsd7;->W:Lbj4;
+    sget-object v4, Lhf7;->Z:Lld4;
 
     .line 197
     .line 198
@@ -1071,7 +1036,7 @@
     .line 201
     .line 202
     .line 203
-    invoke-static {v4, v1, v1, v5}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {v4, v1, v1, v5}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 204
     .line 205
@@ -1079,16 +1044,16 @@
     move-result-object v4
 
     .line 207
-    invoke-static {v4}, Lgc1;->s(Lg6a;)V
+    invoke-static {v4}, Ltc1;->q(Llkf;)V
 
     .line 208
     .line 209
     .line 210
-    iput-wide v2, v1, Lsd7;->x:J
+    iput-wide v2, v1, Lhf7;->x:J
 
     .line 211
     .line 212
-    invoke-virtual {v0, v1}, Lle0;->a(Lpv0;)V
+    invoke-virtual {v0, v1}, Lhf0;->a(Lew0;)V
 
     .line 213
     .line 214
@@ -1138,7 +1103,7 @@
 
     .line 236
     .line 237
-    invoke-virtual {v4, v3, v5}, Lorg/telegram/messenger/video/MP4Builder;->createTrackBox(Lorg/telegram/messenger/video/Track;Lorg/telegram/messenger/video/Mp4Movie;)Lsxb;
+    invoke-virtual {v4, v3, v5}, Lorg/telegram/messenger/video/MP4Builder;->createTrackBox(Lorg/telegram/messenger/video/Track;Lorg/telegram/messenger/video/Mp4Movie;)Llle;
 
     .line 238
     .line 239
@@ -1146,7 +1111,7 @@
     move-result-object v3
 
     .line 241
-    invoke-virtual {v0, v3}, Lle0;->a(Lpv0;)V
+    invoke-virtual {v0, v3}, Lhf0;->a(Lew0;)V
 
     .line 242
     .line 243
@@ -1158,18 +1123,18 @@
     return-object v0
 .end method
 
-.method public createSidx(Lorg/telegram/messenger/video/Track;Lnq9;)V
+.method public createSidx(Lorg/telegram/messenger/video/Track;Lsr9;)V
     .locals 0
 
     .line 1
     return-void
 .end method
 
-.method public createStbl(Lorg/telegram/messenger/video/Track;)Lpv0;
+.method public createStbl(Lorg/telegram/messenger/video/Track;)Lew0;
     .locals 2
 
     .line 1
-    new-instance v0, Lnq9;
+    new-instance v0, Lsr9;
 
     .line 2
     .line 3
@@ -1177,42 +1142,42 @@
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Lz1;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Ly1;-><init>(Ljava/lang/String;)V
 
     .line 6
     .line 7
     .line 8
-    invoke-virtual {p0, p1, v0}, Lorg/telegram/messenger/video/MP4Builder;->createStsd(Lorg/telegram/messenger/video/Track;Lnq9;)V
+    invoke-virtual {p0, p1, v0}, Lorg/telegram/messenger/video/MP4Builder;->createStsd(Lorg/telegram/messenger/video/Track;Lsr9;)V
 
     .line 9
     .line 10
     .line 11
-    invoke-virtual {p0, p1, v0}, Lorg/telegram/messenger/video/MP4Builder;->createStts(Lorg/telegram/messenger/video/Track;Lnq9;)V
+    invoke-virtual {p0, p1, v0}, Lorg/telegram/messenger/video/MP4Builder;->createStts(Lorg/telegram/messenger/video/Track;Lsr9;)V
 
     .line 12
     .line 13
     .line 14
-    invoke-virtual {p0, p1, v0}, Lorg/telegram/messenger/video/MP4Builder;->createCtts(Lorg/telegram/messenger/video/Track;Lnq9;)V
+    invoke-virtual {p0, p1, v0}, Lorg/telegram/messenger/video/MP4Builder;->createCtts(Lorg/telegram/messenger/video/Track;Lsr9;)V
 
     .line 15
     .line 16
     .line 17
-    invoke-virtual {p0, p1, v0}, Lorg/telegram/messenger/video/MP4Builder;->createStss(Lorg/telegram/messenger/video/Track;Lnq9;)V
+    invoke-virtual {p0, p1, v0}, Lorg/telegram/messenger/video/MP4Builder;->createStss(Lorg/telegram/messenger/video/Track;Lsr9;)V
 
     .line 18
     .line 19
     .line 20
-    invoke-virtual {p0, p1, v0}, Lorg/telegram/messenger/video/MP4Builder;->createStsc(Lorg/telegram/messenger/video/Track;Lnq9;)V
+    invoke-virtual {p0, p1, v0}, Lorg/telegram/messenger/video/MP4Builder;->createStsc(Lorg/telegram/messenger/video/Track;Lsr9;)V
 
     .line 21
     .line 22
     .line 23
-    invoke-virtual {p0, p1, v0}, Lorg/telegram/messenger/video/MP4Builder;->createStsz(Lorg/telegram/messenger/video/Track;Lnq9;)V
+    invoke-virtual {p0, p1, v0}, Lorg/telegram/messenger/video/MP4Builder;->createStsz(Lorg/telegram/messenger/video/Track;Lsr9;)V
 
     .line 24
     .line 25
     .line 26
-    invoke-virtual {p0, p1, v0}, Lorg/telegram/messenger/video/MP4Builder;->createStco(Lorg/telegram/messenger/video/Track;Lnq9;)V
+    invoke-virtual {p0, p1, v0}, Lorg/telegram/messenger/video/MP4Builder;->createStco(Lorg/telegram/messenger/video/Track;Lsr9;)V
 
     .line 27
     .line 28
@@ -1220,7 +1185,7 @@
     return-object v0
 .end method
 
-.method public createStco(Lorg/telegram/messenger/video/Track;Lnq9;)V
+.method public createStco(Lorg/telegram/messenger/video/Track;Lsr9;)V
     .locals 11
 
     .line 1
@@ -1408,7 +1373,7 @@
 
     .line 87
     :cond_3
-    new-instance p0, Luwa;
+    new-instance p0, Lkxa;
 
     .line 88
     .line 89
@@ -1416,7 +1381,7 @@
 
     .line 90
     .line 91
-    invoke-direct {p0, v0}, Lx1;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, v0}, Lw1;-><init>(Ljava/lang/String;)V
 
     .line 92
     .line 93
@@ -1425,15 +1390,15 @@
 
     .line 95
     .line 96
-    iput-object v0, p0, Luwa;->f:[J
+    iput-object v0, p0, Lkxa;->f:[J
 
     .line 97
     .line 98
-    sget-object v0, Luwa;->n:Lbj4;
+    sget-object v0, Lkxa;->n:Lld4;
 
     .line 99
     .line 100
-    invoke-static {v0, p0, p0, p1}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {v0, p0, p0, p1}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 101
     .line 102
@@ -1441,16 +1406,16 @@
     move-result-object v0
 
     .line 104
-    invoke-static {v0}, Lgc1;->s(Lg6a;)V
+    invoke-static {v0}, Ltc1;->q(Llkf;)V
 
     .line 105
     .line 106
     .line 107
-    iput-object p1, p0, Luwa;->f:[J
+    iput-object p1, p0, Lkxa;->f:[J
 
     .line 108
     .line 109
-    invoke-virtual {p2, p0}, Lle0;->a(Lpv0;)V
+    invoke-virtual {p2, p0}, Lhf0;->a(Lew0;)V
 
     .line 110
     .line 111
@@ -1458,11 +1423,11 @@
     return-void
 .end method
 
-.method public createStsc(Lorg/telegram/messenger/video/Track;Lnq9;)V
+.method public createStsc(Lorg/telegram/messenger/video/Track;Lsr9;)V
     .locals 14
 
     .line 1
-    new-instance p0, Lpq9;
+    new-instance p0, Lur9;
 
     .line 2
     .line 3
@@ -1470,7 +1435,7 @@
 
     .line 4
     .line 5
-    invoke-direct {p0, v0}, Lx1;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, v0}, Lw1;-><init>(Ljava/lang/String;)V
 
     .line 6
     .line 7
@@ -1479,7 +1444,7 @@
 
     .line 9
     .line 10
-    iput-object v0, p0, Lpq9;->e:Ljava/util/List;
+    iput-object v0, p0, Lur9;->e:Ljava/util/List;
 
     .line 11
     .line 12
@@ -1492,11 +1457,11 @@
     .line 15
     .line 16
     .line 17
-    sget-object v1, Lpq9;->h:Lbj4;
+    sget-object v1, Lur9;->h:Lld4;
 
     .line 18
     .line 19
-    invoke-static {v1, p0, p0, v0}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {v1, p0, p0, v0}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 20
     .line 21
@@ -1504,12 +1469,12 @@
     move-result-object v1
 
     .line 23
-    invoke-static {v1}, Lgc1;->s(Lg6a;)V
+    invoke-static {v1}, Ltc1;->q(Llkf;)V
 
     .line 24
     .line 25
     .line 26
-    iput-object v0, p0, Lpq9;->e:Ljava/util/List;
+    iput-object v0, p0, Lur9;->e:Ljava/util/List;
 
     .line 27
     .line 28
@@ -1647,11 +1612,11 @@
 
     .line 89
     .line 90
-    sget-object v3, Lpq9;->f:Lbj4;
+    sget-object v3, Lur9;->f:Lld4;
 
     .line 91
     .line 92
-    invoke-static {v3, p0, p0}, Lu34;->b(Lbj4;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {v3, p0, p0}, Lp54;->b(Lld4;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 93
     .line 94
@@ -1659,16 +1624,16 @@
     move-result-object v3
 
     .line 96
-    invoke-static {v3}, Lgc1;->s(Lg6a;)V
+    invoke-static {v3}, Ltc1;->q(Llkf;)V
 
     .line 97
     .line 98
     .line 99
-    iget-object v3, p0, Lpq9;->e:Ljava/util/List;
+    iget-object v3, p0, Lur9;->e:Ljava/util/List;
 
     .line 100
     .line 101
-    new-instance v7, Loq9;
+    new-instance v7, Ltr9;
 
     .line 102
     .line 103
@@ -1682,7 +1647,7 @@
 
     .line 106
     .line 107
-    invoke-direct/range {v7 .. v13}, Loq9;-><init>(JJJ)V
+    invoke-direct/range {v7 .. v13}, Ltr9;-><init>(JJJ)V
 
     .line 108
     .line 109
@@ -1716,7 +1681,7 @@
 
     .line 121
     .line 122
-    invoke-virtual {v3, p0}, Lle0;->a(Lpv0;)V
+    invoke-virtual {v3, p0}, Lhf0;->a(Lew0;)V
 
     .line 123
     .line 124
@@ -1724,11 +1689,11 @@
     return-void
 .end method
 
-.method public createStsd(Lorg/telegram/messenger/video/Track;Lnq9;)V
+.method public createStsd(Lorg/telegram/messenger/video/Track;Lsr9;)V
     .locals 0
 
     .line 1
-    invoke-virtual {p1}, Lorg/telegram/messenger/video/Track;->getSampleDescriptionBox()Lhq9;
+    invoke-virtual {p1}, Lorg/telegram/messenger/video/Track;->getSampleDescriptionBox()Llr9;
 
     .line 2
     .line 3
@@ -1736,7 +1701,7 @@
     move-result-object p0
 
     .line 5
-    invoke-virtual {p2, p0}, Lle0;->a(Lpv0;)V
+    invoke-virtual {p2, p0}, Lhf0;->a(Lew0;)V
 
     .line 6
     .line 7
@@ -1744,7 +1709,7 @@
     return-void
 .end method
 
-.method public createStss(Lorg/telegram/messenger/video/Track;Lnq9;)V
+.method public createStss(Lorg/telegram/messenger/video/Track;Lsr9;)V
     .locals 1
 
     .line 1
@@ -1767,7 +1732,7 @@
 
     .line 9
     .line 10
-    new-instance p1, Lycb;
+    new-instance p1, Lmdb;
 
     .line 11
     .line 12
@@ -1775,16 +1740,16 @@
 
     .line 13
     .line 14
-    invoke-direct {p1, v0}, Lx1;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, v0}, Lw1;-><init>(Ljava/lang/String;)V
 
     .line 15
     .line 16
     .line 17
-    sget-object v0, Lycb;->h:Lbj4;
+    sget-object v0, Lmdb;->h:Lld4;
 
     .line 18
     .line 19
-    invoke-static {v0, p1, p1, p0}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {v0, p1, p1, p0}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 20
     .line 21
@@ -1792,16 +1757,16 @@
     move-result-object v0
 
     .line 23
-    invoke-static {v0}, Lgc1;->s(Lg6a;)V
+    invoke-static {v0}, Ltc1;->q(Llkf;)V
 
     .line 24
     .line 25
     .line 26
-    iput-object p0, p1, Lycb;->e:[J
+    iput-object p0, p1, Lmdb;->e:[J
 
     .line 27
     .line 28
-    invoke-virtual {p2, p1}, Lle0;->a(Lpv0;)V
+    invoke-virtual {p2, p1}, Lhf0;->a(Lew0;)V
 
     .line 29
     .line 30
@@ -1810,11 +1775,11 @@
     return-void
 .end method
 
-.method public createStsz(Lorg/telegram/messenger/video/Track;Lnq9;)V
+.method public createStsz(Lorg/telegram/messenger/video/Track;Lsr9;)V
     .locals 2
 
     .line 1
-    new-instance v0, Llq9;
+    new-instance v0, Lqr9;
 
     .line 2
     .line 3
@@ -1822,7 +1787,7 @@
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Lx1;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Lw1;-><init>(Ljava/lang/String;)V
 
     .line 6
     .line 7
@@ -1834,7 +1799,7 @@
 
     .line 10
     .line 11
-    iput-object v1, v0, Llq9;->f:[J
+    iput-object v1, v0, Lqr9;->f:[J
 
     .line 12
     .line 13
@@ -1854,11 +1819,11 @@
 
     .line 20
     .line 21
-    sget-object p1, Llq9;->s:Lbj4;
+    sget-object p1, Lqr9;->s:Lld4;
 
     .line 22
     .line 23
-    invoke-static {p1, v0, v0, p0}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {p1, v0, v0, p0}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 24
     .line 25
@@ -1866,16 +1831,16 @@
     move-result-object p1
 
     .line 27
-    invoke-static {p1}, Lgc1;->s(Lg6a;)V
+    invoke-static {p1}, Ltc1;->q(Llkf;)V
 
     .line 28
     .line 29
     .line 30
-    iput-object p0, v0, Llq9;->f:[J
+    iput-object p0, v0, Lqr9;->f:[J
 
     .line 31
     .line 32
-    invoke-virtual {p2, v0}, Lle0;->a(Lpv0;)V
+    invoke-virtual {p2, v0}, Lhf0;->a(Lew0;)V
 
     .line 33
     .line 34
@@ -1883,7 +1848,7 @@
     return-void
 .end method
 
-.method public createStts(Lorg/telegram/messenger/video/Track;Lnq9;)V
+.method public createStts(Lorg/telegram/messenger/video/Track;Lsr9;)V
     .locals 8
 
     .line 1
@@ -1930,7 +1895,7 @@
 
     .line 20
     .line 21
-    iget-wide v6, v0, Lwnb;->b:J
+    iget-wide v6, v0, Lmbe;->b:J
 
     .line 22
     .line 23
@@ -1942,14 +1907,14 @@
 
     .line 26
     .line 27
-    iget-wide v2, v0, Lwnb;->a:J
+    iget-wide v2, v0, Lmbe;->a:J
 
     .line 28
     .line 29
     add-long/2addr v2, v4
 
     .line 30
-    iput-wide v2, v0, Lwnb;->a:J
+    iput-wide v2, v0, Lmbe;->a:J
 
     .line 31
     .line 32
@@ -1957,11 +1922,11 @@
 
     .line 33
     :cond_0
-    new-instance v0, Lwnb;
+    new-instance v0, Lmbe;
 
     .line 34
     .line 35
-    invoke-direct {v0, v4, v5, v2, v3}, Lwnb;-><init>(JJ)V
+    invoke-direct {v0, v4, v5, v2, v3}, Lmbe;-><init>(JJ)V
 
     .line 36
     .line 37
@@ -1980,7 +1945,7 @@
 
     .line 44
     :cond_1
-    new-instance p1, Lxnb;
+    new-instance p1, Lnbe;
 
     .line 45
     .line 46
@@ -1988,7 +1953,7 @@
 
     .line 47
     .line 48
-    invoke-direct {p1, v0}, Lx1;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, v0}, Lw1;-><init>(Ljava/lang/String;)V
 
     .line 49
     .line 50
@@ -1997,15 +1962,15 @@
 
     .line 52
     .line 53
-    iput-object v0, p1, Lxnb;->e:Ljava/util/List;
+    iput-object v0, p1, Lnbe;->e:Ljava/util/List;
 
     .line 54
     .line 55
-    sget-object v0, Lxnb;->f:Lbj4;
+    sget-object v0, Lnbe;->f:Lld4;
 
     .line 56
     .line 57
-    invoke-static {v0, p1, p1, p0}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {v0, p1, p1, p0}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 58
     .line 59
@@ -2013,16 +1978,16 @@
     move-result-object v0
 
     .line 61
-    invoke-static {v0}, Lgc1;->s(Lg6a;)V
+    invoke-static {v0}, Ltc1;->q(Llkf;)V
 
     .line 62
     .line 63
     .line 64
-    iput-object p0, p1, Lxnb;->e:Ljava/util/List;
+    iput-object p0, p1, Lnbe;->e:Ljava/util/List;
 
     .line 65
     .line 66
-    invoke-virtual {p2, p1}, Lle0;->a(Lpv0;)V
+    invoke-virtual {p2, p1}, Lhf0;->a(Lew0;)V
 
     .line 67
     .line 68
@@ -2030,11 +1995,11 @@
     return-void
 .end method
 
-.method public createTrackBox(Lorg/telegram/messenger/video/Track;Lorg/telegram/messenger/video/Mp4Movie;)Lsxb;
+.method public createTrackBox(Lorg/telegram/messenger/video/Track;Lorg/telegram/messenger/video/Mp4Movie;)Llle;
     .locals 11
 
     .line 1
-    new-instance v0, Lsxb;
+    new-instance v0, Llle;
 
     .line 2
     .line 3
@@ -2042,12 +2007,12 @@
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Lz1;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Ly1;-><init>(Ljava/lang/String;)V
 
     .line 6
     .line 7
     .line 8
-    new-instance v1, Lxxb;
+    new-instance v1, Lqle;
 
     .line 9
     .line 10
@@ -2055,20 +2020,20 @@
 
     .line 11
     .line 12
-    invoke-direct {v1, v2}, Lx1;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Lw1;-><init>(Ljava/lang/String;)V
 
     .line 13
     .line 14
     .line 15
-    sget-object v2, Lmh6;->j:Lmh6;
+    sget-object v2, Luj6;->j:Luj6;
 
     .line 16
     .line 17
-    iput-object v2, v1, Lxxb;->x:Lmh6;
+    iput-object v2, v1, Lqle;->x:Luj6;
 
     .line 18
     .line 19
-    sget-object v3, Lxxb;->a0:Lbj4;
+    sget-object v3, Lqle;->d0:Lld4;
 
     .line 20
     .line 21
@@ -2084,7 +2049,7 @@
     .line 25
     .line 26
     .line 27
-    invoke-static {v3, v1, v1, v4}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {v3, v1, v1, v4}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 28
     .line 29
@@ -2092,7 +2057,7 @@
     move-result-object v3
 
     .line 31
-    invoke-static {}, La99;->a()La99;
+    invoke-static {}, Lga9;->a()Lga9;
 
     .line 32
     .line 33
@@ -2105,12 +2070,12 @@
     .line 36
     .line 37
     .line 38
-    invoke-static {v3}, La99;->b(Lg6a;)V
+    invoke-static {v3}, Lga9;->b(Llkf;)V
 
     .line 39
     .line 40
     .line 41
-    invoke-virtual {v1}, Lf2;->d()I
+    invoke-virtual {v1}, Le2;->d()I
 
     .line 42
     .line 43
@@ -2121,12 +2086,12 @@
     or-int/2addr v3, v5
 
     .line 46
-    invoke-virtual {v1, v3}, Lf2;->g(I)V
+    invoke-virtual {v1, v3}, Le2;->g(I)V
 
     .line 47
     .line 48
     .line 49
-    sget-object v3, Lxxb;->b0:Lbj4;
+    sget-object v3, Lqle;->e0:Lld4;
 
     .line 50
     .line 51
@@ -2139,7 +2104,7 @@
     .line 54
     .line 55
     .line 56
-    invoke-static {v3, v1, v1, v4}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {v3, v1, v1, v4}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 57
     .line 58
@@ -2147,7 +2112,7 @@
     move-result-object v3
 
     .line 60
-    invoke-static {}, La99;->a()La99;
+    invoke-static {}, Lga9;->a()Lga9;
 
     .line 61
     .line 62
@@ -2160,12 +2125,12 @@
     .line 65
     .line 66
     .line 67
-    invoke-static {v3}, La99;->b(Lg6a;)V
+    invoke-static {v3}, Lga9;->b(Llkf;)V
 
     .line 68
     .line 69
     .line 70
-    invoke-virtual {v1}, Lf2;->d()I
+    invoke-virtual {v1}, Le2;->d()I
 
     .line 71
     .line 72
@@ -2179,12 +2144,12 @@
     or-int/2addr v3, v4
 
     .line 76
-    invoke-virtual {v1, v3}, Lf2;->g(I)V
+    invoke-virtual {v1, v3}, Le2;->g(I)V
 
     .line 77
     .line 78
     .line 79
-    sget-object v3, Lxxb;->c0:Lbj4;
+    sget-object v3, Lqle;->f0:Lld4;
 
     .line 80
     .line 81
@@ -2197,7 +2162,7 @@
     .line 84
     .line 85
     .line 86
-    invoke-static {v3, v1, v1, v6}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {v3, v1, v1, v6}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 87
     .line 88
@@ -2205,7 +2170,7 @@
     move-result-object v3
 
     .line 90
-    invoke-static {}, La99;->a()La99;
+    invoke-static {}, Lga9;->a()Lga9;
 
     .line 91
     .line 92
@@ -2218,12 +2183,12 @@
     .line 95
     .line 96
     .line 97
-    invoke-static {v3}, La99;->b(Lg6a;)V
+    invoke-static {v3}, Lga9;->b(Llkf;)V
 
     .line 98
     .line 99
     .line 100
-    invoke-virtual {v1}, Lf2;->d()I
+    invoke-virtual {v1}, Le2;->d()I
 
     .line 101
     .line 102
@@ -2235,7 +2200,7 @@
 
     .line 105
     .line 106
-    invoke-virtual {v1, v3}, Lf2;->g(I)V
+    invoke-virtual {v1, v3}, Le2;->g(I)V
 
     .line 107
     .line 108
@@ -2252,11 +2217,11 @@
 
     .line 114
     .line 115
-    sget-object v3, Lxxb;->X:Lbj4;
+    sget-object v3, Lqle;->a0:Lld4;
 
     .line 116
     .line 117
-    invoke-static {v3, v1, v1, v2}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {v3, v1, v1, v2}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 118
     .line 119
@@ -2264,12 +2229,12 @@
     move-result-object v3
 
     .line 121
-    invoke-static {v3}, Lgc1;->s(Lg6a;)V
+    invoke-static {v3}, Ltc1;->q(Llkf;)V
 
     .line 122
     .line 123
     .line 124
-    iput-object v2, v1, Lxxb;->x:Lmh6;
+    iput-object v2, v1, Lqle;->x:Luj6;
 
     .line 125
     .line 126
@@ -2277,7 +2242,7 @@
 
     .line 127
     :cond_0
-    invoke-virtual {p2}, Lorg/telegram/messenger/video/Mp4Movie;->getMatrix()Lmh6;
+    invoke-virtual {p2}, Lorg/telegram/messenger/video/Mp4Movie;->getMatrix()Luj6;
 
     .line 128
     .line 129
@@ -2285,11 +2250,11 @@
     move-result-object v2
 
     .line 131
-    sget-object v3, Lxxb;->X:Lbj4;
+    sget-object v3, Lqle;->a0:Lld4;
 
     .line 132
     .line 133
-    invoke-static {v3, v1, v1, v2}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {v3, v1, v1, v2}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 134
     .line 135
@@ -2297,17 +2262,17 @@
     move-result-object v3
 
     .line 137
-    invoke-static {v3}, Lgc1;->s(Lg6a;)V
+    invoke-static {v3}, Ltc1;->q(Llkf;)V
 
     .line 138
     .line 139
     .line 140
-    iput-object v2, v1, Lxxb;->x:Lmh6;
+    iput-object v2, v1, Lqle;->x:Luj6;
 
     .line 141
     .line 142
     :goto_0
-    sget-object v2, Lxxb;->V:Lbj4;
+    sget-object v2, Lqle;->Y:Lld4;
 
     .line 143
     .line 144
@@ -2323,7 +2288,7 @@
     .line 148
     .line 149
     .line 150
-    invoke-static {v2, v1, v1, v3}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {v2, v1, v1, v3}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 151
     .line 152
@@ -2331,12 +2296,12 @@
     move-result-object v2
 
     .line 154
-    invoke-static {v2}, Lgc1;->s(Lg6a;)V
+    invoke-static {v2}, Ltc1;->q(Llkf;)V
 
     .line 155
     .line 156
     .line 157
-    iput v6, v1, Lxxb;->s:I
+    iput v6, v1, Lqle;->s:I
 
     .line 158
     .line 159
@@ -2348,11 +2313,11 @@
     move-result-object v2
 
     .line 163
-    sget-object v3, Lxxb;->Q:Lbj4;
+    sget-object v3, Lqle;->T:Lld4;
 
     .line 164
     .line 165
-    invoke-static {v3, v1, v1, v2}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {v3, v1, v1, v2}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 166
     .line 167
@@ -2360,16 +2325,16 @@
     move-result-object v3
 
     .line 169
-    invoke-static {v3}, Lgc1;->s(Lg6a;)V
+    invoke-static {v3}, Ltc1;->q(Llkf;)V
 
     .line 170
     .line 171
     .line 172
-    iput-object v2, v1, Lxxb;->e:Ljava/util/Date;
+    iput-object v2, v1, Lqle;->e:Ljava/util/Date;
 
     .line 173
     .line 174
-    invoke-static {v2}, Lsae;->a(Ljava/util/Date;)J
+    invoke-static {v2}, Lz2h;->a(Ljava/util/Date;)J
 
     .line 175
     .line 176
@@ -2392,7 +2357,7 @@
 
     .line 186
     .line 187
-    invoke-virtual {v1}, Lf2;->h()V
+    invoke-virtual {v1}, Le2;->h()V
 
     .line 188
     .line 189
@@ -2431,7 +2396,7 @@
     div-long/2addr v9, v2
 
     .line 205
-    sget-object p2, Lxxb;->T:Lbj4;
+    sget-object p2, Lqle;->W:Lld4;
 
     .line 206
     .line 207
@@ -2444,7 +2409,7 @@
     .line 210
     .line 211
     .line 212
-    invoke-static {p2, v1, v1, v2}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {p2, v1, v1, v2}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 213
     .line 214
@@ -2452,12 +2417,12 @@
     move-result-object p2
 
     .line 216
-    invoke-static {p2}, Lgc1;->s(Lg6a;)V
+    invoke-static {p2}, Ltc1;->q(Llkf;)V
 
     .line 217
     .line 218
     .line 219
-    iput-wide v9, v1, Lxxb;->n:J
+    iput-wide v9, v1, Lqle;->n:J
 
     .line 220
     .line 221
@@ -2469,7 +2434,7 @@
 
     .line 224
     .line 225
-    invoke-virtual {v1, v5}, Lf2;->g(I)V
+    invoke-virtual {v1, v5}, Le2;->g(I)V
 
     .line 226
     .line 227
@@ -2486,7 +2451,7 @@
     int-to-double v2, p2
 
     .line 233
-    sget-object p2, Lxxb;->Z:Lbj4;
+    sget-object p2, Lqle;->c0:Lld4;
 
     .line 234
     .line 235
@@ -2499,7 +2464,7 @@
     .line 238
     .line 239
     .line 240
-    invoke-static {p2, v1, v1, v9}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {p2, v1, v1, v9}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 241
     .line 242
@@ -2507,12 +2472,12 @@
     move-result-object p2
 
     .line 244
-    invoke-static {p2}, Lgc1;->s(Lg6a;)V
+    invoke-static {p2}, Ltc1;->q(Llkf;)V
 
     .line 245
     .line 246
     .line 247
-    iput-wide v2, v1, Lxxb;->E:D
+    iput-wide v2, v1, Lqle;->H:D
 
     .line 248
     .line 249
@@ -2527,7 +2492,7 @@
     int-to-double v2, p2
 
     .line 254
-    sget-object p2, Lxxb;->Y:Lbj4;
+    sget-object p2, Lqle;->b0:Lld4;
 
     .line 255
     .line 256
@@ -2540,7 +2505,7 @@
     .line 259
     .line 260
     .line 261
-    invoke-static {p2, v1, v1, v9}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {p2, v1, v1, v9}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 262
     .line 263
@@ -2548,16 +2513,16 @@
     move-result-object p2
 
     .line 265
-    invoke-static {p2}, Lgc1;->s(Lg6a;)V
+    invoke-static {p2}, Ltc1;->q(Llkf;)V
 
     .line 266
     .line 267
     .line 268
-    iput-wide v2, v1, Lxxb;->y:D
+    iput-wide v2, v1, Lqle;->y:D
 
     .line 269
     .line 270
-    sget-object p2, Lxxb;->U:Lbj4;
+    sget-object p2, Lqle;->X:Lld4;
 
     .line 271
     .line 272
@@ -2570,7 +2535,7 @@
     .line 275
     .line 276
     .line 277
-    invoke-static {p2, v1, v1, v2}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {p2, v1, v1, v2}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 278
     .line 279
@@ -2578,12 +2543,12 @@
     move-result-object p2
 
     .line 281
-    invoke-static {p2}, Lgc1;->s(Lg6a;)V
+    invoke-static {p2}, Ltc1;->q(Llkf;)V
 
     .line 282
     .line 283
     .line 284
-    iput v6, v1, Lxxb;->r:I
+    iput v6, v1, Lqle;->r:I
 
     .line 285
     .line 286
@@ -2596,11 +2561,11 @@
     .line 289
     .line 290
     .line 291
-    sget-object v2, Lxxb;->R:Lbj4;
+    sget-object v2, Lqle;->U:Lld4;
 
     .line 292
     .line 293
-    invoke-static {v2, v1, v1, p2}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {v2, v1, v1, p2}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 294
     .line 295
@@ -2608,16 +2573,16 @@
     move-result-object v2
 
     .line 297
-    invoke-static {v2}, Lgc1;->s(Lg6a;)V
+    invoke-static {v2}, Ltc1;->q(Llkf;)V
 
     .line 298
     .line 299
     .line 300
-    iput-object p2, v1, Lxxb;->f:Ljava/util/Date;
+    iput-object p2, v1, Lqle;->f:Ljava/util/Date;
 
     .line 301
     .line 302
-    invoke-static {p2}, Lsae;->a(Ljava/util/Date;)J
+    invoke-static {p2}, Lz2h;->a(Ljava/util/Date;)J
 
     .line 303
     .line 304
@@ -2633,7 +2598,7 @@
 
     .line 309
     .line 310
-    invoke-virtual {v1}, Lf2;->h()V
+    invoke-virtual {v1}, Le2;->h()V
 
     .line 311
     .line 312
@@ -2654,7 +2619,7 @@
     add-long/2addr v2, v7
 
     .line 320
-    sget-object p2, Lxxb;->S:Lbj4;
+    sget-object p2, Lqle;->V:Lld4;
 
     .line 321
     .line 322
@@ -2667,7 +2632,7 @@
     .line 325
     .line 326
     .line 327
-    invoke-static {p2, v1, v1, v7}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {p2, v1, v1, v7}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 328
     .line 329
@@ -2675,12 +2640,12 @@
     move-result-object p2
 
     .line 331
-    invoke-static {p2}, Lgc1;->s(Lg6a;)V
+    invoke-static {p2}, Ltc1;->q(Llkf;)V
 
     .line 332
     .line 333
     .line 334
-    iput-wide v2, v1, Lxxb;->h:J
+    iput-wide v2, v1, Lqle;->h:J
 
     .line 335
     .line 336
@@ -2692,7 +2657,7 @@
     move-result p2
 
     .line 340
-    sget-object v2, Lxxb;->W:Lbj4;
+    sget-object v2, Lqle;->Z:Lld4;
 
     .line 341
     .line 342
@@ -2705,7 +2670,7 @@
     .line 345
     .line 346
     .line 347
-    invoke-static {v2, v1, v1, v3}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {v2, v1, v1, v3}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 348
     .line 349
@@ -2713,21 +2678,21 @@
     move-result-object v2
 
     .line 351
-    invoke-static {v2}, Lgc1;->s(Lg6a;)V
+    invoke-static {v2}, Ltc1;->q(Llkf;)V
 
     .line 352
     .line 353
     .line 354
-    iput p2, v1, Lxxb;->w:F
+    iput p2, v1, Lqle;->w:F
 
     .line 355
     .line 356
-    invoke-virtual {v0, v1}, Lle0;->a(Lpv0;)V
+    invoke-virtual {v0, v1}, Lhf0;->a(Lew0;)V
 
     .line 357
     .line 358
     .line 359
-    new-instance p2, Ll23;
+    new-instance p2, Lm23;
 
     .line 360
     .line 361
@@ -2735,17 +2700,17 @@
 
     .line 362
     .line 363
-    invoke-direct {p2, v1, v4}, Ll23;-><init>(Ljava/lang/String;B)V
+    invoke-direct {p2, v1, v4}, Lm23;-><init>(Ljava/lang/String;B)V
 
     .line 364
     .line 365
     .line 366
-    invoke-virtual {v0, p2}, Lle0;->a(Lpv0;)V
+    invoke-virtual {v0, p2}, Lhf0;->a(Lew0;)V
 
     .line 367
     .line 368
     .line 369
-    new-instance v1, Lno6;
+    new-instance v1, Ljq6;
 
     .line 370
     .line 371
@@ -2753,7 +2718,7 @@
 
     .line 372
     .line 373
-    invoke-direct {v1, v2}, Lx1;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Lw1;-><init>(Ljava/lang/String;)V
 
     .line 374
     .line 375
@@ -2767,7 +2732,7 @@
     .line 379
     .line 380
     .line 381
-    iput-object v2, v1, Lno6;->e:Ljava/util/Date;
+    iput-object v2, v1, Ljq6;->e:Ljava/util/Date;
 
     .line 382
     .line 383
@@ -2780,7 +2745,7 @@
     .line 386
     .line 387
     .line 388
-    iput-object v2, v1, Lno6;->f:Ljava/util/Date;
+    iput-object v2, v1, Ljq6;->f:Ljava/util/Date;
 
     .line 389
     .line 390
@@ -2788,7 +2753,7 @@
 
     .line 391
     .line 392
-    iput-object v2, v1, Lno6;->r:Ljava/lang/String;
+    iput-object v2, v1, Ljq6;->r:Ljava/lang/String;
 
     .line 393
     .line 394
@@ -2800,11 +2765,11 @@
     move-result-object v3
 
     .line 398
-    sget-object v4, Lno6;->F:Lbj4;
+    sget-object v4, Ljq6;->I:Lld4;
 
     .line 399
     .line 400
-    invoke-static {v4, v1, v1, v3}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {v4, v1, v1, v3}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 401
     .line 402
@@ -2812,12 +2777,12 @@
     move-result-object v4
 
     .line 404
-    invoke-static {v4}, Lgc1;->s(Lg6a;)V
+    invoke-static {v4}, Ltc1;->q(Llkf;)V
 
     .line 405
     .line 406
     .line 407
-    iput-object v3, v1, Lno6;->e:Ljava/util/Date;
+    iput-object v3, v1, Ljq6;->e:Ljava/util/Date;
 
     .line 408
     .line 409
@@ -2829,7 +2794,7 @@
     move-result-wide v3
 
     .line 413
-    sget-object v7, Lno6;->H:Lbj4;
+    sget-object v7, Ljq6;->K:Lld4;
 
     .line 414
     .line 415
@@ -2842,7 +2807,7 @@
     .line 418
     .line 419
     .line 420
-    invoke-static {v7, v1, v1, v8}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {v7, v1, v1, v8}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 421
     .line 422
@@ -2850,12 +2815,12 @@
     move-result-object v7
 
     .line 424
-    invoke-static {v7}, Lgc1;->s(Lg6a;)V
+    invoke-static {v7}, Ltc1;->q(Llkf;)V
 
     .line 425
     .line 426
     .line 427
-    iput-wide v3, v1, Lno6;->n:J
+    iput-wide v3, v1, Ljq6;->n:J
 
     .line 428
     .line 429
@@ -2870,7 +2835,7 @@
     int-to-long v3, v3
 
     .line 434
-    sget-object v7, Lno6;->G:Lbj4;
+    sget-object v7, Ljq6;->J:Lld4;
 
     .line 435
     .line 436
@@ -2883,7 +2848,7 @@
     .line 439
     .line 440
     .line 441
-    invoke-static {v7, v1, v1, v8}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {v7, v1, v1, v8}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 442
     .line 443
@@ -2891,20 +2856,20 @@
     move-result-object v7
 
     .line 445
-    invoke-static {v7}, Lgc1;->s(Lg6a;)V
+    invoke-static {v7}, Ltc1;->q(Llkf;)V
 
     .line 446
     .line 447
     .line 448
-    iput-wide v3, v1, Lno6;->h:J
+    iput-wide v3, v1, Ljq6;->h:J
 
     .line 449
     .line 450
-    sget-object v3, Lno6;->I:Lbj4;
+    sget-object v3, Ljq6;->L:Lld4;
 
     .line 451
     .line 452
-    invoke-static {v3, v1, v1, v2}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {v3, v1, v1, v2}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 453
     .line 454
@@ -2912,21 +2877,21 @@
     move-result-object v3
 
     .line 456
-    invoke-static {v3}, Lgc1;->s(Lg6a;)V
+    invoke-static {v3}, Ltc1;->q(Llkf;)V
 
     .line 457
     .line 458
     .line 459
-    iput-object v2, v1, Lno6;->r:Ljava/lang/String;
+    iput-object v2, v1, Ljq6;->r:Ljava/lang/String;
 
     .line 460
     .line 461
-    invoke-virtual {p2, v1}, Lle0;->a(Lpv0;)V
+    invoke-virtual {p2, v1}, Lhf0;->a(Lew0;)V
 
     .line 462
     .line 463
     .line 464
-    new-instance v1, Lva5;
+    new-instance v1, Lgd5;
 
     .line 465
     .line 466
@@ -2934,7 +2899,7 @@
 
     .line 467
     .line 468
-    invoke-direct {v1, v2}, Lx1;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Lw1;-><init>(Ljava/lang/String;)V
 
     .line 469
     .line 470
@@ -2942,11 +2907,11 @@
     const/4 v2, 0x0
 
     .line 472
-    iput-object v2, v1, Lva5;->f:Ljava/lang/String;
+    iput-object v2, v1, Lgd5;->f:Ljava/lang/String;
 
     .line 473
     .line 474
-    iput-boolean v5, v1, Lva5;->s:Z
+    iput-boolean v5, v1, Lgd5;->s:Z
 
     .line 475
     .line 476
@@ -2975,11 +2940,11 @@
     .line 486
     .line 487
     :goto_1
-    sget-object v3, Lva5;->y:Lbj4;
+    sget-object v3, Lgd5;->y:Lld4;
 
     .line 488
     .line 489
-    invoke-static {v3, v1, v1, v2}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {v3, v1, v1, v2}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 490
     .line 491
@@ -2987,12 +2952,12 @@
     move-result-object v3
 
     .line 493
-    invoke-static {v3}, Lgc1;->s(Lg6a;)V
+    invoke-static {v3}, Ltc1;->q(Llkf;)V
 
     .line 494
     .line 495
     .line 496
-    iput-object v2, v1, Lva5;->f:Ljava/lang/String;
+    iput-object v2, v1, Lgd5;->f:Ljava/lang/String;
 
     .line 497
     .line 498
@@ -3004,11 +2969,11 @@
     move-result-object v2
 
     .line 502
-    sget-object v3, Lva5;->E:Lbj4;
+    sget-object v3, Lgd5;->H:Lld4;
 
     .line 503
     .line 504
-    invoke-static {v3, v1, v1, v2}, Lu34;->c(Lbj4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lg6a;
+    invoke-static {v3, v1, v1, v2}, Lp54;->c(Lld4;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Llkf;
 
     .line 505
     .line 506
@@ -3016,21 +2981,21 @@
     move-result-object v3
 
     .line 508
-    invoke-static {v3}, Lgc1;->s(Lg6a;)V
+    invoke-static {v3}, Ltc1;->q(Llkf;)V
 
     .line 509
     .line 510
     .line 511
-    iput-object v2, v1, Lva5;->e:Ljava/lang/String;
+    iput-object v2, v1, Lgd5;->e:Ljava/lang/String;
 
     .line 512
     .line 513
-    invoke-virtual {p2, v1}, Lle0;->a(Lpv0;)V
+    invoke-virtual {p2, v1}, Lhf0;->a(Lew0;)V
 
     .line 514
     .line 515
     .line 516
-    new-instance v1, Ll23;
+    new-instance v1, Lm23;
 
     .line 517
     .line 518
@@ -3041,7 +3006,7 @@
     const/4 v3, 0x3
 
     .line 521
-    invoke-direct {v1, v2, v3}, Ll23;-><init>(Ljava/lang/String;B)V
+    invoke-direct {v1, v2, v3}, Lm23;-><init>(Ljava/lang/String;B)V
 
     .line 522
     .line 523
@@ -3054,12 +3019,12 @@
     move-result-object v2
 
     .line 528
-    invoke-virtual {v1, v2}, Lle0;->a(Lpv0;)V
+    invoke-virtual {v1, v2}, Lhf0;->a(Lew0;)V
 
     .line 529
     .line 530
     .line 531
-    new-instance v2, Ll23;
+    new-instance v2, Lm23;
 
     .line 532
     .line 533
@@ -3067,12 +3032,12 @@
 
     .line 534
     .line 535
-    invoke-direct {v2, v3, v6}, Ll23;-><init>(Ljava/lang/String;B)V
+    invoke-direct {v2, v3, v6}, Lm23;-><init>(Ljava/lang/String;B)V
 
     .line 536
     .line 537
     .line 538
-    new-instance v3, Ll23;
+    new-instance v3, Lm23;
 
     .line 539
     .line 540
@@ -3080,17 +3045,17 @@
 
     .line 541
     .line 542
-    invoke-direct {v3, v4, v5}, Ll23;-><init>(Ljava/lang/String;B)V
+    invoke-direct {v3, v4, v5}, Lm23;-><init>(Ljava/lang/String;B)V
 
     .line 543
     .line 544
     .line 545
-    invoke-virtual {v2, v3}, Lle0;->a(Lpv0;)V
+    invoke-virtual {v2, v3}, Lhf0;->a(Lew0;)V
 
     .line 546
     .line 547
     .line 548
-    new-instance v4, Lk23;
+    new-instance v4, Ll23;
 
     .line 549
     .line 550
@@ -3098,27 +3063,27 @@
 
     .line 551
     .line 552
-    invoke-direct {v4, v6}, Lx1;-><init>(Ljava/lang/String;)V
+    invoke-direct {v4, v6}, Lw1;-><init>(Ljava/lang/String;)V
 
     .line 553
     .line 554
     .line 555
-    invoke-virtual {v4, v5}, Lf2;->g(I)V
+    invoke-virtual {v4, v5}, Le2;->g(I)V
 
     .line 556
     .line 557
     .line 558
-    invoke-virtual {v3, v4}, Lle0;->a(Lpv0;)V
+    invoke-virtual {v3, v4}, Lhf0;->a(Lew0;)V
 
     .line 559
     .line 560
     .line 561
-    invoke-virtual {v1, v2}, Lle0;->a(Lpv0;)V
+    invoke-virtual {v1, v2}, Lhf0;->a(Lew0;)V
 
     .line 562
     .line 563
     .line 564
-    invoke-virtual {p0, p1}, Lorg/telegram/messenger/video/MP4Builder;->createStbl(Lorg/telegram/messenger/video/Track;)Lpv0;
+    invoke-virtual {p0, p1}, Lorg/telegram/messenger/video/MP4Builder;->createStbl(Lorg/telegram/messenger/video/Track;)Lew0;
 
     .line 565
     .line 566
@@ -3126,12 +3091,12 @@
     move-result-object p0
 
     .line 568
-    invoke-virtual {v1, p0}, Lle0;->a(Lpv0;)V
+    invoke-virtual {v1, p0}, Lhf0;->a(Lew0;)V
 
     .line 569
     .line 570
     .line 571
-    invoke-virtual {p2, v1}, Lle0;->a(Lpv0;)V
+    invoke-virtual {p2, v1}, Lhf0;->a(Lew0;)V
 
     .line 572
     .line 573
@@ -3142,7 +3107,7 @@
 .method public finishMovie()V
     .locals 11
 
-    .line 182
+    .line 164
     iget-object v0, p0, Lorg/telegram/messenger/video/MP4Builder;->mdat:Lorg/telegram/messenger/video/MP4Builder$InterleaveChunkMdat;
 
     invoke-virtual {v0}, Lorg/telegram/messenger/video/MP4Builder$InterleaveChunkMdat;->getContentSize()J
@@ -3155,10 +3120,10 @@
 
     if-eqz v0, :cond_0
 
-    .line 183
+    .line 165
     invoke-direct {p0}, Lorg/telegram/messenger/video/MP4Builder;->flushCurrentMdat()V
 
-    .line 184
+    .line 166
     :cond_0
     iget-object v0, p0, Lorg/telegram/messenger/video/MP4Builder;->currentMp4Movie:Lorg/telegram/messenger/video/Mp4Movie;
 
@@ -3185,12 +3150,12 @@
 
     check-cast v4, Lorg/telegram/messenger/video/Track;
 
-    .line 185
+    .line 167
     invoke-virtual {v4}, Lorg/telegram/messenger/video/Track;->getSamples()Ljava/util/ArrayList;
 
     move-result-object v5
 
-    .line 186
+    .line 168
     invoke-interface {v5}, Ljava/util/List;->size()I
 
     move-result v6
@@ -3202,7 +3167,7 @@
     :goto_1
     if-ge v8, v6, :cond_1
 
-    .line 187
+    .line 169
     invoke-interface {v5, v8}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object v9
@@ -3219,7 +3184,7 @@
 
     goto :goto_1
 
-    .line 188
+    .line 170
     :cond_1
     iget-object v5, p0, Lorg/telegram/messenger/video/MP4Builder;->track2SampleSizes:Ljava/util/HashMap;
 
@@ -3227,30 +3192,25 @@
 
     goto :goto_0
 
-    .line 189
+    .line 171
     :cond_2
     iget-object v0, p0, Lorg/telegram/messenger/video/MP4Builder;->currentMp4Movie:Lorg/telegram/messenger/video/Mp4Movie;
 
-    invoke-virtual {p0, v0}, Lorg/telegram/messenger/video/MP4Builder;->createMovieBox(Lorg/telegram/messenger/video/Mp4Movie;)Lrd7;
+    invoke-virtual {p0, v0}, Lorg/telegram/messenger/video/MP4Builder;->createMovieBox(Lorg/telegram/messenger/video/Mp4Movie;)Lgf7;
 
     move-result-object v0
 
-    .line 190
+    .line 172
     iget-object v1, p0, Lorg/telegram/messenger/video/MP4Builder;->fc:Ljava/nio/channels/FileChannel;
 
-    invoke-virtual {v0, v1}, Lz1;->getBox(Ljava/nio/channels/WritableByteChannel;)V
+    invoke-virtual {v0, v1}, Ly1;->getBox(Ljava/nio/channels/WritableByteChannel;)V
 
-    .line 191
-    iget-object v0, p0, Lorg/telegram/messenger/video/MP4Builder;->fos:Ljava/io/FileOutputStream;
-
-    invoke-virtual {v0}, Ljava/io/OutputStream;->flush()V
-
-    .line 192
+    .line 173
     iget-boolean v0, p0, Lorg/telegram/messenger/video/MP4Builder;->allowSyncFiles:Z
 
     if-eqz v0, :cond_3
 
-    .line 193
+    .line 174
     iget-object v0, p0, Lorg/telegram/messenger/video/MP4Builder;->fos:Ljava/io/FileOutputStream;
 
     invoke-virtual {v0}, Ljava/io/FileOutputStream;->getFD()Ljava/io/FileDescriptor;
@@ -3259,13 +3219,13 @@
 
     invoke-virtual {v0}, Ljava/io/FileDescriptor;->sync()V
 
-    .line 194
+    .line 175
     :cond_3
     iget-object v0, p0, Lorg/telegram/messenger/video/MP4Builder;->fc:Ljava/nio/channels/FileChannel;
 
     invoke-virtual {v0}, Ljava/nio/channels/spi/AbstractInterruptibleChannel;->close()V
 
-    .line 195
+    .line 176
     iget-object p0, p0, Lorg/telegram/messenger/video/MP4Builder;->fos:Ljava/io/FileOutputStream;
 
     invoke-virtual {p0}, Ljava/io/FileOutputStream;->close()V
@@ -3290,380 +3250,345 @@
 
     .line 7
     :cond_0
-    iget-object v0, p0, Lorg/telegram/messenger/video/MP4Builder;->fos:Ljava/io/FileOutputStream;
+    iget-object v0, p0, Lorg/telegram/messenger/video/MP4Builder;->fc:Ljava/nio/channels/FileChannel;
 
     .line 8
     .line 9
-    invoke-virtual {v0}, Ljava/io/OutputStream;->flush()V
+    invoke-virtual {v0}, Ljava/nio/channels/FileChannel;->position()J
 
     .line 10
     .line 11
     .line 12
-    iget-object v0, p0, Lorg/telegram/messenger/video/MP4Builder;->fc:Ljava/nio/channels/FileChannel;
-
-    .line 13
-    .line 14
-    invoke-virtual {v0}, Ljava/nio/channels/FileChannel;->position()J
-
-    .line 15
-    .line 16
-    .line 17
     move-result-wide v0
 
+    .line 13
+    iget-object v2, p0, Lorg/telegram/messenger/video/MP4Builder;->currentMp4Movie:Lorg/telegram/messenger/video/Mp4Movie;
+
+    .line 14
+    .line 15
+    invoke-virtual {v2}, Lorg/telegram/messenger/video/Mp4Movie;->getCacheFile()Ljava/io/File;
+
+    .line 16
+    .line 17
     .line 18
-    iget-boolean v2, p0, Lorg/telegram/messenger/video/MP4Builder;->allowSyncFiles:Z
+    move-result-object v2
 
     .line 19
-    .line 20
-    if-eqz v2, :cond_1
+    invoke-static {v2, p1}, Lgm;->E(Ljava/io/File;Ljava/io/File;)Z
 
+    .line 20
     .line 21
     .line 22
-    iget-object v2, p0, Lorg/telegram/messenger/video/MP4Builder;->fos:Ljava/io/FileOutputStream;
+    new-instance v2, Ljava/io/RandomAccessFile;
 
     .line 23
     .line 24
-    invoke-virtual {v2}, Ljava/io/FileOutputStream;->getFD()Ljava/io/FileDescriptor;
+    const-string v3, "rw"
 
     .line 25
     .line 26
-    .line 27
-    move-result-object v2
-
-    .line 28
-    invoke-virtual {v2}, Ljava/io/FileDescriptor;->sync()V
-
-    .line 29
-    .line 30
-    .line 31
-    :cond_1
-    iget-object v2, p0, Lorg/telegram/messenger/video/MP4Builder;->currentMp4Movie:Lorg/telegram/messenger/video/Mp4Movie;
-
-    .line 32
-    .line 33
-    invoke-virtual {v2}, Lorg/telegram/messenger/video/Mp4Movie;->getCacheFile()Ljava/io/File;
-
-    .line 34
-    .line 35
-    .line 36
-    move-result-object v2
-
-    .line 37
-    invoke-static {v2, p1}, Lnl;->E(Ljava/io/File;Ljava/io/File;)Z
-
-    .line 38
-    .line 39
-    .line 40
-    new-instance v2, Ljava/io/RandomAccessFile;
-
-    .line 41
-    .line 42
-    const-string v3, "rw"
-
-    .line 43
-    .line 44
     invoke-direct {v2, p1, v3}, Ljava/io/RandomAccessFile;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
-    .line 45
-    .line 46
-    .line 47
+    .line 27
+    .line 28
+    .line 29
     :try_start_0
     invoke-virtual {v2}, Ljava/io/RandomAccessFile;->getChannel()Ljava/nio/channels/FileChannel;
 
-    .line 48
-    .line 49
-    .line 50
+    .line 30
+    .line 31
+    .line 32
     move-result-object p1
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_2
 
-    .line 51
+    .line 33
     :try_start_1
     invoke-virtual {p1, v0, v1}, Ljava/nio/channels/FileChannel;->position(J)Ljava/nio/channels/FileChannel;
 
+    .line 34
+    .line 35
+    .line 36
+    iget-object v3, p0, Lorg/telegram/messenger/video/MP4Builder;->mdat:Lorg/telegram/messenger/video/MP4Builder$InterleaveChunkMdat;
+
+    .line 37
+    .line 38
+    invoke-virtual {v3}, Lorg/telegram/messenger/video/MP4Builder$InterleaveChunkMdat;->getContentSize()J
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-wide v3
+
+    .line 42
+    const-wide/16 v5, 0x0
+
+    .line 43
+    .line 44
+    cmp-long v3, v3, v5
+
+    .line 45
+    .line 46
+    if-eqz v3, :cond_1
+
+    .line 47
+    .line 48
+    iget-object v3, p0, Lorg/telegram/messenger/video/MP4Builder;->mdat:Lorg/telegram/messenger/video/MP4Builder$InterleaveChunkMdat;
+
+    .line 49
+    .line 50
+    invoke-virtual {v3}, Lorg/telegram/messenger/video/MP4Builder$InterleaveChunkMdat;->getOffset()J
+
+    .line 51
     .line 52
     .line 53
+    move-result-wide v3
+
     .line 54
-    iget-object v3, p0, Lorg/telegram/messenger/video/MP4Builder;->mdat:Lorg/telegram/messenger/video/MP4Builder$InterleaveChunkMdat;
+    invoke-virtual {p1, v3, v4}, Ljava/nio/channels/FileChannel;->position(J)Ljava/nio/channels/FileChannel;
 
     .line 55
     .line 56
-    invoke-virtual {v3}, Lorg/telegram/messenger/video/MP4Builder$InterleaveChunkMdat;->getContentSize()J
-
     .line 57
+    iget-object v3, p0, Lorg/telegram/messenger/video/MP4Builder;->mdat:Lorg/telegram/messenger/video/MP4Builder$InterleaveChunkMdat;
+
     .line 58
     .line 59
-    move-result-wide v3
+    invoke-virtual {v3, p1}, Lorg/telegram/messenger/video/MP4Builder$InterleaveChunkMdat;->getBox(Ljava/nio/channels/WritableByteChannel;)V
 
     .line 60
-    const-wide/16 v5, 0x0
-
     .line 61
     .line 62
-    cmp-long v3, v3, v5
+    invoke-virtual {p1, v0, v1}, Ljava/nio/channels/FileChannel;->position(J)Ljava/nio/channels/FileChannel;
 
     .line 63
     .line 64
-    if-eqz v3, :cond_2
-
     .line 65
+    :cond_1
+    iget-object v0, p0, Lorg/telegram/messenger/video/MP4Builder;->track2SampleSizes:Ljava/util/HashMap;
+
     .line 66
-    iget-object v3, p0, Lorg/telegram/messenger/video/MP4Builder;->mdat:Lorg/telegram/messenger/video/MP4Builder$InterleaveChunkMdat;
-
     .line 67
-    .line 68
-    invoke-virtual {v3}, Lorg/telegram/messenger/video/MP4Builder$InterleaveChunkMdat;->getOffset()J
+    invoke-virtual {v0}, Ljava/util/HashMap;->clear()V
 
+    .line 68
     .line 69
     .line 70
-    .line 71
-    move-result-wide v3
+    iget-object v0, p0, Lorg/telegram/messenger/video/MP4Builder;->currentMp4Movie:Lorg/telegram/messenger/video/Mp4Movie;
 
+    .line 71
     .line 72
-    invoke-virtual {p1, v3, v4}, Ljava/nio/channels/FileChannel;->position(J)Ljava/nio/channels/FileChannel;
+    invoke-virtual {v0}, Lorg/telegram/messenger/video/Mp4Movie;->getTracks()Ljava/util/ArrayList;
 
     .line 73
     .line 74
     .line 75
-    iget-object v3, p0, Lorg/telegram/messenger/video/MP4Builder;->mdat:Lorg/telegram/messenger/video/MP4Builder$InterleaveChunkMdat;
+    move-result-object v0
 
     .line 76
-    .line 77
-    invoke-virtual {v3, p1}, Lorg/telegram/messenger/video/MP4Builder$InterleaveChunkMdat;->getBox(Ljava/nio/channels/WritableByteChannel;)V
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
 
+    .line 77
     .line 78
     .line 79
+    move-result v1
+
     .line 80
-    invoke-virtual {p1, v0, v1}, Ljava/nio/channels/FileChannel;->position(J)Ljava/nio/channels/FileChannel;
+    const/4 v3, 0x0
 
     .line 81
+    move v4, v3
+
     .line 82
+    :goto_0
+    if-ge v4, v1, :cond_3
+
     .line 83
-    :cond_2
-    iget-object v0, p0, Lorg/telegram/messenger/video/MP4Builder;->track2SampleSizes:Ljava/util/HashMap;
-
     .line 84
-    .line 85
-    invoke-virtual {v0}, Ljava/util/HashMap;->clear()V
+    invoke-virtual {v0, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
+    .line 85
     .line 86
     .line 87
+    move-result-object v5
+
     .line 88
-    iget-object v0, p0, Lorg/telegram/messenger/video/MP4Builder;->currentMp4Movie:Lorg/telegram/messenger/video/Mp4Movie;
+    add-int/lit8 v4, v4, 0x1
 
     .line 89
     .line 90
-    invoke-virtual {v0}, Lorg/telegram/messenger/video/Mp4Movie;->getTracks()Ljava/util/ArrayList;
+    check-cast v5, Lorg/telegram/messenger/video/Track;
 
     .line 91
     .line 92
+    invoke-virtual {v5}, Lorg/telegram/messenger/video/Track;->getSamples()Ljava/util/ArrayList;
+
     .line 93
-    move-result-object v0
-
     .line 94
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
     .line 95
+    move-result-object v6
+
     .line 96
+    invoke-interface {v6}, Ljava/util/List;->size()I
+
     .line 97
-    move-result v1
-
     .line 98
-    const/4 v3, 0x0
-
     .line 99
-    move v4, v3
+    move-result v7
 
     .line 100
-    :goto_0
-    if-ge v4, v1, :cond_4
+    new-array v8, v7, [J
 
     .line 101
     .line 102
-    invoke-virtual {v0, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 103
-    .line 104
-    .line 105
-    move-result-object v5
-
-    .line 106
-    add-int/lit8 v4, v4, 0x1
-
-    .line 107
-    .line 108
-    check-cast v5, Lorg/telegram/messenger/video/Track;
-
-    .line 109
-    .line 110
-    invoke-virtual {v5}, Lorg/telegram/messenger/video/Track;->getSamples()Ljava/util/ArrayList;
-
-    .line 111
-    .line 112
-    .line 113
-    move-result-object v6
-
-    .line 114
-    invoke-interface {v6}, Ljava/util/List;->size()I
-
-    .line 115
-    .line 116
-    .line 117
-    move-result v7
-
-    .line 118
-    new-array v8, v7, [J
-
-    .line 119
-    .line 120
     move v9, v3
 
-    .line 121
+    .line 103
     :goto_1
-    if-ge v9, v7, :cond_3
+    if-ge v9, v7, :cond_2
 
-    .line 122
-    .line 123
+    .line 104
+    .line 105
     invoke-interface {v6, v9}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    .line 124
-    .line 125
-    .line 126
+    .line 106
+    .line 107
+    .line 108
     move-result-object v10
 
-    .line 127
+    .line 109
     check-cast v10, Lorg/telegram/messenger/video/Sample;
 
-    .line 128
-    .line 129
+    .line 110
+    .line 111
     invoke-virtual {v10}, Lorg/telegram/messenger/video/Sample;->getSize()J
 
-    .line 130
-    .line 131
-    .line 132
+    .line 112
+    .line 113
+    .line 114
     move-result-wide v10
 
-    .line 133
+    .line 115
     aput-wide v10, v8, v9
 
-    .line 134
-    .line 135
+    .line 116
+    .line 117
     add-int/lit8 v9, v9, 0x1
 
-    .line 136
-    .line 137
+    .line 118
+    .line 119
     goto :goto_1
 
-    .line 138
-    :cond_3
+    .line 120
+    :cond_2
     iget-object v6, p0, Lorg/telegram/messenger/video/MP4Builder;->track2SampleSizes:Ljava/util/HashMap;
 
-    .line 139
-    .line 140
+    .line 121
+    .line 122
     invoke-virtual {v6, v5, v8}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 141
-    .line 142
-    .line 143
+    .line 123
+    .line 124
+    .line 125
     goto :goto_0
 
-    .line 144
-    :cond_4
+    .line 126
+    :cond_3
     iget-object v0, p0, Lorg/telegram/messenger/video/MP4Builder;->currentMp4Movie:Lorg/telegram/messenger/video/Mp4Movie;
 
-    .line 145
-    .line 146
-    invoke-virtual {p0, v0}, Lorg/telegram/messenger/video/MP4Builder;->createMovieBox(Lorg/telegram/messenger/video/Mp4Movie;)Lrd7;
+    .line 127
+    .line 128
+    invoke-virtual {p0, v0}, Lorg/telegram/messenger/video/MP4Builder;->createMovieBox(Lorg/telegram/messenger/video/Mp4Movie;)Lgf7;
 
-    .line 147
-    .line 148
-    .line 149
+    .line 129
+    .line 130
+    .line 131
     move-result-object p0
 
-    .line 150
-    invoke-virtual {p0, p1}, Lz1;->getBox(Ljava/nio/channels/WritableByteChannel;)V
+    .line 132
+    invoke-virtual {p0, p1}, Ly1;->getBox(Ljava/nio/channels/WritableByteChannel;)V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 151
-    .line 152
-    .line 153
+    .line 133
+    .line 134
+    .line 135
     :try_start_2
     invoke-virtual {p1}, Ljava/nio/channels/spi/AbstractInterruptibleChannel;->close()V
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_2
 
-    .line 154
-    .line 155
-    .line 156
+    .line 136
+    .line 137
+    .line 138
     invoke-virtual {v2}, Ljava/io/RandomAccessFile;->close()V
 
-    .line 157
-    .line 158
-    .line 159
+    .line 139
+    .line 140
+    .line 141
     return-void
 
-    .line 160
+    .line 142
     :catchall_0
     move-exception p0
 
-    .line 161
-    if-eqz p1, :cond_5
+    .line 143
+    if-eqz p1, :cond_4
 
-    .line 162
-    .line 163
+    .line 144
+    .line 145
     :try_start_3
     invoke-virtual {p1}, Ljava/nio/channels/spi/AbstractInterruptibleChannel;->close()V
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
-    .line 164
-    .line 165
-    .line 166
+    .line 146
+    .line 147
+    .line 148
     goto :goto_2
 
-    .line 167
+    .line 149
     :catchall_1
     move-exception p1
 
-    .line 168
+    .line 150
     :try_start_4
     invoke-virtual {p0, p1}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
 
-    .line 169
-    .line 170
-    .line 171
-    :cond_5
+    .line 151
+    .line 152
+    .line 153
+    :cond_4
     :goto_2
     throw p0
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_2
 
-    .line 172
+    .line 154
     :catchall_2
     move-exception p0
 
-    .line 173
+    .line 155
     :try_start_5
     invoke-virtual {v2}, Ljava/io/RandomAccessFile;->close()V
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_3
 
-    .line 174
-    .line 175
-    .line 176
+    .line 156
+    .line 157
+    .line 158
     goto :goto_3
 
-    .line 177
+    .line 159
     :catchall_3
     move-exception p1
 
-    .line 178
+    .line 160
     invoke-virtual {p0, p1}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
 
-    .line 179
-    .line 180
-    .line 181
+    .line 161
+    .line 162
+    .line 163
     :goto_3
     throw p0
 .end method
@@ -4147,60 +4072,25 @@
 
     .line 151
     .line 152
-    if-eqz v4, :cond_5
+    if-eqz v4, :cond_4
 
     .line 153
     .line 154
-    iget-object p1, p0, Lorg/telegram/messenger/video/MP4Builder;->fos:Ljava/io/FileOutputStream;
+    iget-object p0, p0, Lorg/telegram/messenger/video/MP4Builder;->fc:Ljava/nio/channels/FileChannel;
 
     .line 155
     .line 156
-    invoke-virtual {p1}, Ljava/io/OutputStream;->flush()V
+    invoke-virtual {p0}, Ljava/nio/channels/FileChannel;->position()J
 
     .line 157
     .line 158
     .line 159
-    iget-boolean p1, p0, Lorg/telegram/messenger/video/MP4Builder;->allowSyncFiles:Z
-
-    .line 160
-    .line 161
-    if-eqz p1, :cond_4
-
-    .line 162
-    .line 163
-    iget-object p1, p0, Lorg/telegram/messenger/video/MP4Builder;->fos:Ljava/io/FileOutputStream;
-
-    .line 164
-    .line 165
-    invoke-virtual {p1}, Ljava/io/FileOutputStream;->getFD()Ljava/io/FileDescriptor;
-
-    .line 166
-    .line 167
-    .line 168
-    move-result-object p1
-
-    .line 169
-    invoke-virtual {p1}, Ljava/io/FileDescriptor;->sync()V
-
-    .line 170
-    .line 171
-    .line 172
-    :cond_4
-    iget-object p0, p0, Lorg/telegram/messenger/video/MP4Builder;->fc:Ljava/nio/channels/FileChannel;
-
-    .line 173
-    .line 174
-    invoke-virtual {p0}, Ljava/nio/channels/FileChannel;->position()J
-
-    .line 175
-    .line 176
-    .line 177
     move-result-wide p0
 
-    .line 178
+    .line 160
     return-wide p0
 
-    .line 179
-    :cond_5
+    .line 161
+    :cond_4
     return-wide v1
 .end method

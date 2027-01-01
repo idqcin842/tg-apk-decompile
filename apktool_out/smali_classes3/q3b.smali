@@ -1,197 +1,271 @@
 .class public final synthetic Lq3b;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lr3b;
+.field public final synthetic b:Lx3b;
+
+.field public final synthetic c:F
+
+.field public final synthetic d:F
 
 
 # direct methods
-.method public synthetic constructor <init>(Lr3b;B)V
+.method public synthetic constructor <init>(Lx3b;FFB)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Lq3b;->a:B
+    iput-byte p4, p0, Lq3b;->a:B
 
     .line 2
     .line 3
-    iput-object p1, p0, Lq3b;->b:Lr3b;
+    iput-object p1, p0, Lq3b;->b:Lx3b;
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p2, p0, Lq3b;->c:F
 
     .line 6
     .line 7
+    iput p3, p0, Lq3b;->d:F
+
     .line 8
+    .line 9
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 10
+    .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 3
+.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
+    .locals 5
 
     .line 1
     iget-byte v0, p0, Lq3b;->a:B
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    iget v1, p0, Lq3b;->d:F
 
     .line 4
-    iget-object p0, p0, Lq3b;->b:Lr3b;
-
     .line 5
-    .line 6
-    packed-switch v0, :pswitch_data_0
+    iget v2, p0, Lq3b;->c:F
 
+    .line 6
     .line 7
+    iget-object p0, p0, Lq3b;->b:Lx3b;
+
     .line 8
     .line 9
-    iget-object p0, p0, Lr3b;->v:Ls3b;
+    packed-switch v0, :pswitch_data_0
 
     .line 10
     .line 11
-    const/4 v0, 0x1
-
     .line 12
-    iput-boolean v0, p0, Ls3b;->y:Z
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
     .line 13
     .line 14
-    return-void
-
     .line 15
-    :pswitch_0
-    iget-object v0, p0, Lr3b;->v:Ls3b;
+    move-result-object p1
 
     .line 16
+    check-cast p1, Ljava/lang/Float;
+
     .line 17
-    new-instance v1, Lq3b;
-
     .line 18
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+
     .line 19
-    const/4 v2, 0x3
-
     .line 20
-    invoke-direct {v1, p0, v2}, Lq3b;-><init>(Lr3b;B)V
-
     .line 21
-    .line 22
-    .line 23
-    invoke-virtual {v0, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+    move-result p1
 
+    .line 22
+    invoke-virtual {p0}, Landroid/view/View;->getMeasuredHeight()I
+
+    .line 23
     .line 24
     .line 25
+    move-result v0
+
     .line 26
-    return-void
+    iget v3, p0, Lx3b;->x0:I
 
     .line 27
-    :pswitch_1
-    iget-object p0, p0, Lr3b;->v:Ls3b;
-
     .line 28
+    sub-int/2addr v0, v3
+
     .line 29
-    iput v1, p0, Ls3b;->s:I
+    const/high16 v3, 0x42800000    # 64.0f
 
     .line 30
     .line 31
-    invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
+    invoke-static {v3}, Lgm;->M(F)I
 
     .line 32
     .line 33
     .line 34
-    iget-object p0, p0, Ls3b;->L:Lt3b;
+    move-result v3
 
     .line 35
+    sub-int/2addr v0, v3
+
     .line 36
-    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
+    iget-object v3, p0, Lx3b;->u0:Landroid/widget/FrameLayout;
 
     .line 37
     .line 38
+    invoke-virtual {v3}, Landroid/view/View;->getBottom()I
+
     .line 39
-    move-result v0
-
     .line 40
-    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
-
     .line 41
+    move-result v3
+
     .line 42
+    invoke-virtual {p0}, Landroid/view/View;->getMeasuredHeight()I
+
     .line 43
-    move-result v1
-
     .line 44
-    invoke-virtual {p0, v0, v1}, Lt3b;->L(II)V
-
     .line 45
+    move-result v4
+
     .line 46
+    sub-int/2addr v3, v4
+
     .line 47
-    invoke-virtual {p0}, Landroidx/core/widget/NestedScrollView;->requestLayout()V
+    invoke-static {v0, v3}, Ljava/lang/Math;->min(II)I
 
     .line 48
     .line 49
     .line 50
-    return-void
+    move-result v0
 
     .line 51
-    :pswitch_2
-    iget-object p0, p0, Lr3b;->v:Ls3b;
+    int-to-float v0, v0
 
     .line 52
-    .line 53
-    iput v1, p0, Ls3b;->s:I
+    invoke-static {v2, v0, p1}, Lgm;->W1(FFF)F
 
+    .line 53
     .line 54
     .line 55
-    invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
+    move-result v0
 
     .line 56
-    .line 57
-    .line 58
-    iget-object p0, p0, Ls3b;->L:Lt3b;
+    float-to-int v0, v0
 
+    .line 57
+    invoke-virtual {p0, v0}, Landroid/view/View;->setScrollY(I)V
+
+    .line 58
     .line 59
     .line 60
-    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
+    iget-object p0, p0, Lx3b;->e0:Lw3b;
 
     .line 61
     .line 62
-    .line 63
-    move-result v0
+    const/high16 v0, 0x3f800000    # 1.0f
 
+    .line 63
     .line 64
-    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+    invoke-static {v1, v0, p1}, Lgm;->W1(FFF)F
 
     .line 65
     .line 66
     .line 67
-    move-result v1
+    move-result p1
 
     .line 68
-    invoke-virtual {p0, v0, v1}, Lt3b;->L(II)V
+    iput p1, p0, Lw3b;->x:F
 
     .line 69
     .line 70
-    .line 71
-    invoke-virtual {p0}, Landroidx/core/widget/NestedScrollView;->requestLayout()V
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
+    .line 71
     .line 72
     .line 73
-    .line 74
     return-void
 
+    .line 74
+    :pswitch_0
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+
     .line 75
+    .line 76
+    .line 77
+    move-result-object p1
+
+    .line 78
+    check-cast p1, Ljava/lang/Float;
+
+    .line 79
+    .line 80
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+
+    .line 81
+    .line 82
+    .line 83
+    move-result p1
+
+    .line 84
+    const/4 v0, 0x0
+
+    .line 85
+    invoke-static {v2, v0, p1}, Lgm;->W1(FFF)F
+
+    .line 86
+    .line 87
+    .line 88
+    move-result v2
+
+    .line 89
+    float-to-int v2, v2
+
+    .line 90
+    invoke-virtual {p0, v2}, Landroid/view/View;->setScrollY(I)V
+
+    .line 91
+    .line 92
+    .line 93
+    iget-object p0, p0, Lx3b;->e0:Lw3b;
+
+    .line 94
+    .line 95
+    invoke-static {v1, v0, p1}, Lgm;->W1(FFF)F
+
+    .line 96
+    .line 97
+    .line 98
+    move-result p1
+
+    .line 99
+    iput p1, p0, Lw3b;->x:F
+
+    .line 100
+    .line 101
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    .line 102
+    .line 103
+    .line 104
+    return-void
+
+    .line 105
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

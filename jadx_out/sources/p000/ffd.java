@@ -1,37 +1,30 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class ffd {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: a */
-    public static final a44 f18404a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ffd extends TLMethod {
+    public yqb channel;
+    public boolean news;
 
-    /* renamed from: b */
-    public static final a44 f18405b;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return wnc.m31181a(inputSerializedData, i, z);
+    }
 
-    /* renamed from: c */
-    public static final a44 f18406c;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "channels.editChannelNews";
+    }
 
-    /* renamed from: d */
-    public static final a44 f18407d;
-
-    /* renamed from: e */
-    public static final a44[] f18408e;
-
-    static {
-        a44 a44Var = new a44("client_side_logging", 1L);
-        a44 a44Var2 = new a44("cxless_client_minimal", 1L);
-        f18404a = a44Var2;
-        a44 a44Var3 = new a44("cxless_caf_control", 1L);
-        a44 a44Var4 = new a44("module_flag_control", 1L);
-        f18405b = a44Var4;
-        a44 a44Var5 = new a44("discovery_hint_supply", 1L);
-        a44 a44Var6 = new a44("relay_casting_set_active_account", 1L);
-        a44 a44Var7 = new a44("analytics_proto_enum_translation", 1L);
-        f18406c = a44Var7;
-        a44 a44Var8 = new a44("integer_to_integer_map", 1L);
-        f18407d = a44Var8;
-        f18408e = new a44[]{a44Var, a44Var2, a44Var3, a44Var4, a44Var5, a44Var6, a44Var7, a44Var8, new a44("relay_casting_set_remote_casting_mode", 1L), new a44("get_relay_access_token", 1L), new a44("get_cast_settings", 1L), new a44("set_bundle_setting", 1L), new a44("get_client_updated_info", 1L)};
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-687539835);
+        this.channel.serializeToStream(outputSerializedData);
+        outputSerializedData.writeBool(this.news);
     }
 }

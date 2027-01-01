@@ -1,31 +1,22 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class b80 {
+public final class b80 implements jq7 {
 
     /* renamed from: a */
-    public final Integer f4818a;
+    public static final b80 f4386a = new b80();
 
-    public b80(Integer num) {
-        this.f4818a = num;
+    static {
+        m84.m16225c("messagingClientEventExtension");
     }
 
-    public final boolean equals(Object obj) {
-        if (obj == this) {
-            return true;
+    @Override // p000.zz3
+    /* renamed from: a */
+    public final void mo141a(Object obj, Object obj2) {
+        if (obj != null) {
+            throw new ClassCastException();
         }
-        if (obj instanceof b80) {
-            return this.f4818a.equals(((b80) obj).f4818a);
-        }
-        return false;
-    }
-
-    public final int hashCode() {
-        return 1000003 ^ this.f4818a.hashCode();
-    }
-
-    public final String toString() {
-        return "ProductData{productId=" + this.f4818a + "}";
+        throw null;
     }
 }

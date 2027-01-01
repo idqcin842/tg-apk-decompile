@@ -1,16 +1,44 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public interface bbb {
-    /* renamed from: G */
-    void mo2575G(byte[] bArr, int i, int i2, abb abbVar, yq2 yq2Var);
+import android.animation.ValueAnimator;
+import android.text.StaticLayout;
+import org.telegram.p006ui.Components.EditTextBoldCursor;
 
-    /* renamed from: K */
-    int mo2576K();
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class bbb {
 
-    /* renamed from: q */
-    rab mo2577q(int i, int i2, byte[] bArr);
+    /* renamed from: a */
+    public final EditTextBoldCursor f4836a;
 
-    void reset();
+    /* renamed from: b */
+    public StaticLayout f4837b;
+
+    /* renamed from: c */
+    public StaticLayout f4838c;
+
+    /* renamed from: d */
+    public StaticLayout f4839d;
+
+    /* renamed from: e */
+    public boolean f4840e;
+
+    /* renamed from: f */
+    public boolean f4841f;
+
+    /* renamed from: g */
+    public boolean f4842g;
+
+    /* renamed from: h */
+    public float f4843h;
+
+    /* renamed from: i */
+    public float f4844i;
+
+    /* renamed from: j */
+    public ValueAnimator f4845j;
+
+    public bbb(EditTextBoldCursor editTextBoldCursor) {
+        this.f4836a = editTextBoldCursor;
+    }
 }

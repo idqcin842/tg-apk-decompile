@@ -1,89 +1,89 @@
-.class public final Lf54;
+.class public final synthetic Lf54;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Landroid/text/style/LineHeightSpan;
+.implements Landroid/content/DialogInterface$OnShowListener;
 
 
 # instance fields
-.field public final a:I
+.field public final synthetic a:B
 
-.field public final b:I
+.field public final synthetic b:Lh54;
 
 
 # direct methods
-.method public constructor <init>(Landroid/graphics/Paint$FontMetricsInt;I)V
-    .locals 1
+.method public synthetic constructor <init>(Lh54;B)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p2, p0, Lf54;->a:B
 
     .line 2
     .line 3
+    iput-object p1, p0, Lf54;->b:Lh54;
+
     .line 4
-    iget v0, p1, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
-
     .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 6
-    sub-int/2addr v0, p2
-
     .line 7
-    iput v0, p0, Lf54;->a:I
-
     .line 8
-    .line 9
-    iget p1, p1, Landroid/graphics/Paint$FontMetricsInt;->top:I
-
-    .line 10
-    .line 11
-    sub-int/2addr p1, p2
-
-    .line 12
-    iput p1, p0, Lf54;->b:I
-
-    .line 13
-    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final chooseHeight(Ljava/lang/CharSequence;IIIILandroid/graphics/Paint$FontMetricsInt;)V
+.method public final onShow(Landroid/content/DialogInterface;)V
     .locals 0
 
     .line 1
-    if-ne p5, p4, :cond_0
+    iget-byte p1, p0, Lf54;->a:B
 
     .line 2
     .line 3
-    return-void
+    iget-object p0, p0, Lf54;->b:Lh54;
 
     .line 4
-    :cond_0
-    iget p1, p0, Lf54;->a:I
-
     .line 5
-    .line 6
-    iput p1, p6, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
+    packed-switch p1, :pswitch_data_0
 
+    .line 6
     .line 7
     .line 8
-    iget p0, p0, Lf54;->b:I
+    invoke-virtual {p0}, Landroid/view/View;->requestFocus()Z
 
     .line 9
     .line 10
-    invoke-static {p0, p1}, Ljava/lang/Math;->min(II)I
-
     .line 11
+    invoke-static {p0}, Lgm;->J3(Landroid/view/View;)Z
+
     .line 12
     .line 13
-    move-result p0
-
     .line 14
-    iput p0, p6, Landroid/graphics/Paint$FontMetricsInt;->top:I
+    return-void
 
     .line 15
+    :pswitch_0
+    invoke-virtual {p0}, Landroid/view/View;->requestFocus()Z
+
     .line 16
+    .line 17
+    .line 18
+    invoke-static {p0}, Lgm;->J3(Landroid/view/View;)Z
+
+    .line 19
+    .line 20
+    .line 21
     return-void
+
+    .line 22
+    nop
+
+    .line 23
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

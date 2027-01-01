@@ -1,32 +1,96 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import android.os.Parcel;
+import android.os.Parcelable;
+import java.util.Arrays;
+import org.json.JSONException;
+import org.json.JSONObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class w60 implements lo7 {
+public final class w60 extends AbstractC0005a4 {
+    public static final Parcelable.Creator<w60> CREATOR = new n6g(7);
 
     /* renamed from: a */
-    public static final w60 f79687a = new w60();
+    public final ywe f80798a;
 
     /* renamed from: b */
-    public static final w64 f79688b = new w64("window", AbstractC1442pw.m22213p(AbstractC1442pw.m22212o(bu8.class, new C1036ly(1))));
+    public final qog f80799b;
 
     /* renamed from: c */
-    public static final w64 f79689c = new w64("logSourceMetrics", AbstractC1442pw.m22213p(AbstractC1442pw.m22212o(bu8.class, new C1036ly(2))));
+    public final x60 f80800c;
 
     /* renamed from: d */
-    public static final w64 f79690d = new w64("globalMetrics", AbstractC1442pw.m22213p(AbstractC1442pw.m22212o(bu8.class, new C1036ly(3))));
+    public final b2h f80801d;
 
     /* renamed from: e */
-    public static final w64 f79691e = new w64("appNamespace", AbstractC1442pw.m22213p(AbstractC1442pw.m22212o(bu8.class, new C1036ly(4))));
+    public final String f80802e;
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final void mo111a(Object obj, Object obj2) {
-        rg2 rg2Var = (rg2) obj;
-        mo7 mo7Var = (mo7) obj2;
-        mo7Var.mo6960a(f79688b, rg2Var.f63168a);
-        mo7Var.mo6960a(f79689c, rg2Var.f63169b);
-        mo7Var.mo6960a(f79690d, rg2Var.f63170c);
-        mo7Var.mo6960a(f79691e, rg2Var.f63171d);
+    public w60(ywe yweVar, qog qogVar, x60 x60Var, b2h b2hVar, String str) {
+        this.f80798a = yweVar;
+        this.f80799b = qogVar;
+        this.f80800c = x60Var;
+        this.f80801d = b2hVar;
+        this.f80802e = str;
+    }
+
+    /* renamed from: b */
+    public final JSONObject m30731b() {
+        try {
+            JSONObject jSONObject = new JSONObject();
+            x60 x60Var = this.f80800c;
+            if (x60Var != null) {
+                try {
+                    JSONObject jSONObject2 = new JSONObject();
+                    jSONObject2.put("rk", x60Var.f84964a);
+                    jSONObject.put("credProps", jSONObject2);
+                } catch (JSONException e) {
+                    throw new RuntimeException("Error encoding AuthenticationExtensionsCredPropsOutputs to JSON object", e);
+                }
+            }
+            ywe yweVar = this.f80798a;
+            if (yweVar != null) {
+                jSONObject.put("uvm", yweVar.m33322b());
+            }
+            b2h b2hVar = this.f80801d;
+            if (b2hVar != null) {
+                jSONObject.put("prf", b2hVar.m1895b());
+            }
+            String str = this.f80802e;
+            if (str != null) {
+                jSONObject.put("txAuthSimple", str);
+            }
+            return jSONObject;
+        } catch (JSONException e2) {
+            wye.m31466f("Error encoding AuthenticationExtensionsClientOutputs to JSON object", e2);
+            return null;
+        }
+    }
+
+    public final boolean equals(Object obj) {
+        if (!(obj instanceof w60)) {
+            return false;
+        }
+        w60 w60Var = (w60) obj;
+        return fgh.m7029a(this.f80798a, w60Var.f80798a) && fgh.m7029a(this.f80799b, w60Var.f80799b) && fgh.m7029a(this.f80800c, w60Var.f80800c) && fgh.m7029a(this.f80801d, w60Var.f80801d) && fgh.m7029a(this.f80802e, w60Var.f80802e);
+    }
+
+    public final int hashCode() {
+        return Arrays.hashCode(new Object[]{this.f80798a, this.f80799b, this.f80800c, this.f80801d, this.f80802e});
+    }
+
+    public final String toString() {
+        return fk6.m7175o("AuthenticationExtensionsClientOutputs{", m30731b().toString(), "}");
+    }
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14523k(parcel, 1, this.f80798a, i);
+        kjh.m14523k(parcel, 2, this.f80799b, i);
+        kjh.m14523k(parcel, 3, this.f80800c, i);
+        kjh.m14523k(parcel, 4, this.f80801d, i);
+        kjh.m14524l(parcel, 5, this.f80802e);
+        kjh.m14531s(parcel, m14530r);
     }
 }

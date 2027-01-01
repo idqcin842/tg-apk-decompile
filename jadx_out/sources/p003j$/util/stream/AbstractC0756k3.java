@@ -10,41 +10,41 @@ import p003j$.util.InterfaceC0916u0;
 import p003j$.util.InterfaceC0923x0;
 import p003j$.util.Spliterator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* renamed from: j$.util.stream.k3 */
 /* loaded from: classes4.dex */
 public abstract class AbstractC0756k3 implements Spliterator {
 
     /* renamed from: a */
-    public InterfaceC0725h2 f32430a;
+    public InterfaceC0725h2 f32452a;
 
     /* renamed from: b */
-    public int f32431b;
+    public int f32453b;
 
     /* renamed from: c */
-    public Spliterator f32432c;
+    public Spliterator f32454c;
 
     /* renamed from: d */
-    public Spliterator f32433d;
+    public Spliterator f32455d;
 
     /* renamed from: e */
-    public Deque f32434e;
+    public Deque f32456e;
 
     public AbstractC0756k3(AbstractC0745j2 abstractC0745j2) {
-        this.f32430a = abstractC0745j2;
+        this.f32452a = abstractC0745j2;
     }
 
     /* renamed from: a */
-    public static InterfaceC0725h2 m12763a(Deque deque) {
+    public static InterfaceC0725h2 m12711a(Deque deque) {
         while (true) {
             ArrayDeque arrayDeque = (ArrayDeque) deque;
             InterfaceC0725h2 interfaceC0725h2 = (InterfaceC0725h2) arrayDeque.pollFirst();
             if (interfaceC0725h2 == null) {
                 return null;
             }
-            if (interfaceC0725h2.mo12699h() != 0) {
-                for (int mo12699h = interfaceC0725h2.mo12699h() - 1; mo12699h >= 0; mo12699h--) {
-                    arrayDeque.addFirst(interfaceC0725h2.mo12694a(mo12699h));
+            if (interfaceC0725h2.mo12647h() != 0) {
+                for (int mo12647h = interfaceC0725h2.mo12647h() - 1; mo12647h >= 0; mo12647h--) {
+                    arrayDeque.addFirst(interfaceC0725h2.mo12642a(mo12647h));
                 }
             } else if (interfaceC0725h2.count() > 0) {
                 return interfaceC0725h2;
@@ -53,39 +53,39 @@ public abstract class AbstractC0756k3 implements Spliterator {
     }
 
     /* renamed from: b */
-    public final Deque m12764b() {
+    public final Deque m12712b() {
         ArrayDeque arrayDeque = new ArrayDeque(8);
-        int mo12699h = this.f32430a.mo12699h();
+        int mo12647h = this.f32452a.mo12647h();
         while (true) {
-            mo12699h--;
-            if (mo12699h < this.f32431b) {
+            mo12647h--;
+            if (mo12647h < this.f32453b) {
                 return arrayDeque;
             }
-            arrayDeque.addFirst(this.f32430a.mo12694a(mo12699h));
+            arrayDeque.addFirst(this.f32452a.mo12642a(mo12647h));
         }
     }
 
     /* renamed from: c */
-    public final boolean m12765c() {
-        if (this.f32430a == null) {
+    public final boolean m12713c() {
+        if (this.f32452a == null) {
             return false;
         }
-        if (this.f32433d != null) {
+        if (this.f32455d != null) {
             return true;
         }
-        Spliterator spliterator = this.f32432c;
+        Spliterator spliterator = this.f32454c;
         if (spliterator != null) {
-            this.f32433d = spliterator;
+            this.f32455d = spliterator;
             return true;
         }
-        Deque m12764b = m12764b();
-        this.f32434e = m12764b;
-        InterfaceC0725h2 m12763a = m12763a(m12764b);
-        if (m12763a != null) {
-            this.f32433d = m12763a.spliterator();
+        Deque m12712b = m12712b();
+        this.f32456e = m12712b;
+        InterfaceC0725h2 m12711a = m12711a(m12712b);
+        if (m12711a != null) {
+            this.f32455d = m12711a.spliterator();
             return true;
         }
-        this.f32430a = null;
+        this.f32452a = null;
         return false;
     }
 
@@ -97,15 +97,15 @@ public abstract class AbstractC0756k3 implements Spliterator {
     @Override // p003j$.util.Spliterator
     public final long estimateSize() {
         long j = 0;
-        if (this.f32430a == null) {
+        if (this.f32452a == null) {
             return 0L;
         }
-        Spliterator spliterator = this.f32432c;
+        Spliterator spliterator = this.f32454c;
         if (spliterator != null) {
             return spliterator.estimateSize();
         }
-        for (int i = this.f32431b; i < this.f32430a.mo12699h(); i++) {
-            j += this.f32430a.mo12694a(i).count();
+        for (int i = this.f32453b; i < this.f32452a.mo12647h(); i++) {
+            j += this.f32452a.mo12642a(i).count();
         }
         return j;
     }
@@ -117,42 +117,42 @@ public abstract class AbstractC0756k3 implements Spliterator {
 
     @Override // p003j$.util.Spliterator
     public final /* synthetic */ long getExactSizeIfKnown() {
-        return AbstractC0454a.m12423m(this);
+        return AbstractC0454a.m12371m(this);
     }
 
     @Override // p003j$.util.Spliterator
     public final /* synthetic */ boolean hasCharacteristics(int i) {
-        return AbstractC0454a.m12425o(this, i);
+        return AbstractC0454a.m12373o(this, i);
     }
 
     @Override // p003j$.util.Spliterator
     public final Spliterator trySplit() {
-        InterfaceC0725h2 interfaceC0725h2 = this.f32430a;
-        if (interfaceC0725h2 == null || this.f32433d != null) {
+        InterfaceC0725h2 interfaceC0725h2 = this.f32452a;
+        if (interfaceC0725h2 == null || this.f32455d != null) {
             return null;
         }
-        Spliterator spliterator = this.f32432c;
+        Spliterator spliterator = this.f32454c;
         if (spliterator != null) {
             return spliterator.trySplit();
         }
-        int i = this.f32431b;
-        int mo12699h = interfaceC0725h2.mo12699h() - 1;
-        InterfaceC0725h2 interfaceC0725h22 = this.f32430a;
-        int i2 = this.f32431b;
-        if (i < mo12699h) {
-            this.f32431b = i2 + 1;
-            return interfaceC0725h22.mo12694a(i2).spliterator();
+        int i = this.f32453b;
+        int mo12647h = interfaceC0725h2.mo12647h() - 1;
+        InterfaceC0725h2 interfaceC0725h22 = this.f32452a;
+        int i2 = this.f32453b;
+        if (i < mo12647h) {
+            this.f32453b = i2 + 1;
+            return interfaceC0725h22.mo12642a(i2).spliterator();
         }
-        InterfaceC0725h2 mo12694a = interfaceC0725h22.mo12694a(i2);
-        this.f32430a = mo12694a;
-        int mo12699h2 = mo12694a.mo12699h();
-        InterfaceC0725h2 interfaceC0725h23 = this.f32430a;
-        if (mo12699h2 != 0) {
-            this.f32431b = 1;
-            return interfaceC0725h23.mo12694a(0).spliterator();
+        InterfaceC0725h2 mo12642a = interfaceC0725h22.mo12642a(i2);
+        this.f32452a = mo12642a;
+        int mo12647h2 = mo12642a.mo12647h();
+        InterfaceC0725h2 interfaceC0725h23 = this.f32452a;
+        if (mo12647h2 != 0) {
+            this.f32453b = 1;
+            return interfaceC0725h23.mo12642a(0).spliterator();
         }
         Spliterator spliterator2 = interfaceC0725h23.spliterator();
-        this.f32432c = spliterator2;
+        this.f32454c = spliterator2;
         return spliterator2.trySplit();
     }
 

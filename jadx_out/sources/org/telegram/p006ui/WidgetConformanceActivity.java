@@ -5,20 +5,20 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.util.Log;
 import org.telegram.messenger.AbstractApplicationC1159a;
-import p000.cy0;
-import p000.d97;
-import p000.e7c;
-import p000.p97;
-import p000.sb7;
+import p000.hd7;
+import p000.ra7;
+import p000.sue;
+import p000.uy0;
+import p000.wa7;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 public final class WidgetConformanceActivity extends Activity {
     @Override // android.app.Activity
     public final void onCreate(Bundle bundle) {
-        AbstractApplicationC1159a.m18191u();
+        AbstractApplicationC1159a.m19120u();
         super.onCreate(bundle);
-        boolean z = cy0.f10488a;
+        boolean z = uy0.f76835a;
         finish();
     }
 
@@ -32,9 +32,9 @@ public final class WidgetConformanceActivity extends Activity {
         super.onNewIntent(intent);
         if (intent.getBooleanExtra("clearHeights", false)) {
             for (int i = 0; i < 4; i++) {
-                if (e7c.m6212h(i).m6226o()) {
-                    sb7 m24352a0 = sb7.m24352a0(i);
-                    m24352a0.f66098a.m10678b(new p97(m24352a0, (byte) 4));
+                if (sue.m27337h(i).m27351o()) {
+                    hd7 m10382b0 = hd7.m10382b0(i);
+                    m10382b0.f26607a.m31119b(new wa7(m10382b0, (byte) 0));
                 }
             }
             Log.i("WidgetConformance", "widget heights cleared");
@@ -46,8 +46,8 @@ public final class WidgetConformanceActivity extends Activity {
         long longExtra = intent.getLongExtra("bot", 0L);
         String stringExtra = intent.getStringExtra("botUsername");
         if (longExtra == 0 && stringExtra != null) {
-            d97.m5125s1(e7c.f14729t0).m5303c2(stringExtra);
+            ra7.m25539w1(sue.f70479w0).m25744g2(stringExtra);
         }
-        boolean z = cy0.f10488a;
+        boolean z = uy0.f76835a;
     }
 }

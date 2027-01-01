@@ -1,6 +1,6 @@
 .class public final synthetic Lbj1;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -9,31 +9,31 @@
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lvr1;
+.field public final synthetic b:Lpr1;
 
-.field public final synthetic c:Lns0;
+.field public final synthetic c:J
 
-.field public final synthetic d:Ljava/lang/String;
+.field public final synthetic d:J
 
 
 # direct methods
-.method public synthetic constructor <init>(BLns0;Lvr1;Ljava/lang/String;)V
+.method public synthetic constructor <init>(Lpr1;JJB)V
     .locals 0
 
     .line 1
-    iput-byte p1, p0, Lbj1;->a:B
+    iput-byte p6, p0, Lbj1;->a:B
 
     .line 2
     .line 3
-    iput-object p3, p0, Lbj1;->b:Lvr1;
+    iput-object p1, p0, Lbj1;->b:Lpr1;
 
     .line 4
     .line 5
-    iput-object p2, p0, Lbj1;->c:Lns0;
+    iput-wide p2, p0, Lbj1;->c:J
 
     .line 6
     .line 7
-    iput-object p4, p0, Lbj1;->d:Ljava/lang/String;
+    iput-wide p4, p0, Lbj1;->d:J
 
     .line 8
     .line 9
@@ -48,22 +48,22 @@
 
 # virtual methods
 .method public final run()V
-    .locals 3
+    .locals 5
 
     .line 1
     iget-byte v0, p0, Lbj1;->a:B
 
     .line 2
     .line 3
-    iget-object v1, p0, Lbj1;->d:Ljava/lang/String;
+    iget-wide v1, p0, Lbj1;->d:J
 
     .line 4
     .line 5
-    iget-object v2, p0, Lbj1;->c:Lns0;
+    iget-wide v3, p0, Lbj1;->c:J
 
     .line 6
     .line 7
-    iget-object p0, p0, Lbj1;->b:Lvr1;
+    iget-object p0, p0, Lbj1;->b:Lpr1;
 
     .line 8
     .line 9
@@ -72,7 +72,7 @@
     .line 10
     .line 11
     .line 12
-    invoke-virtual {p0, v2, v1}, Lvr1;->T8(Lns0;Ljava/lang/String;)V
+    invoke-virtual {p0, v3, v4, v1, v2}, Lpr1;->D9(JJ)V
 
     .line 13
     .line 14
@@ -81,7 +81,7 @@
 
     .line 16
     :pswitch_0
-    invoke-virtual {p0, v2, v1}, Lvr1;->S8(Lns0;Ljava/lang/String;)V
+    invoke-virtual {p0, v3, v4, v1, v2}, Lpr1;->fa(JJ)V
 
     .line 17
     .line 18

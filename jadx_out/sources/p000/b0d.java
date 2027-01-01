@@ -1,19 +1,63 @@
 package p000;
 
-import android.content.Intent;
-import com.google.android.gms.tasks.TaskCompletionSource;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class b0d {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class b0d extends TLObject {
+    public ArrayList<kjb> chats;
+    private int flags;
+    public int max_id;
+    public ArrayList<TLRPC.Message> messages;
+    public int read_inbox_max_id;
+    public int read_outbox_max_id;
+    public int unread_count;
+    public ArrayList<ioc> users;
 
-    /* renamed from: a */
-    public final Intent f4122a;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.discussionMessage";
+    }
 
-    /* renamed from: b */
-    public final TaskCompletionSource f4123b = new TaskCompletionSource();
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.messages = Vector.deserialize(inputSerializedData, new r1e((byte) 4), z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.max_id = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.read_inbox_max_id = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.read_outbox_max_id = inputSerializedData.readInt32(z);
+        }
+        this.unread_count = inputSerializedData.readInt32(z);
+        this.chats = Vector.deserialize(inputSerializedData, new wod((byte) 24), z);
+        this.users = Vector.deserialize(inputSerializedData, new wod((byte) 17), z);
+    }
 
-    public b0d(Intent intent) {
-        this.f4122a = intent;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1506535550);
+        outputSerializedData.writeInt32(this.flags);
+        Vector.serialize(outputSerializedData, this.messages);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeInt32(this.max_id);
+        }
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeInt32(this.read_inbox_max_id);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            outputSerializedData.writeInt32(this.read_outbox_max_id);
+        }
+        outputSerializedData.writeInt32(this.unread_count);
+        Vector.serialize(outputSerializedData, this.chats);
+        Vector.serialize(outputSerializedData, this.users);
     }
 }

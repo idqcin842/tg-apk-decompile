@@ -1,26 +1,26 @@
 package p000;
 
 import android.content.Context;
-import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class c9b extends p96 {
+public final class c9b extends ph5 {
 
-    /* renamed from: S */
-    public final /* synthetic */ d9b f7933S;
+    /* renamed from: a */
+    public final /* synthetic */ k9b f7862a;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public c9b(d9b d9bVar, Context context, float f) {
-        super(context, f);
-        this.f7933S = d9bVar;
+    public c9b(k9b k9bVar, Context context) {
+        super(context);
+        this.f7862a = k9bVar;
     }
 
-    @Override // android.view.View
+    @Override // p000.ph5, android.view.View
     public final void invalidate() {
-        View view = this.f7933S.f12078c;
-        if (view != null) {
-            view.invalidate();
+        super.invalidate();
+        a50 a50Var = this.f7862a.f36622J0;
+        if (a50Var != null) {
+            a50Var.m216b();
         }
     }
 }

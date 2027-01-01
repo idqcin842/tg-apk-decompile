@@ -1,107 +1,153 @@
 package p000;
 
-import android.content.ContentValues;
-import android.net.Uri;
+import android.accounts.Account;
+import android.accounts.AccountManager;
+import android.provider.ContactsContract;
+import java.util.HashMap;
 import org.telegram.messenger.AbstractApplicationC1159a;
-import org.telegram.messenger.GcmPushListenerService;
-import org.telegram.messenger.PushListenerController;
-import org.telegram.messenger.SmsReceiver;
-import org.telegram.p006ui.LaunchActivity;
+import org.telegram.messenger.Utilities;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final /* synthetic */ class bs2 implements Runnable {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f6627a;
+    public final /* synthetic */ byte f6057a;
 
     /* renamed from: b */
-    public final /* synthetic */ String f6628b;
+    public final /* synthetic */ ws2 f6058b;
 
-    public /* synthetic */ bs2(qwc qwcVar, String str) {
-        this.f6627a = (byte) 9;
-        this.f6628b = str;
+    public /* synthetic */ bs2(ws2 ws2Var, byte b) {
+        this.f6057a = b;
+        this.f6058b = ws2Var;
+    }
+
+    /* renamed from: a */
+    private final void m2674a() {
+        ws2 ws2Var = this.f6058b;
+        if (ws2Var.f83793i0.isEmpty() && !ws2Var.f83791h) {
+            ws2Var.m31312A(0L, true);
+            return;
+        }
+        synchronized (ws2Var.f83782c) {
+            ws2Var.f83780b = false;
+        }
+    }
+
+    /* renamed from: b */
+    private final void m2675b() {
+        ws2 ws2Var = this.f6058b;
+        synchronized (ws2Var.f83782c) {
+            ws2Var.f83780b = false;
+        }
+        ws2Var.getNotificationCenter().m32101k(xm7.f86561M, new Object[0]);
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        switch (this.f6627a) {
+        boolean z = true;
+        byte b = 0;
+        switch (this.f6057a) {
             case 0:
-                Uri parse = Uri.parse(this.f6628b);
-                ContentValues contentValues = new ContentValues();
-                contentValues.put("last_time_contacted", Long.valueOf(System.currentTimeMillis()));
-                AbstractApplicationC1159a.f50188b.getContentResolver().update(parse, contentValues, null, null);
-                return;
-            case 1:
-                h64.m10256h(this.f6628b).m16144d(0L);
-                return;
-            case 2:
-                String str = this.f6628b;
+                ws2 ws2Var = this.f6058b;
+                AccountManager accountManager = AccountManager.get(AbstractApplicationC1159a.f52044b);
                 try {
-                    f84.m7255j().f17644a.write(f84.m7255j().f17645b.format(System.currentTimeMillis()) + " W/tmessages: " + str + "\n");
-                    f84.m7255j().f17644a.flush();
-                    return;
-                } catch (Exception e) {
-                    e.printStackTrace();
-                    return;
+                    Account[] accountsByType = accountManager.getAccountsByType("org.telegram.messenger");
+                    for (int i = 0; i < accountsByType.length; i++) {
+                        Account account = accountsByType[i];
+                        int i2 = 0;
+                        while (true) {
+                            if (i2 < 4) {
+                                ioc m27345f = sue.m27337h(i2).m27345f();
+                                if (m27345f != null) {
+                                    if (account.name.equals("" + m27345f.f30950id)) {
+                                        if (i2 == ws2Var.currentAccount) {
+                                            ws2Var.f83778a = account;
+                                        }
+                                    }
+                                }
+                                i2++;
+                            } else {
+                                try {
+                                    accountManager.removeAccount(accountsByType[i], null, null);
+                                } catch (Exception unused) {
+                                }
+                            }
+                        }
+                    }
+                } catch (Throwable unused2) {
                 }
-            case 3:
-                String str2 = this.f6628b;
-                try {
-                    f84.m7255j().f17644a.write(f84.m7255j().f17645b.format(System.currentTimeMillis()) + " E/tmessages: " + str2 + "\n");
-                    f84.m7255j().f17644a.flush();
-                    return;
-                } catch (Exception e2) {
-                    e2.printStackTrace();
-                    return;
-                }
-            case 4:
-                String str3 = this.f6628b;
-                try {
-                    f84.m7255j().f17644a.write(f84.m7255j().f17645b.format(System.currentTimeMillis()) + " D/tmessages: " + str3 + "\n");
-                    f84.m7255j().f17644a.flush();
-                    return;
-                } catch (Exception e3) {
-                    e3.printStackTrace();
-                    if (AbstractC1097nl.m16612F1(e3)) {
-                        LaunchActivity.m19480E(1);
-                        return;
+                if (ws2Var.getUserConfig().m27351o()) {
+                    synchronized (ws2Var.f83782c) {
+                        if (!ws2Var.f83780b) {
+                            ws2Var.f83780b = true;
+                            Utilities.f52010d.m31119b(new bs2(ws2Var, (byte) 5));
+                        }
+                    }
+                    if (ws2Var.f83778a == null) {
+                        try {
+                            Account account2 = new Account("" + ws2Var.getUserConfig().m27344e(), "org.telegram.messenger");
+                            ws2Var.f83778a = account2;
+                            accountManager.addAccountExplicitly(account2, "", null);
+                            return;
+                        } catch (Exception unused3) {
+                            return;
+                        }
                     }
                     return;
                 }
-            case 5:
-                String str4 = this.f6628b;
-                int i = GcmPushListenerService.f49848n;
-                if (cy0.f10488a) {
-                    f84.m7247b("Refreshed FCM token: " + str4);
-                }
-                AbstractApplicationC1159a.m18191u();
-                PushListenerController.sendRegistrationToServer(2, str4);
                 return;
-            case 6:
-                String str5 = this.f6628b;
-                b05 b05Var = qie.f60007b;
-                if (b05Var == null || !str5.equals(b05Var.f4081d)) {
+            case 1:
+                ws2 ws2Var2 = this.f6058b;
+                if (uy0.f76835a) {
+                    u94.m28727b("force import contacts");
+                }
+                ws2Var2.m31317F(new HashMap(), true, true, true, true, false, false);
+                return;
+            case 2:
+                this.f6058b.m31312A(0L, false);
+                return;
+            case 3:
+                ws2 ws2Var3 = this.f6058b;
+                if (ws2Var3.m31330e()) {
+                    if (uy0.f76835a) {
+                        u94.m28727b("detected contacts change");
+                    }
+                    ws2Var3.m31317F(ws2.m31307q(ws2Var3.f83783c0), true, false, true, false, true, false);
                     return;
                 }
-                qie.f60007b.m2061c("STORAGE_CANCELED");
-                qie.f60007b.m2063e();
                 return;
+            case 4:
+                ws2 ws2Var4 = this.f6058b;
+                ws2Var4.f83804s = false;
+                ws2Var4.f83802q0 = 0;
+                return;
+            case 5:
+                m2674a();
+                return;
+            case 6:
+                ws2 ws2Var5 = this.f6058b;
+                try {
+                    if (ws2.m31310w()) {
+                        AbstractApplicationC1159a.f52044b.getContentResolver().registerContentObserver(ContactsContract.Contacts.CONTENT_URI, true, new us2(ws2Var5));
+                        return;
+                    }
+                    return;
+                } catch (Throwable unused4) {
+                    return;
+                }
             case 7:
-                String str6 = this.f6628b;
-                int i2 = SmsReceiver.f50150a;
-                zk7.m32463e().m32473k(zk7.f90751l4, str6);
+                m2675b();
                 return;
             case 8:
-                AbstractC1097nl.m16745g(this.f6628b);
+                hd7 messagesStorage = this.f6058b.getMessagesStorage();
+                messagesStorage.f26607a.m31119b(new fc7(messagesStorage, z, b));
                 return;
             default:
-                throw null;
+                ws2 ws2Var6 = this.f6058b;
+                ws2Var6.f83798n = true;
+                ws2Var6.getNotificationCenter().m32101k(25, new Object[0]);
+                return;
         }
-    }
-
-    public /* synthetic */ bs2(String str, byte b) {
-        this.f6627a = b;
-        this.f6628b = str;
     }
 }

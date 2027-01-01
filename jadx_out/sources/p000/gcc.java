@@ -1,21 +1,32 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class gcc {
+public final class gcc extends ybc {
+    public byte[] file_hash;
+    public String text;
+    public jcc type;
 
-    /* renamed from: a */
-    public final double f22095a;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "secureValueErrorTranslationFile";
+    }
 
-    /* renamed from: b */
-    public final int f22096b;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.type = jcc.m13066a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.file_hash = inputSerializedData.readByteArray(z);
+        this.text = inputSerializedData.readString(z);
+    }
 
-    /* renamed from: c */
-    public final int f22097c;
-
-    public gcc(int i, int i2, double d) {
-        this.f22095a = d;
-        this.f22096b = i;
-        this.f22097c = i2;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1592506512);
+        this.type.serializeToStream(outputSerializedData);
+        outputSerializedData.writeByteArray(this.file_hash);
+        outputSerializedData.writeString(this.text);
     }
 }

@@ -1,161 +1,126 @@
 .class public abstract Ljfc;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lorg/telegram/tgnet/TLObject;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
-# static fields
-.field public static final a:Ljava/lang/reflect/Method;
+# instance fields
+.field public bot_canceled:Z
 
-.field public static final b:Z
+.field public can_refulfill:Z
+
+.field public canceled:Z
+
+.field public chat_invite_hash:Ljava/lang/String;
+
+.field public flags:I
+
+.field public id:Ljava/lang/String;
+
+.field public invoice_slug:Ljava/lang/String;
+
+.field public missing_balance:Z
+
+.field public peer:Lu6c;
+
+.field public photo:Lxqc;
+
+.field public pricing:Lkfc;
+
+.field public title:Ljava/lang/String;
+
+.field public until_date:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 6
+.method public static TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Ljfc;
+    .locals 2
 
     .line 1
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+    const v0, -0x2f8c0e1a
 
     .line 2
     .line 3
-    const/16 v1, 0x1b
-
     .line 4
-    .line 5
-    const/4 v2, 0x0
+    if-eq p1, v0, :cond_2
 
+    .line 5
     .line 6
-    const/4 v3, 0x1
+    const v0, 0x2e6eab1a
 
     .line 7
-    if-lt v0, v1, :cond_0
-
     .line 8
     .line 9
-    move v0, v3
+    if-eq p1, v0, :cond_1
 
     .line 10
-    goto :goto_0
-
     .line 11
-    :cond_0
-    move v0, v2
+    const v0, 0x538ecf18
 
     .line 12
-    :goto_0
-    sput-boolean v0, Ljfc;->b:Z
-
     .line 13
     .line 14
-    :try_start_0
-    const-class v0, Landroid/view/View;
+    if-eq p1, v0, :cond_0
 
     .line 15
     .line 16
-    const-string v1, "computeFitSystemWindows"
+    const/4 v0, 0x0
 
     .line 17
+    goto :goto_0
+
     .line 18
-    const/4 v4, 0x2
+    :cond_0
+    new-instance v0, Lmfc;
 
     .line 19
-    new-array v4, v4, [Ljava/lang/Class;
-
     .line 20
-    .line 21
-    const-class v5, Landroid/graphics/Rect;
+    invoke-direct {v0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
+    .line 21
     .line 22
     .line 23
-    aput-object v5, v4, v2
+    goto :goto_0
 
     .line 24
+    :cond_1
+    new-instance v0, Llfc;
+
     .line 25
-    aput-object v5, v4, v3
-
     .line 26
-    .line 27
-    invoke-virtual {v0, v1, v4}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    invoke-direct {v0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
+    .line 27
     .line 28
     .line 29
+    goto :goto_0
+
     .line 30
-    move-result-object v0
+    :cond_2
+    new-instance v0, Lorg/telegram/tgnet/tl/TL_stars$TL_starsSubscription_old;
 
     .line 31
-    sput-object v0, Ljfc;->a:Ljava/lang/reflect/Method;
-
     .line 32
-    .line 33
-    invoke-virtual {v0}, Ljava/lang/reflect/AccessibleObject;->isAccessible()Z
+    invoke-direct {v0}, Lorg/telegram/tgnet/tl/TL_stars$TL_starsSubscription_old;-><init>()V
 
+    .line 33
     .line 34
     .line 35
-    .line 36
-    move-result v1
+    :goto_0
+    const-string v1, "StarsSubscription"
 
+    .line 36
     .line 37
-    if-nez v1, :cond_1
+    invoke-static {v1, v0, p0, p1, p2}, Lorg/telegram/tgnet/TLObject;->TLdeserialize(Ljava/lang/String;Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLObject;
 
     .line 38
     .line 39
-    invoke-virtual {v0, v3}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
-    :try_end_0
-    .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_0
-
     .line 40
+    move-result-object p0
+
     .line 41
+    check-cast p0, Ljfc;
+
     .line 42
-    :cond_1
-    return-void
-
     .line 43
-    :catch_0
-    const-string v0, "ViewUtils"
-
-    .line 44
-    .line 45
-    const-string v1, "Could not find method computeFitSystemWindows. Oh well."
-
-    .line 46
-    .line 47
-    invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 48
-    .line 49
-    .line 50
-    return-void
-.end method
-
-.method public static a(Landroid/view/View;)Z
-    .locals 1
-
-    .line 1
-    sget-object v0, Lmdc;->a:Ljava/util/WeakHashMap;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Landroid/view/View;->getLayoutDirection()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
-
-    .line 7
-    const/4 v0, 0x1
-
-    .line 8
-    if-ne p0, v0, :cond_0
-
-    .line 9
-    .line 10
-    return v0
-
-    .line 11
-    :cond_0
-    const/4 p0, 0x0
-
-    .line 12
-    return p0
+    return-object p0
 .end method

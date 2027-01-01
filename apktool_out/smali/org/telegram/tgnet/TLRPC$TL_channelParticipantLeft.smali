@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_channelParticipantLeft;
 .super Lorg/telegram/tgnet/TLRPC$ChannelParticipant;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -45,7 +45,7 @@
     move-result v0
 
     .line 5
-    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$Peer;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$Peer;
+    invoke-static {p1, v0, p2}, Lu6c;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lu6c;
 
     .line 6
     .line 7
@@ -53,7 +53,7 @@
     move-result-object p1
 
     .line 9
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$ChannelParticipant;->peer:Lorg/telegram/tgnet/TLRPC$Peer;
+    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$ChannelParticipant;->peer:Lu6c;
 
     .line 10
     .line 11
@@ -74,7 +74,7 @@
     .line 5
     .line 6
     .line 7
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$ChannelParticipant;->peer:Lorg/telegram/tgnet/TLRPC$Peer;
+    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$ChannelParticipant;->peer:Lu6c;
 
     .line 8
     .line 9

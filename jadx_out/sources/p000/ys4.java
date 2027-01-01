@@ -1,15 +1,33 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class ys4 {
+import android.content.Context;
+import android.os.CancellationSignal;
+import android.os.Handler;
+import android.os.Looper;
+import java.util.concurrent.Executor;
 
-    /* renamed from: a */
-    public String f88169a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class ys4 extends gy2 {
 
-    /* renamed from: b */
-    public String f88170b;
+    /* renamed from: e */
+    public final Context f90735e;
 
-    /* renamed from: c */
-    public hn0 f88171c;
+    /* renamed from: f */
+    public xx2 f90736f;
+
+    /* renamed from: g */
+    public Executor f90737g;
+
+    /* renamed from: h */
+    public CancellationSignal f90738h;
+
+    /* renamed from: i */
+    public final hx2 f90739i;
+
+    public ys4(Context context) {
+        context.getClass();
+        this.f90735e = context;
+        this.f90739i = new hx2(this, new Handler(Looper.getMainLooper()), (byte) 4);
+    }
 }

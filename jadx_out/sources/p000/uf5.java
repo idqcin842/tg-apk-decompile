@@ -1,131 +1,74 @@
 package p000;
 
-import java.io.EOFException;
+import android.net.Uri;
+import java.util.ArrayList;
+import java.util.HashMap;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class uf5 {
 
     /* renamed from: a */
-    public final String f72904a;
-
-    /* renamed from: b */
-    public final int f72905b;
+    public final String f75364a;
 
     /* renamed from: c */
-    public final int f72906c;
+    public Uri f75366c;
 
     /* renamed from: d */
-    public final boolean f72907d;
+    public Uri f75367d;
+
+    /* renamed from: j */
+    public boolean f75373j;
+
+    /* renamed from: o */
+    public Boolean f75378o;
+
+    /* renamed from: p */
+    public String f75379p;
+
+    /* renamed from: q */
+    public String f75380q;
+
+    /* renamed from: t */
+    public String f75383t;
+
+    /* renamed from: b */
+    public final HashMap f75365b = new HashMap();
 
     /* renamed from: e */
-    public final boolean f72908e;
+    public long f75368e = -9223372036854775807L;
 
     /* renamed from: f */
-    public final boolean f72909f;
+    public long f75369f = -9223372036854775807L;
 
     /* renamed from: g */
-    public final int f72910g;
+    public long f75370g = -9223372036854775807L;
 
-    public uf5(ce4 ce4Var) {
-        int m11809b0;
-        byte b;
-        byte b2;
-        sz8 sz8Var = (sz8) ce4Var.f8189b;
-        long j = sz8Var.f20187b;
-        il4 il4Var = (il4) ce4Var.f8191d;
-        g21 g21Var = (g21) il4Var.f30313b;
-        int i = ((wf5) ce4Var.f8190c).f80423a;
-        byte b3 = 2;
-        if (i == 2) {
-            byte[] bArr = new byte[3];
-            int i2 = 0;
-            while (i2 < 3) {
-                int read = g21Var.read(bArr, i2, 3 - i2);
-                if (read <= 0) {
-                    throw new EOFException();
-                }
-                i2 += read;
-            }
-            this.f72904a = new String(bArr, "ISO-8859-1");
-        } else {
-            byte[] bArr2 = new byte[4];
-            int i3 = 0;
-            while (i3 < 4) {
-                int read2 = g21Var.read(bArr2, i3, 4 - i3);
-                if (read2 <= 0) {
-                    throw new EOFException();
-                }
-                i3 += read2;
-            }
-            this.f72904a = new String(bArr2, "ISO-8859-1");
-        }
-        byte b4 = 8;
-        if (i == 2) {
-            m11809b0 = ((il4Var.m11807Y() & 255) << 16) | ((il4Var.m11807Y() & 255) << 8) | (il4Var.m11807Y() & 255);
-            this.f72906c = m11809b0;
-        } else if (i == 3) {
-            m11809b0 = il4Var.m11808Z();
-            this.f72906c = m11809b0;
-        } else {
-            m11809b0 = il4Var.m11809b0();
-            this.f72906c = m11809b0;
-        }
-        if (i > 2) {
-            il4Var.m11807Y();
-            byte m11807Y = il4Var.m11807Y();
-            byte b5 = 64;
-            if (i == 3) {
-                b4 = 128;
-                b2 = 0;
-                b = 32;
-                b3 = 0;
-            } else {
-                b = 64;
-                b2 = 1;
-                b5 = 4;
-            }
-            boolean z = (b4 & m11807Y) != 0;
-            this.f72908e = z;
-            this.f72907d = (b3 & m11807Y) != 0;
-            boolean z2 = (b5 & m11807Y) != 0;
-            this.f72909f = z2;
-            if (i == 3) {
-                if (z) {
-                    this.f72910g = il4Var.m11808Z();
-                    m11809b0 -= 4;
-                    this.f72906c = m11809b0;
-                }
-                if (z2) {
-                    il4Var.m11807Y();
-                    m11809b0--;
-                    this.f72906c = m11809b0;
-                }
-                if ((m11807Y & b) != 0) {
-                    il4Var.m11807Y();
-                    this.f72906c = m11809b0 - 1;
-                }
-            } else {
-                if ((b & m11807Y) != 0) {
-                    il4Var.m11807Y();
-                    m11809b0--;
-                    this.f72906c = m11809b0;
-                }
-                if (z2) {
-                    il4Var.m11807Y();
-                    m11809b0--;
-                    this.f72906c = m11809b0;
-                }
-                if ((m11807Y & b2) != 0) {
-                    this.f72910g = il4Var.m11809b0();
-                    this.f72906c = m11809b0 - 4;
-                }
-            }
-        }
-        this.f72905b = (int) (sz8Var.f20187b - j);
-    }
+    /* renamed from: h */
+    public long f75371h = -9223372036854775807L;
 
-    public final String toString() {
-        return String.format("%s[id=%s, bodysize=%d]", uf5.class.getSimpleName(), this.f72904a, Integer.valueOf(this.f72906c));
+    /* renamed from: i */
+    public ArrayList f75372i = new ArrayList();
+
+    /* renamed from: k */
+    public long f75374k = -9223372036854775807L;
+
+    /* renamed from: l */
+    public long f75375l = -9223372036854775807L;
+
+    /* renamed from: m */
+    public ArrayList f75376m = new ArrayList();
+
+    /* renamed from: n */
+    public ArrayList f75377n = new ArrayList();
+
+    /* renamed from: r */
+    public long f75381r = -9223372036854775807L;
+
+    /* renamed from: s */
+    public long f75382s = -9223372036854775807L;
+
+    public uf5(String str) {
+        this.f75364a = str;
     }
 }

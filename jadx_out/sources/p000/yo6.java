@@ -1,67 +1,39 @@
 package p000;
 
-import android.net.Uri;
-import android.os.Bundle;
-import p003j$.util.Objects;
+import java.util.Locale;
+import org.telegram.SQLite.SQLiteDatabase;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class yo6 {
-
-    /* renamed from: d */
-    public static final yo6 f87825d = new yo6(new ce4((byte) 12, false));
-
-    /* renamed from: e */
-    public static final String f87826e;
-
-    /* renamed from: f */
-    public static final String f87827f;
-
-    /* renamed from: g */
-    public static final String f87828g;
+public final /* synthetic */ class yo6 implements Runnable {
 
     /* renamed from: a */
-    public final Uri f87829a;
+    public final /* synthetic */ dq6 f90523a;
 
     /* renamed from: b */
-    public final String f87830b;
+    public final /* synthetic */ long f90524b;
 
     /* renamed from: c */
-    public final Bundle f87831c;
+    public final /* synthetic */ byte f90525c;
 
-    static {
-        String str = m8c.f41573a;
-        f87826e = "0";
-        f87827f = "1";
-        f87828g = "2";
+    /* JADX WARN: Multi-variable type inference failed */
+    public /* synthetic */ yo6(dq6 dq6Var, long j, int i) {
+        this.f90523a = dq6Var;
+        this.f90524b = j;
+        this.f90525c = i;
     }
 
-    public yo6(ce4 ce4Var) {
-        this.f87829a = (Uri) ce4Var.f8189b;
-        this.f87830b = (String) ce4Var.f8190c;
-        this.f87831c = (Bundle) ce4Var.f8191d;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // java.lang.Runnable
+    public final void run() {
+        dq6 dq6Var = this.f90523a;
+        long j = this.f90524b;
+        byte b = this.f90525c;
+        try {
+            SQLiteDatabase sQLiteDatabase = dq6Var.getMessagesStorage().f26609b;
+            Locale locale = Locale.US;
+            sQLiteDatabase.executeFast("DELETE FROM chat_hints WHERE did = " + j + " AND type = " + ((int) b)).stepThis().dispose();
+        } catch (Exception e) {
+            u94.m28732g(e);
         }
-        if (!(obj instanceof yo6)) {
-            return false;
-        }
-        yo6 yo6Var = (yo6) obj;
-        if (Objects.equals(this.f87829a, yo6Var.f87829a) && Objects.equals(this.f87830b, yo6Var.f87830b)) {
-            if ((this.f87831c == null) == (yo6Var.f87831c == null)) {
-                return true;
-            }
-        }
-        return false;
-    }
-
-    public final int hashCode() {
-        Uri uri = this.f87829a;
-        int hashCode = (uri == null ? 0 : uri.hashCode()) * 31;
-        String str = this.f87830b;
-        return ((hashCode + (str == null ? 0 : str.hashCode())) * 31) + (this.f87831c != null ? 1 : 0);
     }
 }

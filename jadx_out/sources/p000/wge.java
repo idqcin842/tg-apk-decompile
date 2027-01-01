@@ -1,21 +1,16 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class wge {
+import android.widget.FrameLayout;
+import android.widget.TextView;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class wge extends FrameLayout {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f80506a = 1;
+    public TextView f82861a;
 
-    /* renamed from: c */
-    public abstract Object mo6210c();
-
-    public final String toString() {
-        switch (this.f80506a) {
-            case 1:
-                return mo6210c().toString();
-            default:
-                return super.toString();
-        }
+    public void setMessageText(String str) {
+        this.f82861a.setText(str);
     }
 }

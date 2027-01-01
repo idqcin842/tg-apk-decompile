@@ -1,286 +1,171 @@
-.class public abstract Ll2f;
+.class public final Ll2f;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Landroid/view/View$OnApplyWindowInsetsListener;
+
+
+# instance fields
+.field public a:Loof;
+
+.field public final synthetic b:Landroid/view/View;
+
+.field public final synthetic c:Lar7;
+
+
+# direct methods
+.method public constructor <init>(Landroid/view/View;Lar7;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    .line 1
+    iput-object p1, p0, Ll2f;->b:Landroid/view/View;
+
+    .line 2
+    .line 3
+    iput-object p2, p0, Ll2f;->c:Lar7;
+
+    .line 4
+    .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    const/4 p1, 0x0
+
+    .line 9
+    iput-object p1, p0, Ll2f;->a:Loof;
+
+    .line 10
+    .line 11
+    return-void
+.end method
 
 
 # virtual methods
-.method public a(Lbcf;)Lvbf;
-    .locals 1
+.method public onApplyWindowInsets(Landroid/view/View;Landroid/view/WindowInsets;)Landroid/view/WindowInsets;
+    .locals 5
 
     .line 1
-    sget-object p0, Lvbf;->d:Lvbf;
+    invoke-static {p1, p2}, Loof;->h(Landroid/view/View;Landroid/view/WindowInsets;)Loof;
 
     .line 2
-    .line 3
-    monitor-enter p1
-
-    .line 4
-    :try_start_0
-    iget-object v0, p1, Lbcf;->b:Lvbf;
-
-    .line 5
-    .line 6
-    if-eq v0, p0, :cond_0
-
-    .line 7
-    .line 8
-    iput-object p0, p1, Lbcf;->b:Lvbf;
-
-    .line 9
-    .line 10
-    :cond_0
-    monitor-exit p1
-
-    .line 11
-    return-object v0
-
-    .line 12
-    :goto_0
-    monitor-exit p1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 13
-    throw p0
-
-    .line 14
-    :catchall_0
-    move-exception p0
-
-    .line 15
-    goto :goto_0
-.end method
-
-.method public b(Lbcf;)Lzbf;
-    .locals 1
-
-    .line 1
-    sget-object p0, Lzbf;->c:Lzbf;
-
-    .line 2
-    .line 3
-    monitor-enter p1
-
-    .line 4
-    :try_start_0
-    iget-object v0, p1, Lbcf;->c:Lzbf;
-
-    .line 5
-    .line 6
-    if-eq v0, p0, :cond_0
-
-    .line 7
-    .line 8
-    iput-object p0, p1, Lbcf;->c:Lzbf;
-
-    .line 9
-    .line 10
-    :cond_0
-    monitor-exit p1
-
-    .line 11
-    return-object v0
-
-    .line 12
-    :goto_0
-    monitor-exit p1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 13
-    throw p0
-
-    .line 14
-    :catchall_0
-    move-exception p0
-
-    .line 15
-    goto :goto_0
-.end method
-
-.method public c(Lzbf;Lzbf;)V
-    .locals 0
-
-    .line 1
-    iput-object p2, p1, Lzbf;->b:Lzbf;
-
-    .line 2
-    .line 3
-    return-void
-.end method
-
-.method public d(Lzbf;Ljava/lang/Thread;)V
-    .locals 0
-
-    .line 1
-    iput-object p2, p1, Lzbf;->a:Ljava/lang/Thread;
-
-    .line 2
-    .line 3
-    return-void
-.end method
-
-.method public e(Lbcf;Lvbf;Lvbf;)Z
-    .locals 0
-
-    .line 1
-    monitor-enter p1
-
-    .line 2
-    :try_start_0
-    iget-object p0, p1, Lbcf;->b:Lvbf;
-
     .line 3
     .line 4
-    if-ne p0, p2, :cond_0
+    move-result-object v0
 
     .line 5
+    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
+
     .line 6
-    iput-object p3, p1, Lbcf;->b:Lvbf;
-
     .line 7
-    .line 8
-    monitor-exit p1
+    iget-object v2, p0, Ll2f;->c:Lar7;
 
+    .line 8
     .line 9
-    const/4 p0, 0x1
+    const/16 v3, 0x1e
 
     .line 10
-    return p0
-
     .line 11
-    :cond_0
-    monitor-exit p1
+    if-ge v1, v3, :cond_0
 
     .line 12
-    const/4 p0, 0x0
-
     .line 13
-    return p0
+    iget-object v4, p0, Ll2f;->b:Landroid/view/View;
 
     .line 14
-    :goto_0
-    monitor-exit p1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
     .line 15
-    throw p0
+    invoke-static {p2, v4}, Lm2f;->a(Landroid/view/WindowInsets;Landroid/view/View;)V
 
     .line 16
-    :catchall_0
-    move-exception p0
-
     .line 17
-    goto :goto_0
-.end method
+    .line 18
+    iget-object p2, p0, Ll2f;->a:Loof;
 
-.method public f(Lbcf;Ljava/lang/Object;Ljava/lang/Object;)Z
-    .locals 0
+    .line 19
+    .line 20
+    invoke-virtual {v0, p2}, Loof;->equals(Ljava/lang/Object;)Z
 
-    .line 1
-    monitor-enter p1
+    .line 21
+    .line 22
+    .line 23
+    move-result p2
 
-    .line 2
-    :try_start_0
-    iget-object p0, p1, Lbcf;->a:Ljava/lang/Object;
+    .line 24
+    if-eqz p2, :cond_0
 
-    .line 3
-    .line 4
-    if-ne p0, p2, :cond_0
+    .line 25
+    .line 26
+    invoke-interface {v2, p1, v0}, Lar7;->P1(Landroid/view/View;Loof;)Loof;
 
-    .line 5
-    .line 6
-    iput-object p3, p1, Lbcf;->a:Ljava/lang/Object;
+    .line 27
+    .line 28
+    .line 29
+    move-result-object p0
 
-    .line 7
-    .line 8
-    monitor-exit p1
+    .line 30
+    invoke-virtual {p0}, Loof;->g()Landroid/view/WindowInsets;
 
-    .line 9
-    const/4 p0, 0x1
+    .line 31
+    .line 32
+    .line 33
+    move-result-object p0
 
-    .line 10
-    return p0
+    .line 34
+    return-object p0
 
-    .line 11
+    .line 35
     :cond_0
-    monitor-exit p1
+    iput-object v0, p0, Ll2f;->a:Loof;
 
-    .line 12
-    const/4 p0, 0x0
+    .line 36
+    .line 37
+    invoke-interface {v2, p1, v0}, Lar7;->P1(Landroid/view/View;Loof;)Loof;
 
-    .line 13
-    return p0
+    .line 38
+    .line 39
+    .line 40
+    move-result-object p0
 
-    .line 14
-    :goto_0
-    monitor-exit p1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    .line 41
+    if-lt v1, v3, :cond_1
 
-    .line 15
-    throw p0
+    .line 42
+    .line 43
+    invoke-virtual {p0}, Loof;->g()Landroid/view/WindowInsets;
 
-    .line 16
-    :catchall_0
-    move-exception p0
+    .line 44
+    .line 45
+    .line 46
+    move-result-object p0
 
-    .line 17
-    goto :goto_0
-.end method
+    .line 47
+    return-object p0
 
-.method public g(Lbcf;Lzbf;Lzbf;)Z
-    .locals 0
+    .line 48
+    :cond_1
+    sget-object p2, Lu2f;->a:Ljava/util/WeakHashMap;
 
-    .line 1
-    monitor-enter p1
+    .line 49
+    .line 50
+    invoke-static {p1}, Lk2f;->c(Landroid/view/View;)V
 
-    .line 2
-    :try_start_0
-    iget-object p0, p1, Lbcf;->c:Lzbf;
+    .line 51
+    .line 52
+    .line 53
+    invoke-virtual {p0}, Loof;->g()Landroid/view/WindowInsets;
 
-    .line 3
-    .line 4
-    if-ne p0, p2, :cond_0
+    .line 54
+    .line 55
+    .line 56
+    move-result-object p0
 
-    .line 5
-    .line 6
-    iput-object p3, p1, Lbcf;->c:Lzbf;
-
-    .line 7
-    .line 8
-    monitor-exit p1
-
-    .line 9
-    const/4 p0, 0x1
-
-    .line 10
-    return p0
-
-    .line 11
-    :cond_0
-    monitor-exit p1
-
-    .line 12
-    const/4 p0, 0x0
-
-    .line 13
-    return p0
-
-    .line 14
-    :goto_0
-    monitor-exit p1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 15
-    throw p0
-
-    .line 16
-    :catchall_0
-    move-exception p0
-
-    .line 17
-    goto :goto_0
+    .line 57
+    return-object p0
 .end method

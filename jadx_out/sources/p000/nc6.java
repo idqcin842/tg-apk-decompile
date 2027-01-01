@@ -1,33 +1,28 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class nc6 implements InterfaceC1423pd {
+import java.util.ArrayList;
+import java.util.List;
+import p003j$.util.DesugarCollections;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class nc6 {
+
+    /* renamed from: c */
+    public static final /* synthetic */ int f46602c = 0;
 
     /* renamed from: a */
-    public final /* synthetic */ byte f45169a;
+    public final String f46603a;
 
     /* renamed from: b */
-    public final /* synthetic */ xc6 f45170b;
+    public final List f46604b;
 
-    public /* synthetic */ nc6(xc6 xc6Var, byte b) {
-        this.f45169a = b;
-        this.f45170b = xc6Var;
+    static {
+        DesugarCollections.unmodifiableList(new ArrayList());
     }
 
-    @Override // p000.InterfaceC1423pd
-    /* renamed from: p */
-    public final void mo879p(DialogC1536sd dialogC1536sd, int i) {
-        byte b = this.f45169a;
-        xc6 xc6Var = this.f45170b;
-        switch (b) {
-            case 0:
-                xc6Var.mo754c(true);
-                xc6Var.f83425v0.m24629G1(0, true, null, true);
-                break;
-            default:
-                xc6Var.f83425v0.m24629G1(0, true, null, true);
-                break;
-        }
+    public nc6(String str, List list) {
+        this.f46603a = str;
+        this.f46604b = list;
     }
 }

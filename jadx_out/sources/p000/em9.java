@@ -1,28 +1,31 @@
 package p000;
 
-import java.io.File;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
 public final class em9 {
 
     /* renamed from: a */
-    public final long f15865a;
+    public long f15871a = Long.MIN_VALUE;
 
     /* renamed from: b */
-    public final File f15866b;
+    public long f15872b = Long.MIN_VALUE;
 
     /* renamed from: c */
-    public volatile long f15867c;
+    public long f15873c = Long.MIN_VALUE;
 
     /* renamed from: d */
-    public volatile boolean f15868d;
+    public long f15874d;
 
-    /* renamed from: e */
-    public volatile boolean f15869e;
+    public em9(long j) {
+        this.f15874d = j;
+    }
 
-    public em9(long j, File file) {
-        this.f15865a = j;
-        this.f15866b = file;
+    /* renamed from: a */
+    public final long m6261a() {
+        long j = this.f15873c;
+        if (j == Long.MIN_VALUE) {
+            return 0L;
+        }
+        return Math.max(1L, this.f15874d) + j;
     }
 }

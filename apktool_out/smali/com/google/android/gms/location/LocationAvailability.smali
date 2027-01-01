@@ -1,6 +1,6 @@
 .class public final Lcom/google/android/gms/location/LocationAvailability;
 .super La4;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Lcom/google/android/gms/common/internal/ReflectedParcelable;
@@ -27,7 +27,7 @@
 
 .field public final d:S
 
-.field public final e:[Lj7d;
+.field public final e:[Lmwf;
 
 
 # direct methods
@@ -35,14 +35,14 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lbgf;
+    new-instance v0, Lc5i;
 
     .line 2
     .line 3
     const/4 v1, 0x6
 
     .line 4
-    invoke-direct {v0, v1}, Lbgf;-><init>(B)V
+    invoke-direct {v0, v1}, Lc5i;-><init>(B)V
 
     .line 5
     .line 6
@@ -54,7 +54,7 @@
     return-void
 .end method
 
-.method public constructor <init>(IIIJ[Lj7d;)V
+.method public constructor <init>(IIIJ[Lmwf;)V
     .locals 1
 
     .line 1
@@ -91,7 +91,7 @@
 
     .line 16
     .line 17
-    iput-object p6, p0, Lcom/google/android/gms/location/LocationAvailability;->e:[Lj7d;
+    iput-object p6, p0, Lcom/google/android/gms/location/LocationAvailability;->e:[Lmwf;
 
     .line 18
     .line 19
@@ -168,11 +168,11 @@
 
     .line 32
     .line 33
-    iget-object p0, p0, Lcom/google/android/gms/location/LocationAvailability;->e:[Lj7d;
+    iget-object p0, p0, Lcom/google/android/gms/location/LocationAvailability;->e:[Lmwf;
 
     .line 34
     .line 35
-    iget-object p1, p1, Lcom/google/android/gms/location/LocationAvailability;->e:[Lj7d;
+    iget-object p1, p1, Lcom/google/android/gms/location/LocationAvailability;->e:[Lmwf;
 
     .line 36
     .line 37
@@ -315,7 +315,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, Lwse;->r(Landroid/os/Parcel;I)I
+    invoke-static {p1, v0}, Lkjh;->r(Landroid/os/Parcel;I)I
 
     .line 4
     .line 5
@@ -329,7 +329,7 @@
     const/4 v2, 0x4
 
     .line 9
-    invoke-static {p1, v1, v2}, Lwse;->q(Landroid/os/Parcel;II)V
+    invoke-static {p1, v1, v2}, Lkjh;->q(Landroid/os/Parcel;II)V
 
     .line 10
     .line 11
@@ -346,7 +346,7 @@
     const/4 v3, 0x2
 
     .line 18
-    invoke-static {p1, v3, v2}, Lwse;->q(Landroid/os/Parcel;II)V
+    invoke-static {p1, v3, v2}, Lkjh;->q(Landroid/os/Parcel;II)V
 
     .line 19
     .line 20
@@ -367,7 +367,7 @@
     const/4 v4, 0x3
 
     .line 29
-    invoke-static {p1, v4, v3}, Lwse;->q(Landroid/os/Parcel;II)V
+    invoke-static {p1, v4, v3}, Lkjh;->q(Landroid/os/Parcel;II)V
 
     .line 30
     .line 31
@@ -381,7 +381,7 @@
     .line 35
     .line 36
     .line 37
-    invoke-static {p1, v2, v2}, Lwse;->q(Landroid/os/Parcel;II)V
+    invoke-static {p1, v2, v2}, Lkjh;->q(Landroid/os/Parcel;II)V
 
     .line 38
     .line 39
@@ -398,11 +398,11 @@
     const/4 v4, 0x5
 
     .line 46
-    iget-object p0, p0, Lcom/google/android/gms/location/LocationAvailability;->e:[Lj7d;
+    iget-object p0, p0, Lcom/google/android/gms/location/LocationAvailability;->e:[Lmwf;
 
     .line 47
     .line 48
-    invoke-static {p1, v4, p0, p2}, Lwse;->o(Landroid/os/Parcel;I[Landroid/os/Parcelable;I)V
+    invoke-static {p1, v4, p0, p2}, Lkjh;->o(Landroid/os/Parcel;I[Landroid/os/Parcelable;I)V
 
     .line 49
     .line 50
@@ -422,7 +422,7 @@
     const/4 p0, 0x6
 
     .line 57
-    invoke-static {p1, p0, v2}, Lwse;->q(Landroid/os/Parcel;II)V
+    invoke-static {p1, p0, v2}, Lkjh;->q(Landroid/os/Parcel;II)V
 
     .line 58
     .line 59
@@ -432,7 +432,7 @@
     .line 61
     .line 62
     .line 63
-    invoke-static {p1, v0}, Lwse;->s(Landroid/os/Parcel;I)V
+    invoke-static {p1, v0}, Lkjh;->s(Landroid/os/Parcel;I)V
 
     .line 64
     .line 65

@@ -1,125 +1,162 @@
 package p000;
 
-import android.content.Context;
-import android.os.Handler;
-import android.os.Looper;
-import java.io.File;
-import java.util.HashMap;
-import java.util.HashSet;
+import android.graphics.ColorMatrix;
+import android.graphics.ColorMatrixColorFilter;
+import android.view.View;
+import android.widget.FrameLayout;
+import android.widget.ImageView;
+import org.telegram.p006ui.ActionBar.C1220a;
+import org.telegram.p006ui.PhotoViewer;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class t30 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class t30 extends AbstractC1727xo {
 
     /* renamed from: b */
-    public final g40 f69174b;
-
-    /* renamed from: g */
-    public boolean f69179g;
-
-    /* renamed from: h */
-    public boolean f69180h;
-
-    /* renamed from: i */
-    public boolean f69181i;
-
-    /* renamed from: a */
-    public final Handler f69173a = new Handler(Looper.getMainLooper());
+    public final /* synthetic */ byte f71019b;
 
     /* renamed from: c */
-    public final Object f69175c = new Object();
+    public final /* synthetic */ Object f71020c;
 
-    /* renamed from: d */
-    public final HashMap f69176d = new HashMap();
-
-    /* renamed from: e */
-    public final HashSet f69177e = new HashSet();
-
-    /* renamed from: f */
-    public int f69178f = 1;
-
-    public t30(Context context, File file, qj6 qj6Var) {
-        boolean z = false;
-        b40 b40Var = new b40(context, (byte) 0);
-        b40Var.f4480c = file;
-        d40 d40Var = (d40) tdd.f70060b.m23976a();
-        if (d40Var == null) {
-            ix5.m12226k("Noise suppression mode is required");
-            throw null;
-        }
-        b40Var.f4481d = d40Var;
-        b40Var.f4478a = false;
-        byte b = 5;
-        b40Var.f4482e = new ve2(this, qj6Var, b);
-        b40Var.f4483f = new nt6(this, qj6Var, z, b);
-        b40Var.f4484g = new r2f((byte) 13);
-        this.f69174b = new g40(b40Var);
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public t30(fhf fhfVar) {
+        super("progress", (byte) 0);
+        this.f71019b = (byte) 5;
+        this.f71020c = fhfVar;
     }
 
-    /* renamed from: a */
-    public final boolean m25420a() {
-        g40 g40Var = this.f69174b;
-        g40Var.getClass();
-        g40.m8289q();
-        l30 l30Var = null;
-        l30Var = null;
-        l30Var = null;
-        l30Var = null;
-        l30Var = null;
-        if (g40Var.f20408G == 5 && g40Var.f20434z != null && g40Var.f20426r == 0 && g40Var.f20427s == g40Var.m8300j()) {
-            g40Var.m8306p();
-            e40 e40Var = g40Var.f20434z;
-            long m8300j = g40Var.m8300j();
-            long length = e40Var.f14407b.length();
-            g40Var.m8291a(e40Var, length);
-            synchronized (g40Var.f20420l) {
-                if (e40Var.f14409d && !e40Var.f14410e) {
-                    e40Var.f14410e = true;
-                    g40Var.f20419k.execute(new u30(g40Var, e40Var, length, m8300j, (byte) 0));
-                    File file = e40Var.f14407b;
-                    byte[] bArr = g40Var.f20403B;
-                    g40Var.f20404C = new l30(file, m8300j, bArr != null ? (byte[]) bArr.clone() : null);
-                    g40Var.m8307s(8);
-                    g40Var.m8293c();
-                    g40Var.m8308t();
-                    g40Var.m8302l("detached_preview");
-                    l30Var = g40Var.f20404C;
+    @Override // p000.AbstractC1727xo
+    /* renamed from: c */
+    public final void mo2604c(Object obj, float f) {
+        byte b = this.f71019b;
+        Object obj2 = this.f71020c;
+        switch (b) {
+            case 0:
+                C1220a c1220a = (C1220a) obj;
+                g40 g40Var = (g40) obj2;
+                g40Var.f20064J2 = f;
+                dja titleTextView = c1220a.getTitleTextView();
+                ImageView backButton = c1220a.getBackButton();
+                float f2 = 1.0f - f;
+                titleTextView.setTranslationX(AbstractC0361gm.m8796M(-52.0f) * f2);
+                backButton.setTranslationX(AbstractC0361gm.m8796M(-52.0f) * f2);
+                C1412p7 c1412p7 = g40Var.f20091d2;
+                if (c1412p7 != null && c1412p7.getSearchContainer() != null) {
+                    c1412p7.getSearchContainer().setClipChildren(false);
+                    c1412p7.getSearchContainer().setClipToPadding(false);
+                    c1412p7.getSearchContainer().setPadding(0, 0, AbstractC0361gm.m8796M(AbstractC0361gm.m8833T1() ? 74.0f : 66.0f), 0);
+                    c1412p7.getSearchContainer().setTranslationX((AbstractC0361gm.m8796M(-52.0f) * f2) + AbstractC0361gm.m8796M(AbstractC0361gm.m8833T1() ? 74.0f : 66.0f));
+                    if (c1412p7.getSearchClearButton() != null) {
+                        c1412p7.getSearchClearButton().setTranslationX(AbstractC0361gm.m8796M(52.0f) * f2);
+                    }
                 }
-            }
+                backButton.setScaleX(AbstractC0361gm.m8848W1(0.6f, 1.0f, f));
+                backButton.setScaleY(AbstractC0361gm.m8848W1(0.6f, 1.0f, f));
+                backButton.setAlpha(AbstractC0361gm.m8848W1(0.0f, 1.0f, f));
+                g40Var.f6392b.invalidate();
+                break;
+            case 1:
+                pr1.f60089Zd = f;
+                pr1 pr1Var = (pr1) obj2;
+                ColorMatrix colorMatrix = pr1Var.f60691o7;
+                colorMatrix.setSaturation(f);
+                pr1Var.f60677n7.setColorFilter(new ColorMatrixColorFilter(colorMatrix));
+                break;
+            case 2:
+                fu2 fu2Var = (fu2) obj2;
+                fu2Var.f19299l0 = f;
+                fu2Var.invalidate();
+                break;
+            case 3:
+                zd4 zd4Var = (zd4) obj2;
+                zd4Var.f93108B0 = f;
+                int i = zd4Var.f93139c0;
+                s7e s7eVar = zd4Var.f93134a;
+                zd4Var.f93137b0.setColor(jk2.m13434f(f, w7e.m30895u0(i, s7eVar), w7e.m30895u0(zd4Var.f93148h0, s7eVar)));
+                C0959jv c0959jv = zd4Var.f93118J;
+                c0959jv.mo12228n1();
+                c0959jv.invalidate();
+                ((zd4) obj).invalidate();
+                break;
+            case 4:
+                ((View) obj).setAlpha(f);
+                u78 u78Var = ((PhotoViewer) obj2).f54734G1;
+                if (u78Var != null) {
+                    u78Var.setVideoThumbFlashAlpha(f);
+                    break;
+                }
+                break;
+            case 5:
+                fhf fhfVar = (fhf) obj2;
+                fhfVar.f18364H = f;
+                fhfVar.invalidate();
+                break;
+            default:
+                rpf rpfVar = (rpf) obj2;
+                rpfVar.f67003I = f;
+                qpf qpfVar = rpfVar.f67010P;
+                if (qpfVar != null) {
+                    qpfVar.mo7788b(f);
+                }
+                rpfVar.invalidate();
+                break;
         }
-        if (l30Var == null) {
-            return false;
-        }
-        this.f69174b.m8305o();
-        this.f69180h = true;
-        return true;
     }
 
-    /* renamed from: b */
-    public final boolean m25421b() {
-        g40 g40Var = this.f69174b;
-        g40Var.getClass();
-        g40.m8289q();
-        return g40Var.m8295e().f17288a == 5;
+    @Override // android.util.Property
+    public final Object get(Object obj) {
+        byte b = this.f71019b;
+        Object obj2 = this.f71020c;
+        switch (b) {
+            case 0:
+                return Float.valueOf(((g40) obj2).f20064J2);
+            case 1:
+                return Float.valueOf(pr1.f60089Zd);
+            case 2:
+                return Float.valueOf(((fu2) obj2).f19299l0);
+            case 3:
+                return Float.valueOf(((zd4) obj2).f93108B0);
+            case 4:
+                return Float.valueOf(((View) obj).getAlpha());
+            case 5:
+                return Float.valueOf(((fhf) obj2).f18364H);
+            default:
+                return Float.valueOf(((rpf) obj2).f67003I);
+        }
     }
 
-    /* renamed from: c */
-    public final boolean m25422c() {
-        g40 g40Var = this.f69174b;
-        g40Var.getClass();
-        g40.m8289q();
-        if (g40Var.f20408G != 1) {
-            return false;
-        }
-        File file = g40Var.f20410b;
-        if ((!file.isDirectory() && !file.mkdirs()) || !file.canWrite()) {
-            g40Var.m8297g(new IllegalStateException("Output directory is not writable: " + file));
-            return false;
-        }
-        g40Var.f20416h.m21471b("start requested");
-        g40Var.m8294d();
-        g40Var.m8307s(2);
-        g40Var.m8309u(0L, -1L, null);
-        return true;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ t30(FrameLayout frameLayout, byte b) {
+        super("animationValue", (byte) 0);
+        this.f71019b = b;
+        this.f71020c = frameLayout;
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public t30(rpf rpfVar) {
+        super("clipProgress", (byte) 0);
+        this.f71019b = (byte) 6;
+        this.f71020c = rpfVar;
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public t30(PhotoViewer photoViewer) {
+        super("flashViewAlpha", (byte) 0);
+        this.f71019b = (byte) 4;
+        this.f71020c = photoViewer;
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public t30(pr1 pr1Var) {
+        super("", (byte) 0);
+        this.f71019b = (byte) 1;
+        this.f71020c = pr1Var;
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public t30(g40 g40Var) {
+        super("actionBarSlide", (byte) 0);
+        this.f71019b = (byte) 0;
+        this.f71020c = g40Var;
     }
 }

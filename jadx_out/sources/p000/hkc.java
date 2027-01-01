@@ -1,21 +1,26 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class hkc {
+public final class hkc extends rhc {
+    public ezb difference;
 
-    /* renamed from: b */
-    public static final String f27338b;
-
-    /* renamed from: a */
-    public final String f27339a;
-
-    static {
-        String str = m8c.f41573a;
-        f27338b = "0";
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateLangPack";
     }
 
-    public hkc(String str) {
-        this.f27339a = str;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.difference = ezb.m6594a(inputSerializedData, inputSerializedData.readInt32(z), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1442983757);
+        this.difference.serializeToStream(outputSerializedData);
     }
 }

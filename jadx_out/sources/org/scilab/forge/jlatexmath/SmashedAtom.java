@@ -1,44 +1,44 @@
 package org.scilab.forge.jlatexmath;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class SmashedAtom extends Atom {
 
     /* renamed from: at */
-    private Atom f49807at;
+    private Atom f51668at;
 
     /* renamed from: d */
-    private boolean f49808d;
+    private boolean f51669d;
 
     /* renamed from: h */
-    private boolean f49809h;
+    private boolean f51670h;
 
     public SmashedAtom(Atom atom, String str) {
-        this.f49809h = true;
-        this.f49808d = true;
-        this.f49807at = atom;
+        this.f51670h = true;
+        this.f51669d = true;
+        this.f51668at = atom;
         if ("t".equals(str)) {
-            this.f49808d = false;
+            this.f51669d = false;
         } else if ("b".equals(str)) {
-            this.f49809h = false;
+            this.f51670h = false;
         }
     }
 
     @Override // org.scilab.forge.jlatexmath.Atom
     public Box createBox(TeXEnvironment teXEnvironment) {
-        Box createBox = this.f49807at.createBox(teXEnvironment);
-        if (this.f49809h) {
+        Box createBox = this.f51668at.createBox(teXEnvironment);
+        if (this.f51670h) {
             createBox.setHeight(0.0f);
         }
-        if (this.f49808d) {
+        if (this.f51669d) {
             createBox.setDepth(0.0f);
         }
         return createBox;
     }
 
     public SmashedAtom(Atom atom) {
-        this.f49809h = true;
-        this.f49808d = true;
-        this.f49807at = atom;
+        this.f51670h = true;
+        this.f51669d = true;
+        this.f51668at = atom;
     }
 }

@@ -1,36 +1,28 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class hjc extends AnimatorListenerAdapter {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class hjc extends rhc {
+    public ArrayList<Integer> order;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f27238a;
-
-    /* renamed from: b */
-    public final /* synthetic */ jjc f27239b;
-
-    public /* synthetic */ hjc(jjc jjcVar, byte b) {
-        this.f27238a = b;
-        this.f27239b = jjcVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "updateDialogFilterOrder";
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        byte b = this.f27238a;
-        jjc jjcVar = this.f27239b;
-        switch (b) {
-            case 0:
-                jjcVar.f34378r = 0;
-                jjcVar.invalidate();
-                break;
-            default:
-                jjcVar.f34379s = 0;
-                jjcVar.invalidate();
-                break;
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.order = Vector.deserializeInt(inputSerializedData, z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1512627963);
+        Vector.serializeInt(outputSerializedData, this.order);
     }
 }

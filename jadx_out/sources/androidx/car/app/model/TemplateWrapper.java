@@ -4,17 +4,17 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 import java.util.UUID;
-import p000.AbstractC1442pw;
-import p000.sgb;
+import p000.AbstractC0409hx;
+import p000.f4e;
 import p003j$.util.Objects;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public final class TemplateWrapper {
     private int mCurrentTaskStep;
     private String mId;
     private boolean mIsRefresh;
-    private sgb mTemplate;
+    private f4e mTemplate;
     private List<TemplateInfo> mTemplateInfoForScreenStack;
 
     private TemplateWrapper() {
@@ -38,10 +38,10 @@ public final class TemplateWrapper {
         return UUID.randomUUID().toString();
     }
 
-    public static TemplateWrapper wrap(sgb sgbVar, String str) {
-        Objects.requireNonNull(sgbVar);
+    public static TemplateWrapper wrap(f4e f4eVar, String str) {
+        Objects.requireNonNull(f4eVar);
         Objects.requireNonNull(str);
-        return new TemplateWrapper(sgbVar, str);
+        return new TemplateWrapper(f4eVar, str);
     }
 
     public int getCurrentTaskStep() {
@@ -54,10 +54,10 @@ public final class TemplateWrapper {
         return str;
     }
 
-    public sgb getTemplate() {
-        sgb sgbVar = this.mTemplate;
-        Objects.requireNonNull(sgbVar);
-        return sgbVar;
+    public f4e getTemplate() {
+        f4e f4eVar = this.mTemplate;
+        Objects.requireNonNull(f4eVar);
+        return f4eVar;
     }
 
     public List<TemplateInfo> getTemplateInfosForScreenStack() {
@@ -81,8 +81,8 @@ public final class TemplateWrapper {
         this.mIsRefresh = z;
     }
 
-    public void setTemplate(sgb sgbVar) {
-        this.mTemplate = sgbVar;
+    public void setTemplate(f4e f4eVar) {
+        this.mTemplate = f4eVar;
     }
 
     public void setTemplateInfosForScreenStack(List<TemplateInfo> list) {
@@ -93,16 +93,16 @@ public final class TemplateWrapper {
         StringBuilder sb = new StringBuilder("[template: ");
         sb.append(this.mTemplate);
         sb.append(", ID: ");
-        return AbstractC1442pw.m22210m(sb, this.mId, "]");
+        return AbstractC0409hx.m11231l(sb, this.mId, "]");
     }
 
-    public static TemplateWrapper wrap(sgb sgbVar) {
-        return wrap(sgbVar, createRandomId());
+    public static TemplateWrapper wrap(f4e f4eVar) {
+        return wrap(f4eVar, createRandomId());
     }
 
-    private TemplateWrapper(sgb sgbVar, String str) {
+    private TemplateWrapper(f4e f4eVar, String str) {
         this.mTemplateInfoForScreenStack = new ArrayList();
-        this.mTemplate = sgbVar;
+        this.mTemplate = f4eVar;
         this.mId = str;
     }
 }

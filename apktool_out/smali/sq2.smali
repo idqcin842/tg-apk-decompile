@@ -1,6 +1,6 @@
 .class public final synthetic Lsq2;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -13,19 +13,13 @@
 
 .field public final synthetic c:I
 
-.field public final synthetic d:I
-
-.field public final synthetic e:Ljava/io/Serializable;
-
-.field public final synthetic f:Ljava/lang/Object;
-
 
 # direct methods
-.method public synthetic constructor <init>(IIILjava/io/Serializable;Ljava/lang/Object;B)V
+.method public synthetic constructor <init>(IIB)V
     .locals 0
 
     .line 1
-    iput-byte p6, p0, Lsq2;->a:B
+    iput-byte p3, p0, Lsq2;->a:B
 
     .line 2
     .line 3
@@ -37,416 +31,179 @@
 
     .line 6
     .line 7
-    iput p3, p0, Lsq2;->d:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 8
     .line 9
-    iput-object p4, p0, Lsq2;->e:Ljava/io/Serializable;
-
     .line 10
-    .line 11
-    iput-object p5, p0, Lsq2;->f:Ljava/lang/Object;
-
-    .line 12
-    .line 13
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 14
-    .line 15
-    .line 16
     return-void
 .end method
 
 
 # virtual methods
 .method public final run()V
-    .locals 9
+    .locals 3
 
     .line 1
     iget-byte v0, p0, Lsq2;->a:B
 
     .line 2
     .line 3
-    iget-object v1, p0, Lsq2;->f:Ljava/lang/Object;
+    const/4 v1, 0x1
 
     .line 4
+    iget v2, p0, Lsq2;->c:I
+
     .line 5
-    iget-object v2, p0, Lsq2;->e:Ljava/io/Serializable;
-
     .line 6
+    iget p0, p0, Lsq2;->b:I
+
     .line 7
-    iget v3, p0, Lsq2;->d:I
-
     .line 8
-    .line 9
-    iget v4, p0, Lsq2;->c:I
+    packed-switch v0, :pswitch_data_0
 
+    .line 9
     .line 10
     .line 11
-    iget p0, p0, Lsq2;->b:I
+    invoke-static {p0}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
 
     .line 12
     .line 13
-    packed-switch v0, :pswitch_data_0
-
     .line 14
-    .line 15
-    .line 16
-    check-cast v2, [Landroid/graphics/Bitmap;
-
-    .line 17
-    .line 18
-    check-cast v1, Lv8c;
-
-    .line 19
-    .line 20
-    sget-object v0, Landroid/graphics/Bitmap$Config;->ARGB_8888:Landroid/graphics/Bitmap$Config;
-
-    .line 21
-    .line 22
-    invoke-static {p0, v4, v0}, Landroid/graphics/Bitmap;->createBitmap(IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
-
-    .line 23
-    .line 24
-    .line 25
     move-result-object p0
 
-    .line 26
-    new-instance v0, Landroid/graphics/Canvas;
+    .line 15
+    invoke-virtual {p0, v2, v1}, Lorg/telegram/tgnet/ConnectionsManager;->cancelRequest(IZ)V
 
+    .line 16
+    .line 17
+    .line 18
+    return-void
+
+    .line 19
+    :pswitch_0
+    sget-object v0, Lorg/telegram/messenger/MediaController;->N1:Lj$/util/concurrent/ConcurrentHashMap;
+
+    .line 20
+    .line 21
+    invoke-static {p0}, Lxm7;->f(I)Lxm7;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object p0
+
+    .line 25
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 26
     .line 27
     .line 28
-    invoke-direct {v0, p0}, Landroid/graphics/Canvas;-><init>(Landroid/graphics/Bitmap;)V
+    move-result-object v0
 
     .line 29
+    new-array v1, v1, [Ljava/lang/Object;
+
     .line 30
     .line 31
-    new-instance v4, Landroid/graphics/Path;
+    const/4 v2, 0x0
 
     .line 32
-    .line 33
-    invoke-direct {v4}, Landroid/graphics/Path;-><init>()V
+    aput-object v0, v1, v2
 
+    .line 33
     .line 34
+    const/16 v0, 0x9f
+
     .line 35
     .line 36
-    new-instance v5, Landroid/graphics/RectF;
+    invoke-virtual {p0, v0, v1}, Lxm7;->k(I[Ljava/lang/Object;)V
 
     .line 37
     .line 38
-    invoke-direct {v5}, Landroid/graphics/RectF;-><init>()V
-
     .line 39
-    .line 40
-    .line 41
-    invoke-virtual {p0}, Landroid/graphics/Bitmap;->getWidth()I
+    return-void
 
+    .line 40
+    :pswitch_1
+    invoke-static {p0}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
+
+    .line 41
     .line 42
     .line 43
+    move-result-object p0
+
     .line 44
-    move-result v6
+    invoke-virtual {p0, v2, v1}, Lorg/telegram/tgnet/ConnectionsManager;->cancelRequest(IZ)V
 
     .line 45
-    int-to-float v6, v6
-
     .line 46
-    invoke-virtual {p0}, Landroid/graphics/Bitmap;->getHeight()I
-
     .line 47
+    return-void
+
     .line 48
+    :pswitch_2
+    invoke-static {p0}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
+
     .line 49
-    move-result v7
-
     .line 50
-    int-to-float v7, v7
-
     .line 51
-    const/4 v8, 0x0
+    move-result-object p0
 
     .line 52
-    invoke-virtual {v5, v8, v8, v6, v7}, Landroid/graphics/RectF;->set(FFFF)V
+    invoke-virtual {p0, v2, v1}, Lorg/telegram/tgnet/ConnectionsManager;->cancelRequest(IZ)V
 
     .line 53
     .line 54
     .line 55
-    int-to-float v3, v3
+    return-void
 
     .line 56
-    sget-object v6, Landroid/graphics/Path$Direction;->CW:Landroid/graphics/Path$Direction;
+    :pswitch_3
+    invoke-static {p0}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
 
     .line 57
     .line 58
-    invoke-virtual {v4, v5, v3, v3, v6}, Landroid/graphics/Path;->addRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Path$Direction;)V
-
     .line 59
-    .line 60
-    .line 61
-    invoke-virtual {v0, v4}, Landroid/graphics/Canvas;->clipPath(Landroid/graphics/Path;)Z
+    move-result-object p0
 
+    .line 60
+    invoke-virtual {p0, v2, v1}, Lorg/telegram/tgnet/ConnectionsManager;->cancelRequest(IZ)V
+
+    .line 61
     .line 62
     .line 63
+    return-void
+
     .line 64
-    const/4 v3, 0x0
+    :pswitch_4
+    invoke-static {p0, v2}, Lorg/telegram/tgnet/ConnectionsManager;->f(II)V
 
     .line 65
-    :goto_0
-    array-length v4, v2
-
     .line 66
-    if-ge v3, v4, :cond_1
-
     .line 67
+    return-void
+
     .line 68
-    aget-object v4, v2, v3
+    :pswitch_5
+    invoke-static {p0, v2}, Lorg/telegram/tgnet/ConnectionsManager;->b(II)V
 
     .line 69
     .line 70
-    if-eqz v4, :cond_0
-
     .line 71
+    return-void
+
     .line 72
-    invoke-virtual {v0}, Landroid/graphics/Canvas;->save()I
+    nop
 
     .line 73
-    .line 74
-    .line 75
-    invoke-virtual {p0}, Landroid/graphics/Bitmap;->getWidth()I
-
-    .line 76
-    .line 77
-    .line 78
-    move-result v4
-
-    .line 79
-    int-to-float v4, v4
-
-    .line 80
-    const/high16 v5, 0x40000000    # 2.0f
-
-    .line 81
-    .line 82
-    div-float/2addr v4, v5
-
-    .line 83
-    invoke-virtual {p0}, Landroid/graphics/Bitmap;->getHeight()I
-
-    .line 84
-    .line 85
-    .line 86
-    move-result v6
-
-    .line 87
-    int-to-float v6, v6
-
-    .line 88
-    div-float/2addr v6, v5
-
-    .line 89
-    invoke-virtual {v0, v4, v6}, Landroid/graphics/Canvas;->translate(FF)V
-
-    .line 90
-    .line 91
-    .line 92
-    invoke-virtual {p0}, Landroid/graphics/Bitmap;->getWidth()I
-
-    .line 93
-    .line 94
-    .line 95
-    move-result v4
-
-    .line 96
-    int-to-float v4, v4
-
-    .line 97
-    aget-object v6, v2, v3
-
-    .line 98
-    .line 99
-    invoke-virtual {v6}, Landroid/graphics/Bitmap;->getWidth()I
-
-    .line 100
-    .line 101
-    .line 102
-    move-result v6
-
-    .line 103
-    int-to-float v6, v6
-
-    .line 104
-    div-float/2addr v4, v6
-
-    .line 105
-    invoke-virtual {p0}, Landroid/graphics/Bitmap;->getHeight()I
-
-    .line 106
-    .line 107
-    .line 108
-    move-result v6
-
-    .line 109
-    int-to-float v6, v6
-
-    .line 110
-    aget-object v7, v2, v3
-
-    .line 111
-    .line 112
-    invoke-virtual {v7}, Landroid/graphics/Bitmap;->getHeight()I
-
-    .line 113
-    .line 114
-    .line 115
-    move-result v7
-
-    .line 116
-    int-to-float v7, v7
-
-    .line 117
-    div-float/2addr v6, v7
-
-    .line 118
-    invoke-static {v4, v6}, Ljava/lang/Math;->max(FF)F
-
-    .line 119
-    .line 120
-    .line 121
-    move-result v4
-
-    .line 122
-    invoke-virtual {v0, v4, v4}, Landroid/graphics/Canvas;->scale(FF)V
-
-    .line 123
-    .line 124
-    .line 125
-    aget-object v4, v2, v3
-
-    .line 126
-    .line 127
-    invoke-virtual {v4}, Landroid/graphics/Bitmap;->getWidth()I
-
-    .line 128
-    .line 129
-    .line 130
-    move-result v4
-
-    .line 131
-    neg-int v4, v4
-
-    .line 132
-    int-to-float v4, v4
-
-    .line 133
-    div-float/2addr v4, v5
-
-    .line 134
-    aget-object v6, v2, v3
-
-    .line 135
-    .line 136
-    invoke-virtual {v6}, Landroid/graphics/Bitmap;->getHeight()I
-
-    .line 137
-    .line 138
-    .line 139
-    move-result v6
-
-    .line 140
-    neg-int v6, v6
-
-    .line 141
-    int-to-float v6, v6
-
-    .line 142
-    div-float/2addr v6, v5
-
-    .line 143
-    invoke-virtual {v0, v4, v6}, Landroid/graphics/Canvas;->translate(FF)V
-
-    .line 144
-    .line 145
-    .line 146
-    aget-object v4, v2, v3
-
-    .line 147
-    .line 148
-    const/4 v5, 0x0
-
-    .line 149
-    invoke-virtual {v0, v4, v8, v8, v5}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;FFLandroid/graphics/Paint;)V
-
-    .line 150
-    .line 151
-    .line 152
-    invoke-virtual {v0}, Landroid/graphics/Canvas;->restore()V
-
-    .line 153
-    .line 154
-    .line 155
-    aget-object v4, v2, v3
-
-    .line 156
-    .line 157
-    invoke-static {v4}, Lnl;->y2(Landroid/graphics/Bitmap;)V
-
-    .line 158
-    .line 159
-    .line 160
-    :cond_0
-    add-int/lit8 v3, v3, 0x1
-
-    .line 161
-    .line 162
-    goto :goto_0
-
-    .line 163
-    :cond_1
-    const/4 v0, 0x1
-
-    .line 164
-    invoke-static {p0, v0}, Lorg/telegram/messenger/Utilities;->stackBlurBitmap(Landroid/graphics/Bitmap;I)V
-
-    .line 165
-    .line 166
-    .line 167
-    new-instance v0, Lzg8;
-
-    .line 168
-    .line 169
-    const/4 v2, 0x2
-
-    .line 170
-    invoke-direct {v0, v1, p0, v2}, Lzg8;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
-
-    .line 171
-    .line 172
-    .line 173
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
-
-    .line 174
-    .line 175
-    .line 176
-    return-void
-
-    .line 177
-    :pswitch_0
-    check-cast v2, Ljava/lang/String;
-
-    .line 178
-    .line 179
-    check-cast v1, Ljava/lang/String;
-
-    .line 180
-    .line 181
-    invoke-static {p0, v4, v3, v2, v1}, Lorg/telegram/tgnet/ConnectionsManager;->g(IIILjava/lang/String;Ljava/lang/String;)V
-
-    .line 182
-    .line 183
-    .line 184
-    return-void
-
-    .line 185
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

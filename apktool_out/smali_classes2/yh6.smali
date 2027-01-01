@@ -1,19 +1,19 @@
 .class public final synthetic Lyh6;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Lorg/telegram/tgnet/RequestDelegate;
 
 
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lci6;
+.field public final synthetic b:Lki6;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lci6;B)V
+.method public synthetic constructor <init>(Lki6;B)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lyh6;->b:Lci6;
+    iput-object p1, p0, Lyh6;->b:Lki6;
 
     .line 4
     .line 5
@@ -35,15 +35,15 @@
 
 
 # virtual methods
-.method public final run()V
-    .locals 4
+.method public final run(Lorg/telegram/tgnet/TLObject;Lorg/telegram/tgnet/TLRPC$TL_error;)V
+    .locals 2
 
     .line 1
     iget-byte v0, p0, Lyh6;->a:B
 
     .line 2
     .line 3
-    iget-object p0, p0, Lyh6;->b:Lci6;
+    iget-object p0, p0, Lyh6;->b:Lki6;
 
     .line 4
     .line 5
@@ -52,108 +52,50 @@
     .line 6
     .line 7
     .line 8
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getParentActivity()Landroid/app/Activity;
+    new-instance v0, Ldi6;
 
     .line 9
     .line 10
+    const/4 v1, 0x0
+
     .line 11
-    move-result-object v0
+    invoke-direct {v0, p0, p2, p1, v1}, Ldi6;-><init>(Lki6;Lorg/telegram/tgnet/TLRPC$TL_error;Lorg/telegram/tgnet/TLObject;B)V
 
     .line 12
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getParentActivity()Landroid/app/Activity;
-
     .line 13
     .line 14
+    invoke-static {v0}, Lgm;->h3(Ljava/lang/Runnable;)V
+
     .line 15
-    move-result-object p0
-
     .line 16
-    sget-object v1, Lf9a;->m:Lik3;
-
     .line 17
+    return-void
+
     .line 18
-    const-string v1, "shapedetector_conf"
+    :pswitch_0
+    new-instance p1, Lye6;
 
     .line 19
     .line 20
-    const/4 v2, 0x0
+    const/4 v0, 0x7
 
     .line 21
-    invoke-virtual {p0, v1, v2}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+    invoke-direct {p1, p0, p2, v0}, Lye6;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 22
     .line 23
     .line 24
-    move-result-object p0
+    invoke-static {p1}, Lgm;->h3(Ljava/lang/Runnable;)V
 
     .line 25
-    const-string v3, "learning"
-
     .line 26
     .line 27
-    invoke-interface {p0, v3, v2}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+    return-void
 
     .line 28
+    nop
+
     .line 29
-    .line 30
-    move-result p0
-
-    .line 31
-    invoke-virtual {v0, v1, v2}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
-
-    .line 32
-    .line 33
-    .line 34
-    move-result-object v0
-
-    .line 35
-    invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
-
-    .line 36
-    .line 37
-    .line 38
-    move-result-object v0
-
-    .line 39
-    if-eqz p0, :cond_0
-
-    .line 40
-    .line 41
-    invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->clear()Landroid/content/SharedPreferences$Editor;
-
-    .line 42
-    .line 43
-    .line 44
-    goto :goto_0
-
-    .line 45
-    :cond_0
-    const/4 p0, 0x1
-
-    .line 46
-    invoke-interface {v0, v3, p0}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
-
-    .line 47
-    .line 48
-    .line 49
-    :goto_0
-    invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
-
-    .line 50
-    .line 51
-    .line 52
-    return-void
-
-    .line 53
-    :pswitch_0
-    invoke-virtual {p0}, Lci6;->b0()V
-
-    .line 54
-    .line 55
-    .line 56
-    return-void
-
-    .line 57
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

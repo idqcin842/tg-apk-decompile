@@ -1,37 +1,32 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-import java.util.Arrays;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class d8d extends AbstractC0005a4 {
-    public static final Parcelable.Creator<d8d> CREATOR = new i6d((byte) 18);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class d8d extends TLObject {
+    public ArrayList<khc> requests;
+    public lhc session;
 
-    /* renamed from: a */
-    public final String f11700a;
-
-    public d8d(String str) {
-        vqe.m27774h(str);
-        this.f11700a = str;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "wallet.tonConnectPending";
     }
 
-    public final boolean equals(Object obj) {
-        if (obj instanceof d8d) {
-            return this.f11700a.equals(((d8d) obj).f11700a);
-        }
-        return false;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.session = lhc.m15534a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.requests = Vector.deserialize(inputSerializedData, new q4d((byte) 21), z);
     }
 
-    public final int hashCode() {
-        return Arrays.hashCode(new Object[]{this.f11700a});
-    }
-
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29782l(parcel, 1, this.f11700a);
-        wse.m29789s(parcel, m29788r);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-2050952924);
+        this.session.serializeToStream(outputSerializedData);
+        Vector.serialize(outputSerializedData, this.requests);
     }
 }

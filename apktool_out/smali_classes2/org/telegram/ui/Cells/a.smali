@@ -1,9 +1,9 @@
 .class public final synthetic Lorg/telegram/ui/Cells/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lv39;
+.implements Lc59;
 
 
 # instance fields
@@ -29,7 +29,7 @@
 
 
 # virtual methods
-.method public final h(ILandroid/view/View;)V
+.method public final f(ILandroid/view/View;)V
     .locals 2
 
     .line 1
@@ -40,7 +40,7 @@
 
     .line 3
     .line 4
-    iget-object p1, p1, Lorg/telegram/ui/Cells/ThemesHorizontalListCell$InnerThemeView;->b:Lfkb;
+    iget-object p1, p1, Lorg/telegram/ui/Cells/ThemesHorizontalListCell$InnerThemeView;->b:Lv7e;
 
     .line 5
     .line 6
@@ -48,7 +48,7 @@
 
     .line 7
     .line 8
-    invoke-virtual {p0, p1, p2}, Lorg/telegram/ui/Cells/f;->I1(Lfkb;Landroid/view/View;)V
+    invoke-virtual {p0, p1, p2}, Lorg/telegram/ui/Cells/f;->K1(Lv7e;Landroid/view/View;)V
 
     .line 9
     .line 10
@@ -83,7 +83,7 @@
 
     .line 24
     .line 25
-    invoke-static {p2}, Lnl;->M(F)I
+    invoke-static {p2}, Lgm;->M(F)I
 
     .line 26
     .line 27
@@ -94,7 +94,7 @@
     sub-int/2addr p1, p2
 
     .line 30
-    invoke-virtual {p0, p1, v1, v0}, Landroidx/recyclerview/widget/RecyclerView;->A0(IILandroid/view/animation/Interpolator;)V
+    invoke-virtual {p0, p1, v1, v0}, Landroidx/recyclerview/widget/RecyclerView;->C0(IILandroid/view/animation/Interpolator;)V
 
     .line 31
     .line 32
@@ -126,7 +126,7 @@
     sub-int/2addr p2, p1
 
     .line 45
-    invoke-virtual {p0, p2, v1, v0}, Landroidx/recyclerview/widget/RecyclerView;->A0(IILandroid/view/animation/Interpolator;)V
+    invoke-virtual {p0, p2, v1, v0}, Landroidx/recyclerview/widget/RecyclerView;->C0(IILandroid/view/animation/Interpolator;)V
 
     .line 46
     .line 47

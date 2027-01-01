@@ -1,34 +1,20 @@
 package p000;
 
-import java.util.ArrayList;
+import android.content.Context;
+import android.view.ViewGroup;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public abstract class g41 extends AbstractC0938ja {
+public final class g41 extends d41 {
 
     /* renamed from: d */
-    public final byte f20435d;
+    public final /* synthetic */ p41 f20130d;
 
-    /* renamed from: e */
-    public final ArrayList f20436e = new ArrayList();
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public g41(int i) {
-        this.f20435d = i;
-    }
-
-    /* renamed from: F */
-    public abstract void mo8310F();
-
-    @Override // p000.m49
-    /* renamed from: b */
-    public final int mo408b() {
-        return this.f20436e.size();
-    }
-
-    @Override // p000.m49
-    /* renamed from: d */
-    public final int mo409d(int i) {
-        return ((n41) this.f20436e.get(i)).f29495a;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public g41(p41 p41Var, Context context) {
+        super(context);
+        this.f20130d = p41Var;
+        ((ViewGroup.MarginLayoutParams) this.f10653a.getLayoutParams()).topMargin = AbstractC0361gm.m8796M(5.0f);
+        this.f10653a.setOnClickListener(new ViewOnClickListenerC0340g1(this, (byte) 29));
     }
 }

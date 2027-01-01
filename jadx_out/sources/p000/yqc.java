@@ -1,41 +1,35 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public final class yqc extends AnimatorListenerAdapter {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public class yqc extends xqc {
+    public static final int constructor = 475467473;
 
-    /* renamed from: a */
-    public final /* synthetic */ qy1 f88056a;
-
-    /* renamed from: b */
-    public final /* synthetic */ ioc f88057b;
-
-    /* renamed from: c */
-    public final /* synthetic */ zqc f88058c;
-
-    public yqc(zqc zqcVar, qy1 qy1Var, ioc iocVar) {
-        this.f88058c = zqcVar;
-        this.f88056a = qy1Var;
-        this.f88057b = iocVar;
+    @Override // org.telegram.tgnet.TLObject
+    public String getName() {
+        return "webDocument";
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationCancel(Animator animator) {
-        this.f88058c.m32593b();
+    @Override // org.telegram.tgnet.TLObject
+    public void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.url = inputSerializedData.readString(z);
+        this.access_hash = inputSerializedData.readInt64(z);
+        this.size = inputSerializedData.readInt32(z);
+        this.mime_type = inputSerializedData.readString(z);
+        this.attributes = Vector.deserialize(inputSerializedData, new wod((byte) 19), z);
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        this.f88058c.m32593b();
-    }
-
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationStart(Animator animator) {
-        if (this.f88056a != null) {
-            AbstractC1097nl.m16822v1(this.f88057b);
-        }
+    @Override // org.telegram.tgnet.TLObject
+    public void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(constructor);
+        outputSerializedData.writeString(this.url);
+        outputSerializedData.writeInt64(this.access_hash);
+        outputSerializedData.writeInt32(this.size);
+        outputSerializedData.writeString(this.mime_type);
+        Vector.serialize(outputSerializedData, this.attributes);
     }
 }

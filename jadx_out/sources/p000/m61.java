@@ -1,50 +1,38 @@
 package p000;
 
-import android.os.SystemClock;
-import android.view.ViewGroup;
-import org.webrtc.VideoFrame;
-import org.webrtc.VideoSink;
+import androidx.recyclerview.widget.RecyclerView;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class m61 implements VideoSink {
+public final class m61 extends e69 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f41300a;
+    public boolean f42662a;
 
     /* renamed from: b */
-    public final /* synthetic */ ViewGroup f41301b;
+    public final /* synthetic */ v61 f42663b;
 
-    public /* synthetic */ m61(ViewGroup viewGroup, byte b) {
-        this.f41300a = b;
-        this.f41301b = viewGroup;
+    public m61(v61 v61Var) {
+        this.f42663b = v61Var;
     }
 
-    @Override // org.webrtc.VideoSink
-    public final void onFrame(VideoFrame videoFrame) {
-        switch (this.f41300a) {
-            case 0:
-                boolean z = SystemClock.elapsedRealtime() - ((n61) this.f41301b).f44537r > 1000;
-                ((n61) this.f41301b).f44537r = SystemClock.elapsedRealtime();
-                ((n61) this.f41301b).f44538s = videoFrame.getRotatedWidth();
-                ((n61) this.f41301b).f44539w = videoFrame.getRotatedHeight();
-                ((n61) this.f41301b).f44530b.f45857d.onFrame(videoFrame);
-                if (z && !((n61) this.f41301b).f44540x) {
-                    ((n61) this.f41301b).f44540x = true;
-                    AbstractC1097nl.m16739e3(((n61) this.f41301b).f44541y);
-                    break;
-                }
-                break;
-            default:
-                ((o75) this.f41301b).f48078s = SystemClock.elapsedRealtime();
-                ((o75) this.f41301b).f48079w = videoFrame.getRotatedWidth();
-                ((o75) this.f41301b).f48080x = videoFrame.getRotatedHeight();
-                nic nicVar = ((o75) this.f41301b).f48071c;
-                if (nicVar != null) {
-                    nicVar.f45857d.onFrame(videoFrame);
-                    break;
-                }
-                break;
+    @Override // p000.e69
+    /* renamed from: b */
+    public final void mo909b(RecyclerView recyclerView, int i, int i2) {
+        v61 v61Var = this.f42663b;
+        ArrayList arrayList = v61Var.f77707x;
+        int m15170K0 = v61Var.f77697b.m15170K0();
+        int abs = m15170K0 == -1 ? 0 : Math.abs(v61Var.f77697b.m15172M0() - m15170K0) + 1;
+        if (abs > 0) {
+            int size = v61Var.f77698c.f31238j3.f13336H.size();
+            if (!v61Var.f77682I && !v61Var.f77708y && !arrayList.isEmpty() && m15170K0 + abs >= size - 5) {
+                AbstractC0361gm.m8909h3(new wx0(this, (s61) AbstractC0409hx.m11227h(1, arrayList), (byte) 9));
+            }
         }
+        if (i2 != 0 && this.f42662a) {
+            v61Var.f77701f.m1013e(i2 < 0, true);
+        }
+        this.f42662a = true;
     }
 }

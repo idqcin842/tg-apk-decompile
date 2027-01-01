@@ -1,22 +1,21 @@
-.class public final synthetic Lh17;
+.class public final Lh17;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Ls17;
+.field a:Landroid/graphics/Path;
 
-.field public final synthetic b:I
+.field public final b:Landroid/graphics/Rect;
 
-.field public final synthetic c:F
+.field public c:Z
+
+.field public d:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(Ls17;IF)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 1
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -24,109 +23,152 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lh17;->a:Ls17;
+    new-instance v0, Landroid/graphics/Path;
 
     .line 5
     .line 6
-    iput p2, p0, Lh17;->b:I
+    invoke-direct {v0}, Landroid/graphics/Path;-><init>()V
 
     .line 7
     .line 8
-    iput p3, p0, Lh17;->c:F
-
     .line 9
+    iput-object v0, p0, Lh17;->a:Landroid/graphics/Path;
+
     .line 10
+    .line 11
+    new-instance v0, Landroid/graphics/Rect;
+
+    .line 12
+    .line 13
+    invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
+
+    .line 14
+    .line 15
+    .line 16
+    iput-object v0, p0, Lh17;->b:Landroid/graphics/Rect;
+
+    .line 17
+    .line 18
     return-void
 .end method
 
 
 # virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 4
+.method public final a(Landroid/graphics/Rect;ZZ)Z
+    .locals 3
 
     .line 1
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    iget-object v0, p0, Lh17;->b:Landroid/graphics/Rect;
 
     .line 2
     .line 3
+    invoke-virtual {v0}, Landroid/graphics/Rect;->isEmpty()Z
+
     .line 4
-    move-result-object p1
-
     .line 5
-    check-cast p1, Ljava/lang/Float;
-
     .line 6
+    move-result v1
+
     .line 7
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    if-nez v1, :cond_0
 
     .line 8
     .line 9
-    .line 10
-    move-result p1
+    iget v1, v0, Landroid/graphics/Rect;->top:I
 
+    .line 10
     .line 11
-    iget v0, p0, Lh17;->b:I
+    iget v2, p1, Landroid/graphics/Rect;->top:I
 
     .line 12
     .line 13
-    int-to-float v0, v0
+    if-ne v1, v2, :cond_0
 
     .line 14
-    const/high16 v1, 0x3f800000    # 1.0f
-
     .line 15
-    .line 16
-    sub-float/2addr v1, p1
+    iget v1, v0, Landroid/graphics/Rect;->bottom:I
 
+    .line 16
     .line 17
-    mul-float/2addr v0, v1
+    iget v2, p1, Landroid/graphics/Rect;->bottom:I
 
     .line 18
-    iget-object v2, p0, Lh17;->a:Ls17;
-
     .line 19
+    if-ne v1, v2, :cond_0
+
     .line 20
-    iget v3, v2, Ls17;->S:I
-
     .line 21
-    .line 22
-    int-to-float v3, v3
+    iget v1, v0, Landroid/graphics/Rect;->right:I
 
+    .line 22
     .line 23
-    mul-float/2addr v3, p1
+    iget v2, p1, Landroid/graphics/Rect;->right:I
 
     .line 24
-    add-float/2addr v3, v0
-
     .line 25
-    float-to-int v0, v3
+    if-ne v1, v2, :cond_0
 
     .line 26
-    iput v0, v2, Ls17;->U:I
-
     .line 27
+    iget v1, v0, Landroid/graphics/Rect;->left:I
+
     .line 28
-    iget p0, p0, Lh17;->c:F
-
     .line 29
-    .line 30
-    mul-float/2addr p0, v1
+    iget v2, p1, Landroid/graphics/Rect;->left:I
 
+    .line 30
     .line 31
-    iget v1, v2, Ls17;->T:F
+    if-ne v1, v2, :cond_0
 
     .line 32
     .line 33
-    mul-float/2addr v1, p1
+    iget-boolean v1, p0, Lh17;->c:Z
 
     .line 34
-    add-float/2addr v1, p0
-
     .line 35
-    invoke-virtual {v2, v1, v0}, Ls17;->e(FI)V
+    if-ne v1, p3, :cond_0
 
     .line 36
     .line 37
+    iget-boolean v1, p0, Lh17;->d:Z
+
     .line 38
-    return-void
+    .line 39
+    if-ne v1, p2, :cond_0
+
+    .line 40
+    .line 41
+    if-eqz p3, :cond_0
+
+    .line 42
+    .line 43
+    if-eqz p2, :cond_0
+
+    .line 44
+    .line 45
+    const/4 v1, 0x0
+
+    .line 46
+    goto :goto_0
+
+    .line 47
+    :cond_0
+    const/4 v1, 0x1
+
+    .line 48
+    :goto_0
+    iput-boolean p3, p0, Lh17;->c:Z
+
+    .line 49
+    .line 50
+    iput-boolean p2, p0, Lh17;->d:Z
+
+    .line 51
+    .line 52
+    invoke-virtual {v0, p1}, Landroid/graphics/Rect;->set(Landroid/graphics/Rect;)V
+
+    .line 53
+    .line 54
+    .line 55
+    return v1
 .end method

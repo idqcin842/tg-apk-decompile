@@ -1,25 +1,29 @@
 package p000;
 
-import android.content.Context;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class qtd extends wx2 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class qtd extends TLMethod {
+    public String slug;
 
-    /* renamed from: b */
-    public final pc7 f61089b;
-
-    public qtd(pc7 pc7Var) {
-        super((byte) 4);
-        this.f61089b = pc7Var;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return TLRPC.TL_payments_checkedGiftCode.TLdeserialize(inputSerializedData, i, z);
     }
 
-    @Override // p000.wx2
-    /* renamed from: a */
-    public final Object mo12287a(Object obj) {
-        xi5 xi5Var = (xi5) obj;
-        Context m21679b = this.f61089b.m21679b();
-        kw4.f37895b.getClass();
-        return new vce(xi5Var, fx4.m8066a(m21679b) >= 204700000 ? new xkc(m21679b, xi5Var) : new n01(m21679b, xi5Var), u5f.m26380b());
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "payments.checkGiftCode";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1907247935);
+        outputSerializedData.writeString(this.slug);
     }
 }

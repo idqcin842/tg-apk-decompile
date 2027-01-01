@@ -1,24 +1,24 @@
 package androidx.media;
 
-import p000.cac;
+import p000.aye;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class AudioAttributesImplBaseParcelizer {
-    public static AudioAttributesImplBase read(cac cacVar) {
+    public static AudioAttributesImplBase read(aye ayeVar) {
         AudioAttributesImplBase audioAttributesImplBase = new AudioAttributesImplBase();
-        audioAttributesImplBase.f2839a = cacVar.m3739f(audioAttributesImplBase.f2839a, 1);
-        audioAttributesImplBase.f2840b = cacVar.m3739f(audioAttributesImplBase.f2840b, 2);
-        audioAttributesImplBase.f2841c = cacVar.m3739f(audioAttributesImplBase.f2841c, 3);
-        audioAttributesImplBase.f2842d = cacVar.m3739f(audioAttributesImplBase.f2842d, 4);
+        audioAttributesImplBase.f2515a = ayeVar.m1773f(audioAttributesImplBase.f2515a, 1);
+        audioAttributesImplBase.f2516b = ayeVar.m1773f(audioAttributesImplBase.f2516b, 2);
+        audioAttributesImplBase.f2517c = ayeVar.m1773f(audioAttributesImplBase.f2517c, 3);
+        audioAttributesImplBase.f2518d = ayeVar.m1773f(audioAttributesImplBase.f2518d, 4);
         return audioAttributesImplBase;
     }
 
-    public static void write(AudioAttributesImplBase audioAttributesImplBase, cac cacVar) {
-        cacVar.getClass();
-        cacVar.m3743j(audioAttributesImplBase.f2839a, 1);
-        cacVar.m3743j(audioAttributesImplBase.f2840b, 2);
-        cacVar.m3743j(audioAttributesImplBase.f2841c, 3);
-        cacVar.m3743j(audioAttributesImplBase.f2842d, 4);
+    public static void write(AudioAttributesImplBase audioAttributesImplBase, aye ayeVar) {
+        ayeVar.getClass();
+        ayeVar.m1777j(audioAttributesImplBase.f2515a, 1);
+        ayeVar.m1777j(audioAttributesImplBase.f2516b, 2);
+        ayeVar.m1777j(audioAttributesImplBase.f2517c, 3);
+        ayeVar.m1777j(audioAttributesImplBase.f2518d, 4);
     }
 }

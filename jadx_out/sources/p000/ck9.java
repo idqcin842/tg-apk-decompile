@@ -1,36 +1,36 @@
 package p000;
 
-import android.graphics.Outline;
+import android.content.Context;
 import android.view.View;
-import android.view.ViewOutlineProvider;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class ck9 extends ViewOutlineProvider {
-
-    /* renamed from: a */
-    public final /* synthetic */ byte f8835a = 1;
+public final class ck9 extends sre {
 
     /* renamed from: b */
-    public float f8836b;
+    public static final /* synthetic */ int f8869b = 0;
 
-    public ck9(int i) {
-        this.f8836b = i;
+    static {
+        sre.m27314h(new ck9());
     }
 
-    @Override // android.view.ViewOutlineProvider
-    public final void getOutline(View view, Outline outline) {
-        switch (this.f8835a) {
-            case 0:
-                outline.setRoundRect(0, 0, view.getMeasuredWidth(), view.getMeasuredHeight(), AbstractC1097nl.m16655O(this.f8836b));
-                break;
-            default:
-                outline.setRoundRect(view.getPaddingLeft(), view.getPaddingTop(), view.getMeasuredWidth() - view.getPaddingRight(), view.getMeasuredHeight() - view.getPaddingBottom(), this.f8836b);
-                break;
-        }
+    @Override // p000.sre
+    /* renamed from: b */
+    public final void mo181b(View view, tre treVar, boolean z, dte dteVar, ite iteVar) {
+        ((ek9) view).m6146d((si0) treVar.f73107H, (bk9) treVar.f73108I, treVar.f73126s);
     }
 
-    public ck9(float f) {
-        this.f8836b = f;
+    @Override // p000.sre
+    /* renamed from: d */
+    public final View mo182d(Context context, o59 o59Var, int i, s7e s7eVar) {
+        ek9 ek9Var = new ek9(context, s7eVar);
+        ek9Var.setBackground(new qe9(w7e.m30895u0(w7e.f81467X5, s7eVar)));
+        return ek9Var;
+    }
+
+    @Override // p000.sre
+    /* renamed from: f */
+    public final boolean mo869f() {
+        return false;
     }
 }

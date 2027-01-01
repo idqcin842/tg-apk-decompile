@@ -1,64 +1,81 @@
 package p000;
 
-import java.util.Iterator;
-import java.util.Map;
+import android.app.Activity;
+import android.graphics.Typeface;
+import android.text.TextUtils;
+import android.view.View;
+import android.widget.EditText;
+import android.widget.TextView;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class ygf extends zcf {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class ygf implements View.OnClickListener {
 
-    /* renamed from: h */
-    public final transient q8d f87155h;
+    /* renamed from: a */
+    public final /* synthetic */ byte f89718a;
 
-    /* renamed from: n */
-    public final transient Object[] f87156n;
+    /* renamed from: b */
+    public final /* synthetic */ int f89719b;
 
-    /* renamed from: r */
-    public final transient boolean f87157r;
+    /* renamed from: c */
+    public final /* synthetic */ Object f89720c;
 
-    public ygf(q8d q8dVar, Object[] objArr) {
-        super((byte) 2);
-        this.f87155h = q8dVar;
-        this.f87156n = objArr;
-        this.f87157r = true;
+    public /* synthetic */ ygf(Object obj, int i, byte b) {
+        this.f89718a = b;
+        this.f89720c = obj;
+        this.f89719b = i;
     }
 
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final boolean contains(Object obj) {
-        if (obj instanceof Map.Entry) {
-            Map.Entry entry = (Map.Entry) obj;
-            Object key = entry.getKey();
-            Object value = entry.getValue();
-            if (value != null && value.equals(this.f87155h.get(key))) {
-                return true;
-            }
+    @Override // android.view.View.OnClickListener
+    public final void onClick(View view) {
+        byte b = this.f89718a;
+        int i = this.f89719b;
+        Object obj = this.f89720c;
+        switch (b) {
+            case 0:
+                zgf zgfVar = (zgf) obj;
+                EditText editText = zgfVar.f93384a;
+                TextView[] textViewArr = zgfVar.f93383R;
+                TextView textView = textViewArr[i];
+                if (textView != null && !TextUtils.isEmpty(textView.getText())) {
+                    String charSequence = textViewArr[i].getText().toString();
+                    editText.setText(charSequence);
+                    editText.setSelection(charSequence.length());
+                    zgfVar.m34076a();
+                    zgfVar.m34076a();
+                    Runnable runnable = zgfVar.f93392r;
+                    if (runnable != null) {
+                        editText.post(runnable);
+                        break;
+                    }
+                }
+                break;
+            default:
+                fue fueVar = (fue) obj;
+                if (gca.m8235s()) {
+                    int i2 = fueVar.f19351b.f53688i.f27363q;
+                    if (i2 != 2) {
+                        if (i2 != 3) {
+                            TLRPC.Document document = gca.f21842f1.document;
+                            Activity activity = fueVar.f19354e;
+                            Typeface typeface = AbstractC0361gm.f23048a;
+                            String m24565t = q94.m24565t(null, document);
+                            q94.m24547I(sue.f70479w0);
+                            AbstractC0361gm.m8983w2(q94.m24551M(document, null, true, true), m24565t, document.mime_type, activity, null, false);
+                            break;
+                        } else {
+                            q94.m24547I(i).m24590g(gca.f21842f1.document);
+                            fueVar.updateAppUpdateViews(i, true);
+                            break;
+                        }
+                    } else {
+                        q94.m24547I(i).m24579a0(gca.f21842f1.document, "update", 1, 1);
+                        fueVar.updateAppUpdateViews(i, true);
+                        break;
+                    }
+                }
+                break;
         }
-        return false;
-    }
-
-    @Override // p000.fad
-    /* renamed from: h */
-    public final int mo863h(Object[] objArr) {
-        o7f o7fVar = this.f89890f;
-        if (o7fVar == null) {
-            o7fVar = new mgf(this);
-            this.f89890f = o7fVar;
-        }
-        return o7fVar.mo863h(objArr);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.Set
-    public final Iterator iterator() {
-        o7f o7fVar = this.f89890f;
-        if (o7fVar == null) {
-            o7fVar = new mgf(this);
-            this.f89890f = o7fVar;
-        }
-        return o7fVar.listIterator(0);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public final int size() {
-        return this.f87157r ? 1 : 0;
     }
 }

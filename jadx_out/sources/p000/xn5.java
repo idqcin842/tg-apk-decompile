@@ -1,42 +1,27 @@
 package p000;
 
-import java.nio.ByteBuffer;
-import java.nio.charset.Charset;
+import android.os.Bundle;
+import android.os.Parcel;
+import android.os.Parcelable;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class xn5 {
+public final class xn5 extends AbstractC0005a4 {
+    public static final Parcelable.Creator<xn5> CREATOR = new t01((byte) 22);
 
     /* renamed from: a */
-    public static final Charset f84384a;
+    public final Bundle f86893a;
 
-    /* renamed from: b */
-    public static final byte[] f84385b;
-
-    static {
-        Charset.forName("US-ASCII");
-        f84384a = Charset.forName("UTF-8");
-        Charset.forName("ISO-8859-1");
-        byte[] bArr = new byte[0];
-        f84385b = bArr;
-        ByteBuffer.wrap(bArr);
-        try {
-            new di2(bArr, 0, 0, false).mo5690e(0);
-        } catch (jo5 e) {
-            throw new IllegalArgumentException(e);
-        }
+    public xn5(Bundle bundle) {
+        bundle.getClass();
+        this.f86893a = bundle;
     }
 
-    /* renamed from: a */
-    public static void m30853a(Object obj, String str) {
-        if (obj != null) {
-            return;
-        }
-        rwc.m23952c(str);
-    }
-
-    /* renamed from: b */
-    public static int m30854b(long j) {
-        return (int) (j ^ (j >>> 32));
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        parcel.getClass();
+        int m14530r = kjh.m14530r(parcel, 20293);
+        kjh.m14514b(parcel, 1, this.f86893a);
+        kjh.m14531s(parcel, m14530r);
     }
 }

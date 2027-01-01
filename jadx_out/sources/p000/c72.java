@@ -1,87 +1,148 @@
 package p000;
 
-import android.view.View;
-import android.view.ViewGroup;
-import org.telegram.tgnet.TLRPC;
+import android.content.Context;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class c72 extends g49 {
+public final class c72 extends mv5 {
 
-    /* renamed from: c */
-    public final /* synthetic */ d72 f7781c;
+    /* renamed from: H */
+    public final /* synthetic */ Object f7692H;
 
-    public c72(d72 d72Var) {
-        this.f7781c = d72Var;
-    }
-
-    @Override // p000.g49
-    /* renamed from: D */
-    public final boolean mo407D(j59 j59Var) {
-        return j59Var.f33193f == 1;
-    }
-
-    @Override // p000.m49
-    /* renamed from: b */
-    public final int mo408b() {
-        return this.f7781c.f11551j3.f14647O.size() + 2;
-    }
-
-    @Override // p000.m49
-    /* renamed from: d */
-    public final int mo409d(int i) {
-        if (i == 0) {
-            return 0;
-        }
-        return i <= this.f7781c.f11551j3.f14647O.size() ? 1 : 2;
-    }
-
-    @Override // p000.m49
-    /* renamed from: t */
-    public final void mo410t(j59 j59Var, int i) {
-        d72 d72Var = this.f7781c;
-        e72 e72Var = d72Var.f11551j3;
-        int i2 = j59Var.f33193f;
-        View view = j59Var.f33188a;
-        if (i2 == 0) {
-            yb5 yb5Var = (yb5) view;
-            elb.m6707h(gkb.f23741d6, d72Var.f25944o2, yb5Var);
-            yb5Var.setText(s76.m24195M0(2131743174, null));
-            return;
-        }
-        if (i2 != 1) {
-            if (i2 == 2) {
-                ((qhb) view).setText(s76.m24195M0(2131743173, null));
-                return;
-            }
-            return;
-        }
-        TLRPC.TL_username tL_username = (TLRPC.TL_username) e72Var.f14647O.get(i - 1);
-        rb1 rb1Var = (rb1) view;
-        if (rb1Var.f62733I) {
-            e72Var.f14648P = null;
-        }
-        rb1Var.m23427a(tL_username, i < e72Var.f14647O.size(), false, 0L);
-        if (tL_username == null || !tL_username.editable) {
-            return;
-        }
-        e72Var.f14648P = rb1Var;
-    }
-
-    @Override // p000.m49
     /* renamed from: x */
-    public final j59 mo411x(ViewGroup viewGroup, int i) {
-        d72 d72Var = this.f7781c;
-        ckb ckbVar = d72Var.f25944o2;
-        if (i == 0) {
-            return new r39(new yb5(d72Var.getContext(), ckbVar));
+    public final /* synthetic */ byte f7693x;
+
+    /* renamed from: y */
+    public final /* synthetic */ Object f7694y;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ c72(Object obj, Context context, kjb kjbVar, Object obj2, byte b) {
+        super(context, kjbVar);
+        this.f7693x = b;
+        this.f7692H = obj;
+        this.f7694y = obj2;
+    }
+
+    @Override // p000.mv5
+    /* renamed from: a */
+    public final boolean mo3208a(final boolean z, kv5 kv5Var) {
+        mjb mjbVar;
+        int i;
+        s7e s7eVar;
+        byte b = this.f7693x;
+        Object obj = this.f7694y;
+        Object obj2 = this.f7692H;
+        final byte b2 = 0;
+        final byte b3 = 1;
+        switch (b) {
+            case 0:
+                f72 f72Var = (f72) obj2;
+                if (f72Var.f17653Z && (mjbVar = f72Var.f17659c0) != null && (i = mjbVar.invitesCount) != 0) {
+                    String str = f72Var.f17663e0 ? z ? "ApproveNewMembersEnableForLinksChannel" : "ApproveNewMembersDisableForLinksChannel" : z ? "ApproveNewMembersEnableForLinks" : "ApproveNewMembersDisableForLinks";
+                    s7eVar = ((AbstractC1224e) f72Var).resourceProvider;
+                    AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(0, s7eVar, (Context) obj);
+                    String m31732M0 = x96.m31732M0(2131754157, null);
+                    DialogC1643ve dialogC1643ve = alertDialog$Builder.f52302a;
+                    dialogC1643ve.f78612V = m31732M0;
+                    dialogC1643ve.f78616X = AbstractC0361gm.m8854X2(x96.m31720G(i, str, new Object[0]));
+                    alertDialog$Builder.m19728j(x96.m31732M0(2131754159, null), new InterfaceC1090ne(this) { // from class: b72
+
+                        /* renamed from: b */
+                        public final /* synthetic */ c72 f4303b;
+
+                        {
+                            this.f4303b = this;
+                        }
+
+                        @Override // p000.InterfaceC1090ne
+                        /* renamed from: u */
+                        public final void mo188u(DialogC1643ve dialogC1643ve2, int i2) {
+                            byte b4 = b2;
+                            boolean z2 = z;
+                            c72 c72Var = this.f4303b;
+                            switch (b4) {
+                                case 0:
+                                    c72Var.setJoinRequest(z2);
+                                    ((f72) c72Var.f7692H).f17655a0 = true;
+                                    break;
+                                default:
+                                    c72Var.setJoinRequest(z2);
+                                    ((f72) c72Var.f7692H).f17655a0 = false;
+                                    break;
+                            }
+                        }
+                    });
+                    alertDialog$Builder.m19725g(x96.m31732M0(2131754158, null), new InterfaceC1090ne(this) { // from class: b72
+
+                        /* renamed from: b */
+                        public final /* synthetic */ c72 f4303b;
+
+                        {
+                            this.f4303b = this;
+                        }
+
+                        @Override // p000.InterfaceC1090ne
+                        /* renamed from: u */
+                        public final void mo188u(DialogC1643ve dialogC1643ve2, int i2) {
+                            byte b4 = b3;
+                            boolean z2 = z;
+                            c72 c72Var = this.f4303b;
+                            switch (b4) {
+                                case 0:
+                                    c72Var.setJoinRequest(z2);
+                                    ((f72) c72Var.f7692H).f17655a0 = true;
+                                    break;
+                                default:
+                                    c72Var.setJoinRequest(z2);
+                                    ((f72) c72Var.f7692H).f17655a0 = false;
+                                    break;
+                            }
+                        }
+                    });
+                    f72Var.showDialog(dialogC1643ve);
+                    break;
+                } else {
+                    break;
+                }
+                break;
+            default:
+                v72 v72Var = (v72) ((e42) obj2).f14271e;
+                if (!v72Var.f77817T) {
+                    v72Var.f77817T = true;
+                    m3210e(new r72(this, kv5Var, (byte) 3), new RunnableC1795zh(this, (kjb) obj, z, (Runnable) kv5Var, (byte) 11));
+                    break;
+                }
+                break;
         }
-        if (i == 1) {
-            return new r39(new nb1(this, d72Var.getContext(), ckbVar));
+        return true;
+    }
+
+    @Override // p000.mv5
+    /* renamed from: b */
+    public final boolean mo3209b(boolean z, lv5 lv5Var) {
+        switch (this.f7693x) {
+            case 1:
+                v72 v72Var = (v72) ((e42) this.f7692H).f14271e;
+                if (v72Var.f77816S) {
+                    return false;
+                }
+                v72Var.f77816S = true;
+                m3210e(new r72(this, lv5Var, (byte) 3), new RunnableC1795zh(this, (kjb) this.f7694y, z, (Runnable) lv5Var, (byte) 10));
+                return true;
+            default:
+                return super.mo3209b(z, lv5Var);
         }
-        if (i != 2) {
-            return null;
+    }
+
+    /* renamed from: e */
+    public final void m3210e(r72 r72Var, Runnable runnable) {
+        v72 v72Var = (v72) ((e42) this.f7692H).f14271e;
+        if (ia2.m11619T(v72Var.f77826f)) {
+            runnable.run();
+        } else {
+            v72Var.getMessagesController().m25655R(v72Var.getParentActivity(), ((kjb) this.f7694y).f37727id, v72Var, new n62((Object) this, (Object) runnable, (byte) 3), r72Var);
         }
-        return new r39(new qhb(12, ckbVar, d72Var.getContext()));
     }
 }

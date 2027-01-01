@@ -1,53 +1,54 @@
 package p000;
 
-import java.util.Arrays;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.p006ui.Dictation.DictationAsr;
+import android.os.Build;
+import android.view.View;
+import android.view.WindowInsets;
+import android.view.WindowInsetsController;
+import android.view.inputmethod.InputMethodManager;
+import java.util.concurrent.atomic.AtomicBoolean;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class zka implements Runnable {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class zka extends si8 {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f90873a;
+    /* renamed from: c */
+    public View f93591c;
 
-    /* renamed from: b */
-    public final /* synthetic */ ela f90874b;
-
-    public /* synthetic */ zka(ela elaVar, byte b) {
-        this.f90873a = b;
-        this.f90874b = elaVar;
+    @Override // p000.si8
+    /* renamed from: E2 */
+    public final void mo27004E2() {
+        View view = this.f93591c;
+        if (view != null && Build.VERSION.SDK_INT < 33) {
+            ((InputMethodManager) view.getContext().getSystemService("input_method")).isActive();
+        }
+        WindowInsetsController windowInsetsController = view != null ? view.getWindowInsetsController() : null;
+        if (windowInsetsController != null) {
+            windowInsetsController.show(WindowInsets.Type.ime());
+        }
+        super.mo27004E2();
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        C1607ua c1607ua;
-        p5c p5cVar;
-        byte b = this.f90873a;
-        ela elaVar = this.f90874b;
-        switch (b) {
-            case 0:
-                if (!Arrays.equals(elaVar.f15783n, DictationAsr.m19379P()) && elaVar.getParentActivity() != null && elaVar.f62290a != null) {
-                    elaVar.m6667e0(elaVar.getParentActivity());
-                    elaVar.f62290a.f72326h3.mo21494O(true);
-                    elaVar.m6668f0();
-                    elaVar.m6669g0();
-                    break;
-                } else if (elaVar.f15787x != DictationAsr.m19414m() && (c1607ua = elaVar.f62290a) != null && (p5cVar = c1607ua.f72326h3) != null) {
-                    p5cVar.mo21494O(true);
-                    elaVar.m6669g0();
-                    break;
-                } else {
-                    elaVar.m6671i0();
-                    break;
-                }
-                break;
-            case 1:
-                elaVar.showDialog(new qi8((AbstractC1227e) elaVar, 8, true));
-                break;
-            default:
-                elaVar.m6671i0();
-                break;
+    @Override // p000.si8
+    /* renamed from: P1 */
+    public final void mo27009P1() {
+        View view = this.f93591c;
+        WindowInsetsController windowInsetsController = view != null ? view.getWindowInsetsController() : null;
+        if (windowInsetsController == null) {
+            super.mo27009P1();
+            return;
         }
+        final AtomicBoolean atomicBoolean = new AtomicBoolean(false);
+        WindowInsetsController.OnControllableInsetsChangedListener onControllableInsetsChangedListener = new WindowInsetsController.OnControllableInsetsChangedListener() { // from class: yka
+            @Override // android.view.WindowInsetsController.OnControllableInsetsChangedListener
+            public final void onControllableInsetsChanged(WindowInsetsController windowInsetsController2, int i) {
+                atomicBoolean.set((i & 8) != 0);
+            }
+        };
+        windowInsetsController.addOnControllableInsetsChangedListener(onControllableInsetsChangedListener);
+        if (!atomicBoolean.get() && view != null) {
+            ((InputMethodManager) view.getContext().getSystemService("input_method")).hideSoftInputFromWindow(view.getWindowToken(), 0);
+        }
+        windowInsetsController.removeOnControllableInsetsChangedListener(onControllableInsetsChangedListener);
+        windowInsetsController.hide(WindowInsets.Type.ime());
     }
 }

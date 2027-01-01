@@ -1,161 +1,141 @@
 package p000;
 
 import android.content.Context;
+import android.graphics.Canvas;
 import android.view.View;
-import android.view.ViewGroup;
-import android.widget.FrameLayout;
-import org.telegram.messenger.web.R;
-import org.telegram.tgnet.TLRPC;
+import org.telegram.messenger.ImageReceiver;
+import org.telegram.messenger.Utilities;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class ml8 extends g49 {
+public final class ml8 extends View {
 
-    /* renamed from: c */
-    public final Context f42736c;
+    /* renamed from: a */
+    public final /* synthetic */ nl8 f44397a;
 
-    /* renamed from: d */
-    public final /* synthetic */ nl8 f42737d;
-
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public ml8(nl8 nl8Var, Context context) {
-        this.f42737d = nl8Var;
-        this.f42736c = context;
+        super(context);
+        this.f44397a = nl8Var;
     }
 
-    @Override // p000.g49
-    /* renamed from: D */
-    public final boolean mo407D(j59 j59Var) {
-        int i = j59Var.f33193f;
-        return i == 0 || i == 2 || i == 4;
-    }
-
-    @Override // p000.m49
-    /* renamed from: b */
-    public final int mo408b() {
-        return this.f42737d.f46196e;
-    }
-
-    @Override // p000.m49
-    /* renamed from: d */
-    public final int mo409d(int i) {
-        nl8 nl8Var = this.f42737d;
-        if (i == nl8Var.f46203x) {
-            return 4;
-        }
-        if (i == nl8Var.f46199n) {
-            return 3;
-        }
-        if (i == nl8Var.f46197f) {
-            return 2;
-        }
-        return (i == nl8Var.f46198h || i == nl8Var.f46202w) ? 1 : 0;
-    }
-
-    @Override // p000.m49
-    /* renamed from: t */
-    public final void mo410t(j59 j59Var, int i) {
-        String m24195M0;
-        nl8 nl8Var = this.f42737d;
-        boolean z = nl8Var.f46191E;
-        int i2 = j59Var.f33193f;
-        View view = j59Var.f33188a;
-        if (i2 == 0) {
-            lf6 lf6Var = (lf6) view;
-            if (!z) {
-                throw null;
-            }
-            long keyAt = nl8Var.getMessagesController().f12047z0.keyAt(i - nl8Var.f46200r);
-            lf6Var.setTag(Long.valueOf(keyAt));
-            if (keyAt <= 0) {
-                TLRPC.Chat m5212M0 = nl8Var.getMessagesController().m5212M0(Long.valueOf(-keyAt));
-                if (m5212M0 != null) {
-                    int i3 = m5212M0.participants_count;
-                    lf6Var.m14830c(m5212M0, null, i3 != 0 ? s76.m24183G(i3, "Members", new Object[0]) : m5212M0.has_geo ? s76.m24195M0(2131748386, null) : !ha2.m10393t0(m5212M0) ? s76.m24195M0(2131748385, null) : s76.m24195M0(2131748382, null), i != nl8Var.f46201s - 1);
-                    return;
+    /* JADX WARN: Removed duplicated region for block: B:25:0x00a6  */
+    /* JADX WARN: Removed duplicated region for block: B:30:0x00ca  */
+    /* JADX WARN: Removed duplicated region for block: B:35:0x00ed  */
+    /* JADX WARN: Removed duplicated region for block: B:40:0x0148  */
+    /* JADX WARN: Removed duplicated region for block: B:43:? A[RETURN, SYNTHETIC] */
+    /* JADX WARN: Removed duplicated region for block: B:44:0x00f8  */
+    /* JADX WARN: Removed duplicated region for block: B:47:0x00d5  */
+    /* JADX WARN: Removed duplicated region for block: B:50:0x00b4  */
+    /* JADX WARN: Removed duplicated region for block: B:53:0x0095  */
+    /* JADX WARN: Removed duplicated region for block: B:8:0x0051  */
+    @Override // android.view.View
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final void draw(Canvas canvas) {
+        ImageReceiver imageReceiver;
+        boolean z;
+        boolean z2;
+        super.draw(canvas);
+        nl8 nl8Var = this.f44397a;
+        dk8 dk8Var = nl8Var.f47450w;
+        ImageReceiver imageReceiver2 = nl8Var.f47442c;
+        ImageReceiver imageReceiver3 = nl8Var.f47443d;
+        if (nl8Var.f47449s) {
+            imageReceiver2.m18903b0(fm5.m7233b(nl8Var.f47448r), null, om3.m18715f(nl8Var.f47448r, w7e.f81399U6, 0.5f, null), "webp", null, 1);
+            if (h27.m9725j4(nl8Var.f47448r)) {
+                imageReceiver = imageReceiver3;
+                imageReceiver.m18899Z(fm5.m7235d(h27.m9649K1(nl8Var.f47448r), nl8Var.f47448r), "140_140", null, null, "tgs", null, 1);
+                if (!nl8Var.f47444e) {
+                    if (nl8Var.f47446h == 0.0f) {
+                        nl8Var.f47446h = 1.0f;
+                        if (imageReceiver.m18945x() != null) {
+                            imageReceiver.m18945x().m28421J(0, false, false);
+                        }
+                    }
+                    if (imageReceiver.m18945x() != null) {
+                        imageReceiver.m18945x().start();
+                    }
+                    if (imageReceiver.m18945x() != null && imageReceiver.m18945x().m28443w() && dk8Var.f51206y3) {
+                        AbstractC0361gm.m8955r(dk8Var.f51197p3);
+                        AbstractC0361gm.m8914i3(dk8Var.f51197p3, 0L);
+                    }
+                } else if (imageReceiver.m18945x() != null) {
+                    imageReceiver.m18945x().stop();
                 }
-                return;
-            }
-            TLRPC.User m5272X1 = nl8Var.getMessagesController().m5272X1(Long.valueOf(keyAt));
-            if (m5272X1 != null) {
-                if (m5272X1.bot) {
-                    m24195M0 = s76.m24195M0(2131753142, null).substring(0, 1).toUpperCase() + s76.m24195M0(2131753142, null).substring(1);
-                } else {
-                    String str = m5272X1.phone;
-                    m24195M0 = (str == null || str.length() == 0) ? s76.m24195M0(2131747507, null) : eqb.m6861k(new StringBuilder("+"), m5272X1.phone, v48.m27310g());
+                if (nl8Var.f47445f) {
+                    if (imageReceiver2.m18945x() != null) {
+                        imageReceiver2.m18945x().stop();
+                    }
+                } else if (imageReceiver2.m18945x() != null) {
+                    imageReceiver2.m18945x().start();
                 }
-                lf6Var.m14830c(m5272X1, null, m24195M0, i != nl8Var.f46201s - 1);
-                return;
-            }
-            return;
-        }
-        if (i2 == 1) {
-            qhb qhbVar = (qhb) view;
-            if (i != nl8Var.f46198h) {
-                if (i == nl8Var.f46202w) {
-                    qhbVar.setFixedSize(12);
-                    qhbVar.setText("");
-                    return;
-                }
-                return;
-            }
-            if (z) {
-                qhbVar.setFixedSize(0);
-                qhbVar.setText(s76.m24195M0(2131753662, null));
-                return;
-            } else {
-                qhbVar.setFixedSize(8);
-                qhbVar.setText(null);
-                return;
-            }
-        }
-        if (i2 == 2) {
-            if6 if6Var = (if6) view;
-            if6Var.m11697a(gkb.f24172v6, gkb.f24148u6);
-            if (z) {
-                if6Var.m11698b(R.drawable.msg_contact_add, 5, s76.m24195M0(2131753677, null), false);
-                return;
-            } else {
-                s76.m24195M0(2131746545, null);
-                throw null;
-            }
-        }
-        if (i2 == 3) {
-            yb5 yb5Var = (yb5) view;
-            if (i == nl8Var.f46199n) {
+                z = nl8Var.f47445f;
+                float f = nl8Var.f47447n;
                 if (z) {
-                    yb5Var.setText(s76.m24183G(nl8Var.getMessagesController().f11737A0, "BlockedUsersCount", new Object[0]));
-                } else {
-                    yb5Var.setText(s76.m24195M0(2131746517, null));
+                    if (f != 0.0f) {
+                        nl8Var.f47447n = f - 0.10666667f;
+                        invalidate();
+                    }
+                } else if (f != 1.0f) {
+                    nl8Var.f47447n = f + 0.10666667f;
+                    invalidate();
                 }
+                nl8Var.f47447n = Utilities.m19083i(nl8Var.f47447n, 1.0f, 0.0f);
+                z2 = nl8Var.f47444e;
+                float f2 = nl8Var.f47446h;
+                if (z2) {
+                    if (f2 != 0.0f) {
+                        nl8Var.f47446h = f2 - 0.10666667f;
+                        invalidate();
+                    }
+                } else if (f2 != 1.0f) {
+                    nl8Var.f47446h = f2 + 0.10666667f;
+                    invalidate();
+                }
+                nl8Var.f47446h = Utilities.m19083i(nl8Var.f47446h, 1.0f, 0.0f);
+                float f3 = dk8Var.f51203v3 * 0.45f;
+                float f4 = 1.499267f * f3;
+                float measuredWidth = getMeasuredWidth() - f4;
+                float measuredHeight = (getMeasuredHeight() - f4) / 2.0f;
+                float f5 = f4 - f3;
+                imageReceiver2.m18912g0((f5 - (0.02f * f4)) + measuredWidth, (f5 / 2.0f) + measuredHeight, f3, f3);
+                imageReceiver2.setAlpha((nl8Var.f47447n * 0.7f) + 0.3f);
+                imageReceiver2.m18911g(canvas);
+                if (nl8Var.f47446h == 0.0f) {
+                    imageReceiver.m18912g0(measuredWidth, measuredHeight, f4, f4);
+                    imageReceiver.setAlpha(nl8Var.f47446h);
+                    imageReceiver.m18911g(canvas);
+                    return;
+                }
+                return;
             }
         }
-    }
-
-    @Override // p000.m49
-    /* renamed from: x */
-    public final j59 mo411x(ViewGroup viewGroup, int i) {
-        FrameLayout frameLayout;
-        if (i != 0) {
-            Context context = this.f42736c;
-            if (i == 1) {
-                frameLayout = new qhb(context);
-            } else if (i == 2) {
-                frameLayout = new if6(context, null);
-            } else if (i != 4) {
-                yb5 yb5Var = new yb5(this.f42736c, gkb.f23324L6, 21, 11, false, null);
-                yb5Var.setHeight(43);
-                frameLayout = yb5Var;
-            } else {
-                ahb ahbVar = new ahb(viewGroup.getContext());
-                ahbVar.m956k(s76.m24195M0(2131747590, null), false);
-                ahbVar.m952g(-1, gkb.f24029p7);
-                frameLayout = ahbVar;
-            }
-        } else {
-            lf6 lf6Var = new lf6(this.f42736c, 7, 6, true, null);
-            lf6Var.setDelegate(new l58(this, (byte) 13));
-            frameLayout = lf6Var;
+        imageReceiver = imageReceiver3;
+        if (!nl8Var.f47444e) {
         }
-        return new r39(frameLayout);
+        if (nl8Var.f47445f) {
+        }
+        z = nl8Var.f47445f;
+        float f6 = nl8Var.f47447n;
+        if (z) {
+        }
+        nl8Var.f47447n = Utilities.m19083i(nl8Var.f47447n, 1.0f, 0.0f);
+        z2 = nl8Var.f47444e;
+        float f22 = nl8Var.f47446h;
+        if (z2) {
+        }
+        nl8Var.f47446h = Utilities.m19083i(nl8Var.f47446h, 1.0f, 0.0f);
+        float f32 = dk8Var.f51203v3 * 0.45f;
+        float f42 = 1.499267f * f32;
+        float measuredWidth2 = getMeasuredWidth() - f42;
+        float measuredHeight2 = (getMeasuredHeight() - f42) / 2.0f;
+        float f52 = f42 - f32;
+        imageReceiver2.m18912g0((f52 - (0.02f * f42)) + measuredWidth2, (f52 / 2.0f) + measuredHeight2, f32, f32);
+        imageReceiver2.setAlpha((nl8Var.f47447n * 0.7f) + 0.3f);
+        imageReceiver2.m18911g(canvas);
+        if (nl8Var.f47446h == 0.0f) {
+        }
     }
 }

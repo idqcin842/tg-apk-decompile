@@ -1,537 +1,613 @@
 .class public final Lorg/telegram/ui/Components/h0;
-.super Landroid/widget/FrameLayout;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Object;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Landroid/text/TextWatcher;
 
 
 # instance fields
-.field public final a:Landroid/widget/ImageView;
-
-.field public final b:Lorg/telegram/ui/Components/f0;
-
-.field public final synthetic c:Lorg/telegram/ui/Components/ThemeEditorView$EditorAlert;
+.field public final synthetic a:Lorg/telegram/ui/Components/i0;
 
 
 # direct methods
-.method public constructor <init>(Lorg/telegram/ui/Components/ThemeEditorView$EditorAlert;Landroid/content/Context;)V
-    .locals 11
+.method public constructor <init>(Lorg/telegram/ui/Components/i0;)V
+    .locals 0
 
     .line 1
-    iput-object p1, p0, Lorg/telegram/ui/Components/h0;->c:Lorg/telegram/ui/Components/ThemeEditorView$EditorAlert;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
+    .line 4
+    iput-object p1, p0, Lorg/telegram/ui/Components/h0;->a:Lorg/telegram/ui/Components/i0;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final afterTextChanged(Landroid/text/Editable;)V
+    .locals 7
+
+    .line 1
+    iget-object p1, p0, Lorg/telegram/ui/Components/h0;->a:Lorg/telegram/ui/Components/i0;
+
+    .line 2
+    .line 3
+    iget-object p1, p1, Lorg/telegram/ui/Components/i0;->b:Lorg/telegram/ui/Components/g0;
 
     .line 4
     .line 5
-    .line 6
-    new-instance p1, Landroid/view/View;
+    invoke-virtual {p1}, Landroid/widget/TextView;->length()I
 
+    .line 6
     .line 7
     .line 8
-    invoke-direct {p1, p2}, Landroid/view/View;-><init>(Landroid/content/Context;)V
+    move-result p1
 
     .line 9
+    const/4 v0, 0x0
+
     .line 10
+    const/4 v1, 0x1
+
     .line 11
-    const/high16 v0, 0x41900000    # 18.0f
+    if-lez p1, :cond_0
 
     .line 12
     .line 13
-    invoke-static {v0}, Lnl;->M(F)I
+    move p1, v1
 
     .line 14
+    goto :goto_0
+
     .line 15
+    :cond_0
+    move p1, v0
+
     .line 16
-    move-result v0
+    :goto_0
+    iget-object v2, p0, Lorg/telegram/ui/Components/h0;->a:Lorg/telegram/ui/Components/i0;
 
     .line 17
-    const v1, -0xd0b0b
-
     .line 18
+    iget-object v2, v2, Lorg/telegram/ui/Components/i0;->a:Landroid/widget/ImageView;
+
     .line 19
     .line 20
-    invoke-static {v0, v1}, Lgkb;->b0(II)Landroid/graphics/drawable/ShapeDrawable;
+    invoke-virtual {v2}, Landroid/view/View;->getAlpha()F
 
     .line 21
     .line 22
     .line 23
-    move-result-object v0
+    move-result v2
 
     .line 24
-    invoke-virtual {p1, v0}, Landroid/view/View;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
+    const/4 v3, 0x0
 
     .line 25
+    cmpl-float v2, v2, v3
+
     .line 26
     .line 27
-    const/high16 v6, 0x41600000    # 14.0f
+    if-eqz v2, :cond_1
 
     .line 28
     .line 29
-    const/4 v7, 0x0
+    move v2, v1
 
     .line 30
-    const/4 v1, -0x1
+    goto :goto_1
 
     .line 31
-    const/high16 v2, 0x42100000    # 36.0f
+    :cond_1
+    move v2, v0
 
     .line 32
+    :goto_1
+    if-eq p1, v2, :cond_5
+
     .line 33
-    const/16 v3, 0x33
-
     .line 34
+    iget-object v2, p0, Lorg/telegram/ui/Components/h0;->a:Lorg/telegram/ui/Components/i0;
+
     .line 35
-    const/high16 v4, 0x41600000    # 14.0f
-
     .line 36
+    iget-object v2, v2, Lorg/telegram/ui/Components/i0;->a:Landroid/widget/ImageView;
+
     .line 37
-    const/high16 v5, 0x41300000    # 11.0f
-
     .line 38
-    .line 39
-    invoke-static/range {v1 .. v7}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-virtual {v2}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
 
+    .line 39
     .line 40
     .line 41
+    move-result-object v2
+
     .line 42
-    move-result-object v0
+    const/high16 v4, 0x3f800000    # 1.0f
 
     .line 43
-    invoke-virtual {p0, p1, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
-
     .line 44
+    if-eqz p1, :cond_2
+
     .line 45
     .line 46
-    new-instance p1, Landroid/widget/ImageView;
+    move v3, v4
 
     .line 47
-    .line 48
-    invoke-direct {p1, p2}, Landroid/widget/ImageView;-><init>(Landroid/content/Context;)V
+    :cond_2
+    invoke-virtual {v2, v3}, Landroid/view/ViewPropertyAnimator;->alpha(F)Landroid/view/ViewPropertyAnimator;
 
+    .line 48
     .line 49
     .line 50
+    move-result-object v2
+
     .line 51
-    sget-object v0, Landroid/widget/ImageView$ScaleType;->CENTER:Landroid/widget/ImageView$ScaleType;
+    const-wide/16 v5, 0x96
 
     .line 52
     .line 53
-    invoke-virtual {p1, v0}, Landroid/widget/ImageView;->setScaleType(Landroid/widget/ImageView$ScaleType;)V
+    invoke-virtual {v2, v5, v6}, Landroid/view/ViewPropertyAnimator;->setDuration(J)Landroid/view/ViewPropertyAnimator;
 
     .line 54
     .line 55
     .line 56
-    const v1, 0x7f0807ff
+    move-result-object v2
 
     .line 57
+    const v3, 0x3dcccccd    # 0.1f
+
     .line 58
     .line 59
-    invoke-virtual {p1, v1}, Landroid/widget/ImageView;->setImageResource(I)V
-
     .line 60
+    if-eqz p1, :cond_3
+
     .line 61
     .line 62
-    new-instance v1, Landroid/graphics/PorterDuffColorFilter;
+    move v5, v4
 
     .line 63
+    goto :goto_2
+
     .line 64
-    const v2, -0x5e5751
+    :cond_3
+    move v5, v3
 
     .line 65
+    :goto_2
+    invoke-virtual {v2, v5}, Landroid/view/ViewPropertyAnimator;->scaleX(F)Landroid/view/ViewPropertyAnimator;
+
     .line 66
     .line 67
-    sget-object v3, Landroid/graphics/PorterDuff$Mode;->MULTIPLY:Landroid/graphics/PorterDuff$Mode;
-
     .line 68
+    move-result-object v2
+
     .line 69
-    invoke-direct {v1, v2, v3}, Landroid/graphics/PorterDuffColorFilter;-><init>(ILandroid/graphics/PorterDuff$Mode;)V
+    if-nez p1, :cond_4
 
     .line 70
     .line 71
+    move v4, v3
+
     .line 72
-    invoke-virtual {p1, v1}, Landroid/widget/ImageView;->setColorFilter(Landroid/graphics/ColorFilter;)V
+    :cond_4
+    invoke-virtual {v2, v4}, Landroid/view/ViewPropertyAnimator;->scaleY(F)Landroid/view/ViewPropertyAnimator;
 
     .line 73
     .line 74
     .line 75
-    const/4 v9, 0x0
+    move-result-object p1
 
     .line 76
-    const/4 v10, 0x0
+    invoke-virtual {p1}, Landroid/view/ViewPropertyAnimator;->start()V
 
     .line 77
-    const/16 v4, 0x24
-
     .line 78
     .line 79
-    const/high16 v5, 0x42100000    # 36.0f
+    :cond_5
+    iget-object p1, p0, Lorg/telegram/ui/Components/h0;->a:Lorg/telegram/ui/Components/i0;
 
     .line 80
     .line 81
-    const/16 v6, 0x33
+    iget-object p1, p1, Lorg/telegram/ui/Components/i0;->b:Lorg/telegram/ui/Components/g0;
 
     .line 82
     .line 83
-    const/high16 v7, 0x41800000    # 16.0f
+    invoke-virtual {p1}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
 
     .line 84
     .line 85
-    const/high16 v8, 0x41300000    # 11.0f
-
     .line 86
+    move-result-object p1
+
     .line 87
-    invoke-static/range {v4 .. v10}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     .line 88
     .line 89
     .line 90
-    move-result-object v1
+    move-result-object p1
 
     .line 91
-    invoke-virtual {p0, p1, v1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
 
     .line 92
     .line 93
     .line 94
-    new-instance p1, Landroid/widget/ImageView;
+    move-result v2
 
     .line 95
-    .line 96
-    invoke-direct {p1, p2}, Landroid/widget/ImageView;-><init>(Landroid/content/Context;)V
+    iget-object v3, p0, Lorg/telegram/ui/Components/h0;->a:Lorg/telegram/ui/Components/i0;
 
+    .line 96
     .line 97
+    iget-object v3, v3, Lorg/telegram/ui/Components/i0;->c:Lorg/telegram/ui/Components/ThemeEditorView$EditorAlert;
+
     .line 98
     .line 99
-    iput-object p1, p0, Lorg/telegram/ui/Components/h0;->a:Landroid/widget/ImageView;
+    const/4 v4, 0x0
 
     .line 100
-    .line 101
-    invoke-virtual {p1, v0}, Landroid/widget/ImageView;->setScaleType(Landroid/widget/ImageView$ScaleType;)V
+    if-eqz v2, :cond_6
 
+    .line 101
     .line 102
+    iget-object v2, v3, Lorg/telegram/ui/Components/ThemeEditorView$EditorAlert;->n1:Loz3;
+
     .line 103
     .line 104
-    new-instance v0, Lorg/telegram/ui/Components/e0;
+    if-eqz v2, :cond_7
 
     .line 105
     .line 106
-    invoke-direct {v0}, Lbh2;-><init>()V
+    const v3, 0x7f0fe398
 
     .line 107
     .line 108
     .line 109
-    invoke-virtual {p1, v0}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
+    invoke-static {v3, v4}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 110
     .line 111
     .line 112
-    const/high16 v1, 0x40e00000    # 7.0f
+    move-result-object v3
 
     .line 113
-    .line 114
-    invoke-static {v1}, Lnl;->M(F)I
+    invoke-virtual {v2, v3}, Loz3;->setText(Ljava/lang/String;)V
 
+    .line 114
     .line 115
     .line 116
+    goto :goto_3
+
     .line 117
-    move-result v1
+    :cond_6
+    iget-object v2, v3, Lorg/telegram/ui/Components/ThemeEditorView$EditorAlert;->l1:Lorg/telegram/ui/Components/w;
 
     .line 118
-    iput v1, v0, Lbh2;->f:I
-
     .line 119
-    .line 120
-    const v0, 0x3dcccccd    # 0.1f
+    invoke-virtual {v2}, Landroidx/recyclerview/widget/RecyclerView;->getAdapter()Ls59;
 
+    .line 120
     .line 121
     .line 122
+    move-result-object v2
+
     .line 123
-    invoke-virtual {p1, v0}, Landroid/view/View;->setScaleX(F)V
+    iget-object v3, p0, Lorg/telegram/ui/Components/h0;->a:Lorg/telegram/ui/Components/i0;
 
     .line 124
     .line 125
-    .line 126
-    invoke-virtual {p1, v0}, Landroid/view/View;->setScaleY(F)V
+    iget-object v3, v3, Lorg/telegram/ui/Components/i0;->c:Lorg/telegram/ui/Components/ThemeEditorView$EditorAlert;
 
+    .line 126
     .line 127
+    iget-object v5, v3, Lorg/telegram/ui/Components/ThemeEditorView$EditorAlert;->q1:Lorg/telegram/ui/Components/d0;
+
     .line 128
     .line 129
-    const/4 v0, 0x0
+    if-eq v2, v5, :cond_7
 
     .line 130
-    invoke-virtual {p1, v0}, Landroid/view/View;->setAlpha(F)V
-
     .line 131
+    invoke-virtual {v3}, Lorg/telegram/ui/Components/ThemeEditorView$EditorAlert;->z0()I
+
     .line 132
     .line 133
-    const/high16 v6, 0x41600000    # 14.0f
-
     .line 134
+    move-result v2
+
     .line 135
-    const/4 v7, 0x0
+    iget-object v3, p0, Lorg/telegram/ui/Components/h0;->a:Lorg/telegram/ui/Components/i0;
 
     .line 136
-    const/16 v1, 0x24
-
     .line 137
+    iget-object v3, v3, Lorg/telegram/ui/Components/i0;->c:Lorg/telegram/ui/Components/ThemeEditorView$EditorAlert;
+
     .line 138
-    const/high16 v2, 0x42100000    # 36.0f
-
     .line 139
+    iget-object v3, v3, Lorg/telegram/ui/Components/ThemeEditorView$EditorAlert;->n1:Loz3;
+
     .line 140
-    const/16 v3, 0x35
-
     .line 141
-    .line 142
-    const/high16 v4, 0x41600000    # 14.0f
+    const v5, 0x7f0fe3d7
 
+    .line 142
     .line 143
     .line 144
-    const/high16 v5, 0x41300000    # 11.0f
+    invoke-static {v5, v4}, Lx96;->M0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 145
     .line 146
-    invoke-static/range {v1 .. v7}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
-
     .line 147
+    move-result-object v5
+
     .line 148
+    invoke-virtual {v3, v5}, Loz3;->setText(Ljava/lang/String;)V
+
     .line 149
-    move-result-object v0
-
     .line 150
-    invoke-virtual {p0, p1, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
-
     .line 151
+    iget-object v3, p0, Lorg/telegram/ui/Components/h0;->a:Lorg/telegram/ui/Components/i0;
+
     .line 152
     .line 153
-    new-instance v0, Lofa;
+    iget-object v3, v3, Lorg/telegram/ui/Components/i0;->c:Lorg/telegram/ui/Components/ThemeEditorView$EditorAlert;
 
     .line 154
     .line 155
-    const/16 v1, 0x14
+    iget-object v3, v3, Lorg/telegram/ui/Components/ThemeEditorView$EditorAlert;->n1:Loz3;
 
     .line 156
     .line 157
-    invoke-direct {v0, p0, v1}, Lofa;-><init>(Ljava/lang/Object;B)V
+    invoke-virtual {v3}, Loz3;->c()V
 
     .line 158
     .line 159
     .line 160
-    invoke-virtual {p1, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    iget-object v3, p0, Lorg/telegram/ui/Components/h0;->a:Lorg/telegram/ui/Components/i0;
 
     .line 161
     .line 162
+    iget-object v3, v3, Lorg/telegram/ui/Components/i0;->c:Lorg/telegram/ui/Components/ThemeEditorView$EditorAlert;
+
     .line 163
-    new-instance p1, Lorg/telegram/ui/Components/f0;
-
     .line 164
-    .line 165
-    invoke-direct {p1, p0, p2}, Lorg/telegram/ui/Components/f0;-><init>(Lorg/telegram/ui/Components/h0;Landroid/content/Context;)V
+    iget-object v5, v3, Lorg/telegram/ui/Components/ThemeEditorView$EditorAlert;->l1:Lorg/telegram/ui/Components/w;
 
+    .line 165
     .line 166
+    iget-object v3, v3, Lorg/telegram/ui/Components/ThemeEditorView$EditorAlert;->q1:Lorg/telegram/ui/Components/d0;
+
     .line 167
     .line 168
-    iput-object p1, p0, Lorg/telegram/ui/Components/h0;->b:Lorg/telegram/ui/Components/f0;
+    invoke-virtual {v5, v3}, Lo59;->setAdapter(Ls59;)V
 
     .line 169
     .line 170
-    const/high16 p2, 0x41800000    # 16.0f
-
     .line 171
-    .line 172
-    const/4 v0, 0x1
+    iget-object v3, p0, Lorg/telegram/ui/Components/h0;->a:Lorg/telegram/ui/Components/i0;
 
+    .line 172
     .line 173
-    invoke-virtual {p1, v0, p2}, Lorg/telegram/ui/Components/EditTextBoldCursor;->setTextSize(IF)V
+    iget-object v3, v3, Lorg/telegram/ui/Components/i0;->c:Lorg/telegram/ui/Components/ThemeEditorView$EditorAlert;
 
     .line 174
     .line 175
-    .line 176
-    const p2, -0x675f59
+    iget-object v3, v3, Lorg/telegram/ui/Components/ThemeEditorView$EditorAlert;->q1:Lorg/telegram/ui/Components/d0;
 
+    .line 176
     .line 177
+    invoke-virtual {v3}, Ls59;->f()V
+
     .line 178
     .line 179
-    invoke-virtual {p1, p2}, Landroid/widget/TextView;->setHintTextColor(I)V
-
     .line 180
+    if-lez v2, :cond_7
+
     .line 181
     .line 182
-    const p2, -0xddddde
+    iget-object v3, p0, Lorg/telegram/ui/Components/h0;->a:Lorg/telegram/ui/Components/i0;
 
     .line 183
     .line 184
-    .line 185
-    invoke-virtual {p1, p2}, Lkp3;->setTextColor(I)V
+    iget-object v3, v3, Lorg/telegram/ui/Components/i0;->c:Lorg/telegram/ui/Components/ThemeEditorView$EditorAlert;
 
+    .line 185
     .line 186
+    iget-object v3, v3, Lorg/telegram/ui/Components/ThemeEditorView$EditorAlert;->p1:Ll36;
+
     .line 187
     .line 188
-    const/4 p2, 0x0
+    neg-int v2, v2
 
     .line 189
-    invoke-virtual {p1, p2}, Landroid/view/View;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {v3, v0, v2}, Ll36;->g1(II)V
 
     .line 190
     .line 191
     .line 192
-    const/4 v1, 0x0
+    :cond_7
+    :goto_3
+    iget-object p0, p0, Lorg/telegram/ui/Components/h0;->a:Lorg/telegram/ui/Components/i0;
 
     .line 193
-    invoke-virtual {p1, v1, v1, v1, v1}, Landroid/view/View;->setPadding(IIII)V
-
     .line 194
+    iget-object p0, p0, Lorg/telegram/ui/Components/i0;->c:Lorg/telegram/ui/Components/ThemeEditorView$EditorAlert;
+
     .line 195
     .line 196
-    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setMaxLines(I)V
+    iget-object p0, p0, Lorg/telegram/ui/Components/ThemeEditorView$EditorAlert;->r1:Lorg/telegram/ui/Components/e0;
 
     .line 197
     .line 198
-    .line 199
-    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setLines(I)V
+    if-eqz p0, :cond_a
 
+    .line 199
     .line 200
+    iget-object v2, p0, Lorg/telegram/ui/Components/e0;->n:Ljava/lang/String;
+
     .line 201
     .line 202
-    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setSingleLine(Z)V
+    invoke-virtual {p1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     .line 203
     .line 204
     .line 205
-    const v0, 0x10000003
+    move-result v2
 
     .line 206
+    if-nez v2, :cond_a
+
     .line 207
     .line 208
-    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setImeOptions(I)V
+    iput-object p1, p0, Lorg/telegram/ui/Components/e0;->n:Ljava/lang/String;
 
     .line 209
     .line 210
-    .line 211
-    const v0, 0x7f0fdae5
+    iget-object v2, p0, Lorg/telegram/ui/Components/e0;->h:Le9e;
 
+    .line 211
     .line 212
+    if-eqz v2, :cond_8
+
     .line 213
     .line 214
-    invoke-static {v0, p2}, Ls76;->M0(ILjava/lang/String;)Ljava/lang/String;
+    sget-object v2, Lorg/telegram/messenger/Utilities;->g:Lwl3;
 
     .line 215
     .line 216
-    .line 217
-    move-result-object p2
+    iget-object v3, p0, Lorg/telegram/ui/Components/e0;->h:Le9e;
 
+    .line 217
     .line 218
-    invoke-virtual {p1, p2}, Landroid/widget/TextView;->setHint(Ljava/lang/CharSequence;)V
+    invoke-virtual {v2, v3}, Lwl3;->a(Ljava/lang/Runnable;)V
 
     .line 219
     .line 220
     .line 221
-    const p2, -0xaf5715
+    iput-object v4, p0, Lorg/telegram/ui/Components/e0;->h:Le9e;
 
     .line 222
     .line 223
-    .line 224
-    invoke-virtual {p1, p2}, Lorg/telegram/ui/Components/EditTextBoldCursor;->setCursorColor(I)V
+    :cond_8
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
 
+    .line 224
     .line 225
     .line 226
+    move-result v2
+
     .line 227
-    const/high16 p2, 0x41a00000    # 20.0f
+    if-nez v2, :cond_9
 
     .line 228
     .line 229
-    invoke-static {p2}, Lnl;->M(F)I
+    iget-object p1, p0, Lorg/telegram/ui/Components/e0;->e:Ljava/util/ArrayList;
 
     .line 230
     .line 231
+    invoke-virtual {p1}, Ljava/util/ArrayList;->clear()V
+
     .line 232
-    move-result p2
-
     .line 233
-    invoke-virtual {p1, p2}, Lorg/telegram/ui/Components/EditTextBoldCursor;->setCursorSize(I)V
-
     .line 234
+    iget-object p1, p0, Lorg/telegram/ui/Components/e0;->r:Lorg/telegram/ui/Components/ThemeEditorView$EditorAlert;
+
     .line 235
     .line 236
-    const/high16 p2, 0x3fc00000    # 1.5f
+    sget v0, Lorg/telegram/ui/Components/ThemeEditorView$EditorAlert;->F1:I
 
     .line 237
     .line 238
-    invoke-virtual {p1, p2}, Lorg/telegram/ui/Components/EditTextBoldCursor;->setCursorWidth(F)V
+    invoke-virtual {p1}, Lorg/telegram/ui/Components/ThemeEditorView$EditorAlert;->z0()I
 
     .line 239
     .line 240
     .line 241
-    const/high16 v5, 0x42380000    # 46.0f
+    move-result v0
 
     .line 242
-    .line 243
-    const/4 v6, 0x0
+    iput v0, p1, Lorg/telegram/ui/Components/ThemeEditorView$EditorAlert;->y1:I
 
+    .line 243
     .line 244
-    const/4 v0, -0x1
+    const/4 p1, -0x1
 
     .line 245
-    const/high16 v1, 0x42200000    # 40.0f
+    iput p1, p0, Lorg/telegram/ui/Components/e0;->d:I
 
     .line 246
     .line 247
-    const/16 v2, 0x33
+    invoke-virtual {p0}, Ls59;->f()V
 
     .line 248
     .line 249
-    const/high16 v3, 0x42580000    # 54.0f
-
     .line 250
+    return-void
+
     .line 251
-    const/high16 v4, 0x41100000    # 9.0f
+    :cond_9
+    iget v2, p0, Lorg/telegram/ui/Components/e0;->d:I
 
     .line 252
     .line 253
-    invoke-static/range {v0 .. v6}, Lame;->d(IFIFFFF)Landroid/widget/FrameLayout$LayoutParams;
+    add-int/2addr v2, v1
 
     .line 254
+    iput v2, p0, Lorg/telegram/ui/Components/e0;->d:I
+
     .line 255
     .line 256
-    move-result-object p2
+    new-instance v1, Le9e;
 
     .line 257
-    invoke-virtual {p0, p1, p2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
-
     .line 258
+    invoke-direct {v1, p0, p1, v2, v0}, Le9e;-><init>(Ljava/lang/Object;Ljava/lang/Object;IB)V
+
     .line 259
     .line 260
-    new-instance p2, Lorg/telegram/ui/Components/g0;
-
     .line 261
-    .line 262
-    invoke-direct {p2, p0}, Lorg/telegram/ui/Components/g0;-><init>(Lorg/telegram/ui/Components/h0;)V
+    iput-object v1, p0, Lorg/telegram/ui/Components/e0;->h:Le9e;
 
+    .line 262
     .line 263
+    sget-object p1, Lorg/telegram/messenger/Utilities;->g:Lwl3;
+
     .line 264
     .line 265
-    invoke-virtual {p1, p2}, Lorg/telegram/ui/Components/EditTextBoldCursor;->addTextChangedListener(Landroid/text/TextWatcher;)V
+    iget-object p0, p0, Lorg/telegram/ui/Components/e0;->h:Le9e;
 
     .line 266
     .line 267
+    const-wide/16 v0, 0x12c
+
     .line 268
-    new-instance p2, Lr6;
-
     .line 269
-    .line 270
-    const/16 v0, 0x19
+    invoke-virtual {p1, p0, v0, v1}, Lwl3;->c(Ljava/lang/Runnable;J)Z
 
+    .line 270
     .line 271
     .line 272
-    invoke-direct {p2, p0, v0}, Lr6;-><init>(Ljava/lang/Object;B)V
+    :cond_a
+    return-void
+.end method
 
-    .line 273
-    .line 274
-    .line 275
-    invoke-virtual {p1, p2}, Landroid/widget/TextView;->setOnEditorActionListener(Landroid/widget/TextView$OnEditorActionListener;)V
+.method public final beforeTextChanged(Ljava/lang/CharSequence;III)V
+    .locals 0
 
-    .line 276
-    .line 277
-    .line 278
+    .line 1
+    return-void
+.end method
+
+.method public final onTextChanged(Ljava/lang/CharSequence;III)V
+    .locals 0
+
+    .line 1
     return-void
 .end method

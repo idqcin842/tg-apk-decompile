@@ -1,42 +1,59 @@
 package p000;
 
-import java.util.ArrayList;
+import android.graphics.Point;
+import android.text.TextUtils;
+import android.view.View;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class wf3 implements Runnable {
+public final class wf3 implements xv9, sn4 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f80420a;
+    public final /* synthetic */ pg3 f82780a;
 
-    /* renamed from: b */
-    public final /* synthetic */ xf3 f80421b;
-
-    public /* synthetic */ wf3(xf3 xf3Var, byte b) {
-        this.f80420a = b;
-        this.f80421b = xf3Var;
+    public /* synthetic */ wf3(pg3 pg3Var) {
+        this.f82780a = pg3Var;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f80420a;
-        xf3 xf3Var = this.f80421b;
-        switch (b) {
-            case 0:
-                xf3Var.f83660c = false;
-                xf3Var.f83659b.run();
-                ArrayList arrayList = xf3Var.f83665h;
-                if (arrayList.isEmpty() || System.currentTimeMillis() - xf3Var.f83663f > 3600000) {
-                    arrayList.clear();
-                    xf3Var.f83662e = false;
-                    xf3Var.f83664g = null;
-                    xf3Var.m30567a();
-                    break;
-                }
-                break;
-            default:
-                xf3Var.f83666i = false;
-                break;
+    /* renamed from: a */
+    public final void m31024a(kf4 kf4Var) {
+        pg3 pg3Var = this.f82780a;
+        if (pg3Var.f59242v3) {
+            xf3 xf3Var = pg3Var.f59023G0;
+            if (xf3Var != null) {
+                xf3Var.f6623G0.remove(kf4Var);
+                xf3 xf3Var2 = pg3Var.f59023G0;
+                String obj = pg3Var.f59197n0.getSearchField().getText().toString();
+                View currentView = xf3Var2.getCurrentView();
+                boolean z = TextUtils.isEmpty(xf3Var2.f6633Q0) ? true : !xf3Var2.f6654k0;
+                xf3Var2.f6633Q0 = obj;
+                xf3Var2.m2835N(currentView, xf3Var2.getCurrentPosition(), obj, z);
+            }
+            pg3Var.m22842C5(true, null, null, false, true);
+            pg3Var.f59137c0.f24097a.mo2101l(pg3Var.f59131b0.f72785r);
         }
+    }
+
+    @Override // p000.xv9
+    public final void finish() {
+        Point point = AbstractC0361gm.f23080q;
+        if (point.x > point.y) {
+            this.f82780a.finishPreviewFragment();
+        }
+    }
+
+    @Override // p000.xv9
+    /* renamed from: k */
+    public final void mo2285k(float f) {
+        Point point = AbstractC0361gm.f23080q;
+        if (point.x > point.y) {
+            this.f82780a.movePreviewFragment(f);
+        }
+    }
+
+    @Override // p000.xv9
+    /* renamed from: w */
+    public final void mo2291w(mc3 mc3Var) {
+        this.f82780a.m22955l5(mc3Var);
     }
 }

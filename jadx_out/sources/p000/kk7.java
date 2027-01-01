@@ -1,24 +1,51 @@
 package p000;
 
-import android.graphics.Path;
-import android.graphics.RectF;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
 public final class kk7 {
 
     /* renamed from: a */
-    public byte f37083a;
+    public float f37800a;
 
     /* renamed from: b */
-    public boolean f37084b;
+    public float f37801b;
 
     /* renamed from: c */
-    public boolean f37085c;
+    public boolean f37802c;
 
     /* renamed from: d */
-    public Path f37086d;
+    public boolean f37803d;
 
     /* renamed from: e */
-    public RectF f37087e;
+    public int f37804e;
+
+    /* renamed from: f */
+    public float f37805f;
+
+    /* renamed from: g */
+    public float f37806g;
+
+    /* renamed from: h */
+    public boolean f37807h;
+
+    /* renamed from: i */
+    public float f37808i;
+
+    /* renamed from: j */
+    public float f37809j;
+
+    /* renamed from: k */
+    public float f37810k;
+
+    /* renamed from: l */
+    public float f37811l;
+
+    /* renamed from: m */
+    public float f37812m;
+
+    /* renamed from: n */
+    public float f37813n;
+
+    /* renamed from: o */
+    public float f37814o;
 }

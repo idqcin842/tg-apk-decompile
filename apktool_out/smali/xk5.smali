@@ -1,51 +1,94 @@
 .class public final Lxk5;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Ljava/io/Serializable;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
-.field public static final c:Lxk5;
+.field public static final c:Lkj8;
+
+.field public static final d:Lkj8;
+
+.field public static final e:[Ljava/lang/String;
 
 
 # instance fields
-.field public final a:[I
+.field public final a:Leu5;
 
-.field public final b:I
+.field public final b:Ljava/lang/String;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 3
+    .locals 4
 
     .line 1
-    new-instance v0, Lxk5;
+    new-instance v0, Lkj8;
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    const-string v1, "|S||P|"
 
     .line 4
-    new-array v2, v1, [I
-
     .line 5
-    .line 6
-    invoke-direct {v0, v2, v1}, Lxk5;-><init>([II)V
+    invoke-direct {v0, v1}, Lkj8;-><init>(Ljava/lang/String;)V
 
+    .line 6
     .line 7
     .line 8
-    .line 9
-    sput-object v0, Lxk5;->c:Lxk5;
+    sput-object v0, Lxk5;->c:Lkj8;
 
+    .line 9
     .line 10
+    new-instance v0, Lkj8;
+
     .line 11
+    .line 12
+    const-string v1, "|S|id"
+
+    .line 13
+    .line 14
+    invoke-direct {v0, v1}, Lkj8;-><init>(Ljava/lang/String;)V
+
+    .line 15
+    .line 16
+    .line 17
+    sput-object v0, Lxk5;->d:Lkj8;
+
+    .line 18
+    .line 19
+    const-string v0, "GCM"
+
+    .line 20
+    .line 21
+    const-string v1, ""
+
+    .line 22
+    .line 23
+    const-string v2, "*"
+
+    .line 24
+    .line 25
+    const-string v3, "FCM"
+
+    .line 26
+    .line 27
+    filled-new-array {v2, v3, v0, v1}, [Ljava/lang/String;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object v0
+
+    .line 31
+    sput-object v0, Lxk5;->e:[Ljava/lang/String;
+
+    .line 32
+    .line 33
     return-void
 .end method
 
-.method public constructor <init>([II)V
-    .locals 0
+.method public constructor <init>(Ldg4;)V
+    .locals 3
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -53,411 +96,143 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lxk5;->a:[I
+    new-instance v0, Leu5;
 
     .line 5
     .line 6
-    iput p2, p0, Lxk5;->b:I
+    invoke-virtual {p1}, Ldg4;->a()V
 
     .line 7
-    .line 8
-    return-void
-.end method
-
-.method public static varargs c([I)Lxk5;
-    .locals 5
-
-    .line 1
-    array-length v0, p0
-
-    .line 2
-    const v1, 0x7ffffffe
-
-    .line 3
-    .line 4
-    .line 5
-    const/4 v2, 0x0
-
-    .line 6
-    const/4 v3, 0x1
-
-    .line 7
-    if-gt v0, v1, :cond_0
-
     .line 8
     .line 9
-    move v0, v3
+    iget-object v1, p1, Ldg4;->a:Landroid/content/Context;
 
     .line 10
-    goto :goto_0
-
     .line 11
-    :cond_0
-    move v0, v2
+    const-string v2, "com.google.android.gms.appid"
 
     .line 12
-    :goto_0
-    const-string v1, "the total number of elements must fit in an int"
-
     .line 13
-    .line 14
-    invoke-static {v1, v0}, Lyqe;->e(Ljava/lang/String;Z)V
+    invoke-direct {v0, v1, v2}, Leu5;-><init>(Landroid/content/Context;Ljava/lang/String;)V
 
+    .line 14
     .line 15
     .line 16
-    .line 17
-    array-length v0, p0
+    iput-object v0, p0, Lxk5;->a:Leu5;
 
+    .line 17
     .line 18
-    add-int/2addr v0, v3
+    invoke-virtual {p1}, Ldg4;->a()V
 
     .line 19
-    new-array v1, v0, [I
-
     .line 20
     .line 21
-    aput v2, v1, v2
+    iget-object v0, p1, Ldg4;->c:Log4;
 
     .line 22
     .line 23
-    array-length v4, p0
-
-    .line 24
-    invoke-static {p0, v2, v1, v3, v4}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
-
-    .line 25
-    .line 26
-    .line 27
-    new-instance p0, Lxk5;
-
-    .line 28
-    .line 29
-    invoke-direct {p0, v1, v0}, Lxk5;-><init>([II)V
-
-    .line 30
-    .line 31
-    .line 32
-    return-object p0
-.end method
-
-
-# virtual methods
-.method public final a(I)Z
-    .locals 3
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    move v1, v0
-
-    .line 3
-    :goto_0
-    iget v2, p0, Lxk5;->b:I
-
-    .line 4
-    .line 5
-    if-ge v1, v2, :cond_0
-
-    .line 6
-    .line 7
-    iget-object v2, p0, Lxk5;->a:[I
-
-    .line 8
-    .line 9
-    aget v2, v2, v1
-
-    .line 10
-    .line 11
-    if-eq v2, p1, :cond_1
-
-    .line 12
-    .line 13
-    add-int/lit8 v1, v1, 0x1
-
-    .line 14
-    .line 15
-    goto :goto_0
-
-    .line 16
-    :cond_0
-    const/4 v1, -0x1
-
-    .line 17
-    :cond_1
-    if-ltz v1, :cond_2
-
-    .line 18
-    .line 19
-    const/4 p0, 0x1
-
-    .line 20
-    return p0
-
-    .line 21
-    :cond_2
-    return v0
-.end method
-
-.method public final b(I)I
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lxk5;->b:I
-
-    .line 2
-    .line 3
-    invoke-static {p1, v0}, Lyqe;->j(II)V
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object p0, p0, Lxk5;->a:[I
-
-    .line 7
-    .line 8
-    aget p0, p0, p1
-
-    .line 9
-    .line 10
-    return p0
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 5
-
-    .line 1
-    if-eq p1, p0, :cond_2
-
-    .line 2
-    .line 3
-    instance-of v0, p1, Lxk5;
-
-    .line 4
-    .line 5
-    const/4 v1, 0x0
-
-    .line 6
-    if-eqz v0, :cond_0
-
-    .line 7
-    .line 8
-    check-cast p1, Lxk5;
-
-    .line 9
-    .line 10
-    iget v0, p1, Lxk5;->b:I
-
-    .line 11
-    .line 12
-    iget v2, p0, Lxk5;->b:I
-
-    .line 13
-    .line 14
-    if-ne v2, v0, :cond_0
-
-    .line 15
-    .line 16
-    move v0, v1
-
-    .line 17
-    :goto_0
-    if-ge v0, v2, :cond_2
-
-    .line 18
-    .line 19
-    invoke-virtual {p0, v0}, Lxk5;->b(I)I
-
-    .line 20
-    .line 21
-    .line 22
-    move-result v3
-
-    .line 23
-    invoke-virtual {p1, v0}, Lxk5;->b(I)I
+    iget-object v1, v0, Log4;->e:Ljava/lang/String;
 
     .line 24
     .line 25
-    .line 26
-    move-result v4
+    if-nez v1, :cond_2
 
+    .line 26
     .line 27
-    if-eq v3, v4, :cond_1
+    invoke-virtual {p1}, Ldg4;->a()V
 
     .line 28
     .line 29
-    :cond_0
-    return v1
-
     .line 30
-    :cond_1
-    add-int/lit8 v0, v0, 0x1
+    iget-object v1, v0, Log4;->b:Ljava/lang/String;
 
     .line 31
     .line 32
-    goto :goto_0
+    const-string p1, "1:"
 
     .line 33
-    :cond_2
-    const/4 p0, 0x1
-
     .line 34
-    return p0
-.end method
+    invoke-virtual {v1, p1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
-.method public final hashCode()I
-    .locals 3
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    const/4 v1, 0x0
-
-    .line 3
-    :goto_0
-    iget v2, p0, Lxk5;->b:I
-
-    .line 4
-    .line 5
-    if-ge v1, v2, :cond_0
-
-    .line 6
-    .line 7
-    mul-int/lit8 v0, v0, 0x1f
-
-    .line 8
-    .line 9
-    iget-object v2, p0, Lxk5;->a:[I
-
-    .line 10
-    .line 11
-    aget v2, v2, v1
-
-    .line 12
-    .line 13
-    add-int/2addr v0, v2
-
-    .line 14
-    add-int/lit8 v1, v1, 0x1
-
-    .line 15
-    .line 16
-    goto :goto_0
-
-    .line 17
-    :cond_0
-    return v0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 4
-
-    .line 1
-    iget v0, p0, Lxk5;->b:I
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    const-string p0, "[]"
-
-    .line 6
-    .line 7
-    return-object p0
-
-    .line 8
-    :cond_0
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    .line 9
-    .line 10
-    mul-int/lit8 v2, v0, 0x5
-
-    .line 11
-    .line 12
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(I)V
-
-    .line 13
-    .line 14
-    .line 15
-    const/16 v2, 0x5b
-
-    .line 16
-    .line 17
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 18
-    .line 19
-    .line 20
-    iget-object p0, p0, Lxk5;->a:[I
-
-    .line 21
-    .line 22
-    const/4 v2, 0x0
-
-    .line 23
-    aget v2, p0, v2
-
-    .line 24
-    .line 25
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 26
-    .line 27
-    .line 28
-    const/4 v2, 0x1
-
-    .line 29
-    :goto_0
-    if-ge v2, v0, :cond_1
-
-    .line 30
-    .line 31
-    const-string v3, ", "
-
-    .line 32
-    .line 33
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 34
     .line 35
     .line 36
-    aget v3, p0, v2
-
     .line 37
+    move-result p1
+
     .line 38
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    if-nez p1, :cond_0
 
     .line 39
     .line 40
+    const-string p1, "2:"
+
     .line 41
-    add-int/lit8 v2, v2, 0x1
-
     .line 42
+    invoke-virtual {v1, p1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
     .line 43
-    goto :goto_0
-
     .line 44
-    :cond_1
-    const/16 p0, 0x5d
-
     .line 45
+    move-result p1
+
     .line 46
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    if-eqz p1, :cond_2
 
     .line 47
     .line 48
-    .line 49
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    :cond_0
+    const-string p1, ":"
 
+    .line 49
     .line 50
+    invoke-virtual {v1, p1}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
+
     .line 51
     .line 52
-    move-result-object p0
-
     .line 53
-    return-object p0
+    move-result-object p1
+
+    .line 54
+    array-length v0, p1
+
+    .line 55
+    const/4 v1, 0x4
+
+    .line 56
+    const/4 v2, 0x0
+
+    .line 57
+    if-ne v0, v1, :cond_1
+
+    .line 58
+    .line 59
+    const/4 v0, 0x1
+
+    .line 60
+    aget-object v1, p1, v0
+
+    .line 61
+    .line 62
+    invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
+
+    .line 63
+    .line 64
+    .line 65
+    move-result p1
+
+    .line 66
+    if-eqz p1, :cond_2
+
+    .line 67
+    .line 68
+    :cond_1
+    move-object v1, v2
+
+    .line 69
+    :cond_2
+    iput-object v1, p0, Lxk5;->b:Ljava/lang/String;
+
+    .line 70
+    .line 71
+    return-void
 .end method

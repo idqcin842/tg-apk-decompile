@@ -1,99 +1,106 @@
 package p000;
 
-import android.graphics.Bitmap;
-import android.view.TextureView;
-import android.view.ViewGroup;
-import android.widget.ImageView;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLParseException;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class xuc implements Runnable {
+public final class xuc extends kuc {
+    private int flags;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f84877a;
-
-    /* renamed from: b */
-    public final /* synthetic */ evc f84878b;
-
-    public /* synthetic */ xuc(evc evcVar, byte b) {
-        this.f84877a = b;
-        this.f84878b = evcVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "auth.sentCode";
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f84877a;
-        evc evcVar = this.f84878b;
-        switch (b) {
-            case 0:
-                avc avcVar = evcVar.f16515g0;
-                obc obcVar = evcVar.f16503a;
-                if (obcVar != null && obcVar.m17401c0()) {
-                    avcVar.m1934c((int) (obcVar.m17394S() / 1000));
-                    avcVar.f3785x = (int) (obcVar.m17391N() / 1000);
-                    avcVar.invalidate();
-                    AbstractC1097nl.m16744f3(evcVar.f16519j0, 1000L);
-                    break;
-                }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        TLObject sucVar;
+        this.flags = inputSerializedData.readInt32(z);
+        int readInt32 = inputSerializedData.readInt32(z);
+        fuc fucVar = null;
+        switch (readInt32) {
+            case -2113903484:
+                sucVar = new suc();
+                break;
+            case -1542017919:
+                sucVar = new wuc();
+                break;
+            case -1521934870:
+                sucVar = new tuc();
+                break;
+            case -1425815847:
+                sucVar = new quc();
+                break;
+            case -1284008785:
+                sucVar = new vuc();
+                break;
+            case -1073693790:
+                sucVar = new uuc();
+                break;
+            case -648651719:
+                sucVar = new ruc();
+                break;
+            case -196020837:
+                sucVar = new ouc();
+                break;
+            case 10475318:
+                sucVar = new puc();
+                break;
+            case 1035688326:
+                sucVar = new muc();
+                break;
+            case 1398007207:
+                sucVar = new nuc();
                 break;
             default:
-                avc avcVar2 = evcVar.f16515g0;
-                ImageView imageView = evcVar.f16511e;
-                TextureView textureView = evcVar.f16509d;
-                evcVar.f16504a0 = false;
-                Bitmap bitmap = evcVar.f16516h;
-                if (bitmap != null) {
-                    bitmap.recycle();
-                    evcVar.f16516h = null;
-                }
-                evcVar.f16499T = true;
-                if (imageView != null) {
-                    try {
-                        int width = textureView.getWidth();
-                        int height = textureView.getHeight();
-                        Bitmap.Config config = Bitmap.Config.ARGB_8888;
-                        Bitmap m8136a = g13.m8136a(width, height);
-                        evcVar.f16516h = m8136a;
-                        textureView.getBitmap(m8136a);
-                    } catch (Throwable th) {
-                        Bitmap bitmap2 = evcVar.f16516h;
-                        if (bitmap2 != null) {
-                            bitmap2.recycle();
-                            evcVar.f16516h = null;
-                        }
-                        f84.m7252g(th);
-                    }
-                    if (evcVar.f16516h != null) {
-                        imageView.setVisibility(0);
-                        imageView.setImageBitmap(evcVar.f16516h);
-                    } else {
-                        imageView.setImageDrawable(null);
-                    }
-                }
-                evcVar.f16501V = true;
-                evcVar.m6986n();
-                evcVar.m6987o();
-                evcVar.m6983k();
-                evcVar.m6985m();
-                ViewGroup viewGroup = (ViewGroup) avcVar2.getParent();
-                if (viewGroup != null) {
-                    viewGroup.removeView(avcVar2);
-                }
-                bvc bvcVar = evcVar.f16525w;
-                avc avcVar3 = evcVar.f16515g0;
-                boolean z = evcVar.f16501V;
-                int i = evcVar.f16517h0;
-                int i2 = evcVar.f16518i0;
-                evcVar.f16507c.getVideoRotation();
-                TextureView mo3312f = bvcVar.mo3312f(avcVar3, z, i, i2, evcVar.f16489J);
-                evcVar.f16522n = mo3312f;
-                mo3312f.setVisibility(4);
-                ViewGroup viewGroup2 = (ViewGroup) textureView.getParent();
-                if (viewGroup2 != null) {
-                    viewGroup2.removeView(textureView);
-                }
-                avcVar2.m1935d(false, false);
+                sucVar = null;
                 break;
+        }
+        this.type = (luc) TLObject.TLdeserialize("auth.SentCodeType", sucVar, inputSerializedData, readInt32, z);
+        this.phone_code_hash = inputSerializedData.readString(z);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            int readInt322 = inputSerializedData.readInt32(z);
+            switch (readInt322) {
+                case -702884114:
+                    fucVar = fuc.codeTypeMissedCall;
+                    break;
+                case 116234636:
+                    fucVar = fuc.codeTypeFragmentSms;
+                    break;
+                case 577556219:
+                    fucVar = fuc.codeTypeFlashCall;
+                    break;
+                case 1923290508:
+                    fucVar = fuc.codeTypeSms;
+                    break;
+                case 1948046307:
+                    fucVar = fuc.codeTypeCall;
+                    break;
+            }
+            if (fucVar == null) {
+                TLParseException.doThrowOrLog(inputSerializedData, "auth.CodeType", readInt322, z);
+            }
+            this.next_type = fucVar;
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.timeout = inputSerializedData.readInt32(z);
+        }
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1577067778);
+        outputSerializedData.writeInt32(this.flags);
+        this.type.serializeToStream(outputSerializedData);
+        outputSerializedData.writeString(this.phone_code_hash);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.next_type.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            outputSerializedData.writeInt32(this.timeout);
         }
     }
 }

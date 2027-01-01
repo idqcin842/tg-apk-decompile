@@ -1,27 +1,30 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class ifd {
+public final class ifd extends TLMethod {
+    public yqb channel;
+    public erb photo;
 
-    /* renamed from: a */
-    public static final a44 f29978a;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return wnc.m31181a(inputSerializedData, i, z);
+    }
 
-    /* renamed from: b */
-    public static final a44 f29979b;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "channels.editPhoto";
+    }
 
-    /* renamed from: c */
-    public static final a44[] f29980c;
-
-    static {
-        a44 a44Var = new a44("GET_CREDENTIAL", 1L);
-        f29978a = a44Var;
-        a44 a44Var2 = new a44("CREDENTIAL_REGISTRY", 1L);
-        a44 a44Var3 = new a44("CLEAR_REGISTRY", 2L);
-        a44 a44Var4 = new a44("CLEAR_CREATION_OPTIONS", 1L);
-        a44 a44Var5 = new a44("CLEAR_CREDENTIAL_STATE", 1L);
-        a44 a44Var6 = new a44("CREATE_CREDENTIAL", 3L);
-        f29979b = a44Var6;
-        f29980c = new a44[]{a44Var, a44Var2, a44Var3, a44Var4, a44Var5, a44Var6, new a44("REGISTER_CREATION_OPTIONS", 1L), new a44("REGISTER_EXPORT", 1L), new a44("IMPORT_CREDENTIALS", 1L), new a44("SIGNAL_CREDENTIAL_STATE", 1L), new a44("CLEAR_EXPORT", 1L), new a44("IMPORT_CREDENTIALS_FOR_DEVICE_SETUP", 3L), new a44("EXPORT_CREDENTIALS_TO_DEVICE_SETUP", 3L), new a44("GET_CREDENTIAL_TRANSFER_CAPABILITIES", 3L)};
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-248621111);
+        this.channel.serializeToStream(outputSerializedData);
+        this.photo.serializeToStream(outputSerializedData);
     }
 }

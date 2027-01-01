@@ -1,40 +1,63 @@
 package p000;
 
-import com.google.android.gms.tasks.TaskCompletionSource;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
+import org.telegram.tgnet.Vector;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class k2d extends g2d {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class k2d extends TLObject {
+    public ArrayList<kjb> chats;
+    public int count;
+    private int flags;
+    public boolean inexact;
+    public ArrayList<TLRPC.Message> messages;
+    public int min_date;
+    public int min_msg_id;
+    public int offset_id_offset;
+    public ArrayList<ebc> periods;
+    public ArrayList<ioc> users;
 
-    /* renamed from: h */
-    public final /* synthetic */ TaskCompletionSource f35701h;
-
-    /* renamed from: n */
-    public final /* synthetic */ g2d f35702n;
-
-    /* renamed from: r */
-    public final /* synthetic */ v0d f35703r;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public k2d(v0d v0dVar, TaskCompletionSource taskCompletionSource, TaskCompletionSource taskCompletionSource2, g2d g2dVar) {
-        super(taskCompletionSource);
-        this.f35701h = taskCompletionSource2;
-        this.f35702n = g2dVar;
-        this.f35703r = v0dVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.searchResultsCalendar";
     }
 
-    @Override // p000.g2d
-    /* renamed from: b */
-    public final void mo4436b() {
-        synchronized (this.f35703r.f74941f) {
-            v0d v0dVar = this.f35703r;
-            TaskCompletionSource taskCompletionSource = this.f35701h;
-            v0dVar.f74940e.add(taskCompletionSource);
-            taskCompletionSource.getTask().addOnCompleteListener(new mx4((Object) v0dVar, (Object) taskCompletionSource, (byte) 29));
-            if (this.f35703r.f74947l.getAndIncrement() > 0) {
-                this.f35703r.f74937b.m6107b("Already connected to the service.", new Object[0]);
-            }
-            v0d.m27249b(this.f35703r, this.f35702n);
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.inexact = TLObject.hasFlag(readInt32, 1);
+        this.count = inputSerializedData.readInt32(z);
+        this.min_date = inputSerializedData.readInt32(z);
+        this.min_msg_id = inputSerializedData.readInt32(z);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.offset_id_offset = inputSerializedData.readInt32(z);
         }
+        this.periods = Vector.deserialize(inputSerializedData, new vyc((byte) 14), z);
+        this.messages = Vector.deserialize(inputSerializedData, new r1e((byte) 4), z);
+        this.chats = Vector.deserialize(inputSerializedData, new wod((byte) 24), z);
+        this.users = Vector.deserialize(inputSerializedData, new wod((byte) 17), z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(343859772);
+        int flag = TLObject.setFlag(this.flags, 1, this.inexact);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeInt32(this.count);
+        outputSerializedData.writeInt32(this.min_date);
+        outputSerializedData.writeInt32(this.min_msg_id);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            outputSerializedData.writeInt32(this.offset_id_offset);
+        }
+        Vector.serialize(outputSerializedData, this.periods);
+        Vector.serialize(outputSerializedData, this.messages);
+        Vector.serialize(outputSerializedData, this.chats);
+        Vector.serialize(outputSerializedData, this.users);
     }
 }

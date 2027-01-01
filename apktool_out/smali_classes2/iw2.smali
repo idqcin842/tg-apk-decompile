@@ -1,31 +1,31 @@
 .class public final synthetic Liw2;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic E:[Z
+.field public final synthetic H:[Z
 
-.field public final synthetic F:Lv8c;
+.field public final synthetic I:Ltwe;
 
-.field public final synthetic G:Llu0;
+.field public final synthetic J:Lbv0;
 
-.field public final synthetic H:Lje;
+.field public final synthetic K:Lgw2;
 
-.field public final synthetic I:Lckb;
+.field public final synthetic L:Ls7e;
 
-.field public final synthetic J:Lqhb;
+.field public final synthetic M:Lf5e;
 
-.field public final synthetic K:Landroid/content/Context;
+.field public final synthetic N:Landroid/content/Context;
 
 .field public final synthetic a:[Z
 
 .field public final synthetic b:[I
 
-.field public final synthetic c:Lip3;
+.field public final synthetic c:Lwq3;
 
 .field public final synthetic d:Ljava/util/TreeSet;
 
@@ -33,23 +33,23 @@
 
 .field public final synthetic f:Lhw2;
 
-.field public final synthetic h:Lip3;
+.field public final synthetic h:Lwq3;
 
 .field public final synthetic n:[I
 
-.field public final synthetic r:Ldl6;
+.field public final synthetic r:Lbn6;
 
-.field public final synthetic s:La21;
+.field public final synthetic s:Ls21;
 
 .field public final synthetic w:Z
 
 .field public final synthetic x:I
 
-.field public final synthetic y:Lorg/telegram/tgnet/TLRPC$User;
+.field public final synthetic y:Lioc;
 
 
 # direct methods
-.method public synthetic constructor <init>([Z[ILip3;Ljava/util/TreeSet;[Ljava/lang/String;Lhw2;Lip3;[ILdl6;La21;ZILorg/telegram/tgnet/TLRPC$User;[ZLv8c;Llu0;Lje;Lckb;Lqhb;Landroid/content/Context;)V
+.method public synthetic constructor <init>([Z[ILwq3;Ljava/util/TreeSet;[Ljava/lang/String;Lhw2;Lwq3;[ILbn6;Ls21;ZILioc;[ZLtwe;Lbv0;Lgw2;Ls7e;Lf5e;Landroid/content/Context;)V
     .locals 0
 
     .line 1
@@ -59,7 +59,7 @@
 
     iput-object p2, p0, Liw2;->b:[I
 
-    iput-object p3, p0, Liw2;->c:Lip3;
+    iput-object p3, p0, Liw2;->c:Lwq3;
 
     iput-object p4, p0, Liw2;->d:Ljava/util/TreeSet;
 
@@ -67,43 +67,43 @@
 
     iput-object p6, p0, Liw2;->f:Lhw2;
 
-    iput-object p7, p0, Liw2;->h:Lip3;
+    iput-object p7, p0, Liw2;->h:Lwq3;
 
     iput-object p8, p0, Liw2;->n:[I
 
-    iput-object p9, p0, Liw2;->r:Ldl6;
+    iput-object p9, p0, Liw2;->r:Lbn6;
 
-    iput-object p10, p0, Liw2;->s:La21;
+    iput-object p10, p0, Liw2;->s:Ls21;
 
     iput-boolean p11, p0, Liw2;->w:Z
 
     iput p12, p0, Liw2;->x:I
 
-    iput-object p13, p0, Liw2;->y:Lorg/telegram/tgnet/TLRPC$User;
+    iput-object p13, p0, Liw2;->y:Lioc;
 
-    iput-object p14, p0, Liw2;->E:[Z
+    iput-object p14, p0, Liw2;->H:[Z
 
-    iput-object p15, p0, Liw2;->F:Lv8c;
+    iput-object p15, p0, Liw2;->I:Ltwe;
 
     move-object/from16 p1, p16
 
-    iput-object p1, p0, Liw2;->G:Llu0;
+    iput-object p1, p0, Liw2;->J:Lbv0;
 
     move-object/from16 p1, p17
 
-    iput-object p1, p0, Liw2;->H:Lje;
+    iput-object p1, p0, Liw2;->K:Lgw2;
 
     move-object/from16 p1, p18
 
-    iput-object p1, p0, Liw2;->I:Lckb;
+    iput-object p1, p0, Liw2;->L:Ls7e;
 
     move-object/from16 p1, p19
 
-    iput-object p1, p0, Liw2;->J:Lqhb;
+    iput-object p1, p0, Liw2;->M:Lf5e;
 
     move-object/from16 p1, p20
 
-    iput-object p1, p0, Liw2;->K:Landroid/content/Context;
+    iput-object p1, p0, Liw2;->N:Landroid/content/Context;
 
     return-void
 .end method
@@ -118,11 +118,11 @@
 
     .line 2
     .line 3
-    iget-object v4, v0, Liw2;->h:Lip3;
+    iget-object v4, v0, Liw2;->h:Lwq3;
 
     .line 4
     .line 5
-    iget-object v1, v4, Lip3;->d:Lhp3;
+    iget-object v1, v4, Lwq3;->d:Lvq3;
 
     .line 6
     .line 7
@@ -159,11 +159,11 @@
     move-object v6, v5
 
     .line 22
-    iget-object v5, v0, Liw2;->c:Lip3;
+    iget-object v5, v0, Liw2;->c:Lwq3;
 
     .line 23
     .line 24
-    invoke-virtual {v5}, Lip3;->getText()Ljava/lang/CharSequence;
+    invoke-virtual {v5}, Lwq3;->getText()Ljava/lang/CharSequence;
 
     .line 25
     .line 26
@@ -179,7 +179,7 @@
     move-result-object v7
 
     .line 32
-    invoke-static {v7}, Lxf4;->r(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v7}, Lhb4;->t(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 33
     .line 34
@@ -328,7 +328,7 @@
     const/4 v1, 0x0
 
     .line 104
-    invoke-static {v0, v4, v1}, Lnl;->C3(FLandroid/view/View;Ljava/lang/Runnable;)V
+    invoke-static {v0, v4, v1}, Lgm;->F3(FLandroid/view/View;Ljava/lang/Runnable;)V
 
     .line 105
     .line 106
@@ -337,11 +337,11 @@
 
     .line 108
     :cond_3
-    iget-object v8, v0, Liw2;->r:Ldl6;
+    iget-object v8, v0, Liw2;->r:Lbn6;
 
     .line 109
     .line 110
-    invoke-virtual {v8}, Ldl6;->run()V
+    invoke-virtual {v8}, Lbn6;->run()V
 
     .line 111
     .line 112
@@ -349,16 +349,16 @@
     const/4 v8, 0x1
 
     .line 114
-    iget-object v10, v0, Liw2;->s:La21;
+    iget-object v10, v0, Liw2;->s:Ls21;
 
     .line 115
     .line 116
-    invoke-virtual {v10, v8}, La21;->setLoading(Z)V
+    invoke-virtual {v10, v8}, Ls21;->setLoading(Z)V
 
     .line 117
     .line 118
     .line 119
-    invoke-virtual {v10, v3}, La21;->setEnabled(Z)V
+    invoke-virtual {v10, v3}, Ls21;->setEnabled(Z)V
 
     .line 120
     .line 121
@@ -368,7 +368,7 @@
     .line 123
     .line 124
     .line 125
-    iget-object v1, v5, Lip3;->d:Lhp3;
+    iget-object v1, v5, Lwq3;->d:Lvq3;
 
     .line 126
     .line 127
@@ -380,11 +380,11 @@
     move-object v1, v10
 
     .line 131
-    new-instance v10, Lorg/telegram/tgnet/tl/TL_bots$createBot;
+    new-instance v10, Lbed;
 
     .line 132
     .line 133
-    invoke-direct {v10}, Lorg/telegram/tgnet/tl/TL_bots$createBot;-><init>()V
+    invoke-direct {v10}, Lorg/telegram/tgnet/TLMethod;-><init>()V
 
     .line 134
     .line 135
@@ -393,7 +393,7 @@
 
     .line 137
     .line 138
-    iput-boolean v8, v10, Lorg/telegram/tgnet/tl/TL_bots$createBot;->via_deeplink:Z
+    iput-boolean v8, v10, Lbed;->via_deeplink:Z
 
     .line 139
     .line 140
@@ -401,11 +401,11 @@
 
     .line 141
     .line 142
-    iput-object v8, v10, Lorg/telegram/tgnet/tl/TL_bots$createBot;->username:Ljava/lang/String;
+    iput-object v8, v10, Lbed;->username:Ljava/lang/String;
 
     .line 143
     .line 144
-    iput-object v7, v10, Lorg/telegram/tgnet/tl/TL_bots$createBot;->name:Ljava/lang/String;
+    iput-object v7, v10, Lbed;->name:Ljava/lang/String;
 
     .line 145
     .line 146
@@ -413,7 +413,7 @@
 
     .line 147
     .line 148
-    invoke-static {v7}, Ld97;->s1(I)Ld97;
+    invoke-static {v7}, Lra7;->w1(I)Lra7;
 
     .line 149
     .line 150
@@ -421,11 +421,11 @@
     move-result-object v8
 
     .line 152
-    iget-object v12, v0, Liw2;->y:Lorg/telegram/tgnet/TLRPC$User;
+    iget-object v12, v0, Liw2;->y:Lioc;
 
     .line 153
     .line 154
-    invoke-virtual {v8, v12}, Ld97;->q1(Lorg/telegram/tgnet/TLRPC$User;)Lorg/telegram/tgnet/TLRPC$InputUser;
+    invoke-virtual {v8, v12}, Lra7;->u1(Lioc;)Lsxb;
 
     .line 155
     .line 156
@@ -433,7 +433,7 @@
     move-result-object v8
 
     .line 158
-    iput-object v8, v10, Lorg/telegram/tgnet/tl/TL_bots$createBot;->manager_id:Lorg/telegram/tgnet/TLRPC$InputUser;
+    iput-object v8, v10, Lbed;->manager_id:Lsxb;
 
     .line 159
     .line 160
@@ -445,11 +445,11 @@
     move-result-object v8
 
     .line 164
-    new-instance v13, Loc;
+    new-instance v13, Lhc;
 
     .line 165
     .line 166
-    invoke-direct {v13, v3}, Loc;-><init>(B)V
+    invoke-direct {v13, v3}, Lhc;-><init>(B)V
 
     .line 167
     .line 168
@@ -468,7 +468,7 @@
     move-object v1, v6
 
     .line 175
-    iget-object v6, v0, Liw2;->E:[Z
+    iget-object v6, v0, Liw2;->H:[Z
 
     .line 176
     .line 177
@@ -476,7 +476,7 @@
 
     .line 178
     .line 179
-    iget-object v8, v0, Liw2;->F:Lv8c;
+    iget-object v8, v0, Liw2;->I:Ltwe;
 
     .line 180
     .line 181
@@ -488,7 +488,7 @@
 
     .line 184
     .line 185
-    iget-object v9, v0, Liw2;->G:Llu0;
+    iget-object v9, v0, Liw2;->J:Lbv0;
 
     .line 186
     .line 187
@@ -500,7 +500,7 @@
 
     .line 190
     .line 191
-    iget-object v12, v0, Liw2;->H:Lje;
+    iget-object v12, v0, Liw2;->K:Lgw2;
 
     .line 192
     .line 193
@@ -508,7 +508,7 @@
 
     .line 194
     .line 195
-    iget-object v13, v0, Liw2;->I:Lckb;
+    iget-object v13, v0, Liw2;->L:Ls7e;
 
     .line 196
     .line 197
@@ -516,11 +516,11 @@
 
     .line 198
     .line 199
-    iget-object v15, v0, Liw2;->J:Lqhb;
+    iget-object v15, v0, Liw2;->M:Lf5e;
 
     .line 200
     .line 201
-    iget-object v0, v0, Liw2;->K:Landroid/content/Context;
+    iget-object v0, v0, Liw2;->N:Landroid/content/Context;
 
     .line 202
     .line 203
@@ -540,7 +540,7 @@
 
     .line 210
     .line 211
-    invoke-direct/range {v0 .. v18}, Ldw2;-><init>([Z[ILa21;Lip3;Lip3;[ZILv8c;Llu0;Lorg/telegram/tgnet/tl/TL_bots$createBot;Ljava/util/TreeSet;Lje;Lckb;[Ljava/lang/String;Lqhb;[ILandroid/content/Context;Lorg/telegram/tgnet/TLRPC$User;)V
+    invoke-direct/range {v0 .. v18}, Ldw2;-><init>([Z[ILs21;Lwq3;Lwq3;[ZILtwe;Lbv0;Lbed;Ljava/util/TreeSet;Lgw2;Ls7e;[Ljava/lang/String;Lf5e;[ILandroid/content/Context;Lioc;)V
 
     .line 212
     .line 213
@@ -557,7 +557,7 @@
 
     .line 219
     .line 220
-    invoke-virtual {v3, v10, v4, v0, v1}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequestTyped(Lorg/telegram/tgnet/TLMethod;Ljava/util/concurrent/Executor;Lo8c;I)I
+    invoke-virtual {v3, v10, v4, v0, v1}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequestTyped(Lorg/telegram/tgnet/TLMethod;Ljava/util/concurrent/Executor;Lmwe;I)I
 
     .line 221
     .line 222

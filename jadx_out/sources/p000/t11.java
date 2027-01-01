@@ -1,107 +1,164 @@
 package p000;
 
-import android.animation.ValueAnimator;
-import android.view.View;
-import android.view.animation.OvershootInterpolator;
+import android.app.Activity;
+import android.content.Context;
+import java.util.WeakHashMap;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public class t11 {
+public final class t11 extends ny1 {
 
-    /* renamed from: a */
-    public View f68982a;
+    /* renamed from: Q4 */
+    public final /* synthetic */ byte f70891Q4;
 
-    /* renamed from: b */
-    public final float f68983b;
+    /* renamed from: R4 */
+    public final /* synthetic */ Object f70892R4;
 
-    /* renamed from: c */
-    public final float f68984c;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public t11(Context context, AbstractC1224e abstractC1224e, s7e s7eVar, fl1 fl1Var) {
+        super(context, abstractC1224e, false, false, true, s7eVar);
+        this.f70891Q4 = (byte) 2;
+        this.f70892R4 = fl1Var;
+    }
 
+    @Override // p000.ny1, p000.AbstractDialogC1590tz
     /* renamed from: d */
-    public final float f68985d;
-
-    /* renamed from: e */
-    public byte f68986e;
-
-    /* renamed from: f */
-    public Runnable f68987f;
-
-    /* renamed from: g */
-    public ValueAnimator f68988g;
-
-    /* renamed from: h */
-    public final float f68989h;
-
-    /* renamed from: i */
-    public boolean f68990i;
-
-    /* renamed from: j */
-    public float f68991j;
-
-    public t11(pu7 pu7Var) {
-        this.f68986e = (byte) 0;
-        this.f68989h = 1.0f;
-        this.f68982a = pu7Var;
-        this.f68983b = 1.5f;
-        this.f68984c = 1.0f;
-        this.f68985d = 2.0f;
-    }
-
-    /* renamed from: a */
-    public final float m25399a(float f) {
-        return xf4.m30595z(1.0f, this.f68991j, f, 1.0f - f) * this.f68989h;
-    }
-
-    /* renamed from: b */
-    public void mo14854b() {
-        View view = this.f68982a;
-        if (view != null) {
-            view.invalidate();
-        }
-        Runnable runnable = this.f68987f;
-        if (runnable != null) {
-            runnable.run();
-        }
-    }
-
-    /* renamed from: c */
-    public final void m25400c(boolean z) {
-        if (this.f68990i != z) {
-            this.f68990i = z;
-            ValueAnimator valueAnimator = this.f68988g;
-            this.f68988g = null;
-            if (valueAnimator != null) {
-                valueAnimator.cancel();
-            }
-            ValueAnimator ofFloat = ValueAnimator.ofFloat(this.f68991j, z ? 1.0f : 0.0f);
-            this.f68988g = ofFloat;
-            ofFloat.addUpdateListener(new C0339g0(this, (byte) 23));
-            this.f68988g.addListener(new C1752y7((byte) 9, (Object) this, z));
-            boolean z2 = this.f68990i;
-            ValueAnimator valueAnimator2 = this.f68988g;
-            if (z2) {
-                valueAnimator2.setInterpolator(d03.f10808f);
-                this.f68988g.setDuration((long) (this.f68983b * 60.0f));
-                this.f68988g.setStartDelay(0L);
-            } else {
-                valueAnimator2.setInterpolator(new OvershootInterpolator(this.f68985d));
-                this.f68988g.setDuration((long) (this.f68984c * 350.0f));
-                this.f68988g.setStartDelay(this.f68986e);
-            }
-            this.f68988g.start();
+    public final void mo18142d() {
+        int i;
+        int i2;
+        byte b = this.f70891Q4;
+        Object obj = this.f70892R4;
+        switch (b) {
+            case 0:
+                u11 u11Var = (u11) obj;
+                t11 t11Var = u11Var.f74007P;
+                if (t11Var != null && t11Var.isShowing()) {
+                    Activity parentActivity = u11Var.getParentActivity();
+                    i = ((AbstractC1224e) u11Var).classGuid;
+                    AbstractC0361gm.m8870a3(parentActivity, i);
+                }
+                super.mo18142d();
+                break;
+            case 1:
+                pr1 pr1Var = (pr1) obj;
+                t11 t11Var2 = pr1Var.f60513c2;
+                if (t11Var2 != null && (t11Var2.isShowing() || this.f48578G1)) {
+                    Activity parentActivity2 = pr1Var.getParentActivity();
+                    i2 = ((AbstractC1224e) pr1Var).classGuid;
+                    AbstractC0361gm.m8870a3(parentActivity2, i2);
+                }
+                super.mo18142d();
+                pr1Var.m23956ta(false, true);
+                hq1 hq1Var = pr1Var.f60713q1;
+                if (hq1Var != null) {
+                    WeakHashMap weakHashMap = u2f.f74178a;
+                    k2f.m13969c(hq1Var);
+                    break;
+                }
+                break;
+            case 2:
+                super.mo18142d();
+                fl1 fl1Var = (fl1) obj;
+                if (fl1Var != null) {
+                    fl1Var.run();
+                    break;
+                }
+                break;
+            default:
+                super.mo18142d();
+                break;
         }
     }
 
-    public t11(View view, float f, float f2) {
-        this.f68986e = (byte) 0;
-        this.f68989h = 1.0f;
-        this.f68982a = view;
-        this.f68984c = f;
-        this.f68983b = f;
-        this.f68985d = f2;
+    @Override // p000.AbstractDialogC1590tz
+    /* renamed from: p */
+    public final void mo27419p() {
+        int i;
+        int i2;
+        jo1 jo1Var;
+        byte b = this.f70891Q4;
+        Object obj = this.f70892R4;
+        switch (b) {
+            case 0:
+                u11 u11Var = (u11) obj;
+                t11 t11Var = u11Var.f74007P;
+                if (t11Var != null) {
+                    t11Var.m28337u(false, false);
+                }
+                t11 t11Var2 = u11Var.f74007P;
+                if (t11Var2 != null && t11Var2.isShowing()) {
+                    Activity parentActivity = u11Var.getParentActivity();
+                    i = ((AbstractC1224e) u11Var).classGuid;
+                    AbstractC0361gm.m8870a3(parentActivity, i);
+                    break;
+                }
+                break;
+            case 1:
+                pr1 pr1Var = (pr1) obj;
+                boolean z = this.f48578G1;
+                boolean mo2928Y = this.f48598K1.mo2928Y();
+                if (!mo2928Y) {
+                    pr1Var.f60426W3 = false;
+                    jo1 jo1Var2 = pr1Var.f60541e0;
+                    if (jo1Var2 != null) {
+                        if (!z) {
+                            jo1Var2.m19892W();
+                        }
+                        if (pr1Var.f60541e0.getEditField() != null) {
+                            pr1Var.f60541e0.getEditField().clearFocus();
+                        }
+                    }
+                }
+                if (!z) {
+                    t11 t11Var3 = pr1Var.f60513c2;
+                    if (t11Var3 != null) {
+                        t11Var3.m28337u(false, false);
+                    }
+                    if (mo2928Y && (jo1Var = pr1Var.f60541e0) != null && jo1Var.getEditField() != null) {
+                        pr1Var.f60541e0.getEditField().requestFocus();
+                    }
+                    t11 t11Var4 = pr1Var.f60513c2;
+                    if (t11Var4 != null && t11Var4.isShowing()) {
+                        Activity parentActivity2 = pr1Var.getParentActivity();
+                        i2 = ((AbstractC1224e) pr1Var).classGuid;
+                        AbstractC0361gm.m8870a3(parentActivity2, i2);
+                    }
+                    pr1Var.m23956ta(false, false);
+                    hq1 hq1Var = pr1Var.f60713q1;
+                    if (hq1Var != null) {
+                        WeakHashMap weakHashMap = u2f.f74178a;
+                        k2f.m13969c(hq1Var);
+                        break;
+                    }
+                }
+                break;
+            case 3:
+                d68 d68Var = (d68) obj;
+                t11 t11Var5 = d68Var.f11201m2;
+                if (t11Var5 != null) {
+                    t11Var5.m28337u(false, false);
+                }
+                w48 w48Var = d68Var.f11086F1;
+                if (w48Var != null && w48Var.getEditField() != null) {
+                    d68Var.f11086F1.getEditField().requestFocus();
+                    break;
+                }
+                break;
+        }
     }
 
-    public t11(View view) {
-        this(view, 1.0f, 5.0f);
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ t11(AbstractC1224e abstractC1224e, Activity activity, AbstractC1224e abstractC1224e2, s7e s7eVar, byte b) {
+        super(activity, abstractC1224e2, false, false, true, s7eVar);
+        this.f70891Q4 = b;
+        this.f70892R4 = abstractC1224e;
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public t11(d68 d68Var, Context context, r13 r13Var) {
+        super(context, null, false, false, true, r13Var);
+        this.f70891Q4 = (byte) 3;
+        this.f70892R4 = d68Var;
     }
 }

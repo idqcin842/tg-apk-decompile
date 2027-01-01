@@ -1,39 +1,64 @@
 package p000;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-import java.util.Arrays;
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.Vector;
+import org.telegram.tgnet.p005tl.TL_stories;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class o6d extends AbstractC0005a4 {
-    public static final Parcelable.Creator<o6d> CREATOR = new pad(16);
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class o6d extends TLObject {
+    public ArrayList<kjb> chats;
+    public int count;
+    private int flags;
+    public ArrayList<Integer> pinned_to_top;
+    public ArrayList<TL_stories.StoryItem> stories;
+    public ArrayList<ioc> users;
 
     /* renamed from: a */
-    public final String f48014a;
-
-    public o6d(String str) {
-        this.f48014a = str;
-    }
-
-    public final boolean equals(Object obj) {
-        if (obj == this) {
-            return true;
+    public static o6d m18342a(InputSerializedData inputSerializedData, int i, boolean z) {
+        o6d o6dVar;
+        if (1673780490 != i) {
+            o6dVar = null;
+        } else {
+            o6dVar = new o6d();
+            o6dVar.stories = new ArrayList<>();
+            o6dVar.pinned_to_top = new ArrayList<>();
+            o6dVar.chats = new ArrayList<>();
+            o6dVar.users = new ArrayList<>();
         }
-        if (obj instanceof o6d) {
-            return pa1.m21613d(this.f48014a, ((o6d) obj).f48014a);
+        return (o6d) TLObject.TLdeserialize("stories.stories", o6dVar, inputSerializedData, i, z);
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "stories.stories";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        this.flags = inputSerializedData.readInt32(z);
+        this.count = inputSerializedData.readInt32(z);
+        this.stories = Vector.deserialize(inputSerializedData, new t1e((byte) 0), z);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.pinned_to_top = Vector.deserializeInt(inputSerializedData, z);
         }
-        return false;
+        this.chats = Vector.deserialize(inputSerializedData, new wod((byte) 24), z);
+        this.users = Vector.deserialize(inputSerializedData, new wod((byte) 17), z);
     }
 
-    public final int hashCode() {
-        return Arrays.hashCode(new Object[]{this.f48014a});
-    }
-
-    @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i) {
-        int m29788r = wse.m29788r(parcel, 20293);
-        wse.m29782l(parcel, 2, this.f48014a);
-        wse.m29789s(parcel, m29788r);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1673780490);
+        outputSerializedData.writeInt32(this.flags);
+        outputSerializedData.writeInt32(this.count);
+        Vector.serialize(outputSerializedData, this.stories);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            Vector.serializeInt(outputSerializedData, this.pinned_to_top);
+        }
+        Vector.serialize(outputSerializedData, this.chats);
+        Vector.serialize(outputSerializedData, this.users);
     }
 }

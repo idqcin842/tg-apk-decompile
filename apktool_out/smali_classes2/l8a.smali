@@ -1,147 +1,123 @@
-.class public final synthetic Ll8a;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/view/View$OnClickListener;
+.class public final Ll8a;
+.super Lorg/telegram/ui/Components/UndoView;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
-
-.field public final synthetic b:Lhp8;
+.field public final synthetic n0:Lorg/telegram/ui/SessionsActivity;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lhp8;B)V
+.method public constructor <init>(Lorg/telegram/ui/SessionsActivity;Landroid/content/Context;)V
     .locals 0
 
     .line 1
-    iput-byte p2, p0, Ll8a;->a:B
+    iput-object p1, p0, Ll8a;->n0:Lorg/telegram/ui/SessionsActivity;
 
     .line 2
     .line 3
-    iput-object p1, p0, Ll8a;->b:Lhp8;
+    invoke-direct {p0, p2}, Lorg/telegram/ui/Components/UndoView;-><init>(Landroid/content/Context;)V
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 6
-    .line 7
-    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 2
+.method public final d(IZ)V
+    .locals 5
 
     .line 1
-    iget-byte p1, p0, Ll8a;->a:B
+    if-nez p2, :cond_0
 
     .line 2
     .line 3
-    iget-object p0, p0, Ll8a;->b:Lhp8;
+    invoke-virtual {p0}, Lorg/telegram/ui/Components/UndoView;->getCurrentInfoObject()Ljava/lang/Object;
 
     .line 4
     .line 5
-    packed-switch p1, :pswitch_data_0
-
     .line 6
+    move-result-object v0
+
     .line 7
+    if-eqz v0, :cond_0
+
     .line 8
-    iget p1, p0, Lm8a;->e:I
-
     .line 9
-    .line 10
-    iget-object p0, p0, Lhp8;->h:Lip8;
+    invoke-virtual {p0}, Lorg/telegram/ui/Components/UndoView;->getCurrentInfoObject()Ljava/lang/Object;
 
+    .line 10
     .line 11
     .line 12
-    iget-object p0, p0, Lip8;->f:Lorg/telegram/ui/ProfileActivity;
+    move-result-object v0
 
     .line 13
+    check-cast v0, Lreb;
+
     .line 14
-    if-nez p1, :cond_0
-
     .line 15
+    new-instance v1, Load;
+
     .line 16
-    new-instance p1, Lu8;
-
     .line 17
+    invoke-direct {v1}, Lorg/telegram/tgnet/TLMethod;-><init>()V
+
     .line 18
-    const/4 v0, 0x3
-
     .line 19
-    invoke-direct {p1, v0}, Lu8;-><init>(I)V
-
     .line 20
+    iget-wide v2, v0, Lreb;->hash:J
+
     .line 21
     .line 22
-    invoke-virtual {p0, p1}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
+    iput-wide v2, v1, Load;->hash:J
 
     .line 23
     .line 24
-    .line 25
-    goto :goto_0
+    iget-object v2, p0, Ll8a;->n0:Lorg/telegram/ui/SessionsActivity;
 
+    .line 25
     .line 26
-    :cond_0
-    new-instance p1, Lt3c;
+    invoke-static {v2}, Lorg/telegram/ui/SessionsActivity;->i0(Lorg/telegram/ui/SessionsActivity;)I
 
     .line 27
     .line 28
-    const/16 v0, 0x8
-
     .line 29
+    move-result v2
+
     .line 30
-    const/4 v1, 0x0
+    invoke-static {v2}, Lorg/telegram/tgnet/ConnectionsManager;->getInstance(I)Lorg/telegram/tgnet/ConnectionsManager;
 
     .line 31
-    invoke-direct {p1, v0, v1}, Lt3c;-><init>(ILorg/telegram/tgnet/tl/TL_account$Password;)V
-
     .line 32
     .line 33
+    move-result-object v2
+
     .line 34
-    invoke-virtual {p0, p1}, Lorg/telegram/ui/ActionBar/e;->presentFragment(Lorg/telegram/ui/ActionBar/e;)Z
+    new-instance v3, Lo87;
 
     .line 35
     .line 36
-    .line 37
-    :goto_0
-    return-void
+    const/16 v4, 0x19
 
+    .line 37
     .line 38
-    :pswitch_0
-    iget p1, p0, Lm8a;->e:I
+    invoke-direct {v3, p0, v0, v4}, Lo87;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 39
     .line 40
-    new-instance v0, Lqa7;
-
     .line 41
-    .line 42
-    const/16 v1, 0xc
+    invoke-virtual {v2, v1, v3}, Lorg/telegram/tgnet/ConnectionsManager;->sendRequest(Lorg/telegram/tgnet/TLMethod;Lorg/telegram/tgnet/RequestDelegate;)I
 
+    .line 42
     .line 43
     .line 44
-    invoke-direct {v0, p0, p1, v1}, Lqa7;-><init>(Ljava/lang/Object;IB)V
+    :cond_0
+    invoke-super {p0, p1, p2}, Lorg/telegram/ui/Components/UndoView;->d(IZ)V
 
     .line 45
     .line 46
     .line 47
-    invoke-static {v0}, Lnl;->e3(Ljava/lang/Runnable;)V
-
-    .line 48
-    .line 49
-    .line 50
     return-void
-
-    .line 51
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

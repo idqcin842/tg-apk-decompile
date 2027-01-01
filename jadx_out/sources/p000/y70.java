@@ -1,41 +1,24 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class y70 {
+public final class y70 implements jq7 {
 
     /* renamed from: a */
-    public final long f86207a;
+    public static final y70 f88654a = new y70();
 
     /* renamed from: b */
-    public final g80 f86208b;
+    public static final m84 f88655b = new m84("logSource", AbstractC0409hx.m11235p(AbstractC0409hx.m11234o(rv8.class, new C0300ez(1))));
 
     /* renamed from: c */
-    public final o70 f86209c;
+    public static final m84 f88656c = new m84("logEventDropped", AbstractC0409hx.m11235p(AbstractC0409hx.m11234o(rv8.class, new C0300ez(2))));
 
-    public y70(long j, g80 g80Var, o70 o70Var) {
-        this.f86207a = j;
-        this.f86208b = g80Var;
-        this.f86209c = o70Var;
-    }
-
-    public final boolean equals(Object obj) {
-        if (obj == this) {
-            return true;
-        }
-        if (!(obj instanceof y70)) {
-            return false;
-        }
-        y70 y70Var = (y70) obj;
-        return this.f86207a == y70Var.f86207a && this.f86208b.equals(y70Var.f86208b) && this.f86209c.equals(y70Var.f86209c);
-    }
-
-    public final int hashCode() {
-        long j = this.f86207a;
-        return ((((((int) ((j >>> 32) ^ j)) ^ 1000003) * 1000003) ^ this.f86208b.hashCode()) * 1000003) ^ this.f86209c.hashCode();
-    }
-
-    public final String toString() {
-        return "PersistedEvent{id=" + this.f86207a + ", transportContext=" + this.f86208b + ", event=" + this.f86209c + "}";
+    @Override // p000.zz3
+    /* renamed from: a */
+    public final void mo141a(Object obj, Object obj2) {
+        nc6 nc6Var = (nc6) obj;
+        kq7 kq7Var = (kq7) obj2;
+        kq7Var.mo1799a(f88655b, nc6Var.f46603a);
+        kq7Var.mo1799a(f88656c, nc6Var.f46604b);
     }
 }

@@ -1,460 +1,620 @@
-.class public final synthetic Lqm6;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.class public final Lqm6;
+.super Landroid/os/Binder;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Lfj5;
 
 
 # instance fields
-.field public final synthetic a:Lho6;
-
-.field public final synthetic b:I
-
-.field public final synthetic c:Lzd6;
-
-.field public final synthetic d:Ljava/util/HashMap;
-
-.field public final synthetic e:Ljava/util/ArrayList;
-
-.field public final synthetic f:J
-
-.field public final synthetic h:I
-
-.field public final synthetic n:Lzd6;
-
-.field public final synthetic r:Ljava/util/HashMap;
-
-.field public final synthetic s:Lzd6;
-
-.field public final synthetic w:Ljava/lang/Runnable;
+.field public final a:Ljava/lang/ref/WeakReference;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lho6;ILzd6;Ljava/util/HashMap;Ljava/util/ArrayList;JILzd6;Ljava/util/HashMap;Lzd6;Ljava/lang/Runnable;)V
-    .locals 0
+.method public constructor <init>(Lqs6;)V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Landroid/os/Binder;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lqm6;->a:Lho6;
+    const-string v0, "android.support.v4.media.session.IMediaControllerCallback"
 
     .line 5
     .line 6
-    iput p2, p0, Lqm6;->b:I
+    invoke-virtual {p0, p0, v0}, Landroid/os/Binder;->attachInterface(Landroid/os/IInterface;Ljava/lang/String;)V
 
     .line 7
     .line 8
-    iput-object p3, p0, Lqm6;->c:Lzd6;
-
     .line 9
+    new-instance v0, Ljava/lang/ref/WeakReference;
+
     .line 10
-    iput-object p4, p0, Lqm6;->d:Ljava/util/HashMap;
-
     .line 11
-    .line 12
-    iput-object p5, p0, Lqm6;->e:Ljava/util/ArrayList;
+    invoke-direct {v0, p1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
 
+    .line 12
     .line 13
     .line 14
-    iput-wide p6, p0, Lqm6;->f:J
+    iput-object v0, p0, Lqm6;->a:Ljava/lang/ref/WeakReference;
 
     .line 15
     .line 16
-    iput p8, p0, Lqm6;->h:I
-
-    .line 17
-    .line 18
-    iput-object p9, p0, Lqm6;->n:Lzd6;
-
-    .line 19
-    .line 20
-    iput-object p10, p0, Lqm6;->r:Ljava/util/HashMap;
-
-    .line 21
-    .line 22
-    iput-object p11, p0, Lqm6;->s:Lzd6;
-
-    .line 23
-    .line 24
-    iput-object p12, p0, Lqm6;->w:Ljava/lang/Runnable;
-
-    .line 25
-    .line 26
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 15
+.method public final N(Landroid/support/v4/media/session/PlaybackStateCompat;)V
+    .locals 2
 
     .line 1
-    iget-object v0, p0, Lqm6;->a:Lho6;
+    iget-object p0, p0, Lqm6;->a:Ljava/lang/ref/WeakReference;
 
     .line 2
     .line 3
-    iget-object v1, v0, Lho6;->K:Lzd6;
+    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
 
     .line 4
     .line 5
-    iget-object v2, v0, Lho6;->O:Lj$/util/concurrent/ConcurrentHashMap;
-
     .line 6
+    move-result-object p0
+
     .line 7
-    iget-object v3, v0, Lho6;->J:Lzd6;
+    check-cast p0, Lqs6;
 
     .line 8
     .line 9
-    iget-object v4, v0, Lho6;->H:[Ljava/util/ArrayList;
+    if-eqz p0, :cond_0
 
     .line 10
     .line 11
-    const/4 v5, 0x0
+    const/4 v0, 0x2
 
     .line 12
-    move v6, v5
+    const/4 v1, 0x0
 
     .line 13
-    :goto_0
-    iget v7, p0, Lqm6;->b:I
+    invoke-virtual {p0, v0, p1, v1}, Lqs6;->e(ILjava/lang/Object;Landroid/os/Bundle;)V
 
     .line 14
     .line 15
-    aget-object v8, v4, v7
+    .line 16
+    :cond_0
+    return-void
+.end method
+
+.method public final asBinder()Landroid/os/IBinder;
+    .locals 0
+
+    .line 1
+    return-object p0
+.end method
+
+.method public final g(I)V
+    .locals 2
+
+    .line 1
+    iget-object p0, p0, Lqm6;->a:Ljava/lang/ref/WeakReference;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Lqs6;
+
+    .line 8
+    .line 9
+    if-eqz p0, :cond_0
+
+    .line 10
+    .line 11
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p1
+
+    .line 15
+    const/4 v0, 0x0
 
     .line 16
+    const/16 v1, 0x9
+
     .line 17
-    invoke-virtual {v8}, Ljava/util/ArrayList;->size()I
+    .line 18
+    invoke-virtual {p0, v1, p1, v0}, Lqs6;->e(ILjava/lang/Object;Landroid/os/Bundle;)V
+
+    .line 19
+    .line 20
+    .line 21
+    :cond_0
+    return-void
+.end method
+
+.method public final i(I)V
+    .locals 2
+
+    .line 1
+    iget-object p0, p0, Lqm6;->a:Ljava/lang/ref/WeakReference;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Lqs6;
+
+    .line 8
+    .line 9
+    if-eqz p0, :cond_0
+
+    .line 10
+    .line 11
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p1
+
+    .line 15
+    const/4 v0, 0x0
+
+    .line 16
+    const/16 v1, 0xc
+
+    .line 17
+    .line 18
+    invoke-virtual {p0, v1, p1, v0}, Lqs6;->e(ILjava/lang/Object;Landroid/os/Bundle;)V
+
+    .line 19
+    .line 20
+    .line 21
+    :cond_0
+    return-void
+.end method
+
+.method public final onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+    .locals 3
+
+    .line 1
+    const-string v0, "android.support.v4.media.session.IMediaControllerCallback"
+
+    .line 2
+    .line 3
+    const/4 v1, 0x1
+
+    .line 4
+    if-lt p1, v1, :cond_0
+
+    .line 5
+    .line 6
+    const v2, 0xffffff
+
+    .line 7
+    .line 8
+    .line 9
+    if-gt p1, v2, :cond_0
+
+    .line 10
+    .line 11
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    :cond_0
+    const v2, 0x5f4e5446
+
+    .line 15
+    .line 16
+    .line 17
+    if-ne p1, v2, :cond_1
 
     .line 18
     .line 19
+    invoke-virtual {p3, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
     .line 20
-    move-result v8
-
     .line 21
-    const/4 v9, 0x4
-
     .line 22
-    const/4 v10, 0x6
+    return v1
 
     .line 23
-    const/4 v11, 0x3
+    :cond_1
+    const/4 v0, 0x0
 
     .line 24
-    if-ge v6, v8, :cond_1
+    const/4 v2, 0x0
 
     .line 25
-    .line 26
-    aget-object v8, v4, v7
+    packed-switch p1, :pswitch_data_0
 
+    .line 26
     .line 27
     .line 28
-    invoke-virtual {v8, v6}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-super {p0, p1, p2, p3, p4}, Landroid/os/Binder;->onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
 
     .line 29
     .line 30
     .line 31
-    move-result-object v8
+    move-result p0
 
     .line 32
-    check-cast v8, Lorg/telegram/tgnet/TLRPC$TL_messages_stickerSet;
+    return p0
 
     .line 33
+    :pswitch_0
+    iget-object p0, p0, Lqm6;->a:Ljava/lang/ref/WeakReference;
+
     .line 34
-    iget-object v8, v8, Lorg/telegram/tgnet/TLRPC$messages_StickerSet;->set:Lorg/telegram/tgnet/TLRPC$StickerSet;
-
     .line 35
-    .line 36
-    iget-wide v12, v8, Lorg/telegram/tgnet/TLRPC$StickerSet;->id:J
+    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
 
+    .line 36
     .line 37
     .line 38
-    invoke-virtual {v3, v12, v13}, Lzd6;->l(J)V
+    move-result-object p0
 
     .line 39
+    check-cast p0, Lqs6;
+
     .line 40
     .line 41
-    iget-object v12, v8, Lorg/telegram/tgnet/TLRPC$StickerSet;->short_name:Ljava/lang/String;
+    if-eqz p0, :cond_3
 
     .line 42
     .line 43
-    invoke-virtual {v2, v12}, Lj$/util/concurrent/ConcurrentHashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    const/16 p1, 0xd
 
     .line 44
     .line 45
-    .line 46
-    if-eq v7, v11, :cond_0
+    invoke-virtual {p0, p1, v2, v2}, Lqs6;->e(ILjava/lang/Object;Landroid/os/Bundle;)V
 
+    .line 46
     .line 47
     .line 48
-    if-eq v7, v10, :cond_0
+    goto/16 :goto_0
 
     .line 49
     .line 50
-    if-eq v7, v9, :cond_0
+    :pswitch_1
+    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     .line 51
     .line 52
-    iget-wide v7, v8, Lorg/telegram/tgnet/TLRPC$StickerSet;->id:J
-
     .line 53
+    move-result p1
+
     .line 54
-    invoke-virtual {v1, v7, v8}, Lzd6;->l(J)V
+    invoke-virtual {p0, p1}, Lqm6;->i(I)V
 
     .line 55
     .line 56
     .line 57
-    :cond_0
-    add-int/lit8 v6, v6, 0x1
+    goto/16 :goto_0
 
     .line 58
     .line 59
-    goto :goto_0
+    :pswitch_2
+    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     .line 60
-    :cond_1
-    move v6, v5
-
     .line 61
-    :goto_1
-    iget-object v8, p0, Lqm6;->c:Lzd6;
-
     .line 62
+    move-result p1
+
     .line 63
-    invoke-virtual {v8}, Lzd6;->m()I
+    if-eqz p1, :cond_2
 
     .line 64
     .line 65
+    move v0, v1
+
     .line 66
-    move-result v12
+    :cond_2
+    iget-object p0, p0, Lqm6;->a:Ljava/lang/ref/WeakReference;
 
     .line 67
-    if-ge v6, v12, :cond_3
-
     .line 68
-    .line 69
-    invoke-virtual {v8, v6}, Lzd6;->j(I)J
+    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
 
+    .line 69
     .line 70
     .line 71
+    move-result-object p0
+
     .line 72
-    move-result-wide v12
+    check-cast p0, Lqs6;
 
     .line 73
-    invoke-virtual {v8, v6}, Lzd6;->n(I)Ljava/lang/Object;
-
     .line 74
+    if-eqz p0, :cond_3
+
     .line 75
     .line 76
-    move-result-object v14
+    const/16 p1, 0xb
 
     .line 77
-    check-cast v14, Lorg/telegram/tgnet/TLRPC$TL_messages_stickerSet;
-
     .line 78
-    .line 79
-    invoke-virtual {v3, v12, v13, v14}, Lzd6;->k(JLjava/lang/Object;)V
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
+    .line 79
     .line 80
     .line 81
+    move-result-object p2
+
     .line 82
-    if-eq v7, v11, :cond_2
+    invoke-virtual {p0, p1, p2, v2}, Lqs6;->e(ILjava/lang/Object;Landroid/os/Bundle;)V
 
     .line 83
     .line 84
-    if-eq v7, v10, :cond_2
-
     .line 85
+    goto :goto_0
+
     .line 86
-    if-eq v7, v9, :cond_2
+    :pswitch_3
+    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     .line 87
     .line 88
-    invoke-virtual {v8, v6}, Lzd6;->j(I)J
-
     .line 89
+    goto :goto_0
+
     .line 90
+    :pswitch_4
+    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
+
     .line 91
-    move-result-wide v12
-
     .line 92
-    invoke-virtual {v8, v6}, Lzd6;->n(I)Ljava/lang/Object;
-
     .line 93
+    move-result p1
+
     .line 94
+    invoke-virtual {p0, p1}, Lqm6;->g(I)V
+
     .line 95
-    move-result-object v8
-
     .line 96
-    check-cast v8, Lorg/telegram/tgnet/TLRPC$TL_messages_stickerSet;
-
     .line 97
+    goto :goto_0
+
     .line 98
-    invoke-virtual {v1, v12, v13, v8}, Lzd6;->k(JLjava/lang/Object;)V
+    :pswitch_5
+    sget-object p0, Landroid/support/v4/media/session/ParcelableVolumeInfo;->CREATOR:Landroid/os/Parcelable$Creator;
 
     .line 99
     .line 100
-    .line 101
-    :cond_2
-    add-int/lit8 v6, v6, 0x1
+    invoke-static {p2, p0}, Lw9h;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
+    .line 101
     .line 102
     .line 103
-    goto :goto_1
+    move-result-object p0
 
     .line 104
-    :cond_3
-    iget-object v1, p0, Lqm6;->d:Ljava/util/HashMap;
+    check-cast p0, Landroid/support/v4/media/session/ParcelableVolumeInfo;
 
     .line 105
     .line 106
-    invoke-virtual {v2, v1}, Lj$/util/concurrent/ConcurrentHashMap;->putAll(Ljava/util/Map;)V
+    invoke-static {}, Lkp5;->g()V
 
     .line 107
     .line 108
     .line 109
-    iget-object v1, p0, Lqm6;->e:Ljava/util/ArrayList;
+    return v0
 
     .line 110
+    :pswitch_6
+    sget-object p0, Landroid/os/Bundle;->CREATOR:Landroid/os/Parcelable$Creator;
+
     .line 111
-    aput-object v1, v4, v7
-
     .line 112
-    .line 113
-    iget-object v1, v0, Lho6;->Y:[J
+    invoke-static {p2, p0}, Lw9h;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
+    .line 113
     .line 114
     .line 115
-    iget-wide v2, p0, Lqm6;->f:J
+    move-result-object p0
 
     .line 116
+    check-cast p0, Landroid/os/Bundle;
+
     .line 117
-    aput-wide v2, v1, v7
-
     .line 118
-    .line 119
-    iget-object v1, v0, Lho6;->Z:[I
+    invoke-static {}, Lkp5;->g()V
 
+    .line 119
     .line 120
     .line 121
-    iget v2, p0, Lqm6;->h:I
+    return v0
 
     .line 122
+    :pswitch_7
+    sget-object p0, Landroid/text/TextUtils;->CHAR_SEQUENCE_CREATOR:Landroid/os/Parcelable$Creator;
+
     .line 123
-    aput v2, v1, v7
-
     .line 124
-    .line 125
-    iget-object v1, v0, Lho6;->I:[Lzd6;
+    invoke-static {p2, p0}, Lw9h;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
+    .line 125
     .line 126
     .line 127
-    iget-object v2, p0, Lqm6;->n:Lzd6;
+    move-result-object p0
 
     .line 128
+    check-cast p0, Ljava/lang/CharSequence;
+
     .line 129
-    aput-object v2, v1, v7
-
     .line 130
-    .line 131
-    iget-object v1, p0, Lqm6;->r:Ljava/util/HashMap;
+    invoke-static {}, Lkp5;->g()V
 
+    .line 131
     .line 132
     .line 133
-    if-nez v7, :cond_4
+    return v0
 
     .line 134
+    :pswitch_8
+    sget-object p0, Landroid/support/v4/media/session/MediaSessionCompat$QueueItem;->CREATOR:Landroid/os/Parcelable$Creator;
+
     .line 135
-    iput-object v1, v0, Lho6;->e0:Ljava/util/HashMap;
-
     .line 136
-    .line 137
-    iget-object v1, p0, Lqm6;->s:Lzd6;
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->createTypedArrayList(Landroid/os/Parcelable$Creator;)Ljava/util/ArrayList;
 
+    .line 137
     .line 138
     .line 139
-    iput-object v1, v0, Lho6;->d0:Lzd6;
+    invoke-static {}, Lkp5;->g()V
 
     .line 140
     .line 141
-    goto :goto_2
-
     .line 142
-    :cond_4
-    if-ne v7, v11, :cond_5
+    return v0
 
     .line 143
+    :pswitch_9
+    sget-object p0, Landroid/support/v4/media/MediaMetadataCompat;->CREATOR:Landroid/os/Parcelable$Creator;
+
     .line 144
-    iput-object v1, v0, Lho6;->f0:Ljava/util/HashMap;
-
     .line 145
-    .line 146
-    :cond_5
-    :goto_2
-    invoke-virtual {v0}, Ldd0;->getNotificationCenter()Lzk7;
+    invoke-static {p2, p0}, Lw9h;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
+    .line 146
     .line 147
     .line 148
+    move-result-object p0
+
     .line 149
-    move-result-object v0
+    check-cast p0, Landroid/support/v4/media/MediaMetadataCompat;
 
     .line 150
-    invoke-static {v7}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
     .line 151
+    invoke-static {}, Lkp5;->g()V
+
     .line 152
     .line 153
-    move-result-object v1
-
     .line 154
-    const/4 v2, 0x2
+    return v0
 
     .line 155
-    new-array v2, v2, [Ljava/lang/Object;
+    :pswitch_a
+    sget-object p1, Landroid/support/v4/media/session/PlaybackStateCompat;->CREATOR:Landroid/os/Parcelable$Creator;
 
     .line 156
     .line 157
-    aput-object v1, v2, v5
+    invoke-static {p2, p1}, Lw9h;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
     .line 158
     .line 159
-    sget-object v1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-
     .line 160
+    move-result-object p1
+
     .line 161
-    const/4 v3, 0x1
+    check-cast p1, Landroid/support/v4/media/session/PlaybackStateCompat;
 
     .line 162
-    aput-object v1, v2, v3
-
     .line 163
-    .line 164
-    sget v1, Lzk7;->y0:I
+    invoke-virtual {p0, p1}, Lqm6;->N(Landroid/support/v4/media/session/PlaybackStateCompat;)V
 
+    .line 164
     .line 165
     .line 166
-    invoke-virtual {v0, v1, v2}, Lzk7;->k(I[Ljava/lang/Object;)V
+    goto :goto_0
 
     .line 167
+    :pswitch_b
+    invoke-static {}, Lkp5;->g()V
+
     .line 168
     .line 169
-    iget-object p0, p0, Lqm6;->w:Ljava/lang/Runnable;
-
     .line 170
+    return v0
+
     .line 171
-    if-eqz p0, :cond_6
+    :pswitch_c
+    invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     .line 172
     .line 173
-    invoke-interface {p0}, Ljava/lang/Runnable;->run()V
-
     .line 174
+    move-result-object p1
+
     .line 175
+    sget-object p3, Landroid/os/Bundle;->CREATOR:Landroid/os/Parcelable$Creator;
+
     .line 176
-    :cond_6
-    return-void
+    .line 177
+    invoke-static {p2, p3}, Lw9h;->a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+
+    .line 178
+    .line 179
+    .line 180
+    move-result-object p2
+
+    .line 181
+    check-cast p2, Landroid/os/Bundle;
+
+    .line 182
+    .line 183
+    iget-object p0, p0, Lqm6;->a:Ljava/lang/ref/WeakReference;
+
+    .line 184
+    .line 185
+    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    .line 186
+    .line 187
+    .line 188
+    move-result-object p0
+
+    .line 189
+    check-cast p0, Lqs6;
+
+    .line 190
+    .line 191
+    if-eqz p0, :cond_3
+
+    .line 192
+    .line 193
+    invoke-virtual {p0, v1, p1, p2}, Lqs6;->e(ILjava/lang/Object;Landroid/os/Bundle;)V
+
+    .line 194
+    .line 195
+    .line 196
+    :cond_3
+    :goto_0
+    return v1
+
+    .line 197
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_c
+        :pswitch_b
+        :pswitch_a
+        :pswitch_9
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

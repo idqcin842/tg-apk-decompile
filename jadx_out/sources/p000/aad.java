@@ -1,38 +1,28 @@
 package p000;
 
-import p003j$.util.Objects;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class aad extends c8d {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class aad extends TLMethod {
+    public zxb wallpaper;
 
-    /* renamed from: r */
-    public final transient Object[] f886r;
-
-    /* renamed from: s */
-    public final transient boolean f887s;
-
-    /* renamed from: w */
-    public final transient int f888w;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public aad(int i, int i2, Object[] objArr) {
-        super((byte) 2);
-        this.f886r = objArr;
-        this.f887s = i;
-        this.f888w = i2;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return kqc.TLdeserialize(inputSerializedData, i, z);
     }
 
-    @Override // java.util.List
-    public final Object get(int i) {
-        s2f.m24103a(i, this.f888w);
-        Object obj = this.f886r[(i << 1) + (this.f887s ? 1 : 0)];
-        Objects.requireNonNull(obj);
-        return obj;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "account.getWallPaper";
     }
 
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
-    public final int size() {
-        return this.f888w;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-57811990);
+        this.wallpaper.serializeToStream(outputSerializedData);
     }
 }

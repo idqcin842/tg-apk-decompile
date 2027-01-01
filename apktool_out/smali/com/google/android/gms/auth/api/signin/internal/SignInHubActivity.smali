@@ -1,22 +1,22 @@
 .class public Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;
-.super Ltk4;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lmm4;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # static fields
-.field public static U:Z = false
+.field public static X:Z = false
 
 
 # instance fields
-.field public P:Z
+.field public S:Z
 
-.field public Q:Lcom/google/android/gms/auth/api/signin/internal/SignInConfiguration;
+.field public T:Lcom/google/android/gms/auth/api/signin/internal/SignInConfiguration;
 
-.field public R:Z
+.field public U:Z
 
-.field public S:I
+.field public V:I
 
-.field public T:Landroid/content/Intent;
+.field public W:Landroid/content/Intent;
 
 
 # direct methods
@@ -24,7 +24,7 @@
     .locals 1
 
     .line 1
-    invoke-direct {p0}, Ltk4;-><init>()V
+    invoke-direct {p0}, Lmm4;-><init>()V
 
     .line 2
     .line 3
@@ -32,7 +32,7 @@
     const/4 v0, 0x0
 
     .line 5
-    iput-boolean v0, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->P:Z
+    iput-boolean v0, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->S:Z
 
     .line 6
     .line 7
@@ -55,7 +55,7 @@
     .locals 3
 
     .line 1
-    iget-boolean v0, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->P:Z
+    iget-boolean v0, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->S:Z
 
     .line 2
     .line 3
@@ -121,7 +121,7 @@
 
     .line 32
     .line 33
-    invoke-static {p0}, Lx5d;->E(Landroid/content/Context;)Lx5d;
+    invoke-static {p0}, Lavf;->w0(Landroid/content/Context;)Lavf;
 
     .line 34
     .line 35
@@ -129,7 +129,7 @@
     move-result-object v1
 
     .line 37
-    iget-object p1, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->Q:Lcom/google/android/gms/auth/api/signin/internal/SignInConfiguration;
+    iget-object p1, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->T:Lcom/google/android/gms/auth/api/signin/internal/SignInConfiguration;
 
     .line 38
     .line 39
@@ -141,15 +141,15 @@
 
     .line 42
     :try_start_0
-    iget-object v2, v1, Lx5d;->b:Ljava/lang/Object;
+    iget-object v2, v1, Lavf;->b:Ljava/lang/Object;
 
     .line 43
     .line 44
-    check-cast v2, Lk1b;
+    check-cast v2, Ls1b;
 
     .line 45
     .line 46
-    invoke-virtual {v2, v0, p1}, Lk1b;->c(Lcom/google/android/gms/auth/api/signin/GoogleSignInAccount;Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;)V
+    invoke-virtual {v2, v0, p1}, Ls1b;->c(Lcom/google/android/gms/auth/api/signin/GoogleSignInAccount;Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -180,19 +180,19 @@
     const/4 p1, 0x1
 
     .line 61
-    iput-boolean p1, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->R:Z
+    iput-boolean p1, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->U:Z
 
     .line 62
     .line 63
-    iput p2, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->S:I
+    iput p2, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->V:I
 
     .line 64
     .line 65
-    iput-object p3, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->T:Landroid/content/Intent;
+    iput-object p3, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->W:Landroid/content/Intent;
 
     .line 66
     .line 67
-    invoke-virtual {p0}, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->w()V
+    invoke-virtual {p0}, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->v()V
 
     .line 68
     .line 69
@@ -259,7 +259,7 @@
     .line 94
     .line 95
     :cond_3
-    invoke-virtual {p0, p1}, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->x(I)V
+    invoke-virtual {p0, p1}, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->w(I)V
 
     .line 96
     .line 97
@@ -268,7 +268,7 @@
 
     .line 99
     :cond_4
-    invoke-virtual {p0, p1}, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->x(I)V
+    invoke-virtual {p0, p1}, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->w(I)V
 
     .line 100
     .line 101
@@ -280,7 +280,7 @@
     .locals 6
 
     .line 1
-    invoke-super {p0, p1}, Ltk4;->onCreate(Landroid/os/Bundle;)V
+    invoke-super {p0, p1}, Lmm4;->onCreate(Landroid/os/Bundle;)V
 
     .line 2
     .line 3
@@ -322,7 +322,7 @@
     .line 21
     .line 22
     .line 23
-    invoke-virtual {p0, v2}, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->x(I)V
+    invoke-virtual {p0, v2}, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->w(I)V
 
     .line 24
     .line 25
@@ -356,7 +356,7 @@
     .line 38
     .line 39
     .line 40
-    invoke-virtual {p0, v2}, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->x(I)V
+    invoke-virtual {p0, v2}, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->w(I)V
 
     .line 41
     .line 42
@@ -520,7 +520,7 @@
 
     .line 122
     :cond_4
-    iput-object v0, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->Q:Lcom/google/android/gms/auth/api/signin/internal/SignInConfiguration;
+    iput-object v0, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->T:Lcom/google/android/gms/auth/api/signin/internal/SignInConfiguration;
 
     .line 123
     .line 124
@@ -528,7 +528,7 @@
 
     .line 125
     .line 126
-    sget-boolean p1, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->U:Z
+    sget-boolean p1, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->X:Z
 
     .line 127
     .line 128
@@ -545,7 +545,7 @@
 
     .line 134
     .line 135
-    invoke-virtual {p0, p1}, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->x(I)V
+    invoke-virtual {p0, p1}, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->w(I)V
 
     .line 136
     .line 137
@@ -557,7 +557,7 @@
     const/4 p1, 0x1
 
     .line 140
-    sput-boolean p1, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->U:Z
+    sput-boolean p1, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->X:Z
 
     .line 141
     .line 142
@@ -609,7 +609,7 @@
     .line 165
     .line 166
     :goto_0
-    iget-object v1, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->Q:Lcom/google/android/gms/auth/api/signin/internal/SignInConfiguration;
+    iget-object v1, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->T:Lcom/google/android/gms/auth/api/signin/internal/SignInConfiguration;
 
     .line 167
     .line 168
@@ -635,7 +635,7 @@
 
     .line 178
     :catch_0
-    iput-boolean p1, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->P:Z
+    iput-boolean p1, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->S:Z
 
     .line 179
     .line 180
@@ -652,7 +652,7 @@
 
     .line 186
     .line 187
-    invoke-virtual {p0, p1}, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->x(I)V
+    invoke-virtual {p0, p1}, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->w(I)V
 
     .line 188
     .line 189
@@ -673,7 +673,7 @@
     move-result v0
 
     .line 197
-    iput-boolean v0, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->R:Z
+    iput-boolean v0, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->U:Z
 
     .line 198
     .line 199
@@ -693,7 +693,7 @@
     move-result v0
 
     .line 207
-    iput v0, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->S:I
+    iput v0, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->V:I
 
     .line 208
     .line 209
@@ -740,11 +740,11 @@
 
     .line 231
     :cond_8
-    iput-object p1, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->T:Landroid/content/Intent;
+    iput-object p1, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->W:Landroid/content/Intent;
 
     .line 232
     .line 233
-    invoke-virtual {p0}, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->w()V
+    invoke-virtual {p0}, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->v()V
 
     .line 234
     .line 235
@@ -757,7 +757,7 @@
     .locals 0
 
     .line 1
-    invoke-super {p0}, Ltk4;->onDestroy()V
+    invoke-super {p0}, Lmm4;->onDestroy()V
 
     .line 2
     .line 3
@@ -765,7 +765,7 @@
     const/4 p0, 0x0
 
     .line 5
-    sput-boolean p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->U:Z
+    sput-boolean p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->X:Z
 
     .line 6
     .line 7
@@ -776,7 +776,7 @@
     .locals 2
 
     .line 1
-    invoke-super {p0, p1}, Lvn2;->onSaveInstanceState(Landroid/os/Bundle;)V
+    invoke-super {p0, p1}, Lzn2;->onSaveInstanceState(Landroid/os/Bundle;)V
 
     .line 2
     .line 3
@@ -785,7 +785,7 @@
 
     .line 5
     .line 6
-    iget-boolean v1, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->R:Z
+    iget-boolean v1, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->U:Z
 
     .line 7
     .line 8
@@ -794,7 +794,7 @@
     .line 9
     .line 10
     .line 11
-    iget-boolean v0, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->R:Z
+    iget-boolean v0, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->U:Z
 
     .line 12
     .line 13
@@ -802,7 +802,7 @@
 
     .line 14
     .line 15
-    iget v0, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->S:I
+    iget v0, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->V:I
 
     .line 16
     .line 17
@@ -815,7 +815,7 @@
     .line 20
     .line 21
     .line 22
-    iget-object p0, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->T:Landroid/content/Intent;
+    iget-object p0, p0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->W:Landroid/content/Intent;
 
     .line 23
     .line 24
@@ -832,11 +832,11 @@
     return-void
 .end method
 
-.method public final w()V
+.method public final v()V
     .locals 8
 
     .line 1
-    invoke-interface {p0}, Lwdc;->f()Lvdc;
+    invoke-interface {p0}, Le3f;->f()Ld3f;
 
     .line 2
     .line 3
@@ -844,24 +844,24 @@
     move-result-object v0
 
     .line 5
-    new-instance v1, Lt49;
+    new-instance v1, Lyl8;
 
     .line 6
     .line 7
-    sget-object v2, Ly66;->d:Lgff;
+    sget-object v2, Ld96;->d:Lme5;
 
     .line 8
     .line 9
-    invoke-direct {v1, v0, v2}, Lt49;-><init>(Lvdc;Ludc;)V
+    invoke-direct {v1, v0, v2}, Lyl8;-><init>(Ld3f;Lc3f;)V
 
     .line 10
     .line 11
     .line 12
-    const-class v0, Ly66;
+    const-class v0, Ld96;
 
     .line 13
     .line 14
-    invoke-virtual {v1, v0}, Lt49;->u(Ljava/lang/Class;)Lrdc;
+    invoke-virtual {v1, v0}, Lyl8;->H2(Ljava/lang/Class;)Lz2f;
 
     .line 15
     .line 16
@@ -869,357 +869,356 @@
     move-result-object v0
 
     .line 18
-    check-cast v0, Ly66;
+    check-cast v0, Ld96;
 
     .line 19
     .line 20
-    new-instance v1, Lyb9;
+    new-instance v1, Lglf;
 
     .line 21
     .line 22
-    const/16 v2, 0x15
+    const/4 v2, 0x4
 
     .line 23
-    .line 24
-    invoke-direct {v1, p0, v2}, Lyb9;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v1, p0, v2}, Lglf;-><init>(Ljava/lang/Object;B)V
 
+    .line 24
     .line 25
     .line 26
+    iget-boolean v2, v0, Ld96;->c:Z
+
     .line 27
-    iget-boolean v2, v0, Ly66;->c:Z
-
     .line 28
-    .line 29
-    iget-object v3, v0, Ly66;->b:Lska;
+    iget-object v3, v0, Ld96;->b:Lila;
 
+    .line 29
     .line 30
-    .line 31
     if-nez v2, :cond_5
 
+    .line 31
     .line 32
-    .line 33
     invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
 
+    .line 33
     .line 34
     .line 35
-    .line 36
     move-result-object v2
 
-    .line 37
+    .line 36
     invoke-static {}, Landroid/os/Looper;->myLooper()Landroid/os/Looper;
 
+    .line 37
     .line 38
     .line 39
-    .line 40
     move-result-object v4
 
-    .line 41
+    .line 40
     if-ne v2, v4, :cond_4
 
+    .line 41
     .line 42
-    .line 43
     invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 43
     .line 44
     .line 45
-    .line 46
     const/4 v2, 0x0
 
-    .line 47
-    invoke-static {v3, v2}, Lydd;->a(Lska;I)Ljava/lang/Object;
+    .line 46
+    invoke-static {v3, v2}, Ll3g;->a(Lila;I)Ljava/lang/Object;
 
+    .line 47
     .line 48
     .line 49
-    .line 50
     move-result-object v4
 
-    .line 51
-    check-cast v4, Lx66;
+    .line 50
+    check-cast v4, Lc96;
 
+    .line 51
     .line 52
-    .line 53
     if-nez v4, :cond_2
 
+    .line 53
     .line 54
-    .line 55
     const-string v4, "Object returned from onCreateLoader must not be a non-static inner member class: "
 
+    .line 55
     .line 56
-    .line 57
     const/4 v5, 0x1
 
-    .line 58
+    .line 57
     :try_start_0
-    iput-boolean v5, v0, Ly66;->c:Z
+    iput-boolean v5, v0, Ld96;->c:Z
 
+    .line 58
     .line 59
+    new-instance v5, Lnuf;
+
     .line 60
-    new-instance v5, Lk5d;
-
     .line 61
-    .line 62
-    sget-object v6, Lnw4;->a:Ljava/util/Set;
+    sget-object v6, Lg05;->a:Ljava/util/Set;
 
+    .line 62
     .line 63
-    .line 64
     monitor-enter v6
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
-    .line 65
+    .line 64
     :try_start_1
     monitor-exit v6
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 66
+    .line 65
     :try_start_2
-    invoke-direct {v5, p0, v6}, Lk5d;-><init>(Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;Ljava/util/Set;)V
+    invoke-direct {v5, p0, v6}, Lnuf;-><init>(Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;Ljava/util/Set;)V
 
+    .line 66
     .line 67
     .line 68
-    .line 69
-    const-class v6, Lk5d;
+    const-class v6, Lnuf;
 
+    .line 69
     .line 70
-    .line 71
     invoke-virtual {v6}, Ljava/lang/Class;->isMemberClass()Z
 
+    .line 71
     .line 72
     .line 73
-    .line 74
     move-result v7
 
-    .line 75
+    .line 74
     if-eqz v7, :cond_0
 
+    .line 75
     .line 76
-    .line 77
     invoke-virtual {v6}, Ljava/lang/Class;->getModifiers()I
 
+    .line 77
     .line 78
     .line 79
-    .line 80
     move-result v6
 
-    .line 81
+    .line 80
     invoke-static {v6}, Ljava/lang/reflect/Modifier;->isStatic(I)Z
 
+    .line 81
     .line 82
     .line 83
-    .line 84
     move-result v6
 
-    .line 85
+    .line 84
     if-nez v6, :cond_0
 
+    .line 85
     .line 86
-    .line 87
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
+    .line 87
     .line 88
-    .line 89
     new-instance v1, Ljava/lang/StringBuilder;
 
+    .line 89
     .line 90
-    .line 91
     invoke-direct {v1, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
+    .line 91
     .line 92
     .line 93
-    .line 94
     invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
+    .line 94
     .line 95
     .line 96
-    .line 97
     invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
+    .line 97
     .line 98
     .line 99
-    .line 100
     move-result-object v1
 
-    .line 101
+    .line 100
     invoke-direct {p0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
+    .line 101
     .line 102
     .line 103
-    .line 104
     throw p0
 
-    .line 105
+    .line 104
     :cond_0
-    new-instance v4, Lx66;
+    new-instance v4, Lc96;
 
+    .line 105
     .line 106
-    .line 107
-    invoke-direct {v4, v5}, Lx66;-><init>(Lk5d;)V
+    invoke-direct {v4, v5}, Lc96;-><init>(Lnuf;)V
 
+    .line 107
     .line 108
     .line 109
-    .line 110
-    invoke-virtual {v3, v2, v4}, Lska;->c(ILjava/lang/Object;)V
+    invoke-virtual {v3, v2, v4}, Lila;->c(ILjava/lang/Object;)V
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
+    .line 110
     .line 111
     .line 112
+    iput-boolean v2, v0, Ld96;->c:Z
+
     .line 113
-    iput-boolean v2, v0, Ly66;->c:Z
-
     .line 114
+    new-instance v0, La11;
+
     .line 115
-    new-instance v0, Lk01;
-
     .line 116
+    iget-object v3, v4, Lc96;->l:Lnuf;
+
     .line 117
-    iget-object v3, v4, Lx66;->l:Lk5d;
-
     .line 118
-    .line 119
-    invoke-direct {v0, v3, v1}, Lk01;-><init>(Lk5d;Lyb9;)V
+    invoke-direct {v0, v3, v1}, La11;-><init>(Lnuf;Lglf;)V
 
+    .line 119
     .line 120
     .line 121
-    .line 122
-    invoke-virtual {v4, p0, v0}, Llf7;->d(Lnz5;Loo7;)V
+    invoke-virtual {v4, p0, v0}, Lgh7;->d(Lx16;Lmq7;)V
 
+    .line 122
     .line 123
     .line 124
-    .line 125
-    iget-object v1, v4, Lx66;->n:Lk01;
+    iget-object v1, v4, Lc96;->n:La11;
 
+    .line 125
     .line 126
-    .line 127
     if-eqz v1, :cond_1
 
+    .line 127
     .line 128
-    .line 129
-    invoke-virtual {v4, v1}, Lx66;->h(Loo7;)V
+    invoke-virtual {v4, v1}, Lc96;->h(Lmq7;)V
 
+    .line 129
     .line 130
     .line 131
-    .line 132
     :cond_1
-    iput-object p0, v4, Lx66;->m:Lnz5;
+    iput-object p0, v4, Lc96;->m:Lx16;
 
+    .line 132
     .line 133
-    .line 134
-    iput-object v0, v4, Lx66;->n:Lk01;
+    iput-object v0, v4, Lc96;->n:La11;
 
+    .line 134
     .line 135
-    .line 136
     goto :goto_1
 
-    .line 137
+    .line 136
     :goto_0
     :try_start_3
     monitor-exit v6
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
-    .line 138
+    .line 137
     :try_start_4
     throw p0
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_1
 
-    .line 139
+    .line 138
     :catchall_0
     move-exception p0
 
-    .line 140
+    .line 139
     goto :goto_0
 
-    .line 141
+    .line 140
     :catchall_1
     move-exception p0
 
-    .line 142
-    iput-boolean v2, v0, Ly66;->c:Z
+    .line 141
+    iput-boolean v2, v0, Ld96;->c:Z
 
+    .line 142
     .line 143
-    .line 144
     throw p0
 
-    .line 145
+    .line 144
     :cond_2
-    new-instance v0, Lk01;
+    new-instance v0, La11;
 
+    .line 145
     .line 146
+    iget-object v3, v4, Lc96;->l:Lnuf;
+
     .line 147
-    iget-object v3, v4, Lx66;->l:Lk5d;
-
     .line 148
-    .line 149
-    invoke-direct {v0, v3, v1}, Lk01;-><init>(Lk5d;Lyb9;)V
+    invoke-direct {v0, v3, v1}, La11;-><init>(Lnuf;Lglf;)V
 
+    .line 149
     .line 150
     .line 151
-    .line 152
-    invoke-virtual {v4, p0, v0}, Llf7;->d(Lnz5;Loo7;)V
+    invoke-virtual {v4, p0, v0}, Lgh7;->d(Lx16;Lmq7;)V
 
+    .line 152
     .line 153
     .line 154
-    .line 155
-    iget-object v1, v4, Lx66;->n:Lk01;
+    iget-object v1, v4, Lc96;->n:La11;
 
+    .line 155
     .line 156
-    .line 157
     if-eqz v1, :cond_3
 
+    .line 157
     .line 158
-    .line 159
-    invoke-virtual {v4, v1}, Lx66;->h(Loo7;)V
+    invoke-virtual {v4, v1}, Lc96;->h(Lmq7;)V
 
+    .line 159
     .line 160
     .line 161
-    .line 162
     :cond_3
-    iput-object p0, v4, Lx66;->m:Lnz5;
+    iput-object p0, v4, Lc96;->m:Lx16;
 
+    .line 162
     .line 163
+    iput-object v0, v4, Lc96;->n:La11;
+
     .line 164
-    iput-object v0, v4, Lx66;->n:Lk01;
-
     .line 165
-    .line 166
     :goto_1
-    sput-boolean v2, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->U:Z
+    sput-boolean v2, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->X:Z
 
+    .line 166
     .line 167
-    .line 168
     return-void
 
-    .line 169
+    .line 168
     :cond_4
     const-string p0, "initLoader must be called on the main thread"
 
+    .line 169
     .line 170
-    .line 171
-    invoke-static {p0}, Lwdb;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
 
+    .line 171
     .line 172
     .line 173
-    .line 174
     return-void
 
-    .line 175
+    .line 174
     :cond_5
     const-string p0, "Called while creating a loader"
 
+    .line 175
     .line 176
-    .line 177
-    invoke-static {p0}, Lwdb;->b(Ljava/lang/String;)V
+    invoke-static {p0}, Lt1e;->h(Ljava/lang/String;)V
 
+    .line 177
     .line 178
     .line 179
-    .line 180
     return-void
 .end method
 
-.method public final x(I)V
+.method public final w(I)V
     .locals 2
 
     .line 1
@@ -1230,7 +1229,7 @@
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, p1, v1, v1, v1}, Lcom/google/android/gms/common/api/Status;-><init>(ILjava/lang/String;Landroid/app/PendingIntent;Lhq2;)V
+    invoke-direct {v0, p1, v1, v1, v1}, Lcom/google/android/gms/common/api/Status;-><init>(ILjava/lang/String;Landroid/app/PendingIntent;Lkq2;)V
 
     .line 5
     .line 6
@@ -1266,7 +1265,7 @@
     .line 22
     .line 23
     .line 24
-    sput-boolean v0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->U:Z
+    sput-boolean v0, Lcom/google/android/gms/auth/api/signin/internal/SignInHubActivity;->X:Z
 
     .line 25
     .line 26

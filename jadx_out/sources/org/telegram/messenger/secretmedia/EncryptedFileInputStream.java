@@ -4,9 +4,9 @@ import java.io.File;
 import java.io.FileInputStream;
 import java.io.RandomAccessFile;
 import org.telegram.messenger.Utilities;
-import p000.ew9;
+import p000.ex9;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class EncryptedFileInputStream extends FileInputStream {
     private static final int MODE_CBC = 1;
@@ -15,17 +15,17 @@ public class EncryptedFileInputStream extends FileInputStream {
     private int fileOffset;
 
     /* renamed from: iv */
-    private byte[] f50214iv;
+    private byte[] f52070iv;
     private byte[] key;
 
     public EncryptedFileInputStream(File file, File file2) {
         super(file);
         this.key = new byte[32];
-        this.f50214iv = new byte[16];
+        this.f52070iv = new byte[16];
         this.currentMode = 0;
         RandomAccessFile randomAccessFile = new RandomAccessFile(file2, "r");
         randomAccessFile.read(this.key, 0, 32);
-        randomAccessFile.read(this.f50214iv, 0, 16);
+        randomAccessFile.read(this.f52070iv, 0, 16);
         randomAccessFile.close();
     }
 
@@ -44,7 +44,7 @@ public class EncryptedFileInputStream extends FileInputStream {
         int i3;
         if (this.currentMode == 1 && this.fileOffset == 0) {
             super.read(new byte[32], 0, 32);
-            Utilities.m18147b(bArr, this.key, this.f50214iv, i, i2, this.fileOffset, 0);
+            Utilities.m19076b(bArr, this.key, this.f52070iv, i, i2, this.fileOffset, 0);
             this.fileOffset += 32;
             skip((r10[0] & 255) - 32);
         }
@@ -52,11 +52,11 @@ public class EncryptedFileInputStream extends FileInputStream {
         int i4 = this.currentMode;
         if (i4 == 1) {
             i3 = i2;
-            Utilities.m18147b(bArr, this.key, this.f50214iv, i, i3, this.fileOffset, 0);
+            Utilities.m19076b(bArr, this.key, this.f52070iv, i, i3, this.fileOffset, 0);
         } else {
             i3 = i2;
             if (i4 == 0) {
-                Utilities.aesCtrDecryptionByteArray(bArr, this.key, this.f50214iv, i, i3, this.fileOffset);
+                Utilities.aesCtrDecryptionByteArray(bArr, this.key, this.f52070iv, i, i3, this.fileOffset);
             }
         }
         this.fileOffset += i3;
@@ -69,19 +69,19 @@ public class EncryptedFileInputStream extends FileInputStream {
         return super.skip(j);
     }
 
-    public static void decryptBytesWithKeyFile(byte[] bArr, int i, int i2, ew9 ew9Var) {
-        Utilities.m18147b(bArr, ew9Var.f16677a, ew9Var.f16678b, i, i2, 0, 0);
+    public static void decryptBytesWithKeyFile(byte[] bArr, int i, int i2, ex9 ex9Var) {
+        Utilities.m19076b(bArr, ex9Var.f16593a, ex9Var.f16594b, i, i2, 0, 0);
     }
 
-    public EncryptedFileInputStream(File file, ew9 ew9Var) {
+    public EncryptedFileInputStream(File file, ex9 ex9Var) {
         super(file);
         byte[] bArr = new byte[32];
         this.key = bArr;
-        this.f50214iv = new byte[16];
+        this.f52070iv = new byte[16];
         this.currentMode = 1;
-        System.arraycopy(ew9Var.f16677a, 0, bArr, 0, 32);
-        byte[] bArr2 = ew9Var.f16678b;
-        byte[] bArr3 = this.f50214iv;
+        System.arraycopy(ex9Var.f16593a, 0, bArr, 0, 32);
+        byte[] bArr2 = ex9Var.f16594b;
+        byte[] bArr3 = this.f52070iv;
         System.arraycopy(bArr2, 0, bArr3, 0, bArr3.length);
     }
 }

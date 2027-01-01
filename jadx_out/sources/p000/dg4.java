@@ -1,239 +1,246 @@
 package p000;
 
-import android.animation.ValueAnimator;
-import android.app.Activity;
+import android.app.Application;
 import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Color;
-import android.graphics.ColorSpace;
-import android.graphics.Matrix;
-import android.graphics.Paint;
-import android.graphics.RadialGradient;
-import android.graphics.RectF;
-import android.graphics.Shader;
+import android.content.IntentFilter;
 import android.os.Build;
-import android.view.View;
-import android.view.Window;
-import android.view.WindowManager;
+import android.os.Trace;
+import android.util.Log;
+import com.google.firebase.FirebaseCommonRegistrar;
+import com.google.firebase.components.ComponentDiscoveryService;
+import com.google.firebase.concurrent.ExecutorsRegistrar;
+import com.google.firebase.provider.FirebaseInitProvider;
+import java.nio.charset.Charset;
 import java.util.ArrayList;
-import org.telegram.messenger.Utilities;
-import org.telegram.p006ui.LaunchActivity;
+import java.util.concurrent.CopyOnWriteArrayList;
+import java.util.concurrent.atomic.AtomicBoolean;
+import java.util.concurrent.atomic.AtomicReference;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
 public final class dg4 {
 
-    /* renamed from: a */
-    public final Context f12543a;
-
-    /* renamed from: b */
-    public final zf4 f12544b;
-
-    /* renamed from: c */
-    public final zf4 f12545c;
-
-    /* renamed from: e */
-    public final WindowManager f12547e;
-
-    /* renamed from: f */
-    public final View f12548f;
-
-    /* renamed from: g */
-    public final WindowManager.LayoutParams f12549g;
-
-    /* renamed from: i */
-    public ValueAnimator f12551i;
-
     /* renamed from: j */
-    public int f12552j;
+    public static final Object f12037j = new Object();
 
     /* renamed from: k */
-    public int f12553k;
-
-    /* renamed from: l */
-    public int f12554l;
-
-    /* renamed from: m */
-    public float f12555m;
-
-    /* renamed from: n */
-    public int f12556n;
-
-    /* renamed from: r */
-    public RadialGradient f12560r;
-
-    /* renamed from: s */
-    public final Paint f12561s;
-
-    /* renamed from: d */
-    public final ArrayList f12546d = new ArrayList();
-
-    /* renamed from: h */
-    public float f12550h = 0.0f;
-
-    /* renamed from: o */
-    public float f12557o = 0.75f;
-
-    /* renamed from: p */
-    public float f12558p = 1.0f;
-
-    /* renamed from: q */
-    public final Matrix f12559q = new Matrix();
-
-    public dg4(Context context, WindowManager windowManager, View view, WindowManager.LayoutParams layoutParams) {
-        Paint paint = new Paint(1);
-        this.f12561s = paint;
-        this.f12543a = context;
-        this.f12547e = windowManager;
-        this.f12548f = view;
-        this.f12549g = layoutParams;
-        this.f12544b = new zf4(this, context, (byte) 0);
-        this.f12545c = new zf4(this, context, (byte) 1);
-        paint.setAlpha(0);
-    }
-
-    /* renamed from: f */
-    public static int m5604f(float f) {
-        return f < 0.5f ? fk2.m7629f(Utilities.m18154i(f / 0.5f, 1.0f, 0.0f), -7544833, -1) : fk2.m7629f(Utilities.m18154i((f - 0.5f) / 0.5f, 1.0f, 0.0f), -1, -70004);
-    }
+    public static final C1732xt f12038k = new C1732xt(0);
 
     /* renamed from: a */
-    public final void m5605a(cg4 cg4Var) {
-        cg4Var.setInvert(this.f12550h);
-        this.f12546d.add(cg4Var);
-    }
+    public final Context f12039a;
 
     /* renamed from: b */
-    public final void m5606b(Canvas canvas, boolean z) {
-        if (this.f12560r != null) {
-            m5610g();
-            this.f12560r.setLocalMatrix(this.f12559q);
-            Paint paint = this.f12561s;
-            if (z) {
-                canvas.drawRect(0.0f, 0.0f, this.f12552j, this.f12553k, paint);
-                return;
-            }
-            RectF rectF = AbstractC1097nl.f46076P;
-            zf4 zf4Var = this.f12545c;
-            rectF.set(0.0f, 0.0f, zf4Var.getMeasuredWidth(), zf4Var.getMeasuredHeight());
-            canvas.drawRoundRect(rectF, AbstractC1097nl.m16645M(12.0f) - 2, AbstractC1097nl.m16645M(12.0f) - 2, paint);
+    public final String f12040b;
+
+    /* renamed from: c */
+    public final og4 f12041c;
+
+    /* renamed from: d */
+    public final ho2 f12042d;
+
+    /* renamed from: e */
+    public final AtomicBoolean f12043e;
+
+    /* renamed from: f */
+    public final AtomicBoolean f12044f;
+
+    /* renamed from: g */
+    public final y06 f12045g;
+
+    /* renamed from: h */
+    public final yv8 f12046h;
+
+    /* renamed from: i */
+    public final CopyOnWriteArrayList f12047i;
+
+    public dg4(Context context, String str, og4 og4Var) {
+        AtomicBoolean atomicBoolean = new AtomicBoolean(false);
+        this.f12043e = atomicBoolean;
+        this.f12044f = new AtomicBoolean();
+        CopyOnWriteArrayList copyOnWriteArrayList = new CopyOnWriteArrayList();
+        this.f12047i = copyOnWriteArrayList;
+        this.f12039a = context;
+        chh.m3695f(str);
+        this.f12040b = str;
+        this.f12041c = og4Var;
+        d90 d90Var = FirebaseInitProvider.f9533a;
+        Trace.beginSection("Firebase");
+        Trace.beginSection("ComponentDiscovery");
+        ArrayList m11185v = new hv6((Object) context, (Object) new vk9((Object) ComponentDiscoveryService.class, (byte) 26), (byte) 19).m11185v();
+        Trace.endSection();
+        Trace.beginSection("Runtime");
+        dse dseVar = dse.f13209a;
+        ArrayList arrayList = new ArrayList();
+        ArrayList arrayList2 = new ArrayList();
+        arrayList.addAll(m11185v);
+        arrayList.add(new co2(new FirebaseCommonRegistrar(), 1 == true ? 1 : 0));
+        arrayList.add(new co2(new ExecutorsRegistrar(), 1 == true ? 1 : 0));
+        arrayList2.add(pn2.m23124c(context, Context.class, new Class[0]));
+        arrayList2.add(pn2.m23124c(this, dg4.class, new Class[0]));
+        arrayList2.add(pn2.m23124c(og4Var, og4.class, new Class[0]));
+        me5 me5Var = new me5((byte) 16);
+        if ((Build.VERSION.SDK_INT >= 24 ? tf0.m27795k(context) : true) && FirebaseInitProvider.f9534b.get()) {
+            arrayList2.add(pn2.m23124c(d90Var, d90.class, new Class[0]));
         }
+        ho2 ho2Var = new ho2(dseVar, arrayList, arrayList2, me5Var);
+        this.f12042d = ho2Var;
+        Trace.endSection();
+        this.f12045g = new y06(new go2(this, context, (byte) 2));
+        this.f12046h = ho2Var.mo1371d(n73.class);
+        ag4 ag4Var = new ag4(this);
+        m4868a();
+        if (atomicBoolean.get()) {
+            yb0.f89193e.f89194a.get();
+        }
+        copyOnWriteArrayList.add(ag4Var);
+        Trace.endSection();
     }
 
     /* renamed from: c */
-    public final void m5607c(f7b f7bVar) {
-        m5611h(this.f12558p);
-        m5609e(1.0f, 320L, f7bVar);
-    }
-
-    /* renamed from: d */
-    public final void m5608d() {
-        m5611h(-1.0f);
-        m5609e(0.0f, 240L, null);
-    }
-
-    /* renamed from: e */
-    public final void m5609e(float f, long j, Runnable runnable) {
-        ValueAnimator valueAnimator = this.f12551i;
-        if (valueAnimator != null) {
-            valueAnimator.cancel();
-            this.f12551i = null;
-        }
-        if (j <= 0) {
-            this.f12550h = f;
-            m5612i();
-            if (runnable != null) {
-                runnable.run();
-                return;
+    public static dg4 m4865c() {
+        dg4 dg4Var;
+        synchronized (f12037j) {
+            dg4Var = (dg4) f12038k.get("[DEFAULT]");
+            if (dg4Var == null) {
+                throw new IllegalStateException("Default FirebaseApp is not initialized in this process " + AbstractC1027lp.m15791j() + ". Make sure to call FirebaseApp.initializeApp(Context) first.");
             }
-            return;
+            ((n73) dg4Var.f12046h.get()).m17435c();
         }
-        ValueAnimator ofFloat = ValueAnimator.ofFloat(this.f12550h, f);
-        this.f12551i = ofFloat;
-        ofFloat.addUpdateListener(new z44((Object) this, (byte) 8));
-        this.f12551i.addListener(new ag4(this, f, runnable, (byte) 0));
-        this.f12551i.setDuration(j);
-        this.f12551i.setInterpolator(d03.f10811i);
-        this.f12551i.start();
+        return dg4Var;
+    }
+
+    /* renamed from: f */
+    public static dg4 m4866f(Context context) {
+        synchronized (f12037j) {
+            if (f12038k.containsKey("[DEFAULT]")) {
+                return m4865c();
+            }
+            og4 m18597a = og4.m18597a(context);
+            if (m18597a == null) {
+                Log.w("FirebaseApp", "Default FirebaseApp failed to initialize because no default options were found. This usually means that com.google.gms:google-services was not applied to your gradle project.");
+                return null;
+            }
+            return m4867g(context, m18597a);
+        }
     }
 
     /* renamed from: g */
-    public final void m5610g() {
-        RadialGradient radialGradient;
-        int i = this.f12554l;
-        int i2 = this.f12556n;
-        zf4 zf4Var = this.f12544b;
-        if (i == i2 && this.f12552j == zf4Var.getMeasuredWidth() && this.f12553k == zf4Var.getMeasuredHeight() && Math.abs(this.f12555m - this.f12550h) <= 0.005f) {
+    public static dg4 m4867g(Context context, og4 og4Var) {
+        dg4 dg4Var;
+        AtomicReference atomicReference = bg4.f5201a;
+        if (context.getApplicationContext() instanceof Application) {
+            Application application = (Application) context.getApplicationContext();
+            AtomicReference atomicReference2 = bg4.f5201a;
+            if (atomicReference2.get() == null) {
+                bg4 bg4Var = new bg4();
+                while (true) {
+                    if (atomicReference2.compareAndSet(null, bg4Var)) {
+                        yb0.m32793b(application);
+                        yb0.f89193e.m32794a(bg4Var);
+                        break;
+                    }
+                    if (atomicReference2.get() != null) {
+                        break;
+                    }
+                }
+            }
+        }
+        if (context.getApplicationContext() != null) {
+            context = context.getApplicationContext();
+        }
+        synchronized (f12037j) {
+            C1732xt c1732xt = f12038k;
+            chh.m3699j("FirebaseApp name [DEFAULT] already exists!", !c1732xt.containsKey("[DEFAULT]"));
+            chh.m3698i(context, "Application context cannot be null.");
+            dg4Var = new dg4(context, "[DEFAULT]", og4Var);
+            c1732xt.put("[DEFAULT]", dg4Var);
+        }
+        dg4Var.m4871e();
+        return dg4Var;
+    }
+
+    /* renamed from: a */
+    public final void m4868a() {
+        chh.m3699j("FirebaseApp was deleted", !this.f12044f.get());
+    }
+
+    /* renamed from: b */
+    public final Object m4869b(Class cls) {
+        m4868a();
+        return this.f12042d.mo1369a(cls);
+    }
+
+    /* renamed from: d */
+    public final String m4870d() {
+        StringBuilder sb = new StringBuilder();
+        m4868a();
+        sb.append(keg.m14403b(this.f12040b.getBytes(Charset.defaultCharset())));
+        sb.append("+");
+        m4868a();
+        sb.append(keg.m14403b(this.f12041c.f50779b.getBytes(Charset.defaultCharset())));
+        return sb.toString();
+    }
+
+    /* renamed from: e */
+    public final void m4871e() {
+        int i = Build.VERSION.SDK_INT;
+        Context context = this.f12039a;
+        boolean m27795k = i >= 24 ? tf0.m27795k(context) : true;
+        String str = this.f12040b;
+        if (m27795k) {
+            StringBuilder sb = new StringBuilder("Device unlocked: initializing all Firebase APIs for app ");
+            m4868a();
+            sb.append(str);
+            Log.i("FirebaseApp", sb.toString());
+            m4868a();
+            this.f12042d.m10887k("[DEFAULT]".equals(str));
+            ((n73) this.f12046h.get()).m17435c();
             return;
         }
-        this.f12554l = this.f12556n;
-        this.f12552j = zf4Var.getMeasuredWidth();
-        int measuredHeight = zf4Var.getMeasuredHeight();
-        this.f12553k = measuredHeight;
-        this.f12555m = this.f12550h;
-        if (this.f12552j <= 0 || measuredHeight <= 0) {
-            return;
+        StringBuilder sb2 = new StringBuilder("Device in Direct Boot Mode: postponing initialization of Firebase APIs for app ");
+        m4868a();
+        sb2.append(str);
+        Log.i("FirebaseApp", sb2.toString());
+        AtomicReference atomicReference = cg4.f8364b;
+        if (atomicReference.get() == null) {
+            cg4 cg4Var = new cg4(context);
+            while (!atomicReference.compareAndSet(null, cg4Var)) {
+                if (atomicReference.get() != null) {
+                    return;
+                }
+            }
+            context.registerReceiver(cg4Var, new IntentFilter("android.intent.action.USER_UNLOCKED"));
         }
-        if (Build.VERSION.SDK_INT >= 29) {
-            float f = this.f12552j * 0.5f;
-            float f2 = this.f12553k * 0.4f;
-            float min = (2.0f - this.f12550h) * (Math.min(r1, r11) / 2.0f) * 1.35f;
-            ColorSpace.Named named = ColorSpace.Named.EXTENDED_SRGB;
-            long[] jArr = {Color.valueOf(Color.red(this.f12556n) / 255.0f, Color.green(this.f12556n) / 255.0f, Color.blue(this.f12556n) / 255.0f, 0.0f, ColorSpace.get(named)).pack(), Color.valueOf(Color.red(this.f12556n) / 255.0f, Color.green(this.f12556n) / 255.0f, Color.blue(this.f12556n) / 255.0f, 1.0f, ColorSpace.get(named)).pack()};
-            float[] fArr = {AbstractC1097nl.m16687U1(0.9f, 0.22f, this.f12550h), 1.0f};
-            Shader.TileMode tileMode = Shader.TileMode.CLAMP;
-            radialGradient = sh1.m24740b(f, f2, min, jArr, fArr);
-            this.f12560r = radialGradient;
-        } else {
-            RadialGradient radialGradient2 = new RadialGradient(this.f12552j * 0.5f, this.f12553k * 0.4f, (2.0f - this.f12550h) * (Math.min(r1, r11) / 2.0f) * 1.35f, new int[]{fk2.m7638o(this.f12556n, 0), this.f12556n}, new float[]{AbstractC1097nl.m16687U1(0.9f, 0.22f, this.f12550h), 1.0f}, Shader.TileMode.CLAMP);
-            this.f12560r = radialGradient2;
-            radialGradient = radialGradient2;
+    }
+
+    public final boolean equals(Object obj) {
+        if (!(obj instanceof dg4)) {
+            return false;
         }
-        this.f12561s.setShader(radialGradient);
-        zf4Var.invalidate();
-        this.f12545c.invalidate();
+        dg4 dg4Var = (dg4) obj;
+        dg4Var.m4868a();
+        return this.f12040b.equals(dg4Var.f12040b);
     }
 
     /* renamed from: h */
-    public final void m5611h(float f) {
-        Window window;
-        WindowManager.LayoutParams layoutParams;
-        View view = this.f12548f;
-        if (view != null && (layoutParams = this.f12549g) != null) {
-            layoutParams.screenBrightness = f;
-            WindowManager windowManager = this.f12547e;
-            if (windowManager != null) {
-                windowManager.updateViewLayout(view, layoutParams);
-                return;
-            }
-            return;
+    public final boolean m4872h() {
+        boolean z;
+        m4868a();
+        j23 j23Var = (j23) this.f12045g.get();
+        synchronized (j23Var) {
+            z = j23Var.f32870a;
         }
-        Activity m16700X = AbstractC1097nl.m16700X(this.f12543a);
-        if (m16700X == null) {
-            m16700X = LaunchActivity.f52611F1;
-        }
-        if (m16700X == null || m16700X.isFinishing() || (window = m16700X.getWindow()) == null) {
-            return;
-        }
-        WindowManager.LayoutParams attributes = window.getAttributes();
-        attributes.screenBrightness = f;
-        window.setAttributes(attributes);
+        return z;
     }
 
-    /* renamed from: i */
-    public final void m5612i() {
-        int i = 0;
-        while (true) {
-            ArrayList arrayList = this.f12546d;
-            if (i >= arrayList.size()) {
-                this.f12561s.setAlpha((int) (this.f12558p * 255.0f * this.f12550h));
-                this.f12544b.invalidate();
-                this.f12545c.invalidate();
-                return;
-            }
-            ((cg4) arrayList.get(i)).setInvert(this.f12550h);
-            ((cg4) arrayList.get(i)).invalidate();
-            i++;
-        }
+    public final int hashCode() {
+        return this.f12040b.hashCode();
+    }
+
+    public final String toString() {
+        s14 s14Var = new s14(this);
+        s14Var.m26555i(this.f12040b, "name");
+        s14Var.m26555i(this.f12041c, "options");
+        return s14Var.toString();
     }
 }

@@ -1,38 +1,70 @@
 package p000;
 
-import android.view.View;
+import java.util.Arrays;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class wr4 implements View.OnClickListener {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public final class wr4 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f81278a;
+    public final byte f83711a;
 
     /* renamed from: b */
-    public final /* synthetic */ as4 f81279b;
+    public final int f83712b;
 
     /* renamed from: c */
-    public final /* synthetic */ Runnable f81280c;
+    public final String f83713c;
 
-    public /* synthetic */ wr4(as4 as4Var, Runnable runnable, byte b) {
-        this.f81278a = b;
-        this.f81279b = as4Var;
-        this.f81280c = runnable;
+    /* renamed from: d */
+    public final zq4 f83714d;
+
+    /* renamed from: e */
+    public zq4[] f83715e;
+
+    /* renamed from: f */
+    public int f83716f;
+
+    /* renamed from: g */
+    public int f83717g = -1;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public wr4(int i, int i2, String str, zq4 zq4Var, int i3) {
+        this.f83711a = i;
+        this.f83712b = i2;
+        this.f83713c = str;
+        this.f83714d = zq4Var;
+        this.f83715e = new zq4[Math.max(1, i3)];
     }
 
-    @Override // android.view.View.OnClickListener
-    public final void onClick(View view) {
-        byte b = this.f81278a;
-        Runnable runnable = this.f81280c;
-        as4 as4Var = this.f81279b;
-        switch (b) {
-            case 0:
-                as4Var.m1747c(runnable);
-                break;
-            default:
-                as4Var.m1747c(runnable);
-                break;
+    /* renamed from: a */
+    public final void m31285a(zq4 zq4Var) {
+        if (zq4Var.f94070c && this.f83717g < 0) {
+            this.f83717g = this.f83716f;
         }
+        int i = this.f83716f;
+        zq4[] zq4VarArr = this.f83715e;
+        if (i == zq4VarArr.length) {
+            zq4VarArr = (zq4[]) Arrays.copyOf(zq4VarArr, i << 1);
+            this.f83715e = zq4VarArr;
+        }
+        int i2 = this.f83716f;
+        this.f83716f = i2 + 1;
+        zq4VarArr[i2] = zq4Var;
+    }
+
+    /* renamed from: b */
+    public final wq4 m31286b(boolean z) {
+        zq4[] zq4VarArr;
+        int i;
+        int i2;
+        if (!z || (i = this.f83717g) <= 0 || i >= (i2 = this.f83716f)) {
+            int i3 = this.f83716f;
+            zq4[] zq4VarArr2 = this.f83715e;
+            zq4VarArr = i3 == zq4VarArr2.length ? zq4VarArr2 : (zq4[]) Arrays.copyOf(zq4VarArr2, i3);
+        } else {
+            zq4[] zq4VarArr3 = this.f83715e;
+            zq4VarArr = yr4.m33177e(zq4VarArr3, i, zq4VarArr3, i, i2);
+        }
+        return new wq4(this.f83711a, this.f83712b, this.f83713c, this.f83714d, zq4VarArr);
     }
 }

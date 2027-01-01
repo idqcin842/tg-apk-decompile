@@ -1,25 +1,8 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class o53 {
-
+public interface o53 {
     /* renamed from: a */
-    public final long f47929a;
-
-    /* renamed from: b */
-    public final long f47930b;
-
-    /* renamed from: c */
-    public long f47931c;
-
-    /* renamed from: d */
-    public int f47932d;
-
-    public o53(long j, long j2, long j3, int i) {
-        this.f47929a = j;
-        this.f47930b = j2;
-        this.f47931c = j3;
-        this.f47932d = i;
-    }
+    void mo1248a(p53 p53Var);
 }

@@ -4,18 +4,18 @@ import ru.noties.jlatexmath.awt.Font;
 import ru.noties.jlatexmath.awt.Graphics2D;
 import ru.noties.jlatexmath.awt.geom.AffineTransform;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class CharBox extends Box {
     private final char[] arr = new char[1];
 
     /* renamed from: cf */
-    private final CharFont f49764cf;
+    private final CharFont f51625cf;
     private float italic;
     private final float size;
 
     public CharBox(Char r2) {
-        this.f49764cf = r2.getCharFont();
+        this.f51625cf = r2.getCharFont();
         this.size = r2.getMetrics().getSize();
         this.width = r2.getWidth();
         this.height = r2.getHeight();
@@ -33,7 +33,7 @@ public class CharBox extends Box {
         drawDebug(graphics2D, f, f2);
         AffineTransform transform = graphics2D.getTransform();
         graphics2D.translate(f, f2);
-        Font font = FontInfo.getFont(this.f49764cf.fontId);
+        Font font = FontInfo.getFont(this.f51625cf.fontId);
         if (Math.abs(this.size - TeXFormula.FONT_SCALE_FACTOR) > 1.0E-7f) {
             float f3 = this.size;
             float f4 = TeXFormula.FONT_SCALE_FACTOR;
@@ -43,17 +43,17 @@ public class CharBox extends Box {
             graphics2D.setFont(font);
         }
         char[] cArr = this.arr;
-        cArr[0] = this.f49764cf.f49765c;
+        cArr[0] = this.f51625cf.f51626c;
         graphics2D.drawChars(cArr, 0, 1, 0, 0);
         graphics2D.setTransform(transform);
     }
 
     @Override // org.scilab.forge.jlatexmath.Box
     public int getLastFontId() {
-        return this.f49764cf.fontId;
+        return this.f51625cf.fontId;
     }
 
     public String toString() {
-        return super.toString() + "=" + this.f49764cf.f49765c;
+        return super.toString() + "=" + this.f51625cf.f51626c;
     }
 }

@@ -1,59 +1,30 @@
 package p000;
 
-import java.util.Iterator;
-import java.util.Set;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class ugd extends lfd implements Set, p003j$.util.Set {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class ugd extends TLMethod {
+    public yqb channel;
+    public boolean enabled;
 
-    /* renamed from: b */
-    public transient cgd f72997b;
-
-    @Override // java.util.Collection, java.util.Set
-    public final boolean equals(Object obj) {
-        if (obj == this || obj == this) {
-            return true;
-        }
-        if (obj instanceof Set) {
-            Set set = (Set) obj;
-            try {
-                if (size() == set.size()) {
-                    return containsAll(set);
-                }
-            } catch (ClassCastException | NullPointerException unused) {
-            }
-        }
-        return false;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return wnc.m31181a(inputSerializedData, i, z);
     }
 
-    @Override // java.util.Collection, java.util.Set
-    public final int hashCode() {
-        Iterator it = iterator();
-        int i = 0;
-        while (it.hasNext()) {
-            Object next = it.next();
-            i += next != null ? next.hashCode() : 0;
-        }
-        return i;
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "channels.toggleViewForumAsMessages";
     }
 
-    @Override // p000.lfd
-    /* renamed from: k */
-    public cgd mo4076k() {
-        cgd cgdVar = this.f72997b;
-        if (cgdVar != null) {
-            return cgdVar;
-        }
-        cgd mo26567n = mo26567n();
-        this.f72997b = mo26567n;
-        return mo26567n;
-    }
-
-    /* renamed from: n */
-    public cgd mo26567n() {
-        Object[] array = toArray(lfd.f39262a);
-        qfd qfdVar = cgd.f8438b;
-        return cgd.m4073o(array.length, array);
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1757889771);
+        this.channel.serializeToStream(outputSerializedData);
+        outputSerializedData.writeBool(this.enabled);
     }
 }

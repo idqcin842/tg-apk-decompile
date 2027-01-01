@@ -1,319 +1,410 @@
 package p000;
 
-import android.animation.AnimatorSet;
-import android.animation.ObjectAnimator;
-import android.graphics.drawable.ShapeDrawable;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.PorterDuff;
+import android.graphics.PorterDuffXfermode;
+import android.graphics.RectF;
+import android.graphics.drawable.Drawable;
+import android.text.TextPaint;
+import android.text.TextUtils;
+import android.view.MotionEvent;
 import android.view.View;
+import android.widget.FrameLayout;
 import android.widget.ImageView;
-import org.telegram.messenger.camera.CameraSessionWrapper;
-import org.telegram.messenger.camera.CameraView;
-import org.telegram.p006ui.ActionBar.AbstractC1227e;
-import org.telegram.p006ui.ActionBar.ActionBarLayout;
-import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
-import org.telegram.p006ui.Components.ChatActivityEnterView;
-import org.telegram.p006ui.ContactsActivity;
-import org.telegram.tgnet.TLRPC;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class q51 implements View.OnClickListener {
+public final class q51 extends FrameLayout implements n54 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f58988a;
+    public final /* synthetic */ byte f61961a = 6;
 
     /* renamed from: b */
-    public final /* synthetic */ Object f58989b;
+    public Object f61962b;
 
-    public /* synthetic */ q51(rx2 rx2Var, lp9 lp9Var, a21 a21Var) {
-        this.f58988a = (byte) 23;
-        this.f58989b = lp9Var;
+    /* renamed from: c */
+    public Object f61963c;
+
+    /* renamed from: d */
+    public Object f61964d;
+
+    public q51(s7e s7eVar, Context context, boolean z) {
+        super(context);
+        mc0 mc0Var = new mc0(context);
+        this.f61962b = mc0Var;
+        mc0Var.setRoundRadius(AbstractC0361gm.m8796M(23.0f));
+        addView(mc0Var, zch.m33988d(46, 46.0f, 19, 21.0f, 6.0f, 0.0f, 6.0f));
+        if (z) {
+            addView(new wk2(context, s7eVar), zch.m33986b(22.66f, 22.66f, 83, 48.66f, 0.0f, 0.0f, 3.6599998f));
+        }
+        TextView textView = new TextView(context);
+        this.f61963c = textView;
+        tj8.m27905u(textView, 1, 16.0f);
+        z8e.m33887W(textView, w7e.f81608d5, s7eVar);
+        textView.setSingleLine(true);
+        TextUtils.TruncateAt truncateAt = TextUtils.TruncateAt.END;
+        textView.setEllipsize(truncateAt);
+        addView(textView, zch.m33988d(-1, -2.0f, 51, 80.0f, 7.0f, 0.0f, 0.0f));
+        TextView textView2 = new TextView(context);
+        this.f61964d = textView2;
+        textView2.setTextSize(1, 14.0f);
+        z8e.m33887W(textView2, w7e.f81992t6, s7eVar);
+        textView2.setSingleLine(true);
+        textView2.setEllipsize(truncateAt);
+        addView(textView2, zch.m33988d(-1, -2.0f, 51, 80.0f, 30.33f, 0.0f, 0.0f));
     }
 
-    @Override // android.view.View.OnClickListener
-    public final void onClick(View view) {
-        CameraSessionWrapper cameraSession;
-        jh5 jh5Var;
-        jh5 jh5Var2;
-        byte b = this.f58988a;
-        byte b2 = 2;
-        final byte b3 = 0;
-        final byte b4 = 1;
-        Object obj = this.f58989b;
-        switch (b) {
-            case 0:
-                ((ib7) obj).run();
-                break;
-            case 1:
-                kz8 kz8Var = (kz8) ((hl0) obj).f27363e;
-                if (!kz8Var.m14527b()) {
-                    kz8Var.setProgress(0.0f);
-                    kz8Var.m14529d();
-                    break;
-                }
-                break;
-            case 2:
-                k71 k71Var = (k71) obj;
-                CameraView cameraView = k71Var.f36049d;
-                if (cameraView != null && (cameraSession = cameraView.getCameraSession()) != null) {
-                    ShapeDrawable shapeDrawable = (ShapeDrawable) k71Var.f36061w.getBackground();
-                    AnimatorSet animatorSet = k71Var.f36062x;
-                    if (animatorSet != null) {
-                        animatorSet.cancel();
-                        k71Var.f36062x = null;
-                    }
-                    k71Var.f36062x = new AnimatorSet();
-                    ObjectAnimator ofInt = ObjectAnimator.ofInt(shapeDrawable, AbstractC0289eo.f16002e, k71Var.f36061w.getTag() == null ? 68 : 34);
-                    ofInt.addUpdateListener(new d71(k71Var, b4));
-                    k71Var.f36062x.playTogether(ofInt);
-                    k71Var.f36062x.setDuration(200L);
-                    k71Var.f36062x.setInterpolator(d03.f10808f);
-                    k71Var.f36062x.addListener(new y41(k71Var, b4));
-                    k71Var.f36062x.start();
-                    Object tag = k71Var.f36061w.getTag();
-                    ImageView imageView = k71Var.f36061w;
-                    if (tag != null) {
-                        imageView.setTag(null);
-                        cameraSession.setCurrentFlashMode("off");
-                        break;
-                    } else {
-                        imageView.setTag(1);
-                        cameraSession.setCurrentFlashMode("torch");
-                        break;
-                    }
-                }
-                break;
+    @Override // p000.n54
+    /* renamed from: A */
+    public final void mo1A(int i, float f, float f2, o54 o54Var) {
+        invalidate();
+    }
+
+    /* renamed from: a */
+    public final void m24434a(TextView textView, boolean z) {
+        o54 o54Var = (o54) this.f61963c;
+        CharSequence text = textView.getText();
+        float measureText = (text != null ? textView.getPaint().measureText(text, 0, text.length()) : 0.0f) + AbstractC0361gm.m8796M(32.0f);
+        if (z && o54Var.f49372f > 0.0f) {
+            o54Var.m18251a(measureText);
+        } else {
+            o54Var.m18253c(measureText);
+            invalidate();
+        }
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public final void dispatchDraw(Canvas canvas) {
+        float f;
+        float f2;
+        float f3;
+        int i;
+        Canvas canvas2;
+        float f4;
+        float f5;
+        switch (this.f61961a) {
             case 3:
-                o81 o81Var = (o81) obj;
-                i81 i81Var = o81Var.f48177f;
-                i81Var.m26011l();
-                i81Var.m26012m(true);
-                g81 g81Var = o81Var.f48174d0;
-                AbstractC1097nl.m16800r(g81Var);
-                g81Var.run();
-                break;
-            case 4:
-                s81 s81Var = (s81) obj;
-                d97.m5112e1().edit().putInt("aihintshown", 3).apply();
-                DialogC0078b1 dialogC0078b1 = new DialogC0078b1(s81Var.getContext(), new q13());
-                dialogC0078b1.m2104k1(s81Var.f48177f.getText());
-                dialogC0078b1.f4160a2 = new ec2(s81Var, (byte) 12);
-                dialogC0078b1.m2102i1(0L, true, new yw1(s81Var, b2));
-                dialogC0078b1.show();
+                Paint paint = (Paint) this.f61962b;
+                sb5 sb5Var = (sb5) this.f61963c;
+                paint.setColor(sb5Var.getThemedColor(w7e.f81467X5));
+                canvas.save();
+                canvas.translate(0.0f, -getTop());
+                RectF rectF = (RectF) this.f61964d;
+                rectF.set(0.0f, 0.0f, getWidth(), getHeight());
+                rectF.offset(0.0f, getTop());
+                sb5Var.m26849v0(canvas, rectF, paint);
+                canvas.restore();
+                super.dispatchDraw(canvas);
                 break;
             case 5:
-                ((w7b) obj).m30290B();
-                break;
-            case 6:
-                ((t57) obj).run();
-                break;
-            case 7:
-                ((xe1) obj).m30520A0();
-                break;
-            case 8:
-                vr1 vr1Var = ((kn1) obj).f37212b;
-                vr1Var.f77232j0.m23362p();
-                d11 d11Var = vr1Var.f77073Y1;
-                if (d11Var != null) {
-                    d11Var.m23037U0(0, null);
+                RectF rectF2 = (RectF) this.f61964d;
+                super.dispatchDraw(canvas);
+                Paint paint2 = (Paint) this.f61962b;
+                paint2.setColor(-1);
+                float width = getWidth() - (AbstractC0361gm.m8806O(5.0f) * 2.0f);
+                vl8 vl8Var = (vl8) this.f61963c;
+                float m8806O = (width - AbstractC0361gm.m8806O((vl8Var.f79341b - 1) << 1)) / vl8Var.f79341b;
+                int i2 = 0;
+                float m8806O2 = AbstractC0361gm.m8806O(5.0f);
+                while (i2 < vl8Var.f79341b) {
+                    rectF2.set(m8806O2, AbstractC0361gm.m8806O(8.0f), m8806O2 + m8806O, AbstractC0361gm.m8806O(10.0f));
+                    paint2.setAlpha(i2 < vl8Var.f79341b - 1 ? xm7.f86684d4 : xm7.f86584P1);
+                    canvas.drawRoundRect(rectF2, AbstractC0361gm.m8806O(1.0f), AbstractC0361gm.m8806O(1.0f), paint2);
+                    m8806O2 += AbstractC0361gm.m8806O(2.0f) + m8806O;
+                    i2++;
                 }
-                vr1Var.m28364ma();
-                break;
-            case 9:
-                vr1 vr1Var2 = ((fr1) obj).f19399a;
-                jh5Var = ((AbstractC1227e) vr1Var2).parentLayout;
-                if (jh5Var != null) {
-                    jh5Var2 = ((AbstractC1227e) vr1Var2).parentLayout;
-                    ((ActionBarLayout) jh5Var2).m18775o();
-                    break;
-                }
-                break;
-            case 10:
-                int i = ChatActivityEnterView.f50903W7;
-                ((xs1) obj).mo812a(Boolean.TRUE, 0, 0);
                 break;
             case 11:
-                ((w12) obj).f78882K.m23347U(null, null);
-                break;
-            case 12:
-                d52 d52Var = (d52) obj;
-                d52Var.mo2015W(true, 0, 0, 0L, false);
-                w27 w27Var = d52Var.f11444l0;
-                if (w27Var != null) {
-                    w27Var.m29236f(true);
-                    d52Var.f11444l0 = null;
-                    break;
-                }
-                break;
-            case 13:
-                i72 i72Var = (i72) obj;
-                i72Var.f29282w.setProgress(0.0f);
-                i72Var.f29282w.m14529d();
-                break;
-            case 14:
-                ((za2) obj).f89694e.m659o0(true);
-                break;
-            case 15:
-                ig2 ig2Var = (ig2) obj;
-                if (!ig2Var.f30007q1) {
-                    int i2 = ig2Var.f30006p1;
-                    if (i2 != ig2Var.f30005o1) {
-                        ig2Var.f30007q1 = true;
-                        int i3 = 70;
-                        if (i2 == 3) {
-                            b3 = 2678400;
-                        } else if (i2 == 2) {
-                            b3 = 604800;
-                        } else if (i2 == 1) {
-                            b3 = 86400;
-                        } else {
-                            i3 = 71;
-                        }
-                        int i4 = i3;
-                        xc1 xc1Var = ig2Var.f30008r1.f26527a;
-                        d97 messagesController = xc1Var.getMessagesController();
-                        TLRPC.Chat chat = xc1Var.f83242f;
-                        messagesController.m5274X4(b3, -chat.f50260id);
-                        TLRPC.ChatFull m5218N0 = xc1Var.getMessagesController().m5218N0(chat.f50260id);
-                        if (m5218N0 != null) {
-                            xc1Var.f83266x.mo9730k(-chat.f50260id, i4, null, Integer.valueOf(m5218N0.ttl_period), null, null);
-                        }
-                    }
-                    if (!ig2Var.f30007q1) {
-                        ig2Var.dismiss();
-                        break;
-                    } else {
-                        AbstractC1097nl.m16744f3(new gb2(ig2Var, (byte) 5), 200L);
-                        break;
-                    }
-                }
-                break;
-            case 16:
-                ((dk2) obj).dismiss();
-                break;
-            case 17:
-                fl2 fl2Var = (fl2) obj;
-                TLRPC.Chat chat2 = fl2Var.f19003J;
-                if (chat2 != null && !chat2.title.equals(((vp0) fl2Var.f19015r.f26690b).getText().toString())) {
-                    fl2Var.getMessagesController().m5130A(fl2Var.f19003J.f50260id, ((vp0) fl2Var.f19015r.f26690b).getText().toString(), new al2(fl2Var, b4));
-                }
-                TLRPC.Chat chat3 = fl2Var.f19003J;
-                if (chat3 != null && fl2Var.f19014n != fl2Var.f19013h) {
-                    if (chat3.default_banned_rights == null) {
-                        chat3.default_banned_rights = new TLRPC.TL_chatBannedRights();
-                    }
-                    fl2Var.f19003J.default_banned_rights.manage_linked_peers = !fl2Var.f19014n;
-                    fl2Var.getMessagesController().m5269W4(fl2Var.f19009c, fl2Var.f19003J.default_banned_rights, false, fl2Var);
-                }
-                fl2Var.finishFragment();
-                break;
-            case 18:
-                ((gl2) obj).dismiss();
-                break;
-            case 19:
-                ((zl2) obj).f90893n.f19073j1.m32302E(0);
-                break;
-            case 20:
-                fm2 fm2Var = ((am2) obj).f2350r;
-                if (!ha2.m10398w(27, fm2Var.f19075l1)) {
-                    fm2Var.dismiss();
-                    break;
+                ele eleVar = (ele) this.f61964d;
+                C1100no c1100no = eleVar.f15793f;
+                float m17824i = c1100no.m17824i();
+                int i3 = (m17824i > 0.0f ? 1 : (m17824i == 0.0f ? 0 : -1));
+                boolean z = i3 > 0;
+                float m8848W1 = AbstractC0361gm.m8848W1(0.5f, 1.0f, m17824i) * eleVar.f15776P;
+                float m8796M = AbstractC0361gm.m8796M(10.0f);
+                float m8796M2 = AbstractC0361gm.m8796M(8.33f);
+                float width2 = (getWidth() / 2.0f) + AbstractC0361gm.m8796M(12.0f);
+                float m8796M3 = AbstractC0361gm.m8796M(12.0f);
+                float max = Math.max(m8796M2 + m8796M2, c1100no.m17818c() + AbstractC0361gm.m8796M(10.0f));
+                if (z) {
+                    f3 = 2.0f;
+                    f4 = m8796M2;
+                    i = i3;
+                    f5 = m8796M3;
+                    f2 = width2;
+                    f = m8796M;
+                    canvas2 = canvas;
+                    canvas2.saveLayerAlpha(0.0f, 0.0f, getWidth(), getHeight(), xm7.f86684d4, 31);
                 } else {
-                    a21 a21Var = fm2Var.f19077n1;
-                    if (!a21Var.f133R) {
-                        a21Var.setLoading(true);
-                        d97 m5125s1 = d97.m5125s1(fm2Var.f40343a);
-                        tl2 tl2Var = new tl2(fm2Var, b2);
-                        TLRPC.TL_channels_getAdminedPublicChannels tL_channels_getAdminedPublicChannels = new TLRPC.TL_channels_getAdminedPublicChannels();
-                        tL_channels_getAdminedPublicChannels.for_community_peer = true;
-                        m5125s1.getConnectionsManager().sendRequestTyped(tL_channels_getAdminedPublicChannels, new ExecutorC1125oc(b3), new bc2((Object) m5125s1, (Object) tl2Var, (byte) 28));
-                        break;
-                    }
+                    f = m8796M;
+                    f2 = width2;
+                    f3 = 2.0f;
+                    i = i3;
+                    canvas2 = canvas;
+                    f4 = m8796M2;
+                    f5 = m8796M3;
                 }
-                break;
-            case 21:
-                ((ContactsActivity) obj).m19321l0();
-                break;
-            case 22:
-                ((iw2) obj).run();
-                break;
-            case 23:
-                lp9 lp9Var = (lp9) obj;
-                e6b e6bVar = (e6b) lp9Var.f39974b;
-                rx2[] rx2VarArr = (rx2[]) lp9Var.f39975c;
-                e6bVar.f14611a0.f33324w1 = true;
-                rx2VarArr[0].dismiss();
-                e6bVar.m6186h(true);
-                break;
-            case 24:
-                x03 x03Var = (x03) obj;
-                if (x03Var.f82136k) {
-                    x03Var.m30000d();
+                super.dispatchDraw(canvas);
+                if (z) {
+                    RectF rectF3 = AbstractC0361gm.f23037P;
+                    float f6 = max / f3;
+                    rectF3.set((f2 - f6) - AbstractC0361gm.m8796M(1.33f), f5 - f, f6 + f2 + AbstractC0361gm.m8796M(1.33f), f5 + f);
+                    AbstractC0361gm.m8919j3(rectF3, m17824i, rectF3.centerX(), rectF3.centerY());
+                    float f7 = f * m17824i;
+                    canvas2.drawRoundRect(rectF3, f7, f7, (Paint) this.f61962b);
+                    canvas2.restore();
+                }
+                if (i > 0) {
+                    canvas2.save();
+                    canvas2.scale(m8848W1, m8848W1, f2, f5);
+                    RectF rectF4 = AbstractC0361gm.f23037P;
+                    float f8 = max / f3;
+                    rectF4.set(f2 - f8, f5 - f4, f2 + f8, f5 + f4);
+                    C1689wn c1689wn = (C1689wn) this.f61963c;
+                    c1689wn.setColor(w7e.m30884q1(m17824i, c1689wn.f83307b.m14576a(w7e.m30895u0(eleVar.f15770J, c1689wn.f83306a), false)));
+                    canvas2.drawRoundRect(rectF4, f4, f4, c1689wn);
+                    c1100no.m17830p(rectF4);
+                    c1100no.f47666C = (int) (m17824i * 255.0f);
+                    c1100no.draw(canvas2);
+                    canvas2.restore();
                     break;
                 }
-                break;
-            case 25:
-                ((ehb[]) obj)[0].setChecked(!r0.f15543e.f52082h);
-                break;
-            case 26:
-                ((lu0) ((re6) obj).f62989b).f40382w0.run();
-                break;
-            case 27:
-                ug9.m26554n(3, (AbstractC1227e) obj);
-                break;
-            case 28:
-                ((z93) obj).m32207Y0(true);
                 break;
             default:
-                final pa3 pa3Var = (pa3) obj;
-                AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(pa3Var.getContext());
-                String m24195M0 = s76.m24195M0(2131752056, null);
-                DialogC1536sd dialogC1536sd = alertDialog$Builder.f50649a;
-                dialogC1536sd.f66220S = m24195M0;
-                dialogC1536sd.f66224U = s76.m24195M0(2131752054, null);
-                alertDialog$Builder.m18797g(s76.m24195M0(2131752563, null), new InterfaceC1423pd() { // from class: na3
-                    @Override // p000.InterfaceC1423pd
-                    /* renamed from: p */
-                    public final void mo879p(DialogC1536sd dialogC1536sd2, int i5) {
-                        byte b5 = b3;
-                        pa3 pa3Var2 = pa3Var;
-                        switch (b5) {
-                            case 0:
-                                pa3Var2.dismiss();
-                                break;
-                            default:
-                                pa3Var2.dismiss();
-                                ve2 ve2Var = pa3Var2.f56597Q1;
-                                ((x31) ve2Var.f75835c).m30076f0(pa3Var2.f56596P1, pa3Var2.f56599S1, pa3Var2.f56604X1);
-                                break;
-                        }
-                    }
-                });
-                alertDialog$Builder.m18800j(s76.m24195M0(2131752059, null), new InterfaceC1423pd() { // from class: na3
-                    @Override // p000.InterfaceC1423pd
-                    /* renamed from: p */
-                    public final void mo879p(DialogC1536sd dialogC1536sd2, int i5) {
-                        byte b5 = b4;
-                        pa3 pa3Var2 = pa3Var;
-                        switch (b5) {
-                            case 0:
-                                pa3Var2.dismiss();
-                                break;
-                            default:
-                                pa3Var2.dismiss();
-                                ve2 ve2Var = pa3Var2.f56597Q1;
-                                ((x31) ve2Var.f75835c).m30076f0(pa3Var2.f56596P1, pa3Var2.f56599S1, pa3Var2.f56604X1);
-                                break;
-                        }
-                    }
-                });
-                dialogC1536sd.show();
-                dialogC1536sd.m24540k();
+                super.dispatchDraw(canvas);
                 break;
         }
     }
 
-    public /* synthetic */ q51(Object obj, byte b) {
-        this.f58988a = b;
-        this.f58989b = obj;
+    @Override // android.view.ViewGroup, android.view.View
+    public final boolean dispatchTouchEvent(MotionEvent motionEvent) {
+        switch (this.f61961a) {
+            case 0:
+                if (motionEvent.getAction() != 0 || ((RectF) this.f61964d).contains(motionEvent.getX(), motionEvent.getY())) {
+                    return super.dispatchTouchEvent(motionEvent);
+                }
+                return false;
+            default:
+                return super.dispatchTouchEvent(motionEvent);
+        }
+    }
+
+    @Override // android.view.ViewGroup
+    public final boolean drawChild(Canvas canvas, View view, long j) {
+        switch (this.f61961a) {
+            case 2:
+                h15 h15Var = (h15) this.f61962b;
+                h15 h15Var2 = (h15) this.f61963c;
+                boolean drawChild = super.drawChild(canvas, view, j);
+                il2 il2Var = (il2) this.f61964d;
+                if (view == il2Var.f30729e) {
+                    int i = w7e.f81399U6;
+                    h15Var.m9580b(il2Var.getThemedColor(i));
+                    h15Var.setBounds(0, 0, getWidth(), AbstractC0361gm.f23072m);
+                    h15Var.draw(canvas);
+                    float m8832T0 = AbstractC0361gm.m8832T0(AbstractC0361gm.f23074n);
+                    if (m8832T0 > 0.0f) {
+                        h15Var2.setAlpha((int) (m8832T0 * 255.0f));
+                        h15Var2.m9580b(il2Var.getThemedColor(i));
+                        h15Var2.setBounds(0, getHeight() - AbstractC0361gm.f23074n, getWidth(), getHeight());
+                        h15Var2.draw(canvas);
+                    }
+                }
+                return drawChild;
+            case 7:
+                Paint paint = (Paint) this.f61962b;
+                if (((ewa) this.f61964d).f16544e > 1) {
+                    paint.setColor(w7e.m30895u0(w7e.f81467X5, (s7e) this.f61963c));
+                    RectF rectF = AbstractC0361gm.f23037P;
+                    rectF.set(view.getX(), view.getY(), view.getX() + view.getWidth(), view.getY() + view.getHeight());
+                    rectF.inset(-AbstractC0361gm.m8796M(1.66f), -AbstractC0361gm.m8796M(1.66f));
+                    canvas.drawRoundRect(rectF, AbstractC0361gm.m8796M(13.0f), AbstractC0361gm.m8796M(13.0f), paint);
+                }
+                return super.drawChild(canvas, view, j);
+            case 9:
+                k5b k5bVar = ((m5b) this.f61964d).f42610f;
+                if (view != k5bVar) {
+                    return super.drawChild(canvas, view, j);
+                }
+                canvas.save();
+                canvas.translate(((C1025ln) this.f61962b).m15744f(false, view.getX()), ((C1025ln) this.f61963c).m15744f(false, view.getY()));
+                k5bVar.m28607a(canvas);
+                canvas.restore();
+                return true;
+            default:
+                return super.drawChild(canvas, view, j);
+        }
+    }
+
+    @Override // android.view.View
+    public final void onDraw(Canvas canvas) {
+        switch (this.f61961a) {
+            case 0:
+                float min = Math.min(((o54) this.f61963c).f49372f, getWidth() - AbstractC0361gm.m8796M(24.0f));
+                float width = getWidth() / 2.0f;
+                float height = getHeight() / 2.0f;
+                RectF rectF = (RectF) this.f61964d;
+                float f = min / 2.0f;
+                rectF.set(width - f, height - (AbstractC0361gm.m8796M(38.0f) / 2.0f), width + f, (AbstractC0361gm.m8796M(38.0f) / 2.0f) + height);
+                int m8796M = AbstractC0361gm.m8796M(6.0f);
+                nj0 nj0Var = (nj0) this.f61962b;
+                nj0Var.setBounds(((int) rectF.left) - m8796M, ((int) rectF.top) - m8796M, ((int) rectF.right) + m8796M, ((int) rectF.bottom) + m8796M);
+                nj0Var.draw(canvas);
+                break;
+            case 10:
+                super.onDraw(canvas);
+                Paint paint = (Paint) this.f61962b;
+                paint.setColor(w7e.m30898v0(null, w7e.f81753j7, false));
+                canvas.save();
+                float measuredWidth = getMeasuredWidth();
+                TextPaint textPaint = (TextPaint) this.f61963c;
+                canvas.translate((measuredWidth - textPaint.measureText("500")) - AbstractC0361gm.m8796M(8.0f), AbstractC0361gm.m8806O(7.0f));
+                RectF rectF2 = (RectF) this.f61964d;
+                rectF2.set(0.0f, 0.0f, textPaint.measureText("500"), textPaint.getTextSize());
+                rectF2.inset(-AbstractC0361gm.m8796M(6.0f), -AbstractC0361gm.m8796M(3.0f));
+                float textSize = (textPaint.getTextSize() / 2.0f) + AbstractC0361gm.m8796M(3.0f);
+                canvas.drawRoundRect(rectF2, textSize, textSize, paint);
+                canvas.drawText("500", 0.0f, textPaint.getTextSize() - AbstractC0361gm.m8806O(2.0f), textPaint);
+                canvas.restore();
+                break;
+            default:
+                super.onDraw(canvas);
+                break;
+        }
+    }
+
+    @Override // android.view.View
+    public final boolean verifyDrawable(Drawable drawable) {
+        switch (this.f61961a) {
+            case 11:
+                return ((ele) this.f61964d).f15793f == drawable || super.verifyDrawable(drawable);
+            default:
+                return super.verifyDrawable(drawable);
+        }
+    }
+
+    @Override // p000.n54
+    /* renamed from: l0 */
+    public final void mo12l0(float f, int i) {
+    }
+
+    public /* synthetic */ q51(Context context) {
+        super(context);
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public q51(vl8 vl8Var, Context context) {
+        super(context);
+        this.f61963c = vl8Var;
+        this.f61964d = new RectF();
+        this.f61962b = new Paint(1);
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public q51(Context context, Paint paint, TextPaint textPaint) {
+        super(context);
+        this.f61962b = paint;
+        this.f61963c = textPaint;
+        this.f61964d = new RectF();
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public q51(m5b m5bVar, Context context) {
+        super(context);
+        this.f61964d = m5bVar;
+        b03 b03Var = b03.f3708h;
+        this.f61962b = new C1025ln(this, 0L, 350L, b03Var);
+        this.f61963c = new C1025ln(this, 0L, 350L, b03Var);
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public q51(il2 il2Var, Context context) {
+        super(context);
+        this.f61964d = il2Var;
+        this.f61962b = new h15(2);
+        this.f61963c = new h15(8);
+    }
+
+    public q51(zya zyaVar, Context context) {
+        super(context);
+        ImageView imageView = new ImageView(context);
+        this.f61964d = imageView;
+        z8e.m33910r(imageView, w7e.f82100xi, null, PorterDuff.Mode.MULTIPLY);
+        addView(imageView, zch.m33988d(28, 28.0f, 0, 25.0f, 12.0f, 16.0f, 0.0f));
+        TextView textView = new TextView(context);
+        this.f61962b = textView;
+        textView.setTypeface(AbstractC0361gm.m8940o());
+        z8e.m33887W(textView, w7e.f80937A6, zyaVar.f6358K0);
+        textView.setTextSize(1, 14.0f);
+        addView(textView, zch.m33988d(-1, -2.0f, 0, 68.0f, 8.0f, 16.0f, 0.0f));
+        TextView textView2 = new TextView(context);
+        this.f61963c = textView2;
+        z8e.m33887W(textView2, w7e.f81968s6, zyaVar.f6358K0);
+        textView2.setTextSize(1, 14.0f);
+        addView(textView2, zch.m33988d(-1, -2.0f, 0, 68.0f, 28.0f, 16.0f, 8.0f));
+    }
+
+    public q51(z51 z51Var, Context context) {
+        super(context);
+        s7e s7eVar;
+        this.f61963c = new o54(0, this, b03.f3708h, 350L, 0.0f);
+        this.f61964d = new RectF();
+        setWillNotDraw(false);
+        nj0 mo23031c = z51Var.getBaseSimpleGlass().f43648c.mo23031c(this, null, false);
+        s7eVar = ((AbstractC1224e) z51Var).resourceProvider;
+        mo23031c.m17690q(qfg.m24747m(s7eVar));
+        mo23031c.m17691r(AbstractC0361gm.m8796M(6.0f));
+        mo23031c.m17692s(AbstractC0361gm.m8796M(19.0f));
+        this.f61962b = mo23031c;
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public q51(x36 x36Var, Context context) {
+        super(context);
+        this.f61964d = x36Var;
+        v36 v36Var = new v36(this, context);
+        this.f61963c = v36Var;
+        LinearLayout m14952j = kx8.m14952j(context, 0);
+        addView(m14952j, zch.m33989e(-2, -1, 1));
+        TextView textView = new TextView(context);
+        this.f61962b = textView;
+        textView.setTextSize(1, 14.0f);
+        textView.setTypeface(AbstractC0361gm.m8940o());
+        m14952j.addView(v36Var, zch.m33999o(-2, -1));
+        m14952j.addView(textView, zch.m34002r(-2, -2, 16));
+        setPadding(0, AbstractC0361gm.m8796M(8.0f), 0, AbstractC0361gm.m8796M(8.0f));
+        v36Var.m26809a(false);
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public q51(sb5 sb5Var, Context context) {
+        super(context);
+        this.f61963c = sb5Var;
+        this.f61964d = new RectF();
+        this.f61962b = new Paint(1);
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public q51(ele eleVar, Context context, s7e s7eVar) {
+        super(context);
+        this.f61964d = eleVar;
+        Paint paint = new Paint(1);
+        this.f61962b = paint;
+        this.f61963c = new C1689wn(this, s7eVar);
+        paint.setXfermode(new PorterDuffXfermode(PorterDuff.Mode.CLEAR));
+        eleVar.f15793f.setCallback(this);
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public q51(ewa ewaVar, Context context, s7e s7eVar) {
+        super(context);
+        this.f61964d = ewaVar;
+        this.f61963c = s7eVar;
+        this.f61962b = new Paint(1);
     }
 }

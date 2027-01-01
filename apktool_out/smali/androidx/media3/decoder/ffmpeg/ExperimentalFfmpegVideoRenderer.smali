@@ -1,95 +1,95 @@
 .class public final Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;
-.super Lhe0;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ldf0;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lc53;
+.implements Lh53;
 
 
 # static fields
-.field public static final y0:I
+.field public static final B0:I
 
 
 # instance fields
-.field public final K:J
+.field public A0:Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoDecoder;
 
-.field public final L:I
+.field public final N:J
 
-.field public final M:Lud5;
+.field public final O:I
 
-.field public final N:Ltq;
+.field public final P:Luq9;
 
-.field public final O:Ljava/util/ArrayDeque;
+.field public final Q:Lnr;
 
-.field public final P:Li53;
+.field public final R:Ljava/util/ArrayDeque;
 
-.field public Q:Luj4;
+.field public final S:Ln53;
 
-.field public R:Luj4;
+.field public T:Lnl4;
 
-.field public S:Lo53;
+.field public U:Lnl4;
 
-.field public T:Ld53;
+.field public V:Lt53;
 
-.field public U:Li53;
+.field public W:Li53;
 
-.field public V:J
+.field public X:Ln53;
 
-.field public W:Landroidx/media3/decoder/VideoDecoderOutputBuffer;
+.field public Y:J
 
-.field public X:I
+.field public Z:Landroidx/media3/decoder/VideoDecoderOutputBuffer;
 
-.field public Y:Ljava/lang/Object;
+.field public a0:I
 
-.field public Z:Landroid/view/Surface;
+.field public b0:Ljava/lang/Object;
 
-.field public a0:Lwac;
+.field public c0:Landroid/view/Surface;
 
-.field public b0:Lwm3;
+.field public d0:Lzye;
 
-.field public c0:Lwm3;
+.field public e0:Ljo3;
 
-.field public d0:B
+.field public f0:Ljo3;
 
-.field public e0:Z
+.field public g0:B
 
-.field public f0:I
+.field public h0:Z
 
-.field public g0:J
+.field public i0:I
 
-.field public h0:J
+.field public j0:J
 
-.field public i0:Z
+.field public k0:J
 
-.field public j0:Z
+.field public l0:Z
 
-.field public k0:Z
+.field public m0:Z
 
-.field public l0:Llcc;
+.field public n0:Z
 
-.field public m0:J
+.field public o0:Lt1f;
 
-.field public n0:I
+.field public p0:J
 
-.field public o0:I
+.field public q0:I
 
-.field public p0:I
+.field public r0:I
 
-.field public q0:J
+.field public s0:I
 
-.field public r0:Lf53;
+.field public t0:J
 
-.field public s0:La24;
+.field public u0:Lk53;
 
-.field public t0:Lg50;
+.field public v0:Ln34;
 
-.field public final u0:B
+.field public w0:Lg60;
 
-.field public final v0:B
+.field public final x0:B
 
-.field public final w0:I
+.field public final y0:B
 
-.field public x0:Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoDecoder;
+.field public final z0:I
 
 
 # direct methods
@@ -105,7 +105,7 @@
 
     .line 4
     .line 5
-    invoke-static {v0, v1}, Lm8c;->g(II)I
+    invoke-static {v0, v1}, Ljwe;->g(II)I
 
     .line 6
     .line 7
@@ -117,7 +117,7 @@
 
     .line 10
     .line 11
-    invoke-static {v2, v1}, Lm8c;->g(II)I
+    invoke-static {v2, v1}, Ljwe;->g(II)I
 
     .line 12
     .line 13
@@ -136,14 +136,14 @@
 
     .line 19
     .line 20
-    sput v1, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->y0:I
+    sput v1, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->B0:I
 
     .line 21
     .line 22
     return-void
 .end method
 
-.method public constructor <init>(JLandroid/os/Handler;Lacc;I)V
+.method public constructor <init>(JLandroid/os/Handler;Le1f;I)V
     .locals 2
 
     .line 1
@@ -166,16 +166,16 @@
     const/4 v1, 0x2
 
     .line 10
-    invoke-direct {p0, v1}, Lhe0;-><init>(I)V
+    invoke-direct {p0, v1}, Ldf0;-><init>(I)V
 
     .line 11
     .line 12
     .line 13
-    iput-wide p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->K:J
+    iput-wide p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->N:J
 
     .line 14
     .line 15
-    iput p5, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->L:I
+    iput p5, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->O:I
 
     .line 16
     .line 17
@@ -186,20 +186,20 @@
     .line 20
     .line 21
     .line 22
-    iput-wide p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->h0:J
+    iput-wide p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->k0:J
 
     .line 23
     .line 24
-    new-instance p5, Ltq;
+    new-instance p5, Lnr;
 
     .line 25
     .line 26
-    invoke-direct {p5}, Ltq;-><init>()V
+    invoke-direct {p5}, Lnr;-><init>()V
 
     .line 27
     .line 28
     .line 29
-    iput-object p5, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->N:Ltq;
+    iput-object p5, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Q:Lnr;
 
     .line 30
     .line 31
@@ -212,59 +212,59 @@
     .line 34
     .line 35
     .line 36
-    iput-object p5, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->O:Ljava/util/ArrayDeque;
+    iput-object p5, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->R:Ljava/util/ArrayDeque;
 
     .line 37
     .line 38
-    new-instance p5, Li53;
+    new-instance p5, Ln53;
 
     .line 39
     .line 40
     const/4 v1, 0x0
 
     .line 41
-    invoke-direct {p5, v1, v1}, Li53;-><init>(II)V
+    invoke-direct {p5, v1, v1}, Ln53;-><init>(II)V
 
     .line 42
     .line 43
     .line 44
-    iput-object p5, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->P:Li53;
+    iput-object p5, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->S:Ln53;
 
     .line 45
     .line 46
-    new-instance p5, Lud5;
+    new-instance p5, Luq9;
 
     .line 47
     .line 48
-    invoke-direct {p5, p3, p4}, Lud5;-><init>(Landroid/os/Handler;Lacc;)V
+    invoke-direct {p5, p3, p4}, Luq9;-><init>(Landroid/os/Handler;Le1f;)V
 
     .line 49
     .line 50
     .line 51
-    iput-object p5, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->M:Lud5;
+    iput-object p5, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->P:Luq9;
 
     .line 52
     .line 53
-    iput-byte v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->d0:B
+    iput-byte v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->g0:B
 
     .line 54
     .line 55
-    iput-wide p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->V:J
+    iput-wide p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Y:J
 
     .line 56
     .line 57
     const/4 p1, -0x1
 
     .line 58
-    iput p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->X:I
+    iput p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->a0:I
 
     .line 59
     .line 60
-    iput v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->f0:I
+    iput v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->i0:I
 
     .line 61
     .line 62
-    new-instance p1, Lf53;
+    new-instance p1, Lk53;
 
     .line 63
     .line 64
@@ -273,22 +273,22 @@
     .line 65
     .line 66
     .line 67
-    iput-object p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->r0:Lf53;
+    iput-object p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->u0:Lk53;
 
     .line 68
     .line 69
-    iput v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->w0:I
+    iput v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->z0:I
 
     .line 70
     .line 71
     const/4 p1, 0x4
 
     .line 72
-    iput-byte p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->u0:B
+    iput-byte p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->x0:B
 
     .line 73
     .line 74
-    iput-byte p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->v0:B
+    iput-byte p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->y0:B
 
     .line 75
     .line 76
@@ -301,7 +301,7 @@
     .locals 1
 
     .line 1
-    iget-boolean p3, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->k0:Z
+    iget-boolean p3, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->n0:Z
 
     .line 2
     .line 3
@@ -309,7 +309,7 @@
 
     .line 4
     .line 5
-    iget-object p3, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Q:Luj4;
+    iget-object p3, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->T:Lnl4;
 
     .line 6
     .line 7
@@ -317,32 +317,32 @@
 
     .line 8
     .line 9
-    iget-object p3, p0, Lhe0;->c:Lnt6;
+    iget-object p3, p0, Ldf0;->c:Ls14;
 
     .line 10
     .line 11
-    invoke-virtual {p3}, Lnt6;->h()V
+    invoke-virtual {p3}, Ls14;->m()V
 
     .line 12
     .line 13
     .line 14
-    iget-object p4, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->P:Li53;
+    iget-object p4, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->S:Ln53;
 
     .line 15
     .line 16
-    invoke-virtual {p4}, Li53;->clear()V
+    invoke-virtual {p4}, Ln53;->clear()V
 
     .line 17
     .line 18
     .line 19
-    iget-object p4, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->P:Li53;
+    iget-object p4, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->S:Ln53;
 
     .line 20
     .line 21
     const/4 v0, 0x2
 
     .line 22
-    invoke-virtual {p0, p3, p4, v0}, Lhe0;->A(Lnt6;Li53;I)I
+    invoke-virtual {p0, p3, p4, v0}, Ldf0;->A(Ls14;Ln53;I)I
 
     .line 23
     .line 24
@@ -357,7 +357,7 @@
 
     .line 28
     .line 29
-    invoke-virtual {p0, p3}, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->P(Lnt6;)V
+    invoke-virtual {p0, p3}, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->P(Ls14;)V
 
     .line 30
     .line 31
@@ -373,11 +373,11 @@
 
     .line 35
     .line 36
-    iget-object p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->P:Li53;
+    iget-object p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->S:Ln53;
 
     .line 37
     .line 38
-    invoke-virtual {p1}, Lux0;->isEndOfStream()Z
+    invoke-virtual {p1}, Lly0;->isEndOfStream()Z
 
     .line 39
     .line 40
@@ -385,7 +385,7 @@
     move-result p1
 
     .line 42
-    invoke-static {p1}, Lyqe;->p(Z)V
+    invoke-static {p1}, Lfhh;->q(Z)V
 
     .line 43
     .line 44
@@ -393,11 +393,11 @@
     const/4 p1, 0x1
 
     .line 46
-    iput-boolean p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->j0:Z
+    iput-boolean p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->m0:Z
 
     .line 47
     .line 48
-    iput-boolean p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->k0:Z
+    iput-boolean p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->n0:Z
 
     .line 49
     .line 50
@@ -411,7 +411,7 @@
     .line 52
     .line 53
     .line 54
-    iget-object p3, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->T:Ld53;
+    iget-object p3, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->W:Li53;
 
     .line 55
     .line 56
@@ -457,12 +457,12 @@
     .line 75
     invoke-static {}, Landroid/os/Trace;->endSection()V
     :try_end_0
-    .catch Lg53; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ll53; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 76
     .line 77
     .line 78
-    iget-object p0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->r0:Lf53;
+    iget-object p0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->u0:Lk53;
 
     .line 79
     .line 80
@@ -487,16 +487,16 @@
 
     .line 87
     .line 88
-    invoke-static {p2, p3, p1}, Lpbd;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {p2, p3, p1}, Ly0g;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 89
     .line 90
     .line 91
-    iget-object p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->M:Lud5;
+    iget-object p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->P:Luq9;
 
     .line 92
     .line 93
-    iget-object p3, p2, Lud5;->b:Ljava/lang/Object;
+    iget-object p3, p2, Luq9;->b:Ljava/lang/Object;
 
     .line 94
     .line 95
@@ -508,55 +508,56 @@
 
     .line 98
     .line 99
-    new-instance p4, Lpbc;
+    new-instance p4, Leye;
 
     .line 100
     .line 101
-    const/4 v0, 0x3
+    const/16 v0, 0xc
 
     .line 102
-    invoke-direct {p4, p2, p1, v0}, Lpbc;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
-
     .line 103
+    invoke-direct {p4, p2, p1, v0}, Leye;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+
     .line 104
     .line 105
+    .line 106
     invoke-virtual {p3, p4}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
-    .line 106
     .line 107
     .line 108
-    :cond_4
-    iget-object p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Q:Luj4;
-
     .line 109
+    :cond_4
+    iget-object p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->T:Lnl4;
+
     .line 110
+    .line 111
     const/16 p3, 0xfa3
 
-    .line 111
     .line 112
+    .line 113
     const/4 p4, 0x0
 
-    .line 113
-    invoke-virtual {p0, p1, p2, p4, p3}, Lhe0;->h(Ljava/lang/Throwable;Luj4;ZI)Li14;
-
     .line 114
+    invoke-virtual {p0, p1, p2, p4, p3}, Ldf0;->e(Ljava/lang/Throwable;Lnl4;ZI)Lr24;
+
     .line 115
     .line 116
+    .line 117
     move-result-object p0
 
-    .line 117
+    .line 118
     throw p0
 
-    .line 118
+    .line 119
     :cond_5
     return-void
 .end method
 
-.method public final G(Luj4;)I
+.method public final G(Lnl4;)I
     .locals 2
 
     .line 1
-    iget-object p0, p1, Luj4;->t:Ljava/lang/String;
+    iget-object p0, p1, Lnl4;->t:Ljava/lang/String;
 
     .line 2
     .line 3
@@ -564,7 +565,7 @@
 
     .line 4
     .line 5
-    invoke-static {p0}, Lkc7;->m(Ljava/lang/String;)Z
+    invoke-static {p0}, Lzd7;->m(Ljava/lang/String;)Z
 
     .line 6
     .line 7
@@ -579,7 +580,7 @@
 
     .line 11
     .line 12
-    invoke-static {v1, v1, v1, v1}, Lws6;->a(IIII)I
+    invoke-static {v1, v1, v1, v1}, Lkx8;->b(IIII)I
 
     .line 13
     .line 14
@@ -606,7 +607,7 @@
     const/4 p0, 0x1
 
     .line 24
-    invoke-static {p0, v1, v1, v1}, Lws6;->a(IIII)I
+    invoke-static {p0, v1, v1, v1}, Lkx8;->b(IIII)I
 
     .line 25
     .line 26
@@ -618,7 +619,7 @@
 
     .line 29
     :cond_1
-    iget p0, p1, Luj4;->X:I
+    iget p0, p1, Lnl4;->X:I
 
     .line 30
     .line 31
@@ -629,7 +630,7 @@
     const/4 p0, 0x2
 
     .line 34
-    invoke-static {p0, v1, v1, v1}, Lws6;->a(IIII)I
+    invoke-static {p0, v1, v1, v1}, Lkx8;->b(IIII)I
 
     .line 35
     .line 36
@@ -648,7 +649,7 @@
     return p0
 .end method
 
-.method public final K(Luj4;)Ld53;
+.method public final K(Lnl4;)Li53;
     .locals 7
 
     .line 1
@@ -661,7 +662,7 @@
     .line 4
     .line 5
     .line 6
-    iget v0, p1, Luj4;->u:I
+    iget v0, p1, Lnl4;->u:I
 
     .line 7
     .line 8
@@ -680,7 +681,7 @@
 
     .line 13
     :cond_0
-    sget v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->y0:I
+    sget v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->B0:I
 
     .line 14
     .line 15
@@ -688,7 +689,7 @@
 
     .line 16
     :goto_1
-    iget v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->w0:I
+    iget v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->z0:I
 
     .line 17
     .line 18
@@ -707,23 +708,23 @@
 
     .line 24
     .line 25
-    iget-byte v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->u0:B
+    iget-byte v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->x0:B
 
     .line 26
     .line 27
-    iget-byte v3, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->v0:B
+    iget-byte v3, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->y0:B
 
     .line 28
     .line 29
     move-object v6, p1
 
     .line 30
-    invoke-direct/range {v1 .. v6}, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoDecoder;-><init>(IIIILuj4;)V
+    invoke-direct/range {v1 .. v6}, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoDecoder;-><init>(IIIILnl4;)V
 
     .line 31
     .line 32
     .line 33
-    iput-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->x0:Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoDecoder;
+    iput-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->A0:Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoDecoder;
 
     .line 34
     .line 35
@@ -747,7 +748,7 @@
 
     .line 4
     .line 5
-    iget-object v3, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->W:Landroidx/media3/decoder/VideoDecoderOutputBuffer;
+    iget-object v3, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Z:Landroidx/media3/decoder/VideoDecoderOutputBuffer;
 
     .line 6
     .line 7
@@ -758,7 +759,7 @@
 
     .line 9
     .line 10
-    iget-object v3, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->T:Ld53;
+    iget-object v3, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->W:Li53;
 
     .line 11
     .line 12
@@ -767,11 +768,11 @@
     .line 13
     .line 14
     .line 15
-    check-cast v3, Liia;
+    check-cast v3, Lxia;
 
     .line 16
     .line 17
-    invoke-virtual {v3}, Liia;->k()Lk53;
+    invoke-virtual {v3}, Lxia;->k()Lp53;
 
     .line 18
     .line 19
@@ -783,7 +784,7 @@
 
     .line 22
     .line 23
-    iput-object v3, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->W:Landroidx/media3/decoder/VideoDecoderOutputBuffer;
+    iput-object v3, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Z:Landroidx/media3/decoder/VideoDecoderOutputBuffer;
 
     .line 24
     .line 25
@@ -795,38 +796,38 @@
 
     .line 28
     :cond_0
-    iget-object v5, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->r0:Lf53;
+    iget-object v5, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->u0:Lk53;
 
     .line 29
     .line 30
-    iget v6, v5, Lf53;->f:I
+    iget v6, v5, Lk53;->f:I
 
     .line 31
     .line 32
-    iget v7, v3, Lk53;->skippedOutputBufferCount:I
+    iget v7, v3, Lp53;->skippedOutputBufferCount:I
 
     .line 33
     .line 34
     add-int/2addr v6, v7
 
     .line 35
-    iput v6, v5, Lf53;->f:I
+    iput v6, v5, Lk53;->f:I
 
     .line 36
     .line 37
-    iget v5, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->p0:I
+    iget v5, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->s0:I
 
     .line 38
     .line 39
     sub-int/2addr v5, v7
 
     .line 40
-    iput v5, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->p0:I
+    iput v5, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->s0:I
 
     .line 41
     .line 42
     :cond_1
-    invoke-virtual {v3}, Lux0;->isEndOfStream()Z
+    invoke-virtual {v3}, Lly0;->isEndOfStream()Z
 
     .line 43
     .line 44
@@ -847,7 +848,7 @@
 
     .line 50
     .line 51
-    iget-byte v1, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->d0:B
+    iget-byte v1, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->g0:B
 
     .line 52
     .line 53
@@ -869,7 +870,7 @@
 
     .line 62
     :cond_2
-    iget-object v1, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->W:Landroidx/media3/decoder/VideoDecoderOutputBuffer;
+    iget-object v1, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Z:Landroidx/media3/decoder/VideoDecoderOutputBuffer;
 
     .line 63
     .line 64
@@ -878,11 +879,11 @@
     .line 65
     .line 66
     .line 67
-    iput-object v5, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->W:Landroidx/media3/decoder/VideoDecoderOutputBuffer;
+    iput-object v5, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Z:Landroidx/media3/decoder/VideoDecoderOutputBuffer;
 
     .line 68
     .line 69
-    iput-boolean v7, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->k0:Z
+    iput-boolean v7, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->n0:Z
 
     .line 70
     .line 71
@@ -890,7 +891,7 @@
 
     .line 72
     :cond_3
-    iget-object v3, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->W:Landroidx/media3/decoder/VideoDecoderOutputBuffer;
+    iget-object v3, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Z:Landroidx/media3/decoder/VideoDecoderOutputBuffer;
 
     .line 73
     .line 74
@@ -899,11 +900,11 @@
     .line 75
     .line 76
     .line 77
-    iget-wide v8, v3, Lk53;->timeUs:J
+    iget-wide v8, v3, Lp53;->timeUs:J
 
     .line 78
     .line 79
-    iget-wide v10, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->g0:J
+    iget-wide v10, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->j0:J
 
     .line 80
     .line 81
@@ -922,12 +923,12 @@
 
     .line 89
     .line 90
-    iput-wide v1, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->g0:J
+    iput-wide v1, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->j0:J
 
     .line 91
     .line 92
     :cond_4
-    iget-object v3, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->W:Landroidx/media3/decoder/VideoDecoderOutputBuffer;
+    iget-object v3, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Z:Landroidx/media3/decoder/VideoDecoderOutputBuffer;
 
     .line 93
     .line 94
@@ -936,7 +937,7 @@
     .line 95
     .line 96
     .line 97
-    iget-wide v10, v3, Lk53;->timeUs:J
+    iget-wide v10, v3, Lp53;->timeUs:J
 
     .line 98
     .line 99
@@ -948,7 +949,7 @@
 
     .line 102
     .line 103
-    iget v12, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->X:I
+    iget v12, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->a0:I
 
     .line 104
     .line 105
@@ -963,7 +964,7 @@
 
     .line 109
     .line 110
-    iget-object v12, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->S:Lo53;
+    iget-object v12, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->V:Lt53;
 
     .line 111
     .line 112
@@ -972,14 +973,14 @@
     .line 113
     .line 114
     .line 115
-    iget-object v12, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->S:Lo53;
+    iget-object v12, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->V:Lt53;
 
     .line 116
     .line 117
     move v13, v4
 
     .line 118
-    iget-wide v4, v12, Lo53;->b:J
+    iget-wide v4, v12, Lt53;->b:J
 
     .line 119
     .line 120
@@ -991,7 +992,7 @@
 
     .line 123
     .line 124
-    iget v13, v12, Lo53;->d:I
+    iget v13, v12, Lt53;->d:I
 
     .line 125
     .line 126
@@ -1002,7 +1003,7 @@
 
     .line 128
     .line 129
-    iget-wide v12, v12, Lo53;->c:J
+    iget-wide v12, v12, Lt53;->c:J
 
     .line 130
     .line 131
@@ -1022,18 +1023,18 @@
 
     .line 138
     .line 139
-    iget-object v1, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->r0:Lf53;
+    iget-object v1, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->u0:Lk53;
 
     .line 140
     .line 141
-    iget v2, v1, Lf53;->f:I
+    iget v2, v1, Lk53;->f:I
 
     .line 142
     .line 143
     add-int/2addr v2, v7
 
     .line 144
-    iput v2, v1, Lf53;->f:I
+    iput v2, v1, Lk53;->f:I
 
     .line 145
     .line 146
@@ -1057,11 +1058,11 @@
     .line 154
     .line 155
     :cond_5
-    iget-object v12, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->N:Ltq;
+    iget-object v12, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Q:Lnr;
 
     .line 156
     .line 157
-    invoke-virtual {v12, v10, v11}, Ltq;->m(J)Ljava/lang/Object;
+    invoke-virtual {v12, v10, v11}, Lnr;->n(J)Ljava/lang/Object;
 
     .line 158
     .line 159
@@ -1069,7 +1070,7 @@
     move-result-object v10
 
     .line 161
-    check-cast v10, Luj4;
+    check-cast v10, Lnl4;
 
     .line 162
     .line 163
@@ -1077,7 +1078,7 @@
 
     .line 164
     .line 165
-    iput-object v10, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->R:Luj4;
+    iput-object v10, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->U:Lnl4;
 
     .line 166
     .line 167
@@ -1085,7 +1086,7 @@
 
     .line 168
     :cond_6
-    iget-object v10, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->R:Luj4;
+    iget-object v10, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->U:Lnl4;
 
     .line 169
     .line 170
@@ -1093,7 +1094,7 @@
 
     .line 171
     .line 172
-    invoke-virtual {v12}, Ltq;->l()Ljava/lang/Object;
+    invoke-virtual {v12}, Lnr;->m()Ljava/lang/Object;
 
     .line 173
     .line 174
@@ -1101,17 +1102,17 @@
     move-result-object v10
 
     .line 176
-    check-cast v10, Luj4;
+    check-cast v10, Lnl4;
 
     .line 177
     .line 178
-    iput-object v10, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->R:Luj4;
+    iput-object v10, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->U:Lnl4;
 
     .line 179
     .line 180
     :cond_7
     :goto_0
-    iget-byte v10, v0, Lhe0;->n:B
+    iget-byte v10, v0, Ldf0;->n:B
 
     .line 181
     .line 182
@@ -1131,7 +1132,7 @@
     .line 187
     .line 188
     :goto_1
-    iget v11, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->f0:I
+    iget v11, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->i0:I
 
     .line 189
     .line 190
@@ -1158,7 +1159,7 @@
     move-result-wide v11
 
     .line 201
-    invoke-static {v11, v12}, Lm8c;->T(J)J
+    invoke-static {v11, v12}, Ljwe;->X(J)J
 
     .line 202
     .line 203
@@ -1173,7 +1174,7 @@
 
     .line 207
     .line 208
-    iget-wide v7, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->q0:J
+    iget-wide v7, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->t0:J
 
     .line 209
     .line 210
@@ -1221,7 +1222,7 @@
 
     .line 229
     :cond_a
-    invoke-static {}, Lwdb;->a()V
+    invoke-static {}, Lt1e;->d()V
 
     .line 230
     .line 231
@@ -1253,7 +1254,7 @@
 
     .line 241
     .line 242
-    iget-object v1, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->R:Luj4;
+    iget-object v1, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->U:Lnl4;
 
     .line 243
     .line 244
@@ -1262,7 +1263,7 @@
     .line 245
     .line 246
     .line 247
-    invoke-virtual {v0, v3, v4, v5, v1}, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->R(Landroidx/media3/decoder/VideoDecoderOutputBuffer;JLuj4;)V
+    invoke-virtual {v0, v3, v4, v5, v1}, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->R(Landroidx/media3/decoder/VideoDecoderOutputBuffer;JLnl4;)V
 
     .line 248
     .line 249
@@ -1276,7 +1277,7 @@
     .line 252
     .line 253
     :cond_d
-    iget-byte v7, v0, Lhe0;->n:B
+    iget-byte v7, v0, Ldf0;->n:B
 
     .line 254
     .line 255
@@ -1284,7 +1285,7 @@
 
     .line 256
     .line 257
-    iget-wide v6, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->g0:J
+    iget-wide v6, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->j0:J
 
     .line 258
     .line 259
@@ -1309,7 +1310,7 @@
 
     .line 269
     .line 270
-    invoke-virtual/range {p0 .. p2}, Lhe0;->F(J)I
+    invoke-virtual/range {p0 .. p2}, Ldf0;->F(J)I
 
     .line 271
     .line 272
@@ -1321,22 +1322,22 @@
 
     .line 275
     .line 276
-    iget-object v2, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->r0:Lf53;
+    iget-object v2, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->u0:Lk53;
 
     .line 277
     .line 278
-    iget v3, v2, Lf53;->j:I
+    iget v3, v2, Lk53;->j:I
 
     .line 279
     .line 280
     add-int/2addr v3, v13
 
     .line 281
-    iput v3, v2, Lf53;->j:I
+    iput v3, v2, Lk53;->j:I
 
     .line 282
     .line 283
-    iget v2, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->p0:I
+    iget v2, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->s0:I
 
     .line 284
     .line 285
@@ -1408,7 +1409,7 @@
 
     .line 316
     .line 317
-    iget-object v1, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->R:Luj4;
+    iget-object v1, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->U:Lnl4;
 
     .line 318
     .line 319
@@ -1417,7 +1418,7 @@
     .line 320
     .line 321
     .line 322
-    invoke-virtual {v0, v3, v4, v5, v1}, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->R(Landroidx/media3/decoder/VideoDecoderOutputBuffer;JLuj4;)V
+    invoke-virtual {v0, v3, v4, v5, v1}, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->R(Landroidx/media3/decoder/VideoDecoderOutputBuffer;JLnl4;)V
 
     .line 323
     .line 324
@@ -1453,11 +1454,11 @@
 
     .line 336
     .line 337
-    iget-object v1, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->r0:Lf53;
+    iget-object v1, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->u0:Lk53;
 
     .line 338
     .line 339
-    iget v2, v1, Lf53;->f:I
+    iget v2, v1, Lk53;->f:I
 
     .line 340
     .line 341
@@ -1467,7 +1468,7 @@
     add-int/2addr v2, v13
 
     .line 343
-    iput v2, v1, Lf53;->f:I
+    iput v2, v1, Lk53;->f:I
 
     .line 344
     .line 345
@@ -1491,19 +1492,19 @@
 
     .line 352
     .line 353
-    iget v1, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->p0:I
+    iget v1, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->s0:I
 
     .line 354
     .line 355
     sub-int/2addr v1, v13
 
     .line 356
-    iput v1, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->p0:I
+    iput v1, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->s0:I
 
     .line 357
     .line 358
     :goto_8
-    iget-object v1, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->O:Ljava/util/ArrayDeque;
+    iget-object v1, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->R:Ljava/util/ArrayDeque;
 
     .line 359
     .line 360
@@ -1527,11 +1528,11 @@
     move-result-object v2
 
     .line 370
-    check-cast v2, Lo53;
+    check-cast v2, Lt53;
 
     .line 371
     .line 372
-    iget-wide v2, v2, Lo53;->a:J
+    iget-wide v2, v2, Lt53;->a:J
 
     .line 373
     .line 374
@@ -1551,7 +1552,7 @@
     move-result-object v1
 
     .line 382
-    check-cast v1, Lo53;
+    check-cast v1, Lt53;
 
     .line 383
     .line 384
@@ -1560,7 +1561,7 @@
     .line 385
     .line 386
     .line 387
-    iput-object v1, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->S:Lo53;
+    iput-object v1, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->V:Lt53;
 
     .line 388
     .line 389
@@ -1571,7 +1572,7 @@
     const/4 v1, 0x0
 
     .line 391
-    iput-object v1, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->W:Landroidx/media3/decoder/VideoDecoderOutputBuffer;
+    iput-object v1, v0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Z:Landroidx/media3/decoder/VideoDecoderOutputBuffer;
 
     .line 392
     .line 393
@@ -1583,7 +1584,7 @@
     .locals 8
 
     .line 1
-    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->O:Ljava/util/ArrayDeque;
+    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->R:Ljava/util/ArrayDeque;
 
     .line 2
     .line 3
@@ -1607,7 +1608,7 @@
     move-result-object v0
 
     .line 13
-    check-cast v0, Lo53;
+    check-cast v0, Lt53;
 
     .line 14
     .line 15
@@ -1615,7 +1616,7 @@
 
     .line 16
     :cond_0
-    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->S:Lo53;
+    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->V:Lt53;
 
     .line 17
     .line 18
@@ -1625,7 +1626,7 @@
     .line 19
     .line 20
     .line 21
-    iget-object v1, p0, Lhe0;->r:Lmq9;
+    iget-object v1, p0, Ldf0;->r:Lrr9;
 
     .line 22
     .line 23
@@ -1634,7 +1635,7 @@
     .line 24
     .line 25
     .line 26
-    invoke-interface {v1}, Lmq9;->b()I
+    invoke-interface {v1}, Lrr9;->a()I
 
     .line 27
     .line 28
@@ -1642,11 +1643,11 @@
     move-result v1
 
     .line 30
-    iput v1, v0, Lo53;->d:I
+    iput v1, v0, Lt53;->d:I
 
     .line 31
     .line 32
-    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->T:Ld53;
+    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->W:Li53;
 
     .line 33
     .line 34
@@ -1657,7 +1658,7 @@
 
     .line 36
     .line 37
-    iget-byte v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->d0:B
+    iget-byte v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->g0:B
 
     .line 38
     .line 39
@@ -1668,7 +1669,7 @@
 
     .line 41
     .line 42
-    iget-boolean v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->j0:Z
+    iget-boolean v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->m0:Z
 
     .line 43
     .line 44
@@ -1676,7 +1677,7 @@
 
     .line 45
     .line 46
-    iget-object v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->U:Li53;
+    iget-object v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->X:Ln53;
 
     .line 47
     .line 48
@@ -1684,11 +1685,11 @@
 
     .line 49
     .line 50
-    check-cast v0, Liia;
+    check-cast v0, Lxia;
 
     .line 51
     .line 52
-    invoke-virtual {v0}, Liia;->d()Ljava/lang/Object;
+    invoke-virtual {v0}, Lxia;->d()Ljava/lang/Object;
 
     .line 53
     .line 54
@@ -1699,11 +1700,11 @@
     move-object v2, v0
 
     .line 57
-    check-cast v2, Li53;
+    check-cast v2, Ln53;
 
     .line 58
     .line 59
-    iput-object v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->U:Li53;
+    iput-object v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->X:Ln53;
 
     .line 60
     .line 61
@@ -1712,7 +1713,7 @@
     .line 62
     .line 63
     :cond_1
-    iget-byte v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->d0:B
+    iget-byte v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->g0:B
 
     .line 64
     .line 65
@@ -1729,12 +1730,12 @@
     const/4 v0, 0x4
 
     .line 70
-    invoke-virtual {v2, v0}, Lux0;->setFlags(I)V
+    invoke-virtual {v2, v0}, Lly0;->setFlags(I)V
 
     .line 71
     .line 72
     .line 73
-    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->T:Ld53;
+    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->W:Li53;
 
     .line 74
     .line 75
@@ -1743,20 +1744,20 @@
     .line 76
     .line 77
     .line 78
-    check-cast v0, Liia;
+    check-cast v0, Lxia;
 
     .line 79
     .line 80
-    invoke-virtual {v0, v2}, Liia;->m(Li53;)V
+    invoke-virtual {v0, v2}, Lxia;->m(Ln53;)V
 
     .line 81
     .line 82
     .line 83
-    iput-object v4, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->U:Li53;
+    iput-object v4, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->X:Ln53;
 
     .line 84
     .line 85
-    iput-byte v3, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->d0:B
+    iput-byte v3, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->g0:B
 
     .line 86
     .line 87
@@ -1764,16 +1765,16 @@
 
     .line 88
     :cond_2
-    iget-object v0, p0, Lhe0;->c:Lnt6;
+    iget-object v0, p0, Ldf0;->c:Ls14;
 
     .line 89
     .line 90
-    invoke-virtual {v0}, Lnt6;->h()V
+    invoke-virtual {v0}, Ls14;->m()V
 
     .line 91
     .line 92
     .line 93
-    invoke-virtual {p0, v0, v2, v1}, Lhe0;->A(Lnt6;Li53;I)I
+    invoke-virtual {p0, v0, v2, v1}, Ldf0;->A(Ls14;Ln53;I)I
 
     .line 94
     .line 95
@@ -1802,7 +1803,7 @@
 
     .line 105
     .line 106
-    invoke-static {}, Lwdb;->a()V
+    invoke-static {}, Lt1e;->d()V
 
     .line 107
     .line 108
@@ -1811,7 +1812,7 @@
 
     .line 110
     :cond_3
-    invoke-virtual {v2}, Lux0;->isEndOfStream()Z
+    invoke-virtual {v2}, Lly0;->isEndOfStream()Z
 
     .line 111
     .line 112
@@ -1823,11 +1824,11 @@
 
     .line 115
     .line 116
-    iput-boolean v5, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->j0:Z
+    iput-boolean v5, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->m0:Z
 
     .line 117
     .line 118
-    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->T:Ld53;
+    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->W:Li53;
 
     .line 119
     .line 120
@@ -1836,16 +1837,16 @@
     .line 121
     .line 122
     .line 123
-    check-cast v0, Liia;
+    check-cast v0, Lxia;
 
     .line 124
     .line 125
-    invoke-virtual {v0, v2}, Liia;->m(Li53;)V
+    invoke-virtual {v0, v2}, Lxia;->m(Ln53;)V
 
     .line 126
     .line 127
     .line 128
-    iput-object v4, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->U:Li53;
+    iput-object v4, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->X:Ln53;
 
     .line 129
     .line 130
@@ -1853,7 +1854,7 @@
 
     .line 131
     :cond_4
-    iget-boolean v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->i0:Z
+    iget-boolean v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->l0:Z
 
     .line 132
     .line 133
@@ -1861,11 +1862,11 @@
 
     .line 134
     .line 135
-    iget-wide v6, v2, Li53;->e:J
+    iget-wide v6, v2, Ln53;->e:J
 
     .line 136
     .line 137
-    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Q:Luj4;
+    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->T:Lnl4;
 
     .line 138
     .line 139
@@ -1874,34 +1875,34 @@
     .line 140
     .line 141
     .line 142
-    iget-object v3, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->N:Ltq;
+    iget-object v3, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Q:Lnr;
 
     .line 143
     .line 144
-    invoke-virtual {v3, v6, v7, v0}, Ltq;->b(JLjava/lang/Object;)V
+    invoke-virtual {v3, v6, v7, v0}, Lnr;->b(JLjava/lang/Object;)V
 
     .line 145
     .line 146
     .line 147
-    iput-boolean v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->i0:Z
+    iput-boolean v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->l0:Z
 
     .line 148
     .line 149
     :cond_5
-    invoke-virtual {v2}, Li53;->g()V
+    invoke-virtual {v2}, Ln53;->c()V
 
     .line 150
     .line 151
     .line 152
-    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Q:Luj4;
+    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->T:Lnl4;
 
     .line 153
     .line 154
-    iput-object v0, v2, Li53;->a:Luj4;
+    iput-object v0, v2, Ln53;->a:Lnl4;
 
     .line 155
     .line 156
-    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->T:Ld53;
+    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->W:Li53;
 
     .line 157
     .line 158
@@ -1910,50 +1911,50 @@
     .line 159
     .line 160
     .line 161
-    check-cast v0, Liia;
+    check-cast v0, Lxia;
 
     .line 162
     .line 163
-    invoke-virtual {v0, v2}, Liia;->m(Li53;)V
+    invoke-virtual {v0, v2}, Lxia;->m(Ln53;)V
 
     .line 164
     .line 165
     .line 166
-    iget v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->p0:I
+    iget v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->s0:I
 
     .line 167
     .line 168
     add-int/2addr v0, v5
 
     .line 169
-    iput v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->p0:I
+    iput v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->s0:I
 
     .line 170
     .line 171
-    iput-boolean v5, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->e0:Z
+    iput-boolean v5, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->h0:Z
 
     .line 172
     .line 173
-    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->r0:Lf53;
+    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->u0:Lk53;
 
     .line 174
     .line 175
-    iget v1, v0, Lf53;->c:I
+    iget v1, v0, Lk53;->c:I
 
     .line 176
     .line 177
     add-int/2addr v1, v5
 
     .line 178
-    iput v1, v0, Lf53;->c:I
+    iput v1, v0, Lk53;->c:I
 
     .line 179
     .line 180
-    iget-wide v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->V:J
+    iget-wide v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Y:J
 
     .line 181
     .line 182
-    iget-wide v2, v2, Li53;->e:J
+    iget-wide v2, v2, Ln53;->e:J
 
     .line 183
     .line 184
@@ -1965,11 +1966,11 @@
     move-result-wide v0
 
     .line 188
-    iput-wide v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->V:J
+    iput-wide v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Y:J
 
     .line 189
     .line 190
-    iput-object v4, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->U:Li53;
+    iput-object v4, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->X:Ln53;
 
     .line 191
     .line 192
@@ -1977,7 +1978,7 @@
 
     .line 193
     :cond_6
-    invoke-virtual {p0, v0}, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->P(Lnt6;)V
+    invoke-virtual {p0, v0}, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->P(Ls14;)V
 
     .line 194
     .line 195
@@ -1996,11 +1997,11 @@
     const/4 v0, 0x0
 
     .line 2
-    iput v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->p0:I
+    iput v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->s0:I
 
     .line 3
     .line 4
-    iget-byte v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->d0:B
+    iget-byte v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->g0:B
 
     .line 5
     .line 6
@@ -2025,11 +2026,11 @@
     const/4 v1, 0x0
 
     .line 16
-    iput-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->U:Li53;
+    iput-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->X:Ln53;
 
     .line 17
     .line 18
-    iget-object v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->W:Landroidx/media3/decoder/VideoDecoderOutputBuffer;
+    iget-object v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Z:Landroidx/media3/decoder/VideoDecoderOutputBuffer;
 
     .line 19
     .line 20
@@ -2042,12 +2043,12 @@
     .line 23
     .line 24
     .line 25
-    iput-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->W:Landroidx/media3/decoder/VideoDecoderOutputBuffer;
+    iput-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Z:Landroidx/media3/decoder/VideoDecoderOutputBuffer;
 
     .line 26
     .line 27
     :cond_1
-    iget-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->T:Ld53;
+    iget-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->W:Li53;
 
     .line 28
     .line 29
@@ -2056,25 +2057,25 @@
     .line 30
     .line 31
     .line 32
-    check-cast v1, Liia;
+    check-cast v1, Lxia;
 
     .line 33
     .line 34
-    invoke-virtual {v1}, Liia;->flush()V
+    invoke-virtual {v1}, Lxia;->flush()V
 
     .line 35
     .line 36
     .line 37
-    iget-wide v2, p0, Lhe0;->x:J
+    iget-wide v2, p0, Ldf0;->x:J
 
     .line 38
     .line 39
-    invoke-virtual {v1, v2, v3}, Liia;->a(J)V
+    invoke-virtual {v1, v2, v3}, Lxia;->a(J)V
 
     .line 40
     .line 41
     .line 42
-    iput-boolean v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->e0:Z
+    iput-boolean v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->h0:Z
 
     .line 43
     .line 44
@@ -2085,11 +2086,11 @@
     .locals 11
 
     .line 1
-    iget-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->M:Lud5;
+    iget-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->P:Luq9;
 
     .line 2
     .line 3
-    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->T:Ld53;
+    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->W:Li53;
 
     .line 4
     .line 5
@@ -2097,20 +2098,20 @@
 
     .line 6
     .line 7
-    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->c0:Lwm3;
+    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->f0:Ljo3;
 
     .line 8
     .line 9
-    iget-object v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->b0:Lwm3;
+    iget-object v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->e0:Ljo3;
 
     .line 10
     .line 11
-    invoke-static {v2, v0}, Lop2;->C(Lwm3;Lwm3;)V
+    invoke-static {v2, v0}, Lpp2;->C(Ljo3;Ljo3;)V
 
     .line 12
     .line 13
     .line 14
-    iput-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->b0:Lwm3;
+    iput-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->e0:Ljo3;
 
     .line 15
     .line 16
@@ -2118,7 +2119,7 @@
 
     .line 17
     .line 18
-    invoke-interface {v0}, Lwm3;->h()Lzm4;
+    invoke-interface {v0}, Ljo3;->h()Lap4;
 
     .line 19
     .line 20
@@ -2130,11 +2131,11 @@
 
     .line 23
     .line 24
-    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->b0:Lwm3;
+    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->e0:Ljo3;
 
     .line 25
     .line 26
-    invoke-interface {v0}, Lwm3;->g()Lvm3;
+    invoke-interface {v0}, Ljo3;->g()Lio3;
 
     .line 27
     .line 28
@@ -2167,7 +2168,7 @@
     move-result-wide v2
 
     .line 40
-    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->t0:Lg50;
+    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->w0:Lg60;
 
     .line 41
     .line 42
@@ -2197,21 +2198,21 @@
     .line 54
     .line 55
     .line 56
-    new-instance v4, Lg50;
+    new-instance v4, Lg60;
 
     .line 57
     .line 58
-    invoke-direct {v4, v0, v8}, Lg50;-><init>(Landroid/os/Handler;B)V
+    invoke-direct {v4, v0, v8}, Lg60;-><init>(Landroid/os/Handler;B)V
 
     .line 59
     .line 60
     .line 61
-    iput-object v4, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->t0:Lg50;
+    iput-object v4, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->w0:Lg60;
 
     .line 62
     .line 63
     :cond_2
-    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Q:Luj4;
+    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->T:Lnl4;
 
     .line 64
     .line 65
@@ -2220,7 +2221,7 @@
     .line 66
     .line 67
     .line 68
-    invoke-virtual {p0, v0}, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->K(Luj4;)Ld53;
+    invoke-virtual {p0, v0}, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->K(Lnl4;)Li53;
 
     .line 69
     .line 70
@@ -2228,41 +2229,41 @@
     move-result-object v0
 
     .line 72
-    iput-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->T:Ld53;
+    iput-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->W:Li53;
 
     .line 73
     .line 74
-    iget-wide v4, p0, Lhe0;->x:J
+    iget-wide v4, p0, Ldf0;->x:J
 
     .line 75
     .line 76
-    check-cast v0, Liia;
+    check-cast v0, Lxia;
 
     .line 77
     .line 78
-    invoke-virtual {v0, v4, v5}, Liia;->a(J)V
+    invoke-virtual {v0, v4, v5}, Lxia;->a(J)V
 
     .line 79
     .line 80
     .line 81
-    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->T:Ld53;
+    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->W:Li53;
 
     .line 82
     .line 83
-    iget-object v4, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->t0:Lg50;
+    iget-object v4, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->w0:Lg60;
 
     .line 84
     .line 85
-    check-cast v0, Liia;
+    check-cast v0, Lxia;
 
     .line 86
     .line 87
-    invoke-virtual {v0, p0, v4}, Liia;->p(Lc53;Ljava/util/concurrent/Executor;)V
+    invoke-virtual {v0, p0, v4}, Lxia;->p(Lh53;Ljava/util/concurrent/Executor;)V
 
     .line 88
     .line 89
     .line 90
-    iget v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->X:I
+    iget v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->a0:I
 
     .line 91
     .line 92
@@ -2282,7 +2283,7 @@
     move-result-wide v3
 
     .line 100
-    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->T:Ld53;
+    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->W:Li53;
 
     .line 101
     .line 102
@@ -2291,7 +2292,7 @@
     .line 103
     .line 104
     .line 105
-    invoke-interface {v0}, Ld53;->getName()Ljava/lang/String;
+    invoke-interface {v0}, Li53;->getName()Ljava/lang/String;
 
     .line 106
     .line 107
@@ -2303,7 +2304,7 @@
 
     .line 110
     .line 111
-    iget-object v0, v1, Lud5;->b:Ljava/lang/Object;
+    iget-object v0, v1, Luq9;->b:Ljava/lang/Object;
 
     .line 112
     .line 113
@@ -2318,7 +2319,7 @@
 
     .line 117
     .line 118
-    new-instance v0, Lm40;
+    new-instance v0, Ll50;
 
     .line 119
     .line 120
@@ -2326,7 +2327,7 @@
 
     .line 121
     .line 122
-    invoke-direct/range {v0 .. v7}, Lm40;-><init>(Ljava/lang/Object;Ljava/lang/Object;JJB)V
+    invoke-direct/range {v0 .. v7}, Ll50;-><init>(Ljava/lang/Object;Ljava/lang/Object;JJB)V
 
     .line 123
     .line 124
@@ -2337,11 +2338,11 @@
     .line 127
     .line 128
     :cond_3
-    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->r0:Lf53;
+    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->u0:Lk53;
 
     .line 129
     .line 130
-    iget v2, v0, Lf53;->a:I
+    iget v2, v0, Lk53;->a:I
 
     .line 131
     .line 132
@@ -2349,9 +2350,9 @@
 
     .line 133
     .line 134
-    iput v2, v0, Lf53;->a:I
+    iput v2, v0, Lk53;->a:I
     :try_end_0
-    .catch Lg53; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ll53; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/lang/OutOfMemoryError; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 135
@@ -2363,11 +2364,11 @@
     move-exception v0
 
     .line 138
-    iget-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Q:Luj4;
+    iget-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->T:Lnl4;
 
     .line 139
     .line 140
-    invoke-virtual {p0, v0, v1, v8, v9}, Lhe0;->h(Ljava/lang/Throwable;Luj4;ZI)Li14;
+    invoke-virtual {p0, v0, v1, v8, v9}, Ldf0;->e(Ljava/lang/Throwable;Lnl4;ZI)Lr24;
 
     .line 141
     .line 142
@@ -2390,12 +2391,12 @@
 
     .line 149
     .line 150
-    invoke-static {v2, v3, v0}, Lpbd;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v2, v3, v0}, Ly0g;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 151
     .line 152
     .line 153
-    iget-object v2, v1, Lud5;->b:Ljava/lang/Object;
+    iget-object v2, v1, Luq9;->b:Ljava/lang/Object;
 
     .line 154
     .line 155
@@ -2407,48 +2408,49 @@
 
     .line 158
     .line 159
-    new-instance v3, Lpbc;
+    new-instance v3, Leye;
 
     .line 160
     .line 161
-    const/4 v4, 0x3
+    const/16 v4, 0xc
 
     .line 162
-    invoke-direct {v3, v1, v0, v4}, Lpbc;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
-
     .line 163
+    invoke-direct {v3, v1, v0, v4}, Leye;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+
     .line 164
     .line 165
+    .line 166
     invoke-virtual {v2, v3}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
-    .line 166
     .line 167
     .line 168
-    :cond_4
-    iget-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Q:Luj4;
-
     .line 169
-    .line 170
-    invoke-virtual {p0, v0, v1, v8, v9}, Lhe0;->h(Ljava/lang/Throwable;Luj4;ZI)Li14;
+    :cond_4
+    iget-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->T:Lnl4;
 
+    .line 170
     .line 171
+    invoke-virtual {p0, v0, v1, v8, v9}, Ldf0;->e(Ljava/lang/Throwable;Lnl4;ZI)Lr24;
+
     .line 172
     .line 173
+    .line 174
     move-result-object p0
 
-    .line 174
+    .line 175
     throw p0
 .end method
 
-.method public final P(Lnt6;)V
+.method public final P(Ls14;)V
     .locals 11
 
     .line 1
-    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->M:Lud5;
+    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->P:Luq9;
 
     .line 2
     .line 3
-    iget-object v1, v0, Lud5;->b:Ljava/lang/Object;
+    iget-object v1, v0, Luq9;->b:Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -2459,18 +2461,18 @@
     const/4 v2, 0x1
 
     .line 8
-    iput-boolean v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->i0:Z
+    iput-boolean v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->l0:Z
 
     .line 9
     .line 10
-    iget-object v3, p1, Lnt6;->c:Ljava/lang/Object;
+    iget-object v3, p1, Ls14;->c:Ljava/lang/Object;
 
     .line 11
     .line 12
     move-object v7, v3
 
     .line 13
-    check-cast v7, Luj4;
+    check-cast v7, Lnl4;
 
     .line 14
     .line 15
@@ -2479,40 +2481,40 @@
     .line 16
     .line 17
     .line 18
-    iget-object p1, p1, Lnt6;->b:Ljava/lang/Object;
+    iget-object p1, p1, Ls14;->b:Ljava/lang/Object;
 
     .line 19
     .line 20
-    check-cast p1, Lwm3;
+    check-cast p1, Ljo3;
 
     .line 21
     .line 22
-    iget-object v3, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->c0:Lwm3;
+    iget-object v3, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->f0:Ljo3;
 
     .line 23
     .line 24
-    invoke-static {v3, p1}, Lop2;->C(Lwm3;Lwm3;)V
+    invoke-static {v3, p1}, Lpp2;->C(Ljo3;Ljo3;)V
 
     .line 25
     .line 26
     .line 27
-    iput-object p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->c0:Lwm3;
+    iput-object p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->f0:Ljo3;
 
     .line 28
     .line 29
-    iget-object v6, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Q:Luj4;
+    iget-object v6, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->T:Lnl4;
 
     .line 30
     .line 31
-    iput-object v7, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Q:Luj4;
+    iput-object v7, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->T:Lnl4;
 
     .line 32
     .line 33
-    iget-object v3, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->T:Ld53;
+    iget-object v3, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->W:Li53;
 
     .line 34
     .line 35
-    const/16 v10, 0xf
+    const/16 v10, 0x1c
 
     .line 36
     .line 37
@@ -2525,7 +2527,7 @@
     .line 40
     .line 41
     .line 42
-    iget-object p0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Q:Luj4;
+    iget-object p0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->T:Lnl4;
 
     .line 43
     .line 44
@@ -2538,14 +2540,14 @@
 
     .line 48
     .line 49
-    new-instance p1, Lzob;
+    new-instance p1, Lz4b;
 
     .line 50
     .line 51
     const/4 v2, 0x0
 
     .line 52
-    invoke-direct {p1, v0, p0, v2, v10}, Lzob;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {p1, v0, p0, v2, v10}, Lz4b;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 53
     .line 54
@@ -2559,7 +2561,7 @@
 
     .line 59
     :cond_0
-    iget-object v4, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->b0:Lwm3;
+    iget-object v4, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->e0:Ljo3;
 
     .line 60
     .line 61
@@ -2567,11 +2569,11 @@
 
     .line 62
     .line 63
-    new-instance v4, Lm53;
+    new-instance v4, Lr53;
 
     .line 64
     .line 65
-    invoke-interface {v3}, Ld53;->getName()Ljava/lang/String;
+    invoke-interface {v3}, Li53;->getName()Ljava/lang/String;
 
     .line 66
     .line 67
@@ -2591,7 +2593,7 @@
 
     .line 74
     .line 75
-    invoke-direct/range {v4 .. v9}, Lm53;-><init>(Ljava/lang/String;Luj4;Luj4;II)V
+    invoke-direct/range {v4 .. v9}, Lr53;-><init>(Ljava/lang/String;Lnl4;Lnl4;II)V
 
     .line 76
     .line 77
@@ -2600,7 +2602,7 @@
 
     .line 79
     :cond_1
-    invoke-interface {v3}, Ld53;->getName()Ljava/lang/String;
+    invoke-interface {v3}, Li53;->getName()Ljava/lang/String;
 
     .line 80
     .line 81
@@ -2613,7 +2615,7 @@
     .line 84
     .line 85
     .line 86
-    new-instance v4, Lm53;
+    new-instance v4, Lr53;
 
     .line 87
     .line 88
@@ -2624,13 +2626,13 @@
 
     .line 90
     .line 91
-    invoke-direct/range {v4 .. v9}, Lm53;-><init>(Ljava/lang/String;Luj4;Luj4;II)V
+    invoke-direct/range {v4 .. v9}, Lr53;-><init>(Ljava/lang/String;Lnl4;Lnl4;II)V
 
     .line 92
     .line 93
     .line 94
     :goto_0
-    iget-byte p1, v4, Lm53;->d:B
+    iget-byte p1, v4, Lr53;->d:B
 
     .line 95
     .line 96
@@ -2638,7 +2640,7 @@
 
     .line 97
     .line 98
-    iget-boolean p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->e0:Z
+    iget-boolean p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->h0:Z
 
     .line 99
     .line 100
@@ -2646,7 +2648,7 @@
 
     .line 101
     .line 102
-    iput-byte v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->d0:B
+    iput-byte v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->g0:B
 
     .line 103
     .line 104
@@ -2666,7 +2668,7 @@
     .line 111
     :cond_3
     :goto_1
-    iget-object p0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Q:Luj4;
+    iget-object p0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->T:Lnl4;
 
     .line 112
     .line 113
@@ -2679,11 +2681,11 @@
 
     .line 117
     .line 118
-    new-instance p1, Lzob;
+    new-instance p1, Lz4b;
 
     .line 119
     .line 120
-    invoke-direct {p1, v0, p0, v4, v10}, Lzob;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {p1, v0, p0, v4, v10}, Lz4b;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 121
     .line 122
@@ -2704,30 +2706,30 @@
     const/4 v0, 0x0
 
     .line 2
-    iput-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->U:Li53;
+    iput-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->X:Ln53;
 
     .line 3
     .line 4
-    iput-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->W:Landroidx/media3/decoder/VideoDecoderOutputBuffer;
+    iput-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Z:Landroidx/media3/decoder/VideoDecoderOutputBuffer;
 
     .line 5
     .line 6
     const/4 v1, 0x0
 
     .line 7
-    iput-byte v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->d0:B
+    iput-byte v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->g0:B
 
     .line 8
     .line 9
-    iput-boolean v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->e0:Z
+    iput-boolean v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->h0:Z
 
     .line 10
     .line 11
-    iput v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->p0:I
+    iput v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->s0:I
 
     .line 12
     .line 13
-    iget-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->T:Ld53;
+    iget-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->W:Li53;
 
     .line 14
     .line 15
@@ -2735,11 +2737,11 @@
 
     .line 16
     .line 17
-    iget-object v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->r0:Lf53;
+    iget-object v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->u0:Lk53;
 
     .line 18
     .line 19
-    iget v3, v2, Lf53;->b:I
+    iget v3, v2, Lk53;->b:I
 
     .line 20
     .line 21
@@ -2747,20 +2749,20 @@
 
     .line 22
     .line 23
-    iput v3, v2, Lf53;->b:I
+    iput v3, v2, Lk53;->b:I
 
     .line 24
     .line 25
-    invoke-interface {v1}, Ld53;->release()V
+    invoke-interface {v1}, Li53;->release()V
 
     .line 26
     .line 27
     .line 28
-    iget-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->T:Ld53;
+    iget-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->W:Li53;
 
     .line 29
     .line 30
-    invoke-interface {v1}, Ld53;->getName()Ljava/lang/String;
+    invoke-interface {v1}, Li53;->getName()Ljava/lang/String;
 
     .line 31
     .line 32
@@ -2768,11 +2770,11 @@
     move-result-object v1
 
     .line 34
-    iget-object v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->M:Lud5;
+    iget-object v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->P:Luq9;
 
     .line 35
     .line 36
-    iget-object v3, v2, Lud5;->b:Ljava/lang/Object;
+    iget-object v3, v2, Luq9;->b:Ljava/lang/Object;
 
     .line 37
     .line 38
@@ -2784,50 +2786,51 @@
 
     .line 41
     .line 42
-    new-instance v4, Lpbc;
+    new-instance v4, Leye;
 
     .line 43
     .line 44
-    const/4 v5, 0x4
+    const/16 v5, 0xd
 
     .line 45
-    invoke-direct {v4, v2, v1, v5}, Lpbc;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
-
     .line 46
+    invoke-direct {v4, v2, v1, v5}, Leye;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+
     .line 47
     .line 48
+    .line 49
     invoke-virtual {v3, v4}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
-    .line 49
     .line 50
     .line 51
-    :cond_0
-    iput-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->T:Ld53;
-
     .line 52
+    :cond_0
+    iput-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->W:Li53;
+
     .line 53
-    :cond_1
-    iget-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->b0:Lwm3;
-
     .line 54
-    .line 55
-    invoke-static {v1, v0}, Lop2;->C(Lwm3;Lwm3;)V
+    :cond_1
+    iget-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->e0:Ljo3;
 
+    .line 55
     .line 56
+    invoke-static {v1, v0}, Lpp2;->C(Ljo3;Ljo3;)V
+
     .line 57
     .line 58
-    iput-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->b0:Lwm3;
-
     .line 59
+    iput-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->e0:Ljo3;
+
     .line 60
+    .line 61
     return-void
 .end method
 
-.method public final R(Landroidx/media3/decoder/VideoDecoderOutputBuffer;JLuj4;)V
+.method public final R(Landroidx/media3/decoder/VideoDecoderOutputBuffer;JLnl4;)V
     .locals 7
 
     .line 1
-    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->a0:Lwac;
+    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->d0:Lzye;
 
     .line 2
     .line 3
@@ -2835,7 +2838,7 @@
 
     .line 4
     .line 5
-    iget-object v1, p0, Lhe0;->h:Ledb;
+    iget-object v1, p0, Ldf0;->h:Lsdb;
 
     .line 6
     .line 7
@@ -2861,7 +2864,7 @@
     move-object v5, p4
 
     .line 17
-    invoke-interface/range {v0 .. v6}, Lwac;->a(JJLuj4;Landroid/media/MediaFormat;)V
+    invoke-interface/range {v0 .. v6}, Lzye;->a(JJLnl4;Landroid/media/MediaFormat;)V
 
     .line 18
     .line 19
@@ -2875,7 +2878,7 @@
     move-result-wide p2
 
     .line 24
-    invoke-static {p2, p3}, Lm8c;->T(J)J
+    invoke-static {p2, p3}, Ljwe;->X(J)J
 
     .line 25
     .line 26
@@ -2883,7 +2886,7 @@
     move-result-wide p2
 
     .line 28
-    iput-wide p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->q0:J
+    iput-wide p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->t0:J
 
     .line 29
     .line 30
@@ -2901,7 +2904,7 @@
 
     .line 35
     .line 36
-    iget-object p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Z:Landroid/view/Surface;
+    iget-object p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->c0:Landroid/view/Surface;
 
     .line 37
     .line 38
@@ -2917,11 +2920,11 @@
 
     .line 43
     .line 44
-    iget-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->l0:Llcc;
+    iget-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->o0:Lt1f;
 
     .line 45
     .line 46
-    iget-object v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->M:Lud5;
+    iget-object v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->P:Luq9;
 
     .line 47
     .line 48
@@ -2929,7 +2932,7 @@
 
     .line 49
     .line 50
-    iget v3, v1, Llcc;->a:I
+    iget v3, v1, Lt1f;->a:I
 
     .line 51
     .line 52
@@ -2937,7 +2940,7 @@
 
     .line 53
     .line 54
-    iget v1, v1, Llcc;->b:I
+    iget v1, v1, Lt1f;->b:I
 
     .line 55
     .line 56
@@ -2946,26 +2949,26 @@
     .line 57
     .line 58
     :cond_1
-    new-instance v1, Llcc;
+    new-instance v1, Lt1f;
 
     .line 59
     .line 60
-    invoke-direct {v1, p2, v0}, Llcc;-><init>(II)V
+    invoke-direct {v1, p2, v0}, Lt1f;-><init>(II)V
 
     .line 61
     .line 62
     .line 63
-    iput-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->l0:Llcc;
+    iput-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->o0:Lt1f;
 
     .line 64
     .line 65
-    invoke-virtual {v2, v1}, Lud5;->S(Llcc;)V
+    invoke-virtual {v2, v1}, Luq9;->C0(Lt1f;)V
 
     .line 66
     .line 67
     .line 68
     :cond_2
-    iget-object p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Z:Landroid/view/Surface;
+    iget-object p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->c0:Landroid/view/Surface;
 
     .line 69
     .line 70
@@ -2975,7 +2978,7 @@
     .line 72
     .line 73
     :try_start_0
-    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->x0:Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoDecoder;
+    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->A0:Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoDecoder;
 
     .line 74
     .line 75
@@ -2995,26 +2998,26 @@
     .line 81
     .line 82
     .line 83
-    iput p3, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->o0:I
+    iput p3, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->r0:I
 
     .line 84
     .line 85
-    iget-object p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->r0:Lf53;
+    iget-object p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->u0:Lk53;
 
     .line 86
     .line 87
-    iget p2, p1, Lf53;->e:I
+    iget p2, p1, Lk53;->e:I
 
     .line 88
     .line 89
     add-int/2addr p2, p4
 
     .line 90
-    iput p2, p1, Lf53;->e:I
+    iput p2, p1, Lk53;->e:I
 
     .line 91
     .line 92
-    iget p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->f0:I
+    iget p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->i0:I
 
     .line 93
     .line 94
@@ -3025,11 +3028,11 @@
 
     .line 96
     .line 97
-    iput p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->f0:I
+    iput p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->i0:I
 
     .line 98
     .line 99
-    iget-object p0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Y:Ljava/lang/Object;
+    iget-object p0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->b0:Ljava/lang/Object;
 
     .line 100
     .line 101
@@ -3037,7 +3040,7 @@
 
     .line 102
     .line 103
-    invoke-virtual {v2, p0}, Lud5;->P(Ljava/lang/Object;)V
+    invoke-virtual {v2, p0}, Luq9;->A0(Ljava/lang/Object;)V
 
     .line 104
     .line 105
@@ -3099,7 +3102,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->x0:Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoDecoder;
+    iget-object p0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->A0:Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoDecoder;
 
     .line 2
     .line 3
@@ -3119,58 +3122,58 @@
     .locals 6
 
     .line 1
-    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->r0:Lf53;
+    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->u0:Lk53;
 
     .line 2
     .line 3
-    iget v1, v0, Lf53;->h:I
+    iget v1, v0, Lk53;->h:I
 
     .line 4
     .line 5
     add-int/2addr v1, p1
 
     .line 6
-    iput v1, v0, Lf53;->h:I
+    iput v1, v0, Lk53;->h:I
 
     .line 7
     .line 8
     add-int/2addr p1, p2
 
     .line 9
-    iget p2, v0, Lf53;->g:I
+    iget p2, v0, Lk53;->g:I
 
     .line 10
     .line 11
     add-int/2addr p2, p1
 
     .line 12
-    iput p2, v0, Lf53;->g:I
+    iput p2, v0, Lk53;->g:I
 
     .line 13
     .line 14
-    iget p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->n0:I
+    iget p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->q0:I
 
     .line 15
     .line 16
     add-int/2addr p2, p1
 
     .line 17
-    iput p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->n0:I
+    iput p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->q0:I
 
     .line 18
     .line 19
-    iget p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->o0:I
+    iget p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->r0:I
 
     .line 20
     .line 21
     add-int/2addr p2, p1
 
     .line 22
-    iput p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->o0:I
+    iput p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->r0:I
 
     .line 23
     .line 24
-    iget p1, v0, Lf53;->i:I
+    iget p1, v0, Lk53;->i:I
 
     .line 25
     .line 26
@@ -3182,11 +3185,11 @@
     move-result p1
 
     .line 30
-    iput p1, v0, Lf53;->i:I
+    iput p1, v0, Lk53;->i:I
 
     .line 31
     .line 32
-    iget p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->L:I
+    iget p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->O:I
 
     .line 33
     .line 34
@@ -3194,7 +3197,7 @@
 
     .line 35
     .line 36
-    iget p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->n0:I
+    iget p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->q0:I
 
     .line 37
     .line 38
@@ -3214,7 +3217,7 @@
     move-result-wide p1
 
     .line 46
-    iget-wide v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->m0:J
+    iget-wide v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->p0:J
 
     .line 47
     .line 48
@@ -3222,15 +3225,15 @@
 
     .line 49
     .line 50
-    iget v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->n0:I
+    iget v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->q0:I
 
     .line 51
     .line 52
-    iget-object v3, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->M:Lud5;
+    iget-object v3, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->P:Luq9;
 
     .line 53
     .line 54
-    iget-object v4, v3, Lud5;->b:Ljava/lang/Object;
+    iget-object v4, v3, Luq9;->b:Ljava/lang/Object;
 
     .line 55
     .line 56
@@ -3242,11 +3245,11 @@
 
     .line 59
     .line 60
-    new-instance v5, Lybc;
+    new-instance v5, Lc1f;
 
     .line 61
     .line 62
-    invoke-direct {v5, v3, v2, v0, v1}, Lybc;-><init>(Lud5;IJ)V
+    invoke-direct {v5, v3, v2, v0, v1}, Lc1f;-><init>(Luq9;IJ)V
 
     .line 63
     .line 64
@@ -3260,11 +3263,11 @@
     const/4 v0, 0x0
 
     .line 69
-    iput v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->n0:I
+    iput v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->q0:I
 
     .line 70
     .line 71
-    iput-wide p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->m0:J
+    iput-wide p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->p0:J
 
     .line 72
     .line 73
@@ -3272,11 +3275,11 @@
     return-void
 .end method
 
-.method public final b()V
+.method public final a()V
     .locals 0
 
     .line 1
-    iget-object p0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->s0:La24;
+    iget-object p0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->v0:Ln34;
 
     .line 2
     .line 3
@@ -3284,7 +3287,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0}, La24;->a()V
+    invoke-virtual {p0}, Ln34;->a()V
 
     .line 6
     .line 7
@@ -3297,7 +3300,7 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->s0:La24;
+    iget-object p0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->v0:Ln34;
 
     .line 2
     .line 3
@@ -3305,7 +3308,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0}, La24;->a()V
+    invoke-virtual {p0}, Ln34;->a()V
 
     .line 6
     .line 7
@@ -3343,11 +3346,11 @@
 
     .line 11
     .line 12
-    iput-object p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Z:Landroid/view/Surface;
+    iput-object p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->c0:Landroid/view/Surface;
 
     .line 13
     .line 14
-    iput v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->X:I
+    iput v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->a0:I
 
     .line 15
     .line 16
@@ -3358,14 +3361,14 @@
 
     .line 18
     :cond_0
-    iput-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Z:Landroid/view/Surface;
+    iput-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->c0:Landroid/view/Surface;
 
     .line 19
     .line 20
     const/4 p1, -0x1
 
     .line 21
-    iput p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->X:I
+    iput p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->a0:I
 
     .line 22
     .line 23
@@ -3373,11 +3376,11 @@
 
     .line 24
     :goto_0
-    iget-object v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Y:Ljava/lang/Object;
+    iget-object v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->b0:Ljava/lang/Object;
 
     .line 25
     .line 26
-    iget-object v3, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->M:Lud5;
+    iget-object v3, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->P:Luq9;
 
     .line 27
     .line 28
@@ -3385,7 +3388,7 @@
 
     .line 29
     .line 30
-    iput-object p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Y:Ljava/lang/Object;
+    iput-object p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->b0:Ljava/lang/Object;
 
     .line 31
     .line 32
@@ -3393,7 +3396,7 @@
 
     .line 33
     .line 34
-    iget-object p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->T:Ld53;
+    iget-object p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->W:Li53;
 
     .line 35
     .line 36
@@ -3407,7 +3410,7 @@
     .line 40
     .line 41
     :cond_1
-    iget-object p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->l0:Llcc;
+    iget-object p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->o0:Lt1f;
 
     .line 42
     .line 43
@@ -3415,13 +3418,13 @@
 
     .line 44
     .line 45
-    invoke-virtual {v3, p1}, Lud5;->S(Llcc;)V
+    invoke-virtual {v3, p1}, Luq9;->C0(Lt1f;)V
 
     .line 46
     .line 47
     .line 48
     :cond_2
-    iget p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->f0:I
+    iget p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->i0:I
 
     .line 49
     .line 50
@@ -3433,11 +3436,11 @@
     move-result p1
 
     .line 54
-    iput p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->f0:I
+    iput p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->i0:I
 
     .line 55
     .line 56
-    iget-byte p1, p0, Lhe0;->n:B
+    iget-byte p1, p0, Ldf0;->n:B
 
     .line 57
     .line 58
@@ -3452,7 +3455,7 @@
 
     .line 62
     .line 63
-    iget-wide v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->K:J
+    iget-wide v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->N:J
 
     .line 64
     .line 65
@@ -3487,7 +3490,7 @@
     .line 79
     .line 80
     :goto_1
-    iput-wide p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->h0:J
+    iput-wide p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->k0:J
 
     .line 81
     .line 82
@@ -3495,11 +3498,11 @@
 
     .line 83
     :cond_4
-    iput-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->l0:Llcc;
+    iput-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->o0:Lt1f;
 
     .line 84
     .line 85
-    iget p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->f0:I
+    iget p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->i0:I
 
     .line 86
     .line 87
@@ -3511,7 +3514,7 @@
     move-result p1
 
     .line 91
-    iput p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->f0:I
+    iput p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->i0:I
 
     .line 92
     .line 93
@@ -3523,7 +3526,7 @@
 
     .line 95
     .line 96
-    iget-object p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->l0:Llcc;
+    iget-object p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->o0:Lt1f;
 
     .line 97
     .line 98
@@ -3531,13 +3534,13 @@
 
     .line 99
     .line 100
-    invoke-virtual {v3, p1}, Lud5;->S(Llcc;)V
+    invoke-virtual {v3, p1}, Luq9;->C0(Lt1f;)V
 
     .line 101
     .line 102
     .line 103
     :cond_6
-    iget p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->f0:I
+    iget p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->i0:I
 
     .line 104
     .line 105
@@ -3548,7 +3551,7 @@
 
     .line 107
     .line 108
-    iget-object p0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Y:Ljava/lang/Object;
+    iget-object p0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->b0:Ljava/lang/Object;
 
     .line 109
     .line 110
@@ -3556,7 +3559,7 @@
 
     .line 111
     .line 112
-    invoke-virtual {v3, p0}, Lud5;->P(Ljava/lang/Object;)V
+    invoke-virtual {v3, p0}, Luq9;->A0(Ljava/lang/Object;)V
 
     .line 113
     .line 114
@@ -3572,11 +3575,11 @@
 
     .line 118
     .line 119
-    check-cast p2, Lwac;
+    check-cast p2, Lzye;
 
     .line 120
     .line 121
-    iput-object p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->a0:Lwac;
+    iput-object p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->d0:Lzye;
 
     .line 122
     .line 123
@@ -3592,11 +3595,11 @@
 
     .line 127
     .line 128
-    check-cast p2, La24;
+    check-cast p2, Ln34;
 
     .line 129
     .line 130
-    iput-object p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->s0:La24;
+    iput-object p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->v0:Ln34;
 
     .line 131
     .line 132
@@ -3604,11 +3607,11 @@
     return-void
 .end method
 
-.method public final i()V
+.method public final f()V
     .locals 1
 
     .line 1
-    iget v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->f0:I
+    iget v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->i0:I
 
     .line 2
     .line 3
@@ -3619,7 +3622,7 @@
     const/4 v0, 0x1
 
     .line 6
-    iput v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->f0:I
+    iput v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->i0:I
 
     .line 7
     .line 8
@@ -3627,7 +3630,7 @@
     return-void
 .end method
 
-.method public final l()Ljava/lang/String;
+.method public final i()Ljava/lang/String;
     .locals 0
 
     .line 1
@@ -3638,22 +3641,22 @@
     return-object p0
 .end method
 
-.method public final n()Z
+.method public final l()Z
     .locals 0
 
     .line 1
-    iget-boolean p0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->k0:Z
+    iget-boolean p0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->n0:Z
 
     .line 2
     .line 3
     return p0
 .end method
 
-.method public final o()Z
+.method public final m()Z
     .locals 9
 
     .line 1
-    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Q:Luj4;
+    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->T:Lnl4;
 
     .line 2
     .line 3
@@ -3671,7 +3674,7 @@
 
     .line 10
     .line 11
-    invoke-virtual {p0}, Lhe0;->p()Z
+    invoke-virtual {p0}, Ldf0;->n()Z
 
     .line 12
     .line 13
@@ -3683,7 +3686,7 @@
 
     .line 16
     .line 17
-    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->W:Landroidx/media3/decoder/VideoDecoderOutputBuffer;
+    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Z:Landroidx/media3/decoder/VideoDecoderOutputBuffer;
 
     .line 18
     .line 19
@@ -3692,7 +3695,7 @@
     .line 20
     .line 21
     :cond_0
-    iget v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->f0:I
+    iget v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->i0:I
 
     .line 22
     .line 23
@@ -3703,7 +3706,7 @@
 
     .line 25
     .line 26
-    iget v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->X:I
+    iget v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->a0:I
 
     .line 27
     .line 28
@@ -3715,7 +3718,7 @@
     .line 30
     .line 31
     :cond_1
-    iput-wide v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->h0:J
+    iput-wide v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->k0:J
 
     .line 32
     .line 33
@@ -3723,7 +3726,7 @@
 
     .line 34
     :cond_2
-    iget-wide v4, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->h0:J
+    iget-wide v4, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->k0:J
 
     .line 35
     .line 36
@@ -3750,7 +3753,7 @@
     move-result-wide v5
 
     .line 46
-    iget-wide v7, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->h0:J
+    iget-wide v7, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->k0:J
 
     .line 47
     .line 48
@@ -3766,33 +3769,33 @@
 
     .line 53
     :cond_4
-    iput-wide v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->h0:J
+    iput-wide v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->k0:J
 
     .line 54
     .line 55
     return v4
 .end method
 
-.method public final q()V
+.method public final p()V
     .locals 4
 
     .line 1
-    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->M:Lud5;
+    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->P:Luq9;
 
     .line 2
     .line 3
     const/4 v1, 0x0
 
     .line 4
-    iput-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Q:Luj4;
+    iput-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->T:Lnl4;
 
     .line 5
     .line 6
-    iput-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->S:Lo53;
+    iput-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->V:Lt53;
 
     .line 7
     .line 8
-    iget-object v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->O:Ljava/util/ArrayDeque;
+    iget-object v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->R:Ljava/util/ArrayDeque;
 
     .line 9
     .line 10
@@ -3808,18 +3811,18 @@
     .line 16
     .line 17
     .line 18
-    iput-wide v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->V:J
+    iput-wide v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Y:J
 
     .line 19
     .line 20
-    iput-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->l0:Llcc;
+    iput-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->o0:Lt1f;
 
     .line 21
     .line 22
     const/4 v2, 0x0
 
     .line 23
-    iget v3, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->f0:I
+    iget v3, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->i0:I
 
     .line 24
     .line 25
@@ -3831,21 +3834,21 @@
     move-result v2
 
     .line 29
-    iput v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->f0:I
+    iput v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->i0:I
 
     .line 30
     .line 31
     :try_start_0
-    iget-object v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->c0:Lwm3;
+    iget-object v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->f0:Ljo3;
 
     .line 32
     .line 33
-    invoke-static {v2, v1}, Lop2;->C(Lwm3;Lwm3;)V
+    invoke-static {v2, v1}, Lpp2;->C(Ljo3;Ljo3;)V
 
     .line 34
     .line 35
     .line 36
-    iput-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->c0:Lwm3;
+    iput-object v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->f0:Ljo3;
 
     .line 37
     .line 38
@@ -3856,11 +3859,11 @@
     .line 39
     .line 40
     .line 41
-    iget-object p0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->r0:Lf53;
+    iget-object p0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->u0:Lk53;
 
     .line 42
     .line 43
-    invoke-virtual {v0, p0}, Lud5;->s(Lf53;)V
+    invoke-virtual {v0, p0}, Luq9;->S(Lk53;)V
 
     .line 44
     .line 45
@@ -3872,11 +3875,11 @@
     move-exception v1
 
     .line 48
-    iget-object p0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->r0:Lf53;
+    iget-object p0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->u0:Lk53;
 
     .line 49
     .line 50
-    invoke-virtual {v0, p0}, Lud5;->s(Lf53;)V
+    invoke-virtual {v0, p0}, Luq9;->S(Lk53;)V
 
     .line 51
     .line 52
@@ -3888,7 +3891,7 @@
     .locals 4
 
     .line 1
-    new-instance p1, Lf53;
+    new-instance p1, Lk53;
 
     .line 2
     .line 3
@@ -3897,15 +3900,15 @@
     .line 4
     .line 5
     .line 6
-    iput-object p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->r0:Lf53;
+    iput-object p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->u0:Lk53;
 
     .line 7
     .line 8
-    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->M:Lud5;
+    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->P:Luq9;
 
     .line 9
     .line 10
-    iget-object v1, v0, Lud5;->b:Ljava/lang/Object;
+    iget-object v1, v0, Luq9;->b:Ljava/lang/Object;
 
     .line 11
     .line 12
@@ -3917,14 +3920,14 @@
 
     .line 15
     .line 16
-    new-instance v2, Lzbc;
+    new-instance v2, Ld1f;
 
     .line 17
     .line 18
     const/4 v3, 0x0
 
     .line 19
-    invoke-direct {v2, v0, p1, v3}, Lzbc;-><init>(Lud5;Lf53;B)V
+    invoke-direct {v2, v0, p1, v3}, Ld1f;-><init>(Luq9;Lk53;B)V
 
     .line 20
     .line 21
@@ -3935,7 +3938,7 @@
     .line 24
     .line 25
     :cond_0
-    iput p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->f0:I
+    iput p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->i0:I
 
     .line 26
     .line 27
@@ -3949,15 +3952,15 @@
     const/4 p1, 0x0
 
     .line 2
-    iput-boolean p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->j0:Z
+    iput-boolean p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->m0:Z
 
     .line 3
     .line 4
-    iput-boolean p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->k0:Z
+    iput-boolean p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->n0:Z
 
     .line 5
     .line 6
-    iget-object p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->O:Ljava/util/ArrayDeque;
+    iget-object p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->R:Ljava/util/ArrayDeque;
 
     .line 7
     .line 8
@@ -3981,11 +3984,11 @@
     move-result-object p4
 
     .line 18
-    check-cast p4, Lo53;
+    check-cast p4, Lt53;
 
     .line 19
     .line 20
-    iput-object p4, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->S:Lo53;
+    iput-object p4, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->V:Lt53;
 
     .line 21
     .line 22
@@ -4002,11 +4005,11 @@
     .line 28
     .line 29
     .line 30
-    iput-wide v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->V:J
+    iput-wide v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Y:J
 
     .line 31
     .line 32
-    iget p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->f0:I
+    iget p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->i0:I
 
     .line 33
     .line 34
@@ -4021,19 +4024,19 @@
     move-result p2
 
     .line 39
-    iput p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->f0:I
+    iput p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->i0:I
 
     .line 40
     .line 41
-    iput-wide v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->g0:J
+    iput-wide v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->j0:J
 
     .line 42
     .line 43
-    iput p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->o0:I
+    iput p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->r0:I
 
     .line 44
     .line 45
-    iget-object p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->T:Ld53;
+    iget-object p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->W:Li53;
 
     .line 46
     .line 47
@@ -4055,7 +4058,7 @@
 
     .line 55
     .line 56
-    iget-wide v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->K:J
+    iget-wide v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->N:J
 
     .line 57
     .line 58
@@ -4080,7 +4083,7 @@
     .line 67
     .line 68
     :cond_2
-    iput-wide v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->h0:J
+    iput-wide v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->k0:J
 
     .line 69
     .line 70
@@ -4088,16 +4091,16 @@
 
     .line 71
     :cond_3
-    iput-wide v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->h0:J
+    iput-wide v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->k0:J
 
     .line 72
     .line 73
     :goto_0
-    iget-object p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->N:Ltq;
+    iget-object p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Q:Lnr;
 
     .line 74
     .line 75
-    invoke-virtual {p1}, Ltq;->s()I
+    invoke-virtual {p1}, Lnr;->u()I
 
     .line 76
     .line 77
@@ -4109,12 +4112,12 @@
 
     .line 80
     .line 81
-    iput-boolean p4, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->i0:Z
+    iput-boolean p4, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->l0:Z
 
     .line 82
     .line 83
     :cond_4
-    invoke-virtual {p1}, Ltq;->f()V
+    invoke-virtual {p1}, Lnr;->g()V
 
     .line 84
     .line 85
@@ -4129,7 +4132,7 @@
     const/4 v0, 0x0
 
     .line 2
-    iput v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->n0:I
+    iput v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->q0:I
 
     .line 3
     .line 4
@@ -4141,7 +4144,7 @@
     move-result-wide v0
 
     .line 8
-    iput-wide v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->m0:J
+    iput-wide v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->p0:J
 
     .line 9
     .line 10
@@ -4153,7 +4156,7 @@
     move-result-wide v0
 
     .line 14
-    invoke-static {v0, v1}, Lm8c;->T(J)J
+    invoke-static {v0, v1}, Ljwe;->X(J)J
 
     .line 15
     .line 16
@@ -4161,7 +4164,7 @@
     move-result-wide v0
 
     .line 18
-    iput-wide v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->q0:J
+    iput-wide v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->t0:J
 
     .line 19
     .line 20
@@ -4179,11 +4182,11 @@
     .line 4
     .line 5
     .line 6
-    iput-wide v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->h0:J
+    iput-wide v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->k0:J
 
     .line 7
     .line 8
-    iget v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->n0:I
+    iget v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->q0:I
 
     .line 9
     .line 10
@@ -4199,7 +4202,7 @@
     move-result-wide v0
 
     .line 16
-    iget-wide v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->m0:J
+    iget-wide v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->p0:J
 
     .line 17
     .line 18
@@ -4207,15 +4210,15 @@
 
     .line 19
     .line 20
-    iget v4, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->n0:I
+    iget v4, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->q0:I
 
     .line 21
     .line 22
-    iget-object v5, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->M:Lud5;
+    iget-object v5, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->P:Luq9;
 
     .line 23
     .line 24
-    iget-object v6, v5, Lud5;->b:Ljava/lang/Object;
+    iget-object v6, v5, Luq9;->b:Ljava/lang/Object;
 
     .line 25
     .line 26
@@ -4227,11 +4230,11 @@
 
     .line 29
     .line 30
-    new-instance v7, Lybc;
+    new-instance v7, Lc1f;
 
     .line 31
     .line 32
-    invoke-direct {v7, v5, v4, v2, v3}, Lybc;-><init>(Lud5;IJ)V
+    invoke-direct {v7, v5, v4, v2, v3}, Lc1f;-><init>(Luq9;IJ)V
 
     .line 33
     .line 34
@@ -4245,11 +4248,11 @@
     const/4 v2, 0x0
 
     .line 39
-    iput v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->n0:I
+    iput v2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->q0:I
 
     .line 40
     .line 41
-    iput-wide v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->m0:J
+    iput-wide v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->p0:J
 
     .line 42
     .line 43
@@ -4257,11 +4260,11 @@
     return-void
 .end method
 
-.method public final y([Luj4;JJLuv6;)V
+.method public final y([Lnl4;JJLmx6;)V
     .locals 8
 
     .line 1
-    iget-object p1, p0, Lhe0;->r:Lmq9;
+    iget-object p1, p0, Ldf0;->r:Lrr9;
 
     .line 2
     .line 3
@@ -4270,7 +4273,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-interface {p1}, Lmq9;->b()I
+    invoke-interface {p1}, Lrr9;->a()I
 
     .line 7
     .line 8
@@ -4278,7 +4281,7 @@
     move-result v7
 
     .line 10
-    iget-object p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->S:Lo53;
+    iget-object p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->V:Lt53;
 
     .line 11
     .line 12
@@ -4286,7 +4289,7 @@
 
     .line 13
     .line 14
-    iget-object p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->O:Ljava/util/ArrayDeque;
+    iget-object p1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->R:Ljava/util/ArrayDeque;
 
     .line 15
     .line 16
@@ -4302,7 +4305,7 @@
 
     .line 21
     .line 22
-    iget p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->p0:I
+    iget p2, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->s0:I
 
     .line 23
     .line 24
@@ -4311,22 +4314,22 @@
     .line 25
     .line 26
     :cond_0
-    new-instance v0, Lo53;
+    new-instance v0, Lt53;
 
     .line 27
     .line 28
-    iget-wide v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->V:J
+    iget-wide v1, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->Y:J
 
     .line 29
     .line 30
-    iget-wide v5, p0, Lhe0;->I:J
+    iget-wide v5, p0, Ldf0;->L:J
 
     .line 31
     .line 32
     move-wide v3, p4
 
     .line 33
-    invoke-direct/range {v0 .. v7}, Lo53;-><init>(JJJI)V
+    invoke-direct/range {v0 .. v7}, Lt53;-><init>(JJJI)V
 
     .line 34
     .line 35
@@ -4343,7 +4346,7 @@
     move-wide v3, p4
 
     .line 41
-    new-instance v0, Lo53;
+    new-instance v0, Lt53;
 
     .line 42
     .line 43
@@ -4354,16 +4357,16 @@
     .line 46
     .line 47
     .line 48
-    iget-wide v5, p0, Lhe0;->I:J
+    iget-wide v5, p0, Ldf0;->L:J
 
     .line 49
     .line 50
-    invoke-direct/range {v0 .. v7}, Lo53;-><init>(JJJI)V
+    invoke-direct/range {v0 .. v7}, Lt53;-><init>(JJJI)V
 
     .line 51
     .line 52
     .line 53
-    iput-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->S:Lo53;
+    iput-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->V:Lt53;
 
     .line 54
     .line 55
@@ -4374,7 +4377,7 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->O:Ljava/util/ArrayDeque;
+    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->R:Ljava/util/ArrayDeque;
 
     .line 2
     .line 3
@@ -4398,7 +4401,7 @@
     move-result-object v0
 
     .line 13
-    check-cast v0, Lo53;
+    check-cast v0, Lt53;
 
     .line 14
     .line 15
@@ -4406,7 +4409,7 @@
 
     .line 16
     :cond_0
-    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->S:Lo53;
+    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/ExperimentalFfmpegVideoRenderer;->V:Lt53;
 
     .line 17
     .line 18
@@ -4415,11 +4418,11 @@
 
     .line 19
     .line 20
-    iget-wide v1, p0, Lhe0;->I:J
+    iget-wide v1, p0, Ldf0;->L:J
 
     .line 21
     .line 22
-    iput-wide v1, v0, Lo53;->c:J
+    iput-wide v1, v0, Lt53;->c:J
 
     .line 23
     .line 24

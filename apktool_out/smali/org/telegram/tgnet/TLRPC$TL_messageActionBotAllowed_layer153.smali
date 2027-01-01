@@ -1,6 +1,6 @@
 .class public Lorg/telegram/tgnet/TLRPC$TL_messageActionBotAllowed_layer153;
-.super Lorg/telegram/tgnet/TLRPC$MessageAction;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lb0c;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -18,16 +18,12 @@
 .field public static final constructor:I = -0x54165002
 
 
-# instance fields
-.field public domain:Ljava/lang/String;
-
-
 # direct methods
 .method public constructor <init>()V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lorg/telegram/tgnet/TLRPC$MessageAction;-><init>()V
+    invoke-direct {p0}, Lzzb;-><init>()V
 
     .line 2
     .line 3
@@ -49,7 +45,7 @@
     move-result-object p1
 
     .line 5
-    iput-object p1, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionBotAllowed_layer153;->domain:Ljava/lang/String;
+    iput-object p1, p0, Lb0c;->domain:Ljava/lang/String;
 
     .line 6
     .line 7
@@ -70,7 +66,7 @@
     .line 5
     .line 6
     .line 7
-    iget-object p0, p0, Lorg/telegram/tgnet/TLRPC$TL_messageActionBotAllowed_layer153;->domain:Ljava/lang/String;
+    iget-object p0, p0, Lb0c;->domain:Ljava/lang/String;
 
     .line 8
     .line 9

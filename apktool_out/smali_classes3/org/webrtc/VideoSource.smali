@@ -1,6 +1,6 @@
 .class public Lorg/webrtc/VideoSource;
 .super Lorg/webrtc/MediaSource;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # annotations
@@ -219,15 +219,15 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lpbc;
+    new-instance v0, Leye;
 
     .line 2
     .line 3
-    const/16 v1, 0x8
+    const/16 v1, 0x11
 
     .line 4
     .line 5
-    invoke-direct {v0, p0, p1, v1}, Lpbc;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct {v0, p0, p1, v1}, Leye;-><init>(Ljava/lang/Object;Ljava/lang/Object;B)V
 
     .line 6
     .line 7
@@ -339,9 +339,9 @@
     .locals 8
 
     .line 34
-    new-instance v0, Lhv9;
+    new-instance v0, Lbs9;
 
-    const/16 v7, 0xd
+    const/16 v7, 0xf
 
     move-object v1, p0
 
@@ -355,7 +355,7 @@
 
     move-object v6, p5
 
-    invoke-direct/range {v0 .. v7}, Lhv9;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
+    invoke-direct/range {v0 .. v7}, Lbs9;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
     invoke-virtual {v1, v0}, Lorg/webrtc/MediaSource;->runWithReference(Ljava/lang/Runnable;)V
 
@@ -412,15 +412,15 @@
     .locals 2
 
     .line 1
-    new-instance v0, Li18;
+    new-instance v0, Lg38;
 
     .line 2
     .line 3
-    const/16 v1, 0x18
+    const/16 v1, 0x17
 
     .line 4
     .line 5
-    invoke-direct {v0, v1, p0, p1}, Li18;-><init>(BLjava/lang/Object;Z)V
+    invoke-direct {v0, v1, p0, p1}, Lg38;-><init>(BLjava/lang/Object;Z)V
 
     .line 6
     .line 7
@@ -487,14 +487,14 @@
 
     .line 24
     .line 25
-    new-instance v1, Lbx0;
+    new-instance v1, Lrx0;
 
     .line 26
     .line 27
     const/4 v2, 0x2
 
     .line 28
-    invoke-direct {v1, p0, v2}, Lbx0;-><init>(Ljava/lang/Object;B)V
+    invoke-direct {v1, p0, v2}, Lrx0;-><init>(Ljava/lang/Object;B)V
 
     .line 29
     .line 30

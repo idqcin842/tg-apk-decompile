@@ -1,89 +1,38 @@
 package p000;
 
-import android.view.View;
-import org.telegram.tgnet.TLObject;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class y06 {
-
-    /* renamed from: a */
-    public gp2 f85511a;
-
-    /* renamed from: b */
-    public int f85512b;
+public final class y06 implements yv8 {
 
     /* renamed from: c */
-    public int f85513c;
-
-    /* renamed from: d */
-    public boolean f85514d;
-
-    /* renamed from: e */
-    public boolean f85515e;
+    public static final Object f88090c = new Object();
 
     /* renamed from: a */
-    public final void m31229a() {
-        boolean z = this.f85514d;
-        gp2 gp2Var = this.f85511a;
-        this.f85513c = z ? gp2Var.mo9736f() : gp2Var.mo9740j();
-    }
+    public volatile Object f88091a = f88090c;
 
     /* renamed from: b */
-    public final void m31230b(int i, View view) {
-        gp2 gp2Var = this.f85511a;
-        int mo9741k = Integer.MIN_VALUE == gp2Var.f24612a ? 0 : gp2Var.mo9741k() - gp2Var.f24612a;
-        if (mo9741k >= 0) {
-            boolean z = this.f85514d;
-            gp2 gp2Var2 = this.f85511a;
-            if (z) {
-                int mo9731a = gp2Var2.mo9731a(view);
-                gp2 gp2Var3 = this.f85511a;
-                this.f85513c = (Integer.MIN_VALUE != gp2Var3.f24612a ? gp2Var3.mo9741k() - gp2Var3.f24612a : 0) + mo9731a;
-            } else {
-                this.f85513c = gp2Var2.mo9734d(view);
-            }
-            this.f85512b = i;
-            return;
-        }
-        this.f85512b = i;
-        boolean z2 = this.f85514d;
-        gp2 gp2Var4 = this.f85511a;
-        if (!z2) {
-            int mo9734d = gp2Var4.mo9734d(view);
-            int mo9740j = mo9734d - this.f85511a.mo9740j();
-            this.f85513c = mo9734d;
-            if (mo9740j > 0) {
-                int mo9736f = (this.f85511a.mo9736f() - Math.min(0, (this.f85511a.mo9736f() - mo9741k) - this.f85511a.mo9731a(view))) - (this.f85511a.mo9732b(view) + mo9734d);
-                if (mo9736f < 0) {
-                    this.f85513c -= Math.min(mo9740j, -mo9736f);
-                    return;
-                }
-                return;
-            }
-            return;
-        }
-        int mo9736f2 = (gp2Var4.mo9736f() - mo9741k) - this.f85511a.mo9731a(view);
-        this.f85513c = this.f85511a.mo9736f() - mo9736f2;
-        if (mo9736f2 > 0) {
-            int mo9732b = this.f85513c - this.f85511a.mo9732b(view);
-            int mo9740j2 = this.f85511a.mo9740j();
-            int min = mo9732b - (Math.min(this.f85511a.mo9734d(view) - mo9740j2, 0) + mo9740j2);
-            if (min < 0) {
-                this.f85513c = Math.min(mo9736f2, -min) + this.f85513c;
-            }
-        }
+    public volatile yv8 f88092b;
+
+    public y06(yv8 yv8Var) {
+        this.f88092b = yv8Var;
     }
 
-    /* renamed from: c */
-    public final void m31231c() {
-        this.f85512b = -1;
-        this.f85513c = TLObject.FLAG_31;
-        this.f85514d = false;
-        this.f85515e = false;
-    }
-
-    public final String toString() {
-        return "AnchorInfo{mPosition=" + this.f85512b + ", mCoordinate=" + this.f85513c + ", mLayoutFromEnd=" + this.f85514d + ", mValid=" + this.f85515e + '}';
+    @Override // p000.yv8
+    public final Object get() {
+        Object obj;
+        Object obj2 = this.f88091a;
+        Object obj3 = f88090c;
+        if (obj2 != obj3) {
+            return obj2;
+        }
+        synchronized (this) {
+            obj = this.f88091a;
+            if (obj == obj3) {
+                obj = this.f88092b.get();
+                this.f88091a = obj;
+                this.f88092b = null;
+            }
+        }
+        return obj;
     }
 }

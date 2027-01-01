@@ -1,30 +1,48 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
+import android.animation.ValueAnimator;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class h7b extends AnimatorListenerAdapter {
+public final /* synthetic */ class h7b implements ValueAnimator.AnimatorUpdateListener {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f26235a;
+    public final /* synthetic */ byte f26103a;
 
     /* renamed from: b */
-    public final /* synthetic */ byte f26236b;
+    public final /* synthetic */ r8b f26104b;
 
-    /* renamed from: c */
-    public final /* synthetic */ g8b f26237c;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    public h7b(g8b g8bVar, int i, int i2) {
-        this.f26237c = g8bVar;
-        this.f26235a = i;
-        this.f26236b = i2;
+    public /* synthetic */ h7b(r8b r8bVar, byte b) {
+        this.f26103a = b;
+        this.f26104b = r8bVar;
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        this.f26237c.m8479M(this.f26235a, this.f26236b);
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+        byte b = this.f26103a;
+        r8b r8bVar = this.f26104b;
+        switch (b) {
+            case 0:
+                r8bVar.f65061Q0.setTranslationY(((Float) valueAnimator.getAnimatedValue()).floatValue());
+                break;
+            case 1:
+                r8bVar.f65164v1.setAppearProgress(((Float) valueAnimator.getAnimatedValue()).floatValue());
+                break;
+            case 2:
+                r8bVar.f65164v1.setAppearProgress(((Float) valueAnimator.getAnimatedValue()).floatValue());
+                break;
+            case 3:
+                r8bVar.f65168w1.setAppearProgress(((Float) valueAnimator.getAnimatedValue()).floatValue());
+                break;
+            case 4:
+                r8bVar.f65168w1.setAppearProgress(((Float) valueAnimator.getAnimatedValue()).floatValue());
+                break;
+            default:
+                r8bVar.f65048M = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+                r8bVar.m25455m();
+                r8bVar.f65149r.invalidate();
+                r8bVar.f65136n.invalidate();
+                break;
+        }
     }
 }

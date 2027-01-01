@@ -6,9 +6,9 @@ import android.media.MediaExtractor;
 import android.media.MediaFormat;
 import android.view.Surface;
 import java.nio.ByteBuffer;
-import p000.ix5;
+import p000.kp5;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
 public class MediaCodecPlayer {
     private final MediaCodec codec;
@@ -16,14 +16,14 @@ public class MediaCodecPlayer {
     private final MediaExtractor extractor;
 
     /* renamed from: h */
-    private final int f50217h;
+    private final int f52073h;
 
     /* renamed from: o */
-    private final int f50218o;
+    private final int f52074o;
     private final Surface outputSurface;
 
     /* renamed from: w */
-    private final int f50219w;
+    private final int f52075w;
     private boolean first = true;
     private long lastPositionUs = 0;
 
@@ -49,16 +49,16 @@ public class MediaCodecPlayer {
             }
         }
         if (i == -1 || mediaFormat == null) {
-            ix5.m12226k("No video track found in file.");
+            kp5.m14729j("No video track found in file.");
             throw null;
         }
         this.extractor.selectTrack(i);
-        this.f50219w = mediaFormat.getInteger("width");
-        this.f50217h = mediaFormat.getInteger("height");
+        this.f52075w = mediaFormat.getInteger("width");
+        this.f52073h = mediaFormat.getInteger("height");
         if (mediaFormat.containsKey("rotation-degrees")) {
-            this.f50218o = mediaFormat.getInteger("rotation-degrees");
+            this.f52074o = mediaFormat.getInteger("rotation-degrees");
         } else {
-            this.f50218o = 0;
+            this.f52074o = 0;
         }
         MediaCodec createDecoderByType = MediaCodec.createDecoderByType(mediaFormat.getString("mime"));
         this.codec = createDecoderByType;
@@ -107,23 +107,23 @@ public class MediaCodecPlayer {
     }
 
     public int getHeight() {
-        return this.f50217h;
+        return this.f52073h;
     }
 
     public int getOrientation() {
-        return this.f50218o;
+        return this.f52074o;
     }
 
     public int getOrientedHeight() {
-        return (this.f50218o / 90) % 2 == 1 ? this.f50219w : this.f50217h;
+        return (this.f52074o / 90) % 2 == 1 ? this.f52075w : this.f52073h;
     }
 
     public int getOrientedWidth() {
-        return (this.f50218o / 90) % 2 == 1 ? this.f50217h : this.f50219w;
+        return (this.f52074o / 90) % 2 == 1 ? this.f52073h : this.f52075w;
     }
 
     public int getWidth() {
-        return this.f50219w;
+        return this.f52075w;
     }
 
     public void release() {

@@ -1,28 +1,39 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes3.dex */
-public enum fa6 implements zt8 {
-    REASON_UNKNOWN(0),
-    MESSAGE_TOO_OLD(1),
-    CACHE_FULL(2),
-    PAYLOAD_TOO_BIG(3),
-    MAX_RETRIES_REACHED(4),
-    INVALID_PAYLOD(5),
-    SERVER_ERROR(6);
+import android.net.Uri;
+import p003j$.util.Objects;
 
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class fa6 {
 
     /* renamed from: a */
-    public final byte f17875a;
+    public final Uri f17899a;
 
-    /* JADX WARN: Multi-variable type inference failed */
-    fa6(int i) {
-        this.f17875a = i;
+    /* renamed from: b */
+    public final String f17900b;
+
+    public fa6(Uri uri) {
+        this(uri, uri.toString());
     }
 
-    @Override // p000.zt8
-    /* renamed from: a */
-    public final int mo7320a() {
-        return this.f17875a;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof fa6)) {
+            return false;
+        }
+        fa6 fa6Var = (fa6) obj;
+        return Objects.equals(this.f17899a, fa6Var.f17899a) && Objects.equals(this.f17900b, fa6Var.f17900b);
+    }
+
+    public final int hashCode() {
+        return Objects.hash(this.f17899a, this.f17900b);
+    }
+
+    public fa6(Uri uri, String str) {
+        this.f17899a = uri;
+        this.f17900b = str;
     }
 }

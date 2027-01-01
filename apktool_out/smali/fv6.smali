@@ -1,30 +1,84 @@
-.class public final synthetic Lfv6;
+.class public final Lfv6;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Landroid/os/Parcelable;
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lfv6;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # instance fields
-.field public final synthetic a:Lrv6;
+.field public final a:Lgq6;
 
-.field public final synthetic b:Landroid/os/IBinder;
+.field public final b:J
 
-.field public final synthetic c:Lt6a;
-
-.field public final synthetic d:Lxt6;
-
-.field public final synthetic e:I
-
-.field public final synthetic f:C
-
-.field public final synthetic h:Lov6;
+.field public c:Landroid/media/session/MediaSession$QueueItem;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lrv6;Landroid/os/IBinder;Lt6a;Lxt6;IILov6;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, Ldv6;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    invoke-direct {v0, v1}, Ldv6;-><init>(B)V
+
+    .line 5
+    .line 6
+    .line 7
+    sput-object v0, Lfv6;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/os/Parcel;)V
+    .locals 2
+
+    .line 24
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 25
+    sget-object v0, Lgq6;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    invoke-interface {v0, p1}, Landroid/os/Parcelable$Creator;->createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lgq6;
+
+    iput-object v0, p0, Lfv6;->a:Lgq6;
+
+    .line 26
+    invoke-virtual {p1}, Landroid/os/Parcel;->readLong()J
+
+    move-result-wide v0
+
+    iput-wide v0, p0, Lfv6;->b:J
+
+    return-void
+.end method
+
+.method public constructor <init>(Lgq6;J)V
+    .locals 2
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -32,175 +86,136 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lfv6;->a:Lrv6;
+    const-wide/16 v0, -0x1
 
     .line 5
     .line 6
-    iput-object p2, p0, Lfv6;->b:Landroid/os/IBinder;
+    cmp-long v0, p2, v0
 
     .line 7
     .line 8
-    iput-object p3, p0, Lfv6;->c:Lt6a;
+    const/4 v1, 0x0
 
     .line 9
+    if-eqz v0, :cond_0
+
     .line 10
-    iput-object p4, p0, Lfv6;->d:Lxt6;
-
     .line 11
+    iput-object p1, p0, Lfv6;->a:Lgq6;
+
     .line 12
-    iput p5, p0, Lfv6;->e:I
-
     .line 13
+    iput-wide p2, p0, Lfv6;->b:J
+
     .line 14
-    iput-char p6, p0, Lfv6;->f:C
-
     .line 15
-    .line 16
-    iput-object p7, p0, Lfv6;->h:Lov6;
+    iput-object v1, p0, Lfv6;->c:Landroid/media/session/MediaSession$QueueItem;
 
+    .line 16
     .line 17
-    .line 18
     return-void
+
+    .line 18
+    :cond_0
+    const-string p0, "Id cannot be QueueItem.UNKNOWN_ID"
+
+    .line 19
+    .line 20
+    invoke-static {p0}, Lkp5;->j(Ljava/lang/String;)V
+
+    .line 21
+    .line 22
+    .line 23
+    throw v1
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 6
+.method public final describeContents()I
+    .locals 0
 
     .line 1
-    iget-object v0, p0, Lfv6;->a:Lrv6;
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 2
     .line 3
-    iget-object v0, v0, Lrv6;->b:Lot6;
+    const-string v1, "MediaSession.QueueItem { Description="
 
     .line 4
     .line 5
-    iget-object v1, p0, Lfv6;->b:Landroid/os/IBinder;
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 6
     .line 7
-    invoke-virtual {v0, v1}, Lot6;->P(Ljava/lang/Object;)Lts6;
-
     .line 8
+    iget-object v1, p0, Lfv6;->a:Lgq6;
+
     .line 9
     .line 10
-    move-result-object v1
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     .line 11
-    if-eqz v1, :cond_0
-
     .line 12
     .line 13
-    invoke-virtual {v0, v1}, Lot6;->b0(Lts6;)Z
+    const-string v1, ", Id="
 
     .line 14
     .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 16
-    move-result v2
-
     .line 17
-    if-nez v2, :cond_1
-
     .line 18
-    .line 19
-    :cond_0
-    return-void
+    iget-wide v1, p0, Lfv6;->b:J
 
+    .line 19
     .line 20
-    :cond_1
-    iget-object v2, p0, Lfv6;->c:Lt6a;
+    const-string p0, " }"
 
     .line 21
     .line 22
-    iget-object v3, p0, Lfv6;->d:Lxt6;
+    invoke-static {v0, v1, v2, p0}, Lfk6;->q(Ljava/lang/StringBuilder;JLjava/lang/String;)Ljava/lang/String;
 
     .line 23
     .line 24
-    iget v4, p0, Lfv6;->e:I
-
     .line 25
+    move-result-object p0
+
     .line 26
-    const/4 v5, -0x4
+    return-object p0
+.end method
 
-    .line 27
-    if-eqz v2, :cond_2
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 2
 
-    .line 28
-    .line 29
-    invoke-virtual {v0, v1, v2}, Lot6;->f0(Lts6;Lt6a;)Z
+    .line 1
+    iget-object v0, p0, Lfv6;->a:Lgq6;
 
-    .line 30
-    .line 31
-    .line 32
-    move-result v0
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1, p2}, Lgq6;->writeToParcel(Landroid/os/Parcel;I)V
 
-    .line 33
-    if-nez v0, :cond_3
+    .line 4
+    .line 5
+    .line 6
+    iget-wide v0, p0, Lfv6;->b:J
 
-    .line 34
-    .line 35
-    new-instance p0, Lz6a;
+    .line 7
+    .line 8
+    invoke-virtual {p1, v0, v1}, Landroid/os/Parcel;->writeLong(J)V
 
-    .line 36
-    .line 37
-    invoke-direct {p0, v5}, Lz6a;-><init>(I)V
-
-    .line 38
-    .line 39
-    .line 40
-    invoke-static {v3, v1, v4, p0}, Lrv6;->W(Lxt6;Lts6;ILz6a;)V
-
-    .line 41
-    .line 42
-    .line 43
-    return-void
-
-    .line 44
-    :cond_2
-    iget-char v2, p0, Lfv6;->f:C
-
-    .line 45
-    .line 46
-    invoke-virtual {v0, v1, v2}, Lot6;->e0(Lts6;I)Z
-
-    .line 47
-    .line 48
-    .line 49
-    move-result v0
-
-    .line 50
-    if-nez v0, :cond_3
-
-    .line 51
-    .line 52
-    new-instance p0, Lz6a;
-
-    .line 53
-    .line 54
-    invoke-direct {p0, v5}, Lz6a;-><init>(I)V
-
-    .line 55
-    .line 56
-    .line 57
-    invoke-static {v3, v1, v4, p0}, Lrv6;->W(Lxt6;Lts6;ILz6a;)V
-
-    .line 58
-    .line 59
-    .line 60
-    return-void
-
-    .line 61
-    :cond_3
-    iget-object p0, p0, Lfv6;->h:Lov6;
-
-    .line 62
-    .line 63
-    invoke-interface {p0, v3, v1, v4}, Lov6;->q(Lxt6;Lts6;I)Ljava/lang/Object;
-
-    .line 64
-    .line 65
-    .line 66
+    .line 9
+    .line 10
+    .line 11
     return-void
 .end method

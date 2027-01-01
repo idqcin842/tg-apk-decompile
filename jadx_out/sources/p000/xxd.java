@@ -1,22 +1,59 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class xxd implements lo7 {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-    /* renamed from: a */
-    public static final xxd f85320a = new xxd();
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class xxd extends TLMethod {
+    public gsb file;
+    public int flags;
+    public boolean save;
+    public boolean suggest;
+    public sxb user_id;
+    public gsb video;
+    public TLRPC.VideoSize video_emoji_markup;
+    public double video_start_ts;
 
-    static {
-        eqb.m6874x(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, eqb.m6870t(eqb.m6866p(cjd.class, new ygd(1)), 2)), 3)));
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return o5d.m18303a(inputSerializedData, i, z);
     }
 
-    @Override // p000.uy3
-    /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "photos.uploadContactProfilePhoto";
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-515093903);
+        int flag = TLObject.setFlag(this.flags, 8, this.suggest);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 16, this.save);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 1, this.file != null);
+        this.flags = flag3;
+        int flag4 = TLObject.setFlag(flag3, 2, this.video != null);
+        this.flags = flag4;
+        int flag5 = TLObject.setFlag(flag4, 32, this.video_emoji_markup != null);
+        this.flags = flag5;
+        outputSerializedData.writeInt32(flag5);
+        this.user_id.serializeToStream(outputSerializedData);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.file.serializeToStream(outputSerializedData);
         }
-        throw null;
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.video.serializeToStream(outputSerializedData);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            outputSerializedData.writeDouble(this.video_start_ts);
+        }
+        if (TLObject.hasFlag(this.flags, 32)) {
+            this.video_emoji_markup.serializeToStream(outputSerializedData);
+        }
     }
 }

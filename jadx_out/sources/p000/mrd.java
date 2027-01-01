@@ -1,58 +1,37 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class mrd extends trd {
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLMethod;
+import org.telegram.tgnet.TLObject;
 
-    /* renamed from: c */
-    public final transient int f43256c;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class mrd extends TLMethod {
+    public boolean exclude_featured;
+    private int flags;
+    public long hash;
 
-    /* renamed from: d */
-    public final transient int f43257d;
+    /* renamed from: q */
+    public String f44801q;
 
-    /* renamed from: e */
-    public final /* synthetic */ trd f43258e;
-
-    public mrd(trd trdVar, int i, int i2) {
-        this.f43258e = trdVar;
-        this.f43256c = i;
-        this.f43257d = i2;
+    @Override // org.telegram.tgnet.TLMethod
+    public final TLObject deserializeResponseT(InputSerializedData inputSerializedData, int i, boolean z) {
+        return u0d.m28446a(inputSerializedData, i, z);
     }
 
-    @Override // java.util.List
-    public final Object get(int i) {
-        q0f.m22386a(i, this.f43257d);
-        return this.f43258e.get(i + this.f43256c);
+    @Override // org.telegram.tgnet.TLMethod, org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "messages.searchStickerSets";
     }
 
-    @Override // p000.hrd
-    /* renamed from: i */
-    public final int mo11096i() {
-        return this.f43258e.mo11097j() + this.f43256c + this.f43257d;
-    }
-
-    @Override // p000.hrd
-    /* renamed from: j */
-    public final int mo11097j() {
-        return this.f43258e.mo11097j() + this.f43256c;
-    }
-
-    @Override // p000.hrd
-    /* renamed from: l */
-    public final Object[] mo11099l() {
-        return this.f43258e.mo11099l();
-    }
-
-    @Override // p000.trd, java.util.List
-    /* renamed from: m, reason: merged with bridge method [inline-methods] */
-    public final trd subList(int i, int i2) {
-        q0f.m22387b(i, i2, this.f43257d);
-        int i3 = this.f43256c;
-        return this.f43258e.subList(i + i3, i2 + i3);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
-    public final int size() {
-        return this.f43257d;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(896555914);
+        int flag = TLObject.setFlag(this.flags, 1, this.exclude_featured);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeString(this.f44801q);
+        outputSerializedData.writeInt64(this.hash);
     }
 }

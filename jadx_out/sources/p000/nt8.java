@@ -1,178 +1,211 @@
 package p000;
 
-import android.net.Uri;
-import java.io.InterruptedIOException;
-import java.util.Collections;
-import java.util.List;
-import java.util.Map;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Matrix;
+import android.graphics.Paint;
+import android.graphics.Path;
+import android.graphics.RectF;
+import android.os.Build;
+import android.util.DisplayMetrics;
+import android.widget.FrameLayout;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class nt8 implements t66 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public class nt8 extends FrameLayout {
 
-    /* renamed from: E */
-    public final /* synthetic */ qt8 f46900E;
+    /* renamed from: a */
+    public final Paint f48105a;
 
     /* renamed from: b */
-    public final Uri f46902b;
+    private final Path f48106b;
 
     /* renamed from: c */
-    public final iya f46903c;
+    public final mt8 f48107c;
 
     /* renamed from: d */
-    public final ot6 f46904d;
+    public float f48108d;
 
     /* renamed from: e */
-    public final qt8 f46905e;
+    public float f48109e;
 
     /* renamed from: f */
-    public final zo2 f46906f;
-
-    /* renamed from: n */
-    public volatile boolean f46908n;
-
-    /* renamed from: s */
-    public long f46910s;
-
-    /* renamed from: x */
-    public zxb f46912x;
-
-    /* renamed from: y */
-    public boolean f46913y;
+    public float f48110f;
 
     /* renamed from: h */
-    public final sy0 f46907h = new sy0();
+    public boolean f48111h;
 
-    /* renamed from: r */
-    public boolean f46909r = true;
+    /* renamed from: n */
+    public gm7 f48112n;
 
-    /* renamed from: a */
-    public final long f46901a = o66.f47982h.getAndIncrement();
-
-    /* renamed from: w */
-    public e33 f46911w = m17038c(0, null);
-
-    public nt8(qt8 qt8Var, Uri uri, y23 y23Var, ot6 ot6Var, qt8 qt8Var2, zo2 zo2Var) {
-        this.f46900E = qt8Var;
-        this.f46902b = uri;
-        this.f46903c = new iya(y23Var);
-        this.f46904d = ot6Var;
-        this.f46905e = qt8Var2;
-        this.f46906f = zo2Var;
+    public nt8(Context context) {
+        super(context);
+        Paint paint = new Paint(1);
+        this.f48105a = paint;
+        this.f48106b = new Path();
+        paint.setColor(-16777216);
+        if (Build.VERSION.SDK_INT < 31 || gca.m8231o() < 1) {
+            this.f48107c = new kt8(this);
+        } else {
+            this.f48107c = new lt8(this, gca.m8231o() == 2 ? 1.0f : 1.5f);
+        }
+        setIntensity(15.0f);
+        setBlurIntensity(0.0f);
+        setWillNotDraw(false);
     }
 
-    @Override // p000.t66
-    /* renamed from: a */
-    public final void mo2665a() {
-        q23 q23Var;
-        e34 e34Var;
-        int i;
-        int i2 = 0;
-        String str = null;
-        while (i2 == 0 && !this.f46908n) {
-            try {
-                long j = this.f46907h.f68569a;
-                e33 m17038c = m17038c(j, str);
-                this.f46911w = m17038c;
-                long open = this.f46903c.open(m17038c);
-                if (this.f46908n) {
-                    return;
-                }
-                List list = (List) this.f46903c.f31712a.getResponseHeaders().get("ETag");
-                str = (list == null || list.isEmpty()) ? null : (String) list.get(0);
-                if (open != -1) {
-                    open += j;
-                    qt8 qt8Var = this.f46900E;
-                    qt8Var.f61035I.post(new kt8(qt8Var, (byte) 0));
-                }
-                long j2 = open;
-                this.f46900E.f61037K = fi5.m7595d(this.f46903c.f31712a.getResponseHeaders());
-                iya iyaVar = this.f46903c;
-                fi5 fi5Var = this.f46900E.f61037K;
-                if (fi5Var == null || (i = fi5Var.f18727f) == -1) {
-                    q23Var = iyaVar;
-                } else {
-                    q23Var = new di5(iyaVar, i, this);
-                    zxb m22893y = this.f46900E.m22893y(new pt8(0, true));
-                    this.f46912x = m22893y;
-                    m22893y.mo2686g(qt8.f61030m0);
-                }
-                this.f46904d.m21191a0(q23Var, this.f46902b, this.f46903c.f31712a.getResponseHeaders(), j, j2, this.f46905e);
-                if (this.f46900E.f61037K != null && (e34Var = (e34) this.f46904d.f55249c) != null) {
-                    e34 mo1080a = e34Var.mo1080a();
-                    if (mo1080a instanceof td7) {
-                        ((td7) mo1080a).f70029t = true;
+    /* renamed from: b */
+    public final /* synthetic */ void m17956b(Canvas canvas) {
+        canvas.save();
+        canvas.translate(0.0f, AbstractC0361gm.m8796M(32.0f));
+        super.draw(canvas);
+        canvas.restore();
+    }
+
+    @Override // android.view.View
+    public final void draw(Canvas canvas) {
+        if (!this.f48111h) {
+            super.draw(canvas);
+        } else {
+            this.f48107c.mo14844a(new py7((Object) this, (byte) 20), canvas);
+        }
+    }
+
+    public float getAvatarEndScale() {
+        float min;
+        int m8796M;
+        gm7 gm7Var = this.f48112n;
+        if (gm7Var == null) {
+            return 0.8f;
+        }
+        boolean z = gm7Var.f23129c;
+        RectF rectF = gm7Var.f23131e;
+        if (z) {
+            min = rectF.width() - AbstractC0361gm.m8796M(2.0f);
+            m8796M = AbstractC0361gm.m8796M(100.0f);
+        } else {
+            min = Math.min(rectF.width(), this.f48112n.f23131e.height());
+            m8796M = AbstractC0361gm.m8796M(100.0f);
+        }
+        return Math.min(0.8f, min / m8796M);
+    }
+
+    public float getHiddenAvatarSizeDp() {
+        gm7 gm7Var = this.f48112n;
+        if (gm7Var == null || !gm7Var.f23129c) {
+            return 24.0f;
+        }
+        return (gm7Var.f23131e.width() * 0.5f) / AbstractC0361gm.f23078p;
+    }
+
+    @Override // android.view.View
+    public final void onSizeChanged(int i, int i2, int i3, int i4) {
+        gm7 gm7Var;
+        float f;
+        byte b;
+        super.onSizeChanged(i, i2, i3, i4);
+        Context context = getContext();
+        if (Build.VERSION.SDK_INT >= 28) {
+            gm7Var = new gm7();
+            int identifier = context.getResources().getIdentifier("config_mainBuiltInDisplayCutout", "string", "android");
+            if (identifier != 0) {
+                String string = context.getString(identifier);
+                if (!string.isEmpty()) {
+                    String trim = string.trim();
+                    DisplayMetrics displayMetrics = context.getResources().getDisplayMetrics();
+                    int i5 = displayMetrics.widthPixels;
+                    float f2 = displayMetrics.density;
+                    if (trim.endsWith("@right")) {
+                        f = i5;
+                        trim = trim.substring(0, trim.length() - 6).trim();
+                        b = 5;
+                    } else if (trim.endsWith("@left")) {
+                        trim = trim.substring(0, trim.length() - 5).trim();
+                        f = 0.0f;
+                        b = 3;
+                    } else {
+                        f = i5 / 2.0f;
+                        b = 17;
                     }
-                }
-                if (this.f46909r) {
-                    ot6 ot6Var = this.f46904d;
-                    long j3 = this.f46910s;
-                    e34 e34Var2 = (e34) ot6Var.f55249c;
-                    e34Var2.getClass();
-                    e34Var2.mo1083d(j, j3);
-                    this.f46909r = false;
-                }
-                while (i2 == 0 && !this.f46908n) {
+                    boolean endsWith = trim.endsWith("@dp");
+                    if (endsWith) {
+                        trim = pp2.m23208n(3, 0, trim);
+                    }
+                    if (trim.contains("@bottom")) {
+                        trim = trim.split("@bottom", 2)[0].trim();
+                    }
                     try {
-                        zo2 zo2Var = this.f46906f;
-                        synchronized (zo2Var) {
-                            while (!zo2Var.f91055b) {
-                                zo2Var.f91054a.getClass();
-                                zo2Var.wait();
-                            }
+                        k18[] m26962c = sgh.m26962c(trim);
+                        Path path = new Path();
+                        sgh.m26965f(m26962c, path);
+                        Matrix matrix = new Matrix();
+                        if (endsWith) {
+                            matrix.postScale(f2, f2);
                         }
-                        ot6 ot6Var2 = this.f46904d;
-                        sy0 sy0Var = this.f46907h;
-                        e34 e34Var3 = (e34) ot6Var2.f55249c;
-                        e34Var3.getClass();
-                        s63 s63Var = (s63) ot6Var2.f55250d;
-                        s63Var.getClass();
-                        i2 = e34Var3.mo1081b(s63Var, sy0Var);
-                        long m21182R = this.f46904d.m21182R();
-                        if (m21182R > this.f46900E.f61073s + j) {
-                            this.f46906f.m32545d();
-                            qt8 qt8Var2 = this.f46900E;
-                            qt8Var2.f61035I.post(qt8Var2.f61034H);
-                            j = m21182R;
+                        matrix.postTranslate(f, 0.0f);
+                        path.transform(matrix);
+                        gm7Var.f23130d = path;
+                        RectF rectF = new RectF();
+                        path.computeBounds(rectF, true);
+                        gm7Var.f23131e = rectF;
+                        DisplayMetrics displayMetrics2 = context.getResources().getDisplayMetrics();
+                        if (b != 17 && Math.abs(rectF.centerX() - (displayMetrics2.widthPixels / 2.0f)) <= AbstractC0361gm.m8796M(2.0f)) {
+                            b = 17;
                         }
-                    } catch (InterruptedException unused) {
-                        throw new InterruptedIOException();
+                        byte b2 = (b != 17 || rectF.left >= ((float) displayMetrics2.widthPixels) / 4.0f) ? b : (byte) 3;
+                        gm7Var.f23127a = (b2 != 17 || rectF.right <= (((float) displayMetrics2.widthPixels) / 4.0f) * 3.0f) ? b2 : (byte) 5;
+                        gm7Var.f23128b = trim.contains("C") || trim.contains("S") || trim.contains("Q");
+                        gm7Var.f23129c = rectF.width() <= ((float) AbstractC0361gm.m8796M(32.0f)) || rectF.width() <= rectF.height();
+                    } catch (Throwable th) {
+                        u94.m28730e("Failed to parse notch info", th);
                     }
+                    this.f48112n = gm7Var;
+                    if ((gm7Var != null && gm7Var.f23127a != 17) || getWidth() > getHeight()) {
+                        this.f48112n = null;
+                    }
+                    this.f48107c.mo14847d(i, i2);
                 }
-                if (i2 == 1) {
-                    i2 = 0;
-                } else if (this.f46904d.m21182R() != -1) {
-                    this.f46907h.f68569a = this.f46904d.m21182R();
-                }
-                nae.m16202a(this.f46903c);
-            } finally {
-                if (i2 != 1 && this.f46904d.m21182R() != -1) {
-                    this.f46907h.f68569a = this.f46904d.m21182R();
-                }
-                nae.m16202a(this.f46903c);
             }
         }
-    }
-
-    @Override // p000.t66
-    /* renamed from: b */
-    public final void mo2666b() {
-        this.f46908n = true;
-    }
-
-    /* renamed from: c */
-    public final e33 m17038c(long j, String str) {
-        Map map = qt8.f61029l0;
-        if (str != null && !str.startsWith("W/")) {
-            C1659vp c1659vp = new C1659vp(4);
-            c1659vp.mo22772x(map.entrySet());
-            c1659vp.mo22771w("If-Range", str);
-            map = c1659vp.mo22770d();
+        gm7Var = null;
+        this.f48112n = gm7Var;
+        if (gm7Var != null) {
+            this.f48112n = null;
+            this.f48107c.mo14847d(i, i2);
         }
-        Map map2 = Collections.EMPTY_MAP;
-        String str2 = this.f46900E.f61072r;
-        Uri uri = this.f46902b;
-        yqe.m31870l(uri, "The uri must be set.");
-        return new e33(uri, 1, null, map, j, -1L, str2, 6);
+        this.f48112n = null;
+        this.f48107c.mo14847d(i, i2);
+    }
+
+    public void setBlurIntensity(float f) {
+        this.f48110f = f;
+        this.f48107c.mo14846c(f);
+        invalidate();
+    }
+
+    public void setGooeyEnabled(boolean z) {
+        if (this.f48111h == z) {
+            return;
+        }
+        this.f48111h = z;
+        invalidate();
+    }
+
+    public void setHideProgress(float f) {
+        setPullProgress(f);
+        setBlurIntensity(Math.min((geh.m8376a(f, 0.2f, 0.7f) - 0.2f) / 0.5f, 0.75f));
+        setGooeyEnabled(f > 0.0f && f < 1.0f);
+        setVisibility(f >= 1.0f ? 8 : 0);
+    }
+
+    public void setIntensity(float f) {
+        this.f48108d = f;
+        this.f48107c.mo14845b(f);
+        invalidate();
+    }
+
+    public void setPullProgress(float f) {
+        this.f48109e = f;
+        invalidate();
     }
 }

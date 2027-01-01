@@ -1,46 +1,57 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class hwb extends AnimatorListenerAdapter {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class hwb extends TLObject {
+    public boolean ambiguous;
+    public String carrier;
+    public int flags;
+    public String ios_token;
+    public int subscription_id;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f28306a;
-
-    /* renamed from: b */
-    public final /* synthetic */ pwb f28307b;
-
-    public /* synthetic */ hwb(pwb pwbVar, byte b) {
-        this.f28306a = b;
-        this.f28307b = pwbVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "inputSimInfo";
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        byte b = this.f28306a;
-        pwb pwbVar = this.f28307b;
-        switch (b) {
-            case 0:
-                if (pwbVar.f58223b0 == animator) {
-                    pwbVar.f58223b0 = null;
-                    break;
-                }
-                break;
-            case 1:
-                if (pwbVar.f58237k0 == animator) {
-                    pwbVar.f58237k0 = null;
-                }
-                pwbVar.m22241b(1.0f);
-                break;
-            default:
-                if (pwbVar.f58207K == animator) {
-                    pwbVar.f58207K = null;
-                    break;
-                }
-                break;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.ambiguous = TLObject.hasFlag(readInt32, 2);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            this.subscription_id = inputSerializedData.readInt32(z);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.carrier = inputSerializedData.readString(z);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            this.ios_token = inputSerializedData.readString(z);
+        }
+    }
+
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-1435250689);
+        int flag = TLObject.setFlag(this.flags, 2, this.ambiguous);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 4, this.carrier != null);
+        this.flags = flag2;
+        int flag3 = TLObject.setFlag(flag2, 8, this.ios_token != null);
+        this.flags = flag3;
+        outputSerializedData.writeInt32(flag3);
+        if (TLObject.hasFlag(this.flags, 1)) {
+            outputSerializedData.writeInt32(this.subscription_id);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            outputSerializedData.writeString(this.carrier);
+        }
+        if (TLObject.hasFlag(this.flags, 8)) {
+            outputSerializedData.writeString(this.ios_token);
         }
     }
 }

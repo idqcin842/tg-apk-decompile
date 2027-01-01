@@ -1,6 +1,6 @@
 .class public final Landroidx/car/app/model/TemplateWrapper;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
@@ -10,7 +10,7 @@
 
 .field private mIsRefresh:Z
 
-.field private mTemplate:Lsgb;
+.field private mTemplate:Lf4e;
 
 .field private mTemplateInfoForScreenStack:Ljava/util/List;
     .annotation system Ldalvik/annotation/Signature;
@@ -49,7 +49,7 @@
     const/4 v0, 0x0
 
     .line 12
-    iput-object v0, p0, Landroidx/car/app/model/TemplateWrapper;->mTemplate:Lsgb;
+    iput-object v0, p0, Landroidx/car/app/model/TemplateWrapper;->mTemplate:Lf4e;
 
     .line 13
     .line 14
@@ -64,7 +64,7 @@
     return-void
 .end method
 
-.method private constructor <init>(Lsgb;Ljava/lang/String;)V
+.method private constructor <init>(Lf4e;Ljava/lang/String;)V
     .locals 1
 
     .line 19
@@ -78,7 +78,7 @@
     iput-object v0, p0, Landroidx/car/app/model/TemplateWrapper;->mTemplateInfoForScreenStack:Ljava/util/List;
 
     .line 21
-    iput-object p1, p0, Landroidx/car/app/model/TemplateWrapper;->mTemplate:Lsgb;
+    iput-object p1, p0, Landroidx/car/app/model/TemplateWrapper;->mTemplate:Lf4e;
 
     .line 22
     iput-object p2, p0, Landroidx/car/app/model/TemplateWrapper;->mId:Ljava/lang/String;
@@ -90,7 +90,7 @@
     .locals 2
 
     .line 1
-    invoke-virtual {p0}, Landroidx/car/app/model/TemplateWrapper;->getTemplate()Lsgb;
+    invoke-virtual {p0}, Landroidx/car/app/model/TemplateWrapper;->getTemplate()Lf4e;
 
     .line 2
     .line 3
@@ -106,7 +106,7 @@
     move-result-object v1
 
     .line 9
-    invoke-static {v0, v1}, Landroidx/car/app/model/TemplateWrapper;->wrap(Lsgb;Ljava/lang/String;)Landroidx/car/app/model/TemplateWrapper;
+    invoke-static {v0, v1}, Landroidx/car/app/model/TemplateWrapper;->wrap(Lf4e;Ljava/lang/String;)Landroidx/car/app/model/TemplateWrapper;
 
     .line 10
     .line 11
@@ -184,7 +184,7 @@
     return-object v0
 .end method
 
-.method public static wrap(Lsgb;)Landroidx/car/app/model/TemplateWrapper;
+.method public static wrap(Lf4e;)Landroidx/car/app/model/TemplateWrapper;
     .locals 1
 
     .line 15
@@ -192,14 +192,14 @@
 
     move-result-object v0
 
-    invoke-static {p0, v0}, Landroidx/car/app/model/TemplateWrapper;->wrap(Lsgb;Ljava/lang/String;)Landroidx/car/app/model/TemplateWrapper;
+    invoke-static {p0, v0}, Landroidx/car/app/model/TemplateWrapper;->wrap(Lf4e;Ljava/lang/String;)Landroidx/car/app/model/TemplateWrapper;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static wrap(Lsgb;Ljava/lang/String;)Landroidx/car/app/model/TemplateWrapper;
+.method public static wrap(Lf4e;Ljava/lang/String;)Landroidx/car/app/model/TemplateWrapper;
     .locals 1
 
     .line 1
@@ -212,7 +212,7 @@
     .line 4
     .line 5
     .line 6
-    check-cast p0, Lsgb;
+    check-cast p0, Lf4e;
 
     .line 7
     .line 8
@@ -221,7 +221,7 @@
     .line 9
     .line 10
     .line 11
-    invoke-direct {v0, p0, p1}, Landroidx/car/app/model/TemplateWrapper;-><init>(Lsgb;Ljava/lang/String;)V
+    invoke-direct {v0, p0, p1}, Landroidx/car/app/model/TemplateWrapper;-><init>(Lf4e;Ljava/lang/String;)V
 
     .line 12
     .line 13
@@ -258,11 +258,11 @@
     return-object p0
 .end method
 
-.method public getTemplate()Lsgb;
+.method public getTemplate()Lf4e;
     .locals 0
 
     .line 1
-    iget-object p0, p0, Landroidx/car/app/model/TemplateWrapper;->mTemplate:Lsgb;
+    iget-object p0, p0, Landroidx/car/app/model/TemplateWrapper;->mTemplate:Lf4e;
 
     .line 2
     .line 3
@@ -271,7 +271,7 @@
     .line 4
     .line 5
     .line 6
-    check-cast p0, Lsgb;
+    check-cast p0, Lf4e;
 
     .line 7
     .line 8
@@ -353,11 +353,11 @@
     return-void
 .end method
 
-.method public setTemplate(Lsgb;)V
+.method public setTemplate(Lf4e;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Landroidx/car/app/model/TemplateWrapper;->mTemplate:Lsgb;
+    iput-object p1, p0, Landroidx/car/app/model/TemplateWrapper;->mTemplate:Lf4e;
 
     .line 2
     .line 3
@@ -400,7 +400,7 @@
     .line 6
     .line 7
     .line 8
-    iget-object v1, p0, Landroidx/car/app/model/TemplateWrapper;->mTemplate:Lsgb;
+    iget-object v1, p0, Landroidx/car/app/model/TemplateWrapper;->mTemplate:Lf4e;
 
     .line 9
     .line 10
@@ -426,7 +426,7 @@
 
     .line 21
     .line 22
-    invoke-static {v0, p0, v1}, Lpw;->m(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, Lhx;->l(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 23
     .line 24

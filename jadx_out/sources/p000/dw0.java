@@ -1,120 +1,51 @@
 package p000;
 
-import android.text.Editable;
-import android.text.style.CharacterStyle;
-import android.view.Surface;
+import android.R;
+import java.lang.reflect.InvocationHandler;
+import java.lang.reflect.Proxy;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class dw0 implements ow0, fp3, yq2 {
+public abstract class dw0 {
 
     /* renamed from: a */
-    public final /* synthetic */ byte f13735a;
+    public static final int[] f13496a = {R.attr.name, R.attr.tint, R.attr.height, R.attr.width, R.attr.alpha, R.attr.autoMirrored, R.attr.tintMode, R.attr.viewportWidth, R.attr.viewportHeight};
 
     /* renamed from: b */
-    public final /* synthetic */ Object f13736b;
+    public static final int[] f13497b = {R.attr.name, R.attr.pivotX, R.attr.pivotY, R.attr.scaleX, R.attr.scaleY, R.attr.rotation, R.attr.translateX, R.attr.translateY};
 
     /* renamed from: c */
-    public final /* synthetic */ int f13737c;
+    public static final int[] f13498c = {R.attr.name, R.attr.fillColor, R.attr.pathData, R.attr.strokeColor, R.attr.strokeWidth, R.attr.trimPathStart, R.attr.trimPathEnd, R.attr.trimPathOffset, R.attr.strokeLineCap, R.attr.strokeLineJoin, R.attr.strokeMiterLimit, R.attr.strokeAlpha, R.attr.fillAlpha, R.attr.fillType};
 
     /* renamed from: d */
-    public final /* synthetic */ int f13738d;
+    public static final int[] f13499d = {R.attr.name, R.attr.pathData, R.attr.fillType};
 
     /* renamed from: e */
-    public final /* synthetic */ Object f13739e;
+    public static final int[] f13500e = {R.attr.drawable};
 
-    public /* synthetic */ dw0(gp3 gp3Var, int i, int i2, w42 w42Var) {
-        this.f13735a = (byte) 2;
-        this.f13736b = gp3Var;
-        this.f13737c = i;
-        this.f13738d = i2;
-        this.f13739e = w42Var;
-    }
+    /* renamed from: f */
+    public static final int[] f13501f = {R.attr.name, R.attr.animation};
 
-    @Override // p000.fp3
+    /* renamed from: g */
+    public static final int[] f13502g = {R.attr.interpolator, R.attr.duration, R.attr.startOffset, R.attr.repeatCount, R.attr.repeatMode, R.attr.valueFrom, R.attr.valueTo, R.attr.valueType};
+
+    /* renamed from: h */
+    public static final int[] f13503h = {R.attr.ordering};
+
+    /* renamed from: i */
+    public static final int[] f13504i = {R.attr.valueFrom, R.attr.valueTo, R.attr.valueType, R.attr.propertyName};
+
+    /* renamed from: j */
+    public static final int[] f13505j = {R.attr.value, R.attr.interpolator, R.attr.valueType, R.attr.fraction};
+
+    /* renamed from: k */
+    public static final int[] f13506k = {R.attr.propertyName, R.attr.pathData, R.attr.propertyXName, R.attr.propertyYName};
+
     /* renamed from: a */
-    public final void mo5970a(String str) {
-        gp3 gp3Var = (gp3) this.f13736b;
-        w42 w42Var = (w42) this.f13739e;
-        Editable text = gp3Var.getText();
-        int i = this.f13737c;
-        int i2 = this.f13738d;
-        CharacterStyle[] characterStyleArr = (CharacterStyle[]) text.getSpans(i, i2, CharacterStyle.class);
-        if (characterStyleArr != null && characterStyleArr.length > 0) {
-            for (CharacterStyle characterStyle : characterStyleArr) {
-                if (!(characterStyle instanceof C1098nm) && !(characterStyle instanceof wy8)) {
-                    int spanStart = text.getSpanStart(characterStyle);
-                    int spanEnd = text.getSpanEnd(characterStyle);
-                    text.removeSpan(characterStyle);
-                    if (spanStart < i) {
-                        text.setSpan(characterStyle, spanStart, i, 33);
-                    }
-                    if (spanEnd > i2) {
-                        text.setSpan(characterStyle, i2, spanEnd, 33);
-                    }
-                }
-            }
+    public static Object m5540a(Class cls, InvocationHandler invocationHandler) {
+        if (invocationHandler == null) {
+            return null;
         }
-        try {
-            text.setSpan(gp3Var.mo6433C(str), i, i2, 33);
-        } catch (Exception unused) {
-        }
-        ep3 ep3Var = gp3Var.f24623U1;
-        if (ep3Var != null) {
-            ep3Var.mo1767o();
-        }
-        if (w42Var != null) {
-            w42Var.run();
-        }
-    }
-
-    @Override // p000.yq2
-    public final void accept(Object obj) {
-        rv6 rv6Var = (rv6) this.f13736b;
-        Surface surface = (Surface) this.f13739e;
-        ke8 ke8Var = (ke8) obj;
-        ((xt6) rv6Var.f64593a.get()).getClass();
-        if (surface == null) {
-            ke8Var.mo13956Q(null);
-            rv6Var.f64604n = null;
-        } else {
-            pv6 pv6Var = new pv6(surface, this.f13737c, this.f13738d);
-            rv6Var.f64604n = pv6Var;
-            ke8Var.mo13956Q(pv6Var);
-        }
-    }
-
-    @Override // p000.ow0
-    /* renamed from: b */
-    public final void mo5971b(nw0 nw0Var) {
-        byte b = this.f13735a;
-        Object obj = this.f13739e;
-        Object obj2 = this.f13736b;
-        switch (b) {
-            case 0:
-                ww0 ww0Var = (ww0) obj2;
-                ww0Var.f81765a.mo8063j(new gw0(ww0Var, this.f13737c, obj, this.f13738d, nw0Var, (byte) 1), 0L);
-                break;
-            default:
-                ww0 ww0Var2 = (ww0) obj2;
-                ww0Var2.f81765a.mo8063j(new gw0(ww0Var2, this.f13737c, obj, this.f13738d, nw0Var, (byte) 0), 0L);
-                break;
-        }
-    }
-
-    public /* synthetic */ dw0(ww0 ww0Var, int i, Object obj, int i2, byte b) {
-        this.f13735a = b;
-        this.f13736b = ww0Var;
-        this.f13737c = i;
-        this.f13739e = obj;
-        this.f13738d = i2;
-    }
-
-    public /* synthetic */ dw0(rv6 rv6Var, Surface surface, int i, int i2) {
-        this.f13735a = (byte) 3;
-        this.f13736b = rv6Var;
-        this.f13739e = surface;
-        this.f13737c = i;
-        this.f13738d = i2;
+        return cls.cast(Proxy.newProxyInstance(dw0.class.getClassLoader(), new Class[]{cls}, invocationHandler));
     }
 }

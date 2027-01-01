@@ -1,6 +1,6 @@
 .class public final synthetic Lky2;
 .super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -9,13 +9,13 @@
 # instance fields
 .field public final synthetic a:B
 
-.field public final synthetic b:Lny2;
+.field public final synthetic b:Lly2;
 
-.field public final synthetic c:Ljava/lang/Throwable;
+.field public final synthetic c:Low2;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lny2;Ljava/lang/Throwable;B)V
+.method public synthetic constructor <init>(Lly2;Low2;B)V
     .locals 0
 
     .line 1
@@ -23,11 +23,11 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lky2;->b:Lny2;
+    iput-object p1, p0, Lky2;->b:Lly2;
 
     .line 4
     .line 5
-    iput-object p2, p0, Lky2;->c:Ljava/lang/Throwable;
+    iput-object p2, p0, Lky2;->c:Low2;
 
     .line 6
     .line 7
@@ -56,11 +56,11 @@
 
     .line 5
     .line 6
-    iget-object v3, p0, Lky2;->c:Ljava/lang/Throwable;
+    iget-object v3, p0, Lky2;->c:Low2;
 
     .line 7
     .line 8
-    iget-object p0, p0, Lky2;->b:Lny2;
+    iget-object p0, p0, Lky2;->b:Lly2;
 
     .line 9
     .line 10
@@ -69,7 +69,7 @@
     .line 11
     .line 12
     .line 13
-    iget-object p0, p0, Lny2;->f:Lzx2;
+    iget-object p0, p0, Lly2;->f:Lxx2;
 
     .line 14
     .line 15
@@ -77,101 +77,78 @@
 
     .line 16
     .line 17
-    new-instance v0, Lnw2;
+    invoke-interface {p0, v3}, Lxx2;->w(Ljava/lang/Object;)V
 
     .line 18
     .line 19
-    invoke-virtual {v3}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
-
     .line 20
+    return-void
+
     .line 21
+    :cond_0
+    invoke-static {v2}, Lxq5;->c(Ljava/lang/String;)V
+
     .line 22
-    move-result-object v1
-
     .line 23
-    const/4 v2, 0x2
-
     .line 24
-    invoke-direct {v0, v1, v2}, Lnw2;-><init>(Ljava/lang/CharSequence;B)V
+    throw v1
 
     .line 25
+    :pswitch_0
+    iget-object p0, p0, Lly2;->f:Lxx2;
+
     .line 26
     .line 27
-    invoke-interface {p0, v0}, Lzx2;->n(Ljava/lang/Object;)V
+    if-eqz p0, :cond_1
 
     .line 28
     .line 29
+    invoke-interface {p0, v3}, Lxx2;->w(Ljava/lang/Object;)V
+
     .line 30
+    .line 31
+    .line 32
     return-void
 
-    .line 31
-    :cond_0
-    invoke-static {v2}, Lco5;->c(Ljava/lang/String;)V
-
-    .line 32
     .line 33
+    :cond_1
+    invoke-static {v2}, Lxq5;->c(Ljava/lang/String;)V
+
     .line 34
+    .line 35
+    .line 36
     throw v1
 
-    .line 35
-    :pswitch_0
-    iget-object p0, p0, Lny2;->f:Lzx2;
-
-    .line 36
     .line 37
-    if-eqz p0, :cond_1
+    :pswitch_1
+    iget-object p0, p0, Lly2;->f:Lxx2;
 
     .line 38
     .line 39
-    new-instance v0, Llx2;
+    if-eqz p0, :cond_2
 
     .line 40
     .line 41
-    new-instance v1, Lf1;
+    invoke-interface {p0, v3}, Lxx2;->w(Ljava/lang/Object;)V
 
     .line 42
     .line 43
-    const/16 v2, 0x1a
-
     .line 44
+    return-void
+
     .line 45
-    invoke-direct {v1, v2}, Lf1;-><init>(B)V
+    :cond_2
+    invoke-static {v2}, Lxq5;->c(Ljava/lang/String;)V
 
     .line 46
     .line 47
     .line 48
-    invoke-virtual {v3}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
-
-    .line 49
-    .line 50
-    .line 51
-    move-result-object v2
-
-    .line 52
-    invoke-direct {v0, v1, v2}, Llx2;-><init>(Lf1;Ljava/lang/String;)V
-
-    .line 53
-    .line 54
-    .line 55
-    invoke-interface {p0, v0}, Lzx2;->n(Ljava/lang/Object;)V
-
-    .line 56
-    .line 57
-    .line 58
-    return-void
-
-    .line 59
-    :cond_1
-    invoke-static {v2}, Lco5;->c(Ljava/lang/String;)V
-
-    .line 60
-    .line 61
-    .line 62
     throw v1
 
-    .line 63
+    .line 49
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

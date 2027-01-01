@@ -1,89 +1,111 @@
 package p000;
 
-import java.util.Arrays;
-import p003j$.util.Collection;
+import android.graphics.Bitmap;
+import android.graphics.drawable.BitmapDrawable;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public abstract class ll5 extends vk5 implements Collection, java.util.Collection {
+public final class ll5 extends C1103nr {
 
-    /* renamed from: d */
-    public static final /* synthetic */ int f39724d = 0;
+    /* renamed from: e */
+    public final /* synthetic */ byte f40825e;
 
-    /* renamed from: b */
-    public transient n69 f39725b;
+    /* renamed from: f */
+    public final /* synthetic */ em5 f40826f;
 
-    /* renamed from: c */
-    public transient nl5 f39726c;
-
-    @Override // java.util.Collection
-    public final boolean equals(Object obj) {
-        if (obj == this) {
-            return true;
-        }
-        if (!(obj instanceof ll5)) {
-            return false;
-        }
-        ll5 ll5Var = (ll5) obj;
-        t69 t69Var = (t69) this;
-        if (t69Var.size() != ll5Var.size() || m15012o().size() != ll5Var.m15012o().size()) {
-            return false;
-        }
-        for (ho7 ho7Var : ll5Var.m15012o()) {
-            if (t69Var.f69532e.m11956b(ho7Var.f27799a) != ho7Var.m11020a()) {
-                return false;
-            }
-        }
-        return true;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public ll5(em5 em5Var) {
+        super(10485760);
+        this.f40825e = (byte) 2;
+        this.f40826f = em5Var;
     }
 
-    @Override // p000.vk5
-    /* renamed from: h */
-    public final bl5 mo2959h() {
-        n69 n69Var = this.f39725b;
-        if (n69Var != null) {
-            return n69Var;
-        }
-        bl5 mo2959h = super.mo2959h();
-        this.f39725b = (n69) mo2959h;
-        return mo2959h;
-    }
-
-    @Override // java.util.Collection
-    public final int hashCode() {
-        return ote.m21239c(m15012o());
-    }
-
-    @Override // p000.vk5
+    @Override // p000.C1103nr
     /* renamed from: i */
-    public final int mo2960i(int i, Object[] objArr) {
-        z5c it = m15012o().iterator();
-        while (it.hasNext()) {
-            ho7 ho7Var = (ho7) it.next();
-            Arrays.fill(objArr, i, ho7Var.m11020a() + i, ho7Var.f27799a);
-            i += ho7Var.m11020a();
+    public final void mo15651i(Object obj, Object obj2, String str) {
+        byte b = this.f40825e;
+        em5 em5Var = this.f40826f;
+        switch (b) {
+            case 0:
+                BitmapDrawable bitmapDrawable = (BitmapDrawable) obj;
+                String str2 = em5Var.f15835F;
+                if (str2 == null || !str2.equals(str)) {
+                    Integer num = (Integer) em5Var.f15838a.get(str);
+                    if (num == null || num.intValue() == 0) {
+                        Bitmap bitmap = bitmapDrawable.getBitmap();
+                        if (!bitmap.isRecycled()) {
+                            ArrayList arrayList = new ArrayList();
+                            arrayList.add(bitmap);
+                            AbstractC0361gm.m8744B2(arrayList);
+                            break;
+                        }
+                    }
+                }
+                break;
+            case 1:
+                BitmapDrawable bitmapDrawable2 = (BitmapDrawable) obj;
+                String str3 = em5Var.f15835F;
+                if (str3 == null || !str3.equals(str)) {
+                    Integer num2 = (Integer) em5Var.f15838a.get(str);
+                    if (num2 == null || num2.intValue() == 0) {
+                        Bitmap bitmap2 = bitmapDrawable2.getBitmap();
+                        if (!bitmap2.isRecycled()) {
+                            ArrayList arrayList2 = new ArrayList();
+                            arrayList2.add(bitmap2);
+                            AbstractC0361gm.m8744B2(arrayList2);
+                            break;
+                        }
+                    }
+                }
+                break;
+            default:
+                BitmapDrawable bitmapDrawable3 = (BitmapDrawable) obj;
+                Integer num3 = (Integer) em5Var.f15838a.get(str);
+                boolean z = bitmapDrawable3 instanceof C0988kn;
+                if (z) {
+                    em5Var.f15843f.remove((C0988kn) bitmapDrawable3);
+                }
+                if (num3 == null || num3.intValue() == 0) {
+                    if (z) {
+                        ((C0988kn) bitmapDrawable3).m14640u();
+                    }
+                    if (bitmapDrawable3 instanceof u09) {
+                        ((u09) bitmapDrawable3).mo13456y(false);
+                        break;
+                    }
+                }
+                break;
         }
-        return i;
     }
 
-    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable
-    /* renamed from: n */
-    public final z5c iterator() {
-        return new il5(m15012o().iterator());
-    }
-
-    /* renamed from: o */
-    public final nl5 m15012o() {
-        nl5 nl5Var = this.f39726c;
-        if (nl5Var == null) {
-            nl5Var = isEmpty() ? u69.f72369s : new kl5(this, (byte) 0);
-            this.f39726c = nl5Var;
+    @Override // p000.C1103nr
+    /* renamed from: p */
+    public final Object mo15652p(String str, Object obj) {
+        switch (this.f40825e) {
+            case 2:
+                BitmapDrawable bitmapDrawable = (BitmapDrawable) obj;
+                if (bitmapDrawable instanceof C0988kn) {
+                    this.f40826f.f15843f.add((C0988kn) bitmapDrawable);
+                }
+                return (BitmapDrawable) super.mo15652p(str, bitmapDrawable);
+            default:
+                return super.mo15652p(str, obj);
         }
-        return nl5Var;
     }
 
-    @Override // java.util.AbstractCollection
-    public final String toString() {
-        return m15012o().toString();
+    @Override // p000.C1103nr
+    /* renamed from: v */
+    public final int mo15653v(Object obj) {
+        switch (this.f40825e) {
+        }
+        return em5.m6215a0((BitmapDrawable) obj);
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ ll5(em5 em5Var, int i, byte b) {
+        super(i);
+        this.f40825e = b;
+        this.f40826f = em5Var;
     }
 }

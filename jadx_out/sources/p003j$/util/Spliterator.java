@@ -3,11 +3,11 @@ package p003j$.util;
 import java.util.Comparator;
 import java.util.function.Consumer;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes4.dex */
 public interface Spliterator<T> {
 
-    /* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+    /* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
     public final /* synthetic */ class Wrapper implements java.util.Spliterator {
         public /* synthetic */ Wrapper() {
         }
@@ -16,7 +16,7 @@ public interface Spliterator<T> {
             if (spliterator == null) {
                 return null;
             }
-            return spliterator instanceof C0601e1 ? ((C0601e1) spliterator).f32168a : spliterator instanceof InterfaceC0598d1 ? C0571c1.m12601a((InterfaceC0598d1) spliterator) : new Wrapper();
+            return spliterator instanceof C0601e1 ? ((C0601e1) spliterator).f32190a : spliterator instanceof InterfaceC0598d1 ? C0571c1.m12549a((InterfaceC0598d1) spliterator) : new Wrapper();
         }
 
         @Override // java.util.Spliterator

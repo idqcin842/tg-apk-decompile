@@ -1,255 +1,263 @@
 .class public final Le08;
-.super Lb6;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Landroid/animation/AnimatorListenerAdapter;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:Lorg/telegram/ui/p;
+.field public final synthetic a:B
+
+.field public final synthetic b:Z
+
+.field public final synthetic c:Lv08;
 
 
 # direct methods
-.method public constructor <init>(Lorg/telegram/ui/p;)V
+.method public synthetic constructor <init>(Lv08;ZB)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-byte p3, p0, Le08;->a:B
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Le08;->a:Lorg/telegram/ui/p;
+    iput-object p1, p0, Le08;->c:Lv08;
 
+    .line 4
     .line 5
+    iput-boolean p2, p0, Le08;->b:Z
+
     .line 6
+    .line 7
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final b(I)V
-    .locals 3
+.method public final onAnimationCancel(Landroid/animation/Animator;)V
+    .locals 2
 
     .line 1
-    const/4 v0, -0x1
+    iget-byte v0, p0, Le08;->a:B
 
     .line 2
-    iget-object p0, p0, Le08;->a:Lorg/telegram/ui/p;
-
     .line 3
+    const/4 v1, 0x0
+
     .line 4
-    if-ne p1, v0, :cond_0
+    iget-object p0, p0, Le08;->c:Lv08;
 
     .line 5
     .line 6
-    iget-boolean p1, p0, Lorg/telegram/ui/p;->Q0:Z
+    packed-switch v0, :pswitch_data_0
 
     .line 7
     .line 8
-    if-nez p1, :cond_8
-
     .line 9
-    .line 10
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->finishFragment()V
+    iget-object v0, p0, Lv08;->Q:Landroid/animation/AnimatorSet;
 
+    .line 10
     .line 11
+    if-eqz v0, :cond_0
+
     .line 12
     .line 13
-    return-void
+    invoke-virtual {v0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     .line 14
-    :cond_0
-    const/4 v0, 0x1
-
     .line 15
-    if-ne p1, v0, :cond_8
-
     .line 16
+    move-result p1
+
     .line 17
-    iget-boolean p1, p0, Lorg/telegram/ui/p;->Q0:Z
+    if-eqz p1, :cond_0
 
     .line 18
     .line 19
-    if-nez p1, :cond_8
+    iput-object v1, p0, Lv08;->Q:Landroid/animation/AnimatorSet;
 
     .line 20
     .line 21
-    iget-byte p1, p0, Lorg/telegram/ui/p;->v0:B
+    :cond_0
+    return-void
 
     .line 22
-    .line 23
-    const/4 v1, 0x3
+    :pswitch_0
+    iget-object v0, p0, Lv08;->Q:Landroid/animation/AnimatorSet;
 
+    .line 23
     .line 24
-    if-eq p1, v1, :cond_1
+    if-eqz v0, :cond_1
 
     .line 25
     .line 26
-    invoke-virtual {p0}, Lorg/telegram/ui/ActionBar/e;->getParentActivity()Landroid/app/Activity;
+    invoke-virtual {v0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     .line 27
     .line 28
     .line 29
-    move-result-object p1
+    move-result p1
 
     .line 30
-    invoke-virtual {p1}, Landroid/app/Activity;->getCurrentFocus()Landroid/view/View;
+    if-eqz p1, :cond_1
 
     .line 31
     .line 32
-    .line 33
-    move-result-object p1
+    iput-object v1, p0, Lv08;->Q:Landroid/animation/AnimatorSet;
 
+    .line 33
     .line 34
-    invoke-static {p1}, Lnl;->v1(Landroid/view/View;)V
+    :cond_1
+    return-void
 
     .line 35
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final onAnimationEnd(Landroid/animation/Animator;)V
+    .locals 3
+
+    .line 1
+    iget-byte v0, p0, Le08;->a:B
+
+    .line 2
+    .line 3
+    iget-boolean v1, p0, Le08;->b:Z
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Le08;->c:Lv08;
+
+    .line 6
+    .line 7
+    const/4 v2, 0x4
+
+    .line 8
+    packed-switch v0, :pswitch_data_0
+
+    .line 9
+    .line 10
+    .line 11
+    iget-object v0, p0, Lv08;->Q:Landroid/animation/AnimatorSet;
+
+    .line 12
+    .line 13
+    if-eqz v0, :cond_1
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 16
+    .line 17
+    .line 18
+    move-result p1
+
+    .line 19
+    if-eqz p1, :cond_1
+
+    .line 20
+    .line 21
+    if-nez v1, :cond_0
+
+    .line 22
+    .line 23
+    iget-object p0, p0, Lv08;->T:Lgu2;
+
+    .line 24
+    .line 25
+    invoke-virtual {p0, v2}, Lgu2;->setVisibility(I)V
+
+    .line 26
+    .line 27
+    .line 28
+    goto :goto_0
+
+    .line 29
+    :cond_0
+    iget-object p0, p0, Lv08;->S:Landroid/widget/TextView;
+
+    .line 30
+    .line 31
+    invoke-virtual {p0, v2}, Landroid/view/View;->setVisibility(I)V
+
+    .line 32
+    .line 33
+    .line 34
+    :cond_1
+    :goto_0
+    return-void
+
+    .line 35
+    :pswitch_0
+    iget-object v0, p0, Lv08;->Q:Landroid/animation/AnimatorSet;
+
     .line 36
     .line 37
-    :cond_1
-    iget-byte p1, p0, Lorg/telegram/ui/p;->v0:B
+    if-eqz v0, :cond_3
 
     .line 38
     .line 39
-    if-eqz p1, :cond_7
+    invoke-virtual {v0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     .line 40
     .line 41
-    const/4 v2, 0x0
-
     .line 42
-    if-eq p1, v0, :cond_4
+    move-result p1
 
     .line 43
-    .line 44
-    const/4 v0, 0x2
+    if-eqz p1, :cond_3
 
+    .line 44
     .line 45
-    if-eq p1, v0, :cond_3
+    if-nez v1, :cond_2
 
     .line 46
     .line 47
-    if-eq p1, v1, :cond_2
+    iget-object p0, p0, Lv08;->R:Lgu2;
 
     .line 48
     .line 49
-    const/4 v0, 0x6
+    invoke-virtual {p0, v2}, Lgu2;->setVisibility(I)V
 
     .line 50
-    if-ne p1, v0, :cond_8
-
     .line 51
     .line 52
-    invoke-virtual {p0, v2}, Lorg/telegram/ui/p;->G0(Z)V
-
-    .line 53
-    .line 54
-    .line 55
-    return-void
-
-    .line 56
-    :cond_2
-    invoke-virtual {p0}, Lorg/telegram/ui/p;->a0()V
-
-    .line 57
-    .line 58
-    .line 59
-    return-void
-
-    .line 60
-    :cond_3
-    invoke-virtual {p0}, Lorg/telegram/ui/p;->D0()V
-
-    .line 61
-    .line 62
-    .line 63
-    return-void
-
-    .line 64
-    :cond_4
-    :goto_0
-    iget-object p1, p0, Lorg/telegram/ui/p;->h:[Loz8;
-
-    .line 65
-    .line 66
-    array-length v0, p1
-
-    .line 67
-    if-ge v2, v0, :cond_6
-
-    .line 68
-    .line 69
-    aget-object p1, p1, v2
-
-    .line 70
-    .line 71
-    iget-object p1, p1, Loz8;->b:Lorg/telegram/ui/Components/RadioButton;
-
-    .line 72
-    .line 73
-    iget-boolean p1, p1, Lorg/telegram/ui/Components/RadioButton;->f:Z
-
-    .line 74
-    .line 75
-    if-eqz p1, :cond_5
-
-    .line 76
-    .line 77
-    iget-object p1, p0, Lorg/telegram/ui/p;->F0:Lorg/telegram/tgnet/TLRPC$TL_payments_validatedRequestedInfo;
-
-    .line 78
-    .line 79
-    iget-object p1, p1, Lorg/telegram/tgnet/TLRPC$TL_payments_validatedRequestedInfo;->shipping_options:Ljava/util/ArrayList;
-
-    .line 80
-    .line 81
-    invoke-virtual {p1, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 82
-    .line 83
-    .line 84
-    move-result-object p1
-
-    .line 85
-    check-cast p1, Lorg/telegram/tgnet/TLRPC$TL_shippingOption;
-
-    .line 86
-    .line 87
-    iput-object p1, p0, Lorg/telegram/ui/p;->H0:Lorg/telegram/tgnet/TLRPC$TL_shippingOption;
-
-    .line 88
-    .line 89
     goto :goto_1
 
-    .line 90
-    :cond_5
-    add-int/lit8 v2, v2, 0x1
+    .line 53
+    :cond_2
+    iget-object p0, p0, Lv08;->P:Lp7;
 
-    .line 91
-    .line 92
-    goto :goto_0
+    .line 54
+    .line 55
+    invoke-virtual {p0}, Lp7;->getContentView()Landroid/view/View;
 
-    .line 93
-    :cond_6
+    .line 56
+    .line 57
+    .line 58
+    move-result-object p0
+
+    .line 59
+    invoke-virtual {p0, v2}, Landroid/view/View;->setVisibility(I)V
+
+    .line 60
+    .line 61
+    .line 62
+    :cond_3
     :goto_1
-    invoke-virtual {p0}, Lorg/telegram/ui/p;->i0()V
-
-    .line 94
-    .line 95
-    .line 96
     return-void
 
-    .line 97
-    :cond_7
-    invoke-virtual {p0, v0}, Lorg/telegram/ui/p;->J0(Z)V
-
-    .line 98
-    .line 99
-    .line 100
-    invoke-virtual {p0}, Lorg/telegram/ui/p;->F0()V
-
-    .line 101
-    .line 102
-    .line 103
-    :cond_8
-    return-void
+    .line 63
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

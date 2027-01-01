@@ -1,315 +1,315 @@
 .class public final enum Lgqb;
-.super Lvsb;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Ljava/lang/Enum;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
+
+# interfaces
+.implements Lorg/telegram/tgnet/TLEnum;
+
+
+# static fields
+.field public static final enum a:Lgqb;
+
+.field public static final enum b:Lgqb;
+
+.field public static final enum c:Lgqb;
+
+.field public static final enum d:Lgqb;
+
+.field public static final enum e:Lgqb;
+
+.field public static final enum f:Lgqb;
+
+.field public static final synthetic h:[Lgqb;
+
+
+# instance fields
+.field private final constructor:I
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 2
+.method static constructor <clinit>()V
+    .locals 14
 
     .line 1
-    const-string v0, "TagName"
+    new-instance v0, Lgqb;
 
     .line 2
     .line 3
-    const/16 v1, 0x9
+    const v1, 0xe3b2d0c
 
     .line 4
     .line 5
-    invoke-direct {p0, v0, v1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final c(Lfqb;Lfh1;)V
-    .locals 12
-
-    .line 1
-    invoke-virtual {p2}, Lfh1;->b()V
-
-    .line 2
-    .line 3
-    .line 4
-    iget v0, p2, Lfh1;->e:I
-
-    .line 5
-    .line 6
-    iget v1, p2, Lfh1;->c:I
+    const-string v2, "inlineQueryPeerTypeBotPM"
 
     .line 7
     .line 8
-    iget-object v2, p2, Lfh1;->a:[C
+    const/4 v3, 0x0
 
     .line 9
-    .line 10
-    :goto_0
-    iget v3, p2, Lfh1;->e:I
+    invoke-direct {v0, v2, v3, v1}, Lgqb;-><init>(Ljava/lang/String;II)V
 
+    .line 10
     .line 11
     .line 12
-    const/16 v4, 0x3e
+    sput-object v0, Lgqb;->a:Lgqb;
 
     .line 13
     .line 14
-    const/16 v5, 0x2f
+    new-instance v1, Lgqb;
 
     .line 15
     .line 16
-    const/16 v6, 0x20
+    const v2, 0x6334ee9a
 
     .line 17
     .line 18
-    const/16 v7, 0xc
-
     .line 19
-    .line 20
-    const/16 v8, 0xd
+    const-string v4, "inlineQueryPeerTypeBroadcast"
 
+    .line 20
     .line 21
+    const/4 v5, 0x1
+
     .line 22
-    const/16 v9, 0xa
+    invoke-direct {v1, v4, v5, v2}, Lgqb;-><init>(Ljava/lang/String;II)V
 
     .line 23
     .line 24
-    const/16 v10, 0x9
-
     .line 25
+    sput-object v1, Lgqb;->b:Lgqb;
+
     .line 26
-    if-ge v3, v1, :cond_0
-
     .line 27
+    new-instance v2, Lgqb;
+
     .line 28
-    aget-char v11, v2, v3
-
     .line 29
-    .line 30
-    if-eq v11, v10, :cond_0
+    const v4, -0x28993af6
 
+    .line 30
     .line 31
     .line 32
-    if-eq v11, v9, :cond_0
+    const-string v6, "inlineQueryPeerTypeChat"
 
     .line 33
     .line 34
-    if-eq v11, v8, :cond_0
+    const/4 v7, 0x2
 
     .line 35
-    .line 36
-    if-eq v11, v7, :cond_0
+    invoke-direct {v2, v6, v7, v4}, Lgqb;-><init>(Ljava/lang/String;II)V
 
+    .line 36
     .line 37
     .line 38
-    if-eq v11, v6, :cond_0
+    sput-object v2, Lgqb;->c:Lgqb;
 
     .line 39
     .line 40
-    if-eq v11, v5, :cond_0
+    new-instance v4, Lgqb;
 
     .line 41
     .line 42
-    if-eq v11, v4, :cond_0
+    const v6, 0x5ec4be43
 
     .line 43
     .line 44
-    if-eqz v11, :cond_0
-
     .line 45
-    .line 46
-    add-int/lit8 v3, v3, 0x1
+    const-string v8, "inlineQueryPeerTypeMegagroup"
 
+    .line 46
     .line 47
+    const/4 v9, 0x3
+
     .line 48
-    iput v3, p2, Lfh1;->e:I
+    invoke-direct {v4, v8, v9, v6}, Lgqb;-><init>(Ljava/lang/String;II)V
 
     .line 49
     .line 50
-    goto :goto_0
-
     .line 51
-    :cond_0
-    if-le v3, v0, :cond_1
+    sput-object v4, Lgqb;->d:Lgqb;
 
     .line 52
     .line 53
-    iget-object v1, p2, Lfh1;->h:[Ljava/lang/String;
+    new-instance v6, Lgqb;
 
     .line 54
     .line 55
-    sub-int/2addr v3, v0
+    const v8, -0x7cc3f054
 
     .line 56
-    invoke-static {v2, v1, v0, v3}, Lfh1;->c([C[Ljava/lang/String;II)Ljava/lang/String;
-
     .line 57
     .line 58
-    .line 59
-    move-result-object v0
+    const-string v10, "inlineQueryPeerTypePM"
 
+    .line 59
     .line 60
-    goto :goto_1
+    const/4 v11, 0x4
 
     .line 61
-    :cond_1
-    const-string v0, ""
+    invoke-direct {v6, v10, v11, v8}, Lgqb;-><init>(Ljava/lang/String;II)V
 
     .line 62
     .line 63
-    :goto_1
-    iget-object v1, p1, Lfqb;->i:Lzpb;
-
     .line 64
-    .line 65
-    invoke-virtual {v1, v0}, Lzpb;->y(Ljava/lang/String;)V
+    sput-object v6, Lgqb;->e:Lgqb;
 
+    .line 65
     .line 66
+    new-instance v8, Lgqb;
+
     .line 67
     .line 68
-    invoke-virtual {p2}, Lfh1;->d()C
+    const v10, 0x3081ed9d
 
     .line 69
     .line 70
     .line 71
-    move-result p2
+    const-string v12, "inlineQueryPeerTypeSameBotPM"
 
     .line 72
-    if-eqz p2, :cond_6
-
     .line 73
+    const/4 v13, 0x5
+
     .line 74
-    if-eq p2, v6, :cond_5
+    invoke-direct {v8, v12, v13, v10}, Lgqb;-><init>(Ljava/lang/String;II)V
 
     .line 75
     .line 76
-    if-eq p2, v5, :cond_4
-
     .line 77
-    .line 78
-    sget-object v0, Lvsb;->a:Lqqb;
+    sput-object v8, Lgqb;->f:Lgqb;
 
+    .line 78
     .line 79
+    const/4 v10, 0x6
+
     .line 80
-    if-eq p2, v4, :cond_3
+    new-array v10, v10, [Lgqb;
 
     .line 81
     .line 82
-    const v1, 0xffff
+    aput-object v0, v10, v3
 
     .line 83
     .line 84
+    aput-object v1, v10, v5
+
     .line 85
-    if-eq p2, v1, :cond_2
-
     .line 86
+    aput-object v2, v10, v7
+
     .line 87
-    if-eq p2, v10, :cond_5
-
     .line 88
+    aput-object v4, v10, v9
+
     .line 89
-    if-eq p2, v9, :cond_5
-
     .line 90
+    aput-object v6, v10, v11
+
     .line 91
-    if-eq p2, v7, :cond_5
-
     .line 92
+    aput-object v8, v10, v13
+
     .line 93
-    if-eq p2, v8, :cond_5
-
     .line 94
+    sput-object v10, Lgqb;->h:[Lgqb;
+
     .line 95
-    iget-object p0, p1, Lfqb;->i:Lzpb;
-
     .line 96
-    .line 97
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 98
-    .line 99
-    .line 100
-    invoke-static {p2}, Ljava/lang/String;->valueOf(C)Ljava/lang/String;
-
-    .line 101
-    .line 102
-    .line 103
-    move-result-object p1
-
-    .line 104
-    invoke-virtual {p0, p1}, Lzpb;->y(Ljava/lang/String;)V
-
-    .line 105
-    .line 106
-    .line 107
     return-void
+.end method
 
-    .line 108
-    :cond_2
-    invoke-virtual {p1, p0}, Lfqb;->l(Lvsb;)V
+.method public constructor <init>(Ljava/lang/String;II)V
+    .locals 0
 
-    .line 109
-    .line 110
-    .line 111
-    iput-object v0, p1, Lfqb;->c:Lvsb;
+    .line 1
+    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-    .line 112
-    .line 113
+    .line 2
+    .line 3
+    .line 4
+    iput p3, p0, Lgqb;->constructor:I
+
+    .line 5
+    .line 6
     return-void
+.end method
 
-    .line 114
-    :cond_3
-    invoke-virtual {p1}, Lfqb;->k()V
+.method public static valueOf(Ljava/lang/String;)Lgqb;
+    .locals 1
 
-    .line 115
-    .line 116
-    .line 117
-    iput-object v0, p1, Lfqb;->c:Lvsb;
+    .line 1
+    const-class v0, Lgqb;
 
-    .line 118
-    .line 119
-    return-void
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
-    .line 120
-    :cond_4
-    sget-object p0, Lvsb;->f0:Lprb;
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
 
-    .line 121
-    .line 122
-    iput-object p0, p1, Lfqb;->c:Lvsb;
+    .line 7
+    check-cast p0, Lgqb;
 
-    .line 123
-    .line 124
-    return-void
+    .line 8
+    .line 9
+    return-object p0
+.end method
 
-    .line 125
-    :cond_5
-    sget-object p0, Lvsb;->X:Lgrb;
+.method public static values()[Lgqb;
+    .locals 1
 
-    .line 126
-    .line 127
-    iput-object p0, p1, Lfqb;->c:Lvsb;
+    .line 1
+    sget-object v0, Lgqb;->h:[Lgqb;
 
-    .line 128
-    .line 129
-    return-void
+    .line 2
+    .line 3
+    invoke-virtual {v0}, [Lgqb;->clone()Ljava/lang/Object;
 
-    .line 130
-    :cond_6
-    iget-object p0, p1, Lfqb;->i:Lzpb;
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
 
-    .line 131
-    .line 132
-    sget-object p1, Lvsb;->J0:Ljava/lang/String;
+    .line 7
+    check-cast v0, [Lgqb;
 
-    .line 133
-    .line 134
-    invoke-virtual {p0, p1}, Lzpb;->y(Ljava/lang/String;)V
+    .line 8
+    .line 9
+    return-object v0
+.end method
 
-    .line 135
-    .line 136
-    .line 137
+
+# virtual methods
+.method public final synthetic is(Lorg/telegram/tgnet/TLObject;)Z
+    .locals 0
+
+    .line 1
+    invoke-static {p0, p1}, Llbb;->d(Lorg/telegram/tgnet/TLEnum;Lorg/telegram/tgnet/TLObject;)Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lgqb;->constructor:I
+
+    .line 2
+    .line 3
+    invoke-interface {p1, p0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 4
+    .line 5
+    .line 6
     return-void
 .end method

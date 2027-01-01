@@ -1,90 +1,43 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class l33 extends hcb implements tn4 {
+import java.io.File;
+import java.util.LinkedHashSet;
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f38326a;
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public final class l33 extends rx5 implements fp4 {
 
     /* renamed from: b */
-    public boolean f38327b;
+    public final /* synthetic */ byte f39571b;
 
     /* renamed from: c */
-    public final /* synthetic */ Object f38328c;
+    public final /* synthetic */ f43 f39572c;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ l33(Object obj, ju2 ju2Var, byte b) {
-        super(2, ju2Var);
-        this.f38326a = b;
-        this.f38328c = obj;
+    public /* synthetic */ l33(f43 f43Var, byte b) {
+        super(0);
+        this.f39571b = b;
+        this.f39572c = f43Var;
     }
 
-    @Override // p000.cd0
-    public final ju2 create(Object obj, ju2 ju2Var) {
-        byte b = this.f38326a;
-        Object obj2 = this.f38328c;
-        switch (b) {
+    @Override // p000.fp4
+    public final Object invoke() {
+        switch (this.f39571b) {
             case 0:
-                return new l33((e43) obj2, ju2Var, (byte) 0);
+                return ((xa4) this.f39572c.f17182s.m24675a()).f85423b;
             default:
-                return new l33((mr5) obj2, ju2Var, (byte) 1);
-        }
-    }
-
-    @Override // p000.tn4
-    public final Object invoke(Object obj, Object obj2) {
-        byte b = this.f38326a;
-        k5c k5cVar = k5c.f35904a;
-        switch (b) {
-            case 0:
-                return ((l33) create((ci4) obj, (ju2) obj2)).invokeSuspend(k5cVar);
-            default:
-                return ((l33) create((ev2) obj, (ju2) obj2)).invokeSuspend(k5cVar);
-        }
-    }
-
-    @Override // p000.cd0
-    public final Object invokeSuspend(Object obj) {
-        byte b = this.f38326a;
-        Object obj2 = this.f38328c;
-        fv2 fv2Var = fv2.f19799a;
-        switch (b) {
-            case 0:
-                boolean z = this.f38327b;
-                if (!z) {
-                    bse.m3238b(obj);
-                    this.f38327b = true;
-                    if (((e43) obj2).m6142d(this) == fv2Var) {
-                        return fv2Var;
+                ua4 ua4Var = this.f39572c.f17173a;
+                File canonicalFile = ((File) ua4Var.f75000b.invoke()).getCanonicalFile();
+                synchronized (ua4.f74998d) {
+                    String absolutePath = canonicalFile.getAbsolutePath();
+                    LinkedHashSet linkedHashSet = ua4.f74997c;
+                    if (linkedHashSet.contains(absolutePath)) {
+                        throw new IllegalStateException(("There are multiple DataStores active for the same file: " + absolutePath + ". You should either maintain your DataStore as a singleton or confirm that there is no two DataStore's active on the same file (by confirming that the scope is cancelled).").toString());
                     }
-                } else {
-                    if (!z) {
-                        wdb.m29485b("call to 'resume' before 'invoke' with coroutine");
-                        return null;
-                    }
-                    bse.m3238b(obj);
+                    absolutePath.getClass();
+                    linkedHashSet.add(absolutePath);
                 }
-                return k5c.f35904a;
-            default:
-                boolean z2 = this.f38327b;
-                if (!z2) {
-                    bse.m3238b(obj);
-                    bi4 data = ((f33) ((mr5) obj2).f43232c.f31254b).getData();
-                    this.f38327b = true;
-                    obj = nge.m16470a(data, this);
-                    if (obj == fv2Var) {
-                        return fv2Var;
-                    }
-                } else {
-                    if (!z2) {
-                        wdb.m29485b("call to 'resume' before 'invoke' with coroutine");
-                        return null;
-                    }
-                    bse.m3238b(obj);
-                }
-                mf7 mf7Var = (mf7) obj;
-                return mf7Var != null ? mf7Var.m15599a() : hy3.f28365a;
+                return new xa4(canonicalFile, (kja) ua4Var.f74999a.invoke(canonicalFile), new ta4(canonicalFile, (byte) 0));
         }
     }
 }

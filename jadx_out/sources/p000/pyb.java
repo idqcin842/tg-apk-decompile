@@ -1,44 +1,40 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final /* synthetic */ class pyb implements Runnable {
+import java.util.ArrayList;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.TLObject;
 
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes.dex */
+public abstract class pyb extends TLObject {
     /* renamed from: a */
-    public final /* synthetic */ byte f58510a;
-
-    /* renamed from: b */
-    public final /* synthetic */ w07 f58511b;
-
-    /* renamed from: c */
-    public final /* synthetic */ long f58512c;
-
-    /* renamed from: d */
-    public final /* synthetic */ String f58513d;
-
-    public /* synthetic */ pyb(w07 w07Var, long j, String str, byte b) {
-        this.f58510a = b;
-        this.f58511b = w07Var;
-        this.f58512c = j;
-        this.f58513d = str;
-    }
-
-    @Override // java.lang.Runnable
-    public final void run() {
-        byte b = this.f58510a;
-        String str = this.f58513d;
-        long j = this.f58512c;
-        w07 w07Var = this.f58511b;
-        switch (b) {
-            case 0:
-                zk7 m32464f = zk7.m32464f(w07Var.f78652K1);
-                Long valueOf = Long.valueOf(j);
-                Boolean bool = Boolean.TRUE;
-                m32464f.m32473k(zk7.f90506B1, w07Var, valueOf, str, bool, bool);
+    public static pyb m24163a(InputSerializedData inputSerializedData, int i, boolean z) {
+        pyb pybVar;
+        switch (i) {
+            case -1715350371:
+                pybVar = new uyb();
+                break;
+            case -1222740358:
+                pybVar = new vyb();
+                break;
+            case -952869270:
+                pybVar = new ryb();
+                break;
+            case -146520221:
+                qyb qybVar = new qyb();
+                qybVar.value = new ArrayList<>();
+                pybVar = qybVar;
+                break;
+            case 736157604:
+                pybVar = new tyb();
+                break;
+            case 1064139624:
+                pybVar = new syb();
                 break;
             default:
-                xyb.m31179h(w07Var, j, str);
+                pybVar = null;
                 break;
         }
+        return (pyb) TLObject.TLdeserialize("JSONValue", pybVar, inputSerializedData, i, z);
     }
 }

@@ -1,9 +1,9 @@
 .class final synthetic Lcom/google/android/recaptcha/internal/zzfw;
-.super Lfo4;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
+.super Lhq4;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 # interfaces
-.implements Lfn4;
+.implements Lhp4;
 
 
 # direct methods
@@ -35,7 +35,7 @@
     move-object v2, p1
 
     .line 11
-    invoke-direct/range {v0 .. v6}, Leo4;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+    invoke-direct/range {v0 .. v6}, Lgq4;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 12
     .line 13
@@ -53,7 +53,7 @@
 
     .line 2
     .line 3
-    iget-object p0, p0, Lr61;->receiver:Ljava/lang/Object;
+    iget-object p0, p0, Le71;->receiver:Ljava/lang/Object;
 
     .line 4
     .line 5

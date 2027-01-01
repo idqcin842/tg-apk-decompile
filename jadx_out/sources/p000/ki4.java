@@ -1,32 +1,31 @@
 package p000;
 
-import org.telegram.tgnet.TLObject;
-
-/* loaded from: classes.dex */
-public final class ki4 extends ku2 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final /* synthetic */ class ki4 implements Runnable {
 
     /* renamed from: a */
-    public /* synthetic */ Object f36909a;
+    public final /* synthetic */ byte f37555a;
 
     /* renamed from: b */
-    public int f36910b;
+    public final /* synthetic */ v7e f37556b;
 
-    /* renamed from: c */
-    public final /* synthetic */ ve2 f36911c;
-
-    /* renamed from: d */
-    public mi4 f36912d;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ki4(ve2 ve2Var, ju2 ju2Var) {
-        super(ju2Var);
-        this.f36911c = ve2Var;
+    public /* synthetic */ ki4(v7e v7eVar, byte b) {
+        this.f37555a = b;
+        this.f37556b = v7eVar;
     }
 
-    @Override // p000.cd0
-    public final Object invokeSuspend(Object obj) {
-        this.f36909a = obj;
-        this.f36910b |= TLObject.FLAG_31;
-        return this.f36911c.mo2791i(null, this);
+    @Override // java.lang.Runnable
+    public final void run() {
+        byte b = this.f37555a;
+        v7e v7eVar = this.f37556b;
+        switch (b) {
+            case 0:
+                xm7.m32091e().m32101k(xm7.f86496C4, v7eVar, Boolean.TRUE, null, -1);
+                break;
+            default:
+                v7eVar.m29870r();
+                break;
+        }
     }
 }

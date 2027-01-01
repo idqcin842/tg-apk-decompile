@@ -1,39 +1,48 @@
 package p000;
 
-import android.animation.Animator;
-import android.animation.AnimatorListenerAdapter;
+import android.graphics.Canvas;
+import org.telegram.p006ui.LaunchActivity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes3.dex */
-public final class l8b extends AnimatorListenerAdapter {
+public final class l8b extends m8b {
 
-    /* renamed from: a */
-    public final /* synthetic */ byte f38751a;
+    /* renamed from: g */
+    public final /* synthetic */ nd3 f40038g;
 
-    /* renamed from: b */
-    public final /* synthetic */ n8b f38752b;
+    /* renamed from: h */
+    public final /* synthetic */ float f40039h;
 
-    public /* synthetic */ l8b(n8b n8bVar, byte b) {
-        this.f38751a = b;
-        this.f38752b = n8bVar;
+    public l8b(nd3 nd3Var, float f) {
+        this.f40038g = nd3Var;
+        this.f40039h = f;
     }
 
-    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-    public final void onAnimationEnd(Animator animator) {
-        byte b = this.f38751a;
-        n8b n8bVar = this.f38752b;
-        switch (b) {
-            case 0:
-                z8b z8bVar = n8bVar.f44712i0;
-                z8bVar.f89512Y = 0.0f;
-                z8bVar.m32180V();
-                break;
-            default:
-                z8b z8bVar2 = n8bVar.f44712i0;
-                z8bVar2.f89510X = 0.0f;
-                z8bVar2.f89517a0 = 0.0f;
-                z8bVar2.m32180V();
-                break;
+    @Override // p000.m8b
+    /* renamed from: a */
+    public final void mo15313a(Canvas canvas, float f) {
+        float pow = (float) Math.pow(f, 16.0d);
+        nd3 nd3Var = this.f40038g;
+        float f2 = this.f40039h;
+        nd3Var.m17566c(canvas, f2, f2, pow);
+    }
+
+    @Override // p000.m8b
+    /* renamed from: e */
+    public final void mo14220e() {
+        nd3 nd3Var = this.f40038g;
+        nd3Var.post(new md3(nd3Var, (byte) 1));
+    }
+
+    @Override // p000.m8b
+    /* renamed from: f */
+    public final void mo14221f(boolean z) {
+        nd3 nd3Var = this.f40038g;
+        nd3Var.f46837x = true;
+        nd3Var.invalidate();
+        if (z) {
+            nd3Var.getLocationInWindow(new int[2]);
+            LaunchActivity.m20508a0((nd3Var.getWidth() / 2.0f) + r5[0], (nd3Var.getHeight() / 2.0f) + r5[1], 1.0f);
         }
     }
 }

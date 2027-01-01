@@ -1,87 +1,105 @@
 package p000;
 
+import android.app.Activity;
 import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.Path;
-import android.graphics.RectF;
+import android.text.InputFilter;
 import android.view.MotionEvent;
 import android.view.View;
-import android.widget.FrameLayout;
+import android.widget.LinearLayout;
+import org.telegram.messenger.web.R;
+import org.telegram.p006ui.ActionBar.AbstractC1224e;
+import org.telegram.p006ui.ActionBar.AlertDialog$Builder;
+import org.telegram.p006ui.LaunchActivity;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final class k00 extends tt4 {
+public final class k00 extends ywa {
 
-    /* renamed from: A0 */
-    Path f35528A0;
-
-    /* renamed from: B0 */
-    public final /* synthetic */ n00 f35529B0;
-
-    /* renamed from: y0 */
-    public final RectF f35530y0;
-
-    /* renamed from: z0 */
-    public final RectF f35531z0;
+    /* renamed from: q0 */
+    public final /* synthetic */ q00 f35712q0;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public k00(n00 n00Var, Context context, int i, ckb ckbVar) {
-        super(i, ckbVar, context);
-        this.f35529B0 = n00Var;
-        this.f35530y0 = new RectF();
-        this.f35531z0 = new RectF();
-        this.f35528A0 = new Path();
+    public k00(q00 q00Var, Context context, s7e s7eVar) {
+        super(context, s7eVar);
+        this.f35712q0 = q00Var;
     }
 
-    @Override // android.view.ViewGroup, android.view.View
-    public final boolean dispatchTouchEvent(MotionEvent motionEvent) {
-        return false;
-    }
-
-    @Override // android.view.ViewGroup
-    public final boolean drawChild(Canvas canvas, View view, long j) {
-        n00 n00Var = this.f35529B0;
-        i00 i00Var = n00Var.f43921R1;
-        boolean drawChild = super.drawChild(canvas, view, j);
-        FrameLayout frameLayout = this.f71474d;
-        if (view == frameLayout) {
-            FrameLayout frameLayout2 = i00Var.f6563b;
-            h00 h00Var = n00Var.f43919P1;
-            RectF rectF = this.f35530y0;
-            if (!cfc.m4043c(frameLayout2, h00Var, rectF)) {
-                return true;
-            }
-            RectF rectF2 = this.f35531z0;
-            if (!cfc.m4043c(frameLayout, this, rectF2)) {
-                return true;
-            }
-            float centerX = rectF2.centerX() - AbstractC1097nl.m16645M(40.0f);
-            float centerY = rectF2.centerY() - AbstractC1097nl.m16645M(40.0f);
-            if (!rectF.isEmpty()) {
-                canvas.save();
-                canvas.clipPath(this.f35528A0);
-                canvas.scale(0.6f, 0.6f, rectF2.centerX(), rectF2.centerY());
-                ug9.m26553m(i00Var.getHeight(), 2.0f, rectF2.centerY(), rectF2.centerX() - (i00Var.getWidth() / 2.0f), canvas);
-                i00Var.m3191b(i00Var.getWidth() / 2.0f, AbstractC1097nl.m16645M(104.0f), i00Var.getWidth(), i00Var.getHeight(), canvas);
-                i00Var.m3192c(i00Var.getWidth() / 2.0f, AbstractC1097nl.m16645M(104.0f), i00Var.getWidth(), i00Var.getHeight(), canvas);
-                canvas.restore();
-                canvas.save();
-                canvas.translate(centerX, centerY);
-                canvas.scale(AbstractC1097nl.m16645M(80.0f) / rectF.width(), AbstractC1097nl.m16645M(80.0f) / rectF.height());
-                i00Var.f6563b.draw(canvas);
-                canvas.restore();
-            }
+    @Override // p000.ywa
+    /* renamed from: d */
+    public final boolean mo13937d(float f) {
+        byte b = 0;
+        if (getProgress() <= 0.99d && f <= getMeasuredWidth() * 0.9f) {
+            return false;
         }
-        return drawChild;
+        q00 q00Var = this.f35712q0;
+        Context context = q00Var.getContext();
+        Activity m8851X = AbstractC0361gm.m8851X(context);
+        AbstractC1224e m20503Q = LaunchActivity.m20503Q();
+        if (m8851X != null) {
+            m8851X.getCurrentFocus();
+        }
+        View[] viewArr = new View[1];
+        AlertDialog$Builder alertDialog$Builder = new AlertDialog$Builder(0, q00Var.f6358K0, context);
+        String m31732M0 = x96.m31732M0(2131750223, null);
+        DialogC1643ve dialogC1643ve = alertDialog$Builder.f52302a;
+        dialogC1643ve.f78612V = m31732M0;
+        dialogC1643ve.f78616X = x96.m31752a0(null, null, 2131750222, Integer.valueOf(q00Var.f61557f2.f44956d.gifts_per_round));
+        m00 m00Var = new m00(context, q00Var.f6358K0, AbstractC0409hx.m11225f(context, R.drawable.star_small_inner));
+        m00Var.setTextSize(1, 18.0f);
+        z8e.m33887W(m00Var, w7e.f81608d5, q00Var.f6358K0);
+        z8e.m33904l(m00Var, 34, w7e.f81089Gi, q00Var.f6358K0);
+        m00Var.setHintText(x96.m31732M0(2131750221, null));
+        m00Var.setFocusable(true);
+        byte b2 = 2;
+        m00Var.setInputType(2);
+        m00Var.setFilters(new InputFilter[]{new InputFilter.LengthFilter(9)});
+        z8e.m33869E(m00Var, w7e.f81633e6, w7e.f81657f6, w7e.f81753j7, q00Var.f6358K0);
+        m00Var.setImeOptions(268435462);
+        m00Var.setBackgroundDrawable(null);
+        m00Var.f53485o1 = AbstractC0361gm.m8796M(24.0f);
+        m00Var.setPadding(AbstractC0361gm.m8796M(24.0f), AbstractC0361gm.m8796M(6.0f), 0, AbstractC0361gm.m8796M(6.0f));
+        m00Var.addTextChangedListener(new n00(q00Var, viewArr, b));
+        LinearLayout linearLayout = new LinearLayout(context);
+        linearLayout.setOrientation(1);
+        linearLayout.addView(m00Var, zch.m33995k(24.0f, 0.0f, 24.0f, 10.0f, -1, -2));
+        alertDialog$Builder.m19720b();
+        alertDialog$Builder.m19732n(linearLayout);
+        dialogC1643ve.f78622a = AbstractC0361gm.m8796M(300.0f);
+        alertDialog$Builder.m19728j(x96.m31732M0(2131750225, null), new C1075n(q00Var, m00Var, (byte) 15));
+        alertDialog$Builder.m19725g(x96.m31732M0(2131752532, null), new e00((byte) 0));
+        DialogC1643ve[] dialogC1643veArr = {dialogC1643ve};
+        if (m20503Q != null) {
+            AbstractC0361gm.m8864Z2(m8851X, m20503Q.getClassGuid());
+        }
+        dialogC1643veArr[0].setOnDismissListener(new DialogInterfaceOnDismissListenerC1458qg(m00Var, m20503Q, m8851X, b2));
+        dialogC1643veArr[0].setOnShowListener(new DialogInterfaceOnShowListenerC1758yh(m00Var, (byte) 1));
+        dialogC1643veArr[0].show();
+        View m30057d = dialogC1643veArr[0].m30057d(-1);
+        viewArr[0] = m30057d;
+        m30057d.setAlpha(0.6f);
+        dialogC1643veArr[0].f78656n0 = false;
+        m00Var.setSelection(m00Var.getText().length());
+        return true;
     }
 
-    @Override // android.view.View
-    public final void onSizeChanged(int i, int i2, int i3, int i4) {
-        super.onSizeChanged(i, i2, i3, i4);
-        this.f35528A0.rewind();
-        RectF rectF = this.f35530y0;
-        rectF.set(0.0f, 0.0f, i, i2);
-        rectF.inset(AbstractC1097nl.m16645M(3.33f), AbstractC1097nl.m16645M(4.0f));
-        this.f35528A0.addRoundRect(rectF, AbstractC1097nl.m16645M(11.0f), AbstractC1097nl.m16645M(11.0f), Path.Direction.CW);
+    @Override // p000.ywa, android.view.View
+    public final boolean dispatchTouchEvent(MotionEvent motionEvent) {
+        if (motionEvent.getAction() == 0 && motionEvent.getY() > getMeasuredHeight() - AbstractC0361gm.m8796M(48.0f)) {
+            return false;
+        }
+        super.dispatchTouchEvent(motionEvent);
+        return true;
+    }
+
+    @Override // p000.ywa
+    /* renamed from: e */
+    public final void mo13938e(int i) {
+        this.f35712q0.m24260W0(i);
+    }
+
+    @Override // p000.ywa
+    public final void setValue(int i) {
+        super.setValue(i);
+        this.f35712q0.m24260W0(i);
     }
 }

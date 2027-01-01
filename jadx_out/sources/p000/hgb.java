@@ -1,49 +1,47 @@
 package p000;
 
-import java.util.concurrent.TimeUnit;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public abstract class hgb {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class hgb extends TLObject {
+    private int flags;
+    public boolean offline_only;
+    public rgb recipients;
+    public igb schedule;
+    public int shortcut_id;
 
     /* renamed from: a */
-    public static final String f27010a;
+    public static hgb m10645a(InputSerializedData inputSerializedData, int i, boolean z) {
+        return (hgb) TLObject.TLdeserialize("businessAwayMessage", -283809188 != i ? null : new hgb(), inputSerializedData, i, z);
+    }
 
-    /* renamed from: b */
-    public static final long f27011b;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "businessAwayMessage";
+    }
 
-    /* renamed from: c */
-    public static final int f27012c;
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.offline_only = TLObject.hasFlag(readInt32, 1);
+        this.shortcut_id = inputSerializedData.readInt32(z);
+        this.schedule = igb.m11850a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        int readInt322 = inputSerializedData.readInt32(z);
+        this.recipients = (rgb) TLObject.TLdeserialize("businessRecipients", 554733559 != readInt322 ? null : new rgb(), inputSerializedData, readInt322, z);
+    }
 
-    /* renamed from: d */
-    public static final int f27013d;
-
-    /* renamed from: e */
-    public static final long f27014e;
-
-    /* renamed from: f */
-    public static final o6e f27015f;
-
-    static {
-        String str;
-        int i = ldb.f39129a;
-        try {
-            str = System.getProperty("kotlinx.coroutines.scheduler.default.name");
-        } catch (SecurityException unused) {
-            str = null;
-        }
-        if (str == null) {
-            str = "DefaultDispatcher";
-        }
-        f27010a = str;
-        f27011b = que.m22945a("kotlinx.coroutines.scheduler.resolution.ns", 100000L, 1L, Long.MAX_VALUE);
-        int i2 = ldb.f39129a;
-        if (i2 < 2) {
-            i2 = 2;
-        }
-        f27012c = que.m22946b(i2, 8, "kotlinx.coroutines.scheduler.core.pool.size");
-        f27013d = que.m22946b(2097150, 4, "kotlinx.coroutines.scheduler.max.pool.size");
-        f27014e = TimeUnit.SECONDS.toNanos(que.m22945a("kotlinx.coroutines.scheduler.keep.alive.sec", 60L, 1L, Long.MAX_VALUE));
-        f27015f = o6e.f48017c;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(-283809188);
+        int flag = TLObject.setFlag(this.flags, 1, this.offline_only);
+        this.flags = flag;
+        outputSerializedData.writeInt32(flag);
+        outputSerializedData.writeInt32(this.shortcut_id);
+        this.schedule.serializeToStream(outputSerializedData);
+        this.recipients.serializeToStream(outputSerializedData);
     }
 }

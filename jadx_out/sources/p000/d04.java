@@ -1,36 +1,36 @@
 package p000;
 
-import java.util.ArrayDeque;
-import java.util.HashMap;
-import java.util.concurrent.Executor;
-import p003j$.util.concurrent.ConcurrentHashMap;
-
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes.dex */
-public final class d04 implements pab, qv8 {
+public final class d04 {
 
     /* renamed from: a */
-    public final HashMap f10820a = new HashMap();
+    public final String f10325a;
 
-    /* renamed from: b */
-    public ArrayDeque f10821b = new ArrayDeque();
-
-    /* renamed from: c */
-    public final Executor f10822c;
-
-    public d04(Executor executor) {
-        this.f10822c = executor;
+    public d04(String str) {
+        if (str != null) {
+            this.f10325a = str;
+        } else {
+            omf.m18727j("name is null");
+            throw null;
+        }
     }
 
-    /* renamed from: a */
-    public final void m4796a(v04 v04Var) {
-        Executor executor = this.f10822c;
-        synchronized (this) {
-            executor.getClass();
-            if (!this.f10820a.containsKey(j23.class)) {
-                this.f10820a.put(j23.class, new ConcurrentHashMap());
-            }
-            ((ConcurrentHashMap) this.f10820a.get(j23.class)).put(v04Var, executor);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (!(obj instanceof d04)) {
+            return false;
+        }
+        return this.f10325a.equals(((d04) obj).f10325a);
+    }
+
+    public final int hashCode() {
+        return this.f10325a.hashCode() ^ 1000003;
+    }
+
+    public final String toString() {
+        return AbstractC0409hx.m11231l(new StringBuilder("Encoding{name=\""), this.f10325a, "\"}");
     }
 }

@@ -1,49 +1,37 @@
 package p000;
 
-import android.graphics.Insets;
-import android.graphics.Rect;
-import android.os.Build;
-import android.view.View;
-import android.view.WindowInsets;
+import org.telegram.tgnet.NativeByteBuffer;
+import org.telegram.tgnet.p005tl.TL_stories;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes2.dex */
-public final class w4b implements View.OnApplyWindowInsetsListener {
-
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes3.dex */
+public abstract class w4b {
     /* renamed from: a */
-    public final /* synthetic */ x4b f79393a;
-
-    public w4b(x4b x4bVar) {
-        this.f79393a = x4bVar;
+    public static void m30719a(TL_stories.StoryItem storyItem, NativeByteBuffer nativeByteBuffer) {
+        if (nativeByteBuffer == null) {
+            return;
+        }
+        int readInt32 = nativeByteBuffer.readInt32(true);
+        if (readInt32 == 1) {
+            new v4b(storyItem).readParams(nativeByteBuffer, true);
+        } else {
+            ui4.m29127n(kx8.m14955m(readInt32, "(story) can't read params version = "));
+        }
     }
 
-    @Override // android.view.View.OnApplyWindowInsetsListener
-    public final WindowInsets onApplyWindowInsets(View view, WindowInsets windowInsets) {
-        WindowInsets windowInsets2;
-        int i;
-        int i2;
-        int i3;
-        int i4;
-        x4b x4bVar = this.f79393a;
-        t4b t4bVar = x4bVar.f82552b;
-        Rect rect = x4bVar.f82557h;
-        int i5 = Build.VERSION.SDK_INT;
-        if (i5 >= 30) {
-            Insets insets = windowInsets.getInsets(647);
-            i = insets.left;
-            i2 = insets.top;
-            i3 = insets.right;
-            i4 = insets.bottom;
-            rect.set(i, i2, i3, i4);
-        } else {
-            rect.set(windowInsets.getStableInsetLeft(), windowInsets.getStableInsetTop(), windowInsets.getStableInsetRight(), windowInsets.getStableInsetBottom());
+    /* renamed from: b */
+    public static NativeByteBuffer m30720b(TL_stories.StoryItem storyItem) {
+        if (storyItem.detectedLng == null && storyItem.translatedLng == null && !storyItem.translated && storyItem.translatedText == null) {
+            return null;
         }
-        t4bVar.setPadding(rect.left, rect.top, rect.right, rect.bottom);
-        t4bVar.requestLayout();
-        if (i5 < 30) {
-            return windowInsets.consumeSystemWindowInsets();
+        v4b v4bVar = new v4b(storyItem);
+        try {
+            NativeByteBuffer nativeByteBuffer = new NativeByteBuffer(v4bVar.getObjectSize());
+            v4bVar.serializeToStream(nativeByteBuffer);
+            return nativeByteBuffer;
+        } catch (Exception e) {
+            e.printStackTrace();
+            return null;
         }
-        windowInsets2 = WindowInsets.CONSUMED;
-        return windowInsets2;
     }
 }

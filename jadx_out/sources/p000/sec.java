@@ -1,52 +1,67 @@
 package p000;
 
-import android.view.View;
+import org.telegram.tgnet.InputSerializedData;
+import org.telegram.tgnet.OutputSerializedData;
+import org.telegram.tgnet.TLObject;
+import org.telegram.tgnet.TLRPC;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class sec implements w39, x39 {
+public final class sec extends TLObject {
 
     /* renamed from: a */
-    public final /* synthetic */ yec f66469a;
+    public static final /* synthetic */ int f69253a = 0;
+    public long bid_amount;
+    public int date;
+    private int flags;
+    public int gift_num;
+    public TLRPC.TL_textWithEntities message;
+    public boolean name_hidden;
+    public u6c peer;
+    public int pos;
+    public int round;
 
-    public /* synthetic */ sec(yec yecVar) {
-        this.f66469a = yecVar;
+    @Override // org.telegram.tgnet.TLObject
+    public final String getName() {
+        return "starGiftAuctionAcquiredGift";
     }
 
-    @Override // p000.w39
-    /* renamed from: e */
-    public final void mo1117e(float f, float f2, int i, View view) {
-        yec yecVar = this.f66469a;
-        xec xecVar = yecVar.f86941E;
-        if (xecVar == null || xecVar.mo1214b()) {
-            wec wecVar = (wec) view;
-            if (i != yecVar.f86943G || yecVar.f86941E == null) {
-                p8c p8cVar = yecVar.f86979m0;
-                if (p8cVar == null || !((Boolean) p8cVar.mo3251i(Integer.valueOf(wecVar.f80376a.f75871a), Integer.valueOf(i))).booleanValue()) {
-                    yecVar.m31558e(wecVar.f80376a.f75871a, i);
-                }
-            }
+    @Override // org.telegram.tgnet.TLObject
+    public final void readParams(InputSerializedData inputSerializedData, boolean z) {
+        int readInt32 = inputSerializedData.readInt32(z);
+        this.flags = readInt32;
+        this.name_hidden = TLObject.hasFlag(readInt32, 1);
+        this.peer = u6c.m28660a(inputSerializedData, inputSerializedData.readInt32(z), z);
+        this.date = inputSerializedData.readInt32(z);
+        this.bid_amount = inputSerializedData.readInt64(z);
+        this.round = inputSerializedData.readInt32(z);
+        this.pos = inputSerializedData.readInt32(z);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.message = TLRPC.TL_textWithEntities.TLdeserialize(inputSerializedData, inputSerializedData.readInt32(z), z);
+        }
+        if (TLObject.hasFlag(this.flags, 4)) {
+            this.gift_num = inputSerializedData.readInt32(z);
         }
     }
 
-    @Override // p000.x39
-    /* renamed from: h */
-    public final boolean mo103h(int i, View view) {
-        p8c p8cVar = this.f66469a.f86962b;
-        if (p8cVar == null) {
-            return false;
+    @Override // org.telegram.tgnet.TLObject
+    public final void serializeToStream(OutputSerializedData outputSerializedData) {
+        outputSerializedData.writeInt32(1118831432);
+        int flag = TLObject.setFlag(this.flags, 1, this.name_hidden);
+        this.flags = flag;
+        int flag2 = TLObject.setFlag(flag, 2, this.message != null);
+        this.flags = flag2;
+        outputSerializedData.writeInt32(flag2);
+        this.peer.serializeToStream(outputSerializedData);
+        outputSerializedData.writeInt32(this.date);
+        outputSerializedData.writeInt64(this.bid_amount);
+        outputSerializedData.writeInt32(this.round);
+        outputSerializedData.writeInt32(this.pos);
+        if (TLObject.hasFlag(this.flags, 2)) {
+            this.message.serializeToStream(outputSerializedData);
         }
-        return ((Boolean) p8cVar.mo3251i(Integer.valueOf(((wec) view).f80376a.f75871a), view)).booleanValue();
-    }
-
-    @Override // p000.w39
-    /* renamed from: w */
-    public final boolean mo1137w(View view) {
-        return false;
-    }
-
-    @Override // p000.w39
-    /* renamed from: u */
-    public final void mo1135u(View view, float f, float f2) {
+        if (TLObject.hasFlag(this.flags, 4)) {
+            outputSerializedData.writeInt32(this.gift_num);
+        }
     }
 }

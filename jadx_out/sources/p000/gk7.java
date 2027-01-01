@@ -1,27 +1,27 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class gk7 extends z96 implements tl5 {
-    @Override // p000.z96
-    /* renamed from: i */
-    public final boolean mo9515i() {
-        return false;
+import android.content.Context;
+import android.view.MotionEvent;
+
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class gk7 extends q74 {
+
+    /* renamed from: I */
+    public final /* synthetic */ int f22787I;
+
+    /* renamed from: J */
+    public final /* synthetic */ dl0 f22788J;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public gk7(dl0 dl0Var, Context context, nk7 nk7Var, s7e s7eVar, dc7 dc7Var, int i) {
+        super(context, nk7Var, s7eVar, dc7Var);
+        this.f22788J = dl0Var;
+        this.f22787I = i;
     }
 
-    @Override // p000.tl5
-    public final boolean isActive() {
-        return true;
-    }
-
-    @Override // p000.z96
-    public final String toString() {
-        return super.toString();
-    }
-
-    @Override // p000.tl5
-    /* renamed from: b */
-    public final gk7 mo9514b() {
-        return this;
+    @Override // p000.q74, android.view.ViewGroup
+    public final boolean onInterceptTouchEvent(MotionEvent motionEvent) {
+        return !((sk7) this.f22788J.f12484c).m27140b1(this.f22787I) && super.onInterceptTouchEvent(motionEvent);
     }
 }

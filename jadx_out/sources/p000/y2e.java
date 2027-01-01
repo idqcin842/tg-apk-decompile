@@ -1,22 +1,37 @@
 package p000;
 
-/* compiled from: r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f */
-/* loaded from: classes.dex */
-public final class y2e implements lo7 {
+/* compiled from: r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4 */
+/* loaded from: classes2.dex */
+public final class y2e {
 
     /* renamed from: a */
-    public static final y2e f85677a = new y2e();
+    public final int f88254a;
 
-    static {
-        eqb.m6874x(eqb.m6864n(r8d.class, eqb.m6868r(eqb.m6864n(r8d.class, new q7d(1)), 2)));
+    /* renamed from: b */
+    public final int f88255b;
+
+    public y2e(int i, int i2) {
+        this.f88254a = i;
+        this.f88255b = i2;
     }
 
-    @Override // p000.uy3
     /* renamed from: a */
-    public final /* synthetic */ void mo111a(Object obj, Object obj2) {
-        if (obj != null) {
-            throw new ClassCastException();
+    public final int m32599a() {
+        return this.f88255b - this.f88254a;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        throw null;
+        if (obj == null || y2e.class != obj.getClass()) {
+            return false;
+        }
+        y2e y2eVar = (y2e) obj;
+        return this.f88255b == y2eVar.f88255b && this.f88254a == y2eVar.f88254a;
+    }
+
+    public final int hashCode() {
+        return (this.f88254a * 31) + this.f88255b;
     }
 }

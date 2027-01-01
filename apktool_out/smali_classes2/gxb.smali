@@ -1,177 +1,324 @@
-.class public final synthetic Lgxb;
-.super Ljava/lang/Object;
-.source "r8-map-id-eabbb3d7f27f7ee194d1dcf1ea542ef7f4f9505a3bc80876efec802639ff857f"
-
-# interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+.class public final Lgxb;
+.super Ldxb;
+.source "r8-map-id-fc56589aeeeb499663a1e6215e7f8adc597547c72a1008e6d1d746e056e955d4"
 
 
 # instance fields
-.field public final synthetic a:B
+.field public amount:J
 
-.field public final synthetic b:Lixb;
+.field public boost_peer:Lgub;
+
+.field public currency:Ljava/lang/String;
+
+.field public flags:I
+
+.field public message:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
+
+.field public users:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Lsxb;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # direct methods
-.method public synthetic constructor <init>(Lixb;B)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 1
 
     .line 1
-    iput-byte p2, p0, Lgxb;->a:B
+    invoke-direct {p0}, Lorg/telegram/tgnet/TLObject;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lgxb;->b:Lixb;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Ljava/util/ArrayList;
 
+    .line 5
     .line 6
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
     .line 7
     .line 8
+    .line 9
+    iput-object v0, p0, Lgxb;->users:Ljava/util/ArrayList;
+
+    .line 10
+    .line 11
     return-void
 .end method
 
 
 # virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 2
+.method public final getName()Ljava/lang/String;
+    .locals 0
 
     .line 1
-    iget-byte v0, p0, Lgxb;->a:B
+    const-string p0, "inputStorePaymentPremiumGiftCode"
 
     .line 2
     .line 3
-    iget-object p0, p0, Lgxb;->b:Lixb;
+    return-object p0
+.end method
 
+.method public final readParams(Lorg/telegram/tgnet/InputSerializedData;Z)V
+    .locals 2
+
+    .line 1
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
+    .line 2
+    .line 3
     .line 4
+    move-result v0
+
     .line 5
-    packed-switch v0, :pswitch_data_0
+    iput v0, p0, Lgxb;->flags:I
 
     .line 6
     .line 7
-    .line 8
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    new-instance v0, Lvpa;
 
+    .line 8
     .line 9
+    const/16 v1, 0x14
+
     .line 10
     .line 11
-    move-result-object p1
+    invoke-direct {v0, v1}, Lvpa;-><init>(B)V
 
     .line 12
-    check-cast p1, Ljava/lang/Float;
-
     .line 13
     .line 14
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/Vector;->deserialize(Lorg/telegram/tgnet/InputSerializedData;Lorg/telegram/tgnet/Vector$TLDeserializer;Z)Ljava/util/ArrayList;
 
     .line 15
     .line 16
     .line 17
-    move-result p1
+    move-result-object v0
 
     .line 18
-    iput p1, p0, Lixb;->G:F
+    iput-object v0, p0, Lgxb;->users:Ljava/util/ArrayList;
 
     .line 19
     .line 20
-    invoke-virtual {p0}, Lixb;->h()V
+    iget v0, p0, Lgxb;->flags:I
 
     .line 21
     .line 22
+    const/4 v1, 0x1
+
     .line 23
-    return-void
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 24
-    :pswitch_0
-    iget-object p0, p0, Lixb;->f:Ljh4;
-
     .line 25
     .line 26
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    move-result v0
 
     .line 27
+    if-eqz v0, :cond_0
+
     .line 28
     .line 29
-    move-result-object v0
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
 
     .line 30
-    check-cast v0, Ljava/lang/Float;
-
     .line 31
     .line 32
-    invoke-virtual {v0}, Ljava/lang/Float;->floatValue()F
+    move-result v0
 
     .line 33
+    invoke-static {p1, v0, p2}, Lgub;->a(Lorg/telegram/tgnet/InputSerializedData;IZ)Lgub;
+
     .line 34
     .line 35
-    move-result v0
-
     .line 36
-    const/high16 v1, 0x3f800000    # 1.0f
+    move-result-object v0
 
     .line 37
-    .line 38
-    invoke-static {v1, v0}, Ljava/lang/Math;->max(FF)F
+    iput-object v0, p0, Lgxb;->boost_peer:Lgub;
 
+    .line 38
     .line 39
+    :cond_0
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readString(Z)Ljava/lang/String;
+
     .line 40
     .line 41
-    move-result v0
-
     .line 42
-    invoke-virtual {p0, v0}, Landroid/view/View;->setScaleX(F)V
+    move-result-object v0
 
     .line 43
+    iput-object v0, p0, Lgxb;->currency:Ljava/lang/String;
+
     .line 44
     .line 45
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt64(Z)J
 
     .line 46
     .line 47
     .line 48
-    move-result-object p1
+    move-result-wide v0
 
     .line 49
-    check-cast p1, Ljava/lang/Float;
+    iput-wide v0, p0, Lgxb;->amount:J
 
     .line 50
     .line 51
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    iget v0, p0, Lgxb;->flags:I
 
     .line 52
     .line 53
+    const/4 v1, 0x2
+
     .line 54
-    move-result p1
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
 
     .line 55
-    invoke-static {v1, p1}, Ljava/lang/Math;->max(FF)F
-
     .line 56
     .line 57
+    move-result v0
+
     .line 58
-    move-result p1
+    if-eqz v0, :cond_1
 
     .line 59
-    invoke-virtual {p0, p1}, Landroid/view/View;->setScaleY(F)V
-
     .line 60
+    invoke-interface {p1, p2}, Lorg/telegram/tgnet/InputSerializedData;->readInt32(Z)I
+
     .line 61
     .line 62
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
     .line 63
+    move-result v0
+
     .line 64
+    invoke-static {p1, v0, p2}, Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;->TLdeserialize(Lorg/telegram/tgnet/InputSerializedData;IZ)Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
+
     .line 65
-    return-void
-
     .line 66
-    nop
-
     .line 67
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    move-result-object p1
+
+    .line 68
+    iput-object p1, p0, Lgxb;->message:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
+
+    .line 69
+    .line 70
+    :cond_1
+    return-void
+.end method
+
+.method public final serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+    .locals 2
+
+    .line 1
+    const v0, -0x486fc6d
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget v0, p0, Lgxb;->flags:I
+
+    .line 8
+    .line 9
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt32(I)V
+
+    .line 10
+    .line 11
+    .line 12
+    iget-object v0, p0, Lgxb;->users:Ljava/util/ArrayList;
+
+    .line 13
+    .line 14
+    invoke-static {p1, v0}, Lorg/telegram/tgnet/Vector;->serialize(Lorg/telegram/tgnet/OutputSerializedData;Ljava/util/ArrayList;)V
+
+    .line 15
+    .line 16
+    .line 17
+    iget v0, p0, Lgxb;->flags:I
+
+    .line 18
+    .line 19
+    const/4 v1, 0x1
+
+    .line 20
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 21
+    .line 22
+    .line 23
+    move-result v0
+
+    .line 24
+    if-eqz v0, :cond_0
+
+    .line 25
+    .line 26
+    iget-object v0, p0, Lgxb;->boost_peer:Lgub;
+
+    .line 27
+    .line 28
+    invoke-virtual {v0, p1}, Lorg/telegram/tgnet/TLObject;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 29
+    .line 30
+    .line 31
+    :cond_0
+    iget-object v0, p0, Lgxb;->currency:Ljava/lang/String;
+
+    .line 32
+    .line 33
+    invoke-interface {p1, v0}, Lorg/telegram/tgnet/OutputSerializedData;->writeString(Ljava/lang/String;)V
+
+    .line 34
+    .line 35
+    .line 36
+    iget-wide v0, p0, Lgxb;->amount:J
+
+    .line 37
+    .line 38
+    invoke-interface {p1, v0, v1}, Lorg/telegram/tgnet/OutputSerializedData;->writeInt64(J)V
+
+    .line 39
+    .line 40
+    .line 41
+    iget v0, p0, Lgxb;->flags:I
+
+    .line 42
+    .line 43
+    const/4 v1, 0x2
+
+    .line 44
+    invoke-static {v0, v1}, Lorg/telegram/tgnet/TLObject;->hasFlag(II)Z
+
+    .line 45
+    .line 46
+    .line 47
+    move-result v0
+
+    .line 48
+    if-eqz v0, :cond_1
+
+    .line 49
+    .line 50
+    iget-object p0, p0, Lgxb;->message:Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;
+
+    .line 51
+    .line 52
+    invoke-virtual {p0, p1}, Lorg/telegram/tgnet/TLRPC$TL_textWithEntities;->serializeToStream(Lorg/telegram/tgnet/OutputSerializedData;)V
+
+    .line 53
+    .line 54
+    .line 55
+    :cond_1
+    return-void
 .end method
